@@ -1240,3 +1240,6 @@ nuovo. G1: il conto vero su G1 è salvato e spento; aspetta il sì del proprieta
 senza idee aperte (il cercatore di stamattina non ha trovato idee con un perché forte). GitHub: ultime tre corse verdi; monitor e stato
 lanciati a mano; battito della macchina alle 12:11. La sessione del trading AI ha chiesto le righe della diciannovesima revisione in
 `reviews/` (in applicazione: le due serie di numeri dei problemi si sono sovrapposte di nuovo, 268-275). Niente di nuovo capito.
+**28 novembre, 16:25 UTC, giro delle 16:17**: raccolta delle 16:19 (34 articoli nuovi, 24 fonti su 25); controlli in avanti: niente di
+nuovo. G1: il conto vero su G1 è salvato e spento; aspetta il sì del proprietario al demo a 250 USDT e al riavvio. Ricerca nuova: coda
+senza idee aperte. GitHub: ultime tre corse verdi; monitor e stato lanciati a mano; battito della macchina alle 16:12. Niente di nuovo capito.
