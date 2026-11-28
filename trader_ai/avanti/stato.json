@@ -1205,7 +1205,7 @@
  "conto_mezzanotte": 942.4995047474505,
  "fermo_fino": null,
  "esaurito": false,
- "ultima": "2026-11-28T21:15:12.843547+00:00",
+ "ultima": "2026-11-28T21:30:22.960933+00:00",
  "ultimo_scarto": null,
  "cambi_approccio": 18,
  "approccio": "Opero solo quando il 15m e il 30m hanno una tendenza attiva, non esaurita. In un range o vicino a un supporto importante con RSI 15m sotto 30 non vendo i ritest e aspetto una rottura del range confermata da una 15m chiusa.",
