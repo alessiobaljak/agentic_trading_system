@@ -1,41 +1,11 @@
 {
- "portafoglio": 919.3441043137509,
- "posizione": {
-  "lato": "corto",
-  "quantita": 0.03,
-  "entrata": 59040.0,
-  "leva": 5,
-  "margine": 354.24,
-  "liquidazione": 70552.8,
-  "aperta_ms": 1795873560000,
-  "da_limite": true,
-  "cid": "taio1795873517418",
-  "spese_entrata": 0.35424,
-  "spese": 0.35424,
-  "funding": 0.0
- },
+ "portafoglio": 911.9775154387507,
+ "posizione": null,
  "ordini": [],
- "algo": [
-  {
-   "algoId": 125,
-   "cid": "tais1795873517418",
-   "tipo": "STOP_MARKET",
-   "prezzo": 59250.0,
-   "lato": "corto",
-   "messo_ms": 1795873543397
-  },
-  {
-   "algoId": 126,
-   "cid": "tait1795873636065",
-   "tipo": "TAKE_PROFIT_MARKET",
-   "prezzo": 58770.0,
-   "lato": "corto",
-   "messo_ms": 1795873639265
-  }
- ],
+ "algo": [],
  "leva": 5,
- "ultimo_minuto_ms": 1795875660000,
- "ultimo_funding_ms": 1795875719666,
+ "ultimo_minuto_ms": 1795876260000,
+ "ultimo_funding_ms": 1795876312021,
  "movimenti": [
   {
    "ora_ms": 1795592831364,
@@ -581,21 +551,23 @@
    "cosa": "commissione",
    "importo": -0.35424,
    "come": "limite eseguito"
+  },
+  {
+   "ora_ms": 1795875848133,
+   "cosa": "risultato",
+   "importo": -6.47775,
+   "prezzo": 59255.925,
+   "come": "stop"
+  },
+  {
+   "ora_ms": 1795875848133,
+   "cosa": "commissione",
+   "importo": -0.888839,
+   "come": "stop"
   }
  ],
  "prossimo_id": 127,
  "chiuse": [
-  {
-   "lato": "corto",
-   "quantita": 0.02,
-   "entrata": 58450.0,
-   "leva": 3,
-   "margine": 389.6666666666667,
-   "liquidazione": 77641.08333333333,
-   "aperta_ms": 1795622040000,
-   "da_limite": true,
-   "chiusa_ms": 1795623660000
-  },
   {
    "lato": "corto",
    "quantita": 0.015,
@@ -895,6 +867,24 @@
    "uscita": 59315.931,
    "come": "stop",
    "chiusa_ms": 1795872660000
+  },
+  {
+   "lato": "corto",
+   "quantita": 0.03,
+   "entrata": 59040.0,
+   "leva": 5,
+   "margine": 354.24,
+   "liquidazione": 70552.8,
+   "aperta_ms": 1795873560000,
+   "da_limite": true,
+   "cid": "taio1795873517418",
+   "spese_entrata": 0.35424,
+   "spese": 1.2430788750000001,
+   "funding": 0.0,
+   "risultato_prezzo": -6.477750000000087,
+   "uscita": 59255.925,
+   "come": "stop",
+   "chiusa_ms": 1795875780000
   }
  ],
  "funding_applicati": [
