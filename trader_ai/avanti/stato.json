@@ -1205,7 +1205,7 @@
  "conto_mezzanotte": 942.4995047474505,
  "fermo_fino": null,
  "esaurito": false,
- "ultima": "2026-11-28T19:15:14.725903+00:00",
+ "ultima": "2026-11-28T19:30:26.721160+00:00",
  "ultimo_scarto": null,
  "cambi_approccio": 18,
  "approccio": "Opero solo quando il 15m e il 30m hanno una tendenza attiva, non esaurita. In un range o vicino a un supporto importante con RSI 15m sotto 30 non vendo i ritest e aspetto una rottura del range confermata da una 15m chiusa.",
@@ -1445,7 +1445,7 @@
  "discesa_dalle": "2026-11-28T00:00:01.980971+00:00",
  "massimo_giorno": 944.5638665954405,
  "discesa_max_giorno": 32.586351156689716,
- "ultimo_costo_massimo": 0.5031,
+ "ultimo_costo_massimo": 0.5032,
  "stat_giorno": {
   "chiamate": 69,
   "costo": 4.586694,
