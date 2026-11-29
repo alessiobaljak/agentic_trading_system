@@ -1227,7 +1227,6 @@
   }
  ],
  "note": [
-  "29/11 06:00 . Il limite d'acquisto è in attesa e non è stato eseguito. La 15m delle 05:45 conferma la rottura del tetto 59420-59434. Ha fatto un nuovo massimo del giorno a 59604 e ha chiuso a 59551 con volume 3,68x e il 67% di acquisti. Il MACD 15m accelera (istogramma 30), RSI 69. Il 30m chiude sopra l'EMA50 59474, con l'istogramma in crescita da 6 candele. Il 5m ha RSI 68 e volume ancora alto, quindi è esteso. Non compro a mercato sul massimo, a circa 120 punti dai massimi di ieri 59675-59682: il rapporto rischio/rendimento sarebbe scarso. Tengo il limite a 59440 sul ritest del tetto rotto. Lo stop resta a 59320, sotto le EMA 15m, e l'obiettivo a 59700, per circa 1,27 R. Se il prezzo sale oltre 59680…",
   "29/11 06:15 . Il limite d'acquisto a 59440 è ancora in attesa. La 15m delle 06:00 ha fatto un massimo più basso a 59596 e ha chiuso a 59468 con il 41% di acquisti e volume 1,37x: è il pullback verso il tetto rotto 59420-59434 che aspettavo. Il 5m scarica la salita: RSI 57, istogramma MACD da 20 a 6,9, e il prezzo sta tornando verso l'EMA21 5m, 59429, che coincide con il mio limite. Il 15m resta sopra EMA21 59352 ed EMA50 59343, con MACD positivo. Il 30m è sopra l'EMA50 59474, ma la candela in corso ha il 41% di acquisti. Tengo il limite a 59440. Lo stop a 59320 è sotto le EMA 15m, l'obiettivo a 59700 è oltre i massimi di ieri. Annullo l'ordine se una 15m chiude sotto 59400 con volume prima dell'esecuzi…",
   "29/11 06:30 . Il limite d'acquisto a 59440 è ancora in attesa e non è stato eseguito. Il pullback si è fermato a 59444, sulla EMA21 5m e appena sopra il tetto rotto 59420-59434: è un minimo crescente. La 15m delle 06:15 ha chiuso a 59504 con il 55% di acquisti e volume 0,98x. Il 15m resta sopra EMA21 59366 ed EMA50 59350, con MACD positivo (istogramma 26) e RSI 62. Il 30m è sopra l'EMA50 59475 e il suo istogramma cresce da 7 candele. Il 5m ha il MACD appena sotto il segnale: la scarica è lieve, non è un'inversione. Non compro a mercato. Con stop a 59320 e obiettivo a 59700 il rapporto sarebbe circa 1 R al netto delle spese. Tengo il limite a 59440, stop 59320, obiettivo 59700. Se il prezzo riparte senz…",
   "29/11 06:45 . Il limite d'acquisto a 59440 è ancora in attesa. La 15m delle 06:30 ha fatto 59542, sotto il massimo 59604, e ha chiuso a 59476 con il 49% di acquisti e volume 0,82x. È una pausa sopra il tetto rotto 59420-59434, non un'inversione. Il minimo crescente a 59444 tiene. Il 15m resta sopra EMA21 59376 ed EMA50 59355, con MACD positivo; l'istogramma cala a 22, RSI 60. Il 30m è sopra EMA50 59475, con l'istogramma in crescita. Il 5m scarica piano: MACD sotto il segnale, RSI 55, volume 0,45x, prezzo sull'EMA21 59457. Il ritest a 59440 resta probabile e coincide con il tetto rotto. Tengo il limite a 59440, con stop a 59320 sotto le EMA 15m e obiettivo a 59700, oltre i massimi di ieri. Annullo l'ord…",
@@ -1236,17 +1235,18 @@
   "29/11 07:30 Lungo da 59440 in guadagno: netto +4,34 se chiudessi ora. Il giorno è a +6,48 e mancano 23,02. La 15m delle 07:15 ha chiuso a 59544 con un minimo crescente a 59457, sopra il tetto rotto 59420-59440. La 5m in corso è a 59560, vicina al massimo del giorno 59604. Il 15m è sopra EMA9 59468, EMA21 59405 ed EMA50 59370, con istogramma MACD che riprende a salire (15,1) e RSI 63. Il 30m chiude sopra l'EMA50 59476, con MACD ben sopra il segnale. Il 5m ha il MACD che torna verso il segnale. I volumi sono bassi, è domenica. Tengo stop 59320 e obiettivo 59700, oltre i massimi di ieri 59675-59682. Non stringo prima di +1 R, che corrisponde a circa 59600 mark. Chiudo se una 15m chiude sotto 59400 con vol…",
   "29/11 07:45 Lungo da 59440, ora quasi in pareggio (netto -0,26). La 15m delle 07:30 ha fatto un nuovo massimo del giorno a 59623, sotto i massimi di ieri 59675-59682, e ha chiuso a 59485 con una lunga ombra superiore e volume 1,64x. Il 57% di acquisti però dice che non è una vera distribuzione. Il 15m resta sopra EMA21 59412 ed EMA50 59375, con MACD sopra il segnale; l'istogramma cala a 11 e l'RSI è a 57. Il 30m è sopra tutte le EMA, con MACD ben positivo. Il 5m sta sull'EMA21 59478, con il MACD appena sotto il segnale: è una scarica, non un'inversione. I minimi crescenti 59378 e 59457 tengono. Non stringo lo stop: le lezioni dicono che stringere presto mi fa uscire nel rumore. Tengo lo stop a 59320, s…",
   "29/11 07:57 nessuna posizione; il giorno è a -10,05 e mancano 37,41. La rottura del tetto 59420-59440 è fallita. Il massimo 59623 è stato respinto sotto i massimi di ieri 59675-59682, e la 15m in corso scende a 59314 con volume già 1037 e il 43% di acquisti. Rompe EMA21 59412 ed EMA50 59375 15m e il minimo crescente 59378. Il 5m ha MACD negativo in calo, RSI 41 e volume 2,5x: la candela in corso è ancora aperta, quindi non entro adesso. È il ritorno nel range notturno 59105-59440. Scenario: se la 15m delle 07:45 chiude sotto 59375 con vendite, valuto un corto con limite sul ritest 59380-59410. Lo stop sarebbe sopra 59490 e l'obiettivo 59160-59180, sopra la base del range. Non vendo sui minimi a mercato.",
-  "29/11 08:00 Nessuna posizione; il giorno è a -10,05 e mancano 37,41. La 15m delle 07:45 conferma il fallimento della rottura. Chiude a 59348, sotto EMA21 59407 ed EMA50 59374 15m e sotto il minimo crescente 59378, con volume 2,33x. L'istogramma MACD 15m passa negativo (-1,4). Il 5m ha RSI 37 e MACD in calo con volume 3x, quindi non vendo a mercato sul minimo. Metto un limite di vendita a 59400, sul ritest dell'EMA21 15m e della zona persa 59378-59410. Lo stop è a 59500, sopra il massimo 59486 della 15m di rottura. L'obiettivo è 59160, sopra la base del range 59105. Il rapporto netto è circa 1,3 R e il rischio circa 8,4 USDT (0,057 BTC). Annullo se una 15m richiude sopra 59450 prima dell'esecuzione."
+  "29/11 08:00 Nessuna posizione; il giorno è a -10,05 e mancano 37,41. La 15m delle 07:45 conferma il fallimento della rottura. Chiude a 59348, sotto EMA21 59407 ed EMA50 59374 15m e sotto il minimo crescente 59378, con volume 2,33x. L'istogramma MACD 15m passa negativo (-1,4). Il 5m ha RSI 37 e MACD in calo con volume 3x, quindi non vendo a mercato sul minimo. Metto un limite di vendita a 59400, sul ritest dell'EMA21 15m e della zona persa 59378-59410. Lo stop è a 59500, sopra il massimo 59486 della 15m di rottura. L'obiettivo è 59160, sopra la base del range 59105. Il rapporto netto è circa 1,3 R e il rischio circa 8,4 USDT (0,057 BTC). Annullo se una 15m richiude sopra 59450 prima dell'esecuzione.",
+  "29/11 08:15 Nessuna posizione. Il limite di vendita a 59400 è in attesa; il giorno è a -10,05 e mancano 37,41. La 15m delle 08:00 ha esteso la discesa fino a 59245 e ha chiuso a 59293, con il 54% di acquisti e volume 1,96x. Il prezzo è tornato al centro del range notturno 59105-59440. Il 15m è sotto EMA9 59416, EMA21 59396 ed EMA50 59370, con istogramma MACD a -13 in calo e RSI 43. Il 30m è sotto EMA9 ed EMA50 59471. Il 5m è ipervenduto (RSI 37), con la Bollinger bassa a 59284. Il rimbalzo della 5m delle 08:05 (66% di acquisti) è stato subito frenato. Vendere qui a mercato vorrebbe dire vendere a metà range dopo la discesa: è l'errore delle operazioni #28 e #24. Tengo il limite a 59400. È sul ritest de…"
  ],
  "estraneo": null,
  "giorno": "2026-11-29",
  "conto_mezzanotte": 911.9775154387507,
  "fermo_fino": null,
  "esaurito": false,
- "ultima": "2026-11-29T08:00:13.366391+00:00",
+ "ultima": "2026-11-29T08:15:20.294954+00:00",
  "ultimo_scarto": null,
  "cambi_approccio": 18,
- "approccio": "Opero solo con una tendenza attiva su 15m e 30m. Se una rottura di range fallisce, vendo o compro con un limite il ritest del livello perso, con lo stop oltre l'ultimo massimo o minimo e l'obiettivo prima del lato opposto del range.",
+ "approccio": "Opero solo con una tendenza attiva su 15m e 30m. Se una rottura di range fallisce, vendo o compro con un limite il ritest del livello perso. Lo stop va oltre l'ultimo massimo o minimo e l'obiettivo prima del lato opposto del range.",
  "aperta": {
   "aperta": "2026-11-29T08:00:13.366391+00:00",
   "tipo": "limite",
@@ -1512,16 +1512,16 @@
  "discesa_dalle": "2026-11-29T00:00:10.324298+00:00",
  "massimo_giorno": 920.3744436997507,
  "discesa_max_giorno": 18.445550301000026,
- "ultimo_costo_massimo": 0.5009,
+ "ultimo_costo_massimo": 0.5034,
  "stat_giorno": {
-  "chiamate": 34,
-  "costo": 2.003694,
+  "chiamate": 35,
+  "costo": 2.059837,
   "esiti": {
-   "ok": 34
+   "ok": 35
   },
-  "durata_tot": 361.1,
+  "durata_tot": 371.9,
   "durata_max": 25.2,
-  "uscita_tot": 29582
+  "uscita_tot": 30507
  },
  "costo_medio_ieri": 0.06647382608695651,
  "prezzo_inizio_giorno": 59331.26881884,
