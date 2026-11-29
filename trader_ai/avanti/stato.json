@@ -1265,7 +1265,6 @@
   }
  ],
  "note": [
-  "29/11 09:15 Nessuna posizione. Il giorno è a -10,05 e mancano 37,41. Dopo il crollo a 58369 il prezzo si comprime fra 58593 e 58910. La 5m delle 09:00 ha bucato 58620 fino a 58593 e ha richiuso a 58677: è uno sweep, non una rottura. Dopo sono arrivati minimi crescenti (58636, 58687) e la 09:10 ha chiuso con il 62% di acquisti. Sul 5m l'RSI risale da 21 a 28 e l'istogramma MACD si restringe, ma i massimi restano sotto 58765-58830 e i volumi sono bassi (0,31x). Il 15m e il 30m sono sotto tutte le EMA e ipervenduti. Vendere qui vorrebbe dire vendere sul fondo, che è l'errore #28. Comprare è ancora senza conferma. Ho due scenari. Lungo: una 15m chiude sopra 58920 con volume; allora metto un limite sul rite…",
   "29/11 09:30 Nessuna posizione; il giorno è a -10,05 e mancano 37,41. La 15m delle 09:15 è salita a 58900, proprio sul minimo di ieri diventato resistenza, ed è stata respinta fino a 58704 con volume 1,9x. È il secondo rifiuto dopo 58910. La 5m delle 09:25 chiude con il 27% di acquisti. Il 15m e il 30m sono sotto tutte le EMA, con istogramma MACD 30m in calo. Non vendo sul fondo a 58700: metto un limite a 58830, nella parte alta del range 58593-58910, sotto l'EMA21 5m 58920. Lo stop è a 58970, sopra il doppio massimo. L'obiettivo è 58540, sotto lo sweep 58593. Quantità 0,059 BTC, rischio circa 11 USDT, rapporto circa 1,3 R. Annullo se una 5m rompe 58593 con volume prima dell'esecuzione.",
   "29/11 09:45 Annullo il limite di vendita a 58830, perché il range 58593-58910 si sta rompendo al ribasso. La 5m delle 09:40 chiude a 58563, sotto lo sweep 58593, e quella in corso scende a 58541 con il 16% di acquisti. Il volume però è basso (0,44x), quindi la rottura non è confermata. L'obiettivo del limite (58540) è già raggiunto. Se il limite venisse eseguito, vorrebbe dire che la rottura è fallita. Il 15m (RSI 23, MACD in calo) e il 30m sono sotto tutte le EMA. Annullo per avere l'ordine libero. Scenario corto: una 5m o 15m chiude sotto 58590 con volume; allora metto un limite sul ritest 58620-58660, stop sopra 58770 e obiettivo verso 58400, sopra il minimo del giorno 58369. Se invece il prezzo buc…",
   "29/11 09:45 Nessuna posizione; il giorno è a -10,05 e mancano 37,41. Il range 58593-58910 si rompe al ribasso. La 5m in corso è aperta da un minuto e scende a 58423 con il 34% di acquisti. Ha già 824 di volume, molto più delle precedenti, e il prezzo è a 50 punti dal minimo del crollo 58369. Il 5m ha RSI 25 e il 15m RSI 22, con MACD in calo, sotto tutte le EMA anche sul 30m. Vendere adesso a mercato vorrebbe dire vendere sul fondo dopo un -1,5%, l'errore #28. Mettere un limite con la 5m di rottura ancora aperta è l'errore #24. Ho due scenari. Corto: la 5m chiude sotto 58560 con volume e il minimo 58369 cede o regge come pausa; allora vendo con un limite il ritest 58560-58600, con stop sopra 58740 e obi…",
@@ -1274,18 +1273,41 @@
   "29/11 10:30 Nessuna posizione; il giorno è a -10,05 e mancano 37,41. La 5m delle 10:15 ha rotto la base del triangolo 58480 e il minimo del crollo 58369, con volume 4,9x, ed è scesa fino a 58200. Poi è risalita a 58466 senza riprendere 58480. La 5m in corso riscende con il 15% di acquisti. Il 15m (RSI 22, MACD in calo) e il 30m sono sotto tutte le EMA e i massimi scendono. Non vendo sul fondo. Metto un limite a 58590 sul ritest della base rotta, sotto l'EMA21 5m 58642. Lo stop è a 58810, sopra i massimi 58620-58765 (circa 1,1 ATR15). L'obiettivo è 58260, prima del minimo 58200. Quantità circa 0,04 BTC, rischio circa 10 USDT. Annullo il limite se una 15m chiude sopra 58650 prima dell'esecuzione.",
   "29/11 10:45 Il limite di vendita a 58590 resta in attesa; il giorno è a -10,05 e mancano 37,41. Dopo la rottura delle 10:15 a 58200 il rimbalzo si è fermato a 58487. Ora il prezzo si comprime fra 58317 e 58443. I massimi 5m scendono (58487, 58443, 58430, 58412) e il minimo 58317 è sotto 58341-58344. Il 15m (RSI 20, MACD in calo) e il 30m (RSI 24) sono sotto tutte le EMA. L'istogramma MACD 5m è appena positivo e il volume è basso (0,48x): è una pausa, non un'inversione. Non vendo a mercato sul fondo, che è l'errore #28. Tengo il limite sul ritest della base rotta 58480-58590, sotto l'EMA21 5m 58577. Lo stop resta a 58810 e l'obiettivo a 58260, prima del minimo 58200. Annullo se una 15m chiude sopra 5865…",
   "29/11 11:00 Il limite di vendita a 58590 resta in attesa; il giorno è a -10,05 e mancano 37,41. Il rimbalzo dal minimo 58200 sale verso la base rotta 58480-58620. La 5m delle 10:55 chiude a 58485 con il 69% di acquisti e volume 0,89x. Quella in corso sale a 58522, sopra l'EMA21 5m 58538 per poco. L'istogramma MACD 5m cresce (+18) e l'RSI è a 43: il rimbalzo c'è, ma arriva proprio dove volevo vendere. Il 15m (EMA21 58864, MACD sotto il segnale) e il 30m (RSI 27, sotto tutte le EMA) restano ribassisti, e i massimi 58620/58765 sono ancora decrescenti. Tengo stop 58810 e obiettivo 58260. Annullo se una 15m chiude sopra 58650 con volume prima dell'esecuzione, perché sarebbe la base riconquistata.",
-  "29/11 11:02 Nessuna posizione; il giorno è a -20,73 e mancano 48,09. Ho 5 perdite di fila, quindi riduco il ritmo. La 5m delle 11:00 è uno squeeze: da 58485 a 58825 in due minuti, con volume 1748 e il 59% di acquisti. Ha rotto i massimi decrescenti 58620/58765 e ora ritraccia a 58703. Il 15m ha l'EMA21 a 58864 e l'EMA50 a 59096, con l'istogramma MACD che si restringe da -77 a -63 e l'RSI risalito a 29. È il primo segnale di inversione dopo il minimo 58200, ma la 15m è aperta da 2 minuti: entrare adesso sarebbe l'errore #24. Ho due scenari. Lungo: la 15m delle 11:00 chiude sopra 58650 con volume e la successiva tiene un minimo crescente; allora metto un limite sul ritest 58600-58650, stop sotto 58460 e…"
+  "29/11 11:02 Nessuna posizione; il giorno è a -20,73 e mancano 48,09. Ho 5 perdite di fila, quindi riduco il ritmo. La 5m delle 11:00 è uno squeeze: da 58485 a 58825 in due minuti, con volume 1748 e il 59% di acquisti. Ha rotto i massimi decrescenti 58620/58765 e ora ritraccia a 58703. Il 15m ha l'EMA21 a 58864 e l'EMA50 a 59096, con l'istogramma MACD che si restringe da -77 a -63 e l'RSI risalito a 29. È il primo segnale di inversione dopo il minimo 58200, ma la 15m è aperta da 2 minuti: entrare adesso sarebbe l'errore #24. Ho due scenari. Lungo: la 15m delle 11:00 chiude sopra 58650 con volume e la successiva tiene un minimo crescente; allora metto un limite sul ritest 58600-58650, stop sotto 58460 e…",
+  "29/11 11:15 Nessuna posizione; il giorno è a -20,73 e mancano 48,09. Il primo scenario lungo si è verificato. La 15m delle 11:00 ha chiuso a 58658, sopra 58650, con volume 1,86x e il 56% di acquisti. L'istogramma MACD 15m sale da 4 candele (-78 → -38) e l'RSI risale da 20 a 39. Dopo lo squeeze il ritracciamento 5m ha fatto minimi crescenti a 58644 e 58638, sopra la base 58600. La 5m in corso sale con l'85% di acquisti. Compro con un limite a 58630, sul ritest della zona riconquistata. Lo stop è a 58410, sotto l'origine dello squeeze 58464 (circa 1,1 ATR15). L'obiettivo è 58890, prima della resistenza 58900-58910, dell'EMA21 15m e del vwap 58921. Quantità 0,036 BTC, rischio circa 9-10 USDT. Siamo contro…"
  ],
  "estraneo": null,
  "giorno": "2026-11-29",
  "conto_mezzanotte": 911.9775154387507,
  "fermo_fino": null,
  "esaurito": false,
- "ultima": "2026-11-29T11:02:05.224175+00:00",
+ "ultima": "2026-11-29T11:15:28.350691+00:00",
  "ultimo_scarto": null,
  "cambi_approccio": 19,
- "approccio": "Opero con la tendenza 15m e 30m solo se non è esaurita. Dopo discese oltre il 2% con RSI 15m sotto 30 non vendo i ritest. Aspetto una 15m chiusa che confermi inversione o ripartenza, poi entro con un limite.",
- "aperta": null,
+ "approccio": "Opero con la tendenza 15m e 30m solo se non è esaurita. Dopo un'estensione aspetto una 15m chiusa con volume che confermi l'inversione, poi compro con un limite il ritest sopra il minimo crescente. Stop ad almeno 1 ATR15, obiettivo prima della resis…",
+ "aperta": {
+  "aperta": "2026-11-29T11:15:28.350691+00:00",
+  "tipo": "limite",
+  "lato": "lungo",
+  "leva": 5,
+  "entrata": 58630.0,
+  "quantita": 0.036,
+  "cid": "taio1795950928350",
+  "stop": 58410.0,
+  "obiettivo": 58890.0,
+  "spostamenti": [],
+  "approccio": "Opero con la tendenza 15m e 30m solo se non è esaurita. Dopo un'estensione aspetto una 15m chiusa con volume che confermi l'inversione, poi compro con un limite il ritest sopra il minimo crescente. Stop ad almeno 1 ATR15, obiettivo prima della resis…",
+  "motivo": "Nessuna posizione; il giorno è a -20,73 e mancano 48,09. Il primo scenario lungo si è verificato. La 15m delle 11:00 ha chiuso a 58658, sopra 58650, con volume 1,86x e il 56% di acquisti. L'istogramma MACD 15m sale da 4 candele (-78 → -38) e l'RSI risale da 20 a 39. Dopo lo squeeze il ritracciament…",
+  "atr15": 201.7909,
+  "conto_prima": 891.2486157787507,
+  "margine": 425.0,
+  "giorno_prima": -20.73,
+  "mancava": 48.09,
+  "ore_a_mezzanotte": 12.7,
+  "rischio_pct": 1.08,
+  "in_attesa": true,
+  "inviato": "2026-11-29T11:15:51.320244+00:00"
+ },
  "inizio": {
   "giorno": "2026-11-25",
   "conto": 1000.0
@@ -1542,16 +1564,16 @@
  "discesa_dalle": "2026-11-29T00:00:10.324298+00:00",
  "massimo_giorno": 920.3744436997507,
  "discesa_max_giorno": 29.125827920999996,
- "ultimo_costo_massimo": 0.4989,
+ "ultimo_costo_massimo": 0.5035,
  "stat_giorno": {
-  "chiamate": 49,
-  "costo": 2.954947,
+  "chiamate": 50,
+  "costo": 3.024795,
   "esiti": {
-   "ok": 49
+   "ok": 50
   },
-  "durata_tot": 571.6,
+  "durata_tot": 590.7,
   "durata_max": 25.2,
-  "uscita_tot": 46778,
+  "uscita_tot": 48405,
   "cambi": 1
  },
  "costo_medio_ieri": 0.06647382608695651,
