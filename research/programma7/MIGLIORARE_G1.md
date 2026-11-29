@@ -534,6 +534,14 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
   11.152,23, F5 nel paper 11.277,04. **Dal 9 novembre (20 giorni) demo +4,21%, paper +6,57%** (−0,115 punti al giorno). Il paper con la
   finestra degli ordini limite più severa: G1 56 eseguiti su 59, costo 2,05 contro 1,71 tutto a mercato (G11 4,75 contro 3,04, G1N 3,21
   contro 1,78): oggi l'attesa del limite è costata più del mercato. Voce 14, settima lettura: un «sì» (HYPE −6,51%).
+* **29 novembre 2026, 04:30 UTC, voce 8 (ventiduesimo ribilancio a 1.000 USDT)** (`ops/results/0789`, `0790`): il demo decide alle
+  00:09:59, 26 secondi dopo il paper G1; 25 ordini, 0 rifiutati, 3 saltati perché non disponibili (EVAA, PIEVERSE, UAI; LIT di nuovo
+  disponibile), IRYS assente; eseguiti a limite 24, a mercato 1; 28 variazioni sotto il minimo (7,2% del conto); posizioni vere contro
+  volute: scarto 7,2%, nessuna moneta oltre il 2%. Il 28 novembre demo +3,65%, paper +2,47% (+1,18). Equity del demo 1.073,24, G1 nel
+  paper 11.437,47, F5 nel paper 11.790,90. **Dal 9 novembre (21 giorni) demo +7,84%, paper +9,29%** (−0,065 punti al giorno, ieri −0,115).
+  Paper con la finestra severa: G1 52 su 58, costo 3,01 contro 2,33 tutto a mercato (G11 1,91 contro 2,61, G1N 1,40 contro 2,44): un giorno
+  peggio del mercato, due giorni meglio. Voce 14, ottava lettura: nessun «sì». Il bot è stato riavviato il 28 novembre alle 06:33 UTC da
+  fuori da questa sessione (codice `a107ac29`, nessun file del bot diverso da quello avviato il 27): da capire chi l'ha fatto.
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,

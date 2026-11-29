@@ -1250,3 +1250,11 @@ monitor e stato lanciati a mano; battito della macchina alle 20:15. Niente di nu
 nuovo. G1: il ribilancio della mezzanotte si legge alle 04:17; il demo e il conto vero aspettano il proprietario (demo a 250, riavvio).
 Ricerca nuova: coda senza idee aperte. GitHub: ultime tre corse verdi; monitor e stato lanciati a mano; battito alle 00:18. Niente di
 nuovo capito.
+**29 novembre, 04:35 UTC, giro delle 04:17**: raccolta delle 04:18 (23 articoli nuovi, 24 fonti su 25), poi i fogli: fatti gravi (WLFI giù,
+forza 2: World Liberty vende Ether per ripagare debiti, il suo dollaro USD1 fino a 94 centesimi, accuse di frode di Justin Sun) e voce 14
+(nessun «sì»). Ribilancio della mezzanotte (`ops/results/0789`, `0790`): 25 ordini, 0 rifiutati; dal 9 novembre demo +7,84%, paper
++9,29%; il 28 novembre il demo ha fatto meglio del paper (+3,65% contro +2,47%). **Da capire**: il bot è stato riavviato il 28 novembre
+alle 06:33 UTC (registro: «Stopping», poi «Started», versione `a107ac29`) senza una richiesta di questa sessione; il codice del bot è lo
+stesso approvato il 27 (nessun file del bot cambiato fra `2e2b7dc5` e `a107ac29`), quindi nessun codice nuovo caricato. Alla stessa ora è
+partita la versione 8 del trading AI: probabilmente un riavvio fatto con la sua installazione. Controlli in avanti: niente di nuovo.
+GitHub: test in corso (una corsa in attesa annullata perché ne è arrivata una più nuova); monitor e stato lanciati a mano.
