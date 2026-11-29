@@ -1,29 +1,11 @@
 {
  "portafoglio": 901.9288933987507,
  "posizione": null,
- "ordini": [
-  {
-   "cid": "taio1795939213366",
-   "lato": "corto",
-   "quantita": 0.057,
-   "prezzo": 59400.0,
-   "leva": 5,
-   "messo_ms": 1795939243686
-  }
- ],
- "algo": [
-  {
-   "algoId": 129,
-   "cid": "tais1795939213366",
-   "tipo": "STOP_MARKET",
-   "prezzo": 59500.0,
-   "lato": "corto",
-   "messo_ms": 1795939244627
-  }
- ],
+ "ordini": [],
+ "algo": [],
  "leva": 5,
- "ultimo_minuto_ms": 1795940460000,
- "ultimo_funding_ms": 1795940508917,
+ "ultimo_minuto_ms": 1795941060000,
+ "ultimo_funding_ms": 1795941101453,
  "movimenti": [
   {
    "ora_ms": 1795592831364,
