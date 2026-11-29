@@ -1276,3 +1276,6 @@ stato lanciati a mano; battito della macchina alle 11:26. Niente di nuovo capito
 nuovo. G1: aspetta il sì del proprietario ai 1.000 USDT. Ricerca nuova: coda senza idee aperte. GitHub: ultime tre corse verdi; monitor e
 stato lanciati a mano; battito della macchina alle 15:29. Niente di nuovo capito. Domani, lunedì 30: confronto settimanale e allocatore
 con il modello più potente (prima dei soldi veri), giudice delle balene alle 04:17, prova in avanti delle notizie, riepilogo al proprietario.
+**29 novembre, 20:25 UTC, giro delle 20:17**: raccolta delle 20:20 (46 articoli nuovi, 25 fonti su 25); controlli in avanti: niente di
+nuovo. G1: aspetta il sì del proprietario ai 1.000 USDT. Ricerca nuova: coda senza idee aperte. GitHub: ultime tre corse verdi; monitor e
+stato lanciati a mano; battito della macchina alle 19:31. Niente di nuovo capito.
