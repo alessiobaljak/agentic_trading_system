@@ -1189,7 +1189,6 @@
   }
  ],
  "note": [
-  "28/11 13:00 . Corto 0,05 BTC a 59245, eseguito dalla 5m delle 12:55. Quella candela ha toccato 59257 ed è stata respinta: ha chiuso a 59177 con il 38% di acquisti. Ora sono a +0,5 R potenziale e il mark è 59177. I massimi 5m continuano a scendere (59377, 59350, 59337, 59331, 59299, 59268, 59257) e il prezzo sta sotto EMA9 ed EMA21 5m (59211 e 59234). Le 15m chiudono al 39-40% di acquisti, sotto EMA21 15m (59378). Il 30m è sotto tutte le EMA, con RSI 31. Il rischio è il doppio minimo 59020-59052 con il MACD 15m vicino all'incrocio: per questo l'obiettivo resta a 59060, prima di quella zona. Lo stop a 59345 sta sopra i massimi 59331-59337 e lontano da 59300, dove gli stop vengono cacciati, quindi non lo…",
   "28/11 13:15 . Tengo il corto da 0,05 BTC a 59245, con stop a 59345 e obiettivo a 59060. Il mark è 59205, quindi sono circa in pareggio netto. I massimi 5m restano bassi (59257, 59254, 59223, 59244) sotto EMA21 5m (59228) ed EMA50 (59320). I minimi però sono piatti intorno a 59160-59166: è una base che il prezzo non ha ancora rotto. La 15m delle 13:00 chiude al 46% di acquisti con volume 0,45x. L'istogramma MACD 15m è appena diventato positivo (+3,2): è il rischio principale, insieme al doppio minimo 59020-59052. Il 30m resta sotto tutte le EMA, con l'istogramma negativo, e l'RSI è a 31. Dalle 13 UTC inizia la fascia più ampia, quindi la base 59160 può rompersi. Non stringo lo stop su 59260-59300, dove…",
   "28/11 13:30 . Tengo il corto da 0,05 BTC a 59245. Il mark è 59197, cioè il pareggio netto. La 15m delle 13:15 ha bucato la base 59160 fino a 59105, ma ha chiuso a 59197 con una lunga ombra inferiore e il 39% di acquisti. È un rifiuto parziale. L'istogramma MACD 15m cresce (+6,7) e il doppio minimo 59020-59052 è vicino: sono i rischi. A favore restano i massimi 5m in discesa (59299, 59268, 59257, 59254, 59244, 59214), il prezzo sotto EMA21 15m (59347) e il 30m sotto tutte le EMA, con MACD negativo. Abbasso lo stop a 59310, sopra il massimo più basso 59299 delle 12:30 e lontano dal tondo 59300. Il rischio scende da circa -7,4 a circa -5,6. L'obiettivo resta a 59060, prima del doppio minimo. Se una 15m ch…",
   "28/11 13:32 nessuna posizione; giorno a -22,80, mancano 51,07; restano circa 6 chiamate. Il corto è uscito a 59310: la 5m in corso ha fatto un picco a 59342 con il 72% di acquisti ed è già tornata a 59252, con il mark a 59252. Il quadro è misto. Il 15m ha un martello a 59105, il MACD in crescita (+6,7) e un doppio/triplo minimo 59020-59105. Il 30m resta sotto tutte le EMA (EMA21 59524) con istogramma negativo ma in miglioramento (-25). La candela è aperta da 2 minuti e fa uno sweep sopra 59331-59337, quindi non metto limiti (errore #24). Aspetto la chiusura 15m delle 13:45. Se chiude sopra 59350 con acquisti, valuto un lungo sul ritest con stop sotto 59160. Se il picco viene respinto e chiude sotto 592…",
@@ -1198,14 +1197,15 @@
   "28/11 14:15 . Tengo il corto da 0,03 BTC a 59040, con stop a 59250 e obiettivo a 58770. Il mark è 59152, cioè -0,5 R. Il ritest della zona rotta 59020-59108 continua, ma con volume in calo (0,47-0,53x): la 5m delle 14:05 ha chiuso al 39% di acquisti e quella delle 14:10 al 45%. Il 5m è tornato su EMA21 (59141) e l'istogramma MACD è appena diventato positivo: è il rischio. Sopra ci sono EMA50 5m (59237) ed EMA21 15m (59280); lo stop a 59250 sta in mezzo. Il 15m resta sotto EMA21, con il massimo più basso a 59153. Il 30m è sotto tutte le EMA, con il MACD sotto il segnale. Per la lezione #27 non stringo lo stop prima di +1 R. Resta 1 chiamata, poi stop e obiettivo restano sul conto. L'obiettivo del giorno…",
   "28/11 14:24 Ultima chiamata del giorno. Il giorno è a -30,52 e mancano 58,79, cioè il 6,4% del conto. Per arrivarci servirebbe una posizione enorme, lasciata senza gestione per quasi 10 ore. Il quadro è misto. Il 5m rimbalza dal minimo 58900 e ha l'istogramma MACD positivo. Il 15m ha l'istogramma che torna positivo, ma il prezzo sta ancora sotto EMA21 (59280). Il 30m è sotto EMA21 (59483) con il MACD negativo. Il prezzo sta in mezzo al range 58900-59377. Un lungo qui compra sotto la resistenza del 30m. Un corto ripete l'errore di oggi, cioè vendere il fondo di un range vicino al minimo di ieri. Nessun vantaggio chiaro, e un'operazione senza gestione per ore aggiungerebbe solo rischio e spese. Aspetto e…",
   "29/11 00:00 di domenica, nuovo giorno: conto 911,98, obiettivo 27,36. Nessuna posizione. Dalle 19:00 il prezzo è in un range stretto fra 59121 e 59434 con volume basso (0,4-0,7x), come nel fine settimana. Le EMA 15m sono piatte e attaccate (59331/59337), con RSI a 51. Il 30m sta fra EMA9 ed EMA21 (59339/59368), sotto EMA50 (59579), con il MACD che risale verso il segnale ma senza una direzione. La fascia 00-07 di domenica di solito ha un'ampiezza bassa. Non c'è una tendenza attiva: per il mio approccio e per la lezione #28 non vendo e non compro dentro il range. La 15m è appena aperta, quindi niente limiti. Aspetto la rottura: una 15m chiusa sopra 59440 con acquisti e volume per un lungo sul ritest, op…",
-  "29/11 00:15 nessuna posizione; giorno a 0, mancano 27,36. La 15m delle 00:00 chiude a 59259, sul minimo, con il 30% di acquisti ma volume basso (0,66x). È sotto EMA9 ed EMA21 15m, che sono piatte (59322/59325). Il MACD 5m scende, con RSI 38. Il prezzo resta però dentro il range serale 59121-59434, a metà fra la base 59121-59150 e il tetto 59420-59434. Il 30m è laterale, sotto EMA50 (59579), con l'istogramma positivo. Non c'è una tendenza attiva. Vendere qui vorrebbe dire vendere dentro il range, a 130 punti dalla base: è l'errore di ieri. Aspetto una 15m chiusa sotto 59120 con volume per un corto sul ritest, oppure sopra 59440 per un lungo."
+  "29/11 00:15 nessuna posizione; giorno a 0, mancano 27,36. La 15m delle 00:00 chiude a 59259, sul minimo, con il 30% di acquisti ma volume basso (0,66x). È sotto EMA9 ed EMA21 15m, che sono piatte (59322/59325). Il MACD 5m scende, con RSI 38. Il prezzo resta però dentro il range serale 59121-59434, a metà fra la base 59121-59150 e il tetto 59420-59434. Il 30m è laterale, sotto EMA50 (59579), con l'istogramma positivo. Non c'è una tendenza attiva. Vendere qui vorrebbe dire vendere dentro il range, a 130 punti dalla base: è l'errore di ieri. Aspetto una 15m chiusa sotto 59120 con volume per un corto sul ritest, oppure sopra 59440 per un lungo.",
+  "29/11 00:30 Nessuna posizione; giorno a 0, mancano 27,36. La 15m delle 00:15 è scesa a 59156 con volume 1,79x e il 41% di acquisti, ma ha chiuso a 59178, sopra la base serale 59121-59150. La rottura non c'è. Il 5m è sotto tutte le EMA, con RSI 30 e il MACD in calo, ma sta già sulla banda inferiore di Bollinger. Il 15m ha l'istogramma appena negativo, RSI 38. Il 30m è laterale, sotto EMA50. Vendere qui significa vendere a 30-50 punti dalla base del range, cioè l'errore di ieri. Aspetto una 15m chiusa sotto 59120 con volume per un corto sul ritest. Oppure un recupero sopra 59440 per un lungo. La candela è appena aperta, quindi niente limiti."
  ],
  "estraneo": null,
  "giorno": "2026-11-29",
  "conto_mezzanotte": 911.9775154387507,
  "fermo_fino": null,
  "esaurito": false,
- "ultima": "2026-11-29T00:15:29.869369+00:00",
+ "ultima": "2026-11-29T00:30:15.114803+00:00",
  "ultimo_scarto": null,
  "cambi_approccio": 18,
  "approccio": "Opero solo quando il 15m e il 30m hanno una tendenza attiva, non esaurita. In un range aspetto una rottura confermata da una 15m chiusa con volume, poi entro con un limite sul ritest, con lo stop oltre la struttura.",
@@ -1445,16 +1445,16 @@
  "discesa_dalle": "2026-11-29T00:00:10.324298+00:00",
  "massimo_giorno": 911.9775154387507,
  "discesa_max_giorno": 0.0,
- "ultimo_costo_massimo": 0.5021,
+ "ultimo_costo_massimo": 0.5019,
  "stat_giorno": {
-  "chiamate": 2,
-  "costo": 0.174848,
+  "chiamate": 3,
+  "costo": 0.222612,
   "esiti": {
-   "ok": 2
+   "ok": 3
   },
-  "durata_tot": 15.4,
+  "durata_tot": 22.0,
   "durata_max": 8.6,
-  "uscita_tot": 1061
+  "uscita_tot": 1576
  },
  "costo_medio_ieri": 0.06647382608695651,
  "prezzo_inizio_giorno": 59331.26881884,
