@@ -1269,3 +1269,6 @@ nuovo; GitHub verde, monitor e stato lanciati a mano. Il cercatore di idee ha gu
 le chiusure dei perpetui, i deflussi dei fondi quotati, la paura al minimo): sono già nelle prove 165, 99, 125, 47, 155, 44, 100 e 130,
 oppure sono un caso solo, scelto con il senno di poi. Nessuna idea nuova. G1: aspetta il sì del proprietario ai 1.000 USDT. Niente di
 nuovo capito: la ricerca nuova, con i dati che abbiamo, ha toccato il fondo per il terzo giorno di fila.
+**29 novembre, 12:25 UTC, giro delle 12:17**: raccolta delle 12:18 (44 articoli nuovi, 24 fonti su 25); controlli in avanti: niente di
+nuovo. G1: aspetta il sì del proprietario ai 1.000 USDT. Ricerca nuova: coda senza idee aperte. GitHub: ultime tre corse verdi; monitor e
+stato lanciati a mano; battito della macchina alle 11:26. Niente di nuovo capito.
