@@ -196,3 +196,11 @@ file delle prove; la riga nel registro la scrive la sessione principale.
   (2) i prezzi dei mercati di previsione dentro lo stesso file (id con «#», prezzi come 0,11/0,89) sono dati nuovi ma partono dal 27 novembre e sono pochi eventi
   indipendenti (stesso limite di Polymarket, 26 novembre); (3) il funding vero dell'interfaccia di Binance (`funding_api.py`) è una correzione del dato di G1, non
   un segnale; (4) i fogli dei fatti gravi sono già la misura in avanti di `FATTI_GRAVI.md`. Nessuna riga di registro.
+
+- 29 novembre 2026 (giro delle 08:17, angolo: i fatti visti in avanti degli ultimi giorni): **nessuna idea con un perché forte, nessuna regola scritta** (esito valido).
+  Controllato con `--cerca` (depeg, USD1, WLFI, contagio, delist, sentiment = 0; stablecoin, ETF, paura = già coperti) e con la coda: (1) il crollo di WLFI
+  con USD1 fuori aggancio: un solo evento, i fuori aggancio delle stablecoin grandi (USDC 2023, USDe ottobre 2025) sono pochi e ognuno con una causa diversa:
+  non arrivano a t da 3, e la regola sarebbe scelta guardando l'evento di ieri; (2) le chiusure dei perpetui di Binance per i progetti in crisi: è la prova 165
+  (PC, prevedere le chiusure: no) e le rimozioni sono già una prova a eventi; (3) i deflussi record dei fondi quotati: prove 99 (flussi IBIT, no e al contrario)
+  e idea 63; (4) la paura al minimo: prove 125 (indice di paura e avidità) e 47 (opzioni), 155 (freno DVOL); (5) le stablecoin in entrata o in uscita: prove 44, 100,
+  130. Nessuna riga di registro.
