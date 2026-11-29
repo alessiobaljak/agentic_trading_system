@@ -1410,7 +1410,7 @@
  "conto_mezzanotte": 911.9775154387507,
  "fermo_fino": null,
  "esaurito": false,
- "ultima": "2026-11-29T22:30:19.997695+00:00",
+ "ultima": "2026-11-29T22:45:29.825738+00:00",
  "ultimo_scarto": null,
  "cambi_approccio": 20,
  "approccio": "Opero solo se MACD 15m, MACD 30m e posizione rispetto all'EMA50 15m concordano. Non inseguo: compro con un limite il ritest del livello rotto. Stop ad almeno 1 ATR15, obiettivo prima della resistenza.",
@@ -1692,7 +1692,7 @@
  "discesa_dalle": "2026-11-29T00:00:10.324298+00:00",
  "massimo_giorno": 920.3744436997507,
  "discesa_max_giorno": 42.795850190879946,
- "ultimo_costo_massimo": 0.4977,
+ "ultimo_costo_massimo": 0.4976,
  "stat_giorno": {
   "chiamate": 74,
   "costo": 4.542239,
