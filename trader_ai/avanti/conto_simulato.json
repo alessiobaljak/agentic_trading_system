@@ -17,25 +17,25 @@
  "ordini": [],
  "algo": [
   {
-   "algoId": 140,
-   "cid": "tais1795968915260",
+   "algoId": 142,
+   "cid": "tais1795969801136",
    "tipo": "STOP_MARKET",
-   "prezzo": 59530.0,
+   "prezzo": 59760.0,
    "lato": "lungo",
-   "messo_ms": 1795968937189
+   "messo_ms": 1795969821764
   },
   {
-   "algoId": 141,
-   "cid": "tait1795968915260",
+   "algoId": 143,
+   "cid": "tait1795969801136",
    "tipo": "TAKE_PROFIT_MARKET",
    "prezzo": 60140.0,
    "lato": "lungo",
-   "messo_ms": 1795968938517
+   "messo_ms": 1795969823025
   }
  ],
  "leva": 5,
- "ultimo_minuto_ms": 1795969320000,
- "ultimo_funding_ms": 1795969320507,
+ "ultimo_minuto_ms": 1795969860000,
+ "ultimo_funding_ms": 1795969917291,
  "movimenti": [
   {
    "ora_ms": 1795592831364,
@@ -685,7 +685,7 @@
    "funding_ms": 1795968000002
   }
  ],
- "prossimo_id": 142,
+ "prossimo_id": 144,
  "chiuse": [
   {
    "lato": "lungo",
