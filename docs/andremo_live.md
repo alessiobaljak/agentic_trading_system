@@ -1246,3 +1246,7 @@ senza idee aperte. GitHub: ultime tre corse verdi; monitor e stato lanciati a ma
 **28 novembre, 20:25 UTC, giro delle 20:17**: raccolta delle 20:18 (26 articoli nuovi, 24 fonti su 25); controlli in avanti: niente di
 nuovo. G1: in attesa del proprietario (demo a 250 USDT, riavvio). Ricerca nuova: coda senza idee aperte. GitHub: ultime tre corse verdi;
 monitor e stato lanciati a mano; battito della macchina alle 20:15. Niente di nuovo capito.
+**29 novembre, 00:25 UTC, giro delle 00:17**: raccolta delle 00:18 (30 articoli nuovi, 24 fonti su 25); controlli in avanti: niente di
+nuovo. G1: il ribilancio della mezzanotte si legge alle 04:17; il demo e il conto vero aspettano il proprietario (demo a 250, riavvio).
+Ricerca nuova: coda senza idee aperte. GitHub: ultime tre corse verdi; monitor e stato lanciati a mano; battito alle 00:18. Niente di
+nuovo capito.
