@@ -1258,3 +1258,9 @@ alle 06:33 UTC (registro: «Stopping», poi «Started», versione `a107ac29`) se
 stesso approvato il 27 (nessun file del bot cambiato fra `2e2b7dc5` e `a107ac29`), quindi nessun codice nuovo caricato. Alla stessa ora è
 partita la versione 8 del trading AI: probabilmente un riavvio fatto con la sua installazione. Controlli in avanti: niente di nuovo.
 GitHub: test in corso (una corsa in attesa annullata perché ne è arrivata una più nuova); monitor e stato lanciati a mano.
+**29 novembre, 06:00 UTC, le chiavi del conto vero**: alla domanda del proprietario («la chiave di Binance future era già presente nella
+macchina o in GitHub secrets?») la risposta «stato» 0791 dice: **presenti** nel file dell'ambiente della macchina (`BINANCE_API_KEY` e
+`BINANCE_API_SECRET`, solo la presenza, mai il valore; riga nuova dello stato, commit con APPROVE di live-path-reviewer). Su GitHub nessun
+flusso usa chiavi di Binance (i segreti nominati nei flussi sono Firebase, Telegram, Anthropic, Alpaca e altri servizi di dati). Non si sa
+se le chiavi valgono, di quale conto sono né quali permessi hanno: va controllato su Binance dal proprietario (niente prelievi, solo
+l'indirizzo della macchina).
