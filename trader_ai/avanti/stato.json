@@ -1381,8 +1381,13 @@
   "mancava": 47.69,
   "ore_a_mezzanotte": 9.3,
   "rischio_pct": 1.29,
-  "in_attesa": true,
-  "inviato": "2026-11-29T14:41:48.739509+00:00"
+  "in_attesa": false,
+  "inviato": "2026-11-29T14:41:48.739509+00:00",
+  "eseguita": "2026-11-29T15:06:00+00:00",
+  "stop_iniziale": 59530.0,
+  "obiettivo_iniziale": 60200.0,
+  "spese_entrata": 0.406776,
+  "R": 11.4811
  },
  "inizio": {
   "giorno": "2026-11-25",
