@@ -1,41 +1,29 @@
 {
- "portafoglio": 880.7276172097507,
- "posizione": {
-  "lato": "lungo",
-  "quantita": 0.03,
-  "entrata": 59580.0,
-  "leva": 5,
-  "margine": 357.47999999999996,
-  "liquidazione": 47961.9,
-  "aperta_ms": 1795961640000,
-  "da_limite": true,
-  "cid": "taio1795960826213",
-  "spese_entrata": 0.35747999999999996,
-  "spese": 0.35747999999999996,
-  "funding": 0.0
- },
- "ordini": [],
+ "portafoglio": 891.6480671797508,
+ "posizione": null,
+ "ordini": [
+  {
+   "cid": "taio1795963289784",
+   "lato": "lungo",
+   "quantita": 0.034,
+   "prezzo": 59820.0,
+   "leva": 5,
+   "messo_ms": 1795963309720
+  }
+ ],
  "algo": [
   {
-   "algoId": 136,
-   "cid": "tais1795960826213",
+   "algoId": 138,
+   "cid": "tais1795963289784",
    "tipo": "STOP_MARKET",
-   "prezzo": 59280.0,
+   "prezzo": 59530.0,
    "lato": "lungo",
-   "messo_ms": 1795960853178
-  },
-  {
-   "algoId": 137,
-   "cid": "tait1795961730342",
-   "tipo": "TAKE_PROFIT_MARKET",
-   "prezzo": 59980.0,
-   "lato": "lungo",
-   "messo_ms": 1795961734512
+   "messo_ms": 1795963310699
   }
  ],
  "leva": 5,
- "ultimo_minuto_ms": 1795962660000,
- "ultimo_funding_ms": 1795962713755,
+ "ultimo_minuto_ms": 1795963260000,
+ "ultimo_funding_ms": 1795963310383,
  "movimenti": [
   {
    "ora_ms": 1795592831364,
@@ -657,21 +645,23 @@
    "cosa": "commissione",
    "importo": -0.35748,
    "come": "limite eseguito"
+  },
+  {
+   "ora_ms": 1795963290424,
+   "cosa": "risultato",
+   "importo": 11.82006,
+   "prezzo": 59974.002,
+   "come": "obiettivo"
+  },
+  {
+   "ora_ms": 1795963290424,
+   "cosa": "commissione",
+   "importo": -0.89961,
+   "come": "obiettivo"
   }
  ],
- "prossimo_id": 138,
+ "prossimo_id": 139,
  "chiuse": [
-  {
-   "lato": "lungo",
-   "quantita": 0.03,
-   "entrata": 60620.0,
-   "leva": 5,
-   "margine": 363.71999999999997,
-   "liquidazione": 48799.100000000006,
-   "aperta_ms": 1795653660000,
-   "da_limite": true,
-   "chiusa_ms": 1795654140000
-  },
   {
    "lato": "lungo",
    "quantita": 0.026,
@@ -999,6 +989,24 @@
    "uscita": 59210.9205,
    "come": "stop",
    "chiusa_ms": 1795958520000
+  },
+  {
+   "lato": "lungo",
+   "quantita": 0.03,
+   "entrata": 59580.0,
+   "leva": 5,
+   "margine": 357.47999999999996,
+   "liquidazione": 47961.9,
+   "aperta_ms": 1795961640000,
+   "da_limite": true,
+   "cid": "taio1795960826213",
+   "spese_entrata": 0.35747999999999996,
+   "spese": 1.2570900299999999,
+   "funding": 0.0,
+   "risultato_prezzo": 11.820060000000012,
+   "uscita": 59974.002,
+   "come": "obiettivo",
+   "chiusa_ms": 1795963200000
   }
  ],
  "funding_applicati": [
