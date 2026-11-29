@@ -886,6 +886,26 @@ def righe_ultimo_ribilancio_vero(fb, strategia: str) -> list:
     return righe
 
 
+def riga_chiave_conto_vero(cfg=None) -> str:
+    """Se le chiavi del conto vero (`BINANCE_API_KEY`, `BINANCE_API_SECRET`, `bot/portafoglio/conto_vero.py:117`) sono nell'ambiente
+    del bot: solo «presenti» o «assenti», mai il valore né la lunghezza (29 novembre 2026, domanda del proprietario). Non chiama
+    Binance: dice solo se ci sono, non se valgono né quali permessi hanno; legge il file dell'ambiente della macchina, non il bot che
+    gira (chiavi aggiunte dopo l'ultimo riavvio il bot non le ha ancora, C277). Su GitHub non si legge (C276: sarebbe l'ambiente di
+    GitHub, dove le chiavi di Binance non ci sono)."""
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        return "- chiavi del conto vero: non lette qui (lo stato lo fa GitHub): sono nella risposta «stato» della macchina"
+    cfg = settings if cfg is None else cfg
+    chiave = bool(str(getattr(cfg, "BINANCE_API_KEY", "") or "").strip())
+    segreto = bool(str(getattr(cfg, "BINANCE_API_SECRET", "") or "").strip())
+    if chiave and segreto:
+        stato = "**presenti** (solo la presenza: non dice se valgono né quali permessi hanno)"
+    elif chiave or segreto:
+        stato = f"**incomplete** (c'è solo {'la chiave' if chiave else 'il segreto'})"
+    else:
+        stato = "**assenti**"
+    return f"- chiavi del conto vero nell'ambiente del bot (`BINANCE_API_KEY`, `BINANCE_API_SECRET`): {stato}"
+
+
 def sezione_conto_vero(fb) -> list:
     """Le righe del conto vero di Binance (RTDB /conto_vero, `bot/portafoglio/conto_vero.py`, nasce spento): spento e perché,
     oppure acceso con equity, il capitale della fase (dal saldo USDT letto da Binance, dal 28 novembre 2026), stop sul conto, fermo,
@@ -904,11 +924,17 @@ def sezione_conto_vero(fb) -> list:
         return [f"- **ALLARME** {tipo.replace('_', ' ')} ({_ts(a.get('ora'))}): {a.get('testo')}"
                 for tipo, a in (sorted(allarmi.items()) if isinstance(allarmi, dict) else []) if isinstance(a, dict) and a.get("testo")]
 
+    def _chiavi() -> str:
+        try:
+            return riga_chiave_conto_vero()
+        except Exception as exc:  # noqa: BLE001  (un dato rotto non ferma lo stato)
+            return f"- chiavi del conto vero: non lette ({type(exc).__name__})"
+
     st = fb.get_rtdb("/conto_vero/stato") or {}
     st = st if isinstance(st, dict) else {}
     if not st:
         # problema 73 (revisione dell'8 novembre 2026): gli allarmi si vedono anche senza stato (la creazione non riuscita)
-        return titolo + ["- spento: nessuno stato scritto (il bot non lo ha ancora fatto girare)"] + allarmi_per_tipo() + [""]
+        return titolo + ["- spento: nessuno stato scritto (il bot non lo ha ancora fatto girare)"] + allarmi_per_tipo() + [_chiavi()] + [""]
     righe = titolo + [f"- stato: **{st.get('stato', '—')}** ({_ts(st.get('aggiornato'))})"]
     if st.get("equity") is not None:
         righe.append(f"- equity: **${float(st['equity']):,.2f}** su ${float(st.get('capitale_iniziale') or 0):,.2f} "
@@ -936,7 +962,7 @@ def sezione_conto_vero(fb) -> list:
     err = fb.get_rtdb("/conto_vero/errore")
     if isinstance(err, dict) and err:
         righe.append(f"- ultimo errore ({_ts(err.get('ora'))}): `{str(err.get('testo', ''))[:200]}`")
-    return righe + [""]
+    return righe + [_chiavi()] + [""]
 
 
 def confronto_giorni(demo: dict, paper: dict, eventi: dict | None = None) -> list:

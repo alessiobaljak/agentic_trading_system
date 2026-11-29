@@ -606,3 +606,51 @@ def test_il_titolo_del_conto_vero_legge_la_strategia_del_processo(monkeypatch):
     for fb in ({**stato, "/conto_vero/avvio": {**avvio, "strategia": "F5"}}, stato, {**stato, "/conto_vero/avvio": "rotto"}):
         righe = ss.sezione_conto_vero(_FbSemplice(fb))
         assert righe[0].startswith("## F5 sul conto vero") and righe[1].startswith("- stato: ")
+
+
+# 29 novembre 2026: lo stato dice solo se le chiavi del conto vero ci sono, mai il valore
+class _Cfg:
+    def __init__(self, k, s):
+        self.BINANCE_API_KEY, self.BINANCE_API_SECRET = k, s
+
+
+def test_riga_chiave_conto_vero_dice_solo_presenti_o_assenti(monkeypatch):
+    from scripts import state_snapshot as ss
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)      # C279: su GitHub la variabile c'è sempre
+    segreto = "abcDEF123segretissimo"
+    r = ss.riga_chiave_conto_vero(_Cfg(segreto, segreto + "x"))
+    assert "presenti" in r and segreto not in r and str(len(segreto)) not in r
+    assert "assenti" in ss.riga_chiave_conto_vero(_Cfg("", "  "))
+    r = ss.riga_chiave_conto_vero(_Cfg(segreto, ""))
+    assert "incomplete" in r and "la chiave" in r and segreto not in r
+
+
+def test_riga_chiave_conto_vero_su_github_non_si_legge(monkeypatch):
+    from scripts import state_snapshot as ss
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    r = ss.riga_chiave_conto_vero(_Cfg("abc", "def"))
+    assert "non lette qui" in r and "presenti" not in r and "assenti" not in r
+
+
+def test_la_riga_delle_chiavi_e_in_fondo_alla_sezione_del_conto_vero_anche_con_un_errore(monkeypatch):
+    from scripts import state_snapshot as ss
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+
+    class _Fb:
+        def __init__(self, stato):
+            self.stato = stato
+
+        def get_rtdb(self, percorso):
+            return self.stato if percorso == "/conto_vero/stato" else None
+
+    monkeypatch.setattr(ss, "riga_chiave_conto_vero", lambda cfg=None: "- chiavi del conto vero ...: **presenti** (prova)")
+    for stato in ({}, {"stato": "spento", "aggiornato": 0}):
+        righe = ss.sezione_conto_vero(_Fb(stato))
+        assert righe[-2] == "- chiavi del conto vero ...: **presenti** (prova)" and righe[-1] == ""
+
+    def rotta(cfg=None):
+        raise ValueError("abcDEF123segretissimo")
+    monkeypatch.setattr(ss, "riga_chiave_conto_vero", rotta)
+    righe = ss.sezione_conto_vero(_Fb({}))
+    assert righe[-2] == "- chiavi del conto vero: non lette (ValueError)" and "segretissimo" not in " ".join(righe)
+

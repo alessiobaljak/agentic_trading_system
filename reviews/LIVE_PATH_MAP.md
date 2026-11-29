@@ -48,7 +48,7 @@ scaricamenti dei paper (alla mezzanotte minuti); ogni chiamata a Firebase può d
   host (`:116-120`); chiavi `BINANCE_DEMO_API_KEY`, `BINANCE_DEMO_API_SECRET` o il file `BINANCE_DEMO_PRIVATE_KEY_PATH` (`:390-397`,
   `:655-660`); firma HMAC, Ed25519 o RSA (`:373-388`).
 - Chiavi del conto vero: `BINANCE_API_KEY`, `BINANCE_API_SECRET` (`config.py:108-109`, nell'ambiente del processo con `load_dotenv`);
-  **non limitate all'indirizzo della macchina** (proprietario, 7 nov); prelievo non detto. Nel codice committato nessuno le usa per ordini.
+  **non limitate all'indirizzo della macchina** (proprietario, 7 nov); prelievo non detto. Nel codice committato nessuno le usa per ordini. 29 nov (non committato): lo «stato» dice solo se ci sono (`state_snapshot.py:889-902`; C276).
 
 ## 4. Limiti fissi (`bot/risk/hard_limits.py`, invariati l'8 nov; righe corrette di uno rispetto alle versioni prima)
 
