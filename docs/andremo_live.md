@@ -1272,3 +1272,7 @@ nuovo capito: la ricerca nuova, con i dati che abbiamo, ha toccato il fondo per 
 **29 novembre, 12:25 UTC, giro delle 12:17**: raccolta delle 12:18 (44 articoli nuovi, 24 fonti su 25); controlli in avanti: niente di
 nuovo. G1: aspetta il sì del proprietario ai 1.000 USDT. Ricerca nuova: coda senza idee aperte. GitHub: ultime tre corse verdi; monitor e
 stato lanciati a mano; battito della macchina alle 11:26. Niente di nuovo capito.
+**29 novembre, 16:25 UTC, giro delle 16:17**: raccolta delle 16:18 (51 articoli nuovi, 25 fonti su 25); controlli in avanti: niente di
+nuovo. G1: aspetta il sì del proprietario ai 1.000 USDT. Ricerca nuova: coda senza idee aperte. GitHub: ultime tre corse verdi; monitor e
+stato lanciati a mano; battito della macchina alle 15:29. Niente di nuovo capito. Domani, lunedì 30: confronto settimanale e allocatore
+con il modello più potente (prima dei soldi veri), giudice delle balene alle 04:17, prova in avanti delle notizie, riepilogo al proprietario.
