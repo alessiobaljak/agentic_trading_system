@@ -1,41 +1,11 @@
 {
- "portafoglio": 891.0993880762228,
- "posizione": {
-  "lato": "lungo",
-  "quantita": 0.034,
-  "entrata": 59820.0,
-  "leva": 5,
-  "margine": 406.776,
-  "liquidazione": 48155.100000000006,
-  "aperta_ms": 1795964760000,
-  "da_limite": true,
-  "cid": "taio1795963289784",
-  "spese_entrata": 0.406776,
-  "spese": 0.406776,
-  "funding": -0.141903103528
- },
+ "portafoglio": 901.7074611219928,
+ "posizione": null,
  "ordini": [],
- "algo": [
-  {
-   "algoId": 142,
-   "cid": "tais1795969801136",
-   "tipo": "STOP_MARKET",
-   "prezzo": 59760.0,
-   "lato": "lungo",
-   "messo_ms": 1795969821764
-  },
-  {
-   "algoId": 143,
-   "cid": "tait1795969801136",
-   "tipo": "TAKE_PROFIT_MARKET",
-   "prezzo": 60140.0,
-   "lato": "lungo",
-   "messo_ms": 1795969823025
-  }
- ],
+ "algo": [],
  "leva": 5,
- "ultimo_minuto_ms": 1795972260000,
- "ultimo_funding_ms": 1795972291391,
+ "ultimo_minuto_ms": 1795972860000,
+ "ultimo_funding_ms": 1795972894127,
  "movimenti": [
   {
    "ora_ms": 1795592831364,
@@ -683,21 +653,23 @@
    "importo": -0.141903,
    "tasso": 6.961e-05,
    "funding_ms": 1795968000002
+  },
+  {
+   "ora_ms": 1795972452462,
+   "cosa": "risultato",
+   "importo": 11.630828,
+   "prezzo": 60162.08319,
+   "come": "obiettivo"
+  },
+  {
+   "ora_ms": 1795972452462,
+   "cosa": "commissione",
+   "importo": -1.022755,
+   "come": "obiettivo"
   }
  ],
  "prossimo_id": 144,
  "chiuse": [
-  {
-   "lato": "lungo",
-   "quantita": 0.026,
-   "entrata": 60670.0,
-   "leva": 5,
-   "margine": 315.484,
-   "liquidazione": 48839.350000000006,
-   "aperta_ms": 1795656840000,
-   "da_limite": true,
-   "chiusa_ms": 1795661520000
-  },
   {
    "lato": "lungo",
    "quantita": 0.029,
@@ -1032,6 +1004,24 @@
    "uscita": 59974.002,
    "come": "obiettivo",
    "chiusa_ms": 1795963200000
+  },
+  {
+   "lato": "lungo",
+   "quantita": 0.034,
+   "entrata": 59820.0,
+   "leva": 5,
+   "margine": 406.776,
+   "liquidazione": 48155.100000000006,
+   "aperta_ms": 1795964760000,
+   "da_limite": true,
+   "cid": "taio1795963289784",
+   "spese_entrata": 0.406776,
+   "spese": 1.4295314142300002,
+   "funding": -0.141903103528,
+   "risultato_prezzo": 11.630828459999918,
+   "uscita": 60162.08319,
+   "come": "obiettivo",
+   "chiusa_ms": 1795972380000
   }
  ],
  "funding_applicati": [

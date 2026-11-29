@@ -1338,6 +1338,59 @@
    "r": 1.01,
    "favore_r": 1.25,
    "contro_r": 0.13
+  },
+  {
+   "n": 33,
+   "aperta": "2026-11-29T14:41:29.784103+00:00",
+   "tipo": "limite",
+   "eseguita": "2026-11-29T15:06:00+00:00",
+   "chiusa": "2026-11-29T17:13:00+00:00",
+   "lato": "lungo",
+   "leva": 5,
+   "quantita": 0.034,
+   "entrata": 59820.0,
+   "uscita": 60162.08319,
+   "uscita_stimata": false,
+   "come": "obiettivo",
+   "stop_iniziale": 59530.0,
+   "obiettivo_iniziale": 60200.0,
+   "spostamenti": [
+    {
+     "ora": "2026-11-29T16:15:15.260006+00:00",
+     "campo": "obiettivo",
+     "da": 60200.0,
+     "a": 60140.0,
+     "prima_dell_esecuzione": false
+    },
+    {
+     "ora": "2026-11-29T16:30:01.136025+00:00",
+     "campo": "stop",
+     "da": 59530.0,
+     "a": 59760.0,
+     "prima_dell_esecuzione": false
+    }
+   ],
+   "atr15": 285.2702,
+   "motivo": "Nessuna posizione. Il giorno è a -20,33 e mancano 47,69. Il prezzo è a 60000, a 89 punti dal massimo del giorno 60089 e sotto il massimo di ieri 60243. Il momento è tutto al rialzo. L'istogramma MACD 15m è a 115 e quello 30m sale a 108. Il prezzo sta sopra l'EMA50 15m 59143 e 30m 59285, e l'istogra…",
+   "approccio": "Opero solo se il MACD 15m e 30m e la posizione rispetto all'EMA50 15m concordano. Dopo una candela verticale non inseguo: compro con un limite il ritest del livello rotto. Stop ad almeno 1 ATR15, obiettivo prima della resistenza.",
+   "margine": 410.0,
+   "giorno_prima": -20.33,
+   "mancava": 47.69,
+   "ore_a_mezzanotte": 9.3,
+   "rischio_pct": 1.29,
+   "nota": null,
+   "inviato": "2026-11-29T14:41:48.739509+00:00",
+   "cid": "taio1795963289784",
+   "come_stimato": false,
+   "spese_entrata": 0.406776,
+   "spese": 1.429531,
+   "funding": -0.141903,
+   "risultato_prezzo": 11.630828,
+   "risultato": 10.06,
+   "R": 11.4811,
+   "r": 0.88,
+   "favore_r": 1.13,
+   "contro_r": 0.11
   }
  ],
  "note": [
@@ -1357,58 +1410,11 @@
  "conto_mezzanotte": 911.9775154387507,
  "fermo_fino": null,
  "esaurito": false,
- "ultima": "2026-11-29T17:00:16.529277+00:00",
+ "ultima": "2026-11-29T17:15:16.376695+00:00",
  "ultimo_scarto": null,
  "cambi_approccio": 20,
  "approccio": "Opero solo se MACD 15m, MACD 30m e posizione rispetto all'EMA50 15m concordano. Non inseguo: compro con un limite il ritest del livello rotto. Stop ad almeno 1 ATR15, obiettivo prima della resistenza.",
- "aperta": {
-  "aperta": "2026-11-29T14:41:29.784103+00:00",
-  "tipo": "limite",
-  "lato": "lungo",
-  "leva": 5,
-  "entrata": 59820.0,
-  "quantita": 0.034,
-  "cid": "taio1795963289784",
-  "stop": 59760.0,
-  "obiettivo": 60140.0,
-  "spostamenti": [
-   {
-    "ora": "2026-11-29T16:15:15.260006+00:00",
-    "campo": "obiettivo",
-    "da": 60200.0,
-    "a": 60140.0,
-    "prima_dell_esecuzione": false
-   },
-   {
-    "ora": "2026-11-29T16:30:01.136025+00:00",
-    "campo": "stop",
-    "da": 59530.0,
-    "a": 59760.0,
-    "prima_dell_esecuzione": false
-   }
-  ],
-  "approccio": "Opero solo se il MACD 15m e 30m e la posizione rispetto all'EMA50 15m concordano. Dopo una candela verticale non inseguo: compro con un limite il ritest del livello rotto. Stop ad almeno 1 ATR15, obiettivo prima della resistenza.",
-  "motivo": "Nessuna posizione. Il giorno è a -20,33 e mancano 47,69. Il prezzo è a 60000, a 89 punti dal massimo del giorno 60089 e sotto il massimo di ieri 60243. Il momento è tutto al rialzo. L'istogramma MACD 15m è a 115 e quello 30m sale a 108. Il prezzo sta sopra l'EMA50 15m 59143 e 30m 59285, e l'istogra…",
-  "atr15": 285.2702,
-  "conto_prima": 891.6480671797508,
-  "margine": 410.0,
-  "giorno_prima": -20.33,
-  "mancava": 47.69,
-  "ore_a_mezzanotte": 9.3,
-  "rischio_pct": 1.29,
-  "in_attesa": false,
-  "inviato": "2026-11-29T14:41:48.739509+00:00",
-  "eseguita": "2026-11-29T15:06:00+00:00",
-  "stop_iniziale": 59530.0,
-  "obiettivo_iniziale": 60200.0,
-  "spese_entrata": 0.406776,
-  "R": 11.4811,
-  "escursione": [
-   305.09999999999854,
-   35.69999999999709
-  ],
-  "funding": -0.141903103528
- },
+ "aperta": null,
  "inizio": {
   "giorno": "2026-11-25",
   "conto": 1000.0
@@ -1677,16 +1683,16 @@
    "ora": "2026-11-29T14:41:29.784103+00:00",
    "dopo": 32,
    "giorno_netto": -20.33,
-   "fissata": false,
+   "fissata": true,
    "testo": "Prevedevo che il ritest dopo lo squeeze tenesse sopra il 61,8% e portasse a 59980, prima del massimo 60089. È successo: i minimi 5m hanno tenuto per 20 minuti. Poi la 5m delle 14:30 ha rotto la compressione con volume e il prezzo ha preso l'obiettivo (+1,01 R, mai sotto -0,13 R). Funziona entrare con un limite quando MACD 15m, MACD 30m ed EMA50 15m concordano, non inseguire e mettere l'obiettivo…"
   }
  ],
  "versione_memoria": 7,
- "prossimo_n": 33,
+ "prossimo_n": 34,
  "discesa_dalle": "2026-11-29T00:00:10.324298+00:00",
  "massimo_giorno": 920.3744436997507,
  "discesa_max_giorno": 42.795850190879946,
- "ultimo_costo_massimo": 0.5042,
+ "ultimo_costo_massimo": 0.4976,
  "stat_giorno": {
   "chiamate": 74,
   "costo": 4.542239,
