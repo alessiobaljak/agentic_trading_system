@@ -1298,3 +1298,8 @@ migliori del mese +35,59%, a esposizione uguale +26,54%, balene +64,46%, ma ness
 (`allocazione/reports/2026-11-30.md`): G1 per il conto vero, non da accendere oggi. Sul Binance vero le 5 monete che mancano al demo ci sono
 tutte (EVAA, IRYS, PIEVERSE, UAI, LIT: exchangeInfo pubblico, TRADING). **Capito**: il demo non è un buon termometro del conto vero per
 le monete piccole: il conto vero le avrebbe, e con loro anche il rischio dei corti che esplodono (il paper ha perso circa 3 punti su EVAA).
+**30 novembre, 08:30 UTC, giro delle 08:17**: raccolta delle 08:18 (35 articoli nuovi, 25 fonti su 25); controlli in avanti: niente di
+nuovo. GitHub: le ultime tre corse dei test verdi (lette con `gh api .../actions/workflows/tests.yml/runs`, perché da oggi i comandi
+`gh run` potrebbero essere rifiutati); monitor e stato lanciati a mano. G1: aspetta le risposte del proprietario (250 o 1.000 USDT, un
+tetto per moneta). Cercatore di idee lanciato, questa volta a partire da quello che la settimana ha insegnato (la moneta piccola venduta
+da G1 che è salita di 8 volte, il giudice delle balene, il paper con il funding vero).
