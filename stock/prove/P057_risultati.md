@@ -1,6 +1,8 @@
 # Prova 57 — risultati
 
-Calcolato da `python -m stock.prove.p057` il 2026-11-30 02:56 UTC con le regole di `P057_rimbalzo_senza_notizie.md` (committate prima). Dal 2016-02-01 al 2024-12-31. Nel conto dell'asticella: 116 serie.
+**Riesame del 2026-11-30 con i contanti al tasso dei buoni del Tesoro** (`METODO.md`, sezione 4: dalla prova 54 i contanti rendono il DTB3; la prima versione di questi risultati li teneva a zero ed è nella storia di git). Rifatto da `python -m stock.prove.p057r` (`riesame_contanti.py`) con le stesse regole e lo stesso esame; DTB3 di FRED dal 1954-01-04 al 2026-11-25. I contanti comprendono i soldi delle vendite allo scoperto, come la prova 58; le cifre in dollari del simulatore (costi, valore finale) restano con i contanti a zero. **Con i contanti a zero** (la versione di prima): Sharpe con i costi 0.57, con i costi doppi 0.18, senza costi 0.93; guadagno totale con i costi +157.2%.
+
+Calcolato da `python -m stock.prove.p057` il 2026-11-30 11:26 UTC con le regole di `P057_rimbalzo_senza_notizie.md` (committate prima). Dal 2016-02-01 al 2024-12-31. Nel conto dell'asticella: 118 serie.
 
 **Le ambiguità chiuse così** (la lettura più letterale delle regole, scritta prima di vedere il risultato):
 
@@ -25,22 +27,22 @@ Calcolato da `python -m stock.prove.p057` il 2026-11-30 02:56 UTC con le regole 
 * **I 20 senza notizie, la settimana dopo, meno lo SPY, prima dei costi: +0.08% a settimana (t 0.90), settimane positive 52% su 466; prima del 2020 +0.00% a settimana (t 0.04), settimane positive 51% su 205, dal 2020 +0.15% a settimana (t 1.00), settimane positive 52% su 261. Per anno (media a settimana): 2016: -0.01% 2017: -0.07% 2018: +0.02% 2019: +0.07% 2020: +0.53% 2021: +0.24% 2022: +0.21% 2023: -0.14% 2024: -0.10%**.
 * **I 20 con notizie, la settimana dopo, meno lo SPY, prima dei costi** (lo studio dice: continuano a scendere): +0.06% a settimana (t 0.41), settimane positive 48% su 466; prima del 2020 -0.03% a settimana (t -0.31), settimane positive 46% su 205, dal 2020 +0.13% a settimana (t 0.54), settimane positive 49% su 261. Per anno (media a settimana): 2016: -0.03% 2017: -0.06% 2018: +0.04% 2019: -0.07% 2020: +0.61% 2021: -0.30% 2022: +0.45% 2023: -0.05% 2024: -0.06%.
 * **Senza notizie meno con notizie**, nelle settimane con le due scelte: +0.02% a settimana (t 0.24), settimane positive 53% su 466.
-* **La stessa regola con le notizie** (simulata, da leggere): Sharpe con i costi 0.54, senza costi 0.81; guadagno totale con i costi +172.2%, senza costi +445.3%; perdita massima -63.1%; dal 2016-02-01 al 2024-12-31.
+* **La stessa regola con le notizie** (simulata, da leggere): Sharpe con i costi 0.54, senza costi 0.82; guadagno totale con i costi +173.5%, senza costi +447.8%; perdita massima -63.1%; dal 2016-02-01 al 2024-12-31.
 * **Quanto cambia il portafoglio**: ogni settimana cambia in media il 94% dei 20 senza notizie (con le notizie il 91%).
 * **I costi pagati**: ordini 17973, senza barra 4, liquidati 5, rifiutati 4; commissioni 21,886 dollari, scarto e slittamento 102,335; in tutto il conto finisce 285,818 dollari sotto quello senza costi (capitale 100,000).
 * **Marzo-aprile 2020 a parte**: la strategia con i costi +1.6% in quei due mesi; la settimana dopo meno lo SPY senza notizie +1.26% a settimana (t 0.49), settimane positive 50% su 8, con notizie +3.98% a settimana (t 0.68), settimane positive 75% su 8; lo Sharpe con i costi senza quei due mesi 0.62.
 
 | | La strategia | Tenere lo SPY |
 |---|---|---|
-| Guadagno totale senza costi / con i costi / costi doppi | +443.1% / +157.2% / +14.3% | +253.0% |
+| Guadagno totale senza costi / con i costi / costi doppi | +445.5% / +158.5% / +14.9% | +253.0% |
 | **1.** Sharpe annuo con i costi | **0.57** (senza costi 0.93) | 0.90 |
-| **2.** Sharpe corretto (soglia 0.80) | 0.03 (lo Sharpe annuo del migliore fra prove senza vantaggio 1.22; gruppi 39, di cui 7 perdenti fuori dalla varianza; con tutti i gruppi nella varianza 0.00; t dello Sharpe 1.70) | — |
+| **2.** Sharpe corretto (soglia 0.80) | 0.03 (lo Sharpe annuo del migliore fra prove senza vantaggio 1.18; gruppi 40, di cui 6 perdenti fuori dalla varianza; con tutti i gruppi nella varianza 0.00; t dello Sharpe 1.71) | — |
 | **3.** Sharpe con i costi doppi (> 0) | 0.18 | — |
 | **4.** Trimestri in guadagno (60%) | 21 su 32 (66%) | — |
 | Perdita massima dal picco | -45.3% | -33.8% |
-| Anno per anno | 2016: +8.0% 2017: +4.4% 2018: -8.5% 2019: +26.7% 2020: +46.4% 2021: +35.8% 2022: -12.8% 2023: +8.2% 2024: +4.8% | — |
+| Anno per anno | 2016: +8.1% 2017: +4.4% 2018: -8.4% 2019: +26.8% 2020: +46.5% 2021: +35.8% 2022: -12.8% 2023: +8.3% 2024: +5.0% | — |
 | **Esito da sola** | **bocciata** | |
 
-**Per entrare nella miscela** (giorni in comune dal 2016-11-01 al 2024-12-31): Sharpe della parte 0.58, con i costi doppi 0.20; correlazione con la miscela 0.67 (soglia 0,3); miscela nuova 0.95 contro 1.08 della miscela e 0.89 del tenere lo SPY; **t dello Sharpe della parte 1.70, senza marzo 2020 2.19 (soglia 1,3 tutti e due)**; **miscela nuova più alta nel 17% dei campionamenti (soglia 80%)**. **Esito: non entra**
+**Per entrare nella miscela** (giorni in comune dal 2016-11-01 al 2024-12-31): Sharpe della parte 0.59, con i costi doppi 0.20; correlazione con la miscela 0.67 (soglia 0,3); miscela nuova 0.95 contro 1.08 della miscela e 0.89 del tenere lo SPY; **t dello Sharpe della parte 1.71, senza marzo 2020 2.20 (soglia 1,3 tutti e due)**; **miscela nuova più alta nel 17% dei campionamenti (soglia 80%)**. **Esito: non entra**
 
 Se passa uno dei due esami: revisore separato, poi il periodo chiuso (dal 2 gennaio 2025 al 30 settembre 2026) una volta: la famiglia «rimbalzo» (prove 3 e 11) non l'ha mai usato. Nel conto: 2 prove (la strategia e la miscela).
