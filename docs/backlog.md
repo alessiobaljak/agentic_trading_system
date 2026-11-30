@@ -980,6 +980,9 @@ scrivono con e senza le serie a incasso quasi fisso.
   delle liquidazioni di Binance (sulla macchina, separato dal bot: si propone al proprietario solo se un'idea in coda ne ha bisogno, e
   prima si verifica che il flusso pubblico dia al massimo una liquidazione al secondo per moneta); la pausa per tutti i fili dopo un
   rifiuto anche nel giro di ogni 4 ore della mappa, se si ripetono conti persi (il 27 novembre alle 04:18: 598 su 600, l'unico giro su 35).
+  **30 novembre, la prima scelta nuova**: in 4 minuti letti solo 795 candidati su 1.500 (813 tentati, 18 rifiutati o falliti; nella
+  prova del 27 novembre 1.228), quindi dei 600 scelti solo 442 hanno posizioni aperte (prima 329, nella prova 600). Da valutare: più tempo
+  per la scelta settimanale (una volta a settimana, alle 00:17 del lunedì) o una lettura più veloce entro il limite di Hyperliquid.
 * **Test di GitHub, dal secondo giro dell'audit (27 novembre)**: corretti subito i requisiti della ricerca (`requirements-ricerca.txt`), i
   quattro test del documento storico, i tempi e i due lavori. Restano: **ci-6**, versioni fisse anche per la macchina del bot (un file di
   vincoli con le versioni della sua .venv: live-path-reviewer e ok del proprietario), test anche su Python 3.12 (la macchina usa 3.12),

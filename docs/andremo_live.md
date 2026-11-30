@@ -1279,3 +1279,8 @@ con il modello più potente (prima dei soldi veri), giudice delle balene alle 04
 **29 novembre, 20:25 UTC, giro delle 20:17**: raccolta delle 20:20 (46 articoli nuovi, 25 fonti su 25); controlli in avanti: niente di
 nuovo. G1: aspetta il sì del proprietario ai 1.000 USDT. Ricerca nuova: coda senza idee aperte. GitHub: ultime tre corse verdi; monitor e
 stato lanciati a mano; battito della macchina alle 19:31. Niente di nuovo capito.
+**30 novembre, 00:30 UTC, giro delle 00:17 (lunedì)**: raccolta delle 00:19 (36 articoli nuovi, 25 fonti su 25) con la prima scelta nuova
+di Hyperliquid: la mappa ha letto 795 candidati su 1.500 nei 4 minuti (18 letture rifiutate o fallite), e dei 600 scelti 442 hanno
+posizioni aperte (prima 329; nella prova del 27 novembre 600, con 1.228 candidati letti): meglio di prima, meno del previsto (backlog,
+voce di Hyperliquid). Le balene: 4 conti con il conto a leva a zero saltati, 20 scelti. Controlli in avanti: niente di nuovo. Il giudice
+delle balene si lancia alle 04:17. **Capito**: Hyperliquid oggi ha risposto più piano (795 letture in 4 minuti contro 1.228 nella prova).
