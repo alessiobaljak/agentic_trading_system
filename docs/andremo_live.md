@@ -1308,3 +1308,6 @@ proprietario è già stato provato: prova 61 (G1T, 10% per moneta), che ha peggi
 fiammate delle monete piccole sono le prove 93, 75, 76, 81, 82 e 104. Il caso EVAA è uno solo: una soglia scelta guardandolo non sarebbe
 onesta. La domanda aperta del confronto settimanale (le monete che mancano al demo esistono sul conto vero?) ha già la risposta: sì, tutte e
 cinque, dall'elenco pubblico dei contratti di Binance (EVAA, IRYS, PIEVERSE, UAI e LIT in «TRADING»).
+**30 novembre, 12:25 UTC, giro delle 12:17**: raccolta delle 12:18 (117 articoli nuovi, 25 fonti su 25); controlli in avanti: niente di
+nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). Ricerca nuova: coda senza idee aperte. GitHub: ultime corse verdi
+(una annullata perché sostituita da una più nuova); monitor e stato lanciati a mano; battito della macchina alle 11:38. Niente di nuovo capito.
