@@ -1290,3 +1290,11 @@ nuovo (WLFI, XMR, HYPE, LINK, AAVE, UNI già segnati nei 7 giorni prima); voce 1
 viene dal movimento del mercato (giudizio committato alle 04:22). Il demo dal 9 novembre +5,01% contro +3,36% del paper: negli ultimi tre
 giorni il demo ha fatto 3,89 punti più del paper; da capire nel confronto settimanale di oggi. **Capito**: il gruppo delle balene non ha
 nessun conto da copiare con le regole scritte prima.
+**30 novembre, 06:00 UTC, riepilogo del lunedì al proprietario**: demo dal 9 novembre +5,01% contro paper +3,36% (fortuna: EVAAUSDT,
+che il demo non ha, +102%, +189%, +44% nel 28-30 novembre; confronto settimanale `gate2/reports/2026-11-30-G1.md`); paper dal via F5
++13,23%, G1 neutra +11,08%, G11 +8,30%, G1 +8,16%, eventi +3,14%; candidate a tavolino (4 settimane) K2 +8,01%, F5 +7,70%, F3 +5,60%, K1
++4,90%, C1 −8,55%; HLI −10,20% e DXI +8,78% contro G1 sulle stesse monete +13,26% e +12,17% (dal 2 novembre); copia di Hyperliquid:
+migliori del mese +35,59%, a esposizione uguale +26,54%, balene +64,46%, ma nessun conto «costante» al giudice. L'allocatore
+(`allocazione/reports/2026-11-30.md`): G1 per il conto vero, non da accendere oggi. Sul Binance vero le 5 monete che mancano al demo ci sono
+tutte (EVAA, IRYS, PIEVERSE, UAI, LIT: exchangeInfo pubblico, TRADING). **Capito**: il demo non è un buon termometro del conto vero per
+le monete piccole: il conto vero le avrebbe, e con loro anche il rischio dei corti che esplodono (il paper ha perso circa 3 punti su EVAA).
