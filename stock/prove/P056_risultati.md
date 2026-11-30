@@ -1,6 +1,8 @@
 # Prova 56 — risultati
 
-Calcolato da `python -m stock.prove.p056` il 2026-11-29 10:54 UTC con le regole di `P056_aziende_legate.md` (committate prima). Dal 2017-01-03 al 2024-12-31. Nel conto dell'asticella: 114 serie.
+**Riesame del 2026-11-30 con i contanti al tasso dei buoni del Tesoro** (`METODO.md`, sezione 4: dalla prova 54 i contanti rendono il DTB3; la prima versione di questi risultati li teneva a zero ed è nella storia di git). Rifatto da `python -m stock.prove.p056r` (`riesame_contanti.py`) con le stesse regole e lo stesso esame; DTB3 di FRED dal 1954-01-04 al 2026-11-25. I contanti comprendono i soldi delle vendite allo scoperto, come la prova 58; le cifre in dollari del simulatore (costi, valore finale) restano con i contanti a zero. **Con i contanti a zero** (la versione di prima): Sharpe con i costi -0.62, con i costi doppi -1.26, senza costi -0.06; guadagno totale con i costi -29.5%.
+
+Calcolato da `python -m stock.prove.p056` il 2026-11-30 11:24 UTC con le regole di `P056_aziende_legate.md` (committate prima). Dal 2017-01-03 al 2024-12-31. Nel conto dell'asticella: 118 serie.
 
 **Le ambiguità chiuse così** (la lettura più letterale delle regole, scritta prima di vedere il risultato):
 
@@ -26,19 +28,19 @@ Calcolato da `python -m stock.prove.p056` il 2026-11-29 10:54 UTC con le regole 
 * **Quanto cambia il portafoglio**: ogni mese cambia il 84% dei comprati e il 81% dei venduti; la parte del conto che passa di mano (somma dei cambi di peso) 165% al mese in media.
 * **I costi pagati**: ordini 14860, liquidati 27, rifiutati 0; commissioni 14,644 dollari, scarto e slittamento 7,889; in tutto, con il prestito dei venduti, il conto finisce 24,456 dollari sotto quello senza costi (capitale 100,000).
 * **Le azioni intere** (da leggere): ogni mese restano a zero azioni in mediana 0 comprati e 0 venduti (al massimo 7 e 6); il peso vero mediano è 44.4% nei comprati e 45.1% nei venduti (voluto 49%).
-* **Marzo-aprile 2020 a parte**: la strategia con i costi -1.2% in quei due mesi; comprati meno venduti 2020-03 +17.53%, 2020-04 -15.72%; lo Sharpe con i costi senza quei due mesi -0.70.
+* **Marzo-aprile 2020 a parte**: la strategia con i costi -1.1% in quei due mesi; comprati meno venduti 2020-03 +17.53%, 2020-04 -15.72%; lo Sharpe con i costi senza quei due mesi -0.32.
 
 | | La strategia | Tenere lo SPY |
 |---|---|---|
-| Guadagno totale senza costi / con i costi / costi doppi | -5.1% / -29.5% / -50.8% | +197.2% |
-| **1.** Sharpe annuo con i costi | **-0.62** (senza costi -0.06) | 0.85 |
-| **2.** Sharpe corretto (soglia 0.80) | 0.00 (lo Sharpe annuo del migliore fra prove senza vantaggio 1.22; gruppi 39, di cui 7 perdenti fuori dalla varianza; con tutti i gruppi nella varianza 0.00; t dello Sharpe -1.75) | — |
-| **3.** Sharpe con i costi doppi (> 0) | -1.26 | — |
+| Guadagno totale senza costi / con i costi / costi doppi | +13.3% / -15.9% / -41.2% | +197.2% |
+| **1.** Sharpe annuo con i costi | **-0.29** (senza costi 0.27) | 0.85 |
+| **2.** Sharpe corretto (soglia 0.80) | 0.00 (lo Sharpe annuo del migliore fra prove senza vantaggio 1.18; gruppi 40, di cui 6 perdenti fuori dalla varianza; con tutti i gruppi nella varianza 0.00; t dello Sharpe -0.82) | — |
+| **3.** Sharpe con i costi doppi (> 0) | -0.94 | — |
 | **4.** Trimestri in guadagno (60%) | 10 su 32 (31%) | — |
-| Perdita massima dal picco | -34.7% | -33.8% |
-| Anno per anno | 2017: -2.1% 2018: -6.8% 2019: -9.9% 2020: -0.8% 2021: -8.5% 2022: -3.3% 2023: -0.4% 2024: -1.9% | — |
+| Perdita massima dal picco | -28.6% | -33.8% |
+| Anno per anno | 2017: -1.2% 2018: -4.9% 2019: -8.0% 2020: -0.4% 2021: -8.5% 2022: -1.3% 2023: +4.8% 2024: +3.3% | — |
 | **Esito da sola** | **bocciata** | |
 
-**Per entrare nella miscela** (giorni in comune dal 2017-01-03 al 2024-12-31): Sharpe della parte -0.62, con i costi doppi -1.26; correlazione con la miscela -0.09 (soglia 0,3); miscela nuova 0.93 contro 1.07 della miscela e 0.85 del tenere lo SPY; **t dello Sharpe della parte -1.75, senza marzo 2020 -2.23 (soglia 1,3 tutti e due)**; **miscela nuova più alta nel 2% dei campionamenti (soglia 80%)**. **Esito: non entra**
+**Per entrare nella miscela** (giorni in comune dal 2017-01-03 al 2024-12-31): Sharpe della parte -0.29, con i costi doppi -0.94; correlazione con la miscela -0.09 (soglia 0,3); miscela nuova 1.00 contro 1.07 della miscela e 0.85 del tenere lo SPY; **t dello Sharpe della parte -0.82, senza marzo 2020 -1.27 (soglia 1,3 tutti e due)**; **miscela nuova più alta nel 16% dei campionamenti (soglia 80%)**. **Esito: non entra**
 
 Se passa uno dei due esami: revisore separato, poi la misura a tavolino sui giorni in avanti dal 1° ottobre 2026 (il periodo chiuso la famiglia «notizie» l'ha già usato, prova 29). Nel conto: 2 prove (la strategia e la miscela).
