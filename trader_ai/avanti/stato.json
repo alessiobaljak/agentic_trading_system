@@ -1551,6 +1551,52 @@
    "r": 0.96,
    "favore_r": 1.1,
    "contro_r": 0.15
+  },
+  {
+   "n": 38,
+   "aperta": "2026-11-30T15:10:27.133662+00:00",
+   "tipo": "limite",
+   "eseguita": "2026-11-30T15:12:00+00:00",
+   "chiusa": "2026-11-30T15:27:15.913000+00:00",
+   "lato": "corto",
+   "leva": 5,
+   "quantita": 0.059,
+   "entrata": 59050.0,
+   "uscita": 58691.66025307739,
+   "uscita_stimata": false,
+   "come": "obiettivo del giorno (chiusa dal programma)",
+   "stop_iniziale": 59420.0,
+   "obiettivo_iniziale": 58690.0,
+   "spostamenti": [
+    {
+     "ora": "2026-11-30T15:15:07.273852+00:00",
+     "campo": "stop",
+     "da": 59420.0,
+     "a": 59180.0,
+     "prima_dell_esecuzione": false
+    }
+   ],
+   "atr15": 303.6764,
+   "motivo": "Il corto #37 ha preso l'obiettivo: il giorno è a +9,70 e mancano 17,35, con circa 8 chiamate fino alle 16:55. I segnali restano ribassisti su candele chiuse: MACD 15m sotto il segnale (-20,3), istogramma 30m in calo (-54,6), prezzo sotto le EMA50 15m (59584) e 30m (59657). I massimi sono decrescent…",
+   "approccio": "Opero solo se MACD 15m, MACD 30m e posizione rispetto all'EMA50 15m concordano su candele chiuse. Non vendo sul fondo: limite sul rimbalzo verso le EMA veloci, stop oltre la struttura ad almeno 1,2 ATR15, obiettivo prima del supporto.",
+   "margine": 700.0,
+   "giorno_prima": 9.7,
+   "mancava": 17.35,
+   "ore_a_mezzanotte": 8.8,
+   "rischio_pct": 2.7,
+   "nota": null,
+   "inviato": "2026-11-30T15:10:51.503815+00:00",
+   "cid": "taio1796051427133",
+   "come_stimato": false,
+   "spese_entrata": 0.69679,
+   "spese": 2.428194,
+   "funding": 0.0,
+   "risultato_prezzo": 21.142045,
+   "risultato": 18.71,
+   "R": 24.6304,
+   "r": 0.76,
+   "favore_r": 0.8,
+   "contro_r": 0.05
   }
  ],
  "note": [
@@ -1568,53 +1614,13 @@
  "estraneo": null,
  "giorno": "2026-11-30",
  "conto_mezzanotte": 901.7074611219928,
- "fermo_fino": null,
+ "fermo_fino": "2026-12-01T00:00:00+00:00",
  "esaurito": false,
  "ultima": "2026-11-30T15:15:07.273852+00:00",
  "ultimo_scarto": null,
  "cambi_approccio": 20,
  "approccio": "Opero solo se MACD 15m, MACD 30m e posizione rispetto all'EMA50 15m concordano su candele chiuse. Non vendo sul fondo: limite sul rimbalzo verso le EMA veloci, stop oltre la struttura, obiettivo prima del supporto.",
- "aperta": {
-  "aperta": "2026-11-30T15:10:27.133662+00:00",
-  "tipo": "limite",
-  "lato": "corto",
-  "leva": 5,
-  "entrata": 59050.0,
-  "quantita": 0.059,
-  "cid": "taio1796051427133",
-  "stop": 59180.0,
-  "obiettivo": 58690.0,
-  "spostamenti": [
-   {
-    "ora": "2026-11-30T15:15:07.273852+00:00",
-    "campo": "stop",
-    "da": 59420.0,
-    "a": 59180.0,
-    "prima_dell_esecuzione": false
-   }
-  ],
-  "approccio": "Opero solo se MACD 15m, MACD 30m e posizione rispetto all'EMA50 15m concordano su candele chiuse. Non vendo sul fondo: limite sul rimbalzo verso le EMA veloci, stop oltre la struttura ad almeno 1,2 ATR15, obiettivo prima del supporto.",
-  "motivo": "Il corto #37 ha preso l'obiettivo: il giorno è a +9,70 e mancano 17,35, con circa 8 chiamate fino alle 16:55. I segnali restano ribassisti su candele chiuse: MACD 15m sotto il segnale (-20,3), istogramma 30m in calo (-54,6), prezzo sotto le EMA50 15m (59584) e 30m (59657). I massimi sono decrescent…",
-  "atr15": 303.6764,
-  "conto_prima": 911.409140784688,
-  "margine": 700.0,
-  "giorno_prima": 9.7,
-  "mancava": 17.35,
-  "ore_a_mezzanotte": 8.8,
-  "rischio_pct": 2.7,
-  "in_attesa": false,
-  "inviato": "2026-11-30T15:10:51.503815+00:00",
-  "eseguita": "2026-11-30T15:12:00+00:00",
-  "stop_iniziale": 59420.0,
-  "obiettivo_iniziale": 58690.0,
-  "spese_entrata": 0.69679,
-  "R": 24.6304,
-  "escursione": [
-   214.6999999999971,
-   17.19999999999709
-  ],
-  "funding": 0.0
- },
+ "aperta": null,
  "inizio": {
   "giorno": "2026-11-25",
   "conto": 1000.0
@@ -1911,14 +1917,14 @@
    "ora": "2026-11-30T15:10:27.133662+00:00",
    "dopo": 37,
    "giorno_netto": 9.7,
-   "fissata": false,
+   "fissata": true,
    "testo": "Prevedevo che il rimbalzo verso EMA9/EMA21 5m venisse respinto sotto il massimo più basso 59507 e che il prezzo tornasse a 58800, prima del minimo. È successo. L'esecuzione è avvenuta sul rimbalzo, il prezzo è andato contro solo di 0,15 R e l'obiettivo è stato preso in 14 minuti (+0,96 R), nonostante il terzo sweep dei minimi comprato. È la terza conferma, dopo #32 e #36. Funziona così: limite su…"
   }
  ],
  "versione_memoria": 7,
- "prossimo_n": 38,
+ "prossimo_n": 39,
  "discesa_dalle": "2026-11-30T00:00:19.828227+00:00",
- "massimo_giorno": 924.4475507846882,
+ "massimo_giorno": 931.0204368066579,
  "discesa_max_giorno": 49.041039948874754,
  "ultimo_costo_massimo": 0.5044,
  "stat_giorno": {
@@ -1933,6 +1939,6 @@
  },
  "costo_medio_ieri": 0.06138160810810811,
  "prezzo_inizio_giorno": 59990.6,
- "obiettivo_ora": null,
+ "obiettivo_ora": "2026-11-30T15:27:12.624709+00:00",
  "tetto_dalle": null
 }
