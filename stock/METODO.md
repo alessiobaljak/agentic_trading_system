@@ -81,6 +81,14 @@ più alta resta la miscela della prova 25 (0,37 con la regola qui sopra); la pro
   i contanti di una prova rendono ogni giorno di calendario il tasso dei buoni del Tesoro a tre mesi del giorno prima (FRED, serie DTB3,
   gratuita, divisa per 360); lo Sharpe resta calcolato sui rendimenti grezzi, come per lo SPY. Prima i contanti rendevano zero e chi
   sta spesso fuori dal mercato partiva penalizzato (circa 0,1 di Sharpe ai tassi del 2016-2024). Non rivalida le prove già viste.
+* **Lo Sharpe dell'esame si conta oltre i contanti (30 novembre 2026, scritto prima della prova 59).** Con i contanti al tasso dei
+  buoni del Tesoro e lo Sharpe sui rendimenti grezzi, una strategia che non fa niente passerebbe l'esame: i contanti salgono ogni giorno
+  e quasi non oscillano (Sharpe annuo sopra 5). Visto nel riesame della prova 55: metà comprata e metà venduta, il conto è quasi tutto in
+  contanti, e il solo tasso ha portato lo Sharpe senza costi da 0,99 a 2,11. Dalla prova 59 ogni Sharpe dell'esame (della strategia,
+  con i costi e con i costi doppi, dello SPY, della miscela e della miscela nuova; il t dello Sharpe; l'asticella) si calcola sui
+  rendimenti **meno il rendimento dei contanti dello stesso giorno** (`prove/riesame_contanti.py`, `oltre_i_contanti`), e i trimestri in
+  guadagno si contano oltre i contanti. Le serie salvate restano i rendimenti con i contanti. Le prove 54-58 sono bocciate anche con
+  il conto di prima, più largo: l'esito non cambia. È una regola più severa, non più larga.
 
 ## 5. I costi
 

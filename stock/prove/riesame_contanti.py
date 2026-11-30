@@ -20,7 +20,7 @@ from datetime import UTC, date, datetime, timedelta
 import pandas as pd
 
 from stock.prove.p035 import sr, tot
-from stock.prove.p054 import dtb3
+from stock.prove.p054 import contanti, dtb3
 from stock.prove.p058 import con_i_contanti
 
 FINO = date(2024, 12, 31)
@@ -53,6 +53,14 @@ def al_tasso(c: dict, tassi: pd.Series) -> dict:
     if acc:
         acc["g"] = {k: con_i_contanti(v, acc["out"][k].cassa, tassi) for k, v in acc["g"].items()}
     return c
+
+
+def oltre_i_contanti(g: pd.Series, tassi: pd.Series) -> pd.Series:
+    """La serie `g` meno il rendimento dei contanti dello stesso giorno (il DTB3 del giorno prima /360 per i giorni di calendario dalla
+    chiusura prima, `p054.contanti`): la serie su cui si conta lo Sharpe dell'esame dalla prova 59 (`METODO.md`, sezione 4). Il primo
+    giorno della serie non ha una chiusura prima e resta com'è."""
+    cal = list(g.index)
+    return g - contanti(cal, tassi).reindex(cal).fillna(0.0)
 
 
 def tassi_dei_buoni(numero: str, finta: bool = False) -> tuple[pd.Series, str]:

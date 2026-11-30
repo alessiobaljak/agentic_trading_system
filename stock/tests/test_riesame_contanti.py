@@ -72,3 +72,13 @@ def test_un_dtb3_che_non_copre_il_periodo_ferma():
         mp.setattr(rc, "dtb3", lambda: vecchio)
         with pytest.raises(SystemExit):
             rc.tassi_dei_buoni("056")
+
+
+def test_oltre_i_contanti_toglie_il_tasso_del_giorno_e_i_contanti_fermi_fanno_zero():
+    giorni = [date(2020, 1, 2), date(2020, 1, 3), date(2020, 1, 6)]
+    tassi = pd.Series([3.6, 3.6], index=[date(2019, 12, 31), date(2020, 1, 2)])
+    solo_contanti = rc.al_tasso({"g": {"costi": pd.Series(0.0, index=giorni)}, "out": {"costi": type("R", (), {"cassa": dict.fromkeys(giorni, 1.0)})()}},
+                                tassi)["g"]["costi"]
+    assert rc.oltre_i_contanti(solo_contanti, tassi).tolist() == pytest.approx([0.0, 0.0, 0.0])
+    g = pd.Series([0.01, 0.002, 0.003], index=giorni)
+    assert rc.oltre_i_contanti(g, tassi).tolist() == pytest.approx([0.01, 0.002 - 0.0001, 0.003 - 0.0003])
