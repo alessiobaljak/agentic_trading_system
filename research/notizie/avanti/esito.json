@@ -1,0 +1,33 @@
+{
+ "regole": "research/notizie/REGOLE.md, sezione 3 e nota del 27 novembre 2026",
+ "dati_fino_al": "2026-11-27",
+ "articoli": {
+  "righe": 13750,
+  "doppie": 17,
+  "senza_ora": 0,
+  "contati": 13733
+ },
+ "settimane_finite": 0,
+ "numeri": {
+  "GA2C (parole di oggi)": {
+   "settimane": 0,
+   "positive": 0,
+   "media_settimana": null,
+   "somma": null,
+   "sharpe": null
+  },
+  "GA2C (senza le sigle del 27 novembre)": {
+   "settimane": 0,
+   "positive": 0,
+   "media_settimana": null,
+   "somma": null,
+   "sharpe": null
+  }
+ },
+ "passato": {
+  "prova 138, verso opposto di GA2, Sharpe 2021-gennaio 2025": 0.9319900832962527,
+  "prova 147, GA2C, media a settimana marzo-aprile 2026": 0.0014467893149641923,
+  "prova 147, G1 nelle stesse settimane": -0.0048086883941284245
+ },
+ "nota": "solo informazione: nessuna attesa fissa (REGOLE.md, aggiunta del 1° novembre); a 26 e 52 settimane si rifà il conto"
+}
