@@ -204,3 +204,12 @@ file delle prove; la riga nel registro la scrive la sessione principale.
   (PC, prevedere le chiusure: no) e le rimozioni sono già una prova a eventi; (3) i deflussi record dei fondi quotati: prove 99 (flussi IBIT, no e al contrario)
   e idea 63; (4) la paura al minimo: prove 125 (indice di paura e avidità) e 47 (opzioni), 155 (freno DVOL); (5) le stablecoin in entrata o in uscita: prove 44, 100,
   130. Nessuna riga di registro.
+
+- 30 novembre 2026 (giro delle 08:17, partendo dal confronto settimanale di G1, dal giudice delle balene e dal paper delle candidate): **nessuna idea con un perché forte, nessuna regola scritta** (esito valido).
+  Controllato con `--cerca` (corti, esplod, tetto, peso massimo, stop, uscita, protezione, fiammat) e con la coda: (1) lo stop per moneta sui corti di G1 dopo il caso EVAA
+  (8 volte in tre giorni, circa −3 punti sul paper, il demo non aveva la moneta): nessuna prova ha uno stop per singola moneta dentro G1, ma è un freno su una strategia
+  in corso (vietato come idea nuova dal 21 novembre; è lavoro di strategy-improver, `MIGLIORARE_G1.md`), il tetto per moneta del 10% è già la prova 61 (G1T: peggiora la discesa),
+  l'interruttore sul conto è la prova 93, le fiammate piccole sono 75, 76, 81, 82, 104; ed è un solo evento visto ieri, la soglia verrebbe scelta guardandolo. Se si prova, va
+  come variante accanto a G1 con la soglia fissata sul passato prima di ogni calcolo, e la domanda vera per il conto vero (esistono EVAA e le altre sul conto vero?) è
+  già nelle domande aperte del confronto. (2) giudice delle balene: dice che nessun conto guadagna in modo suo, quindi non dà un segnale (e 163, 164 sono bocciate il 27).
+  (3) paper delle candidate: misura, non idea. Nessuna riga di registro.

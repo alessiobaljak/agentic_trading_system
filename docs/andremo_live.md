@@ -1303,3 +1303,8 @@ nuovo. GitHub: le ultime tre corse dei test verdi (lette con `gh api .../actions
 `gh run` potrebbero essere rifiutati); monitor e stato lanciati a mano. G1: aspetta le risposte del proprietario (250 o 1.000 USDT, un
 tetto per moneta). Cercatore di idee lanciato, questa volta a partire da quello che la settimana ha insegnato (la moneta piccola venduta
 da G1 che è salita di 8 volte, il giudice delle balene, il paper con il funding vero).
+**30 novembre, 08:45 UTC, il cercatore e il tetto per moneta**: nessuna idea nuova. Il tetto per moneta proposto stamattina al
+proprietario è già stato provato: prova 61 (G1T, 10% per moneta), che ha peggiorato la discesa da −28,8% a −32,6%; gli interruttori e le
+fiammate delle monete piccole sono le prove 93, 75, 76, 81, 82 e 104. Il caso EVAA è uno solo: una soglia scelta guardandolo non sarebbe
+onesta. La domanda aperta del confronto settimanale (le monete che mancano al demo esistono sul conto vero?) ha già la risposta: sì, tutte e
+cinque, dall'elenco pubblico dei contratti di Binance (EVAA, IRYS, PIEVERSE, UAI e LIT in «TRADING»).
