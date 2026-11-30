@@ -12,3 +12,4 @@ Quando: ogni lunedì dopo gate2-reconciler, e prima di ogni proposta di demo com
 Regola dell'8 novembre: nessuna strategia del paper o del demo si spegne; si sceglie quale usare in produzione, non quale tenere viva.
 - `reports/2026-11-09.md`: primo rapporto (solo misure).
 - `reports/2026-11-16.md`, `reports/2026-11-23.md`: giri successivi (TIENI).
+- `reports/2026-11-30.md`: giro prima dei soldi veri (G1 a 250, condizioni).

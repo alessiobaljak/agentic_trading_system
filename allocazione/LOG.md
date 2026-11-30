@@ -8,3 +8,4 @@
 - 9 novembre 2026: primo giro, SOLO MISURE; proposta di REGOLE.md (non approvata); esempio con le regole: TIENI G1 (non è verdetto). `reports/2026-11-09.md`.
 - 16 novembre 2026: secondo giro, TIENI G1 (una sola strategia sotto i 500 USDT; nessuna candidata passa le porte: Sharpe corretto di G1 0,756 senza le serie a incasso quasi fisso, 0,596 con; parità non dimostrata). `reports/2026-11-16.md`.
 - 23 novembre 2026: terzo giro, TIENI G1 (una sola strategia sotto i 500 USDT; la miscela delle quattro, prova 168, ha Sharpe corretto 0,73/0,75 sotto 0,80 e correlazione 0,97-0,98 con G1; parità di G1 non dimostrata, 14 giorni su 28). `reports/2026-11-23.md`.
+- 30 novembre 2026: quarto giro, livello più severo (prima dei soldi veri): G1 a 250 USDT la sola scelta, NON accendere (parità non dimostrata, soglie di gate2 non approvate, codice REQUEST CHANGES, 23 giorni su 28); 1.000 non proposto (tetto 300, blocco 600); nessuna miscela. `reports/2026-11-30.md`.
