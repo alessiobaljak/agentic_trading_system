@@ -3,27 +3,27 @@
  "posizione": null,
  "ordini": [
   {
-   "cid": "taio1796023800861",
+   "cid": "taio1796027468885",
    "lato": "corto",
-   "quantita": 0.043,
-   "prezzo": 59970.0,
+   "quantita": 0.073,
+   "prezzo": 59660.0,
    "leva": 5,
-   "messo_ms": 1796023821928
+   "messo_ms": 1796027496234
   }
  ],
  "algo": [
   {
-   "algoId": 148,
-   "cid": "tais1796023800861",
+   "algoId": 149,
+   "cid": "tais1796027468885",
    "tipo": "STOP_MARKET",
-   "prezzo": 60200.0,
+   "prezzo": 59890.0,
    "lato": "corto",
-   "messo_ms": 1796023822865
+   "messo_ms": 1796027497178
   }
  ],
  "leva": 5,
- "ultimo_minuto_ms": 1796026860000,
- "ultimo_funding_ms": 1796026911970,
+ "ultimo_minuto_ms": 1796027460000,
+ "ultimo_funding_ms": 1796027496853,
  "movimenti": [
   {
    "ora_ms": 1795592831364,
@@ -705,7 +705,7 @@
    "come": "chiusa a mercato"
   }
  ],
- "prossimo_id": 149,
+ "prossimo_id": 150,
  "chiuse": [
   {
    "lato": "lungo",
