@@ -1,0 +1,127 @@
+{
+ "lunedi": "2026-11-30",
+ "scritto_il": "2026-11-30 04:22",
+ "giudizi": [
+  {
+   "indirizzo": "0xf818fa41af44a1b42ba7433f4ec472be40a2c268",
+   "voce": "caso",
+   "motivo": "parte propria 28% del totale, sotto il 40%"
+  },
+  {
+   "indirizzo": "0xba5d9cc840745aeeeeedac5712e32f13ab8ea352",
+   "voce": "mercato",
+   "motivo": "guadagno quasi tutto dal mercato (parte propria 20% del totale)"
+  },
+  {
+   "indirizzo": "0x5647249079e257329ecb6f46ed41821d3c69e7de",
+   "voce": "mercato",
+   "motivo": "guadagno quasi tutto dal mercato (parte propria 19% del totale)"
+  },
+  {
+   "indirizzo": "0x27c9fa86c91b84ddfa15de58c482ff662498d65d",
+   "voce": "caso",
+   "motivo": "parte propria 24% del totale, sotto il 40%"
+  },
+  {
+   "indirizzo": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
+   "voce": "caso",
+   "motivo": "parte propria 25% del totale, sotto il 40%; giorno migliore 147% della parte propria; leva massima 14.5"
+  },
+  {
+   "indirizzo": "0x856c35038594767646266bc7fd68dc26480e910d",
+   "voce": "caso",
+   "motivo": "parte propria 31% del totale, sotto il 40%"
+  },
+  {
+   "indirizzo": "0xbfc79c444c41a74516bf31237ebf586a231480b4",
+   "voce": "caso",
+   "motivo": "parte propria 22% del totale, sotto il 40%; leva massima 19.9"
+  },
+  {
+   "indirizzo": "0x3fc56e944aa7b1594c85861b2d46a07f82a2c0c1",
+   "voce": "mercato",
+   "motivo": "guadagno quasi tutto dal mercato (parte propria 7% del totale)"
+  },
+  {
+   "indirizzo": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
+   "voce": "mercato",
+   "motivo": "guadagno quasi tutto dal mercato (parte propria 6% del totale)"
+  },
+  {
+   "indirizzo": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+   "voce": "mercato",
+   "motivo": "guadagno quasi tutto dal mercato (parte propria 7% del totale)"
+  },
+  {
+   "indirizzo": "0x5b5d51203a0f9079f8aeb098a6523a13f298c060",
+   "voce": "mercato",
+   "motivo": "guadagno quasi tutto dal mercato (parte propria 4% del totale)"
+  },
+  {
+   "indirizzo": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+   "voce": "mercato",
+   "motivo": "guadagno quasi tutto dal mercato (parte propria 5% del totale)"
+  },
+  {
+   "indirizzo": "0xc30c7ea910a71ce06ae840868b0c7e47616ba4c9",
+   "voce": "mercato",
+   "motivo": "guadagno quasi tutto dal mercato (parte propria 2% del totale)"
+  },
+  {
+   "indirizzo": "0xb83de012dba672c76a7dbbbf3e459cb59d7d6e36",
+   "voce": "mercato",
+   "motivo": "guadagno quasi tutto dal mercato (parte propria 2% del totale)"
+  },
+  {
+   "indirizzo": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "voce": "mercato",
+   "motivo": "guadagno quasi tutto dal mercato (parte propria 4% del totale)"
+  },
+  {
+   "indirizzo": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53",
+   "voce": "caso",
+   "motivo": "parte propria non positiva"
+  },
+  {
+   "indirizzo": "0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
+   "voce": "mercato",
+   "motivo": "guadagno quasi tutto dal mercato (parte propria -94% del totale)"
+  },
+  {
+   "indirizzo": "0x92cbb22a9b9fc01da9914c9b39ed904dd61b859c",
+   "voce": "caso",
+   "motivo": "parte propria non positiva"
+  },
+  {
+   "indirizzo": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+   "voce": "caso",
+   "motivo": "parte propria non positiva"
+  },
+  {
+   "indirizzo": "0xb695651daa495f59dd2725c6fe98322d8b51a92d",
+   "voce": "mercato",
+   "motivo": "guadagno quasi tutto dal mercato (parte propria -12% del totale)"
+  },
+  {
+   "indirizzo": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
+   "voce": "mercato",
+   "motivo": "guadagno quasi tutto dal mercato (parte propria -9% del totale)"
+  },
+  {
+   "indirizzo": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
+   "voce": "mercato",
+   "motivo": "guadagno quasi tutto dal mercato (parte propria -14% del totale)"
+  },
+  {
+   "indirizzo": "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c",
+   "voce": "mercato",
+   "motivo": "guadagno quasi tutto dal mercato (parte propria -655% del totale)"
+  },
+  {
+   "indirizzo": "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3",
+   "voce": "caso",
+   "motivo": "parte propria non positiva"
+  }
+ ],
+ "nota": "Nessun conto rispetta le soglie di «costante» (regola 6): la parte propria non arriva al 40% del totale in nessun conto con il giorno migliore sotto il 50%. Voci delle soglie confermate, nessuna spostata a mano."
+}
