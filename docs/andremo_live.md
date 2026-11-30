@@ -1315,3 +1315,6 @@ nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). Ricerca nuov
 fonti su 25); controlli in avanti: niente di nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). Ricerca nuova: coda senza
 idee aperte. GitHub: ultime tre corse verdi; monitor e stato lanciati a mano; battito della macchina alle 15:40. Niente di nuovo capito; le
 notizie di oggi si leggono nel foglio dei fatti gravi di domattina alle 04:17.
+**30 novembre, 20:25 UTC, giro delle 20:17**: raccolta delle 20:19 (120 articoli nuovi, 25 fonti su 25); controlli in avanti: niente di
+nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). Ricerca nuova: coda senza idee aperte. GitHub: ultime tre corse verdi;
+monitor e stato lanciati a mano; battito della macchina alle 19:42. Niente di nuovo capito.
