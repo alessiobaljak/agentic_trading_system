@@ -1394,7 +1394,6 @@
   }
  ],
  "note": [
-  "30/11 03:00 Nessuna posizione; il giorno è a 0 e mancano 27,05. La condizione che aspettavo si è verificata. La 30m delle 02:30 chiude a 60392, sopra la resistenza 60200-60300, con volume 1,12x. Il MACD 30m passa sopra il segnale (istogramma da -10,9 a +16). L'istogramma MACD 15m sale a 59 e il prezzo sta sopra l'EMA50 15m 59857: i tre segnali concordano. Non inseguo a 60408. Compro con un limite a 60260, sul ritest della zona rotta, con 0,06 BTC a leva 5. Lo stop a 59950 sta sotto l'EMA21 15m 59987 ed è pari a circa 1 ATR15. L'obiettivo a 60780 sta prima dei massimi di ieri, 60833 e 60985. Netto stimato: circa +28 all'obiettivo, circa -22 allo stop. Se la 15m chiude di nuovo sotto 60200 con una lunga…",
   "30/11 03:15 Il limite lungo a 60260 è in attesa; il giorno è a 0 e mancano 27,05. Restano circa 62 chiamate. La 15m delle 03:00 chiude a 60486. Il prezzo consolida da 30 minuti fra 60330 e 60594, sopra la zona rotta 60200-60300, con volume basso (0,52x) e acquisti al 46%. I tre segnali concordano ancora. L'istogramma MACD 15m sale a 67,9, quello 30m è positivo (16) e il prezzo sta sopra l'EMA50 15m 59882. Sul 5m l'istogramma cala (33) ma il prezzo resta sopra l'EMA9 5m 60374. Non annullo per inseguire: il ritest su 60260 (EMA21 5m 60225) è plausibile, e da qui l'obiettivo 60780 lascerebbe poco spazio rispetto allo stop. Tengo il limite. Lo annullo se una 15m chiude sotto 60200 con un'ombra superiore lu…",
   "30/11 03:30 Il limite lungo a 60260 è ancora in attesa. Il giorno è a 0 e mancano 27,05. La 5m delle 03:25 è scesa a 60262 con il 22% di acquisti e volume 1,46x: ha toccato il ritest ma non è andata oltre il limite, quindi l'ordine non è stato eseguito. La 5m in corso risale a 60303 con il 62% di acquisti. La 15m delle 03:15 chiude a 60270, sopra la zona rotta 60200-60300, con un'ombra superiore e il 40% di acquisti. La 30m delle 03:00 chiude sul minimo: è un segnale di debolezza da tenere d'occhio. I tre segnali concordano ancora. L'istogramma MACD 15m è a 55,5 (cala, ma resta positivo), quello 30m sale a 23,3 e il prezzo sta sopra l'EMA50 15m 59897. Sul 5m l'istogramma è quasi a zero e il prezzo sta…",
   "30/11 03:45 Il limite lungo a 60260 è ancora in attesa. Il giorno è a 0 e mancano 27,05. La 15m delle 03:30 chiude a 60388. Il minimo a 60268 ha confermato il ritest della zona rotta 60200-60300, senza andare oltre il limite. La 5m in corso sale a 60400 con il 72% di acquisti. I tre segnali concordano ancora: l'istogramma MACD 15m è positivo (51,6) anche se cala, quello 30m sale a 23,3 e il prezzo sta sopra l'EMA50 15m 59916. Entrare a mercato a 60400 darebbe 380 punti verso l'obiettivo contro 450 di stop, quindi meno di 1:1: non inseguo. Annullare per rimettere il limite più alto mi costerebbe una chiamata senza ordine. Tengo il limite a 60260, con stop a 59950 e obiettivo a 60780. Lo annullo se una 1…",
@@ -1403,14 +1402,15 @@
   "30/11 04:30 Lungo da 60260 eseguito alle 04:19. Il giorno è a -2,86 e mancano 32,08. La 15m delle 04:15 chiude a 60232, nella zona rotta 60200-60300, con volume basso (0,60x) e il 34% di acquisti. È un ritest lento, non una vendita con volume. I tre segnali concordano ancora. Il MACD 15m (135) resta sopra il segnale, anche se l'istogramma cala a 20. Quello 30m è positivo (27). Il prezzo sta sopra l'EMA21 15m 60144 e l'EMA50 15m 59962. Sul 5m il prezzo è sull'EMA50 5m 60195, con l'istogramma negativo ma in rallentamento. Tengo lo stop a 59950 sotto l'EMA21 15m e l'obiettivo a 60780, prima dei massimi di ieri. Non stringo lo stop prima di +1 R. Valuto di uscire se una 15m chiude sotto 60100 con volume su…",
   "30/11 04:45 Tengo il lungo da 60260, eseguito alle 04:19. Il giorno è a +1,77 (-0,40 se chiudo) e mancano 27,45. La 15m delle 04:30 chiude a 60297 con il 51% di acquisti. Il minimo 60187 è sceso appena sotto la zona rotta 60200-60300 ed è stato ripreso subito, con volume basso (0,43x): è un ritest lento, non una vendita. I segnali concordano ancora. Il MACD 15m (130) resta sopra il segnale (118), anche se l'istogramma cala a 11,6. L'istogramma 30m è positivo (27). Il prezzo sta sopra l'EMA21 15m 60158 e l'EMA50 15m 59976. Sul 5m l'istogramma MACD negativo si riduce e il prezzo torna sull'EMA9 e sull'EMA21. Tengo lo stop a 59950 e l'obiettivo a 60780. Non stringo prima di +1 R. Valuto di uscire se una 1…",
   "30/11 05:00 Tengo il lungo da 60260, eseguito alle 04:19. Il giorno è a +2,62 (+0,45 se chiudo) e mancano 26,60. La 15m delle 04:45 chiude a 60306, con un minimo crescente (60265) e volume bassissimo (0,25x): il ritest della zona rotta 60200-60300 regge, ma il mercato è fermo, come di solito accade prima dell'apertura europea. I segnali concordano ancora, anche se il 15m si indebolisce. Il MACD 15m (125) resta sopra il segnale (119), con l'istogramma in calo a 5,25. L'istogramma 30m è positivo (25) e il prezzo sta sopra l'EMA21 15m 60171 e l'EMA50 15m 59989. Sul 5m l'istogramma negativo si riduce da 4 candele. Tengo lo stop a 59950 e l'obiettivo a 60780. Non stringo prima di +1 R. Esco a mercato se una…",
-  "30/11 05:15 Tengo il lungo da 60260. Il giorno è a +6,31 (+4,14 se chiudo) e mancano 22,91. La 15m delle 05:00 è salita a 60612 con volume 1,02x, ma ha chiuso a 60371 con una lunga ombra superiore. È la terza spinta respinta fra 60550 e 60632: la resistenza va rispettata, anche se i minimi crescenti (60187, 60265, 60306) tengono la zona rotta. I segnali concordano ancora. Il MACD 15m (124) resta sopra il segnale, con l'istogramma piatto a 4. Il MACD 30m sale a 157 sopra il segnale 132, con l'istogramma a 25. Il prezzo sta sopra l'EMA21 15m 60189 e l'EMA50 15m 60004. Il massimo a favore è stato +0,98 R: non stringo lo stop prima di +1 R chiuso. Tengo lo stop a 59950 e l'obiettivo a 60780, che basta da s…"
+  "30/11 05:15 Tengo il lungo da 60260. Il giorno è a +6,31 (+4,14 se chiudo) e mancano 22,91. La 15m delle 05:00 è salita a 60612 con volume 1,02x, ma ha chiuso a 60371 con una lunga ombra superiore. È la terza spinta respinta fra 60550 e 60632: la resistenza va rispettata, anche se i minimi crescenti (60187, 60265, 60306) tengono la zona rotta. I segnali concordano ancora. Il MACD 15m (124) resta sopra il segnale, con l'istogramma piatto a 4. Il MACD 30m sale a 157 sopra il segnale 132, con l'istogramma a 25. Il prezzo sta sopra l'EMA21 15m 60189 e l'EMA50 15m 60004. Il massimo a favore è stato +0,98 R: non stringo lo stop prima di +1 R chiuso. Tengo lo stop a 59950 e l'obiettivo a 60780, che basta da s…",
+  "30/11 05:30 Tengo il lungo da 60260. Il giorno è a -3,02 (-5,19 se chiudo) e mancano 32,24. La 15m delle 05:15 chiude a 60242 con il 32% di acquisti, ma con volume basso (0,47x). L'istogramma MACD 15m passa a -6,25: è il primo segnale che si incrina, dopo tre spinte respinte fra 60550 e 60632. Il quadro però non è rotto. Il MACD 30m resta sopra il segnale (istogramma 16,8). Il prezzo sta sopra l'EMA21 15m 60194 e l'EMA50 15m 60013, e i minimi della zona rotta (60187) tengono. La 5m in corso scende con il 6% di acquisti ma con poco volume. Le uscite anticipate mi sono costate in passato, quindi non chiudo solo per una 15m debole. Tengo lo stop a 59950 e l'obiettivo a 60780. Esco a mercato se una 15m chi…"
  ],
  "estraneo": null,
  "giorno": "2026-11-30",
  "conto_mezzanotte": 901.7074611219928,
  "fermo_fino": null,
  "esaurito": false,
- "ultima": "2026-11-30T05:15:10.149706+00:00",
+ "ultima": "2026-11-30T05:30:19.320356+00:00",
  "ultimo_scarto": null,
  "cambi_approccio": 20,
  "approccio": "Opero solo se MACD 15m, MACD 30m e posizione rispetto all'EMA50 15m concordano su candele chiuse. Non inseguo: compro o vendo con un limite il ritest del livello rotto. Stop ad almeno 1 ATR15, obiettivo prima della resistenza.",
@@ -1723,17 +1723,17 @@
  "prossimo_n": 34,
  "discesa_dalle": "2026-11-30T00:00:19.828227+00:00",
  "massimo_giorno": 920.5895641653926,
- "discesa_max_giorno": 18.045223043399915,
+ "discesa_max_giorno": 27.171223043399777,
  "ultimo_costo_massimo": 0.5006,
  "stat_giorno": {
-  "chiamate": 22,
-  "costo": 1.266657,
+  "chiamate": 23,
+  "costo": 1.324614,
   "esiti": {
-   "ok": 22
+   "ok": 23
   },
-  "durata_tot": 239.2,
+  "durata_tot": 251.2,
   "durata_max": 19.1,
-  "uscita_tot": 19784
+  "uscita_tot": 20815
  },
  "costo_medio_ieri": 0.06138160810810811,
  "prezzo_inizio_giorno": 59990.6,
