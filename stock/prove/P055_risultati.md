@@ -1,6 +1,8 @@
 # Prova 55 — risultati
 
-Calcolato da `python -m stock.prove.p055` il 2026-11-29 02:46 UTC con le regole di `P055_mese_del_dividendo.md` (committate prima). Dal 2017-01-03 al 2024-12-31. Nel conto dell'asticella: 112 serie.
+**Riesame del 2026-11-30 con i contanti al tasso dei buoni del Tesoro** (`METODO.md`, sezione 4: dalla prova 54 i contanti rendono il DTB3; la prima versione di questi risultati li teneva a zero ed è nella storia di git). Rifatto da `python -m stock.prove.p055r` (`riesame_contanti.py`) con le stesse regole e lo stesso esame; DTB3 di FRED dal 1954-01-04 al 2026-11-25. I contanti comprendono i soldi delle vendite allo scoperto, come la prova 58; le cifre in dollari del simulatore (costi, valore finale) restano con i contanti a zero. **Con i contanti a zero** (la versione di prima): Sharpe con i costi -1.25, con i costi doppi -2.38, senza costi 0.99; guadagno totale con i costi -21.4%.
+
+Calcolato da `python -m stock.prove.p055` il 2026-11-30 11:22 UTC con le regole di `P055_mese_del_dividendo.md` (committate prima). Dal 2017-01-03 al 2024-12-31. Nel conto dell'asticella: 118 serie.
 
 **Le ambiguità chiuse così** (la lettura più letterale delle regole, scritta prima di vedere il risultato):
 
@@ -23,15 +25,15 @@ Calcolato da `python -m stock.prove.p055` il 2026-11-29 02:46 UTC con le regole 
 
 | | La strategia | Tenere lo SPY |
 |---|---|---|
-| Guadagno totale senza costi / con i costi / costi doppi | +15.1% / -21.4% / -51.0% | +197.2% |
-| **1.** Sharpe annuo con i costi | **-1.25** (senza costi 0.99) | 0.85 |
-| **2.** Sharpe corretto (soglia 0.80) | 0.00 (lo Sharpe annuo del migliore fra prove senza vantaggio 1.22; gruppi 38, di cui 7 perdenti fuori dalla varianza; con tutti i gruppi nella varianza 0.00; t dello Sharpe -3.53) | — |
-| **3.** Sharpe con i costi doppi (> 0) | -2.38 | — |
-| **4.** Trimestri in guadagno (60%) | 4 su 32 (12%) | — |
-| Perdita massima dal picco | -21.3% | -33.8% |
-| Anno per anno | 2017: -3.8% 2018: -4.4% 2019: -3.0% 2020: -1.5% 2021: +0.2% 2022: -4.8% 2023: -2.1% 2024: -4.3% | — |
+| Guadagno totale senza costi / con i costi / costi doppi | +35.3% / -7.8% / -42.7% | +197.2% |
+| **1.** Sharpe annuo con i costi | **-0.42** (senza costi 2.11) | 0.85 |
+| **2.** Sharpe corretto (soglia 0.80) | 0.00 (lo Sharpe annuo del migliore fra prove senza vantaggio 1.20; gruppi 40, di cui 6 perdenti fuori dalla varianza; con tutti i gruppi nella varianza 0.00; t dello Sharpe -1.17) | — |
+| **3.** Sharpe con i costi doppi (> 0) | -1.86 | — |
+| **4.** Trimestri in guadagno (60%) | 11 su 32 (34%) | — |
+| Perdita massima dal picco | -12.2% | -33.8% |
+| Anno per anno | 2017: -2.9% 2018: -2.7% 2019: -1.1% 2020: -1.1% 2021: +0.2% 2022: -3.0% 2023: +2.5% 2024: +0.1% | — |
 | **Esito da sola** | **bocciata** | |
 
-**Per entrare nella miscela** (giorni in comune dal 2017-01-03 al 2024-12-31): Sharpe della parte -1.25, con i costi doppi -2.38; correlazione con la miscela 0.43 (soglia 0,3); miscela nuova 0.94 contro 1.07 della miscela e 0.85 del tenere lo SPY; **t dello Sharpe della parte -3.53, senza marzo 2020 -3.33 (soglia 1,3 tutti e due)**; **miscela nuova più alta nel 0% dei campionamenti (soglia 80%)**. **Esito: non entra**
+**Per entrare nella miscela** (giorni in comune dal 2017-01-03 al 2024-12-31): Sharpe della parte -0.42, con i costi doppi -1.86; correlazione con la miscela 0.43 (soglia 0,3); miscela nuova 1.00 contro 1.07 della miscela e 0.85 del tenere lo SPY; **t dello Sharpe della parte -1.17, senza marzo 2020 -0.92 (soglia 1,3 tutti e due)**; **miscela nuova più alta nel 0% dei campionamenti (soglia 80%)**. **Esito: non entra**
 
 Se passa uno dei due esami: revisore separato, poi il periodo chiuso una volta (prima si controlla nel registro la famiglia «dividendi», prova 40). Nel conto: 2 prove (la strategia e la miscela).
