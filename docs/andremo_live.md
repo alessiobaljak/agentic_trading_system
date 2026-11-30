@@ -1311,3 +1311,7 @@ cinque, dall'elenco pubblico dei contratti di Binance (EVAA, IRYS, PIEVERSE, UAI
 **30 novembre, 12:25 UTC, giro delle 12:17**: raccolta delle 12:18 (117 articoli nuovi, 25 fonti su 25); controlli in avanti: niente di
 nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). Ricerca nuova: coda senza idee aperte. GitHub: ultime corse verdi
 (una annullata perché sostituita da una più nuova); monitor e stato lanciati a mano; battito della macchina alle 11:38. Niente di nuovo capito.
+**30 novembre, 16:25 UTC, giro delle 16:17**: raccolta delle 16:19 (176 articoli nuovi in 4 ore, il numero più alto della settimana; 25
+fonti su 25); controlli in avanti: niente di nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). Ricerca nuova: coda senza
+idee aperte. GitHub: ultime tre corse verdi; monitor e stato lanciati a mano; battito della macchina alle 15:40. Niente di nuovo capito; le
+notizie di oggi si leggono nel foglio dei fatti gravi di domattina alle 04:17.
