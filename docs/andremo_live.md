@@ -1284,3 +1284,9 @@ di Hyperliquid: la mappa ha letto 795 candidati su 1.500 nei 4 minuti (18 lettur
 posizioni aperte (prima 329; nella prova del 27 novembre 600, con 1.228 candidati letti): meglio di prima, meno del previsto (backlog,
 voce di Hyperliquid). Le balene: 4 conti con il conto a leva a zero saltati, 20 scelti. Controlli in avanti: niente di nuovo. Il giudice
 delle balene si lancia alle 04:17. **Capito**: Hyperliquid oggi ha risposto più piano (795 letture in 4 minuti contro 1.228 nella prova).
+**30 novembre, 04:40 UTC, giro delle 04:17 (lunedì)**: raccolta delle 04:19 (27 articoli nuovi, 25 fonti su 25); fatti gravi: nessun caso
+nuovo (WLFI, XMR, HYPE, LINK, AAVE, UNI già segnati nei 7 giorni prima); voce 14: un «sì» (HYPE). **Il giudice delle balene, primo lunedì**:
+24 conti giudicabili, nessun «costante» (15 mercato, 9 caso): nessun conto di Hyperliquid guadagna in modo suo e costante, quasi tutto
+viene dal movimento del mercato (giudizio committato alle 04:22). Il demo dal 9 novembre +5,01% contro +3,36% del paper: negli ultimi tre
+giorni il demo ha fatto 3,89 punti più del paper; da capire nel confronto settimanale di oggi. **Capito**: il gruppo delle balene non ha
+nessun conto da copiare con le regole scritte prima.
