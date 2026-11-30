@@ -1,0 +1,63 @@
+{
+ "giudizi": [
+  "2026-11-30"
+ ],
+ "g1": {
+  "2026-10-26": 0.03214856101691543,
+  "2026-11-02": 0.022140269324544937,
+  "2026-11-09": -0.004531082917945128
+ },
+ "gruppi": {
+  "a": {
+   "nome": "(a) i «costanti»",
+   "settimane": {},
+   "tratti": [],
+   "riassunto": {
+    "netto": {
+     "settimane": 0
+    },
+    "netta_zero": {
+     "settimane": 0
+    },
+    "solo_netta": {
+     "settimane": 0
+    },
+    "correlazione_paniere": null
+   }
+  },
+  "b": {
+   "nome": "(b) tutti i giudicabili",
+   "settimane": {},
+   "tratti": [],
+   "riassunto": {
+    "netto": {
+     "settimane": 0
+    },
+    "netta_zero": {
+     "settimane": 0
+    },
+    "solo_netta": {
+     "settimane": 0
+    },
+    "correlazione_paniere": null
+   }
+  },
+  "c": {
+   "nome": "(c) «mercato» e «caso» (controllo)",
+   "settimane": {},
+   "tratti": [],
+   "riassunto": {
+    "netto": {
+     "settimane": 0
+    },
+    "netta_zero": {
+     "settimane": 0
+    },
+    "solo_netta": {
+     "settimane": 0
+    },
+    "correlazione_paniere": null
+   }
+  }
+ }
+}
