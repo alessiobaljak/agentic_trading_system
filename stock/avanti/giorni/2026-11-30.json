@@ -1,0 +1,116 @@
+{
+ "giorno": "2026-11-30",
+ "valore_conto": 97966.58,
+ "ordini": [
+  {
+   "simbolo": "MU",
+   "lato": "buy",
+   "quantita": 13,
+   "stop": 670.0,
+   "obiettivo": 862.5,
+   "riferimento": 687.5,
+   "id": "f1e2cce7-2067-49b1-86ea-a2790f7763fb",
+   "nome": "candela15-2026-11-30-MU",
+   "inviato": "2026-11-30T09:45:07.625453495-05:00"
+  },
+  {
+   "simbolo": "NVDA",
+   "lato": "buy",
+   "quantita": 64,
+   "stop": 146.89,
+   "obiettivo": 167.08,
+   "riferimento": 148.725,
+   "id": "be5badac-1b48-42db-9e15-dde98a8ea9bc",
+   "nome": "candela15-2026-11-30-NVDA",
+   "inviato": "2026-11-30T09:45:07.848559256-05:00"
+  },
+  {
+   "simbolo": "SNDK",
+   "lato": "buy",
+   "quantita": 102,
+   "stop": 89.94,
+   "obiettivo": 128.06,
+   "riferimento": 93.405,
+   "id": "90427b54-c242-4a97-a4d5-ba517b91bc06",
+   "nome": "candela15-2026-11-30-SNDK",
+   "inviato": "2026-11-30T09:45:08.304728386-05:00"
+  },
+  {
+   "simbolo": "AAPL",
+   "lato": "sell",
+   "quantita": 26,
+   "stop": 359.38,
+   "obiettivo": 348.99,
+   "riferimento": 358.44,
+   "id": "162f57a0-abe0-49db-a07a-7588e3f1ed67",
+   "nome": "candela15-2026-11-30-AAPL",
+   "inviato": "2026-11-30T09:45:08.662392607-05:00"
+  },
+  {
+   "simbolo": "META",
+   "lato": "buy",
+   "quantita": 15,
+   "stop": 626.85,
+   "obiettivo": 706.87,
+   "riferimento": 634.12,
+   "id": "bede7a86-ca5a-4170-9cf5-cde4b00ed9f0",
+   "nome": "candela15-2026-11-30-META",
+   "inviato": "2026-11-30T09:45:08.932853542-05:00"
+  },
+  {
+   "simbolo": "TSLA",
+   "lato": "sell",
+   "quantita": 23,
+   "stop": 416.81,
+   "obiettivo": 333.7,
+   "riferimento": 409.25,
+   "id": "2c81f9dd-7811-4715-8653-db8025c6109e",
+   "nome": "candela15-2026-11-30-TSLA",
+   "inviato": "2026-11-30T09:45:09.309774979-05:00"
+  },
+  {
+   "simbolo": "MSFT",
+   "lato": "sell",
+   "quantita": 19,
+   "stop": 494.99,
+   "obiettivo": 478.87,
+   "riferimento": 493.525,
+   "id": "4050ca47-eb88-48bf-9958-6c72e8c46b90",
+   "nome": "candela15-2026-11-30-MSFT",
+   "inviato": "2026-11-30T09:45:09.596376935-05:00"
+  },
+  {
+   "simbolo": "AMD",
+   "lato": "sell",
+   "quantita": 22,
+   "stop": 437.32,
+   "obiettivo": 367.03,
+   "riferimento": 430.93,
+   "id": "1eee0a9e-febe-4924-8c70-27ab5ca6ed41",
+   "nome": "candela15-2026-11-30-AMD",
+   "inviato": "2026-11-30T09:45:09.837395486-05:00"
+  },
+  {
+   "simbolo": "INTC",
+   "lato": "sell",
+   "quantita": 166,
+   "stop": 58.92,
+   "obiettivo": 44.9,
+   "riferimento": 57.65,
+   "id": "69a45bfa-0d88-4b52-8de1-0fc2bb268f06",
+   "nome": "candela15-2026-11-30-INTC",
+   "inviato": "2026-11-30T09:45:10.077747457-05:00"
+  },
+  {
+   "simbolo": "AMZN",
+   "lato": "buy",
+   "quantita": 37,
+   "stop": 255.83,
+   "obiettivo": 269.47,
+   "riferimento": 257.07,
+   "id": "a821d38e-cb5c-42bf-8a64-2ce395827911",
+   "nome": "candela15-2026-11-30-AMZN",
+   "inviato": "2026-11-30T09:45:10.382578838-05:00"
+  }
+ ]
+}
