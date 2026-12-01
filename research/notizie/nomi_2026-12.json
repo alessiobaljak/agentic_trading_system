@@ -1,0 +1,1678 @@
+{
+"fatto": "2026-12-01 00:18",
+"monete": 1000,
+"elenco": {
+"BTCUSDT": {
+"sigla": "BTC",
+"nome": "Bitcoin"
+},
+"ETHUSDT": {
+"sigla": "ETH",
+"nome": "Ethereum"
+},
+"BNBUSDT": {
+"sigla": "BNB",
+"nome": "BNB"
+},
+"XRPUSDT": {
+"sigla": "XRP",
+"nome": "XRP"
+},
+"SOLUSDT": {
+"sigla": "SOL",
+"nome": "Solana"
+},
+"TRXUSDT": {
+"sigla": "TRX",
+"nome": "TRON"
+},
+"HYPEUSDT": {
+"sigla": "HYPE",
+"nome": "Hyperliquid"
+},
+"ZECUSDT": {
+"sigla": "ZEC",
+"nome": "Zcash"
+},
+"DOGEUSDT": {
+"sigla": "DOGE",
+"nome": "Dogecoin"
+},
+"XMRUSDT": {
+"sigla": "XMR",
+"nome": "Monero"
+},
+"LINKUSDT": {
+"sigla": "LINK",
+"nome": "Chainlink"
+},
+"ADAUSDT": {
+"sigla": "ADA",
+"nome": "Cardano"
+},
+"XLMUSDT": {
+"sigla": "XLM",
+"nome": "Stellar"
+},
+"BCHUSDT": {
+"sigla": "BCH",
+"nome": "Bitcoin Cash"
+},
+"NEARUSDT": {
+"sigla": "NEAR",
+"nome": "NEAR Protocol"
+},
+"LTCUSDT": {
+"sigla": "LTC",
+"nome": "Litecoin"
+},
+"CCUSDT": {
+"sigla": "CC",
+"nome": "Canton"
+},
+"AVAXUSDT": {
+"sigla": "AVAX",
+"nome": "Avalanche"
+},
+"UNIUSDT": {
+"sigla": "UNI",
+"nome": "Uniswap"
+},
+"GRAMUSDT": {
+"sigla": "GRAM",
+"nome": "Gram (prev. Toncoin)"
+},
+"SUIUSDT": {
+"sigla": "SUI",
+"nome": "Sui"
+},
+"HBARUSDT": {
+"sigla": "HBAR",
+"nome": "Hedera"
+},
+"1000SHIBUSDT": {
+"sigla": "SHIB",
+"nome": "Shiba Inu"
+},
+"TAOUSDT": {
+"sigla": "TAO",
+"nome": "Bittensor"
+},
+"QNTUSDT": {
+"sigla": "QNT",
+"nome": "Quant"
+},
+"BTWUSDT": {
+"sigla": "BTW",
+"nome": "Bitway"
+},
+"MUSDT": {
+"sigla": "M",
+"nome": "MemeCore"
+},
+"1000PEPEUSDT": {
+"sigla": "PEPE",
+"nome": "Pepe"
+},
+"AAVEUSDT": {
+"sigla": "AAVE",
+"nome": "Aave"
+},
+"ENAUSDT": {
+"sigla": "ENA",
+"nome": "Ethena"
+},
+"JSTUSDT": {
+"sigla": "JST",
+"nome": "JUST"
+},
+"ONDOUSDT": {
+"sigla": "ONDO",
+"nome": "Ondo"
+},
+"ASTERUSDT": {
+"sigla": "ASTER",
+"nome": "Aster"
+},
+"VVVUSDT": {
+"sigla": "VVV",
+"nome": "Venice Token"
+},
+"SKYUSDT": {
+"sigla": "SKY",
+"nome": "Sky"
+},
+"DOTUSDT": {
+"sigla": "DOT",
+"nome": "Polkadot"
+},
+"MORPHOUSDT": {
+"sigla": "MORPHO",
+"nome": "Morpho"
+},
+"ICPUSDT": {
+"sigla": "ICP",
+"nome": "Internet Computer"
+},
+"PUMPUSDT": {
+"sigla": "PUMP",
+"nome": "Pump.fun"
+},
+"PIEVERSEUSDT": {
+"sigla": "PIEVERSE",
+"nome": "Pieverse"
+},
+"WLDUSDT": {
+"sigla": "WLD",
+"nome": "Worldcoin"
+},
+"ETCUSDT": {
+"sigla": "ETC",
+"nome": "Ethereum Classic"
+},
+"NIGHTUSDT": {
+"sigla": "NIGHT",
+"nome": "Midnight"
+},
+"JUPUSDT": {
+"sigla": "JUP",
+"nome": "Jupiter"
+},
+"ARBUSDT": {
+"sigla": "ARB",
+"nome": "Arbitrum"
+},
+"POLUSDT": {
+"sigla": "POL",
+"nome": "POL (ex-MATIC)"
+},
+"KASUSDT": {
+"sigla": "KAS",
+"nome": "Kaspa"
+},
+"RENDERUSDT": {
+"sigla": "RENDER",
+"nome": "Render"
+},
+"ALGOUSDT": {
+"sigla": "ALGO",
+"nome": "Algorand"
+},
+"LITUSDT": {
+"sigla": "LIT",
+"nome": "Lighter"
+},
+"ATOMUSDT": {
+"sigla": "ATOM",
+"nome": "Cosmos Hub"
+},
+"INJUSDT": {
+"sigla": "INJ",
+"nome": "Injective"
+},
+"STXUSDT": {
+"sigla": "STX",
+"nome": "Stacks"
+},
+"CAKEUSDT": {
+"sigla": "CAKE",
+"nome": "PancakeSwap"
+},
+"DASHUSDT": {
+"sigla": "DASH",
+"nome": "Dash"
+},
+"ZROUSDT": {
+"sigla": "ZRO",
+"nome": "LayerZero"
+},
+"FILUSDT": {
+"sigla": "FIL",
+"nome": "Filecoin"
+},
+"ETHFIUSDT": {
+"sigla": "ETHFI",
+"nome": "Ether.fi"
+},
+"STABLEUSDT": {
+"sigla": "STABLE",
+"nome": "​​Stable"
+},
+"WLFIUSDT": {
+"sigla": "WLFI",
+"nome": "World Liberty Financial"
+},
+"VETUSDT": {
+"sigla": "VET",
+"nome": "VeChain"
+},
+"PYTHUSDT": {
+"sigla": "PYTH",
+"nome": "Pyth Network"
+},
+"RAYUSDT": {
+"sigla": "RAY",
+"nome": "Raydium"
+},
+"APTUSDT": {
+"sigla": "APT",
+"nome": "Aptos"
+},
+"TIAUSDT": {
+"sigla": "TIA",
+"nome": "Celestia"
+},
+"FFUSDT": {
+"sigla": "FF",
+"nome": "Falcon Finance"
+},
+"AEROUSDT": {
+"sigla": "AERO",
+"nome": "Aero"
+},
+"BTTUSDT": {
+"sigla": "BTT",
+"nome": "BitTorrent"
+},
+"BSVUSDT": {
+"sigla": "BSV",
+"nome": "Bitcoin SV"
+},
+"FETUSDT": {
+"sigla": "FET",
+"nome": "Artificial Superintelligence Alliance"
+},
+"PENGUUSDT": {
+"sigla": "PENGU",
+"nome": "Pudgy Penguins"
+},
+"KITEUSDT": {
+"sigla": "KITE",
+"nome": "Kite"
+},
+"CRVUSDT": {
+"sigla": "CRV",
+"nome": "Curve DAO"
+},
+"SUNUSDT": {
+"sigla": "SUN",
+"nome": "Sun Token"
+},
+"UBUSDT": {
+"sigla": "UB",
+"nome": "Unibase"
+},
+"GRASSUSDT": {
+"sigla": "GRASS",
+"nome": "Grass"
+},
+"SPXUSDT": {
+"sigla": "SPX",
+"nome": "SPX6900"
+},
+"1000LUNCUSDT": {
+"sigla": "LUNC",
+"nome": "Terra Luna Classic"
+},
+"XTZUSDT": {
+"sigla": "XTZ",
+"nome": "Tezos"
+},
+"SEIUSDT": {
+"sigla": "SEI",
+"nome": "Sei"
+},
+"VIRTUALUSDT": {
+"sigla": "VIRTUAL",
+"nome": "Virtuals Protocol"
+},
+"STRKUSDT": {
+"sigla": "STRK",
+"nome": "Starknet"
+},
+"MONUSDT": {
+"sigla": "MON",
+"nome": "Monad"
+},
+"XPLUSDT": {
+"sigla": "XPL",
+"nome": "Plasma"
+},
+"TRUMPUSDT": {
+"sigla": "TRUMP",
+"nome": "Official Trump"
+},
+"FRAXUSDT": {
+"sigla": "FRAX",
+"nome": "Legacy Frax Dollar"
+},
+"PENDLEUSDT": {
+"sigla": "PENDLE",
+"nome": "Pendle"
+},
+"LDOUSDT": {
+"sigla": "LDO",
+"nome": "Lido DAO"
+},
+"1000BONKUSDT": {
+"sigla": "BONK",
+"nome": "Bonk"
+},
+"RUNEUSDT": {
+"sigla": "RUNE",
+"nome": "THORChain"
+},
+"KAIAUSDT": {
+"sigla": "KAIA",
+"nome": "Kaia"
+},
+"GRTUSDT": {
+"sigla": "GRT",
+"nome": "The Graph"
+},
+"SENTUSDT": {
+"sigla": "SENT",
+"nome": "Sentient"
+},
+"COMPUSDT": {
+"sigla": "COMP",
+"nome": "Compound"
+},
+"CFXUSDT": {
+"sigla": "CFX",
+"nome": "Conflux"
+},
+"SOONUSDT": {
+"sigla": "SOON",
+"nome": "SOON"
+},
+"OPUSDT": {
+"sigla": "OP",
+"nome": "Optimism"
+},
+"1000FLOKIUSDT": {
+"sigla": "FLOKI",
+"nome": "FLOKI"
+},
+"JASMYUSDT": {
+"sigla": "JASMY",
+"nome": "JasmyCoin"
+},
+"IOTAUSDT": {
+"sigla": "IOTA",
+"nome": "IOTA"
+},
+"AKTUSDT": {
+"sigla": "AKT",
+"nome": "Akash Network"
+},
+"ARUSDT": {
+"sigla": "AR",
+"nome": "Arweave"
+},
+"ENSUSDT": {
+"sigla": "ENS",
+"nome": "Ethereum Name Service"
+},
+"KMNOUSDT": {
+"sigla": "KMNO",
+"nome": "Kamino"
+},
+"CAPUSDT": {
+"sigla": "CAP",
+"nome": "Cap"
+},
+"WIFUSDT": {
+"sigla": "WIF",
+"nome": "dogwifhat"
+},
+"ZAMAUSDT": {
+"sigla": "ZAMA",
+"nome": "Zama"
+},
+"THETAUSDT": {
+"sigla": "THETA",
+"nome": "Theta Network"
+},
+"JTOUSDT": {
+"sigla": "JTO",
+"nome": "Jito"
+},
+"FLUIDUSDT": {
+"sigla": "FLUID",
+"nome": "Fluid"
+},
+"SUSDT": {
+"sigla": "S",
+"nome": "Sonic"
+},
+"TWTUSDT": {
+"sigla": "TWT",
+"nome": "Trust Wallet"
+},
+"QUSDT": {
+"sigla": "Q",
+"nome": "Quack AI"
+},
+"XCNUSDT": {
+"sigla": "XCN",
+"nome": "Onyxcoin"
+},
+"AXSUSDT": {
+"sigla": "AXS",
+"nome": "Axie Infinity"
+},
+"BATUSDT": {
+"sigla": "BAT",
+"nome": "Basic Attention"
+},
+"MANAUSDT": {
+"sigla": "MANA",
+"nome": "Decentraland"
+},
+"NEOUSDT": {
+"sigla": "NEO",
+"nome": "NEO"
+},
+"EIGENUSDT": {
+"sigla": "EIGEN",
+"nome": "EigenCloud (prev. EigenLayer)"
+},
+"BRUSDT": {
+"sigla": "BR",
+"nome": "Bedrock"
+},
+"AUSDT": {
+"sigla": "A",
+"nome": "Vaulta"
+},
+"CVXUSDT": {
+"sigla": "CVX",
+"nome": "Convex Finance"
+},
+"1000XECUSDT": {
+"sigla": "XEC",
+"nome": "eCash"
+},
+"EVAAUSDT": {
+"sigla": "EVAA",
+"nome": "EVAA Protocol"
+},
+"SANDUSDT": {
+"sigla": "SAND",
+"nome": "The Sandbox"
+},
+"METUSDT": {
+"sigla": "MET",
+"nome": "Meteora"
+},
+"AWEUSDT": {
+"sigla": "AWE",
+"nome": "AWE Network"
+},
+"OUSDT": {
+"sigla": "O",
+"nome": "o1.exchange"
+},
+"GLMUSDT": {
+"sigla": "GLM",
+"nome": "Golem"
+},
+"CHZUSDT": {
+"sigla": "CHZ",
+"nome": "Chiliz"
+},
+"GMXUSDT": {
+"sigla": "GMX",
+"nome": "GMX"
+},
+"2ZUSDT": {
+"sigla": "2Z",
+"nome": "DoubleZero"
+},
+"EDGEUSDT": {
+"sigla": "EDGE",
+"nome": "edgeX"
+},
+"GENIUSUSDT": {
+"sigla": "GENIUS",
+"nome": "Genius"
+},
+"IMXUSDT": {
+"sigla": "IMX",
+"nome": "Immutable"
+},
+"SFPUSDT": {
+"sigla": "SFP",
+"nome": "SafePal"
+},
+"SNXUSDT": {
+"sigla": "SNX",
+"nome": "Synthetix"
+},
+"FARTCOINUSDT": {
+"sigla": "FARTCOIN",
+"nome": "Fartcoin"
+},
+"USELESSUSDT": {
+"sigla": "USELESS",
+"nome": "Useless Coin"
+},
+"SYRUPUSDT": {
+"sigla": "SYRUP",
+"nome": "Maple Finance"
+},
+"PROMUSDT": {
+"sigla": "PROM",
+"nome": "Prom"
+},
+"PONSUSDT": {
+"sigla": "PONS",
+"nome": "Pons"
+},
+"1INCHUSDT": {
+"sigla": "1INCH",
+"nome": "1INCH"
+},
+"RSRUSDT": {
+"sigla": "RSR",
+"nome": "Reserve Rights"
+},
+"ONEUSDT": {
+"sigla": "ONE",
+"nome": "ONEchain"
+},
+"SUPERUSDT": {
+"sigla": "SUPER",
+"nome": "SuperVerse"
+},
+"ICNTUSDT": {
+"sigla": "ICNT",
+"nome": "Impossible Cloud Network Token"
+},
+"ORCAUSDT": {
+"sigla": "ORCA",
+"nome": "Orca"
+},
+"QTUMUSDT": {
+"sigla": "QTUM",
+"nome": "Qtum"
+},
+"PLUMEUSDT": {
+"sigla": "PLUME",
+"nome": "Plume"
+},
+"ATHUSDT": {
+"sigla": "ATH",
+"nome": "Aethir"
+},
+"GALAUSDT": {
+"sigla": "GALA",
+"nome": "GALA"
+},
+"SKRUSDT": {
+"sigla": "SKR",
+"nome": "Seeker"
+},
+"APEUSDT": {
+"sigla": "APE",
+"nome": "ApeCoin"
+},
+"EGLDUSDT": {
+"sigla": "EGLD",
+"nome": "MultiversX"
+},
+"ZENUSDT": {
+"sigla": "ZEN",
+"nome": "Horizen"
+},
+"ZKUSDT": {
+"sigla": "ZK",
+"nome": "ZKsync"
+},
+"ZRXUSDT": {
+"sigla": "ZRX",
+"nome": "0x Protocol"
+},
+"FORMUSDT": {
+"sigla": "FORM",
+"nome": "Four"
+},
+"GASUSDT": {
+"sigla": "GAS",
+"nome": "Gas"
+},
+"0GUSDT": {
+"sigla": "0G",
+"nome": "0G"
+},
+"TAGUSDT": {
+"sigla": "TAG",
+"nome": "TAGGER"
+},
+"SAFEUSDT": {
+"sigla": "SAFE",
+"nome": "Safe"
+},
+"WUSDT": {
+"sigla": "W",
+"nome": "Wormhole"
+},
+"DYDXUSDT": {
+"sigla": "DYDX",
+"nome": "dYdX"
+},
+"REDUSDT": {
+"sigla": "RED",
+"nome": "RedStone"
+},
+"1000CHEEMSUSDT": {
+"sigla": "CHEEMS",
+"nome": "Cheems Token"
+},
+"WALUSDT": {
+"sigla": "WAL",
+"nome": "Walrus"
+},
+"HOTUSDT": {
+"sigla": "HOT",
+"nome": "Holo"
+},
+"CHIPUSDT": {
+"sigla": "CHIP",
+"nome": "USD.AI"
+},
+"COWUSDT": {
+"sigla": "COW",
+"nome": "CoW Protocol"
+},
+"YFIUSDT": {
+"sigla": "YFI",
+"nome": "yearn.finance"
+},
+"ARIAUSDT": {
+"sigla": "ARIA",
+"nome": "Aria.AI"
+},
+"ESPUSDT": {
+"sigla": "ESP",
+"nome": "Espresso"
+},
+"ORDIUSDT": {
+"sigla": "ORDI",
+"nome": "ORDI"
+},
+"LPTUSDT": {
+"sigla": "LPT",
+"nome": "Livepeer"
+},
+"MINAUSDT": {
+"sigla": "MINA",
+"nome": "Mina Protocol"
+},
+"NMRUSDT": {
+"sigla": "NMR",
+"nome": "Numeraire"
+},
+"GPSUSDT": {
+"sigla": "GPS",
+"nome": "GoPlus Security"
+},
+"ARKMUSDT": {
+"sigla": "ARKM",
+"nome": "Arkham"
+},
+"BANUSDT": {
+"sigla": "BAN",
+"nome": "Comedian"
+},
+"ZETAUSDT": {
+"sigla": "ZETA",
+"nome": "ZetaChain"
+},
+"VELVETUSDT": {
+"sigla": "VELVET",
+"nome": "Velvet"
+},
+"MELANIAUSDT": {
+"sigla": "MELANIA",
+"nome": "Melania Meme"
+},
+"MAGMAUSDT": {
+"sigla": "MAGMA",
+"nome": "Magma Finance"
+},
+"ALLOUSDT": {
+"sigla": "ALLO",
+"nome": "Allora"
+},
+"AIOTUSDT": {
+"sigla": "AIOT",
+"nome": "OKZOO"
+},
+"KSMUSDT": {
+"sigla": "KSM",
+"nome": "Kusama"
+},
+"ACUUSDT": {
+"sigla": "ACU",
+"nome": "Acurast"
+},
+"DGBUSDT": {
+"sigla": "DGB",
+"nome": "DigiByte"
+},
+"BANANAS31USDT": {
+"sigla": "BANANAS31",
+"nome": "Banana For Scale"
+},
+"FOLKSUSDT": {
+"sigla": "FOLKS",
+"nome": "FOLKS"
+},
+"IDOLUSDT": {
+"sigla": "IDOL",
+"nome": "MEET48"
+},
+"BABYUSDT": {
+"sigla": "BABY",
+"nome": "Babylon"
+},
+"1MBABYDOGEUSDT": {
+"sigla": "BABYDOGE",
+"nome": "Baby Doge Coin"
+},
+"VTHOUSDT": {
+"sigla": "VTHO",
+"nome": "VeThor"
+},
+"GALUSDT": {
+"sigla": "GAL",
+"nome": "GAL (migrated to Gravity - G)"
+},
+"HNTUSDT": {
+"sigla": "HNT",
+"nome": "Helium"
+},
+"MEGAUSDT": {
+"sigla": "MEGA",
+"nome": "MegaETH"
+},
+"SPKUSDT": {
+"sigla": "SPK",
+"nome": "Spark"
+},
+"SUSHIUSDT": {
+"sigla": "SUSHI",
+"nome": "Sushi"
+},
+"FIGHTUSDT": {
+"sigla": "FIGHT",
+"nome": "FIGHT"
+},
+"NXPCUSDT": {
+"sigla": "NXPC",
+"nome": "Nexpace"
+},
+"IOUSDT": {
+"sigla": "IO",
+"nome": "io.net"
+},
+"LISTAUSDT": {
+"sigla": "LISTA",
+"nome": "Lista DAO"
+},
+"CKBUSDT": {
+"sigla": "CKB",
+"nome": "Nervos Network"
+},
+"LINEAUSDT": {
+"sigla": "LINEA",
+"nome": "Linea"
+},
+"DEXEUSDT": {
+"sigla": "DEXE",
+"nome": "DeXe"
+},
+"TURBOUSDT": {
+"sigla": "TURBO",
+"nome": "Turbo"
+},
+"SXTUSDT": {
+"sigla": "SXT",
+"nome": "Space and Time"
+},
+"MERLUSDT": {
+"sigla": "MERL",
+"nome": "Merlin Chain"
+},
+"AXLUSDT": {
+"sigla": "AXL",
+"nome": "Axelar"
+},
+"ASTRUSDT": {
+"sigla": "ASTR",
+"nome": "Astar"
+},
+"SPACEUSDT": {
+"sigla": "SPACE",
+"nome": "Spacecoin"
+},
+"DODOUSDT": {
+"sigla": "DODO",
+"nome": "DODO"
+},
+"ARXUSDT": {
+"sigla": "ARX",
+"nome": "Arcium"
+},
+"JELLYJELLYUSDT": {
+"sigla": "JELLYJELLY",
+"nome": "Jelly-My-Jelly"
+},
+"XVSUSDT": {
+"sigla": "XVS",
+"nome": "Venus"
+},
+"ENJUSDT": {
+"sigla": "ENJ",
+"nome": "Enjin Coin"
+},
+"DUSKUSDT": {
+"sigla": "DUSK",
+"nome": "DUSK"
+},
+"OPGUSDT": {
+"sigla": "OPG",
+"nome": "OpenGradient"
+},
+"KAITOUSDT": {
+"sigla": "KAITO",
+"nome": "KAITO"
+},
+"EDUUSDT": {
+"sigla": "EDU",
+"nome": "Open Campus"
+},
+"TRBUSDT": {
+"sigla": "TRB",
+"nome": "Tellor Tributes"
+},
+"ROSEUSDT": {
+"sigla": "ROSE",
+"nome": "Oasis"
+},
+"CELOUSDT": {
+"sigla": "CELO",
+"nome": "Celo"
+},
+"ELSAUSDT": {
+"sigla": "ELSA",
+"nome": "HeyElsa"
+},
+"POLYXUSDT": {
+"sigla": "POLYX",
+"nome": "Polymesh"
+},
+"ONTUSDT": {
+"sigla": "ONT",
+"nome": "Ontology"
+},
+"XPINUSDT": {
+"sigla": "XPIN",
+"nome": "XPIN Network"
+},
+"HOLOUSDT": {
+"sigla": "HOLO",
+"nome": "Holoworld"
+},
+"REUSDT": {
+"sigla": "RE",
+"nome": "RE"
+},
+"ALTUSDT": {
+"sigla": "ALT",
+"nome": "AltLayer"
+},
+"RIVERUSDT": {
+"sigla": "RIVER",
+"nome": "River"
+},
+"SKYAIUSDT": {
+"sigla": "SKYAI",
+"nome": "SkyAI"
+},
+"TOSHIUSDT": {
+"sigla": "TOSHI",
+"nome": "Toshi"
+},
+"SSVUSDT": {
+"sigla": "SSV",
+"nome": "SSV Network"
+},
+"COAIUSDT": {
+"sigla": "COAI",
+"nome": "ChainOpera AI"
+},
+"BOMEUSDT": {
+"sigla": "BOME",
+"nome": "BOOK OF MEME"
+},
+"AZTECUSDT": {
+"sigla": "AZTEC",
+"nome": "Aztec"
+},
+"RIFUSDT": {
+"sigla": "RIF",
+"nome": "Rootstock Infrastructure Framework"
+},
+"ORBSUSDT": {
+"sigla": "ORBS",
+"nome": "Orbs"
+},
+"1000000MOGUSDT": {
+"sigla": "MOG",
+"nome": "Mog Coin"
+},
+"MARSCOINUSDT": {
+"sigla": "MARSCOIN",
+"nome": "MarsCoin"
+},
+"RAVEUSDT": {
+"sigla": "RAVE",
+"nome": "RaveDAO"
+},
+"BIOUSDT": {
+"sigla": "BIO",
+"nome": "Bio Protocol"
+},
+"BASUSDT": {
+"sigla": "BAS",
+"nome": "BNB Attestation Service"
+},
+"ANKRUSDT": {
+"sigla": "ANKR",
+"nome": "Ankr Network"
+},
+"TRUTHUSDT": {
+"sigla": "TRUTH",
+"nome": "Swarm Network"
+},
+"ACXUSDT": {
+"sigla": "ACX",
+"nome": "Across Protocol"
+},
+"BRETTUSDT": {
+"sigla": "BRETT",
+"nome": "Brett"
+},
+"IDUSDT": {
+"sigla": "ID",
+"nome": "SPACE ID"
+},
+"EULUSDT": {
+"sigla": "EUL",
+"nome": "Euler"
+},
+"SCUSDT": {
+"sigla": "SC",
+"nome": "Siacoin"
+},
+"BLESSUSDT": {
+"sigla": "BLESS",
+"nome": "Bless"
+},
+"KAVAUSDT": {
+"sigla": "KAVA",
+"nome": "Kava"
+},
+"BARDUSDT": {
+"sigla": "BARD",
+"nome": "Lombard"
+},
+"RPLUSDT": {
+"sigla": "RPL",
+"nome": "Rocket Pool"
+},
+"API3USDT": {
+"sigla": "API3",
+"nome": "Api3"
+},
+"DEEPUSDT": {
+"sigla": "DEEP",
+"nome": "DeepBook"
+},
+"LSKUSDT": {
+"sigla": "LSK",
+"nome": "Lisk"
+},
+"XAIUSDT": {
+"sigla": "XAI",
+"nome": "SideShift"
+},
+"MOODENGUSDT": {
+"sigla": "MOODENG",
+"nome": "Moo Deng"
+},
+"BANDUSDT": {
+"sigla": "BAND",
+"nome": "Band"
+},
+"IRYSUSDT": {
+"sigla": "IRYS",
+"nome": "Irys"
+},
+"NOTUSDT": {
+"sigla": "NOT",
+"nome": "Notcoin"
+},
+"ARCUSDT": {
+"sigla": "ARC",
+"nome": "AI Rig Complex"
+},
+"ALCHUSDT": {
+"sigla": "ALCH",
+"nome": "Alchemist AI"
+},
+"SNTUSDT": {
+"sigla": "SNT",
+"nome": "Status"
+},
+"LABUSDT": {
+"sigla": "LAB",
+"nome": "LAB"
+},
+"MOCAUSDT": {
+"sigla": "MOCA",
+"nome": "Moca Network"
+},
+"POPCATUSDT": {
+"sigla": "POPCAT",
+"nome": "Popcat"
+},
+"RLCUSDT": {
+"sigla": "RLC",
+"nome": "iExec RLC"
+},
+"PNUTUSDT": {
+"sigla": "PNUT",
+"nome": "Peanut the Squirrel"
+},
+"MEWUSDT": {
+"sigla": "MEW",
+"nome": "cat in a dogs world"
+},
+"BERAUSDT": {
+"sigla": "BERA",
+"nome": "Berachain"
+},
+"MASKUSDT": {
+"sigla": "MASK",
+"nome": "Mask Network"
+},
+"OPENUSDT": {
+"sigla": "OPEN",
+"nome": "OpenLedger"
+},
+"ONGUSDT": {
+"sigla": "ONG",
+"nome": "Ontology Gas"
+},
+"FUNUSDT": {
+"sigla": "FUN",
+"nome": "FUNToken"
+},
+"TAKEUSDT": {
+"sigla": "TAKE",
+"nome": "OVERTAKE"
+},
+"PEOPLEUSDT": {
+"sigla": "PEOPLE",
+"nome": "ConstitutionDAO"
+},
+"CTUSDT": {
+"sigla": "CT",
+"nome": "Concrete"
+},
+"PROVEUSDT": {
+"sigla": "PROVE",
+"nome": "Succinct"
+},
+"STEEMUSDT": {
+"sigla": "STEEM",
+"nome": "Steem"
+},
+"ARKUSDT": {
+"sigla": "ARK",
+"nome": "ARK"
+},
+"PHAUSDT": {
+"sigla": "PHA",
+"nome": "PHALA"
+},
+"SIGNUSDT": {
+"sigla": "SIGN",
+"nome": "Sign"
+},
+"AVNTUSDT": {
+"sigla": "AVNT",
+"nome": "Veranta"
+},
+"XVGUSDT": {
+"sigla": "XVG",
+"nome": "Verge"
+},
+"COTIUSDT": {
+"sigla": "COTI",
+"nome": "COTI"
+},
+"SOLVUSDT": {
+"sigla": "SOLV",
+"nome": "Solv Protocol"
+},
+"FLOWUSDT": {
+"sigla": "FLOW",
+"nome": "Flow"
+},
+"REZUSDT": {
+"sigla": "REZ",
+"nome": "Renzo"
+},
+"CATIUSDT": {
+"sigla": "CATI",
+"nome": "Catizen"
+},
+"MMTUSDT": {
+"sigla": "MMT",
+"nome": "Momentum"
+},
+"NILUSDT": {
+"sigla": "NIL",
+"nome": "Nillion"
+},
+"SYNUSDT": {
+"sigla": "SYN",
+"nome": "Synapse"
+},
+"MUBARAKUSDT": {
+"sigla": "MUBARAK",
+"nome": "Mubarak"
+},
+"TACUSDT": {
+"sigla": "TAC",
+"nome": "Tacit Token"
+},
+"XANUSDT": {
+"sigla": "XAN",
+"nome": "Anoma"
+},
+"OCEANUSDT": {
+"sigla": "OCEAN",
+"nome": "Ocean Protocol"
+},
+"DEGENUSDT": {
+"sigla": "DEGEN",
+"nome": "Degen"
+},
+"CTRUSDT": {
+"sigla": "CTR",
+"nome": "Citrea"
+},
+"IOTXUSDT": {
+"sigla": "IOTX",
+"nome": "IoTeX"
+},
+"USUALUSDT": {
+"sigla": "USUAL",
+"nome": "Usual"
+},
+"MAGICUSDT": {
+"sigla": "MAGIC",
+"nome": "Treasure"
+},
+"POWRUSDT": {
+"sigla": "POWR",
+"nome": "Powerledger"
+},
+"KGENUSDT": {
+"sigla": "KGEN",
+"nome": "KGeN"
+},
+"BEATUSDT": {
+"sigla": "BEAT",
+"nome": "Audiera"
+},
+"LUNAUSDT": {
+"sigla": "LUNA",
+"nome": "Terra"
+},
+"MOVEUSDT": {
+"sigla": "MOVE",
+"nome": "Movement"
+},
+"UMAUSDT": {
+"sigla": "UMA",
+"nome": "UMA"
+},
+"INITUSDT": {
+"sigla": "INIT",
+"nome": "Initia"
+},
+"USTCUSDT": {
+"sigla": "USTC",
+"nome": "TerraClassicUSD"
+},
+"ZEREBROUSDT": {
+"sigla": "ZEREBRO",
+"nome": "Zerebro"
+},
+"FLUXUSDT": {
+"sigla": "FLUX",
+"nome": "Flux"
+},
+"IOSTUSDT": {
+"sigla": "IOST",
+"nome": "IOST"
+},
+"EPICUSDT": {
+"sigla": "EPIC",
+"nome": "Epic Private Internet Cash"
+},
+"BNTUSDT": {
+"sigla": "BNT",
+"nome": "Bancor Network"
+},
+"AKEUSDT": {
+"sigla": "AKE",
+"nome": "Akedo"
+},
+"B3USDT": {
+"sigla": "B3",
+"nome": "B3 (Base)"
+},
+"GIGGLEUSDT": {
+"sigla": "GIGGLE",
+"nome": "Giggle Fund"
+},
+"MEUSDT": {
+"sigla": "ME",
+"nome": "Magic Eden"
+},
+"AIUSDT": {
+"sigla": "AI",
+"nome": "Artificial Inu"
+},
+"GUSDT": {
+"sigla": "G",
+"nome": "Gravity (by Galxe)"
+},
+"CFGUSDT": {
+"sigla": "CFG",
+"nome": "Centrifuge"
+},
+"NEIROUSDT": {
+"sigla": "NEIRO",
+"nome": "Neiro"
+},
+"VANAUSDT": {
+"sigla": "VANA",
+"nome": "Vana"
+},
+"ZORAUSDT": {
+"sigla": "ZORA",
+"nome": "Zora"
+},
+"KNCUSDT": {
+"sigla": "KNC",
+"nome": "Kyber Network Crystal"
+},
+"SAHARAUSDT": {
+"sigla": "SAHARA",
+"nome": "Sahara AI"
+},
+"YBUSDT": {
+"sigla": "YB",
+"nome": "Yield Basis"
+},
+"YGGUSDT": {
+"sigla": "YGG",
+"nome": "Yield Guild Games"
+},
+"MTLUSDT": {
+"sigla": "MTL",
+"nome": "Metal DAO"
+},
+"PUNDIXUSDT": {
+"sigla": "PUNDIX",
+"nome": "Pundi X"
+},
+"HIVEUSDT": {
+"sigla": "HIVE",
+"nome": "Hive"
+},
+"GWEIUSDT": {
+"sigla": "GWEI",
+"nome": "ETHGas"
+},
+"CTSIUSDT": {
+"sigla": "CTSI",
+"nome": "Cartesi"
+},
+"AUCTIONUSDT": {
+"sigla": "AUCTION",
+"nome": "Bounce"
+},
+"TAUSDT": {
+"sigla": "TA",
+"nome": "Trusta AI"
+},
+"ILVUSDT": {
+"sigla": "ILV",
+"nome": "Illuvium"
+},
+"MEMEUSDT": {
+"sigla": "MEME",
+"nome": "Memecoin"
+},
+"BULLAUSDT": {
+"sigla": "BULLA",
+"nome": "BULLA"
+},
+"HOMEUSDT": {
+"sigla": "HOME",
+"nome": "HOME"
+},
+"BSBUSDT": {
+"sigla": "BSB",
+"nome": "Block Street"
+},
+"SIRENUSDT": {
+"sigla": "SIREN",
+"nome": "Siren"
+},
+"AINUSDT": {
+"sigla": "AIN",
+"nome": "Infinity Ground"
+},
+"SOMIUSDT": {
+"sigla": "SOMI",
+"nome": "Somnia"
+},
+"KEEPUSDT": {
+"sigla": "KEEP",
+"nome": "Keep Network"
+},
+"METISUSDT": {
+"sigla": "METIS",
+"nome": "Metis"
+},
+"TREEUSDT": {
+"sigla": "TREE",
+"nome": "Tree"
+},
+"EDENUSDT": {
+"sigla": "EDEN",
+"nome": "OpenEden"
+},
+"ETHWUSDT": {
+"sigla": "ETHW",
+"nome": "EthereumPoW"
+},
+"NAORISUSDT": {
+"sigla": "NAORIS",
+"nome": "NaoX Protocol"
+},
+"XNYUSDT": {
+"sigla": "XNY",
+"nome": "XnY"
+},
+"ZBTUSDT": {
+"sigla": "ZBT",
+"nome": "ZEROBASE"
+},
+"CARVUSDT": {
+"sigla": "CARV",
+"nome": "CARV"
+},
+"SKLUSDT": {
+"sigla": "SKL",
+"nome": "SKALE"
+},
+"AVAUSDT": {
+"sigla": "AVA",
+"nome": "AVA (Travala)"
+},
+"B2USDT": {
+"sigla": "B2",
+"nome": "BSquared Network"
+},
+"JCTUSDT": {
+"sigla": "JCT",
+"nome": "Janction"
+},
+"ZILUSDT": {
+"sigla": "ZIL",
+"nome": "Zilliqa"
+},
+"STRAXUSDT": {
+"sigla": "STRAX",
+"nome": "Xertra"
+},
+"GMTUSDT": {
+"sigla": "GMT",
+"nome": "GMT"
+},
+"SLXUSDT": {
+"sigla": "SLX",
+"nome": "Solstice"
+},
+"CVCUSDT": {
+"sigla": "CVC",
+"nome": "Civic"
+},
+"ZESTUSDT": {
+"sigla": "ZEST",
+"nome": "Zest Protocol"
+},
+"MANTAUSDT": {
+"sigla": "MANTA",
+"nome": "Manta Network"
+},
+"HUSDT": {
+"sigla": "H",
+"nome": "Humanity"
+},
+"SQDUSDT": {
+"sigla": "SQD",
+"nome": "SQD"
+},
+"WOOUSDT": {
+"sigla": "WOO",
+"nome": "WOO"
+},
+"BIRBUSDT": {
+"sigla": "BIRB",
+"nome": "Moonbirds"
+},
+"MANTRAUSDT": {
+"sigla": "MANTRA",
+"nome": "MANTRA"
+},
+"WAXPUSDT": {
+"sigla": "WAXP",
+"nome": "WAX"
+},
+"BNXUSDT": {
+"sigla": "BNX",
+"nome": "BinaryX [OLD]"
+},
+"WAVESUSDT": {
+"sigla": "WAVES",
+"nome": "Waves"
+},
+"1000SATSUSDT": {
+"sigla": "SATS",
+"nome": "SATS (Ordinals)"
+},
+"AUDIOUSDT": {
+"sigla": "AUDIO",
+"nome": "Audius"
+},
+"PIPPINUSDT": {
+"sigla": "PIPPIN",
+"nome": "pippin"
+},
+"SLPUSDT": {
+"sigla": "SLP",
+"nome": "Smooth Love Potion"
+},
+"TAIKOUSDT": {
+"sigla": "TAIKO",
+"nome": "Taiko"
+},
+"CELRUSDT": {
+"sigla": "CELR",
+"nome": "Celer Network"
+},
+"TONUSDT": {
+"sigla": "TON",
+"nome": "Tokamak Network"
+},
+"FLOCKUSDT": {
+"sigla": "FLOCK",
+"nome": "FLOCK"
+},
+"LUMIAUSDT": {
+"sigla": "LUMIA",
+"nome": "Lumia"
+},
+"LAUSDT": {
+"sigla": "LA",
+"nome": "Lagrange"
+},
+"AEVOUSDT": {
+"sigla": "AEVO",
+"nome": "Aevo"
+},
+"CETUSUSDT": {
+"sigla": "CETUS",
+"nome": "Cetus Protocol"
+},
+"AGIXUSDT": {
+"sigla": "AGIX",
+"nome": "SingularityNET"
+},
+"COLLECTUSDT": {
+"sigla": "COLLECT",
+"nome": "Collect on Fanable"
+},
+"DOSUSDT": {
+"sigla": "DOS",
+"nome": "DAPPOS"
+},
+"DIAUSDT": {
+"sigla": "DIA",
+"nome": "DIA"
+},
+"HEMIUSDT": {
+"sigla": "HEMI",
+"nome": "Hemi"
+},
+"WCTUSDT": {
+"sigla": "WCT",
+"nome": "WalletConnect Token"
+},
+"OGNUSDT": {
+"sigla": "OGN",
+"nome": "Origin Token"
+},
+"RVNUSDT": {
+"sigla": "RVN",
+"nome": "Ravencoin"
+},
+"TNSRUSDT": {
+"sigla": "TNSR",
+"nome": "Tensor"
+},
+"BREVUSDT": {
+"sigla": "BREV",
+"nome": "Brevis"
+},
+"ONUSDT": {
+"sigla": "ON",
+"nome": "Orochi Network"
+},
+"HYPERUSDT": {
+"sigla": "HYPER",
+"nome": "Hyperlane"
+},
+"LQTYUSDT": {
+"sigla": "LQTY",
+"nome": "Liquity"
+},
+"ARPAUSDT": {
+"sigla": "ARPA",
+"nome": "ARPA"
+},
+"BIGTIMEUSDT": {
+"sigla": "BIGTIME",
+"nome": "Big Time"
+},
+"FIDAUSDT": {
+"sigla": "FIDA",
+"nome": "Bonfida"
+},
+"CHRUSDT": {
+"sigla": "CHR",
+"nome": "Chromia"
+},
+"BMTUSDT": {
+"sigla": "BMT",
+"nome": "Bubblemaps"
+},
+"AGLDUSDT": {
+"sigla": "AGLD",
+"nome": "Adventure Gold"
+},
+"AIXBTUSDT": {
+"sigla": "AIXBT",
+"nome": "aixbt"
+},
+"ANIMEUSDT": {
+"sigla": "ANIME",
+"nome": "Animecoin"
+},
+"DOGSUSDT": {
+"sigla": "DOGS",
+"nome": "Dogs"
+},
+"MIRAUSDT": {
+"sigla": "MIRA",
+"nome": "Mira"
+},
+"APRUSDT": {
+"sigla": "APR",
+"nome": "Capricorn"
+},
+"POWERUSDT": {
+"sigla": "POWER",
+"nome": "Power Protocol"
+},
+"ATUSDT": {
+"sigla": "AT",
+"nome": "Apro"
+},
+"PRLUSDT": {
+"sigla": "PRL",
+"nome": "Perle"
+},
+"GRVTUSDT": {
+"sigla": "GRVT",
+"nome": "GRVT Token"
+},
+"STARUSDT": {
+"sigla": "STAR",
+"nome": "Starpower"
+}
+}
+}
