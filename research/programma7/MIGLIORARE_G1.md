@@ -550,6 +550,12 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
   10.816,11, F5 11.322,61, G11 10.829,97, G1N 11.107,64, eventi 10.313,71. Paper con la finestra severa: G1 56 su 59, costo 1,41 contro 4,07
   tutto a mercato. Voce 14, nona lettura: un «sì» (HYPE −8,45%). Da capire nel confronto di oggi perché il demo fa meglio del paper negli
   ultimi tre giorni (+3,89 punti).
+* **1° dicembre 2026, 04:30 UTC, voce 8 (ventiquattresimo ribilancio a 1.000 USDT)** (`ops/results/0794`, `0795`): il demo decide alle
+  00:10:07, 23 secondi dopo il paper G1; 21 ordini, 0 rifiutati, 3 saltati perché non disponibili, IRYS assente; tutti a limite; 30
+  variazioni sotto il minimo (7,0% del conto); scarto delle posizioni 7,3%. Il 30 novembre (giorno intero) demo −0,06%, paper −0,67%
+  (+0,61). **Dal 9 novembre (23 giorni) demo +5,45%, paper +4,17%** (+0,051 al giorno). Equity: demo 1.049,44, G1 nel paper 10.900,88, F5
+  11.446,97. Paper con la finestra severa: G1 48 su 54, costo 2,65 contro 3,32 tutto a mercato; G1N 6,64 contro 3,18 (il caso più caro dal
+  riavvio). Voce 14, decima lettura: un «sì» (HYPE −8,64%, il fondo di Franklin da oggi).
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,

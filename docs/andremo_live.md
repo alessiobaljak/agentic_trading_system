@@ -1322,3 +1322,7 @@ monitor e stato lanciati a mano; battito della macchina alle 19:42. Niente di nu
 dei nomi delle monete di dicembre, le posizioni, le liquidazioni e il mercato di Hyperliquid di dicembre); controlli in avanti: niente di
 nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT); il ribilancio della mezzanotte si legge alle 04:17. GitHub: ultime tre
 corse verdi; monitor e stato lanciati a mano; battito della macchina alle 23:44. Niente di nuovo capito.
+**1° dicembre, 04:40 UTC, giro delle 04:17**: raccolta delle 04:18 (51 articoli nuovi, 24 fonti su 25; 594 articoli nelle 24 ore, il giorno
+più pieno da quando raccogliamo); fatti gravi: ZRO su (parte Zero, la rete nuova di LayerZero); voce 14: un «sì» (HYPE). Ribilancio della
+mezzanotte: 21 ordini, 0 rifiutati; dal 9 novembre demo +5,45%, paper +4,17%. G1: aspetta la risposta del proprietario (250 o 1.000 USDT).
+Niente di nuovo capito oltre ai numeri.
