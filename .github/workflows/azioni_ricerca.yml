@@ -32,7 +32,7 @@ jobs:
         run: |
           # «rinnova_azioni»: riscarica le azioni societarie già in archivio (stock/dati/rinnova_azioni.py, audit del 27 novembre 2026)
           if [ "$PROVA" = "rinnova_azioni" ]; then exit 0; fi
-          echo "$PROVA" | grep -Eq '^p[0-9]{3}[a-z]?$' || { echo "nome non valido"; exit 1; }
+          echo "$PROVA" | grep -Eq '^(p[0-9]{3}[a-z]?|m[0-9]{3})$' || { echo "nome non valido"; exit 1; }
           test -f "stock/prove/$PROVA.py" || { echo "manca stock/prove/$PROVA.py"; exit 1; }
       - uses: actions/setup-python@v6
         with:
