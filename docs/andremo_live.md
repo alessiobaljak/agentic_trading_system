@@ -1326,3 +1326,9 @@ corse verdi; monitor e stato lanciati a mano; battito della macchina alle 23:44.
 più pieno da quando raccogliamo); fatti gravi: ZRO su (parte Zero, la rete nuova di LayerZero); voce 14: un «sì» (HYPE). Ribilancio della
 mezzanotte: 21 ordini, 0 rifiutati; dal 9 novembre demo +5,45%, paper +4,17%. G1: aspetta la risposta del proprietario (250 o 1.000 USDT).
 Niente di nuovo capito oltre ai numeri.
+**1° dicembre, 08:35 UTC, giro delle 08:17**: raccolta delle 08:18 (32 articoli nuovi, 25 fonti su 25); controlli in avanti: niente di
+nuovo; GitHub verde, monitor e stato lanciati a mano. Il cercatore di idee ha guardato il calendario di dicembre (sblocchi di monete,
+scadenze delle opzioni, riunione della banca centrale americana): è già tutto nelle prove 74, 110, 96, 98 e nelle idee 70, 66, 131 e 146.
+Nessuna idea nuova per il quinto giorno di fila. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). **Capito**: con i dati gratuiti
+che abbiamo, le idee con un perché forte sono finite; il prossimo passo nuovo può venire solo da dati nuovi raccolti in avanti (Hyperliquid
+giro per giro, fatti gravi, calendario) quando avranno abbastanza settimane.

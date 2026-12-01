@@ -213,3 +213,9 @@ file delle prove; la riga nel registro la scrive la sessione principale.
   come variante accanto a G1 con la soglia fissata sul passato prima di ogni calcolo, e la domanda vera per il conto vero (esistono EVAA e le altre sul conto vero?) è
   già nelle domande aperte del confronto. (2) giudice delle balene: dice che nessun conto guadagna in modo suo, quindi non dà un segnale (e 163, 164 sono bocciate il 27).
   (3) paper delle candidate: misura, non idea. Nessuna riga di registro.
+
+- 1 dicembre 2026 (giro delle 08:17, lente: il calendario di dicembre): **nessuna idea con un perché forte, nessuna regola scritta** (esito valido).
+  Controllato con `--cerca` (sblocc, unlock, opzioni, Fed, calendario, scadenz) e con la coda: (1) sblocchi di TRUMP, PUMP, WET: già la prova 74 (G15, 513 sblocchi
+  dal calendario di DefiLlama, prima dello sblocco) e l'idea 131 (dopo lo sblocco: non si fa, il giorno dello sblocco la moneta risale); il «circa» di dicembre sono
+  3 eventi, nessun t da 3; (2) scadenze delle opzioni: idea 70 (barrata) e prova 110 (VO); (3) riunione della Fed: prova 96 (G22) e idea 66 (barrata), inflazione prova 98 (G23);
+  (4) calendario generico: idea 146 (non provabile: lo storico non c'è, solo le prossime due settimane; si salva in avanti). Nessuna riga di registro.
