@@ -1640,8 +1640,13 @@
   "mancava": 27.9,
   "ore_a_mezzanotte": 24.0,
   "rischio_pct": 2.93,
-  "in_attesa": true,
-  "inviato": "2026-12-01T00:00:49.373440+00:00"
+  "in_attesa": false,
+  "inviato": "2026-12-01T00:00:49.373440+00:00",
+  "eseguita": "2026-12-01T00:05:00+00:00",
+  "stop_iniziale": 58990.0,
+  "obiettivo_iniziale": 59750.0,
+  "spese_entrata": 0.79529,
+  "R": 27.2865
  },
  "inizio": {
   "giorno": "2026-11-25",
@@ -1946,8 +1951,8 @@
  "versione_memoria": 7,
  "prossimo_n": 39,
  "discesa_dalle": "2026-12-01T00:00:28.269238+00:00",
- "massimo_giorno": 930.1229918756563,
- "discesa_max_giorno": 0.0,
+ "massimo_giorno": 937.6669738831163,
+ "discesa_max_giorno": 3.1132720074599547,
  "ultimo_costo_massimo": 0.4972,
  "stat_giorno": {
   "chiamate": 1,
