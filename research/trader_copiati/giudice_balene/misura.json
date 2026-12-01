@@ -11,7 +11,85 @@
   "a": {
    "nome": "(a) i «costanti»",
    "settimane": {},
-   "tratti": [],
+   "tratti": [
+    {
+     "dal": "2026-11-30 07:00",
+     "ore": 2,
+     "lordo": 0.0,
+     "spese": 0,
+     "funding": 0.0,
+     "netto": 0.0,
+     "esposizione": 0.0,
+     "netto_lungo": 0.0,
+     "leva_media_conti": 0.0
+    },
+    {
+     "dal": "2026-11-30 09:00",
+     "ore": 4,
+     "lordo": 0.0,
+     "spese": 0,
+     "funding": 0.0,
+     "netto": 0.0,
+     "esposizione": 0.0,
+     "netto_lungo": 0.0,
+     "leva_media_conti": 0.0
+    },
+    {
+     "dal": "2026-11-30 13:00",
+     "ore": 4,
+     "lordo": 0.0,
+     "spese": 0,
+     "funding": 0.0,
+     "netto": 0.0,
+     "esposizione": 0.0,
+     "netto_lungo": 0.0,
+     "leva_media_conti": 0.0
+    },
+    {
+     "dal": "2026-11-30 17:00",
+     "ore": 4,
+     "lordo": 0.0,
+     "spese": 0,
+     "funding": 0.0,
+     "netto": 0.0,
+     "esposizione": 0.0,
+     "netto_lungo": 0.0,
+     "leva_media_conti": 0.0
+    },
+    {
+     "dal": "2026-11-30 21:00",
+     "ore": 4,
+     "lordo": 0.0,
+     "spese": 0,
+     "funding": 0.0,
+     "netto": 0.0,
+     "esposizione": 0.0,
+     "netto_lungo": 0.0,
+     "leva_media_conti": 0.0
+    },
+    {
+     "dal": "2026-12-01 01:00",
+     "ore": 4,
+     "lordo": 0.0,
+     "spese": 0,
+     "funding": 0.0,
+     "netto": 0.0,
+     "esposizione": 0.0,
+     "netto_lungo": 0.0,
+     "leva_media_conti": 0.0
+    },
+    {
+     "dal": "2026-12-01 05:00",
+     "ore": 2,
+     "lordo": 0.0,
+     "spese": 0,
+     "funding": 0.0,
+     "netto": 0.0,
+     "esposizione": 0.0,
+     "netto_lungo": 0.0,
+     "leva_media_conti": 0.0
+    }
+   ],
    "riassunto": {
     "netto": {
      "settimane": 0
