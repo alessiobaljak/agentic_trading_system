@@ -1335,3 +1335,9 @@ giro per giro, fatti gravi, calendario) quando avranno abbastanza settimane.
 **1° dicembre, 12:25 UTC, giro delle 12:17**: raccolta delle 12:18 (123 articoli nuovi, 24 fonti su 25); controlli in avanti: niente di
 nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). Ricerca nuova: coda senza idee aperte. GitHub: ultime tre corse verdi;
 monitor e stato lanciati a mano; battito della macchina alle 11:50. Niente di nuovo capito.
+**1° dicembre, 16:25 UTC, giro delle 16:17**: raccolta delle 16:18 (226 articoli nuovi in 4 ore, il massimo finora; 25 fonti su 25);
+controlli in avanti: niente di nuovo. Fra le notizie: Binance ha avuto di nuovo un blocco dei prelievi (risolto in giornata, «arretrato
+smaltito»), pochi giorni dopo aver riaperto tutto dopo il furto da 6,3 miliardi di fine ottobre; un giudice di Abu Dhabi tiene il termine
+di sei settimane per restituire i fondi rubati. È un dato da tenere presente per il conto vero (il rischio della borsa stessa), non per G1.
+G1: aspetta la risposta del proprietario (250 o 1.000 USDT). GitHub: ultime tre corse verdi; monitor e stato lanciati a mano; battito
+alle 15:52.
