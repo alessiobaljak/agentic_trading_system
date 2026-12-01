@@ -1341,3 +1341,6 @@ smaltito»), pochi giorni dopo aver riaperto tutto dopo il furto da 6,3 miliardi
 di sei settimane per restituire i fondi rubati. È un dato da tenere presente per il conto vero (il rischio della borsa stessa), non per G1.
 G1: aspetta la risposta del proprietario (250 o 1.000 USDT). GitHub: ultime tre corse verdi; monitor e stato lanciati a mano; battito
 alle 15:52.
+**1° dicembre, 20:25 UTC, giro delle 20:17**: raccolta delle 20:18 (137 articoli nuovi, 25 fonti su 25); controlli in avanti: niente di
+nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). Ricerca nuova: coda senza idee aperte. GitHub: ultime tre corse verdi;
+monitor e stato lanciati a mano; battito della macchina alle 19:54. Niente di nuovo capito.
