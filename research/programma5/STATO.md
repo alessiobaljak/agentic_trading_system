@@ -187,6 +187,10 @@ Regole: `REGOLE.md`. Aggiornato a ogni passo. **Strategie valide finora: 0** (se
   1.756 (p 0,997) non passano; seconda tornata in corso: N-001 139 (−2,54%), N-002 188 (+0,26%, p 0,25), N-003 109 (−1,54%). Paper del
   programma 6: dati fino al 28 novembre, scarico completo (884 monete), funding vero per 645 monete (0 errori); le 25 monete entrate
   nell'universo sono tutte monete (exchangeInfo, «COIN»).
+  Aggiornamento del 1° dicembre (dati fino al 29 novembre): M-001c 563 (già bocciata, −0,73% a trade); M-002 4.221 (p 0,21) e M-003
+  1.778 (p 0,996) non passano; seconda tornata in corso: N-001 144 (−2,45%), N-002 188 (+0,26%, p 0,25), N-003 112 (−1,48%). Paper del
+  programma 6: dati fino al 29 novembre, scarico completo (884 monete), funding vero per 645 monete (0 errori); le 23 monete entrate
+  nell'universo sono tutte monete (exchangeInfo, «COIN»).
 
 ## Fase 4 (REGOLE.md, sezione 10): il libro degli ordini
 
