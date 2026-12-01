@@ -88,3 +88,17 @@ condor XSP medi; l'anno per anno; febbraio 2018, marzo 2020 e il 2022 a parte; i
 
 **Se passa uno dei due esami:** revisore separato, poi la misura a tavolino sui giorni in avanti (la famiglia ha già usato il periodo
 chiuso); prima del demo servono i prezzi veri delle opzioni XSP per misurare lo scarto.
+
+## Ambiguità chiuse il 1° dicembre 2026, prima del calcolo (dalla verifica del programma)
+
+* **Un terzo venerdì che manca solo nel file del CNDR** (il 16 ottobre 2020: giorno di borsa normale, c'è nei file dello SPX e del VIX)
+  resta il giorno del cambio, come il regolamento: è un buco del file, non una festa. Le chiusure sono quelle del giorno di borsa prima
+  (il 15), e il costo si toglie dal primo rendimento del file dopo, che comprende il venerdì. «Il giorno di borsa prima» vale solo per le
+  feste vere (i venerdì santi).
+* **Gli altri buchi del file del CNDR** (31 gennaio 1997, 3 dicembre 2018, 5 luglio 2019): il rendimento del giorno dopo copre due
+  giorni; lo SPY e i contanti si prendono sugli stessi giorni del CNDR, la miscela sui giorni in comune.
+* **«Sharpe senza costi e con i contanti a zero»** si legge come due righe: lo Sharpe senza costi oltre i contanti, e lo Sharpe sui
+  rendimenti grezzi (l'interesse dei buoni è dentro l'indice).
+* **«La loro parte del premio»**: il premio è l'incasso netto del condor nello stesso modello di Black, diviso 10 × W.
+* **La correlazione** con la miscela e con lo SPY si calcola sui rendimenti grezzi (le regole chiedono oltre i contanti solo Sharpe, t,
+  asticella e trimestri).
