@@ -1,6 +1,6 @@
 # agente ops: vivo
 
-_ultimo giro: 2026-12-01 07:49 UTC_
+_ultimo giro: 2026-12-01 08:49 UTC_
 
 - ramo: `claude/brave-albattani-1b12fv`
 - richieste in attesa: 0
