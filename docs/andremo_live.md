@@ -1332,3 +1332,6 @@ scadenze delle opzioni, riunione della banca centrale americana): è già tutto 
 Nessuna idea nuova per il quinto giorno di fila. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). **Capito**: con i dati gratuiti
 che abbiamo, le idee con un perché forte sono finite; il prossimo passo nuovo può venire solo da dati nuovi raccolti in avanti (Hyperliquid
 giro per giro, fatti gravi, calendario) quando avranno abbastanza settimane.
+**1° dicembre, 12:25 UTC, giro delle 12:17**: raccolta delle 12:18 (123 articoli nuovi, 24 fonti su 25); controlli in avanti: niente di
+nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). Ricerca nuova: coda senza idee aperte. GitHub: ultime tre corse verdi;
+monitor e stato lanciati a mano; battito della macchina alle 11:50. Niente di nuovo capito.
