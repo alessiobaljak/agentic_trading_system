@@ -284,6 +284,8 @@ def test_il_programma_intero_su_dati_finti(tmp_path, monkeypatch):
 
 def test_nessun_mese_con_le_posizioni_si_scrive_lo_stesso(tmp_path, monkeypatch):
     tenuto = _finto(monkeypatch, tmp_path, titoli=100)          # 95 membri con il segnale ogni mese: meno di 100
+    for f in (tmp_path / "serie").glob("P060_*.csv"):            # le serie vere della prova 60, copiate da `_finto`, si tolgono:
+        f.unlink()                                              # qui si guarda che questo lancio non ne scriva
     p060.main()
     assert tenuto["c"]["g"] is None and len(tenuto["c"]["saltati"]) == 76
     testo = (tmp_path / "P060_risultati.md").read_text()

@@ -29,6 +29,17 @@ sempre i due valori; la regola vale dalla prova 54 e non rivalida le prove già 
 Vale dalla prova 54, insieme alle altre condizioni dell'esame. Rifatto il conto con 0,80, nessun esito delle prove già fatte cambia: la
 più alta resta la miscela della prova 25 (0,37 con la regola qui sopra); la prova 15 aveva 0,79 con il conto di allora.
 
+**Due letture accanto all'esame (2 dicembre 2026, idee I76 e I77 dell'audit, scritte prima della prova 61).** Dalla prova 61 i
+risultati di ogni prova riportano, accanto alle condizioni (non le cambiano):
+* **l'alfa contro lo SPY**: la regressione dei rendimenti giornalieri della parte su quelli dello SPY, tutti e due oltre i contanti, con
+  l'alfa all'anno, il beta e il t dell'alfa con l'errore di Newey-West (ritardi 4·(n/100)^(2/9)). Lo Sharpe conta come bravura anche il
+  premio del mercato: una parte che tiene lo SPY metà del tempo sembra brava solo perché il mercato è salito;
+* **lo Sharpe contro quello dello SPY come differenza vera**: lo z di Jobson e Korkie con la correzione di Memmel (2003), con la
+  correlazione delle due serie, e il suo p a una coda. La condizione (1) chiede solo che la stima sia più alta; lo z dice se la
+  differenza si distingue dal caso.
+Le funzioni sono in `stock/simulatore/confronti.py` (`righe` dà le due righe pronte). La misura 76 (`prove/M076_risultati.md`) le ha
+calcolate per tutte le serie già salvate.
+
 ## 2. I titoli **(approvato)**
 
 * **Per il paper e il conto vero:** le 10 azioni americane più scambiate, come chiesto. Sono anche le più economiche da comprare e
