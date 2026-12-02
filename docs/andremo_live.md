@@ -1356,3 +1356,11 @@ corso; monitor e stato lanciati a mano; battito della macchina alle 03:59. Nient
 giudice aggiornate. Programma 5 (dati fino al 30 novembre): nessuna procedura a 400 trade, la seconda tornata va avanti (N-002 +0,30% a
 trade, p 0,22). Programma 6: paper e funding medio con i dati fino al 30 novembre; le 23 monete entrate sono tutte monete. Niente da dire al
 proprietario oggi (non è lunedì e nessuna candidata passa). Niente di nuovo capito.
+**2 dicembre, 09:10 UTC, giro delle 08:17**: raccolta delle 08:18 (27 articoli nuovi, 24 fonti su 25); controlli in avanti: niente di
+nuovo; GitHub verde, monitor e stato lanciati a mano. **Ricerca: dopo cinque giorni vuoti, un'idea nuova** dallo scout: la prova 170 (DX),
+il prezzo della moneta sulla catena (GeckoTerminal, gratuito, mai usato) contro il perpetuo di Binance; regole committate prima di ogni
+calcolo. La verifica trova che il servizio gratuito dà solo 180 giorni di storia, sotto i 250 giorni validi chiesti dalle regole: deciso di
+non eseguirla adesso e di salvare i prezzi dei pool da oggi, ogni lunedì; si esegue fra fine gennaio e metà marzo 2027. Scartata con il
+motivo l'etichetta «Alpha» di Binance (dice l'età e la dimensione della moneta, già nelle prove 32 e 113). G1: aspetta la risposta del
+proprietario (250 o 1.000 USDT). **Capito**: lo storico gratuito dei mercati sulla catena è corto (180 giorni); per usarlo serve raccoglierlo
+da soli, come per Hyperliquid.
