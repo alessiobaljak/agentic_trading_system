@@ -66,3 +66,27 @@ a backtest-auditor; nessuna variante si aggiusta dopo aver visto i risultati.
 ## Cosa si consegna
 `RISULTATI_DX.md` (monete usate, giorni validi, scarto mediano, le due varianti con rendimento l'anno, Sharpe, t, t robusto, settimane efficaci, Sharpe
 corretto, il controllo con la serie spostata), il codice, ogni variante in `research/trials/`.
+
+## Chiusura delle ambiguità (sessione principale, 2 dicembre 2026, dopo la verifica e prima di ogni calcolo)
+Fonte: `VERIFICA_CENTOOTTAVA.md` (strategy-researcher in modalità verifica: nessun segnale e nessun rendimento calcolati).
+1. **Storia**: il servizio gratuito dà solo gli ultimi 180 giorni circa (errore 401 oltre). Con 30 giorni di partenza i giorni validi sarebbero al
+   massimo 150-190, sotto i 250 di questa regola. Quindi la prova **non si esegue adesso sul passato**, nemmeno come descrizione: guardare oggi un
+   risultato sugli stessi giorni che entreranno nella prova vera sarebbe guardarla due volte. Non entra nel conto delle prove finché non si esegue.
+2. **Raccolta in avanti**: dal 2 dicembre si salvano i prezzi dei pool (tabella giornaliera nel repository, non i dati grezzi) con uno script della
+   prova; lo si lancia ogni lunedì (gli ultimi 1.000 dati orari coprono 41 giorni: nessun buco). La prova si esegue, con queste regole e senza
+   cambiarle, il primo lunedì in cui i giorni validi (punto 8) sono almeno 250 (stima della verifica: fra fine gennaio e metà marzo 2027).
+3. **Universo**: le 121 monete dell'elenco Alpha con il perpetuo; abbinamento al perpetuo prima per `cexCoinName`+USDT, poi per `symbol`+USDT; le non
+   trovate (15 il 2 dicembre: azioni in gettoni e altri casi) si escludono e si elencano. Tutte le reti che GeckoTerminal ha (non solo tre). Un pool
+   per moneta, quello con più riserva il 2 dicembre, almeno 100.000 dollari (76 monete il 2 dicembre); la scelta resta fissa per tutta la prova.
+   I pool nascono fra il 2023 e il 2026 (non dal marzo 2025 come scritto sopra).
+4. **Prezzo del pool**: candele in dollari, richieste con `token=<contratto della moneta>` (in 4 pool la moneta è il secondo gettone).
+5. **Barra delle 23:00**: è la barra oraria aperta alle 22:00 UTC; se nel pool manca, il giorno non conta per quella moneta.
+6. **Scambi in 20 ore**: GeckoTerminal non scrive le ore senza scambi; si contano le barre presenti nelle 24 ore aperte dalle 23:00 del giorno
+   prima alle 22:00; sotto 20, giorno non valido per quella moneta.
+7. **Perpetuo**: candele orarie di Binance dall'archivio della ricerca, scaricate fino all'ultimo giorno della prova prima del calcolo (il 2 dicembre
+   per 53 monete l'archivio orario si ferma al 10 novembre); funding vero del pannello.
+8. **Giorno valido** (per la regola dei 250): un giorno con almeno 6 monete con il segnale valido.
+9. **Variante B**: acquisto di Bitcoin di valore uguale al lato venduto, con le stesse spese, lo scarto di prezzo di BTC (0,01%) e il funding vero.
+10. **Controllo con la serie spostata**: spostamento fisso di 7 giorni all'indietro di tutta la serie della catena (nessun caso da estrarre).
+11. **Da scrivere nel risultato**: la scelta dei pool fatta con il dato del 2 dicembre (chi è sopravvissuto) e la scala dello scarto, vicina ai costi
+    (rapporto perpetuo/pool fra 0,996 e 1,007 nel 90% delle ore viste nella verifica).
