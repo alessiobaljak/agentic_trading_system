@@ -100,6 +100,9 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
 - Allocatore: la miscela sopra i 500 USDT e la regola della sostituzione (`allocazione/REGOLE.md`).
 
 ## Prossimi passi
+- **Ogni lunedì, prova 170 (DX) in raccolta**: `python3 -m research.programma7.dx_raccolta` (prezzi dei pool della catena, solo la
+  tabella giornaliera; il servizio gratuito tiene 180 giorni, quindi niente buchi se si lancia almeno ogni 41 giorni); commit di
+  `research/programma7/dx_pool_giorni.json`. Si esegue con le regole di `CENTOOTTAVA.md` il primo lunedì con 250 giorni validi.
 - **Lunedì 30 novembre, prova 168 in avanti a tavolino** (esame nuovo del 27 novembre: passa, revisore PASS tecnico ma fragile):
   A = media dei quattro paper (G1, G11, G1N, F5) dalle risposte «stato»; B con `research/programma7/centosesta.py` sui dati nuovi; nei numeri
   del lunedì al proprietario. Niente codice nel bot finché i dati in avanti non lo chiedono (backlog P37).
