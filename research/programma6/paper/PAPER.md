@@ -1,30 +1,30 @@
 # Programma 6 — il paper delle candidate
 
-Regole in `REGOLE.md` (scritte il 19 ottobre 2026, prima dei dati nuovi). Dati fino al **2026-11-29**.
+Regole in `REGOLE.md` (scritte il 19 ottobre 2026, prima dei dati nuovi). Dati fino al **2026-11-30**.
 Periodo P: giorni dal 20 ottobre 2026 (A1), settimane dal 26 ottobre 2026 (F2, C1). Verdetto a 52 e 104 settimane, mai prima.
 
 | Candidata | Periodi nel periodo P | Rendimento totale | Sharpe da quando è partita |
 |---|---|---|---|
 | F3 | 5 | +4.60% | 3.26 |
 | F5 | 5 | +17.17% | 6.65 |
-| K1 | 5 | +3.76% | 1.82 |
-| K2 | 5 | +6.20% | 3.44 |
+| K1 | 5 | +3.77% | 1.82 |
+| K2 | 5 | +6.20% | 3.43 |
 | M1 | 5 | -12.38% | -3.70 |
 | M6 | 5 | -8.36% | -2.41 |
 | M7 | 5 | -2.90% | -0.89 |
-| F2 | 5 | -15.23% | -2.34 |
+| F2 | 5 | -15.24% | -2.34 |
 | C1 | 5 | -8.89% | -1.16 |
-| metà F3 + metà K1 (derivata) | 5 | +4.21% | 2.71 |
-| F3 + M1 a rischio uguale | 5 | -1.81% | -0.94 |
+| metà F3 + metà K1 (derivata) | 5 | +4.22% | 2.71 |
+| F3 + M1 a rischio uguale | 5 | -1.80% | -0.94 |
 | F5 + M7 a rischio uguale (informazione) | 5 | +9.11% | 4.49 |
 | M7 + M8 a rischio uguale (informazione) | 5 | -3.18% | -1.01 |
 | F5 + M7 + K2 a rischio uguale (informazione) | 5 | +7.89% | 7.64 |
-| EWIL (informazione, dal 2 novembre) | 4 | -13.23% | -3.19 |
-| HLI (informazione, dal 2 novembre) | 27 | -5.81% | -3.52 |
-| G1 sulle stesse monete di HLI (informazione, dal 2 novembre) | 27 | +20.76% | 8.47 |
-| DXI (informazione, dal 2 novembre) | 27 | +12.57% | 5.57 |
-| G1 sulle stesse monete di DXI (informazione, dal 2 novembre) | 27 | +18.56% | 8.02 |
-| A1 | 41 | -1.67% | -3.93 |
+| EWIL (informazione, dal 2 novembre) | 4 | -13.22% | -3.19 |
+| HLI (informazione, dal 2 novembre) | 28 | -4.97% | -2.88 |
+| G1 sulle stesse monete di HLI (informazione, dal 2 novembre) | 28 | +19.42% | 7.66 |
+| DXI (informazione, dal 2 novembre) | 28 | +11.81% | 5.12 |
+| G1 sulle stesse monete di DXI (informazione, dal 2 novembre) | 28 | +17.58% | 7.38 |
+| A1 | 42 | -1.64% | -3.80 |
 
 ## Le posizioni di adesso
 
@@ -34,7 +34,7 @@ Periodo P: giorni dal 20 ottobre 2026 (A1), settimane dal 26 ottobre 2026 (F2, C
 * **M1**, ultima settimana calcolata (dal 2026-11-23; quella in corso si calcola a settimana chiusa): long 1000BONKUSDT 3.9%, 1000PEPEUSDT 3.5%, AAVEUSDT 4.1%, ADAUSDT 5.2%, ATOMUSDT 5.1%, AVAXUSDT 4.5%, BCHUSDT 5.5%, BNBUSDT 6.6%, DOGEUSDT 5.8%, DOTUSDT 4.9%, FETUSDT 4.0%, LTCUSDT 5.8%, OPUSDT 3.5%, POLUSDT 5.5%, SEIUSDT 4.6%, SOLUSDT 5.9%, TRXUSDT 7.4%, XLMUSDT 6.0%, XMRUSDT 4.7%, ZECUSDT 3.5%; short AGTUSDT -2.4%, AINUSDT -3.0%, AKEUSDT -1.4%, APRUSDT -6.5%, ARIAUSDT -8.3%, BLESSUSDT -4.0%, BMTUSDT -6.6%, BULLAUSDT -4.0%, EVAAUSDT -2.9%, HUMAUSDT -7.0%, ICNTUSDT -8.2%, IDOLUSDT -3.7%, INITUSDT -5.8%, IRYSUSDT -7.5%, JCTUSDT -1.4%, ONEUSDT -6.0%, ONUSDT -8.3%, PIEVERSEUSDT -6.2%, QUSDT -1.9%, UAIUSDT -4.9%.
 * **F2**, settimana dal 2026-11-30: long 1000BONKUSDT, 1000PEPEUSDT, BCHUSDT, BIRBUSDT, BMTUSDT, CYBERUSDT, ERAUSDT, HUMAUSDT, INITUSDT, IRYSUSDT, LSKUSDT, ONEUSDT, OPUSDT, SANDUSDT, SEIUSDT, TRUMPUSDT, TRXUSDT, WLDUSDT, WLFIUSDT, XLMUSDT; short AGTUSDT, AINUSDT, AIOTUSDT, APRUSDT, ARIAUSDT, BEAMXUSDT, BLESSUSDT, BULLAUSDT, EVAAUSDT, FARTCOINUSDT, GRASSUSDT, ICNTUSDT, IDOLUSDT, JCTUSDT, MAGMAUSDT, PIEVERSEUSDT, QUSDT, UAIUSDT, VVVUSDT, XMRUSDT.
 * **C1**, ultima settimana calcolata (dal 2026-11-23): long ARIAUSDT, BEATUSDT, BLESSUSDT, BMTUSDT, ERAUSDT, ICNTUSDT, IRYSUSDT, LSKUSDT, MAGMAUSDT, ONUSDT, PIEVERSEUSDT, POLUSDT, QUSDT, RENDERUSDT, STRKUSDT, TAOUSDT, TRXUSDT, VVVUSDT, XLMUSDT, XMRUSDT; short 1000BONKUSDT, 1000PEPEUSDT, AKEUSDT, APTUSDT, ARBUSDT, BULLAUSDT, CRVUSDT, DOTUSDT, ENAUSDT, FARTCOINUSDT, FETUSDT, FILUSDT, INITUSDT, JCTUSDT, LTCUSDT, ONEUSDT, UNIUSDT, VIRTUALUSDT, ZECUSDT, ZROUSDT.
-* **A1**, pesi decisi alla chiusura del 2026-11-29 (frazione del capitale): HYPEUSDT 0.4%, BNBUSDT 0.3%, XRPUSDT 0.2%, PUMPUSDT 0.2%, DOGEUSDT 0.2%.
+* **A1**, pesi decisi alla chiusura del 2026-11-30 (frazione del capitale): HYPEUSDT 0.6%, SOLUSDT 0.5%, DOGEUSDT 0.4%, BNBUSDT 0.3%, 1000PEPEUSDT 0.3%, PUMPUSDT 0.2%, ZECUSDT 0.2%, NEARUSDT 0.2%, UNIUSDT 0.1%.
 
 **E4** (a eventi, dal 21 ottobre; si vedono quando esce il file mensile del funding): 1 eventi, media a 7 giorni +58.10%.
 
