@@ -10,7 +10,22 @@
  "gruppi": {
   "a": {
    "nome": "(a) i «costanti»",
-   "settimane": {},
+   "settimane": {
+    "2026-11-30": {
+     "netto": 0.0,
+     "solo_netta": 0.0,
+     "netta_zero": 0.0,
+     "paniere": -0.02446050995548721,
+     "tratti": 4,
+     "tratti_in_cassa": 4,
+     "in_cassa": true,
+     "perche_in_cassa": [
+      "meno di 5 «costanti»"
+     ],
+     "conti_del_giudizio": 0,
+     "completa": false
+    }
+   },
    "tratti": [
     {
      "dal": "2026-11-30 07:00",
@@ -88,6 +103,83 @@
      "esposizione": 0.0,
      "netto_lungo": 0.0,
      "leva_media_conti": 0.0
+    },
+    {
+     "dal": "2026-12-01 07:00",
+     "ore": 2,
+     "lordo": 0.0,
+     "spese": 0,
+     "funding": 0.0,
+     "netto": 0.0,
+     "esposizione": 0.0,
+     "netto_lungo": 0.0,
+     "leva_media_conti": 0.0
+    },
+    {
+     "dal": "2026-12-01 09:00",
+     "ore": 4,
+     "lordo": 0.0,
+     "spese": 0,
+     "funding": 0.0,
+     "netto": 0.0,
+     "esposizione": 0.0,
+     "netto_lungo": 0.0,
+     "leva_media_conti": 0.0
+    },
+    {
+     "dal": "2026-12-01 13:00",
+     "ore": 4,
+     "lordo": 0.0,
+     "spese": 0,
+     "funding": 0.0,
+     "netto": 0.0,
+     "esposizione": 0.0,
+     "netto_lungo": 0.0,
+     "leva_media_conti": 0.0
+    },
+    {
+     "dal": "2026-12-01 17:00",
+     "ore": 4,
+     "lordo": 0.0,
+     "spese": 0,
+     "funding": 0.0,
+     "netto": 0.0,
+     "esposizione": 0.0,
+     "netto_lungo": 0.0,
+     "leva_media_conti": 0.0
+    },
+    {
+     "dal": "2026-12-01 21:00",
+     "ore": 4,
+     "lordo": 0.0,
+     "spese": 0,
+     "funding": 0.0,
+     "netto": 0.0,
+     "esposizione": 0.0,
+     "netto_lungo": 0.0,
+     "leva_media_conti": 0.0
+    },
+    {
+     "dal": "2026-12-02 01:00",
+     "ore": 4,
+     "lordo": 0.0,
+     "spese": 0,
+     "funding": 0.0,
+     "netto": 0.0,
+     "esposizione": 0.0,
+     "netto_lungo": 0.0,
+     "leva_media_conti": 0.0
+    },
+    {
+     "dal": "2026-12-02 05:00",
+     "ore": 2,
+     "lordo": 0.0,
+     "spese": 0,
+     "funding": 0.0,
+     "netto": 0.0,
+     "esposizione": 0.0,
+     "netto_lungo": 0.0,
+     "leva_media_conti": 0.0
     }
    ],
    "riassunto": {
@@ -105,8 +197,66 @@
   },
   "b": {
    "nome": "(b) tutti i giudicabili",
-   "settimane": {},
-   "tratti": [],
+   "settimane": {
+    "2026-11-30": {
+     "netto": 0.047313100113229645,
+     "solo_netta": 0.045370967442971644,
+     "netta_zero": 0.00186747534670606,
+     "paniere": -0.02446050995548721,
+     "tratti": 4,
+     "tratti_in_cassa": 0,
+     "in_cassa": false,
+     "perche_in_cassa": [],
+     "conti_del_giudizio": 24,
+     "completa": false
+    }
+   },
+   "tratti": [
+    {
+     "dal": "2026-11-30 07:00",
+     "ore": 2,
+     "lordo": 0.01688926201161977,
+     "spese": 0.0013004077145423896,
+     "funding": 0.0,
+     "netto": 0.01558885429707738,
+     "esposizione": 2.0000000000000004,
+     "netto_lungo": -1.8252235329964082,
+     "leva_media_conti": 5.904134208491497
+    },
+    {
+     "dal": "2026-11-30 09:00",
+     "ore": 4,
+     "lordo": 0.0018055869774655836,
+     "spese": 6.487120302245986e-05,
+     "funding": 0.0,
+     "netto": 0.0017407157744431237,
+     "esposizione": 2.0000000000000027,
+     "netto_lungo": -1.8190444618983745,
+     "leva_media_conti": 5.790380425502114
+    },
+    {
+     "dal": "2026-11-30 13:00",
+     "ore": 4,
+     "lordo": 0.018938000014324895,
+     "spese": 0.0001335555146130157,
+     "funding": 0.0,
+     "netto": 0.01880444449971188,
+     "esposizione": 1.9999999999999982,
+     "netto_lungo": -1.7961595021753065,
+     "leva_media_conti": 6.069479018285248
+    },
+    {
+     "dal": "2026-11-30 17:00",
+     "ore": 4,
+     "lordo": 0.010592013365206465,
+     "spese": 0.00014753987619766756,
+     "funding": 0.0,
+     "netto": 0.010444473489008798,
+     "esposizione": 2.0000000000000004,
+     "netto_lungo": -1.8289755600421267,
+     "leva_media_conti": 6.068945836526039
+    }
+   ],
    "riassunto": {
     "netto": {
      "settimane": 0
@@ -122,8 +272,66 @@
   },
   "c": {
    "nome": "(c) «mercato» e «caso» (controllo)",
-   "settimane": {},
-   "tratti": [],
+   "settimane": {
+    "2026-11-30": {
+     "netto": 0.047313100113229645,
+     "solo_netta": 0.045370967442971644,
+     "netta_zero": 0.00186747534670606,
+     "paniere": -0.02446050995548721,
+     "tratti": 4,
+     "tratti_in_cassa": 0,
+     "in_cassa": false,
+     "perche_in_cassa": [],
+     "conti_del_giudizio": 24,
+     "completa": false
+    }
+   },
+   "tratti": [
+    {
+     "dal": "2026-11-30 07:00",
+     "ore": 2,
+     "lordo": 0.01688926201161977,
+     "spese": 0.0013004077145423896,
+     "funding": 0.0,
+     "netto": 0.01558885429707738,
+     "esposizione": 2.0000000000000004,
+     "netto_lungo": -1.8252235329964082,
+     "leva_media_conti": 5.904134208491497
+    },
+    {
+     "dal": "2026-11-30 09:00",
+     "ore": 4,
+     "lordo": 0.0018055869774655836,
+     "spese": 6.487120302245986e-05,
+     "funding": 0.0,
+     "netto": 0.0017407157744431237,
+     "esposizione": 2.0000000000000027,
+     "netto_lungo": -1.8190444618983745,
+     "leva_media_conti": 5.790380425502114
+    },
+    {
+     "dal": "2026-11-30 13:00",
+     "ore": 4,
+     "lordo": 0.018938000014324895,
+     "spese": 0.0001335555146130157,
+     "funding": 0.0,
+     "netto": 0.01880444449971188,
+     "esposizione": 1.9999999999999982,
+     "netto_lungo": -1.7961595021753065,
+     "leva_media_conti": 6.069479018285248
+    },
+    {
+     "dal": "2026-11-30 17:00",
+     "ore": 4,
+     "lordo": 0.010592013365206465,
+     "spese": 0.00014753987619766756,
+     "funding": 0.0,
+     "netto": 0.010444473489008798,
+     "esposizione": 2.0000000000000004,
+     "netto_lungo": -1.8289755600421267,
+     "leva_media_conti": 6.068945836526039
+    }
+   ],
    "riassunto": {
     "netto": {
      "settimane": 0
