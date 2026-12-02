@@ -77,3 +77,15 @@ l'anno per anno; marzo-aprile 2020 a parte.
 
 **Se passa uno dei due esami:** revisore separato, poi il periodo chiuso (dal 2 gennaio 2025 al 30 settembre 2026) **una volta**: la
 famiglia «vendite allo scoperto» (prove 24 e 32) non l'ha mai usato.
+
+## Ambiguità chiuse il 2 dicembre 2026, prima del calcolo (dalla verifica del programma)
+
+* **«I 50»** sono 50 e 50 fissi, come scritto. Le prove sorelle prendevano il 20% più alto e più basso con il tetto di 50: le due
+  letture coincidono da 250 membri con il segnale in su; i mesi fra 100 e 249 (se ce ne sono) si contano nei risultati.
+* **Un giorno di borsa senza il file di FINRA** fra i 5: la somma si fa sui giorni che hanno il file, senza allungare la finestra; i
+  giorni e le decisioni toccate si contano. Se più di 20 giorni di borsa sono senza file il programma si ferma (vorrebbe dire che il
+  server rifiuta, non che mancano i dati).
+* **Un membro senza prezzo il giorno della decisione** resta fuori, come le prove 39-59; il «meno di 100» si conta sui membri con il
+  segnale e il prezzo.
+* **I simboli**: FINRA scrive le classi con la barra (`BRK/B`), i membri con il punto (`BRK.B`): la barra diventa un punto.
+
