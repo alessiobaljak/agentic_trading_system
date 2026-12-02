@@ -1372,3 +1372,7 @@ erano diventati rossi per un'ora: il test del mazzo leggeva «2» varianti nella
 nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). Ricerca nuova: la prova 170 è in raccolta (si lancia il lunedì),
 nessuna altra prova pronta; lo scout è passato alle 08:17. GitHub: ultime corse verdi; monitor e stato lanciati a mano; battito della
 macchina alle 12:03. Niente di nuovo capito.
+**2 dicembre, 16:25 UTC, giro delle 16:17**: raccolta delle 16:18 (204 articoli nuovi, 25 fonti su 25; bitcoinmagazine piena); controlli
+in avanti: niente di nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). Ricerca nuova: la prova 170 è in raccolta,
+nessuna altra prova pronta. GitHub: ultime tre corse verdi; monitor e stato lanciati a mano; battito della macchina alle 16:04. Niente di
+nuovo capito.
