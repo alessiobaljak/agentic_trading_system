@@ -1344,3 +1344,6 @@ alle 15:52.
 **1° dicembre, 20:25 UTC, giro delle 20:17**: raccolta delle 20:18 (137 articoli nuovi, 25 fonti su 25); controlli in avanti: niente di
 nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). Ricerca nuova: coda senza idee aperte. GitHub: ultime tre corse verdi;
 monitor e stato lanciati a mano; battito della macchina alle 19:54. Niente di nuovo capito.
+**2 dicembre, 00:25 UTC, giro delle 00:17**: raccolta delle 00:18 (67 articoli nuovi, 25 fonti su 25); controlli in avanti: niente di
+nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT); il ribilancio della mezzanotte si legge alle 04:17. GitHub: ultime tre
+corse verdi; monitor e stato lanciati a mano; battito della macchina alle 23:56. Niente di nuovo capito.
