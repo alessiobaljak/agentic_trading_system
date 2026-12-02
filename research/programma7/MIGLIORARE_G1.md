@@ -556,6 +556,12 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
   (+0,61). **Dal 9 novembre (23 giorni) demo +5,45%, paper +4,17%** (+0,051 al giorno). Equity: demo 1.049,44, G1 nel paper 10.900,88, F5
   11.446,97. Paper con la finestra severa: G1 48 su 54, costo 2,65 contro 3,32 tutto a mercato; G1N 6,64 contro 3,18 (il caso più caro dal
   riavvio). Voce 14, decima lettura: un «sì» (HYPE −8,64%, il fondo di Franklin da oggi).
+* **2 dicembre 2026, 04:30 UTC, voce 8 (venticinquesimo ribilancio a 1.000 USDT)** (`ops/results/0796`, `0797`): il demo decide alle
+  00:09:41, 16 secondi dopo il paper G1; 12 ordini, 0 rifiutati, 3 saltati perché non disponibili, IRYS assente; 11 a limite e 1 a
+  mercato; 40 variazioni sotto il minimo (9,5% del conto); scarto delle posizioni 9,6%, nessuna moneta oltre il 2%. Il 1° dicembre
+  (giorno intero) demo −0,51%, paper −0,45% (−0,06). **Dal 9 novembre (24 giorni) demo +5,61%, paper +4,23%** (+0,052 al giorno).
+  Equity: demo 1.050,99, G1 nel paper 10.907,63, F5 11.497,47. Funding del 1° dicembre: demo +0,160%, paper +0,105%. Registro del bot
+  dal 29 novembre senza errori né avvisi. Voce 14, undicesima lettura: un «sì» (HYPE −8,32%, Fidelity registra un fondo su Hyperliquid).
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,

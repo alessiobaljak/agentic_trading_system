@@ -1347,3 +1347,8 @@ monitor e stato lanciati a mano; battito della macchina alle 19:54. Niente di nu
 **2 dicembre, 00:25 UTC, giro delle 00:17**: raccolta delle 00:18 (67 articoli nuovi, 25 fonti su 25); controlli in avanti: niente di
 nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT); il ribilancio della mezzanotte si legge alle 04:17. GitHub: ultime tre
 corse verdi; monitor e stato lanciati a mano; battito della macchina alle 23:56. Niente di nuovo capito.
+**2 dicembre, 04:40 UTC, giro delle 04:17**: raccolta delle 04:18 (30 articoli nuovi, 23 fonti su 25). Fatti gravi: un «sì» (ZEC su: il
+fondo di CoinShares a Parigi); voce 14: un «sì» (HYPE, Fidelity registra un fondo). Ribilancio della mezzanotte regolare: demo 12 ordini, 0
+rifiutati, registro senza errori dal 29 novembre; dal 9 novembre demo +5,61%, paper G1 +4,23% (`ops/results/0797`). Controlli in avanti:
+niente di nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). GitHub: una corsa annullata da una più nuova, le altre in
+corso; monitor e stato lanciati a mano; battito della macchina alle 03:59. Niente di nuovo capito.
