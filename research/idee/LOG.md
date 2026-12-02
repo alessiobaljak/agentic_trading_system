@@ -219,3 +219,12 @@ file delle prove; la riga nel registro la scrive la sessione principale.
   dal calendario di DefiLlama, prima dello sblocco) e l'idea 131 (dopo lo sblocco: non si fa, il giorno dello sblocco la moneta risale); il «circa» di dicembre sono
   3 eventi, nessun t da 3; (2) scadenze delle opzioni: idea 70 (barrata) e prova 110 (VO); (3) riunione della Fed: prova 96 (G22) e idea 66 (barrata), inflazione prova 98 (G23);
   (4) calendario generico: idea 146 (non provabile: lo storico non c'è, solo le prossime due settimane; si salva in avanti). Nessuna riga di registro.
+
+- 2 dicembre 2026 (giro delle 08:17, pista «Alpha» e dati nuovi): **una idea con regole scritte: DX** (prezzo del pool sulla catena contro il perpetuo di Binance,
+  `research/idee/bozze_2026-12-02/DX.md (spostata in `research/programma7/CENTOOTTAVA.md`, prova 170)`; GeckoTerminal gratuito, mai usato: `--cerca dex/pool/catena` = 0; probabilità 10%).
+  **Scartata la pista «Alpha» come segnale** (l'etichetta di `underlyingSubType`): 135 perpetui su 659 (20%), quasi tutti nati da marzo 2025 (il registro la
+  nomina già: «gli airdrop e Binance Alpha (N3, 113)»; `tipi_contratto.py` la salva già, ma solo per togliere i contratti che non sono monete); è l'età
+  e la dimensione della moneta detta in altro modo (N3, 32, 113), l'etichetta è quella di oggi per tutto il passato e le tolte non ci sono (chi è fallito
+  manca: il corto sembrerebbe migliore), e dentro G1 sarebbe un filtro su una strategia in corso (vietato dal 21 novembre). Non aggiunge niente a G1.
+  Altre scartate: l'elenco Alpha come previsione delle quotazioni nuove (dati solo di oggi, 2-3 perpetui al mese, 164 e 165), i dati di liquidità e di
+  possessori dell'elenco (solo istantanea, nessuno storico); i margini e le leve del exchangeInfo (nessuno storico, si può solo raccogliere in avanti).
