@@ -1368,3 +1368,7 @@ da soli, come per Hyperliquid.
 giorni dal 4 aprile al 1° dicembre 2026, mediana 207 per moneta, 0 chiamate fallite; nessun prezzo del perpetuo letto). I test di GitHub
 erano diventati rossi per un'ora: il test del mazzo leggeva «2» varianti nella riga della prova non ancora eseguita; corretta la colonna
 («—»), 3.138 test verdi in locale e GitHub di nuovo verde.
+**2 dicembre, 12:30 UTC, giro delle 12:17**: raccolta delle 12:19 (121 articoli nuovi, 25 fonti su 25); controlli in avanti: niente di
+nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). Ricerca nuova: la prova 170 è in raccolta (si lancia il lunedì),
+nessuna altra prova pronta; lo scout è passato alle 08:17. GitHub: ultime corse verdi; monitor e stato lanciati a mano; battito della
+macchina alle 12:03. Niente di nuovo capito.
