@@ -1364,3 +1364,7 @@ non eseguirla adesso e di salvare i prezzi dei pool da oggi, ogni lunedì; si es
 motivo l'etichetta «Alpha» di Binance (dice l'età e la dimensione della moneta, già nelle prove 32 e 113). G1: aspetta la risposta del
 proprietario (250 o 1.000 USDT). **Capito**: lo storico gratuito dei mercati sulla catena è corto (180 giorni); per usarlo serve raccoglierlo
 da soli, come per Hyperliquid.
+**2 dicembre, 10:40 UTC, seguito del giro delle 08:17**: prova 170 in raccolta: script `programma7/dx_raccolta.py` e primo lancio (76 pool,
+giorni dal 4 aprile al 1° dicembre 2026, mediana 207 per moneta, 0 chiamate fallite; nessun prezzo del perpetuo letto). I test di GitHub
+erano diventati rossi per un'ora: il test del mazzo leggeva «2» varianti nella riga della prova non ancora eseguita; corretta la colonna
+(«—»), 3.138 test verdi in locale e GitHub di nuovo verde.
