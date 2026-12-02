@@ -1352,3 +1352,7 @@ fondo di CoinShares a Parigi); voce 14: un «sì» (HYPE, Fidelity registra un f
 rifiutati, registro senza errori dal 29 novembre; dal 9 novembre demo +5,61%, paper G1 +4,23% (`ops/results/0797`). Controlli in avanti:
 niente di nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). GitHub: una corsa annullata da una più nuova, le altre in
 corso; monitor e stato lanciati a mano; battito della macchina alle 03:59. Niente di nuovo capito.
+**2 dicembre, 07:10 UTC, mattino**: raccolta delle 06:13 (26 articoli nuovi, 24 fonti su 25); copia dei trader di Hyperliquid e misura del
+giudice aggiornate. Programma 5 (dati fino al 30 novembre): nessuna procedura a 400 trade, la seconda tornata va avanti (N-002 +0,30% a
+trade, p 0,22). Programma 6: paper e funding medio con i dati fino al 30 novembre; le 23 monete entrate sono tutte monete. Niente da dire al
+proprietario oggi (non è lunedì e nessuna candidata passa). Niente di nuovo capito.
