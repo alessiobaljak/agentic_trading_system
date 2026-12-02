@@ -1774,7 +1774,6 @@
   }
  ],
  "note": [
-  "02/12 00:00 Inizia il giorno: il conto è a 958,24 e servono 28,75. Su candele chiuse i segnali concordano al ribasso. Il MACD 15m è sotto il segnale (istogramma -70, in leggera risalita). Quello 30m scende (-132) e il prezzo sta sotto le EMA50 15m (60380) e 30m (60315). Dopo il crollo delle 22:35 da 60264 a 59614, i massimi scendono: 59954, 59767, 59731, 59696. Il minimo è 59514. RSI 15m e 30m sono a circa 30, quindi siamo in estensione e non vendo qui. Metto un limite corto a 59850, sul rimbalzo verso l'EMA9 15m (59855) e l'EMA21 5m (59808). Lo stop è a 60120, sopra il massimo 59954, a 1,2 ATR15 e sotto l'EMA21 15m. L'obiettivo è a 59540, prima del minimo 59514. Taglia: 0,08 BTC, circa 4790 di valore…",
   "02/12 00:15 Il limite corto a 59850 è in attesa e il mark è a 59801. La 15m delle 00:00 ha chiuso a 59792 con il 55% di acquisti: è il rimbalzo atteso verso l'EMA9 15m (59842), ancora sotto l'EMA21 15m (60110) e l'EMA50 15m (60357). Su candele chiuse il quadro resta ribassista. L'istogramma MACD 30m scende ancora (-132), quello 15m è negativo ma risale (-49,6). Il 5m rimbalza: istogramma in crescita (38), RSI 47, prezzo all'EMA21 5m (59801) e volume in calo (0,47x), quindi la spinta non è forte. I massimi decrescenti 59954-59767-59731 sono stati superati solo dal 59815 di oggi. Il limite sta sulla zona EMA9 15m e cima del rimbalzo. Lo stop è a 60120, sopra il massimo 59954. L'obiettivo è a 59540, prima…",
   "02/12 00:30 Il limite corto a 59850 è in attesa e il mark è a 59730. La 15m delle 00:15 ha fatto un massimo a 59822 ed è stata respinta: ha chiuso a 59705 con il 44% di acquisti, sotto l'EMA9 15m (59815). Su candele chiuse il quadro resta ribassista. Il MACD 15m è sotto il segnale (istogramma -37,8, in risalita), quello 30m è molto negativo (-126) e il prezzo sta sotto le EMA50 15m (60331) e 30m (60291). Il 5m è neutro: RSI 43, istogramma positivo ma in calo (33,5) e volume basso. Oggi il prezzo resta in un range stretto, 59641-59822. Tengo il limite sul rimbalzo, sopra il massimo del giorno e vicino all'EMA9 15m. Lo stop è a 60120, sopra il massimo 59954 e sotto l'EMA21 15m. L'obiettivo è a 59540. Se…",
   "02/12 00:45 Il limite corto a 59850 è ancora in attesa e il mark è a 59730. La 15m delle 00:30 è scesa a 59557 ed è stata ricomprata: ha chiuso a 59738. La 5m delle 00:40 ha avuto volume 2x e il 61% di acquisti. La zona 59514-59557 ha tenuto due volte. Su candele chiuse il quadro resta ribassista: MACD 15m sotto il segnale ma con istogramma in risalita (-24), istogramma 30m a -126 e prezzo sotto le EMA50 15m (60308) e 30m (60291). Abbasso l'obiettivo a 59590, prima del doppio minimo, perché il supporto difeso rischia di fermare il prezzo prima di 59540. All'obiettivo il netto è circa +17,7. Lo stop resta a 60120, sopra il massimo 59954 e l'EMA21 15m (60043). Ricordo la lezione #35: se una 15m chiude so…",
@@ -1783,14 +1782,15 @@
   "02/12 01:30 Il corto a 59850 resta in guadagno e il mark è a 59732, circa +0,4 R. La 15m delle 01:15 ha chiuso a 59740 con poco volume (0,34x). Però l'istogramma MACD 15m è appena passato positivo (+4,9) e quello 30m risale (-94 da -132): il momento si sta raddrizzando, come nella lezione #31. Il prezzo resta sotto l'EMA21 15m (59967) e le EMA50 15m e 30m, quindi la regola di uscita (chiusura 15m sopra l'EMA21 con MACD sopra il segnale) non è ancora scattata. Il range di oggi è 59557-59864. Abbasso lo stop a 59900, sopra il massimo del giorno 59864: se il rimbalzo lo supera, la struttura di massimi più bassi è rotta. Così la perdita massima scende a circa 8 USDT. L'obiettivo resta a 59590, prima del do…",
   "02/12 01:45 Il corto a 59850 resta in guadagno: il mark è a 59726, circa +0,25 R sul rischio iniziale. La 15m delle 01:30 ha toccato 59845, sotto il massimo del giorno 59864, ed è stata respinta. Ha chiuso a 59748 con il 45% di acquisti. Il quadro 30m resta ribassista: istogramma -94, prezzo sotto le EMA50 15m (60224) e 30m (60252). Il segnale di avvertimento è il MACD 15m: l'istogramma è positivo e sale (13,1). Il prezzo però resta sotto l'EMA21 15m (59947), quindi la mia regola di uscita non è scattata. Il 5m è neutro: RSI 48, prezzo vicino a EMA9 ed EMA21, candela in corso con il 28% di acquisti. Tengo lo stop a 59900, sopra il massimo 59864 (perdita circa -7,8), e l'obiettivo a 59590, prima del dop…",
   "02/12 02:00 Il corto a 59850 resta in guadagno: il mark è a 59697, a circa +0,48 R sul rischio iniziale. La 15m delle 01:45 ha chiuso a 59680 con il 44% di acquisti e volume basso (0,45x). I massimi scendono: 59864, 59845, 59776. Su candele chiuse il quadro 30m resta ribassista: istogramma -83,5, in lenta risalita, e prezzo sotto le EMA50 15m (60203) e 30m (60229). L'istogramma MACD 15m è positivo (15,3), ma il prezzo resta sotto l'EMA9 15m (59747) e l'EMA21 15m (59923), quindi la mia regola di uscita non è scattata. Il 5m è debole: prezzo sotto EMA9 ed EMA21 e RSI 44. Tengo lo stop a 59900, sopra il massimo del giorno 59864 (perdita circa -7,8). Stringerlo di più lo metterebbe dentro il rumore: l'ATR1…",
-  "02/12 02:11 Il corto #42 ha preso l'obiettivo a 59596: il giorno è a +16,98 e mancano 11,77, con circa 60 chiamate. Il prezzo è sul fondo del range di oggi, 59557-59864, vicino al doppio minimo 59514-59557. La 15m in corso ha il 40% di acquisti. Su candele chiuse i segnali non concordano. Il MACD 15m è sopra il segnale (istogramma +15,3), quello 30m è negativo ma risale (-83,5) e il prezzo sta sotto l'EMA50 15m (60203). Non vendo sul supporto: è la lezione #28/#30. Non compro contro il 30m. Aspetto una rottura netta di 59514 seguita da un rimbalzo da vendere a limite, oppure un ritorno verso l'EMA21 15m con il MACD 15m che rigira sotto il segnale."
+  "02/12 02:11 Il corto #42 ha preso l'obiettivo a 59596: il giorno è a +16,98 e mancano 11,77, con circa 60 chiamate. Il prezzo è sul fondo del range di oggi, 59557-59864, vicino al doppio minimo 59514-59557. La 15m in corso ha il 40% di acquisti. Su candele chiuse i segnali non concordano. Il MACD 15m è sopra il segnale (istogramma +15,3), quello 30m è negativo ma risale (-83,5) e il prezzo sta sotto l'EMA50 15m (60203). Non vendo sul supporto: è la lezione #28/#30. Non compro contro il 30m. Aspetto una rottura netta di 59514 seguita da un rimbalzo da vendere a limite, oppure un ritorno verso l'EMA21 15m con il MACD 15m che rigira sotto il segnale.",
+  "02/12 02:15 Il giorno è a +16,98: mancano 11,77 e restano circa 55 chiamate. Il prezzo (mark 59678) è a metà del range stretto di oggi, 59557-59864, sopra il doppio minimo 59514-59557. Su candele chiuse i segnali non concordano. L'istogramma MACD 15m è positivo e sale (18,3), quello 30m è negativo ma risale (-83,5). Il prezzo sta sotto l'EMA21 15m (59901) e l'EMA50 15m (60183). Il 5m è neutro: RSI 46 e prezzo fra le EMA. Non vendo vicino al supporto e non compro contro il 30m. Aspetto uno di due casi. Il primo è un rimbalzo verso 59850-59900, con il MACD 15m che rigira sotto il segnale, da vendere a limite. Il secondo è una rottura netta di 59514 seguita da un ritest."
  ],
  "estraneo": null,
  "giorno": "2026-12-02",
  "conto_mezzanotte": 958.2439438746881,
  "fermo_fino": null,
  "esaurito": false,
- "ultima": "2026-12-02T02:11:19.405245+00:00",
+ "ultima": "2026-12-02T02:15:12.565830+00:00",
  "ultimo_scarto": null,
  "cambi_approccio": 20,
  "approccio": "Opero solo se MACD 15m, MACD 30m e posizione rispetto all'EMA50 15m concordano su candele chiuse. Non inseguo dopo un'estensione: limite sul rimbalzo verso le EMA veloci, stop oltre la struttura, obiettivo prima del supporto.",
@@ -2121,16 +2121,16 @@
  "discesa_dalle": "2026-12-02T00:00:04.724065+00:00",
  "massimo_giorno": 978.334343874688,
  "discesa_max_giorno": 16.4856289856001,
- "ultimo_costo_massimo": 0.4974,
+ "ultimo_costo_massimo": 0.4998,
  "stat_giorno": {
-  "chiamate": 10,
-  "costo": 0.702743,
+  "chiamate": 11,
+  "costo": 0.752376,
   "esiti": {
-   "ok": 10
+   "ok": 11
   },
-  "durata_tot": 116.5,
+  "durata_tot": 124.8,
   "durata_max": 17.0,
-  "uscita_tot": 10139
+  "uscita_tot": 10801
  },
  "costo_medio_ieri": 0.07031952941176471,
  "prezzo_inizio_giorno": 59677.5,
