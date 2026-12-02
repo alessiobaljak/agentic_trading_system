@@ -1,16 +1,20 @@
 {
- "portafoglio": 948.6574205680748,
- "posizione": null,
- "ordini": [
-  {
-   "cid": "taio1796199313578",
-   "lato": "lungo",
-   "quantita": 0.077,
-   "prezzo": 60280.0,
-   "leva": 5,
-   "messo_ms": 1796199338493
-  }
- ],
+ "portafoglio": 947.7291085680748,
+ "posizione": {
+  "lato": "lungo",
+  "quantita": 0.077,
+  "entrata": 60280.0,
+  "leva": 5,
+  "margine": 928.3119999999999,
+  "liquidazione": 48525.4,
+  "aperta_ms": 1796199720000,
+  "da_limite": true,
+  "cid": "taio1796199313578",
+  "spese_entrata": 0.9283119999999999,
+  "spese": 0.9283119999999999,
+  "funding": 0.0
+ },
+ "ordini": [],
  "algo": [
   {
    "algoId": 180,
@@ -19,11 +23,19 @@
    "prezzo": 60000.0,
    "lato": "lungo",
    "messo_ms": 1796199339485
+  },
+  {
+   "algoId": 181,
+   "cid": "tait1796199808025",
+   "tipo": "TAKE_PROFIT_MARKET",
+   "prezzo": 60600.0,
+   "lato": "lungo",
+   "messo_ms": 1796199811244
   }
  ],
  "leva": 5,
- "ultimo_minuto_ms": 1796199660000,
- "ultimo_funding_ms": 1796199714381,
+ "ultimo_minuto_ms": 1796200260000,
+ "ultimo_funding_ms": 1796200306110,
  "movimenti": [
   {
    "ora_ms": 1795592831364,
@@ -893,9 +905,15 @@
    "cosa": "commissione",
    "importo": -1.89523,
    "come": "stop"
+  },
+  {
+   "ora_ms": 1796199808683,
+   "cosa": "commissione",
+   "importo": -0.928312,
+   "come": "limite eseguito"
   }
  ],
- "prossimo_id": 181,
+ "prossimo_id": 182,
  "chiuse": [
   {
    "lato": "corto",
