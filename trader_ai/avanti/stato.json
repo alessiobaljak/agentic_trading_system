@@ -1855,6 +1855,52 @@
    "r": -1.0,
    "favore_r": 0.0,
    "contro_r": 1.0
+  },
+  {
+   "n": 45,
+   "aperta": "2026-12-02T08:15:13.578215+00:00",
+   "tipo": "limite",
+   "eseguita": "2026-12-02T08:22:00+00:00",
+   "chiusa": "2026-12-02T08:52:00+00:00",
+   "lato": "lungo",
+   "leva": 5,
+   "quantita": 0.077,
+   "entrata": 60280.0,
+   "uscita": 59994.0,
+   "uscita_stimata": false,
+   "come": "stop iniziale",
+   "stop_iniziale": 60000.0,
+   "obiettivo_iniziale": 60600.0,
+   "spostamenti": [
+    {
+     "ora": "2026-12-02T08:45:07.277859+00:00",
+     "campo": "obiettivo",
+     "da": 60600.0,
+     "a": 60470.0,
+     "prima_dell_esecuzione": false
+    }
+   ],
+   "atr15": 230.2385,
+   "motivo": "Il giorno è a -9,59: mancano 38,34 e restano circa 37 chiamate. La 15m delle 08:00 ha rotto il tetto del range asiatico 60210-60265 con volume 5,67x. È salita fino a 60733 e ha chiuso a 60340, sopra la rottura, ma con una lunga ombra superiore. Su candele chiuse i tre segnali concordano al rialzo.…",
+   "approccio": "Opero solo se MACD 15m sopra/sotto il segnale, istogramma MACD 30m dello stesso segno e posizione rispetto all'EMA50 15m concordano su candele chiuse; in range opero solo dopo la rottura di un estremo, con limite sul ritest, stop oltre la struttura…",
+   "margine": 930.0,
+   "giorno_prima": -9.59,
+   "mancava": 38.33,
+   "ore_a_mezzanotte": 15.7,
+   "rischio_pct": 2.66,
+   "nota": null,
+   "inviato": "2026-12-02T08:15:37.515385+00:00",
+   "cid": "taio1796199313578",
+   "come_stimato": false,
+   "spese_entrata": 0.9283119999999999,
+   "spese": 3.238081,
+   "funding": 0.0,
+   "risultato_prezzo": -22.022,
+   "risultato": -25.26,
+   "R": 25.2601,
+   "r": -1.0,
+   "favore_r": 0.24,
+   "contro_r": 1.07
   }
  ],
  "note": [
@@ -1874,51 +1920,11 @@
  "conto_mezzanotte": 958.2439438746881,
  "fermo_fino": null,
  "esaurito": false,
- "ultima": "2026-12-02T08:45:07.277859+00:00",
- "ultimo_scarto": null,
+ "ultima": "2026-12-02T09:00:20.126510+00:00",
+ "ultimo_scarto": "la tua risposta delle 09:00 non è stata letta (errore: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access t): nessuna azione eseguita",
  "cambi_approccio": 21,
  "approccio": "Opero solo se MACD 15m, istogramma MACD 30m e posizione rispetto all'EMA50 15m concordano su candele chiuse; in range solo dopo la rottura di un estremo, limite sul ritest, stop oltre la struttura, obiettivo prima dell'ultimo livello che ha respinto.",
- "aperta": {
-  "aperta": "2026-12-02T08:15:13.578215+00:00",
-  "tipo": "limite",
-  "lato": "lungo",
-  "leva": 5,
-  "entrata": 60280.0,
-  "quantita": 0.077,
-  "cid": "taio1796199313578",
-  "stop": 60000.0,
-  "obiettivo": 60470.0,
-  "spostamenti": [
-   {
-    "ora": "2026-12-02T08:45:07.277859+00:00",
-    "campo": "obiettivo",
-    "da": 60600.0,
-    "a": 60470.0,
-    "prima_dell_esecuzione": false
-   }
-  ],
-  "approccio": "Opero solo se MACD 15m sopra/sotto il segnale, istogramma MACD 30m dello stesso segno e posizione rispetto all'EMA50 15m concordano su candele chiuse; in range opero solo dopo la rottura di un estremo, con limite sul ritest, stop oltre la struttura…",
-  "motivo": "Il giorno è a -9,59: mancano 38,34 e restano circa 37 chiamate. La 15m delle 08:00 ha rotto il tetto del range asiatico 60210-60265 con volume 5,67x. È salita fino a 60733 e ha chiuso a 60340, sopra la rottura, ma con una lunga ombra superiore. Su candele chiuse i tre segnali concordano al rialzo.…",
-  "atr15": 230.2385,
-  "conto_prima": 948.6574205680748,
-  "margine": 930.0,
-  "giorno_prima": -9.59,
-  "mancava": 38.33,
-  "ore_a_mezzanotte": 15.7,
-  "rischio_pct": 2.66,
-  "in_attesa": false,
-  "inviato": "2026-12-02T08:15:37.515385+00:00",
-  "eseguita": "2026-12-02T08:22:00+00:00",
-  "stop_iniziale": 60000.0,
-  "obiettivo_iniziale": 60600.0,
-  "spese_entrata": 0.9283119999999999,
-  "R": 25.2601,
-  "escursione": [
-   79.19999999999709,
-   102.59999999999854
-  ],
-  "funding": 0.0
- },
+ "aperta": null,
  "inizio": {
   "giorno": "2026-11-25",
   "conto": 1000.0
@@ -2250,30 +2256,31 @@
    "ora": "2026-12-02T07:56:26.099386+00:00",
    "dopo": 44,
    "giorno_netto": -9.59,
-   "fissata": false,
+   "fissata": true,
    "testo": "Prevedevo che il rimbalzo verso 59900 venisse respinto sotto i massimi 59940-59956 e portasse a 59540. Invece il prezzo è salito subito con volume 1,6-2x, ha superato l'EMA50 15m e ha preso lo stop (-1,00 R, mai a favore). L'istogramma 30m era positivo e il range 59475-60265 era laterale: l'incrocio 15m era rumore. Cambio così: serve anche l'istogramma 30m dello stesso segno, e in range opero sol…"
   },
   {
    "ora": "2026-12-02T07:56:26.099386+00:00",
    "dopo": 44,
    "giorno_netto": -9.59,
-   "fissata": false,
+   "fissata": true,
    "testo": "cambio di approccio: Il corto #44 è partito con l'istogramma MACD 30m ancora positivo. Contava solo il MACD 30m sotto zero, ed era un falso accordo dentro un range laterale. Da ora il 30m concorda solo se il suo istogramma ha il segno giusto. Inoltre non apro a metà di un range stretto senza una rottura dei suoi estremi."
   }
  ],
  "versione_memoria": 7,
- "prossimo_n": 45,
+ "prossimo_n": 46,
  "discesa_dalle": "2026-12-02T00:00:04.724065+00:00",
  "massimo_giorno": 981.981873778368,
- "discesa_max_giorno": 50.49976521029316,
- "ultimo_costo_massimo": 0.5078,
+ "discesa_max_giorno": 58.584534210293214,
+ "ultimo_costo_massimo": 0.5007,
  "stat_giorno": {
-  "chiamate": 39,
-  "costo": 2.427592,
+  "chiamate": 41,
+  "costo": 3.427469,
   "esiti": {
-   "ok": 39
+   "ok": 39,
+   "errore": 2
   },
-  "durata_tot": 435.9,
+  "durata_tot": 436.6,
   "durata_max": 19.6,
   "uscita_tot": 37337,
   "cambi": 1
