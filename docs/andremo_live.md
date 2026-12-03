@@ -1395,3 +1395,8 @@ prima, verifica, ambiguità chiuse, calcolo): **no**, le 4 varianti fra −26,5%
 rendono di più; (2) il conto vero (spento) torna a F5 con un tetto di 1.000 USDT (commit 448f213; live-path-reviewer APPROVE per il
 commit, REQUEST CHANGES per l'accensione: C281-C285 nel backlog P36); nessun riavvio. **Capito**: anche disegnati come un trader, i
 livelli non aggiungono niente alle entrate a caso sui perpetui di Binance, a 4 ore come a 1 giorno.
+**3 dicembre, 08:45 UTC, giro delle 08:17**: raccolta delle 08:19 (30 articoli nuovi, 24 fonti su 25); controlli in avanti: niente di
+nuovo; GitHub verde, monitor e stato lanciati a mano; battito della macchina alle 08:13. Lo scout ha guardato i dati che raccogliamo in
+avanti (notizie, monete di tendenza, conti di Hyperliquid, fatti gravi): sono già tutti in coda come idee in misura; le monete di tendenza
+si possono provare con almeno 13 settimane di dati (metà febbraio 2027). Nessuna idea nuova eseguibile oggi. G1 e conto vero: fermi in
+attesa del proprietario (riavvio per caricare F5 sul conto vero spento). **Capito**: niente di nuovo in questo giro.

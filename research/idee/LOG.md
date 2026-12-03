@@ -235,3 +235,15 @@ file delle prove; la riga nel registro la scrive la sessione principale.
   TradingView a valori di serie (46), tendenza, rottura a 20 barre e RSI su 10 monete (149), rottura del massimo di 60 giorni (programma 5).
   Nuovo: zone da massimi e minimi locali con almeno 3 tocchi, stop e uscita sul livello, 30 monete mese per mese, 4 ore e 1 giorno.
   4 varianti (rimbalzo e rottura confermata × 4 ore e 1 giorno), parametri fissi, controllo a entrate casuali che non conta. Probabilità circa 3%.
+
+- 3 dicembre 2026 (giro delle 08:17, pista: i dati raccolti da noi in avanti): **nessuna idea con regole eseguibili oggi, nessuna bozza** (esito valido).
+  Controllato con `--cerca` (tendenza, coingecko, hyperliquid, posizioni, conti) e con la coda (126, 132, 135, 150, 151, 152, 158) e con i dati:
+  (1) notizie (`research/notizie/archivio`, 35 giorni, 13.750 articoli al 27 novembre): il segnale che ha un perché è già scritto e in misura in avanti
+  (GA2 al contrario, `research/notizie/REGOLE.md`, 0 settimane finite); la lettura con un modello linguistico è l'idea 150/158 (dopo la data di
+  addestramento, in avanti, fuori dal conto); (2) monete di tendenza di CoinGecko (`tendenze.csv`, 34 giorni, 3.450 righe): idea 126, già scritta
+  «in avanti». Le monete grandi (BTC, ETH, SOL, HYPE, ZEC, PENGU) sono nella lista ogni giorno: il segnale è l'entrata nella lista, non la presenza.
+  Con 34 giorni gli eventi indipendenti sono pochi e un esame con settimane efficaci e t robusto non può passare: **da provare con almeno 13 settimane
+  (metà febbraio 2027), regole da scrivere prima di guardare i prezzi**; (3) posizioni dei conti di Hyperliquid (34 giorni, circa 40 conti dal 2
+  novembre; 600 conti dal 30 novembre con le liquidazioni): ogni uso (copia, contrario, giudice, mappa) è già 132, 135, 151, 152 e le prove 163, 164;
+  un segnale «quota netta dei conti grandi per moneta» sarebbe una variante di 135 con 5 settimane di storia; (4) fatti gravi (10 fogli): è l'idea 158,
+  misura dopo 40 casi. Nessuna riga di registro.
