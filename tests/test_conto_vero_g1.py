@@ -67,7 +67,7 @@ def test_g1_la_sottoclasse_ha_i_valori_di_g1_e_di_serie_c_e_f5():
     assert isinstance(d, _ContoVeroG1) and d.STRATEGIA == "G1"
     assert d.ETA_MASSIMA_DECISIONE_S == dm.ETA_MASSIMA_DECISIONE_S == 26 * 3600
     assert d.file_g1 == cv.FILE_STRATEGIA == f5.FILE_STATO and f5.FILE_STATO != dm.FILE_G1 == f5.PaperG1.FILE_DI_SERIE
-    assert cv.STRATEGIA == "F5" and cv.CAPITALE_MASSIMO == 1000.0         # il proprietario, 3 dicembre: F5, «partiremo con 1k»
+    assert cv.STRATEGIA == "F5" and cv.CAPITALE_MASSIMO == 10_000_000.0   # il proprietario, 3 dicembre: F5, nessun tetto voluto
 
 
 def test_g1_testi_del_log_dell_avvio_e_dell_allarme_della_decisione(tmp_path, monkeypatch, capsys):
@@ -122,20 +122,22 @@ def test_capitale_saldo_sotto_il_tetto_si_usa_tutto(tmp_path, monkeypatch):
     assert _limiti(finto) == {"AUSDT": ("BUY", "1.249"), "BUSDT": ("SELL", "2.499")}      # 0,5 × 250 USDT ai prezzi mark
     cr = fb.get_rtdb("/conto_vero/conto_ridotto")
     assert cr["capitale"] == 250.0 and cr["saldo_usdt_letto"] == 250.0 and cr["limitato_dal_tetto"] is False
-    assert cr["tetto"] == 1000.0 and cr["limite_del_file"] is None and cr["perche"] == "prima fase"    # tetto 1.000 dal 3 dicembre
+    assert cr["tetto"] == 10_000_000.0 and cr["limite_del_file"] is None and cr["perche"] == "prima fase"   # solo il limite tecnico
 
 
-def test_capitale_saldo_sopra_il_tetto_si_lavora_con_il_tetto(tmp_path, monkeypatch, capsys):
+def test_capitale_nessun_tetto_il_saldo_grande_si_usa_tutto(tmp_path, monkeypatch, capsys):
+    """3 dicembre 2026, il proprietario: «non esiste un massimo il conto vero userà sempre il valore presente su Binance future per
+    USDT»: con 10.000 USDT nel portafoglio il conto lavora con 10.000 (prima il tetto era 300, poi 1.000)."""
     finto = T._Vero()                                                      # 10.000 USDT nel portafoglio
     d, fb, finto = T._conto(tmp_path, monkeypatch, finto, capitale=None)
     T._fino_alla_decisione_dopo(d, tmp_path)
-    assert _limiti(finto) == {"AUSDT": ("BUY", "4.999"), "BUSDT": ("SELL", "9.998")}      # 0,5 × 1.000, non × 10.000
+    assert _limiti(finto) == {"AUSDT": ("BUY", "49.998"), "BUSDT": ("SELL", "99.986")}    # 0,5 × 10.000 ai prezzi mark
     cr = fb.get_rtdb("/conto_vero/conto_ridotto")
-    assert cr["capitale"] == 1000.0 and cr["saldo_usdt_letto"] == 10000.0 and cr["limitato_dal_tetto"] is True
-    assert "saldo del portafoglio USDT 10,000.00 sopra il tetto di 1000: il conto vero lavora con 1000 USDT" in capsys.readouterr().out
+    assert cr["capitale"] == 10000.0 and cr["saldo_usdt_letto"] == 10000.0 and cr["limitato_dal_tetto"] is False
+    assert "sopra il tetto" not in capsys.readouterr().out
     d.tick(T.DOPO + 3700)                                                  # la valutazione dell'ora scrive lo stato
     stato = fb.get_rtdb("/conto_vero/stato")
-    assert stato["capitale_della_fase"]["limitato_dal_tetto"] is True and stato["capitale_della_fase"]["capitale"] == 1000.0
+    assert stato["capitale_della_fase"]["limitato_dal_tetto"] is False and stato["capitale_della_fase"]["capitale"] == 10000.0
 
 
 def test_capitale_il_file_e_solo_un_limite_piu_basso_e_un_numero_nuovo_fa_una_fase_nuova(tmp_path, monkeypatch):
@@ -195,7 +197,7 @@ def test_capitale_prelievo_dopo_l_accensione_fase_nuova_alla_decisione_dopo(tmp_
         d.tick(T.DOPO + 3800 + 60 * k)
     st = d.carica()
     assert "fermo" not in st and st["prelievo"]["saldo"] == 180.0
-    assert st["capitale_in_attesa"] == 1000.0 and st["fase_nuova"]["perche"] == "prelievo"                # il tetto del codice
+    assert st["capitale_in_attesa"] == 10_000_000.0 and st["fase_nuova"]["perche"] == "prelievo"          # il limite tecnico
     vietati = fb.get_rtdb("/conto_vero/allarmi/ordini_vietati")["testo"]
     assert "un prelievo?" in vietati and "rilegge il saldo di Binance e riparte da zero" in vietati
     n = len(_post(finto))
@@ -212,6 +214,76 @@ def test_capitale_prelievo_dopo_l_accensione_fase_nuova_alla_decisione_dopo(tmp_
     st = d.carica()
     assert not {"prelievo", "saldo_sotto", "fase_nuova", "capitale_in_attesa", "fermo"} & set(st)
     assert fb.get_rtdb("/conto_vero/allarmi/ordini_vietati") is None
+
+
+def test_capitale_versamento_si_aggiunge_alla_decisione_senza_chiudere_e_sposta_stop_e_pavimento(tmp_path, monkeypatch):
+    """3 dicembre 2026, il proprietario: il conto vero usa sempre il valore su Binance. Il proprietario versa 100 USDT dopo
+    l'accensione: gli ordini non si fermano, e alla decisione dopo il versato si aggiunge al capitale, al capitale di partenza e al
+    massimo dello stop, senza chiudere niente (revisione del 3 dicembre: C287, lo stop resta −35% dal massimo vero; C290, nessuna
+    chiusura intera per un versamento; prima il versamento restava fuori per sempre)."""
+    _attese(monkeypatch)
+    finto = T._Vero()
+    finto.equity, finto.posizioni_vive = "280", True
+    d, fb, finto = T._conto(tmp_path, monkeypatch, finto, capitale=None)
+    _primo_ribilancio(d, tmp_path, finto)
+    prima = d.carica()
+    massimo, iniziale = float(prima["massimo"]), float(prima["capitale_iniziale"])
+    finto.equity = "380"
+    finto.entrate.append(T._riga("TRANSFER", 100.0, dopo_s=3750))
+    for k in range(3):                                                     # tre letture di fila, a un minuto, come il prelievo
+        d.tick(T.DOPO + 3800 + 60 * k)
+    st = d.carica()
+    assert "fermo" not in st and "prelievo" not in st and st["versamento"]["saldo"] == 380.0
+    assert "capitale_in_attesa" not in st and "fase_nuova" not in st          # niente fase nuova
+    assert fb.get_rtdb("/conto_vero/allarmi/ordini_vietati") is None        # il versamento non ferma niente
+    n = len(_post(finto))
+    d.tick(T.DOPO + 7200)                                                  # a metà giornata niente
+    assert _post(finto)[n:] == []
+    T._decisione(tmp_path, T.GIORNO + 2)
+    d.tick(G2)
+    nuovi = _post(finto)[n:]
+    assert not [q for q in nuovi if q["type"] == "MARKET" and q.get("reduceOnly") == "true"]   # nessuna chiusura
+    assert {s: lato for s, (lato, _) in _limiti(finto, n).items()} == {"AUSDT": "BUY", "BUSDT": "SELL"}   # si aggiunge
+    cr = fb.get_rtdb("/conto_vero/conto_ridotto")
+    assert cr["capitale"] == 380.0 and cr["versamenti"][0]["usdt"] == 100.0 and cr["perche"] == "prima fase"
+    st = d.carica()
+    assert not {"versamento", "saldo_sopra", "fase_nuova", "capitale_in_attesa", "fermo"} & set(st)
+    assert st["capitale_iniziale"] == iniziale + 100.0                     # il pavimento del 65% sale del versato
+    assert float(st["massimo"]) >= massimo + 100.0                         # lo stop resta −35% dal massimo vero più il versato
+
+
+def test_capitale_con_il_file_un_saldo_piu_alto_non_e_un_versamento(tmp_path, monkeypatch):
+    """Revisione del 3 dicembre, C286: con il file `ops/conto_vero_capitale` la fase è limitata da lui (qui 200 su un saldo di 280) e
+    il saldo resta sempre sopra il valore del bot: non è un versamento, e una perdita non si ricarica dal resto del conto."""
+    _attese(monkeypatch)
+    finto = T._Vero()
+    finto.equity, finto.posizioni_vive = "280", True
+    d, fb, finto = T._conto(tmp_path, monkeypatch, finto, capitale="200")
+    _primo_ribilancio(d, tmp_path, finto)
+    for k in range(4):
+        d.tick(T.DOPO + 3800 + 60 * k)
+    st = d.carica()
+    assert fb.get_rtdb("/conto_vero/conto_ridotto")["capitale"] == 200.0
+    assert not {"versamento", "saldo_sopra", "capitale_in_attesa"} & set(st)
+
+
+def test_capitale_saldo_sopra_per_una_lettura_sola_non_e_un_versamento(tmp_path, monkeypatch):
+    """Un utile realizzato nell'ultimo minuto (i redditi si leggono con un minuto di ritardo) alza il saldo per una lettura: non è un
+    versamento, e una lettura nella tolleranza azzera il conto, come per il prelievo (problema 64)."""
+    _attese(monkeypatch)
+    finto = T._Vero()
+    finto.equity, finto.posizioni_vive = "280", True
+    d, fb, finto = T._conto(tmp_path, monkeypatch, finto, capitale=None)
+    _primo_ribilancio(d, tmp_path, finto)
+    finto.equity = "300"
+    d.tick(T.DOPO + 3800)
+    d.tick(T.DOPO + 3860)
+    finto.equity = "280"
+    d.tick(T.DOPO + 3920)
+    finto.equity = "300"
+    d.tick(T.DOPO + 3980)
+    st = d.carica()
+    assert "versamento" not in st and "capitale_in_attesa" not in st and st["saldo_sopra"]["volte"] == 1
 
 
 def test_capitale_dopo_chiudi_tutto_e_riparti_la_fase_resta_e_non_si_rilegge(tmp_path, monkeypatch):
@@ -581,7 +653,7 @@ def test_prelievo_poi_fermo_sotto_il_pavimento_riparti_rifiutato(tmp_path, monke
     for k in range(3):
         d.tick(T.DOPO + 4400 + 60 * k)
     st = d.carica()
-    assert st.get("capitale_in_attesa") == 1000.0 and st["fase_nuova"]["perche"] == "prelievo"
+    assert st.get("capitale_in_attesa") == 10_000_000.0 and st["fase_nuova"]["perche"] == "prelievo"
     T._riparti_in_due_passi(fb)
     d.tick(T.DOPO + 4700)
     d.tick(T.DOPO + 4800)

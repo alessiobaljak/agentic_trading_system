@@ -58,8 +58,12 @@ revisione dell'8 novembre 2026 (`reviews/reports/2026-11-08-fase2-conto-vero.md`
   vero sotto il valore del bot in ``LETTURE_SALDO_SOTTO`` letture: niente ordini nuovi subito, e alla decisione di G1 dopo chiude
   tutto e riparte con il saldo che c'è); con un numero nuovo nel file (o il file tolto), la richiesta esplicita del proprietario.
   **Non** dopo uno stop e «riparti»: le perdite sono già nel valore del bot (che a conto vuoto è il saldo vero) e il pavimento del
-  65% resta sul capitale di partenza della fase (decisione dell'8 novembre 2026); sotto il pavimento serve la sua richiesta. **Non**
-  dopo un versamento: il bot non usa mai più soldi da solo; il versamento entra alla fase nuova dopo. Il prelievo e il valore oltre
+  65% resta sul capitale di partenza della fase (decisione dell'8 novembre 2026); sotto il pavimento serve la sua richiesta. **Un
+  versamento** (3 dicembre 2026, il proprietario: «non esiste un massimo il conto vero userà sempre il valore presente su Binance
+  future per USDT») non fa una fase nuova: il saldo vero sopra il valore del bot in ``LETTURE_SALDO_SOTTO`` letture non ferma gli
+  ordini, e alla decisione dopo il versato si aggiunge al capitale, al capitale di partenza e al massimo dello stop, senza chiudere
+  niente (`_aggiungi_versamento`); con il file del capitale la fase è limitata da lui e il versamento non conta. `CAPITALE_MASSIMO`
+  non è più un tetto voluto: è solo un limite tecnico (10 milioni) contro un saldo letto sbagliato. Il prelievo e il valore oltre
   ``VALORE_MASSIMO_PER_ORDINI`` non fermano la partenza della fase nuova (che chiude tutto e riparte da zero); gli altri motivi sì.
 * **Lo stato perso** (problema 57): senza `data/conto_vero.json` (o con il file illeggibile) dopo un'accensione già avvenuta (Firebase
   `/conto_vero/acceso_dal` o `/conto_vero/fermo`) il conto parte fermo: chiusure fino al conto vuoto, poi serve «riparti». Se lo
@@ -139,9 +143,9 @@ ERRORI_REDDITI_PRIMA_DELL_ALLARME = 3  # letture dei redditi fallite di fila pri
 
 # ---- i limiti del conto vero: ognuno ha il suo test di guardia in tests/test_conto_vero.py ----
 LEVA = 5                               # come il demo e la ricerca (prova 56): i due lati insieme fanno il 200% del capitale
-CAPITALE_MASSIMO = 1000.0              # USDT: il tetto del capitale. Il capitale è il saldo USDT letto da Binance (28 novembre 2026), al
-                                       # massimo questo; sopra, il bot lavora con il tetto. 3 dicembre 2026, il proprietario: «partiremo con
-                                       # 1k live» (prima 300, per circa 250 USDT)
+CAPITALE_MASSIMO = 10_000_000.0        # USDT. 3 dicembre 2026, il proprietario: «non esiste un massimo il conto vero userà sempre il valore
+                                       # presente su Binance future per USDT»: il capitale è tutto il saldo USDT letto da Binance. Questo numero
+                                       # non è un tetto voluto: è solo un limite tecnico contro un saldo letto sbagliato (prima 300, poi 1.000)
 VALORE_MASSIMO_PER_ORDINI = 2 * CAPITALE_MASSIMO   # oltre (con i guadagni), niente ordini nuovi: serve un capitale nuovo
 STOP_CONTO = 0.35                      # il proprietario, 1° novembre 2026: chiude tutto a −35% dal massimo del conto
 PAVIMENTO_RIPARTI = 0.65               # lo stop scatta anche sotto il 65% del capitale di partenza; «riparti» non riaccende lì sotto
@@ -660,7 +664,8 @@ class ContoVeroG1(demo.DemoG1):
                                                 "nota": f"il capitale sarà il saldo USDT dei future alla decisione di "
                                                         f"{self.STRATEGIA} dopo, al massimo {tetto:g}"})
             print(f"[{self.NOME}] fase nuova ({perche}): alla prossima decisione di {self.STRATEGIA} si parte dal conto vuoto con "
-                  f"il saldo USDT dei future letto da Binance, al massimo {tetto:g} USDT")
+                  f"il saldo USDT dei future letto da Binance" + (f", al massimo {tetto:g} USDT (il file)" if limite is not None else
+                                                                   ", tutto"))
         return st
 
     def _stato_perso(self, c: ClienteVero, st: dict, now: float) -> dict:
@@ -845,13 +850,15 @@ class ContoVeroG1(demo.DemoG1):
     def parti_da_zero(self, c: ClienteVero, st: dict, now: float) -> dict:
         """Come il demo, con il capitale letto dal saldo (28 novembre 2026: `_capitale_dopo_le_chiusure`); i redditi della fase nuova
         si contano da dopo le chiusure della fase di prima."""
+        if not st.get("capitale_in_attesa") and st.get("versamento") and st.get("conto_ridotto"):
+            st = self._aggiungi_versamento(c, st, now)
         prima = st.get("conto_ridotto")
         perche = (st.get("fase_nuova") or {}).get("perche") if st.get("capitale_in_attesa") else None
         st = super().parti_da_zero(c, st, now)
         cr = st.get("conto_ridotto")
         if cr is not None and cr is not prima:
             cr["perche"] = perche
-            for k in ("prelievo", "saldo_sotto", "fase_nuova"):
+            for k in ("prelievo", "saldo_sotto", "versamento", "saldo_sopra", "fase_nuova"):
                 st.pop(k, None)
             self._scrivi("conto_ridotto", cr)
             # problema 65: l'ora vera dopo le chiusure (e l'attesa che le segue), nell'ora di Binance: le righe delle chiusure della
@@ -861,6 +868,38 @@ class ContoVeroG1(demo.DemoG1):
                              "non_contati": {}}
             self._capitale_cr, self._redditi = float(cr["capitale"]), 0.0
             self.salva(st)
+        return st
+
+    def _aggiungi_versamento(self, c: ClienteVero, st: dict, now: float) -> dict:
+        """3 dicembre 2026 (il proprietario: «il conto vero userà sempre il valore presente su Binance future per USDT»; revisione del
+        3 dicembre, C287 e C290): alla decisione, il denaro versato (il saldo USDT di adesso meno il capitale più i redditi della
+        fase) si aggiunge al capitale della fase, al capitale di partenza (il pavimento del 65%) e al massimo dello stop, senza
+        chiudere niente: lo stop resta −35% dal massimo vero più il versamento, e il ribilancio che segue apre con tutto. Se il saldo
+        è tornato nella tolleranza, o non si legge, niente."""
+        cr = st["conto_ridotto"]
+        self._conto(c)
+        if self._saldo_usdt is None:
+            return st                                  # si riprova alla decisione dopo
+        base = float(cr["capitale"]) + self._redditi
+        versato = float(self._saldo_conto()) - base
+        tolleranza = max(self.TOLLERANZA_SALDO_MINIMA, self.TOLLERANZA_SALDO * base)
+        st.pop("versamento", None)
+        st.pop("saldo_sopra", None)
+        if versato <= tolleranza:
+            print(f"[{self.NOME}] alla decisione il saldo vero è tornato al valore del bot: niente versamento")
+            return st
+        cr["capitale"] = round(float(cr["capitale"]) + versato, 8)
+        cr["saldo_usdt_letto"] = round(float(cr.get("saldo_usdt_letto") or 0.0) + versato, 8)
+        cr["valore_vero_all_avvio"] = float(cr["valore_vero_all_avvio"]) + versato
+        cr["versamenti"] = (cr.get("versamenti") or []) + [{"ora": now, "usdt": round(versato, 2)}]
+        st["capitale_iniziale"] = float(st.get("capitale_iniziale") or 0.0) + versato
+        self._fissa_massimo(st, float(st.get("massimo", st["capitale_iniziale"] - versato)) + versato, now)
+        self._capitale_cr = float(cr["capitale"])
+        self._scarto = float(cr["valore_vero_all_avvio"]) - float(cr["capitale"])
+        self._scrivi("conto_ridotto", cr)
+        print(f"[{self.NOME}] versamento di {versato:,.2f} USDT aggiunto al capitale ({float(cr['capitale']):,.2f}), al capitale di "
+              f"partenza e al massimo dello stop, senza chiudere niente")
+        self.salva(st)
         return st
 
     # ---- il capitale della fase nuova dal saldo di Binance (28 novembre 2026), per `DemoG1.parti_da_zero` ----
@@ -934,12 +973,29 @@ class ContoVeroG1(demo.DemoG1):
                                   f"decisione di {self.STRATEGIA} il bot chiude tutto, rilegge il saldo di Binance e riparte da zero")
             elif "saldo_sotto" not in st and st.pop("prelievo", None):
                 print(f"[{self.NOME}] il saldo vero è tornato al valore del bot: niente fase nuova per il prelievo")
+            # 3 dicembre 2026, il proprietario: il conto vero usa sempre il valore su Binance. Un versamento (il saldo vero sopra il
+            # valore del bot in `LETTURE_SALDO_SOTTO` letture di fila, oltre la tolleranza) non ferma niente: alla decisione dopo si
+            # aggiunge al capitale, al capitale di partenza e al massimo dello stop, senza chiudere niente (`_aggiungi_versamento`;
+            # revisione del 3 dicembre, C287 e C290). Con il file `ops/conto_vero_capitale` la fase è limitata da lui e un saldo più
+            # alto non è un versamento (C286)
+            if not st.get("prelievo") and cr.get("limite_del_file") is None:
+                if self._saldo_sopra(st, now, base):
+                    if not st.get("versamento"):
+                        st["versamento"] = {"visto": now, "saldo": saldo, "valore_del_bot": round(base, 2)}
+                        print(f"[{self.NOME}] il saldo vero ({float(self._saldo_conto()):,.2f} USDT) è sopra il valore del bot "
+                              f"({base:,.2f}): un versamento; alla prossima decisione di {self.STRATEGIA} si aggiunge al capitale, "
+                              f"senza chiudere niente")
+                elif "saldo_sopra" not in st and st.pop("versamento", None):
+                    print(f"[{self.NOME}] il saldo vero è tornato al valore del bot: niente versamento")
+            else:
+                st.pop("saldo_sopra", None)
+                st.pop("versamento", None)
             if not 0 < cap <= self.CAPITALE_MASSIMO:
-                ragioni.append(f"capitale in corso {cap:g} USDT fuori dal tetto di {self.CAPITALE_MASSIMO:g}")
+                ragioni.append(f"capitale in corso {cap:g} USDT fuori dal limite tecnico di {self.CAPITALE_MASSIMO:,.0f}")
             elif valore > self.VALORE_MASSIMO_PER_ORDINI:
-                della_fase.append(f"il conto del bot vale {valore:,.2f} USDT, oltre {self.VALORE_MASSIMO_PER_ORDINI:g}: serve una "
+                della_fase.append(f"il conto del bot vale {valore:,.2f} USDT, oltre {self.VALORE_MASSIMO_PER_ORDINI:,.0f}: serve una "
                                   f"fase nuova (un numero nuovo nel file ops/{self.file_capitale.name}: il bot rilegge il saldo e "
-                                  f"riparte da zero, al massimo con {self.CAPITALE_MASSIMO:g})")
+                                  f"riparte da zero)")
         self._solo_della_fase = bool(della_fase) and not ragioni
         if st.get("acceso_dal"):
             self._allarme(st, now, "conto_non_vuoto", None)
@@ -971,6 +1027,18 @@ class ContoVeroG1(demo.DemoG1):
         if now - float(sotto["ultima"]) >= demo.OGNI_CONTROLLO_STOP_S or now < float(sotto["ultima"]):
             sotto["volte"], sotto["ultima"] = int(sotto["volte"]) + 1, now
         return int(sotto["volte"]) >= self.LETTURE_SALDO_SOTTO
+
+    def _saldo_sopra(self, st: dict, now: float, base: float) -> bool:
+        """3 dicembre 2026: come `_saldo_sotto`, verso l'alto (un versamento): vero se il saldo vero è sopra il valore del bot di oltre la
+        tolleranza in ``LETTURE_SALDO_SOTTO`` letture di fila, a un minuto l'una dall'altra; una lettura nella tolleranza azzera il conto."""
+        tolleranza = max(self.TOLLERANZA_SALDO_MINIMA, self.TOLLERANZA_SALDO * base)
+        if self._saldo_conto() <= base + tolleranza:
+            st.pop("saldo_sopra", None)
+            return False
+        sopra = st.setdefault("saldo_sopra", {"dal": now, "volte": 0, "ultima": 0.0})
+        if now - float(sopra["ultima"]) >= demo.OGNI_CONTROLLO_STOP_S or now < float(sopra["ultima"]):
+            sopra["volte"], sopra["ultima"] = int(sopra["volte"]) + 1, now
+        return int(sopra["volte"]) >= self.LETTURE_SALDO_SOTTO
 
     def _ordini_nuovi_ammessi(self, c: ClienteVero, st: dict, now: float) -> bool:
         st.setdefault("entrate_chiuse_fino", int(now // 86400) - 1)   # funding e commissioni dal primo giorno di questo conto
@@ -1059,7 +1127,7 @@ class ContoVeroG1(demo.DemoG1):
             raise RuntimeError("niente eventi sul conto vero")
         cap = float((st.get("conto_ridotto") or {}).get("capitale") or 0)
         if not 0 < cap <= self.CAPITALE_MASSIMO:
-            raise RuntimeError(f"conto vero senza un capitale fissato fino a {self.CAPITALE_MASSIMO:g} USDT: niente ordini")
+            raise RuntimeError(f"conto vero senza un capitale fissato fino a {self.CAPITALE_MASSIMO:,.0f} USDT: niente ordini")
         if getattr(c, "blocco", None):
             raise RuntimeError(f"niente ordini nuovi: {c.blocco}")
         return super().ribilancia(c, st, pesi, giorno, now, solo)
@@ -1085,7 +1153,7 @@ class ContoVeroG1(demo.DemoG1):
                     "valore_massimo_per_ordini": self.VALORE_MASSIMO_PER_ORDINI,
                     "valore": "capitale più redditi del conto (versamenti e prelievi esclusi)",
                     "capitale": (f"il saldo USDT del portafoglio dei future (walletBalance) all'inizio di ogni fase, al massimo "
-                                 f"{self.CAPITALE_MASSIMO:g} e il numero facoltativo in ops/{self.file_capitale.name}"),
+                                 f"{self.CAPITALE_MASSIMO:,.0f} (limite tecnico) e il numero facoltativo in ops/{self.file_capitale.name}"),
                     "riparti": "in due passi dalla dashboard (richiesta e conferma), nessun file"})
         return amb
 

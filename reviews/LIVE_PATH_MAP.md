@@ -9,7 +9,7 @@ del conto vero, quarto giro, in funzione dal riavvio delle 19:02 UTC); righe di 
 | Parte | Dove | Verso dove | Acceso da |
 |---|---|---|---|
 | G1 sul conto demo | `bot/portafoglio/demo_binance.py` (`DemoG1`, `ClienteDemo`) | solo `demo-fapi.binance.com` | file `ops/demo_binance_acceso` + chiavi `BINANCE_DEMO_*` |
-| Conto vero (**spento**; F5 25-28 nov `03ee29e`; G1 28 nov-3 dic `34989ea`, `b9959ac`; **3 dic, non committato: di nuovo F5, tetto 1.000**, sezione 14) | `bot/portafoglio/conto_vero.py` (`ContoVeroG1`, `ClienteVero`) | solo `fapi.binance.com` | interruttore + `DRY_RUN` falso + codice approvato (tag; dal 12 nov, non committato: Firebase) + saldo USDT leggibile (dal 28 nov) + chiavi (sezione 14) |
+| Conto vero (**spento**; F5 25-28 nov `03ee29e`; G1 28 nov-3 dic `34989ea`, `b9959ac`; **3 dic `448f213`: F5, tetto 1.000; pomeriggio, non committato: senza tetto e versamenti**, sezione 14) | `bot/portafoglio/conto_vero.py` (`ContoVeroG1`, `ClienteVero`) | solo `fapi.binance.com` | interruttore + `DRY_RUN` falso + codice approvato (tag; dal 12 nov, non committato: Firebase) + saldo USDT leggibile (dal 28 nov) + chiavi (sezione 14) |
 | Vecchio esecutore, ramo reale | `bot/execution/executor.py` | **nessuno: bloccato dal `9f47972c`** | `_init_binance` non crea il client e rimette `dry_run` vero (`executor.py:244-254`) |
 
 Solo lettura, nessun ordine: i paper `bot/portafoglio/f5.py` (F5, G1, G11, G1N) e `eventi.py` (dati pubblici da `fapi.binance.com`,
@@ -26,7 +26,7 @@ al massimo 12 per stato, fuori dalle 23:50-01:45, stop al primo 429/418 (`state_
 `main()` (`bot/main.py:2656-2659`): prima `controlla_avvio` (`config.py:787-800`), poi `TradingBot.run` (`main.py:2514`), un giro ogni 30
 secondi. In ordine: vecchio bot (scansione, `trading_cycle`), battito `/bot_status/heartbeat`, poi ognuno nel suo `try`: paper F5, G1,
 G11, G1N, demo, conto vero, eventi. Dal 27 nov (`16c5712`): F5, conto vero, G1, demo, G11, G1N, eventi; 28 nov (`34989ea`): F5, G1,
-conto vero, demo...; **3 dic (non committato)**: di nuovo F5, conto vero, G1, demo, G11, G1N, eventi (`main.py:2739-2758`); vecchio bot saltato con `ops/gate_fermo` e niente aperto nel vecchio paper (`:2560-2608`). Il demo aspetta degli
+conto vero, demo...; **3 dic (`448f213`, in funzione con `d4ce6c0`)**: di nuovo F5, conto vero, G1, demo, G11, G1N, eventi (`main.py:2739-2758`); vecchio bot saltato con `ops/gate_fermo` e niente aperto nel vecchio paper (`:2560-2608`). Il demo aspetta degli
 scaricamenti dei paper (alla mezzanotte minuti); ogni chiamata a Firebase può durare fino a 120 s (nessun `httpTimeout`,
 `bot/core/firebase_client.py:420-425`). Unico avvio: `python -m bot.main`. Servizio (secondo `docs/hetzner_setup.md:117-118`):
 `Restart=always`, `RestartSec=10`: dopo un crash riparte con l'ultimo codice scaricato dal branch.
@@ -178,14 +178,14 @@ impostato, nessun identificativo d'ordine. Tutte le chiamate passano da `self.dr
 (fase 2, secondo giro: 790 righe), `tests/test_sicurezza_avvio.py`, `tests/test_g1_poco_capitale.py`, `tests/test_demo_contro_paper.py`,
 `tests/test_paper_f5.py`, `tests/test_risk.py`, `tests/test_sizing.py`, `tests/test_kill_switch_levels.py`, `tests/test_reconciler.py`,
 `tests/test_live_orders.py`, `tests/test_execution.py`, `tests/test_strategie_restano_accese.py`; trader AI `trader_ai/tests/` (sezione 15).
-Suite intera il 3 dic (F5 e 1.000, non committato): `3139 passed` in 203 s; `tests/test_conto_vero_g1.py` con una sottoclasse di G1.
+Suite intera il 3 dic sera (senza tetto, secondo giro, non committato): `3142 passed` in 173 s; `tests/test_conto_vero_g1.py` con una sottoclasse di G1.
 
 ## 13. Punti noti aperti
 Demo (`1a8522f`): Bassi 51 («riparti» controllato prima della richiusura) e 52 (tentativi che non crescono con un «riparti» in attesa);
 dal primo avvio 11 (nessun avviso), 14 (stesso filo del vecchio bot), 17-20 e 24 (vecchio bot), 34 (identificativi degli eventi), 35
 (`DRY_RUN` falso ferma anche il demo; chiuso al riavvio con `ff89531`). Fuori dal codice: chiavi vere non limitate all'indirizzo,
 prelievo non detto; regole pubblicate senza i comandi del demo e del conto vero; servizio che riparte da solo con l'ultimo codice
-spinto. Conto vero: 54 ii Alto; 70, 180, 181, C281, C283, C285 Medi; 78, 182, 271-273, 275, C282, C284 Bassi (sezione 14). Paper: 83 Basso latente. Fotografia dello stato:
+spinto. Conto vero: 54 ii, C287 (prelievo) Alti; 70, 180, 181, C281, C283, C285, C289, C293 Medi; 78, 182, 271-273, 275, C282, C284, C290-C292, C295-C297 Bassi (sezione 14). Paper: 83 Basso latente. Fotografia dello stato:
 89 chiuso (`96c6094`); 17 nov (`d5c6708`, APPROVE; 90-92 corretti dalla sessione principale) Bassi 90-94 (testi e conteggi della sezione del funding, letture doppie, test). 27 nov: 203-207, 218 chiusi (riavvio del 27); bot: 217, 221 Bassi aperti (211, 213, 219, 220 corretti il 28, non committati).
 Chiusi: 1-9, 12, 15, 21, 25-27, 29-33, 36-50; 10, 13, 16, 22 in parte; 23 come chiesto; 28 nel 13.
 
@@ -194,7 +194,7 @@ Rapporti: `reports/2026-11-08-fase2-conto-vero*.md`, `reports/2026-11-12-conto-v
 `-2.md` (secondo giro). Righe del primo giro (`a267c40`); il secondo giro sposta di circa +30 righe da `:90` in poi.
 - Indirizzo solo `https://fapi.binance.com` (`_url` `:126-131`); chiavi `BINANCE_API_KEY`/`SECRET` lette solo da acceso (`:397-402`);
   stato `data/conto_vero.json`, ramo `/conto_vero`; pulsante `/commands/conto_vero_chiudi_tutto` o file `ops/conto_vero_chiudi_tutto`.
-- **Limiti** (3 dic: `conto_vero.py:141-157`, test `tests/test_conto_vero.py:170-185`): leva 5, capitale 1.000 (prima 300), valore 2.000,
+- **Limiti** (3 dic: `conto_vero.py:141-157`, test `tests/test_conto_vero.py:170-185`): leva 5, capitale 1.000 (`448f213`; non committato: limite tecnico 10 milioni), valore 2.000 (20 milioni),
   stop 35%, pavimento 65%, pesi 200%, peso per moneta 60%, età 194 h (F5; con G1 26 h); tolleranza del saldo 0,5% (almeno 1) in 3 letture; redditi fino a 60 s fa con 15 minuti riletti.
 - **Spento** (senza interruttore o con `DRY_RUN` vero, `motivo_spento` `:390-395`): mai acceso o già vuoto → nessuna richiesta né chiave
   (`_protezioni_da_spento` `:476-491`); acceso una volta e non vuoto → protezioni con soli ordini «solo riduzione».
@@ -221,17 +221,17 @@ Rapporti: `reports/2026-11-08-fase2-conto-vero*.md`, `reports/2026-11-12-conto-v
 - Dashboard (non committata): `ComandiContoVero.tsx` (approva `:132-154`, chiudi tutto `:205-223`, riparti in due passi `:170-204`;
   disattivati da spento), dati da `lib/strategie.ts:259-268`.
 - Test di guardia del 54 (secondo giro): nessun file fuori da conto vero, test e dashboard nomina i quattro comandi; non vede la costante importata (78).
-- Problemi aperti (3 dic): 54 (ii) Alto; 70, 180, 181, C281, C283, C285 Medi; 78, 182, 271-273, 275, C282, C284 Bassi. Chiusi: 53, 55, 57, 59-68, 71-77,
-  268-270, 274; 56, 58, 69 come scelto.
+- Problemi aperti (3 dic sera): 54 (ii), C287 (prelievo) Alti; 70, 180, 181, C281, C283, C285, C289, C293 Medi; 78, 182, 271-273, 275, C282, C284, C290-C292, C295-C297 Bassi; C294 al commit. Chiusi: 53, 55, 57,
+  59-68, 71-77, 268-270, 274, C286, C288; 56, 58, 69 come scelto.
 - 25-28 nov: F5 (`03ee29e`, 194 ore, il lunedì; 180-182 superati). **28 nov (`34989ea`, `reports/2026-11-28-conto-vero-G1.md`)**: di nuovo
   **G1** (`conto_vero.py:152-155`: `paper_g1.json`, 26 h). **Capitale** = min(saldo USDT `walletBalance` della riga USDT letto dopo le chiusure,
   300, file facoltativo) a ogni fase nuova (`:874-889`); saldo illeggibile o ≤ 0 → niente ordini (`:919-921`). Fase nuova (`_fase_dal_saldo`
   `:625-662`): prima accensione, prelievo, numero nuovo o file tolto; mai dopo stop e «riparti». **Prelievo** (riga USDT, `:956-971`): niente
   ordini subito, alla decisione dopo chiude tutto e riparte dal saldo; prelievo e valore oltre 600 non fermano la fase nuova, gli altri motivi
   sì (`:941`, `:980-999`, `blocco_duro`); pavimento tenuto con il prelievo (`:800-809`). Test del 270 in `b9959ac`.
-- **3 dic (non committato, `reports/2026-12-03-conto-vero-F5-1000.md`)**: di nuovo **F5** (`conto_vero.py:154-157`, `paper_f5.json`, 194 h, il
-  lunedì; dipende da `ops/paper_f5_acceso`), tetto **1.000** (`:142`), valore 2.000 (`:145`); righe +2 da `:142`. Attese fino al lunedì (181);
-  prelievo: stop sul valore del bot fino al lunedì (C283, prova R7); nessun capitale minimo (C285); margine separato → fase nuova a metà settimana (182, R4).
+- **3 dic (`448f213`, `reports/2026-12-03-conto-vero-F5-1000.md`)**: **F5** (`conto_vero.py:154-160`, `paper_f5.json`, 194 h, il lunedì; `ops/paper_f5_acceso`), tetto 1.000, valore 2.000. Attese fino al lunedì (181); prelievo: stop sul valore del bot (C283, R7); nessun minimo (C285); margine separato (182, R4).
+  **Non committato (`-senza-tetto.md`, secondo giro: APPROVE con la condizione C294)**: `CAPITALE_MASSIMO` 10 milioni (`:146`); versamento = saldo USDT sopra capitale + redditi in 3 letture,
+  non con il file (`_saldo_sopra` `:1031-1041`, `:976-992`, guardia `:981`) → alla decisione `_aggiungi_versamento` (`:873-903`): capitale, partenza, massimo (`:895-896`), senza chiudere; C293.
 
 ## 15. Il trader AI (area `trader_ai/`, dal 23 nov; versione 9 = `5aaf950`, diciannovesima e riesame; righe di `bcf284d`, della 9 nei suoi punti)
 Programma suo sulla macchina (`trader_ai/vps/installa.sh`); dati in `/opt/trader-ai-dati` (solo `trader_ai/avanti` va in git, `vps/salva.sh`),
@@ -296,5 +296,5 @@ di un demo 212 misurato, 234, 242, la prova di `allOpenOrders`, una revisione nu
   rimesso a 1.000 USDT con il fermo a mano («azzera»). Stop, leva, 3%, «chiudi» e limiti fissi invariati.
 - 28 nov (`34989ea` e `b9959ac`; APPROVE con condizioni per il commit spento): **invarianti cambiati**: conto vero su G1 (26 h), capitale dal saldo
   USDT con tetto 300, prelievo → fase nuova alla decisione dopo; demo e conto vero, sotto il minimo solo la chiusura intera con «solo riduzione» (`b9959ac`, 269). Limiti fissi invariati.
-- 3 dic (non committato; APPROVE con una condizione per il commit spento, C280): **invarianti cambiati**: conto vero di nuovo su F5 (194 h,
-  il lunedì), tetto 300 → 1.000 e valore 600 → 2.000; giro F5, conto vero, G1, demo. Demo e limiti fissi invariati.
+- 3 dic (`448f213`, APPROVE con C280 corretto): conto vero su F5 (194 h, il lunedì), tetto 300 → 1.000, valore 600 → 2.000; giro F5, conto vero, G1, demo.
+  Sera (non committato, secondo giro, APPROVE con C294): **invarianti cambiati**: niente tetto (10 milioni tecnico); versamento aggiunto a capitale, pavimento e massimo senza chiudere (stop ok); prelievo rimette lo stop (C287).

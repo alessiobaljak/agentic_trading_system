@@ -247,3 +247,8 @@ caso in live andremo con quella e partiremo con 1k live solo per tua info». Cos
 * I **supporti e le resistenze come li usa un trader** diventano una prova (171, `research/programma7/CENTONONA.md`), con le regole scritte
   prima e il flusso di sempre: è un'idea del proprietario, quindi entra anche se è da manuale (la decisione del 21 novembre resta per le
   idee della sessione).
+* Più tardi, lo stesso giorno: «E questo dove stai sbagliando non esiste un massimo il conto vero userà sempre il valore presente su Binance
+  future per USDT». Il conto vero usa **tutto il saldo USDT dei future** letto da Binance, senza tetto: `CAPITALE_MASSIMO` resta solo come
+  limite tecnico di 10 milioni contro un saldo letto sbagliato. Anche i **versamenti** entrano: il saldo vero sopra il valore del bot in
+  tre letture di fila, alla decisione dopo, si aggiunge al capitale, al capitale di partenza e al massimo dello stop, senza chiudere
+  niente (revisione del 3 dicembre: una fase nuova avrebbe azzerato lo stop sul massimo vero). Il file `ops/conto_vero_capitale`, se c'è, resta solo un limite più basso facoltativo.

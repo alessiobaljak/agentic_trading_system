@@ -6,8 +6,11 @@ non è accendere**: il codice del conto vero nasce spento e si accende solo con 
 proprietario (la regola di `DRY_RUN` in `CLAUDE.md`). Strategia: **F5** (di nuovo dal 3 dicembre 2026; dal 28 novembre al 3 dicembre
 G1, dal 25 al 28 novembre F5), partenza da conto vuoto al lunedì a mezzanotte UTC, eventi spenti. Capitale (28 novembre 2026, il
 proprietario: «il sistema deve leggere il valore in Binance future»): il saldo USDT del portafoglio dei future letto da Binance a ogni
-fase nuova, al massimo **1.000 USDT** (3 dicembre 2026, il proprietario: «partiremo con 1k live»; prima 300), il tetto nel codice; il
-file `ops/conto_vero_capitale` non serve più (se c'è, è solo un limite più basso facoltativo).
+fase nuova, **tutto, senza tetto** (3 dicembre 2026, il proprietario: «non esiste un massimo il conto vero userà sempre il valore
+presente su Binance future per USDT»; prima 300, poi 1.000; resta solo un limite tecnico di 10 milioni contro un saldo letto sbagliato);
+anche i versamenti entrano: alla decisione dopo si aggiungono al capitale, al capitale di partenza e al massimo dello stop,
+senza chiudere niente; il file `ops/conto_vero_capitale` non serve più (se c'è, è solo un limite più basso
+facoltativo).
 
 **3 dicembre 2026** (decisione del proprietario, `docs/decisioni_del_proprietario.md`): «F5 performò sempre meglio di G1 per cui nel caso
 in live andremo con quella e partiremo con 1k live». Il codice esegue F5 con il tetto di 1.000 USDT e gira subito dopo il paper di F5;
@@ -60,7 +63,8 @@ La sessione non può: niente accesso a Binance, a Firebase e alla macchina.
       il pavimento al 65% del capitale, decisione di G1 non più vecchia di 26 ore (G1 di nuovo dal 28 novembre 2026);
    c. un prelievo ferma gli ordini nuovi e alla decisione di G1 dopo il bot chiude tutto, rilegge il saldo e riparte da zero con quello
       (dal 28 novembre 2026; prima restava fermo finché non si scriveva un capitale nuovo, e nemmeno quello lo sbloccava). Un versamento
-      non si usa da solo: entra alla fase nuova dopo (un numero nuovo nel file, o un prelievo). Dopo uno stop e «riparti» il capitale non
+      (dal 3 dicembre 2026) alla decisione dopo si aggiunge al capitale, al capitale di partenza e al massimo dello stop, senza
+      chiudere niente; con il file del capitale non conta. Dopo uno stop e «riparti» il capitale non
       si rilegge: il pavimento del 65% resta sul capitale di partenza (sotto serve un numero nuovo nel file, cioè la sua richiesta);
    d. ogni commit che tocca un file caricato dal bot ferma gli ordini nuovi finché la versione non è riapprovata, e un ribilancio in
       corso resta a metà; l'alternativa è tenere il codice dei soldi veri separato dalle varianti del paper (non fatto);

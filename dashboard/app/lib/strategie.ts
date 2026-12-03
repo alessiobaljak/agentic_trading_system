@@ -60,7 +60,7 @@ export const STRATEGIE: DefStrategia[] = [
   {
     ramo: 'conto_vero', pagina: 'contovero', breve: 'Conto vero', nome: 'F5 sul conto vero', tipo: 'vero', base: 'capitale_iniziale', colore: 'var(--serie-7)',
     primoGiornoDallaBase: true, unita: 'USDT',
-    descrizione: 'F5 (il motore di G1 deciso il lunedì) con soldi veri sul conto di Binance, con il saldo dei future letto da Binance, al massimo 1.000 USDT (dal 3 dicembre 2026 di nuovo F5; dal 28 novembre al 3 dicembre era G1).',
+    descrizione: 'F5 (il motore di G1 deciso il lunedì) con soldi veri sul conto di Binance, con tutto il saldo dei future letto da Binance, senza tetto (dal 3 dicembre 2026 di nuovo F5; dal 28 novembre al 3 dicembre era G1).',
   },
   {
     ramo: 'paper_g1', pagina: 'g1', breve: 'G1', nome: 'G1', tipo: 'paper', base: 'capitale', colore: 'var(--serie-1)', primoGiornoDallaBase: false,

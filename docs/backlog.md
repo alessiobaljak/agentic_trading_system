@@ -921,6 +921,16 @@ scrivono con e senza le serie a incasso quasi fisso.
   la revisione delle prove di F5 a 1.000 con le chiusure «solo riduzione» e il capitale dal saldo (backtest-auditor); il margine di
   mantenimento delle monete di F5 a 2.000 USDT di posizioni; F5 non è mai passata da un conto demo. Consiglio del revisore: un test che
   leghi i testi della dashboard a `STRATEGIA` e `CAPITALE_MASSIMO` (terza volta che restano indietro).
+* **3 dicembre 2026, più tardi: nessun tetto e i versamenti** (il proprietario: «non esiste un massimo il conto vero userà sempre il
+  valore presente su Binance future per USDT»; revisione `reviews/reports/2026-12-03-conto-vero-senza-tetto.md`, secondo giro: APPROVE
+  per il commit, REQUEST CHANGES per l'accensione). Da fare prima di accendere: **C287 per il prelievo (Alto)**: un prelievo fa una fase
+  nuova che rimette il massimo dello stop al capitale nuovo (10 USDT prelevati spostano lo stop da 845 a 578,5; c'è dal 28 novembre):
+  togliere il prelevato da capitale, capitale di partenza e massimo senza chiudere, come il versamento; **C293 (Medio)**: il versato si
+  calcola dal saldo meno capitale più redditi letti, quindi comprende i redditi non ancora letti, che poi si contano due volte (un
+  prelievo falso il lunedì dopo): prendere il versato dalle righe TRANSFER e niente versamento se l'ultima lettura dei redditi è fallita;
+  C295 (lo stato mostra lo stop di prima fino a 59 minuti), C296 (la dashboard conta il versamento come guadagno del giorno), C297 (con il
+  file più alto del saldo il versamento si ignora in silenzio), C289 (sopra 1.000 USDT F5 non è mai stata misurata), C290-C292 in parte.
+  Da chiedere al proprietario: i premi di Binance entrano nel saldo USDT (e quindi come versamento)?
 ### P37. Dall'audit del sistema del 26 novembre: le cose trovate e non fatte subito — trovata il 26-27 novembre 2026 (`audits/reports/2026-11-26-AUDIT_SISTEMA.md`)
 * **Per il proprietario (cambiano l'esame, decide lui)**: (a) la dispersione V dell'asticella toglie solo le prove perdenti (t sotto −3)
   e tiene le vincenti: ogni strategia buona trovata alza l'asticella di tutte; con la regola simmetrica la soglia delle prove nuove su 300

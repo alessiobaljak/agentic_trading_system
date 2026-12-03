@@ -171,8 +171,8 @@ def test_i_limiti_del_conto_vero_sono_fissati():
     """Il test di guardia dei limiti (fase 2, punto 6): cambiarne uno fa fallire questo test, e il cambio va spiegato al
     proprietario e fatto approvare (con una versione nuova approvata da lui). La classe usa questi, non quelli del demo."""
     assert cv.LEVA == 5
-    assert cv.CAPITALE_MASSIMO == 1000.0                             # il proprietario, 3 dicembre 2026: «partiremo con 1k live»
-    assert cv.VALORE_MASSIMO_PER_ORDINI == 2000.0
+    assert cv.CAPITALE_MASSIMO == 10_000_000.0                       # 3 dicembre 2026: nessun tetto voluto, solo un limite tecnico
+    assert cv.VALORE_MASSIMO_PER_ORDINI == 20_000_000.0
     assert cv.STOP_CONTO == 0.35
     assert cv.PAVIMENTO_RIPARTI == 0.65
     assert cv.SOMMA_PESI_MASSIMA == 2.0
@@ -386,12 +386,12 @@ def test_codice_non_approvato_all_avvio_serve_un_riavvio(tmp_path, monkeypatch):
 
 
 @pytest.mark.parametrize("capitale,saldo,atteso", [("300", "10000", 300.0), ("280", "280", 280.0), ("1e3", "10000", 1000.0),
-                                                   ("1001", "10000", "fuori dai limiti"), ("1e4", "10000", "fuori dai limiti"),
+                                                   ("1001", "10000", 1001.0), ("2e7", "1e9", "fuori dai limiti"),
                                                    ("0", "10000", "fuori dai limiti"), ("-5", "10000", "fuori dai limiti"),
                                                    ("abc", "10000", "non numerico"), ("280", "200", 200.0)])
 def test_capitale_oltre_il_tetto_o_oltre_il_saldo_rifiutato(tmp_path, monkeypatch, capitale, saldo, atteso):
-    """Il file del capitale dal 28 novembre 2026 è solo un limite più basso facoltativo: un numero che non vale (oltre il tetto di
-    1.000 dal 3 dicembre 2026, prima 300; zero,
+    """Il file del capitale dal 28 novembre 2026 è solo un limite più basso facoltativo: un numero che non vale (oltre il limite
+    tecnico di 10 milioni dal 3 dicembre 2026, prima 300 e poi 1.000; zero,
     negativo, non numerico) ferma gli ordini; un numero sopra il saldo vale il saldo (prima: rifiutato)."""
     finto = _Vero()
     finto.equity = saldo
@@ -443,8 +443,8 @@ def test_un_prelievo_non_fa_scattare_lo_stop_ma_ferma_gli_ordini_nuovi(tmp_path,
 
 
 def test_i_redditi_del_conto_fanno_il_valore_e_oltre_il_doppio_del_tetto_niente_ordini(tmp_path, monkeypatch):
-    """Il valore del conto sono i redditi veri (il premio non conta); oltre due volte il tetto (2.000 dal 3 dicembre 2026, prima
-    600) niente ordini nuovi."""
+    """Il valore del conto sono i redditi veri (il premio non conta); oltre due volte il limite tecnico (20 milioni dal 3 dicembre
+    2026, prima 600 e poi 2.000) niente ordini nuovi."""
     finto = _Vero()
     finto.equity = "280"
     d, fb, finto = _conto(tmp_path, monkeypatch, finto)
@@ -456,13 +456,13 @@ def test_i_redditi_del_conto_fanno_il_valore_e_oltre_il_doppio_del_tetto_niente_
     d.tick((GIORNO + 2) * 86400.0 + 400)
     assert fb.get_rtdb("/conto_vero/stato")["equity"] == 231.5      # 280 − 50 + 2 − 0,5; il premio non conta
     assert {q["symbol"]: q["quantity"] for q in _post(finto)[n:] if q["type"] == "LIMIT"} == {"AUSDT": "1.157", "BUSDT": "2.314"}
-    finto.entrate.append(_riga("REALIZED_PNL", 1800.0, dopo_s=86400 + 3600))
-    finto.equity = "2036.5"
+    finto.entrate.append(_riga("REALIZED_PNL", 20_000_000.0, dopo_s=86400 + 3600))
+    finto.equity = "20000236.5"
     m = len(_post(finto))
     _decisione(tmp_path, GIORNO + 3)
     d.tick((GIORNO + 3) * 86400.0 + 400)
     assert not [q for q in _post(finto)[m:] if q["type"] == "LIMIT"]
-    assert "oltre 2000" in fb.get_rtdb("/conto_vero/allarmi/ordini_vietati")["testo"]
+    assert "oltre 20,000,000" in fb.get_rtdb("/conto_vero/allarmi/ordini_vietati")["testo"]
 
 
 class _VeroFiltri(_Vero):
@@ -499,12 +499,13 @@ def test_filtri_dal_vero_exchange_info_riletti_ogni_giorno(tmp_path, monkeypatch
 
 def test_ribilancio_senza_capitale_fissato_o_con_eventi_rifiutato(tmp_path, monkeypatch):
     """La seconda difesa dopo le condizioni: il ribilancio del conto vero non parte senza un capitale fissato fino a 300 USDT
-    (il demo senza capitale lavora sul conto intero; il tetto è 1.000 dal 3 dicembre 2026) e non tocca mai le operazioni a eventi."""
+    (il demo senza capitale lavora sul conto intero; dal 3 dicembre 2026 il limite è solo tecnico, 10 milioni) e non tocca mai le
+    operazioni a eventi."""
     d, _, finto = _conto(tmp_path, monkeypatch)
     c = d.cliente()
     c.blocco = None
     pesi = {"AUSDT": 0.5, "BUSDT": -0.5}
-    for st in ({}, {"conto_ridotto": {"capitale": 1000.01}}):
+    for st in ({}, {"conto_ridotto": {"capitale": 10_000_000.01}}):
         with pytest.raises(RuntimeError, match="capitale fissato"):
             d.ribilancia(c, st, pesi, GIORNO, MEZZOGIORNO)
     with pytest.raises(RuntimeError, match="eventi"):

@@ -232,3 +232,52 @@ def test_p8_dal_paper_di_f5_vero_al_conto_vero(tmp_path, monkeypatch):
     lati = {q["symbol"]: q["side"] for q in _limiti(vero)}
     attesi = {s: ("BUY" if w > 0 else "SELL") for s, w in pesi.items() if abs(w) * 280 >= 5}
     assert lati == attesi, (lati, attesi)
+
+
+# ---- 3 dicembre 2026: il versamento con il ciclo del lunedì non sposta lo stop dal massimo vero (revisione, C287 e C294) ----
+def test_versamento_piccolo_il_massimo_resta_quello_vero_piu_il_versato(tmp_path, monkeypatch):
+    """La prova V11 del revisore: il conto sale a 1.300 e scende a 900 (stop a 845, −35% da 1.300); il proprietario versa 10 USDT. Al
+    lunedì il versato si aggiunge senza chiudere niente: il massimo diventa esattamente 1.310 (nel file e su Firebase, stessa serie)
+    e lo stop 851,5. Con una fase nuova (prima del 3 dicembre per il prelievo) il massimo ripartirebbe da 910 e lo stop da 591,5;
+    senza lo spostamento del massimo resterebbe 1.300 e lo stop 845."""
+    from tests.test_demo_binance import _attese
+    _attese(monkeypatch)
+    finto = T._Vero()
+    finto.equity, finto.posizioni_vive = "1000", True
+    d, fb, finto = T._conto(tmp_path, monkeypatch, finto, capitale=None)
+    assert type(d) is cv.ContoVeroG1 and d.STRATEGIA == "F5"
+    _f5(tmp_path, M0)
+    d.tick(_giorno(M0 + 2, 12))                                   # acceso di mercoledì
+    _f5(tmp_path, M1)
+    d.tick(_giorno(M1))                                           # il primo lunedì: la prima fase, 1.000
+    d.tick(_giorno(M1, 1, 400))
+
+    def riga(tipo, importo, t):
+        return (tipo, int(t * 1000), importo, "USDT")
+    t = _giorno(M1 + 1, 10)
+    finto.equity = "1300"
+    finto.entrate.append(riga("REALIZED_PNL", 300.0, t - 600))
+    d.tick(t)
+    d.tick(t + 3700)
+    t2 = _giorno(M1 + 3, 10)
+    finto.equity = "900"
+    finto.entrate.append(riga("REALIZED_PNL", -400.0, t2 - 600))
+    d.tick(t2)
+    d.tick(t2 + 3700)
+    assert abs(fb.get_rtdb("/conto_vero/stato")["stop_a"] - 845.0) < 0.01
+    dal = d.carica()["massimo_dal"]
+    t3 = _giorno(M1 + 5, 10)
+    finto.equity = "910"
+    finto.entrate.append(riga("TRANSFER", 10.0, t3 - 120))
+    for k in range(3):
+        d.tick(t3 + 60 * k)
+    assert d.carica()["versamento"]["saldo"] == 910.0
+    n = len(_post(finto))
+    _f5(tmp_path, M2)
+    d.tick(_giorno(M2))                                           # il lunedì: il versato entra
+    assert not [q for q in _post(finto)[n:] if q["type"] == "MARKET" and q.get("reduceOnly") == "true"]   # nessuna chiusura
+    st = d.carica()
+    assert abs(float(st["massimo"]) - 1310.0) < 0.01 and st["massimo_dal"] == dal
+    assert abs(fb.get_rtdb("/conto_vero/massimo")["valore"] - 1310.0) < 0.01 and fb.get_rtdb("/conto_vero/massimo")["dal"] == dal
+    d.tick(_giorno(M2, 1, 400))
+    assert abs(fb.get_rtdb("/conto_vero/stato")["stop_a"] - 851.5) < 0.01
