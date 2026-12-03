@@ -562,6 +562,12 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
   (giorno intero) demo −0,51%, paper −0,45% (−0,06). **Dal 9 novembre (24 giorni) demo +5,61%, paper +4,23%** (+0,052 al giorno).
   Equity: demo 1.050,99, G1 nel paper 10.907,63, F5 11.497,47. Funding del 1° dicembre: demo +0,160%, paper +0,105%. Registro del bot
   dal 29 novembre senza errori né avvisi. Voce 14, undicesima lettura: un «sì» (HYPE −8,32%, Fidelity registra un fondo su Hyperliquid).
+* **3 dicembre 2026, 04:30 UTC, voce 8 (ventiseiesimo ribilancio a 1.000 USDT)** (`ops/results/0798`, `0799`): il demo decide alle
+  00:09:33, 11 secondi dopo il paper G1; 6 ordini, 0 rifiutati, 3 saltati perché non disponibili (IRYS di nuovo presente); tutti e 6 a
+  limite; 46 variazioni sotto il minimo (9,6% del conto); scarto delle posizioni 9,7%, nessuna moneta oltre il 2%. Il 2 dicembre (giorno
+  intero) demo −0,94%, paper −1,17% (+0,23). **Dal 9 novembre (25 giorni) demo +5,28%, paper +4,06%** (+0,044 al giorno). Equity: demo
+  1.047,79, G1 nel paper 10.890,17, F5 11.464,20. Registro del bot senza errori né avvisi. Voce 14, dodicesima lettura: nessun «sì» (HYPE
+  −8,02%: lo stesso fatto di ieri).
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,
