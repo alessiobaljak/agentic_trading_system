@@ -1421,3 +1421,7 @@ in avanti: niente di nuovo; GitHub verde, monitor e stato lanciati a mano; batti
 vero (spento): corrette le due cose rimaste sui prelievi (lo stop portato avanti in proporzione dopo un prelievo; il versato contato
 dai movimenti letti), 3.145 test verdi, in revisione da live-path-reviewer; il riavvio aspetta l'ok del proprietario. Niente di nuovo
 capito.
+**3 dicembre, 20:25 UTC, giro delle 20:17**: raccolta delle 20:18 (143 articoli nuovi, 25 fonti su 25); controlli in avanti: niente di
+nuovo; GitHub verde, monitor e stato lanciati a mano; battito della macchina alle 20:19. Conto vero (spento): le correzioni dei prelievi
+sono nel commit approvato dal terzo giro di live-path-reviewer; restano per l'accensione C298-C303 (backlog P36); il riavvio aspetta
+l'ok del proprietario. Ricerca nuova: la prova 170 in raccolta, nessuna altra prova pronta. Niente di nuovo capito.
