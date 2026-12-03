@@ -1387,3 +1387,11 @@ alle 00:08. Niente di nuovo capito.
 l'attacco al ponte di ApeChain libera il 13,8% delle monete); voce 14: nessun «sì». Ribilancio della mezzanotte regolare: demo 6 ordini,
 0 rifiutati, registro senza errori; dal 9 novembre demo +5,28%, paper G1 +4,06% (`ops/results/0799`). Controlli in avanti: niente di nuovo; GitHub: corse in
 corso; monitor e stato lanciati a mano. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). Niente di nuovo capito.
+**3 dicembre, mattino (06:14-09:00 UTC)**: raccolta delle 06:14 (24 articoli nuovi, 25 fonti su 25); Hyperliquid e giudice aggiornati;
+programma 5 (dati fino al 1° dicembre): nessuna procedura a 400 trade; programma 6 con i dati fino al 1° dicembre, monete entrate uguali a
+ieri. **Il proprietario**: «sono sorpreso che non hai mai riprovato con indicatori, supporti residenze come un vero trader» e «F5 performò
+sempre meglio di G1 [...] partiremo con 1k live». Fatto: (1) prova 171, i supporti e le resistenze come li usa un trader (regole scritte
+prima, verifica, ambiguità chiuse, calcolo): **no**, le 4 varianti fra −26,5% e +4,4% l'anno, le entrate a caso con gli stessi stop
+rendono di più; (2) il conto vero (spento) torna a F5 con un tetto di 1.000 USDT (commit 448f213; live-path-reviewer APPROVE per il
+commit, REQUEST CHANGES per l'accensione: C281-C285 nel backlog P36); nessun riavvio. **Capito**: anche disegnati come un trader, i
+livelli non aggiungono niente alle entrate a caso sui perpetui di Binance, a 4 ore come a 1 giorno.
