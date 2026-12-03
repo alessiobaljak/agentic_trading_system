@@ -120,3 +120,18 @@ Prima di calcolare, la verifica chiude i dubbi qui sotto e ricommitta le regole.
    basta per le posizioni a 1 giorno.
 5. Con 30 monete e 4 ore le posizioni insieme possono toccare spesso il tetto di 10: contare i segnali saltati; se sono più di un terzo,
    dirlo nel risultato (non cambiare il tetto dopo).
+
+## Chiusura delle ambiguità (sessione principale, 3 dicembre 2026, dopo la verifica e prima di ogni calcolo)
+Fonte: `VERIFICA_CENTONONA.md` (strategy-researcher in modalità verifica: nessun segnale e nessun rendimento calcolati). Valgono **tutte le
+proposte 1-21 della verifica, così come sono scritte lì**, con queste precisazioni:
+* **Universo** (problema trovato dalla verifica): `seconda.universo` non si riusa (mediana a 30 giorni, 365 giorni di storia, minimo di 2
+  milioni). Si scrive una funzione nuova nel codice della prova che fa quello che dicono queste regole: il primo di ogni mese le 30 monete
+  con la **media** di `quote_volume` del pannello più alta nelle 90 giornate prima, con almeno 60 giorni di storia, nessun minimo di volume,
+  senza i contratti che non sono monete. Se in un mese le monete ammesse sono meno di 30, si prendono tutte e si scrive quante.
+* Fra due punti dello stesso tipo a meno di 5 barre «resta il primo» **in ordine di tempo**.
+* Le zone si ricalcolano a ogni barra, ma **stop e obiettivo restano quelli fissati al segnale** per tutta la durata della posizione.
+* Uscita a tempo: all'**apertura della 21ª barra** contata dall'apertura dell'entrata.
+* Il **tetto di 10 posizioni** vale anche nel controllo a caso.
+* Rendimento: PnL di ogni posizione sul **capitale iniziale fisso** (10% di 1 a posizione, non composto), sommato giorno per giorno; la serie
+  settimanale per l'esame si fa da quella.
+* Funding: i regolamenti veri (00, 08, 16 UTC) per tutte le varianti, come propone la verifica al punto 4.
