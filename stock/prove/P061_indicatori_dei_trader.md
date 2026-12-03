@@ -87,3 +87,16 @@ stesso esame.
 
 **Se passa uno dei due esami:** revisore separato, poi il periodo chiuso (dal 2 gennaio 2025 al 30 settembre 2026) **una volta**: la
 famiglia «indicatori sul prezzo» non l'ha mai usato (la prova 16 era l'ampiezza dell'indice, bocciata prima del periodo chiuso).
+
+## Ambiguità chiuse il 3 dicembre 2026, prima del calcolo (dalla verifica del programma)
+
+* **Un decimo del 98% e niente leva**: se le azioni già in mano sono salite, i contanti possono non bastare per un decimo intero. Vince
+  «niente leva»: si comprano le azioni intere che i contanti pagano (contanti più le vendite dello stesso giorno, al prezzo della chiusura
+  più l'1%), nell'ordine dell'elenco del mese; le entrate ridotte si contano. Un'azione voluta e non comprata si riprova ogni giorno; una
+  comprata ridotta non si completa.
+* **L'asticella** conta tutte e 12 le prove (le sei serie e le sei miscele) più le serie salvate prima: ogni esame vede lo stesso insieme.
+* **La storia di Alpaca** si chiede dal 2010; se parte dal 2016, M e R sulle 10 azioni restano fuori finché non ci sono 200 sedute, come
+  le regole, e i mesi senza storia si contano.
+* **Lo SPY** passa dal simulatore con le barre di Yahoo (ordine all'apertura dopo, dividendi pagati, 98% all'entrata senza riporto ogni
+  giorno), con i costi della prova 58.
+
