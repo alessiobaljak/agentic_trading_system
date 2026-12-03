@@ -14,3 +14,4 @@ giorno,comando,valore,fed,calma_SPY,calma_QQQ,ampiezza,ordini,note
 2026-11-27,sera,97619.01,0.0,0.5065,0.3342,0.98,SPY -5 (accepted); QQQ -5 (accepted),"calma {'SPY': 0.5065, 'QQQ': 0.3342}"
 2026-11-30,sera,98107.25,0.0,0.5065,0.3342,0.98,,ampiezza 60.6%
 2026-12-01,sera,98572.58,0.0,0.5065,0.3342,0.98,,
+2026-12-02,sera,98265.2,0.0,0.5065,0.3342,0.98,,
