@@ -1416,3 +1416,8 @@ prima versione (con il file del capitale un versamento falso ogni settimana; una
 corretti; il secondo APPROVE per il commit. Prima dell'accensione resta da correggere lo stesso azzeramento dello stop per i prelievi (c'è
 dal 28 novembre) e il conto dei redditi non ancora letti (backlog P36). **Capito**: ogni fase nuova azzera il massimo dello stop; per
 i movimenti di denaro serve sommare o togliere, non ripartire.
+**3 dicembre, 16:25 UTC, giro delle 16:17**: raccolta delle 16:18 (208 articoli nuovi, 25 fonti su 25; bitcoinmagazine piena); controlli
+in avanti: niente di nuovo; GitHub verde, monitor e stato lanciati a mano; battito della macchina alle 16:16. G1: niente di nuovo. Conto
+vero (spento): corrette le due cose rimaste sui prelievi (lo stop portato avanti in proporzione dopo un prelievo; il versato contato
+dai movimenti letti), 3.145 test verdi, in revisione da live-path-reviewer; il riavvio aspetta l'ok del proprietario. Niente di nuovo
+capito.
