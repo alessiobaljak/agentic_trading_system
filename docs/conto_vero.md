@@ -158,3 +158,5 @@ La sessione non può: niente accesso a Binance, a Firebase e alla macchina.
   (`VALORE_MASSIMO_PER_ORDINI` 2.000); `bot/main.py`: il conto vero gira subito dopo il paper di F5, prima del paper di G1 e del demo.
   Spento; `DRY_RUN` vero; il bot carica questo codice al riavvio, con l'ok del proprietario. I punti 51-63 qui sopra che dicono G1 e 300
   valgono con F5 e 1.000.
+* 3 dicembre 2026, 08:39 UTC: **riavvio del bot** con l'ok del proprietario (`ops/results/0800`): il processo esegue il commit d4ce6c0
+  (con F5 e il tetto di 1.000); conto vero spento (manca l'interruttore), DRY_RUN vero, nessun errore (`ops/results/0801`, `0802`).

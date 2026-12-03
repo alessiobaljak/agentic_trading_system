@@ -1400,3 +1400,7 @@ nuovo; GitHub verde, monitor e stato lanciati a mano; battito della macchina all
 avanti (notizie, monete di tendenza, conti di Hyperliquid, fatti gravi): sono già tutti in coda come idee in misura; le monete di tendenza
 si possono provare con almeno 13 settimane di dati (metà febbraio 2027). Nessuna idea nuova eseguibile oggi. G1 e conto vero: fermi in
 attesa del proprietario (riavvio per caricare F5 sul conto vero spento). **Capito**: niente di nuovo in questo giro.
+**3 dicembre, 08:39 UTC, riavvio del bot** (ok del proprietario: «Si riavvia»; `ops/results/0800`): il bot gira con il commit d4ce6c0
+(contiene 448f213, il conto vero su F5 con il tetto di 1.000 USDT); DRY_RUN vero, vecchio sistema fermo, conto vero spento (manca
+l'interruttore), stato e titolo «F5 sul conto vero», chiavi presenti; nessun errore né avviso nel registro dopo il riavvio
+(`ops/results/0801`, `0802`). Il proprietario: niente servizi a pagamento per ora.
