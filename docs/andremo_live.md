@@ -1404,3 +1404,7 @@ attesa del proprietario (riavvio per caricare F5 sul conto vero spento). **Capit
 (contiene 448f213, il conto vero su F5 con il tetto di 1.000 USDT); DRY_RUN vero, vecchio sistema fermo, conto vero spento (manca
 l'interruttore), stato e titolo «F5 sul conto vero», chiavi presenti; nessun errore né avviso nel registro dopo il riavvio
 (`ops/results/0801`, `0802`). Il proprietario: niente servizi a pagamento per ora.
+**3 dicembre, 12:25 UTC, giro delle 12:17**: raccolta delle 12:18 (125 articoli nuovi, 24 fonti su 25); controlli in avanti: niente di
+nuovo. G1: niente di nuovo; il conto vero (F5, spento) aspetta la risposta del proprietario sul tetto massimo. Ricerca nuova: la prova 170
+è in raccolta, nessuna altra prova pronta. GitHub: ultime corse verdi; monitor e stato lanciati a mano; battito della macchina alle 12:15.
+Niente di nuovo capito.
