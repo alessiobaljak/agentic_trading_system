@@ -84,4 +84,35 @@ def test_le_righe_per_i_risultati():
     rng = np.random.default_rng(6)
     s = rng.normal(0.0004, 0.01, 500)
     r = cf.righe(serie(0.5 * s), serie(s))
-    assert len(r) == 2 and "alfa contro lo SPY" in r[0] and "Jobson e Korkie" in r[1]
+    assert len(r) == 3 and "alfa contro lo SPY" in r[0] and "Jobson e Korkie" in r[1] and "Senza il mese migliore" in r[2]
+
+
+def test_senza_il_mese_migliore_toglie_tutto_il_mese():
+    giorni = pd.bdate_range("2020-01-01", "2020-06-30").date
+    x = np.full(len(giorni), 0.0001)
+    x[np.arange(len(giorni)) % 2 == 1] = -0.0001
+    marzo = np.array([d.month == 3 for d in giorni])
+    x[marzo] = 0.01                                             # marzo vive di soli guadagni
+    m = cf.senza_il_mese_migliore(serie(x, giorni))
+    assert m["mese"] == "2020-03"
+    assert m["guadagno_mese"] == pytest.approx((1.01) ** marzo.sum() - 1)
+    resto = x[~marzo]
+    assert m["sr_senza"] == pytest.approx(resto.mean() / resto.std(ddof=1) * math.sqrt(252))
+    assert m["t_senza"] == pytest.approx(resto.mean() / resto.std(ddof=1) * math.sqrt(len(resto)))
+    assert m["sr"] > m["sr_senza"]
+
+
+def test_senza_il_mese_migliore_serie_corta():
+    assert cf.senza_il_mese_migliore(serie([0.01] * 10))["mese"] is None
+
+
+def test_senza_il_mese_migliore_toglie_lo_stesso_mese_allo_spy():
+    giorni = pd.bdate_range("2020-01-01", "2020-06-30").date
+    rng = np.random.default_rng(7)
+    x = rng.normal(0.0005, 0.01, len(giorni))
+    s = rng.normal(0.0004, 0.01, len(giorni))
+    m = cf.senza_il_mese_migliore(serie(x, giorni), serie(s, giorni))
+    via = np.array([str(pd.Timestamp(d).to_period("M")) != m["mese"] for d in giorni])
+    r = s[via]
+    assert m["sr_spy_senza"] == pytest.approx(r.mean() / r.std(ddof=1) * math.sqrt(252))
+    assert m["sr_spy"] == pytest.approx(s.mean() / s.std(ddof=1) * math.sqrt(252))

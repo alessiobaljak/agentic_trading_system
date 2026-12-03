@@ -1,4 +1,5 @@
-"""Due letture da mettere accanto all'esame dalla prova 61 (`METODO.md`, sezione 1; idee I76 e I77 dell'audit del 27 novembre 2026).
+"""Tre letture da mettere accanto all'esame dalla prova 61 (`METODO.md`, sezione 1; idee I76, I77 e I78 dell'audit del 27 novembre
+2026).
 
 * `alfa_beta`: l'alfa e il beta di una parte contro lo SPY, sui rendimenti giornalieri oltre i contanti, con il t dell'alfa di Newey-West.
   Lo Sharpe conta come bravura anche il premio del mercato: una parte che tiene lo SPY metà del tempo ha uno Sharpe alto solo perché il
@@ -6,6 +7,8 @@
 * `differenza_sharpe`: se lo Sharpe di una parte è più alto di quello dello SPY per davvero o per caso. Oggi la condizione (1) chiede solo
   che la stima sia più alta; qui si calcola l'errore della differenza (Jobson e Korkie, 1981, con la correzione di Memmel, 2003), con le due
   serie sugli stessi giorni e la loro correlazione.
+* `senza_il_mese_migliore`: lo Sharpe e il t senza il mese migliore della parte, non solo senza marzo 2020 (una parte può vivere di un
+  solo mese: la prova 52 di febbraio 2018).
 
 Funzioni pure: le serie si passano già oltre i contanti (`prove/riesame_contanti.oltre_i_contanti`). Non cambiano l'esito di una prova.
 """
@@ -69,11 +72,44 @@ def differenza_sharpe(a: pd.Series, b: pd.Series) -> dict:
             "z": z, "p": 1 - NormalDist().cdf(z) if z == z else float("nan"), "giorni": n}
 
 
+def senza_il_mese_migliore(g: pd.Series, spy: pd.Series | None = None) -> dict:
+    """La robustezza senza il mese di calendario migliore della serie (idea I78): il mese con il guadagno composto più alto, il suo
+    guadagno, e lo Sharpe annuo e il t (Sharpe al giorno × √n) della serie senza i giorni di quel mese. Con la serie intera accanto.
+    Con `spy`, anche lo Sharpe dello SPY sugli stessi giorni con e senza lo stesso mese (il confronto giusto: senza un mese buono
+    scende lo Sharpe di chiunque). Le serie si passano già oltre i contanti, come per l'esame."""
+    g = g.dropna()
+    if len(g) < 40:
+        return {"mese": None, "guadagno_mese": float("nan"), "sr": float("nan"), "sr_senza": float("nan"), "t": float("nan"),
+                "t_senza": float("nan"), "sr_spy": float("nan"), "sr_spy_senza": float("nan"), "giorni": len(g)}
+    idx = pd.to_datetime(pd.Index(g.index))
+    mesi = pd.Series(g.to_numpy(float), index=idx).groupby(idx.to_period("M")).apply(lambda x: float((1 + x).prod() - 1))
+    migliore = mesi.idxmax()
+    resto = g[~(idx.to_period("M") == migliore)]
+
+    def sr_t(x: pd.Series) -> tuple[float, float]:
+        s = x.std(ddof=1)
+        if len(x) < 2 or s == 0:
+            return float("nan"), float("nan")
+        d = float(x.mean() / s)
+        return d * math.sqrt(GIORNI), d * math.sqrt(len(x))
+    sr, t = sr_t(g)
+    sr2, t2 = sr_t(resto)
+    s1 = s2 = float("nan")
+    if spy is not None:
+        s = spy.reindex(g.index).dropna()
+        si = pd.to_datetime(pd.Index(s.index))
+        s1, s2 = sr_t(s)[0], sr_t(s[~(si.to_period("M") == migliore)])[0]
+    return {"mese": str(migliore), "guadagno_mese": float(mesi.max()), "sr": sr, "sr_senza": sr2, "t": t, "t_senza": t2,
+            "sr_spy": s1, "sr_spy_senza": s2, "giorni": len(g)}
+
+
 def righe(parte: pd.Series, spy: pd.Series) -> list[str]:
     """Le due letture in due righe pronte per i risultati (le serie già oltre i contanti)."""
-    ab, ds = alfa_beta(parte, spy), differenza_sharpe(parte, spy)
+    ab, ds, mm = alfa_beta(parte, spy), differenza_sharpe(parte, spy), senza_il_mese_migliore(parte, spy)
     return [(f"* **L'alfa contro lo SPY** (oltre i contanti, {ab['giorni']} giorni, Newey-West con {ab['ritardi']} ritardi): "
              f"{ab['alfa_anno']:+.2%} l'anno, t {ab['t_alfa']:.2f}; beta {ab['beta']:.2f}."),
             (f"* **Lo Sharpe contro quello dello SPY come differenza** (Jobson e Korkie con la correzione di Memmel, {ds['giorni']} giorni): "
              f"{ds['sr_a']:.2f} contro {ds['sr_b']:.2f}, differenza {ds['differenza_anno']:+.2f}, correlazione {ds['rho']:.2f}, "
-             f"z {ds['z']:.2f} (p a una coda {ds['p']:.3f}).")]
+             f"z {ds['z']:.2f} (p a una coda {ds['p']:.3f})."),
+            (f"* **Senza il mese migliore** ({mm['mese']}, {mm['guadagno_mese']:+.1%}): Sharpe {mm['sr_senza']:.2f} contro {mm['sr']:.2f}, "
+             f"t {mm['t_senza']:.2f} contro {mm['t']:.2f}; lo SPY senza lo stesso mese {mm['sr_spy_senza']:.2f} (con {mm['sr_spy']:.2f}).")]
