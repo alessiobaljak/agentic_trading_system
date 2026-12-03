@@ -931,6 +931,13 @@ scrivono con e senza le serie a incasso quasi fisso.
   C295 (lo stato mostra lo stop di prima fino a 59 minuti), C296 (la dashboard conta il versamento come guadagno del giorno), C297 (con il
   file più alto del saldo il versamento si ignora in silenzio), C289 (sopra 1.000 USDT F5 non è mai stata misurata), C290-C292 in parte.
   Da chiedere al proprietario: i premi di Binance entrano nel saldo USDT (e quindi come versamento)?
+  Terzo giro della stessa revisione (APPROVE per il commit, sezione «Terzo giro»): C287 per il prelievo e C293 chiusi (lo stop dopo
+  un prelievo portato avanti in proporzione; il versato dai movimenti letti). Nuovi, per l'accensione: C298 (Medio: la stima del
+  prelevato si scrive alla prima lettura e non si aggiorna; un secondo prelievo nella stessa settimana non conta; con i redditi in
+  errore una perdita non letta diventa «prelevato»: misurarlo alla decisione, con i redditi in errore rimandare o prelevato 0); C299
+  (Medio: con un prelievo in attesa e un numero nuovo più basso nel file la fase resta «prelievo» e porta lo stop su quel capitale:
+  portarlo avanti solo se il file non è cambiato); C300 (Medio, scelta: il versamento aggiunge in soldi, il prelievo riduce in
+  proporzione; una regola sola nei due versi); il pavimento del «riparti» che scende dopo un prelievo di guadagni (W14); C301-C303 Bassi.
 ### P37. Dall'audit del sistema del 26 novembre: le cose trovate e non fatte subito — trovata il 26-27 novembre 2026 (`audits/reports/2026-11-26-AUDIT_SISTEMA.md`)
 * **Per il proprietario (cambiano l'esame, decide lui)**: (a) la dispersione V dell'asticella toglie solo le prove perdenti (t sotto −3)
   e tiene le vincenti: ogni strategia buona trovata alza l'asticella di tutte; con la regola simmetrica la soglia delle prove nuove su 300

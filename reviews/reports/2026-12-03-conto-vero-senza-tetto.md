@@ -487,3 +487,262 @@ Alti: 54 (ii), C287 (prelievo). Medi: 70, 180, 181, C281, C283, C285, C289, C293
 C290-C292, C295-C297. Fuori dal codice: regole di Firebase pubblicate e pulsanti provati; la «solo riduzione» sotto il minimo vista sul
 demo; margine di mantenimento delle monete di F5; prove S1b, S2b, S4 e `mutazioni2.py` rifatte; revisione nuova sul commit
 dell'accensione.
+
+## Terzo giro (3 dicembre 2026, notte)
+
+### Riepilogo e verdetto
+
+**APPROVE per il commit (conto spento, `DRY_RUN` vero, niente riavvio); REQUEST CHANGES per l'accensione.**
+
+- Le due correzioni fanno quello che dicono, per il caso semplice:
+  - **C287 per il prelievo, chiuso per un prelievo solo**: 10 USDT prelevati da 900 (massimo 1.300) lasciano lo stop a 835,61 (prima
+    del cambio 578,5); file, `/conto_vero/massimo` (stessa serie), `/conto_vero/stato` e `/conto_vero/conto_ridotto` uguali subito
+    dopo la decisione e dopo un riavvio (W1). Provati anche il prelievo da fermo con «riparti» (W5), il prelievo che porta il saldo sotto
+    il pavimento (W6), il prelievo più grande del capitale di partenza (W7): nessuno stop sbagliato.
+  - **C293 chiuso**: con il versato preso dai movimenti letti non c'è più il «prelievo» falso di V4b, V9b e V12 (rifatte: capitale
+    1.500, nessuna fase nuova il lunedì dopo); una perdita non letta alla decisione fa entrare il versato in due volte (W11: 440, poi 60).
+  - **C294 chiuso** (condizione del secondo giro): il test della prova V11 è nel commit `4ec7d7e` e cade con X2 e X15 (provato).
+- Nessun problema Bloccante o Alto nuovo. Tre **Medi nuovi per l'accensione**, tutti nel calcolo del prelievo:
+  - **C298**: due prelievi nella stessa settimana: il secondo non conta (la stima del prelevato resta quella della prima lettura). Al
+    lunedì il bot apre le posizioni e le richiude subito con lo stop; dal massimo resta fermo e il «riparti» è rifiutato (W2, W2b).
+  - **C299**: prelievo in attesa e un numero più basso scritto nel file: la fase resta «prelievo» e lo stop di prima viene portato sul
+    capitale del file: stop subito e «riparti» rifiutato (W3).
+  - **C300** (decisione per Alessio): il versamento si aggiunge, il prelievo riduce in proporzione. Le due regole non sono una l'inverso
+    dell'altra: versare e poi prelevare la stessa somma mentre il conto è in perdita abbassa lo stop (W4: da 845 a 708); dopo un
+    prelievo in guadagno il pavimento del «riparti» scende sotto quello di oggi (W14: 325 invece di 650).
+- Rispetto al commit di adesso (`b0966671`) il codice nuovo protegge di più in ogni prova sullo stop (W4 708 contro 585, W12 798 contro
+  552,5, V16 835,61 contro 578,5); fa peggio in W2, W2b, W3 (fermo da solo dove oggi non si ferma) e nel pavimento di W14. Il conto è
+  spento: niente di questo può dare un ordine oggi. Per questo APPROVE per il commit.
+- La scelta della proporzione (domanda della sessione principale): **va bene per un prelievo solo**, non va bene insieme alla regola
+  del versamento. Serve la stessa regola nei due versi (C300): la sceglie Alessio.
+- Suite (lanciate dal revisore sul working tree): `python3 -m pytest tests/ -q` **3145 passed** in 183,5 s; `python3 -m pytest
+  research/src/tests -q` **3142 passed, 9 skipped** in 444 s. Prove del revisore: 23 del secondo giro e 17 nuove, tutte eseguite; 18 mutazioni.
+
+### Oggetto
+
+- Branch `claude/brave-albattani-1b12fv`, working tree non committato sopra `234f5e6`; il percorso in HEAD è `4ec7d7e` (secondo giro,
+  `conto_vero.py` b0966671, uguale all'impronta approvata).
+- Impronte (md5; invariate dall'inizio alla fine della revisione):
+  - `bot/portafoglio/conto_vero.py` **a159324f19c53fb771dc3b7dd432973b** (HEAD b0966671);
+  - `tests/test_conto_vero_f5.py` **18fae5917e3780455896b61d2ebbcac6** (HEAD 266e3bca);
+  - `tests/test_conto_vero_g1.py` **0b64cb32e87c0d8ff610b8963d79e9a1** (HEAD d15f1a04);
+  - invariati rispetto a HEAD: `tests/test_conto_vero.py` 7bd32056, `bot/main.py` 6448c1a2, `bot/portafoglio/demo_binance.py`
+    3cac1aeb, `bot/risk/`, `bot/config.py`, `bot/execution/`, `firebase/` (`git diff` vuoto).
+- Cosa cambia (`conto_vero.py`):
+  - `parti_da_zero` (`:850-879`): con la fase nuova di un prelievo, prima di chiamare il demo si tengono massimo, serie, capitale di
+    partenza e il prelevato (`:857-862`); dopo, `_porta_avanti_lo_stop` (`:869-870`);
+  - `_porta_avanti_lo_stop` (`:942-959`): quota = capitale nuovo / (capitale nuovo + prelevato); massimo = il più alto fra massimo di
+    prima × quota e il capitale nuovo; stessa serie (`massimo_dal`); scrittura di `/conto_vero/massimo`; capitale di partenza di prima
+    × quota; `conto_ridotto.prelievo_portato_avanti`;
+  - `_prelevato` (`:931-940`): il più basso fra i movimenti letti (in uscita) e la stima «valore del bot meno saldo» presa quando il
+    prelievo si è visto (`:1024-1025`); con i redditi in errore la stima;
+  - `_aggiungi_versamento` (`:881-921`): niente versamento con l'ultima lettura dei redditi in errore (`:890`); versato = il più basso
+    fra i movimenti non ancora aggiunti e quanto il saldo è sopra il valore del bot (`:898`); se non c'è niente da aggiungere ma il
+    saldo resta sopra, il versamento resta in attesa (`:899-905`); `movimenti_aggiunti` (`:908`);
+  - `_movimenti_da_aggiungere` (`:923-929`): la somma delle righe in USDT di `non_contati` meno `movimenti_aggiunti`.
+  - Test nuovi: `tests/test_conto_vero_f5.py:286-330` (prova V16), `tests/test_conto_vero_g1.py:255-278` (versato dai movimenti).
+- Invarianti coinvolti: stop sul conto (−35% dal massimo), pavimento del «riparti» (65% del capitale di partenza), capitale della fase.
+  Limiti fissi, leva, pesi, indirizzi, `DRY_RUN`, pulsanti: non toccati.
+
+### Checklist A–F (terzo giro)
+
+**A.** `bot/risk/hard_limits.py` invariato (`git diff` vuoto): **OK**. Limiti del conto vero costanti con test di guardia
+(`tests/test_conto_vero.py:170-185`, passati): **OK**. Parametri della dashboard: **NON APPLICABILE**. Stop sul conto con un prelievo:
+non si rimette più per un prelievo solo (W1, W5-W7) **OK**; con due prelievi o con un numero nuovo nel file si alza troppo e scatta
+subito (C298, C299) **PROBLEMA**; con un versamento e un prelievo della stessa somma scende (C300) **PROBLEMA**. Pulsante: non toccato **OK**.
+
+**B.** Ordini: nessun cambio a filtri, identificativi, «solo riduzione», leva, margine. **PROBLEMA**: in W2, W2b e W3 il ribilancio del
+lunedì manda gli ordini limite e lo stop li annulla e chiude nello stesso giro (ordini inutili, spese, una settimana fuori). Stop per
+posizione: non applicabile (strategia a portafoglio); la protezione è lo stop sul conto (sopra).
+
+**C.** Stato: file, `/conto_vero/massimo`, `/conto_vero/stato`, `/conto_vero/conto_ridotto` coerenti subito e dopo un riavvio (W1).
+`movimenti_aggiunti` riparte da zero con la fase nuova, con `non_contati` vuoto (W8). Binance prevale: il versato viene dalle righe
+lette da Binance, al massimo il saldo letto (OK). **PROBLEMA** (C298): la stima del prelevato è ferma alla prima lettura, non a quella
+della decisione. **PROBLEMA** Basso (C301): un arresto del processo fra il salvataggio del demo e quello del conto vero perde lo stop
+portato avanti (W13). Firebase che fallisce: lo stop usa il file (OK).
+
+**D.** Separazione: non toccata. **OK**.
+
+**E.** Segreti: nessuna chiave nuova; i log scrivono solo saldi e quote. **OK**.
+
+**F.** Test: 3145 passed. Il test nuovo del prelievo cade con Y1, Y2, Y3, Y4, Y5, Y13; quello del versato con Y8, Y10 (le due affermazioni
+della sessione principale: **vere**). Sopravvivono Y6, Y7 (il prelevato), Y9, Y11, Y12, Y14, Y15, Y16 (C303, Basso).
+
+### Le prove del terzo giro
+
+Nella copia della cartella di lavoro (`scratchpad/rev3dic_d/copia/`, Binance finto `_Vero`, F5 di serie; `conto_vero.py` a159324f).
+
+**Le prove dei giri di prima, rifatte sul codice nuovo** (`tests/test_prove_3dic_c.py`, 23 prove): **23 passed**. Cambiano:
+
+| Prova | Secondo giro | Terzo giro |
+|---|---|---|
+| V4b (versati 500, utile di 60 30 s prima della decisione) | capitale 1.560, «prelievo» falso, il lunedì dopo chiude tutto | capitale **1.500**, nessuna chiave, il lunedì dopo nessuna chiusura, stessa fase |
+| V9b (margine separato con utile di 60) | capitale 1.560, poi «prelievo» falso e chiusura intera | capitale **1.500**, nessuna chiave, il lunedì nessuna chiusura |
+| V12 (redditi illeggibili per la settimana, funding +20) | versamento falso di 20, poi «prelievo» falso, chiusura | capitale **1.000**, il versamento si toglie quando i redditi tornano, nessuna chiusura |
+| V16 (prelievo di 10 da 900, massimo 1.300) | stop da 845 a **578,5** | stop **835,61**, massimo 1.285,56, capitale di partenza 988,89 |
+| Le altre 19 (V1-V3b, V4-V9, V11, V13-V15, V18, V13b) | | uguali al secondo giro (V13b: `/conto_vero/stato` ancora in ritardo dopo un versamento, C295) |
+
+**Prove nuove** (`tests/test_prove_3dic_d.py`, 17 prove, tutte eseguite; «commit» = lo stesso giro con `conto_vero.py` di HEAD b0966671):
+
+| Prova | Cosa | Codice nuovo | Commit |
+|---|---|---|---|
+| W1 | Prelievo di 10 da 900 (massimo 1.300), poi un riavvio | subito e dopo il riavvio: massimo 1.285,56 (stessa serie, file e Firebase), capitale di partenza 988,89, stop 835,61 | stop 578,5 |
+| **W2** | Prelievi di 10 (giovedì) e 100 (venerdì) da 900 | prelevato **10** (non 110); massimo 1.283,75, stop 834 contro un conto di 790: al lunedì ordini limite mandati, poi **stop nello stesso giro** («−38,5% dal massimo»), chiusure; «riparti» accettato, conto fuori fino al lunedì dopo | nessuno stop (massimo 790) |
+| **W2b** | Dal massimo (1.000), prelievi di 10 e 400 | prelevato 10; massimo 983,33, **stop subito** («−40,0%»); «riparti» **rifiutato**: «il conto vale 590,00 USDT, non sopra il 65% del capitale di partenza (983,33); serve un capitale nuovo» | nessuno stop |
+| W2c | Come W2b con un prelievo solo di 410 | massimo 590, stop 383,5, nessuno stop | uguale |
+| **W3** | Prelievo di 10 in attesa, poi 300 nel file | la fase resta «prelievo» (tetto 300); massimo 1.258,06 su un capitale di 300: **stop subito** («−76,2%»); «riparti» rifiutato (pavimento 629) | nessuno stop |
+| W3b | Solo 300 nel file | fase «numero nuovo nel file (300)», massimo 300, nessuno stop | uguale |
+| **W4** | Massimo 1.300, conto a 900; versati 1.000 (aggiunti il lunedì), prelevati 1.000 (lunedì dopo) | dopo il versamento stop 1.495; dopo il prelievo massimo 1.089,47, capitale di partenza 947,37, **stop 708,16** (prima 845) | stop 585 |
+| W5 | Stop (fermo), prelievo di 100 da fermo, «riparti», lunedì | «riparti» accettato (840 sopra 650), poi prelievo visto; lunedì massimo 740, capitale di partenza 880,95, stop 572,62, nessuno stop | |
+| W6 | Conto a 700 su 1.000, prelevati 100 (saldo vero 600 sotto il pavimento di 650) | lunedì massimo 857,14, capitale di partenza 857,14, stop 557,14, nessuno stop | |
+| W7 | Versati 2.000 (capitale 3.000), poi prelevati 2.500 | massimo 500, capitale di partenza 500, stop 325, nessuno stop | |
+| W8 | Versati 500 (aggiunti), prelevati 100 (fase nuova), poi versati 200 | fase del prelievo 1.400, `movimenti_aggiunti` assente, `non_contati` vuoto; poi capitale 1.600, `movimenti_aggiunti` 200 | |
+| W9 | Premio di benvenuto di 50 USDT e un movimento di 3 BNB | il premio entra (capitale 1.050, `movimenti_aggiunti` 50); il BNB resta in `non_contati` e non conta | |
+| W10 | Redditi in errore solo nel giro della decisione | nessun versamento (1.000); entra il lunedì dopo (1.500) | |
+| W11 | Versati 500, perdita di 60 30 s prima della decisione | capitale 1.440 (`movimenti_aggiunti` 440); il lunedì dopo +60: 1.500, massimo 1.500 | |
+| W12 | Redditi in errore per giorni, funding −50 (un «prelievo» falso) | prelevato = la stima (50): massimo 1.227,78, stop 798 (con la perdita contata: 845) | stop 552,5 |
+| W13 | Arresto del processo dentro `_porta_avanti_lo_stop`, poi riavvio | file con massimo 890 (serie nuova) e le chiavi del prelievo; al riavvio la fase nuova riparte, prelevato 0, quota 1: **stop 578,5** come nel commit | |
+| W14 | Conto raddoppiato (2.000 su 1.000), prelevati 1.000, poi stop a 640 e «riparti» | massimo 1.000, capitale di partenza **500**, stop 650; «riparti» a 640 **accettato** (pavimento 325) | capitale di partenza 1.000, «riparti» rifiutato |
+
+**Mutazioni** (`scratchpad/rev3dic_d/mutazioni_d.py`; test `test_conto_vero_g1.py`, `test_conto_vero.py`, `test_conto_vero_f5.py`,
+`test_portafoglio_audit.py`; base: i 2 fallimenti che dipendono da git nella copia, tolti dal conto):
+
+| Mutazione | Test che cadono |
+|---|---|
+| Y1 lo stop non si porta avanti | 1 (`test_prelievo_piccolo_lo_stop_resta_alla_stessa_distanza`) |
+| Y2 quota 1 | 2 |
+| Y3 serie del massimo nuova | 1 |
+| Y4 `/conto_vero/massimo` non scritto | 1 |
+| Y5 capitale di partenza = capitale nuovo | 1 |
+| **Y6 prelevato = sempre la stima** | **0** |
+| **Y7 prelevato = sempre i movimenti** | **0** |
+| Y8 versato = saldo meno valore (come prima di C293) | 1 (`test_capitale_il_versato_sono_i_movimenti_letti_non_un_reddito_non_ancora_letto`) |
+| Y9 nessuna guardia sui redditi in errore | 0 (innocua nei casi provati: senza letture `non_contati` non cresce) |
+| Y10 `movimenti_aggiunti` non aggiornato | 1 |
+| Y11 contano anche le altre monete | 0 |
+| Y12 il versamento si toglie sempre | 0 |
+| Y13 sottrazione al posto della proporzione | 1 |
+| **Y14 stop portato avanti in ogni fase nuova (anche con un numero nuovo nel file)** | **0** |
+| Y15 movimenti già aggiunti non tolti | 0 (quasi equivalente: il versato resta sotto il saldo) |
+| Y16 massimo senza il minimo del capitale | 0 (quasi equivalente) |
+| X2, X15 del secondo giro (C294) | 1 ciascuna (`test_versamento_piccolo_il_massimo_resta_quello_vero_piu_il_versato`) |
+
+### Problemi del terzo giro
+
+**C298 — Medio (per l'accensione) — `bot/portafoglio/conto_vero.py:931-940` (`_prelevato`), `:1024-1025`**
+- Cosa fa il codice: il prelevato è il più basso fra i movimenti letti e la stima «valore del bot meno saldo». La stima si scrive una
+  volta sola, alla terza lettura sotto (`if not st.get("prelievo")`, `:1024`), e non si aggiorna più fino alla decisione.
+- Guasti concreti:
+  - W2: prelievi di 10 e poi di 100 nella stessa settimana. Prelevato 10 invece di 110: il massimo portato avanti è 1.283,75 su un
+    conto di 790, lo stop (834) è sopra il conto. Al lunedì il bot manda gli ordini limite del ribilancio e nello stesso giro lo stop li
+    annulla e chiude tutto a mercato: spese, conto fermo, fuori almeno fino al lunedì dopo.
+  - W2b: dal massimo, 10 e poi 400. Stessa cosa, e in più il «riparti» viene rifiutato («serve un capitale nuovo dal proprietario»):
+    il conto resta fermo finché Alessio non scrive un numero nel file. Con un prelievo solo di 410 (W2c) va tutto bene.
+  - W12: con i redditi in errore per giorni (c'è l'allarme `redditi`) una perdita non letta diventa «prelevato» e lo stop scende di 47
+    (845 → 798). Il commit fa peggio (552,5), ma è il verso meno protetto.
+- Correzione suggerita alla sessione principale: misurare il prelevato **alla decisione**: aggiornare `saldo` e `valore_del_bot` di
+  `st["prelievo"]` a ogni lettura sotto (tenendo `visto`), oppure calcolare la stima in `parti_da_zero` prima delle chiusure; con
+  l'ultima lettura dei redditi in errore non far partire la fase del prelievo (si riprova al giro dopo, come il versamento) oppure
+  prelevato = 0. Test: W2b come test (nessuno stop al lunedì, massimo 590) e W12 (stop non sotto 845 o fase rimandata); devono cadere
+  con Y6 e Y7.
+
+**C299 — Medio (per l'accensione) — `bot/portafoglio/conto_vero.py:646-653` (`_fase_dal_saldo`), `:857-862`**
+- Cosa fa il codice: con un prelievo in attesa il motivo della fase nuova è sempre «prelievo», anche se nel frattempo Alessio scrive
+  un numero nuovo nel file (il prelievo viene prima del file, `:648-651`); il tetto della fase è il numero del file. Lo stop di prima
+  viene portato avanti con la quota calcolata sul capitale del file, non sul saldo.
+- Guasto concreto (W3): massimo 1.300, conto a 900, prelievo di 10, poi «300» nel file. Al lunedì capitale 300, massimo 1.258,06,
+  stop a 817,7: lo stop scatta nello stesso giro («−76,2% dal massimo») e il «riparti» è rifiutato (pavimento 629). Con il solo file
+  (W3b) la fase è «numero nuovo nel file» e riparte pulita. Il commit non si ferma.
+- Correzione suggerita: portare avanti lo stop solo se il limite del file non è cambiato (`self.capitale_voluto() ==
+  prima.get("limite_del_file")`), altrimenti fase nuova pulita come «numero nuovo nel file»; oppure dare la precedenza al file in
+  `_fase_dal_saldo`. Test: W3 (nessuno stop, massimo 300) e un test che cada con Y14.
+
+**C300 — Medio (per l'accensione; decisione per Alessio) — `conto_vero.py:913-914` (versamento) contro `:947-955` (prelievo)**
+- Cosa fa il codice: il versamento si **aggiunge** al massimo e al capitale di partenza; il prelievo li **riduce in proporzione**. Le due
+  regole non sono una l'inverso dell'altra.
+- Guasti concreti:
+  - W4: massimo 1.300, conto a 900 (stop 845). Alessio versa 1.000 (stop 1.495) e la settimana dopo li riprende: stop **708,16**,
+    capitale di partenza 947,37. Senza nessuna perdita del conto, lo stop è sceso di 137 USDT. Ogni giro di «verso e riprendo» con il conto in perdita
+    lo abbassa ancora, fino al valore del conto (cioè al guasto di C287). Con il conto al massimo non succede niente.
+  - W14: il conto raddoppia (2.000 su 1.000) e Alessio preleva 1.000: capitale di partenza 500, pavimento 325. Dopo uno stop a 640 il
+    «riparti» è accettato; con il commit sarebbe rifiutato (pavimento 650).
+- La proporzione da sola è coerente per un prelievo (W1, W5-W7). Le strade:
+  - (a) stessa regola «in soldi» nei due versi: il prelievo toglie il prelevato da massimo e capitale di partenza (l'inverso esatto del
+    versamento). Un prelievo grande vicino allo stop lo fa scattare (850 su 1.300, prelievo di 100: 750 contro 780, l'esempio della
+    sessione) e un prelievo grande in perdita lascia il pavimento sopra il conto (il «riparti» chiede un numero nel file; calcolo dal
+    codice, non provato);
+  - (b) stessa regola «in proporzione» nei due versi: anche il versamento alza massimo e capitale di partenza in proporzione. Un
+    versamento con il conto in perdita entra già vicino allo stop (come W4: con 1.000 versati su 900 lo stop sarebbe a 1.784 su 1.900;
+    calcolo, non provato);
+  - (c) lasciare così, con l'ok scritto di Alessio sui due effetti sopra.
+- Correzione suggerita: (a) o (b) secondo la scelta di Alessio, con W4 come test (versare e riprendere la stessa somma lascia stop e
+  pavimento dov'erano).
+
+**C301 — Basso — `bot/portafoglio/demo_binance.py:1015-1016`, `:1024`; `conto_vero.py:863-878`**
+- Il demo salva lo stato con il massimo rimesso al capitale nuovo (serie nuova) e il capitale di partenza nuovo; il conto vero porta
+  avanti lo stop e salva solo dopo, con in mezzo due scritture su Firebase (fino a 120 s l'una, nessun limite di tempo). Un arresto del
+  processo lì (crash, riavvio) lascia il file con lo stop rimesso e le chiavi del prelievo: al riavvio la fase nuova riparte, prelevato 0,
+  quota 1, **stop 578,5** come nel commit (W13).
+- Correzione: salvare nello stato i valori da portare avanti prima di chiamare il demo (per esempio in `st["prelievo"]`) e applicarli
+  anche al riavvio se la fase del prelievo non li ha; o salvare subito dopo `_porta_avanti_lo_stop` e scrivere su Firebase dopo.
+
+**C302 — Basso — `conto_vero.py:890`, `:898`**
+- Un errore di lettura dei redditi proprio nel giro della decisione rimanda tutto il versamento di una settimana (W10, con F5). Una
+  perdita non letta fa entrare il versato in due volte (W11: 440, poi 60 il lunedì dopo): per una settimana lo stop è 39 USDT sotto la
+  regola (massimo 1.440 invece di 1.500). Il verso è quello prudente per il capitale, non per lo stop.
+- Correzione facoltativa: il versamento non chiude niente, si può aggiungere al primo giro dopo la decisione con i redditi letti.
+
+**C303 — Basso — test e testi**
+- Sopravvivono Y6, Y7 (il prelevato), Y11 (le altre monete), Y12 (versamento tenuto in attesa), Y14 (stop portato avanti anche con un
+  numero nuovo nel file).
+- Testi: la docstring in cima (`conto_vero.py:49-50`, `:57-60`: «riparte da zero con quello») e `docs/conto_vero.md:64` (lettera c) non
+  dicono che dopo un prelievo massimo e capitale di partenza vengono portati avanti in proporzione.
+- Correzione: test W2b, W3 (o W3b con Y14), W9, V4 con la decisione in mezzo; testi aggiornati.
+
+**Stato dei problemi dei giri di prima**
+- **C287**: chiuso nel codice per un prelievo solo (V16, W1, W5-W7); quello che resta è in C298-C301.
+- **C293**: chiuso (V4b, V9b, V12, W11; Y8 e Y10 presi dal test nuovo).
+- **C294**: chiuso (test nel commit `4ec7d7e`; X2 e X15 cadono).
+- **C290**: la parte dei premi presi come versamento ora è voluta (W9: il premio di benvenuto entra; il proprietario vuole usare tutto
+  quello che c'è sui future); resta il segno visibile del versamento oltre il log e `conto_ridotto.versamenti`. Basso.
+- Invariati: 54 (ii) Alto; 70, 180, 181, C281, C283, C285, C289 Medi; 78, 182, 217, 221, 271-273, 275, C282, C284, C291, C292, C295-C297
+  Bassi.
+
+### Invarianti modificati (terzo giro)
+
+- **Prelievo**: la fase nuova resta (chiude tutto e riparte dal saldo), ma **massimo dello stop e capitale di partenza non si rimettono
+  più al capitale nuovo**: si portano avanti dalla fase di prima, ridotti in proporzione (capitale nuovo / (capitale nuovo +
+  prelevato)), con la stessa serie del massimo. Il pavimento del «riparti» dopo un prelievo in guadagno scende sotto quello del commit
+  (W14).
+- **Versamento**: il versato è il più basso fra i movimenti letti da Binance non ancora aggiunti e quanto il saldo è sopra il valore del
+  bot; con i redditi in errore niente versamento; premi e rimborsi in USDT contano come versamento.
+- Invariati: limiti fissi, demo, pulsanti, indirizzi, `DRY_RUN`, approvazione della versione, ordine dei giri, i 10 milioni tecnici.
+
+### Decisioni per Alessio (terzo giro)
+
+1. Versamenti e prelievi devono seguire **la stessa regola** per lo stop? Oggi il versamento si aggiunge, il prelievo riduce in
+   proporzione: versare e riprendere 1.000 con il conto in perdita abbassa lo stop da 845 a 708 (W4). Le strade sono (a), (b), (c) di
+   C300. Proposta del revisore: una delle due regole uguali nei due versi; la scelta fra «in soldi» (a) e «in proporzione» (b) è sua.
+2. Dopo un prelievo di guadagni, il pavimento del «riparti» può scendere (W14: da 650 a 325)? Oppure deve restare almeno al 65% del
+   capitale nuovo, come oggi? (C300)
+3. I premi di Binance in USDT (benvenuto, rimborsi, buoni) entrano nel capitale come un versamento: confermato dalla sessione principale
+   come voluto («usare tutto quello che c'è su Binance»); da confermare con Alessio una volta.
+4. Restano dai giri di prima: quanto capitale senza prova (C289), file più alto del saldo (C297), versamento a metà settimana con il
+   margine separato (182), capitale minimo per F5 (C285), prelievo e stop sul valore del bot (C283), pesi solo al lunedì (180), attese
+   fino al lunedì (181), decisioni da riscrivere (C281).
+
+### Domande aperte (terzo giro)
+
+1. Per la sessione principale: in C298, preferisce aggiornare la stima a ogni lettura o calcolarla in `parti_da_zero` prima delle
+   chiusure? E con i redditi in errore, rimandare la fase del prelievo o prelevato zero?
+2. Per la sessione principale: in C299, il numero nuovo nel file deve vincere sul prelievo (fase pulita), come propone il revisore?
+3. I premi di Binance entrano nel `walletBalance` della riga USDT dei future o in un altro portafoglio? Se vanno altrove, `non_contati`
+   li conta ma il saldo no: il versato resta sotto il saldo (il minimo lo tiene), nessun danno; va solo saputo. (Dal primo giro.)
+4. Il limite tecnico di 10 milioni deve fermare anche un saldo letto 2-3 volte più grande del vero? (Dal primo giro.)
+
+### Cosa manca per l'accensione con soldi veri (aggiornato)
+
+Alti: 54 (ii). Medi: 70, 180, 181, C281, C283, C285, C289, **C298, C299, C300**. Bassi: 78, 182, 217, 221, 271-273, 275, C282, C284,
+C290-C292, C295-C297, **C301-C303**. Fuori dal codice: regole di Firebase pubblicate e pulsanti provati; la «solo riduzione» sotto il
+minimo vista sul demo; margine di mantenimento delle monete di F5; prove S1b, S2b, S4 e `mutazioni2.py` rifatte; W2b, W3, W4, W13 rifatte
+dopo le correzioni; revisione nuova sul commit dell'accensione.

@@ -854,12 +854,20 @@ class ContoVeroG1(demo.DemoG1):
             st = self._aggiungi_versamento(c, st, now)
         prima = st.get("conto_ridotto")
         perche = (st.get("fase_nuova") or {}).get("perche") if st.get("capitale_in_attesa") else None
+        # 3 dicembre 2026 (revisione, C287 per il prelievo): la fase nuova del prelievo non rimette il massimo dello stop e il capitale di
+        # partenza al capitale nuovo: li porta avanti, ridotti nella stessa proporzione del conto (`_porta_avanti_lo_stop`)
+        vecchi = None
+        if perche == "prelievo" and prima and st.get("massimo") is not None:
+            vecchi = {"massimo": float(st["massimo"]), "massimo_dal": st.get("massimo_dal"),
+                      "capitale_iniziale": float(st.get("capitale_iniziale") or 0.0), "prelevato": self._prelevato(st, prima)}
         st = super().parti_da_zero(c, st, now)
         cr = st.get("conto_ridotto")
         if cr is not None and cr is not prima:
             cr["perche"] = perche
             for k in ("prelievo", "saldo_sotto", "versamento", "saldo_sopra", "fase_nuova"):
                 st.pop(k, None)
+            if vecchi:
+                self._porta_avanti_lo_stop(st, cr, vecchi, now)
             self._scrivi("conto_ridotto", cr)
             # problema 65: l'ora vera dopo le chiusure (e l'attesa che le segue), nell'ora di Binance: le righe delle chiusure della
             # fase di prima hanno un'ora più bassa e restano fuori
@@ -877,17 +885,27 @@ class ContoVeroG1(demo.DemoG1):
         chiudere niente: lo stop resta −35% dal massimo vero più il versamento, e il ribilancio che segue apre con tutto. Se il saldo
         è tornato nella tolleranza, o non si legge, niente."""
         cr = st["conto_ridotto"]
+        r = st.get("redditi") or {}
         self._conto(c)
-        if self._saldo_usdt is None:
-            return st                                  # si riprova alla decisione dopo
+        if self._saldo_usdt is None or int(r.get("errori") or 0) > 0:
+            return st                                  # saldo o redditi non letti: si riprova alla decisione dopo (C293)
         base = float(cr["capitale"]) + self._redditi
-        versato = float(self._saldo_conto()) - base
         tolleranza = max(self.TOLLERANZA_SALDO_MINIMA, self.TOLLERANZA_SALDO * base)
+        sopra = float(self._saldo_conto()) - base
+        # revisione del 3 dicembre, C293: il versato sono i movimenti del conto non contati nel valore del bot (le righe TRANSFER e
+        # simili di `/fapi/v1/income`) non ancora aggiunti, al massimo quanto il saldo è sopra il valore del bot; così un reddito
+        # non ancora letto non diventa capitale (e poi un prelievo falso quando si legge)
+        versato = min(self._movimenti_da_aggiungere(r, cr), sopra)
+        if versato <= tolleranza:
+            if sopra <= tolleranza:                    # il saldo è tornato al valore del bot
+                st.pop("versamento", None)
+                st.pop("saldo_sopra", None)
+            print(f"[{self.NOME}] alla decisione nessun versamento da aggiungere (movimenti letti "
+                  f"{self._movimenti_da_aggiungere(r, cr):,.2f}, saldo sopra il valore del bot {sopra:,.2f})")
+            return st
         st.pop("versamento", None)
         st.pop("saldo_sopra", None)
-        if versato <= tolleranza:
-            print(f"[{self.NOME}] alla decisione il saldo vero è tornato al valore del bot: niente versamento")
-            return st
+        cr["movimenti_aggiunti"] = round(float(cr.get("movimenti_aggiunti") or 0.0) + versato, 8)
         cr["capitale"] = round(float(cr["capitale"]) + versato, 8)
         cr["saldo_usdt_letto"] = round(float(cr.get("saldo_usdt_letto") or 0.0) + versato, 8)
         cr["valore_vero_all_avvio"] = float(cr["valore_vero_all_avvio"]) + versato
@@ -901,6 +919,44 @@ class ContoVeroG1(demo.DemoG1):
               f"partenza e al massimo dello stop, senza chiudere niente")
         self.salva(st)
         return st
+
+    @staticmethod
+    def _movimenti_da_aggiungere(r: dict, cr: dict) -> float:
+        """I movimenti in USDT del conto non contati nel valore del bot (versamenti, prelievi, premi: `non_contati` dei redditi della
+        fase) meno quelli già aggiunti al capitale della fase."""
+        nc = r.get("non_contati") or {}
+        netto = sum(float(v) for k, v in nc.items() if str(k).endswith(" USDT"))
+        return netto - float(cr.get("movimenti_aggiunti") or 0.0)
+
+    def _prelevato(self, st: dict, cr: dict) -> float:
+        """Il prelevato della fase che finisce: dai movimenti letti (C293), al massimo quanto il saldo era sotto il valore del bot
+        quando il prelievo si è visto; senza movimenti letti (redditi in errore) quella differenza."""
+        pr = st.get("prelievo") or {}
+        stima = max(float(pr.get("valore_del_bot") or 0.0) - float(pr.get("saldo") or 0.0), 0.0)
+        r = st.get("redditi") or {}
+        netto = self._movimenti_da_aggiungere(r, cr)
+        if int(r.get("errori") or 0) == 0 and netto < 0:
+            return min(-netto, stima) if stima > 0 else -netto
+        return stima
+
+    def _porta_avanti_lo_stop(self, st: dict, cr: dict, vecchi: dict, now: float) -> None:
+        """Revisione del 3 dicembre 2026, C287: dopo un prelievo il massimo dello stop e il capitale di partenza (il pavimento del 65%)
+        restano quelli della fase di prima, ridotti nella proporzione del prelievo sul conto (capitale nuovo / capitale nuovo più il
+        prelevato): la distanza dallo stop in percentuale resta quella di prima, e un prelievo non sposta più lo stop in basso fino al
+        capitale nuovo. La serie del massimo resta la stessa."""
+        cap, prelevato = float(cr["capitale"]), float(vecchi["prelevato"])
+        quota = cap / (cap + prelevato) if cap + prelevato > 0 else 1.0
+        massimo = max(vecchi["massimo"] * quota, cap)
+        st["massimo"] = massimo
+        if vecchi.get("massimo_dal") is not None:
+            st["massimo_dal"] = vecchi["massimo_dal"]
+        self._scrivi("massimo", {"valore": round(massimo, 2), "dal": st.get("massimo_dal"), "ora": now})
+        self._massimo_scritto = massimo
+        st["capitale_iniziale"] = vecchi["capitale_iniziale"] * quota if vecchi["capitale_iniziale"] > 0 else cap
+        cr["prelievo_portato_avanti"] = {"prelevato": round(prelevato, 2), "quota": round(quota, 6), "massimo": round(massimo, 2),
+                                         "capitale_iniziale": round(float(st["capitale_iniziale"]), 2)}
+        print(f"[{self.NOME}] prelievo di {prelevato:,.2f} USDT: massimo dello stop {massimo:,.2f} e capitale di partenza "
+              f"{float(st['capitale_iniziale']):,.2f} portati avanti dalla fase di prima (× {quota:.4f})")
 
     # ---- il capitale della fase nuova dal saldo di Binance (28 novembre 2026), per `DemoG1.parti_da_zero` ----
     def _capitale_oltre_il_valore(self, voluto: float, vero_prima: float) -> bool:

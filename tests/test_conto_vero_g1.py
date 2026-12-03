@@ -252,6 +252,32 @@ def test_capitale_versamento_si_aggiunge_alla_decisione_senza_chiudere_e_sposta_
     assert float(st["massimo"]) >= massimo + 100.0                         # lo stop resta −35% dal massimo vero più il versato
 
 
+def test_capitale_il_versato_sono_i_movimenti_letti_non_un_reddito_non_ancora_letto(tmp_path, monkeypatch):
+    """Revisione del 3 dicembre 2026, C293: alla decisione il saldo è sopra il valore del bot di 120 (100 versati e 20 di un utile
+    realizzato 30 secondi prima, che il bot legge solo dopo un minuto): si aggiungono i 100 dei movimenti letti, non 120; l'utile entra
+    poi come reddito, senza diventare un prelievo falso."""
+    _attese(monkeypatch)
+    finto = T._Vero()
+    finto.equity, finto.posizioni_vive = "280", True
+    d, fb, finto = T._conto(tmp_path, monkeypatch, finto, capitale=None)
+    _primo_ribilancio(d, tmp_path, finto)
+    finto.equity = "380"
+    finto.entrate.append(T._riga("TRANSFER", 100.0, dopo_s=3750))
+    for k in range(3):
+        d.tick(T.DOPO + 3800 + 60 * k)
+    assert d.carica()["versamento"]["saldo"] == 380.0
+    T._decisione(tmp_path, T.GIORNO + 2)
+    finto.equity = "400"
+    finto.entrate.append(("REALIZED_PNL", int((G2 - 30) * 1000), 20.0, "USDT"))
+    d.tick(G2)
+    cr = fb.get_rtdb("/conto_vero/conto_ridotto")
+    assert cr["capitale"] == 380.0 and cr["movimenti_aggiunti"] == 100.0
+    for k in range(4):                                                     # l'utile si legge: nessun prelievo falso
+        d.tick(G2 + 120 + 60 * k)
+    st = d.carica()
+    assert not {"prelievo", "saldo_sotto", "versamento", "capitale_in_attesa"} & set(st)
+
+
 def test_capitale_con_il_file_un_saldo_piu_alto_non_e_un_versamento(tmp_path, monkeypatch):
     """Revisione del 3 dicembre, C286: con il file `ops/conto_vero_capitale` la fase è limitata da lui (qui 200 su un saldo di 280) e
     il saldo resta sempre sopra il valore del bot: non è un versamento, e una perdita non si ricarica dal resto del conto."""
