@@ -363,6 +363,10 @@ def serie_programma7() -> dict:
             f = p7 / cartella / f"settimane_{v}.csv.gz"
             if f.exists():
                 out[f"{n} {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("RB4h", "RB1g", "RT4h", "RT1g"):                        # 171: supporti e resistenze (idea del proprietario, 3 dicembre)
+        f = p7 / "risultati_centonona" / f"settimane_{v}.csv.gz"
+        if f.exists():
+            out[f"171 {v}"] = pd.read_csv(f, index_col=0)["netto"]
     f = p7 / "risultati_quarantottesima" / "settimane_SS.csv.gz"     # 110: il file mette la vendita del venerdi' g0 al lunedi'
     if f.exists():                                                    # g0 - 4; si chiude il venerdi' g0 + 7: settimana del lunedi' g0 + 3
         s = pd.read_csv(f, index_col=0)["netto"]

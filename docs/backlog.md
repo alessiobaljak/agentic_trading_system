@@ -1015,3 +1015,9 @@ scrivono con e senza le serie a incasso quasi fisso.
   `tipi_contratto.json` cambia in git ogni giorno per la sola data (Basso).
 * **Perché non subito**: cambi di regola dell'esame (decide il proprietario), scarichi grandi, prove nuove con le regole da scrivere,
   cambi strutturali del bot. Le altre correzioni dell'audit sono state fatte il 27 novembre (vedi il rapporto).
+* **3 dicembre 2026, prova 171** (`research/programma7/RISULTATI_CENTONONA.md`): `esecuzione.ore_di` ha righe orarie con i prezzi
+  vuoti per 41 monete (120 ore per SOL, XRP, LTC, TRX e altre: 26 febbraio 2022 per 72 ore, 1 aprile 2022 per 48; ICP 626 ore, GMT 48,
+  PUMP 7): la verifica le contava come presenti perché contava le righe. Da capire se sono buchi veri dell'archivio o un errore del
+  caricatore, e quali prove a ore li hanno sommati senza accorgersene (la 171 li ha trattati come barre che non esistono). Nella stessa
+  prova 79.308 barre da 4 ore e 13.200 da 1 giorno hanno il massimo uguale al minimo (prezzo fermo dopo la chiusura del contratto: FTT,
+  WAVES, OCEAN): non tolte perché le regole non lo dicevano.
