@@ -1383,3 +1383,7 @@ GitHub: ultime tre corse verdi; monitor e stato lanciati a mano; battito della m
 nuovo. G1: aspetta la risposta del proprietario (250 o 1.000 USDT); il ribilancio della mezzanotte si legge alle 04:17. Ricerca nuova: la
 prova 170 è in raccolta, nessuna altra prova pronta. GitHub: ultime corse verdi; monitor e stato lanciati a mano; battito della macchina
 alle 00:08. Niente di nuovo capito.
+**3 dicembre, 04:45 UTC, giro delle 04:17**: raccolta delle 04:18 (36 articoli nuovi, 25 fonti su 25). Fatti gravi: un «sì» (APE giù:
+l'attacco al ponte di ApeChain libera il 13,8% delle monete); voce 14: nessun «sì». Ribilancio della mezzanotte regolare: demo 6 ordini,
+0 rifiutati, registro senza errori; dal 9 novembre demo +5,28%, paper G1 +4,06% (`ops/results/0799`). Controlli in avanti, GitHub, monitor
+e stato: sotto. G1: aspetta la risposta del proprietario (250 o 1.000 USDT). Niente di nuovo capito.
