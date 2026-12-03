@@ -228,3 +228,10 @@ file delle prove; la riga nel registro la scrive la sessione principale.
   manca: il corto sembrerebbe migliore), e dentro G1 sarebbe un filtro su una strategia in corso (vietato dal 21 novembre). Non aggiunge niente a G1.
   Altre scartate: l'elenco Alpha come previsione delle quotazioni nuove (dati solo di oggi, 2-3 perpetui al mese, 164 e 165), i dati di liquidità e di
   possessori dell'elenco (solo istantanea, nessuno storico); i margini e le leve del exchangeInfo (nessuno storico, si può solo raccogliere in avanti).
+
+- 3 dicembre 2026 (idea del proprietario: «supporti e resistenze come un vero trader»): **una prova, regole scritte: SR**
+  (`research/idee/bozze_2026-12-03/SR.md (spostata in `research/programma7/CENTONONA.md`, prova 171)`), da manuale per scelta del proprietario. Controllato con `--cerca supporto/resistenza` e il
+  registro: già fatti indicatori e candele a 1-5 minuti (108, 111), griglia (109), numeri tondi su BTC ed ETH (136), 17 strategie di
+  TradingView a valori di serie (46), tendenza, rottura a 20 barre e RSI su 10 monete (149), rottura del massimo di 60 giorni (programma 5).
+  Nuovo: zone da massimi e minimi locali con almeno 3 tocchi, stop e uscita sul livello, 30 monete mese per mese, 4 ore e 1 giorno.
+  4 varianti (rimbalzo e rottura confermata × 4 ore e 1 giorno), parametri fissi, controllo a entrate casuali che non conta. Probabilità circa 3%.
