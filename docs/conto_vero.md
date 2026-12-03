@@ -3,10 +3,17 @@
 Il proprietario, 8 novembre 2026: «procedi anche con il setup del trade live e nel caso dimmi cosa devo fare io su firebase o altri
 spazi che non puoi fare tu, se puoi fare tu procedi». Il piano viene da `docs/backlog.md`, voce P26 e le sue aggiunte. **Preparare
 non è accendere**: il codice del conto vero nasce spento e si accende solo con la richiesta esplicita, ripetuta e consapevole del
-proprietario (la regola di `DRY_RUN` in `CLAUDE.md`). Strategia: G1 (di nuovo dal 28 novembre 2026; dal 25 al 28 novembre F5),
-partenza da conto vuoto alla mezzanotte UTC, eventi spenti. Capitale (28 novembre 2026, il proprietario: «il sistema deve leggere il
-valore in Binance future»): il saldo USDT del portafoglio dei future letto da Binance a ogni fase nuova (circa 250 USDT), al massimo
-300 USDT, il tetto nel codice; il file `ops/conto_vero_capitale` non serve più (se c'è, è solo un limite più basso facoltativo).
+proprietario (la regola di `DRY_RUN` in `CLAUDE.md`). Strategia: **F5** (di nuovo dal 3 dicembre 2026; dal 28 novembre al 3 dicembre
+G1, dal 25 al 28 novembre F5), partenza da conto vuoto al lunedì a mezzanotte UTC, eventi spenti. Capitale (28 novembre 2026, il
+proprietario: «il sistema deve leggere il valore in Binance future»): il saldo USDT del portafoglio dei future letto da Binance a ogni
+fase nuova, al massimo **1.000 USDT** (3 dicembre 2026, il proprietario: «partiremo con 1k live»; prima 300), il tetto nel codice; il
+file `ops/conto_vero_capitale` non serve più (se c'è, è solo un limite più basso facoltativo).
+
+**3 dicembre 2026** (decisione del proprietario, `docs/decisioni_del_proprietario.md`): «F5 performò sempre meglio di G1 per cui nel caso
+in live andremo con quella e partiremo con 1k live». Il codice esegue F5 con il tetto di 1.000 USDT e gira subito dopo il paper di F5;
+il demo resta su G1. Con 1.000 USDT la revisione di F5 come la esegue il bot (`audits/reports/2026-11-27-F5_CONTO_VERO.md`) dà Sharpe
+1,93 / 1,80 / 1,69 e nel 2026 +25% / +22% / +18% secondo quanto il limite deve essere superato (PASS tecnico per quella taglia); a 280 USDT
+F5 non reggeva per i minimi di Binance. Il demo non esegue F5: la parità fra paper e conto con ordini veri per F5 non è misurata.
 
 **28 novembre 2026** (decisione del proprietario, `docs/decisioni_del_proprietario.md`): dopo il passaggio a F5 del 25 novembre, il
 conto vero **torna a G1**, con **250 USDT**. In corso: il codice (G1 al posto di F5, le chiusure sotto il minimo con «solo riduzione», i
@@ -146,3 +153,8 @@ La sessione non può: niente accesso a Binance, a Firebase e alla macchina.
   F5, Alto 2), i problemi 211, 213, 219 e 220 delle revisioni del 27 novembre e i testi «F5» rimasti (183); il giro del conto vero
   subito dopo il paper di G1 (`bot/main.py`). Spento; `DRY_RUN` vero. Restano per l'accensione i punti già scritti qui sopra e nel
   backlog (P36), la revisione di G1 a 250 USDT come la esegue il bot (backtest-auditor), gate2-reconciler e l'allocatore.
+* 3 dicembre 2026: **il conto vero torna a F5, con 1.000 USDT** (decisione del proprietario, sopra). `bot/portafoglio/conto_vero.py`:
+  `STRATEGIA = "F5"`, il file del paper di F5, la decisione vecchia al massimo 8 giorni e 2 ore, `CAPITALE_MASSIMO = 1000`
+  (`VALORE_MASSIMO_PER_ORDINI` 2.000); `bot/main.py`: il conto vero gira subito dopo il paper di F5, prima del paper di G1 e del demo.
+  Spento; `DRY_RUN` vero; il bot carica questo codice al riavvio, con l'ok del proprietario. I punti 51-63 qui sopra che dicono G1 e 300
+  valgono con F5 e 1.000.

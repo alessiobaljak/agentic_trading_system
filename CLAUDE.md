@@ -73,6 +73,9 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
 * **28 novembre**: «se mi dici che con 250USD è meglio G1 procedi»: il conto vero (spento) torna a **G1** al posto di F5, capitale
   il saldo vero dei future di Binance (circa 250 USDT, letto dal bot, sotto un tetto di sicurezza); prima dell'accensione le revisioni
   e la sua richiesta esplicita.
+* **3 dicembre**: «F5 performò sempre meglio di G1 per cui nel caso in live andremo con quella e partiremo con 1k live»: il conto vero
+  (spento) torna a **F5**, tetto **1.000 USDT** (il saldo letto da Binance); il demo resta su G1. «sono sorpreso che non hai mai riprovato
+  con indicatori, supporti residenze come un vero trader»: i supporti e le resistenze diventano la prova 171.
 
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e

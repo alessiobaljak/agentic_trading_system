@@ -1,9 +1,9 @@
 """Il conto vero con una strategia decisa il lunedì (F5): il ciclo del lunedì, l'età della decisione, il file letto e il passaggio dal
 vero PaperF5 al conto vero. Dalle prove di live-path-reviewer del 25 novembre (`reviews/reports/2026-11-25-conto-vero-F5.md`).
 
-Dal 28 novembre 2026 il conto vero esegue di nuovo G1 (decisione del proprietario, `docs/decisioni_del_proprietario.md`): questi test
-restano come prova che il codice è generico, con una sottoclasse che ha la strategia, il file e l'età della decisione di F5 com'erano
-dal 25 al 28 novembre (`_ContoVeroF5`). Se un giorno il conto vero tornasse a F5, bastano quei tre valori (e i test di guardia)."""
+Dal 28 novembre al 3 dicembre 2026 il conto vero eseguiva G1; dal 3 dicembre esegue di nuovo F5 (decisione del proprietario,
+`docs/decisioni_del_proprietario.md`): la sottoclasse `_ContoVeroF5` ha gli stessi valori del codice di serie, e i test di G1 la provano
+con una sottoclasse loro (`tests/test_conto_vero_g1.py`)."""
 from __future__ import annotations
 
 import tests.conftest  # noqa: F401  (stesso isolamento della suite: prima di ogni import di bot)
@@ -177,13 +177,13 @@ def test_p5_blocco_sopra_il_lunedi_salta_la_settimana(tmp_path, monkeypatch):
     assert len(_limiti(finto)) == n + 2
 
 
-# ---- P6: di serie il conto vero legge G1 (28 novembre 2026), come il demo; il log d'avvio dice la strategia ----
+# ---- P6: di serie il conto vero legge F5 (di nuovo dal 3 dicembre 2026), il demo G1; il log d'avvio dice la strategia ----
 def test_p6_file_di_serie(tmp_path, monkeypatch):
-    assert _ORIGINALE(T._Fb(), verifica_codice=lambda: None).file_g1 == cv.FILE_STRATEGIA == dm.FILE_G1
-    assert cv.FILE_STRATEGIA == f5.PaperG1.FILE_DI_SERIE and cv.FILE_STRATEGIA.name == "paper_g1.json"   # il file che scrive PaperG1
-    assert dm.DemoG1(T._Fb()).file_g1.name == "paper_g1.json"
-    assert FILE_F5.name == "paper_f5.json" and FILE_F5 != cv.FILE_STRATEGIA
-    assert dm.DemoG1.STRATEGIA == "G1" and _ORIGINALE.STRATEGIA == "G1" and _ORIGINALE.ETA_MASSIMA_DECISIONE_S == 26 * 3600
+    assert _ORIGINALE(T._Fb(), verifica_codice=lambda: None).file_g1 == cv.FILE_STRATEGIA == FILE_F5
+    assert cv.FILE_STRATEGIA.name == "paper_f5.json" and cv.FILE_STRATEGIA != dm.FILE_G1   # il file che scrive PaperF5
+    assert dm.DemoG1(T._Fb()).file_g1.name == "paper_g1.json" and dm.FILE_G1 == f5.PaperG1.FILE_DI_SERIE
+    assert dm.DemoG1.STRATEGIA == "G1" and _ORIGINALE.STRATEGIA == "F5"
+    assert _ORIGINALE.ETA_MASSIMA_DECISIONE_S == _ContoVeroF5.ETA_MASSIMA_DECISIONE_S == 8 * 86400 + 2 * 3600
     d, fb, finto = _conto_f5(tmp_path, monkeypatch)
     d.tick(_giorno(M0 + 2, 12))
     avvio = fb.get_rtdb("/conto_vero/avvio")

@@ -871,7 +871,7 @@ scrivono con e senza le serie a incasso quasi fisso.
   circa −0,03. La decisione sul metodo resta al proprietario. Esame-7 non fatto: le quattro serie vecchie restano nel mazzo (effetto al
   massimo 0,0003). Tabella: `research/programma6/ESAME_NUMERI_2026-11-27.md`.
 
-### P36. Prima di accendere il conto vero (su F5 dal 25 novembre, di nuovo su G1 a 250 USDT dal 28 novembre) — trovata il 25 novembre 2026 (revisioni `reviews/reports/2026-11-25-conto-vero-F5*.md`)
+### P36. Prima di accendere il conto vero (su F5 dal 25 novembre, su G1 a 250 USDT dal 28 novembre, di nuovo su F5 a 1.000 USDT dal 3 dicembre) — trovata il 25 novembre 2026 (revisioni `reviews/reports/2026-11-25-conto-vero-F5*.md`)
 * **Cosa**: il conto vero esegue F5 (commit del 25 novembre, approvato per il commit, spento). Prima dell'approvazione per l'accensione:
   il 183 (testi «G1» rimasti: allarmi dei pesi `demo_binance.py:139` e `:934`, tre righe del log, il titolo in `scripts/state_snapshot.py`,
   il piano `docs/conto_vero.md`, `/conto_vero/versione` senza la strategia); il 180 (pesi fermi 7 giorni, limiti controllati solo il lunedì:
@@ -912,6 +912,15 @@ scrivono con e senza le serie a incasso quasi fisso.
   della decisione (la fase nuova del prelievo parte con il saldo che resta e il pavimento si rifà su quello); i punti 180 e 181 erano
   di F5 (pesi fermi 7 giorni, blocco sopra il lunedì) e con G1 contano meno, da richiudere nella revisione.
 
+* **3 dicembre 2026, di nuovo F5 con un tetto di 1.000 USDT** (decisione del proprietario; revisione
+  `reviews/reports/2026-12-03-conto-vero-F5-1000.md`: APPROVE per il commit, REQUEST CHANGES per l'accensione). Da fare prima di accendere:
+  C281 (le lettere sì o no di `docs/conto_vero.md` parlano ancora di G1, 300, 600, 26 ore); C283 (dopo un prelievo lo stop guarda il
+  valore del bot fino al lunedì: 600 prelevati e 300 di perdita lasciano 100 veri, il bot ne vede 700); C285 (nessun capitale minimo:
+  con circa 250 USDT il bot eseguirebbe F5 alla taglia bocciata dalla revisione delle prove); 180, 181 e 182 riaperti (pesi fermi fino a
+  7 giorni, una moneta fino al 44,8%, la settimana saltata); C282 e C284 (testi rimasti e un test del prelievo con il ciclo del lunedì);
+  la revisione delle prove di F5 a 1.000 con le chiusure «solo riduzione» e il capitale dal saldo (backtest-auditor); il margine di
+  mantenimento delle monete di F5 a 2.000 USDT di posizioni; F5 non è mai passata da un conto demo. Consiglio del revisore: un test che
+  leghi i testi della dashboard a `STRATEGIA` e `CAPITALE_MASSIMO` (terza volta che restano indietro).
 ### P37. Dall'audit del sistema del 26 novembre: le cose trovate e non fatte subito — trovata il 26-27 novembre 2026 (`audits/reports/2026-11-26-AUDIT_SISTEMA.md`)
 * **Per il proprietario (cambiano l'esame, decide lui)**: (a) la dispersione V dell'asticella toglie solo le prove perdenti (t sotto −3)
   e tiene le vincenti: ogni strategia buona trovata alza l'asticella di tutte; con la regola simmetrica la soglia delle prove nuove su 300

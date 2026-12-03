@@ -7,7 +7,7 @@ import { oraItaliana, pct, soldi, type DatiContoVero, type StatoRamo } from '../
 import { Info } from '../comuni/Info';
 
 /**
- * La scheda «G1 sul conto vero», la parte del proprietario (12 novembre 2026, «ok pulsante in dashboard»): la versione del codice
+ * La scheda «F5 sul conto vero» (G1 dal 28 novembre al 3 dicembre 2026), la parte del proprietario (12 novembre 2026, «ok pulsante in dashboard»): la versione del codice
  * in esecuzione, quella approvata, se coincidono, e tre comandi che fra gli utenti può scrivere solo lui, con il suo accesso a
  * Firebase (la chiave di amministratore di Firebase ignora le regole: nessun codice del repository scrive questi comandi, lo
  * controlla un test di tests/test_conto_vero.py; revisione del 12 novembre 2026, 54 parte ii) (le regole:
@@ -179,7 +179,7 @@ export default function ComandiContoVero({ stato, spento, dati }: {
             {confermato ? (
               <p className="cr-riga cr-esito attesa">
                 <span aria-hidden="true">…</span> Riparti confermato: il bot lo esegue entro un minuto, se il conto è vuoto e sopra il
-                65% del capitale; poi riapre alla prossima decisione di G1 (la mezzanotte UTC).
+                65% del capitale; poi riapre alla prossima decisione di F5 (il lunedì a mezzanotte UTC).
               </p>
             ) : !richiesto ? (
               <button className="btn" disabled={spento || !codice}
@@ -190,7 +190,7 @@ export default function ComandiContoVero({ stato, spento, dati }: {
               <div className="cr-conferma" role="alertdialog" aria-label="conferma riparti del conto vero">
                 <p className="cr-riga" style={{ margin: 0 }}>
                   Passo 2 di 2. Confermi? Il conto vero fermo dal {oraItaliana(fermo.ora)} riparte e <b>riapre le posizioni con soldi
-                  veri</b> alla prossima decisione di G1 (la mezzanotte UTC, verso le 00:10).
+                  veri</b> alla prossima decisione di F5 (il lunedì a mezzanotte UTC, verso le 00:10).
                 </p>
                 <div className="cr-pulsanti">
                   <button className="btn" onClick={() => scrivi(

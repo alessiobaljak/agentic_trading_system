@@ -300,24 +300,25 @@ def _bot_run(monkeypatch, fermo, posizioni: dict | None = None, valori: dict | N
 
 def test_l_ordine_dei_giri_ogni_conto_subito_dopo_il_suo_paper(monkeypatch):
     """ordini-7: ogni conto subito dopo il paper che esegue (il demo aspettava G11 e G1 neutra, 9-14 minuti a mezzanotte). Dal 28
-    novembre 2026 il conto vero esegue di nuovo G1: subito dopo il paper di G1, prima del demo (dal 25 al 28 era dopo il paper di F5)."""
+    novembre al 3 dicembre 2026 il conto vero eseguiva G1 (dopo il paper di G1); dal 3 dicembre esegue di nuovo F5: subito dopo il
+    paper di F5, prima del paper di G1 e del demo (come dal 25 al 28 novembre)."""
     b = _bot_run(monkeypatch, fermo=True)
     TradingBot.run(b, max_iterations=1, sleep_s=0)
-    assert b.ordine == ["paper_f5", "paper_g1", "conto_vero", "demo_g1", "paper_g11", "paper_g1n", "paper_eventi"]
+    assert b.ordine == ["paper_f5", "conto_vero", "paper_g1", "demo_g1", "paper_g11", "paper_g1n", "paper_eventi"]
     b = _bot_run(monkeypatch, fermo=False)            # lo stesso ordine con il vecchio sistema acceso
     TradingBot.run(b, max_iterations=1, sleep_s=0)
-    assert b.ordine == ["paper_f5", "paper_g1", "conto_vero", "demo_g1", "paper_g11", "paper_g1n", "paper_eventi"]
+    assert b.ordine == ["paper_f5", "conto_vero", "paper_g1", "demo_g1", "paper_g11", "paper_g1n", "paper_eventi"]
 
 
 def test_ogni_conto_legge_solo_la_decisione_del_paper_che_lo_precede():
-    """Il conto vero esegue G1 (dal 28 novembre 2026: il file che il paper di G1 scrive, lo stesso del demo; niente eventi), il demo
-    esegue G1: nessuno dei due legge un file di F5, di G11, di G1 neutra o degli eventi del giro in corso."""
+    """Il conto vero esegue F5 (dal 3 dicembre 2026: il file che il paper di F5 scrive; niente eventi), il demo esegue G1 (il file
+    del paper di G1): nessuno dei due legge un file di G11, di G1 neutra o degli eventi del giro in corso, né quello dell'altro."""
     from bot.portafoglio import conto_vero, demo_binance
     from bot.portafoglio.f5 import PaperF5, PaperG1, PaperG11, PaperG1N
-    assert conto_vero.FILE_STRATEGIA == PaperG1.FILE_DI_SERIE and conto_vero.STRATEGIA == "G1"
-    assert demo_binance.FILE_G1 == PaperG1.FILE_DI_SERIE
+    assert conto_vero.FILE_STRATEGIA == PaperF5.FILE_DI_SERIE and conto_vero.STRATEGIA == "F5"
+    assert demo_binance.FILE_G1 == PaperG1.FILE_DI_SERIE and conto_vero.FILE_STRATEGIA != demo_binance.FILE_G1
     assert conto_vero.ContoVeroG1.eventi_accesi(None) is False and conto_vero.ContoVeroG1.eventi_aperti(None) == {}
-    for altro in (PaperF5.FILE_DI_SERIE, PaperG11.FILE_DI_SERIE, PaperG1N.FILE_DI_SERIE):
+    for altro in (PaperG11.FILE_DI_SERIE, PaperG1N.FILE_DI_SERIE):
         assert altro not in (conto_vero.FILE_STRATEGIA, demo_binance.FILE_G1)
 
 

@@ -63,8 +63,8 @@ export default function SchedaStrategia({ def, dati, adesso, demo, contoVero }: 
             {!d.arrivato ? 'lettura in corso…' : motivo || 'non ha ancora scritto niente su Firebase (nessun ordine, nessuna richiesta a Binance).'}
           </span>
           <span>
-            Parte solo se lo chiedi tu, in modo esplicito: servono l&apos;interruttore, DRY_RUN spento, il codice approvato e un
-            capitale fino a 300 USDT. Niente eventi.
+            Parte solo se lo chiedi tu, in modo esplicito: servono l&apos;interruttore, DRY_RUN spento, il codice approvato e il
+            saldo USDT dei future letto da Binance, al massimo 1.000 USDT. Esegue F5. Niente eventi.
           </span>
           {d.stato?.aggiornato && <span>Ultimo controllo {durataFa(adesso, d.stato.aggiornato)}.</span>}
         </div>

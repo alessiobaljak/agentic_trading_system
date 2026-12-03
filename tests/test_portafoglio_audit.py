@@ -365,7 +365,7 @@ def test_ordini_4_e_5_il_conto_vero_non_salta_e_l_allarme_conta_le_decisioni(tmp
     al = fb.get_rtdb("/conto_vero/allarmi/ordini_rifiutati")
     assert al["decisione"] == "2026-10-26" and "2 decisioni di fila" in al["testo"] and "si salta" not in al["testo"]
     mandati = _di(avvisi, "ordini rifiutati")
-    assert len(mandati) == 1 and mandati[0].startswith("<b>CONTO VERO di Binance (G1)</b>")
+    assert len(mandati) == 1 and mandati[0].startswith("<b>CONTO VERO di Binance (F5)</b>")   # la strategia di serie dal 3 dicembre 2026
 
 
 # ---------------------------------------------------------------------------------------------------------------------------------
@@ -463,7 +463,7 @@ def test_salute_6_il_conto_vero_manda_i_suoi_allarmi_al_telefono(tmp_path, monke
     d.tick(T.MEZZOGIORNO)
     d.tick(T.MEZZOGIORNO + 60)
     vietati = _di(avvisi, "ordini vietati")
-    assert len(vietati) == 1 and vietati[0].startswith("<b>CONTO VERO di Binance (G1)</b>")
+    assert len(vietati) == 1 and vietati[0].startswith("<b>CONTO VERO di Binance (F5)</b>")   # la strategia di serie dal 3 dicembre 2026
     assert fb.get_rtdb("/conto_vero/allarmi/ordini_vietati")["telefono"] == T.MEZZOGIORNO
 
 

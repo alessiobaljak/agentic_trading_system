@@ -21,6 +21,7 @@ import requests
 from bot.core.firebase_client import _InMemoryStore
 from bot.portafoglio import conto_vero as cv
 from bot.portafoglio import demo_binance as dm
+from bot.portafoglio import f5
 from tests.test_demo_binance import _Demo, _Risposta, _post
 
 RADICE = Path(__file__).resolve().parents[1]
@@ -170,15 +171,15 @@ def test_i_limiti_del_conto_vero_sono_fissati():
     """Il test di guardia dei limiti (fase 2, punto 6): cambiarne uno fa fallire questo test, e il cambio va spiegato al
     proprietario e fatto approvare (con una versione nuova approvata da lui). La classe usa questi, non quelli del demo."""
     assert cv.LEVA == 5
-    assert cv.CAPITALE_MASSIMO == 300.0
-    assert cv.VALORE_MASSIMO_PER_ORDINI == 600.0
+    assert cv.CAPITALE_MASSIMO == 1000.0                             # il proprietario, 3 dicembre 2026: «partiremo con 1k live»
+    assert cv.VALORE_MASSIMO_PER_ORDINI == 2000.0
     assert cv.STOP_CONTO == 0.35
     assert cv.PAVIMENTO_RIPARTI == 0.65
     assert cv.SOMMA_PESI_MASSIMA == 2.0
     assert cv.PESO_MASSIMO_MONETA == 0.60
-    assert cv.ETA_MASSIMA_DECISIONE_S == 26 * 3600                  # G1, decisa ogni giorno (di nuovo dal 28 novembre 2026)
-    assert cv.STRATEGIA == "G1" and cv.FILE_STRATEGIA == dm.FILE_G1 and cv.FILE_STRATEGIA.name == "paper_g1.json"
-    assert cv.ContoVeroG1.STRATEGIA == "G1" and cv.ContoVeroG1.QUANDO_DECIDE == cv.QUANDO_DECIDE
+    assert cv.ETA_MASSIMA_DECISIONE_S == 8 * 86400 + 2 * 3600      # F5, decisa il lunedì (di nuovo dal 3 dicembre 2026)
+    assert cv.STRATEGIA == "F5" and cv.FILE_STRATEGIA == f5.FILE_STATO and cv.FILE_STRATEGIA.name == "paper_f5.json"
+    assert cv.ContoVeroG1.STRATEGIA == "F5" and cv.ContoVeroG1.QUANDO_DECIDE == cv.QUANDO_DECIDE      # 3 dicembre 2026
     assert (cv.TOLLERANZA_SALDO, cv.TOLLERANZA_SALDO_MINIMA, cv.LETTURE_SALDO_SOTTO) == (0.005, 1.0, 3)          # problema 64
     assert (cv.RITARDO_REDDITI_S, cv.SOVRAPPOSIZIONE_REDDITI_S, cv.ERRORI_REDDITI_PRIMA_DELL_ALLARME) == (60, 900, 3)
     assert cv.PERCORSI_DEGLI_ORDINI == ("bot/portafoglio", "bot/execution", "bot/risk", "bot/config.py", "bot/main.py")
@@ -384,18 +385,19 @@ def test_codice_non_approvato_all_avvio_serve_un_riavvio(tmp_path, monkeypatch):
     assert "serve un riavvio" in fb.get_rtdb("/conto_vero/allarmi/ordini_vietati")["testo"]
 
 
-@pytest.mark.parametrize("capitale,saldo,atteso", [("300", "10000", 300.0), ("280", "280", 280.0),
-                                                   ("301", "10000", "fuori dai limiti"), ("1e3", "10000", "fuori dai limiti"),
+@pytest.mark.parametrize("capitale,saldo,atteso", [("300", "10000", 300.0), ("280", "280", 280.0), ("1e3", "10000", 1000.0),
+                                                   ("1001", "10000", "fuori dai limiti"), ("1e4", "10000", "fuori dai limiti"),
                                                    ("0", "10000", "fuori dai limiti"), ("-5", "10000", "fuori dai limiti"),
                                                    ("abc", "10000", "non numerico"), ("280", "200", 200.0)])
-def test_capitale_oltre_300_o_oltre_il_saldo_rifiutato(tmp_path, monkeypatch, capitale, saldo, atteso):
-    """Il file del capitale dal 28 novembre 2026 è solo un limite più basso facoltativo: un numero che non vale (oltre 300, zero,
+def test_capitale_oltre_il_tetto_o_oltre_il_saldo_rifiutato(tmp_path, monkeypatch, capitale, saldo, atteso):
+    """Il file del capitale dal 28 novembre 2026 è solo un limite più basso facoltativo: un numero che non vale (oltre il tetto di
+    1.000 dal 3 dicembre 2026, prima 300; zero,
     negativo, non numerico) ferma gli ordini; un numero sopra il saldo vale il saldo (prima: rifiutato)."""
     finto = _Vero()
     finto.equity = saldo
     d, fb, finto = _conto(tmp_path, monkeypatch, finto, capitale=capitale)
     _fino_alla_decisione_dopo(d, tmp_path)
-    if not isinstance(atteso, str):                    # fino a 300: gli ordini partono, con il più basso fra saldo e file
+    if not isinstance(atteso, str):                    # fino al tetto: gli ordini partono, con il più basso fra saldo e file
         assert {q["symbol"] for q in _aperture(finto)} == {"AUSDT", "BUSDT"}
         assert fb.get_rtdb("/conto_vero/conto_ridotto")["capitale"] == atteso
         return
@@ -440,7 +442,9 @@ def test_un_prelievo_non_fa_scattare_lo_stop_ma_ferma_gli_ordini_nuovi(tmp_path,
     assert "sotto il valore del bot" in fb.get_rtdb("/conto_vero/allarmi/ordini_vietati")["testo"]
 
 
-def test_i_redditi_del_conto_fanno_il_valore_e_oltre_600_niente_ordini(tmp_path, monkeypatch):
+def test_i_redditi_del_conto_fanno_il_valore_e_oltre_il_doppio_del_tetto_niente_ordini(tmp_path, monkeypatch):
+    """Il valore del conto sono i redditi veri (il premio non conta); oltre due volte il tetto (2.000 dal 3 dicembre 2026, prima
+    600) niente ordini nuovi."""
     finto = _Vero()
     finto.equity = "280"
     d, fb, finto = _conto(tmp_path, monkeypatch, finto)
@@ -452,13 +456,13 @@ def test_i_redditi_del_conto_fanno_il_valore_e_oltre_600_niente_ordini(tmp_path,
     d.tick((GIORNO + 2) * 86400.0 + 400)
     assert fb.get_rtdb("/conto_vero/stato")["equity"] == 231.5      # 280 − 50 + 2 − 0,5; il premio non conta
     assert {q["symbol"]: q["quantity"] for q in _post(finto)[n:] if q["type"] == "LIMIT"} == {"AUSDT": "1.157", "BUSDT": "2.314"}
-    finto.entrate.append(_riga("REALIZED_PNL", 400.0, dopo_s=86400 + 3600))
-    finto.equity = "636.5"
+    finto.entrate.append(_riga("REALIZED_PNL", 1800.0, dopo_s=86400 + 3600))
+    finto.equity = "2036.5"
     m = len(_post(finto))
     _decisione(tmp_path, GIORNO + 3)
     d.tick((GIORNO + 3) * 86400.0 + 400)
     assert not [q for q in _post(finto)[m:] if q["type"] == "LIMIT"]
-    assert "oltre 600" in fb.get_rtdb("/conto_vero/allarmi/ordini_vietati")["testo"]
+    assert "oltre 2000" in fb.get_rtdb("/conto_vero/allarmi/ordini_vietati")["testo"]
 
 
 class _VeroFiltri(_Vero):
@@ -495,12 +499,12 @@ def test_filtri_dal_vero_exchange_info_riletti_ogni_giorno(tmp_path, monkeypatch
 
 def test_ribilancio_senza_capitale_fissato_o_con_eventi_rifiutato(tmp_path, monkeypatch):
     """La seconda difesa dopo le condizioni: il ribilancio del conto vero non parte senza un capitale fissato fino a 300 USDT
-    (il demo senza capitale lavora sul conto intero) e non tocca mai le operazioni a eventi."""
+    (il demo senza capitale lavora sul conto intero; il tetto è 1.000 dal 3 dicembre 2026) e non tocca mai le operazioni a eventi."""
     d, _, finto = _conto(tmp_path, monkeypatch)
     c = d.cliente()
     c.blocco = None
     pesi = {"AUSDT": 0.5, "BUSDT": -0.5}
-    for st in ({}, {"conto_ridotto": {"capitale": 1000.0}}):
+    for st in ({}, {"conto_ridotto": {"capitale": 1000.01}}):
         with pytest.raises(RuntimeError, match="capitale fissato"):
             d.ribilancia(c, st, pesi, GIORNO, MEZZOGIORNO)
     with pytest.raises(RuntimeError, match="eventi"):

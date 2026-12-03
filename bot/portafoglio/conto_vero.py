@@ -1,4 +1,5 @@
-"""G1 sul conto vero di Binance (future USDⓈ-M): ordini veri con soldi veri. **Nasce spento.**
+"""La strategia sul conto vero di Binance (future USDⓈ-M; F5 dal 3 dicembre 2026, `STRATEGIA` sotto): ordini veri con soldi veri.
+**Nasce spento.**
 
 Il proprietario, 8 novembre 2026: «procedi anche con il setup del trade live». Il piano è `docs/conto_vero.md` (fase 2) con
 `docs/backlog.md`, P26. **Preparare non è accendere**: questo codice manda ordini solo dopo la richiesta esplicita, ripetuta e
@@ -138,21 +139,22 @@ ERRORI_REDDITI_PRIMA_DELL_ALLARME = 3  # letture dei redditi fallite di fila pri
 
 # ---- i limiti del conto vero: ognuno ha il suo test di guardia in tests/test_conto_vero.py ----
 LEVA = 5                               # come il demo e la ricerca (prova 56): i due lati insieme fanno il 200% del capitale
-CAPITALE_MASSIMO = 300.0               # USDT: il tetto del capitale. Il capitale è il saldo USDT letto da Binance (28 novembre 2026, il
-                                       # proprietario ne ha circa 250), al massimo questo; sopra, il bot lavora con il tetto
+CAPITALE_MASSIMO = 1000.0              # USDT: il tetto del capitale. Il capitale è il saldo USDT letto da Binance (28 novembre 2026), al
+                                       # massimo questo; sopra, il bot lavora con il tetto. 3 dicembre 2026, il proprietario: «partiremo con
+                                       # 1k live» (prima 300, per circa 250 USDT)
 VALORE_MASSIMO_PER_ORDINI = 2 * CAPITALE_MASSIMO   # oltre (con i guadagni), niente ordini nuovi: serve un capitale nuovo
 STOP_CONTO = 0.35                      # il proprietario, 1° novembre 2026: chiude tutto a −35% dal massimo del conto
 PAVIMENTO_RIPARTI = 0.65               # lo stop scatta anche sotto il 65% del capitale di partenza; «riparti» non riaccende lì sotto
 SOMMA_PESI_MASSIMA = 2.0               # G1 ha i due lati da 1 ciascuno; niente eventi qui (revisione con le skill: «non oltre il 200%»)
 PESO_MASSIMO_MONETA = 0.60             # il peso più alto di G1 sul passato è il 47,8% (BLZ, 5 febbraio 2024, docs/backlog.md)
-# 28 novembre 2026, il proprietario: «se mi dici che con 250USD è meglio G1 procedi» (`docs/decisioni_del_proprietario.md`): il conto
-# vero torna a G1 (annulla la scelta di F5 del 25 novembre) e legge lo stato del paper di G1, lo stesso file del demo. Il codice resta
-# generico: la strategia, il suo file e l'età massima della decisione sono questi tre (i test di F5 lo provano con una sottoclasse,
-# `tests/test_conto_vero_f5.py`).
-STRATEGIA = "G1"
-FILE_STRATEGIA = demo.FILE_G1                     # data/paper_g1.json, scritto da `f5.PaperG1`
-ETA_MASSIMA_DECISIONE_S = 26 * 3600    # G1 decide ogni giorno alle 00:05 UTC; una decisione più vecchia non si esegue
-QUANDO_DECIDE = "la mezzanotte UTC, alle 00:05"   # nel log dell'accensione
+# 3 dicembre 2026, il proprietario: «F5 performò sempre meglio di G1 per cui nel caso in live andremo con quella e partiremo con 1k live»
+# (`docs/decisioni_del_proprietario.md`): il conto vero torna a F5 (come dal 25 al 28 novembre; G1 dal 28 novembre al 3 dicembre) e
+# legge lo stato del paper di F5; il demo resta su G1. Il codice resta generico: la strategia, il suo file e l'età massima della
+# decisione sono questi quattro (i test di G1 lo provano con una sottoclasse, `tests/test_conto_vero_g1.py`).
+STRATEGIA = "F5"
+FILE_STRATEGIA = RADICE / "data" / "paper_f5.json"   # scritto da `f5.PaperF5` il lunedì
+ETA_MASSIMA_DECISIONE_S = 8 * 86400 + 2 * 3600   # F5 decide il lunedì alle 00:05 UTC; oltre 8 giorni e 2 ore il paper si è fermato
+QUANDO_DECIDE = "il lunedì a mezzanotte UTC, alle 00:05"   # nel log dell'accensione
 # problema 64: «saldo vero sotto il valore del bot» (un prelievo) ferma gli ordini nuovi solo oltre lo 0,5% del valore (almeno 1 USDT)
 # e in 3 letture di fila a un minuto l'una dall'altra. Con 280 USDT la tolleranza è 1,40: un giro di funding di G1 (40 monete, 560
 # USDT lordi, 0,01%) muove 0,06 USDT, le commissioni di un ribilancio intero (circa 150 USDT a 0,05%) 0,08; un utile o una perdita
@@ -355,7 +357,7 @@ class ContoVeroG1(demo.DemoG1):
     FILE_COMANDI_DI_SERIE = (FILE_CHIUDI,)
     LEVA, STOP_CONTO, PAVIMENTO_RIPARTI, CAPITALE_MASSIMO = LEVA, STOP_CONTO, PAVIMENTO_RIPARTI, CAPITALE_MASSIMO
     SOMMA_PESI_MASSIMA, PESO_MASSIMO_MONETA = SOMMA_PESI_MASSIMA, PESO_MASSIMO_MONETA
-    STRATEGIA = STRATEGIA                       # G1 (di nuovo dal 28 novembre 2026, decisione del proprietario; F5 dal 25 al 28)
+    STRATEGIA = STRATEGIA                       # F5 (dal 3 dicembre 2026, decisione del proprietario; G1 dal 28 novembre al 3 dicembre)
     ETA_MASSIMA_DECISIONE_S, QUANDO_DECIDE = ETA_MASSIMA_DECISIONE_S, QUANDO_DECIDE
     VALORE_MASSIMO_PER_ORDINI = VALORE_MASSIMO_PER_ORDINI
     TOLLERANZA_SALDO, TOLLERANZA_SALDO_MINIMA, LETTURE_SALDO_SOTTO = TOLLERANZA_SALDO, TOLLERANZA_SALDO_MINIMA, LETTURE_SALDO_SOTTO

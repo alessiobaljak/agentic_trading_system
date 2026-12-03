@@ -233,3 +233,17 @@ con 250USD è meglio G1 procedi». Cosa cambia:
 * Il proprietario, subito dopo: «solo una nota non è il valore esatto, il sistema deve leggere quello che il valore in binance future»:
   il capitale non si scrive a mano, il bot lo legge dal saldo del portafoglio dei future del conto vero (con il tetto di sicurezza nel
   codice: sopra il tetto non usa mai di più).
+
+
+## 3 dicembre 2026: il conto vero su F5, con 1.000 USDT; i supporti e le resistenze si provano
+Le parole del proprietario: «In pratica non hai trovato niente ? E stai ancora lavorando usando fonti esterne ma sono sorpreso che non hai
+mai riprovato con indicatori, supporti residenze come un vero trader ... inoltre mi sembra che F5 performò sempre meglio di G1 per cui nel
+caso in live andremo con quella e partiremo con 1k live solo per tua info». Cosa cambia:
+* Il **conto vero** (spento) eseguirà **F5** al posto di G1 (annulla la scelta del 28 novembre) con un tetto di **1.000 USDT**: il capitale
+  resta il saldo dei future letto da Binance, al massimo 1.000. Numeri: nel paper F5 +14,64% contro G1 +8,90% (`ops/results/0799`, 3
+  dicembre); con 1.000 USDT come la esegue il bot F5 regge (`audits/reports/2026-11-27-F5_CONTO_VERO.md`: Sharpe 1,93 / 1,80 / 1,69), a
+  280 no. Il demo resta su G1; nessuna strategia del paper si spegne. Prima dell'accensione: live-path-reviewer sul codice, il riavvio con
+  l'ok del proprietario, le cose del proprietario in `docs/conto_vero.md` e la sua richiesta esplicita. `DRY_RUN` resta vero.
+* I **supporti e le resistenze come li usa un trader** diventano una prova (171, `research/programma7/CENTONONA.md`), con le regole scritte
+  prima e il flusso di sempre: è un'idea del proprietario, quindi entra anche se è da manuale (la decisione del 21 novembre resta per le
+  idee della sessione).
