@@ -1408,3 +1408,11 @@ l'interruttore), stato e titolo «F5 sul conto vero», chiavi presenti; nessun e
 nuovo. G1: niente di nuovo; il conto vero (F5, spento) aspetta la risposta del proprietario sul tetto massimo. Ricerca nuova: la prova 170
 è in raccolta, nessuna altra prova pronta. GitHub: ultime corse verdi; monitor e stato lanciati a mano; battito della macchina alle 12:15.
 Niente di nuovo capito.
+**3 dicembre, pomeriggio**: il proprietario: «non esiste un massimo il conto vero userà sempre il valore presente su Binance future per
+USDT». Fatto (commit con il conto vero spento, niente riavvio): il capitale è tutto il saldo USDT dei future (resta solo un limite
+tecnico di 10 milioni contro un saldo letto sbagliato); i versamenti entrano alla decisione dopo, senza chiudere niente, e spostano
+capitale di partenza e massimo dello stop della stessa somma. live-path-reviewer in due giri: il primo ha trovato due problemi seri nella
+prima versione (con il file del capitale un versamento falso ogni settimana; una fase nuova che azzerava lo stop sul massimo vero),
+corretti; il secondo APPROVE per il commit. Prima dell'accensione resta da correggere lo stesso azzeramento dello stop per i prelievi (c'è
+dal 28 novembre) e il conto dei redditi non ancora letti (backlog P36). **Capito**: ogni fase nuova azzera il massimo dello stop; per
+i movimenti di denaro serve sommare o togliere, non ripartire.
