@@ -1,17 +1,17 @@
 {
  "quotazioni": {
-  "annunci": 2308,
-  "totale_dichiarato": 2308,
-  "sha256": "d1136f809cff8fb021c3139713ec63034f935c1017af15d8fd7b3b39d8796e6b",
+  "annunci": 2312,
+  "totale_dichiarato": 2312,
+  "sha256": "f62287b1c931a968d736e6ab2b11a0e32749e77ed314c8a14b728659c14560a9",
   "primo": 1500595579000,
-  "ultimo": 1796092209007
+  "ultimo": 1796277604067
  },
  "notizie": {
-  "annunci": 4538,
-  "totale_dichiarato": 4538,
-  "sha256": "02138185db808c72701a45216c563b37a6e1be8349fe7f637793262e8bb8f4a7",
+  "annunci": 4540,
+  "totale_dichiarato": 4540,
+  "sha256": "9052bb07741eee4df016ccf7890151bbfa9a3314bd0c5f5453e0a7e8b61dbb1c",
   "primo": 1498975392000,
-  "ultimo": 1796184002627
+  "ultimo": 1796200213302
  },
  "rimozioni": {
   "annunci": 447,

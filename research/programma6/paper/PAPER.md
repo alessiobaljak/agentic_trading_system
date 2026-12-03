@@ -1,6 +1,6 @@
 # Programma 6 — il paper delle candidate
 
-Regole in `REGOLE.md` (scritte il 19 ottobre 2026, prima dei dati nuovi). Dati fino al **2026-11-30**.
+Regole in `REGOLE.md` (scritte il 19 ottobre 2026, prima dei dati nuovi). Dati fino al **2026-12-01**.
 Periodo P: giorni dal 20 ottobre 2026 (A1), settimane dal 26 ottobre 2026 (F2, C1). Verdetto a 52 e 104 settimane, mai prima.
 
 | Candidata | Periodi nel periodo P | Rendimento totale | Sharpe da quando è partita |
@@ -20,11 +20,11 @@ Periodo P: giorni dal 20 ottobre 2026 (A1), settimane dal 26 ottobre 2026 (F2, C
 | M7 + M8 a rischio uguale (informazione) | 5 | -3.18% | -1.01 |
 | F5 + M7 + K2 a rischio uguale (informazione) | 5 | +7.89% | 7.64 |
 | EWIL (informazione, dal 2 novembre) | 4 | -13.22% | -3.19 |
-| HLI (informazione, dal 2 novembre) | 28 | -4.97% | -2.88 |
-| G1 sulle stesse monete di HLI (informazione, dal 2 novembre) | 28 | +19.42% | 7.66 |
-| DXI (informazione, dal 2 novembre) | 28 | +11.81% | 5.12 |
-| G1 sulle stesse monete di DXI (informazione, dal 2 novembre) | 28 | +17.58% | 7.38 |
-| A1 | 42 | -1.64% | -3.80 |
+| HLI (informazione, dal 2 novembre) | 29 | -4.97% | -2.83 |
+| G1 sulle stesse monete di HLI (informazione, dal 2 novembre) | 29 | +18.68% | 7.20 |
+| DXI (informazione, dal 2 novembre) | 29 | +10.25% | 4.32 |
+| G1 sulle stesse monete di DXI (informazione, dal 2 novembre) | 29 | +16.83% | 6.90 |
+| A1 | 43 | -1.68% | -3.86 |
 
 ## Le posizioni di adesso
 
@@ -34,16 +34,16 @@ Periodo P: giorni dal 20 ottobre 2026 (A1), settimane dal 26 ottobre 2026 (F2, C
 * **M1**, ultima settimana calcolata (dal 2026-11-23; quella in corso si calcola a settimana chiusa): long 1000BONKUSDT 3.9%, 1000PEPEUSDT 3.5%, AAVEUSDT 4.1%, ADAUSDT 5.2%, ATOMUSDT 5.1%, AVAXUSDT 4.5%, BCHUSDT 5.5%, BNBUSDT 6.6%, DOGEUSDT 5.8%, DOTUSDT 4.9%, FETUSDT 4.0%, LTCUSDT 5.8%, OPUSDT 3.5%, POLUSDT 5.5%, SEIUSDT 4.6%, SOLUSDT 5.9%, TRXUSDT 7.4%, XLMUSDT 6.0%, XMRUSDT 4.7%, ZECUSDT 3.5%; short AGTUSDT -2.4%, AINUSDT -3.0%, AKEUSDT -1.4%, APRUSDT -6.5%, ARIAUSDT -8.3%, BLESSUSDT -4.0%, BMTUSDT -6.6%, BULLAUSDT -4.0%, EVAAUSDT -2.9%, HUMAUSDT -7.0%, ICNTUSDT -8.2%, IDOLUSDT -3.7%, INITUSDT -5.8%, IRYSUSDT -7.5%, JCTUSDT -1.4%, ONEUSDT -6.0%, ONUSDT -8.3%, PIEVERSEUSDT -6.2%, QUSDT -1.9%, UAIUSDT -4.9%.
 * **F2**, settimana dal 2026-11-30: long 1000BONKUSDT, 1000PEPEUSDT, BCHUSDT, BIRBUSDT, BMTUSDT, CYBERUSDT, ERAUSDT, HUMAUSDT, INITUSDT, IRYSUSDT, LSKUSDT, ONEUSDT, OPUSDT, SANDUSDT, SEIUSDT, TRUMPUSDT, TRXUSDT, WLDUSDT, WLFIUSDT, XLMUSDT; short AGTUSDT, AINUSDT, AIOTUSDT, APRUSDT, ARIAUSDT, BEAMXUSDT, BLESSUSDT, BULLAUSDT, EVAAUSDT, FARTCOINUSDT, GRASSUSDT, ICNTUSDT, IDOLUSDT, JCTUSDT, MAGMAUSDT, PIEVERSEUSDT, QUSDT, UAIUSDT, VVVUSDT, XMRUSDT.
 * **C1**, ultima settimana calcolata (dal 2026-11-23): long ARIAUSDT, BEATUSDT, BLESSUSDT, BMTUSDT, ERAUSDT, ICNTUSDT, IRYSUSDT, LSKUSDT, MAGMAUSDT, ONUSDT, PIEVERSEUSDT, POLUSDT, QUSDT, RENDERUSDT, STRKUSDT, TAOUSDT, TRXUSDT, VVVUSDT, XLMUSDT, XMRUSDT; short 1000BONKUSDT, 1000PEPEUSDT, AKEUSDT, APTUSDT, ARBUSDT, BULLAUSDT, CRVUSDT, DOTUSDT, ENAUSDT, FARTCOINUSDT, FETUSDT, FILUSDT, INITUSDT, JCTUSDT, LTCUSDT, ONEUSDT, UNIUSDT, VIRTUALUSDT, ZECUSDT, ZROUSDT.
-* **A1**, pesi decisi alla chiusura del 2026-11-30 (frazione del capitale): HYPEUSDT 0.6%, SOLUSDT 0.5%, DOGEUSDT 0.4%, BNBUSDT 0.3%, 1000PEPEUSDT 0.3%, PUMPUSDT 0.2%, ZECUSDT 0.2%, NEARUSDT 0.2%, UNIUSDT 0.1%.
+* **A1**, pesi decisi alla chiusura del 2026-12-01 (frazione del capitale): BNBUSDT 0.6%, HYPEUSDT 0.6%, SOLUSDT 0.5%, DOGEUSDT 0.4%, ENAUSDT 0.2%, PUMPUSDT 0.2%, ZECUSDT 0.2%, NEARUSDT 0.2%, EVAAUSDT 0.2%, AAVEUSDT 0.2%, UNIUSDT 0.1%.
 
 **E4** (a eventi, dal 21 ottobre; si vedono quando esce il file mensile del funding): 1 eventi, media a 7 giorni +58.10%.
 
-**N3** (a eventi, monete quotate dal 21 ottobre; short a 7 giorni, uscita a +30% o dopo 30 giorni): Binance PREDICTUSDT dal 2026-11-01 in corso, Gate.io AXIS_USDT dal 2026-10-28 chiuso +30.6%, Gate.io KIMCHI_USDT dal 2026-10-29 in corso, Gate.io 牛逼_USDT dal 2026-11-16 chiuso -19.9%, Gate.io MIHAO_USDT dal 2026-11-18 chiuso -36.1%, Gate.io DCTY_USDT dal 2026-11-26 in corso.
+**N3** (a eventi, monete quotate dal 21 ottobre; short a 7 giorni, uscita a +30% o dopo 30 giorni): Binance PREDICTUSDT dal 2026-11-01 chiuso -13.1%, Gate.io AXIS_USDT dal 2026-10-28 chiuso +30.6%, Gate.io KIMCHI_USDT dal 2026-10-29 in corso, Gate.io 牛逼_USDT dal 2026-11-16 chiuso -19.9%, Gate.io MIHAO_USDT dal 2026-11-18 chiuso -36.1%, Gate.io DCTY_USDT dal 2026-11-26 in corso.
 
 **Entrate nell'universo nelle ultime 4 settimane** (da controllare che siano monete): AINUSDT, AIOTUSDT, ARIAUSDT, BEAMXUSDT, BIRBUSDT, BLESSUSDT, BMTUSDT, BULLAUSDT, CYBERUSDT, EVAAUSDT, HUMAUSDT, ICNTUSDT, IDOLUSDT, INITUSDT, IRYSUSDT, MEGAUSDT, NIGHTUSDT, ONEUSDT, ONUSDT, PIEVERSEUSDT, PROMUSDT, SOPHUSDT, UAIUSDT.
 
 **Funding senza il dato vero** (né dall'archivio mensile né dall'interfaccia pubblica di Binance) nel periodo P: 0 giorni-moneta, 0 monete.
 
-**Controllo dei dati**: 4 aperture lontane più del 20% dalla chiusura prima in tutto il pannello (le ultime: KNCUSDT 2022-03-01 +31%, LUNAUSDT 2022-03-01 +25%, WAVESUSDT 2022-03-01 +54%, AERGOUSDT 2025-04-16 +392%); contratti che non sono monete tolti dal loro onboardDate: 70; simboli rilanciati tenuti separati: AIAUSDT dal 2026-01-20, BNXUSDT dal 2023-02-22, CTKUSDT dal 2025-04-30, CVCUSDT dal 2025-05-16, CVXUSDT dal 2025-07-23, LITUSDT dal 2025-12-23, MAVIAUSDT dal 2025-03-26, PUMPUSDT dal 2025-07-10, SLPUSDT dal 2025-07-23, TLMUSDT dal 2023-03-29.
+**Controllo dei dati**: 4 aperture lontane più del 20% dalla chiusura prima in tutto il pannello (le ultime: KNCUSDT 2022-03-01 +31%, LUNAUSDT 2022-03-01 +25%, WAVESUSDT 2022-03-01 +54%, AERGOUSDT 2025-04-16 +392%); contratti che non sono monete tolti dal loro onboardDate: 84; simboli rilanciati tenuti separati: AIAUSDT dal 2026-01-20, BNXUSDT dal 2023-02-22, CTKUSDT dal 2025-04-30, CVCUSDT dal 2025-05-16, CVXUSDT dal 2025-07-23, LITUSDT dal 2025-12-23, MAVIAUSDT dal 2025-03-26, PUMPUSDT dal 2025-07-10, SLPUSDT dal 2025-07-23, TLMUSDT dal 2023-03-29.
 
 **Giorni in coda tolti** perché l'archivio li ha pubblicati solo in parte: 0.

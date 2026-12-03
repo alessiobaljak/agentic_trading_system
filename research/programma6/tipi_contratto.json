@@ -1,6 +1,6 @@
 {
  "fonte": "https://www.binance.com/fapi/v1/exchangeInfo",
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-03",
  "nota": "underlyingType, contractType, underlyingSubType e onboardDate (ms) da exchangeInfo; un simbolo tolto dal listino resta com'era (research/programma6/tipi_contratto.py)",
  "simboli": {
  "0GUSDT": {"underlyingType": "COIN", "contractType": "PERPETUAL", "underlyingSubType": ["Layer-1", "Crypto"], "onboardDate": 1758123900000},
@@ -91,6 +91,7 @@
  "ARTYUSDT": {"underlyingType": "EQUITY", "contractType": "TRADIFI_PERPETUAL", "underlyingSubType": ["TradFi"], "onboardDate": 1794994800000},
  "ARUSDT": {"underlyingType": "COIN", "contractType": "PERPETUAL", "underlyingSubType": ["Storage", "Crypto"], "onboardDate": 1632812400000},
  "ARXUSDT": {"underlyingType": "COIN", "contractType": "PERPETUAL", "underlyingSubType": ["Crypto", "Alpha"], "onboardDate": 1782189900000},
+ "ASEUSDT": {"underlyingType": "TW_EQUITY", "contractType": "TRADIFI_PERPETUAL", "underlyingSubType": ["TradFi"], "onboardDate": 1796265900000},
  "ASMLUSDT": {"underlyingType": "EQUITY", "contractType": "TRADIFI_PERPETUAL", "underlyingSubType": ["TradFi"], "onboardDate": 1781170800000},
  "ASRUSDT": {"underlyingType": "COIN", "contractType": "PERPETUAL", "underlyingSubType": ["Crypto"], "onboardDate": 1746523800000},
  "ASTERUSDT": {"underlyingType": "COIN", "contractType": "PERPETUAL", "underlyingSubType": ["DeFi", "Crypto"], "onboardDate": 1758283200000},
@@ -327,6 +328,7 @@
  "FOLKSUSDT": {"underlyingType": "COIN", "contractType": "PERPETUAL", "underlyingSubType": ["Alpha", "DeFi", "Crypto"], "onboardDate": 1762432200000},
  "FORMUSDT": {"underlyingType": "COIN", "contractType": "PERPETUAL", "underlyingSubType": ["Gaming", "Crypto"], "onboardDate": 1742371200000},
  "FORTHUSDT": {"underlyingType": "COIN", "contractType": "PERPETUAL", "underlyingSubType": ["DeFi"], "onboardDate": 1744101000000},
+ "FOXCONNUSDT": {"underlyingType": "TW_EQUITY", "contractType": "TRADIFI_PERPETUAL", "underlyingSubType": ["TradFi"], "onboardDate": 1796265600000},
  "FRAXUSDT": {"underlyingType": "COIN", "contractType": "PERPETUAL", "underlyingSubType": ["DeFi", "Crypto"], "onboardDate": 1768464000000},
  "FRHCUSDT": {"underlyingType": "EQUITY", "contractType": "TRADIFI_PERPETUAL", "underlyingSubType": ["TradFi"], "onboardDate": 1794476700000},
  "FTMUSDT": {"underlyingType": "COIN", "contractType": "PERPETUAL", "underlyingSubType": ["Layer-1"], "onboardDate": 1600930800000},
@@ -495,6 +497,7 @@
  "MCDUSDT": {"underlyingType": "EQUITY", "contractType": "TRADIFI_PERPETUAL", "underlyingSubType": ["TradFi"], "onboardDate": 1791277800000},
  "MDBUSDT": {"underlyingType": "EQUITY", "contractType": "TRADIFI_PERPETUAL", "underlyingSubType": ["TradFi"], "onboardDate": 1788344400000},
  "MDTUSDT": {"underlyingType": "EQUITY", "contractType": "TRADIFI_PERPETUAL", "underlyingSubType": ["TradFi"], "onboardDate": 1792574400000},
+ "MEDIATEKUSDT": {"underlyingType": "TW_EQUITY", "contractType": "TRADIFI_PERPETUAL", "underlyingSubType": ["TradFi"], "onboardDate": 1796265300000},
  "MEGAUSDT": {"underlyingType": "COIN", "contractType": "PERPETUAL", "underlyingSubType": ["DeFi", "Crypto"], "onboardDate": 1769775300000},
  "MEITUANUSDT": {"underlyingType": "HK_EQUITY", "contractType": "TRADIFI_PERPETUAL", "underlyingSubType": ["TradFi"], "onboardDate": 1786413900000},
  "MELANIAUSDT": {"underlyingType": "COIN", "contractType": "PERPETUAL", "underlyingSubType": ["Meme", "Crypto"], "onboardDate": 1737365400000},
