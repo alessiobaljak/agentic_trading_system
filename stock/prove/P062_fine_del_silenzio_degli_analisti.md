@@ -74,3 +74,34 @@ per il tetto di 10; i costi pagati; l'anno per anno.
 
 **Se passa uno dei due esami:** revisore separato, poi il periodo chiuso (dal 2 gennaio 2025 al 30 settembre 2026) **una volta**: la
 famiglia «analisti» (prova 53) non l'ha mai usato.
+
+## Ambiguità chiuse il 4 dicembre 2026, prima del calcolo (dalla revisione del programma)
+
+* **L'esecuzione**: si decide alla chiusura del −3 e si compra all'apertura del −2; si decide alla chiusura del +1 e si esce all'apertura
+  del +2 (il simulatore delle prove 30-61 non ha ordini alla chiusura: così nessun prezzo è usato prima di conoscerlo). Accanto, da
+  leggere, il titolo meno l'IWM dalla chiusura del −3 alla chiusura del +1.
+* **Il calendario** dei giorni di borsa (giorno 0, i 5 giorni, −5, −3, +1) è quello di Alpaca (`alpaca.calendario`) dal 2015-11-01; il
+  programma si ferma se comincia dopo il 2015-11-30. Una quotazione la cui finestra (dal −5 al +1) esce dal calendario è fuori, e si conta:
+  nessun indice all'indietro.
+* **Le società vuote senza unità**: fuori anche le quotazioni con il prezzo d'offerta di **esattamente 10,00 dollari** (quasi tutte le
+  società vuote si quotano a 10 dollari, e il nome di oggi può essere quello dell'azienda nata dopo la fusione); si perdono poche aziende
+  vere, contate. Le unità nella forma della Borsa di New York (`XXX.U`, `XXX.WS`, `XXX.RT`) sono fuori come le altre unità; le classi
+  (`XXX.A`, `XXX.B`) restano dentro. Le parole del nome si cercano intere, maiuscole o minuscole, anche al plurale; una riga con più motivi
+  si conta sotto il primo, nell'ordine delle regole.
+* **Le quotazioni dirette** (senza banche e senza silenzio): fuori se il calendario dà zero azioni offerte o nessun prezzo d'offerta;
+  altrimenti restano dentro (non si distinguono), e quelle note si contano nelle letture.
+* **Un simbolo con barre di Alpaca nei 5 giorni di borsa prima del giorno del prezzo** è fuori (data del calendario sbagliata o simbolo
+  usato prima da un'altra azienda), e si conta. Lo stesso simbolo con la stessa data o con lo stesso giorno 0 conta una volta sola.
+* **Lo scambiato medio** è la media di chiusura × volume, come scambiati, dal giorno 0 al −3 compresi (come scritto: «dal primo giorno»);
+  la stessa misura decide la precedenza per il tetto. I 5 dollari si guardano sulla chiusura come scambiata.
+* **Il tetto di 10** si conta dopo gli ordini di quella chiusura (chi esce lascia il posto); le saltate non aspettano; a parità di
+  scambiato, l'ordine alfabetico. Un titolo sparito tiene il posto fino all'uscita prevista. Se l'acquisto non parte o il titolo sparisce,
+  l'IWM si ricompra alla chiusura dopo.
+* **L'IWM**: metà scarto di 1 punto base per lato e le commissioni di Interactive Brokers «fisso», come lo SPY della prova 58.
+* **La fine del periodo**: il periodo si applica alla scadenza; una posizione con l'uscita che cadrebbe nel 2025 si valuta alla chiusura
+  del 31 dicembre 2024, senza costi d'uscita.
+* **Le letture**: «dal giorno −5 e dal giorno 0 al giorno −3» sono due finestre che finiscono alla chiusura del −3, con le stesse divisioni
+  (per anno, prima e dopo il 2020, secondo l'anno della scadenza); «dall'ingresso all'uscita» si misura sulle sole operazioni eseguite
+  davvero. Nei risultati anche il numero di quotazioni del calendario per anno (per confrontarlo con i totali noti).
+* **Controllo**: con più di 3 mesi senza quotazioni prezzate il programma si ferma (il server avrebbe rifiutato le richieste).
+
