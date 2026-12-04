@@ -363,6 +363,10 @@ def serie_programma7() -> dict:
             f = p7 / cartella / f"settimane_{v}.csv.gz"
             if f.exists():
                 out[f"{n} {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 172: G1 su Hyperliquid, e metà e metà con Binance (4 dicembre)
+        f = p7 / "risultati_centodecima" / f"settimane_{v}.csv.gz"
+        if f.exists():
+            out[f"172 {v}"] = pd.read_csv(f, index_col=0)["netto"]
     for v in ("RB4h", "RB1g", "RT4h", "RT1g"):                        # 171: supporti e resistenze (idea del proprietario, 3 dicembre)
         f = p7 / "risultati_centonona" / f"settimane_{v}.csv.gz"
         if f.exists():

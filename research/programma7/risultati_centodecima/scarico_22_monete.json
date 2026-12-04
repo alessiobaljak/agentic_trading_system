@@ -1,0 +1,156 @@
+{
+ "HPOS": {
+  "stato": "completa",
+  "funding_righe": 28515,
+  "candele_1d": 696,
+  "prima_candela": "2023-05-10",
+  "ultima_candela": "2025-04-04"
+ },
+ "RLB": {
+  "stato": "completa",
+  "funding_righe": 28483,
+  "candele_1d": 645,
+  "prima_candela": "2023-06-28",
+  "ultima_candela": "2025-04-02"
+ },
+ "UNIBOT": {
+  "stato": "completa",
+  "funding_righe": 28483,
+  "candele_1d": 380,
+  "prima_candela": "2023-06-14",
+  "ultima_candela": "2024-06-27"
+ },
+ "OX": {
+  "stato": "completa",
+  "funding_righe": 28105,
+  "candele_1d": 395,
+  "prima_candela": "2023-05-30",
+  "ultima_candela": "2024-06-27"
+ },
+ "FRIEND": {
+  "stato": "completa",
+  "funding_righe": 28028,
+  "candele_1d": 256,
+  "prima_candela": "2023-08-21",
+  "ultima_candela": "2024-05-02"
+ },
+ "SHIA": {
+  "stato": "completa",
+  "funding_righe": 27896,
+  "candele_1d": 312,
+  "prima_candela": "2023-08-22",
+  "ultima_candela": "2024-06-28"
+ },
+ "CANTO": {
+  "stato": "completa",
+  "funding_righe": 26840,
+  "candele_1d": 310,
+  "prima_candela": "2023-10-09",
+  "ultima_candela": "2024-08-13"
+ },
+ "REQ": {
+  "stato": "completa",
+  "funding_righe": 26794,
+  "candele_1d": 664,
+  "prima_candela": "2023-10-11",
+  "ultima_candela": "2025-08-04"
+ },
+ "NFTI": {
+  "stato": "completa",
+  "funding_righe": 25607,
+  "candele_1d": 209,
+  "prima_candela": "2023-11-30",
+  "ultima_candela": "2024-06-25"
+ },
+ "PANDORA": {
+  "stato": "completa",
+  "funding_righe": 23888,
+  "candele_1d": 147,
+  "prima_candela": "2024-02-02",
+  "ultima_candela": "2024-06-27"
+ },
+ "MNT": {
+  "stato": "completa",
+  "funding_righe": 22558,
+  "candele_1d": 974,
+  "prima_candela": "2024-04-05",
+  "ultima_candela": "2026-12-04"
+ },
+ "BLAST": {
+  "stato": "completa",
+  "funding_righe": 20576,
+  "candele_1d": 699,
+  "prima_candela": "2024-06-26",
+  "ultima_candela": "2026-05-25"
+ },
+ "kDOGS": {
+  "stato": "completa",
+  "funding_righe": 18931,
+  "candele_1d": 336,
+  "prima_candela": "2024-09-03",
+  "ultima_candela": "2025-08-04"
+ },
+ "kNEIRO": {
+  "stato": "completa",
+  "funding_righe": 17724,
+  "candele_1d": 773,
+  "prima_candela": "2024-10-23",
+  "ultima_candela": "2026-12-04"
+ },
+ "PURR": {
+  "stato": "completa",
+  "funding_righe": 17439,
+  "candele_1d": 761,
+  "prima_candela": "2024-11-04",
+  "ultima_candela": "2026-12-04"
+ },
+ "JELLY": {
+  "stato": "completa",
+  "funding_righe": 15356,
+  "candele_1d": 56,
+  "prima_candela": "2025-01-30",
+  "ultima_candela": "2025-03-26"
+ },
+ "PAXG": {
+  "stato": "completa",
+  "funding_righe": 13761,
+  "candele_1d": 618,
+  "prima_candela": "2025-03-27",
+  "ultima_candela": "2026-12-04"
+ },
+ "LAUNCHCOIN": {
+  "stato": "completa",
+  "funding_righe": 12850,
+  "candele_1d": 165,
+  "prima_candela": "2025-05-14",
+  "ultima_candela": "2025-10-25"
+ },
+ "YZY": {
+  "stato": "completa",
+  "funding_righe": 10485,
+  "candele_1d": 258,
+  "prima_candela": "2025-08-21",
+  "ultima_candela": "2026-05-05"
+ },
+ "APEX": {
+  "stato": "completa",
+  "funding_righe": 9594,
+  "candele_1d": 434,
+  "prima_candela": "2025-09-27",
+  "ultima_candela": "2026-12-04"
+ },
+ "CASHCAT": {
+  "stato": "completa",
+  "funding_righe": 2708,
+  "candele_1d": 147,
+  "prima_candela": "2026-07-11",
+  "ultima_candela": "2026-12-04"
+ },
+ "XTEN": {
+  "stato": "completa",
+  "funding_righe": 114,
+  "candele_1d": 39,
+  "prima_candela": "2026-10-27",
+  "ultima_candela": "2026-12-04"
+ }
+}
