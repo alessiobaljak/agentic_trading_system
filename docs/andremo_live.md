@@ -1433,3 +1433,7 @@ Niente di nuovo capito.
 `ops/results/0803`): il processo esegue il commit afa7c94 (con il conto vero senza tetto, i versamenti e i prelievi corretti); DRY_RUN
 vero, vecchio sistema fermo, conto vero spento, nessun errore (`ops/results/0804`, `0805`). Il 3 dicembre, con il Bitcoin a −10,3%, il
 paper di G1 ha fatto +3,28% e il demo +2,11% (`0805`): conferma quanto misurato sul passato (`misure_g1/G1_F5_MERCATO_SU_GIU.md`).
+**4 dicembre, 04:40 UTC, giro delle 04:17**: raccolta delle 04:19 (52 articoli nuovi, 25 fonti su 25). Fatti gravi: un «sì» (BTC giù: la
+paura per la cifratura dopo l'avviso delle agenzie americane); voce 14: nessun «sì». Ribilancio della mezzanotte regolare (demo 11
+ordini, 0 rifiutati, registro senza errori); dal 9 novembre demo +6,92%, paper G1 +6,07%, F5 nel paper +18,46% dalla partenza (`0807`).
+Controlli in avanti: niente di nuovo. Niente di nuovo capito.

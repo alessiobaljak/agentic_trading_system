@@ -568,6 +568,11 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
   intero) demo −0,94%, paper −1,17% (+0,23). **Dal 9 novembre (25 giorni) demo +5,28%, paper +4,06%** (+0,044 al giorno). Equity: demo
   1.047,79, G1 nel paper 10.890,17, F5 11.464,20. Registro del bot senza errori né avvisi. Voce 14, dodicesima lettura: nessun «sì» (HYPE
   −8,02%: lo stesso fatto di ieri).
+* **4 dicembre 2026, 04:30 UTC, voce 8 (ventisettesimo ribilancio a 1.000 USDT)** (`ops/results/0806`, `0807`): il demo decide alle
+  00:09:48, 18 secondi dopo il paper G1; 11 ordini, 0 rifiutati, 2 saltati perché non disponibili; tutti a limite; 44 variazioni sotto
+  il minimo (9,2% del conto); scarto delle posizioni 9,0%, nessuna moneta oltre il 2%. Il 3 dicembre (Bitcoin −10,3%) demo +2,11%, paper
+  +3,28% (−1,17). **Dal 9 novembre (26 giorni) demo +6,92%, paper +6,07%** (+0,027 al giorno). Equity: demo 1.064,06, G1 nel paper
+  11.099,52, F5 11.845,77. Registro senza errori (dopo il riavvio delle 01:16). Voce 14: nessun «sì».
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,
