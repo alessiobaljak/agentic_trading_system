@@ -1425,3 +1425,7 @@ capito.
 nuovo; GitHub verde, monitor e stato lanciati a mano; battito della macchina alle 20:19. Conto vero (spento): le correzioni dei prelievi
 sono nel commit approvato dal terzo giro di live-path-reviewer; restano per l'accensione C298-C303 (backlog P36); il riavvio aspetta
 l'ok del proprietario. Ricerca nuova: la prova 170 in raccolta, nessuna altra prova pronta. Niente di nuovo capito.
+**4 dicembre, 00:25 UTC, giro delle 00:17**: raccolta delle 00:18 (82 articoli nuovi, 24 fonti su 25); controlli in avanti: niente di
+nuovo; GitHub verde, monitor e stato lanciati a mano. Il battito della macchina era fermo alle 23:20 ed è ripartito alle 00:21 (un'ora di
+pausa dell'agente intorno alla mezzanotte; il ribilancio si legge alle 04:17). Conto vero: il riavvio aspetta l'ok del proprietario.
+Niente di nuovo capito.
