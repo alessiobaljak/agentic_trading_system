@@ -1,10 +1,10 @@
 # Stato sistema (snapshot)
-_Generato: 2026-12-04 06:49 UTC_
+_Generato: 2026-12-04 06:50 UTC_
 - macchina: non letta qui (lo stato lo fa GitHub): disco, memoria e orologio sono nella risposta «stato» della macchina
 
 ## Il bot (un solo processo: paper, demo e conto vero)
 - stato: **running** (🟢 online)
-- ultimo heartbeat: 2026-12-04 06:49 UTC
+- ultimo heartbeat: 2026-12-04 06:50 UTC
 - DRY_RUN: True
 
 ## Paper F5 (strategie nuove, eseguito dal bot)
@@ -106,7 +106,7 @@ Funding e spese veri, in % dell'equity del giorno (funding: + incassato; spese: 
 - non letto: manca la chiave del conto demo (BINANCE_DEMO_API_KEY nel .env; c'è solo sulla macchina)
 
 ## G1 oggi, moneta per moneta: paper e demo (sola lettura)
-Letto il 2026-12-04 06:49 UTC. In % del conto, paper/demo; + comprato, − venduto. Paper G1: `/paper_g1/posizioni` (l'ultimo ribilancio, ai prezzi di allora); demo: `positionRisk`, valore della posizione ai prezzi di adesso sull'equity del conto ridotto (1,069.49 USDT). La differenza mescola esecuzione e movimento dei prezzi dal ribilancio (problema 87): lo scarto di esecuzione allo stesso prezzo è il confronto del bot, nella sezione del demo.
+Letto il 2026-12-04 06:50 UTC. In % del conto, paper/demo; + comprato, − venduto. Paper G1: `/paper_g1/posizioni` (l'ultimo ribilancio, ai prezzi di allora); demo: `positionRisk`, valore della posizione ai prezzi di adesso sull'equity del conto ridotto (1,069.49 USDT). La differenza mescola esecuzione e movimento dei prezzi dal ribilancio (problema 87): lo scarto di esecuzione allo stesso prezzo è il confronto del bot, nella sezione del demo.
 - demo: non letto: manca la chiave del conto demo (c'è solo sulla macchina)
 - TRXUSDT +14.16/— · AEROUSDT -8.36/— · HYPEUSDT -8.00/— · XPLUSDT -7.55/— · BEAMXUSDT -7.41/— · QUSDT -6.76/—
 - FARTCOINUSDT -6.57/— · XMRUSDT -6.36/— · MEGAUSDT -5.77/— · GRASSUSDT -5.61/— · 1000SHIBUSDT +5.12/— · BCHUSDT +4.83/—
@@ -146,12 +146,12 @@ _Nessuna coppia ha passato in questo run._
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
 | pf_ex_top | 3 | 0.2% |
+| holdout | 1 | 0.1% |
+| regime | 22 | 1.7% |
+| consistency | 17 | 1.3% |
 | recovery | 64 | 4.8% |
 | trades | 6 | 0.5% |
-| regime | 22 | 1.7% |
-| holdout | 1 | 0.1% |
 | total_return | 1207 | 91.4% |
-| consistency | 17 | 1.3% |
 
 - quasi-passaggi (un solo criterio, di poco): **1** — sono i semi delle mutazioni del run successivo
 
@@ -160,12 +160,12 @@ _Nessuna coppia ha passato in questo run._
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
 | pf_ex_top | 242 | 0.7% |
-| recovery | 2737 | 8.1% |
-| regime | 2815 | 8.3% |
-| trades | 936 | 2.8% |
-| consistency | 589 | 1.7% |
 | holdout | 153 | 0.5% |
+| regime | 2815 | 8.3% |
+| consistency | 589 | 1.7% |
 | total_return | 26463 | 78.0% |
+| trades | 936 | 2.8% |
+| recovery | 2737 | 8.1% |
 
 - quasi-passaggi (un solo criterio, di poco): **40** — sono i semi delle mutazioni del run successivo
 
