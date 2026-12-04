@@ -104,4 +104,8 @@ famiglia «analisti» (prova 53) non l'ha mai usato.
   (per anno, prima e dopo il 2020, secondo l'anno della scadenza); «dall'ingresso all'uscita» si misura sulle sole operazioni eseguite
   davvero. Nei risultati anche il numero di quotazioni del calendario per anno (per confrontarlo con i totali noti).
 * **Controllo**: con più di 3 mesi senza quotazioni prezzate il programma si ferma (il server avrebbe rifiutato le richieste).
+* **Aggiunte dopo il ricontrollo** (prima del calcolo): una quotazione con la scadenza il 31 dicembre 2024 è fuori (il suo +1 cade nel
+  2025, fuori dal calendario), e si conta; «si valuta alla chiusura del 31 dicembre» vale per le posizioni il cui ordine d'uscita (il +2)
+  cadrebbe nel 2025. La voce «quotazione diretta» comprende anche i prezzi d'offerta che non si leggono come numero (contati insieme).
+  L'elenco scritto a mano delle quotazioni dirette note (Spotify, Slack, Palantir…) serve solo alle letture.
 
