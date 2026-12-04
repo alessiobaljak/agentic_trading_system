@@ -115,3 +115,22 @@ t robusto, settimane efficaci, Sharpe corretto, discesa, anni; il giudizio «mig
 `research/programma7/<nome>.py` (più uno per i dati mancanti, sul modello di `centounesima_dati.py`), serie in `research/programma7/risultati_<nome>/`
 (giornaliere e settimanali nette, leggibili da `asticella.py`), varianti in `research/trials/<nome>.csv`; dati in `research/data/` (non committati); a schermo
 al massimo 20 righe. Nessuna chiamata a servizi a pagamento.
+
+## Chiusura delle ambiguità (sessione principale, 4 dicembre 2026, dopo la verifica e prima di ogni calcolo)
+Fonte: `VERIFICA_CENTODECIMA.md` (strategy-researcher in modalità verifica: nessun segnale e nessun rendimento calcolati). Valgono le
+proposte della verifica, con queste scelte:
+1. **Volume**: volume in monete × chiusura (rapporto mediano 0,998 con il prezzo medio; universo uguale al 99,5%).
+2. **Storia**: restano i 200 giorni; il primo giorno di decisione è il 27 dicembre 2023, l'esame parte dal 1° gennaio 2024. Nei giorni
+   del 2024 con 20-39 monete valide si opera (soglia 20) e quei giorni si riportano; accanto, un controllo che non conta con la
+   strategia ferma in quei giorni. Le 100 monete non si raggiungono mai (massimo 78): vale la soglia di 1 milione di dollari di volume.
+3. **Monete mancanti**: si scaricano le 22 monete di Hyperliquid non abbinate a Binance (stima 30-50 minuti) con uno script nuovo della
+   prova; le monete già tolte da Hyperliquid che non si possono scaricare si scrivono come limite. HYPE è già fra le 213.
+4. **Monete ritirate**: l'ultimo giorno si esce alla chiusura e il peso va a zero il giorno dopo, con le spese; il funding dopo la fine
+   delle candele (zero) non conta.
+5. **Spese**: 0,045% a mercato per lato più lo scarto (0,01% su BTC, ETH e SOL, 0,02% sulle altre, 0,02% anche sulle 22 senza simbolo
+   di Binance), passate come vettore a `terza.conto`; l'universo con una copia della funzione nel file della prova (1 milione, 200
+   giorni). Il controllo severo (non conta): 0,05% di scarto fuori dalle 30 monete con la mediana del volume a 30 giorni più alta
+   nell'universo del lunedì.
+6. **Variante B**: le due serie sulle stesse 144 settimane (dal 1° gennaio 2024 al 28 settembre 2026); una settimana senza posizioni di A
+   vale zero. Il costo di 1 USDT per spostare il margine fra le due borse si paga ogni lunedì (valore principale di B); accanto, B senza
+   quel costo, che non conta.
