@@ -645,10 +645,10 @@ class ContoVeroG1(demo.DemoG1):
             return st
         if not cr:
             perche = "prima fase"
+        elif limite != cr.get("limite_del_file"):     # revisione del 3 dicembre, C299: il file nuovo vince sul prelievo (niente
+            perche = "file tolto" if limite is None else f"numero nuovo nel file ({limite:g})"   # stop portato su quel capitale)
         elif st.get("prelievo"):
             perche = "prelievo"
-        elif limite != cr.get("limite_del_file"):
-            perche = "file tolto" if limite is None else f"numero nuovo nel file ({limite:g})"
         else:
             perche = None
         if perche is None:
@@ -858,6 +858,7 @@ class ContoVeroG1(demo.DemoG1):
         # partenza al capitale nuovo: li porta avanti, ridotti nella stessa proporzione del conto (`_porta_avanti_lo_stop`)
         vecchi = None
         if perche == "prelievo" and prima and st.get("massimo") is not None:
+            self._conto(c)                             # il saldo di adesso, per il prelevato misurato alla decisione (C298)
             vecchi = {"massimo": float(st["massimo"]), "massimo_dal": st.get("massimo_dal"),
                       "capitale_iniziale": float(st.get("capitale_iniziale") or 0.0), "prelevato": self._prelevato(st, prima)}
         st = super().parti_da_zero(c, st, now)
@@ -910,8 +911,12 @@ class ContoVeroG1(demo.DemoG1):
         cr["saldo_usdt_letto"] = round(float(cr.get("saldo_usdt_letto") or 0.0) + versato, 8)
         cr["valore_vero_all_avvio"] = float(cr["valore_vero_all_avvio"]) + versato
         cr["versamenti"] = (cr.get("versamenti") or []) + [{"ora": now, "usdt": round(versato, 2)}]
-        st["capitale_iniziale"] = float(st.get("capitale_iniziale") or 0.0) + versato
-        self._fissa_massimo(st, float(st.get("massimo", st["capitale_iniziale"] - versato)) + versato, now)
+        # revisione del 3 dicembre, C300: una regola sola nei due versi, in proporzione (come le quote di un fondo): il massimo dello stop
+        # e il capitale di partenza crescono quanto il conto (valore del bot più il versato, sul valore del bot); la distanza dallo stop in
+        # percentuale resta quella di prima, e versare e poi riprendere la stessa somma riporta tutto com'era
+        quota = (base + versato) / base if base > 0 else 1.0
+        st["capitale_iniziale"] = float(st.get("capitale_iniziale") or 0.0) * quota
+        self._fissa_massimo(st, float(st.get("massimo", st["capitale_iniziale"] / quota)) * quota, now)
         self._capitale_cr = float(cr["capitale"])
         self._scarto = float(cr["valore_vero_all_avvio"]) - float(cr["capitale"])
         self._scrivi("conto_ridotto", cr)
@@ -931,13 +936,16 @@ class ContoVeroG1(demo.DemoG1):
     def _prelevato(self, st: dict, cr: dict) -> float:
         """Il prelevato della fase che finisce: dai movimenti letti (C293), al massimo quanto il saldo era sotto il valore del bot
         quando il prelievo si è visto; senza movimenti letti (redditi in errore) quella differenza."""
-        pr = st.get("prelievo") or {}
-        stima = max(float(pr.get("valore_del_bot") or 0.0) - float(pr.get("saldo") or 0.0), 0.0)
+        # revisione del 3 dicembre, C298: misurato adesso, alla decisione (non alla prima lettura: un secondo prelievo nella stessa
+        # settimana conta), al massimo quanto il saldo di adesso è sotto il valore del bot; con i redditi in errore zero (una perdita
+        # non letta non diventa «prelevato»: lo stop resta dov'era, la scelta prudente)
         r = st.get("redditi") or {}
+        if int(r.get("errori") or 0) > 0 or self._saldo_usdt is None:
+            return 0.0
+        base = float(cr["capitale"]) + self._redditi
+        sotto = max(base - float(self._saldo_conto()), 0.0)
         netto = self._movimenti_da_aggiungere(r, cr)
-        if int(r.get("errori") or 0) == 0 and netto < 0:
-            return min(-netto, stima) if stima > 0 else -netto
-        return stima
+        return min(-netto, sotto) if netto < 0 else 0.0
 
     def _porta_avanti_lo_stop(self, st: dict, cr: dict, vecchi: dict, now: float) -> None:
         """Revisione del 3 dicembre 2026, C287: dopo un prelievo il massimo dello stop e il capitale di partenza (il pavimento del 65%)

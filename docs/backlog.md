@@ -938,6 +938,16 @@ scrivono con e senza le serie a incasso quasi fisso.
   (Medio: con un prelievo in attesa e un numero nuovo più basso nel file la fase resta «prelievo» e porta lo stop su quel capitale:
   portarlo avanti solo se il file non è cambiato); C300 (Medio, scelta: il versamento aggiunge in soldi, il prelievo riduce in
   proporzione; una regola sola nei due versi); il pavimento del «riparti» che scende dopo un prelievo di guadagni (W14); C301-C303 Bassi.
+  Quarto giro (4 dicembre, sezione «Quarto giro» dello stesso rapporto): chiusi C298 (il prelevato misurato alla decisione), C299 (il
+  file vince sul prelievo), C300 (versamenti e prelievi in proporzione, scelta della sessione). Il **capitale minimo** (C285) è stato tolto
+  dal commit: la prima versione (500 USDT come blocco duro) bloccava anche la fase nuova del prelievo (C304, Alto: con le posizioni aperte
+  e un prelievo che porta il saldo sotto il minimo, nessuna chiusura per settimane e lo stop a −90% del rimasto). Da rifare: con una fase in
+  corso la fase nuova del prelievo chiude tutto come oggi; dopo le chiusure, se il capitale è sotto il minimo, niente ribilancio e conto
+  vuoto con l'allarme; il minimo come blocco duro solo senza posizioni del bot; il valore (500) è da far scegliere al proprietario. Medi
+  nuovi: C305 (la quota del versamento si calcola sul valore senza gli utili non realizzati: con 200 di utili non realizzati e 1.000
+  versati lo stop scatta subito; usare il valore con gli utili non realizzati), C306 (il minimo deve guardare il capitale della fase, non
+  il saldo, se il file è più basso), C307 (con i redditi in errore alla decisione il prelevato diventa zero e un prelievo vero fa
+  scattare lo stop: rimandare il giro degli ordini con i redditi in errore). Basso C308.
 ### P37. Dall'audit del sistema del 26 novembre: le cose trovate e non fatte subito — trovata il 26-27 novembre 2026 (`audits/reports/2026-11-26-AUDIT_SISTEMA.md`)
 * **Per il proprietario (cambiano l'esame, decide lui)**: (a) la dispersione V dell'asticella toglie solo le prove perdenti (t sotto −3)
   e tiene le vincenti: ogni strategia buona trovata alza l'asticella di tutte; con la regola simmetrica la soglia delle prove nuove su 300

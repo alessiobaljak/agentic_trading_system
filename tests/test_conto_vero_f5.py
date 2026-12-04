@@ -235,11 +235,11 @@ def test_p8_dal_paper_di_f5_vero_al_conto_vero(tmp_path, monkeypatch):
 
 
 # ---- 3 dicembre 2026: il versamento con il ciclo del lunedì non sposta lo stop dal massimo vero (revisione, C287 e C294) ----
-def test_versamento_piccolo_il_massimo_resta_quello_vero_piu_il_versato(tmp_path, monkeypatch):
+def test_versamento_piccolo_il_massimo_cresce_in_proporzione(tmp_path, monkeypatch):
     """La prova V11 del revisore: il conto sale a 1.300 e scende a 900 (stop a 845, −35% da 1.300); il proprietario versa 10 USDT. Al
-    lunedì il versato si aggiunge senza chiudere niente: il massimo diventa esattamente 1.310 (nel file e su Firebase, stessa serie)
-    e lo stop 851,5. Con una fase nuova (prima del 3 dicembre per il prelievo) il massimo ripartirebbe da 910 e lo stop da 591,5;
-    senza lo spostamento del massimo resterebbe 1.300 e lo stop 845."""
+    lunedì il versato si aggiunge senza chiudere niente e il massimo cresce quanto il conto (C300, 4 dicembre: in proporzione, come il
+    prelievo): 1.300 × 910/900 = 1.314,44 (nel file e su Firebase, stessa serie), stop 854,39. Con una fase nuova il massimo
+    ripartirebbe da 910 e lo stop da 591,5; senza lo spostamento resterebbe 1.300 e lo stop 845."""
     from tests.test_demo_binance import _attese
     _attese(monkeypatch)
     finto = T._Vero()
@@ -277,10 +277,11 @@ def test_versamento_piccolo_il_massimo_resta_quello_vero_piu_il_versato(tmp_path
     d.tick(_giorno(M2))                                           # il lunedì: il versato entra
     assert not [q for q in _post(finto)[n:] if q["type"] == "MARKET" and q.get("reduceOnly") == "true"]   # nessuna chiusura
     st = d.carica()
-    assert abs(float(st["massimo"]) - 1310.0) < 0.01 and st["massimo_dal"] == dal
-    assert abs(fb.get_rtdb("/conto_vero/massimo")["valore"] - 1310.0) < 0.01 and fb.get_rtdb("/conto_vero/massimo")["dal"] == dal
+    assert abs(float(st["massimo"]) - 1300.0 * 910 / 900) < 0.01 and st["massimo_dal"] == dal
+    assert abs(fb.get_rtdb("/conto_vero/massimo")["valore"] - 1300.0 * 910 / 900) < 0.01
+    assert fb.get_rtdb("/conto_vero/massimo")["dal"] == dal
     d.tick(_giorno(M2, 1, 400))
-    assert abs(fb.get_rtdb("/conto_vero/stato")["stop_a"] - 851.5) < 0.01
+    assert abs(fb.get_rtdb("/conto_vero/stato")["stop_a"] - 0.65 * 1300.0 * 910 / 900) < 0.01
 
 
 def test_prelievo_piccolo_lo_stop_resta_alla_stessa_distanza(tmp_path, monkeypatch):
@@ -328,3 +329,47 @@ def test_prelievo_piccolo_lo_stop_resta_alla_stessa_distanza(tmp_path, monkeypat
     assert abs(fb.get_rtdb("/conto_vero/massimo")["valore"] - 1300.0 * 890 / 900) < 0.05
     d.tick(_giorno(M2, 1, 400))
     assert abs(fb.get_rtdb("/conto_vero/stato")["stop_a"] - 0.65 * 1300.0 * 890 / 900) < 0.05
+
+
+def test_due_prelievi_nella_stessa_settimana_contano_tutti_e_due(tmp_path, monkeypatch):
+    """Revisione del 3 dicembre, C298 (prova W2): prelievi di 10 e poi di 100 nella stessa settimana da 900. Il prelevato si misura
+    alla decisione (110), non alla prima lettura (10): massimo dello stop 1.300 × 790/900, non 1.300 × 890/900."""
+    from tests.test_demo_binance import _attese
+    _attese(monkeypatch)
+    finto = T._Vero()
+    finto.equity, finto.posizioni_vive = "1000", True
+    d, fb, finto = T._conto(tmp_path, monkeypatch, finto, capitale=None)
+    _f5(tmp_path, M0)
+    d.tick(_giorno(M0 + 2, 12))
+    _f5(tmp_path, M1)
+    d.tick(_giorno(M1))
+    d.tick(_giorno(M1, 1, 400))
+
+    def riga(tipo, importo, t):
+        return (tipo, int(t * 1000), importo, "USDT")
+    t = _giorno(M1 + 1, 10)
+    finto.equity = "1300"
+    finto.entrate.append(riga("REALIZED_PNL", 300.0, t - 600))
+    d.tick(t)
+    d.tick(t + 3700)
+    t2 = _giorno(M1 + 3, 10)
+    finto.equity = "900"
+    finto.entrate.append(riga("REALIZED_PNL", -400.0, t2 - 600))
+    d.tick(t2)
+    d.tick(t2 + 3700)
+    t3 = _giorno(M1 + 4, 10)
+    finto.equity = "890"
+    finto.entrate.append(riga("TRANSFER", -10.0, t3 - 120))
+    for k in range(3):
+        d.tick(t3 + 60 * k)
+    t4 = _giorno(M1 + 5, 10)
+    finto.equity = "790"
+    finto.entrate.append(riga("TRANSFER", -100.0, t4 - 120))
+    for k in range(3):
+        d.tick(t4 + 60 * k)
+    _f5(tmp_path, M2)
+    d.tick(_giorno(M2))
+    cr = fb.get_rtdb("/conto_vero/conto_ridotto")
+    assert cr["perche"] == "prelievo" and cr["capitale"] == 790.0
+    assert abs(cr["prelievo_portato_avanti"]["prelevato"] - 110.0) < 0.01
+    assert abs(float(d.carica()["massimo"]) - 1300.0 * 790 / 900) < 0.05

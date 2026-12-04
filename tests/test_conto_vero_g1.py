@@ -278,6 +278,28 @@ def test_capitale_il_versato_sono_i_movimenti_letti_non_un_reddito_non_ancora_le
     assert not {"prelievo", "saldo_sotto", "versamento", "capitale_in_attesa"} & set(st)
 
 
+def test_prelievo_e_numero_nuovo_nel_file_vince_il_file_senza_stop_portato(tmp_path, monkeypatch):
+    """Revisione del 3 dicembre, C299 (prova W3): un prelievo in attesa e poi un numero più basso nel file del capitale: la fase nuova
+    è quella del file (capitale 150) e lo stop non si porta avanti su quel capitale (il massimo riparte da 150)."""
+    _attese(monkeypatch)
+    finto = T._Vero()
+    finto.equity, finto.posizioni_vive = "280", True
+    d, fb, finto = T._conto(tmp_path, monkeypatch, finto, capitale=None)
+    _primo_ribilancio(d, tmp_path, finto)
+    finto.equity = "180"
+    finto.entrate.append(T._riga("TRANSFER", -100.0, dopo_s=3750))
+    for k in range(3):
+        d.tick(T.DOPO + 3800 + 60 * k)
+    assert d.carica()["prelievo"]["saldo"] == 180.0
+    (tmp_path / "conto_vero_capitale").write_text("150")
+    d.tick(T.DOPO + 4100)
+    T._decisione(tmp_path, T.GIORNO + 2)
+    d.tick(G2)
+    cr = fb.get_rtdb("/conto_vero/conto_ridotto")
+    assert cr["capitale"] == 150.0 and cr["perche"].startswith("numero nuovo nel file") and "prelievo_portato_avanti" not in cr
+    assert float(d.carica()["massimo"]) == 150.0
+
+
 def test_capitale_con_il_file_un_saldo_piu_alto_non_e_un_versamento(tmp_path, monkeypatch):
     """Revisione del 3 dicembre, C286: con il file `ops/conto_vero_capitale` la fase è limitata da lui (qui 200 su un saldo di 280) e
     il saldo resta sempre sopra il valore del bot: non è un versamento, e una perdita non si ricarica dal resto del conto."""
