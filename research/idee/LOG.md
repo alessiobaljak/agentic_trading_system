@@ -247,3 +247,10 @@ file delle prove; la riga nel registro la scrive la sessione principale.
   novembre; 600 conti dal 30 novembre con le liquidazioni): ogni uso (copia, contrario, giudice, mappa) è già 132, 135, 151, 152 e le prove 163, 164;
   un segnale «quota netta dei conti grandi per moneta» sarebbe una variante di 135 con 5 settimane di storia; (4) fatti gravi (10 fogli): è l'idea 158,
   misura dopo 40 casi. Nessuna riga di registro.
+
+- 4 dicembre 2026 (giro delle 08:17, compito del proprietario: «G1 su Hyperliquid»): **una prova con regole scritte: GH**
+  (`research/idee/bozze_2026-12-04/GH.md (spostata in `research/programma7/CENTODECIMA.md`, prova 172)`). Domanda: il motore di G1 (F5 decisa ogni giorno, prova 57/PRIMA) con funding e prezzi di Hyperliquid guadagna come su Binance, e
+  metà e metà migliora la strada del conto? Controllato con `--cerca "altra borsa"`, `hyperliquid`, `bybit`, `okx`: nessuna prova usa Hyperliquid come mercato dove operare
+  (135, 137, 163 sono segnale o arbitraggio). Dati: funding orario e candele giornaliere di 213 monete già scaricati dalla 163; mancano i perpetui solo di Hyperliquid
+  (HYPE e altri) e i ritirati. Spese: livello base 0,045% a mercato e 0,015% maker (documentazione ufficiale), scarto non ufficiale, fissato uguale a Binance con un controllo severo.
+  2 varianti (A solo Hyperliquid, B metà e metà), esame dal 1° gennaio 2024 (143 settimane circa). Non è un'idea da manuale: è l'estensione di una strategia in corso, chiesta dal proprietario.
