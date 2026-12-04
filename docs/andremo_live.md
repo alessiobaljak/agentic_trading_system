@@ -1437,3 +1437,6 @@ paper di G1 ha fatto +3,28% e il demo +2,11% (`0805`): conferma quanto misurato 
 paura per la cifratura dopo l'avviso delle agenzie americane); voce 14: nessun «sì». Ribilancio della mezzanotte regolare (demo 11
 ordini, 0 rifiutati, registro senza errori); dal 9 novembre demo +6,92%, paper G1 +6,07%, F5 nel paper +18,46% dalla partenza (`0807`).
 Controlli in avanti: niente di nuovo. Niente di nuovo capito.
+**4 dicembre, mattino**: raccolta delle 06:14 (26 articoli nuovi, 24 fonti su 25); Hyperliquid e giudice aggiornati (29 giri); programma
+5 con i dati fino al 2 dicembre: nessuna procedura a 400 trade; programma 6 con i dati fino al 2 dicembre, monete entrate uguali.
+Niente da dire al proprietario (non è lunedì, nessuna candidata passa). Niente di nuovo capito.
