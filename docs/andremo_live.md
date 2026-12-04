@@ -1445,3 +1445,7 @@ committati il prelevato misurato alla decisione, il file che vince sul prelievo,
 live-path-reviewer, APPROVE); il capitale minimo tolto e da rifare (bloccava la fase nuova del prelievo); due scelte per il proprietario
 nella sua lista. Progetto 2 (G1 su Hyperliquid): prova 172, regole scritte, verificate e chiuse prima del calcolo, in calcolo. **Capito**:
 un limite «duro» come il capitale minimo deve lasciare sempre libere le chiusure, altrimenti protegge al contrario.
+**4 dicembre, pomeriggio, progetto 2**: la prova 172 (G1 su Hyperliquid) dice **no**: da sola −5,0% l'anno (il funding incassato, +25,8%,
+lo perde sul prezzo, −21,9%, e sulle spese, 8,9%); metà e metà con Binance +21,7% l'anno contro +58,9% di G1 solo su Binance nelle stesse
+144 settimane (`research/programma7/RISULTATI_CENTODECIMA.md`). **Capito**: il vantaggio di G1 sta nel funding di Binance; su Hyperliquid
+il funding segue di più il prezzo e non lascia guadagno. Il progetto 2 è chiuso; resta il progetto 1 (il conto vero).
