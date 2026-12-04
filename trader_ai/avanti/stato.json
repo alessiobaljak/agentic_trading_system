@@ -1920,8 +1920,8 @@
  "conto_mezzanotte": 923.3973395680748,
  "fermo_fino": null,
  "esaurito": false,
- "ultima": "2026-12-04T01:45:00.679107+00:00",
- "ultimo_scarto": "la tua risposta delle 01:45 non è stata letta (errore: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access t): nessuna azione eseguita",
+ "ultima": "2026-12-04T02:00:12.419015+00:00",
+ "ultimo_scarto": "la tua risposta delle 02:00 non è stata letta (errore: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access t): nessuna azione eseguita",
  "cambi_approccio": 21,
  "approccio": "Opero solo se MACD 15m, istogramma MACD 30m e posizione rispetto all'EMA50 15m concordano su candele chiuse; in range solo dopo la rottura di un estremo, limite sul ritest, stop oltre la struttura, obiettivo prima dell'ultimo livello che ha respinto.",
  "aperta": null,
@@ -2272,14 +2272,14 @@
  "discesa_dalle": "2026-12-04T00:00:11.141987+00:00",
  "massimo_giorno": 923.3973395680748,
  "discesa_max_giorno": 0.0,
- "ultimo_costo_massimo": 0.4987,
+ "ultimo_costo_massimo": 0.4995,
  "stat_giorno": {
-  "chiamate": 8,
-  "costo": 3.995302,
+  "chiamate": 9,
+  "costo": 4.494753,
   "esiti": {
-   "errore": 8
+   "errore": 9
   },
-  "durata_tot": 3.1,
+  "durata_tot": 3.5,
   "durata_max": 0.6,
   "uscita_tot": 0
  },
