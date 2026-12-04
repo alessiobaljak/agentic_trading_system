@@ -104,8 +104,7 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
    rifare con C304-C307): le correzioni rimaste (backlog P36: C298, C299, C300, C283, C285, 180,
    181, C281), la proposta per il problema 54 (ii), la prova «solo riduzione» sul demo, una revisione sola alla fine; le cose del
    proprietario in `docs/da_fare_proprietario.md`.
-2. **G1 su un'altra borsa**: prova 172 (Hyperliquid, `research/programma7/CENTODECIMA.md`), regole verificate e ambiguità chiuse il
-   4 dicembre, in calcolo da strategy-researcher.
+2. ~~**G1 su un'altra borsa**~~: chiuso il 4 dicembre, la prova 172 dice no (G1 su Hyperliquid −5,0% l'anno; metà e metà peggiora G1).
 
 ## Prossimi passi
 - **Ogni lunedì, prova 170 (DX) in raccolta**: `python3 -m research.programma7.dx_raccolta` (prezzi dei pool della catena, solo la
