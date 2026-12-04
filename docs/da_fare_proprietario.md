@@ -19,6 +19,12 @@ Prima che il conto vero possa guadagnare servono queste cose sue, in quest'ordin
 
 Le decisioni sì o no del revisore (lettere a-l di `docs/conto_vero.md`): la sessione propone le risposte, al proprietario basta «ok».
 
+Due scelte sue (4 dicembre), con la proposta della sessione:
+- **Capitale minimo**: sotto quale saldo il conto vero non deve operare? Proposta: 500 USDT (sotto, F5 regge male per i minimi di
+  Binance); sotto il minimo il bot chiude tutto e resta vuoto finché non si versa.
+- **Versamenti e prelievi**: lo stop di sicurezza segue il rendimento (in proporzione, come le quote di un fondo: versare in un momento
+  di perdita non dà più spazio allo stop) o i soldi (si somma il versato)? Proposta: in proporzione, com'è oggi nel codice.
+
 ## Cosa fa la sessione nel frattempo (senza aspettare)
 Le correzioni rimaste per l'accensione (backlog P36: il secondo prelievo nella stessa settimana, il file del capitale con un prelievo,
 una regola sola per versamenti e prelievi, lo stop dopo un prelievo, il capitale minimo, i pesi fermi fino a 7 giorni), la proposta per

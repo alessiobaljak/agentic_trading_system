@@ -1440,3 +1440,8 @@ Controlli in avanti: niente di nuovo. Niente di nuovo capito.
 **4 dicembre, mattino**: raccolta delle 06:14 (26 articoli nuovi, 24 fonti su 25); Hyperliquid e giudice aggiornati (29 giri); programma
 5 con i dati fino al 2 dicembre: nessuna procedura a 400 trade; programma 6 con i dati fino al 2 dicembre, monete entrate uguali.
 Niente da dire al proprietario (non è lunedì, nessuna candidata passa). Niente di nuovo capito.
+**4 dicembre, 08:17-11:00 UTC, giro e blocco del progetto**: raccolta e controlli come sempre. Progetto 1 (conto vero): corretti e
+committati il prelevato misurato alla decisione, il file che vince sul prelievo, versamenti e prelievi in proporzione (quarto giro di
+live-path-reviewer, APPROVE); il capitale minimo tolto e da rifare (bloccava la fase nuova del prelievo); due scelte per il proprietario
+nella sua lista. Progetto 2 (G1 su Hyperliquid): prova 172, regole scritte, verificate e chiuse prima del calcolo, in calcolo. **Capito**:
+un limite «duro» come il capitale minimo deve lasciare sempre libere le chiusure, altrimenti protegge al contrario.
