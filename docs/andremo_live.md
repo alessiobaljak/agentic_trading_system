@@ -1429,3 +1429,7 @@ l'ok del proprietario. Ricerca nuova: la prova 170 in raccolta, nessuna altra pr
 nuovo; GitHub verde, monitor e stato lanciati a mano. Il battito della macchina era fermo alle 23:20 ed è ripartito alle 00:21 (un'ora di
 pausa dell'agente intorno alla mezzanotte; il ribilancio si legge alle 04:17). Conto vero: il riavvio aspetta l'ok del proprietario.
 Niente di nuovo capito.
+**4 dicembre, 01:16 UTC, riavvio del bot** (ok del proprietario: «Riavvia il bot»; fatto dopo la finestra del ribilancio del demo,
+`ops/results/0803`): il processo esegue il commit afa7c94 (con il conto vero senza tetto, i versamenti e i prelievi corretti); DRY_RUN
+vero, vecchio sistema fermo, conto vero spento, nessun errore (`ops/results/0804`, `0805`). Il 3 dicembre, con il Bitcoin a −10,3%, il
+paper di G1 ha fatto +3,28% e il demo +2,11% (`0805`): conferma quanto misurato sul passato (`misure_g1/G1_F5_MERCATO_SU_GIU.md`).
