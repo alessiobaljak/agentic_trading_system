@@ -208,6 +208,19 @@ l'agente sono giu', ed e' un'informazione che vale la pena dare subito.
   (`gh run list --workflow tests.yml --limit 2 -R alessiobaljak/agentic_trading_system`): dal 19 ottobre al 27 novembre 2026
   erano rossi e nessuno se n'era accorto (audit del 26-27 novembre). Una libreria nuova della ricerca va in `requirements-ricerca.txt`.
 
+## Come lavorare (4 dicembre 2026, l'autocritica approvata dal proprietario: «sistemi i punti dall 1 al 4»)
+
+1. **Proporzione.** Le regole di sicurezza restano tutte (DRY_RUN, segreti, live-path-reviewer sul percorso degli ordini, ok del
+   proprietario per riavvi e soldi veri). Ma: le modifiche al percorso degli ordini si raccolgono e passano dal revisore **una volta per
+   gruppo**, non a ogni ritocco; i problemi Medi e Bassi non fermano un commit (vanno nel backlog), solo Bloccanti e Alti; nessuna
+   procedura nuova senza chiedersi «porta profitto o evita una perdita vera?».
+2. **Un progetto grande alla volta, fino in fondo.** I giri delle 4 ore fanno solo raccolta e controlli; il lavoro vero va avanti in
+   blocchi lunghi sul progetto in corso, scritto in cima a `docs/SESSION_STATE.md`, finché non è finito.
+3. **Spingere, non aspettare.** Quello che serve dal proprietario sta in una lista sola, corta, con cosa sblocca ogni passo
+   (`docs/da_fare_proprietario.md`); gliela si mette davanti quando blocca e nel riepilogo del lunedì.
+4. **Proporre per primi.** Ogni risposta al proprietario, quando serve, finisce con la cosa che vale di più adesso, proposta dalla
+   sessione.
+
 ## Subagent: quando usarli (`.claude/agents/`, dal 7 novembre 2026)
 
 Principio del proprietario: chi scrive una strategia non la valuta, chi la valuta non la modifica; il paper lo decide la sessione principale, demo e soldi veri il proprietario.

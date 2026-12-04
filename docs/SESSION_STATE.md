@@ -99,6 +99,12 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
   demo di Binance non ha): prima decidere come trattare le monete mancanti.
 - Allocatore: la miscela sopra i 500 USDT e la regola della sostituzione (`allocazione/REGOLE.md`).
 
+## Progetto in corso (4 dicembre 2026, approvato dal proprietario: «Sì, parti da queste»)
+1. **Accendere il conto vero con F5** (tutto il saldo dei future): le correzioni rimaste (backlog P36: C298, C299, C300, C283, C285, 180,
+   181, C281), la proposta per il problema 54 (ii), la prova «solo riduzione» sul demo, una revisione sola alla fine; le cose del
+   proprietario in `docs/da_fare_proprietario.md`.
+2. **G1 su un'altra borsa** (per esempio Hyperliquid): prova sul passato con le regole scritte prima.
+
 ## Prossimi passi
 - **Ogni lunedì, prova 170 (DX) in raccolta**: `python3 -m research.programma7.dx_raccolta` (prezzi dei pool della catena, solo la
   tabella giornaliera; il servizio gratuito tiene 180 giorni, quindi niente buchi se si lancia almeno ogni 41 giorni); commit di

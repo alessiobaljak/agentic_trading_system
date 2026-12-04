@@ -261,3 +261,10 @@ resta; a fine giro nessun messaggio al proprietario, nemmeno «niente di nuovo»
 risultato importante o un problema. Il testo della routine è aggiornato con questa regola. Le idee nuove restano una volta al giorno
 (giro delle 08:17). Lo stesso giorno il proprietario ha chiesto il riavvio del bot (fatto dopo la finestra del ribilancio del demo) e
 un'analisi di G1 e F5 quando il mercato scende o sale (`research/programma7/misure_g1/G1_F5_MERCATO_SU_GIU.md`).
+* Più tardi, lo stesso giorno, dopo l'autocritica della sessione («non sto facendo tutto il possibile»: troppe procedure, lavoro a
+  pezzi, aspettare invece di spingere, rispondere invece di proporre): «Ok mi piace la tua autocritica sistemi i punti dall 1 al 4».
+  Fatto: in `CLAUDE.md` la sezione «Come lavorare» (proporzione nelle revisioni senza toccare le regole di sicurezza; un progetto
+  grande alla volta; la lista unica delle cose del proprietario in `docs/da_fare_proprietario.md`; proporre per primi); la routine
+  delle 4 ore fa solo raccolta e controlli, il lavoro di ricerca e di miglioramento va nel blocco quotidiano delle 08:17 sul progetto in
+  corso (cima di `docs/SESSION_STATE.md`: accendere il conto vero con F5; G1 su un'altra borsa). Le decisioni del 5, 11 e 22 novembre
+  (migliorare G1, ricerca nuova, idee provate da sole) restano: cambiano solo il ritmo e il modo, un blocco al giorno invece di ogni 4 ore.
