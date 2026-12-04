@@ -196,6 +196,8 @@ l'agente sono giu', ed e' un'informazione che vale la pena dare subito.
 * **Corto, come a un bambino (26 nov 2026)**: «non mostrarmi i ragionamenti nella risposta, rispondi solo quando hai finito e sii conciso,
   breve e chiaro come se parlassi ad un bambino». Niente messaggi di avanzamento né spiegazioni dei passaggi: a lavoro finito poche righe
   semplici con l'esito e cosa serve da lui.
+* **I giri delle 4 ore non si mostrano (4 dic 2026)**: «tienili ma non mostrarli a schermo come risposte»: raccolta e controlli
+  vanno solo nel diario; al proprietario si scrive solo per un risultato importante o un problema.
 * **Prima la risposta, poi il perche'.** Se la risposta e' "no", che sia la prima
   parola.
 * **Un numero va con la sua fonte.** "224 coppie a 1 pass" va bene se viene da un

@@ -252,3 +252,12 @@ caso in live andremo con quella e partiremo con 1k live solo per tua info». Cos
   limite tecnico di 10 milioni contro un saldo letto sbagliato. Anche i **versamenti** entrano: il saldo vero sopra il valore del bot in
   tre letture di fila, alla decisione dopo, si aggiunge al capitale, al capitale di partenza e al massimo dello stop, senza chiudere
   niente (revisione del 3 dicembre: una fase nuova avrebbe azzerato lo stop sul massimo vero). Il file `ops/conto_vero_capitale`, se c'è, resta solo un limite più basso facoltativo.
+
+
+## 4 dicembre 2026: i giri delle 4 ore restano, senza risposte a schermo
+Le parole del proprietario: «Se quello dei 4 ore sono raccolta dati e controlli tienili ma non mostrarli a schermo come risposte».
+La routine delle 4 ore (raccolta delle notizie e delle posizioni di Hyperliquid, controlli in avanti, test di GitHub, monitor e stato)
+resta; a fine giro nessun messaggio al proprietario, nemmeno «niente di nuovo»: il giro va solo nel diario. Si scrive solo per un
+risultato importante o un problema. Il testo della routine è aggiornato con questa regola. Le idee nuove restano una volta al giorno
+(giro delle 08:17). Lo stesso giorno il proprietario ha chiesto il riavvio del bot (fatto dopo la finestra del ribilancio del demo) e
+un'analisi di G1 e F5 quando il mercato scende o sale (`research/programma7/misure_g1/G1_F5_MERCATO_SU_GIU.md`).
