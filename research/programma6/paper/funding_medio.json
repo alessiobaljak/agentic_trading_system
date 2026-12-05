@@ -2,7 +2,7 @@
  "regola": "idea 45 (paper/REGOLE.md, sezione 18): F5 con l'esposizione dimezzata quando il funding medio dei 7 giorni dell'universo e' sotto -11% l'anno",
  "inizio": "2026-11-30",
  "soglia_annua": -0.11,
- "dati_fino_al": "2026-12-02",
+ "dati_fino_al": "2026-12-03",
  "settimane": [],
  "totale": null,
  "settimana_in_corso": {
