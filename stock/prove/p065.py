@@ -116,9 +116,10 @@ AMBIGUITA = [
      "l'ora (in un giorno di festa a Francoforte il movimento parte lo stesso dalle 11:30)."),
     ("* **Le barre di 30 minuti dei fondi**: le regole le elencano fra i dati, ma nessuna regola le usa (il movimento è dello SPY, ingresso e "
      "uscita sono alle aste, con le barre al giorno): si scaricano e se ne contano soltanto i giorni."),
-    ("* **Il fondo tolto**: più di 20 giorni di borsa di fila del calendario (dal 2 gennaio 2015 al 31 dicembre 2024, anche all'inizio o alla "
-     "fine) senza la barra al giorno rettificata: il fondo esce da tutta la prova e si dice. Se succede allo SPY (barre al giorno o di 30 "
-     "minuti) il programma si ferma."),
+    ("* **Il fondo tolto**: più di 20 giorni di borsa di fila del calendario (dal primo giorno con la barra al giorno dello SPY, che deve "
+     "essere entro il 4 gennaio 2016, al 31 dicembre 2024, anche alla fine) senza la barra al giorno rettificata: il fondo esce da tutta la "
+     "prova e si dice. Se succede allo SPY (barre al giorno o di 30 minuti) il programma si ferma; anche se le barre al giorno dello SPY "
+     "cominciano dopo il 4 gennaio 2016 (ambiguità chiuse il 5 dicembre)."),
     ("* **Le barre che mancano**: un fondo scelto (o lo SPY) senza la barra al giorno, rettificata o come scambiata, il giorno "
      "dell'ingresso non entra e si conta (il posto resta preso: la scelta si fa prima di conoscere la chiusura). All'uscita, una parte "
      "senza la barra del giorno di borsa dopo esce alla prima apertura in cui la barra c'è (si conta); intanto vale l'ultima chiusura vista, "
@@ -127,12 +128,13 @@ AMBIGUITA = [
      "all'apertura)."),
     ("* **La fine del periodo**: le decisioni del 31 dicembre 2024 (l'uscita sarebbe il 2 gennaio 2025) entrano, pagano i costi d'ingresso "
      "e valgono la chiusura del 31 dicembre 2024, senza uscita e senza costi d'uscita: il periodo chiuso non si usa. **L'inizio**: il conto "
-     "è in contanti (100'000 dollari) alla chiusura del 31 dicembre 2015; il primo rendimento è quello del 4 gennaio 2016, costi "
-     "d'ingresso compresi."),
+     "è in contanti (100'000 dollari) alla chiusura del giorno di borsa prima della prima decisione, il primo giorno dal 4 gennaio 2016 con "
+     "almeno 200 giorni di movimenti nella storia (il 4 gennaio 2016 se le barre ci sono dal 2015; altrimenti più tardi: lo dice la riga "
+     "«Da quando»); il primo rendimento è quello di quel giorno, costi d'ingresso compresi. Lo SPY dell'esame sugli stessi giorni."),
     ("* **I contanti al tasso dei buoni del Tesoro** (come le prove 58-63): ogni giorno la parte del conto in contanti alla chiusura prima "
      "(compresi i soldi della vendita allo scoperto: con le due parti uguali sono quasi tutto il conto) per il DTB3 del giorno prima /360 "
      "per i giorni di calendario. Senza FRED il programma si ferma prima di Alpaca; senza il calendario di Alpaca prima dei prezzi; il "
-     "calendario deve cominciare entro il 5 gennaio 2015 e arrivare al 31 dicembre 2024. Seduta intera: dalle 9:30 alle 16:00."),
+     "calendario deve cominciare entro il 4 gennaio 2016 e arrivare al 31 dicembre 2024. Seduta intera: dalle 9:30 alle 16:00."),
     ("* **Oltre i contanti** (come le prove 59-63, con le loro funzioni): ogni Sharpe, il t, l'asticella e i trimestri sono sui rendimenti "
      "meno i contanti dello stesso giorno; le correlazioni restano sui rendimenti. Le serie salvate sono i rendimenti con i costi e con i "
      "contanti al tasso. **L'asticella** usa le serie salvate prima del lancio (senza le `P065_` di un lancio di prima) più le 2 della "
@@ -863,8 +865,8 @@ def divisioni(x: Sequence[tuple[date, str, float]], per_fondo: bool = True) -> s
                                             if f in pf.index) + "."
     a = pd.Series([v for _, _, v in x], index=[d.year for d, _, _ in x]).groupby(level=0).agg(["mean", "size"])
     testo += " Per anno: " + " ".join(f"{y}: {r['mean'] / PB:+.1f} ({int(r['size'])})" for y, r in a.iterrows()) + "."
-    return (testo + f" Fino al 2019: {media_pb(v for d, _, v in x if d.year < 2020)}; dal 2020: "
-            f"{media_pb(v for d, _, v in x if d.year >= 2020)}.")
+    return (testo + f" Fino al 2019: {media_pb(v for d, _, v in x if d.year < 2020)}{t_per_giorno(r for r in x if r[0].year < 2020)}; "
+            f"dal 2020: {media_pb(v for d, _, v in x if d.year >= 2020)}{t_per_giorno(r for r in x if r[0].year >= 2020)}.")
 
 
 def righe_dei_dati(c: dict) -> list[str]:
