@@ -1098,3 +1098,5 @@
 {"ora": "2026-12-05T05:45:15.503946+00:00", "motivo": "candela da 15 minuti chiusa", "stato": "tetto", "prezzo": 44514.85206522, "conto": 923.4, "guadagno_giorno": 0.0, "guadagno_netto": 0.0, "costo": 0.0, "speso_oggi": 4.995, "impronta": "b83bbe4be7b6"}
 {"ora": "2026-12-05T06:00:26.753031+00:00", "motivo": "candela da 15 minuti chiusa", "stato": "tetto", "prezzo": 44294.7, "conto": 923.4, "guadagno_giorno": 0.0, "guadagno_netto": 0.0, "costo": 0.0, "speso_oggi": 4.995, "impronta": "024e7ec3c3fa"}
 {"ora": "2026-12-05T06:15:06.728913+00:00", "motivo": "candela da 15 minuti chiusa", "stato": "tetto", "prezzo": 44711.4, "conto": 923.4, "guadagno_giorno": 0.0, "guadagno_netto": 0.0, "costo": 0.0, "speso_oggi": 4.995, "impronta": "afac7c3ce5fb"}
+{"ora": "2026-12-05T06:23:44.961459+00:00", "evento": "acceso", "commit": "5b7dde6e", "moneta": "BTCUSDT", "conto": "simulato"}
+{"ora": "2026-12-05T06:30:01.138957+00:00", "motivo": "candela da 15 minuti chiusa", "stato": "tetto", "prezzo": 44789.70697901, "conto": 923.4, "guadagno_giorno": 0.0, "guadagno_netto": 0.0, "costo": 0.0, "speso_oggi": 4.995, "impronta": "fc8008982189"}
