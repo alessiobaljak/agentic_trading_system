@@ -468,6 +468,22 @@ Fonti: [IB1] https://ibkrcampus.com/campus/ibkr-api-page/cpapi-v1/ ; [IB2] https
   SPY, e di più sulle azioni singole (scarto da 0,8 a 5,8 punti base).
 * **I dati di Alpaca vanno sempre confrontati con una seconda fonte**: senza, l'asticella sarebbe stata più bassa del vero.
 
+## Cosa abbiamo capito dal 3 al 5 dicembre 2026 (prove 62-66, tutte bocciate; 159 nel conto)
+
+* **Fuori dalle 500 grandi gli effetti degli studi ci sono, ma piccoli o finiti.** La fine del silenzio degli analisti dopo la
+  quotazione rendeva +1,29% fino al 2019 e niente dal 2020 (prova 62); le piccole con gli utili contro tutte le piccole guadagnano poco
+  (prova 63); i fondi dei paesi esteri reagiscono davvero troppo allo SPY, ma +5,5 punti base a operazione contro costi tre volte più
+  grandi (prova 65).
+* **Comprare call invece delle azioni costa**: Sharpe 0,70 contro 0,73 dello SPY e nel 2022 −26% contro −18% (prova 64): la perdita
+  «limitata» si ripete ogni mese in una discesa lenta.
+* **Le obbligazioni del Tesoro negli ultimi giorni del mese** (prova 66) sono la prima idea da settimane che passa l'esame della miscela
+  e una revisione separata (tre revisori, codice indipendente): +0,22% al mese nel 2016-2024 (t 3,6), anche dopo lo studio. Ma nel
+  periodo chiuso l'effetto scende a +0,09% al mese e da giugno a settembre 2026 le 4 finestre sono in perdita: **bocciata** (prova 66b).
+  Già dal 2021 la parte, al netto dei costi, era debole: un effetto di calendario pubblicato si consuma, come le crypto insegnano.
+* **La ricerca di idee del 5 dicembre** (quattro angoli, un revisore per idea): 11 idee, una sola tenuta (la 66). Le idee con un perché
+  forte e dati gratuiti per le azioni e i fondi americani stanno finendo; le leve di profitto che restano sono la miscela con la leva
+  (decisione del proprietario) e dati nuovi.
+
 ## Cosa non è fatto, e perché
 
 * ~~I prezzi del periodo chiuso (dal 2025) non sono stati scaricati~~ (superato: il periodo chiuso è stato aperto 8 volte, per
