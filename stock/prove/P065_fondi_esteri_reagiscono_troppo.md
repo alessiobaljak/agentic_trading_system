@@ -72,3 +72,20 @@ non grandi (dovrebbe essere vicino a zero); lo scarto misurato di ogni fondo; qu
 
 **Se passa uno dei due esami:** revisore separato, poi il periodo chiuso (dal 2 gennaio 2025 al 30 settembre 2026) una volta: la famiglia
 «fondi esteri» non l'ha mai usato.
+
+## Ambiguità chiuse il 5 dicembre 2026, prima del calcolo (dalla revisione del programma)
+
+* **Se Alpaca non ha le barre del 2015** (gli scarichi delle altre prove partono tutti dal 2016): la soglia dei 252 giorni si costruisce
+  con le barre che ci sono, e le decisioni cominciano dal primo giorno con almeno 200 giorni di movimenti (circa ottobre 2016). Il buco
+  iniziale non conta come «fondo senza barre»: i buchi si contano dal primo giorno con le barre dello SPY, che deve essere entro il 4
+  gennaio 2016. I risultati dicono da quando partono le decisioni.
+* **Il tetto di 10**: il movimento è quello dello SPY, quindi gli 8 fondi europei hanno sempre lo stesso rango, e così i 6 dell'Asia; dentro
+  una regione decide l'ordine alfabetico, come scritto (nei giorni grandi per tutte e due restano fuori sempre gli stessi). Si lascia
+  così: è la regola scritta prima.
+* **Le aste** sono l'apertura e la chiusura delle barre al giorno di Alpaca (come le prove 36 e 45); per lo SPY a volte differiscono dalle
+  ufficiali: è rumore, scritto come limite nei risultati.
+* **Lo SPY di ogni fondo è un ordine a sé**, con i suoi costi (la lettura più cara). **Lo scarto** si misura su 60 giorni a caso (seme
+  65), ai minuti 9:31 e 15:59, con la mediana; sotto 20 misure, 5 punti base. **Le feste delle borse di casa** non si guardano (l'ora è
+  fissa): le operazioni in quei giorni restano dentro.
+* **Il t delle letture** si dà anche sulla media di ogni giorno (le operazioni dello stesso giorno non sono indipendenti).
+
