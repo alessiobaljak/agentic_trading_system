@@ -4,8 +4,8 @@
  "ordini": [],
  "algo": [],
  "leva": 5,
- "ultimo_minuto_ms": 1796491260000,
- "ultimo_funding_ms": 1796491291711,
+ "ultimo_minuto_ms": 1796491860000,
+ "ultimo_funding_ms": 1796491919930,
  "movimenti": [
   {
    "ora_ms": 1795592831364,
