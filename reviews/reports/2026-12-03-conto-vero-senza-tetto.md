@@ -1015,3 +1015,550 @@ Alti: 54 (ii), **C304**. Medi: 70, 180, 181, C281, C283, C289, **C305, C306, C30
 C290-C292, C295-C297, C301, C302, **C308**. Fuori dal codice: regole di Firebase pubblicate e pulsanti provati; la «solo riduzione»
 sotto il minimo vista sul demo; margine di mantenimento delle monete di F5; prove S1b, S2b, S4 e `mutazioni2.py` rifatte; W13, Z1, Z2,
 Z3b, Z5 rifatte dopo le correzioni; le decisioni di Alessio sul minimo e sulla proporzione; revisione nuova sul commit dell'accensione.
+
+## Quinto giro (5 dicembre 2026, mattina)
+
+### Riepilogo e verdetto
+
+**REQUEST CHANGES per il commit così com'è** (un problema Alto nuovo, C309, nato con il minimo rifatto); **REQUEST CHANGES per
+l'accensione**. Conto vero spento, `DRY_RUN` vero, niente riavvio: oggi nessuno di questi problemi può dare un ordine.
+
+- Le correzioni del gruppo fanno quello che dicono nei casi per cui sono nate (prove rifatte sul codice nuovo, tabella sotto):
+  - **C304 chiuso per il caso Z2**: il lunedì dopo il prelievo che porta il saldo a 400 si chiude tutto con «solo riduzione», non si
+    riapre, la decisione si segna fatta; dal giro dopo l'allarme dice «il conto resta vuoto finché il saldo non torna sopra»; con un
+    versamento (Z2c, Z12: saldo 700) il lunedì dopo si riparte con tutto, fase «saldo tornato sopra il minimo», massimo 700.
+  - **C285** (prima accensione): 499,99 non parte, 500 sì (Z15).
+  - **C306 chiuso**: il file a 300 con il saldo a 1.000 non vale; alla prima accensione niente ordini (Z3b); a metà settimana niente
+    ordini nuovi e posizioni tenute con l'allarme `capitale` (Z3), come per ogni file sbagliato dal 28 novembre.
+  - **C305 chiuso**: Z1 ora dà massimo 2.744,44, stop 1.783,89, nessuno stop (nel quarto giro: stop subito, «−39,8%»).
+  - **C307 chiuso per Z5**: con i redditi in errore la fase aspetta; al giro con i redditi letti prelevato 400, massimo 600, nessuno
+    stop; lo stesso dopo tre giorni di redditi rotti (Z13).
+  - `sopra_il_minimo` non resta appeso: saldo che riscende sotto 500 prima del lunedì (Z10: niente fase, niente ordini), file scritto
+    dopo (Z11: vince il file, 800), il lunedì dopo la ripartenza (Z9: nessuna fase nuova, solo il ribilancio), pulsante e «riparti» da
+    vuoto (Z12).
+- Ma:
+  - **C309 (Alto, nato con questo diff)**: se alla fase nuova sotto il minimo Binance rifiuta una chiusura, quella posizione resta
+    aperta senza fine: `ribilancia` segna la decisione fatta senza guardare il conto, nessuno la richiude e l'allarme dice «il conto
+    resta vuoto». Se poi Alessio, leggendo «vuoto», preleva quello che Binance gli lascia prelevare, il minimo (motivo duro) blocca la
+    fase nuova del prelievo e lo stop guarda il valore del bot: nella prova il conto vero arriva a zero (Binance liquida) mentre il bot
+    vale ancora 300 sopra lo stop a 260 (Z7, Z7b). Senza il minimo, come nel commit di adesso, il ribilancio sistema la posizione
+    nello stesso giro (Z7c).
+  - **C310 (Medio)**: con il file del capitale e la fase sotto il minimo il conto resta vuoto per sempre anche con il saldo di nuovo
+    sopra, e l'allarme chiede un versamento già fatto (Z8).
+  - **C311 (Medio)**: il minimo guarda il capitale della fase, non il valore: dopo un «riparti» (Z6, 480 USDT) o con le perdite (Z4,
+    490) F5 lavora sotto 500, fino al pavimento (325 con un capitale di 500).
+  - **C312 (Medio)**: con i redditi illeggibili a lungo la fase del prelievo aspetta senza limite, con le posizioni della fase vecchia
+    e lo stop sul valore del bot (C283 senza la fine del lunedì).
+  - **C313 (Basso)**: testi, prove e test (sotto).
+- Strade per il commit (sceglie la sessione principale):
+  1. correggere C309 (proposta sotto, controprova eseguita) con Z7 come test e rimandarmi solo quella parte; nello stesso commit,
+     se si vuole, C310 (una condizione tolta, controprova eseguita) e il test Z9 (C313);
+  2. committare **solo C305 e C307** (il calcolo della quota sul valore, l'attesa con i redditi in errore e i loro due test), senza
+     niente del minimo (costante, attributo, `capitale_voluto`, i tre punti di `motivo_niente_ordini`, `_fase_dal_saldo`, la riga di
+     `parti_da_zero`, il ramo di `ribilancia`, i tre test `test_minimo_*` e ogni riga dei test che nomina `CAPITALE_MINIMO`: l'aiuto
+     `_conto`, `test_p8`, la guardia, il ramo `minimo` di `_acceso_al_primo_lunedi`; `monkeypatch.setattr` su un attributo che non c'è
+     fallisce): per quel commit **APPROVE**, a condizione che il resto resti identico a questo diff e la suite passi.
+- Suite (lanciata dal revisore sul working tree): `python3 -m pytest tests/ -q` **3152 passed** in 228,8 s. `research/src/tests` non
+  lanciata: il diff tocca solo `conto_vero.py` e i suoi test, e nessun file di `research/src/` importa `conto_vero` (ricerca nel codice).
+  Prove del revisore: 10 del quarto giro rifatte, 12 nuove, 16 mutazioni, 3 controprove.
+
+### Oggetto
+
+- Branch `claude/brave-albattani-1b12fv`, working tree non committato sopra `2abb8716`; il percorso in HEAD è `d9304d68` (quarto giro
+  senza il minimo). Controllato: il `conto_vero.py` di `d9304d68` è quello del quarto giro (588117eb) meno le sole righe del minimo, la
+  condizione della strada 2 è rispettata.
+- Impronte (md5; uguali all'inizio e alla fine della revisione):
+  - `bot/portafoglio/conto_vero.py` **a1b78e6bcb70c305f95e93eb4f65c74b** (HEAD 3bebcde7b593c282ddf68b70a5e9b91e);
+  - `tests/test_conto_vero.py` **df5862b6bdf61cfa3a97989812ec15cd** (HEAD 7bd32056);
+  - `tests/test_conto_vero_f5.py` **a7fdd38cdc2ce366bd1342045ce9e42f** (HEAD 81f341ef);
+  - invariati rispetto a HEAD: `tests/test_conto_vero_g1.py` 4f461c71, `bot/main.py` 6448c1a2, `bot/portafoglio/demo_binance.py`
+    3cac1aeb, `bot/risk/`, `bot/config.py`, `bot/execution/`, `firebase/` (`git diff` vuoto).
+- Cosa cambia (`conto_vero.py`):
+  - `CAPITALE_MINIMO = 500.0` (`:154-158`), nella classe (`:372`);
+  - `capitale_voluto` (`:637-645`): un numero nel file sotto il minimo è `capitale_errato` (C306);
+  - `_fase_dal_saldo` (`:668-669`): la fase nuova «saldo tornato sopra il minimo»; `parti_da_zero` (`:886`) toglie `sopra_il_minimo`;
+  - `_aggiungi_versamento` (`:935-936`): quota sul valore con gli utili non realizzati (C305);
+  - `motivo_niente_ordini`: senza fase, saldo sotto il minimo = motivo duro (`:1046-1048`); con una fase sotto il minimo (`:1079-1092`),
+    saldo di nuovo sopra e nessun file → `sopra_il_minimo` e fase nuova (motivo della fase), altrimenti motivo duro «resta vuoto»;
+  - `_fase_nuova_adesso` (`:1192-1195`): la fase del prelievo aspetta con i redditi in errore (C307);
+  - `ribilancia` (`:1235-1242`): con il capitale della fase sotto il minimo nessuna apertura, la decisione si segna fatta.
+- Test: l'aiuto `_conto` toglie il minimo (`tests/test_conto_vero.py:124-126`); guardia della costante e della classe (`:179`);
+  `test_p8` lo toglie (`tests/test_conto_vero_f5.py:209`); nuovi `test_minimo_la_prima_accensione_sotto_500_non_parte`,
+  `test_minimo_un_file_sotto_il_minimo_non_vale`, `test_minimo_un_prelievo_sotto_il_minimo_chiude_tutto_resta_vuoto_e_riparte_con_un_versamento`
+  (Z2), `test_versamento_con_utili_non_realizzati_la_quota_sul_valore` (Z1), `test_prelievo_con_i_redditi_in_errore_la_fase_aspetta`
+  (Z5) (`tests/test_conto_vero_f5.py:379-488`).
+- Invarianti coinvolti: un limite nuovo (capitale minimo) con i suoi tre effetti (prima accensione, fase sotto il minimo, file);
+  stop sul conto dopo un versamento (quota); quando parte la fase del prelievo. Leva, pesi, indirizzi, `DRY_RUN`, pulsanti, limiti
+  fissi: non toccati.
+
+### Checklist A–F (quinto giro)
+
+**A.** `bot/risk/hard_limits.py` invariato (`git diff` vuoto): **OK**. Il minimo è una costante del codice con test di guardia
+(`tests/test_conto_vero.py:179`, la costante e l'attributo della classe), fuori da `hard_limits.py` come gli altri limiti del conto
+vero: **OK** (segnalato). Il valore 500 non viene da una misura: **decisione per Alessio**. Stop sul conto: dopo un versamento con utili
+non realizzati ora giusto (Z1) **OK**; con una posizione rimasta sotto il minimo e un prelievo dopo, lo stop guarda il valore del bot e
+il conto si liquida prima (Z7b, C309) **PROBLEMA**. Pulsante e chiusure da fermo: non toccati; da vuoto sotto il minimo il pulsante
+a file ferma, il «riparti» riaccende e il conto resta vuoto (Z12) **OK**. Parametri della dashboard: **NON APPLICABILE**.
+
+**B.** Filtri, identificativi, «solo riduzione», leva, margine: non toccati **OK**; le chiusure della fase sotto il minimo sono «solo
+riduzione» (Z2) **OK**. **PROBLEMA** (C309): una chiusura rifiutata alla fase sotto il minimo non si ritenta mai (Z7). **PROBLEMA**
+(C311): dopo un «riparti» o con perdite F5 apre sotto il minimo (Z6, Z4). Stop per posizione: non applicabile (strategia a portafoglio).
+
+**C.** Stato: il capitale e il prelevato vengono da Binance **OK**; ma alla fase sotto il minimo il bot non rilegge le posizioni prima
+di dire il conto vuoto (C309) **PROBLEMA**. Redditi in errore: la fase aspetta, giusto per un giro (Z5, Z13), senza limite se l'errore
+dura (C312) **PROBLEMA** (Medio). Firebase che fallisce: lo stop usa il file **OK**.
+
+**D.** Separazione fra paper, demo e conto vero: non toccata **OK**.
+
+**E.** Segreti: nessuna chiave nuova; i testi nuovi scrivono solo saldi e capitali **OK**.
+
+**F.** Test: 3152 passed. I test nuovi cadono con le modifiche sbagliate più importanti (A, C, D, E, G, H, L, M, O, sotto);
+sopravvivono B, F, I, K, N, P (sotto); la mutazione I (dimenticare di togliere `sopra_il_minimo` alla fase nuova) fa chiudere e
+riaprire tutto ogni lunedì e nessun test la prende (C313).
+
+### Le prove del quinto giro
+
+Nella copia della cartella di lavoro (`scratchpad/rev5dic/copia/`, Binance finto `_Vero`, F5 di serie; `conto_vero.py` a1b78e6b).
+
+**Prove del quarto giro, rifatte** (`tests/test_prove_4dic.py`, 10):
+
+| Prova | Quarto giro | Quinto giro |
+|---|---|---|
+| Z1 (massimo 1.300; valore 900 = saldo 700 + 200 non realizzati; versati 1.000) | massimo 3.157,14, stop subito «−39,8%» | massimo **2.744,44**, stop **1.783,89**, nessuno stop (C305 chiuso) |
+| Z1b (senza non realizzati) | 2.744,44, stop 1.783,89 | uguale |
+| Z1c (versa 200 e riprendi, 100 non realizzati) | 845 → 1.056,25 → 845 | 845 → **1.032,78** → **826,22** nel finto (il finto non realizza gli utili alla chiusura; su Binance, calcolo del quarto giro: 845 esatto) |
+| Z2 (minimo vero; prelievo di 600 a metà settimana, F5 rovescia i pesi) | lunedì: nessuna chiusura, posizioni tenute | lunedì M2: **chiusure** AUSDT e BUSDT «solo riduzione», **nessun ordine limite**, `blocco_duro`; lunedì M3: niente; allarme «resta vuoto» (le righe dello stop di Z2 non valgono più: il finto tiene utili non realizzati su posizioni chiuse) |
+| Z2b (senza minimo) | chiude, riparte da 400 | uguale |
+| Z2c (dopo Z2 versati 300) | fase del prelievo, 700 | lunedì M3: fase **«saldo tornato sopra il minimo»**, capitale 700, massimo 700 (serie nuova), ordini limite |
+| Z3 (file 300 a metà settimana, saldo 1.000) | ordini a 300 | **nessun ordine**, fase di prima (1.000), allarme «capitale nel file (300 USDT) sotto il minimo» |
+| Z3b (prima accensione, file 300) | capitale 300, ordini | **nessuna fase, nessun ordine** (C306 chiuso) |
+| Z4 (capitale 700, saldo 490 al lunedì, F5 rovescia) | nessun ribilancio | **ribilancio a 490** (ordini limite), stop a 450 «−35,7%» (C311) |
+| Z5 (prelievo vero di 400; un errore dei redditi alla decisione) | prelevato 0, stop subito, «riparti» rifiutato | alla decisione **niente**; al giro dopo chiusure e fase del prelievo, nessuno stop (vedi Z13) |
+
+**Prove nuove** (`tests/test_prove_5dic.py`, 12, tutte eseguite):
+
+| Prova | Cosa | Esito |
+|---|---|---|
+| **Z6** | Capitale 700, massimo 750, perdite fino allo stop (480, «−36%»), «riparti» in due passi | «riparti» accettato (480 > 455); lunedì **ordini limite con 480 USDT**, stop a 455, nessun allarme (C311) |
+| **Z7** | Come Z2, con la chiusura di BUSDT rifiutata una volta al lunedì | AUSDT chiusa, **BUSDT −9,998 resta** (`errori_di_chiusura` nel `conto_ridotto`); per tutta la settimana nessun tentativo, allarme «il conto resta vuoto»; lunedì M3 ancora aperta (C309) |
+| **Z7b** | Dopo Z7, prelevati altri 300 (saldo 100); BUSDT va contro di 100 e di 150 | dopo il prelievo `prelievo` e `fase_nuova` ci sono ma c'è anche `blocco_duro` (il minimo); a −100 il conto vero è **0**, il bot vale 300, stop a 260, **nessuno stop**; a −150 il conto vero è −50 e lo stop scatta solo adesso (su Binance la liquidazione arriva prima) |
+| Z7c | Z7 senza il minimo (commit `d9304d68`) | il ribilancio dello stesso giro porta BUSDT a −4 (il peso su 400): sistemata |
+| **Z8** | File 600, saldo 1.000 (capitale 600); prelievo di 700 (saldo 300); versati 500 (saldo 800) | lunedì M2 chiude, capitale 300, vuoto; dopo il versamento `blocco_duro`, allarme «resta vuoto finché il saldo non torna sopra» con il saldo a 800; lunedì M3 e M4 **niente** (C310) |
+| Z9 | Dopo la ripartenza (Z2c), il lunedì M4 | nessuna fase nuova, nessuna chiusura, solo il ribilancio: `sopra_il_minimo` tolto |
+| Z10 | Vuoto sotto il minimo; versati 300 (700), poi ripresi 250 (450) prima del lunedì | `sopra_il_minimo` tolto, motivo duro; lunedì M3 niente fase, niente ordini |
+| Z11 | Vuoto sotto il minimo; versati 500 (900), poi il file 800 | lunedì M3 fase «numero nuovo nel file (800)», capitale 800, ordini |
+| Z12 | Vuoto sotto il minimo; pulsante a file, «riparti», poi versati 300 | fermo «comando chiudi tutto» senza niente da chiudere; «riparti» accettato, il conto resta vuoto con il motivo duro; lunedì M3 fase «saldo tornato sopra il minimo», 700, ordini |
+| Z13 | Z5 per intero; e con i redditi rotti per tre giorni | alla lettura buona: prelevato 400, quota 0,6, massimo 600, nessuno stop; con tre giorni: allarme `redditi` dopo 4 letture, ordini vietati con il testo «alla prossima decisione chiude tutto», fase il giovedì con i pesi del lunedì |
+| Z14 | Massimo 1.300, valore 900 (stop 845); prelevati 500 (saldo 400); poi versati 500 | dopo il prelievo massimo 577,78, stop 375,56 su 400, vuoto; dopo il versamento fase nuova con **serie nuova**: massimo 900, stop **585** su 900 (senza i due passaggi: 845) |
+| Z15 | Prima accensione a 500 e a 499,99 | 500: capitale 500, ordini; 499,99: niente, allarme del minimo |
+
+**Il minimo nell'aiuto dei test** (domanda della sessione principale): con il minimo vero nell'aiuto `_conto` cadono **71 test**
+(73 meno i 2 che dipendono da git nella copia: 47 in `tests/test_conto_vero.py`, 16 in `tests/test_conto_vero_g1.py`, 6 in
+`tests/test_conto_vero_f5.py`, P1-P5, e 2 in `tests/test_portafoglio_audit.py`); nel quarto giro erano 47: in più ora cadono i test con il
+file a 280 e il saldo finto a 10.000, perché il file sotto il minimo non vale (C306). Tutti si fermano alla prima accensione, come devono:
+togliere il minimo nell'aiuto è corretto (il cambio si annulla a ogni test) e non nasconde un guasto di quei test. Quello che nessun test
+prova con il minimo vero: Z6 (C311), Z7 (C309), Z8 (C310), Z9 (la mutazione I), Z10.
+
+**Mutazioni** (`scratchpad/rev5dic/mutazioni_f.py`; test `test_conto_vero_g1.py`, `test_conto_vero.py`, `test_conto_vero_f5.py`,
+`test_portafoglio_audit.py`, `test_demo_binance.py`; base: i 2 fallimenti che dipendono da git nella copia, tolti dal conto):
+
+| Mutazione | Test che cadono |
+|---|---|
+| A prima accensione senza minimo | 1 (`test_minimo_la_prima_accensione_sotto_500_non_parte`) |
+| B prima accensione con «<=» | 0 (il confine: 500 esatti, provato a mano in Z15) |
+| C minimo duro anche con una fase (C304 com'era) | 1 (`test_minimo_un_prelievo_sotto_il_minimo_chiude_tutto_resta_vuoto_e_riparte_con_un_versamento`) |
+| D file sotto il minimo accettato (C306 tolto) | 1 (`test_minimo_un_file_sotto_il_minimo_non_vale`) |
+| E `ribilancia` riapre sotto il minimo | 1 (il test di Z2) |
+| F `ribilancia` sotto il minimo senza segnare la decisione | 0 (innocua: il motivo duro del giro dopo ferma lo stesso) |
+| G blocco della fase sotto il minimo tolto | 1 (il test di Z2) |
+| H «sopra il minimo» non chiede la fase | 1 (il test di Z2) |
+| I `sopra_il_minimo` non tolto dalla fase nuova | **0**: nella controprova ogni lunedì una fase nuova chiude e riapre tutto (Z9) |
+| J «sopra il minimo» anche con il file | 0 (giusto: è la correzione di C310) |
+| K «sopra il minimo» con «>» | 0 (il confine) |
+| L C305: quota sul saldo (com'era) | 1 (`test_versamento_con_utili_non_realizzati_la_quota_sul_valore`) |
+| M C307 tolto | 1 (`test_prelievo_con_i_redditi_in_errore_la_fase_aspetta`) |
+| N C307 per ogni fase nuova | 0 (più prudente, innocua) |
+| O minimo a 250 | 4 (la guardia e i tre test del minimo) |
+| P sotto il minimo con una fase: motivo della fase invece che duro | 0 (con una fase in attesa la lascerebbe partire: con una posizione rimasta, C309, sarebbe meglio, ma solo al lunedì) |
+
+**Controprove** (`scratchpad/rev5dic/controprova_f.py`): 
+- C309 (nel ramo del minimo di `ribilancia`, con posizioni o ordini ancora su Binance, `chiudi_tutto` con il motivo «capitale della fase
+  sotto il minimo con posizioni rimaste»): Z7 al lunedì M2 fermo e BUSDT chiusa al secondo tentativo dello stesso giro; Z7b senza
+  posizioni, nessuna esposizione; test del conto vero: solo i 2 fallimenti di git della copia.
+- C310 (condizione del file tolta, J): Z8 al lunedì M3 fase «saldo tornato sopra il minimo», capitale 600 (il file), ordini; test del
+  conto vero: solo i 2 di git.
+- Mutazione I: Z9 al lunedì M4 fase nuova con chiusure e riaperture (e così ogni lunedì): un test come Z9 la prende.
+
+### Problemi del quinto giro
+
+**C309 — Alto (per il commit e per l'accensione; nato con questo diff) — `bot/portafoglio/conto_vero.py:1235-1242`, `:1079-1092`**
+- Cosa fa il codice: alla fase nuova sotto il minimo `parti_da_zero` chiude a mercato e mette i rifiuti in `errori_di_chiusura` senza
+  fermarsi (`demo_binance.py:998-1003`); poi `ribilancia` vede il capitale sotto il minimo, segna la decisione fatta e torna, **senza
+  rileggere le posizioni**. Prima del minimo era il ribilancio dello stesso giro a sistemare le posizioni rimaste (Z7c); adesso nessuno:
+  `confronta` non guarda senza obiettivi, il fermo non c'è, e dal giro dopo il motivo duro dice «il conto resta vuoto».
+- Guasto concreto (Z7, Z7b): conto da 1.000 con F5 aperto, Alessio preleva 600. Al lunedì Binance rifiuta la chiusura di BUSDT (un
+  rifiuto vero capita: il filtro di prezzo sugli ordini a mercato in un momento agitato, un errore interno). BUSDT, 500 USDT di
+  posizione corta su un conto di 400, resta aperta per settimane; l'allarme dice «vuoto». Alessio, che legge «vuoto» e «sotto il
+  minimo», preleva quello che Binance gli lascia (circa 300: il margine della posizione è circa 100) e restano 100 USDT. Il bot vede il
+  prelievo, ma il minimo è un motivo duro e la fase nuova non parte; lo stop guarda il valore del bot (400 + utili non realizzati):
+  con BUSDT contro di 100 il conto vero è a zero e il bot vale 300, sopra lo stop a 260. Binance liquida prima che lo stop scatti.
+  È il guasto di C304 che torna da un'altra porta.
+- Correzione suggerita alla sessione principale: nel ramo del minimo di `ribilancia`, prima di segnare la decisione, rileggere
+  posizioni e ordini aperti da Binance; se resta qualcosa, non dire «vuoto»: per esempio `chiudi_tutto` con un motivo chiaro («capitale
+  sotto il minimo con posizioni rimaste dopo le chiusure»), così il fermo richiude ogni minuto con «solo riduzione», allarma dopo 3
+  tentativi e chiede un «riparti» (controprova eseguita: Z7 senza posizioni rimaste dal minuto dopo); oppure richiudere a ogni giro
+  finché il conto è vuoto. Test: Z7 (un rifiuto alla fase sotto il minimo: al giro dopo la posizione è chiusa, nessun ordine limite,
+  nessun allarme «vuoto» finché non lo è).
+
+**C310 — Medio (per l'accensione) — `conto_vero.py:1083`**
+- Con il file del capitale (valido, quindi da 500 in su) il ramo «saldo tornato sopra» non vale (`cr.get("limite_del_file") is None`):
+  file 600, prelievo che porta il saldo a 300, fase a 300 e conto vuoto; Alessio versa 500 (saldo 800): il conto resta vuoto per
+  sempre e l'allarme dice «finché il saldo non torna sopra (un versamento)» con il saldo a 800 (Z8). Esce solo cambiando o togliendo il
+  file. Non c'è rischio di perdita (il conto è vuoto), ma F5 non lavora e l'allarme chiede una cosa già fatta.
+- La condizione non serve: con il file da 500 in su e il saldo da 500 in su il capitale della fase nuova (il più basso dei due) è
+  sopra il minimo, nessun giro a vuoto. Correzione: togliere la condizione del file (controprova J: Z8 riparte al lunedì M3 con 600;
+  la suite del conto vero passa). Test: Z8.
+
+**C311 — Medio (per l'accensione; decisione di Alessio) — `conto_vero.py:1079`, `:1235`**
+- Il minimo guarda il capitale della fase, non il valore del bot. Con un capitale da 500 in su: dopo uno stop e un «riparti» accettato
+  (il pavimento è il 65% del capitale di partenza) F5 riapre con quello che c'è (Z6: 480 USDT, stop a 455); con le perdite F5 continua
+  a ribilanciare sotto 500 (Z4: 490). Il fondo è il pavimento: 325 USDT con un capitale di 500. È proprio la zona in cui, secondo
+  l'audit di F5, i minimi di Binance rifiutano molte variazioni. Nel quarto giro Z4 teneva le posizioni senza ribilanciare; ora le
+  ribilancia: è una scelta, non scritta.
+- Correzione suggerita: decidere con Alessio (Decisioni, punto 2). La proposta del revisore: almeno il «riparti» sotto il minimo non
+  riapre (resta vuoto finché non si versa, come dopo un prelievo); per le perdite a metà fase, la sua scelta. Test: Z6.
+
+**C312 — Medio (per l'accensione) — `conto_vero.py:1192-1195`**
+- La fase del prelievo aspetta finché l'ultima lettura dei redditi è in errore, senza limite di tempo. Per un errore di un giro è
+  giusto (Z5, Z13). Ma se l'errore dura (Binance cambia qualcosa, la finestra della lettura troppo lunga dopo una macchina ferma: vedi
+  Domande), la fase non parte mai: le posizioni restano quelle del capitale di prima e lo stop guarda il valore del bot (C283, che
+  finiva al lunedì, ora senza fine). Intanto l'allarme `ordini_vietati` dice «alla prossima decisione il bot chiude tutto» (Z13: falso
+  finché i redditi non tornano) e quello `redditi` non dice che una fase aspetta.
+- Correzione suggerita: un limite all'attesa (per esempio alla decisione dopo, o dopo qualche ora di errori di fila) oltre il quale
+  il prelevato si misura dalla differenza del saldo (controprova A5 del quarto giro: Z5 senza stop); e un allarme che dica «fase del
+  prelievo in attesa dei redditi». Test: Z13 con i redditi rotti oltre il limite.
+
+**C313 — Basso — testi, prove e test**
+- L'allarme del prelievo promette «riparte da zero» anche quando il saldo è sotto il minimo (Z2: chiude e resta vuoto) (`:1057-1059`).
+- Le docstring di `_prelevato` (`:955-957`: «senza movimenti letti ... quella differenza», ora zero), di `_aggiungi_versamento`
+  (`:901-905`: «si aggiunge ... al massimo dello stop», ora in proporzione sul valore) e di `_fase_dal_saldo` (`:647-653`: non nomina
+  la fase «saldo tornato sopra il minimo»); `docs/conto_vero.md` non nomina il minimo; `_ambiente` (avvio e `/conto_vero/avvio`) non
+  scrive il minimo. Restano da C308.
+- Test che mancano: la mutazione I sopravvive (sopra); B, F, K (i confini e il segno della decisione), N (C307 per ogni fase nuova),
+  P sopravvivono senza danno visibile; nessun test con il minimo vero per Z6, Z7, Z8, Z9, Z10.
+- Z14: prelevare sotto il minimo e poi riversare fa ripartire la serie dello stop (585 invece di 845 sullo stesso conto da 900); con
+  il prelievo e il versamento in proporzione (C300) «versa e riprendi» invece torna com'era. Ci vogliono due azioni di Alessio e una
+  settimana a conto vuoto: va solo detto (Decisioni, punto 3).
+
+**Stato dei problemi dei giri di prima**
+- **C304**: chiuso nel working tree (Z2, Z2c; il suo test cade con le mutazioni C, E, G, H); C309 è il caso della chiusura rifiutata.
+- **C305**: chiuso nel working tree (Z1; test che cade con L).
+- **C306**: chiuso nel working tree (Z3, Z3b; test che cade con D).
+- **C307**: chiuso nel working tree per un errore e per tre giorni (Z5, Z13; test che cade con M); resta C312.
+- **C285**: chiuso per la prima accensione (Z15) e dopo un prelievo (Z2); aperto per il «riparti» e le perdite (C311).
+- **C308**: in parte (i test di Z1, Z2, Z5 ci sono; Z3b c'è come prima accensione con il file); testi in C313.
+- Invariati: 54 (ii) Alto; 70, 180, 181, C281, C283, C289 Medi; 78, 182, 217, 221, 271-273, 275, C282, C284, C290-C292, C295-C297,
+  C301, C302 Bassi.
+
+### Invarianti modificati (quinto giro)
+
+- **Capitale minimo 500 USDT** (`conto_vero.py:154`), rifatto: alla prima accensione (senza fase) il saldo sotto il minimo è un motivo
+  duro; una fase nuova sotto il minimo (dopo un prelievo) chiude tutto e non riapre; il conto resta vuoto finché il saldo non torna
+  sopra, poi alla decisione dopo una fase nuova «saldo tornato sopra il minimo» con serie nuova dello stop; un numero nel file sotto il
+  minimo non vale. Non guarda il valore del bot (C311). Il valore lo decide Alessio.
+- **Versamento**: la quota si calcola sul valore del bot con gli utili non realizzati (lo stesso valore dello stop).
+- **Prelievo**: la fase nuova del prelievo parte solo con l'ultima lettura dei redditi buona.
+- Invariati: limiti fissi, demo, pulsanti, indirizzi, `DRY_RUN`, approvazione della versione, ordine dei giri, i 10 milioni tecnici.
+
+### Decisioni per Alessio (quinto giro)
+
+1. **Capitale minimo**: 500 USDT va bene? (Non è misurato: l'audit di F5 ha visto i rifiuti a 280-300.) Sotto il minimo dopo un
+   prelievo ora il bot **chiude tutto e resta vuoto** finché non si versa (la proposta del quarto giro): va bene così?
+2. **Sotto il minimo con le perdite o dopo un «riparti»** (C311): oggi F5 continua fino al pavimento (325 con un capitale di 500). Tenere
+   così, chiudere e restare vuoti, o almeno non riaprire con un «riparti» sotto il minimo (proposta del revisore)?
+3. **Prelevare sotto il minimo e poi riversare** fa ripartire lo stop da capo (Z14). Va bene?
+4. Restano dai giri di prima: versamenti e prelievi in proporzione (C300, W4, W14); premi di Binance come versamento; capitale senza
+   prova (C289); file più alto del saldo (C297); margine separato (182); stop sul valore del bot dopo un prelievo (C283); pesi solo al
+   lunedì (180); attese fino al lunedì (181); decisioni da riscrivere (C281).
+
+### Domande aperte (quinto giro)
+
+1. Per la sessione principale: C309, strada 1 (correggere, con Z7 come test) o strada 2 (commit solo di C305 e C307)?
+2. Per la sessione principale: C310 nello stesso commit (una condizione tolta, controprova eseguita)?
+3. Binance: `/fapi/v1/income` accetta una finestra fra `startTime` e `endTime` di più di 7 giorni? Dopo una macchina ferma per oltre una
+   settimana il bot chiede tutto in una volta (`conto_vero.py:736-745`); se Binance rifiuta, i redditi restano in errore per sempre e,
+   con C307, la fase del prelievo non parte mai (C312). Da provare sul demo prima dell'accensione.
+4. Dai giri di prima: i premi di Binance entrano nel `walletBalance` della riga USDT dei future? Il limite tecnico di 10 milioni deve
+   fermare anche un saldo letto 2-3 volte più grande del vero?
+
+### Cosa manca per l'accensione con soldi veri (aggiornato)
+
+Alti: 54 (ii), **C309**. Medi: 70, 180, 181, C281, C283, C289, **C310, C311, C312**. Bassi: 78, 182, 217, 221, 271-273, 275, C282, C284,
+C290-C292, C295-C297, C301, C302, C308, **C313**. Fuori dal codice: regole di Firebase pubblicate e pulsanti provati; la «solo riduzione»
+sotto il minimo vista sul demo; margine di mantenimento delle monete di F5; la finestra di `/fapi/v1/income` (Domande, 3); prove S1b,
+S2b, S4, `mutazioni2.py`, W13 rifatte; Z6, Z7, Z8, Z13 rifatte dopo le correzioni; le decisioni di Alessio sul minimo e sulla
+proporzione; revisione nuova sul commit dell'accensione.
+
+
+## Sesto giro (5 dicembre 2026, pomeriggio)
+
+### Riepilogo e verdetto
+
+**REQUEST CHANGES per il commit così com'è** (un problema Alto, C314: è il resto di C309). Rivista solo la differenza rispetto al quinto
+giro, nella copia `scratchpad/rev6dic/copia` (mai nel repository). Impronte rivedute: `bot/portafoglio/conto_vero.py`
+**31b5c8792f77e5dee664d54b416fa859**, `tests/test_conto_vero_f5.py` **ec029279e22d52be6736ed04d5b2f652**; invariati rispetto al quinto
+giro `tests/test_conto_vero.py` df5862b6, `tests/test_conto_vero_g1.py` 4f461c71, `bot/main.py` 6448c1a2, `demo_binance.py` 3cac1aeb,
+`bot/risk/`, `firebase/` (controllato con `diff -rq` di `bot/` e `tests/` fra la copia del quinto giro e il working tree: solo i due file).
+
+- **C309: chiuso per il caso del quinto giro.** Alla fase nuova sotto il minimo, con la chiusura di BUSDT rifiutata, `ribilancia`
+  rilegge il conto, trova BUSDT e chiama `chiudi_tutto`: BUSDT si chiude nello stesso giro, il conto è fermo con il motivo «capitale
+  della fase 400.00 USDT sotto il minimo di 500 con posizioni o ordini rimasti dopo le chiusure: si richiude ogni minuto», nessun ordine
+  limite, nessun allarme «vuoto» (Z7 rifatta). Dopo un altro prelievo il conto è fermo e vuoto (niente liquidazione, Z7b rifatta); il
+  «riparti» è accettato e il conto resta vuoto con l'allarme giusto; con un versamento riparte al lunedì dopo con 700.
+- **C314 (Alto, nuovo: il resto di C309)**: il controllo è **una lettura sola, in un giro solo**. Se quella lettura fallisce (un 503, un
+  errore di rete, i limiti di Binance) l'errore risale, il giro dopo `motivo_niente_ordini` blocca prima di `ribilancia` e il controllo
+  non torna mai più: BUSDT resta aperta tutta la settimana e il lunedì dopo, senza fermo, con l'allarme «il conto resta vuoto» (Z7d con
+  un 503, Z7e con un errore di rete). È esattamente il guasto di C309, più raro (servono due guasti di fila) ma con lo stesso danno.
+  Correzione di poche righe, controprova eseguita (K, sotto).
+- **C310: chiuso.** Con il file a 600 e il saldo tornato a 800 il lunedì dopo riparte con 600, «saldo tornato sopra il minimo», ordini
+  limite (Z8 rifatta; test che cade solo con la condizione del file rimessa, R2).
+- **Test Z9**: cade solo con la mutazione I (R3). La parte «mutazione I sopravvive» di C313 è chiusa.
+- **Test**: suite intera `python3 -m pytest tests/ -q` nel repository (working tree con queste impronte): **3155 passed in 211 s**, nessun fallimento (impronte uguali prima e dopo). Nella copia
+  i test del conto vero, del demo e dell'audit del portafoglio: 278 passati e i soliti 2 di git (la copia non è un repository).
+
+Strade per la sessione principale:
+1. applicare la correzione di C314 (controprova K o un'altra forma che non dipenda da una lettura sola quando una chiusura è stata
+   rifiutata), con un test come Z7d, e rimandarmi solo quella parte;
+2. oppure non committare il minimo e restare a `d9304d68`.
+
+### Oggetto
+
+- Branch `claude/brave-albattani-1b12fv`, non committato sopra `d6864315` (percorso in HEAD = `d9304d68`).
+- `bot/portafoglio/conto_vero.py`: `:1082-1084` (C310: tolta `and cr.get("limite_del_file") is None`, più il commento);
+  `:1237-1243` (C309: nel ramo del minimo di `ribilancia`, `_conto` e `openOrders`; se resta qualcosa `return self.chiudi_tutto(...)`).
+- `tests/test_conto_vero_f5.py:489-563`: `M4`, `_prelievo_sotto_il_minimo`, `_versa`; tre test:
+  `test_minimo_chiusura_rifiutata_alla_fase_sotto_il_minimo_si_richiude` (`:513`, Z7),
+  `test_minimo_con_il_file_si_riparte_dopo_un_versamento` (`:529`, Z8),
+  `test_minimo_dopo_la_ripartenza_il_lunedi_dopo_niente_fase_nuova` (`:546`, Z9).
+- Invarianti coinvolti: capitale minimo (fase sotto il minimo), conto fermo e «riparti», «Binance prevale».
+
+### Checklist A–F (sesto giro, solo la differenza)
+
+**A. Limiti fissi e interruttori.** `bot/risk/hard_limits.py` non toccato **OK**. Nessun limite spostato in configurazione **OK**.
+Parametri della dashboard e limiti del demo **NON APPLICABILE**. Pulsante: il ramo nuovo usa `chiudi_tutto` (`demo_binance.py:1111-1150`),
+che scrive e salva il fermo su file prima delle chiusure, anche senza Firebase **OK**.
+
+**B. Ordini.** Nel ramo nuovo nessun ordine che apre; le chiusure sono a mercato con «solo riduzione» dalla posizione letta
+(`demo_binance.py:1570-1577`) **OK**. Leva, passi, identificativi: non toccati **NON APPLICABILE**. Stop per posizione: **NON APPLICABILE**
+(F5 a portafoglio: stop sul conto e pulsante, invariati).
+
+**C. Stato e resilienza.** Binance prevale con una lettura buona (Z7) **OK**; con la lettura fallita una volta, o con un riavvio fra la
+fase salvata e il controllo, il bot dice «vuoto» e Binance ha una posizione per settimane **PROBLEMA** (C314; Z7d, Z7e, Z7f). Errori delle
+interfacce: un errore in quella lettura non si riprova mai **PROBLEMA** (C314). Firebase che non risponde: il fermo si salva su file
+**OK**. Lo `stato` su Firebase può dire «acceso» con il conto fermo (Z7g) **PROBLEMA** Basso (C316).
+
+**D. Separazione.** Indirizzi, chiavi, `DRY_RUN`: non toccati **NON APPLICABILE**.
+
+**E. Segreti.** Nessun segreto nel diff (testi, test) **OK**.
+
+**F. Test.** Tre test nuovi; R1, R2, R3 cadono ciascuna in un test solo, quello giusto **OK**; manca un test con la lettura fallita dopo il
+rifiuto (Z7d) **PROBLEMA** (C314); il ramo «solo ordini aperti, nessuna posizione» non ha test (R4 sopravvive) **PROBLEMA** Basso (C315).
+Suite: **3155 passed in 211 s**, nessun fallimento (impronte uguali prima e dopo).
+
+### Le prove del sesto giro (`scratchpad/rev6dic/copia/tests/test_prove_6dic.py`)
+
+| Prova | Cosa | Esito |
+|---|---|---|
+| Z7 rifatta | Prelievo di 600 (saldo 400), al lunedì M2 Binance rifiuta una volta la chiusura di BUSDT | BUSDT chiusa al secondo tentativo nello stesso giro; fermo «capitale della fase 400.00 USDT sotto il minimo ...»; nessun ordine limite; il fermo segna «vuoto»; lunedì M3 niente |
+| Z7b rifatta | Dopo Z7 altri 300 prelevati (saldo 100); «riparti»; versati 600 | fermo e vuoto (niente esposizione); «riparti» accettato, `blocco_duro`, allarme «resta vuoto» (vero); lunedì M3 niente; lunedì M4 fase da 700 «saldo tornato sopra il minimo», 2 ordini limite |
+| **Z7d** | Come Z7, e la lettura del conto subito dopo `parti_da_zero` risponde 503 una volta | **BUSDT −9,998 resta** tutta la settimana e il lunedì M3; nessun fermo; allarme «il conto resta vuoto»; l'errore del giro sparisce al giro dopo (C314) |
+| **Z7e** | Come Z7d con un errore di rete (timeout) | come Z7d (C314) |
+| Z7f | Come Z7, il processo si ferma fra la fase salvata e il controllo (simulato: `ribilancia` non gira in quel giro) | come Z7d (C314, residuo anche con K: Basso, C315) |
+| Z7g | Z7 con la valutazione dell'ora nello stesso giro | `/conto_vero/stato` dice «acceso» con il conto fermo, e resta così fino al «riparti» (C316) |
+| Z8 rifatta | File 600, saldo 1.000; prelievo di 700 (saldo 300); versati 500 (saldo 800) | lunedì M2 capitale 300, vuoto; dopo il versamento fase chiesta; lunedì M3 capitale **600**, «saldo tornato sopra il minimo», ordini |
+
+**Mutazioni** (`scratchpad/rev6dic/mutazioni_g.py`, log `mutazioni_g.log`; test del conto vero, del demo e dell'audit del portafoglio,
+280 test; base: i 2 di git):
+
+| Mutazione | Test che cadono |
+|---|---|
+| R1 correzione di C309 tolta | 1 (`test_minimo_chiusura_rifiutata_alla_fase_sotto_il_minimo_si_richiude`) |
+| R2 condizione del file rimessa | 1 (`test_minimo_con_il_file_si_riparte_dopo_un_versamento`) |
+| R3 mutazione I (`sopra_il_minimo` non tolto) | 1 (`test_minimo_dopo_la_ripartenza_il_lunedi_dopo_niente_fase_nuova`) |
+| R4 solo le posizioni, non gli ordini aperti | 0 (C315) |
+| R5 `chiudi_tutto` senza `return` | 0 (innocua: il fermo c'è lo stesso; poi stampa «resta vuoto») |
+
+**Controprova K** (correzione di C314 applicata alla copia, poi rimessa com'era; impronta della copia dopo: 31b5c879):
+
+```python
+            errori = (st.get("conto_ridotto") or {}).get("errori_di_chiusura")
+            try:
+                _, _, rimaste = self._conto(c)
+                aperti = c.chiedi("GET", "/fapi/v1/openOrders", firmata=True)
+            except (RuntimeError, OSError, demo.LimiteBinance):   # requests.RequestException è un OSError
+                rimaste = aperti = None
+            if errori or rimaste or aperti or rimaste is None:
+                return self.chiudi_tutto(...)                       # stesso motivo di adesso
+```
+
+Esito: Z7d e Z7e fermi, BUSDT chiusa nello stesso giro; Z7, Z7b, Z8 uguali; i 280 test come prima (solo i 2 di git). Z7f resta (il
+riavvio in quei secondi). Con K anche una lettura fallita senza rifiuti ferma il conto: prudente, costa un «riparti» a un conto già vuoto.
+
+### Problemi del sesto giro
+
+**C314 — Alto (per il commit e per l'accensione; il resto di C309) — `bot/portafoglio/conto_vero.py:1236-1243`**
+- Cosa fa il codice: alla fase nuova sotto il minimo `parti_da_zero` (`demo_binance.py:996-1003`) mette i rifiuti in
+  `errori_di_chiusura` e salva la fase; poi `ribilancia` rilegge `/fapi/v2/account` e, se servono, gli ordini aperti. Se quella lettura
+  solleva (`RuntimeError` per un 503 o un -1001, `requests.RequestException` per la rete, `LimiteBinance`), l'eccezione risale a `_giro`
+  (`demo_binance.py:1217-1227`): «si riprova fra 30 minuti». Ma al giro dopo `motivo_niente_ordini` vede il capitale sotto il minimo e il
+  saldo sotto il minimo, dà un motivo duro (`conto_vero.py:1090-1093`) e `ribilancia` non gira più: il controllo non si ripete mai. Lo
+  stesso se il processo si ferma in quei secondi (fra il salvataggio della fase e il controllo ci sono una scrittura su Firebase e una
+  lettura da Binance).
+- Guasto concreto (Z7d, Z7e): conto da 1.000 con F5 aperto, Alessio preleva 600. Lunedì alle 00:05 Binance ha un momento difficile:
+  rifiuta la chiusura di BUSDT (-1001, errore interno) e, un attimo dopo una lettura andata bene, risponde 503 anche alla lettura del
+  conto. BUSDT (circa 500 USDT di posizione corta su 400) resta aperta per settimane; l'allarme dice «il conto resta vuoto»; l'errore del
+  giro sparisce al giro dopo. Se Alessio, leggendo «vuoto», preleva quello che resta, si torna a Z7b del quinto giro: lo stop guarda il
+  valore del bot, Binance liquida prima. Rispetto a `d9304d68` (senza il minimo) è una regressione: lì la lettura fallita si riprova dopo
+  30 minuti e il ribilancio sistema la posizione.
+- Perché Alto e non Medio: servono due guasti di fila, quindi è più raro di C309; ma i due guasti non sono indipendenti (i rifiuti per
+  errore interno o sovraccarico arrivano a gruppi, insieme alle letture che falliscono), il danno è quello di C309, si rompe l'invariante
+  «lo stato di Binance prevale» per settimane, e la correzione è di poche righe e già provata.
+- Correzione suggerita alla sessione principale: non far dipendere il controllo da una lettura sola quando una chiusura è stata
+  rifiutata: con `errori_di_chiusura` della fase non vuoti, `chiudi_tutto` senza bisogno di leggere; se la lettura fallisce, trattarla
+  come «non si sa» e chiudere lo stesso (come `_da_fermo`, problema 36): controprova K. `chiudi_tutto` salva il fermo prima di leggere,
+  quindi anche se la sua lettura fallisce `_da_fermo` richiude ogni minuto. Più robusta (copre anche Z7f): una chiave «da verificare»
+  scritta da `parti_da_zero` quando il capitale è sotto il minimo, tolta solo dopo una lettura vuota, controllata dalle protezioni a ogni
+  minuto. Test: Z7d (rifiuto e 503 sulla lettura dopo: fermo, BUSDT chiusa entro il minuto dopo, nessun allarme «vuoto»).
+
+**C315 — Basso — test e residuo**
+- Il ramo «ordini aperti senza posizioni» del controllo nuovo non ha test (R4 sopravvive).
+- Con K resta il riavvio del processo nei secondi fra la fase salvata e il controllo (Z7f): raro; lo copre la variante con la chiave
+  «da verificare».
+
+**C316 — Basso — testi dopo il fermo sotto il minimo**
+- `_giro` dopo `_ordini_del_giro` fa la valutazione dell'ora anche se il giro ha appena fermato il conto (`demo_binance.py:1212-1215`):
+  se cade nello stesso minuto (circa una volta su 60), `/conto_vero/stato` dice «acceso» con il conto fermo fino al «riparti» (Z7g).
+  La scheda della dashboard mostra il fermo dal suo nodo (`ComandiContoVero.tsx:174-177`), quindi il danno è solo nel testo dello stato.
+  È il primo `chiudi_tutto` chiamato dentro il giro degli ordini: prima non succedeva.
+- Il secondo passo del «riparti» sulla dashboard dice che il conto «riapre le posizioni con soldi veri» (`ComandiContoVero.tsx:192`):
+  dopo questo fermo, sotto il minimo, resta vuoto finché non si versa.
+
+**Stato dei problemi dei giri di prima**
+- **C309**: chiuso per il caso del quinto giro (Z7, Z7b; test che cade con R1); il resto è C314.
+- **C310**: chiuso (Z8; test che cade con R2).
+- **C313**: chiusa la parte «mutazione I sopravvive» (test Z9, cade con R3); il resto (testi, docstring, Z14) aperto.
+- C311, C312: aperti, non toccati.
+
+### Invarianti modificati (sesto giro)
+
+- **Fase sotto il minimo con posizioni o ordini rimasti dopo le chiusure**: il conto vero si **ferma** (`chiudi_tutto`), richiude ogni
+  minuto e riparte solo con il «riparti» di Alessio (`conto_vero.py:1236-1243`). Stato nuovo che chiede un'azione sua.
+- **Con il file del capitale**, il saldo tornato sopra il minimo fa ripartire il conto alla decisione dopo con il numero del file, o con
+  il saldo se più basso (`conto_vero.py:1084`).
+- Invariati: limiti fissi, demo, pulsanti, indirizzi, `DRY_RUN`, approvazione della versione, i 10 milioni tecnici.
+
+### Decisioni per Alessio (sesto giro)
+
+1. Dopo una chiusura rifiutata sotto il minimo il conto vero si ferma e aspetta il suo «riparti», anche se la posizione si è chiusa al
+   secondo tentativo nello stesso minuto; finché non preme «riparti» anche un versamento non lo fa ripartire. Va bene così? (L'altra
+   strada è richiudere a ogni giro senza fermarsi.)
+2. Restano le decisioni del quinto giro (minimo 500 e conto vuoto sotto il minimo; C311; Z14; i punti dei giri di prima).
+
+### Domande aperte (sesto giro)
+
+1. Per la sessione principale: C314 con la controprova K (o la variante con la chiave «da verificare»), con il test Z7d; oppure strada 2
+   (niente commit del minimo)?
+2. Restano dal quinto giro: la finestra di `/fapi/v1/income` oltre 7 giorni dopo una macchina ferma (C312); i premi di Binance nel
+   `walletBalance` della riga USDT; il limite tecnico di 10 milioni contro un saldo letto 2-3 volte più grande del vero.
+
+### Cosa manca per l'accensione con soldi veri (aggiornato)
+
+Alti: 54 (ii), **C314**. Medi: 70, 180, 181, C281, C283, C289, C311, C312. Bassi: 78, 182, 217, 221, 271-273, 275, C282, C284, C290-C292,
+C295-C297, C301, C302, C308, C313 (in parte), **C315, C316**. Fuori dal codice: regole di Firebase pubblicate e pulsanti provati; la «solo
+riduzione» sotto il minimo vista sul demo; margine di mantenimento delle monete di F5; la finestra di `/fapi/v1/income`; prove S1b, S2b,
+S4, `mutazioni2.py`, W13, Z6, Z13, Z7d rifatte dopo le correzioni; le decisioni di Alessio sul minimo e sulla proporzione; revisione
+nuova sul commit dell'accensione.
+
+
+## Settimo giro (5 dicembre 2026, sera): solo C314
+
+### Riepilogo e verdetto
+
+**APPROVE** per questa parte. Impronte rivedute: `bot/portafoglio/conto_vero.py` **669e5f693b544fa045bacd1da1af0d59**,
+`tests/test_conto_vero_f5.py` **c4a179ef3b38786d9ef411501318b720**; il resto di `bot/` e `tests/` è uguale al sesto giro
+(`diff -rq` con la copia del sesto giro; invariati `test_conto_vero.py` df5862b6, `test_conto_vero_g1.py` 4f461c71, `main.py` 6448c1a2,
+`demo_binance.py` 3cac1aeb, `bot/risk/`, `firebase/`). Copia di lavoro `scratchpad/rev7dic/copia`, mai il repository.
+
+- **C314: chiuso** (tranne il riavvio nella finestra, Z7f, che la sessione principale manda nel backlog come Basso dentro C315). La
+  correzione è la controprova K, identica (`conto_vero.py:1241-1250`), con «forse rimasti» nel motivo e un commento. Z7d (503 sulla
+  lettura dopo il rifiuto) e Z7e (errore di rete) ora fermano il conto e BUSDT si chiude nello stesso giro; Z7, Z7b, Z8 uguali al
+  sesto giro; Z7f resta come prima.
+- **Test nuovo** `test_minimo_chiusura_rifiutata_e_lettura_fallita_si_ferma_lo_stesso` (`tests/test_conto_vero_f5.py:566`): cade con K
+  tolta (H1, solo lui), come detto dalla sessione principale. Il falso allarme (fermo sempre, H5) lo prendono tre test.
+- **Basso nuovo C317**: i due inneschi di K (errori di chiusura, lettura fallita) si coprono a vicenda e nessun test li separa (H2, H3
+  sopravvivono); restringere le eccezioni al solo `RuntimeError` (H4) sopravvive ai test e rimette C314 per un errore di rete (Z7e).
+  Solo una guardia per il futuro: il codice di oggi è giusto.
+- **Test**: suite intera rilanciata da me nel repository: **3156 passed in 219 s, nessun fallimento (impronte uguali prima e dopo)**. Test del conto vero, del demo e dell'audit del portafoglio
+  nella copia: 279 passati e i soliti 2 di git.
+
+### Oggetto
+
+- Branch `claude/brave-albattani-1b12fv`, non committato sopra `d6864315` (percorso in HEAD = `d9304d68`).
+- `bot/portafoglio/conto_vero.py:1236-1250` (ramo del minimo di `ribilancia`); `tests/test_conto_vero_f5.py:566-588`.
+- Invarianti coinvolti: fase sotto il minimo, conto fermo e «riparti», «Binance prevale».
+
+### Checklist A–F (settimo giro, solo la differenza)
+
+**A.** Limiti fissi e pulsanti non toccati **OK**; il ramo usa `chiudi_tutto`, che salva il fermo su file prima di leggere **OK**.
+**B.** Nessun ordine che apre; chiusure con «solo riduzione» dalla posizione letta **OK**.
+**C.** Binance prevale anche con la lettura fallita (Z7d, Z7e) **OK**; un riavvio in quei secondi no (Z7f) **PROBLEMA** Basso, già nel
+backlog (C315). Limiti di Binance nella lettura: si va al fermo; `chiudi_tutto` rilegge, il limite risale e il fermo riprova ogni minuto,
+come `_da_fermo` **OK** (con un blocco 418 parte al massimo una richiesta in più, la stessa del fermo).
+**D.** Indirizzi, chiavi, `DRY_RUN` non toccati **NON APPLICABILE**.
+**E.** Nessun segreto nel diff **OK**.
+**F.** Test di Z7d presente e utile (H1) **OK**; inneschi e tipi di errore non separati dai test **PROBLEMA** Basso (C317). Suite:
+**3156 passed in 219 s, nessun fallimento (impronte uguali prima e dopo)**.
+
+### Prove e mutazioni (`scratchpad/rev7dic/mutazioni_h.py`, log `mutazioni_h.log`; 281 test; base: i 2 di git)
+
+| Mutazione | Test che cadono | Z7d / Z7e |
+|---|---|---|
+| H1 K tolta (correzione del sesto giro) | 1 (il test nuovo) | BUSDT resta / resta |
+| H2 senza gli errori di chiusura | 0 | fermo / fermo |
+| H3 senza la lettura fallita | 0 | fermo / fermo |
+| H4 eccezioni: solo `RuntimeError` | 0 | fermo / **BUSDT resta** |
+| H5 sempre fermo (falso allarme) | 3 (C304, Z8, Z9) | fermo / fermo |
+
+### Problemi del settimo giro
+
+**C317 — Basso — `tests/test_conto_vero_f5.py:566`**: il test usa un rifiuto più un 503, quindi i due inneschi di K scattano insieme e un
+503 è un `RuntimeError`. Togliere uno dei due inneschi (H2, H3) o restringere le eccezioni (H4) non fa cadere niente; con H4 un errore
+di rete rimette C314 (Z7e). Correzione suggerita per il backlog: un secondo test con un errore di rete (`requests.exceptions.ReadTimeout`)
+sulla lettura e nessun rifiuto, che controlli il fermo.
+
+**Stato**: C314 chiuso (Z7f resta come Basso in C315); C315, C316 nel backlog come Bassi (decisione della sessione principale).
+
+### Invarianti modificati (settimo giro)
+
+- Fase sotto il minimo: il conto vero si ferma anche quando una chiusura è stata rifiutata o quando la lettura dopo le chiusure fallisce
+  (prima: solo con posizioni o ordini letti). Una lettura fallita senza rifiuti ferma un conto già vuoto: costa un «riparti».
+- Invariati: limiti fissi, demo, pulsanti, indirizzi, `DRY_RUN`, i 10 milioni.
+
+### Decisioni per Alessio (settimo giro)
+
+1. La decisione 1 del sesto giro (fermo fino al «riparti» anche se la posizione si chiude al secondo tentativo) la porta la sessione
+   principale; ora vale anche per una lettura fallita dopo le chiusure, senza rifiuti. Finché non risponde resta il comportamento prudente.
+2. Restano quelle del quinto giro.
+
+### Domande aperte (settimo giro)
+
+1. Restano dal quinto giro: la finestra di `/fapi/v1/income` oltre 7 giorni dopo una macchina ferma (C312); i premi di Binance nel
+   `walletBalance` della riga USDT; il limite tecnico di 10 milioni contro un saldo letto 2-3 volte più grande del vero.
+
+### Cosa manca per l'accensione con soldi veri (aggiornato)
+
+Alti: 54 (ii). Medi: 70, 180, 181, C281, C283, C289, C311, C312. Bassi: 78, 182, 217, 221, 271-273, 275, C282, C284, C290-C292, C295-C297,
+C301, C302, C308, C313 (in parte), C315, C316, **C317**. Fuori dal codice: regole di Firebase pubblicate e pulsanti provati; la «solo
+riduzione» sotto il minimo vista sul demo; margine di mantenimento delle monete di F5; la finestra di `/fapi/v1/income`; prove S1b, S2b,
+S4, `mutazioni2.py`, W13, Z6, Z13 rifatte; le decisioni di Alessio sul minimo, sul fermo sotto il minimo e sulla proporzione; revisione
+nuova sul commit dell'accensione.

@@ -206,6 +206,7 @@ def test_p8_dal_paper_di_f5_vero_al_conto_vero(tmp_path, monkeypatch):
     p.tick(now)
     assert p.carica()["ultimo_lunedi"] == M0
     vero = _VeroF5(simboli=tuple(_VeroF5.PREZZI))
+    monkeypatch.setattr(_ContoVeroF5, "CAPITALE_MINIMO", 0.0)        # questa prova è a 280 USDT (il minimo ha i suoi test)
     monkeypatch.setenv("DRY_RUN", "false")
     (tmp_path / "conto_vero_acceso").write_text("si")
     (tmp_path / "conto_vero_capitale").write_text("280")
@@ -373,3 +374,215 @@ def test_due_prelievi_nella_stessa_settimana_contano_tutti_e_due(tmp_path, monke
     assert cr["perche"] == "prelievo" and cr["capitale"] == 790.0
     assert abs(cr["prelievo_portato_avanti"]["prelevato"] - 110.0) < 0.01
     assert abs(float(d.carica()["massimo"]) - 1300.0 * 790 / 900) < 0.05
+
+
+# ---- 5 dicembre 2026: il capitale minimo (C285, C304, C306), il versamento con gli utili non realizzati (C305), i redditi in errore (C307) ----
+def _riga_t(tipo, importo, t):
+    return (tipo, int(t * 1000), importo, "USDT")
+
+
+def _acceso_al_primo_lunedi(tmp_path, monkeypatch, equity="1000", capitale=None, minimo=True):
+    from tests.test_demo_binance import _attese
+    _attese(monkeypatch)
+    finto = T._Vero()
+    finto.equity, finto.posizioni_vive = equity, True
+    d, fb, finto = T._conto(tmp_path, monkeypatch, finto, capitale=capitale)
+    if minimo:
+        monkeypatch.setattr(cv.ContoVeroG1, "CAPITALE_MINIMO", cv.CAPITALE_MINIMO)   # l'aiuto dei test lo toglie: qui vale
+    _f5(tmp_path, M0)
+    d.tick(_giorno(M0 + 2, 12))
+    _f5(tmp_path, M1)
+    d.tick(_giorno(M1))
+    d.tick(_giorno(M1, 1, 400))
+    return d, fb, finto
+
+
+def test_minimo_la_prima_accensione_sotto_500_non_parte(tmp_path, monkeypatch):
+    d, fb, finto = _acceso_al_primo_lunedi(tmp_path, monkeypatch, equity="280")
+    assert _limiti(finto) == []
+    assert "il conto vero non parte" in fb.get_rtdb("/conto_vero/allarmi/ordini_vietati")["testo"]
+
+
+def test_minimo_un_file_sotto_il_minimo_non_vale(tmp_path, monkeypatch):
+    """C306: con il file a 300 e il saldo a 1.000 F5 non gira a 300: il file non vale e l'allarme lo dice."""
+    d, fb, finto = _acceso_al_primo_lunedi(tmp_path, monkeypatch, equity="1000", capitale="300")
+    assert _limiti(finto) == []
+    assert "sotto il minimo" in fb.get_rtdb("/conto_vero/allarmi/capitale")["testo"]
+
+
+def test_minimo_un_prelievo_sotto_il_minimo_chiude_tutto_resta_vuoto_e_riparte_con_un_versamento(tmp_path, monkeypatch):
+    """C304 (prova Z2): conto da 1.000 con le posizioni aperte, prelievo di 600 a metà settimana. Il lunedì la fase nuova chiude tutto e,
+    con 400 sotto il minimo, non riapre (prima il minimo bloccava anche le chiusure); l'allarme lo dice. Con un versamento di 200 il
+    saldo torna a 600: il lunedì dopo si riparte con tutto."""
+    d, fb, finto = _acceso_al_primo_lunedi(tmp_path, monkeypatch, equity="1000")
+    assert _limiti(finto)
+    t = _giorno(M1 + 3, 10)
+    finto.equity = "400"
+    finto.entrate.append(_riga_t("TRANSFER", -600.0, t - 120))
+    for k in range(3):
+        d.tick(t + 60 * k)
+    assert d.carica()["prelievo"]["saldo"] == 400.0
+    n = len(_post(finto))
+    _f5(tmp_path, M2)
+    d.tick(_giorno(M2))
+    nuovi = _post(finto)[n:]
+    assert [q for q in nuovi if q["type"] == "MARKET" and q.get("reduceOnly") == "true"]      # prima si chiude tutto
+    assert not [q for q in nuovi if q["type"] == "LIMIT"]                                     # e non si riapre
+    assert fb.get_rtdb("/conto_vero/conto_ridotto")["capitale"] == 400.0
+    d.tick(_giorno(M2, 0, 500))
+    assert "sotto il minimo" in fb.get_rtdb("/conto_vero/allarmi/ordini_vietati")["testo"]
+    t2 = _giorno(M2 + 3, 10)
+    finto.equity = "600"
+    finto.entrate.append(_riga_t("TRANSFER", 200.0, t2 - 120))
+    for k in range(3):
+        d.tick(t2 + 60 * k)
+    assert d.carica().get("sopra_il_minimo")
+    m = len(_post(finto))
+    _f5(tmp_path, M3)
+    d.tick(_giorno(M3))
+    assert [q for q in _post(finto)[m:] if q["type"] == "LIMIT"]                               # si riparte
+    cr = fb.get_rtdb("/conto_vero/conto_ridotto")
+    assert cr["capitale"] == 600.0 and cr["perche"] == "saldo tornato sopra il minimo"
+
+
+def test_versamento_con_utili_non_realizzati_la_quota_sul_valore(tmp_path, monkeypatch):
+    """C305 (prova Z1): 200 di utili non realizzati e 1.000 versati: la quota si calcola sul valore con gli utili (1.200), non sul saldo
+    (1.000): capitale di partenza 1.000 × 2.200/1.200, non × 2."""
+    d, fb, finto = _acceso_al_primo_lunedi(tmp_path, monkeypatch, equity="1000", minimo=False)
+    iniziale = float(d.carica()["capitale_iniziale"])
+    t = _giorno(M1 + 2, 10)
+    finto.equity, finto.non_realizzato = "1200", 200.0
+    d.tick(t)
+    t2 = _giorno(M1 + 4, 10)
+    finto.equity = "2200"
+    finto.entrate.append(_riga_t("TRANSFER", 1000.0, t2 - 120))
+    for k in range(3):
+        d.tick(t2 + 60 * k)
+    assert d.carica().get("versamento")
+    _f5(tmp_path, M2)
+    d.tick(_giorno(M2))
+    assert abs(float(d.carica()["capitale_iniziale"]) - iniziale * 2200 / 1200) < 0.05
+
+
+def test_prelievo_con_i_redditi_in_errore_la_fase_aspetta(tmp_path, monkeypatch):
+    """C307 (prova Z5): con la lettura dei redditi in errore alla decisione la fase nuova del prelievo non parte (niente chiusure); quando
+    i redditi tornano leggibili parte, con il prelevato dei movimenti letti."""
+    d, fb, finto = _acceso_al_primo_lunedi(tmp_path, monkeypatch, equity="1000", minimo=False)
+    t = _giorno(M1 + 3, 10)
+    finto.equity = "900"
+    finto.entrate.append(_riga_t("TRANSFER", -100.0, t - 120))
+    for k in range(3):
+        d.tick(t + 60 * k)
+    assert d.carica()["prelievo"]["saldo"] == 900.0
+    finto.redditi_rotti = True
+    d.tick(_giorno(M2) - 300)
+    d.tick(_giorno(M2) - 200)
+    assert int(d.carica()["redditi"]["errori"]) > 0
+    n = len(_post(finto))
+    _f5(tmp_path, M2)
+    d.tick(_giorno(M2))
+    assert not [q for q in _post(finto)[n:] if q.get("reduceOnly") == "true"]                  # aspetta
+    finto.redditi_rotti = False
+    d.tick(_giorno(M2) + 120)
+    cr = fb.get_rtdb("/conto_vero/conto_ridotto")
+    assert cr["perche"] == "prelievo" and abs(cr["prelievo_portato_avanti"]["prelevato"] - 100.0) < 0.01
+
+
+M4 = M0 + 28
+
+
+def _prelievo_sotto_il_minimo(tmp_path, monkeypatch, capitale=None, preleva=600.0, resta="400"):
+    """Conto da 1.000 acceso con il minimo vero; a metà della prima settimana si prelevano `preleva` USDT (saldo `resta`)."""
+    d, fb, finto = _acceso_al_primo_lunedi(tmp_path, monkeypatch, equity="1000", capitale=capitale)
+    t = _giorno(M1 + 3, 10)
+    finto.equity = resta
+    finto.entrate.append(_riga_t("TRANSFER", -preleva, t - 120))
+    for k in range(3):
+        d.tick(t + 60 * k)
+    return d, fb, finto
+
+
+def _versa(d, finto, g, importo, saldo):
+    t = _giorno(g, 10)
+    finto.equity = saldo
+    finto.entrate.append(_riga_t("TRANSFER", importo, t - 120))
+    for k in range(3):
+        d.tick(t + 60 * k)
+
+
+def test_minimo_chiusura_rifiutata_alla_fase_sotto_il_minimo_si_richiude(tmp_path, monkeypatch):
+    """C309 (prova Z7 del 5 dicembre): alla fase nuova sotto il minimo Binance rifiuta la chiusura di BUSDT. Prima la posizione restava
+    aperta per settimane con l'allarme «il conto resta vuoto»; adesso il conto si ferma (chiudi tutto) e la richiude nello stesso giro."""
+    from tests.test_demo_binance import _rifiutata
+    d, fb, finto = _prelievo_sotto_il_minimo(tmp_path, monkeypatch)
+    assert finto.posizioni.get("BUSDT")
+    n = len(_post(finto))
+    finto.guasti[("POST", "/fapi/v1/order", "BUSDT")] = _rifiutata()
+    _f5(tmp_path, M2)
+    d.tick(_giorno(M2))
+    st = d.carica()
+    assert "sotto il minimo" in (st.get("fermo") or {}).get("motivo", "")
+    assert not any(finto.posizioni.values())                                                  # BUSDT chiusa al secondo tentativo
+    assert not _limiti(finto, n)                                                              # e niente riaperto
+
+
+def test_minimo_con_il_file_si_riparte_dopo_un_versamento(tmp_path, monkeypatch):
+    """C310 (prova Z8 del 5 dicembre): file a 600 e saldo 1.000; un prelievo di 700 (saldo 300) svuota il conto al lunedì; con un
+    versamento di 500 (saldo 800) il lunedì dopo si riparte con il capitale del file. Prima il conto restava vuoto per sempre."""
+    d, fb, finto = _prelievo_sotto_il_minimo(tmp_path, monkeypatch, capitale="600", preleva=700.0, resta="300")
+    _f5(tmp_path, M2)
+    d.tick(_giorno(M2))
+    assert fb.get_rtdb("/conto_vero/conto_ridotto")["capitale"] == 300.0
+    _versa(d, finto, M2 + 2, 500.0, "800")
+    assert d.carica().get("sopra_il_minimo")
+    n = len(_post(finto))
+    _f5(tmp_path, M3)
+    d.tick(_giorno(M3))
+    cr = fb.get_rtdb("/conto_vero/conto_ridotto")
+    assert cr["capitale"] == 600.0 and cr["perche"] == "saldo tornato sopra il minimo"
+    assert _limiti(finto, n)
+
+
+def test_minimo_dopo_la_ripartenza_il_lunedi_dopo_niente_fase_nuova(tmp_path, monkeypatch):
+    """Prova Z9 del 5 dicembre: dopo la ripartenza (saldo tornato sopra il minimo) il lunedì seguente è un ribilancio normale: nessuna
+    fase nuova, nessuna chiusura a mercato (la segnalazione `sopra_il_minimo` si toglie con la fase nuova)."""
+    d, fb, finto = _prelievo_sotto_il_minimo(tmp_path, monkeypatch)
+    _f5(tmp_path, M2)
+    d.tick(_giorno(M2))
+    _versa(d, finto, M2 + 2, 300.0, "700")
+    _f5(tmp_path, M3)
+    d.tick(_giorno(M3))
+    d.tick(_giorno(M3, 1, 400))
+    dal = fb.get_rtdb("/conto_vero/conto_ridotto")["dal"]
+    assert "sopra_il_minimo" not in d.carica()
+    n = len(_post(finto))
+    _f5(tmp_path, M4, {"AUSDT": 0.4, "BUSDT": -0.4})
+    d.tick(_giorno(M4))
+    assert fb.get_rtdb("/conto_vero/conto_ridotto")["dal"] == dal
+    assert not [q for q in _post(finto)[n:] if q["type"] == "MARKET" and q.get("reduceOnly") == "true"]
+    assert _limiti(finto, n)
+
+
+def test_minimo_chiusura_rifiutata_e_lettura_fallita_si_ferma_lo_stesso(tmp_path, monkeypatch):
+    """C314 (prova Z7d del sesto giro): alla fase sotto il minimo Binance rifiuta la chiusura di BUSDT e la lettura subito dopo fallisce
+    (503). Prima l'errore risaliva, dal giro dopo il minimo bloccava prima del controllo e BUSDT restava aperta con l'allarme «vuoto»;
+    adesso il conto si ferma e il fermo la richiude entro il minuto dopo."""
+    from tests.test_demo_binance import _Risposta, _rifiutata
+    d, fb, finto = _prelievo_sotto_il_minimo(tmp_path, monkeypatch)
+    n = len(_post(finto))
+    finto.guasti[("POST", "/fapi/v1/order", "BUSDT")] = _rifiutata()
+    orig = d.parti_da_zero
+
+    def parti_e_poi_guasto(c, st, now):
+        r = orig(c, st, now)
+        finto.guasti[("GET", "/fapi/v2/account", None)] = _Risposta({"code": -1001, "msg": "Internal error"}, 503)
+        return r
+    monkeypatch.setattr(d, "parti_da_zero", parti_e_poi_guasto)
+    _f5(tmp_path, M2)
+    d.tick(_giorno(M2))
+    assert "sotto il minimo" in (d.carica().get("fermo") or {}).get("motivo", "")
+    d.tick(_giorno(M2, 0, 360 + 70))
+    d.tick(_giorno(M2, 0, 360 + 140))
+    assert not any(finto.posizioni.values())
+    assert not _limiti(finto, n)
+    assert "resta vuoto" not in ((fb.get_rtdb("/conto_vero/allarmi/ordini_vietati") or {}).get("testo") or "")

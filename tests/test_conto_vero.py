@@ -121,6 +121,9 @@ def _conto(tmp_path, monkeypatch, finto=None, *, acceso=True, dry_run="false", c
     """Il conto vero dei test. Con ``codice`` (o senza ``radice``) la verifica del codice è finta; con ``radice`` (un repository di
     prova) gira quella vera: il commit approvato letto da Firebase e i confronti di git."""
     monkeypatch.setenv("DRY_RUN", dry_run)
+    # 5 dicembre 2026 (C285, C304): il capitale minimo di 500 USDT; questi test provano il resto della logica con i numeri di sempre (280
+    # USDT e meno), quindi qui il minimo è tolto; i test del minimo lo rimettono con la classe vera (`test_minimo_*`)
+    monkeypatch.setattr(cv.ContoVeroG1, "CAPITALE_MINIMO", 0.0)
     finto = finto or _Vero()
     fb = fb or _Fb()
     if acceso:
@@ -173,6 +176,7 @@ def test_i_limiti_del_conto_vero_sono_fissati():
     assert cv.LEVA == 5
     assert cv.CAPITALE_MASSIMO == 10_000_000.0                       # 3 dicembre 2026: nessun tetto voluto, solo un limite tecnico
     assert cv.VALORE_MASSIMO_PER_ORDINI == 20_000_000.0
+    assert cv.CAPITALE_MINIMO == 500.0 and cv.ContoVeroG1.__dict__["CAPITALE_MINIMO"] == 500.0   # C285, C304
     assert cv.STOP_CONTO == 0.35
     assert cv.PAVIMENTO_RIPARTI == 0.65
     assert cv.SOMMA_PESI_MASSIMA == 2.0

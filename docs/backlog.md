@@ -963,6 +963,9 @@ scrivono con e senza le serie a incasso quasi fisso.
   può dire «acceso» circa una volta su 60, Z7g; il secondo passo del «riparti» sulla dashboard promette di riaprire le posizioni, ma
   sotto il minimo il conto resta vuoto). **Scelta per il proprietario**: dopo una chiusura rifiutata sotto il minimo il conto si ferma e
   aspetta il suo «riparti» (anche se la posizione si chiude al secondo tentativo); l'altra strada è richiudere a ogni giro senza fermarsi.
+  Settimo giro (5 dicembre): **APPROVE** su C314. Basso nuovo C317: i test non separano i due inneschi (rifiuto segnato e lettura fallita);
+  serve un test con un `ReadTimeout` sulla lettura senza rifiuti, perché se un giorno le eccezioni si riducono al solo `RuntimeError` C314
+  tornerebbe per gli errori di rete senza che cada niente.
 ### P37. Dall'audit del sistema del 26 novembre: le cose trovate e non fatte subito — trovata il 26-27 novembre 2026 (`audits/reports/2026-11-26-AUDIT_SISTEMA.md`)
 * **Per il proprietario (cambiano l'esame, decide lui)**: (a) la dispersione V dell'asticella toglie solo le prove perdenti (t sotto −3)
   e tiene le vincenti: ogni strategia buona trovata alza l'asticella di tutte; con la regola simmetrica la soglia delle prove nuove su 300

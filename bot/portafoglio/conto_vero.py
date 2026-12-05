@@ -151,6 +151,11 @@ STOP_CONTO = 0.35                      # il proprietario, 1° novembre 2026: chi
 PAVIMENTO_RIPARTI = 0.65               # lo stop scatta anche sotto il 65% del capitale di partenza; «riparti» non riaccende lì sotto
 SOMMA_PESI_MASSIMA = 2.0               # G1 ha i due lati da 1 ciascuno; niente eventi qui (revisione con le skill: «non oltre il 200%»)
 PESO_MASSIMO_MONETA = 0.60             # il peso più alto di G1 sul passato è il 47,8% (BLZ, 5 febbraio 2024, docs/backlog.md)
+CAPITALE_MINIMO = 500.0                # USDT (revisione del 3 dicembre, C285 e C304; proposta della sessione nella lista del proprietario):
+                                       # sotto, F5 regge male (a 280-300 USDT i minimi di Binance rifiutano più di metà delle variazioni,
+                                       # `audits/reports/2026-11-27-F5_CONTO_VERO.md`). Mai un blocco delle chiusure: la prima accensione
+                                       # non parte; una fase nuova sotto il minimo chiude tutto e non riapre; si riparte quando il saldo
+                                       # torna sopra, alla decisione dopo
 # 3 dicembre 2026, il proprietario: «F5 performò sempre meglio di G1 per cui nel caso in live andremo con quella e partiremo con 1k live»
 # (`docs/decisioni_del_proprietario.md`): il conto vero torna a F5 (come dal 25 al 28 novembre; G1 dal 28 novembre al 3 dicembre) e
 # legge lo stato del paper di F5; il demo resta su G1. Il codice resta generico: la strategia, il suo file e l'età massima della
@@ -364,6 +369,7 @@ class ContoVeroG1(demo.DemoG1):
     STRATEGIA = STRATEGIA                       # F5 (dal 3 dicembre 2026, decisione del proprietario; G1 dal 28 novembre al 3 dicembre)
     ETA_MASSIMA_DECISIONE_S, QUANDO_DECIDE = ETA_MASSIMA_DECISIONE_S, QUANDO_DECIDE
     VALORE_MASSIMO_PER_ORDINI = VALORE_MASSIMO_PER_ORDINI
+    CAPITALE_MINIMO = CAPITALE_MINIMO
     TOLLERANZA_SALDO, TOLLERANZA_SALDO_MINIMA, LETTURE_SALDO_SOTTO = TOLLERANZA_SALDO, TOLLERANZA_SALDO_MINIMA, LETTURE_SALDO_SOTTO
     MANCA_CHIAVE = f"manca la chiave del conto vero ({CHIAVE_ENV} e {SEGRETO_ENV} nell'ambiente del bot)"
     CHIAVE_ILLEGGIBILE = "chiave del conto vero non leggibile"
@@ -628,6 +634,16 @@ class ContoVeroG1(demo.DemoG1):
         self._aggiorna_redditi(c, st, now)
         return st
 
+    def capitale_voluto(self) -> Optional[float]:
+        """Il file facoltativo del capitale come nel demo; in più (revisione del 3 dicembre, C306) un numero sotto il capitale minimo non
+        vale: si tratta come un file sbagliato (niente ordini nuovi, l'allarme `capitale` lo dice)."""
+        v = super().capitale_voluto()
+        if v is not None and v < self.CAPITALE_MINIMO:
+            self.capitale_errato = (f"capitale nel file {self.file_capitale.name} ({v:g} USDT) sotto il minimo di "
+                                    f"{self.CAPITALE_MINIMO:,.0f} con cui la strategia è stata provata")
+            return None
+        return v
+
     def _fase_dal_saldo(self, st: dict, now: float) -> dict:
         """28 novembre 2026 (in cima, «Il capitale»): al posto del capitale del file del demo (`DemoG1.conto_ridotto`), se serve una
         fase nuova. ``capitale_in_attesa`` è il tetto della fase nuova (`CAPITALE_MASSIMO`, o il numero più basso del file); il
@@ -649,6 +665,8 @@ class ContoVeroG1(demo.DemoG1):
             perche = "file tolto" if limite is None else f"numero nuovo nel file ({limite:g})"   # stop portato su quel capitale)
         elif st.get("prelievo"):
             perche = "prelievo"
+        elif st.get("sopra_il_minimo"):
+            perche = "saldo tornato sopra il minimo"
         else:
             perche = None
         if perche is None:
@@ -865,7 +883,7 @@ class ContoVeroG1(demo.DemoG1):
         cr = st.get("conto_ridotto")
         if cr is not None and cr is not prima:
             cr["perche"] = perche
-            for k in ("prelievo", "saldo_sotto", "versamento", "saldo_sopra", "fase_nuova"):
+            for k in ("prelievo", "saldo_sotto", "versamento", "saldo_sopra", "fase_nuova", "sopra_il_minimo"):
                 st.pop(k, None)
             if vecchi:
                 self._porta_avanti_lo_stop(st, cr, vecchi, now)
@@ -914,7 +932,8 @@ class ContoVeroG1(demo.DemoG1):
         # revisione del 3 dicembre, C300: una regola sola nei due versi, in proporzione (come le quote di un fondo): il massimo dello stop
         # e il capitale di partenza crescono quanto il conto (valore del bot più il versato, sul valore del bot); la distanza dallo stop in
         # percentuale resta quella di prima, e versare e poi riprendere la stessa somma riporta tutto com'era
-        quota = (base + versato) / base if base > 0 else 1.0
+        valore = base + float(self._valore_vero or 0.0) - float(self._saldo_vero or 0.0)   # con gli utili non realizzati (C305)
+        quota = (valore + versato) / valore if valore > 0 else 1.0
         st["capitale_iniziale"] = float(st.get("capitale_iniziale") or 0.0) * quota
         self._fissa_massimo(st, float(st.get("massimo", st["capitale_iniziale"] / quota)) * quota, now)
         self._capitale_cr = float(cr["capitale"])
@@ -1024,6 +1043,9 @@ class ContoVeroG1(demo.DemoG1):
         if saldo is None or not saldo > 0:
             ragioni.append(f"il saldo del portafoglio USDT dei future non si legge o è zero ({saldo}): il capitale non si può "
                            f"leggere da Binance")
+        elif not cr and saldo < self.CAPITALE_MINIMO:
+            ragioni.append(f"il saldo del portafoglio USDT dei future ({saldo:,.2f}) è sotto il minimo di {self.CAPITALE_MINIMO:,.0f} "
+                           f"con cui la strategia è stata provata: il conto vero non parte finché non si versa")
         della_fase = []                                # i motivi che una fase nuova toglie (non ne fermano la partenza)
         if cr:
             cap = float(cr.get("capitale") or 0)
@@ -1054,6 +1076,21 @@ class ContoVeroG1(demo.DemoG1):
             else:
                 st.pop("saldo_sopra", None)
                 st.pop("versamento", None)
+            if 0 < cap < self.CAPITALE_MINIMO:
+                # revisione del 3 dicembre, C304: la fase nuova (di un prelievo) ha già chiuso tutto e non ha riaperto
+                # (`ribilancia`); il conto resta vuoto. Con il saldo di nuovo sopra il minimo (un versamento) si riparte alla
+                # decisione dopo con tutto (anche con il file `ops/conto_vero_capitale`: la fase prende il file, C310); altrimenti
+                # niente ordini
+                if saldo is not None and saldo >= self.CAPITALE_MINIMO:
+                    if not st.get("sopra_il_minimo"):
+                        st["sopra_il_minimo"] = {"visto": now, "saldo": saldo}
+                        self._fase_dal_saldo(st, now)
+                    della_fase.append(f"il capitale della fase ({cap:,.2f} USDT) è sotto il minimo di {self.CAPITALE_MINIMO:,.0f}, ma il "
+                                      f"saldo ({saldo:,.2f}) è tornato sopra: alla prossima decisione di {self.STRATEGIA} si riparte con tutto")
+                else:
+                    st.pop("sopra_il_minimo", None)
+                    ragioni.append(f"il capitale della fase ({cap:,.2f} USDT) è sotto il minimo di {self.CAPITALE_MINIMO:,.0f}: il conto "
+                                   f"resta vuoto finché il saldo non torna sopra (un versamento)")
             if not 0 < cap <= self.CAPITALE_MASSIMO:
                 ragioni.append(f"capitale in corso {cap:g} USDT fuori dal limite tecnico di {self.CAPITALE_MASSIMO:,.0f}")
             elif valore > self.VALORE_MASSIMO_PER_ORDINI:
@@ -1153,6 +1190,10 @@ class ContoVeroG1(demo.DemoG1):
         nessun ribilancio in corso e nessun blocco per un motivo che la fase nuova non toglie."""
         if not st.get("capitale_in_attesa") or st.get("ordini") or st.get("blocco_duro"):
             return False
+        # revisione del 3 dicembre, C307: con l'ultima lettura dei redditi in errore la fase nuova del prelievo aspetta (il prelevato si
+        # misura dai movimenti letti): niente ordini in questo giro, si riprova al giro dopo
+        if (st.get("fase_nuova") or {}).get("perche") == "prelievo" and int((st.get("redditi") or {}).get("errori") or 0) > 0:
+            return False
         try:
             giorno = int(json.loads(self.file_g1.read_text(encoding="utf-8")).get("ultimo_lunedi", 0))
         except Exception:  # noqa: BLE001
@@ -1192,6 +1233,28 @@ class ContoVeroG1(demo.DemoG1):
         cap = float((st.get("conto_ridotto") or {}).get("capitale") or 0)
         if not 0 < cap <= self.CAPITALE_MASSIMO:
             raise RuntimeError(f"conto vero senza un capitale fissato fino a {self.CAPITALE_MASSIMO:,.0f} USDT: niente ordini")
+        if cap < self.CAPITALE_MINIMO:
+            # revisione del 5 dicembre, C309: se Binance ha rifiutato una chiusura della fase nuova, quella posizione non resta aperta
+            # per settimane con l'allarme «vuoto»: si chiude tutto e il fermo richiude ogni minuto finché il conto non è vuoto. Sesto giro,
+            # C314: anche con un rifiuto segnato dalla fase o con la lettura fallita (dal giro dopo il minimo blocca prima di qui e
+            # questo controllo non tornerebbe più)
+            errori = (st.get("conto_ridotto") or {}).get("errori_di_chiusura")
+            try:
+                _, _, rimaste = self._conto(c)
+                aperti = c.chiedi("GET", "/fapi/v1/openOrders", firmata=True)
+            except (RuntimeError, OSError, demo.LimiteBinance):
+                rimaste = aperti = None
+            if errori or rimaste or aperti or rimaste is None:
+                return self.chiudi_tutto(c, st, now, f"capitale della fase {cap:,.2f} USDT sotto il minimo di "
+                                                     f"{self.CAPITALE_MINIMO:,.0f} con posizioni o ordini forse rimasti dopo le "
+                                                     f"chiusure: si richiude ogni minuto")
+            # revisione del 3 dicembre, C304: una fase nuova sotto il minimo ha già chiuso tutto; qui non si riapre (il conto resta vuoto,
+            # la decisione si segna fatta, l'allarme lo dice al giro dopo da `motivo_niente_ordini`)
+            st["ultimo_giorno"] = max(int(st.get("ultimo_giorno") or 0), int(giorno))
+            print(f"[{self.NOME}] capitale della fase {cap:,.2f} USDT sotto il minimo di {self.CAPITALE_MINIMO:,.0f}: nessuna apertura, "
+                  f"il conto resta vuoto")
+            self.salva(st)
+            return st
         if getattr(c, "blocco", None):
             raise RuntimeError(f"niente ordini nuovi: {c.blocco}")
         return super().ribilancia(c, st, pesi, giorno, now, solo)

@@ -9,7 +9,7 @@ del conto vero, quarto giro, in funzione dal riavvio delle 19:02 UTC); righe di 
 | Parte | Dove | Verso dove | Acceso da |
 |---|---|---|---|
 | G1 sul conto demo | `bot/portafoglio/demo_binance.py` (`DemoG1`, `ClienteDemo`) | solo `demo-fapi.binance.com` | file `ops/demo_binance_acceso` + chiavi `BINANCE_DEMO_*` |
-| Conto vero (**spento**; F5 25-28 nov `03ee29e`; G1 28 nov-3 dic `34989ea`, `b9959ac`; **3 dic `448f213`: F5, tetto 1.000; `4ec7d7e`: senza tetto e versamenti; `f7926a6`: lo stop portato avanti dopo un prelievo; 4 dic, non committato: minimo 500 e versamento in proporzione**, sezione 14) | `bot/portafoglio/conto_vero.py` (`ContoVeroG1`, `ClienteVero`) | solo `fapi.binance.com` | interruttore + `DRY_RUN` falso + codice approvato (tag; dal 12 nov, non committato: Firebase) + saldo USDT leggibile (dal 28 nov) + chiavi (sezione 14) |
+| Conto vero (**spento**; F5 25-28 nov `03ee29e`; G1 28 nov-3 dic `34989ea`, `b9959ac`; **3 dic `448f213`: F5, tetto 1.000; `4ec7d7e`: senza tetto e versamenti; `f7926a6`: lo stop portato avanti dopo un prelievo; `d9304d68`: versamento in proporzione; 5 dic, non committato: minimo 500**, sezione 14) | `bot/portafoglio/conto_vero.py` (`ContoVeroG1`, `ClienteVero`) | solo `fapi.binance.com` | interruttore + `DRY_RUN` falso + codice approvato (tag; dal 12 nov, non committato: Firebase) + saldo USDT leggibile (dal 28 nov) + chiavi (sezione 14) |
 | Vecchio esecutore, ramo reale | `bot/execution/executor.py` | **nessuno: bloccato dal `9f47972c`** | `_init_binance` non crea il client e rimette `dry_run` vero (`executor.py:244-254`) |
 
 Solo lettura, nessun ordine: i paper `bot/portafoglio/f5.py` (F5, G1, G11, G1N) e `eventi.py` (dati pubblici da `fapi.binance.com`,
@@ -178,14 +178,14 @@ impostato, nessun identificativo d'ordine. Tutte le chiamate passano da `self.dr
 (fase 2, secondo giro: 790 righe), `tests/test_sicurezza_avvio.py`, `tests/test_g1_poco_capitale.py`, `tests/test_demo_contro_paper.py`,
 `tests/test_paper_f5.py`, `tests/test_risk.py`, `tests/test_sizing.py`, `tests/test_kill_switch_levels.py`, `tests/test_reconciler.py`,
 `tests/test_live_orders.py`, `tests/test_execution.py`, `tests/test_strategie_restano_accese.py`; trader AI `trader_ai/tests/` (sezione 15).
-Suite intera il 4 dic (quarto giro, non committato): `3148 passed` in 178 s; `tests/test_conto_vero_g1.py` con una sottoclasse di G1.
+Suite intera il 5 dic (quinto giro, non committato): `3152 passed` in 229 s; `tests/test_conto_vero_g1.py` con una sottoclasse di G1.
 
 ## 13. Punti noti aperti
 Demo (`1a8522f`): Bassi 51 («riparti» controllato prima della richiusura) e 52 (tentativi che non crescono con un «riparti» in attesa);
 dal primo avvio 11 (nessun avviso), 14 (stesso filo del vecchio bot), 17-20 e 24 (vecchio bot), 34 (identificativi degli eventi), 35
 (`DRY_RUN` falso ferma anche il demo; chiuso al riavvio con `ff89531`). Fuori dal codice: chiavi vere non limitate all'indirizzo,
 prelievo non detto; regole pubblicate senza i comandi del demo e del conto vero; servizio che riparte da solo con l'ultimo codice
-spinto. Conto vero: 54 ii, C304 Alti; 70, 180, 181, C281, C283, C289, C305-C307 Medi; 78, 182, 271-273, 275, C282, C284, C290-C292, C295-C297, C301, C302, C308 Bassi (sezione 14). Paper: 83 Basso latente. Fotografia dello stato:
+spinto. Conto vero: 54 ii Alto; 70, 180, 181, C281, C283, C289, C311, C312 Medi; 78, 182, 271-273, 275, C282, C284, C290-C292, C295-C297, C301, C302, C308, C313, C315-C317 Bassi (sezione 14). Paper: 83 Basso latente. Fotografia dello stato:
 89 chiuso (`96c6094`); 17 nov (`d5c6708`, APPROVE; 90-92 corretti dalla sessione principale) Bassi 90-94 (testi e conteggi della sezione del funding, letture doppie, test). 27 nov: 203-207, 218 chiusi (riavvio del 27); bot: 217, 221 Bassi aperti (211, 213, 219, 220 corretti il 28, non committati).
 Chiusi: 1-9, 12, 15, 21, 25-27, 29-33, 36-50; 10, 13, 16, 22 in parte; 23 come chiesto; 28 nel 13.
 
@@ -194,7 +194,7 @@ Rapporti: `reports/2026-11-08-fase2-conto-vero*.md`, `reports/2026-11-12-conto-v
 `-2.md` (secondo giro). Righe del primo giro (`a267c40`); il secondo giro sposta di circa +30 righe da `:90` in poi.
 - Indirizzo solo `https://fapi.binance.com` (`_url` `:126-131`); chiavi `BINANCE_API_KEY`/`SECRET` lette solo da acceso (`:397-402`);
   stato `data/conto_vero.json`, ramo `/conto_vero`; pulsante `/commands/conto_vero_chiudi_tutto` o file `ops/conto_vero_chiudi_tutto`.
-- **Limiti** (`f7926a6`: `conto_vero.py:141-157`, test `tests/test_conto_vero.py:170-200`): leva 5, capitale tecnico 10 milioni (`4ec7d7e`), valore 20 milioni, minimo 500 (4 dic, non committato, `:154`),
+- **Limiti** (`f7926a6`: `conto_vero.py:141-157`, test `tests/test_conto_vero.py:170-200`): leva 5, capitale tecnico 10 milioni (`4ec7d7e`), valore 20 milioni, minimo 500 (5 dic, non committato, `:154`),
   stop 35%, pavimento 65%, pesi 200%, peso per moneta 60%, età 194 h (F5; con G1 26 h); tolleranza del saldo 0,5% (almeno 1) in 3 letture; redditi fino a 60 s fa con 15 minuti riletti.
 - **Spento** (senza interruttore o con `DRY_RUN` vero, `motivo_spento` `:390-395`): mai acceso o già vuoto → nessuna richiesta né chiave
   (`_protezioni_da_spento` `:476-491`); acceso una volta e non vuoto → protezioni con soli ordini «solo riduzione».
@@ -221,7 +221,7 @@ Rapporti: `reports/2026-11-08-fase2-conto-vero*.md`, `reports/2026-11-12-conto-v
 - Dashboard (non committata): `ComandiContoVero.tsx` (approva `:132-154`, chiudi tutto `:205-223`, riparti in due passi `:170-204`;
   disattivati da spento), dati da `lib/strategie.ts:259-268`.
 - Test di guardia del 54 (secondo giro): nessun file fuori da conto vero, test e dashboard nomina i quattro comandi; non vede la costante importata (78).
-- Problemi aperti (4 dic): 54 (ii), C304 Alti; 70, 180, 181, C281, C283, C289, C305-C307 Medi; 78, 182, 271-273, 275, C282, C284, C290-C292, C295-C297, C301, C302, C308 Bassi. Chiusi: C285 (prima accensione), C298-C300, C303 nel quarto giro, non committati; 53, 55, 57,
+- Problemi aperti (5 dic, settimo giro): 54 (ii) Alto; 70, 180, 181, C281, C283, C289, C311, C312 Medi; 78, 182, 271-273, 275, C282, C284, C290-C292, C295-C297, C301, C302, C308, C313 (in parte), C315-C317 Bassi. Chiusi: C298-C300, C303 (`d9304d68`); C304-C307, C285 (prima accensione, prelievo) nel quinto giro, C309 (per Z7), C310 nel sesto, C314 nel settimo, non committati; 53, 55, 57,
   59-68, 71-77, 268-270, 274, C286-C288 (C287 per un prelievo solo), C293, C294; 56, 58, 69 come scelto.
 - 25-28 nov: F5 (`03ee29e`, 194 ore, il lunedì; 180-182 superati). **28 nov (`34989ea`, `reports/2026-11-28-conto-vero-G1.md`)**: di nuovo
   **G1** (`conto_vero.py:152-155`: `paper_g1.json`, 26 h). **Capitale** = min(saldo USDT `walletBalance` della riga USDT letto dopo le chiusure,
@@ -231,7 +231,7 @@ Rapporti: `reports/2026-11-08-fase2-conto-vero*.md`, `reports/2026-11-12-conto-v
   sì (`:941`, `:980-999`, `blocco_duro`); pavimento tenuto con il prelievo (`:800-809`). Test del 270 in `b9959ac`.
 - **3 dic (`448f213`, `reports/2026-12-03-conto-vero-F5-1000.md`)**: **F5** (`conto_vero.py:154-160`, `paper_f5.json`, 194 h, il lunedì; `ops/paper_f5_acceso`), tetto 1.000, valore 2.000. Attese fino al lunedì (181); prelievo: stop sul valore del bot (C283, R7); nessun minimo (C285); margine separato (182, R4).
   **`4ec7d7e`** (`-senza-tetto.md`, secondo giro): `CAPITALE_MASSIMO` 10 milioni (`:146`); versamento (saldo sopra in 3 letture, non con il file, `:1037-1048`) → alla decisione `_aggiungi_versamento`: capitale, partenza, massimo, senza chiudere.
-  **`f7926a6`** (terzo giro): versato = min(movimenti USDT di `non_contati` non aggiunti, saldo sopra), niente con i redditi in errore; prelievo: massimo e capitale di partenza × capitale/(capitale + prelevato), stessa serie. **4 dic, non committato (quarto giro, REQUEST CHANGES)**: `CAPITALE_MINIMO` 500 sul saldo (`:154`, `:1031-1033`, motivo duro: blocca anche la fase del prelievo, C304; non guarda il file, C306); file prima del prelievo (`:652-655`); prelevato alla decisione, zero con i redditi in errore (`:940-952`, C307); versamento: massimo e capitale di partenza × (base + versato)/base (`:921-923`, base senza non realizzati, C305).
+  **`f7926a6`** (terzo giro): versato = min(movimenti USDT di `non_contati` non aggiunti, saldo sopra), niente con i redditi in errore; prelievo: massimo e capitale di partenza × capitale/(capitale + prelevato), stessa serie. **`d9304d68`** (quarto giro senza il minimo): file prima del prelievo; prelevato alla decisione; versamento: massimo e capitale di partenza in proporzione. **5 dic, non committato (settimo giro, APPROVE)**: `CAPITALE_MINIMO` 500 (`:154`): senza fase saldo sotto = motivo duro (`:1046`); fase sotto il minimo: `ribilancia` non apre; con un rifiuto segnato dalla fase, posizioni o ordini riletti, o la lettura fallita, `chiudi_tutto` e fermo fino al «riparti» (`:1236-1250`; un riavvio in quei secondi no, C315), altrimenti segna la decisione; poi motivo duro o, saldo di nuovo sopra (anche con il file), fase «saldo tornato sopra il minimo» (`:1079-1093`); file sotto il minimo = `capitale_errato` (`:637-645`); non guarda il valore (C311); quota del versamento sul valore (`:935`); fase del prelievo solo con i redditi letti (`:1192-1195`, C312).
 
 ## 15. Il trader AI (area `trader_ai/`, dal 23 nov; versione 9 = `5aaf950`, diciannovesima e riesame; righe di `bcf284d`, della 9 nei suoi punti)
 Programma suo sulla macchina (`trader_ai/vps/installa.sh`); dati in `/opt/trader-ai-dati` (solo `trader_ai/avanti` va in git, `vps/salva.sh`),
@@ -297,4 +297,4 @@ di un demo 212 misurato, 234, 242, la prova di `allOpenOrders`, una revisione nu
 - 28 nov (`34989ea` e `b9959ac`; APPROVE con condizioni per il commit spento): **invarianti cambiati**: conto vero su G1 (26 h), capitale dal saldo
   USDT con tetto 300, prelievo → fase nuova alla decisione dopo; demo e conto vero, sotto il minimo solo la chiusura intera con «solo riduzione» (`b9959ac`, 269). Limiti fissi invariati.
 - 3 dic (`448f213`, APPROVE con C280 corretto): conto vero su F5 (194 h, il lunedì), tetto 300 → 1.000, valore 600 → 2.000; giro F5, conto vero, G1, demo.
-  Sera (`4ec7d7e`): **cambiati**: niente tetto (10 milioni tecnico); versamento aggiunto senza chiudere. Notte (`f7926a6`): **cambiato**: dopo un prelievo massimo e capitale di partenza in proporzione; versato dai movimenti letti. 4 dic (non committato, quarto giro, REQUEST CHANGES per C304): **nuovo** capitale minimo 500 USDT; **cambiati** versamento in proporzione, prelevato alla decisione, file prima del prelievo.
+  Sera (`4ec7d7e`): **cambiati**: niente tetto (10 milioni tecnico); versamento aggiunto senza chiudere. Notte (`f7926a6`): **cambiato**: dopo un prelievo massimo e capitale di partenza in proporzione; versato dai movimenti letti. 4 dic (`d9304d68`): **cambiati** versamento in proporzione, prelevato alla decisione, file prima del prelievo. 5 dic (non committato, quinto-settimo giro, APPROVE nel settimo): **nuovo** capitale minimo 500 USDT (prima accensione; fase sotto il minimo vuota; con posizioni rimaste fermo fino al «riparti»); **cambiati** quota del versamento sul valore, fase del prelievo dopo i redditi letti.
