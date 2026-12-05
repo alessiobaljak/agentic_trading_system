@@ -254,3 +254,10 @@ file delle prove; la riga nel registro la scrive la sessione principale.
   (135, 137, 163 sono segnale o arbitraggio). Dati: funding orario e candele giornaliere di 213 monete già scaricati dalla 163; mancano i perpetui solo di Hyperliquid
   (HYPE e altri) e i ritirati. Spese: livello base 0,045% a mercato e 0,015% maker (documentazione ufficiale), scarto non ufficiale, fissato uguale a Binance con un controllo severo.
   2 varianti (A solo Hyperliquid, B metà e metà), esame dal 1° gennaio 2024 (143 settimane circa). Non è un'idea da manuale: è l'estensione di una strategia in corso, chiesta dal proprietario.
+
+- 5 dicembre 2026 (giro delle 08:17, pista: il «prezzo giusto» del funding, dalla richiesta del proprietario sui modelli di prezzo): **nessuna idea nuova, nessuna bozza** (esito valido).
+  Controllato con `--cerca premio/premium/funding` e `research/programma6/DICIANNOVESIMA.md`: la formula (premio medio più tasso fisso 0,01% ogni 8 ore, con il blocco
+  che tiene il funding a 0,01% finché il premio sta fra -0,05% e +0,05%) è proprio il motivo con cui è stata scritta la prova 19 (P1 sul premio, P2 premio più funding, 7 giorni,
+  indice orario di `scarico_premium`): P1 1,25, ma correlazione 0,83-0,92 con F3, stesso vantaggio misurato in un altro modo, corretto 0,33. Il «sorpreso» (premio di adesso meno funding pagato)
+  è G11/prova sul funding fresco (idea 32) e P2; il premio contro il pronti come segnale è anche 4, 47 (Coinbase), 81 (Corea), 102, 109. Il funding prevedibile prima del regolamento
+  da tenere sopra l'ora del regolamento è 46, 80, 76 e G2/G3. Un modello del funding per decidere ogni giorno sarebbe G1 con un altro nome del funding (filtro su strategia in corso, vietato dal 21 novembre).
