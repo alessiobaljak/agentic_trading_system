@@ -573,6 +573,11 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
   il minimo (9,2% del conto); scarto delle posizioni 9,0%, nessuna moneta oltre il 2%. Il 3 dicembre (Bitcoin −10,3%) demo +2,11%, paper
   +3,28% (−1,17). **Dal 9 novembre (26 giorni) demo +6,92%, paper +6,07%** (+0,027 al giorno). Equity: demo 1.064,06, G1 nel paper
   11.099,52, F5 11.845,77. Registro senza errori (dopo il riavvio delle 01:16). Voce 14: nessun «sì».
+* **5 dicembre 2026, 04:30 UTC, voce 8 (ventottesimo ribilancio a 1.000 USDT)** (`ops/results/0810`, `0811`): il demo decide alle
+  00:10:28, 36 secondi dopo il paper G1; 35 ordini, 0 rifiutati, 2 saltati perché non disponibili; tutti a limite; 22 variazioni sotto il
+  minimo (6,7% del conto); scarto delle posizioni 6,8%, nessuna moneta oltre il 2%. Il 4 dicembre demo +0,16%, paper +0,22%. **Dal 9
+  novembre (27 giorni) demo +8,00%, paper +7,53%**. Equity: demo 1.074,80, G1 nel paper 11.252,44, F5 11.940,93. Registro senza errori.
+  Voce 14: un «sì» (HYPE −8,76%, Fidelity deposita la domanda per un fondo quotato).
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,
