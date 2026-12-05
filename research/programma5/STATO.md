@@ -201,6 +201,9 @@ Regole: `REGOLE.md`. Aggiornato a ogni passo. **Strategie valide finora: 0** (se
   Aggiornamento del 4 dicembre (dati fino al 2 dicembre): M-001c 578 (già bocciata, −0,68% a trade); M-002 4.341 (p 0,19) e M-003
   1.828 (p 0,994) non passano; seconda tornata in corso: N-001 154, N-002 189, N-003 115 trade chiusi su 400. Paper del programma 6:
   dati fino al 2 dicembre, funding vero per 645 monete (0 errori); le monete entrate nell'universo sono le stesse di ieri (tutte monete).
+  Aggiornamento del 5 dicembre (dati fino al 3 dicembre): M-001c 609 (già bocciata, −0,61% a trade); M-002 4.424 (p 0,20) e M-003
+  1.852 (p 0,993) non passano; seconda tornata in corso: N-001 156, N-002 224, N-003 116 trade chiusi su 400. Paper del programma 6:
+  dati fino al 3 dicembre, funding vero per 645 monete (0 errori); le monete entrate nell'universo sono le stesse (tutte monete).
 
 ## Fase 4 (REGOLE.md, sezione 10): il libro degli ordini
 
