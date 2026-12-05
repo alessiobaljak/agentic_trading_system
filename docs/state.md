@@ -1,16 +1,16 @@
 # Stato sistema (snapshot)
-_Generato: 2026-12-05 00:22 UTC_
+_Generato: 2026-12-05 00:58 UTC_
 - macchina: non letta qui (lo stato lo fa GitHub): disco, memoria e orologio sono nella risposta «stato» della macchina
 
 ## Il bot (un solo processo: paper, demo e conto vero)
 - stato: **running** (🟢 online)
-- ultimo heartbeat: 2026-12-05 00:22 UTC
+- ultimo heartbeat: 2026-12-05 00:58 UTC
 - DRY_RUN: True
 
 ## Paper F5 (strategie nuove, eseguito dal bot)
-- stato: **acceso** (2026-12-04 23:49 UTC)
+- stato: **acceso** (2026-12-05 00:50 UTC)
 - prova a secco (2026-10-25 08:29 UTC, pesi del 2026-10-19): universo 100, 20 long, 20 short; pesi maggiori CRVUSDT -6.3%, ETHFIUSDT -6.2%, LITUSDT -6.0%, MORPHOUSDT -7.9%, POLUSDT +6.3%, TRXUSDT +38.1%, WLFIUSDT -14.2%, XMRUSDT -11.7%, ZECUSDT -5.8%, ZENUSDT -6.6%
-- equity: **$11,949.24** su $10,000 (+19.49%) · costi $15.03 · funding pagato $-638.43
+- equity: **$11,997.34** su $10,000 (+19.97%) · costi $15.03 · funding pagato $-643.03
 - posizioni: 27 long, 25 short · ultimo ribilancio 2026-11-30
 - ordini limite: 371 eseguiti su 371 · tutto a mercato sarebbe costato $52.36 · in attesa del controllo dell'ora: 0
 - pesi maggiori: TRXUSDT +10.3%, HYPEUSDT -9.2%, FARTCOINUSDT -7.7%, XPLUSDT -7.6%, XMRUSDT -7.2%, GRASSUSDT -6.8%, ASTERUSDT -6.6%, BCHUSDT +6.2%, XLMUSDT +6.2%, ZROUSDT -6.2%
@@ -134,12 +134,12 @@ _Nessuna coppia ha passato in questo run._
 
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
-| recovery | 64 | 4.8% |
-| total_return | 1207 | 91.4% |
 | regime | 22 | 1.7% |
+| recovery | 64 | 4.8% |
 | consistency | 17 | 1.3% |
-| pf_ex_top | 3 | 0.2% |
+| total_return | 1207 | 91.4% |
 | holdout | 1 | 0.1% |
+| pf_ex_top | 3 | 0.2% |
 | trades | 6 | 0.5% |
 
 - quasi-passaggi (un solo criterio, di poco): **1** — sono i semi delle mutazioni del run successivo
@@ -148,13 +148,13 @@ _Nessuna coppia ha passato in questo run._
 
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
-| recovery | 2737 | 8.1% |
-| holdout | 153 | 0.5% |
 | regime | 2815 | 8.3% |
+| recovery | 2737 | 8.1% |
 | consistency | 589 | 1.7% |
+| trades | 936 | 2.8% |
+| holdout | 153 | 0.5% |
 | pf_ex_top | 242 | 0.7% |
 | total_return | 26463 | 78.0% |
-| trades | 936 | 2.8% |
 
 - quasi-passaggi (un solo criterio, di poco): **40** — sono i semi delle mutazioni del run successivo
 
