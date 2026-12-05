@@ -257,7 +257,8 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
 
       {giorni.length > 0 && (
         <Pannello titolo="Giorno per giorno" destra={chiusi ? <>in guadagno <b>{su} su {chiusi}</b></> : null}
-          info="Il risultato di ogni giorno UTC sul giorno prima, nel periodo scelto sopra; il giorno in corso è più chiaro.">
+          info="Il risultato di ogni giorno UTC sul giorno prima, nel periodo scelto; il giorno in corso è più chiaro.">
+          <SceltaPeriodo periodo={periodo} onPeriodo={setPeriodo} />
           <RisultatoGiorni def={def} giorni={giorni} />
         </Pannello>
       )}
