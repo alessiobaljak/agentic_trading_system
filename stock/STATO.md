@@ -32,6 +32,10 @@ Da leggere per primo, dopo `README.md`. Nato il 24 ottobre 2026; ultimo aggiorna
   degli ordini della sezione 3 di `AUDIT_2026-11-27.md`, **fatte il 27 novembre** con tre giri di revisione separata (approvate; gli
   otto problemi medi del secondo giro corretti al terzo: `avanti/REVISIONE_AUDIT.md`); lo Sharpe corretto dell'esame delle azioni passa
   da 0,95 a 0,80 dalla prova 54 (`METODO.md`, sezione 1).
+* **La miscela con la leva 1,5 sul demo** (5 dicembre: «Sì procedi miscela 1.5»), dopo la misura 85 (`prove/M085_risultati.md`: sul
+  2016-2024 +208% con perdita massima −21,7%, contro +217% e −33,7% dello SPY; Sharpe 0,82 contro 0,87 senza leva). Ogni parte compra
+  1,5 volte; le regole non cambiano; un tetto di sicurezza ferma il programma se l'esposizione supera il massimo delle regole. In
+  vigore dalla sera del 7 dicembre 2026 (`avanti/MISCELA.md`, deviazioni). Da lì la misura in avanti della miscela è una misura nuova.
 
 ## Come rispondere al proprietario (25 novembre 2026)
 
@@ -500,6 +504,11 @@ Fonti: [IB1] https://ibkrcampus.com/campus/ibkr-api-page/cpapi-v1/ ; [IB2] https
   di Sharpe e **la miscela resta 1,08** (correlazione 0,9996 con la serie di prima) contro 0,87 del tenere lo SPY (0,89 con Alpaca):
   resta sul demo come è. Lo SPY di riferimento delle prove passate era un poco più alto del vero (0,89 contro 0,87): le bocciature
   contro lo SPY restano tali.
+* **Il margine del conto demo con la leva della miscela** (revisione del 5 dicembre 2026, `avanti/REVISIONE_LEVA.md`, punti AZ1 e AZ2):
+  il codice legge il potere d'acquisto ma non lo usa; con il mercato calmo, nei giorni della banca centrale, la prova 45 può essere
+  rifiutata per margine. Da fare dopo le prime giornate con la leva (8 e 9 dicembre, `controlla`): un controllo del margine prima degli
+  ordini, o un limite della miscela rispetto all'equity del conto; il tetto di sicurezza anche per ogni fondo, e calcolato prima di
+  cancellare gli ordini vecchi. Prima dei soldi veri: uno stop sulle perdite della miscela con la leva (la peggiore del passato −21,7%).
 * **Il conto dello Sharpe corretto** (`carica_serie`) comprende anche le 9 serie `*_chiuso` (trovato dal revisore della prova 37):
   conta di più le prove (più prudente), ma usa serie con date del periodo chiuso; da decidere se escluderle.
 

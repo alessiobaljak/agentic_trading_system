@@ -30,6 +30,11 @@ SIMBOLI = conto.SIMBOLI_MISCELA
 PARTI = 6                      # 3 regole × 2 fondi, un sesto ciascuna
 QUOTA = 0.98
 SOGLIA = 0.10                  # niente ordini sotto il 10% di una parte
+# La leva (decisione del proprietario del 5 dicembre 2026, «Sì procedi miscela 1.5», dopo la misura 85, `prove/M085_risultati.md`):
+# ogni parte compra 1,5 volte quello che comprava; le regole e le loro decisioni non cambiano. Il prestito lo fa il margine del conto
+# demo. ESPOSIZIONE_MASSIMA è il tetto di sicurezza: le tre regole al massimo (0,98 + 1,5 × 0,98 + 0,98 per fondo, sesti) per la leva.
+LEVA = 1.5
+ESPOSIZIONE_MASSIMA = LEVA * 2 * (0.98 + 1.5 * 0.98 + 0.98) / 6
 COMUNICATI = sorted(set(fomc.COMUNICATI_CHIUSO + fomc.COMUNICATI_AVANTI))
 ID = "miscela"
 TOLLERANZA_FED = pd.Timedelta(minutes=20)
@@ -65,8 +70,12 @@ def giorni_fed(oggi: date, calendario: list[date]) -> str | None:
 
 
 def esposizione(stato: dict) -> dict[str, float]:
-    """La frazione del capitale per fondo: la media delle tre regole, ognuna con un sesto del capitale per fondo."""
-    return {s: (stato["fed"] * QUOTA + stato["calma"][s] * QUOTA + stato["ampiezza"]) / PARTI for s in SIMBOLI}
+    """La frazione del capitale per fondo: la media delle tre regole, ognuna con un sesto del capitale per fondo, per la leva. Ci si
+    ferma se il totale supera il tetto di sicurezza (uno stato rovinato non deve poter comprare più di quanto le regole permettono)."""
+    e = {s: LEVA * (stato["fed"] * QUOTA + stato["calma"][s] * QUOTA + stato["ampiezza"]) / PARTI for s in SIMBOLI}
+    if not all(x >= 0 for x in e.values()) or sum(e.values()) > ESPOSIZIONE_MASSIMA + 1e-9:
+        raise ValueError(f"miscela: esposizione fuori dai limiti delle regole ({e}, tetto {ESPOSIZIONE_MASSIMA:.3f})")
+    return e
 
 
 def ordini(valore: float, esp: dict[str, float], prezzi: dict[str, float], posizioni: dict[str, float]) -> dict[str, int]:
@@ -396,10 +405,11 @@ def pubblica() -> str:
             return "Plancia: la miscela non è ancora partita"
         valore = v["miscela"]
         adesso = int(time.time())
-        s = {"nome": "Miscela (banca centrale, calma, ampiezza)", "tipo": "demo", "ordine": 2, "valuta": "USD",
+        s = {"nome": "Miscela (banca centrale, calma, ampiezza), leva 1,5", "tipo": "demo", "ordine": 2, "valuta": "USD",
              "descrizione": "Un sesto del capitale a ciascuna di tre regole su SPY e QQQ: prima della banca centrale, più investiti "
-                            "con il mercato calmo, metà fuori quando la salita la fanno in poche. Stesso conto demo della prima "
-                            "candela, capitale virtuale suo.",
+                            "con il mercato calmo, metà fuori quando la salita la fanno in poche. Dalla sera del 7 dicembre 2026 "
+                            "con la leva 1,5 (decisione del proprietario del 5 dicembre). Stesso conto demo della prima candela, "
+                            "capitale virtuale suo.",
              "capitale": conto.CAPITALE_MISCELA, "valore": round(valore, 2),
              "rendimento": round(valore / conto.CAPITALE_MISCELA - 1, 6),
              "comprate": sum(1 for p in v["posizioni_miscela"] if float(p["qty"]) > 0), "vendute": 0, "aggiornato": adesso,

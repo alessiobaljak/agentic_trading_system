@@ -10,7 +10,8 @@ prima della prima operazione; una modifica vuol dire una misura nuova.
 **Lo stesso conto demo della prima candela** (decisione del proprietario, 12 novembre 2026: «usa quello attuale»; dal 24 novembre c'è
 anche la prova 45, su VOO, `GAMMA.md`: le strategie nel conto sono tre). Le strategie non si toccano: si dividono per **titolo** (la miscela compra solo SPY e QQQ, mai fra le azioni della prima candela) e ognuna ha il
 suo **capitale virtuale di 100'000 dollari**, su cui calcola quantità e rendimento (`stock/avanti/conto.py`). Il conto vero ha quindi
-fino a circa il doppio dell'esposizione del suo valore: è solo il contenitore, e usa il margine del conto demo. Sei parti da un sesto
+un'esposizione di più volte il suo valore (di giorno fino a circa 3,8 volte con la leva della miscela, revisione del 5 dicembre 2026):
+è solo il contenitore, e usa il margine del conto demo. Sei parti da un sesto
 del capitale: tre regole × SPY e QQQ.
 
 * **Prima della banca centrale (prova 7):** il giorno di borsa prima del comunicato si compra alle 14:00 di New York, il giorno del
@@ -19,6 +20,8 @@ del capitale: tre regole × SPY e QQQ.
   ultime 21 sedute, fra 0 e 1,5; la parte si muove solo se cambia di almeno il 10%.
 * **Metà fuori quando la salita la fanno in poche (prova 16):** l'ultimo giorno di borsa di ogni mese, la quota dei membri attuali
   dell'S&P 500 sopra la propria media di 200 sedute; dal 50% in su la parte è investita al 98%, sotto al 49%.
+* **La leva (dal 7 dicembre 2026):** ogni parte compra 1,5 volte quello che dicono le regole (`LEVA` in `miscela.py`); il prestito lo
+  fa il margine del conto demo. Le decisioni delle regole non cambiano.
 * **Gli ordini:** le parti comprano e vendono solo SPY e QQQ: gli ordini si sommano. Le decisioni di fine settimana e di fine mese si
   eseguono **all'apertura** del giorno dopo, come nelle prove. Niente ordini sotto il 10% di una parte.
 * **La partenza:** alla prima sera le regole della calma e dell'ampiezza decidono subito con i dati di quel giorno (senza aspettare
@@ -71,3 +74,22 @@ contro 18,2%, beta 0,51, alfa 3,2% l'anno), non sul guadagno. Calcolo rifatto da
   rifiutato o cancellato conta come non mandato; se la ricerca per nome fallisce si scrive «DA VERIFICARE» e si passa al fondo dopo. I valori di fine
   giornata alla chiusura ufficiale e le tasse sulle vendite come scritto in `REGOLE.md`. Un gruppo di titoli che fallisce nell'ampiezza
   si riprova un titolo alla volta. La riserva della sera parte anche dalla routine delle 8:15.
+* **5 dicembre 2026 — la leva 1,5.** Il proprietario, dopo la misura 85 (`prove/M085_risultati.md`): «Sì procedi miscela 1.5». Ogni
+  parte compra 1,5 volte quello che dicono le regole: l'esposizione di oggi (circa il 46% del capitale virtuale, con la calma bassa)
+  diventa circa il 70%; il massimo delle regole (tutte e tre al massimo) passa da circa 114% a circa 172% del capitale virtuale.
+  Un **tetto di sicurezza** (`ESPOSIZIONE_MASSIMA`) ferma il giro con un errore, prima di mandare ordini nuovi e senza salvare lo
+  stato, se l'esposizione totale calcolata supera quel massimo o un fondo è negativo (gli ordini vecchi della miscela della stessa sera
+  possono essere già stati cancellati; il tetto guarda la somma, non ogni fondo: revisione, punto AZ2). La soglia dei piccoli ordini resta il 10% di un sesto del capitale. Il prestito lo fa il margine
+  del conto demo: con l'equity di circa 96'000 dollari il margine della notte è di circa 192'000, sopra il massimo della miscela (circa
+  168'000) se la prima candela e la prova 45 non hanno posizioni rimaste la notte. **Il margine di giornata è 4 × (equity − il
+  mantenimento delle posizioni tenute la notte)**, non quattro volte l'equity: con il mercato calmo (la calma a 1,5) nei giorni della banca
+  centrale può mancare qualche migliaio di dollari (stima del revisore: circa 1'300 alla vigilia, circa 10'900 il giorno del comunicato,
+  con il mantenimento al 30%), e la prova 45, che entra per ultima, verrebbe rifiutata (`REVISIONE_LEVA.md`, punto AZ1). Si controlla
+  con `controlla` martedì 8 e mercoledì 9 dicembre (vigilia e giorno del comunicato). **Da verificare**: se il demo
+  di Alpaca addebita gli interessi del prestito (nella misura 85 costavano il tasso dei buoni del Tesoro più l'1,5%); se li addebita,
+  entrano nel valore della miscela, perché il conto li toglie dall'equity. In vigore dalla prima sera dopo il commit (lunedì 7
+  dicembre, ordini all'apertura di martedì 8), con la revisione separata del percorso degli ordini prima del commit. **Da qui la misura
+  in avanti è nuova**: il confronto è con 1,5 volte la miscela della prova 25, con gli interessi letti dal conto (il demo ritocca solo sopra la soglia e
+  paga gli interessi, se li paga, solo sul debito vero; la misura 85 li faceva pagare ogni giorno su metà del capitale), non con la
+  miscela senza leva. Sopra il 100% di esposizione i ritocchi della sera comprano dopo le salite e vendono dopo le discese: è la leva
+  costante della misura 85 (punto AZ5). Revisione separata: `REVISIONE_LEVA.md`, **APPROVE**.

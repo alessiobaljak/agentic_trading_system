@@ -90,7 +90,14 @@ def test_miscela_regole():
     assert mi.giorni_fed(date(2026, 12, 7), cal) is None
     stato = {"fed": 1.0, "calma": {"SPY": 1.5, "QQQ": 0.0}, "ampiezza": 0.49}
     e = mi.esposizione(stato)
-    assert e["SPY"] == pytest.approx((0.98 + 1.47 + 0.49) / 6) and e["QQQ"] == pytest.approx((0.98 + 0.49) / 6)
+    assert mi.LEVA == 1.5                           # decisione del proprietario del 5 dicembre 2026
+    assert e["SPY"] == pytest.approx(1.5 * (0.98 + 1.47 + 0.49) / 6) and e["QQQ"] == pytest.approx(1.5 * (0.98 + 0.49) / 6)
+    pieno = mi.esposizione({"fed": 1.0, "calma": {"SPY": 1.5, "QQQ": 1.5}, "ampiezza": 0.98})
+    assert sum(pieno.values()) == pytest.approx(mi.ESPOSIZIONE_MASSIMA) == pytest.approx(1.5 * 2 * 3.43 / 6)
+    for rotto in ({"fed": 1.0, "calma": {"SPY": 3.0, "QQQ": 1.5}, "ampiezza": 0.98},
+                  {"fed": 0.0, "calma": {"SPY": -0.5, "QQQ": 0.0}, "ampiezza": 0.0}):
+        with pytest.raises(ValueError, match="fuori dai limiti"):
+            mi.esposizione(rotto)
     d = mi.ordini(60_000, {"SPY": 0.5, "QQQ": 0.0}, {"SPY": 500.0, "QQQ": 400.0}, {"SPY": 59, "QQQ": 10})
     assert d == {"QQQ": -10}                        # SPY: 60 voluti contro 59, sotto la soglia; QQQ a zero si chiude sempre
 
