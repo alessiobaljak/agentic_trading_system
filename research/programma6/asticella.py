@@ -363,6 +363,11 @@ def serie_programma7() -> dict:
             f = p7 / cartella / f"settimane_{v}.csv.gz"
             if f.exists():
                 out[f"{n} {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 173: G1 con la volatilità a bersaglio (5 dicembre), dai giorni
+        f = p7 / "risultati_g1_vol_bersaglio" / f"giorni_{v}.csv.gz"
+        if f.exists():
+            d = pd.read_csv(f, index_col=0)
+            out[f"173 {v}"] = d["netto"].groupby(_lunedi(d.index)).sum()
     for v in ("A", "B"):                                               # 172: G1 su Hyperliquid, e metà e metà con Binance (4 dicembre)
         f = p7 / "risultati_centodecima" / f"settimane_{v}.csv.gz"
         if f.exists():

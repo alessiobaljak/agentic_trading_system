@@ -17,3 +17,4 @@ principale e stanno nel diario di `research/programma7/MIGLIORARE_G1.md`.
 - 15 novembre 2026: voce nuova (leva più alta), regole scritte, non calcolate (prova 158, research/programma7/NOVANTASEIESIMA.md, varianti ×1,5 e ×2 con lo stop del conto vero); da committare e far verificare.
 - 23 novembre 2026: voce 12 misurata (G1 dopo crollo Bitcoin, 26 eventi: venduto +2,6 a 7 giorni, comprato -2,8, nessun effetto netto; research/programma7/misure_g1/voce12_rimbalzi.md).
 - 2026-11-25 misura F5 pesi (P36/180): max moneta 44,9% in settimana, somma max 397%; vedi misure_g1/f5_peso_massimo.md
+- 5 dicembre 2026: prova 173 (idea del proprietario, volatilità a bersaglio di G1, 20 giorni, bersaglio 25% e 20%): non passa (probabilità 0,68 e 0,65; Sharpe 1,88 e 1,86 contro 1,98 di G1; discesa −27,8% e −25,7% contro −30,1%); research/programma7/RISULTATI_G1_VOL_BERSAGLIO.md; da committare.
