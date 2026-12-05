@@ -44,3 +44,13 @@ famiglia è usato.
 
 Il rendimento di ogni finestra, della strategia e dello SPY; IEF nei 3 giorni mese per mese; aprile 2025 a parte; TLT con la stessa
 regola; la quota del guadagno che viene dalla finestra migliore.
+
+## Cosa ci si aspetta (scritto il 5 dicembre 2026 dopo la revisione separata PASS, prima di aprire i dati)
+
+La revisione (`REVISIONE_P066.md`) ha misurato sul 2016-2024, **senza guardare il periodo chiuso**, quanto è severo questo esame:
+applicate le quattro condizioni a ogni blocco di 21 mesi del 2016-2024, **passano nel 74% dei blocchi** (79% dal 2021): anche con
+l'effetto intatto l'esame boccia circa una volta su quattro, soprattutto per i costi doppi e per la finestra migliore tolta. Senza alcun
+effetto passerebbe circa il 15% delle volte (stima grezza del revisore). Dal 14 gennaio 2021 la parte, al netto dei costi, è più debole
+(Sharpe 0,43, t 0,86 sul 2021-2024), e il periodo chiuso cade in quel tratto. Quindi: un PASS è un indizio forte ma non una prova; un FAIL
+**non** vuol dire per forza «l'effetto è sparito», ma per le regole chiude la prova (nessun ritocco dell'esame dopo averlo visto). L'esame
+resta quello scritto sopra.
