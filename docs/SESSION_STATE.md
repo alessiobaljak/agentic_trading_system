@@ -100,8 +100,9 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
 - Allocatore: la miscela sopra i 500 USDT e la regola della sostituzione (`allocazione/REGOLE.md`).
 
 ## Progetto in corso (4 dicembre 2026, approvato dal proprietario: «Sì, parti da queste»)
-1. **Accendere il conto vero con F5** (tutto il saldo dei future; 4 dicembre: C298, C299, C300 fatti e committati, il capitale minimo da
-   rifare con C304-C307): le correzioni rimaste (backlog P36: C298, C299, C300, C283, C285, 180,
+1. **Accendere il conto vero con F5** (tutto il saldo dei future; 4 dicembre: C298, C299, C300 fatti e committati; 5 dicembre: il
+   capitale minimo rifatto con C304-C307, C309 e C310 corretti, sesto giro del revisore su quella parte; aperti C311, C312 nel backlog
+   P36): le correzioni rimaste (backlog P36: C298, C299, C300, C283, C285, 180,
    181, C281), la proposta per il problema 54 (ii), la prova «solo riduzione» sul demo, una revisione sola alla fine; le cose del
    proprietario in `docs/da_fare_proprietario.md`.
 2. ~~**G1 su un'altra borsa**~~: chiuso il 4 dicembre, la prova 172 dice no (G1 su Hyperliquid −5,0% l'anno; metà e metà peggiora G1).

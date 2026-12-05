@@ -948,6 +948,14 @@ scrivono con e senza le serie a incasso quasi fisso.
   versati lo stop scatta subito; usare il valore con gli utili non realizzati), C306 (il minimo deve guardare il capitale della fase, non
   il saldo, se il file è più basso), C307 (con i redditi in errore alla decisione il prelevato diventa zero e un prelievo vero fa
   scattare lo stop: rimandare il giro degli ordini con i redditi in errore). Basso C308.
+  Quinto giro (5 dicembre, sezione «Quinto giro» dello stesso rapporto): il minimo rifatto (500 USDT, da confermare dal proprietario) con
+  C305, C306 e C307 chiusi; C309 (Alto: una chiusura rifiutata alla fase sotto il minimo restava aperta per settimane con l'allarme
+  «vuoto») e C310 (con il file del capitale il conto restava vuoto per sempre anche dopo un versamento) corretti con le prove Z7, Z8 e Z9.
+  **Aperti (Medi, non fermano il commit)**: C311 (il minimo guarda il capitale della fase, non il valore: dopo un «riparti» a 480 USDT o
+  con le perdite a 490 F5 lavora sotto 500, fino al pavimento dello stop; decidere se il minimo deve guardare anche il valore), C312 (con i
+  redditi illeggibili a lungo la fase del prelievo aspetta senza limite, con le posizioni della fase vecchia e lo stop sul valore del bot:
+  serve un limite, per esempio il lunedì dopo; controllare se `/fapi/v1/income` accetta una finestra più lunga di 7 giorni). **Basso**:
+  C313 (testi, prove e test del quinto giro).
 ### P37. Dall'audit del sistema del 26 novembre: le cose trovate e non fatte subito — trovata il 26-27 novembre 2026 (`audits/reports/2026-11-26-AUDIT_SISTEMA.md`)
 * **Per il proprietario (cambiano l'esame, decide lui)**: (a) la dispersione V dell'asticella toglie solo le prove perdenti (t sotto −3)
   e tiene le vincenti: ogni strategia buona trovata alza l'asticella di tutte; con la regola simmetrica la soglia delle prove nuove su 300
