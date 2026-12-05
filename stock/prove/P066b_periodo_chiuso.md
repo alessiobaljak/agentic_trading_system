@@ -54,3 +54,11 @@ effetto passerebbe circa il 15% delle volte (stima grezza del revisore). Dal 14 
 (Sharpe 0,43, t 0,86 sul 2021-2024), e il periodo chiuso cade in quel tratto. Quindi: un PASS è un indizio forte ma non una prova; un FAIL
 **non** vuol dire per forza «l'effetto è sparito», ma per le regole chiude la prova (nessun ritocco dell'esame dopo averlo visto). L'esame
 resta quello scritto sopra.
+
+## Ambiguità chiuse il 5 dicembre 2026, prima di aprire i dati (dalla revisione del programma)
+
+* **Oltre i contanti** si toglie il rendimento dei contanti anche dal primo giorno (il 2 gennaio 2025): la cassa del conto lo copre.
+* **La finestra migliore tolta** (condizione 3) sono i giorni da T−3 (che porta il costo d'acquisto) a T: si toglie l'operazione intera.
+* **Lo SPY della condizione 4** sono i rendimenti delle sue chiusure rettificate sugli stessi giorni del conto.
+* **I dati**: come la prova 66 (fermata per un buco di più di 10 giorni e per un giorno dello SPY che manca a IEF negli ultimi 4 giorni di
+  un mese; gli altri si contano), ma un prezzo vuoto o non positivo ferma il programma invece di togliere la riga: si apre una volta sola.

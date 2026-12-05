@@ -27,8 +27,21 @@ from stock.prove.p001 import CAPITALE, IB_FISSO, PB, QUI, carica_serie, salva_se
 from stock.prove.p032 import t_di
 from stock.prove.p035 import dd, sr, tot
 from stock.prove.p054 import RICERCA, contanti, dtb3, trimestri
-from stock.prove.p059 import esame_da_sola, esame_miscela, esito, oltre, per_anno, sui_giorni
-from stock.prove.p063 import correlazione, fondo_yahoo, mese_prima, negli_anni, ultimi_del_mese
+from stock.prove.p059 import (
+    esame_da_sola,
+    esame_miscela,
+    esito,
+    oltre,
+    per_anno,
+    sui_giorni,
+)
+from stock.prove.p063 import (
+    correlazione,
+    fondo_yahoo,
+    mese_prima,
+    negli_anni,
+    ultimi_del_mese,
+)
 from stock.simulatore import asticella, confronti
 from stock.simulatore.costi import Costi
 
