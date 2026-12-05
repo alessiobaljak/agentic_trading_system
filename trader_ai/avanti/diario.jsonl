@@ -1101,3 +1101,4 @@
 {"ora": "2026-12-05T06:23:44.961459+00:00", "evento": "acceso", "commit": "5b7dde6e", "moneta": "BTCUSDT", "conto": "simulato"}
 {"ora": "2026-12-05T06:30:01.138957+00:00", "motivo": "candela da 15 minuti chiusa", "stato": "tetto", "prezzo": 44789.70697901, "conto": 923.4, "guadagno_giorno": 0.0, "guadagno_netto": 0.0, "costo": 0.0, "speso_oggi": 4.995, "impronta": "fc8008982189"}
 {"ora": "2026-12-05T06:45:12.128749+00:00", "motivo": "candela da 15 minuti chiusa", "stato": "tetto", "prezzo": 44589.0, "conto": 923.4, "guadagno_giorno": 0.0, "guadagno_netto": 0.0, "costo": 0.0, "speso_oggi": 4.995, "impronta": "871fc0b645c7"}
+{"ora": "2026-12-05T07:00:23.350781+00:00", "motivo": "candela da 15 minuti chiusa", "stato": "tetto", "prezzo": 44909.9, "conto": 923.4, "guadagno_giorno": 0.0, "guadagno_netto": 0.0, "costo": 0.0, "speso_oggi": 4.995, "impronta": "846e6986bbb8"}
