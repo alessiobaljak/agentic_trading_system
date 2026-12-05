@@ -1,7 +1,8 @@
 'use client';
 
+import { useState } from 'react';
 import {
-  discesaMassima, ordiniLimite, risultatiGiornalieri, speseEFunding, useDettaglio, type Operazione, type RibilancioDettaglio,
+  discesaMassima, ordiniLimite, profittoNelPeriodo, risultatiGiornalieri, type Periodo, speseEFunding, useDettaglio, type Operazione, type RibilancioDettaglio,
 } from '../../lib/dettagli';
 import {
   STRATEGIE, defDi, giornoBreve, metriche, nomeMoneta, oraItaliana, pct, soldi, useAdesso,
@@ -11,6 +12,7 @@ import Paper6 from '../Paper6';
 import { Info } from '../comuni/Info';
 import Pesi from '../comuni/Pesi';
 import ConfrontoGiorni from './ConfrontoGiorni';
+import Profitto, { SceltaPeriodo } from './Profitto';
 import RisultatoGiorni from './RisultatoGiorni';
 
 /**
@@ -177,13 +179,17 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
   const def = SCELTE.find((s) => s.ramo === ramo) ?? defDi('demo_binance');
   const d = useDettaglio(def);
   const adesso = useAdesso();
+  // il periodo dei due grafici (il proprietario, 5 dic 2026: «7, 30, dall'inizio»); resta scelto cambiando strategia
+  const [periodo, setPeriodo] = useState<Periodo>(30);
   const dr: DatiRamo = { stato: d.stato, giorni: d.giorni, ultimoRibilancio: null, arrivato: d.arrivato };
   const s = d.stato;
   const m = metriche(def, dr, adesso);
   const dd = discesaMassima(def, dr);
   const { spese, funding } = speseEFunding(def, d);
   const ol = ordiniLimite(def, s);
-  const giorni = risultatiGiornalieri(def, dr, m.giornoDiOggi);
+  const giorni = risultatiGiornalieri(def, dr, m.giornoDiOggi, periodo === 'inizio' ? Infinity : periodo);
+  const profitto = profittoNelPeriodo(def, dr, m.giornoDiOggi, periodo);
+  const ultimo = profitto ? profitto.punti[profitto.punti.length - 1] : null;
   const su = giorni.filter((g) => !g.inCorso && g.r > 0).length;
   const chiusi = giorni.filter((g) => !g.inCorso).length;
   const eventi = def.ramo === 'paper_eventi';
@@ -237,9 +243,21 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
         )}
       </section>
 
+      {profitto && ultimo && (
+        <Pannello titolo="Il profitto"
+          destra={<><b className={classe(ultimo.p)}>{pct(ultimo.p)}</b> · {soldiConSegno(ultimo.guadagno, def.unita)}</>}
+          info={profitto.dalCapitale
+            ? `Dal capitale di partenza (${soldi(Number(s?.[def.base] ?? 0), def.unita, 0)}), perché la strategia è più giovane del periodo scelto.`
+            : periodo === 'inizio' ? `Dal capitale di partenza (${soldi(Number(s?.[def.base] ?? 0), def.unita, 0)}).`
+            : `Dalla chiusura del ${giornoBreve(profitto.dal)} (UTC).`}>
+          <SceltaPeriodo periodo={periodo} onPeriodo={setPeriodo} />
+          <Profitto def={def} dati={profitto} />
+        </Pannello>
+      )}
+
       {giorni.length > 0 && (
         <Pannello titolo="Giorno per giorno" destra={chiusi ? <>in guadagno <b>{su} su {chiusi}</b></> : null}
-          info="Il risultato di ogni giorno UTC sul giorno prima; il giorno in corso è più chiaro.">
+          info="Il risultato di ogni giorno UTC sul giorno prima, nel periodo scelto sopra; il giorno in corso è più chiaro.">
           <RisultatoGiorni def={def} giorni={giorni} />
         </Pannello>
       )}

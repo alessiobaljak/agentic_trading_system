@@ -163,6 +163,12 @@ export function metricheDaSerie(i: IngressoMetriche): Metriche {
 }
 
 /* ------------------------------------------------------------------ le curve a 100 alla stessa data */
+/** Il periodo dei grafici (il proprietario, 5 dic 2026: «su ogni strategia il grafico dei profitti posso avere 7, 30, dall'inizio»). */
+export type Periodo = 7 | 30 | 'inizio';
+export const PERIODI: { valore: Periodo; nome: string }[] = [
+  { valore: 7, nome: '7 giorni' }, { valore: 30, nome: '30 giorni' }, { valore: 'inizio', nome: "Dall'inizio" },
+];
+
 export interface RisultatoCurve {
   /** il giorno in cui tutte le curve accese valgono 100 (la chiusura di quel giorno) */
   base: string | null;
@@ -172,12 +178,13 @@ export interface RisultatoCurve {
 }
 
 /** Ogni serie accesa a 100 alla chiusura del primo giorno in cui ci sono tutte (`serie[chiave] = {giorno: valore}`). */
-export function curveA100(serie: Record<string, Giorni>, accese: string[]): RisultatoCurve {
+export function curveA100(serie: Record<string, Giorni>, accese: string[], dal?: string | null): RisultatoCurve {
   const conDati = accese.filter((r) => Object.keys(serie[r] ?? {}).length > 0);
   const senzaDati = accese.filter((r) => !conDati.includes(r));
   if (!conDati.length) return { base: null, righe: [], senzaDati };
   const primi = conDati.map((r) => Object.keys(serie[r]).sort()[0]);
-  const base = primi.sort().pop()!;
+  // con un periodo (`dal`, il giorno di 7 o 30 giorni fa) la partenza non è prima di quel giorno
+  const base = [...primi.sort(), ...(dal ? [dal] : [])].sort().pop()!;
   const valoreBase: Record<string, number> = {};
   for (const r of conDati) {
     const finoAllaBase = Object.keys(serie[r]).filter((k) => k <= base).sort();

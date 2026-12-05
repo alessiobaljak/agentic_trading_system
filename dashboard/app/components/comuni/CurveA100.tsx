@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from 'react';
 import { CartesianGrid, Line, LineChart, ReferenceLine, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
-import { curveA100, giornoBreve, type Giorni } from '../../lib/conti';
+import { PERIODI, curveA100, giornoBreve, spostaGiorno, type Giorni, type Periodo } from '../../lib/conti';
 import { Suggerimento } from './Suggerimento';
 
 /**
@@ -10,6 +10,8 @@ import { Suggerimento } from './Suggerimento';
  * fine giorno}`, con quello di adesso per oggi; la scheda crypto passa /{ramo}/giorni, quella delle azioni /azioni/strategie/*). La data è il primo giorno in cui ci sono tutte quelle accese: si tocca un nome per toglierlo o rimetterlo, e la partenza
  * si sposta. Una sola scala (nessun doppio asse); colori per strategia, sempre gli stessi (skill dataviz: slot 1-6 validati);
  * leggenda sempre presente con il valore di adesso, che fa anche da tabella; il riquadro al tocco mostra tutte le curve del giorno.
+ * Con `periodi` (la scheda crypto, 5 dic 2026: «7, 30, dall'inizio») anche i pulsanti del periodo: la partenza non è prima di 7 o 30
+ * giorni fa; scegliendo una partenza dalla riga «Da quando» si torna a «Dall'inizio».
  */
 const num = (v: number, cifre = 1) => v.toLocaleString('it-IT', { minimumFractionDigits: cifre, maximumFractionDigits: cifre });
 
@@ -21,19 +23,24 @@ export interface SerieCurva {
   giorni: Giorni;
 }
 
-export default function CurveA100({ curve, oggi, titolo = 'Le strategie a confronto, tutte a 100' }: {
+export default function CurveA100({ curve, oggi, titolo = 'Le strategie a confronto, tutte a 100', periodi = false }: {
   curve: SerieCurva[];
   /** il giorno in corso, nella convenzione delle chiavi delle serie */
   oggi: string | null;
   titolo?: string;
+  /** i pulsanti «7 giorni · 30 giorni · Dall'inizio» */
+  periodi?: boolean;
 }) {
   const [spente, setSpente] = useState<string[]>([]);
+  const [periodo, setPeriodo] = useState<Periodo>('inizio');
   const serie = useMemo(() => Object.fromEntries(curve.map((c) => [c.chiave, c.giorni])) as Record<string, Giorni>, [curve]);
   const defDi = (k: string) => curve.find((c) => c.chiave === k) ?? { chiave: k, nome: k, colore: 'var(--text-faint)', giorni: {} };
   const disponibili = curve.filter((s) => Object.keys(s.giorni ?? {}).length > 0).map((s) => ({ ...s, ramo: s.chiave }));
   const chiaveAccese = disponibili.filter((s) => !spente.includes(s.ramo)).map((s) => s.ramo).join(',');
   const accese = useMemo(() => (chiaveAccese ? chiaveAccese.split(',') : []), [chiaveAccese]);
-  const { base, righe } = useMemo(() => curveA100(serie, accese), [serie, accese]);
+  const ultimoGiorno = useMemo(() => curve.flatMap((c) => Object.keys(c.giorni ?? {})).sort().pop() ?? null, [curve]);
+  const dal = periodi && periodo !== 'inizio' && (oggi ?? ultimoGiorno) ? spostaGiorno((oggi ?? ultimoGiorno)!, -periodo) : null;
+  const { base, righe } = useMemo(() => curveA100(serie, accese, dal), [serie, accese, dal]);
 
   // la strategia che fissa la partenza: quella accesa che comincia per ultima
   const ultimaAPartire = useMemo(() => {
@@ -66,7 +73,7 @@ export default function CurveA100({ curve, oggi, titolo = 'Le strategie a confro
   const dopo = (g: string) => disponibili.filter((s) => primoDi(s.ramo) > g).map((s) => s.ramo);
   const scelta = (g: string) => {
     const via = dopo(g);
-    return base === g && via.length === spente.length && via.every((r) => spente.includes(r));
+    return periodo === 'inizio' && base === g && via.length === spente.length && via.every((r) => spente.includes(r));
   };
 
   if (disponibili.length === 0) {
@@ -85,18 +92,30 @@ export default function CurveA100({ curve, oggi, titolo = 'Le strategie a confro
         {base ? (
           <>
             Tutte valgono 100 alla chiusura del <b>{giornoBreve(base)}</b>
-            {ultimaAPartire ? <>, il primo giorno registrato di {defDi(ultimaAPartire).nome}</> : null}: 104 vuol dire +4% da
+            {dal != null && base === dal ? <>, {periodo} giorni fa</>
+              : ultimaAPartire ? <>, il primo giorno registrato di {defDi(ultimaAPartire).nome}</> : null}: 104 vuol dire +4% da
             quel giorno. Per vedere più giorni scegli una partenza più vecchia (fra parentesi quante strategie ci sono); un nome si
             toglie o si rimette toccandolo.
           </>
         ) : 'Accendi almeno una strategia toccando il suo nome.'}
       </p>
 
+      {periodi && (
+        <div className="cr-sottoschede cr-partenze" role="group" aria-label="periodo">
+          <span className="cr-partenze-nome">Periodo:</span>
+          {PERIODI.map((x) => (
+            <button key={String(x.valore)} type="button" aria-pressed={periodo === x.valore} onClick={() => setPeriodo(x.valore)}>
+              {x.nome}
+            </button>
+          ))}
+        </div>
+      )}
+
       {partenze.length > 1 && (
         <div className="cr-sottoschede cr-partenze" role="group" aria-label="da quale giorno">
           <span className="cr-partenze-nome">Da quando:</span>
           {partenze.map((g, i) => (
-            <button key={g} type="button" aria-pressed={scelta(g)} onClick={() => setSpente(dopo(g))}>
+            <button key={g} type="button" aria-pressed={scelta(g)} onClick={() => { setSpente(dopo(g)); setPeriodo('inizio'); }}>
               {giornoBreve(g)}{i === 0 ? ' (tutte)' : ` (${disponibili.length - dopo(g).length})`}
             </button>
           ))}

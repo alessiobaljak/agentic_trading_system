@@ -42,7 +42,7 @@ export default function Strategie() {
         ))}
       </div>
 
-      <CurveA100 curve={curve} oggi={aggiornatoPaper ? giornoUtc(aggiornatoPaper) : giornoUtc(adesso)} />
+      <CurveA100 curve={curve} oggi={aggiornatoPaper ? giornoUtc(aggiornatoPaper) : giornoUtc(adesso)} periodi />
 
       <ConfrontoBreve paper={dati.rami.paper_g1} demo={dati.rami.demo_binance} />
 

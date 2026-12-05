@@ -1,0 +1,92 @@
+'use client';
+
+import { CartesianGrid, Line, LineChart, ReferenceLine, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
+import { PERIODI, type Periodo, type Profitto as DatiProfitto, type PuntoProfitto } from '../../lib/dettagli';
+import { giornoBreve, pct, soldi, type DefStrategia } from '../../lib/strategie';
+import { Suggerimento } from '../comuni/Suggerimento';
+
+/**
+ * Il profitto di una strategia nel periodo scelto (il proprietario, 5 dic 2026: «su ogni strategia il grafico dei profitti posso
+ * avere 7, 30, dall'inizio»): una curva sola, nel colore della strategia, in percentuale dalla partenza del periodo (0 = la
+ * partenza); al tocco il giorno, la percentuale e il guadagno in soldi. Una scala sola; i numeri anche nella tabella sotto.
+ */
+const segno = (x: number, unita: '$' | 'USDT') => `${x >= 0 ? '+' : '−'}${soldi(Math.abs(x), unita)}`;
+
+/** I pulsanti del periodo, in una riga sopra i grafici (un solo stato per la pagina: vale anche per «Giorno per giorno»). */
+export function SceltaPeriodo({ periodo, onPeriodo }: { periodo: Periodo; onPeriodo: (p: Periodo) => void }) {
+  return (
+    <div className="cr-sottoschede cr-partenze" role="group" aria-label="periodo dei grafici">
+      <span className="cr-partenze-nome">Periodo:</span>
+      {PERIODI.map((x) => (
+        <button key={String(x.valore)} type="button" aria-pressed={periodo === x.valore} onClick={() => onPeriodo(x.valore)}>
+          {x.nome}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+export default function Profitto({ def, dati }: { def: DefStrategia; dati: DatiProfitto }) {
+  const righe = dati.punti.map((x) => ({ ...x, pPct: 100 * x.p }));
+  if (righe.length < 2) {
+    return <p className="cr-sotto">Un solo giorno registrato: la curva si disegna da domani.</p>;
+  }
+  return (
+    <>
+      <div className="cr-grafico" style={{ height: 220 }}>
+        <ResponsiveContainer>
+          <LineChart data={righe} margin={{ top: 8, right: 14, bottom: 0, left: 0 }}>
+            <CartesianGrid stroke="var(--griglia)" vertical={false} />
+            <XAxis dataKey="giorno" stroke="var(--asse)" tick={{ fill: 'var(--text-faint)', fontSize: 11 }} tickLine={false}
+              minTickGap={24} tickFormatter={(g: string) => giornoBreve(g)} padding={{ left: 4, right: 18 }} />
+            <YAxis stroke="var(--asse)" tick={{ fill: 'var(--text-faint)', fontSize: 11 }} tickLine={false} width={48}
+              domain={['auto', 'auto']}
+              tickFormatter={(v: number) => `${v.toLocaleString('it-IT', { maximumFractionDigits: 2 })}%`} />
+            <ReferenceLine y={0} stroke="var(--asse)" />
+            <Tooltip
+              cursor={{ stroke: 'var(--text-faint)', strokeWidth: 1 }}
+              isAnimationActive={false}
+              content={({ active, payload }) => {
+                if (!active || !payload?.length) return null;
+                const g = payload[0].payload as PuntoProfitto;
+                return (
+                  <Suggerimento
+                    titolo={`${giornoBreve(g.giorno)}${g.partenza ? ' · partenza' : g.inCorso ? ' · oggi, in corso' : ''}`}
+                    voci={[{ chiave: 'p', nome: def.breve, colore: def.colore, forma: 'linea', valore: pct(g.p) }]}
+                    nota={`${segno(g.guadagno, def.unita)} · valore ${soldi(g.valore, def.unita)}`} />
+                );
+              }}
+            />
+            <Line dataKey="pPct" name={def.nome} type="linear" stroke={def.colore} strokeWidth={2} strokeLinecap="round"
+              strokeLinejoin="round" isAnimationActive={false}
+              activeDot={{ r: 5, stroke: 'var(--bg-panel)', strokeWidth: 2, fill: def.colore }}
+              dot={(p: { index: number; cx?: number; cy?: number }) =>
+                p.index === righe.length - 1 && p.cx != null && p.cy != null
+                  ? <circle key="fine" cx={p.cx} cy={p.cy} r={4} fill={def.colore} stroke="var(--bg-panel)" strokeWidth={2} />
+                  : <g key={`p-${p.index}`} />} />
+          </LineChart>
+        </ResponsiveContainer>
+      </div>
+      <details>
+        <summary className="cr-link">I numeri del grafico</summary>
+        <div className="cr-scorre">
+          <table className="cr-tabella">
+            <thead>
+              <tr><th>Giorno</th><th>Profitto</th><th>In soldi</th><th>Valore</th></tr>
+            </thead>
+            <tbody>
+              {[...righe].reverse().map((r) => (
+                <tr key={r.giorno}>
+                  <td>{giornoBreve(r.giorno)}{r.partenza ? ' (partenza)' : r.inCorso ? ' (oggi)' : ''}</td>
+                  <td>{pct(r.p)}</td>
+                  <td>{segno(r.guadagno, def.unita)}</td>
+                  <td>{soldi(r.valore, def.unita)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </>
+  );
+}

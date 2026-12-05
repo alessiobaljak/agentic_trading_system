@@ -23,7 +23,8 @@ import { useEffect, useState } from 'react';
 import { limitToLast, onValue, orderByKey, query, ref } from 'firebase/database';
 import { getRtdb } from './firebase';
 import {
-  rendimentiGiornalieri, serieConOggi, spostaGiorno, type Confronto, type DatiRamo, type DefStrategia, type Giorni, type StatoRamo,
+  rendimentiGiornalieri, serieConOggi, spostaGiorno, type Confronto, type DatiRamo, type DefStrategia, type Giorni, type Periodo,
+  type StatoRamo,
 } from './strategie';
 
 export interface StatoDettaglio extends StatoRamo {
@@ -164,6 +165,69 @@ export interface GiornoRisultato {
   r: number;
   valore: number;
   inCorso: boolean;
+}
+
+/* ------------------------------------------------------------------ il profitto di una strategia in un periodo */
+export { PERIODI, type Periodo } from './strategie';
+
+export interface PuntoProfitto {
+  giorno: string;
+  /** il profitto dalla partenza del periodo, in frazione (0,05 = +5%) */
+  p: number;
+  /** lo stesso in soldi (dollari virtuali o USDT) */
+  guadagno: number;
+  valore: number;
+  inCorso: boolean;
+  partenza: boolean;
+}
+
+export interface Profitto {
+  punti: PuntoProfitto[];
+  /** il giorno da cui si conta (la chiusura di quel giorno, o il capitale di partenza) */
+  dal: string;
+  /** vero se la strategia è più giovane del periodo: si conta dal capitale di partenza */
+  dalCapitale: boolean;
+}
+
+/**
+ * Il profitto giorno per giorno nel periodo scelto. «7 giorni» e «30 giorni»: dalla chiusura di 7 o 30 giorni fa (come il «7 giorni»
+ * della scheda, `metricheDaSerie`); se la strategia è più giovane, dal capitale di partenza. «Dall'inizio»: dal capitale di partenza
+ * (`def.base`: 10.000 dollari virtuali per il paper, il capitale della fase in corso per il demo), messo al giorno prima del primo.
+ */
+export function profittoNelPeriodo(def: DefStrategia, d: DatiRamo, oggi: string | null, periodo: Periodo): Profitto | null {
+  const serie = serieConOggi(d);
+  const date = Object.keys(serie).sort();
+  if (!date.length) return null;
+  const capitale = Number(d.stato?.[def.base] ?? 0);
+  const giornoDiOggi = oggi ?? date[date.length - 1];
+  let dal = '';
+  let base = 0;
+  if (periodo !== 'inizio') {
+    const limite = spostaGiorno(giornoDiOggi, -periodo);
+    const prima = date.filter((g) => g <= limite);
+    if (prima.length) {
+      dal = prima[prima.length - 1];
+      base = serie[dal];
+    }
+  }
+  const dalCapitale = !(base > 0);
+  if (dalCapitale) {
+    if (capitale > 0) {
+      dal = spostaGiorno(date[0], -1);
+      base = capitale;
+    } else {
+      dal = date[0];
+      base = serie[dal];
+    }
+  }
+  if (!(base > 0)) return null;
+  const punti: PuntoProfitto[] = [{ giorno: dal, p: 0, guadagno: 0, valore: base, inCorso: false, partenza: true }];
+  for (const g of date) {
+    if (g <= dal) continue;
+    const v = serie[g];
+    punti.push({ giorno: g, p: v / base - 1, guadagno: v - base, valore: v, inCorso: g === giornoDiOggi, partenza: false });
+  }
+  return { punti, dal, dalCapitale };
 }
 
 /** Il risultato di ogni giorno (sul giorno prima; il primo dal capitale se la serie parte dal capitale), gli ultimi `n`. */
