@@ -81,3 +81,23 @@ zero); il 2016-2018 (dentro il campione dello studio) contro il 2019-2024 (dopo)
 alle 16:00); l'anno per anno e il 2022 a parte; la correlazione con lo SPY; **TLT con la stessa regola**; il 2002-2015 con lo stesso esame.
 
 **Se passa uno dei due esami:** revisore separato, poi il periodo chiuso una volta (vedi sopra).
+
+## Ambiguità chiuse il 5 dicembre 2026, prima del calcolo (dalla revisione del programma)
+
+* **Lo scarto**: «metà scarto di 1 punto base» vale 1 punto base per lato, come la prova 63 (la lettura più prudente).
+* **Il calendario**: i giorni con la chiusura di IEF. Yahoo toglie alcune righe vuote prima che il programma le veda: per questo i giorni
+  di IEF si confrontano con quelli dello SPY, e un giorno di borsa dello SPY che manca a IEF negli ultimi 4 giorni di borsa di un mese
+  **ferma il programma** (sposterebbe T o T−3); gli altri si contano nei risultati. L'ultimo giorno dei dati di ogni fondo deve essere il
+  31 dicembre 2024.
+* **Le chiusure impreviste**: T−3 viene dal calendario dei dati. L'uragano Sandy (borsa chiusa il 29 e il 30 ottobre 2012) fa comprare il
+  24 ottobre invece del 26, che allora si sarebbe scelto: è uno sguardo nel futuro di due giorni, solo negli anni che si leggono e basta;
+  si lascia e si scrive. Nel 2016-2024 non succede (l'unica chiusura imprevista, il 5 dicembre 2018, è a inizio mese).
+* **Il 98%** si calcola sul valore del conto alla chiusura di T−3, prima dei costi (che escono dai contanti); fra T−3 e T non si riporta
+  al 98%.
+* **Gli altri giorni del mese** (da leggere): dalla chiusura di T del mese prima a quella di T−3. Nei 3 giorni e negli altri giorni si
+  legge IEF intero (non il 98% del conto), prima dei costi, meno i contanti composti degli stessi giorni; accanto la media al giorno.
+* **L'agosto 2002-2015**: la stessa asticella (le serie del conto più le 2 della prova), i trimestri da agosto 2002; l'esame della
+  miscela lì non si può fare (la miscela della prova 25 parte nel novembre 2016).
+* **TLT**: le finestre vengono dal calendario di IEF; un giorno di IEF senza la chiusura di TLT prende quella prima, e si conta.
+* **IEF tenuto sempre** si aggiunge alle letture accanto (non cambia l'esito): `METODO.md`, sezione 1, chiede il confronto con chi compra
+  e tiene gli stessi titoli, e l'esame scritto sopra non lo prevedeva.
