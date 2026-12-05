@@ -1452,3 +1452,4 @@ il funding segue di più il prezzo e non lascia guadagno. Il progetto 2 è chius
 **4 dicembre, 12:25 UTC, giro delle 12:17**: raccolta delle 12:18 (95 articoli nuovi, 25 fonti su 25); controlli in avanti: niente di nuovo; GitHub verde; monitor e stato lanciati; battito della macchina alle 11:28 (ogni ora circa, normale).
 **4 dicembre, 16:25 UTC, giro delle 16:17**: raccolta delle 16:18 (161 articoli nuovi, 25 fonti su 25); controlli in avanti: niente di nuovo; GitHub verde; monitor e stato lanciati; battito della macchina alle 15:29.
 **4 dicembre, 20:25 UTC, giro delle 20:17**: raccolta delle 20:18 (157 articoli nuovi, 25 fonti su 25); controlli in avanti: niente di nuovo; GitHub verde; monitor e stato lanciati; battito della macchina alle 19:30.
+**5 dicembre, 00:25 UTC, giro delle 00:17**: raccolta delle 00:18 (125 articoli nuovi, 25 fonti su 25); controlli in avanti: niente di nuovo; GitHub verde; monitor e stato lanciati; battito della macchina alle 23:32.
