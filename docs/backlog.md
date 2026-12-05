@@ -956,6 +956,13 @@ scrivono con e senza le serie a incasso quasi fisso.
   redditi illeggibili a lungo la fase del prelievo aspetta senza limite, con le posizioni della fase vecchia e lo stop sul valore del bot:
   serve un limite, per esempio il lunedì dopo; controllare se `/fapi/v1/income` accetta una finestra più lunga di 7 giorni). **Basso**:
   C313 (testi, prove e test del quinto giro).
+  Sesto giro (5 dicembre): C314 (Alto, il resto di C309: con il rifiuto e la lettura dopo fallita il controllo non tornava più) corretto
+  con la controprova del revisore (rifiuto segnato o lettura fallita = chiudi tutto) e la prova Z7d. **Bassi aperti**: C315 (il ramo «solo
+  ordini aperti, nessuna posizione» senza test; il riavvio del bot nei secondi fra le chiusure e il controllo, Z7f: una chiave «da
+  verificare» scritta da `parti_da_zero` e tolta solo dopo una lettura vuota lo coprirebbe), C316 (dopo questo fermo `/conto_vero/stato`
+  può dire «acceso» circa una volta su 60, Z7g; il secondo passo del «riparti» sulla dashboard promette di riaprire le posizioni, ma
+  sotto il minimo il conto resta vuoto). **Scelta per il proprietario**: dopo una chiusura rifiutata sotto il minimo il conto si ferma e
+  aspetta il suo «riparti» (anche se la posizione si chiude al secondo tentativo); l'altra strada è richiudere a ogni giro senza fermarsi.
 ### P37. Dall'audit del sistema del 26 novembre: le cose trovate e non fatte subito — trovata il 26-27 novembre 2026 (`audits/reports/2026-11-26-AUDIT_SISTEMA.md`)
 * **Per il proprietario (cambiano l'esame, decide lui)**: (a) la dispersione V dell'asticella toglie solo le prove perdenti (t sotto −3)
   e tiene le vincenti: ogni strategia buona trovata alza l'asticella di tutte; con la regola simmetrica la soglia delle prove nuove su 300
