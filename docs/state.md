@@ -1,10 +1,10 @@
 # Stato sistema (snapshot)
-_Generato: 2026-12-05 20:21 UTC_
+_Generato: 2026-12-05 20:29 UTC_
 - macchina: non letta qui (lo stato lo fa GitHub): disco, memoria e orologio sono nella risposta «stato» della macchina
 
 ## Il bot (un solo processo: paper, demo e conto vero)
 - stato: **running** (🟢 online)
-- ultimo heartbeat: 2026-12-05 20:21 UTC
+- ultimo heartbeat: 2026-12-05 20:29 UTC
 - DRY_RUN: True
 
 ## Paper F5 (strategie nuove, eseguito dal bot)
@@ -32,9 +32,9 @@ _Generato: 2026-12-05 20:21 UTC_
 - pesi maggiori: TRXUSDT +14.2%, HYPEUSDT -8.6%, BEAMXUSDT -8.0%, AEROUSDT -7.7%, QUSDT -6.5%, RAYSOLUSDT -6.3%, MEGAUSDT -6.2%, XLMUSDT +5.9%, XMRUSDT -5.7%, GRASSUSDT -5.1%
 
 ## Paper G1N (G1 neutra al mercato, a confronto con G1; per i soldi veri resta G1, revisione del 29 ottobre)
-- stato: **acceso** (2026-12-05 19:21 UTC)
+- stato: **acceso** (2026-12-05 20:21 UTC)
 - prova a secco (2026-10-25 08:33 UTC, pesi del 2026-10-25): universo 100, 20 long, 20 short; pesi maggiori ALGOUSDT +6.1%, ASTERUSDT -8.9%, ATOMUSDT +5.7%, BTCUSDT -15.2%, LABUSDT -4.9%, POLUSDT +8.3%, TRXUSDT +45.0%, WLFIUSDT -9.4%, XMRUSDT -7.8%, ZENUSDT -5.2%
-- equity: **$11,421.61** su $10,000 (+14.22%) · costi $65.09 · funding pagato $-654.52
+- equity: **$11,377.74** su $10,000 (+13.78%) · costi $65.09 · funding pagato $-656.04
 - posizioni: 32 long, 26 short · ultimo ribilancio 2026-12-05
 - ordini limite: 2245 eseguiti su 2270 · tutto a mercato sarebbe costato $111.60 · in attesa del controllo dell'ora: 0
 - pesi maggiori: TRXUSDT +12.0%, HYPEUSDT -8.6%, BEAMXUSDT -8.0%, AEROUSDT -7.8%, QUSDT -6.5%, MEGAUSDT -6.2%, XMRUSDT -5.8%, GRASSUSDT -5.2%, FARTCOINUSDT -5.0%, XLMUSDT +5.0%
@@ -107,7 +107,7 @@ Funding e spese veri, in % dell'equity del giorno (funding: + incassato; spese: 
 - non letto: manca la chiave del conto demo (BINANCE_DEMO_API_KEY nel .env; c'è solo sulla macchina)
 
 ## G1 oggi, moneta per moneta: paper e demo (sola lettura)
-Letto il 2026-12-05 20:21 UTC. In % del conto, paper/demo; + comprato, − venduto. Paper G1: `/paper_g1/posizioni` (l'ultimo ribilancio, ai prezzi di allora); demo: `positionRisk`, valore della posizione ai prezzi di adesso sull'equity del conto ridotto (1,094.17 USDT). La differenza mescola esecuzione e movimento dei prezzi dal ribilancio (problema 87): lo scarto di esecuzione allo stesso prezzo è il confronto del bot, nella sezione del demo.
+Letto il 2026-12-05 20:30 UTC. In % del conto, paper/demo; + comprato, − venduto. Paper G1: `/paper_g1/posizioni` (l'ultimo ribilancio, ai prezzi di allora); demo: `positionRisk`, valore della posizione ai prezzi di adesso sull'equity del conto ridotto (1,094.17 USDT). La differenza mescola esecuzione e movimento dei prezzi dal ribilancio (problema 87): lo scarto di esecuzione allo stesso prezzo è il confronto del bot, nella sezione del demo.
 - demo: non letto: manca la chiave del conto demo (c'è solo sulla macchina)
 - TRXUSDT +11.76/— · HYPEUSDT -8.76/— · BEAMXUSDT -8.21/— · AEROUSDT -7.93/— · QUSDT -6.66/— · MEGAUSDT -6.35/—
 - XMRUSDT -5.88/— · GRASSUSDT -5.27/— · FARTCOINUSDT -5.15/— · XLMUSDT +4.88/— · XPLUSDT -4.84/— · VVVUSDT -4.60/—
@@ -146,13 +146,13 @@ _Nessuna coppia ha passato in questo run._
 
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
+| recovery | 64 | 4.8% |
+| consistency | 17 | 1.3% |
+| holdout | 1 | 0.1% |
+| trades | 6 | 0.5% |
+| pf_ex_top | 3 | 0.2% |
 | regime | 22 | 1.7% |
 | total_return | 1207 | 91.4% |
-| pf_ex_top | 3 | 0.2% |
-| trades | 6 | 0.5% |
-| recovery | 64 | 4.8% |
-| holdout | 1 | 0.1% |
-| consistency | 17 | 1.3% |
 
 - quasi-passaggi (un solo criterio, di poco): **1** — sono i semi delle mutazioni del run successivo
 
@@ -160,13 +160,13 @@ _Nessuna coppia ha passato in questo run._
 
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
-| regime | 2815 | 8.3% |
+| recovery | 2737 | 8.1% |
+| consistency | 589 | 1.7% |
+| holdout | 153 | 0.5% |
 | trades | 936 | 2.8% |
 | pf_ex_top | 242 | 0.7% |
+| regime | 2815 | 8.3% |
 | total_return | 26463 | 78.0% |
-| recovery | 2737 | 8.1% |
-| holdout | 153 | 0.5% |
-| consistency | 589 | 1.7% |
 
 - quasi-passaggi (un solo criterio, di poco): **40** — sono i semi delle mutazioni del run successivo
 
