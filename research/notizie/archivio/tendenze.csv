@@ -3599,3 +3599,18 @@ ora,posizione,id,sigla,nome,rango_capitalizzazione
 2026-12-04 20:18,13,arbitrum,ARB,Arbitrum,70
 2026-12-04 20:18,14,quantum-resistant-ledger,QRL,Quantum Resistant Ledger,224
 2026-12-04 20:18,15,monero,XMR,Monero,16
+2026-12-05 00:18,1,bitcoin,BTC,Bitcoin,1
+2026-12-05 00:18,2,ethereum,ETH,Ethereum,3
+2026-12-05 00:18,3,solana,SOL,Solana,7
+2026-12-05 00:18,4,zcash,ZEC,Zcash,10
+2026-12-05 00:18,5,quantus,QTC,Quantus,693
+2026-12-05 00:18,6,hyperliquid,HYPE,Hyperliquid,11
+2026-12-05 00:18,7,ripple,XRP,XRP,6
+2026-12-05 00:18,8,algorand,ALGO,Algorand,65
+2026-12-05 00:18,9,bittensor,TAO,Bittensor,43
+2026-12-05 00:18,10,near,NEAR,NEAR Protocol,21
+2026-12-05 00:18,11,world-liberty-financial,WLFI,World Liberty Financial,133
+2026-12-05 00:18,12,quantum-resistant-ledger,QRL,Quantum Resistant Ledger,192
+2026-12-05 00:18,13,aave,AAVE,Aave,53
+2026-12-05 00:18,14,layerzero,ZRO,LayerZero,116
+2026-12-05 00:18,15,pons,PONS,Pons,346
