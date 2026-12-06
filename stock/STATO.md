@@ -488,6 +488,17 @@ Fonti: [IB1] https://ibkrcampus.com/campus/ibkr-api-page/cpapi-v1/ ; [IB2] https
   forte e dati gratuiti per le azioni e i fondi americani stanno finendo; le leve di profitto che restano sono la miscela con la leva
   (decisione del proprietario) e dati nuovi.
 
+## Cosa abbiamo capito il 6 dicembre 2026 (i modelli di prezzo chiesti dal proprietario; 163 nel conto)
+
+* **Lo sconto dei fondi chiusi** (prove 67 e 67b, il modello di prezzo «prezzo contro valore netto», aggiustato per la volatilità del
+  fondo): il segnale ordina davvero i fondi (i più a sconto battono i più a premio di circa l'1% al mese, t 4,95), ma **la parte che si
+  può comprare** (i 20 più a sconto) contro PCEF guadagnava soprattutto perché teneva più azioni di PCEF: tolto il mercato con lo SPY e
+  PCEF nelle quote del passato, lo Sharpe con i costi scende da 0,84 a −0,07. Lezione: un «vantaggio» con un'oscillazione piccola e la
+  correlazione 0,5 con lo SPY va sempre provato anche con il mercato tolto, prima di crederci. Il guadagno vero starebbe nel vendere i
+  fondi a premio, che non si sa se si possono prendere in prestito e a che prezzo.
+* **La ricerca sui modelli matematici** (9 idee, 2 tenute dal revisore): le idee sul flusso degli ordini sono cadute tutte (gli studi non
+  sostengono la versione che si può fare con dati gratuiti, o i costi la mangiano).
+
 ## Cosa non è fatto, e perché
 
 * ~~I prezzi del periodo chiuso (dal 2025) non sono stati scaricati~~ (superato: il periodo chiuso è stato aperto 8 volte, per

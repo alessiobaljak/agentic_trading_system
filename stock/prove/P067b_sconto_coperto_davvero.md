@@ -59,3 +59,16 @@ quelle della prova 67; l'anno per anno, il 2020 e il 2022 a parte; i costi pagat
 
 **Se passa uno dei due esami:** revisore separato, poi il periodo chiuso (dal 2 gennaio 2025 al 30 settembre 2026) una volta, con la regola
 della 67b: è la prima apertura della famiglia.
+
+## Ambiguità chiuse il 6 dicembre 2026, prima del calcolo (dalla revisione del programma)
+
+* Un coefficiente sotto zero vale zero **senza rifare** la regressione con l'altro da solo; **nessun tetto**: b_SPY + b_PCEF può superare 1.
+* La regressione «non si può fare» anche con meno di tre colonne indipendenti o con coefficienti non finiti: allora b_SPY = 0 e b_PCEF = 1.
+* Il paniere di un giorno è la media dei fondi scelti a T che hanno il rendimento quel giorno (riga del giorno e della seduta prima),
+  senza allungare un rendimento sopra un giorno senza riga.
+* Le vendite si misurano sul lato comprato pari al 50% del conto alla chiusura di T, prima dei costi.
+* «Metà scarto di 1 punto base» dello SPY vale 1 punto base per lato (come la prova 63); con i costi doppi il prestito dello SPY è all'1% e
+  quello di PCEF al 2%.
+* Il 31 dicembre 2024 si chiude tutto pagando i costi d'uscita (come la prova 67).
+* **Stessi dati della 67**: il programma ricalcola la prova 67 e si ferma se non è identica alla serie salvata
+  `P067_sconto_fondi_chiusi` (i dati non sarebbero quelli della 67).
