@@ -261,3 +261,9 @@ file delle prove; la riga nel registro la scrive la sessione principale.
   indice orario di `scarico_premium`): P1 1,25, ma correlazione 0,83-0,92 con F3, stesso vantaggio misurato in un altro modo, corretto 0,33. Il «sorpreso» (premio di adesso meno funding pagato)
   è G11/prova sul funding fresco (idea 32) e P2; il premio contro il pronti come segnale è anche 4, 47 (Coinbase), 81 (Corea), 102, 109. Il funding prevedibile prima del regolamento
   da tenere sopra l'ora del regolamento è 46, 80, 76 e G2/G3. Un modello del funding per decidere ogni giorno sarebbe G1 con un altro nome del funding (filtro su strategia in corso, vietato dal 21 novembre).
+
+- 6 dicembre 2026 (compito del proprietario: «replicare le regole dei trader, senza copy trading»): **una prova con regole scritte: prova 176**
+  (`research/programma7/CENTOSETTANTASEIESIMA.md`, idea 173). Dato mai usato: le operazioni passate dei conti di Hyperliquid (`userFillsByTime`: 2.000 per
+  risposta, solo le ultime 10.000 per conto, gratis). Sopravvissuti: regola ricavata da settembre 2026, provata su Binance 2021-agosto 2026 (nessun giorno
+  in comune), con metà dei conti tenuta nascosta (cancello: AUC nascosta sopra 0,55) e costruzione neutra (comprato il quinto alto, venduto il basso) contro il «vendere e basta».
+  Già fatto e non ripetuto: trader 1, 2, 3 (prove 75, 76, 77, 104, 136), copia 132, contrario 135, giudice 152, 175.
