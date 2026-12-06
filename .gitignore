@@ -85,3 +85,6 @@ data/paper_eventi.tmp
 # chiavi private (conto demo di Binance): mai nel repository
 *.pem
 
+
+# prova 176: le operazioni dei conti di Hyperliquid scaricate (35 MB, pubbliche e riscaricabili con research/trader_copiati/regole_trader.py)
+research/trader_copiati/operazioni_hl/
