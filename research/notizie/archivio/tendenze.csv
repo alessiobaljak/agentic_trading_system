@@ -3764,3 +3764,18 @@ ora,posizione,id,sigla,nome,rango_capitalizzazione
 2026-12-06 08:17,13,monad,MON,Monad,148
 2026-12-06 08:17,14,ripple,XRP,XRP,6
 2026-12-06 08:17,15,bittensor,TAO,Bittensor,41
+2026-12-06 12:18,1,bitcoin,BTC,Bitcoin,1
+2026-12-06 12:18,2,starknet,STRK,Starknet,87
+2026-12-06 12:18,3,algorand,ALGO,Algorand,60
+2026-12-06 12:18,4,solana,SOL,Solana,7
+2026-12-06 12:18,5,zcash,ZEC,Zcash,11
+2026-12-06 12:18,6,pearl-2,PEARL,Pearl,90
+2026-12-06 12:18,7,pudgy-penguins,PENGU,Pudgy Penguins,135
+2026-12-06 12:18,8,quantum-resistant-ledger,QRL,Quantum Resistant Ledger,190
+2026-12-06 12:18,9,hyperliquid,HYPE,Hyperliquid,10
+2026-12-06 12:18,10,ethereum,ETH,Ethereum,3
+2026-12-06 12:18,11,quantus,QTC,Quantus,713
+2026-12-06 12:18,12,derive,DRV,Derive,102
+2026-12-06 12:18,13,lighter,LIT,Lighter,89
+2026-12-06 12:18,14,sui,SUI,Sui,31
+2026-12-06 12:18,15,layerzero,ZRO,LayerZero,118
