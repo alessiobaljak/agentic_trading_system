@@ -358,7 +358,8 @@ def serie_programma7() -> dict:
                         (160, "risultati_novantottesima"), (161, "risultati_novantanovesima"),
                         (162, "risultati_centesima"), (163, "risultati_centounesima"),
                         (165, "risultati_centotreesima"), (168, "risultati_centosesta"),
-                        (169, "risultati_centosettima_bis")):                                   # 154-169: A e B
+                        (169, "risultati_centosettima_bis"),
+                        (174, "risultati_centosettantaquattresima")):                          # 154-174: A e B
         for v in ("A", "B"):                                                                     # non i controlli di ritardo)
             f = p7 / cartella / f"settimane_{v}.csv.gz"
             if f.exists():
