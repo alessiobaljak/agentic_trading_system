@@ -3719,3 +3719,18 @@ ora,posizione,id,sigla,nome,rango_capitalizzazione
 2026-12-06 00:17,13,world-liberty-financial,WLFI,World Liberty Financial,147
 2026-12-06 00:17,14,hedera-hashgraph,HBAR,Hedera,32
 2026-12-06 00:17,15,pearl-2,PEARL,Pearl,88
+2026-12-06 04:17,1,bitcoin,BTC,Bitcoin,1
+2026-12-06 04:17,2,starknet,STRK,Starknet,98
+2026-12-06 04:17,3,algorand,ALGO,Algorand,59
+2026-12-06 04:17,4,nervos-network,CKB,Nervos Network,231
+2026-12-06 04:17,5,solana,SOL,Solana,7
+2026-12-06 04:17,6,quantus,QTC,Quantus,661
+2026-12-06 04:17,7,hedera-hashgraph,HBAR,Hedera,37
+2026-12-06 04:17,8,zcash,ZEC,Zcash,11
+2026-12-06 04:17,9,quantum-resistant-ledger,QRL,Quantum Resistant Ledger,192
+2026-12-06 04:17,10,hyperliquid,HYPE,Hyperliquid,10
+2026-12-06 04:17,11,ondo-finance,ONDO,Ondo,60
+2026-12-06 04:17,12,derive,DRV,Derive,102
+2026-12-06 04:17,13,kaspa,KAS,Kaspa,80
+2026-12-06 04:17,14,ethereum,ETH,Ethereum,3
+2026-12-06 04:17,15,pi-network,PI,Pi Network,86
