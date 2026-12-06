@@ -1,0 +1,26 @@
+{
+ "migliori": {
+  "giri_mercato_sale": 101,
+  "giri": 230,
+  "copia_somma_nei_giri_su": -1.4193538488247193,
+  "A_somma_nei_giri_su": -1.1901302357344725,
+  "copia_somma_nei_giri_giu": 1.8694558341346403,
+  "A_somma_nei_giri_giu": 1.7506211402273755
+ },
+ "uguale": {
+  "giri_mercato_sale": 88,
+  "giri": 205,
+  "copia_somma_nei_giri_su": -1.0830051548237298,
+  "A_somma_nei_giri_su": -0.8797812618332428,
+  "copia_somma_nei_giri_giu": 1.4153241190029267,
+  "A_somma_nei_giri_giu": 1.3322392967745371
+ },
+ "balene": {
+  "giri_mercato_sale": 88,
+  "giri": 205,
+  "copia_somma_nei_giri_su": -1.4064591913569622,
+  "A_somma_nei_giri_su": -1.1982415739145056,
+  "copia_somma_nei_giri_giu": 2.0893199918923804,
+  "A_somma_nei_giri_giu": 2.01532277808989
+ }
+}

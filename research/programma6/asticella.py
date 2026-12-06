@@ -396,6 +396,8 @@ FUORI_DAL_MAZZO = {
     "programma6/risultati_cinquantesima": "prova 50: conferma, il registro non la conta (fuori come le conferme 7, 22, 27, 38)",
     "programma7/risultati_quarantaquattresima": "prova 106: conferma, il registro non la conta",
     "programma7/risultati_centocinquesima": "prova 167: campione troppo piccolo (26 eventi), nessun rendimento calcolato, non entra nel conto",
+    "trader_copiati/risultati_verifica_direzione": "prova 175: misura in avanti di un mese su giri da 4 ore (la copia contro la direzione), "
+                                                    "fuori dal conto come la copia stessa",
     "programma7/risultati_capitale_finale": "aggiunta alle prove 158 e 174 (le stesse serie allungate al 29 novembre per il capitale finale, "
                                             "6 dicembre): non è una prova nuova, le serie sono già nel mazzo con la 158 e la 174",
 }
