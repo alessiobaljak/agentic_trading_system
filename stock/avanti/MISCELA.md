@@ -34,7 +34,7 @@ di New York. **La sera** si può decidere a qualunque ora fra le 19:00 (da quand
 d'ora prima dell'apertura dopo: un ritardo di ore non cambia niente. **La banca centrale** (16 giorni l'anno) è l'unica con un'ora
 precisa: il giro resta acceso e aspetta le 14:00 o le 13:59, fino a 5 ore e 20 minuti prima; l'ingresso in ritardo di più di 20 minuti
 si salta, **l'uscita non si salta mai** (in ritardo si vende subito, o all'apertura dopo). Avvii: GitHub ogni mezz'ora, le routine
-della sessione «trading stock», e la VPS quando sarà installata (`stock/avanti/vps/`). Niente doppioni: ordini con nome unico e stato
+della sessione «trading stock», e dal 6 dicembre 2026 il server (cinque avvii al giorno agli orari di New York, `stock/avanti/vps/`). Niente doppioni: ordini con nome unico e stato
 in `miscela_stato.json`.
 
 ## I numeri

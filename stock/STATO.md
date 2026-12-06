@@ -73,8 +73,11 @@ indipendenti si sono fermate per il limite d'uso, quindi le correzioni fatte son
 
 0. **Il segreto `SEC_CONTATTO`** su GitHub per la prova 42 (gli attivisti). (La prova 45 sul demo: decisa dal proprietario il
    23 novembre, vedi sotto.)
-0b. *(Dato il 27 novembre: correzioni dell'audit e soglia 0,80.)* Per gli avvii di riserva dal server (facoltativi): un token di
-   GitHub con il solo permesso di avviare i lavori, da dare a `stock/avanti/vps/installa.sh` quando vorrà installarli.
+0b. *(Fatto il 6 dicembre 2026.)* **Gli avvii di riserva dal server** delle crypto sono installati dal proprietario
+   (`stock/avanti/vps/installa.sh`, scaricato a parte senza toccare la cartella delle crypto; token di GitHub con il solo permesso
+   «Actions: read and write», nel file del server leggibile solo da root). Controllato da GitHub: il primo avvio a mano delle 06:02 UTC
+   ha fatto partire i tre lavori del demo (prima candela, miscela, prova 45), tutti finiti bene. **Il token scade** (durata scelta dal
+   proprietario, circa un anno): quando scade gli avvii dal server falliscono e restano quelli di GitHub e delle routine.
 1. *(Per dopo, non urgente: dal 9 novembre il demo è su Alpaca.)* **Aprire il conto Interactive Brokers** (tipo «Pro», non «Lite»: l'interfaccia per i programmi vale solo per i conti Pro [IB1]),
    farlo approvare e depositare (è la condizione per avere il demo, `piattaforme.md`). Poi, nel portale clienti, Impostazioni →
    conto di paper trading: lì c'è il **nome utente del demo**, diverso da quello del conto vero, e conviene dargli una password sua
