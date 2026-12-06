@@ -1,0 +1,31 @@
+{
+ "primo_lunedi_con_3_monete": "2025-05-05",
+ "settimane_periodo": 82,
+ "settimane_A_almeno_3_monete": 14,
+ "settimane_B_btc": 40,
+ "settimane_btc_dal_primo_evento": 43,
+ "per_moneta_nel_periodo": {
+  "BTC": 40,
+  "ETH": 25,
+  "SOL": 14,
+  "XRP": 9
+ },
+ "per_moneta_tutta_la_storia": {
+  "BTC": 43,
+  "ETH": 25,
+  "SOL": 14,
+  "XRP": 9
+ },
+ "motivi_mancanti": {
+  "livello fuori dai livelli o senza prezzo (giu)": 77,
+  "livello fuori dai livelli o senza prezzo (su)": 56,
+  "livello fuori dai livelli o senza prezzo (su) (giu)": 224
+ },
+ "mercati_senza_livello_o_direzione": {
+  "BTC": 0,
+  "ETH": 0,
+  "SOL": 0,
+  "XRP": 0
+ },
+ "cancello_0_passa": false
+}
