@@ -396,6 +396,8 @@ FUORI_DAL_MAZZO = {
     "programma6/risultati_cinquantesima": "prova 50: conferma, il registro non la conta (fuori come le conferme 7, 22, 27, 38)",
     "programma7/risultati_quarantaquattresima": "prova 106: conferma, il registro non la conta",
     "programma7/risultati_centocinquesima": "prova 167: campione troppo piccolo (26 eventi), nessun rendimento calcolato, non entra nel conto",
+    "programma7/risultati_capitale_finale": "aggiunta alle prove 158 e 174 (le stesse serie allungate al 29 novembre per il capitale finale, "
+                                            "6 dicembre): non è una prova nuova, le serie sono già nel mazzo con la 158 e la 174",
 }
 
 # Le varianti che il registro conta e che non sono nel mazzo delle serie, con il perche' (il test confronta il registro con il
