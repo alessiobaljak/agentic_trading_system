@@ -86,3 +86,37 @@ la regola congelata separa ancora le entrate nuove dai controlli (AUC in avanti)
 (prova su Binance); `RISULTATI_CENTOSETTANTASEIESIMA.md` con: conti tenuti e scartati e perché, entrate per conto, AUC nascosta e
 intervallo, pesi in parole, tabella delle 4 varianti (rendimento l'anno, Sharpe, anni positivi, t, Sharpe corretto, correlazione con F5);
 ogni variante in `research/trials/`. A schermo al massimo 20 righe.
+
+## Correzione del 6 dicembre, dopo la verifica (sessione principale; nessun calcolo fatto, nessun dato scaricato)
+La verifica di strategy-researcher ha trovato punti aperti. Valgono le scelte qui sotto, al posto del testo sopra dove diverso.
+1. **Lo scarico e i filtri.** Il limite delle 10.000 operazioni non è vero (lo scarico per ora arriva a oltre 30.000 operazioni e 1.200
+   giorni). Si scaricano solo le operazioni **dal 1° settembre 2026 00:00 UTC** allo scarico, continuando con l'ora dell'ultima; i doppioni
+   si tolgono per `tid`. Un conto con più di 100.000 operazioni nella finestra si ferma e si esclude come «troppo veloce» (bot o creatore di
+   mercato). Filtri e «bravi» si calcolano **solo sulle operazioni della finestra**: un conto si tiene con almeno 30 giorni fra la prima e
+   l'ultima operazione della finestra e almeno 40 entrate (punto 2); «bravo» = somma di `closedPnl` meno `fee` della finestra sopra zero.
+2. **L'entrata.** Le operazioni dello stesso ordine (`oid`) si uniscono. La posizione per conto e moneta si ricostruisce in ordine di tempo
+   da `startPosition` e dalle quantità con il segno. Entrata = un ordine che porta la posizione da zero a non zero, o che ne aumenta il
+   valore assoluto di oltre il 50% di quello di prima; un ordine che gira da comprato a venduto (o al contrario) è un'entrata sul lato nuovo.
+   Durata = dal primo pezzo dell'ordine a quando la posizione torna a zero o gira; se è ancora aperta allo scarico, conta il tempo fino allo
+   scarico. Si tengono le entrate con durata di almeno 1 ora. Le monete spot («@...») e quelle senza perpetuo di Binance (`XYZUSDT` o
+   `1000XYZUSDT`, come la sezione 2 di `HYPERLIQUID.md`) si tolgono **prima** di contare le 40 entrate.
+3. **I controlli.** Il giorno dell'entrata è il giorno UTC del primo pezzo; le caratteristiche vengono dalle candele chiuse fino al giorno
+   prima. Per ogni entrata, 5 giorni interi a caso (senza ripetizione, seme 176) sulla stessa moneta, stesso conto e stesso lato, fra i 14
+   giorni prima e i 13 dopo il giorno dell'entrata, tagliati alla finestra di ricavo e all'ultimo giorno dei dati, **esclusi i giorni in cui
+   quel conto ha un'entrata su quella moneta** (di qualunque lato). Se i giorni possibili sono meno di 5 si prendono tutti; se sono zero
+   l'entrata si toglie.
+4. **L'area sotto la curva.** Punteggio s = logit(comprato) − logit(venduto); per le entrate vendute (e i loro controlli) si usa −s. Area
+   unica su tutte le entrate e i controlli dei conti nascosti; l'intervallo con 1.000 ricampionamenti **dei conti** (seme 176), percentili
+   2,5 e 97,5. Il cancello resta: area sopra 0,55 con l'estremo basso sopra 0,50.
+5. **Le varianti.** Giornaliera: ribilancio ogni giorno con il punteggio della chiusura del giorno prima. Settimanale: ribilancio ogni lunedì
+   con il punteggio della domenica, posizioni ferme fino al lunedì dopo. Le 4 varianti: {giornaliera, settimanale} × {tutti i conti, i bravi}.
+6. **Regressioni e dati mancanti.** Regressione logistica con penalità L2, C = 1,0, risolutore lbfgs, al massimo 1.000 passi; medie e
+   deviazioni per standardizzare dai soli dati di ricavo. Nel ricavo un'entrata o un controllo con una caratteristica mancante si toglie;
+   nella prova una moneta-giorno con una caratteristica mancante non ha punteggio quel giorno. Una moneta con meno di 30 giorni di storia
+   non entra (le caratteristiche dei 30 giorni lo richiedono). Seme 176 per tutto (divisione a metà, controlli, ricampionamenti, il punteggio
+   mescolato del controllo a).
+7. **L'universo della prova.** Quello di F5 e G1 di `programma7/PRIMA.md` (le 100 monete più scambiate della settimana, con i suoi filtri);
+   la frase «almeno 90 giorni di storia» sopra non vale.
+8. **Il verso del tempo, da scrivere nel testo per il proprietario e per il revisore.** I pesi si ricavano da settembre-dicembre 2026 e si
+   provano su gennaio 2021-agosto 2026, cioè su anni **prima** del ricavo: nessun giorno in comune, ma è una prova «all'indietro». Dice se la
+   regola dei trader di oggi avrebbe funzionato negli anni passati; la conferma in avanti è il controllo di ogni lunedì sopra.
