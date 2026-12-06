@@ -1,11 +1,11 @@
-# Prova 68 — la media esponenziale a 9 contro il VWAP sulle candele da 3 minuti (la strategia del video del proprietario), SPY e QQQ
+# Prova 68 — la media esponenziale a 9 contro il VWAP sulle candele da 3 minuti (la strategia del video del proprietario), sui fondi degli indici e sulle 10 azioni più scambiate
 
 Regole scritte il 6 dicembre 2026 **prima di qualsiasi calcolo**, dalla richiesta del proprietario (6 dicembre: un video di
 «algo.jan» con il trader «austin.daytrades», «This trader's strategy has a 86% prop firm…»; le regole le ha scritte il proprietario:
 «3 minutes timeframe, indicatori EMA (length 9, source close) e VWAP (anchor period session, source O+H+L+C/4); entry: EMA 9 crosses below
 VWAP buy puts, EMA 9 crosses above VWAP buy calls; exit: if candle breaches EMA 9 on 3 minute tf exit position; if a fakeout exit at
 −25%/−30%»; la seconda immagine del video: «EMA crosses ABOVE VWAP → bullish regime», «first pullback after cross», «signal candle»,
-«closes through EMA»). Committate prima del programma. Contano come **4 prove** (due varianti, ciascuna da sola e per la miscela).
+«closes through EMA»). Committate prima del programma. **Allargate prima di qualsiasi calcolo** il 6 dicembre, su richiesta del proprietario («prova però anche altre azioni o indici non solo quei due»): due gruppi, i fondi di quattro indici e le 10 azioni più scambiate. Contano come **8 prove** (due gruppi × due varianti, ciascuna da sola e per la miscela).
 Valgono le regole di `METODO.md`. Il proprietario ha chiesto anche le crypto: quelle sono dell'area crypto (`AREE.md`), che questa
 sessione non tocca.
 
@@ -26,7 +26,11 @@ sessione non tocca.
 
 ## I dati
 
-* **Barre da 1 minuto** di Alpaca (feed `sip`), SPY e QQQ, dal 4 gennaio 2016 al 31 dicembre 2024, solo la seduta (dalle 9:30 alla
+* **I due gruppi** (ognuno un conto a sé, giudicato a sé):
+  * **gli indici**: SPY (S&P 500), QQQ (Nasdaq-100), IWM (Russell 2000), DIA (Dow Jones), un quarto del capitale ciascuno;
+  * **le azioni**: le 10 azioni più scambiate dell'S&P 500 di allora, mese per mese (`stock/universo/dieci_di_allora.csv`, lo stesso
+    elenco delle prove 23 e della prima candela: usa solo dati fino al mese prima), un decimo del capitale ciascuna.
+* **Barre da 1 minuto** di Alpaca (feed `sip`), di tutti questi titoli, dal 4 gennaio 2016 al 31 dicembre 2024, solo la seduta (dalle 9:30 alla
   chiusura, anche le chiusure alle 13:00), come la prova 2 (`p002.py`, archivio fuori dal repository sul lavoro di GitHub). Il calendario
   delle sedute di Alpaca. La chiusura del giorno (l'asta) dalla barra al giorno di Alpaca. DTB3 di FRED per i contanti. Nessun prezzo nel
   repository.
@@ -55,27 +59,28 @@ sessione non tocca.
 * **Gli ordini**: ogni decisione si prende alla chiusura della candela e si esegue **all'apertura del minuto dopo** (prezzo d'apertura
   della barra da 1 minuto che segue); l'uscita di fine giornata all'asta di chiusura. Nessun ingresso alla chiusura dell'ultima candela
   della giornata.
-* **Il conto**: metà del capitale per fondo (50'000 dollari ciascuno, con i guadagni che restano nella sua metà), ogni posizione il 98%
-  della sua metà; i contanti al tasso dei buoni del Tesoro fuori dalla giornata e nelle ore senza posizione (per giorno di calendario,
+* **Il conto**: 100'000 dollari per gruppo, diviso in parti uguali fra i titoli del gruppo (un quarto per gli indici, un decimo per le
+  azioni), ogni posizione il 98% della sua parte; le parti si rimettono uguali ogni giorno (nessuna posizione passa la notte); i contanti al tasso dei buoni del Tesoro fuori dalla giornata e nelle ore senza posizione (per giorno di calendario,
   come le altre prove).
 * **Periodo**: decide dal 1° febbraio 2016 al 31 dicembre 2024. Il periodo chiuso non si usa.
 
 ## I costi (fissati prima, come le prove 1 e 2)
 
-A ogni compravendita: metà della mediana dello scarto misurato di ciascun fondo (le misure delle prove 1 e 2), slittamento di 0,5 punti
-base, commissioni di Interactive Brokers «fisso» sulle azioni arrotondate per eccesso. La vendita allo scoperto in giornata non paga
+A ogni compravendita: metà della mediana dello scarto misurato di ciascun titolo (SPY e QQQ: le misure delle prove 1 e 2; le azioni: le
+misure della prova 23, `stock/dati/ESITO_CONTROLLI_UNIVERSO.md`; IWM e DIA: misurate allo stesso modo, sotto 20 misure 1 punto base di
+metà scarto), slittamento di 0,5 punti base, commissioni di Interactive Brokers «fisso» sulle azioni arrotondate per eccesso. La vendita allo scoperto in giornata non paga
 prestito. Versione con tutti i costi raddoppiati.
 
 ## L'esame (uguale alle ultime prove)
 
-Per **ciascuna variante**, sul conto dei due fondi insieme: **da sola** (Sharpe oltre i contanti con i costi più alto del tenere lo SPY;
+Per **ciascun gruppo e ciascuna variante**: **da sola** (Sharpe oltre i contanti con i costi più alto del tenere lo SPY;
 Sharpe corretto ≥ 0,80 con tutte le serie del conto; costi doppi sopra zero; 60% dei trimestri) e **per entrare nella miscela** (costi
 doppi sopra zero; correlazione con la miscela della prova 25 sotto 0,3; miscela nuova tre quarti più un quarto più alta della miscela e
 dello SPY; t della parte almeno 1,3 anche senza marzo 2020; 80% dei 2000 campionamenti).
 
 **Da leggere accanto (non cambiano l'esito):** le tre letture di `confronti.righe`; quante operazioni al giorno, quota delle vincenti,
-guadagno medio per operazione prima dei costi in punti base e il suo t (sulla media di ogni giorno), comprate contro vendute, SPY contro
-QQQ, per anno, per ora del giorno (prima ora, metà giornata, ultima ora), il 2020 e il 2022, i costi pagati; quante uscite sulla media e
+guadagno medio per operazione prima dei costi in punti base e il suo t (sulla media di ogni giorno), comprate contro vendute, ogni
+titolo a sé, per anno, per ora del giorno (prima ora, metà giornata, ultima ora), il 2020 e il 2022, i costi pagati; quante uscite sulla media e
 quante alla chiusura del giorno.
 
 **Se passa uno dei due esami:** revisore separato. **Il periodo chiuso non c'è**: è una regola in giornata che segue il movimento
