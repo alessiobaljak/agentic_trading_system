@@ -365,7 +365,7 @@ def apri() -> str:
         raise alpaca.ErroreAlpaca(testo)
     from stock.avanti import conto as conto_mod
     v = conto_mod.adesso()
-    valore = v["candela"]                         # il capitale virtuale della prima candela (il conto è condiviso con la miscela)
+    valore = conto_mod.controlla_capitale(v["candela"], "prima candela", conto_mod.CAPITALE_CANDELA)   # il suo capitale virtuale
     if v["posizioni_candela"]:
         return "ci sono posizioni aperte da prima: niente ordini nuovi, va guardato a mano"
     parametri = {"symbols": ",".join(simboli), "timeframe": "1Min", "start": s["apertura"].tz_convert("UTC").isoformat(),

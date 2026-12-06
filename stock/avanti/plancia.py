@@ -21,10 +21,11 @@ import pandas as pd
 import requests
 
 from stock.avanti import avanti as av
+from stock.avanti.conto import CAPITALE_CANDELA
 
 ID = "prima_candela_15m"
 PRIMO_GIORNO = "2026-11-09"
-CAPITALE = 100_000.0
+CAPITALE = CAPITALE_CANDELA          # 10'000 dal 7 dicembre 2026 (conto.py)
 FUSO = "Europe/Zurich"
 SOGLIA_BATTITO_S = 100 * 3600        # si pubblica nei giorni di borsa: un fine settimana con un giorno di festa sta sotto le 100 ore
 GIORNI_OPERAZIONI = 30

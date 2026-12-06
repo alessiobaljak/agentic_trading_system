@@ -42,7 +42,7 @@ misura può restare ferma per settimane: un giudizio richiede anni, salvo un per
    * Nessuna posizione resta aperta di notte. **Da sapere:** sul conto demo gli ordini all'asta d'apertura della miscela del 12
      novembre sono scaduti senza esecuzione (`MISCELA.md`). Se anche quelli alla chiusura non si eseguono, lo dirà la prima
      operazione: l'uscita sarà allora fuori orario, si scriverà qui, e l'uscita si cambierà (con una misura nuova).
-6. **Quanto:** un **capitale virtuale suo di 100'000 dollari**, come la miscela. La quantità è il 98% del capitale virtuale (100'000 più
+6. **Quanto:** un **capitale virtuale suo** (100'000 dollari fino al 6 dicembre 2026, **10'000 dal 7 dicembre**), come la miscela. La quantità è il 98% del capitale virtuale (100'000 più
    i guadagni fin lì) diviso per l'ultimo prezzo di VOO alla decisione; azioni intere, niente leva sul capitale virtuale.
 7. **Le chiusure anticipate:** si opera come nella prova, con il calendario di Alpaca: l'ingresso è mezz'ora prima della chiusura.
 
@@ -85,3 +85,13 @@ e dalla routine della sessione «trading stock» delle 13:30 di New York.
   Plancia (come la prima candela); una riga con l'uscita fuori orario arrivata dopo il controllo di 60 secondi si completa al giro
   dopo, prima dei valori di fine giornata. L'ingresso non si rimanda dopo le 15:35 (12:35 nei giorni corti). Nei giorni a
   chiusura anticipata la prova parte anche dalla routine delle 9:10 (prima nessun avvio arrivava in tempo per le 12:30).
+
+* **6 dicembre 2026 — la ripartenza pulita su un conto demo nuovo.** Il proprietario: «puliamo del tutto i dati del paper per le 3
+  strategie e ricominciamo puliti da lunedì, voglio vedere i trade ogni gg»; ha azzerato lui il conto demo di Alpaca («fatto ma ho messo
+  30k per essere più reali») e, visti i numeri (con 1'000 a strategia la prima candela e la miscela non comprerebbero nemmeno un'azione
+  intera), ha scelto **10'000 dollari virtuali per strategia** (un terzo del conto; risposta alla domanda della sessione del 6 dicembre).
+  I dati del periodo vecchio sono in `archivio/2026-12-04/` (non si cancella niente). La fotografia della partenza è scritta a mano
+  (`conto_condiviso.json`: conto 30'000, partenza il 6 dicembre). Il capitale di ogni strategia sta in `conto.py`
+  (`CAPITALE_STRATEGIA`); prima di ogni ordine il valore virtuale si controlla (fermo se è zero, negativo o sopra tre volte il capitale).
+  I lavori di GitHub salvano un file alla volta (prima un file mancante faceva saltare tutto il salvataggio). Revisione separata:
+  `REVISIONE_RIPARTENZA.md`. Da qui la misura in avanti è nuova. Con 10'000 le quantità sono piccole (azioni intere): la prova 45 compra o vende circa 15 quote di VOO.

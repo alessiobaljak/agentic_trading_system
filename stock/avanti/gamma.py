@@ -201,7 +201,7 @@ def posizione() -> float:
 
 
 def capitale() -> float:
-    """Il capitale virtuale della prova 45 prima dell'ingresso: 100'000 più i guadagni del diario."""
+    """Il capitale virtuale della prova 45 prima dell'ingresso: il suo capitale (`conto.CAPITALE_GAMMA`) più i guadagni del diario."""
     d = pd.read_csv(DIARIO) if DIARIO.exists() else pd.DataFrame(columns=COLONNE)
     return conto.valore_gamma([], d)               # lo stesso conto della Plancia, con le tasse sulle vendite (27 novembre 2026)
 
@@ -287,7 +287,7 @@ def entra(oggi: dict, ieri: dict) -> str:
         print(pubblica({"ora": int(time.time()), "testo": f"prova 45: righe del diario ancora aperte da prima: {', '.join(aperte)}"}))
         return esito
     prezzo = ultimo_prezzo(TITOLO)
-    q = quantita(capitale(), prezzo)
+    q = quantita(conto.controlla_capitale(capitale(), "prova 45", conto.CAPITALE_GAMMA), prezzo)
     if av.ny_adesso() > ingresso + RITARDO_MASSIMO:      # l'ora si ricontrolla subito prima dell'ordine
         return decidi_senza_ordine(dec, f"saltato: troppo tardi per l'ingresso ({av.ny_adesso():%H:%M:%S})")
     nome = f"gamma-{giorno}-in"

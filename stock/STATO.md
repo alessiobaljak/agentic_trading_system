@@ -32,6 +32,13 @@ Da leggere per primo, dopo `README.md`. Nato il 24 ottobre 2026; ultimo aggiorna
   degli ordini della sezione 3 di `AUDIT_2026-11-27.md`, **fatte il 27 novembre** con tre giri di revisione separata (approvate; gli
   otto problemi medi del secondo giro corretti al terzo: `avanti/REVISIONE_AUDIT.md`); lo Sharpe corretto dell'esame delle azioni passa
   da 0,95 a 0,80 dalla prova 54 (`METODO.md`, sezione 1).
+* **La ripartenza pulita del demo** (6 dicembre: «puliamo del tutto i dati del paper per le 3 strategie e ricominciamo puliti da lunedì,
+  voglio vedere i trade ogni gg»; «fatto ma ho messo 30k per essere più reali»; poi «anzi fai in modo che ogni strategia usi 1000»; e,
+  visti i numeri della sessione — con 1'000 la prima candela e la miscela non comprerebbero nemmeno un'azione intera — ha scelto
+  «10'000 a strategia (Consigliato)»): conto demo
+  di Alpaca nuovo da 30'000 dollari, 10'000 virtuali per ciascuna delle tre strategie, dati vecchi in `avanti/archivio/2026-12-04/`, e
+  ogni sera alle 19:10 di New York un messaggio al proprietario con i trade del giorno (routine della sera). Revisione separata:
+  `avanti/REVISIONE_RIPARTENZA.md`.
 * **La miscela con la leva 1,5 sul demo** (5 dicembre: «Sì procedi miscela 1.5»), dopo la misura 85 (`prove/M085_risultati.md`: sul
   2016-2024 +208% con perdita massima −21,7%, contro +217% e −33,7% dello SPY; Sharpe 0,82 contro 0,87 senza leva). Ogni parte compra
   1,5 volte; le regole non cambiano; un tetto di sicurezza ferma il programma se l'esposizione supera il massimo delle regole. In
@@ -529,6 +536,13 @@ Fonti: [IB1] https://ibkrcampus.com/campus/ibkr-api-page/cpapi-v1/ ; [IB2] https
   rifiutata per margine. Da fare dopo le prime giornate con la leva (8 e 9 dicembre, `controlla`): un controllo del margine prima degli
   ordini, o un limite della miscela rispetto all'equity del conto; il tetto di sicurezza anche per ogni fondo, e calcolato prima di
   cancellare gli ordini vecchi. Prima dei soldi veri: uno stop sulle perdite della miscela con la leva (la peggiore del passato −21,7%).
+* **Dalla revisione della ripartenza del demo** (6 dicembre 2026, `avanti/REVISIONE_RIPARTENZA.md`, approvata al secondo giro; Medi e
+  Bassi aperti): AZ20, quando il controllo del valore ferma una strategia il lavoro diventa rosso ma la Plancia non lo dice (e la prova 45
+  scrive poi «avvio in ritardo»): serve un allarme come per le righe aperte; AZ11, con 10'000 e azioni intere la prima candela investe
+  circa 8'200 su 9'800 e la commissione minima pesa circa 0,24% al giorno: i risultati non si confrontano del tutto con le prove; AZ13,
+  sotto 25'000 dollari di conto Alpaca blocca le compravendite nello stesso giorno (decisione del proprietario: fermarle nel codice o
+  rimettere soldi finti; un versamento obbliga ad aggiornare `conto_condiviso.json`); AZ12, i capitali stanno nel codice e non nello
+  stato della partenza; AZ21, manca un test che il controllo venga chiamato prima degli ordini; gli altri Bassi nel rapporto.
 * **Il conto dello Sharpe corretto** (`carica_serie`) comprende anche le 9 serie `*_chiuso` (trovato dal revisore della prova 37):
   conta di più le prove (più prudente), ma usa serie con date del periodo chiuso; da decidere se escluderle.
 

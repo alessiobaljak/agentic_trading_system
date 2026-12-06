@@ -62,12 +62,13 @@ def test_plancia_componi_forma_della_guida():
           {"symbol": "BRK.B", "side": "sell", "qty": "10", "price": "103", "transaction_time": "t2", "order_id": "x"}]
     diario = pd.DataFrame(av.operazioni_del_giorno("2026-11-09", ordini, es, {}), columns=av.COLONNE)
     storia = {"timestamp": [int(pd.Timestamp("2026-11-06 05:00", tz="UTC").timestamp()),
-                            int(pd.Timestamp("2026-11-09 05:00", tz="UTC").timestamp())], "equity": [100000, 100020]}
-    d = pl.componi({"equity": "100020"}, [{"symbol": "BRK.B", "qty": "-5", "market_value": "-500"}], storia, diario,
+                            int(pd.Timestamp("2026-11-09 05:00", tz="UTC").timestamp())], "equity": [10000, 10002]}
+    # il capitale virtuale della prima candela è 10'000 dal 7 dicembre 2026 (conto.CAPITALE_CANDELA)
+    d = pl.componi({"equity": "10002"}, [{"symbol": "BRK.B", "qty": "-5", "market_value": "-50"}], storia, diario,
                    {"giorno": "2026-11-09", "ordini": [{"inviato": "2026-11-09T09:45:30-05:00"}]}, 1_794_000_000.0)
     s = d["strategie"][pl.ID]
     assert s["pesi"] == {"BRK_B": pytest.approx(-0.005, abs=1e-4)} and s["vendute"] == 1 and s["comprate"] == 0
-    assert s["giorni"] == {"2026-11-09": 100020}                      # prima del primo giorno della misura non si mostra
+    assert s["giorni"] == {"2026-11-09": 10002}                       # prima del primo giorno della misura non si mostra
     assert s["rendimento"] == pytest.approx(0.0002) and s["tipo"] == "demo"
     assert s["operazioni"]["2026-11-09"][0]["guadagno"] == pytest.approx(20)
     assert s["ultimo_ribilancio"]["entrate"] == 1 and d["allarmi"] is None
@@ -121,11 +122,13 @@ def test_cosa_fare_a_ogni_ora():
     assert f(t("11:00"), None, False, False, False).startswith("niente: oggi la borsa è chiusa")
 
 
-def test_conto_condiviso_divide_il_guadagno_fra_le_due_strategie():
+def test_conto_condiviso_divide_il_guadagno_fra_le_due_strategie(monkeypatch):
     from stock.avanti import conto
     diario = pd.DataFrame({"giorno": ["2026-11-12", "2026-11-13", "2026-11-13"], "guadagno": [500.0, 100.0, -40.0]})
     pos = [{"symbol": "SPY", "unrealized_pl": "300"}, {"symbol": "AAPL", "unrealized_pl": "-25"}]
-    assert conto.valori(100_500.0, pos, diario, None) == (100_500.0, None)         # prima della partenza: tutto della prima candela
+    # prima della partenza: il capitale virtuale fisso della prima candela, mai il valore del conto (ripartenza del 7 dicembre 2026)
+    assert conto.valori(30_000.0, pos, diario, None) == (conto.CAPITALE_CANDELA, None) == (10_000.0, None)
+    monkeypatch.setattr(conto, "CAPITALE_MISCELA", 100_000.0)      # il resto del controllo è scritto con i 100'000 di prima
     stato = {"dal": "2026-11-12", "conto_alla_partenza": 100_500.0, "candela_alla_partenza": 100_500.0}
     candela, miscela = conto.valori(100_835.0, pos, diario, stato)
     assert candela == pytest.approx(100_500 + 60 - 25)                              # il 12 è già nella fotografia
@@ -216,3 +219,20 @@ def test_il_controllo_finale_aspetta_le_chiusure_gia_partite(monkeypatch):
     monkeypatch.setattr(av, "_posizioni_candela", lambda: [{"symbol": "INTC"}])
     orologio["t"] = 0.0
     assert av._aspetta_chiusure() == ["INTC"] and orologio["t"] >= 60  # ancora aperta dopo un minuto: allarme
+
+
+def test_il_valore_virtuale_si_controlla_prima_degli_ordini():
+    """Revisione della ripartenza del 6 dicembre 2026 (AZ9): un valore virtuale rovinato non diventa mai un ordine."""
+    from stock.avanti import conto
+    from stock.avanti import miscela as mi
+    assert conto.CAPITALE_STRATEGIA == conto.CAPITALE_MISCELA == conto.CAPITALE_GAMMA == conto.CAPITALE_CANDELA == 10_000.0
+    assert conto.controlla_capitale(9_500.0, "prova") == 9_500.0
+    assert conto.controlla_capitale("29999.5", "prova") == pytest.approx(29_999.5)
+    for rotto in (None, "x", float("nan"), 0.0, -58_396.0, 30_001.0, float("inf")):
+        with pytest.raises(ValueError, match="niente ordini"):
+            conto.controlla_capitale(rotto, "prova")
+    # mai una vendita allo scoperto della miscela, anche con un valore negativo passato a mano
+    d = mi.ordini(-10_000.0, {"SPY": 0.3, "QQQ": 0.3}, {"SPY": 600.0, "QQQ": 500.0}, {})
+    assert d == {}
+    d = mi.ordini(-10_000.0, {"SPY": 0.3, "QQQ": 0.3}, {"SPY": 600.0, "QQQ": 500.0}, {"SPY": 5, "QQQ": 4})
+    assert d == {"SPY": -5, "QQQ": -4}                          # si chiude e basta, niente sotto zero
