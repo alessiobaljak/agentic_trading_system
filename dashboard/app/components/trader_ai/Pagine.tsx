@@ -39,7 +39,7 @@ export function StatoTrader() {
           : st?.tetto_dalle ? `Tetto di spesa del giorno finito alle ${ora(st.tetto_dalle)}: niente chiamate fino a mezzanotte UTC.`
             : 'Conto simulato: niente soldi veri, nessun ordine a Binance.'} />
       <p className="cr-sotto ta-fonte">
-        Stato e decisioni: li salva la macchina ogni 10 minuti; il prezzo e il risultato aperto sono di adesso, da Binance.
+        Stato e decisioni: li salva la macchina una volta l&apos;ora; il prezzo e il risultato aperto sono di adesso, da Binance.
       </p>
     </>
   );
