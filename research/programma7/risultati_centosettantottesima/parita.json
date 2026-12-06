@@ -1,0 +1,167 @@
+{
+ "commit": "5b3faefc",
+ "soglia_settimana": 1e-09,
+ "confronti": {
+  "F5_200_con_stop": {
+   "file": "programma7/risultati_centosettantaquattresima/settimane_F5.csv.gz",
+   "settimane": 300,
+   "attese": 300,
+   "differenza_massima": 2.3245294578089215e-16,
+   "oltre_soglia": 0,
+   "prime": []
+  },
+  "F5_200_senza_stop": {
+   "file": "programma7/risultati_centosettantaquattresima/settimane_F5_senza_stop.csv.gz",
+   "settimane": 300,
+   "attese": 300,
+   "differenza_massima": 2.3245294578089215e-16,
+   "oltre_soglia": 0,
+   "prime": []
+  },
+  "F5_300_con_stop": {
+   "file": "programma7/risultati_centosettantaquattresima/settimane_A.csv.gz",
+   "settimane": 300,
+   "attese": 300,
+   "differenza_massima": 2.498001805406602e-16,
+   "oltre_soglia": 0,
+   "prime": []
+  },
+  "F5_300_senza_stop": {
+   "file": "programma7/risultati_centosettantaquattresima/settimane_A_senza_stop.csv.gz",
+   "settimane": 300,
+   "attese": 300,
+   "differenza_massima": 2.7755575615628914e-16,
+   "oltre_soglia": 0,
+   "prime": []
+  },
+  "F5_400_con_stop": {
+   "file": "programma7/risultati_centosettantaquattresima/settimane_B.csv.gz",
+   "settimane": 300,
+   "attese": 300,
+   "differenza_massima": 2.220446049250313e-16,
+   "oltre_soglia": 0,
+   "prime": []
+  },
+  "F5_400_senza_stop": {
+   "file": "programma7/risultati_centosettantaquattresima/settimane_B_senza_stop.csv.gz",
+   "settimane": 300,
+   "attese": 300,
+   "differenza_massima": 2.498001805406602e-16,
+   "oltre_soglia": 0,
+   "prime": []
+  },
+  "G1_200_con_stop": {
+   "file": "programma7/risultati_capitale_finale/settimane_G1_G1_con_stop.csv.gz",
+   "settimane": 308,
+   "attese": 308,
+   "differenza_massima": 9.974659986866641e-17,
+   "oltre_soglia": 0,
+   "prime": []
+  },
+  "G1_200_senza_stop": {
+   "file": "programma7/risultati_capitale_finale/settimane_G1_G1_senza_stop.csv.gz",
+   "settimane": 308,
+   "attese": 308,
+   "differenza_massima": 9.974659986866641e-17,
+   "oltre_soglia": 0,
+   "prime": []
+  },
+  "G1_300_con_stop": {
+   "file": "programma7/risultati_capitale_finale/settimane_G1_A_con_stop.csv.gz",
+   "settimane": 308,
+   "attese": 308,
+   "differenza_massima": 3.122502256758253e-16,
+   "oltre_soglia": 0,
+   "prime": []
+  },
+  "G1_300_senza_stop": {
+   "file": "programma7/risultati_capitale_finale/settimane_G1_A_senza_stop.csv.gz",
+   "settimane": 308,
+   "attese": 308,
+   "differenza_massima": 4.85722573273506e-16,
+   "oltre_soglia": 0,
+   "prime": []
+  },
+  "G1_400_con_stop": {
+   "file": "programma7/risultati_capitale_finale/settimane_G1_B_con_stop.csv.gz",
+   "settimane": 308,
+   "attese": 308,
+   "differenza_massima": 9.71445146547012e-17,
+   "oltre_soglia": 0,
+   "prime": []
+  },
+  "G1_400_senza_stop": {
+   "file": "programma7/risultati_capitale_finale/settimane_G1_B_senza_stop.csv.gz",
+   "settimane": 308,
+   "attese": 308,
+   "differenza_massima": 9.71445146547012e-17,
+   "oltre_soglia": 0,
+   "prime": []
+  }
+ },
+ "capitale_al_centesimo": {
+  "G1_200%_con_stop": {
+   "mio": "20.405,32",
+   "capitale_finale_csv": "20.405,32",
+   "uguale": true
+  },
+  "G1_200%_senza_stop": {
+   "mio": "20.405,32",
+   "capitale_finale_csv": "20.405,32",
+   "uguale": true
+  },
+  "G1_300%_con_stop": {
+   "mio": "77.766,31",
+   "capitale_finale_csv": "77.766,31",
+   "uguale": true
+  },
+  "G1_300%_senza_stop": {
+   "mio": "77.691,73",
+   "capitale_finale_csv": "77.691,73",
+   "uguale": true
+  },
+  "G1_400%_con_stop": {
+   "mio": "282.152,71",
+   "capitale_finale_csv": "282.152,71",
+   "uguale": true
+  },
+  "G1_400%_senza_stop": {
+   "mio": "264.040,74",
+   "capitale_finale_csv": "264.040,74",
+   "uguale": true
+  },
+  "F5_200%_con_stop": {
+   "mio": "27.304,64",
+   "capitale_finale_csv": "27.304,64",
+   "uguale": true
+  },
+  "F5_200%_senza_stop": {
+   "mio": "27.304,64",
+   "capitale_finale_csv": "27.304,64",
+   "uguale": true
+  },
+  "F5_300%_con_stop": {
+   "mio": "90.897,10",
+   "capitale_finale_csv": "90.897,10",
+   "uguale": true
+  },
+  "F5_300%_senza_stop": {
+   "mio": "117.228,48",
+   "capitale_finale_csv": "117.228,48",
+   "uguale": true
+  },
+  "F5_400%_con_stop": {
+   "mio": "226.359,00",
+   "capitale_finale_csv": "226.359,00",
+   "uguale": true
+  },
+  "F5_400%_senza_stop": {
+   "mio": "441.381,88",
+   "capitale_finale_csv": "441.381,88",
+   "uguale": true
+  }
+ },
+ "capitale_al_centesimo_tutti_uguali": true,
+ "valido": true,
+ "nota": "G1: riferimento = serie nuova di capitale_finale.py (dopo le correzioni del 27 novembre, decisione 3cb55367); la serie della 158 e' anteriore (57-58 settimane diverse dal 27 febbraio 2023, vedi RISULTATI_CAPITALE_FINALE.md). F5: file della 174."
+}

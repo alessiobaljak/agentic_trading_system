@@ -364,6 +364,10 @@ def serie_programma7() -> dict:
             f = p7 / cartella / f"settimane_{v}.csv.gz"
             if f.exists():
                 out[f"{n} {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("G1_A", "G1_B", "F5_A", "F5_B"):                          # 178: G1 e F5 con l'esposizione che cambia (6 dicembre)
+        f = p7 / "risultati_centosettantottesima" / f"settimane_{v}.csv.gz"
+        if f.exists():
+            out[f"178 {v}"] = pd.read_csv(f, index_col=0)["netto"]
     for v in ("A", "B"):                                               # 173: G1 con la volatilità a bersaglio (5 dicembre), dai giorni
         f = p7 / "risultati_g1_vol_bersaglio" / f"giorni_{v}.csv.gz"
         if f.exists():

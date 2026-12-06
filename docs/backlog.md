@@ -973,6 +973,10 @@ scrivono con e senza le serie a incasso quasi fisso.
   «Get Income History»): senza date restituisce gli ultimi 7 giorni, ma con startTime ed endTime **non c'è un limite all'intervallo**; lo
   storico copre **solo gli ultimi tre mesi**; al massimo 1.000 righe per risposta, peso 30. Quindi una macchina ferma pochi giorni non
   blocca la lettura dei redditi; il limite vero di C312 resta un errore di rete che dura (e una macchina ferma oltre tre mesi).
+* **Ricerca, 6 dicembre (prova 178)**: nel codice della prova 158 (`novantaseiesima.py`) e in `capitale_finale.py` il G1 con lo stop riparte
+  di **venerdì** e non del lunedì scritto nelle regole (si conta l'indice del giorno, non la data): ripartenze 2024-01-12, 2024-01-19 e
+  2026-08-14. Tocca solo i 3 stop di G1 a 300-400% e i numeri dati al proprietario il 6 dicembre; non corretto, riprodotto nella 178 per la
+  parità. Da correggere se si rifanno le serie di G1 con lo stop. (Il bot non c'entra: lo stop del demo e del conto vero ha la sua regola.)
 ### P37. Dall'audit del sistema del 26 novembre: le cose trovate e non fatte subito — trovata il 26-27 novembre 2026 (`audits/reports/2026-11-26-AUDIT_SISTEMA.md`)
 * **Per il proprietario (cambiano l'esame, decide lui)**: (a) la dispersione V dell'asticella toglie solo le prove perdenti (t sotto −3)
   e tiene le vincenti: ogni strategia buona trovata alza l'asticella di tutte; con la regola simmetrica la soglia delle prove nuove su 300
