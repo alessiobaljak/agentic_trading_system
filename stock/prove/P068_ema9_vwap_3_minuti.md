@@ -87,3 +87,15 @@ quante alla chiusura del giorno.
 dell'indice, la famiglia della prova 2, che il periodo chiuso l'ha già usato (decisione del proprietario del 24 ottobre: il periodo chiuso
 si riusa per famiglie diverse, «non per altre regole in giornata che seguono il movimento dell'indice»); e le barre al minuto prima del
 2016 non ci sono. La conferma verrebbe solo dai giorni in avanti (sul demo, con l'ok del proprietario) e dalle opzioni vere dal 2024.
+
+## Ambiguità chiuse il 6 dicembre 2026, prima del calcolo (dalla revisione del programma)
+
+* **Il conto** è in dollari, con le **frazioni di azione** (ogni ingresso usa il 98% del valore della parte in quel momento): è un conto di
+  ricerca, la direzione è quello che si misura.
+* **Le 10 azioni** decidono dal 2 maggio 2016 (l'elenco delle 10 di allora parte da maggio 2016); gli indici dal 1° febbraio 2016.
+* **Lo scarto di IWM e DIA** si misura come le prove 1-23 (primo giorno di ogni trimestre, finestre di 5 minuti alle 10:00, 12:30 e
+  15:30, la mediana, metà per lato); sotto 20 fotografie, 1 punto base.
+* **Il minuto dopo** è il primo minuto con la barra; se nella seduta non c'è, niente ingresso e l'uscita va all'asta di chiusura.
+* **Un incrocio** è stretto (l'EMA sopra o sotto il VWAP, non uguale); una candela con il volume del giorno fino a lì zero non fa incroci.
+* **Variante B**: il ritorno si cerca dalla candela dopo l'incrocio, solo nello stesso giorno; un incrocio nuovo azzera l'attesa.
+* Le altre scelte sono scritte nel programma (`p068.py`, AMBIGUITA) e nei risultati.
