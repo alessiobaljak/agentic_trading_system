@@ -969,6 +969,10 @@ scrivono con e senza le serie a incasso quasi fisso.
   6 dicembre, la copia dei filtri del conto vero riletta (identica, 522 su 522; APPROVE, `reviews/reports/2026-12-06-filtri-veri-riletti.md`):
   Bassi C318 (la fonte contiene anche la data vecchia: se la costante tornasse al 6 novembre test_16 passerebbe, la ferma solo la guardia)
   e C319 (la costante dice 6 dicembre, il listino è del 5; il listino scaricato non è salvato nel repository). Entra con il prossimo riavvio.
+  6 dicembre, domanda aperta del quinto giro su C312 chiusa con la documentazione ufficiale di Binance (GET /fapi/v1/income, pagina
+  «Get Income History»): senza date restituisce gli ultimi 7 giorni, ma con startTime ed endTime **non c'è un limite all'intervallo**; lo
+  storico copre **solo gli ultimi tre mesi**; al massimo 1.000 righe per risposta, peso 30. Quindi una macchina ferma pochi giorni non
+  blocca la lettura dei redditi; il limite vero di C312 resta un errore di rete che dura (e una macchina ferma oltre tre mesi).
 ### P37. Dall'audit del sistema del 26 novembre: le cose trovate e non fatte subito — trovata il 26-27 novembre 2026 (`audits/reports/2026-11-26-AUDIT_SISTEMA.md`)
 * **Per il proprietario (cambiano l'esame, decide lui)**: (a) la dispersione V dell'asticella toglie solo le prove perdenti (t sotto −3)
   e tiene le vincenti: ogni strategia buona trovata alza l'asticella di tutte; con la regola simmetrica la soglia delle prove nuove su 300
