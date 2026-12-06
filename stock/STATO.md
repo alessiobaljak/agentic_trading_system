@@ -523,6 +523,19 @@ Fonti: [IB1] https://ibkrcampus.com/campus/ibkr-api-page/cpapi-v1/ ; [IB2] https
   i costi lo affondano (Sharpe da −0,56 a −6,72). È la sesta regola in giornata che muore così (prove 1, 2, 17, 23, 35). Per le crypto
   (area della loro sessione) le commissioni di Binance sono più alte (0,05% a ordine), quindi ci si aspetta di peggio.
 
+## I giorni nuovi dal 1° ottobre e il demo contro le sue regole (6 dicembre 2026, misura 75)
+
+* **Il demo fa quello che dicono le regole** (`prove/M075_risultati.md`): 18 sere della miscela dall'11 novembre al 4 dicembre, **zero
+  differenze** oltre la tolleranza; le quote della calma quando il demo le cambia sono identiche a quelle della ricerca (0,5065 e 0,3342
+  il 27 novembre), l'ampiezza uguale (60,6% contro 60,6% il 30 novembre), nessuna sera mancante. Il valore del demo dalla prima sera
+  −2,57% contro −2,47% della miscela a tavolino. La misura in avanti del demo è quindi la misura delle regole.
+* **Le sei parti si comportano come il passato**: dal 1° ottobre al 4 dicembre (46 sedute) **nessuna serie segnalata**. Ma la miscela
+  ha perso quanto lo SPY (−4,56% contro −4,53%): il calo è arrivato con il mercato calmo, quando la calma e l'ampiezza tenevano molto
+  investito (il sospetto scritto della prova 15). Il QQQ ha avuto una delle finestre peggiori del 2016-2024 (−11,5%, percentile 4,6); la
+  calma sul QQQ −9,4% (differenza con lo SPY al percentile 7, vicino alla soglia del 5).
+* **Si rifà ogni lunedì** prima dell'apertura (routine della ricerca, punto 0b), sulla finestra che cresce; dal 7 dicembre il confronto
+  legge anche il diario nuovo (leva 1,5).
+
 ## Cosa non è fatto, e perché
 
 * ~~I prezzi del periodo chiuso (dal 2025) non sono stati scaricati~~ (superato: il periodo chiuso è stato aperto 8 volte, per
