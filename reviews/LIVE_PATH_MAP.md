@@ -88,7 +88,7 @@ Il bot usa l'Admin SDK: le regole non lo limitano.
 
 **Costanti** (`:71-99`, fissate da `tests/test_demo_binance.py:1520`): `LEVA = 5` (`:73`), `STOP_CONTO = 0.35` (`:80`), `PAVIMENTO_RIPARTI =
 0.65` (`:95`), `SOMMA_PESI_MASSIMA = 2.5`, `PESO_MASSIMO_MONETA = 0.60` (`:84-85`), `ETA_MASSIMA_DECISIONE_S = 26 h` (`:86`),
-`CAPITALE_MASSIMO = 10.000` (`:92`), filtri del conto vero del `2026-11-06` con allarme dopo 30 giorni (`:93-94`), 429/418 con 3
+`CAPITALE_MASSIMO = 10.000` (`:92`), filtri del conto vero del `2026-12-06` (riletti identici, 6 dic) con allarme dopo 30 giorni (`:127-128`), 429/418 con 3
 ritentativi 1-2-4 s (`:87-91`), tetto di 600 s per il 429, il 418 rispettato per intero (`:97`), chiusure in 20 pezzi al massimo (`:99`),
 `OGNI_CONTROLLO_STOP_S = 60`, `ATTESA_DOPO_ERRORE_S = 1800` (`:76-77`).
 

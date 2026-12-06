@@ -1137,7 +1137,8 @@ def test_16_filtri_del_conto_vero_piu_vecchi_di_30_giorni(tmp_path, monkeypatch)
     """Problema 16: i filtri del conto vero restano una copia fissa, ma con la data scritta nel codice; oltre 30 giorni, allarme."""
     monkeypatch.setattr(dm, "filtri_veri", lambda: {})
     monkeypatch.setattr(dm, "ATTESA_DOPO_CHIUSURA_S", 0.0)
-    giorno = 20797                                     # 10 dicembre 2026: 34 giorni dopo la copia del 6 novembre
+    import calendar, time as _t
+    giorno = calendar.timegm(_t.strptime(dm.DATA_FILTRI_VERI, "%Y-%m-%d")) // 86400 + 34   # 34 giorni dopo la data della copia
     finto = _Demo()
     d, fb = _demo_semplice(tmp_path, finto, giorno=giorno)
     (tmp_path / "capitale").write_text("280")
@@ -1560,7 +1561,7 @@ def test_decisione_4_i_limiti_del_demo_sono_fissi():
     proprietario). Questo test li fissa: cambiarne uno deve essere una scelta, non un incidente."""
     assert (dm.LEVA, dm.STOP_CONTO, dm.PAVIMENTO_RIPARTI) == (5, 0.35, 0.65)
     assert (dm.SOMMA_PESI_MASSIMA, dm.PESO_MASSIMO_MONETA, dm.ETA_MASSIMA_DECISIONE_S) == (2.5, 0.60, 26 * 3600)
-    assert (dm.CAPITALE_MASSIMO, dm.DATA_FILTRI_VERI, dm.ETA_MASSIMA_FILTRI_GIORNI) == (10_000.0, "2026-11-06", 30)
+    assert (dm.CAPITALE_MASSIMO, dm.DATA_FILTRI_VERI, dm.ETA_MASSIMA_FILTRI_GIORNI) == (10_000.0, "2026-12-06", 30)
     assert (dm.RITENTATIVI_LIMITE, dm.ATTESE_LIMITE_S, dm.ATTESA_LIMITE_MAX_S) == (3, (1.0, 2.0, 4.0), 10.0)
     assert (dm.ATTESA_DOPO_LIMITE_S, dm.ATTESA_LIMITE_TETTO_S, dm.PEZZI_MASSIMI) == (120.0, 600.0, 20)
     assert dm.ATTESA_418_SENZA_RETRY_S == 600.0

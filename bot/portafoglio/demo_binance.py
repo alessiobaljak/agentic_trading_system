@@ -124,7 +124,7 @@ ATTESA_LIMITE_MAX_S = 10.0             # un Retry-After più lungo non si aspett
 ATTESA_DOPO_LIMITE_S = 120.0           # 429 senza Retry-After: dopo i ritentativi nessuna richiesta per 2 minuti
 ATTESA_418_SENZA_RETRY_S = 600.0       # 418 (indirizzo bloccato) senza Retry-After: 10 minuti senza richieste, con allarme
 CAPITALE_MASSIMO = 10_000.0            # problema 16: un capitale sopra 10.000 USDT nel file non si usa
-DATA_FILTRI_VERI = "2026-11-06"        # problema 16: la data della copia dei filtri del conto vero (filtri_conto_vero.json)
+DATA_FILTRI_VERI = "2026-12-06"        # problema 16: la data della copia dei filtri del conto vero (filtri_conto_vero.json); riletta il 6 dic, identica
 ETA_MASSIMA_FILTRI_GIORNI = 30         # oltre, allarme: la copia va riscaricata dal conto vero
 PAVIMENTO_RIPARTI = 0.65               # problema 23: sotto il 65% del capitale di partenza della fase, «riparti» non riaccende;
                                        # e lo stop sul conto scatta anche lì (revisione dell'8 novembre 2026, decisione 2)

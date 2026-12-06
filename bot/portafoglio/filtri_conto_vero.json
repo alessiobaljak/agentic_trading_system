@@ -2611,5 +2611,5 @@
 "valore_minimo": 5.0
 }
 },
-"fonte": "Binance, /fapi/v1/exchangeInfo del conto vero (www.binance.com), 6 novembre 2026 alle 06:00 UTC circa; copia di research/programma7/risultati_ottantaseiesima/filtri_binance_2026-11-06.json. Dati pubblici, senza chiavi."
+"fonte": "Binance, /fapi/v1/exchangeInfo del conto vero (www.binance.com), riletto il 6 dicembre 2026 (ora del listino 5 dicembre 02:54 UTC): 522 perpetui in USDT in negoziazione, tutti identici alla copia del 6 novembre (nessuna moneta nuova, nessuna sparita, nessun filtro cambiato). Dati pubblici, senza chiavi. Prima: Binance, /fapi/v1/exchangeInfo del conto vero (www.binance.com), 6 novembre 2026 alle 06:00 UTC circa; copia di research/programma7/risultati_ottantaseiesima/filtri_binance_2026-11-06.json. Dati pubblici, senza chiavi."
 }
