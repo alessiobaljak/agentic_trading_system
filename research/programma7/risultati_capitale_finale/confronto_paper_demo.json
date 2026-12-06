@@ -1,0 +1,32 @@
+[
+ {
+  "nome": "paper G1 del bot",
+  "reale": 0.12524400000000013,
+  "ricerca": 0.0711563803414983,
+  "diff": 0.05408761965850184,
+  "inizio": "24 ottobre 2026",
+  "fine_reale": "5 dicembre 2026",
+  "inizio_ricerca": "2026-10-24",
+  "fine_ricerca": "2026-11-29"
+ },
+ {
+  "nome": "G1 sul demo (conto ridotto a 1.000)",
+  "reale": 0.07479999999999998,
+  "ricerca": 0.0437883672746775,
+  "diff": 0.03101163272532248,
+  "inizio": "9 novembre 2026",
+  "fine_reale": "5 dicembre 2026",
+  "inizio_ricerca": "2026-11-09",
+  "fine_ricerca": "2026-11-29"
+ },
+ {
+  "nome": "paper F5 del bot",
+  "reale": 0.19409300000000007,
+  "ricerca": 0.17405268156013798,
+  "diff": 0.020040318439862093,
+  "inizio": "26 ottobre 2026",
+  "fine_reale": "5 dicembre 2026",
+  "inizio_ricerca": "2026-10-26",
+  "fine_ricerca": "2026-11-29"
+ }
+]

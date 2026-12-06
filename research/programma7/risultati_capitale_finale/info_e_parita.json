@@ -1,0 +1,141 @@
+{
+ "commit": "86513191",
+ "ultimo_lunedi_settimane_complete": "2026-11-23",
+ "ultimo_giorno_incluso": "2026-11-29",
+ "ultimo_giorno_del_pannello": "2026-12-03",
+ "inizio": "2021-01-04",
+ "giorni_con_funding_stimato_nel_pannello": [
+  "2021-05-11",
+  "2024-01-31"
+ ],
+ "numero_giorni_con_funding_stimato": 598,
+ "G1_G1_liquidazioni_1pc_con_stop": 0,
+ "G1_G1_giorni_fuori": 0,
+ "G1_A_liquidazioni_1pc_con_stop": 0,
+ "G1_A_giorni_fuori": 2,
+ "G1_B_liquidazioni_1pc_con_stop": 0,
+ "G1_B_giorni_fuori": 11,
+ "F5_F5_liquidazioni_1pc_con_stop": 0,
+ "F5_F5_settimane_fuori": 0,
+ "F5_A_liquidazioni_1pc_con_stop": 0,
+ "F5_A_settimane_fuori": 1,
+ "F5_B_liquidazioni_1pc_con_stop": 0,
+ "F5_B_settimane_fuori": 0,
+ "parita": {
+  "soglia": 1e-12,
+  "confronti": {
+   "G1_G1_con_stop": {
+    "settimane_committate": 300,
+    "settimane_confrontate": 300,
+    "ultimo_lunedi_confrontato": "2026-09-28",
+    "differenza_massima": 0.01697740143113509,
+    "settimane_oltre_soglia": 57,
+    "prime_diverse": [
+     [
+      "2023-02-27",
+      0.0007995513046755373
+     ],
+     [
+      "2023-03-06",
+      0.0010421448796125582
+     ],
+     [
+      "2023-03-13",
+      0.0025450321774396095
+     ]
+    ]
+   },
+   "G1_A_con_stop": {
+    "settimane_committate": 300,
+    "settimane_confrontate": 300,
+    "ultimo_lunedi_confrontato": "2026-09-28",
+    "differenza_massima": 0.0244242407692922,
+    "settimane_oltre_soglia": 57,
+    "prime_diverse": [
+     [
+      "2023-02-27",
+      0.0012220808321865562
+     ],
+     [
+      "2023-03-06",
+      0.0016062694335348404
+     ],
+     [
+      "2023-03-13",
+      0.0038155353194545528
+     ]
+    ]
+   },
+   "G1_B_con_stop": {
+    "settimane_committate": 300,
+    "settimane_confrontate": 300,
+    "ultimo_lunedi_confrontato": "2026-09-28",
+    "differenza_massima": 0.03121926997154731,
+    "settimane_oltre_soglia": 58,
+    "prime_diverse": [
+     [
+      "2023-02-27",
+      0.0016596006046241396
+     ],
+     [
+      "2023-03-06",
+      0.0022006582076830317
+     ],
+     [
+      "2023-03-13",
+      0.005084291101910184
+     ]
+    ]
+   },
+   "F5_F5_con_stop": {
+    "settimane_committate": 300,
+    "settimane_confrontate": 300,
+    "ultimo_lunedi_confrontato": "2026-09-28",
+    "differenza_massima": 9.71445146547012e-17,
+    "settimane_oltre_soglia": 0,
+    "prime_diverse": []
+   },
+   "F5_F5_senza_stop": {
+    "settimane_committate": 300,
+    "settimane_confrontate": 300,
+    "ultimo_lunedi_confrontato": "2026-09-28",
+    "differenza_massima": 9.71445146547012e-17,
+    "settimane_oltre_soglia": 0,
+    "prime_diverse": []
+   },
+   "F5_A_con_stop": {
+    "settimane_committate": 300,
+    "settimane_confrontate": 300,
+    "ultimo_lunedi_confrontato": "2026-09-28",
+    "differenza_massima": 9.80118763926896e-17,
+    "settimane_oltre_soglia": 0,
+    "prime_diverse": []
+   },
+   "F5_A_senza_stop": {
+    "settimane_committate": 300,
+    "settimane_confrontate": 300,
+    "ultimo_lunedi_confrontato": "2026-09-28",
+    "differenza_massima": 9.80118763926896e-17,
+    "settimane_oltre_soglia": 0,
+    "prime_diverse": []
+   },
+   "F5_B_con_stop": {
+    "settimane_committate": 300,
+    "settimane_confrontate": 300,
+    "ultimo_lunedi_confrontato": "2026-09-28",
+    "differenza_massima": 9.71445146547012e-17,
+    "settimane_oltre_soglia": 0,
+    "prime_diverse": []
+   },
+   "F5_B_senza_stop": {
+    "settimane_committate": 300,
+    "settimane_confrontate": 300,
+    "ultimo_lunedi_confrontato": "2026-09-28",
+    "differenza_massima": 9.71445146547012e-17,
+    "settimane_oltre_soglia": 0,
+    "prime_diverse": []
+   }
+  },
+  "coincide": false
+ }
+}
