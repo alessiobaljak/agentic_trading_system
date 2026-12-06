@@ -27,3 +27,13 @@ demo, e fai i conti al centesimo». Non è una prova nuova: sono le stesse regol
 
 ## Vincoli
 Commissioni e scarti in vigore (CLAUDE.md); nessun dato inventato; `research/data/` solo con gli script; a schermo al massimo 20 righe.
+
+## Correzione del 6 dicembre (dopo la verifica, prima delle tabelle)
+La parità di G1 con `risultati_novantaseiesima` (15 novembre) non regge: 57-58 settimane su 300 diverse dal 27 febbraio 2023 (al
+massimo 1,7e-2 a 200%). Quella serie è anteriore alle correzioni del motore e del pannello del 27 novembre (732047e8: contratti che non
+sono monete fuori dal pannello, simboli rilanciati divisi, funding vero); la parità di F5 contro le tabelle di ottobre falliva dallo stesso
+lunedì per la stessa ragione, mentre contro i file della 174 (dopo il 27 novembre) coincide entro 1e-16. Decisione della sessione
+principale: **per G1 la serie di riferimento è quella nuova, rifatta con lo stesso codice della 158 sui dati di oggi**; nel rapporto si
+scrivono accanto le differenze con la 158 (settimane diverse, la prima, la più grande, e il capitale finale al 4 ottobre con le due serie).
+**Fine**: l'ultima settimana intera è quella da lunedì 23 a domenica 29 novembre 2026 (le liste delle 100 monete esistono solo per le
+settimane intere): G1 e F5 finiscono il 29 novembre 2026 compreso; i giorni dopo restano solo nel confronto con paper e demo.
