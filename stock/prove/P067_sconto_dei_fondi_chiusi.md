@@ -101,3 +101,18 @@ lo z, stessa tenuta e pesi); l'anno per anno, il 2020 e il 2022 a parte; il pres
 
 **Se passa uno dei due esami:** revisore separato, poi il periodo chiuso (dal 2 gennaio 2025 al 30 settembre 2026) una volta: la
 famiglia «prezzo contro valore netto dei fondi chiusi» non l'ha mai usato.
+
+## Ambiguità chiuse il 6 dicembre 2026, prima del calcolo (dalla revisione del programma)
+
+* **Il valore netto «fermo»** si legge alla lettera: cambia in una seduta se è diverso da quello della seduta prima (il Nasdaq lo dà al
+  centesimo). Un fondo che si muove poco (prestiti, obbligazioni brevi) può risultare fermo ed essere escluso: si resta alla regola
+  scritta (lo sconto di un fondo il cui valore netto si muove meno di mezzo centesimo al giorno è soprattutto arrotondamento), e i
+  risultati elencano i fondi fuori **solo** per questo filtro, con quanti mesi.
+* **Il riempimento fino a 20** prende gli ammessi **non ancora scelti** (anche quelli già in mano ma fuori dal 40% più basso), in ordine
+  di z: un fondo in mano non si vende per comprarne uno con lo z più alto. Con meno di 20 ammessi, solo il 40% più basso (si dice quante
+  decisioni hanno meno di 20 fondi).
+* **I comunali**: «Muni» conta anche attaccato a una maiuscola (MuniHoldings, MuniYield: 9 fondi BlackRock, elencati nei risultati) e
+  «Municip» esclude anche i «Taxable Municipal»: la regola scritta, senza eccezioni.
+* **Da leggere** (non cambia niente): i fondi con uno sconto oltre il 40% o un salto dello sconto oltre 0,15 in un giorno (un simbolo
+  del valore netto che non è di quel fondo li farebbe vedere).
+* Le altre scelte del programma sono scritte in `p067.py` (AMBIGUITA) e nei risultati.
