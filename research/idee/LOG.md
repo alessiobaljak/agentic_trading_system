@@ -267,3 +267,17 @@ file delle prove; la riga nel registro la scrive la sessione principale.
   risposta, solo le ultime 10.000 per conto, gratis). Sopravvissuti: regola ricavata da settembre 2026, provata su Binance 2021-agosto 2026 (nessun giorno
   in comune), con metà dei conti tenuta nascosta (cancello: AUC nascosta sopra 0,55) e costruzione neutra (comprato il quinto alto, venduto il basso) contro il «vendere e basta».
   Già fatto e non ripetuto: trader 1, 2, 3 (prove 75, 76, 77, 104, 136), copia 132, contrario 135, giudice 152, 175.
+
+- 6 dicembre 2026 (giro delle 08:17; piste: fatti in avanti, dati mai usati, regole trovate in automatico): **una prova con regole scritte: PE**
+  (`research/programma7/CENTOSETTANTASETTESIMA.md`, proposta idea 174, prova 177). Dato mai usato: Polymarket (mercati mensili «che prezzo toccherà
+  Bitcoin/Ether/Solana/XRP», dal 2024, prezzi gratuiti verificati accessibili); segnale = da che parte pende la folla (probabilità di toccare +10% contro −10%), verso contrario fissato
+  (Snowberg-Wolfers 2010, Kumar 2009, Bali-Cakici-Whitelaw 2011). Probabilità circa 3% (circa 100 settimane).
+  Controllate e **non fatte** (con il perché):
+  (a) vecchi bitcoin che si risvegliano (paura dei computer quantistici): nessun dato gratuito con l'età delle monete (Coin Metrics gratuito: solo indirizzi, flussi verso le borse e MVRV su BTC ed ETH;
+      i flussi verso le borse sono già le idee 89 e 162; il MVRV è un indicatore di tempo su una moneta sola);
+  (b) il crollo del Bitcoin come evento (e la copia dei trader solo direzione, prova 175): cadere dopo -X% è già momento/inversione (prove 67, 85) e freni (173);
+  (c) ricerca automatica di regole sul pannello con dati nascosti: è M1-M7, K2 e la 162 (provati con alberi su ~70 ingredienti); un'altra ricerca con le stesse colonne ripete;
+  (d) rete di anticipi e ritardi fra monete trovata dal computer (Chinco, Clark-Joseph e Ye, JF 2019): vantaggio per operazione sotto il costo di un giro (0,14%), non regge dopo i costi;
+  (e) cambi di intervallo del funding come bandiera di folla affollata: è la prova 26 (E4) e il funding stesso già in G1;
+  (f) segnali sulle azioni nel fine settimana (perpetui di Hyperliquid su azioni e petrolio): area `stock/`, non mia.
+  Il tono delle notizie e i fatti gravi restano l'idea 158 (in avanti).
