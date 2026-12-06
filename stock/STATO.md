@@ -515,6 +515,14 @@ Fonti: [IB1] https://ibkrcampus.com/campus/ibkr-api-page/cpapi-v1/ ; [IB2] https
 * **La ricerca sui modelli matematici** (9 idee, 2 tenute dal revisore): le idee sul flusso degli ordini sono cadute tutte (gli studi non
   sostengono la versione che si può fare con dati gratuiti, o i costi la mangiano).
 
+## La strategia del video (6 dicembre 2026, prova 68)
+
+* **L'incrocio della media a 9 con il VWAP su candele da 3 minuti** (la strategia del video «86% prop firm» mandato dal proprietario),
+  provato sulla direzione (il fondo al posto delle opzioni) su quattro indici e sulle 10 azioni più scambiate, 2016-2024: **prima dei
+  costi guadagna zero** (−0,12 / +0,16 punti base a operazione, un terzo delle operazioni in guadagno) e fa da 9 a 28 operazioni al giorno:
+  i costi lo affondano (Sharpe da −0,56 a −6,72). È la sesta regola in giornata che muore così (prove 1, 2, 17, 23, 35). Per le crypto
+  (area della loro sessione) le commissioni di Binance sono più alte (0,05% a ordine), quindi ci si aspetta di peggio.
+
 ## Cosa non è fatto, e perché
 
 * ~~I prezzi del periodo chiuso (dal 2025) non sono stati scaricati~~ (superato: il periodo chiuso è stato aperto 8 volte, per
