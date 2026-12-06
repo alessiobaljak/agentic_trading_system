@@ -523,6 +523,9 @@ Fonti: [IB1] https://ibkrcampus.com/campus/ibkr-api-page/cpapi-v1/ ; [IB2] https
   i costi lo affondano (Sharpe da −0,56 a −6,72). È la sesta regola in giornata che muore così (prove 1, 2, 17, 23, 35). Per le crypto
   (area della loro sessione) le commissioni di Binance sono più alte (0,05% a ordine), quindi ci si aspetta di peggio.
 
+* **Su Morgan Stanley, il titolo del video (prova 68b; 180 nel conto).** Le impostazioni sono quelle di TradingView (media a 9 sulla chiusura, VWAP della seduta; anche il VWAP di serie su (H+L+C)/3). 2016-2024: Sharpe −3,36 e −4,02, bocciata. **Il periodo del video**, aperto solo per MS su decisione del proprietario: −41,4% e −31,2% con 10'000 dollari, contro il +200,1% del video; 819 operazioni contro 174, 26,5% vincenti contro 55,8%, vincita media 28 dollari contro 382. Senza costi quasi zero (−4,6% e −0,3%). **Capito:** i numeri del video non vengono dalle regole che mostra; con 174 operazioni e 382 dollari di vincita media su 10'000 (3,8% a operazione) servono un'altra cadenza, filtri non detti o la leva. Non si cerca la regola che rifà i suoi numeri: sarebbe cercare nel periodo chiuso.
+* **Da tenere a mente (letture della prova 68):** il «t sulla media di ogni giorno» pesa di più i giorni con poche operazioni e può sembrare un vantaggio (8,23 contro 1,46 per operazione): non entra negli esami. Il conto che arriva a zero con i costi doppi in `p068.conto` andava avanti con i rendimenti senza costi; nella 68b si chiude, la prova 68 resta com'è (esito invariato).
+
 ## I giorni nuovi dal 1° ottobre e il demo contro le sue regole (6 dicembre 2026, misura 75)
 
 * **Il demo fa quello che dicono le regole** (`prove/M075_risultati.md`): 18 sere della miscela dall'11 novembre al 4 dicembre, **zero
