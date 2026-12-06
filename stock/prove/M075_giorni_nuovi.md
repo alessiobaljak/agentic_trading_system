@@ -127,3 +127,21 @@ Lo stesso programma si può rifare ogni lunedì, con le stesse regole, sulla fin
 
 Il confronto del demo con le sue regole, dopo la ripartenza del 7 dicembre, legge il diario nuovo (`avanti/miscela_diario.csv`) invece
 dell'archivio, con le stesse tolleranze.
+
+## Ambiguità chiuse il 6 dicembre 2026, prima del calcolo (dall'implementazione del programma)
+
+Tutte scritte nella costante `AMBIGUITA` di `m075.py` e ristampate nei risultati. Le due che pesano di più:
+
+* **La calma nel confronto con il demo.** Il diario scrive la quota **tenuta** dal demo, che cambia solo se la quota nuova si sposta di
+  più del 10% del conto (|nuova − tenuta| × 0,98 > 0,10, `avanti/miscela.py`). Si confronta quindi **sera per sera, partendo dalla quota
+  tenuta dal demo la sera prima**:
+  * dove il demo cambia la quota, la sua quota contro quella della ricerca dello stesso giorno, entro 0,02;
+  * dove il demo non la cambia in una sera di decisione, va bene se la quota della ricerca, allargata di 0,02, resta dentro la soglia;
+  * le altre sere la quota non deve cambiare.
+
+  Non si confronta con il percorso a tavolino dal 1° ottobre: il demo è partito l'11 novembre con le sue quote (deviazione scritta in
+  `avanti/MISCELA.md`), e le differenze sarebbero tutte della partenza, non del codice. La prima sera del diario (11 novembre) è la
+  partenza del demo e si segna come tale.
+* **I diari.** L'archivio fino al 4 dicembre resta sempre, anche dopo la ripartenza; il diario nuovo si aggiunge quando ha righe «sera».
+
+**Il programma non salva serie in `prove/serie/`**: lì finirebbero nel conto delle serie dell'asticella, e una misura non è una prova.
