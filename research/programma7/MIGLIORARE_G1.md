@@ -578,6 +578,11 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
   minimo (6,7% del conto); scarto delle posizioni 6,8%, nessuna moneta oltre il 2%. Il 4 dicembre demo +0,16%, paper +0,22%. **Dal 9
   novembre (27 giorni) demo +8,00%, paper +7,53%**. Equity: demo 1.074,80, G1 nel paper 11.252,44, F5 11.940,93. Registro senza errori.
   Voce 14: un «sì» (HYPE −8,76%, Fidelity deposita la domanda per un fondo quotato).
+* **6 dicembre 2026, 04:30 UTC, voce 8 (ventinovesimo ribilancio a 1.000 USDT)** (`ops/results/0813`): 22 ordini, 0 rifiutati,
+  2 saltati perché non disponibili (PIEVERSE, UAI: −1,99% e −1,98% nel paper); tutti a limite; 36 variazioni sotto il minimo (7,2% del
+  conto); scarto delle posizioni 7,3%, nessuna moneta oltre il 2%. Il 5 dicembre demo +3,53%, paper +2,85%. **Dal 9 novembre (28 giorni)
+  demo +9,89%, paper +8,64%**. Equity: demo 1.093,59, G1 nel paper 11.368,53, F5 12.143,40. Ultimo errore del demo il 25 novembre. Voce
+  14: nessun «sì».
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,
