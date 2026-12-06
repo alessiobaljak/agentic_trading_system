@@ -496,6 +496,12 @@ Fonti: [IB1] https://ibkrcampus.com/campus/ibkr-api-page/cpapi-v1/ ; [IB2] https
   PCEF nelle quote del passato, lo Sharpe con i costi scende da 0,84 a −0,07. Lezione: un «vantaggio» con un'oscillazione piccola e la
   correlazione 0,5 con lo SPY va sempre provato anche con il mercato tolto, prima di crederci. Il guadagno vero starebbe nel vendere i
   fondi a premio, che non si sa se si possono prendere in prestito e a che prezzo.
+* **Il costo del prestito delle azioni** (verifica chiesta dal proprietario, tre cercatori e un revisore): lo storico **non è gratis**
+  (gratis solo gli ultimi 12 mesi; dal 2015 a circa 30 dollari al mese da iBorrowDesk o ChartExchange; Interactive Brokers pubblica solo il
+  file del giorno). Gli studi dicono che il guadagno dei titoli cari da prestare se ne va quasi tutto nella commissione del prestito; l'unica
+  idea costruita sopra (I110) è stata scartata. **Non conviene pagarlo.** Trovato a margine: i volumi venduti allo scoperto di FINRA di ogni
+  giorno esistono anche prima dell'agosto 2018, divisi per sistema (FNSQ, FNYX, FORF, verificati dal 2010): la prova 60 aveva scritto il
+  contrario (il suo esito non cambia, ma una prova futura può usare anni in più).
 * **La ricerca sui modelli matematici** (9 idee, 2 tenute dal revisore): le idee sul flusso degli ordini sono cadute tutte (gli studi non
   sostengono la versione che si può fare con dati gratuiti, o i costi la mangiano).
 
