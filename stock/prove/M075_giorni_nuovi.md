@@ -144,4 +144,17 @@ Tutte scritte nella costante `AMBIGUITA` di `m075.py` e ristampate nei risultati
   partenza del demo e si segna come tale.
 * **I diari.** L'archivio fino al 4 dicembre resta sempre, anche dopo la ripartenza; il diario nuovo si aggiunge quando ha righe «sera».
 
+**Dopo la revisione separata (quattro revisori, nessun problema grave; 6 dicembre, ancora prima del calcolo):**
+
+* il beta dei giorni nuovi si calcola **dal 2 ottobre**: il 1° ottobre la parte va dall'apertura e lo SPY da chiusura a chiusura. Per
+  coerenza, anche il beta di ogni finestra del passato lascia fuori il suo primo giorno. Guadagno e differenza restano dal 1° ottobre;
+* «beta non calcolabile» è solo un avviso: non rende una serie «da guardare»;
+* nel confronto col demo, una seduta senza la riga «sera» si scrive «sera mancante». Conta come differenza solo se era una sera di
+  decisione della ricerca e la sera dopo il demo non riprende la decisione «in ritardo»;
+* la prima sera di ogni diario va in una sezione sua («la partenza del demo»), fuori dal conto delle differenze;
+* le cause si scrivono solo se spiegano davvero la differenza; altrimenti «causa non trovata»;
+* l'ampiezza è «non confrontabile» se meno del 90% dei membri ha 200 chiusure valide, come il controllo del demo;
+* la soglia della calma tiene conto dell'arrotondamento a 4 decimali del diario;
+* il programma si ferma se le barre non arrivano all'ultima seduta chiusa.
+
 **Il programma non salva serie in `prove/serie/`**: lì finirebbero nel conto delle serie dell'asticella, e una misura non è una prova.
