@@ -81,26 +81,47 @@ TOLLERANZA_AMPIEZZA = 2.0              # punti percentuali
 LEVA_DEMO = 1.5                        # il demo dal 7 dicembre 2026 (solo «da leggere» accanto al diario nuovo)
 MARGINE_CHIUSURA = pd.Timedelta(minutes=16)
 FINE_DOPO_BORSA = "20:00"
+ARROTONDAMENTO_CALMA = 0.00005         # il demo salva la quota della calma con 4 decimali
+VARIANZA_MINIMA = 1e-12                # sotto, lo SPY è fermo: niente beta
+COPERTURA_MINIMA = 0.90                # il controllo dei dati del demo: almeno il 90% dei membri
 TITOLO = "# Misura 75 — i giorni nuovi dal 1° ottobre 2026, e il demo contro le sue regole: risultati"
 
 AMBIGUITA = [
     ("* **Il confronto della calma con il demo** (la scelta che pesa di più). Nel diario la calma è la quota *tenuta* dal demo, che "
      "cambia solo se la quota nuova si sposta di più del 10% del conto (|nuova − tenuta| × 0,98 > 0,10, `avanti/miscela.py`); quando non "
      "la cambia, il diario non scrive la quota calcolata. Si confronta quindi **sera per sera, partendo dalla quota tenuta dal demo la "
-     "sera prima** («le regole della ricerca sugli stessi giorni»: una quota sbagliata si vede in un giorno solo): la prima sera del "
-     "diario e le sere in cui il demo cambia la quota, la quota del demo contro quella della ricerca dello stesso giorno, entro 0,02 (e "
-     "il cambio deve superare la soglia); le sere di decisione in cui il demo non la cambia, va bene se una quota entro 0,02 da quella "
-     "della ricerca resta dentro la soglia (|ricerca − tenuta| − 0,02 ≤ 0,10 / 0,98); le altre sere la quota non deve cambiare. Non si "
-     "confronta con il percorso a tavolino dal 1° ottobre: il demo è partito l'11 novembre con le sue quote (deviazione scritta in "
-     "`MISCELA.md`), e le differenze sarebbero tutte della partenza, non del codice."),
+     "sera prima** («le regole della ricerca sugli stessi giorni»: una quota sbagliata si vede in un giorno solo): le sere in cui il demo "
+     "cambia la quota, la quota del demo contro quella della ricerca dello stesso giorno, entro 0,02 (e il cambio deve superare la "
+     "soglia); le sere di decisione in cui il demo non la cambia, va bene se una quota entro 0,02 da quella della ricerca resta dentro la "
+     "soglia (|ricerca − tenuta| − 0,02 ≤ 0,10 / 0,98); le altre sere la quota non deve cambiare. Non si confronta con il percorso a "
+     "tavolino dal 1° ottobre: il demo è partito l'11 novembre con le sue quote (deviazione scritta in `MISCELA.md`), e le differenze "
+     "sarebbero tutte della partenza, non del codice."),
+    ("* **L'arrotondamento della calma** (dopo la revisione): il demo salva la quota con 4 decimali, quindi nei controlli della soglia "
+     "sulla quota del diario si dà il margine di mezzo decimo di millesimo: un cambio è «sotto la soglia» solo se (|tenuta − prima| + "
+     "0,00005) × 0,98 ≤ 0,10, e nelle sere senza cambio il margine si toglie anche dalla distanza dalla soglia."),
+    ("* **La prima sera di ogni diario** (dopo la revisione) è la partenza del demo: alla prima sera il demo decide subito la calma e "
+     "l'ampiezza (`MISCELA.md`, «La partenza»; deviazione scritta). Va in una sezione sua, con i confronti delle quote e il loro esito, "
+     "ma **fuori dalle differenze oltre la tolleranza e fuori dal conto degli errori possibili**; a schermo si dice se una quota di quella "
+     "sera è oltre la tolleranza."),
     ("* **Le sere di decisione.** Del demo: una sera con «calma {…}» nelle note ha ricalcolato la calma, una con «ampiezza …%» "
      "l'ampiezza. Della ricerca: l'ultimo giorno di borsa della settimana (la seduta dopo è in un'altra settimana) e del mese. Con più "
      "righe «sera» nello stesso giorno (una sera rifatta a mano) le decisioni si contano una volta per giorno; le quote su ogni riga. La "
      "sera di decisione della ricerca senza la nota del demo si confronta anche nelle quote, come una sera di decisione."),
+    ("* **Le sere mancanti** (dopo la revisione): il confronto va su tutte le sedute del calendario di Alpaca fra la prima e l'ultima sera "
+     "del diario. Una seduta senza riga «sera» si scrive «sera mancante»; se era una sera di decisione della ricerca conta come "
+     "differenza, salvo che la prima sera dopo nel diario riprenda quella decisione con la nota «calma decisa in ritardo» (o «ampiezza "
+     "decisa in ritardo»). La sera che riprende in ritardo resta una differenza sulle sere di decisione, con la sua causa."),
+    ("* **Le cause** (dopo la revisione): si scrive una causa solo se spiega davvero la differenza: la decisione in ritardo (nota del "
+     "diario), l'ingresso della banca centrale saltato (riga «SALTATA»), l'ampiezza della ricerca a meno di 2 punti dal 50%, l'elenco "
+     "dei membri del demo letto dopo quella sera (con quanti titoli sono entrati e usciti all'ultima lettura). Altrimenti «causa non "
+     "trovata dal programma»."),
     ("* **La banca centrale nel confronto**: la sera della vigilia di un comunicato la regola è dentro (si compra alle 14:00 e si tiene "
      "la notte), le altre sere fuori. **L'ampiezza nel confronto**: la quota del demo deve essere uguale a quella della ricerca (0,98 dal "
      "50% in su, 0,49 sotto) anche quando l'ampiezza è a meno di 2 punti dal 50% (la causa lo dice); la quota dei membri sopra la media "
      "si confronta dove il diario la scrive, con il numero del diario (arrotondato a un decimale), entro 2 punti. «Entro» vuol dire ≤."),
+    ("* **I titoli che contano nell'ampiezza** (dopo la revisione): per ogni sera si scrive quanti membri hanno 200 chiusure valide su "
+     "quanti membri ha l'elenco; sotto il 90% (il controllo dei dati del demo) la sera è «non confrontabile». Nei giorni di decisione a "
+     "tavolino sotto il 90% si scrive un avviso e si va avanti (la regola della prova 16 non ha quel controllo)."),
     ("* **I diari**: sempre l'archivio fino al 4 dicembre; dopo la ripartenza anche il diario nuovo (`avanti/miscela_diario.csv`) quando "
      "ha righe «sera», con le stesse tolleranze (la sua prima sera è la partenza del demo nuovo). Le regole dicono «invece "
      "dell'archivio»: l'archivio non cambia e rifarlo non costa niente, quindi resta (un controllo in più, non in meno)."),
@@ -109,13 +130,18 @@ AMBIGUITA = [
      "giorni prima della lettura può avere qualche titolo entrato dopo (pochi su 503). I titoli senza prezzi su Alpaca, o senza 200 "
      "chiusure, non contano (come `ampiezza.serie_ampiezza`); si scrive quanti sono."),
     ("* **L'ultima seduta chiusa**: la più recente del calendario di Alpaca finita, dopo borsa compreso (le 20:00 di New York), almeno "
-     "16 minuti prima del calcolo (il limite del piano gratuito di Alpaca sui dati recenti): la barra del giorno non cambia più."),
+     "16 minuti prima del calcolo (il limite del piano gratuito di Alpaca sui dati recenti): la barra del giorno non cambia più. Se le "
+     "barre al giorno di SPY o QQQ, o quelle al minuto della seduta usate dalla prova 7, non arrivano a quella seduta, il calcolo si "
+     "ferma (dopo la revisione)."),
     ("* **La partenza.** La calma: la quota decisa l'ultimo giorno di borsa della settimana prima del 1° ottobre, con le 21 sedute fino a "
      "quel giorno; le azioni si contano con la chiusura dell'ultimo giorno di borsa prima del 1° ottobre e il capitale di 100'000 (quota × "
      "98% del conto, come `strategia_calma`) e si comprano all'apertura del 1° ottobre con i costi. L'ampiezza: la decisione dell'ultimo "
      "giorno di borsa di settembre, la stessa che la regola prende quella sera. Gli ordini della partenza contano fra gli ordini."),
     ("* **Il primo giorno**: le parti entrano all'apertura del 1° ottobre, quindi il loro rendimento del 1° ottobre va dall'apertura (con "
-     "i costi) alla chiusura; quello dello SPY e del QQQ da chiusura a chiusura, come lo SPY delle prove."),
+     "i costi) alla chiusura; quello dello SPY e del QQQ da chiusura a chiusura, come lo SPY delle prove. Guadagno e differenza contano "
+     "dal 1° ottobre; **il beta dei giorni nuovi si calcola dal giorno di borsa dopo** (il giorno d'ingresso resta fuori, dopo la "
+     "revisione), e allo stesso modo il beta di ogni finestra del passato lascia fuori il suo primo giorno (finestre di N sedute, beta "
+     "sulle ultime N − 1)."),
     ("* **La banca centrale a tavolino**: contano i comunicati dopo il 1° ottobre fino all'ultima seduta chiusa; un comunicato dopo "
      "l'ultima seduta non entra, anche se la vigilia è dentro («solo se il calcolo arriva fin lì»). Un giorno con meno del 95% dei minuti "
      "salta l'evento, come la prova 7."),
@@ -125,8 +151,10 @@ AMBIGUITA = [
      "lo è; gli ordini sono la somma delle sei."),
     ("* **Il percentile**: la quota delle finestre del passato con un valore più basso (metà per i pari), in percento. Il 5° percentile "
      "della differenza e l'intervallo del beta dal 5° al 95° sono quantili delle finestre del passato con l'interpolazione lineare "
-     "(`numpy.quantile`); «sotto» e «fuori» sono stretti. Il beta è cov(serie, SPY) / var(SPY) sui rendimenti di ogni giorno; una "
-     "finestra con lo SPY fermo non ha beta e non conta."),
+     "(`numpy.quantile`); «sotto» e «fuori» sono stretti; nei risultati accanto al percentile ci sono il valore della serie e quello della "
+     "soglia. Il beta è cov(serie, SPY) / var(SPY) sui rendimenti di ogni giorno; con la varianza dello SPY fino a 1e-12 (lo SPY fermo, "
+     "anche con gli errori di arrotondamento) non c'è beta: la finestra non conta, e sui giorni nuovi è solo un **avviso** che non rende "
+     "la serie «da guardare» (valgono solo le due condizioni delle regole)."),
     ("* **Le finestre del passato**: sui giorni che hanno sia la serie salvata sia il rendimento dello SPY del passato "
      "(`p001.comprare_e_tenere`, l'archivio della ricerca 2016-2024 con i dividendi aggiunti a mano): un giorno senza il rendimento dello "
      "SPY (il primo dell'archivio) resta fuori; il primo e l'ultimo giorno di partenza sono nella tabella. N è il numero delle sedute "
@@ -136,6 +164,9 @@ AMBIGUITA = [
      "15 e 16: «Ordini eseguiti») diviso i giorni della serie salvata, per N. La miscela: la somma delle sei."),
     ("* **La miscela sui giorni nuovi**: la media di ogni giorno delle sei serie con i costi (come `p025.py`), sui giorni che le hanno "
      "tutte e sei; senza leva, contanti a zero come nelle prove 7, 15 e 16."),
+    ("* **I dividendi** (dopo la revisione): le prove e il simulatore li contano il giorno di stacco. Se nella finestra un dividendo di "
+     "SPY o QQQ ha la data di stacco ma non è pagato entro il giorno del calcolo (data di pagamento di Alpaca, `alpaca.dividendi_pagati`), "
+     "o la data di pagamento manca, si scrive un avviso; non cambia il calcolo."),
     ("* **Il valore del demo contro la miscela a tavolino** (da leggere): dal valore della prima sera del diario (l'ultima riga di ogni "
      "giorno); i giorni a tavolino fra due sere del diario si compongono. Per il diario nuovo anche 1,5 volte la miscela (la leva "
      "moltiplica e basta, misura 85). **I prezzi a cui il demo ha comprato e venduto** non ci sono: il diario non li scrive e il conto "
@@ -311,37 +342,42 @@ def esposizione_minuti(seduta: pd.DataFrame, esecuzioni: pd.DataFrame, valore: p
 
 
 def beta(y, x) -> float:
-    """La pendenza della regressione dei rendimenti `y` su quelli dello SPY `x`: cov(x, y) / var(x)."""
+    """La pendenza della regressione dei rendimenti `y` su quelli dello SPY `x`: cov(x, y) / var(x). Con la varianza dello SPY fino a
+    `VARIANZA_MINIMA` (lo SPY fermo, anche con gli errori di arrotondamento) non c'è beta."""
     y, x = np.asarray(y, float), np.asarray(x, float)
     if len(x) < 2 or len(x) != len(y):
         return float("nan")
     xm, ym = x - x.mean(), y - y.mean()
     v = float((xm ** 2).sum())
-    return float((xm * ym).sum() / v) if v > 0 else float("nan")
+    return float((xm * ym).sum() / v) if v / (len(x) - 1) > VARIANZA_MINIMA else float("nan")
 
 
 def numeri(g: pd.Series, spy: pd.Series, espo: pd.Series, investito: pd.Series, ordini: int) -> dict:
-    """I numeri della finestra di una serie sui giorni nuovi, sui giorni in comune con lo SPY."""
+    """I numeri della finestra di una serie sui giorni nuovi, sui giorni in comune con lo SPY. Guadagno e differenza da tutti i giorni;
+    il beta senza il primo (il giorno d'ingresso: la parte dall'apertura, lo SPY da chiusura a chiusura)."""
     d = pd.concat({"g": g, "spy": spy}, axis=1, join="inner").dropna().sort_index()
     gu, su = float((1 + d["g"]).prod() - 1), float((1 + d["spy"]).prod() - 1)
     return {"giorni": len(d), "dal": d.index.min(), "al": d.index.max(), "guadagno": gu, "spy": su, "differenza": gu - su,
             "investiti": float(investito.reindex(d.index, fill_value=False).astype(bool).mean()),
-            "esposizione": float(espo.reindex(d.index).mean()), "ordini": int(ordini), "beta": beta(d["g"], d["spy"])}
+            "esposizione": float(espo.reindex(d.index).mean()), "ordini": int(ordini),
+            "beta": beta(d["g"].iloc[1:], d["spy"].iloc[1:]), "beta_dal": d.index[1] if len(d) > 1 else None}
 
 
 # --- senza rete: il confronto con il passato ------------------------------------------------------------------------------------------
 def finestre(serie: pd.Series, spy: pd.Series, n: int) -> pd.DataFrame:
     """Tutte le finestre di `n` sedute consecutive (una per giorno di partenza) sui giorni in comune: il guadagno della serie, quello
-    dello SPY sugli stessi giorni, la differenza e il beta."""
+    dello SPY sugli stessi giorni, la differenza e il beta. Il beta lascia fuori il primo giorno della finestra, come sui giorni nuovi."""
     d = pd.concat({"r": serie, "spy": spy}, axis=1, join="inner").dropna().sort_index()
-    if n < 2 or len(d) < n:
+    if n < 3 or len(d) < n:
         raise ValueError(f"finestre di {n} sedute su {len(d)} giorni")
     y, x = sliding_window_view(d["r"].to_numpy(float), n), sliding_window_view(d["spy"].to_numpy(float), n)
     gy, gx = np.prod(1 + y, axis=1) - 1, np.prod(1 + x, axis=1) - 1
-    xm, ym = x - x.mean(axis=1, keepdims=True), y - y.mean(axis=1, keepdims=True)
+    yb, xb = y[:, 1:], x[:, 1:]
+    xm, ym = xb - xb.mean(axis=1, keepdims=True), yb - yb.mean(axis=1, keepdims=True)
     v, c = (xm ** 2).sum(axis=1), (xm * ym).sum(axis=1)
+    ok = v / (n - 2) > VARIANZA_MINIMA
     b = np.full(len(v), np.nan)
-    b[v > 0] = c[v > 0] / v[v > 0]
+    b[ok] = c[ok] / v[ok]
     return pd.DataFrame({"guadagno": gy, "spy": gx, "differenza": gy - gx, "beta": b},
                         index=pd.Index(list(d.index[: len(d) - n + 1]), name="dal"))
 
@@ -364,37 +400,40 @@ def percentile(valore: float, passato) -> float:
 
 def segnalazione(differenza: float, beta_nuovo: float, fin: pd.DataFrame) -> dict:
     """«Da guardare» se (1) la differenza con lo SPY è sotto il 5° percentile delle finestre del passato o (2) il beta è fuori
-    dall'intervallo dal 5° al 95° percentile del passato (regole, «La segnalazione»)."""
+    dall'intervallo dal 5° al 95° percentile del passato (regole, «La segnalazione»). Un beta non calcolabile è solo un avviso: non
+    rende la serie «da guardare»."""
     p5 = float(np.quantile(fin["differenza"].dropna().to_numpy(float), CODA))
     b = fin["beta"].dropna().to_numpy(float)
     b5, b95 = (float(x) for x in np.quantile(b, [CODA, 1 - CODA])) if len(b) else (float("nan"), float("nan"))
-    motivi = []
+    motivi, avvisi = [], []
     if differenza < p5:
         motivi.append("differenza sotto il 5° percentile")
     if np.isnan(beta_nuovo) or np.isnan(b5):
-        motivi.append("beta non calcolabile (da guardare a mano)")
+        avvisi.append("beta non calcolabile")
     elif beta_nuovo < b5 or beta_nuovo > b95:
         motivi.append("beta fuori dal 5°-95°")
-    return {"da_guardare": bool(motivi), "motivi": motivi, "p5_differenza": p5, "beta_5": b5, "beta_95": b95}
+    return {"da_guardare": bool(motivi), "motivi": motivi, "avvisi": avvisi, "p5_differenza": p5, "beta_5": b5, "beta_95": b95}
 
 
 # --- senza rete: il demo contro le sue regole -----------------------------------------------------------------------------------------
 def leggi_diario(percorso: Path) -> pd.DataFrame:
     """Il diario della miscela con le decisioni lette dalle note: «calma {…}» (calma ricalcolata), «ampiezza 66.5%» (ampiezza
-    ricalcolata, con la quota dei membri sopra la media), «decisa in ritardo»."""
+    ricalcolata, con la quota dei membri sopra la media), «calma decisa in ritardo», «ampiezza decisa in ritardo»."""
     d = pd.read_csv(percorso, dtype={"comando": str, "ordini": str, "note": str})
     d["giorno"] = pd.to_datetime(d["giorno"]).dt.date
     d["note"] = d["note"].fillna("")
     d["calma_decisa"] = d["note"].str.contains(r"calma \{", regex=True)
     d["ampiezza_pct"] = d["note"].str.extract(r"ampiezza (\d+(?:\.\d+)?)%", expand=False).astype(float)
     d["ampiezza_decisa"] = d["ampiezza_pct"].notna()
-    d["in_ritardo"] = d["note"].str.contains("decisa in ritardo")
+    d["calma_in_ritardo"] = d["note"].str.contains("calma decisa in ritardo")
+    d["ampiezza_in_ritardo"] = d["note"].str.contains("ampiezza decisa in ritardo")
     return d
 
 
 def esito_calma(prima: float | None, h: float, q: float, decisa: bool, prima_sera: bool) -> tuple[str, str]:
     """(esito, spiegazione) della calma di una sera: «uguale», «oltre» la tolleranza o «non confrontabile». `prima` è la quota tenuta
-    dal demo la sera prima, `h` quella di stasera, `q` quella della ricerca di stasera."""
+    dal demo la sera prima, `h` quella di stasera, `q` quella della ricerca di stasera. Nei controlli della soglia si dà il margine
+    dell'arrotondamento a 4 decimali del demo."""
     if prima_sera or decisa:
         if np.isnan(q):
             return "non confrontabile", "manca la quota della ricerca (prezzi)"
@@ -403,10 +442,10 @@ def esito_calma(prima: float | None, h: float, q: float, decisa: bool, prima_ser
         if h != prima:                                      # il demo ha cambiato la quota
             if abs(h - q) > TOLLERANZA_CALMA:
                 return "oltre", f"cambiata a {h:.4f}, ricerca {q:.4f} (differenza {h - q:+.4f})"
-            if abs(h - prima) * QUOTA <= SOGLIA:
+            if (abs(h - prima) + ARROTONDAMENTO_CALMA) * QUOTA <= SOGLIA:
                 return "oltre", f"cambiata da {prima:.4f} a {h:.4f} sotto la soglia del 10%"
             return "uguale", f"cambiata a {h:.4f}, ricerca {q:.4f}"
-        fuori = max(0.0, abs(q - prima) - TOLLERANZA_CALMA) * QUOTA
+        fuori = max(0.0, abs(q - prima) - TOLLERANZA_CALMA - ARROTONDAMENTO_CALMA) * QUOTA
         if fuori <= SOGLIA:
             return "uguale", f"tenuta {h:.4f}, ricerca {q:.4f}: dentro la soglia"
         return "oltre", f"tenuta {h:.4f}, ricerca {q:.4f}: la regola l'avrebbe cambiata"
@@ -415,90 +454,125 @@ def esito_calma(prima: float | None, h: float, q: float, decisa: bool, prima_ser
     return "uguale", ""
 
 
-def esito_ampiezza(prima: float | None, h: float, a: float, pct_demo: float, decisa: bool, prima_sera: bool) -> tuple[str, str]:
-    """(esito, spiegazione) dell'ampiezza di una sera: la quota (0,98 o 0,49) uguale; la quota dei membri sopra la media entro 2 punti."""
+def esito_ampiezza(prima: float | None, h: float, a: float, pct_demo: float, decisa: bool, prima_sera: bool,
+                   conteggio: tuple[int, int] | None = None) -> tuple[str, str]:
+    """(esito, spiegazione) dell'ampiezza di una sera: la quota (0,98 o 0,49) uguale; la quota dei membri sopra la media entro 2 punti.
+    `conteggio` = (titoli con 200 chiusure valide, membri dell'elenco): sotto il 90% la sera non si confronta."""
     if prima_sera or decisa:
         if a is None or np.isnan(a):
             return "non confrontabile", "manca l'ampiezza della ricerca (prezzi)"
+        conta = f"; {conteggio[0]} titoli validi su {conteggio[1]} membri" if conteggio else ""
+        if conteggio and conteggio[0] < COPERTURA_MINIMA * conteggio[1]:
+            return "non confrontabile", f"solo {conteggio[0]} titoli con 200 chiusure valide su {conteggio[1]} membri (sotto il 90%)"
         attesa = quota_ampiezza(a)
         problemi = []
         if abs(h - attesa) > 1e-9:
             problemi.append(f"quota demo {h:.2f}, ricerca {attesa:.2f}")
         if not np.isnan(pct_demo) and abs(pct_demo - 100 * a) > TOLLERANZA_AMPIEZZA:
             problemi.append(f"membri sopra la media: demo {pct_demo:.1f}%, ricerca {100 * a:.1f}%")
-        testo = f"demo {h:.2f}" + (f" ({pct_demo:.1f}%)" if not np.isnan(pct_demo) else "") + f", ricerca {attesa:.2f} ({100 * a:.1f}%)"
-        return ("oltre", "; ".join(problemi)) if problemi else ("uguale", testo)
+        testo = (f"demo {h:.2f}" + (f" ({pct_demo:.1f}%)" if not np.isnan(pct_demo) else "")
+                 + f", ricerca {attesa:.2f} ({100 * a:.1f}%)")
+        return ("oltre", "; ".join(problemi) + conta) if problemi else ("uguale", testo + conta)
     if h != prima:
         return "oltre", f"cambiata da {prima:.2f} a {h:.2f} in una sera senza decisione"
     return "uguale", ""
 
 
-def _causa(voce: str, giorno: date, prima_sera: bool, r, a: float | None, decisione_diversa: bool, saltate: set) -> str:
-    if voce.startswith("decisione") and prima_sera:
-        return ("la prima sera del diario: alla partenza il demo decide subito la calma e l'ampiezza (`MISCELA.md`, «La partenza»; "
-                "deviazione scritta)")
-    if voce.startswith("decisione") and r["in_ritardo"]:
-        return "decisa in ritardo: la sera di fine settimana o di fine mese era saltata (deviazione del 27 novembre 2026)"
+NON_TROVATA = "causa non trovata dal programma: da guardare"
+
+
+def _causa(voce: str, giorno: date, r, a: float | None, saltate: set, elenco: dict | None) -> str:
+    """Una causa solo se spiega davvero la differenza; altrimenti «causa non trovata»."""
+    cause = []
+    for x in ("calma", "ampiezza"):
+        if voce == f"decisione ({x})" and r is not None and r[f"{x}_decisa"] and r[f"{x}_in_ritardo"]:
+            cause.append(f"{x} decisa in ritardo: la sera di fine {'settimana' if x == 'calma' else 'mese'} era saltata (nota del "
+                         "diario; deviazione del 27 novembre 2026)")
     if voce == "banca centrale" and giorno in saltate:
-        return "ingresso saltato perché il giro era in ritardo (riga «fed vigilia SALTATA» del diario)"
-    if voce == "ampiezza" and a is not None and not np.isnan(a) and abs(a - SOGLIA_AMPIEZZA) <= TOLLERANZA_AMPIEZZA / 100:
-        return "l'ampiezza della ricerca è a meno di 2 punti dal 50%: una piccola differenza di dati cambia la quota"
-    if decisione_diversa:
-        return "la sera di decisione diversa dalla regola (riga «decisione» dello stesso giorno)"
-    return "causa non trovata dal programma: da guardare"
+        cause.append("ingresso saltato perché il giro era in ritardo (riga «fed vigilia SALTATA» del diario)")
+    if voce == "ampiezza":
+        if a is not None and not np.isnan(a) and abs(a - SOGLIA_AMPIEZZA) <= TOLLERANZA_AMPIEZZA / 100:
+            cause.append("l'ampiezza della ricerca è a meno di 2 punti dal 50%: una piccola differenza di dati cambia la quota")
+        if elenco and elenco.get("fonte") == "demo" and elenco.get("letto") and giorno < elenco["letto"]:
+            cause.append(f"elenco dei membri letto dopo quella sera (il {elenco['letto']}; all'ultima lettura entrati "
+                         f"{elenco.get('entrati', '?')}, usciti {elenco.get('usciti', '?')} titoli)")
+    return "; ".join(cause) or NON_TROVATA
 
 
-def confronta_diario(diario: pd.DataFrame, calma: dict, ampiezza: dict, calendario: list[date], comunicati) -> dict:
-    """Ogni sera «sera» del diario contro le regole della ricerca sugli stessi giorni. `calma[(giorno, simbolo)]` è la quota della
-    ricerca di quella sera, `ampiezza[giorno]` la quota dei membri sopra la media (0-1). Restituisce le righe della tabella e le
-    differenze oltre la tolleranza (con la causa, se il programma la trova)."""
+def confronta_diario(diario: pd.DataFrame, calma: dict, ampiezza: dict, calendario: list[date], comunicati,
+                     conteggi: dict | None = None, elenchi: dict | None = None) -> dict:
+    """Ogni seduta fra la prima e l'ultima sera del diario contro le regole della ricerca sugli stessi giorni. `calma[(giorno,
+    simbolo)]` è la quota della ricerca di quella sera, `ampiezza[giorno]` la quota dei membri sopra la media (0-1), `conteggi[giorno]`
+    (titoli validi, membri), `elenchi[giorno]` da dove viene l'elenco dei membri. La prima sera (la partenza del demo) va a parte; le
+    sedute senza riga «sera» sono «sere mancanti». Restituisce le righe della tabella, le differenze oltre la tolleranza (con la causa,
+    se il programma la trova), i confronti della partenza e quelli non confrontabili."""
     sere = diario[diario["comando"] == "sera"].reset_index(drop=True)
     out = {"sere": len(sere), "altre": diario.loc[diario["comando"] != "sera", "comando"].value_counts().to_dict(),
-           "righe": [], "differenze": [], "non_confrontabili": []}
+           "righe": [], "differenze": [], "non_confrontabili": [], "partenza": [], "mancanti": []}
     if sere.empty:
         return out
     saltate = set(diario.loc[diario["comando"].astype(str).str.contains("SALTATA"), "giorno"])
     decise = {x: set(sere.loc[sere[f"{x}_decisa"], "giorno"]) for x in ("calma", "ampiezza")}
-    prec, visti = None, set()
-    for k, r in sere.iterrows():
-        g = r["giorno"]
-        prima_sera, prima_del_giorno = k == 0, g not in visti
-        visti.add(g)
+    primo, ultimo = sere["giorno"].iloc[0], sere["giorno"].iloc[-1]
+    giorni = sorted({d for d in calendario if primo <= d <= ultimo} | set(sere["giorno"]))
+    prec = None
+    for g in giorni:
         dr = decisioni_ricerca(g, calendario)
-        dd = {x: g in decise[x] for x in ("calma", "ampiezza")}
-        diversa = dd != dr and not prima_sera
-        riga = {"giorno": g, "esiti": []}
-
-        def nota(voce, esito, spiega, a=None):
-            riga["esiti"].append((voce, esito, spiega))
-            if esito == "oltre":
-                out["differenze"].append({"giorno": g, "voce": voce, "spiega": spiega,
-                                          "causa": _causa(voce, g, prima_sera, r, a, diversa, saltate)})
-            elif esito == "non confrontabile":
-                out["non_confrontabili"].append({"giorno": g, "voce": voce, "spiega": spiega})
-        f_r = fed_ricerca(g, calendario, comunicati)
-        riga["fed"] = (float(r["fed"]), f_r)
-        nota("banca centrale", "uguale" if float(r["fed"]) == f_r else "oltre", f"demo {float(r['fed']):g}, ricerca {f_r:g}")
-        decisa_calma = bool(r["calma_decisa"]) or (dr["calma"] and prima_del_giorno)
-        for s in INDICI:
-            h = float(r[f"calma_{s}"])
-            q = calma.get((g, s), float("nan")) if (decisa_calma or prima_sera) else float("nan")
-            riga[f"calma_{s}"] = (h, q)
-            esito, spiega = esito_calma(None if prec is None else float(prec[f"calma_{s}"]), h, q, decisa_calma, prima_sera)
-            nota(f"calma {s}", esito, spiega)
-        decisa_amp = bool(r["ampiezza_decisa"]) or (dr["ampiezza"] and prima_del_giorno)
-        a = ampiezza.get(g, float("nan")) if (decisa_amp or prima_sera) else float("nan")
-        riga["ampiezza"] = (float(r["ampiezza"]), a, float(r["ampiezza_pct"]))
-        esito, spiega = esito_ampiezza(None if prec is None else float(prec["ampiezza"]), float(r["ampiezza"]), a,
-                                       float(r["ampiezza_pct"]), decisa_amp, prima_sera)
-        nota("ampiezza", esito, spiega, a)
-        riga["decisioni"] = (dd, dr) if prima_del_giorno else None
-        if prima_del_giorno:
+        righe_g = sere[sere["giorno"] == g]
+        if righe_g.empty:                                  # una sera mancante
+            riga = {"giorno": g, "mancante": True, "esiti": [], "decisioni": None}
+            out["mancanti"].append(g)
+            dopo = sere[sere["giorno"] > g]
             for x in ("calma", "ampiezza"):
-                if dd[x] != dr[x]:
-                    nota(f"decisione ({x})", "oltre", f"demo {'sì' if dd[x] else 'no'}, regola {'sì' if dr[x] else 'no'}")
-        out["righe"].append(riga)
-        prec = r
+                if not dr[x]:
+                    continue
+                r1 = dopo.iloc[0] if len(dopo) else None
+                if r1 is not None and r1[f"{x}_decisa"] and r1[f"{x}_in_ritardo"]:
+                    riga["esiti"].append((f"decisione ({x})", "ripresa", f"ripresa in ritardo la sera del {r1['giorno']}"))
+                else:
+                    spiega = f"sera mancante in una sera di decisione della ricerca ({x})"
+                    riga["esiti"].append((f"decisione ({x})", "oltre", spiega))
+                    out["differenze"].append({"giorno": g, "voce": f"decisione ({x})", "spiega": spiega, "causa": NON_TROVATA})
+            out["righe"].append(riga)
+            continue
+        for k, r in righe_g.iterrows():
+            prima_sera, prima_del_giorno = k == 0, k == righe_g.index[0]
+            dd = {x: g in decise[x] for x in ("calma", "ampiezza")}
+            riga = {"giorno": g, "mancante": False, "partenza": prima_sera, "esiti": []}
+
+            def nota(voce, esito, spiega, a=None):
+                riga["esiti"].append((voce, esito, spiega))
+                if prima_sera:
+                    out["partenza"].append({"giorno": g, "voce": voce, "esito": esito, "spiega": spiega})
+                elif esito == "oltre":
+                    out["differenze"].append({"giorno": g, "voce": voce, "spiega": spiega,
+                                              "causa": _causa(voce, g, r, a, saltate, (elenchi or {}).get(g))})
+                elif esito == "non confrontabile":
+                    out["non_confrontabili"].append({"giorno": g, "voce": voce, "spiega": spiega})
+            f_r = fed_ricerca(g, calendario, comunicati)
+            riga["fed"] = (float(r["fed"]), f_r)
+            nota("banca centrale", "uguale" if float(r["fed"]) == f_r else "oltre", f"demo {float(r['fed']):g}, ricerca {f_r:g}")
+            decisa_calma = bool(r["calma_decisa"]) or (dr["calma"] and prima_del_giorno)
+            for s in INDICI:
+                h = float(r[f"calma_{s}"])
+                q = calma.get((g, s), float("nan")) if (decisa_calma or prima_sera) else float("nan")
+                riga[f"calma_{s}"] = (h, q)
+                esito, spiega = esito_calma(None if prec is None else float(prec[f"calma_{s}"]), h, q, decisa_calma, prima_sera)
+                nota(f"calma {s}", esito, spiega)
+            decisa_amp = bool(r["ampiezza_decisa"]) or (dr["ampiezza"] and prima_del_giorno)
+            a = ampiezza.get(g, float("nan")) if (decisa_amp or prima_sera) else float("nan")
+            conteggio = (conteggi or {}).get(g) if (decisa_amp or prima_sera) else None
+            riga["ampiezza"] = (float(r["ampiezza"]), a, float(r["ampiezza_pct"]), conteggio)
+            esito, spiega = esito_ampiezza(None if prec is None else float(prec["ampiezza"]), float(r["ampiezza"]), a,
+                                           float(r["ampiezza_pct"]), decisa_amp, prima_sera, conteggio)
+            nota("ampiezza", esito, spiega, a)
+            riga["decisioni"] = (dd, dr) if prima_del_giorno else None
+            if prima_del_giorno:
+                for x in ("calma", "ampiezza"):
+                    if dd[x] != dr[x]:
+                        nota(f"decisione ({x})", "oltre", f"demo {'sì' if dd[x] else 'no'}, regola {'sì' if dr[x] else 'no'}")
+            out["righe"].append(riga)
+            prec = r
     return out
 
 
@@ -528,6 +602,50 @@ def elenchi_dei_membri(giorni, composizione, demo) -> dict:
             out[g] = (list(composizione[0](g)), f"ricerca (composizione fino al {composizione[1]})")
         else:
             out[g] = (list(demo[0]), f"demo (`avanti/sp500_membri.csv`, letto il {demo[1]})")
+    return out
+
+
+def info_elenchi(giorni, composizione, letto_demo: str, cambi: tuple) -> dict:
+    """Per ogni giorno da dove viene l'elenco dei membri (la stessa regola di `elenchi_dei_membri`), con la data di lettura
+    dell'elenco del demo e quanti titoli sono entrati e usciti all'ultima lettura: servono alla causa «elenco letto dopo quella sera»."""
+    letto = date.fromisoformat(letto_demo) if re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(letto_demo)) else None
+    return {g: {"fonte": "ricerca" if composizione is not None and g <= composizione[1] else "demo", "letto": letto,
+                "entrati": cambi[0], "usciti": cambi[1]} for g in giorni}
+
+
+def conteggi_ampiezza(rettificati: dict, membri, giorni) -> dict:
+    """Per ogni giorno (titoli con 200 chiusure valide fino a quel giorno, membri dell'elenco), con la stessa regola di
+    `ampiezza.serie_ampiezza`: un titolo senza prezzi o senza 200 chiusure non conta."""
+    tab = pd.DataFrame(rettificati).sort_index()
+    valida = tab.rolling(amp.SEDUTE, min_periods=amp.SEDUTE).mean().notna() if len(tab.columns) else None
+    out = {}
+    for g in giorni:
+        elenco = list(membri(g))
+        if valida is None or g not in tab.index:
+            out[g] = (0, len(elenco))
+            continue
+        out[g] = (int(valida.loc[g, [s for s in elenco if s in tab.columns]].sum()), len(elenco))
+    return out
+
+
+def avvisi_dividendi(azioni: dict, pagati: pd.DataFrame | None, ultima: date, oggi: date) -> list[str]:
+    """Gli avvisi sui dividendi di SPY e QQQ staccati nella finestra ma non pagati entro `oggi` (o senza data di pagamento): le prove
+    li contano il giorno di stacco."""
+    out = []
+    for s, az in azioni.items():
+        if az is None or az.empty:
+            continue
+        stacchi = sorted(d for d, tipo in zip(az["data"], az["tipo"]) if tipo == "dividendo" and PRIMO <= d <= ultima)
+        for d in stacchi:
+            if pagati is None:
+                out.append(f"{s}: dividendo staccato il {d}, data di pagamento non letta")
+                continue
+            pag = pagati[(pagati["simbolo"] == s) & (pagati["stacco"] == d)]["pagamento"]
+            if pag.empty:
+                out.append(f"{s}: dividendo staccato il {d} senza data di pagamento su Alpaca")
+            elif max(pag) > oggi:
+                out.append(f"{s}: dividendo staccato il {d} e pagato il {max(pag)}, dopo il {oggi}: le prove lo contano il giorno di "
+                           "stacco, il conto lo riceve dopo")
     return out
 
 
@@ -631,6 +749,16 @@ class FonteAlpaca:
         letto = json.loads(FONTE_MEMBRI_DEMO.read_text()).get("letto_il", "?")[:10] if FONTE_MEMBRI_DEMO.exists() else "?"
         return pd.read_csv(MEMBRI_DEMO)["simbolo"].tolist(), letto
 
+    def cambi_membri_demo(self) -> tuple:
+        """Quanti titoli sono entrati e usciti all'ultima lettura dell'elenco del demo (`sp500_membri_fonte.json`)."""
+        if not FONTE_MEMBRI_DEMO.exists():
+            return "?", "?"
+        j = json.loads(FONTE_MEMBRI_DEMO.read_text())
+        return len(j.get("entrati", [])), len(j.get("usciti", []))
+
+    def dividendi(self, simboli: list[str], dal: date, al: date) -> pd.DataFrame:
+        return alpaca.dividendi_pagati(simboli, dal, al)
+
 
 FESTE_FINTE = {date(2025, 11, 27), date(2025, 12, 25), date(2026, 1, 1), date(2026, 1, 19), date(2026, 2, 16), date(2026, 4, 3),
                date(2026, 5, 25), date(2026, 6, 19), date(2026, 7, 3), date(2026, 9, 7), date(2026, 11, 26), date(2026, 12, 25),
@@ -711,6 +839,12 @@ class FonteFinta:
     def membri_demo(self) -> tuple[list[str], str]:
         return list(self._membri), "finto"
 
+    def cambi_membri_demo(self) -> tuple:
+        return 0, 0
+
+    def dividendi(self, simboli: list[str], dal: date, al: date) -> pd.DataFrame:
+        return pd.DataFrame(columns=["simbolo", "stacco", "pagamento", "importo"])
+
 
 # --- con l'archivio: scaricare e caricare --------------------------------------------------------------------------------------------
 def scarica(fonte, simboli: list[str], dal: date, al: date, minuti: bool = False) -> list[str]:
@@ -734,6 +868,21 @@ def scarica(fonte, simboli: list[str], dal: date, al: date, minuti: bool = False
         for s in simboli:
             archivio.salva(fonte.minuti(s, PRIMO, al), s, TIPO_MINUTI)
     return falliti + [f"{x} (azioni societarie)" for x in falliti_az]
+
+
+def controlla_fine_dei_dati(indici: dict, minuti: dict, ultima: date) -> None:
+    """Le barre al giorno di SPY e QQQ e quelle al minuto della seduta (prova 7) devono arrivare all'ultima seduta chiusa: se no ci si
+    ferma, invece di scrivere «al {ultima}» con un giorno in meno."""
+    for s in INDICI:
+        fine_g = indici[s][1].index[-1] if len(indici[s][1]) else None
+        if fine_g != ultima:
+            raise RuntimeError(f"misura 75 fermata: le barre al giorno di {s} arrivano al {fine_g}, non all'ultima seduta chiusa "
+                               f"({ultima}); si rifà più tardi")
+        seduta = minuti[s][0]
+        fine_m = seduta.index.tz_convert(NY)[-1].date() if len(seduta) else None
+        if fine_m != ultima:
+            raise RuntimeError(f"misura 75 fermata: le barre al minuto della seduta di {s} arrivano al {fine_m}, non all'ultima "
+                               f"seduta chiusa ({ultima}); si rifà più tardi")
 
 
 def carica_indice(simbolo: str, ultima: date) -> tuple[pd.DataFrame, pd.Series]:
@@ -892,6 +1041,14 @@ def calcola(fonte) -> dict:
     for s in INDICI:
         seduta, esclusi, buchi[s] = prepara_minuti(s, cal_fin)
         minuti[s] = (seduta, esclusi)
+    controlla_fine_dei_dati(indici, minuti, ultima)
+    errore_pagati = None
+    try:
+        pagati = fonte.dividendi(list(INDICI), PRIMO - timedelta(days=30), oggi_ny)
+    except Exception as e:  # noqa: BLE001  (senza le date di pagamento si scrive l'avviso, il calcolo non cambia)
+        pagati, errore_pagati = None, f"date di pagamento dei dividendi non lette da Alpaca ({type(e).__name__})"
+    avvisi_div = avvisi_dividendi({s: archivio.carica(s, TIPO_AZIONI) for s in INDICI}, pagati, ultima, oggi_ny)
+    avvisi_div += [errore_pagati] if errore_pagati else []
 
     # i diari del demo, e i giorni in cui serve l'ampiezza
     diari = [(breve, nome, d[d["giorno"] <= ultima], int((d["giorno"] > ultima).sum())) for breve, nome, d in leggi_diari()]
@@ -902,11 +1059,14 @@ def calcola(fonte) -> dict:
             giorni_amp |= set(sere.loc[sere["ampiezza_decisa"], "giorno"]) | {sere["giorno"].iloc[0]}
             giorni_amp |= {g for g in sere["giorno"] if decisioni_ricerca(g, calendario)["ampiezza"]}
     giorni_amp = sorted(giorni_amp)
-    elenchi = elenchi_dei_membri(giorni_amp, fonte.composizione_ricerca(), fonte.membri_demo())
+    composizione, demo_membri = fonte.composizione_ricerca(), fonte.membri_demo()
+    elenchi = elenchi_dei_membri(giorni_amp, composizione, demo_membri)
+    info = info_elenchi(giorni_amp, composizione, demo_membri[1], fonte.cambi_membri_demo())
     simboli = sorted(set().union(*[set(x[0]) for x in elenchi.values()]))
     falliti += scarica(fonte, simboli, INIZIO_MEMBRI, ultima)
     rett_membri, senza = carica_membri(simboli, ultima)
     amp_serie = amp.serie_ampiezza(rett_membri, lambda g: elenchi[g][0], giorni_amp)
+    conteggi = conteggi_ampiezza(rett_membri, lambda g: elenchi[g][0], giorni_amp)
     mancano = [g for g in giorni_amp if g not in amp_serie.index]
     servono = [g for g in [giorno_ampiezza_partenza(calendario), *fine_mese_fra(calendario, PRIMO, ultima)] if g in mancano]
     if servono:          # senza, la regola a tavolino salterebbe la decisione di fine mese senza dirlo
@@ -947,13 +1107,16 @@ def calcola(fonte) -> dict:
         calma = {(g, s): quota_calma(indici[s][1], g) for g in giorni_sere for s in INDICI}
         ampiezza = {g: float(amp_serie[g]) for g in giorni_sere if g in amp_serie.index}
         demo.append({"breve": breve, "nome": nome, "oltre_ultima": oltre, "nuovo": breve == "diario nuovo",
-                     **confronta_diario(d, calma, ampiezza, calendario, COMUNICATI), "valori": valori_a_confronto(d, misc["g"])})
+                     **confronta_diario(d, calma, ampiezza, calendario, COMUNICATI, conteggi, info),
+                     "valori": valori_a_confronto(d, misc["g"])})
+    tavolino = [giorno_ampiezza_partenza(calendario), *fine_mese_fra(calendario, PRIMO, ultima)]
 
     return {"quando": datetime.now(UTC), "fonte": fonte.nome, "dal": misc["g"].index.min(), "al": ultima, "n": len(misc["g"]),
             "partenza": partenza, "parti": parti, "miscela": misc, "nuovi": nuovi, "confronto": confronto, "accanto": accanto,
             "demo": demo, "elenchi": {g: elenchi[g][1] for g in giorni_amp}, "ampiezza": amp_serie, "senza": senza,
             "falliti": falliti, "mancano_ampiezza": mancano, "buchi": buchi, "comunicati": comunicati,
-            "esclusi": {s: sorted(minuti[s][1]) for s in INDICI}, "membri": len(simboli), "dividendi": dividendi}
+            "esclusi": {s: sorted(minuti[s][1]) for s in INDICI}, "membri": len(simboli), "dividendi": dividendi,
+            "avvisi_dividendi": avvisi_div, "conteggi": conteggi, "conteggi_tavolino": {g: conteggi[g] for g in tavolino}}
 
 
 # --- il testo ---------------------------------------------------------------------------------------------------------------------
@@ -989,7 +1152,11 @@ def testo(c: dict, vecchio: str | None = None) -> list[str]:
              f"{', '.join(str(x) for x in c['esclusi']['QQQ']) or 'nessuno'}; giorni senza barre al minuto "
              f"{', '.join(c['buchi']['SPY'] + c['buchi']['QQQ']) or 'nessuno'}.",
              f"* **I dividendi di Alpaca** nella finestra (da leggere: l'elenco di Alpaca non è completo, `METODO.md` sezione 3): SPY "
-             f"{c['dividendi']['SPY']}, QQQ {c['dividendi']['QQQ']}.",
+             f"{c['dividendi']['SPY']}, QQQ {c['dividendi']['QQQ']}."
+             + (" **Avviso**: " + "; ".join(c["avvisi_dividendi"]) + "." if c["avvisi_dividendi"] else ""),
+             "* **I titoli che contano nell'ampiezza a tavolino** (con 200 chiusure valide, sui membri dell'elenco): "
+             + "; ".join(f"{g} {k} su {m}" + (" (**avviso**: sotto il 90%)" if k < COPERTURA_MINIMA * m else "")
+                         for g, (k, m) in c["conteggi_tavolino"].items()) + ".",
              "* **L'elenco dei membri** per l'ampiezza: " + "; ".join(f"{g} {f}" for g, f in c["elenchi"].items()) + f". Titoli: "
              f"{c['membri']}; senza prezzi utilizzabili {len(c['senza'])}" + (f" ({', '.join(c['senza'][:15])}"
                                                                               + (", …" if len(c["senza"]) > 15 else "") + ")" if c["senza"] else "")
@@ -998,7 +1165,7 @@ def testo(c: dict, vecchio: str | None = None) -> list[str]:
              f"* Giorni della miscela senza tutte e sei le parti: {', '.join(str(x) for x in c['miscela']['giorni_senza_tutte']) or 'nessuno'}. "
              f"Ordini rifiutati dal simulatore: {sum(p[k]['rifiutati'] for k in PARTI)}.", "",
              "| Serie | Sedute | Guadagno con i costi | SPY stessi giorni | Differenza | Giorni investiti | Esposizione media | Ordini "
-             "(passato per le stesse sedute) | Beta |", "|---|---|---|---|---|---|---|---|---|"]
+             f"(passato per le stesse sedute) | Beta (dal {nv[MISCELA]['beta_dal']}) |", "|---|---|---|---|---|---|---|---|---|"]
     for k in SERIE:
         x = nv[k]
         righe.append(f"| {k} | {x['giorni']} | {_p(x['guadagno'])} | {_p(x['spy'])} | {_p(x['differenza'])} | {x['investiti']:.0%} | "
@@ -1007,14 +1174,16 @@ def testo(c: dict, vecchio: str | None = None) -> list[str]:
     prima = segnalate_prima(vecchio)
     ripetute = sorted(set(segnalate) & set(prima[1])) if prima else []
     righe += ["", "### Il confronto con il passato (tutte le finestre di N sedute delle serie salvate 2016-2024, N le sedute nuove)", "",
-              "| Serie | Finestre di N sedute (N; primo giorno della prima → dell'ultima) | Percentile del guadagno | Percentile della "
-              "differenza | 5° percentile della differenza | Beta | Beta del passato (5°–95°) | Da guardare |",
-              "|---|---|---|---|---|---|---|---|"]
+              "| Serie | Finestre di N sedute (N; primo giorno della prima → dell'ultima) | Percentile del guadagno | **1.** Differenza "
+              "(percentile; soglia: il 5° percentile) | **2.** Beta senza il primo giorno (intervallo del passato, 5°–95°) | Da guardare |",
+              "|---|---|---|---|---|---|"]
     for k in SERIE:
         x, y = nv[k], cf[k]
-        righe.append(f"| {k} | {y['finestre']} ({y['n']}; {y['dal']} → {y['al']}) | {_n(y['perc_guadagno'], 1)} | {_n(y['perc_differenza'], 1)} | "
-                     f"{_p(y['p5_differenza'])} | {_n(x['beta'])} | {_n(y['beta_5'])} – {_n(y['beta_95'])} | "
-                     f"{'**sì**: ' + '; '.join(y['motivi']) if y['da_guardare'] else 'no'} |")
+        guardare = ("**sì**: " + "; ".join(y["motivi"])) if y["da_guardare"] else "no"
+        guardare += "".join(f" (avviso: {a}, non conta)" for a in y["avvisi"])
+        righe.append(f"| {k} | {y['finestre']} ({y['n']}; {y['dal']} → {y['al']}) | {_n(y['perc_guadagno'], 1)} | "
+                     f"{_p(x['differenza'])} (percentile {_n(y['perc_differenza'], 1)}; soglia {_p(y['p5_differenza'])}) | "
+                     f"{_n(x['beta'])} ({_n(y['beta_5'])} – {_n(y['beta_95'])}) | {guardare} |")
     righe += ["", f"Serie da guardare: {', '.join(segnalate) or 'nessuna'}.", "",
               f"* **Il caso, scritto prima**: una serie che si comporta come il passato viene segnalata per caso circa una volta su sette; "
               f"su sette serie se ne aspetta circa una. Una sola è attesa; sono un segnale due serie segnalate ({len(segnalate)} oggi), "
@@ -1032,34 +1201,49 @@ def testo(c: dict, vecchio: str | None = None) -> list[str]:
 
 def _testo_demo(d: dict) -> list[str]:
     righe = [f"#### {d['nome']}", "",
-             f"Sere «sera» confrontate: {d['sere']}; altre righe del diario (non confrontate): "
+             f"Sere «sera» confrontate: {d['sere']}; sere mancanti (sedute senza riga «sera»): {len(d['mancanti'])}"
+             + (f" ({', '.join(str(x) for x in d['mancanti'])})" if d["mancanti"] else "") + "; altre righe del diario (non confrontate): "
              + (", ".join(f"{k} {v}" for k, v in d["altre"].items()) or "nessuna")
              + (f"; sere dopo l'ultima seduta chiusa (fuori): {d['oltre_ultima']}" if d["oltre_ultima"] else "") + ".", ""]
     if not d["righe"]:
         return righe + ["Nessuna sera da confrontare.", ""]
-    righe += ["| Sera | Banca centrale (demo / regola) | Calma SPY (demo / regola) | Calma QQQ (demo / regola) | Ampiezza (demo / regola) | "
-              "Decisioni (demo / regola) | Esito |", "|---|---|---|---|---|---|---|"]
+    righe += ["| Sera | Banca centrale (demo / regola) | Calma SPY (demo / regola) | Calma QQQ (demo / regola) | Ampiezza (demo / regola; "
+              "titoli validi su membri) | Decisioni (demo / regola) | Esito |", "|---|---|---|---|---|---|---|"]
+    parole = lambda x: " e ".join(k for k in ("calma", "ampiezza") if x[k]) or "nessuna"  # noqa: E731
     for r in d["righe"]:
+        oltre = [v for v, e, _ in r["esiti"] if e == "oltre"]
+        if r["mancante"]:
+            riprese = [f"{v} {s}" for v, e, s in r["esiti"] if e == "ripresa"]
+            esito = ("**oltre**: " + ", ".join(oltre)) if oltre else ("; ".join(riprese) if riprese else "nessuna decisione della regola")
+            righe.append(f"| {r['giorno']} | **sera mancante** | — | — | — | — | {esito} |")
+            continue
         (fd, fr), a = r["fed"], r["ampiezza"]
 
         def calma(s):
             h, q = r[f"calma_{s}"]
             return f"{h:.4f} / {_n(q, 4)}"
         amp_ = f"{a[0]:.2f}" + (f" ({a[2]:.1f}%)" if not np.isnan(a[2]) else "") + " / " + (
-            f"{quota_ampiezza(a[1]):.2f} ({100 * a[1]:.1f}%)" if not np.isnan(a[1]) else "—")
+            f"{quota_ampiezza(a[1]):.2f} ({100 * a[1]:.1f}%)" if not np.isnan(a[1]) else "—") + (
+            f"; {a[3][0]} su {a[3][1]}" if a[3] else "")
         if r["decisioni"] is None:
             dec = "(stesso giorno)"
         else:
             dd, dr = r["decisioni"]
-            parole = lambda x: " e ".join(k for k in ("calma", "ampiezza") if x[k]) or "nessuna"  # noqa: E731
             dec = f"{parole(dd)} / {parole(dr)}"
-        oltre = [v for v, e, _ in r["esiti"] if e == "oltre"]
         nc = [v for v, e, _ in r["esiti"] if e == "non confrontabile"]
-        esito = ("**oltre**: " + ", ".join(oltre)) if oltre else ("non confrontabile: " + ", ".join(nc)) if nc else "uguale"
+        if r["partenza"]:
+            esito = "partenza del demo (sezione a parte)" + (f": oltre la tolleranza {', '.join(oltre)}" if oltre else "")
+        else:
+            esito = ("**oltre**: " + ", ".join(oltre)) if oltre else ("non confrontabile: " + ", ".join(nc)) if nc else "uguale"
         righe.append(f"| {r['giorno']} | {fd:g} / {fr:g} | {calma('SPY')} | {calma('QQQ')} | {amp_} | {dec} | {esito} |")
+    if d["partenza"]:
+        righe += ["", f"**La partenza del demo (deviazione scritta)**: la prima sera del diario, il {d['partenza'][0]['giorno']}. Alla "
+                  "partenza il demo decide subito la calma e l'ampiezza (`MISCELA.md`, «La partenza»): questa sera sta fuori dalle "
+                  "differenze oltre la tolleranza e dal conto degli errori possibili. I confronti, da leggere:", ""]
+        righe += [f"* {x['voce']}: {x['esito']} ({x['spiega']})." for x in d["partenza"]]
     righe += ["", f"**Differenze oltre la tolleranza: {len(d['differenze'])}**"
-              + (f" (con la causa trovata: {sum(1 for x in d['differenze'] if not x['causa'].startswith('causa non trovata'))})"
-                 if d["differenze"] else "") + ".", ""]
+              + (f" (con la causa trovata: {sum(1 for x in d['differenze'] if x['causa'] != NON_TROVATA)})" if d["differenze"] else "")
+              + ".", ""]
     righe += [f"* {x['giorno']}, {x['voce']}: {x['spiega']}. Causa: {x['causa']}." for x in d["differenze"]]
     righe += [f"* {x['giorno']}, {x['voce']}: non confrontabile ({x['spiega']})." for x in d["non_confrontabili"]]
     if d["differenze"] or d["non_confrontabili"]:
@@ -1085,13 +1269,16 @@ def schermo(c: dict) -> list[str]:
     righe = [f"Misura 75: dal {c['dal']} al {c['al']} ({c['n']} sedute); {c['fonte']}"]
     for k in SERIE:
         x, y = c["nuovi"][k], c["confronto"][k]
-        righe.append(f"{k}: {_p(x['guadagno'])}, differenza con lo SPY {_p(x['differenza'])} (percentile {_n(y['perc_differenza'], 0)}), "
-                     f"beta {_n(x['beta'])} [{_n(y['beta_5'])}, {_n(y['beta_95'])}]" + (" DA GUARDARE" if y["da_guardare"] else ""))
+        righe.append(f"{k}: {_p(x['guadagno'])}, differenza con lo SPY {_p(x['differenza'])} (percentile {_n(y['perc_differenza'], 0)}, "
+                     f"soglia {_p(y['p5_differenza'])}), beta {_n(x['beta'])} [{_n(y['beta_5'])}, {_n(y['beta_95'])}]"
+                     + (" DA GUARDARE" if y["da_guardare"] else "") + "".join(f" (avviso: {a})" for a in y["avvisi"]))
     righe.append(f"Serie da guardare: {', '.join(_da_guardare(c)) or 'nessuna'}")
     for d in c["demo"]:
-        trovate = sum(1 for x in d["differenze"] if not x["causa"].startswith("causa non trovata"))
-        righe.append(f"Demo ({d['breve']}): {d['sere']} sere; oltre la tolleranza {len(d['differenze'])} (con la causa {trovate}); "
-                     f"non confrontabili {len(d['non_confrontabili'])}")
+        trovate = sum(1 for x in d["differenze"] if x["causa"] != NON_TROVATA)
+        partenza = sum(1 for x in d["partenza"] if x["esito"] == "oltre" and not x["voce"].startswith("decisione"))
+        righe.append(f"Demo ({d['breve']}): {d['sere']} sere, {len(d['mancanti'])} mancanti; oltre la tolleranza {len(d['differenze'])} "
+                     f"(con la causa {trovate}); non confrontabili {len(d['non_confrontabili'])}; partenza: quote oltre la tolleranza "
+                     f"{partenza} (fuori dal conto)")
     return righe[:19]
 
 

@@ -38,6 +38,9 @@ def test_il_beta_e_la_pendenza_sullo_spy():
     assert m075.beta(2 * x + 0.001, x) == pytest.approx(2.0)
     assert m075.beta(np.zeros(5), x) == 0.0                                   # tutta in contanti: beta zero
     assert np.isnan(m075.beta(x, np.full(5, 0.01)))                           # lo SPY fermo: niente beta
+    fermo = np.full(3, 0.1)                                                   # valori uguali: varianza minuscola ma non zero
+    assert ((fermo - fermo.mean()) ** 2).sum() > 0
+    assert np.isnan(m075.beta([0.01, -0.02, 0.03], fermo))
     assert np.isnan(m075.beta(x[:3], x))
     y = np.array([0.02, 0.0, 0.01, -0.01, 0.0])
     assert m075.beta(y, x) == pytest.approx(np.cov(x, y)[0, 1] / np.var(x, ddof=1))
@@ -52,9 +55,15 @@ def test_le_finestre_di_n_sedute_una_per_giorno_di_partenza_sui_giorni_in_comune
     assert f["guadagno"].iloc[0] == pytest.approx(1.01 * 1.02 * 0.99 - 1)
     assert f["spy"].iloc[0] == pytest.approx(1.0 * 1.01 * 1.01 - 1)
     assert f["differenza"].iloc[0] == pytest.approx(f["guadagno"].iloc[0] - f["spy"].iloc[0])
-    assert f["beta"].iloc[2] == pytest.approx(m075.beta([-0.01, 0.0, 0.03], [0.01, -0.01, 0.02]))     # dal 7 al 9 gennaio
+    # il beta di ogni finestra lascia fuori il suo primo giorno, come sui giorni nuovi: la finestra dal 7 al 9 gennaio usa l'8 e il 9
+    assert f["beta"].iloc[2] == pytest.approx(m075.beta([0.0, 0.03], [-0.01, 0.02]))
+    assert np.isnan(f["beta"].iloc[0])                                        # il 6 e il 7 gennaio lo SPY è fermo (0,01 e 0,01)
     with pytest.raises(ValueError):
         m075.finestre(r, spy, 6)
+    with pytest.raises(ValueError):
+        m075.finestre(r, spy, 2)                                              # il beta vuole almeno due giorni dopo il primo
+    piatto = pd.Series([0.1] * 5, index=giorni[1:])                           # lo SPY fermo: niente beta, anche con l'arrotondamento
+    assert m075.finestre(r, piatto, 3)["beta"].isna().all()
     assert m075.guadagni_finestre(r, 6)[0] == pytest.approx(np.prod(1 + r.to_numpy()) - 1)
 
 
@@ -74,7 +83,20 @@ def test_la_segnalazione_con_le_due_condizioni():
     assert m075.segnalazione(0.0, b5 - 1e-6, fin)["da_guardare"]                                          # condizione 2, sotto
     assert not m075.segnalazione(0.0, b5, fin)["da_guardare"]
     assert len(m075.segnalazione(-0.5, 5.0, fin)["motivi"]) == 2                                          # basta una: qui tutte e due
-    assert m075.segnalazione(0.0, float("nan"), fin)["da_guardare"]                                      # non calcolabile: a mano
+    s = m075.segnalazione(0.0, float("nan"), fin)                                                       # non calcolabile: avviso
+    assert not s["da_guardare"] and s["motivi"] == [] and s["avvisi"] == ["beta non calcolabile"]
+    s = m075.segnalazione(-0.5, float("nan"), fin)                                                      # la condizione 1 vale lo stesso
+    assert s["da_guardare"] and s["motivi"] == ["differenza sotto il 5° percentile"]
+
+
+def test_il_beta_dei_giorni_nuovi_lascia_fuori_il_giorno_d_ingresso():
+    giorni = [date(2026, 10, 1), date(2026, 10, 2), date(2026, 10, 5), date(2026, 10, 6)]
+    spy = pd.Series([0.03, 0.01, -0.02, 0.01], index=giorni)
+    g = pd.Series([-0.05, 0.02, -0.04, 0.02], index=giorni)                   # il 1° ottobre dall'apertura: va contro lo SPY
+    x = m075.numeri(g, spy, pd.Series(1.0, index=giorni), pd.Series(True, index=giorni), 1)
+    assert x["beta"] == pytest.approx(2.0) and x["beta_dal"] == date(2026, 10, 2)
+    assert x["guadagno"] == pytest.approx(np.prod(1 + g.to_numpy()) - 1)    # guadagno e differenza dal 1° ottobre
+    assert x["differenza"] == pytest.approx(x["guadagno"] - (np.prod(1 + spy.to_numpy()) - 1))
 
 
 # --- le tolleranze del confronto con il demo ---------------------------------------------------------------------------------------
@@ -99,6 +121,17 @@ def test_la_calma_tenuta_dal_demo_va_bene_se_la_ricerca_resta_dentro_la_soglia_c
     assert m075.esito_calma(0.4474, 0.4474, float("nan"), True, False)[0] == "non confrontabile"
 
 
+def test_il_margine_dell_arrotondamento_a_4_decimali_della_calma():
+    # un cambio appena sotto la soglia con la quota del diario, ma dentro con l'arrotondamento: non è «oltre»
+    h = round(0.5 + 0.10 / 0.98 - 0.00002, 4)
+    assert abs(h - 0.5) * 0.98 <= 0.10 < (abs(h - 0.5) + 0.00005) * 0.98
+    assert m075.esito_calma(0.5, h, h, True, False)[0] == "uguale"
+    assert m075.esito_calma(0.5, 0.5 + 0.09, 0.59, True, False)[0] == "oltre"                    # sotto la soglia anche col margine
+    # nelle sere senza cambio il margine si toglie dalla distanza dalla soglia
+    q = 0.4474 + 0.10 / 0.98 + 0.02 + 0.00004
+    assert m075.esito_calma(0.4474, 0.4474, q, True, False)[0] == "uguale"
+
+
 def test_la_calma_non_cambia_nelle_sere_senza_decisione():
     assert m075.esito_calma(0.7239, 0.7239, float("nan"), False, False)[0] == "uguale"
     assert m075.esito_calma(0.7239, 0.70, float("nan"), False, False)[0] == "oltre"
@@ -114,6 +147,13 @@ def test_l_ampiezza_quota_uguale_e_membri_entro_2_punti():
     assert m075.esito_ampiezza(0.98, 0.98, float("nan"), float("nan"), False, False)[0] == "uguale"
     assert m075.esito_ampiezza(0.98, 0.49, float("nan"), float("nan"), False, False)[0] == "oltre"
     assert m075.esito_ampiezza(0.98, 0.98, float("nan"), 60.6, True, False)[0] == "non confrontabile"
+
+
+def test_l_ampiezza_sotto_il_90_per_cento_dei_membri_non_si_confronta():
+    e = m075.esito_ampiezza(0.98, 0.98, 0.606, 60.6, True, False, (452, 503))                 # 89,9%
+    assert e[0] == "non confrontabile" and "452" in e[1]
+    e = m075.esito_ampiezza(0.98, 0.98, 0.606, 60.6, True, False, (453, 503))                 # 90,1%
+    assert e[0] == "uguale" and "453 titoli validi su 503" in e[1]
 
 
 def test_le_sere_di_decisione_della_ricerca():
@@ -256,7 +296,7 @@ def test_la_lettura_del_diario_archiviato():
         date(2026, 11, 11): 66.5, date(2026, 11, 30): 60.6}
     assert set(d.loc[d["calma_decisa"], "giorno"]) == {date(2026, 11, 11), date(2026, 11, 13), date(2026, 11, 20), date(2026, 11, 27),
                                                       date(2026, 12, 4)}
-    assert not d["in_ritardo"].any()
+    assert not d["calma_in_ritardo"].any() and not d["ampiezza_in_ritardo"].any()
     assert (d.loc[d["giorno"] == date(2026, 11, 27), ["calma_SPY", "calma_QQQ"]].to_numpy() == [[0.5065, 0.3342]]).all()
 
 
@@ -270,10 +310,11 @@ def test_il_demo_uguale_alle_regole_ha_solo_le_differenze_della_partenza():
     d = m075.leggi_diario(m075.DIARIO_ARCHIVIO)
     calma, amp_ = _uguali(d)
     c = m075.confronta_diario(d, calma, amp_, CAL, m075.COMUNICATI)
-    assert c["sere"] == 18 and len(c["righe"]) == 18 and c["non_confrontabili"] == []
-    assert [(x["giorno"], x["voce"]) for x in c["differenze"]] == [(date(2026, 11, 11), "decisione (calma)"),
-                                                                   (date(2026, 11, 11), "decisione (ampiezza)")]
-    assert all(x["causa"].startswith("la prima sera del diario") for x in c["differenze"])
+    assert c["sere"] == 18 and len(c["righe"]) == 18 and c["non_confrontabili"] == [] and c["mancanti"] == []
+    assert c["differenze"] == []                                     # la partenza dell'11 novembre sta in una sezione sua
+    assert {(x["voce"], x["esito"]) for x in c["partenza"] if x["esito"] == "oltre"} == {("decisione (calma)", "oltre"),
+                                                                                       ("decisione (ampiezza)", "oltre")}
+    assert all(x["giorno"] == date(2026, 11, 11) for x in c["partenza"])
 
 
 def test_il_demo_che_sbaglia_una_quota_si_vede_in_una_sera():
@@ -284,11 +325,52 @@ def test_il_demo_che_sbaglia_una_quota_si_vede_in_una_sera():
     amp_[date(2026, 11, 30)] = 0.49                       # la regola dice 0,49 (e 49% contro 60,6%)
     c = m075.confronta_diario(d, calma, amp_, CAL, m075.COMUNICATI)
     oltre = {(x["giorno"], x["voce"]): x for x in c["differenze"]}
-    assert set(oltre) == {(date(2026, 11, 11), "decisione (calma)"), (date(2026, 11, 11), "decisione (ampiezza)"),
-                          (date(2026, 11, 27), "calma SPY"), (date(2026, 11, 20), "calma QQQ"), (date(2026, 11, 30), "ampiezza")}
+    assert set(oltre) == {(date(2026, 11, 27), "calma SPY"), (date(2026, 11, 20), "calma QQQ"), (date(2026, 11, 30), "ampiezza")}
     assert "l'avrebbe cambiata" in oltre[(date(2026, 11, 20), "calma QQQ")]["spiega"]
     assert "meno di 2 punti dal 50%" in oltre[(date(2026, 11, 30), "ampiezza")]["causa"]
-    assert oltre[(date(2026, 11, 27), "calma SPY")]["causa"].startswith("causa non trovata")
+    assert oltre[(date(2026, 11, 27), "calma SPY")]["causa"] == m075.NON_TROVATA
+
+
+def test_le_sere_mancanti():
+    d = m075.leggi_diario(m075.DIARIO_ARCHIVIO)
+    calma, amp_ = _uguali(d)
+    senza = d[~d["giorno"].isin([date(2026, 11, 18), date(2026, 11, 20)])].reset_index(drop=True)
+    c = m075.confronta_diario(senza, calma, amp_, CAL, m075.COMUNICATI)
+    assert c["mancanti"] == [date(2026, 11, 18), date(2026, 11, 20)]
+    # il 18 non è una sera di decisione: si scrive e basta; il 20 (venerdì) sì: conta come differenza
+    assert [(x["giorno"], x["voce"], x["causa"]) for x in c["differenze"]] == [
+        (date(2026, 11, 20), "decisione (calma)", m075.NON_TROVATA)]
+
+
+def test_la_sera_mancante_ripresa_in_ritardo_non_conta_ma_la_decisione_in_ritardo_si():
+    d = m075.leggi_diario(m075.DIARIO_ARCHIVIO)
+    calma, amp_ = _uguali(d)
+    d = d[d["giorno"] != date(2026, 11, 27)].copy()                 # il venerdì 27 manca: il demo riprende la calma lunedì 30
+    k = d.index[d["giorno"] == date(2026, 11, 30)][0]
+    d.loc[k, "note"] = "calma decisa in ritardo: la sera di fine settimana era saltata; calma {'SPY': 0.5065}; ampiezza 60.6%"
+    d.loc[k, ["calma_decisa", "calma_in_ritardo"]] = True
+    calma[(date(2026, 11, 30), "SPY")], calma[(date(2026, 11, 30), "QQQ")] = 0.5065, 0.3342
+    c = m075.confronta_diario(d.reset_index(drop=True), calma, amp_, CAL, m075.COMUNICATI)
+    assert c["mancanti"] == [date(2026, 11, 27)]
+    assert [(x["giorno"], x["voce"]) for x in c["differenze"]] == [(date(2026, 11, 30), "decisione (calma)")]
+    assert c["differenze"][0]["causa"].startswith("calma decisa in ritardo")
+    mancante = next(r for r in c["righe"] if r["giorno"] == date(2026, 11, 27))
+    assert mancante["mancante"] and mancante["esiti"][0][1] == "ripresa"
+
+
+def test_la_causa_dell_elenco_dei_membri_letto_dopo_quella_sera():
+    d = m075.leggi_diario(m075.DIARIO_ARCHIVIO)
+    calma, amp_ = _uguali(d)
+    amp_[date(2026, 11, 30)] = 0.57                                  # 57% contro 60,6%: oltre 2 punti, la quota resta 0,98
+    info = m075.info_elenchi([date(2026, 11, 11), date(2026, 11, 30)], None, "2026-12-01", (7, 6))
+    c = m075.confronta_diario(d, calma, amp_, CAL, m075.COMUNICATI, elenchi=info)
+    assert [x["causa"] for x in c["differenze"]] == [
+        "elenco dei membri letto dopo quella sera (il 2026-12-01; all'ultima lettura entrati 7, usciti 6 titoli)"]
+    info = m075.info_elenchi([date(2026, 11, 30)], None, "2026-11-27", (7, 6))  # letto prima: non spiega niente
+    c = m075.confronta_diario(d, calma, amp_, CAL, m075.COMUNICATI, elenchi=info)
+    assert [x["causa"] for x in c["differenze"]] == [m075.NON_TROVATA]
+    ricerca = m075.info_elenchi([date(2026, 11, 30)], (lambda g: [], date(2026, 12, 31)), "2026-12-01", (7, 6))
+    assert ricerca[date(2026, 11, 30)]["fonte"] == "ricerca"
 
 
 def test_la_banca_centrale_della_vigilia_si_confronta():
@@ -308,6 +390,47 @@ def test_il_valore_del_demo_contro_la_miscela_a_tavolino():
     assert v[1]["giorni_tavolino"] == 2 and v[1]["tavolino"] == pytest.approx(0.99 * 1.005 - 1)
     assert v[1]["tavolino_dall_inizio"] == pytest.approx(1.02 * 0.99 * 1.005 - 1)
     assert v[1]["demo_dall_inizio"] == pytest.approx(-0.0001)
+
+
+# --- i titoli dell'ampiezza, i dividendi, la fine dei dati -------------------------------------------------------------------------
+def test_i_titoli_che_contano_nell_ampiezza():
+    giorni = _cal("2026-01-02", "2026-12-31")
+    rett = {"A": pd.Series(np.arange(len(giorni)) + 1.0, index=giorni),
+            "B": pd.Series(np.arange(len(giorni)) + 1.0, index=giorni),
+            "C": pd.Series(np.arange(150) + 1.0, index=giorni[-150:])}        # solo 150 chiusure: non conta
+    g = giorni[-1]
+    assert m075.conteggi_ampiezza(rett, lambda x: ["A", "B", "C", "D"], [g]) == {g: (2, 4)}   # D senza prezzi
+    assert m075.conteggi_ampiezza({}, lambda x: ["A"], [g]) == {g: (0, 1)}
+
+
+def test_gli_avvisi_sui_dividendi_staccati_e_non_pagati():
+    az = pd.DataFrame({"data": [date(2026, 9, 19), date(2026, 12, 18), date(2026, 12, 21)], "tipo": "dividendo",
+                       "rapporto": 1.0, "importo": 1.8})
+    pagati = pd.DataFrame({"simbolo": ["SPY", "SPY"], "stacco": [date(2026, 9, 19), date(2026, 12, 18)],
+                           "pagamento": [date(2026, 10, 31), date(2027, 1, 30)], "importo": 1.8})
+    a = m075.avvisi_dividendi({"SPY": az, "QQQ": None}, pagati, date(2026, 12, 21), date(2026, 12, 22))
+    assert len(a) == 2                                                        # il 19 settembre è prima della finestra
+    assert "staccato il 2026-12-18 e pagato il 2027-01-30" in a[0]
+    assert "2026-12-21 senza data di pagamento" in a[1]
+    assert m075.avvisi_dividendi({"SPY": az}, pagati, date(2026, 12, 4), date(2026, 12, 6)) == []
+    assert "non letta" in m075.avvisi_dividendi({"SPY": az}, None, date(2026, 12, 21), date(2026, 12, 22))[0]
+
+
+def test_i_dati_devono_arrivare_all_ultima_seduta():
+    _, rett = _barre("2026-11-02", "2026-12-04")
+    t = pd.date_range("2026-12-04 14:30", periods=3, freq="min", tz="UTC")
+    seduta = pd.DataFrame({"close": 1.0}, index=t)
+    indici = {s: (None, rett) for s in m075.INDICI}
+    minuti = {s: (seduta, set()) for s in m075.INDICI}
+    m075.controlla_fine_dei_dati(indici, minuti, date(2026, 12, 4))
+    with pytest.raises(RuntimeError, match="barre al giorno di SPY arrivano al 2026-12-04"):
+        m075.controlla_fine_dei_dati(indici, minuti, date(2026, 12, 7))
+    corto = {s: (None, rett.loc[:date(2026, 12, 3)]) for s in m075.INDICI}
+    with pytest.raises(RuntimeError, match="barre al giorno"):
+        m075.controlla_fine_dei_dati(corto, minuti, date(2026, 12, 4))
+    ieri = {s: (seduta.set_axis(t - pd.Timedelta(days=1)), set()) for s in m075.INDICI}
+    with pytest.raises(RuntimeError, match="barre al minuto della seduta di SPY arrivano al 2026-12-03"):
+        m075.controlla_fine_dei_dati(indici, ieri, date(2026, 12, 4))
 
 
 # --- i membri, l'ultima seduta, il file dei risultati -------------------------------------------------------------------------------
@@ -352,7 +475,11 @@ def test_il_conto_intero_con_prezzi_finti(tmp_path, monkeypatch):
         assert min(c["parti"][k]["g"].index) == m075.PRIMO and len(c["parti"][k]["g"]) == c["n"]
     assert c["parti"]["P007_SPY"]["ordini"] == 2                                  # il comunicato del 28 ottobre: entra ed esce
     assert set(c["confronto"]) == set(m075.SERIE) and all(c["confronto"][k]["n"] == c["n"] for k in m075.SERIE)
-    assert c["demo"][0]["sere"] == 18 and c["demo"][0]["breve"] == "archivio"
+    assert c["demo"][0]["sere"] == 18 and c["demo"][0]["breve"] == "archivio" and c["demo"][0]["mancanti"] == []
+    assert all(x["giorno"] == date(2026, 11, 11) for x in c["demo"][0]["partenza"])
+    assert set(c["conteggi_tavolino"]) == {date(2026, 9, 30), date(2026, 10, 30), date(2026, 11, 30)}
+    assert c["conteggi_tavolino"][date(2026, 9, 30)] == (25, 25) and c["avvisi_dividendi"] == []
+    assert c["nuovi"]["P015_SPY"]["beta_dal"] == date(2026, 10, 2)
     assert (tmp_path / "dati" / "SPY" / f"{m075.TIPO_GIORNO}.csv.gz").exists()
     assert not (tmp_path / "dati" / "SPY" / "1Day_raw.csv.gz").exists()
     righe = m075.testo(c)
