@@ -118,3 +118,13 @@ con il guadagno medio misurato fin lì. Soldi veri mai, se non su richiesta espl
   * **il prezzo di riferimento** (la chiusura della candela da cui si calcolano stop e obiettivo) resta nel diario e nei file dei
     giorni, uno per operazione: è il dato della nostra decisione, come stop e obiettivo, e serve a misurare il costo vero dell'ingresso
     (`resoconto.md`). È l'unico prezzo di borsa che si tiene; i prezzi scaricati per calcolare le candele restano fuori dal repository.
+
+* **6 dicembre 2026 — la ripartenza pulita su un conto demo nuovo.** Il proprietario: «puliamo del tutto i dati del paper per le 3
+  strategie e ricominciamo puliti da lunedì, voglio vedere i trade ogni gg»; ha azzerato lui il conto demo di Alpaca («fatto ma ho messo
+  30k per essere più reali») e, visti i numeri (con 1'000 a strategia la prima candela e la miscela non comprerebbero nemmeno un'azione
+  intera), ha scelto **10'000 dollari virtuali per strategia** (un terzo del conto; risposta alla domanda della sessione del 6 dicembre).
+  I dati del periodo vecchio sono in `archivio/2026-12-04/` (non si cancella niente). La fotografia della partenza è scritta a mano
+  (`conto_condiviso.json`: conto 30'000, partenza il 6 dicembre). Il capitale di ogni strategia sta in `conto.py`
+  (`CAPITALE_STRATEGIA`); prima di ogni ordine il valore virtuale si controlla (fermo se è zero, negativo o sopra tre volte il capitale).
+  I lavori di GitHub salvano un file alla volta (prima un file mancante faceva saltare tutto il salvataggio). Revisione separata:
+  `REVISIONE_RIPARTENZA.md`. Da qui la misura in avanti è nuova. Con 10'000 le quantità sono piccole (azioni intere): la prima candela ha circa 980 dollari per posto: le azioni che costano di più si saltano quel giorno, e la commissione minima pesa di più. Se il conto scende sotto 25'000 dollari, Alpaca blocca le compravendite nello stesso giorno (il messaggio della sera avvisa sotto 26'000).

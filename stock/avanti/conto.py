@@ -1,7 +1,7 @@
 """Il conto demo condiviso fra la prima candela, la miscela (decisione del proprietario, 12 novembre 2026: «per la miscela [...] usa
 quello attuale») e la prova 45 (decisione del 23 novembre 2026: «metti la prova 45 sul demo», `GAMMA.md`). Le strategie stanno nello
 stesso conto di Alpaca ma non si toccano: si dividono per **titolo** (la miscela compra solo SPY e QQQ, la prova 45 solo VOO, mai fra
-le azioni della prima candela) e ognuna ha il suo **capitale virtuale** di 100'000 dollari, su cui calcola le quantità e il
+le azioni della prima candela) e ognuna ha il suo **capitale virtuale** (10'000 dollari dal 7 dicembre 2026), su cui calcola le quantità e il
 rendimento. Il conto vero ha quindi più esposizione del suo valore: è solo il contenitore; il risultato di ciascuna si legge sul suo
 capitale.
 
@@ -22,8 +22,13 @@ STATO = QUI / "conto_condiviso.json"
 VALORI = QUI / "valori.csv"
 SIMBOLI_MISCELA = ("SPY", "QQQ")
 SIMBOLI_GAMMA = ("VOO",)             # la prova 45 sul demo (GAMMA.md, regola 3)
-CAPITALE_MISCELA = 100_000.0
-CAPITALE_GAMMA = 100_000.0
+# Dal 7 dicembre 2026 (ripartenza pulita su un conto demo nuovo da 30'000 dollari, decisione del proprietario del 6 dicembre: «ho messo
+# 30k per essere più reali») ogni strategia ha un capitale virtuale fisso di 10'000 dollari, un terzo del conto. Prima erano 100'000 per
+# la miscela e la prova 45, e la prima candela prendeva il valore del conto alla partenza della miscela.
+CAPITALE_STRATEGIA = 10_000.0
+CAPITALE_MISCELA = CAPITALE_STRATEGIA
+CAPITALE_GAMMA = CAPITALE_STRATEGIA
+CAPITALE_CANDELA = CAPITALE_STRATEGIA
 DIARIO_GAMMA = QUI / "gamma_diario.csv"
 COLONNE = ["giorno", "conto", "prima_candela", "miscela", "gamma"]
 # Le tasse americane sulle vendite (SEC e FINRA) che il conto demo addebita: circa 20,7 dollari per milione di dollari venduti,
@@ -32,6 +37,21 @@ TASSA_VENDITE = 20.7e-6
 # I valori di fine giornata si scrivono con le chiusure ufficiali, quando le barre del giorno sono complete (il piano gratuito di
 # Alpaca dà i dati di tutte le borse con 16 minuti di ritardo): 20 minuti dopo la fine della seduta (audit del 27 novembre 2026)
 DOPO_LA_CHIUSURA_PER_I_VALORI = pd.Timedelta(minutes=20)
+
+
+def controlla_capitale(valore, chi: str, capitale: float = CAPITALE_STRATEGIA) -> float:
+    """Il valore virtuale di una strategia prima di calcolare le quantità: si ferma (ValueError, il lavoro diventa rosso e nessun ordine
+    parte) se non è un numero, se è zero o negativo, o se supera tre volte il suo capitale (uno stato rovinato o scritto male non deve
+    diventare una vendita allo scoperto per la leva, revisione della ripartenza del 6 dicembre 2026, punto AZ9)."""
+    import math
+    try:
+        x = float(valore)
+    except (TypeError, ValueError):
+        raise ValueError(f"{chi}: valore virtuale non valido ({valore!r}): niente ordini, va guardato a mano") from None
+    if not math.isfinite(x) or x <= 0 or x > 3 * capitale:
+        raise ValueError(f"{chi}: valore virtuale fuori dai limiti ({x:,.2f} dollari, capitale {capitale:,.0f}): niente ordini, "
+                         "va guardato a mano")
+    return x
 
 
 def della_miscela(simbolo: str) -> bool:
@@ -78,7 +98,7 @@ def tasse_vendite(diario: pd.DataFrame) -> float:
 def valore_gamma(posizioni: list[dict], diario_gamma: pd.DataFrame | None, oggi: str | None = None,
                  esecuzioni_oggi: list[dict] | None = None, escludi: set[str] | None = None,
                  entrata_oggi: bool | None = None, ordini_oggi: list[dict] | None = None) -> float:
-    """Il valore della prova 45 (funzione pura): 100'000 più i guadagni del suo diario, meno le tasse sulle vendite stimate; per oggi,
+    """Il valore della prova 45 (funzione pura): il suo capitale virtuale più i guadagni del suo diario, meno le tasse sulle vendite stimate; per oggi,
     se il diario non ha ancora la riga del giorno e oggi c'è stato il suo ingresso, i soldi usciti ed entrati con le sue esecuzioni di
     oggi più il valore di mercato delle sue posizioni; altrimenti il non realizzato. `entrata_oggi` e `escludi` (le chiusure di
     posizioni rimaste, «gamma-rim-») vengono dagli ordini di Alpaca (`classifica`); None = come prima del 27 novembre 2026."""
@@ -119,8 +139,8 @@ def valori(equity: float, posizioni: list[dict], diario: pd.DataFrame, stato: di
     «gamma-rim-»), che vanno nella riga del giorno dell'ingresso. Con `entrate_oggi` None vale il conto di prima. Le tasse sulle
     vendite stimate si tolgono alla strategia che vende. `ordini_oggi` (gli ordini di Alpaca di oggi): il guadagno delle chiusure
     «rim» di oggi di righe che nel diario di questo lavoro sono ancora «aperte» (il lavoro che le ha chiuse non ha ancora salvato)."""
-    if stato is None:
-        return float(equity), None
+    if stato is None:                              # prima della partenza: il capitale virtuale fisso, mai il valore del conto
+        return CAPITALE_CANDELA, None
     candela_pos, _ = separa(posizioni)
     giorni = diario["giorno"].astype(str) if len(diario) else pd.Series(dtype=str)
     dopo = diario[giorni > stato["dal"]] if len(diario) else diario
@@ -260,7 +280,7 @@ def parti(giorno: str) -> dict:
     v = adesso()
     if v["posizioni_candela"]:
         raise RuntimeError("la miscela non può partire mentre la prima candela ha posizioni aperte")
-    stato = {"dal": giorno, "conto_alla_partenza": v["conto"], "candela_alla_partenza": v["conto"],
+    stato = {"dal": giorno, "conto_alla_partenza": v["conto"], "candela_alla_partenza": CAPITALE_CANDELA,
              "miscela_alla_partenza": CAPITALE_MISCELA}
     STATO.write_text(json.dumps(stato, indent=1))
     return stato

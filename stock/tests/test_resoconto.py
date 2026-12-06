@@ -10,6 +10,20 @@ COLONNE = ["giorno", "simbolo", "lato", "quantita", "ingresso", "ora_ingresso", 
            "proporzione", "commissione_ib", "stop", "obiettivo", "riferimento", "nota"]
 
 
+
+@pytest.fixture(autouse=True)
+def _capitale_delle_prove_di_prima(monkeypatch):
+    """Questi controlli della contabilità sono scritti con 100'000 dollari virtuali per strategia (il capitale fino al 6 dicembre 2026);
+    dal 7 dicembre è 10'000 (`conto.CAPITALE_STRATEGIA`): il conto è lo stesso, solo la scala cambia."""
+    from stock.avanti import conto
+    for nome in ("CAPITALE_STRATEGIA", "CAPITALE_MISCELA", "CAPITALE_GAMMA", "CAPITALE_CANDELA"):
+        monkeypatch.setattr(conto, nome, 100_000.0)
+    try:
+        from stock.avanti import resoconto
+        monkeypatch.setattr(resoconto, "CAPITALE", 100_000.0)
+    except ImportError:
+        pass
+
 def _riga(giorno, simbolo, lato, q, ingresso, ora, uscita_p, uscita, rif, stop, nota=""):
     segno = 1 if lato == "buy" else -1
     guadagno = float("nan") if math.isnan(uscita_p) else segno * (uscita_p - ingresso) * q

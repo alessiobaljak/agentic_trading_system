@@ -9,7 +9,7 @@ prima della prima operazione; una modifica vuol dire una misura nuova.
 
 **Lo stesso conto demo della prima candela** (decisione del proprietario, 12 novembre 2026: «usa quello attuale»; dal 24 novembre c'è
 anche la prova 45, su VOO, `GAMMA.md`: le strategie nel conto sono tre). Le strategie non si toccano: si dividono per **titolo** (la miscela compra solo SPY e QQQ, mai fra le azioni della prima candela) e ognuna ha il
-suo **capitale virtuale di 100'000 dollari**, su cui calcola quantità e rendimento (`stock/avanti/conto.py`). Il conto vero ha quindi
+suo **capitale virtuale** (100'000 dollari fino al 6 dicembre 2026, **10'000 dal 7 dicembre**), su cui calcola quantità e rendimento (`stock/avanti/conto.py`). Il conto vero ha quindi
 un'esposizione di più volte il suo valore (di giorno fino a circa 3,8 volte con la leva della miscela, revisione del 5 dicembre 2026):
 è solo il contenitore, e usa il margine del conto demo. Sei parti da un sesto
 del capitale: tre regole × SPY e QQQ.
@@ -93,3 +93,13 @@ contro 18,2%, beta 0,51, alfa 3,2% l'anno), non sul guadagno. Calcolo rifatto da
   paga gli interessi, se li paga, solo sul debito vero; la misura 85 li faceva pagare ogni giorno su metà del capitale), non con la
   miscela senza leva. Sopra il 100% di esposizione i ritocchi della sera comprano dopo le salite e vendono dopo le discese: è la leva
   costante della misura 85 (punto AZ5). Revisione separata: `REVISIONE_LEVA.md`, **APPROVE**.
+
+* **6 dicembre 2026 — la ripartenza pulita su un conto demo nuovo.** Il proprietario: «puliamo del tutto i dati del paper per le 3
+  strategie e ricominciamo puliti da lunedì, voglio vedere i trade ogni gg»; ha azzerato lui il conto demo di Alpaca («fatto ma ho messo
+  30k per essere più reali») e, visti i numeri (con 1'000 a strategia la prima candela e la miscela non comprerebbero nemmeno un'azione
+  intera), ha scelto **10'000 dollari virtuali per strategia** (un terzo del conto; risposta alla domanda della sessione del 6 dicembre).
+  I dati del periodo vecchio sono in `archivio/2026-12-04/` (non si cancella niente). La fotografia della partenza è scritta a mano
+  (`conto_condiviso.json`: conto 30'000, partenza il 6 dicembre). Il capitale di ogni strategia sta in `conto.py`
+  (`CAPITALE_STRATEGIA`); prima di ogni ordine il valore virtuale si controlla (fermo se è zero, negativo o sopra tre volte il capitale).
+  I lavori di GitHub salvano un file alla volta (prima un file mancante faceva saltare tutto il salvataggio). Revisione separata:
+  `REVISIONE_RIPARTENZA.md`. Da qui la misura in avanti è nuova. Con 10'000 le quantità sono piccole (azioni intere): la miscela con la leva 1,5 tiene da 0 a 17'150 dollari di SPY e QQQ (poche quote, e la soglia del 10% di un sesto vale circa 167 dollari, cioè ogni quota di differenza). La prima sera è quella del primo avvio dopo il commit (domenica 6 dicembre, dopo le 19:00 di New York): gli ordini partono all'apertura di **lunedì 7**. Con il conto da 30'000 il margine non manca (potere d'acquisto 60'000; il punto AZ1 di `REVISIONE_LEVA.md` non vale più).

@@ -10,6 +10,20 @@ from stock.avanti import gamma as ga
 NY = "America/New_York"
 
 
+
+@pytest.fixture(autouse=True)
+def _capitale_delle_prove_di_prima(monkeypatch):
+    """Questi controlli della contabilità sono scritti con 100'000 dollari virtuali per strategia (il capitale fino al 6 dicembre 2026);
+    dal 7 dicembre è 10'000 (`conto.CAPITALE_STRATEGIA`): il conto è lo stesso, solo la scala cambia."""
+    from stock.avanti import conto
+    for nome in ("CAPITALE_STRATEGIA", "CAPITALE_MISCELA", "CAPITALE_GAMMA", "CAPITALE_CANDELA"):
+        monkeypatch.setattr(conto, nome, 100_000.0)
+    try:
+        from stock.avanti import resoconto
+        monkeypatch.setattr(resoconto, "CAPITALE", 100_000.0)
+    except ImportError:
+        pass
+
 def test_copertura_del_giorno_prima_e_mancante():
     testo = "date,price,dix,gex\n2026-11-19,6000,0.4,-900000.5\n2026-11-20,6010,0.41,1200000\n2026-11-21,6010,0.41,\n"
     assert ga.copertura(testo, date(2026, 11, 19)) == pytest.approx(-900000.5)

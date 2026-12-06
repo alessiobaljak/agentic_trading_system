@@ -27,9 +27,10 @@ from stock.dati import alpaca
 
 QUI = Path(__file__).resolve().parent
 AVANTI = QUI.parent / "avanti"
-DIARIO = AVANTI / "diario.csv"
-DIARIO_GAMMA = AVANTI / "gamma_diario.csv"
-GIORNI = AVANTI / "giorni"
+# i diari del periodo misurato (9 novembre - 4 dicembre 2026), spostati in archivio con la ripartenza del demo del 6 dicembre 2026
+DIARIO = AVANTI / "archivio" / "2026-12-04" / "diario.csv"
+DIARIO_GAMMA = AVANTI / "archivio" / "2026-12-04" / "gamma_diario.csv"
+GIORNI = AVANTI / "archivio" / "2026-12-04" / "giorni"
 RISULTATI = QUI / "M079_risultati.md"
 
 PB = 1e4

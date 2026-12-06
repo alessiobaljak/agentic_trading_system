@@ -82,7 +82,7 @@ def ordini(valore: float, esp: dict[str, float], prezzi: dict[str, float], posiz
     """Le azioni da comprare (+) o vendere (−) per arrivare all'esposizione; niente ordini sotto il 10% di una parte."""
     out = {}
     for s in SIMBOLI:
-        voluto = int(valore * esp[s] / prezzi[s])
+        voluto = max(0, int(valore * esp[s] / prezzi[s]))       # mai una vendita allo scoperto (revisione del 6 dicembre 2026)
         d = voluto - int(posizioni.get(s, 0))
         if d and (abs(d) * prezzi[s] >= SOGLIA * valore / PARTI or voluto == 0):
             out[s] = d
@@ -287,7 +287,7 @@ def sera(ultima: dict, prossima: dict) -> str:
         stato["ampiezza"] = QUOTA if a >= 0.5 else QUOTA / 2
         note.append(f"ampiezza {a:.1%}")
     stato["mese_ampiezza"] = dec["mese"] if (fine_mese or primo_giro) else stato.get("mese_ampiezza") or giorno.strftime("%Y-%m")
-    valore = v["miscela"]
+    valore = conto.controlla_capitale(v["miscela"], "miscela, la sera", conto.CAPITALE_MISCELA)
     prezzi = {s: float(ch[s].iloc[-1]) for s in SIMBOLI}
     cancella_ordini(giorno)                        # gli ordini vecchi della miscela (anche gli «opg» di questa sera), se ce ne sono
     gia = ordini_della_sera(ordini_aperti(), giorno)
@@ -319,6 +319,7 @@ def fed(tipo: str, ora: pd.Timestamp) -> str:
     valore = conto.adesso()["miscela"]
     if valore is None:
         return f"{oggi}: la miscela non è ancora partita (serve una sera prima), la regola della banca centrale si salta"
+    valore = conto.controlla_capitale(valore, "miscela, la banca centrale", conto.CAPITALE_MISCELA)
     stato["fed"] = 1.0 if tipo == "vigilia" else 0.0
     ultimo = {s: float(alpaca._get(f"{alpaca.DATI_URL}/v2/stocks/{s}/trades/latest", {"feed": "iex"})["trade"]["p"])
               for s in SIMBOLI}
@@ -407,9 +408,8 @@ def pubblica() -> str:
         adesso = int(time.time())
         s = {"nome": "Miscela (banca centrale, calma, ampiezza), leva 1,5", "tipo": "demo", "ordine": 2, "valuta": "USD",
              "descrizione": "Un sesto del capitale a ciascuna di tre regole su SPY e QQQ: prima della banca centrale, più investiti "
-                            "con il mercato calmo, metà fuori quando la salita la fanno in poche. Dalla sera del 7 dicembre 2026 "
-                            "con la leva 1,5 (decisione del proprietario del 5 dicembre). Stesso conto demo della prima candela, "
-                            "capitale virtuale suo.",
+                            "con il mercato calmo, metà fuori quando la salita la fanno in poche. Dal 7 dicembre 2026 con la leva "
+                            "1,5 e 10'000 dollari virtuali, sul conto demo nuovo condiviso con la prima candela e la prova 45.",
              "capitale": conto.CAPITALE_MISCELA, "valore": round(valore, 2),
              "rendimento": round(valore / conto.CAPITALE_MISCELA - 1, 6),
              "comprate": sum(1 for p in v["posizioni_miscela"] if float(p["qty"]) > 0), "vendute": 0, "aggiornato": adesso,

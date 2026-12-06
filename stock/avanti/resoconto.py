@@ -21,12 +21,14 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from stock.avanti.conto import CAPITALE_STRATEGIA
+
 QUI = Path(__file__).parent
 NY = "America/New_York"
 FUORI_REGOLA = {"2026-11-11"}            # come GIORNI_FUORI_REGOLA di avanti.py (REGOLE.md, deviazioni)
 INGRESSO_PUNTUALE = time(9, 50)          # REGOLE.md: «un ingresso dopo le 9:50 si segnala nel riepilogo»
 GIA_OLTRE = ("42210000", "stop_price must be", "già oltre lo stop")
-CAPITALE = 100_000.0                     # il capitale virtuale di partenza di ognuna delle tre strategie (REGOLE.md, conto.py)
+CAPITALE = CAPITALE_STRATEGIA            # il capitale virtuale di ognuna delle tre strategie (10'000 dal 7 dicembre 2026, conto.py)
 
 
 # ---- funzioni pure (provate da stock/tests/test_resoconto.py) -----------------------------------------------------------
