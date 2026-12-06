@@ -536,6 +536,20 @@ Fonti: [IB1] https://ibkrcampus.com/campus/ibkr-api-page/cpapi-v1/ ; [IB2] https
 * **Si rifà ogni lunedì** prima dell'apertura (routine della ricerca, punto 0b), sulla finestra che cresce; dal 7 dicembre il confronto
   legge anche il diario nuovo (leva 1,5).
 
+## La volatilità per decidere la direzione (6 dicembre 2026, prove 69 e 70, domanda del proprietario; 175 nel conto)
+
+* **La paura pagata troppo (prova 69)**: SPY dentro quando la volatilità attesa dal VIX supera di molto quella vera dell'ultimo mese.
+  **Bocciata**: Sharpe oltre i contanti 0,43 contro 0,73 dello SPY. Nel 2016-2024 il segnale va al contrario dello studio di Bollerslev,
+  Tauchen e Zhou: lo SPY ha reso di più nei mesi in cui la regola stava fuori (+1,31% al mese contro +1,18%). Nel 2008-2015 lo studio
+  reggeva (t 2,94): **l'effetto c'era e dopo il 2015 non c'è più**. Ad aprile 2020 era fuori (+12,7% perso), come temuto. Si muove come la
+  calma della miscela (correlazione 0,68): non aggiunge niente.
+* **Le azioni lotteria (prova 70)**: comprate le azioni dell'S&P 500 senza salti nel mese, vendute quelle con i salti più grandi.
+  **Bocciata**: Sharpe −0,52. **Nelle grandi aziende americane del 2016-2024 il salto del mese non dice niente sul mese dopo**: i cinque
+  gruppi rendono quasi uguale (differenza −0,07% al mese, t −0,17). Il lato venduto si muove 1,4 volte il mercato e in salita costa.
+* **Cosa abbiamo capito**: con i dati gratuiti, la volatilità (dell'indice o della singola azione) non ha detto la direzione nel
+  2016-2024. Serve a decidere **quanto** investire (la prova 15 nella miscela), non **dove**. Resta non provata la volatilità delle opzioni
+  di ogni azione (gli studi più forti), perché i prezzi storici delle opzioni partono dal 2024.
+
 ## Cosa non è fatto, e perché
 
 * ~~I prezzi del periodo chiuso (dal 2025) non sono stati scaricati~~ (superato: il periodo chiuso è stato aperto 8 volte, per
