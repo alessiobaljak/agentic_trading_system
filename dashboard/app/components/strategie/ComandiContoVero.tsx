@@ -77,7 +77,7 @@ export default function ComandiContoVero({ stato, spento, dati }: {
   return (
     <div className="cr-comandi" data-spento={spento ? 'si' : 'no'}>
       <div className="cr-versione">
-        <p className="cr-versione-titolo">
+        <div className="cr-versione-titolo">
           <b>Versione del codice</b>
           <Info etichetta="come funziona l'approvazione della versione">
             Il conto vero manda ordini solo con il codice che hai approvato tu da qui. Il bot confronta ogni minuto i suoi file con
@@ -85,7 +85,7 @@ export default function ComandiContoVero({ stato, spento, dati }: {
             versione nuova (dopo la revisione e il riavvio). L&apos;approvazione da sola non accende niente: servono anche
             l&apos;interruttore, DRY_RUN spento e il capitale.
           </Info>
-        </p>
+        </div>
         <dl className="cr-versione-righe">
           <div>
             <dt>In esecuzione</dt>
