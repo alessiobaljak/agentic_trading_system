@@ -364,6 +364,10 @@ def serie_programma7() -> dict:
             f = p7 / cartella / f"settimane_{v}.csv.gz"
             if f.exists():
                 out[f"{n} {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B_media"):                                         # 181: monete simili per il testo (7 dicembre; B = media delle 20
+        f = p7 / "risultati_centottantunesima" / f"settimane_{v}.csv.gz"  # estrazioni a vicini casuali, il controllo delle regole)
+        if f.exists():
+            out[f"181 {v}"] = pd.read_csv(f, index_col=0)["netto"]
     for v in ("A", "Ap"):                                              # 180: il prestito delle monete su OKX come segnale (7 dicembre)
         f = p7 / "risultati_centottantesima" / f"settimane_{v}.csv.gz"
         if f.exists():
