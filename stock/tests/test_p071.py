@@ -368,6 +368,8 @@ def test_un_taglio_saltato_ferma_la_prova(monkeypatch):
 # --- le fermate --------------------------------------------------------------------------------------------------------------------------
 def test_senza_dati_ci_si_ferma_e_niente_si_scrive(tmp_path, monkeypatch):
     shutil.copytree(p001.QUI / "serie", tmp_path / "serie")
+    for f in (tmp_path / "serie").glob("P071_*.csv"):                  # come prima del primo lancio (le serie del lancio vero sono committate)
+        f.unlink()
     monkeypatch.setattr(p001, "QUI", tmp_path)
     monkeypatch.setattr(p071, "RISULTATI", tmp_path / "P071_risultati.md")
     monkeypatch.setenv("STOCK_DATI_DIR", str(tmp_path / "dati"))
