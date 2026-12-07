@@ -20,10 +20,11 @@
 - **Le idee forti le avevamo già incontrate.** Dei 131 studi con il voto più alto, 84 stanno in famiglie che abbiamo già provato e
   32 in famiglie già scartate (sezione 3).
 - **Cosa non abbiamo visto** (sezione 2): SSRN non si apre, quindi molti studi recenti si giudicano dal riassunto; 641.766
-  riassunti e 747.383 titoli non li ha letti nessun agente, perché il filtro a parole li ha esclusi. Due campioni a caso diranno
-  quanto ci sfugge.
-- **Nel registro:** 29 idee nuove, scritte come scartate con il motivo e con la condizione per riaprirle (I127-I155). Nessuna prova
-  nuova. La prova 73 (i perdenti di fine mese, approvata dal proprietario) va avanti a parte.
+  riassunti e 747.383 titoli non li ha letti nessun agente, perché il filtro a parole li ha esclusi. Due campioni a caso di 2.000
+  studi ciascuno, letti la sera dopo: 18 idee provabili, **nessun meccanismo nuovo**. Gli 8.192 studi sotto la soglia del punteggio,
+  letti tutti: 11 meccanismi nuovi, entrati nella coda della prova sui dati.
+- **Nel registro:** le 29 idee lette a fondo (I127-I155), le 11 nuove trovate sotto la soglia più l'indice geopolitico (I156-I166,
+  I194) e le 27 famiglie giudicate solo con la raccolta pubblica (I167-I193): **tutte da provare sui dati** con il banco di prova.
 
 **Avvertenza sui numeri.** Ogni numero ha la sua fonte. Quando viene da un riassunto di terzi è scritto; quando è una stima nostra
 e non una misura, è scritto. **Il periodo chiuso (2 gennaio 2025 - 30 settembre 2026) non è stato usato.** Niente prezzi di
@@ -45,7 +46,7 @@ nome generico nell'intestazione, nessun dato personale). Poi:
 | Con il riassunto: filtro largo a parole (finanza e rendimenti; via le crypto nel titolo) | 112.013 passano, 641.766 no | programma |
 | … con un punteggio a parole sopra la soglia | 91.365 | programma |
 | … letti da un agente (titolo e inizio del riassunto) | 91.365, **17.160 tenuti** | agenti, a lotti da 1.500 |
-| … sotto la soglia | 20.648: 8.192 con parole di borsa vengono letti da un agente (1.366 fatti, 169 tenuti; il resto stasera, dopo la chiusura della borsa); 12.456 senza parole di borsa lasciati (sezione 2, punto 4) | |
+| … sotto la soglia | 20.648: 8.192 con parole di borsa letti da un agente: 699 tenuti al primo vaglio, 105 dopo la rilettura con il riassunto intero (94 in famiglie note, 11 meccanismi nuovi: I156-I166, più l'indice geopolitico I194, nella coda della prova sui dati); 12.456 senza parole di borsa lasciati (sezione 2, punto 4) | |
 | I 17.160 riletti con il riassunto intero | **6.713 tenuti**, con meccanismo, dati e voto da 1 a 3 | agenti, a lotti da 250 |
 | Con il solo titolo: titoli scelti a parole e letti da un agente | 20.482 letti, **4.433 tenuti** | agenti |
 | Studi tenuti in tutto | **11.146** (131 con voto 3, 2.332 con voto 2, 8.683 con voto 1) | |
@@ -63,11 +64,11 @@ nome generico nell'intestazione, nessun dato personale). Poi:
    nell'allegato C.
 2. **641.766 studi con il riassunto non li ha visti nessun agente**: non hanno passato il filtro a parole (finanza e rendimenti).
    Uno studio di borsa scritto senza quelle parole può essere sfuggito. Per misurare quanti, un campione a caso di 2.000 viene
-   letto da un agente: si legge stasera, dopo la chiusura della borsa; il risultato si aggiunge qui.
+   letto da un agente: letto la sera del 7 dicembre: su 2.000 studi a caso, 6 idee provabili, tutte in famiglie già note, nessun meccanismo nuovo. Stima per proporzione: circa 1.900 studi provabili mai letti fra i 641.766, quasi tutti in famiglie note; con 0 nuovi su 2.000 il limite alto al 95% è circa 960 studi con un meccanismo nuovo (studi, non meccanismi).
 3. **747.383 studi con il solo titolo non li ha visti nessun agente** (ne abbiamo letti 20.482, scelti a parole). Campione a caso di
-   2.000: si legge stasera, dopo la chiusura della borsa; il risultato si aggiunge qui.
+   2.000: letto la sera del 7 dicembre: su 2.000 studi a caso, 12 idee provabili, tutte in famiglie già note, nessun meccanismo nuovo. Stima: circa 4.500 studi provabili mai letti fra i 747.383, quasi tutti in famiglie note; limite alto al 95% dei nuovi circa 1.120 studi.
 4. **20.648 studi con il riassunto stavano sotto la soglia del punteggio** (per esempio perché parlano di un altro paese o di teoria).
-   Di questi, 8.192 hanno parole di borsa e vengono letti da un agente: 1.366 letti, 169 tenuti per la rilettura; i restanti 6.826 si leggono stasera, dopo la chiusura della borsa, e il risultato si aggiunge qui. Gli altri 12.456 non hanno nemmeno quelle
+   Di questi, 8.192 hanno parole di borsa e vengono letti da un agente: letti tutti e 8.192 la sera del 7 dicembre: 699 tenuti al primo vaglio, 105 dopo la rilettura con il riassunto intero, di cui 94 in famiglie già note e 11 meccanismi nuovi, entrati nella coda della prova sui dati (I156-I166, lotto 7). Gli altri 12.456 non hanno nemmeno quelle
    parole (sono di diritto, medicina, economia di altri paesi; abbiamo guardato a caso 25 titoli: nessuno di borsa).
 5. **Gli studi su un altro paese hanno avuto un punteggio più basso.** Un'idea nata in Cina o in Europa che si potrebbe portare
    sulle azioni americane può essere stata scartata più facilmente.
@@ -184,9 +185,11 @@ Tabella con i t della raccolta e il motivo di ognuna: allegato B.
 
 ## 7. Cosa entra nel registro
 
-Le 29 famiglie lette a fondo entrano nella coda delle idee (`REGISTRO.md`, sezione 2) come **I127-I155, scartate prima del calcolo
-dallo scettico il 7 dicembre 2026**, ciascuna con il motivo e la condizione per riaprirla. Nessuna prova nuova. Nel conto delle prove
-non cambia niente (gli scarti prima del calcolo non contano).
+**Aggiornamento del 7 dicembre 2026 (decisione del proprietario «decidono i dati»).** Le 29 famiglie lette a fondo (I127-I155) non sono
+scartate: le stime degli scettici restano scritte come previsioni e ogni idea si prova sui dati con il banco di prova
+(`prove/BANCO.md`), nei lotti della coda (`REGISTRO.md`, «La coda della prova sui dati»). Entrano in coda anche gli 11 meccanismi
+nuovi trovati sotto il primo filtro più l'indice del rischio geopolitico (I156-I166 e I194, lotto 7) e le 27 famiglie nuove giudicate
+solo con la raccolta pubblica (I167-I193, lotto 8).
 
 ---
 
