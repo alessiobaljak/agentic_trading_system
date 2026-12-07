@@ -104,3 +104,23 @@ Le funzioni sono quelle delle prove 59-70.
 
 **Se passa uno dei due esami:** revisore separato, poi il periodo chiuso, dal 2 gennaio 2025 al 30 settembre 2026, una volta. È la
 prima apertura della famiglia «il momento dei titoli» (la prova 13 non l'ha aperto).
+
+## Precisazioni prima del calcolo (7 dicembre 2026, dopo il programma e prima di qualsiasi esecuzione sui dati veri)
+
+Il programma (`prove/p073.py`) chiude i punti che le regole lasciavano aperti; l'elenco intero è nella lista `AMBIGUITA` del
+programma, che finisce anche nei risultati. Le scelte che contano di più:
+
+* **La prima finestra è febbraio 2017, non gennaio 2016.** I prezzi di Alpaca partono fra novembre 2015 e gennaio 2016, e il momento
+  12-2 chiede la chiusura della fine del mese m−13: come la prova 13 (dal 2017-02-01), le finestre con le posizioni sono al massimo
+  95. Il conto parte lo stesso alla chiusura del 31 dicembre 2015 e i mesi prima stanno in contanti (la lettura più severa).
+* **La composizione dell'indice a τ−10** è quella dell'ultima fine mese uguale o prima di τ−10 (il file della composizione ha solo
+  le fine mese), come le prove 30 e 58.
+* **Un'azienda con più simboli nell'indice** (per esempio GOOG e GOOGL) pesa una volta sola: la sua capitalizzazione si divide fra i
+  suoi simboli.
+* **Un perdente senza il numero di azioni non viene sostituito**; se nessun perdente l'ha, il mese resta in contanti.
+* **Condizione 6, punto (b)**: i pesi di τ−11 contengono già il guadagno dei giorni 5-8 dello stesso mese, che renderebbe la
+  condizione più facile. Decide la versione con i pesi riportati alla chiusura del 4° giorno di borsa del mese (il peso per il
+  guadagno del titolo dal 4° giorno a τ−11 all'indietro, poi rinormalizzato); la versione con i pesi di τ−11 tali e quali si scrive
+  accanto e non decide.
+* **L'asta di chiusura** si simula con barre che hanno apertura, massimo e minimo uguali alla chiusura: l'ordine si esegue alla
+  chiusura di τ−10 e paga metà scarto e slittamento come un ordine a mercato.
