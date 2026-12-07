@@ -3,7 +3,7 @@
 Regole scritte il 7 dicembre 2026 **prima di qualsiasi calcolo**, dopo la decisione del proprietario dello stesso giorno: «i dati devono
 dirci se una strategia è valida oppure no» (`METODO.md`, sezione 6). Servono a provare le 67 idee della coda (`REGISTRO.md`, «La coda
 della prova sui dati») con lo stesso programma (`prove/banco.py`) e gli stessi conti. Ogni idea ha poi **una scheda** in
-`prove/banco/SCHEDA_Ixxx.md`, scritta e committata prima del suo calcolo, con: il segnale esatto, la forma (A, B, C o D qui sotto), i
+`prove/banco/SCHEDA_Ixxx.md`, scritta e committata prima del suo calcolo, con: il segnale esatto, la forma (A, B, C, D o E qui sotto), i
 dati, il verso atteso (chi si compra), la previsione scritta prima (la stima dello scettico, dove c'è) e i punti che la forma lascia
 aperti. **Una sola variante per idea**: niente parametri scelti sui dati. Ogni idea conta come **2 prove** (da sola e nella miscela),
 come le prove dalla 54. Valgono le regole di `METODO.md`.
@@ -29,6 +29,8 @@ come le prove dalla 54. Valgono le regole di `METODO.md`.
 * All'apertura del primo giorno di borsa dopo che l'evento è pubblico (data e ora della pubblicazione: se arriva prima delle 9:30, la
   stessa mattina) si compra il titolo (o si vende allo scoperto, se la scheda dice così) per il 2% del conto e si vende lo SPY allo
   scoperto per lo stesso valore; si chiude tutto all'apertura dopo N giorni di borsa (N nella scheda).
+* La copertura con lo SPY di tutti gli eventi dello stesso giorno va in un solo ordine (come la prova 58), non uno per evento
+  (precisazione del 7 dicembre 2026, prima di qualsiasi calcolo).
 * Al massimo 40 eventi aperti insieme: oltre, gli eventi nuovi si saltano e si contano. Titoli: l'S&P 500 del giorno dell'evento, se la
   scheda non dice altro.
 
