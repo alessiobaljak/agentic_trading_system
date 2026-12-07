@@ -1,0 +1,636 @@
+{
+ "G1": {
+  "2021-2023": {
+   "periodi": 1092,
+   "in_perdita": 522,
+   "perdita_totale_pt": 486.6216163070716,
+   "guadagno_totale_pt": 635.9483104625787,
+   "famiglie": {
+    "A": {
+     "nome": "rialzo forte di una moneta venduta",
+     "periodi": 34,
+     "perdita_pt": 38.00898217997652,
+     "quota_perdite": 0.07810787870136827,
+     "perdita_media_pt": 1.1179112405875447,
+     "prezzo_venduto_pt": -57.281488859053866,
+     "prezzo_comprato_pt": 17.10331994624085,
+     "funding_pt": 2.770811353891793,
+     "spese_pt": -0.6016246210553312,
+     "mercato_medio_pct": 1.0649264230149718,
+     "btc_medio_pct": 0.7194811557385438
+    },
+    "B": {
+     "nome": "rimbalzo del mercato, lato venduto piu' forte",
+     "periodi": 307,
+     "perdita_pt": 316.61053114655704,
+     "quota_perdite": 0.6506298128498409,
+     "perdita_media_pt": 1.0313046617151695,
+     "prezzo_venduto_pt": -1193.173228855751,
+     "prezzo_comprato_pt": 861.2787452185501,
+     "funding_pt": 20.11542468403015,
+     "spese_pt": -4.8314721933886045,
+     "mercato_medio_pct": 3.478060131667375,
+     "btc_medio_pct": 2.0545705578172937
+    },
+    "C": {
+     "nome": "monete vendute salgono contro il mercato",
+     "periodi": 1,
+     "perdita_pt": 0.15928826990306,
+     "quota_perdite": 0.0003273349653307319,
+     "perdita_media_pt": 0.15928826990306,
+     "prezzo_venduto_pt": -0.38276363006534,
+     "prezzo_comprato_pt": 0.17434106487971,
+     "funding_pt": 0.05775675584639999,
+     "spese_pt": -0.008622460563836719,
+     "mercato_medio_pct": -0.09871461192825001,
+     "btc_medio_pct": -0.82633995146056
+    },
+    "D": {
+     "nome": "calo del mercato, lato comprato",
+     "periodi": 175,
+     "perdita_pt": 129.1070682984177,
+     "quota_perdite": 0.2653130563294739,
+     "perdita_media_pt": 0.7377546759909582,
+     "prezzo_venduto_pt": 513.7116659399815,
+     "prezzo_comprato_pt": -652.7609479471382,
+     "funding_pt": 12.654575677144864,
+     "spese_pt": -2.712361968407294,
+     "mercato_medio_pct": -3.373982783203043,
+     "btc_medio_pct": -2.2037485888652757
+    },
+    "E": {
+     "nome": "lato comprato peggio del mercato",
+     "periodi": 4,
+     "perdita_pt": 2.42651242083247,
+     "quota_perdite": 0.004986446017846593,
+     "perdita_media_pt": 0.6066281052081175,
+     "prezzo_venduto_pt": -0.51950493319844,
+     "prezzo_comprato_pt": -2.01691433692046,
+     "funding_pt": 0.13557487334570628,
+     "spese_pt": -0.025668024059297617,
+     "mercato_medio_pct": 0.205709025087165,
+     "btc_medio_pct": -0.137797049020865
+    },
+    "F": {
+     "nome": "funding contro",
+     "periodi": 0,
+     "perdita_pt": -0.0,
+     "quota_perdite": -0.0,
+     "perdita_media_pt": 0.0,
+     "prezzo_venduto_pt": 0.0,
+     "prezzo_comprato_pt": 0.0,
+     "funding_pt": 0.0,
+     "spese_pt": -0.0,
+     "mercato_medio_pct": 0.0,
+     "btc_medio_pct": 0.0
+    },
+    "G": {
+     "nome": "spese",
+     "periodi": 1,
+     "perdita_pt": 0.30923399138477997,
+     "quota_perdite": 0.0006354711361396755,
+     "perdita_media_pt": 0.30923399138477997,
+     "prezzo_venduto_pt": -0.08514621785578,
+     "prezzo_comprato_pt": 0.13059383184332,
+     "funding_pt": 0.23296981700799002,
+     "spese_pt": -0.58765142238032,
+     "mercato_medio_pct": 2.08671194705218,
+     "btc_medio_pct": -3.09911710952374
+    }
+   },
+   "componenti_su_tutte_le_perdite_pt": {
+    "prezzo_comprato": 223.90913777745521,
+    "prezzo_venduto": -737.7304665559428,
+    "funding": 35.9671131612669,
+    "spese": -8.767400689854684
+   }
+  },
+  "2024-oggi": {
+   "periodi": 1064,
+   "in_perdita": 474,
+   "perdita_totale_pt": 439.1674022128708,
+   "guadagno_totale_pt": 613.8331977717526,
+   "famiglie": {
+    "A": {
+     "nome": "rialzo forte di una moneta venduta",
+     "periodi": 42,
+     "perdita_pt": 38.31321930059261,
+     "quota_perdite": 0.0872405809437141,
+     "perdita_media_pt": 0.9122195071569669,
+     "prezzo_venduto_pt": -46.751765658353065,
+     "prezzo_comprato_pt": 5.20928625266078,
+     "funding_pt": 4.035984984537519,
+     "spese_pt": -0.8067248794380255,
+     "mercato_medio_pct": 0.5581954129860236,
+     "btc_medio_pct": -0.13016263271875228
+    },
+    "B": {
+     "nome": "rimbalzo del mercato, lato venduto piu' forte",
+     "periodi": 247,
+     "perdita_pt": 274.20578024794713,
+     "quota_perdite": 0.6243764424824856,
+     "perdita_media_pt": 1.1101448593034298,
+     "prezzo_venduto_pt": -966.0263174412496,
+     "prezzo_comprato_pt": 676.9434597537759,
+     "funding_pt": 19.554144087216898,
+     "spese_pt": -4.6770666476924925,
+     "mercato_medio_pct": 3.4752129649251633,
+     "btc_medio_pct": 1.844800671067447
+    },
+    "C": {
+     "nome": "monete vendute salgono contro il mercato",
+     "periodi": 3,
+     "perdita_pt": 3.96571552261442,
+     "quota_perdite": 0.009030077147420382,
+     "perdita_media_pt": 1.3219051742048067,
+     "prezzo_venduto_pt": -2.76374745612959,
+     "prezzo_comprato_pt": -1.43628805908308,
+     "funding_pt": 0.34135687412995996,
+     "spese_pt": -0.10703688153170347,
+     "mercato_medio_pct": -0.27805114476374,
+     "btc_medio_pct": 1.0351176331967633
+    },
+    "D": {
+     "nome": "calo del mercato, lato comprato",
+     "periodi": 177,
+     "perdita_pt": 119.669880229379,
+     "quota_perdite": 0.2724926295221094,
+     "perdita_media_pt": 0.6761010182450792,
+     "prezzo_venduto_pt": 411.54424683098733,
+     "prezzo_comprato_pt": -544.7401548367208,
+     "funding_pt": 17.34938410766593,
+     "spese_pt": -3.823356331313047,
+     "mercato_medio_pct": -2.8918826941016027,
+     "btc_medio_pct": -1.499204845551193
+    },
+    "E": {
+     "nome": "lato comprato peggio del mercato",
+     "periodi": 5,
+     "perdita_pt": 3.012806912337568,
+     "quota_perdite": 0.0068602699042703925,
+     "perdita_media_pt": 0.6025613824675137,
+     "prezzo_venduto_pt": -0.64008167664656,
+     "prezzo_comprato_pt": -3.0352305058601896,
+     "funding_pt": 0.75227627042064,
+     "spese_pt": -0.08977100025150868,
+     "mercato_medio_pct": 0.327505498662618,
+     "btc_medio_pct": 0.612483675522538
+    },
+    "F": {
+     "nome": "funding contro",
+     "periodi": 0,
+     "perdita_pt": -0.0,
+     "quota_perdite": -0.0,
+     "perdita_media_pt": 0.0,
+     "prezzo_venduto_pt": 0.0,
+     "prezzo_comprato_pt": 0.0,
+     "funding_pt": 0.0,
+     "spese_pt": -0.0,
+     "mercato_medio_pct": 0.0,
+     "btc_medio_pct": 0.0
+    },
+    "G": {
+     "nome": "spese",
+     "periodi": 0,
+     "perdita_pt": -0.0,
+     "quota_perdite": -0.0,
+     "perdita_media_pt": 0.0,
+     "prezzo_venduto_pt": 0.0,
+     "prezzo_comprato_pt": 0.0,
+     "funding_pt": 0.0,
+     "spese_pt": -0.0,
+     "mercato_medio_pct": 0.0,
+     "btc_medio_pct": 0.0
+    }
+   },
+   "componenti_su_tutte_le_perdite_pt": {
+    "prezzo_comprato": 132.94107260477244,
+    "prezzo_venduto": -604.6376654013914,
+    "funding": 42.033146323970946,
+    "spese": -9.503955740226779
+   }
+  },
+  "tutto": {
+   "periodi": 2156,
+   "in_perdita": 996,
+   "perdita_totale_pt": 925.7890185199421,
+   "guadagno_totale_pt": 1249.781508234331,
+   "famiglie": {
+    "A": {
+     "nome": "rialzo forte di una moneta venduta",
+     "periodi": 76,
+     "perdita_pt": 76.32220148056913,
+     "quota_perdite": 0.08244016720201039,
+     "perdita_media_pt": 1.0042394931653833,
+     "prezzo_venduto_pt": -104.03325451740693,
+     "prezzo_comprato_pt": 22.31260619890163,
+     "funding_pt": 6.806796338429313,
+     "spese_pt": -1.4083495004933566,
+     "mercato_medio_pct": 0.7848908648410794,
+     "btc_medio_pct": 0.24994116738056446
+    },
+    "B": {
+     "nome": "rimbalzo del mercato, lato venduto piu' forte",
+     "periodi": 554,
+     "perdita_pt": 590.8163113945042,
+     "quota_perdite": 0.6381759770050432,
+     "perdita_media_pt": 1.066455435730152,
+     "prezzo_venduto_pt": -2159.1995462970003,
+     "prezzo_comprato_pt": 1538.2222049723257,
+     "funding_pt": 39.66956877124704,
+     "spese_pt": -9.508538841081096,
+     "mercato_medio_pct": 3.4767907270007217,
+     "btc_medio_pct": 1.9610449945912793
+    },
+    "C": {
+     "nome": "monete vendute salgono contro il mercato",
+     "periodi": 4,
+     "perdita_pt": 4.1250037925174805,
+     "quota_perdite": 0.004455662910229934,
+     "perdita_media_pt": 1.0312509481293701,
+     "prezzo_venduto_pt": -3.14651108619493,
+     "prezzo_comprato_pt": -1.26194699420337,
+     "funding_pt": 0.39911362997636,
+     "spese_pt": -0.11565934209554021,
+     "mercato_medio_pct": -0.2332170115548675,
+     "btc_medio_pct": 0.5697532370324325
+    },
+    "D": {
+     "nome": "calo del mercato, lato comprato",
+     "periodi": 352,
+     "perdita_pt": 248.77694852779672,
+     "quota_perdite": 0.2687188371768723,
+     "perdita_media_pt": 0.7067526946812407,
+     "prezzo_venduto_pt": 925.2559127709687,
+     "prezzo_comprato_pt": -1197.501102783859,
+     "funding_pt": 30.003959784810796,
+     "spese_pt": -6.535718299720342,
+     "mercato_medio_pct": -3.131563136126467,
+     "btc_medio_pct": -1.8494751724829104
+    },
+    "E": {
+     "nome": "lato comprato peggio del mercato",
+     "periodi": 9,
+     "perdita_pt": 5.4393193331700385,
+     "quota_perdite": 0.005875333606641686,
+     "perdita_media_pt": 0.6043688147966709,
+     "prezzo_venduto_pt": -1.159586609845,
+     "prezzo_comprato_pt": -5.05214484278065,
+     "funding_pt": 0.8878511437663463,
+     "spese_pt": -0.11543902431080628,
+     "mercato_medio_pct": 0.2733737326290834,
+     "btc_medio_pct": 0.27902557572547
+    },
+    "F": {
+     "nome": "funding contro",
+     "periodi": 0,
+     "perdita_pt": -0.0,
+     "quota_perdite": -0.0,
+     "perdita_media_pt": 0.0,
+     "prezzo_venduto_pt": 0.0,
+     "prezzo_comprato_pt": 0.0,
+     "funding_pt": 0.0,
+     "spese_pt": -0.0,
+     "mercato_medio_pct": 0.0,
+     "btc_medio_pct": 0.0
+    },
+    "G": {
+     "nome": "spese",
+     "periodi": 1,
+     "perdita_pt": 0.30923399138477997,
+     "quota_perdite": 0.0003340220992026369,
+     "perdita_media_pt": 0.30923399138477997,
+     "prezzo_venduto_pt": -0.08514621785578,
+     "prezzo_comprato_pt": 0.13059383184332,
+     "funding_pt": 0.23296981700799002,
+     "spese_pt": -0.58765142238032,
+     "mercato_medio_pct": 2.08671194705218,
+     "btc_medio_pct": -3.09911710952374
+    }
+   },
+   "componenti_su_tutte_le_perdite_pt": {
+    "prezzo_comprato": 356.8502103822278,
+    "prezzo_venduto": -1342.368131957334,
+    "funding": 78.00025948523785,
+    "spese": -18.27135643008146
+   }
+  }
+ },
+ "F5": {
+  "2021-2023": {
+   "periodi": 156,
+   "in_perdita": 62,
+   "perdita_totale_pt": 151.24386984392893,
+   "guadagno_totale_pt": 341.2104195883745,
+   "famiglie": {
+    "A": {
+     "nome": "rialzo forte di una moneta venduta",
+     "periodi": 8,
+     "perdita_pt": 15.685788919733252,
+     "quota_perdite": 0.10371189877592843,
+     "perdita_media_pt": 1.9607236149666565,
+     "prezzo_venduto_pt": -23.03644628691148,
+     "prezzo_comprato_pt": 4.68918137890019,
+     "funding_pt": 3.1563700042530902,
+     "spese_pt": -0.49489401597502,
+     "mercato_medio_pct": 1.3922707399610996,
+     "btc_medio_pct": -0.17188976391102992
+    },
+    "B": {
+     "nome": "rimbalzo del mercato, lato venduto piu' forte",
+     "periodi": 30,
+     "perdita_pt": 92.11032500607959,
+     "quota_perdite": 0.6090185678343841,
+     "perdita_media_pt": 3.0703441668693197,
+     "prezzo_venduto_pt": -336.8597617010654,
+     "prezzo_comprato_pt": 234.93414320491698,
+     "funding_pt": 11.21020962332691,
+     "spese_pt": -1.39491613325828,
+     "mercato_medio_pct": 9.976920501296656,
+     "btc_medio_pct": 5.459805750707562
+    },
+    "C": {
+     "nome": "monete vendute salgono contro il mercato",
+     "periodi": 0,
+     "perdita_pt": -0.0,
+     "quota_perdite": -0.0,
+     "perdita_media_pt": 0.0,
+     "prezzo_venduto_pt": 0.0,
+     "prezzo_comprato_pt": 0.0,
+     "funding_pt": 0.0,
+     "spese_pt": -0.0,
+     "mercato_medio_pct": 0.0,
+     "btc_medio_pct": 0.0
+    },
+    "D": {
+     "nome": "calo del mercato, lato comprato",
+     "periodi": 23,
+     "perdita_pt": 43.3428129940084,
+     "quota_perdite": 0.28657566775258114,
+     "perdita_media_pt": 1.8844701301742781,
+     "prezzo_venduto_pt": 158.56242553347548,
+     "prezzo_comprato_pt": -210.2434358352328,
+     "funding_pt": 9.231929016014478,
+     "spese_pt": -0.89373170826565,
+     "mercato_medio_pct": -8.136024412884241,
+     "btc_medio_pct": -3.6880525152563646
+    },
+    "E": {
+     "nome": "lato comprato peggio del mercato",
+     "periodi": 1,
+     "perdita_pt": 0.10494292410767,
+     "quota_perdite": 0.0006938656371062335,
+     "perdita_media_pt": 0.10494292410767,
+     "prezzo_venduto_pt": 0.11728716482349,
+     "prezzo_comprato_pt": -0.51881884988102,
+     "funding_pt": 0.31618490122597,
+     "spese_pt": -0.01959614027611,
+     "mercato_medio_pct": 0.34941863028972003,
+     "btc_medio_pct": 5.97296915059888
+    },
+    "F": {
+     "nome": "funding contro",
+     "periodi": 0,
+     "perdita_pt": -0.0,
+     "quota_perdite": -0.0,
+     "perdita_media_pt": 0.0,
+     "prezzo_venduto_pt": 0.0,
+     "prezzo_comprato_pt": 0.0,
+     "funding_pt": 0.0,
+     "spese_pt": -0.0,
+     "mercato_medio_pct": 0.0,
+     "btc_medio_pct": 0.0
+    },
+    "G": {
+     "nome": "spese",
+     "periodi": 0,
+     "perdita_pt": -0.0,
+     "quota_perdite": -0.0,
+     "perdita_media_pt": 0.0,
+     "prezzo_venduto_pt": 0.0,
+     "prezzo_comprato_pt": 0.0,
+     "funding_pt": 0.0,
+     "spese_pt": -0.0,
+     "mercato_medio_pct": 0.0,
+     "btc_medio_pct": 0.0
+    }
+   },
+   "componenti_su_tutte_le_perdite_pt": {
+    "prezzo_comprato": 28.861069898703406,
+    "prezzo_venduto": -201.21649528967788,
+    "funding": 23.91469354482045,
+    "spese": -2.80313799777506
+   }
+  },
+  "2024-oggi": {
+   "periodi": 152,
+   "in_perdita": 56,
+   "perdita_totale_pt": 150.33685033602438,
+   "guadagno_totale_pt": 317.5528737236991,
+   "famiglie": {
+    "A": {
+     "nome": "rialzo forte di una moneta venduta",
+     "periodi": 4,
+     "perdita_pt": 10.68141103471586,
+     "quota_perdite": 0.07104985245361585,
+     "perdita_media_pt": 2.670352758678965,
+     "prezzo_venduto_pt": -16.28846707690895,
+     "prezzo_comprato_pt": 4.0259466287687795,
+     "funding_pt": 1.68203403863323,
+     "spese_pt": -0.10092462520895,
+     "mercato_medio_pct": 1.847187558229385,
+     "btc_medio_pct": -0.1458905999988475
+    },
+    "B": {
+     "nome": "rimbalzo del mercato, lato venduto piu' forte",
+     "periodi": 24,
+     "perdita_pt": 78.63458224623645,
+     "quota_perdite": 0.5230559378520763,
+     "perdita_media_pt": 3.2764409269265187,
+     "prezzo_venduto_pt": -247.31722726087023,
+     "prezzo_comprato_pt": 157.08133129058805,
+     "funding_pt": 13.307750100806851,
+     "spese_pt": -1.7064363767612598,
+     "mercato_medio_pct": 9.11618472024507,
+     "btc_medio_pct": 4.595955836067019
+    },
+    "C": {
+     "nome": "monete vendute salgono contro il mercato",
+     "periodi": 0,
+     "perdita_pt": -0.0,
+     "quota_perdite": -0.0,
+     "perdita_media_pt": 0.0,
+     "prezzo_venduto_pt": 0.0,
+     "prezzo_comprato_pt": 0.0,
+     "funding_pt": 0.0,
+     "spese_pt": -0.0,
+     "mercato_medio_pct": 0.0,
+     "btc_medio_pct": 0.0
+    },
+    "D": {
+     "nome": "calo del mercato, lato comprato",
+     "periodi": 27,
+     "perdita_pt": 58.74755174830369,
+     "quota_perdite": 0.39077279866509446,
+     "perdita_media_pt": 2.175835249937174,
+     "prezzo_venduto_pt": 69.1493168412147,
+     "prezzo_comprato_pt": -142.12996838642576,
+     "funding_pt": 15.890619617615284,
+     "spese_pt": -1.6575198207080997,
+     "mercato_medio_pct": -4.582590020815038,
+     "btc_medio_pct": -1.5676325332276289
+    },
+    "E": {
+     "nome": "lato comprato peggio del mercato",
+     "periodi": 1,
+     "perdita_pt": 2.27330530676836,
+     "quota_perdite": 0.01512141102921338,
+     "perdita_media_pt": 2.27330530676836,
+     "prezzo_venduto_pt": -1.31579962598193,
+     "prezzo_comprato_pt": -1.6483692838105302,
+     "funding_pt": 0.72566177755213,
+     "spese_pt": -0.03479817452803,
+     "mercato_medio_pct": 0.65196188626477,
+     "btc_medio_pct": -0.10863149753732
+    },
+    "F": {
+     "nome": "funding contro",
+     "periodi": 0,
+     "perdita_pt": -0.0,
+     "quota_perdite": -0.0,
+     "perdita_media_pt": 0.0,
+     "prezzo_venduto_pt": 0.0,
+     "prezzo_comprato_pt": 0.0,
+     "funding_pt": 0.0,
+     "spese_pt": -0.0,
+     "mercato_medio_pct": 0.0,
+     "btc_medio_pct": 0.0
+    },
+    "G": {
+     "nome": "spese",
+     "periodi": 0,
+     "perdita_pt": -0.0,
+     "quota_perdite": -0.0,
+     "perdita_media_pt": 0.0,
+     "prezzo_venduto_pt": 0.0,
+     "prezzo_comprato_pt": 0.0,
+     "funding_pt": 0.0,
+     "spese_pt": -0.0,
+     "mercato_medio_pct": 0.0,
+     "btc_medio_pct": 0.0
+    }
+   },
+   "componenti_su_tutte_le_perdite_pt": {
+    "prezzo_comprato": 17.328940249120553,
+    "prezzo_venduto": -195.77217712254642,
+    "funding": 31.606065534607495,
+    "spese": -3.4996789972063396
+   }
+  },
+  "tutto": {
+   "periodi": 308,
+   "in_perdita": 118,
+   "perdita_totale_pt": 301.58072017995323,
+   "guadagno_totale_pt": 658.7632933120735,
+   "famiglie": {
+    "A": {
+     "nome": "rialzo forte di una moneta venduta",
+     "periodi": 12,
+     "perdita_pt": 26.36719995444911,
+     "quota_perdite": 0.08742999200584109,
+     "perdita_media_pt": 2.197266662870759,
+     "prezzo_venduto_pt": -39.32491336382043,
+     "prezzo_comprato_pt": 8.71512800766897,
+     "funding_pt": 4.838404042886321,
+     "spese_pt": -0.59581864118397,
+     "mercato_medio_pct": 1.5439096793838611,
+     "btc_medio_pct": -0.16322337594030242
+    },
+    "B": {
+     "nome": "rimbalzo del mercato, lato venduto piu' forte",
+     "periodi": 54,
+     "perdita_pt": 170.74490725231604,
+     "quota_perdite": 0.5661665213559823,
+     "perdita_media_pt": 3.161942726894741,
+     "prezzo_venduto_pt": -584.1769889619356,
+     "prezzo_comprato_pt": 392.01547449550515,
+     "funding_pt": 24.51795972413376,
+     "spese_pt": -3.1013525100195403,
+     "mercato_medio_pct": 9.594371265273729,
+     "btc_medio_pct": 5.0758724553117665
+    },
+    "C": {
+     "nome": "monete vendute salgono contro il mercato",
+     "periodi": 0,
+     "perdita_pt": -0.0,
+     "quota_perdite": -0.0,
+     "perdita_media_pt": 0.0,
+     "prezzo_venduto_pt": 0.0,
+     "prezzo_comprato_pt": 0.0,
+     "funding_pt": 0.0,
+     "spese_pt": -0.0,
+     "mercato_medio_pct": 0.0,
+     "btc_medio_pct": 0.0
+    },
+    "D": {
+     "nome": "calo del mercato, lato comprato",
+     "periodi": 50,
+     "perdita_pt": 102.0903647423121,
+     "quota_perdite": 0.33851754409696605,
+     "perdita_media_pt": 2.041807294846242,
+     "prezzo_venduto_pt": 227.71174237469017,
+     "prezzo_comprato_pt": -352.3734042216585,
+     "funding_pt": 25.122548633629766,
+     "spese_pt": -2.5512515289737503,
+     "mercato_medio_pct": -6.217169841166872,
+     "btc_medio_pct": -2.5430257249608474
+    },
+    "E": {
+     "nome": "lato comprato peggio del mercato",
+     "periodi": 2,
+     "perdita_pt": 2.3782482308760304,
+     "quota_perdite": 0.007885942541210623,
+     "perdita_media_pt": 1.1891241154380152,
+     "prezzo_venduto_pt": -1.19851246115844,
+     "prezzo_comprato_pt": -2.1671881336915497,
+     "funding_pt": 1.0418466787781,
+     "spese_pt": -0.05439431480414,
+     "mercato_medio_pct": 0.5006902582772451,
+     "btc_medio_pct": 2.93216882653078
+    },
+    "F": {
+     "nome": "funding contro",
+     "periodi": 0,
+     "perdita_pt": -0.0,
+     "quota_perdite": -0.0,
+     "perdita_media_pt": 0.0,
+     "prezzo_venduto_pt": 0.0,
+     "prezzo_comprato_pt": 0.0,
+     "funding_pt": 0.0,
+     "spese_pt": -0.0,
+     "mercato_medio_pct": 0.0,
+     "btc_medio_pct": 0.0
+    },
+    "G": {
+     "nome": "spese",
+     "periodi": 0,
+     "perdita_pt": -0.0,
+     "quota_perdite": -0.0,
+     "perdita_media_pt": 0.0,
+     "prezzo_venduto_pt": 0.0,
+     "prezzo_comprato_pt": 0.0,
+     "funding_pt": 0.0,
+     "spese_pt": -0.0,
+     "mercato_medio_pct": 0.0,
+     "btc_medio_pct": 0.0
+    }
+   },
+   "componenti_su_tutte_le_perdite_pt": {
+    "prezzo_comprato": 46.190010147823955,
+    "prezzo_venduto": -396.9886724122244,
+    "funding": 55.52075907942795,
+    "spese": -6.3028169949814
+   }
+  }
+ }
+}
