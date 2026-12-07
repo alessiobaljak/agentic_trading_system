@@ -268,3 +268,16 @@ un'analisi di G1 e F5 quando il mercato scende o sale (`research/programma7/misu
   delle 4 ore fa solo raccolta e controlli, il lavoro di ricerca e di miglioramento va nel blocco quotidiano delle 08:17 sul progetto in
   corso (cima di `docs/SESSION_STATE.md`: accendere il conto vero con F5; G1 su un'altra borsa). Le decisioni del 5, 11 e 22 novembre
   (migliorare G1, ricerca nuova, idee provate da sole) restano: cambiano solo il ritmo e il modo, un blocco al giorno invece di ogni 4 ore.
+
+## 7 dicembre 2026: tutte le strategie al 300%
+Il proprietario, dopo le prove 174 (F5 al 300% e 400%), 178 (la leva che cambia nel tempo) e il capitale finale al centesimo del 6
+dicembre: «Si cambia a 300% per F5 e G1», e alla domanda su dove applicarlo: «Aspetta perché vuoi tenere paper G1 e F5 con 200%. Non è
+meglio cambiare tutte le strategie attuali a 300%? Come se fino a ieri era 200 e da oggi 300?».
+* G1, G1 neutra, G11 e F5 passano al **300%**: i pesi delle stesse scelte × 1,5 (`bot/portafoglio/f5.py`, `ESPOSIZIONE`); il demo e il
+  conto vero (spento) leggono quei pesi, quindi li seguono. Gli eventi (5% a operazione) restano com'erano.
+* Limiti: sul conto vero somma dei pesi da 2,0 a 3,0 e 90% per moneta (prima 60%); sul demo somma da 2,5 a 3,5 e 90% per moneta. Leva
+  5, stop a −35% dal massimo e pavimento al 65% invariati. Nessun 200% tenuto accanto nel paper: le serie continuano, da 200 a 300.
+* Cosa sapeva quando ha deciso: sul passato il 300% rende di più (G1 da 1.000 a 77.766,31 contro 20.405,32 dal 4 gennaio 2021) con
+  discese più grandi (circa −40%) e lo stop che scatta qualche volta (G1 1, F5 3); la qualità (Sharpe) non cambia.
+* Entra con il riavvio approvato dal proprietario (live-path-reviewer prima): G1 dalla prima mezzanotte dopo, F5 dal primo lunedì dopo.
+* Il confronto settimanale fra paper e ricerca (gate2-reconciler) da qui confronta il paper con la ricerca a 300%.

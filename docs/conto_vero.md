@@ -59,7 +59,8 @@ La sessione non può: niente accesso a Binance, a Firebase e alla macchina.
    a. spento con posizioni aperte, il bot manda solo ordini di chiusura anche con `DRY_RUN` vero (sì nel codice; è un'eccezione alla
       regola «in paper nessun ordine al conto vero» e serve il suo sì);
    b. i limiti: capitale al massimo 300 USDT (il saldo letto da Binance; sopra, il bot lavora con 300 e lo scrive), valore massimo
-      600 prima di fermare gli ordini nuovi, posizioni al massimo il 200% del conto, 60% per moneta, leva 5, stop a −35% dal massimo con
+      600 prima di fermare gli ordini nuovi, posizioni al massimo il 200% del conto (dal 7 dicembre 2026 il 300%, decisione del
+      proprietario), 60% per moneta (dal 7 dicembre il 90%), leva 5, stop a −35% dal massimo con
       il pavimento al 65% del capitale, decisione di G1 non più vecchia di 26 ore (G1 di nuovo dal 28 novembre 2026);
    c. un prelievo ferma gli ordini nuovi e alla decisione di G1 dopo il bot chiude tutto, rilegge il saldo e riparte da zero con quello
       (dal 28 novembre 2026; prima restava fermo finché non si scriveva un capitale nuovo, e nemmeno quello lo sbloccava). Un versamento
