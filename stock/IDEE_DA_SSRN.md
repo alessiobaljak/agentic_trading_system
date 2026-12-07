@@ -6,6 +6,10 @@
 > quattro ricerche, un filtro e un revisore scettico per ognuna delle idee scelte. Il registro (`REGISTRO.md`) non è stato
 > cambiato e niente è stato committato da chi ha scritto questo file.
 
+> **Aggiornamento del 7 dicembre 2026, decisione del proprietario: «i dati devono dirci se una strategia è valida oppure no».** Le
+> idee «smontate» dagli scettici qui sotto (I116-I123) non sono bocciate: si provano sui dati (`REGISTRO.md`, «La coda della prova sui
+> dati»).
+
 **Esito in breve.**
 
 - **Nessuna idea nuova resta dopo gli scettici.** Il filtro ne ha scelte 8, gli 8 scettici le hanno smontate tutte (sezione 4).

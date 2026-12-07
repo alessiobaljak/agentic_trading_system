@@ -118,6 +118,25 @@ Non si parte dagli indicatori in sé (sulle crypto le regole con gli indicatori 
 prove: `LEZIONI_DALLE_CRYPTO.md`), ma da **effetti studiati con una ragione economica**; gli indicatori servono a misurarli. La coda,
 con l'ordine e il motivo, è in `REGISTRO.md`, sezione 2.
 
+**Decidono i dati, non una stima (7 dicembre 2026, decisione del proprietario: «non è lo scettico [...] ma i dati che devono dirci
+se una strategia è valida oppure no, se queste non sono passate dai dati abbiamo un problema serio anche su quelle idee passate,
+sistema immediatamente»).**
+* **Nessuna idea si scarta prima del calcolo.** Da oggi nessun agente (scettico, revisore delle idee, filtro) può bocciare un'idea
+  con una stima del suo t: ogni idea della coda diventa una prova sui nostri dati, con le regole scritte prima e l'esame di sempre.
+  Le stime si scrivono nelle regole come «previsione scritta prima», e basta.
+* **Le sole idee che restano senza prova** sono quelle per cui il dato **non esiste** gratis o non esiste affatto (per esempio le
+  posizioni dei fondi giorno per giorno): si scrive quale dato manca, quanto costa e dove si compra, e la scelta passa al proprietario.
+  Un dato che costa solo lavoro (scaricarlo, pulirlo) non è un motivo per non provare.
+* **Gli scarti prima del calcolo fatti fino al 7 dicembre** (35 dagli scettici della ricerca negli studi, 18 dal revisore delle idee)
+  e le idee rimaste aperte o «per ora no» si riaprono tutte: la coda è in `REGISTRO.md`, sezione «La coda della prova sui dati».
+* **Il revisore dopo il calcolo resta** (chi scrive una strategia non la valuta): controlla i conti di una prova che passa, non le
+  idee prima dei dati.
+* **Come si fanno tante prove senza alzare troppo l'asticella.** Ogni prova in più alza un poco lo Sharpe corretto richiesto a tutte:
+  per questo ogni idea si prova in **una sola variante** (più la miscela), le idee dello stesso meccanismo stanno nella stessa
+  famiglia (l'asticella conta le famiglie), e lo stesso programma comune (`prove/banco.py`) fa le forme che si ripetono (un segnale
+  per titolo ogni mese, lo SPY dentro o fuori, un evento seguito per N giorni, una rotazione fra fondi), così le regole di ogni idea
+  stanno in una scheda corta e i conti sono sempre gli stessi.
+
 ## 7. Dal passato al demo, dal demo ai soldi veri **(approvato)**
 
 Le condizioni si scrivono **adesso**, prima di vedere qualsiasi risultato:
