@@ -281,3 +281,12 @@ file delle prove; la riga nel registro la scrive la sessione principale.
   (e) cambi di intervallo del funding come bandiera di folla affollata: è la prova 26 (E4) e il funding stesso già in G1;
   (f) segnali sulle azioni nel fine settimana (perpetui di Hyperliquid su azioni e petrolio): area `stock/`, non mia.
   Il tono delle notizie e i fatti gravi restano l'idea 158 (in avanti).
+
+- 7 dicembre 2026 (giro delle 08:17, orientamento: strategie che guadagnano in giorni diversi da G1): **due prove con regole scritte**:
+  `research/programma7/CENTOTTANTESIMA.md` (BP, il tasso di prestito orario di 183 monete su OKX, mai usato: la domanda di vendita allo scoperto; Cohen-Diether-Malloy,
+  JF 2007) e `research/programma7/CENTOTTANTUNESIMA.md` (TX, monete simili dal testo delle descrizioni di CoinGecko, neutra dentro il gruppo, con controllo a vicini casuali;
+  Hoberg-Phillips JPE 2016, Cohen-Frazzini JF 2008). Tutte e due hanno la correlazione con G1 sugli stessi giorni (o settimane) fra i criteri (sotto 0,3, più Sharpe dopo G1).
+  Controllate con `--cerca prestit/borrow/narrativ/descrizion/github/settore`: nessuna uguale (111 GitHub, 120-121 settori sono etichette, non testo).
+  **Non fatte**: (a) l'inventario del fondo di market making di Hyperliquid (HLP): il conto pubblico letto il 7 dicembre non mostra posizioni (indirizzo da verificare) e non c'è
+  storia; sarebbe solo raccolta in avanti, da riprendere dopo aver trovato l'indirizzo giusto dei sotto-conti; (b) un complemento «lungo quando G1 perde» è un freno/filtro di G1 (vietato);
+  (c) il funding come segnale direzionale sul lato venduto rimbalzato è G1 con un altro nome. Ostacolo noto: il tasso OKX potrebbe essere quasi fisso (cancello 0 lo dice).

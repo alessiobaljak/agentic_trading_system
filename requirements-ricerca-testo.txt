@@ -1,0 +1,3 @@
+# Librerie della ricerca che i test di GitHub non installano (sono pesanti e nessun test le usa): si installano solo per la prova che le
+# chiede. Prova 181 (7 dicembre 2026): il modello locale di parole in numeri per le descrizioni delle monete (gratuito, nessun servizio esterno).
+sentence-transformers
