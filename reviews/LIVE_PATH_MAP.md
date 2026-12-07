@@ -120,7 +120,7 @@ tentativi (`:998-1004`), `vuoto` solo con lettura riuscita e niente aperto.
 copia del conto vero (`piu_severi` `:314-328`), quantità massime (`filtri_mercato` `:188-202`), prezzi mark; una posizione per moneta
 (`:1246-1248`); ordini aperti annullati prima di contare le posizioni; `ordini_del_giorno` (`:265-285`) al passo verso zero, «solo
 riduzione» se riduce; LIMIT GTC con `id_ordine` nuovo a ogni tentativo (`:1271-1272`); margine unico e leva alla prima volta per moneta
-(`_margine_unico` `:1155-1162`); un rifiuto non ferma gli altri. **Resti** (`chiudi_ordini` `:1306-1384`): annullo rifiutato con ordine
+(`_margine_unico` `:1155-1162`); un rifiuto non ferma gli altri; **7 dic (C320, non committato)**: un'apertura rifiutata con -2019 entra nella lista senza ordine e va a mercato dopo l'ora come resto, una volta (`:1869-1875`; in ordine alfabetico, C324). **Resti** (`chiudi_ordini` `:1306-1384`): annullo rifiutato con ordine
 ancora aperto → `_ordini_bloccati` (`:1118-1133`, allarme dopo 2 ore) e giro fermo; niente mercato con ordini aperti sulle monete della
 lista; resto = obiettivo − posizione vera, `id_mercato` fisso (`:257-262`) controllato con `_ordine_esiste` (`:1135-1144`).
 
@@ -178,14 +178,14 @@ impostato, nessun identificativo d'ordine. Tutte le chiamate passano da `self.dr
 (fase 2, secondo giro: 790 righe), `tests/test_sicurezza_avvio.py`, `tests/test_g1_poco_capitale.py`, `tests/test_demo_contro_paper.py`,
 `tests/test_paper_f5.py`, `tests/test_risk.py`, `tests/test_sizing.py`, `tests/test_kill_switch_levels.py`, `tests/test_reconciler.py`,
 `tests/test_live_orders.py`, `tests/test_execution.py`, `tests/test_strategie_restano_accese.py`; trader AI `trader_ai/tests/` (sezione 15).
-Suite intera il 7 dic (300%, non committato): `3156 passed` in 193 s; `tests/test_conto_vero_g1.py` con una sottoclasse di G1.
+Suite intera il 7 dic (C320, non committato): `3158 passed` in 201 s; `tests/test_conto_vero_g1.py` con una sottoclasse di G1.
 
 ## 13. Punti noti aperti
 Demo (`1a8522f`): Bassi 51 («riparti» controllato prima della richiusura) e 52 (tentativi che non crescono con un «riparti» in attesa);
 dal primo avvio 11 (nessun avviso), 14 (stesso filo del vecchio bot), 17-20 e 24 (vecchio bot), 34 (identificativi degli eventi), 35
 (`DRY_RUN` falso ferma anche il demo; chiuso al riavvio con `ff89531`). Fuori dal codice: chiavi vere non limitate all'indirizzo,
 prelievo non detto; regole pubblicate senza i comandi del demo e del conto vero; servizio che riparte da solo con l'ultimo codice
-spinto. Conto vero: 54 ii Alto; 70, 180, 181, C281, C283, C289, C311, C312, C320 Medi; 78, 182, 271-273, 275, C282, C284, C290-C292, C295-C297, C301, C302, C308, C313, C315-C317 Bassi (sezione 14). Paper: 83 Basso latente; 300% (7 dic): C321-C323 Bassi. Fotografia dello stato:
+spinto. Conto vero: 54 ii Alto; 70, 180, 181, C281, C283, C289, C311, C312, C324 Medi; 78, 182, 271-273, 275, C282, C284, C290-C292, C295-C297, C301, C302, C308, C313, C315-C317 Bassi (sezione 14). Paper: 83 Basso latente; 300% (7 dic): C321-C323 Bassi; C320 (7 dic): C325-C327 Bassi. Fotografia dello stato:
 89 chiuso (`96c6094`); 17 nov (`d5c6708`, APPROVE; 90-92 corretti dalla sessione principale) Bassi 90-94 (testi e conteggi della sezione del funding, letture doppie, test). 27 nov: 203-207, 218 chiusi (riavvio del 27); bot: 217, 221 Bassi aperti (211, 213, 219, 220 corretti il 28, non committati).
 Chiusi: 1-9, 12, 15, 21, 25-27, 29-33, 36-50; 10, 13, 16, 22 in parte; 23 come chiesto; 28 nel 13.
 
@@ -221,7 +221,7 @@ Rapporti: `reports/2026-11-08-fase2-conto-vero*.md`, `reports/2026-11-12-conto-v
 - Dashboard (non committata): `ComandiContoVero.tsx` (approva `:132-154`, chiudi tutto `:205-223`, riparti in due passi `:170-204`;
   disattivati da spento), dati da `lib/strategie.ts:259-268`.
 - Test di guardia del 54 (secondo giro): nessun file fuori da conto vero, test e dashboard nomina i quattro comandi; non vede la costante importata (78).
-- Problemi aperti (7 dic): 54 (ii) Alto; 70, 180, 181, C281, C283, C289, C311, C312, C320 (margine al 300%) Medi; 78, 182, 271-273, 275, C282, C284, C290-C292, C295-C297, C301, C302, C308, C313 (in parte), C315-C317 Bassi. Chiusi: C298-C300, C303 (`d9304d68`); C304-C307, C285 (prima accensione, prelievo) nel quinto giro, C309 (per Z7), C310 nel sesto, C314 nel settimo, non committati; 53, 55, 57,
+- Problemi aperti (7 dic): 54 (ii) Alto; 70, 180, 181, C281, C283, C289, C311, C312, C324 (resto del C320: ordine dei resti) Medi; 78, 182, 271-273, 275, C282, C284, C290-C292, C295-C297, C301, C302, C308, C313 (in parte), C315-C317 Bassi. Chiusi: C298-C300, C303 (`d9304d68`); C304-C307, C285 (prima accensione, prelievo) nel quinto giro, C309 (per Z7), C310 nel sesto, C314 nel settimo, non committati; 53, 55, 57,
   59-68, 71-77, 268-270, 274, C286-C288 (C287 per un prelievo solo), C293, C294; 56, 58, 69 come scelto.
 - 25-28 nov: F5 (`03ee29e`, 194 ore, il lunedì; 180-182 superati). **28 nov (`34989ea`, `reports/2026-11-28-conto-vero-G1.md`)**: di nuovo
   **G1** (`conto_vero.py:152-155`: `paper_g1.json`, 26 h). **Capitale** = min(saldo USDT `walletBalance` della riga USDT letto dopo le chiusure,
@@ -297,4 +297,4 @@ di un demo 212 misurato, 234, 242, la prova di `allOpenOrders`, una revisione nu
 - 28 nov (`34989ea` e `b9959ac`; APPROVE con condizioni per il commit spento): **invarianti cambiati**: conto vero su G1 (26 h), capitale dal saldo
   USDT con tetto 300, prelievo → fase nuova alla decisione dopo; demo e conto vero, sotto il minimo solo la chiusura intera con «solo riduzione» (`b9959ac`, 269). Limiti fissi invariati.
 - 3 dic (`448f213`, APPROVE con C280 corretto): conto vero su F5 (194 h, il lunedì), tetto 300 → 1.000, valore 600 → 2.000; giro F5, conto vero, G1, demo.
-  Sera (`4ec7d7e`): **cambiati**: niente tetto (10 milioni tecnico); versamento aggiunto senza chiudere. Notte (`f7926a6`): **cambiato**: dopo un prelievo massimo e capitale di partenza in proporzione; versato dai movimenti letti. 4 dic (`d9304d68`): **cambiati** versamento in proporzione, prelevato alla decisione, file prima del prelievo. 5 dic (non committato, quinto-settimo giro, APPROVE nel settimo): **nuovo** capitale minimo 500 USDT (prima accensione; fase sotto il minimo vuota; con posizioni rimaste fermo fino al «riparti»); **cambiati** quota del versamento sul valore, fase del prelievo dopo i redditi letti. 7 dic (non committato, APPROVE, `reports/2026-12-07-trecento.md`): **cambiati** esposizione di G1, G1N, G11 e F5 200 → 300% (pesi × 1,5 nei paper; demo e conto vero dai file), pesi del demo 3,5 e 0,90, del conto vero 3,0 e 0,90; garanzia al ribilancio 60%. Limiti fissi invariati.
+  Sera (`4ec7d7e`): **cambiati**: niente tetto (10 milioni tecnico); versamento aggiunto senza chiudere. Notte (`f7926a6`): **cambiato**: dopo un prelievo massimo e capitale di partenza in proporzione; versato dai movimenti letti. 4 dic (`d9304d68`): **cambiati** versamento in proporzione, prelevato alla decisione, file prima del prelievo. 5 dic (non committato, quinto-settimo giro, APPROVE nel settimo): **nuovo** capitale minimo 500 USDT (prima accensione; fase sotto il minimo vuota; con posizioni rimaste fermo fino al «riparti»); **cambiati** quota del versamento sul valore, fase del prelievo dopo i redditi letti. 7 dic (non committato, APPROVE, `reports/2026-12-07-trecento.md`): **cambiati** esposizione di G1, G1N, G11 e F5 200 → 300% (pesi × 1,5 nei paper; demo e conto vero dai file), pesi del demo 3,5 e 0,90, del conto vero 3,0 e 0,90; garanzia al ribilancio 60% (committato `189fdf9b`). C320 (non committato, APPROVE, `-c320.md`): **cambiato** apertura rifiutata per margine → a mercato dopo l'ora (con un blocco del conto vero no). Limiti fissi invariati.

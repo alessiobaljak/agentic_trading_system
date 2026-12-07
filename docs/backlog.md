@@ -984,6 +984,11 @@ scrivono con e senza le serie a incasso quasi fisso.
   (la prova a secco pubblica i pesi senza il moltiplicatore; nella fotografia dello stato la colonna «senza le monete mancanti» dei
   giorni prima del passaggio risulta 1,5 volte troppo grande). Prima dell'accensione: F5 al 300% non rispetta il criterio scritto del
   conto vero (stop 3 volte contro 2, probabilità 0,67, garanzia oltre il 100% per 9 ore nella prova 174): da riconfermare dal proprietario.
+* **7 dicembre, C320 corretto** (APPROVE, `reviews/reports/2026-12-07-c320.md`): un'apertura rifiutata per margine va a mercato dopo
+  l'ora, una volta sola. Restano per l'accensione: **C324 (Medio)** i resti partono in ordine alfabetico, quindi la riprova può arrivare
+  prima delle riduzioni che liberano garanzia e venire rifiutata di nuovo (correzione: mandare le riprove per ultime); Bassi C325 (se il
+  -2019 viene dalla chiamata della leva la leva non è impostata: `and s in leve`), C326 (allarme e conteggi contano la riprova come
+  rifiuto e come ordine limite), C327 (test mancanti: secondo rifiuto, conto vero, blocco nell'ora).
 ### P37. Dall'audit del sistema del 26 novembre: le cose trovate e non fatte subito — trovata il 26-27 novembre 2026 (`audits/reports/2026-11-26-AUDIT_SISTEMA.md`)
 * **Per il proprietario (cambiano l'esame, decide lui)**: (a) la dispersione V dell'asticella toglie solo le prove perdenti (t sotto −3)
   e tiene le vincenti: ogni strategia buona trovata alza l'asticella di tutte; con la regola simmetrica la soglia delle prove nuove su 300

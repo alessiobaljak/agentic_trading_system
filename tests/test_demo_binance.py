@@ -1762,3 +1762,25 @@ def test_62_guasto_di_rete_dopo_il_capitale_nuovo_niente_chiusure_e_riaperture(t
     d.tick(t0 + 1900)
     assert [q for m, p, q in finto.chiamate[n:] if m == "POST" and p == "/fapi/v1/order" and q["symbol"] == "AUSDT"] == []
     assert d.carica()["conto_ridotto"]["capitale"] == 280.0
+
+
+def test_c320_apertura_rifiutata_per_margine_si_riprova_a_mercato_dopo_l_ora(tmp_path):
+    """C320 (revisione del 7 dicembre 2026, il 300%): un'apertura rifiutata per margine insufficiente (-2019) prima restava fuori fino
+    alla decisione dopo (per F5 una settimana); ora entra nella lista senza ordine e il resto a mercato dopo l'ora la riprova. Un
+    rifiuto con un altro codice resta fuori come prima."""
+    finto = _Demo(("AUSDT", "BUSDT", "CUSDT"))
+    finto.posizioni_vive = True
+    d, fb = _demo_semplice(tmp_path, finto, pesi={"AUSDT": 0.4, "BUSDT": -0.3, "CUSDT": -0.3})
+    finto.guasti[("POST", "/fapi/v1/order", "BUSDT")] = _Risposta({"code": -2019, "msg": "Margin is insufficient."}, 400)
+    finto.guasti[("POST", "/fapi/v1/order", "CUSDT")] = _rifiutata()
+    t0 = 20750 * 86400.0 + 400
+    d.tick(t0)
+    st = d.carica()
+    voci = {v["simbolo"]: v for v in fb.get_rtdb("/demo_binance/ribilanciamenti/" + st["ordini"]["chiave"])["rifiutati"]}
+    assert voci["BUSDT"].get("riprovato_a_mercato_dopo_l_ora") and not voci["CUSDT"].get("riprovato_a_mercato_dopo_l_ora")
+    assert [o["simbolo"] for o in st["ordini"]["lista"] if o.get("rifiutato_per_margine")] == ["BUSDT"]
+    d.tick(t0 + 3700)                                  # dopo l'ora: B a mercato, C no
+    assert len(_mercato(finto, "BUSDT")) == 1 and _mercato(finto, "CUSDT") == []
+    assert finto.posizioni["BUSDT"] == pytest.approx(-0.3 * 10000 / float(_Demo.PREZZI["BUSDT"]), rel=1e-3)
+    assert finto.posizioni["CUSDT"] == 0.0
+    assert "ordini" not in d.carica()

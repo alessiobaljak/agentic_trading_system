@@ -1866,6 +1866,13 @@ class DemoG1:
                     memoria[s] = {"codice": codice, "visto": now, "errore": errore_breve(exc, 120)}
                     non_disp[s] = self._motivo_non_disponibile(memoria[s])
                     voce["non_disponibile_sul_demo"] = True
+                # C320 (revisione del 7 dicembre 2026, il 300%): un'apertura rifiutata per margine insufficiente (-2019) non resta fuori
+                # fino alla decisione dopo (per F5 una settimana): entra nella lista senza ordine, così dopo l'ora, quando le riduzioni
+                # eseguite hanno liberato garanzia, il resto a mercato la riprova (obiettivo contro posizione vera, come per gli altri)
+                if codice == -2019 and not riduce:
+                    piazzati.append({"simbolo": s, "lato": lato, "quantita": q, "limite": limite, "riduce": False, "id": None,
+                                     "rifiutato_per_margine": True, "controllato": True})
+                    voce["riprovato_a_mercato_dopo_l_ora"] = True
                 rifiutati.append(voce)
                 continue
             if not riduce:                              # il demo ha preso un ordine che apre: torna disponibile (una chiusura
@@ -2070,7 +2077,7 @@ class DemoG1:
                                 "peso": round((q if delta > 0 else -q) * p / equity, 4) if equity > 0 else 0.0})
             o["mercato_fatto"] = True
             self.salva(st)
-        n = len(ordini["lista"])
+        n = sum(1 for o in ordini["lista"] if not o.get("rifiutato_per_margine"))   # C320: le riprove non sono ordini limite
         eseguiti_limite = sum(1 for o in ordini["lista"] if o.get("a_limite"))
         a_mercato = int(ordini.get("a_mercato", 0))
         st["limite_eseguiti"] = int(st.get("limite_eseguiti", 0)) + eseguiti_limite
