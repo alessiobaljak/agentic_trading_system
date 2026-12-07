@@ -1,6 +1,6 @@
 # Notizie: la prova in avanti di GA2 al contrario
 
-Regole in `REGOLE.md` (sezione 3 e nota del 27 novembre 2026), scritte prima. Dati dei prezzi fino al 2026-11-27; articoli contati 13733 (righe dell'archivio 13750, doppie 17, senza ora 0).
+Regole in `REGOLE.md` (sezione 3 e nota del 27 novembre 2026), scritte prima. Dati dei prezzi fino al 2026-12-04; articoli contati 17522 (righe dell'archivio 17539, doppie 17, senza ora 0).
 
 Nessuna settimana finita dal 30 novembre 2026: il primo numero (la settimana dal 30 novembre al 6 dicembre) arriva lunedì 7 dicembre.
 
