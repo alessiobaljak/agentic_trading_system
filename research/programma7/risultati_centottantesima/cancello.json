@@ -1,0 +1,46 @@
+{
+ "commit": "6d9db91c",
+ "monete_con_tasso_scaricate": 141,
+ "monete_elencate": 141,
+ "giorni": 1795,
+ "giorni_con_almeno_15_variabili": 1720,
+ "quota": 0.958217270194986,
+ "soglia": 0.6,
+ "passa": true,
+ "lettura_alternativa_30_giorni_fino_a_ieri": {
+  "quota": 0.9615598885793872,
+  "passa": true
+ },
+ "per_anno": {
+  "2022": {
+   "giorni": 365,
+   "con_almeno_15": 336,
+   "mediana_monete_variabili": 43.0
+  },
+  "2023": {
+   "giorni": 365,
+   "con_almeno_15": 345,
+   "mediana_monete_variabili": 34.0
+  },
+  "2024": {
+   "giorni": 366,
+   "con_almeno_15": 340,
+   "mediana_monete_variabili": 37.0
+  },
+  "2025": {
+   "giorni": 365,
+   "con_almeno_15": 365,
+   "mediana_monete_variabili": 74.0
+  },
+  "2026": {
+   "giorni": 334,
+   "con_almeno_15": 334,
+   "mediana_monete_variabili": 138.5
+  }
+ },
+ "monete_variabili_min_mediana_max": [
+  0,
+  47.0,
+  141
+ ]
+}

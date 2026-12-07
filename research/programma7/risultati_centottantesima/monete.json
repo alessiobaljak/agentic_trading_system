@@ -1,0 +1,707 @@
+[
+ {
+  "simbolo": "BCHUSDT",
+  "moneta": "BCH",
+  "settimane_fra_le_100": 332
+ },
+ {
+  "simbolo": "BTCUSDT",
+  "moneta": "BTC",
+  "settimane_fra_le_100": 332
+ },
+ {
+  "simbolo": "ETHUSDT",
+  "moneta": "ETH",
+  "settimane_fra_le_100": 332
+ },
+ {
+  "simbolo": "ETCUSDT",
+  "moneta": "ETC",
+  "settimane_fra_le_100": 330
+ },
+ {
+  "simbolo": "LTCUSDT",
+  "moneta": "LTC",
+  "settimane_fra_le_100": 330
+ },
+ {
+  "simbolo": "XRPUSDT",
+  "moneta": "XRP",
+  "settimane_fra_le_100": 330
+ },
+ {
+  "simbolo": "LINKUSDT",
+  "moneta": "LINK",
+  "settimane_fra_le_100": 329
+ },
+ {
+  "simbolo": "TRXUSDT",
+  "moneta": "TRX",
+  "settimane_fra_le_100": 329
+ },
+ {
+  "simbolo": "ADAUSDT",
+  "moneta": "ADA",
+  "settimane_fra_le_100": 327
+ },
+ {
+  "simbolo": "ATOMUSDT",
+  "moneta": "ATOM",
+  "settimane_fra_le_100": 326
+ },
+ {
+  "simbolo": "BNBUSDT",
+  "moneta": "BNB",
+  "settimane_fra_le_100": 326
+ },
+ {
+  "simbolo": "XLMUSDT",
+  "moneta": "XLM",
+  "settimane_fra_le_100": 321
+ },
+ {
+  "simbolo": "DOGEUSDT",
+  "moneta": "DOGE",
+  "settimane_fra_le_100": 304
+ },
+ {
+  "simbolo": "DOTUSDT",
+  "moneta": "DOT",
+  "settimane_fra_le_100": 298
+ },
+ {
+  "simbolo": "CRVUSDT",
+  "moneta": "CRV",
+  "settimane_fra_le_100": 297
+ },
+ {
+  "simbolo": "AVAXUSDT",
+  "moneta": "AVAX",
+  "settimane_fra_le_100": 294
+ },
+ {
+  "simbolo": "SOLUSDT",
+  "moneta": "SOL",
+  "settimane_fra_le_100": 294
+ },
+ {
+  "simbolo": "UNIUSDT",
+  "moneta": "UNI",
+  "settimane_fra_le_100": 294
+ },
+ {
+  "simbolo": "ALGOUSDT",
+  "moneta": "ALGO",
+  "settimane_fra_le_100": 291
+ },
+ {
+  "simbolo": "AAVEUSDT",
+  "moneta": "AAVE",
+  "settimane_fra_le_100": 290
+ },
+ {
+  "simbolo": "NEARUSDT",
+  "moneta": "NEAR",
+  "settimane_fra_le_100": 290
+ },
+ {
+  "simbolo": "FILUSDT",
+  "moneta": "FIL",
+  "settimane_fra_le_100": 289
+ },
+ {
+  "simbolo": "SANDUSDT",
+  "moneta": "SAND",
+  "settimane_fra_le_100": 258
+ },
+ {
+  "simbolo": "HBARUSDT",
+  "moneta": "HBAR",
+  "settimane_fra_le_100": 250
+ },
+ {
+  "simbolo": "ICPUSDT",
+  "moneta": "ICP",
+  "settimane_fra_le_100": 242
+ },
+ {
+  "simbolo": "ZECUSDT",
+  "moneta": "ZEC",
+  "settimane_fra_le_100": 239
+ },
+ {
+  "simbolo": "GALAUSDT",
+  "moneta": "GALA",
+  "settimane_fra_le_100": 234
+ },
+ {
+  "simbolo": "THETAUSDT",
+  "moneta": "THETA",
+  "settimane_fra_le_100": 231
+ },
+ {
+  "simbolo": "NEOUSDT",
+  "moneta": "NEO",
+  "settimane_fra_le_100": 227
+ },
+ {
+  "simbolo": "AXSUSDT",
+  "moneta": "AXS",
+  "settimane_fra_le_100": 220
+ },
+ {
+  "simbolo": "DYDXUSDT",
+  "moneta": "DYDX",
+  "settimane_fra_le_100": 219
+ },
+ {
+  "simbolo": "CHZUSDT",
+  "moneta": "CHZ",
+  "settimane_fra_le_100": 214
+ },
+ {
+  "simbolo": "DASHUSDT",
+  "moneta": "DASH",
+  "settimane_fra_le_100": 214
+ },
+ {
+  "simbolo": "TRBUSDT",
+  "moneta": "TRB",
+  "settimane_fra_le_100": 212
+ },
+ {
+  "simbolo": "OPUSDT",
+  "moneta": "OP",
+  "settimane_fra_le_100": 206
+ },
+ {
+  "simbolo": "GRTUSDT",
+  "moneta": "GRT",
+  "settimane_fra_le_100": 201
+ },
+ {
+  "simbolo": "SUSHIUSDT",
+  "moneta": "SUSHI",
+  "settimane_fra_le_100": 197
+ },
+ {
+  "simbolo": "XTZUSDT",
+  "moneta": "XTZ",
+  "settimane_fra_le_100": 197
+ },
+ {
+  "simbolo": "INJUSDT",
+  "moneta": "INJ",
+  "settimane_fra_le_100": 195
+ },
+ {
+  "simbolo": "SNXUSDT",
+  "moneta": "SNX",
+  "settimane_fra_le_100": 195
+ },
+ {
+  "simbolo": "LDOUSDT",
+  "moneta": "LDO",
+  "settimane_fra_le_100": 190
+ },
+ {
+  "simbolo": "COMPUSDT",
+  "moneta": "COMP",
+  "settimane_fra_le_100": 187
+ },
+ {
+  "simbolo": "APTUSDT",
+  "moneta": "APT",
+  "settimane_fra_le_100": 186
+ },
+ {
+  "simbolo": "MANAUSDT",
+  "moneta": "MANA",
+  "settimane_fra_le_100": 185
+ },
+ {
+  "simbolo": "APEUSDT",
+  "moneta": "APE",
+  "settimane_fra_le_100": 171
+ },
+ {
+  "simbolo": "ARBUSDT",
+  "moneta": "ARB",
+  "settimane_fra_le_100": 164
+ },
+ {
+  "simbolo": "PEOPLEUSDT",
+  "moneta": "PEOPLE",
+  "settimane_fra_le_100": 160
+ },
+ {
+  "simbolo": "SUIUSDT",
+  "moneta": "SUI",
+  "settimane_fra_le_100": 158
+ },
+ {
+  "simbolo": "ZILUSDT",
+  "moneta": "ZIL",
+  "settimane_fra_le_100": 158
+ },
+ {
+  "simbolo": "EGLDUSDT",
+  "moneta": "EGLD",
+  "settimane_fra_le_100": 156
+ },
+ {
+  "simbolo": "RSRUSDT",
+  "moneta": "RSR",
+  "settimane_fra_le_100": 152
+ },
+ {
+  "simbolo": "MASKUSDT",
+  "moneta": "MASK",
+  "settimane_fra_le_100": 151
+ },
+ {
+  "simbolo": "ENJUSDT",
+  "moneta": "ENJ",
+  "settimane_fra_le_100": 149
+ },
+ {
+  "simbolo": "ENSUSDT",
+  "moneta": "ENS",
+  "settimane_fra_le_100": 149
+ },
+ {
+  "simbolo": "ARUSDT",
+  "moneta": "AR",
+  "settimane_fra_le_100": 147
+ },
+ {
+  "simbolo": "WLDUSDT",
+  "moneta": "WLD",
+  "settimane_fra_le_100": 146
+ },
+ {
+  "simbolo": "QTUMUSDT",
+  "moneta": "QTUM",
+  "settimane_fra_le_100": 144
+ },
+ {
+  "simbolo": "GMTUSDT",
+  "moneta": "GMT",
+  "settimane_fra_le_100": 143
+ },
+ {
+  "simbolo": "1INCHUSDT",
+  "moneta": "1INCH",
+  "settimane_fra_le_100": 142
+ },
+ {
+  "simbolo": "IOTAUSDT",
+  "moneta": "IOTA",
+  "settimane_fra_le_100": 142
+ },
+ {
+  "simbolo": "SEIUSDT",
+  "moneta": "SEI",
+  "settimane_fra_le_100": 141
+ },
+ {
+  "simbolo": "YFIUSDT",
+  "moneta": "YFI",
+  "settimane_fra_le_100": 136
+ },
+ {
+  "simbolo": "BATUSDT",
+  "moneta": "BAT",
+  "settimane_fra_le_100": 133
+ },
+ {
+  "simbolo": "CELOUSDT",
+  "moneta": "CELO",
+  "settimane_fra_le_100": 133
+ },
+ {
+  "simbolo": "IMXUSDT",
+  "moneta": "IMX",
+  "settimane_fra_le_100": 132
+ },
+ {
+  "simbolo": "TIAUSDT",
+  "moneta": "TIA",
+  "settimane_fra_le_100": 132
+ },
+ {
+  "simbolo": "ZENUSDT",
+  "moneta": "ZEN",
+  "settimane_fra_le_100": 130
+ },
+ {
+  "simbolo": "ONTUSDT",
+  "moneta": "ONT",
+  "settimane_fra_le_100": 127
+ },
+ {
+  "simbolo": "WIFUSDT",
+  "moneta": "WIF",
+  "settimane_fra_le_100": 121
+ },
+ {
+  "simbolo": "ONDOUSDT",
+  "moneta": "ONDO",
+  "settimane_fra_le_100": 120
+ },
+ {
+  "simbolo": "ORDIUSDT",
+  "moneta": "ORDI",
+  "settimane_fra_le_100": 120
+ },
+ {
+  "simbolo": "STXUSDT",
+  "moneta": "STX",
+  "settimane_fra_le_100": 118
+ },
+ {
+  "simbolo": "FLOWUSDT",
+  "moneta": "FLOW",
+  "settimane_fra_le_100": 117
+ },
+ {
+  "simbolo": "JUPUSDT",
+  "moneta": "JUP",
+  "settimane_fra_le_100": 112
+ },
+ {
+  "simbolo": "ENAUSDT",
+  "moneta": "ENA",
+  "settimane_fra_le_100": 110
+ },
+ {
+  "simbolo": "ETHFIUSDT",
+  "moneta": "ETHFI",
+  "settimane_fra_le_100": 109
+ },
+ {
+  "simbolo": "TAOUSDT",
+  "moneta": "TAO",
+  "settimane_fra_le_100": 109
+ },
+ {
+  "simbolo": "KSMUSDT",
+  "moneta": "KSM",
+  "settimane_fra_le_100": 107
+ },
+ {
+  "simbolo": "JTOUSDT",
+  "moneta": "JTO",
+  "settimane_fra_le_100": 106
+ },
+ {
+  "simbolo": "LRCUSDT",
+  "moneta": "LRC",
+  "settimane_fra_le_100": 105
+ },
+ {
+  "simbolo": "CFXUSDT",
+  "moneta": "CFX",
+  "settimane_fra_le_100": 98
+ },
+ {
+  "simbolo": "ARKMUSDT",
+  "moneta": "ARKM",
+  "settimane_fra_le_100": 94
+ },
+ {
+  "simbolo": "STRKUSDT",
+  "moneta": "STRK",
+  "settimane_fra_le_100": 94
+ },
+ {
+  "simbolo": "RENDERUSDT",
+  "moneta": "RENDER",
+  "settimane_fra_le_100": 93
+ },
+ {
+  "simbolo": "ZROUSDT",
+  "moneta": "ZRO",
+  "settimane_fra_le_100": 84
+ },
+ {
+  "simbolo": "POLUSDT",
+  "moneta": "POL",
+  "settimane_fra_le_100": 82
+ },
+ {
+  "simbolo": "VIRTUALUSDT",
+  "moneta": "VIRTUAL",
+  "settimane_fra_le_100": 74
+ },
+ {
+  "simbolo": "EIGENUSDT",
+  "moneta": "EIGEN",
+  "settimane_fra_le_100": 73
+ },
+ {
+  "simbolo": "PENGUUSDT",
+  "moneta": "PENGU",
+  "settimane_fra_le_100": 73
+ },
+ {
+  "simbolo": "PYTHUSDT",
+  "moneta": "PYTH",
+  "settimane_fra_le_100": 72
+ },
+ {
+  "simbolo": "BOMEUSDT",
+  "moneta": "BOME",
+  "settimane_fra_le_100": 70
+ },
+ {
+  "simbolo": "TRUMPUSDT",
+  "moneta": "TRUMP",
+  "settimane_fra_le_100": 68
+ },
+ {
+  "simbolo": "LPTUSDT",
+  "moneta": "LPT",
+  "settimane_fra_le_100": 65
+ },
+ {
+  "simbolo": "BLURUSDT",
+  "moneta": "BLUR",
+  "settimane_fra_le_100": 63
+ },
+ {
+  "simbolo": "NEIROUSDT",
+  "moneta": "NEIRO",
+  "settimane_fra_le_100": 58
+ },
+ {
+  "simbolo": "WUSDT",
+  "moneta": "W",
+  "settimane_fra_le_100": 54
+ },
+ {
+  "simbolo": "TURBOUSDT",
+  "moneta": "TURBO",
+  "settimane_fra_le_100": 53
+ },
+ {
+  "simbolo": "MAGICUSDT",
+  "moneta": "MAGIC",
+  "settimane_fra_le_100": 52
+ },
+ {
+  "simbolo": "HYPEUSDT",
+  "moneta": "HYPE",
+  "settimane_fra_le_100": 49
+ },
+ {
+  "simbolo": "MINAUSDT",
+  "moneta": "MINA",
+  "settimane_fra_le_100": 48
+ },
+ {
+  "simbolo": "BIGTIMEUSDT",
+  "moneta": "BIGTIME",
+  "settimane_fra_le_100": 46
+ },
+ {
+  "simbolo": "BIOUSDT",
+  "moneta": "BIO",
+  "settimane_fra_le_100": 44
+ },
+ {
+  "simbolo": "PUMPUSDT",
+  "moneta": "PUMP",
+  "settimane_fra_le_100": 44
+ },
+ {
+  "simbolo": "MOODENGUSDT",
+  "moneta": "MOODENG",
+  "settimane_fra_le_100": 43
+ },
+ {
+  "simbolo": "PNUTUSDT",
+  "moneta": "PNUT",
+  "settimane_fra_le_100": 41
+ },
+ {
+  "simbolo": "SSVUSDT",
+  "moneta": "SSV",
+  "settimane_fra_le_100": 41
+ },
+ {
+  "simbolo": "API3USDT",
+  "moneta": "API3",
+  "settimane_fra_le_100": 39
+ },
+ {
+  "simbolo": "LUNAUSDT",
+  "moneta": "LUNA",
+  "settimane_fra_le_100": 38
+ },
+ {
+  "simbolo": "YGGUSDT",
+  "moneta": "YGG",
+  "settimane_fra_le_100": 38
+ },
+ {
+  "simbolo": "WLFIUSDT",
+  "moneta": "WLFI",
+  "settimane_fra_le_100": 37
+ },
+ {
+  "simbolo": "XPLUSDT",
+  "moneta": "XPL",
+  "settimane_fra_le_100": 37
+ },
+ {
+  "simbolo": "ASTERUSDT",
+  "moneta": "ASTER",
+  "settimane_fra_le_100": 33
+ },
+ {
+  "simbolo": "ZKUSDT",
+  "moneta": "ZK",
+  "settimane_fra_le_100": 33
+ },
+ {
+  "simbolo": "BERAUSDT",
+  "moneta": "BERA",
+  "settimane_fra_le_100": 32
+ },
+ {
+  "simbolo": "NOTUSDT",
+  "moneta": "NOT",
+  "settimane_fra_le_100": 31
+ },
+ {
+  "simbolo": "KAITOUSDT",
+  "moneta": "KAITO",
+  "settimane_fra_le_100": 29
+ },
+ {
+  "simbolo": "AUCTIONUSDT",
+  "moneta": "AUCTION",
+  "settimane_fra_le_100": 26
+ },
+ {
+  "simbolo": "SUSDT",
+  "moneta": "S",
+  "settimane_fra_le_100": 25
+ },
+ {
+  "simbolo": "ACHUSDT",
+  "moneta": "ACH",
+  "settimane_fra_le_100": 22
+ },
+ {
+  "simbolo": "LITUSDT",
+  "moneta": "LIT",
+  "settimane_fra_le_100": 20
+ },
+ {
+  "simbolo": "MORPHOUSDT",
+  "moneta": "MORPHO",
+  "settimane_fra_le_100": 20
+ },
+ {
+  "simbolo": "UMAUSDT",
+  "moneta": "UMA",
+  "settimane_fra_le_100": 20
+ },
+ {
+  "simbolo": "ZETAUSDT",
+  "moneta": "ZETA",
+  "settimane_fra_le_100": 19
+ },
+ {
+  "simbolo": "AGLDUSDT",
+  "moneta": "AGLD",
+  "settimane_fra_le_100": 16
+ },
+ {
+  "simbolo": "MONUSDT",
+  "moneta": "MON",
+  "settimane_fra_le_100": 16
+ },
+ {
+  "simbolo": "LQTYUSDT",
+  "moneta": "LQTY",
+  "settimane_fra_le_100": 14
+ },
+ {
+  "simbolo": "MERLUSDT",
+  "moneta": "MERL",
+  "settimane_fra_le_100": 12
+ },
+ {
+  "simbolo": "HUMAUSDT",
+  "moneta": "HUMA",
+  "settimane_fra_le_100": 10
+ },
+ {
+  "simbolo": "MEWUSDT",
+  "moneta": "MEW",
+  "settimane_fra_le_100": 10
+ },
+ {
+  "simbolo": "ACTUSDT",
+  "moneta": "ACT",
+  "settimane_fra_le_100": 9
+ },
+ {
+  "simbolo": "MOVEUSDT",
+  "moneta": "MOVE",
+  "settimane_fra_le_100": 9
+ },
+ {
+  "simbolo": "GASUSDT",
+  "moneta": "GAS",
+  "settimane_fra_le_100": 6
+ },
+ {
+  "simbolo": "ATHUSDT",
+  "moneta": "ATH",
+  "settimane_fra_le_100": 5
+ },
+ {
+  "simbolo": "BARDUSDT",
+  "moneta": "BARD",
+  "settimane_fra_le_100": 5
+ },
+ {
+  "simbolo": "METUSDT",
+  "moneta": "MET",
+  "settimane_fra_le_100": 5
+ },
+ {
+  "simbolo": "ETHWUSDT",
+  "moneta": "ETHW",
+  "settimane_fra_le_100": 3
+ },
+ {
+  "simbolo": "RAYUSDT",
+  "moneta": "RAY",
+  "settimane_fra_le_100": 3
+ },
+ {
+  "simbolo": "ANIMEUSDT",
+  "moneta": "ANIME",
+  "settimane_fra_le_100": 2
+ },
+ {
+  "simbolo": "GMXUSDT",
+  "moneta": "GMX",
+  "settimane_fra_le_100": 2
+ },
+ {
+  "simbolo": "SPKUSDT",
+  "moneta": "SPK",
+  "settimane_fra_le_100": 2
+ },
+ {
+  "simbolo": "SKYUSDT",
+  "moneta": "SKY",
+  "settimane_fra_le_100": 1
+ }
+]

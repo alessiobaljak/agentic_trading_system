@@ -255,7 +255,8 @@ def prova(log=print) -> int:
     ps = te.pannello_settimane(pan, log=lambda x: None, indicatori_si=False)
     base, M, _ = tassi_giornalieri(monete)
     d_, var_, _ = segnale(M)
-    giorni = np.arange(GIORNO0, GIORNO1 + 1, dtype=np.int64)
+    fine = min(GIORNO1, int(ps["lunedi"][-1]) + 6)          # lettura: l'universo del pannello arriva al 29 novembre (domenica); il 30 e' una settimana non intera
+    giorni = np.arange(GIORNO0, fine + 1, dtype=np.int64)
     idx = giorni - pan["t0"]
     col = {s: j for j, s in enumerate(pan["simboli"])}
     S = len(pan["simboli"])
@@ -278,7 +279,7 @@ def prova(log=print) -> int:
     sett, giornal, ris, contanti = {}, {}, {}, {}
     for nome, verso in VAR.items():
         par = {"segnale": "d = (media 3 giorni - media 30 giorni precedenti)/(dev 30 giorni + 0,001)", "quinti": 5, "peso_gamba": "min(0,5/quinto; 0,10)", "min_monete_variabili": MIN_VAR,
-               "verso": verso, "tenuta_giorni": 1, "periodo": "2022-01-01..2026-11-30", "costi": "0,05% mercato + scarto 0,01%/0,02%, funding vero"}
+               "verso": verso, "tenuta_giorni": 1, "periodo": "2022-01-01..2026-11-29", "costi": "0,05% mercato + scarto 0,01%/0,02%, funding vero"}
         try:
             W = pesi(D, V, Ug, verso)
             c = te.conto(W, R, F, costo)
@@ -334,7 +335,7 @@ def prova(log=print) -> int:
         passa = iv["esito"] == "PROMETTENTE" and cr["correlazione_sotto_0_3"] and cr["intercetta_t_da_2"]
         pd.Series(sett[nome]).to_csv(RIS / f"settimane_{nome}.csv.gz")
         giornal[nome].rename("netto").to_csv(RIS / f"giorni_{nome}.csv.gz")
-        prove.registra(ID, nome, {"verso": VAR[nome], "quinti": 5, "peso_gamba_max": 0.10, "min_monete_variabili": MIN_VAR, "periodo": "2022-01-01..2026-11-30", "tenuta_giorni": 1},
+        prove.registra(ID, nome, {"verso": VAR[nome], "quinti": 5, "peso_gamba_max": 0.10, "min_monete_variabili": MIN_VAR, "periodo": "2022-01-01..2026-11-29", "tenuta_giorni": 1},
                        "giorno", ris[nome]["giorni"],
                        {"sharpe_365": ris[nome]["sharpe_365"], "annuo": ris[nome]["annuo_composto"], "discesa_max": ris[nome]["discesa_max"], "spese_annue": ris[nome]["spese_annue_punti"],
                         "t": iv["t"], "probabilita": iv["probabilita"], "ogni_anno_positivo": iv["ogni_anno_positivo"], "corr_G1": cr["tutti"]["pearson"],
