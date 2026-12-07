@@ -4,6 +4,11 @@
 > non perderti nulla? Quel sito conteneva migliaia di studi». Qui c'è il giro su **tutti** i titoli e i riassunti di SSRN che sono
 > pubblici, con i numeri di ogni passo, quello che si è trovato e quello che **non** si è potuto vedere.
 
+> **Aggiornamento del 7 dicembre 2026, decisione del proprietario: «i dati devono dirci se una strategia è valida oppure no».** I
+> verdetti degli scettici qui sotto sono **stime scritte prima**, non bocciature: le 29 idee (I127-I155) e le altre scartate prima del
+> calcolo si provano tutte sui dati (`REGISTRO.md`, «La coda della prova sui dati»; `METODO.md`, sezione 6). Anche le 27 famiglie nuove
+> giudicate con la raccolta pubblica (sezione 5) passeranno dal nostro esame, dopo la coda.
+
 **Esito in breve.**
 
 - **Nemmeno il catalogo intero dà un'idea nuova che regga.** Abbiamo scaricato tutto il catalogo pubblico di SSRN (1.521.644

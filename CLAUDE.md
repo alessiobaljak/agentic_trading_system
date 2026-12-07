@@ -82,6 +82,9 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
   200 e da oggi 300»: G1, G1 neutra, G11 e F5 (paper, demo e conto vero spento) passano dal 200% al **300%** (ogni lato 150% del valore;
   prove 158, 174 e il capitale finale del 6 dicembre); i limiti salgono di 1,5 volte (somma dei pesi 3,0 sul conto vero e 3,5 sul demo,
   90% per moneta). Gli eventi restano com'erano. Dalla prima decisione dopo il riavvio (G1 a mezzanotte, F5 il lunedì).
+* **7 dicembre (azioni)**: «non è lo scettico [...] ma i dati che devono dirci se una strategia è valida oppure no»: nessuna idea si
+  scarta prima del calcolo con una stima; ogni idea si prova sui dati, e resta senza prova solo se il dato non esiste (scritto quale e
+  quanto costa). Le 72 idee delle azioni scartate senza dati si riaprono (`stock/METODO.md` sezione 6). Vale come principio per ogni area.
 
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e
