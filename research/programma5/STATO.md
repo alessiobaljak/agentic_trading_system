@@ -207,6 +207,8 @@ Regole: `REGOLE.md`. Aggiornato a ogni passo. **Strategie valide finora: 0** (se
   Aggiornamento del 6 dicembre (dati fino al 4 dicembre; la seconda tornata rifatta a parte dopo il limite di tempo): M-001c 639 (già
   bocciata); M-002 4.639 (p 0,32) e M-003 2.051 (p 0,996) non passano; seconda tornata in corso: N-001 169, N-002 227, N-003 117 trade
   chiusi su 400.
+  Aggiornamento del 7 dicembre (dati fino al 5 dicembre): M-001c 689 (già bocciata); M-002 4.928 (p 0,48) e M-003 2.359 (p 0,997) non
+  passano; seconda tornata in corso: N-001 199, N-002 254, N-003 117 trade chiusi su 400.
 
 ## Fase 4 (REGOLE.md, sezione 10): il libro degli ordini
 
