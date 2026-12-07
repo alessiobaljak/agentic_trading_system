@@ -30,12 +30,22 @@ grande dell'effetto con meno giorni di mercato.
 * **L'uscita:** all'apertura del terzo giorno di borsa dopo l'ingresso (si tengono il giorno prima, il giorno e il giorno dopo la data
   prevista).
 * Al massimo 40 eventi aperti; oltre, saltati e contati. Titoli: l'S&P 500 del giorno dell'ingresso.
+* **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo** (due revisori separati sul lotto 2): la prima
+  anomalia, la redditività lorda, **non viene più** dal file della prova 31, ma dai fatti della SEC con la data di deposito
+  (`stock/dati/fatti_sec.py`): il **primo valore depositato** di ogni esercizio, con il **codice SEC di allora** del simbolo (come
+  l'emissione e la somiglianza). Utile lordo = `GrossProfit`; senza, ricavi meno costo del venduto (le voci e l'ordine della prova 31; con
+  tutti e due, il primo depositato); diviso il totale dei beni (`Assets`) alla fine dell'esercizio. Un esercizio entra solo se il suo 10-K
+  è **depositato prima di D**, se è chiuso almeno 120 giorni prima e **non più di 495 giorni prima** di D; altrimenti il titolo resta
+  fuori. Finanziarie dal SIC di oggi della SEC (un SIC mancante non esclude).
 
 ## 4. I dati
 
 * `prove/dati/P030_comunicati.csv.gz` (date degli 8-K 2.02), `P031_redditivita.csv.gz`, `P039_azioni.csv.gz`, `P039_codici.csv.gz`,
   `P041_somiglianze.csv.gz`: già nel repository. Prezzi di Alpaca. Nessun caricatore nuovo.
 * Le prove 39 e 41 partono a gennaio 2017: ingressi da **febbraio 2017** al 31 dicembre 2024.
+* **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo**: per la redditività serve il caricatore dei fatti
+  della SEC del lotto 2 (`stock/dati/fatti_sec.py`, voci utile lordo, ricavi, costo del venduto e beni) e quindi `SEC_CONTATTO` anche per
+  il 2016-2024; il file `P031_redditivita.csv.gz` non si usa più.
 
 ## 5. La famiglia
 
@@ -56,3 +66,7 @@ trova il contrario (il lato venduto sale nel giorno dei conti).
 * **La data prevista e non quella vera:** lo studio usa le date vere, che si sanno solo dopo; qui la data dell'anno prima più 364 giorni.
 * **Tre giorni** (dal giorno prima al giorno dopo): la finestra di tre giorni dello studio; la reazione al comunicato depositato la sera
   cade dentro (`stock/dati/bilanci.py`).
+* **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo**: i dati della prova 31 avevano tre difetti, trovati
+  dai revisori: un solo codice SEC per simbolo (FTI nel 2016 usava i conti di TechnipFMC, depositati nel 2017-2018), nessun limite d'età
+  (AT&T a fine 2024 con l'esercizio 2014) e gli ultimi valori depositati (bilanci rifatti, anche nel 2025-2026). Si passa ai fatti della
+  SEC con la data di deposito (sezione 3). Prima la sezione 7 di questa scheda non diceva il limite delle «cornici»: ora non serve più.

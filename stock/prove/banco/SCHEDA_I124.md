@@ -26,11 +26,21 @@ capire la differenza.
 * **Il segnale:** la redditività lorda = utile lordo / totale dei beni, **esattamente come la prova 31** (stesse voci della SEC, stesso
   ordine), dell'esercizio più recente **chiuso almeno 120 giorni prima di D**. Escluse le finanziarie.
 * **Il verso:** si compra il 20% con la redditività **più alta**, si vende allo scoperto il 20% **più bassa**; al massimo 50 per lato.
+* **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo** (due revisori separati sul lotto 2): la redditività
+  lorda **non viene più** dal file della prova 31, ma dai fatti della SEC con la data di deposito (`stock/dati/fatti_sec.py`): il **primo
+  valore depositato** di ogni esercizio, con il **codice SEC di allora** del simbolo (come l'emissione e la somiglianza). Utile lordo =
+  `GrossProfit`; senza, ricavi meno costo del venduto (le voci e l'ordine della prova 31; con tutti e due, il primo depositato); diviso il
+  totale dei beni (`Assets`) alla fine dell'esercizio. Un esercizio entra solo se il suo 10-K è **depositato prima di D**, se è chiuso
+  almeno 120 giorni prima e **non più di 495 giorni prima** di D; altrimenti il titolo resta fuori. Finanziarie dal SIC di oggi della SEC
+  (un SIC mancante non esclude).
 
 ## 4. I dati
 
 * `prove/dati/P031_redditivita.csv.gz` (già nel repository, esercizi dal 2013) e i prezzi di Alpaca. Nessun caricatore nuovo.
 * Decisioni da fine gennaio 2016 a fine novembre 2024.
+* **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo**: per la redditività serve il caricatore dei fatti
+  della SEC del lotto 2 (`stock/dati/fatti_sec.py`, voci utile lordo, ricavi, costo del venduto e beni) e quindi `SEC_CONTATTO` anche per
+  il 2016-2024; il file `P031_redditivita.csv.gz` non si usa più.
 
 ## 5. La famiglia
 
@@ -50,3 +60,8 @@ prova 31, sull'S&P 500 a pesi uguali e annuale, +2,9% l'anno prima dei costi (t 
   conferma niente; decide il periodo chiuso della famiglia, una volta sola.
 * **I dati della prova 31** vengono dalle «cornici» della SEC, che danno l'ultimo valore depositato (un bilancio corretto dopo si vede
   corretto): si tengono uguali per poter confrontare, e il limite resta scritto.
+* **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo**: i dati della prova 31 avevano tre difetti, trovati
+  dai revisori: un solo codice SEC per simbolo (FTI nel 2016 usava i conti di TechnipFMC, depositati nel 2017-2018), nessun limite d'età
+  (AT&T a fine 2024 con l'esercizio 2014) e gli ultimi valori depositati (bilanci rifatti, anche nel 2025-2026). Si passa ai fatti della
+  SEC con la data di deposito (sezione 3). Il confronto con la prova 31 non è più alla pari: le differenze vanno lette anche come effetto
+  del dato pulito.

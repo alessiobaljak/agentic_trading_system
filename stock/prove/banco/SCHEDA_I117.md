@@ -30,6 +30,13 @@ esce il comunicato di quel trimestre «forte», l'azione sale più delle altre; 
   a parità rango medio; EarnRank = media dei ranghi dei trimestri **t−4, t−8, t−12, t−16, t−20** (lo stesso trimestre degli anni prima).
 * **Il verso:** fra chi comunica nel mese che viene, si compra il 20% con l'EarnRank **più alto** (trimestre storicamente forte), si vende
   allo scoperto il 20% **più basso**; al massimo 50 per lato. Con meno di 100 titoli con il segnale, quel mese in contanti.
+* **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo**: (1) **i frazionamenti prima del 2 novembre 2015**
+  (dove le barre di Alpaca non arrivano, mentre la fila dei 23 trimestri delle decisioni fino a circa metà 2021 comincia prima) vengono da
+  **Yahoo** (eventi «split» dal 2009); dal 2 novembre 2015 dalle barre. Se Yahoo non dà il titolo, o i suoi frazionamenti dal 2 novembre
+  2015 non sono quelli delle barre, l'azienda resta fuori quando la sua fila contiene valori depositati prima del 2 novembre 2015. (2)
+  **Il quarto trimestre** si calcola solo se l'anno e i primi tre vengono dallo stesso elemento XBRL; altrimenti niente quarto (la fila si
+  interrompe) e si conta. (3) **Il limite d'età**: il trimestre t−1 deve finire non più di 200 giorni prima di D; altrimenti il titolo
+  resta fuori.
 
 ## 4. I dati
 
@@ -42,6 +49,8 @@ esce il comunicato di quel trimestre «forte», l'azione sale più delle altre; 
   `stock/dati/bilanci.py` legge dagli stessi elenchi della SEC. Se mancano, si parte da fine dicembre 2016.
 * I conti della SEC in formato leggibile partono dal 2009-2011: per una decisione del 2016 i trimestri da t−23 ci sono per quasi tutte le
   grandi aziende. Decisioni da fine gennaio 2016 a fine novembre 2024.
+* **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo**: i frazionamenti di Yahoo (`stock/dati/yahoo.py`,
+  `frazionamenti`, dati gratuiti ammessi da `BANCO.md`), scaricati una volta e tenuti fuori dal repository.
 
 ## 5. La famiglia
 
@@ -63,3 +72,8 @@ capitalizzazione.
 * **L'utile:** diluito per azione, non «senza le voci straordinarie» (dopo il 2015 le voci straordinarie non esistono più nei conti
   americani); lo studio scrive che i risultati reggono anche con l'utile totale.
 * **Il quarto trimestre** come differenza fra l'anno e i primi tre: approssimato, perché il numero delle azioni cambia nell'anno.
+* **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo**: senza i frazionamenti prima del 2015, un'azienda
+  con un frazionamento fra il 2010 e l'ottobre 2015 (Apple 7:1 nel 2014, per esempio) avrebbe i trimestri vecchi nella base vecchia, e
+  l'EarnRank misurerebbe la data del frazionamento invece della stagionalità (prova a mano del revisore: 18 contro 13). Per questo Yahoo,
+  o fuori (sezione 3). I risultati contano i simboli senza Yahoo, i titoli lasciati fuori per questo, i quarti trimestri non calcolati e i
+  titoli fuori per l'età.

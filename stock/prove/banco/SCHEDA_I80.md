@@ -53,3 +53,9 @@ avanti. Nessun t stimato.
   non deve spingere il titolo in cima (l'archivio non separa gli straordinari, come scritto nella prova 55).
 * **I 40** sono il tetto della forma C; il 2% per titolo dà l'80% del conto comprato e l'80% dello SPY venduto.
 * **Gli stacchi dell'anno prima e non quelli annunciati:** solo date passate, come la prova 55.
+* **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo** — **deviazione dichiarata prima del calcolo:** un
+  titolo scelto **due mesi di fila** (chi paga ogni mese, come Realty Income) dovrebbe chiudere e riaprire alla stessa apertura del primo
+  giorno di borsa del mese. Il banco (forma C, un titolo per volta, regola comune a tutte le idee) lo chiude e il secondo mese lo
+  **salta**, contandolo («titolo già aperto» nei risultati): quel titolo sta dentro un mese sì e uno no. Non si cambia il banco e non si
+  allunga l'evento nella decisione del mese prima (sarebbe uno sguardo nel futuro). L'effetto è probabilmente piccolo (pochi titoli), ma
+  non misurato: il numero dei salti è nei risultati.

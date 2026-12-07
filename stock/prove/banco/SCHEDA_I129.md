@@ -27,6 +27,10 @@ Le aziende con utili e conti instabili sono pagate troppo e poi rendono meno; qu
   il titolo resta fuori).
 * **Il verso:** si compra il 20% con la volatilità **più bassa** (conti stabili), si vende allo scoperto il 20% **più alta**; al massimo
   50 per lato.
+* **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo**: **il quarto trimestre** si calcola solo se l'anno
+  e i primi tre vengono dallo stesso elemento XBRL; altrimenti niente quarto (quel trimestre non ha il rendimento) e si conta nei
+  risultati. **Il limite d'età**: il trimestre più recente con il rendimento deve finire non più di 200 giorni prima di D; altrimenti il
+  titolo resta fuori.
 
 ## 4. I dati
 
@@ -52,3 +56,5 @@ conti è già bocciata tre volte; un segnale parente della raccolta (EarningsCon
   più.
 * **Le finanziarie restano dentro** (né lo studio letto né la misura le escludono).
 * **Pesi uguali e il 20%** della forma A.
+* **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo**: i due punti della sezione 3 chiudono due casi che
+  la scheda non diceva (un quarto trimestre da elementi diversi, una fila ferma da anni); i risultati contano quante volte succedono.

@@ -33,6 +33,8 @@ aziende con il profilo di chi gonfia gli utili: rendono meno nei 12 mesi dopo.
 * **Chi:** escluse le finanziarie (settore SEC 6000-6899, come lo studio); voci mancanti: il titolo resta fuori.
 * **Il verso:** si compra il 20% con la M **più bassa**, si vende allo scoperto il 20% con la M **più alta** (il profilo da manipolatore);
   al massimo 50 per lato.
+* **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo**: **il limite d'età**: l'esercizio t deve finire non
+  più di **495 giorni** prima di D; altrimenti il titolo resta fuori (nessun ritorno a un esercizio più vecchio).
 
 ## 4. I dati
 
@@ -57,3 +59,6 @@ nel campione degli autori.
 * **Ogni mese con l'esercizio più recente** invece di una tenuta di 12 mesi a pesi uguali: stesso ritardo minimo di 4 mesi.
 * **AQI con attivo corrente e immobilizzazioni** (la forma del 1999 letta nell'appendice), senza i titoli.
 * **L'O-score** (Beneish e Nichols) non si usa: letto solo in un riassunto di terzi, chiede fusioni ed emissioni degli ultimi anni.
+* **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo**: senza il limite, un'azienda i cui ricavi passano a
+  un elemento che non è fra quelli della voce resterebbe per anni con lo stesso esercizio vecchio (è il difetto più grave trovato nella
+  revisione della prova 31).

@@ -103,8 +103,8 @@ def test_un_valore_depositato_il_giorno_d_entra_dal_giorno_dopo():
     assert d.vista(date(2018, 5, 3)).extra("fatti")["valore"].tolist() == [1]
     assert d.vista(date(2018, 8, 2)).extra("fatti")["valore"].tolist() == [1, 2]
     v = fs.per_azienda(d.vista(date(2018, 8, 2)).extra("fatti"))[7]["beni"]
-    assert v == [fs.Valore(None, date(2018, 3, 31), date(2018, 5, 2), 1.0, "10-Q"), fs.Valore(None, date(2018, 6, 30), date(2018, 8, 1), 2.0,
-                                                                                            "10-Q")]
+    assert v == [fs.Valore(None, date(2018, 3, 31), date(2018, 5, 2), 1.0, "10-Q", "Assets"),
+                 fs.Valore(None, date(2018, 6, 30), date(2018, 8, 1), 2.0, "10-Q", "Assets")]
     # il banco toglie il periodo chiuso: un deposito del 31 dicembre 2024 si userebbe dal 2025
     y = fs.con_la_data(pd.DataFrame({"cik": [7], "voce": ["beni"], "elemento": ["Assets"], "inizio": [pd.NaT],
                                      "fine": [pd.Timestamp("2024-09-30")], "giorni": [0], "deposito": [pd.Timestamp("2024-12-31")],
@@ -138,6 +138,47 @@ def test_i_trimestri_il_quarto_e_l_anno_meno_i_primi_tre():
     # senza il secondo trimestre la fila dell'anno si ferma al primo
     t3 = fs.trimestri([v for v in valori if v.valore != 250])
     assert [(x.esercizio.year, x.numero) for x in t3] == [(2018, 1), (2019, 1)] and not fs.consecutivi(t3)
+
+
+def test_il_quarto_trimestre_solo_con_lo_stesso_elemento_dell_anno_e_dei_primi_tre():
+    # il 10-K con Revenues (con gli altri ricavi) e i 10-Q solo con SalesRevenueNet: 320 − (100 + 0) non è il quarto (precisazione del 7
+    # dicembre 2026): niente quarto, e l'anno va in `persi`
+    def W(inizio, fine, dep, val, forma, el):
+        return V(inizio, fine, dep, val, forma)._replace(elemento=el)
+    tre = [W("2018-01-01", "2018-03-31", "2018-05-01", 40, "10-Q", "SalesRevenueNet"),
+           W("2018-04-01", "2018-06-30", "2018-08-01", 30, "10-Q", "SalesRevenueNet"),
+           W("2018-07-01", "2018-09-30", "2018-11-01", 30, "10-Q", "SalesRevenueNet")]
+    diverso = W("2018-01-01", "2018-12-31", "2019-02-20", 320, "10-K", "Revenues")
+    persi: list = []
+    t = fs.trimestri([*tre, diverso], persi=persi)
+    assert [x.numero for x in t] == [1, 2, 3] and persi == [diverso]
+    assert [x.numero for x in fs.trimestri([*tre, diverso])] == [1, 2, 3]            # senza `persi`: lo stesso, senza contare
+    uguale = diverso._replace(elemento="SalesRevenueNet", valore=220.0)
+    persi = []
+    t = fs.trimestri([*tre, uguale], persi=persi)
+    assert [(x.numero, x.valore) for x in t] == [(1, 40), (2, 30), (3, 30), (4, 120)] and persi == []
+    # anche un trimestre diverso dagli altri due basta a non fare il quarto
+    misto = [tre[0]._replace(elemento="Revenues"), *tre[1:], uguale]
+    assert [x.numero for x in fs.trimestri(misto)] == [1, 2, 3]
+    # dai fatti: l'elemento di ogni valore passa da `per_azienda`
+    j = fatti_di({"SalesRevenueNet": [riga("2018-01-01", "2018-03-31", 40, "10-Q", "2018-05-01", "a1"),
+                                      riga("2018-04-01", "2018-06-30", 30, "10-Q", "2018-08-01", "a2"),
+                                      riga("2018-07-01", "2018-09-30", 30, "10-Q", "2018-11-01", "a3")],
+                  "Revenues": [riga("2018-01-01", "2018-12-31", 320, "10-K", "2019-02-20", "a4")]})
+    t = fs.tabella_di(j, 7, ["ricavi"])
+    for c in ("inizio", "fine", "deposito"):
+        t[c] = pd.to_datetime(t[c])
+    ricavi = fs.per_azienda(fs.con_la_data(t))[7]["ricavi"]
+    assert {v.elemento for v in ricavi} == {"SalesRevenueNet", "Revenues"}
+    persi = []
+    assert [x.numero for x in fs.trimestri(ricavi, persi=persi)] == [1, 2, 3] and [a.valore for a in persi] == [320]
+
+
+def test_l_utile_lordo_della_redditivita():
+    assert fs.VOCI["utile_lordo"] == ("GrossProfit",) and "GrossProfit" in fs.elementi()
+    t = fs.tabella_di(fs.fatti_finti(1000003), 1000003, ["utile_lordo"])        # 1000003 % 3 == 1: l'utile lordo scritto nei 10-K
+    assert len(t) and set(t["forma"]) == {"10-K"} and (t["giorni"] > 300).all()
+    assert fs.tabella_di(fs.fatti_finti(1000002), 1000002, ["utile_lordo"]).empty
 
 
 def test_i_trimestri_di_52_e_53_settimane():
@@ -261,6 +302,22 @@ def test_le_tabelle_delle_citta_e_dei_settori():
     iv = sedi.intervalli_12(testo)
     assert iv == [(100, 999, 1), (2000, 2399, 1), (3570, 3579, 6), (7370, 7379, 6), (6000, 6999, 11)]
     assert [sedi.settore_12(s, iv) for s in (2000, 3571, 6021, 4911, None)] == [1, 6, 11, 12, None]
+
+
+def test_le_contee_con_lo_zero_davanti_la_california():
+    # un file del Census con i codici di contea senza lo zero davanti (Los Angeles «6037», non «06037") e il codice postale senza lo zero
+    # del New Jersey («7030»): tutti e due a 5 cifre, come la contea delle aree; prima la California restava senza città
+    zcta = "ZCTA5,STATE,COUNTY,GEOID,POPPT,HUPT\n90012,6,37,6037,30000,1\n7030,34,17,34017,500,1\n"
+    codici = sedi.contee(zcta)
+    assert codici == {"90012": "06037", "07030": "34017"}
+    cbsa = ("CBSA,MDIV,STCOU,NAME,LSAD,CENSUS2010POP\n31080,,,Los Angeles,Metropolitan Statistical Area,12828837\n"
+            "31080,31084,6037,Los Angeles County,County or equivalent,9818605\n"
+            "35620,,,New York,Metropolitan Statistical Area,18897109\n35620,35614,34017,Hudson County,County or equivalent,634266\n")
+    contea, grandi = sedi.aree(cbsa, prime=2)
+    assert contea == {"06037": "31080", "34017": "35620"} and grandi == ["35620", "31080"]
+    assert [sedi.area_di(z, codici, contea, grandi) for z in ("90012", "07030")] == ["31080", "35620"]
+    # con lo zero già scritto non cambia niente
+    assert sedi.contee(zcta.replace(",6037,", ",06037,")) == codici
 
 
 def test_le_date_dei_fatti_finti_non_vanno_oltre_il_2024():

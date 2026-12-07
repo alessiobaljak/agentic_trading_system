@@ -31,6 +31,9 @@ lo studio usa il prezzo «stimato» dai conti dell'azienda.
   stimato (stimati non positivi: fuori).
 * **Il segnale** di ogni titolo resta quello da luglio Y+1 a giugno Y+2; ogni fine mese si rifà la scelta fra i membri di allora.
 * **Il verso:** si compra il 20% con il Price\* **più alto**, si vende allo scoperto il 20% **più basso**; al massimo 50 per lato.
+* **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo**: l'archivio dei dividendi di Alpaca comincia il
+  **1° novembre 2015**: un esercizio che comincia prima (nella regressione di giugno 2017, quelli finiti fra gennaio e ottobre 2016)
+  perderebbe gli stacchi dei primi mesi e il DPS uscirebbe più basso senza avviso. **Quel titolo resta fuori dalla regressione.**
 
 ## 4. I dati
 
@@ -58,3 +61,6 @@ viene dalla gamba venduta (azioni piccole a prezzo basso, che nell'S&P 500 non c
 * **Decili, pesi di valore o uguali** → il 20% e i pesi uguali.
 * **I valori depositati per primi:** per ogni esercizio si usa il primo valore depositato alla SEC, non quello corretto dopo.
 * È nel lotto dei «prezzi e volumi», ma chiede i conti della SEC: si calcola dopo il caricatore del lotto 2.
+* **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo**: la regola sui dividendi della sezione 3 tocca solo
+  la prima regressione (giugno 2017, i portafogli da luglio 2017 a giugno 2018): ci entrano solo le aziende con l'esercizio cominciato dal
+  1° novembre 2015 (quelle che lo chiudono fra fine ottobre e dicembre 2016).

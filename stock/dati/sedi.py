@@ -56,8 +56,10 @@ def _scarica(url: str, nome: str) -> bytes:
 
 def contee(testo: str) -> dict[str, str]:
     """Codice postale (area del censimento 2010) → la contea (5 cifre) con più abitanti del codice; a pari, il codice di contea più
-    piccolo."""
+    piccolo. I due codici si portano a 5 cifre con gli zeri davanti (come la contea delle aree, `aree`): un file senza lo zero
+    («6037» per Los Angeles) non lascia senza città gli Stati con il codice sotto 10, fra cui la California."""
     d = pd.read_csv(io.StringIO(testo), dtype={"ZCTA5": str, "GEOID": str}, usecols=["ZCTA5", "GEOID", "POPPT"])
+    d = d.assign(ZCTA5=d["ZCTA5"].str.strip().str.zfill(5), GEOID=d["GEOID"].str.strip().str.zfill(5))
     d = d.sort_values(["ZCTA5", "POPPT", "GEOID"], ascending=[True, False, True], kind="stable")
     return dict(d.drop_duplicates("ZCTA5")[["ZCTA5", "GEOID"]].itertuples(index=False, name=None))
 
@@ -66,7 +68,7 @@ def aree(testo: str, prime: int = AREE_PRIME) -> tuple[dict[str, str], list[str]
     """(contea → area, le `prime` aree metropolitane per abitanti al censimento del 2010)."""
     d = pd.read_csv(io.StringIO(testo), dtype=str, usecols=["CBSA", "STCOU", "LSAD", "CENSUS2010POP"])
     c = d[d["LSAD"] == "County or equivalent"].dropna(subset=["STCOU"])
-    contea = dict(zip(c["STCOU"].str.zfill(5), c["CBSA"]))
+    contea = dict(zip(c["STCOU"].str.strip().str.zfill(5), c["CBSA"]))
     m = d[d["LSAD"] == "Metropolitan Statistical Area"].copy()
     m["p"] = pd.to_numeric(m["CENSUS2010POP"], errors="coerce")
     grandi = m.sort_values(["p", "CBSA"], ascending=[False, True], kind="stable")["CBSA"].head(prime).tolist()
@@ -112,5 +114,5 @@ def area_di(codice_postale: str | None, codici: dict[str, str], contea: dict[str
     """L'area metropolitana (fra le 20 più popolose) di un codice postale; None altrimenti."""
     if not codice_postale:
         return None
-    a = contea.get(codici.get(codice_postale[:5], ""))
+    a = contea.get(codici.get(codice_postale[:5].zfill(5), ""))
     return a if a in grandi else None

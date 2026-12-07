@@ -11,17 +11,21 @@ anomalie nei giorni del comunicato), I13 (la deriva dopo i comunicati), I80 (il 
 nei depositi), I153 (il ritardo fra le aziende della stessa città), I148 (il prezzo nominale). **Non registrata: I154** (`NON_REGISTRATE`).
 
 I fatti delle aziende vengono dal caricatore comune `stock/dati/fatti_sec.py` (il primo valore depositato per ogni periodo, con la data
-di deposito); nella vista entrano dal giorno dopo il deposito, quindi una decisione vede solo i valori depositati prima del suo giorno. Le
-altre fonti: i file della SEC già nel repository (prove 30, 31, 39 e 41), l'archivio delle azioni societarie di Alpaca (i dividendi),
-gli elenchi dei depositi della SEC (settore, sede, 10-Q) e le tabelle del Census Bureau e di French (`stock/dati/sedi.py`). Con `--finta`
-tutto è finto e non chiede niente alla rete. I punti che le schede lasciano aperti, chiusi con la lettura più prudente prima di qualsiasi
-calcolo: `AMBIGUITA`.
+di deposito); nella vista entrano dal giorno dopo il deposito, quindi una decisione vede solo i valori depositati prima del suo giorno.
+Anche la redditività lorda di I124, I66 e I121 (precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo: non più
+il file della prova 31). Le altre fonti: i file della SEC già nel repository (prove 30, 39 e 41), l'archivio delle azioni societarie di
+Alpaca (i dividendi), i frazionamenti di Yahoo prima del novembre 2015 (I117), gli elenchi dei depositi della SEC (settore, sede, 10-Q) e le
+tabelle del Census Bureau e di French (`stock/dati/sedi.py`). Con `--finta` tutto è finto e non chiede niente alla rete. I punti che le
+schede lasciano aperti, chiusi con la lettura più prudente prima di qualsiasi calcolo: `AMBIGUITA`; quello che il calcolo conta per sapere
+quanto pesano (`CONTATI`) si scrive nei risultati, accanto alle ambiguità.
 """
 from __future__ import annotations
 
 import bisect
 import calendar
+import json
 import math
+import time as orologio
 import zlib
 from collections.abc import Callable, Iterable, Mapping, Sequence
 from datetime import date, datetime, time, timedelta
@@ -38,7 +42,7 @@ from stock.prove import banco
 from stock.prove import banco_lotto1 as l1
 from stock.prove.banco import SPY, Evento, Vista, registra
 from stock.prove.banco_lotto1 import chiusura_quotata, frazionamenti, ultimi_dei_mesi
-from stock.prove.p031 import finanziaria, redditivita_al
+from stock.prove.p031 import RITARDO, finanziaria
 from stock.prove.p039 import emissione
 from stock.prove.p041 import in_classifica, segnale
 
@@ -47,43 +51,110 @@ NON_REGISTRATE = {
              "un dato a pagamento che non abbiamo; le versioni gratuite scritte nella scheda cambiano l'idea. Non si registra."),
 }
 
+# I limiti d'età dei conti (precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo)
+ETA_TRIMESTRE = 200          # giorni: il trimestre t − 1 (I117, I125, I129) finisce non più di tanto prima di D
+ETA_ESERCIZIO = 495          # giorni: l'esercizio (I124, I66, I121, I150) finisce non più di tanto prima di D (la variante B della revisione
+                             # della prova 31)
+DIVIDENDI_DAL = date(2015, 11, 1)            # l'inizio dell'archivio delle azioni societarie di Alpaca (`rinnova_azioni.RICERCA`)
+YAHOO_DAL = "2009-01-01"                     # i frazionamenti di Yahoo (I117): dal 2009, prima delle barre di Alpaca
+VOCI_REDDITIVITA = ("utile_lordo", "ricavi", "costo_del_venduto", "beni")
+
+# Quello che il calcolo conta (idea → chiave → l'insieme dei casi, così rifare il conto non li conta due volte): va nei risultati con le
+# ambiguità (`ambiguita_di`). «quarti»: (codice, fine dell'esercizio); «vecchi» e «senza_yahoo»: (simbolo, giorno della decisione);
+# «yahoo_senza»: i simboli.
+CONTATI: dict[str, dict[str, set]] = {}
+NOMI_CONTATI = {
+    "quarti": "quarti trimestri non calcolati perché l'anno e i primi tre vengono da elementi diversi",
+    "vecchi": "titoli fuori perché il trimestre t − 1 finisce più di 200 giorni prima di D",
+    "yahoo_senza": "simboli senza i frazionamenti di Yahoo (Yahoo non li dà, o un errore della rete)",
+    "senza_yahoo": "titoli fuori perché senza Yahoo la fila ha valori depositati prima del 2 novembre 2015",
+}
+
+
+def _segna(codice: str, chiave: str, casi: Iterable) -> None:
+    CONTATI.setdefault(codice, {}).setdefault(chiave, set()).update(casi)
+
+
+def righe_contati(codice: str) -> list[str]:
+    """La riga dei conteggi di un'idea (vuota se il calcolo non ne ha fatti)."""
+    c = CONTATI.get(codice)
+    if not c:
+        return []
+    pezzi = []
+    for k, nome in NOMI_CONTATI.items():
+        if k not in c:
+            continue
+        x = c[k]
+        if k == "quarti":
+            pezzi.append(f"{nome}: {len(x)} esercizi di {len({a for a, _ in x})} aziende")
+        elif k == "yahoo_senza":
+            pezzi.append(f"{nome}: {len(x)}")
+        else:
+            pezzi.append(f"{nome}: {len(x)} volte (titolo per decisione), {len({a for a, _ in x})} titoli")
+    return ["* **Contati nel calcolo** (quanto pesano le regole scritte prima): " + "; ".join(pezzi) + "."]
+
+
 # (le idee a cui vale, il testo); «tutte»: le idee di questo file
 AMBIGUITA: list[tuple[str, str]] = [
-    ("I117 I125 I129 I140 I150 I148", "* **I fatti della SEC** (`stock/dati/fatti_sec.py`): per ogni voce e periodo il **primo valore "
+    ("I117 I125 I129 I140 I150 I148 I124 I66 I121", "* **I fatti della SEC** (`stock/dati/fatti_sec.py`): per ogni voce e periodo il **primo valore "
      "depositato** fra gli elementi della voce, a pari giorno il primo elemento dell'ordine (i ricavi e il costo del venduto nell'ordine "
      "della prova 31); un valore corretto dopo non entra mai, nemmeno dopo il suo deposito. Solo le forme dei bilanci (10-K, 10-Q, le "
      "correzioni «/A» e i periodi di transizione) e solo i depositi fino al 31 dicembre 2024. **«Depositato prima di D»**: un valore "
      "depositato il giorno D (forse dopo la chiusura) entra nelle decisioni dal giorno dopo. I periodi: un trimestre dura da 70 a 110 "
      "giorni, un esercizio da 340 a 390 (52 o 53 settimane); i valori «da inizio anno» di 6 e 9 mesi non si usano."),
-    ("I117 I125 I129 I140 I150 I143 I153 I148", "* **Il codice SEC del simbolo** è quello di allora, come le prove 39 e 41 e il lotto 1 "
+    ("I117 I125 I129 I140 I150 I143 I153 I148 I124 I66 I121", "* **Il codice SEC del simbolo** è quello di allora, come le prove 39 e 41 e il lotto 1 "
      "(`codice_al`: l'ultimo modulo dei dirigenti con quel simbolo depositato prima del giorno, entro 365 giorni; `dati/P039_codici.csv.gz`). "
      "I codici cominciano il 4 gennaio 2016: nelle prime decisioni del 2016 molti titoli non hanno il codice (sotto i 100 titoli, contanti)."),
     ("I117 I125 I129", "* **I trimestri** (`fatti_sec.trimestri`): gli esercizi cominciano dove comincia un valore annuo o il giorno dopo "
      "la fine di uno; il primo trimestre comincia con l'esercizio, il secondo e il terzo il giorno dopo la fine del precedente (± 3 giorni); "
      "**il quarto = l'anno meno i primi tre** (la scheda), noto con il deposito più tardi dei quattro; un valore di tre mesi che finisce con "
-     "l'esercizio (le tabelle trimestrali dei 10-K) non si usa. Un trimestre che manca interrompe la fila (nessun valore inventato). Nessun "
-     "limite d'età: le schede non lo scrivono."),
+     "l'esercizio (le tabelle trimestrali dei 10-K) non si usa. Un trimestre che manca interrompe la fila (nessun valore inventato). "
+     "**Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo:** (1) **il quarto trimestre** si calcola solo se "
+     "l'anno e i primi tre vengono dallo stesso elemento XBRL (un elemento diverso può avere un altro perimetro: per esempio il 10-K con "
+     "`Revenues`, che comprende gli altri ricavi, e i 10-Q solo con `SalesRevenueNet`, o i primi trimestri ancora con le attività poi "
+     "cedute); altrimenti niente quarto (la fila si interrompe lì) e i casi si contano nei risultati; se l'anno senza il quarto è "
+     "depositato dopo l'ultimo trimestre, per la I125 il trimestre che viene è il primo dell'esercizio dopo e t − 1 finisce con l'anno, "
+     "per la I117 la fila finisce con un trimestre senza valore e il titolo resta fuori; (2) **il limite d'età**: il trimestre "
+     "t − 1 (l'ultimo con il valore depositato prima di D; per la I129 l'ultimo con il rendimento dei beni) deve finire **non più di 200 "
+     "giorni prima di D**, altrimenti il titolo resta fuori (contato nei risultati): una fila ferma da anni, per esempio di un'azienda "
+     "passata a un elemento che non è fra quelli della voce, non dà più il segnale."),
     ("I125 I140 I150 I153", "* **Il settore** è il codice SIC dell'elenco dei depositi della SEC di oggi (come la prova 31); un'azienda "
      "senza il codice resta fuori (non si sa se va esclusa)."),
     ("I117", "* **Gli 8-K 2.02 del 2015** non sono nel file della prova 30 (comincia il 4 gennaio 2016): come dice la scheda, si parte da "
      "fine dicembre 2016 (prima decisione con gli 8-K del gennaio 2016). «Comunica nel mese che viene»: un 8-K 2.02 del simbolo di allora "
      "con la data di deposito nel mese di calendario che viene, un anno prima (`dati/P030_comunicati.csv.gz`)."),
     ("I117", "* **L'utile per azione** (I117): `EarningsPerShareDiluted`, poi `EarningsPerShareBasicAndDiluted`. **I frazionamenti**: ogni "
-     "valore si porta alla base del giorno della decisione dividendolo per i frazionamenti delle barre di Alpaca con la data **dopo il suo "
-     "deposito** (un bilancio depositato dopo un frazionamento è già nella base nuova, come quello di Walmart del marzo 2024); il quarto "
-     "trimestre si fa con i valori già portati alla stessa base. **La fila**: t − 1 è l'ultimo trimestre con l'utile depositato prima di D; "
+     "valore si porta alla base del giorno della decisione dividendolo per i frazionamenti con la data **dopo il suo deposito** (un bilancio "
+     "depositato dopo un frazionamento è già nella base nuova, come quello di Walmart del marzo 2024); il quarto trimestre si fa con i "
+     "valori già portati alla stessa base. **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo:** le barre "
+     "di Alpaca partono dal 2 novembre 2015, ma la fila delle decisioni fino a circa metà 2021 comincia prima. I frazionamenti **prima del "
+     "2 novembre 2015** vengono da **Yahoo** (eventi «split» dal 1° gennaio 2009, `stock/dati/yahoo.py`, `frazionamenti`, scaricati una "
+     "volta e tenuti fuori dal repository), quelli dal 2 novembre 2015 dalle barre. Yahoo vale per un simbolo solo se i suoi "
+     "frazionamenti dal 2 novembre 2015 al giorno della decisione sono quelli delle barre (stesso giorno ± 3, rapporto entro l'1%; "
+     "altrimenti forse è un'altra azienda con lo stesso simbolo). **Se Yahoo non dà il simbolo** (o non vale), l'azienda resta fuori "
+     "quando la sua fila (gli esercizi dei 23 trimestri, compresi i primi tre trimestri dell'esercizio di un quarto) contiene valori "
+     "depositati prima del 2 novembre 2015; con la fila tutta dopo bastano le barre. I simboli senza Yahoo e i titoli lasciati fuori per "
+     "questo si contano nei risultati. **La fila**: t − 1 è l'ultimo trimestre con l'utile depositato prima di D; "
      "servono i 23 trimestri da t − 23 a t − 1 uno dopo l'altro (per sapere dove stanno t − 4, ..., t − 20); i ranghi dei 20 da t − 23 a "
      "t − 4 con la media a pari valore."),
     ("I125", "* **I due esercizi** (I125): i due più recenti con tutti e quattro i trimestri depositati prima di D, anche se non sono uno "
      "dopo l'altro; la quota = le vendite del trimestre con il numero del trimestre che viene / la somma dei quattro (= l'anno). Il "
      "trimestre che viene: quello dopo l'ultimo trimestre con le vendite depositate (dopo il quarto, il primo)."),
-    ("I124 I66 I121", "* **La redditività lorda** (I124, e la prima parte della I66 e della I121) è esattamente quella della prova 31: i "
-     "dati `dati/P031_redditivita.csv.gz` (le «cornici» della SEC, ultimo valore depositato: il limite resta scritto), l'esercizio chiuso "
-     "almeno 120 giorni prima di D (nella vista ogni esercizio entra 120 giorni dopo la sua fine), il codice SEC del simbolo di "
-     "`universo/codici_sec.csv` (un codice per simbolo, come la prova 31: un simbolo passato a un'altra azienda prende un codice solo) e le "
-     "finanziarie (SIC da 6000 a 6999) dal SIC dello stesso file; un SIC mancante non esclude, come nella prova 31."),
+    ("I124 I66 I121", "* **La redditività lorda** (I124, e la prima parte della I66 e della I121). **Precisazione del 7 dicembre 2026, "
+     "dopo la revisione e prima di qualsiasi calcolo** (due revisori separati: il file della prova 31 dava un solo codice SEC per simbolo, "
+     "così FTI nel 2016 usava i conti di TechnipFMC depositati nel 2017-2018; esercizi fino a 9 anni prima, come AT&T con il 2014 a fine "
+     "2024; gli ultimi valori depositati, anche nel 2025-2026): non più il file della prova 31, ma i fatti della SEC (`fatti_sec`, sopra), "
+     "con il **primo valore depositato** e la sua data e il **codice SEC di allora** (`codice_al`, come le altre due parti). **L'utile "
+     "lordo**: `GrossProfit`; senza, i ricavi meno il costo del venduto dello stesso esercizio (le voci e l'ordine della prova 31); se ci "
+     "sono tutti e due, vale il primo depositato (a pari giorno `GrossProfit`). Diviso **i beni** (`Assets`) alla fine dell'esercizio (lo "
+     "stesso giorno o il più vicino entro 3 giorni), se positivi. **L'esercizio**: fra quelli chiusi almeno 120 giorni prima di D (la "
+     "scheda) e **non più di 495 giorni prima** (la variante B della revisione della prova 31), con il valore annuo depositato in un 10-K "
+     "prima di D, il più recente con la redditività (come la prova 31, che prende l'ultimo con la redditività); senza un esercizio così il "
+     "titolo resta fuori. **Le finanziarie** (SIC da 6000 a 6999) dal SIC di oggi dell'elenco "
+     "della SEC (la stessa fonte della prova 31); un SIC mancante non esclude, come nella prova 31. Il confronto con la prova 31 non è più "
+     "alla pari: è il prezzo di un dato senza sguardo nel futuro."),
     ("I66 I121", "* **Le tre parti come nelle loro prove** (I66, I121): solo i membri con la chiusura del giorno (come le tre prove); la "
-     "redditività come la prova 31 (sopra); l'emissione netta come la prova 39 (`p039.emissione`, codice di allora, frazionamenti delle "
+     "redditività dai fatti della SEC (sopra, precisazione del 7 dicembre); l'emissione netta come la prova 39 (`p039.emissione`, codice di allora, frazionamenti delle "
      "barre); la somiglianza come la prova 41 (`p041.segnale`: l'ultimo bilancio depositato prima del giorno e non più di 122 giorni prima), "
      "classificata dentro il tipo di bilancio **fra tutti i membri con la terza parte** (`p041.in_classifica`, come la prova 41)."),
     ("I66", "* **Il punteggio** (I66): fra i membri con tutte e tre le parti, per ogni parte il rango (medio a pari valore) portato fra 0 e "
@@ -114,7 +185,10 @@ AMBIGUITA: list[tuple[str, str]] = [
      "depositato un utile delle attività cessate (allora i due coincidono); altrimenti fuori."),
     ("I150", "* **Gli esercizi** (I150): t è l'esercizio dei ricavi annui più recente con la fine più 4 mesi di calendario non dopo D (come "
      "lo studio entra il primo giorno del quinto mese); t − 1 quello con la fine fra 340 e 390 giorni prima; i valori a una data allo "
-     "stesso giorno della fine o entro 3 giorni. Divisioni per zero o valori non finiti: fuori. **Il taglio all'1% e al 99%**: a ogni "
+     "stesso giorno della fine o entro 3 giorni. Divisioni per zero o valori non finiti: fuori. **Precisazione del 7 dicembre 2026, dopo "
+     "la revisione e prima di qualsiasi calcolo:** l'esercizio t deve finire **non più di 495 giorni prima di D**, altrimenti il titolo "
+     "resta fuori (nessun ritorno a un esercizio più vecchio: un'azienda i cui ricavi passano a un elemento che non è fra quelli della voce "
+     "non dà più il segnale con un esercizio vecchio). **Il taglio all'1% e al 99%**: a ogni "
      "decisione, fra i membri con tutte le otto variabili, ogni variabile ai suoi percentili 1 e 99 (interpolazione lineare di numpy); poi "
      "M. Finanziarie: SIC da 6000 a 6899 (la scheda)."),
     ("I121", "* **Il punteggio Net** (I121): all'ultima chiusura di mese prima dell'ingresso, fra i membri dell'S&P 500 di quel giorno con "
@@ -137,8 +211,12 @@ AMBIGUITA: list[tuple[str, str]] = [
      "barra: fuori)."),
     ("I80", "* **Il mese** (I80): ogni evento ha il suo N, i giorni di borsa del mese che viene (l'ingresso all'apertura del primo, l'uscita "
      "all'apertura del primo del mese dopo, `Evento.giorni`); la decisione di fine novembre 2024 resta aperta fino alla chiusura del 31 "
-     "dicembre 2024. Decisioni da fine dicembre 2016 a fine novembre 2024; un titolo scelto due mesi di fila (chi paga ogni mese) il secondo "
-     "mese il banco lo salta e lo conta (un titolo per volta, la regola della forma C)."),
+     "dicembre 2024. Decisioni da fine dicembre 2016 a fine novembre 2024. **Un titolo scelto due mesi di fila** (chi paga ogni mese, come "
+     "Realty Income): **deviazione dalla scheda dichiarata prima del calcolo** (precisazione del 7 dicembre 2026, dopo la revisione). La "
+     "scheda dice di comprare tutti i 40 e di chiudere al mese dopo; nel banco il titolo esce all'apertura del primo giorno di borsa del "
+     "mese e dovrebbe rientrare alla stessa apertura, ma il banco (forma C, un titolo per volta) lo salta e lo conta («titolo già aperto», "
+     "nei risultati): il secondo mese quel titolo resta fuori, e così un mese sì e uno no. Non si cambia il banco (la regola è comune a "
+     "tutte le idee della forma C) e non si prolunga l'evento nella decisione del mese prima (sarebbe uno sguardo nel futuro)."),
     ("I143", "* **Il ritardo** (I143): dagli elenchi dei depositi della SEC (le pagine più vecchie dal 2015 comprese), solo la forma «10-Q» "
      "esatta; «depositato prima di D»: la data di deposito prima di D; «non più di 12 mesi prima»: D − deposito ≤ 365 giorni; il ritardo = "
      "deposito − `reportDate` in giorni di calendario; se l'ultimo 10-Q non ha la data di fine periodo, nessun segnale."),
@@ -158,7 +236,10 @@ AMBIGUITA: list[tuple[str, str]] = [
     ("I148", "* **Il prezzo e i dividendi** (I148): la chiusura non rettificata della barra dell'ultimo giorno di borsa non dopo la fine "
      "dell'esercizio (senza barra: fuori); DPS = la somma dei dividendi in contanti di Alpaca con lo stacco dentro l'esercizio (dall'inizio "
      "dei ricavi annui alla fine), ognuno portato alla base della fine dell'esercizio (diviso i frazionamenti dopo lo stacco e fino alla "
-     "fine); un simbolo senza l'archivio: fuori; nessuno stacco: zero."),
+     "fine); un simbolo senza l'archivio: fuori; nessuno stacco: zero. **Precisazione del 7 dicembre 2026, dopo la revisione e prima di "
+     "qualsiasi calcolo:** l'archivio dei dividendi comincia il 1° novembre 2015 (`rinnova_azioni.RICERCA`); un esercizio che comincia "
+     "prima (nella regressione di giugno 2017 quelli finiti fra gennaio e ottobre 2016) perderebbe gli stacchi dei primi mesi e il DPS "
+     "uscirebbe più basso senza avviso: **quel titolo resta fuori dalla regressione**."),
     ("I148", "* **La regressione** (I148): all'ultimo giorno di borsa di giugno, con i membri di quel giorno e i soli dati noti quel giorno; "
      "le quattro variabili (non il prezzo, già fra 1 e 1.000) tagliate ai percentili 1 e 99 fra i titoli della regressione; minimi quadrati "
      "con la costante (`numpy.linalg.lstsq`), almeno 6 titoli; Price* = log del valore stimato con le variabili tagliate. Ogni decisione "
@@ -169,8 +250,8 @@ REGISTRATE = ("I117", "I125", "I124", "I66", "I129", "I140", "I150", "I121", "I1
 
 
 def ambiguita_di(codice: str) -> list[str]:
-    """Le chiusure dei punti aperti che valgono per un'idea di questo lotto."""
-    return [t for idee, t in AMBIGUITA if (idee == "tutte" and codice in REGISTRATE) or codice in idee.split()]
+    """Le chiusure dei punti aperti che valgono per un'idea di questo lotto; dopo un calcolo, anche i suoi conteggi (`CONTATI`)."""
+    return [t for idee, t in AMBIGUITA if (idee == "tutte" and codice in REGISTRATE) or codice in idee.split()] + righe_contati(codice)
 
 
 # --- attrezzi comuni -----------------------------------------------------------------------------------------------------------------
@@ -261,11 +342,6 @@ def _codici(finta: bool, simboli: Iterable[str]) -> pd.DataFrame:
     return pd.DataFrame(righe, columns=["giorno", "simbolo", "cik"]).sort_values(["giorno", "cik"], kind="stable").set_index("giorno")
 
 
-def _cik_finto(s: str) -> int:
-    """Il codice finto di un simbolo, lo stesso dei dati finti del lotto 1 (`banco_lotto1._circolazione_finta`)."""
-    return 1_000_000 + zlib.crc32(s.encode()) % 8_999_999
-
-
 def _ciks(codici: pd.DataFrame) -> list[int]:
     return sorted({int(x) for x in codici["cik"]})
 
@@ -333,29 +409,51 @@ def carica_comunicati(finta: bool = False, simboli: Sequence[str] = ()) -> dict[
     return {"comunicati": _comunicati(finta, simboli)}
 
 
-def _redditivita(finta: bool, simboli: Iterable[str]) -> dict[str, Any]:
-    """La redditività lorda della prova 31 (codice, fine dell'esercizio, SIC, redditività) con la fine + 120 giorni nell'indice; il codice
-    di ogni simbolo come la prova 31 (`universo/codici_sec.csv`); il SIC di ogni codice. Finti con `finta`."""
+def _frazionamenti_yahoo(finta: bool, simboli: Iterable[str]) -> dict[str, Any]:
+    """I frazionamenti di Yahoo dal 2009 (I117): il giorno dello stacco nell'indice, il simbolo, il rapporto (quote nuove per ogni quota
+    vecchia), e i simboli che Yahoo non dà. Scaricati una volta (`stock/dati/yahoo.py`, `frazionamenti`) e tenuti fuori dal repository
+    (`archivio.cartella_dati()/yahoo/frazionamenti`); un errore della rete non si tiene nella cache (si riprova al lancio dopo) e il
+    simbolo, per quel calcolo, è senza Yahoo. Finti con `finta`: nessun frazionamento prima del 2015, quello del titolo finto T005, un
+    simbolo su dieci senza Yahoo."""
     simboli = sorted(set(simboli) - {SPY})
+    righe, senza = [], []
     if finta:
-        mappa = {s: _cik_finto(s) for s in simboli}
-        righe = []
-        for s, k in mappa.items():
-            rng = np.random.default_rng(k)
-            righe += [(k, date(a, 12, 31), _sic_finto(k), float(rng.normal(0.3, 0.1))) for a in range(2013, 2025)]
-        r = pd.DataFrame(righe, columns=["cik", "fine", "sic", "redditivita"])
-        sic = {k: _sic_finto(k) for k in mappa.values()}
+        for s in simboli:
+            if zlib.crc32(s.encode()) % 10 == 0:
+                senza.append(s)
+            elif s == "T005":
+                righe.append((banco.FRAZIONA_FINTO, s, 2.0))
     else:
-        c = pd.read_csv(banco.QUI.parent / "universo" / "codici_sec.csv")
-        mappa = {s: int(k) for s, k in zip(c["simbolo"], c["cik"]) if s in set(simboli)}
-        tutte = pd.read_csv(banco.QUI / "dati" / "P031_redditivita.csv.gz")
-        sic = {int(k): (int(v) if v == v else None) for k, v in tutte.drop_duplicates("cik")[["cik", "sic"]].itertuples(index=False)}
-        r = tutte.dropna(subset=["redditivita", "fine"]).copy()
-        r["fine"] = pd.to_datetime(r["fine"]).dt.date
-        r = r[["cik", "fine", "sic", "redditivita"]]
-    r = r.assign(cik=r["cik"].astype(int))
-    indice = pd.Index([f + timedelta(days=120) for f in r["fine"]], dtype=object, name="usabile")
-    return {"redditivita": r.set_axis(indice).sort_index(kind="stable"), "codici_p031": mappa, "settori_p031": sic}
+        import requests
+
+        from stock.dati import archivio, yahoo
+        cartella = archivio.cartella_dati() / "yahoo" / "frazionamenti"
+        cartella.mkdir(parents=True, exist_ok=True)
+        errori = 0
+        for s in simboli:
+            f = cartella / f"{s}.json"
+            if f.exists():
+                x = json.loads(f.read_text())
+            else:
+                try:
+                    fr = yahoo.frazionamenti(s, YAHOO_DAL, banco.FINO.isoformat())
+                except (requests.RequestException, ValueError, KeyError, TypeError, ZeroDivisionError):
+                    errori += 1
+                    senza.append(s)
+                    continue
+                x = {"assente": fr is None, "frazionamenti": {d.isoformat(): r for d, r in sorted((fr or {}).items())}}
+                f.write_text(json.dumps(x))
+                orologio.sleep(1)
+            if x["assente"]:
+                senza.append(s)
+                continue
+            righe += [(date.fromisoformat(d), s, float(r)) for d, r in x["frazionamenti"].items() if float(r) > 0]
+        print(f"frazionamenti di Yahoo: {len(simboli)} simboli, senza {len(senza)} (per un errore della rete {errori})", flush=True)
+    _segna("I117", "yahoo_senza", senza)
+    t = pd.DataFrame(righe, columns=["data", "simbolo", "rapporto"])
+    t = t[[d <= banco.FINO for d in t["data"]]].sort_values(["data", "simbolo"], kind="stable")
+    return {"frazionamenti_yahoo": t.set_index(pd.Index(list(t["data"]), dtype=object, name="data"))[["simbolo", "rapporto"]],
+            "yahoo_senza": tuple(senza)}
 
 
 def _azioni_finte(codici: pd.DataFrame) -> pd.DataFrame:
@@ -381,11 +479,15 @@ def _somiglianze_finte(codici: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(righe, columns=["deposito", "cik", "somiglianza", "tipo"]).set_index("deposito")
 
 
+carica_redditivita = carica_fatti(VOCI_REDDITIVITA, con_settori=True)
+
+
 def carica_tre_parti(finta: bool = False, simboli: Sequence[str] = ()) -> dict[str, Any]:
-    """Le tre parti delle prove 31, 39 e 41: la redditività (sopra), i codici di allora e le azioni in circolazione della prova 39 (giorno
-    del modulo e giorno del deposito nell'indice), le somiglianze della prova 41 (giorno del deposito nell'indice)."""
-    out = _redditivita(finta, simboli)
-    codici = _codici(finta, simboli)
+    """Le tre parti delle prove 31, 39 e 41: la redditività dai fatti della SEC con i codici di allora e i settori (`carica_redditivita`),
+    le azioni in circolazione della prova 39 (giorno del modulo e giorno del deposito nell'indice), le somiglianze della prova 41 (giorno
+    del deposito nell'indice). Senza `SEC_CONTATTO` il calcolo vero si ferma subito."""
+    out = carica_redditivita(finta, simboli)
+    codici = out["codici"]
     if finta:
         azioni, somi = _azioni_finte(codici), _somiglianze_finte(codici)
     else:
@@ -406,19 +508,43 @@ def _con_la_chiusura(vista: Vista, giorno: date, titoli: Iterable[str]) -> list[
     return [s for s in titoli if s != SPY and s in ch.columns and np.isfinite(riga[s])]
 
 
-def redditivita_dei_titoli(vista: Vista, giorno: date, titoli: Iterable[str]) -> dict[str, float]:
-    """La redditività lorda della prova 31 dell'esercizio chiuso almeno 120 giorni prima del giorno; senza le finanziarie."""
-    r = vista.extra("redditivita")
-    mappa, sic = vista.extra("codici_p031"), vista.extra("settori_p031")
-    eserc: dict[int, list[tuple[date, float]]] = {}
-    for k, f, v in zip(r["cik"], r["fine"], r["redditivita"]):
-        eserc.setdefault(int(k), []).append((f, float(v)))
-    out = {}
-    for s in titoli:
-        c = mappa.get(s)
-        if c is None or finanziaria(sic.get(c)):
+def redditivita_lorda(f: Mapping[str, list[fs.Valore]], giorno: date) -> float | None:
+    """La redditività lorda (utile lordo / beni) dai fatti della SEC: l'esercizio più recente con il valore annuo depositato in un 10-K
+    prima del giorno, chiuso almeno 120 giorni prima (la scheda, come la prova 31) e non più di 495 giorni prima (`ETA_ESERCIZIO`). L'utile
+    lordo è `GrossProfit`, altrimenti i ricavi meno il costo del venduto (l'ordine della prova 31); con tutti e due, il primo depositato (a
+    pari giorno `GrossProfit`). I beni alla fine dell'esercizio (entro 3 giorni), positivi. None senza un esercizio così."""
+    vis = {k: [v for v in x if v.deposito < giorno] for k, x in f.items()}
+    lordo = {e: v for e, v in fs.annui(vis.get("utile_lordo", [])).items() if v.forma.startswith("10-K")}
+    ricavi = {e: v for e, v in fs.annui(vis.get("ricavi", [])).items() if v.forma.startswith("10-K")}
+    costo = fs.annui(vis.get("costo_del_venduto", []))
+    for e in sorted(set(lordo) | set(ricavi), reverse=True):
+        eta = (giorno - e).days
+        if eta < RITARDO.days or eta > ETA_ESERCIZIO:
             continue
-        v = redditivita_al(sorted(eserc.get(c, [])), giorno)
+        scelte = []                                                   # (deposito, ordine, utile lordo)
+        if e in lordo:
+            scelte.append((lordo[e].deposito, 0, lordo[e].valore))
+        if e in ricavi and e in costo:
+            scelte.append((max(ricavi[e].deposito, costo[e].deposito), 1, ricavi[e].valore - costo[e].valore))
+        b = fs.a_data(vis.get("beni", []), e)
+        if not scelte or b is None or not b.valore > 0:
+            continue
+        u = min(scelte)[2]
+        if math.isfinite(u):
+            return u / b.valore
+    return None
+
+
+def redditivita_dei_titoli(vista: Vista, giorno: date, titoli: Iterable[str]) -> dict[str, float]:
+    """La redditività lorda (`redditivita_lorda`) di ogni titolo, con il codice SEC di allora; senza le finanziarie (SIC da 6000 a 6999,
+    un SIC mancante non esclude, come la prova 31)."""
+    ciks, fatti = fatti_dei_titoli(vista, [s for s in titoli if s != SPY])
+    sic = settori_di(vista)
+    out = {}
+    for s, k in ciks.items():
+        if finanziaria(sic.get(k)):
+            continue
+        v = redditivita_lorda(fatti.get(k, {}), giorno)
         if v is not None and math.isfinite(v):
             out[s] = float(v)
     return out
@@ -459,7 +585,8 @@ def parti_dei_conti(vista: Vista, giorno: date, titoli: Iterable[str]) -> tuple[
 
 # --- I124: la redditività lorda ogni mese (forma A, mese, verso +1) -------------------------------------------------------------------
 def redditivita_mensile(vista: Vista, giorno: date, titoli: Sequence[str], p: Mapping[str, Any]) -> dict[str, float]:
-    """Scheda I124: la redditività lorda della prova 31 (utile lordo / beni) dell'esercizio chiuso almeno 120 giorni prima di D."""
+    """Scheda I124: la redditività lorda (utile lordo / beni) dell'esercizio chiuso almeno 120 giorni prima di D e non più di 495, dai fatti
+    della SEC (precisazione del 7 dicembre 2026)."""
     return redditivita_dei_titoli(vista, giorno, [s for s in titoli if s != SPY])
 
 
@@ -586,21 +713,56 @@ def earn_rank(t: Sequence[fs.Trimestre]) -> float | None:
     return float(np.mean([r[19], r[15], r[11], r[7], r[3]]))       # t − 4, t − 8, t − 12, t − 16, t − 20
 
 
+def stessi_frazionamenti(a: Mapping[date, float], b: Mapping[date, float]) -> bool:
+    """Gli stessi frazionamenti: in fila, lo stesso giorno (± 3) e lo stesso rapporto (entro l'1%)."""
+    x, y = sorted(a.items()), sorted(b.items())
+    return len(x) == len(y) and all(abs((d1 - d2).days) <= fs.TOLLERANZA and abs(r1 / r2 - 1) <= 0.01 for (d1, r1), (d2, r2) in zip(x, y))
+
+
+def frazionamenti_dal_2009(vista: Vista, s: str, senza: Iterable[str] | None = None) -> dict[date, float] | None:
+    """I frazionamenti del simbolo fino al giorno della vista: quelli di Yahoo prima del 2 novembre 2015 (dove le barre di Alpaca non
+    arrivano) e quelli delle barre dal 2 novembre 2015. None se Yahoo non dà il simbolo, o se i suoi frazionamenti dal 2 novembre 2015 al
+    giorno non sono quelli delle barre (forse un'altra azienda con lo stesso simbolo)."""
+    if s in set(vista.extra("yahoo_senza") if senza is None else senza):
+        return None
+    y = vista.extra("frazionamenti_yahoo")
+    y = y[y["simbolo"] == s]
+    fy = {d: float(r) for d, r in zip(y.index, y["rapporto"])}
+    fb = {d: r for d, r in frazionamenti(vista, s).items() if d >= banco.CALENDARIO_DAL}
+    if not stessi_frazionamenti({d: r for d, r in fy.items() if d >= banco.CALENDARIO_DAL}, fb):
+        return None
+    return {**{d: r for d, r in fy.items() if d < banco.CALENDARIO_DAL}, **fb}
+
+
 def stagionalita_utili(vista: Vista, giorno: date, titoli: Sequence[str], p: Mapping[str, Any]) -> dict[str, float]:
-    """Scheda I117: EarnRank dell'utile per azione diluito (portato alla base di oggi), fra i membri che si aspetta comunichino nel mese
-    che viene."""
+    """Scheda I117: EarnRank dell'utile per azione diluito (portato alla base di oggi, con i frazionamenti di Yahoo prima del novembre
+    2015), fra i membri che si aspetta comunichino nel mese che viene; t − 1 non più di 200 giorni prima di D."""
     if giorno < p["dal"]:
         return {}
     chi = comunicano_nel_mese(vista, giorno)
     nomi = [s for s in titoli if s in chi and s != SPY]
     ciks, fatti = fatti_dei_titoli(vista, nomi)
+    senza = set(vista.extra("yahoo_senza"))
     out = {}
     for s in nomi:
         k = ciks.get(s)
         if k is None:
             continue
         valori = fatti.get(k, {}).get("utile_per_azione_diluito", [])
-        t = [x for x in fs.trimestri(valori, base_di_oggi(frazionamenti(vista, s))) if x.deposito < giorno]
+        fr = frazionamenti_dal_2009(vista, s, senza)
+        persi: list[fs.Valore] = []
+        t = [x for x in fs.trimestri(valori, base_di_oggi(frazionamenti(vista, s) if fr is None else fr), persi) if x.deposito < giorno]
+        _segna("I117", "quarti", {(k, a.fine) for a in persi})
+        if not t or any(a.fine > t[-1].fine for a in persi):           # dopo t − 1 un quarto senza valore (elementi diversi): fuori
+            continue
+        if (giorno - t[-1].fine).days > ETA_TRIMESTRE:
+            _segna("I117", "vecchi", {(s, giorno)})
+            continue
+        if fr is None:                                                # senza Yahoo: la fila tutta dopo il 2 novembre 2015
+            esercizi = {x.esercizio for x in t[-23:]}
+            if any(x.deposito < banco.CALENDARIO_DAL for x in t if x.esercizio in esercizi):
+                _segna("I117", "senza_yahoo", {(s, giorno)})
+                continue
         v = earn_rank(t)
         if v is not None:
             out[s] = v
@@ -608,12 +770,13 @@ def stagionalita_utili(vista: Vista, giorno: date, titoli: Sequence[str], p: Map
 
 
 # --- I125: la stagionalità delle vendite (forma A, mese, verso −1) ---------------------------------------------------------------------
-def quota_stagionale(t: Sequence[fs.Trimestre]) -> float | None:
+def quota_stagionale(t: Sequence[fs.Trimestre], prossimo: int | None = None) -> float | None:
     """La media delle due quote (vendite del trimestre che viene / vendite dell'esercizio) dei due esercizi più recenti con tutti e
-    quattro i trimestri; None se un trimestre di quei due ha vendite zero o negative."""
+    quattro i trimestri; None se un trimestre di quei due ha vendite zero o negative. Il trimestre che viene: `prossimo`, o quello dopo
+    l'ultimo di `t`."""
     if not t:
         return None
-    prossimo = t[-1].numero % 4 + 1
+    prossimo = prossimo or t[-1].numero % 4 + 1
     per_es: dict[date, dict[int, float]] = {}
     for x in t:
         per_es.setdefault(x.esercizio, {})[x.numero] = x.valore
@@ -630,7 +793,8 @@ def quota_stagionale(t: Sequence[fs.Trimestre]) -> float | None:
 
 
 def stagionalita_vendite(vista: Vista, giorno: date, titoli: Sequence[str], p: Mapping[str, Any]) -> dict[str, float]:
-    """Scheda I125: la quota delle vendite del trimestre che viene negli ultimi due esercizi; senza le finanziarie."""
+    """Scheda I125: la quota delle vendite del trimestre che viene negli ultimi due esercizi; senza le finanziarie; t − 1 non più di 200
+    giorni prima di D."""
     ciks, fatti = fatti_dei_titoli(vista, titoli)
     sic = settori_di(vista)
     out = {}
@@ -638,18 +802,31 @@ def stagionalita_vendite(vista: Vista, giorno: date, titoli: Sequence[str], p: M
         c = sic.get(k)
         if c is None or 6000 <= c <= 6999:
             continue
-        t = [x for x in fs.trimestri(fatti.get(k, {}).get("ricavi", [])) if x.deposito < giorno]
-        v = quota_stagionale(t)
+        persi: list[fs.Valore] = []
+        t = [x for x in fs.trimestri(fatti.get(k, {}).get("ricavi", []), persi=persi) if x.deposito < giorno]
+        _segna("I125", "quarti", {(k, a.fine) for a in persi})
+        if not t:
+            continue
+        ultimo, prossimo = t[-1].fine, t[-1].numero % 4 + 1
+        anni_dopo = [a.fine for a in persi if a.fine > ultimo]        # il 10-K dopo t − 1 senza il quarto (elementi diversi): le vendite
+        if anni_dopo:                                                 # del quarto sono depositate, il trimestre che viene è il primo
+            ultimo, prossimo = max(anni_dopo), 1
+        if (giorno - ultimo).days > ETA_TRIMESTRE:
+            _segna("I125", "vecchi", {(s, giorno)})
+            continue
+        v = quota_stagionale(t, prossimo)
         if v is not None:
             out[s] = v
     return out
 
 
 # --- I129: la volatilità dei conti (forma A, mese, verso −1) -------------------------------------------------------------------------
-def rendimenti_dei_beni(utile: Sequence[fs.Valore], beni: Sequence[fs.Valore], giorno: date) -> list[tuple[date, float]]:
-    """(fine, utile del trimestre / media dei beni all'inizio e alla fine) dei trimestri depositati prima del giorno."""
+def rendimenti_dei_beni(utile: Sequence[fs.Valore], beni: Sequence[fs.Valore], giorno: date,
+                        persi: list[fs.Valore] | None = None) -> list[tuple[date, float]]:
+    """(fine, utile del trimestre / media dei beni all'inizio e alla fine) dei trimestri depositati prima del giorno; in `persi` gli anni
+    senza il quarto trimestre (elementi diversi)."""
     out = []
-    for q in fs.trimestri(utile):
+    for q in fs.trimestri(utile, persi=persi):
         if q.deposito >= giorno:
             continue
         a1 = fs.a_data(beni, q.fine)
@@ -663,15 +840,21 @@ def rendimenti_dei_beni(utile: Sequence[fs.Valore], beni: Sequence[fs.Valore], g
 
 
 def volatilita_dei_conti(vista: Vista, giorno: date, titoli: Sequence[str], p: Mapping[str, Any]) -> dict[str, float]:
-    """Scheda I129: la deviazione standard del rendimento dei beni degli ultimi 16 trimestri (almeno 8)."""
+    """Scheda I129: la deviazione standard del rendimento dei beni degli ultimi 16 trimestri (almeno 8); il più recente non più di 200
+    giorni prima di D."""
     ciks, fatti = fatti_dei_titoli(vista, titoli)
     out = {}
     for s, k in ciks.items():
         f = fatti.get(k, {})
-        r = rendimenti_dei_beni(f.get("utile_netto", []), f.get("beni", []), giorno)
+        persi: list[fs.Valore] = []
+        r = rendimenti_dei_beni(f.get("utile_netto", []), f.get("beni", []), giorno, persi)
+        _segna("I129", "quarti", {(k, a.fine) for a in persi if a.deposito < giorno})
         if not r:
             continue
         ultimo = r[-1][0]
+        if (giorno - ultimo).days > ETA_TRIMESTRE:
+            _segna("I129", "vecchi", {(s, giorno)})
+            continue
         finestra = [v for fine, v in r if (ultimo - fine).days < int(p["finestra_giorni"])]
         if len(finestra) >= p["minimo"]:
             out[s] = float(np.std(finestra, ddof=1))
@@ -826,10 +1009,11 @@ def rapporti_di_beneish(t: Mapping[str, float], t1: Mapping[str, float]) -> dict
 
 
 def beneish_di(f: Mapping[str, list[fs.Valore]], giorno: date, mesi: int = 4) -> dict[str, float] | None:
-    """Gli otto rapporti dell'esercizio più recente chiuso almeno `mesi` mesi prima del giorno (ricavi annui depositati prima)."""
+    """Gli otto rapporti dell'esercizio più recente chiuso almeno `mesi` mesi prima del giorno (ricavi annui depositati prima); None se
+    quell'esercizio finisce più di 495 giorni prima (`ETA_ESERCIZIO`: nessun ritorno a uno più vecchio)."""
     ric = fs.annui(v for v in f.get("ricavi", []) if v.deposito < giorno)
     fini = sorted(e for e in ric if aggiungi_mesi(e, mesi) <= giorno)
-    if not fini:
+    if not fini or (giorno - fini[-1]).days > ETA_ESERCIZIO:
         return None
     e = fini[-1]
     prima = [x for x in ric if fs.ESERCIZIO[0] <= (e - x).days <= fs.ESERCIZIO[1]]
@@ -1053,7 +1237,8 @@ def ritardo_della_citta(vista: Vista, giorno: date, titoli: Sequence[str], p: Ma
 def variabili_per_azione(vista: Vista, s: str, f: Mapping[str, list[fs.Valore]], anno: int, giorno: date,
                          div: Mapping[str, list[tuple[date, float]]], senza: set[str]) -> tuple[float, ...] | None:
     """(prezzo, BPS, EPS, APS, DPS) dell'esercizio chiuso nell'anno `anno`, con i soli valori depositati prima del giorno; None se manca
-    una voce, se BPS non è positivo o se il prezzo è fuori da 1-1.000 dollari."""
+    una voce, se BPS non è positivo, se il prezzo è fuori da 1-1.000 dollari o se l'esercizio comincia prima dell'archivio dei dividendi
+    (`DIVIDENDI_DAL`, il 1° novembre 2015: il DPS perderebbe gli stacchi dei primi mesi)."""
     if s in senza:
         return None
     vis = {k: [v for v in x if v.deposito < giorno] for k, x in f.items()}
@@ -1062,6 +1247,8 @@ def variabili_per_azione(vista: Vista, s: str, f: Mapping[str, list[fs.Valore]],
         return None
     r = max(ric, key=lambda v: v.fine)
     e = r.fine
+    if r.inizio is None or r.inizio < DIVIDENDI_DAL:
+        return None
     costo = fs.annui(vis.get("costo_del_venduto", [])).get(e)
     spese = spese_generali(vis, e)
     patr, beni, az = (fs.a_data(vis.get(x, []), e) for x in ("patrimonio", "beni", "azioni_fine"))
@@ -1129,7 +1316,8 @@ def carica_prezzo_nominale(finta: bool = False, simboli: Sequence[str] = ()) -> 
 
 
 def carica_utili(finta: bool = False, simboli: Sequence[str] = ()) -> dict[str, Any]:
-    return {**carica_fatti(("utile_per_azione_diluito",))(finta, simboli), **carica_comunicati(finta, simboli)}
+    return {**carica_fatti(("utile_per_azione_diluito",))(finta, simboli), **carica_comunicati(finta, simboli),
+            **_frazionamenti_yahoo(finta, simboli)}
 
 
 def carica_tre_parti_e_comunicati(finta: bool = False, simboli: Sequence[str] = ()) -> dict[str, Any]:
@@ -1154,7 +1342,7 @@ registra("I117", "A", stagionalita_utili, {"verso": 1, "passo": "mese", "dal": d
 registra("I125", "A", stagionalita_vendite, {"verso": -1, "passo": "mese", "famiglia": CALENDARIO, "scheda": _scheda("I125")},
          carica=carica_fatti(("ricavi",), con_settori=True))
 registra("I124", "A", redditivita_mensile, {"verso": 1, "passo": "mese", "famiglia": CONTI, "scheda": _scheda("I124")},
-         carica=lambda finta=False, simboli=(): _redditivita(finta, simboli))
+         carica=carica_redditivita)
 registra("I66", "A", tre_parti, {"verso": 1, "passo": "mese", "dal": date(2017, 1, 1), "famiglia": CONTI, "scheda": _scheda("I66")},
          carica=carica_tre_parti)
 registra("I129", "A", volatilita_dei_conti, {"verso": -1, "passo": "mese", "finestra_giorni": 1415, "minimo": 8, "famiglia": CONTI,

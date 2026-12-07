@@ -30,6 +30,12 @@ trimestre di vendite alte: il titolo dello studio è «quando il basso batte l'a
 * **Il segnale** = media delle due quote.
 * **Il verso:** si compra il 20% con il segnale **più basso** (sta per entrare nel trimestre di vendite basse), si vende allo scoperto il
   20% **più alto**; al massimo 50 per lato. Escluse le finanziarie (codice di settore SEC da 6000 a 6999).
+* **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo**: **il quarto trimestre** si calcola solo se l'anno
+  e i primi tre vengono dallo stesso elemento XBRL (un 10-K con `Revenues`, che comprende gli altri ricavi, e 10-Q solo con
+  `SalesRevenueNet` darebbero un quarto sbagliato); altrimenti niente quarto (quell'esercizio non è completo) e si conta nei risultati.
+  **Il limite d'età**: l'ultimo trimestre con le vendite depositate (t−1) deve finire non più di 200 giorni prima di D; altrimenti il
+  titolo resta fuori (una fila ferma, per esempio di un'azienda passata a un elemento dei ricavi che non è fra quelli della voce, non
+  tiene lo stesso «trimestre che viene» per anni).
 
 ## 4. I dati
 
@@ -58,3 +64,5 @@ della famiglia «calendario dell'azienda» (prove bocciate) e dei costi del giro
 * **Ogni mese invece che ogni trimestre:** il segnale cambia solo quando arriva un trimestre nuovo, quindi il giro resta quasi
   trimestrale.
 * **Decili, pesi di valore** → il 20% e i pesi uguali della forma A.
+* **Precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo**: i due punti della sezione 3 (il quarto trimestre
+  con lo stesso elemento, il limite di 200 giorni) chiudono due casi che la scheda non diceva; i risultati contano quante volte succedono.

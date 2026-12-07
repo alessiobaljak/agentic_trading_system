@@ -122,7 +122,7 @@ def test_le_idee_registrate_con_la_forma_il_verso_e_la_scheda():
     assert set(banco.carica_lotti()) >= set(ATTESE)
 
 
-@pytest.mark.parametrize("codice", ["I117", "I125", "I129", "I140", "I150", "I143", "I153", "I148"])
+@pytest.mark.parametrize("codice", ["I117", "I125", "I124", "I66", "I121", "I129", "I140", "I150", "I143", "I153", "I148"])
 def test_senza_sec_contatto_il_calcolo_vero_si_ferma_con_un_messaggio_chiaro(monkeypatch, codice):
     monkeypatch.delenv("SEC_CONTATTO", raising=False)
     with pytest.raises(SystemExit, match="SEC_CONTATTO"):
@@ -176,9 +176,17 @@ def test_i117_earn_rank_a_mano():
     assert l2.earn_rank(buco) is None                                        # un buco nella fila
 
 
-def _utili_i117(dopo: bool = False):
+def yahoo(righe: list[tuple[date, str, float]], senza: tuple[str, ...] = ()) -> dict:
+    """I frazionamenti di Yahoo per il banco (giorno, simbolo, rapporto) e i simboli che Yahoo non dà."""
+    t = pd.DataFrame(righe, columns=["data", "simbolo", "rapporto"])
+    return {"frazionamenti_yahoo": t.set_index(pd.Index(list(t["data"]), dtype=object))[["simbolo", "rapporto"]], "yahoo_senza": senza}
+
+
+def _utili_i117(dopo: bool = False, yahoo_aaa: str = "giusto"):
     """AAA: utile per azione del quarto trimestre sempre il più alto; un frazionamento 2:1 il 2 giugno 2014 (i depositi di prima nella
-    base vecchia, il doppio). BBB: senza il comunicato di febbraio 2016. CCC: solo dal 2012 (meno di 23 trimestri)."""
+    base vecchia, il doppio), prima delle barre di Alpaca (dal 2 novembre 2015): lo dà Yahoo («giusto»), oppure Yahoo non dà AAA
+    («senza») o dà un frazionamento del 2016 che le barre non hanno («diverso»). BBB: senza il comunicato di febbraio 2016. CCC: solo dal
+    2012 (meno di 23 trimestri). DDD: i conti si fermano al 2015 (t − 1 di più di 200 giorni prima)."""
     def vero(a, k):
         return 2 + 0.01 * (a - 2010) if k == 4 else 1 + 0.1 * k + 0.01 * (a - 2010)
     righe_a = trimestrali("EarningsPerShareDiluted", range(2010, 2017), vero)
@@ -189,23 +197,28 @@ def _utili_i117(dopo: bool = False):
         righe_a.append(("EarningsPerShareDiluted", "2016-10-01", "2016-12-31", 40.0, "10-K", "2017-02-01"))
     righe_b = trimestrali("EarningsPerShareDiluted", range(2010, 2017), vero)
     righe_c = trimestrali("EarningsPerShareDiluted", range(2012, 2017), vero)
-    f = fatti_da({1: righe_a, 2: righe_b, 3: righe_c})
-    com = pd.DataFrame({"simbolo": ["AAA", "CCC", "BBB"]}, index=pd.Index([date(2016, 2, 3), date(2016, 2, 10), date(2016, 3, 1)], dtype=object))
-    cal = feriali("2014-01-02", "2017-02-28")
-    return dati(cal, costanti(cal, ["AAA", "BBB", "CCC", "SPY"]), {"fatti": f, "comunicati": com,
-                "codici": codici({"AAA": 1, "BBB": 2, "CCC": 3}, date(2016, 6, 1))}, membri=["AAA", "BBB", "CCC"],
-                fraz={"AAA": {date(2014, 6, 2): 2.0}})
+    righe_d = trimestrali("EarningsPerShareDiluted", range(2010, 2016), vero)
+    f = fatti_da({1: righe_a, 2: righe_b, 3: righe_c, 4: righe_d})
+    com = pd.DataFrame({"simbolo": ["AAA", "CCC", "DDD", "BBB"]},
+                       index=pd.Index([date(2016, 2, 3), date(2016, 2, 10), date(2016, 2, 11), date(2016, 3, 1)], dtype=object))
+    cal = feriali("2015-11-02", "2017-02-28")                                 # le barre partono dal 2 novembre 2015
+    y = {"giusto": yahoo([(date(2014, 6, 2), "AAA", 2.0)]), "senza": yahoo([], ("AAA",)),
+         "diverso": yahoo([(date(2014, 6, 2), "AAA", 2.0), (date(2016, 3, 1), "AAA", 3.0)])}[yahoo_aaa]
+    return dati(cal, costanti(cal, ["AAA", "BBB", "CCC", "DDD", "SPY"]), {"fatti": f, "comunicati": com, **y,
+                "codici": codici({"AAA": 1, "BBB": 2, "CCC": 3, "DDD": 4}, date(2016, 6, 1))}, membri=["AAA", "BBB", "CCC", "DDD"])
 
 
 def test_i117_il_quarto_trimestre_forte_i_frazionamenti_e_niente_dopo():
     d = _utili_i117()
     D = date(2017, 1, 31)                     # il mese che viene: febbraio; un anno prima: febbraio 2016
     v = d.vista(D)
-    assert l2.comunicano_nel_mese(v, D) == {"AAA", "CCC"}
-    out = l2.stagionalita_utili(v, D, ["AAA", "BBB", "CCC"], p_di("I117"))
+    assert l2.comunicano_nel_mese(v, D) == {"AAA", "CCC", "DDD"}
+    out = l2.stagionalita_utili(v, D, ["AAA", "BBB", "CCC", "DDD"], p_di("I117"))
     # t − 1 = il terzo trimestre 2016 (il 10-K del 2016 non è ancora depositato); i cinque quarti trimestri dal 2011 al 2015 sono i
-    # cinque valori più alti dei 20 (base di oggi): ranghi da 16 a 20
+    # cinque valori più alti dei 20 (base di oggi, con il frazionamento del 2014 di Yahoo): ranghi da 16 a 20. DDD: t − 1 è il quarto
+    # trimestre 2015, 397 giorni prima: fuori e contato
     assert out == {"AAA": pytest.approx(18.0)}
+    assert ("DDD", D) in l2.CONTATI["I117"]["vecchi"]
     # senza portare i valori alla base di oggi, i trimestri prima del 2014 (doppi) passerebbero davanti ai quarti del 2014 e 2015
     vis = l2.fatti_dei_titoli(v, ["AAA"])[1][1]["utile_per_azione_diluito"]
     assert l2.earn_rank([x for x in fs.trimestri(vis) if x.deposito < D]) != pytest.approx(18.0)
@@ -213,7 +226,32 @@ def test_i117_il_quarto_trimestre_forte_i_frazionamenti_e_niente_dopo():
     assert banco.SEGNALI["I117"].parametri["verso"] == 1
     assert l2.stagionalita_utili(d.vista(date(2016, 11, 30)), date(2016, 11, 30), ["AAA"], p_di("I117")) == {}
     # i valori depositati il giorno della decisione o dopo non cambiano niente
-    assert l2.stagionalita_utili(_utili_i117(dopo=True).vista(D), D, ["AAA", "BBB", "CCC"], p_di("I117")) == out
+    assert l2.stagionalita_utili(_utili_i117(dopo=True).vista(D), D, ["AAA", "BBB", "CCC", "DDD"], p_di("I117")) == out
+
+
+def test_i117_i_frazionamenti_prima_del_2015_da_yahoo_e_il_limite_d_eta(monkeypatch):
+    D = date(2017, 1, 31)
+    # il frazionamento del 2014 di Yahoo riporta l'utile per azione alla base di oggi: con le sole barre (dal novembre 2015) no
+    v = _utili_i117().vista(D)
+    assert l2.frazionamenti_dal_2009(v, "AAA") == {date(2014, 6, 2): 2.0} and l2.frazionamenti(v, "AAA") == {}
+    valori = l2.fatti_dei_titoli(v, ["AAA"])[1][1]["utile_per_azione_diluito"]
+    con = [x for x in fs.trimestri(valori, l2.base_di_oggi(l2.frazionamenti_dal_2009(v, "AAA")))]
+    assert [x.valore for x in con if x.fine.year == 2013 and x.numero == 1] == [pytest.approx(1.13)]   # non 2,26 (la base vecchia)
+    # Yahoo non dà AAA: la fila ha valori depositati prima del 2 novembre 2015, quindi fuori (e contato)
+    v = _utili_i117(yahoo_aaa="senza").vista(D)
+    assert l2.frazionamenti_dal_2009(v, "AAA") is None
+    assert l2.stagionalita_utili(v, D, ["AAA", "CCC", "DDD"], p_di("I117")) == {}
+    assert ("AAA", D) in l2.CONTATI["I117"]["senza_yahoo"]
+    # Yahoo dà un frazionamento del marzo 2016 che le barre non hanno (forse un'altra azienda): non vale, AAA fuori
+    v = _utili_i117(yahoo_aaa="diverso").vista(D)
+    assert l2.frazionamenti_dal_2009(v, "AAA") is None and l2.stagionalita_utili(v, D, ["AAA"], p_di("I117")) == {}
+    # gli stessi frazionamenti: stesso giorno ± 3 e rapporto entro l'1%
+    assert l2.stessi_frazionamenti({date(2016, 3, 1): 2.0}, {date(2016, 3, 3): 2.01})
+    assert not l2.stessi_frazionamenti({date(2016, 3, 1): 2.0}, {date(2016, 3, 7): 2.0})
+    assert not l2.stessi_frazionamenti({date(2016, 3, 1): 2.0}, {})
+    # il limite d'età: DDD (t − 1 il 31 dicembre 2015) entrerebbe senza il limite di 200 giorni
+    monkeypatch.setattr(l2, "ETA_TRIMESTRE", 10_000)
+    assert set(l2.stagionalita_utili(_utili_i117().vista(D), D, ["AAA", "DDD"], p_di("I117"))) == {"AAA", "DDD"}
 
 
 # --- I125: la stagionalità delle vendite --------------------------------------------------------------------------------------------
@@ -223,16 +261,34 @@ def test_i125_la_quota_del_trimestre_che_viene_a_mano():
                                                                                      "2019-05-01")]
     zero = trimestrali("Revenues", range(2017, 2019), lambda a, k: 0 if (a, k) == (2018, 3) else 100) + [
         ("Revenues", "2019-01-01", "2019-03-31", 100, "10-Q", "2019-05-01")]
-    f = fatti_da({1: righe, 2: righe, 3: zero, 4: righe})
-    cal = feriali("2019-01-02", "2019-06-28")
-    sett = pd.DataFrame([(1, 3571), (2, 6021), (3, 2834), (4, None)], columns=["cik", "sic"], dtype=object)
-    d = dati(cal, costanti(cal, ["A", "B", "C", "E", "SPY"]), {"fatti": f, "settori": sett,
-                                                               "codici": codici({"A": 1, "B": 2, "C": 3, "E": 4}, date(2019, 1, 2))})
+    # M: i 10-Q con SalesRevenueNet e il 10-K con Revenues (precisazione del 7 dicembre 2026): niente quarto trimestre, fuori e contato
+    misto = [("SalesRevenueNet" if fo == "10-Q" else e, a, b, v, fo, dep) for e, a, b, v, fo, dep in righe]
+    # N: il 2016 e il 2017 con lo stesso elemento, il 2018 misto: dopo il 10-K del 2018 il trimestre che viene è il primo
+    q2 = {2016: [100, 300, 300, 300], 2017: [120, 280, 300, 300], 2018: [100, 100, 100, 100]}
+    righe_n = trimestrali("Revenues", range(2016, 2018), lambda a, k: q2[a][k - 1]) + [
+        ("SalesRevenueNet" if fo == "10-Q" else e, a, b, v, fo, dep) for e, a, b, v, fo, dep in trimestrali(
+            "Revenues", range(2018, 2019), lambda a, k: q2[a][k - 1])]
+    f = fatti_da({1: righe, 2: righe, 3: zero, 4: righe, 5: misto, 6: righe_n})
+    cal = feriali("2019-01-02", "2019-12-31")
+    sett = pd.DataFrame([(1, 3571), (2, 6021), (3, 2834), (4, None), (5, 3571), (6, 3571)], columns=["cik", "sic"], dtype=object)
+    d = dati(cal, costanti(cal, ["A", "B", "C", "E", "M", "N", "SPY"]), {"fatti": f, "settori": sett, "codici": codici(
+        {"A": 1, "B": 2, "C": 3, "E": 4, "M": 5, "N": 6}, date(2019, 1, 2))})
     D = date(2019, 5, 31)
-    out = l2.stagionalita_vendite(d.vista(D), D, ["A", "B", "C", "E"], p_di("I125"))
+    out = l2.stagionalita_vendite(d.vista(D), D, ["A", "B", "C", "E", "M"], p_di("I125"))
     # il trimestre che viene: il secondo (il primo 2019 è depositato); quote 200/1000 e 190/1000 → 0,195. B finanziaria, E senza settore,
-    # C con un trimestre a zero: fuori
+    # C con un trimestre a zero: fuori; M senza i quarti trimestri (elementi diversi): fuori, e i due esercizi contati
     assert out == {"A": pytest.approx(0.195)}
+    assert {(5, date(2017, 12, 31)), (5, date(2018, 12, 31))} <= l2.CONTATI["I125"]["quarti"]
+    assert any("quarti trimestri non calcolati" in t for t in l2.ambiguita_di("I125"))
+    # 29 marzo 2019: il 10-K del 2018 è depositato (il 19 febbraio), il primo trimestre 2019 no. A: il trimestre che viene è il primo,
+    # 100/1000 e 110/1000. N: senza il quarto 2018 (elementi diversi) ma con l'anno depositato, è il primo anche per N (non il quarto):
+    # 100/1000 e 120/1000 dei due esercizi completi, il 2016 e il 2017
+    D2 = date(2019, 3, 29)
+    assert l2.stagionalita_vendite(d.vista(D2), D2, ["A", "N"], p_di("I125")) == {"A": pytest.approx(0.105), "N": pytest.approx(0.11)}
+    # il limite d'età: t − 1 (il primo trimestre 2019, fine 31 marzo) entra fino a 200 giorni dopo (17 ottobre), il 18 non più
+    assert l2.stagionalita_vendite(d.vista(date(2019, 10, 17)), date(2019, 10, 17), ["A"], p_di("I125")) == {"A": pytest.approx(0.195)}
+    assert l2.stagionalita_vendite(d.vista(date(2019, 10, 18)), date(2019, 10, 18), ["A"], p_di("I125")) == {}
+    assert ("A", date(2019, 10, 18)) in l2.CONTATI["I125"]["vecchi"]
     # il 30 aprile il primo trimestre 2019 non è depositato: il trimestre che viene è il primo, quote 100/1000 e 110/1000
     assert l2.stagionalita_vendite(d.vista(date(2019, 4, 30)), date(2019, 4, 30), ["A"], p_di("I125")) == {"A": pytest.approx(0.105)}
     # verso −1: comprata la quota più bassa (il trimestre di vendite basse)
@@ -245,10 +301,13 @@ def _tre_parti(cal, titoli: dict[str, tuple[float | None, float | None, float | 
     """Per ogni titolo (redditività, crescita delle azioni in un anno, somiglianza): dati fermi nel tempo, depositati ogni mese; `altro`
     sono dati in più, `tronca_a` toglie tutto quello che ha la data dopo quel giorno."""
     k = {s: i + 1 for i, s in enumerate(sorted(titoli))}
-    red, az, so = [], [], []
+    red: dict[int, list[tuple]] = {}
+    az, so = [], []
     for s, (r, g, m) in titoli.items():
-        if r is not None:
-            red += [(k[s], date(a, 6, 30), 6021 if s in fin else 3571, r) for a in (2014, 2015, 2016, 2017)]
+        if r is not None:                       # utile lordo e beni degli esercizi a fine giugno, nel 10-K di fine agosto
+            red[k[s]] = [x for a in (2014, 2015, 2016, 2017) for x in (
+                ("GrossProfit", f"{a - 1}-07-01", f"{a}-06-30", r * 1000.0, "10-K", f"{a}-08-29"),
+                ("Assets", None, f"{a}-06-30", 1000.0, "10-K", f"{a}-08-29"))]
         mesi = pd.date_range("2015-01-10", "2018-12-10", freq="MS") + pd.Timedelta(days=9)
         for i, x in enumerate(mesi[::passo_mesi]):
             dd = x.date()
@@ -256,9 +315,8 @@ def _tre_parti(cal, titoli: dict[str, tuple[float | None, float | None, float | 
                 az.append((dd, k[s], dd - timedelta(days=10), 100.0 * (1 + g) ** (i * passo_mesi / 12)))
             if m is not None:
                 so.append((dd, k[s], m, "10-Q"))
-    r = pd.DataFrame(red, columns=["cik", "fine", "sic", "redditivita"])
-    r = r.set_axis(pd.Index([f + timedelta(days=120) for f in r["fine"]], dtype=object))
-    extra = {"redditivita": r, "codici_p031": k, "settori_p031": {k[s]: (6021 if s in fin else 3571) for s in titoli},
+    extra = {"fatti": fatti_da(red), "settori": pd.DataFrame([(k[s], 6021 if s in fin else 3571) for s in titoli], columns=["cik", "sic"],
+                                                             dtype=object),
              "codici": pd.DataFrame([(dd, s, k[s]) for s in titoli for dd in (date(2015, 1, 5), date(2016, 1, 5), date(2017, 1, 5),
                                                                                    date(2018, 1, 5))], columns=["giorno", "simbolo", "cik"]
                                     ).set_index("giorno"),
@@ -269,17 +327,63 @@ def _tre_parti(cal, titoli: dict[str, tuple[float | None, float | None, float | 
     return dati(cal, costanti(cal, [*titoli, "SPY"]), extra, membri=list(titoli)), k
 
 
-def test_i124_la_redditivita_della_prova_31_con_i_120_giorni():
-    cal = feriali("2016-01-04", "2016-12-30")
-    r = pd.DataFrame([(1, date(2015, 6, 30), 3571, 0.2), (1, date(2015, 12, 31), 3571, 0.4), (2, date(2015, 6, 30), 6021, 0.9),
-                      (3, date(2015, 6, 30), None, 0.1)], columns=["cik", "fine", "sic", "redditivita"])
-    r = r.set_axis(pd.Index([f + timedelta(days=120) for f in r["fine"]], dtype=object))
-    extra = {"redditivita": r, "codici_p031": {"A": 1, "B": 2, "C": 3}, "settori_p031": {1: 3571, 2: 6021, 3: None}}
-    d = dati(cal, costanti(cal, ["A", "B", "C", "SPY"]), extra)
+def _esercizio(fine: str, inizio: str, dep: str, utile: float | None = None, beni: float = 1000.0, ricavi: float | None = None,
+               costo: float | None = None) -> list[tuple]:
+    """Le righe di un esercizio nel 10-K: l'utile lordo scritto, o i ricavi e il costo del venduto, e i beni alla fine."""
+    out = [("Assets", None, fine, beni, "10-K", dep)]
+    if utile is not None:
+        out.append(("GrossProfit", inizio, fine, utile, "10-K", dep))
+    if ricavi is not None:
+        out += [("Revenues", inizio, fine, ricavi, "10-K", dep), ("CostOfRevenue", inizio, fine, costo, "10-K", dep)]
+    return out
+
+
+def test_i124_la_redditivita_dai_fatti_della_sec_con_il_codice_di_allora_e_i_limiti():
+    """Precisazione del 7 dicembre 2026: il primo valore depositato, il codice SEC di allora, l'esercizio chiuso da 120 a 495 giorni prima."""
+    a14, a15, a16 = ("2014-12-31", "2014-01-01"), ("2015-12-31", "2015-01-01"), ("2016-12-31", "2016-01-01")
+    righe = {
+        # FTI fino al 2016 è FMC Technologies (codice 1), dal 2017 TechnipFMC (codice 2), che deposita i suoi conti dal 2017
+        1: _esercizio(*a14, "2015-02-25", utile=250) + _esercizio(*a15, "2016-02-25", utile=300),
+        2: _esercizio(*a15, "2017-03-01", utile=99999, beni=10) + _esercizio(*a16, "2017-03-01", utile=500),
+        # T: l'ultimo esercizio è il 2014 (come AT&T con un elemento che cambia): dopo 495 giorni non entra più
+        3: _esercizio(*a14, "2015-02-20", utile=400),
+        # C: senza l'utile lordo scritto, ricavi meno costo del venduto
+        4: _esercizio(*a14, "2015-02-20", ricavi=1000, costo=900) + _esercizio(*a15, "2016-02-20", ricavi=1000, costo=800, beni=2000),
+        # G: ricavi e costo nel 10-K del 2015, l'utile lordo dello stesso esercizio solo nel 10-K dopo (vale il primo depositato)
+        5: _esercizio(*a15, "2016-02-20", ricavi=1000, costo=700) + [("GrossProfit", a15[1], a15[0], 350.0, "10-K", "2017-02-20")],
+        # R: l'utile lordo del 2015 rifatto nel 10-K dopo (500): non entra mai
+        6: _esercizio(*a15, "2016-02-20", utile=200) + [("GrossProfit", a15[1], a15[0], 500.0, "10-K", "2017-02-20")]
+           + _esercizio(*a16, "2017-02-20", utile=250),
+        7: _esercizio(*a15, "2016-02-20", utile=900),                 # B: finanziaria
+        8: _esercizio(*a15, "2016-02-20", utile=600),                 # N: senza il settore (non esclude, come la prova 31)
+    }
+    nomi = {"FTI": 1, "T": 3, "C": 4, "G": 5, "R": 6, "B": 7, "N": 8}
+    cod = pd.DataFrame([(date(2015, 6, 1), s, k) for s, k in nomi.items()] + [(date(2016, 1, 5), s, k) for s, k in nomi.items()]
+                       + [(date(2017, 1, 5), s, k) for s, k in nomi.items() if s != "FTI"] + [(date(2017, 1, 20), "FTI", 2)],
+                       columns=["giorno", "simbolo", "cik"]).set_index("giorno")
+    sett = pd.DataFrame([(k, 6021 if k == 7 else None if k == 8 else 3571) for k in range(1, 9)], columns=["cik", "sic"], dtype=object)
+    cal = feriali("2016-01-04", "2017-06-30")
+    d = dati(cal, costanti(cal, [*nomi, "SPY"]), {"fatti": fatti_da(righe), "codici": cod, "settori": sett})
     p = p_di("I124")
-    # il 28 aprile 2016 l'esercizio di dicembre 2015 non ha ancora 120 giorni (il 29 sì); B finanziaria; C con il SIC mancante resta
-    assert l2.redditivita_mensile(d.vista(date(2016, 4, 28)), date(2016, 4, 28), ["A", "B", "C"], p) == {"A": 0.2, "C": 0.1}
-    assert l2.redditivita_mensile(d.vista(date(2016, 4, 29)), date(2016, 4, 29), ["A", "B", "C"], p) == {"A": 0.4, "C": 0.1}
+
+    def r(giorno):
+        return l2.redditivita_mensile(d.vista(giorno), giorno, list(nomi), p)
+    # 28 aprile 2016: l'esercizio 2015 ha 119 giorni (non ancora), vale il 2014 (484 giorni); G, R e N non hanno il 2014
+    assert r(date(2016, 4, 28)) == {"FTI": 0.25, "T": 0.4, "C": 0.1}
+    # 29 aprile: il 2015 (120 giorni); T ancora con il 2014 (485 giorni); B finanziaria; il primo depositato per G e R
+    assert r(date(2016, 4, 29)) == {"FTI": 0.3, "T": 0.4, "C": 0.1, "G": 0.3, "R": 0.2, "N": 0.6}
+    # 31 maggio 2016: FTI con i conti di FMC Technologies, non di TechnipFMC; T con un esercizio di 517 giorni prima: fuori
+    assert r(date(2016, 5, 31)) == {"FTI": 0.3, "C": 0.1, "G": 0.3, "R": 0.2, "N": 0.6}
+    # 28 aprile 2017: il 2016 ha 118 giorni, vale il 2015 (484): per G e R il primo depositato (0,3 e 0,2, non 0,35 e 0,5)
+    out = r(date(2017, 4, 28))
+    assert (out["G"], out["R"]) == (0.3, 0.2) and "T" not in out
+    # 31 maggio 2017: FTI è TechnipFMC (codice di allora 2): il suo 2016; R il 2016; G senza il 2016 e il 2015 a 517 giorni: fuori
+    out = r(date(2017, 5, 31))
+    assert out["FTI"] == 0.5 and out["R"] == 0.25 and "G" not in out and "C" not in out
+    # un esercizio di 9 anni prima non entra
+    vecchio = fatti_da({1: _esercizio("2007-12-31", "2007-01-01", "2008-02-20", utile=300)})
+    f = fs.per_azienda(vecchio)[1]
+    assert l2.redditivita_lorda(f, date(2016, 5, 31)) is None and l2.redditivita_lorda(f, date(2009, 3, 31)) == 0.3
 
 
 def test_i66_la_media_dei_tre_ranghi_a_mano():
@@ -354,8 +458,8 @@ def test_i129_la_deviazione_standard_del_rendimento_dei_beni_a_mano():
             for a in range(2014, 2020) for m, g in ((3, 31), (6, 30), (9, 30), (12, 31))]
     beni.append(("Assets", None, "2018-12-31", 5000.0, "10-K/A", "2019-06-01"))     # corretto dopo: non conta
     f = fatti_da({1: utile + beni, 2: [x for x in utile if x[2] >= "2018"] + beni})
-    cal = feriali("2019-01-02", "2020-03-31")
-    extra = {"fatti": f, "codici": codici({"A": 1, "B": 2}, date(2019, 1, 2))}
+    cal = feriali("2019-01-02", "2020-12-31")
+    extra = {"fatti": f, "codici": pd.concat([codici({"A": 1, "B": 2}, date(2019, 1, 2)), codici({"A": 1, "B": 2}, date(2020, 1, 2))])}
     d = dati(cal, costanti(cal, ["A", "B", "SPY"]), extra)
     D = date(2019, 11, 29)                      # depositati: fino al terzo trimestre 2019 (il 30 ottobre)
     out = l2.volatilita_dei_conti(d.vista(D), D, ["A", "B"], p_di("I129"))
@@ -368,6 +472,9 @@ def test_i129_la_deviazione_standard_del_rendimento_dei_beni_a_mano():
     # i depositi dopo D non entrano
     d2 = dati(cal, costanti(cal, ["A", "B", "SPY"]), tronca(extra, D))
     assert l2.volatilita_dei_conti(d2.vista(D), D, ["A", "B"], p_di("I129")) == out
+    # il limite d'età: l'ultimo trimestre con il rendimento (il quarto 2019, fine 31 dicembre) entra fino a 200 giorni dopo
+    assert set(l2.volatilita_dei_conti(d.vista(date(2020, 7, 17)), date(2020, 7, 17), ["A"], p_di("I129"))) == {"A"}     # 199 giorni
+    assert l2.volatilita_dei_conti(d.vista(date(2020, 7, 20)), date(2020, 7, 20), ["A"], p_di("I129")) == {}            # 202 giorni
 
 
 # --- I140: i tempi degli incassi ---------------------------------------------------------------------------------------------------
@@ -451,10 +558,11 @@ def _beneish_righe(cik_cessate: bool = False, spese_in_due: bool = False, debito
 def test_i150_le_voci_dai_fatti_i_4_mesi_e_le_esclusioni():
     f = fatti_da({1: _beneish_righe(), 2: _beneish_righe(cik_cessate=True), 3: _beneish_righe(spese_in_due=True, debito_totale=True),
                   4: _beneish_righe(), 5: _beneish_righe()})
-    cal = feriali("2019-01-02", "2019-12-31")
+    cal = feriali("2019-01-02", "2020-06-30")
     sett = pd.DataFrame([(1, 2834), (2, 2834), (3, 7372), (4, 6021), (5, 6900)], columns=["cik", "sic"], dtype=object)
+    k = {"A": 1, "B": 2, "C": 3, "F": 4, "G": 5}
     d = dati(cal, costanti(cal, ["A", "B", "C", "F", "G", "SPY"]), {"fatti": f, "settori": sett,
-                                                                     "codici": codici({"A": 1, "B": 2, "C": 3, "F": 4, "G": 5}, date(2019, 1, 2))})
+                                                                     "codici": pd.concat([codici(k, date(2019, 1, 2)), codici(k, date(2020, 1, 2))])})
     D = date(2019, 4, 30)                                                       # 31 dicembre + 4 mesi = 30 aprile
     r = l2.rapporti_di_beneish(T150, T1_150)
     m = l2.m_score({"A": r})["A"]
@@ -464,6 +572,9 @@ def test_i150_le_voci_dai_fatti_i_4_mesi_e_le_esclusioni():
     # (fuori dall'intervallo 6000-6899 della scheda) dentro. Tre titoli uguali: il taglio non cambia niente
     assert out == {"A": pytest.approx(m), "C": pytest.approx(m), "G": pytest.approx(m)}
     assert l2.manipolazione(d.vista(date(2019, 4, 29)), date(2019, 4, 29), ["A"], p_di("I150")) == {}      # meno di 4 mesi
+    # il limite d'età: l'esercizio 2018 entra fino a 495 giorni dopo la fine (l'8 maggio 2020: 494), l'11 maggio no (497)
+    assert l2.manipolazione(d.vista(date(2020, 5, 8)), date(2020, 5, 8), ["A"], p_di("I150")) == {"A": pytest.approx(m)}
+    assert l2.manipolazione(d.vista(date(2020, 5, 11)), date(2020, 5, 11), ["A"], p_di("I150")) == {}
 
 
 # --- I80: il mese del dividendo -------------------------------------------------------------------------------------------------
@@ -586,6 +697,37 @@ def test_i148_le_variabili_per_azione_e_la_regressione_a_mano():
     assert l2.prezzo_nominale(d.vista(date(2018, 9, 28)), date(2018, 9, 28), nomi, p) == pytest.approx(attesi)
     assert l2.prezzo_nominale(d.vista(date(2018, 5, 31)), date(2018, 5, 31), nomi, p) == {}
     assert l2.prezzo_nominale(d.vista(date(2018, 5, 31)), date(2018, 5, 31), nomi, {**p, "dal": date(2018, 6, 1)}) == {}
+
+
+def test_i148_un_esercizio_iniziato_prima_dell_archivio_dei_dividendi_resta_fuori():
+    from stock.dati.rinnova_azioni import RICERCA
+    assert l2.DIVIDENDI_DAL == RICERCA[0].date() == date(2015, 11, 1)
+    # X: l'esercizio da febbraio 2015 a gennaio 2016 (gli stacchi da febbraio a ottobre 2015 non sono nell'archivio): fuori dalla
+    # regressione di giugno 2017. Y: l'esercizio da novembre 2015 a ottobre 2016: dentro
+    def esercizio(inizio, fine):
+        dep = (date.fromisoformat(fine) + timedelta(days=50)).isoformat()
+        return [("Revenues", inizio, fine, 12e6, "10-K", dep), ("CostOfRevenue", inizio, fine, 6e6, "10-K", dep),
+                ("SellingGeneralAndAdministrativeExpense", inizio, fine, 4e6, "10-K", dep),
+                ("StockholdersEquity", None, fine, 10e6, "10-K", dep), ("Assets", None, fine, 20e6, "10-K", dep),
+                ("CommonStockSharesOutstanding", None, fine, 1e6, "10-K", dep)]
+    cal = feriali("2015-11-02", "2017-07-31")
+    f = fatti_da({1: esercizio("2015-02-01", "2016-01-30"), 2: esercizio("2015-11-01", "2016-10-31")})
+    d = dati(cal, costanti(cal, ["X", "Y", "SPY"], 40.0), {"fatti": f, "codici": codici({"X": 1, "Y": 2}, date(2017, 1, 3))})
+    G = date(2017, 6, 30)
+    v = d.vista(G)
+    ciks, ff = l2.fatti_dei_titoli(v, ["X", "Y"])
+    assert l2.variabili_per_azione(v, "X", ff[ciks["X"]], 2016, G, {}, set()) is None
+    assert l2.variabili_per_azione(v, "Y", ff[ciks["Y"]], 2016, G, {}, set()) == pytest.approx((40.0, 10.0, 2.0, 20.0, 0.0))
+
+
+# --- le precisazioni del 7 dicembre 2026, scritte prima del calcolo ------------------------------------------------------------------
+def test_le_precisazioni_dopo_la_revisione_nelle_schede_e_nelle_ambiguita():
+    for codice in ("I124", "I66", "I121", "I117", "I125", "I129", "I150", "I148", "I80"):
+        scheda = (RADICE / "stock" / "prove" / banco.SEGNALI[codice].parametri["scheda"]).read_text()
+        assert "Precisazione del 7 dicembre 2026" in scheda, codice
+        assert any("7 dicembre 2026" in t for t in l2.ambiguita_di(codice)), codice
+    assert any("deviazione dalla scheda dichiarata prima del calcolo" in t for t in l2.ambiguita_di("I80"))
+    assert not any("P031_redditivita" in t for c in ("I124", "I66", "I121") for t in l2.ambiguita_di(c))
 
 
 # --- niente dopo la decisione, sui dati finti di ogni idea ---------------------------------------------------------------------------

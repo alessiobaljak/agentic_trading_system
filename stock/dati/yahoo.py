@@ -39,6 +39,27 @@ def eventi(simbolo: str, dal: str, al: str) -> tuple[dict, dict]:
     return div, fr
 
 
+def frazionamenti(simbolo: str, dal: str, al: str) -> dict | None:
+    """I frazionamenti di Yahoo (giorno dello stacco → quote nuove per ogni quota vecchia), come `eventi`; None se Yahoo non ha il simbolo
+    (risposta 404 o senza risultato), senza riprovare. Gli altri errori si riprovano 4 volte, poi si alza l'errore (chi chiama decide)."""
+    p1 = int(datetime.fromisoformat(dal).replace(tzinfo=UTC).timestamp())
+    p2 = int(datetime.fromisoformat(al).replace(tzinfo=UTC).timestamp()) + 86400
+    for n in range(4):
+        r = requests.get(URL.format(s=simbolo.replace(".", "-")), timeout=30, headers={"User-Agent": "Mozilla/5.0"},
+                         params={"period1": p1, "period2": p2, "interval": "1mo", "events": "split"})
+        if r.status_code in (200, 404):
+            break
+        time.sleep(2 ** (n + 1))
+    if r.status_code == 404:
+        return None
+    r.raise_for_status()
+    ris = ((r.json() or {}).get("chart") or {}).get("result") or []
+    if not ris:
+        return None
+    ev = ris[0].get("events") or {}
+    return {datetime.fromtimestamp(v["date"], UTC).date(): v["numerator"] / v["denominator"] for v in (ev.get("splits") or {}).values()}
+
+
 def come_scambiati(df, frazionamenti: dict):
     """Yahoo dà prezzi e dividendi divisi per i frazionamenti successivi: prima di ogni frazionamento li riporta a quelli scambiati
     (per il rapporto, quote nuove per ogni quota vecchia) e segna il rapporto nel giorno, come fa il simulatore."""

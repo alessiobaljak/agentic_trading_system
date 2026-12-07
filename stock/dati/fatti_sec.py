@@ -17,7 +17,8 @@
   regole del 2018) non sostituisce il valore depositato allora.
 * **I periodi:** i valori a una data e quelli che durano un trimestre (da 70 a 110 giorni) o un esercizio (da 340 a 390 giorni); i valori
   «da inizio anno» di 6 e 9 mesi non servono alle schede e si tolgono. `trimestri` mette in fila i trimestri dell'esercizio (il quarto =
-  l'anno meno i primi tre, come dicono le schede).
+  l'anno meno i primi tre, come dicono le schede, **solo se l'anno e i primi tre vengono dallo stesso elemento**: altrimenti niente quarto,
+  e chi chiama lo conta; precisazione del 7 dicembre 2026, dopo la revisione e prima di qualsiasi calcolo).
 * **La cache** sta fuori dal repository (`archivio.cartella_dati()`, di solito `~/stock_dati/sec/fatti_completi/`): per ogni azienda il
   file della SEC ridotto agli elementi di `VOCI`, compresso; se `VOCI` cresce, il file si riscarica. Nel repository non va niente: i
   segnali leggono i fatti dalla cache nel lavoro di GitHub.
@@ -65,6 +66,7 @@ VOCI: dict[str, tuple[str, ...]] = {
     "spese_generali": ("SellingGeneralAndAdministrativeExpense",),
     "spese_amministrative": ("GeneralAndAdministrativeExpense",),                 # le due parti, per chi non dà la somma
     "spese_di_vendita": ("SellingAndMarketingExpense", "SellingExpense"),
+    "utile_lordo": ("GrossProfit",),                                             # la redditività lorda (I124, I66, I121), come la prova 31
     "utile_netto": ("NetIncomeLoss",),
     "utile_complessivo": ("ProfitLoss", "NetIncomeLoss"),                       # con la parte dei soci di minoranza, se c'è
     "utile_continuative": ("IncomeLossFromContinuingOperations",),
@@ -104,6 +106,7 @@ class Valore(NamedTuple):
     deposito: date
     valore: float
     forma: str = ""              # la forma del primo deposito (10-K, 10-Q, ...)
+    elemento: str = ""           # l'elemento us-gaap del valore (per il quarto trimestre: lo stesso dell'anno e dei primi tre)
 
 
 class Trimestre(NamedTuple):
@@ -333,7 +336,7 @@ def tabella(ciks: Iterable[int], voci: Iterable[str], finta: bool = False, intes
 
 # --- dai valori ai periodi --------------------------------------------------------------------------------------------------------------
 def per_azienda(t: pd.DataFrame, ciks: Iterable[int] | None = None) -> dict[int, dict[str, list[Valore]]]:
-    """Codice → voce → i valori (inizio, fine, deposito, valore, forma) in ordine di fine."""
+    """Codice → voce → i valori (inizio, fine, deposito, valore, forma, elemento) in ordine di fine."""
     if ciks is not None:
         t = t[t["cik"].isin(list(ciks))]
     if not len(t):
@@ -345,14 +348,15 @@ def per_azienda(t: pd.DataFrame, ciks: Iterable[int] | None = None) -> dict[int,
     dep = t["deposito"].to_numpy("datetime64[D]")
     val = t["valore"].to_numpy(float)
     frm = t["forma"].to_numpy(object)
+    ele = (t["elemento"] if "elemento" in t else pd.Series([""] * len(t))).to_numpy(object)
     o = np.lexsort((dep, fin, voce_cod, cik))
-    cik, voce_cod, ini, fin, dep, val, frm = cik[o], voce_cod[o], ini[o], fin[o], dep[o], val[o], frm[o]
+    cik, voce_cod, ini, fin, dep, val, frm, ele = cik[o], voce_cod[o], ini[o], fin[o], dep[o], val[o], frm[o], ele[o]
     tagli = np.flatnonzero((np.diff(cik) != 0) | (np.diff(voce_cod) != 0)) + 1
     out: dict[int, dict[str, list[Valore]]] = {}
     for a, b in zip(np.concatenate([[0], tagli]), np.concatenate([tagli, [len(cik)]])):
         out.setdefault(int(cik[a]), {})[str(nomi[voce_cod[a]])] = [
-            Valore(i, f, d, v, str(m)) for i, f, d, v, m in zip(ini[a:b].tolist(), fin[a:b].tolist(), dep[a:b].tolist(), val[a:b].tolist(),
-                                                                frm[a:b].tolist())]
+            Valore(i, f, d, v, str(m), str(e)) for i, f, d, v, m, e in zip(ini[a:b].tolist(), fin[a:b].tolist(), dep[a:b].tolist(),
+                                                                           val[a:b].tolist(), frm[a:b].tolist(), ele[a:b].tolist())]
     return out
 
 
@@ -383,12 +387,15 @@ def a_data(valori: Iterable[Valore], giorno: date, tolleranza: int = TOLLERANZA)
     return None if migliore is None else migliore[1]
 
 
-def trimestri(valori: Sequence[Valore], fattore: Callable[[date], float] | None = None) -> list[Trimestre]:
+def trimestri(valori: Sequence[Valore], fattore: Callable[[date], float] | None = None,
+              persi: list[Valore] | None = None) -> list[Trimestre]:
     """I trimestri dell'esercizio in fila, dai valori di un trimestre (da 70 a 110 giorni) e di un esercizio. Gli esercizi cominciano dove
     comincia un valore annuo o il giorno dopo la fine di uno; il primo trimestre comincia con l'esercizio (± 3 giorni), il secondo e il
     terzo il giorno dopo la fine del precedente (± 3 giorni). **Il quarto = l'anno meno i primi tre** (le schede), con il deposito più tardi
-    fra i quattro; un valore di tre mesi che finisce con l'esercizio non si usa. `fattore(deposito)` moltiplica ogni valore prima del conto
-    (per l'utile per azione: la base dei frazionamenti)."""
+    fra i quattro, **solo se l'anno e i primi tre vengono dallo stesso elemento** (un elemento diverso può avere un altro perimetro, per
+    esempio i ricavi con gli altri ricavi): altrimenti niente quarto, e il valore dell'anno va in `persi` (per contarli). Un valore di tre
+    mesi che finisce con l'esercizio non si usa. `fattore(deposito)` moltiplica ogni valore prima del conto (per l'utile per azione: la base
+    dei frazionamenti)."""
     f = fattore or (lambda d: 1.0)
     anni = sorted(annui(valori).values(), key=lambda v: v.fine)
     tri: dict[date, list[Valore]] = {}
@@ -407,17 +414,23 @@ def trimestri(valori: Sequence[Valore], fattore: Callable[[date], float] | None 
     for s in inizi:
         anno = min((a for a in anni if abs((a.inizio - s).days) <= TOLLERANZA), key=lambda a: abs((a.inizio - s).days), default=None)
         catena: list[Trimestre] = []
+        elementi_di: list[str] = []                                   # l'elemento di ognuno dei primi tre
         giorno = s
         for n in (1, 2, 3):
             r = cerca(giorno)
             if r is None or (anno is not None and (anno.fine - r.fine).days < TRIMESTRE[0]):
                 break
             catena.append(Trimestre(s, n, r.inizio, r.fine, r.valore * f(r.deposito), r.deposito))
+            elementi_di.append(r.elemento)
             giorno = r.fine + timedelta(days=1)
         if anno is not None and len(catena) == 3 and TRIMESTRE[0] <= (anno.fine - catena[-1].fine).days <= TRIMESTRE[1]:
-            catena.append(Trimestre(s, 4, catena[-1].fine + timedelta(days=1), anno.fine,
-                                    anno.valore * f(anno.deposito) - sum(c.valore for c in catena),
-                                    max(anno.deposito, *(c.deposito for c in catena))))
+            if any(e != anno.elemento for e in elementi_di):          # elementi diversi: niente quarto, e si conta
+                if persi is not None:
+                    persi.append(anno)
+            else:
+                catena.append(Trimestre(s, 4, catena[-1].fine + timedelta(days=1), anno.fine,
+                                        anno.valore * f(anno.deposito) - sum(c.valore for c in catena),
+                                        max(anno.deposito, *(c.deposito for c in catena))))
         for c in catena:
             out.setdefault(c.fine, c)
     return [out[k] for k in sorted(out)]
@@ -442,7 +455,8 @@ def fatti_finti(cik: int) -> dict:
     """I fatti di un'azienda finta nel formato della SEC (`companyfacts`), dal 2008 al 2025, per la prova locale e i test: esercizi che
     finiscono a fine dicembre, marzo, giugno o settembre; i 10-Q 40 giorni dopo il trimestre e i 10-K 60 giorni dopo l'esercizio, con i
     confronti dell'anno prima rifatti dell'1-2% (i valori corretti dopo, che non devono entrare); i valori «da inizio anno» di 6 e 9 mesi e
-    i tre mesi del quarto trimestre nel 10-K (che non si usano); i ricavi con l'elemento nuovo dal 2018 per metà delle aziende."""
+    i tre mesi del quarto trimestre nel 10-K (che non si usano); i ricavi con l'elemento nuovo dal 2018 per metà delle aziende; l'utile
+    lordo scritto (`GrossProfit`) nei 10-K di un terzo delle aziende."""
     rng = np.random.default_rng(zlib.crc32(str(cik).encode()))
     fine_mese = (12, 3, 6, 9)[cik % 4]
     base = float(rng.uniform(2e9, 2e10))
@@ -496,6 +510,8 @@ def fatti_finti(cik: int) -> dict:
                 durata_(ricavi_el(fine_es), inizio_es, fine_es, round(a_ric), prima=(pa0, pa1, round(a_ric / 1.05 * 1.02)))
                 durata_(ricavi_el(fine_es), q0, q1, round(q_ric[3]))                # i tre mesi del quarto trimestre: non si usano
                 durata_("CostOfRevenue", inizio_es, fine_es, round(a_ric * (1 - margine)))
+                if cik % 3 == 1:                                            # l'utile lordo scritto, per un terzo delle aziende
+                    durata_("GrossProfit", inizio_es, fine_es, round(a_ric * margine))
                 durata_("SellingGeneralAndAdministrativeExpense", inizio_es, fine_es, round(a_ric * peso_spese))
                 durata_("NetIncomeLoss", inizio_es, fine_es, round(a_ut), prima=(pa0, pa1, round(a_ut * 1.02)))
                 durata_("ProfitLoss", inizio_es, fine_es, round(a_ut * 1.01))
