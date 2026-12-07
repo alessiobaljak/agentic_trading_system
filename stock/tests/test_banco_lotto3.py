@@ -1,0 +1,303 @@
+"""Test del lotto 3 del banco di prova (`stock/prove/banco_lotto3.py`, scheda `stock/prove/banco/SCHEDA_I127.md`) e del caricatore dei
+dividendi con i campi (`stock/dati/dividendi_campi.py`): su dati finti piccoli i numeri calcolati a mano, il verso della scheda, niente
+dopo la decisione e niente del periodo chiuso; la I149 non registrata con il suo perché; la I127 gira con --finta. Senza rete."""
+from __future__ import annotations
+
+import subprocess
+import sys
+from datetime import date, datetime, time, timedelta
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import pandas as pd
+import pytest
+
+from stock.dati import archivio
+from stock.dati import dividendi_campi as dc
+from stock.dati import notizie as archivio_notizie
+from stock.prove import banco
+from stock.prove import banco_lotto3 as l3
+
+RADICE = Path(__file__).resolve().parents[2]
+NY = ZoneInfo("America/New_York")
+
+
+# --- attrezzi ---------------------------------------------------------------------------------------------------------------------
+def feriali(a: str, b: str) -> list[date]:
+    return [d.date() for d in pd.bdate_range(a, b)]
+
+
+def ny(g: date, ora: int, minuto: int = 0) -> pd.Timestamp:
+    return pd.Timestamp(datetime.combine(g, time(ora, minuto)), tz=NY).tz_convert("UTC")
+
+
+def tabella_notizie(righe: list[tuple]) -> pd.DataFrame:
+    """(ora UTC, simboli, titolo) → la tabella delle notizie come la dà il caricatore."""
+    return pd.DataFrame({"simboli": [r[1] for r in righe], "titolo": [r[2] for r in righe]},
+                        index=pd.DatetimeIndex([r[0] for r in righe], name="creata")).sort_index()
+
+
+def riga(s: str, g: date, x: float = 1.0, special=True, foreign=False, sub: str = "") -> dict:
+    return {"simbolo": s, "stacco": g, "importo": x, "special": special, "foreign": foreign, "sub_type": sub}
+
+
+@pytest.fixture(autouse=True)
+def conti_puliti():
+    l3.CONTATI.clear()
+    l3.INFO.clear()
+    yield
+    l3.CONTATI.clear()
+    l3.INFO.clear()
+
+
+# --- la registrazione ---------------------------------------------------------------------------------------------------------------
+def test_la_i127_e_registrata_come_dice_la_scheda_e_la_i149_no():
+    assert l3.REGISTRATE == ("I127",)
+    idea = banco.SEGNALI["I127"]
+    p = idea.parametri
+    assert idea.forma == "C" and p["verso"] == 1 and p["giorni"] == 19 and p["universo"] is None and p["famiglia"] == "dividendi"
+    assert idea.carica is not None and p["finestra"] == l3.FINESTRA == 60
+    banco.verifica_parametri("C", p)
+    scheda = (RADICE / "stock" / "prove" / p["scheda"]).read_text()
+    assert "**N = 19**" in scheda and "giorno **+2**" in scheda and "giorno **+21**" in scheda and "60 giorni" in scheda
+    # la I149: la scheda dice da sola che nessuna forma di oggi basta; non si registra e il perché è scritto
+    assert "Nessuna delle cinque senza cambiarla" in (RADICE / "stock" / "prove" / "banco" / "SCHEDA_I149.md").read_text()
+    assert "I149" not in banco.SEGNALI and "aste di chiusura" in l3.NON_REGISTRATE["I149"]
+    assert l3.ambiguita_di("I127") and l3.ambiguita_di("I149") == [] and l3.ambiguita_di("I80") == []
+    assert "I127" in banco.carica_lotti()
+
+
+# --- il caricatore dei dividendi con i campi --------------------------------------------------------------------------------------
+def test_il_caricatore_legge_i_tre_campi_e_toglie_il_periodo_chiuso_appena_letto():
+    ca = {"cash_dividends": [
+        {"symbol": "AAA", "ex_date": "2019-05-10", "rate": 1.5, "special": True, "foreign": False},
+        {"symbol": "AAA", "ex_date": "2019-08-09", "rate": 0.4, "special": False, "foreign": False, "sub_type": "return_of_capital"},
+        {"symbol": "AAA", "ex_date": "2024-12-31", "rate": 0.4, "special": False, "foreign": True},
+        {"symbol": "AAA", "ex_date": "2025-01-02", "rate": 9.0, "special": True, "foreign": False},       # periodo chiuso: tolto
+        {"symbol": "BBB", "ex_date": "2019-05-10", "rate": 2.0},                                         # i campi mancano: None
+        {"symbol": "BBB", "ex_date": "2019-06-10", "rate": 2.0, "special": "true", "foreign": 0},        # non vero o falso: None
+        {"symbol": "BBB", "rate": 2.0, "special": True, "foreign": False},                               # senza stacco: non si usa
+        {"symbol": "ZZZ", "ex_date": "2019-05-10", "rate": 2.0, "special": True, "foreign": False},      # simbolo non chiesto
+    ]}
+    r = dc.righe_della_risposta(ca, ["AAA", "BBB"])
+    assert [tuple(x.values()) for x in r] == [
+        ("AAA", date(2019, 5, 10), 1.5, True, False, ""), ("AAA", date(2019, 8, 9), 0.4, False, False, "return_of_capital"),
+        ("AAA", date(2024, 12, 31), 0.4, False, True, ""), ("BBB", date(2019, 5, 10), 2.0, None, None, ""),
+        ("BBB", date(2019, 6, 10), 2.0, None, None, "")]
+    assert len(dc.tabella(r + r)) == len(r)                                         # una riga uguale due volte conta una volta
+    with pytest.raises(SystemExit, match="periodo chiuso"):
+        dc.tabella([riga("AAA", date(2025, 1, 2))])
+
+
+def test_la_cache_sta_fuori_dal_repository_e_non_si_richiede(tmp_path, monkeypatch):
+    chiesti = []
+
+    def scarica_finta(simboli, *a, **k):
+        chiesti.append(list(simboli))
+        return {s: dc.tabella([riga(s, date(2019, 5, 10), 1.5), riga(s, date(2019, 8, 9), 0.4, False, None, "interest")])
+                for s in simboli if s != "RIF"}                                     # RIF: rifiutato da Alpaca
+    monkeypatch.setattr(dc, "scarica", scarica_finta)
+    d = dc.dividendi(["BBB", "AAA", "RIF"], cartella=tmp_path)
+    assert chiesti == [["AAA", "BBB", "RIF"]] and d.attrs["senza"] == ("RIF",)
+    assert (tmp_path / "AAA" / "dividendi_campi.csv.gz").exists() and not (tmp_path / "RIF").exists()
+    assert [tuple(x) for x in d.itertuples(index=False)] == [
+        ("AAA", date(2019, 5, 10), 1.5, True, False, ""), ("AAA", date(2019, 8, 9), 0.4, False, None, "interest"),
+        ("BBB", date(2019, 5, 10), 1.5, True, False, ""), ("BBB", date(2019, 8, 9), 0.4, False, None, "interest")]
+    d2 = dc.dividendi(["AAA", "BBB"], cartella=tmp_path)                            # dalla cache, senza richieste
+    assert len(chiesti) == 1 and d2.equals(d)
+    with pytest.raises(archivio.CartellaVietata):
+        dc.dividendi(["AAA"], cartella=RADICE / "stock" / "dati_dentro")
+
+
+def test_le_notizie_solo_il_titolo_i_simboli_e_niente_dal_2025(tmp_path, monkeypatch):
+    monkeypatch.setenv("STOCK_DATI_DIR", str(tmp_path))
+    righe = {(2016, 1): [("2016-01-05T13:00:00Z", "AAA", "AAA Declares Special Dividend", ""),
+                         ("2016-01-06T13:00:00Z", "AAA", "AAA earnings beat", "special dividend in the summary"),   # solo il riassunto
+                         ("2016-01-07T13:00:00Z", "CCC", "CCC special distribution", ""),                           # altro simbolo
+                         ("2016-01-08T13:00:00Z", "BBB AAA", "Two firms raise dividends", "")],
+             (2024, 12): [("2025-01-01T03:00:00Z", "AAA", "AAA special dividend", ""),          # le 22 del 31 dicembre a New York: resta
+                          ("2025-01-01T06:00:00Z", "AAA", "AAA special dividend", "")]}        # l'1 del 1° gennaio a New York: tolta
+    for (a, m), rr in righe.items():
+        f = archivio_notizie._file(a, m)
+        f.parent.mkdir(parents=True, exist_ok=True)
+        pd.DataFrame(rr, columns=["creata", "simboli", "titolo", "riassunto"]).assign(id=range(len(rr))).to_csv(
+            f, index=False, compression="gzip")
+    t = dc.titoli_sui_dividendi({"AAA"}, mesi=[(2016, 1), (2024, 12)])
+    assert list(t.index) == [pd.Timestamp("2016-01-05T13:00:00Z"), pd.Timestamp("2016-01-08T13:00:00Z"),
+                             pd.Timestamp("2025-01-01T03:00:00Z")]
+    assert list(t["simboli"]) == [("AAA",), ("BBB", "AAA"), ("AAA",)] and str(t.index.tz) == "UTC"
+    with pytest.raises(SystemExit, match="p028b"):
+        dc.titoli_sui_dividendi({"AAA"}, mesi=[(2016, 1), (2016, 2)])
+
+
+# --- I127: gli annunci ------------------------------------------------------------------------------------------------------------
+def test_i127_le_parole_del_titolo():
+    for sì in ("AAA Declares Special Cash Dividend", "SPECIAL DIVIDENDS ahead", "Board approves special distribution",
+               "special-dividend payout", "Special Distributions Announced"):
+        assert l3.titolo_speciale(sì), sì
+    for no in ("AAA especially strong; dividend raised", "Specialty retailer declares dividend", "AAA special meeting",
+               "AAA declares quarterly dividend", "Dividendos especiales"):
+        assert not l3.titolo_speciale(no), no
+
+
+def test_i127_gli_annunci_a_mano():
+    div = dc.tabella([
+        riga("AAA", date(2019, 6, 14), 2.0),
+        riga("AAA", date(2019, 3, 15), 0.5, special=False),                             # regolare: non conta
+        riga("BBB", date(2019, 6, 14), 3.0),
+        riga("CCC", date(2019, 3, 1), 1.0, foreign=True), riga("CCC", date(2019, 9, 3), 1.0, sub="interest"),
+        riga("DDD", date(2019, 5, 1), 1.0), riga("DDD", date(2019, 6, 30), 1.0), riga("DDD", date(2019, 9, 1), 1.0),
+        riga("EEE", date(2016, 3, 1), 4.0), riga("FFF", date(2016, 2, 29), 4.0),
+        riga("GGG", date(2019, 6, 14), 1.0, special=None), riga("HHH", date(2019, 6, 14), 1.0, foreign=None),
+    ])
+    nt = tabella_notizie([
+        (ny(date(2019, 4, 14), 23), ("AAA",), "AAA Declares Special Dividend"),        # 61 giorni prima a New York (il 15 in UTC)
+        (ny(date(2019, 4, 15), 10), ("AAA",), "AAA Declares Special Dividend"),        # 60 giorni prima: la prima
+        (ny(date(2019, 5, 2), 8), ("AAA", "SPY"), "AAA special dividend reminder"),
+        (ny(date(2019, 5, 2), 8), ("BBB",), "BBB especially strong year, dividend raised"),
+        (ny(date(2019, 5, 3), 8), ("CCC",), "BBB SPECIAL DIVIDENDS"),                  # BBB non è fra i simboli
+        (ny(date(2019, 6, 14), 8), ("BBB",), "BBB Special Distributions"),             # il giorno dello stacco: non è prima
+        (ny(date(2019, 4, 20), 7), ("DDD",), "DDD special dividend"),
+        (ny(date(2019, 6, 20), 7), ("DDD",), "DDD special dividend"),
+        (ny(date(2019, 8, 20), 18), ("DDD",), "DDD declares special cash distribution"),
+        (ny(date(2016, 1, 1), 9), ("EEE",), "EEE special dividend"),
+        (ny(date(2016, 1, 4), 9), ("FFF",), "FFF special dividend"),
+        (ny(date(2019, 6, 1), 9), ("GGG", "HHH", "CCC"), "GGG, HHH and CCC special dividends"),
+    ])
+    ann, conti = l3.annunci_speciali(div, nt)
+    assert [(t, s, g, x) for t, s, g, x in zip(ann.index, ann["simbolo"], ann["stacco"], ann["importo"])] == [
+        (ny(date(2016, 1, 1), 9), "EEE", date(2016, 3, 1), 4.0),                     # i 60 giorni cominciano il 1° gennaio 2016
+        (ny(date(2019, 4, 15), 10), "AAA", date(2019, 6, 14), 2.0),
+        (ny(date(2019, 4, 20), 7), "DDD", date(2019, 5, 1), 1.0),
+        (ny(date(2019, 8, 20), 18), "DDD", date(2019, 9, 1), 1.0)]                   # 63 giorni dopo il 30 giugno: non è un secondo
+    assert str(ann.index.tz) == "UTC"
+    assert conti["speciali"] == {("AAA", date(2019, 6, 14)), ("BBB", date(2019, 6, 14)), ("DDD", date(2019, 5, 1)),
+                                 ("DDD", date(2019, 6, 30)), ("DDD", date(2019, 9, 1)), ("EEE", date(2016, 3, 1)),
+                                 ("FFF", date(2016, 2, 29))}
+    assert conti["esteri_o_sottotipo"] == {("CCC", date(2019, 3, 1)), ("CCC", date(2019, 9, 3))}
+    assert conti["campi_vuoti"] == {("GGG", date(2019, 6, 14)), ("HHH", date(2019, 6, 14))}
+    assert conti["secondo_nei_60"] == {("DDD", date(2019, 6, 30))}                    # 60 giorni dopo il 1° maggio: entro
+    assert conti["finestra_prima"] == {("FFF", date(2016, 2, 29))}                    # i 60 giorni cominciano il 31 dicembre 2015
+    assert conti["senza_notizia"] == {("BBB", date(2019, 6, 14))}
+
+
+def test_i127_lo_stesso_speciale_due_volte_conta_una_volta():
+    div = pd.DataFrame([riga("AAA", date(2019, 6, 14), 2.0), riga("AAA", date(2019, 6, 14), 2.0)])
+    speciali, conti = l3.speciali_della_scheda(div)
+    assert speciali == [("AAA", date(2019, 6, 14), 2.0)] and conti["speciali"] == {("AAA", date(2019, 6, 14))}
+
+
+# --- I127: il giorno 0, l'S&P 500 del giorno 0 e i tempi del banco --------------------------------------------------------------------
+def _membri(g: date) -> set[str]:
+    return {4: {"AAA", "BBB", "CCC", "EEE"}, 5: {"AAA", "BBB", "FFF"}}.get(g.month, {"AAA", "BBB", "GGG"})
+
+
+def test_i127_il_giorno_0_l_s_p_500_del_giorno_0_e_l_ingresso_al_giorno_piu_2():
+    cal = feriali("2019-01-02", "2019-12-31")
+    ann = pd.DataFrame({"simbolo": ["AAA", "BBB", "CCC", "EEE", "FFF", "GGG"], "stacco": [date(2019, 6, 14)] * 6, "importo": 1.0},
+                       index=pd.DatetimeIndex([ny(date(2019, 4, 12), 8), ny(date(2019, 4, 12), 9, 30), ny(date(2019, 4, 13), 7),
+                                               ny(date(2019, 4, 30), 17), ny(date(2019, 5, 30), 10), ny(date(2019, 12, 31), 8)]))
+    d = banco.Dati(cal, {}, {}, {"annunci_speciali": ann}, _membri)
+    ev = l3.dividendi_speciali(d.vista(cal[-1]), banco.SEGNALI["I127"].parametri)
+    # AAA: venerdì 12 aprile prima delle 9:30 → giorno 0 il 12, +1 lunedì 15. BBB alle 9:30 e CCC di sabato → giorno 0 lunedì 15.
+    # EEE: dopo la chiusura del 30 aprile → giorno 0 il 1° maggio, quando non è più nell'indice. FFF: giorno 0 il 31 maggio, nell'indice
+    # (il giorno +1, il 3 giugno, non lo è più: conta il giorno 0). GGG: giorno 0 il 31 dicembre, senza il giorno +1.
+    assert ev == [banco.Evento("AAA", date(2019, 4, 15)), banco.Evento("BBB", date(2019, 4, 16)), banco.Evento("CCC", date(2019, 4, 16)),
+                  banco.Evento("FFF", date(2019, 6, 3))]
+    c = l3.CONTATI["I127"]
+    assert c["fuori_sp500"] == {("EEE", date(2019, 5, 1))} and c["giorno0_fuori"] == {("GGG", date(2019, 12, 31))}
+    assert c["eventi"] == {("AAA", date(2019, 4, 12)), ("BBB", date(2019, 4, 15)), ("CCC", date(2019, 4, 15)), ("FFF", date(2019, 5, 31))}
+    p = banco.SEGNALI["I127"].parametri
+    pronti, fuori = banco.programma_eventi(ev, cal, p["giorni"], _membri, p["universo"], ["AAA", "BBB", "CCC", "FFF"], p["verso"])
+    a = pronti[date(2019, 4, 15)][0]
+    # i giorni di borsa (finti: tutti i feriali) dopo il 12 aprile: +1 il 15, +2 il 16, ..., +21 il 13 maggio
+    assert (a.simbolo, a.verso, a.ingresso, a.uscita) == ("AAA", 1, date(2019, 4, 16), date(2019, 5, 13))
+    assert cal.index(a.uscita) - cal.index(date(2019, 4, 12)) == 21 and cal.index(a.ingresso) - cal.index(date(2019, 4, 12)) == 2
+    f = pronti[date(2019, 6, 3)][0]
+    assert f.ingresso == date(2019, 6, 4) and sum(fuori.values()) == 0                # universo None: l'indice l'ha già guardato la scheda
+
+
+def test_i127_le_righe_dei_conteggi_e_gli_anni_senza_eventi():
+    l3.CONTATI["I127"] = {"speciali": {("A", date(2016, 5, 1)), ("B", date(2018, 1, 2)), ("C", date(2018, 3, 2))},
+                          "eventi": {("A", date(2016, 3, 1))}, "senza_notizia": {("B", date(2018, 1, 2))}}
+    t = "\n".join(l3.righe_contati("I127"))
+    assert "2016: 1; 2017: 0 (anno senza eventi); 2018: 2" in t and "2024: 0 (anno senza eventi)" in t
+    assert "nel titolo nei 60 giorni prima dello stacco, saltati: 1" in t
+    assert any("2016: 1; 2017: 0 (anno senza eventi)" in x for x in l3.ambiguita_di("I127"))
+
+
+# --- niente dopo la decisione e niente del periodo chiuso, sui dati finti -------------------------------------------------------------
+def _fonti():
+    f = banco.fonti_finte()
+    cal = [g for g in f.giorni() if g <= banco.FINO]
+    fini = [g for g in f.fini if g <= banco.FINO]
+
+    def membri_di(g):
+        return banco.membri_al(g, fini, f.membri)
+    simboli = sorted(set().union(*[membri_di(g) for g in fini]) | {banco.SPY})
+    return cal, membri_di, simboli
+
+
+def test_i127_i_dati_finti_senza_il_periodo_chiuso_e_ogni_annuncio_prima_del_suo_giorno_0():
+    cal, _, simboli = _fonti()
+    div, nt = l3._finti(simboli)
+    assert max(div["stacco"]) <= banco.FINO and nt.index.max() < pd.Timestamp("2025-01-01", tz=NY)
+    ann, conti = l3.annunci_speciali(div, nt)
+    assert len(ann) >= 100 and all(len(v) > 0 for k, v in conti.items() if k in ("esteri_o_sottotipo", "finestra_prima", "senza_notizia"))
+    for t, s, g in zip(ann.index, ann["simbolo"], ann["stacco"]):
+        d = t.tz_convert(NY).date()
+        assert g - timedelta(days=60) <= d < g
+        stesse = nt[(nt.index == t) & [s in x for x in nt["simboli"]]]
+        assert any(l3.titolo_speciale(x) for x in stesse["titolo"])
+        g0 = banco.giorno_d_ingresso(t.to_pydatetime(), cal)
+        assert g0 is None or t.tz_convert(NY) < pd.Timestamp(datetime.combine(g0, time(9, 30)), tz=NY)
+
+
+def test_i127_tagliare_le_notizie_dopo_x_non_cambia_gli_annunci_fino_a_x():
+    _, _, simboli = _fonti()
+    div, nt = l3._finti(simboli)
+    X = pd.Timestamp("2019-07-31 16:00", tz=NY)
+    pieni, _ = l3.annunci_speciali(div, nt)
+    corti, _ = l3.annunci_speciali(div, nt[nt.index <= X])
+    assert len(pieni[pieni.index <= X]) >= 40
+    pd.testing.assert_frame_equal(pieni[pieni.index <= X], corti[corti.index <= X])
+
+
+def test_i127_decide_ogni_evento_con_i_dati_del_suo_giorno():
+    cal, membri_di, simboli = _fonti()
+    ann = l3.carica_speciali(finta=True, simboli=simboli)["annunci_speciali"]
+    X = date(2019, 7, 31)
+    taglio = pd.Timestamp(datetime.combine(X, time(16)), tz=NY)
+    p = banco.SEGNALI["I127"].parametri
+    pieno = l3.dividendi_speciali(banco.Dati(cal, {}, {}, {"annunci_speciali": ann}, membri_di).vista(banco.FINO), p)
+    corto = l3.dividendi_speciali(banco.Dati(cal, {}, {}, {"annunci_speciali": ann[ann.index <= taglio]}, membri_di).vista(banco.FINO), p)
+    # un evento con la data (giorno +1) fino a X ha il giorno 0 fino a X: lo stesso con o senza gli annunci dopo X
+    prima = [e for e in pieno if e.pubblicato <= X]
+    assert len(prima) >= 40 and prima == [e for e in corto if e.pubblicato <= X]
+    assert all(e.verso is None and e.giorni is None and isinstance(e.pubblicato, date) for e in pieno)
+
+
+# --- I127 gira con --finta --------------------------------------------------------------------------------------------------------
+def test_la_i127_gira_con_la_prova_finta_e_compra_il_titolo_vendendo_lo_spy():
+    out = banco.esegui("I127", finta=True)
+    c = out["c"]
+    assert c["forma"] == "C" and c["g"] is not None and c["g"]["costi"].index.max() == banco.FINO
+    assert c["piano"]["eventi"] > 100 and len(out["testo"]) > 40
+    es = c["out"]["costi"].esecuzioni
+    ingressi, coperture = es[es["etichetta"] == "ingresso"], es[es["etichetta"] == "copertura"]
+    assert len(ingressi) > 100 and (ingressi["simbolo"] != banco.SPY).all() and (ingressi["quantita"] > 0).all()   # il verso: comprato
+    assert (coperture["simbolo"] == banco.SPY).all() and coperture["quantita"].iloc[0] < 0                          # lo SPY venduto
+    primo = min(c["piano"]["pronti"])
+    assert primo >= date(2016, 1, 1)
+    testo = "\n".join(out["testo"])
+    assert "Gli speciali per anno di stacco" in testo and "Il giorno 0, l'ingresso e l'uscita" in testo and "universo None" in testo
+
+
+def test_il_programma_dalla_riga_di_comando_trova_la_i127():
+    r = subprocess.run([sys.executable, "-m", "stock.prove.banco", "--idea", "I127", "--finta"], cwd=RADICE, capture_output=True,
+                       text=True, timeout=600)
+    assert r.returncode == 0, r.stderr[-2000:]
+    assert "PROVA LOCALE del banco (idea I127, forma C)" in r.stdout
+    r = subprocess.run([sys.executable, "-m", "stock.prove.banco", "--idea", "I149", "--finta"], cwd=RADICE, capture_output=True,
+                       text=True, timeout=600)
+    assert r.returncode != 0 and "I149 non è registrata" in (r.stdout + r.stderr)
