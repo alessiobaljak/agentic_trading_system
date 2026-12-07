@@ -25,6 +25,12 @@ come le prove dalla 54. Valgono le regole di `METODO.md`.
 * Il segnale si legge con i dati pubblici alla chiusura del giorno (o alla data di pubblicazione, per i dati mensili e trimestrali);
   l'ordine va all'apertura del giorno di borsa dopo.
 
+**B, due allargamenti (7 dicembre 2026, prima di qualsiasi calcolo, per le schede del lotto 4).** (1) La scheda può nominare un
+fondo diverso dallo SPY (per esempio IWM, SVXY, SHY) e una quota che cambia con il segnale (per esempio legata al VIX), sempre entro
+il 98% del conto. (2) Il passo «notte»: si compra all'asta di chiusura e si vende all'asta di apertura del giorno dopo, con i costi
+di due ordini a mercato. Dove lo studio usa una regressione per accendere il segnale, la scheda usa la regola della prova 69
+(dentro o fuori secondo la mediana delle 60 fine mese prima), scritta nella scheda.
+
 **C. Un evento, il titolo seguito per N giorni, coperto con lo SPY.**
 * All'apertura del primo giorno di borsa dopo che l'evento è pubblico (data e ora della pubblicazione: se arriva prima delle 9:30, la
   stessa mattina) si compra il titolo (o si vende allo scoperto, se la scheda dice così) per il 2% del conto e si vende lo SPY allo
