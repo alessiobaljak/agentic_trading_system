@@ -3,6 +3,13 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## Ricerca in corso (7 dicembre 2026, 13:55 UTC)
+- Prova 180: chiusa, **no**. Prova 181 (monete simili per il testo): regole e letture committate, codice pronto e mai eseguito; aspetta lo
+  scarico gratuito delle descrizioni da CoinGecko (281 su 430 alle 13:50, circa 20 ogni 50 minuti, cache in `research/data/`). Un ciclo
+  fuori dalla sessione lo rilancia se si ferma (`riprova_181.sh` nello scratchpad). Quando c'è `research/programma7/risultati_centottantunesima/mappa_id.csv`,
+  si richiama strategy-researcher (agente a446e9b122c38d5c7) per eseguire la prova, poi registro, mazzo, test, commit. Se il contenitore
+  si riavvia: rilanciare `python3 -m research.programma7.centottantunesima_dati` (riprende dalla cache).
+
 ## Compito in corso (28 novembre 2026, 10:50 UTC): il conto vero su G1
 - Decisioni del proprietario del 28 novembre: G1 al posto di F5, capitale = saldo dei future letto da Binance (circa 250 USDT).
 - Fatto: revisione delle prove di G1 a 250 (PASS tecnico, `audits/reports/2026-11-28-G1_CONTO_VERO_250.md`); codice del conto vero su G1
