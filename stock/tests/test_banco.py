@@ -699,3 +699,16 @@ def test_il_lavoro_di_github_lancia_il_banco():
     testo = (RADICE / ".github" / "workflows" / "azioni_ricerca.yml").read_text()
     assert "'^banco-I[0-9]{1,4}$'" in testo and 'python -m stock.prove.banco --idea "${PROVA#banco-}"' in testo
     assert "git add stock/prove/banco/*_risultati.md" in testo and "git add stock/prove/*_risultati.md stock/prove/serie/*.csv" in testo
+
+
+def test_la_serie_comincia_dalla_prima_esecuzione_non_dalla_prima_decisione():
+    """Revisione del 7 dicembre 2026 (Bloccante): un segnale che comincia nel 2021 non deve portare nell'esame gli anni in contanti."""
+    def tardi(vista, giorno, nomi, parametri):
+        return {} if giorno < date(2021, 1, 1) else banco.finto_momento(vista, giorno, nomi, parametri)
+    banco.registra("FINTA_TARDI", "A", tardi, {"verso": 1, "passo": "mese", "giorni": 21, "famiglia": "finta (solo prove locali)"})
+    r = banco.esegui("FINTA_TARDI", finta=True)
+    c = r["c"]
+    primo = c["out"]["costi"].esecuzioni["giorno"].min()
+    assert primo >= date(2021, 2, 1)
+    assert c["g"]["costi"].index.min() == primo and c["inizio"] == primo
+    assert c["frazioni"]["g"]["costi"].index.min() == primo

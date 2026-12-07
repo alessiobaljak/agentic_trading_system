@@ -130,9 +130,10 @@ AMBIGUITA: list[tuple[str, str]] = [   # (le forme a cui vale, il testo): nei ri
      "(i giorni prima del 2016 servono solo alla storia dei segnali). **I giorni della decisione** sono, dal 1° gennaio 2016: per il passo "
      "«mese» l'ultimo giorno di borsa di ogni mese (fino a novembre 2024: la decisione di fine dicembre si eseguirebbe nel 2025); per il "
      "passo «settimana» l'ultimo giorno di borsa di ogni settimana (il venerdì, o il giorno prima se il venerdì la borsa è chiusa: la "
-     "lettura che non salta settimane); per il passo «giorno» ogni giorno di borsa fino al 30 dicembre 2024. **Il conto comincia** alla "
-     "chiusura del primo giorno della decisione: la serie parte dal giorno di borsa dopo, anche se il segnale non c'è ancora (i mesi prima "
-     "che la storia basti stanno in contanti, come scrive `BANCO.md`, e contano nell'esame con il rendimento dei contanti)."),
+     "lettura che non salta settimane); per il passo «giorno» ogni giorno di borsa fino al 30 dicembre 2024. **La serie dell'esame comincia** "
+     "il giorno della prima esecuzione, come le prove 13 e 70 (correzione della revisione del 7 dicembre 2026, prima di qualsiasi calcolo): i "
+     "mesi prima che la storia basti, o prima del primo segnale, stanno in contanti e non entrano nell'esame, nei trimestri, "
+     "nell'asticella né nella miscela."),
     ("ABCDE", "* **Il periodo chiuso**: barre, chiusure rettificate, giorni, composizione dell'indice, SPY, DTB3 e dati in più della scheda "
      "con la data dal 1° gennaio 2025 in poi si tolgono appena letti, e un controllo ferma il programma se ne resta uno (le righe tolte si "
      "contano sotto). Le barre e le chiusure di un giorno che il calendario non ha si tolgono e si contano (come la prova 73)."),
@@ -795,7 +796,7 @@ def conti(barre: Mapping[str, pd.DataFrame], fabbrica: Callable[[], tuple[Callab
 
 
 def serie_del_conto(out: Mapping[str, Any], inizio: date, tassi: pd.Series) -> tuple[dict, dict]:
-    """I rendimenti di ogni variante dal giorno `inizio` (il primo giorno dopo la prima decisione): con i contanti a zero (da leggere) e
+    """I rendimenti di ogni variante dal giorno `inizio` (il giorno della prima esecuzione): con i contanti a zero (da leggere) e
     con i contanti al tasso (l'esame)."""
     zero = {k: rendimenti(v.valore[v.valore.index >= inizio]) for k, v in out.items()}
     return zero, {k: con_i_contanti(zero[k], out[k].cassa, tassi) for k in zero}
@@ -1028,7 +1029,7 @@ def calcola_con(idea: Idea, f: Fonti, tassi: pd.Series, finta: bool = False) -> 
     controlla_fino(out["costi"].valore.index, "il conto")
     if out["costi"].esecuzioni.empty:
         return {**base_dati, "g": None, "out": out}
-    inizio = decisioni[0][1]
+    inizio = out["costi"].esecuzioni["giorno"].min()    # dalla prima esecuzione, come le prove 13 e 70 (revisione del 7 dic 2026)
     zero, g = serie_del_conto(out, inizio, tassi)
     spy_g = f.spy(g["costi"].index.min(), g["costi"].index.max())
     controlla_fino(spy_g.index, "lo SPY")
