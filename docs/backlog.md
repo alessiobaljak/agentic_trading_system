@@ -977,6 +977,13 @@ scrivono con e senza le serie a incasso quasi fisso.
   di **venerdì** e non del lunedì scritto nelle regole (si conta l'indice del giorno, non la data): ripartenze 2024-01-12, 2024-01-19 e
   2026-08-14. Tocca solo i 3 stop di G1 a 300-400% e i numeri dati al proprietario il 6 dicembre; non corretto, riprodotto nella 178 per la
   parità. Da correggere se si rifanno le serie di G1 con lo stop. (Il bot non c'entra: lo stop del demo e del conto vero ha la sua regola.)
+* **7 dicembre, tutte le strategie al 300%** (APPROVE, `reviews/reports/2026-12-07-trecento.md`): **C320 (Medio, per l'accensione del
+  conto vero)**: un'apertura rifiutata per margine resta fuori fino alla decisione dopo (per F5 una settimana) e il resto a mercato vede
+  solo gli ordini piazzati; il demo non lo mostra (dietro i 1.000 ci sono circa 5.446 USDT veri: garanzia reale intorno al 12%). Bassi:
+  C321 (commenti ancora al 200% in `conto_vero.py:145` e `demo_binance.py:16-17`), C322 (chiuso con il test di guardia del 300%), C323
+  (la prova a secco pubblica i pesi senza il moltiplicatore; nella fotografia dello stato la colonna «senza le monete mancanti» dei
+  giorni prima del passaggio risulta 1,5 volte troppo grande). Prima dell'accensione: F5 al 300% non rispetta il criterio scritto del
+  conto vero (stop 3 volte contro 2, probabilità 0,67, garanzia oltre il 100% per 9 ore nella prova 174): da riconfermare dal proprietario.
 ### P37. Dall'audit del sistema del 26 novembre: le cose trovate e non fatte subito — trovata il 26-27 novembre 2026 (`audits/reports/2026-11-26-AUDIT_SISTEMA.md`)
 * **Per il proprietario (cambiano l'esame, decide lui)**: (a) la dispersione V dell'asticella toglie solo le prove perdenti (t sotto −3)
   e tiene le vincenti: ogni strategia buona trovata alza l'asticella di tutte; con la regola simmetrica la soglia delle prove nuove su 300

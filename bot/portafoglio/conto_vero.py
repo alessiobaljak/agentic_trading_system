@@ -149,8 +149,10 @@ CAPITALE_MASSIMO = 10_000_000.0        # USDT. 3 dicembre 2026, il proprietario:
 VALORE_MASSIMO_PER_ORDINI = 2 * CAPITALE_MASSIMO   # oltre (con i guadagni), niente ordini nuovi: serve un capitale nuovo
 STOP_CONTO = 0.35                      # il proprietario, 1° novembre 2026: chiude tutto a −35% dal massimo del conto
 PAVIMENTO_RIPARTI = 0.65               # lo stop scatta anche sotto il 65% del capitale di partenza; «riparti» non riaccende lì sotto
-SOMMA_PESI_MASSIMA = 2.0               # G1 ha i due lati da 1 ciascuno; niente eventi qui (revisione con le skill: «non oltre il 200%»)
-PESO_MASSIMO_MONETA = 0.60             # il peso più alto di G1 sul passato è il 47,8% (BLZ, 5 febbraio 2024, docs/backlog.md)
+SOMMA_PESI_MASSIMA = 3.0               # i due lati da 1,5 ciascuno: 300% dal 7 dicembre 2026 (il proprietario: «cambiare tutte le strategie
+                                       # attuali a 300%»); prima 2,0 («non oltre il 200%»); niente eventi qui
+PESO_MASSIMO_MONETA = 0.90             # al 300% i limiti salgono di 1,5 volte (prima 0,60; al 200% il peso più alto di G1 sul passato è il
+                                       # 47,8%, BLZ, 5 febbraio 2024; al 300% F5 arriva al 66% il lunedì, prova 174)
 CAPITALE_MINIMO = 500.0                # USDT (revisione del 3 dicembre, C285 e C304; proposta della sessione nella lista del proprietario):
                                        # sotto, F5 regge male (a 280-300 USDT i minimi di Binance rifiutano più di metà delle variazioni,
                                        # `audits/reports/2026-11-27-F5_CONTO_VERO.md`). Mai un blocco delle chiusure: la prima accensione

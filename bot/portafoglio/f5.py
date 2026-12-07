@@ -294,6 +294,11 @@ class PaperF5:
     MISURA_SCARTI = False          # la misura dello scarto la fa una sola istanza (G1, ogni giorno)
     PUBBLICA_FUNDING = False       # il funding per regolamento e moneta su Firebase: solo G1 (il confronto con il demo)
     LETTURA_ORARIA = False         # la lettura di ogni ora in /<ramo>/ore: solo G1, accanto a quella del demo (ordini-1)
+    # il proprietario, 7 dicembre 2026: «cambiare tutte le strategie attuali a 300%, come se fino a ieri era 200 e da oggi 300»
+    # (prove 158 e 174; capitale finale in research/programma7/risultati_capitale_finale/). I pesi di `pesi_banda` (un lato da 1 per
+    # parte) si moltiplicano per 1,5: comprato 150% e venduto 150% del valore. Vale per F5, G1, G1 neutra e G11; il demo e il conto
+    # vero leggono questi pesi dai file, quindi li seguono. La banda (chi entra e chi esce) non cambia.
+    ESPOSIZIONE = 1.5
 
     def __init__(self, fb, chiedi: Callable = _chiedi_http, file_stato: Optional[Path] = None,
                  interruttore: Optional[Path] = None, pausa_s: float = 0.1) -> None:
@@ -482,6 +487,7 @@ class PaperF5:
             print(f"[{self.ETICHETTA}] ribilancio rimandato di 30 minuti: dati di Binance non disponibili")
             return st
         pesi, lunghi, corti, n_uni = r
+        pesi = {s: float(w) * self.ESPOSIZIONE for s, w in pesi.items()}     # 300% dal 7 dicembre 2026 (sopra)
         da_ms = inizio_della_finestra_ms(letti)
         if st:
             self._funding_regolati(st, prezzi, now)

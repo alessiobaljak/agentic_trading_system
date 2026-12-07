@@ -115,8 +115,10 @@ STOP_CONTO = 0.35                      # il proprietario, 1° novembre 2026: chi
 SOGLIA_CONFRONTO = 0.02                # uno scarto oltre il 2% del conto su una moneta si segnala
 # i limiti che il conto vero erediterà (revisione del percorso degli ordini del 7 novembre 2026: reviews/reports/2026-11-07-primo-avvio.md,
 # problemi 10-23, e reviews/reports/2026-11-07-correzione-32.md, problemi 36-38); gli allarmi vanno in /demo_binance/allarmi/<tipo>
-SOMMA_PESI_MASSIMA = 2.5               # problema 10: G1 ha i due lati da 1 ciascuno (200%); ogni operazione a eventi aggiunge il 10%
-PESO_MASSIMO_MONETA = 0.60             # problema 10: il peso più alto di G1 sul passato è il 47,8% (BLZ, 5 feb 2024, docs/backlog.md)
+SOMMA_PESI_MASSIMA = 3.5               # problema 10: G1 ha i due lati da 1,5 ciascuno (300% dal 7 dicembre 2026, prima 200% e 2,5); ogni
+                                       # operazione a eventi aggiunge il 10%
+PESO_MASSIMO_MONETA = 0.90             # problema 10: al 200% il peso più alto di G1 sul passato è il 47,8% (BLZ, 5 feb 2024); al 300% (7
+                                       # dicembre 2026) i limiti salgono di 1,5 volte: prima 0,60
 ETA_MASSIMA_DECISIONE_S = 26 * 3600    # problema 12: G1 decide ogni giorno alle 00:05 UTC; una decisione più vecchia non si esegue
 RITENTATIVI_LIMITE = 3                 # problema 13: un 429 o un 418 di Binance si riprova 3 volte, con attese crescenti
 ATTESE_LIMITE_S = (1.0, 2.0, 4.0)

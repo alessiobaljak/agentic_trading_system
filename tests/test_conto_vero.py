@@ -179,8 +179,8 @@ def test_i_limiti_del_conto_vero_sono_fissati():
     assert cv.CAPITALE_MINIMO == 500.0 and cv.ContoVeroG1.__dict__["CAPITALE_MINIMO"] == 500.0   # C285, C304
     assert cv.STOP_CONTO == 0.35
     assert cv.PAVIMENTO_RIPARTI == 0.65
-    assert cv.SOMMA_PESI_MASSIMA == 2.0
-    assert cv.PESO_MASSIMO_MONETA == 0.60
+    assert cv.SOMMA_PESI_MASSIMA == 3.0                               # 300% dal 7 dicembre 2026 (prima 2,0)
+    assert cv.PESO_MASSIMO_MONETA == 0.90                             # prima 0,60
     assert cv.ETA_MASSIMA_DECISIONE_S == 8 * 86400 + 2 * 3600      # F5, decisa il lunedì (di nuovo dal 3 dicembre 2026)
     assert cv.STRATEGIA == "F5" and cv.FILE_STRATEGIA == f5.FILE_STATO and cv.FILE_STRATEGIA.name == "paper_f5.json"
     assert cv.ContoVeroG1.STRATEGIA == "F5" and cv.ContoVeroG1.QUANDO_DECIDE == cv.QUANDO_DECIDE      # 3 dicembre 2026
@@ -300,14 +300,14 @@ def test_la_leva_e_quella_della_classe_del_conto_vero(tmp_path, monkeypatch):
     assert [q["leverage"] for m, p, q in finto.chiamate if p == "/fapi/v1/leverage"] == ["3", "3"]
 
 
-def test_pesi_oltre_il_200_per_cento_niente_ordini(tmp_path, monkeypatch):
-    """Il conto vero non ha eventi: la somma dei pesi si ferma al 200% (il demo arriva al 250%)."""
-    pesi = {"AUSDT": 0.6, "BUSDT": 0.55, "CUSDT": -0.6, "BTCUSDT": -0.55}
+def test_pesi_oltre_il_300_per_cento_niente_ordini(tmp_path, monkeypatch):
+    """Il conto vero non ha eventi: la somma dei pesi si ferma al 300% (dal 7 dicembre 2026; il demo arriva al 350%)."""
+    pesi = {"AUSDT": 0.85, "BUSDT": 0.8, "CUSDT": -0.85, "BTCUSDT": -0.8}
     assert dm.pesi_fuori_dai_limiti(pesi) is None      # il demo li eseguirebbe
     d, fb, finto = _conto(tmp_path, monkeypatch, _Vero(simboli=("AUSDT", "BUSDT", "CUSDT", "BTCUSDT")), pesi=pesi)
     _fino_alla_decisione_dopo(d, tmp_path, pesi)
     assert _aperture(finto) == []
-    assert "oltre il 200%" in fb.get_rtdb("/conto_vero/allarmi/pesi")["testo"]
+    assert "oltre il 300%" in fb.get_rtdb("/conto_vero/allarmi/pesi")["testo"]
 
 
 @pytest.mark.parametrize("protezione", ["pulsante", "stop"])

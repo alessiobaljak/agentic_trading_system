@@ -138,8 +138,10 @@ def test_paper_ribilancia_il_lunedi_e_conta_costi_e_funding(tmp_path):
     st = p.carica()
     assert st["ultimo_lunedi"] == m and st["universo"] == 30
     pesi = st["pesi"]
-    assert sum(w for w in pesi.values() if w > 0) == pytest.approx(1.0)
-    assert sum(w for w in pesi.values() if w < 0) == pytest.approx(-1.0)
+    # 300% dal 7 dicembre 2026: ogni lato pesa 1,5 (il proprietario: «cambiare tutte le strategie attuali a 300%»)
+    assert f5.PaperF5.ESPOSIZIONE == 1.5
+    assert sum(w for w in pesi.values() if w > 0) == pytest.approx(1.5)
+    assert sum(w for w in pesi.values() if w < 0) == pytest.approx(-1.5)
     assert all(pesi[s] < 0 for s in ("C29USDT", "C28USDT"))   # chi ha il funding più alto va short
     # fino al controllo dell'ora si conta lo 0,02% del limite; accanto il costo tutto a mercato
     provvisorio = sum(abs(q) * finto.prezzo[s] * f5.MAKER for s, q in st["quantita"].items())
@@ -423,7 +425,7 @@ def test_funding_b_il_regolamento_delle_00_pubblicato_dopo_il_ribilancio_si_cont
     assert st["funding_totale"] == pytest.approx(-1.0) and set(st["quantita"]) == {"AUSDT", "CUSDT"}
     assert {s: v[0]["q"] for s, v in st["funding_sospesi"].items()} == {"AUSDT": -100.0, "BUSDT": -100.0}
     q_a, q_c = st["quantita"]["AUSDT"], st["quantita"]["CUSDT"]
-    assert q_a == pytest.approx(-0.05 * (f5.CAPITALE + 1.0) / 10, rel=1e-3)
+    assert q_a == pytest.approx(-0.05 * f5.PaperF5.ESPOSIZIONE * (f5.CAPITALE + 1.0) / 10, rel=1e-3)   # 300% dal 7 dicembre
     _conta(p, finto, st, G + ORA_MS + 6 * 60_000)                 # A e B pubblicati alle 00:07 e 00:08, con −100
     assert st["funding_totale"] == pytest.approx(-1.0 - 1.0 - 2.0)
     for s, tasso in (("AUSDT", 0.001), ("BUSDT", 0.001), ("CUSDT", -0.001)):
@@ -536,3 +538,10 @@ def test_lo_stato_dei_paper_non_ha_chiavi_che_firebase_rifiuta(tmp_path):
     assert set(salvato["funding_regolamenti"]) == {"2026-10-24T00:00", "2026-10-24T08:00"}
     assert fb.get_rtdb("/paper_g1/funding/2026-10-24/00:00")["monete"] == 2
     assert chiavi_vietate({"a/b": 1}) == ["/a/b"] and chiavi_vietate({"x": [{"y.z": 1}]}) == ["/x/y.z"]
+
+
+def test_trecento_per_cento_per_tutte_le_strategie_del_motore():
+    """Decisione del proprietario del 7 dicembre 2026: G1, G1 neutra, G11 e F5 al 300% (revisione del 7 dicembre, C322: senza questo
+    test un `ESPOSIZIONE = 1.0` solo in G1 non faceva cadere niente)."""
+    assert f5.PaperF5.ESPOSIZIONE == f5.PaperG1.ESPOSIZIONE == f5.PaperG1N.ESPOSIZIONE == f5.PaperG11.ESPOSIZIONE == 1.5
+

@@ -960,10 +960,11 @@ def test_38_l_allarme_conta_solo_i_blocchi_di_fila(tmp_path):
     assert fb.get_rtdb("/demo_binance/allarmi/ordini") is None and fb.get_rtdb("/demo_binance/allarme") is None
 
 
-@pytest.mark.parametrize("pesi", [{"AUSDT": 1.5, "BUSDT": -1.5}, {"AUSDT": 0.7, "BUSDT": -0.5},
+@pytest.mark.parametrize("pesi", [{"AUSDT": 1.8, "BUSDT": -1.8}, {"AUSDT": 0.95, "BUSDT": -0.5},
                                   {"AUSDT": float("nan"), "BUSDT": -0.5}, {"AUSDT": "mezzo", "BUSDT": -0.5}])
 def test_10_pesi_fuori_dai_limiti_niente_ordini(tmp_path, pesi):
-    """Problema 10: somma oltre il 250%, una moneta oltre il 60%, un peso non finito o non numerico: niente ordini e allarme."""
+    """Problema 10: somma oltre il 350%, una moneta oltre il 90% (dal 7 dicembre 2026; prima 250% e 60%), un peso non finito o non
+    numerico: niente ordini e allarme."""
     finto = _Demo()
     d, fb = _demo_semplice(tmp_path, finto, pesi=pesi)
     t0 = 20750 * 86400.0 + 400
@@ -1560,7 +1561,7 @@ def test_decisione_4_i_limiti_del_demo_sono_fissi():
     """Revisione dell'8 novembre, decisione 4: i limiti restano costanti in demo_binance.py (in hard_limits.py serve l'ok del
     proprietario). Questo test li fissa: cambiarne uno deve essere una scelta, non un incidente."""
     assert (dm.LEVA, dm.STOP_CONTO, dm.PAVIMENTO_RIPARTI) == (5, 0.35, 0.65)
-    assert (dm.SOMMA_PESI_MASSIMA, dm.PESO_MASSIMO_MONETA, dm.ETA_MASSIMA_DECISIONE_S) == (2.5, 0.60, 26 * 3600)
+    assert (dm.SOMMA_PESI_MASSIMA, dm.PESO_MASSIMO_MONETA, dm.ETA_MASSIMA_DECISIONE_S) == (3.5, 0.90, 26 * 3600)
     assert (dm.CAPITALE_MASSIMO, dm.DATA_FILTRI_VERI, dm.ETA_MASSIMA_FILTRI_GIORNI) == (10_000.0, "2026-12-06", 30)
     assert (dm.RITENTATIVI_LIMITE, dm.ATTESE_LIMITE_S, dm.ATTESA_LIMITE_MAX_S) == (3, (1.0, 2.0, 4.0), 10.0)
     assert (dm.ATTESA_DOPO_LIMITE_S, dm.ATTESA_LIMITE_TETTO_S, dm.PEZZI_MASSIMI) == (120.0, 600.0, 20)
