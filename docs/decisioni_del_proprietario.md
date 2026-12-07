@@ -281,3 +281,8 @@ meglio cambiare tutte le strategie attuali a 300%? Come se fino a ieri era 200 e
   discese più grandi (circa −40%) e lo stop che scatta qualche volta (G1 1, F5 3); la qualità (Sharpe) non cambia.
 * Entra con il riavvio approvato dal proprietario (live-path-reviewer prima): G1 dalla prima mezzanotte dopo, F5 dal primo lunedì dopo.
 * Il confronto settimanale fra paper e ricerca (gate2-reconciler) da qui confronta il paper con la ricerca a 300%.
+* Più tardi lo stesso giorno, dopo l'allocatore (`allocazione/reports/2026-12-07.md`: F5 al 300% sul conto vero non rispetta le regole
+  scritte, stop 3 volte contro 2 e discesa −40% contro −32%; consiglio 200%), il proprietario: «Conto vero 300 F5». Il conto vero (spento)
+  resta su F5 al 300%: il codice lo fa già, perché legge i pesi del paper di F5. Ha chiesto poi cosa succederebbe aprendolo subito con 250
+  dollari: oggi non partirebbe (minimo di 500 USDT nel codice, ancora da confermare da lui) e mancano i passi dell'accensione.
+
