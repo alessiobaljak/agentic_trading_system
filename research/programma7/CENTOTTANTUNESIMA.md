@@ -54,3 +54,20 @@ anni positivi, t, Sharpe corretto, correlazioni), ogni variante in `research/tri
 
 ## Riga del registro proposta
 `181: TX: le monete che si somigliano per il testo (descrizioni di CoinGecko lette da un modello di parole in numeri, mai usate): long il quinto in ritardo sui 5 vicini più simili, short il quinto in anticipo, ogni lunedì, 100 monete, con controllo a vicini casuali; criterio: correlazione con G1 sotto 0,3 (Hoberg-Phillips 2016, Cohen-Frazzini 2008).`
+
+## Letture chiuse dalla verifica (7 dicembre 2026, prima di ogni calcolo)
+La verifica di strategy-researcher trova le regole eseguibili; le sei letture qui sotto si fissano prima del calcolo e non si cambiano dopo.
+1. **Dal simbolo di Binance all'id di CoinGecko**: il simbolo senza `USDT` e senza il prefisso `1000`/`1000000`; fra gli id con quel simbolo
+   quello con il rango di capitalizzazione migliore; se nessuno ha un rango la moneta resta fuori; i contratti `_prima_del_` restano fuori.
+2. **Le 100 monete**: l'universo cambia ogni lunedì (le 100 per volume). I 5 vicini si fissano una volta sola dentro tutte le monete mai
+   entrate con un id (430 su 463), escludendo le monete con lo stesso id; ogni lunedì si opera solo sulle monete dell'universo di quel lunedì.
+3. **Ultima settimana**: l'ultimo lunedì con la settimana intera nei dati (che arrivano al 5 dicembre) è il 23 novembre 2026; settimane dal 4
+   gennaio 2021 al 23 novembre 2026 (circa 308).
+4. **Il testo**: la descrizione in inglese senza i tag, più `Categories: ...` con le categorie.
+5. **Rendimento a 5 giorni**: chiusura della domenica sulla chiusura di 5 giorni prima; un vicino senza dato si salta (media dei vicini che
+   ce l'hanno).
+6. **Controllo B**: per ogni estrazione n (1-20) 5 vicini a caso fissi per moneta (esclusi quelli con lo stesso id), seme 18100+n; ogni
+   estrazione ha il suo risultato nel registro delle varianti e il controllo è la media delle 20.
+
+Le descrizioni si scaricano dall'interfaccia gratuita senza chiave, come scritto sopra (circa 9 ore per i limiti di CoinGecko); non si usa un
+canale con chiave.
