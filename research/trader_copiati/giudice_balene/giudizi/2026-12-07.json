@@ -1,0 +1,657 @@
+{
+ "lunedi": "2026-12-07",
+ "scritto_il": "2026-12-07 06:17",
+ "giudizi": [
+  {
+   "indirizzo": "0x98e073b579fd483eac8f10d5bd0b32c8c3bbd7e0",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 231%, giorni 10/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x1c9e242d85fc0e4376ad1ea56143b9fdf9f61017",
+   "voce": "caso",
+   "motivo": "proposto costante, ma discesa del 94% e una posizione fino al 1.326% del conto: leva estrema (regola 6)"
+  },
+  {
+   "indirizzo": "0x007d76eec0ba411ce873a8819df50dd443d967a0",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 26%, giorni 8/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x051c2e6d49cf82ebc47f08f9b85800f94fc9693c",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xb1ec7febea4f841d525785955b7fe0e812d6e86a",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 333%, giorni 11/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x5f94a51948d2376ad34a6fadfa2544e651b74b96",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 102%, giorni 9/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x585f4fbe2d2a889c286fa71fb81d01f30773f4b1",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x265eac78fb57495674227c93065d67abe6f97f70",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x27c9fa86c91b84ddfa15de58c482ff662498d65d",
+   "voce": "costante",
+   "motivo": "parte propria 47% del totale, giorni con parte propria positiva 19/28, leva media 7.0, discesa -48%"
+  },
+  {
+   "indirizzo": "0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e",
+   "voce": "costante",
+   "motivo": "parte propria 720% del totale, giorni con parte propria positiva 10/15, leva media 4.8, discesa -50%"
+  },
+  {
+   "indirizzo": "0xfc98b6ec7f59ea13354bae6171a9120692fb8777",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x92cbb22a9b9fc01da9914c9b39ed904dd61b859c",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 497%, giorni 13/21) o leva alta"
+  },
+  {
+   "indirizzo": "0x36784a2d9d952e6d4fd6abfa25aea218a5ceb209",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 57%, giorni 11/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xf818fa41af44a1b42ba7433f4ec472be40a2c268",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria 19% del totale)"
+  },
+  {
+   "indirizzo": "0x51f63885534cb494f4592a0311551f369bff2b39",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 86%, giorni 11/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x77eeda199553e33b246e4b4666849b9ad0972902",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 37%, giorni 9/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x960b6c2c4b1498681b8422eb572a8b3a6aa3f0fc",
+   "voce": "costante",
+   "motivo": "parte propria 41% del totale, giorni con parte propria positiva 10/15, leva media 5.5, discesa -54%"
+  },
+  {
+   "indirizzo": "0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 29%, giorni 6/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x482b0f4dad512fe086e121882a81e34c374acae4",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 302%, giorni 10/15) o leva alta"
+  },
+  {
+   "indirizzo": "0xd4c1f7e8d876c4749228d515473d36f919583d1d",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 41%, giorni 11/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x08c14b32c8a48894e4b933090ebcc9ce33b21135",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xb581d667c53fd8a50bf7ffd817be0e62daa16f4f",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+   "voce": "caso",
+   "motivo": "proposto costante, ma leva fino a 17 volte e una posizione fino all'831% del conto: leva estrema (regola 6)"
+  },
+  {
+   "indirizzo": "0xd9012a0c82242b04ee09e45e98b24903f982d975",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 37%, giorni 7/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x3bcae23e8c380dab4732e9a159c0456f12d866f3",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x5ad96a3986b9d2cfab1d39c68002edd17263f5ef",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 44%, giorni 11/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x42fd5648cf21c158d15e4f58785760755b3f6623",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 104%, giorni 8/13) o leva alta"
+  },
+  {
+   "indirizzo": "0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria 17% del totale)"
+  },
+  {
+   "indirizzo": "0x856c35038594767646266bc7fd68dc26480e910d",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria 14% del totale)"
+  },
+  {
+   "indirizzo": "0xaea8e3bd369217cc6e3e6abddf0da318fba8e59b",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria 13% del totale)"
+  },
+  {
+   "indirizzo": "0xf71ab4e4172730ed096b832f37982942935c7215",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 25%, giorni 9/15) o leva alta"
+  },
+  {
+   "indirizzo": "0xe2823659be02e0f48a4660e4da008b5e1abfdf29",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x28473085ba4aa761eb541914f50a75dd685cd47b",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x0748e296e5a350ec36c8487a1cea406e1b57d4b2",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 154%, giorni 8/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x770493a14c49ea81192b5191a536f0530041311b",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x73ce82fb75868af2a687e9889fcf058dd1cf8ce9",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xbfc79c444c41a74516bf31237ebf586a231480b4",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 22%, giorni 10/14) o leva alta"
+  },
+  {
+   "indirizzo": "0xd6e56265890b76413d1d527eb9b75e334c0c5b42",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 80%, giorni 11/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x7717a7a245d9f950e586822b8c9b46863ed7bd7e",
+   "voce": "costante",
+   "motivo": "parte propria 64% del totale, giorni con parte propria positiva 11/15, leva media 2.5, discesa -20%"
+  },
+  {
+   "indirizzo": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria 4% del totale)"
+  },
+  {
+   "indirizzo": "0x17c3c8fdbcb7d1b240ce08965e09b1fc91cba868",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria 6% del totale)"
+  },
+  {
+   "indirizzo": "0xe02e420ec55b4e03924d77c7b342c012541ba2d3",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xca4903c207a0df58bf37d4bc8bbc5210726f53c8",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria 14% del totale)"
+  },
+  {
+   "indirizzo": "0x1338a67b37aeaf796357d78501a0c3695c51c48e",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria 18% del totale)"
+  },
+  {
+   "indirizzo": "0xdd53c5297309130ab5fe5623dc905752e3342b13",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 24%, giorni 9/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x7b7f72a28fe109fa703eeed7984f2a8a68fedee2",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x07fd993f0fa3a185f7207adccd29f7a87404689d",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xf1e79e5cf063073deec9a0d86c178f7cde84d479",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 281%, giorni 8/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x5c9b84105d63f0c8ed35fd62f66d9b8c6800ce01",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 74%, giorni 7/15) o leva alta"
+  },
+  {
+   "indirizzo": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria 4% del totale)"
+  },
+  {
+   "indirizzo": "0x47472cd62c99b8b5ce7e84e733515133e9aec0bd",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 32%, giorni 8/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria 2% del totale)"
+  },
+  {
+   "indirizzo": "0xa38f19c4ccbcfd64cff676d72c436f7e6239dccf",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x31dea2516beee92135b96f464eeec3cf292a13f2",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 343%, giorni 8/15) o leva alta"
+  },
+  {
+   "indirizzo": "0xec85bc052ec5b6d6cb2b40f5caa45e39b61a77fe",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria 5% del totale)"
+  },
+  {
+   "indirizzo": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria 9% del totale)"
+  },
+  {
+   "indirizzo": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 33%, giorni 9/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x4c3d48cbe2186beeafecc6723630ab8eda4117fc",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria 1% del totale)"
+  },
+  {
+   "indirizzo": "0xf27ebb91ea420f73b59b205ac7e0b77a90ec8f3c",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 38%, giorni 9/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x1e37a337ed460039d1b15bd3bc489de789768d5e",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x010461c14e146ac35fe42271bdc1134ee31c703a",
+   "voce": "caso",
+   "motivo": "parte propria non costante (quota 24%, giorni 7/15) o leva alta"
+  },
+  {
+   "indirizzo": "0x31ca8395cf837de08b24da3f660e77761dfb974b",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x2025137a136bea7446deba681cbfc7cf1970840e",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -5% del totale)"
+  },
+  {
+   "indirizzo": "0x6ba889db7f923622d3548f621ecc2054b80c1817",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -5% del totale)"
+  },
+  {
+   "indirizzo": "0xb695651daa495f59dd2725c6fe98322d8b51a92d",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -1% del totale)"
+  },
+  {
+   "indirizzo": "0x63d417a577b50c96f4f09148d4e4d70950db0522",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -3131% del totale)"
+  },
+  {
+   "indirizzo": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -4% del totale)"
+  },
+  {
+   "indirizzo": "0x654016a8c9fcf0c4cb7ed6078aba21f7f399f7b7",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x39be8fad61f5fa0cdfa2fc97c30a59833f58705d",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -4% del totale)"
+  },
+  {
+   "indirizzo": "0xe86b057f5eb764c9738d6b0d38170befd0723664",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -13% del totale)"
+  },
+  {
+   "indirizzo": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xe86351e0f69bd808def36e7bb2f9107443838bb8",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -6% del totale)"
+  },
+  {
+   "indirizzo": "0x72774e2fe1992d5da8c6e9cef73fd2ab980c0b98",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -9% del totale)"
+  },
+  {
+   "indirizzo": "0x023a3d058020fb76cca98f01b3c48c8938a22355",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -65% del totale)"
+  },
+  {
+   "indirizzo": "0x71dfc07de32c2ebf1c4801f4b1c9e40b76d4a23d",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -27% del totale)"
+  },
+  {
+   "indirizzo": "0xbc433ba7c34752448c5361e5ed3038628a1753b0",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -11% del totale)"
+  },
+  {
+   "indirizzo": "0xba5d9cc840745aeeeeedac5712e32f13ab8ea352",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -3% del totale)"
+  },
+  {
+   "indirizzo": "0x5559da6ec434c5723d0ce9c4da7f29e3f8a3d43b",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xa6a1140c06c35619038823f58a54f25eb33c29eb",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x369daedbefcb30b82154338c8fd613a70c60d251",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -29% del totale)"
+  },
+  {
+   "indirizzo": "0x837686cfda8a79adfb8465d39240c54166bf9a1e",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -11% del totale)"
+  },
+  {
+   "indirizzo": "0x780825f3f0ad6799e304fb843387934c1fa06e70",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x7df034b39420cb594128b3428c501dae8176ceb3",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -20% del totale)"
+  },
+  {
+   "indirizzo": "0x3fc56e944aa7b1594c85861b2d46a07f82a2c0c1",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -4% del totale)"
+  },
+  {
+   "indirizzo": "0x5986347c1d0133d02d307f08bb1efd44c2eb89d9",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x436c9c7c0eb3611565591eedee51ad149b76b3d1",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -65% del totale)"
+  },
+  {
+   "indirizzo": "0xd6e1a6f7bb47aca69aaa511210227d40926ff256",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -25% del totale)"
+  },
+  {
+   "indirizzo": "0x59629e23c52a0d7c092436870ef2db1dc382ddf8",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -45% del totale)"
+  },
+  {
+   "indirizzo": "0xbe19541903f64af97bcf8436f4d15bf3a56b8bd1",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -101% del totale)"
+  },
+  {
+   "indirizzo": "0x8cc94dc843e1ea7a19805e0cca43001123512b6a",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -189% del totale)"
+  },
+  {
+   "indirizzo": "0x888e000c78b8f1aada5b3c99f880794907b76d77",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x47f5a6397b79deaaca5c456503e7c1a49357b942",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -44% del totale)"
+  },
+  {
+   "indirizzo": "0xf0afb3f0a2e63eabe2d55ebe3e05671ebe0c6312",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xd1dd6d99c5fb5d31ff52eacce5046c7158859e85",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -72% del totale)"
+  },
+  {
+   "indirizzo": "0x5ccaf678b74464fac20f6cae8cbaa9b402010c45",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -78% del totale)"
+  },
+  {
+   "indirizzo": "0x2e30c32738a28833e3d85189c04895c25ee54cb5",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -149% del totale)"
+  },
+  {
+   "indirizzo": "0xdcb45a8992c3cea077c3d631ee92572f64778858",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xc26cbb6483229e0d0f9a1cab675271eda535b8f4",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -45% del totale)"
+  },
+  {
+   "indirizzo": "0x9aa589355bf745db9784c8ef3c646360f11b58af",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -39% del totale)"
+  },
+  {
+   "indirizzo": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -21% del totale)"
+  },
+  {
+   "indirizzo": "0x9475e4bfdfadb5cf4ce7cf805044c0db5a8a6f8e",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xb3e475368ed0fa0ad23c04de0423d48a0758806f",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -210% del totale)"
+  },
+  {
+   "indirizzo": "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -58% del totale)"
+  },
+  {
+   "indirizzo": "0x45d26f28196d226497130c4bac709d808fed4029",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -69% del totale)"
+  },
+  {
+   "indirizzo": "0x64b766b07362405a9cc19c2226490f3015929da9",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x94b227df8fe384dfa9273334c72e5efbf934599e",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -34% del totale)"
+  },
+  {
+   "indirizzo": "0x325edd95bb016c36027ce3b9f7595af7094a9564",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -426% del totale)"
+  },
+  {
+   "indirizzo": "0x8607a7d180de23645db594d90621d837749408d5",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -90% del totale)"
+  },
+  {
+   "indirizzo": "0xf0ae4d359f07fb630a5bcb197ac3beaba4cc2f74",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -91% del totale)"
+  },
+  {
+   "indirizzo": "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x83b60765df7af084b81bfa5245fee7fdc172e049",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x578897d11febe9c1866f96210efa1a96d375f20b",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xe912cac1a6641004a8803687ee7699227fdb0550",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xacb66d1996501bcc82a0e7819c9e041599f5efbd",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -62% del totale)"
+  },
+  {
+   "indirizzo": "0x5647249079e257329ecb6f46ed41821d3c69e7de",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -66% del totale)"
+  },
+  {
+   "indirizzo": "0x9321d8117e73b0c79035f0e87debcfd8dbb1d75a",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -23% del totale)"
+  },
+  {
+   "indirizzo": "0x5bc43f38c2ddcd85857f218674cd384f172c3b0c",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x1e771e1b95c86491299d6e2a5c3b3842d03b552e",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x39c3492e9171872eac6a99d9c0b6dbae5d4ae959",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e",
+   "voce": "mercato",
+   "motivo": "guadagno soprattutto dal mercato (parte propria -4053% del totale)"
+  },
+  {
+   "indirizzo": "0x58b27998b4ff896949d5f57466b259e50ee211f3",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xc179e03922afe8fa9533d3f896338b9fb87ce0c8",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xa98143608a6846453c88f29506d64a8b85532e65",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xeee0d806e4f0a427277433d6b580619918770b53",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0xd71a6221e12e9f0c6169f2bc027b640ac4b0f35e",
+   "voce": "caso",
+   "motivo": "non costante"
+  },
+  {
+   "indirizzo": "0x6788e111b25a244e7168847fe19bb1456a8398d4",
+   "voce": "caso",
+   "motivo": "non costante"
+  }
+ ],
+ "correzioni": []
+}
