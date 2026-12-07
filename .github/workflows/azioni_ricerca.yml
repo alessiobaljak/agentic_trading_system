@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       prova:
-        description: "il programma della prova, per esempio p027 (oppure rinnova_azioni)"
+        description: "il programma della prova, per esempio p027 (oppure rinnova_azioni, o banco-I136 per il banco di prova su un'idea)"
         required: true
 
 permissions:
@@ -32,6 +32,8 @@ jobs:
         run: |
           # «rinnova_azioni»: riscarica le azioni societarie già in archivio (stock/dati/rinnova_azioni.py, audit del 27 novembre 2026)
           if [ "$PROVA" = "rinnova_azioni" ]; then exit 0; fi
+          # «banco-Ixxx»: il banco di prova su un'idea registrata (python -m stock.prove.banco --idea Ixxx, stock/prove/BANCO.md)
+          if echo "$PROVA" | grep -Eq '^banco-I[0-9]{1,4}$'; then exit 0; fi
           echo "$PROVA" | grep -Eq '^(p[0-9]{3}[a-z]?|m[0-9]{3})$' || { echo "nome non valido"; exit 1; }
           test -f "stock/prove/$PROVA.py" || { echo "manca stock/prove/$PROVA.py"; exit 1; }
       - uses: actions/setup-python@v6
@@ -53,7 +55,9 @@ jobs:
           # l'indirizzo di contatto che la SEC chiede nelle richieste (segreto del repository, mai in un file)
           SEC_CONTATTO: ${{ secrets.SEC_CONTATTO }}
         run: |
-          if [ "$PROVA" = "rinnova_azioni" ]; then python -m stock.dati.rinnova_azioni; else python -m "stock.prove.$PROVA"; fi
+          if [ "$PROVA" = "rinnova_azioni" ]; then python -m stock.dati.rinnova_azioni
+          elif [ "${PROVA#banco-}" != "$PROVA" ]; then python -m stock.prove.banco --idea "${PROVA#banco-}"
+          else python -m "stock.prove.$PROVA"; fi
       - name: Tieni i dati scaricati (anche se la prova si è fermata)
         if: always()
         uses: actions/cache/save@v5
@@ -68,6 +72,8 @@ jobs:
           git config user.name "azioni-ricerca"
           git config user.email "noreply@anthropic.com"
           git add stock/prove/*_risultati.md stock/prove/serie/*.csv 2>/dev/null || true
+          # i risultati del banco di prova (una riga a parte: se la cartella non ha risultati, la riga sopra non si perde)
+          git add stock/prove/banco/*_risultati.md 2>/dev/null || true
           # solo dati pubblici della SEC (elenchi di depositi), mai prezzi: file che iniziano con «sec_»
           git add stock/prove/dati/sec_*.csv.gz || true
           if git diff --cached --quiet; then echo "niente da salvare"; exit 0; fi
