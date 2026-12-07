@@ -215,6 +215,9 @@ def main() -> int:
     L.append("3. **Una moneta sola che fa da sola metà del danno** (A) pesa l'8-10%; ma guardando la moneta venduta peggiore in generale (sezione 3b) i periodi con una moneta venduta oltre +20% al giorno (G1) o +50% a settimana (F5) valgono il 35-42% (G1) e il 43-64% (F5) delle perdite. Le due cure già provate (tetto al 20% del lato, prova 152; uscita per 3 o 7 giorni dopo +20% **a giorno chiuso**, prova 156) non hanno battuto G1; **non è mai stata provata un'uscita durante il giorno o la settimana**.")
     L.append("4. **Il grosso (B + D, 91% per G1, 91% per F5) è il mercato che si muove forte con i due panieri che non si compensano**: non si prevede dal funding, dal giorno prima, dalla perdita di ieri (correlazioni sotto 0,07 per G1; per F5 fino a 0,26 su sole 156 settimane del 2021-2023; script `perdite_moneta_ex_ante.py`) né dalla singola moneta a mezzanotte "
              "(rendimento dei 7 giorni prima, agitazione: differenze di ±0,2% al giorno fra quinti, senza ordine). La sola cosa che anticipa la **grandezza** (non il segno) è l'agitazione recente (correlazione 0,25-0,33 con il valore assoluto), ed è già stata provata come freno (prove 42, 155, 173: no).")
+    sez = QUI / "perdite_f5_giorni_sezione.md"
+    if sez.exists():
+        L.append(sez.read_text())
     (QUI / "PERDITE_G1_F5.md").write_text("\n".join(L) + "\n")
     (QUI / "perdite_numeri.json").write_text(json.dumps(num, indent=1, ensure_ascii=False, default=lambda o: float(o) if hasattr(o, "__float__") else str(o)))
     print("scritto PERDITE_G1_F5.md,", len(L), "righe")

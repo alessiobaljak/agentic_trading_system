@@ -1,0 +1,208 @@
+{
+ "giorni": 2156,
+ "settimane": 308,
+ "parita_max_diff_composto_vs_committata": 5.689893001203927e-16,
+ "parita_max_diff_vs_motore": 4.579669976578771e-16,
+ "F5_giorni": {
+  "in_perdita": 962,
+  "perdita_pt": 985.7560715142392,
+  "guadagno_pt": 1341.8345786847822,
+  "perdita_media_pt": 1.0246944610335127,
+  "peggiore_pt": -10.158066126633324,
+  "quota_20_peggiori": 0.11887708824135587
+ },
+ "famiglie": {
+  "2021-2023": {
+   "A": {
+    "periodi": 41,
+    "perdita_pt": 44.98304629295954,
+    "quota": 0.09170495096400824
+   },
+   "B": {
+    "periodi": 271,
+    "perdita_pt": 303.21323917571954,
+    "quota": 0.6181474471327546
+   },
+   "C": {
+    "periodi": 2,
+    "perdita_pt": 3.6552007139885117,
+    "quota": 0.0074516963581541095
+   },
+   "D": {
+    "periodi": 174,
+    "perdita_pt": 131.73218986005836,
+    "quota": 0.26855660092075256
+   },
+   "E": {
+    "periodi": 6,
+    "perdita_pt": 6.166636266958583,
+    "quota": 0.012571649167362454
+   },
+   "F": {
+    "periodi": 0,
+    "perdita_pt": -0.0,
+    "quota": -0.0
+   },
+   "G": {
+    "periodi": 1,
+    "perdita_pt": 0.7689652221708343,
+    "quota": 0.0015676554569680414
+   }
+  },
+  "2024-oggi": {
+   "A": {
+    "periodi": 45,
+    "perdita_pt": 50.82629038574484,
+    "quota": 0.102630279097463
+   },
+   "B": {
+    "periodi": 247,
+    "perdita_pt": 294.30679616426517,
+    "quota": 0.5942748998870507
+   },
+   "C": {
+    "periodi": 0,
+    "perdita_pt": -0.0,
+    "quota": -0.0
+   },
+   "D": {
+    "periodi": 167,
+    "perdita_pt": 139.16491183577327,
+    "quota": 0.28100681033147046
+   },
+   "E": {
+    "periodi": 8,
+    "perdita_pt": 10.938795596600611,
+    "quota": 0.02208801068401577
+   },
+   "F": {
+    "periodi": 0,
+    "perdita_pt": -0.0,
+    "quota": -0.0
+   },
+   "G": {
+    "periodi": 0,
+    "perdita_pt": -0.0,
+    "quota": -0.0
+   }
+  },
+  "tutto": {
+   "A": {
+    "periodi": 86,
+    "perdita_pt": 95.80933667870437,
+    "quota": 0.09719375761138328
+   },
+   "B": {
+    "periodi": 518,
+    "perdita_pt": 597.5200353399847,
+    "quota": 0.6061540502835783
+   },
+   "C": {
+    "periodi": 2,
+    "perdita_pt": 3.6552007139885117,
+    "quota": 0.0037080174493611647
+   },
+   "D": {
+    "periodi": 341,
+    "perdita_pt": 270.89710169583157,
+    "quota": 0.2748114970062535
+   },
+   "E": {
+    "periodi": 14,
+    "perdita_pt": 17.105431863559197,
+    "quota": 0.01735260107227461
+   },
+   "F": {
+    "periodi": 0,
+    "perdita_pt": -0.0,
+    "quota": -0.0
+   },
+   "G": {
+    "periodi": 1,
+    "perdita_pt": 0.7689652221708343,
+    "quota": 0.000780076577149164
+   }
+  }
+ },
+ "confronto": {
+  "G1": {
+   "giorni_in_perdita": 996,
+   "su": 2156,
+   "perdita_media_pt": 0.9295070467067692,
+   "peggiore_pt": -8.50411587620092,
+   "perdita_totale_pt": 925.7890185199421,
+   "media_giorno_pt": 0.1502748097005515,
+   "deviazione_pt": 1.441825767784159
+  },
+  "F5": {
+   "giorni_in_perdita": 962,
+   "su": 2156,
+   "perdita_media_pt": 1.0246944610335127,
+   "peggiore_pt": -10.158066126633324,
+   "perdita_totale_pt": 985.7560715142392,
+   "media_giorno_pt": 0.1651570070364301,
+   "deviazione_pt": 1.5268322726208299
+  },
+  "tutti_e_due_in_perdita": 774,
+  "solo_G1": 222,
+  "solo_F5": 188,
+  "nessuno": 972,
+  "correlazione": 0.7915989596143086
+ },
+ "F5_per_giorno_della_settimana": {
+  "0": {
+   "in_perdita": 0.4577922077922078,
+   "media_pt": 0.2592717259292188
+  },
+  "1": {
+   "in_perdita": 0.4448051948051948,
+   "media_pt": 0.19703682230884986
+  },
+  "2": {
+   "in_perdita": 0.4577922077922078,
+   "media_pt": 0.16340001141148627
+  },
+  "3": {
+   "in_perdita": 0.40584415584415584,
+   "media_pt": 0.1570549282524011
+  },
+  "4": {
+   "in_perdita": 0.43506493506493504,
+   "media_pt": 0.2252018641391013
+  },
+  "5": {
+   "in_perdita": 0.461038961038961,
+   "media_pt": 0.08229750408523613
+  },
+  "6": {
+   "in_perdita": 0.461038961038961,
+   "media_pt": 0.07183619312871703
+  }
+ },
+ "moneta_venduta_che_corre_giorno": {
+  "2021-2023_15": {
+   "giorni_soglia": 219,
+   "quota_perdite": 0.49754400548618777,
+   "netto_medio_soglia_pt": -0.5986038764103709,
+   "netto_medio_altri_pt": 0.36694224364396705
+  },
+  "2024-oggi_15": {
+   "giorni_soglia": 279,
+   "quota_perdite": 0.5508188364790718,
+   "netto_medio_soglia_pt": -0.5569051103777135,
+   "netto_medio_altri_pt": 0.41045694674982597
+  },
+  "2021-2023_20": {
+   "giorni_soglia": 135,
+   "quota_perdite": 0.3751444633568199,
+   "netto_medio_soglia_pt": -0.8162906595703913,
+   "netto_medio_altri_pt": 0.3129002808874763
+  },
+  "2024-oggi_20": {
+   "giorni_soglia": 190,
+   "quota_perdite": 0.41866028623377405,
+   "netto_medio_soglia_pt": -0.7748802144303435,
+   "netto_medio_altri_pt": 0.359335718701369
+  }
+ }
+}
