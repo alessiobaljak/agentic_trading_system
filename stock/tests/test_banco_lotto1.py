@@ -79,7 +79,8 @@ def test_le_idee_registrate_con_la_forma_il_verso_e_la_scheda():
     assert all(banco.SEGNALI[c].parametri["passo"] == "mese" for c in ("I118", "I131", "I136", "I138", "I146", "I155", "I96"))
     assert (banco.SEGNALI["I71"].parametri["quota"], banco.SEGNALI["I71"].parametri["massimo"]) == (0.02, 40)
     assert {"BRK.A", "MKC.V", "GOOG"} <= set(banco.SEGNALI["I103"].parametri["simboli"])
-    assert "I148" not in banco.SEGNALI and "I148" in l1.NON_REGISTRATE      # chiede un caricatore che non c'è
+    assert "I148" not in l1.REGISTRATE and "I148" not in l1.NON_REGISTRATE  # aspettava il caricatore della SEC: è nel lotto 2
+    assert not l1.ambiguita_di("I117")                                        # le ambiguità «tutte» del lotto 1 non valgono per gli altri
     assert set(banco.carica_lotti()) >= set(attese)                           # il banco carica da solo i file banco_lotto*.py
 
 

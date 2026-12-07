@@ -7,7 +7,8 @@ qualsiasi calcolo). Importato, il file registra le idee in `banco.SEGNALI`; `pyt
 
 Registrate: I118 (la coasimmetria), I128 (i numeri tondi), I131 (le misure dai rendimenti del mese), I136 (la convessità del percorso),
 I138 (i giorni in calo), I146 (le plusvalenze latenti a V), I155 (il volume insolito), I96 (il seguito del mese nelle azioni molto
-scambiate), I71 (le coppie di azioni), I103 (le due classi della stessa azienda). **Non registrata: I148** (`NON_REGISTRATE`).
+scambiate), I71 (le coppie di azioni), I103 (le due classi della stessa azienda). La I148 (il prezzo nominale) aspettava il caricatore
+dei conti della SEC: è registrata con il lotto 2 (`banco_lotto2.py`).
 
 Ogni segnale legge solo la `vista` del banco: le chiusure rettificate, le barre e i dati in più fino al giorno della decisione. Le forme C
 ed E ricevono la vista fino al 31 dicembre 2024: qui le coppie si costruiscono giorno per giorno, ognuna con i soli dati fino alla sua
@@ -33,12 +34,7 @@ import pandas as pd
 from stock.prove import banco
 from stock.prove.banco import SPY, Coppia, Vista, registra
 
-NON_REGISTRATE = {
-    "I148": ("la scheda chiede un caricatore nuovo, i fatti delle aziende della SEC (`companyfacts`) con la data di deposito di ogni valore "
-             "(patrimonio netto, ricavi, costo del venduto, spese generali, totale dei beni, azioni): non esiste (`stock/dati/conti.py` "
-             "legge le «cornici», cioè gli ultimi valori corretti, senza la data di deposito e senza patrimonio e spese). La scheda stessa "
-             "dice che si calcola dopo il caricatore del lotto 2: si registra allora."),
-}
+NON_REGISTRATE: dict[str, str] = {}   # la I148 aspettava il caricatore dei conti della SEC: è registrata in `banco_lotto2.py`
 
 # Il controllo dell'elenco delle coppie della I103 sui bilanci annuali della SEC (scheda, sezioni 3 e 4: «si controlla ... prima del
 # calcolo»): non fatto. Finché resta False il calcolo vero della I103 si ferma prima dei prezzi; la prova con --finta gira.
@@ -130,8 +126,8 @@ AMBIGUITA: list[tuple[str, str]] = [
 
 
 def ambiguita_di(codice: str) -> list[str]:
-    """Le chiusure dei punti aperti che valgono per un'idea."""
-    return [t for idee, t in AMBIGUITA if idee == "tutte" or codice in idee.split()]
+    """Le chiusure dei punti aperti che valgono per un'idea del lotto 1 («tutte»: le idee di questo file, non quelle degli altri lotti)."""
+    return [t for idee, t in AMBIGUITA if (idee == "tutte" and codice in REGISTRATE) or codice in idee.split()]
 
 
 # --- piccoli attrezzi comuni ----------------------------------------------------------------------------------------------------------

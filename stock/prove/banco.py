@@ -14,7 +14,8 @@ prima di qualsiasi calcolo) e la scheda di ogni idea (`banco/SCHEDA_Ixxx.md`, co
   («giorno», o «mese» o «settimana»).
 * **C** (un evento seguito per N giorni, coperto con lo SPY): `funzione(vista, parametri) -> [Evento(simbolo, pubblicato)]`, con
   `pubblicato` la data e l'ora (di New York, o con il fuso) in cui l'evento è pubblico; parametri: `verso`, `giorni` (N), `universo`
-  («sp500», o None se la scheda dice altro).
+  («sp500», o None se la scheda dice altro). Una scheda che decide il verso o N evento per evento (la I121: il verso dal punteggio; la
+  I80: N è il mese) li scrive nell'evento (`Evento(simbolo, pubblicato, verso, giorni)`); senza, valgono quelli dei parametri.
 * **D** (rotazione fra fondi): `funzione(vista, giorno, fondi, parametri) -> {fondo: valore}`; parametri: `fondi`, `k`, `verso`.
 * **E** (coppie, come C con l'altra azione al posto dello SPY): `funzione(vista, parametri) -> [Coppia(comprata, venduta, apertura,
   chiusura)]`, con `apertura` e `chiusura` i giorni di borsa delle chiusure in cui la scheda decide (chiusura None: aperta fino alla
@@ -26,7 +27,8 @@ restituisce i dati in più della scheda (SEC, FRED, CBOE, ...; il DTB3: `tassi_d
 (o l'ora) in cui sono pubblici nell'indice**: tutto quello che viene dal 1° gennaio 2025 si toglie appena letto. **La `vista` mostra solo quello che si sa alla chiusura
 del giorno** (`Vista`): le chiusure rettificate e le barre fino a quel giorno compreso, i dati in più fino alle 16 di New York di quel
 giorno (per le forme C ed E, tutto fino al 31 dicembre 2024: l'evento porta la sua ora, la coppia i suoi giorni); `vista.membri()` dà
-l'S&P 500 del giorno (o di un giorno prima). Il segnale non legge altre fonti.
+l'S&P 500 del giorno (o di un giorno prima), `vista.al(giorno)` la vista di un giorno prima (le forme C ed E decidono ogni evento con i
+dati del suo giorno). Il segnale non legge altre fonti.
 
 Il resto è quello della prova 70 (`p070.py`) e delle sorelle: il simulatore, i costi con il prestito, le tre varianti di costo, i titoli
 che spariscono chiusi dopo 5 giorni senza barra, la chiusura del 31 dicembre 2024, i contanti al tasso, l'esame da sola e quello della
@@ -209,7 +211,9 @@ AMBIGUITA: list[tuple[str, str]] = [   # (le forme a cui vale, il testo): nei ri
      "quelle azioni per la chiusura del titolo divise la chiusura dello SPY, per difetto (come la prova 58); zero azioni: l'evento si salta "
      "e si conta. Lo SPY di tutti gli eventi va in **un solo ordine al giorno** (la somma delle coperture degli eventi aperti meno lo SPY in "
      "mano, come la prova 58: un ordine per evento pagherebbe una commissione in più che nessun ordine vero chiede). Ogni copertura resta "
-     "quella dell'ingresso, senza ribilanciare. Verso −1 della scheda: il titolo venduto allo scoperto e lo SPY comprato."),
+     "quella dell'ingresso, senza ribilanciare. Verso −1 della scheda: il titolo venduto allo scoperto e lo SPY comprato. Una scheda che "
+     "decide il verso o N evento per evento li scrive nell'evento: lo SPY di eventi con versi diversi va nello stesso ordine del giorno "
+     "(la somma con il segno)."),
     ("CE", "* **I prezzi** (forme C ed E): quelli dei membri dell'S&P 500 dei giorni della decisione, dello SPY e dei simboli in più della "
      "scheda (`simboli`, per esempio le altre classi di azioni); per la forma C con `universo` None anche quelli dei titoli degli eventi."),
     ("C", "* **Il massimo di 40** (forma C) si conta sugli eventi aperti dopo le uscite della stessa apertura (chi esce lascia il posto); "
@@ -251,6 +255,8 @@ class Idea(NamedTuple):
 class Evento(NamedTuple):
     simbolo: str
     pubblicato: date | datetime                          # quando l'evento è pubblico: data e ora di New York (o con il fuso), o la data
+    verso: int | None = None                             # +1 o −1 per questo evento (la scheda lo decide evento per evento); None: il parametro
+    giorni: int | None = None                            # N per questo evento (giorni di borsa); None: il parametro della scheda
 
 
 class Coppia(NamedTuple):
@@ -414,6 +420,13 @@ class Vista:
 
     def simboli(self) -> list[str]:
         return list(self._d.chiusure.columns)
+
+    def al(self, giorno: date) -> Vista:
+        """La vista di un giorno uguale o prima (mai dopo): per le forme C ed E, che ricevono la vista fino al 31 dicembre 2024 e decidono
+        ogni evento con i soli dati del suo giorno."""
+        if giorno > self.giorno:
+            raise ValueError(f"la vista del {self.giorno} non vede il {giorno}")
+        return Vista(self._d, giorno)
 
     def membri(self, giorno: date | None = None) -> list[str]:
         """L'S&P 500 del giorno della vista (o di un giorno prima): mai di un giorno dopo."""
@@ -609,8 +622,12 @@ def programma_eventi(eventi: Iterable[Evento], calendario: Sequence[date], giorn
         if i == 0 or cal[i - 1] < DECISIONI_DAL:
             conti["decisione prima del 2016"] += 1
             continue
-        uscita = cal[i + giorni] if i + giorni < len(cal) else None
-        pronti.setdefault(cal[i - 1], []).append(Pronto(ev.simbolo, quando, e, uscita, SPY, verso))
+        n = giorni if ev.giorni is None else ev.giorni
+        v = verso if ev.verso is None else ev.verso
+        if v not in (1, -1) or not isinstance(n, int) or isinstance(n, bool) or n < 1:
+            raise ValueError(f"evento {ev}: il verso vuole +1 o −1 e N un intero da 1 in su")
+        uscita = cal[i + n] if i + n < len(cal) else None
+        pronti.setdefault(cal[i - 1], []).append(Pronto(ev.simbolo, quando, e, uscita, SPY, v))
     return pronti, conti
 
 
