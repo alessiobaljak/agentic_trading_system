@@ -1165,6 +1165,18 @@ def ambiguita_di(forma: str) -> list[str]:
     return [testo for forme, testo in AMBIGUITA if forma in forme]
 
 
+def ambiguita_idea(codice: str) -> list[str]:
+    """Le ambiguità della scheda di un'idea, scritte nel suo file `banco_lotto*.py` (funzione `ambiguita_di(codice)`), se caricato."""
+    import sys
+    from pathlib import Path
+    out: list[str] = []
+    for p in sorted(Path(__file__).resolve().parent.glob("banco_lotto*.py")):
+        m = sys.modules.get(f"stock.prove.{p.stem}")
+        if m is not None and hasattr(m, "ambiguita_di"):
+            out += list(m.ambiguita_di(codice))
+    return out
+
+
 def per_evento(x: np.ndarray) -> str:
     if len(x) == 0:
         return "nessun evento"
@@ -1304,7 +1316,7 @@ def risultati(codice: str, c: dict, e: dict, mi: dict, tutte: Mapping[str, pd.Se
     return [
         *intestazione(codice, c), "",
         f"Dal {gc.index.min()} al {gc.index.max()}. Nel conto dell'asticella: {len(tutte)} serie, tutte oltre i contanti.", "",
-        "**Le ambiguità chiuse così** (scelte nel programma comune prima della prima esecuzione):", "", *ambiguita_di(c["forma"]), "",
+        "**Le ambiguità chiuse così** (scelte nel programma comune prima della prima esecuzione):", "", *ambiguita_di(c["forma"]), *ambiguita_idea(codice), "",
         "## I dati", "", *righe_dei_dati(c), *righe_del_conto(c), "",
         "## L'esame da sola", "", *tabella(c, e), "", *confronti.righe(e["go"]["costi"], e["spy_o"]), "",
         "## Per entrare nella miscela", "",
@@ -1353,7 +1365,7 @@ def esegui(codice: str, finta: bool = False, segnali: Mapping[str, Idea] | None 
     c = calcola(codice, finta, segnali)
     if c["g"] is None:
         testo = [*intestazione(codice, c), "", "**Nessuna posizione in tutto il periodo: niente da esaminare** (da controllare i dati e il "
-                 "segnale).", "", "**Le ambiguità chiuse così**:", "", *ambiguita_di(c["forma"]), "", "## I dati", "", *righe_dei_dati(c)]
+                 "segnale).", "", "**Le ambiguità chiuse così**:", "", *ambiguita_di(c["forma"]), *ambiguita_idea(codice), "", "## I dati", "", *righe_dei_dati(c)]
         if not finta:
             CARTELLA.mkdir(exist_ok=True)
             file_risultati.write_text("\n".join(testo) + "\n")
@@ -1387,12 +1399,22 @@ def esegui(codice: str, finta: bool = False, segnali: Mapping[str, Idea] | None 
     return {"c": c, "e": e, "mi": mi, "cr": cr, "testo": testo}
 
 
+def carica_lotti() -> dict[str, Idea]:
+    """I segnali veri: i file `banco_lotto*.py` accanto a questo, che importati registrano le loro idee in `SEGNALI` del modulo
+    `stock.prove.banco` (con `python -m` questo file gira come `__main__`, un'altra copia: per questo si restituiscono quelli)."""
+    import importlib
+    from pathlib import Path
+    for p in sorted(Path(__file__).resolve().parent.glob("banco_lotto*.py")):
+        importlib.import_module(f"stock.prove.{p.stem}")
+    return importlib.import_module("stock.prove.banco").SEGNALI
+
+
 def main(argv: Sequence[str] | None = None) -> None:
     a = argparse.ArgumentParser(prog="python -m stock.prove.banco", description="Il banco di prova delle idee della coda (BANCO.md).")
     a.add_argument("--idea", required=True, help="il codice dell'idea registrata, per esempio I136")
     a.add_argument("--finta", action="store_true", help="prova locale con dati finti, senza rete: non scrive niente")
     x = a.parse_args(argv)
-    esegui(x.idea, finta=x.finta)
+    esegui(x.idea, finta=x.finta, segnali=carica_lotti())
 
 
 if __name__ == "__main__":
