@@ -99,6 +99,13 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
   demo di Binance non ha): prima decidere come trattare le monete mancanti.
 - Allocatore: la miscela sopra i 500 USDT e la regola della sostituzione (`allocazione/REGOLE.md`).
 
+## 7 dicembre 2026: tutte le strategie al 300%, in funzione
+- Riavvio approvato dal proprietario («Ok riavvia»), fatto alle 05:03 UTC (`ops/results/0815`): il bot gira con il commit 4ecc0e06, che
+  contiene il 300% (189fdf9b) e la copia dei filtri (a7a184c7); DRY_RUN vero, conto vero spento, nessun errore nuovo (`0816`, `0817`).
+- G1, G1 neutra e G11 passano al 300% alla mezzanotte dell'8 dicembre (paper e demo); F5 il 14 dicembre. L'allarme dei filtri si
+  spegne al ribilancio dell'8. Da controllare al giro delle 04:17 dell'8: pesi del paper G1 a somma 3,0, demo senza rifiuti per i limiti.
+- In corso: l'analisi dei giorni in perdita di G1 e F5 e le regole della prova 179 (richiesta del proprietario del 7 dicembre).
+
 ## Progetto in corso (4 dicembre 2026, approvato dal proprietario: «Sì, parti da queste»)
 1. **Accendere il conto vero con F5** (tutto il saldo dei future; 4 dicembre: C298, C299, C300 fatti e committati; 5 dicembre: il
    capitale minimo rifatto con C304-C307, C309 e C310 corretti, sesto giro del revisore su quella parte; aperti C311, C312 nel backlog
