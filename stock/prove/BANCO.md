@@ -36,6 +36,11 @@ come le prove dalla 54. Valgono le regole di `METODO.md`.
 * Ogni mese, alla chiusura dell'ultimo giorno di borsa, fra i fondi dell'elenco della scheda (fissato prima, fondi esistenti nel
   2016) si comprano i k con il segnale migliore (k nella scheda), a pesi uguali, per il 98% del conto; si tiene un mese.
 
+**E. Coppie (aggiunta il 7 dicembre 2026, prima di qualsiasi calcolo, per le idee I71 e I103).** Come la forma C, ma la copertura è
+l'altra azione della coppia (o l'altra classe della stessa azienda) invece dello SPY: si compra quella scesa troppo rispetto all'altra e
+si vende l'altra per lo stesso valore, con l'apertura, la chiusura, la taglia e il numero massimo di coppie aperte scritti nella
+scheda. Costi, prestito, contanti ed esame come le altre forme.
+
 ## I costi (come la prova 70)
 
 * `p011.costi_per` per ogni titolo e fondo: metà della mediana dello scarto misurato più 0,5 punti base dove c'è, altrimenti 5 punti base
