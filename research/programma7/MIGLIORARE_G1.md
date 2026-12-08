@@ -588,6 +588,12 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
   posizioni 5,7%, nessuna moneta oltre il 2%. Il 6 dicembre demo −0,93%, paper −1,36%. **Dal 9 novembre (29 giorni) demo +10,51%, paper
   +8,33%**. Equity: demo 1.099,80, G1 nel paper 11.337,05, F5 12.306,71 (ancora al 200%: il 300% entra con il riavvio). Voce 14: un «sì»
   (XMR −5,74%, piano contro i computer quantistici).
+* **8 dicembre 2026, 04:30 UTC, voce 8 (trentunesimo ribilancio a 1.000 USDT, il primo al 300%)** (`ops/results/0818`, `0819`): 51
+  ordini, 0 rifiutati, 48 a limite e 3 a mercato; 5 monete non disponibili sul demo (ELSA, EVAA, MMT, PIEVERSE, UAI); 3 variazioni sotto il
+  minimo (1,3% del conto); scarto delle posizioni 1,9%, nessuna moneta oltre il 2%. Esposizione lorda: paper 300,0%, demo 283,2% (la
+  differenza sono le 5 monete che il demo non ha). Il 7 dicembre demo −0,45%, paper −1,69%. **Dal 9 novembre (30 giorni) demo +9,08%, paper
+  +5,83%**. Equity: demo 1.085,57, G1 nel paper 11.074,46, F5 12.069,69 (al 300% dal 14 dicembre). Voce 14: un «sì» (HYPE, la richiesta
+  di Fidelity per fondi quotati con lo staking).
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,

@@ -69,8 +69,9 @@ delle perdite (179: no), la volatilità a bersaglio (173: no), il tetto per mone
   versamenti in proporzione, che fare se Binance rifiuta una chiusura) e, per il 300%, **l'accettazione per iscritto** di ciò che
   sfora le regole scritte: probabilità 0,67 contro 0,80, discesa −40% contro −32%, stop 3 volte contro 2 (`allocazione/reports/2026-12-07.md`,
   righe 6-12 e 21-22).
-* **La sessione** (`docs/backlog.md`, voce P36 dalla riga 874): il prelievo che sposta lo stop (Alto), il versato contato due volte,
-  il capitale minimo, i pesi fermi fino a 7 giorni e la settimana saltata, gli ordini rifiutati per margine (Medio); la prova della
+* **La sessione** (`docs/backlog.md`, voce P36 dalla riga 874; controllato l'8 dicembre dalla sessione principale: il prelievo che
+  spostava lo stop, C287, è già chiuso dal terzo giro della revisione): gli ordini rifiutati per margine (C324-C327, corretti l'8
+  dicembre, in revisione), il minimo che guarda il capitale della fase (C311) e le letture dei redditi (C312), Medi; la prova della
   chiusura «solo riduzione» sul demo; la revisione delle prove di F5 a 1.000 USDT e 300% (a 1.000 e 200% c'è già un PASS tecnico:
   `audits/reports/2026-11-27-F5_CONTO_VERO.md`, riga 33); una revisione del percorso degli ordini alla fine.
 * **I dati della ricerca** da ricostruire: senza, né il confronto settimanale né la revisione delle prove possono rifare i conti.
