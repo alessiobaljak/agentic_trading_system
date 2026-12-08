@@ -24,8 +24,9 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
 
 ## Stato delle leve (aggiornato a ogni giro delle 08:17)
 * **8 dicembre**: leva 1 in corso (correzioni C324-C326 approvate e salvate; revisione delle prove di F5 al 300% a 1.000 USDT lanciata;
-  aspetta dal proprietario i 20 minuti, l'accettazione scritta del 300% e la scelta sui 28 giorni). Leva 2 partita: prova 183 (regole
-  `research/programma7/CENTOTTANTATREESIMA.md`, in calcolo).
+  aspetta dal proprietario i 20 minuti, l'accettazione scritta del 300% e la scelta sui 28 giorni). Leva 2 **chiusa: no** (prova 183: il
+  guadagno viene da un solo episodio, agosto 2026; tolto quello lo stop di oggi fa meglio). Prossima leva: la 3 (interesse sui soldi
+  della garanzia).
 
 ## La tabella, in ordine di guadagno atteso
 

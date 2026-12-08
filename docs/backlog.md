@@ -998,6 +998,15 @@ scrivono con e senza le serie a incasso quasi fisso.
   solo le misure, non gli ordini); **C329** (due casi rari in cui la riprova sparisce senza allarme: all'ora la moneta non ha più filtri o
   prezzo, `demo_binance.py:2061`; sul conto vero con un blocco nell'ora restano solo `ordini_vietati` e `scaduti_senza_mercato`). Da
   chiudere prima dell'accensione insieme a C311 e C312.
+### P38. I dati della ricerca ricostruiti dopo il cambio di contenitore — trovata l'8 dicembre 2026
+* `research/data` (17 GB, fuori da git) è sparito con il cambio di contenitore dell'8 dicembre. Ricostruiti: candele giornaliere e funding
+  di tutti i perpetui, pannello (685 contratti), candele a 1 ora dai file mensili di 376 monete; il programma 5 riscarica i minuti dal
+  giugno 2025. **Mancano**: le barre a 1 ora fatte dai minuti del programma 6 (`research/data/p6`), le candele a 1 ora di 32 monete
+  entrate fra le 30 più scambiate (FTT, LOOM, RARE e quotazioni recenti: prova 182), i dati delle prove vecchie (OKX, descrizioni).
+  **Effetto misurato**: la prova 183 ricalcola F5 al 300% a +6337% contro +6298% della 174, con 433 monete-settimana senza candele su
+  15.173 (nella 174: 0) e 573 variazioni a limite senza candele (nella 174: 25); stessi stop, stessa sostanza. Da fare quando serve una
+  prova sulle ore: riscaricare le 32 monete e rifare le barre dai minuti; e mettere `research/data` al riparo (una copia fuori dal
+  contenitore, da decidere con il proprietario se costa).
 ### P37. Dall'audit del sistema del 26 novembre: le cose trovate e non fatte subito — trovata il 26-27 novembre 2026 (`audits/reports/2026-11-26-AUDIT_SISTEMA.md`)
 * **Per il proprietario (cambiano l'esame, decide lui)**: (a) la dispersione V dell'asticella toglie solo le prove perdenti (t sotto −3)
   e tiene le vincenti: ogni strategia buona trovata alza l'asticella di tutte; con la regola simmetrica la soglia delle prove nuove su 300

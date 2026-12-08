@@ -1,0 +1,36 @@
+{
+ "composto_oggi": 63.37491663240921,
+ "composto_174": 62.975320416342676,
+ "annuo_oggi": 1.0634193943041024,
+ "annuo_174": 1.0611859281249933,
+ "discesa_sett_oggi": -0.40463678281398874,
+ "discesa_sett_174": -0.4045683953852257,
+ "discesa_caso_peggiore_oggi": -0.7065384090224169,
+ "discesa_caso_peggiore_174": -0.6929985345369214,
+ "stop_oggi": [
+  "2021-02-08",
+  "2024-01-08",
+  "2026-08-03"
+ ],
+ "stop_174": [
+  "2021-02-08",
+  "2024-01-08",
+  "2026-08-03"
+ ],
+ "liq1_oggi": 0,
+ "liq1_174": 0,
+ "differenza_massima_settimana_per_settimana": 0.005834812960011093,
+ "senza_candele": 433,
+ "ordini_oggi": [
+  19051,
+  18146,
+  573
+ ],
+ "ordini_174": [
+  19051,
+  18676,
+  25
+ ],
+ "garanzia_max_oggi": 1.3495414619933734,
+ "garanzia_max_174": 1.3495414619933737
+}
