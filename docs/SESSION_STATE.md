@@ -3,6 +3,15 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## 8 dicembre 2026, 01:40 UTC: due cose nuove
+- **Il proprietario**: «stai reagendo sempre alla mia domanda [...] quello che mi fa incazzare è che non arrivano da te». Cambiato il giro
+  delle 08:17 (prompt della routine): ogni giorno la sessione prende da `docs/leve_di_profitto.md` la leva con il guadagno atteso più alto,
+  la fa partire e la scrive al proprietario in tre righe. La prima versione della lista la sta scrivendo un agente (bozza, da rivedere).
+- **I dati della ricerca sono spariti** con il cambio di contenitore (`research/data` assente, 17 GB fuori da git). Ricostruzione in corso
+  (`ricostruisci_dati.sh` nello scratchpad: candele giornaliere e funding di tutti i perpetui, giorni mancanti, pannello, candele a 1 ora
+  delle monete entrate fra le 100 più scambiate; stato in `ricostruzione/stato.txt`). Non ancora: i minuti del programma 5 e i dati delle
+  prove vecchie (OKX, descrizioni, ecc.). Prova 182 ferma finché i dati non ci sono; poi si richiama strategy-researcher.
+
 ## Ricerca (7 dicembre 2026, 15:20 UTC)
 - Prove 180 (prestito delle monete su OKX) e 181 (monete simili per il testo): chiuse, entrambe **no**; registro, mazzo e test aggiornati.
   Dall'8 dicembre (00:40 UTC) in calcolo la **prova 182** (idea del proprietario: la combinazione di indicatori migliore di ogni moneta scelta
