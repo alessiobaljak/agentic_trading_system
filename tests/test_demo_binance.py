@@ -1784,3 +1784,58 @@ def test_c320_apertura_rifiutata_per_margine_si_riprova_a_mercato_dopo_l_ora(tmp
     assert finto.posizioni["BUSDT"] == pytest.approx(-0.3 * 10000 / float(_Demo.PREZZI["BUSDT"]), rel=1e-3)
     assert finto.posizioni["CUSDT"] == 0.0
     assert "ordini" not in d.carica()
+
+
+def test_c324_c326_le_riprove_partono_per_ultime_e_non_contano_come_ordini_limite(tmp_path):
+    """C324 (8 dicembre 2026): dopo l'ora la riprova di un'apertura rifiutata per margine parte dopo i resti che riducono (prima
+    l'ordine alfabetico poteva mandarla prima delle riduzioni che liberano garanzia). C326: nel registro la riprova non conta come
+    ordine limite sul conto e non entra subito nei rifiuti dell'allarme (ci entra solo se è rifiutata di nuovo)."""
+    finto = _Demo(("AUSDT", "BUSDT", "CUSDT"))
+    finto.posizioni_vive = True
+    finto.posizioni["CUSDT"] = 1500.0                  # 30% del conto su C: scende al 10%, il resto va a mercato dopo l'ora
+    d, fb = _demo_semplice(tmp_path, finto, pesi={"AUSDT": 0.4, "BUSDT": -0.3, "CUSDT": 0.1})
+    finto.guasti[("POST", "/fapi/v1/order", "BUSDT")] = _Risposta({"code": -2019, "msg": "Margin is insufficient."}, 400)
+    t0 = 20750 * 86400.0 + 400
+    d.tick(t0)
+    st = d.carica()
+    reg = fb.get_rtdb("/demo_binance/ribilanciamenti/" + st["ordini"]["chiave"])
+    assert reg["ordini"] == 2 and reg["riprove_a_mercato_dopo_l_ora"] == 1
+    assert [x["simbolo"] for x in (st.get("rifiuti") or {}).get("ordini") or []] == []
+    d.tick(t0 + 3700)
+    assert [q["symbol"] for q in _mercato(finto)] == ["CUSDT", "BUSDT"]
+    assert finto.posizioni["CUSDT"] == pytest.approx(0.1 * 10000 / float(_Demo.PREZZI["CUSDT"]), rel=1e-3)
+    assert finto.posizioni["BUSDT"] == pytest.approx(-0.3 * 10000 / float(_Demo.PREZZI["BUSDT"]), rel=1e-3)
+
+
+def test_c325_rifiuto_per_margine_della_leva_non_si_riprova(tmp_path):
+    """C325 (8 dicembre 2026): un -2019 dalla chiamata della leva vuol dire leva non impostata: niente riprova a mercato."""
+    finto = _Demo(("AUSDT", "BUSDT"))
+    finto.posizioni_vive = True
+    d, fb = _demo_semplice(tmp_path, finto, pesi={"AUSDT": 0.4, "BUSDT": -0.3})
+    finto.guasti[("POST", "/fapi/v1/leverage", "BUSDT")] = _Risposta({"code": -2019, "msg": "Margin is insufficient."}, 400)
+    t0 = 20750 * 86400.0 + 400
+    d.tick(t0)
+    st = d.carica()
+    assert not [o for o in st["ordini"]["lista"] if o.get("rifiutato_per_margine")]
+    d.tick(t0 + 3700)
+    assert _mercato(finto, "BUSDT") == [] and finto.posizioni["BUSDT"] == 0.0
+
+
+def test_c327_riprova_rifiutata_di_nuovo_entra_nei_resti_e_nell_allarme(tmp_path):
+    """C327 (8 dicembre 2026): se anche la riprova a mercato dopo l'ora è rifiutata, entra nei resti rifiutati (con l'allarme dei
+    rifiuti) e non si riprova una terza volta."""
+    finto = _Demo(("AUSDT", "BUSDT"))
+    finto.posizioni_vive = True
+    d, fb = _demo_semplice(tmp_path, finto, pesi={"AUSDT": 0.4, "BUSDT": -0.3})
+    finto.guasti[("POST", "/fapi/v1/order", "BUSDT")] = _Risposta({"code": -2019, "msg": "Margin is insufficient."}, 400)
+    t0 = 20750 * 86400.0 + 400
+    d.tick(t0)
+    chiave = d.carica()["ordini"]["chiave"]
+    finto.guasti[("POST", "/fapi/v1/order", "BUSDT")] = _Risposta({"code": -2019, "msg": "Margin is insufficient."}, 400)
+    d.tick(t0 + 3700)
+    st = d.carica()
+    assert [x["simbolo"] for x in fb.get_rtdb(f"/demo_binance/ribilanciamenti/{chiave}/resti_rifiutati")] == ["BUSDT"]
+    assert [x["simbolo"] for x in st["rifiuti"]["resti"]] == ["BUSDT"]
+    assert finto.posizioni["BUSDT"] == 0.0 and "ordini" not in st
+    d.tick(t0 + 7400)
+    assert len([q for q in _post(finto) if q["symbol"] == "BUSDT"]) == 2

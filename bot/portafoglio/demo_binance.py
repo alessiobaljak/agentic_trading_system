@@ -1869,7 +1869,9 @@ class DemoG1:
                 # C320 (revisione del 7 dicembre 2026, il 300%): un'apertura rifiutata per margine insufficiente (-2019) non resta fuori
                 # fino alla decisione dopo (per F5 una settimana): entra nella lista senza ordine, così dopo l'ora, quando le riduzioni
                 # eseguite hanno liberato garanzia, il resto a mercato la riprova (obiettivo contro posizione vera, come per gli altri)
-                if codice == -2019 and not riduce:
+                # C325 (8 dicembre): solo se il rifiuto viene dall'ordine; un -2019 della chiamata della leva vuol dire leva non
+                # impostata, e la riprova a mercato partirebbe con la leva sbagliata
+                if codice == -2019 and not riduce and s in leve:
                     piazzati.append({"simbolo": s, "lato": lato, "quantita": q, "limite": limite, "riduce": False, "id": None,
                                      "rifiutato_per_margine": True, "controllato": True})
                     voce["riprovato_a_mercato_dopo_l_ora"] = True
@@ -1889,7 +1891,9 @@ class DemoG1:
                    "ordini": {"piazzati": now, "lista": piazzati, "chiave": chiave, "decisione": data}})
         voluti = {s for s, w in pesi.items() if w and (solo is None or s in solo)}
         tenuti = {s for s, q in posizioni.items() if q and (solo is None or s in solo)}
-        registro = {"ordini": len(piazzati), "equity": equity, "monete_mancanti_sul_demo": mancano,
+        riprove = sum(1 for o in piazzati if o.get("rifiutato_per_margine"))   # C326: le riprove non sono ordini limite sul conto
+        registro = {"ordini": len(piazzati) - riprove, "riprove_a_mercato_dopo_l_ora": riprove, "equity": equity,
+                    "monete_mancanti_sul_demo": mancano,
                     "entrate": len(voluti - tenuti), "uscite": len(tenuti - voluti),
                     "rifiutati": rifiutati, "annullati_prima": aperti, "piazzati": now,
                     "sotto_il_minimo": saltati,
@@ -1905,9 +1909,13 @@ class DemoG1:
             registro["non_disponibili_sul_demo"] = [{"simbolo": s, "motivo": non_disp.get(s), "peso": round(float(pesi.get(s) or 0.0), 4)}
                                                     for s in sorted(saltate)]
         self._scrivi(f"ribilanciamenti/{chiave}", registro)
-        self._rifiuti(st, now, data, [v for v in rifiutati if not v.get("gia_nota")], "ordini", da_capo=solo is None)
+        # C326: un'apertura che si riprova a mercato dopo l'ora non conta ancora come rifiuto per l'allarme; se la riprova è rifiutata
+        # di nuovo entra nei resti rifiutati, e l'allarme la conta lì
+        self._rifiuti(st, now, data, [v for v in rifiutati if not v.get("gia_nota") and not v.get("riprovato_a_mercato_dopo_l_ora")],
+                      "ordini", da_capo=solo is None)
         cosa = f"decisione {self.STRATEGIA} del {data}" if solo is None else "operazioni a eventi cambiate"
-        print(f"[{self.NOME}] {cosa}: {len(piazzati)} ordini limite sul conto, {len(rifiutati)} rifiutati"
+        print(f"[{self.NOME}] {cosa}: {len(piazzati) - riprove} ordini limite sul conto"
+              + (f", {riprove} da riprovare a mercato dopo l'ora" if riprove else "") + f", {len(rifiutati)} rifiutati"
               + (f", {len(saltate)} saltati perché non disponibili sul demo ({', '.join(sorted(saltate))})" if saltate else ""))
         return st
 
@@ -2044,7 +2052,9 @@ class DemoG1:
         obiettivi = st.get("obiettivi") or {}
         chiave = ordini.get("chiave") or time.strftime("%Y-%m-%d", time.gmtime(int(st["ultimo_giorno"]) * 86400))
         giro = int(float(ordini.get("piazzati", 0)))
-        for o in ordini["lista"]:
+        # C324 (8 dicembre): le riprove delle aperture rifiutate per margine partono per ultime, dopo i resti che riducono e liberano
+        # garanzia (prima l'ordine alfabetico poteva mandarle prima e farle rifiutare di nuovo); l'ordinamento è stabile
+        for o in sorted(ordini["lista"], key=lambda x: bool(x.get("rifiutato_per_margine"))):
             if o.get("mercato_fatto"):
                 continue
             s = o["simbolo"]

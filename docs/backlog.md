@@ -989,6 +989,15 @@ scrivono con e senza le serie a incasso quasi fisso.
   prima delle riduzioni che liberano garanzia e venire rifiutata di nuovo (correzione: mandare le riprove per ultime); Bassi C325 (se il
   -2019 viene dalla chiamata della leva la leva non è impostata: `and s in leve`), C326 (allarme e conteggi contano la riprova come
   rifiuto e come ordine limite), C327 (test mancanti: secondo rifiuto, conto vero, blocco nell'ora).
+* **8 dicembre, C324-C326 corretti e C327 in parte** (APPROVE, `reviews/reports/2026-12-08-c324-c327.md`): le riprove partono per
+  ultime, solo se la leva è impostata, e entrano nell'allarme solo se rifiutate di nuovo; il registro `ordini` conta solo gli ordini
+  limite (campo nuovo `riprove_a_mercato_dopo_l_ora`). Entrano con il prossimo riavvio (ok del proprietario). **Bassi aperti**: resto di
+  C326 (`ordini_in_attesa` e `ordini_in_corso` contano ancora le riprove: la dashboard mostra un ordine limite in più); resto di C327
+  (test della riprova sul conto vero e del blocco nell'ora); **C328** (chi legge `rifiutati` conta una riprova riuscita come moneta che il
+  demo non ha avuto: `state_snapshot.py:1021-1032`, `:745-750`, `:1514-1521`, dashboard `Dettagli.tsx:70` e `:97`, `SchedaStrategia.tsx:27-28`;
+  solo le misure, non gli ordini); **C329** (due casi rari in cui la riprova sparisce senza allarme: all'ora la moneta non ha più filtri o
+  prezzo, `demo_binance.py:2061`; sul conto vero con un blocco nell'ora restano solo `ordini_vietati` e `scaduti_senza_mercato`). Da
+  chiudere prima dell'accensione insieme a C311 e C312.
 ### P37. Dall'audit del sistema del 26 novembre: le cose trovate e non fatte subito — trovata il 26-27 novembre 2026 (`audits/reports/2026-11-26-AUDIT_SISTEMA.md`)
 * **Per il proprietario (cambiano l'esame, decide lui)**: (a) la dispersione V dell'asticella toglie solo le prove perdenti (t sotto −3)
   e tiene le vincenti: ogni strategia buona trovata alza l'asticella di tutte; con la regola simmetrica la soglia delle prove nuove su 300
