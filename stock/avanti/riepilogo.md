@@ -1,6 +1,6 @@
 # La misura in avanti — riepilogo
 
-Aggiornato il 2026-12-08 20:56 UTC da `python -m stock.avanti.avanti` (regole in `REGOLE.md`, operazioni in `diario.csv`). Il resoconto completo del lunedì (costo vero dell'ingresso, t sui giorni, confronto con lo SPY) è in `resoconto.md`.
+Aggiornato il 2026-12-08 20:57 UTC da `python -m stock.avanti.avanti` (regole in `REGOLE.md`, operazioni in `diario.csv`). Il resoconto completo del lunedì (costo vero dell'ingresso, t sui giorni, confronto con lo SPY) è in `resoconto.md`.
 
 * Giorni: 2; operazioni: 20 (saltate o non eseguite: 0).
 * In guadagno: 45%.
