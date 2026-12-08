@@ -1,0 +1,76 @@
+{
+ "F5": {
+  "settimane": [
+   "2026-10-26",
+   "2026-11-02",
+   "2026-11-09",
+   "2026-11-16",
+   "2026-11-23",
+   "2026-11-30"
+  ],
+  "netto_limite": [
+   0.006551,
+   0.026243,
+   0.044686,
+   3.5e-05,
+   0.088088,
+   0.069773
+  ],
+  "netto_mercato": [
+   0.005841,
+   0.025552,
+   0.044083,
+   2e-06,
+   0.087931,
+   0.074131
+  ],
+  "composto_limite": 0.25615312258089284,
+  "composto_mercato": 0.25858244093527416,
+  "ordini_[variazioni,limite,senza_candele]": [
+   19614,
+   18673,
+   604
+  ]
+ },
+ "A": {
+  "settimane": [
+   "2026-10-26",
+   "2026-11-02",
+   "2026-11-09",
+   "2026-11-16",
+   "2026-11-23",
+   "2026-11-30"
+  ],
+  "netto_limite": [
+   0.009828,
+   0.039365,
+   0.067029,
+   3.3e-05,
+   0.132136,
+   0.10501
+  ],
+  "netto_mercato": [
+   0.008766,
+   0.038328,
+   0.066122,
+   -7e-06,
+   0.131897,
+   0.111167
+  ],
+  "composto_limite": 0.40110438009553295,
+  "composto_mercato": 0.40447722090399973,
+  "ordini_[variazioni,limite,senza_candele]": [
+   19614,
+   18669,
+   604
+  ]
+ },
+ "paper_json_F5_settimane": {
+  "2026-10-26": 0.005841,
+  "2026-11-02": 0.025552,
+  "2026-11-09": 0.044083,
+  "2026-11-16": 2e-06,
+  "2026-11-23": 0.087931
+ },
+ "nota": "prima settimana con la deriva delle settimane prima (come paper.json); il bot e' partito vuoto il 26 ottobre; paper del bot: 10.000 il 26 ottobre, 12.334,43 dopo il ribilancio del 7 dicembre (ops/results/0819-8dic-log-ribilancio-trecento.md:74), 12.069,69 l'8 dicembre 03:28 (0818)"
+}

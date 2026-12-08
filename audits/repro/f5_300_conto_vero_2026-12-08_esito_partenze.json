@@ -1,0 +1,20 @@
+{
+ "F5": {
+  "partenze": 257,
+  "quota_con_almeno_uno_stop_in_52_settimane": 0.0,
+  "quota_in_perdita_dopo_52": 0.023346303501945526,
+  "mediana_finale": 1.4683681061427796,
+  "peggiore_finale": 0.9358645433868331,
+  "partenza_peggiore": "2023-06-12",
+  "minimo_del_conto_peggiore_(chiusure_orarie)": 0.7243830322739261
+ },
+ "A": {
+  "partenze": 257,
+  "quota_con_almeno_uno_stop_in_52_settimane": 0.2723735408560311,
+  "quota_in_perdita_dopo_52": 0.027237354085603113,
+  "mediana_finale": 1.682746204495543,
+  "peggiore_finale": 0.8478297765223386,
+  "partenza_peggiore": "2023-06-12",
+  "minimo_del_conto_peggiore_(chiusure_orarie)": 0.5843728464843686
+ }
+}

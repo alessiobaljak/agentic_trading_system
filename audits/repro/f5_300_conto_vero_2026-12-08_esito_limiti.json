@@ -1,0 +1,154 @@
+{
+ "SOMMA_PESI_MASSIMA": 3.0,
+ "PESO_MASSIMO_MONETA": 0.9,
+ "LEVA": 5,
+ "STOP_CONTO": 0.35,
+ "PAVIMENTO_RIPARTI": 0.65,
+ "CAPITALE_MINIMO": 500.0,
+ "A_decisioni_rifiutate_dal_conto_vero": {
+  "n": 0,
+  "elenco": [],
+  "somma_max": 3.0000000000000018,
+  "somma_min": 2.999999999999998,
+  "peso_moneta_max": 0.6560068532939488
+ },
+ "B_decisioni_rifiutate_dal_conto_vero": {
+  "n": 309,
+  "elenco": [
+   [
+    "2021-01-04",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-01-11",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-01-18",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-01-25",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-02-01",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-02-08",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-02-15",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-02-22",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-03-01",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-03-08",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-03-15",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-03-22",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-03-29",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-04-05",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-04-12",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-04-19",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-04-26",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-05-03",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-05-10",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ],
+   [
+    "2021-05-17",
+    "somma dei pesi 400.0%, oltre il 300%"
+   ]
+  ],
+  "somma_max": 4.000000000000003,
+  "somma_min": 3.999999999999998,
+  "peso_moneta_max": 0.8746758043919317
+ },
+ "A_garanzia": {
+  "a_fine_settimana_mediana": 0.5994645494653216,
+  "a_fine_settimana_p95": 0.7041626607121326,
+  "a_fine_settimana_max": 1.1905379229852804,
+  "massimo_in_settimana_mediana": 0.6421093045615569,
+  "massimo_in_settimana_max": 1.4361179731533162,
+  "ore_sopra_100_senza_stop": 53,
+  "margine_disponibile_lunedi_mediana": 0.4004323194036244,
+  "margine_disponibile_lunedi_min": -0.19053792298528038,
+  "margine_delle_aperture_mediana": 0.1963190357342599,
+  "margine_delle_aperture_max": 0.47304689009583534,
+  "lunedi_con_aperture_oltre_il_disponibile_se_mandate_prima_delle_riduzioni": {
+   "n": 3,
+   "elenco": [
+    [
+     "2021-02-15",
+     -0.191,
+     0.225
+    ],
+    [
+     "2024-03-04",
+     0.04,
+     0.097
+    ],
+    [
+     "2025-05-12",
+     0.132,
+     0.163
+    ]
+   ]
+  },
+  "nota": "margine iniziale = valore / leva 5, in frazione del conto; ordini mandati in ordine alfabetico, tutti insieme (demo_binance.ribilancia)"
+ },
+ "A_liquidazione_caso_peggiore_senza_stop_capitale_del_lunedi": {
+  "0.010": {
+   "settimane": 0,
+   "elenco": []
+  },
+  "0.025": {
+   "settimane": 0,
+   "elenco": []
+  },
+  "0.050": {
+   "settimane": 0,
+   "elenco": []
+  },
+  "0.100": {
+   "settimane": 0,
+   "elenco": []
+  }
+ }
+}

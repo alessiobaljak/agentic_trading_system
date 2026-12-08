@@ -1,0 +1,364 @@
+{
+ "F5": {
+  "stop_con_le_chiusure_orarie_(174)": [],
+  "stop_sul_caso_peggiore": [
+   {
+    "lunedi": "2021-05-17",
+    "ora": 60,
+    "conto_dopo": 1.567810821606302
+   },
+   {
+    "lunedi": "2024-01-01",
+    "ora": 60,
+    "conto_dopo": 3.109356126138998
+   },
+   {
+    "lunedi": "2025-10-06",
+    "ora": 117,
+    "conto_dopo": 4.235105336866898
+   }
+  ],
+  "n_caso_peggiore": 3,
+  "composto_caso_peggiore": 7.253182364372016,
+  "composto_chiusure": 28.19488737330592,
+  "settimane_dove_solo_il_caso_peggiore_scatta": [
+   {
+    "lunedi": "2021-05-17",
+    "ora": 60,
+    "minimo_caso_peggiore_su_massimo": 0.6361996840925841
+   },
+   {
+    "lunedi": "2024-01-01",
+    "ora": 60,
+    "minimo_caso_peggiore_su_massimo": 0.6406553887552828
+   },
+   {
+    "lunedi": "2025-10-06",
+    "ora": 117,
+    "minimo_caso_peggiore_su_massimo": 0.51368633316672
+   }
+  ],
+  "n_candidate": 3
+ },
+ "A": {
+  "stop_con_le_chiusure_orarie_(174)": [
+   [
+    "2021-02-08",
+    123
+   ],
+   [
+    "2024-01-08",
+    110
+   ],
+   [
+    "2026-08-03",
+    78
+   ]
+  ],
+  "stop_sul_caso_peggiore": [
+   {
+    "lunedi": "2021-02-08",
+    "ora": 121,
+    "conto_dopo": 1.056211459934809
+   },
+   {
+    "lunedi": "2021-04-12",
+    "ora": 147,
+    "conto_dopo": 1.3401790144030326
+   },
+   {
+    "lunedi": "2021-05-17",
+    "ora": 60,
+    "conto_dopo": 0.8687886101539408
+   },
+   {
+    "lunedi": "2022-05-09",
+    "ora": 60,
+    "conto_dopo": 1.252967043954622
+   },
+   {
+    "lunedi": "2023-12-25",
+    "ora": 41,
+    "conto_dopo": 1.9254029224834877
+   },
+   {
+    "lunedi": "2024-03-04",
+    "ora": 43,
+    "conto_dopo": 1.3603665636537972
+   },
+   {
+    "lunedi": "2025-10-06",
+    "ora": 117,
+    "conto_dopo": 1.6644550266027787
+   },
+   {
+    "lunedi": "2026-08-03",
+    "ora": 77,
+    "conto_dopo": 1.5612670185557804
+   },
+   {
+    "lunedi": "2026-08-17",
+    "ora": 125,
+    "conto_dopo": 1.0165375002249644
+   }
+  ],
+  "n_caso_peggiore": 9,
+  "composto_caso_peggiore": 1.2706850882372742,
+  "composto_chiusure": 100.11850431734283,
+  "settimane_dove_solo_il_caso_peggiore_scatta": [
+   {
+    "lunedi": "2021-04-12",
+    "ora": 147,
+    "minimo_caso_peggiore_su_massimo": 0.6447822951467882
+   },
+   {
+    "lunedi": "2021-05-17",
+    "ora": 60,
+    "minimo_caso_peggiore_su_massimo": 0.4666176890038697
+   },
+   {
+    "lunedi": "2022-05-09",
+    "ora": 60,
+    "minimo_caso_peggiore_su_massimo": 0.6400768907151659
+   },
+   {
+    "lunedi": "2023-12-25",
+    "ora": 41,
+    "minimo_caso_peggiore_su_massimo": 0.6108965330708088
+   },
+   {
+    "lunedi": "2024-03-04",
+    "ora": 43,
+    "minimo_caso_peggiore_su_massimo": 0.5806220724567771
+   },
+   {
+    "lunedi": "2025-10-06",
+    "ora": 117,
+    "minimo_caso_peggiore_su_massimo": 0.2818387739381223
+   },
+   {
+    "lunedi": "2026-08-17",
+    "ora": 125,
+    "minimo_caso_peggiore_su_massimo": 0.6266036036608793
+   }
+  ],
+  "n_candidate": 7
+ },
+ "B": {
+  "stop_con_le_chiusure_orarie_(174)": [
+   [
+    "2021-01-04",
+    72
+   ],
+   [
+    "2021-02-08",
+    117
+   ],
+   [
+    "2023-12-18",
+    118
+   ],
+   [
+    "2024-03-18",
+    1
+   ],
+   [
+    "2026-08-03",
+    66
+   ]
+  ],
+  "stop_sul_caso_peggiore": [
+   {
+    "lunedi": "2021-01-04",
+    "ora": 60,
+    "conto_dopo": 0.5960301265767847
+   },
+   {
+    "lunedi": "2021-01-25",
+    "ora": 136,
+    "conto_dopo": 0.5435332387430176
+   },
+   {
+    "lunedi": "2021-02-08",
+    "ora": 88,
+    "conto_dopo": 0.4234158248920098
+   },
+   {
+    "lunedi": "2021-02-22",
+    "ora": 14,
+    "conto_dopo": 0.283147475464068
+   },
+   {
+    "lunedi": "2021-04-12",
+    "ora": 147,
+    "conto_dopo": 0.3091168228578034
+   },
+   {
+    "lunedi": "2021-05-17",
+    "ora": 59,
+    "conto_dopo": 0.29512507122020126
+   },
+   {
+    "lunedi": "2021-09-06",
+    "ora": 38,
+    "conto_dopo": 0.2687279904091638
+   },
+   {
+    "lunedi": "2021-11-29",
+    "ora": 125,
+    "conto_dopo": 0.2418802394772922
+   },
+   {
+    "lunedi": "2022-05-09",
+    "ora": 60,
+    "conto_dopo": 0.17597527340021588
+   },
+   {
+    "lunedi": "2022-11-07",
+    "ora": 43,
+    "conto_dopo": 0.14815581353862114
+   },
+   {
+    "lunedi": "2023-12-11",
+    "ora": 2,
+    "conto_dopo": 0.25758285220910304
+   },
+   {
+    "lunedi": "2023-12-25",
+    "ora": 164,
+    "conto_dopo": 0.17137031156487767
+   },
+   {
+    "lunedi": "2024-02-26",
+    "ora": 65,
+    "conto_dopo": 0.14891594955690834
+   },
+   {
+    "lunedi": "2024-03-04",
+    "ora": 43,
+    "conto_dopo": 0.10070437546869737
+   },
+   {
+    "lunedi": "2024-06-03",
+    "ora": 114,
+    "conto_dopo": 0.0743429918682886
+   },
+   {
+    "lunedi": "2025-05-05",
+    "ora": 144,
+    "conto_dopo": 0.2580818101381919
+   },
+   {
+    "lunedi": "2025-10-06",
+    "ora": 117,
+    "conto_dopo": 0.028351623272456314
+   },
+   {
+    "lunedi": "2026-06-01",
+    "ora": 166,
+    "conto_dopo": 0.03162469993537181
+   },
+   {
+    "lunedi": "2026-08-03",
+    "ora": 76,
+    "conto_dopo": 0.019741812048926003
+   },
+   {
+    "lunedi": "2026-08-17",
+    "ora": 125,
+    "conto_dopo": 0.010774739105520055
+   }
+  ],
+  "n_caso_peggiore": 20,
+  "composto_caso_peggiore": -0.9690103327590985,
+  "composto_chiusure": 264.55116203150556,
+  "settimane_dove_solo_il_caso_peggiore_scatta": [
+   {
+    "lunedi": "2021-01-25",
+    "ora": 136,
+    "minimo_caso_peggiore_su_massimo": 0.6461708556101675
+   },
+   {
+    "lunedi": "2021-02-22",
+    "ora": 14,
+    "minimo_caso_peggiore_su_massimo": 0.580606599041013
+   },
+   {
+    "lunedi": "2021-04-12",
+    "ora": 147,
+    "minimo_caso_peggiore_su_massimo": 0.5533219375610361
+   },
+   {
+    "lunedi": "2021-05-17",
+    "ora": 59,
+    "minimo_caso_peggiore_su_massimo": 0.3041086730768842
+   },
+   {
+    "lunedi": "2021-09-06",
+    "ora": 38,
+    "minimo_caso_peggiore_su_massimo": 0.5871833134389273
+   },
+   {
+    "lunedi": "2021-11-29",
+    "ora": 125,
+    "minimo_caso_peggiore_su_massimo": 0.5787837096048913
+   },
+   {
+    "lunedi": "2022-05-09",
+    "ora": 60,
+    "minimo_caso_peggiore_su_massimo": 0.5223962433932707
+   },
+   {
+    "lunedi": "2022-11-07",
+    "ora": 43,
+    "minimo_caso_peggiore_su_massimo": 0.6446317583716192
+   },
+   {
+    "lunedi": "2023-12-11",
+    "ora": 2,
+    "minimo_caso_peggiore_su_massimo": 0.6190939863381829
+   },
+   {
+    "lunedi": "2023-12-25",
+    "ora": 164,
+    "minimo_caso_peggiore_su_massimo": 0.6278790324664436
+   },
+   {
+    "lunedi": "2024-02-26",
+    "ora": 65,
+    "minimo_caso_peggiore_su_massimo": 0.5876924177995159
+   },
+   {
+    "lunedi": "2024-03-04",
+    "ora": 43,
+    "minimo_caso_peggiore_su_massimo": 0.6288486660679632
+   },
+   {
+    "lunedi": "2024-06-03",
+    "ora": 114,
+    "minimo_caso_peggiore_su_massimo": 0.6479014751594526
+   },
+   {
+    "lunedi": "2025-05-05",
+    "ora": 144,
+    "minimo_caso_peggiore_su_massimo": 0.6331537912701968
+   },
+   {
+    "lunedi": "2025-10-06",
+    "ora": 117,
+    "minimo_caso_peggiore_su_massimo": 0.05707006764431146
+   },
+   {
+    "lunedi": "2026-06-01",
+    "ora": 166,
+    "minimo_caso_peggiore_su_massimo": 0.6321620273700699
+   },
+   {
+    "lunedi": "2026-08-17",
+    "ora": 125,
+    "minimo_caso_peggiore_su_massimo": 0.5173251699933555
+   }
+  ],
+  "n_candidate": 17
+ }
+}

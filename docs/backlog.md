@@ -998,6 +998,18 @@ scrivono con e senza le serie a incasso quasi fisso.
   solo le misure, non gli ordini); **C329** (due casi rari in cui la riprova sparisce senza allarme: all'ora la moneta non ha più filtri o
   prezzo, `demo_binance.py:2061`; sul conto vero con un blocco nell'ora restano solo `ordini_vietati` e `scaduti_senza_mercato`). Da
   chiudere prima dell'accensione insieme a C311 e C312.
+* **8 dicembre, revisione di F5 al 300% per il conto vero** (`audits/reports/2026-12-08-F5_300_CONTO_VERO.md`): PASS tecnico dei
+  numeri, nessun Bloccante. **Alti, tutti decisioni o informazioni per il proprietario**: (1) il 300% non passa le regole scritte prima
+  (0,68 contro 0,80, 3 stop contro 2); (2) il risultato dipende dalla ripartenza dopo lo stop: dal 2021 +6.337% ripartendo dopo 3 giorni,
+  +3.849% dopo 28, +3,8% mai; il 27% delle partenze di un anno al 300% tocca lo stop (al 200%: 0%); se lo stop scatta prima che il conto
+  salga, il «riparti» è rifiutato finché non si apre una fase nuova (circa 650 su 1.000); (3) i limiti contati «al tocco»: da 1.000
+  USDT dal 2021 103.931 al tocco, 86.674 tutto a mercato, 72.488 solo oltre lo 0,05% (misurare la quota vera a limite sul demo al 300%);
+  (4) concentrazione: una moneta fino al 65,6% del conto il lunedì (72,7% in settimana), un +55% di quella sola porta allo stop. Medi:
+  margine delle aperture del lunedì che non basta in 3 lunedì su 308; stop sul filo (con la leva ±10-20% diventano 0-5); entrata alle
+  00:00 contro le 00:05-00:25 del bot (circa −0,05 di Sharpe); nessun dato in avanti al 300% prima del 14 dicembre. Per
+  live-path-reviewer: ordini del lunedì in ordine alfabetico (`demo_binance.py:1815`), pavimento e «riparti» (`demo_binance.py:295-309`),
+  lunedì saltato dopo un blocco (`conto_vero.py:1172`, `:1182`), commento «200%» in `conto_vero.py:145`.
+
 ### P38. I dati della ricerca ricostruiti dopo il cambio di contenitore — trovata l'8 dicembre 2026
 * `research/data` (17 GB, fuori da git) è sparito con il cambio di contenitore dell'8 dicembre. Ricostruiti: candele giornaliere e funding
   di tutti i perpetui, pannello (685 contratti), candele a 1 ora dai file mensili di 376 monete; il programma 5 riscarica i minuti dal

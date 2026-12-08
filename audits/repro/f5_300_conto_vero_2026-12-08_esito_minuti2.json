@@ -1,0 +1,210 @@
+{
+ "A": {
+  "stop": [
+   {
+    "quando": "2021-02-13 03:00",
+    "tipo": "minuto",
+    "prima": 1.4303709952397325,
+    "dopo": 1.066840415792151
+   },
+   {
+    "quando": "2023-12-31 20:25",
+    "tipo": "minuto",
+    "prima": 12.474640741654802,
+    "dopo": 11.40748022204974
+   },
+   {
+    "quando": "2026-08-06 05:29",
+    "tipo": "minuto",
+    "prima": 57.09292328898346,
+    "dopo": 45.7811447993106
+   }
+  ],
+  "n_stop": 3,
+  "composto_309": 99.52690356663518,
+  "da_1000_309": 100526.90356663518,
+  "numeri_309": {
+   "settimane": 309,
+   "sharpe": 1.9579678617292118,
+   "composto": 99.52690356663518,
+   "annuo_composto": 1.1782653226012827,
+   "discesa_max_fine_settimana": -0.42321938536626535,
+   "peggiore": -0.25415125212788126,
+   "t": 4.772908699503534
+  },
+  "numeri_300": {
+   "settimane": 300,
+   "sharpe": 1.8309422419033727,
+   "composto": 62.998286763686515,
+   "annuo_composto": 1.0613146057902005,
+   "discesa_max_fine_settimana": -0.42321938536626535,
+   "peggiore": -0.25415125212788126,
+   "t": 4.397781013796015
+  },
+  "per_anno": {
+   "2021": 4.2988,
+   "2022": 0.572,
+   "2023": 0.3695,
+   "2024": 1.5813,
+   "2025": 1.023,
+   "2026": 0.6876
+  },
+  "settimane_controllate_al_minuto": [
+   {
+    "lunedi": "2021-02-08",
+    "minimo_su_livello": 0.9146567099463305,
+    "stop": true
+   },
+   {
+    "lunedi": "2021-04-12",
+    "minimo_su_livello": 1.430451843792209,
+    "stop": false
+   },
+   {
+    "lunedi": "2021-05-17",
+    "minimo_su_livello": 1.3380236437887487,
+    "stop": false
+   },
+   {
+    "lunedi": "2022-05-09",
+    "minimo_su_livello": 1.3738056615944407,
+    "stop": false
+   },
+   {
+    "lunedi": "2023-12-25",
+    "minimo_su_livello": 0.9854568573679688,
+    "stop": true
+   },
+   {
+    "lunedi": "2024-03-04",
+    "minimo_su_livello": 1.1668861917353726,
+    "stop": false
+   },
+   {
+    "lunedi": "2024-04-01",
+    "minimo_su_livello": 1.0780463160335891,
+    "stop": false
+   },
+   {
+    "lunedi": "2024-04-08",
+    "minimo_su_livello": 1.1153373912202784,
+    "stop": false
+   },
+   {
+    "lunedi": "2024-06-03",
+    "minimo_su_livello": 1.1114209260034442,
+    "stop": false
+   },
+   {
+    "lunedi": "2025-10-06",
+    "minimo_su_livello": 1.4018386699306953,
+    "stop": false
+   },
+   {
+    "lunedi": "2026-08-03",
+    "minimo_su_livello": 0.918975198711386,
+    "stop": true
+   },
+   {
+    "lunedi": "2026-08-17",
+    "minimo_su_livello": 1.2798174828645155,
+    "stop": false
+   }
+  ],
+  "confronto_174_(chiusure_orarie)": {
+   "composto_309": 100.11850431734283,
+   "stop": [
+    [
+     "2021-02-08",
+     123
+    ],
+    [
+     "2024-01-08",
+     110
+    ],
+    [
+     "2026-08-03",
+     78
+    ]
+   ]
+  },
+  "esame_300_con_lo_stop_al_minuto": {
+   "probabilita": 0.6763304210048364,
+   "t": 3.689051596712478,
+   "settimane_efficaci": 211,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 0.7036590198060062,
+   "ritardi": 4,
+   "t_semplice": 4.397781013796014,
+   "v": "simmetrica, senza le serie bocciate dal revisore",
+   "per_anno": {
+    "2021": 4.29881936392855,
+    "2022": 0.5720350861968388,
+    "2023": 0.3694569201626161,
+    "2024": 1.5812710407483612,
+    "2025": 1.0229548795223757,
+    "2026": 0.0743822340208462
+   },
+   "ogni_anno_positivo": true,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.68 sotto 0,80"
+  }
+ },
+ "F5": {
+  "stop": [],
+  "n_stop": 0,
+  "composto_309": 28.19488737330592,
+  "da_1000_309": 29194.887373305923,
+  "numeri_309": {
+   "settimane": 309,
+   "sharpe": 2.101875244243647,
+   "composto": 28.19488737330592,
+   "annuo_composto": 0.767810258138728,
+   "discesa_max_fine_settimana": -0.26659311002404407,
+   "peggiore": -0.14684333116521361,
+   "t": 5.123709553466132
+  },
+  "numeri_300": {
+   "settimane": 300,
+   "sharpe": 1.9744250853553627,
+   "composto": 20.51873783481547,
+   "annuo_composto": 0.7053554797736521,
+   "discesa_max_fine_settimana": -0.26659311002404407,
+   "peggiore": -0.14684333116521361,
+   "t": 4.742415656166087
+  },
+  "per_anno": {
+   "2021": 2.1663,
+   "2022": 0.3653,
+   "2023": 0.3346,
+   "2024": 0.8916,
+   "2025": 0.6214,
+   "2026": 0.6499
+  },
+  "settimane_controllate_al_minuto": [
+   {
+    "lunedi": "2021-05-17",
+    "minimo_su_livello": 1.4009501812256275,
+    "stop": false
+   },
+   {
+    "lunedi": "2024-01-01",
+    "minimo_su_livello": 1.209894150388434,
+    "stop": false
+   },
+   {
+    "lunedi": "2024-03-04",
+    "minimo_su_livello": 1.175899061349625,
+    "stop": false
+   },
+   {
+    "lunedi": "2025-10-06",
+    "minimo_su_livello": 1.4431889548594727,
+    "stop": false
+   }
+  ],
+  "confronto_174_(chiusure_orarie)": {
+   "composto_309": 28.19488737330592,
+   "stop": []
+  }
+ }
+}

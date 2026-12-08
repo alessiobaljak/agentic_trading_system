@@ -1,0 +1,325 @@
+{
+ "candidate": [
+  {
+   "lunedi": "2021-02-08",
+   "ore_candidate": [
+    121,
+    122,
+    123
+   ],
+   "stop_sulle_chiusure_orarie_a_ora": 123,
+   "monete": 19,
+   "fonti": {
+    "markPriceKlines": 0,
+    "klines": 19,
+    "nessuna": 0
+   },
+   "peso_senza_minuti": 0.0,
+   "minimo_al_minuto_su_livello": 0.9285770554462749,
+   "minuto_del_minimo": "2021-02-13 05:13",
+   "stop_al_minuto": true,
+   "primo_minuto_sotto": "2021-02-13 03:00",
+   "valore_al_primo_minuto_sotto_su_inizio_settimana": 0.7321072202272607,
+   "stop_con_il_peggiore_del_minuto": true,
+   "minimo_peggiore_del_minuto_su_livello": 0.9184650407655195
+  },
+  {
+   "lunedi": "2021-04-12",
+   "ore_candidate": [
+    147
+   ],
+   "stop_sulle_chiusure_orarie_a_ora": null,
+   "monete": 31,
+   "fonti": {
+    "markPriceKlines": 31,
+    "klines": 0,
+    "nessuna": 0
+   },
+   "peso_senza_minuti": 0.0,
+   "minimo_al_minuto_su_livello": 1.430451843792209,
+   "minuto_del_minimo": "2021-04-16 13:06",
+   "stop_al_minuto": false,
+   "primo_minuto_sotto": null,
+   "valore_al_primo_minuto_sotto_su_inizio_settimana": null,
+   "stop_con_il_peggiore_del_minuto": false,
+   "minimo_peggiore_del_minuto_su_livello": 1.4216096673120064
+  },
+  {
+   "lunedi": "2021-05-17",
+   "ore_candidate": [
+    60,
+    61
+   ],
+   "stop_sulle_chiusure_orarie_a_ora": null,
+   "monete": 35,
+   "fonti": {
+    "markPriceKlines": 30,
+    "klines": 5,
+    "nessuna": 0
+   },
+   "peso_senza_minuti": 0.0,
+   "minimo_al_minuto_su_livello": 1.3380236437887485,
+   "minuto_del_minimo": "2021-05-19 13:56",
+   "stop_al_minuto": false,
+   "primo_minuto_sotto": null,
+   "valore_al_primo_minuto_sotto_su_inizio_settimana": null,
+   "stop_con_il_peggiore_del_minuto": false,
+   "minimo_peggiore_del_minuto_su_livello": 1.2382570154056787
+  },
+  {
+   "lunedi": "2022-05-09",
+   "ore_candidate": [
+    60
+   ],
+   "stop_sulle_chiusure_orarie_a_ora": null,
+   "monete": 49,
+   "fonti": {
+    "markPriceKlines": 49,
+    "klines": 0,
+    "nessuna": 0
+   },
+   "peso_senza_minuti": 0.0,
+   "minimo_al_minuto_su_livello": 1.373805661594441,
+   "minuto_del_minimo": "2022-05-11 10:42",
+   "stop_al_minuto": false,
+   "primo_minuto_sotto": null,
+   "valore_al_primo_minuto_sotto_su_inizio_settimana": null,
+   "stop_con_il_peggiore_del_minuto": false,
+   "minimo_peggiore_del_minuto_su_livello": 1.3156040286562265
+  },
+  {
+   "lunedi": "2023-12-25",
+   "ore_candidate": [
+    41,
+    164,
+    165,
+    166
+   ],
+   "stop_sulle_chiusure_orarie_a_ora": null,
+   "monete": 56,
+   "fonti": {
+    "markPriceKlines": 56,
+    "klines": 0,
+    "nessuna": 0
+   },
+   "peso_senza_minuti": 0.0,
+   "minimo_al_minuto_su_livello": 0.9854568573679691,
+   "minuto_del_minimo": "2023-12-31 20:26",
+   "stop_al_minuto": true,
+   "primo_minuto_sotto": "2023-12-31 20:25",
+   "valore_al_primo_minuto_sotto_su_inizio_settimana": 0.9183466683025411,
+   "stop_con_il_peggiore_del_minuto": true,
+   "minimo_peggiore_del_minuto_su_livello": 0.9795829605346819
+  },
+  {
+   "lunedi": "2024-01-01",
+   "ore_candidate": [
+    60,
+    97,
+    146,
+    152,
+    153,
+    157,
+    158,
+    159,
+    160,
+    161
+   ],
+   "stop_sulle_chiusure_orarie_a_ora": null,
+   "monete": 55,
+   "fonti": {
+    "markPriceKlines": 55,
+    "klines": 0,
+    "nessuna": 0
+   },
+   "peso_senza_minuti": 0.0,
+   "minimo_al_minuto_su_livello": 1.0137050500608438,
+   "minuto_del_minimo": "2024-01-07 19:10",
+   "stop_al_minuto": false,
+   "primo_minuto_sotto": null,
+   "valore_al_primo_minuto_sotto_su_inizio_settimana": null,
+   "stop_con_il_peggiore_del_minuto": false,
+   "minimo_peggiore_del_minuto_su_livello": 1.0106941402396603
+  },
+  {
+   "lunedi": "2024-01-08",
+   "ore_candidate": [
+    19,
+    20,
+    24,
+    25,
+    28,
+    29,
+    30,
+    32,
+    36,
+    45
+   ],
+   "stop_sulle_chiusure_orarie_a_ora": 110,
+   "monete": 57,
+   "fonti": {
+    "markPriceKlines": 57,
+    "klines": 0,
+    "nessuna": 0
+   },
+   "peso_senza_minuti": 0.0,
+   "minimo_al_minuto_su_livello": 0.9884975349239966,
+   "minuto_del_minimo": "2024-01-10 21:13",
+   "stop_al_minuto": true,
+   "primo_minuto_sotto": "2024-01-10 21:08",
+   "valore_al_primo_minuto_sotto_su_inizio_settimana": 0.9437901445566591,
+   "stop_con_il_peggiore_del_minuto": true,
+   "minimo_peggiore_del_minuto_su_livello": 0.9821720608248359
+  },
+  {
+   "lunedi": "2024-03-04",
+   "ore_candidate": [
+    43
+   ],
+   "stop_sulle_chiusure_orarie_a_ora": null,
+   "monete": 52,
+   "fonti": {
+    "markPriceKlines": 52,
+    "klines": 0,
+    "nessuna": 0
+   },
+   "peso_senza_minuti": 0.0,
+   "minimo_al_minuto_su_livello": 1.1668861917353726,
+   "minuto_del_minimo": "2024-03-05 14:30",
+   "stop_al_minuto": false,
+   "primo_minuto_sotto": null,
+   "valore_al_primo_minuto_sotto_su_inizio_settimana": null,
+   "stop_con_il_peggiore_del_minuto": false,
+   "minimo_peggiore_del_minuto_su_livello": 1.1454381096059152
+  },
+  {
+   "lunedi": "2024-04-01",
+   "ore_candidate": [
+    5,
+    26
+   ],
+   "stop_sulle_chiusure_orarie_a_ora": null,
+   "monete": 54,
+   "fonti": {
+    "markPriceKlines": 54,
+    "klines": 0,
+    "nessuna": 0
+   },
+   "peso_senza_minuti": 0.0,
+   "minimo_al_minuto_su_livello": 1.078046316033589,
+   "minuto_del_minimo": "2024-04-01 00:00",
+   "stop_al_minuto": false,
+   "primo_minuto_sotto": null,
+   "valore_al_primo_minuto_sotto_su_inizio_settimana": null,
+   "stop_con_il_peggiore_del_minuto": false,
+   "minimo_peggiore_del_minuto_su_livello": 1.0676696812157827
+  },
+  {
+   "lunedi": "2024-04-08",
+   "ore_candidate": [
+    114
+   ],
+   "stop_sulle_chiusure_orarie_a_ora": null,
+   "monete": 54,
+   "fonti": {
+    "markPriceKlines": 54,
+    "klines": 0,
+    "nessuna": 0
+   },
+   "peso_senza_minuti": 0.0,
+   "minimo_al_minuto_su_livello": 1.1153373912202782,
+   "minuto_del_minimo": "2024-04-08 08:04",
+   "stop_al_minuto": false,
+   "primo_minuto_sotto": null,
+   "valore_al_primo_minuto_sotto_su_inizio_settimana": null,
+   "stop_con_il_peggiore_del_minuto": false,
+   "minimo_peggiore_del_minuto_su_livello": 1.1096853204092127
+  },
+  {
+   "lunedi": "2024-06-03",
+   "ore_candidate": [
+    114
+   ],
+   "stop_sulle_chiusure_orarie_a_ora": null,
+   "monete": 51,
+   "fonti": {
+    "markPriceKlines": 51,
+    "klines": 0,
+    "nessuna": 0
+   },
+   "peso_senza_minuti": 0.0,
+   "minimo_al_minuto_su_livello": 1.1114209260034447,
+   "minuto_del_minimo": "2024-06-05 07:41",
+   "stop_al_minuto": false,
+   "primo_minuto_sotto": null,
+   "valore_al_primo_minuto_sotto_su_inizio_settimana": null,
+   "stop_con_il_peggiore_del_minuto": false,
+   "minimo_peggiore_del_minuto_su_livello": 1.0907252916312686
+  },
+  {
+   "lunedi": "2025-10-06",
+   "ore_candidate": [
+    117
+   ],
+   "stop_sulle_chiusure_orarie_a_ora": null,
+   "monete": 54,
+   "fonti": {
+    "markPriceKlines": 54,
+    "klines": 0,
+    "nessuna": 0
+   },
+   "peso_senza_minuti": 0.0,
+   "minimo_al_minuto_su_livello": 1.4018386699306953,
+   "minuto_del_minimo": "2025-10-10 23:44",
+   "stop_al_minuto": false,
+   "primo_minuto_sotto": null,
+   "valore_al_primo_minuto_sotto_su_inizio_settimana": null,
+   "stop_con_il_peggiore_del_minuto": false,
+   "minimo_peggiore_del_minuto_su_livello": 1.2840496691779957
+  },
+  {
+   "lunedi": "2026-08-03",
+   "ore_candidate": [
+    77,
+    78
+   ],
+   "stop_sulle_chiusure_orarie_a_ora": 78,
+   "monete": 51,
+   "fonti": {
+    "markPriceKlines": 51,
+    "klines": 0,
+    "nessuna": 0
+   },
+   "peso_senza_minuti": 0.0,
+   "minimo_al_minuto_su_livello": 0.9189751987113853,
+   "minuto_del_minimo": "2026-08-06 09:08",
+   "stop_al_minuto": true,
+   "primo_minuto_sotto": "2026-08-06 05:29",
+   "valore_al_primo_minuto_sotto_su_inizio_settimana": 0.7985935644216954,
+   "stop_con_il_peggiore_del_minuto": true,
+   "minimo_peggiore_del_minuto_su_livello": 0.9133696504271478
+  },
+  {
+   "lunedi": "2026-08-17",
+   "ore_candidate": [
+    125
+   ],
+   "stop_sulle_chiusure_orarie_a_ora": null,
+   "monete": 49,
+   "fonti": {
+    "markPriceKlines": 49,
+    "klines": 0,
+    "nessuna": 0
+   },
+   "peso_senza_minuti": 0.0,
+   "minimo_al_minuto_su_livello": 1.2798174828645152,
+   "minuto_del_minimo": "2026-08-20 06:52",
+   "stop_al_minuto": false,
+   "primo_minuto_sotto": null,
+   "valore_al_primo_minuto_sotto_su_inizio_settimana": null,
+   "stop_con_il_peggiore_del_minuto": false,
+   "minimo_peggiore_del_minuto_su_livello": 1.2768547070300673
+  }
+ ],
+ "nota": "percorso della 174 (stop sulle chiusure orarie); per le settimane dove il caso peggiore dell'ora scende sotto il livello dello stop e le chiusure no, il valore del conto minuto per minuto con il prezzo mark da 1 minuto (archivio giornaliero; se manca, il prezzo scambiato), rapporti all'apertura del primo minuto del lunedi'; massimo corrente al minuto"
+}

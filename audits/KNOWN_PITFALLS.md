@@ -1,9 +1,7 @@
 # Errori ricorrenti di questo repo (catalogo dell'auditor)
 
 Ogni voce: cosa succede, dove è stato trovato, come cercarlo. La lista cresce e non si accorcia; oltre le 300 righe si
-raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 28 novembre 2026 (G1 a 250 USDT: voci 53-56; prima il 27 novembre, prova 168: voci 50-52 e note alle voci 3, 26, 29, 49; F5 sul conto vero: voci 44-49; prima, il 15
-novembre, prova 157: margine delle coperture a pronti;
-prova 161: settimane legate fra loro, limiti del bot su una gamba sola).
+raggruppano gli errori simili senza toglierne nessuno. Aggiornato l'8 dicembre 2026 (F5 al 300%: voci 57-60, note a 26, 27, 29).
 
 ## Dati
 
@@ -56,7 +54,7 @@ prova 161: settimane legate fra loro, limiti del bot su una gamba sola).
     sola moneta arriva al 43,7% del capitale (BLZ venduta, 5 febbraio 2024; 67 giorni con meno di 10 vendute, 2021 e 2024). Cercare:
     numero di monete per lato e peso massimo per giorno (`audits/repro/g1_esposizione_2026-11-12.py`). Verificato: il 5 febbraio 2024
     63 monete su 100 al funding 0,0021; nel gennaio 2021 la causa e' l'universo piccolo (27 monete: 200 giorni di vita dai dati
-    che partono dal 1° gennaio 2020).
+    che partono dal 1° gennaio 2020). 8 dic 2026: al 300% la stessa moneta pesa il 65,6% il lunedì e il 72,7% in settimana.
 35. **Fine del periodo scritta nelle regole e non nel codice** (prova 55, 12 nov 2026): `CINQUANTACINQUESIMA.md:23` «al 5 ottobre
     2026», `cinquantacinquesima.py:56-61` passa a `te.esame` tutte le settimane del pannello (fino al 12 ottobre): una settimana in
     piu', +10,5%, Sharpe 1,83 → 1,88. Convenzione del repository: «al <lunedi'>» = ultimo lunedi' (`asticella.periodo`). Cercare:
@@ -66,6 +64,11 @@ prova 161: settimane legate fra loro, limiti del bot su una gamba sola).
     (dalla prova 57); **non** negli ingredienti di M7 (`quattordicesima.py:69,132`: arrotondandoli cambia il 17,6% delle previsioni,
     C3 −0,02, M7 +0,03) ne' nelle prove fino alla 56. Effetto per strategia molto diverso: F5 −0,09, C3 −0,003. Cercare: `cumsum`,
     `rolling(...).sum()` del funding usati in un rango senza `np.round(..., 12)`; misura: `audits/repro/prova55_2026-11-12.py m7r`.
+
+57. **Dati della ricerca ricostruiti dopo il cambio di contenitore** (8 dic 2026, backlog P38): senza le barre orarie del programma 6, 80
+    monete tenute da F5 non hanno candele orarie (454 monete-settimana, 1,9% del peso; nella 174: 0), 573 variazioni a limite a mercato
+    (25). I rifacimenti non tornano al 1e-12 (F5 al 300% +6.337% contro +6.298%, stessi stop). Cercare: `rapporti_orari(...)[1]["coppie"]`
+    e il terzo numero di `spese_a_limite` diversi da zero; dirlo accanto a ogni rifacimento.
 
 ## Sguardo nel futuro e tempi
 
@@ -115,6 +118,8 @@ prova 161: settimane legate fra loro, limiti del bot su una gamba sola).
     minimi 1,94 (al tocco) / 1,88 (a mercato) / 1,81 (oltre 0,05%: costo per unità 0,10%, più che a mercato) / 1,69 (0,10%).
     **27 nov 2026 (prova 168)**: l'esame in vigore passa solo al tocco (A/B 0,847/0,852); tutto a mercato 0,791/0,791, oltre lo 0,05%
     0,743/0,732, con il 27% a mercato del demo (media dei due costi, ottimistica) 0,833/0,837. Parti `costi`, `misto` dello script.
+    **8 dic 2026 (F5 al 300%, filtri a 1.000 USDT dal 2021)**: 103.931 / 86.674 / 72.488 (al tocco / mercato / oltre 0,05%), spese
+    5,0 / 7,5 / 10,5 punti l'anno: con la leva il costo pesa in proporzione (`f5_300_conto_vero_2026-12-08.py conto`).
 28. **Conto a capitale fisso con i minimi: non neutrale e rumoroso** (prova 148): gli ordini saltati fanno derivare l'esposizione
     netta fra −20% e +25% (fino a +47%); la differenza con G1 e' rumore (+30 punti nel 2021, −15 nel 2025), il capitale non e'
     monotono (250 USDT 1,83, 225 USDT 1,89). Leggere ogni «x% di G1» con ±0,1 di Sharpe.
@@ -172,6 +177,18 @@ prova 161: settimane legate fra loro, limiti del bot su una gamba sola).
     dalla partenza dell'8 novembre rifà gli ordini «sotto il minimo» del demo (23 nov 34 contro 31, 26 nov 52 contro 48;
     `ops/results/*stato*.md`, riga «ultima decisione»): convalida il simulatore sul bot vero (`... avanti`).
 
+58. **Stop del conto sul filo** (F5 al 300%, 8 dic 2026): lo stop a −35% scatta per scarti dello 0,03% (livello 0,9455 contro minimo 0,9453):
+    due simulatori quasi uguali mettono il secondo stop all'8 gennaio o al 26 febbraio 2024; con la leva ±10/20% 0/2/3/3/5 stop e composto
+    non monotono. Leggere «N stop» come ±2 e il capitale finale con quell'errore (`... sensi`).
+59. **Stop sulle chiusure orarie contro il controllo al minuto del bot** (metodo, 8 dic): il caso peggiore dell'ora da solo esagera (F5 al
+    300%: 9 stop e +127% contro 3 e +10.012%). Misura giusta: nelle settimane dove il caso peggiore passa il livello, il conto minuto per
+    minuto col prezzo mark da 1 minuto (`data/futures/um/daily/markPriceKlines/<S>/1m/`, raggiungibile da qui; prima del 2021-04 il
+    prezzo scambiato): 3 stop, +9.953% (`... minuti2`). Il massimo dello stop del bot è al minuto, quello della ricerca all'ora.
+60. **Ripartenza dopo lo stop automatica nella ricerca, a mano nel bot** (F5 al 300%): la 174 riparte il primo lunedì almeno 3 giorni dopo
+    (`centosettantaquattresima.py:221-230`) e rimette il pavimento al valore della ripartenza; il conto vero riparte solo col «riparti» del
+    proprietario e tiene il pavimento al 65% del capitale della fase (`demo_binance.py:295-309`). Senza ripartenza +3,8% in 5,75 anni.
+    Cercare: `attesa`, `fuori_fino`, `lun_ok(` nei simulatori con lo stop; dare sempre «3 giorni», «28 giorni», «mai» (`... sensi`).
+
 ## Misure
 
 8. **Annualizzazione con 252 giorni** invece di 365 (BTCORA, `strategia.py:49`). Al 7 nov 2026 nessun'altra occorrenza
@@ -194,7 +211,8 @@ prova 161: settimane legate fra loro, limiti del bot su una gamba sola).
 29. **Soglia dell'esame cambiata dopo il risultato** (G1): `PRIMA.md:27` diceva 0,95; dopo lo 0,86 la soglia e' passata a 0,90 e poi a
     0,80 (brief del 12 nov). Dirlo sempre accanto all'esito, con la soglia scritta prima e quella del brief.
     27 nov 2026 (prova 168): non la soglia ma la regola (V simmetrica e settimane efficaci) decisa dopo i numeri: 0,702/0,722 con la
-    regola scritta nelle regole della prova, 0,842/0,852 con quella nuova.
+    regola scritta nelle regole della prova, 0,842/0,852 con quella nuova. 8 dic 2026: F5 al 300% scelto per il conto vero con l'esame
+    scritto prima a 0,67 e lo stop 3 volte contro 2 (`CENTOSETTANTAQUATTRESIMA.md`): scrivere l'esito accanto alla decisione.
 30. **L'esito dello Sharpe corretto dipende dall'«aggiunta» del 23 ottobre** (V senza i gruppi con t sotto −3): senza, G1 ha 0,0000
     invece di 0,87. Riportare tutti e due.
     Prova 161 (15 nov): 1,00 con l'aggiunta (asticella 1,885), 0,0000 senza (asticella 10,16), e 1,00 anche per «sempre dentro»: il
