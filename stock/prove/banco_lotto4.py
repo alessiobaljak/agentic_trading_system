@@ -30,6 +30,7 @@ import pandas as pd
 from stock.dati import archivio, aste_tesoro, proshares, yahoo
 from stock.prove import banco
 from stock.prove.banco import SPY, Quota, Vista, registra
+from stock.prove.p035 import sr, tot
 
 NON_REGISTRATE: dict[str, str] = {}
 
@@ -37,6 +38,7 @@ FINO = banco.FINO
 LEVA_DIMEZZATA_DAL = date(2018, 2, 28)       # I119: SVXY a −0,5 dal 28 febbraio 2018 (dimezzata alla chiusura del 27)
 AL_RIALZO, AL_RIBASSO = ("QLD", "SSO", "DDM"), ("QID", "SDS", "DXD")    # I105: i sei fondi di ProShares dello studio
 ORA_DELL_ASTA = time(13, 0)                  # I48: il risultato dell'asta esce verso le 13 di New York (la data era pubblica prima)
+DIVIDENDI_MINIMI = 30                        # I9: i dividendi dello SPY di Yahoo nel 2016-2024 (sono circa 36, uno ogni tre mesi)
 
 # Quello che il calcolo conta (idea → chiave → l'insieme dei casi, così rifare il conto non li conta due volte): va nei risultati con le
 # ambiguità (`ambiguita_di`).
@@ -78,11 +80,13 @@ AMBIGUITA: list[tuple[str, str]] = [
      "i dividendi, lo SPY non ha frazionamenti), chiesti dal 2 novembre 2015 al 31 dicembre 2024 e tenuti fuori dal repository; il "
      "dividendo di Yahoo nel giorno dello stacco. Solo i giorni del calendario del banco (Alpaca): un giorno che Yahoo non ha è una notte "
      "senza la chiusura (non comprata) o una vendita rimandata, e si conta nella riga delle notti."),
-    ("I9", "* **I costi** (I9): la scheda li fissa come quelli d'asta della prova 69: per **ognuno dei due ordini** di una notte (`BANCO.md`: «i "
-     "costi di due ordini a mercato») 2 punti base di slittamento sul valore, niente scarto, più la commissione di Interactive Brokers "
-     "«fisso» (il parametro `costi` del banco); con i costi doppi 4 punti base e la commissione doppia. Accanto, da leggere e senza "
-     "cambiare l'esito, lo Sharpe con i costi di un ordine a mercato del banco per lo SPY (metà scarto 5 e slittamento 2 punti base, "
-     "`p011.costi_per`): la lettura più cara."),
+    ("I9", "* **I costi** (I9; precisazione dell'8 dicembre 2026, prima del calcolo, in `BANCO.md` e nella scheda): **vince la regola "
+     "comune**. L'esito si decide con i costi di due ordini a mercato del banco per lo SPY (`p011.costi_per`: a **ognuno dei due ordini** "
+     "di una notte 5 punti base di metà scarto più 2 di slittamento sul valore, più la commissione di Interactive Brokers «fisso», come la "
+     "prova 73 all'asta di chiusura); con i costi doppi tutto doppio. I costi d'asta della scheda (come la prova 69: 2 punti base di "
+     "slittamento, niente scarto; il parametro `costi`; doppi 4 punti base) si leggono accanto, con i due esami rifatti con quei costi, "
+     "senza cambiare l'esito: **se la I9 passasse solo con i costi della scheda, è una domanda aperta per il revisore e per il "
+     "proprietario**, scritta accanto all'esito."),
     ("I9", "* **Il segnale** (I9) è sempre acceso: ogni giorno di borsa dal 4 gennaio 2016 al 30 dicembre 2024 si compra all'asta di "
      "chiusura e si vende all'asta di apertura dopo (la notte dal venerdì al lunedì e quelle sopra le feste sono una notte); il 31 dicembre "
      "2024 si vende e basta. **Gli ordini d'asta non eseguiti** (visti sul demo il 12 novembre 2026) nella prova non ci sono: è un limite, "
@@ -134,6 +138,29 @@ def ambiguita_di(codice: str) -> list[str]:
     return [t for idee, t in AMBIGUITA if (idee == "tutte" and codice in REGISTRATE) or codice in idee.split()] + righe_contati(codice)
 
 
+def righe_esito(codice: str, c: dict, e: dict) -> list[str]:
+    """Accanto all'esito, da leggere e senza cambiarlo (revisione separata dei lotti 3-5, 8 dicembre 2026). I48: i costi del banco per
+    SHY non sono misurati (la lettura più cara di `p011.costi_per`, la regola di `BANCO.md`) e la riga «senza costi» in evidenza, perché
+    un no con i costi non si legga come un no al segnale."""
+    if codice != "I48" or c.get("g") is None:
+        return []
+    fondo = c.get("fondo", "SHY")
+    k = c["base"][fondo]
+    misurato = fondo in banco.scarti_misurati(banco.ESITO_SCARTI)
+    gc = c["g"]["costi"]
+    ordini = len(c["out"]["costi"].esecuzioni)
+    anni = max((gc.index.max() - gc.index.min()).days / 365.25, 1 / 365.25)
+    costi = (f"**i costi del banco per {fondo} non sono misurati**: {fondo} non ha lo scarto in `dati/ESITO_CONTROLLI_UNIVERSO.md`, "
+             f"quindi prende la lettura più cara, {k.mezzo_scarto * 1e4:.0f} punti base di metà scarto più {k.slittamento * 1e4:.0f} di "
+             "slittamento per ordine (`p011.costi_per`, la regola di `BANCO.md`), molto più dello scarto vero di un fondo dei titoli del "
+             "Tesoro a breve" if not misurato else
+             f"i costi del banco per {fondo}: {k.mezzo_scarto * 1e4:.1f} + {k.slittamento * 1e4:.1f} punti base per ordine")
+    return [(f"* **Accanto all'esito** ({codice}, da leggere, non lo cambia): {costi}; {ordini} ordini, circa {ordini / anni:.0f} "
+             f"l'anno. Un no con i costi può venire dai costi e non dal segnale: **senza costi, Sharpe oltre i contanti "
+             f"{sr(e['go']['senza costi']):.2f} contro {sr(e['spy_o']):.2f} dello SPY sugli stessi giorni, guadagno totale "
+             f"{tot(c['g']['senza costi']):+.1%}** (con i costi {sr(e['go']['costi']):.2f} e {tot(gc):+.1%}).")]
+
+
 # --- attrezzi -------------------------------------------------------------------------------------------------------------------------
 def fino_al_2024(x: pd.Series | pd.DataFrame) -> pd.Series | pd.DataFrame:
     """Le righe con la data (o il giorno di New York) fino al 31 dicembre 2024: il periodo chiuso si toglie appena letto."""
@@ -156,19 +183,49 @@ def sempre_acceso(vista: Vista, giorno: date, p: Mapping[str, Any]) -> bool:
     return True
 
 
+def problemi_ufficiali(y: pd.DataFrame, dividendi_minimi: int = DIVIDENDI_MINIMI) -> list[str]:
+    """Quello che non va nei prezzi ufficiali di Yahoo (revisione dell'8 dicembre 2026): devono coprire dal 2 novembre 2015 al 31
+    dicembre 2024, con l'apertura e la chiusura, e avere almeno `dividendi_minimi` dividendi fra il 2016 e il 2024 (senza, la notte
+    perderebbe circa l'1,5% l'anno senza che niente lo dica). Vuota se va tutto bene."""
+    if y.empty:
+        return ["nessuna riga"]
+    out = [f"manca la colonna «{x}»" for x in ("open", "close") if x not in y]
+    pr = banco.prezzi_per_giorno(y)
+    giorni = list(pr.index)
+    if min(giorni) > banco.CALENDARIO_DAL:
+        out.append(f"comincia il {min(giorni)}, non il {banco.CALENDARIO_DAL}")
+    if max(giorni) < FINO:
+        out.append(f"finisce il {max(giorni)}, non il {FINO}")
+    n = int(sum(1 for g, d in zip(giorni, pr["dividendo"].to_numpy(float)) if date(2016, 1, 1) <= g <= FINO and d > 0))
+    if n < dividendi_minimi:
+        out.append(f"{n} dividendi fra il 2016 e il 2024, meno di {dividendi_minimi}")
+    return out
+
+
 def _ufficiali_veri(simbolo: str) -> pd.DataFrame:
     """Apertura e chiusura ufficiali di Yahoo dal 2 novembre 2015 al 31 dicembre 2024 (chieste solo fino a lì), dalla cache fuori dal
-    repository o da Yahoo."""
+    repository o da Yahoo. Nella cache entra solo una risposta che copre tutto il periodo con i dividendi (`problemi_ufficiali`); una
+    cache che non li passa (o che non si legge) si cancella e si richiede a Yahoo."""
     f = archivio.cartella_dati() / "yahoo" / "banco" / f"{simbolo}.csv.gz"
     if f.exists():
-        y = pd.read_csv(f, index_col=0)
-        y.index = pd.to_datetime(y.index, utc=True).tz_convert(banco.NY)
-        return fino_al_2024(y)
+        try:
+            y = pd.read_csv(f, index_col=0)
+            y.index = pd.to_datetime(y.index, utc=True).tz_convert(banco.NY)
+            y = fino_al_2024(y)
+            if not problemi_ufficiali(y):
+                return y
+        except Exception:                               # noqa: BLE001 — una cache che non si legge si richiede
+            pass
+        f.unlink()
     try:
         y = fino_al_2024(yahoo.prezzi(simbolo, banco.CALENDARIO_DAL.isoformat(), FINO.isoformat()))
     except Exception as e:                              # noqa: BLE001 — senza i prezzi ufficiali la prova non si fa
         raise SystemExit(f"banco fermato: i prezzi di {simbolo} di Yahoo non sono disponibili ({type(e).__name__}: {str(e)[:150]}). "
                          "Rilanciare il lavoro quando Yahoo risponde.") from e
+    p = problemi_ufficiali(y)
+    if p:
+        raise SystemExit(f"banco fermato: i prezzi di {simbolo} di Yahoo non bastano ({'; '.join(p)}): nella cache non si salva niente. "
+                         "Rilanciare il lavoro quando Yahoo risponde per intero.")
     f.parent.mkdir(parents=True, exist_ok=True)
     y.to_csv(f)
     return y

@@ -227,8 +227,10 @@ def test_i123_una_sorpresa_nuova_fa_ripartire_il_conto_e_una_dopo_le_16_conta_da
     assert l4.dopo_la_sorpresa(d.vista(cal[i1 + 15]), cal[i1 + 15], p) is True
     tardi = dati(cal, {"sorprese": l4.tabella_sorprese(righe_usmpd([(g0, 0.01, False, time(15, 50))]), [g0])[0]})
     assert l4.dopo_la_sorpresa(tardi.vista(g0), g0, p) is True      # pubblica alle 16:10: alla chiusura di g0 non si vede
-    assert l4.dopo_la_sorpresa(tardi.vista(cal[i0 + 1]), cal[i0 + 1], p) is False
-    assert l4.dopo_la_sorpresa(tardi.vista(cal[i0 + 15]), cal[i0 + 15], p) is True
+    # g0 è il primo giorno di borsa alla cui chiusura la riga è pubblica (revisione dell'8 dicembre 2026): il giorno dopo, e fuori per
+    # tutte le 15 sedute contate da lì (spento alle chiusure da g0 a g14 del nuovo conto)
+    for k in range(1, 17):
+        assert l4.dopo_la_sorpresa(tardi.vista(cal[i0 + k]), cal[i0 + k], p) is (k == 16), k
     dicembre = dati(cal, {"sorprese": l4.tabella_sorprese(righe_usmpd([(date(2015, 12, 16), 0.01, False, time(14))]),
                                                           [date(2015, 12, 16)])[0]})
     j = cal.index(date(2015, 12, 16))
@@ -355,6 +357,26 @@ def test_i94_niente_prima_del_25_e_solo_l_annata_del_trimestre_prima():
     assert l4.riserva_dei_margini(d.vista(date(2016, 2, 29)), date(2016, 2, 29), p) is False
 
 
+def test_i94_il_salto_piu_grande_e_le_decisioni_a_cavallo(monkeypatch):
+    """Revisione dei lotti 3-5: la variazione mese su mese più grande del credito (scritta, non corretta) e le decisioni dal mese del
+    salto in poi con nella mediana mesi di prima (contate)."""
+    cr = {k: v for k, v in credito_i94(62.5).items() if k.year == 2015}
+    m, x = l4.salto_piu_grande(serie(list(cr), list(cr.values())))
+    assert m == date(2015, 12, 1) and x == pytest.approx(62.5 / 140 - 1)               # da 140 a 62,5: −55,4%
+    buco = {date(2015, 1, 1): 1.0, date(2015, 3, 1): 100.0, date(2015, 4, 1): 110.0}     # febbraio manca: niente salto da gennaio
+    assert l4.salto_piu_grande(serie(list(buco), list(buco.values()))) == (date(2015, 4, 1), pytest.approx(0.1))
+    assert l4.salto_piu_grande(serie([date(2015, 1, 1)], [1.0])) is None
+    gen, p = date(2016, 1, 29), {**p_di("I94"), "mesi": 4, "minimo": 3}
+    d = dati_i94(credito_i94(62.5), ANNATE_I94)
+    for salto, contata in ((date(2015, 12, 1), True), (date(2016, 1, 1), False), (date(2015, 8, 1), False)):
+        monkeypatch.setattr(l4, "CONTATI", {})
+        monkeypatch.setitem(l4.SALTI, "I94", salto)
+        assert l4.riserva_dei_margini(d.vista(gen), gen, p) is True                     # il conteggio non cambia il segnale
+        assert (gen in l4.CONTATI.get("I94", {}).get("a_cavallo", set())) is contata, salto
+    info = l4.carica_i94(finta=True)
+    assert "variazione mese su mese più grande del credito" in "; ".join(l4.INFO["I94"]) and "I94" in l4.SALTI and info
+
+
 # --- I95: la correlazione attesa ------------------------------------------------------------------------------------------------------
 def cor3m(giorni, valore_di) -> pd.Series:
     return serie(giorni, [valore_di(g) for g in giorni])
@@ -389,6 +411,24 @@ def test_i95_una_chiusura_di_un_giorno_prima_al_massimo_5_giorni():
     giorni = [g for g in giorni if not date(2016, 1, 22) < g <= gen]
     d = dati(cal, {"cor3m": cor3m(giorni, lambda g: 13.0 if g.year == 2016 else float(g.month))})
     assert l4.correlazione_attesa(d.vista(gen), gen, p) is None                     # l'ultima è del 22: 7 giorni prima
+
+
+def test_i95_le_decisioni_su_cor3m_ricostruito_si_contano(monkeypatch):
+    """Revisione dei lotti 3-5: COR3M è pubblicato dal 1° luglio 2021; si contano (senza cambiare il segnale) le decisioni prima e
+    quelle dopo con nella mediana fine mese di prima."""
+    monkeypatch.setattr(l4, "CONTATI", {})
+    cal = feriali("2015-11-02", "2022-02-28")
+    giorni = feriali("2015-01-01", "2022-02-28")
+    p = {**p_di("I95"), "mesi": 6, "minimo": 3}
+    d = dati(cal, {"cor3m": cor3m(giorni, lambda g: float(g.month))})
+    for D in (date(2016, 1, 29), date(2021, 6, 30), date(2021, 7, 30), date(2021, 12, 31), date(2022, 1, 31)):
+        assert l4.correlazione_attesa(d.vista(D), D, p) is not None
+    c = l4.CONTATI["I95"]
+    assert c["ricostruito"] == {date(2016, 1, 29), date(2021, 6, 30)}
+    assert c["mediana_ricostruita"] == {date(2021, 7, 30), date(2021, 12, 31)}           # a gennaio 2022 le 6 fine mese sono da luglio
+    assert any("1° luglio 2021" in t and "ricostruito" in t for t in l4.ambiguita_di("I95"))
+    l4.carica_i95(finta=True)
+    assert "ricostruiti dopo dalla CBOE" in "; ".join(l4.INFO["I95"]) and "I95" not in l4.CONTATI      # i conteggi ripartono
 
 
 # --- I99: le obbligazioni e la borsa --------------------------------------------------------------------------------------------------
@@ -524,6 +564,33 @@ def test_un_file_pubblico_si_scarica_una_volta_e_senza_rete_ci_si_ferma(monkeypa
     assert tmp_path in file_pubblici.percorso("prova", "x.csv").parents
 
 
+def test_nella_cache_entra_solo_un_file_che_si_legge(monkeypatch, tmp_path):
+    """Revisione dei lotti 3-5: una pagina HTML al posto del file non resta nella cache; un file della cache che non si legge si cancella."""
+    monkeypatch.setenv("STOCK_DATI_DIR", str(tmp_path))
+    monkeypatch.setattr(file_pubblici.time, "sleep", lambda s: None)
+    risposte = [b"<html>errore</html>", b"buono"]
+
+    class Risposta:
+        def __init__(self, contenuto):
+            self.status_code, self.content = 200, contenuto
+    monkeypatch.setattr(file_pubblici.requests, "get", lambda *a, **k: Risposta(risposte.pop(0)))
+
+    def lettore(b: bytes) -> str:
+        if not b.startswith(b"buono"):
+            raise ValueError("non è il file atteso")
+        return b.decode()
+    f = file_pubblici.percorso("prova", "y.csv")
+    with pytest.raises(ValueError, match="non è il file atteso"):
+        file_pubblici.scarica_e_leggi("https://esempio.invalid/y.csv", "prova", "y.csv", lettore)
+    assert not f.exists()                                                        # la pagina sbagliata non è nella cache
+    assert file_pubblici.scarica_e_leggi("https://esempio.invalid/y.csv", "prova", "y.csv", lettore) == "buono"
+    assert f.read_bytes() == b"buono" and not risposte
+    f.write_bytes(b"rotto")                                                      # una cache rovinata: si cancella, il lancio dopo riscarica
+    with pytest.raises(ValueError):
+        file_pubblici.scarica_e_leggi("https://esempio.invalid/y.csv", "prova", "y.csv", lettore)
+    assert not f.exists()
+
+
 # --- niente dopo la decisione, sui dati finti di ogni idea ---------------------------------------------------------------------------
 def _dati_finti(codice: str):
     f = banco.fonti_finte()
@@ -561,6 +628,15 @@ def test_ogni_idea_registrata_gira_con_la_prova_finta(codice):
     assert any("Letto dai caricatori" in t for t in out["testo"]), codice
     stati = c["piano"]["stati"]
     assert 0 < sum(stati.values()) < len(stati)
+    testo = "\n".join(out["testo"])
+    accanto = testo[testo.index("## Da leggere accanto"):testo.index("## Esito")]
+    if codice == "I95":                         # accanto e vicino all'esito: l'esame sul solo periodo pubblicato di COR3M
+        assert "L'esame da sola sul solo periodo pubblicato** (dal 2021-07-01 al 2024-12-31" in accanto
+        assert "decisioni prima del luglio 2021 66 su 107" in accanto
+        assert "Sul solo periodo in cui COR3M era pubblicato" in testo[testo.index("## Esito"):]
+        assert "ricostruito dopo dalla CBOE (la decisione resta sul periodo intero): 66" in testo
+    if codice == "I94":
+        assert "variazione mese su mese più grande del credito" in testo and "dal mese del salto più grande di FINRA" in testo
 
 
 def test_il_programma_dalla_riga_di_comando_trova_le_idee_del_lotto_4b():

@@ -55,6 +55,7 @@ def leggi(contenuto: bytes, fino: date) -> tuple[pd.Series, str]:
 
 def mercato(fino: date) -> tuple[pd.Series, str]:
     try:
-        return leggi(file_pubblici.scarica(URL, "french", "F-F_Research_Data_Factors_CSV.zip"), fino)
+        return file_pubblici.scarica_e_leggi(URL, "french", "F-F_Research_Data_Factors_CSV.zip", lambda b: leggi(b, fino))
     except (ValueError, KeyError, zipfile.BadZipFile) as e:
-        raise SystemExit(f"French: il file dei fattori non si legge ({str(e)[:150]}). Il calcolo non va avanti senza.") from e
+        raise SystemExit(f"French: il file dei fattori non si legge ({str(e)[:150]}). Il calcolo non va avanti senza: rilanciare il lavoro "
+                         "(il file non letto non resta nella cache).") from e

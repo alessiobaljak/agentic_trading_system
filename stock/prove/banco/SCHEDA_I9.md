@@ -30,6 +30,13 @@ apertura del giorno dopo; di giorno si sta fuori. Il segnale è sempre acceso: n
   stacco): si accredita all'apertura dello stacco, prima della vendita.
 * **I costi** (fissati qui, come gli ordini d'asta della prova 69): **2 punti base di slittamento per lato** (anche all'apertura) più le
   commissioni di Interactive Brokers «fisso»; nessuno scarto. Costi doppi: 4 punti base per lato e commissioni doppie.
+* **Precisazione prima del calcolo (8 dicembre 2026)**, dopo la revisione separata dei lotti 3-5: le regole comuni (`BANCO.md`,
+  secondo allargamento della forma B: «con i costi di due ordini a mercato») e questa scheda non dicevano la stessa cosa. **Vince la
+  regola comune**: l'esito si decide con i costi di due ordini a mercato del banco per lo SPY (`p011.costi_per`: a ogni ordine 5 punti
+  base di metà scarto più 2 di slittamento, più la commissione; doppi con i costi doppi), come la prova 73 fa pagare all'asta di
+  chiusura. I costi d'asta di questa scheda (2 punti base, niente scarto) si mostrano accanto, da leggere, con l'esame rifatto con
+  quei costi. **Se la I9 passasse solo con i costi di questa scheda, è una domanda aperta per il revisore e per il proprietario**: non
+  è un sì.
 * **I contanti:** il tasso dei buoni del banco sul contante della chiusura (il 2% che resta); il contante di giorno non rende.
 
 ## 4. I dati
