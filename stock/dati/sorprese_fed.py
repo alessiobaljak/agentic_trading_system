@@ -41,7 +41,7 @@ def leggi(contenuto: bytes) -> tuple[pd.DataFrame, int]:
 def comunicati() -> tuple[pd.DataFrame, int]:
     """Il foglio «Statements» della banca dati (scaricata una volta, fuori dal repository), senza il periodo chiuso."""
     try:
-        return leggi(file_pubblici.scarica(URL, "fed", "USMPD.xlsx"))
+        return file_pubblici.scarica_e_leggi(URL, "fed", "USMPD.xlsx", leggi)
     except (ValueError, KeyError) as e:
         raise SystemExit(f"sorprese della Fed: il file USMPD non si legge ({type(e).__name__}: {str(e)[:150]}). Il calcolo non va "
-                         "avanti senza.") from e
+                         "avanti senza: rilanciare il lavoro (il file non letto non resta nella cache).") from e

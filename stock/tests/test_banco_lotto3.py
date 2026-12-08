@@ -1,6 +1,7 @@
 """Test del lotto 3 del banco di prova (`stock/prove/banco_lotto3.py`, scheda `stock/prove/banco/SCHEDA_I127.md`) e del caricatore dei
 dividendi con i campi (`stock/dati/dividendi_campi.py`): su dati finti piccoli i numeri calcolati a mano, il verso della scheda, niente
-dopo la decisione e niente del periodo chiuso; la I149 non registrata con il suo perché; la I127 gira con --finta. Senza rete."""
+dopo la decisione e niente del periodo chiuso; la I149 (registrata l'8 dicembre 2026 con la forma C all'asta di chiusura): i dividendi
+regolari, la notizia tardiva, il giorno dell'asta; la I127 e la I149 girano con --finta. Senza rete."""
 from __future__ import annotations
 
 import subprocess
@@ -51,8 +52,8 @@ def conti_puliti():
 
 
 # --- la registrazione ---------------------------------------------------------------------------------------------------------------
-def test_la_i127_e_registrata_come_dice_la_scheda_e_la_i149_no():
-    assert l3.REGISTRATE == ("I127",)
+def test_la_i127_e_la_i149_sono_registrate_come_dicono_le_schede():
+    assert l3.REGISTRATE == ("I127", "I149") and l3.NON_REGISTRATE == {}
     idea = banco.SEGNALI["I127"]
     p = idea.parametri
     assert idea.forma == "C" and p["verso"] == 1 and p["giorni"] == 19 and p["universo"] is None and p["famiglia"] == "dividendi"
@@ -60,11 +61,18 @@ def test_la_i127_e_registrata_come_dice_la_scheda_e_la_i149_no():
     banco.verifica_parametri("C", p)
     scheda = (RADICE / "stock" / "prove" / p["scheda"]).read_text()
     assert "**N = 19**" in scheda and "giorno **+2**" in scheda and "giorno **+21**" in scheda and "60 giorni" in scheda
-    # la I149: la scheda dice da sola che nessuna forma di oggi basta; non si registra e il perché è scritto
-    assert "Nessuna delle cinque senza cambiarla" in (RADICE / "stock" / "prove" / "banco" / "SCHEDA_I149.md").read_text()
-    assert "I149" not in banco.SEGNALI and "aste di chiusura" in l3.NON_REGISTRATE["I149"]
-    assert l3.ambiguita_di("I127") and l3.ambiguita_di("I149") == [] and l3.ambiguita_di("I80") == []
-    assert "I127" in banco.carica_lotti()
+    # la I149: la scheda chiedeva le aste di chiusura (nessuna forma di prima bastava); la forma C all'asta di BANCO.md dell'8 dicembre
+    scheda = (RADICE / "stock" / "prove" / "banco" / "SCHEDA_I149.md").read_text()
+    assert "Nessuna delle cinque senza cambiarla" in scheda and "**N = 1**" in scheda and "primi 40 in ordine alfabetico" in scheda
+    assert "C, un allargamento (8 dicembre 2026, prima del calcolo, per la scheda I149)" in (RADICE / "stock" / "prove" / "BANCO.md").read_text()
+    i149 = banco.SEGNALI["I149"]
+    q = i149.parametri
+    assert i149.forma == "C" and q["ordini"] == banco.ASTA and q["giorni"] == 1 and q["verso"] == 1 and q["universo"] == "sp500"
+    assert q["famiglia"] == "dividendi" and i149.carica is l3.carica_regolari and i149.funzione is l3.stacchi_regolari
+    banco.verifica_parametri("C", q)
+    assert len(l3.ambiguita_di("I149")) == 5 and l3.ambiguita_di("I80") == []
+    assert not set(l3.ambiguita_di("I127")) & set(l3.ambiguita_di("I149"))            # le ambiguità di un'idea non valgono per l'altra
+    assert {"I127", "I149"} <= set(banco.carica_lotti())
 
 
 # --- il caricatore dei dividendi con i campi --------------------------------------------------------------------------------------
@@ -277,6 +285,125 @@ def test_i127_decide_ogni_evento_con_i_dati_del_suo_giorno():
     assert all(e.verso is None and e.giorni is None and isinstance(e.pubblicato, date) for e in pieno)
 
 
+# --- I149: il giorno dello stacco del dividendo (forma C all'asta di chiusura) -----------------------------------------------------------
+def test_i149_i_dividendi_regolari_a_mano():
+    div = dc.tabella([riga("AAA", date(2019, 3, 15), 0.5, special=False),                   # regolare
+                      riga("AAA", date(2019, 3, 15), 0.6, special=False),                   # stesso giorno, altro importo: un evento solo
+                      riga("AAA", date(2019, 6, 14), 2.0, special=True),                    # speciale: è della I127
+                      riga("BBB", date(2019, 3, 15), 0.5, special=False, foreign=True),     # estero
+                      riga("BBB", date(2019, 6, 14), 0.5, special=False, sub="return_of_capital"),
+                      riga("CCC", date(2019, 3, 15), 0.5, special=None),                    # campo vuoto: non si indovina
+                      riga("CCC", date(2019, 6, 14), 0.5, special=False, foreign=None),
+                      riga("DDD", date(2019, 6, 14), 0.3, special=False)])
+    tab, conti = l3.dividendi_regolari(div)
+    assert list(zip(tab["simbolo"], tab.index)) == [("AAA", date(2019, 3, 15)), ("DDD", date(2019, 6, 14))]
+    assert tab.loc[tab["simbolo"] == "AAA", "importo"].iloc[0] in (0.5, 0.6)
+    assert conti["doppi"] == {("AAA", date(2019, 3, 15))}
+    assert conti["esteri_o_sottotipo_reg"] == {("BBB", date(2019, 3, 15)), ("BBB", date(2019, 6, 14))}
+    assert conti["campi_vuoti_reg"] == {("CCC", date(2019, 3, 15)), ("CCC", date(2019, 6, 14))}
+
+
+def _i149(righe_div: list[tuple[str, date]], notizie: list[tuple], cal: list[date] | None = None):
+    cal = cal or feriali("2015-11-02", "2019-12-31")
+    div = dc.tabella([riga(s, g, 0.5, special=False) for s, g in righe_div])
+    tab, _ = l3.dividendi_regolari(div)
+    d = banco.Dati(cal, {}, {}, {"dividendi_regolari": tab, "notizie_dividendi": tabella_notizie(notizie)})
+    return cal, l3.stacchi_regolari(d.vista(cal[-1]), banco.SEGNALI["I149"].parametri)
+
+
+def test_i149_l_evento_all_asta_del_giorno_prima_dello_stacco_e_la_notizia_tardiva():
+    lun, mar = date(2019, 6, 10), date(2019, 6, 11)                                     # stacchi di lunedì e di martedì
+    righe = [("AAA", date(2019, 3, 11)), ("AAA", lun), ("BBB", date(2019, 3, 11)), ("BBB", lun), ("CCC", lun), ("DDD", mar),
+             ("EEE", mar), ("FFF", mar), ("GGG", date(2019, 6, 15)), ("HHH", date(2015, 12, 15)), ("HHH", date(2016, 1, 5))]
+    notizie = [(ny(date(2019, 3, 5), 8), ("AAA",), "AAA Declares Quarterly Dividend"),        # per giugno fuori finestra (prima di marzo)
+               (ny(date(2019, 5, 20), 8), ("AAA",), "AAA Declares Quarterly Dividend"),       # 3 settimane prima: AAA resta
+               (ny(date(2019, 6, 7), 9), ("AAA", "BBB"), "Ex-Dividend Reminder: AAA, BBB"),  # BBB: la prima è venerdì 7, giorno prima
+               (ny(date(2019, 6, 6), 18), ("CCC",), "CCC raises dividend"),                   # giovedì 6 sera: 2 giorni di borsa prima
+               (ny(date(2019, 6, 10), 17), ("DDD",), "DDD dividend news after the close"),    # lunedì sera: dopo l'asta d'ingresso
+               (ny(date(2019, 6, 11), 8), ("EEE",), "EEE goes ex-dividend today"),            # il giorno dello stacco: fuori finestra
+               (ny(date(2019, 5, 1), 8), ("FFF",), "FFF Declares Quarterly Distribution")]    # «distribution» non conta
+    _, ev = _i149(righe, notizie)
+    # ogni evento è pubblico dall'inizio del giorno di borsa prima dello stacco: il banco compra all'asta di chiusura di quel giorno
+    assert ev == [banco.Evento("AAA", datetime(2019, 3, 8)), banco.Evento("AAA", datetime(2019, 6, 7)),
+                  banco.Evento("BBB", datetime(2019, 3, 8)), banco.Evento("CCC", datetime(2019, 6, 7)),
+                  banco.Evento("EEE", datetime(2019, 6, 10)), banco.Evento("FFF", datetime(2019, 6, 10)),
+                  banco.Evento("HHH", datetime(2016, 1, 4))]
+    c = l3.CONTATI["I149"]
+    assert c["notizia_tardi"] == {("BBB", date(2019, 6, 10)), ("DDD", date(2019, 6, 11))}
+    assert c["notizia_tardi_dopo_asta"] == {("DDD", date(2019, 6, 11))}
+    assert c["stacco_fuori_calendario"] == {("GGG", date(2019, 6, 15))} and c["fuori_periodo"] == {("HHH", date(2015, 12, 15))}
+    assert {("EEE", mar), ("FFF", mar), ("BBB", date(2019, 3, 11))} <= c["senza_notizia_reg"]
+    assert ("AAA", date(2019, 3, 11)) not in c["senza_notizia_reg"] and ("AAA", lun) not in c["senza_notizia_reg"]
+    # il banco: decisione alla chiusura di due giorni di borsa prima, ingresso all'asta del giorno prima, uscita all'asta dello stacco
+    cal = [g for g in feriali("2015-11-02", "2019-12-31") if g != date(2016, 1, 1)]          # il 1° gennaio la borsa è chiusa
+    p = banco.SEGNALI["I149"].parametri
+    pronti, fuori = banco.programma_eventi(ev, cal, p["giorni"], lambda g: {"AAA", "BBB", "CCC", "EEE", "FFF", "HHH"}, p["universo"],
+                                           ["AAA", "BBB", "CCC", "EEE", "FFF", "HHH", "SPY"], p["verso"], asta=True)
+    a = [x for x in pronti[date(2019, 6, 6)] if x.simbolo == "AAA"][0]
+    assert (a.ingresso, a.uscita) == (date(2019, 6, 7), lun)
+    e = pronti[date(2019, 6, 7)][0]
+    assert (e.simbolo, e.ingresso, e.uscita) == ("EEE", date(2019, 6, 10), mar)
+    assert fuori["decisione prima del 2016"] == 1                                       # HHH: stacco il 5 gennaio 2016, decisione il 31 dic
+
+
+def test_i149_niente_dopo_la_decisione():
+    """Le notizie dopo il giorno di borsa prima dello stacco e i dividendi con lo stacco dopo X non cambiano gli eventi fino a X; la
+    funzione non legge prezzi."""
+    cal, _, simboli = _fonti()
+    dati = l3.carica_regolari(finta=True, simboli=simboli)
+    reg, nt = dati["dividendi_regolari"], dati["notizie_dividendi"]
+    X = date(2019, 7, 31)
+    p = banco.SEGNALI["I149"].parametri
+
+    def eventi(r, n):
+        return l3.stacchi_regolari(banco.Dati(cal, {}, {}, {"dividendi_regolari": r, "notizie_dividendi": n}).vista(banco.FINO), p)
+    pieni = eventi(reg, nt)
+    # gli eventi con lo stacco fino a X: pubblici fino al giorno di borsa prima di X
+    corti = eventi(reg[[g <= X for g in reg.index]], nt[nt.index <= pd.Timestamp(datetime.combine(X, time(0)), tz=NY)])
+    fino = [e for e in pieni if e.pubblicato.date() < X]
+    assert len(fino) > 200 and fino == [e for e in corti if e.pubblicato.date() < X]
+    # notizie nuove dopo il giorno prima di ogni stacco (anche il giorno dello stacco) non tolgono niente
+    altre = pd.concat([nt, tabella_notizie([(ny(e.pubblicato.date() + timedelta(days=1), 8), (e.simbolo,), "dividend today")
+                                            for e in pieni[:50]])]).sort_index()
+    assert eventi(reg, altre) == pieni
+    # i prezzi non entrano: la vista senza prezzi dà gli stessi eventi
+    assert all(e.verso is None and e.giorni is None and e.pubblicato.time() == time(0) for e in pieni)
+
+
+def test_i149_le_righe_dei_conteggi_ci_sono_anche_a_zero():
+    l3.carica_regolari(finta=True, simboli=["T001", "T002"])
+    t = "\n".join(l3.righe_contati("I149"))
+    assert "meno di 2 giorni di borsa prima dello stacco, tolti (la scheda, punto 7): 0" in t
+    assert "Letto dai caricatori** (I149)" in t and "regolari (uno per simbolo e data di stacco)" in t
+
+
+def test_la_i149_gira_con_la_prova_finta_all_asta_di_chiusura():
+    out = banco.esegui("I149", finta=True)
+    c = out["c"]
+    assert c["forma"] == "C" and c["asta"] and c["g"] is not None and c["g"]["costi"].index.max() == banco.FINO
+    es = c["out"]["costi"].esecuzioni
+    ingressi, uscite = es[es["etichetta"] == "ingresso"], es[es["etichetta"] == "uscita"]
+    assert len(ingressi) > 1000 and (ingressi["quantita"] > 0).all() and (uscite["quantita"] < 0).all()
+    # all'asta di chiusura: il prezzo è la chiusura del giorno con metà scarto e slittamento (5 + 2 punti base), mai l'apertura
+    f = banco.fonti_finte()
+    barre, _, _ = f.prezzi(sorted(set(ingressi["simbolo"].head(30))))
+    for _, x in ingressi.head(30).iterrows():
+        b = barre[x["simbolo"]]
+        chiusura = float(b["close"][[g == x["giorno"] for g in banco.controlli.date_ny(b.index)]].iloc[0])
+        assert x["prezzo"] == pytest.approx(chiusura * 1.0007)
+    # ogni ingresso è il giorno di borsa prima di uno stacco regolare del titolo, e l'uscita (N = 1) il giorno dello stacco
+    cal = [g for g in f.giorni() if g <= banco.FINO]
+    dopo = dict(zip(cal, cal[1:]))
+    div, _ = l3._finti(sorted(set(ingressi["simbolo"])))
+    stacchi = {(s, g) for s, g, sp in zip(div["simbolo"], div["stacco"], div["special"]) if sp is False}
+    assert all((s, dopo[g]) in stacchi for s, g in zip(ingressi["simbolo"], ingressi["giorno"]))
+    entrati = {(e["simbolo"], e["ingresso"]): e["uscita"] for e in c["registri"]["costi"]["eseguiti"]}
+    assert all(u == dopo[g] for (_, g), u in entrati.items())
+    testo = "\n".join(out["testo"])
+    assert "con l'ingresso e l'uscita all'asta di chiusura" in testo and "L'asta di chiusura** (forma C" in testo
+    assert "dalla chiusura dell'ingresso alla chiusura dell'uscita" in testo and "La notizia sul dividendo** (I149" in testo
+
+
 # --- I127 gira con --finta --------------------------------------------------------------------------------------------------------
 def test_la_i127_gira_con_la_prova_finta_e_compra_il_titolo_vendendo_lo_spy():
     out = banco.esegui("I127", finta=True)
@@ -300,4 +427,5 @@ def test_il_programma_dalla_riga_di_comando_trova_la_i127():
     assert "PROVA LOCALE del banco (idea I127, forma C)" in r.stdout
     r = subprocess.run([sys.executable, "-m", "stock.prove.banco", "--idea", "I149", "--finta"], cwd=RADICE, capture_output=True,
                        text=True, timeout=600)
-    assert r.returncode != 0 and "I149 non è registrata" in (r.stdout + r.stderr)
+    assert r.returncode == 0, r.stderr[-2000:]
+    assert "PROVA LOCALE del banco (idea I149, forma C)" in r.stdout

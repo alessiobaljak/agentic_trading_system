@@ -52,11 +52,19 @@ FINESTRA_SORPRESA = timedelta(minutes=20)          # I123: la sorpresa è nota 2
 GIORNO_MARGINE = 25                                # I94: C(m) entra nella vista il 25 del mese m + 1
 YAHOO_DAL = "2009-01-01"                           # I99, I109: Yahoo dal 2009 (la mediana del 2016 chiede il 2011)
 COR3M_DAL = date(2006, 1, 3)                       # il primo giorno del file della CBOE
+COR3M_PUBBLICATO = date(2021, 7, 1)                # I95: la CBOE pubblica COR3M da qui; i valori prima sono ricostruiti dopo
 CHIUSURA = time(16, 0)
 
 INFO: dict[str, list[str]] = {}                    # le righe dei caricatori (idea → righe), scritte nei risultati
 CONTATI: dict[str, dict[str, set]] = {}            # quello che il calcolo conta (idea → chiave → l'insieme dei giorni)
-NOMI_CONTATI = {"vecchio": "decisioni con la chiusura della CBOE di un giorno prima (al massimo 5 giorni)"}
+SALTI: dict[str, date] = {}                        # I94: il mese del salto più grande del credito di FINRA (dal caricatore, solo per contare)
+NOMI_CONTATI = {
+    "vecchio": "decisioni con la chiusura della CBOE di un giorno prima (al massimo 5 giorni)",
+    "ricostruito": "decisioni prima del 1° luglio 2021, con COR3M ricostruito dopo dalla CBOE (la decisione resta sul periodo intero)",
+    "mediana_ricostruita": "decisioni dal 1° luglio 2021 con nella mediana fine mese prima del luglio 2021 (valori ricostruiti)",
+    "a_cavallo": ("decisioni con il credito dal mese del salto più grande di FINRA in poi e nella mediana mesi di prima (la serie com'è "
+                  "pubblicata, senza correzioni)"),
+}
 
 # (le idee a cui vale, il testo); «tutte»: le idee di questo file
 AMBIGUITA: list[tuple[str, str]] = [
@@ -91,8 +99,10 @@ AMBIGUITA: list[tuple[str, str]] = [
      "più 20 minuti, la fine della finestra della sorpresa (le 14:20 per i comunicati delle 14), prima della chiusura del giorno; senza "
      "l'ora, alle 16 del giorno. Una riga che diventasse pubblica dopo le 16 conterebbe dal giorno di borsa dopo (la vista non la mostra "
      "prima)."),
-    ("I123", "* **Le 15 sedute** (I123): contate sul calendario del banco, con g0 il giorno del comunicato (se non fosse un giorno di "
-     "borsa, il primo giorno di borsa dopo). Alla chiusura di D il segnale è spento se dall'ultima sorpresa restrittiva pubblica a D ci "
+    ("I123", "* **Le 15 sedute** (I123): contate sul calendario del banco, con g0 il primo giorno di borsa alla cui chiusura la riga è "
+     "pubblica (l'ora «pubblica» dell'indice: il giorno del comunicato per una riga pubblica entro le 16 di un giorno di borsa; se il "
+     "giorno non fosse di borsa, o la riga fosse pubblica dopo le 16, il primo giorno di borsa dopo; revisione dell'8 dicembre 2026). "
+     "Alla chiusura di D il segnale è spento se dall'ultima sorpresa restrittiva pubblica a D ci "
      "sono da 0 a 14 sedute (D è g0, …, g14), acceso dalla quindicesima (g15: si ricompra all'apertura di g16). Una sorpresa restrittiva "
      "nuova fa ripartire il conto da lei."),
     ("I152", "* **Le righe di FRED e le indagini** (I152): la riga di DRTSCILM con la data AAAA-MM-01 (MM 1, 4, 7 o 10) è l'indagine di "
@@ -122,7 +132,9 @@ AMBIGUITA: list[tuple[str, str]] = [
     ("I94", "* **Quando è pubblico** (I94): FINRA non scrive il giorno («generally [...] on the third week of the month following»): "
      "nella vista C(m) entra il 25 del mese m + 1 (l'ultimo giorno di borsa di un mese non cade mai prima del 26) e il segnale di fine "
      "mese M chiede proprio C(M − 1), il ritardo della scheda: senza, niente segnale (fuori). Il cambio di FINRA del 13 aprile 2021: la "
-     "serie com'è pubblicata."),
+     "serie com'è pubblicata, senza correzioni; come chiede la scheda (sezione 7), sotto si scrivono la variazione mese su mese più "
+     "grande del credito letto (il mese e la percentuale: la revisione l'ha vista fra giugno e luglio 2021, −18,2%) e quante decisioni "
+     "dal mese del salto in poi hanno nella mediana mesi di prima."),
     ("I94", "* **Il PIL** (I94): per una decisione nel trimestre Q (il trimestre del giorno della decisione) l'annata NOUTPUT del "
      "trimestre Q − 1 della Fed di Filadelfia e il suo ultimo valore (miliardi di dollari all'anno: l'unità non cambia il confronto con la "
      "mediana); nella vista l'annata entra il primo giorno del trimestre dopo il suo. Senza quell'annata (non una più vecchia), niente "
@@ -134,6 +146,13 @@ AMBIGUITA: list[tuple[str, str]] = [
      "nella vista con la data del giorno (la scheda: esce dopo le 16, prima dell'apertura dove si esegue)."),
     ("I95", "* **La mediana** (I95): delle chiusure di COR3M all'ultimo giorno del file in ognuno dei mesi prima di quello di D, le ultime "
      "60 con il valore, almeno 12; dentro se COR3M(D) ≥ la mediana (alla pari dentro)."),
+    ("I95", "* **COR3M prima del 1° luglio 2021 è ricostruito dopo** (I95; precisazione prima del calcolo dell'8 dicembre 2026, nella "
+     "scheda): la CBOE lo pubblica dal 1° luglio 2021 (comunicato «Cboe Announces Launch of New Cboe 3-Month Implied Correlation "
+     "Index»); i valori dal 2006 sono calcolati dopo, con il metodo e le 50 azioni scelti nel 2021 (nel file apertura, massimo, minimo e "
+     "chiusura sono uguali fino al 16 aprile 2021). Le decisioni prima del luglio 2021 leggono un valore che allora non era pubblico, e "
+     "le mediane fino al 2024 hanno fine mese di prima. **La decisione resta sul periodo intero**, come dice la scheda; si contano le "
+     "decisioni prima del luglio 2021 (e quelle dopo con fine mese ricostruite nella mediana) e accanto, da leggere e senza cambiare "
+     "l'esito, c'è l'esame da sola rifatto sul solo periodo pubblicato (dal 1° luglio 2021 al 31 dicembre 2024)."),
     ("I99", "* **I prezzi del segnale** (I99): le chiusure rettificate di Yahoo (`yahoo.prezzi`, colonna «rettificata») dello SPY e "
      "dell'IEF, chieste dal 1° gennaio 2009 al 31 dicembre 2024, nella vista con la data del giorno. Il rapporto fra due chiusure "
      "rettificate non dipende dai dividendi dopo (la rettifica di Yahoo è moltiplicativa). Gli ordini restano quelli del banco (Alpaca)."),
@@ -322,14 +341,18 @@ def tabella_sorprese(righe: pd.DataFrame, comunicati: Sequence[date]) -> tuple[p
 def dopo_la_sorpresa(vista: Vista, giorno: date, p: Mapping[str, Any]) -> bool:
     """Scheda I123: spento alle chiusure g0 … g14 dell'ultima sorpresa restrittiva (MP1 > 0) pubblica a `giorno`, acceso altrimenti."""
     t = vista.extra("sorprese")
-    restrittive = [c for c, x in zip(t["comunicato"], t["mp1"].to_numpy(float)) if math.isfinite(x) and x > 0 and c <= giorno]
-    if not restrittive:
+    chiusura = datetime.combine(giorno, CHIUSURA)
+    quando = [q.to_pydatetime() for q, x in zip(t.index, t["mp1"].to_numpy(float))
+              if math.isfinite(x) and x > 0 and q.to_pydatetime() <= chiusura]
+    if not quando:
         return True
-    g0 = max(restrittive)
+    q = max(quando)                           # l'ultima sorpresa restrittiva pubblica, per l'ora in cui lo è
     giorni = vista.giorni
-    if not giorni or g0 < giorni[0]:
+    if not giorni or q.date() < giorni[0]:
         return True                           # prima del calendario: le sue sedute sono finite prima della prima decisione
-    sedute = bisect.bisect_right(giorni, giorno) - 1 - bisect.bisect_left(giorni, g0)
+    # g0: il primo giorno di borsa alla cui chiusura la riga è pubblica (lo stesso giorno entro le 16, altrimenti il giorno di borsa dopo)
+    i0 = bisect.bisect_left(giorni, q.date()) if q.time() <= CHIUSURA else bisect.bisect_right(giorni, q.date())
+    sedute = bisect.bisect_right(giorni, giorno) - 1 - i0
     return sedute >= p["sedute"]
 
 
@@ -398,34 +421,93 @@ def riserva_dei_margini(vista: Vista, giorno: date, p: Mapping[str, Any]) -> boo
     if x is None:
         return None
     primo = min(credito)
-    prima, (a, m) = [], (giorno.year, giorno.month)
+    prima, mesi_c, (a, m) = [], [], (giorno.year, giorno.month)
     while True:
         a, m = aggiungi_mesi(a, m, -1)
         if date(*aggiungi_mesi(a, m, -1), 1) < primo:
             break
         prima.append(x_del_mese(credito, annate, a, m))
+        mesi_c.append(date(*aggiungi_mesi(a, m, -1), 1))                    # il mese del credito di quella fine mese
     med = mediana_degli_ultimi(reversed(prima), p["mesi"], p["minimo"])
-    return None if med is None else x <= med
+    if med is None:
+        return None
+    salto = SALTI.get("I94")                  # solo per contare (la scheda: si scrive, non si corregge)
+    if salto is not None and date(*aggiungi_mesi(giorno.year, giorno.month, -1), 1) >= salto:
+        nella = [mc for mc, v in zip(reversed(mesi_c), reversed(prima)) if v is not None and math.isfinite(v)][-p["mesi"]:]
+        if nella and min(nella) < salto:
+            _segna("I94", "a_cavallo", {giorno})
+    return x <= med
 
 
 # --- I95: la correlazione attesa (COR3M) ---------------------------------------------------------------------------------------------
+def fine_mese_con_le_date(s: pd.Series, giorno: date) -> list[tuple[date, float]]:
+    """Le fine mese di `s` (indice di date in ordine) prima del mese di `giorno`, con il loro giorno, in ordine di tempo."""
+    x = s[[d < date(giorno.year, giorno.month, 1) for d in s.index]]
+    return [(d, float(x.loc[d])) for d in l1.ultimi_dei_mesi(list(x.index))]
+
+
 def fine_mese_prima(s: pd.Series, giorno: date) -> list[float]:
     """I valori di `s` (indice di date in ordine) all'ultimo giorno di ogni mese prima di quello di `giorno`, in ordine di tempo."""
-    x = s[[d < date(giorno.year, giorno.month, 1) for d in s.index]]
-    fini = l1.ultimi_dei_mesi(list(x.index))
-    return [float(x.loc[d]) for d in fini]
+    return [v for _, v in fine_mese_con_le_date(s, giorno)]
 
 
 def correlazione_attesa(vista: Vista, giorno: date, p: Mapping[str, Any]) -> bool | None:
-    """Scheda I95: dentro se COR3M del giorno è almeno la mediana delle fine mese prima."""
+    """Scheda I95: dentro se COR3M del giorno è almeno la mediana delle fine mese prima. Si contano (non decidono) le decisioni prima
+    del 1° luglio 2021, con COR3M ricostruito dopo, e quelle dopo con fine mese ricostruite nella mediana."""
     s = vista.extra("cor3m")
     oggi = chiusura_entro(s, giorno, p["vecchio"])
     if oggi is None:
         return None
     if oggi[1] != giorno:
         _segna("I95", "vecchio", {giorno})
-    med = mediana_degli_ultimi(fine_mese_prima(s, giorno), p["mesi"], p["minimo"])
-    return None if med is None else oggi[0] >= med
+    fini = fine_mese_con_le_date(s, giorno)
+    med = mediana_degli_ultimi([v for _, v in fini], p["mesi"], p["minimo"])
+    if med is None:
+        return None
+    if giorno < COR3M_PUBBLICATO:
+        _segna("I95", "ricostruito", {giorno})
+    else:
+        nella = [d for d, v in fini if math.isfinite(v)][-p["mesi"]:]
+        if nella and min(nella) < COR3M_PUBBLICATO:
+            _segna("I95", "mediana_ricostruita", {giorno})
+    return oggi[0] >= med
+
+
+def esame_pubblicato(c: dict, e: dict) -> dict | None:
+    """I95, da leggere e senza cambiare l'esito: l'esame da sola rifatto sul solo periodo in cui COR3M era pubblicato (dal 1° luglio
+    2021), una volta per calcolo."""
+    if "esame_pubblicato" not in c:
+        c["esame_pubblicato"] = banco.esame_dal(c, e["tutte_o"], COR3M_PUBBLICATO) if "tutte_o" in e else None
+    return c["esame_pubblicato"]
+
+
+def righe_accanto(codice: str, c: dict, e: dict) -> list[str]:
+    """Le letture accanto di un'idea di questo lotto (da leggere, non decidono). I95: le decisioni prima del luglio 2021 e l'esame da sola
+    sul solo periodo pubblicato di COR3M (scheda I95, precisazione dell'8 dicembre 2026)."""
+    if codice != "I95" or c.get("g") is None:
+        return []
+    prima = sum(d < COR3M_PUBBLICATO for d, _ in c["decisioni"])
+    testa = (f"* **COR3M ricostruito prima del 1° luglio 2021** (da leggere, non decide: la decisione resta sul periodo intero): "
+             f"decisioni prima del luglio 2021 {prima} su {len(c['decisioni'])}")
+    ep = esame_pubblicato(c, e)
+    if ep is None:
+        return [testa + "; sul solo periodo pubblicato meno di 60 giorni: niente esame."]
+    gp = ep["go"]["costi"]
+    return [testa + f". **L'esame da sola sul solo periodo pubblicato** (dal {gp.index.min()} al {gp.index.max()}, {len(gp)} giorni): "
+            + banco.riga_esame(ep) + "."]
+
+
+def righe_esito(codice: str, c: dict, e: dict) -> list[str]:
+    """Accanto all'esito (da leggere, non lo cambia). I95: l'esito sul solo periodo in cui COR3M era pubblicato."""
+    if codice != "I95" or c.get("g") is None:
+        return []
+    ep = esame_pubblicato(c, e)
+    if ep is None:
+        return []
+    return [f"* Sul solo periodo in cui COR3M era pubblicato (dal 1° luglio 2021; da leggere, non decide): da sola "
+            f"{banco.esito(ep['passa'])}"
+            + ("; **un sì che regge solo sugli anni ricostruiti va detto al revisore e al proprietario**" if e["passa"] and not ep["passa"]
+               else "") + "."]
 
 
 # --- I99: le obbligazioni e la borsa -----------------------------------------------------------------------------------------------------
@@ -602,10 +684,36 @@ def carica_i94(finta: bool = False, simboli: Sequence[str] = ()) -> dict[str, An
     else:
         credito, tolte_c = margine.credito()
         pil, tolte_p = margine.pil()
+    CONTATI.pop("I94", None)                  # i conteggi di questo calcolo
+    salto = salto_piu_grande(credito)
+    if salto is None:
+        SALTI.pop("I94", None)
+        riga_salto = "variazione mese su mese più grande del credito: nessuna (meno di due mesi di fila)"
+    else:
+        SALTI["I94"] = salto[0]
+        riga_salto = (f"variazione mese su mese più grande del credito: {salto[0]:%Y-%m} {salto[1]:+.1%} (da "
+                      f"{date(*aggiungi_mesi(salto[0].year, salto[0].month, -1), 1):%Y-%m}); la serie com'è pubblicata, senza correzioni "
+                      "(quante decisioni hanno nella mediana mesi prima del salto: nella riga dei contati)")
     _info("I94", [f"FINRA: {len(credito)} mesi con il credito, da {min(credito.index):%Y-%m} a {max(credito.index):%Y-%m} (tolti "
-                  f"{tolte_c} mesi dopo novembre 2024)", f"Fed di Filadelfia: {len(pil)} annate fino a «{pil['annata'].iloc[-1]}» "
-                                                     f"(tolte {tolte_p} annate che varrebbero dal 2025)"])
+                  f"{tolte_c} mesi dopo novembre 2024)", riga_salto,
+                  f"Fed di Filadelfia: {len(pil)} annate fino a «{pil['annata'].iloc[-1]}» (tolte {tolte_p} annate che varrebbero dal "
+                  "2025)"])
     return {"credito_margine": tabella_credito(credito), "pil": pil}
+
+
+def salto_piu_grande(credito: pd.Series) -> tuple[date, float] | None:
+    """I94: la variazione mese su mese più grande (in valore assoluto) del credito, C(m) / C(m − 1) − 1 su due mesi di calendario di
+    fila: il mese m e la variazione; None senza due mesi di fila."""
+    c = {m: float(v) for m, v in zip(credito.index, credito.to_numpy(float))}
+    meglio = None
+    for m, v in sorted(c.items()):
+        x0 = c.get(date(*aggiungi_mesi(m.year, m.month, -1), 1))
+        if x0 is None or not (math.isfinite(x0) and math.isfinite(v)) or x0 <= 0:
+            continue
+        x = v / x0 - 1.0
+        if meglio is None or abs(x) > abs(meglio[1]):
+            meglio = (m, x)
+    return meglio
 
 
 def tabella_credito(credito: pd.Series) -> pd.DataFrame:
@@ -616,7 +724,12 @@ def tabella_credito(credito: pd.Series) -> pd.DataFrame:
 
 def carica_i95(finta: bool = False, simboli: Sequence[str] = ()) -> dict[str, Any]:
     x = _cboe("COR3M", finta, COR3M_DAL)
-    _info("I95", [f"COR3M della CBOE: {sum(d <= banco.FINO for d in x.index)} chiusure fino al 2024, dal {x.index[0]}"])
+    CONTATI.pop("I95", None)                  # i conteggi di questo calcolo
+    dentro = [d for d in x.index if d <= banco.FINO]
+    ricostruite = sum(d < COR3M_PUBBLICATO for d in dentro)
+    _info("I95", [f"COR3M della CBOE: {len(dentro)} chiusure fino al 2024, dal {x.index[0]}; **prima del 1° luglio 2021 i valori sono "
+                  f"ricostruiti dopo dalla CBOE** (pubblicato dal 1° luglio 2021): {ricostruite} chiusure ricostruite, "
+                  f"{len(dentro) - ricostruite} pubblicate dal 1° luglio 2021 al 2024"])
     return {"cor3m": x}
 
 

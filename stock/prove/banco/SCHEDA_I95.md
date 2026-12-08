@@ -58,3 +58,11 @@ metodo normale la previsione «evaporates when the estimation window is shortene
 * **Il 2016-2017 è dentro il campione dello studio** (1996-2017): non è una conferma per quei due anni.
 * **Il secondo campione (1994-2015, `METODO.md` sezione 4)**: COR3M parte nel 2006; se l'idea passa uno dei due esami, si calcola anche il
   2011-2015 prima del revisore; sono anni dello studio: si leggono e basta.
+* **Precisazione prima del calcolo (8 dicembre 2026)**, dopo la revisione separata dei lotti 3-5: **COR3M prima del 1° luglio 2021 è
+  ricostruito dopo.** La CBOE ha cominciato a pubblicarlo il 1° luglio 2021 (comunicato «Cboe Announces Launch of New Cboe 3-Month
+  Implied Correlation Index»); i valori dal 2006 sono calcolati dopo, con il metodo e le 50 azioni scelti nel 2021 (nel file apertura,
+  massimo, minimo e chiusura sono uguali fino al 16 aprile 2021: un valore solo al giorno). I prezzi delle opzioni da cui viene erano
+  pubblici, l'indice no. **La decisione resta sul periodo intero**, come dice questa scheda (sezioni 3 e 4); nei risultati si scrivono
+  accanto, da leggere e senza cambiare l'esito: quante decisioni cadono prima del luglio 2021 (e quante dopo hanno nella mediana fine
+  mese di prima), e **l'esame da sola rifatto sul solo periodo pubblicato** (dal 1° luglio 2021 al 31 dicembre 2024). Un esito che
+  regge solo sugli anni ricostruiti va detto al revisore e al proprietario.

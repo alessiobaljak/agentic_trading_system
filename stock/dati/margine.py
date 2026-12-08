@@ -87,13 +87,15 @@ def leggi_pil(contenuto: bytes) -> tuple[pd.DataFrame, int]:
 
 def credito() -> tuple[pd.Series, int]:
     try:
-        return leggi_finra(file_pubblici.scarica(URL_FINRA, "finra", "margin-statistics.xlsx"))
+        return file_pubblici.scarica_e_leggi(URL_FINRA, "finra", "margin-statistics.xlsx", leggi_finra)
     except (ValueError, KeyError) as e:
-        raise SystemExit(f"FINRA: il file dei conti a margine non si legge ({str(e)[:150]}). Il calcolo non va avanti senza.") from e
+        raise SystemExit(f"FINRA: il file dei conti a margine non si legge ({str(e)[:150]}). Il calcolo non va avanti senza: rilanciare il "
+                         "lavoro (il file non letto non resta nella cache).") from e
 
 
 def pil() -> tuple[pd.DataFrame, int]:
     try:
-        return leggi_pil(file_pubblici.scarica(URL_PIL, "filadelfia", "noutputqvqd.xlsx"))
+        return file_pubblici.scarica_e_leggi(URL_PIL, "filadelfia", "noutputqvqd.xlsx", leggi_pil)
     except (ValueError, KeyError) as e:
-        raise SystemExit(f"Fed di Filadelfia: il file NOUTPUT non si legge ({str(e)[:150]}). Il calcolo non va avanti senza.") from e
+        raise SystemExit(f"Fed di Filadelfia: il file NOUTPUT non si legge ({str(e)[:150]}). Il calcolo non va avanti senza: rilanciare il "
+                         "lavoro (il file non letto non resta nella cache).") from e

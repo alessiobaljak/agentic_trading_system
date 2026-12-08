@@ -1,7 +1,7 @@
 """Test dei segnali del lotto 5 del banco di prova (`stock/prove/banco_lotto5.py`, schede in `stock/prove/banco/SCHEDA_Ixxx.md`): per
-ogni idea, su dati finti piccoli, i numeri calcolati a mano, il verso della scheda e niente di quello che è pubblico dopo la decisione; le
-due idee non registrate e il perché; poi ogni idea registrata gira con --finta (con le fonti finte del banco più i fondi delle schede, e
-come le lancia la riga di comando). Senza rete."""
+ogni idea, su dati finti piccoli, i numeri calcolati a mano, il verso della scheda e niente di quello che è pubblico dopo la decisione; la
+I126 e la I97, registrate l'8 dicembre 2026 con i due allargamenti della forma D (k «variabile» e la coppia fissa); poi ogni idea
+registrata gira con --finta (con le fonti finte del banco più i fondi delle schede, e come le lancia la riga di comando). Senza rete."""
 from __future__ import annotations
 
 import math
@@ -73,16 +73,17 @@ def p_di(codice: str, **altro) -> dict:
 
 # --- la registrazione e le idee non registrate ---------------------------------------------------------------------------------------
 def test_le_idee_registrate_con_la_forma_d_i_fondi_e_la_scheda():
-    assert l5.REGISTRATE == ("I139", "I141") and set(l5.NON_REGISTRATE) == {"I126", "I97"}
+    assert l5.REGISTRATE == ("I139", "I141", "I126", "I97") and l5.NON_REGISTRATE == {}
     tutte = banco.carica_lotti()
-    assert {"I139", "I141"} <= set(tutte) and not {"I126", "I97"} & set(tutte)
+    assert set(l5.REGISTRATE) <= set(tutte)
     for codice in l5.REGISTRATE:
         idea = banco.SEGNALI[codice]
         p = idea.parametri
-        assert idea.forma == "D" and p["passo"] == "mese" and p["verso"] == 1, codice
+        assert idea.forma == "D" and p["passo"] == "mese", codice
+        assert p.get("verso") == (1 if codice in ("I139", "I141") else None), codice     # gli allargamenti della forma D non hanno il verso
         assert (RADICE / "stock" / "prove" / p["scheda"]).exists()
         banco.verifica_parametri("D", p)
-        assert len(l5.ambiguita_di(codice)) >= 4, codice
+        assert len(l5.ambiguita_di(codice)) >= 3, codice
     i139 = banco.SEGNALI["I139"].parametri
     assert len(i139["fondi"]) == 37 == len(set(i139["fondi"])) and i139["k"] == 4 == math.ceil(37 / 10) and i139["mesi"] == 36
     assert {"SPY", "QQQ", "XLRE", "KIE", "XTN"} <= set(i139["fondi"]) and "XLC" not in i139["fondi"]   # XLC nasce nel 2018
@@ -91,18 +92,30 @@ def test_le_idee_registrate_con_la_forma_d_i_fondi_e_la_scheda():
     assert i141.parametri["fondi"] == ("IWC", "SPY") and i141.parametri["k"] == 1 and i141.carica is l1.carica_dtb3
     assert i141.parametri["famiglia"] == "piccole contro grandi"
     # le ambiguità di un lotto non valgono per gli altri
-    assert not l5.ambiguita_di("I120") and not l5.ambiguita_di("I126") and not l4b.ambiguita_di("I139") and not l1.ambiguita_di("I141")
+    assert not l5.ambiguita_di("I120") and not l5.ambiguita_di("I127") and not l4b.ambiguita_di("I139") and not l1.ambiguita_di("I141")
 
 
-def test_le_due_idee_non_registrate_dicono_perche():
-    assert "terzi mesi" in l5.NON_REGISTRATE["I126"] and "k fisso" in l5.NON_REGISTRATE["I126"]
-    assert "scelta_i126" in l5.NON_REGISTRATE["I126"]
-    assert "allo scoperto" in l5.NON_REGISTRATE["I97"] and "25%" in l5.NON_REGISTRATE["I97"] and "50%" in l5.NON_REGISTRATE["I97"]
-    # il banco rifiuta davvero quello che le due schede chiederebbero
-    with pytest.raises(ValueError):                                       # I126: tutti i 10 fondi
+def test_le_due_idee_dell_8_dicembre_con_le_forme_nuove():
+    # la I126: k «variabile» (3 fondi o tutti e 10, mese per mese); la forma D con k fisso continua a rifiutare 10 fondi su 10
+    i126 = banco.SEGNALI["I126"]
+    assert i126.parametri["k"] == banco.VARIABILE and i126.parametri["fondi"] == l5.SETTORI and i126.parametri["fondi_scelti"] == 3
+    assert i126.funzione is l5.mesi_con_notizie and i126.carica is None and i126.parametri["famiglia"] == "settori"
+    with pytest.raises(ValueError):
         banco.registra("I126", "D", lambda *a: {}, {"verso": 1, "k": 10, "fondi": l5.SETTORI}, segnali={})
-    with pytest.raises(ValueError):                                       # I97: metà del conto per lato nella forma E
+    # la I97: la coppia fissa ANGL comprato e HYG venduto, nessun segnale; la forma E continua a rifiutare metà del conto per lato
+    i97 = banco.SEGNALI["I97"]
+    assert i97.parametri["coppia"] == ("ANGL", "HYG") and i97.funzione is banco.nessun_segnale and i97.carica is None
+    assert i97.parametri["famiglia"] == "obbligazioni delle aziende" and "fondi" not in i97.parametri and "k" not in i97.parametri
+    with pytest.raises(ValueError):
         banco.registra("I97", "E", lambda *a: [], {"quota": 0.5}, segnali={})
+    scheda = (RADICE / "stock" / "prove" / "banco" / "SCHEDA_I97.md").read_text()
+    assert "**50% del valore del conto**" in scheda and "nessun parametro" in scheda.lower()
+    banco_md = (RADICE / "stock" / "prove" / "BANCO.md").read_text()
+    assert "D, due allargamenti (8 dicembre 2026, prima del calcolo, per le schede I126 e I97)" in banco_md
+    # le ambiguità: la forma di ogni idea, e quelle del lotto non valgono per le altre
+    assert any("tutti i 10" in t and "t − 2" in t for t in l5.ambiguita_di("I126"))
+    assert any("ANGL comprato e HYG venduto" in t for t in l5.ambiguita_di("I97"))
+    assert not any("I dati** (lotto 5)" in t for t in l5.ambiguita_di("I97"))
 
 
 def test_le_ambiguita_dicono_il_primo_mese_e_il_dtb3():
@@ -256,6 +269,36 @@ def test_i126_senza_un_fondo_o_senza_lo_spy_niente():
     assert l5.scelta_i126(dati_i126(togli="XLE").vista(FEB), FEB, l5.SETTORI) == sorted(l5.SETTORI)   # il terzo mese non guarda
 
 
+def test_i126_nel_banco_i_mesi_con_3_fondi_e_con_tutti_e_10():
+    """La forma D con k «variabile» sui dati della prova a mano: febbraio i 3 più alti di gennaio, marzo tutti e 10, aprile i 3 più bassi
+    di febbraio, a pesi uguali; un fondo senza la chiusura del giorno della decisione: il mese in contanti (anche un terzo mese)."""
+    cal = feriali("2015-11-02", "2016-05-31")
+    idea = banco.SEGNALI["I126"]
+    d = dati_i126()
+    decisioni = banco.giorni_della_decisione(cal, "mese")[:4]
+    piano = banco.piano_d(idea, d, decisioni)
+    assert piano["piani"][GEN] == {s: pytest.approx(1 / 3) for s in ("XLB", "XLF", "XLK")}
+    assert piano["piani"][FEB] == {s: pytest.approx(0.1) for s in l5.SETTORI}
+    assert piano["piani"][MAR] == {s: pytest.approx(1 / 3) for s in ("XLB", "XLI", "XLY")}
+    assert not piano["mancanti"] and [len(piano["scelti"][g]) for g in (GEN, FEB, MAR, APR)] == [3, 10, 3, 3]
+    senza = dati_di(cal, {**{s: d.chiusure[s].dropna() for s in d.chiusure.columns}, "XLE": d.chiusure["XLE"].drop(FEB).dropna()})
+    p2 = banco.piano_d(idea, senza, decisioni)
+    assert p2["senza_chiusura"] == [FEB] and p2["piani"][FEB] == {} and p2["piani"][GEN] == piano["piani"][GEN]
+
+
+def test_i126_non_vede_i_dati_dopo_la_decisione():
+    cal, barre, rett, extra = _dati_finti("I126")
+    idea = banco.SEGNALI["I126"]
+    fondi = sorted(idea.parametri["fondi"])
+    decisioni = [g for g, _ in banco.giorni_della_decisione(cal, "mese")]
+    pieno = banco.Dati(cal, barre, rett, extra)
+    scelte = {g: idea.funzione(pieno.vista(g), g, fondi, idea.parametri) for g in decisioni}
+    assert {len(v) for v in scelte.values() if v} == {3, 10} and len({tuple(v) for v in scelte.values() if v and len(v) == 3}) > 5
+    for D in [g for g in decisioni if date(2017, 1, 1) <= g <= date(2023, 12, 31)][::4]:
+        altri = {s: x * np.where(np.array([g > D for g in x.index]), 3.0, 1.0) for s, x in rett.items()}   # i prezzi dopo D ×3
+        assert idea.funzione(banco.Dati(cal, barre, altri, extra).vista(D), D, fondi, idea.parametri) == scelte[D], D
+
+
 # --- niente dopo la decisione, sui dati finti di ogni idea -------------------------------------------------------------------------
 TUTTI_I_FONDI = [*l5.FONDI_I139, l5.PICCOLE]
 
@@ -269,7 +312,7 @@ def _dati_finti(codice: str):
     return cal, barre, rett, extra
 
 
-@pytest.mark.parametrize("codice", l5.REGISTRATE)
+@pytest.mark.parametrize("codice", ("I139", "I141"))
 def test_le_idee_non_vedono_i_dati_dopo_la_decisione(codice):
     cal, barre, rett, extra = _dati_finti(codice)
     idea = banco.SEGNALI[codice]
@@ -332,16 +375,59 @@ def test_i141_gira_con_la_prova_finta(con_i_fondi):
 
 @pytest.mark.parametrize("codice", l5.REGISTRATE)
 def test_la_prova_finta_del_banco_com_e_gira(codice):
-    """Senza i fondi nelle fonti finte (come oggi la riga di comando): gira fino in fondo; se i fondi mancano, tutti i mesi in contanti."""
+    """Le fonti finte del banco com'è, come la riga di comando: dall'8 dicembre 2026 hanno i prezzi finti dei fondi della scheda della
+    forma D (`banco.fondi_della_scheda`), e ogni idea gira fino in fondo con le posizioni."""
     out = banco.esegui(codice, finta=True)
     c = out["c"]
-    assert len(c["decisioni"]) == 107
-    if c["g"] is None:
-        assert len(c["piano"]["mancanti"]) == 107 and any(x.startswith(("IWC", "XLB")) for x in c["senza"])
+    assert len(c["decisioni"]) == 107 and c["g"] is not None and not c["senza"], codice
 
 
-def test_il_programma_dalla_riga_di_comando_trova_le_idee_del_lotto_5():
-    r = subprocess.run([sys.executable, "-m", "stock.prove.banco", "--idea", "I141", "--finta"], cwd=RADICE, capture_output=True,
+@pytest.mark.parametrize("codice", ("I141", "I126", "I97"))
+def test_il_programma_dalla_riga_di_comando_trova_le_idee_del_lotto_5(codice):
+    r = subprocess.run([sys.executable, "-m", "stock.prove.banco", "--idea", codice, "--finta"], cwd=RADICE, capture_output=True,
                        text=True, timeout=600, check=False)
     assert r.returncode == 0, r.stderr[-2000:]
-    assert "I141" in r.stdout and "prova locale" in r.stdout.lower()
+    assert f"PROVA LOCALE del banco (idea {codice}, forma D)" in r.stdout and "nessuna posizione" not in r.stdout
+
+
+
+def test_i126_gira_con_la_prova_finta():
+    out = banco.esegui("I126", finta=True)
+    c = out["c"]
+    r = c["out"]["costi"]
+    assert c["forma"] == "D" and c["inizio"] == date(2016, 2, 1) and not c["piano"]["mancanti"]
+    quanti = [len(v) for _, v in sorted(c["piano"]["scelti"].items())]
+    # da fine gennaio 2016: febbraio 3 fondi, marzo 10, aprile 3, ...; i terzi mesi (decisioni di fine febbraio, maggio, agosto, novembre)
+    assert quanti[:6] == [3, 10, 3, 3, 10, 3] and quanti.count(10) == 36 and quanti.count(3) == 71
+    assert set(r.esecuzioni["simbolo"]) <= set(l5.SETTORI) and set(r.esecuzioni["giorno"]) <= {b for _, b in c["decisioni"]}
+    marzo = r.esecuzioni[r.esecuzioni["giorno"] == date(2016, 3, 1)]
+    testo = "\n".join(out["testo"])
+    assert len(marzo) >= 7 and "Il numero dei fondi dal segnale" in testo and "I mesi** (I126" in testo
+
+
+def test_i97_gira_con_la_prova_finta_la_coppia_all_asta_di_chiusura():
+    out = banco.esegui("I97", finta=True)
+    c = out["c"]
+    r = c["out"]["costi"]
+    es = r.esecuzioni
+    assert c["forma"] == "D" and c["asta"] and c["inizio"] == date(2016, 1, 4) and set(es["simbolo"]) == {"ANGL", "HYG"}
+    f = banco.fonti_finte(fondi=["ANGL", "HYG"])
+    barre, _, _ = f.prezzi(["ANGL", "HYG"])
+
+    def prezzo(s, g, colonna):
+        b = barre[s]
+        return float(b[colonna][[x == g for x in banco.controlli.date_ny(b.index)]].iloc[0])
+    primo = es[es["giorno"] == date(2016, 1, 4)].set_index("simbolo")
+    # l'ingresso all'apertura del 4 gennaio 2016: metà del conto in ciascuno, con le chiusure del 31 dicembre 2015
+    assert primo.loc["ANGL", "quantita"] == int(50_000 / prezzo("ANGL", date(2015, 12, 31), "close"))
+    assert primo.loc["HYG", "quantita"] == -int(50_000 / prezzo("HYG", date(2015, 12, 31), "close"))
+    assert primo.loc["ANGL", "prezzo"] == pytest.approx(prezzo("ANGL", date(2016, 1, 4), "open") * 1.0007)
+    # i riporti all'asta di chiusura dell'ultimo giorno di borsa del mese, al prezzo di chiusura
+    gen = es[es["giorno"] == date(2016, 1, 29)].set_index("simbolo")
+    for s in gen.index:
+        lato = 1.0007 if gen.loc[s, "quantita"] > 0 else 0.9993
+        assert gen.loc[s, "prezzo"] == pytest.approx(prezzo(s, date(2016, 1, 29), "close") * lato)
+    assert c["registri"]["costi"]["riporti a metà"] == 107 and c["out"]["costi"].fine["azioni"]["HYG"] < 0
+    testo = "\n".join(out["testo"])
+    assert "coppia fissa di fondi: ANGL comprato e HYG venduto" in testo and "I due fondi della coppia da soli" in testo
+    assert "Quello che la coppia non copre** (I97" in testo

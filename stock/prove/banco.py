@@ -15,13 +15,20 @@ prima di qualsiasi calcolo) e la scheda di ogni idea (`banco/SCHEDA_Ixxx.md`, co
   fondo diverso dallo SPY, per esempio IWM, SVXY, SHY); `quota` «variabile» (la funzione dà la quota del conto nel fondo, da 0 a 0,98, o
   `Quota(quota, soglia)` con la soglia di ribilanciamento di quel giorno; `soglia` dei parametri, se no); il passo «notte» (comprato
   all'asta di chiusura del giorno e venduto all'asta di apertura del giorno di borsa dopo, `simula_notte`), con facoltativi `costi` (lo
-  scarto e lo slittamento di un ordine d'asta, se la scheda li fissa) e `prezzi` (il nome dei dati in più con l'apertura e la chiusura
+  scarto e lo slittamento di un ordine d'asta, se la scheda li fissa: **da leggere accanto**, l'esito si decide con i costi di due ordini
+  a mercato del banco, `BANCO.md`, precisazione dell'8 dicembre 2026) e `prezzi` (il nome dei dati in più con l'apertura e la chiusura
   ufficiali, se la scheda non vuole le barre di Alpaca).
 * **C** (un evento seguito per N giorni, coperto con lo SPY): `funzione(vista, parametri) -> [Evento(simbolo, pubblicato)]`, con
   `pubblicato` la data e l'ora (di New York, o con il fuso) in cui l'evento è pubblico; parametri: `verso`, `giorni` (N), `universo`
   («sp500», o None se la scheda dice altro). Una scheda che decide il verso o N evento per evento (la I121: il verso dal punteggio; la
-  I80: N è il mese) li scrive nell'evento (`Evento(simbolo, pubblicato, verso, giorni)`); senza, valgono quelli dei parametri.
-* **D** (rotazione fra fondi): `funzione(vista, giorno, fondi, parametri) -> {fondo: valore}`; parametri: `fondi`, `k`, `verso`.
+  I80: N è il mese) li scrive nell'evento (`Evento(simbolo, pubblicato, verso, giorni)`); senza, valgono quelli dei parametri. **Il suo
+  allargamento di `BANCO.md`** (8 dicembre 2026, per la I149): `ordini` «asta di chiusura» (`ASTA`), l'ingresso e l'uscita all'asta di
+  chiusura (pubblico prima delle 15:50 di un giorno di borsa: l'asta di quel giorno), con le barre «all'asta» della prova 73 (`all_asta`).
+* **D** (rotazione fra fondi): `funzione(vista, giorno, fondi, parametri) -> {fondo: valore}`; parametri: `fondi`, `k`, `verso`. **I due
+  allargamenti di `BANCO.md`** (8 dicembre 2026, per la I126 e la I97): `k` «variabile» (la funzione dà l'elenco dei fondi da tenere, da
+  uno a tutti, a pesi uguali; niente `verso`); `coppia` (comprato, venduto): la coppia fissa di fondi della prova 63, il 50% del conto per
+  parte riportato a metà all'asta di chiusura dell'ultimo giorno di borsa di ogni mese, senza segnale (la funzione registrata, per esempio
+  `nessun_segnale`, non si chiama; niente `fondi`, `k` né `verso`).
 * **E** (coppie, come C con l'altra azione al posto dello SPY): `funzione(vista, parametri) -> [Coppia(comprata, venduta, apertura,
   chiusura)]`, con `apertura` e `chiusura` i giorni di borsa delle chiusure in cui la scheda decide (chiusura None: aperta fino alla
   fine); parametri: `quota` (la taglia per lato, 0,02), `massimo` (le coppie aperte insieme, 40).
@@ -77,9 +84,10 @@ from stock.prove.p054 import dtb3
 from stock.prove.p055 import arrotondamento
 from stock.prove.p056 import media_t
 from stock.prove.p058 import con_i_contanti, prezzi_rettificati
-from stock.prove.p059 import esito
+from stock.prove.p059 import esame_da_sola, esame_miscela, esito
 from stock.prove.p060 import tabella
 from stock.prove.p070 import (
+    TRIMESTRI_DAL,
     chiudi_alla_fine,
     con_la_fine,
     contro_lo_spy,
@@ -125,8 +133,12 @@ FORMA_B_CON_IL_FONDO = "un fondo dentro o fuori"      # la forma B con un fondo 
 PASSI = ("mese", "settimana", "giorno")
 NOTTE = "notte"                          # B: comprato all'asta di chiusura, venduto all'asta di apertura del giorno di borsa dopo
 PASSI_AMMESSI = {"A": PASSI, "B": (*PASSI, NOTTE), "C": ("giorno",), "D": ("mese",), "E": ("giorno",)}
-VARIABILE = "variabile"                  # B: la quota del conto nel fondo la dà il segnale (entro il 98%)
+VARIABILE = "variabile"                  # B: la quota del conto nel fondo la dà il segnale (entro il 98%); D: k, i fondi dal segnale
 COSTI_D_ASTA = ("mezzo_scarto", "slittamento")   # B con il passo «notte»: quello che la scheda può fissare per un ordine d'asta
+ASTA = "asta di chiusura"                # C: l'ingresso e l'uscita all'asta di chiusura (BANCO.md, allargamento dell'8 dicembre 2026)
+ULTIMA_ORA_ASTA = time(15, 50)           # C all'asta: l'ultimo momento per un ordine all'asta di chiusura della NYSE
+QUOTA_COPPIA = 0.5                       # D, la coppia fissa: il 50% del conto per parte (come la prova 63)
+CONTATORI_COPPIA = ("riporti a metà", "senza la chiusura del giorno")
 PREDEFINITI = {"A": {"passo": "mese", "scelta": "20%"}, "B": {"passo": "giorno"},
                "C": {"passo": "giorno", "universo": "sp500", "simboli": ()}, "D": {"passo": "mese"}, "E": {"passo": "giorno", "quota": QUOTA_EVENTO, "massimo": MASSIMO_EVENTI, "simboli": ()}}
 VARIANTI = (("costi", lambda x: x), ("costi doppi", lambda x: x.raddoppiati()), ("senza costi", lambda x: Costi()))
@@ -137,6 +149,32 @@ FUORI_E = ("dopo il 2024 (periodo chiuso)", "la stessa azione", "senza prezzi", 
            "ingresso dopo il 2024", "chiusura non dopo l'apertura")
 CONTATORI_C = ("titolo già aperto", "oltre il massimo", "senza la chiusura prima dell'ingresso", "zero azioni", "ingressi non partiti",
                "titoli spariti prima dell'uscita", "coperture non partite o sparite")
+# La forma B «dentro o fuori»: la frase sul segnale e sul None, e il resto per la forma B com'è (lo SPY al 98%); con gli allargamenti il
+# testo si adatta (`testo_dentro_o_fuori`, revisione separata dei lotti 3-5, 8 dicembre 2026).
+SEGNALE_B = ("* **Dentro o fuori** (forma B): il segnale si legge a ogni giorno della decisione; None (o un valore non numerico) vuol dire "
+             "senza il segnale, e si sta fuori.")
+TESTO_B = (SEGNALE_B + " Acceso e senza lo SPY: comprate le azioni intere del 98% del valore del conto alla chiusura della decisione "
+           "(`verso_pesi`); acceso e già dentro: niente (le azioni si tengono e il peso si muove con il prezzo, senza ribilanciare); spento: "
+           "venduto tutto. Ordini solo ai cambi, all'apertura del giorno di borsa dopo. Il 2% e i giorni fuori rendono il tasso dei buoni. Da "
+           "leggere: lo SPY oltre i contanti nei giorni dentro e fuori (dentro: più di metà del conto nello SPY alla chiusura prima).")
+# I testi della forma C e della forma D che i loro allargamenti (8 dicembre 2026) cambiano: le forme senza allargamenti li tengono uguali.
+TESTO_C_INGRESSO = ("* **Il giorno dell'ingresso** (forma C): con la data e l'ora di New York della pubblicazione (o con il fuso), lo "
+                    "stesso giorno se è un giorno di borsa e l'ora è prima delle 9:30, altrimenti il primo giorno di borsa dopo la data; "
+                    "**con la sola data (senza l'ora) come se fosse pubblico dopo la chiusura** (il giorno di borsa dopo: la lettura più "
+                    "prudente). Gli ordini si calcolano con la chiusura del giorno di borsa prima dell'ingresso e il valore del conto di "
+                    "allora (noti prima dell'apertura): è la decisione del simulatore alla chiusura prima. **L'uscita** all'apertura del "
+                    "giorno di borsa N giorni dopo l'ingresso (il giorno di borsa numero N dopo); se cade dopo il 31 dicembre 2024 vale "
+                    "la chiusura di quel giorno. Le decisioni (la chiusura prima dell'ingresso) dal 2016.")
+TESTO_C_DA_SOLI = ("* **Il titolo e lo SPY da soli** (forma C, da leggere): per ogni evento entrato, dall'apertura dell'ingresso "
+                   "all'apertura dell'uscita (alla chiusura del 31 dicembre per gli eventi ancora aperti), con le aperture e le chiusure "
+                   "rettificate (`p058.prezzi_rettificati`), prima dei costi: il lato del titolo (con il verso), il lato dello SPY (con "
+                   "il verso opposto) e la somma.")
+TESTO_D = ("* **La rotazione** (forma D): ogni mese, alla chiusura dell'ultimo giorno di borsa, i k fondi con il segnale migliore (verso "
+           "+1: il più alto), a pari valore in ordine alfabetico, a pesi uguali per il 98% del conto (`verso_pesi`, azioni intere; si "
+           "cambia solo dove cambia il numero di azioni). **L'ordine** all'apertura del giorno di borsa dopo (`BANCO.md` non lo dice per "
+           "la forma D: come la forma A). **Se un fondo dell'elenco non ha il segnale o la chiusura del giorno**, quel mese si sta in "
+           "contanti e si conta (la lettura prudente di «comincia quando la storia basta»). Da leggere: il guadagno del mese dopo dei "
+           "fondi scelti meno quello di tutti i fondi dell'elenco a pesi uguali, prima dei costi.")
 AMBIGUITA: list[tuple[str, str]] = [   # (le forme a cui vale, il testo): nei risultati di un'idea vanno quelle della sua forma
     ("ABCDE", "* **I giorni**: i giorni di borsa del calendario di Alpaca dal 2 novembre 2015 al 31 dicembre 2024, chiesti solo fino a lì "
      "(i giorni prima del 2016 servono solo alla storia dei segnali). **I giorni della decisione** sono, dal 1° gennaio 2016: per il passo "
@@ -206,17 +244,8 @@ AMBIGUITA: list[tuple[str, str]] = [   # (le forme a cui vale, il testo): nei ri
      "venduti, a pesi uguali, da chiusura a chiusura fino al giorno della decisione dopo (`p028.ritorno`: un titolo che sparisce si ferma "
      "all'ultimo prezzo prima del buco), prima dei costi, contro lo SPY sugli stessi giorni (la differenza con il t, il beta e l'alfa della "
      "regressione sui periodi, `p070.contro_lo_spy`)."),
-    ("B", "* **Dentro o fuori** (forma B): il segnale si legge a ogni giorno della decisione; None (o un valore non numerico) vuol dire "
-     "senza il segnale, e si sta fuori. Acceso e senza lo SPY: comprate le azioni intere del 98% del valore del conto alla chiusura della "
-     "decisione (`verso_pesi`); acceso e già dentro: niente (le azioni si tengono e il peso si muove con il prezzo, senza ribilanciare); "
-     "spento: venduto tutto. Ordini solo ai cambi, all'apertura del giorno di borsa dopo. Il 2% e i giorni fuori rendono il tasso dei "
-     "buoni. Da leggere: lo SPY oltre i contanti nei giorni dentro e fuori (dentro: più di metà del conto nello SPY alla chiusura prima)."),
-    ("C", "* **Il giorno dell'ingresso** (forma C): con la data e l'ora di New York della pubblicazione (o con il fuso), lo stesso giorno se "
-     "è un giorno di borsa e l'ora è prima delle 9:30, altrimenti il primo giorno di borsa dopo la data; **con la sola data (senza l'ora) "
-     "come se fosse pubblico dopo la chiusura** (il giorno di borsa dopo: la lettura più prudente). Gli ordini si calcolano con la chiusura "
-     "del giorno di borsa prima dell'ingresso e il valore del conto di allora (noti prima dell'apertura): è la decisione del simulatore "
-     "alla chiusura prima. **L'uscita** all'apertura del giorno di borsa N giorni dopo l'ingresso (il giorno di borsa numero N dopo); se cade "
-     "dopo il 31 dicembre 2024 vale la chiusura di quel giorno. Le decisioni (la chiusura prima dell'ingresso) dal 2016."),
+    ("B", TESTO_B),
+    ("C", TESTO_C_INGRESSO),
     ("C", "* **Il 2% e lo SPY** (forma C): azioni del titolo = il 2% del valore del conto diviso la chiusura del titolo, per difetto; SPY = "
      "quelle azioni per la chiusura del titolo divise la chiusura dello SPY, per difetto (come la prova 58); zero azioni: l'evento si salta "
      "e si conta. Lo SPY di tutti gli eventi va in **un solo ordine al giorno** (la somma delle coperture degli eventi aperti meno lo SPY in "
@@ -231,9 +260,7 @@ AMBIGUITA: list[tuple[str, str]] = [   # (le forme a cui vale, il testo): nei ri
      "evento su un titolo già aperto (o ancora in mano) si salta e si conta: un titolo per volta, come la prova 58. **L'S&P 500 del giorno "
      "dell'evento** è quello della data della pubblicazione (se la scheda non dice altro). Un ingresso che non parte (senza la barra, o "
      "rifiutato per il margine) o un titolo chiuso perché sparito perde la copertura alla chiusura dopo, e si conta."),
-    ("C", "* **Il titolo e lo SPY da soli** (forma C, da leggere): per ogni evento entrato, dall'apertura dell'ingresso all'apertura "
-     "dell'uscita (alla chiusura del 31 dicembre per gli eventi ancora aperti), con le aperture e le chiusure rettificate (`p058."
-     "prezzi_rettificati`), prima dei costi: il lato del titolo (con il verso), il lato dello SPY (con il verso opposto) e la somma."),
+    ("C", TESTO_C_DA_SOLI),
     ("E", "* **Le coppie** (forma E, `BANCO.md` aggiunta del 7 dicembre): la funzione della scheda dà ogni coppia con l'azione comprata, "
      "quella venduta e i giorni di borsa delle chiusure in cui la scheda apre e chiude; gli ordini all'apertura del giorno di borsa dopo "
      "(una chiusura dopo l'ultimo giorno: la chiusura del 31 dicembre). L'universo e le condizioni della scheda (per esempio le due "
@@ -245,12 +272,7 @@ AMBIGUITA: list[tuple[str, str]] = [   # (le forme a cui vale, il testo): nei ri
      "salta e si conta, come un titolo già aperto nella forma C): con portafogli che si sovrappongono alcune aperture si saltano, e il "
      "numero si scrive. **Una gamba che non parte o che sparisce** (senza la barra, rifiutata per il margine, chiusa perché sparita): "
      "l'altra gamba si chiude all'apertura dopo la chiusura in cui si vede, e si conta. Da leggere: le due gambe da sole, come la forma C."),
-    ("D", "* **La rotazione** (forma D): ogni mese, alla chiusura dell'ultimo giorno di borsa, i k fondi con il segnale migliore (verso +1: "
-     "il più alto), a pari valore in ordine alfabetico, a pesi uguali per il 98% del conto (`verso_pesi`, azioni intere; si cambia solo "
-     "dove cambia il numero di azioni). **L'ordine** all'apertura del giorno di borsa dopo (`BANCO.md` non lo dice per la forma D: come la "
-     "forma A). **Se un fondo dell'elenco non ha il segnale o la chiusura del giorno**, quel mese si sta in contanti e si conta (la lettura "
-     "prudente di «comincia quando la storia basta»). Da leggere: il guadagno del mese dopo dei fondi scelti meno quello di tutti i fondi "
-     "dell'elenco a pesi uguali, prima dei costi."),
+    ("D", TESTO_D),
 ]
 # Gli allargamenti della forma B (`BANCO.md`, 7 dicembre 2026, prima di qualsiasi calcolo): (quando valgono, il testo); nei risultati
 # solo quelli dei parametri dell'idea («fondo»: un fondo diverso dallo SPY; «variabile»: la quota dal segnale; «notte»: il passo notte).
@@ -271,8 +293,11 @@ AMBIGUITA_B: list[tuple[str, str]] = [
      "chiusura di D** le azioni intere del fondo per la quota del conto (il valore del conto in quel momento, tutto in contanti, per la "
      "quota, diviso la chiusura di D, per difetto: la chiusura di D cambia solo la taglia), al prezzo della chiusura; si vendono tutte "
      "all'**asta di apertura del giorno di borsa dopo**, al prezzo dell'apertura. **I costi di due ordini a mercato** per ogni notte: a "
-     "ogni ordine metà scarto e slittamento sul valore (quelli del banco, `p011.costi_per`, se la scheda non fissa quelli d'asta con "
-     "`costi`) più la commissione di Interactive Brokers «fisso»; doppi con i costi doppi, niente senza costi. **Il segnale** di una notte "
+     "ogni ordine metà scarto e slittamento sul valore, quelli del banco (`p011.costi_per`, come la prova 73 all'asta di chiusura), più "
+     "la commissione di Interactive Brokers «fisso»; doppi con i costi doppi, niente senza costi. **Decidono questi anche quando la scheda "
+     "fissa i costi di un ordine d'asta** (`costi`): vince la regola comune (`BANCO.md`, precisazione dell'8 dicembre 2026, prima del "
+     "calcolo); i costi d'asta della scheda si leggono accanto, con l'esame rifatto con quei costi, e se l'idea passasse solo con quelli "
+     "è una domanda aperta per il revisore e per il proprietario (scritta accanto all'esito). **Il segnale** di una notte "
      "si legge con i dati pubblici alla chiusura del giorno di borsa prima di D (l'ordine d'asta parte prima della chiusura di D, che "
      "quindi non si conosce: la lettura prudente). **I dividendi**: lo stacco di un giorno va a chi ha tenuto la notte prima, accreditato "
      "all'apertura prima della vendita; un frazionamento nella notte moltiplica le azioni (la frazione in contanti). **I prezzi**: le "
@@ -281,9 +306,66 @@ AMBIGUITA_B: list[tuple[str, str]] = [
      "vendita alla prima apertura dopo, e intanto non si compra (si conta). **Ogni ordine d'asta si esegue**: un ordine d'asta non "
      "eseguito (come quelli visti sul demo) nella prova non c'è, un limite da scrivere accanto ai risultati. **I contanti**: il tasso dei "
      "buoni sulla parte del conto in contanti alla chiusura (dopo l'acquisto, circa il 2%); i contanti di giorno non rendono. Da leggere: "
-     "la notte e il giorno del fondo prima dei costi e, se la scheda fissa i costi d'asta, lo Sharpe oltre i contanti con quelli di un "
-     "ordine a mercato del banco."),
+     "la notte e il giorno del fondo prima dei costi e, se la scheda fissa i costi d'asta, lo Sharpe oltre i contanti e i due esami "
+     "rifatti con quei costi."),
 ]
+# Gli allargamenti delle forme C e D (`BANCO.md`, 8 dicembre 2026, prima del calcolo): nei risultati solo quelli dei parametri dell'idea
+# (`ambiguita_di`); i testi qui sotto prendono il posto di quelli della forma che cambiano.
+TESTO_C_INGRESSO_ASTA = (
+    "* **Il giorno dell'ingresso** (forma C all'asta di chiusura, allargamento di `BANCO.md` dell'8 dicembre 2026): con la data e l'ora di "
+    "New York della pubblicazione (o con il fuso), lo stesso giorno se è un giorno di borsa e l'ora è **prima delle 15:50** (l'ultimo "
+    "momento per un ordine all'asta di chiusura della NYSE; la lettura più stretta vale anche per i titoli del Nasdaq), altrimenti il primo "
+    "giorno di borsa dopo la data; **con la sola data (senza l'ora) come se fosse pubblico dopo la chiusura** (il giorno di borsa dopo, "
+    "come la forma C). Si entra all'**asta di chiusura del giorno dell'ingresso**, al prezzo di chiusura. Gli ordini si calcolano con la "
+    "chiusura del giorno di borsa prima dell'ingresso e il valore del conto di allora (noti prima dell'asta: nessun prezzo del giorno "
+    "dell'asta entra nella taglia): è la decisione del simulatore alla chiusura prima. **L'uscita** all'asta di chiusura del giorno di "
+    "borsa N giorni dopo l'ingresso (il giorno di borsa numero N dopo: con N = 1 il giorno di borsa dopo); se cade dopo il 31 dicembre 2024 "
+    "vale la chiusura di quel giorno. Le decisioni (la chiusura prima dell'ingresso) dal 2016.")
+TESTO_C_ASTA = (
+    "* **L'asta di chiusura** (forma C, allargamento di `BANCO.md` dell'8 dicembre 2026, `ordini` «asta di chiusura»): il simulatore delle "
+    "prove 31-73 con le barre «all'asta» della prova 73 (`all_asta`: apertura, massimo e minimo uguali alla chiusura), così l'ordine a "
+    "mercato deciso alla chiusura del giorno di borsa prima si esegue **al prezzo di chiusura del giorno dell'asta**, pagando a ogni ordine "
+    "metà scarto e slittamento sul valore, quelli del banco (`p011.costi_per`, come la prova 73), più la commissione di Interactive Brokers "
+    "«fisso»; doppi con i costi doppi, niente senza costi. **Lo SPY di tutti gli eventi in un solo ordine al giorno, alla stessa asta** (la "
+    "somma con il segno delle coperture degli eventi aperti dopo le entrate e le uscite di quell'asta, meno lo SPY in mano). Il prestito dei "
+    "venduti allo scoperto ogni notte sul valore alla chiusura; i dividendi a chi tiene il titolo alla chiusura prima dello stacco "
+    "(incassati dal comprato, pagati dal venduto, SPY compreso). Il massimo di 40 si conta dopo le uscite della stessa asta. **Ogni ordine "
+    "d'asta si esegue**: un ordine d'asta non eseguito (come quelli visti sul demo) nella prova non c'è, un limite da scrivere accanto ai "
+    "risultati. Un ordine per un titolo senza la barra del giorno dell'asta non si esegue e si conta; la copertura di quell'evento si toglie "
+    "all'asta dopo.")
+TESTO_C_DA_SOLI_ASTA = (
+    "* **Il titolo e lo SPY da soli** (forma C all'asta, da leggere): per ogni evento entrato, dalla chiusura dell'ingresso alla chiusura "
+    "dell'uscita (alla chiusura del 31 dicembre per gli eventi ancora aperti), con le chiusure rettificate (`p058.prezzi_rettificati`: il "
+    "dividendo dentro), prima dei costi: il lato del titolo (con il verso), il lato dello SPY (con il verso opposto) e la somma.")
+TESTO_D_VARIABILE = (
+    "* **La rotazione con il numero dei fondi dato dal segnale** (forma D, primo allargamento di `BANCO.md` dell'8 dicembre 2026, `k` "
+    "«variabile»): ogni mese, alla chiusura dell'ultimo giorno di borsa, il segnale dà l'elenco dei fondi da tenere il mese dopo (da uno a "
+    "tutti i fondi dell'elenco della scheda; un fondo scritto due volte conta una volta), a pesi uguali **sempre per il 98% del conto** "
+    "(`verso_pesi`, azioni intere; si cambia solo dove cambia il numero di azioni); niente verso (sceglie il segnale). **L'ordine** "
+    "all'apertura del giorno di borsa dopo, come la forma D. **Se il segnale non dà un elenco** (None, un elenco vuoto, o un valore che non "
+    "è un elenco di simboli) **o un fondo dell'elenco della scheda non ha la chiusura del giorno**, quel mese si sta in contanti e si conta "
+    "(i due motivi a parte); un fondo che non è nell'elenco della scheda ferma il programma (un errore del segnale). Da leggere: il guadagno "
+    "del mese dopo dei fondi scelti meno quello di tutti i fondi dell'elenco a pesi uguali, prima dei costi (zero nei mesi con tutti i "
+    "fondi), e quanti mesi con quanti fondi.")
+TESTO_D_COPPIA = (
+    "* **La coppia fissa di fondi** (forma D, secondo allargamento di `BANCO.md` dell'8 dicembre 2026, come la prova 63): nessun segnale (la "
+    "funzione registrata non si chiama). **L'ingresso** all'apertura del primo giorno di borsa del 2016: alla chiusura dell'ultimo giorno di "
+    "borsa del 2015 le azioni intere del 50% del valore del conto (tutto in contanti) diviso la chiusura di ciascun fondo, per difetto; il "
+    "primo fondo comprato, il secondo venduto allo scoperto. **Il riporto a metà** all'asta di chiusura dell'ultimo giorno di borsa di ogni "
+    "mese, da gennaio 2016 a novembre 2024: l'ordine deciso alla chiusura del giorno di borsa prima si esegue al prezzo di chiusura (le "
+    "barre «all'asta» della prova 73, `all_asta`); le azioni volute sono il 50% del valore del conto alle chiusure di quel giorno (contanti "
+    "più il comprato meno il venduto, a quelle chiusure) diviso la chiusura di ciascun fondo, per difetto verso lo zero, in azioni di prima "
+    "di un frazionamento che stacca quel giorno (la chiusura per il rapporto del frazionamento: il simulatore riporta poi le azioni); le "
+    "chiusure di quel giorno servono solo alla taglia, come il passo «notte» e la prova 73. Si scambia solo la differenza con le azioni in "
+    "mano. **Senza la chiusura di uno dei due fondi** quel giorno, quel mese non si riporta (le parti restano come sono) e si conta. **A "
+    "fine dicembre 2024** non si riporta: vale la chiusura di tutto del 31 dicembre con i costi d'uscita. **I costi**: a ogni ordine metà "
+    "scarto e slittamento del banco (`p011.costi_per`) più la commissione; il prestito del venduto 0,5% l'anno ogni notte (diviso 252) sul "
+    "valore alla chiusura; doppi con i costi doppi (il prestito all'1%), niente senza costi; i dividendi incassati dal comprato e pagati dal "
+    "venduto; i contanti (compresi i soldi della vendita allo scoperto) al tasso dei buoni; il limite di un conto con margine, 2 volte il "
+    "valore. **Ogni ordine d'asta si esegue** (un limite della prova). Le differenze dalla prova 63, scritte prima: i costi del banco e non "
+    "1 + 2 punti base, il prestito per notte di borsa diviso 252 e non per giorno di calendario diviso 360, le azioni intere, la serie dalla "
+    "prima esecuzione. Da leggere: il fondo comprato, quello venduto e la differenza, mese per mese da chiusura a chiusura (per gennaio 2016 "
+    "dalla chiusura dell'ultimo giorno di borsa del 2015), con le chiusure rettificate, prima dei costi.")
 
 
 # --- l'interfaccia dei segnali ---------------------------------------------------------------------------------------------------------
@@ -322,8 +404,13 @@ def verifica_parametri(forma: str, p: Mapping[str, Any]) -> None:
     """I parametri che la forma vuole, controllati prima del calcolo: un errore qui ferma il programma."""
     if forma not in FORME:
         raise ValueError(f"forma sconosciuta: {forma!r} (A, B, C, D o E)")
-    if forma in "ACD" and p.get("verso") not in (1, -1):
+    d_allargata = forma == "D" and ("coppia" in p or p.get("k") == VARIABILE)   # gli allargamenti della forma D non hanno il verso
+    if forma in "ACD" and not d_allargata and p.get("verso") not in (1, -1):
         raise ValueError(f"forma {forma}: il verso della scheda vuole +1 o −1, non {p.get('verso')!r}")
+    if d_allargata and "verso" in p:
+        raise ValueError("forma D: con k «variabile» o con la coppia fissa il verso non c'è (sceglie il segnale, o niente)")
+    if "ordini" in p and (forma != "C" or p["ordini"] != ASTA):
+        raise ValueError(f"«ordini» vale solo nella forma C, e solo «{ASTA}» (BANCO.md, 8 dicembre 2026), non {p.get('ordini')!r}")
     if p.get("passo") not in PASSI_AMMESSI[forma]:
         raise ValueError(f"forma {forma}: passo {p.get('passo')!r} non ammesso ({', '.join(PASSI_AMMESSI[forma])})")
     if forma == "A" and p.get("scelta") not in SCELTE_A:
@@ -345,13 +432,26 @@ def verifica_parametri(forma: str, p: Mapping[str, Any]) -> None:
             raise ValueError(f"forma E: la quota per lato vuole un numero fra 0 e 0,25, non {q!r}")
         if not isinstance(m, int) or isinstance(m, bool) or m < 1:
             raise ValueError(f"forma E: il massimo di coppie vuole un intero da 1 in su, non {m!r}")
-    if forma == "D":
+    if forma == "D" and "coppia" in p:
+        verifica_coppia(p)
+    elif forma == "D":
         fondi, k = p.get("fondi"), p.get("k")
         if not isinstance(fondi, (list, tuple)) or len(fondi) < 2 or len(set(fondi)) != len(fondi) or not all(
                 isinstance(x, str) and x for x in fondi):
             raise ValueError("forma D: i fondi vogliono un elenco di almeno 2 simboli diversi")
-        if not isinstance(k, int) or isinstance(k, bool) or not 1 <= k < len(fondi):
-            raise ValueError(f"forma D: k vuole un intero da 1 a {len(fondi) - 1}, non {k!r}")
+        if k != VARIABILE and (not isinstance(k, int) or isinstance(k, bool) or not 1 <= k < len(fondi)):
+            raise ValueError(f"forma D: k vuole un intero da 1 a {len(fondi) - 1} (o «{VARIABILE}»), non {k!r}")
+
+
+def verifica_coppia(p: Mapping[str, Any]) -> None:
+    """La forma D con la coppia fissa di fondi (`BANCO.md`, 8 dicembre 2026): due simboli diversi, il primo comprato e il secondo venduto;
+    niente segnale, quindi niente `fondi`, `k` né `verso`."""
+    coppia = p.get("coppia")
+    if not isinstance(coppia, tuple) or len(coppia) != 2 or coppia[0] == coppia[1] or not all(isinstance(x, str) and x for x in coppia):
+        raise ValueError(f"forma D: la coppia vuole due simboli diversi (comprato, venduto), non {coppia!r}")
+    altri = sorted({"fondi", "k"} & set(p))
+    if altri:
+        raise ValueError(f"forma D: la coppia fissa non ha segnale, quindi niente {', '.join(altri)}")
 
 
 def _numero(x: Any) -> bool:
@@ -394,7 +494,7 @@ def registra(codice: str, forma: str, funzione: Callable, parametri: Mapping[str
     if codice in dove:
         raise ValueError(f"l'idea {codice} è già registrata: una sola variante per idea")
     p = {**PREDEFINITI[forma], **dict(parametri or {})}
-    for chiave in ("fondi", "simboli"):
+    for chiave in ("fondi", "simboli", "coppia"):
         if isinstance(p.get(chiave), list):
             p[chiave] = tuple(p[chiave])
     verifica_parametri(forma, p)
@@ -566,13 +666,14 @@ def giorni_della_decisione(calendario: Sequence[date], passo: str, dal: date = D
     return [(g, dopo[g]) for g in ultimi if g >= dal and g in dopo]
 
 
-def giorno_d_ingresso(pubblicato: date | datetime, calendario: Sequence[date]) -> date | None:
+def giorno_d_ingresso(pubblicato: date | datetime, calendario: Sequence[date], limite: time = APERTURA) -> date | None:
     """Forma C: il giorno di borsa dell'ingresso (all'apertura). Lo stesso giorno se l'evento è pubblico prima delle 9:30 di New York di
     un giorno di borsa; altrimenti il primo giorno di borsa dopo la data. Con la sola data (senza l'ora) come se fosse pubblico dopo la
-    chiusura. None se non c'è un giorno di borsa nel calendario."""
+    chiusura. None se non c'è un giorno di borsa nel calendario. Con `limite` le 15:50 (`ULTIMA_ORA_ASTA`): il giorno dell'asta di
+    chiusura dell'ingresso (la forma C all'asta, `BANCO.md`, 8 dicembre 2026)."""
     if isinstance(pubblicato, datetime):
         t = _quando(pubblicato)
-        d, prima = t.date(), t.time() < APERTURA
+        d, prima = t.date(), t.time() < limite
     else:
         d, prima = pubblicato, False
     i = bisect.bisect_left(calendario, d)
@@ -683,8 +784,25 @@ def piano_b(idea: Idea, dati: Dati, decisioni: Sequence[tuple[date, date]]) -> d
             "segnale_letto": "chiusura del giorno di borsa prima" if prima is not None else "chiusura del giorno della decisione"}
 
 
+def elenco_dei_fondi(x: Any, fondi: Iterable[str]) -> list[str] | None:
+    """Forma D con k «variabile»: i fondi da tenere dati dal segnale (un elenco di simboli, uno scritto due volte conta una volta), in ordine
+    alfabetico; None senza un elenco (None, vuoto, o un valore che non è un elenco di simboli). Un fondo fuori dall'elenco della scheda è
+    un errore del segnale e ferma il programma."""
+    if x is None or isinstance(x, (str, bytes, Mapping)) or not isinstance(x, (list, tuple, set, frozenset)):
+        return None
+    if not all(isinstance(s, str) and s for s in x):
+        return None
+    scelti = sorted(set(x))
+    fuori = sorted(set(scelti) - set(fondi))
+    if fuori:
+        raise ValueError(f"forma D: il segnale sceglie fondi fuori dall'elenco della scheda ({', '.join(fuori)})")
+    return scelti or None
+
+
 def piano_d(idea: Idea, dati: Dati, decisioni: Sequence[tuple[date, date]]) -> dict:
     p = idea.parametri
+    if p["k"] == VARIABILE:
+        return piano_d_variabile(idea, dati, decisioni)
     fondi, k = sorted(p["fondi"]), p["k"]
     piani, scelti, mancanti = {}, {}, []
     for g, _ in decisioni:
@@ -699,6 +817,65 @@ def piano_d(idea: Idea, dati: Dati, decisioni: Sequence[tuple[date, date]]) -> d
     return {"piani": piani, "scelti": scelti, "mancanti": mancanti}
 
 
+def piano_d_variabile(idea: Idea, dati: Dati, decisioni: Sequence[tuple[date, date]]) -> dict:
+    """Forma D con k «variabile» (`BANCO.md`, primo allargamento dell'8 dicembre 2026): a ogni decisione i fondi dell'elenco che il segnale
+    dà, a pesi uguali; senza un elenco dal segnale, o con un fondo dell'elenco della scheda senza la chiusura del giorno, il mese in
+    contanti (contati a parte)."""
+    p = idea.parametri
+    fondi = sorted(p["fondi"])
+    piani, scelti, mancanti = {}, {}, []
+    senza_elenco, senza_chiusura = [], []
+    for g, _ in decisioni:
+        sc = elenco_dei_fondi(idea.funzione(dati.vista(g), g, list(fondi), p), fondi)
+        riga = dati.chiusure.loc[g] if g in dati.chiusure.index else None
+        chiusure = riga is not None and all(s in dati.chiusure.columns and np.isfinite(riga[s]) for s in fondi)
+        if sc is None or not chiusure:
+            piani[g] = {}
+            mancanti.append(g)
+            (senza_elenco if sc is None else senza_chiusura).append(g)
+            continue
+        piani[g] = {s: 1.0 / len(sc) for s in sc}
+        scelti[g] = sc
+    return {"piani": piani, "scelti": scelti, "mancanti": mancanti, "senza_elenco": senza_elenco, "senza_chiusura": senza_chiusura}
+
+
+def nessun_segnale(*_: Any) -> None:
+    """La funzione da registrare per la forma D con la coppia fissa (`BANCO.md`, 8 dicembre 2026): la coppia non ha segnale e il banco non
+    la chiama mai."""
+    raise RuntimeError("la coppia fissa non ha segnale: il banco non chiama questa funzione")
+
+
+def chiusure_in_azioni_di_prima(barre: pd.DataFrame | None) -> dict[date, float]:
+    """Giorno di New York → la chiusura (non rettificata) per il rapporto del frazionamento di quel giorno: il prezzo in azioni di prima del
+    frazionamento, per la taglia di un ordine che il simulatore riporta poi (come la prova 73); solo i prezzi finiti sopra zero."""
+    if barre is None or not len(barre):
+        return {}
+    pr = prezzi_per_giorno(barre)
+    fr = pr["frazionamento"].where(np.isfinite(pr["frazionamento"]) & (pr["frazionamento"] > 0), 1.0)
+    x = pr["close"] * fr
+    return {g: float(v) for g, v in x.items() if np.isfinite(v) and v > 0}
+
+
+def piano_coppia(p: Mapping[str, Any], calendario: Sequence[date], decisioni: Sequence[tuple[date, date]],
+                 barre: Mapping[str, pd.DataFrame]) -> dict:
+    """Forma D con la coppia fissa (`BANCO.md`, secondo allargamento dell'8 dicembre 2026), dalle sole date e dalle chiusure del giorno dei
+    riporti: l'ingresso (il giorno della decisione, l'ultimo giorno di borsa prima del 2016, e quello dell'apertura, il primo del 2016); i
+    riporti (l'ultimo giorno di borsa di ogni mese delle `decisioni` del passo «mese», da gennaio 2016 a novembre 2024) con il giorno della
+    decisione (il giorno di borsa prima, `vigilie`) e le chiusure dei due fondi in azioni di prima di un frazionamento di quel giorno."""
+    cal = sorted(calendario)
+    dentro = [d for d in cal if d >= DECISIONI_DAL]
+    if not dentro or cal.index(dentro[0]) == 0:
+        raise SystemExit("banco fermato: per l'ingresso della coppia manca l'ultimo giorno di borsa del 2015 nel calendario")
+    primo = dentro[0]
+    prima = dict(zip(cal[1:], cal[:-1]))
+    riporti = [g for g, _ in decisioni]
+    vigilie = {prima[g]: g for g in riporti if g in prima and prima[g] != prima[primo]}
+    chiusure = {s: chiusure_in_azioni_di_prima(barre.get(s)) for s in p["coppia"]}
+    prezzi = {g: {s: chiusure[s][g] for s in p["coppia"] if g in chiusure[s]} for g in riporti}
+    return {"ingresso": (prima[primo], primo), "vigilie": vigilie, "riporti": riporti, "prezzi": prezzi,
+            "senza_chiusura": [g for g in riporti if len(prezzi[g]) < 2]}
+
+
 class Pronto(NamedTuple):
     simbolo: str                # il titolo dell'evento (C) o l'azione comprata della coppia (E)
     quando: datetime            # la pubblicazione, ora di New York (una data sola: le 16, dopo la chiusura): l'ordine fra gli ingressi
@@ -709,9 +886,11 @@ class Pronto(NamedTuple):
 
 
 def programma_eventi(eventi: Iterable[Evento], calendario: Sequence[date], giorni: int, membri_di: Callable[[date], set[str]],
-                     universo: str | None, con_prezzi: Iterable[str], verso: int = 1) -> tuple[dict[date, list[Pronto]], Counter]:
+                     universo: str | None, con_prezzi: Iterable[str], verso: int = 1, asta: bool = False
+                     ) -> tuple[dict[date, list[Pronto]], Counter]:
     """Forma C, dalle sole date: per ogni evento il giorno della decisione (la chiusura prima dell'ingresso), l'ingresso e l'uscita;
-    quelli tolti prima si contano per motivo."""
+    quelli tolti prima si contano per motivo. Con `asta` (la forma C all'asta di chiusura) l'ingresso e l'uscita sono i giorni delle aste
+    di chiusura: pubblico prima delle 15:50 di un giorno di borsa, l'asta di quel giorno."""
     cal = sorted(calendario)
     pos = {d: i for i, d in enumerate(cal)}
     con_prezzi = set(con_prezzi)
@@ -732,7 +911,7 @@ def programma_eventi(eventi: Iterable[Evento], calendario: Sequence[date], giorn
         if ev.simbolo not in con_prezzi:
             conti["senza prezzi"] += 1
             continue
-        e = giorno_d_ingresso(ev.pubblicato, cal)
+        e = giorno_d_ingresso(ev.pubblicato, cal, ULTIMA_ORA_ASTA if asta else APERTURA)
         if e is None:
             conti["ingresso dopo il 2024"] += 1
             continue
@@ -927,6 +1106,55 @@ def strategia_eventi(pronti: Mapping[date, Sequence[Pronto]], dopo: Mapping[date
                 coperture.discard(h)
         quanti[giorno] = len(aperti)
         return ordini
+    return decidi
+
+
+def all_asta(df: pd.DataFrame, tranne: Iterable[date] = ()) -> pd.DataFrame:
+    """Le barre «all'asta» della prova 73 (`p073.all_asta`): apertura, massimo e minimo uguali alla chiusura, così l'ordine a mercato deciso
+    alla chiusura di un giorno si esegue alla chiusura del giorno di borsa dopo (l'asta di chiusura), con metà scarto e slittamento come un
+    ordine a mercato; dividendi e frazionamenti restano dove sono. Nei giorni `tranne` (di New York) la barra resta quella vera (la coppia
+    fissa entra all'apertura del primo giorno di borsa del 2016)."""
+    out = df.assign(open=df["close"], high=df["close"], low=df["close"])
+    tranne = set(tranne)
+    if tranne and len(df):
+        giorni = list(controlli.date_ny(df.index)) if isinstance(df.index, pd.DatetimeIndex) and df.index.tz is not None else [
+            g.date() if isinstance(g, datetime) else g for g in df.index]
+        vere = np.array([g in tranne for g in giorni], dtype=bool)
+        for c in ("open", "high", "low"):
+            out[c] = np.where(vere, df[c].to_numpy(float), out[c].to_numpy(float))
+    return out
+
+
+def strategia_coppia(comprato: str, venduto: str, ingresso: date, vigilie: Mapping[date, date],
+                     prezzi: Mapping[date, Mapping[str, float]], registro: dict, quota: float = QUOTA_COPPIA):
+    """Forma D con la coppia fissa (`BANCO.md`, 8 dicembre 2026). Alla chiusura di `ingresso` (l'ultimo giorno di borsa del 2015): le azioni
+    intere di `quota` del valore del conto diviso la chiusura di ciascun fondo, per difetto, comprato il primo e venduto il secondo (eseguite
+    all'apertura dopo). Alla chiusura di ogni giorno delle `vigilie` (il giorno di borsa prima di un ultimo giorno del mese): le azioni
+    volute con le chiusure di quell'ultimo giorno in azioni di prima di un frazionamento (`prezzi`) e il valore del conto a quelle chiusure
+    (contanti più le azioni in mano a quei prezzi), per difetto verso lo zero; l'ordine è la differenza con le azioni in mano (eseguito
+    all'asta di chiusura con le barre `all_asta`). Senza una delle due chiusure, niente (si conta). `registro` conta i riporti mandati e
+    quelli saltati."""
+    for k in CONTATORI_COPPIA:
+        registro.setdefault(k, 0)
+
+    def decidi(giorno, storia, stato) -> list:
+        if giorno == ingresso:
+            pz = {s: _chiusura_di(storia, s, giorno) for s in (comprato, venduto)}
+            v = stato.valore()
+        elif giorno in vigilie:
+            pz = dict(prezzi.get(vigilie[giorno], {}))
+            v = stato.contanti + sum(q * (pz.get(s) or stato.ultimo_prezzo.get(s, 0.0)) for s, q in stato.azioni.items())
+        else:
+            return []
+        if not all(pz.get(s) for s in (comprato, venduto)):
+            registro["senza la chiusura del giorno"] += 1
+            return []
+        if giorno != ingresso:
+            registro["riporti a metà"] += 1
+        voluti = {comprato: float(math.trunc(quota * v / pz[comprato])), venduto: -float(math.trunc(quota * v / pz[venduto]))}
+        etichetta = "ingresso" if giorno == ingresso else "riporto a metà"
+        return [(s, Ordine(voluti[s] - stato.azioni.get(s, 0.0), "mercato", etichetta=etichetta)) for s in sorted(voluti)
+                if voluti[s] != stato.azioni.get(s, 0.0)]
     return decidi
 
 
@@ -1232,9 +1460,20 @@ def calcola(codice: str, finta: bool = False, segnali: Mapping[str, Idea] | None
     tassi, fonte_tassi = tassi_dei_buoni(finta)          # prima dei prezzi: senza FRED ci si ferma subito
     tassi_prova = tassi[[d < CHIUSO_DAL for d in tassi.index]]
     controlla_fino(tassi_prova.index, "il DTB3 della prova")
-    f = fonti_finte(fondi=[idea.parametri.get("fondo", SPY)] if idea.forma == "B" else ()) if finta else fonti_vere()
+    f = fonti_finte(fondi=fondi_della_scheda(idea)) if finta else fonti_vere()
     return {**calcola_con(idea, f, tassi_prova, finta), "tassi": tassi, "tassi_prova": tassi_prova, "fonte_tassi": fonte_tassi,
             "codice": codice}
+
+
+def fondi_della_scheda(idea: Idea) -> list[str]:
+    """I fondi che la scheda nomina (il fondo della forma B, i fondi o la coppia della forma D): per la prova locale con dati finti, che ha
+    i prezzi finti solo dello SPY, dei fondi F1-F5 e di quelli chiesti."""
+    p = idea.parametri
+    if idea.forma == "B":
+        return [p.get("fondo", SPY)]
+    if idea.forma == "D":
+        return list(p.get("coppia") or p.get("fondi") or ())
+    return []
 
 
 def carica_prezzi(f: Fonti, simboli: Sequence[str], cal: Sequence[date]) -> tuple[dict, dict, list[str], int, int]:
@@ -1266,7 +1505,7 @@ def calcola_con(idea: Idea, f: Fonti, tassi: pd.Series, finta: bool = False) -> 
     elif forma == "B":
         simboli = sorted({SPY, p.get("fondo", SPY)})     # lo SPY (l'esame e i segnali che lo leggono) e il fondo della scheda
     else:
-        simboli = sorted(set(p["fondi"]) | {SPY})
+        simboli = sorted(set(p.get("coppia") or p["fondi"]) | {SPY})
     barre, rett, senza, t, fuori_cal = carica_prezzi(f, simboli, cal)
     tolte += t
     extra, tolte_extra = taglia_extra(idea.carica(finta=finta, simboli=list(simboli)) if idea.carica else {})
@@ -1276,6 +1515,9 @@ def calcola_con(idea: Idea, f: Fonti, tassi: pd.Series, finta: bool = False) -> 
     dopo = dict(zip(cal, cal[1:]))
     verso = p.get("verso", 1)
     simula, fondo, prezzi_n = None, p.get("fondo", SPY), None
+    asta = forma == "C" and p.get("ordini") == ASTA     # la forma C all'asta di chiusura (BANCO.md, 8 dicembre 2026)
+    coppia = tuple(p["coppia"]) if forma == "D" and "coppia" in p else None
+    vere: set[date] = set()                              # i giorni con la barra vera quando le altre sono «all'asta» (la coppia)
     if forma == "A":
         piano = piano_a(idea, dati, decisioni, membri_di)
         usati = set().union(*[set(a) | set(b) for a, b in piano["elenchi"].values()])
@@ -1311,7 +1553,7 @@ def calcola_con(idea: Idea, f: Fonti, tassi: pd.Series, finta: bool = False) -> 
                 barre, rett = {**barre, **b2}, {**rett, **r2}
                 base_dati.update(senza=senza + s2, tolte=base_dati["tolte"] + t2, fuori_calendario=fuori_cal + c2,
                                  simboli=base_dati["simboli"] + len(altri))
-        pronti, conti_c = programma_eventi(eventi, cal, p["giorni"], membri_di, p["universo"], barre, verso)
+        pronti, conti_c = programma_eventi(eventi, cal, p["giorni"], membri_di, p["universo"], barre, verso, asta=asta)
         piano = {"pronti": pronti, "conti": conti_c, "eventi": len(eventi)}
         sim = sorted({x.simbolo for v in pronti.values() for x in v} | {SPY})
 
@@ -1327,6 +1569,17 @@ def calcola_con(idea: Idea, f: Fonti, tassi: pd.Series, finta: bool = False) -> 
         def fabbrica():
             registro: dict = {}
             return strategia_eventi(pronti, dopo, registro, quota=p["quota"], massimo=p["massimo"], condivisa=""), registro
+    elif coppia:
+        mancano = [s for s in coppia if s not in barre]
+        if mancano:
+            raise SystemExit(f"banco fermato: mancano le barre dei fondi della coppia ({', '.join(mancano)})")
+        piano = piano_coppia(p, cal, decisioni, barre)
+        sim = sorted(set(coppia) | {SPY})
+        vere = {piano["ingresso"][1]}
+
+        def fabbrica():
+            registro: dict = {}
+            return strategia_coppia(*coppia, piano["ingresso"][0], piano["vigilie"], piano["prezzi"], registro), registro
     else:
         piano = piano_d(idea, dati, decisioni)
         sim = sorted(set(p["fondi"]) | {SPY})
@@ -1337,10 +1590,10 @@ def calcola_con(idea: Idea, f: Fonti, tassi: pd.Series, finta: bool = False) -> 
     if SPY not in barre:
         raise SystemExit("banco fermato: mancano le barre dello SPY")
     b = {s: barre[s] for s in sim if s in barre}
-    base = costi_base(b)
-    base_del_banco = dict(base)
-    if forma == "B" and p.get("costi"):                  # i costi di un ordine d'asta fissati dalla scheda (passo «notte»)
-        base[fondo] = replace(base[fondo], **dict(p["costi"]))
+    if asta or coppia:                                   # gli ordini all'asta di chiusura, come la prova 73
+        b = {s: all_asta(x, vere) for s, x in b.items()}
+    base_dati["asta"] = bool(asta or coppia)
+    base = costi_base(b)               # decidono sempre i costi del banco, anche per il passo «notte» (BANCO.md, precisazione dell'8 dic)
     cc = conti(b, fabbrica, base, simula=simula)
     out = cc["out"]
     controlla_fino(out["costi"].valore.index, "il conto")
@@ -1363,7 +1616,9 @@ def calcola_con(idea: Idea, f: Fonti, tassi: pd.Series, finta: bool = False) -> 
         c.update(frazioni={"g": g_fr, "out": fr["out"], "uscita": fr["uscita"]}, arrotondamento=arr, lati_storti=lati_storti(arr),
                  lati=lati_a(piano["elenchi"], decisioni, rett, spy_r))
     elif forma in "CE":
-        c["lati"] = lati_eventi(cc["registri"]["costi"].get("eseguiti", []), barre, rett)
+        c["lati"] = lati_eventi(cc["registri"]["costi"].get("eseguiti", []), barre, rett, alla_chiusura=asta)
+    elif coppia:
+        c["lati"] = lati_coppia(piano["riporti"], piano["ingresso"][0], rett, *coppia)
     elif forma == "D":
         c["lati"] = lati_d(piano["scelti"], decisioni, rett, p["fondi"])
     elif forma == "B":
@@ -1375,10 +1630,11 @@ def calcola_con(idea: Idea, f: Fonti, tassi: pd.Series, finta: bool = False) -> 
         if prezzi_n is not None:
             c["notte"] = {"registro": dict(out["costi"].notti), "lati": notte_e_giorno(prezzi_n, cal, g["costi"].index),
                           "prezzi": p.get("prezzi") or f"barre di Alpaca di {fondo}"}
-            if p.get("costi"):                           # da leggere: con i costi di un ordine a mercato del banco
-                m = conti(b, fabbrica, base_del_banco, VARIANTI[:1], simula=simula)
+            if p.get("costi"):                           # da leggere, non decide: con i costi d'asta della scheda (e doppi)
+                asta = {**base, fondo: replace(base[fondo], **dict(p["costi"]))}
+                m = conti(b, fabbrica, asta, VARIANTI[:2], simula=simula)
                 _, gm = serie_del_conto(m["out"], inizio, tassi)
-                c["notte"]["mercato"] = {"sr": sr(oltre_i_contanti(gm["costi"], tassi)), "costi": base_del_banco[fondo]}
+                c["notte"]["asta"] = {"g": gm, "out": m["out"], "costi": asta[fondo], "sr": sr(oltre_i_contanti(gm["costi"], tassi))}
     return c
 
 
@@ -1404,10 +1660,12 @@ def lati_a(elenchi: Mapping[date, tuple[list[str], list[str]]], decisioni: Seque
     return out
 
 
-def lati_eventi(eseguiti: Iterable[Mapping], barre: Mapping[str, pd.DataFrame], rett: Mapping[str, pd.Series]) -> dict:
+def lati_eventi(eseguiti: Iterable[Mapping], barre: Mapping[str, pd.DataFrame], rett: Mapping[str, pd.Series],
+                alla_chiusura: bool = False) -> dict:
     """Forme C ed E, da leggere: per ogni evento (o coppia) entrato il lato del titolo (con il suo verso) e quello della copertura (con il
     verso opposto), dall'apertura dell'ingresso all'apertura dell'uscita (alla chiusura del 31 dicembre se ancora aperto), con le
-    aperture e le chiusure rettificate (`p058.prezzi_rettificati`), prima dei costi."""
+    aperture e le chiusure rettificate (`p058.prezzi_rettificati`), prima dei costi. Con `alla_chiusura` (la forma C all'asta) dalla
+    chiusura dell'ingresso alla chiusura dell'uscita."""
     cache: dict[str, tuple[dict, dict]] = {}
 
     def prezzi(s):
@@ -1417,6 +1675,8 @@ def lati_eventi(eseguiti: Iterable[Mapping], barre: Mapping[str, pd.DataFrame], 
     righe, senza = [], 0
     for ev in eseguiti:
         (a_t, c_t), (a_s, c_s) = prezzi(ev["simbolo"]), prezzi(ev["copertura"])
+        if alla_chiusura:
+            a_t, a_s = c_t, c_s
         g0, g1 = ev["ingresso"], ev["uscita"]
         t0, s0 = a_t.get(g0), a_s.get(g0)
         t1, s1 = (a_t.get(g1), a_s.get(g1)) if g1 is not None else (c_t.get(FINO), c_s.get(FINO))
@@ -1440,6 +1700,23 @@ def lati_d(scelti: Mapping[date, list[str]], decisioni: Sequence[tuple[date, dat
             continue
         out.append((g1, float(np.mean([rit[s] for s in sc])), float(np.mean(list(rit.values())))))
     return out
+
+
+def lati_coppia(riporti: Sequence[date], ingresso: date, rett: Mapping[str, pd.Series], comprato: str, venduto: str
+                ) -> dict:
+    """Forma D con la coppia fissa, da leggere: per ogni mese (dalla chiusura del giorno della decisione dell'ingresso, poi da un riporto
+    al dopo, l'ultimo fino al 31 dicembre 2024) il guadagno del fondo comprato e di quello venduto da chiusura a chiusura, con le chiusure
+    rettificate (`p028.ritorno`), prima dei costi; i mesi senza una delle quattro chiusure si contano."""
+    punti = [ingresso, *[g for g in riporti if g > ingresso], FINO]
+    righe, senza = [], 0
+    for g0, g1 in zip(punti, punti[1:]):
+        ok = all(s in rett and g0 in rett[s].index and g1 in rett[s].index and np.isfinite(rett[s].loc[g0])
+                 and np.isfinite(rett[s].loc[g1]) for s in (comprato, venduto))
+        if not ok or g1 <= g0:
+            senza += 1
+            continue
+        righe.append((g1, ritorno(rett[comprato], g0, g1), ritorno(rett[venduto], g0, g1)))
+    return {"righe": righe, "senza": senza}
 
 
 # --- lo Sharpe corretto contato come le crypto (da leggere) ------------------------------------------------------------------------------
@@ -1499,25 +1776,89 @@ def chiavi_b(parametri: Mapping[str, Any] | None) -> set[str]:
         {"notte"} if p.get("passo") == NOTTE else set())
 
 
+def testo_dentro_o_fuori(parametri: Mapping[str, Any] | None = None) -> str:
+    """Il testo comune della forma B «dentro o fuori», adattato agli allargamenti che l'idea usa (revisione separata dei lotti 3-5, 8
+    dicembre 2026): senza allargamenti quello di sempre; con un fondo, il fondo al posto dello SPY; con la quota «variabile» senza le
+    regole degli ordini della quota fissa (le dà il suo allargamento); con il passo «notte» solo la frase sul segnale e sul None."""
+    p = parametri or {}
+    k = chiavi_b(p)
+    if not k:
+        return TESTO_B
+    if "notte" in k:
+        return SEGNALE_B
+    fondo = p.get("fondo", SPY)
+    nome, in_nome, letti = ("lo SPY", "nello SPY", "lo SPY") if fondo == SPY else (fondo, f"in {fondo}", f"lo SPY e {fondo}")
+    if "variabile" in k:
+        return (f"{SEGNALE_B} Gli ordini, la quota del conto {in_nome} e i contanti sono quelli della quota che cambia con il segnale (qui "
+                f"sotto). Da leggere: {letti} oltre i contanti nei giorni dentro e fuori (dentro: {nome} in mano alla chiusura prima).")
+    quota = p.get("quota", QUOTA_INVESTITA)
+    return (f"{SEGNALE_B} Acceso e senza {nome}: comprate le azioni intere di {nome} per il {quota:.0%} del valore del conto alla chiusura "
+            f"della decisione (`verso_pesi`); acceso e già dentro: niente (le azioni si tengono e il peso si muove con il prezzo, senza "
+            f"ribilanciare); spento: venduto tutto. Ordini solo ai cambi, all'apertura del giorno di borsa dopo. Il resto del conto e i "
+            f"giorni fuori rendono il tasso dei buoni. Da leggere: {letti} oltre i contanti nei giorni dentro e fuori (dentro: più di metà "
+            f"del conto {in_nome} alla chiusura prima).")
+
+
 def ambiguita_di(forma: str, parametri: Mapping[str, Any] | None = None) -> list[str]:
-    """Le chiusure dei punti aperti della forma; per la forma B anche quelle degli allargamenti che l'idea usa (dai suoi parametri)."""
+    """Le chiusure dei punti aperti della forma; per la forma B il testo comune adattato e quelle degli allargamenti che l'idea usa (dai
+    suoi parametri); per le forme C e D allargate (8 dicembre 2026) i testi che cambiano al posto di quelli della forma."""
     out = [testo for forme, testo in AMBIGUITA if forma in forme]
     if forma == "B":
         k = chiavi_b(parametri)
+        out = [testo_dentro_o_fuori(parametri) if testo is TESTO_B else testo for testo in out]
         out += [testo for chiave, testo in AMBIGUITA_B if chiave in k]
+    k = chiavi_cd(forma, parametri)
+    if "asta" in k:                                      # la forma C all'asta di chiusura (BANCO.md, 8 dicembre 2026)
+        cambia = {id(TESTO_C_INGRESSO): TESTO_C_INGRESSO_ASTA, id(TESTO_C_DA_SOLI): TESTO_C_DA_SOLI_ASTA}
+        out = [cambia.get(id(testo), testo) for testo in out] + [TESTO_C_ASTA]
+    if k & {"variabile", "coppia"}:                      # la forma D allargata (BANCO.md, 8 dicembre 2026)
+        nuovo = TESTO_D_COPPIA if "coppia" in k else TESTO_D_VARIABILE
+        out = [nuovo if testo is TESTO_D else testo for testo in out]
+    return out
+
+
+def chiavi_cd(forma: str, parametri: Mapping[str, Any] | None) -> set[str]:
+    """Gli allargamenti delle forme C e D che un'idea usa (`BANCO.md`, 8 dicembre 2026): «asta» (la forma C all'asta di chiusura),
+    «variabile» (la forma D con k dal segnale), «coppia» (la forma D con la coppia fissa)."""
+    p = parametri or {}
+    if forma == "C":
+        return {"asta"} if p.get("ordini") == ASTA else set()
+    if forma == "D":
+        return ({"coppia"} if "coppia" in p else set()) | ({"variabile"} if p.get("k") == VARIABILE else set())
+    return set()
+
+
+def righe_dei_lotti(funzione: str, codice: str, *altro: Any) -> list[str]:
+    """Le righe di un'idea scritte nel suo file `banco_lotto*.py` (la funzione `funzione(codice, ...)` del file, se caricato e se ce l'ha):
+    le ambiguità della scheda (`ambiguita_di`), le letture accanto (`righe_accanto`) e le righe accanto all'esito (`righe_esito`)."""
+    from pathlib import Path
+    out: list[str] = []
+    for p in sorted(Path(__file__).resolve().parent.glob("banco_lotto*.py")):
+        m = sys.modules.get(f"stock.prove.{p.stem}")
+        if m is not None and hasattr(m, funzione):
+            out += list(getattr(m, funzione)(codice, *altro))
     return out
 
 
 def ambiguita_idea(codice: str) -> list[str]:
     """Le ambiguità della scheda di un'idea, scritte nel suo file `banco_lotto*.py` (funzione `ambiguita_di(codice)`), se caricato."""
-    import sys
-    from pathlib import Path
-    out: list[str] = []
-    for p in sorted(Path(__file__).resolve().parent.glob("banco_lotto*.py")):
-        m = sys.modules.get(f"stock.prove.{p.stem}")
-        if m is not None and hasattr(m, "ambiguita_di"):
-            out += list(m.ambiguita_di(codice))
-    return out
+    return righe_dei_lotti("ambiguita_di", codice)
+
+
+def esame_dal(c: dict, tutte_o: Mapping[str, pd.Series], dal: date) -> dict | None:
+    """Da leggere, non decide: l'esame da sola (`p059.esame_da_sola`, come quello vero) rifatto sui soli giorni dal `dal`, per esempio
+    quelli in cui un dato della scheda era pubblicato davvero; None con meno di 60 giorni."""
+    g = {k: v[v.index >= dal] for k, v in c["g"].items()}
+    if len(g["costi"]) < 60:
+        return None
+    return esame_da_sola(g, c["spy"][c["spy"].index >= dal], tutte_o, c["tassi_prova"], TRIMESTRI_DAL, CHIUSO_DAL)
+
+
+def riga_esame(e: dict) -> str:
+    """Un esame da sola in una riga: le quattro condizioni e l'esito."""
+    return (f"Sharpe oltre i contanti con i costi {sr(e['go']['costi']):.2f} contro {sr(e['spy_o']):.2f} dello SPY sugli stessi giorni; "
+            f"Sharpe corretto {e['ast']['sharpe_corretto']:.2f}; con i costi doppi {sr(e['go']['costi doppi']):.2f}; trimestri in guadagno "
+            f"{sum(x > 0 for x in e['q'])} su {len(e['q'])} ({e['quota']:.0%}) → {esito(e['passa'])}")
 
 
 def per_evento(x: np.ndarray) -> str:
@@ -1561,11 +1902,23 @@ def righe_dei_dati(c: dict) -> list[str]:
         pr = sum(len(v) for v in piano["pronti"].values())
         out.append(f"* {'Eventi' if forma == 'C' else 'Coppie'} della scheda {piano['eventi']}; tolti prima del conto: "
                    + ", ".join(f"{k} {v}" for k, v in piano["conti"].items()) + f"; pronti per il conto {pr}.")
+    elif "coppia" in c["parametri"]:
+        a, b = c["parametri"]["coppia"]
+        r = piano["riporti"]
+        out.append(f"* **La coppia fissa** ({a} comprato, {b} venduto): l'ingresso deciso alla chiusura del {piano['ingresso'][0]}, "
+                   f"all'apertura del {piano['ingresso'][1]}; riporti a metà all'asta di chiusura dell'ultimo giorno di borsa del mese "
+                   f"{len(r)}" + (f" (dal {r[0]} al {r[-1]})" if r else "") + f"; di cui senza la chiusura di un fondo quel giorno "
+                   f"{len(piano['senza_chiusura'])}.")
     else:
         sc = Counter(s for v in piano["scelti"].values() for s in v)
         out.append(f"* Mesi in contanti (un fondo senza il segnale o senza la chiusura): {len(piano['mancanti'])}; mesi con i fondi "
                    f"{len(piano['scelti'])}; quante volte è stato scelto ogni fondo: "
                    + ", ".join(f"{s} {sc.get(s, 0)}" for s in sorted(c["parametri"]["fondi"])) + ".")
+        if c["parametri"].get("k") == VARIABILE:
+            quanti = Counter(len(v) for v in piano["scelti"].values())
+            out.append(f"* **Il numero dei fondi dal segnale** (k «variabile»): mesi in contanti senza un elenco dal segnale "
+                       f"{len(piano['senza_elenco'])}, con un fondo senza la chiusura del giorno {len(piano['senza_chiusura'])}; mesi per "
+                       "numero di fondi: " + (", ".join(f"{n} fondi {quanti[n]}" for n in sorted(quanti)) or "nessuno") + ".")
     return out
 
 
@@ -1581,6 +1934,14 @@ def righe_del_conto(c: dict) -> list[str]:
                    f"azioni {n['zero azioni']}; vendite rimandate {r.uscite_rimandate}; righe dei prezzi fuori dal calendario "
                    f"{n['fuori dal calendario']}; dividendi incassati {r.dividendi:,.0f} dollari. Ogni ordine d'asta si esegue (nessun ordine "
                    "non eseguito: un limite della prova).")
+    if c.get("asta"):
+        out.append("* **All'asta di chiusura** (`BANCO.md`, allargamento dell'8 dicembre 2026): ogni ordine all'asta di chiusura si esegue al "
+                   "prezzo di chiusura con metà scarto e slittamento del banco (nessun ordine d'asta non eseguito: un limite della prova).")
+    if "coppia" in c["parametri"]:
+        reg = c["registri"]["costi"]
+        out.append(f"* **La coppia nel conto**: riporti a metà mandati {reg.get('riporti a metà', 0)}; saltati senza la chiusura di un "
+                   f"fondo {reg.get('senza la chiusura del giorno', 0)}; dividendi netti incassati {r.dividendi:,.0f} dollari (pagati dal "
+                   "venduto compresi).")
     if c["forma"] in "CE":
         reg = c["registri"]["costi"]
         aperti = pd.Series(reg.get("aperti", {}), dtype=float)
@@ -1618,9 +1979,17 @@ def righe_lati(c: dict, e: dict) -> list[str]:
         x = np.array([(a, b) for _, a, b in lc["righe"]], dtype=float).reshape(-1, 2)
         nomi = ("Il titolo e lo SPY da soli", "il lato del titolo", "il lato dello SPY") if forma == "C" else (
             "Le due azioni della coppia da sole", "l'azione comprata", "l'azione venduta")
-        return [(f"* **{nomi[0]}** (prima dei costi, dall'apertura dell'ingresso all'apertura dell'uscita; senza un prezzo "
+        quando = ("dalla chiusura dell'ingresso alla chiusura dell'uscita" if c.get("asta") else
+                  "dall'apertura dell'ingresso all'apertura dell'uscita")
+        return [(f"* **{nomi[0]}** (prima dei costi, {quando}; senza un prezzo "
                  f"{lc['senza']}): {nomi[1]} {per_evento(x[:, 0])}; {nomi[2]} {per_evento(x[:, 1])}; **tutti e due "
                  f"{per_evento(x[:, 0] + x[:, 1])}**.")]
+    if "coppia" in c["parametri"]:
+        a, b = c["parametri"]["coppia"]
+        x = np.array([(ra, rb) for _, ra, rb in c["lati"]["righe"]], dtype=float).reshape(-1, 2)
+        return [(f"* **I due fondi della coppia da soli** (mese per mese da chiusura a chiusura, chiusure rettificate, prima dei costi; mesi "
+                 f"senza un prezzo {c['lati']['senza']}): {a} {media_t(x[:, 0])}; {b} {media_t(x[:, 1])}; **{a} meno {b} "
+                 f"{media_t(x[:, 0] - x[:, 1])}** (il conto ne prende la metà, più i contanti al tasso).")]
     x = np.array([(a, b) for _, a, b in c["lati"]], dtype=float).reshape(-1, 2)
     return [f"* **I fondi scelti meno tutti i fondi dell'elenco** (il mese dopo, a pesi uguali, prima dei costi): {media_t(x[:, 0] - x[:, 1])}"
             f"; i scelti da soli {media_t(x[:, 0])}."]
@@ -1645,11 +2014,16 @@ def righe_lati_b(c: dict, e: dict) -> list[str]:
         out = [(f"* **La notte e la seduta di {fondo}** (prima dei costi, prezzi: {c['notte']['prezzi']}; i giorni dell'esame): la notte "
                 f"(dalla chiusura all'apertura dopo, con i dividendi) {_annuo_t(ns['notte'])}; la seduta (dall'apertura alla chiusura) "
                 f"{_annuo_t(ns['seduta'])}; tutto il giorno {_annuo_t((1 + ns['notte']) * (1 + ns['seduta']) - 1)}. {strategia}")]
-        m = c["notte"].get("mercato")
-        if m:
-            out.append(f"* **Con i costi di un ordine a mercato del banco** (da leggere, non decide: metà scarto "
-                       f"{m['costi'].mezzo_scarto * 1e4:.1f} e slittamento {m['costi'].slittamento * 1e4:.1f} punti base per ordine, "
-                       f"`p011.costi_per`, invece dei costi d'asta della scheda): Sharpe oltre i contanti {m['sr']:.2f}.")
+        a = c["notte"].get("asta")
+        if a:
+            k_b = c.get("base", {}).get(fondo)
+            banco_pb = f" (invece di {(k_b.mezzo_scarto + k_b.slittamento) * 1e4:.1f} del banco, che decidono)" if k_b else ""
+            out.append(f"* **Con i costi d'asta della scheda** (da leggere, non decide: `BANCO.md`, precisazione dell'8 dicembre 2026; metà "
+                       f"scarto {a['costi'].mezzo_scarto * 1e4:.1f} e slittamento {a['costi'].slittamento * 1e4:.1f} punti base per "
+                       f"ordine{banco_pb}): Sharpe oltre i contanti {a['sr']:.2f}"
+                       + (f"; l'esame da sola con questi costi: {riga_esame(a['esame'])}" if a.get("esame") else "")
+                       + (f"; la miscela con questi costi: {'entrerebbe' if a['miscela']['entra'] else 'non entrerebbe'}"
+                          if a.get("miscela") else "") + ".")
         return out
     cassa = pd.Series(c["out"]["costi"].cassa, dtype=float).sort_index()
     investito = (1 - cassa).shift(1).reindex(spo.index)
@@ -1695,7 +2069,16 @@ def righe_costi(c: dict) -> list[str]:
 
 
 def nome_della_forma(forma: str, p: Mapping[str, Any]) -> str:
-    """Il nome della forma nei risultati; per la forma B con gli allargamenti, il fondo, la quota e il passo."""
+    """Il nome della forma nei risultati; per la forma B con gli allargamenti, il fondo, la quota e il passo; per le forme C e D con gli
+    allargamenti dell'8 dicembre 2026, quello che cambia."""
+    k = chiavi_cd(forma, p)
+    if "asta" in k:
+        return f"{FORME['C']}, con l'ingresso e l'uscita all'asta di chiusura"
+    if "coppia" in k:
+        return (f"coppia fissa di fondi: {p['coppia'][0]} comprato e {p['coppia'][1]} venduto allo scoperto, il 50% del conto per parte, "
+                "riportati a metà all'asta di chiusura dell'ultimo giorno di borsa di ogni mese")
+    if "variabile" in k:
+        return f"{FORME['D']}, con il numero dei fondi dato dal segnale ogni mese, a pesi uguali"
     if forma != "B" or not chiavi_b(p):
         return FORME[forma]
     fondo = p.get("fondo", SPY)
@@ -1709,7 +2092,13 @@ def nome_della_forma(forma: str, p: Mapping[str, Any]) -> str:
 
 def intestazione(codice: str, c: dict) -> list[str]:
     p = c["parametri"]
-    par = "; ".join(f"{k} {v}" for k, v in p.items() if k not in ("famiglia", "scheda"))
+
+    def parametro(k: str, v: Any) -> str:
+        if k == "costi" and isinstance(v, Mapping):               # passo «notte»: da leggere accanto (BANCO.md, 8 dicembre 2026)
+            return ("costi d'asta della scheda, da leggere accanto (decidono quelli del banco): "
+                    + ", ".join(f"{x} {float(y) * 1e4:.1f} punti base" for x, y in v.items()))
+        return f"{k} {v}"
+    par = "; ".join(parametro(k, v) for k, v in p.items() if k not in ("famiglia", "scheda"))
     return [f"# Banco di prova — idea {codice}: risultati", "",
             (f"Calcolato da `python -m stock.prove.banco --idea {codice}` il {datetime.now(UTC):%Y-%m-%d %H:%M} UTC con le regole comuni "
              f"di `BANCO.md` e la scheda `banco/SCHEDA_{codice}.md` (committate prima del calcolo). Forma **{c['forma']}** "
@@ -1738,24 +2127,44 @@ def risultati(codice: str, c: dict, e: dict, mi: dict, tutte: Mapping[str, pd.Se
          f"{'entra (prima il revisore)' if entra else 'non entra'}**"), "",
         "## Da leggere accanto (non cambiano l'esito)", "",
         *righe_lati(c, e), righe_come_le_crypto(cr), *righe_costi(c),
-        *(righe_frazioni(c, e) if c["forma"] == "A" else []), "",
+        *(righe_frazioni(c, e) if c["forma"] == "A" else []), *righe_dei_lotti("righe_accanto", codice, c, e), "",
         "## Esito", "",
         f"* **Da sola: {esito(e['passa'])}.**",
         f"* **Per entrare nella miscela: {'entra (prima il revisore)' if entra else 'non entra'}.**",
-        *(esito_frazioni(c, e) if c["forma"] == "A" else []), "",
+        *(esito_frazioni(c, e) if c["forma"] == "A" else []), *righe_esito_notte(c, e, mi),
+        *righe_dei_lotti("righe_esito", codice, c, e), "",
         ("Se passa uno dei due esami: revisore separato sui conti, poi il periodo chiuso (dal 2 gennaio 2025 al 30 settembre 2026) una "
          "volta per famiglia, poi la proposta al proprietario per il demo (`BANCO.md`). Nel conto: 2 prove (l'idea da sola e la miscela)."),
     ]
 
 
+def righe_esito_notte(c: dict, e: dict, mi: dict) -> list[str]:
+    """Il passo «notte» con i costi d'asta fissati dalla scheda: accanto all'esito vero (con i costi del banco) quello con i costi della
+    scheda; se l'idea passerebbe solo con quelli, la domanda aperta per il revisore e per il proprietario (`BANCO.md`, 8 dicembre 2026)."""
+    a = (c.get("notte") or {}).get("asta")
+    if not a or not a.get("esame") or not a.get("miscela"):
+        return []
+    da_sola, entra = a["esame"]["passa"], a["miscela"]["entra"]
+    riga = (f"* Con i costi d'asta della scheda (da leggere, non decide): da sola {esito(da_sola)}; per la miscela "
+            f"{'entrerebbe' if entra else 'non entrerebbe'}.")
+    if (da_sola and not e["passa"]) or (entra and not mi["entra"]):
+        riga += (" **Passerebbe solo con i costi della scheda: è una domanda aperta per il revisore e per il proprietario** (`BANCO.md`, "
+                 "precisazione dell'8 dicembre 2026), non un sì.")
+    return [riga]
+
+
 def riassunto(c: dict, e: dict, mi: dict, cr: dict) -> list[str]:
     k = cr["conti"]["regola delle azioni"]
+    a = (c.get("notte") or {}).get("asta")
+    asta = ([f"con i costi d'asta della scheda (da leggere): Sharpe {sr(a['esame']['go']['costi']):.2f} → "
+             f"{esito(a['esame']['passa'])}; miscela {'entra' if a['miscela']['entra'] else 'non entra'}"]
+            if a and a.get("esame") and a.get("miscela") else [])
     return [(f"Sharpe oltre i contanti con i costi {sr(e['go']['costi']):.2f} contro {sr(e['spy_o']):.2f} dello SPY; corretto "
              f"{e['ast']['sharpe_corretto']:.2f}; costi doppi {sr(e['go']['costi doppi']):.2f}; trimestri {e['quota']:.0%} → "
              f"{esito(e['passa'])}"),
             (f"miscela: corr {mi['corr']:.2f}, nuova {mi['sr_nuova']:.2f} contro {mi['sr_miscela']:.2f}, t {mi['t_parte']:.2f}/"
              f"{mi['t_senza']:.2f}, campionamenti {mi['vinte']:.0%} → {'entra' if mi['entra'] else 'non entra'}"),
-            f"come le crypto (da leggere): probabilità {k['probabilita']:.2f}, t robusto {k['t']:.2f}"]
+            f"come le crypto (da leggere): probabilità {k['probabilita']:.2f}, t robusto {k['t']:.2f}", *asta]
 
 
 def percorsi(codice: str) -> tuple[str, str, Any]:
@@ -1791,6 +2200,11 @@ def esegui(codice: str, finta: bool = False, segnali: Mapping[str, Idea] | None 
         salva_serie(nome_m, 0.75 * miscela.loc[comuni] + 0.25 * gc.loc[comuni])
         tutte = carica_serie()
     e, mi, tutte_o = esami(c, tutte, c["tassi"], c["tassi_prova"])
+    e["tutte_o"] = tutte_o                                     # per le letture accanto dei lotti (`righe_dei_lotti`, `esame_dal`)
+    a = (c.get("notte") or {}).get("asta")
+    if a:                                                      # da leggere, non decide: i due esami con i costi d'asta della scheda
+        a["esame"] = esame_da_sola(a["g"], c["spy"], tutte_o, c["tassi_prova"], TRIMESTRI_DAL, CHIUSO_DAL)
+        a["miscela"] = esame_miscela(a["g"]["costi"], a["g"]["costi doppi"], miscela, c["spy"], c["tassi_prova"])
     cr = come_le_crypto(e["go"]["costi"], tutte_o)
     testo = risultati(codice, c, e, mi, tutte, cr)             # anche nella prova locale: così si prova tutto il testo
     if finta:

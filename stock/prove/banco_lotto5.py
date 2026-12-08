@@ -1,15 +1,15 @@
-"""Il banco di prova, lotto 5: i segnali delle idee della forma D (rotazione fra fondi) con la loro scheda (`BANCO.md`,
-`banco/SCHEDA_Ixxx.md`, committate prima di qualsiasi calcolo). Importato, il file registra le idee in `banco.SEGNALI`;
+"""Il banco di prova, lotto 5: i segnali delle idee della forma D (rotazione fra fondi, e i suoi due allargamenti) con la loro
+scheda (`BANCO.md`, `banco/SCHEDA_Ixxx.md`, committate prima di qualsiasi calcolo). Importato, il file registra le idee in `banco.SEGNALI`;
 `python -m stock.prove.banco` lo carica da solo (`banco.carica_lotti`).
 
     python -m stock.prove.banco --idea I139 --finta    # prova locale con dati finti, senza rete (non è il risultato: non scrive niente)
     python -m stock.prove.banco --idea I139            # il calcolo vero: gira su GitHub (azioni-ricerca, prova=banco-I139)
 
 Registrate: I139 (il momento a tre anni fra 37 fondi azionari americani, i 4 migliori), I141 (le piccolissime, IWC, dopo un mese in
-cui il mercato ha battuto i contanti; lo SPY dopo gli altri mesi). **Non registrate** (`NON_REGISTRATE`, con il perché): I126 (i terzi
-mesi del trimestre chiedono tutti i 10 fondi, e la forma D del banco tiene sempre k fondi, con k fisso e minore dei fondi: il segnale è
-scritto, `scelta_i126`, e provato, pronto per quando il banco avrà il numero di fondi mese per mese) e I97 (ANGL comprato e HYG venduto
-allo scoperto, metà del conto per parte riportata ogni mese: nessuna forma del banco lo fa, lo dice la scheda stessa). Nessuna usa la SEC.
+cui il mercato ha battuto i contanti; lo SPY dopo gli altri mesi) e, dall'8 dicembre 2026 con i due allargamenti della forma D scritti in
+`BANCO.md` quel giorno prima del calcolo: I126 (i mesi «con notizie» sui settori: 3 fondi nei mesi ripetitivi e con notizie, tutti i 10
+nei terzi mesi, `k` «variabile») e I97 (ANGL comprato e HYG venduto allo scoperto, metà del conto per parte riportata a metà ogni mese
+all'asta di chiusura, la `coppia` fissa). Nessuna usa la SEC.
 
 Ogni segnale legge solo la `vista` del banco: le chiusure rettificate di Alpaca dei fondi fino alla chiusura del giorno della decisione e,
 per la I141, il DTB3 di FRED con la data in cui è pubblico nell'indice (il caricatore della I118, `banco_lotto1.carica_dtb3`: il giorno
@@ -17,8 +17,8 @@ lavorativo dopo l'osservazione, alle 16:15 di New York); nessun caricatore nuovo
 come gli altri e quello che viene dal 1° gennaio 2025 il banco lo toglie appena letto. I punti che le schede lasciano aperti, chiusi con la
 lettura più prudente prima di qualsiasi calcolo: `AMBIGUITA`; quello che il calcolo conta (`CONTATI`) si scrive nei risultati, accanto.
 
-**Con `--finta`**: le fonti finte del banco hanno prezzi solo per lo SPY, i fondi F1-F5 e il fondo della forma B (`banco.calcola`), non
-per i fondi veri di una forma D: `--finta` per la I139 e la I141 gira fino in fondo ma resta in contanti («nessuna posizione»). I test
+**Con `--finta`**: dall'8 dicembre 2026 le fonti finte del banco danno prezzi finti anche ai fondi della scheda della forma D
+(`banco.fondi_della_scheda`), così `--finta` gira fino in fondo con le posizioni (prima la I139 e la I141 restavano in contanti). I test
 (`stock/tests/test_banco_lotto5.py`) fanno girare tutto il calcolo, l'esame e il testo con le fonti finte più i fondi delle schede.
 """
 from __future__ import annotations
@@ -28,28 +28,15 @@ from collections.abc import Iterable, Mapping, Sequence
 from datetime import date
 from typing import Any
 
+from stock.prove import banco
 from stock.prove import banco_lotto1 as l1
 from stock.prove import banco_lotto4b as l4b
 from stock.prove.banco import SPY, Vista, registra
 
-NON_REGISTRATE: dict[str, str] = {
-    "I126": ("la scheda chiede k = 3 fondi nei mesi «ripetitivi» e «con notizie» e **tutti i 10 fondi a pesi uguali nei terzi mesi** del "
-             "trimestre (marzo, giugno, settembre, dicembre); la forma D del banco (`banco.piano_d`) tiene sempre i k fondi con il segnale "
-             "migliore, con k fisso per l'idea e al massimo uno meno dei fondi (`banco.verifica_parametri`). Tenere i terzi mesi in "
-             "contanti o con 3 fondi cambierebbe la scheda (sezione 7: «non in contanti, per non mescolare la scommessa sui settori con "
-             "l'indice dentro o fuori»). Serve nel banco una forma D con il numero dei fondi deciso a ogni fine mese (per esempio il "
-             "segnale che dà i fondi da tenere a pesi uguali); il segnale è già scritto qui (`scelta_i126`) e provato. Non si registra."),
-    "I97": ("la scheda stessa scrive che nessuna delle cinque forme va bene senza cambiarla: ANGL comprato e HYG venduto allo scoperto, "
-            "**il 50% del valore del conto per parte**, riportati a metà all'asta di chiusura dell'ultimo giorno di borsa di ogni mese "
-            "(come la prova 63). Nel banco la forma D compra soltanto (pesi positivi, il 98% del conto, ordini all'apertura dopo); la "
-            "forma E vende la seconda gamba, ma al massimo per il 25% del conto per lato (`banco.verifica_parametri`), con la taglia "
-            "dell'ingresso senza riportarla a metà ogni mese (una coppia non può riaprire alla chiusura in cui chiude: «un'azione in una "
-            "sola coppia aperta per volta») e con gli ordini all'apertura. Serve nel banco una forma «coppia fissa di fondi» (pesi +0,5 e "
-            "−0,5 riportati ogni mese, all'asta di chiusura come la prova 63, o all'apertura dopo se `BANCO.md` lo scrive prima del "
-            "calcolo). Non c'è un segnale da scrivere (la scheda: «nessun segnale e nessun parametro»). Non si registra."),
-}
+# Le idee del lotto che il banco non sa ancora provare, con il perché: nessuna dall'8 dicembre 2026.
+NON_REGISTRATE: dict[str, str] = {}
 
-# I126 (non registrata): i 10 fondi di settore esistenti nel 2016 (XLC, nato nel giugno 2018, fuori), k = 3
+# I126: i 10 fondi di settore esistenti nel 2016 (XLC, nato nel giugno 2018, fuori), 3 fondi nei mesi ripetitivi e con notizie
 SETTORI = ("XLB", "XLE", "XLF", "XLI", "XLK", "XLP", "XLU", "XLV", "XLY", "XLRE")
 K_I126 = 3
 
@@ -63,7 +50,10 @@ MESI_I139 = 36
 # I141: le piccolissime (Russell Microcap) e il mercato grande
 PICCOLE, GRANDI = "IWC", SPY
 
-REGISTRATE = ("I139", "I141")
+# I97: gli angeli caduti comprati e le obbligazioni ad alto rendimento vendute allo scoperto
+ANGELI, ALTO_RENDIMENTO = "ANGL", "HYG"
+
+REGISTRATE = ("I139", "I141", "I126", "I97")
 
 # Quello che il calcolo conta (idea → chiave → l'insieme dei casi, così rifare il conto non li conta due volte): va nei risultati con le
 # ambiguità (`ambiguita_di`).
@@ -77,7 +67,7 @@ NOMI_CONTATI = {
 
 # (le idee a cui vale, il testo); «tutte»: le idee registrate di questo file
 AMBIGUITA: list[tuple[str, str]] = [
-    ("tutte", "* **I dati** (lotto 5): le chiusure rettificate di Alpaca dei fondi della scheda (la vista del banco, con il calendario "
+    ("I139 I141 I126", "* **I dati** (lotto 5): le chiusure rettificate di Alpaca dei fondi della scheda (la vista del banco, con il calendario "
      "dal 2 novembre 2015 al 31 dicembre 2024) e, per la I141, il DTB3 di FRED; nessun caricatore nuovo e nessun dato della SEC. Le "
      "decisioni sono quelle della forma D del banco: ogni ultimo giorno di borsa del mese, da fine gennaio 2016 a fine novembre 2024; "
      "un mese in cui un fondo dell'elenco non ha il segnale (o la chiusura del giorno) sta in contanti, e si conta sotto."),
@@ -109,6 +99,36 @@ AMBIGUITA: list[tuple[str, str]] = [
      "fondi non ha la chiusura del giorno della decisione, quel mese sta in contanti (la regola della forma D) anche se il fondo da "
      "tenere ce l'ha. Il rischio scritto nella scheda (il prezzo del fondo si aggiorna subito anche quando le sue azioni scambiano poco) "
      "resta: si legge, non si corregge."),
+    ("I126", "* **La forma** (I126): la forma D del banco con il primo allargamento di `BANCO.md` dell'8 dicembre 2026 (`k` «variabile»): "
+     "a ogni fine mese il segnale dà i fondi da tenere il mese dopo, a pesi uguali per il 98% del conto, con gli ordini all'apertura del "
+     "giorno di borsa dopo. I 10 fondi della scheda (XLB, XLE, XLF, XLI, XLK, XLP, XLU, XLV, XLY, XLRE; XLC, nato nel giugno 2018, fuori); "
+     "lo SPY per il mercato (non si compra). Un mese in cui il segnale non dà l'elenco, o un fondo dei 10 non ha la chiusura del giorno "
+     "della decisione, sta in contanti (anche nei terzi mesi: la regola della forma D, la lettura prudente), contato nei risultati."),
+    ("I126", "* **Il rendimento oltre il mercato** (I126): per un mese, la chiusura rettificata del fondo dell'ultimo giorno di borsa del "
+     "mese divisa quella dell'ultimo giorno di borsa del mese prima, meno 1, meno lo stesso conto dello SPY (le chiusure della vista del "
+     "banco; nessun prezzo preso da un altro giorno). Un fondo senza una delle due chiusure non ha il valore: il mese in contanti (la "
+     "scheda vuole i 3 fra tutti i 10)."),
+    ("I126", "* **I mesi** (I126, sezione 3 della scheda): t è il mese dopo quello della decisione. **t ripetitivo** (febbraio, maggio, "
+     "agosto, novembre): i **3** fondi con il rendimento oltre il mercato **più alto** nel mese t − 1 (quello appena finito, con notizie). "
+     "**t con notizie** (gennaio, aprile, luglio, ottobre): i **3** con quello **più basso** nel mese t − 2 (l'ultimo ripetitivo: due mesi "
+     "prima, nr(t) della tabella 9). **t terzo mese** (marzo, giugno, settembre, dicembre): **tutti i 10** a pesi uguali, senza guardare i "
+     "rendimenti (la scheda: «non in contanti»). A pari valore in ordine alfabetico (come la forma D). La prima decisione è la fine di "
+     "gennaio 2016 (febbraio, ripetitivo: il rendimento di gennaio 2016 dalla chiusura del 31 dicembre 2015); l'ultima la fine di "
+     "novembre 2024 (dicembre, terzo mese)."),
+    ("I97", "* **La forma** (I97): la forma D del banco con il secondo allargamento di `BANCO.md` dell'8 dicembre 2026, la coppia fissa di "
+     "fondi (`coppia`, come la prova 63): **ANGL comprato e HYG venduto allo scoperto, il 50% del valore del conto ciascuno**, nessun "
+     "segnale e nessun parametro (la scheda). L'ingresso all'apertura del primo giorno di borsa del 2016 (la scheda: «si parte "
+     "all'apertura del primo giorno di borsa di gennaio 2016»), con le azioni calcolate sulle chiusure del 31 dicembre 2015; i riporti a "
+     "metà all'asta di chiusura dell'ultimo giorno di borsa di ogni mese da gennaio a novembre 2024, con le chiusure di quel giorno (solo "
+     "la taglia); a fine dicembre 2024 la chiusura di tutto del banco."),
+    ("I97", "* **I dati e i costi** (I97): le barre e le chiusure rettificate di Alpaca di ANGL e HYG (le cedole mensili dentro: le "
+     "incassa il comprato, le paga il venduto) e dello SPY per l'esame; nessun caricatore nuovo. I costi del banco per ogni ordine all'asta "
+     "(`p011.costi_per`: per un fondo senza lo scarto misurato 5 punti base più 2) e il prestito di HYG allo 0,5% l'anno ogni notte, 1% con "
+     "i costi doppi (la scheda: nei periodi agitati il costo vero può salire; non si misura, si scrive). Senza le barre di uno dei due "
+     "fondi il programma si ferma."),
+    ("I97", "* **Quello che la coppia non copre** (I97, la scheda): ANGL e HYG hanno durata e qualità diverse (più BB in ANGL): la "
+     "differenza contiene anche i tassi e il rischio di credito; non si copre, la regola resta la più semplice. Nessun segnale sui "
+     "declassamenti recenti (chiederebbe i giudizi storici delle agenzie, a pagamento: sarebbe un'altra variante)."),
 ]
 
 
@@ -177,7 +197,7 @@ def piccole_dopo_il_mercato(vista: Vista, giorno: date, fondi: Sequence[str], p:
     return {piccole: 1.0, grandi: 0.0} if r > 0 else {piccole: 0.0, grandi: 1.0}
 
 
-# --- I126 (non registrata): i mesi «con notizie» sui settori al netto del mercato -------------------------------------------------------
+# --- I126: i mesi «con notizie» sui settori al netto del mercato (forma D con k «variabile») -------------------------------------
 def oltre_il_mercato(vista: Vista, fondi: Sequence[str], anno: int, mese: int) -> dict[str, float] | None:
     """Il rendimento di ogni fondo nel mese (dall'ultimo giorno di borsa del mese prima all'ultimo del mese, chiusure rettificate della
     vista) meno quello dello SPY negli stessi giorni; i fondi senza una delle due chiusure restano fuori; None senza lo SPY o senza i
@@ -202,8 +222,7 @@ def scelta_i126(vista: Vista, giorno: date, fondi: Sequence[str], k: int = K_I12
     """Scheda I126, sezione 3: i fondi da tenere a pesi uguali nel mese t dopo `giorno` (in ordine alfabetico). t ripetitivo (febbraio,
     maggio, agosto, novembre): i k con il rendimento oltre il mercato più alto nel mese t − 1; t con notizie (gennaio, aprile, luglio,
     ottobre): i k con quello più basso nel mese t − 2; t terzo mese: tutti i fondi. A pari valore in ordine alfabetico (come la forma D);
-    None se un fondo non ha il valore (il mese in contanti, come la forma D). Non registrata: la forma D del banco non ha k mese per mese
-    (`NON_REGISTRATE`)."""
+    None se un fondo non ha il valore (il mese in contanti, come la forma D con k «variabile»)."""
     a, m = l4b.aggiungi_mesi(giorno.year, giorno.month, 1)
     posto = (m - 1) % 3                       # 0: t «con notizie», 1: t «ripetitivo», 2: il terzo mese
     if posto == 2:
@@ -215,6 +234,12 @@ def scelta_i126(vista: Vista, giorno: date, fondi: Sequence[str], k: int = K_I12
     return sorted(sorted(x, key=lambda s: (-verso * x[s], s))[:k])
 
 
+def mesi_con_notizie(vista: Vista, giorno: date, fondi: Sequence[str], p: Mapping[str, Any]) -> list[str] | None:
+    """Scheda I126 nella forma D con k «variabile»: l'elenco dei fondi da tenere nel mese dopo `giorno` (`scelta_i126`, con i 3 fondi della
+    scheda nei mesi ripetitivi e con notizie e tutti nei terzi mesi); None senza i valori (il mese in contanti)."""
+    return scelta_i126(vista, giorno, fondi, int(p["fondi_scelti"]))
+
+
 # --- la registrazione -----------------------------------------------------------------------------------------------------------------
 def _scheda(codice: str) -> str:
     return f"banco/SCHEDA_{codice}.md"
@@ -224,3 +249,7 @@ registra("I139", "D", momento_lungo, {"verso": 1, "k": K_I139, "fondi": FONDI_I1
                                       "scheda": _scheda("I139")})
 registra("I141", "D", piccole_dopo_il_mercato, {"verso": 1, "k": 1, "fondi": (PICCOLE, GRANDI), "piccole": PICCOLE, "grandi": GRANDI,
                                                 "famiglia": "piccole contro grandi", "scheda": _scheda("I141")}, carica=l1.carica_dtb3)
+registra("I126", "D", mesi_con_notizie, {"k": banco.VARIABILE, "fondi": SETTORI, "fondi_scelti": K_I126, "famiglia": "settori",
+                                         "scheda": _scheda("I126")})
+registra("I97", "D", banco.nessun_segnale, {"coppia": (ANGELI, ALTO_RENDIMENTO), "famiglia": "obbligazioni delle aziende",
+                                            "scheda": _scheda("I97")})

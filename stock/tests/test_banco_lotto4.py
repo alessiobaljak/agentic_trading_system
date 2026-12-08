@@ -186,6 +186,15 @@ def test_il_passo_notte_a_mano():
     pr2.iloc[1, pr2.columns.get_loc("close")] = np.nan
     r2 = banco.simula_notte(pr2, "SPY", quote, c, cal, 100_000.0)
     assert r2.senza_barra == 1 and cal[1] not in set(r2.esecuzioni.loc[r2.esecuzioni["tipo"] == "asta di chiusura", "giorno"])
+    # con la metà scarto (5 punti base) più lo slittamento (2): 7 punti base a ogni ordine, come un ordine a mercato del banco
+    cm = Costi(per_azione=0.005, minima=1.0, massima_percentuale=0.01, mezzo_scarto=5e-4, slittamento=2e-4)
+    rm = banco.simula_notte(pr, "SPY", {cal[0]: 0.98}, cm, cal, 100_000.0)
+    m0 = int(0.98 * 100_000 / 100)
+    cassa = 100_000 - m0 * 100 * 1.0007 - comm(m0, 100 * 1.0007)
+    cassa += m0 * 101 * 0.9993 - comm(m0, 101 * 0.9993)
+    em = rm.esecuzioni
+    assert list(em["quantita"]) == [m0, -m0] and list(em["prezzo"]) == pytest.approx([100 * 1.0007, 101 * 0.9993])
+    assert rm.valore.iloc[-1] == pytest.approx(cassa) and rm.costo_scarto == pytest.approx(m0 * 100 * 7e-4 + m0 * 101 * 7e-4)
 
 
 def test_il_passo_notte_legge_il_segnale_della_chiusura_prima():
@@ -219,12 +228,32 @@ def test_i_prezzi_per_giorno_da_alpaca_da_yahoo_e_da_date():
 def test_le_ambiguita_della_forma_b_secondo_i_parametri():
     base = banco.ambiguita_di("B")
     assert base == banco.ambiguita_di("B", {"passo": "giorno", "giorni": 50})        # la forma B di prima: le stesse
-    assert not any("allargamento" in x for x in base)
-    assert len(banco.ambiguita_di("B", {"passo": "giorno", "fondo": "IWM"})) == len(base) + 1
+    assert not any("allargamento" in x for x in base) and banco.TESTO_B in base
+    iwm = banco.ambiguita_di("B", {"passo": "giorno", "fondo": "IWM"})
+    assert len(iwm) == len(base) + 1 and banco.TESTO_B not in iwm
     tutte = banco.ambiguita_di("B", {"passo": banco.NOTTE, "fondo": "SVXY", "quota": banco.VARIABILE})
-    assert len(tutte) == len(base) + 3 and any("«notte»" in x for x in tutte)
+    assert len(tutte) == len(base) + 3 and any("«notte»" in x for x in tutte) and banco.TESTO_B not in tutte
     assert banco.nome_della_forma("B", {"passo": "giorno"}) == "lo SPY dentro o fuori"
     assert "IWM" in banco.nome_della_forma("B", {"fondo": "IWM", "passo": "mese"})
+
+
+def test_il_testo_comune_della_forma_b_si_adatta_agli_allargamenti():
+    """Revisione dei lotti 3-5 (8 dicembre 2026): con gli allargamenti il testo «dentro o fuori» non dice cose che il conto non fa."""
+    assert banco.testo_dentro_o_fuori({"passo": "giorno"}) == banco.TESTO_B
+    assert banco.TESTO_B.startswith(banco.SEGNALE_B)
+    fondo = banco.testo_dentro_o_fuori({"passo": "giorno", "fondo": "SHY"})            # I48, I105: il fondo al posto dello SPY
+    assert "senza SHY" in fondo and "in SHY alla chiusura prima" in fondo and "lo SPY e SHY oltre i contanti" in fondo
+    assert "senza lo SPY" not in fondo and "nello SPY" not in fondo and "Ordini solo ai cambi" in fondo
+    variabile = banco.testo_dentro_o_fuori({"passo": "giorno", "fondo": "SVXY", "quota": banco.VARIABILE})   # I119
+    assert variabile.startswith(banco.SEGNALE_B) and "SVXY in mano alla chiusura prima" in variabile
+    assert not any(x in variabile for x in ("senza ribilanciare", "Ordini solo ai cambi", "nello SPY", "98%"))
+    assert banco.testo_dentro_o_fuori({"passo": banco.NOTTE, "prezzi": "x"}) == banco.SEGNALE_B         # I9: solo il segnale e il None
+    for codice, vietate in (("I9", ("senza ribilanciare", "Ordini solo ai cambi", "nello SPY")),
+                            ("I119", ("senza ribilanciare", "Ordini solo ai cambi")), ("I48", ("nello SPY", "senza lo SPY")),
+                            ("I105", ("nello SPY", "senza lo SPY"))):
+        testi = banco.ambiguita_di("B", banco.SEGNALI[codice].parametri)
+        dentro = [t for t in testi if t.startswith(banco.SEGNALE_B)]
+        assert len(dentro) == 1 and not any(v in dentro[0] for v in vietate), codice
 
 
 def test_una_forma_b_allargata_gira_su_dati_finti():
@@ -242,11 +271,15 @@ def test_una_forma_b_allargata_gira_su_dati_finti():
     r = c["out"]["costi"]
     assert set(r.esecuzioni["simbolo"]) == {"SVXY"} and r.notti["tenute"] > 1000
     assert set(r.esecuzioni["tipo"]) == {"asta di chiusura", "asta di apertura"}
-    assert c["base"]["SVXY"].mezzo_scarto == 0.0 and c["base"]["SVXY"].slittamento == 2e-4
-    assert c["notte"]["mercato"]["costi"].mezzo_scarto == pytest.approx(5e-4)             # accanto: i costi di un ordine a mercato
+    # decidono i costi del banco (BANCO.md, precisazione dell'8 dicembre 2026); quelli d'asta della scheda solo accanto
+    assert c["base"]["SVXY"].mezzo_scarto == pytest.approx(5e-4) and c["base"]["SVXY"].slittamento == pytest.approx(2e-4)
+    a = c["notte"]["asta"]
+    assert a["costi"].mezzo_scarto == 0.0 and a["costi"].slittamento == 2e-4 and set(a["g"]) == {"costi", "costi doppi"}
+    assert {"esame", "miscela"} <= set(a) and isinstance(a["esame"]["passa"], bool)
     testo = "\n".join(out["testo"])
     for parte in ("Il passo «notte»", "La quota che cambia con il segnale", "Un fondo diverso dallo SPY", "La notte e la seduta di SVXY",
-                  "Con i costi di un ordine a mercato del banco", "Le notti", "solo di notte"):
+                  "Con i costi d'asta della scheda", "l'esame da sola con questi costi", "Le notti", "solo di notte",
+                  "costi d'asta della scheda, da leggere accanto"):
         assert parte in testo, parte
 
 
@@ -257,6 +290,85 @@ def test_i9_sempre_acceso_e_i_prezzi_ufficiali_finti():
     giorni = banco.prezzi_per_giorno(u).index
     assert max(giorni) == date(2024, 12, 31) and min(giorni) == date(2015, 11, 2)      # il 2025 finto tolto appena letto
     assert (u["dividendo"] > 0).sum() > 30 and {"open", "close"} <= set(u.columns)
+
+
+def test_i9_esegue_ai_prezzi_ufficiali_con_i_costi_del_banco_e_accanto_con_quelli_della_scheda():
+    """Revisione dei lotti 3-5: ogni acquisto è la chiusura e ogni vendita l'apertura ufficiali di Yahoo (`carica_ufficiali`, non le barre
+    di Alpaca), più o meno i costi: quelli del banco decidono (7 punti base, 14 con i costi doppi, 0 senza), quelli della scheda accanto
+    (2 punti base, 4 con i costi doppi)."""
+    import contextlib
+    import io
+    with contextlib.redirect_stdout(io.StringIO()):
+        out = banco.esegui("I9", finta=True)
+    c = out["c"]
+    u = banco.prezzi_per_giorno(l4.carica_ufficiali(finta=True)["ufficiali_SPY"])
+    k = banco.costi_base(["SPY"])["SPY"]
+    assert k.mezzo_scarto + k.slittamento == pytest.approx(7e-4) and c["base"]["SPY"] == k       # i costi del banco decidono
+
+    def controlla(r, s):
+        e = r.esecuzioni
+        sera, mattina = e[e["tipo"] == "asta di chiusura"], e[e["tipo"] == "asta di apertura"]
+        assert len(sera) > 1000 and len(mattina) > 1000
+        assert np.allclose(sera["prezzo"].to_numpy(float), u.loc[list(sera["giorno"]), "close"].to_numpy(float) * (1 + s), rtol=1e-12)
+        assert np.allclose(mattina["prezzo"].to_numpy(float), u.loc[list(mattina["giorno"]), "open"].to_numpy(float) * (1 - s),
+                           rtol=1e-12)
+    o = c["out"]
+    controlla(o["costi"], 7e-4)
+    controlla(o["costi doppi"], 14e-4)
+    controlla(o["senza costi"], 0.0)
+    a = c["notte"]["asta"]["out"]
+    controlla(a["costi"], 2e-4)
+    controlla(a["costi doppi"], 4e-4)
+    assert o["costi"].dividendi > 0 and c["notte"]["prezzi"] == "ufficiali_SPY"
+    testo = "\n".join(out["testo"])
+    assert "Con i costi d'asta della scheda (da leggere, non decide): da sola" in testo
+
+
+def test_la_lettura_del_fondo_usa_il_fondo_e_non_lo_spy():
+    """Revisione dei lotti 3-5: «il fondo oltre i contanti nei giorni dentro e fuori» (`fondo_o`) è il rendimento del fondo meno i
+    contanti, non quello dello SPY."""
+    mie: dict = {}
+    idea = banco.registra("I841", "B", lambda vista, giorno, p: giorno.month % 2 == 0, {"passo": "mese", "fondo": "F1"}, segnali=mie)
+    tassi, _ = banco.tassi_dei_buoni(True)
+    tassi = tassi[[d < banco.CHIUSO_DAL for d in tassi.index]]
+    f = banco.fonti_finte(fondi=["F1"])
+    c = banco.calcola_con(idea, f, tassi, finta=True)
+    _, rett, _ = f.prezzi(["F1", "SPY"])
+    giorni = c["fondo_o"].index
+    assert len(giorni) > 1000
+
+    def oltre(s):
+        x = s[[d <= banco.FINO for d in s.index]]
+        return banco.oltre_i_contanti((x / x.shift(1) - 1).reindex(c["g"]["costi"].index).dropna(), tassi)
+    assert np.allclose(c["fondo_o"].to_numpy(float), oltre(rett["F1"]).reindex(giorni).to_numpy(float), atol=1e-15)
+    assert not np.allclose(c["fondo_o"].to_numpy(float), oltre(rett["SPY"]).reindex(giorni).to_numpy(float), atol=1e-6)
+
+
+def test_i9_i_prezzi_di_yahoo_entrano_nella_cache_solo_interi_e_con_i_dividendi(monkeypatch, tmp_path):
+    """Revisione dei lotti 3-5: prima di salvare nella cache ci si ferma se Yahoo non copre dal 2 novembre 2015 a fine 2024 o se ha meno
+    di 30 dividendi dello SPY nel 2016-2024; una cache così si cancella e si richiede."""
+    monkeypatch.setenv("STOCK_DATI_DIR", str(tmp_path))
+    pieno = l4._ufficiali_finti()                                       # dal 2 novembre 2015, 36 dividendi nel 2016-2024
+    cache = tmp_path / "yahoo" / "banco" / "SPY.csv.gz"
+    assert l4.problemi_ufficiali(l4.fino_al_2024(pieno)) == []
+    for rotto, parola in ((pieno[pieno.index < pd.Timestamp("2024-06-01", tz=NY)], "finisce"),
+                          (pieno[pieno.index >= pd.Timestamp("2016-03-01", tz=NY)], "comincia"),
+                          (pieno.assign(dividendo=0.0), "dividendi")):
+        monkeypatch.setattr(l4.yahoo, "prezzi", lambda *a, r=rotto, **k: r)
+        with pytest.raises(SystemExit, match=parola):
+            l4._ufficiali_veri("SPY")
+        assert not cache.exists()
+    monkeypatch.setattr(l4.yahoo, "prezzi", lambda *a, **k: pieno)
+    y = l4._ufficiali_veri("SPY")
+    assert cache.exists() and banco.prezzi_per_giorno(y).index.max() == date(2024, 12, 31)
+
+    def niente(*a, **k):
+        raise AssertionError("la cache buona non richiede Yahoo")
+    monkeypatch.setattr(l4.yahoo, "prezzi", niente)
+    assert len(l4._ufficiali_veri("SPY")) == len(y)
+    pieno.iloc[:100].to_csv(cache)                                      # una cache tagliata: si cancella e si richiede
+    monkeypatch.setattr(l4.yahoo, "prezzi", lambda *a, **k: pieno)
+    assert len(l4._ufficiali_veri("SPY")) == len(y) and len(pd.read_csv(cache)) == len(y)
 
 
 # --- I119: vendere la paura -------------------------------------------------------------------------------------------------------
@@ -529,6 +641,11 @@ def test_ogni_idea_registrata_gira_con_la_prova_finta(codice):
         assert c["decisioni"][0][0] == date(2016, 1, 29)
     else:
         assert c["decisioni"][0][0] == date(2016, 1, 4)
+    esito = testo[testo.index("## Esito"):]
+    if codice == "I48":                         # accanto all'esito: i costi di SHY non misurati e la riga senza costi in evidenza
+        assert "i costi del banco per SHY non sono misurati" in esito and "**senza costi, Sharpe oltre i contanti" in esito
+    else:
+        assert "non sono misurati" not in esito
 
 
 def test_il_programma_dalla_riga_di_comando_trova_le_idee_del_lotto_4():

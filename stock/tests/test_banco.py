@@ -712,3 +712,251 @@ def test_la_serie_comincia_dalla_prima_esecuzione_non_dalla_prima_decisione():
     assert primo >= date(2021, 2, 1)
     assert c["g"]["costi"].index.min() == primo and c["inizio"] == primo
     assert c["frazioni"]["g"]["costi"].index.min() == primo
+
+
+# --- gli allargamenti dell'8 dicembre 2026 (BANCO.md, prima del calcolo): la forma C all'asta, la forma D con k «variabile» e la coppia ---
+K_ASTA = Costi(per_azione=0.005, minima=1.0, massima_percentuale=0.01, mezzo_scarto=5e-4, slittamento=2e-4, prestito_annuo=0.005)
+
+
+def test_la_forma_c_all_asta_il_giorno_dell_ingresso():
+    cal = feriali("2019-06-03", "2019-06-28", senza=[date(2019, 6, 19)])
+
+    def f(x):
+        return banco.giorno_d_ingresso(x, cal, banco.ULTIMA_ORA_ASTA)
+    assert f(datetime(2019, 6, 4, 15, 49)) == date(2019, 6, 4)                       # prima delle 15:50: l'asta di quel giorno
+    assert f(datetime(2019, 6, 4, 15, 50)) == date(2019, 6, 5)                       # alle 15:50 è tardi
+    assert f(datetime(2019, 6, 4, 0, 0)) == date(2019, 6, 4)
+    assert f(date(2019, 6, 4)) == date(2019, 6, 5)                                   # la sola data: come dopo la chiusura
+    assert f(datetime(2019, 6, 4, 19, 49, tzinfo=ZoneInfo("UTC"))) == date(2019, 6, 4)   # le 15:49 di New York (ora estiva)
+    assert f(datetime(2019, 6, 19, 10, 0)) == date(2019, 6, 20)                      # borsa chiusa
+    # lo stesso evento delle 12: all'asta di chiusura dello stesso giorno, all'apertura solo il giorno dopo; l'uscita N = 1 giorni dopo
+    ev = [banco.Evento("AAA", datetime(2019, 6, 4, 12, 0))]
+    asta, _ = banco.programma_eventi(ev, cal, 1, lambda g: {"AAA"}, "sp500", ["AAA", "SPY"], asta=True)
+    apertura, _ = banco.programma_eventi(ev, cal, 1, lambda g: {"AAA"}, "sp500", ["AAA", "SPY"])
+    a, b = asta[date(2019, 6, 3)][0], apertura[date(2019, 6, 4)][0]
+    assert (a.ingresso, a.uscita) == (date(2019, 6, 4), date(2019, 6, 5)) and (b.ingresso, b.uscita) == (date(2019, 6, 5), date(2019, 6, 6))
+    # i parametri: «ordini» solo nella forma C e solo «asta di chiusura»
+    mie: dict = {}
+    assert banco.registra("I920", "C", lambda v, p: [], {"verso": 1, "giorni": 1, "ordini": banco.ASTA}, segnali=mie).parametri["ordini"]
+    for forma, p in (("C", {"verso": 1, "giorni": 1, "ordini": "apertura"}), ("B", {"ordini": banco.ASTA}),
+                     ("E", {"ordini": banco.ASTA})):
+        with pytest.raises(ValueError):
+            banco.registra("I921", forma, lambda *a: None, p, segnali=mie)
+
+
+def _un_evento_all_asta(chiusura_d1: float = 100.0):
+    """AAA chiude a 100 fino al 14 gennaio 2020 (`chiusura_d1` il 14) e a 99,5 dal 15, giorno dello stacco di 1 dollaro; le aperture sono
+    diverse (non si usano); lo SPY chiude a 300 e apre a 305. L'evento è pubblico dalle 00:00 del 14: asta di chiusura del 14, uscita a
+    quella del 15 (N = 1)."""
+    cal = feriali("2020-01-02", "2020-01-31")
+    d = date(2020, 1, 15)
+    ch = pd.Series([chiusura_d1 if g == date(2020, 1, 14) else 100.0 if g < d else 99.5 for g in cal], index=pd.Index(cal, dtype=object))
+    aaa = barre_di(ch, ch + 1.0)
+    aaa["dividendo"] = [1.0 if g == d else 0.0 for g in cal]
+    barre = {"AAA": aaa, "SPY": costanti(cal, 300.0, 305.0)}
+    pronti, _ = banco.programma_eventi([banco.Evento("AAA", datetime(2020, 1, 14, 0, 0))], cal, 1, lambda g: {"AAA"}, "sp500", barre,
+                                       asta=True)
+    registro: dict = {}
+    s = banco.strategia_eventi(pronti, dict(zip(cal, cal[1:])), registro)
+    r = simula_conto({k: banco.all_asta(b) for k, b in barre.items()}, s, {"AAA": K_ASTA, "SPY": K_ASTA}, leva_massima=2.0,
+                     liquida_dopo=5)
+    return cal, barre, r, registro
+
+
+def test_la_forma_c_all_asta_un_evento_con_il_dividendo_e_i_costi():
+    cal, barre, r, registro = _un_evento_all_asta()
+    es = r.esecuzioni
+    assert set(es["giorno"]) == {date(2020, 1, 14), date(2020, 1, 15)}
+    entra = es[es["giorno"] == date(2020, 1, 14)].set_index("simbolo")
+    esce = es[es["giorno"] == date(2020, 1, 15)].set_index("simbolo")
+    # all'asta di chiusura del 14: 20 AAA (il 2% di 100'000 diviso la chiusura del 13, 100) e 6 SPY venduti (20 × 100 / 300, per
+    # difetto), al prezzo di chiusura con metà scarto e slittamento (7 punti base); l'uscita all'asta di chiusura del 15
+    assert entra.loc["AAA", "quantita"] == 20 and entra.loc["AAA", "prezzo"] == pytest.approx(100 * 1.0007)
+    assert entra.loc["SPY", "quantita"] == -6 and entra.loc["SPY", "prezzo"] == pytest.approx(300 * 0.9993)
+    assert esce.loc["AAA", "quantita"] == -20 and esce.loc["AAA", "prezzo"] == pytest.approx(99.5 * 0.9993)
+    assert esce.loc["SPY", "quantita"] == 6 and esce.loc["SPY", "prezzo"] == pytest.approx(300 * 1.0007)
+    assert r.dividendi == pytest.approx(20.0)                                         # 20 azioni × 1 dollaro, a chi tiene la sera del 14
+    # a mano: 20 × (99,5 + 1 − 100) = +10; scarto e slittamento 0,0007 × (20×100 + 20×99,5 + 2 × 6×300); 4 commissioni minime da 1
+    # dollaro; il prestito di 6 SPY per una notte (6 × 300 × 0,005 / 252)
+    atteso = 10 - 7e-4 * (20 * 100 + 20 * 99.5 + 2 * 6 * 300) - 4 * 1.0 - 6 * 300 * 0.005 / 252
+    assert r.valore.iloc[-1] - 100_000 == pytest.approx(atteso, abs=1e-9)
+    assert r.valore.loc[date(2020, 1, 13)] == pytest.approx(100_000)                  # niente prima dell'asta del 14
+    # da leggere: il titolo e lo SPY da soli dalla chiusura dell'ingresso alla chiusura dell'uscita (il dividendo nelle rettificate)
+    rett = {"AAA": pd.Series([99.0 if g < date(2020, 1, 15) else 99.5 for g in cal], index=pd.Index(cal, dtype=object)),
+            "SPY": pd.Series(300.0, index=pd.Index(cal, dtype=object))}
+    lati = banco.lati_eventi(registro["eseguiti"], barre, rett, alla_chiusura=True)
+    assert lati["righe"] == [(date(2020, 1, 14), pytest.approx(99.5 / 99 - 1), pytest.approx(0.0))]
+
+
+def test_la_forma_c_all_asta_il_prezzo_del_giorno_dell_asta_non_entra_nella_taglia():
+    _, _, r, _ = _un_evento_all_asta()
+    _, _, r2, _ = _un_evento_all_asta(chiusura_d1=120.0)                              # la chiusura del 14 cambiata: dopo la decisione
+    q = lambda x: x.esecuzioni.set_index(["giorno", "simbolo"])["quantita"]          # noqa: E731
+    assert q(r).equals(q(r2))
+    p2 = r2.esecuzioni.set_index(["giorno", "simbolo"])["prezzo"]
+    assert p2.loc[(date(2020, 1, 14), "AAA")] == pytest.approx(120 * 1.0007)           # cambia solo il prezzo pagato all'asta
+
+
+def test_la_forma_c_all_asta_nel_testo():
+    p = {"verso": 1, "giorni": 1, "universo": "sp500", "ordini": banco.ASTA}
+    testi = banco.ambiguita_di("C", p)
+    assert banco.TESTO_C_INGRESSO_ASTA in testi and banco.TESTO_C_ASTA in testi and banco.TESTO_C_DA_SOLI_ASTA in testi
+    assert banco.TESTO_C_INGRESSO not in testi and banco.TESTO_C_DA_SOLI not in testi
+    senza = banco.ambiguita_di("C", {"verso": 1, "giorni": 1})                        # la forma C com'era: i testi di prima
+    assert banco.TESTO_C_INGRESSO in senza and banco.TESTO_C_ASTA not in senza and len(senza) == len(testi) - 1
+    assert "all'asta di chiusura" in banco.nome_della_forma("C", p) and banco.nome_della_forma("C", {}) == banco.FORME["C"]
+
+
+def test_la_forma_d_con_k_variabile_un_mese_a_mano():
+    cal = feriali("2016-01-04", "2016-04-29")
+    prezzi = {"F1": 10.0, "F2": 20.0, "F3": 25.0, "F4": 40.0}
+    ch = {s: pd.Series(p, index=pd.Index(cal, dtype=object)) for s, p in prezzi.items()}
+    ch["F2"] = pd.Series([22.0 if g >= date(2016, 3, 2) else 20.0 for g in cal], index=pd.Index(cal, dtype=object))   # +10% dal 2 marzo
+    scelte = {date(2016, 1, 29): ["F2"], date(2016, 2, 29): ["F4", "F3", "F2", "F1", "F2"], date(2016, 3, 31): None}
+    idea = banco.registra("I912", "D", lambda v, g, fondi, p: scelte[g], {"k": banco.VARIABILE, "fondi": list(prezzi)}, segnali={})
+    dati = banco.Dati(cal, {}, ch)
+    decisioni = banco.giorni_della_decisione(cal, "mese")
+    piano = banco.piano_d(idea, dati, decisioni)
+    assert piano["piani"] == {date(2016, 1, 29): {"F2": 1.0}, date(2016, 2, 29): {s: 0.25 for s in prezzi}, date(2016, 3, 31): {}}
+    assert piano["mancanti"] == piano["senza_elenco"] == [date(2016, 3, 31)] and piano["senza_chiusura"] == []
+    r = simula_conto({s: barre_di(x) for s, x in ch.items()}, banco.strategia_ai_pesi(piano["piani"]), Costi())
+    es = r.esecuzioni.set_index(["giorno", "simbolo"])["quantita"]
+    # gennaio: 98% in F2 = int(98'000 / 20) = 4'900 azioni all'apertura del 1° febbraio
+    assert es.loc[(date(2016, 2, 1), "F2")] == 4900
+    # febbraio: il conto vale ancora 100'000; tutti e 4 al 24,5% ciascuno: 2'450 F1, 1'225 F2 (vendute 3'675), 980 F3, 612 F4
+    assert {s: es.loc[(date(2016, 3, 1), s)] for s in prezzi} == {"F1": 2450, "F2": -3675, "F3": 980, "F4": 612}
+    # il mese di marzo: F2 sale di 2 dollari dal 2 marzo, 1'225 × 2 = +2'450; aprile in contanti: tutto venduto il 1° aprile
+    assert r.valore.loc[date(2016, 3, 31)] == pytest.approx(100_000 + 1225 * 2)
+    assert (es.loc[date(2016, 4, 1)] < 0).all() and r.valore.iloc[-1] == pytest.approx(102_450)
+    # un fondo senza la chiusura del giorno: il mese in contanti, contato a parte; un fondo fuori dall'elenco ferma il programma
+    ch2 = {**ch, "F3": ch["F3"].drop(date(2016, 2, 29))}
+    piano2 = banco.piano_d(idea, banco.Dati(cal, {}, ch2), decisioni)
+    assert piano2["senza_chiusura"] == [date(2016, 2, 29)] and piano2["piani"][date(2016, 2, 29)] == {}
+    fuori = banco.registra("I913", "D", lambda v, g, fondi, p: ["F9"], {"k": banco.VARIABILE, "fondi": list(prezzi)}, segnali={})
+    with pytest.raises(ValueError, match="fuori dall'elenco"):
+        banco.piano_d(fuori, dati, decisioni)
+    for x in (None, [], "F1", {"F1": 1.0}, [1, 2]):
+        assert banco.elenco_dei_fondi(x, prezzi) is None
+    # i parametri: k «variabile» senza verso; con il verso è un errore
+    with pytest.raises(ValueError):
+        banco.registra("I914", "D", lambda *a: [], {"k": banco.VARIABILE, "fondi": list(prezzi), "verso": 1}, segnali={})
+
+
+def test_la_forma_d_con_k_variabile_non_vede_i_dati_dopo_la_decisione():
+    cal = feriali("2015-11-02", "2016-12-30")
+    rng = np.random.default_rng(3)
+    ch = {f"F{i}": pd.Series(50 * np.exp(np.cumsum(rng.normal(0, 0.01, len(cal)))), index=pd.Index(cal, dtype=object))
+          for i in range(1, 6)}
+
+    def sopra_la_media(v, g, fondi, p):                                              # i fondi sopra la media delle ultime 21 chiusure
+        return [s for s in fondi if v.chiusura(s).iloc[-1] > v.chiusura(s).iloc[-21:].mean()]
+    idea = banco.registra("I915", "D", sopra_la_media, {"k": banco.VARIABILE, "fondi": list(ch)}, segnali={})
+    decisioni = banco.giorni_della_decisione(cal, "mese")
+    piano = banco.piano_d(idea, banco.Dati(cal, {}, ch), decisioni)
+    assert len({len(v) for v in piano["piani"].values()}) > 1                         # il numero dei fondi cambia davvero
+    for g, _ in decisioni[::3]:
+        dopo = {s: x * np.where(np.array([d > g for d in x.index]), 3.0, 1.0) for s, x in ch.items()}
+        assert banco.piano_d(idea, banco.Dati(cal, {}, dopo), [(g, None)])["piani"][g] == piano["piani"][g]
+
+
+def _la_coppia(dopo_il_29: float = 1.0):
+    """AAA comprato e BBB venduto: AAA chiude a 50 (apre a 51 il 4 gennaio 2016) e a 55 dal 29 gennaio; BBB chiude a 40 e a 36 dal 29
+    gennaio; dopo il 29 gennaio tutto per `dopo_il_29`."""
+    cal = feriali("2015-12-01", "2016-03-31", senza=[date(2016, 1, 1)])
+    g29 = date(2016, 1, 29)
+
+    def serie(prima, da_29):
+        return pd.Series([prima if g < g29 else da_29 * (dopo_il_29 if g > g29 else 1.0) for g in cal], index=pd.Index(cal, dtype=object))
+    a, b = serie(50.0, 55.0), serie(40.0, 36.0)
+    barre = {"AAA": barre_di(a, a.where([g != date(2016, 1, 4) for g in cal], 51.0)), "BBB": barre_di(b)}
+    p = banco.registra("I916", "D", banco.nessun_segnale, {"coppia": ["AAA", "BBB"]}, segnali={}).parametri
+    piano = banco.piano_coppia(p, cal, banco.giorni_della_decisione(cal, "mese"), barre)
+    registro: dict = {}
+    s = banco.strategia_coppia("AAA", "BBB", piano["ingresso"][0], piano["vigilie"], piano["prezzi"], registro)
+    asta = {k: banco.all_asta(x, {piano["ingresso"][1]}) for k, x in barre.items()}
+    r = simula_conto(asta, s, {"AAA": K_ASTA, "BBB": K_ASTA}, leva_massima=2.0, liquida_dopo=5)
+    return cal, piano, r, registro
+
+
+def test_la_coppia_fissa_l_ingresso_e_un_riporto_a_meta_con_il_prestito():
+    cal, piano, r, registro = _la_coppia()
+    assert piano["ingresso"] == (date(2015, 12, 31), date(2016, 1, 4))
+    assert piano["vigilie"] == {date(2016, 1, 28): date(2016, 1, 29), date(2016, 2, 26): date(2016, 2, 29)}
+    assert piano["prezzi"][date(2016, 1, 29)] == {"AAA": 55.0, "BBB": 36.0} and piano["senza_chiusura"] == []
+    es = r.esecuzioni.set_index(["giorno", "simbolo"])
+    # l'ingresso all'apertura del 4 gennaio con le chiusure del 31 dicembre: 50'000 / 50 = 1'000 AAA, 50'000 / 40 = 1'250 BBB venduti
+    assert es.loc[(date(2016, 1, 4), "AAA"), "quantita"] == 1000 and es.loc[(date(2016, 1, 4), "AAA"), "prezzo"] == pytest.approx(51 * 1.0007)
+    assert es.loc[(date(2016, 1, 4), "BBB"), "quantita"] == -1250 and es.loc[(date(2016, 1, 4), "BBB"), "prezzo"] == pytest.approx(40 * 0.9993)
+    contanti = 100_000 - 1000 * 51 * 1.0007 - 5.0 + 1250 * 40 * 0.9993 - 6.25                 # commissioni 0,005 × azioni
+    notti = sum(1 for g in cal if date(2016, 1, 4) <= g <= date(2016, 1, 28))               # il prestito di BBB, ogni notte fino al 28
+    contanti -= notti * 1250 * 40 * 0.005 / 252
+    # il riporto a metà all'asta di chiusura del 29 gennaio, con le chiusure del 29 (55 e 36): il conto a quelle chiusure
+    v = contanti + 1000 * 55 - 1250 * 36
+    voluti = (math.trunc(0.5 * v / 55), -math.trunc(0.5 * v / 36))
+    assert voluti == (989, -1512)
+    assert es.loc[(date(2016, 1, 29), "AAA"), "quantita"] == 989 - 1000 and es.loc[(date(2016, 1, 29), "BBB"), "quantita"] == -1512 + 1250
+    assert es.loc[(date(2016, 1, 29), "AAA"), "prezzo"] == pytest.approx(55 * 0.9993)
+    contanti += 11 * 55 * 0.9993 - 1.0 + 262 * 36 * 0.9993 - 262 * 0.005                    # 11 AAA vendute (commissione minima), 262 BBB
+    contanti -= 1512 * 36 * 0.005 / 252                                                      # la notte del 29
+    assert r.valore.loc[date(2016, 1, 29)] == pytest.approx(contanti + 989 * 55 - 1512 * 36)
+    assert registro["riporti a metà"] == 2 and registro["senza la chiusura del giorno"] == 0
+    # dopo il riporto le due parti sono la metà del conto (a meno delle azioni intere)
+    assert 989 * 55 / r.valore.loc[date(2016, 1, 29)] == pytest.approx(0.5, abs=1e-3)
+    assert 1512 * 36 / r.valore.loc[date(2016, 1, 29)] == pytest.approx(0.5, abs=1e-3)
+
+
+def test_la_coppia_fissa_non_vede_i_dati_dopo_la_decisione_e_il_frazionamento():
+    _, _, r, _ = _la_coppia()
+    _, _, r2, _ = _la_coppia(dopo_il_29=3.0)                                                # tutto dopo il 29 gennaio ×3
+    fino = lambda x: x.esecuzioni[x.esecuzioni["giorno"] <= date(2016, 1, 29)].reset_index(drop=True)   # noqa: E731
+    assert fino(r).equals(fino(r2)) and r.valore.loc[:date(2016, 1, 29)].equals(r2.valore.loc[:date(2016, 1, 29)])
+    # il frazionamento che stacca il giorno del riporto: la chiusura per il rapporto, cioè il prezzo in azioni di prima
+    cal = feriali("2016-01-25", "2016-01-29")
+    b = costanti(cal, 27.5)
+    b["frazionamento"] = [2.0 if g == date(2016, 1, 29) else 1.0 for g in cal]
+    assert banco.chiusure_in_azioni_di_prima(b)[date(2016, 1, 29)] == pytest.approx(55.0)
+    assert banco.chiusure_in_azioni_di_prima(b)[date(2016, 1, 28)] == pytest.approx(27.5)
+    # le barre all'asta: apertura uguale alla chiusura, tranne il giorno dell'ingresso
+    x = banco.all_asta(costanti(cal, 10.0, 11.0), {date(2016, 1, 26)})
+    assert list(x["open"]) == [10.0, 11.0, 10.0, 10.0, 10.0]
+
+
+def test_la_coppia_fissa_i_parametri_e_il_testo():
+    mie: dict = {}
+    idea = banco.registra("I917", "D", banco.nessun_segnale, {"coppia": ["ANGL", "HYG"]}, segnali=mie)
+    assert idea.parametri["coppia"] == ("ANGL", "HYG") and idea.parametri["passo"] == "mese"
+    for p in ({"coppia": ("ANGL", "ANGL")}, {"coppia": ("ANGL",)}, {"coppia": ("ANGL", "HYG"), "k": 1},
+              {"coppia": ("ANGL", "HYG"), "verso": 1}, {"coppia": ("ANGL", "HYG"), "fondi": ("ANGL", "HYG")},
+              {"coppia": ("ANGL", "HYG"), "passo": "giorno"}):
+        with pytest.raises(ValueError):
+            banco.registra("I918", "D", banco.nessun_segnale, p, segnali=mie)
+    with pytest.raises(RuntimeError):
+        banco.nessun_segnale()
+    testi = banco.ambiguita_di("D", idea.parametri)
+    assert banco.TESTO_D_COPPIA in testi and banco.TESTO_D not in testi
+    assert banco.TESTO_D_VARIABILE in banco.ambiguita_di("D", {"k": banco.VARIABILE, "fondi": ("F1", "F2")})
+    assert banco.TESTO_D in banco.ambiguita_di("D", {"verso": 1, "k": 1, "fondi": ("F1", "F2")})
+    assert "ANGL comprato e HYG venduto" in banco.nome_della_forma("D", idea.parametri)
+    assert banco.fondi_della_scheda(idea) == ["ANGL", "HYG"]
+
+
+def test_la_coppia_fissa_e_k_variabile_su_dati_finti():
+    mie: dict = {}
+    banco.registra("FINTA_COPPIA", "D", banco.nessun_segnale, {"coppia": ["F1", "F2"]}, segnali=mie)
+    out = banco.esegui("FINTA_COPPIA", finta=True, segnali=mie)
+    c, r = out["c"], out["c"]["out"]["costi"]
+    assert c["inizio"] == date(2016, 1, 4) and c["g"]["costi"].index.max() == banco.FINO
+    giorni = sorted(set(r.esecuzioni["giorno"]))
+    ultimi = {g for g, _ in c["decisioni"]}                                              # gli ultimi giorni di borsa del mese
+    assert giorni[0] == date(2016, 1, 4) and set(giorni[1:]) <= ultimi and len(giorni) > 100     # un riporto può non cambiare niente
+    assert c["registri"]["costi"]["riporti a metà"] == 107 == len(c["piano"]["riporti"])
+    primo = r.esecuzioni[r.esecuzioni["giorno"] == date(2016, 1, 4)].set_index("simbolo")
+    assert primo.loc["F1", "quantita"] > 0 > primo.loc["F2", "quantita"]
+    assert c["out"]["costi"].fine["azioni"]                                              # aperte fino alla chiusura del 31 dicembre
+    testo = "\n".join(out["testo"])
+    assert "La coppia fissa di fondi" in testo and "I due fondi della coppia da soli" in testo and "La coppia nel conto" in testo
+    banco.registra("FINTA_KV", "D", lambda v, g, fondi, p: fondi[: 1 + g.month % len(fondi)], {"k": banco.VARIABILE,
+                                                                                           "fondi": list(banco.FONDI_FINTI)}, segnali=mie)
+    out = banco.esegui("FINTA_KV", finta=True, segnali=mie)
+    assert "Il numero dei fondi dal segnale" in "\n".join(out["testo"])
+    assert {len(v) for v in out["c"]["piano"]["scelti"].values()} == {1, 2, 3, 4, 5}

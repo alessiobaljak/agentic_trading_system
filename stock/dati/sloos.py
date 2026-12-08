@@ -28,10 +28,14 @@ import io
 from datetime import date, datetime, time
 
 import pandas as pd
+import requests
 
 from stock.dati import file_pubblici
 
 URL_FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRTSCILM"
+# FRED non risponde (la connessione resta appesa) a un'intestazione che non comincia con «python-requests/»: provato l'8 dicembre 2026,
+# due lanci della I152 fermati dopo 4 prove da 120 secondi; con questa risponde in meno di un secondo.
+INTESTAZIONI_FRED = {"User-Agent": f"python-requests/{requests.__version__} stock-research"}
 CHIUSO_DAL = date(2025, 1, 1)
 ORA = time(14, 0)                     # la Fed pubblica l'indagine alle 14 di New York
 TOLLERANZA = 0.06                     # punti percentuali: FRED arrotonda a un decimale
@@ -126,6 +130,8 @@ def tabella(serie: pd.Series, pubblicazioni: dict[tuple[int, int], date] | None 
 def serie_fred() -> pd.Series:
     """DRTSCILM di FRED (scaricata una volta, fuori dal repository)."""
     try:
-        return leggi_fred(file_pubblici.scarica(URL_FRED, "fred", "DRTSCILM.csv").decode("utf-8", "replace"))
+        return file_pubblici.scarica_e_leggi(URL_FRED, "fred", "DRTSCILM.csv", lambda b: leggi_fred(b.decode("utf-8", "replace")),
+                                           INTESTAZIONI_FRED)
     except ValueError as e:
-        raise SystemExit(f"SLOOS: il file DRTSCILM di FRED non si legge ({str(e)[:150]}). Il calcolo non va avanti senza.") from e
+        raise SystemExit(f"SLOOS: il file DRTSCILM di FRED non si legge ({str(e)[:150]}). Il calcolo non va avanti senza: rilanciare il "
+                         "lavoro (il file non letto non resta nella cache).") from e
