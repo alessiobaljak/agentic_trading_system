@@ -5,7 +5,8 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
 
 ## Ricerca (7 dicembre 2026, 15:20 UTC)
 - Prove 180 (prestito delle monete su OKX) e 181 (monete simili per il testo): chiuse, entrambe **no**; registro, mazzo e test aggiornati.
-  Nessuna prova in calcolo. Nota: la riga «Totale nel conto» del registro (340) non segue più le prove dalla 174 in poi; l'esame usa il conto per
+  Dall'8 dicembre (00:40 UTC) in calcolo la **prova 182** (idea del proprietario: la combinazione di indicatori migliore di ogni moneta scelta
+  ogni mese; regole `programma7/CENTOTTANTADUESIMA.md`). Nota: la riga «Totale nel conto» del registro (340) non segue più le prove dalla 174 in poi; l'esame usa il conto per
   famiglie di `asticella.py`.
 
 ## Compito in corso (28 novembre 2026, 10:50 UTC): il conto vero su G1
