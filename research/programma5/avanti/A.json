@@ -1,133 +1,133 @@
 {
- "dati_fino_a": "BTCUSDT-1m-2026-12-05.zip",
+ "dati_fino_a": "BTCUSDT-1m-2026-12-06.zip",
  "procedure": {
   "M-001c": {
-   "trade": 689,
+   "trade": 637,
    "netto": {
-    "n": 689,
-    "giorni": 56,
-    "media": -0.008099787702003217,
-    "basso": -0.020076987808550308,
-    "alto": 0.004315806837725209,
-    "p": 0.9037096290370963
+    "n": 637,
+    "giorni": 49,
+    "media": -0.012140165490377124,
+    "basso": -0.024506943795932375,
+    "alto": 0.001873014283782975,
+    "p": 0.956004399560044
    },
-   "netto_doppio": -0.01007282728471063,
-   "costo": 0.001973039582707416,
-   "senza_migliore": -0.012453457868093766,
+   "netto_doppio": -0.014148118959660444,
+   "costo": 0.0020079534692833225,
+   "senza_migliore": -0.016324706533903076,
    "per_moneta": {
     "1000PEPEUSDT": {
-     "trade": 38,
-     "netto": -0.011970458135606262
+     "trade": 36,
+     "netto": -0.020056479887227686
     },
     "ADAUSDT": {
-     "trade": 19,
-     "netto": -0.013209093567968374
+     "trade": 22,
+     "netto": -0.009835915252882249
     },
     "ARBUSDT": {
-     "trade": 18,
-     "netto": 0.0005690328511559152
+     "trade": 14,
+     "netto": -0.011568824290174378
     },
     "AVAXUSDT": {
-     "trade": 25,
-     "netto": -0.007619512773929419
+     "trade": 22,
+     "netto": -0.011397578815212538
     },
     "BCHUSDT": {
-     "trade": 21,
-     "netto": -0.00678031996253105
+     "trade": 19,
+     "netto": -0.007266614894283545
     },
     "BNBUSDT": {
-     "trade": 41,
-     "netto": -0.011700338400489221
+     "trade": 36,
+     "netto": -0.017815931405857504
     },
     "BTCUSDT": {
-     "trade": 41,
-     "netto": -0.013879017483523116
+     "trade": 38,
+     "netto": -0.02432016324172088
     },
     "DASHUSDT": {
-     "trade": 11,
-     "netto": -0.0025102285493743184
+     "trade": 13,
+     "netto": 0.0016583186823102105
     },
     "DOGEUSDT": {
      "trade": 23,
-     "netto": -0.01479066463725778
+     "netto": -0.016192526068846348
     },
     "DOTUSDT": {
-     "trade": 24,
-     "netto": -0.008987879414486042
+     "trade": 25,
+     "netto": -0.02116311219150048
     },
     "ETHUSDT": {
-     "trade": 44,
-     "netto": -0.007064346825649354
+     "trade": 43,
+     "netto": -0.013863782624460457
     },
     "FILUSDT": {
-     "trade": 39,
-     "netto": -0.021861313882369275
+     "trade": 37,
+     "netto": -0.028211335270236927
     },
     "LINKUSDT": {
-     "trade": 22,
-     "netto": -0.005497739475352109
+     "trade": 20,
+     "netto": -0.005246565314165867
     },
     "LTCUSDT": {
-     "trade": 15,
-     "netto": -0.011269965483713607
+     "trade": 14,
+     "netto": -0.012651950664764421
     },
     "NEARUSDT": {
-     "trade": 25,
-     "netto": 0.001942920871181669
+     "trade": 22,
+     "netto": 0.0008658918721917565
     },
     "ONEUSDT": {
-     "trade": 62,
-     "netto": 0.010621368272399689
+     "trade": 49,
+     "netto": 0.010876421497122837
     },
     "QNTUSDT": {
-     "trade": 18,
-     "netto": -0.021916907848593972
+     "trade": 16,
+     "netto": -0.020605388946362477
     },
     "SOLUSDT": {
-     "trade": 40,
-     "netto": -0.009714078254620357
+     "trade": 36,
+     "netto": -0.012000058098667625
     },
     "SUIUSDT": {
-     "trade": 25,
-     "netto": -0.007275010868680257
+     "trade": 24,
+     "netto": -0.009321251890090284
     },
     "TRXUSDT": {
-     "trade": 29,
-     "netto": -0.0231975187039521
+     "trade": 28,
+     "netto": -0.025973441525722635
     },
     "UNIUSDT": {
-     "trade": 19,
-     "netto": -0.012213547162915563
+     "trade": 21,
+     "netto": -0.021242977433743697
     },
     "WLDUSDT": {
-     "trade": 22,
-     "netto": -0.011540790441411179
+     "trade": 21,
+     "netto": -0.00709919146898235
     },
     "XRPUSDT": {
-     "trade": 24,
-     "netto": -0.01343058448452166
+     "trade": 21,
+     "netto": -0.012838272602944859
     },
     "ZECUSDT": {
-     "trade": 44,
-     "netto": 0.006188020504754672
+     "trade": 37,
+     "netto": 0.004023563235344947
     }
    },
    "per_mese": {
     "81": {
-     "trade": 241,
-     "netto": -0.010232293185795606
+     "trade": 199,
+     "netto": -0.013390124820046711
     },
     "82": {
-     "trade": 322,
-     "netto": -0.0046874530518773595
+     "trade": 281,
+     "netto": -0.005320506142374396
     },
     "83": {
-     "trade": 126,
-     "netto": -0.012741358620626708
+     "trade": 157,
+     "netto": -0.022761709249514185
     }
    },
-   "esito": "non passa: p 0.9037 oltre 0.0167 o netto non positivo",
-   "caso_netto": -0.01016354456430252,
+   "esito": "non passa: p 0.9560 oltre 0.0167 o netto non positivo",
+   "caso_netto": -0.013595195088372208,
    "scelte": {
     "81": [
      "W1 k1.5 giu h24 | contro",
@@ -139,473 +139,473 @@
      "F1 w4 k3 su h12 | segue",
      "W1 k1 giu h24 | contro",
      "F9 k10 su h24 | segue",
-     "L2 su h4 | segue"
+     "F5 N60 su h24 | segue"
     ],
     "82": [
      "W1 k1.5 giu h24 | contro",
-     "P3 w4 su senza premio h12 | segue",
-     "P3 w4 su senza premio h4 | segue",
      "W1 k1 giu h24 | contro",
+     "P3 w4 su senza premio h4 | segue",
+     "P3 w4 su senza premio h12 | segue",
      "F9 k10 su h24 | segue",
      "G1 w4 k4 su h12 | segue",
      "G1 w1 k4 giu h24 | contro",
      "F1 w4 k3 su h12 | segue",
      "F1 w4 k4 su h12 | segue",
-     "L2 su h4 | segue"
+     "F5 N60 su h72 | segue"
     ],
     "83": [
      "W1 k1 su h72 | contro",
+     "P3 w4 giu sconto h24 | contro",
      "F1 w1 k4 giu h72 | contro",
      "F1 w1 k4 giu h24 | contro",
-     "P3 w4 giu sconto h24 | contro",
-     "P3 w4 su senza premio h4 | segue",
+     "P3 w4 giu sconto h12 | contro",
      "G1 w4 k4 su h12 | segue",
+     "L1 giu h24 | contro",
      "F9 k10 su h24 | segue",
      "G1 w1 k4 giu h72 | contro",
-     "W1 k1 giu h24 | contro",
-     "L2 su h4 | segue"
+     "W1 k1 giu h24 | contro"
     ]
    }
   },
   "M-002": {
-   "trade": 4928,
+   "trade": 5377,
    "netto": {
-    "n": 4928,
-    "giorni": 66,
-    "media": 0.0002676274294937916,
-    "basso": -0.007302247964053373,
-    "alto": 0.008337126501108492,
-    "p": 0.48405159484051596
+    "n": 5377,
+    "giorni": 67,
+    "media": -0.0011379896944642594,
+    "basso": -0.013020972078117659,
+    "alto": 0.009752325450436713,
+    "p": 0.5625437456254374
    },
-   "netto_doppio": -0.0015567264854755851,
-   "costo": 0.001824353914969377,
-   "senza_migliore": -0.0021283968705854313,
+   "netto_doppio": -0.0029585245825001693,
+   "costo": 0.0018205348880359108,
+   "senza_migliore": -0.003365455718827201,
    "per_moneta": {
     "1000BONKUSDT": {
-     "trade": 60,
-     "netto": 0.0029737724425047437
+     "trade": 66,
+     "netto": 0.0015197071544205234
     },
     "1000PEPEUSDT": {
-     "trade": 37,
-     "netto": -0.0020134454300853896
+     "trade": 43,
+     "netto": 0.001999875967839337
     },
     "1000SHIBUSDT": {
-     "trade": 56,
-     "netto": 0.006033035673941657
+     "trade": 62,
+     "netto": 0.008014869532407713
     },
     "AAVEUSDT": {
-     "trade": 47,
-     "netto": -0.010874029391701463
+     "trade": 52,
+     "netto": -0.013864497174087288
     },
     "ACEUSDT": {
      "trade": 49,
-     "netto": 0.006950669141414029
+     "netto": 0.007745624756521209
     },
     "ADAUSDT": {
-     "trade": 62,
-     "netto": 0.00786890286374394
+     "trade": 69,
+     "netto": 0.004713501179593654
     },
     "AEROUSDT": {
-     "trade": 53,
-     "netto": -0.003645480197494903
+     "trade": 60,
+     "netto": -0.008443592269830252
     },
     "ALGOUSDT": {
-     "trade": 49,
-     "netto": 0.016971594452020473
+     "trade": 51,
+     "netto": 0.02168166324576073
     },
     "APTUSDT": {
-     "trade": 47,
-     "netto": -0.015705943923088668
+     "trade": 53,
+     "netto": -0.010810350073400272
     },
     "ARBUSDT": {
-     "trade": 42,
-     "netto": 0.0040367659790664576
+     "trade": 45,
+     "netto": 0.0064599197885610166
     },
     "ARKUSDT": {
-     "trade": 32,
-     "netto": -0.019815435757310495
+     "trade": 34,
+     "netto": -0.02321567197426318
     },
     "ARUSDT": {
-     "trade": 38,
-     "netto": -0.010669473237455438
+     "trade": 42,
+     "netto": -0.010039535144166892
     },
     "ATOMUSDT": {
-     "trade": 52,
-     "netto": 0.008413656985234514
+     "trade": 57,
+     "netto": 0.005237942195966826
     },
     "AVAUSDT": {
-     "trade": 34,
-     "netto": -0.020505702282260813
+     "trade": 36,
+     "netto": -0.02019696683732311
     },
     "AVAXUSDT": {
-     "trade": 55,
-     "netto": 0.0031285469444539966
+     "trade": 60,
+     "netto": -0.0009443690107330929
     },
     "BCHUSDT": {
-     "trade": 51,
-     "netto": -0.002151695796705476
+     "trade": 57,
+     "netto": -0.0036906905466783275
     },
     "BNBUSDT": {
-     "trade": 60,
-     "netto": -0.0025525316009030108
+     "trade": 64,
+     "netto": -0.008148795868515114
     },
     "BOMEUSDT": {
-     "trade": 47,
-     "netto": -0.018686581683431926
+     "trade": 52,
+     "netto": -0.009700184031664156
     },
     "BTCUSDT": {
-     "trade": 72,
-     "netto": -0.015346286974464933
+     "trade": 79,
+     "netto": -0.01704909262963279
     },
     "CAKEUSDT": {
-     "trade": 59,
-     "netto": 0.0038090876335638525
+     "trade": 64,
+     "netto": 0.001412752765808153
     },
     "CELRUSDT": {
-     "trade": 40,
-     "netto": -0.0035186147673107264
+     "trade": 46,
+     "netto": -0.0036209295325128
     },
     "COTIUSDT": {
-     "trade": 45,
-     "netto": -0.010650096778325298
+     "trade": 46,
+     "netto": -0.013028747236325394
     },
     "CRVUSDT": {
-     "trade": 51,
-     "netto": -0.021896732104227667
+     "trade": 60,
+     "netto": -0.027359919644945902
     },
     "CVCUSDT": {
-     "trade": 48,
-     "netto": 0.002952324936371342
+     "trade": 51,
+     "netto": 0.0011082957967317748
     },
     "DASHUSDT": {
-     "trade": 51,
-     "netto": 0.005838742287341115
+     "trade": 56,
+     "netto": 0.0030329061765910917
     },
     "DOGEUSDT": {
-     "trade": 65,
-     "netto": 8.924749825004996e-05
+     "trade": 69,
+     "netto": -0.0011841292110501133
     },
     "DOTUSDT": {
-     "trade": 52,
-     "netto": 5.192085468207188e-05
+     "trade": 59,
+     "netto": -0.005718505155365136
     },
     "EGLDUSDT": {
-     "trade": 46,
-     "netto": -0.010624707230605135
+     "trade": 51,
+     "netto": -0.011828503281618665
     },
     "EIGENUSDT": {
-     "trade": 56,
-     "netto": -0.013635698866681313
+     "trade": 63,
+     "netto": -0.025130275523265033
     },
     "ENAUSDT": {
-     "trade": 52,
-     "netto": -0.00012024770221470499
+     "trade": 58,
+     "netto": 0.003683344162537933
     },
     "ETCUSDT": {
-     "trade": 60,
-     "netto": -0.0037754225990613453
+     "trade": 66,
+     "netto": -0.0034211612976237705
     },
     "ETHFIUSDT": {
-     "trade": 46,
-     "netto": 0.02839045722176241
+     "trade": 50,
+     "netto": 0.027404479210041358
     },
     "ETHUSDT": {
-     "trade": 60,
-     "netto": -0.0021199671406491186
+     "trade": 69,
+     "netto": -0.005364106997676449
     },
     "FARTCOINUSDT": {
-     "trade": 55,
-     "netto": -0.014371527839410677
+     "trade": 58,
+     "netto": -0.012214902322636079
     },
     "FETUSDT": {
-     "trade": 51,
-     "netto": 0.004187284683802209
+     "trade": 57,
+     "netto": 0.002143016203926375
     },
     "FILUSDT": {
-     "trade": 55,
-     "netto": -0.008227830844055053
+     "trade": 59,
+     "netto": -0.014943268576006394
     },
     "GALAUSDT": {
-     "trade": 51,
-     "netto": 0.012539469105358343
+     "trade": 55,
+     "netto": 0.014536968464865107
     },
     "GRASSUSDT": {
-     "trade": 41,
-     "netto": -0.005421676802927215
+     "trade": 46,
+     "netto": -0.02214506448908832
     },
     "GUSDT": {
-     "trade": 35,
-     "netto": -0.006584550869324307
+     "trade": 40,
+     "netto": -0.010316372487815294
     },
     "HBARUSDT": {
-     "trade": 46,
-     "netto": -0.003498755021152587
+     "trade": 52,
+     "netto": 0.004434291395224251
     },
     "ICPUSDT": {
-     "trade": 46,
-     "netto": -0.0015443360583524159
+     "trade": 50,
+     "netto": -0.005542891546621043
     },
     "INJUSDT": {
-     "trade": 43,
-     "netto": 0.015327131171394002
+     "trade": 47,
+     "netto": 0.009426896744111249
     },
     "IOSTUSDT": {
-     "trade": 34,
-     "netto": 0.05574065931643164
+     "trade": 38,
+     "netto": 0.04840461759285888
     },
     "JTOUSDT": {
-     "trade": 61,
-     "netto": -0.0020289477553794067
+     "trade": 66,
+     "netto": -0.009092212674134074
     },
     "JUPUSDT": {
-     "trade": 51,
-     "netto": 0.007745257498355678
+     "trade": 55,
+     "netto": 0.009835287953046005
     },
     "LDOUSDT": {
-     "trade": 48,
-     "netto": 0.013369986445075125
+     "trade": 52,
+     "netto": 0.010518582373419306
     },
     "LINKUSDT": {
-     "trade": 49,
-     "netto": 0.004672926354240464
+     "trade": 52,
+     "netto": 0.007956463424345462
     },
     "LITUSDT": {
-     "trade": 42,
-     "netto": 0.016880039010171235
+     "trade": 46,
+     "netto": 0.016000199759961496
     },
     "LSKUSDT": {
-     "trade": 35,
-     "netto": 0.016458036436361366
+     "trade": 41,
+     "netto": 0.007918374204617943
     },
     "LTCUSDT": {
-     "trade": 53,
-     "netto": -0.003203039841445627
+     "trade": 58,
+     "netto": -0.0012479521097487978
     },
     "MINAUSDT": {
      "trade": 58,
-     "netto": -0.016401254623308725
+     "netto": -0.015052250261272979
     },
     "MORPHOUSDT": {
-     "trade": 47,
-     "netto": -0.00541408452196708
+     "trade": 51,
+     "netto": -0.007184697791497892
     },
     "MOVRUSDT": {
-     "trade": 45,
-     "netto": -0.01639725960326385
+     "trade": 49,
+     "netto": -0.011721155231839869
     },
     "NEARUSDT": {
-     "trade": 42,
-     "netto": 0.007855416499200804
+     "trade": 46,
+     "netto": 0.007648096946115971
     },
     "NMRUSDT": {
-     "trade": 47,
-     "netto": -0.0029431465007309313
+     "trade": 50,
+     "netto": -0.0046372415714903345
     },
     "ONDOUSDT": {
-     "trade": 52,
-     "netto": -0.0015447882162258739
+     "trade": 56,
+     "netto": -0.0005266608250335266
     },
     "ONEUSDT": {
-     "trade": 56,
-     "netto": 0.0018386278928707639
+     "trade": 59,
+     "netto": 0.0009933318130923973
     },
     "ONGUSDT": {
-     "trade": 46,
-     "netto": -0.007720926597307914
+     "trade": 49,
+     "netto": -0.012314862196279006
     },
     "OPUSDT": {
-     "trade": 50,
-     "netto": 0.006567023399454119
+     "trade": 54,
+     "netto": 0.008022189129154747
     },
     "ORDIUSDT": {
-     "trade": 55,
-     "netto": 0.01032861936522614
+     "trade": 64,
+     "netto": 0.008119237372950068
     },
     "PENDLEUSDT": {
-     "trade": 51,
-     "netto": 0.0021119035357434293
+     "trade": 53,
+     "netto": 0.004014547551439473
     },
     "PENGUUSDT": {
-     "trade": 53,
-     "netto": -0.012497878127121494
+     "trade": 59,
+     "netto": -0.017175497496991682
     },
     "PHAUSDT": {
-     "trade": 41,
-     "netto": 0.002092594057504898
+     "trade": 46,
+     "netto": -0.0035904141028645937
     },
     "POLUSDT": {
-     "trade": 47,
-     "netto": 0.0013076706916620008
+     "trade": 51,
+     "netto": 0.0006839267706355818
     },
     "PROMUSDT": {
-     "trade": 48,
-     "netto": -0.009878495493391279
+     "trade": 50,
+     "netto": -0.010180397308057214
     },
     "PYTHUSDT": {
-     "trade": 57,
-     "netto": 0.011106519178678791
+     "trade": 61,
+     "netto": 0.008970192183490542
     },
     "QNTUSDT": {
-     "trade": 33,
-     "netto": 0.010237607722350252
+     "trade": 36,
+     "netto": 0.013265651692463847
     },
     "RAREUSDT": {
-     "trade": 47,
-     "netto": -0.011105650999220375
+     "trade": 51,
+     "netto": -0.013050505378711644
     },
     "RAYSOLUSDT": {
-     "trade": 32,
-     "netto": 0.012506566577858626
+     "trade": 37,
+     "netto": 0.015646925519928117
     },
     "RENDERUSDT": {
-     "trade": 50,
-     "netto": 0.008698992355393299
+     "trade": 55,
+     "netto": 0.006047216324030495
     },
     "REZUSDT": {
-     "trade": 50,
-     "netto": -0.00923408155045131
+     "trade": 54,
+     "netto": -0.005372543448013768
     },
     "SAGAUSDT": {
-     "trade": 36,
-     "netto": 0.009686941943521878
+     "trade": 38,
+     "netto": 0.006128000520825122
     },
     "SANDUSDT": {
-     "trade": 44,
-     "netto": 0.014528638597553654
+     "trade": 48,
+     "netto": 0.013108006856571958
     },
     "SEIUSDT": {
-     "trade": 68,
-     "netto": 0.0021483240290286285
+     "trade": 69,
+     "netto": 0.003643333681124378
     },
     "SOLUSDT": {
-     "trade": 58,
-     "netto": -0.00531196786747848
+     "trade": 66,
+     "netto": -0.008170101657969822
     },
     "SPXUSDT": {
-     "trade": 41,
-     "netto": 0.007385628488780438
+     "trade": 45,
+     "netto": 0.005070422384850402
     },
     "STEEMUSDT": {
-     "trade": 27,
-     "netto": -0.009001815388431925
+     "trade": 29,
+     "netto": -0.009979591271088484
     },
     "STRKUSDT": {
-     "trade": 59,
-     "netto": 0.021402573694803976
+     "trade": 62,
+     "netto": 0.030180736927821392
     },
     "STXUSDT": {
-     "trade": 40,
-     "netto": -0.013661670346952587
+     "trade": 45,
+     "netto": -0.01318724527734693
     },
     "SUIUSDT": {
-     "trade": 55,
-     "netto": 0.004564035831948075
+     "trade": 59,
+     "netto": 0.00371087494553778
     },
     "SUSHIUSDT": {
-     "trade": 58,
-     "netto": 0.006232787424978282
+     "trade": 65,
+     "netto": 0.003966521532984872
     },
     "SYNUSDT": {
-     "trade": 51,
-     "netto": -0.012422786810095378
+     "trade": 54,
+     "netto": -0.022936878790365236
     },
     "TAOUSDT": {
-     "trade": 47,
-     "netto": 0.009024658861373705
+     "trade": 54,
+     "netto": 0.004304454862164262
     },
     "TIAUSDT": {
-     "trade": 54,
-     "netto": 0.0036772237830578636
+     "trade": 60,
+     "netto": -0.005906112406062364
     },
     "TRUMPUSDT": {
-     "trade": 60,
-     "netto": -0.015484012889870858
+     "trade": 62,
+     "netto": -0.012369071530441042
     },
     "TRXUSDT": {
-     "trade": 46,
-     "netto": -0.008996677529505347
+     "trade": 50,
+     "netto": -0.011594212472238942
     },
     "UNIUSDT": {
-     "trade": 45,
-     "netto": 0.0068933931589461065
+     "trade": 51,
+     "netto": 0.0037616334724292965
     },
     "VETUSDT": {
-     "trade": 56,
-     "netto": 0.0070743046263831355
+     "trade": 63,
+     "netto": 0.004658622856587936
     },
     "VIRTUALUSDT": {
-     "trade": 67,
-     "netto": -0.0005940987567900858
+     "trade": 75,
+     "netto": -0.008345735083798949
     },
     "VTHOUSDT": {
-     "trade": 29,
-     "netto": -0.011032555461112864
+     "trade": 32,
+     "netto": -0.01988585816388551
     },
     "VVVUSDT": {
      "trade": 42,
-     "netto": 0.0059928200067140185
+     "netto": 0.0024355097560842106
     },
     "WIFUSDT": {
-     "trade": 54,
-     "netto": -0.0008788109501229473
+     "trade": 58,
+     "netto": 0.007835775345677252
     },
     "WLDUSDT": {
-     "trade": 46,
-     "netto": 0.0015248328193112315
+     "trade": 49,
+     "netto": -0.000768808989281199
     },
     "XLMUSDT": {
-     "trade": 57,
-     "netto": 0.006029200080813429
+     "trade": 62,
+     "netto": 0.008390909650134313
     },
     "XMRUSDT": {
-     "trade": 66,
-     "netto": -0.009436965683117493
+     "trade": 70,
+     "netto": -0.015721012724491532
     },
     "XRPUSDT": {
-     "trade": 56,
-     "netto": 0.0004864132259721418
+     "trade": 60,
+     "netto": -0.0036019732404696234
     },
     "ZECUSDT": {
-     "trade": 52,
-     "netto": 0.021897851246431344
+     "trade": 55,
+     "netto": 0.017667409110056334
     },
     "ZENUSDT": {
-     "trade": 47,
-     "netto": -0.009852412088848623
+     "trade": 54,
+     "netto": -0.006331552656710297
     },
     "ZETAUSDT": {
-     "trade": 39,
-     "netto": 0.025384608012982344
+     "trade": 46,
+     "netto": 0.046834003855105784
     },
     "ZROUSDT": {
-     "trade": 51,
-     "netto": -0.0029704645666837493
+     "trade": 54,
+     "netto": -0.012165379555727752
     }
    },
    "per_mese": {
     "81": {
-     "trade": 1787,
-     "netto": 0.007398561014270802
+     "trade": 1864,
+     "netto": 0.006306202083964471
     },
     "82": {
-     "trade": 2503,
-     "netto": 0.0011113963915072025
+     "trade": 2552,
+     "netto": 0.0009683488639646979
     },
     "83": {
-     "trade": 638,
-     "netto": -0.02301596509075086
+     "trade": 961,
+     "netto": -0.021170611417775244
     }
    },
-   "esito": "non passa: p 0.4841 oltre 0.0167 o netto non positivo",
-   "caso_netto": -0.014859391259967356,
+   "esito": "non passa: p 0.5625 oltre 0.0167 o netto non positivo",
+   "caso_netto": -0.016580621906754987,
    "scelte": {
     "81": [
      "W1 k2 giu h24 | contro",
      "W1 k1.5 giu h24 | contro",
      "F1 w24 k5 giu h1 | contro",
-     "L2 su h4 | segue",
      "G1 w24 k4 giu h1 | contro",
      "P1 q1 basso h4 | contro",
+     "L2 su h4 | segue",
      "F1 w24 k4 giu h12 | contro",
      "G1 w24 k2 giu h4 | contro",
      "F5 N5 giu h72 | contro",
@@ -614,460 +614,460 @@
     "82": [
      "W1 k2 giu h24 | contro",
      "W1 k1 su h72 | contro",
-     "P1 q1 basso h4 | contro",
      "F5 N5 giu h72 | contro",
-     "L2 su h4 | segue",
+     "P1 q1 basso h4 | contro",
      "F5 N20 giu h72 | contro",
-     "L2 giu h24 | contro",
      "F1 w4 k4 giu h12 | contro",
-     "F1 w4 k3 giu h12 | contro",
-     "P3 w1 giu sconto h24 | contro"
+     "P3 w1 giu sconto h24 | contro",
+     "L2 su h4 | segue",
+     "L2 giu h24 | contro",
+     "F1 w4 k3 giu h12 | contro"
     ],
     "83": [
      "W1 k1 su h72 | contro",
      "W1 k2 giu h24 | contro",
-     "F5 N5 giu h72 | contro",
      "P3 w4 giu sconto h24 | contro",
+     "F5 N5 giu h72 | contro",
      "F5 N20 giu h72 | contro",
-     "P3 w1 giu senza sconto h24 | contro",
      "F1 w4 k4 giu h12 | contro",
      "F1 w1 k4 giu h72 | contro",
+     "P3 w4 giu senza sconto h12 | contro",
      "L2 giu h24 | contro",
      "P1 q1 basso h4 | contro"
     ]
    }
   },
   "M-003": {
-   "trade": 2359,
+   "trade": 2424,
    "netto": {
-    "n": 2359,
-    "giorni": 66,
-    "media": -0.014098050208739075,
-    "basso": -0.022900940575924046,
-    "alto": -0.0043099843137023265,
-    "p": 0.9974002599740026
+    "n": 2424,
+    "giorni": 67,
+    "media": -0.012975852588264097,
+    "basso": -0.022707275879180647,
+    "alto": -0.0019201653650035224,
+    "p": 0.9889011098890111
    },
-   "netto_doppio": -0.01649911205358173,
-   "costo": 0.0024010618448426554,
-   "senza_migliore": -0.015503980539963566,
+   "netto_doppio": -0.015395299021581904,
+   "costo": 0.0024194464333178087,
+   "senza_migliore": -0.015744142285897673,
    "per_moneta": {
     "1000BONKUSDT": {
-     "trade": 28,
-     "netto": -0.01632861674078736
+     "trade": 24,
+     "netto": -0.016566536349284632
     },
     "1000PEPEUSDT": {
-     "trade": 31,
-     "netto": 0.01154030319989289
+     "trade": 30,
+     "netto": 0.021353344056636674
     },
     "1000SHIBUSDT": {
-     "trade": 23,
-     "netto": -0.004722312574553452
+     "trade": 25,
+     "netto": 0.0011145316320134656
     },
     "AAVEUSDT": {
-     "trade": 21,
-     "netto": -0.011955586362130132
+     "trade": 23,
+     "netto": -0.014656693176500635
     },
     "ACEUSDT": {
-     "trade": 33,
-     "netto": 0.0007678395250170338
+     "trade": 31,
+     "netto": 0.0019178858077959814
     },
     "ADAUSDT": {
-     "trade": 29,
-     "netto": -0.01965369333409649
+     "trade": 32,
+     "netto": -0.011967449387678443
     },
     "AEROUSDT": {
-     "trade": 14,
-     "netto": -0.02478759666670487
+     "trade": 17,
+     "netto": -0.029953709916063068
     },
     "ALGOUSDT": {
-     "trade": 23,
-     "netto": 0.007262485048272908
+     "trade": 26,
+     "netto": 0.04145575185136796
     },
     "APTUSDT": {
-     "trade": 26,
-     "netto": -0.03226610933618534
+     "trade": 29,
+     "netto": -0.021889462058768776
     },
     "ARBUSDT": {
-     "trade": 13,
-     "netto": -0.004663740841563716
+     "trade": 14,
+     "netto": -0.002708593586725416
     },
     "ARKUSDT": {
-     "trade": 13,
-     "netto": -0.051896716103411435
+     "trade": 12,
+     "netto": -0.05620977090953988
     },
     "ARUSDT": {
-     "trade": 23,
-     "netto": -0.0057163438384086164
+     "trade": 27,
+     "netto": -0.0044880371594738285
     },
     "ATOMUSDT": {
-     "trade": 28,
-     "netto": -0.008657315677901905
+     "trade": 27,
+     "netto": -0.0072324808924131585
     },
     "AVAUSDT": {
-     "trade": 33,
-     "netto": -0.04093057284922482
+     "trade": 29,
+     "netto": -0.04851673194316307
     },
     "AVAXUSDT": {
-     "trade": 23,
-     "netto": -0.011517861814834574
+     "trade": 24,
+     "netto": -0.01596827266405872
     },
     "BCHUSDT": {
      "trade": 23,
-     "netto": -0.029025548547622036
+     "netto": -0.02958111299033146
     },
     "BNBUSDT": {
-     "trade": 24,
-     "netto": -0.019943441323640846
+     "trade": 25,
+     "netto": -0.026557068184064288
     },
     "BOMEUSDT": {
-     "trade": 26,
-     "netto": -0.015830657832013737
+     "trade": 24,
+     "netto": -0.008855562377589936
     },
     "BTCUSDT": {
      "trade": 26,
-     "netto": -0.035117506245392484
+     "netto": -0.04171927376955332
     },
     "CAKEUSDT": {
      "trade": 20,
-     "netto": -0.013570931548614213
+     "netto": -0.010317520232768098
     },
     "CELRUSDT": {
-     "trade": 20,
-     "netto": -0.0037985228629622662
+     "trade": 22,
+     "netto": -0.0013909221197565163
     },
     "COTIUSDT": {
-     "trade": 20,
-     "netto": -0.0146799146100105
+     "trade": 19,
+     "netto": -0.014412667322842708
     },
     "CRVUSDT": {
-     "trade": 14,
-     "netto": -0.03943480935267723
+     "trade": 20,
+     "netto": -0.03107392898360069
     },
     "CVCUSDT": {
-     "trade": 30,
-     "netto": -0.015307997599151135
+     "trade": 32,
+     "netto": -0.020829457194865335
     },
     "DASHUSDT": {
      "trade": 20,
-     "netto": -0.005510296519982143
+     "netto": -0.002447042508082075
     },
     "DOGEUSDT": {
-     "trade": 24,
-     "netto": -0.0056946281803935935
+     "trade": 26,
+     "netto": -0.0034788982760631366
     },
     "DOTUSDT": {
      "trade": 24,
-     "netto": -0.017158990733217198
+     "netto": -0.02410898167528085
     },
     "EGLDUSDT": {
-     "trade": 18,
-     "netto": -0.02073164892598064
+     "trade": 17,
+     "netto": -0.01839563830916982
     },
     "EIGENUSDT": {
-     "trade": 24,
-     "netto": -0.05485611908670843
+     "trade": 26,
+     "netto": -0.05845339799457872
     },
     "ENAUSDT": {
-     "trade": 11,
-     "netto": -0.0026895497332224357
+     "trade": 15,
+     "netto": -0.006335360945200386
     },
     "ETCUSDT": {
-     "trade": 21,
-     "netto": -0.016612488217737514
+     "trade": 25,
+     "netto": -0.018389408862456453
     },
     "ETHFIUSDT": {
-     "trade": 21,
-     "netto": 0.008653322120535423
+     "trade": 22,
+     "netto": 0.007486694619702915
     },
     "ETHUSDT": {
-     "trade": 28,
-     "netto": -0.015341738042501238
+     "trade": 30,
+     "netto": -0.018258453426762085
     },
     "FARTCOINUSDT": {
-     "trade": 19,
-     "netto": -0.06026663366730214
+     "trade": 20,
+     "netto": -0.06251716428663431
     },
     "FETUSDT": {
-     "trade": 26,
-     "netto": -0.011280129940109325
+     "trade": 25,
+     "netto": -0.010726034048292754
     },
     "FILUSDT": {
      "trade": 29,
-     "netto": -0.033818135844554856
+     "netto": -0.041728242679963536
     },
     "GALAUSDT": {
-     "trade": 26,
-     "netto": 1.818443310711736e-05
+     "trade": 27,
+     "netto": 0.0025319144683758074
     },
     "GRASSUSDT": {
-     "trade": 20,
-     "netto": -0.06423284073698268
+     "trade": 24,
+     "netto": -0.0707185011969718
     },
     "GUSDT": {
-     "trade": 21,
-     "netto": -0.045852332078121213
+     "trade": 22,
+     "netto": -0.054350202418705654
     },
     "HBARUSDT": {
-     "trade": 17,
-     "netto": 0.006026612571556933
+     "trade": 20,
+     "netto": 0.024806072396356
     },
     "ICPUSDT": {
-     "trade": 25,
-     "netto": -0.027710526979011642
+     "trade": 29,
+     "netto": -0.024947252985255308
     },
     "INJUSDT": {
-     "trade": 25,
-     "netto": -0.028689717246137416
+     "trade": 27,
+     "netto": -0.034191381378648786
     },
     "IOSTUSDT": {
-     "trade": 29,
-     "netto": 0.034287560746051535
+     "trade": 25,
+     "netto": 0.010431024752101503
     },
     "JTOUSDT": {
-     "trade": 23,
-     "netto": -0.019766115070267955
+     "trade": 26,
+     "netto": -0.028956877953106565
     },
     "JUPUSDT": {
-     "trade": 27,
-     "netto": 0.023877757884227982
+     "trade": 28,
+     "netto": 0.029677515108106216
     },
     "LDOUSDT": {
-     "trade": 19,
-     "netto": -0.005490680224360403
+     "trade": 21,
+     "netto": -0.011696463630688533
     },
     "LINKUSDT": {
-     "trade": 20,
-     "netto": 0.004297890201600129
+     "trade": 21,
+     "netto": 0.006062817090398758
     },
     "LITUSDT": {
      "trade": 33,
-     "netto": -0.01583346835671914
+     "netto": -0.013334287319277903
     },
     "LSKUSDT": {
-     "trade": 25,
-     "netto": -0.029403526734456648
+     "trade": 23,
+     "netto": -0.037732709866858886
     },
     "LTCUSDT": {
-     "trade": 20,
-     "netto": -0.014169942231871267
+     "trade": 21,
+     "netto": -0.012966941089353291
     },
     "MINAUSDT": {
-     "trade": 19,
-     "netto": -0.04560248562247102
+     "trade": 20,
+     "netto": -0.036443927749923985
     },
     "MORPHOUSDT": {
-     "trade": 21,
-     "netto": -0.014304978135632343
+     "trade": 19,
+     "netto": -0.019976638559760874
     },
     "MOVRUSDT": {
-     "trade": 23,
-     "netto": -0.029991421437542815
+     "trade": 25,
+     "netto": -0.022427705902193073
     },
     "NEARUSDT": {
-     "trade": 16,
-     "netto": -0.02601867465756917
+     "trade": 21,
+     "netto": -0.02548283324415613
     },
     "NMRUSDT": {
-     "trade": 25,
-     "netto": -0.026764085885989795
+     "trade": 23,
+     "netto": -0.027154465597988696
     },
     "ONDOUSDT": {
-     "trade": 24,
-     "netto": -0.018275725700397646
+     "trade": 23,
+     "netto": -0.017152221356393545
     },
     "ONEUSDT": {
-     "trade": 31,
-     "netto": 0.015374165381278313
+     "trade": 30,
+     "netto": 0.017472611586628283
     },
     "ONGUSDT": {
-     "trade": 27,
-     "netto": -0.012724852084686633
+     "trade": 24,
+     "netto": -0.012091906550023042
     },
     "OPUSDT": {
-     "trade": 24,
-     "netto": -0.034759697571471494
+     "trade": 26,
+     "netto": -0.031603663165219516
     },
     "ORDIUSDT": {
-     "trade": 23,
-     "netto": -0.0059976265182754155
+     "trade": 26,
+     "netto": -0.009931508626051588
     },
     "PENDLEUSDT": {
-     "trade": 18,
-     "netto": -0.007141922665602905
+     "trade": 20,
+     "netto": -0.003970367671101239
     },
     "PENGUUSDT": {
      "trade": 24,
-     "netto": -0.026105325757326187
+     "netto": -0.0348778263138086
     },
     "PHAUSDT": {
-     "trade": 14,
-     "netto": 0.0063429861180413095
+     "trade": 15,
+     "netto": -0.012664207550895206
     },
     "POLUSDT": {
-     "trade": 19,
-     "netto": -0.027786964938869153
+     "trade": 23,
+     "netto": -0.024636761690254885
     },
     "PROMUSDT": {
-     "trade": 34,
-     "netto": -0.055568585347461986
+     "trade": 33,
+     "netto": -0.06195461255931804
     },
     "PYTHUSDT": {
-     "trade": 35,
-     "netto": -0.03846708965286336
+     "trade": 32,
+     "netto": -0.03906781562509912
     },
     "QNTUSDT": {
      "trade": 13,
      "netto": -0.029520290265627518
     },
     "RAREUSDT": {
-     "trade": 32,
-     "netto": -0.013534798834453576
+     "trade": 31,
+     "netto": -0.014900402094374498
     },
     "RAYSOLUSDT": {
-     "trade": 18,
-     "netto": -0.017717173383532375
+     "trade": 20,
+     "netto": -0.0010519550533843937
     },
     "RENDERUSDT": {
-     "trade": 26,
-     "netto": -0.024884980972617685
+     "trade": 27,
+     "netto": -0.02159954557251577
     },
     "REZUSDT": {
-     "trade": 40,
-     "netto": -0.010723139294271641
+     "trade": 39,
+     "netto": -0.012034006619912644
     },
     "SAGAUSDT": {
-     "trade": 23,
-     "netto": -0.0032252487812848203
+     "trade": 24,
+     "netto": -0.009208360330648204
     },
     "SANDUSDT": {
-     "trade": 33,
-     "netto": 0.06516032225211021
+     "trade": 32,
+     "netto": 0.04598033020995418
     },
     "SEIUSDT": {
-     "trade": 20,
-     "netto": 0.006465467675870316
+     "trade": 21,
+     "netto": 0.013926915687806695
     },
     "SOLUSDT": {
-     "trade": 27,
-     "netto": -0.01881290235842255
+     "trade": 28,
+     "netto": -0.01722598834962651
     },
     "SPXUSDT": {
-     "trade": 16,
-     "netto": -0.012225080760104461
+     "trade": 17,
+     "netto": -0.0033250614579607434
     },
     "STEEMUSDT": {
      "trade": 19,
-     "netto": -0.04268969233019229
+     "netto": -0.031179905176157208
     },
     "STRKUSDT": {
-     "trade": 38,
-     "netto": 0.10357530767831957
+     "trade": 40,
+     "netto": 0.1731993067875278
     },
     "STXUSDT": {
-     "trade": 27,
-     "netto": -0.03814605159717175
+     "trade": 22,
+     "netto": -0.036155050951751186
     },
     "SUIUSDT": {
-     "trade": 21,
-     "netto": -0.004305587086551012
+     "trade": 22,
+     "netto": -0.0013396660193830455
     },
     "SUSHIUSDT": {
-     "trade": 21,
-     "netto": -0.01044669996564965
+     "trade": 23,
+     "netto": -0.015347138742928028
     },
     "SYNUSDT": {
-     "trade": 23,
-     "netto": -0.04725436550573158
+     "trade": 20,
+     "netto": -0.05463848362053665
     },
     "TAOUSDT": {
-     "trade": 19,
-     "netto": -0.0008718811818755601
+     "trade": 22,
+     "netto": 8.61299389914324e-06
     },
     "TIAUSDT": {
-     "trade": 28,
-     "netto": -0.0017811689808155731
+     "trade": 26,
+     "netto": -0.02436659271170593
     },
     "TRUMPUSDT": {
-     "trade": 34,
-     "netto": -0.029913476383358728
+     "trade": 33,
+     "netto": -0.02930739732081617
     },
     "TRXUSDT": {
-     "trade": 32,
-     "netto": -0.024182239867965423
+     "trade": 31,
+     "netto": -0.026696133782647544
     },
     "UNIUSDT": {
-     "trade": 17,
-     "netto": -0.006356171081680538
+     "trade": 19,
+     "netto": -0.01688044936534654
     },
     "VETUSDT": {
-     "trade": 21,
-     "netto": -0.004197182959461339
+     "trade": 25,
+     "netto": -0.0017005367901452373
     },
     "VIRTUALUSDT": {
-     "trade": 23,
-     "netto": -0.030778330853604458
+     "trade": 26,
+     "netto": -0.03686270019935202
     },
     "VTHOUSDT": {
-     "trade": 21,
-     "netto": -0.02455083761081264
+     "trade": 19,
+     "netto": -0.02792043477129328
     },
     "VVVUSDT": {
-     "trade": 26,
-     "netto": -0.00033069210197237065
+     "trade": 23,
+     "netto": 0.0008385276974618125
     },
     "WIFUSDT": {
-     "trade": 25,
-     "netto": 0.000947323254254915
+     "trade": 27,
+     "netto": 0.005907722601039758
     },
     "WLDUSDT": {
-     "trade": 22,
-     "netto": -0.028597376028993704
+     "trade": 24,
+     "netto": -0.02034052753100068
     },
     "XLMUSDT": {
-     "trade": 17,
-     "netto": 0.008274931653636975
+     "trade": 18,
+     "netto": 0.01590816790827164
     },
     "XMRUSDT": {
-     "trade": 34,
-     "netto": -0.037984138029275194
+     "trade": 31,
+     "netto": -0.045323269030624926
     },
     "XRPUSDT": {
-     "trade": 23,
-     "netto": -0.014406727640635232
+     "trade": 24,
+     "netto": -0.01257603645575827
     },
     "ZECUSDT": {
      "trade": 22,
-     "netto": 0.010805186528112657
+     "netto": 0.010766574393355424
     },
     "ZENUSDT": {
-     "trade": 16,
-     "netto": -0.028208403221899714
+     "trade": 18,
+     "netto": -0.01713779043333277
     },
     "ZETAUSDT": {
-     "trade": 19,
-     "netto": 0.01520855519772898
+     "trade": 22,
+     "netto": 0.04669006888902969
     },
     "ZROUSDT": {
-     "trade": 27,
-     "netto": -0.04089000342022856
+     "trade": 25,
+     "netto": -0.04978183256445771
     }
    },
    "per_mese": {
     "81": {
-     "trade": 704,
-     "netto": -0.019876134104983324
+     "trade": 576,
+     "netto": -0.026986849156907435
     },
     "82": {
      "trade": 1120,
      "netto": -0.004679263895224361
     },
     "83": {
-     "trade": 535,
-     "netto": -0.026212572840852218
+     "trade": 728,
+     "netto": -0.014654211534233791
     }
    },
-   "esito": "non passa: p 0.9974 oltre 0.0167 o netto non positivo",
-   "caso_netto": -0.02191529903667252,
+   "esito": "non passa: p 0.9889 oltre 0.0167 o netto non positivo",
+   "caso_netto": -0.020209390643957725,
    "scelte": {
     "81": [
      "W1 k2 giu h24 | contro",
@@ -1078,8 +1078,8 @@
      "F5 N60 su h168 | segue",
      "F1 w24 k5 giu h72 | contro",
      "F9 k10 su h24 | segue",
-     "L2 su h4 | segue",
-     "F5 N20 su h72 | segue"
+     "F5 N20 su h72 | segue",
+     "F13 prezzo su oi su h24 | segue"
     ],
     "82": [
      "W1 k2 giu h24 | contro",
@@ -1097,11 +1097,11 @@
      "W1 k2 giu h24 | contro",
      "P3 w4 giu sconto h24 | contro",
      "G1 w4 k2 giu h72 | contro",
-     "P3 w1 giu senza sconto h24 | contro",
      "G1 w1 k3 giu h72 | contro",
      "F1 w1 k4 giu h72 | contro",
      "F1 w4 k4 giu h12 | contro",
      "W1 k1 giu h24 | contro",
+     "P3 w1 giu senza sconto h24 | contro",
      "F9 k5 giu h24 | contro",
      "F5 N20 su h168 | segue"
     ]
