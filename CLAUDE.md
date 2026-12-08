@@ -85,6 +85,9 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
 * **7 dicembre (azioni)**: «non è lo scettico [...] ma i dati che devono dirci se una strategia è valida oppure no»: nessuna idea si
   scarta prima del calcolo con una stima; ogni idea si prova sui dati, e resta senza prova solo se il dato non esiste (scritto quale e
   quanto costa). Le 72 idee delle azioni scartate senza dati si riaprono (`stock/METODO.md` sezione 6). Vale come principio per ogni area.
+* **8 dicembre (azioni)**: «Se l'abbiamo sistemato sulle crypto perché qui no?»: lo Sharpe corretto delle azioni si conta come quello delle
+  crypto dal 27 novembre (dispersione simmetrica, giorni efficaci), soglia 0,80; la regola di prima accanto; le prove già fatte si ricontano
+  e quelle che passassero vanno dal revisore (`stock/METODO.md` sezione 1).
 
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e
