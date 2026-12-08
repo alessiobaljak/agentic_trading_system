@@ -11,7 +11,7 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
   ancora i minuti del programma 5 e i dati delle prove vecchie.)** I dati della ricerca erano spariti con il cambio di contenitore (`research/data` assente, 17 GB fuori da git). Ricostruzione in corso
   (`ricostruisci_dati.sh` nello scratchpad: candele giornaliere e funding di tutti i perpetui, giorni mancanti, pannello, candele a 1 ora
   delle monete entrate fra le 100 più scambiate; stato in `ricostruzione/stato.txt`). Non ancora: i minuti del programma 5 e i dati delle
-  prove vecchie (OKX, descrizioni, ecc.). Prova 182 ripartita alle 04:35. Conto vero: C324-C326 corretti con tre test (C327), in revisione da live-path-reviewer (non
+  prove vecchie (OKX, descrizioni, ecc.). Prova 182 chiusa alle 05:15: **no** (la combinazione migliore del passato non batte il caso). Conto vero: C324-C326 corretti con tre test (C327), in revisione da live-path-reviewer (non
   committati finché non c'è l'APPROVE).
 
 ## Ricerca (7 dicembre 2026, 15:20 UTC)

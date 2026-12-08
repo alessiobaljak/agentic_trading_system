@@ -152,6 +152,9 @@ def main() -> int:
     from research.src import prove
     RIS.mkdir(exist_ok=True)
     t0, cm = time.time(), p.commit()
+    import os
+    if os.environ.get("SENZA_REGISTRO"):
+        prove.registra = lambda *a, **k: {}
     log = lambda s: print(s, flush=True)
     D = carica()
     mesi = p.mesi_operabili()
@@ -238,7 +241,7 @@ def main() -> int:
         annoC = float(np.mean([m["annuo"] for m in C[nome]["misure"]]))
         placebo = {"annuo_variante": lordo_annuo(a), "annuo_C_media_delle_20": annoC, "variante_meno_C": lordo_annuo(a) - annoC, "meta_variante": 0.5 * lordo_annuo(a),
                    "supera": bool(lordo_annuo(a) > 0 and lordo_annuo(a) - annoC >= 0.5 * lordo_annuo(a)),
-                   "sharpe_C_min_mediana_max": [float(f(m["sharpe"] for m in C[nome]["misure"])) for f in (min, np.median, max)],
+                   "sharpe_C_min_mediana_max": [float(f([m["sharpe"] for m in C[nome]["misure"]])) for f in (min, np.median, max)],
                    "variante_sopra_quante_su_20": int(sum(sharpe_sett(a) > m["sharpe"] for m in C[nome]["misure"]))}
         # statistiche delle scelte
         ops = [(i, j) for i in range(i0, len(mesi)) for j in np.flatnonzero(E[i])]

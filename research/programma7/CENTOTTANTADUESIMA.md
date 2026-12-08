@@ -131,3 +131,9 @@ La verifica di strategy-researcher trova le regole eseguibili; le letture qui so
    giorni e conta solo se ha tutti i 7 giorni dentro il periodo.
 9. **Il controllo C**: per ogni moneta e mese una delle 72 combinazioni estratta in un ordine fisso (mese, poi moneta in ordine di colonna),
    seme 18200+n con n da 1 a 20; si opera sempre.
+
+## Nota dopo il calcolo (8 dicembre 2026, sessione principale)
+I totali scritti nel catalogo erano sbagliati: la lista ha **14** indicatori per intervallo (3 medie, 2 canali, Supertrend, MACD, 2 momenti,
+RSI, Bollinger, richiamo, conferma, volume), quindi 28 per intervallo e **84** per moneta, non 24 e 72. strategy-researcher ha eseguito la
+lista com'è scritta (84). La lista non è stata cambiata dopo il calcolo; si corregge solo il conto. Le 32 monete dell'universo senza
+candele a 1 ora nei dati ricostruiti (58 mesi-moneta su 1.860) restano ferme, come scritto nel rapporto.
