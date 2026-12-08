@@ -107,3 +107,27 @@ ogni variante e ogni estrazione di C in `research/trials/`. A schermo al massimo
 combinazioni a 1 ora, 4 ore e 1 giorno (medie, canali, Supertrend, MACD, momento, RSI, Bollinger, tendenza con richiamo o conferma,
 rottura con il volume; anche solo lunghe), le 30 monete più scambiate, ogni mese la migliore dei 12 (A) o 6 (B) mesi prima dopo i costi,
 operata nel mese dopo; controllo con la combinazione a caso.`
+
+## Letture chiuse dalla verifica (8 dicembre 2026, prima di ogni calcolo)
+La verifica di strategy-researcher trova le regole eseguibili; le letture qui sotto si fissano prima del calcolo e non si cambiano dopo.
+1. **Il volume della combinazione 10**: si legge dai file di Binance (colonna `volume`) con la stessa unione di `ore_di` (barre del programma
+   6 più file mensili), copiata nel file della prova senza toccare i caricatori. La combinazione resta nel catalogo.
+2. **Funding e confine delle ore**: come la prova 171: il regolamento delle `ts` va alla posizione tenuta nell'ora che finisce a `ts`; chi
+   entra esattamente a `ts` non paga, chi esce esattamente a `ts` paga; regolamenti veri (`seconda._regolamenti`), in frazione del nominale.
+3. **Segnale e posizione**: il segnale alla chiusura della candela k vale dall'apertura della candela k+1 per tutta quella candela (4 ore e
+   1 giorno si espandono in ore); rendimento da apertura ad apertura; costo di un cambio `|Δposizione| × (0,05% + scarto)`, quindi da +1 a
+   −1 costa il doppio.
+4. **Il ribilanciamento delle 00:00**: dentro il giorno il nominale resta 1/30 del capitale di inizio giorno; alla mezzanotte si pagano le
+   spese sulla parte che cambia per via del capitale (`|rendimento del giorno del portafoglio| × peso × costo`) solo sulle posizioni che
+   restano; i cambi di segnale pagano già il loro costo intero.
+5. **Il punteggio della finestra**: Sharpe dei rendimenti giornalieri netti della combinazione fatta correre da sola e senza interruzioni
+   su tutta la storia, preso sui giorni della finestra (costi dei cambi, funding e scarto dentro; il costo del primo ingresso solo se cade
+   nella finestra). A pari punteggio vince la combinazione prima nel catalogo (prima 1 giorno, poi 4 ore, poi 1 ora).
+6. **La finestra**: 12 (o 6) mesi interi di calendario prima del primo del mese; nessuna finestra più corta: una moneta con meno storia
+   resta ferma.
+7. **Primo e ultimo mese**: il primo è il primo con 12 mesi di candele per almeno 20 monete dell'universo; l'ultimo è l'ultimo mese intero
+   con le candele dell'archivio mensile di Binance per tutti i giorni (si fissa dai dati e si scrive nel rapporto).
+8. **La serie settimanale `netto`**: dai giorni con il capitale composto ogni giorno; la settimana (da lunedì 00:00) è il composto dei suoi
+   giorni e conta solo se ha tutti i 7 giorni dentro il periodo.
+9. **Il controllo C**: per ogni moneta e mese una delle 72 combinazioni estratta in un ordine fisso (mese, poi moneta in ordine di colonna),
+   seme 18200+n con n da 1 a 20; si opera sempre.
