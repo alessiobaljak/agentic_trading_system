@@ -1,0 +1,242 @@
+# Le leve di profitto: cosa può far guadagnare di più, in ordine
+
+Prima versione dell'8 dicembre 2026, scritta da un agente e controllata dalla sessione principale (fonti controllate a campione: prova 174
+riga 31, confronto del 7 dicembre riga 50, allocatore del 7 dicembre righe 6-22; capitale finale dal 2022 ricalcolato). Serve al giro delle 08:17:
+ogni giorno si prende da qui la leva con il guadagno atteso più alto che si può muovere, la si fa partire e la si scrive al
+proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
+
+**Come si legge.** Guadagno atteso = guadagno in un anno se la leva riesce × probabilità che riesca. In USDT l'anno, su un conto da
+1.000 e da 10.000 USDT. Ogni numero ha la sua fonte; dove è una stima mia c'è scritto «stima».
+
+**Tre regole dietro tutti i numeri**
+1. **«Se riesce» = F5 al 300% con lo stop del conto vero, dal 3 gennaio 2022 al 29 novembre 2026: +79,5% l'anno** (calcolo mio,
+   script in fondo, sulle settimane di `research/programma7/risultati_capitale_finale/settimane_F5_A_con_stop.csv.gz`). Lascio fuori
+   il 2021 (+416% in un anno, fuori misura: `anno_per_anno_da_1000.csv`); con il 2021 sarebbe +114,7%. È il passato: se il futuro
+   rendesse la metà (capita spesso), tutte le leve sul conto si dimezzano insieme e l'ordine non cambia.
+2. **Finché il conto vero è spento nessuna leva porta un euro vero**: paper e demo sono soldi finti. Ogni altra leva moltiplica la
+   prima.
+3. **La leva più grande in assoluto è il capitale** (la colonna da 10.000 vale dieci volte quella da 1.000), ma è una scelta di rischio
+   solo del proprietario: la sessione non la propone. A 10.000 la ricerca non conta l'effetto dei nostri ordini sul prezzo
+   (`risultati_capitale_finale/PER_IL_PROPRIETARIO.md`, riga 129): lì i numeri sono un po' ottimisti.
+
+**Oggi i dati della ricerca non ci sono** (`research/data` sparito con il cambio di contenitore, ricostruzione in corso:
+`docs/SESSION_STATE.md`, riga 10). Ogni leva che chiede un calcolo aspetta quei dati.
+
+## La tabella, in ordine di guadagno atteso
+
+| # | Leva | Se riesce, l'anno (1.000 / 10.000) | Probabilità | Atteso l'anno (1.000 / 10.000) | Già provata? | Cosa serve | Tempo |
+|---|---|---|---|---|---|---|---|
+| 1 | **Accendere il conto vero (F5 al 300%) il prima possibile** | 795 / 7.950 | 0,67 | **532 / 5.320**; ogni mese di attesa ne costa **33 / 335** | sì: prove 174 e capitale finale; revisione del 27 novembre | proprietario (20 minuti + 3 scelte + «accendi»), correzioni del codice, revisioni | sessione 3-5 giorni (stima) + i dati; 11 gennaio 2027 se si aspettano i 28 giorni |
+| 2 | **Lo stop del conto guardato a fine settimana** (non dentro la settimana) per F5 al 300% | 85 / 850 | 0,25 (stima) | **21 / 213** | no: proposta della prova 174, mai fatta | regole scritte prima, prova, revisore, codice degli ordini, ok del proprietario | 2-3 giorni dopo i dati, poi revisione |
+| 3 | **Un interesse sui soldi della garanzia** (una moneta stabile di Binance che rende e vale come garanzia) | 30-50 / 300-500 (stima) | 0,35 (stima) | **14 / 140** | no (`--cerca BFUSD`: 0) | leggere le condizioni di Binance, codice + revisione, il proprietario cambia la modalità del conto | 2-4 giorni |
+| 4 | **Ordini «solo nel libro»** (mai eseguiti subito a commissione piena) | fino a 12 / 117 | 0,4 (stima) | **5 / 47** | solo la stima massima, su G1 (backlog P33) | codice + revisione + riavvio con l'ok; misura sul demo | 1 giorno + 2 settimane di misura |
+| 5 | **Un'idea nuova della coda** (ognuna) | 100-200 / 1.000-2.000 (stima) | 0,03 | **3-6 / 30-60** | — | il flusso di sempre | giorni, dopo i dati |
+| 6 | **F5 divisa in sette parti**, ognuna ribilanciata in un giorno diverso | 40 / 400 (stima) | 0,10 (stima) | **4 / 40** | no (`--cerca` sfalsato, tranche, settimo: 0) | regole scritte prima e prova | 1-2 giorni dopo i dati |
+| 7 | **Commissioni pagate in BNB** (sconto del 10%) | 3 / 33 | 0,8 | **3 / 26** | no | il proprietario accende lo sconto e compra poco BNB; codice che conti le commissioni in BNB + revisione | 1 giorno |
+| 8 | **Le voci aperte di G1 e F5** (notizie del mattino; uscita in giornata per F5) | 40-75 / 400-750 (stima) | 0,02-0,05 | **1-2 / 10-20** | in parte: prova 179 (no) | misura in corso; una prova | settimane |
+| 9 | **G1 e F5 insieme** sullo stesso conto | circa 0 | — | **circa 0** | sì: prova 168 + calcolo mio | — | — |
+| 10 | **Livelli di commissione più bassi** (VIP di Binance) | 0 | 0 | **0** | — | un volume 170 volte più alto | — |
+
+Già chiuse o già decise (non sono leve): la leva al 400% e la leva che cambia nel tempo (prove 174 e 178: più stop, nessun guadagno
+sicuro), G1 su Hyperliquid (172: no), il funding coperto senza rischio di prezzo (97 e 161: +3-6% l'anno, meno di F5), le correzioni
+delle perdite (179: no), la volatilità a bersaglio (173: no), il tetto per moneta (61 e 152: no).
+
+---
+
+## 1. Il tempo: accendere il conto vero prima
+
+**Cos'è.** Il conto vero è pronto nel codice (spento) e farà F5 al 300% con tutto il saldo dei future (decisione del 7 dicembre,
+«Conto vero 300 F5»: `docs/decisioni_del_proprietario.md`, righe 272-287). Ogni settimana spenta è guadagno atteso che non torna.
+
+**Quanto vale.**
+* Se riesce (F5 in avanti come dal 2022): +79,5% l'anno → **795 USDT l'anno su 1.000**, circa **50 USDT al mese** (calcolo mio, regola 1).
+* Probabilità: **0,67**, la «probabilità che non sia fortuna» di F5 al 300% (`research/programma7/RISULTATI_CENTOSETTANTAQUATTRESIMA.md`,
+  riga 31). Il 300% è una variante di F5, quindi lo sconto per le prove si conta con le prove di oggi (decisione del 23 novembre).
+* Atteso: **532 USDT l'anno su 1.000 (5.320 su 10.000)**; **ogni mese di attesa costa circa 33 USDT attesi su 1.000 (335 su 10.000)**,
+  circa 7,6 a settimana.
+* Se va male: lo stop a −35% dal massimo chiude tutto, circa −350 USDT su 1.000; nel caso peggiore di un'ora veloce la discesa può
+  arrivare oltre (−69% come limite alto al 300%: stessa fonte, riga 29). Atteso con la perdita: 0,67 × 795 − 0,33 × 350 ≈ **417 USDT
+  l'anno** (stima).
+* Accanto, in avanti: il paper di F5 dal 26 ottobre al 5 dicembre +19,41% contro +17,41% della ricerca a 200%
+  (`risultati_capitale_finale/PER_IL_PROPRIETARIO.md`, riga 99). Cinque settimane: dice che finora regge, non che reggerà.
+* Al 200% sarebbe +55,1% l'anno (calcolo mio, stesso periodo), probabilità 0,78 (riga 31), atteso **430 USDT l'anno su 1.000**: meno
+  guadagno atteso, molto meno rischio (0 stop sul passato, discesa −26,7%). Il proprietario ha già scelto il 300%.
+
+**Cosa lo blocca davvero oggi.**
+* **Il proprietario** (`docs/da_fare_proprietario.md`, righe 7-34; circa 20 minuti): l'identificativo di Firebase e le regole da
+  incollare; la chiave di Binance senza prelievi e legata all'indirizzo della macchina; le impostazioni del conto dei future; i soldi
+  nel portafoglio dei future; «approva questa versione» in dashboard; «accendi il conto vero». Più tre scelte (capitale minimo 500,
+  versamenti in proporzione, che fare se Binance rifiuta una chiusura) e, per il 300%, **l'accettazione per iscritto** di ciò che
+  sfora le regole scritte: probabilità 0,67 contro 0,80, discesa −40% contro −32%, stop 3 volte contro 2 (`allocazione/reports/2026-12-07.md`,
+  righe 6-12 e 21-22).
+* **La sessione** (`docs/backlog.md`, voce P36 dalla riga 874): il prelievo che sposta lo stop (Alto), il versato contato due volte,
+  il capitale minimo, i pesi fermi fino a 7 giorni e la settimana saltata, gli ordini rifiutati per margine (Medio); la prova della
+  chiusura «solo riduzione» sul demo; la revisione delle prove di F5 a 1.000 USDT e 300% (a 1.000 e 200% c'è già un PASS tecnico:
+  `audits/reports/2026-11-27-F5_CONTO_VERO.md`, riga 33); una revisione del percorso degli ordini alla fine.
+* **I dati della ricerca** da ricostruire: senza, né il confronto settimanale né la revisione delle prove possono rifare i conti.
+* **L'attesa di 28 giorni**: il confronto di F5 al 300% con la ricerca non prima dell'11 gennaio 2027 (allocatore, riga 23). È una
+  proposta dell'allocatore, non una decisione del proprietario: costa circa 33 USDT attesi su 1.000 per mese. Attenzione: F5 non è mai
+  passata da un conto con ordini veri; il confronto di 28 giorni guarda il paper, non gli ordini veri.
+
+**Quanto tempo.** Lavoro della sessione 3-5 giorni (stima), più la ricostruzione dei dati; poi i 20 minuti del proprietario.
+
+## 2. I costi: quanto si paga e quanto si può risparmiare
+
+**Quanto pagano oggi sul passato** (spese = commissioni e scarto di prezzo; funding + = incassato):
+
+| | Spese l'anno | Funding l'anno | Su 1.000 USDT | Fonte |
+|---|---|---|---|---|
+| F5 al 300% | 5,1 punti | +36,6 punti | spese 51, funding +366 | `RISULTATI_CENTOSETTANTAQUATTRESIMA.md`, riga 32 |
+| F5 al 200% | 3,3 punti | +24,7 punti | 33 e +247 | stessa riga |
+| G1 al 300% | 9,7 punti | +42,1 punti | 97 e +421 | `RISULTATI_NOVANTASEIESIMA.md`, righe 56-57 |
+| G1 al 200% | 6,4 punti | +28,1 punti | 64 e +281 | stesse righe |
+
+**Le prove li contano già, e non in modo ottimista.** Il modello della ricerca paga 0,02% se il prezzo passa il limite entro l'ora,
+altrimenti la commissione piena più lo scarto più il movimento contro (`research/programma6/cinquantaseiesima.py`, righe 28-34): in
+media **0,049% per unità scambiata** su F5 (a mercato sarebbe 0,070%: `research/programma6/RISULTATI_CINQUANTASEIESIMA.md`, riga 6).
+Il demo paga davvero **0,0287%** di commissione (63% del valore a commissione bassa, 37% piena: `gate2/reports/2026-12-07-G1.md`,
+riga 50); sul conto vero la commissione piena è 0,05% invece dello 0,04% del demo, quindi circa 0,031% (stima). Lo scarto di prezzo
+del demo non è misurato (stessa fonte, domanda A14).
+
+**Gli ordini limite sono già usati**: il demo (e il conto vero, stesso codice) manda ogni variazione come ordine limite al prezzo mark,
+valido un'ora (`bot/portafoglio/demo_binance.py`, righe 15 e 108); il 94,9% viene eseguito (`gate2/reports/2026-12-07-G1.md`, riga 51).
+Il risparmio dei limiti rispetto al tutto a mercato, circa 1,7 punti l'anno su F5 al 200% (esame della prova 56: 3,43% contro 4,90%),
+è già preso.
+
+**Leva 4, gli ordini «solo nel libro».** L'ordine limite al prezzo mark oggi può eseguirsi subito e pagare la commissione piena
+(37% del valore sul demo). F5 al 300% scambia circa 106 volte il conto l'anno (stima: 3,43% di spese a limite / 0,049% per unità × 1,5);
+se quel 37% passasse da 0,05% a 0,02%: **al massimo 1,2 punti l'anno, 12 USDT su 1.000**. È un massimo: un ordine che resta nel libro e
+non viene preso si fa dopo a un prezzo peggiore. La stima fatta su G1 dice lo stesso (al massimo 0,9 punti l'anno:
+`research/programma7/MIGLIORARE_G1.md`, righe 416-423; backlog P33, riga 788). Probabilità 0,4 (stima). Tocca il percorso degli ordini.
+
+**Leva 7, commissioni in BNB.** Lo sconto è il 10% (`docs/backlog.md`, riga 500). Le commissioni di F5 al 300% sono circa 3,3 punti
+l'anno (stima: 106 × 0,031%) → **0,33 punti, 3 USDT su 1.000, 33 su 10.000**. Oggi il piano lo vieta, perché il bot non conterebbe le
+commissioni pagate in BNB e lo stop vedrebbe un conto più ricco del vero (`docs/conto_vero.md`, riga 56; `reviews/reports/2026-11-28-conto-vero-G1.md`,
+righe 159-164). In più si tiene un po' di BNB, che sale e scende. Vale poco.
+
+**Leva 10, livelli di commissione più bassi.** F5 al 300% scambia circa 8.800 USDT al mese su 1.000 e 88.000 su 10.000 (stima). Il primo
+livello sconto di Binance chiede circa 15 milioni di USDT nei future in 30 giorni (stima mia dalla tabella pubblica di Binance, non letta
+oggi): irraggiungibile. Zero.
+
+## 3. L'uso del capitale
+
+**Leva 9, G1 e F5 insieme.** Già misurato: prova 168 (le quattro strategie insieme: stesso rendimento di G1, Sharpe 2,11 contro 1,97,
+discesa −25,7% contro −28,8%; correlazione G1-F5 0,80). Calcolo mio a 300% (metà e metà riportate ogni lunedì, senza stop, a fine
+settimana): dal 2022 **+85,6% l'anno contro +88,3% di F5 da sola**, Sharpe 2,14 contro 2,08, discesa **−38,7% contro −38,5%**. Le
+discese vengono dal mercato che muove i due panieri insieme (`research/programma7/misure_g1/PERDITE_G1_F5.md`, righe 205-208): mescolare
+non le taglia. In più su 1.000 USDT ognuna avrebbe 500 e più ordini sotto il minimo di Binance. Guadagno atteso circa zero.
+
+**Leva 3, i soldi della garanzia.** Al 300% F5 usa circa il 60% del conto come garanzia (prova 174), il resto fa da cuscino per le
+settimane cattive (la peggiore −27,4%: riga 37). Sul portafoglio dei future gli USDT non rendono niente. Binance ha una moneta stabile
+che paga un interesse e vale come garanzia nei future (BFUSD, con la modalità «multi-assets»): se rendesse il 3-5% l'anno (stima mia, da
+verificare sulla pagina di Binance, non letta oggi), sarebbero **30-50 USDT l'anno su 1.000**, quasi senza toccare la strategia. Contro:
+il piano oggi vuole solo USDT (`docs/da_fare_proprietario.md`, riga 15), il codice legge solo la riga USDT (revisione del 28 novembre,
+righe 159-164), è un prodotto di Binance (rischio che perda il cambio proprio in un crollo). Probabilità 0,35 (stima: che esista alle
+condizioni dette e che proprietario e revisore lo accettino). **Togliere soldi dal portafoglio dei future per metterli a interesse
+altrove no**: il cuscino serve.
+
+**La leva vera e propria** (200%, 300%, 400%, la leva che cambia) è già provata e decisa: 300% (prove 158, 174, 178; decisione del 7
+dicembre). Il passato dice che dal 200% al 300% il guadagno se riesce sale di 24 punti l'anno, quello atteso di circa 100 USDT l'anno su
+1.000 (532 contro 430), con stop e discese più grandi.
+
+## 4. Lo stop del conto vero (leva 2)
+
+**Cos'è.** Oggi lo stop chiude tutto quando il conto scende del 35% dal massimo, guardato **dentro la settimana**, e resta fuori fino
+al primo lunedì almeno 3 giorni dopo. Al 300% sul passato è scattato 3 volte (8 febbraio 2021, 8 gennaio 2024, 3 agosto 2026), ogni
+volta su un minimo dentro la settimana a cui è seguito un rimbalzo.
+
+**Quanto vale.** Calcolo mio sulle settimane già calcolate (script in fondo): dal 2022 F5 al 300% fa **+79,5% l'anno con lo stop di
+oggi, +88,0% con lo stesso stop guardato solo a fine settimana** (scatta 1 volta, il 18 marzo 2024), +88,3% senza stop; la discesa a
+fine settimana è −38,5% invece di −40,5%. Sono **8,5 punti l'anno, 85 USDT su 1.000**. Lo conferma la sensibilità della prova 174: il
+composto dipende molto dalla regola di ripartenza (riga 40). Per G1 al 300% non cambia niente (+80,1% contro +80,6%). Al 200% F5 non ha
+mai toccato lo stop: vale solo per il 300%.
+
+**Perché la probabilità è bassa (0,25, stima).** Il guadagno viene da 3 episodi; senza lo stop dentro la settimana un crollo veloce non
+si ferma (caso peggiore di un'ora −69% come limite alto, garanzia oltre il 100% per 9 ore al 300%: righe 29 e 35). È un limite di
+sicurezza: lo decide il proprietario. Prima una prova con le regole scritte prima (candele a 1 ora, uscite forzate trattate come
+liquidazione), poi il revisore.
+
+## 5. I miglioramenti di G1 e F5 ancora aperti (leva 8)
+
+* Il piano di G1 (`research/programma7/MIGLIORARE_G1.md`, righe 17-72; voce 14 alla riga 61) è quasi tutto fatto. Restano: la **lettura delle notizie delle
+  monete vendute ogni mattina** (voce 14, misura in corso: se funzionasse e togliesse metà delle perdite da una moneta venduta che corre
+  da sola, l'8-10% delle perdite, sarebbero circa 4 punti l'anno al 300%, stima; probabilità 0,05) e **G11 contro G1** in avanti (riguarda
+  il demo, non il conto vero).
+* Dalle perdite (`PERDITE_G1_F5.md`, righe 274-277): **l'uscita in giornata per F5** quando una moneta venduta sale del 15% in un giorno.
+  La stessa uscita su G1 e quella settimanale su F5 sono già state bocciate (prova 179: nessuna correzione migliora, le perdite si
+  spostano); probabilità 0,02-0,03 (stima).
+* Il tetto alla concentrazione (prova 152, V1) toglie rischio ma non porta guadagno: è una scelta di rischio del proprietario.
+
+## 6. Le idee ancora in coda (leva 5)
+
+Base: su 181 prove guadagnano solo G1, F5 e le loro varianti (`python3 -m research.src.registro --riepilogo`): un'idea nuova riesce
+circa 3 volte su 100. Se riuscisse, una seconda strategia poco legata a F5 farebbe guadagnare 10-20 punti in più l'anno a parità di
+rischio (stima): 100-200 USDT su 1.000, atteso **3-6 USDT l'anno ciascuna**.
+
+| Idea | Stato | Probabilità (stima) | Note |
+|---|---|---|---|
+| 178 → prova 182: la combinazione di indicatori migliore di ogni moneta, scelta ogni mese | regole scritte, ferma per i dati | 0,02 | gli indicatori hanno già perso nelle prove 1, 3, 36, 46, 149 (0 su 60), 171 |
+| 175: la folla di Polymarket sui mercati settimanali | aperta | 0,02 | storia solo da luglio 2025 |
+| 168 → prova 170: il prezzo sulla catena contro il perpetuo | in raccolta (servono 250 giorni, il servizio gratuito ne dà 180) | 0,10 (detta dallo scout) | si fa quando i dati raccolti bastano |
+| 133: le liquidazioni vere per moneta (Coinalyze) | aspetta una chiave gratuita del proprietario | 0,03 | la prova 112 sulla stima non aveva segnale |
+| 28: il canale Telegram del proprietario | aspetta i messaggi dal proprietario | 0,03 | si verifica sui prezzi veri |
+| 29, 37, 41, 71, 92, 143, 146, 149, 150, 154 | in attesa di dati, date o del proprietario | 0,02-0,05 | ognuna con il suo perché nel registro |
+| 45, 116, 126, 129, 132, 135, 151, 152, 158 | misure in avanti partite | — | si guardano quando hanno abbastanza dati |
+
+Attenzione: `--riepilogo` conta 9 idee «aperte», ma 6 hanno già la prova fatta con esito «no» (170, 171, 173, 174, 176, 177 → prove 171,
+172, 176, 177, 180, 181): il conteggio del riepilogo non legge il formato «→ prova N: no». Aperte davvero: 175, 168 (in raccolta) e 178
+(prova 182, ferma per i dati).
+
+## 7. Cose da trader esperto mai provate
+
+Controllate con `python3 -m research.src.registro --cerca` prima di scriverle (0 risultati per «solo nel libro», «BNB per le
+commissioni», «BFUSD», «sfalsat», «tranche» fuori dalle monete nuove, «chiusura del lunedì»):
+* lo stop guardato a fine settimana (leva 2);
+* l'interesse sulla garanzia (leva 3);
+* gli ordini «solo nel libro» (leva 4);
+* **F5 in sette parti** (leva 6): un settimo del conto ribilanciato ogni giorno della settimana, come fanno i fondi per non dipendere dal
+  giorno scelto. Il rendimento medio non cambia (stessa strategia); serve solo se toglie qualche stop al 300%. Ma le discese vengono dal
+  mercato che si muove per giorni (sezione 3), quindi probabilità bassa (0,10, stima);
+* le commissioni in BNB (leva 7).
+
+## Dubbi per la sessione principale
+
+1. **La probabilità di F5 al 200% secondo la regola del 23 novembre.** L'allocatore scrive 0,78 per F5 al 200% con lo stop, contando le
+   prove di oggi. La regola del 23 novembre dice che una strategia si giudica una volta sola, con le prove fatte fino a quando è stata
+   scelta: per F5 la revisione del 27 novembre dà **0,96 (0,89-0,96 a 1.000 USDT)** contando fino alla prova 24
+   (`audits/reports/2026-11-27-F5_CONTO_VERO.md`, righe 196-198). Se vale, F5 al 200% passa l'esame; il 300% resta 0,67 perché è una
+   variante. Va chiarito (anche se il metodo del 27 novembre cambia quel numero).
+2. Il «se riesce» usa il passato senza sconto per il futuro; la regola 1 dice come leggerlo.
+3. Le stime mie (leve 2, 3, 6, 8 e le probabilità segnate «stima») sono ordini di grandezza, non prove.
+4. L'interesse sulla garanzia e il primo livello di commissione di Binance vanno verificati sulle pagine di Binance: non le ho lette.
+
+## Appendice: lo script dei numeri miei
+
+Legge solo i risultati già calcolati (`research/programma7/risultati_capitale_finale/`), non `research/data/`.
+
+```python
+import pandas as pd
+D = "research/programma7/risultati_capitale_finale/"
+def s(n):  # rendimenti netti settimanali, indice = giorni dal 1970
+    x = pd.read_csv(D + f"settimane_{n}.csv.gz", index_col=0)["netto"]; x.index = pd.to_datetime(x.index, unit="D"); return x
+def annuo(eq, inizio):  # annuo composto da `inizio` alla fine
+    q, prima = eq[eq.index >= inizio], eq[eq.index < inizio]
+    return (q.iloc[-1] / (prima.iloc[-1] if len(prima) else 1.0)) ** (52.18 / len(q)) - 1
+def stop_fine_settimana(x, soglia=-0.35):  # stop guardato solo a fine settimana, fuori una settimana, massimo rifatto
+    e, picco, fuori, eq = 1.0, 1.0, 0, []
+    for r in x:
+        if fuori: fuori -= 1
+        else:
+            e *= 1 + r; picco = max(picco, e)
+            if e / picco - 1 < soglia: fuori, picco = 1, e
+        eq.append(e)
+    return pd.Series(eq, index=x.index)
+F5c, F5s, G1s = s("F5_A_con_stop"), s("F5_A_senza_stop"), s("G1_A_senza_stop")
+print(annuo((1 + F5c).cumprod(), "2022-01-03"))            # 0,795: F5 300% con lo stop di oggi
+print(annuo(stop_fine_settimana(F5s), "2022-01-03"))        # 0,880: stop a fine settimana
+print(annuo((1 + F5s).cumprod(), "2022-01-03"))             # 0,883: senza stop
+mix = (1 + 0.5 * G1s + 0.5 * F5s).cumprod()
+print(annuo(mix, "2022-01-03"), (mix / mix.cummax() - 1).min())  # 0,856 e -0,387: G1 e F5 metà e metà
+print(s("G1_A_senza_stop").corr(F5s))                       # 0,795
+```
+Al 200% (`F5_F5_con_stop`): +55,1% l'anno dal 2022. Mese = (1 + annuo)^(1/12) − 1.
