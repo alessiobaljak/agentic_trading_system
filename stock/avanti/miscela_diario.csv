@@ -3,3 +3,4 @@ giorno,comando,valore,fed,calma_SPY,calma_QQQ,ampiezza,ordini,note
 2026-12-07,sera,9982.66,0.0,0.5152,0.3352,0.98,QQQ +1 (accepted),
 2026-12-08,fed vigilia,10019.75,1.0,0.5152,0.3352,0.98,SPY +3 (pending_new); QQQ +3 (pending_new),alle 14:00:02 di New York
 2026-12-08,sera,9987.62,1.0,0.5152,0.3352,0.98,,
+2026-12-09,fed giorno,10045.92,0.0,0.5152,0.3352,0.98,SPY -3 (pending_new); QQQ -3 (pending_new),alle 13:59:02 di New York
