@@ -5,6 +5,7 @@ registrata gira con --finta (anche dalla riga di comando). Senza rete."""
 from __future__ import annotations
 
 import math
+import re
 import subprocess
 import sys
 from datetime import date, datetime, time
@@ -62,13 +63,13 @@ def riga_cot(data: date, codice: str, l: float, s: float, aperti: float = 1000.0
 
 # --- la registrazione e le idee non registrate ---------------------------------------------------------------------------------------
 def test_le_tre_idee_registrate_con_la_forma_d_e_la_scheda():
-    for codice, k, verso, n in (("I93", 7, 1, 21), ("I106", 2, -1, 4), ("I107", banco.VARIABILE, None, 23)):
+    for codice, k, verso, n in (("I93", 7, 1, 21), ("I106", 2, -1, 4), ("I107", banco.VARIABILE, None, 34)):
         idea = banco.SEGNALI[codice]
         p = idea.parametri
         assert idea.forma == "D" and p["passo"] == "mese" and p["k"] == k and p.get("verso") == verso, codice
         assert len(p["fondi"]) == n and len(set(p["fondi"])) == n and idea.carica is not None, codice
         assert (banco.CARTELLA / Path(p["scheda"]).name).exists(), codice
-    assert banco.SEGNALI["I107"].parametri["scelti"] == 5
+    assert banco.SEGNALI["I107"].parametri["scelti"] == 6
     assert banco.SEGNALI["I93"].parametri["famiglia"] == "posizioni nei future (CFTC)"
     assert {banco.SEGNALI[c].parametri["famiglia"] for c in ("I106", "I107")} == {"flussi dei fondi a leva"}
     # i fondi della I93 per classe, come la scheda: 7 indici, 8 materie prime, 6 valute; IWM con i due Russell
@@ -95,6 +96,58 @@ def test_le_ambiguita_e_le_verifiche():
     assert any("7864-19" in t for t in l5b.ambiguita_di("I93")) and any("ION" in t for t in l5b.ambiguita_di("I93"))
     assert any("allargamento" in t and "k" in t for t in l5b.ambiguita_di("I107"))
     assert all("8 dicembre 2026" in v for v in l5b.VERIFICHE.values())
+
+
+def _sezione(testo: str, n: int) -> str:
+    """La sezione `n` di una scheda (dal titolo «## n.» al titolo dopo), con gli a capo e gli spazi in più come uno spazio solo (una
+    coppia può andare a capo dentro la parentesi)."""
+    i = testo.index(f"## {n}.")
+    j = testo.find("\n## ", i + 1)
+    return " ".join((testo[i:] if j < 0 else testo[i:j]).split())
+
+
+def test_gli_elenchi_e_i_parametri_sono_quelli_delle_schede():
+    """Revisione del lotto 5b (8 dicembre 2026): gli elenchi e i parametri del programma confrontati con il testo delle schede, così una
+    coppia invertita, due codici della CFTC scambiati, un fondo nella classe sbagliata o un numero cambiato si vedono."""
+    def leggi(codice: str) -> str:
+        return (banco.CARTELLA / f"SCHEDA_{codice}.md").read_text()
+    # I93: le tre classi, i fondi in ordine e i loro codici (IWM con i due Russell), 52 rapporti, k = 7, il più alto
+    s93 = leggi("I93")
+    sez = _sezione(s93, 3)
+    classi = []
+    for nome in ("indici", "materie prime", "valute"):
+        riga = re.search(rf"\* {nome}:(.*?)(?= \* |\Z)", sez).group(1)               # il punto intero, fino al punto dopo
+        membri = tuple((f, tuple(c for c in (c1, c2) if c)) for f, c1, c2 in
+                       re.findall(r"\b([A-Z]{2,4}) ([0-9][0-9A-Z]{5})(?: o ([0-9][0-9A-Z]{5}))?", riga))
+        classi.append((nome, membri))
+    assert tuple(classi) == l5b.CLASSI_I93
+    assert "**k = 7**" in _sezione(s93, 2) and "ultimi 52 rapporti" in sez and "i **7 con il valore standardizzato più alto**" in sez
+    p93 = banco.SEGNALI["I93"].parametri
+    assert (p93["k"], p93["rapporti"], p93["verso"], p93["classi"]) == (7, 52, 1, l5b.CLASSI_I93) == (7, l5b.RAPPORTI_I93, 1, p93["classi"])
+    # I106: le quattro coppie (indice, al rialzo, al ribasso), k = 2, il più basso
+    s106 = leggi("I106")
+    sez = _sezione(s106, 3)
+    coppie = tuple(re.findall(r"\b([A-Z]{2,4}) \(([A-Z]{3,4})(?: al rialzo)?, ([A-Z]{3,4})(?: al ribasso)?\)", sez))
+    assert coppie == l5b.COPPIE_I106 and "(SSO al rialzo, SDS al ribasso)" in sez
+    assert "**k = 2**" in _sezione(s106, 2) and "i **2 indici con il segnale più basso**" in sez
+    p106 = banco.SEGNALI["I106"].parametri
+    assert (p106["k"], p106["verso"], p106["coppie"], p106["fondi"]) == (2, -1, l5b.COPPIE_I106, tuple(x for x, *_ in coppie))
+    # I107: le 23 coppie della sezione 3 più le 9 della precisazione dell'8 dicembre 2026 e le 2 del 10 dicembre (sezione 7), k = 6
+    s107 = leggi("I107")
+    trova = r"\b([A-Z]{2,4}) \(([A-Z]{3,5}), ([A-Z]{3,5})\)"
+    elenco, aggiunte = re.findall(trova, _sezione(s107, 3)), re.findall(trova, _sezione(s107, 7))
+    assert len(elenco) == 23 and len(aggiunte) == 11 and "(al rialzo, al ribasso)" in _sezione(s107, 3)
+    assert tuple(elenco + aggiunte) == l5b.COPPIE_I107 and len({x for c in l5b.COPPIE_I107 for x in c}) == 3 * 34
+    assert "**k = 5**" in _sezione(s107, 2) and "**5 sottostanti con il segnale più basso**" in _sezione(s107, 3)
+    assert "**k = 6**" in _sezione(s107, 7)
+    p107 = banco.SEGNALI["I107"].parametri
+    assert (p107["scelti"], p107["coppie"], p107["fondi"]) == (6, l5b.COPPIE_I107, tuple(x for x, *_ in l5b.COPPIE_I107))
+    # i lati per il controllo dei nomi nei file di ProShares: il secondo al rialzo, il terzo al ribasso
+    lati = l5b.lati_dei_fondi(l5b.COPPIE_I107)
+    assert lati["SSO"] == lati["BOIL"] == proshares_storico.RIALZO and lati["SDS"] == lati["KOLD"] == proshares_storico.RIBASSO
+    assert len(lati) == 68                                   # 34 sottostanti (decisione del 10 dicembre 2026)
+    with pytest.raises(SystemExit, match="una volta al rialzo e una al ribasso"):
+        l5b.lati_dei_fondi((("SPY", "SSO", "SDS"), ("QQQ", "SDS", "QID")))
 
 
 # --- il caricatore della CFTC ---------------------------------------------------------------------------------------------------------
@@ -165,6 +218,46 @@ def test_proshares_un_frazionamento_non_rettificato_ferma_la_lettura():
     assert len(tab) == 2
     with pytest.raises(ValueError, match="date doppie"):
         proshares_storico.leggi(_csv_ps([("02/28/2020", 1.0, 1.0, 1000.0)] * 2), "FINTO")
+
+
+def _csv_nomi(righe: list[tuple]) -> str:
+    return TESTA_PS + "".join(f"{g},{nome},X,{n},{n},0,0,{q},{a}\n" for g, nome, n, q, a in righe)
+
+
+def test_proshares_il_nome_del_fondo_deve_essere_quello_del_lato(tmp_path, monkeypatch):
+    """Revisione del lotto 5b: il fondo al rialzo si chiama «ProShares Ultra …», quello al ribasso «ProShares UltraShort …»; se no il
+    programma si ferma (una coppia invertita cambierebbe il segno del segnale). Il controllo vale anche sulla cache, e una cache senza la
+    colonna del nome si richiede. Le righe del periodo chiuso non contano."""
+    su = _csv_nomi([("01/02/2025", "ProShares UltraPro QQQ", 10.0, 100.0, 1_000_000.0),       # nel periodo chiuso: non conta
+                    ("12/31/2024", "ProShares Ultra QQQ", 10.0, 100.0, 1_000_000.0),
+                    ("12/30/2024", "ProShares  Ultra QQQ ", 10.0, 100.0, 1_000_000.0)])       # spazi in più: lo stesso nome
+    tab, _ = proshares_storico.leggi(su, "QLD", proshares_storico.RIALZO)
+    assert list(tab["nome"]) == ["ProShares  Ultra QQQ ", "ProShares Ultra QQQ"]
+    with pytest.raises(SystemExit, match="al ribasso deve chiamarsi «ProShares UltraShort …»"):
+        proshares_storico.leggi(su, "QLD", proshares_storico.RIBASSO)
+    giu = _csv_nomi([("12/31/2024", "ProShares UltraShort QQQ", 10.0, 100.0, 1_000_000.0)])
+    proshares_storico.leggi(giu, "QID", proshares_storico.RIBASSO)
+    with pytest.raises(SystemExit, match="al rialzo deve chiamarsi «ProShares Ultra …»"):
+        proshares_storico.leggi(giu, "QID", proshares_storico.RIALZO)                      # «UltraShort» non è «Ultra »
+    with pytest.raises(SystemExit, match="nessun nome"):
+        proshares_storico.leggi(_csv_nomi([("12/31/2024", "", 10.0, 100.0, 1_000_000.0)]), "QLD", proshares_storico.RIALZO)
+    with pytest.raises(ValueError, match="intestazione inattesa"):                          # senza la colonna del nome
+        proshares_storico.leggi("Date,NAV,Shares Outstanding (000),Assets Under Management\n12/31/2024,10,100,1000000\n", "QLD",
+                                proshares_storico.RIALZO)
+    proshares_storico.leggi(_csv_ps([("12/31/2024", 10.0, 100.0, 1_000_000.0)]), "FINTO")     # senza lato: nessun controllo
+    # la cache: senza la colonna del nome (di prima) si richiede; con il nome si controlla
+    chiesti = []
+    monkeypatch.setattr(proshares_storico.proshares, "scarica", lambda s: chiesti.append(s) or su)
+    cartella = tmp_path / "proshares_storico"
+    cartella.mkdir()
+    pd.DataFrame({"quote": [1.0], "quote_file": [1.0], "nav": [1.0], "patrimonio": [1000.0]},
+                 index=pd.Index(["2024-12-31"], name="giorno")).to_csv(cartella / "QLD.csv.gz", compression="gzip")
+    tab, _ = proshares_storico.storico("QLD", tmp_path, proshares_storico.RIALZO)
+    assert chiesti == ["QLD"] and tab.loc[date(2024, 12, 31), "quote"] == pytest.approx(100.0)
+    tab2, _ = proshares_storico.storico("QLD", tmp_path, proshares_storico.RIALZO)              # dalla cache nuova, senza chiedere
+    assert chiesti == ["QLD"] and list(tab2["nome"]) == list(tab["nome"])
+    with pytest.raises(SystemExit, match="al ribasso"):
+        proshares_storico.storico("QLD", tmp_path, proshares_storico.RIBASSO)
 
 
 # --- I93: la pressione degli speculatori ------------------------------------------------------------------------------------------
@@ -305,10 +398,10 @@ def test_i107_i_cinque_piu_bassi_e_il_sottostante_senza_i_dati_fuori():
     dati = banco.Dati(cal, barre, rett, extra)
     D = date(2019, 5, 31)                                    # manca la riga di EZJ del 30 maggio (finta): EWJ fuori, gli altri dentro
     v = l5b.segnali_dei_flussi(dati.vista(D), D, p, "TEST")
-    assert "EWJ" not in v and len(v) == 22
+    assert "EWJ" not in v and len(v) == 33                  # 34 sottostanti (scheda, sezione 7: 8 e 10 dicembre 2026)
     scelti = l5b.flussi_di_tutte_le_classi(dati.vista(D), D, list(p["fondi"]), p)
-    assert scelti == sorted(sorted(v, key=lambda s: (v[s], s))[:5]) and len(scelti) == 5
-    # con meno di 5 sottostanti con il segnale: None (il mese in contanti)
+    assert scelti == sorted(sorted(v, key=lambda s: (v[s], s))[:l5b.K_I107]) and len(scelti) == l5b.K_I107 == 6
+    # con meno di k sottostanti con il segnale: None (il mese in contanti)
     pochi = {**p, "coppie": p["coppie"][:4]}
     assert l5b.flussi_di_tutte_le_classi(dati.vista(D), D, list(p["fondi"]), pochi) is None
 
@@ -386,7 +479,7 @@ def test_la_prova_finta_del_banco_gira_fino_in_fondo(codice):
     fondi = set(banco.SEGNALI[codice].parametri["fondi"])
     assert set(r.esecuzioni["simbolo"]) <= fondi and c["g"]["costi"].index.max() == banco.FINO, codice
     quanti = {len(v) for v in c["piano"]["scelti"].values()}
-    assert quanti == {{"I93": 7, "I106": 2, "I107": 5}[codice]}, codice
+    assert quanti == {{"I93": 7, "I106": 2, "I107": 6}[codice]}, codice
     testo = "\n".join(out["testo"])
     assert "lotto 5b" in testo and "Contati nel calcolo" in testo and "2025-" not in testo.split("## I dati")[1], codice
     if codice == "I107":

@@ -13,7 +13,9 @@ I dati: i dividendi in contanti di Alpaca con i campi `special`, `foreign` e `su
 con la cache fuori dal repository) e i titoli delle notizie dell'archivio di Alpaca (`stock/dati/notizie.py`, prova 28b; mai nel
 repository). Per la I127 il caricatore della scheda unisce le due cose in una tabella degli annunci con **l'ora della prima notizia
 nell'indice**, il momento in cui l'evento è pubblico per la scheda: la vista del banco la taglia come tutti i dati in più. Per la I149 i
-dividendi regolari hanno nell'indice la data di stacco (la scheda assume la data nota dal giorno di borsa prima) e le notizie la loro ora.
+dividendi regolari hanno nell'indice la data di stacco (la scheda assume la data nota dal giorno di borsa prima) e le notizie la loro ora;
+la funzione guarda le notizie solo fino alle 15:50 del giorno d'ingresso (precisazione della scheda dell'8 dicembre 2026), e accanto ai
+risultati c'è il controllo dei dividendi nelle barre (`controllo_dei_dividendi`).
 Gli stacchi e le notizie dal 1° gennaio 2025 si tolgono appena letti. Con `--finta` tutto è finto e non chiede niente alla rete. I punti che la scheda lascia aperti, chiusi
 con la lettura più prudente prima di qualsiasi calcolo: `AMBIGUITA`; quello che il calcolo conta (`CONTATI`, gli speciali per anno prima
 di guardare i prezzi compresi) si scrive nei risultati, accanto alle ambiguità.
@@ -51,7 +53,11 @@ GIORNI_PRIMA = 2                             # I149: una prima notizia meno di 2
 SENZA_PRECEDENTE = 92                        # I149: senza uno stacco regolare prima, la finestra delle notizie è di 92 giorni
 DIVIDENDO_SOLO = re.compile(r"\bdividends?\b", re.IGNORECASE)   # I149: «dividend(s)» come parola (la scheda: «dividend»)
 CHIAVI_I149 = ("campi_vuoti_reg", "esteri_o_sottotipo_reg", "doppi", "fuori_periodo", "stacco_fuori_calendario", "notizia_tardi",
-               "notizia_tardi_dopo_asta", "senza_notizia_reg", "stacchi")
+               "notizia_tardi_pomeriggio", "senza_notizia_reg", "notizia_dopo_asta", "stacchi")
+SOGLIA_DIVIDENDI = 0.01                      # I149, controllo dei dati: oltre l'1% degli eventi entrati, una riga accanto all'esito
+# I149: (simbolo, data di stacco) → l'importo del dividendo regolare di `dividendi_campi` (per i doppi il primo), per il controllo dei
+# dividendi nelle barre (revisione del banco dell'8 dicembre 2026); riparte da zero con il caricatore.
+IMPORTI_I149: dict[tuple[str, date], float] = {}
 
 # Quello che il calcolo conta (idea → chiave → l'insieme dei casi, così rifare il conto non li conta due volte): va nei risultati con le
 # ambiguità (`ambiguita_di`). I casi sono (simbolo, data di stacco), o (simbolo, giorno 0) per gli eventi e i salti della funzione.
@@ -74,9 +80,14 @@ NOMI_CONTATI = {
     "fuori_periodo": "stacchi regolari prima del 4 gennaio 2016 o dopo il 31 dicembre 2024 (servono solo alla finestra delle notizie)",
     "stacco_fuori_calendario": "stacchi in un giorno che non è di borsa nel calendario del banco (o senza due giorni di borsa prima), "
                                "saltati",
-    "notizia_tardi": "stacchi con la prima notizia sul dividendo meno di 2 giorni di borsa prima dello stacco, tolti (la scheda, punto 7)",
-    "notizia_tardi_dopo_asta": "di questi, con la prima notizia dopo le 15:50 del giorno prima dello stacco (dopo l'asta d'ingresso)",
-    "senza_notizia_reg": "stacchi senza nessuna notizia sul dividendo nella finestra, tenuti (la data si assume nota: la scheda)",
+    "notizia_tardi": "stacchi con la prima notizia sul dividendo, fra quelle uscite prima delle 15:50 del giorno d'ingresso, meno di 2 "
+                     "giorni di borsa prima dello stacco, tolti (la scheda, punto 7)",
+    "notizia_tardi_pomeriggio": "di questi, con la notizia il giorno d'ingresso fra le 12:50 e le 15:50 (dopo l'asta se quel giorno è una "
+                                "mezza seduta: il limite scritto in BANCO.md; il numero è un massimo)",
+    "senza_notizia_reg": "stacchi senza nessuna notizia sul dividendo nella finestra fino alle 15:50 del giorno d'ingresso, tenuti (la data "
+                         "si assume nota: la scheda)",
+    "notizia_dopo_asta": "di questi, con la prima notizia della finestra uscita dalle 15:50 del giorno d'ingresso in poi (dopo l'ordine "
+                         "all'asta: non si guarda, sarebbe uno sguardo nel futuro; precisazione dell'8 dicembre 2026)",
 }
 
 
@@ -167,16 +178,21 @@ AMBIGUITA: list[tuple[str, str]] = [
      "del necessario, mai prima."),
     ("I149", "* **La notizia sul dividendo** (I149, punto 7 della scheda, prima del calcolo e senza i prezzi): fra le notizie dell'archivio "
      "di Alpaca (solo il **titolo**) quelle con il simbolo fra i loro simboli e la parola **«dividend»** (o «dividends», parola intera, "
-     "senza badare a maiuscole e minuscole; «distribution» non conta: la scheda dice «dividend»). **La finestra**: le date di New York dal "
-     "giorno dopo lo stacco regolare prima dello stesso simbolo (fra quelli della scheda, anche prima del 2016 o tolti per altro) fino al "
-     "giorno prima di D; senza uno stacco prima, i 92 giorni di calendario prima di D (un trimestre). **Si toglie e si conta** lo stacco con "
-     "la prima notizia della finestra **dopo il giorno di borsa due prima di D** (cioè meno di 2 giorni di borsa prima dello stacco: il "
-     "giorno di borsa prima, o i giorni senza borsa fra i due). **Senza nessuna notizia** nella finestra lo stacco resta (la scheda toglie "
-     "solo le notizie tardive; la data si assume nota) e si conta. Una notizia tardiva può arrivare dopo le 15:50 del giorno prima di D, "
-     "dopo l'asta d'ingresso: la regola della scheda la usa lo stesso per togliere (la lettura prudente, che toglie e non aggiunge, non "
-     "guarda i prezzi), e quei casi si contano a parte. Le notizie prima del 1° gennaio 2016 non ci sono (l'archivio comincia lì): per gli "
-     "stacchi dei primi mesi del 2016 una notizia tardiva può nascondere una dichiarazione più vecchia fuori dall'archivio (si toglie lo "
-     "stesso: la lettura prudente)."),
+     "senza badare a maiuscole e minuscole; «distribution» non conta: la scheda dice «dividend»). **La finestra**: dalla data di New York "
+     "del giorno dopo lo stacco regolare prima dello stesso simbolo (fra quelli della scheda, anche prima del 2016 o tolti per altro; una "
+     "notizia del giorno di quello stacco non conta), o dai 92 giorni di calendario prima di D (un trimestre) senza uno stacco prima, **fino "
+     "alle 15:50 di New York del giorno d'ingresso** (il giorno di borsa prima di D, escluse le 15:50: l'ultimo momento per l'ordine "
+     "all'asta di chiusura; precisazione della scheda dell'8 dicembre 2026). **Si toglie e si conta** lo stacco con la prima notizia della "
+     "finestra **dopo il giorno di borsa due prima di D** (cioè meno di 2 giorni di borsa prima dello stacco: il giorno d'ingresso prima "
+     "delle 15:50, o i giorni senza borsa fra i due). **Una notizia uscita dalle 15:50 del giorno d'ingresso in poi non toglie niente**: "
+     "l'ordine all'asta è già dato, e usarla sarebbe uno sguardo nel futuro (prima di questa precisazione la finestra arrivava al giorno "
+     "prima di D e toglieva anche questi casi). **Senza nessuna notizia** nella finestra fino alle 15:50 lo stacco resta (la scheda toglie "
+     "solo le notizie tardive; la data si assume nota) e si conta, con a parte quelli che hanno una notizia dopo le 15:50. **Il limite "
+     "delle mezze sedute** (`BANCO.md`): le 15:50 non ne tengono conto; una notizia fra le 12:50 e le 15:50 di un giorno d'ingresso che è "
+     "una mezza seduta (ordini all'asta fino alle 12:50) toglierebbe un evento con un fatto uscito dopo l'asta: si contano le notizie che "
+     "tolgono un evento in quella fascia, in tutti i giorni (un massimo). Le notizie prima del 1° gennaio 2016 non ci sono (l'archivio "
+     "comincia lì): per gli stacchi dei primi mesi del 2016 una notizia tardiva può nascondere una dichiarazione più vecchia fuori "
+     "dall'archivio (si toglie lo stesso: la lettura prudente)."),
     ("I149", "* **L'S&P 500, i pesi e il massimo** (I149): l'S&P 500 del giorno della pubblicazione assunta (il giorno di borsa prima di D, "
      "`universo` «sp500» del banco: la composizione dell'ultimo fine mese uguale o prima). Pesi uguali, il 2% del conto per stacco (la "
      "scheda). Tutti gli stacchi di un giorno hanno la stessa pubblicazione: oltre i 40 eventi aperti il banco prende i primi in **ordine "
@@ -184,6 +200,13 @@ AMBIGUITA: list[tuple[str, str]] = [
     ("I149", "* **I costi** (I149): quelli del banco per ogni ordine all'asta (`p011.costi_per`, metà scarto e slittamento come un ordine a "
      "mercato, come la prova 73; `BANCO.md`), non i «4-5 punti base per giro» della stima dello scettico (che resta una previsione, sezione "
      "6 della scheda). La misura dell'esercizio anticipato delle opzioni non si usa (la scheda: dati a pagamento)."),
+    ("I149", "* **Il controllo dei dividendi** (I149, controllo dei dati della revisione del banco dell'8 dicembre 2026, non cambia nessuna "
+     "regola): gli eventi vengono da `dividendi_campi`, il dividendo nel conto dalle barre di Alpaca (`p003.prepara_titolo`, archivio "
+     "`azioni_allora`): due caricatori e due archivi. Nei risultati, accanto, si contano gli eventi entrati con il dividendo zero nella "
+     "barra del giorno dello stacco (o senza la barra) e quelli con un importo diverso di oltre l'1% da quello di `dividendi_campi` (per i "
+     "doppi, il primo importo; un dividendo speciale dello stesso giorno entra nella barra e conta come diverso); se insieme sono più "
+     "dell'1% degli eventi entrati, una riga accanto all'esito lo dice al revisore (un dividendo mancante costa 50-100 punti base, il "
+     "guadagno atteso è di 1-5)."),
 ]
 
 REGISTRATE = ("I127", "I149")
@@ -399,9 +422,11 @@ def notizie_per_simbolo(notizie: pd.DataFrame) -> dict[str, list[tuple[date, dat
 
 def stacchi_regolari(vista: Vista, p: Mapping[str, Any]) -> list[Evento]:
     """Scheda I149: per ogni stacco regolare D dal 4 gennaio 2016 al 31 dicembre 2024 (un giorno di borsa), se la prima notizia con
-    «dividend» e il simbolo nella finestra (dal giorno dopo lo stacco regolare prima dello stesso simbolo, o dai 92 giorni prima, al giorno
-    prima di D) non arriva dopo il giorno di borsa due prima di D, l'evento con la pubblicazione all'inizio del giorno di borsa prima di D:
-    il banco (forma C all'asta di chiusura, N = 1) compra all'asta di chiusura di quel giorno e vende a quella di D."""
+    «dividend» e il simbolo nella finestra (dal giorno dopo lo stacco regolare prima dello stesso simbolo, o dai 92 giorni prima, **fino alle
+    15:50 di New York del giorno d'ingresso**, il giorno di borsa prima di D: precisazione della scheda dell'8 dicembre 2026) non arriva
+    dopo il giorno di borsa due prima di D, l'evento con la pubblicazione all'inizio del giorno di borsa prima di D: il banco (forma C
+    all'asta di chiusura, N = 1) compra all'asta di chiusura di quel giorno e vende a quella di D. Una notizia dalle 15:50 del giorno
+    d'ingresso in poi non toglie niente (sarebbe uno sguardo nel futuro): lo stacco resta come senza notizia, contato a parte."""
     reg, nt = vista.extra("dividendi_regolari"), vista.extra("notizie_dividendi")
     cal = vista.giorni
     pos = {d: i for i, d in enumerate(cal)}
@@ -418,18 +443,21 @@ def stacchi_regolari(vista: Vista, p: Mapping[str, Any]) -> list[Evento]:
             _segna("I149", "stacco_fuori_calendario", [(s, g)])
             continue
         d1, d2 = cal[i - 1], cal[i - GIORNI_PRIMA]
+        limite = datetime.combine(d1, banco.ULTIMA_ORA_ASTA)          # le notizie si guardano fino a qui (escluso)
         inizio = prima + timedelta(days=1) if prima is not None else g - timedelta(days=SENZA_PRECEDENTE)
         v = notizie.get(s, [])
         k = bisect.bisect_left(v, (inizio,))
-        if k < len(v) and v[k][0] < g:
+        if k < len(v) and v[k][1] < limite:
             giorno, ora = v[k]
             if giorno > d2:
                 _segna("I149", "notizia_tardi", [(s, g)])
-                if ora >= datetime.combine(d1, banco.ULTIMA_ORA_ASTA):
-                    _segna("I149", "notizia_tardi_dopo_asta", [(s, g)])
+                if giorno == d1 and ora.time() >= banco.ULTIMA_ORA_ASTA_MEZZA_SEDUTA:
+                    _segna("I149", "notizia_tardi_pomeriggio", [(s, g)])
                 continue
         else:
             _segna("I149", "senza_notizia_reg", [(s, g)])
+            if k < len(v) and v[k][0] < g:                           # c'è, ma dopo l'ordine all'asta: non si guarda
+                _segna("I149", "notizia_dopo_asta", [(s, g)])
         _segna("I149", "stacchi", [(s, g)])
         out.append(Evento(s, datetime.combine(d1, time(0, 0))))
     return out
@@ -440,6 +468,7 @@ def carica_regolari(finta: bool = False, simboli: Sequence[str] = ()) -> dict[st
     (la data di stacco nell'indice) e le notizie con «dividend» nel titolo (l'ora nell'indice). I conteggi dell'idea ripartono da zero."""
     CONTATI.pop("I149", None)
     INFO.pop("I149", None)
+    IMPORTI_I149.clear()
     for k in CHIAVI_I149:                                # ogni conteggio nei risultati, anche quando è zero
         _segna("I149", k, [])
     voluti = sorted(set(simboli) - {SPY})
@@ -452,11 +481,68 @@ def carica_regolari(finta: bool = False, simboli: Sequence[str] = ()) -> dict[st
     reg, conti = dividendi_regolari(div)
     for k, v in conti.items():
         _segna("I149", k, v)
+    IMPORTI_I149.update({(s, g): float(x) for s, g, x in zip(reg["simbolo"], reg.index, reg["importo"])})
     nt = nt[[bool(DIVIDENDO_SOLO.search(str(x))) for x in nt["titolo"]]]
     INFO["I149"] = [f"dividendi in contanti {len(div)} di {div['simbolo'].nunique() if len(div) else 0} simboli (chiesti {len(voluti)})",
                     f"regolari (uno per simbolo e data di stacco) {len(reg)}",
                     f"notizie con «dividend» nel titolo {len(nt)}" + (" (finte)" if finta else "")]
     return {"dividendi_regolari": reg, "notizie_dividendi": nt}
+
+
+def controllo_dei_dividendi(c: dict) -> dict:
+    """I149, controllo dei dati (revisione del banco dell'8 dicembre 2026; non cambia nessuna regola né l'esito): fra gli eventi entrati,
+    quelli con il dividendo zero (o senza la barra) nella barra di Alpaca del giorno dello stacco (l'uscita, con N = 1) e quelli con un
+    importo diverso di oltre l'1% da quello di `dividendi_campi` (`IMPORTI_I149`). Una volta per calcolo (in `c`)."""
+    if "controllo_dividendi" in c:
+        return c["controllo_dividendi"]
+    barre = c.get("barre") or {}
+    per_giorno: dict[str, dict[date, float]] = {}
+    zero, diversi, senza_importo, n = set(), set(), set(), 0
+    for ev in ((c.get("registri") or {}).get("costi") or {}).get("eseguiti", []):
+        s, D = ev["simbolo"], ev["uscita"]
+        if D is None:
+            continue
+        n += 1
+        if s not in per_giorno:
+            b = barre.get(s)
+            per_giorno[s] = ({} if b is None or not len(b) else
+                             dict(zip(banco.controlli.date_ny(b.index), b["dividendo"].to_numpy(float))))
+        x = per_giorno[s].get(D, float("nan"))
+        if not (np.isfinite(x) and x > 0):
+            zero.add((s, D))
+            continue
+        atteso = IMPORTI_I149.get((s, D))
+        if atteso is None or not atteso > 0:
+            senza_importo.add((s, D))
+        elif abs(x / atteso - 1) > SOGLIA_DIVIDENDI:
+            diversi.add((s, D))
+    quota = (len(zero) + len(diversi)) / n if n else 0.0
+    c["controllo_dividendi"] = {"eventi": n, "zero": len(zero), "diversi": len(diversi), "senza_importo": len(senza_importo),
+                                "quota": quota, "oltre": quota > SOGLIA_DIVIDENDI}
+    return c["controllo_dividendi"]
+
+
+def righe_accanto(codice: str, c: dict, e: dict) -> list[str]:
+    """Le letture accanto (non cambiano l'esito). I149: il controllo dei dividendi nelle barre."""
+    if codice != "I149" or c.get("g") is None:
+        return []
+    k = controllo_dei_dividendi(c)
+    return [f"* **Il dividendo nelle barre** (I149, controllo dei dati, non cambia l'esito): fra i {k['eventi']} eventi entrati, "
+            f"{k['zero']} con il dividendo zero (o senza la barra) nella barra di Alpaca del giorno dello stacco e {k['diversi']} con un "
+            f"importo diverso di oltre l'1% da quello di `dividendi_campi`; insieme il {k['quota']:.1%} (soglia per il revisore 1%)"
+            + (f"; {k['senza_importo']} senza l'importo di `dividendi_campi`" if k["senza_importo"] else "") + "."]
+
+
+def righe_esito(codice: str, c: dict, e: dict) -> list[str]:
+    """Accanto all'esito (non lo cambia). I149: se il controllo dei dividendi supera l'1% degli eventi entrati, la riga per il revisore."""
+    if codice != "I149" or c.get("g") is None:
+        return []
+    k = controllo_dei_dividendi(c)
+    if not k["oltre"]:
+        return []
+    return [f"* **Il controllo dei dividendi supera l'1%** (da leggere, non cambia l'esito): il {k['quota']:.1%} degli eventi entrati "
+            f"({k['zero']} senza il dividendo nella barra del giorno dello stacco, {k['diversi']} con un importo diverso di oltre l'1%). "
+            "**Da guardare dal revisore prima di ogni sì**: un dividendo mancante costa 50-100 punti base, il guadagno atteso è di 1-5."]
 
 
 # --- la registrazione -----------------------------------------------------------------------------------------------------------------

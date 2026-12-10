@@ -7,9 +7,9 @@
 
 **Registrate** (forma D, rotazione fra fondi): I93 (la pressione degli speculatori nei future, dai rapporti della CFTC: i 7 fondi con la
 media di 52 settimane più alta, standardizzata dentro la sua classe), I106 (i flussi dei fondi a leva di ProShares, indice per indice:
-i 2 indici su cui gli scommettitori sono più pessimisti), I107 (gli stessi flussi su 23 sottostanti di tutte le classi: i 5 più
-pessimisti; con il primo allargamento della forma D, `k` «variabile», per la regola della scheda «un sottostante entra solo nei mesi in
-cui tutti e due i suoi fondi hanno i dati»).
+i 2 indici su cui gli scommettitori sono più pessimisti), I107 (gli stessi flussi su 32 sottostanti di tutte le classi, i 23 dell'elenco
+della scheda e i 9 della sua precisazione dell'8 dicembre 2026: i 5 più pessimisti; con il primo allargamento della forma D, `k`
+«variabile», per la regola della scheda «un sottostante entra solo nei mesi in cui tutti e due i suoi fondi hanno i dati»).
 
 **Non registrate** (`NON_REGISTRATE`, con l'allargamento del banco che serve): I98 (la forma D con il passo settimanale), I130 (la forma
 D con i fondi senza il segnale fuori dalla scelta e un fondo fermato che vale zero), I137 (un fondo venduto allo scoperto per un'ora e
@@ -67,8 +67,14 @@ COPPIE_I107 = (*COPPIE_I106, ("MDY", "MVV", "MZZ"), ("IJR", "SAA", "SDD"),
                ("XLF", "UYG", "SKF"), ("XLE", "DIG", "DUG"), ("XLK", "ROM", "REW"), ("XLB", "UYM", "SMN"), ("XLU", "UPW", "SDP"),
                ("XLV", "RXL", "RXD"), ("IYR", "URE", "SRS"),
                ("TLT", "UBT", "TBT"), ("GLD", "UGL", "GLL"), ("SLV", "AGQ", "ZSL"), ("USO", "UCO", "SCO"),
-               ("FXE", "ULE", "EUO"), ("FXY", "YCL", "YCS"))
-K_I106, K_I107 = 2, 5
+               ("FXE", "ULE", "EUO"), ("FXY", "YCL", "YCS"),
+               # la precisazione della scheda dell'8 dicembre 2026 (vince la regola scritta): le nove coppie che l'elenco lasciava fuori,
+               # con le due metà quotate il 1° gennaio 2016 (controllato quel giorno sui file di ProShares)
+               ("IEF", "UST", "PST"), ("EWZ", "UBR", "BZQ"), ("VGK", "UPV", "EPV"), ("IBB", "BIB", "BIS"),
+               ("UNG", "BOIL", "KOLD"), ("XLI", "UXI", "SIJ"), ("XLP", "UGE", "SZK"), ("XLY", "UCC", "SCC"), ("SOXX", "USD", "SSG"),
+               # la decisione del 10 dicembre 2026 (scheda, sezione 7): le due coppie chiuse dopo il 2016 entrano fino alla chiusura
+               ("EWW", "UMX", "SMK"), ("EPP", "UXJ", "JPX"))
+K_I106, K_I107 = 2, 6                    # I107: k = 6 dal 10 dicembre 2026 (scheda, sezione 7: «vince la regola», un quinto)
 MINIMO_AR = 12                           # le coppie di mesi (netto del mese prima, netto del mese) che servono ai minimi quadrati
 
 NON_REGISTRATE: dict[str, str] = {
@@ -136,9 +142,13 @@ VERIFICHE: dict[str, str] = {
         "agosto 2017; il Nikkei (240741) manca in 60 settimane dal marzo 2020. I file annuali deacotAAAA.zip della CFTC rispondono 403 a "
         "un programma (una pagina di controllo): non si usano."),
     "proshares": (
-        "8 dicembre 2026: i file storici di ProShares dei 46 fondi delle schede I106 e I107 ci sono tutti, dal 2006-2010 al 31 dicembre "
-        "2024, con la stessa intestazione; valore netto e quote già rettificati per i frazionamenti (patrimonio = valore netto × quote in "
-        "ogni riga, nessun salto da frazionamento)."),
+        "8 dicembre 2026: i file storici di ProShares dei 46 fondi delle schede I106 e I107 (l'elenco di 23 sottostanti) ci sono tutti, "
+        "dal 2006-2010 al 31 dicembre 2024, con la stessa intestazione; valore netto e quote già rettificati per i frazionamenti "
+        "(patrimonio = valore netto × quote in ogni riga, nessun salto da frazionamento). Lo stesso giorno, per i 18 fondi delle nove "
+        "coppie della precisazione della scheda I107: la prima riga di ogni file è prima del 1° gennaio 2016 (dal 29 gennaio 2007 al 4 "
+        "ottobre 2011) e la più recente del 7 dicembre 2026, i nomi «ProShares Ultra …» e «ProShares UltraShort …» (lette solo le date e "
+        "i nomi delle righe più vecchie e la data della più recente; i file interi li legge il caricatore al calcolo, che si ferma su un "
+        "frazionamento non rettificato o su un nome che non è quello del lato)."),
     "ocse": (
         "8 dicembre 2026 (I130, non registrata): la banca dati delle revisioni dell'OCSE (sdmx.oecd.org, DF_STES_REVISIONS, LI_AA) ha "
         "le edizioni mensili dal 2015 al 2024 tranne luglio e agosto 2016, marzo 2020 e agosto 2024; i 31 paesi della scheda nel 2016, 30 "
@@ -205,8 +215,9 @@ AMBIGUITA: list[tuple[str, str]] = [
      "arrotondamento a due decimali di migliaia, grande nei primi anni dopo i raggruppamenti: QID il 13 luglio 2006 vale 0,02 nel file e "
      "0,0234 dal patrimonio; in tutte le righe dei 46 file la differenza sta nell'arrotondamento). **I frazionamenti**: il file è già "
      "rettificato all'indietro (patrimonio = valore netto × quote in ogni riga, nessun salto da frazionamento: controllato l'8 dicembre "
-     "2026 su tutti i 46 file), quindi le quote sono già «corrette per i frazionamenti» come vuole la scheda; le azioni societarie di "
-     "Alpaca non si usano (correggerebbero due volte). Un giorno con la firma di un frazionamento non rettificato ferma il programma."),
+     "2026 su tutti i 46 file dell'elenco di 23 sottostanti; i 18 fondi della precisazione della I107 li controlla il caricatore al "
+     "calcolo), quindi le quote sono già «corrette per i frazionamenti» come vuole la scheda; le azioni societarie di Alpaca non si usano "
+     "(correggerebbero due volte). Un giorno con la firma di un frazionamento non rettificato ferma il programma."),
     ("I106 I107", "* **Il penultimo giorno di borsa** (I106, I107): il giorno di borsa prima dell'ultimo del mese, nel calendario del banco "
      "(Alpaca) dal 2 novembre 2015 e, prima, nell'insieme dei giorni dei file di ProShares della scheda (i giorni in cui ProShares calcola "
      "il valore netto). Le quote di un fondo in un mese sono quelle della riga di quel giorno, esatta; senza quella riga (o con una quota "
@@ -226,9 +237,18 @@ AMBIGUITA: list[tuple[str, str]] = [
      "della forma D (`k` «variabile», `BANCO.md`, 8 dicembre 2026) solo per questa regola: il segnale dà sempre i **5 sottostanti con il "
      "valore più basso fra quelli che lo hanno** (a pari valore in ordine alfabetico), pesi uguali per il 98% del conto; con meno di 5 "
      "sottostanti con il segnale il mese sta in contanti (contato: la scheda vuole 5). Come nel resto della forma D, un fondo dei 23 senza "
-     "la chiusura del giorno mette il mese in contanti. Tutti i 46 fondi di ProShares hanno il file per tutto il periodo (8 dicembre "
+     "la chiusura del giorno mette il mese in contanti. Tutti i 64 fondi di ProShares hanno il file per tutto il periodo (8 dicembre "
      "2026): nessun sottostante esce per un fondo chiuso. I fondi di settore di ProShares seguono gli indici Dow Jones dei settori, quelli "
      "SPDR gli indici S&P (la scheda)."),
+    ("I107", "* **I 32 sottostanti** (I107, precisazione della scheda dell'8 dicembre 2026, prima del calcolo): vince la regola scritta "
+     "(«ogni coppia ProShares a 2 volte del 2016 con un fondo non a leva sullo stesso sottostante», con il metro «vicino» della scheda), "
+     "non l'elenco di 23: entrano anche IEF (UST, PST), EWZ (UBR, BZQ), VGK (UPV, EPV), IBB (BIB, BIS), UNG (BOIL, KOLD), XLI (UXI, SIJ), "
+     "XLP (UGE, SZK), XLY (UCC, SCC) e SOXX (USD, SSG), con le due metà quotate il 1° gennaio 2016 (controllato quel giorno sulla prima "
+     "riga dei file di ProShares). Decisione del 10 dicembre 2026 (scheda, sezione 7): **k = 6** e le due coppie chiuse dopo il 2016, "
+     "EWW (UMX, SMK) fino al 13 settembre 2017 ed EPP (UXJ, JPX) fino al 31 agosto 2016, entrano fino alla chiusura; UCD/CMD e "
+     "LTL/TLL restano fuori. **Il lato di ogni fondo** si controlla sul file: il nome deve cominciare con «ProShares Ultra » per il fondo al rialzo e "
+     "con «ProShares UltraShort » per quello al ribasso, se no il programma si ferma (`proshares_storico.storico`, revisione del lotto "
+     "5b)."),
 ]
 
 
@@ -541,11 +561,22 @@ def _quote_finte(fondi: Sequence[str], seme: int = 106) -> pd.DataFrame:
     return out
 
 
-def _quote_vere(fondi: Sequence[str], codice: str) -> pd.DataFrame:
+def lati_dei_fondi(coppie: Sequence[tuple[str, str, str]]) -> dict[str, str]:
+    """Il lato di ogni fondo a leva delle coppie («rialzo» il secondo, «ribasso» il terzo), per il controllo del nome nel file di ProShares;
+    un fondo in due lati diversi è un errore dell'elenco e ferma il programma."""
+    out: dict[str, str] = {}
+    for _, su, giu in coppie:
+        for fondo, lato in ((su, proshares_storico.RIALZO), (giu, proshares_storico.RIBASSO)):
+            if out.setdefault(fondo, lato) != lato:
+                raise SystemExit(f"banco fermato: il fondo {fondo} è nelle coppie una volta al rialzo e una al ribasso")
+    return out
+
+
+def _quote_vere(fondi: Sequence[str], codice: str, lati: Mapping[str, str]) -> pd.DataFrame:
     out = {}
     for s in fondi:
         try:
-            tab, incoerenti = proshares_storico.storico(s)
+            tab, incoerenti = proshares_storico.storico(s, lato=lati[s])
         except SystemExit:
             raise
         except Exception as e:                          # noqa: BLE001
@@ -560,8 +591,9 @@ def _quote_vere(fondi: Sequence[str], codice: str) -> pd.DataFrame:
 def quote_dei_fondi_a_leva(coppie: Sequence[tuple[str, str, str]], codice: str, finta: bool = False) -> dict[str, Any]:
     """I106 e I107: le quote in circolazione (in migliaia) dei fondi a leva delle coppie per giorno (giorni × fondi; vuoto dove un fondo
     non ha la riga), con la data del giorno nell'indice."""
-    fondi = sorted({f for _, su, giu in coppie for f in (su, giu)})
-    tab = _quote_finte(fondi) if finta else _quote_vere(fondi, codice)
+    lati = lati_dei_fondi(coppie)
+    fondi = sorted(lati)
+    tab = _quote_finte(fondi) if finta else _quote_vere(fondi, codice, lati)
     tab.index = pd.Index(list(tab.index), dtype=object)
     return {"quote_leva": fino_al_2024(tab.sort_index())}
 

@@ -115,6 +115,9 @@ def test_le_due_idee_dell_8_dicembre_con_le_forme_nuove():
     # le ambiguità: la forma di ogni idea, e quelle del lotto non valgono per le altre
     assert any("tutti i 10" in t and "t − 2" in t for t in l5.ambiguita_di("I126"))
     assert any("ANGL comprato e HYG venduto" in t for t in l5.ambiguita_di("I97"))
+    # i riporti da gennaio 2016 (revisione del banco dell'8 dicembre 2026: il testo diceva «da gennaio a novembre 2024»)
+    assert any("da gennaio 2016 a novembre 2024 (107 riporti)" in t for t in l5.ambiguita_di("I97"))
+    assert not any("da gennaio a novembre 2024" in t for t in l5.ambiguita_di("I97"))
     assert not any("I dati** (lotto 5)" in t for t in l5.ambiguita_di("I97"))
 
 

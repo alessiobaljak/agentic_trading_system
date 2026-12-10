@@ -120,10 +120,10 @@ QUOTA_INVESTITA = 0.98                   # B e D: il 98% del conto (`verso_pesi`
 QUOTA_EVENTO, MASSIMO_EVENTI = 0.02, 40  # C: il 2% del conto per evento, al massimo 40 eventi aperti insieme
 MINIMO_A, MASSIMO_A = 100, 50           # A: con meno di 100 titoli con il segnale il periodo in contanti; al massimo 50 per lato
 SCELTE_A = ("20%", "gruppi")             # A: il 20% di un ordinamento (BANCO.md), o i due gruppi dati dalla scheda (come la I128)
-T_FUORI = 3.0                            # lo Sharpe corretto come le crypto: fuori dalla varianza i gruppi con il t sotto −3 e sopra +3
-RITARDI_SETTIMANE = 20                   # lo Sharpe corretto come le crypto: le 4 settimane delle crypto in giorni di borsa (accanto)
+from stock.simulatore.conto_crypto import RITARDI_SETTIMANE, T_FUORI  # noqa: E402  (lo Sharpe corretto come le crypto: decide)
 TIPI = {"raw": "1Day_allora", "az": "azioni_allora", "asof": "-"}
 ESITO_SCARTI = QUI.parent / "dati" / "ESITO_CONTROLLI_UNIVERSO.md"
+ESITO_SCARTI_FONDI = QUI.parent / "dati" / "ESITO_CONTROLLI.md"  # SPY e QQQ (precisazione dell'8 dicembre 2026, BANCO.md)
 CARTELLA = QUI / "banco"                 # schede e risultati
 PREFISSO = "BANCO_"                      # le serie: serie/BANCO_Ixxx.csv e serie/BANCO_Ixxx_miscela.csv
 CODICE_VERO = re.compile(r"I\d{1,4}")
@@ -137,6 +137,10 @@ VARIABILE = "variabile"                  # B: la quota del conto nel fondo la d�
 COSTI_D_ASTA = ("mezzo_scarto", "slittamento")   # B con il passo «notte»: quello che la scheda può fissare per un ordine d'asta
 ASTA = "asta di chiusura"                # C: l'ingresso e l'uscita all'asta di chiusura (BANCO.md, allargamento dell'8 dicembre 2026)
 ULTIMA_ORA_ASTA = time(15, 50)           # C all'asta: l'ultimo momento per un ordine all'asta di chiusura della NYSE
+# Il limite delle mezze sedute (BANCO.md, 8 dicembre 2026): quando la borsa chiude alle 13 gli ordini all'asta vanno dati entro le 12:50.
+# Le 15:50 qui sopra non ne tengono conto (il calendario del banco ha solo i giorni): un'idea della forma C all'asta con eventi pubblicati
+# durante la seduta prende prima le ore di chiusura dal calendario di Alpaca. Le 12:50 servono solo a contare i casi nella fascia (I149).
+ULTIMA_ORA_ASTA_MEZZA_SEDUTA = time(12, 50)
 QUOTA_COPPIA = 0.5                       # D, la coppia fissa: il 50% del conto per parte (come la prova 63)
 CONTATORI_COPPIA = ("riporti a metà", "senza la chiusura del giorno")
 PREDEFINITI = {"A": {"passo": "mese", "scelta": "20%"}, "B": {"passo": "giorno"},
@@ -157,6 +161,25 @@ TESTO_B = (SEGNALE_B + " Acceso e senza lo SPY: comprate le azioni intere del 98
            "(`verso_pesi`); acceso e già dentro: niente (le azioni si tengono e il peso si muove con il prezzo, senza ribilanciare); spento: "
            "venduto tutto. Ordini solo ai cambi, all'apertura del giorno di borsa dopo. Il 2% e i giorni fuori rendono il tasso dei buoni. Da "
            "leggere: lo SPY oltre i contanti nei giorni dentro e fuori (dentro: più di metà del conto nello SPY alla chiusura prima).")
+# Il testo comune dell'esecuzione; con gli allargamenti che non eseguono all'apertura (la forma C all'asta, la coppia fissa, il passo
+# «notte») il rimando al loro allargamento (`testo_esecuzione`, revisione del banco dell'8 dicembre 2026).
+TESTO_ESECUZIONE = (
+    "* **L'esecuzione**: il simulatore delle prove 31-73 (`simula_conto`): la decisione alla chiusura del giorno della decisione, gli "
+    "ordini a mercato all'apertura del giorno di borsa dopo, azioni intere, prima le vendite poi gli acquisti; il limite di un conto con "
+    "margine, 2 volte il valore (un ordine oltre si rifiuta e si conta); un ordine per un titolo senza la barra del giorno non si esegue e "
+    "si conta (un'uscita si riprova alla prima barra); **i titoli che spariscono** (5 giorni di borsa di fila senza barra) si chiudono "
+    "all'ultima chiusura, senza costi, e si contano (`liquida_dopo` 5, come la prova 70).")
+RIMANDI_ESECUZIONE = {
+    "asta": (" **Per questa idea** (forma C all'asta di chiusura) gli ordini non vanno all'apertura: l'ordine deciso alla chiusura del "
+             "giorno di borsa prima si esegue all'asta di chiusura del giorno dopo, con le barre «all'asta» (l'apertura uguale alla "
+             "chiusura); il resto di questo punto vale, e il dettaglio è nell'allargamento «L'asta di chiusura» qui sotto."),
+    "coppia": (" **Per questa idea** (la coppia fissa di fondi) solo l'ingresso va all'apertura (del primo giorno di borsa del 2016); i "
+               "riporti a metà vanno all'asta di chiusura, con le barre «all'asta» (l'apertura uguale alla chiusura); il resto di questo "
+               "punto vale, e il dettaglio è nell'allargamento «La coppia fissa di fondi» qui sotto."),
+    "notte": (" **Per questa idea** (il passo «notte») il simulatore non è `simula_conto`: gli acquisti all'asta di chiusura e le vendite "
+              "all'asta di apertura del giorno di borsa dopo con `simula_notte`; vale l'allargamento «Il passo notte» qui sotto, non "
+              "questo punto."),
+}
 # I testi della forma C e della forma D che i loro allargamenti (8 dicembre 2026) cambiano: le forme senza allargamenti li tengono uguali.
 TESTO_C_INGRESSO = ("* **Il giorno dell'ingresso** (forma C): con la data e l'ora di New York della pubblicazione (o con il fuso), lo "
                     "stesso giorno se è un giorno di borsa e l'ora è prima delle 9:30, altrimenti il primo giorno di borsa dopo la data; "
@@ -195,15 +218,12 @@ AMBIGUITA: list[tuple[str, str]] = [   # (le forme a cui vale, il testo): nei ri
      "giorno** è la composizione dell'ultimo fine mese del file `dati/P028_membri.csv.gz` (fja05680/sp500 con i cambi di simbolo) uguale o "
      "prima del giorno (`p030.membri_al`)."),
     ("ABCDE", "* **I costi** sono quelli della prova 70 (`p011.costi_per`) per ogni titolo e fondo, **anche per lo SPY**: per i simboli con lo "
-     "scarto misurato in `dati/ESITO_CONTROLLI_UNIVERSO.md` metà della mediana più 0,5 punti base di slittamento, per gli altri (anche lo "
-     "SPY, che lì non c'è: la lettura più cara, come la prova 73; lo scarto dello SPY di `ESITO_CONTROLLI.md` non si usa) 5 punti base più "
+     "scarto misurato metà della mediana più 0,5 punti base di slittamento: i titoli da `dati/ESITO_CONTROLLI_UNIVERSO.md`, lo SPY e il "
+     "QQQ da `dati/ESITO_CONTROLLI.md` (0,37 e 0,56 punti base di mediana: precisazione dell'8 dicembre 2026, prima i due fondi pagavano la "
+     "lettura più cara); per gli altri, anche i fondi senza misura, 5 punti base più "
      "2; Interactive Brokers «fisso»; il prestito dei venduti allo scoperto 0,5% l'anno, ogni notte (diviso 252), sul valore venduto alla "
      "chiusura, anche per lo SPY venduto; i costi doppi raddoppiano tutto (`Costi.raddoppiati`: il prestito all'1%); senza costi, niente."),
-    ("ABCDE", "* **L'esecuzione**: il simulatore delle prove 31-73 (`simula_conto`): la decisione alla chiusura del giorno della decisione, "
-     "gli ordini a mercato all'apertura del giorno di borsa dopo, azioni intere, prima le vendite poi gli acquisti; il limite di un conto "
-     "con margine, 2 volte il valore (un ordine oltre si rifiuta e si conta); un ordine per un titolo senza la barra del giorno non si "
-     "esegue e si conta (un'uscita si riprova alla prima barra); **i titoli che spariscono** (5 giorni di borsa di fila senza barra) si "
-     "chiudono all'ultima chiusura, senza costi, e si contano (`liquida_dopo` 5, come la prova 70)."),
+    ("ABCDE", TESTO_ESECUZIONE),
     ("ABCDE", "* **La chiusura del 31 dicembre 2024**: le posizioni ancora aperte alla chiusura dell'ultimo giorno si chiudono a quella "
      "chiusura pagando i costi d'uscita di un ordine a mercato (metà scarto e slittamento sul valore, più la commissione; doppi con i costi "
      "doppi, niente senza costi), tolti dal valore del conto di quella sera, cioè dall'ultimo rendimento (`p070.chiudi_alla_fine`)."),
@@ -219,14 +239,15 @@ AMBIGUITA: list[tuple[str, str]] = [   # (le forme a cui vale, il testo): nei ri
      "sono i rendimenti con i costi e con i contanti al tasso, come le prove prima: nel conto 2 prove. I trimestri sono quelli delle "
      "finestre di `METODO.md` che cominciano dal primo giorno della serie in poi; la soglia dello Sharpe corretto 0,80, con i gruppi che "
      "perdono di sicuro fuori dalla varianza (accanto il valore con tutti i gruppi)."),
-    ("ABCDE", "* **Lo Sharpe corretto contato come le crypto** (da leggere, non decide): gli stessi gruppi dell'esame (le serie del conto "
+    ("ABCDE", "* **Lo Sharpe corretto contato come le crypto** (**decide la condizione (2) dall'8 dicembre 2026**, decisione del proprietario, "
+     "`METODO.md` sezione 1; il conto di prima accanto, da leggere): gli stessi gruppi dell'esame (le serie del conto "
      "oltre i contanti, correlazione 0,5); fuori dalla varianza i gruppi con il t dello Sharpe (Sharpe al giorno della serie media del "
      "gruppo × √giorni) sotto −3 **e sopra +3**, che restano nel numero dei gruppi (nelle azioni non c'è un elenco di serie bocciate dal "
      "revisore da togliere, come la 157 delle crypto); la probabilità sui **giorni efficaci** (i giorni × la varianza semplice / la "
      "varianza di lungo periodo di Newey e West, pesi di Bartlett, della serie dell'idea oltre i contanti) e il **t robusto** (Sharpe al "
-     "giorno × √giorni efficaci). I ritardi di Newey e West su una serie giornaliera non sono scritti: si riportano tutti e due i conti, "
-     "con i ritardi della regola delle azioni (4·(n/100)^(2/9), come `confronti.alfa_beta`) e con 20 giorni di borsa (le 4 settimane "
-     "delle crypto); accanto, la soglia 0,80 e il t da 3."),
+     "giorno × √giorni efficaci). **Decide la probabilità con 20 giorni di borsa di ritardo** (le 4 settimane delle crypto) contro la "
+     "soglia 0,80; accanto, da leggere, quella con i ritardi della regola delle azioni (4·(n/100)^(2/9), come `confronti.alfa_beta`) e il "
+     "t robusto con il t da 3 delle crypto (nelle azioni non è una condizione)."),
     ("A", "* **Il segnale e la scelta** (forma A): la funzione riceve i membri del giorno; contano solo i valori finiti dei membri con i "
      "prezzi e con la chiusura del giorno della decisione (gli altri si contano per motivo). Per parte n = i titoli con il segnale diviso "
      "5, per difetto (il 20%), al massimo 50; comprati gli n con il segnale migliore (verso +1: il più alto; −1: il più basso), venduti gli "
@@ -320,7 +341,11 @@ TESTO_C_INGRESSO_ASTA = (
     "chiusura del giorno di borsa prima dell'ingresso e il valore del conto di allora (noti prima dell'asta: nessun prezzo del giorno "
     "dell'asta entra nella taglia): è la decisione del simulatore alla chiusura prima. **L'uscita** all'asta di chiusura del giorno di "
     "borsa N giorni dopo l'ingresso (il giorno di borsa numero N dopo: con N = 1 il giorno di borsa dopo); se cade dopo il 31 dicembre 2024 "
-    "vale la chiusura di quel giorno. Le decisioni (la chiusura prima dell'ingresso) dal 2016.")
+    "vale la chiusura di quel giorno. Le decisioni (la chiusura prima dell'ingresso) dal 2016. **Il limite delle mezze sedute** (`BANCO.md`, "
+    "8 dicembre 2026): le 15:50 valgono ogni giorno, anche quando la borsa chiude alle 13 e gli ordini all'asta vanno dati entro le 12:50; "
+    "un evento pubblicato fra le 12:50 e le 15:50 di una mezza seduta entrerebbe a un'asta già finita. Un'idea con eventi pubblicati "
+    "durante la seduta prende prima le ore di chiusura dal calendario di Alpaca; l'ingresso della I149 (pubblicata alle 00:00 del giorno "
+    "di borsa prima) non ne è toccato.")
 TESTO_C_ASTA = (
     "* **L'asta di chiusura** (forma C, allargamento di `BANCO.md` dell'8 dicembre 2026, `ordini` «asta di chiusura»): il simulatore delle "
     "prove 31-73 con le barre «all'asta» della prova 73 (`all_asta`: apertura, massimo e minimo uguali alla chiusura), così l'ordine a "
@@ -1158,9 +1183,16 @@ def strategia_coppia(comprato: str, venduto: str, ingresso: date, vigilie: Mappi
     return decidi
 
 
+def scarti_del_banco() -> dict[str, float]:
+    """Gli scarti misurati: i titoli da `ESITO_CONTROLLI_UNIVERSO.md`, più lo SPY e il QQQ da `ESITO_CONTROLLI.md` (solo i simboli che il
+    primo file non ha). Precisazione dell'8 dicembre 2026 (`BANCO.md`): prima lo SPY pagava 5 + 2 punti base a ordine, circa dieci volte
+    lo scarto misurato; la regola dice «lo scarto misurato dove c'è»."""
+    return {**scarti_misurati(ESITO_SCARTI_FONDI), **scarti_misurati(ESITO_SCARTI)}
+
+
 def costi_base(simboli: Iterable[str]) -> dict[str, Costi]:
-    """I costi della prova 70 per ogni simbolo (`p011.costi_per`), con il prestito dei venduti allo scoperto."""
-    base = costi_per(sorted(simboli), scarti_misurati(ESITO_SCARTI), 1)
+    """I costi della prova 70 per ogni simbolo (`p011.costi_per`), con il prestito dei venduti allo scoperto e gli scarti del banco."""
+    base = costi_per(sorted(simboli), scarti_del_banco(), 1)
     return {s: replace(c, prestito_annuo=PRESTITO) for s, c in base.items()}
 
 
@@ -1617,6 +1649,7 @@ def calcola_con(idea: Idea, f: Fonti, tassi: pd.Series, finta: bool = False) -> 
                  lati=lati_a(piano["elenchi"], decisioni, rett, spy_r))
     elif forma in "CE":
         c["lati"] = lati_eventi(cc["registri"]["costi"].get("eseguiti", []), barre, rett, alla_chiusura=asta)
+        c["barre"] = barre                               # per i controlli dei dati dei lotti (I149: il dividendo nelle barre)
     elif coppia:
         c["lati"] = lati_coppia(piano["riporti"], piano["ingresso"][0], rett, *coppia)
     elif forma == "D":
@@ -1719,53 +1752,8 @@ def lati_coppia(riporti: Sequence[date], ingresso: date, rett: Mapping[str, pd.S
     return {"righe": righe, "senza": senza}
 
 
-# --- lo Sharpe corretto contato come le crypto (da leggere) ------------------------------------------------------------------------------
-def varianza_lunga(x, ritardi: int) -> float:
-    """La varianza di lungo periodo di Newey e West (pesi di Bartlett) con `ritardi`; con 0 ritardi è la varianza semplice (divisa per n).
-    Come `research/programma6/asticella.varianza_lunga`, qui sui giorni."""
-    v = np.asarray(pd.Series(x, dtype=float).dropna(), dtype=float)
-    u = v - v.mean()
-    n = len(u)
-    s = float(u @ u) / n
-    for k in range(1, min(int(ritardi), n - 1) + 1):
-        s += 2.0 * (1.0 - k / (ritardi + 1.0)) * float(u[k:] @ u[:-k]) / n
-    return s
-
-
-def rapporto_robusto(x, ritardi: int) -> float:
-    """Varianza semplice / varianza di lungo periodo: i giorni efficaci sono i giorni per il rapporto (1 con 0 ritardi)."""
-    v = np.asarray(pd.Series(x, dtype=float).dropna(), dtype=float)
-    lunga = varianza_lunga(v, ritardi)
-    return float(v.var() / lunga) if lunga > 0 and v.var() > 0 else 1.0
-
-
-def come_le_crypto(candidata: pd.Series, tutte_o: Mapping[str, pd.Series], rho: float = 0.5) -> dict:
-    """Lo Sharpe corretto della `candidata` (oltre i contanti) contato come le crypto dal 27 novembre 2026 (`research/programma6/
-    ASTICELLA.md`, sezione 7), sulle serie giornaliere delle azioni: gli stessi gruppi dell'esame (`asticella.gruppi`); fuori dalla
-    varianza i gruppi con il t sotto −3 e sopra +3 (restano nel numero); la probabilità sui giorni efficaci di Newey e West e il t
-    robusto, con i ritardi della regola delle azioni e con 20 giorni. Da leggere: non decide niente."""
-    x = candidata.dropna()
-    n = len(x)
-    gruppi = asticella.gruppi(dict(tutte_o), rho)
-    medie = [pd.DataFrame({k: tutte_o[k] for k in m}).mean(axis=1) for m in gruppi]
-    sr_g = [asticella.sharpe(m) for m in medie]
-    t_g = [s * math.sqrt(int(m.dropna().shape[0])) for s, m in zip(sr_g, medie)]
-    nella_v = [s for s, t in zip(sr_g, t_g) if np.isfinite(t) and -T_FUORI <= t <= T_FUORI]
-    v = float(np.var(nella_v, ddof=1)) if len(nella_v) >= 5 else 1.0 / n
-    s0 = asticella.soglia_per_caso(len(gruppi), v)
-    sh = asticella.sharpe(x)
-    g3, g4 = float(stats.skew(x)), float(stats.kurtosis(x, fisher=False))
-    den = math.sqrt(max(1 - g3 * sh + (g4 - 1) / 4 * sh ** 2, 1e-12))
-    out = {"gruppi": len(gruppi), "in_v": len(nella_v), "fuori_perdenti": sum(1 for t in t_g if t < -T_FUORI),
-           "fuori_vincenti": sum(1 for t in t_g if t > T_FUORI), "varianza": v, "soglia_giornaliera": s0, "giorni": n, "conti": {}}
-    for nome, q in (("regola delle azioni", confronti.ritardi_newey_west(n)), ("20 giorni", RITARDI_SETTIMANE)):
-        r = rapporto_robusto(x, q)
-        efficaci = max(3, int(round(n * r)))
-        p = float(stats.norm.cdf((sh - s0) * math.sqrt(efficaci - 1) / den))
-        t = sh * math.sqrt(n * r)
-        out["conti"][nome] = {"ritardi": q, "rapporto": r, "giorni_efficaci": efficaci, "probabilita": p, "t": t,
-                              "passerebbe": bool(p >= asticella.SOGLIA and t >= T_FUORI)}
-    return out
+# --- lo Sharpe corretto contato come le crypto: in `stock/simulatore/conto_crypto.py` dall'8 dicembre 2026 (decide) ----------------
+from stock.simulatore.conto_crypto import come_le_crypto, rapporto_robusto, varianza_lunga  # noqa: E402,F401  (chi li usa da qui)
 
 
 # --- i risultati ---------------------------------------------------------------------------------------------------------------------
@@ -1814,7 +1802,16 @@ def ambiguita_di(forma: str, parametri: Mapping[str, Any] | None = None) -> list
     if k & {"variabile", "coppia"}:                      # la forma D allargata (BANCO.md, 8 dicembre 2026)
         nuovo = TESTO_D_COPPIA if "coppia" in k else TESTO_D_VARIABILE
         out = [nuovo if testo is TESTO_D else testo for testo in out]
-    return out
+    esecuzione = testo_esecuzione(forma, parametri)
+    return [esecuzione if testo is TESTO_ESECUZIONE else testo for testo in out]
+
+
+def testo_esecuzione(forma: str, parametri: Mapping[str, Any] | None = None) -> str:
+    """Il testo comune «L'esecuzione», con il rimando all'allargamento quando gli ordini non vanno all'apertura (la forma C all'asta, la
+    coppia fissa, il passo «notte»): così i risultati non hanno due descrizioni che si contraddicono (revisione del banco, 8 dicembre
+    2026). Senza allargamenti, il testo di sempre."""
+    chiavi = chiavi_cd(forma, parametri) | (chiavi_b(parametri) if forma == "B" else set())
+    return TESTO_ESECUZIONE + "".join(RIMANDI_ESECUZIONE[x] for x in ("asta", "coppia", "notte") if x in chiavi)
 
 
 def chiavi_cd(forma: str, parametri: Mapping[str, Any] | None) -> set[str]:
@@ -2051,7 +2048,7 @@ def righe_come_le_crypto(cr: dict) -> str:
     parti = [f"con i ritardi {nome} ({k['ritardi']}): probabilità **{k['probabilita']:.2f}** sui {k['giorni_efficaci']} giorni efficaci "
              f"(rapporto {k['rapporto']:.2f}), t robusto {k['t']:.2f} → {'passerebbe' if k['passerebbe'] else 'non passerebbe'} 0,80 e t 3"
              for nome, k in cr["conti"].items()]
-    return (f"* **Lo Sharpe corretto contato come le crypto dal 27 novembre 2026** (da leggere, non decide; {cr['gruppi']} gruppi, nella "
+    return (f"* **Lo Sharpe corretto contato come le crypto** (decide la condizione (2) dall'8 dicembre 2026 con i 20 giorni; {cr['gruppi']} gruppi, nella "
             f"varianza {cr['in_v']}: fuori {cr['fuori_perdenti']} con il t sotto −3 e {cr['fuori_vincenti']} con il t sopra +3; lo Sharpe "
             f"annuo del migliore fra prove senza vantaggio {cr['soglia_giornaliera'] * math.sqrt(252):.2f}): " + "; ".join(parti) + ".")
 
@@ -2140,16 +2137,20 @@ def risultati(codice: str, c: dict, e: dict, mi: dict, tutte: Mapping[str, pd.Se
 
 def righe_esito_notte(c: dict, e: dict, mi: dict) -> list[str]:
     """Il passo «notte» con i costi d'asta fissati dalla scheda: accanto all'esito vero (con i costi del banco) quello con i costi della
-    scheda; se l'idea passerebbe solo con quelli, la domanda aperta per il revisore e per il proprietario (`BANCO.md`, 8 dicembre 2026)."""
+    scheda; se l'esito con quelli è diverso, in un verso o nell'altro, la domanda aperta per il revisore e per il proprietario (`BANCO.md`,
+    8 dicembre 2026; dalla stessa sera lo SPY paga lo scarto misurato, meno dei costi d'asta della I9)."""
     a = (c.get("notte") or {}).get("asta")
     if not a or not a.get("esame") or not a.get("miscela"):
         return []
     da_sola, entra = a["esame"]["passa"], a["miscela"]["entra"]
     riga = (f"* Con i costi d'asta della scheda (da leggere, non decide): da sola {esito(da_sola)}; per la miscela "
             f"{'entrerebbe' if entra else 'non entrerebbe'}.")
-    if (da_sola and not e["passa"]) or (entra and not mi["entra"]):
+    if da_sola and not e["passa"] or entra and not mi["entra"]:
         riga += (" **Passerebbe solo con i costi della scheda: è una domanda aperta per il revisore e per il proprietario** (`BANCO.md`, "
                  "precisazione dell'8 dicembre 2026), non un sì.")
+    elif e["passa"] and not da_sola or mi["entra"] and not entra:
+        riga += (" **Con i costi della scheda, più cari di quelli misurati, non passerebbe: è una domanda aperta per il revisore e per il "
+                 "proprietario** (`BANCO.md`, precisazione dell'8 dicembre 2026), da guardare prima di ogni sì.")
     return [riga]
 
 
@@ -2160,11 +2161,11 @@ def riassunto(c: dict, e: dict, mi: dict, cr: dict) -> list[str]:
              f"{esito(a['esame']['passa'])}; miscela {'entra' if a['miscela']['entra'] else 'non entra'}"]
             if a and a.get("esame") and a.get("miscela") else [])
     return [(f"Sharpe oltre i contanti con i costi {sr(e['go']['costi']):.2f} contro {sr(e['spy_o']):.2f} dello SPY; corretto "
-             f"{e['ast']['sharpe_corretto']:.2f}; costi doppi {sr(e['go']['costi doppi']):.2f}; trimestri {e['quota']:.0%} → "
-             f"{esito(e['passa'])}"),
+             f"{e['crypto']['conti']['20 giorni']['probabilita']:.2f} come le crypto (prima {e['ast']['sharpe_corretto']:.2f}); costi doppi "
+             f"{sr(e['go']['costi doppi']):.2f}; trimestri {e['quota']:.0%} → {esito(e['passa'])}"),
             (f"miscela: corr {mi['corr']:.2f}, nuova {mi['sr_nuova']:.2f} contro {mi['sr_miscela']:.2f}, t {mi['t_parte']:.2f}/"
              f"{mi['t_senza']:.2f}, campionamenti {mi['vinte']:.0%} → {'entra' if mi['entra'] else 'non entra'}"),
-            f"come le crypto (da leggere): probabilità {k['probabilita']:.2f}, t robusto {k['t']:.2f}", *asta]
+            f"come le crypto con i ritardi della regola delle azioni (da leggere): probabilità {k['probabilita']:.2f}, t robusto {k['t']:.2f}", *asta]
 
 
 def percorsi(codice: str) -> tuple[str, str, Any]:

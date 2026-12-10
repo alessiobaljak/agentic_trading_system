@@ -33,10 +33,10 @@ di due ordini a mercato. Dove lo studio usa una regressione per accendere il seg
 
 **Precisazione prima del calcolo (8 dicembre 2026, dopo la revisione separata dei lotti 3-5): i costi del passo «notte».** Vince la
 regola comune: l'esito si decide **con i costi di due ordini a mercato del banco** (`p011.costi_per`: a ogni ordine metà scarto più
-slittamento sul valore, più la commissione; per lo SPY 5 punti base più 2), come la prova 73 fa pagare all'asta di chiusura, anche
+slittamento sul valore, più la commissione; per lo SPY, dalla precisazione sui costi qui sotto, lo scarto misurato), come la prova 73 fa pagare all'asta di chiusura, anche
 quando la scheda fissa i costi di un ordine d'asta. I costi d'asta della scheda (per la I9: 2 punti base di slittamento, niente scarto)
 si mostrano accanto, da leggere, con l'esame rifatto con quei costi: non cambiano l'esito. **Se un'idea passasse solo con i costi della
-scheda, è una domanda aperta per il revisore e per il proprietario**, e i risultati lo scrivono accanto all'esito.
+scheda, è una domanda aperta per il revisore e per il proprietario**, e i risultati lo scrivono accanto all'esito. Dalla precisazione sui costi dello SPY (stessa sera) i costi del banco per lo SPY sono più bassi di quelli d'asta della I9: se l'idea passasse con i costi del banco ma non con quelli della scheda, anche questo è una domanda aperta, scritta accanto all'esito.
 
 **C. Un evento, il titolo seguito per N giorni, coperto con lo SPY.**
 * All'apertura del primo giorno di borsa dopo che l'evento è pubblico (data e ora della pubblicazione: se arriva prima delle 9:30, la
@@ -70,6 +70,14 @@ può chiedere gli ordini all'asta di chiusura invece che all'apertura (nel progr
   forma C.
 * Il massimo di 40 come la forma C, contato dopo le uscite della stessa asta. Da leggere: il titolo e lo SPY da soli dalla chiusura
   dell'ingresso alla chiusura dell'uscita, prima dei costi.
+* **Un limite scritto (8 dicembre 2026, dalla revisione del banco, prima di qualsiasi calcolo di un'idea della forma C all'asta): le
+  mezze sedute.** Le 15:50 (`ULTIMA_ORA_ASTA` nel programma) valgono ogni giorno di borsa, anche quando la borsa chiude alle 13 (il
+  giorno dopo il Ringraziamento, la vigilia di Natale, a volte il 3 luglio) e gli ordini all'asta di chiusura vanno dati entro le 12:50.
+  Un evento pubblicato fra le 12:50 e le 15:50 di una mezza seduta entrerebbe a un'asta già finita: un dato usato prima di essere
+  pubblico. Il calendario del banco ha solo i giorni, non le ore di chiusura. **Prima di registrare un'idea della forma C all'asta con
+  eventi pubblicati durante la seduta** si prende dal calendario di Alpaca l'ora di chiusura di ogni giorno (la chiusura meno 10 minuti).
+  La I149 entra con la pubblicazione alle 00:00 del giorno di borsa prima e non ne è toccata; le sue notizie si guardano fino alle 15:50
+  del giorno d'ingresso (la sua scheda), e i casi nella fascia dalle 12:50 alle 15:50 si contano.
 
 **D. Rotazione fra fondi.**
 * Ogni mese, alla chiusura dell'ultimo giorno di borsa, fra i fondi dell'elenco della scheda (fissato prima, fondi esistenti nel
@@ -116,6 +124,7 @@ scheda. Costi, prestito, contanti ed esame come le altre forme.
 * Prestito dei titoli venduti allo scoperto 0,5% l'anno, ogni notte; contanti al tasso dei buoni del Tesoro (DTB3 di FRED).
 * Versione con tutti i costi raddoppiati (prestito all'1%).
 * Le posizioni aperte il 31 dicembre 2024 si chiudono a quella chiusura pagando i costi d'uscita.
+* **Precisazione dell'8 dicembre 2026 (dalla taratura con la prova 15, prima dei calcoli delle idee non ancora provate): lo scarto misurato dello SPY e del QQQ.** «Lo scarto misurato dove c'è» vale anche per i due fondi misurati in `dati/ESITO_CONTROLLI.md` (SPY 0,37 punti base di mediana, QQQ 0,56): metà della mediana più 0,5 punti base di slittamento, come le prove 15, 16 e 25. Fino a qui il banco leggeva solo `dati/ESITO_CONTROLLI_UNIVERSO.md` (i titoli), dove i due fondi non ci sono, e li faceva pagare 5 punti base più 2 a ordine, circa dieci volte lo scarto vero: non è una soglia più bassa, sono i costi veri. Gli altri fondi senza misura (IWM, SHY, SVXY, i fondi di ProShares e di settore) restano a 5 + 2, la lettura più cara: è un limite scritto nei risultati. **Le 18 idee provate prima** (lotto 1, I13, I80 e le 7 del 7 dicembre) restano come sono: per nessuna il cambio può girare l'esito, perché anche senza costi lo Sharpe oltre i contanti è sotto quello dello SPY (il più alto: I128 0,84 senza costi contro 0,78, ma è della forma A, dove lo SPY non si compra; I71 0,72 contro 0,72, forma A).
 
 ## Il periodo e i dati
 

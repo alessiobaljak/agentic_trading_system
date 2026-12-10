@@ -64,5 +64,5 @@ metodo normale la previsione «evaporates when the estimation window is shortene
   massimo, minimo e chiusura sono uguali fino al 16 aprile 2021: un valore solo al giorno). I prezzi delle opzioni da cui viene erano
   pubblici, l'indice no. **La decisione resta sul periodo intero**, come dice questa scheda (sezioni 3 e 4); nei risultati si scrivono
   accanto, da leggere e senza cambiare l'esito: quante decisioni cadono prima del luglio 2021 (e quante dopo hanno nella mediana fine
-  mese di prima), e **l'esame da sola rifatto sul solo periodo pubblicato** (dal 1° luglio 2021 al 31 dicembre 2024). Un esito che
+  mese di prima), e **l'esame da sola rifatto sul solo periodo pubblicato** (dal 2 agosto 2021, il giorno degli ordini della prima decisione presa con un valore pubblicato, quella del 30 luglio 2021, al 31 dicembre 2024: precisazione dopo la seconda revisione, 8 dicembre 2026). Un esito che
   regge solo sugli anni ricostruiti va detto al revisore e al proprietario.

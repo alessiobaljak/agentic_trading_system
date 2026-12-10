@@ -186,7 +186,7 @@ def test_il_passo_notte_a_mano():
     pr2.iloc[1, pr2.columns.get_loc("close")] = np.nan
     r2 = banco.simula_notte(pr2, "SPY", quote, c, cal, 100_000.0)
     assert r2.senza_barra == 1 and cal[1] not in set(r2.esecuzioni.loc[r2.esecuzioni["tipo"] == "asta di chiusura", "giorno"])
-    # con la metà scarto (5 punti base) più lo slittamento (2): 7 punti base a ogni ordine, come un ordine a mercato del banco
+    # con la metà scarto (5 punti base) più lo slittamento (2): 7 punti base a ogni ordine, come un simbolo senza scarto misurato
     cm = Costi(per_azione=0.005, minima=1.0, massima_percentuale=0.01, mezzo_scarto=5e-4, slittamento=2e-4)
     rm = banco.simula_notte(pr, "SPY", {cal[0]: 0.98}, cm, cal, 100_000.0)
     m0 = int(0.98 * 100_000 / 100)
@@ -294,7 +294,7 @@ def test_i9_sempre_acceso_e_i_prezzi_ufficiali_finti():
 
 def test_i9_esegue_ai_prezzi_ufficiali_con_i_costi_del_banco_e_accanto_con_quelli_della_scheda():
     """Revisione dei lotti 3-5: ogni acquisto è la chiusura e ogni vendita l'apertura ufficiali di Yahoo (`carica_ufficiali`, non le barre
-    di Alpaca), più o meno i costi: quelli del banco decidono (7 punti base, 14 con i costi doppi, 0 senza), quelli della scheda accanto
+    di Alpaca), più o meno i costi: quelli del banco decidono (dall'8 dicembre lo scarto misurato dello SPY: 0,185 + 0,5 punti base, il doppio con i costi doppi, 0 senza), quelli della scheda accanto
     (2 punti base, 4 con i costi doppi)."""
     import contextlib
     import io
@@ -303,7 +303,7 @@ def test_i9_esegue_ai_prezzi_ufficiali_con_i_costi_del_banco_e_accanto_con_quell
     c = out["c"]
     u = banco.prezzi_per_giorno(l4.carica_ufficiali(finta=True)["ufficiali_SPY"])
     k = banco.costi_base(["SPY"])["SPY"]
-    assert k.mezzo_scarto + k.slittamento == pytest.approx(7e-4) and c["base"]["SPY"] == k       # i costi del banco decidono
+    assert k.mezzo_scarto + k.slittamento == pytest.approx(0.685e-4) and c["base"]["SPY"] == k       # i costi del banco decidono
 
     def controlla(r, s):
         e = r.esecuzioni
@@ -313,8 +313,8 @@ def test_i9_esegue_ai_prezzi_ufficiali_con_i_costi_del_banco_e_accanto_con_quell
         assert np.allclose(mattina["prezzo"].to_numpy(float), u.loc[list(mattina["giorno"]), "open"].to_numpy(float) * (1 - s),
                            rtol=1e-12)
     o = c["out"]
-    controlla(o["costi"], 7e-4)
-    controlla(o["costi doppi"], 14e-4)
+    controlla(o["costi"], 0.685e-4)
+    controlla(o["costi doppi"], 1.37e-4)
     controlla(o["senza costi"], 0.0)
     a = c["notte"]["asta"]["out"]
     controlla(a["costi"], 2e-4)

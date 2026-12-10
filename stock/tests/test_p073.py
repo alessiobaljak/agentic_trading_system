@@ -1,12 +1,16 @@
-"""La prova 73 (i perdenti dell'anno venduti allo scoperto prima della fine del mese) senza rete: il calendario di τ e τ−k (solo date),
-il momento 12-2 senza l'ultimo mese, la scelta del 10% (parità alfabetica, meno di 300 niente), le azioni in circolazione (deposito entro
-τ−11, frazionamenti dopo la data di riferimento, una classe per azienda), i pesi per capitalizzazione con la chiusura non rettificata,
-l'esecuzione all'asta di chiusura da τ−10 a τ−4 (anche con un frazionamento a τ−10), la condizione 6 e i pesi riportati, nessuno sguardo
-nel futuro nelle decisioni, il taglio dal 1° gennaio 2025, la fermata senza FRED, e il programma intero su dati finti (niente rete,
-niente prezzi veri)."""
+"""La prova 73 (i perdenti dell'anno venduti allo scoperto prima della fine del mese) senza rete: il calendario di τ e τ−k (solo date)
+e il confronto con quello di Alpaca (anche dentro le decisioni), il momento 12-2 senza l'ultimo mese e senza buchi, il momento per
+azienda (i cambi di simbolo, quelli «all'indietro» della composizione, la regola del 15% sul giorno del cambio, i simboli passati a
+un'altra azienda), lo scarto misurato dello SPY, la scelta del 10% (parità alfabetica, meno di 300 niente), le azioni in circolazione (deposito
+entro τ−11, al massimo 400 giorni, frazionamenti dopo la data di riferimento, il minimo, una classe per azienda), i pesi per
+capitalizzazione con la chiusura non rettificata, l'esecuzione all'asta di chiusura da τ−10 a τ−4 (anche con un frazionamento a τ−10),
+la condizione 6 e i pesi riportati, nessuno sguardo nel futuro dentro il mese, il taglio dal 1° gennaio 2025, la fermata senza FRED, la
+prima finestra a febbraio 2017 con i prezzi dal novembre 2015, lo SPY dell'esame dal giorno prima, e il programma intero su dati finti
+(niente rete, niente prezzi veri)."""
 import math
 import shutil
-from datetime import date
+from dataclasses import replace
+from datetime import date, timedelta
 
 import numpy as np
 import pandas as pd
@@ -66,14 +70,24 @@ def test_il_calendario_di_tau_e_tau_meno_k_solo_con_le_date():
 
 
 def test_i_giorni_dello_spy_completi_o_ci_si_ferma():
-    buono = feriali("2016-01-04", "2024-12-31")
+    buono = feriali("2015-11-02", "2024-12-31")
     p073.controlla_calendario(buono)
     with pytest.raises(SystemExit, match="buchi"):
         p073.controlla_calendario([d for d in buono if not date(2020, 3, 2) <= d <= date(2020, 3, 9)])
     with pytest.raises(SystemExit, match="31 dicembre 2024"):
         p073.controlla_calendario(buono[:-1])
-    with pytest.raises(SystemExit, match="gennaio 2016"):
-        p073.controlla_calendario(feriali("2016-02-01", "2024-12-31"))
+    with pytest.raises(SystemExit, match="31 dicembre 2015"):                # senza la chiusura del 2015: lo SPY dell'esame non parte
+        p073.controlla_calendario(feriali("2016-01-04", "2024-12-31"))
+    # i giorni dello SPY devono essere quelli del calendario di Alpaca: un lunedì in meno (buco di 4 giorni) o un giorno in più fermano
+    alp = feriali("2015-11-02", "2024-12-31")
+    p073.confronta_calendario(buono, alp)
+    p073.confronta_calendario(feriali("2015-11-16", "2024-12-31"), alp)       # lo SPY può cominciare dopo il calendario
+    with pytest.raises(SystemExit, match="1 giorni di borsa senza la chiusura dello SPY .2020-03-09"):
+        p073.confronta_calendario([d for d in buono if d != date(2020, 3, 9)], alp)
+    with pytest.raises(SystemExit, match="1 giorni dello SPY che il calendario non ha .2019-07-04"):
+        p073.confronta_calendario(buono, [d for d in alp if d != date(2019, 7, 4)])
+    with pytest.raises(SystemExit, match="non copre"):
+        p073.confronta_calendario(buono, feriali("2016-01-04", "2024-12-31"))
     with pytest.raises(SystemExit, match="periodo chiuso"):
         p073.controlla_fino([date(2024, 12, 31), date(2025, 1, 2)], "una prova")
     # le barre di un titolo in un giorno che lo SPY non ha si tolgono (e si contano dal primo giorno dello SPY in poi)
@@ -95,7 +109,7 @@ def test_lo_spy_del_calendario_dall_archivio_dei_titoli(monkeypatch):
         x = pd.Series(100.0, index=pd.Index(g, dtype=object))
         return barre_di(x), x, []
     monkeypatch.setattr(p073, "prepara_titolo", prepara)
-    b, r = p073.spy_barre_vere()
+    p073.spy_barre_vere()
     assert preparati == [("SPY", p073.FINO, ("1Day_allora", "azioni_allora"))]           # come i titoli: dal novembre 2015
     assert (("SPY",), ()) in chiesti and (("SPY",), ("1Day_allora", "azioni_allora", "-")) in chiesti   # e quello dell'esame
     monkeypatch.setattr(p073, "prepara_titolo", lambda *a: (_ for _ in ()).throw(FileNotFoundError("niente")))
@@ -123,13 +137,33 @@ def test_il_momento_12_2_senza_l_ultimo_mese():
     # servono le due chiusure proprio in quei giorni e quella di τ−11
     for manca in (date(2018, 2, 28), date(2019, 1, 31), f.segnale):
         assert p073.momento(p073.Chiusure.da(x.drop(manca)), f.fine_m13, f.fine_m2, f.segnale) is None
-    # almeno 200 chiusure fra le due, esclusi i due giorni
+    # almeno 200 chiusure fra le due, esclusi i due giorni (tolte a giorni alterni: nessun buco di più di 7 giorni)
     fra = [d for d in x.index if date(2018, 2, 28) < d < date(2019, 1, 31)]
     assert len(fra) > 200
-    togli = fra[:len(fra) - 200]
+    togli = fra[1:2 * (len(fra) - 200):2]
+    assert len(togli) == len(fra) - 200
     assert p073.momento(p073.Chiusure.da(x.drop(togli)), f.fine_m13, f.fine_m2, f.segnale) == pytest.approx(m)       # 200 sì
-    assert p073.momento(p073.Chiusure.da(x.drop(togli + [fra[-1]])), f.fine_m13, f.fine_m2, f.segnale) is None       # 199 no
+    assert p073.momento_e_motivo(p073.Chiusure.da(x.drop(togli + [fra[-2]])), f.fine_m13, f.fine_m2, f.segnale) == (None,
+                                                                                                                 "poche chiusure")
     assert p073.momento(p073.Chiusure.da(x), None, f.fine_m2, f.segnale) is None
+
+
+def test_un_buco_di_piu_di_7_giorni_lascia_senza_il_momento():
+    f = finestra(CAL, (2019, 3))
+    x = prezzi_su(CAL)
+    m = p073.momento(p073.Chiusure.da(x), f.fine_m13, f.fine_m2, f.segnale)
+    # una settimana da lunedì a giovedì senza barre: da venerdì a venerdì sono 7 giorni, si tiene
+    sette = [d for d in CAL if date(2018, 7, 9) <= d <= date(2018, 7, 12)]
+    assert p073.momento(p073.Chiusure.da(x.drop(sette)), f.fine_m13, f.fine_m2, f.segnale) == pytest.approx(m)
+    # da lunedì a venerdì senza barre: da venerdì a lunedì sono 10 giorni, il titolo resta senza il momento e si dice perché
+    dieci = [d for d in CAL if date(2018, 7, 9) <= d <= date(2018, 7, 13)]
+    assert p073.momento_e_motivo(p073.Chiusure.da(x.drop(dieci)), f.fine_m13, f.fine_m2, f.segnale) == (None, "buco")
+    # un buco prima della fine di m−13 o dopo la fine di m−2 non conta (anche se il prezzo salta: nessun controllo sui salti)
+    for g0, g1 in ((date(2017, 9, 4), date(2017, 9, 29)), (date(2019, 2, 4), date(2019, 2, 22))):
+        y = x.drop([d for d in CAL if g0 <= d <= g1])
+        y = y.where(np.array([d < g0 for d in y.index]), y * 3.0) if g0.year == 2019 else y
+        assert p073.momento(p073.Chiusure.da(y), f.fine_m13, f.fine_m2, f.segnale) == pytest.approx(m)
+    assert p073.Chiusure.da(x.drop(dieci)).buchi == [CAL.index(date(2018, 7, 6))]
 
 
 def test_la_scelta_del_10_per_cento_con_l_ordine_alfabetico_a_pari_valore():
@@ -150,33 +184,56 @@ def test_la_scelta_del_10_per_cento_con_l_ordine_alfabetico_a_pari_valore():
 
 # --- le azioni in circolazione e i pesi ----------------------------------------------------------------------------------------------
 G = date(2019, 3, 13)                    # τ−11 di marzo 2019
+M = 1e6                                  # i numeri di azioni dei test in milioni (sotto 1 milione: «senza il numero di azioni»)
 
 
 def test_i_pesi_per_capitalizzazione_con_il_frazionamento_dopo_il_deposito():
-    dich = [(date(2018, 11, 1), date(2018, 10, 20), 1_000.0), (date(2019, 2, 1), date(2019, 1, 20), 1_100.0)]
-    assert p073.azioni_al(dich, G, {}) == 1_100.0
+    dich = [(date(2018, 11, 1), date(2018, 10, 20), 1_000.0 * M), (date(2019, 2, 1), date(2019, 1, 20), 1_100.0 * M)]
+    assert p073.azioni_al(dich, G, {}) == 1_100.0 * M
     # un frazionamento 2:1 dopo la data di riferimento (anche dopo il deposito) e fino a τ−11 compreso: si moltiplica
-    assert p073.azioni_al(dich, G, {date(2019, 1, 25): 2.0}) == 2_200.0
-    assert p073.azioni_al(dich, G, {date(2019, 2, 20): 2.0}) == 2_200.0
-    assert p073.azioni_al(dich, G, {G: 3.0}) == 3_300.0
-    assert p073.azioni_al(dich, G, {date(2019, 1, 10): 2.0}) == 1_100.0       # prima della data di riferimento: già dentro
-    assert p073.azioni_al(dich, G, {date(2019, 3, 14): 2.0}) == 1_100.0       # dopo τ−11: non si sa ancora
+    assert p073.azioni_al(dich, G, {date(2019, 1, 25): 2.0}) == 2_200.0 * M
+    assert p073.azioni_al(dich, G, {date(2019, 2, 20): 2.0}) == 2_200.0 * M
+    assert p073.azioni_al(dich, G, {G: 3.0}) == 3_300.0 * M
+    assert p073.azioni_al(dich, G, {date(2019, 1, 10): 2.0}) == 1_100.0 * M       # prima della data di riferimento: già dentro
+    assert p073.azioni_al(dich, G, {date(2019, 3, 14): 2.0}) == 1_100.0 * M       # dopo τ−11: non si sa ancora
     # la capitalizzazione: le azioni per la chiusura NON rettificata di τ−11; due classi della stessa azienda pesano una volta
     codici = {"A": [(date(2019, 1, 5), 11)], "B": [(date(2019, 1, 5), 22)], "BB": [(date(2019, 2, 5), 22)], "C": [(date(2019, 1, 5), 33)],
               "VECCHIO": [(date(2017, 1, 5), 44)]}
-    dichiarazioni = {11: dich, 22: [(date(2019, 2, 1), date(2019, 1, 20), 500.0)], 44: dich}
+    dichiarazioni = {11: dich, 22: [(date(2019, 2, 1), date(2019, 1, 20), 500.0 * M)], 44: dich}
     raw = {"A": {G: 20.0}, "B": {G: 100.0}, "BB": {G: 98.0}, "C": {G: 10.0}, "VECCHIO": {G: 10.0}}
     fraz = {"A": {date(2019, 2, 20): 2.0}}
     cap, senza = p073.capitalizzazioni(["A", "B", "C", "VECCHIO"], G, ["A", "B", "BB", "C", "VECCHIO", "D"], raw, codici, dichiarazioni,
                                        fraz)
-    assert cap == {"A": pytest.approx(2_200.0 * 20.0), "B": pytest.approx(500.0 * 100.0 / 2)}
+    assert cap == {"A": pytest.approx(2_200.0 * M * 20.0), "B": pytest.approx(500.0 * M * 100.0 / 2)}
     assert senza == ["C", "VECCHIO"]          # C senza dichiarazioni; VECCHIO con il codice dei dirigenti di più di un anno prima
     # da solo nell'indice, B prende tutta l'azienda
     cap1, _ = p073.capitalizzazioni(["B"], G, ["B"], raw, codici, dichiarazioni, fraz)
-    assert cap1 == {"B": pytest.approx(50_000.0)}
+    assert cap1 == {"B": pytest.approx(50_000.0 * M)}
     w = p073.pesi_di(cap)
     assert sum(w.values()) == pytest.approx(1.0) and w["A"] == pytest.approx(44_000 / (44_000 + 25_000))
     assert p073.pesi_di({}) == {}
+
+
+def test_le_azioni_vecchie_o_troppo_poche_contano_come_senza():
+    # la data di riferimento al massimo 400 giorni prima di τ−11: quella dell'anno prima sì, una di due anni prima no
+    vecchia = [(date(2017, 3, 1), date(2017, 2, 10), 900.0 * M)]
+    assert p073.azioni_al(vecchia, G, {}) is None
+    assert p073.azioni_al([(date(2018, 3, 1), G - p073.ETA_MASSIMA, 900.0 * M)], G, {}) == 900.0 * M     # proprio 400 giorni: sì
+    assert p073.azioni_al([(date(2018, 3, 1), G - p073.ETA_MASSIMA - timedelta(days=1),
+                            900.0 * M)], G, {}) is None
+    # una dichiarazione vecchia non torna buona con i frazionamenti (che le barre potrebbero non avere): resta fuori
+    assert p073.azioni_al(vecchia, G, {date(2018, 6, 1): 4.0}) is None
+    # una da 1 azione (come FOX dopo il 2019) e una capitalizzazione sotto 100 milioni: «senza il numero di azioni», con il motivo
+    codici = {s: [(date(2019, 1, 5), k)] for s, k in (("V", 1), ("UNA", 2), ("PICCOLA", 3), ("BUONA", 4), ("NESSUNA", 5), ("SENZA_P", 4))}
+    dichiarazioni = {1: vecchia, 2: [(date(2019, 2, 1), date(2019, 1, 20), 1.0)],
+                     3: [(date(2019, 2, 1), date(2019, 1, 20), 5.0 * M)], 4: [(date(2019, 2, 1), date(2019, 1, 20), 50.0 * M)]}
+    raw = {"V": {G: 50.0}, "UNA": {G: 50.0}, "PICCOLA": {G: 19.0}, "BUONA": {G: 2.0}, "NESSUNA": {G: 50.0}}
+    motivi: dict[str, str] = {}
+    cap, senza = p073.capitalizzazioni(sorted(codici), G, sorted(codici), raw, codici, dichiarazioni, {}, motivi)
+    assert cap == {"BUONA": pytest.approx(100.0 * M / 2)}               # 50 milioni per 2 dollari: 100 milioni, al limite; due simboli
+    assert senza == ["NESSUNA", "PICCOLA", "SENZA_P", "UNA", "V"]
+    assert motivi == {"V": "dichiarazione di più di 400 giorni", "UNA": "sotto il minimo", "PICCOLA": "sotto il minimo",
+                      "NESSUNA": "nessuna dichiarazione", "SENZA_P": "senza la chiusura"}
 
 
 def test_i_depositi_dopo_tau_meno_11_non_si_usano():
@@ -192,8 +249,9 @@ def test_i_depositi_dopo_tau_meno_11_non_si_usano():
     assert p073.azioni_al(stesso, G, {}) == 800.0
     # il codice SEC del simbolo: solo dai moduli dei dirigenti depositati prima di τ−11
     codici = {"A": [(date(2018, 6, 1), 11), (G, 99)]}
-    cap, senza = p073.capitalizzazioni(["A"], G, ["A"], {"A": {G: 10.0}}, codici, {11: dich, 99: [(G, G, 5.0)]}, {})
-    assert cap == {"A": pytest.approx(13_000.0)} and senza == []
+    milioni = [(a, b, n * M) for a, b, n in dich]
+    cap, senza = p073.capitalizzazioni(["A"], G, ["A"], {"A": {G: 10.0}}, codici, {11: milioni, 99: [(G, G, 5.0 * M)]}, {})
+    assert cap == {"A": pytest.approx(13_000.0 * M)} and senza == []
 
 
 # --- l'esecuzione all'asta di chiusura -------------------------------------------------------------------------------------------------
@@ -316,6 +374,9 @@ def test_la_condizione_6_e_i_pesi_riportati_al_quarto_giorno():
     assert k["n"] == 2 and k["passa"] and list(k["a"]) == [-3.0, 1.0]
     assert not p073.condizione_6([{"esito": "dentro", "a": 2.0, "b": 1.0}])["passa"]
     assert not p073.condizione_6([])["passa"]
+    # decide (b) con i pesi riportati al 4° giorno, non quella alla lettera: (a) fra le due, la condizione è falsa
+    k = p073.condizione_6([{"esito": "dentro", "a": 0.0, "b": -1.0, "b_lettera": 1.0}])
+    assert not k["passa"] and k["passa_lettera"]
     # la miscela entra solo con le cinque condizioni e la condizione 6
     assert p073.esito_miscela({"entra": True}, {"cond6": {"passa": True}})
     assert not p073.esito_miscela({"entra": True}, {"cond6": {"passa": False}})
@@ -335,9 +396,294 @@ def test_i_tratti_hanno_la_regola_della_prova_28():
     assert p073.Chiusure.da(x).al(date(2019, 1, 1)) is None and p073.Chiusure.da(x).al(date(2019, 1, 5)) == x[date(2019, 1, 4)]
 
 
+# --- il momento per azienda: i cambi di simbolo ------------------------------------------------------------------------------------------
+GIORNI_C = feriali("2018-01-02", "2020-12-31")
+L_C, J_C = date(2019, 5, 31), date(2019, 6, 3)          # l'ultima barra del simbolo vecchio e la prima del nuovo (un lunedì)
+SPY_C = p073.Chiusure.da(pd.Series(300.0, index=pd.Index(GIORNI_C, dtype=object)))     # uno SPY fermo
+
+
+def un_cambio(stacchi_nel_vecchio: bool = False, altra_prima: bool = False, senza_vecchio: bool = False, dividendo: float = 2.0,
+              scritto: bool = True):
+    """Un'azienda (guadagno vero `vero`) che il 3 giugno 2019 cambia simbolo da V a N con un raggruppamento 1:3 e una scissione valutata
+    `dividendo` dollari quel giorno (come DWDP→DD). Il vecchio ha le chiusure rettificate in un'altra scala; con `altra_prima` il simbolo
+    N prima del cambio era un'altra azienda (come DOC); con `stacchi_nel_vecchio` Alpaca scrive gli stacchi del giorno sotto V (e anche
+    stacchi di V dopo il cambio, che non devono contare); senza `scritto` Alpaca non ha la scissione da nessuna parte."""
+    vero = prezzi_su(GIORNI_C, seme=7)
+    vecchi, nuovi = [d for d in GIORNI_C if d <= L_C], [d for d in GIORNI_C if d >= J_C]
+    rapporto = 1 / 3
+    p0 = float(vero[L_C])
+    p1 = float(vero[J_C] / vero[L_C]) * (p0 - dividendo) / rapporto          # il prezzo scambiato dopo il raggruppamento
+    raw_n = {d: p1 * float(vero[d] / vero[J_C]) for d in nuovi}
+    rett_n = pd.Series(raw_n)
+    if altra_prima:
+        altra = {d: 7.0 + 0.01 * k for k, d in enumerate(vecchi)}
+        raw_n, rett_n = {**altra, **raw_n}, pd.concat([pd.Series(altra), rett_n])
+    chiusure = {"N": p073.Chiusure.da(rett_n)}
+    raw = {"N": raw_n}
+    if not senza_vecchio:
+        chiusure["V"] = p073.Chiusure.da(pd.Series({d: 0.9 * float(vero[d]) for d in vecchi}))
+        raw["V"] = {d: float(vero[d]) for d in vecchi}
+    fraz, divid, stacchi = {"N": {J_C: rapporto}}, {"N": {J_C: dividendo}} if scritto else {}, {}
+    if stacchi_nel_vecchio:
+        fraz, divid = {}, {}
+        stacchi = {"V": [(date(2019, 3, 1), 1.0, 0.5), (J_C, rapporto, 0.0), (J_C, 1.0, dividendo),
+                         (date(2019, 6, 4), 0.5, 0.0), (date(2019, 9, 3), 1.0, 5.0)]}     # gli ultimi due dopo J: un'altra azienda
+    return vero, chiusure, raw, fraz, divid, stacchi
+
+
+def test_un_titolo_rinominato_ha_il_momento_nella_finestra_dopo_il_cambio():
+    da, a, segnale = date(2018, 12, 31), date(2020, 4, 30), date(2020, 6, 15)     # m−13 prima del cambio, m−2 e τ−11 dopo
+    for kw in ({}, {"stacchi_nel_vecchio": True}, {"altra_prima": True}):
+        vero, chiusure, raw, fraz, divid, stacchi = un_cambio(**kw)
+        atteso = float(vero[a] / vero[da]) - 1
+        for giorno in (J_C, date(2019, 5, 1), date(2019, 6, 17)):              # il giorno del file giusto, in anticipo, in ritardo
+            if kw.get("altra_prima") and giorno < J_C:
+                continue                                                       # con un'altra azienda prima serve il giorno giusto
+            storie, giunte = p073.storie_per_azienda(chiusure, raw, fraz, divid, [("V", "N", giorno)], stacchi, SPY_C)
+            # gli stacchi del vecchio dopo J (di un'altra azienda) non contano: il guadagno del giorno è quello vero
+            assert giunte == [p073.Giunta("V", "N", giorno, L_C, J_C, pytest.approx(float(vero[J_C] / vero[L_C]) - 1))]
+            assert giunte[0].unita and giunte[0].spy == 0.0
+            assert p073.momento(storie["N"], da, a, segnale) == pytest.approx(atteso)
+            # dal cambio in poi la storia è il simbolo nuovo tale e quale; le barre di N prima del cambio non entrano
+            assert all(storie["N"].valori[d] == chiusure["N"].valori[d] for d in storie["N"].giorni if d >= J_C)
+            assert storie["N"].giorni == GIORNI_C
+        # senza la storia per azienda il simbolo nuovo non avrebbe il momento (o mescolerebbe due aziende)
+        vecchio = p073.momento(chiusure["N"], da, a, segnale)
+        assert vecchio is None or abs(vecchio - atteso) > 0.5
+    # senza la chiusura del vecchio: la storia comincia con il nuovo, e il momento manca finché non c'è un anno
+    vero, chiusure, raw, fraz, divid, stacchi = un_cambio(senza_vecchio=True, altra_prima=True)
+    storie, giunte = p073.storie_per_azienda(chiusure, raw, fraz, divid, [("V", "N", J_C)], stacchi, SPY_C)
+    assert giunte == [p073.Giunta("V", "N", J_C, None, J_C, None)] and storie["N"].giorni[0] == J_C
+    assert p073.momento(storie["N"], da, a, segnale) is None
+    # un'azienda che cambia due volte (come HCP→PEAK→DOC): N diventa M il 1° settembre 2020, e la storia di M usa quella di N
+    vero, chiusure, raw, fraz, divid, stacchi = un_cambio()
+    secondo = date(2020, 9, 1)
+    tutto = raw["N"]
+    raw["N"], raw["M"] = {d: x for d, x in tutto.items() if d < secondo}, {d: x for d, x in tutto.items() if d >= secondo}
+    chiusure["N"], chiusure["M"] = (p073.Chiusure.da(pd.Series(raw[k])) for k in ("N", "M"))
+    storie, giunte = p073.storie_per_azienda(chiusure, raw, fraz, divid, [("N", "M", secondo), ("V", "N", J_C)], stacchi, SPY_C)
+    assert [x.nuovo for x in giunte] == ["N", "M"]
+    assert giunte[1].ritorno == pytest.approx(float(vero[secondo] / vero[date(2020, 8, 31)]) - 1)
+    a2, s2 = date(2020, 10, 30), date(2020, 11, 16)
+    assert p073.momento(storie["M"], da, a2, s2) == pytest.approx(float(vero[a2] / vero[da]) - 1)
+    assert p073.simboli_vecchi(["M", "X"], [("N", "M", secondo), ("V", "N", J_C)]) == ["N", "V"]
+
+
+def test_la_regola_del_15_per_cento_sul_giorno_del_cambio():
+    da, a, segnale = date(2018, 12, 31), date(2020, 4, 30), date(2020, 6, 15)
+    # una scissione grande (il 30% del prezzo) che Alpaca non ha da nessuna parte: il giorno del cambio sembra un crollo del 30%
+    vero, chiusure, raw, fraz, divid, stacchi = un_cambio(dividendo=0.3 * float(prezzi_su(GIORNI_C, seme=7)[L_C]), scritto=False)
+    finto = float(vero[J_C] / vero[L_C]) * 0.7 - 1
+    storie, giunte = p073.storie_per_azienda(chiusure, raw, fraz, divid, [("V", "N", J_C)], stacchi, SPY_C)
+    assert giunte == [p073.Giunta("V", "N", J_C, L_C, J_C, pytest.approx(finto), fuori=True)] and not giunte[0].unita
+    assert storie["N"].giorni[0] == J_C and p073.momento(storie["N"], da, a, segnale) is None       # la storia comincia in J
+    # la stessa scissione scritta: la storia si unisce
+    vero, chiusure, raw, fraz, divid, stacchi = un_cambio(dividendo=0.3 * float(prezzi_su(GIORNI_C, seme=7)[L_C]))
+    storie, giunte = p073.storie_per_azienda(chiusure, raw, fraz, divid, [("V", "N", J_C)], stacchi, SPY_C)
+    assert giunte[0].unita and p073.momento(storie["N"], da, a, segnale) == pytest.approx(float(vero[a] / vero[da]) - 1)
+    # il confronto è con lo SPY degli stessi giorni (da L a J), in valore assoluto, oltre il 15%
+    vero, chiusure, raw, fraz, divid, stacchi = un_cambio(dividendo=0.3 * float(prezzi_su(GIORNI_C, seme=7)[L_C]), scritto=False)
+    for salto, fuori in ((-0.20, False), (finto + 0.149, False), (finto + 0.151, True), (finto - 0.151, True), (+0.10, True)):
+        spy = p073.Chiusure.da(pd.Series({d: 300.0 * (1 + salto if d >= J_C else 1.0) for d in GIORNI_C}))
+        _, g = p073.storie_per_azienda(chiusure, raw, fraz, divid, [("V", "N", J_C)], stacchi, spy)
+        assert g[0].fuori == fuori and g[0].spy == pytest.approx(salto)
+    # uno SPY senza quei giorni: la storia comincia in J
+    spy_corto = p073.Chiusure.da(pd.Series({d: 300.0 for d in GIORNI_C if d > J_C}))
+    assert p073.storie_per_azienda(chiusure, raw, fraz, divid, [("V", "N", J_C)], stacchi, spy_corto)[1][0].fuori
+
+
+def test_un_simbolo_riassegnato_non_mescola_due_aziende_e_un_rinominato_ha_il_momento():
+    f = p073.fonti_finte(seme=3)
+    d = p073.le_decisioni(f)
+    _, rett, _ = f.prezzi(["T010", "T010N", "T011"])
+    per_mese = {m["mese"]: m for m in d["mesi"]}
+    cambio = p073.RIASSEGNA_FINTO
+    for x in d["finestre"]:
+        if x.mese < (2017, 2):
+            continue
+        rec = per_mese[x.mese]
+        if x.fine_m13 < cambio <= x.uscita:                    # la finestra mescolerebbe due aziende: senza il momento, contato
+            assert "T011" not in rec["momenti"] and rec[p073.MOMENTO_CAMBIO] >= 1
+        elif "T011" in rec["momenti"]:                          # prima solo la prima azienda, dopo solo la seconda
+            r = rett["T011"]
+            assert rec["momenti"]["T011"] == pytest.approx(r[x.fine_m2] / r[x.fine_m13] - 1)
+            assert (x.uscita < cambio) or (x.fine_m13 >= cambio)
+    assert sum(per_mese[m][p073.MOMENTO_CAMBIO] for m in per_mese) == 13      # da marzo 2019 a marzo 2020
+    # T010 diventa T010N il 3 aprile 2020 (2:1 quel giorno): nella finestra di luglio 2020 T010N ha il momento dell'azienda
+    rec = per_mese[(2020, 7)]
+    x = {w.mese: w for w in d["finestre"]}[(2020, 7)]
+    assert x.fine_m13 < p073.CAMBIA_FINTO < x.fine_m2
+    assert rec["momenti"]["T010N"] == pytest.approx(2 * rett["T010N"][x.fine_m2] / rett["T010"][x.fine_m13] - 1)
+    assert [x for x in d["giunte"] if x.nuovo == "T010N"] == [p073.Giunta(
+        "T010", "T010N", p073.CAMBIA_FINTO, date(2020, 4, 2), p073.CAMBIA_FINTO,
+        pytest.approx(rett["T010N"][p073.CAMBIA_FINTO] * 2 / rett["T010"][date(2020, 4, 2)] - 1))]
+    # senza la storia per azienda (la finta senza cambi) T010N mescolerebbe due aziende: un altro numero
+    d0 = p073.le_decisioni(replace(f, cambi=[], indietro=[]))
+    assert {m["mese"]: m for m in d0["mesi"]}[(2020, 7)]["momenti"]["T010N"] != pytest.approx(rec["momenti"]["T010N"], rel=0.1)
+
+
+def test_un_simbolo_nuovo_che_prima_era_un_altra_azienda_nell_indice_ha_il_suo_momento():
+    # come DD: E.I. du Pont nell'indice fino all'agosto 2017, poi DWDP→DD nel 2019. Qui T010N, un'altra azienda fino al cambio del
+    # 3 aprile 2020, è nell'indice fino a giugno 2018: prima di J il suo momento viene dalle sue barre, non dalla storia di T010
+    f = p073.fonti_finte(seme=3)
+    membri = {g: (m | {"T010N"}) if g < date(2018, 7, 1) else m for g, m in f.membri.items()}
+    d = p073.le_decisioni(replace(f, membri=membri))
+    _, rett, _ = f.prezzi(["T010N"])
+    r = rett["T010N"]
+    visti = 0
+    for x in d["finestre"]:
+        rec = {m["mese"]: m for m in d["mesi"]}[x.mese]
+        if x.mese < (2017, 2) or "T010N" not in rec["momenti"] or x.segnale >= p073.CAMBIA_FINTO:
+            continue
+        assert rec["momenti"]["T010N"] == pytest.approx(r[x.fine_m2] / r[x.fine_m13] - 1)
+        visti += 1
+    assert visti >= 15
+
+
+def test_le_decisioni_si_fermano_se_il_calendario_di_alpaca_non_e_quello_dello_spy():
+    f = p073.fonti_finte(seme=3)
+    cal = f.giorni()
+    with pytest.raises(SystemExit, match="calendario di Alpaca"):
+        p073.le_decisioni(replace(f, giorni=lambda: [d for d in cal if d != date(2019, 7, 9)]))
+
+
+def test_un_cambio_all_indietro_della_composizione():
+    # come PCLN→BKNG: la composizione scrive sempre T012N, che ha barre solo dal 27 febbraio 2018; T012 non è mai nella composizione
+    f = p073.fonti_finte(seme=3)
+    assert all("T012" not in m for m in f.membri.values()) and sum("T012N" in m for m in f.membri.values()) > 100
+    d = p073.le_decisioni(f)
+    assert "T012" in d["vecchi"] and d["indietro"] == [("T012", "T012N", p073.INDIETRO_FINTO)]
+    _, rett, _ = f.prezzi(["T012", "T012N"])
+    vecchio, nuovo = rett["T012"], rett["T012N"]
+    assert vecchio.index[-1] < p073.INDIETRO_FINTO == nuovo.index[0]
+    giunta = [x for x in d["giunte"] if x.nuovo == "T012N"]
+    assert len(giunta) == 1 and giunta[0].unita and giunta[0].prima == p073.INDIETRO_FINTO
+    per_mese = {m["mese"]: m for m in d["mesi"]}
+    prima = dopo = dodici = 0
+    for x in d["finestre"]:
+        if x.mese < (2017, 2):
+            continue
+        rec = per_mese[x.mese]
+        if x.segnale < p073.INDIETRO_FINTO:                    # prima del cambio: letto come T012, con le sue barre
+            assert "T012N" not in rec["momenti"] and rec["di_oggi"] == []
+            if ("T012N", "T012") in rec["letti"]:
+                assert rec["momenti"]["T012"] == pytest.approx(vecchio[x.fine_m2] / vecchio[x.fine_m13] - 1)
+                prima += 1
+            continue
+        assert "T012" not in rec["momenti"] and not rec["letti"]
+        if "T012N" in rec["momenti"]:                          # dopo: il momento dell'azienda, anche a cavallo del cambio
+            a = nuovo[x.fine_m2] if x.fine_m2 >= p073.INDIETRO_FINTO else vecchio[x.fine_m2]
+            b = nuovo[x.fine_m13] if x.fine_m13 >= p073.INDIETRO_FINTO else vecchio[x.fine_m13]
+            assert rec["momenti"]["T012N"] == pytest.approx(a / b - 1)
+            dopo += 1
+            dodici += x.fine_m13 < p073.INDIETRO_FINTO < x.fine_m2
+    assert prima >= 11 and dopo >= 70 and dodici >= 9               # tutte le finestre con la composizione che lo scrive
+    assert sum(m[p073.MOMENTO_CAMBIO] for m in d["mesi"]) == 13     # solo T011: T012N non perde un anno di momento
+    # il numero di azioni prima del cambio (T012 senza codici: quello di T012N) e subito dopo (T012N senza codici fino ad aprile)
+    conto = d["piani"]["conto"]
+    assert any("T012" in p for g, p in conto.items() if g < p073.INDIETRO_FINTO)
+    assert any("T012N" in p for g, p in conto.items() if p073.INDIETRO_FINTO <= g < p073.CODICI_INDIETRO_FINTO)
+    assert all(m["senza_azioni"] == (["SENZA_AZIONI"] if "SENZA_AZIONI" in m["perdenti"] else []) for m in d["mesi"]
+               if m["esito"] == "dentro")
+    # senza leggere il vecchio (la composizione presa alla lettera) T012N resta senza la chiusura di τ−11 per 13 mesi: si conta
+    d1 = p073.le_decisioni(replace(f, indietro=[]))
+    oggi = [m["mese"] for m in d1["mesi"] if "T012N" in m["di_oggi"]]
+    assert oggi and max(oggi) == (2018, 2) and min(oggi) == (2017, 2) and len(oggi) >= 12
+    assert all("T012" not in m["momenti"] for m in d1["mesi"])
+    testo = "\n".join(p073.righe_dei_cambi(d1))
+    assert f"Simbolo di oggi nella composizione** (membri senza la barra di τ−11 che hanno barre solo più avanti, contati fra i «senza la "\
+           f"chiusura di τ−11»): {len(oggi)} titoli-mese: T012N {len(oggi)} (dal 2017-02 al 2018-02)" in testo
+    testo = "\n".join(p073.righe_dei_cambi(d))
+    assert f"titoli-mese letti con il vecchio {prima}: T012 per T012N {prima} (dal 2017-02 al 2018-02)" in testo
+    assert "Giunte scartate dalla regola del 15%** (il guadagno del giorno del cambio lontano da quello dello SPY più del 15%: la storia "\
+           "comincia con il nuovo) 0." in testo
+
+
+def test_un_cambio_all_indietro_scartato_doppio_o_solo_fra_quelli_all_indietro():
+    f = p073.fonti_finte(seme=3)
+    d = p073.le_decisioni(f)
+    per_mese = {m["mese"]: m for m in d["mesi"]}
+    # la coppia solo fra i cambi all'indietro (non fra i cambi): è un cambio lo stesso, con la stessa storia
+    d1 = p073.le_decisioni(replace(f, cambi=[x for x in f.cambi if x[1] != "T012N"]))
+    assert d1["giunte"] == d["giunte"] and d1["piani"] == d["piani"]
+    assert [m["momenti"] for m in d1["mesi"]] == [m["momenti"] for m in d["mesi"]]
+    # l'azienda scritta due volte nello stesso mese (come KORS e CPRI nel 2016-2018): conta una volta, niente cambia
+    membri = {g: (m | {"T012"}) if g < date(2017, 9, 1) else m for g, m in f.membri.items()}
+    d2 = p073.le_decisioni(replace(f, membri=membri))
+    assert [m["membri"] for m in d2["mesi"]] == [m["membri"] for m in d["mesi"]] and d2["piani"] == d["piani"]
+    # uno stacco del giorno del cambio che Alpaca non ha (la chiusura del nuovo dimezzata senza frazionamento): la regola del 15%
+    # scarta la parte del vecchio, e T012N resta «senza il momento per cambio di simbolo» finché non ha un anno suo (si conta)
+    vera = f.prezzi
+
+    def prezzi(simboli):
+        barre, rett, senza = vera(simboli)
+        if "T012N" in barre:
+            barre = {**barre, "T012N": barre["T012N"].assign(close=barre["T012N"]["close"] * 0.5)}
+        return barre, rett, senza
+    d3 = p073.le_decisioni(replace(f, prezzi=prezzi))
+    g = [x for x in d3["giunte"] if x.nuovo == "T012N"]
+    assert len(g) == 1 and g[0].fuori and g[0].ritorno == pytest.approx(-0.5, abs=0.06)
+    attesi = [x.mese for x in d3["finestre"] if x.segnale >= p073.INDIETRO_FINTO and x.fine_m13 < p073.INDIETRO_FINTO
+              and "T012N" in per_mese[x.mese]["momenti"]]
+    assert len(attesi) >= 9
+    for x in d3["finestre"]:
+        r3 = {m["mese"]: m for m in d3["mesi"]}[x.mese]
+        if x.mese in attesi:
+            assert "T012N" not in r3["momenti"] and r3[p073.MOMENTO_CAMBIO] == per_mese[x.mese][p073.MOMENTO_CAMBIO] + 1
+        elif x.mese >= (2017, 2):
+            assert r3[p073.MOMENTO_CAMBIO] == per_mese[x.mese][p073.MOMENTO_CAMBIO]
+    testo = "\n".join(p073.righe_dei_cambi(d3))
+    assert "comincia con il nuovo) 1: T012→T012N 2018-02-26→2018-02-27 " in testo and "contro lo SPY" in testo
+
+
+def test_i_cambi_di_simbolo_del_file_e_gli_stacchi_dei_vecchi(monkeypatch):
+    cambi = p073.cambi_del_file()
+    assert len(cambi) == 18 + len(p073.CAMBI_IN_PIU) + len(p073.INDIETRO) and cambi == sorted(cambi, key=lambda x: (x[2], x[0]))
+    assert ("UTX", "RTX", date(2020, 4, 3)) in cambi and ("PEAK", "DOC", date(2024, 3, 4)) in cambi and ("HCP", "PEAK", date(2019, 11, 1)) in cambi
+    assert set(p073.INDIETRO) <= set(cambi) and ("PCLN", "BKNG", date(2018, 2, 27)) in cambi and len(p073.INDIETRO) == 16
+    nuovi = [n for _, n, _ in cambi]
+    assert len(nuovi) == len(set(nuovi)) and all(g <= p073.FINO for _, _, g in cambi)
+    # i simboli vecchi riusati da un'altra azienda dopo il cambio sono fra i tagli, con il giorno del cambio
+    assert all(p073.TAGLI[v] == g for v, _, g in p073.INDIETRO if v in ("UA", "AA", "DLPH"))
+    # il codice SEC dei cambi all'indietro: quello del primo deposito del nuovo (fino al 2024), per il vecchio e per il nuovo
+    codici = {"BKNG": [(date(2018, 3, 16), 7), (date(2019, 1, 2), 7)], "CPRI": [(date(2019, 2, 11), 9)], "IQV": [(date(2025, 1, 3), 5)]}
+    assert p073.stessa_azienda([("PCLN", "BKNG", date(2018, 2, 27)), ("KORS", "CPRI", date(2019, 1, 2)), ("Q", "IQV", date(2017, 11, 15))],
+                               codici) == {"PCLN": 7, "BKNG": 7, "KORS": 9, "CPRI": 9}
+    cap, senza = p073.capitalizzazioni(["PCLN"], G, ["PCLN"], {"PCLN": {G: 10.0}}, codici, {7: [(date(2019, 2, 1), date(2019, 1, 20), 50 * M)]},
+                                       {}, stessa={"PCLN": 7})
+    assert cap == {"PCLN": pytest.approx(500 * M)} and senza == []
+    assert p073.capitalizzazioni(["PCLN"], G, ["PCLN"], {"PCLN": {G: 10.0}}, codici, {7: [(date(2019, 2, 1), date(2019, 1, 20), 50 * M)]},
+                                 {})[1] == ["PCLN"]
+    # il simbolo letto: il vecchio con τ−11 prima di J (anche due cambi di fila), il nuovo da J in poi
+    letto = {"N": ("V", date(2018, 2, 27)), "V": ("W", date(2017, 1, 3))}
+    assert [p073.simbolo_letto("N", g, letto) for g in (date(2016, 12, 14), date(2017, 6, 13), date(2018, 2, 26), date(2018, 2, 27))] == [
+        "W", "V", "V", "N"]
+    assert p073.simbolo_letto("X", date(2016, 1, 4), letto) == "X"
+    # gli stacchi del vecchio dall'archivio: frazionamenti, dividendi, scissioni valutate all'apertura del nuovo; niente dal 2025
+    az = pd.DataFrame({"data": [date(2019, 5, 1), date(2019, 6, 3), date(2019, 6, 3), date(2025, 2, 3)],
+                       "tipo": ["dividendo", "frazionamento", "scissione", "dividendo"], "rapporto": [1.0, 1 / 3, 0.5, 1.0],
+                       "importo": [0.38, np.nan, np.nan, 9.0], "nuovo": [None, None, "CTVA", None]})
+    monkeypatch.setattr(p073.archivio, "carica", lambda s, tipo: az if s == "DWDP" else None)
+    monkeypatch.setattr(p073.p003, "_apertura", lambda s, d, tipo: 26.0 if (s, d) == ("CTVA", date(2019, 6, 3)) else None)
+    assert p073.stacchi_veri(["DWDP", "ALTRO"]) == {"DWDP": [(date(2019, 5, 1), 1.0, 0.38), (date(2019, 6, 3), 1 / 3, 0.0),
+                                                            (date(2019, 6, 3), 1.0, 13.0)], "ALTRO": []}
+
+
+def test_lo_spy_dell_esame_dal_giorno_prima_del_primo_giorno():
+    cal = feriali("2015-12-28", "2016-02-29", senza=(date(2016, 1, 1),))
+    x = prezzi_su(cal, seme=11)
+    giorni = [d for d in cal if d >= date(2016, 1, 1)]
+    r = p073.spy_dell_esame(x, cal, giorni)
+    assert list(r.index) == giorni and r.iloc[0] == pytest.approx(x[date(2016, 1, 4)] / x[date(2015, 12, 31)] - 1)
+    with pytest.raises(SystemExit, match="non ha la chiusura prima"):
+        p073.spy_dell_esame(x, giorni, giorni)
+    with pytest.raises(SystemExit, match="non sono quelli della serie"):
+        p073.spy_dell_esame(x.drop(date(2016, 2, 1)), cal, giorni)
+
+
 # --- nessuno sguardo nel futuro e niente dal 2025 -------------------------------------------------------------------------------------
 def fonti_con(f: p073.Fonti, cambia) -> p073.Fonti:
-    """Le stesse fonti con i prezzi dei titoli cambiati da `cambia(serie)` (chiusure rettificate e barre insieme)."""
+    """Le stesse fonti con i prezzi dei titoli cambiati da `cambia(serie)` (chiusure rettificate e barre insieme; lo SPY no)."""
     vera = f.prezzi
 
     def prezzi(simboli):
@@ -351,28 +697,36 @@ def fonti_con(f: p073.Fonti, cambia) -> p073.Fonti:
                                        for k in ("open", "high", "low", "close")})
             r2[s] = nuovo
         return b2, r2, senza
-    return p073.Fonti(f.fini, f.membri, prezzi, f.spy_barre, f.spy, f.azioni, f.settori)
+    return replace(f, prezzi=prezzi)
 
 
 def test_nessuno_sguardo_nel_futuro_nelle_decisioni_e_niente_dal_2025():
     f = p073.fonti_finte(seme=3)
     d = p073.le_decisioni(f)
     assert d["tolte"] > 0 and d["fuori_calendario"] == 0 and d["cal"][-1] == date(2024, 12, 31)
+    assert d["cal"][0] == date(2015, 11, 2)                                     # i prezzi dal novembre 2015, come su Alpaca
     assert all(df.index.max().tz_convert("America/New_York").date() <= p073.FINO for df in d["barre"].values())
     conto = d["piani"]["conto"]
-    assert len(conto) == 95 and min(conto) == date(2017, 2, 13) and max(conto).year == 2024     # da febbraio 2017 (m−13 = gennaio 2016)
+    assert len(conto) == 95 and min(conto) == date(2017, 2, 13) and max(conto).year == 2024     # da febbraio 2017, fissato
     esiti = {m["mese"]: m["esito"] for m in d["mesi"]}
-    assert esiti[(2016, 1)] == "senza la composizione" and esiti[(2016, 6)] == "meno di 300 titoli con il momento"
-    # i prezzi dal 1° luglio 2020 stravolti: i piani e le misure degli ordini prima non cambiano, dopo sì
-    taglio = date(2020, 7, 1)
-    rng = np.random.default_rng(1)
-    d2 = p073.le_decisioni(fonti_con(f, lambda x: x.where(np.array([g < taglio for g in x.index]),
-                                                          x * np.exp(rng.normal(0, 0.2, len(x))))))
-    prima = [g for g in conto if g < taglio]
-    entrate = {x.segnale: x.entrata for x in d["finestre"]}
-    assert prima and all(d2["piani"]["conto"][g] == conto[g] for g in prima)
-    assert all(d2["prezzi"][g] == d["prezzi"][g] for g in prima if entrate[g] < taglio)
-    assert any(d2["piani"]["conto"].get(g) != conto[g] for g in conto if g >= taglio)
+    assert all(e == p073.PRIMA for m, e in esiti.items() if m < (2017, 2)) and len(esiti) == 108
+    assert all(e == "dentro" for m, e in esiti.items() if m >= (2017, 2))
+    # dentro il mese: i prezzi stravolti da τ−10 in poi (le chiusure rettificate e le barre), in due mesi diversi. I piani del mese
+    # (conto, uguali, intera) e i perdenti, i senza azioni, i momenti restano gli stessi: si decide con la chiusura di τ−11. Cambiano
+    # solo le misure degli ordini (le chiusure di τ−10), come scritto, e i mesi dopo.
+    per_mese = {x.mese: x for x in d["finestre"]}
+    for mese, seme in (((2020, 7), 1), ((2022, 3), 2)):
+        x = per_mese[mese]
+        rng = np.random.default_rng(seme)
+        d2 = p073.le_decisioni(fonti_con(f, lambda s, t=x.entrata, rng=rng: s.where(np.array([g < t for g in s.index]),
+                                                                                    s * np.exp(rng.normal(0, 0.2, len(s))))))
+        g = x.segnale
+        assert all(d2["piani"][k][g] == d["piani"][k][g] for k in ("conto", "uguali", "intera"))
+        r1, r2 = ({m["mese"]: m for m in dd["mesi"]}[mese] for dd in (d, d2))
+        assert all(r1[k] == r2[k] for k in ("perdenti", "senza_azioni", "con_momento", "momenti", "vincenti", "vincenti_senza_azioni"))
+        assert d2["prezzi"][g] != d["prezzi"][g]                                   # le misure degli ordini sì: i prezzi sono cambiati
+        assert all(d2["piani"]["conto"][h] == conto[h] for h in conto if h < g)
+        assert any(d2["piani"]["conto"].get(h) != conto[h] for h in conto if h > g)
     # i prezzi dal 2025 stravolti: niente cambia
     d3 = p073.le_decisioni(fonti_con(f, lambda x: x.where(np.array([g <= p073.FINO for g in x.index]), x * 7.0)))
     assert d3["piani"] == d["piani"] and d3["prezzi"] == d["prezzi"]
@@ -389,6 +743,23 @@ def test_nessuno_sguardo_nel_futuro_nelle_decisioni_e_niente_dal_2025():
     # i venduti pesano il 95% del conto, lo SPY comprato il 95%
     for p in conto.values():
         assert abs(sum(v for s, v in p.items() if s != "SPY") + 0.95) < 1e-9 and p["SPY"] == 0.95
+
+
+# --- i costi dello SPY ------------------------------------------------------------------------------------------------------------------
+def test_lo_spy_paga_lo_scarto_misurato(tmp_path, monkeypatch):
+    # le tabelle vere: lo SPY non è in quella dell'universo, ma è misurato in ESITO_CONTROLLI.md (0,37 punti base di mediana)
+    assert "SPY" not in p073.scarti_misurati(p073.ESITO_SCARTI) and p073.scarti_del_conto()["SPY"] == pytest.approx(0.37e-4)
+    spy = p073.costi_per(["SPY", "SCONOSCIUTO"], p073.scarti_del_conto(), 1)
+    assert spy["SPY"].mezzo_scarto == pytest.approx(0.185e-4) and spy["SPY"].slittamento == pytest.approx(0.5e-4)
+    assert spy["SCONOSCIUTO"].mezzo_scarto == pytest.approx(5e-4) and spy["SCONOSCIUTO"].slittamento == pytest.approx(2e-4)
+    assert p073.scarti_del_conto()["AAPL"] == p073.scarti_misurati(p073.ESITO_SCARTI)["AAPL"]
+    # la seconda tabella vale solo per i simboli che la prima non ha
+    riga = "| {} | 2264 | 0 | 33 | 2 | — | {} (0.53) punti base su 541 fotografie |\n"
+    (tmp_path / "universo.md").write_text(riga.format("AAA", "2.00") + riga.format("BBB", "3.00"))
+    (tmp_path / "altri.md").write_text(riga.format("BBB", "9.00") + riga.format("SPY", "0.40"))
+    monkeypatch.setattr(p073, "ESITO_SCARTI", tmp_path / "universo.md")
+    monkeypatch.setattr(p073, "ESITO_SCARTI_ALTRI", tmp_path / "altri.md")
+    assert p073.scarti_del_conto() == pytest.approx({"AAA": 2e-4, "BBB": 3e-4, "SPY": 0.4e-4})
 
 
 # --- l'esame oltre i contanti e la fermata senza FRED ---------------------------------------------------------------------------------
@@ -432,6 +803,14 @@ def test_il_programma_intero_su_dati_finti(tmp_path, monkeypatch):
     assert gc.index.min() == date(2016, 1, 4) and gc.index.max() == date(2024, 12, 31) == c["fine"]     # il conto dal 2016
     z = c["zero"]["costi"]
     assert (z[[d < date(2017, 2, 1) for d in z.index]] == 0).all()          # da gennaio 2016 a gennaio 2017 in contanti, come scritto
+    # i prezzi dal 2 novembre 2015: la prima finestra resta febbraio 2017, la serie comincia il 4 gennaio 2016, e il primo giorno non ha
+    # un guadagno oltre i contanti (niente interessi dal 31 dicembre, niente da togliere)
+    assert c["cal"][0] == date(2015, 11, 2) and min(c["piani"]["conto"]) == date(2017, 2, 13)
+    assert gc.iloc[0] == 0.0 and p073.oltre_i_contanti(gc, c["tassi_prova"]).iloc[0] == 0.0
+    assert (p073.oltre_i_contanti(gc, c["tassi_prova"])[[d < date(2017, 2, 1) for d in gc.index]].abs() < 1e-15).all()
+    # lo SPY dell'esame dal giorno di borsa prima: gli stessi giorni della serie, il primo compreso
+    assert c["spy"].index.equals(gc.index)
+    assert c["spy"].iloc[0] == pytest.approx(c["spy_rett"][date(2016, 1, 4)] / c["spy_rett"][date(2015, 12, 31)] - 1)
     k = c["cond6"]
     assert k["n"] == 95 and k["passa"] and k["a"].mean() < k["b"].mean() < 0      # l'effetto messo nei dati si vede
     r = c["out"]["costi"]
@@ -445,7 +824,8 @@ def test_il_programma_intero_su_dati_finti(tmp_path, monkeypatch):
     chiusura = dict(zip(spy.index.tz_convert("America/New_York").date, spy["close"]))
     x = e[(e["simbolo"] == "SPY") & e["giorno"].isin(entrate)]
     assert len(x) == 95 and (x["quantita"] > 0).all()
-    cs = p073.costi_per(["SPY"], p073.scarti_misurati(p073.ESITO_SCARTI), 1)["SPY"]
+    cs = p073.costi_per(["SPY"], p073.scarti_del_conto(), 1)["SPY"]
+    assert cs.mezzo_scarto == pytest.approx(0.185e-4) and cs.slittamento == pytest.approx(0.5e-4)     # lo scarto misurato dello SPY
     assert np.allclose(x["prezzo"].to_numpy() / np.array([chiusura[g] for g in x["giorno"]]), 1 + cs.mezzo_scarto + cs.slittamento)
     assert c["uscita"]["costi"] == 0.0 and c["prestito"]["costi"] > 0 and c["prestito"]["senza costi"] == 0.0
     cassa = pd.Series(r.cassa).reindex(gc.index)
@@ -457,12 +837,22 @@ def test_il_programma_intero_su_dati_finti(tmp_path, monkeypatch):
     assert np.nanmedian(c["arrotondamento"][:, 1]) == pytest.approx(0.95, abs=0.01)
     # le serie salvate: i rendimenti con i costi e con i contanti al tasso
     salvata = pd.read_csv(tmp_path / "serie" / "P073_perdenti_fine_mese.csv", index_col=0)["rendimento"]
-    assert np.allclose(salvata.to_numpy(), gc.to_numpy()) and (tmp_path / "serie" / "P073_miscela.csv").exists()
+    assert np.allclose(salvata.to_numpy(), gc.to_numpy())
+    # la miscela salvata è 3/4 la miscela della prova 25 e 1/4 la strategia, sui giorni in comune
+    misc = pd.read_csv(tmp_path / "serie" / "P073_miscela.csv", index_col=0, parse_dates=True)["rendimento"]
+    p25 = p001.carica_serie()["P025_miscela"]
+    comuni = p25.index.intersection(gc.index)
+    assert len(comuni) > 1000 and [d.date() for d in misc.index] == list(comuni)
+    assert np.allclose(misc.to_numpy(), 0.75 * p25.loc[comuni].to_numpy() + 0.25 * gc.loc[comuni].to_numpy())
     testo = (tmp_path / "P073_risultati.md").read_text()
     assert "# Prova 73 — risultati" in testo and "**Esito da sola**" in testo and "Esito della miscela" in testo
     assert "ambiguità chiuse così" in testo and "Righe del periodo chiuso tolte" in testo and "Condizione 6" in testo
     assert "A pesi uguali" in testo and "La forma intera dello studio" in testo and "L'esame con le frazioni di azione" in testo
     assert "Il 2020 a parte" in testo and "Il 2022 a parte" in testo and "I settori più presenti" in testo and "L'alfa contro lo SPY" in testo
+    assert "Il momento per azienda" in testo and "T010→T010N 2020-04-02→2020-04-03" in testo and "T011 dal 2019-03-20" in testo
+    assert "Senza il momento per cambio di simbolo** 13 titoli-mese" in testo and "dichiarazione di più di 400 giorni 0" in testo
+    assert "**Lo SPY con lo scarto misurato** (0.37 punti base di mediana, `dati/ESITO_CONTROLLI.md`): metà, 0.185 punti base" in testo
+    assert "T012 per T012N" in testo and "Giunte scartate dalla regola del 15%" in testo and "Simbolo di oggi nella composizione" in testo
     n = sum("SENZA_AZIONI" in m["senza_azioni"] for m in c["mesi"])
     assert "senza il numero di azioni" in testo and f"SENZA_AZIONI {n}" in testo and n > 50 and "I costi pagati" in testo
     assert "nan" not in testo.split("## L'esame da sola")[1].split("## Esito")[0]
@@ -484,8 +874,8 @@ def test_la_prova_finta_non_usa_la_rete_e_non_scrive_niente(tmp_path, monkeypatc
     monkeypatch.setattr(p001, "QUI", tmp_path)
     monkeypatch.setattr(p073, "RISULTATI", tmp_path / "P073_risultati.md")
     monkeypatch.setenv("STOCK_DATI_DIR", str(tmp_path / "dati"))
-    for nome in ("dtb3", "scarica", "prepara_titolo", "spy_vero", "fonti_vere", "settori_veri", "azioni_sec", "prezzi_veri",
-                 "spy_barre_vere"):
+    for nome in ("dtb3", "scarica", "prepara_titolo", "fonti_vere", "settori_veri", "azioni_sec", "prezzi_veri", "spy_barre_vere",
+                 "giorni_veri", "stacchi_veri"):
         monkeypatch.setattr(p073, nome, lambda *a, **k: pytest.fail("nella prova finta niente rete"))
     monkeypatch.setattr(requests.Session, "get", lambda *a, **k: pytest.fail("nella prova finta niente rete"))
     monkeypatch.setattr(requests, "get", lambda *a, **k: pytest.fail("nella prova finta niente rete"))
