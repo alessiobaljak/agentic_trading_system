@@ -1058,3 +1058,14 @@ def test_l_esecuzione_nel_testo_rimanda_agli_allargamenti():
                                 (notte, "notte", "«Il passo notte»")):
         assert base not in testi and base + banco.RIMANDI_ESECUZIONE[chiave] in testi and nome in banco.RIMANDI_ESECUZIONE[chiave]
     assert sum("**L'esecuzione**" in t for t in asta) == 1 and "mezze sedute" in banco.TESTO_C_INGRESSO_ASTA
+
+
+def test_brk_b_prende_lo_scarto_misurato_e_la_riga_dell_esame_mostra_il_conto_che_decide():
+    """Revisione del 10 dicembre 2026: BRK.B (misurato in ESITO_CONTROLLI.md, assente dall'universo) prende il suo scarto, come scritto
+    in BANCO.md; la riga di un esame mostra la probabilità come le crypto che decide e accanto il conto di prima."""
+    from stock.prove import banco
+    fondi = banco.scarti_misurati(banco.ESITO_SCARTI_FONDI)
+    assert "BRK.B" in fondi and "BRK.B" not in banco.scarti_misurati(banco.ESITO_SCARTI)
+    assert banco.costi_base(["BRK.B"])["BRK.B"].mezzo_scarto == pytest.approx(fondi["BRK.B"] / 2)
+    e = {"ast": {"sharpe_corretto": 0.12}, "crypto": {"conti": {"20 giorni": {"probabilita": 0.34}}}}
+    assert banco.corretto_di(e) == "0.34 come le crypto (prima 0.12)" and banco.corretto_di({"ast": {"sharpe_corretto": 0.5}}) == "0.50"

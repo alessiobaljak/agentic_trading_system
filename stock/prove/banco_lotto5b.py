@@ -7,8 +7,9 @@
 
 **Registrate** (forma D, rotazione fra fondi): I93 (la pressione degli speculatori nei future, dai rapporti della CFTC: i 7 fondi con la
 media di 52 settimane più alta, standardizzata dentro la sua classe), I106 (i flussi dei fondi a leva di ProShares, indice per indice:
-i 2 indici su cui gli scommettitori sono più pessimisti), I107 (gli stessi flussi su 32 sottostanti di tutte le classi, i 23 dell'elenco
-della scheda e i 9 della sua precisazione dell'8 dicembre 2026: i 5 più pessimisti; con il primo allargamento della forma D, `k`
+i 2 indici su cui gli scommettitori sono più pessimisti), I107 (gli stessi flussi su 34 sottostanti di tutte le classi, i 23 dell'elenco
+della scheda, i 9 della sua precisazione dell'8 dicembre 2026 e i 2 chiusi dopo il 2016 della decisione del 10 dicembre: i 6 più
+pessimisti; con il primo allargamento della forma D, `k`
 «variabile», per la regola della scheda «un sottostante entra solo nei mesi in cui tutti e due i suoi fondi hanno i dati»).
 
 **Non registrate** (`NON_REGISTRATE`, con l'allargamento del banco che serve): I98 (la forma D con il passo settimanale), I130 (la forma
@@ -234,11 +235,12 @@ AMBIGUITA: list[tuple[str, str]] = [
      "segnale). Un indice senza il segnale mette il mese in contanti (la regola della forma D; la scheda non dice altro)."),
     ("I107", "* **La forma e la scelta** (I107): la scheda vuole che **un sottostante entri solo nei mesi in cui tutti e due i suoi fondi "
      "hanno i dati**; la forma D con k fisso metterebbe invece in contanti tutto il mese. Per questo la I107 usa il primo allargamento "
-     "della forma D (`k` «variabile», `BANCO.md`, 8 dicembre 2026) solo per questa regola: il segnale dà sempre i **5 sottostanti con il "
-     "valore più basso fra quelli che lo hanno** (a pari valore in ordine alfabetico), pesi uguali per il 98% del conto; con meno di 5 "
-     "sottostanti con il segnale il mese sta in contanti (contato: la scheda vuole 5). Come nel resto della forma D, un fondo dei 23 senza "
-     "la chiusura del giorno mette il mese in contanti. Tutti i 64 fondi di ProShares hanno il file per tutto il periodo (8 dicembre "
-     "2026): nessun sottostante esce per un fondo chiuso. I fondi di settore di ProShares seguono gli indici Dow Jones dei settori, quelli "
+     "della forma D (`k` «variabile», `BANCO.md`, 8 dicembre 2026) solo per questa regola: il segnale dà sempre i **6 sottostanti con il "
+     "valore più basso fra quelli che lo hanno** (k = 6 dal 10 dicembre 2026, scheda sezione 7; a pari valore in ordine alfabetico), pesi "
+     "uguali per il 98% del conto; con meno di 6 sottostanti con il segnale il mese sta in contanti (contato). Come nel resto della forma D, un fondo dei 23 senza "
+     "la chiusura del giorno mette il mese in contanti. I 64 fondi delle 32 coppie quotate per tutto il periodo hanno il file fino al "
+     "2024; le due coppie chiuse (UMX/SMK il 13 settembre 2017, UXJ/JPX il 31 agosto 2016: decisione del 10 dicembre 2026) entrano fino alla "
+     "chiusura e poi il loro sottostante (EWW, EPP) esce dalla scelta. I fondi di settore di ProShares seguono gli indici Dow Jones dei settori, quelli "
      "SPDR gli indici S&P (la scheda)."),
     ("I107", "* **I 32 sottostanti** (I107, precisazione della scheda dell'8 dicembre 2026, prima del calcolo): vince la regola scritta "
      "(«ogni coppia ProShares a 2 volte del 2016 con un fondo non a leva sullo stesso sottostante», con il metro «vicino» della scheda), "
@@ -533,8 +535,8 @@ def flussi_degli_indici(vista: Vista, giorno: date, fondi: Sequence[str], p: Map
 
 
 def flussi_di_tutte_le_classi(vista: Vista, giorno: date, fondi: Sequence[str], p: Mapping[str, Any]) -> list[str] | None:
-    """Scheda I107: i 5 sottostanti con il segnale più basso fra quelli che lo hanno (a pari valore in ordine alfabetico); None con meno
-    di 5 (il mese in contanti)."""
+    """Scheda I107: i k (6 dal 10 dicembre 2026) sottostanti con il segnale più basso fra quelli che lo hanno (a pari valore in ordine
+    alfabetico); None con meno di k (il mese in contanti)."""
     v = {s: x for s, x in segnali_dei_flussi(vista, giorno, p, "I107").items() if s in set(fondi)}
     if len(v) < p["scelti"]:
         _segna("I107", "meno_di_k", {giorno})

@@ -220,7 +220,7 @@ AMBIGUITA: list[tuple[str, str]] = [   # (le forme a cui vale, il testo): nei ri
     ("ABCDE", "* **I costi** sono quelli della prova 70 (`p011.costi_per`) per ogni titolo e fondo, **anche per lo SPY**: per i simboli con lo "
      "scarto misurato metà della mediana più 0,5 punti base di slittamento: i titoli da `dati/ESITO_CONTROLLI_UNIVERSO.md`, lo SPY e il "
      "QQQ da `dati/ESITO_CONTROLLI.md` (0,37 e 0,56 punti base di mediana: precisazione dell'8 dicembre 2026, prima i due fondi pagavano la "
-     "lettura più cara); per gli altri, anche i fondi senza misura, 5 punti base più "
+     "lettura più cara; dallo stesso file anche BRK.B, misurato: precisazione del 10 dicembre); per gli altri, anche i fondi senza misura, 5 punti base più "
      "2; Interactive Brokers «fisso»; il prestito dei venduti allo scoperto 0,5% l'anno, ogni notte (diviso 252), sul valore venduto alla "
      "chiusura, anche per lo SPY venduto; i costi doppi raddoppiano tutto (`Costi.raddoppiati`: il prestito all'1%); senza costi, niente."),
     ("ABCDE", TESTO_ESECUZIONE),
@@ -1851,10 +1851,19 @@ def esame_dal(c: dict, tutte_o: Mapping[str, pd.Series], dal: date) -> dict | No
     return esame_da_sola(g, c["spy"][c["spy"].index >= dal], tutte_o, c["tassi_prova"], TRIMESTRI_DAL, CHIUSO_DAL)
 
 
+def corretto_di(e: dict) -> str:
+    """Lo Sharpe corretto di un esame in parole: la probabilità come le crypto (20 giorni) che decide dall'8 dicembre 2026, con il conto
+    di prima accanto; senza il conto nuovo solo quello di prima."""
+    cr = e.get("crypto")
+    if not cr:
+        return f"{e['ast']['sharpe_corretto']:.2f}"
+    return f"{cr['conti']['20 giorni']['probabilita']:.2f} come le crypto (prima {e['ast']['sharpe_corretto']:.2f})"
+
+
 def riga_esame(e: dict) -> str:
     """Un esame da sola in una riga: le quattro condizioni e l'esito."""
     return (f"Sharpe oltre i contanti con i costi {sr(e['go']['costi']):.2f} contro {sr(e['spy_o']):.2f} dello SPY sugli stessi giorni; "
-            f"Sharpe corretto {e['ast']['sharpe_corretto']:.2f}; con i costi doppi {sr(e['go']['costi doppi']):.2f}; trimestri in guadagno "
+            f"Sharpe corretto {corretto_di(e)}; con i costi doppi {sr(e['go']['costi doppi']):.2f}; trimestri in guadagno "
             f"{sum(x > 0 for x in e['q'])} su {len(e['q'])} ({e['quota']:.0%}) → {esito(e['passa'])}")
 
 
