@@ -64,7 +64,7 @@ from stock.universo import costruisci
 
 FINO = date(2024, 12, 31)                # l'ultimo giorno che si usa: dal 1° gennaio 2025 è il periodo chiuso
 CHIUSO_DAL = date(2025, 1, 1)
-CONTO_DAL = date(2016, 1, 1)             # il conto parte alla chiusura del 31 dicembre 2015: la serie dal primo giorno di borsa del 2016
+CONTO_DAL = date(2016, 1, 5)             # il conto parte alla prima chiusura di Alpaca, il 4 gennaio 2016: la serie dal 5 (10 dicembre 2026)
 PRIMO_MESE, ULTIMO_MESE = (2016, 1), (2024, 12)
 PRIMA_FINESTRA = (2017, 2)               # la prima finestra con le posizioni (precisazioni dell'8 dicembre): i mesi prima in contanti
 CALENDARIO_DAL = date(2015, 11, 2)       # il calendario di Alpaca si chiede da qui (come la prova 70), per il confronto con lo SPY

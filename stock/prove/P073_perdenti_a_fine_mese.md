@@ -243,3 +243,5 @@ che finisce nei risultati). Sono scelte della sessione principale.
 ### Precisazione del 10 dicembre 2026, dopo il primo lancio fermato prima di ogni calcolo
 
 Il primo lancio (10 dicembre 2026, 21:23 UTC) si è fermato al controllo dei giorni: le barre di Alpaca dello SPY cominciano il **4 gennaio 2016**, non c'è la chiusura del 31 dicembre 2015 che le precisazioni chiedevano. Il conto parte quindi dalla **prima chiusura disponibile** (4 gennaio 2016) e la serie dal giorno dopo; lo SPY dell'esame sugli stessi giorni (la proposta del primo revisore: «il 31 dicembre 2015 o l'ultima chiusura disponibile»). Non cambia niente dell'esame: fino alla prima finestra (febbraio 2017) il conto è tutto in contanti. Nessun risultato è stato calcolato prima di questa riga.
+
+Il secondo lancio (21:30 UTC) si è fermato a un secondo controllo, sempre prima di ogni calcolo: la serie cominciava ancora il 4 gennaio. Ora il conto parte alla chiusura del 4 gennaio 2016 e **la serie comincia il 5 gennaio 2016** (`CONTO_DAL`), con lo SPY dell'esame dalla stessa chiusura.

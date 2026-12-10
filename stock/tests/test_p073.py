@@ -801,7 +801,7 @@ def test_il_programma_intero_su_dati_finti(tmp_path, monkeypatch):
     c = tenuto["c"]
     assert c["tassi_prova"].index.max() == date(2024, 12, 31) and c["tassi"].index.max() == date(2025, 6, 2)
     gc = c["g"]["costi"]
-    assert gc.index.min() == date(2016, 1, 4) and gc.index.max() == date(2024, 12, 31) == c["fine"]     # il conto dal 2016
+    assert gc.index.min() == date(2016, 1, 5) and gc.index.max() == date(2024, 12, 31) == c["fine"]     # il conto dalla prima chiusura di Alpaca (4 gennaio 2016)
     z = c["zero"]["costi"]
     assert (z[[d < date(2017, 2, 1) for d in z.index]] == 0).all()          # da gennaio 2016 a gennaio 2017 in contanti, come scritto
     # i prezzi dal 2 novembre 2015: la prima finestra resta febbraio 2017, la serie comincia il 4 gennaio 2016, e il primo giorno non ha
@@ -811,7 +811,7 @@ def test_il_programma_intero_su_dati_finti(tmp_path, monkeypatch):
     assert (p073.oltre_i_contanti(gc, c["tassi_prova"])[[d < date(2017, 2, 1) for d in gc.index]].abs() < 1e-15).all()
     # lo SPY dell'esame dal giorno di borsa prima: gli stessi giorni della serie, il primo compreso
     assert c["spy"].index.equals(gc.index)
-    assert c["spy"].iloc[0] == pytest.approx(c["spy_rett"][date(2016, 1, 4)] / c["spy_rett"][date(2015, 12, 31)] - 1)
+    assert c["spy"].iloc[0] == pytest.approx(c["spy_rett"][date(2016, 1, 5)] / c["spy_rett"][date(2016, 1, 4)] - 1)
     k = c["cond6"]
     assert k["n"] == 95 and k["passa"] and k["a"].mean() < k["b"].mean() < 0      # l'effetto messo nei dati si vede
     r = c["out"]["costi"]
