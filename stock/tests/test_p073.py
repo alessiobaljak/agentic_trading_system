@@ -76,8 +76,9 @@ def test_i_giorni_dello_spy_completi_o_ci_si_ferma():
         p073.controlla_calendario([d for d in buono if not date(2020, 3, 2) <= d <= date(2020, 3, 9)])
     with pytest.raises(SystemExit, match="31 dicembre 2024"):
         p073.controlla_calendario(buono[:-1])
-    with pytest.raises(SystemExit, match="31 dicembre 2015"):                # senza la chiusura del 2015: lo SPY dell'esame non parte
-        p073.controlla_calendario(feriali("2016-01-04", "2024-12-31"))
+    with pytest.raises(SystemExit, match="4 gennaio 2016"):                  # le barre devono cominciare entro il primo giorno di Alpaca
+        p073.controlla_calendario(feriali("2016-01-05", "2024-12-31"))
+    p073.controlla_calendario(feriali("2016-01-04", "2024-12-31"))   # le barre di Alpaca cominciano qui (10 dicembre 2026)
     # i giorni dello SPY devono essere quelli del calendario di Alpaca: un lunedì in meno (buco di 4 giorni) o un giorno in più fermano
     alp = feriali("2015-11-02", "2024-12-31")
     p073.confronta_calendario(buono, alp)

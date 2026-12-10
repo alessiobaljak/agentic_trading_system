@@ -130,7 +130,7 @@ QUOTA = 0.95                             # venduti i perdenti per il 95% del con
 QUOTA_INTERA = 0.475                     # da leggere: la forma intera dello studio, 47,5% per lato
 SOGLIA_SENZA_AZIONI = 0.20               # oltre il 20% dei perdenti senza il numero di azioni: il mese si fa lo stesso, e si scrive
 BUCO_MASSIMO = timedelta(days=5)         # un buco più lungo nei giorni dello SPY sposterebbe τ−k: il programma si ferma
-INIZIO_ENTRO = date(2015, 12, 31)        # i giorni dello SPY devono avere la chiusura del 31 dicembre 2015 (il conto e lo SPY dell'esame)
+INIZIO_ENTRO = date(2016, 1, 4)          # il primo giorno con le barre di Alpaca (10 dicembre 2026: non hanno il 2015); il conto parte da lì
 SPY = "SPY"
 ANNI_A_PARTE = (2020, 2022)
 PB = 1e4                                 # da proporzione a punti base
@@ -298,13 +298,12 @@ def controlla_fino(giorni: Iterable[date], cosa: str) -> None:
 
 
 def controlla_calendario(cal: Sequence[date]) -> None:
-    """I giorni dello SPY devono avere la chiusura del 31 dicembre 2015 (il conto parte da lì, e lo SPY dell'esame comincia da lì) e
-    arrivare al 31 dicembre 2024, senza buchi di più di 5 giorni di calendario: altrimenti τ−k si sposterebbe senza dirlo, e ci si
+    """I giorni dello SPY devono cominciare entro il 4 gennaio 2016 (il primo giorno delle barre di Alpaca: il conto parte dalla prima
+    chiusura, e lo SPY dell'esame dagli stessi giorni; precisazione del 10 dicembre 2026) e arrivare al 31 dicembre 2024, senza buchi di più di 5 giorni di calendario: altrimenti τ−k si sposterebbe senza dirlo, e ci si
     ferma."""
     if not cal or cal[0] > INIZIO_ENTRO or cal[-1] != FINO:
-        raise SystemExit(f"prova 73 fermata: i giorni dello SPY di Alpaca non vanno dal 31 dicembre 2015 (o prima) al 31 dicembre 2024 "
-                         f"({cal[0] if cal else '—'} → {cal[-1] if cal else '—'}): senza la chiusura del 31 dicembre 2015 lo SPY "
-                         "dell'esame non avrebbe il primo giorno della serie")
+        raise SystemExit(f"prova 73 fermata: i giorni dello SPY di Alpaca non vanno dal 4 gennaio 2016 (o prima) al 31 dicembre 2024 "
+                         f"({cal[0] if cal else '—'} → {cal[-1] if cal else '—'})")
     buchi = [(a, b) for a, b in pairwise(cal) if b - a > BUCO_MASSIMO]
     if buchi:
         raise SystemExit(f"prova 73 fermata: nei giorni dello SPY ci sono {len(buchi)} buchi di più di {BUCO_MASSIMO.days} giorni (il "

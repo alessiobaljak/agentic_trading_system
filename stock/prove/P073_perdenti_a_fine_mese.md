@@ -239,3 +239,7 @@ che finisce nei risultati). Sono scelte della sessione principale.
   pesi riportati al 4° giorno anche quando (a) sta fra le due versioni di (b); la serie della miscela è 3/4 la miscela della prova 25 e
   1/4 la strategia sui giorni in comune; con il calendario finto dal 2 novembre 2015 la prima finestra resta febbraio 2017, la serie
   comincia il 4 gennaio 2016 e il primo giorno ha un guadagno oltre i contanti uguale a zero.
+
+### Precisazione del 10 dicembre 2026, dopo il primo lancio fermato prima di ogni calcolo
+
+Il primo lancio (10 dicembre 2026, 21:23 UTC) si è fermato al controllo dei giorni: le barre di Alpaca dello SPY cominciano il **4 gennaio 2016**, non c'è la chiusura del 31 dicembre 2015 che le precisazioni chiedevano. Il conto parte quindi dalla **prima chiusura disponibile** (4 gennaio 2016) e la serie dal giorno dopo; lo SPY dell'esame sugli stessi giorni (la proposta del primo revisore: «il 31 dicembre 2015 o l'ultima chiusura disponibile»). Non cambia niente dell'esame: fino alla prima finestra (febbraio 2017) il conto è tutto in contanti. Nessun risultato è stato calcolato prima di questa riga.
