@@ -52,3 +52,35 @@ che resta non copre i costi.
 * **Il segnale grezzo, non standardizzato** fra le classi (come le classifiche dello studio): i fondi piccoli hanno variazioni grandi e
   finiranno più spesso agli estremi.
 * **Solo il lato comprato** (la forma D).
+* **Precisazione prima del calcolo (8 dicembre 2026, decisa dalla sessione principale dopo la revisione separata del lotto 5b): vince
+  la regola scritta, non l'elenco.** La regola è quella del primo punto qui sopra: «ogni coppia ProShares a 2 volte del 2016 con un fondo
+  non a leva sullo stesso sottostante», con il metro «vicino, non uguale» che la scheda già usa (USO per UCO e SCO, gli SPDR per i
+  settori del Dow Jones). L'elenco di 23 ne lasciava fuori nove, che quindi **entrano**:
+  * con lo stesso indice: IEF (UST, PST), EWZ (UBR, BZQ), VGK (UPV, EPV), IBB (BIB, BIS);
+  * con il metro «vicino»: UNG (BOIL, KOLD), XLI (UXI, SIJ), XLP (UGE, SZK), XLY (UCC, SCC), SOXX (USD, SSG).
+
+  I sottostanti diventano **32** (64 fondi di ProShares). **La condizione «del 2016» è stata controllata l'8 dicembre 2026** sui file
+  storici di ProShares (lo stesso indirizzo del caricatore; chieste solo le ultime righe di ogni file, le più vecchie, e la data della
+  riga più recente, senza usare né salvare i valori): la prima riga di ogni file è prima del 1° gennaio 2016, quindi tutte e due le
+  metà di ogni coppia erano quotate quel giorno: UXI, SIJ, UGE, SZK, UCC, SCC, USD e SSG dal 29 gennaio 2007; PST dal 28 aprile 2008;
+  BZQ ed EPV dal 16 giugno 2009; UST dal 19 gennaio 2010; BIB e BIS dal 7 aprile 2010; UBR e UPV dal 27 aprile 2010; BOIL e KOLD dal 4
+  ottobre 2011. La riga più recente di tutti i 18 file è del 7 dicembre 2026: nessuno dei 18 fondi ha chiuso prima della fine del
+  periodo. I nomi nei file sono «ProShares Ultra …» per il fondo al rialzo e «ProShares UltraShort …» per quello al ribasso; il caricatore
+  ora lo controlla su ogni riga e si ferma se non è così (revisione del lotto 5b).
+  **Due domande aperte per la sessione principale, prima del calcolo** (qui non decise):
+  * **k:** la sezione 2 dice «k = 5 (un quinto dei 23 sottostanti, arrotondato)». Il programma tiene k = 5, come scritto; con 32
+    sottostanti un quinto, arrotondato, sarebbe 6.
+  * **Altre coppie trovate nello stesso controllo**, quotate il 1° gennaio 2016 ma chiuse dopo: UMX/SMK (MSCI Messico, il fondo non a
+    leva sarebbe EWW; ultima riga del file il 13 settembre 2017), UXJ/JPX (MSCI Pacifico senza il Giappone, EPP; ultima riga il 31 agosto
+    2016), UCD/CMD (Bloomberg Commodity; ultima riga il 31 agosto 2016; un fondo non a leva sullo stesso indice non è noto: DJP è una
+    nota, non un fondo). Con la regola, le prime due entrerebbero fino alla chiusura (la sezione 4: «quei sottostanti escono dalla data
+    di chiusura»). LTL/TLL no: l'ultima riga di TLL è del 29 settembre 2015. Oggi non sono nel programma.
+* **Decise dalla sessione principale il 10 dicembre 2026, prima del calcolo («vince la regola», come sopra):**
+  * **k = 6**: un quinto dei sottostanti, arrotondato, come dice la sezione 2 per i 23 di allora; con le coppie della regola sono 34, un
+    quinto 6,8: si tiene **6** (un quinto dei 32 con i dati quasi tutto il periodo; le due coppie chiuse contano solo fino alla
+    chiusura). Se in un mese i sottostanti con il segnale sono meno di 6, il mese sta in contanti, come già per k = 5, e si conta.
+  * **Entrano anche le due coppie chiuse dopo il 2016**, fino alla chiusura (tenerle fuori vorrebbe dire scegliere i sopravvissuti):
+    EWW (UMX, SMK) e EPP (UXJ, JPX). I file storici di ProShares ci sono ancora (controllati il 10 dicembre 2026, solo date e nomi):
+    UMX dal 27 aprile 2010 e SMK dal 16 giugno 2009 al 13 settembre 2017; UXJ dal 27 aprile 2010 e JPX dal 16 giugno 2009 al 31
+    agosto 2016; i nomi sono «ProShares Ultra …» e «ProShares UltraShort …». Dopo la chiusura quel sottostante esce dalla scelta.
+    UCD/CMD resta fuori (nessun fondo non a leva sullo stesso indice), LTL/TLL anche (chiusa prima del 2016).

@@ -29,7 +29,7 @@ from stock.prove.p032 import campionamento, t_di
 from stock.prove.p035 import dd, sr, tot
 from stock.prove.p054 import contanti, dtb3, spy, trimestri
 from stock.prove.riesame_contanti import oltre_i_contanti
-from stock.simulatore import asticella
+from stock.simulatore import asticella, conto_crypto
 
 STUDIO = (date(1994, 1, 3), date(2015, 12, 31))       # gli anni degli studi: si leggono con lo stesso esame, non decidono
 RICERCA = (date(2016, 1, 4), date(2024, 12, 31))      # decide
@@ -285,14 +285,19 @@ def oltre(serie: Mapping[str, pd.Series], tassi: pd.Series) -> dict[str, pd.Seri
 def esame_da_sola(g: Mapping[str, pd.Series], spy_r: pd.Series, tutte_o: Mapping[str, pd.Series], tassi: pd.Series, dal: date,
                   al_escluso: date) -> dict:
     """Le quattro condizioni, con ogni Sharpe, il t, i trimestri e l'asticella oltre i contanti: (1) Sharpe con i costi più alto dello
-    SPY sugli stessi giorni; (2) Sharpe corretto ≥ soglia con tutte le serie del conto (`tutte_o`, già oltre i contanti); (3) Sharpe
-    con i costi doppi sopra zero; (4) almeno il 60% dei trimestri in guadagno."""
+    SPY sugli stessi giorni; (2) Sharpe corretto ≥ soglia con tutte le serie del conto (`tutte_o`, già oltre i contanti): dall'8
+    dicembre 2026 contato come le crypto (`conto_crypto`, 20 giorni di borsa di ritardo; decisione del proprietario, `METODO.md`,
+    sezione 1), il conto di prima (`ast`) accanto; (3) Sharpe con i costi doppi sopra zero; (4) almeno il 60% dei trimestri in
+    guadagno."""
     go, spy_o = oltre(g, tassi), oltre_i_contanti(spy_r, tassi)
     ast = asticella.sharpe_corretto(go["costi"], tutte_o)
+    cr = conto_crypto.come_le_crypto(go["costi"], tutte_o)
     q = trimestri(go["costi"], dal, al_escluso)
     quota = sum(x > 0 for x in q) / len(q) if q else float("nan")
-    condizioni = [sr(go["costi"]) > sr(spy_o), ast["sharpe_corretto"] >= asticella.SOGLIA, sr(go["costi doppi"]) > 0, quota >= 0.6]
-    return {"go": go, "spy_o": spy_o, "ast": ast, "q": q, "quota": quota, "condizioni": condizioni, "passa": all(condizioni)}
+    condizioni = [sr(go["costi"]) > sr(spy_o), conto_crypto.probabilita_che_decide(cr) >= asticella.SOGLIA, sr(go["costi doppi"]) > 0,
+                  quota >= 0.6]
+    return {"go": go, "spy_o": spy_o, "ast": ast, "crypto": cr, "q": q, "quota": quota, "condizioni": condizioni,
+            "passa": all(condizioni), "passa_prima": all([condizioni[0], ast["sharpe_corretto"] >= asticella.SOGLIA, *condizioni[2:]])}
 
 
 def esame_miscela(gc: pd.Series, g2: pd.Series, miscela: pd.Series, spy_r: pd.Series, tassi: pd.Series) -> dict:

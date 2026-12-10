@@ -289,3 +289,35 @@ def test_la_prova_finta_non_usa_la_rete_e_non_scrive_niente(tmp_path, monkeypatc
     assert "PROVA LOCALE con dati finti" in out and len(out.strip().split("\n")) <= 20
     assert not (tmp_path / "P059_risultati.md").exists()
     assert sorted(x.name for x in (tmp_path / "serie").iterdir()) == prima
+
+
+def test_la_condizione_2_la_decide_il_conto_come_le_crypto(monkeypatch):
+    """Decisione del proprietario dell'8 dicembre 2026 (`METODO.md`, sezione 1): la condizione (2) la decide la probabilità contata come
+    le crypto con 20 giorni di borsa di ritardo; il conto di prima resta accanto («ast», «passa_prima»)."""
+    from stock.prove import banco
+    from stock.simulatore import conto_crypto
+    assert banco.come_le_crypto is conto_crypto.come_le_crypto       # lo stesso conto del banco (che prima era solo da leggere)
+    cal = feriali("2015-12-31", "2024-12-31")
+    tassi = pd.Series(0.0, index=feriali("2015-01-02", "2024-12-31"))
+    rng = np.random.default_rng(80)
+    g = pd.Series(rng.normal(8e-4, 0.005, len(cal)), index=cal)       # Sharpe alto: (1), (3) e (4) passano
+    spy_r = pd.Series(rng.normal(1e-4, 0.01, len(cal)), index=cal)
+    serie = {"costi": g, "costi doppi": g - 1e-6, "senza costi": g + 1e-6}
+    tutte_o = {f"x{i}": pd.Series(rng.normal(0, 0.01, len(cal)), index=cal) for i in range(6)}
+    vero = conto_crypto.come_le_crypto
+
+    def finto(p_nuova, p_prima):
+        def come(candidata, tutte, rho=0.5):
+            cr = vero(candidata, tutte, rho)
+            cr["conti"]["20 giorni"]["probabilita"] = p_nuova
+            return cr
+        monkeypatch.setattr(conto_crypto, "come_le_crypto", come)
+        monkeypatch.setattr(asticella, "sharpe_corretto",
+                            lambda candidata, tutte: {"sharpe_corretto": p_prima, "t_sharpe": 0.0})
+        return p059.esame_da_sola(serie, spy_r, tutte_o, tassi, date(2016, 1, 1), date(2025, 1, 1))
+    e = finto(0.85, 0.10)                                              # nuovo sopra, vecchio sotto: (2) passa
+    assert e["condizioni"][1] and e["passa"] and not e["passa_prima"] and e["crypto"]["conti"]["20 giorni"]["probabilita"] == 0.85
+    e = finto(0.10, 0.85)                                              # al contrario: (2) non passa
+    assert not e["condizioni"][1] and not e["passa"] and e["passa_prima"]
+    e = finto(0.80, 0.0)                                               # la soglia 0,80 compresa
+    assert e["condizioni"][1]

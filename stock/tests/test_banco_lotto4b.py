@@ -431,6 +431,20 @@ def test_i95_le_decisioni_su_cor3m_ricostruito_si_contano(monkeypatch):
     assert "ricostruiti dopo dalla CBOE" in "; ".join(l4.INFO["I95"]) and "I95" not in l4.CONTATI      # i conteggi ripartono
 
 
+def test_i95_l_esame_accanto_comincia_dopo_la_prima_decisione_su_un_valore_pubblicato(monkeypatch):
+    """Revisione del banco dell'8 dicembre 2026: la posizione di luglio 2021 viene dalla decisione del 30 giugno (COR3M ricostruito);
+    l'esame accanto comincia il giorno di borsa dopo la prima decisione dal 1° luglio 2021 (il 2 agosto 2021 con i giorni veri)."""
+    cal = feriali("2021-05-03", "2021-09-30")
+    decisioni = banco.giorni_della_decisione(cal, "mese", dal=date(2021, 5, 1))
+    assert l4.inizio_pubblicato(decisioni) == date(2021, 8, 2)
+    assert l4.inizio_pubblicato([d for d in decisioni if d[0] < date(2021, 7, 1)]) is None
+    visti = []
+    monkeypatch.setattr(banco, "esame_dal", lambda c, tutte, dal: visti.append(dal) or {"passa": True})
+    c = {"decisioni": decisioni}
+    assert l4.esame_pubblicato(c, {"tutte_o": {}}) == {"passa": True} and visti == [date(2021, 8, 2)]
+    assert l4.esame_pubblicato({"decisioni": decisioni[:1]}, {"tutte_o": {}}) is None and visti == [date(2021, 8, 2)]
+
+
 # --- I99: le obbligazioni e la borsa --------------------------------------------------------------------------------------------------
 def dati_i99(monkeypatch, spy_d: float, ief_d: float, tasso: float = 0.0, togli: tuple = ()):
     cal = feriali("2015-11-02", "2016-02-29")
@@ -631,9 +645,9 @@ def test_ogni_idea_registrata_gira_con_la_prova_finta(codice):
     testo = "\n".join(out["testo"])
     accanto = testo[testo.index("## Da leggere accanto"):testo.index("## Esito")]
     if codice == "I95":                         # accanto e vicino all'esito: l'esame sul solo periodo pubblicato di COR3M
-        assert "L'esame da sola sul solo periodo pubblicato** (dal 2021-07-01 al 2024-12-31" in accanto
+        assert "L'esame da sola sul solo periodo pubblicato** (dal 2021-08-02 al 2024-12-31" in accanto      # dopo la decisione del 30 luglio
         assert "decisioni prima del luglio 2021 66 su 107" in accanto
-        assert "Sul solo periodo in cui COR3M era pubblicato" in testo[testo.index("## Esito"):]
+        assert "Sul solo periodo in cui COR3M era pubblicato (dal 2021-08-02" in testo[testo.index("## Esito"):]
         assert "ricostruito dopo dalla CBOE (la decisione resta sul periodo intero): 66" in testo
     if codice == "I94":
         assert "variazione mese su mese più grande del credito" in testo and "dal mese del salto più grande di FINRA" in testo

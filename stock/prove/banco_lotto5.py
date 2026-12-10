@@ -119,8 +119,8 @@ AMBIGUITA: list[tuple[str, str]] = [
      "fondi (`coppia`, come la prova 63): **ANGL comprato e HYG venduto allo scoperto, il 50% del valore del conto ciascuno**, nessun "
      "segnale e nessun parametro (la scheda). L'ingresso all'apertura del primo giorno di borsa del 2016 (la scheda: «si parte "
      "all'apertura del primo giorno di borsa di gennaio 2016»), con le azioni calcolate sulle chiusure del 31 dicembre 2015; i riporti a "
-     "metà all'asta di chiusura dell'ultimo giorno di borsa di ogni mese da gennaio a novembre 2024, con le chiusure di quel giorno (solo "
-     "la taglia); a fine dicembre 2024 la chiusura di tutto del banco."),
+     "metà all'asta di chiusura dell'ultimo giorno di borsa di ogni mese da gennaio 2016 a novembre 2024 (107 riporti), con le chiusure "
+     "di quel giorno (solo la taglia); a fine dicembre 2024 la chiusura di tutto del banco."),
     ("I97", "* **I dati e i costi** (I97): le barre e le chiusure rettificate di Alpaca di ANGL e HYG (le cedole mensili dentro: le "
      "incassa il comprato, le paga il venduto) e dello SPY per l'esame; nessun caricatore nuovo. I costi del banco per ogni ordine all'asta "
      "(`p011.costi_per`: per un fondo senza lo scarto misurato 5 punti base più 2) e il prestito di HYG allo 0,5% l'anno ogni notte, 1% con "

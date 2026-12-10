@@ -146,7 +146,7 @@ def righe_esito(codice: str, c: dict, e: dict) -> list[str]:
         return []
     fondo = c.get("fondo", "SHY")
     k = c["base"][fondo]
-    misurato = fondo in banco.scarti_misurati(banco.ESITO_SCARTI)
+    misurato = fondo in banco.scarti_del_banco()
     gc = c["g"]["costi"]
     ordini = len(c["out"]["costi"].esecuzioni)
     anni = max((gc.index.max() - gc.index.min()).days / 365.25, 1 / 365.25)

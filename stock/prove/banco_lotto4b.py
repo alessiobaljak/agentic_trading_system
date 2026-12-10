@@ -152,7 +152,10 @@ AMBIGUITA: list[tuple[str, str]] = [
      "chiusura sono uguali fino al 16 aprile 2021). Le decisioni prima del luglio 2021 leggono un valore che allora non era pubblico, e "
      "le mediane fino al 2024 hanno fine mese di prima. **La decisione resta sul periodo intero**, come dice la scheda; si contano le "
      "decisioni prima del luglio 2021 (e quelle dopo con fine mese ricostruite nella mediana) e accanto, da leggere e senza cambiare "
-     "l'esito, c'è l'esame da sola rifatto sul solo periodo pubblicato (dal 1° luglio 2021 al 31 dicembre 2024)."),
+     "l'esito, c'è l'esame da sola rifatto sul solo periodo pubblicato, fino al 31 dicembre 2024. **Comincia dal giorno di borsa dopo la "
+     "prima decisione dal 1° luglio 2021** (la decisione del 30 luglio 2021, gli ordini del 2 agosto), non dal 1° luglio come scrive la "
+     "scheda: la posizione di tutto luglio 2021 viene dalla decisione del 30 giugno, presa su un valore ricostruito (revisione del banco "
+     "dell'8 dicembre 2026; è una lettura accanto e non cambia l'esito)."),
     ("I99", "* **I prezzi del segnale** (I99): le chiusure rettificate di Yahoo (`yahoo.prezzi`, colonna «rettificata») dello SPY e "
      "dell'IEF, chieste dal 1° gennaio 2009 al 31 dicembre 2024, nella vista con la data del giorno. Il rapporto fra due chiusure "
      "rettificate non dipende dai dividendi dopo (la rettifica di Yahoo è moltiplicativa). Gli ordini restano quelli del banco (Alpaca)."),
@@ -473,11 +476,19 @@ def correlazione_attesa(vista: Vista, giorno: date, p: Mapping[str, Any]) -> boo
     return oggi[0] >= med
 
 
+def inizio_pubblicato(decisioni) -> date | None:
+    """I95: il primo giorno della posizione decisa su un valore di COR3M pubblicato, cioè il giorno di borsa dopo la prima decisione dal
+    1° luglio 2021 in poi (con i giorni veri: la decisione del 30 luglio 2021, gli ordini del 2 agosto). La posizione di luglio 2021 viene
+    dalla decisione del 30 giugno, su un valore ricostruito (revisione del banco, 8 dicembre 2026). None senza una decisione così."""
+    return next((dopo for giorno, dopo in decisioni if giorno >= COR3M_PUBBLICATO), None)
+
+
 def esame_pubblicato(c: dict, e: dict) -> dict | None:
-    """I95, da leggere e senza cambiare l'esito: l'esame da sola rifatto sul solo periodo in cui COR3M era pubblicato (dal 1° luglio
-    2021), una volta per calcolo."""
+    """I95, da leggere e senza cambiare l'esito: l'esame da sola rifatto sul solo periodo in cui la posizione viene da un valore di COR3M
+    pubblicato (`inizio_pubblicato`: dal 2 agosto 2021 con i giorni veri), una volta per calcolo."""
     if "esame_pubblicato" not in c:
-        c["esame_pubblicato"] = banco.esame_dal(c, e["tutte_o"], COR3M_PUBBLICATO) if "tutte_o" in e else None
+        dal = inizio_pubblicato(c["decisioni"])
+        c["esame_pubblicato"] = banco.esame_dal(c, e["tutte_o"], dal) if "tutte_o" in e and dal is not None else None
     return c["esame_pubblicato"]
 
 
@@ -493,7 +504,10 @@ def righe_accanto(codice: str, c: dict, e: dict) -> list[str]:
     if ep is None:
         return [testa + "; sul solo periodo pubblicato meno di 60 giorni: niente esame."]
     gp = ep["go"]["costi"]
-    return [testa + f". **L'esame da sola sul solo periodo pubblicato** (dal {gp.index.min()} al {gp.index.max()}, {len(gp)} giorni): "
+    return [testa + f". **L'esame da sola sul solo periodo pubblicato** (dal {gp.index.min()} al {gp.index.max()}, {len(gp)} giorni; "
+            "dal giorno di borsa dopo la prima decisione su un valore pubblicato, perché la posizione di luglio 2021 viene dalla decisione "
+            "del 30 giugno su un valore ricostruito; le mediane di 60 fine mese hanno fine mese ricostruite fino alla fine del periodo, "
+            "contate sopra in «mediana ricostruita»): "
             + banco.riga_esame(ep) + "."]
 
 
@@ -504,8 +518,8 @@ def righe_esito(codice: str, c: dict, e: dict) -> list[str]:
     ep = esame_pubblicato(c, e)
     if ep is None:
         return []
-    return [f"* Sul solo periodo in cui COR3M era pubblicato (dal 1° luglio 2021; da leggere, non decide): da sola "
-            f"{banco.esito(ep['passa'])}"
+    return [f"* Sul solo periodo in cui COR3M era pubblicato (dal {ep['go']['costi'].index.min()}, il giorno di borsa dopo la prima "
+            f"decisione su un valore pubblicato; da leggere, non decide): da sola {banco.esito(ep['passa'])}"
             + ("; **un sì che regge solo sugli anni ricostruiti va detto al revisore e al proprietario**" if e["passa"] and not ep["passa"]
                else "") + "."]
 

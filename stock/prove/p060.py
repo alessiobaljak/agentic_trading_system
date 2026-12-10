@@ -406,6 +406,23 @@ def righe_dei_dati(c: dict) -> list[str]:
     ]
 
 
+def riga_sharpe_corretto(e: dict) -> str:
+    """La riga della condizione (2): dall'8 dicembre 2026 decide il conto come le crypto (`conto_crypto`, 20 giorni di borsa di ritardo;
+    `METODO.md`, sezione 1); il conto di prima accanto. Un esame senza il conto nuovo (calcolato prima) mostra solo quello di prima."""
+    ast = e["ast"]
+    prima = (f"lo Sharpe annuo del migliore fra prove senza vantaggio {ast['soglia_giornaliera'] * np.sqrt(252):.2f}; gruppi "
+             f"{ast['gruppi']}, di cui {ast['gruppi_perdenti']} perdenti fuori dalla varianza; con tutti i gruppi nella varianza "
+             f"{ast['sharpe_corretto_tutti']:.2f}; t dello Sharpe {ast['t_sharpe']:.2f}")
+    cr = e.get("crypto")
+    if not cr:
+        return f"| **2.** Sharpe corretto (soglia {asticella.SOGLIA:.2f}) | {ast['sharpe_corretto']:.2f} ({prima}) | — |"
+    k = cr["conti"]["20 giorni"]
+    return (f"| **2.** Sharpe corretto (soglia {asticella.SOGLIA:.2f}), contato come le crypto (decide dall'8 dicembre 2026) | "
+            f"**{k['probabilita']:.2f}** (20 giorni di borsa di ritardo: {k['giorni_efficaci']} giorni efficaci, t robusto {k['t']:.2f}; "
+            f"gruppi {cr['gruppi']}, fuori dalla varianza {cr['fuori_perdenti']} sotto −3 e {cr['fuori_vincenti']} sopra +3); il conto di "
+            f"prima {ast['sharpe_corretto']:.2f} ({prima}) | — |")
+
+
 def tabella(c: dict, e: dict) -> list[str]:
     g, go, ast, sp = c["g"], e["go"], e["ast"], c["spy"]
     gc = g["costi"]
@@ -416,10 +433,7 @@ def tabella(c: dict, e: dict) -> list[str]:
              f"{tot(g['costi doppi']):+.1%} | {tot(sp):+.1%} |"),
             (f"| **1.** Sharpe annuo oltre i contanti, con i costi | **{sr(go['costi']):.2f}** (senza costi {sr(go['senza costi']):.2f}) "
              f"| {sr(e['spy_o']):.2f} |"),
-            (f"| **2.** Sharpe corretto (soglia {asticella.SOGLIA:.2f}) | {ast['sharpe_corretto']:.2f} (lo Sharpe annuo del migliore fra "
-             f"prove senza vantaggio {ast['soglia_giornaliera'] * np.sqrt(252):.2f}; gruppi {ast['gruppi']}, di cui "
-             f"{ast['gruppi_perdenti']} perdenti fuori dalla varianza; con tutti i gruppi nella varianza "
-             f"{ast['sharpe_corretto_tutti']:.2f}; t dello Sharpe {ast['t_sharpe']:.2f}) | — |"),
+            riga_sharpe_corretto(e),
             f"| **3.** Sharpe oltre i contanti con i costi doppi (> 0) | {sr(go['costi doppi']):.2f} | — |",
             (f"| **4.** Trimestri in guadagno oltre i contanti (60%) | {sum(x > 0 for x in e['q'])} su {len(e['q'])} ({e['quota']:.0%}) "
              "| — |"),

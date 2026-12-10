@@ -61,3 +61,20 @@ per giro; t atteso con i costi **da +1 a −3**.
 * **La misura dell'esercizio anticipato delle opzioni** (Sperling e Schlie, solo su SSRN) non si usa: chiede i dati delle opzioni sui
   titoli (OCC, OptionMetrics), a pagamento con un abbonamento istituzionale (prezzo non verificato).
 * **Le chiusure di Alpaca** possono differire da quelle ufficiali (prova 25c): si usano quelle dell'archivio, come tutte le prove sui titoli.
+* **Precisazione prima del calcolo (8 dicembre 2026, decisa dalla sessione principale dopo la revisione del banco): le notizie si
+  guardano solo fino alle 15:50 di New York del giorno d'ingresso.** Il giorno d'ingresso è l'ultimo giorno di borsa prima dello stacco,
+  quello dell'asta di chiusura dove si compra; le 15:50 sono l'ultimo momento per dare l'ordine a quell'asta. **Una notizia uscita alle
+  15:50 o dopo non può togliere un evento**: l'ordine è già dato, e usarla sarebbe uno sguardo nel futuro. Quindi si toglie lo stacco
+  con la prima notizia sul dividendo, fra quelle uscite **prima delle 15:50 del giorno d'ingresso**, arrivata meno di 2 giorni di borsa
+  prima dello stacco (il punto sulla data della dichiarazione, qui sopra). Uno stacco senza nessuna notizia entro le 15:50 del giorno
+  d'ingresso **resta** (la data si assume nota), come prima. La finestra comincia come prima: dal giorno dopo lo stacco regolare prima
+  dello stesso titolo (una notizia del giorno di quello stacco non conta), o 92 giorni di calendario prima dello stacco se non ce n'è uno.
+  Nei risultati si contano a parte gli stacchi tenuti che hanno la prima notizia dopo le 15:50 del giorno d'ingresso.
+  **Un limite scritto, le mezze sedute** (`BANCO.md`): quando la borsa chiude alle 13 gli ordini all'asta vanno dati entro le 12:50, e
+  le 15:50 non ne tengono conto. Una notizia fra le 12:50 e le 15:50 di un giorno d'ingresso che è una mezza seduta toglierebbe un evento
+  con un fatto uscito dopo l'asta: si contano gli eventi tolti da una notizia del giorno d'ingresso in quella fascia (in tutti i giorni:
+  un massimo, perché le mezze sedute sono pochi giorni l'anno).
+* **Un controllo dei dati accanto ai risultati (8 dicembre 2026, dalla revisione del banco; non cambia nessuna regola):** gli eventi
+  vengono dai dividendi di `dividendi_campi`, il dividendo nel conto dalle barre di Alpaca (`p003.prepara_titolo`): si contano gli eventi
+  entrati con il dividendo zero nella barra del giorno dello stacco e quelli con un importo diverso di oltre l'1% da quello di
+  `dividendi_campi`. Se insieme sono più dell'1% degli eventi entrati, i risultati lo scrivono accanto all'esito per il revisore.

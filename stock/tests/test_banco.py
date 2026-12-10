@@ -544,9 +544,12 @@ def test_i_costi_e_i_costi_doppi_e_la_chiusura_del_31_dicembre():
                  for s, q in fine["azioni"].items())
     assert u["costi"] == pytest.approx(atteso) and u["costi doppi"] == pytest.approx(2 * atteso) and u["senza costi"] == 0.0
     assert o["senza costi"].valore.iloc[-1] - o["costi"].valore.iloc[-1] > u["costi"]
-    # i costi veri del banco: p011.costi_per con il prestito; lo SPY non misurato in ESITO_CONTROLLI_UNIVERSO.md: 5 + 2 punti base
+    # i costi veri del banco: p011.costi_per con il prestito; dall'8 dicembre 2026 lo SPY prende lo scarto misurato in
+    # ESITO_CONTROLLI.md (metà di 0,37 punti base più 0,5 di slittamento), un simbolo senza misura 5 + 2 punti base
     veri = banco.costi_base(["SPY"])["SPY"]
-    assert (veri.mezzo_scarto, veri.slittamento, veri.prestito_annuo, veri.minima) == pytest.approx((5e-4, 2e-4, 0.005, 1.0))
+    assert (veri.mezzo_scarto, veri.slittamento, veri.prestito_annuo, veri.minima) == pytest.approx((0.185e-4, 0.5e-4, 0.005, 1.0))
+    senza = banco.costi_base(["ZZZQ"])["ZZZQ"]
+    assert (senza.mezzo_scarto, senza.slittamento, senza.prestito_annuo) == pytest.approx((5e-4, 2e-4, 0.005))
 
 
 def test_niente_barre_dal_2025():
@@ -960,3 +963,98 @@ def test_la_coppia_fissa_e_k_variabile_su_dati_finti():
     out = banco.esegui("FINTA_KV", finta=True, segnali=mie)
     assert "Il numero dei fondi dal segnale" in "\n".join(out["testo"])
     assert {len(v) for v in out["c"]["piano"]["scelti"].values()} == {1, 2, 3, 4, 5}
+
+
+def test_lo_spy_e_il_qqq_pagano_lo_scarto_misurato():
+    """Precisazione dell'8 dicembre 2026 (BANCO.md): lo SPY e il QQQ prendono lo scarto di `ESITO_CONTROLLI.md` (0,37 e 0,56 punti
+    base di mediana), i titoli quello di `ESITO_CONTROLLI_UNIVERSO.md`, i simboli senza misura la lettura più cara (5 + 2)."""
+    from stock.prove import banco
+    c = banco.costi_base(["SPY", "QQQ", "ZZZQ"])
+    assert c["SPY"].mezzo_scarto == pytest.approx(0.37e-4 / 2)
+    assert c["QQQ"].mezzo_scarto == pytest.approx(0.56e-4 / 2)
+    assert c["SPY"].slittamento == pytest.approx(0.5e-4) == c["QQQ"].slittamento
+    assert c["ZZZQ"].mezzo_scarto == pytest.approx(5e-4) and c["ZZZQ"].slittamento == pytest.approx(2e-4)
+    universo = banco.scarti_misurati(banco.ESITO_SCARTI)
+    assert universo and all(banco.scarti_del_banco()[s] == v for s, v in universo.items())
+
+
+# --- la revisione del banco dell'8 dicembre 2026: i sei test mancanti (a-f; a e f in test_banco_lotto3.py) e il testo dell'esecuzione --
+def test_lati_coppia_a_mano_su_due_serie_note():
+    """(b, c) I lati della coppia fissa: il comprato e il venduto al loro posto, il primo mese dalla chiusura dell'ingresso (gennaio 2016),
+    poi da un riporto al dopo, l'ultimo fino al 31 dicembre 2024; i riporti prima dell'ingresso non contano; un mese senza una chiusura si
+    conta."""
+    giorni = feriali("2015-12-01", "2024-12-31")
+
+    def serie(valori: dict[date, float]) -> pd.Series:
+        punti = sorted(valori)
+        return pd.Series([valori[max(p for p in punti if p <= g)] for g in giorni], index=pd.Index(giorni, dtype=object))
+    ingresso, gen, feb = date(2015, 12, 31), date(2016, 1, 29), date(2016, 2, 29)
+    a = serie({date(2015, 12, 1): 100.0, date(2016, 1, 4): 110.0, date(2016, 2, 1): 99.0, date(2024, 6, 3): 118.8})
+    b = serie({date(2015, 12, 1): 50.0, date(2016, 1, 4): 45.0, date(2016, 2, 1): 54.0, date(2024, 6, 3): 27.0})
+    out = banco.lati_coppia([date(2015, 11, 30), gen, feb], ingresso, {"AAA": a, "BBB": b}, "AAA", "BBB")
+    attesi = [(gen, 0.10, -0.10), (feb, -0.10, 0.20), (banco.FINO, 0.20, -0.50)]
+    assert out["senza"] == 0 and len(out["righe"]) == 3
+    for (g, x, y), (g2, x2, y2) in zip(out["righe"], attesi):
+        assert g == g2 and x == pytest.approx(x2) and y == pytest.approx(y2)
+    # scambiati comprato e venduto, i lati si scambiano: il test sopra lo vedrebbe
+    inv = banco.lati_coppia([gen, feb], ingresso, {"AAA": a, "BBB": b}, "BBB", "AAA")
+    assert inv["righe"][0][1] == pytest.approx(-0.10) and inv["righe"][0][2] == pytest.approx(0.10)
+    # senza la chiusura del 29 febbraio del venduto: due mesi senza (gennaio-febbraio e febbraio-fine), contati
+    b2 = b.drop(feb)
+    out2 = banco.lati_coppia([gen, feb], ingresso, {"AAA": a, "BBB": b2}, "AAA", "BBB")
+    assert out2["senza"] == 2 and [r[0] for r in out2["righe"]] == [gen]
+
+
+def test_righe_esito_notte_la_domanda_aperta_solo_quando_l_esito_cambia():
+    """(d) La riga accanto all'esito del passo «notte»: «Passerebbe solo con i costi della scheda» c'è solo se l'idea passa (o entra) con
+    i costi d'asta della scheda e non con quelli del banco; il caso opposto ha la sua frase; con lo stesso esito, nessuna delle due."""
+    def riga(scheda_passa, scheda_entra, banco_passa, banco_entra):
+        c = {"notte": {"asta": {"esame": {"passa": scheda_passa}, "miscela": {"entra": scheda_entra}}}}
+        return "\n".join(banco.righe_esito_notte(c, {"passa": banco_passa}, {"entra": banco_entra}))
+    solo_scheda, piu_cari = "Passerebbe solo con i costi della scheda", "Con i costi della scheda, più cari di quelli misurati"
+    assert solo_scheda in riga(True, False, False, False) and solo_scheda in riga(False, True, False, False)
+    assert piu_cari not in riga(True, False, False, False)
+    assert piu_cari in riga(False, False, True, False) and piu_cari in riga(False, False, False, True)
+    assert solo_scheda not in riga(False, False, True, False)
+    for uguali in ((True, True, True, True), (False, False, False, False), (True, False, True, False)):
+        r = riga(*uguali)
+        assert r.startswith("* Con i costi d'asta della scheda") and solo_scheda not in r and piu_cari not in r
+    assert banco.righe_esito_notte({}, {"passa": True}, {"entra": True}) == []                  # senza i costi d'asta: niente
+
+
+def test_esame_dal_taglia_anche_lo_spy(monkeypatch):
+    """(e) L'esame accanto su un periodo (`esame_dal`): le serie del conto e lo SPY tagliati dalla stessa data (uno SPY diverso prima e
+    dopo la data: entra solo quello dopo); con meno di 60 giorni, niente esame."""
+    giorni = feriali("2019-01-01", "2020-12-31")
+    dal = date(2020, 1, 2)
+    idx = pd.Index(giorni, dtype=object)
+    g = {k: pd.Series(0.001, index=idx) for k in ("costi", "costi doppi", "senza costi")}
+    spy = pd.Series([0.05 if d < dal else -0.001 for d in giorni], index=idx)          # lo SPY prima della data: tutt'altro
+    visti = {}
+
+    def finto(gg, spy_r, tutte_o, tassi, trimestri_dal, chiuso_dal):
+        visti.update(g=gg, spy=spy_r, tutte=tutte_o, tassi=tassi)
+        return {"passa": False}
+    monkeypatch.setattr(banco, "esame_da_sola", finto)
+    c = {"g": g, "spy": spy, "tassi_prova": pd.Series(1.0, index=idx)}
+    assert banco.esame_dal(c, {"X": spy}, dal) == {"passa": False}
+    assert min(visti["spy"].index) == dal and (visti["spy"] == -0.001).all() and len(visti["spy"]) == sum(d >= dal for d in giorni)
+    assert all(min(v.index) == dal for v in visti["g"].values()) and visti["tutte"] == {"X": spy}
+    assert banco.esame_dal(c, {}, date(2020, 11, 2)) is None                           # meno di 60 giorni
+
+
+def test_l_esecuzione_nel_testo_rimanda_agli_allargamenti():
+    """Il testo comune «L'esecuzione» dice l'apertura; con la forma C all'asta, la coppia fissa e il passo «notte» rimanda al loro
+    allargamento (revisione del banco dell'8 dicembre 2026), senza toccare le forme di prima."""
+    base = banco.TESTO_ESECUZIONE
+    assert "all'apertura del giorno di borsa dopo" in base
+    for forma, p in (("A", {"verso": 1, "passo": "mese"}), ("B", {"passo": "giorno"}), ("C", {"verso": 1, "giorni": 1}),
+                     ("D", {"verso": 1, "k": 1, "fondi": ("F1", "F2")}), ("E", {})):
+        assert base in banco.ambiguita_di(forma, p), forma
+    asta = banco.ambiguita_di("C", {"verso": 1, "giorni": 1, "ordini": banco.ASTA})
+    coppia = banco.ambiguita_di("D", {"coppia": ("ANGL", "HYG")})
+    notte = banco.ambiguita_di("B", {"passo": banco.NOTTE})
+    for testi, chiave, nome in ((asta, "asta", "«L'asta di chiusura»"), (coppia, "coppia", "«La coppia fissa di fondi»"),
+                                (notte, "notte", "«Il passo notte»")):
+        assert base not in testi and base + banco.RIMANDI_ESECUZIONE[chiave] in testi and nome in banco.RIMANDI_ESECUZIONE[chiave]
+    assert sum("**L'esecuzione**" in t for t in asta) == 1 and "mezze sedute" in banco.TESTO_C_INGRESSO_ASTA
