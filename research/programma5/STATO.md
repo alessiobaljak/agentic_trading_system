@@ -212,6 +212,8 @@ Regole: `REGOLE.md`. Aggiornato a ogni passo. **Strategie valide finora: 0** (se
   Aggiornamento dell'8 dicembre (dati fino al 6 dicembre; minuti riscaricati da zero dal giugno 2025 dopo il cambio di contenitore):
   M-001c 637 (già bocciata; ieri 689: il conto rifatto sui minuti riscaricati ha meno trade, da capire), M-002 5.377 (p 0,56) e M-003
   2.424 (p 0,99) non passano; seconda tornata in corso: N-001 207 (−1,27% a trade), N-002 288 (−0,24%), N-003 170 (+1,31%, p 0,36) su 400.
+  Aggiornamento del 10 dicembre sera (dati fino all'8 dicembre; i mattini del 9 e del 10 saltati per la sessione ferma): M-003 2.661 non
+  passa (p 0,99); seconda tornata in corso: N-001 231, N-002 298, N-003 187 trade chiusi su 400.
 
 ## Fase 4 (REGOLE.md, sezione 10): il libro degli ordini
 
