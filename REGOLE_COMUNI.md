@@ -7,8 +7,10 @@ dell'11 dicembre 2026. Le regole proprie di un mercato (dati, spese, orari, cont
 ## 0. Lo scopo: profitto, ogni giorno
 * **L'obiettivo di ogni area è guadagnare ogni giorno, anche poco**, e sommare i giorni: «massimizzare vincite e profitti giorno dopo
   giorno, come farebbe un esperto, ma con criterio, logica e precisione» (il proprietario, 23 settembre e 11 dicembre 2026).
-* Quindi la priorità va a strategie che operano spesso (ogni giorno o più) con un vantaggio misurato dopo i costi, a migliorare quelle che
-  già guadagnano e a portarle presto sul conto vero (con l'ok del proprietario). Le idee si scelgono per guadagno atteso, non per novità.
+* **Si prova tutto insieme, non in fila**: strategie di ogni giorno, in giornata, a settimana, a eventi, su nuove quotazioni; nessun tipo
+  aspetta che un altro sia finito e nessuno si dimentica (il proprietario, 23 ottobre e 11 dicembre 2026: «non è sequenziale, dovete provare
+  anche quelle»). Il guadagno di ogni giorno è l'obiettivo del conto, non un filtro sulle idee. Accanto, si migliorano le strategie che già
+  guadagnano e si portano presto sul conto vero (con l'ok del proprietario). Le idee si ordinano per guadagno atteso, non per novità.
 * Detto onestamente: nessuna strategia vince tutti i giorni (G1 ha perso 996 giorni su 2.156 sul passato); si cercano giorni piccoli che,
   sommati, fanno un guadagno che regge.
 * **Ogni giorno** la sessione deve poter dire con un numero e la sua fonte: cosa ci ha avvicinato al profitto e cosa abbiamo capito. E
@@ -120,4 +122,5 @@ Solo il proprietario, in modo esplicito. Il cambio lo scrive la sessione custode
   mercato) e i passi per avviare una sessione: «c'è un tema fondamentale sulle regole comuni che è il contesto, ogni sessione lavora cerca
   pensa seguendo quelle regole ma per lo specifico contesto [...] altra cosa da piantare nelle regole fondamentali è il profitto [...]
   l'obiettivo di fare profitti giornalmente anche se piccoli come fai tu per le crypto».
-
+* **11 dicembre 2026, sera**: lo scopo non mette in fila i tipi di strategia: «non è che prima le strategie ogni giorno e poi le altre, non è
+  sequenziale, dovete provare anche quelle, non dimenticarlo».
