@@ -3,13 +3,13 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
-## 11 dicembre 2026, 07:25 UTC: progetto in corso
-- **Il canale della macchina per aree** (le azioni chiederanno comandi alla VPS come le crypto): corretto dopo la prima revisione (liste e
-  utente separato in `/etc/trading-ops`, richieste che sono collegamenti rifiutate, richiesta e rifiuto oscurati, ambiente ridotto, un canale
-  rotto non ferma gli altri). Test 3204 verdi. Patch in `reviews/in_attesa/2026-12-11-canali-per-area.patch`, nel working tree **non
-  committata** (la VPS la eseguirebbe al pull): secondo giro di live-path-reviewer in corso. Dopo l'APPROVE: commit e passi sulla macchina per
-  il proprietario (cartella `/etc/trading-ops`, utente `azioni`, lista delle azioni, togliere le vecchie `ops/allowlist.*`).
-- Sessione azioni nuova attiva (si è registrata in `AREE.json`, lavora in `stock/`); regole comuni in `REGOLE_COMUNI.md`; trading AI tolto.
+## 11 dicembre 2026, 07:55 UTC: canale per aree acceso
+- **Il canale della macchina per aree** è committato (928f938) dopo tre giri di live-path-reviewer (APPROVE, `reviews/reports/2026-12-11-
+  canali-per-area-3.md`); la macchina risponde con il codice nuovo (`ops/results/0824`). Chiuso anche per le crypto il buco della lista
+  bianca come collegamento (C342). Rinviati: backlog P40. Regole comuni (sezione 6) e `ops/README.md` aggiornati.
+- **Dal proprietario sulla macchina**: cartella `/etc/trading-ops`, utente `azioni`, chiavi leggibili solo da root, via le vecchie copie
+  delle liste; poi la lista delle azioni (la propone la sessione azioni). Domande aperte del revisore nel rapporto.
+- `firebase-sa.json` e `data/` sulla macchina risultavano non ignorati da git: aggiunto il nome al `.gitignore`.
 
 ## 8 dicembre 2026, 01:40 UTC: due cose nuove
 - **Il proprietario**: «stai reagendo sempre alla mia domanda [...] quello che mi fa incazzare è che non arrivano da te». Cambiato il giro
