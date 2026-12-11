@@ -70,6 +70,21 @@ sei disposto a vederla eseguita automaticamente, di notte, senza che tu la stia
 guardando. Le voci distruttive (`fast_gate`, `reset_paper`) sono lasciate
 commentate di proposito.
 
+## I canali delle altre aree (dall'11 dicembre 2026)
+
+Ogni area diversa dalle crypto ha la sua cassetta: `ops/aree/<area>/requests/` → `ops/aree/<area>/results/`
+(regole comuni, sezione 6). Sulla macchina, solo il proprietario scrive in `/etc/trading-ops/` (di root, `chmod 700`):
+
+* `allowlist.<area>`: la lista bianca dell'area, stesso formato di `ops/allowlist`;
+* `utente.<area>`: il nome dell'utente di sistema dell'area (non root, deve esistere); i comandi girano con lui
+  (`runuser`) e con un ambiente ridotto, senza le chiavi del bot;
+* `env.<area>` (facoltativo): righe `NOME=valore`, le chiavi dell'area.
+
+Senza lista o senza utente ogni richiesta dell'area viene rifiutata. Una lista o una richiesta che è un collegamento
+non vale mai, e una lista committata nel repository fa rifiutare tutto (revisioni in `reviews/reports/2026-12-11-canali-per-area*.md`).
+Prima di scrivere la lista di un'area, i file delle chiavi del bot devono essere leggibili solo da root (`chmod 600`):
+dalla cartella del repository, `runuser -u <utente> -- cat <file delle chiavi>` deve fallire (backlog P40).
+
 ## Fermarlo
 
 ```bash
