@@ -13,7 +13,8 @@
         "stock/",
         "dashboard/app/components/stock/",
         "ops/aree/stock/"
-      ]
+      ],
+      "storia_chiusa_prima_del": "2026-12-11"
     },
     "trader_ai": {
       "descrizione": "L'intelligenza artificiale che decide entrate e uscite (sessione «trading AI», dal 21 novembre 2026)",

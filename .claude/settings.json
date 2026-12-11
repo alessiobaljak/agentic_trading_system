@@ -123,7 +123,7 @@
         ]
       },
       {
-        "matcher": "Edit|Write|NotebookEdit|Bash",
+        "matcher": "Edit|Write|NotebookEdit|Bash|WebFetch",
         "hooks": [
           {
             "type": "command",

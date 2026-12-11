@@ -112,3 +112,37 @@ def test_le_regole_comuni_le_scrive_solo_il_custode(rel):
 def test_le_altre_sessioni_scrivono_ancora_la_loro_scheda_e_la_registrazione():
     assert _m("Write", {"file_path": f"{R}/dashboard/app/components/stock/Azioni.tsx"}, "stock") == ""
     assert _m("Bash", "git add AREE.json", "stock") == ""
+
+
+@pytest.mark.parametrize("x", [
+    "git log --oneline -- stock/",
+    "git --no-pager log -5",
+    "git -C /home/user/agentic_trading_system show f0f4989~1:stock/STATO.md",
+    "git show HEAD~3",
+    "git diff f0f4989~1 HEAD -- stock",
+    "git checkout 6e17c85 -- stock/avanti",
+    "git restore --source=f0f4989~1 stock/",
+    "git fetch --unshallow origin claude/brave-albattani-1b12fv",
+    "git cat-file -p 5bb6242",
+    "gh api repos/alessiobaljak/agentic_trading_system/commits?path=stock",
+    "curl -s https://raw.githubusercontent.com/alessiobaljak/agentic_trading_system/5bb6242/stock/STATO.md",
+])
+def test_le_azioni_ripartite_non_aprono_la_storia(x):
+    """Decisione del proprietario dell'11 dicembre 2026: l'area azioni riparte da zero e non riapre il lavoro vecchio."""
+    assert MAPPA["aree"]["stock"]["storia_chiusa_prima_del"] == "2026-12-11"
+    assert "ripartita da zero" in _m("Bash", x, "stock"), x
+    assert "ripartita da zero" not in _m("Bash", x, "crypto"), x
+
+
+@pytest.mark.parametrize("x", [
+    "git status --short", "git add stock/README.md", "git commit -q -m 'x' -- stock/README.md", "git diff", "git diff --cached",
+    "git fetch -q origin claude/brave-albattani-1b12fv", "git merge -q --no-edit origin/claude/brave-albattani-1b12fv",
+    "git push -q origin HEAD:claude/brave-albattani-1b12fv", "cat REGOLE_COMUNI.md",
+])
+def test_le_azioni_lavorano_sui_file_di_oggi(x):
+    assert "ripartita da zero" not in _m("Bash", x, "stock"), x
+
+
+def test_le_azioni_non_aprono_le_pagine_della_storia_su_github():
+    assert "ripartita da zero" in _m("WebFetch", {"url": "https://github.com/alessiobaljak/agentic_trading_system/commits/x"}, "stock")
+    assert _m("WebFetch", {"url": "https://www.sec.gov/edgar"}, "stock") == ""

@@ -142,7 +142,77 @@ def scritti_da_bash(cmd: str) -> list[str]:
     return fuori
 
 
+# --- la storia chiusa di un'area ripartita da zero (decisione del proprietario dell'11 dicembre 2026) ---------------------------------
+
+_GIT_STORIA = {"log", "show", "blame", "annotate", "cat-file", "rev-list", "archive", "reflog", "whatchanged", "format-patch",
+               "shortlog", "grep", "bisect", "worktree", "clone", "bundle", "fsck", "verify-pack", "unpack-objects", "show-branch",
+               "name-rev", "describe", "notes", "replay", "cherry", "range-diff", "difftool"}
+_GIT_OPZIONI_CON_VALORE = {"-C", "-c", "--git-dir", "--work-tree", "--namespace", "--exec-path", "--config-env"}
+_REVISIONE = re.compile(r"(\.\.|~|\^|@\{|^HEAD|^ORIG_HEAD|^FETCH_HEAD|^origin/|^[0-9a-f]{7,40}$|:)")
+_WEB_STORIA = re.compile(r"(?i)(raw\.githubusercontent\.com|codeload\.github\.com|github\.com/[^/\s]+/[^/\s]+/(commits?|blob|tree|compare|"
+                         r"raw|archive|blame|tarball|zipball)|api\.github\.com/repos/[^\s]*/(commits|git/|compare|contents|"
+                         r"tarball|zipball|branches/[^/\s]+/protection)|repos/[^\s]*/(commits|git/|compare|contents|tarball|zipball))")
+
+
+def _sotto_git(tok: list[str]) -> tuple[str, list[str]]:
+    """Il sottocomando di git e i suoi argomenti, saltando le opzioni globali (`git -C x --no-pager log` -> log)."""
+    i = 1
+    while i < len(tok):
+        t = tok[i]
+        if t in _GIT_OPZIONI_CON_VALORE:
+            i += 2
+            continue
+        if t.startswith("-"):
+            i += 1
+            continue
+        return t, tok[i + 1:]
+    return "", []
+
+
+def motivo_storia(strumento: str, ingresso: dict, area: str | None, mappa: dict) -> str:
+    """Una sessione di un'area «ripartita da zero» non apre la storia di git (i salvataggi di prima) né le pagine di GitHub che la
+    mostrano: il lavoro vecchio non deve tornare per sbaglio (il proprietario, 11 dicembre 2026: «i file vecchi non voglio che rimangano
+    visibili altrimenti il rischio è che la nuova sessione faccia gli stessi errori della vecchia»). Lo stato di oggi si legge."""
+    data = (mappa.get("aree", {}).get(area or "", {}) or {}).get("storia_chiusa_prima_del")
+    if not data:
+        return ""
+    msg = (f"l'area «{area}» e' ripartita da zero il {data}: la storia di prima (salvataggi vecchi di git, pagine della storia su "
+           f"GitHub) non si apre (decisione del proprietario dell'11 dicembre 2026, REGOLE_COMUNI.md). Si lavora sui file di oggi")
+    if strumento == "WebFetch":
+        return msg if _WEB_STORIA.search(str(ingresso.get("url") or "")) else ""
+    if strumento != "Bash":
+        return ""
+    cmd = _HEREDOC.sub(lambda m: m.group(0).split("\n", 1)[0], str(ingresso.get("command") or ""))
+    for seg in _SEPARATORI.split(cmd):
+        try:
+            tok = shlex.split(seg, comments=False, posix=True)
+        except ValueError:
+            tok = seg.split()
+        while tok and (re.fullmatch(r"\w+=.*", tok[0]) or tok[0] in ("sudo", "timeout", "nice", "command", "env")):
+            tok = tok[1:] if not (tok[0] == "timeout" and len(tok) > 1) else tok[2:]
+        if not tok:
+            continue
+        verbo = Path(tok[0]).name
+        if verbo == "git":
+            sotto, resto = _sotto_git(tok)
+            if sotto in _GIT_STORIA:
+                return msg
+            if sotto == "fetch" and any(a.startswith(("--unshallow", "--deepen", "--depth", "--shallow")) for a in resto):
+                return msg
+            if sotto in ("diff", "checkout", "restore", "switch", "reset", "stash", "merge-base", "ls-tree", "read-tree"):
+                prima = resto[: resto.index("--")] if "--" in resto else resto
+                if any(a.startswith("--source") for a in resto) or any(_REVISIONE.search(a) for a in prima
+                                                                        if not a.startswith("-")) or sotto in ("ls-tree", "read-tree"):
+                    return msg
+        elif verbo in ("gh", "curl", "wget") and _WEB_STORIA.search(seg):
+            return msg
+    return ""
+
+
 def motivo(strumento: str, ingresso: dict, area: str | None, mappa: dict, cwd: str = "") -> str:
+    storia = motivo_storia(strumento, ingresso, area, mappa)
+    if storia:
+        return storia
     if strumento in ("Edit", "Write", "NotebookEdit"):
         candidati = [str(ingresso.get("file_path") or ingresso.get("notebook_path") or "")]
     elif strumento == "Bash":
