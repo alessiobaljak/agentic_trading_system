@@ -594,6 +594,11 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
   differenza sono le 5 monete che il demo non ha). Il 7 dicembre demo −0,45%, paper −1,69%. **Dal 9 novembre (30 giorni) demo +9,08%, paper
   +5,83%**. Equity: demo 1.085,57, G1 nel paper 11.074,46, F5 12.069,69 (al 300% dal 14 dicembre). Voce 14: un «sì» (HYPE, la richiesta
   di Fidelity per fondi quotati con lo staking).
+* **11 dicembre 2026, 04:40 UTC, voce 8** (`ops/results/0822`, `0823`; le note del 9 e del 10 dicembre mancano: sessione ferma): 9 ordini,
+  0 rifiutati, tutti a limite; 5 monete non disponibili sul demo; **41 variazioni sotto il minimo (10,0% del conto)**; scarto delle posizioni
+  10,0%, nessuna moneta oltre il 2%. Il 10 dicembre demo +0,50%, paper −0,11%. **Dal 9 novembre (33 giorni) demo +7,23%, paper +4,20%**.
+  Equity: demo 1.067,13, G1 nel paper 10.904,21, F5 12.116,12. Il bot è ripartito da solo il 10 dicembre alle 06:16 UTC (commit 8ca9ad2e,
+  con le correzioni C320 e C324-C326): nessuna richiesta dal repository. Voce 14: un «sì» (VVV, emissione dimezzata).
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,

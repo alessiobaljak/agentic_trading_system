@@ -1019,6 +1019,16 @@ scrivono con e senza le serie a incasso quasi fisso.
   15.173 (nella 174: 0) e 573 variazioni a limite senza candele (nella 174: 25); stessi stop, stessa sostanza. Da fare quando serve una
   prova sulle ore: riscaricare le 32 monete e rifare le barre dai minuti; e mettere `research/data` al riparo (una copia fuori dal
   contenitore, da decidere con il proprietario se costa).
+### P39. Il bot ripartito da solo il 10 dicembre — trovata l'11 dicembre 2026
+* Il 10 dicembre alle 06:16 UTC il servizio del bot si è fermato «pulito» (systemd: «Deactivated successfully») ed è ripartito due volte in
+  pochi secondi con il commit 8ca9ad2e (`ops/results/0821-10dic-log-dopo-la-pausa.md`, righe 87-101): nessuna richiesta in `ops/requests`,
+  nessun commit nel repository in quell'ora, la sessione era ferma. Causa probabile (da verificare): gli aggiornamenti automatici della
+  macchina, che riavviano i servizi dopo l'aggiornamento di una libreria. Effetto: sono entrate le correzioni C320 e C324-C326 (approvate
+  dal revisore, senza l'ok del proprietario al riavvio). **Rischio per il conto vero**: ogni riavvio carica il codice del branch che la
+  macchina ha in quel momento; il conto vero ha l'approvazione della versione (pulsante del proprietario), il demo e il paper no. Da fare:
+  leggere sulla macchina il registro degli aggiornamenti automatici (comando da aggiungere alla lista bianca, con l'ok del proprietario) e
+  decidere se spegnerli o farli riavviare solo in una fascia sicura.
+
 ### P37. Dall'audit del sistema del 26 novembre: le cose trovate e non fatte subito — trovata il 26-27 novembre 2026 (`audits/reports/2026-11-26-AUDIT_SISTEMA.md`)
 * **Per il proprietario (cambiano l'esame, decide lui)**: (a) la dispersione V dell'asticella toglie solo le prove perdenti (t sotto −3)
   e tiene le vincenti: ogni strategia buona trovata alza l'asticella di tutte; con la regola simmetrica la soglia delle prove nuove su 300
