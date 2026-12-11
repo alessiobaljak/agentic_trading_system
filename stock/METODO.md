@@ -53,6 +53,15 @@ risultati di ogni prova riportano, accanto alle condizioni (non le cambiano):
 Le funzioni sono in `stock/simulatore/confronti.py` (`righe` dà le tre righe pronte). La misura 76 (`prove/M076_risultati.md`) le ha
 calcolate per tutte le serie già salvate.
 
+**Allineamento alle regole comuni (11 dicembre 2026, sessione «trading stock» nuova).** Il periodo chiuso ora ha le sue regole e il suo
+controllo nel codice: `VAULT.md`, `stock/vault.py`. L'esame che decide resta quello del proprietario per le azioni dell'11 dicembre qui
+sopra (probabilità di battere lo SPY almeno 0,80 con i soli dati dell'idea, poi i suoi dati chiusi). Le regole comuni (`REGOLE_COMUNI.md`,
+punto 4.4) chiedono in più ogni anno positivo, il t robusto almeno 3 e lo sconto contando le famiglie di prove: aggiungerli alzerebbe
+l'asticella, che il proprietario ha detto di non alzare («chi ti ha detto di alzare l'asticella?»). Finché il proprietario non sceglie
+(`da_fare_proprietario.md`), dalla prova scritta dopo questa riga i risultati **riportano accanto** le tre letture comuni (anni positivi,
+t robusto con i giorni efficaci di Newey e West a 20 sedute, probabilità con le famiglie come le crypto), senza che decidano. Gli agenti
+sono quelli comuni di `.claude/agents/`, chiamati dicendo che il mercato sono le azioni americane.
+
 ## 2. I titoli **(approvato)**
 
 * **Per il paper e il conto vero:** le 10 azioni americane più scambiate, come chiesto. Sono anche le più economiche da comprare e
