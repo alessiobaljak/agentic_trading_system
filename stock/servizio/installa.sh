@@ -24,9 +24,14 @@ if [ ! -s /etc/trading-stock/alpaca.env ]; then
   printf 'APCA_API_KEY_ID=%s\nAPCA_API_SECRET_KEY=%s\nAPCA_BASE_URL=https://paper-api.alpaca.markets\n' "$K" "$S" > /etc/trading-stock/alpaca.env
   unset K S
 fi
-if [ ! -s /etc/trading-stock/firebase.json ]; then
-  echo "Manca /etc/trading-stock/firebase.json: copia lì il file JSON della chiave Firebase delle azioni, poi:"
-  echo "  sudo chmod 600 /etc/trading-stock/firebase.json"
+CHIAVE_FB=/etc/trading-stock/azioni-service-account.json
+if [ ! -s "$CHIAVE_FB" ]; then
+  read -rp "Percorso del file JSON della chiave Firebase delle azioni (fuori dal repository): " F
+  F="$(realpath -e "$F")" || { echo "file non trovato"; exit 1; }
+  REPO="$(cd "$QUI/../.." && pwd)"
+  case "$F" in "$REPO"/*) echo "NO: la chiave sta dentro il repository (pubblico). Spostala fuori e rilancia."; exit 1;; esac
+  install -m 600 -o root -g root "$F" "$CHIAVE_FB"
+  echo "Chiave copiata. Ora cancella l'originale:  sudo shred -u '$F'"
 fi
 if [ ! -s /etc/trading-stock/servizio.conf ]; then
   read -rp "Indirizzo del database Firebase (https://....firebaseio.com o ...firebasedatabase.app): " U
