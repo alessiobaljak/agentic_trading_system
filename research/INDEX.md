@@ -13,6 +13,7 @@ Leggi questo file per primo; poi solo i file che servono al tuo compito, mai «t
 - Vecchio sistema (gate, `bot/strategies/`, `backtesting/`): fermo dal 13 ottobre 2026. Protocolli 1-4 e campagne: chiusi; il vault
   di BTC dal 2024 è stato aperto il 17 ottobre (`vault/APERTURA_3.md`).
 
+- **Periodo chiuso (11 dicembre 2026)**: le prove dalla 184 solo fino al 31 dicembre 2024; apertura una volta per prova (`VAULT.md`, `src/vault.py`).
 ## Il registro delle prove
 - `REGISTRO.md` (181 KB: non leggerlo tutto): una riga per prova, il conto delle prove, la coda delle idee (sezione 5).
   Interrogalo con `python3 -m research.src.registro --riepilogo` (oppure `--prova N`, `--cerca TESTO`).
@@ -34,7 +35,6 @@ Leggi questo file per primo; poi solo i file che servono al tuo compito, mai «t
 - Giorni mancanti nell'archivio di Binance (il 28 ottobre 2026): `programma6/buchi_archivio.py`, `programma5/strumenti/buchi_archivio_minuti.py`.
 - Paper del programma 6: `programma6/paper/funding_medio.py` misura ogni settimana dal 30 novembre l'idea 45 (REGOLE.md del paper, sezione 18).
 - Notizie dal 30 ottobre 2026 (`notizie/`, regole `notizie/REGOLE.md`); la prova in avanti `notizie/prova_avanti.py` gira il lunedì dopo il conto a tavolino (primo numero il 7 dicembre).
-
 ## Rapporti degli agenti
 - Il rapporto di strategy-researcher è il file dei risultati della prova (`RISULTATI_<NOME>.md`). Audit in `audits/`, revisioni del codice in `reviews/`, confronti paper e
   ricerca in `gate2/` (alla radice del repo).

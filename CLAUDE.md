@@ -37,7 +37,8 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
 * **7 novembre**: «chi scrive una strategia non la valuta, chi la valuta non la modifica, e il passaggio di gate lo decido io»; poi
   «decidi tu il passaggio al paper, confermo niente vault e branch, valori per le prove confermati»: il **paper lo decide la sessione
   principale**; demo, soldi veri e ogni riavvio che tocca gli ordini li approva il proprietario. Nelle prove: commissioni 0,05% a
-  mercato e 0,02% con ordine limite, scarto di prezzo 0,01% su BTC, ETH e SOL e 0,02% sulle altre; nessun vault per data.
+  mercato e 0,02% con ordine limite, scarto di prezzo 0,01% su BTC, ETH e SOL e 0,02% sulle altre; nessun vault per data (superato
+  l'11 dicembre: torna il periodo chiuso).
 * **8 novembre**: «non voglio che nessuna delle strategie ora in paper o in demo vada persa [...] devono rimanere tutte in corso»:
   G1 sul demo, G1, G1 neutra, G11, F5 ed eventi restano accese (spegnerne una solo con il suo ok; test
   `tests/test_strategie_restano_accese.py`). Il vault non si pulisce. Due agenti nuovi: chi migliora le strategie in corso e chi
@@ -85,6 +86,9 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
 * **11 dicembre**: «io ti ho solo chiesto di pensare anche fuori dagli schemi, non SOLO [...] le tue idee devono venire anche da fonti come
   papers, books, forum oppure inventarle tu»: le idee nuove vengono da ogni fonte (studi, libri, forum di trader, dati, idee inventate dalla
   sessione), da manuale e fuori dagli schemi, in ordine di guadagno atteso (`docs/leve_di_profitto.md`, `.claude/agents/strategy-scout.md`).
+  Lo stesso giorno, **il periodo chiuso**: le prove dalla 184 si calcolano e si giudicano solo fino al 31 dicembre 2024; dal 1° gennaio 2025
+  il periodo resta chiuso per ogni idea e si apre una volta sola per la prova che ha passato esame e revisione, con lo stesso codice, prima
+  del paper o del demo (`research/VAULT.md`, `research/src/vault.py`, `tests/test_vault.py`).
 * **7 dicembre (azioni)**: «non è lo scettico [...] ma i dati che devono dirci se una strategia è valida oppure no»: nessuna idea si
   scarta prima del calcolo con una stima; ogni idea si prova sui dati, e resta senza prova solo se il dato non esiste (scritto quale e
   quanto costa). Le 72 idee delle azioni scartate senza dati si riaprono (`stock/METODO.md` sezione 6). Vale come principio per ogni area.

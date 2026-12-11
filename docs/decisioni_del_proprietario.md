@@ -296,3 +296,15 @@ favore aggiorna». Cosa cambia:
   visti nei giorni, le idee del proprietario e quelle inventate dalla sessione o dallo scout. Da manuale e fuori dagli schemi, tutte e due.
 * Si mettono in ordine di guadagno atteso (8 dicembre, `docs/leve_di_profitto.md`); il giro delle 08:17 fa partire la migliore.
 * Le regole dell'esame non cambiano. Istruzioni dello scout aggiornate (`.claude/agents/strategy-scout.md`).
+
+### 11 dicembre 2026, lo stesso giorno: il periodo chiuso
+Le parole del proprietario: «Inoltre devi fare in modo che ogni idea non veda i dati delle altre strategie il periodo iniziale e anche il
+periodo che apriamo deve rimanere vincolato per ogni idea che passa al backtest e poi quando apriamo il vault prima del paper o demo
+chiaro?». Cosa cambia (supera «nessun vault per data» del 7 novembre):
+* Le prove dalla 184 si calcolano e si giudicano solo sul periodo di sviluppo, fino al 31 dicembre 2024 (data proposta dalla sessione: circa
+  quattro anni per sviluppare e quasi due chiusi; il proprietario può cambiarla).
+* Dal 1° gennaio 2025 il periodo resta chiuso per ogni idea; si apre una volta sola per la prova che ha passato l'esame e la revisione, con
+  lo stesso codice senza cambiamenti, prima del paper o del demo. L'apertura per una prova non lo apre per le altre.
+* Regole: `research/VAULT.md`; codice: `research/src/vault.py`; controllo: `tests/test_vault.py`; istruzioni di scout, ricercatore e
+  revisore aggiornate.
+

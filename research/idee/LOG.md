@@ -290,3 +290,15 @@ file delle prove; la riga nel registro la scrive la sessione principale.
   **Non fatte**: (a) l'inventario del fondo di market making di Hyperliquid (HLP): il conto pubblico letto il 7 dicembre non mostra posizioni (indirizzo da verificare) e non c'è
   storia; sarebbe solo raccolta in avanti, da riprendere dopo aver trovato l'indirizzo giusto dei sotto-conti; (b) un complemento «lungo quando G1 perde» è un freno/filtro di G1 (vietato);
   (c) il funding come segnale direzionale sul lato venduto rimbalzato è G1 con un altro nome. Ostacolo noto: il tasso OKX potrebbe essere quasi fisso (cancello 0 lo dice).
+
+- 11 dicembre 2026 (giro straordinario, idee anche da manuale, in ordine di guadagno atteso l'anno su 1.000 USDT; regola dell'11 dicembre: sviluppo fino al 31 dicembre 2024, periodo chiuso dal 2025).
+  Regole scritte: (1) tendenza a più orizzonti, canali di Donchian a 9 orizzonti, 20 monete, pesi dalla volatilità (Zarattini, Pagani e Barbon, Swiss Finance Institute 25-80, SSRN 2025): prova 184, atteso 12
+  (se riesce +250, probabilità 0,05, si somma). (2) F5 con la folla che paga, funding incrociato con interesse aperto in dollari su dollari scambiati (Schmeling, Schrimpf e Todorov, BIS WP 1087, 2023-2025):
+  prova 185, atteso 9 (+100-150, 0,06; si ferma al cancello 0 se l'interesse aperto parte dopo il 2022). (3) F5 per funding diviso volatilità (Koijen, Moskowitz, Pedersen e Vrugt, JFE 2018): prova 186,
+  atteso 8 (+100, 0,08).
+  Solo idee, non scritte: (4) lo studio automatico di fattori con un modello linguistico (Huang, Fan, Hu e Ye, arXiv 2604.26747, 2026: Sharpe 1,55 fuori campione 2024-2026 con costi 5 punti base, ma nelle monete piccole
+  e con capacità limitata; addestramento 2020-2022): la ricerca automatica è già nelle prove M1-M8, 162 e programma 9, e un modello linguistico si prova solo dopo la sua data di addestramento: atteso circa 4 (+150, 0,03).
+  (5) F5 divisa in sette parti (leva 6 di `docs/leve_di_profitto.md`): atteso 4. (6) portafoglio sulle probabilità di coda dei perpetui (Physica A 2026, titolo «Probability-based portfolio in crypto-perpetual futures
+  market», pagina non leggibile da qui, autori non verificati): da rileggere con i testi, atteso circa 3. (7) la moneta stabile Ethena (USDe) come misura di quanto è affollato il carry: dati solo dal 2024, nessun
+  periodo di sviluppo: solo in avanti, atteso circa 2. (8) tendenza residua (momento sul rendimento tolto il Bitcoin): atteso circa 2. (9) coppie cointegrate con copule (Tadi e Witzany 2025): la prova 40 ha già
+  coppie a 1 giorno, atteso circa 2. Non verificati i numeri degli studi (solo riassunti e pagine di ricerca).

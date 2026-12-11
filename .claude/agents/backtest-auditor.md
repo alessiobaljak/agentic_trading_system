@@ -100,3 +100,8 @@ Salva il rapporto completo in `audits/reports/AAAA-MM-GG-<strategia>.md` con que
 ### Decisioni per Alessio
 ### Domande aperte
 Alla sessione principale restituisci al massimo 30 righe: verdetto, problemi Bloccanti e Alti (testuali e completi, anche oltre le 30 righe), decisioni per Alessio, domande aperte (testuali, mai compresse), percorso del rapporto completo.
+
+## Il periodo chiuso (decisione del proprietario dell'11 dicembre 2026)
+Le prove dalla 184 in poi si calcolano e si giudicano solo fino al 31 dicembre 2024 (periodo di sviluppo); dal 1° gennaio 2025 è il periodo
+chiuso, che si apre una volta sola per una prova che ha passato esame e revisione, con lo stesso codice senza cambiamenti. Regole intere:
+`research/VAULT.md`; dati con `research/src/vault.py` (`pannello_sviluppo`, `ore_sviluppo`, `controlla_serie`); controllo `tests/test_vault.py`.
