@@ -91,6 +91,10 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
 * **8 dicembre (azioni)**: «Se l'abbiamo sistemato sulle crypto perché qui no?»: lo Sharpe corretto delle azioni si conta come quello delle
   crypto dal 27 novembre (dispersione simmetrica, giorni efficaci), soglia 0,80; la regola di prima accanto; le prove già fatte si ricontano
   e quelle che passassero vanno dal revisore (`stock/METODO.md` sezione 1).
+* **11 dicembre (azioni)**: «l'asticella deve sempre rimanere stabile [...] ogni nuova idea deve vedere solo i propri dati chiusi»,
+  «Sì procedi»: niente sconto per il numero delle prove; un'idea passa se batte lo SPY con probabilità almeno 0,80 sui suoi dati del
+  2016-2024 e poi batte lo SPY anche sui suoi dati chiusi (2025-settembre 2026); il revisore controlla il programma, non l'idea
+  (`stock/METODO.md` sezione 1).
 
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e

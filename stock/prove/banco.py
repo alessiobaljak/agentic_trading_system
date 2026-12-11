@@ -239,8 +239,11 @@ AMBIGUITA: list[tuple[str, str]] = [   # (le forme a cui vale, il testo): nei ri
      "sono i rendimenti con i costi e con i contanti al tasso, come le prove prima: nel conto 2 prove. I trimestri sono quelli delle "
      "finestre di `METODO.md` che cominciano dal primo giorno della serie in poi; la soglia dello Sharpe corretto 0,80, con i gruppi che "
      "perdono di sicuro fuori dalla varianza (accanto il valore con tutti i gruppi)."),
-    ("ABCDE", "* **Lo Sharpe corretto contato come le crypto** (**decide la condizione (2) dall'8 dicembre 2026**, decisione del proprietario, "
-     "`METODO.md` sezione 1; il conto di prima accanto, da leggere): gli stessi gruppi dell'esame (le serie del conto "
+    ("ABCDE", "* **La condizione (2) dall'11 dicembre 2026** (decisione del proprietario, `METODO.md` sezione 1: l'asticella non cambia, "
+     "ogni idea si giudica solo sui suoi dati): la probabilità che lo Sharpe dell'idea sia davvero più alto di quello dello SPY sugli "
+     "stessi giorni, almeno 0,80 (Φ(z) di Jobson e Korkie con Memmel, `confronti.differenza_sharpe`, oltre i contanti); un'idea che la "
+     "passa insieme alle altre condizioni va poi ai suoi dati chiusi (dal 2 gennaio 2025 al 30 settembre 2026). Accanto, da leggere, "
+     "**lo Sharpe corretto contato come le crypto** (decideva dall'8 all'11 dicembre 2026) e quello di prima: gli stessi gruppi dell'esame (le serie del conto "
      "oltre i contanti, correlazione 0,5); fuori dalla varianza i gruppi con il t dello Sharpe (Sharpe al giorno della serie media del "
      "gruppo × √giorni) sotto −3 **e sopra +3**, che restano nel numero dei gruppi (nelle azioni non c'è un elenco di serie bocciate dal "
      "revisore da togliere, come la 157 delle crypto); la probabilità sui **giorni efficaci** (i giorni × la varianza semplice / la "
@@ -1852,12 +1855,15 @@ def esame_dal(c: dict, tutte_o: Mapping[str, pd.Series], dal: date) -> dict | No
 
 
 def corretto_di(e: dict) -> str:
-    """Lo Sharpe corretto di un esame in parole: la probabilità come le crypto (20 giorni) che decide dall'8 dicembre 2026, con il conto
-    di prima accanto; senza il conto nuovo solo quello di prima."""
-    cr = e.get("crypto")
+    """La condizione (2) di un esame in parole: dall'11 dicembre 2026 la probabilità di battere lo SPY che decide, con lo Sharpe
+    corretto come le crypto e quello di prima accanto (un esame calcolato prima mostra quello che aveva)."""
+    cr, cs = e.get("crypto"), e.get("contro_spy")
     if not cr:
         return f"{e['ast']['sharpe_corretto']:.2f}"
-    return f"{cr['conti']['20 giorni']['probabilita']:.2f} come le crypto (prima {e['ast']['sharpe_corretto']:.2f})"
+    crypto = f"{cr['conti']['20 giorni']['probabilita']:.2f} come le crypto (prima {e['ast']['sharpe_corretto']:.2f})"
+    if not cs:
+        return crypto
+    return f"probabilità di battere lo SPY {cs['probabilita']:.2f}, che decide (corretto {crypto})"
 
 
 def riga_esame(e: dict) -> str:
@@ -2057,7 +2063,7 @@ def righe_come_le_crypto(cr: dict) -> str:
     parti = [f"con i ritardi {nome} ({k['ritardi']}): probabilità **{k['probabilita']:.2f}** sui {k['giorni_efficaci']} giorni efficaci "
              f"(rapporto {k['rapporto']:.2f}), t robusto {k['t']:.2f} → {'passerebbe' if k['passerebbe'] else 'non passerebbe'} 0,80 e t 3"
              for nome, k in cr["conti"].items()]
-    return (f"* **Lo Sharpe corretto contato come le crypto** (decide la condizione (2) dall'8 dicembre 2026 con i 20 giorni; {cr['gruppi']} gruppi, nella "
+    return (f"* **Lo Sharpe corretto contato come le crypto** (da leggere dall'11 dicembre 2026; {cr['gruppi']} gruppi, nella "
             f"varianza {cr['in_v']}: fuori {cr['fuori_perdenti']} con il t sotto −3 e {cr['fuori_vincenti']} con il t sopra +3; lo Sharpe "
             f"annuo del migliore fra prove senza vantaggio {cr['soglia_giornaliera'] * math.sqrt(252):.2f}): " + "; ".join(parti) + ".")
 
@@ -2170,7 +2176,7 @@ def riassunto(c: dict, e: dict, mi: dict, cr: dict) -> list[str]:
              f"{esito(a['esame']['passa'])}; miscela {'entra' if a['miscela']['entra'] else 'non entra'}"]
             if a and a.get("esame") and a.get("miscela") else [])
     return [(f"Sharpe oltre i contanti con i costi {sr(e['go']['costi']):.2f} contro {sr(e['spy_o']):.2f} dello SPY; corretto "
-             f"{e['crypto']['conti']['20 giorni']['probabilita']:.2f} come le crypto (prima {e['ast']['sharpe_corretto']:.2f}); costi doppi "
+             f"{corretto_di(e)}; costi doppi "
              f"{sr(e['go']['costi doppi']):.2f}; trimestri {e['quota']:.0%} → {esito(e['passa'])}"),
             (f"miscela: corr {mi['corr']:.2f}, nuova {mi['sr_nuova']:.2f} contro {mi['sr_miscela']:.2f}, t {mi['t_parte']:.2f}/"
              f"{mi['t_senza']:.2f}, campionamenti {mi['vinte']:.0%} → {'entra' if mi['entra'] else 'non entra'}"),

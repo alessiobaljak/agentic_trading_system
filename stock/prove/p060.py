@@ -417,10 +417,17 @@ def riga_sharpe_corretto(e: dict) -> str:
     if not cr:
         return f"| **2.** Sharpe corretto (soglia {asticella.SOGLIA:.2f}) | {ast['sharpe_corretto']:.2f} ({prima}) | — |"
     k = cr["conti"]["20 giorni"]
-    return (f"| **2.** Sharpe corretto (soglia {asticella.SOGLIA:.2f}), contato come le crypto (decide dall'8 dicembre 2026) | "
-            f"**{k['probabilita']:.2f}** (20 giorni di borsa di ritardo: {k['giorni_efficaci']} giorni efficaci, t robusto {k['t']:.2f}; "
-            f"gruppi {cr['gruppi']}, fuori dalla varianza {cr['fuori_perdenti']} sotto −3 e {cr['fuori_vincenti']} sopra +3); il conto di "
-            f"prima {ast['sharpe_corretto']:.2f} ({prima}) | — |")
+    crypto = (f"contato come le crypto {k['probabilita']:.2f} (20 giorni di borsa di ritardo: {k['giorni_efficaci']} giorni efficaci, "
+              f"t robusto {k['t']:.2f}; gruppi {cr['gruppi']}, fuori dalla varianza {cr['fuori_perdenti']} sotto −3 e "
+              f"{cr['fuori_vincenti']} sopra +3)")
+    cs = e.get("contro_spy")
+    if not cs:
+        return (f"| **2.** Sharpe corretto (soglia {asticella.SOGLIA:.2f}), contato come le crypto | **{k['probabilita']:.2f}** ({crypto}); "
+                f"il conto di prima {ast['sharpe_corretto']:.2f} ({prima}) | — |")
+    return (f"| **2.** Probabilità di battere davvero lo SPY, solo con i dati dell'idea (soglia {asticella.SOGLIA:.2f}; decide dall'11 "
+            f"dicembre 2026) | **{cs['probabilita']:.2f}** (Jobson e Korkie con Memmel: z {cs['z']:.2f}, {cs['giorni']} giorni, "
+            f"correlazione {cs['rho']:.2f}); da leggere, lo Sharpe corretto per le prove: {crypto}; il conto di prima "
+            f"{ast['sharpe_corretto']:.2f} ({prima}) | — |")
 
 
 def tabella(c: dict, e: dict) -> list[str]:
