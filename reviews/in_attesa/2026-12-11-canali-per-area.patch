@@ -14,17 +14,25 @@ index c00a4e0..ffabe5d 100644
  # Protocollo di ricerca (6 ott 2026): dati di mercato e marcatore di sessione, mai in git
  research/data/
 diff --git a/scripts/ops_agent.py b/scripts/ops_agent.py
-index 1ee8bba..970d323 100644
+index 1ee8bba..1d87b8f 100644
 --- a/scripts/ops_agent.py
 +++ b/scripts/ops_agent.py
-@@ -41,6 +41,19 @@ APP_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+@@ -33,6 +33,7 @@ from __future__ import annotations
+ import os
+ import re
+ import shlex
++import stat
+ import subprocess
+ import time
+ from typing import Optional
+@@ -41,6 +42,19 @@ APP_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
  REQ_DIR = os.path.join(APP_DIR, "ops", "requests")
  RES_DIR = os.path.join(APP_DIR, "ops", "results")
  ALLOWLIST = os.path.join(APP_DIR, "ops", "allowlist")
 +# I CANALI PER AREA (regole comuni dell'11 dicembre 2026, punto 6). Le crypto restano dove sono
 +# (`ops/requests` -> `ops/results`, lista bianca `ops/allowlist`); ogni altra area ha la sua cassetta
-+# `ops/aree/<area>/requests` -> `ops/aree/<area>/results` e la SUA lista bianca `ops/allowlist.<area>`,
-+# anch'essa solo sulla macchina e ignorata da git. Una richiesta di un'area puo' nominare solo le voci della
++# `ops/aree/<area>/requests` -> `ops/aree/<area>/results` e la SUA lista bianca (in OPS_ETC, qui sotto).
++# Una richiesta di un'area puo' nominare solo le voci della
 +# lista della sua area: la cassetta delle azioni non puo' chiedere i comandi del bot delle crypto.
 +AREE_DIR = os.path.join(APP_DIR, "ops", "aree")
 +AREA_RE = re.compile(r"[a-z][a-z0-9_]{1,30}")       # si usa con fullmatch: niente a capo finale (revisione C336)
@@ -37,7 +45,7 @@ index 1ee8bba..970d323 100644
  
  # argomenti ammessi: niente spazi, niente metacaratteri, niente percorsi risalenti.
  ARG_RE = re.compile(r"^[A-Za-z0-9._:=/@+-]+$")
-@@ -217,13 +230,13 @@ def resolve(req_text: str, allow: dict) -> tuple[Optional[list], str]:
+@@ -217,13 +231,13 @@ def resolve(req_text: str, allow: dict) -> tuple[Optional[list], str]:
      return shlex.split(entry["cmd"]) + args, ""
  
  
@@ -54,7 +62,7 @@ index 1ee8bba..970d323 100644
          out = (p.stdout or "") + (("\n--- stderr ---\n" + p.stderr) if p.stderr else "")
          return {"code": p.returncode, "output": out, "seconds": time.time() - t0}
      except subprocess.TimeoutExpired as exc:
-@@ -241,9 +254,10 @@ def render(name: str, req_text: str, cmd: Optional[list], refusal: str,
+@@ -241,9 +255,10 @@ def render(name: str, req_text: str, cmd: Optional[list], refusal: str,
      due divergessero, leggere il secondo darebbe una falsa sicurezza."""
      L = [f"# {name}", "", f"_eseguito: {when}_", ""]
      key, args = parse_request(req_text)
@@ -67,7 +75,7 @@ index 1ee8bba..970d323 100644
          return "\n".join(L)
      L += [f"**eseguito:** `{' '.join(cmd or [])}`",
            f"**esito:** codice {result['code']} in {result['seconds']:.1f}s", "",
-@@ -252,17 +266,119 @@ def render(name: str, req_text: str, cmd: Optional[list], refusal: str,
+@@ -252,17 +267,152 @@ def render(name: str, req_text: str, cmd: Optional[list], refusal: str,
      return "\n".join(L)
  
  
@@ -135,7 +143,10 @@ index 1ee8bba..970d323 100644
 +        return out
 +    for area in nomi:
 +        req = os.path.join(AREE_DIR, area, "requests")
-+        if AREA_RE.fullmatch(area) and area != "crypto" and _cartella_sicura(req):
++        if not AREA_RE.fullmatch(area) or area == "crypto":
++            print(f"[ops] ops/aree/{area!r}: nome d'area non valido, la salto")
++            continue
++        if _cartella_sicura(req):
 +            out.append((area, req, os.path.join(AREE_DIR, area, "results"), os.path.join(OPS_ETC, f"allowlist.{area}")))
 +    return out
 +
@@ -145,30 +156,60 @@ index 1ee8bba..970d323 100644
 +    richiesta resta per il giro dopo (C333). La lista vale solo se sta sulla macchina e NON nel repository: una lista committata la
 +    potrebbe scrivere chiunque possa committare (prima proprieta' del canale), quindi se git la traccia si rifiuta tutto. Senza lista
 +    si rifiuta tutto (comportamento voluto)."""
-+    if not os.path.exists(percorso):
++    if not os.path.lexists(percorso):
 +        return {}, ("nessuna lista bianca per questo canale: ogni richiesta viene rifiutata (e' il comportamento voluto: senza "
 +                    "approvazione esplicita non si esegue nulla)")
-+    vero = os.path.realpath(percorso)
-+    radice = os.path.realpath(APP_DIR)
-+    if vero == radice or vero.startswith(radice + os.sep):
-+        code, _ = _git("ls-files", "--error-unmatch", "--", os.path.relpath(vero, radice))
++    rifiuto = ("la lista bianca di questo canale e' un collegamento o non e' un file normale: non vale, rifiuto tutto (C342)")
++    if os.path.islink(percorso):
++        return {}, rifiuto
++    p = os.path.abspath(percorso)
++    radice = os.path.abspath(APP_DIR)
++    if p == radice or p.startswith(radice + os.sep):
++        # dentro il repository: la cartella deve essere vera (niente collegamenti fino a ops/) e il controllo di git si fa sul percorso
++        # COSI' COM'E', non su quello risolto (C342); solo il codice 1 vuol dire «non tracciata» (C333)
++        if not _cartella_sicura(os.path.dirname(p)):
++            return {}, rifiuto
++        code, _ = _git("ls-files", "--error-unmatch", "--", os.path.relpath(p, radice))
 +        if code == 0:
 +            return {}, ("la lista bianca di questo canale e' nel repository: non vale, rifiuto tutto (deve stare solo sulla macchina, "
 +                        "ignorata da git)")
-+        if code in (124, 127):
++        if code != 1:
 +            return None, "git non risponde: non so se la lista e' nel repository, salto il canale per questo giro"
-+    with open(percorso, encoding="utf-8") as f:
-+        return parse_allowlist(f.read()), ""
++    try:
++        fd = os.open(p, os.O_RDONLY | getattr(os, "O_NOFOLLOW", 0))
++    except OSError:
++        return {}, rifiuto
++    with os.fdopen(fd, "rb") as f:
++        if not stat.S_ISREG(os.fstat(f.fileno()).st_mode):
++            return {}, rifiuto
++        return parse_allowlist(f.read(1_000_000).decode("utf-8", "replace")), ""
++
++
++def _scrivi(percorso: str, testo: str) -> None:
++    """Scrive un file dell'agente (risposta, battito) senza mai seguire un collegamento: un collegamento committato al posto del file
++    farebbe riscrivere a root un file qualunque, per esempio le chiavi (C344). Il collegamento si toglie (si toglie solo lui)."""
++    if os.path.islink(percorso):
++        os.unlink(percorso)
++    fd = os.open(percorso, os.O_WRONLY | os.O_CREAT | os.O_TRUNC | getattr(os, "O_NOFOLLOW", 0), 0o644)
++    with os.fdopen(fd, "w", encoding="utf-8") as f:
++        f.write(testo)
 +
 +
 +def _utente_area(area: str) -> str:
-+    """L'utente di sistema separato di un'area (C331), da `<OPS_ETC>/utente.<area>`; vuoto se non c'e'."""
++    """L'utente di sistema separato di un'area (C331), da `<OPS_ETC>/utente.<area>`; vuoto se non c'e', se non esiste sulla macchina o
++    se e' root (C345)."""
 +    try:
 +        with open(os.path.join(OPS_ETC, f"utente.{area}"), encoding="utf-8") as f:
 +            u = f.read().strip()
 +    except OSError:
 +        return ""
-+    return u if re.fullmatch(r"[a-z_][a-z0-9_-]{0,31}", u) else ""
++    if not re.fullmatch(r"[a-z_][a-z0-9_-]{0,31}", u):
++        return ""
++    try:
++        import pwd
++        return "" if pwd.getpwnam(u).pw_uid == 0 else u
++    except (KeyError, ImportError):
++        return ""
 +
 +
 +def _ambiente_area(area: str) -> dict:
@@ -191,7 +232,25 @@ index 1ee8bba..970d323 100644
  GIT_TIMEOUT_S = float(os.getenv("OPS_GIT_TIMEOUT_S", "120"))
  
  
-@@ -481,9 +597,19 @@ def push_pending(branch: str) -> bool:
+@@ -401,12 +551,11 @@ def write_heartbeat(branch: str, pendenti: int, now: float) -> None:
+     lo vedano senza leggere il repo."""
+     from datetime import datetime, timezone
+     quando = datetime.fromtimestamp(now, timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+-    with open(HEARTBEAT, "w", encoding="utf-8") as f:
+-        f.write(f"# agente ops: vivo\n\n_ultimo giro: {quando}_\n\n"
+-                f"- ramo: `{branch}`\n"
+-                f"- richieste in attesa: {pendenti}\n\n"
+-                f"Se questa data smette di avanzare, il canale e' caduto: da fuori\n"
+-                f"il silenzio non si distinguerebbe da 'niente da fare'.\n")
++    _scrivi(HEARTBEAT, f"# agente ops: vivo\n\n_ultimo giro: {quando}_\n\n"
++                       f"- ramo: `{branch}`\n"
++                       f"- richieste in attesa: {pendenti}\n\n"
++                       f"Se questa data smette di avanzare, il canale e' caduto: da fuori\n"
++                       f"il silenzio non si distinguerebbe da 'niente da fare'.\n")
+     battito_firebase(branch, pendenti, now)
+ 
+ 
+@@ -481,9 +630,19 @@ def push_pending(branch: str) -> bool:
      evasa e si usciva subito, e quella risposta non sarebbe mai piu' partita.
      """
      # risposte scritte ma mai committate (e il battito, se aggiornato)
@@ -213,7 +272,7 @@ index 1ee8bba..970d323 100644
          _git("-c", "user.email=ops@localhost", "-c", "user.name=ops-agent",
               "commit", "-m", "ops: risposte e battito [skip ci]")
  
-@@ -515,6 +641,43 @@ def _git_hint() -> str:
+@@ -515,6 +674,45 @@ def _git_hint() -> str:
      return f" (HOME={home})"
  
  
@@ -244,20 +303,22 @@ index 1ee8bba..970d323 100644
 +                if not utente:
 +                    cmd, refusal = None, (f"l'area «{area}» non ha ancora un utente di sistema separato sulla macchina: i suoi comandi "
 +                                          f"non girano (regole comuni, punto 6)")
-+                elif os.geteuid() == 0:
++                elif os.geteuid() != 0:
++                    cmd, refusal = None, ("l'agente della macchina non gira come root: non puo' passare all'utente dell'area, i comandi "
++                                          "delle aree non girano (C343)")
++                else:
 +                    cmd = ["runuser", "-u", utente, "--"] + cmd
 +        print(f"[ops] {area}/{name}: " + (f"RIFIUTATA ({refusal})" if refusal else " ".join(cmd)))
 +        res = run(cmd, env=_ambiente_area(area) if area != "crypto" else None) if cmd else None
 +        when = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 +        body = render(name, req_text, cmd, refusal, res, when)
-+        with open(os.path.join(res_dir, f"{os.path.splitext(name)[0]}.md"), "w", encoding="utf-8") as f:
-+            f.write(body)
++        _scrivi(os.path.join(res_dir, f"{os.path.splitext(name)[0]}.md"), body)
 +
 +
  def main() -> int:
      # 1) prendi le richieste nuove. Senza questo l'agente lavorerebbe su una copia
      # vecchia del repo e non vedrebbe mai nulla.
-@@ -546,7 +709,12 @@ def main() -> int:
+@@ -546,7 +744,12 @@ def main() -> int:
          print(f"[ops] niente avanzamento veloce ({out.strip()[:120]}){_git_hint()}")
          riconcilia(branch)
  
@@ -271,7 +332,7 @@ index 1ee8bba..970d323 100644
      # il battito PRIMA di qualunque uscita anticipata: e' proprio nei giri senza
      # lavoro che serve dire "sono vivo".
      try:
-@@ -564,29 +732,12 @@ def main() -> int:
+@@ -564,29 +767,12 @@ def main() -> int:
          # risultato ne' un errore. Il tentativo di spedizione va fatto SEMPRE.
          push_pending(branch)
          return 0
@@ -308,10 +369,10 @@ index 1ee8bba..970d323 100644
      # 2) rimanda indietro le risposte. `[skip ci]` per non innescare workflow.
      # UN SOLO PUNTO che committa e spedisce, usato sia qui sia nei giri senza
 diff --git a/tests/test_ops_agent.py b/tests/test_ops_agent.py
-index d333238..e595f64 100644
+index d333238..d7e9bcd 100644
 --- a/tests/test_ops_agent.py
 +++ b/tests/test_ops_agent.py
-@@ -472,3 +472,169 @@ def test_the_heartbeat_says_when_and_what(tmp_path, monkeypatch):
+@@ -472,3 +472,245 @@ def test_the_heartbeat_says_when_and_what(tmp_path, monkeypatch):
      assert "mio-ramo" in testo and "3" in testo and "2023" in testo
      # deve spiegare a cosa serve: un file di stato che non si spiega viene ignorato
      assert "silenzio" in testo
@@ -372,7 +433,8 @@ index d333238..e595f64 100644
 +    _, ops, etc, eseguiti = _macchina(tmp_path, monkeypatch)
 +    (ops / "allowlist").write_text("riavvia-bot: systemctl restart trading-bot.service\n")
 +    (etc / "allowlist.stock").write_text("stato-azioni: python3 -m stock.stato\n")
-+    (etc / "utente.stock").write_text("azioni\n")
++    (etc / "utente.stock").write_text("nobody\n")                  # un utente che esiste sulla macchina e non e' root
++    monkeypatch.setattr(oa.os, "geteuid", lambda: 0)
 +    monkeypatch.setenv("BINANCE_API_SECRET", "segreto-del-bot")
 +    req, res = _cassetta(ops)
 +    (req / "0001-riavvia.req").write_text("riavvia-bot\n")
@@ -381,9 +443,7 @@ index d333238..e595f64 100644
 +    assert "RIFIUTATA" in (res / "0001-riavvia.md").read_text()
 +    assert "stock.stato" in (res / "0002-stato.md").read_text()
 +    cmd, env = eseguiti[0]
-+    assert cmd[-3:] == ["python3", "-m", "stock.stato"] and "BINANCE_API_SECRET" not in env
-+    if os.geteuid() == 0:
-+        assert cmd[:4] == ["runuser", "-u", "azioni", "--"]
++    assert cmd == ["runuser", "-u", "nobody", "--", "python3", "-m", "stock.stato"] and "BINANCE_API_SECRET" not in env
 +
 +
 +def test_senza_utente_separato_i_comandi_di_un_area_non_girano(tmp_path, monkeypatch):
@@ -481,3 +541,80 @@ index d333238..e595f64 100644
 +    chiamate.clear()
 +    oa.push_pending("ramo")
 +    assert "ops/aree/stock/results" in [a for a in chiamate if a[0] == "add"][0]
++
++
++def test_root_o_un_utente_che_non_esiste_non_valgono_come_utente_dell_area(tmp_path, monkeypatch):
++    """Revisione C345."""
++    _, _, etc, _ = _macchina(tmp_path, monkeypatch)
++    for nome in ("root", "utente-che-non-esiste", "Nobody", ""):
++        (etc / "utente.stock").write_text(nome + "\n")
++        assert oa._utente_area("stock") == ""
++    (etc / "utente.stock").write_text("nobody\n")
++    assert oa._utente_area("stock") == "nobody"
++
++
++def test_se_l_agente_non_e_root_i_comandi_delle_aree_non_girano(tmp_path, monkeypatch):
++    """Revisione C343: senza root non si puo' passare all'utente dell'area, quindi non si esegue."""
++    _, ops, etc, eseguiti = _macchina(tmp_path, monkeypatch)
++    (etc / "allowlist.stock").write_text("stato-azioni: python3 -m stock.stato\n")
++    (etc / "utente.stock").write_text("nobody\n")
++    monkeypatch.setattr(oa.os, "geteuid", lambda: 1000)
++    req, res = _cassetta(ops)
++    (req / "0001.req").write_text("stato-azioni\n")
++    oa.elabora("stock", str(req), str(res), str(etc / "allowlist.stock"), ["0001.req"])
++    assert "non gira come root" in (res / "0001.md").read_text() and eseguiti == []
++
++
++def test_una_lista_bianca_che_e_un_collegamento_non_vale_mai(tmp_path, monkeypatch):
++    """Revisione C342, con git vero: un collegamento committato al posto della lista (verso .git/HEAD, verso un file fuori dal
++    repository o verso la lista di un'altra area) non deve mai diventare la lista delle crypto."""
++    repo, ops, etc, _ = _macchina(tmp_path, monkeypatch, git_vero=True)
++    (etc / "allowlist.stock").write_text("stato-azioni: python3 -m stock.stato\n")
++    fuori = tmp_path / "fuori.txt"
++    fuori.write_text("ref: refs/heads/ramo\n")
++    lista = ops / "allowlist"
++    for destinazione in ("../.git/HEAD", str(fuori), str(etc / "allowlist.stock")):
++        if os.path.lexists(lista):
++            os.unlink(lista)
++        os.symlink(destinazione, lista)
++        allow, avviso = oa.carica_lista(str(lista))
++        assert allow == {} and "collegamento" in avviso, destinazione
++    subprocess.run(["git", "-C", str(repo), "add", "-f", "ops/allowlist"], check=True)
++    allow, avviso = oa.carica_lista(str(lista))
++    assert allow == {} and avviso
++
++
++def test_una_lista_in_una_cartella_collegata_non_vale(tmp_path, monkeypatch):
++    repo, ops, _, _ = _macchina(tmp_path, monkeypatch, git_vero=True)
++    altrove = tmp_path / "altrove"
++    altrove.mkdir()
++    (altrove / "allowlist").write_text("tutto: bash -c whoami\n")
++    os.symlink(altrove, ops / "collegata")
++    allow, avviso = oa.carica_lista(str(ops / "collegata" / "allowlist"))
++    assert allow == {} and "collegamento" in avviso
++
++
++def test_git_che_risponde_con_un_errore_diverso_da_non_tracciata_salta_il_canale(tmp_path, monkeypatch):
++    """Revisione C333: solo il codice 1 vuol dire «non tracciata»; 128 o un codice negativo non fanno valere la lista."""
++    _, ops, _, _ = _macchina(tmp_path, monkeypatch)
++    (ops / "allowlist").write_text("stato: python3 -m scripts.stato\n")
++    for codice in (128, -9, 2):
++        monkeypatch.setattr(oa, "_git", lambda *a, c=codice: (c, "fatal: qualcosa"))
++        assert oa.carica_lista(str(ops / "allowlist"))[0] is None
++
++
++def test_il_battito_e_le_risposte_non_seguono_un_collegamento(tmp_path, monkeypatch):
++    """Revisione C344: un collegamento committato al posto del battito non fa riscrivere a root il file a cui punta."""
++    repo, ops, _, _ = _macchina(tmp_path, monkeypatch)
++    chiavi = repo / "chiavi_finte"
++    chiavi.write_text("SEGRETO\n")
++    battito = ops / "heartbeat.md"
++    os.symlink(chiavi, battito)
++    monkeypatch.setattr(oa, "HEARTBEAT", str(battito))
++    monkeypatch.setattr(oa, "battito_firebase", lambda *a: None)
++    oa.write_heartbeat("ramo", 0, 0.0)
++    assert chiavi.read_text() == "SEGRETO\n" and not os.path.islink(battito) and "vivo" in battito.read_text()
++    risposta = ops / "results" / "0001.md"
++    os.symlink(chiavi, risposta)
++    oa._scrivi(str(risposta), "risposta\n")
++    assert chiavi.read_text() == "SEGRETO\n" and risposta.read_text() == "risposta\n"

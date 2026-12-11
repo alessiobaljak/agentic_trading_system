@@ -1019,6 +1019,18 @@ scrivono con e senza le serie a incasso quasi fisso.
   15.173 (nella 174: 0) e 573 variazioni a limite senza candele (nella 174: 25); stessi stop, stessa sostanza. Da fare quando serve una
   prova sulle ore: riscaricare le 32 monete e rifare le barre dai minuti; e mettere `research/data` al riparo (una copia fuori dal
   contenitore, da decidere con il proprietario se costa).
+
+### P40. Il canale della macchina: i punti della revisione non chiusi subito — trovata l'11 dicembre 2026 (`reviews/reports/2026-12-11-canali-per-area-2.md`)
+* **C339** (c'era già): `riconcilia` non pulisce i file non tracciati fuori da `ops/`; dipende da `data/` esclusa da git sulla macchina
+  (da verificare).
+* **C346**: i comandi di un'area partono dalla cartella del repository, quindi il suo utente separato legge ogni file leggibile da tutti.
+  Si chiude con i permessi sulla macchina (passi al proprietario: con `runuser -u <utente> -- cat` il file delle chiavi non si deve
+  leggere), non nel codice.
+* **C347** (c'era già): se le risposte in `ops/results/` vengono spostate senza le richieste, tutte le richieste vecchie si rieseguono
+  (59 `riavvia-bot` nel repository). Da fare prima del prossimo archivio: spostare insieme richieste e risposte, o segnare le richieste
+  già fatte.
+* **C340/C341** (in parte): 4 mutazioni su 13 non prese dai test; `ops/README.md` non descrive ancora i canali per area.
+
 ### P39. Il bot ripartito da solo il 10 dicembre — trovata l'11 dicembre 2026
 * Il 10 dicembre alle 06:16 UTC il servizio del bot si è fermato «pulito» (systemd: «Deactivated successfully») ed è ripartito due volte in
   pochi secondi con il commit 8ca9ad2e (`ops/results/0821-10dic-log-dopo-la-pausa.md`, righe 87-101): nessuna richiesta in `ops/requests`,
