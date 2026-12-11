@@ -100,3 +100,19 @@ famiglia «indicatori sul prezzo» non l'ha mai usato (la prova 16 era l'ampiezz
 * **Lo SPY** passa dal simulatore con le barre di Yahoo (ordine all'apertura dopo, dividendi pagati, 98% all'entrata senza riporto ogni
   giorno), con i costi della prova 58.
 
+
+## Il periodo chiuso: ambiguità chiuse l'11 dicembre 2026, prima del calcolo
+
+Apertura scritta in `stock/vault/aperture.json` (chiave «P061»), per la serie `P061_M_dieci` che passa il punto 1 della regola del
+proprietario dell'11 dicembre (`RICONTO_SPY.md`). Programma `p061_chiuso.py`, stesso codice della prova; lavoro `azioni_ricerca.yml`,
+prova=p061_chiuso.
+1. **L'elenco del mese 2025-2026** si costruisce con lo stesso procedimento di `universo/costruisci.py`; la composizione dell'S&P 500 del
+   tempo viene dal file storico pubblico più recente di fja05680/sp500 (fuori dal repository); se non arriva almeno al 1° giugno 2026 il
+   programma si ferma. L'elenco (solo mese, posizione, simbolo) va in `universo/dieci_di_allora_chiuso.csv`.
+2. **I prezzi** si scaricano una volta fino al 30 settembre 2026; le chiusure rettificate della media di 200 sedute usano i dividendi fino a
+   quella data (differenza piccola, accettata e scritta).
+3. **I titoli nuovi** senza scarto misurato pagano i costi dei non misurati di `p011.costi_per`; si contano nel rapporto.
+4. **L'esame**: lo Sharpe annuo oltre i contanti, con i costi, **strettamente** più alto di quello dello SPY oltre i contanti, sugli stessi
+   giorni. Solo da leggere: costi doppi, i 7 trimestri di calendario, perdita massima, le stesse 10 azioni tenute sempre, lo z di
+   Jobson-Korkie e Memmel.
+5. Un lavoro fermato da Alpaca o dal tempo massimo si rilancia uguale; non è una seconda apertura.
