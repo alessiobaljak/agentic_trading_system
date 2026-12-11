@@ -78,6 +78,11 @@ suo mercato e ne è la sessione principale: dirige, implementa, salva.
   area (`ops/<area>/requests/`) e una lista bianca per area, così una richiesta può nominare solo i comandi della sua area.
 * **Riavvii solo con l'ok del proprietario**, mai nelle ore in cui il servizio decide (crypto: mai fra le 23:30 e le 01:45 UTC). Gli
   aggiornamenti automatici della macchina hanno riavviato il bot il 10 dicembre 2026 (backlog P39): da regolare.
+* **Ogni area che opera un conto (demo o vero) lo fa girare sulla macchina**, con un suo servizio e un suo timer, come il bot delle crypto:
+  non deve dipendere da una sessione o da una routine, che possono fermarsi (la sessione crypto è rimasta ferma dall'8 al 10 dicembre 2026).
+  Per un'area nuova o rifatta è il primo progetto, dopo aver preso in mano le routine: la sessione dell'area scrive il suo servizio nella
+  sua cartella, il custode prepara il canale delle richieste per area, il proprietario fa i passi sulla macchina (servizio, chiavi del conto
+  in un file suo sulla macchina, ok all'accensione).
 * **Le ricerche pesanti non girano sulla macchina**: lì girano solo i servizi che operano; i calcoli lunghi stanno nelle sessioni o su
   GitHub.
 * Il battito della macchina (`ops/heartbeat.md`) dice se è viva; se è fermo da ore, lo si dice subito al proprietario.
@@ -92,7 +97,8 @@ suo mercato e ne è la sessione principale: dirige, implementa, salva.
 
 ## 8. Le routine e i limiti d'uso
 * Ogni area ha **le sue routine**, legate alla sua sessione; nessuna lancia quelle di un'altra.
-* I limiti d'uso dell'abbonamento sono **condivisi**: i giri con molti agenti si spargono negli orari, non tutti insieme.
+* I limiti d'uso dell'abbonamento sono **condivisi**: i giri con molti agenti si spargono negli orari e stanno lontani dagli orari in cui
+  le routine di un'area fanno operare i suoi conti (non dagli orari di borsa: le azioni americane ormai si scambiano quasi tutto il giorno).
 * I giri automatici raccolgono e controllano; il lavoro vero va avanti in blocchi sul progetto in corso dell'area, scritto nel suo stato.
 
 ## 9. Come rispondere al proprietario
@@ -124,3 +130,6 @@ Solo il proprietario, in modo esplicito. Il cambio lo scrive la sessione custode
   l'obiettivo di fare profitti giornalmente anche se piccoli come fai tu per le crypto».
 * **11 dicembre 2026, sera**: lo scopo non mette in fila i tipi di strategia: «non è che prima le strategie ogni giorno e poi le altre, non è
   sequenziale, dovete provare anche quelle, non dimenticarlo».
+* **11 dicembre 2026, mattina**: i giri pesanti stanno lontani dagli orari delle routine, non dagli orari di borsa («la borsa ora è aperta
+  23 ore su 24»); chi opera un conto lo fa girare sulla macchina, ed è il primo progetto di un'area («la prima cosa da fare è proprio fare
+  il setup di tutto server, alpaca»).
