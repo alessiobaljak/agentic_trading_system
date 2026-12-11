@@ -61,7 +61,7 @@ COMPOSIZIONE_ALMENO = date(2026, 6, 1)                                         #
 COMPOSIZIONE_DEV = Path.home() / "stock_dati" / "sp500_storico.csv"            # quella di `costruisci` (se c'è anche sul lavoro)
 COMPOSIZIONE_CHIUSO = Path.home() / "stock_dati" / "sp500_storico_p061_chiuso.csv"
 COMPOSIZIONE_ELENCO = "https://api.github.com/repos/fja05680/sp500/contents/"
-COMPOSIZIONE_NOME = re.compile(r"Historical Components & Changes\((\d{2})-(\d{2})-(\d{4})\)\.csv$")
+COMPOSIZIONE_NOME = re.compile(r"Historical Components.*?\((\d{1,2})[-_.](\d{1,2})[-_.](\d{4})\).*\.csv$", re.IGNORECASE)
 TIPI = {"raw": "1Day_p061_chiuso", "az": "azioni_p061_chiuso"}                 # un archivio a parte: 2010 → 30 settembre 2026
 TIPI_ELENCO = {"raw": "1Day_p061_elenco_chiuso", "az": "azioni_p061_elenco_chiuso"}   # solo per i dollari scambiati dell'elenco del mese
 UNIVERSO_CHIUSO = costruisci.QUI / "dieci_di_allora_chiuso.csv"
@@ -123,7 +123,9 @@ def composizione_scaricata() -> Path:
         if m:
             trovati.append((date(int(m.group(3)), int(m.group(1)), int(m.group(2))), x["download_url"]))
     if not trovati:
-        raise ValueError("nessun file «Historical Components & Changes(MM-DD-YYYY).csv» nel repository fja05680/sp500")
+        nomi = [x.get("name", "") for x in r.json()] if isinstance(r.json(), list) else [str(r.json())[:300]]
+        raise ValueError("nessun file «Historical Components ... (MM-DD-YYYY).csv» nel repository fja05680/sp500; "
+                         f"nomi trovati: {', '.join(nomi[:40])}")
     r2 = requests.get(max(trovati)[1], timeout=120, headers={"User-Agent": "ricerca"})
     r2.raise_for_status()
     COMPOSIZIONE_CHIUSO.parent.mkdir(parents=True, exist_ok=True)
