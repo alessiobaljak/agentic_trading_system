@@ -27,6 +27,20 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   aspetta dal proprietario i 20 minuti, l'accettazione scritta del 300% e la scelta sui 28 giorni). Leva 2 **chiusa: no** (prova 183: il
   guadagno viene da un solo episodio, agosto 2026; tolto quello lo stop di oggi fa meglio). Prossima leva: la 3 (interesse sui soldi
   della garanzia).
+* **11 dicembre** (la sessione era ferma il 9 e il 10): leva 1 sempre ferma sulle decisioni del proprietario (`docs/da_fare_proprietario.md`).
+  **Leva 3 partita**: lette le condizioni di Binance su BFUSD. Cosa dicono (pagine lette oggi):
+  - il tasso lo decide Binance ogni giorno, mai sotto zero. La pagina di Binance, letta da un motore di ricerca senza data, dice 7,66% base
+    e 9,51% con il bonus a chi ha usato i future il giorno prima; al lancio era 29%. Il rendimento viene da coperture sul funding e dallo
+    staking di ETH (https://www.binance.com/en/futures/bfusd; FAQ dei tassi, 18 agosto 2025);
+  - vale come garanzia solo con la modalità «multi-assets», al «quasi 100%»; il numero preciso sulla pagina non si legge;
+  - si compra con USDT o USDC; il rimborso può essere ritardato fino a 7 giorni; si usa solo come garanzia dei future;
+  - non dicono: cosa succede al saldo USDT che va sotto zero in quella modalità, se c'è sul conto demo, i limiti per la Svizzera.
+  Al 7,66% su 1.000 USDT sono **circa 75 USDT l'anno** (stima: il tasso cambia ogni giorno e segue il funding, quindi scende proprio quando
+  il funding è basso). Serve solo con il conto vero acceso: il paper e il demo non pagano interessi. Prossimi passi:
+  1. il proprietario legge nell'app il tasso di oggi (Future → BFUSD) e se a lui, dalla Svizzera, BFUSD è aperto;
+  2. la sessione scrive come il conto vero conterebbe il saldo (BFUSD più USDT) e cosa fa con l'USDT sotto zero;
+  3. revisore del percorso degli ordini;
+  4. ok del proprietario.
 
 ## La tabella, in ordine di guadagno atteso
 

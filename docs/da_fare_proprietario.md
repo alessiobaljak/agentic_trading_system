@@ -45,3 +45,8 @@ la chiave di amministratore di Firebase (problema 54), la prova della chiusura �
 
 ## Altre cose aperte
 - Nessuna spesa per ora (4 dicembre): niente servizi a pagamento.
+- **Interesse sui soldi della garanzia del conto vero** (leva 3 di `docs/leve_di_profitto.md`, 11 dicembre). Il proprietario legge
+  nell'app di Binance (Future → BFUSD) il tasso di oggi e se dalla Svizzera BFUSD gli è aperto (2 minuti). Sblocca lo studio del codice;
+  cambierebbe il punto 4 qui sopra («niente multi-assets»), quindi va deciso prima dell'accensione.
+- **Canale della macchina per le azioni** (11 dicembre): il blocco di comandi sulla macchina (cartella `/etc/trading-ops`, utente `azioni`,
+  chiavi leggibili solo da root). Sblocca i comandi della sessione azioni sulla macchina.
