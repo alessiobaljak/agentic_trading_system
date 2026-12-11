@@ -20,10 +20,10 @@ Periodo P: giorni dal 20 ottobre 2026 (A1), settimane dal 26 ottobre 2026 (F2, C
 | M7 + M8 a rischio uguale (informazione) | 6 | -11.85% | -3.03 |
 | F5 + M7 + K2 a rischio uguale (informazione) | 6 | +3.60% | 1.66 |
 | EWIL (informazione, dal 2 novembre) | 5 | -29.28% | -4.87 |
-| HLI (informazione, dal 2 novembre) | 37 | -4.56% | -2.11 |
-| G1 sulle stesse monete di HLI (informazione, dal 2 novembre) | 37 | +30.71% | 8.97 |
-| DXI (informazione, dal 2 novembre) | 37 | +17.81% | 5.25 |
-| G1 sulle stesse monete di DXI (informazione, dal 2 novembre) | 37 | +30.01% | 8.62 |
+| HLI (informazione, dal 2 novembre) | 37 | -4.56% | -2.12 |
+| G1 sulle stesse monete di HLI (informazione, dal 2 novembre) | 37 | +30.75% | 8.98 |
+| DXI (informazione, dal 2 novembre) | 37 | +17.84% | 5.26 |
+| G1 sulle stesse monete di DXI (informazione, dal 2 novembre) | 37 | +30.05% | 8.63 |
 | A1 | 51 | -2.05% | -4.27 |
 
 ## Le posizioni di adesso
