@@ -1,0 +1,38 @@
+# Il servizio delle azioni sulla macchina: i passi del proprietario
+
+Cosa fa (versione 1): ogni 5 minuti legge il **conto demo** di Alpaca (valore, posizioni, ordini del giorno, borsa aperta o chiusa) e lo
+scrive in dashboard sotto `/azioni`, con il battito. **Non manda ordini.** Non tocca niente delle crypto.
+
+## Prima (5 minuti, dal telefono o dal computer)
+1. **Alpaca** → conto *Paper Trading* → «API Keys» → «Generate New Keys». Tieni aperta la pagina: servono «API Key ID» e «Secret Key».
+2. **Firebase** (console del progetto della dashboard) → Impostazioni del progetto → Account di servizio → «Genera nuova chiave privata».
+   Scarica il file JSON e chiamalo `firebase.json`. È una chiave **solo per le azioni**: non usare quella del bot delle crypto.
+   [Detto onestamente: una chiave di servizio di Firebase può scrivere in tutto il database; la separazione è nel codice, che scrive solo
+   sotto `/azioni`, e nel fatto che ogni chiave si può cancellare da sola.]
+
+## Sulla macchina (dalla cartella del repository, dopo `git pull`)
+```bash
+sudo install -d -m 700 /etc/trading-stock
+sudo cp ~/firebase.json /etc/trading-stock/firebase.json     # il file scaricato al passo 2 (copialo prima sulla macchina)
+sudo bash stock/servizio/installa.sh                          # chiede le due chiavi di Alpaca (non si vedono) e l'indirizzo del database
+sudo systemctl start trading-stock.service                    # un giro di prova
+journalctl -u trading-stock -n 20 --no-pager                  # deve finire con «giro finito, esito 0»
+```
+Poi, se il giro di prova è andato bene e mi dai l'ok:
+```bash
+sudo systemctl enable --now trading-stock.timer
+```
+Per spegnerlo: `sudo systemctl disable --now trading-stock.timer`.
+
+## Aggiornare il codice
+Il servizio esegue la copia in `/opt/trading-stock/codice`, non il repository: un cambio arriva sulla macchina solo quando rilanci
+`sudo bash stock/servizio/installa.sh` (le chiavi non vengono richieste di nuovo). Così gira solo la versione che hai approvato.
+
+## Dove stanno le cose
+| Cosa | Dove | Chi la legge |
+|---|---|---|
+| chiavi Alpaca demo | `/etc/trading-stock/alpaca.env` (root, 600) | solo systemd, che le passa al servizio |
+| chiave Firebase azioni | `/etc/trading-stock/firebase.json` (root, 600) | idem |
+| indirizzo del database | `/etc/trading-stock/servizio.conf` | il servizio |
+| codice | `/opt/trading-stock/codice/` | il servizio |
+| ultimo giro | `/var/lib/trading-stock/ultimo_giro.json` | la cassetta delle richieste delle azioni |

@@ -1,0 +1,7 @@
+# La lista dei comandi permessi alla cassetta delle azioni (ops/aree/stock/requests/ -> ops/aree/stock/results/).
+# Esempio: la lista vera sta SOLO sulla macchina, fuori dal repository; la copia il proprietario quando la sessione crypto attiva il
+# canale per aree. Solo comandi che leggono, solo del servizio delle azioni. Formato come ops/allowlist.example (chiave: comando).
+stato: systemctl status trading-stock.service trading-stock.timer --no-pager
+log: journalctl -u trading-stock -n 60 --no-pager
+ultimo-giro: cat /var/lib/trading-stock/ultimo_giro.json
+timer: systemctl list-timers trading-stock.timer --no-pager

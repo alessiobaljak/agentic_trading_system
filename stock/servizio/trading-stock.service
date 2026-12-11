@@ -1,0 +1,30 @@
+# Il servizio delle azioni (area «stock»): un giro, lanciato ogni 5 minuti da trading-stock.timer.
+# Gira con un utente temporaneo senza privilegi; le chiavi le passa systemd da file di root (LoadCredential).
+[Unit]
+Description=Azioni: lettura del conto demo Alpaca e scrittura su Firebase /azioni
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+DynamicUser=yes
+StateDirectory=trading-stock
+Environment=HOME=/var/lib/trading-stock
+EnvironmentFile=/etc/trading-stock/servizio.conf
+LoadCredential=alpaca.env:/etc/trading-stock/alpaca.env
+LoadCredential=firebase.json:/etc/trading-stock/firebase.json
+ExecStart=/opt/trading-stock/venv/bin/python /opt/trading-stock/codice/servizio_azioni.py
+TimeoutStartSec=120
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+LockPersonality=yes
+MemoryMax=300M
+CPUQuota=30%
