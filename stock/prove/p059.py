@@ -29,7 +29,7 @@ from stock.prove.p032 import campionamento, t_di
 from stock.prove.p035 import dd, sr, tot
 from stock.prove.p054 import contanti, dtb3, spy, trimestri
 from stock.prove.riesame_contanti import oltre_i_contanti
-from stock.simulatore import asticella, conto_crypto
+from stock.simulatore import asticella, confronti, conto_crypto
 
 STUDIO = (date(1994, 1, 3), date(2015, 12, 31))       # gli anni degli studi: si leggono con lo stesso esame, non decidono
 RICERCA = (date(2016, 1, 4), date(2024, 12, 31))      # decide
@@ -285,19 +285,24 @@ def oltre(serie: Mapping[str, pd.Series], tassi: pd.Series) -> dict[str, pd.Seri
 def esame_da_sola(g: Mapping[str, pd.Series], spy_r: pd.Series, tutte_o: Mapping[str, pd.Series], tassi: pd.Series, dal: date,
                   al_escluso: date) -> dict:
     """Le quattro condizioni, con ogni Sharpe, il t, i trimestri e l'asticella oltre i contanti: (1) Sharpe con i costi più alto dello
-    SPY sugli stessi giorni; (2) Sharpe corretto ≥ soglia con tutte le serie del conto (`tutte_o`, già oltre i contanti): dall'8
-    dicembre 2026 contato come le crypto (`conto_crypto`, 20 giorni di borsa di ritardo; decisione del proprietario, `METODO.md`,
-    sezione 1), il conto di prima (`ast`) accanto; (3) Sharpe con i costi doppi sopra zero; (4) almeno il 60% dei trimestri in
-    guadagno."""
+    SPY sugli stessi giorni; (2) dall'11 dicembre 2026 (decisione del proprietario, `METODO.md` sezione 1: l'asticella non cambia,
+    ogni idea si giudica solo sui suoi dati) la probabilità che lo Sharpe dell'idea sia davvero più alto di quello dello SPY, almeno
+    0,80 (Φ(z) di Jobson e Korkie con Memmel, `confronti.differenza_sharpe`); accanto, da leggere, lo Sharpe corretto con il conto
+    delle prove di prima (`ast`, `passa_prima`) e come le crypto (`crypto`, `passa_crypto`); (3) Sharpe con i costi doppi sopra zero;
+    (4) almeno il 60% dei trimestri in guadagno."""
     go, spy_o = oltre(g, tassi), oltre_i_contanti(spy_r, tassi)
     ast = asticella.sharpe_corretto(go["costi"], tutte_o)
     cr = conto_crypto.come_le_crypto(go["costi"], tutte_o)
+    cfr = confronti.differenza_sharpe(go["costi"], spy_o)          # dall'11 dicembre 2026: solo i dati dell'idea e dello SPY
+    prob = 1 - cfr["p"] if cfr["p"] == cfr["p"] else float("nan")
     q = trimestri(go["costi"], dal, al_escluso)
     quota = sum(x > 0 for x in q) / len(q) if q else float("nan")
-    condizioni = [sr(go["costi"]) > sr(spy_o), conto_crypto.probabilita_che_decide(cr) >= asticella.SOGLIA, sr(go["costi doppi"]) > 0,
-                  quota >= 0.6]
-    return {"go": go, "spy_o": spy_o, "ast": ast, "crypto": cr, "q": q, "quota": quota, "condizioni": condizioni,
-            "passa": all(condizioni), "passa_prima": all([condizioni[0], ast["sharpe_corretto"] >= asticella.SOGLIA, *condizioni[2:]])}
+    condizioni = [sr(go["costi"]) > sr(spy_o), prob >= asticella.SOGLIA, sr(go["costi doppi"]) > 0, quota >= 0.6]
+    altre = condizioni[:1] + condizioni[2:]
+    return {"go": go, "spy_o": spy_o, "ast": ast, "crypto": cr, "contro_spy": {**cfr, "probabilita": prob}, "q": q, "quota": quota,
+            "condizioni": condizioni, "passa": all(condizioni),
+            "passa_prima": all([*altre, ast["sharpe_corretto"] >= asticella.SOGLIA]),
+            "passa_crypto": all([*altre, conto_crypto.probabilita_che_decide(cr) >= asticella.SOGLIA])}
 
 
 def esame_miscela(gc: pd.Series, g2: pd.Series, miscela: pd.Series, spy_r: pd.Series, tassi: pd.Series) -> dict:
