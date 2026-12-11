@@ -65,6 +65,10 @@ node_modules/
 # versionata, chiunque possa committare potrebbe ampliarla e il controllo su cosa
 # viene eseguito sarebbe finto. Vedi ops/README.md.
 ops/allowlist
+# copie delle liste bianche delle aree: mai in git (le liste vere stanno fuori, in /etc/trading-ops)
+ops/allowlist.*
+!ops/allowlist.example
+!ops/allowlist.*.example
 
 # Protocollo di ricerca (6 ott 2026): dati di mercato e marcatore di sessione, mai in git
 research/data/

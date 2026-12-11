@@ -1029,7 +1029,10 @@ scrivono con e senza le serie a incasso quasi fisso.
 * **C347** (c'era già): se le risposte in `ops/results/` vengono spostate senza le richieste, tutte le richieste vecchie si rieseguono
   (59 `riavvia-bot` nel repository). Da fare prima del prossimo archivio: spostare insieme richieste e risposte, o segnare le richieste
   già fatte.
-* **C340/C341** (in parte): 4 mutazioni su 13 non prese dai test; `ops/README.md` non descrive ancora i canali per area.
+* **C340/C341** (in parte): `ops/README.md` non descrive ancora i canali per area (al terzo giro le mutazioni non prese sono equivalenti).
+* **C348, C349** (Bassi, c'erano già; `reviews/reports/2026-12-11-canali-per-area-3.md`): un battito committato come collegamento a un file
+  che cambia a ogni giro non si scrive mai (falso allarme «canale fermo» dopo 3 ore); con tutta `ops/` collegata a una cartella della
+  macchina root vi riscrive `heartbeat.md` (nome fisso, testo non scelto da chi committa).
 
 ### P39. Il bot ripartito da solo il 10 dicembre — trovata l'11 dicembre 2026
 * Il 10 dicembre alle 06:16 UTC il servizio del bot si è fermato «pulito» (systemd: «Deactivated successfully») ed è ripartito due volte in

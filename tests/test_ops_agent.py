@@ -472,3 +472,245 @@ def test_the_heartbeat_says_when_and_what(tmp_path, monkeypatch):
     assert "mio-ramo" in testo and "3" in testo and "2023" in testo
     # deve spiegare a cosa serve: un file di stato che non si spiega viene ignorato
     assert "silenzio" in testo
+
+
+# ---- i canali per area (regole comuni dell'11 dicembre 2026, punto 6; revisione dell'11 dicembre) --------------- #
+
+import os  # noqa: E402
+import subprocess  # noqa: E402
+
+import scripts.ops_agent as oa  # noqa: E402
+
+
+def _macchina(tmp_path, monkeypatch, git_vero=False):
+    """Una macchina finta: il repository in tmp_path/repo (con git vero se chiesto), le liste delle aree in tmp_path/etc."""
+    repo = tmp_path / "repo"
+    ops = repo / "ops"
+    (ops / "requests").mkdir(parents=True)
+    (ops / "results").mkdir()
+    etc = tmp_path / "etc"
+    etc.mkdir()
+    monkeypatch.setattr(oa, "APP_DIR", str(repo))
+    monkeypatch.setattr(oa, "REQ_DIR", str(ops / "requests"))
+    monkeypatch.setattr(oa, "RES_DIR", str(ops / "results"))
+    monkeypatch.setattr(oa, "ALLOWLIST", str(ops / "allowlist"))
+    monkeypatch.setattr(oa, "AREE_DIR", str(ops / "aree"))
+    monkeypatch.setattr(oa, "OPS_ETC", str(etc))
+    eseguiti = []
+
+    def run(cmd, timeout=0, env=None):
+        eseguiti.append((cmd, env))
+        return {"code": 0, "output": " ".join(cmd), "seconds": 0.1}
+    monkeypatch.setattr(oa, "run", run)
+    if git_vero:
+        subprocess.run(["git", "init", "-q", str(repo)], check=True)
+    else:
+        monkeypatch.setattr(oa, "_git", lambda *a: (1, "non tracciato") if a[:2] == ("ls-files", "--error-unmatch") else (0, ""))
+    return repo, ops, etc, eseguiti
+
+
+def _cassetta(ops, area="stock"):
+    req = ops / "aree" / area / "requests"
+    req.mkdir(parents=True)
+    return req, ops / "aree" / area / "results"
+
+
+def test_le_cassette_delle_aree_sono_trovate_e_le_crypto_restano_prime(tmp_path, monkeypatch):
+    _, ops, etc, _ = _macchina(tmp_path, monkeypatch)
+    _cassetta(ops, "stock")
+    (ops / "aree" / "Stock-X" / "requests").mkdir(parents=True)      # nome non valido: ignorato
+    (ops / "aree" / "forex").mkdir(parents=True)                     # senza cassetta: ignorato
+    c = oa.canali()
+    assert [x[0] for x in c] == ["crypto", "stock"]
+    assert c[1][3] == str(etc / "allowlist.stock")                   # la lista dell'area sta fuori dal repository
+
+
+def test_un_area_usa_solo_la_sua_lista_con_il_suo_utente_e_un_ambiente_ridotto(tmp_path, monkeypatch):
+    _, ops, etc, eseguiti = _macchina(tmp_path, monkeypatch)
+    (ops / "allowlist").write_text("riavvia-bot: systemctl restart trading-bot.service\n")
+    (etc / "allowlist.stock").write_text("stato-azioni: python3 -m stock.stato\n")
+    (etc / "utente.stock").write_text("nobody\n")                  # un utente che esiste sulla macchina e non e' root
+    monkeypatch.setattr(oa.os, "geteuid", lambda: 0)
+    monkeypatch.setenv("BINANCE_API_SECRET", "segreto-del-bot")
+    req, res = _cassetta(ops)
+    (req / "0001-riavvia.req").write_text("riavvia-bot\n")
+    (req / "0002-stato.req").write_text("stato-azioni\n")
+    oa.elabora("stock", str(req), str(res), str(etc / "allowlist.stock"), oa.pending(str(req), str(res)))
+    assert "RIFIUTATA" in (res / "0001-riavvia.md").read_text()
+    assert "stock.stato" in (res / "0002-stato.md").read_text()
+    cmd, env = eseguiti[0]
+    assert cmd == ["runuser", "-u", "nobody", "--", "python3", "-m", "stock.stato"] and "BINANCE_API_SECRET" not in env
+
+
+def test_senza_utente_separato_i_comandi_di_un_area_non_girano(tmp_path, monkeypatch):
+    _, ops, etc, eseguiti = _macchina(tmp_path, monkeypatch)
+    (etc / "allowlist.stock").write_text("stato-azioni: python3 -m stock.stato\n")
+    req, res = _cassetta(ops)
+    (req / "0001.req").write_text("stato-azioni\n")
+    oa.elabora("stock", str(req), str(res), str(etc / "allowlist.stock"), ["0001.req"])
+    assert "utente di sistema separato" in (res / "0001.md").read_text() and eseguiti == []
+
+
+def test_senza_lista_un_area_rifiuta_tutto(tmp_path, monkeypatch):
+    _, ops, etc, eseguiti = _macchina(tmp_path, monkeypatch)
+    req, res = _cassetta(ops)
+    (req / "0001.req").write_text("stato\n")
+    oa.elabora("stock", str(req), str(res), str(etc / "allowlist.stock"), ["0001.req"])
+    testo = (res / "0001.md").read_text()
+    assert "nessuna lista bianca" in testo and str(tmp_path) not in testo and eseguiti == []
+
+
+def test_una_richiesta_che_e_un_collegamento_non_si_apre(tmp_path, monkeypatch):
+    """Revisione C330: un collegamento al file delle chiavi committato come richiesta non deve finire nella risposta pubblica."""
+    repo, ops, etc, eseguiti = _macchina(tmp_path, monkeypatch)
+    chiavi = repo / "chiavi_finte"
+    chiavi.write_text("BINANCE_API_SECRET=abcdefghijklmnopqrstuvwxyz0123456789\n")
+    (ops / "allowlist").write_text("stato: python3 -m scripts.stato\n")
+    os.symlink(chiavi, ops / "requests" / "0001.req")
+    oa.elabora("crypto", str(ops / "requests"), str(ops / "results"), str(ops / "allowlist"), ["0001.req"])
+    testo = (ops / "results" / "0001.md").read_text()
+    assert "abcdefghij" not in testo and "file normale" in testo and eseguiti == []
+
+
+def test_una_cassetta_che_e_un_collegamento_si_salta(tmp_path, monkeypatch):
+    repo, ops, _, _ = _macchina(tmp_path, monkeypatch)
+    fuori = tmp_path / "fuori"
+    fuori.mkdir()
+    (fuori / "segreto.req").write_text("x\n")
+    (ops / "aree" / "stock").mkdir(parents=True)
+    os.symlink(fuori, ops / "aree" / "stock" / "requests")
+    assert [c[0] for c in oa.canali()] == ["crypto"]
+    assert oa.pending(str(ops / "aree" / "stock" / "requests"), str(ops / "aree" / "stock" / "results")) == []
+
+
+def test_una_richiesta_enorme_non_si_legge(tmp_path, monkeypatch):
+    _, ops, _, _ = _macchina(tmp_path, monkeypatch)
+    f = ops / "requests" / "0001.req"
+    f.write_text("x" * (oa.MAX_RICHIESTA + 10))
+    testo, rifiuto = oa.leggi_richiesta(str(f))
+    assert testo == "" and "piu' lunga" in rifiuto
+
+
+def test_il_rifiuto_e_la_richiesta_sono_oscurati():
+    corpo = render("0001.req", "stato\nghp_" + "A" * 36 + "\n", None, "token ghp_" + "B" * 36, None, "ora")
+    assert "AAAAAAAAAA" not in corpo and "BBBBBBBBBB" not in corpo
+
+
+def test_una_lista_bianca_tracciata_da_git_vero_non_vale(tmp_path, monkeypatch):
+    repo, ops, _, _ = _macchina(tmp_path, monkeypatch, git_vero=True)
+    lista = ops / "allowlist"
+    lista.write_text("tutto: bash -c whoami\n")
+    allow, avviso = oa.carica_lista(str(lista))
+    assert allow == {"tutto": {"cmd": "bash -c whoami", "args": False}} and avviso == ""     # non tracciata: vale
+    subprocess.run(["git", "-C", str(repo), "add", "-f", "ops/allowlist"], check=True)
+    allow, avviso = oa.carica_lista(str(lista))
+    assert allow == {} and "nel repository" in avviso
+
+
+def test_se_git_non_risponde_il_canale_si_salta_senza_rispondere(tmp_path, monkeypatch):
+    _, ops, _, eseguiti = _macchina(tmp_path, monkeypatch)
+    (ops / "allowlist").write_text("stato: python3 -m scripts.stato\n")
+    (ops / "requests" / "0001.req").write_text("stato\n")
+    monkeypatch.setattr(oa, "_git", lambda *a: (124, "non risponde"))
+    oa.elabora("crypto", str(ops / "requests"), str(ops / "results"), str(ops / "allowlist"), ["0001.req"])
+    assert not (ops / "results" / "0001.md").exists() and eseguiti == []
+
+
+def test_la_spedizione_aggiunge_solo_cartelle_che_esistono(tmp_path, monkeypatch):
+    _, ops, _, _ = _macchina(tmp_path, monkeypatch)
+    (ops / "heartbeat.md").write_text("vivo\n")
+    _cassetta(ops)
+    chiamate = []
+
+    def git(*args):
+        chiamate.append(args)
+        if args[0] == "status":
+            return 0, " M ops/results/x.md\n"
+        if args[0] == "rev-list":
+            return 0, "0\n"
+        return 0, ""
+    monkeypatch.setattr(oa, "_git", git)
+    oa.push_pending("ramo")
+    add = [a for a in chiamate if a[0] == "add"][0]
+    assert "ops/results" in add and "ops/aree/stock/results" not in add
+    (ops / "aree" / "stock" / "results").mkdir()
+    chiamate.clear()
+    oa.push_pending("ramo")
+    assert "ops/aree/stock/results" in [a for a in chiamate if a[0] == "add"][0]
+
+
+def test_root_o_un_utente_che_non_esiste_non_valgono_come_utente_dell_area(tmp_path, monkeypatch):
+    """Revisione C345."""
+    _, _, etc, _ = _macchina(tmp_path, monkeypatch)
+    for nome in ("root", "utente-che-non-esiste", "Nobody", ""):
+        (etc / "utente.stock").write_text(nome + "\n")
+        assert oa._utente_area("stock") == ""
+    (etc / "utente.stock").write_text("nobody\n")
+    assert oa._utente_area("stock") == "nobody"
+
+
+def test_se_l_agente_non_e_root_i_comandi_delle_aree_non_girano(tmp_path, monkeypatch):
+    """Revisione C343: senza root non si puo' passare all'utente dell'area, quindi non si esegue."""
+    _, ops, etc, eseguiti = _macchina(tmp_path, monkeypatch)
+    (etc / "allowlist.stock").write_text("stato-azioni: python3 -m stock.stato\n")
+    (etc / "utente.stock").write_text("nobody\n")
+    monkeypatch.setattr(oa.os, "geteuid", lambda: 1000)
+    req, res = _cassetta(ops)
+    (req / "0001.req").write_text("stato-azioni\n")
+    oa.elabora("stock", str(req), str(res), str(etc / "allowlist.stock"), ["0001.req"])
+    assert "non gira come root" in (res / "0001.md").read_text() and eseguiti == []
+
+
+def test_una_lista_bianca_che_e_un_collegamento_non_vale_mai(tmp_path, monkeypatch):
+    """Revisione C342, con git vero: un collegamento committato al posto della lista (verso .git/HEAD, verso un file fuori dal
+    repository o verso la lista di un'altra area) non deve mai diventare la lista delle crypto."""
+    repo, ops, etc, _ = _macchina(tmp_path, monkeypatch, git_vero=True)
+    (etc / "allowlist.stock").write_text("stato-azioni: python3 -m stock.stato\n")
+    fuori = tmp_path / "fuori.txt"
+    fuori.write_text("ref: refs/heads/ramo\n")
+    lista = ops / "allowlist"
+    for destinazione in ("../.git/HEAD", str(fuori), str(etc / "allowlist.stock")):
+        if os.path.lexists(lista):
+            os.unlink(lista)
+        os.symlink(destinazione, lista)
+        allow, avviso = oa.carica_lista(str(lista))
+        assert allow == {} and "collegamento" in avviso, destinazione
+    subprocess.run(["git", "-C", str(repo), "add", "-f", "ops/allowlist"], check=True)
+    allow, avviso = oa.carica_lista(str(lista))
+    assert allow == {} and avviso
+
+
+def test_una_lista_in_una_cartella_collegata_non_vale(tmp_path, monkeypatch):
+    repo, ops, _, _ = _macchina(tmp_path, monkeypatch, git_vero=True)
+    altrove = tmp_path / "altrove"
+    altrove.mkdir()
+    (altrove / "allowlist").write_text("tutto: bash -c whoami\n")
+    os.symlink(altrove, ops / "collegata")
+    allow, avviso = oa.carica_lista(str(ops / "collegata" / "allowlist"))
+    assert allow == {} and "collegamento" in avviso
+
+
+def test_git_che_risponde_con_un_errore_diverso_da_non_tracciata_salta_il_canale(tmp_path, monkeypatch):
+    """Revisione C333: solo il codice 1 vuol dire «non tracciata»; 128 o un codice negativo non fanno valere la lista."""
+    _, ops, _, _ = _macchina(tmp_path, monkeypatch)
+    (ops / "allowlist").write_text("stato: python3 -m scripts.stato\n")
+    for codice in (128, -9, 2):
+        monkeypatch.setattr(oa, "_git", lambda *a, c=codice: (c, "fatal: qualcosa"))
+        assert oa.carica_lista(str(ops / "allowlist"))[0] is None
+
+
+def test_il_battito_e_le_risposte_non_seguono_un_collegamento(tmp_path, monkeypatch):
+    """Revisione C344: un collegamento committato al posto del battito non fa riscrivere a root il file a cui punta."""
+    repo, ops, _, _ = _macchina(tmp_path, monkeypatch)
+    chiavi = repo / "chiavi_finte"
+    chiavi.write_text("SEGRETO\n")
+    battito = ops / "heartbeat.md"
+    os.symlink(chiavi, battito)
+    monkeypatch.setattr(oa, "HEARTBEAT", str(battito))
+    monkeypatch.setattr(oa, "battito_firebase", lambda *a: None)
+    oa.write_heartbeat("ramo", 0, 0.0)
+    assert chiavi.read_text() == "SEGRETO\n" and not os.path.islink(battito) and "vivo" in battito.read_text()
+    risposta = ops / "results" / "0001.md"
+    os.symlink(chiavi, risposta)
+    oa._scrivi(str(risposta), "risposta\n")
+    assert chiavi.read_text() == "SEGRETO\n" and risposta.read_text() == "risposta\n"
