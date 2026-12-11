@@ -34,7 +34,7 @@ jobs:
           if [ "$PROVA" = "rinnova_azioni" ]; then exit 0; fi
           # «banco-Ixxx»: il banco di prova su un'idea registrata (python -m stock.prove.banco --idea Ixxx, stock/prove/BANCO.md)
           if echo "$PROVA" | grep -Eq '^banco-I[0-9]{1,4}$'; then exit 0; fi
-          echo "$PROVA" | grep -Eq '^(p[0-9]{3}[a-z]?|m[0-9]{3})$' || { echo "nome non valido"; exit 1; }
+          echo "$PROVA" | grep -Eq '^(p[0-9]{3}[a-z]?(_chiuso)?|m[0-9]{3})$' || { echo "nome non valido"; exit 1; }
           test -f "stock/prove/$PROVA.py" || { echo "manca stock/prove/$PROVA.py"; exit 1; }
       - uses: actions/setup-python@v6
         with:
@@ -72,6 +72,7 @@ jobs:
           git config user.name "azioni-ricerca"
           git config user.email "noreply@anthropic.com"
           git add stock/prove/*_risultati.md stock/prove/serie/*.csv 2>/dev/null || true
+          git add stock/prove/*_chiuso.md stock/universo/*_chiuso.csv 2>/dev/null || true   # i risultati del periodo chiuso (stock/VAULT.md)
           # i risultati del banco di prova (una riga a parte: se la cartella non ha risultati, la riga sopra non si perde)
           git add stock/prove/banco/*_risultati.md 2>/dev/null || true
           # solo dati pubblici della SEC (elenchi di depositi), mai prezzi: file che iniziano con «sec_»
