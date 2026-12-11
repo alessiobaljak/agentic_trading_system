@@ -47,6 +47,8 @@ ragioni economiche (chi paga per una posizione affollata, flussi forzati, eventi
 
 ## Come lavori
 1. Leggi `research/INDEX.md`, il riepilogo del registro (`python3 -m research.src.registro --riepilogo`) e `research/idee/LOG.md`.
+   Prima di proporre un'idea cercala nel registro **per autore, per titolo dello studio e per nome della regola** (non solo per la parola
+   del segnale): l'11 dicembre la prova 184 ha ripetuto la 2A, registrata come «Tendenza pubblicata (Zarattini e altri 2025)».
 2. Proponi **tutte le idee con un perché forte** che trovi nel giro, non una o due (decisione del proprietario del 22 novembre: «non
    una o due alla volta»; le idee si provano da sole, il proprietario si aspetta solo per spese e registrazioni a servizi esterni).
    Il motivo per non gonfiare la coda resta uno solo: ogni **famiglia** nuova di prove alza N, cioè l'asticella delle prove nuove
