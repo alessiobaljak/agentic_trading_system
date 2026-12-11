@@ -5,7 +5,11 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 
 * **Fatto (11 dicembre)**: servizio versione 1, solo lettura (`servizio/`): legge il conto demo Alpaca ogni 5 minuti e scrive su Firebase
   `/azioni`; rifiuta ogni indirizzo che non sia il demo; chiavi passate da systemd da file di root; 9 test passati
-  (`python -m pytest stock/servizio -q`). Revisione di live-path-reviewer: lanciata.
+  (`python -m pytest stock/servizio -q`). Revisione di live-path-reviewer (`revisioni/2026-12-11-servizio-v1.md`): un problema Alto
+  (la chiave Firebase con lo stesso nome di un file del repository) corretto; corretto anche il Medio dei rimandi. Restano da fare
+  (Medi): limitare la chiave Firebase al solo ramo `/azioni` con un utente suo; un battito separato per «conto letto» e «servizio vivo»;
+  test di `principale` e `scrivi_firebase`. Prima della versione con gli ordini: limiti fissi delle azioni nel codice e un modo di
+  chiudere tutto che non dipenda da Firebase.
 * **Serve dal proprietario**: chiavi demo Alpaca, chiave Firebase delle azioni, installazione e ok all'accensione
   (`da_fare_proprietario.md`, passi in `servizio/INSTALLARE.md`).
 * **Serve dalla sessione crypto (custode)**: attivare la cassetta `ops/aree/stock/requests/` sulla macchina.

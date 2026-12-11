@@ -88,7 +88,8 @@ class AlpacaDemo:
     def leggi(self, percorso: str, parametri: dict | None = None):
         if not percorso.startswith("/v2/"):
             raise ValueError("percorso di Alpaca non previsto")
-        r = self._http.get(self._cfg["indirizzo"] + percorso, params=parametri or {}, timeout=ATTESA_S)
+        r = self._http.get(self._cfg["indirizzo"] + percorso, params=parametri or {}, timeout=ATTESA_S,
+                           allow_redirects=False)  # un rimando porterebbe le chiavi a un altro indirizzo
         if r.status_code != 200:
             raise RuntimeError(f"Alpaca {percorso}: risposta {r.status_code}")
         return r.json()
@@ -242,7 +243,7 @@ def principale(argv: list[str] | None = None) -> int:
         dati = allarme(testo, int(time.time()))
         esito = 1
     try:
-        scrivi_firebase(dati, cred_dir / "firebase.json", url)
+        scrivi_firebase(dati, cred_dir / "azioni-service-account.json", url)
     except Exception as e:
         print(f"[azioni] scrittura su Firebase fallita: {oscura(type(e).__name__ + ': ' + str(e), segreti)}", file=sys.stderr)
         esito = 1

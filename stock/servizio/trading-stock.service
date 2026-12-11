@@ -12,7 +12,7 @@ StateDirectory=trading-stock
 Environment=HOME=/var/lib/trading-stock
 EnvironmentFile=/etc/trading-stock/servizio.conf
 LoadCredential=alpaca.env:/etc/trading-stock/alpaca.env
-LoadCredential=firebase.json:/etc/trading-stock/firebase.json
+LoadCredential=azioni-service-account.json:/etc/trading-stock/azioni-service-account.json
 ExecStart=/opt/trading-stock/venv/bin/python /opt/trading-stock/codice/servizio_azioni.py
 TimeoutStartSec=120
 NoNewPrivileges=yes

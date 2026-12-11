@@ -52,7 +52,8 @@ class _Http:
     def __init__(self):
         self.headers, self.chiamate = {}, []
 
-    def get(self, url, params=None, timeout=None):
+    def get(self, url, params=None, timeout=None, allow_redirects=True):
+        assert allow_redirects is False, "un rimando porterebbe le chiavi altrove"
         self.chiamate.append(url)
         corpi = {"/v2/account": {"equity": "1000.5", "cash": "10", "last_equity": "990", "status": "ACTIVE", "currency": "USD"},
                  "/v2/positions": [{"symbol": "BRK.B", "qty": "2", "side": "long", "market_value": "990.5"}],
