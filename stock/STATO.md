@@ -1,6 +1,17 @@
 # Lo stato delle azioni
 
-Da leggere per primo, dopo `README.md`. Nato il 24 ottobre 2026; ultimo aggiornamento il 27 novembre 2026 (audit, sezione qui sotto).
+Da leggere per primo, dopo `README.md`. Nato il 24 ottobre 2026; ultimo aggiornamento l'11 dicembre 2026 (sessione nuova, sezione qui sotto).
+
+## Il progetto in corso (11 dicembre 2026, sessione «trading stock» nuova)
+
+* **Allineamento alle regole comuni**: fatto. Periodo chiuso con regole e controllo nel codice (`VAULT.md`, `vault.py`, test); esame:
+  decide la regola delle azioni dell'11 dicembre, le letture comuni accanto (`METODO.md`, sezione 1); leve di profitto in
+  `leve_di_profitto.md`; cosa serve dal proprietario in `da_fare_proprietario.md`.
+* **Routine** legate alla sessione nuova (le vecchie sono spente, non cancellate): la sera della miscela (19:10 New York), l'avvio della
+  chiusura e della prova 45 (13:30 New York), la ricerca continua (02:23 e 10:23 UTC), la proposta di profitto di ogni giorno.
+* **Adesso**: la leva 1 (prova 14 sul QQQ) è chiusa con un no del revisore: le sue regole scritte prima la bocciano. Si passa alla leva 2, i dati chiusi della prova 61.
+* **Il demo dal 7 dicembre** (`avanti/valori.csv`, 10 dicembre): prima candela 9'853,82, miscela 9'846,95, prova 45 10'000 (nessun trade);
+  conto 29'700,76.
 
 ## Cosa ha deciso il proprietario
 
