@@ -22,9 +22,10 @@ def _m(strumento, x, area):
     return aree.motivo(strumento, ingresso, area, MAPPA, R)
 
 
-def test_la_mappa_conosce_le_due_sessioni():
+def test_la_mappa_conosce_le_aree_e_la_sessione_crypto():
+    """Dall'11 dicembre 2026 l'area azioni riparte da zero: la sua sessione nuova si registra da sola (le vecchie sono tolte)."""
     assert MAPPA["sessioni"]["01Cp2h5z2VoCmU6nnMGp1yEh"] == "crypto"
-    assert MAPPA["sessioni"]["017Vw3XC56GxQ5Fj3d48vf6H"] == "stock"
+    assert set(MAPPA["aree"]) >= {"crypto", "stock"} and "trader_ai" not in MAPPA["aree"]
 
 
 @pytest.mark.parametrize("rel,chi", [
@@ -93,7 +94,7 @@ def test_come_hook_vero():
     scrivi_stock = {"tool_name": "Write", "tool_input": {"file_path": f"{R}/stock/x.md"}, "cwd": R}
     r = gira("cse_01Cp2h5z2VoCmU6nnMGp1yEh", scrivi_stock)
     assert r.returncode == 2 and "[aree]" in r.stderr
-    assert gira("cse_017Vw3XC56GxQ5Fj3d48vf6H", scrivi_stock).returncode == 0
+    assert gira("cse_017Vw3XC56GxQ5Fj3d48vf6H", scrivi_stock).returncode == 2      # sessione vecchia tolta: non registrata
     assert gira("", scrivi_stock).returncode == 0                          # fuori da una sessione remota: niente blocco
     assert subprocess.run([sys.executable, str(HOOK)], input="non e' json", capture_output=True, text=True).returncode == 0
 
