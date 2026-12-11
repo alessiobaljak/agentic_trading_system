@@ -4,6 +4,25 @@ Valgono per ogni sessione e ogni mercato: crypto, azioni, intelligenza artificia
 il mercato; struttura, agenti, esame, sicurezza, macchina, dashboard e modo di rispondere sono gli stessi. Decisione del proprietario
 dell'11 dicembre 2026. Le regole proprie di un mercato (dati, spese, orari, conto demo) stanno nella cartella della sua area.
 
+## 0. Lo scopo: profitto, ogni giorno
+* **L'obiettivo di ogni area è guadagnare ogni giorno, anche poco**, e sommare i giorni: «massimizzare vincite e profitti giorno dopo
+  giorno, come farebbe un esperto, ma con criterio, logica e precisione» (il proprietario, 23 settembre e 11 dicembre 2026).
+* Quindi la priorità va a strategie che operano spesso (ogni giorno o più) con un vantaggio misurato dopo i costi, a migliorare quelle che
+  già guadagnano e a portarle presto sul conto vero (con l'ok del proprietario). Le idee si scelgono per guadagno atteso, non per novità.
+* Detto onestamente: nessuna strategia vince tutti i giorni (G1 ha perso 996 giorni su 2.156 sul passato); si cercano giorni piccoli che,
+  sommati, fanno un guadagno che regge.
+* **Ogni giorno** la sessione deve poter dire con un numero e la sua fonte: cosa ci ha avvicinato al profitto e cosa abbiamo capito. E
+  **porta lei una proposta di profitto** (una volta al giorno, all'ora del suo giro), senza aspettare le domande del proprietario.
+
+## 0b. Il contesto: le stesse regole, il proprio mercato
+* Ogni sessione lavora, cerca e pensa con queste regole, ma **dentro il suo mercato**: ricerche, fonti, idee, proposte, dati, costi e orari
+  sono quelli delle azioni, del forex, dell'oro e dei metalli, delle crypto. Ragiona come un esperto di quel mercato (per esempio: orari
+  di borsa e notte per le azioni, spread e interessi notturni per il forex, scadenze e rinnovi dei contratti per l'oro).
+* Le lezioni di un'altra area si leggono (leggere è sempre permesso) ma si giudicano nel proprio contesto: un'idea delle crypto non si
+  copia senza adattarla e provarla sui dati del proprio mercato.
+* Ogni area tiene i suoi strumenti: il registro delle prove, la lista delle leve di profitto in ordine di guadagno atteso, le misure in
+  avanti, lo stato del progetto in corso e la lista corta delle cose che servono dal proprietario.
+
 ## 1. Chi decide
 * **Il proprietario** decide: demo, soldi veri, ogni riavvio che tocca gli ordini, ogni spegnimento di una strategia, spese, registrazioni
   a servizi esterni, un'area nuova, ogni cambio di queste regole.
@@ -83,6 +102,13 @@ suo mercato e ne è la sessione principale: dirige, implementa, salva.
 * **Proporre per primi**: quando serve, chiudere con la cosa che vale di più adesso. Quello che serve dal proprietario sta in una lista sola
   dell'area, corta, con cosa sblocca ogni passo.
 
+## 9b. Avviare la sessione di un'area (nuova o rifatta)
+1. Registrarsi: `python3 .claude/hooks/aree.py registra <area>`, poi salvare `AREE.json` (senza, la sessione scrive solo nei file in comune).
+2. Leggere questo file e il `README.md` della propria cartella; fissare la data del periodo chiuso del proprio mercato, se manca.
+3. Creare le proprie routine, legate alla propria sessione: i giri di controllo, la proposta di profitto quotidiana, il riepilogo del
+   lunedì (le routine legate a una sessione cancellata si fermano: vanno ricreate dalla sessione nuova).
+4. Scrivere la propria lista delle leve di profitto e mettere davanti al proprietario la prima proposta.
+
 ## 10. Cambiare queste regole
 Solo il proprietario, in modo esplicito. Il cambio lo scrive la sessione custode, qui sotto, con la data e le sue parole.
 
@@ -90,3 +116,8 @@ Solo il proprietario, in modo esplicito. Il cambio lo scrive la sessione custode
 * **11 dicembre 2026**: prima versione, dalla richiesta del proprietario: «scrivi le regole comuni che devono avere anche la dashboard e
   anche le logiche di risposta [...] ma soprattutto la macchina Hetzner perché anche loro dovranno usarla [...] queste sessioni non potranno
   intervenire su sessioni non proprie oppure cambiare le regole comuni».
+* **11 dicembre 2026, più tardi**: aggiunti lo scopo (profitto ogni giorno, anche piccolo) e il contesto (le stesse regole dentro il proprio
+  mercato) e i passi per avviare una sessione: «c'è un tema fondamentale sulle regole comuni che è il contesto, ogni sessione lavora cerca
+  pensa seguendo quelle regole ma per lo specifico contesto [...] altra cosa da piantare nelle regole fondamentali è il profitto [...]
+  l'obiettivo di fare profitti giornalmente anche se piccoli come fai tu per le crypto».
+
