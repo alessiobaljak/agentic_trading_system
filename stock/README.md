@@ -1,0 +1,52 @@
+# Azioni americane: la scheda del mercato
+
+Area «stock», sessione «trading stock», ripartita da zero l'11 dicembre 2026. Regole: `REGOLE_COMUNI.md` (valgono tutte), `AREE.md`
+(qui si scrive solo in `stock/`, `dashboard/app/components/stock/`, `ops/aree/stock/`). Niente del lavoro di prima dell'11 dicembre.
+
+## I file dell'area
+| File | Cosa tiene |
+|---|---|
+| `STATO.md` | il progetto in corso e i prossimi passi |
+| `da_fare_proprietario.md` | la lista corta di cosa serve dal proprietario, con cosa sblocca |
+| `leve_di_profitto.md` | le idee in ordine di guadagno atteso, ognuna con il numero e la fonte |
+| `REGISTRO.md` | tutte le prove, numerate da 1; non si tronca mai |
+| `VAULT.md` | la data del periodo chiuso |
+| `ricerca/` | le regole e il codice delle prove |
+| `servizio/` | il servizio che gira sulla macchina Hetzner con il conto demo Alpaca, e i passi per installarlo |
+
+## Il conto: Alpaca, solo demo (paper)
+* Indirizzo del conto demo: `https://paper-api.alpaca.markets`. Il servizio rifiuta ogni altro indirizzo (il conto vero è
+  `api.alpaca.markets`: vietato finché il proprietario non chiede i soldi veri).
+* Le chiavi del conto demo stanno **solo sulla macchina**, in un file di root (`/etc/trading-stock/alpaca.env`). Mai nel repository.
+
+## Gli orari (ora di New York; in Italia di solito +6 ore)
+| Fascia | Ora di New York | Fonte |
+|---|---|---|
+| Notte | 20:00 – 04:00 | Alpaca, «24/5 Trading» (docs.alpaca.markets/docs/245-trading) |
+| Prima dell'apertura | 04:00 – 09:30 | idem |
+| Seduta normale | 09:30 – 16:00 | borse NYSE e Nasdaq |
+| Dopo la chiusura | 16:00 – 20:00 | idem |
+
+* Da domenica 20:00 a venerdì 20:00. Di notte **solo ordini limite** (validi DAY o GTC). Leva fino a 2 volte fuori seduta, fino a 4 in
+  seduta per i conti da trader giornaliero (fonte: la pagina di Alpaca sopra).
+* Dal **6 dicembre 2026** cinque borse (fra cui Nasdaq e NYSE Arca) aprono 23 ore su 5 (Alpaca, «NMS Exchanges 23/5 Overnight»).
+* Le aste d'apertura (09:30) e di chiusura (16:00) si raggiungono con gli ordini «opg» e «cls» di Alpaca: il prezzo d'asta non ha scarto
+  denaro-lettera. [Probabile: da verificare sul conto demo con i primi ordini.]
+* Le feste di borsa le chiede il servizio ad Alpaca (calendario), non si scrivono a mano.
+
+## I costi veri (per le prove)
+| Voce | Valore | Fonte |
+|---|---|---|
+| Commissione Alpaca su azioni ed ETF americani | 0 | tabella delle spese di Alpaca [Probabile: da ricontrollare] |
+| Tassa SEC sulle vendite | 20,60 $ per milione venduto, dal 4 aprile 2026 | SEC, «Fee Rate Advisory 2026-2» |
+| Tassa FINRA sulle vendite | circa 0,000166 $ per azione, al massimo 8,30 $ per ordine | FINRA [Probabile: valore 2025, da ricontrollare] |
+| Scarto e slittamento, **ipotesi delle prove** | 0,02% per lato su SPY, QQQ, IWM e le 100 azioni più scambiate; 0,05% sulle altre; 0,10% fuori seduta; 0 nelle aste | stima prudente della sessione, da confermare con il demo |
+| Vendere allo scoperto | prestito: 3% all'anno sulle azioni facili, le difficili si scartano | stima prudente della sessione [da ricontrollare su Alpaca] |
+| Dividendi | chi è comprato li incassa, chi è venduto li paga | regola di borsa |
+
+## I dati
+* **Alpaca, piano gratuito**: barre storiche delle azioni americane dal 2016 (tutte le borse, escluso l'ultimo quarto d'ora) e in tempo
+  reale solo IEX (fonte: «About Market Data API», docs.alpaca.markets). Servono le chiavi del conto demo.
+* Per le prove giornaliere si possono usare anche i prezzi giornalieri pubblici (Yahoo, dal 1993 per SPY); per le prove nuove valgono
+  solo i giorni fino al 31 dicembre 2024 (`VAULT.md`).
+* Ogni serie si controlla prima di entrare in una prova (buchi, fusi, feste, frazionamenti, dividendi, società sparite).

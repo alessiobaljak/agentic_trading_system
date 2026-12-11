@@ -1,0 +1,21 @@
+# Lo stato dell'area azioni
+
+## Progetto in corso (dall'11 dicembre 2026): la macchina Hetzner
+Il demo delle azioni deve girare sulla macchina con un servizio suo, non con sessioni o routine.
+
+* **Fatto (11 dicembre)**: servizio versione 1, solo lettura (`servizio/`): legge il conto demo Alpaca ogni 5 minuti e scrive su Firebase
+  `/azioni`; rifiuta ogni indirizzo che non sia il demo; chiavi passate da systemd da file di root; 9 test passati
+  (`python -m pytest stock/servizio -q`). Revisione di live-path-reviewer: lanciata.
+* **Serve dal proprietario**: chiavi demo Alpaca, chiave Firebase delle azioni, installazione e ok all'accensione
+  (`da_fare_proprietario.md`, passi in `servizio/INSTALLARE.md`).
+* **Serve dalla sessione crypto (custode)**: attivare la cassetta `ops/aree/stock/requests/` sulla macchina.
+* **Dopo**: la scheda in dashboard (legge `/azioni/demo`, `/azioni/demo_giorni`, `/azioni/battito`, giorno di New York); poi il codice
+  degli ordini con la prima strategia che passa (con live-path-reviewer e ok del proprietario).
+
+## Ricerca (va avanti accanto)
+* Prova 1 (la notte su SPY e QQQ): regole scritte (`ricerca/prova_001/REGOLE.md`). Dati: da scaricare (prezzi giornalieri pubblici, o
+  Alpaca dopo le chiavi).
+* Leve in ordine: `leve_di_profitto.md`.
+
+## Decisioni della sessione
+* 11 dicembre: periodo chiuso dal 1° gennaio 2025 (`VAULT.md`); giorni del conto contati in ora di New York.
