@@ -12,6 +12,8 @@ permesso: si blocca solo lo scrivere fuori dall'area.
 * Bash: un controllo di buon senso sui comandi che scrivono (redirezioni `>`/`>>`, `tee`, `rm`, `mv`, `cp` verso, `touch`, `mkdir`,
   `sed -i`, `git add/rm/mv/checkout/restore/clean`) con un percorso di un'altra area. Non vede tutto (per esempio uno script Python
   che scrive): e' una protezione contro gli errori, non contro chi vuole aggirarla.
+* Le regole comuni (`protetti` in `AREE.json`: `REGOLE_COMUNI.md`, `AREE.md`, `CLAUDE.md`, `.claude/`) le scrive solo la sessione
+  dell'area `custode` (decisione del proprietario dell'11 dicembre 2026).
 * Una sessione non registrata scrive solo nei file in comune finche' non si registra:
   `python3 .claude/hooks/aree.py registra <area>`.
 * Fuori da una sessione remota (nessun identificativo, per esempio in locale o nei test) non blocca niente.
@@ -75,9 +77,16 @@ def proprietario(rel: str, mappa: dict) -> str:
     return "comune"
 
 
+def protetto(rel: str, mappa: dict) -> bool:
+    """Le regole comuni (decisione del proprietario dell'11 dicembre 2026, `REGOLE_COMUNI.md`): le scrive solo la sessione custode."""
+    return any(_dentro(rel, c) for c in mappa.get("protetti", []))
+
+
 def permesso(rel: str | None, area: str | None, mappa: dict) -> bool:
     if rel is None or rel == "" or rel.startswith(".git/"):
         return True
+    if protetto(rel, mappa):
+        return area is not None and area == mappa.get("custode")
     chi = proprietario(rel, mappa)
     return chi == "comune" or (area is not None and chi == area)
 
@@ -145,6 +154,10 @@ def motivo(strumento: str, ingresso: dict, area: str | None, mappa: dict, cwd: s
             continue
         rel = relativo(c, cwd)
         if not permesso(rel, area, mappa):
+            if protetto(rel, mappa):
+                return (f"«{rel}» e' una regola comune: la cambia solo la sessione custode («{mappa.get('custode')}»), e solo su richiesta "
+                        f"esplicita del proprietario (REGOLE_COMUNI.md, decisione dell'11 dicembre 2026). Una proposta si scrive nella "
+                        f"propria area e si porta al proprietario")
             chi = proprietario(rel, mappa)
             if area is None:
                 return (f"questa sessione non ha un'area registrata: puo' scrivere solo nei file in comune. «{rel}» e' dell'area «{chi}». "

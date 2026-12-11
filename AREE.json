@@ -1,5 +1,5 @@
 {
-  "nota": "La mappa delle aree del repo (AREE.md la spiega). Letta dal blocco .claude/hooks/aree.py: ogni sessione scrive solo nella sua area e nei file in comune. Una sessione si registra con: python3 .claude/hooks/aree.py registra <area>",
+  "nota": "La mappa delle aree del repo (AREE.md la spiega). Letta dal blocco .claude/hooks/aree.py: ogni sessione scrive solo nella sua area e nei file in comune. Una sessione si registra con: python3 .claude/hooks/aree.py registra <area>. Dall'11 dicembre 2026 le regole comuni («protetti») le scrive solo la sessione dell'area «custode», su richiesta esplicita del proprietario (REGOLE_COMUNI.md).",
   "aree": {
     "crypto": {
       "descrizione": "Il bot di trading crypto (Binance Futures), la ricerca, la macchina, la memoria degli agenti: tutto quello che non e' di un'altra area ne' in comune",
@@ -30,11 +30,19 @@
     "AREE.json",
     "CLAUDE.md",
     "README.md",
-    ".gitignore"
+    ".gitignore",
+    "REGOLE_COMUNI.md"
   ],
   "sessioni": {
     "01Cp2h5z2VoCmU6nnMGp1yEh": "crypto",
     "017Vw3XC56GxQ5Fj3d48vf6H": "stock",
     "01RPSK4kasjZfRQYXznD4TfF": "trader_ai"
-  }
+  },
+  "custode": "crypto",
+  "protetti": [
+    "REGOLE_COMUNI.md",
+    "AREE.md",
+    "CLAUDE.md",
+    ".claude/"
+  ]
 }

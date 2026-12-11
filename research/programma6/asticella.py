@@ -364,6 +364,10 @@ def serie_programma7() -> dict:
             f = p7 / cartella / f"settimane_{v}.csv.gz"
             if f.exists():
                 out[f"{n} {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 186: F5 per funding diviso il rischio (11 dicembre; periodo di
+        f = p7 / "risultati_centottantaseiesima" / f"settimane_{v}.csv.gz"  # sviluppo fino al 2024; il riferimento non conta)
+        if f.exists():
+            out[f"186 {v}"] = pd.read_csv(f, index_col=0)["netto"]
     for v in ("A", "B"):                                               # 184: la tendenza a più orizzonti (11 dicembre; periodo di sviluppo
         f = p7 / "risultati_centottantaquattresima" / f"settimane_{v}.csv.gz"  # fino al 2024, research/VAULT.md)
         if f.exists():

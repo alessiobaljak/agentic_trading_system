@@ -1,0 +1,92 @@
+# Regole comuni a tutte le aree
+
+Valgono per ogni sessione e ogni mercato: crypto, azioni, intelligenza artificiale, e quelli che verranno (forex, metalli). Cambia solo
+il mercato; struttura, agenti, esame, sicurezza, macchina, dashboard e modo di rispondere sono gli stessi. Decisione del proprietario
+dell'11 dicembre 2026. Le regole proprie di un mercato (dati, spese, orari, conto demo) stanno nella cartella della sua area.
+
+## 1. Chi decide
+* **Il proprietario** decide: demo, soldi veri, ogni riavvio che tocca gli ordini, ogni spegnimento di una strategia, spese, registrazioni
+  a servizi esterni, un'area nuova, ogni cambio di queste regole.
+* **La sessione di un'area** decide il paper della sua area e lavora da sola su tutto il resto: idee, prove, codice, controlli.
+* Si aspetta il proprietario solo per le cose del primo punto e quando fa una domanda (prima si risponde).
+
+## 2. Le aree e i confini
+* Ogni area ha la sua cartella, la sua sessione e la sua scheda in dashboard (`AREE.md`, `AREE.json`). Una sessione **scrive solo nella sua
+  area**; legge tutto.
+* **Nessuna sessione interviene su un'altra**: non scrive nei suoi file, non lancia i suoi lavori, non tocca le sue routine, i suoi servizi
+  sulla macchina, i suoi conti, i suoi dati su Firebase.
+* **Le regole comuni** (questo file, `AREE.md`, `CLAUDE.md`, `.claude/`: agenti, controlli, impostazioni) le scrive solo la sessione
+  **custode** (oggi «crypto», in `AREE.json`), e solo su richiesta esplicita del proprietario. Il blocco è nel codice
+  (`.claude/hooks/aree.py`, test `tests/test_hook_aree.py`). Un'altra sessione che vuole un cambio lo scrive come proposta nella sua area e
+  lo porta al proprietario.
+
+## 3. Soldi e sicurezza
+* **Soldi finti** finché il proprietario non chiede i soldi veri in modo esplicito, ripetuto e consapevole. Un conto vero parte solo dalla
+  versione del codice che il proprietario ha approvato.
+* **Mai un segreto nel repository** (pubblico): niente chiavi, token, `.env`, credenziali dei conti demo, identificativi personali.
+* **Ogni codice che manda ordini** passa da live-path-reviewer prima del salvataggio; il riavvio, dall'ok del proprietario.
+* **Nessuna strategia** del paper o del demo si spegne o si sostituisce senza l'ok del proprietario.
+* **Non si dichiara fatto ciò che non è verificato**: test non girati, passi saltati, numeri stimati si dicono.
+
+## 4. Il metodo delle prove (uguale per ogni mercato)
+1. **Le idee vengono da ogni fonte**: studi, libri, forum di trader, dati mai usati, fatti visti nei giorni, idee del proprietario, idee
+   inventate; da manuale e fuori dagli schemi. Si mettono **in ordine di guadagno atteso** (guadagno se riesce × probabilità). Nessuna idea si
+   scarta senza dati; resta senza prova solo se il dato non esiste (scritto quale e quanto costa).
+2. **Le regole si scrivono e si salvano prima di ogni calcolo**, con una riga nel registro dell'area; le ambiguità si chiudono prima.
+3. **Periodo chiuso**: ogni area fissa la data che divide il periodo di sviluppo dal periodo chiuso (crypto: 31 dicembre 2024,
+   `research/VAULT.md`). Le prove si calcolano e si giudicano solo sul periodo di sviluppo; il periodo chiuso si apre una volta sola per la
+   prova che ha passato esame e revisione, con lo stesso codice, prima del paper. Per le altre prove resta chiuso. Un controllo nel codice
+   impedisce di salvare serie del periodo chiuso.
+4. **L'esame**: probabilità che non sia fortuna (lo Sharpe corretto, contando le famiglie di prove simili) da 0,80, ogni anno positivo, t
+   robusto da 3; costi veri del mercato; ogni variante registrata, anche fallita; i registri non si troncano mai.
+5. **Il giudizio** lo dà backtest-auditor (passa, non passa, non si sa); chi scrive una strategia non la giudica, chi la giudica non la
+   modifica. Poi paper, demo con l'ok del proprietario, confronto settimanale, scelta del capitale, soldi veri con l'ok del proprietario.
+
+## 5. Gli agenti (gli stessi per tutte le aree)
+strategy-scout (idee e regole), strategy-researcher (esegue una prova), backtest-auditor (giudica), strategy-improver (migliora le
+strategie in corso), live-path-reviewer (codice degli ordini), gate2-reconciler (ogni lunedì: paper e demo contro la ricerca),
+portfolio-allocator (quale strategia e quanto capitale). I file sono in `.claude/agents/`, uguali per tutti; ogni sessione li chiama per il
+suo mercato e ne è la sessione principale: dirige, implementa, salva.
+
+## 6. La macchina Hetzner (una sola, condivisa)
+* **Ogni area ha i suoi servizi** sulla macchina (un servizio di sistema per area, con il nome dell'area), la sua cartella e le sue
+  chiavi. Nessuna area legge, ferma, riavvia o cambia i servizi, i file o le chiavi di un'altra.
+* **Le sessioni non entrano mai sulla macchina**: scrivono una richiesta nel repository e l'agente della macchina, ogni minuto, la esegue
+  solo se il comando è nella **lista bianca locale** (fuori dal repository) e scrive la risposta. Oggi il canale è `ops/requests/` →
+  `ops/results/` e serve le crypto. **Per le altre aree è da attivare** con il proprietario sulla macchina: una cartella di richieste per
+  area (`ops/<area>/requests/`) e una lista bianca per area, così una richiesta può nominare solo i comandi della sua area.
+* **Riavvii solo con l'ok del proprietario**, mai nelle ore in cui il servizio decide (crypto: mai fra le 23:30 e le 01:45 UTC). Gli
+  aggiornamenti automatici della macchina hanno riavviato il bot il 10 dicembre 2026 (backlog P39): da regolare.
+* **Le ricerche pesanti non girano sulla macchina**: lì girano solo i servizi che operano; i calcoli lunghi stanno nelle sessioni o su
+  GitHub.
+* Il battito della macchina (`ops/heartbeat.md`) dice se è viva; se è fermo da ore, lo si dice subito al proprietario.
+
+## 7. La dashboard (una sola, condivisa)
+* Ogni area ha **la sua scheda** in `dashboard/app/components/<area>/` e una riga in `dashboard/app/components/aree.ts`; i suoi dati su
+  Firebase sotto `/<area>`. I mattoni comuni (grafici, tabelle, stile) li cambia solo il custode.
+* **Le stesse viste per ogni strategia**: il profitto con i periodi 7 giorni, 30 giorni e dall'inizio; giorno per giorno; paper, demo e
+  ricerca sugli stessi giorni; posizioni e ordini del giorno. In italiano semplice, ogni numero con la sua fonte e l'ora.
+* **Vercel pubblica al massimo 100 volte al giorno**: una routine che salva spesso non tocca `dashboard/` (il 28 novembre i salvataggi di
+  un'area hanno bloccato la dashboard di tutte).
+
+## 8. Le routine e i limiti d'uso
+* Ogni area ha **le sue routine**, legate alla sua sessione; nessuna lancia quelle di un'altra.
+* I limiti d'uso dell'abbonamento sono **condivisi**: i giri con molti agenti si spargono negli orari, non tutti insieme.
+* I giri automatici raccolgono e controllano; il lavoro vero va avanti in blocchi sul progetto in corso dell'area, scritto nel suo stato.
+
+## 9. Come rispondere al proprietario
+* **In italiano**, semplice e corto, come a un bambino; niente sigle, niente costi delle sessioni, niente ragionamenti a schermo.
+* **Prima la risposta, poi il perché**; se è «no», è la prima parola.
+* **Ogni numero con la sua fonte**; le stime si dicono stime.
+* **A lavoro finito**: poche righe con l'esito e cosa serve da lui; i giri automatici non si mostrano, si scrive solo per un risultato
+  importante o un problema.
+* **Proporre per primi**: quando serve, chiudere con la cosa che vale di più adesso. Quello che serve dal proprietario sta in una lista sola
+  dell'area, corta, con cosa sblocca ogni passo.
+
+## 10. Cambiare queste regole
+Solo il proprietario, in modo esplicito. Il cambio lo scrive la sessione custode, qui sotto, con la data e le sue parole.
+
+### Registro dei cambi
+* **11 dicembre 2026**: prima versione, dalla richiesta del proprietario: «scrivi le regole comuni che devono avere anche la dashboard e
+  anche le logiche di risposta [...] ma soprattutto la macchina Hetzner perché anche loro dovranno usarla [...] queste sessioni non potranno
+  intervenire su sessioni non proprie oppure cambiare le regole comuni».

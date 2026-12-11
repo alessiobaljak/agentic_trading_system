@@ -96,3 +96,19 @@ def test_come_hook_vero():
     assert gira("cse_017Vw3XC56GxQ5Fj3d48vf6H", scrivi_stock).returncode == 0
     assert gira("", scrivi_stock).returncode == 0                          # fuori da una sessione remota: niente blocco
     assert subprocess.run([sys.executable, str(HOOK)], input="non e' json", capture_output=True, text=True).returncode == 0
+
+
+@pytest.mark.parametrize("rel", ["REGOLE_COMUNI.md", "AREE.md", "CLAUDE.md", ".claude/agents/strategy-scout.md", ".claude/hooks/aree.py",
+                                 ".claude/settings.json"])
+def test_le_regole_comuni_le_scrive_solo_il_custode(rel):
+    """Decisione del proprietario dell'11 dicembre 2026: le altre sessioni non cambiano le regole comuni (REGOLE_COMUNI.md)."""
+    assert MAPPA["custode"] == "crypto"
+    assert _m("Write", {"file_path": f"{R}/{rel}"}, "crypto") == ""
+    for area in ("stock", "trader_ai", None):
+        assert "regola comune" in _m("Write", {"file_path": f"{R}/{rel}"}, area), (rel, area)
+    assert "regola comune" in _m("Bash", f"sed -i 's/a/b/' {rel}", "stock")
+
+
+def test_le_altre_sessioni_scrivono_ancora_la_loro_scheda_e_la_registrazione():
+    assert _m("Write", {"file_path": f"{R}/dashboard/app/components/stock/Azioni.tsx"}, "stock") == ""
+    assert _m("Bash", "git add AREE.json", "stock") == ""
