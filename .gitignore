@@ -13,6 +13,9 @@ venv/
 !.env.example
 firebase-service-account.json
 *service-account*.json
+# sulla macchina la chiave di Firebase si chiama cosi' e risultava non ignorata (ops/results/0824, 11 dic 2026)
+firebase-sa.json
+*-sa.json
 
 # Backtesting / runtime output
 # export dei trade prima di un reset del paper: sono dati operativi, si tengono
