@@ -54,7 +54,7 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
   prove una per una; la miscela F5 + M7 + K2 (prova 28, PASS tecnico al riesame) si misura a tavolino ogni settimana, senza ritocchi.
 * **21 novembre**: «voglio che abbandoni le ricerche classiche, standard da manuale [...] inizia a pensare totalmente fuori dagli schemi come
   un AI farebbe»:
-  la ricerca nuova delle crypto non propone più idee da manuale; un'intelligenza artificiale chiamata a consumo che decide entrate e
+  la ricerca nuova pensa **anche** fuori dagli schemi (corretto l'11 dicembre: il divieto delle idee da manuale era una lettura sbagliata); un'intelligenza artificiale chiamata a consumo che decide entrate e
   uscite è un'area a sé (`trader_ai/`, sessione «trading AI», prima a soldi finti simulati). Le strategie in corso restano; le regole
   dell'esame non cambiano (`docs/decisioni_del_proprietario.md`).
 * **22 novembre**: «perché aspetti il mio via libera, le idee le devi provare in automatico»: le idee nuove si provano da sole con il
@@ -82,6 +82,9 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
   200 e da oggi 300»: G1, G1 neutra, G11 e F5 (paper, demo e conto vero spento) passano dal 200% al **300%** (ogni lato 150% del valore;
   prove 158, 174 e il capitale finale del 6 dicembre); i limiti salgono di 1,5 volte (somma dei pesi 3,0 sul conto vero e 3,5 sul demo,
   90% per moneta). Gli eventi restano com'erano. Dalla prima decisione dopo il riavvio (G1 a mezzanotte, F5 il lunedì).
+* **11 dicembre**: «io ti ho solo chiesto di pensare anche fuori dagli schemi, non SOLO [...] le tue idee devono venire anche da fonti come
+  papers, books, forum oppure inventarle tu»: le idee nuove vengono da ogni fonte (studi, libri, forum di trader, dati, idee inventate dalla
+  sessione), da manuale e fuori dagli schemi, in ordine di guadagno atteso (`docs/leve_di_profitto.md`, `.claude/agents/strategy-scout.md`).
 * **7 dicembre (azioni)**: «non è lo scettico [...] ma i dati che devono dirci se una strategia è valida oppure no»: nessuna idea si
   scarta prima del calcolo con una stima; ogni idea si prova sui dati, e resta senza prova solo se il dato non esiste (scritto quale e
   quanto costa). Le 72 idee delle azioni scartate senza dati si riaprono (`stock/METODO.md` sezione 6). Vale come principio per ogni area.

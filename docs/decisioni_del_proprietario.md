@@ -138,7 +138,7 @@ altro avrebbe pensato e provato, non voglio che tu abbia limiti per trovare stra
 creata un'altra sessione separata, perché non usiamo AI con API di consumo e far fare a lei i trading e decidere quando entrare uscire
 etc?)». Cosa cambia:
 * Le strategie in corso (G1 sul demo; G1, G11, G1 neutra, F5 ed eventi nel paper) restano tutte, come deciso l'8 novembre.
-* La ricerca nuova delle crypto non propone più idee da manuale (fattori pubblicati, indicatori, varianti di strategie note, eventi già
+* **(Superato l'11 dicembre 2026: il proprietario voleva «anche» fuori dagli schemi, «non solo»; vedi la sezione dell'11 dicembre.)** La ricerca nuova delle crypto non propone più idee da manuale (fattori pubblicati, indicatori, varianti di strategie note, eventi già
   battuti): solo idee che un'intelligenza artificiale può fare e un ricercatore classico no, per esempio leggere testi e dati non
   numerici (notizie, annunci, posizioni dei conti grandi) e trasformarli in decisioni, o cercare regole in modo automatico. Le regole
   dell'esame non cambiano (soldi finti, regole scritte prima, giudizio di backtest-auditor, conto delle prove): sono ciò che impedisce
@@ -286,3 +286,13 @@ meglio cambiare tutte le strategie attuali a 300%? Come se fino a ieri era 200 e
   resta su F5 al 300%: il codice lo fa già, perché legge i pesi del paper di F5. Ha chiesto poi cosa succederebbe aprendolo subito con 250
   dollari: oggi non partirebbe (minimo di 500 USDT nel codice, ancora da confermare da lui) e mancano i passi dell'accensione.
 
+## 11 dicembre 2026: le idee da ogni fonte, anche da manuale
+Le parole del proprietario, dopo aver letto nello schema degli agenti che dal 21 novembre lo scout non proponeva idee da manuale: «Che
+cazzo ho letto dal 21 non porti idee da manuale? E chi ti ha detto di non farlo, io ti ho solo chiesto di pensare anche fuori dagli schemi
+non SOLO, sistema immediatamente? Inoltre le tue idee devono venire anche da fonti come papers, books, forum oppure inventarle tu ... per
+favore aggiorna». Cosa cambia:
+* Il divieto delle idee da manuale del 21 novembre è tolto: era una lettura sbagliata della sessione di «abbandoni le ricerche classiche».
+* Le idee vengono da ogni fonte: studi e articoli, libri, forum e comunità di trader, i dati che raccogliamo e quelli mai usati, i fatti
+  visti nei giorni, le idee del proprietario e quelle inventate dalla sessione o dallo scout. Da manuale e fuori dagli schemi, tutte e due.
+* Si mettono in ordine di guadagno atteso (8 dicembre, `docs/leve_di_profitto.md`); il giro delle 08:17 fa partire la migliore.
+* Le regole dell'esame non cambiano. Istruzioni dello scout aggiornate (`.claude/agents/strategy-scout.md`).
