@@ -151,6 +151,8 @@ o tolta.
 
 ## Le azioni (dal 24 ott 2026)
 
+**11 dicembre 2026: l'area delle azioni riparte da zero** (il proprietario: «voglio che cancelli tutto [...] quel canale deve ripartire da zero proprio»): il lavoro della sessione vecchia (`stock/`, i lavori `azioni_*.yml`, la scheda in dashboard) è stato tolto dal branch, le sue routine spente; resta solo nella storia di git. La sessione nuova parte da `REGOLE_COMUNI.md`. I rimandi qui sotto a file di `stock/` sono storici.
+
 Il proprietario (24 ott 2026): «apri un'altra sessione che dovrai chiamare trading stock [...] una cartella dedicata alle stock che
 non si mischi con tutto quello che stiamo facendo lato crypto, solo la dashboard sarà condivisa [...] il paper lo voglio fare su un
 reale conto live demo di una piattaforma (che mi dovrai consigliare tu per il mercato svizzero)». Le azioni stanno **tutte in

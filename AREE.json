@@ -11,14 +11,16 @@
       "descrizione": "Le azioni (sessione «trading stock»)",
       "cartelle": [
         "stock/",
-        "dashboard/app/components/stock/"
+        "dashboard/app/components/stock/",
+        "ops/aree/stock/"
       ]
     },
     "trader_ai": {
       "descrizione": "L'intelligenza artificiale che decide entrate e uscite (sessione «trading AI», dal 21 novembre 2026)",
       "cartelle": [
         "trader_ai/",
-        "dashboard/app/components/trader_ai/"
+        "dashboard/app/components/trader_ai/",
+        "ops/aree/trader_ai/"
       ]
     }
   },
