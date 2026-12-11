@@ -1,6 +1,6 @@
 # Regole comuni a tutte le aree
 
-Valgono per ogni sessione e ogni mercato: crypto, azioni, intelligenza artificiale, e quelli che verranno (forex, metalli). Cambia solo
+Valgono per ogni sessione e ogni mercato: crypto, azioni, e quelli che verranno (forex, metalli). Cambia solo
 il mercato; struttura, agenti, esame, sicurezza, macchina, dashboard e modo di rispondere sono gli stessi. Decisione del proprietario
 dell'11 dicembre 2026. Le regole proprie di un mercato (dati, spese, orari, conto demo) stanno nella cartella della sua area.
 
@@ -133,3 +133,5 @@ Solo il proprietario, in modo esplicito. Il cambio lo scrive la sessione custode
 * **11 dicembre 2026, mattina**: i giri pesanti stanno lontani dagli orari delle routine, non dagli orari di borsa («la borsa ora è aperta
   23 ore su 24»); chi opera un conto lo fa girare sulla macchina, ed è il primo progetto di un'area («la prima cosa da fare è proprio fare
   il setup di tutto server, alpaca»).
+* **11 dicembre 2026, mattina**: tolte l'area del trading con l'intelligenza artificiale e la sua scheda, su richiesta del proprietario
+  («nella dashboard vedo ancora trader AI, per favore pulisci anche quello da tutto»).

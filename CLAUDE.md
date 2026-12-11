@@ -163,6 +163,8 @@ demo; mai le credenziali del conto demo in un commit).
 
 ## Le aree del repository (dall'11 novembre 2026)
 
+**11 dicembre 2026**: l'area del trading con l'intelligenza artificiale (`trader_ai/`) è stata tolta del tutto su richiesta del proprietario (file, scheda in dashboard, area in `AREE.json`); le decisioni del 21 e del 23 novembre su di lei sono storiche.
+
 Ogni area ha la sua sessione e scrive solo nelle sue cartelle e nei file in comune: crypto (questa sessione: tutto ciò che non è di
 un'altra area), azioni (`stock/`, sessione «trading stock»), in comune la dashboard, `.claude/`, `.github/` e i file di regole. La mappa
 è `AREE.md` (`AREE.json` per il blocco nel codice, `.claude/hooks/aree.py`); un'area nuova (per esempio Forex) si aggiunge come scritto

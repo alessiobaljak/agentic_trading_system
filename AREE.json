@@ -15,14 +15,6 @@
         "ops/aree/stock/"
       ],
       "storia_chiusa_prima_del": "2026-12-11"
-    },
-    "trader_ai": {
-      "descrizione": "L'intelligenza artificiale che decide entrate e uscite (sessione «trading AI», dal 21 novembre 2026)",
-      "cartelle": [
-        "trader_ai/",
-        "dashboard/app/components/trader_ai/",
-        "ops/aree/trader_ai/"
-      ]
     }
   },
   "comuni": [
@@ -37,10 +29,7 @@
     "REGOLE_COMUNI.md"
   ],
   "sessioni": {
-    "01Cp2h5z2VoCmU6nnMGp1yEh": "crypto",
-    "017Vw3XC56GxQ5Fj3d48vf6H": "stock",
-    "01RPSK4kasjZfRQYXznD4TfF": "trader_ai",
-    "01RPSK4keznHE6u8s4iPvDBg": "stock"
+    "01Cp2h5z2VoCmU6nnMGp1yEh": "crypto"
   },
   "custode": "crypto",
   "protetti": [
