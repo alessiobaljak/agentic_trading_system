@@ -1,0 +1,267 @@
+{
+ "E4_eventi_sviluppo": 41,
+ "A": {
+  "tutti": {
+   "eventi": 613,
+   "settimane": 49,
+   "media": -0.02352290601080904,
+   "basso": -0.05568455724493726,
+   "alto": 0.01393361969722034,
+   "p": 0.8953104689531047,
+   "prima_meta": -0.014510179503226812,
+   "seconda_meta": -0.032506275103057126,
+   "senza_5_migliori": -0.026942934062698296,
+   "vinti": 0.49429037520391517,
+   "mediana": -0.0025724606977652973,
+   "peggiore": -0.4424247837993443,
+   "migliore": 0.463919505436822,
+   "stop": 191,
+   "media_prezzo": -0.02838085506464265,
+   "media_funding": 0.007456970261011418,
+   "costo_medio": 0.0025990212071778135,
+   "durata_media_ore": 142.85644371941274,
+   "peso_massimo_evento": null,
+   "evento_massimo": "DOGEUSDT 2021-02-07",
+   "per_anno": {
+    "2020": {
+     "eventi": 58,
+     "media": 0.02959364767807679
+    },
+    "2021": {
+     "eventi": 448,
+     "media": -0.02959822877435239
+    },
+    "2023": {
+     "eventi": 4,
+     "media": -0.028851944800441988
+    },
+    "2024": {
+     "eventi": 103,
+     "media": -0.026801540580997648
+    }
+   }
+  },
+  "non_E4": {
+   "eventi": 612,
+   "settimane": 48,
+   "media": -0.023081358884973546,
+   "basso": -0.05529349498602206,
+   "alto": 0.015451022528602299,
+   "p": 0.8867113288671132,
+   "prima_meta": -0.015540918999350532,
+   "seconda_meta": -0.030621798770596557,
+   "senza_5_migliori": -0.026503384123720646,
+   "vinti": 0.4950980392156863,
+   "mediana": -0.002406618115831186,
+   "peggiore": -0.4424247837993443,
+   "migliore": 0.463919505436822,
+   "stop": 190,
+   "media_prezzo": -0.02794443025752256,
+   "media_funding": 0.007462090980392156,
+   "costo_medio": 0.002599019607843137,
+   "durata_media_ore": 143.0359477124183,
+   "peso_massimo_evento": null,
+   "evento_massimo": "DOGEUSDT 2021-02-07",
+   "per_anno": {
+    "2020": {
+     "eventi": 58,
+     "media": 0.02959364767807679
+    },
+    "2021": {
+     "eventi": 448,
+     "media": -0.02959822877435239
+    },
+    "2023": {
+     "eventi": 4,
+     "media": -0.028851944800441988
+    },
+    "2024": {
+     "eventi": 102,
+     "media": -0.024184401302162994
+    }
+   }
+  },
+  "E4_nei_FE": {
+   "eventi": 1,
+   "media": -0.2937497470221328
+  },
+  "eventi_per_anno": {
+   "2020": 58,
+   "2021": 448,
+   "2023": 4,
+   "2024": 103
+  },
+  "eventi_non_E4_per_anno": {
+   "2020": 58,
+   "2021": 448,
+   "2023": 4,
+   "2024": 102
+  },
+  "cancello_0": {
+   "non_E4": 612,
+   "minimo": 60,
+   "superato": true
+  },
+  "serie_non_E4": {
+   "settimane": 260,
+   "annuo": -0.14125791637603813,
+   "sharpe52": -0.5299652922767724,
+   "discesa_max": -0.6559014989534527
+  },
+  "guadagno_anno_su_1000_USDT": -141.19992872563742,
+  "eventi_l_anno": 122.34975369458128,
+  "correlazione_G1": -0.13358188513757974,
+  "settimane_comuni_G1": 208,
+  "correlazione_E4": 0.0004742341026594208,
+  "controllo_giorni_a_caso": {
+   "media": 0.0013667294658504308,
+   "p5": -0.0061846299807148935,
+   "p95": 0.00956588866398629,
+   "quota_sopra_osservata": 1.0,
+   "estrazioni": 500
+  },
+  "operazioni_con_ripiego_giornaliero": 35,
+  "condizioni": {
+   "p_0_01": false,
+   "due_meta": false,
+   "senza_5_migliori": false,
+   "intervallo_ok": false,
+   "peso_evento_massimo_ok": false,
+   "correlazione_G1_sotto_0_3": true,
+   "almeno_60_non_E4": true
+  },
+  "promettente": false
+ },
+ "B": {
+  "tutti": {
+   "eventi": 131,
+   "settimane": 16,
+   "media": -0.0477118574561926,
+   "basso": -0.09559253915761812,
+   "alto": -0.004545103729856159,
+   "p": 0.9831016898310169,
+   "prima_meta": -0.11417143212204235,
+   "seconda_meta": 0.01774075395714428,
+   "senza_5_migliori": -0.06346764659165832,
+   "vinti": 0.3969465648854962,
+   "mediana": -0.04129521673321219,
+   "peggiore": -0.4724188232759359,
+   "migliore": 0.38208894229258794,
+   "stop": 54,
+   "media_prezzo": -0.05272751356306279,
+   "media_funding": 0.007615656106870184,
+   "costo_medio": 0.0026,
+   "durata_media_ore": 133.19847328244273,
+   "peso_massimo_evento": null,
+   "evento_massimo": "DOGEUSDT 2021-02-13",
+   "per_anno": {
+    "2020": {
+     "eventi": 1,
+     "media": 0.10921800188768631
+    },
+    "2021": {
+     "eventi": 122,
+     "media": -0.05263376084186475
+    },
+    "2023": {
+     "eventi": 1,
+     "media": -0.05729676753173988
+    },
+    "2024": {
+     "eventi": 7,
+     "media": 0.017020608798617196
+    }
+   }
+  },
+  "non_E4": {
+   "eventi": 131,
+   "settimane": 16,
+   "media": -0.0477118574561926,
+   "basso": -0.09559253915761812,
+   "alto": -0.004545103729856159,
+   "p": 0.9831016898310169,
+   "prima_meta": -0.11417143212204235,
+   "seconda_meta": 0.01774075395714428,
+   "senza_5_migliori": -0.06346764659165832,
+   "vinti": 0.3969465648854962,
+   "mediana": -0.04129521673321219,
+   "peggiore": -0.4724188232759359,
+   "migliore": 0.38208894229258794,
+   "stop": 54,
+   "media_prezzo": -0.05272751356306279,
+   "media_funding": 0.007615656106870184,
+   "costo_medio": 0.0026,
+   "durata_media_ore": 133.19847328244273,
+   "peso_massimo_evento": null,
+   "evento_massimo": "DOGEUSDT 2021-02-13",
+   "per_anno": {
+    "2020": {
+     "eventi": 1,
+     "media": 0.10921800188768631
+    },
+    "2021": {
+     "eventi": 122,
+     "media": -0.05263376084186475
+    },
+    "2023": {
+     "eventi": 1,
+     "media": -0.05729676753173988
+    },
+    "2024": {
+     "eventi": 7,
+     "media": 0.017020608798617196
+    }
+   }
+  },
+  "E4_nei_FE": {
+   "eventi": 0,
+   "media": null
+  },
+  "eventi_per_anno": {
+   "2020": 1,
+   "2021": 122,
+   "2023": 1,
+   "2024": 7
+  },
+  "eventi_non_E4_per_anno": {
+   "2020": 1,
+   "2021": 122,
+   "2023": 1,
+   "2024": 7
+  },
+  "cancello_0": {
+   "non_E4": 131,
+   "minimo": 60,
+   "superato": true
+  },
+  "serie_non_E4": {
+   "settimane": 260,
+   "annuo": -0.06250253326761233,
+   "sharpe52": -0.8748396912607831,
+   "discesa_max": -0.2968005158178215
+  },
+  "guadagno_anno_su_1000_USDT": -62.47687541323317,
+  "eventi_l_anno": 26.189244663382592,
+  "correlazione_G1": -0.13594783984038997,
+  "settimane_comuni_G1": 208,
+  "correlazione_E4": 0.017001927586797926,
+  "controllo_giorni_a_caso": {
+   "media": -0.002350458516332083,
+   "p5": -0.020695317717106188,
+   "p95": 0.015145333294421429,
+   "quota_sopra_osservata": 1.0,
+   "estrazioni": 500
+  },
+  "operazioni_con_ripiego_giornaliero": 5,
+  "condizioni": {
+   "p_0_01": false,
+   "due_meta": false,
+   "senza_5_migliori": false,
+   "intervallo_ok": false,
+   "peso_evento_massimo_ok": false,
+   "correlazione_G1_sotto_0_3": true,
+   "almeno_60_non_E4": true
+  },
+  "promettente": false
+ }
+}
