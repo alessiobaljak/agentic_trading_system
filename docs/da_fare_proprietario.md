@@ -35,7 +35,8 @@ Tre decisioni dalla revisione dell'8 dicembre (`audits/reports/2026-12-08-F5_300
   giorni, +3.849% dopo 28, +3,8% senza ripartire mai. **Deciso il 12 dicembre: si riparte da soli il lunedì dopo** («va bene il lunedì
   dopo»); il codice va cambiato prima dell'accensione (oggi serve il suo «riparti»).
 - **Una moneta sola** può pesare fino al 65% del conto al 300% (limite di oggi 90%): un +55% di quella moneta porta allo stop. Proposta:
-  tetto al 40% per moneta. **12 dicembre: «si lancia una prova sul passato al 40%»** → prova 187 in corso; poi decide lui.
+  tetto al 40% per moneta. **12 dicembre: «si lancia una prova sul passato al 40%»** → prova 187: **no** (nessuno stop in meno, circa 1 punto l'anno in
+  meno): proposta della sessione, nessun tetto nuovo (resta il limite del 90%).
 - Accettazione scritta di ciò che il 300% sfora (probabilità 0,68 contro 0,80, 3 stop contro 2): data con la scelta del 300% il 12
   dicembre; nella risposta gli è stato ripetuto che sul passato una partenza su quattro tocca lo stop entro un anno.
 
