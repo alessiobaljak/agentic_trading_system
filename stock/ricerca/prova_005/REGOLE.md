@@ -66,3 +66,11 @@ per Sharpe, beta fra −0,3 e +0,3.
 ## Cosa si consegna
 `RISULTATI.md` (tabella per variante con tutti i numeri dell'esame, al massimo 20 righe a schermo), `varianti.csv`, `prova.py`, la serie
 dei rendimenti giornalieri in `risultati/`, e `VERIFICA.md` con le ambiguità chiuse (scritto **prima** del calcolo, non insieme).
+
+## Correzione prima del calcolo (sessione principale, 12 dicembre 2026)
+L'elenco storico dei membri dell'S&P 500 non è disponibile gratis. **L'universo è sostituito, prima di ogni calcolo, da**
+`dati_comuni.universo_mensile(500)`: per ogni mese, le 500 azioni (fondi quotati esclusi) con più scambi in dollari nel mese prima,
+chiusura del mese prima almeno 5 $, da tutte le azioni di NYSE, NASDAQ e AMEX nell'elenco di Alpaca, comprese quelle uscite dalla borsa.
+Un titolo è nell'universo per tutti i giorni del mese M se è nella lista di M. Prezzi: `dati_comuni.giornalieri_universo(500)` (barre
+giornaliere di Alpaca, aggiustate per dividendi e frazionamenti, 2016-2024). Limite noto: i simboli riusati o rinominati da Alpaca
+(per esempio «…_DELISTED») sono esclusi. Tutto il resto delle regole resta com'è.
