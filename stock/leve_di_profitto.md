@@ -50,3 +50,5 @@ poche.
   dei video non funzionano sui titoli più liquidi in questi anni.
 * Bilancio del 12 dicembre: circa 1.150 strategie provate in 20 prove, nessuna passa. Le più vicine: la notte fra azioni (solo con costi
   d'asta quasi zero), la vigilia della Fed e le vigilie di festa (pochi eventi, da seguire in avanti).
+* Azioni piccole (prova 21, 252 strategie): nessuna regge; i costi più alti e i salti dei titoli piccoli sul lato venduto distruggono
+  il premio. Totale al 12 dicembre: circa 1.400 strategie, nessuna passa.
