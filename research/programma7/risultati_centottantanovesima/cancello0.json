@@ -1,0 +1,139 @@
+{
+ "commit": "5f8f0a7",
+ "primo_lunedi": "2021-07-05",
+ "ultimo_lunedi": "2024-12-23",
+ "lunedi": 182,
+ "monete_con_segnale_A": {
+  "min": 70,
+  "mediana": 100.0,
+  "max": 100
+ },
+ "monete_con_segnale_B": {
+  "min": 70,
+  "mediana": 100.0,
+  "max": 100
+ },
+ "universo": {
+  "min": 70,
+  "mediana": 100.0,
+  "max": 100
+ },
+ "lunedi_con_meno_di_20_monete_A": 0,
+ "lunedi_con_meno_di_20_monete_B": 0,
+ "coppie_lunedi_moneta_universo_senza_segnale_A": 0,
+ "monete_in_lista": {
+  "A": 55.0,
+  "B": 54.5,
+  "F5": 53.0,
+  "G1": 56.0
+ },
+ "quota_in_comune": {
+  "A_con_F5": {
+   "lunedi": 182,
+   "qualunque_lato": {
+    "media": 0.5489638287538199,
+    "mediana": 0.5517241379310345,
+    "max": 0.7222222222222222,
+    "lunedi_sopra_60": 38
+   },
+   "stesso_lato": {
+    "media": 0.2576836211939797,
+    "mediana": 0.261578947368421,
+    "max": 0.46153846153846156,
+    "lunedi_sopra_60": 0
+   }
+  },
+  "A_con_G1": {
+   "lunedi": 182,
+   "qualunque_lato": {
+    "media": 0.5728533297668221,
+    "mediana": 0.5714285714285714,
+    "max": 0.75,
+    "lunedi_sopra_60": 64
+   },
+   "stesso_lato": {
+    "media": 0.2692332295328058,
+    "mediana": 0.26726190476190476,
+    "max": 0.4375,
+    "lunedi_sopra_60": 0
+   }
+  },
+  "B_con_F5": {
+   "lunedi": 182,
+   "qualunque_lato": {
+    "media": 0.5250854980966269,
+    "mediana": 0.5272727272727272,
+    "max": 0.6842105263157895,
+    "lunedi_sopra_60": 24
+   },
+   "stesso_lato": {
+    "media": 0.2550514608550975,
+    "mediana": 0.24561403508771928,
+    "max": 0.46875,
+    "lunedi_sopra_60": 0
+   }
+  },
+  "B_con_G1": {
+   "lunedi": 182,
+   "qualunque_lato": {
+    "media": 0.5528195048557163,
+    "mediana": 0.5614035087719298,
+    "max": 0.7368421052631579,
+    "lunedi_sopra_60": 40
+   },
+   "stesso_lato": {
+    "media": 0.26875850281482544,
+    "mediana": 0.25925925925925924,
+    "max": 0.53125,
+    "lunedi_sopra_60": 0
+   }
+  },
+  "A_con_B": {
+   "lunedi": 182,
+   "qualunque_lato": {
+    "media": 0.6522871400057443,
+    "mediana": 0.6605458221024259,
+    "max": 0.8076923076923077,
+    "lunedi_sopra_60": 145
+   },
+   "stesso_lato": {
+    "media": 0.6163402614313128,
+    "mediana": 0.6226415094339622,
+    "max": 0.8076923076923077,
+    "lunedi_sopra_60": 109
+   }
+  }
+ },
+ "sensibilita_letture": {
+  "universo_del_lunedi": {
+   "A": {
+    "lista_in_comune_con_la_base": 0.8803549824868212,
+    "correlazione_rango_media": 0.9560605073642214
+   },
+   "B": {
+    "lista_in_comune_con_la_base": 0.9553219324001007,
+    "correlazione_rango_media": 0.9947023967134286
+   }
+  },
+  "covarianza_dalle_medie_totali": {
+   "A": {
+    "lista_in_comune_con_la_base": 0.7371169720160957,
+    "correlazione_rango_media": 0.8276906300573558
+   },
+   "B": {
+    "lista_in_comune_con_la_base": 1.0,
+    "correlazione_rango_media": 1.0
+   }
+  },
+  "mu_dalla_media_della_finestra": {
+   "A": {
+    "lista_in_comune_con_la_base": 1.0,
+    "correlazione_rango_media": 1.0
+   },
+   "B": {
+    "lista_in_comune_con_la_base": 0.992392849648425,
+    "correlazione_rango_media": 0.9977676137575971
+   }
+  }
+ }
+}
