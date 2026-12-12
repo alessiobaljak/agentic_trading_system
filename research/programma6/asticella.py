@@ -368,6 +368,10 @@ def serie_programma7() -> dict:
         f = p7 / "risultati_centottantottesima" / f"settimane_{v}.csv.gz"  # sviluppo fino al 2024; i riferimenti non contano)
         if f.exists():
             out[f"188 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 196: la volatilità propria delle monete (12 dicembre; periodo di
+        f = p7 / "risultati_centonovantaseiesima" / f"settimane_{v}.csv.gz"  # sviluppo fino al 2024)
+        if f.exists():
+            out[f"196 {v}"] = pd.read_csv(f, index_col=0)["netto"]
     for v in ("A", "B"):                                               # 192: l'inversione di una settimana con il volume (12 dicembre;
         f = p7 / "risultati_centonovantaduesima" / f"settimane_{v}.csv.gz"  # periodo di sviluppo fino al 2024)
         if f.exists():
