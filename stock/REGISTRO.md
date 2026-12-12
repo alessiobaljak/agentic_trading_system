@@ -1,7 +1,8 @@
 # Il registro delle prove delle azioni
 
 Ogni prova ha una riga, numerata da 1, scritta **prima** del calcolo insieme al file delle sue regole. Ogni variante si registra, anche
-fallita. Questo file non si tronca, non si archivia e non si riassume.
+fallita. Dal 12 dicembre, nella colonna «Regole» va anche il codice del salvataggio delle regole (`git rev-parse --short HEAD` subito
+dopo il salvataggio), perché i revisori non possono leggere la storia di git dell'area. Questo file non si tronca, non si archivia e non si riassume.
 
 | N. | Data | Idea | Tipo | Famiglia | Regole | Stato | Esito |
 |---|---|---|---|---|---|---|---|
@@ -21,4 +22,4 @@ fallita. Questo file non si tronca, non si archivia e non si riassume.
 | 14 | 2026-12-12 | La stessa mezz'ora del giorno prima fra 500 azioni | in giornata | stessa mezz'ora | `ricerca/prova_014/REGOLE.md` | regole scritte; dati da scaricare (barre da 30 minuti) | — |
 | 15 | 2026-12-12 | Il premio del mese del dividendo | a eventi (mese) | mese del dividendo | `ricerca/prova_015/REGOLE.md` | regole scritte; date dei dividendi da verificare | — |
 | 16 | 2026-12-12 | Vicino al massimo dell'anno: comprate le azioni vicine al massimo, vendute le lontane | a mese | vicino al massimo | `ricerca/prova_016/REGOLE.md` | eseguita il 12 dicembre (Alpaca 2017-2024) | **non passa**: rendimento annuo +0,64% / +0,37% / −0,99%, Sharpe 0,13 / 0,10 / 0,04, 4 anni negativi; guadagna solo nei crolli (2022). `ricerca/prova_016/RISULTATI.md` |
-| 17 | 2026-12-12 | Prima della Fed: comprati lo SPY il giorno prima dell'annuncio dei tassi | a eventi | prima della Fed | `ricerca/prova_017/REGOLE.md` | eseguita il 12 dicembre (minuti Alpaca 2016-2024, 71 riunioni programmate) | **non passa, vicina**: migliore QQQ dalle 14:00 del giorno prima, +0,33% medio a riunione, 63% positive, t 2,84 (soglia 3), 5,1% l'anno con leva 2, discesa −7,5%; anni negativi 2016 e 2021; Sharpe sotto il QQQ tenuto (0,90 contro 0,92). `ricerca/prova_017/RISULTATI.md` |
+| 17 | 2026-12-12 | Prima della Fed: comprati lo SPY il giorno prima dell'annuncio dei tassi | a eventi | prima della Fed | `ricerca/prova_017/REGOLE.md` | eseguita il 12 dicembre (minuti Alpaca 2016-2024, 71 riunioni programmate) | **non passa**: migliore QQQ dalle 14:00 del giorno prima, +0,33% medio a riunione, 63% positive, t 2,84 (soglia 3), 5,1% l'anno con leva 2, discesa −7,5%; anni negativi 2016 e 2021; Sharpe sotto il QQQ tenuto (0,90 contro 0,92). `ricerca/prova_017/RISULTATI.md`; **revisore: il «no» è giusto** (`revisioni/2026-12-12-prova017.md`): probabilità di battere il QQQ tenuto 0,48; le 5 riunioni migliori fanno il 55% del guadagno |

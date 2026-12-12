@@ -81,7 +81,11 @@ def esame(x: pd.Series, confronto: pd.Series | None = None) -> dict:
         out["confronto_spy"] = {"misure": mc, "sharpe_piu_alto": bool(m["sharpe"] > mc["sharpe"]),
                                 "probabilita_di_battere_lo_spy": prob_non_fortuna(m["sharpe"], iv["giorni_efficaci"], m["asimmetria"],
                                                                                    m["curtosi"], soglia_annua=mc["sharpe"])}
-        out["esame"]["passa_esame_e_confronto"] = bool(not motivi and out["confronto_spy"]["sharpe_piu_alto"])
+        # 12 dicembre 2026 (revisioni delle prove 13 e 17): la decisione del proprietario dell'11 dicembre chiede di battere lo SPY
+        # con probabilità almeno 0,80, non solo uno Sharpe più alto (che vale circa 0,5). Più severo: nessuna prova passata cambia esito.
+        out["esame"]["passa_esame_e_confronto"] = bool(
+            not motivi and out["confronto_spy"]["sharpe_piu_alto"]
+            and out["confronto_spy"]["probabilita_di_battere_lo_spy"] >= SOGLIA_PROBABILITA)
     else:
         out["esame"]["passa_esame_e_confronto"] = bool(not motivi)
     return out

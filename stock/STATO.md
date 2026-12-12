@@ -43,3 +43,7 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
   regola resta del proprietario.
 * Il proprietario chiede «ogni giorno in positivo da un punto di vista di net profit». Misura sulla prova 13 variante 1 (serie netta,
   `ricerca/prova_013/risultati/serie_1.csv`): giorni positivi 56,0% su 2.036, settimane 58,2%, mesi 64,3%, media +0,032% al giorno.
+* Revisione della prova 17: il «no» è giusto. Problema Alto comune a tutte le prove: l'esame (`ricerca/prova_001/esame.py`) faceva passare il
+  confronto con lo SPY con il solo Sharpe più alto; corretto il 12 dicembre: serve anche la probabilità di batterlo almeno 0,80 (decisione
+  dell'11 dicembre). Nessuna prova cambia esito (nessuna passava).
+* Le note del revisore finite in `audits/` (cartella delle crypto, non salvabili da qui): copia in `revisioni/proposta_memoria_revisore_2026-12-12.diff`.

@@ -1,14 +1,15 @@
 diff --git a/audits/AUDIT_LOG.md b/audits/AUDIT_LOG.md
-index 64d9e30..8ac4dfb 100644
+index 64d9e30..ddecaea 100644
 --- a/audits/AUDIT_LOG.md
 +++ b/audits/AUDIT_LOG.md
-@@ -17,3 +17,4 @@ Una riga per audit. Restano le voci aperte e le ultime 10; le altre vanno in `AR
+@@ -17,3 +17,5 @@ Una riga per audit. Restano le voci aperte e le ultime 10; le altre vanno in `AR
  | 2026-11-27 | Prova 168: Q4, G1, G11, G1 neutra e F5 insieme sullo stesso conto (A un quarto a testa, B un portafoglio solo) | regole `7548ef9` e chiusura `cbcf8b7` (22 nov 12:03-12:10), partenza `4d3f061`, codice e serie `2ba90be`, risultati `c6caf1b` (12:32), ordine confermato sul remoto; repository locale `5170860`, pannello del 27 nov 11:21 | PASS tecnico A e B: rifatte identiche (1e-16) con il codice di oggi e con quello del commit, esame in vigore 0,842/0,852 rifatto, taglio su 9 giorni a 0; Alto: «sì» solo con la regola del 27 novembre (scritta prima 0,702/0,722), famiglia in V 0,810/0,822; Alto: tutto a mercato 0,791/0,791, oltre 0,05% 0,743/0,732, 27% a mercato 0,833/0,837 (famiglia in V 0,800/0,805); Alto: una moneta fino al 44,8%; Medi: A non eseguibile su un conto solo, sensibilità dell'esito (0,72-0,89), nessun codice di B nel bot, rischio orario −47,5% (10 ott 2025), non alla cieca | `audits/reports/2026-11-27-PROVA168.md` | aperto: decisioni di Alessio (regola, famiglia in V, costo dei limiti, A o B, capitale); codice e parità di B prima del paper |
  | 2026-11-28 | G1 nella configurazione del conto vero a 250 USDT (prova 57; filtri veri, limite GTC al mark e poi mercato, leva 5, stop −35%/65%, tetto di 600 USDT) | regole 57 `3886b87`, codice `819853b`, risultati `bc86fee`/`92bd849`; nucleo `921ef6b`; bot `16c5712` (conto vero ancora su F5, `03ee29e`); repository locale `6449fb7`, pannello del 28 nov 06:39 (impronta 03d9e273a7be6854) | PASS tecnico: ricerca 1,98 (pubblicato 1,97), conto a 250 bot oggi 1,91, solo riduzione 1,94, tutto a mercato 1,89/1,85, limite oltre 0,05% 1,81, oltre 0,10% 1,73, ogni anno positivo; taglio e parità puliti; stop mai scattato da 296 partenze (discesa peggiore −30,8%); Alti: esame solo alla 57 (0,82-0,93; oggi 0,57-0,77; soglia scritta 0,95), demo a 1.000 non prova i 250; Medi: margine dello stop 4-5 punti (−35,4% ora per ora il 10 ott 2025), polvere −1,1% l'anno fino al 29% del conto, blocco oltre 600 USDT, rumore ±0,15, concentrazione 43,7%, anni fragili, conteggio «a limite» | `audits/reports/2026-11-28-G1_CONTO_VERO_250.md` | aperto: decisioni di Alessio; codice del conto vero per G1 e chiusure «solo riduzione» (live-path-reviewer); demo a 250 |
  | 2026-12-08 | F5 al 300% sul conto vero, circa 1.000 USDT (prova 174 variante A, aggiunta del capitale finale; conto_vero.py con somma dei pesi 3,0, 90% per moneta, stop −35%/65%) | regole 174 `dffc075` (6 dic 00:46), codice e risultati `41a43bd` (01:03); capitale finale `8651319`/`3cb5536`/`a458ad4`; repository locale `f9e0412` (motore identico a `41a43bd`), dati ricostruiti l'8 dic (pannello al 6 dic) | PASS tecnico dei numeri e del «no» scritto prima: rifatta (3 stop, +6.337% contro +6.298%), taglio e parità del bot puliti (309/309), stop al minuto col prezzo mark = 3 come all'ora, nessuna liquidazione; Alti: esame 0,677 e stop 3 contro 2 (solo decisione del proprietario), ripartenza a mano (mai: +3,8%; 28 giorni: +3.849%; stop nel primo anno nel 27% delle partenze), limiti al tocco (1.000 → 103.931 / 86.674 a mercato / 72.488 oltre 0,05%), una moneta al 65,6-72,7%; Medi: margine delle aperture (3 lunedì), candele orarie mancanti nei dati ricostruiti, stop sul filo (0-5 con la leva ±20%), entrata alle 00:00, clima | `audits/reports/2026-12-08-F5_300_CONTO_VERO.md` | aperto: decisioni di Alessio (conferma, ripartenza, costi, tetto per moneta); segnalazioni a live-path-reviewer |
 +| 2026-12-12 | Azioni, prova 13 (notte fra azioni con il costo d'asta «misurato»), variante 1 | commit non verificabile (storia dell'area «stock» bloccata); riproduzione identica `stock/revisioni/repro_prova013.py` | FAIL come netto (costo di scambio ≈ 0: Sharpe 1,17 → 0,93 / 0,56 / −0,17 con 0,5 / 1 / 2 pb per lato; asta sostituita dalla barra al minuto, che non è l'asta); «non passa» confermato (anche a costo zero 2019 e 2023 negativi) | `stock/revisioni/2026-12-12-prova013.md` |
++| 2026-12-12 | Azioni, prova 17 (prima della riunione della Fed), variante 3 (QQQ 14:00 → 13:59) | partenza `3ff3e06`, copia locale `0ae306c`; ordine dei commit non verificabile (storia «stock» bloccata); riproduzione identica `stock/revisioni/repro_prova017.py` | PASS tecnico del «no»: t 2,84, 2016 e 2021 negativi in tutte le 36 ore vicine, Sharpe 0,90 contro 0,92 del QQQ; 71 date controllate sulla Fed; Alto per l'area: `esame.py:84` fa passare con «Sharpe più alto dello SPY», non con probabilità 0,80 di batterlo (v3: 0,48) | `stock/revisioni/2026-12-12-prova017.md` | aperto: decisione sul confronto con lo SPY |
 diff --git a/audits/INDEX.md b/audits/INDEX.md
-index 16e97da..0a54261 100644
+index 16e97da..acd4975 100644
 --- a/audits/INDEX.md
 +++ b/audits/INDEX.md
 @@ -1,8 +1,9 @@
@@ -22,8 +23,16 @@ index 16e97da..0a54261 100644
  | F5 al 300% sul conto vero (prova 174 A, capitale finale; ~1.000 USDT) | 2026-12-08 | PASS tecnico dei numeri e del «no» scritto prima | esame 0,677 (<0,80), stop 3 (max 2): solo decisione del proprietario; stop al minuto = all'ora (3); Alti: ripartenza a mano (mai: +3,8%), limiti al tocco (104k/87k/72k da 1.000), una moneta al 66-73% |
  | F5 nel conto vero (prova 24; 280, 300 e 1.000 USDT, 200%) | 2026-11-27 | FAIL a 280-300; PASS tecnico a 1.000 | filtri veri a 280: 1,40-1,57; polvere e tetto 600 poi risolti; N dell'esame e costo dei limiti aperti |
  | G1 (demo a 1.000; conto vero a 250 USDT dal 28 nov) | 2026-11-28 | PASS tecnico | Alti: esame alla 57 0,82-0,93, oggi 0,57-0,77, soglia scritta 0,95; demo a 1.000 non prova i 250 |
+@@ -11,6 +12,7 @@ Aggiornato: 2026-12-08. Leggere all'inizio di ogni invocazione questo file e `KN
+ | Prova 157: CB, funding coperto | 2026-11-15 | FAIL del calcolo | margine senza perdite chiuse; rifatta come 161 |
+ | Mazzo dello Sharpe corretto (`78235da`) | 2026-11-12 | FAIL del mazzo | 27 varianti senza serie tolte, 81-82 senza filtro; corretti G1 0,733 |
+ | Prova 55 (C3), 96 (G22), 113 (N3G), 28 (K2) | 11-12 nov | «no» confermati; 28 PASS tecnico | 55 settimana oltre il periodo; 113 eventi della 32 da rifare; 28 Sharpe corretto 0,75/0,89 |
++| Azioni: prova 13 (notte fra azioni) e prova 17 (prima della Fed, v3) | 2026-12-12 | 13 FAIL come netto; 17 PASS tecnico del «no» | rapporti in `stock/revisioni/`; storia git «stock» bloccata dal controllo delle aree; esame senza probabilità contro lo SPY (voce 63) |
+ | G11, G1N, eventi (paper); vecchie `bot/strategies/` (ferme dal 13 ott) | mai | — | solo elenco con lo stato al prossimo avvio completo |
+ 
+ ## Cosa contiene ogni file
 diff --git a/audits/KNOWN_PITFALLS.md b/audits/KNOWN_PITFALLS.md
-index 646b316..03b0201 100644
+index 646b316..c721fc4 100644
 --- a/audits/KNOWN_PITFALLS.md
 +++ b/audits/KNOWN_PITFALLS.md
 @@ -1,7 +1,7 @@
@@ -31,7 +40,7 @@ index 646b316..03b0201 100644
  
  Ogni voce: cosa succede, dove è stato trovato, come cercarlo. La lista cresce e non si accorcia; oltre le 300 righe si
 -raggruppano gli errori simili senza toglierne nessuno. Aggiornato l'8 dicembre 2026 (F5 al 300%: voci 57-60, note a 26, 27, 29).
-+raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 12 dicembre 2026 (azioni, prova 13: voci 61-63; tolte le righe vuote fra le voci).
++raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 12 dicembre 2026 (azioni, prova 13: voci 61-63; prova 17: voce 64; tolte le righe vuote fra le voci).
  
  ## Dati
  
@@ -125,7 +134,7 @@ index 646b316..03b0201 100644
  29. **Soglia dell'esame cambiata dopo il risultato** (G1): `PRIMA.md:27` diceva 0,95; dopo lo 0,86 la soglia e' passata a 0,90 e poi a
      0,80 (brief del 12 nov). Dirlo sempre accanto all'esito, con la soglia scritta prima e quella del brief.
      27 nov 2026 (prova 168): non la soglia ma la regola (V simmetrica e settimane efficaci) decisa dopo i numeri: 0,702/0,722 con la
-@@ -297,3 +284,13 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato l'8 dicembre 2
+@@ -297,3 +284,15 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato l'8 dicembre 2
  52. **Limite prudente ora per ora per il rischio nel giorno** (metodo, prova 168): tutti i lunghi al minimo e i corti al massimo della stessa
      ora (B −47,5% il 10 ottobre 2025 alle 21:00) sta fra quello giornaliero (−62,6%) e le chiusure orarie (−0,6%); serve per lo stop del
      conto, non decide la liquidazione (margine unico, lorda 2: circa −95%). `... ore_rischio`; il minuto del prezzo mark resta da misurare.
@@ -139,3 +148,5 @@ index 646b316..03b0201 100644
 +    giornaliero coincide con l'asta. Cercare: `A_min`, `hm == "16:00"`.
 +63. **Esame delle azioni senza la probabilità contro lo SPY** (`stock/ricerca/prova_001/esame.py:84`): passa con il solo Sharpe più alto; la
 +    probabilità tratta lo Sharpe dello SPY come noto. Controllare ogni prova che passa.
++64. **Uscita al Close della barra prima di un annuncio** (azioni, prova 17, `prova.py:59`): il Close della 13:59 è il prezzo di un istante prima
++    delle 14:00; un ordine vero deve partire prima (QQQ con uscita 13:55: t da 2,84 a 2,63). Cercare: uscite a `"13:59"` o alla barra che precede un evento.
