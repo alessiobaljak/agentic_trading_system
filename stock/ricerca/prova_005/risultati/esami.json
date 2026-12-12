@@ -300,6 +300,148 @@
   "inizio": "2017-03-31"
  },
  "3": {
-  "errore": "ufunc 'subtract' cannot use operands with types dtype('O') and dtype('<M8[us]')"
+  "misure": {
+   "giorni": 1558,
+   "annuo_somma": 0.01961965594928649,
+   "annuo_composto": 0.018506416841597595,
+   "volatilita": 0.05089807117068902,
+   "sharpe": 0.3854695374111736,
+   "discesa_max": -0.09378036296703685,
+   "asimmetria": 4.81491697724946,
+   "curtosi": 102.39383551143736,
+   "giorni_in_guadagno": 0.021822849807445442,
+   "media_per_notte": 7.785577757653368e-05
+  },
+  "per_anno": {
+   "2018": 0.037368065440080735,
+   "2019": -0.024794537413306752,
+   "2020": 0.0303316651249615,
+   "2021": 0.013321952091708703,
+   "2022": -0.012554779281987073,
+   "2023": 0.0,
+   "2024": 0.10770708988916931
+  },
+  "per_anno_composto": {
+   "2018": 0.006682150789060426,
+   "2019": -0.02515801938903839,
+   "2020": 0.029117902240997973,
+   "2021": 0.012979690332420635,
+   "2022": -0.013396527950933157,
+   "2023": 0.0,
+   "2024": 0.1096888404414611
+  },
+  "in_vigore": {
+   "ritardi": 20,
+   "rapporto": 0.6551343563817978,
+   "giorni_efficaci": 1021,
+   "t_robusto": 0.7758944820710589,
+   "probabilita": 0.7934243409095127,
+   "t_semplice": 0.9584589539524954
+  },
+  "controllo_65_ritardi": {
+   "ritardi": 65,
+   "rapporto": 0.6185824163911863,
+   "giorni_efficaci": 964,
+   "t_robusto": 0.7539252856497352,
+   "probabilita": 0.7867415066272212,
+   "t_semplice": 0.9584589539524954
+  },
+  "esame": {
+   "anni_non_positivi": [
+    2019,
+    2022,
+    2023
+   ],
+   "motivi": [
+    "anni non positivi 2019,2022,2023",
+    "t robusto 0.78 sotto 3",
+    "probabilita' 0.79 sotto 0,80"
+   ],
+   "passa_esame_e_confronto": false
+  },
+  "confronto_spy": {
+   "misure": {
+    "giorni": 1558,
+    "annuo_somma": 0.15730871581208677,
+    "annuo_composto": 0.1478758554713362,
+    "volatilita": 0.19632980045774767,
+    "sharpe": 0.8012472658013085,
+    "discesa_max": -0.33793888166449926,
+    "asimmetria": -0.5766547538241259,
+    "curtosi": 12.538130913691424,
+    "giorni_in_guadagno": 0.5507060333761232,
+    "media_per_notte": 0.0006242409357622491
+   },
+   "sharpe_piu_alto": false,
+   "probabilita_di_battere_lo_spy": 0.18869768641382334
+  },
+  "beta": 0.007052341344214141,
+  "alfa_annuo": 0.01851026118895967,
+  "t_alfa": 0.745361770135906,
+  "t_beta": 1.2386601236157306,
+  "probabilita_10_famiglie": 0.19954928780718,
+  "peggiori_5_anni": [
+   [
+    2019,
+    -0.024794537413306752
+   ],
+   [
+    2022,
+    -0.012554779281987073
+   ],
+   [
+    2023,
+    0.0
+   ],
+   [
+    2021,
+    0.013321952091708703
+   ],
+   [
+    2020,
+    0.0303316651249615
+   ]
+  ],
+  "ultimi_5_anni": {
+   "giorni": 1258,
+   "annuo_somma": 0.02783941196821762,
+   "annuo_composto": 0.02683390488736226,
+   "volatilita": 0.05245344075932757,
+   "sharpe": 0.5307452011766656,
+   "discesa_max": -0.09378036296703696,
+   "asimmetria": 5.750391662479351,
+   "curtosi": 106.81537819764122,
+   "giorni_in_guadagno": 0.021462639109697933,
+   "media_per_notte": 0.00011047385701673659
+  },
+  "ultimi_5_anni_per_anno": {
+   "2020": 0.0303316651249615,
+   "2021": 0.013321952091708703,
+   "2022": -0.012554779281987073,
+   "2023": 0.0,
+   "2024": 0.10770708988916931
+  },
+  "costo_medio_giornaliero": 8.395050794361364e-06,
+  "costo_annuo": 0.0021155528001790638,
+  "lordo_annuo": 0.021735208749465548,
+  "stat": {
+   "posizioni_entrate": 155,
+   "giorni_con_posizione": 64,
+   "valore_azioni_medio_nei_giorni_tenuti": 1.0,
+   "settimane_con_candidati": 334,
+   "settimane_tenute": 13,
+   "settimane_saltate_meno_di_10": 321,
+   "titoli_per_settimana_mediana": 11.0
+  },
+  "motivi": [
+   "anni non positivi 2019,2022,2023",
+   "t robusto 0.78 sotto 3",
+   "probabilita' 0.79 sotto 0,80",
+   "Sharpe non sopra lo SPY",
+   "probabilita' di battere lo SPY sotto 0,80"
+  ],
+  "passa": false,
+  "misurabile_300_posizioni": false,
+  "inizio": "2018-10-22"
  }
 }
