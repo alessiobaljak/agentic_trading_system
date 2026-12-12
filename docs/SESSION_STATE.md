@@ -3,7 +3,7 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
-## 12 dicembre 2026, 19:00 UTC: a che punto sono i due progetti
+## 12 dicembre 2026, 16:15 UTC: a che punto sono i due progetti
 - **Ricerca**: 18 prove nella giornata (183-200), sempre tre insieme dal pomeriggio: nessuna passa. Coda vuota: la riempie lo scout
   delle 20:17 (istruzioni: idee a guadagno alto, cancello contro F5 sullo stesso lato).
 - **Conto vero**: la ripartenza da sola dopo lo stop committata (APPROVE al secondo giro, C350 e C351 chiusi). Manca: le dieci decisioni
