@@ -15,6 +15,7 @@ scrive in dashboard sotto `/azioni`, con il battito. **Non manda ordini.** Non t
 ```bash
 sudo bash stock/servizio/installa.sh   # chiede le chiavi di Alpaca (non si vedono), dove sta il file Firebase e l'indirizzo del database
                                        # poi cancella l'originale del file Firebase con il comando che stampa
+                                       # (e cancella anche la copia scaricata sul telefono o sul computer)
 sudo systemctl start trading-stock.service                    # un giro di prova
 journalctl -u trading-stock -n 20 --no-pager                  # deve finire con «giro finito, esito 0»
 ```
