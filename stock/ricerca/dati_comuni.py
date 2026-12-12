@@ -172,6 +172,12 @@ def universo_mensile(n: int = 500, prezzo_minimo: float = 5.0) -> pd.DataFrame:
     """Per ogni mese M, le n azioni con più scambi in dollari nel mese PRIMA (M−1), prezzo di chiusura di M−1 almeno 5 $.
     Scelte solo con dati già noti all'inizio del mese: niente sguardo nel futuro. Colonne: mese (primo giorno), simbolo."""
     d = mensili_tutti()
+    # solo azioni: fuori i fondi quotati (QQQ, SPY, i fondi a leva...), riconosciuti dal nome nell'elenco di Alpaca
+    nomi = elenco_titoli().set_index("simbolo")["nome"].astype(str)
+    fondi = nomi[nomi.str.contains(r"\bETF\b|\bETN\b|\bFund\b|iShares|SPDR|ProShares|Direxion|Invesco|Vanguard|\b[23]X\b|"
+                                   r"Leveraged|Ultra|\bIndex\b|Select Sector|VelocityShares|\bTrust Series\b", case=False,
+                                   regex=True)].index
+    d = d[~d["simbolo"].isin(set(fondi) | set(FONDI))].copy()
     d["dollari"] = d["Volume"] * d["PrezzoMedio"].fillna(d["Close"])
     d["mese"] = d["ora"].dt.to_period("M")
     d = d[d["Close"] >= prezzo_minimo]
