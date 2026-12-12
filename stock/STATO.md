@@ -32,7 +32,7 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
   acceso il 12 dicembre con l'ok del proprietario, legato a questa sessione; il primo giro è oggi alle 07:43.
 
 ## Ricerca al 12 dicembre 2026, sera
-* 11 prove eseguite (1, 2, 3, 4, 5, 6, 8, 10, 11, 12; la 7 aspetta la verifica della vendita allo scoperto delle quotazioni nuove; la 9
+* 10 prove eseguite (1, 2, 3, 4, 5, 6, 8, 10, 11, 12; la 7 aspetta la verifica della vendita allo scoperto delle quotazioni nuove; la 9
   non ha dato): nessuna passa. La migliore dopo i costi: la 4 (rimbalzo della settimana fra azioni, 5-7% l'anno, t 1,3-1,8).
 * Dati pronti: fondi (Yahoo dal 1999), minuti Alpaca dal 2016, universo delle 500 azioni più scambiate con le uscite dalla borsa.
 * Prossimo passo proposto al proprietario: misurare sul demo il costo vero degli ordini all'asta (decide la notte fra azioni).
