@@ -16,3 +16,16 @@ Pronte = dato disponibile oggi. Tutte con regole in `ricerca/prova_NNN/REGOLE.md
 | 9 | Entrata e uscita dall'S&P 500 (Harris e Gurel 1986; Patel e Welch 2017) | ribilanciamenti | indice S&P 500 | **non c'è** l'elenco dei cambi | 1-2%, probabilità 0,15: circa 0,2 |
 
 Famiglie: otto nuove (deriva dopo gli utili, rimbalzo a breve [prove 4 e 10], settimana degli utili, notte fra azioni, quotazioni nuove, intraday SPY, indice S&P 500, tendenza fra settori), in tutto 10 con notte e giro del mese.
+
+## Seconda serie (12 dicembre 2026, mattino): prove 13-17
+Stima nostra, non misura. Cercato nel registro: mancano Heston, Hartzmark, George, Lucca. «Fine del blocco delle quotazioni nuove» è già nella prova 7 (variante 2): non riproposta; la prova 7 è pronta da quando c'è l'elenco dei titoli ed è l'unica del tipo «quotazioni nuove».
+
+| N. | Idea (fonte) | Tipo | Famiglia | Dato | Guadagno atteso (stima) |
+|---|---|---|---|---|---|
+| 13 | Notte fra azioni (prova 6, W=252, **segnale già visto**) con costo d'asta misurato dai minuti (parte A) | ogni giorno | notte fra azioni (stessa) | **pronto** (minuti `raw` Alpaca, ~225 giorni × 500 azioni da scaricare) | 10-20% se il costo vero è molto sotto l'ipotesi, probabilità 0,15: circa 2,2 |
+| 14 | La stessa mezz'ora del giorno prima fra 500 azioni (Heston, Korajczyk e Sadka 2010 JF) | in giornata, ogni giorno, in pari | mezz'ora ripetuta fra azioni | barre da 30 minuti, da scaricare (pesante) | 8-15% lordo, ma 100 posizioni e 2 scambi al giorno: probabilità 0,15: circa 1,7 |
+| 15 | Premio del mese del dividendo: lunghi gli attesi, corti i non attesi (Hartzmark e Solomon 2013 JFE) | a eventi (mese), in pari | premio del mese del dividendo | date di stacco: Alpaca o rapporto raw/aggiustato [da verificare] | 4-7%, probabilità 0,2: circa 1,1 (12 cambi l'anno) |
+| 16 | Vicino al massimo dell'anno fra 500 azioni, in pari (George e Hwang 2004 JF) | a mese, in pari | vicinanza al massimo dell'anno | **pronto** (`giornalieri_universo(500)`) | 5-8%, probabilità 0,2 (rimbalzo dei perdenti): circa 1,3 |
+| 17 | Prima della Fed: lungo SPY 24 ore prima dell'annuncio, leva 2 (Lucca e Moench 2015 JF) | a eventi (8 l'anno) | prima della Fed | date della Fed (gratis, a mano) | 3-5% con leva 2, probabilità 0,15 (indebolito dopo lo studio; t 3 con 72 eventi difficile): circa 0,6 |
+
+Famiglie: quattro nuove (mezz'ora ripetuta, premio del dividendo, vicinanza al massimo, prima della Fed), in tutto 14; la 13 resta nella famiglia «notte fra azioni».
