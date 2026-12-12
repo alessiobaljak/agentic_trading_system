@@ -47,3 +47,8 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
   confronto con lo SPY con il solo Sharpe più alto; corretto il 12 dicembre: serve anche la probabilità di batterlo almeno 0,80 (decisione
   dell'11 dicembre). Nessuna prova cambia esito (nessuna passava).
 * Le note del revisore finite in `audits/` (cartella delle crypto, non salvabili da qui): copia in `revisioni/proposta_memoria_revisore_2026-12-12.diff`.
+
+## 12 dicembre 2026, sera: il proprietario alza l'asticella
+* «non sto cercando strategie da 7% annuo [...] le strategie ed idee provate devono essere centinaia, migliaia se serve»: la ricerca passa
+  alle **griglie** (la fabbrica, prova 18: 129 varianti fissate prima, con il conto delle prove). Protezioni che restano: regole prima,
+  conto delle prove, revisore, periodo chiuso una volta sola.
