@@ -1,0 +1,20 @@
+{
+ "A": {
+  "monete_lungo_medie": 10.625,
+  "monete_corto_medie": 9.85576923076923,
+  "minimo_per_lato": 0,
+  "settimane_con_un_lato_sotto_8": 31,
+  "quota_in_comune_con_inversione_senza_condizione": 0.6888762981704633,
+  "quota_in_comune_con_F5": 0.26948325687778873
+ },
+ "B": {
+  "monete_lungo_medie": 10.274038461538462,
+  "monete_corto_medie": 10.129807692307692,
+  "minimo_per_lato": 0,
+  "settimane_con_un_lato_sotto_8": 30,
+  "quota_in_comune_con_inversione_senza_condizione": 0.0,
+  "quota_in_comune_con_F5": 0.29032677535956014
+ },
+ "correlazione_rango_r7_volume_media": 0.41680955091187644,
+ "monete_universo_con_v_medie": 91.1923076923077
+}
