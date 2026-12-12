@@ -25,3 +25,8 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 
 ## Decisioni della sessione
 * 11 dicembre: periodo chiuso dal 1° gennaio 2025 (`VAULT.md`); giorni del conto contati in ora di New York.
+
+## Le routine dell'area (12 dicembre 2026)
+* Riepilogo del lunedì: acceso, ogni lunedì alle 08:13 di Zurigo, legato a questa sessione.
+* Giro quotidiano (idee nuove con strategy-scout, prove con strategy-researcher, proposta di profitto del giorno), alle 07:43 di Zurigo:
+  in attesa dell'ok del proprietario alla creazione.
