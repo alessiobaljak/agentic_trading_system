@@ -307,3 +307,7 @@ file delle prove; la riga nel registro la scrive la sessione principale.
   Ang-Chen-Xing 2006, Harvey-Siddique 2000; atteso circa 12 USDT, probabilità 0,04) e l'elenco di 6 idee in `research/programma7/bozze/idee_2026-12-12_mattina.md`. Controllati in registro: ribasso, coskew, Ang, Harvey, idiosincr,
   residuo, Blitz, ora del giorno, overnight, basis momentum, Boons, Lucca, FOMC, CPI, delist, metrics, top trader, PCA, Avellaneda (tutti 0 o solo idee vicine). Ricerche web su articoli, forum e video: nessun video trovato, nessuna
   strategia viva verificabile. Il pozzo dei classici è quasi vuoto: l'atteso migliore è 12 USDT l'anno.
+
+- 12 dicembre 2026 (pomeriggio, richiesta della sessione principale: almeno 4 idee con regole pronte): **4 bozze di regole** in `research/programma7/bozze/` (numeri provvisori 194-197): LQ illiquidità (Amihud, Corwin-Schultz; atteso circa 10),
+  VI volatilità propria (Ang-Hodrick-Xing-Zhang, Parkinson; circa 9), RD ritardo di prezzo (Hou-Moskowitz; circa 8), PF F5 con il funding che dura (strutturale; circa 5). Elenco: `idee_2026-12-12_pomeriggio.md`. Cinque ricerche di video: solo titoli, le pagine non si leggono
+  da qui, nessuna regola verificabile. Controllati senza trovare prove uguali: Amihud, Corwin, Hou, Moskowitz, Parkinson, George, persist, frazione; già fatte: CME (68), CTREND (3, 10), catene (95, 100, 116).
