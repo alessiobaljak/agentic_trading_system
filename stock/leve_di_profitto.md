@@ -58,3 +58,6 @@ poche.
 * **Correzione (prova 23)**: i riacquisti della prova 22 erano un errore di dati (prezzi aggiustati con frazionamenti futuri nella
   capitalizzazione). Con i dati giusti Sharpe 0,39 e tre anni negativi. Lezione per tutte le prove: mai mescolare prezzi aggiustati con
   numeri di azioni non aggiustati.
+* Fra paesi e classi (prova 28, 102 strategie, 28 anni): nessuna passa, ma le **miscele di SPY, obbligazioni e oro** sono tutte positive
+  (Sharpe fino a 0,98 contro 0,58 dello SPY, discese più piccole). Non sono «punti al giorno»: sono un modo di tenere il capitale con meno
+  rischio. Con la leva potrebbero rendere di più: da provare con regole scritte prima.
