@@ -1,0 +1,87 @@
+"""Esame della prova 1 sui giorni di borsa: stesso metodo di research/programma6/asticella.py (t robusto di Newey e West, giorni
+efficaci, probabilita' che non sia fortuna = Sharpe corretto di Bailey e Lopez de Prado), adattato a 252 giorni l'anno.
+Famiglie = 1 (decisione del brief): niente sconto per il numero delle prove, quindi la soglia dello Sharpe di confronto e' 0.
+Ritardi: 20 giorni di borsa (= 4 settimane, come RITARDI), controllo a 65 giorni (= 13 settimane)."""
+from __future__ import annotations
+import math
+import numpy as np
+import pandas as pd
+from scipy import stats
+
+GIORNI = 252
+RITARDI, RITARDI_CONTROLLO = 20, 65
+SOGLIA_PROBABILITA, SOGLIA_T = 0.80, 3.0
+
+
+def sharpe(x) -> float:
+    x = pd.Series(x).dropna()
+    sd = x.std(ddof=1)
+    return float(x.mean() / sd * math.sqrt(GIORNI)) if len(x) > 2 and sd > 0 else 0.0
+
+
+def varianza_lunga(x, ritardi):
+    u = np.asarray(pd.Series(x).dropna(), float)
+    u = u - u.mean(); n = len(u)
+    s = float(u @ u) / n
+    for k in range(1, min(ritardi, n - 1) + 1):
+        s += 2.0 * (1.0 - k / (ritardi + 1.0)) * float(u[k:] @ u[:-k]) / n
+    return s
+
+
+def rapporto_robusto(x, ritardi):
+    v = np.asarray(pd.Series(x).dropna(), float)
+    lunga = varianza_lunga(v, ritardi)
+    return float(v.var() / lunga) if lunga > 0 and v.var() > 0 else 1.0
+
+
+def prob_non_fortuna(sh_annuo, n, asim, curt, soglia_annua=0.0):
+    """Come terza.sharpe_corretto con N = 1 (sr0 = soglia, 0 se non c'e' sconto)."""
+    sr, sr0 = sh_annuo / math.sqrt(GIORNI), soglia_annua / math.sqrt(GIORNI)
+    den = math.sqrt(max(1e-12, 1 - asim * sr + (curt - 1) / 4 * sr * sr))
+    return float(stats.norm.cdf((sr - sr0) * math.sqrt(n - 1) / den))
+
+
+def misure(x: pd.Series) -> dict:
+    x = x.dropna(); v = x.to_numpy(float); eq = np.cumprod(1 + v)
+    sh = sharpe(x)
+    return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+            "volatilita": float(v.std(ddof=1) * math.sqrt(GIORNI)), "sharpe": sh,
+            "discesa_max": float((eq / np.maximum.accumulate(eq) - 1).min()),
+            "asimmetria": float(pd.Series(v).skew()), "curtosi": float(pd.Series(v).kurt() + 3),
+            "giorni_in_guadagno": float((v > 0).mean()), "media_per_notte": float(v.mean())}
+
+
+def per_anno(x: pd.Series) -> tuple[dict, dict]:
+    g = x.dropna().groupby(x.dropna().index.year)
+    return ({int(a): float(s.mean() * GIORNI) for a, s in g}, {int(a): float((1 + s).prod() - 1) for a, s in g})
+
+
+def esame(x: pd.Series, confronto: pd.Series | None = None) -> dict:
+    """x = serie giornaliera netta della variante; confronto = SPY comprato e tenuto sugli stessi giorni."""
+    x = x.dropna()
+    m = misure(x)
+    anni, anni_c = per_anno(x)
+    out = {"misure": m, "per_anno": anni, "per_anno_composto": anni_c}
+    for nome, rit in (("in_vigore", RITARDI), ("controllo_65_ritardi", RITARDI_CONTROLLO)):
+        r = rapporto_robusto(x, rit); n_eff = max(3, int(round(len(x) * r)))
+        t = m["sharpe"] * math.sqrt(n_eff / GIORNI)
+        p = prob_non_fortuna(m["sharpe"], n_eff, m["asimmetria"], m["curtosi"])
+        out[nome] = {"ritardi": rit, "rapporto": r, "giorni_efficaci": n_eff, "t_robusto": t, "probabilita": p,
+                     "t_semplice": m["sharpe"] * math.sqrt(len(x) / GIORNI)}
+    iv = out["in_vigore"]
+    neg = [a for a, v in sorted(anni.items()) if not v > 0]
+    motivi = []
+    if not m["annuo_somma"] > 0: motivi.append("netto non positivo")
+    if neg: motivi.append("anni non positivi " + ",".join(map(str, neg)))
+    if iv["t_robusto"] < SOGLIA_T: motivi.append(f"t robusto {iv['t_robusto']:.2f} sotto 3")
+    if iv["probabilita"] < SOGLIA_PROBABILITA: motivi.append(f"probabilita' {iv['probabilita']:.2f} sotto 0,80")
+    out["esame"] = {"anni_non_positivi": neg, "motivi": motivi}
+    if confronto is not None:
+        c = confronto.reindex(x.index).dropna(); mc = misure(c)
+        out["confronto_spy"] = {"misure": mc, "sharpe_piu_alto": bool(m["sharpe"] > mc["sharpe"]),
+                                "probabilita_di_battere_lo_spy": prob_non_fortuna(m["sharpe"], iv["giorni_efficaci"], m["asimmetria"],
+                                                                                   m["curtosi"], soglia_annua=mc["sharpe"])}
+        out["esame"]["passa_esame_e_confronto"] = bool(not motivi and out["confronto_spy"]["sharpe_piu_alto"])
+    else:
+        out["esame"]["passa_esame_e_confronto"] = bool(not motivi)
+    return out
