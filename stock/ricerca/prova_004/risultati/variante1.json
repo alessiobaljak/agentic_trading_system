@@ -1,0 +1,90 @@
+{
+ "misure": {
+  "giorni": 2254,
+  "annuo_somma": 0.05740881775022497,
+  "annuo_composto": 0.04913738052310501,
+  "volatilita": 0.13779677589047526,
+  "sharpe": 0.4166194555658916,
+  "discesa_max": -0.28668295629753104,
+  "asimmetria": 1.0233064992299175,
+  "curtosi": 13.474913250881645,
+  "giorni_in_guadagno": 0.49600709849157054,
+  "media_per_notte": 0.0002278127688500991
+ },
+ "per_anno_composto": {
+  "2016": -0.04818394626586853,
+  "2017": -0.030503372294457765,
+  "2018": 0.08982019163325261,
+  "2019": 0.015043530145617323,
+  "2020": 0.2813974586610455,
+  "2021": -0.15751504780565817,
+  "2022": 0.23376396835124935,
+  "2023": 0.13722827934458626,
+  "2024": -0.006725453021743544
+ },
+ "esame": {
+  "ritardi": 20,
+  "rapporto": 0.9644796856743922,
+  "giorni_efficaci": 2174,
+  "t_robusto": 1.2236833377981051,
+  "probabilita": 0.8922905505617874,
+  "t_semplice": 1.2459948076340714
+ },
+ "controllo65": {
+  "ritardi": 65,
+  "rapporto": 1.0994703364305782,
+  "giorni_efficaci": 2478,
+  "t_robusto": 1.306441379894583,
+  "probabilita": 0.9070190544260095,
+  "t_semplice": 1.2459948076340714
+ },
+ "spy": {
+  "giorni": 2254,
+  "annuo_somma": 0.15877077513104285,
+  "annuo_composto": 0.1541302382794867,
+  "volatilita": 0.17501627497945813,
+  "sharpe": 0.9071772048038274,
+  "discesa_max": -0.3379388816644997,
+  "asimmetria": -0.6326452390494158,
+  "curtosi": 14.163698497359855,
+  "giorni_in_guadagno": 0.5505767524401065,
+  "media_per_notte": 0.0006300427584565192
+ },
+ "prob_battere_spy_esame": 0.0723301158748511,
+ "prob_battere_spy_differenza": 0.037961641890138745,
+ "regressione": {
+  "alfa_annuo": 0.028671343295433034,
+  "beta": 0.18099977424102895,
+  "t_alfa_semplice": 0.6382212990918689,
+  "t_alfa_robusto": 0.6409862824033127
+ },
+ "ultimi5anni": {
+  "giorni": 1258,
+  "annuo_composto": 0.08526404655988573,
+  "sharpe": 0.55814475061464,
+  "discesa_max": -0.2866829562975345
+ },
+ "peggiori5anni": {
+  "2021": -0.15751504780565817,
+  "2016": -0.04818394626586853,
+  "2017": -0.030503372294457765,
+  "2024": -0.006725453021743544,
+  "2019": 0.015043530145617323
+ },
+ "nota": {
+  "ingressi_saltati_senza_apertura": 3,
+  "uscite_a_ultima_chiusura": 8,
+  "scambi": 77119,
+  "costi_totali": 0.23200507469127582,
+  "borrow_totale": 0.15137160611347908,
+  "settimane_fuori": 11,
+  "settimane_dentro": 457
+ },
+ "motivi": [
+  "anni non positivi 2016,2017,2021,2024",
+  "t robusto 1.22 sotto 3",
+  "Sharpe non sopra lo SPY",
+  "probabilita' di battere lo SPY 0.04 sotto 0,80"
+ ],
+ "passa": false
+}

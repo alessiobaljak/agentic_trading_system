@@ -1,0 +1,16 @@
+{
+ "righe": 2816113,
+ "simboli": 1472,
+ "primo": "2016-01-04",
+ "ultimo": "2024-12-31",
+ "aperture_zero_o_negative": 0,
+ "chiusure_zero_o_negative": 0,
+ "righe_con_vuoti": 0,
+ "date_non_in_SPY": 0,
+ "righe_duplicate": 0,
+ "spy_barre": 2264,
+ "spy_buchi_oltre_4_giorni": [],
+ "salti_oltre_40%_in_un_giorno": 1474,
+ "titoli_con_meno_di_60_barre": 2,
+ "giorni_di_reazione_accettati_nell_universo": 7233
+}

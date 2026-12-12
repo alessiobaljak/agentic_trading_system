@@ -1,0 +1,4 @@
+ora_utc,prova,variante,S,H,commit,eventi_entrati,giorni,sharpe,annuo,t_robusto,probabilita,beta,esito
+2026-12-12T05:10:32+00:00,3,1,0.04,20,a3ffa89,3556,2203,-0.094,-0.0077,-0.31,0.378,-0.068,"netto non positivo; anni non positivi 2016,2018,2019,2020,2022; t robusto -0.31 sotto 3; probabilita' 0.38 sotto 0,80; Sharpe non sopra lo SPY; probabilita' di battere lo SPY sotto 0,80"
+2026-12-12T05:10:32+00:00,3,2,0.04,40,a3ffa89,2337,2203,-0.382,-0.0277,-1.17,0.119,-0.038,"netto non positivo; anni non positivi 2016,2018,2019,2020,2021,2022,2023; t robusto -1.17 sotto 3; probabilita' 0.12 sotto 0,80; Sharpe non sopra lo SPY; probabilita' di battere lo SPY sotto 0,80"
+2026-12-12T05:10:32+00:00,3,3,0.08,20,a3ffa89,2188,2203,0.087,0.0067,0.28,0.608,-0.062,"anni non positivi 2016,2020,2022; t robusto 0.28 sotto 3; probabilita' 0.61 sotto 0,80; Sharpe non sopra lo SPY; probabilita' di battere lo SPY sotto 0,80"

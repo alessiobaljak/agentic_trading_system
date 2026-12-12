@@ -1,0 +1,4 @@
+ora_utc,prova,variante,commit,seme,scala,giorni,annuo_composto,sharpe,discesa_max,t_robusto,probabilita,beta,costo_medio_giorno,esito,note
+2026-12-12T05:10:27+00:00,4,1,a3ffa89,nessuno,giorni di borsa (252),2254,0.0491,0.417,-0.2867,1.22,0.892,0.181,0.000103,"NON PASSA: anni non positivi 2016,2017,2021,2024; t robusto 1.22 sotto 3; Sharpe non sopra lo SPY; probabilita' di battere lo SPY 0.04 sotto 0,80",
+2026-12-12T05:10:27+00:00,4,2,a3ffa89,nessuno,giorni di borsa (252),2254,0.0471,0.421,-0.305,1.23,0.892,0.171,0.0001,"NON PASSA: anni non positivi 2016,2017,2021; t robusto 1.23 sotto 3; Sharpe non sopra lo SPY; probabilita' di battere lo SPY 0.03 sotto 0,80",
+2026-12-12T05:10:27+00:00,4,3,a3ffa89,nessuno,giorni di borsa (252),2254,0.0694,0.676,-0.2685,1.8,0.969,0.147,4.6e-05,"NON PASSA: anni non positivi 2016,2017,2019; t robusto 1.80 sotto 3; Sharpe non sopra lo SPY; probabilita' di battere lo SPY 0.05 sotto 0,80",
