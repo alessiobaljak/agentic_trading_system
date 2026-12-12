@@ -1,0 +1,4 @@
+ora_utc,prova,variante,costi,seme,giorni,sharpe,annuo,esito,note
+2026-12-12T07:32:56+00:00,13,1 C_posizioni,"{""top100"": [1.3e-05, 2e-05], ""altre"": [3.3e-05, 0.0]}",13,2036,1.174,0.0813,"NON PASSA: anni non positivi 2019,2023",
+2026-12-12T07:32:57+00:00,13,2 C_assoluto,"{""top100"": [0.000404, 0.00141], ""altre"": [0.000415, 0.002024]}",13,2036,-7.198,-0.3917,"NON PASSA: netto non positivo; anni non positivi 2016,2017,2018,2019,2020,2021,2022,2023,2024; t robusto -21.49 sotto 3; probabilita' 0.00 sotto 0,80; Sharpe non più alto dello SPY",
+2026-12-12T07:32:57+00:00,13,3 controllo metà costi prova 6,"{""top100"": [0.0001, 0.0001], ""altre"": [0.00025, 0.00025]}",13,2036,-0.32,-0.0241,"NON PASSA: netto non positivo; anni non positivi 2017,2018,2019,2022,2023; t robusto -0.96 sotto 3; probabilita' 0.17 sotto 0,80; Sharpe non più alto dello SPY",

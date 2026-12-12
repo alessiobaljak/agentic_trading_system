@@ -1,0 +1,51 @@
+{
+ "casi_elegibili": 219563,
+ "controllo_A": {
+  "ap": {
+   "casi": 106871,
+   "quota_entro_0.01pct": 0.8920380645825341
+  },
+  "ch": {
+   "casi": 78942,
+   "quota_entro_0.01pct": 0.8554761723797218
+  }
+ },
+ "usa_minuto_come_A": {
+  "ap": true,
+  "ch": true
+ },
+ "quote": {
+  "top100/ap": {
+   "quota_due_finestre": 0.5336199095022625,
+   "modo": "due",
+   "quota_tenuta": 0.5336199095022625,
+   "casi_tenuti": 11793,
+   "casi_con_barra_giornaliera": 21771,
+   "casi_totali": 22100
+  },
+  "top100/ch": {
+   "quota_due_finestre": 0.4344343891402715,
+   "modo": "prima",
+   "quota_tenuta": 0.8235746606334842,
+   "casi_tenuti": 18201,
+   "casi_con_barra_giornaliera": 18203,
+   "casi_totali": 22100
+  },
+  "altre/ap": {
+   "quota_due_finestre": 0.19588745823021567,
+   "modo": "dopo",
+   "quota_tenuta": 0.9520089412999099,
+   "casi_tenuti": 83475,
+   "casi_con_barra_giornaliera": 85100,
+   "casi_totali": 87683
+  },
+  "altre/ch": {
+   "quota_due_finestre": 0.2002851277372263,
+   "modo": "prima",
+   "quota_tenuta": 0.6926893248175182,
+   "casi_tenuti": 60735,
+   "casi_con_barra_giornaliera": 60739,
+   "casi_totali": 87680
+  }
+ }
+}

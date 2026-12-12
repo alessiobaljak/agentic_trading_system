@@ -36,3 +36,6 @@ poche.
   negativi.
 * Prima della Fed (prova 17): la più vicina finora (t 2,84, +0,33% a riunione, 2 anni negativi su 9). Pochi eventi (8 l'anno): da seguire
   in avanti a tavolino, senza ritocchi.
+* La notte fra azioni con il costo d'asta misurato (prova 13): la migliore finora (+8,1% l'anno, Sharpe 1,17, t 3,52) ma due anni
+  negativi (2019, 2023) e il risultato dipende tutto dal costo vero all'asta, che i dati misurano solo in parte (niente impatto né ordini
+  non eseguiti). Decisione sul passo dopo: al proprietario.
