@@ -36,3 +36,20 @@ Nessuna.
 
 ## Domande aperte
 Letture scelte (VERIFICA.md): posizione tenuta di continuo fra settimane lunghe consecutive (costo solo a apertura e chiusura); funding sul valore che deriva col prezzo; condizione 6 letta come «Sharpe strettamente maggiore di F5 sugli stessi lunedi' senza la settimana migliore della quota di quella variante» (non +0,10); condizione 2 come discesa non piu' profonda (uguale o meno); «composto l'anno» su 208 settimane; F5 colonna `netto` (200% di esposizione della serie, non il 300% del conto). La miscela e' una somma di serie, il riporto ai pesi non costa.
+
+## Il periodo chiuso
+Aperto per questa sola prova il 12 dicembre 2026 (`research/vault/aperture.json`), una volta sola, con lo stesso codice (`duecentocinquesima.py`: `quota` e `misure` importate senza cambiamenti) lanciato da `duecentocinquesima_vault.py`, che cambia solo la lettura dei dati (`pannello_aperto(205)`, `ore_aperte(205, simbolo)`).
+Periodo: 100 settimane, dal lunedì 6 gennaio 2025 al lunedì 30 novembre 2026 (giorno 20787; ultimo giorno di dati il 10 dicembre 2026). Le serie: `risultati_duecentocinquesima/vault_F5.csv.gz`, `vault_settimane_A.csv.gz`, `vault_settimane_B.csv.gz`, `vault_risultati.json`.
+**F5 sul periodo chiuso**: non esisteva; ricalcolata con lo stesso codice della 186 («riferimento»: pesi a banda su −S7, conto con ordini a limite) sul pannello intero. Controllo: sulle 208 settimane dello sviluppo la serie ricalcolata coincide con quella salvata (differenza massima 1e-16).
+
+| | composto (100 sett.) | annuo | Sharpe 52 | discesa | 2025 | 2026 | Bitcoin su >5% (13 sett.) | Bitcoin giù >5% (16 sett.) |
+|---|---|---|---|---|---|---|---|---|
+| F5 | +167,5% | +66,8% | 2,13 | −17,3% | +62,1% | +65,0% | +1,20% | +0,78% |
+| A (20% sempre) | +94,2% | +41,2% | 1,67 | −16,9% | +46,4% | +32,6% | +2,78% | −1,28% |
+| B (20% sopra la media 100 g) | +111,0% | +47,5% | 1,92 | −16,6% | +48,2% | +42,4% | +1,56% | +0,28% |
+
+(Gli anni sono composti sui lunedì dentro l'anno; il 2026 arriva fino al 6 dicembre. Correlazione F5 con la quota: A −0,03, B 0,10.)
+**Le sei condizioni scritte nelle regole, sul periodo chiuso (anni letti come «ogni anno del periodo»)**: valide la 2 (discesa non più profonda), la 3 (guadagno nelle settimane con Bitcoin sopra +5% più alto) e la 5 (ogni anno positivo); **non valide la 1** (Sharpe +0,10 sopra F5: A −0,46, B −0,21), **la 4** (rendimento annuo almeno 80% di F5: A 62%, B 71%) **e la 6** (senza la settimana migliore della quota la miscela non resta sopra F5). Quindi in A e in B le condizioni non valgono tutte.
+Non calcolato: l'esame in vigore (`asticella.esame`) sul periodo chiuso, perché non richiesto e il mazzo di confronto è tagliato allo sviluppo.
+Registro: tre righe (F5, A, B) in `research/trials/duecentocinquesima.csv`, id variante con suffisso `_PERIODO_CHIUSO`.
+Letture scelte: «ultimo lunedì con la settimana finita» = ultimo lunedì con lunedì+6 ≤ ultimo giorno di dati; la settimana del 30 dicembre 2024 (a cavallo) è fuori; la condizione 5 letta come «ogni anno presente nel periodo chiuso» (2025 e 2026 parziale).
