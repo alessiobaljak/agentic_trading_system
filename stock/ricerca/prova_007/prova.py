@@ -109,7 +109,7 @@ def posizioni(q, cal, op, cl, ingresso, tipo, uscita):
         s = r["simbolo"]
         if r["ora"] not in cal.index:
             continue
-        i1 = cal.get_loc(r["ora"]); ie, iu = i1 + ingresso - 1, i1 + uscita - 1
+        i1 = cal.index.get_loc(r["ora"]); ie, iu = i1 + ingresso - 1, i1 + uscita - 1
         if iu >= len(cal) or s not in cl.columns:
             if ie >= len(cal):
                 continue

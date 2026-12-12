@@ -69,12 +69,12 @@ def scarica_giorno(args):
         righe = []
         for i in range(0, len(simboli), 100):
             blocco = simboli[i:i + 100]
-            if tipo == "g":
-                righe += _chiedi(blocco, "1Day", f"{g.date()}T00:00:00-05:00", f"{(g + pd.Timedelta(days=1)).date()}T00:00:00-05:00")
+            off = pd.Timestamp(f"{g.date()} 12:00", tz=dc.NEW_YORK).strftime("%z")
+            off = off[:3] + ":" + off[3:]
+            if tipo == "g":      # correzione: l'ora legale spostava il giorno (la barra del giorno d sta alle 00:00 di New York)
+                righe += _chiedi(blocco, "1Day", f"{g.date()}T00:00:00{off}", f"{g.date()}T23:59:00{off}")
             else:
                 a, b = FINESTRE[tipo]
-                off = pd.Timestamp(f"{g.date()} 12:00", tz=dc.NEW_YORK).strftime("%z")
-                off = off[:3] + ":" + off[3:]
                 righe += _chiedi(blocco, "1Min", f"{g.date()}T{a}:00{off}", f"{g.date()}T{b}:00{off}")
         d = pd.DataFrame(righe, columns=["simbolo", "ora", "Open", "High", "Low", "Close", "Volume", "PrezzoMedio"])
         d.to_csv(f, index=False)
