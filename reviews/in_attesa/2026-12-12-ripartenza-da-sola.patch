@@ -1,0 +1,198 @@
+diff --git a/bot/portafoglio/conto_vero.py b/bot/portafoglio/conto_vero.py
+index 02e62a8..304bf5d 100644
+--- a/bot/portafoglio/conto_vero.py
++++ b/bot/portafoglio/conto_vero.py
+@@ -149,6 +149,11 @@ CAPITALE_MASSIMO = 10_000_000.0        # USDT. 3 dicembre 2026, il proprietario:
+ VALORE_MASSIMO_PER_ORDINI = 2 * CAPITALE_MASSIMO   # oltre (con i guadagni), niente ordini nuovi: serve un capitale nuovo
+ STOP_CONTO = 0.35                      # il proprietario, 1° novembre 2026: chiude tutto a −35% dal massimo del conto
+ PAVIMENTO_RIPARTI = 0.65               # lo stop scatta anche sotto il 65% del capitale di partenza; «riparti» non riaccende lì sotto
++RIPARTENZA_DA_SOLA = True              # il proprietario, 12 dicembre 2026 («va bene il lunedì dopo»): dopo lo STOP SUL CONTO (non dopo il
++                                       # pulsante, lo stato perso o altri fermi) il conto vero riparte da solo, senza il «riparti» in due
++                                       # passi: dal giorno dopo lo stop, a conto vuoto e sopra il pavimento, e compra alla prima decisione di
++                                       # F5 con data dopo il giorno dello stop (il primo lunedì dopo), come la ripartenza delle prove 187-188.
++                                       # Se il controllo del «riparti» lo rifiuta (sotto il pavimento) non riprova: serve il proprietario
+ SOMMA_PESI_MASSIMA = 3.0               # i due lati da 1,5 ciascuno: 300% dal 7 dicembre 2026 (il proprietario: «cambiare tutte le strategie
+                                        # attuali a 300%»); prima 2,0 («non oltre il 200%»); niente eventi qui
+ PESO_MASSIMO_MONETA = 0.90             # al 300% i limiti salgono di 1,5 volte (prima 0,60; al 200% il peso più alto di G1 sul passato è il
+@@ -367,6 +372,7 @@ class ContoVeroG1(demo.DemoG1):
+     INTERRUTTORE_DI_SERIE, FILE_CAPITALE_DI_SERIE = INTERRUTTORE, FILE_CAPITALE
+     FILE_COMANDI_DI_SERIE = (FILE_CHIUDI,)
+     LEVA, STOP_CONTO, PAVIMENTO_RIPARTI, CAPITALE_MASSIMO = LEVA, STOP_CONTO, PAVIMENTO_RIPARTI, CAPITALE_MASSIMO
++    RIPARTENZA_DA_SOLA = RIPARTENZA_DA_SOLA
+     SOMMA_PESI_MASSIMA, PESO_MASSIMO_MONETA = SOMMA_PESI_MASSIMA, PESO_MASSIMO_MONETA
+     STRATEGIA = STRATEGIA                       # F5 (dal 3 dicembre 2026, decisione del proprietario; G1 dal 28 novembre al 3 dicembre)
+     ETA_MASSIMA_DECISIONE_S, QUANDO_DECIDE = ETA_MASSIMA_DECISIONE_S, QUANDO_DECIDE
+@@ -399,6 +405,8 @@ class ContoVeroG1(demo.DemoG1):
+         self._versione_muta = 0                           # controlli di fila senza risposta di Firebase
+         self._versione_scritta: Optional[dict] = None     # l'ultima `/conto_vero/versione` arrivata davvero su Firebase
+         self._conferma_attesa: Optional[str] = None       # la conferma del «riparti» del fermo in corso (`_da_fermo`)
++        self._riparti_da_solo = False                     # in questo giro il «riparti» lo dà la ripartenza dopo lo stop (12 dicembre)
++        self._esito_da_solo: Optional[bool] = None        # l'esito del controllo del «riparti» in quel giro
+         self._verifica_finta = verifica_codice is not None   # solo nei test: nessuna versione da leggere o da pubblicare
+         # il codice che questo processo ha in memoria deve essere un commit riconoscibile: HEAD del repository all'avvio, con i file
+         # caricati uguali e nessuno cambiato dopo l'avvio. Altrimenti niente ordini finché non si riavvia, anche se dopo i file
+@@ -789,16 +797,60 @@ class ContoVeroG1(demo.DemoG1):
+         return super()._livello_di_stop(st)
+ 
+     def _da_fermo(self, c: ClienteVero, st: dict, now: float) -> dict:
++        fermo = dict(st.get("fermo") or {})
+         self._conferma_attesa = codice_riparti(st.get("fermo"))   # la conferma che vale per QUESTO fermo, e solo in questo giro
++        self._riparti_da_solo, self._esito_da_solo = self._ripartenza_da_sola_dovuta(st, now), None
+         try:
+             st = super()._da_fermo(c, st, now)
+         finally:
+             self._conferma_attesa = None
++            da_solo, esito, self._riparti_da_solo, self._esito_da_solo = self._riparti_da_solo, self._esito_da_solo, False, None
++        if da_solo:
++            self._dopo_la_ripartenza_da_sola(st, fermo, esito, now)
+         if not st.get("fermo"):                        # problema 68: il «riparti» accettato spegne l'allarme dello stato perso
+             st.pop("stato_perso", None)
+             self._allarme(st, now, "stato_perso", None)
+         return st
+ 
++    # ---- la ripartenza da sola dopo lo stop sul conto (decisione del proprietario del 12 dicembre 2026) ----
++    def _ripartenza_da_sola_dovuta(self, st: dict, now: float) -> bool:
++        """Vero quando il fermo è lo stop sul conto (non il pulsante, non lo stato perso), il conto è già vuoto, la ripartenza da sola
++        non è già stata rifiutata per questo fermo, ed è almeno il giorno dopo quello dello stop (UTC)."""
++        fermo = st.get("fermo") or {}
++        if not self.RIPARTENZA_DA_SOLA or not fermo or st.get("stato_perso"):
++            return False
++        if not str(fermo.get("motivo") or "").startswith("stop sul conto"):
++            return False
++        if not fermo.get("vuoto") or fermo.get("ripartenza_da_sola_rifiutata"):
++            return False
++        try:
++            giorno_stop = int(float(fermo["ora"]) // 86400)
++        except (KeyError, TypeError, ValueError):
++            return False
++        return int(now // 86400) > giorno_stop
++
++    def _dopo_la_ripartenza_da_sola(self, st: dict, fermo: dict, esito: Optional[bool], now: float) -> None:
++        """Ripartito: il conto compra solo alla prima decisione di F5 con data DOPO il giorno dello stop (una decisione dello stesso
++        giorno, presa prima dello stop, non vale). Rifiutato dal controllo del «riparti» (sotto il pavimento): non riprova, serve il
++        proprietario. Non letto (None) o comando non consumato: riprova al minuto dopo."""
++        giorno_stop = int(float(fermo.get("ora") or now) // 86400)
++        if not st.get("fermo"):
++            st["ultimo_giorno"] = max(int(st.get("ultimo_giorno") or 0), giorno_stop)
++            nota = {"ora": now, "stop": fermo.get("ora"), "motivo": fermo.get("motivo"),
++                    "compra_alla_decisione_dopo_il": time.strftime("%Y-%m-%d", time.gmtime(giorno_stop * 86400))}
++            self._scrivi("ripartenza_da_sola", nota)
++            print(f"[{self.NOME}] ripartito da solo dopo lo stop ({fermo.get('motivo')}): compra alla prima decisione di "
++                  f"{self.STRATEGIA} dopo il {nota['compra_alla_decisione_dopo_il']}")
++            self._telefono("stop", f"ripartito da solo dopo lo stop ({fermo.get('motivo')}): compra alla prima decisione di "
++                                   f"{self.STRATEGIA} dopo il {nota['compra_alla_decisione_dopo_il']}", now,
++                           nodo=("ripartenza_da_sola", fermo.get("ora")))
++            self.salva(st)
++        elif esito is False:
++            st["fermo"]["ripartenza_da_sola_rifiutata"] = now
++            self._scrivi("fermo", st["fermo"])
++            self.salva(st)
++            print(f"[{self.NOME}] ripartenza da sola rifiutata dal controllo del «riparti»: serve il proprietario")
++
+     # ---- «riparti» in due passi, solo dalla dashboard (decisione del proprietario del 12 novembre 2026) ----
+     def _comando_file(self, f: Path, st: dict, chiave: str) -> bool:
+         if chiave == "eseguito_riparti":               # nessun file fa ripartire il conto vero: lo potrebbe scrivere una sessione
+@@ -807,7 +859,7 @@ class ContoVeroG1(demo.DemoG1):
+ 
+     def _comando(self, percorso: Optional[str]) -> bool:
+         if percorso == self.COMANDO_RIPARTI:
+-            return self._riparti_confermato()
++            return self._riparti_da_solo or self._riparti_confermato()
+         return super()._comando(percorso)
+ 
+     def _riparti_confermato(self) -> bool:
+@@ -830,10 +882,14 @@ class ContoVeroG1(demo.DemoG1):
+         if (st.get("fase_nuova") or {}).get("perche") == "prelievo" and st.get("capitale_in_attesa") is not None:
+             tetto = st.pop("capitale_in_attesa")
+             try:
+-                return super()._riparti_ammesso(c, st, now)
++                esito = super()._riparti_ammesso(c, st, now)
+             finally:
+                 st["capitale_in_attesa"] = tetto
+-        return super()._riparti_ammesso(c, st, now)
++        else:
++            esito = super()._riparti_ammesso(c, st, now)
++        if self._riparti_da_solo:
++            self._esito_da_solo = esito
++        return esito
+ 
+     def _riparti(self, st: dict) -> bool:
+         """Come il demo (la richiesta si consuma con la scrittura del falso confermata, altrimenti niente «riparti»); in più si
+diff --git a/tests/test_conto_vero_f5.py b/tests/test_conto_vero_f5.py
+index ec87535..f469e00 100644
+--- a/tests/test_conto_vero_f5.py
++++ b/tests/test_conto_vero_f5.py
+@@ -586,3 +586,73 @@ def test_minimo_chiusura_rifiutata_e_lettura_fallita_si_ferma_lo_stesso(tmp_path
+     assert not any(finto.posizioni.values())
+     assert not _limiti(finto, n)
+     assert "resta vuoto" not in ((fb.get_rtdb("/conto_vero/allarmi/ordini_vietati") or {}).get("testo") or "")
++
++
++# ---- la ripartenza da sola dopo lo stop sul conto (il proprietario, 12 dicembre 2026: «va bene il lunedì dopo») ----
++def _stop_di_mercoledi(tmp_path, monkeypatch, finale="270", non_realizzato=-10.0):
++    """Acceso, ribilancio di lunedì 30 novembre, il conto sale a 430 e mercoledì 2 dicembre scende a ``finale``: lo stop chiude tutto."""
++    finto = T._Vero()
++    finto.posizioni_vive = True
++    d, fb, finto = _conto_f5(tmp_path, monkeypatch, finto)
++    d.tick(_giorno(M0 + 2, 12))
++    _f5(tmp_path, M1)
++    d.tick(_giorno(M1))                                 # ribilancio del 30
++    d.tick(_giorno(M1, 1, 400))                         # dopo l'ora
++    finto.equity, finto.non_realizzato = "430", 150.0   # il conto sale: il massimo dello stop va a 430
++    d.tick(_giorno(M1 + 1, 10))
++    finto.equity, finto.non_realizzato = finale, non_realizzato
++    d.tick(_giorno(M1 + 2, 10))                         # mercoledì: stop sul conto
++    st = d.carica()
++    assert st.get("fermo") and st["fermo"]["motivo"].startswith("stop sul conto")
++    d.tick(_giorno(M1 + 2, 10, 500))                    # conto vuoto
++    assert d.carica()["fermo"].get("vuoto")
++    return d, fb, finto
++
++
++def test_dopo_lo_stop_riparte_da_solo_e_compra_il_lunedi_dopo(tmp_path, monkeypatch):
++    d, fb, finto = _stop_di_mercoledi(tmp_path, monkeypatch)
++    d.tick(_giorno(M1 + 2, 23))                         # lo stesso giorno dello stop: ancora fermo
++    assert d.carica().get("fermo")
++    d.tick(_giorno(M1 + 3, 0, 120))                     # giovedì: riparte da solo, senza il «riparti» in due passi
++    st = d.carica()
++    assert not st.get("fermo") and st.get("riparti_attende_g1") and st["ultimo_giorno"] >= M1 + 2
++    assert fb.get_rtdb("/conto_vero/ripartenza_da_sola")["compra_alla_decisione_dopo_il"] == "2026-12-02"
++    n = len(_limiti(finto))
++    for g in range(M1 + 3, M2):
++        d.tick(_giorno(g, 12))
++    assert len(_limiti(finto)) == n                     # vuoto fino al lunedì
++    _f5(tmp_path, M2)
++    d.tick(_giorno(M2))
++    assert len(_limiti(finto)) > n                      # il lunedì dopo compra
++
++
++def test_dopo_il_pulsante_non_riparte_da_solo(tmp_path, monkeypatch):
++    d, fb, finto = _conto_f5(tmp_path, monkeypatch)
++    d.tick(_giorno(M0 + 2, 12))
++    _f5(tmp_path, M1)
++    d.tick(_giorno(M1))
++    d.tick(_giorno(M1, 1, 400))
++    fb.proprietario(cv.COMANDO_CHIUDI, True)
++    d.tick(_giorno(M1 + 2, 10))
++    d.tick(_giorno(M1 + 2, 10, 500))
++    for g in range(M1 + 3, M2 + 2):
++        d.tick(_giorno(g, 12))
++    assert d.carica().get("fermo")                      # il pulsante è un comando del proprietario: serve il suo «riparti»
++    assert fb.get_rtdb("/conto_vero/ripartenza_da_sola") is None
++
++
++def test_sotto_il_pavimento_la_ripartenza_da_sola_non_riprova(tmp_path, monkeypatch):
++    d, fb, finto = _stop_di_mercoledi(tmp_path, monkeypatch, finale="150", non_realizzato=-130.0)   # sotto il 65% dei 280
++    d.tick(_giorno(M1 + 3, 0, 120))
++    st = d.carica()
++    assert st.get("fermo") and st["fermo"].get("ripartenza_da_sola_rifiutata")
++    d.tick(_giorno(M1 + 4, 0, 120))
++    assert d.carica().get("fermo")                      # resta fermo: serve il proprietario
++    assert fb.get_rtdb("/conto_vero/ripartenza_da_sola") is None
++
++
++def test_la_ripartenza_da_sola_si_puo_spegnere(tmp_path, monkeypatch):
++    monkeypatch.setattr(_ContoVeroF5, "RIPARTENZA_DA_SOLA", False)
++    d, fb, finto = _stop_di_mercoledi(tmp_path, monkeypatch)
++    d.tick(_giorno(M1 + 3, 0, 120))
++    assert d.carica().get("fermo")
