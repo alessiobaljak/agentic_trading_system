@@ -90,3 +90,102 @@ def _leggi(f: Path) -> pd.DataFrame:
     d = pd.read_csv(f, index_col=0)
     d.index = pd.to_datetime(d.index, utc=True).tz_convert(NEW_YORK)
     return d
+
+
+# ------------------------------------------------------------------ l'universo delle azioni singole (12 dicembre 2026)
+BORSE = ("NYSE", "NASDAQ", "AMEX")
+PAGINA_ALPACA = "https://paper-api.alpaca.markets/v2/assets"
+
+
+def elenco_titoli() -> pd.DataFrame:
+    """Tutti i titoli di Alpaca sulle borse NYSE, NASDAQ e AMEX, attivi e non più attivi (anche usciti dalla borsa)."""
+    import requests
+
+    DATI.mkdir(exist_ok=True)
+    f = DATI / "titoli_alpaca.csv"
+    if f.exists():
+        return pd.read_csv(f)
+    righe = []
+    for stato in ("active", "inactive"):
+        r = requests.get(PAGINA_ALPACA, params={"status": stato, "asset_class": "us_equity"}, timeout=60)
+        r.raise_for_status()
+        for a in r.json():
+            if a.get("exchange") in BORSE:
+                righe.append({"simbolo": a["symbol"], "borsa": a["exchange"], "stato": stato, "nome": a.get("name", ""),
+                              "vendibile_scoperto": a.get("shortable"), "facile_prestito": a.get("easy_to_borrow")})
+    d = pd.DataFrame(righe).drop_duplicates("simbolo")
+    d.to_csv(f, index=False)
+    return d
+
+
+def _barre_molti(simboli: list[str], intervallo: str, inizio: str, fine: str) -> list[dict]:
+    import requests
+
+    righe, pagina = [], None
+    while True:
+        par = {"symbols": ",".join(simboli), "timeframe": intervallo, "start": inizio, "end": fine, "limit": 10000,
+               "adjustment": "all", "feed": "sip"}
+        if pagina:
+            par["page_token"] = pagina
+        r = requests.get("https://data.alpaca.markets/v2/stocks/bars", params=par, timeout=90)
+        if r.status_code == 429:
+            time.sleep(5)
+            continue
+        r.raise_for_status()
+        j = r.json()
+        for s, bb in (j.get("bars") or {}).items():
+            for b in bb:
+                righe.append({"simbolo": s, "ora": b["t"], "Open": b["o"], "High": b["h"], "Low": b["l"], "Close": b["c"],
+                              "Volume": b["v"], "PrezzoMedio": b.get("vw")})
+        pagina = j.get("next_page_token")
+        if not pagina:
+            return righe
+
+
+def mensili_tutti(inizio: str = "2016-01-01", fine: str = "2024-12-31") -> pd.DataFrame:
+    """Barre mensili di tutti i titoli dell'elenco (per scegliere l'universo per scambi in dollari)."""
+    DATI.mkdir(exist_ok=True)
+    f = DATI / "mensili_tutti.csv.gz"
+    if f.exists():
+        d = pd.read_csv(f, parse_dates=["ora"])
+        return d
+    simboli = elenco_titoli()["simbolo"].tolist()
+    righe = []
+    for i in range(0, len(simboli), 100):
+        righe += _barre_molti(simboli[i:i + 100], "1Month", inizio, fine)
+    d = pd.DataFrame(righe)
+    d["ora"] = pd.to_datetime(d["ora"], utc=True).dt.tz_localize(None)
+    d = d[d["ora"] <= vault.FINE_SVILUPPO]
+    d.to_csv(f, index=False)
+    return d
+
+
+def universo_mensile(n: int = 500, prezzo_minimo: float = 5.0) -> pd.DataFrame:
+    """Per ogni mese M, le n azioni con più scambi in dollari nel mese PRIMA (M−1), prezzo di chiusura di M−1 almeno 5 $.
+    Scelte solo con dati già noti all'inizio del mese: niente sguardo nel futuro. Colonne: mese (primo giorno), simbolo."""
+    d = mensili_tutti()
+    d["dollari"] = d["Volume"] * d["PrezzoMedio"].fillna(d["Close"])
+    d["mese"] = d["ora"].dt.to_period("M")
+    d = d[d["Close"] >= prezzo_minimo]
+    scelte = []
+    for m, g in d.groupby("mese"):
+        top = g.nlargest(n, "dollari")["simbolo"]
+        scelte.append(pd.DataFrame({"mese": (m + 1).to_timestamp(), "simbolo": top.values}))
+    u = pd.concat(scelte)
+    return u[u["mese"] <= vault.FINE_SVILUPPO]
+
+
+def giornalieri_universo(n: int = 500) -> pd.DataFrame:
+    """Barre giornaliere (aggiustate) di tutti i simboli entrati almeno una volta nell'universo, 2016-2024, formato lungo."""
+    f = DATI / f"giornalieri_universo_{n}.csv.gz"
+    if f.exists():
+        return pd.read_csv(f, parse_dates=["ora"])
+    simboli = sorted(universo_mensile(n)["simbolo"].unique())
+    righe = []
+    for i in range(0, len(simboli), 50):
+        righe += _barre_molti(simboli[i:i + 50], "1Day", "2016-01-01", "2024-12-31")
+    d = pd.DataFrame(righe)
+    d["ora"] = pd.to_datetime(d["ora"], utc=True).dt.tz_convert(NEW_YORK).dt.tz_localize(None).dt.normalize()
+    d = d[d["ora"] <= vault.FINE_SVILUPPO]
+    d.to_csv(f, index=False)
+    return d
