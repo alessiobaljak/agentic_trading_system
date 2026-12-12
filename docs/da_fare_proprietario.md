@@ -10,7 +10,7 @@ Prima che il conto vero possa guadagnare servono queste cose sue, in quest'ordin
 | # | Cosa | Dove | Tempo | Sblocca |
 |---|---|---|---|---|
 | 1 | Mandare in chat l'identificativo utente di Firebase (Firebase, «Authentication», «Users», colonna «User UID») | console di Firebase | 2 minuti | le regole di Firebase che la sessione prepara e lui incolla: senza, chiunque abbia la chiave potrebbe scrivere comandi |
-| 2 | Incollare e pubblicare le regole che la sessione gli manda | console di Firebase, «Rules» | 5 minuti | il pulsante «chiudi tutto» e l'approvazione della versione sicuri |
+| 2 | Incollare e pubblicare le regole che la sessione gli manda | console di Firebase, «Rules» | 5 minuti | il pulsante «chiudi tutto» e l'approvazione della versione sicuri; anche la chiave di Firebase delle azioni (12 dicembre) potrà scrivere solo sotto `/azioni`, se il loro servizio la usa con il suo utente |
 | 3 | Chiave del conto vero su Binance: togliere il permesso di prelievo e limitarla all'indirizzo della macchina (console di Hetzner, il server, «Networking», «Public IP») | Binance, «Gestione API» | 5 minuti | un furto della chiave non può portare via i soldi |
 | 4 | Conto dei future: modalità a una posizione per moneta, margine solo in USDT (niente «multi-assets»), niente «portfolio margin», niente BNB per le commissioni, nessuna posizione aperta | Binance, impostazioni dei future | 5 minuti | il bot lavora sul conto come nelle prove |
 | 5 | Mettere i soldi in USDT nel portafoglio dei future | Binance | 2 minuti | il capitale (il bot usa tutto il saldo) |
