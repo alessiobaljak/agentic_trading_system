@@ -39,3 +39,7 @@ poche.
 * La notte fra azioni con il costo d'asta misurato (prova 13): la migliore finora (+8,1% l'anno, Sharpe 1,17, t 3,52) ma due anni
   negativi (2019, 2023) e il risultato dipende tutto dal costo vero all'asta, che i dati misurano solo in parte (niente impatto né ordini
   non eseguiti). Decisione sul passo dopo: al proprietario.
+* La fabbrica 1 (prova 18, 111 strategie fra azioni con dati giornalieri, 2016-2024): nessuna regge; mediana dello Sharpe netto −0,29.
+  I segnali classici fra le grandi azioni americane su dati giornalieri sono finiti negli ultimi anni. Le prossime griglie vanno dove il
+  guadagno per scambio può essere più alto: in giornata con i minuti, eventi, e la qualità dei dati (241 salti sopra +100% in un giorno,
+  probabilmente simboli riusati: da pulire nel caricatore).
