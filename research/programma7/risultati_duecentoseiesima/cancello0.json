@@ -1,0 +1,19 @@
+{
+ "quota_R1_totale": 0.5673076923076923,
+ "settimane": 208,
+ "quota_R1_per_anno": {
+  "2021": 0.6730769230769231,
+  "2022": 0.07692307692307693,
+  "2023": 0.75,
+  "2024": 0.7692307692307693
+ },
+ "cambi_per_anno": {
+  "2021": 5,
+  "2022": 4,
+  "2023": 5,
+  "2024": 8
+ },
+ "cambi_totali_dal_primo_lunedi": 22,
+ "esito": "passa",
+ "cambi_oltre_10_in_un_anno": false
+}
