@@ -10,7 +10,9 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
   (Medi): limitare la chiave Firebase al solo ramo `/azioni` con un utente suo; un battito separato per «conto letto» e «servizio vivo»;
   test di `principale` e `scrivi_firebase`. Prima della versione con gli ordini: limiti fissi delle azioni nel codice e un modo di
   chiudere tutto che non dipenda da Firebase.
-* **Serve dal proprietario**: chiavi demo Alpaca, chiave Firebase delle azioni, installazione e ok all'accensione
+* **12 dicembre, 04:13 (ora della macchina)**: installato dal proprietario; giro di prova riuscito («giro finito, esito 0», dal registro
+  di sistema incollato dal proprietario). Ricontrollo di live-path-reviewer: APPROVE. Manca solo l'ok all'accensione del timer.
+* **Serviva dal proprietario** (fatto il 12 dicembre): chiavi demo Alpaca, chiave Firebase delle azioni, installazione e ok all'accensione
   (`da_fare_proprietario.md`, passi in `servizio/INSTALLARE.md`).
 * **Serve dalla sessione crypto (custode)**: attivare la cassetta `ops/aree/stock/requests/` sulla macchina.
 * **Dopo**: la scheda in dashboard (legge `/azioni/demo`, `/azioni/demo_giorni`, `/azioni/battito`, giorno di New York); poi il codice
