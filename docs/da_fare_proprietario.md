@@ -10,7 +10,7 @@ Prima che il conto vero possa guadagnare servono queste cose sue, in quest'ordin
 | # | Cosa | Dove | Tempo | Sblocca |
 |---|---|---|---|---|
 | 1 | Mandare in chat l'identificativo utente di Firebase (Firebase, «Authentication», «Users», colonna «User UID») | console di Firebase | 2 minuti | le regole di Firebase che la sessione prepara e lui incolla: senza, chiunque abbia la chiave potrebbe scrivere comandi |
-| 2 | Incollare e pubblicare le regole che la sessione gli manda | console di Firebase, «Rules» | 5 minuti | il pulsante «chiudi tutto» e l'approvazione della versione sicuri |
+| 2 | Incollare e pubblicare le regole che la sessione gli manda | console di Firebase, «Rules» | 5 minuti | il pulsante «chiudi tutto» e l'approvazione della versione sicuri; anche la chiave di Firebase delle azioni (12 dicembre) potrà scrivere solo sotto `/azioni`, se il loro servizio la usa con il suo utente |
 | 3 | Chiave del conto vero su Binance: togliere il permesso di prelievo e limitarla all'indirizzo della macchina (console di Hetzner, il server, «Networking», «Public IP») | Binance, «Gestione API» | 5 minuti | un furto della chiave non può portare via i soldi |
 | 4 | Conto dei future: modalità a una posizione per moneta, margine solo in USDT (niente «multi-assets»), niente «portfolio margin», niente BNB per le commissioni, nessuna posizione aperta | Binance, impostazioni dei future | 5 minuti | il bot lavora sul conto come nelle prove |
 | 5 | Mettere i soldi in USDT nel portafoglio dei future | Binance | 2 minuti | il capitale (il bot usa tutto il saldo) |
@@ -32,14 +32,16 @@ Tre decisioni dalla revisione dell'8 dicembre (`audits/reports/2026-12-08-F5_300
 - **300% o 200% per partire?** Sul passato, partendo in un lunedì qualunque, il 300% tocca lo stop entro un anno nel 27% dei casi; il
   200% mai. Un anno tipico: ×1,68 al 300%, ×1,47 al 200%. **Deciso il 12 dicembre: si parte al 300%** («si parte al 300%»).
 - **Dopo uno stop**: si riparte il lunedì dopo (regola scritta) o decide lui ogni volta? Dal 2021 il 300% fa +6.337% ripartendo dopo 3
-  giorni, +3.849% dopo 28, +3,8% senza ripartire mai. Proposta: regola scritta, il lunedì dopo.
+  giorni, +3.849% dopo 28, +3,8% senza ripartire mai. **Deciso il 12 dicembre: si riparte da soli il lunedì dopo** («va bene il lunedì
+  dopo»); il codice va cambiato prima dell'accensione (oggi serve il suo «riparti»).
 - **Una moneta sola** può pesare fino al 65% del conto al 300% (limite di oggi 90%): un +55% di quella moneta porta allo stop. Proposta:
-  tetto al 40% per moneta (da provare prima sul passato).
+  tetto al 40% per moneta. **12 dicembre: «si lancia una prova sul passato al 40%»** → prova 187: **no** (nessuno stop in meno, circa 1 punto l'anno in
+  meno): proposta della sessione, nessun tetto nuovo (resta il limite del 90%).
 - Accettazione scritta di ciò che il 300% sfora (probabilità 0,68 contro 0,80, 3 stop contro 2): data con la scelta del 300% il 12
   dicembre; nella risposta gli è stato ripetuto che sul passato una partenza su quattro tocca lo stop entro un anno.
 
 ## Cosa fa la sessione nel frattempo (senza aspettare)
-Le correzioni rimaste per l'accensione (backlog P36: il secondo prelievo nella stessa settimana, il file del capitale con un prelievo,
+Le correzioni rimaste per l'accensione (la ripartenza da sola il lunedì dopo uno stop, decisa il 12 dicembre; backlog P36: il secondo prelievo nella stessa settimana, il file del capitale con un prelievo,
 una regola sola per versamenti e prelievi, lo stop dopo un prelievo, il capitale minimo, i pesi fermi fino a 7 giorni), la proposta per
 la chiave di amministratore di Firebase (problema 54), la prova della chiusura «solo riduzione» sul demo, una revisione sola alla fine.
 
