@@ -322,3 +322,7 @@ file delle prove; la riga nel registro la scrive la sessione principale.
   BX quota di Bitcoin accanto a F5, fissa o con interruttore a 100 giorni (atteso circa 21), FR F5 con il lato venduto ridotto quando Bitcoin è in rialzo, variante strutturale (circa 18), MF monete forti solo acquisto con
   interruttore (circa 10). Elenco: `idee_2026-12-12_rialzi.md`. Non scritte: nuove quotazioni in acquisto (segno opposto di N1, circa 5), funding negativo nei rialzi (già provato: 26, 141), rotazione (127), beta alto (52).
   Due ricerche di video: solo titoli, nessuna regola verificabile.
+
+- 12 dicembre 2026 (20:17, seconda richiesta sui rialzi: un motivo proprio, anche a mercato fermo): **3 bozze di regole** in `research/programma7/bozze/` (numeri provvisori 208-210): HR capitolazione dei minatori (dato mai usato, blockchain.com; atteso circa 4),
+  VG Bitcoin ed Ether con la quantità dalla volatilità (Moreira-Muir 2017; circa 7), TS monete forti senza la folla del funding (circa 6). Elenco: `idee_2026-12-12_rialzi2.md`. Ogni bozza ha la condizione «a mercato fermo» (parte nuova meno il rendimento medio di Bitcoin, t robusto almeno 2).
+  Non scritte: rimbalzo dei perdenti (Daniel-Moskowitz), inseguimento di Bitcoin (al minuto bruciata, a un giorno è la 196). Due ricerche di video: solo titoli.
