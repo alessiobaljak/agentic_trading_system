@@ -1,0 +1,74 @@
+{
+ "A": {
+  "probabilita": 0.3358793306509129,
+  "t": 2.8284162417617105,
+  "settimane_efficaci": 137,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.6598530105256872,
+  "ritardi": 4,
+  "t_semplice": 3.4819274770170843,
+  "v": "simmetrica, senza le serie bocciate dal revisore",
+  "per_anno": {
+   "2021": 2.0640951362657023,
+   "2022": 0.45699174723240077,
+   "2023": 0.2971069263792727,
+   "2024": 1.7028814926494151
+  },
+  "ogni_anno_positivo": true,
+  "esito": "NON PROMETTENTE: t robusto 2.83 sotto 3; probabilita' che non sia fortuna 0.34 sotto 0,80"
+ },
+ "B": {
+  "probabilita": 0.32808545880547074,
+  "t": 2.8649205969737954,
+  "settimane_efficaci": 141,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.6805931131033275,
+  "ritardi": 4,
+  "t_semplice": 3.4727123748939737,
+  "v": "simmetrica, senza le serie bocciate dal revisore",
+  "per_anno": {
+   "2021": 2.241286961167017,
+   "2022": 0.5705848061786396,
+   "2023": 0.24595759055616506,
+   "2024": 1.7095662822472981
+  },
+  "ogni_anno_positivo": true,
+  "esito": "NON PROMETTENTE: t robusto 2.86 sotto 3; probabilita' che non sia fortuna 0.33 sotto 0,80"
+ },
+ "R": {
+  "probabilita": 0.49482211082922034,
+  "t": 3.2663943078594655,
+  "settimane_efficaci": 140,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.6759415066817507,
+  "ritardi": 4,
+  "t_semplice": 3.972958717507008,
+  "v": "simmetrica, senza le serie bocciate dal revisore",
+  "per_anno": {
+   "2021": 3.7398802168470144,
+   "2022": 0.572035086196838,
+   "2023": 0.5076436771979904,
+   "2024": 1.387356928466756
+  },
+  "ogni_anno_positivo": true,
+  "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.49 sotto 0,80"
+ },
+ "RB": {
+  "probabilita": 0.48979586778734074,
+  "t": 3.2573622025513544,
+  "settimane_efficaci": 140,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.6777190897148733,
+  "ritardi": 4,
+  "t_semplice": 3.956773525799925,
+  "v": "simmetrica, senza le serie bocciate dal revisore",
+  "per_anno": {
+   "2021": 3.611959472297422,
+   "2022": 0.5927897675371383,
+   "2023": 0.5071739551193544,
+   "2024": 1.3890701300781725
+  },
+  "ogni_anno_positivo": true,
+  "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.49 sotto 0,80"
+ }
+}
