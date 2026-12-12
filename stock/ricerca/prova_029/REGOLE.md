@@ -41,3 +41,10 @@ al giorno, il beta, il peso dei settori, i 5 segnali con il peso medio più alto
 
 ## Il periodo chiuso
 Regola di base di `stock/VAULT.md`, con lo stesso codice e il modello rifatto ogni mese anche nel 2025-2026 (sempre solo sul passato).
+
+## Correzione prima del calcolo (sessione principale, 12 dicembre 2026)
+Il campo `sic` non era nei file scaricati dalle prove 22 e 27. Il settore si prende da `stock/ricerca/dati/sec_sic.csv`, scaricato dalla
+sessione principale il 12 dicembre 2026 da `data.sec.gov/submissions/CIK##########.json` (campi `sic`, `sicDescription`, `tickers`) per
+tutti i CIK delle cartelle `p22_sec` e `p27_sec`. **Limite dichiarato**: è il settore di oggi usato anche sul passato (i cambi di settore
+sono rari). Settore = prime due cifre del SIC; senza SIC = «altro». Per il modello (b) la t-statistica passata si calcola come scritto,
+senza correzione per la sovrapposizione dei bersagli. Tutto il resto resta com'è.
