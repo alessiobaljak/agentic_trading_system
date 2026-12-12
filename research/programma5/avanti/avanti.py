@@ -76,22 +76,37 @@ def esame(t: pd.DataFrame, n_procedure: int, finale: bool) -> dict:
     e["per_moneta"] = {s: {"trade": int(len(g)), "netto": float(g["netto"].mean())} for s, g in t.groupby("simbolo")}
     e["per_mese"] = {str(k): {"trade": int(len(g)), "netto": float(g["netto"].mean())}
                      for k, g in t.groupby(meta.indice_mese(m))}
-    if not finale:
-        e["esito"] = f"in corso ({len(t)} trade chiusi su 400)"
-        return e
     soglia = 0.05 / n_procedure
-    monete = [x for x in e["per_moneta"].values() if x["trade"] >= 10]
-    if not e["netto"]["p"] <= soglia or not e["netto"]["media"] > 0:
-        e["esito"] = f"non passa: p {e['netto']['p']:.4f} oltre {soglia:.4f} o netto non positivo"
-    elif not e["netto_doppio"] > 0:
-        e["esito"] = "non passa: non positivo a costi doppi"
-    elif not e["senza_migliore"] > 0:
-        e["esito"] = "non passa: non positivo togliendo il giorno migliore"
-    elif sum(1 for x in monete if x["netto"] > 0) < 0.6 * len(monete):
-        e["esito"] = "non passa: positivo su meno del 60% delle monete"
-    else:
-        e["esito"] = "PASSA: strategia valida"
+    if not finale:
+        # il proprietario, 12 dicembre 2026 («sì cambiala così»): niente attesa fissa per dire sì. Prima dei 400 trade una procedura
+        # PASSA subito se supera tutti i criteri con una soglia più severa, che cresce con i trade chiusi (spesa dell'errore del tipo
+        # Lan-DeMets con esponente 2: soglia × (n/400)², da almeno 100 trade); il «no» resta solo a 400 trade o al 2027-03-31
+        if len(t) >= 100:
+            anticipata = soglia * (len(t) / 400) ** 2
+            if _criteri(e, anticipata) is None:
+                e["esito"] = f"PASSA prima dei 400 trade: strategia valida ({len(t)} trade, p {e['netto']['p']:.4f} entro {anticipata:.4f})"
+                return e
+            e["esito"] = f"in corso ({len(t)} trade chiusi su 400; per passare prima serve p entro {anticipata:.4f})"
+        else:
+            e["esito"] = f"in corso ({len(t)} trade chiusi su 400)"
+        return e
+    esito = _criteri(e, soglia)
+    e["esito"] = esito if esito else "PASSA: strategia valida"
     return e
+
+
+def _criteri(e: dict, soglia: float):
+    """Il motivo del «non passa», o None se tutti i criteri della sezione 9 di REGOLE.md sono soddisfatti con questa soglia."""
+    monete = [x for x in e["per_moneta"].values() if x["trade"] >= 10]
+    if not (e["netto"]["media"] > 0 and e["netto"]["p"] <= soglia):
+        return f"non passa: p {e['netto']['p']:.4f} oltre {soglia:.4f} o netto non positivo"
+    if not e["netto_doppio"] > 0:
+        return "non passa: non positivo a costi doppi"
+    if not e["senza_migliore"] > 0:
+        return "non passa: non positivo togliendo il giorno migliore"
+    if sum(1 for x in monete if x["netto"] > 0) < 0.6 * len(monete):
+        return "non passa: positivo su meno del 60% delle monete"
+    return None
 
 
 def main() -> int:

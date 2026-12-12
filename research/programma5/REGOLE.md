@@ -236,6 +236,14 @@ arrivano un giorno alla volta.
    rifà quando il file esce).
 3. Si contano solo i trade **chiusi** in A. Il verdetto si dà quando una procedura ha almeno **400 trade chiusi** in A, o al
    **2027-03-31** se prima non ci arriva; prima si riportano i numeri, senza decidere.
+   **Cambiato il 12 dicembre 2026 dal proprietario** («ma chi ha deciso 400? per cui se una strategia fa 300 trade ed è super positiva
+   la scartiamo?», poi «sì cambiala così»; i 400 li aveva scelti la sessione, e il 1° novembre il proprietario aveva tolto le attese
+   fisse): prima dei 400 trade, a ogni aggiornamento e da almeno 100 trade chiusi, una procedura **passa subito** se supera tutti i
+   criteri del punto 4 con una soglia più severa, **soglia × (n/400)²** (n = trade chiusi; spesa dell'errore del tipo Lan-DeMets con
+   esponente 2, perché guardare ogni giorno aumenta la probabilità che passi una procedura solo fortunata): con 3 procedure 0,0167 ×
+   (n/400)², cioè 0,0010 a 100 trade, 0,0042 a 200, 0,0094 a 300. Il **«no»** resta solo a 400 trade o al 2027-03-31. Un sì prima dei
+   400 va a backtest-auditor come ogni altro. Codice: `avanti/avanti.py`, `avanti/avanti2.py` (`esame`, `_criteri`); test
+   `tests/test_avanti_anticipato.py`.
 4. **Passa** se: netto medio a trade > 0 con **p a una coda ≤ 0,05 / numero delle procedure registrate** (bootstrap a
    blocchi di giorni); positivo a costi doppi; positivo togliendo il giorno migliore; positivo su almeno il 60% delle monete
    con almeno 10 trade. Si riporta sempre anche il confronto con il caso (ingressi a caso nello stesso mese con la stessa
