@@ -1,0 +1,266 @@
+{
+ "soglia_sharpe_ufficiale_n111": 0.9904584161293187,
+ "soglia_sharpe_n3": 0.1870870083862329,
+ "n_varianti": 3,
+ "n_ufficiale": 111,
+ "falliti": [],
+ "gruppi_su_111_serie": 12,
+ "v_gruppi": [
+  0.2352102568312302,
+  -0.4554323154514439,
+  -0.4555818206012216,
+  -0.4376802332728816,
+  -0.06965203734209643,
+  -0.37227407927669515,
+  -0.6121054738166719,
+  -0.17652299274670047,
+  -1.0900925184331196,
+  0.06369639456523743,
+  -0.7026147809625417,
+  -0.1824007460892697
+ ],
+ "copertura": {
+  "quota_righe_prezzo_giorno_con_cik_prima_e_dopo": 0.9314491286393692,
+  "simboli_totali": 1472,
+  "simboli_con_cik_e_dati": 1300,
+  "quota_azioni_giorno_ammesse_con_cik_prima_e_dopo": 0.9540011716889294,
+  "quota_azioni_giorno_ammesse_con_segnale_22": 0.5339287897840406,
+  "quota_azioni_giorno_ammesse_con_segnale_23": 0.5337882601149423,
+  "celle_segnale_in_comune": 1099752,
+  "celle_solo_22": 15025,
+  "celle_solo_23": 0,
+  "correlazione_di_rango_media_giornaliera_22_23": 0.9312755363223155,
+  "rapporto_cap_23_su_22_quantili_5_50_95": [
+   0.23278936332443773,
+   1.0569800569800571,
+   2.192164102458694
+  ],
+  "celle_con_rapporto_oltre_2_volte": 208392
+ },
+ "controlli_data": {
+  "celle_con_segnale_controllate": 1099752,
+  "celle_con_capitalizzazione_controllate": 1915414
+ },
+ "stat_azioni": {
+  "eventi_azioni": 46514,
+  "senza_prezzo_al_deposito": 348,
+  "prezzo_vecchio": 0,
+  "deposito_prima_del_pannello": 15315,
+  "pari_data_valori_diversi": 47,
+  "eventi_usati": 30851
+ },
+ "diagnostica_denominatore_22": {
+  "giorni": 2138,
+  "inizio": "2016-07-05",
+  "sharpe": 0.9661154065196824,
+  "annuo_composto": 0.05006209070302914,
+  "discesa_max": -0.059537220782456046,
+  "t_robusto": 3.050878986995998,
+  "probabilita": 0.9989611893106496,
+  "beta": 0.04783085230356258,
+  "costo_bp_giorno": 0.6556200627621488,
+  "p_batte_spy": 0.6225278806005012,
+  "anni_non_positivi": [],
+  "giorni_con_posizione": 2201
+ },
+ "variabili": {
+  "RIACQUISTI_PULITI|tenuta=63|quota=0.1|copertura=pari": {
+   "nome": "RIACQUISTI_PULITI|tenuta=63|quota=0.1|copertura=pari",
+   "famiglia": "riacquisti",
+   "ruolo": "principale",
+   "H": 63,
+   "giorni": 2138,
+   "inizio": "2016-07-05",
+   "sharpe": 0.388025024931138,
+   "annuo_composto": 0.024294567036945658,
+   "annuo_somma": 0.026295831098310886,
+   "discesa_max": -0.112778582683005,
+   "t_robusto": 1.2323873681928441,
+   "probabilita": 0.8928790067726817,
+   "giorni_efficaci": 2542,
+   "asimmetria": 0.716230760842048,
+   "curtosi": 12.539433397420124,
+   "anni_non_positivi": [
+    2018,
+    2023,
+    2024
+   ],
+   "motivi": [
+    "anni non positivi 2018,2023,2024",
+    "t robusto 1.23 sotto 3"
+   ],
+   "beta": 0.04221246745151181,
+   "sharpe_senza_costi": 0.6333641922024549,
+   "sharpe_senza_salti": 0.388025024931138,
+   "costo_bp_giorno": 0.6614908331484335,
+   "esposizione": 1.0175051257216532,
+   "scambio_giorno": 0.012251860734775468,
+   "sharpe_spy": 0.8681746451881424,
+   "p_batte_spy": 0.06216423088935793,
+   "annuo_somma_spy": 0.153039544521417,
+   "giorni_con_posizione": 2201,
+   "giorni_senza_posizione": 0,
+   "giorni_totali_pannello": 2264,
+   "p_sconto": 0.0269113523245864,
+   "p_sconto_n3": 0.7399397631781452,
+   "p_famiglie": 0.25031672176686903,
+   "candidata": false,
+   "candidata_con_n3_non_ufficiale": false,
+   "candidata_con_famiglie_non_ufficiale": false,
+   "gruppo": {
+    "gruppo": 0,
+    "membri_della_22": [
+     "AZIONI_12M||tenuta=21|quota=0.1|copertura=spy",
+     "AZIONI_12M||tenuta=63|quota=0.1|copertura=spy",
+     "AZIONI_12M||tenuta=21|quota=0.2|copertura=spy"
+    ],
+    "n_membri": 15,
+    "sharpe_gruppo": 0.2352102568312302
+   }
+  },
+  "RIACQUISTI_PULITI|tenuta=21|quota=0.1|copertura=pari": {
+   "nome": "RIACQUISTI_PULITI|tenuta=21|quota=0.1|copertura=pari",
+   "famiglia": "riacquisti",
+   "ruolo": "controllo",
+   "H": 21,
+   "giorni": 2180,
+   "inizio": "2016-05-04",
+   "sharpe": 0.2747696452058518,
+   "annuo_composto": 0.016803073604690688,
+   "annuo_somma": 0.019064287584853574,
+   "discesa_max": -0.10645654683699024,
+   "t_robusto": 0.8885027827676996,
+   "probabilita": 0.8144126786412396,
+   "giorni_efficaci": 2635,
+   "asimmetria": 0.8108065236246246,
+   "curtosi": 11.565854133688987,
+   "anni_non_positivi": [
+    2018,
+    2024
+   ],
+   "motivi": [
+    "anni non positivi 2018,2024",
+    "t robusto 0.89 sotto 3"
+   ],
+   "beta": 0.05102239585308875,
+   "sharpe_senza_costi": 0.5298392530569755,
+   "sharpe_senza_salti": 0.2747696452058518,
+   "costo_bp_giorno": 0.7049340542384579,
+   "esposizione": 1.0057500341073349,
+   "scambio_giorno": 0.022315737425168833,
+   "sharpe_spy": 0.8703230053074451,
+   "p_batte_spy": 0.026292734355281584,
+   "annuo_somma_spy": 0.1529967630228908,
+   "giorni_con_posizione": 2201,
+   "giorni_senza_posizione": 0,
+   "giorni_totali_pannello": 2264,
+   "p_sconto": 0.009921414364942559,
+   "p_sconto_n3": 0.6123216038893672,
+   "p_famiglie": 0.14607215529067513,
+   "candidata": false,
+   "candidata_con_n3_non_ufficiale": false,
+   "candidata_con_famiglie_non_ufficiale": false,
+   "gruppo": {
+    "gruppo": 0,
+    "membri_della_22": [
+     "AZIONI_12M||tenuta=21|quota=0.1|copertura=spy",
+     "AZIONI_12M||tenuta=63|quota=0.1|copertura=spy",
+     "AZIONI_12M||tenuta=21|quota=0.2|copertura=spy"
+    ],
+    "n_membri": 15,
+    "sharpe_gruppo": 0.2352102568312302
+   }
+  },
+  "RIACQUISTI_PULITI|tenuta=63|quota=0.1|copertura=spy": {
+   "nome": "RIACQUISTI_PULITI|tenuta=63|quota=0.1|copertura=spy",
+   "famiglia": "riacquisti",
+   "ruolo": "controllo",
+   "H": 63,
+   "giorni": 2138,
+   "inizio": "2016-07-05",
+   "sharpe": -0.03570040459863666,
+   "annuo_composto": -0.004429385448450729,
+   "annuo_somma": -0.0023240136901687574,
+   "discesa_max": -0.14926056839662327,
+   "t_robusto": -0.10813512399115348,
+   "probabilita": 0.456978545466132,
+   "giorni_efficaci": 2312,
+   "asimmetria": 0.511684487888563,
+   "curtosi": 14.526245873086964,
+   "anni_non_positivi": [
+    2018,
+    2023,
+    2024
+   ],
+   "motivi": [
+    "netto non positivo",
+    "anni non positivi 2018,2023,2024",
+    "t robusto -0.11 sotto 3",
+    "probabilita' 0.46 sotto 0,80"
+   ],
+   "beta": 0.07153170293797202,
+   "sharpe_senza_costi": 0.21078036833077618,
+   "sharpe_senza_salti": -0.03570040459863666,
+   "costo_bp_giorno": 0.6374584474994642,
+   "esposizione": 1.0209481771547795,
+   "scambio_giorno": 0.006768471614261203,
+   "sharpe_spy": 0.8681746451881424,
+   "p_batte_spy": 0.0031132103809847823,
+   "annuo_somma_spy": 0.153039544521417,
+   "giorni_con_posizione": 2201,
+   "giorni_senza_posizione": 0,
+   "giorni_totali_pannello": 2264,
+   "p_sconto": 0.0009491152788977894,
+   "p_sconto_n3": 0.2500683212987983,
+   "p_famiglie": 0.02747631547330297,
+   "candidata": false,
+   "candidata_con_n3_non_ufficiale": false,
+   "candidata_con_famiglie_non_ufficiale": false,
+   "gruppo": {
+    "gruppo": 0,
+    "membri_della_22": [
+     "AZIONI_12M||tenuta=21|quota=0.1|copertura=spy",
+     "AZIONI_12M||tenuta=63|quota=0.1|copertura=spy",
+     "AZIONI_12M||tenuta=21|quota=0.2|copertura=spy"
+    ],
+    "n_membri": 15,
+    "sharpe_gruppo": 0.2352102568312302
+   }
+  }
+ },
+ "per_anno": {
+  "RIACQUISTI_PULITI|tenuta=63|quota=0.1|copertura=pari": {
+   "2016": 0.19935568242036203,
+   "2017": 0.009939745487293653,
+   "2018": -0.015509603371509435,
+   "2019": 0.05548385962882311,
+   "2020": 0.0005289250009313862,
+   "2021": 0.07328468905783551,
+   "2022": 0.035204010562763025,
+   "2023": -0.011311756224092105,
+   "2024": -0.02417482006882097
+  },
+  "RIACQUISTI_PULITI|tenuta=21|quota=0.1|copertura=pari": {
+   "2016": 0.08423137376430874,
+   "2017": 0.00836180177769751,
+   "2018": -0.039652224921485506,
+   "2019": 0.05312664959577898,
+   "2020": 0.021546632639456487,
+   "2021": 0.04033441431774229,
+   "2022": 0.04492227293487787,
+   "2023": 0.006065057794982947,
+   "2024": -0.025920907808421406
+  },
+  "RIACQUISTI_PULITI|tenuta=63|quota=0.1|copertura=spy": {
+   "2016": 0.13482848423289182,
+   "2017": 0.005451165938737368,
+   "2018": -0.049418511932491166,
+   "2019": 0.009749616397533977,
+   "2020": 0.005095209484987096,
+   "2021": 0.017425299810845934,
+   "2022": 0.00485896854174127,
+   "2023": -0.017112212837899016,
+   "2024": -0.0634922270524157
+  }
+ }
+}
