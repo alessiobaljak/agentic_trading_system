@@ -3,6 +3,16 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## 12 dicembre 2026, 14:20 UTC: «voglio maggiori risultati, non ti stai impegnando a fondo»
+Il proprietario ha ragione: dall'11 al 12 dicembre 5 prove (184, 186, 187, 188, 189), una o due per giro, tutte «no»; il conto vero (la
+leva più grande) fermo anche sulla parte della sessione. Da oggi, due progetti insieme, fino in fondo:
+1. **Ricerca a pieno ritmo**: sempre **3 prove in calcolo** (il massimo di CLAUDE.md); quando una finisce se ne lancia subito un'altra,
+   senza aspettare i giri delle 08:17 e delle 20:17 (le notifiche degli agenti svegliano la sessione). Lo scout scrive le regole delle idee
+   in coda (186-189 in scrittura alle 14:15); la coda si riempie con le idee a guadagno atteso più alto.
+2. **Conto vero F5 al 300% pronto**: tutte le correzioni della sessione in un blocco solo (ripartenza da sola il lunedì dopo lo stop,
+   C281-C285, C287, C293, C295-C297, 180-182, backlog P36), poi una revisione sola di live-path-reviewer; al proprietario restano i suoi
+   20 minuti (`docs/da_fare_proprietario.md`) e tre risposte sì/no chieste il 12 dicembre (capitale minimo, versamenti, chiusura rifiutata).
+
 ## 11 dicembre 2026, 07:55 UTC: canale per aree acceso
 - **Il canale della macchina per aree** è committato (928f938) dopo tre giri di live-path-reviewer (APPROVE, `reviews/reports/2026-12-11-
   canali-per-area-3.md`); la macchina risponde con il codice nuovo (`ops/results/0824`). Chiuso anche per le crypto il buco della lista
