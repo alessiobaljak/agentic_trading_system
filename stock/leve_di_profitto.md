@@ -43,3 +43,5 @@ poche.
   I segnali classici fra le grandi azioni americane su dati giornalieri sono finiti negli ultimi anni. Le prossime griglie vanno dove il
   guadagno per scambio può essere più alto: in giornata con i minuti, eventi, e la qualità dei dati (241 salti sopra +100% in un giorno,
   probabilmente simboli riusati: da pulire nel caricatore).
+* Fabbrica a eventi (prova 20, 556 strategie): nessuna regge lo sconto. La più forte, le vigilie di festa sugli indici (Sharpe 1,13 su
+  73 eventi), è una scoperta della ricerca su 556 varianti: da seguire solo in avanti, a tavolino.
