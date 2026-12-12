@@ -55,3 +55,6 @@ poche.
 * **I riacquisti di azioni** (prova 22): il primo segnale pulito (nessun anno negativo, discesa −6%, beta 0) ma trovato fra 108 varianti e
   con dati imperfetti (solo società quotate oggi). Prossimo passo: una prova nuova con dati puliti (anche le società uscite dalla borsa,
   prezzi non aggiustati per la capitalizzazione), regole scritte prima, poi revisore e periodo chiuso.
+* **Correzione (prova 23)**: i riacquisti della prova 22 erano un errore di dati (prezzi aggiustati con frazionamenti futuri nella
+  capitalizzazione). Con i dati giusti Sharpe 0,39 e tre anni negativi. Lezione per tutte le prove: mai mescolare prezzi aggiustati con
+  numeri di azioni non aggiustati.
