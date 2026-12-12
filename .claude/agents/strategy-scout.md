@@ -42,6 +42,12 @@ sbagliata ed è tolto. Quindi:
   e in avanti. Le regole dell'esame non cambiano. Il trader che decide da solo con un modello linguistico non lo proponi (la sua area è
   stata tolta l'11 dicembre 2026 su richiesta del proprietario).
 
+## Il cancello 0 contro F5 e G1 (lezione delle prove 189-196, 12 dicembre 2026)
+Quando le regole controllano se una strategia è «F5 con un altro nome», non usare la quota di monete in comune **su qualunque lato**:
+con liste di circa metà dell'universo vale già circa il 50% per costruzione (prove 189, 193, 196: 53-63%). Usa la quota **sullo
+stesso lato** (a caso circa 25%) e la correlazione per rango del segnale con quello di F5, con le soglie scritte prima; un segnale con
+rango molto negativo è il contrario di F5 (prova 193: −0,4) e va detto.
+
 ## Il perché forte (almeno uno, scritto)
 - un dato mai usato nella ricerca (controlla con `python3 -m research.src.registro --cerca <parola>`);
 - uno studio, un libro, un video o una discussione seria con la fonte (autori, titolo, anno o indirizzo), sapendo che i fattori pubblicati su dati
