@@ -1,0 +1,128 @@
+{
+ "commit": "d374ad7",
+ "primo_lunedi": "2021-02-08",
+ "ultimo_lunedi": "2024-12-23",
+ "lunedi": 203,
+ "monete_con_segnale_A": {
+  "min": 33,
+  "mediana": 100.0,
+  "max": 100
+ },
+ "monete_con_segnale_B": {
+  "min": 33,
+  "mediana": 100.0,
+  "max": 100
+ },
+ "universo": {
+  "min": 33,
+  "mediana": 100.0,
+  "max": 100
+ },
+ "lunedi_con_meno_di_20_monete_A": 0,
+ "lunedi_con_meno_di_20_monete_B": 0,
+ "correlazione_rango_media": {
+  "A_con_funding7": -0.002455293647809047,
+  "B_con_funding7": 0.07450084752248926,
+  "A_con_beta90_btc": 0.18041512654676645,
+  "B_con_beta90_btc": 0.40011871534164783,
+  "A_con_B": 0.8026809476624306
+ },
+ "monete_in_lista": {
+  "A": 54.0,
+  "B": 55.0,
+  "F5": 53.0,
+  "G1": 55.0
+ },
+ "quota_in_comune": {
+  "A_con_F5": {
+   "lunedi": 203,
+   "qualunque_lato": {
+    "media": 0.5466983721739859,
+    "mediana": 0.5517241379310345,
+    "max": 0.8,
+    "lunedi_sopra_60": 40
+   },
+   "stesso_lato": {
+    "media": 0.27624700371192884,
+    "mediana": 0.2641509433962264,
+    "max": 0.5283018867924528,
+    "lunedi_sopra_60": 0
+   }
+  },
+  "A_con_G1": {
+   "lunedi": 203,
+   "qualunque_lato": {
+    "media": 0.574189126234304,
+    "mediana": 0.5789473684210527,
+    "max": 0.7777777777777778,
+    "lunedi_sopra_60": 74
+   },
+   "stesso_lato": {
+    "media": 0.29294028335621747,
+    "mediana": 0.2857142857142857,
+    "max": 0.5660377358490566,
+    "lunedi_sopra_60": 0
+   }
+  },
+  "B_con_F5": {
+   "lunedi": 203,
+   "qualunque_lato": {
+    "media": 0.5486205577341752,
+    "mediana": 0.5517241379310345,
+    "max": 0.7368421052631579,
+    "lunedi_sopra_60": 39
+   },
+   "stesso_lato": {
+    "media": 0.31061553530852504,
+    "mediana": 0.30357142857142855,
+    "max": 0.5636363636363636,
+    "lunedi_sopra_60": 0
+   }
+  },
+  "B_con_G1": {
+   "lunedi": 203,
+   "qualunque_lato": {
+    "media": 0.5722484185469905,
+    "mediana": 0.576271186440678,
+    "max": 0.7169811320754716,
+    "lunedi_sopra_60": 70
+   },
+   "stesso_lato": {
+    "media": 0.32443956611224195,
+    "mediana": 0.3114754098360656,
+    "max": 0.5818181818181818,
+    "lunedi_sopra_60": 0
+   }
+  },
+  "A_con_B": {
+   "lunedi": 203,
+   "qualunque_lato": {
+    "media": 0.7273544077127236,
+    "mediana": 0.7321428571428571,
+    "max": 0.9056603773584906,
+    "lunedi_sopra_60": 195
+   },
+   "stesso_lato": {
+    "media": 0.7173853967994928,
+    "mediana": 0.7192982456140351,
+    "max": 0.9056603773584906,
+    "lunedi_sopra_60": 191
+   }
+  }
+ },
+ "quota_dello_short_gia_short_in_F5": {
+  "A": {
+   "lunedi": 203,
+   "media": 0.296544931151821,
+   "mediana": 0.2857142857142857,
+   "max": 0.6153846153846154
+  },
+  "B": {
+   "lunedi": 203,
+   "media": 0.3205648101907591,
+   "mediana": 0.3103448275862069,
+   "max": 0.6153846153846154
+  }
+ },
+ "si_ferma": false
+}

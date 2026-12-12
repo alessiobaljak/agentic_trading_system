@@ -1,0 +1,152 @@
+{
+ "commit": "ff6e09c",
+ "primo_lunedi": "2021-02-01",
+ "ultimo_lunedi": "2024-12-23",
+ "lunedi": 204,
+ "monete_con_segnale_A": {
+  "min": 32,
+  "mediana": 99.0,
+  "max": 100
+ },
+ "monete_con_segnale_B": {
+  "min": 32,
+  "mediana": 99.0,
+  "max": 100
+ },
+ "universo": {
+  "min": 32,
+  "mediana": 100.0,
+  "max": 100
+ },
+ "lunedi_con_meno_di_40_A": 6,
+ "lunedi_con_meno_di_40_B": 6,
+ "primo_lunedi_con_almeno_40_A_e_B": "2021-03-15",
+ "monete_in_lista": {
+  "A": 52.0,
+  "B": 52.0,
+  "F5": 52.5,
+  "G1": 55.0
+ },
+ "quota_in_comune": {
+  "A_con_F5": {
+   "lunedi": 198,
+   "qualunque_lato": {
+    "media": 0.547508804118183,
+    "mediana": 0.5490196078431373,
+    "max": 0.7037037037037037,
+    "lunedi_sopra_60": 47
+   },
+   "stesso_lato": {
+    "media": 0.2836527073036435,
+    "mediana": 0.2857142857142857,
+    "max": 0.46875,
+    "lunedi_sopra_60": 0
+   }
+  },
+  "A_con_G1": {
+   "lunedi": 198,
+   "qualunque_lato": {
+    "media": 0.5713296032277339,
+    "mediana": 0.58,
+    "max": 0.7380952380952381,
+    "lunedi_sopra_60": 71
+   },
+   "stesso_lato": {
+    "media": 0.29518389998964156,
+    "mediana": 0.2928921568627451,
+    "max": 0.5,
+    "lunedi_sopra_60": 0
+   }
+  },
+  "B_con_F5": {
+   "lunedi": 198,
+   "qualunque_lato": {
+    "media": 0.5484905550885669,
+    "mediana": 0.55,
+    "max": 0.6727272727272727,
+    "lunedi_sopra_60": 37
+   },
+   "stesso_lato": {
+    "media": 0.2687634016795967,
+    "mediana": 0.26598639455782314,
+    "max": 0.46875,
+    "lunedi_sopra_60": 0
+   }
+  },
+  "B_con_G1": {
+   "lunedi": 198,
+   "qualunque_lato": {
+    "media": 0.5717357319117529,
+    "mediana": 0.5727513227513228,
+    "max": 0.7547169811320755,
+    "lunedi_sopra_60": 62
+   },
+   "stesso_lato": {
+    "media": 0.2808617357543203,
+    "mediana": 0.28186031115524657,
+    "max": 0.53125,
+    "lunedi_sopra_60": 0
+   }
+  },
+  "A_con_B": {
+   "lunedi": 198,
+   "qualunque_lato": {
+    "media": 0.5650453870172176,
+    "mediana": 0.5765971316818774,
+    "max": 0.75,
+    "lunedi_sopra_60": 54
+   },
+   "stesso_lato": {
+    "media": 0.3031787127257986,
+    "mediana": 0.30612244897959184,
+    "max": 0.5192307692307693,
+    "lunedi_sopra_60": 0
+   }
+  }
+ },
+ "rango_con_F5": {
+  "A": {
+   "media": 0.023518382225513806,
+   "mediana": 0.02903708336953698,
+   "minimo": -0.34211081374722535,
+   "massimo": 0.3603238866396761,
+   "lunedi": 204
+  },
+  "B": {
+   "media": -0.018681429304860768,
+   "mediana": -0.01719614331729783,
+   "minimo": -0.37038014958613896,
+   "massimo": 0.27397868563251954,
+   "lunedi": 204
+  }
+ },
+ "rango_con_momento_28_giorni": {
+  "A": {
+   "media": 0.45078850520573194,
+   "mediana": 0.4520250620522853,
+   "minimo": 0.05980198019801979,
+   "massimo": 0.7581613508442778,
+   "lunedi": 204
+  },
+  "B": {
+   "media": 0.37198877454340495,
+   "mediana": 0.373052162359093,
+   "minimo": -0.16211221122112207,
+   "massimo": 0.6944614461446145,
+   "lunedi": 204
+  }
+ },
+ "rango_A_con_B": {
+  "media": -0.05867861507255258,
+  "mediana": -0.0723510496443748,
+  "minimo": -0.5301619433198381,
+  "massimo": 0.30539453945394535,
+  "lunedi": 204
+ },
+ "sensibilita_ore_piene_13_21_compreso": {
+  "lista_in_comune_stesso_lato": 0.8420392264772676,
+  "rango_medio": 0.9385003114881715
+ },
+ "si_ferma": [],
+ "note": []
+}

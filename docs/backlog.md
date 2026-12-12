@@ -1020,6 +1020,17 @@ scrivono con e senza le serie a incasso quasi fisso.
   prova sulle ore: riscaricare le 32 monete e rifare le barre dai minuti; e mettere `research/data` al riparo (una copia fuori dal
   contenitore, da decidere con il proprietario se costa).
 
+### P41. La ripartenza da sola del conto vero: i punti Medi e Bassi delle revisioni del 12 dicembre 2026 (`reviews/reports/2026-12-12-conto-vero-ripartenza-e-mancanti.md`, `-2.md`)
+* **C352** (decisione del proprietario, chiesta il 12 dicembre): la ripartenza com'è (solo sopra il 65% del capitale di partenza, da 500
+  USDT) o come le prove 174/187/188 (sempre, con una fase nuova).
+* **C353** in parte: i testi di `/conto_vero/avvio` e del piano `docs/conto_vero.md` dicono ancora «fermo fino al riparti»; **C354**: una
+  ripartenza arrivata dopo le 00:05 del lunedì salta la settimana.
+* **C357**: il «Tieni fermo» si consuma su Firebase prima che il segno sia salvato nel file: se il processo cade in quell'attimo il segno si
+  perde. Segnare e salvare prima di consumare. **C358** testi (corretto il nome del pulsante; manca la conferma dopo il segno e dopo il
+  rifiuto). **C359**: due mutazioni non prese dai test (segno senza salvataggio, segno senza scrittura su Firebase).
+* Da dire al proprietario prima dell'accensione: per tenere fermo il conto dopo uno stop si preme «Tieni fermo» entro la mezzanotte UTC del
+  giorno dello stop.
+
 ### P40. Il canale della macchina: i punti della revisione non chiusi subito — trovata l'11 dicembre 2026 (`reviews/reports/2026-12-11-canali-per-area-2.md`)
 * **C339** (c'era già): `riconcilia` non pulisce i file non tracciati fuori da `ops/`; dipende da `data/` esclusa da git sulla macchina
   (da verificare).

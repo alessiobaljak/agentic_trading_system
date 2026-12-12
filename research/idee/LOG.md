@@ -311,3 +311,14 @@ file delle prove; la riga nel registro la scrive la sessione principale.
 - 12 dicembre 2026 (pomeriggio, richiesta della sessione principale: almeno 4 idee con regole pronte): **4 bozze di regole** in `research/programma7/bozze/` (numeri provvisori 194-197): LQ illiquidità (Amihud, Corwin-Schultz; atteso circa 10),
   VI volatilità propria (Ang-Hodrick-Xing-Zhang, Parkinson; circa 9), RD ritardo di prezzo (Hou-Moskowitz; circa 8), PF F5 con il funding che dura (strutturale; circa 5). Elenco: `idee_2026-12-12_pomeriggio.md`. Cinque ricerche di video: solo titoli, le pagine non si leggono
   da qui, nessuna regola verificabile. Controllati senza trovare prove uguali: Amihud, Corwin, Hou, Moskowitz, Parkinson, George, persist, frazione; già fatte: CME (68), CTREND (3, 10), catene (95, 100, 116).
+
+- 12 dicembre 2026 (sera, richiesta: cambiare terreno, eventi): **3 bozze di regole** in `research/programma7/bozze/` (numeri provvisori 198-200): FE funding estremo come evento (allarga E4; atteso circa 7), EU monitoraggio e rimozione a pronti con l'uscita di N3 e 7 giorni (circa 5), CH chiusure dei perpetui con le date vere (circa 4, pochi casi). Elenco: `idee_2026-12-12_sera.md`. Non fatte: E4 su Bybit/OKX (Bybit ha il passaggio automatico solo dal 29 ottobre 2025), sblocchi grandi, inclusioni in indici (dato assente). Cascate e fiammate: già provate. Casi fino al 31 dicembre 2024 non contati (la lettura di `research/data` è vietata a questo agente): li conta il cancello 0.
+
+- 12 dicembre 2026 (notte, richiesta: struttura del mercato dei perpetui, dati a 1 ora): **3 bozze di regole** in `research/programma7/bozze/` (numeri provvisori 201-203): FW incasso del funding nelle 2 ore del regolamento (atteso circa 11),
+  SG il giorno della settimana che la moneta ripete (idea 25, mai calcolata; circa 8), OS ore piene contro fine settimana a settimana come F5 (circa 6). Elenco: `idee_2026-12-12_notte.md`. Non fatte: prezzo intorno al regolamento (I-006), inseguimento di Bitcoin (I-007, I-014),
+  fiammate e rialzi con volume (già provate), interesse aperto (dipende dalla 185). Due ricerche di video: solo titoli. Le spese di due ordini restano il limite di ogni idea oraria.
+
+- 12 dicembre 2026 (richiesta del proprietario: strategie che guadagnano quando il mercato sale, da affiancare a F5; giudizio sulla miscela): **3 bozze di regole** in `research/programma7/bozze/` (numeri provvisori 205-207):
+  BX quota di Bitcoin accanto a F5, fissa o con interruttore a 100 giorni (atteso circa 21), FR F5 con il lato venduto ridotto quando Bitcoin è in rialzo, variante strutturale (circa 18), MF monete forti solo acquisto con
+  interruttore (circa 10). Elenco: `idee_2026-12-12_rialzi.md`. Non scritte: nuove quotazioni in acquisto (segno opposto di N1, circa 5), funding negativo nei rialzi (già provato: 26, 141), rotazione (127), beta alto (52).
+  Due ricerche di video: solo titoli, nessuna regola verificabile.

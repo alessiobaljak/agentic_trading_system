@@ -1,0 +1,95 @@
+{
+ "periodo_giorni": [
+  18631,
+  20086
+ ],
+ "candidati_prima_del_taglio_a_30": 19730,
+ "A": {
+  "eventi": 7847,
+  "soglia_eventi": 1500,
+  "ferma_eventi": false,
+  "monete_diverse": 245,
+  "eventi_senza_taglio": 13503,
+  "per_anno": {
+   "2021": {
+    "eventi": 6062,
+    "monete": 121,
+    "funding_incassato_medio": 0.0016836965423952493
+   },
+   "2022": {
+    "eventi": 7,
+    "monete": 6,
+    "funding_incassato_medio": 0.00010551
+   },
+   "2023": {
+    "eventi": 213,
+    "monete": 50,
+    "funding_incassato_medio": 0.0004052477934272301
+   },
+   "2024": {
+    "eventi": 1565,
+    "monete": 143,
+    "funding_incassato_medio": 0.0005845343706070287
+   }
+  },
+  "funding_incassato_medio_totale": 0.001428370215368931,
+  "ferma_funding_totale": false,
+  "anni_sotto_soglia_funding": [
+   2022,
+   2023,
+   2024
+  ],
+  "eventi_monete_a_1_ora": 0,
+  "eventi_monete_a_4_ore": 1497,
+  "eventi_con_regolamento_all_ora_d_entrata": 0
+ },
+ "B": {
+  "eventi": 6079,
+  "soglia_eventi": 500,
+  "ferma_eventi": false,
+  "monete_diverse": 245,
+  "eventi_senza_taglio": 6227,
+  "per_anno": {
+   "2021": {
+    "eventi": 1082,
+    "monete": 112,
+    "funding_incassato_medio": 0.0013600999537892791
+   },
+   "2022": {
+    "eventi": 2117,
+    "monete": 135,
+    "funding_incassato_medio": 0.0019528458478979686
+   },
+   "2023": {
+    "eventi": 1508,
+    "monete": 124,
+    "funding_incassato_medio": 0.003205318620689655
+   },
+   "2024": {
+    "eventi": 1372,
+    "monete": 129,
+    "funding_incassato_medio": 0.001864564504373178
+   }
+  },
+  "funding_incassato_medio_totale": 0.002138115773975983,
+  "ferma_funding_totale": false,
+  "anni_sotto_soglia_funding": [],
+  "eventi_monete_a_1_ora": 0,
+  "eventi_monete_a_4_ore": 956,
+  "eventi_con_regolamento_all_ora_d_entrata": 0
+ },
+ "lettura_alternativa_intervallo_T_meno_precedente": {
+  "A": {
+   "eventi": 7847,
+   "funding_medio": 0.001428370215368931
+  },
+  "B": {
+   "eventi": 6078,
+   "funding_medio": 0.0021380956515301085
+  }
+ },
+ "lettura_alternativa_ms": {
+  "A": 0.001428370215368931,
+  "B": 0.002138115773975983
+ }
+}

@@ -3,6 +3,13 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## 12 dicembre 2026, 16:15 UTC: a che punto sono i due progetti
+- **Ricerca**: 18 prove nella giornata (183-200), sempre tre insieme dal pomeriggio: nessuna passa. Coda vuota: la riempie lo scout
+  delle 20:17 (istruzioni: idee a guadagno alto, cancello contro F5 sullo stesso lato).
+- **Conto vero**: la ripartenza da sola dopo lo stop committata (APPROVE al secondo giro, C350 e C351 chiusi). Manca: le dieci decisioni
+  del proprietario (`docs/da_fare_proprietario.md`, chieste il 12 dicembre), i suoi passi pratici, i Medi C352-C354 e C281, l'Alto 54 parte
+  ii (dipende dalla decisione 1), le verifiche sul demo, la revisione finale.
+
 ## 12 dicembre 2026, 14:20 UTC: «voglio maggiori risultati, non ti stai impegnando a fondo»
 Il proprietario ha ragione: dall'11 al 12 dicembre 5 prove (184, 186, 187, 188, 189), una o due per giro, tutte «no»; il conto vero (la
 leva più grande) fermo anche sulla parte della sessione. Da oggi, due progetti insieme, fino in fondo:

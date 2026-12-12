@@ -1,0 +1,61 @@
+{
+ "minimo_monete": 40,
+ "varianti": {
+  "A": {
+   "primo_giorno_con_lista": "2021-09-01",
+   "primo_lunedi": "2021-09-06",
+   "giorni_attivi": 1213,
+   "giorni_saltati_dopo_il_primo": 0,
+   "giorni_saltati_prima_del_primo": 609,
+   "monete_con_segnale": {
+    "min": 43,
+    "mediana": 100.0,
+    "max": 100
+   },
+   "giro_mediana": 2.5837271563125386,
+   "giro_medio": 2.597429272215286,
+   "spese_stimate_solo_giro_annue": 0.6636431790510056,
+   "spese_stimate_con_mediana_annue": 0.6601422884378536,
+   "ferma_per_giro": true,
+   "quota_stesso_lato_F5_tutti_i_giorni": 0.2781600353498423,
+   "quota_stesso_lato_F5_lunedi": 0.28222344212831485,
+   "quota_lato_opposto_F5_tutti_i_giorni": 0.2615316000669134,
+   "rango_con_F5_tutti_i_giorni": 0.02309609607515782,
+   "rango_con_F5_lunedi": 0.03205092552025824,
+   "rango_con_rendimento_di_ieri": -0.007195756244605133,
+   "rango_con_momento_7_giorni": 0.05030249051733079,
+   "ferma_per_F5": false,
+   "contrario_di_F5": false,
+   "ferma": true,
+   "segnali_4_sopra_0_5": {}
+  },
+  "B": {
+   "primo_giorno_con_lista": "2021-09-01",
+   "primo_lunedi": "2021-09-06",
+   "giorni_attivi": 1213,
+   "giorni_saltati_dopo_il_primo": 0,
+   "giorni_saltati_prima_del_primo": 609,
+   "monete_con_segnale": {
+    "min": 43,
+    "mediana": 100.0,
+    "max": 100
+   },
+   "giro_mediana": 2.587548467581932,
+   "giro_medio": 2.5951438247984413,
+   "spese_stimate_solo_giro_annue": 0.6630592472360017,
+   "spese_stimate_con_mediana_annue": 0.6611186334671836,
+   "ferma_per_giro": true,
+   "quota_stesso_lato_F5_tutti_i_giorni": 0.27748259373903467,
+   "quota_stesso_lato_F5_lunedi": 0.27885860397465856,
+   "quota_lato_opposto_F5_tutti_i_giorni": 0.26250397809316117,
+   "rango_con_F5_tutti_i_giorni": 0.02276921019776355,
+   "rango_con_F5_lunedi": 0.02853535791048473,
+   "rango_con_rendimento_di_ieri": -0.007798977797947196,
+   "rango_con_momento_7_giorni": 0.05004008803988512,
+   "ferma_per_F5": false,
+   "contrario_di_F5": false,
+   "ferma": true,
+   "segnali_4_sopra_0_5": {}
+  }
+ }
+}

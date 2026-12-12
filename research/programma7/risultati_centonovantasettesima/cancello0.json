@@ -1,0 +1,153 @@
+{
+ "primo_lunedi": "2021-01-04",
+ "ultimo_lunedi": "2024-12-23",
+ "lunedi": 208,
+ "universo": {
+  "min": 27,
+  "mediana": 100.0,
+  "max": 100
+ },
+ "monete_con_segnale_A": {
+  "min": 23,
+  "mediana": 85.0,
+  "max": 95
+ },
+ "monete_con_segnale_B": {
+  "min": 23,
+  "mediana": 85.0,
+  "max": 95
+ },
+ "monete_in_lista": {
+  "riferimento": 52.0,
+  "A": 45.0,
+  "B": 43.0,
+  "G1": 55.0
+ },
+ "quota_in_comune": {
+  "A_con_F5": {
+   "lunedi": 208,
+   "qualunque_lato": {
+    "media": 0.6964137481282271,
+    "mediana": 0.7045454545454546,
+    "max": 0.8888888888888888,
+    "lunedi_sopra_60": 188
+   },
+   "stesso_lato": {
+    "media": 0.6590443282178721,
+    "mediana": 0.6666666666666666,
+    "max": 0.8409090909090909,
+    "lunedi_sopra_60": 163
+   }
+  },
+  "A_con_G1": {
+   "lunedi": 208,
+   "qualunque_lato": {
+    "media": 0.6921011944464535,
+    "mediana": 0.7045454545454546,
+    "max": 0.8636363636363636,
+    "lunedi_sopra_60": 182
+   },
+   "stesso_lato": {
+    "media": 0.6467136669062709,
+    "mediana": 0.6597872340425532,
+    "max": 0.8333333333333334,
+    "lunedi_sopra_60": 153
+   }
+  },
+  "B_con_F5": {
+   "lunedi": 208,
+   "qualunque_lato": {
+    "media": 0.724063092553611,
+    "mediana": 0.706599713055954,
+    "max": 1.0,
+    "lunedi_sopra_60": 184
+   },
+   "stesso_lato": {
+    "media": 0.6883990866474881,
+    "mediana": 0.6813346228239845,
+    "max": 1.0,
+    "lunedi_sopra_60": 157
+   }
+  },
+  "B_con_G1": {
+   "lunedi": 208,
+   "qualunque_lato": {
+    "media": 0.7239483214429536,
+    "mediana": 0.7142857142857143,
+    "max": 1.0,
+    "lunedi_sopra_60": 190
+   },
+   "stesso_lato": {
+    "media": 0.6817043573064313,
+    "mediana": 0.6730769230769231,
+    "max": 1.0,
+    "lunedi_sopra_60": 158
+   }
+  },
+  "A_con_B": {
+   "lunedi": 208,
+   "qualunque_lato": {
+    "media": 0.7247743164695847,
+    "mediana": 0.8241545893719806,
+    "max": 1.0,
+    "lunedi_sopra_60": 159
+   },
+   "stesso_lato": {
+    "media": 0.7232212173440271,
+    "mediana": 0.82,
+    "max": 1.0,
+    "lunedi_sopra_60": 159
+   }
+  }
+ },
+ "correlazione_rango_con_F5": {
+  "A": {
+   "media": 0.7048655070698309,
+   "mediana": 0.7270301982589201,
+   "min": 0.07732280911278687,
+   "max": 0.9003233465901637,
+   "lunedi": 208
+  },
+  "B": {
+   "media": 0.6338074960006297,
+   "mediana": 0.6685759859263578,
+   "min": -0.006465019627376659,
+   "max": 0.8653539615564931,
+   "lunedi": 208
+  }
+ },
+ "sensibilita_letture_liste_in_comune_con_la_base": {
+  "validi_dal_prezzo": {
+   "A": 0.984384854878254,
+   "B": 0.9901971626588892,
+   "A_con_F5": 0.699175834951964,
+   "B_con_F5": 0.7298767580204468
+  },
+  "soglia_stretta": {
+   "A": 0.9807760382865567,
+   "B": 1.0,
+   "A_con_F5": 0.6919400650682138,
+   "B_con_F5": 0.724063092553611
+  }
+ },
+ "esito_cancello": {
+  "A": {
+   "quota_qualunque_lato": 0.6964137481282271,
+   "quota_stesso_lato": 0.6590443282178721,
+   "corr_rango": 0.7048655070698309,
+   "ferma_quota_qualunque_lato": true,
+   "ferma_quota_stesso_lato": true,
+   "ferma_correlazione": true,
+   "ferma": true
+  },
+  "B": {
+   "quota_qualunque_lato": 0.724063092553611,
+   "quota_stesso_lato": 0.6883990866474881,
+   "corr_rango": 0.6338074960006297,
+   "ferma_quota_qualunque_lato": true,
+   "ferma_quota_stesso_lato": true,
+   "ferma_correlazione": true,
+   "ferma": true
+  }
+ }
+}

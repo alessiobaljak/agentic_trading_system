@@ -57,6 +57,20 @@ def delta_funding(ctx) -> np.ndarray:
     return d
 
 
+def delta_premio(ctx) -> np.ndarray:
+    """A: premio_7(lunedi') meno la media di premio_7 dei 4 lunedi' prima (stesse 168 ore); NaN se manca una delle 5 medie (meno di 120 ore di premio).
+    Il premio orario e' quello del pannello di sviluppo: le ore dopo il 31 dicembre 2024 sono fuori per costruzione (premio_orario le scarta)."""
+    from research.programma6 import diciannovesima as d19
+    pan, ps = ctx["pan"], ctx["ps"]
+    if "P" not in ctx:
+        ctx["P"] = d19.premio_orario(pan)
+        assert ctx["P"].shape[0] == pan["close"].shape[0] * 24
+    lun = (ps["lunedi"] - pan["t0"]).astype(np.int64)
+    p0 = d19.premio_7(ctx["P"], lun)
+    prec = np.mean([d19.premio_7(ctx["P"], lun - 7 * j) for j in range(1, 5)], axis=0)
+    return p0 - prec
+
+
 def premio_disponibile(pan) -> dict:
     """Quanti file del premio ci sono per le monete del pannello (con i caricatori ufficiali: premio_orario legge i file e li taglia a ORA_FINE)."""
     from research.programma6 import diciannovesima as d19, seconda as sc
@@ -106,7 +120,54 @@ def cancello() -> dict:
     return out
 
 
-def prova() -> int:
+def cancelloA() -> dict:
+    from research.programma6 import sesta as se, seconda as sc
+    t0 = time.time()
+    RIS.mkdir(parents=True, exist_ok=True)
+    ctx = contesto()
+    ps, righe, pan = ctx["ps"], ctx["righe"], ctx["pan"]
+    A = delta_premio(ctx)
+    S7 = se.funding_7(pan, ps["lunedi"] - pan["t0"])
+    n_sig = (np.isfinite(A[righe]) & ps["U"][righe]).sum(1)
+    nU = ps["U"][righe].sum(1)
+    cor = []
+    for k in righe:
+        m = ps["U"][k] & np.isfinite(A[k]) & np.isfinite(S7[k])
+        cor.append(pd.Series(A[k][m]).corr(pd.Series(-S7[k][m]), method="spearman") if m.sum() >= 10 else np.nan)
+    cor = np.array(cor)
+    W5, WA = c189.pesi(ctx, -S7), c189.pesi(ctx, A)
+    giorni, Wg = c189.pesi_g1(ctx)
+    pos = {int(g): q for q, g in enumerate(giorni)}
+    WG = np.zeros_like(W5)
+    for k in righe:
+        WG[k] = Wg[pos[int(ps["lunedi"][k])]]
+    qc = {f"A_con_{y}": c189.quota_comune(WA, Wy, righe) for y, Wy in (("F5", W5), ("G1", WG))}
+    anni = pd.to_datetime(ps["lunedi"][righe] * 86400, unit="s").year.to_numpy()
+    cop = {int(a): {"monete_con_segnale_mediana": float(np.median(n_sig[anni == a])), "universo_mediana": float(np.median(nU[anni == a])), "lunedi_con_meno_di_20_monete": int((n_sig[anni == a] < 20).sum())} for a in np.unique(anni)}
+    # copertura del premio per moneta (solo monete dell'universo almeno un lunedi'): quota di lunedi' in universo con segnale A valido
+    inU = ps["U"][righe]
+    cop_m = np.where(inU.sum(0) > 0, (np.isfinite(A[righe]) & inU).sum(0) / np.maximum(inU.sum(0), 1), np.nan)
+    qa = qc["A_con_F5"]["qualunque_lato"]
+    out = {"commit": commit(), "primo_lunedi": sc.data(int(ps["lunedi"][righe[0]])), "ultimo_lunedi": sc.data(int(ps["lunedi"][righe[-1]])), "lunedi": int(len(righe)),
+           "A": {"monete_con_segnale": {"min": int(n_sig.min()), "mediana": float(np.median(n_sig)), "max": int(n_sig.max())},
+                 "universo": {"min": int(nU.min()), "mediana": float(np.median(nU)), "max": int(nU.max())}, "lunedi_con_meno_di_20_monete": int((n_sig < 20).sum()),
+                 "correlazione_rango_con_meno_S7": {"media": float(np.nanmean(cor)), "mediana": float(np.nanmedian(cor)), "min": float(np.nanmin(cor)), "max": float(np.nanmax(cor)),
+                                                    "lunedi_con_valore_assoluto_sopra_0_6": int((np.abs(cor) > 0.6).sum())},
+                 "quota_in_comune": qc, "copertura_per_anno": cop,
+                 "copertura_per_moneta": {"monete_in_universo": int(np.isfinite(cop_m).sum()), "con_copertura_sotto_50pc": int((cop_m < 0.5).sum()), "senza_nessun_segnale": int((cop_m == 0).sum())},
+                 "monete_in_lista_mediana": {"A": float(np.median([(WA[k] != 0).sum() for k in righe])), "F5": float(np.median([(W5[k] != 0).sum() for k in righe]))}}}
+    a = out["A"]
+    out["A"]["esito_cancello"] = "FERMATA" if (qa["media"] > 0.6 or abs(a["correlazione_rango_con_meno_S7"]["media"]) > 0.6) else "PASSA"
+    (RIS / "cancello0_A.json").write_text(json.dumps(out, indent=1, default=conv))
+    print(f"[cancelloA] {time.time() - t0:.0f}s lunedi {out['lunedi']}; monete con segnale {a['monete_con_segnale']} universo {a['universo']}; copertura moneta {out['A']['copertura_per_moneta']}")
+    print(f"[cancelloA] corr rango A con -S7: media {a['correlazione_rango_con_meno_S7']['media']:+.3f} lunedi |>0,6|: {a['correlazione_rango_con_meno_S7']['lunedi_con_valore_assoluto_sopra_0_6']}/{out['lunedi']}")
+    for k, v in qc.items():
+        print(f"[cancelloA] {k}: qualunque lato media {100 * v['qualunque_lato']['media']:.0f}% (lunedi sopra 60%: {v['qualunque_lato']['lunedi_sopra_60']}), stesso lato media {100 * v['stesso_lato']['media']:.0f}%")
+    print(f"[cancelloA] esito: {out['A']['esito_cancello']}")
+    return out
+
+
+def prova(nomi=("B",)) -> int:
     from research.programma6 import asticella as ast, cinquantaseiesima as cs, seconda as sc, terza as te
     from research.src import prove, vault
     t0, cm = time.time(), commit()
@@ -126,15 +187,13 @@ def prova() -> int:
     par_comune = {"delta": "valore della settimana meno media dei 4 lunedi' prima", "quinti": "entrata 20%, uscita sotto 40% (come F5), long il piu' alto", "pesi": "inverso della volatilita' a 30 giorni, lato 100%",
                   "esposizione": 2.0, "spese": "a limite (0,02%) con candele a 1 ora, altrimenti a mercato 0,05% + scarto", "stop": "nessuno", "periodo": f"{sc.data(int(lg[0]))}..{sc.data(int(lg[-1]))} (+6 giorni)"}
     par = {"A": par_comune | {"variante": "A cambio del premio a 7 giorni"}, "B": par_comune | {"variante": "B cambio del funding a 7 giorni"}}
-    prove.registra(ID, "A", par["A"], scala, 0, {"stato": "nessun file del premio in research/data/p6g/*/premio_mesi (0 file)"}, "FERMATA_DATO_MANCANTE",
-                   note="regole 0b19e49: senza i file del premio la A si ferma al cancello 0; B calcolata", seme=SEME, commit=cm)
     btc = pd.Series(ps["R"][:, ps["simboli"].index("BTCUSDT")], index=ps["lunedi"]).loc[lg]
     rif = {k: pd.read_csv(QUI / f, index_col=0)["netto"] for k, f in (("F5", "risultati_ventiquattresima/settimane_F5.csv.gz"), ("G1", "risultati_prima/settimane_G1.csv.gz"))}
     rif = {k: x[(x.index >= lg[0]) & (x.index + 6 <= vault.GIORNO_FINE)] for k, x in rif.items()}
     sett, dett, ris = {}, {}, {}
-    for nome in ("B",):
+    for nome in nomi:
         try:
-            W = c189.pesi(ctx, delta_funding(ctx))[righe[0]:righe[-1] + 1]
+            W = c189.pesi(ctx, delta_premio(ctx) if nome == "A" else delta_funding(ctx))[righe[0]:righe[-1] + 1]
             R, F = ps["R"][righe[0]:righe[-1] + 1], ps["F"][righe[0]:righe[-1] + 1]
             c = te.conto(W, R, F, ctx["costo"])
             c.index = lg
@@ -185,7 +244,7 @@ def prova() -> int:
     nuove = {f"193 {k}": v for k, v in sett.items()}
     mis = {f"193 {k}": {**te.numeri_settimana(sett[k]), "annuo": ris[k]["rendimento_composto_annuo"], "per_anno": ris[k]["per_anno_composto"]} for k in sett}
     ex = ast.esame(nuove, mis, base=(serie_m, soli))
-    (RIS / "esame.json").write_text(json.dumps({"esame": {k: v for k, v in ex.items() if k != "gruppi"}, "misure": ris}, indent=1, default=conv))
+    (RIS / f"esame_{''.join(nomi)}.json").write_text(json.dumps({"esame": {k: v for k, v in ex.items() if k != "gruppi"}, "misure": ris}, indent=1, default=conv))
     for nome in sett:
         iv = ex["candidate"][f"193 {nome}"]["in_vigore"]
         m = ris[nome]
@@ -204,7 +263,7 @@ def prova() -> int:
                         "per_anno": m["per_anno_composto"], "corr_F5": m["corr_F5"], "corr_G1": m["corr_G1"], "sharpe_dopo_F5": m["sharpe_dopo_F5"],
                         "spese_annue": m["spese_annue_punti"], "funding_annuo": m["funding_annuo_punti"], "senza_settimana_migliore": m["composto_senza_settimana_migliore"]},
                        iv["esito"] + ("; promettente" if prom else "; non promettente"), note="regole 0b19e49; costi del motore ufficiale", seme=SEME, commit=cm)
-    (RIS / "risultati.json").write_text(json.dumps({"commit": cm, "varianti": ris}, indent=1, default=conv))
+    (RIS / f"risultati_{''.join(nomi)}.json").write_text(json.dumps({"commit": cm, "varianti": ris}, indent=1, default=conv))
     for nome in sett:
         m = ris[nome]
         print(f"{nome}: {m['esame']['esito']} t {m['esame']['t']:.2f} p {m['esame']['probabilita']:.2f} | senza migliore {100 * m['composto_senza_settimana_migliore']:+.0f}% | promettente {m['promettente']}")
@@ -227,6 +286,17 @@ def fermata() -> int:
     return 0
 
 
+def fermataA() -> int:
+    from research.src import prove
+    cg = json.loads((RIS / "cancello0_A.json").read_text())
+    a = cg["A"]
+    prove.registra(ID, "A", {"variante": "A cambio del premio a 7 giorni"}, "settimanale (lunedi' a lunedi'), cancello 0 descrittivo, sviluppo fino al 31 dicembre 2024", cg["lunedi"],
+                   {"quota_comune_F5_qualunque_lato": a["quota_in_comune"]["A_con_F5"]["qualunque_lato"]["media"], "quota_comune_F5_stesso_lato": a["quota_in_comune"]["A_con_F5"]["stesso_lato"]["media"],
+                    "corr_rango_con_meno_S7": a["correlazione_rango_con_meno_S7"]["media"]},
+                   "FERMATA_CANCELLO_0", note="quota in comune con F5 sopra 60% o correlazione per rango sopra 0,6; nessun rendimento calcolato", seme=SEME, commit=cg["commit"])
+    return 0
+
+
 if __name__ == "__main__":
     modo = sys.argv[1] if len(sys.argv) > 1 else ""
     if modo == "cancello":
@@ -234,6 +304,13 @@ if __name__ == "__main__":
         raise SystemExit(0)
     if modo == "fermata":
         raise SystemExit(fermata())
+    if modo == "cancelloA":
+        cancelloA()
+        raise SystemExit(0)
+    if modo == "fermataA":
+        raise SystemExit(fermataA())
+    if modo == "provaA":
+        raise SystemExit(prova(("A",)))
     if modo == "prova":
         raise SystemExit(prova())
     print(__doc__)

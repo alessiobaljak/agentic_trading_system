@@ -368,6 +368,34 @@ def serie_programma7() -> dict:
         f = p7 / "risultati_centottantottesima" / f"settimane_{v}.csv.gz"  # sviluppo fino al 2024; i riferimenti non contano)
         if f.exists():
             out[f"188 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 204: F5 più la tendenza in acquisto, miscela (12 dicembre;
+        f = p7 / "risultati_duecentoquattresima" / f"settimane_{v}.csv.gz"  # periodo di sviluppo fino al 2024)
+        if f.exists():
+            out[f"204 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 202: ore piene contro fine settimana (12 dicembre; periodo di
+        f = p7 / "risultati_duecentoduesima" / f"settimane_{v}.csv.gz"  # sviluppo fino al 2024)
+        if f.exists():
+            out[f"202 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 201: il funding nelle 2 ore del regolamento (12 dicembre; periodo
+        f = p7 / "risultati_duecentunesima" / f"settimane_{v}.csv.gz"  # di sviluppo fino al 2024)
+        if f.exists():
+            out[f"201 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 198: il funding estremo come evento (12 dicembre; periodo di
+        f = p7 / "risultati_centonovantottesima" / f"settimane_{v}.csv.gz"  # sviluppo fino al 2024)
+        if f.exists():
+            out[f"198 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 195: il ritardo di prezzo fra le monete (12 dicembre; periodo di
+        f = p7 / "risultati_centonovantacinquesima" / f"settimane_{v}.csv.gz"  # sviluppo fino al 2024)
+        if f.exists():
+            out[f"195 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 194: l'illiquidità fra le monete (12 dicembre; A ferma al cancello
+        f = p7 / "risultati_centonovantaquattresima" / f"settimane_{v}.csv.gz"  # 0, B calcolata; periodo di sviluppo fino al 2024)
+        if f.exists():
+            out[f"194 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 196: la volatilità propria delle monete (12 dicembre; periodo di
+        f = p7 / "risultati_centonovantaseiesima" / f"settimane_{v}.csv.gz"  # sviluppo fino al 2024)
+        if f.exists():
+            out[f"196 {v}"] = pd.read_csv(f, index_col=0)["netto"]
     for v in ("A", "B"):                                               # 192: l'inversione di una settimana con il volume (12 dicembre;
         f = p7 / "risultati_centonovantaduesima" / f"settimane_{v}.csv.gz"  # periodo di sviluppo fino al 2024)
         if f.exists():

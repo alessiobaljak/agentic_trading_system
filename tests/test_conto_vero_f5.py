@@ -586,3 +586,116 @@ def test_minimo_chiusura_rifiutata_e_lettura_fallita_si_ferma_lo_stesso(tmp_path
     assert not any(finto.posizioni.values())
     assert not _limiti(finto, n)
     assert "resta vuoto" not in ((fb.get_rtdb("/conto_vero/allarmi/ordini_vietati") or {}).get("testo") or "")
+
+
+# ---- la ripartenza da sola dopo lo stop sul conto (il proprietario, 12 dicembre 2026: «va bene il lunedì dopo») ----
+def _stop_di_mercoledi(tmp_path, monkeypatch, finale="270", non_realizzato=-10.0):
+    """Acceso, ribilancio di lunedì 30 novembre, il conto sale a 430 e mercoledì 2 dicembre scende a ``finale``: lo stop chiude tutto."""
+    finto = T._Vero()
+    finto.posizioni_vive = True
+    d, fb, finto = _conto_f5(tmp_path, monkeypatch, finto)
+    d.tick(_giorno(M0 + 2, 12))
+    _f5(tmp_path, M1)
+    d.tick(_giorno(M1))                                 # ribilancio del 30
+    d.tick(_giorno(M1, 1, 400))                         # dopo l'ora
+    finto.equity, finto.non_realizzato = "430", 150.0   # il conto sale: il massimo dello stop va a 430
+    d.tick(_giorno(M1 + 1, 10))
+    finto.equity, finto.non_realizzato = finale, non_realizzato
+    d.tick(_giorno(M1 + 2, 10))                         # mercoledì: stop sul conto
+    st = d.carica()
+    assert st.get("fermo") and st["fermo"]["motivo"].startswith("stop sul conto")
+    d.tick(_giorno(M1 + 2, 10, 500))                    # conto vuoto
+    assert d.carica()["fermo"].get("vuoto")
+    return d, fb, finto
+
+
+def test_dopo_lo_stop_riparte_da_solo_e_compra_il_lunedi_dopo(tmp_path, monkeypatch):
+    d, fb, finto = _stop_di_mercoledi(tmp_path, monkeypatch)
+    d.tick(_giorno(M1 + 2, 23))                         # lo stesso giorno dello stop: ancora fermo
+    assert d.carica().get("fermo")
+    d.tick(_giorno(M1 + 3, 0, 120))                     # giovedì: riparte da solo, senza il «riparti» in due passi
+    st = d.carica()
+    assert not st.get("fermo") and st.get("riparti_attende_g1") and st["ultimo_giorno"] >= M1 + 2
+    assert fb.get_rtdb("/conto_vero/ripartenza_da_sola")["compra_alla_decisione_dopo_il"] == "2026-12-02"
+    n = len(_limiti(finto))
+    for g in range(M1 + 3, M2):
+        d.tick(_giorno(g, 12))
+    assert len(_limiti(finto)) == n                     # vuoto fino al lunedì
+    _f5(tmp_path, M2)
+    d.tick(_giorno(M2))
+    assert len(_limiti(finto)) > n                      # il lunedì dopo compra
+
+
+def test_dopo_il_pulsante_non_riparte_da_solo(tmp_path, monkeypatch):
+    d, fb, finto = _conto_f5(tmp_path, monkeypatch)
+    d.tick(_giorno(M0 + 2, 12))
+    _f5(tmp_path, M1)
+    d.tick(_giorno(M1))
+    d.tick(_giorno(M1, 1, 400))
+    fb.proprietario(cv.COMANDO_CHIUDI, True)
+    d.tick(_giorno(M1 + 2, 10))
+    d.tick(_giorno(M1 + 2, 10, 500))
+    for g in range(M1 + 3, M2 + 2):
+        d.tick(_giorno(g, 12))
+    assert d.carica().get("fermo")                      # il pulsante è un comando del proprietario: serve il suo «riparti»
+    assert fb.get_rtdb("/conto_vero/ripartenza_da_sola") is None
+
+
+def test_sotto_il_pavimento_la_ripartenza_da_sola_non_riprova(tmp_path, monkeypatch):
+    d, fb, finto = _stop_di_mercoledi(tmp_path, monkeypatch, finale="150", non_realizzato=-130.0)   # sotto il 65% dei 280
+    d.tick(_giorno(M1 + 3, 0, 120))
+    st = d.carica()
+    assert st.get("fermo") and st["fermo"].get("ripartenza_da_sola_rifiutata")
+    d.tick(_giorno(M1 + 4, 0, 120))
+    assert d.carica().get("fermo")                      # resta fermo: serve il proprietario
+    assert fb.get_rtdb("/conto_vero/ripartenza_da_sola") is None
+
+
+def test_la_ripartenza_da_sola_si_puo_spegnere(tmp_path, monkeypatch):
+    monkeypatch.setattr(_ContoVeroF5, "RIPARTENZA_DA_SOLA", False)
+    d, fb, finto = _stop_di_mercoledi(tmp_path, monkeypatch)
+    d.tick(_giorno(M1 + 3, 0, 120))
+    assert d.carica().get("fermo")
+
+
+# ---- revisione del 12 dicembre 2026 (C350, C351) ----
+@pytest.mark.parametrize("come", ["dashboard", "file"])
+def test_c350_il_pulsante_premuto_da_fermo_tiene_fermo_il_conto(tmp_path, monkeypatch, come):
+    d, fb, finto = _stop_di_mercoledi(tmp_path, monkeypatch)
+    if come == "dashboard":
+        fb.proprietario(cv.COMANDO_CHIUDI, True)
+    else:
+        (tmp_path / "chiudi").write_text("tienilo fermo, 2 dicembre")
+    d.tick(_giorno(M1 + 2, 20))
+    assert d.carica()["fermo"].get("pulsante")
+    n = len(_limiti(finto))
+    for g in range(M1 + 3, M2 + 1):
+        d.tick(_giorno(g, 0, 120)); d.tick(_giorno(g, 12))
+    _f5(tmp_path, M2)
+    d.tick(_giorno(M2, 0, 600))
+    assert d.carica().get("fermo") and len(_limiti(finto)) == n     # niente ripartenza da sola, niente acquisti il lunedì
+    assert fb.get_rtdb("/conto_vero/ripartenza_da_sola") is None
+
+
+@pytest.mark.parametrize("capitale", ["250", None])
+def test_c351_sotto_il_pavimento_il_file_del_capitale_non_fa_ripartire(tmp_path, monkeypatch, capitale):
+    d, fb, finto = _stop_di_mercoledi(tmp_path, monkeypatch, finale="150", non_realizzato=-130.0)   # sotto il 65% dei 280
+    f = tmp_path / "conto_vero_capitale"
+    if capitale is None:
+        f.unlink()
+    else:
+        f.write_text(capitale)
+    d.tick(_giorno(M1 + 2, 20))                         # il bot vede il capitale nuovo (o il file tolto) da fermo
+    d.tick(_giorno(M1 + 3, 0, 120))
+    st = d.carica()
+    assert st.get("fermo") and st["fermo"].get("ripartenza_da_sola_rifiutata")
+    n = len(_limiti(finto))
+    _f5(tmp_path, M2)
+    d.tick(_giorno(M2, 0, 600))
+    assert d.carica().get("fermo") and len(_limiti(finto)) == n
+
+
+def test_l_avviso_dello_stop_dice_che_riparte_da_solo(tmp_path, monkeypatch):
+    d, fb, finto = _stop_di_mercoledi(tmp_path, monkeypatch)
+    assert "riparte da solo" in d._dopo_il_fermo("stop sul conto: -37.2% dal massimo")
+    assert "fino al «riparti»" in d._dopo_il_fermo("pulsante della dashboard")
