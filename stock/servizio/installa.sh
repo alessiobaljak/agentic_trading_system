@@ -8,7 +8,7 @@
 # NON accende il timer: l'accensione la decide il proprietario, con il comando stampato alla fine.
 set -euo pipefail
 [ "$(id -u)" = 0 ] || { echo "serve sudo"; exit 1; }
-QUI="$(cd "$(dirname "$0")" && pwd)"
+QUI="$(cd "$(dirname "$0")" && pwd -P)"
 
 install -d -m 755 /opt/trading-stock/codice
 install -d -m 700 /etc/trading-stock
@@ -27,8 +27,9 @@ fi
 CHIAVE_FB=/etc/trading-stock/azioni-service-account.json
 if [ ! -s "$CHIAVE_FB" ]; then
   read -rp "Percorso del file JSON della chiave Firebase delle azioni (fuori dal repository): " F
+  F="${F/#\~/$HOME}"
   F="$(realpath -e "$F")" || { echo "file non trovato"; exit 1; }
-  REPO="$(cd "$QUI/../.." && pwd)"
+  REPO="$(cd "$QUI/../.." && pwd -P)"
   case "$F" in "$REPO"/*) echo "NO: la chiave sta dentro il repository (pubblico). Spostala fuori e rilancia."; exit 1;; esac
   install -m 600 -o root -g root "$F" "$CHIAVE_FB"
   echo "Chiave copiata. Ora cancella l'originale:  sudo shred -u '$F'"
