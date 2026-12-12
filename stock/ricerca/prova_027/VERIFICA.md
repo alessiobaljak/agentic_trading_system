@@ -36,3 +36,9 @@ modifiche non salvate (`git status`) e `griglia.py` stampa 36 varianti, 4 famigl
     società non riporta i 13D, la famiglia attivisti resta «senza dato» (3 varianti registrate come tali, N resta 36).
 13. **Controllo di data**: per ogni variante un controllo a campione indipendente verifica che nessun titolo sia attivo prima del giorno dopo il deposito; periodo di sviluppo `vault.controlla_serie` sul pannello e sulle serie.
 14. **Correlazione con le candidate delle altre prove** (non ufficiale): solo se ci fossero candidate; non leggo i risultati di altre prove, quindi la scrivo come non fatta.
+
+## Esito dei controlli sui dati (scritti prima di calcolare le varianti)
+* Scarico finito: 1.292 società, nessun 403/429, nessuna non risolta (`scarica.py`, `dati/p27_sec/`).
+* Controllo SC 13D (`controllo_13d.py`, `risultati/controllo_13d.txt`): le liste delle società **riportano** gli SC 13D (1.450 originali in 600 società; 4 delle 5 società a caso ne hanno, Apple ne ha zero perché ha solo 13G);
+  la famiglia attivisti **non** è «senza dato». Limite: la lista della società può contenere anche 13D depositati dalla società stessa come investitore (nessun filtro, come scritto nelle regole).
+* Moduli trovati: NT 10-K 225, NT 10-Q 293 (2014-2024, prima dei filtri di universo e di data).
