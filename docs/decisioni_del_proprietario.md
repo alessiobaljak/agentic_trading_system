@@ -286,6 +286,11 @@ meglio cambiare tutte le strategie attuali a 300%? Come se fino a ieri era 200 e
   resta su F5 al 300%: il codice lo fa già, perché legge i pesi del paper di F5. Ha chiesto poi cosa succederebbe aprendolo subito con 250
   dollari: oggi non partirebbe (minimo di 500 USDT nel codice, ancora da confermare da lui) e mancano i passi dell'accensione.
 
+## 12 dicembre 2026, pomeriggio: «voglio maggiori risultati»
+Le parole del proprietario: «voglio maggiori risultati, non ti stai impegnando a fondo a mio avviso». Cosa cambia: sempre tre prove in
+calcolo insieme, rilanciate appena una finisce (non solo nei giri delle 08:17 e delle 20:17); il conto vero con F5 si porta fino in fondo
+dalla parte della sessione (correzioni in un blocco e una revisione sola). `docs/SESSION_STATE.md` in cima.
+
 ## 12 dicembre 2026: il conto vero parte al 300%
 Le parole del proprietario: «si parte al 300%, confermi che F5 da lunedi sarà al 300% in paper?». Il conto vero (spento) partirà con F5 al
 300% e non al 200% proposto dalla revisione dell'8 dicembre (`audits/reports/2026-12-08-F5_300_CONTO_VERO.md`): sul passato il 300% tocca lo
