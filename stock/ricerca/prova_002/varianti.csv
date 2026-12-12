@@ -1,0 +1,7 @@
+ora_utc,prova,variante,costi,giorni,giri,sharpe,annuo,esito
+2026-12-12T04:25:35+00:00,2,1 T-1 -> 3o giorno,con costi,8020,382,0.417,0.0304,"anni non positivi 1993,1994,1998,2002,2007,2008,2011,2014,2015,2016,2018,2022,2024; t robusto 2.53 sotto 3"
+2026-12-12T04:25:35+00:00,2,1 T-1 -> 3o giorno,senza costi,8020,382,0.45,0.0331,"anni non positivi 1993,1994,1998,2002,2008,2011,2014,2015,2016,2018,2022,2024; t robusto 2.73 sotto 3"
+2026-12-12T04:25:35+00:00,2,2 T-1 -> 1o giorno,con costi,8020,382,0.317,0.0167,"anni non positivi 1994,1998,2002,2009,2011,2014,2015,2019,2021,2022,2024; t robusto 1.84 sotto 3"
+2026-12-12T04:25:35+00:00,2,2 T-1 -> 1o giorno,senza costi,8020,382,0.362,0.0194,"anni non positivi 1994,1998,2002,2009,2011,2014,2015,2019,2021,2022,2024; t robusto 2.10 sotto 3"
+2026-12-12T04:25:35+00:00,2,3 T-4 -> 3o giorno,con costi,8023,382,0.677,0.0688,"anni non positivi 1998,2002,2007,2021,2024"
+2026-12-12T04:25:35+00:00,2,3 T-4 -> 3o giorno,senza costi,8023,382,0.701,0.0716,"anni non positivi 1998,2002,2007,2021,2024"

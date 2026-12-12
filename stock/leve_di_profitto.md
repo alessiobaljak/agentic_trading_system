@@ -9,7 +9,7 @@ poche.
 |---|---|---|---|---|---|
 | 1 | **La notte**: comprati all'asta di chiusura, venduti all'asta d'apertura (SPY, QQQ) | ogni giorno | Dal 1993 il guadagno dell'indice americano è arrivato quasi tutto di notte, il giorno è vicino a zero (Cooper, Cliff e Gulen 2008, *Journal of Financial Research*; Lou, Polk e Skouras 2019, *Journal of Financial Economics*) | Ogni giorno, due ordini d'asta senza scarto, commissione zero: la più adatta allo scopo «un po' ogni giorno» | prova 1: **non passa** (12 dic): i costi d'ogni notte mangiano il guadagno; anni negativi |
 | 2 | **Fine seduta che segue l'inizio**: la prima mezz'ora dello SPY dice la direzione dell'ultima mezz'ora | in giornata | Gao, Han, Li e Zhou 2018, *Journal of Financial Economics*, SPY 1993-2013 | Ogni giorno, un'ora sola di rischio; più forte nei giorni agitati | da scrivere |
-| 3 | **Il giro del mese**: comprati dall'ultimo giorno del mese ai primi tre | a eventi (12 volte l'anno) | Dal 1926 al 2005 tutto il guadagno delle azioni americane è arrivato in quei 4 giorni (McConnell e Xu 2008, *Financial Analysts Journal*) | Pochi giorni a mercato, guadagno per giorno alto, solo 24 ordini l'anno | prova 2, regole scritte |
+| 3 | **Il giro del mese**: comprati dall'ultimo giorno del mese ai primi tre | a eventi (12 volte l'anno) | Dal 1926 al 2005 tutto il guadagno delle azioni americane è arrivato in quei 4 giorni (McConnell e Xu 2008, *Financial Analysts Journal*) | Pochi giorni a mercato, guadagno per giorno alto, solo 24 ordini l'anno | prova 2: **non passa** (12 dic): t 4,3 nella versione a 7 giorni, ma 5 anni negativi |
 | 4 | **Prima della Fed**: comprati nelle 24 ore prima dell'annuncio dei tassi | a eventi (8 volte l'anno) | +0,49% in media sull'S&P 500 nelle 24 ore prima, 1994-2011 (Lucca e Moench 2015, *Journal of Finance*); studi successivi dicono che si è indebolito | Grande per giorno, ma forse sparito: la prova lo dice | da scrivere |
 | 5 | **Il mese degli utili**: comprati le azioni nella settimana in cui annunciano gli utili | a eventi | Le azioni rendono di più nei mesi in cui annunciano (Frazzini e Lamont 2007, «earnings announcement premium») | Molte occasioni ogni giorno nella stagione degli utili | da scrivere |
 | 6 | **Il rimbalzo della settimana**: comprati i perdenti della settimana fra le 100 più grandi, venduti i vincenti | a settimana | Rimbalzo a breve documentato (Lehmann 1990, Jegadeesh 1990, *Journal of Finance* / *QJE*); i costi ne mangiano una parte | Molti scambi: dipende tutto dai costi | da scrivere |
@@ -23,3 +23,9 @@ poche.
   potrebbe spostarsi o sparire: lo misuriamo in avanti, giorno per giorno, con il demo (non c'è passato da provare).
 * **La notte solo nei giorni buoni**: la notte dopo una giornata in calo forte rende di più o di meno? (si prova come variante della 1,
   scritta prima).
+
+## Cosa hanno insegnato le prime due prove (12 dicembre 2026)
+* Stare solo comprati sull'indice, anche pochi giorni al mese, non supera la regola «ogni anno positivo»: gli anni brutti (2002, 2008,
+  2022) bocciano tutto (prove 1 e 2). Le prossime idee devono guadagnare anche quando il mercato scende: comprate e vendute in pari,
+  oppure su eventi che non dipendono dalla direzione dell'indice.
+* Ogni scambio deve guadagnare molto più dello 0,02% di costo (prova 1).
