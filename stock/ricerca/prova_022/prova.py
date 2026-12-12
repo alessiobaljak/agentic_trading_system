@@ -148,8 +148,9 @@ class Fabbrica:
 
 def esegui() -> dict:
     RIS.mkdir(parents=True, exist_ok=True)
-    if CSV.exists():
-        raise SystemExit("varianti.csv esiste gia': il registro e' in sola aggiunta, il lancio intero non si ripete sullo stesso file")
+    rip = os.environ.get("P22_RIPETIZIONE", "")
+    if CSV.exists() and not rip:
+        raise SystemExit("varianti.csv esiste gia': il registro e' in sola aggiunta; per una ripetizione dichiarata: P22_RIPETIZIONE=<motivo>")
     cm = commit()
     ora = lambda: datetime.now(timezone.utc).isoformat(timespec="seconds")
     pann = fb.Pannello.da_dati()
@@ -161,7 +162,7 @@ def esegui() -> dict:
     contr = {}
     for v in griglia():
         vn = v["nome"]
-        base = {"ora_utc": ora(), "prova": 22, "variante": vn, "parametri": json.dumps(v, ensure_ascii=False),
+        base = {"ora_utc": ora(), "prova": 22, "variante": vn, "note": ("RIPETIZIONE: " + rip) if rip else "", "parametri": json.dumps(v, ensure_ascii=False),
                 "scala_di_tempo": "giorni di borsa, entrata alla chiusura", "commit": cm, "seme": fb.SEME}
         try:
             if v["segnale"] == "PREMIO":
@@ -181,10 +182,10 @@ def esegui() -> dict:
             registra({**base, **{k: mm[k] for k in ("giorni", "inizio", "sharpe", "annuo_composto", "discesa_max", "t_robusto", "probabilita",
                                                      "beta", "sharpe_senza_costi", "costo_bp_giorno")},
                       "anni_non_positivi": ",".join(map(str, mm["anni_non_positivi"])), "esito": "calcolata",
-                      "note": "; ".join(mm["motivi"])})
+                      "note": (("RIPETIZIONE; " if rip else "") + "; ".join(mm["motivi"]))})
         except Exception as ex:
             errori.append(vn)
-            registra({**base, "esito": "FALLITA", "note": (str(ex) + " | " + traceback.format_exc(limit=3).replace("\n", " | "))[:400]})
+            registra({**base, "esito": "FALLITA", "note": ("RIPETIZIONE; " if rip else "") + (str(ex) + " | " + traceback.format_exc(limit=3).replace("\n", " | "))[:400]})
     # ---- conto delle prove (come la prova 18, N = 108)
     sh_tutti = [m["sharpe"] for m in miss.values()]
     n_var = len(sh_tutti)

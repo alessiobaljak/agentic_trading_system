@@ -102,7 +102,7 @@ def controlla_deposito(ev: Eventi, M: np.ndarray, n: int = 3000, seme: int = 22)
 
 
 # ------------------------------------------------------------------------------------------------ A: dopo gli utili
-def data_reazione(accettato: str) -> np.datetime64:
+def data_reazione(accettato: str, filed: str | None = None) -> np.datetime64:
     """Data del giorno di reazione: comunicato prima delle 16:00 (New York) in giorno feriale = quel giorno; dopo le 16:00 o nel fine settimana =
     il giorno feriale dopo (le feste si risolvono dopo, con le date di borsa del pannello; per gli anni prima del pannello si ignorano)."""
     t = pd.Timestamp(accettato)
@@ -111,6 +111,8 @@ def data_reazione(accettato: str) -> np.datetime64:
     g = np.datetime64(t.date(), "D")
     if (t.hour, t.minute) >= (16, 0):
         g = g + np.timedelta64(1, "D")
+    if filed is not None:      # 4 casi su 43.915: la data di deposito e' piu' tarda dell'accettazione -> si usa la piu' tarda (prudente)
+        g = max(g, np.datetime64(filed, "D"))
     while (g.astype("datetime64[D]").astype(int) + 3) % 7 >= 5:      # 0 = lunedi' (1970-01-01 era giovedi')
         g = g + np.timedelta64(1, "D")
     return g
@@ -124,7 +126,7 @@ def reazioni(dati: dict, pann, tutte: bool = False) -> dict[int, list[tuple[int,
     for j, (sub, _) in dati.items():
         viste = {}
         for modulo, items, filed, acc, num in sub:
-            g = data_reazione(acc)
+            g = data_reazione(acc, filed)
             if g < date[0] or g > date[-1]:
                 continue
             r = int(np.searchsorted(date, g, side="left"))
@@ -137,7 +139,7 @@ def reazioni(dati: dict, pann, tutte: bool = False) -> dict[int, list[tuple[int,
 def date_reazione_tutte(dati: dict) -> dict[int, list[np.datetime64]]:
     out = {}
     for j, (sub, _) in dati.items():
-        out[j] = sorted({data_reazione(acc) for modulo, items, filed, acc, num in sub})
+        out[j] = sorted({data_reazione(acc, filed) for modulo, items, filed, acc, num in sub})
     return out
 
 

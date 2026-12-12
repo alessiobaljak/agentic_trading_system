@@ -52,3 +52,6 @@ poche.
   d'asta quasi zero), la vigilia della Fed e le vigilie di festa (pochi eventi, da seguire in avanti).
 * Azioni piccole (prova 21, 252 strategie): nessuna regge; i costi più alti e i salti dei titoli piccoli sul lato venduto distruggono
   il premio. Totale al 12 dicembre: circa 1.400 strategie, nessuna passa.
+* **I riacquisti di azioni** (prova 22): il primo segnale pulito (nessun anno negativo, discesa −6%, beta 0) ma trovato fra 108 varianti e
+  con dati imperfetti (solo società quotate oggi). Prossimo passo: una prova nuova con dati puliti (anche le società uscite dalla borsa,
+  prezzi non aggiustati per la capitalizzazione), regole scritte prima, poi revisore e periodo chiuso.
