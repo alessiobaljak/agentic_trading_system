@@ -41,6 +41,10 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   2. la sessione scrive come il conto vero conterebbe il saldo (BFUSD più USDT) e cosa fa con l'USDT sotto zero;
   3. revisore del percorso degli ordini;
   4. ok del proprietario.
+* **12 dicembre**: **leva 3 scartata dal proprietario** («il 7% anno non è male se ho 100000 dollari da investire che non è il caso, io sto
+  cercando strategie come F5 dove ho punti percentuale ogni giorno»). **Da oggi l'ordine delle proposte**: prima le leve che sono
+  strategie e possono rendere decine di punti l'anno sul conto piccolo (6, 5, 8), poi i ritocchi dei costi (4, 7). Prossima proposta:
+  la 6 (F5 divisa in sette parti); lo scout riempie la 5 con idee nuove, anche dai video.
 
 ## La tabella, in ordine di guadagno atteso
 
@@ -48,7 +52,7 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
 |---|---|---|---|---|---|---|---|
 | 1 | **Accendere il conto vero (F5 al 300%) il prima possibile** | 795 / 7.950 | 0,67 | **532 / 5.320**; ogni mese di attesa ne costa **33 / 335** | sì: prove 174 e capitale finale; revisione del 27 novembre | proprietario (20 minuti + 3 scelte + «accendi»), correzioni del codice, revisioni | sessione 3-5 giorni (stima) + i dati; 11 gennaio 2027 se si aspettano i 28 giorni |
 | 2 | **Lo stop del conto guardato a fine settimana** (non dentro la settimana) per F5 al 300% | 85 / 850 | 0,25 (stima) | **21 / 213** | no: proposta della prova 174, mai fatta | regole scritte prima, prova, revisore, codice degli ordini, ok del proprietario | 2-3 giorni dopo i dati, poi revisione |
-| 3 | **Un interesse sui soldi della garanzia** (una moneta stabile di Binance che rende e vale come garanzia) | 30-50 / 300-500 (stima) | 0,35 (stima) | **14 / 140** | no (`--cerca BFUSD`: 0) | leggere le condizioni di Binance, codice + revisione, il proprietario cambia la modalità del conto | 2-4 giorni |
+| 3 | ~~**Un interesse sui soldi della garanzia**~~ **scartata dal proprietario il 12 dicembre** (una moneta stabile di Binance che rende e vale come garanzia) | 30-50 / 300-500 (stima) | 0,35 (stima) | **14 / 140** | no (`--cerca BFUSD`: 0) | leggere le condizioni di Binance, codice + revisione, il proprietario cambia la modalità del conto | 2-4 giorni |
 | 4 | **Ordini «solo nel libro»** (mai eseguiti subito a commissione piena) | fino a 12 / 117 | 0,4 (stima) | **5 / 47** | solo la stima massima, su G1 (backlog P33) | codice + revisione + riavvio con l'ok; misura sul demo | 1 giorno + 2 settimane di misura |
 | 5 | **Un'idea nuova della coda** (ognuna) | 100-200 / 1.000-2.000 (stima) | 0,03 | **3-6 / 30-60** | — | il flusso di sempre | giorni, dopo i dati |
 | 6 | **F5 divisa in sette parti**, ognuna ribilanciata in un giorno diverso | 40 / 400 (stima) | 0,10 (stima) | **4 / 40** | no (`--cerca` sfalsato, tranche, settimo: 0) | regole scritte prima e prova | 1-2 giorni dopo i dati |

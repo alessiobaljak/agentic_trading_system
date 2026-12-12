@@ -50,7 +50,7 @@ dell'11 dicembre 2026. Le regole proprie di un mercato (dati, spese, orari, cont
 * **Non si dichiara fatto ciò che non è verificato**: test non girati, passi saltati, numeri stimati si dicono.
 
 ## 4. Il metodo delle prove (uguale per ogni mercato)
-1. **Le idee vengono da ogni fonte**: studi, libri, forum di trader, dati mai usati, fatti visti nei giorni, idee del proprietario, idee
+1. **Le idee vengono da ogni fonte**: studi, libri, forum di trader, video, dati mai usati, fatti visti nei giorni, idee del proprietario, idee
    inventate; da manuale e fuori dagli schemi. Si mettono **in ordine di guadagno atteso** (guadagno se riesce × probabilità). Nessuna idea si
    scarta senza dati; resta senza prova solo se il dato non esiste (scritto quale e quanto costa).
 2. **Le regole si scrivono e si salvano prima di ogni calcolo**, con una riga nel registro dell'area; le ambiguità si chiudono prima.
@@ -141,3 +141,5 @@ Solo il proprietario, in modo esplicito. Il cambio lo scrive la sessione custode
   («nella dashboard vedo ancora trader AI, per favore pulisci anche quello da tutto»).
 * **11 dicembre 2026, mattina**: acceso il canale della macchina per area (sezione 6), dopo tre giri di revisione: cassetta per area, lista
   e utente separato fuori dal repository; i passi sulla macchina li fa il proprietario.
+* **12 dicembre 2026**: anche i video sono una fonte di idee (il proprietario: «tra le fonti di idee per favore aggiungi anche i video che
+  trovi online»); i guadagni detti nel video non sono una prova.
