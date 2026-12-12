@@ -3,6 +3,14 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## 11 dicembre 2026, 07:55 UTC: canale per aree acceso
+- **Il canale della macchina per aree** è committato (928f938) dopo tre giri di live-path-reviewer (APPROVE, `reviews/reports/2026-12-11-
+  canali-per-area-3.md`); la macchina risponde con il codice nuovo (`ops/results/0824`). Chiuso anche per le crypto il buco della lista
+  bianca come collegamento (C342). Rinviati: backlog P40. Regole comuni (sezione 6) e `ops/README.md` aggiornati.
+- **Dal proprietario sulla macchina**: cartella `/etc/trading-ops`, utente `azioni`, chiavi leggibili solo da root, via le vecchie copie
+  delle liste; poi la lista delle azioni (la propone la sessione azioni). Domande aperte del revisore nel rapporto.
+- `firebase-sa.json` e `data/` sulla macchina risultavano non ignorati da git: aggiunto il nome al `.gitignore`.
+
 ## 8 dicembre 2026, 01:40 UTC: due cose nuove
 - **Il proprietario**: «stai reagendo sempre alla mia domanda [...] quello che mi fa incazzare è che non arrivano da te». Cambiato il giro
   delle 08:17 (prompt della routine): ogni giorno la sessione prende da `docs/leve_di_profitto.md` la leva con il guadagno atteso più alto,

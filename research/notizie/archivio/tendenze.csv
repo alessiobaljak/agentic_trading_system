@@ -4034,3 +4034,78 @@ ora,posizione,id,sigla,nome,rango_capitalizzazione
 2026-12-11 06:13,13,zcash,ZEC,Zcash,11
 2026-12-11 06:13,14,quant-network,QNT,Quant,46
 2026-12-11 06:13,15,sui,SUI,Sui,32
+2026-12-11 08:18,1,evaa-protocol,EVAA,EVAA Protocol,958
+2026-12-11 08:18,2,apro,AT,Apro,425
+2026-12-11 08:18,3,bitcoin,BTC,Bitcoin,1
+2026-12-11 08:18,4,solana,SOL,Solana,7
+2026-12-11 08:18,5,bittensor,TAO,Bittensor,45
+2026-12-11 08:18,6,pudgy-penguins,PENGU,Pudgy Penguins,144
+2026-12-11 08:18,7,ethereum,ETH,Ethereum,2
+2026-12-11 08:18,8,monad,MON,Monad,162
+2026-12-11 08:18,9,fight-2,FIGHT,FIGHT,272
+2026-12-11 08:18,10,hyperliquid,HYPE,Hyperliquid,10
+2026-12-11 08:18,11,zetachain,ZETA,ZetaChain,371
+2026-12-11 08:18,12,starknet,STRK,Starknet,108
+2026-12-11 08:18,13,saturn,STRN,Saturn,893
+2026-12-11 08:18,14,zcash,ZEC,Zcash,11
+2026-12-11 08:18,15,fetch-ai,FET,Artificial Superintelligence Alliance,145
+2026-12-11 12:17,1,predict-fun,PREDICT,Predict.fun,178
+2026-12-11 12:17,2,bitcoin,BTC,Bitcoin,1
+2026-12-11 12:17,3,evaa-protocol,EVAA,EVAA Protocol,937
+2026-12-11 12:17,4,bitway,BTW,Bitway,26
+2026-12-11 12:17,5,pudgy-penguins,PENGU,Pudgy Penguins,141
+2026-12-11 12:17,6,apro,AT,Apro,402
+2026-12-11 12:17,7,pharos-network,PROS,Pharos,195
+2026-12-11 12:17,8,ethereum,ETH,Ethereum,2
+2026-12-11 12:17,9,nervos-network,CKB,Nervos Network,307
+2026-12-11 12:17,10,starknet,STRK,Starknet,111
+2026-12-11 12:17,11,algorand,ALGO,Algorand,68
+2026-12-11 12:17,12,pons,PONS,Pons,265
+2026-12-11 12:17,13,derive,DRV,Derive,116
+2026-12-11 12:17,14,solana,SOL,Solana,7
+2026-12-11 12:17,15,monad,MON,Monad,154
+2026-12-11 16:18,1,bitcoin,BTC,Bitcoin,1
+2026-12-11 16:18,2,bitway,BTW,Bitway,27
+2026-12-11 16:18,3,zcash,ZEC,Zcash,11
+2026-12-11 16:18,4,evaa-protocol,EVAA,EVAA Protocol,892
+2026-12-11 16:18,5,solana,SOL,Solana,7
+2026-12-11 16:18,6,predict-fun,PREDICT,Predict.fun,188
+2026-12-11 16:18,7,pudgy-penguins,PENGU,Pudgy Penguins,144
+2026-12-11 16:18,8,apro,AT,Apro,388
+2026-12-11 16:18,9,algorand,ALGO,Algorand,65
+2026-12-11 16:18,10,ripple,XRP,XRP,6
+2026-12-11 16:18,11,ethena,ENA,Ethena,55
+2026-12-11 16:18,12,near,NEAR,NEAR Protocol,23
+2026-12-11 16:18,13,pi-network,PI,Pi Network,87
+2026-12-11 16:18,14,bittensor,TAO,Bittensor,44
+2026-12-11 16:18,15,hyperliquid,HYPE,Hyperliquid,10
+2026-12-11 20:18,1,solana,SOL,Solana,7
+2026-12-11 20:18,2,bitway,BTW,Bitway,24
+2026-12-11 20:18,3,bitcoin,BTC,Bitcoin,1
+2026-12-11 20:18,4,zcash,ZEC,Zcash,11
+2026-12-11 20:18,5,pudgy-penguins,PENGU,Pudgy Penguins,144
+2026-12-11 20:18,6,ethereum,ETH,Ethereum,2
+2026-12-11 20:18,7,algorand,ALGO,Algorand,67
+2026-12-11 20:18,8,pearl-2,PEARL,Pearl,83
+2026-12-11 20:18,9,predict-fun,PREDICT,Predict.fun,177
+2026-12-11 20:18,10,near,NEAR,NEAR Protocol,23
+2026-12-11 20:18,11,venice-token,VVV,Venice Token,61
+2026-12-11 20:18,12,terra-luna,LUNC,Terra Luna Classic,137
+2026-12-11 20:18,13,chainlink,LINK,Chainlink,17
+2026-12-11 20:18,14,ripple,XRP,XRP,6
+2026-12-11 20:18,15,evaa-protocol,EVAA,EVAA Protocol,902
+2026-12-12 00:18,1,bitway,BTW,Bitway,24
+2026-12-12 00:18,2,pearl-2,PEARL,Pearl,81
+2026-12-12 00:18,3,pudgy-penguins,PENGU,Pudgy Penguins,143
+2026-12-12 00:18,4,hylo-usd,HYUSD,Hylo USD,901
+2026-12-12 00:18,5,cap-4,CAP,Cap,147
+2026-12-12 00:18,6,ethereum,ETH,Ethereum,2
+2026-12-12 00:18,7,evaa-protocol,EVAA,EVAA Protocol,919
+2026-12-12 00:18,8,quantus,QTC,Quantus,888
+2026-12-12 00:18,9,bitcoin,BTC,Bitcoin,1
+2026-12-12 00:18,10,solana,SOL,Solana,7
+2026-12-12 00:18,11,ripple,XRP,XRP,6
+2026-12-12 00:18,12,predict-fun,PREDICT,Predict.fun,179
+2026-12-12 00:18,13,mog-coin,MOG,Mog Coin,690
+2026-12-12 00:18,14,venice-token,VVV,Venice Token,61
+2026-12-12 00:18,15,lighter,LIT,Lighter,99

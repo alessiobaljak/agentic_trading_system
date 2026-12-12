@@ -27,6 +27,24 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   aspetta dal proprietario i 20 minuti, l'accettazione scritta del 300% e la scelta sui 28 giorni). Leva 2 **chiusa: no** (prova 183: il
   guadagno viene da un solo episodio, agosto 2026; tolto quello lo stop di oggi fa meglio). Prossima leva: la 3 (interesse sui soldi
   della garanzia).
+* **11 dicembre** (la sessione era ferma il 9 e il 10): leva 1 sempre ferma sulle decisioni del proprietario (`docs/da_fare_proprietario.md`).
+  **Leva 3 partita**: lette le condizioni di Binance su BFUSD. Cosa dicono (pagine lette oggi):
+  - il tasso lo decide Binance ogni giorno, mai sotto zero. La pagina di Binance, letta da un motore di ricerca senza data, dice 7,66% base
+    e 9,51% con il bonus a chi ha usato i future il giorno prima; al lancio era 29%. Il rendimento viene da coperture sul funding e dallo
+    staking di ETH (https://www.binance.com/en/futures/bfusd; FAQ dei tassi, 18 agosto 2025);
+  - vale come garanzia solo con la modalità «multi-assets», al «quasi 100%»; il numero preciso sulla pagina non si legge;
+  - si compra con USDT o USDC; il rimborso può essere ritardato fino a 7 giorni; si usa solo come garanzia dei future;
+  - non dicono: cosa succede al saldo USDT che va sotto zero in quella modalità, se c'è sul conto demo, i limiti per la Svizzera.
+  Al 7,66% su 1.000 USDT sono **circa 75 USDT l'anno** (stima: il tasso cambia ogni giorno e segue il funding, quindi scende proprio quando
+  il funding è basso). Serve solo con il conto vero acceso: il paper e il demo non pagano interessi. Prossimi passi:
+  1. il proprietario legge nell'app il tasso di oggi (Future → BFUSD) e se a lui, dalla Svizzera, BFUSD è aperto;
+  2. la sessione scrive come il conto vero conterebbe il saldo (BFUSD più USDT) e cosa fa con l'USDT sotto zero;
+  3. revisore del percorso degli ordini;
+  4. ok del proprietario.
+* **12 dicembre**: **leva 3 scartata dal proprietario** («il 7% anno non è male se ho 100000 dollari da investire che non è il caso, io sto
+  cercando strategie come F5 dove ho punti percentuale ogni giorno»). **Da oggi l'ordine delle proposte**: prima le leve che sono
+  strategie e possono rendere decine di punti l'anno sul conto piccolo (6, 5, 8), poi i ritocchi dei costi (4, 7). Prossima proposta:
+  la 6 (F5 divisa in sette parti); lo scout riempie la 5 con idee nuove, anche dai video.
 
 ## La tabella, in ordine di guadagno atteso
 
@@ -34,7 +52,7 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
 |---|---|---|---|---|---|---|---|
 | 1 | **Accendere il conto vero (F5 al 300%) il prima possibile** | 795 / 7.950 | 0,67 | **532 / 5.320**; ogni mese di attesa ne costa **33 / 335** | sì: prove 174 e capitale finale; revisione del 27 novembre | proprietario (20 minuti + 3 scelte + «accendi»), correzioni del codice, revisioni | sessione 3-5 giorni (stima) + i dati; 11 gennaio 2027 se si aspettano i 28 giorni |
 | 2 | **Lo stop del conto guardato a fine settimana** (non dentro la settimana) per F5 al 300% | 85 / 850 | 0,25 (stima) | **21 / 213** | no: proposta della prova 174, mai fatta | regole scritte prima, prova, revisore, codice degli ordini, ok del proprietario | 2-3 giorni dopo i dati, poi revisione |
-| 3 | **Un interesse sui soldi della garanzia** (una moneta stabile di Binance che rende e vale come garanzia) | 30-50 / 300-500 (stima) | 0,35 (stima) | **14 / 140** | no (`--cerca BFUSD`: 0) | leggere le condizioni di Binance, codice + revisione, il proprietario cambia la modalità del conto | 2-4 giorni |
+| 3 | ~~**Un interesse sui soldi della garanzia**~~ **scartata dal proprietario il 12 dicembre** (una moneta stabile di Binance che rende e vale come garanzia) | 30-50 / 300-500 (stima) | 0,35 (stima) | **14 / 140** | no (`--cerca BFUSD`: 0) | leggere le condizioni di Binance, codice + revisione, il proprietario cambia la modalità del conto | 2-4 giorni |
 | 4 | **Ordini «solo nel libro»** (mai eseguiti subito a commissione piena) | fino a 12 / 117 | 0,4 (stima) | **5 / 47** | solo la stima massima, su G1 (backlog P33) | codice + revisione + riavvio con l'ok; misura sul demo | 1 giorno + 2 settimane di misura |
 | 5 | **Un'idea nuova della coda** (ognuna) | 100-200 / 1.000-2.000 (stima) | 0,03 | **3-6 / 30-60** | — | il flusso di sempre | giorni, dopo i dati |
 | 6 | **F5 divisa in sette parti**, ognuna ribilanciata in un giorno diverso | 40 / 400 (stima) | 0,10 (stima) | **4 / 40** | no (`--cerca` sfalsato, tranche, settimo: 0) | regole scritte prima e prova | 1-2 giorni dopo i dati |

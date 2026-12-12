@@ -50,7 +50,7 @@ dell'11 dicembre 2026. Le regole proprie di un mercato (dati, spese, orari, cont
 * **Non si dichiara fatto ciò che non è verificato**: test non girati, passi saltati, numeri stimati si dicono.
 
 ## 4. Il metodo delle prove (uguale per ogni mercato)
-1. **Le idee vengono da ogni fonte**: studi, libri, forum di trader, dati mai usati, fatti visti nei giorni, idee del proprietario, idee
+1. **Le idee vengono da ogni fonte**: studi, libri, forum di trader, video, dati mai usati, fatti visti nei giorni, idee del proprietario, idee
    inventate; da manuale e fuori dagli schemi. Si mettono **in ordine di guadagno atteso** (guadagno se riesce × probabilità). Nessuna idea si
    scarta senza dati; resta senza prova solo se il dato non esiste (scritto quale e quanto costa).
 2. **Le regole si scrivono e si salvano prima di ogni calcolo**, con una riga nel registro dell'area; le ambiguità si chiudono prima.
@@ -73,9 +73,13 @@ suo mercato e ne è la sessione principale: dirige, implementa, salva.
 * **Ogni area ha i suoi servizi** sulla macchina (un servizio di sistema per area, con il nome dell'area), la sua cartella e le sue
   chiavi. Nessuna area legge, ferma, riavvia o cambia i servizi, i file o le chiavi di un'altra.
 * **Le sessioni non entrano mai sulla macchina**: scrivono una richiesta nel repository e l'agente della macchina, ogni minuto, la esegue
-  solo se il comando è nella **lista bianca locale** (fuori dal repository) e scrive la risposta. Oggi il canale è `ops/requests/` →
-  `ops/results/` e serve le crypto. **Per le altre aree è da attivare** con il proprietario sulla macchina: una cartella di richieste per
-  area (`ops/<area>/requests/`) e una lista bianca per area, così una richiesta può nominare solo i comandi della sua area.
+  solo se il comando è nella **lista bianca locale** (fuori dal repository) e scrive la risposta. Le crypto usano `ops/requests/` →
+  `ops/results/`. **Ogni altra area ha la sua cassetta** (dall'11 dicembre 2026, `scripts/ops_agent.py`): `ops/aree/<area>/requests/` →
+  `ops/aree/<area>/results/`. Una richiesta dell'area può nominare solo le voci della **sua** lista, `/etc/trading-ops/allowlist.<area>`
+  sulla macchina, che scrive il proprietario (la sessione propone le voci in un file suo, per esempio `<area>/servizio/allowlist.esempio`).
+  I comandi dell'area girano con il **suo utente di sistema** (`/etc/trading-ops/utente.<area>`, mai root) e senza le chiavi delle altre
+  aree; le sue chiavi stanno in `/etc/trading-ops/env.<area>`. Senza lista o senza utente ogni richiesta dell'area viene rifiutata.
+  Un nome di richiesta per area: `NNNN-<giorno>-<cosa>.req`, una riga, con il nome della voce e gli argomenti.
 * **Riavvii solo con l'ok del proprietario**, mai nelle ore in cui il servizio decide (crypto: mai fra le 23:30 e le 01:45 UTC). Gli
   aggiornamenti automatici della macchina hanno riavviato il bot il 10 dicembre 2026 (backlog P39): da regolare.
 * **Ogni area che opera un conto (demo o vero) lo fa girare sulla macchina**, con un suo servizio e un suo timer, come il bot delle crypto:
@@ -135,3 +139,7 @@ Solo il proprietario, in modo esplicito. Il cambio lo scrive la sessione custode
   il setup di tutto server, alpaca»).
 * **11 dicembre 2026, mattina**: tolte l'area del trading con l'intelligenza artificiale e la sua scheda, su richiesta del proprietario
   («nella dashboard vedo ancora trader AI, per favore pulisci anche quello da tutto»).
+* **11 dicembre 2026, mattina**: acceso il canale della macchina per area (sezione 6), dopo tre giri di revisione: cassetta per area, lista
+  e utente separato fuori dal repository; i passi sulla macchina li fa il proprietario.
+* **12 dicembre 2026**: anche i video sono una fonte di idee (il proprietario: «tra le fonti di idee per favore aggiungi anche i video che
+  trovi online»); i guadagni detti nel video non sono una prova.

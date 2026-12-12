@@ -33,6 +33,7 @@ from __future__ import annotations
 import os
 import re
 import shlex
+import stat
 import subprocess
 import time
 from typing import Optional
@@ -41,6 +42,19 @@ APP_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REQ_DIR = os.path.join(APP_DIR, "ops", "requests")
 RES_DIR = os.path.join(APP_DIR, "ops", "results")
 ALLOWLIST = os.path.join(APP_DIR, "ops", "allowlist")
+# I CANALI PER AREA (regole comuni dell'11 dicembre 2026, punto 6). Le crypto restano dove sono
+# (`ops/requests` -> `ops/results`, lista bianca `ops/allowlist`); ogni altra area ha la sua cassetta
+# `ops/aree/<area>/requests` -> `ops/aree/<area>/results` e la SUA lista bianca (in OPS_ETC, qui sotto).
+# Una richiesta di un'area puo' nominare solo le voci della
+# lista della sua area: la cassetta delle azioni non puo' chiedere i comandi del bot delle crypto.
+AREE_DIR = os.path.join(APP_DIR, "ops", "aree")
+AREA_RE = re.compile(r"[a-z][a-z0-9_]{1,30}")       # si usa con fullmatch: niente a capo finale (revisione C336)
+# Le liste bianche e gli utenti delle AREE stanno FUORI dal repository (revisione dell'11 dicembre 2026, C332 e C335): git non le
+# puo' sovrascrivere e un file lasciato in ops/ non diventa la lista di nessuno. Per ogni area: `<OPS_ETC>/allowlist.<area>` (la lista)
+# e `<OPS_ETC>/utente.<area>` (l'utente di sistema separato con cui girano i suoi comandi: senza, i comandi dell'area non girano, C331);
+# facoltativo `<OPS_ETC>/env.<area>` (righe NOME=valore, l'unico ambiente oltre a PATH, HOME, LANG e TZ).
+OPS_ETC = os.getenv("OPS_ETC", "/etc/trading-ops")
+MAX_RICHIESTA = 4096                                  # byte letti al massimo da una richiesta (C330)
 
 # argomenti ammessi: niente spazi, niente metacaratteri, niente percorsi risalenti.
 ARG_RE = re.compile(r"^[A-Za-z0-9._:=/@+-]+$")
@@ -217,13 +231,13 @@ def resolve(req_text: str, allow: dict) -> tuple[Optional[list], str]:
     return shlex.split(entry["cmd"]) + args, ""
 
 
-def run(cmd: list, timeout: float = TIMEOUT_S) -> dict:
+def run(cmd: list, timeout: float = TIMEOUT_S, env: Optional[dict] = None) -> dict:
     """Esegue SENZA shell: `;`, pipe e backtick non hanno potere. Un timeout scaduto
-    e' un esito, non un'eccezione — la risposta deve tornare comunque."""
+    e' un esito, non un'eccezione — la risposta deve tornare comunque. `env` (per le aree) sostituisce tutto l'ambiente."""
     t0 = time.time()
     try:
         p = subprocess.run(cmd, cwd=APP_DIR, capture_output=True, text=True,
-                           timeout=timeout)
+                           timeout=timeout, env=env)
         out = (p.stdout or "") + (("\n--- stderr ---\n" + p.stderr) if p.stderr else "")
         return {"code": p.returncode, "output": out, "seconds": time.time() - t0}
     except subprocess.TimeoutExpired as exc:
@@ -241,9 +255,10 @@ def render(name: str, req_text: str, cmd: Optional[list], refusal: str,
     due divergessero, leggere il secondo darebbe una falsa sicurezza."""
     L = [f"# {name}", "", f"_eseguito: {when}_", ""]
     key, args = parse_request(req_text)
-    L.append(f"**richiesta:** `{key}`" + (f" `{' '.join(args)}`" if args else ""))
+    # anche richiesta e motivo del rifiuto passano dall'oscuramento: una richiesta e' un testo che finisce nel repository pubblico (C330)
+    L.append(redact(f"**richiesta:** `{key}`" + (f" `{' '.join(args)}`" if args else "")))
     if refusal:
-        L += ["", f"**RIFIUTATA:** {refusal}", ""]
+        L += ["", redact(f"**RIFIUTATA:** {refusal}"), ""]
         return "\n".join(L)
     L += [f"**eseguito:** `{' '.join(cmd or [])}`",
           f"**esito:** codice {result['code']} in {result['seconds']:.1f}s", "",
@@ -252,15 +267,150 @@ def render(name: str, req_text: str, cmd: Optional[list], refusal: str,
     return "\n".join(L)
 
 
-def pending() -> list:
+def _cartella_sicura(percorso: str) -> bool:
+    """Una cartella del canale vale solo se e' una cartella vera dentro `ops/` e nessun pezzo del percorso, da lei fino a `ops/`
+    compresa, e' un collegamento (C330): un collegamento farebbe leggere o scrivere altrove sulla macchina."""
+    base = os.path.abspath(os.path.join(APP_DIR, "ops"))
+    p = os.path.abspath(percorso)
+    if not (p == base or p.startswith(base + os.sep)) or not os.path.isdir(p):
+        return False
+    while True:
+        if os.path.islink(p):
+            return False
+        if p == base:
+            return True
+        p = os.path.dirname(p)
+
+
+def pending(req_dir: str = REQ_DIR, res_dir: str = RES_DIR) -> list:
     """Richieste senza risposta. Il file di risposta E' lo stato: niente database,
     niente marcatori da tenere allineati, e un riavvio non perde nulla."""
-    try:
-        reqs = sorted(f for f in os.listdir(REQ_DIR) if not f.startswith("."))
-    except FileNotFoundError:
+    if os.path.exists(req_dir) and not _cartella_sicura(req_dir):
+        print(f"[ops] {os.path.relpath(req_dir, APP_DIR)} non e' una cartella vera dentro ops/: la salto")
         return []
-    done = set(os.listdir(RES_DIR)) if os.path.isdir(RES_DIR) else set()
+    try:
+        reqs = sorted(f for f in os.listdir(req_dir) if not f.startswith("."))
+    except (FileNotFoundError, NotADirectoryError):
+        return []
+    done = set(os.listdir(res_dir)) if _cartella_sicura(res_dir) else set()
     return [f for f in reqs if f"{os.path.splitext(f)[0]}.md" not in done]
+
+
+def leggi_richiesta(percorso: str) -> tuple[str, str]:
+    """(testo, motivo del rifiuto). Si legge solo un file normale, senza seguire collegamenti, al massimo MAX_RICHIESTA byte: un
+    collegamento alle chiavi finirebbe altrimenti nella risposta pubblica (C330)."""
+    try:
+        fd = os.open(percorso, os.O_RDONLY | getattr(os, "O_NOFOLLOW", 0))
+    except OSError as exc:
+        return "", f"richiesta non leggibile come file normale ({type(exc).__name__}): non si apre"
+    try:
+        import stat
+        if not stat.S_ISREG(os.fstat(fd).st_mode):
+            return "", "la richiesta non e' un file normale: non si apre"
+        dati = os.read(fd, MAX_RICHIESTA + 1)
+    finally:
+        os.close(fd)
+    if len(dati) > MAX_RICHIESTA:
+        return "", f"richiesta piu' lunga di {MAX_RICHIESTA} byte: non si esegue"
+    return dati.decode("utf-8", errors="replace"), ""
+
+
+def canali() -> list:
+    """(area, cartella delle richieste, cartella delle risposte, lista bianca) di ogni canale: prima le crypto (lista `ops/allowlist`,
+    com'era), poi ogni `ops/aree/<area>/requests` con un nome d'area valido e la lista dell'area FUORI dal repository (`OPS_ETC`)."""
+    out = [("crypto", REQ_DIR, RES_DIR, ALLOWLIST)]
+    if not _cartella_sicura(AREE_DIR):
+        return out
+    try:
+        nomi = sorted(os.listdir(AREE_DIR))
+    except OSError:
+        return out
+    for area in nomi:
+        req = os.path.join(AREE_DIR, area, "requests")
+        if not AREA_RE.fullmatch(area) or area == "crypto":
+            print(f"[ops] ops/aree/{area!r}: nome d'area non valido, la salto")
+            continue
+        if _cartella_sicura(req):
+            out.append((area, req, os.path.join(AREE_DIR, area, "results"), os.path.join(OPS_ETC, f"allowlist.{area}")))
+    return out
+
+
+def carica_lista(percorso: str) -> tuple[Optional[dict], str]:
+    """(voci, avviso); voci None = oggi non si sa se la lista vale (git non risponde): il canale si salta senza rispondere, e la
+    richiesta resta per il giro dopo (C333). La lista vale solo se sta sulla macchina e NON nel repository: una lista committata la
+    potrebbe scrivere chiunque possa committare (prima proprieta' del canale), quindi se git la traccia si rifiuta tutto. Senza lista
+    si rifiuta tutto (comportamento voluto)."""
+    if not os.path.lexists(percorso):
+        return {}, ("nessuna lista bianca per questo canale: ogni richiesta viene rifiutata (e' il comportamento voluto: senza "
+                    "approvazione esplicita non si esegue nulla)")
+    rifiuto = ("la lista bianca di questo canale e' un collegamento o non e' un file normale: non vale, rifiuto tutto (C342)")
+    if os.path.islink(percorso):
+        return {}, rifiuto
+    p = os.path.abspath(percorso)
+    radice = os.path.abspath(APP_DIR)
+    if p == radice or p.startswith(radice + os.sep):
+        # dentro il repository: la cartella deve essere vera (niente collegamenti fino a ops/) e il controllo di git si fa sul percorso
+        # COSI' COM'E', non su quello risolto (C342); solo il codice 1 vuol dire «non tracciata» (C333)
+        if not _cartella_sicura(os.path.dirname(p)):
+            return {}, rifiuto
+        code, _ = _git("ls-files", "--error-unmatch", "--", os.path.relpath(p, radice))
+        if code == 0:
+            return {}, ("la lista bianca di questo canale e' nel repository: non vale, rifiuto tutto (deve stare solo sulla macchina, "
+                        "ignorata da git)")
+        if code != 1:
+            return None, "git non risponde: non so se la lista e' nel repository, salto il canale per questo giro"
+    try:
+        fd = os.open(p, os.O_RDONLY | getattr(os, "O_NOFOLLOW", 0))
+    except OSError:
+        return {}, rifiuto
+    with os.fdopen(fd, "rb") as f:
+        if not stat.S_ISREG(os.fstat(f.fileno()).st_mode):
+            return {}, rifiuto
+        return parse_allowlist(f.read(1_000_000).decode("utf-8", "replace")), ""
+
+
+def _scrivi(percorso: str, testo: str) -> None:
+    """Scrive un file dell'agente (risposta, battito) senza mai seguire un collegamento: un collegamento committato al posto del file
+    farebbe riscrivere a root un file qualunque, per esempio le chiavi (C344). Il collegamento si toglie (si toglie solo lui)."""
+    if os.path.islink(percorso):
+        os.unlink(percorso)
+    fd = os.open(percorso, os.O_WRONLY | os.O_CREAT | os.O_TRUNC | getattr(os, "O_NOFOLLOW", 0), 0o644)
+    with os.fdopen(fd, "w", encoding="utf-8") as f:
+        f.write(testo)
+
+
+def _utente_area(area: str) -> str:
+    """L'utente di sistema separato di un'area (C331), da `<OPS_ETC>/utente.<area>`; vuoto se non c'e', se non esiste sulla macchina o
+    se e' root (C345)."""
+    try:
+        with open(os.path.join(OPS_ETC, f"utente.{area}"), encoding="utf-8") as f:
+            u = f.read().strip()
+    except OSError:
+        return ""
+    if not re.fullmatch(r"[a-z_][a-z0-9_-]{0,31}", u):
+        return ""
+    try:
+        import pwd
+        return "" if pwd.getpwnam(u).pw_uid == 0 else u
+    except (KeyError, ImportError):
+        return ""
+
+
+def _ambiente_area(area: str) -> dict:
+    """L'ambiente ridotto di un comando di un'area (C331): niente delle chiavi dell'agente, solo il minimo e il file dell'area."""
+    env = {k: os.environ[k] for k in ("PATH", "LANG", "TZ") if k in os.environ}
+    env["HOME"] = "/nonexistent"
+    try:
+        with open(os.path.join(OPS_ETC, f"env.{area}"), encoding="utf-8") as f:
+            for riga in f:
+                riga = riga.strip()
+                if riga and not riga.startswith("#") and "=" in riga:
+                    k, v = riga.split("=", 1)
+                    if re.fullmatch(r"[A-Z_][A-Z0-9_]*", k.strip()):
+                        env[k.strip()] = v.strip()
+    except OSError:
+        pass
+    return env
 
 
 GIT_TIMEOUT_S = float(os.getenv("OPS_GIT_TIMEOUT_S", "120"))
@@ -401,12 +551,11 @@ def write_heartbeat(branch: str, pendenti: int, now: float) -> None:
     lo vedano senza leggere il repo."""
     from datetime import datetime, timezone
     quando = datetime.fromtimestamp(now, timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    with open(HEARTBEAT, "w", encoding="utf-8") as f:
-        f.write(f"# agente ops: vivo\n\n_ultimo giro: {quando}_\n\n"
-                f"- ramo: `{branch}`\n"
-                f"- richieste in attesa: {pendenti}\n\n"
-                f"Se questa data smette di avanzare, il canale e' caduto: da fuori\n"
-                f"il silenzio non si distinguerebbe da 'niente da fare'.\n")
+    _scrivi(HEARTBEAT, f"# agente ops: vivo\n\n_ultimo giro: {quando}_\n\n"
+                       f"- ramo: `{branch}`\n"
+                       f"- richieste in attesa: {pendenti}\n\n"
+                       f"Se questa data smette di avanzare, il canale e' caduto: da fuori\n"
+                       f"il silenzio non si distinguerebbe da 'niente da fare'.\n")
     battito_firebase(branch, pendenti, now)
 
 
@@ -481,9 +630,19 @@ def push_pending(branch: str) -> bool:
     evasa e si usciva subito, e quella risposta non sarebbe mai piu' partita.
     """
     # risposte scritte ma mai committate (e il battito, se aggiornato)
-    code, out = _git("status", "--porcelain", "--", "ops/results", "ops/heartbeat.md")
+    # solo cartelle che esistono: un percorso che non c'e' fa fallire tutto il `git add`, e allora non partirebbe
+    # nessuna risposta, nemmeno quelle delle crypto
+    aree = []
+    if _cartella_sicura(AREE_DIR):
+        for area in sorted(os.listdir(AREE_DIR)):
+            res = os.path.join(AREE_DIR, area, "results")
+            if AREA_RE.fullmatch(area) and _cartella_sicura(res):
+                aree.append(os.path.relpath(res, APP_DIR))
+    percorsi = ["ops/results", "ops/heartbeat.md"] + aree
+    percorsi = [p for p in percorsi if os.path.exists(os.path.join(APP_DIR, p))] or ["ops/heartbeat.md"]
+    code, out = _git("status", "--porcelain", "--", *percorsi)
     if code == 0 and out.strip():
-        _git("add", "ops/results", "ops/heartbeat.md")
+        _git("add", "--", *percorsi)
         _git("-c", "user.email=ops@localhost", "-c", "user.name=ops-agent",
              "commit", "-m", "ops: risposte e battito [skip ci]")
 
@@ -513,6 +672,45 @@ def _git_hint() -> str:
                 f"servizio non puo' rispondere a una richiesta di password. Salvale "
                 f"una volta con: git config credential.helper store && git push")
     return f" (HOME={home})"
+
+
+def elabora(area: str, req_dir: str, res_dir: str, lista: str, nomi: list) -> None:
+    """Le richieste di un canale, ognuna con la lista bianca della SUA area; i comandi delle aree (non delle crypto) girano con un
+    utente separato e un ambiente ridotto, o non girano (C331)."""
+    from datetime import datetime, timezone
+    allow, avviso = carica_lista(lista)
+    if allow is None:
+        print(f"[ops] {area}: {avviso}")
+        return
+    if avviso:
+        print(f"[ops] {area}: {avviso}")
+    utente = "" if area == "crypto" else _utente_area(area)
+    if not os.path.isdir(res_dir):
+        os.makedirs(res_dir, exist_ok=True)
+    if not _cartella_sicura(res_dir):
+        print(f"[ops] {area}: la cartella delle risposte non e' una cartella vera dentro ops/: salto il canale")
+        return
+    for name in nomi:
+        req_text, refusal = leggi_richiesta(os.path.join(req_dir, name))
+        cmd = None
+        if not refusal:
+            cmd, refusal = resolve(req_text, allow)
+            if avviso and not allow and refusal != "richiesta vuota":
+                refusal = avviso
+            if cmd and area != "crypto":
+                if not utente:
+                    cmd, refusal = None, (f"l'area «{area}» non ha ancora un utente di sistema separato sulla macchina: i suoi comandi "
+                                          f"non girano (regole comuni, punto 6)")
+                elif os.geteuid() != 0:
+                    cmd, refusal = None, ("l'agente della macchina non gira come root: non puo' passare all'utente dell'area, i comandi "
+                                          "delle aree non girano (C343)")
+                else:
+                    cmd = ["runuser", "-u", utente, "--"] + cmd
+        print(f"[ops] {area}/{name}: " + (f"RIFIUTATA ({refusal})" if refusal else " ".join(cmd)))
+        res = run(cmd, env=_ambiente_area(area) if area != "crypto" else None) if cmd else None
+        when = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+        body = render(name, req_text, cmd, refusal, res, when)
+        _scrivi(os.path.join(res_dir, f"{os.path.splitext(name)[0]}.md"), body)
 
 
 def main() -> int:
@@ -546,7 +744,12 @@ def main() -> int:
         print(f"[ops] niente avanzamento veloce ({out.strip()[:120]}){_git_hint()}")
         riconcilia(branch)
 
-    todo = pending()
+    try:
+        lavoro = [(c, pending(c[1], c[2])) for c in canali()]
+    except Exception as exc:  # noqa: BLE001  (il battito e la spedizione vanno fatti comunque, C334)
+        print(f"[ops] canali non letti ({type(exc).__name__}): solo le crypto in questo giro")
+        lavoro = [(c, pending(c[1], c[2])) for c in canali()[:1]]
+    todo = [n for _, nomi in lavoro for n in nomi]
     # il battito PRIMA di qualunque uscita anticipata: e' proprio nei giri senza
     # lavoro che serve dire "sono vivo".
     try:
@@ -564,29 +767,12 @@ def main() -> int:
         # risultato ne' un errore. Il tentativo di spedizione va fatto SEMPRE.
         push_pending(branch)
         return 0
-    allow = {}
-    if os.path.exists(ALLOWLIST):
-        with open(ALLOWLIST, encoding="utf-8") as f:
-            allow = parse_allowlist(f.read())
-    else:
-        print(f"[ops] nessuna lista bianca in {ALLOWLIST}: ogni richiesta verra' "
-              f"rifiutata (e' il comportamento voluto: senza approvazione esplicita "
-              f"non si esegue nulla)")
-
-    os.makedirs(RES_DIR, exist_ok=True)
-    from datetime import datetime, timezone
-    for name in todo:
-        with open(os.path.join(REQ_DIR, name), encoding="utf-8") as f:
-            req_text = f.read()
-        cmd, refusal = resolve(req_text, allow)
-        print(f"[ops] {name}: " + (f"RIFIUTATA ({refusal})" if refusal
-                                   else " ".join(cmd)))
-        res = run(cmd) if cmd else None
-        when = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-        body = render(name, req_text, cmd, refusal, res, when)
-        with open(os.path.join(RES_DIR, f"{os.path.splitext(name)[0]}.md"), "w",
-                  encoding="utf-8") as f:
-            f.write(body)
+    for (area, req_dir, res_dir, lista), nomi in lavoro:
+        if nomi:
+            try:
+                elabora(area, req_dir, res_dir, lista, nomi)
+            except Exception as exc:  # noqa: BLE001  (un canale rotto non ferma gli altri, C334)
+                print(f"[ops] {area}: canale saltato per un errore ({type(exc).__name__}: {str(exc)[:160]})")
 
     # 2) rimanda indietro le risposte. `[skip ci]` per non innescare workflow.
     # UN SOLO PUNTO che committa e spedisce, usato sia qui sia nei giri senza

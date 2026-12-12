@@ -286,6 +286,23 @@ meglio cambiare tutte le strategie attuali a 300%? Come se fino a ieri era 200 e
   resta su F5 al 300%: il codice lo fa già, perché legge i pesi del paper di F5. Ha chiesto poi cosa succederebbe aprendolo subito con 250
   dollari: oggi non partirebbe (minimo di 500 USDT nel codice, ancora da confermare da lui) e mancano i passi dell'accensione.
 
+## 12 dicembre 2026: il conto vero parte al 300%
+Le parole del proprietario: «si parte al 300%, confermi che F5 da lunedi sarà al 300% in paper?». Il conto vero (spento) partirà con F5 al
+300% e non al 200% proposto dalla revisione dell'8 dicembre (`audits/reports/2026-12-08-F5_300_CONTO_VERO.md`): sul passato il 300% tocca lo
+stop entro un anno nel 27% delle partenze, il 200% mai; un anno tipico ×1,68 contro ×1,47. Il codice è già al 300% (decisione del 7
+dicembre). Restano sue: la regola dopo uno stop e il tetto per moneta (`docs/da_fare_proprietario.md`).
+
+## 12 dicembre 2026: niente BFUSD, prima le strategie; anche i video
+Le parole del proprietario, dopo la proposta del mattino dell'11 dicembre (l'interesse sulla garanzia con BFUSD, circa 7% l'anno): «La
+proposta su BFUSD per ora scartala, il 7% anno non è male se ho 100000 dollari da investire che non è il caso, io sto cercando strategie
+come F5 dove ho punti percentuale ogni giorno ... una cosa tra la fonti di idee per favore aggiungi anche i video che trovi online». Cosa
+cambia:
+* La leva dell'interesse sulla garanzia (BFUSD) è scartata per ora; il conto vero resta in USDT, senza «multi-assets».
+* Le proposte del giro delle 08:17 mettono prima le strategie che possono rendere decine di punti l'anno sul conto piccolo (idee nuove,
+  varianti di F5 e G1); i ritocchi dei costi e i rendimenti fissi vengono dopo (`docs/leve_di_profitto.md`).
+* Anche i video (YouTube e simili) sono una fonte di idee; i guadagni detti nel video non contano come prova
+  (`.claude/agents/strategy-scout.md`, `REGOLE_COMUNI.md` sezione 4).
+
 ## 11 dicembre 2026: le idee da ogni fonte, anche da manuale
 Le parole del proprietario, dopo aver letto nello schema degli agenti che dal 21 novembre lo scout non proponeva idee da manuale: «Che
 cazzo ho letto dal 21 non porti idee da manuale? E chi ti ha detto di non farlo, io ti ho solo chiesto di pensare anche fuori dagli schemi

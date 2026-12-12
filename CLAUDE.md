@@ -88,7 +88,8 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
   90% per moneta). Gli eventi restano com'erano. Dalla prima decisione dopo il riavvio (G1 a mezzanotte, F5 il lunedì).
 * **11 dicembre**: «io ti ho solo chiesto di pensare anche fuori dagli schemi, non SOLO [...] le tue idee devono venire anche da fonti come
   papers, books, forum oppure inventarle tu»: le idee nuove vengono da ogni fonte (studi, libri, forum di trader, dati, idee inventate dalla
-  sessione), da manuale e fuori dagli schemi, in ordine di guadagno atteso (`docs/leve_di_profitto.md`, `.claude/agents/strategy-scout.md`).
+  sessione; dal 12 dicembre anche i video), da manuale e fuori dagli schemi, in ordine di guadagno atteso (`docs/leve_di_profitto.md`,
+  `.claude/agents/strategy-scout.md`).
   Lo stesso giorno, **il periodo chiuso**: le prove dalla 184 si calcolano e si giudicano solo fino al 31 dicembre 2024; dal 1° gennaio 2025
   il periodo resta chiuso per ogni idea e si apre una volta sola per la prova che ha passato esame e revisione, con lo stesso codice, prima
   del paper o del demo (`research/VAULT.md`, `research/src/vault.py`, `tests/test_vault.py`).
@@ -102,6 +103,10 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
   «Sì procedi»: niente sconto per il numero delle prove; un'idea passa se batte lo SPY con probabilità almeno 0,80 sui suoi dati del
   2016-2024 e poi batte lo SPY anche sui suoi dati chiusi (2025-settembre 2026); il revisore controlla il programma, non l'idea
   (`stock/METODO.md` sezione 1).
+* **12 dicembre**: «La proposta su BFUSD per ora scartala [...] io sto cercando strategie come F5 dove ho punti percentuale ogni giorno»:
+  l'interesse sulla garanzia è scartato; le proposte del mattino mettono prima le strategie che rendono punti percentuali, poi i ritocchi
+  dei costi; anche i video sono una fonte di idee (`docs/leve_di_profitto.md`, `.claude/agents/strategy-scout.md`). Lo stesso giorno: «si
+  parte al 300%»: il conto vero (spento) partirà con F5 al 300%, non al 200% proposto dalla revisione dell'8 dicembre.
 
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e

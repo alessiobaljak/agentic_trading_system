@@ -30,13 +30,13 @@ Tre scelte sue (4-5 dicembre), con la proposta della sessione:
 
 Tre decisioni dalla revisione dell'8 dicembre (`audits/reports/2026-12-08-F5_300_CONTO_VERO.md`), con la proposta della sessione:
 - **300% o 200% per partire?** Sul passato, partendo in un lunedì qualunque, il 300% tocca lo stop entro un anno nel 27% dei casi; il
-  200% mai. Un anno tipico: ×1,68 al 300%, ×1,47 al 200%. Proposta: partire al 200% e passare al 300% dopo il primo mese senza
-  sorprese (decisione sua del 7 dicembre: 300%).
+  200% mai. Un anno tipico: ×1,68 al 300%, ×1,47 al 200%. **Deciso il 12 dicembre: si parte al 300%** («si parte al 300%»).
 - **Dopo uno stop**: si riparte il lunedì dopo (regola scritta) o decide lui ogni volta? Dal 2021 il 300% fa +6.337% ripartendo dopo 3
   giorni, +3.849% dopo 28, +3,8% senza ripartire mai. Proposta: regola scritta, il lunedì dopo.
 - **Una moneta sola** può pesare fino al 65% del conto al 300% (limite di oggi 90%): un +55% di quella moneta porta allo stop. Proposta:
   tetto al 40% per moneta (da provare prima sul passato).
-- Accettazione scritta di ciò che il 300% sfora (probabilità 0,68 contro 0,80, 3 stop contro 2), se resta al 300%.
+- Accettazione scritta di ciò che il 300% sfora (probabilità 0,68 contro 0,80, 3 stop contro 2): data con la scelta del 300% il 12
+  dicembre; nella risposta gli è stato ripetuto che sul passato una partenza su quattro tocca lo stop entro un anno.
 
 ## Cosa fa la sessione nel frattempo (senza aspettare)
 Le correzioni rimaste per l'accensione (backlog P36: il secondo prelievo nella stessa settimana, il file del capitale con un prelievo,
@@ -45,3 +45,5 @@ la chiave di amministratore di Firebase (problema 54), la prova della chiusura �
 
 ## Altre cose aperte
 - Nessuna spesa per ora (4 dicembre): niente servizi a pagamento.
+- **Canale della macchina per le azioni** (11 dicembre): il blocco di comandi sulla macchina (cartella `/etc/trading-ops`, utente `azioni`,
+  chiavi leggibili solo da root). Sblocca i comandi della sessione azioni sulla macchina.
