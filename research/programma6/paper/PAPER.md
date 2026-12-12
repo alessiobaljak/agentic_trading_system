@@ -1,6 +1,6 @@
 # Programma 6 — il paper delle candidate
 
-Regole in `REGOLE.md` (scritte il 19 ottobre 2026, prima dei dati nuovi). Dati fino al **2026-12-09**.
+Regole in `REGOLE.md` (scritte il 19 ottobre 2026, prima dei dati nuovi). Dati fino al **2026-12-10**.
 Periodo P: giorni dal 20 ottobre 2026 (A1), settimane dal 26 ottobre 2026 (F2, C1). Verdetto a 52 e 104 settimane, mai prima.
 
 | Candidata | Periodi nel periodo P | Rendimento totale | Sharpe da quando è partita |
@@ -20,11 +20,11 @@ Periodo P: giorni dal 20 ottobre 2026 (A1), settimane dal 26 ottobre 2026 (F2, C
 | M7 + M8 a rischio uguale (informazione) | 6 | -11.85% | -3.03 |
 | F5 + M7 + K2 a rischio uguale (informazione) | 6 | +3.60% | 1.66 |
 | EWIL (informazione, dal 2 novembre) | 5 | -29.28% | -4.87 |
-| HLI (informazione, dal 2 novembre) | 37 | -4.56% | -2.12 |
-| G1 sulle stesse monete di HLI (informazione, dal 2 novembre) | 37 | +30.75% | 8.98 |
-| DXI (informazione, dal 2 novembre) | 37 | +17.84% | 5.26 |
-| G1 sulle stesse monete di DXI (informazione, dal 2 novembre) | 37 | +30.05% | 8.63 |
-| A1 | 51 | -2.05% | -4.27 |
+| HLI (informazione, dal 2 novembre) | 38 | -5.11% | -2.35 |
+| G1 sulle stesse monete di HLI (informazione, dal 2 novembre) | 38 | +26.87% | 7.37 |
+| DXI (informazione, dal 2 novembre) | 38 | +16.27% | 4.72 |
+| G1 sulle stesse monete di DXI (informazione, dal 2 novembre) | 38 | +25.64% | 6.85 |
+| A1 | 52 | -2.17% | -4.47 |
 
 ## Le posizioni di adesso
 
@@ -34,7 +34,7 @@ Periodo P: giorni dal 20 ottobre 2026 (A1), settimane dal 26 ottobre 2026 (F2, C
 * **M1**, ultima settimana calcolata (dal 2026-11-30; quella in corso si calcola a settimana chiusa): long 1000SHIBUSDT 5.7%, AAVEUSDT 4.0%, ADAUSDT 4.5%, APTUSDT 3.6%, ATOMUSDT 4.1%, AVAXUSDT 4.0%, BNBUSDT 6.4%, BTCUSDT 6.7%, DOGEUSDT 4.9%, DOTUSDT 4.7%, ETCUSDT 4.8%, ETHUSDT 4.8%, HBARUSDT 4.9%, LINKUSDT 4.9%, LTCUSDT 4.7%, SOLUSDT 5.0%, TRXUSDT 8.9%, XLMUSDT 5.3%, XMRUSDT 3.2%, XRPUSDT 5.0%; short AGTUSDT -1.7%, AIOTUSDT -4.3%, AKEUSDT -0.9%, APRUSDT -8.0%, ARIAUSDT -6.2%, BLESSUSDT -2.8%, BULLAUSDT -2.9%, CYBERUSDT -9.0%, ERAUSDT -11.9%, EVAAUSDT -1.4%, HUMAUSDT -5.0%, ICNTUSDT -4.9%, IDOLUSDT -3.3%, INITUSDT -3.2%, JCTUSDT -1.1%, SOPHUSDT -4.5%, TRUMPUSDT -11.1%, UAIUSDT -3.4%, USELESSUSDT -7.9%, WLFIUSDT -6.5%.
 * **F2**, settimana dal 2026-12-07: long 1000BONKUSDT, 1000PEPEUSDT, ALGOUSDT, BARDUSDT, CYBERUSDT, ERAUSDT, EVAAUSDT, FETUSDT, HUMAUSDT, INJUSDT, KAVAUSDT, MMTUSDT, ONEUSDT, RIVERUSDT, STRKUSDT, TRUMPUSDT, TRXUSDT, WLDUSDT, WLFIUSDT, XLMUSDT; short AGTUSDT, AINUSDT, AIOTUSDT, AKEUSDT, ARIAUSDT, BLESSUSDT, BULLAUSDT, ELSAUSDT, HUSDT, IDOLUSDT, JCTUSDT, LABUSDT, MAGMAUSDT, MEGAUSDT, ONUSDT, PIEVERSEUSDT, UAIUSDT, USELESSUSDT, VVVUSDT, XMRUSDT.
 * **C1**, ultima settimana calcolata (dal 2026-11-30): long AINUSDT, APRUSDT, ARIAUSDT, BCHUSDT, DASHUSDT, IRYSUSDT, JUPUSDT, LITUSDT, LSKUSDT, MAGMAUSDT, ONUSDT, PIEVERSEUSDT, PUMPUSDT, QUSDT, RENDERUSDT, SANDUSDT, STXUSDT, TIAUSDT, VVVUSDT, XPLUSDT; short 1000BONKUSDT, AAVEUSDT, AGTUSDT, AKEUSDT, ATOMUSDT, CRVUSDT, DOTUSDT, ETHFIUSDT, FARTCOINUSDT, FILUSDT, ICPUSDT, LDOUSDT, MONUSDT, OPUSDT, PENDLEUSDT, TRUMPUSDT, VIRTUALUSDT, WLFIUSDT, XMRUSDT, ZECUSDT.
-* **A1**, pesi decisi alla chiusura del 2026-12-09 (frazione del capitale): 1000PEPEUSDT 0.3%, BTCUSDT 0.2%, ETHUSDT 0.2%, ENAUSDT 0.2%, SOLUSDT 0.2%, XRPUSDT 0.2%, ADAUSDT 0.2%, DOGEUSDT 0.2%, HYPEUSDT 0.2%, AAVEUSDT 0.2%, SUIUSDT 0.1%, WLDUSDT 0.1%, PUMPUSDT 0.1%.
+* **A1**, pesi decisi alla chiusura del 2026-12-10 (frazione del capitale): 1000PEPEUSDT 0.3%, BTCUSDT 0.2%, ETHUSDT 0.2%, XRPUSDT 0.2%, AAVEUSDT 0.2%, PUMPUSDT 0.1%.
 
 **E4** (a eventi, dal 21 ottobre; si vedono quando esce il file mensile del funding): 1 eventi, media a 7 giorni +58.10%.
 
