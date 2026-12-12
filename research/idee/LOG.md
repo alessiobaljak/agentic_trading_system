@@ -317,3 +317,8 @@ file delle prove; la riga nel registro la scrive la sessione principale.
 - 12 dicembre 2026 (notte, richiesta: struttura del mercato dei perpetui, dati a 1 ora): **3 bozze di regole** in `research/programma7/bozze/` (numeri provvisori 201-203): FW incasso del funding nelle 2 ore del regolamento (atteso circa 11),
   SG il giorno della settimana che la moneta ripete (idea 25, mai calcolata; circa 8), OS ore piene contro fine settimana a settimana come F5 (circa 6). Elenco: `idee_2026-12-12_notte.md`. Non fatte: prezzo intorno al regolamento (I-006), inseguimento di Bitcoin (I-007, I-014),
   fiammate e rialzi con volume (già provate), interesse aperto (dipende dalla 185). Due ricerche di video: solo titoli. Le spese di due ordini restano il limite di ogni idea oraria.
+
+- 12 dicembre 2026 (richiesta del proprietario: strategie che guadagnano quando il mercato sale, da affiancare a F5; giudizio sulla miscela): **3 bozze di regole** in `research/programma7/bozze/` (numeri provvisori 205-207):
+  BX quota di Bitcoin accanto a F5, fissa o con interruttore a 100 giorni (atteso circa 21), FR F5 con il lato venduto ridotto quando Bitcoin è in rialzo, variante strutturale (circa 18), MF monete forti solo acquisto con
+  interruttore (circa 10). Elenco: `idee_2026-12-12_rialzi.md`. Non scritte: nuove quotazioni in acquisto (segno opposto di N1, circa 5), funding negativo nei rialzi (già provato: 26, 141), rotazione (127), beta alto (52).
+  Due ricerche di video: solo titoli, nessuna regola verificabile.
