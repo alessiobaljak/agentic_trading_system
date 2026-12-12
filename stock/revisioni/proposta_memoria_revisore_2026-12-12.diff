@@ -1,0 +1,141 @@
+diff --git a/audits/AUDIT_LOG.md b/audits/AUDIT_LOG.md
+index 64d9e30..8ac4dfb 100644
+--- a/audits/AUDIT_LOG.md
++++ b/audits/AUDIT_LOG.md
+@@ -17,3 +17,4 @@ Una riga per audit. Restano le voci aperte e le ultime 10; le altre vanno in `AR
+ | 2026-11-27 | Prova 168: Q4, G1, G11, G1 neutra e F5 insieme sullo stesso conto (A un quarto a testa, B un portafoglio solo) | regole `7548ef9` e chiusura `cbcf8b7` (22 nov 12:03-12:10), partenza `4d3f061`, codice e serie `2ba90be`, risultati `c6caf1b` (12:32), ordine confermato sul remoto; repository locale `5170860`, pannello del 27 nov 11:21 | PASS tecnico A e B: rifatte identiche (1e-16) con il codice di oggi e con quello del commit, esame in vigore 0,842/0,852 rifatto, taglio su 9 giorni a 0; Alto: «sì» solo con la regola del 27 novembre (scritta prima 0,702/0,722), famiglia in V 0,810/0,822; Alto: tutto a mercato 0,791/0,791, oltre 0,05% 0,743/0,732, 27% a mercato 0,833/0,837 (famiglia in V 0,800/0,805); Alto: una moneta fino al 44,8%; Medi: A non eseguibile su un conto solo, sensibilità dell'esito (0,72-0,89), nessun codice di B nel bot, rischio orario −47,5% (10 ott 2025), non alla cieca | `audits/reports/2026-11-27-PROVA168.md` | aperto: decisioni di Alessio (regola, famiglia in V, costo dei limiti, A o B, capitale); codice e parità di B prima del paper |
+ | 2026-11-28 | G1 nella configurazione del conto vero a 250 USDT (prova 57; filtri veri, limite GTC al mark e poi mercato, leva 5, stop −35%/65%, tetto di 600 USDT) | regole 57 `3886b87`, codice `819853b`, risultati `bc86fee`/`92bd849`; nucleo `921ef6b`; bot `16c5712` (conto vero ancora su F5, `03ee29e`); repository locale `6449fb7`, pannello del 28 nov 06:39 (impronta 03d9e273a7be6854) | PASS tecnico: ricerca 1,98 (pubblicato 1,97), conto a 250 bot oggi 1,91, solo riduzione 1,94, tutto a mercato 1,89/1,85, limite oltre 0,05% 1,81, oltre 0,10% 1,73, ogni anno positivo; taglio e parità puliti; stop mai scattato da 296 partenze (discesa peggiore −30,8%); Alti: esame solo alla 57 (0,82-0,93; oggi 0,57-0,77; soglia scritta 0,95), demo a 1.000 non prova i 250; Medi: margine dello stop 4-5 punti (−35,4% ora per ora il 10 ott 2025), polvere −1,1% l'anno fino al 29% del conto, blocco oltre 600 USDT, rumore ±0,15, concentrazione 43,7%, anni fragili, conteggio «a limite» | `audits/reports/2026-11-28-G1_CONTO_VERO_250.md` | aperto: decisioni di Alessio; codice del conto vero per G1 e chiusure «solo riduzione» (live-path-reviewer); demo a 250 |
+ | 2026-12-08 | F5 al 300% sul conto vero, circa 1.000 USDT (prova 174 variante A, aggiunta del capitale finale; conto_vero.py con somma dei pesi 3,0, 90% per moneta, stop −35%/65%) | regole 174 `dffc075` (6 dic 00:46), codice e risultati `41a43bd` (01:03); capitale finale `8651319`/`3cb5536`/`a458ad4`; repository locale `f9e0412` (motore identico a `41a43bd`), dati ricostruiti l'8 dic (pannello al 6 dic) | PASS tecnico dei numeri e del «no» scritto prima: rifatta (3 stop, +6.337% contro +6.298%), taglio e parità del bot puliti (309/309), stop al minuto col prezzo mark = 3 come all'ora, nessuna liquidazione; Alti: esame 0,677 e stop 3 contro 2 (solo decisione del proprietario), ripartenza a mano (mai: +3,8%; 28 giorni: +3.849%; stop nel primo anno nel 27% delle partenze), limiti al tocco (1.000 → 103.931 / 86.674 a mercato / 72.488 oltre 0,05%), una moneta al 65,6-72,7%; Medi: margine delle aperture (3 lunedì), candele orarie mancanti nei dati ricostruiti, stop sul filo (0-5 con la leva ±20%), entrata alle 00:00, clima | `audits/reports/2026-12-08-F5_300_CONTO_VERO.md` | aperto: decisioni di Alessio (conferma, ripartenza, costi, tetto per moneta); segnalazioni a live-path-reviewer |
++| 2026-12-12 | Azioni, prova 13 (notte fra azioni con il costo d'asta «misurato»), variante 1 | commit non verificabile (storia dell'area «stock» bloccata); riproduzione identica `stock/revisioni/repro_prova013.py` | FAIL come netto (costo di scambio ≈ 0: Sharpe 1,17 → 0,93 / 0,56 / −0,17 con 0,5 / 1 / 2 pb per lato; asta sostituita dalla barra al minuto, che non è l'asta); «non passa» confermato (anche a costo zero 2019 e 2023 negativi) | `stock/revisioni/2026-12-12-prova013.md` |
+diff --git a/audits/INDEX.md b/audits/INDEX.md
+index 16e97da..0a54261 100644
+--- a/audits/INDEX.md
++++ b/audits/INDEX.md
+@@ -1,8 +1,9 @@
+ # Indice della memoria dell'auditor (massimo 40 righe)
+-Aggiornato: 2026-12-08. Leggere all'inizio di ogni invocazione questo file e `KNOWN_PITFALLS.md`; il resto solo se serve.
++Aggiornato: 2026-12-12. Leggere all'inizio di ogni invocazione questo file e `KNOWN_PITFALLS.md`; il resto solo se serve.
+ ## Stato degli audit per strategia
+ | Strategia | Ultimo audit | Verdetto | Note |
+ |---|---|---|---|
++| Azioni, prova 13 (notte fra azioni, costo d'asta; rapporto in `stock/revisioni/`) | 2026-12-12 | FAIL come netto; «non passa» confermato | costo ≈ 0 (1 pb per lato: Sharpe 0,56); asta presa dalla barra al minuto; esame senza probabilità contro lo SPY (voci 61-63) |
+ | F5 al 300% sul conto vero (prova 174 A, capitale finale; ~1.000 USDT) | 2026-12-08 | PASS tecnico dei numeri e del «no» scritto prima | esame 0,677 (<0,80), stop 3 (max 2): solo decisione del proprietario; stop al minuto = all'ora (3); Alti: ripartenza a mano (mai: +3,8%), limiti al tocco (104k/87k/72k da 1.000), una moneta al 66-73% |
+ | F5 nel conto vero (prova 24; 280, 300 e 1.000 USDT, 200%) | 2026-11-27 | FAIL a 280-300; PASS tecnico a 1.000 | filtri veri a 280: 1,40-1,57; polvere e tetto 600 poi risolti; N dell'esame e costo dei limiti aperti |
+ | G1 (demo a 1.000; conto vero a 250 USDT dal 28 nov) | 2026-11-28 | PASS tecnico | Alti: esame alla 57 0,82-0,93, oggi 0,57-0,77, soglia scritta 0,95; demo a 1.000 non prova i 250 |
+diff --git a/audits/KNOWN_PITFALLS.md b/audits/KNOWN_PITFALLS.md
+index 646b316..03b0201 100644
+--- a/audits/KNOWN_PITFALLS.md
++++ b/audits/KNOWN_PITFALLS.md
+@@ -1,7 +1,7 @@
+ # Errori ricorrenti di questo repo (catalogo dell'auditor)
+ 
+ Ogni voce: cosa succede, dove è stato trovato, come cercarlo. La lista cresce e non si accorcia; oltre le 300 righe si
+-raggruppano gli errori simili senza toglierne nessuno. Aggiornato l'8 dicembre 2026 (F5 al 300%: voci 57-60, note a 26, 27, 29).
++raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 12 dicembre 2026 (azioni, prova 13: voci 61-63; tolte le righe vuote fra le voci).
+ 
+ ## Dati
+ 
+@@ -33,7 +33,6 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato l'8 dicembre 2
+     M7 da `risultati_ventiquattresima/` e `risultati_venticinquesima/`; `asticella.le_prove` legge le serie salvate (per la
+     prova 28 quelle di prima della correzione delle parità, 1,720 e 2,107 contro 1,78 e 2,15 di oggi). Cercare:
+     `pd.read_csv(QUI / "risultati_` negli script delle prove e confrontare con un ricalcolo.
+-
+ 20. **Eventi persi in silenzio dalla lettura oraria di prima del 25 ottobre 2026** (`esecuzione.ore_di`, corretta in `4561064`):
+     per le 100 monete con le barre del programma 5 i file mensili non si leggevano, e dove le barre cominciano dopo l'evento
+     l'evento spariva come «senza candele a 1 ora». Non solo le 14 monete della revisione 105: nella prova 32 19 eventi (ICP, OP,
+@@ -48,7 +47,6 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato l'8 dicembre 2
+     ricerca li tiene come monete, il bot no (`bot/portafoglio/f5.py:196-202`, tipo del sottostante). Confermati PAYP («Equity
+     Perpetual») e QNTX («TradFi»); circa 20 sospetti fra gli eventi della 32; quasi tutti i perpetui nati dopo il 22 ottobre (ABBV,
+     PFE, BAC...). Cercare: simboli nuovi del 2026 non in `ESCLUSI`; titoli «Equity Perpetual», «TradFi», «Pre-IPO» negli annunci.
+-
+ 27. **Pari merito nel rango che svuotano un lato** (G1, 12 nov 2026): quando molte monete hanno lo stesso funding dei 7 giorni (il tasso
+     di base), `rankdata(method="average")` le mette tutte al centro e un lato resta con 5-9 monete; con l'inverso della volatilita' una
+     sola moneta arriva al 43,7% del capitale (BLZ venduta, 5 febbraio 2024; 67 giorni con meno di 10 vendute, 2021 e 2024). Cercare:
+@@ -64,7 +62,6 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato l'8 dicembre 2
+     (dalla prova 57); **non** negli ingredienti di M7 (`quattordicesima.py:69,132`: arrotondandoli cambia il 17,6% delle previsioni,
+     C3 −0,02, M7 +0,03) ne' nelle prove fino alla 56. Effetto per strategia molto diverso: F5 −0,09, C3 −0,003. Cercare: `cumsum`,
+     `rolling(...).sum()` del funding usati in un rango senza `np.round(..., 12)`; misura: `audits/repro/prova55_2026-11-12.py m7r`.
+-
+ 57. **Dati della ricerca ricostruiti dopo il cambio di contenitore** (8 dic 2026, backlog P38): senza le barre orarie del programma 6, 80
+     monete tenute da F5 non hanno candele orarie (454 monete-settimana, 1,9% del peso; nella 174: 0), 573 variazioni a limite a mercato
+     (25). I rifacimenti non tornano al 1e-12 (F5 al 300% +6.337% contro +6.298%, stessi stop). Cercare: `rapporti_orari(...)[1]["coppie"]`
+@@ -80,7 +77,6 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato l'8 dicembre 2
+    serie giornaliera prima dell'unione. Un `shift(1)` sulla serie oraria non basta.
+ 5. **La stabilità nei parametri non protegge dallo sguardo nel futuro.** In BTCORA lo Sharpe con lo sguardo restava fra
+    4,14 e 5,46 con la media da 16 a 24 giorni. Una prova stabile non è per questo pulita.
+-
+ 13. **Miscela con una gamba che vale zero prima di cominciare.** `quindicesima.combina` calcola la volatilità delle 26
+     settimane anche sugli zeri delle settimane senza posizioni: la gamba nuova pesa troppo all'inizio (M7 al 52% invece del
+     33% nel primo trimestre 2022). Cercare: `combina(` con serie a `netto == 0` prima della prima posizione.
+@@ -97,16 +93,13 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato l'8 dicembre 2
+    `funding` letta e non sottratta nel conto; confrontare con le regole della prova.
+ 7. **Scarto di prezzo assente**: costo = sola commissione. Valori del repo: `motore5.SCARTO` (0,01% BTC/ETH/SOL, 0,02% le
+    altre, `research/programma5/strumenti/motore5.py:47-48`).
+-
+ 15. **Capitale non dichiarato e limiti fissi non simulati nelle prove a portafoglio.** Con il valore minimo dell'ordine
+     (`bot/portafoglio/filtri_conto_vero.json`) la prova 28 a 280 USDT fissi scende da 2,22 a 1,53 (71% delle variazioni
+     saltate); a 1.000 USDT 2,17. La perdita giornaliera del 5% (`hard_limits.DAILY_LOSS_LIMIT`) e il 3% a operazione non sono
+     mai simulati nei portafogli (K2: 3 giorni sotto −5%). Modello: `audits/repro/prova28_conto_vero_2026-11-11.py`.
+-
+ 23. **Perdite oltre il 100% nei numeri «senza l'uscita» delle vendite allo scoperto a leva 1**: manca la liquidazione (prova 113:
+     30 eventi su 632 sotto −100%, il peggiore −246%; la differenza «senza uscita» scende da +13,6 a +9,4 punti fermando la perdita
+     a −100%). Cercare: `r_senza < -1` e numeri «per capire» citati a sostegno del perché.
+-
+ 26. **Ordine limite della ricerca contro ordine limite del conto vero** (G1, 12 nov 2026): la ricerca paga lo 0,02% su ogni limite il
+     cui prezzo passa l'apertura delle 00:00 (98% degli ordini); il bot manda `LIMIT` `GTC` al prezzo mark verso le 00:05
+     (`bot/portafoglio/demo_binance.py:1332`), che si esegue subito, a commissione da ordine a mercato, quando il mark e' oltre il
+@@ -127,7 +120,6 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato l'8 dicembre 2
+     `MACRO_FLAT_HOURS` = 2 ore fuori dal mercato prima e dopo un evento macro; la prova entra un'ora dopo il comunicato della Fed e
+     il guadagno sta in quell'ora (alla prima ora permessa p da 0,02 a 0,18). Cercare: prove su riunioni, dati macro, comunicati con
+     entrata entro 2 ore dall'evento; rifarle con l'entrata dopo la finestra.
+-
+ 40. **Margine della gamba venduta contato senza le perdite chiuse** (prova 157, 15 nov 2026): `novantacinquesima.py:64-76` confronta la sola
+     perdita aperta della quantita' rimasta (`L = Q * (P - Pe)`) con la riserva accresciuta delle vendite (`Rc += e`) e dimentica la perdita
+     chiusa `q * (P - Pe)` della parte ridotta; scatta a margine zero, senza mantenimento, una volta al giorno. Il margine vero va sotto zero
+@@ -157,7 +149,6 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato l'8 dicembre 2
+     e «meno variazioni sotto il minimo»; con i filtri veri a 280 USDT 1,40-1,57 (81-84% del suo Sharpe; G1 nella prova 148 il 96%),
+     2026 fra −5% e +1% l'anno, discesa −32/−33%; a 1.000 USDT regge. Il numero di variazioni saltate (61% contro 90%) non dice l'effetto.
+     Cercare: proposte o decisioni per capitali sotto i 1.000 USDT senza una prova a capitale dichiarato con le regole scritte prima.
+-
+ 53. **Il capitale del conto vero simulato in un modo solo** (G1 a 250 USDT, 28 nov 2026): oltre 600 USDT di valore il conto vero non manda
+     ordini (`conto_vero.py:127,811`) finché non c'è un capitale nuovo, che chiude tutto e riapre da zero (`demo_binance.parti_da_zero`).
+     Simulato come una riduzione senza chiusura G1 fa 1,75, come il bot (chiusura e riapertura) 1,91; capitale fisso 250 1,86, che si compone
+@@ -176,7 +167,6 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato l'8 dicembre 2
+     raddoppia o triplica. La prova in avanti del demo non misura la configurazione da promuovere. Controllo utile: il simulatore a 1.000
+     dalla partenza dell'8 novembre rifà gli ordini «sotto il minimo» del demo (23 nov 34 contro 31, 26 nov 52 contro 48;
+     `ops/results/*stato*.md`, riga «ultima decisione»): convalida il simulatore sul bot vero (`... avanti`).
+-
+ 58. **Stop del conto sul filo** (F5 al 300%, 8 dic 2026): lo stop a −35% scatta per scarti dello 0,03% (livello 0,9455 contro minimo 0,9453):
+     due simulatori quasi uguali mettono il secondo stop all'8 gennaio o al 26 febbraio 2024; con la leva ±10/20% 0/2/3/3/5 stop e composto
+     non monotono. Leggere «N stop» come ±2 e il capitale finale con quell'errore (`... sensi`).
+@@ -198,16 +188,13 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato l'8 dicembre 2
+ 10. **Valore mancante dell'indicatore trattato come segnale**: `close > media` con la media ancora mancante dà falso, quindi
+     «venduto» (BTCORA, `strategia.py:34-35,39`: 19 giorni venduti all'inizio, circa 31 punti di effetto). Cercare:
+     confronti con colonne `rolling(...)` senza `min_periods`/`dropna`/posizione nulla iniziale.
+-
+ 16. **Due modi di contare le prove nello Sharpe corretto.** `asticella.corretto_rivisto` usa N = gruppi di prove simili
+     (80 all'11 nov 2026); le prove 149-151 usano N = conto delle prove (`n_prove=N_PROVE`, 308-309) con la varianza dei
+     gruppi. Per F5 + M7 + K2: 0,89 contro 0,75, con la soglia a 0,80 in mezzo. Calcolare sempre tutti e due e dire quale
+     vale per le regole della prova. Cercare: `te.sharpe_corretto(` con e senza `n_prove=`.
+     Metodo (12 nov): i tagli 0,3 e 0,7 vanno sempre riportati (`ASTICELLA.md:35,46-48`); la miscela F5 + M7 + K2 fa 0,839 / 0,755.
+-
+ 24. **La p di un mescolamento a strati dipende dagli strati** (metodo, prova 113): trimestre 0,027, mese 0,007, settimana 0,0027.
+     Lo strato si sceglie nelle regole, mai dopo; gli altri si riportano solo «per capire» e non fanno passare una prova.
+-
+ 29. **Soglia dell'esame cambiata dopo il risultato** (G1): `PRIMA.md:27` diceva 0,95; dopo lo 0,86 la soglia e' passata a 0,90 e poi a
+     0,80 (brief del 12 nov). Dirlo sempre accanto all'esito, con la soglia scritta prima e quella del brief.
+     27 nov 2026 (prova 168): non la soglia ma la regola (V simmetrica e settimane efficaci) decisa dopo i numeri: 0,702/0,722 con la
+@@ -297,3 +284,13 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato l'8 dicembre 2
+ 52. **Limite prudente ora per ora per il rischio nel giorno** (metodo, prova 168): tutti i lunghi al minimo e i corti al massimo della stessa
+     ora (B −47,5% il 10 ottobre 2025 alle 21:00) sta fra quello giornaliero (−62,6%) e le chiusure orarie (−0,6%); serve per lo stop del
+     conto, non decide la liquidazione (margine unico, lorda 2: circa −95%). `... ore_rischio`; il minuto del prezzo mark resta da misurare.
++
++## Azioni americane (area «stock», revisioni in `stock/revisioni/`)
++61. **«Costo d'asta» misurato come scostamento dell'asta dalle barre vicine** (prova 13, 12 dic 2026): un ordine d'asta si esegue al prezzo
++    d'asta, già usato dalla notte; lo scostamento non è un costo e fa sparire il costo di scambio (0,2 pb per lato). Cercare: `ln(A/R)` usato
++    come costo; chiedere sempre la sensibilità a 0,5 / 1 / 2 pb per lato (prova 13: Sharpe 1,17 → 0,93 / 0,56 / −0,17).
++62. **Barra al minuto delle 16:00 (o delle 09:30) presa come prezzo d'asta** (prova 13, `prova.py:172-177`): in Alpaca la barra delle 16:00
++    manca nel 28% dei casi e la sua chiusura è l'ultimo scambio del minuto dopo l'asta (AAPL 2024-03-12: 173,06 contro 173,23); il prezzo
++    giornaliero coincide con l'asta. Cercare: `A_min`, `hm == "16:00"`.
++63. **Esame delle azioni senza la probabilità contro lo SPY** (`stock/ricerca/prova_001/esame.py:84`): passa con il solo Sharpe più alto; la
++    probabilità tratta lo Sharpe dello SPY come noto. Controllare ogni prova che passa.
