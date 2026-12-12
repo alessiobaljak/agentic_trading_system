@@ -48,6 +48,11 @@ prova onesta solo in avanti.
    differenze del punto 7 è almeno **+1 punto** con t almeno 2 (t sulle differenze delle mattine). Se serve, si propone al proprietario
    una regola per G1 da provare in avanti accanto all'originale; se non serve, si scrive il perché e la lettura si ferma, a meno che il
    proprietario dica altro. Il risultato va nel diario di G1 e nel riepilogo del lunedì.
+   **Prima delle 20 mattine e dei 20 «sì» (il proprietario, 12 dicembre 2026: «sì, anche fatti gravi e monete vendute con la stessa
+   regola»)**: da **10 mattine con almeno un «sì» e 10 «sì»**, a ogni mattina, la lettura **serve subito** se la media delle differenze è
+   almeno +1 punto e il t supera una soglia più alta: t ≥ Φ⁻¹(1 − α), con α = 0,0228 × f², f = il più piccolo fra mattine lette / 20 e
+   «sì» / 20 (spesa dell'errore del tipo Lan-DeMets con esponente 2): t ≥ 2,99 a f = 0,5, 2,47 a f = 0,75, 2 a f = 1. Prima di 20 e 20 non
+   si dice mai «non serve».
 9. Lo script della misura (`voce14_misura.py`) si scrive prima del giudizio e non cambia le regole qui sopra.
 
 ## Nota del 27 novembre 2026 (audit del 26 novembre)

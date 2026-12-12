@@ -47,6 +47,11 @@ una strategia con le regole scritte prima, nel conto delle prove, con il flusso 
 7. **Il giudizio**, dopo almeno **40 casi** (la misura principale è a 7 giorni): serve se la media netta è almeno **+1%** a caso con t
    almeno 2 (t sui casi; si scrive anche il t con i casi dello stesso giorno messi insieme) e la direzione è giusta in almeno il 55% dei
    casi. Si riportano anche: i casi di forza 2 da soli, quelli con la notizia di meno di 6 ore e di più di 12, su e giù separati.
+   **Prima dei 40 casi (il proprietario, 12 dicembre 2026: «sì, anche fatti gravi e monete vendute con la stessa regola»; la stessa regola
+   della prova in avanti del programma 5)**: da **15 casi** con i 7 giorni completi, a ogni mattina, la lettura **serve subito** se la media
+   netta è almeno +1%, la direzione è giusta in almeno il 55% dei casi e il t supera una soglia più alta: t ≥ Φ⁻¹(1 − α), con
+   α = 0,0228 × (n/40)² (0,0228 è la coda di t = 2; spesa dell'errore del tipo Lan-DeMets con esponente 2). Cioè t ≥ 2,73 a 15 casi,
+   2,53 a 20, 2,23 a 30, 2 a 40. Prima dei 40 casi non si dice mai «non serve».
 8. Se serve, si propone una strategia (regole scritte prima, nel conto delle prove, backtest-auditor; il paper lo decide la sessione
    principale, il demo e i soldi veri il proprietario). Se dopo **80 casi** non serve, la lettura si ferma e si scrive il perché, a meno
    che il proprietario dica altro. Lo script della misura (`fatti_gravi_misura.py`) si scrive prima del giudizio e non cambia queste regole.
