@@ -14,5 +14,5 @@ fallita. Questo file non si tronca, non si archivia e non si riassume.
 | 7 | 2026-12-12 | Quotazioni nuove vendute allo scoperto, coperte con SPY | quotazioni nuove | quotazioni nuove | `ricerca/prova_007/REGOLE.md` | in attesa dell'elenco dei titoli di Alpaca | — |
 | 8 | 2026-12-12 | La mezz'ora finale dello SPY segue la prima mezz'ora | in giornata | intraday SPY | `ricerca/prova_008/REGOLE.md` | regole scritte; pronta | — |
 | 9 | 2026-12-12 | Entrata e uscita dall'S&P 500 | a eventi | indice S&P 500 | `ricerca/prova_009/REGOLE.md` | senza dato: manca l'elenco storico dei cambi (fonte a pagamento o a mano) | — |
-| 10 | 2026-12-12 | Rimbalzo della settimana fra 12 fondi | a settimana | rimbalzo a breve | `ricerca/prova_010/REGOLE.md` | regole scritte; pronta | — |
+| 10 | 2026-12-12 | Rimbalzo della settimana fra 12 fondi | a settimana | rimbalzo a breve | `ricerca/prova_010/REGOLE.md` | eseguita il 12 dicembre (Yahoo 2000-2024, confronto Alpaca 2016-2024) | **non passa**: rendimento annuo −0,38% / +0,58% / −1,39%, Sharpe 0,00 / 0,12 / −0,07, t robusto 0,00 / 0,68 / −0,41, 10-13 anni non positivi. `ricerca/prova_010/RISULTATI.md` |
 | 11 | 2026-12-12 | Tendenza fra settori: comprati i 3 settori più forti, venduti i 3 più deboli, ogni mese | a eventi (mese) | tendenza fra settori | `ricerca/prova_011/REGOLE.md` | regole scritte; pronta | — |
