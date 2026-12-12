@@ -48,6 +48,9 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
 * **12 dicembre, 08:17**: **leva 6 partita** (prova 188, F5 al 300% divisa in sette parti: regole `research/programma7/CENTOTTANTOTTESIMA.md`,
   strategy-researcher al lavoro); lo scout cerca idee nuove (da oggi alle 08:17 e alle 20:17). Il tetto per moneta (richiesta del
   proprietario, prova 187): no.
+  **Leva 6 chiusa: no** (prova 188): in sette parti gli stop restano 2, il rischio di stop entro un anno scende dal 34% al 28%, ma il
+  guadagno scende da +129% a +100% l'anno sullo sviluppo; il lunedì di F5 rende più degli altri giorni (da capire, non è una prova).
+  Prossima leva: un'idea nuova (5) dallo scout, poi le voci aperte di G1 e F5 (8), poi i costi (4, 7).
 
 ## La tabella, in ordine di guadagno atteso
 
