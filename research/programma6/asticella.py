@@ -368,6 +368,10 @@ def serie_programma7() -> dict:
         f = p7 / "risultati_centottantottesima" / f"settimane_{v}.csv.gz"  # sviluppo fino al 2024; i riferimenti non contano)
         if f.exists():
             out[f"188 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 204: F5 più la tendenza in acquisto, miscela (12 dicembre;
+        f = p7 / "risultati_duecentoquattresima" / f"settimane_{v}.csv.gz"  # periodo di sviluppo fino al 2024)
+        if f.exists():
+            out[f"204 {v}"] = pd.read_csv(f, index_col=0)["netto"]
     for v in ("A", "B"):                                               # 202: ore piene contro fine settimana (12 dicembre; periodo di
         f = p7 / "risultati_duecentoduesima" / f"settimane_{v}.csv.gz"  # sviluppo fino al 2024)
         if f.exists():
