@@ -39,3 +39,13 @@ Stima nostra, non misura. Cercato nel registro: la 14 (mezz'ora ripetuta) e la 8
 | 20 | Fabbrica a eventi, **556 varianti**: giorno di notizia, salto grande, frazionamenti, entrata e uscita dalle 500/100, scadenza opzioni mensile e trimestrale, fine trimestre, vigilia di festa, Fed, vetrina di fine periodo (Chan 2003; Savor 2012; Ariel 1990; Stoll e Whaley 1987; Lucca e Moench 2015; Musto 1997) | a eventi, anche in pari con SPY | 10 | **barre giornaliere già in casa**; da scaricare solo raw e split per i frazionamenti (leggero) | 5-10% l'anno se una regge, probabilità 0,05 (pochi eventi sui fondi, sconto con N=556): circa 0,4 |
 
 Famiglie: 21 nuove (11 + 10), in tutto 35 con le precedenti; regole in `prova_019/REGOLE.md` e `prova_020/REGOLE.md`.
+
+## Quarta serie (12 dicembre 2026, giro delle 11:43): griglie 21 e 22
+Stima nostra, non misura. Cercato nel registro: nessuna prova ha usato azioni oltre la 500ª né documenti SEC né vendite allo scoperto FINRA.
+
+| N. | Idea (fonte) | Tipo | Famiglie | Dato | Guadagno atteso (stima) |
+|---|---|---|---|---|---|
+| 21 | Fabbrica sulle azioni piccole (501ª-2000ª), **252 varianti**: 21 segnali con perché forte (Avramov e altri 2006; Jegadeesh e Titman 1993; Lou e altri 2019; Bali e altri 2011; Amihud 2002; Banz 1981), scarto 0,10-0,20% per lato, prestito 3-10%, 30% non prestabili, tenute 5/21/63 | ogni giorno, in pari o contro SPY | 13 | **da scaricare: 2.912 azioni, circa 4,7 milioni di righe, circa 90 MB compressi** | 10-25% lordo, dopo i costi probabilità 0,06: circa 1,1 |
+| 22 | Dati senza prezzo, **108 varianti**: date vere degli utili (8-K 2.02), sorpresa degli utili, accantonamenti, riacquisti (EDGAR) e vendite allo scoperto FINRA (dal 2018) (Chan e altri 1996; Bernard e Thomas 1989; Sloan 1996; Pontiff e Woodgate 2008; Desai e altri 2002; Frazzini e Lamont 2007) | a eventi e a classifica, in pari | 7 | **da scaricare: circa 3 GB EDGAR (si tengono 150 MB) e circa 280 MB FINRA**; solo società quotate oggi | 8-15% se regge, probabilità 0,06: circa 0,9 |
+
+Famiglie: 20 nuove (13 + 7), in tutto 55 con le precedenti; regole in `prova_021/REGOLE.md` e `prova_022/REGOLE.md`.
