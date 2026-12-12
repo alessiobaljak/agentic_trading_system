@@ -4,34 +4,36 @@ Memoria del revisore `live-path-reviewer` (istruzioni in `.claude/agents/live-pa
 invocazione, insieme a `LIVE_PATH_MAP.md`. Massimo 40 righe.
 
 ## File
-- `LIVE_PATH_MAP.md` — mappa e invarianti con file:riga (sezione 14: il conto vero, F5 dal 3 dic `448f213`, senza tetto `4ec7d7e`, prelievo in proporzione `f7926a6`, versamento in proporzione `d9304d68`, minimo non committato; sezione 15: il trader AI, versione 9 `5aaf950`). Al limite delle 300 righe: si corregge in riga, non si aggiunge.
+- `LIVE_PATH_MAP.md` — mappa e invarianti con file:riga (sezione 14: il conto vero, F5 dal 3 dic `448f213`, senza tetto `4ec7d7e`, prelievo in proporzione `f7926a6`, versamento in proporzione `d9304d68`, minimo `07b6bff3`, ripartenza da sola non committata; sezione 15: il trader AI, versione 9 `5aaf950`). Al limite delle 300 righe: si corregge in riga, non si aggiunge.
 - `REVIEW_LOG.md` — una riga per revisione, voci aperte e ultime 10; `ARCHIVE.md` le più vecchie chiuse; `reports/` un rapporto per revisione.
 
-## Stato (aggiornato all'11 dic 2026)
-- **Ultima revisione** (11 dic, terzo giro, `reports/2026-12-11-canali-per-area-3.md`): canali per area, working tree = patch md5
-  a64c6644 (`ops_agent.py` e08d882d, `test_ops_agent.py` 4480a21c). **APPROVE**: chiusi C342, C333, C343, C344 (file), C345, C336;
-  Bassi nuovi preesistenti C348, C349; backlog P40: C339, C346, C347, C340, C341. Prima: secondo giro (`-2.md`, Alto C342), primo (Alti C330-C332).
-- Prima (8 dic, `-c324-c327.md`): C324, C325 chiusi; C326, C327 in parte; Bassi C328, C329; APPROVE; md5 `demo_binance.py` 623c421f.
-- **Macchina**: gira `4ecc0e06` (riavvio del 7 dic 05:03 UTC, 300% e filtri; `docs/SESSION_STATE.md:119-121`); C320 non caricato; conto vero spento.
-- **Trader AI** (28 nov, `trader_ai/revisioni/2026-11-28-diciannovesima.md`): APPROVE con condizioni per la 9; gira la 8 (`5b7dde6e`); Bassi aperti 270-275.
-- **Conto vero, per l'accensione**: 54 (ii) Alto; 70, 180, 181, C281, C283, C289, C311, C312 Medi; C290-C292, C295-C297, C301, C302,
-  C308, C313 (in parte), C315-C317, C321-C323, C326, C327 (in parte), C328, C329, 78, 182, 271-273, 275, C282, C284, 217, 221 Bassi; regole di Firebase pubblicate e pulsanti provati; la «solo riduzione» sotto il
-  minimo vista sul demo; margine di F5; la finestra di `/fapi/v1/income` oltre 7 giorni; rifare S1b, S2b, S4, `mutazioni2.py`, W13, Z6, Z13;
-  decisioni di Alessio (minimo 500, sotto il minimo con perdite o «riparti», proporzione); revisione nuova sul commit dell'accensione.
+## Stato (aggiornato al 12 dic 2026)
+- **Ultima revisione** (12 dic, `reports/2026-12-12-conto-vero-ripartenza-e-mancanti.md`): ripartenza da sola del conto vero dopo lo stop,
+  patch `in_attesa/2026-12-12-ripartenza-da-sola.patch` (md5 67a3e616; `conto_vero.py` af76a0c1, `test_conto_vero_f5.py` bd91bd1b) sopra
+  `d374ad7`. **REQUEST CHANGES**: Alti C350 (pulsante durante il fermo dello stop), C351 (file del capitale e pavimento); Medi C352-C354;
+  Bassi C355, C356. Più la lista completa di cosa manca all'accensione (sessione e proprietario), nello stesso rapporto.
+- Prima (11 dic, canali per area, terzo giro): APPROVE, committata come `928f938`; resta C346 e la decisione 1 (permessi delle chiavi).
+- **Macchina**: gira `4ecc0e06` (riavvio del 7 dic 05:03 UTC); C320 (`7670b75`) e C324-C327 (`9415ab7`) non caricati; conto vero spento.
+- **Trader AI**: area tolta l'11 dic (`CLAUDE.md`); le righe sue nel registro restano come storia.
+- **Conto vero, per l'accensione** (tabella del rapporto del 12 dic): Alti C350, C351, 54 (ii); Medi C352-C354, 70, 180, 181, C281, C283,
+  C289, C311, C312 (in parte); Bassi C355, C356, 78, 182, 217 (solo demo), 221, 271-273, 275, C282, C284 (b), C290 (in parte), C291,
+  C292 (in parte), C295-C297, C301, C302, C308, C313, C315-C317, C321, C323, C326-C329 (in parte); verifiche: «solo riduzione» sotto
+  i 5 USDT sul demo, quota dei limiti eseguiti al 300%; revisione finale con S1b, S2b, S4, `mutazioni2.py`, W13, Z6, Z13 e S1-S10 del 12 dic.
 - **Numeri**: fino al 202 una serie (187 no); 203-275 sovrapposti fra trader AI e crypto (citare il rapporto); dal 276 la lettera
-  dell'area (C crypto, T trader AI; da confermare con Alessio per il trader AI). **I prossimi crypto da C350.** Le sonde S1-S16, R01-R19 e N01-N07 dell'11 dic sono dell'agente, non quelle del conto vero.
-- Voci aperte: 9 (proposta mai applicata; primo avvio; correzioni 25-31; conto vero 12 nov; trader AI settima; trader AI diciannovesima;
-  C320 del 7 dic, fino al riavvio; C324-C327 dell'8 dic, fino al commit e al riavvio; canali per area dell'11 dic, terzo giro, fino al commit con le impronte del rapporto).
+  dell'area (C crypto). **I prossimi crypto da C357.**
+- Voci aperte: 10 (proposta mai applicata; primo avvio; correzioni 25-31; conto vero 12 nov; trader AI settima e diciannovesima, storia;
+  C320 del 7 dic e C324-C327 dell'8 dic fino al riavvio; canali per area dell'11 dic per C346; ripartenza da sola del 12 dic).
 
 ## Promemoria
 - Prove a mano con il Binance finto di `tests/test_demo_binance.py` (`_Demo`; conto vero `_Vero` con `non_realizzato`, `_conto`, `_Fb`,
-  `_riga` di `tests/test_conto_vero.py`; `_attese`). In testa `import tests.conftest`; lancio con `PYTHONPATH=<radice>`. L'aiuto `_conto`
-  toglie il minimo di 500: per provarlo rimetterlo con `monkeypatch.setattr(cv.ContoVeroG1, "CAPITALE_MINIMO", cv.CAPITALE_MINIMO)`.
-- Cartelle di lavoro: `/tmp/claude-0/s/070003159586/scratchpad/rev8dic_c324/` (demo e conto vero, `copia/`, `mutazioni.py`);
-  `/tmp/claude-0/s/070003159586/scratchpad/sonde_canali/sonde.py` (agente con git vero: remoto nudo, «macchina», chi committa; vecchio e nuovo
-  agente come file; `python3 sonde.py S1_...`); secondo giro `.../sonde_canali2/sonde2.py` (R01-R19, `mut/` per le mutazioni); terzo `.../sonde_canali3/sonde3.py` (R sul codice `ops_agent_terzo.py`, N01-N07; `mutazioni3.py`). Copie separate con `git worktree add --detach` nello scratchpad, poi `git worktree remove --force`;
-  in una copia separata `test_allowlist_runnable.py::...[test]` cade sempre (guardia di `research`). Mai un `test_*.py` in `reviews/`; niente `git init` nel repo; `env` negato.
+  `_riga` di `tests/test_conto_vero.py`; F5: `_conto_f5`, `_f5`, `_giorno`, `M0-M3` di `tests/test_conto_vero_f5.py`). In testa
+  `import tests.conftest`; lancio `PYTHONPATH=<radice> python3 -m pytest <sonde> -p no:cacheprovider --rootdir=<radice>`. L'aiuto `_conto`
+  toglie il minimo di 500: rimetterlo con `monkeypatch.setattr(_ContoVeroF5, "CAPITALE_MINIMO", cv.CAPITALE_MINIMO)`.
+- Cartelle di lavoro del 12 dic: `/tmp/claude-0/-home-user-agentic-trading-system/9da12ffe-13c5-5904-8f7e-5ce576103042/scratchpad/rip/`
+  (`sonde_rip.py` S1-S10, `mutazioni.py` M1-M8 su `copia/`, una copia con `git worktree add --detach`: toglierla con `git worktree remove --force`).
+  Mai un `test_*.py` in `reviews/`; niente `git init` nel repo; `env` negato.
 - Test dei limiti: `tests/test_risk.py`, `tests/test_sizing.py:104`, demo `tests/test_demo_binance.py:1560`, conto vero
-  `tests/test_conto_vero.py:173-200`. Suite all'11 dic (canali, terzo giro, nel repository): suite intera 3210 passed in 184 s, nessun fallimento.
+  `tests/test_conto_vero.py:173-200`. Il 12 dic: 4 file del conto vero e del demo 260 passed in 12,66 s; limiti e avvio 36 passed.
+- La storia di git è corta (repository «shallow»): `git log` di un file vecchio mostra un commit che lo «aggiunge»; confrontare le impronte.
 - Lo stato (`scripts/state_snapshot.py`) gira **anche su GitHub**: ciò che legge la macchina va guardato con `GITHUB_ACTIONS`. Il gancio
   dei segreti blocca i comandi che nominano il file d'ambiente: cercare con Grep; in `reviews/` si scrive con Write o uno script Python scritto con Write (niente Edit).
