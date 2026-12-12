@@ -169,7 +169,7 @@ def main():
                          "discesa_max": round(m["discesa_max"], 4), "t_robusto": round(r["in_vigore"]["t_robusto"], 2),
                          "probabilita": round(r["in_vigore"]["probabilita"], 3), "beta": round(rg["beta"], 3),
                          "costo_medio_giorno": round(nota["costi_totali"] / m["giorni"], 6),
-                         "esito": "PASSA" if not motivi else "NON PASSA: " + "; ".join(motivi), "note": ""})
+                         "esito": "PASSA" if not motivi else "NON PASSA: " + "; ".join(motivi), "note": "seconda esecuzione, vale questa: la prima (a3ffa89, ore 05:10) aveva un errore nella classe di costo delle 100 piu scambiate (tutte pagate come altre)"})
         except Exception as e:  # variante fallita: si registra lo stesso
             riga.update({"esito": "ERRORE", "note": repr(e)[:300]}); print("ERRORE", v, e)
         registra_riga(riga)
