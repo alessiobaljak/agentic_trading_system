@@ -290,7 +290,9 @@ meglio cambiare tutte le strategie attuali a 300%? Come se fino a ieri era 200 e
 Le parole del proprietario: «si parte al 300%, confermi che F5 da lunedi sarà al 300% in paper?». Il conto vero (spento) partirà con F5 al
 300% e non al 200% proposto dalla revisione dell'8 dicembre (`audits/reports/2026-12-08-F5_300_CONTO_VERO.md`): sul passato il 300% tocca lo
 stop entro un anno nel 27% delle partenze, il 200% mai; un anno tipico ×1,68 contro ×1,47. Il codice è già al 300% (decisione del 7
-dicembre). Restano sue: la regola dopo uno stop e il tetto per moneta (`docs/da_fare_proprietario.md`).
+dicembre). Poi, lo stesso giorno: «va bene il lunedì dopo»: dopo uno stop il conto vero riparte da solo il primo lunedì dopo il giorno
+dello stop (oggi serve un «riparti» a mano: il codice cambia prima dell'accensione, con la revisione del percorso degli ordini); «si lancia
+una prova sul passato al 40%»: il tetto per moneta va prima provato (prova 187), poi decide lui.
 
 ## 12 dicembre 2026: niente BFUSD, prima le strategie; anche i video
 Le parole del proprietario, dopo la proposta del mattino dell'11 dicembre (l'interesse sulla garanzia con BFUSD, circa 7% l'anno): «La
