@@ -46,7 +46,9 @@ Area «stock», sessione «trading stock», ripartita da zero l'11 dicembre 2026
 
 ## I dati
 * **Alpaca, piano gratuito**: barre storiche delle azioni americane dal 2016 (tutte le borse, escluso l'ultimo quarto d'ora) e in tempo
-  reale solo IEX (fonte: «About Market Data API», docs.alpaca.markets). Servono le chiavi del conto demo.
+  reale solo IEX (fonte: «About Market Data API», docs.alpaca.markets). Dal 12 dicembre 2026 la ricerca li legge con le chiavi di un
+  **secondo conto demo**, solo per i prezzi, salvate dal proprietario nei segreti dell'ambiente cloud (mai nel repository). Provato il
+  12 dicembre: barre giornaliere e al minuto dal 2016, anche di società uscite dalla borsa (TWTR, FRC).
 * Per le prove giornaliere si possono usare anche i prezzi giornalieri pubblici (Yahoo, dal 1993 per SPY); per le prove nuove valgono
   solo i giorni fino al 31 dicembre 2024 (`VAULT.md`).
 * Ogni serie si controlla prima di entrare in una prova (buchi, fusi, feste, frazionamenti, dividendi, società sparite).
