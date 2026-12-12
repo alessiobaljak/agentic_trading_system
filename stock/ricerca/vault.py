@@ -1,0 +1,53 @@
+"""Il periodo chiuso delle azioni (stock/VAULT.md): le prove vedono solo i giorni fino al 31 dicembre 2024.
+
+Uso nelle prove:
+    from stock.ricerca.vault import taglia, controlla_serie
+    prezzi = taglia(prezzi)            # toglie ogni riga dopo il 31 dicembre 2024
+    controlla_serie(serie, prova=1)    # prima di salvare: errore se passa la data, salvo la prova aperta
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import pandas as pd
+
+FINE_SVILUPPO = pd.Timestamp("2024-12-31")
+APERTURE = Path(__file__).with_name("aperture.json")
+
+
+class PeriodoChiuso(Exception):
+    pass
+
+
+def _date(oggetto) -> pd.DatetimeIndex:
+    idx = oggetto.index if hasattr(oggetto, "index") else oggetto
+    idx = pd.DatetimeIndex(idx)
+    return idx.tz_localize(None) if idx.tz is not None else idx
+
+
+def taglia(oggetto):
+    """Tiene solo le righe fino al 31 dicembre 2024 compreso (indice di date)."""
+    return oggetto[_date(oggetto).normalize() <= FINE_SVILUPPO]
+
+
+def aperta(prova: int) -> bool:
+    if not APERTURE.exists():
+        return False
+    return str(prova) in json.loads(APERTURE.read_text(encoding="utf-8"))
+
+
+def controlla_serie(oggetto, prova: int | None = None) -> None:
+    """Errore se la serie contiene giorni del periodo chiuso e la prova non è stata aperta."""
+    date = _date(oggetto)
+    if len(date) and date.normalize().max() > FINE_SVILUPPO and not (prova is not None and aperta(prova)):
+        raise PeriodoChiuso(f"la serie arriva a {date.max().date()}: il periodo chiuso comincia il 1° gennaio 2025 (stock/VAULT.md)")
+
+
+def segna_apertura(prova: int, motivo: str) -> None:
+    """Una volta sola per prova, dalla sessione principale, dopo esame e PASS del revisore."""
+    dati = json.loads(APERTURE.read_text(encoding="utf-8")) if APERTURE.exists() else {}
+    if str(prova) in dati:
+        raise PeriodoChiuso(f"la prova {prova} è già stata aperta")
+    dati[str(prova)] = {"motivo": motivo, "data": pd.Timestamp.now(tz="UTC").isoformat()}
+    APERTURE.write_text(json.dumps(dati, indent=1, ensure_ascii=False), encoding="utf-8")
