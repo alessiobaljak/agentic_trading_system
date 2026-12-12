@@ -1,0 +1,85 @@
+{
+ "commit": "7762aa7",
+ "primo_lunedi": "2021-01-04",
+ "ultimo_lunedi": "2024-12-23",
+ "lunedi": 208,
+ "A": {
+  "stato": "FERMATA: nessun dato del premio in research/data",
+  "file_zip_del_premio_presenti": 0,
+  "monete_nel_pannello": 685
+ },
+ "B": {
+  "monete_con_segnale": {
+   "min": 27,
+   "mediana": 100.0,
+   "max": 100
+  },
+  "universo": {
+   "min": 27,
+   "mediana": 100.0,
+   "max": 100
+  },
+  "lunedi_con_meno_di_20_monete": 0,
+  "correlazione_rango_con_meno_S7": {
+   "media": -0.41264892115204876,
+   "mediana": -0.40115366375347206,
+   "min": -0.9591133004926107,
+   "max": 0.43654365436543646,
+   "lunedi_con_valore_assoluto_sopra_0_6": 51
+  },
+  "quota_in_comune": {
+   "B_con_F5": {
+    "lunedi": 208,
+    "qualunque_lato": {
+     "media": 0.6265830587150903,
+     "mediana": 0.6208108108108108,
+     "max": 0.9230769230769231,
+     "lunedi_sopra_60": 131
+    },
+    "stesso_lato": {
+     "media": 0.17734671827360168,
+     "mediana": 0.17164484451718492,
+     "max": 0.5769230769230769,
+     "lunedi_sopra_60": 0
+    }
+   },
+   "B_con_G1": {
+    "lunedi": 208,
+    "qualunque_lato": {
+     "media": 0.6481926900174949,
+     "mediana": 0.6521739130434783,
+     "max": 0.9230769230769231,
+     "lunedi_sopra_60": 147
+    },
+    "stesso_lato": {
+     "media": 0.16880698732692379,
+     "mediana": 0.1610810810810811,
+     "max": 0.5576923076923077,
+     "lunedi_sopra_60": 0
+    }
+   }
+  },
+  "copertura_per_anno": {
+   "2021": {
+    "monete_con_segnale_mediana": 77.0,
+    "universo_mediana": 77.0
+   },
+   "2022": {
+    "monete_con_segnale_mediana": 100.0,
+    "universo_mediana": 100.0
+   },
+   "2023": {
+    "monete_con_segnale_mediana": 100.0,
+    "universo_mediana": 100.0
+   },
+   "2024": {
+    "monete_con_segnale_mediana": 100.0,
+    "universo_mediana": 100.0
+   }
+  },
+  "monete_in_lista_mediana": {
+   "B": 49.0,
+   "F5": 52.0
+  }
+ }
+}
