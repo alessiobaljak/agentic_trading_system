@@ -51,7 +51,7 @@ prova onesta solo in avanti.
    **Prima delle 20 mattine e dei 20 «sì» (il proprietario, 12 dicembre 2026: «sì, anche fatti gravi e monete vendute con la stessa
    regola»)**: da **10 mattine con almeno un «sì» e 10 «sì»**, a ogni mattina, la lettura **serve subito** se la media delle differenze è
    almeno +1 punto e il t supera una soglia più alta: t ≥ Φ⁻¹(1 − α), con α = 0,0228 × f², f = il più piccolo fra mattine lette / 20 e
-   «sì» / 20 (spesa dell'errore del tipo Lan-DeMets con esponente 2): t ≥ 2,99 a f = 0,5, 2,47 a f = 0,75, 2 a f = 1. Prima di 20 e 20 non
+   «sì» / 20 (spesa dell'errore del tipo Lan-DeMets con esponente 2): t ≥ 2,53 a f = 0,5, 2,23 a f = 0,75, 2 a f = 1 (corretti alle 12:40, prima di ogni misura: la prima scrittura aveva 2,99 e 2,47, sbagliati). Prima di 20 e 20 non
    si dice mai «non serve».
 9. Lo script della misura (`voce14_misura.py`) si scrive prima del giudizio e non cambia le regole qui sopra.
 
