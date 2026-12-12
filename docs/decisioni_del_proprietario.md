@@ -286,6 +286,17 @@ meglio cambiare tutte le strategie attuali a 300%? Come se fino a ieri era 200 e
   resta su F5 al 300%: il codice lo fa già, perché legge i pesi del paper di F5. Ha chiesto poi cosa succederebbe aprendolo subito con 250
   dollari: oggi non partirebbe (minimo di 500 USDT nel codice, ancora da confermare da lui) e mancano i passi dell'accensione.
 
+## 12 dicembre 2026, sera: strategie per quando il mercato sale; il periodo chiuso aperto per la 205
+Le parole del proprietario: «ho capito che la migliore è F5 ma voglio trovare altre perché quando il mercato sale questa strategia non
+performa come quando scende» (misura: F5 +2,75% a settimana quando Bitcoin scende oltre il 5%, +0,51% quando sale oltre il 5%). Poi, sulla
+miscela F5 + 20% Bitcoin (prova 205: PASS tecnico, esame 0,66 e 0,69 sotto 0,80, miglioramento che viene dal rialzo di Bitcoin): «si apri
+lo stesso così vediamo come va... devi per forza trovare qualcosa per fare bene quando il mercato sale, in pratica altre strategie».
+Cosa cambia:
+* Il periodo chiuso (2025-settembre 2026) si apre per la prova 205 anche se l'esame non la promuove (`research/vault/aperture.json`):
+  eccezione del proprietario a `research/VAULT.md` regola 4, solo per questa prova.
+* La ricerca ha una priorità in più: strategie che guadagnino quando il mercato sale, per un motivo proprio (non solo perché Bitcoin sale),
+  da affiancare a F5.
+
 ## 12 dicembre 2026, pomeriggio: «voglio maggiori risultati»
 Le parole del proprietario: «voglio maggiori risultati, non ti stai impegnando a fondo a mio avviso». Cosa cambia: sempre tre prove in
 calcolo insieme, rilanciate appena una finisce (non solo nei giri delle 08:17 e delle 20:17); il conto vero con F5 si porta fino in fondo
