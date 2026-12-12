@@ -1,0 +1,21 @@
+{
+ "controllo_pesi_lordo_medio": 2.0,
+ "f5_200_peggiore": -0.5791572833129037,
+ "f5_200_peggiore_lunedi": "2021-05-17",
+ "f5_300_peggiore": -0.8687359249693556,
+ "btc_peggiore": -0.38211404527487824,
+ "btc_peggiore_lunedi": "2021-05-17",
+ "mix_200_peggiore": -0.5397486357052986,
+ "mix_200_peggiore_lunedi": "2021-05-17",
+ "mix_300_peggiore": -0.7714115490304603,
+ "mix_300_peggiore_lunedi": "2021-05-17",
+ "lordo_mix_200": 1.8,
+ "lordo_mix_300": 2.6000000000000005,
+ "settimane_btc_in_f5": 89,
+ "peso_btc_in_f5_min_max": [
+  -0.2481445850261296,
+  0.20549776981613668
+ ],
+ "settimane_f5_vende_btc": 29,
+ "nota": "limite prudente: ogni moneta al suo peggio dello stesso giorno insieme (piu' severo del reale); serie settimanale e liquidazione non modellate nella prova"
+}

@@ -1,7 +1,7 @@
 # Errori ricorrenti di questo repo (catalogo dell'auditor)
 
 Ogni voce: cosa succede, dove è stato trovato, come cercarlo. La lista cresce e non si accorcia; oltre le 300 righe si
-raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 12 dicembre 2026 (prova 204: voci 61-63, note a 1, 16, 26, 30, 45, 49, 51).
+raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 12 dicembre 2026 (prova 204: voci 61-63, note a 1, 16, 26, 30, 45, 49, 51; prova 205: note a 61-62, voce 64).
 
 ## Dati
 
@@ -185,9 +185,13 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 12 dicembre
     guadagno proprio della tendenza sopra F5 e sopra le stesse monete sempre comprate +6% l'anno, t 0,69; differenza di Sharpe con F5 sotto 0,10 nel 42% dei
     ricampionamenti a blocchi. Cercare: miscele di F5 o G1 con una gamba direzionale; rifarle sempre con Bitcoin comprato e con «sempre dentro»
     (`audits/repro/prova204_2026-12-12.py banale`, `sensi`).
+    Prova 205 (80% F5 + 20% Bitcoin, A sempre, B sopra la media dei 100 giorni): con la quota a media zero A 2,02 (sotto F5 2,10), B 2,14; il guadagno
+    di Bitcoin del periodo era scritto «a memoria» nelle regole (`DUECENTOCINQUESIMA.md:12,17`). Misura: `audits/repro/prova205_2026-12-12.py deriva`.
 62. **Condizione della prova senza l'esame in vigore** (prova 204): «promettente» per la condizione scritta (Sharpe +0,10 su F5, discesa, rialzi, 80% del
     guadagno) con l'esame a 0,65; `research/VAULT.md` regola 4 apre il periodo chiuso solo dopo esame **e** revisione, le regole della 204 (righe 20-21) dopo
-    «promettente e revisione». Cercare: «Condizione per dirla promettente» senza `asticella.esame`; dire sempre i due esiti.
+    «promettente e revisione»; anche la 205 (0,66/0,69; regole riga 23). Cercare: «promettente» senza `asticella.esame`; dire sempre i due esiti.
+64. **Condizione vera per costruzione** (prova 205, condizione 3): «guadagno nelle settimane con Bitcoin oltre +5% più alto di F5» è sempre vera se si
+    aggiunge una gamba comprata (0,2 × (quota − F5) con la quota sopra +5%). Cercare: condizioni che la miscela soddisfa senza segnale; confrontare con la banale.
 63. **Settimana come somma dei giorni** (prova 184, `centottantaquattresima.py:149` `groupby(lun).sum()`): +38,3% contro +45,3% composto in 208 settimane; e
     il «+62,2%» del rapporto, sul conto giornaliero dal 1° gennaio, contiene 3 giorni fuori dalle settimane (+12%). Cercare: `.sum()` di rendimenti
     giornalieri composti per fare la settimana; numeri del rapporto e della serie su giorni diversi.

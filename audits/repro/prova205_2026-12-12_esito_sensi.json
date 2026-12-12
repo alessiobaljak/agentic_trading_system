@@ -1,0 +1,474 @@
+{
+ "V_N": {
+  "in_v": 173,
+  "N": 215
+ },
+ "controllo": {
+  "A": {
+   "probabilita": 0.6636335295333711,
+   "t_robusto": 3.668607843130834
+  },
+  "B": {
+   "probabilita": 0.6851555005375516,
+   "t_robusto": 3.6236213805603685
+  },
+  "F5_sola": {
+   "probabilita": 0.5577493795775126,
+   "t_robusto": 3.4170157293166197
+  }
+ },
+ "griglia": {
+  "media_None_quota_16": {
+   "sharpe": 2.262,
+   "annuo": 0.741,
+   "discesa": -0.173,
+   "anni": {
+    "2021": 1.8208,
+    "2022": 0.1226,
+    "2023": 0.4931,
+    "2024": 0.9426
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.667,
+   "t_robusto": 3.663
+  },
+  "media_None_quota_18": {
+   "sharpe": 2.261,
+   "annuo": 0.73,
+   "discesa": -0.168,
+   "anni": {
+    "2021": 1.7761,
+    "2022": 0.0947,
+    "2023": 0.5133,
+    "2024": 0.9496
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.667,
+   "t_robusto": 3.67
+  },
+  "media_None_quota_20": {
+   "sharpe": 2.253,
+   "annuo": 0.72,
+   "discesa": -0.164,
+   "anni": {
+    "2021": 1.7311,
+    "2022": 0.0673,
+    "2023": 0.5336,
+    "2024": 0.9563
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.664,
+   "t_robusto": 3.669
+  },
+  "media_None_quota_22": {
+   "sharpe": 2.238,
+   "annuo": 0.709,
+   "discesa": -0.159,
+   "anni": {
+    "2021": 1.686,
+    "2022": 0.0404,
+    "2023": 0.5539,
+    "2024": 0.9627
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.655,
+   "t_robusto": 3.659
+  },
+  "media_None_quota_24": {
+   "sharpe": 2.217,
+   "annuo": 0.697,
+   "discesa": -0.155,
+   "anni": {
+    "2021": 1.6407,
+    "2022": 0.0141,
+    "2023": 0.5743,
+    "2024": 0.9688
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.642,
+   "t_robusto": 3.641
+  },
+  "media_80_quota_16": {
+   "sharpe": 2.269,
+   "annuo": 0.71,
+   "discesa": -0.173,
+   "anni": {
+    "2021": 1.8218,
+    "2022": 0.2107,
+    "2023": 0.3608,
+    "2024": 0.8394
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.67,
+   "t_robusto": 3.614
+  },
+  "media_80_quota_18": {
+   "sharpe": 2.278,
+   "annuo": 0.696,
+   "discesa": -0.168,
+   "anni": {
+    "2021": 1.778,
+    "2022": 0.1922,
+    "2023": 0.3635,
+    "2024": 0.8336
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.677,
+   "t_robusto": 3.623
+  },
+  "media_80_quota_20": {
+   "sharpe": 2.283,
+   "annuo": 0.682,
+   "discesa": -0.164,
+   "anni": {
+    "2021": 1.734,
+    "2022": 0.174,
+    "2023": 0.366,
+    "2024": 0.8276
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.681,
+   "t_robusto": 3.627
+  },
+  "media_80_quota_22": {
+   "sharpe": 2.282,
+   "annuo": 0.668,
+   "discesa": -0.159,
+   "anni": {
+    "2021": 1.6899,
+    "2022": 0.1559,
+    "2023": 0.3684,
+    "2024": 0.8213
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.682,
+   "t_robusto": 3.624
+  },
+  "media_80_quota_24": {
+   "sharpe": 2.275,
+   "annuo": 0.654,
+   "discesa": -0.155,
+   "anni": {
+    "2021": 1.6458,
+    "2022": 0.138,
+    "2023": 0.3706,
+    "2024": 0.8147
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.679,
+   "t_robusto": 3.614
+  },
+  "media_90_quota_16": {
+   "sharpe": 2.239,
+   "annuo": 0.699,
+   "discesa": -0.173,
+   "anni": {
+    "2021": 1.8218,
+    "2022": 0.1847,
+    "2023": 0.3615,
+    "2024": 0.8315
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.652,
+   "t_robusto": 3.564
+  },
+  "media_90_quota_18": {
+   "sharpe": 2.244,
+   "annuo": 0.684,
+   "discesa": -0.168,
+   "anni": {
+    "2021": 1.778,
+    "2022": 0.1635,
+    "2023": 0.3642,
+    "2024": 0.8247
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.656,
+   "t_robusto": 3.565
+  },
+  "media_90_quota_20": {
+   "sharpe": 2.245,
+   "annuo": 0.669,
+   "discesa": -0.164,
+   "anni": {
+    "2021": 1.734,
+    "2022": 0.1427,
+    "2023": 0.3668,
+    "2024": 0.8177
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.657,
+   "t_robusto": 3.56
+  },
+  "media_90_quota_22": {
+   "sharpe": 2.24,
+   "annuo": 0.654,
+   "discesa": -0.159,
+   "anni": {
+    "2021": 1.6899,
+    "2022": 0.1221,
+    "2023": 0.3693,
+    "2024": 0.8104
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.656,
+   "t_robusto": 3.549
+  },
+  "media_90_quota_24": {
+   "sharpe": 2.229,
+   "annuo": 0.639,
+   "discesa": -0.155,
+   "anni": {
+    "2021": 1.6458,
+    "2022": 0.1019,
+    "2023": 0.3716,
+    "2024": 0.8029
+   },
+   "condizioni_tutte": false,
+   "condizioni_false": [
+    "4"
+   ],
+   "probabilita": 0.649,
+   "t_robusto": 3.532
+  },
+  "media_100_quota_16": {
+   "sharpe": 2.275,
+   "annuo": 0.713,
+   "discesa": -0.173,
+   "anni": {
+    "2021": 1.7786,
+    "2022": 0.2259,
+    "2023": 0.3691,
+    "2024": 0.847
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.672,
+   "t_robusto": 3.61
+  },
+  "media_100_quota_18": {
+   "sharpe": 2.286,
+   "annuo": 0.7,
+   "discesa": -0.168,
+   "anni": {
+    "2021": 1.7301,
+    "2022": 0.2093,
+    "2023": 0.3728,
+    "2024": 0.8422
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.68,
+   "t_robusto": 3.62
+  },
+  "media_100_quota_20": {
+   "sharpe": 2.292,
+   "annuo": 0.686,
+   "discesa": -0.164,
+   "anni": {
+    "2021": 1.6818,
+    "2022": 0.1928,
+    "2023": 0.3764,
+    "2024": 0.837
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.685,
+   "t_robusto": 3.624
+  },
+  "media_100_quota_22": {
+   "sharpe": 2.294,
+   "annuo": 0.673,
+   "discesa": -0.159,
+   "anni": {
+    "2021": 1.6336,
+    "2022": 0.1765,
+    "2023": 0.3798,
+    "2024": 0.8317
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.688,
+   "t_robusto": 3.622
+  },
+  "media_100_quota_24": {
+   "sharpe": 2.29,
+   "annuo": 0.659,
+   "discesa": -0.155,
+   "anni": {
+    "2021": 1.5855,
+    "2022": 0.1603,
+    "2023": 0.3831,
+    "2024": 0.826
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.686,
+   "t_robusto": 3.614
+  },
+  "media_110_quota_16": {
+   "sharpe": 2.293,
+   "annuo": 0.728,
+   "discesa": -0.173,
+   "anni": {
+    "2021": 1.8404,
+    "2022": 0.2376,
+    "2023": 0.3691,
+    "2024": 0.8543
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.683,
+   "t_robusto": 3.621
+  },
+  "media_110_quota_18": {
+   "sharpe": 2.306,
+   "annuo": 0.717,
+   "discesa": -0.168,
+   "anni": {
+    "2021": 1.7986,
+    "2022": 0.2223,
+    "2023": 0.3728,
+    "2024": 0.8503
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.692,
+   "t_robusto": 3.634
+  },
+  "media_110_quota_20": {
+   "sharpe": 2.315,
+   "annuo": 0.705,
+   "discesa": -0.164,
+   "anni": {
+    "2021": 1.7566,
+    "2022": 0.207,
+    "2023": 0.3764,
+    "2024": 0.846
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.699,
+   "t_robusto": 3.642
+  },
+  "media_110_quota_22": {
+   "sharpe": 2.319,
+   "annuo": 0.693,
+   "discesa": -0.159,
+   "anni": {
+    "2021": 1.7146,
+    "2022": 0.192,
+    "2023": 0.3798,
+    "2024": 0.8415
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.703,
+   "t_robusto": 3.644
+  },
+  "media_110_quota_24": {
+   "sharpe": 2.317,
+   "annuo": 0.681,
+   "discesa": -0.155,
+   "anni": {
+    "2021": 1.6724,
+    "2022": 0.177,
+    "2023": 0.3831,
+    "2024": 0.8366
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.704,
+   "t_robusto": 3.642
+  },
+  "media_120_quota_16": {
+   "sharpe": 2.293,
+   "annuo": 0.728,
+   "discesa": -0.173,
+   "anni": {
+    "2021": 1.8404,
+    "2022": 0.2376,
+    "2023": 0.3691,
+    "2024": 0.8543
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.683,
+   "t_robusto": 3.621
+  },
+  "media_120_quota_18": {
+   "sharpe": 2.306,
+   "annuo": 0.717,
+   "discesa": -0.168,
+   "anni": {
+    "2021": 1.7986,
+    "2022": 0.2223,
+    "2023": 0.3728,
+    "2024": 0.8503
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.692,
+   "t_robusto": 3.634
+  },
+  "media_120_quota_20": {
+   "sharpe": 2.315,
+   "annuo": 0.705,
+   "discesa": -0.164,
+   "anni": {
+    "2021": 1.7566,
+    "2022": 0.207,
+    "2023": 0.3764,
+    "2024": 0.846
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.699,
+   "t_robusto": 3.642
+  },
+  "media_120_quota_22": {
+   "sharpe": 2.319,
+   "annuo": 0.693,
+   "discesa": -0.159,
+   "anni": {
+    "2021": 1.7146,
+    "2022": 0.192,
+    "2023": 0.3798,
+    "2024": 0.8415
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.703,
+   "t_robusto": 3.644
+  },
+  "media_120_quota_24": {
+   "sharpe": 2.317,
+   "annuo": 0.681,
+   "discesa": -0.155,
+   "anni": {
+    "2021": 1.6724,
+    "2022": 0.177,
+    "2023": 0.3831,
+    "2024": 0.8366
+   },
+   "condizioni_tutte": true,
+   "condizioni_false": [],
+   "probabilita": 0.704,
+   "t_robusto": 3.642
+  }
+ }
+}

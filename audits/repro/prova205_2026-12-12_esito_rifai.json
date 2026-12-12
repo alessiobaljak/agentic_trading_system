@@ -1,0 +1,129 @@
+{
+ "f5_ultimo_lunedi_nel_file_ok": true,
+ "settimane": 208,
+ "primo": "2021-01-04",
+ "ultimo": "2024-12-23",
+ "A": {
+  "diff_quota_prova_contro_mia": 0.0,
+  "diff_miscela_salvata_contro_mia": 1.0614339268633088e-16,
+  "settimane_lunghe": 208,
+  "mie": {
+   "settimane": 208,
+   "composto": 7.7449743324918945,
+   "annuo": 0.7196483002870662,
+   "sharpe": 2.2533034893077093,
+   "sortino": 4.659158759197462,
+   "discesa": -0.16375450281946646,
+   "durata_discesa_settimane": 36,
+   "asimmetria": 0.588012182521321,
+   "curtosi": 4.4558716899526285,
+   "per_anno": {
+    "2021": 1.7311,
+    "2022": 0.0673,
+    "2023": 0.5336,
+    "2024": 0.9563
+   }
+  },
+  "pubblicate": {
+   "annuo_composto": 0.719648300287066,
+   "sharpe_52": 2.2533034893077093,
+   "discesa_max": -0.16375450281946657
+  },
+  "condizioni_mie": {
+   "1": true,
+   "2": true,
+   "3": true,
+   "4": true,
+   "5": true,
+   "6": true,
+   "tutte": true
+  }
+ },
+ "B": {
+  "diff_quota_prova_contro_mia": 0.0,
+  "diff_miscela_salvata_contro_mia": 1.0473392986209973e-16,
+  "settimane_lunghe": 118,
+  "mie": {
+   "settimane": 208,
+   "composto": 7.088245710134844,
+   "annuo": 0.6864116123325492,
+   "sharpe": 2.2922345246874145,
+   "sortino": 4.811344436615789,
+   "discesa": -0.1637545028194668,
+   "durata_discesa_settimane": 32,
+   "asimmetria": 0.7008656184032316,
+   "curtosi": 4.759995636794983,
+   "per_anno": {
+    "2021": 1.6818,
+    "2022": 0.1928,
+    "2023": 0.3764,
+    "2024": 0.837
+   }
+  },
+  "pubblicate": {
+   "annuo_composto": 0.686411612332549,
+   "sharpe_52": 2.292234524687414,
+   "discesa_max": -0.1637545028194669
+  },
+  "condizioni_mie": {
+   "1": true,
+   "2": true,
+   "3": true,
+   "4": true,
+   "5": true,
+   "6": true,
+   "tutte": true
+  }
+ },
+ "F5": {
+  "settimane": 208,
+  "composto": 9.82281738671205,
+  "annuo": 0.8137819792338776,
+  "sharpe": 2.096467573436009,
+  "sortino": 3.8959368327475667,
+  "discesa": -0.2665931100240435,
+  "durata_discesa_settimane": 37,
+  "asimmetria": 0.29802650765722033,
+  "curtosi": 5.7726700020970485,
+  "per_anno": {
+   "2021": 2.1663,
+   "2022": 0.3653,
+   "2023": 0.3346,
+   "2024": 0.8759
+  }
+ },
+ "quota_A": {
+  "settimane": 208,
+  "composto": 0.6540199346098232,
+  "annuo": 0.13405778661688483,
+  "sharpe": 0.5103145627167446,
+  "sortino": 0.7648256382846509,
+  "discesa": -0.7742953779320982,
+  "durata_discesa_settimane": 191,
+  "asimmetria": -0.05005256706685478,
+  "curtosi": 3.9986471538249964,
+  "per_anno": {
+   "2021": 0.0596,
+   "2022": -0.6631,
+   "2023": 1.3555,
+   "2024": 0.9673
+  }
+ },
+ "quota_B": {
+  "settimane": 208,
+  "composto": 0.3926041591349596,
+  "annuo": 0.08631786551507425,
+  "sharpe": 0.4075935900821904,
+  "sortino": 0.6352338625113965,
+  "discesa": -0.5629985274925553,
+  "durata_discesa_settimane": 195,
+  "asimmetria": 0.3551249037128364,
+  "curtosi": 7.001781770887829,
+  "per_anno": {
+   "2021": 0.0332,
+   "2022": -0.3413,
+   "2023": 0.3991,
+   "2024": 0.4625
+  }
+ }
+}
