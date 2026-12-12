@@ -104,7 +104,7 @@ def elenco_titoli() -> pd.DataFrame:
     DATI.mkdir(exist_ok=True)
     f = DATI / "titoli_alpaca.csv"
     if f.exists():
-        return pd.read_csv(f)
+        return pd.read_csv(f, dtype={"simbolo": str}, keep_default_na=False)  # il simbolo «NAN» non è un buco
     righe = []
     for stato in ("active", "inactive"):
         r = requests.get(PAGINA_ALPACA, params={"status": stato, "asset_class": "us_equity"}, timeout=60)
@@ -147,8 +147,7 @@ def mensili_tutti(inizio: str = "2016-01-01", fine: str = "2024-12-31") -> pd.Da
     DATI.mkdir(exist_ok=True)
     f = DATI / "mensili_tutti.csv.gz"
     if f.exists():
-        d = pd.read_csv(f, parse_dates=["ora"])
-        return d
+        return pd.read_csv(f, parse_dates=["ora"], dtype={"simbolo": str}, keep_default_na=False, na_values={"PrezzoMedio": [""]})
     simboli = elenco_titoli()["simbolo"].tolist()
     righe = []
     for i in range(0, len(simboli), 100):
@@ -179,7 +178,7 @@ def giornalieri_universo(n: int = 500) -> pd.DataFrame:
     """Barre giornaliere (aggiustate) di tutti i simboli entrati almeno una volta nell'universo, 2016-2024, formato lungo."""
     f = DATI / f"giornalieri_universo_{n}.csv.gz"
     if f.exists():
-        return pd.read_csv(f, parse_dates=["ora"])
+        return pd.read_csv(f, parse_dates=["ora"], dtype={"simbolo": str}, keep_default_na=False, na_values={"PrezzoMedio": [""]})
     simboli = sorted(universo_mensile(n)["simbolo"].unique())
     righe = []
     for i in range(0, len(simboli), 50):
