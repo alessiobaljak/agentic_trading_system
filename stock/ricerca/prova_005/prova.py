@@ -109,7 +109,7 @@ def costruisci(variante, R, P, dv, cal, u):
         per_s = {s: g["R"].sort_values().to_numpy() for s, g in R.groupby("simbolo")}
         def ripetuto(r):
             a = per_s[r.simbolo]
-            dif = (r.R - a) / np.timedelta64(1, "D")
+            dif = (np.datetime64(r.R) - a.astype("datetime64[ns]")) / np.timedelta64(1, "D")
             return bool(((dif >= 361) & (dif <= 367)).any())
         R = R[[ripetuto(r) for r in R.itertuples()]]
     W = np.zeros((n, len(cols))); RATE = np.zeros((n, len(cols)))
