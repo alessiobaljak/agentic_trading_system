@@ -34,3 +34,5 @@ poche.
   demo (oggi sono un'ipotesi).
 * Il rimbalzo della settimana fra azioni (prova 4) è il primo positivo dopo i costi (5-7% l'anno), ma debole (t 1,3-1,8) e con anni
   negativi.
+* Prima della Fed (prova 17): la più vicina finora (t 2,84, +0,33% a riunione, 2 anni negativi su 9). Pochi eventi (8 l'anno): da seguire
+  in avanti a tavolino, senza ritocchi.
