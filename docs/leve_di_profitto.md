@@ -45,6 +45,9 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   cercando strategie come F5 dove ho punti percentuale ogni giorno»). **Da oggi l'ordine delle proposte**: prima le leve che sono
   strategie e possono rendere decine di punti l'anno sul conto piccolo (6, 5, 8), poi i ritocchi dei costi (4, 7). Prossima proposta:
   la 6 (F5 divisa in sette parti); lo scout riempie la 5 con idee nuove, anche dai video.
+* **12 dicembre, 08:17**: **leva 6 partita** (prova 188, F5 al 300% divisa in sette parti: regole `research/programma7/CENTOTTANTOTTESIMA.md`,
+  strategy-researcher al lavoro); lo scout cerca idee nuove (da oggi alle 08:17 e alle 20:17). Il tetto per moneta (richiesta del
+  proprietario, prova 187): no.
 
 ## La tabella, in ordine di guadagno atteso
 
