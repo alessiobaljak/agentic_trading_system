@@ -9,6 +9,7 @@ aggiunge il proxy dell'ambiente alle richieste verso data.alpaca.markets.
 """
 from __future__ import annotations
 
+import re
 import time
 from pathlib import Path
 
@@ -131,6 +132,13 @@ def _barre_molti(simboli: list[str], intervallo: str, inizio: str, fine: str) ->
         if r.status_code == 429:
             time.sleep(5)
             continue
+        if r.status_code == 400 and not pagina:
+            # un simbolo che Alpaca non accetta (per esempio i diritti «032CVR011»): si divide il gruppo e si salta solo lui
+            if len(simboli) == 1:
+                return []
+            meta = len(simboli) // 2
+            return (_barre_molti(simboli[:meta], intervallo, inizio, fine)
+                    + _barre_molti(simboli[meta:], intervallo, inizio, fine))
         r.raise_for_status()
         j = r.json()
         for s, bb in (j.get("bars") or {}).items():
@@ -148,7 +156,8 @@ def mensili_tutti(inizio: str = "2016-01-01", fine: str = "2024-12-31") -> pd.Da
     f = DATI / "mensili_tutti.csv.gz"
     if f.exists():
         return pd.read_csv(f, parse_dates=["ora"], dtype={"simbolo": str}, keep_default_na=False, na_values={"PrezzoMedio": [""]})
-    simboli = elenco_titoli()["simbolo"].tolist()
+    # solo i simboli di forma normale (azioni e classi come BRK.B); fuori diritti, privilegiate «.PR», codici numerici
+    simboli = [s for s in elenco_titoli()["simbolo"] if re.fullmatch(r"[A-Z]{1,5}(\.[A-Z])?", s)]
     righe = []
     for i in range(0, len(simboli), 100):
         righe += _barre_molti(simboli[i:i + 100], "1Month", inizio, fine)
