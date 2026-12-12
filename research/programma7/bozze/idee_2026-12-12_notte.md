@@ -1,0 +1,23 @@
+# Idee dello scout, 12 dicembre 2026, notte (richiesta: struttura del mercato dei perpetui, dati a 1 ora)
+
+Esito onesto: le spese di due ordini (0,08-0,14%) mangiano ogni vantaggio orario piccolo (prova 191). Restano solo idee con un incasso certo per operazione (il funding) o con giro settimanale come F5.
+Con regole scritte (numeri provvisori 201-203), in ordine di guadagno atteso sul conto da 1.000 USDT l'anno dopo le spese:
+1. **FW, incassare il funding nelle 2 ore del regolamento** (`regole_funding_finestra_2026-12-12d.md`): corto solo da 1 ora prima a 1 ora dopo il regolamento (00, 08, 16 UTC) sulle monete con funding precedente ≥ +0,10% (A), lungo con ≤ −0,10% (B);
+   fonti: Schmeling-Schrimpf-Todorov (BIS 1087), He-Manela-Ross-von Wachter (arXiv 2212.06888). Se riesce +15-20 punti; probabilità 0,06; **atteso circa 11**. Il cancello 0 la ferma prima dei prezzi se il funding incassato è sotto 0,08% o gli eventi sono pochi.
+2. **SG, il giorno della settimana che la moneta ripete** (`regole_stesso_giorno_settimana_2026-12-12d.md`): idea 25 del registro, mai calcolata; Long-Zaremba e altri (FRL 2020), Keloharju-Linnainmaa-Nyberg (JF 2016). Se riesce +25; probabilità 0,03; **atteso circa 8**. Rischio: giro giornaliero (M3 pagava 23,8 punti di spese); il cancello 0 la ferma se il giro costa più di 40 punti.
+3. **OS, ore piene contro fine settimana** (`regole_sessioni_ore_sottili_2026-12-12d.md`): classifica settimanale come F5 sul rendimento delle ore 13-21 UTC feriali (continua) e del fine settimana (ritorna); Llorente e altri (RFS 2002), Lou-Polk-Skouras (JFE 2019), Heston-Korajczyk-Sadka (JF 2010). Se riesce +20; probabilità 0,03; **atteso circa 6**. Cancello 0 contro F5 sullo stesso lato e contro il momento semplice.
+
+Viste e **non scritte** (con il perché):
+4. **Prezzo prima e dopo il regolamento con funding estremo**: è la I-006 del programma 5 (bruciata in C, nessun effetto oltre il caso); la 201 ne usa solo il funding.
+5. **Le monete che seguono Bitcoin in ritardo dopo una sua fiammata oraria**: I-007 (bruciata in C) e I-014 (bruciata in V: le altre monete dopo lo strappo di Bitcoin fanno quanto il caso); 195 (ritardo di prezzo, −19% l'anno).
+6. **Fiammate, cascate, rialzi con volume a 1 ora**: già provate (G16-G19 prove 75-78, 81-82, 104, 112, 134; la 112 a 1 ora +0,15% netto non basta); la continuazione con il volume alto a una settimana è la 192 B (−24,8% l'anno).
+7. **Scadenza delle opzioni del venerdì e riunioni americane**: 159 (non si fa), 70 (barrata), 96 e 98 (Fed e inflazione, bocciate), 142.
+8. **Stagionalità oraria di Bitcoin ed Ether**: già la 191 (no: le spese mangiano il vantaggio).
+9. **Intraday su Bitcoin con le sessioni (inversione/continuazione a 12 ore, MDPI 2026, J. Risk Financial Management 19(9), letto solo il riassunto)**: un'ora di vantaggio contro due ordini al giorno a 100% di esposizione, come 130 e 191: non si fa.
+10. **Interesse aperto e rapporto dei grandi trader (file «metrics» di Binance)**: dipende dallo scarico della 185 (interrotto l'11 dicembre, nessuna copertura verificata); Hong e Yogo (JFE 2012, la crescita dell'interesse aperto prevede i rendimenti) sarebbe la fonte; da scrivere solo dopo il cancello 0 della 185.
+11. **Prezzo di premio orario del perpetuo (premiumIndex)**: dato non presente a 1 ora nel repository (solo giornaliero, prove 19 e P1); costo dello scarico da verificare.
+
+Video e forum: due ricerche su YouTube (dominio limitato) sul funding intorno al regolamento e sulle sessioni delle monete: solo titoli di spiegazioni (per esempio youtube.com/watch?v=8wJQrfn_otM «I Tested Every Popular Day Trading Strategy. Your Favorite Is Dead.»,
+youtube.com/watch?v=sV_B03EfZLw «I Tried the Famous Free Money Crypto Strategy», youtube.com/watch?v=HB1CLz0Z1NY backtest su dati orari con Python e SQL); le pagine non si leggono da qui, nessuna regola precisa verificabile; i guadagni dichiarati non contano. Due ricerche su articoli: nessuno studio con le monete a 1 ora e le fasce orarie in classifica; trovato solo Long-Zaremba (giorno della settimana, 2020).
+Controllati in registro: regolament, settlement, sessione, weekend, fine settimana, orari, fiammat, scadenza, apertura, funding, volume, continuazion, oraria, interesse aperto, liquidazion, notte, domenica, venerd, stagional, ritardo, giorno della settimana, metrics, taker, premium, mark, Gervais, Keloharju, Chinco.
+**Onestà finale**: la somma degli attesi è circa 25 USDT l'anno; nessuna è una strategia da punti ogni giorno come F5. FW è l'unica con un incasso certo per operazione; il suo cancello 0 costa poco e dice presto se esiste. Casi e monete non contati (la lettura di `research/data` è vietata a questo agente).
