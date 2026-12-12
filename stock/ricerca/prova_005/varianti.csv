@@ -1,0 +1,5 @@
+ora_utc,prova,variante,descrizione,commit,posizioni_entrate,giorni,sharpe,annuo,t_robusto,probabilita,beta,esito
+2026-12-12T05:13:37+00:00,5,1,settimana intera,493459a,5895,1950,0.022,0.0035,0.06,0.526,0.038,"anni non positivi 2017,2018,2021,2022,2023; t robusto 0.06 sotto 3; probabilita' 0.53 sotto 0,80; Sharpe non sopra lo SPY; probabilita' di battere lo SPY sotto 0,80"
+2026-12-12T05:13:41+00:00,5,2,finestra stretta -1/+1,493459a,5654,1951,-0.061,-0.008,-0.17,0.433,0.018,"netto non positivo; anni non positivi 2017,2018,2021; t robusto -0.17 sotto 3; probabilita' 0.43 sotto 0,80; Sharpe non sopra lo SPY; probabilita' di battere lo SPY sotto 0,80"
+2026-12-12T05:13:42+00:00,5,3,"settimana, solo date ripetute",493459a,,,,,,,,ERRORE UFuncTypeError: ufunc 'subtract' cannot use operands with types dtype('O') and dtype('<M8[us]')
+2026-12-12T05:14:02+00:00,5,3,"settimana, solo date ripetute",493459a,,,,,,,,ERRORE UFuncTypeError: ufunc 'subtract' cannot use operands with types dtype('O') and dtype('<M8[us]')

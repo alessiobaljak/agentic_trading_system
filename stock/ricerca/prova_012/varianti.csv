@@ -1,0 +1,10 @@
+ora_utc,prova,variante,costi,giorni,sharpe,annuo,esito
+2026-12-12T05:13:29+00:00,12,1 ribilancio mensile giorno e notte,metà costi (verdetto),2055,0.013,-0.0074,"NON PASSA: anni non positivi 2017,2018,2019,2023; t robusto 0.04 sotto 3; probabilita' 0.52 sotto 0,80; Sharpe non più alto dello SPY"
+2026-12-12T05:13:29+00:00,12,1 ribilancio mensile giorno e notte,costi pieni,2055,0.007,-0.0083,"NON PASSA: anni non positivi 2017,2018,2019,2023; t robusto 0.02 sotto 3; probabilita' 0.51 sotto 0,80; Sharpe non più alto dello SPY"
+2026-12-12T05:13:29+00:00,12,1 ribilancio mensile giorno e notte,senza costi,2055,0.131,0.0086,"NON PASSA: anni non positivi 2017,2018,2019,2023; t robusto 0.40 sotto 3; probabilita' 0.65 sotto 0,80; Sharpe non più alto dello SPY"
+2026-12-12T05:13:29+00:00,12,"2 notte, prime 100 per scambi",metà costi (verdetto),2063,0.222,0.0175,"NON PASSA: anni non positivi 2018,2019,2023; t robusto 0.65 sotto 3; probabilita' 0.74 sotto 0,80; Sharpe non più alto dello SPY"
+2026-12-12T05:13:29+00:00,12,"2 notte, prime 100 per scambi",costi pieni,2063,-0.276,-0.0325,"NON PASSA: netto non positivo; anni non positivi 2018,2019,2022,2023; t robusto -0.81 sotto 3; probabilita' 0.21 sotto 0,80; Sharpe non più alto dello SPY"
+2026-12-12T05:13:29+00:00,12,"2 notte, prime 100 per scambi",senza costi,2063,0.919,0.0919,"NON PASSA: anni non positivi 2019,2023; t robusto 2.69 sotto 3"
+2026-12-12T05:13:29+00:00,12,"3 notte, lista mensile",metà costi (verdetto),2054,-0.167,-0.0138,"NON PASSA: netto non positivo; anni non positivi 2017,2018,2019,2023; t robusto -0.48 sotto 3; probabilita' 0.31 sotto 0,80; Sharpe non più alto dello SPY"
+2026-12-12T05:13:29+00:00,12,"3 notte, lista mensile",costi pieni,2054,-1.778,-0.1174,"NON PASSA: netto non positivo; anni non positivi 2016,2017,2018,2019,2020,2021,2022,2023,2024; t robusto -5.13 sotto 3; probabilita' 0.00 sotto 0,80; Sharpe non più alto dello SPY"
+2026-12-12T05:13:29+00:00,12,"3 notte, lista mensile",senza costi,2054,1.737,0.1244,NON PASSA: anni non positivi 2023

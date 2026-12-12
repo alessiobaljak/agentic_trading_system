@@ -29,3 +29,8 @@ poche.
   2022) bocciano tutto (prove 1 e 2). Le prossime idee devono guadagnare anche quando il mercato scende: comprate e vendute in pari,
   oppure su eventi che non dipendono dalla direzione dell'indice.
 * Ogni scambio deve guadagnare molto più dello 0,02% di costo (prova 1).
+* La notte fra azioni (prove 6 e 12): il segnale c'è solo se si sta comprati e venduti **di notte**, cioè con due ordini al giorno per
+  azione; i costi lo mangiano, e tenendo le posizioni anche di giorno sparisce. Si riprende solo con costi d'asta misurati davvero sul
+  demo (oggi sono un'ipotesi).
+* Il rimbalzo della settimana fra azioni (prova 4) è il primo positivo dopo i costi (5-7% l'anno), ma debole (t 1,3-1,8) e con anni
+  negativi.
