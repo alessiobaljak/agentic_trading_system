@@ -36,3 +36,10 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
   non ha dato): nessuna passa. La migliore dopo i costi: la 4 (rimbalzo della settimana fra azioni, 5-7% l'anno, t 1,3-1,8).
 * Dati pronti: fondi (Yahoo dal 1999), minuti Alpaca dal 2016, universo delle 500 azioni più scambiate con le uscite dalla borsa.
 * Prossimo passo proposto al proprietario: misurare sul demo il costo vero degli ordini all'asta (decide la notte fra azioni).
+
+## 12 dicembre 2026, pomeriggio
+* Il proprietario: «mandala al revisore»: prove 13 (notte fra azioni con il costo d'asta misurato) e 17 (prima della Fed) mandate a
+  backtest-auditor nonostante la regola «ogni anno positivo» non sia rispettata (13: 2019 e 2023; 17: 2016 e 2021). La decisione su quella
+  regola resta del proprietario.
+* Il proprietario chiede «ogni giorno in positivo da un punto di vista di net profit». Misura sulla prova 13 variante 1 (serie netta,
+  `ricerca/prova_013/risultati/serie_1.csv`): giorni positivi 56,0% su 2.036, settimane 58,2%, mesi 64,3%, media +0,032% al giorno.
