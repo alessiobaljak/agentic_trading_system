@@ -29,3 +29,13 @@ Stima nostra, non misura. Cercato nel registro: mancano Heston, Hartzmark, Georg
 | 17 | Prima della Fed: lungo SPY 24 ore prima dell'annuncio, leva 2 (Lucca e Moench 2015 JF) | a eventi (8 l'anno) | prima della Fed | date della Fed (gratis, a mano) | 3-5% con leva 2, probabilità 0,15 (indebolito dopo lo studio; t 3 con 72 eventi difficile): circa 0,6 |
 
 Famiglie: quattro nuove (mezz'ora ripetuta, premio del dividendo, vicinanza al massimo, prima della Fed), in tutto 14; la 13 resta nella famiglia «notte fra azioni».
+
+## Terza serie (12 dicembre 2026, su richiesta del proprietario: centinaia di prove): griglie 19 e 20
+Stima nostra, non misura. Cercato nel registro: la 14 (mezz'ora ripetuta) e la 8 (SPY) non si ripetono; la prova 3 (utili dal volume) è diversa dalla famiglia «giorno di notizia». Numeri contati da `griglia.py` di ogni prova.
+
+| N. | Idea (fonte) | Tipo | Famiglie | Dato | Guadagno atteso (stima) |
+|---|---|---|---|---|---|
+| 19 | Fabbrica in giornata, **462 varianti**: rottura dell'apertura, falsa rottura, salto d'apertura, volume dei primi minuti, prezzo medio del giorno, inizio e fine seduta, impulso con volume, scarto dall'indice, salto di un minuto, livelli di ieri, ricerca automatica a finestre (Zarattini, Barbon e Aziz 2024 SSRN 4729284; Zarattini e Aziz 2023; Berkman e altri 2012 JFQA; Gao e altri 2018 JFE; Nagel 2012 RFS; Chan 2003 JF; Gu, Kelly e Xiu 2020 RFS); costi a mercato e a limite | in giornata, nessuna notte | 11 | **minuti Alpaca 2016-2024 di SPY, QQQ, IWM + prime 30 azioni del mese: da scaricare, 55-80 milioni di righe, ore** | 10-30% l'anno se una regge, probabilità 0,05 (costi alti, sconto con N=462): circa 1,0 |
+| 20 | Fabbrica a eventi, **556 varianti**: giorno di notizia, salto grande, frazionamenti, entrata e uscita dalle 500/100, scadenza opzioni mensile e trimestrale, fine trimestre, vigilia di festa, Fed, vetrina di fine periodo (Chan 2003; Savor 2012; Ariel 1990; Stoll e Whaley 1987; Lucca e Moench 2015; Musto 1997) | a eventi, anche in pari con SPY | 10 | **barre giornaliere già in casa**; da scaricare solo raw e split per i frazionamenti (leggero) | 5-10% l'anno se una regge, probabilità 0,05 (pochi eventi sui fondi, sconto con N=556): circa 0,4 |
+
+Famiglie: 21 nuove (11 + 10), in tutto 35 con le precedenti; regole in `prova_019/REGOLE.md` e `prova_020/REGOLE.md`.
