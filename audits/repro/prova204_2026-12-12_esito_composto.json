@@ -1,0 +1,146 @@
+{
+ "diff_somma_contro_salvata": 4.0072112295064244e-16,
+ "composto_giorni_tutti": 0.6223674207957821,
+ "giorni_prima_del_primo_lunedi": [
+  "2021-01-01",
+  "2021-01-02",
+  "2021-01-03"
+ ],
+ "composto_giorni_prima_del_primo_lunedi": 0.1195861323111096,
+ "composto_giorni_dopo_ultima_settimana": 0.0,
+ "composto_settimane_somma": 0.38349777515428385,
+ "composto_settimane_composte": 0.4528700406061765,
+ "media_differenza_settimanale_comp_meno_somma": 0.0002616690531139055,
+ "settimane_comp_sopra_somma": 0.4326923076923077,
+ "diff_settimanale_max": 0.0300426116412833,
+ "misure": {
+  "F5": {
+   "settimane": 208,
+   "rendimento_composto": 9.82281738671205,
+   "annuo_composto": 0.8137819792338776,
+   "discesa_max": -0.2665931100240435,
+   "durata_discesa_max_settimane": 37,
+   "sharpe_52": 2.096467573436009,
+   "sortino_52": 3.8959368327475667,
+   "per_anno_composto": {
+    "2021": 2.166279462434128,
+    "2022": 0.36527317077748855,
+    "2023": 0.3346271104875662,
+    "2024": 0.875908228071453
+   },
+   "per_anno_somma52": {
+    "2021": 1.24986537988972,
+    "2022": 0.3310621052424987,
+    "2023": 0.3184392787470024,
+    "2024": 0.6814921247658452
+   },
+   "settimane_positive": 0.6201923076923077
+  },
+  "A_somma": {
+   "settimane": 208,
+   "rendimento_composto": 6.789267044214201,
+   "annuo_composto": 0.6706064288067222,
+   "discesa_max": -0.17857432795679717,
+   "durata_discesa_max_settimane": 36,
+   "sharpe_52": 2.2420372838674876,
+   "sortino_52": 4.719378895491311,
+   "per_anno_composto": {
+    "2021": 1.7999228590282264,
+    "2022": 0.2301215350015744,
+    "2023": 0.3257161753874154,
+    "2024": 0.7058936410820607
+   },
+   "per_anno_somma52": {
+    "2021": 1.092021355258822,
+    "2022": 0.21841033029670337,
+    "2023": 0.30081030818340887,
+    "2024": 0.5657177087521927
+   },
+   "settimane_positive": 0.6057692307692307
+  },
+  "A_composto": {
+   "settimane": 208,
+   "rendimento_composto": 6.873110949314933,
+   "annuo_composto": 0.6750840097953175,
+   "discesa_max": -0.1794901972403793,
+   "durata_discesa_max_settimane": 36,
+   "sharpe_52": 2.2519202655732977,
+   "sortino_52": 4.773320850175001,
+   "per_anno_composto": {
+    "2021": 1.8284781508358856,
+    "2022": 0.2304704817335277,
+    "2023": 0.32649207179532214,
+    "2024": 0.7053663332097435
+   },
+   "per_anno_somma52": {
+    "2021": 1.102326072436845,
+    "2022": 0.21870735856809242,
+    "2023": 0.3014252477771934,
+    "2024": 0.5653864563185347
+   },
+   "settimane_positive": 0.6057692307692307
+  },
+  "B_composto": {
+   "settimane": 208,
+   "rendimento_composto": 5.031891791101067,
+   "annuo_composto": 0.5671601704358433,
+   "discesa_max": -0.1250330409586613,
+   "durata_discesa_max_settimane": 35,
+   "sharpe_52": 2.209358265823104,
+   "sortino_52": 5.109068025058176,
+   "per_anno_composto": {
+    "2021": 1.5563813093830006,
+    "2022": 0.1359924908899106,
+    "2023": 0.3165133389096597,
+    "2024": 0.5777100208107824
+   },
+   "per_anno_somma52": {
+    "2021": 0.9916715918471888,
+    "2022": 0.13444129856228776,
+    "2023": 0.28866472454983655,
+    "2024": 0.47830720498305174
+   },
+   "settimane_positive": 0.5961538461538461
+  },
+  "tendenza_composta": {
+   "settimane": 208,
+   "rendimento_composto": 0.4528700406061765,
+   "annuo_composto": 0.09788459696581664,
+   "discesa_max": -0.4370510005375998,
+   "durata_discesa_max_settimane": 190,
+   "sharpe_52": 0.4360485496992779,
+   "sortino_52": 0.7220118684931227,
+   "per_anno_composto": {
+    "2021": 0.4047999922475922,
+    "2022": -0.21185670199026385,
+    "2023": 0.2387308188281141,
+    "2024": 0.05932724619976226
+   },
+   "per_anno_somma52": {
+    "2021": 0.5121688426253453,
+    "2022": -0.2307116281295326,
+    "2023": 0.23336912389795716,
+    "2024": 0.10096378252929217
+   },
+   "settimane_positive": 0.44711538461538464
+  }
+ },
+ "condizioni_A_composto": {
+  "sharpe_sopra_di_0_10": true,
+  "discesa_non_piu_profonda": true,
+  "rialzo_oltre_5_sale": true,
+  "annuo_almeno_80_per_cento": true,
+  "promettente": true,
+  "delta_sharpe": 0.15545269213728874,
+  "quota_annuo": 0.8295637247102287
+ },
+ "condizioni_B_composto": {
+  "sharpe_sopra_di_0_10": true,
+  "discesa_non_piu_profonda": true,
+  "rialzo_oltre_5_sale": true,
+  "annuo_almeno_80_per_cento": false,
+  "promettente": false,
+  "delta_sharpe": 0.11289069238709493,
+  "quota_annuo": 0.6969436346695554
+ }
+}

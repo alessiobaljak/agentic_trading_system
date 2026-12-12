@@ -1,0 +1,18 @@
+{
+ "lordo_somma_due_parti": {
+  "media": 1.6533021090639461,
+  "massimo": 1.795031077745759
+ },
+ "lordo_compensato_un_conto": {
+  "media": 1.632325114221098,
+  "massimo": 1.759491798077884
+ },
+ "monete_in_comune_lunedi_media": 5.701923076923077,
+ "F5_lordo_medio_lunedi": 2.0,
+ "F5_peso_moneta_massimo": 0.43733790219596586,
+ "settimana_peggiore_A": -0.09593390193178722,
+ "settimana_peggiore_F5": -0.1468433311652136,
+ "perdita_prudente_settimana_peggiore": -0.7126040874622739,
+ "perdita_prudente_lunedi": "2021-02-08",
+ "settimane_prudenti_sotto_meno_50": 2
+}

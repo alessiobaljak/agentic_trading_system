@@ -1,8 +1,9 @@
 # Indice della memoria dell'auditor (massimo 40 righe)
-Aggiornato: 2026-12-08. Leggere all'inizio di ogni invocazione questo file e `KNOWN_PITFALLS.md`; il resto solo se serve.
+Aggiornato: 2026-12-12. Leggere all'inizio di ogni invocazione questo file e `KNOWN_PITFALLS.md`; il resto solo se serve.
 ## Stato degli audit per strategia
 | Strategia | Ultimo audit | Verdetto | Note |
 |---|---|---|---|
+| Prova 204 A: miscela 80% F5 (186) + 20% tendenza in acquisto (184 A), lunedì | 2026-12-12 | PASS tecnico dei numeri | Alti: lo stesso fa 80% F5 + 20% Bitcoin comprato (2,27; tendenza t 0,69); esame 0,65 (periodo chiuso: VAULT regola 4); esito solo con pesi 0,78-0,88; parte di tendenza sotto i minimi a 1.000 USDT (67% degli ordini) |
 | F5 al 300% sul conto vero (prova 174 A, capitale finale; ~1.000 USDT) | 2026-12-08 | PASS tecnico dei numeri e del «no» scritto prima | esame 0,677 (<0,80), stop 3 (max 2): solo decisione del proprietario; stop al minuto = all'ora (3); Alti: ripartenza a mano (mai: +3,8%), limiti al tocco (104k/87k/72k da 1.000), una moneta al 66-73% |
 | F5 nel conto vero (prova 24; 280, 300 e 1.000 USDT, 200%) | 2026-11-27 | FAIL a 280-300; PASS tecnico a 1.000 | filtri veri a 280: 1,40-1,57; polvere e tetto 600 poi risolti; N dell'esame e costo dei limiti aperti |
 | G1 (demo a 1.000; conto vero a 250 USDT dal 28 nov) | 2026-11-28 | PASS tecnico | Alti: esame alla 57 0,82-0,93, oggi 0,57-0,77, soglia scritta 0,95; demo a 1.000 non prova i 250 |
@@ -20,9 +21,10 @@ Aggiornato: 2026-12-08. Leggere all'inizio di ogni invocazione questo file e `KN
   `prova161_*` (vedi l'intestazione di ognuno); `f5_conto_vero_2026-11-27.py` (F5 a 200%: `base`, `ore` prima; filtri, polvere, tempi,
   taglio, parità del bot); `g1_conto_vero_250_2026-11-28.py`; **`f5_300_conto_vero_2026-12-08.py`** (F5 al 300%: `rifai` prima, poi
   `dati limiti stopmax conto esame sensi misure taglio parita tempi avanti minuti minuti2 partenze`; `conto` = conto vero con filtri e stop
-  orario; `minuti2` = stop controllato al minuto col prezzo mark scaricato dall'archivio giornaliero di Binance; cache in `--cache`).
+  orario; `minuti2` = stop controllato al minuto col prezzo mark scaricato dall'archivio giornaliero di Binance; cache in `--cache`). **`prova204_2026-12-12.py`** (`rifai184` e `rifai186` prima: cache dei pesi; `banale` = Bitcoin comprato e «sempre dentro»).
 
 ## Decisioni aperte per Alessio
+- (12 dic) Prova 204: aprire il periodo chiuso a una miscela sotto l'esame (0,65)? quale N per miscele con F5; una sola fra 204, 205, 207; capitale.
 - (8 dic) F5 al 300%: conferma contro l'esito scritto prima; ripartenza dopo lo stop (regola o a mano); costo dei limiti nei numeri;
   tetto per moneta (66-73%); N dell'esame delle varianti di F5.
 - (28 nov) G1 a 250 USDT: esame (alla 57 o oggi; 0,95 o 0,80), demo a 250, stop con margine di 4-5 punti, commissioni vere.
