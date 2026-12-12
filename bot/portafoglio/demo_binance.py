@@ -1146,8 +1146,8 @@ class DemoG1:
         self._scrivi("stato", {"stato": f"fermo: {motivo}", "equity": round(equity, 2), "aggiornato": now,
                                "capitale_iniziale": float(st.get("capitale_iniziale", equity))})
         print(f"[{self.NOME}] CHIUSO TUTTO ({motivo}): {len(chiuse)} posizioni chiuse, {len(errori)} errori")
-        self._telefono(tipo_telefono, f"fermo: {motivo}; {len(chiuse)} posizioni chiuse, {len(errori)} errori; il conto resta "
-                                      f"fermo fino a «riparti»", now, nodo=("fermo", now))
+        self._telefono(tipo_telefono, f"fermo: {motivo}; {len(chiuse)} posizioni chiuse, {len(errori)} errori; "
+                                      f"{self._dopo_il_fermo(motivo)}", now, nodo=("fermo", now))
         return st
 
     # ---- il giro ----
@@ -1412,6 +1412,10 @@ class DemoG1:
             if equity <= self._livello_di_stop(st):
                 st = self.chiudi_tutto(c, st, now, self._motivo_dello_stop(st, equity), equity=equity)
         return st
+
+    def _dopo_il_fermo(self, motivo: str) -> str:
+        """Il testo dell'avviso: cosa succede dopo il fermo (il conto vero dopo lo stop riparte da solo, 12 dicembre 2026)."""
+        return "il conto resta fermo fino a «riparti»"
 
     def _da_fermo(self, c: ClienteDemo, st: dict, now: float) -> dict:
         """Da fermo: il «riparti» vale solo dopo che il comando vecchio è stato pulito; ogni minuto si rileggono le posizioni e si

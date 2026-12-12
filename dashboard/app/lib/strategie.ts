@@ -143,6 +143,8 @@ export interface Fermo {
   ora?: number;
   chiuse?: number;
   vuoto?: number;
+  pulsante?: number;                   // il conto vero: pulsante premuto da fermo, niente ripartenza da sola (12 dicembre 2026)
+  ripartenza_da_sola_rifiutata?: number;
 }
 export interface Confronto {
   ora?: number;

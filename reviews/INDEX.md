@@ -8,19 +8,19 @@ invocazione, insieme a `LIVE_PATH_MAP.md`. Massimo 40 righe.
 - `REVIEW_LOG.md` — una riga per revisione, voci aperte e ultime 10; `ARCHIVE.md` le più vecchie chiuse; `reports/` un rapporto per revisione.
 
 ## Stato (aggiornato al 12 dic 2026)
-- **Ultima revisione** (12 dic, `reports/2026-12-12-conto-vero-ripartenza-e-mancanti.md`): ripartenza da sola del conto vero dopo lo stop,
-  patch `in_attesa/2026-12-12-ripartenza-da-sola.patch` (md5 67a3e616; `conto_vero.py` af76a0c1, `test_conto_vero_f5.py` bd91bd1b) sopra
-  `d374ad7`. **REQUEST CHANGES**: Alti C350 (pulsante durante il fermo dello stop), C351 (file del capitale e pavimento); Medi C352-C354;
-  Bassi C355, C356. Più la lista completa di cosa manca all'accensione (sessione e proprietario), nello stesso rapporto.
+- **Ultima revisione** (12 dic, secondo giro, `reports/2026-12-12-conto-vero-ripartenza-2.md`): patch `in_attesa/2026-12-12-ripartenza-da-sola.patch`
+  (md5 bec36b59; `conto_vero.py` 55046cf2, `demo_binance.py` 90723b3a, `test_conto_vero_f5.py` 4366fa8a, dashboard) sopra `fa44bf7`.
+  **APPROVE per il commit**: C350, C351 chiusi; Bassi nuovi C357 (consumo prima del salvataggio, R7), C358 (testi), C359 (test). Primo giro
+  (`-e-mancanti.md`): Medi C352-C354, Bassi C355, C356 e la lista completa per l'accensione. Sonde `sonde_rip2.py` R1-R12, `mutazioni2.py`.
 - Prima (11 dic, canali per area, terzo giro): APPROVE, committata come `928f938`; resta C346 e la decisione 1 (permessi delle chiavi).
 - **Macchina**: gira `4ecc0e06` (riavvio del 7 dic 05:03 UTC); C320 (`7670b75`) e C324-C327 (`9415ab7`) non caricati; conto vero spento.
 - **Trader AI**: area tolta l'11 dic (`CLAUDE.md`); le righe sue nel registro restano come storia.
-- **Conto vero, per l'accensione** (tabella del rapporto del 12 dic): Alti C350, C351, 54 (ii); Medi C352-C354, 70, 180, 181, C281, C283,
-  C289, C311, C312 (in parte); Bassi C355, C356, 78, 182, 217 (solo demo), 221, 271-273, 275, C282, C284 (b), C290 (in parte), C291,
+- **Conto vero, per l'accensione** (tabella del rapporto del 12 dic): Alto 54 (ii) (C350, C351 chiusi nel secondo giro); Medi C352-C354, 70, 180, 181, C281, C283,
+  C289, C311, C312 (in parte); Bassi C355-C359, 78, 182, 217 (solo demo), 221, 271-273, 275, C282, C284 (b), C290 (in parte), C291,
   C292 (in parte), C295-C297, C301, C302, C308, C313, C315-C317, C321, C323, C326-C329 (in parte); verifiche: «solo riduzione» sotto
   i 5 USDT sul demo, quota dei limiti eseguiti al 300%; revisione finale con S1b, S2b, S4, `mutazioni2.py`, W13, Z6, Z13 e S1-S10 del 12 dic.
 - **Numeri**: fino al 202 una serie (187 no); 203-275 sovrapposti fra trader AI e crypto (citare il rapporto); dal 276 la lettera
-  dell'area (C crypto). **I prossimi crypto da C357.**
+  dell'area (C crypto). **I prossimi crypto da C360.**
 - Voci aperte: 10 (proposta mai applicata; primo avvio; correzioni 25-31; conto vero 12 nov; trader AI settima e diciannovesima, storia;
   C320 del 7 dic e C324-C327 dell'8 dic fino al riavvio; canali per area dell'11 dic per C346; ripartenza da sola del 12 dic).
 

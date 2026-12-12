@@ -176,6 +176,18 @@ export default function ComandiContoVero({ stato, spento, dati }: {
             <p className="cr-riga" style={{ margin: 0 }}>
               <b>Conto vero fermo</b> dal {oraItaliana(fermo.ora)}: {fermo.motivo} ({fermo.chiuse ?? 0} posizioni chiuse).
             </p>
+            {(fermo.motivo ?? '').startsWith('stop sul conto') && !fermo.pulsante && !fermo.ripartenza_da_sola_rifiutata ? (
+              <>
+                <p className="cr-riga">
+                  Dopo lo stop il conto vero <b>riparte da solo</b> dal giorno dopo (a conto vuoto e sopra il 65% del capitale) e
+                  compra alla prima decisione di F5 dopo il giorno dello stop (decisione del 12 dicembre 2026).
+                </p>
+                <button className="btn" disabled={spento}
+                  onClick={() => scrivi([['commands/conto_vero_chiudi_tutto', true]], 'Tieni fermo: il conto non riparte da solo')}>
+                  Tieni fermo (non ripartire da solo)
+                </button>
+              </>
+            ) : null}
             {confermato ? (
               <p className="cr-riga cr-esito attesa">
                 <span aria-hidden="true">…</span> Riparti confermato: il bot lo esegue entro un minuto, se il conto è vuoto e sopra il

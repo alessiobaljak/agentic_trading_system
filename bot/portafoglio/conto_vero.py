@@ -149,6 +149,11 @@ CAPITALE_MASSIMO = 10_000_000.0        # USDT. 3 dicembre 2026, il proprietario:
 VALORE_MASSIMO_PER_ORDINI = 2 * CAPITALE_MASSIMO   # oltre (con i guadagni), niente ordini nuovi: serve un capitale nuovo
 STOP_CONTO = 0.35                      # il proprietario, 1° novembre 2026: chiude tutto a −35% dal massimo del conto
 PAVIMENTO_RIPARTI = 0.65               # lo stop scatta anche sotto il 65% del capitale di partenza; «riparti» non riaccende lì sotto
+RIPARTENZA_DA_SOLA = True              # il proprietario, 12 dicembre 2026 («va bene il lunedì dopo»): dopo lo STOP SUL CONTO (non dopo il
+                                       # pulsante, lo stato perso o altri fermi) il conto vero riparte da solo, senza il «riparti» in due
+                                       # passi: dal giorno dopo lo stop, a conto vuoto e sopra il pavimento, e compra alla prima decisione di
+                                       # F5 con data dopo il giorno dello stop (il primo lunedì dopo), come la ripartenza delle prove 187-188.
+                                       # Se il controllo del «riparti» lo rifiuta (sotto il pavimento) non riprova: serve il proprietario
 SOMMA_PESI_MASSIMA = 3.0               # i due lati da 1,5 ciascuno: 300% dal 7 dicembre 2026 (il proprietario: «cambiare tutte le strategie
                                        # attuali a 300%»); prima 2,0 («non oltre il 200%»); niente eventi qui
 PESO_MASSIMO_MONETA = 0.90             # al 300% i limiti salgono di 1,5 volte (prima 0,60; al 200% il peso più alto di G1 sul passato è il
@@ -367,6 +372,7 @@ class ContoVeroG1(demo.DemoG1):
     INTERRUTTORE_DI_SERIE, FILE_CAPITALE_DI_SERIE = INTERRUTTORE, FILE_CAPITALE
     FILE_COMANDI_DI_SERIE = (FILE_CHIUDI,)
     LEVA, STOP_CONTO, PAVIMENTO_RIPARTI, CAPITALE_MASSIMO = LEVA, STOP_CONTO, PAVIMENTO_RIPARTI, CAPITALE_MASSIMO
+    RIPARTENZA_DA_SOLA = RIPARTENZA_DA_SOLA
     SOMMA_PESI_MASSIMA, PESO_MASSIMO_MONETA = SOMMA_PESI_MASSIMA, PESO_MASSIMO_MONETA
     STRATEGIA = STRATEGIA                       # F5 (dal 3 dicembre 2026, decisione del proprietario; G1 dal 28 novembre al 3 dicembre)
     ETA_MASSIMA_DECISIONE_S, QUANDO_DECIDE = ETA_MASSIMA_DECISIONE_S, QUANDO_DECIDE
@@ -399,6 +405,9 @@ class ContoVeroG1(demo.DemoG1):
         self._versione_muta = 0                           # controlli di fila senza risposta di Firebase
         self._versione_scritta: Optional[dict] = None     # l'ultima `/conto_vero/versione` arrivata davvero su Firebase
         self._conferma_attesa: Optional[str] = None       # la conferma del «riparti» del fermo in corso (`_da_fermo`)
+        self._riparti_da_solo = False                     # in questo giro il «riparti» lo dà la ripartenza dopo lo stop (12 dicembre)
+        self._pulsante_visto = False                      # in questo giro il pulsante è stato premuto (C350: da fermo tiene fermo)
+        self._esito_da_solo: Optional[bool] = None        # l'esito del controllo del «riparti» in quel giro
         self._verifica_finta = verifica_codice is not None   # solo nei test: nessuna versione da leggere o da pubblicare
         # il codice che questo processo ha in memoria deve essere un commit riconoscibile: HEAD del repository all'avvio, con i file
         # caricati uguali e nessuno cambiato dopo l'avvio. Altrimenti niente ordini finché non si riavvia, anche se dopo i file
@@ -788,27 +797,98 @@ class ContoVeroG1(demo.DemoG1):
             return 0.0
         return super()._livello_di_stop(st)
 
+    def protezioni(self, c: ClienteVero, st: dict, now: float) -> dict:
+        self._pulsante_visto = False
+        try:
+            return super().protezioni(c, st, now)
+        finally:
+            self._pulsante_visto = False
+
     def _da_fermo(self, c: ClienteVero, st: dict, now: float) -> dict:
+        if self._pulsante_visto and st.get("fermo") and not st["fermo"].get("pulsante"):
+            # C350 (revisione del 12 dicembre 2026): il pulsante premuto (dashboard o file) durante il fermo dello stop tiene fermo il
+            # conto: niente ripartenza da sola, serve il «riparti» in due passi del proprietario
+            st["fermo"]["pulsante"] = now
+            self._scrivi("fermo", st["fermo"])
+            self.salva(st)
+            print(f"[{self.NOME}] pulsante premuto da fermo: il conto resta fermo fino al «riparti» del proprietario")
+        fermo = dict(st.get("fermo") or {})
         self._conferma_attesa = codice_riparti(st.get("fermo"))   # la conferma che vale per QUESTO fermo, e solo in questo giro
+        self._riparti_da_solo, self._esito_da_solo = self._ripartenza_da_sola_dovuta(st, now), None
         try:
             st = super()._da_fermo(c, st, now)
         finally:
             self._conferma_attesa = None
+            da_solo, esito, self._riparti_da_solo, self._esito_da_solo = self._riparti_da_solo, self._esito_da_solo, False, None
+        if da_solo:
+            self._dopo_la_ripartenza_da_sola(st, fermo, esito, now)
         if not st.get("fermo"):                        # problema 68: il «riparti» accettato spegne l'allarme dello stato perso
             st.pop("stato_perso", None)
             self._allarme(st, now, "stato_perso", None)
         return st
 
+    # ---- la ripartenza da sola dopo lo stop sul conto (decisione del proprietario del 12 dicembre 2026) ----
+    def _ripartenza_da_sola_dovuta(self, st: dict, now: float) -> bool:
+        """Vero quando il fermo è lo stop sul conto (non il pulsante, non lo stato perso), il conto è già vuoto, la ripartenza da sola
+        non è già stata rifiutata per questo fermo, ed è almeno il giorno dopo quello dello stop (UTC)."""
+        fermo = st.get("fermo") or {}
+        if not self.RIPARTENZA_DA_SOLA or not fermo or st.get("stato_perso"):
+            return False
+        if not str(fermo.get("motivo") or "").startswith("stop sul conto"):
+            return False
+        if not fermo.get("vuoto") or fermo.get("ripartenza_da_sola_rifiutata") or fermo.get("pulsante"):
+            return False
+        try:
+            giorno_stop = int(float(fermo["ora"]) // 86400)
+        except (KeyError, TypeError, ValueError):
+            return False
+        return int(now // 86400) > giorno_stop
+
+    def _dopo_la_ripartenza_da_sola(self, st: dict, fermo: dict, esito: Optional[bool], now: float) -> None:
+        """Ripartito: il conto compra solo alla prima decisione di F5 con data DOPO il giorno dello stop (una decisione dello stesso
+        giorno, presa prima dello stop, non vale). Rifiutato dal controllo del «riparti» (sotto il pavimento): non riprova, serve il
+        proprietario. Non letto (None) o comando non consumato: riprova al minuto dopo."""
+        giorno_stop = int(float(fermo.get("ora") or now) // 86400)
+        if not st.get("fermo"):
+            st["ultimo_giorno"] = max(int(st.get("ultimo_giorno") or 0), giorno_stop)
+            nota = {"ora": now, "stop": fermo.get("ora"), "motivo": fermo.get("motivo"),
+                    "compra_alla_decisione_dopo_il": time.strftime("%Y-%m-%d", time.gmtime(giorno_stop * 86400))}
+            self._scrivi("ripartenza_da_sola", nota)
+            print(f"[{self.NOME}] ripartito da solo dopo lo stop ({fermo.get('motivo')}): compra alla prima decisione di "
+                  f"{self.STRATEGIA} dopo il {nota['compra_alla_decisione_dopo_il']}")
+            self._telefono("stop", f"ripartito da solo dopo lo stop ({fermo.get('motivo')}): compra alla prima decisione di "
+                                   f"{self.STRATEGIA} dopo il {nota['compra_alla_decisione_dopo_il']}", now,
+                           nodo=("ripartenza_da_sola", fermo.get("ora")))
+            self.salva(st)
+        elif esito is False:
+            st["fermo"]["ripartenza_da_sola_rifiutata"] = now
+            self._scrivi("fermo", st["fermo"])
+            self.salva(st)
+            print(f"[{self.NOME}] ripartenza da sola rifiutata dal controllo del «riparti»: serve il proprietario")
+
     # ---- «riparti» in due passi, solo dalla dashboard (decisione del proprietario del 12 novembre 2026) ----
     def _comando_file(self, f: Path, st: dict, chiave: str) -> bool:
         if chiave == "eseguito_riparti":               # nessun file fa ripartire il conto vero: lo potrebbe scrivere una sessione
             return False
-        return super()._comando_file(f, st, chiave)
+        visto = super()._comando_file(f, st, chiave)
+        if visto and chiave == "eseguito_chiudi":
+            self._pulsante_visto = True
+        return visto
 
     def _comando(self, percorso: Optional[str]) -> bool:
         if percorso == self.COMANDO_RIPARTI:
-            return self._riparti_confermato()
-        return super()._comando(percorso)
+            return self._riparti_da_solo or self._riparti_confermato()
+        visto = super()._comando(percorso)
+        if visto and percorso == self.COMANDO_CHIUDI:
+            self._pulsante_visto = True
+        return visto
+
+    def _dopo_il_fermo(self, motivo: str) -> str:
+        if self.RIPARTENZA_DA_SOLA and str(motivo).startswith("stop sul conto"):
+            return ("riparte da solo dal giorno dopo, a conto vuoto e sopra il pavimento, e compra alla prima decisione di "
+                    f"{self.STRATEGIA} dopo il giorno dello stop; per tenerlo fermo premi «Tieni fermo» nella dashboard entro la "
+                    "mezzanotte UTC")
+        return "il conto resta fermo fino al «riparti» in due passi dalla dashboard"
 
     def _riparti_confermato(self) -> bool:
         """Vero solo con la richiesta (`/commands/conto_vero_riparti` vero) E la conferma (`/commands/conto_vero_riparti_conferma`
@@ -827,13 +907,20 @@ class ContoVeroG1(demo.DemoG1):
     def _riparti_ammesso(self, c: ClienteVero, st: dict, now: float) -> Optional[bool]:
         """Come il demo; ma la fase nuova chiesta da un prelievo (28 novembre 2026) non vale come il capitale nuovo del proprietario:
         sotto il pavimento del 65% il «riparti» resta rifiutato (serve la sua richiesta, un numero nuovo nel file)."""
-        if (st.get("fase_nuova") or {}).get("perche") == "prelievo" and st.get("capitale_in_attesa") is not None:
+        # C351 (revisione del 12 dicembre 2026): nella ripartenza da sola il pavimento conta sempre, come dopo un prelievo: un capitale
+        # nuovo nel file (che il repository può cambiare) non la fa passare sotto il 65%
+        if (((st.get("fase_nuova") or {}).get("perche") == "prelievo" or self._riparti_da_solo)
+                and st.get("capitale_in_attesa") is not None):
             tetto = st.pop("capitale_in_attesa")
             try:
-                return super()._riparti_ammesso(c, st, now)
+                esito = super()._riparti_ammesso(c, st, now)
             finally:
                 st["capitale_in_attesa"] = tetto
-        return super()._riparti_ammesso(c, st, now)
+        else:
+            esito = super()._riparti_ammesso(c, st, now)
+        if self._riparti_da_solo:
+            self._esito_da_solo = esito
+        return esito
 
     def _riparti(self, st: dict) -> bool:
         """Come il demo (la richiesta si consuma con la scrittura del falso confermata, altrimenti niente «riparti»); in più si
