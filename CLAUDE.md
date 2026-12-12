@@ -105,7 +105,8 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
   (`stock/METODO.md` sezione 1).
 * **12 dicembre**: «La proposta su BFUSD per ora scartala [...] io sto cercando strategie come F5 dove ho punti percentuale ogni giorno»:
   l'interesse sulla garanzia è scartato; le proposte del mattino mettono prima le strategie che rendono punti percentuali, poi i ritocchi
-  dei costi; anche i video sono una fonte di idee (`docs/leve_di_profitto.md`, `.claude/agents/strategy-scout.md`).
+  dei costi; anche i video sono una fonte di idee (`docs/leve_di_profitto.md`, `.claude/agents/strategy-scout.md`). Lo stesso giorno: «si
+  parte al 300%»: il conto vero (spento) partirà con F5 al 300%, non al 200% proposto dalla revisione dell'8 dicembre.
 
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e
