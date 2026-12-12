@@ -106,7 +106,8 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
 * **12 dicembre**: «La proposta su BFUSD per ora scartala [...] io sto cercando strategie come F5 dove ho punti percentuale ogni giorno»:
   l'interesse sulla garanzia è scartato; le proposte del mattino mettono prima le strategie che rendono punti percentuali, poi i ritocchi
   dei costi; anche i video sono una fonte di idee (`docs/leve_di_profitto.md`, `.claude/agents/strategy-scout.md`). Lo stesso giorno: «si
-  parte al 300%»: il conto vero (spento) partirà con F5 al 300%, non al 200% proposto dalla revisione dell'8 dicembre.
+  parte al 300%»: il conto vero (spento) partirà con F5 al 300%, non al 200% proposto dalla revisione dell'8 dicembre; dopo uno stop
+  riparte da solo il lunedì dopo; lo scout cerca idee «almeno due volte al giorno» (giri delle 08:17 e delle 20:17).
 
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e
@@ -270,7 +271,7 @@ Principio del proprietario: chi scrive una strategia non la valuta, chi la valut
   nel giro delle 4 ore quando c'è un passo vero da fare, non per scrivere «niente di nuovo».
 * **strategy-scout** (modello medio; dall'11 novembre): cerca idee nuove con un perché forte (dato mai usato, studio serio, fatto
   visto in avanti, idea del proprietario), controlla che non siano già provate e scrive le regole prima di ogni calcolo; tutte le idee
-  con un perché forte che trova (non una o due: 22 novembre), nel giro delle 08:17 o quando la coda resta senza prove pronte. Non calcola e non giudica.
+  con un perché forte che trova (non una o due: 22 novembre), nei giri delle 08:17 e delle 20:17 (12 dicembre: «almeno due volte al giorno») o quando la coda resta senza prove pronte. Non calcola e non giudica.
 * **portfolio-allocator** (modello medio; prima dei soldi veri il più potente; dall'8 novembre): ogni lunedì dopo gate2-reconciler,
   e prima di ogni proposta di demo combinato o di soldi veri, dice quale strategia o miscela usare in produzione e con quale
   capitale, con regole scritte prima (`allocazione/REGOLE.md`, da far approvare al proprietario). Propone, non esegue.
