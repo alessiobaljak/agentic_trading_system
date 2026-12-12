@@ -295,6 +295,10 @@ dello stop (oggi serve un «riparti» a mano: il codice cambia prima dell'accens
 una prova sul passato al 40%»: il tetto per moneta va prima provato (prova 187: no, nessuno stop in meno). Alla domanda «ogni quanto
 trovi idee ora?» (risposta: una volta al giorno, 16 idee in 10 giorni) ha detto «si almeno due volte al giorno»: lo scout lavora nei giri
 delle 08:17 e delle 20:17 (prompt della routine delle 4 ore, `.claude/agents/strategy-scout.md`) e la migliore idea si prova subito.
+Poi, sulla prova in avanti del programma 5: «ma chi ha deciso 400? per cui se una strategia fa 300 trade ed è super positiva la
+scartiamo?» (i 400 li aveva scelti la sessione a ottobre, senza aggiornarli dopo il 1° novembre) e «sì cambiala così»: prima dei 400 trade
+una procedura passa subito se supera tutti i criteri con una soglia più severa, soglia × (n/400)², da 100 trade; il «no» resta a 400 trade
+o al 31 marzo 2027 (`research/programma5/REGOLE.md`, sezione 9).
 
 ## 12 dicembre 2026: niente BFUSD, prima le strategie; anche i video
 Le parole del proprietario, dopo la proposta del mattino dell'11 dicembre (l'interesse sulla garanzia con BFUSD, circa 7% l'anno): «La
