@@ -302,3 +302,8 @@ file delle prove; la riga nel registro la scrive la sessione principale.
   market», pagina non leggibile da qui, autori non verificati): da rileggere con i testi, atteso circa 3. (7) la moneta stabile Ethena (USDe) come misura di quanto è affollato il carry: dati solo dal 2024, nessun
   periodo di sviluppo: solo in avanti, atteso circa 2. (8) tendenza residua (momento sul rendimento tolto il Bitcoin): atteso circa 2. (9) coppie cointegrate con copule (Tadi e Witzany 2025): la prova 40 ha già
   coppie a 1 giorno, atteso circa 2. Non verificati i numeri degli studi (solo riassunti e pagine di ricerca).
+
+- 12 dicembre 2026 (giro delle 08:17, priorità del proprietario: strategie come F5, anche in giorni diversi): **una bozza di regole** (`research/programma7/bozze/regole_rischio_al_ribasso_2026-12-12.md`: il rischio al ribasso fra le monete,
+  Ang-Chen-Xing 2006, Harvey-Siddique 2000; atteso circa 12 USDT, probabilità 0,04) e l'elenco di 6 idee in `research/programma7/bozze/idee_2026-12-12_mattina.md`. Controllati in registro: ribasso, coskew, Ang, Harvey, idiosincr,
+  residuo, Blitz, ora del giorno, overnight, basis momentum, Boons, Lucca, FOMC, CPI, delist, metrics, top trader, PCA, Avellaneda (tutti 0 o solo idee vicine). Ricerche web su articoli, forum e video: nessun video trovato, nessuna
+  strategia viva verificabile. Il pozzo dei classici è quasi vuoto: l'atteso migliore è 12 USDT l'anno.

@@ -25,8 +25,9 @@ sbagliata ed è tolto. Quindi:
   di trader (discussioni pubbliche, blog, newsletter, canali di chi opera davvero), i dati che raccogliamo e quelli mai usati, i fatti visti
   nei giorni, le idee del proprietario, la coda del registro, e le idee inventate da te.
 * **Anche i video** (il proprietario, 12 dicembre 2026: «tra le fonti di idee per favore aggiungi anche i video che trovi online»): video di
-  trader e di ricercatori (YouTube e simili, conferenze, lezioni). Si trovano con la ricerca web; si leggono titolo, descrizione, capitoli
-  e trascrizione quando c'è. Un video vale come fonte se spiega regole precise (quando si entra, quando si esce, su cosa); i guadagni
+  trader e di ricercatori (YouTube e simili, conferenze, lezioni). Si trovano con la ricerca web **limitata al dominio**
+  (`allowed_domains: ["youtube.com"]`: senza il filtro YouTube non compare fra i risultati, giro del 12 dicembre); si leggono titolo,
+  descrizione, capitoli e trascrizione quando c'è. Almeno due ricerche di video a ogni giro. Un video vale come fonte se spiega regole precise (quando si entra, quando si esce, su cosa); i guadagni
   dichiarati nel video non contano come prova (spesso chi parla vende corsi o segnali): l'idea si prova sui nostri dati come ogni altra.
   Nella fonte scrivi autore, titolo, data e indirizzo del video.
 * **Da manuale e fuori dagli schemi, tutte e due**: le idee classiche (fattori pubblicati, indicatori, varianti di strategie note) si
