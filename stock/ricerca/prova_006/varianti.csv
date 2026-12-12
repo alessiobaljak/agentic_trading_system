@@ -1,0 +1,10 @@
+ora_utc,prova,variante,costi,giorni,sharpe,annuo,esito
+2026-12-12T05:10:02+00:00,6,1 W=21,metà costi (verdetto),2204,-1.272,-0.0852,"NON PASSA: netto non positivo; anni non positivi 2016,2017,2018,2019,2022,2023,2024; t robusto -3.88 sotto 3; probabilita' 0.00 sotto 0,80; Sharpe non più alto dello SPY"
+2026-12-12T05:10:02+00:00,6,1 W=21,costi pieni,2204,-2.892,-0.1808,"NON PASSA: netto non positivo; anni non positivi 2016,2017,2018,2019,2020,2021,2022,2023,2024; t robusto -8.82 sotto 3; probabilita' 0.00 sotto 0,80; Sharpe non più alto dello SPY"
+2026-12-12T05:10:02+00:00,6,1 W=21,senza costi,2204,0.644,0.0425,"NON PASSA: anni non positivi 2016,2018,2019,2024; t robusto 1.97 sotto 3; Sharpe non più alto dello SPY"
+2026-12-12T05:10:02+00:00,6,2 W=63,metà costi (verdetto),2204,-0.922,-0.0608,"NON PASSA: netto non positivo; anni non positivi 2016,2017,2018,2019,2022,2023,2024; t robusto -2.80 sotto 3; probabilita' 0.00 sotto 0,80; Sharpe non più alto dello SPY"
+2026-12-12T05:10:02+00:00,6,2 W=63,costi pieni,2204,-2.614,-0.1596,"NON PASSA: netto non positivo; anni non positivi 2016,2017,2018,2019,2020,2021,2022,2023,2024; t robusto -7.94 sotto 3; probabilita' 0.00 sotto 0,80; Sharpe non più alto dello SPY"
+2026-12-12T05:10:02+00:00,6,2 W=63,senza costi,2204,1.077,0.071,"NON PASSA: anni non positivi 2019,2023"
+2026-12-12T05:10:03+00:00,6,3 W=252,metà costi (verdetto),2036,-0.32,-0.0241,"NON PASSA: netto non positivo; anni non positivi 2017,2018,2019,2022,2023; t robusto -0.96 sotto 3; probabilita' 0.17 sotto 0,80; Sharpe non più alto dello SPY"
+2026-12-12T05:10:03+00:00,6,3 W=252,costi pieni,2036,-1.934,-0.1264,"NON PASSA: netto non positivo; anni non positivi 2016,2017,2018,2019,2020,2021,2022,2023,2024; t robusto -5.78 sotto 3; probabilita' 0.00 sotto 0,80; Sharpe non più alto dello SPY"
+2026-12-12T05:10:03+00:00,6,3 W=252,senza costi,2036,1.588,0.1125,NON PASSA: anni non positivi 2023
