@@ -86,10 +86,11 @@ def main():
         L.append(riga(nm, r))
     L.append("\n### Distribuzione degli Sharpe netti (quanto ci si aspetta dal caso)")
     q = df["sharpe"].quantile([0.05, 0.25, 0.5, 0.75, 0.9, 0.95, 0.99])
-    L.append("Percentili 5/25/50/75/90/95/99: " + " / ".join(fmt(v) for v in q.values) + f". Dispersione (deviazione standard) degli Sharpe: {fmt(df['sharpe'].std())}. "
-             f"Con 462 prove senza nessun vantaggio vero, il massimo atteso per caso è circa 2,9 volte la dispersione sopra la media: {fmt(df['sharpe'].mean() + 2.9 * df['sharpe'].std())}.")
-    sub = df[["sharpe", "sharpe_senza_costi"]]
-    L.append(f"Sharpe senza sconto nei sottogruppi del migliore: vedi `risultati.json` (chiave `gruppi`).")
+    L.append("Percentili 5/25/50/75/90/95/99: " + " / ".join(fmt(v) for v in q.values) + f". Media {fmt(df['sharpe'].mean())}, dispersione (deviazione standard) {fmt(df['sharpe'].std())} "
+             "(la coda negativa è lunga: molte varianti scambiano decine di volte al giorno con un guadagno lordo vicino a zero e pagano 4 punti base a giro). "
+             f"Sharpe dello SPY tenuto sugli stessi giorni: {fmt(df['sharpe_spy'].iloc[0])}. Varianti con t robusto sopra 3: {(df['t_robusto'] >= 3).sum()} (massimo {fmt(df['t_robusto'].max())}).")
+    mg = V[df.index[0]]["gruppi"]
+    L.append("Sottogruppi del migliore (stessi pesi): " + "; ".join(f"{k}: Sharpe {fmt(v['sharpe'])}, {v['operazioni']} operazioni" for k, v in mg.items()) + ".")
     L.append("\n## Variante migliore e sua sensibilità alle varianti vicine")
     best = df.index[0]
     vic = vicini(best, list(df.index))

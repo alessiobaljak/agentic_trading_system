@@ -45,3 +45,8 @@ poche.
   probabilmente simboli riusati: da pulire nel caricatore).
 * Fabbrica a eventi (prova 20, 556 strategie): nessuna regge lo sconto. La più forte, le vigilie di festa sugli indici (Sharpe 1,13 su
   73 eventi), è una scoperta della ricerca su 556 varianti: da seguire solo in avanti, a tavolino.
+* Fabbrica in giornata (prova 19, 462 strategie sui minuti di SPY, QQQ, IWM e le 30 azioni più scambiate): nessuna regge; il guadagno
+  lordo per operazione è vicino a zero e i costi (4 punti base a giro) lo rendono negativo. Le regole da trader in giornata dei libri e
+  dei video non funzionano sui titoli più liquidi in questi anni.
+* Bilancio del 12 dicembre: circa 1.150 strategie provate in 20 prove, nessuna passa. Le più vicine: la notte fra azioni (solo con costi
+  d'asta quasi zero), la vigilia della Fed e le vigilie di festa (pochi eventi, da seguire in avanti).
