@@ -55,3 +55,12 @@ Famiglia nuova («incasso del funding in finestra»), 2 varianti: conto +2, N +1
 
 ## Riga del registro proposta
 `201: FW: incassare il funding solo nelle 2 ore intorno al regolamento (Schmeling-Schrimpf-Todorov 2023; He-Manela-Ross-von Wachter 2022): A corto se il funding precedente (equivalente a 8 ore) è almeno +0,10%, B lungo se è al più −0,10%; regolamenti 00, 08, 16 UTC, 150 monete, 5% del conto a evento, ordini limite; sviluppo fino al 31 dicembre 2024, periodo chiuso dal 2025.`
+
+## Chiarimenti del 12 dicembre 2026 (dopo la verifica, prima di ogni calcolo dei prezzi)
+La verifica di strategy-researcher (`risultati_duecentunesima/VERIFICA.md`) ha contato solo eventi e funding, senza prezzi. La sessione
+principale chiude così le ambiguità, prima del calcolo:
+* **Cancello 0, punto 2**: la soglia di 0,08 punti percentuali vale sulla **media di tutti gli eventi della variante** («la media», al
+  singolare); i valori per anno si riportano sempre accanto (oggi: A 0,143% su 7.847 eventi, con il 2022-2024 sotto 0,08; B 0,214% su
+  6.079).
+* **«Regge senza i 20 eventi migliori»**: la somma dei netti resta positiva togliendo i 20 eventi con il netto più alto.
+* Le altre letture della verifica valgono come scritte in `VERIFICA.md`.
