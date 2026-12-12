@@ -25,3 +25,11 @@ trovarne manco una valida, questa è la tua missione». Dopo circa 1.700 strateg
   avere giorni che nessuno ha visto: vigilie di festa (prova 20), prima della Fed (prova 17), rimbalzo della settimana fra azioni (prova 4,
   variante 3), miscela SPY, obbligazioni e oro (prova 28). Non è una promozione: è una misura.
 * Le protezioni restano: regole scritte prima, ogni variante registrata, sconto per le prove, revisore, periodo chiuso una volta sola.
+
+## Controllo dei dati (12 dicembre 2026, sera)
+* I prezzi di Alpaca coincidono con Yahoo giorno per giorno (AAPL 1,0000, MSFT 0,9993, XOM 0,9963; nessuno spostamento di un giorno).
+* La media a pesi uguali del nostro universo segue il fondo a pesi uguali dell'S&P 500 (RSP) con correlazione 0,948, ma in alcuni anni
+  si scosta molto (2020: +30,6% contro +12,7%; 2021: +14,2% contro +29,4%; 2022: −19,5% contro −11,6%). **Il nostro universo, scelto
+  per scambi in dollari, è pieno di titoli speculativi** (Tesla, titoli dei social, cinesi, a leva di fatto), dove i segnali degli studi
+  (fatti sulle società grandi e stabili) si comportano diversamente. Da provare: l'universo per **valore di borsa** (azioni in
+  circolazione da EDGAR × prezzo non aggiustato), come negli studi.

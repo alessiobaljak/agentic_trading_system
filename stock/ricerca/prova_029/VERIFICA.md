@@ -54,3 +54,27 @@ Esito: **la prova NON si può eseguire come è scritta. Mi fermo: nessun calcolo
 ## Test previsto (scritto dopo la risoluzione del punto 1)
 Segnale finto = rendimento futuro a 21 giorni (deve dare Sharpe enorme); spostato di un giorno nel passato deve crollare; controllo che
 nessun giorno di addestramento abbia data dopo R−22 e bersaglio che usi chiusure oltre R−1; pesi per rischio con dati fino a t.
+
+## Aggiornamento dopo la correzione della sessione principale (commit c297a56): il punto 1 è chiuso
+Settore da `dati/sec_sic.csv` (cik → sic), collegamento simbolo → CIK = `dati/p22_sec/simboli_cik.json` (quello delle prove 22 e 27). Prime due
+cifre del SIC; simbolo senza CIK o senza SIC = «altro». Settore di oggi usato sul passato: limite dichiarato. Per il modello (b) la t
+passata come scritto (senza correzione). Letture scelte in più, tutte prima del calcolo:
+15. **Giorni mancanti nei segnali**: dopo la classifica e la neutralizzazione, un segnale mancante di un titolo vale 0; il titolo ha punteggio se
+    ha almeno un segnale. La classifica usa `(rango medio−1)/(n−1)−0,5` fra gli ammessi con quel segnale quel giorno.
+16. **Modello (a)**: sulle somme dei prodotti (non sulle medie) con λ = 1; intercetta non penalizzata; tutti i titoli-giorni insieme.
+17. **Modello (b)**: la correlazione di ogni segnale col bersaglio si calcola ogni giorno fra i titoli, poi media e deviazione standard sui giorni
+    di addestramento; t = media / (dev.std / √giorni). Se nessun segnale supera 2, quel mese non c'è modello (fermo). Punteggio = Σ segno/K × segnale.
+18. **Modello (c)**: sklearn `HistGradientBoostingRegressor(max_iter=200, max_depth=3, learning_rate=0.05, random_state=29, early_stopping=False)`,
+    tutti i titoli-giorni, nessun taglio dei bersagli. Il peso medio dei segnali non è definito per (c).
+19. **Pesi per rischio e settore**: dev. std. dei rendimenti su 63 giorni fino a t compreso (serve la finestra piena); titoli senza dev. std. non entrano.
+    Neutralità: per ogni settore il lato più grande si riduce in proporzione fino a eguagliare il più piccolo (un lato vuoto = settore a zero),
+    poi ogni lato torna a metà capitale. Conseguenza dichiarata: molti settori restano da un lato solo e la parte tolta può essere grande;
+    lo si misura (titoli medi per giorno) nel rapporto.
+20. **Banda (ii)**: lo stato «tenuto» è l'insieme scelto il giorno prima (prima della neutralità); entra solo chi è nel 10%; resta chi è nel 20%
+    degli idonei del giorno. Il numero di titoli per lato può superare k.
+21. **Esame**: dispersione V dell'N = 117 = Sharpe delle 6 varianti + i 111 della prova 18 (`prova_018/risultati/risultati.json`); accanto il
+    conto con N = 6 e V delle sole 6 (non ufficiale). Candidata come nella prova 18 (nessun motivo dell'esame, p con N = 117 ≥ 0,80, beta fra
+    −0,3 e 0,3, Sharpe sopra lo SPY e probabilità di battere lo SPY ≥ 0,80). Le varianti partono dal primo giorno con posizioni, circa febbraio 2018.
+22. **Test** (`test_prova29.py`, 5 test su dati finti, passati): giorni di addestramento ≤ R−22; bersaglio di s invariato se cambio le chiusure dopo
+    s+21; punteggi e pesi dei giorni fino a D identici tagliando i dati a D (i 3 modelli × 2 controlli); segnale finto = rendimento del giorno dopo:
+    Sharpe enorme, spostato di un giorno indietro sparisce; metà capitale per lato.
