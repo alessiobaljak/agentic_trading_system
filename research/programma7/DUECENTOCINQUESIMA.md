@@ -1,4 +1,4 @@
-# Prova 205 (BX, numero provvisorio) — una quota di Bitcoin accanto a F5, fissa o con l'interruttore della tendenza
+# Prova 205 (BX) — una quota di Bitcoin accanto a F5, fissa o con l'interruttore della tendenza
 
 Regole di strategy-scout del 12 dicembre 2026 (sera, richiesta del proprietario: strategie per quando il mercato sale), scritte prima di ogni calcolo; numerate e committate dalla sessione principale lo stesso giorno.
 

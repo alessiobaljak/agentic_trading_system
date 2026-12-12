@@ -1,4 +1,4 @@
-# Prova 206 (FR, numero provvisorio) — F5 con il lato venduto ridotto quando Bitcoin è in tendenza al rialzo (variante strutturale di F5)
+# Prova 206 (FR) — F5 con il lato venduto ridotto quando Bitcoin è in tendenza al rialzo (variante strutturale di F5)
 
 Regole di strategy-scout del 12 dicembre 2026 (sera, richiesta del proprietario: strategie per quando il mercato sale), scritte prima di ogni calcolo; numerate e committate dalla sessione principale lo stesso giorno.
 

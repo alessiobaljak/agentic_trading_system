@@ -1,4 +1,4 @@
-# Prova 207 (MF, numero provvisorio) — le monete forti nei mercati in salita, solo in acquisto, a settimana
+# Prova 207 (MF) — le monete forti nei mercati in salita, solo in acquisto, a settimana
 
 Regole di strategy-scout del 12 dicembre 2026 (sera, richiesta del proprietario: strategie per quando il mercato sale), scritte prima di ogni calcolo; numerate e committate dalla sessione principale lo stesso giorno.
 
