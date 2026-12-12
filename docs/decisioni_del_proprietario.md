@@ -292,7 +292,9 @@ Le parole del proprietario: «si parte al 300%, confermi che F5 da lunedi sarà 
 stop entro un anno nel 27% delle partenze, il 200% mai; un anno tipico ×1,68 contro ×1,47. Il codice è già al 300% (decisione del 7
 dicembre). Poi, lo stesso giorno: «va bene il lunedì dopo»: dopo uno stop il conto vero riparte da solo il primo lunedì dopo il giorno
 dello stop (oggi serve un «riparti» a mano: il codice cambia prima dell'accensione, con la revisione del percorso degli ordini); «si lancia
-una prova sul passato al 40%»: il tetto per moneta va prima provato (prova 187), poi decide lui.
+una prova sul passato al 40%»: il tetto per moneta va prima provato (prova 187: no, nessuno stop in meno). Alla domanda «ogni quanto
+trovi idee ora?» (risposta: una volta al giorno, 16 idee in 10 giorni) ha detto «si almeno due volte al giorno»: lo scout lavora nei giri
+delle 08:17 e delle 20:17 (prompt della routine delle 4 ore, `.claude/agents/strategy-scout.md`) e la migliore idea si prova subito.
 
 ## 12 dicembre 2026: niente BFUSD, prima le strategie; anche i video
 Le parole del proprietario, dopo la proposta del mattino dell'11 dicembre (l'interesse sulla garanzia con BFUSD, circa 7% l'anno): «La
