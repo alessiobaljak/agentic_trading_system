@@ -1,0 +1,36 @@
+{
+ "giorni_della_finestra": 1456,
+ "primo": 18631,
+ "ultimo": 20086,
+ "ultimo_dentro_sviluppo": true,
+ "A": {
+  "giorni_con_le_due_candele": 1456,
+  "giorni_saltati": 0,
+  "primi_saltati": [],
+  "regolamenti_nell_intervallo": 0,
+  "spesa_media_per_giro_per_anno": {
+   "2021": 0.0006442556263806809,
+   "2022": 0.0005402536395669046,
+   "2023": 0.000553964087497278,
+   "2024": 0.0006900934726934814
+  },
+  "quota_limite_in": 0.9835164835164835,
+  "quota_limite_out": 0.9848901098901099,
+  "uscite_a_mercato_dopo_le_23": 22
+ },
+ "B": {
+  "giorni_con_le_due_candele": 1456,
+  "giorni_saltati": 0,
+  "primi_saltati": [],
+  "regolamenti_nell_intervallo": 0,
+  "spesa_media_per_giro_per_anno": {
+   "2021": 0.0006299752763761246,
+   "2022": 0.0006311228938844882,
+   "2023": 0.0006309147110682927,
+   "2024": 0.000568798682300076
+  },
+  "quota_limite_in": 0.9869505494505495,
+  "quota_limite_out": 0.9814560439560439,
+  "uscite_a_mercato_dopo_le_23": 27
+ }
+}
