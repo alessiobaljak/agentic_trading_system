@@ -29,4 +29,4 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 ## Le routine dell'area (12 dicembre 2026)
 * Riepilogo del lunedì: acceso, ogni lunedì alle 08:13 di Zurigo, legato a questa sessione.
 * Giro quotidiano (idee nuove con strategy-scout, prove con strategy-researcher, proposta di profitto del giorno), alle 07:43 di Zurigo:
-  in attesa dell'ok del proprietario alla creazione.
+  acceso il 12 dicembre con l'ok del proprietario, legato a questa sessione; il primo giro è oggi alle 07:43.
