@@ -147,7 +147,9 @@ def prepara_eventi(ev: pd.DataFrame, P: Pannello, ritardo: int = 1, stretto: boo
     T = len(date)
     esclusi = {"fuori_periodo_prima_2016": 0, "oltre_la_fine": 0, "simbolo_senza_prezzi": 0, "prezzo_sotto_5": 0, "dollari_sotto_2_milioni": 0,
                "senza_prezzo_all_ingresso": 0}
-    e["valido_dato"] = (e["j"] >= 0) & (e["f"] < T) & (e["e"] < T - 1)
+    # Alpaca ha barre giornaliere solo dal 4/1/2016 (il file del 2015 e' uguale a quello del 2016): gli eventi depositati prima del 2/1/2016
+    # non hanno prezzi (servono solo come storico dei membri, senza rendimento): niente f = 0 per sbaglio
+    e["valido_dato"] = (e["j"] >= 0) & (e["f"] < T) & (e["e"] < T - 1) & (e["depositato"] >= pd.Timestamp("2016-01-02"))
     j = e["j"].clip(lower=0).to_numpy()
     fi = e["f"].clip(upper=T - 1).to_numpy()
     ei = e["e"].clip(upper=T - 1).to_numpy()

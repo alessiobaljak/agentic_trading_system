@@ -48,7 +48,7 @@ def main() -> None:
             "righe_senza_codice", "righe_senza_codice_non_in_elenco", "righe_fondo_tolte", "eventi_con_codice_ST", "ritardo_mediano_giorni"]
     t += ["| anno | " + " | ".join(cols) + " |", "|---|" + "---|" * len(cols)]
     for a, r in conti.iterrows():
-        t.append(f"| {a} | " + " | ".join((f"{r[c]:.2f}" if isinstance(r[c], float) else str(r[c])) for c in cols) + " |")
+        t.append(f"| {a} | " + " | ".join((f"{r[c]:.2f}" if c in ("quota_scansionati", "membri_che_mancano", "ritardo_mediano_giorni") else str(int(r[c]))) for c in cols) + " |")
     t += ["", f"Totale rapporti P: {int(conti['rapporti_p'].sum())}; con testo {int(conti['con_testo'].sum())}; scansionati {int(conti['scansionati'].sum())}; "
           f"mancanti (nessuna risposta del sito) {int(conti['mancanti'].sum())}.",
           "", "Eventi del periodo (depositati dal 2/1/2016) esclusi per motivo (tutti i tipi, prima delle varianti): " + ", ".join(f"{k} {v}" for k, v in esclusi.items()),
