@@ -69,3 +69,16 @@ Il 2025-2026 non si guarda per nessuna variante che non sia già candidata.
 `griglia.py` (le 117 varianti), `universo.py` (valore di borsa mensile, con conti delle esclusioni), `prova.py`, `RISULTATI.md`: controllo dei
 dati (prime 20, esclusioni, senza CIK per anno, correlazioni con RSP), tabella delle 117 ordinate per Sharpe netto (Sharpe, rendimento, t
 robusto, anni negativi, beta, costo al giorno, differenza con l'universo vecchio), candidate (se ce ne sono), distribuzione degli Sharpe.
+
+## Correzione prima del calcolo dei rendimenti (sessione principale, 13 dicembre 2026)
+Dalla verifica (`VERIFICA.md`, `risultati/controllo_dati.md`): i fatti EDGAR delle azioni in circolazione hanno errori di scala e mancano
+per circa 240 titoli al mese (società con più classi, come GOOGL e META). Nessun rendimento è stato calcolato. Si fissa ora:
+1. **Fattore dei frazionamenti**: S = a(d)/a(f) (il verso scritto prima era sbagliato; confermato dal controllo su AAPL).
+2. **Azioni in circolazione**, nell'ordine: (a) somma su tutte le classi di `dei:EntityCommonStockSharesOutstanding` dello stesso
+   deposito; (b) se manca, `us-gaap:CommonStockSharesOutstanding`; (c) se manca, `us-gaap:WeightedAverageNumberOfSharesOutstandingBasic`.
+   Sempre l'ultimo deposito strettamente prima del giorno, non più vecchio di 400 giorni.
+3. **Filtro di plausibilità**, fissato ora e uguale per tutti: un fatto si scarta (e si usa il precedente valido) se il valore di borsa
+   che ne viene supera 3.500 miliardi di dollari, oppure se le azioni differiscono di più di 5 volte (in su o in giù) dalla mediana degli
+   ultimi 3 fatti validi della stessa società e nessun frazionamento di Alpaca fra le due date lo spiega. I fatti scartati si contano e si
+   elencano.
+4. I mesi 2016-01 e 2016-02 restano senza universo (dichiarato). Tutto il resto delle regole resta com'è.
