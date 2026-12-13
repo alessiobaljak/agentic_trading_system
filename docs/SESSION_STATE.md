@@ -7,7 +7,7 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
 * **Conto vero**: il codice qui sotto è **fermo** finché il proprietario non dice di ripartire («aspetta per il conto vero, voglio sistemare i
   dubbi»).
 * **Carry di Bitcoin ed Ether (prova 211 A)**: revisione FAIL del calcolo; il proprietario: «lasciala stare» → chiuso.
-* **Prova 212**: no. **Prova 213** (la misura di ogni moneta imparata dai dati, 501 combinazioni e un modello): strategy-researcher in corso.
+* **Prove 212 e 213**: no (il peso dentro F5 non si migliora). **In calcolo 214, 215, 216** (scout del 13 dicembre).
 * **Sessione delle azioni bloccata** da tre file di `audits/` scritti dal suo revisore: controllo delle aree e agenti corretti (eb95a5d);
   il comando per sbloccarsi le arriva con un messaggio programmato alle 06:45 UTC.
 * Dashboard: colonna «Le posizioni, del giorno (stima)» nel profitto (52a6771).

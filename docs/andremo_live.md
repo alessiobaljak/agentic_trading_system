@@ -1521,3 +1521,17 @@ il funding segue di più il prezzo e non lascia guadagno. Il progetto 2 è chius
 - **12 dic 2026, notte**: prova 211 (il funding incassato su Bitcoin ed Ether coperto a pronti, idea 40 riaperta): **no per la condizione scritta** (correlazione con Bitcoin 0,29; in miscela non aiuta nei rialzi), ma il carry da solo passa l'esame: +10,1% l'anno sul capitale, 2021 +26%, discesa −0,5%, t 4,68. Capito: è l'unica cosa trovata oggi che guadagna di più negli anni di rialzo senza scommettere sul prezzo; piccola rispetto a F5.
 - **13 dic 2026, giro delle 00:17**: raccolta (24 fonti su 25, 30 articoli), controlli in avanti (niente di nuovo), test di GitHub verdi (82b5c58), battito 00:17, monitor e stato lanciati.
 - **13 dic 2026, giro delle 04:17**: raccolta (24 fonti su 25, 24 articoli); fatti gravi: due sì (CFX giù per il blocco dei depositi su Upbit e Bithumb, BABY giù per il calo del 92% dei depositi); voce 14: un sì (HYPE); le due misure in corso (fatti gravi 19 casi completi, t 0,51; voce 14 9 mattine); ribilancio della mezzanotte regolare (17 ordini, 0 rifiutati; dal 9 novembre demo +6,37%, paper G1 +2,82%; il 12 dicembre −2,7% tutti e due); controlli in avanti, test e battito ok.
+
+### 13 dicembre 2026, mattina: cosa abbiamo capito
+* **Il peso di ogni moneta dentro F5 non si migliora**, né con una regola fissa (prova 212: più peso al segnale forte, Sharpe 1,75 e 1,80
+  contro 2,10) né imparato dai dati in avanti a finestra (prova 213, richiesta del proprietario: 501 combinazioni scelte ogni lunedì 1,80,
+  modello ad alberi su 15 ingredienti 1,50; la scelta fra centinaia di combinazioni sta al 37° percentile delle scelte a caso). Fonti:
+  `research/programma7/RISULTATI_DUECENTODODICESIMA.md`, `RISULTATI_DUECENTOTREDICESIMA.md`. Quello che si è capito: i pesi semplici di
+  F5 (inverso della volatilità) sono già vicini al meglio che i dati del 2021-2024 sanno dire; il guadagno di F5 sta nella scelta delle
+  monete, non nella misura.
+* **Il carry di Bitcoin ed Ether (prova 211 A)**: la revisione ha trovato il margine non simulato (come scritta, liquidata a febbraio
+  2021); dal 2022 circa +5% l'anno; il proprietario: «lasciala stare» (`audits/reports/2026-12-13-PROVA_211_CARRY.md`).
+* **Le aree**: `git restore` senza sorgente permesso su ogni file; gli agenti scrivono nell'area che li chiama (la sessione delle azioni
+  era bloccata da tre file di `audits/` scritti dal suo revisore).
+* Dashboard: colonna «Le posizioni, del giorno (stima)». In calcolo: prove 214 (momento dei fattori), 215 (solo acquisto imparato), 216
+  (parametri di F5 scelti in avanti).
