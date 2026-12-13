@@ -28,6 +28,13 @@ Sviluppo: dal lunedì 4 gennaio 2021 ai lunedì con settimana finita entro il 31
 di ogni lunedì usato; altrimenti il lunedì è saltato e si scrive). Dal 1° gennaio 2025: **periodo chiuso** (`research/VAULT.md`), nessun uso; si apre una volta sola per la prova
 che ha passato esame e revisione (rendimento netto positivo e Sharpe almeno la metà dello sviluppo, stesso codice).
 
+**Periodo giudicato, chiuso prima del calcolo (verifica di strategy-researcher, 13 dicembre; scelta della sessione principale)**: con
+l'universo del motore (lo stesso di F5) il primo lunedì con almeno 30 monete è il 18 gennaio 2021, e prima non ci sono settimane da cui
+imparare. Quindi: ogni variante calcola i segni appena ha le sue settimane valide (8 per A e C, 26 per B), ma **tutte le varianti, F5
+ricalcolata e la miscela si giudicano sulle stesse settimane**: dal primo lunedì in cui B ha 26 settimane valide prima (circa luglio 2021)
+all'ultima settimana finita entro il 31 dicembre 2024. Il 2021 conta come anno parziale in «ogni anno positivo»; l'esame si fa su quelle
+settimane. L'universo non cambia (resta quello di F5). Le letture minori sono in `risultati_duecentoquattordicesima/VERIFICA.md`.
+
 ## Dati e motore
 Pannello giornaliero `sc.pannello()` (100 monete; chiusure, massimi, minimi, volumi, acquisti a mercato); `te.pannello_settimane`, `te.conto` per costi e funding vero dei
 perpetui realmente tenuti (anche se il funding non è un segnale), `ot.sigma_30`. Nessun dato nuovo da scaricare. Costi: 0,05% a mercato, 0,02% a limite (come la 56),
