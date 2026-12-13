@@ -72,3 +72,7 @@ poche.
   1,01 nel 2008-2024) nel 2025-2026 fa Sharpe 0,42 contro 0,69 dello SPY (+11,0% contro +22,7%). Lezione: il paracadute dei titoli di
   Stato lunghi veniva dagli anni dei tassi in discesa; nei crolli di aprile 2025 la regola era già tutta sullo SPY. Un Sharpe di 1 sul
   passato, con il vantaggio concentrato in tre crisi, non regge in avanti (`ricerca/prova_040/CHIUSO.md`).
+
+* **13 dicembre 2026, giro della sera (prove 43-45, pochi scambi)**: anche con pochi scambi l'anno nessuna passa. Fondi con leva in
+  coppia: il decadimento c'è ma il prestito lo mangia (Sharpe 0,46). Ribilancio dei fondi bilanciati: segno instabile fra varianti
+  vicine (0,44). Scorpori: non misurabili con dati gratuiti (44 casi, servono 120). In tutto, oggi 13 dicembre: 10 prove, zero promosse.

@@ -1,0 +1,28 @@
+{
+ "quotazioni_2016_2023": 900,
+ "senza_CIK": 109,
+ "con_CIK": 791,
+ "con_10_12B": 44,
+ "con_10_12B_per_anno": {
+  "2016": 8,
+  "2017": 7,
+  "2018": 3,
+  "2019": 2,
+  "2020": 3,
+  "2021": 9,
+  "2022": 5,
+  "2023": 7
+ },
+ "scorpori_valore_g21_almeno_150M": 20,
+ "scorpori_valore_g1_almeno_150M": 1,
+ "senza_valore_g21_con_10_12B": 21,
+ "senza_dato_totale": 130,
+ "senza_dato_usciti": 109,
+ "quota_usciti_fra_senza_dato": 0.8384615384615385,
+ "quota_senza_CIK_usciti_sul_totale": 0.12111111111111111,
+ "quota_scorpori_sul_totale": 0.04888888888888889,
+ "quota_scorpori_ok21_sul_totale": 0.022222222222222223,
+ "limite_30": true,
+ "limite_120": true,
+ "non_misurabile": true
+}
