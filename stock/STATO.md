@@ -52,3 +52,12 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 * «non sto cercando strategie da 7% annuo [...] le strategie ed idee provate devono essere centinaia, migliaia se serve»: la ricerca passa
   alle **griglie** (la fabbrica, prova 18: 129 varianti fissate prima, con il conto delle prove). Protezioni che restano: regole prima,
   conto delle prove, revisore, periodo chiuso una volta sola.
+
+## Video da YouTube (13 dicembre 2026)
+* Il proprietario: «voglio che sia tu a trovarli [...] i video devono provenire anche da YouTube». Cercarli funziona (ricerca sul web e
+  ricerca di YouTube). **Ascoltarli da qui no**: YouTube chiede «conferma di non essere un robot» agli indirizzi dei server (yt-dlp e
+  youtube-transcript-api rifiutati il 13 dicembre), e i siti di trascrizione provati rispondono 403 o pagina vuota. Strade: il computer del
+  proprietario collegato alla sessione (indirizzo di casa), oppure solo titolo, descrizione e pagine collegate ai video. Il video mandato
+  dal proprietario (file) è stato trascritto qui con faster-whisper: con un file funziona.
+* Le 11 skill «trader-*» sono installate (13 dicembre): la «trader-pelosi» legge le dichiarazioni della Camera, base per la prova sulle
+  operazioni del Congresso.
