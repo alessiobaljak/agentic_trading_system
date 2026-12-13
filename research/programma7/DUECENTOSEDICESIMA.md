@@ -32,7 +32,7 @@ Il segnale ct di ogni moneta ogni lunedì, noto con i dati fino alla domenica; i
 * **Volatilità per i pesi**: σ a 14, 30 o 60 giorni (stessa definizione di `ot.sigma_30` con la finestra cambiata).
 * **Un secondo ingrediente nel segnale**: nessuno [F5]; oppure il rango del funding combinato con il rango del rendimento a 7 giorni cambiato di segno (il segno è fissato: ct = rango(−S_w)·0,5 + rango(−rendimento 7 giorni)·0,5); oppure con il rango del rendimento 28 giorni
   cambiato di segno (50/50).
-5 × 3 × 3 × 3 = **135 combinazioni** (la bozza diceva 135: errore di conto, corretto prima del calcolo dalla verifica del 13 dicembre); quella con (7, 20/40, σ30, nessuno) è F5. Tutte con esposizione 200% e quantità ferme una settimana.
+5 × 3 × 3 × 3 = **135 combinazioni** (la bozza diceva 405: errore di conto, corretto prima del calcolo dalla verifica del 13 dicembre); quella con (7, 20/40, σ30, nessuno) è F5. Tutte con esposizione 200% e quantità ferme una settimana.
 
 **Prima del primo lunedì con almeno 52 settimane finite di posizioni di F5** (circa fine agosto 2021) A e B usano F5, come nella 213
 (chiuso prima del calcolo, 13 dicembre). Le altre letture minori in `risultati_duecentosedicesima/VERIFICA.md`.
