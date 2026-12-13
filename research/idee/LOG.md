@@ -326,3 +326,7 @@ file delle prove; la riga nel registro la scrive la sessione principale.
 - 12 dicembre 2026 (20:17, seconda richiesta sui rialzi: un motivo proprio, anche a mercato fermo): **3 bozze di regole** in `research/programma7/bozze/` (numeri provvisori 208-210): HR capitolazione dei minatori (dato mai usato, blockchain.com; atteso circa 4),
   VG Bitcoin ed Ether con la quantità dalla volatilità (Moreira-Muir 2017; circa 7), TS monete forti senza la folla del funding (circa 6). Elenco: `idee_2026-12-12_rialzi2.md`. Ogni bozza ha la condizione «a mercato fermo» (parte nuova meno il rendimento medio di Bitcoin, t robusto almeno 2).
   Non scritte: rimbalzo dei perdenti (Daniel-Moskowitz), inseguimento di Bitcoin (al minuto bruciata, a un giorno è la 196). Due ricerche di video: solo titoli.
+
+- 13 dicembre 2026 (mattina, rialzi con motivo proprio e uso dei dati di ogni moneta): **3 bozze di regole** in `research/programma7/bozze/` (numeri provvisori 214-216): FM momento dei fattori
+  (24 regole fra monete, segno dal passato; Fieberg-Liedtke-Metko-Zaremba QF 2023; atteso circa 9), LO solo acquisto con procedura che impara in avanti (Gu-Kelly-Xiu RFS 2020; circa 6), PF F5 con
+  le leve scelte fra 405 combinazioni (circa 5). Elenco: `idee_2026-12-13_mattina.md`. Due ricerche di video: solo titoli.
