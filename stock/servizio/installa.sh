@@ -13,6 +13,7 @@ QUI="$(cd "$(dirname "$0")" && pwd -P)"
 install -d -m 755 /opt/trading-stock/codice
 install -d -m 700 /etc/trading-stock
 install -m 644 "$QUI/servizio_azioni.py" /opt/trading-stock/codice/servizio_azioni.py
+install -m 644 "$QUI/strategia_vix.py" /opt/trading-stock/codice/strategia_vix.py
 [ -x /opt/trading-stock/venv/bin/python ] || python3 -m venv /opt/trading-stock/venv
 /opt/trading-stock/venv/bin/pip install -q --upgrade "requests>=2.31" "firebase-admin>=6.5"
 

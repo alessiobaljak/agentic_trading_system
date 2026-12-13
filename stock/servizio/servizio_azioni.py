@@ -29,7 +29,7 @@ INDIRIZZO_DEMO = "https://paper-api.alpaca.markets"
 RAMO = "azioni"
 NEW_YORK = ZoneInfo("America/New_York")
 ATTESA_S = 15
-VERSIONE = "servizio-azioni 1 (solo lettura)"
+VERSIONE = "servizio-azioni 2 (lettura + regola VIX, ordini solo se accesa)"
 
 
 class ErroreConfig(Exception):
@@ -93,6 +93,29 @@ class AlpacaDemo:
         if r.status_code != 200:
             raise RuntimeError(f"Alpaca {percorso}: risposta {r.status_code}")
         return r.json()
+
+    def ordina_alla_chiusura(self, simbolo: str, quantita: int, lato: str, id_cliente: str) -> dict:
+        """L'UNICO ordine che il servizio sa mandare (versione 2, 13 dicembre 2026): a mercato all'asta di chiusura («cls»), quantità
+        intera, sul conto demo (l'indirizzo è controllato in config_alpaca). L'id del cliente rende l'ordine unico nel giorno."""
+        if simbolo != "SPY" or lato not in ("buy", "sell") or not (isinstance(quantita, int) and quantita > 0):
+            raise ValueError("ordine non previsto")
+        corpo = {"symbol": simbolo, "qty": str(quantita), "side": lato, "type": "market", "time_in_force": "cls",
+                 "client_order_id": id_cliente}
+        r = self._http.post(self._cfg["indirizzo"] + "/v2/orders", json=corpo, timeout=ATTESA_S, allow_redirects=False)
+        if r.status_code not in (200, 201):
+            raise RuntimeError(f"Alpaca ordine: risposta {r.status_code}")
+        return r.json()
+
+    def barre_giornaliere(self, simbolo: str, inizio: str, fine: str) -> dict:
+        """Barre giornaliere aggiustate (dividendi e frazionamenti) dai dati di Alpaca, con le stesse chiavi del conto demo."""
+        r = self._http.get("https://data.alpaca.markets/v2/stocks/bars",
+                           params={"symbols": simbolo, "timeframe": "1Day", "start": inizio, "end": fine, "adjustment": "all",
+                                   "feed": "sip", "limit": 1000},
+                           timeout=ATTESA_S, allow_redirects=False)
+        if r.status_code != 200:
+            raise RuntimeError(f"Alpaca dati: risposta {r.status_code}")
+        j = r.json()
+        return {"bars": (j.get("bars") or {}).get(simbolo, [])}
 
 
 # ---------------------------------------------------------------- dal conto ai dati della dashboard
@@ -198,6 +221,33 @@ def scrivi_firebase(dati: dict, credenziali: Path, url: str) -> None:
     db.reference(f"/{RAMO}").update(dati)
 
 
+def giro_vix(alpaca: "AlpacaDemo", adesso: datetime, stato_dir: Path, segreti: list[str]) -> dict:
+    """Un giro della regola sul VIX; ogni problema diventa un allarme, mai un ordine. Restituisce le chiavi da scrivere su Firebase."""
+    import requests
+    import strategia_vix as sv
+
+    f = stato_dir / "vix_giorni_fatti.json"
+    try:
+        fatti = set(json.loads(f.read_text(encoding="utf-8")))
+    except (OSError, ValueError):
+        fatti = set()
+    ora = int(adesso.timestamp())
+    try:
+        stato = sv.giro_strategia(alpaca, alpaca.barre_giornaliere, requests.Session(), adesso, fatti)
+        try:
+            stato_dir.mkdir(parents=True, exist_ok=True)
+            f.write_text(json.dumps(sorted(fatti)[-30:]), encoding="utf-8")
+        except OSError:
+            pass
+        return {"strategie/vix_premio": stato, "allarmi/vix": None}
+    except sv.Fermo as e:
+        return {"allarmi/vix": {"ora": ora, "testo": f"regola VIX ferma: {e}"[:300]}}
+    except Exception as e:
+        testo = oscura(f"regola VIX, errore: {type(e).__name__}: {e}", segreti)
+        print(f"[azioni] {testo}", file=sys.stderr)
+        return {"allarmi/vix": {"ora": ora, "testo": testo[:300]}}
+
+
 def allarme(testo: str, ora: int) -> dict:
     return {"battito": ora, "allarmi/servizio": {"ora": ora, "testo": testo[:300]}}
 
@@ -234,14 +284,18 @@ def principale(argv: list[str] | None = None) -> int:
         return 2
 
     esito = 0
+    alpaca = AlpacaDemo(cfg)
     try:
-        dati = giro(AlpacaDemo(cfg), adesso)
+        dati = giro(alpaca, adesso)
         dati["allarmi/servizio"] = None
     except Exception as e:
         testo = oscura(f"lettura del conto demo fallita: {type(e).__name__}: {e}", segreti)
         print(f"[azioni] {testo}", file=sys.stderr)
         dati = allarme(testo, int(time.time()))
         esito = 1
+    # la regola sul VIX (versione 2): solo se il proprietario l'ha accesa in /etc/trading-stock/servizio.conf
+    if esito == 0 and os.environ.get("STRATEGIA_VIX", "").strip().lower() == "accesa":
+        dati.update(giro_vix(alpaca, adesso, stato_dir, segreti))
     try:
         scrivi_firebase(dati, cred_dir / "azioni-service-account.json", url)
     except Exception as e:

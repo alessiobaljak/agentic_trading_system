@@ -37,3 +37,16 @@ Il servizio esegue la copia in `/opt/trading-stock/codice`, non il repository: u
 | indirizzo del database | `/etc/trading-stock/servizio.conf` | il servizio |
 | codice | `/opt/trading-stock/codice/` | il servizio |
 | ultimo giro | `/var/lib/trading-stock/ultimo_giro.json` | la cassetta delle richieste delle azioni |
+
+## Versione 2: la regola sul VIX sul conto demo (13 dicembre 2026)
+Il proprietario: «la regola VIX va in alpaca o paper ora». Il codice (`strategia_vix.py`) manda **un solo tipo di ordine**: SPY a mercato
+all'asta di chiusura, al più una volta al giorno, fra 20 e 12 minuti prima della chiusura, solo sul conto demo. È **spenta finché non la
+accendi tu**:
+```bash
+cd /root/agentic_trading_system && git pull
+sudo bash stock/servizio/installa.sh                                   # copia anche strategia_vix.py
+echo 'STRATEGIA_VIX=accesa' | sudo tee -a /etc/trading-stock/servizio.conf
+```
+Il servizio la legge al giro dopo (ogni 5 minuti). Per fermarla subito, senza toccare altro: `sudo touch /etc/trading-stock/FERMA`
+(nessun ordine nuovo; si riparte con `sudo rm /etc/trading-stock/FERMA`). Per spegnerla del tutto: togli la riga `STRATEGIA_VIX=accesa`.
+Il conto demo deve avere solo la posizione su SPY di questa regola: con altre posizioni la regola si ferma e scrive un allarme.

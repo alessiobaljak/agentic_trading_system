@@ -90,6 +90,7 @@ def test_percorso_non_previsto():
         s.AlpacaDemo(cfg, sessione=_Http()).leggi("/v1/qualcosa")
 
 
-def test_nessun_ordine_nel_codice():
+def test_un_solo_tipo_di_ordine_nel_codice():
     testo = (Path(__file__).parent / "servizio_azioni.py").read_text()
-    assert ".post(" not in testo and ".delete(" not in testo and ".patch(" not in testo
+    assert testo.count(".post(") == 1 and ".delete(" not in testo and ".patch(" not in testo
+    assert '"time_in_force": "cls"' in testo
