@@ -1541,3 +1541,10 @@ il funding segue di più il prezzo e non lascia guadagno. Il progetto 2 è chius
   migliore delle 135 anche da sola. Capito oggi: cinque modi di rendere F5 o la scelta delle monete «più intelligente» con i dati di ogni
   moneta (212, 213, 214, 215, 216) non battono F5; i modelli che imparano non trovano niente oltre il funding e il mercato.
 * **13 dicembre, giro delle 08:17**: raccolta 24 fonti su 25 (20 articoli); controlli in avanti: nessuna chiusura annunciata, nessuna moneta nuova su Coinbase; test su GitHub rossi da 5ffcddc per due `stock/ricerca/prova_0XX/test_motore.py` con lo stesso nome (pytest esce con 2 come argparse): corretto il nostro test della lista bianca (d742cae); battito della macchina 07:20; monitor e stato lanciati; leva 5: scout partito su informazioni diverse dal prezzo e dal funding.
+* **13 dicembre, dopo il giro delle 08:17: prove 217-219 (scout, informazioni diverse dal prezzo)**: tutte no. 217, gli aggiornamenti di
+  rete annunciati da Binance (182 eventi): −0,41% a evento contro il Bitcoin, come ore a caso. 218, la crescita dei contratti aperti fra le
+  monete: −16% / −50% / −46% contro F5 +241% (155 settimane). 219, Bitcoin ed Ether solo con borsa americana, dollaro o liquidità della Fed
+  favorevoli: meglio della tenuta (+177/+228/+207% contro +142%) ma solo per essere stati fuori nel 2022; non batte gli interruttori a
+  caso. Capito oggi: dieci prove in un giorno (210-219), nessuna aggiunge qualcosa a F5; neanche i dati nuovi (annunci, contratti aperti,
+  mercati tradizionali) scelgono le monete o i momenti meglio del caso. Strumenti nuovi: le skill del day trading sulle azioni americane
+  (`.claude/skills/trader-*`, richiesta del proprietario), il caricatore delle serie della Fed (`research/programma7/dati_fred.py`).
