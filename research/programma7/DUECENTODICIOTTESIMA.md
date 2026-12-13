@@ -36,7 +36,11 @@ lo apre una volta sola la sessione principale se la prova passa esame e revision
 ## Dati e motore
 Pannello `sc.pannello()` e motore come la prova 214 e la 174 (`te.pannello_settimane`, `te.conto`, `ot.sigma_30`; 100 monete di ogni lunedì; ordini a limite come la 56; costi 0,02% limite, 0,05% mercato,
 scarto 0,01% su BTC, ETH, SOL e 0,02% sulle altre; funding vero). Dato nuovo: l'interesse aperto in monete per moneta e per giorno (media dei 288 valori di ogni giorno UTC; i giorni con meno di 200
-valori valgono mancanti). Una moneta senza dati per una delle finestre non entra quel lunedì; **se in un lunedì le monete con il segnale sono meno di 40, il lunedì si salta e si scrive.**
+valori valgono mancanti). **Corretto prima del calcolo (verifica del 13 dicembre, scelta della sessione principale)**: i file grezzi a 5 minuti non
+ci sono più (il riassunto del programma 6 tiene solo l'ultimo valore del giorno, in dollari: `research.programma6.undicesima.pannello_metrics`,
+colonna `oi_valore_fine`) e riscaricarli dall'archivio pubblico non è autorizzato in questa sessione; quindi **l'interesse aperto in monete di
+un giorno = `oi_valore_fine` / chiusura del perpetuo di quel giorno** (le monete a fine giornata, non la media dei 288 valori); le medie di 7
+giorni di g28 e g7 restano come scritte sotto, su questi valori di fine giornata. Il senso (contratti nuovi, non dollari) non cambia. Una moneta senza dati per una delle finestre non entra quel lunedì; **se in un lunedì le monete con il segnale sono meno di 40, il lunedì si salta e si scrive.**
 
 ## Il segnale (fisso)
 Per ogni moneta e ogni lunedì L, con i dati fino alla domenica (completa):

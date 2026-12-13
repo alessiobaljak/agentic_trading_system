@@ -31,6 +31,10 @@ Candele a 1 giorno dei perpetui di Bitcoin ed Ether (`sc.pannello()` o `ore_di`)
 `NASDAQ100` 1 giorno (chiusura di Wall Street alle 21:00 UTC al massimo, pubblicata la sera); `DTWEXBGS` 8 giorni (pubblicata il lunedì con i dati fino al venerdì prima); `WALCL` e `WTREGEN` 2 giorni
 (comunicato del giovedì per il mercoledì); `RRPONTSYD` 1 giorno, preso il mercoledì della settimana di `WALCL`. Il file FRED va salvato **fuori da git** in `research/data/fred/` con data di scarico: i valori
 possono essere rivisti e vale la serie come era scaricata (si scrive il rischio: la Fed non rivede di solito le serie di bilancio).
+**Chiuso prima del calcolo (verifica del 13 dicembre)**: le serie si leggono con `research.programma7.dati_fred.serie(nome)` (taglia al 31
+dicembre 2024, toglie i valori mancanti «.»); unità in `dati_fred.UNITA`: `WALCL` e `WTREGEN` in milioni, `RRPONTSYD` in miliardi (× 1.000
+per sommarli); se il mercoledì di `RRPONTSYD` manca (festivo) vale l'ultimo valore prima; le letture minori del ricercatore in
+`risultati_duecentodiciannovesima/VERIFICA.md`.
 
 ## Il segnale e le 3 varianti (fisse)
 Ogni giorno D, con la sola informazione già usabile all'apertura 00:00 UTC di D:
