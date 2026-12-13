@@ -1,0 +1,49 @@
+{
+ "settimane": 174,
+ "k0": 86,
+ "k0_giorno": 18869,
+ "k0_prima_del_giudizio": true,
+ "A": {
+  "settimane_con_posizioni": 174,
+  "quota_stesso_lato_lungo_F5_monete": 0.49689113568423915,
+  "quota_stesso_lato_lungo_F5_peso": 0.5133440414351768,
+  "quota_a_caso_media_universo": 0.2643092069369351,
+  "correlazione_rango_media": 0.3012546781230182,
+  "correlazione_rango_min": -0.2562241253293964,
+  "correlazione_rango_max": 0.761422708618331,
+  "monete_diverse_in_4_anni": 142,
+  "monete_in_portafoglio_medie": 12.770114942528735,
+  "giro_medio_settimanale_peso": 0.7263639341372663,
+  "beta_a_bitcoin": 0.9878998016605706,
+  "t_beta": 13.122858600250344,
+  "alfa_su_bitcoin_settimanale": -0.007119334073238993,
+  "t_alfa": -2.075177326175756,
+  "esito": "FERMA",
+  "correlazione_in_soglie": true,
+  "monete_diverse_meno_di_15": false,
+  "cancello_passato": false
+ },
+ "B": {
+  "settimane_con_posizioni": 174,
+  "quota_stesso_lato_lungo_F5_monete": 0.35608574854264513,
+  "quota_stesso_lato_lungo_F5_peso": 0.3822618217167772,
+  "quota_a_caso_media_universo": 0.2643092069369351,
+  "correlazione_rango_media": 0.18696321127465676,
+  "correlazione_rango_min": -0.11391401352981827,
+  "correlazione_rango_max": 0.5567133414766774,
+  "monete_diverse_in_4_anni": 198,
+  "monete_in_portafoglio_medie": 12.120689655172415,
+  "giro_medio_settimanale_peso": 0.9350928381542944,
+  "beta_a_bitcoin": 0.9827772143397272,
+  "t_beta": 13.726687674534729,
+  "alfa_su_bitcoin_settimanale": -0.0062500827726431505,
+  "t_alfa": -1.770099171367365,
+  "esito": "passa",
+  "correlazione_in_soglie": true,
+  "monete_diverse_meno_di_15": false,
+  "cancello_passato": true
+ },
+ "F5": {
+  "giro_medio_settimanale_peso": 1.3402832366964654
+ }
+}
