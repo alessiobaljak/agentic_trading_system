@@ -368,6 +368,10 @@ def serie_programma7() -> dict:
         f = p7 / "risultati_centottantottesima" / f"settimane_{v}.csv.gz"  # sviluppo fino al 2024; i riferimenti non contano)
         if f.exists():
             out[f"188 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B", "C"):                                          # 222: l'illusione del prezzo basso (13 dicembre; sviluppo fino al
+        f = p7 / "risultati_duecentoventiduesima" / f"settimane_{v}.csv.gz"  # 2024; i riferimenti non contano)
+        if f.exists():
+            out[f"222 {v}"] = pd.read_csv(f, index_col=0)["netto"]
     for n, cartella, varianti in ((219, "risultati_duecentodiciannovesima", ("A", "B", "C")),     # 218-219: scout del 13 dicembre,
                                   (218, "risultati_duecentodiciottesima", ("A", "B", "C"))):     # giro delle 08:17 (sviluppo fino al
         for v in varianti:                                                                       # 2024; riferimenti ed eccessi no)
