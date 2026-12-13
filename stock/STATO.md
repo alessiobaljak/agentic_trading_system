@@ -61,3 +61,10 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
   dal proprietario (file) è stato trascritto qui con faster-whisper: con un file funziona.
 * Le 11 skill «trader-*» sono installate (13 dicembre): la «trader-pelosi» legge le dichiarazioni della Camera, base per la prova sulle
   operazioni del Congresso.
+
+## La regola sul VIX sul conto demo (13 dicembre 2026)
+* Decisione del proprietario: «la regola VIX va in alpaca o paper ora» (prova 34, prima del periodo chiuso, non candidata per gli anni).
+* Servizio versione 2 (`servizio/strategia_vix.py`): revisione live-path-reviewer REQUEST CHANGES (interruttore illeggibile; ribilanci
+  giornalieri oltre il conto), corretto, ricontrollo **APPROVE** (`revisioni/2026-12-13-servizio-v2.md`). Restano nel backlog: motivo
+  degli ordini respinti ed esito dopo l'asta (Medio 5); ultimo prezzo mancante = si usa la chiusura di ieri con il 2% di margine (Basso 12).
+* Da fare dal proprietario: installare e accendere (`servizio/INSTALLARE.md`, «Versione 2»), con il conto demo vuoto.
