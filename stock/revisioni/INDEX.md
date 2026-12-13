@@ -1,0 +1,17 @@
+# Indice della memoria del revisore per le azioni (massimo 40 righe)
+Aggiornato: 2026-12-13. Leggere all'inizio di ogni revisione per l'area azioni questo file e `KNOWN_PITFALLS.md`; il resto solo se serve.
+La memoria delle crypto (`audits/`) si può leggere per imparare, non si aggiorna da qui.
+
+## Stato delle revisioni
+| Oggetto | Data | Verdetto | Note |
+|---|---|---|---|
+| Prova 34 (VIX sullo SPY), B premio R=10 positivo, lungo o fuori | 2026-12-13 | PASS tecnico; «non candidata» giusto | Alti condizionati: regola degli anni non cambiabile su questo risultato; R=10 picco (vicini 0,66-0,87, batte SPY sotto 0,80) |
+| Prova 17 (prima della Fed), variante 3 | 2026-12-12 | PASS tecnico del «no» | esame «batte lo SPY» corretto il 12 dicembre (controllato nella 34: non tornato) |
+| Prova 13 (notte fra azioni, costo d'asta) | 2026-12-12 | FAIL come netto | costo di scambio quasi zero; asta sostituita dalla barra al minuto |
+| Servizio v1 | 2026-12-11 | vedi rapporto | `2026-12-11-servizio-v1.md` |
+
+## File
+* `AUDIT_LOG.md`: una riga per revisione (aperte e ultime 10).
+* `KNOWN_PITFALLS.md`: errori trovati nelle prove delle azioni, con file e schema da cercare.
+* `AAAA-MM-GG-<oggetto>.md`: rapporti completi; `repro_<prova>.py` e `_esito.json`: riproduzioni indipendenti.
+* `proposta_memoria_revisore_2026-12-12.diff`: righe che il revisore del 12 dicembre proponeva per `audits/` (non applicate lì).

@@ -1,0 +1,15 @@
+# Errori ricorrenti nelle prove delle azioni (la lista cresce, non si accorcia)
+1. **Costo d'asta quasi zero** (prova 13): un costo «misurato» come scostamento dell'asta dalle barre vicine non è un costo di scambio.
+   Cercare: costi per lato sotto 0,01% o ricavati dai dati della prova stessa; rifare con 0,5 / 1 / 2 punti base.
+2. **Asta sostituita dalla barra al minuto** (prova 13): la barra 16:00 o 09:30 di Alpaca non è il prezzo d'asta.
+3. **«Batte lo SPY» con il solo Sharpe più alto** (prova 17; corretto in `ricerca/prova_001/esame.py:79-88` il 12 dicembre): controllare
+   che la prova chieda anche la probabilità ≥ 0,80.
+4. **Prezzi aggiustati per frazionamenti futuri** usati per la capitalizzazione (prova 22, trovato dalla 23): sguardo nel futuro.
+5. **Giorni efficaci oltre i giorni veri** (prova 34): `esame.rapporto_robusto` sopra 1 alza il t (4,33 contro 3,66); rifare con il tetto.
+6. **Ora del VIX** (prova 34): il VIX chiude alle 16:15, lo SPY alle 16:00; un ordine alla chiusura dello stesso giorno con il VIX di quel
+   giorno sarebbe sguardo nel futuro. Controllare il ritardo (`shift`) e la correlazione delle variazioni nello stesso giorno (circa −0,7).
+7. **Picco della griglia** (prova 34): la variante migliore a R=10 con i vicini 0,66-0,87; giudicare la famiglia, non il punto.
+8. **Storia di git bloccata per l'area** (prove 13, 17, 34): l'ordine regole → calcolo non si verifica con `git log`; usare gli orari dei
+   file e chiedere la verifica a una sessione fuori dall'area.
+9. **Costi diversi da `stock/README.md`** (prova 34: 0,01% invece di 0,02% per lato, prestito 0,3% invece di 3%): segnalare e rifare con i
+   valori del README.
