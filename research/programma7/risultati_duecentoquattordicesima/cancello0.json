@@ -1,0 +1,61 @@
+{
+ "settimane_giudicate": 180,
+ "prima_riga": 80,
+ "primo_lunedi_giorni": 18827,
+ "lunedi_saltati_dal_2021": [
+  18631,
+  18638
+ ],
+ "settimane_con_pesi": {
+  "A": 180,
+  "B": 180,
+  "C": 180
+ },
+ "F5": {
+  "giro_medio_peso": 1.3368735374565575,
+  "monete_lungo": 26.16111111111111,
+  "monete_corto": 26.083333333333332
+ },
+ "A": {
+  "cambi_di_segno_a_settimana_su_24": 3.5277777777777777,
+  "settimane_con_segni_precedenti": 180,
+  "quota_segni_positivi": 0.47476851851851853,
+  "quota_stesso_lato_di_F5": 0.24832366491197694,
+  "quota_stesso_lato_fra_monete_in_comune": 0.4694104013000947,
+  "corr_rango_con_segnale_F5_universo": -0.05181203252286155,
+  "corr_rango_con_segnale_F5_solo_monete_tenute": -0.05191455948607304,
+  "monete_lungo": 49.84444444444444,
+  "monete_corto": 48.794444444444444,
+  "giro_medio_peso": 1.658375362790987,
+  "lordo_medio": 1.9468318375513,
+  "motivi_di_stop": [],
+  "passa": true
+ },
+ "B": {
+  "cambi_di_segno_a_settimana_su_24": 2.1620111731843576,
+  "settimane_con_segni_precedenti": 179,
+  "quota_segni_positivi": 0.4613425925925926,
+  "quota_stesso_lato_di_F5": 0.23908561780755605,
+  "quota_stesso_lato_fra_monete_in_comune": 0.4516031029209002,
+  "corr_rango_con_segnale_F5_universo": -0.07934097630449834,
+  "corr_rango_con_segnale_F5_solo_monete_tenute": -0.07934822444284766,
+  "monete_lungo": 51.394444444444446,
+  "monete_corto": 47.24444444444445,
+  "giro_medio_peso": 1.5750412334583568,
+  "lordo_medio": 1.9239120856836893,
+  "motivi_di_stop": [],
+  "passa": true
+ },
+ "C": {
+  "quota_stesso_lato_di_F5": 0.2558237279837593,
+  "quota_stesso_lato_fra_monete_in_comune": 0.4833969644354899,
+  "corr_rango_con_segnale_F5_universo": -0.043844247339989255,
+  "corr_rango_con_segnale_F5_solo_monete_tenute": 0.01470878155194144,
+  "monete_lungo": 49.84444444444444,
+  "monete_corto": 0.0,
+  "giro_medio_peso": 0.8608536463705004,
+  "lordo_medio": 1.0,
+  "motivi_di_stop": [],
+  "passa": true
+ }
+}
