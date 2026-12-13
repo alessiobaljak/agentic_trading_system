@@ -3,13 +3,15 @@
 `git log` non si può leggere (area «stock» ripartita da zero): `REGOLE.md` risulta committato perché `git status` non lo segna modificato.
 Nessun rendimento è stato guardato prima di scrivere questo file. Dove la scelta può pesare ho preso la più prudente.
 
-1. **Dati**: barre da 30 minuti Alpaca (`adjustment=all`, feed sip) con `_barre_molti` a blocchi di 50 simboli, per i 1.472 simboli dell'universo
-   mensile (500 per mese, da febbraio 2016). Per ogni simbolo scarico dal mese prima della sua prima entrata (servono 20 giorni di storia) fino alla
-   fine del suo ultimo mese; il blocco prende l'unione. Si tengono solo le 13 barre che iniziano fra le 09:30 e le 15:30 ora di New York (slot 0 =
-   09:30, slot 1 = 10:00, slot 7 = 13:00, slot 12 = 15:30). Le barre con volume zero non arrivano da Alpaca: «mancante». Salvo Open, Close, Volume.
-   Non riduco a 300 azioni: lo scarico è fattibile.
+1. **Dati e scarico**: barre da 30 minuti Alpaca (`adjustment=all`, feed sip) con `_barre_molti`, per i 1.472 simboli dell'universo mensile (500 per mese,
+   da febbraio 2016). Provato: Alpaca dà solo circa 480 barre a pagina e non permette di togliere le ore fuori seduta; scaricare tutte le barre di
+   tutti i simboli (circa 60 milioni) avrebbe chiesto molte ore. Scarico quindi **solo le tre mezz'ore che servono** (slot 15:30, 10:00, 13:00), con una
+   finestra di tempo per ogni giorno e slot: le barre sono le stesse che prenderei dallo scarico intero (stessi dati, stessi filtri), cambia solo quante
+   se ne leggono. Per ogni simbolo il periodo va da 45 giorni prima del primo mese in universo alla fine del suo ultimo mese (contiguo, senza buchi).
+   Le barre con volume zero non arrivano da Alpaca: «mancante». Salvo Open, Close, Volume in `dati/p14_AAAA-MM.csv.gz`. Non riduco a 300 azioni.
+   Slot: 0 = 09:30, 1 = 10:00, 7 = 13:00, 12 = 15:30. Il segnale di uno slot usa solo lo stesso slot dei giorni prima: servono solo quegli slot.
 2. **Calendario**: i giorni di borsa sono quelli dello SPY giornaliero Alpaca 2016-2024 (come prova 6/13). «20 giorni d−20 ... d−1» sono i 20 giorni
-   di quel calendario prima di d. Mezze giornate (chiusura alle 13:00): lo slot 15:30 non esiste, quel giorno la variante 1 e 3 non opera (rendimento 0,
+   di quel calendario prima di d. Mezze giornate (chiusura alle 13:00; Alpaca dà comunque barre fuori seduta dopo le 13:00, che non sono uno slot): riconosciute dai dati come i giorni in cui lo SPY nello slot 13:30 ha meno di un quarto del volume dello slot 13:00 (a 13:00 cade l'asta di chiusura anticipata); si scrive l'elenco. In quei giorni gli slot 13:00 e 15:30 sono mancanti per tutti: lo slot 15:30 non esiste, quel giorno la variante 1 e 3 non opera (rendimento 0,
    costo 0, il giorno resta nella serie). Il segnale su 20 giorni conta quel giorno come slot mancante.
 3. **Rendimento dello slot** = Close/Open − 1 della barra; il segnale è la media dei rendimenti presenti dello slot s nei 20 giorni (almeno 15,
    altrimenti il titolo salta). «Meno la media di tutti i titoli» = media sui titoli con segnale quel giorno (non cambia l'ordine).

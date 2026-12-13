@@ -39,11 +39,9 @@ VARIANTI = [  # id, nome, slot del segnale, slot di scambio, N per lato
 
 # ------------------------------------------------------------------ dati
 def carica():
-    from stock.ricerca.prova_014.scarica import blocchi
     parti = []
-    for b in blocchi():
-        parti.append(pd.read_csv(dc.DATI / f"p14_blocco_{b[0]:03d}.csv.gz", parse_dates=["giorno"],
-                                 dtype={"simbolo": str}, keep_default_na=False))
+    for f in sorted(dc.DATI.glob("p14_20??-??.csv.gz")):
+        parti.append(pd.read_csv(f, parse_dates=["giorno"], dtype={"simbolo": str}, keep_default_na=False))
     d = pd.concat(parti, ignore_index=True)
     controlla_serie(d.set_index("giorno"), prova=14)
     d = d.drop_duplicates(["simbolo", "giorno", "slot"])
@@ -53,6 +51,16 @@ def carica():
     cal = spy.index
     giorn = dc.giornalieri_universo(500)
     controlla_serie(giorn.set_index("ora"), prova=14)
+    sp30 = dc.barre_alpaca("SPY", "30Min", "2016-01-01", "2024-12-31")
+    t = sp30.index
+    minuti = t.hour * 60 + t.minute - 570
+    sp, spv = {}, {}
+    for s_ in (7, 8, 12, 1):
+        x = sp30[(minuti == s_ * 30)]
+        x = x.set_axis(x.index.tz_localize(None).normalize())
+        sp[s_] = (x["Close"] / x["Open"] - 1).reindex(cal)
+        spv[s_] = x["Volume"].reindex(cal)
+    mezze = [g for g in cal if not (spv[8].get(g, 0) >= 0.25 * spv[7].get(g, np.nan))]   # nan: confronto falso -> mezza giornata o dato mancante
     simboli = sorted(d["simbolo"].unique())
     D = {}
     for s in (12, 1, 7):
@@ -61,6 +69,8 @@ def carica():
         c = x.pivot(index="giorno", columns="simbolo", values="Close").reindex(index=cal, columns=simboli)
         v = x.pivot(index="giorno", columns="simbolo", values="Volume").reindex(index=cal, columns=simboli)
         ok = (o > 0) & (c > 0) & (v > 0)
+        if s in (7, 12):
+            ok.loc[ok.index.isin(mezze)] = False   # mezze giornate: dopo le 13:00 la seduta è chiusa
         D[s] = {"R": (c / o - 1).where(ok), "V": v.where(ok)}
         D[s]["anomalie_oltre_50"] = int((D[s]["R"].abs() > 0.5).sum().sum())
         D[s]["barre"] = int(ok.sum().sum())
@@ -80,17 +90,8 @@ def carica():
     rango = sc.rank(axis=1, ascending=False, method="first")
     top100 = rango <= 100
     prev_close = cl.shift(1)
-    # SPY nello slot
-    sp30 = dc.barre_alpaca("SPY", "30Min", "2016-01-01", "2024-12-31")
-    t = sp30.index
-    minuti = t.hour * 60 + t.minute - 570
-    sp = {}
-    for s in (12, 1, 7):
-        x = sp30[(minuti == s * 30)]
-        x = x.set_axis(x.index.tz_localize(None).normalize())
-        sp[s] = (x["Close"] / x["Open"] - 1).reindex(cal)
     spy_cc = (spy["Close"] / spy["Close"].shift(1) - 1)
-    return {"D": D, "cal": cal, "ins": ins, "top100": top100, "prev_close": prev_close, "spy_cc": spy_cc, "spy_slot": sp,
+    return {"D": D, "cal": cal, "ins": ins, "top100": top100, "prev_close": prev_close, "spy_cc": spy_cc, "spy_slot": sp, "mezze_giornate": [str(g.date()) for g in mezze],
             "simboli": simboli}
 
 
@@ -238,7 +239,8 @@ def esegui_variante(dat, vid, nome, ss, sc, n):
 def main():
     dat = carica()
     controlli = {s: {"barre_valide": dat["D"][s]["barre"], "rendimenti_oltre_50pct": dat["D"][s]["anomalie_oltre_50"]} for s in (12, 1, 7)}
-    controlli["giorni"] = len(dat["cal"]); controlli["simboli"] = len(dat["simboli"])
+    controlli["mezze_giornate"] = dat["mezze_giornate"]
+    controlli["giorni"] = len(dat["cal"]);controlli["simboli"] = len(dat["simboli"])
     controlli["giorni_senza_barre_slot_12"] = int((dat["D"][12]["V"].notna().sum(axis=1) < 50).sum())
     (RIS / "controlli_dati.json").write_text(json.dumps(controlli, indent=1), encoding="utf-8")
     righe = []

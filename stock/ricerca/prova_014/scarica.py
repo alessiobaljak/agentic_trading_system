@@ -1,56 +1,62 @@
-"""Prova 14: scarico delle barre da 30 minuti (13 per seduta) a blocchi di 50 simboli, 4 fili in parallelo.
+"""Prova 14: scarico delle sole barre da 30 minuti che servono (slot 15:30, 10:00 e 13:00), una finestra di tempo per giorno e slot.
+Alpaca non permette di togliere le ore fuori seduta e dà solo circa 480 barre a pagina: scaricare tutte le barre costava ore.
+Per ogni simbolo il periodo scaricato va dal mese prima della sua prima entrata nell'universo alla fine del suo ultimo mese.
 Lanciare dalla radice:  python3 -m stock.ricerca.prova_014.scarica
-File: stock/ricerca/dati/p14_blocco_NNN.csv.gz (simbolo, giorno, slot, Open, Close, Volume). Solo fino al 31/12/2024."""
+File: stock/ricerca/dati/p14_AAAA-MM.csv.gz (simbolo, giorno, slot, Open, Close, Volume). Solo fino al 31/12/2024."""
 from concurrent.futures import ThreadPoolExecutor
 
 import pandas as pd
 
 from stock.ricerca import dati_comuni as dc
-from stock.ricerca.vault import FINE_SVILUPPO
+from stock.ricerca.vault import FINE_SVILUPPO, taglia
 
 DATI = dc.DATI
+SLOT = (12, 1, 7)           # 15:30, 10:00, 13:00
+GRUPPO = 900                # simboli per richiesta (il limite di Alpaca sono le richieste al minuto, non i simboli)
+NY = dc.NEW_YORK
 
 
-def blocchi(dimensione=50):
+def calendario():
+    spy = dc.barre_alpaca("SPY", "1Day", "2016-01-01", "2024-12-31")
+    spy.index = spy.index.tz_localize(None).normalize()
+    return taglia(spy).index
+
+
+def intervalli():
     u = dc.universo_mensile(500)
-    g = u.groupby("simbolo")["mese"].agg(["min", "max"]).sort_values(["min", "max"])
-    simboli = list(g.index)
-    out = []
-    for i in range(0, len(simboli), dimensione):
-        s = simboli[i:i + dimensione]
-        ini = (g.loc[s, "min"].min() - pd.Timedelta(days=40)).strftime("%Y-%m-%d")
-        ini = max(ini, "2016-01-01")
-        fine = min(g.loc[s, "max"].max() + pd.offsets.MonthEnd(0) + pd.Timedelta(days=2), FINE_SVILUPPO + pd.Timedelta(days=1))
-        out.append((i // dimensione, s, ini, fine.strftime("%Y-%m-%d")))
-    return out
+    g = u.groupby("simbolo")["mese"].agg(["min", "max"])
+    g["ini"] = g["min"] - pd.Timedelta(days=45)
+    g["fine"] = g["max"] + pd.offsets.MonthEnd(0)
+    return g
 
 
-def scarica_blocco(b):
-    n, simboli, ini, fine = b
-    f = DATI / f"p14_blocco_{n:03d}.csv.gz"
+def scarica_mese(args):
+    mese, giorni, g = args
+    f = DATI / f"p14_{mese}.csv.gz"
     if f.exists():
-        return n, 0
-    righe = dc._barre_molti(simboli, "30Min", ini, fine)
-    d = pd.DataFrame(righe)
-    if len(d):
-        t = pd.to_datetime(d["ora"], utc=True).dt.tz_convert(dc.NEW_YORK)
-        minuti = t.dt.hour * 60 + t.dt.minute - 570
-        ok = (minuti >= 0) & (minuti <= 360) & (minuti % 30 == 0)
-        d = d[ok].copy()
-        t = t[ok]
-        d["slot"] = (minuti[ok] // 30).astype(int)
-        d["giorno"] = t.dt.tz_localize(None).dt.normalize()
-        d = d[d["giorno"] <= FINE_SVILUPPO]
-        d = d[["simbolo", "giorno", "slot", "Open", "Close", "Volume"]]
+        return mese, 0
+    righe = []
+    for giorno in giorni:
+        simboli = sorted(g.index[(g["ini"] <= giorno) & (g["fine"] >= giorno)])
+        for s in SLOT:
+            ini = pd.Timestamp(giorno.year, giorno.month, giorno.day, 9, 30, tz=NY) + pd.Timedelta(minutes=30 * s)
+            fin = ini + pd.Timedelta(minutes=29, seconds=59)
+            for i in range(0, len(simboli), GRUPPO):
+                for r in dc._barre_molti(simboli[i:i + GRUPPO], "30Min", ini.isoformat(), fin.isoformat()):
+                    righe.append((r["simbolo"], giorno, s, r["Open"], r["Close"], r["Volume"]))
+    d = pd.DataFrame(righe, columns=["simbolo", "giorno", "slot", "Open", "Close", "Volume"])
+    d = d[d["giorno"] <= FINE_SVILUPPO]
     tmp = f.with_name(f.name + ".tmp")
     d.to_csv(tmp, index=False, compression="gzip")
     tmp.rename(f)
-    return n, len(d)
+    return mese, len(d)
 
 
 if __name__ == "__main__":
-    bl = blocchi()
-    print(len(bl), "blocchi", flush=True)
-    with ThreadPoolExecutor(4) as ex:
-        for n, k in ex.map(scarica_blocco, bl):
-            print("blocco", n, k, flush=True)
+    cal = calendario()
+    g = intervalli()
+    mesi = [(m, list(idx), g) for m, idx in cal.to_series().groupby(cal.to_period("M").astype(str))]
+    print(len(mesi), "mesi", flush=True)
+    with ThreadPoolExecutor(6) as ex:
+        for m, k in ex.map(scarica_mese, mesi):
+            print("mese", m, k, flush=True)
