@@ -72,14 +72,17 @@ export default function Profitto({ def, dati }: { def: DefStrategia; dati: DatiP
         <div className="cr-scorre">
           <table className="cr-tabella">
             <thead>
-              <tr><th>Giorno</th><th>Profitto</th><th>In soldi</th><th>Valore</th></tr>
+              <tr><th>Giorno</th><th>Del giorno</th><th>In soldi, del giorno</th><th>Dalla partenza</th><th>Valore</th></tr>
             </thead>
             <tbody>
-              {[...righe].reverse().map((r) => (
+              {/* il proprietario, 13 dicembre 2026: «non si capisce il profitto vero del giorno»: accanto a quello dalla partenza, quello
+                  del solo giorno (valore del giorno contro quello del giorno prima) */}
+              {righe.map((r, i) => ({ r, prima: i > 0 ? righe[i - 1] : null })).reverse().map(({ r, prima }) => (
                 <tr key={r.giorno}>
                   <td>{giornoBreve(r.giorno)}{r.partenza ? ' (partenza)' : r.inCorso ? ' (oggi)' : ''}</td>
-                  <td>{pct(r.p)}</td>
-                  <td>{segno(r.guadagno, def.unita)}</td>
+                  <td>{prima && prima.valore ? pct(r.valore / prima.valore - 1) : '—'}</td>
+                  <td>{prima ? segno(r.valore - prima.valore, def.unita) : '—'}</td>
+                  <td>{pct(r.p)} ({segno(r.guadagno, def.unita)})</td>
                   <td>{soldi(r.valore, def.unita)}</td>
                 </tr>
               ))}
