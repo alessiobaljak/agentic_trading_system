@@ -1,0 +1,60 @@
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),
+/home/user/agentic_trading_system/stock/ricerca/prova_001/esame.py:47: RuntimeWarning: invalid value encountered in scalar power
+  return {"giorni": len(v), "annuo_somma": float(v.mean() * GIORNI), "annuo_composto": float(eq[-1] ** (GIORNI / len(v)) - 1),

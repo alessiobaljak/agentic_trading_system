@@ -1,0 +1,2 @@
+titolo-giorni fuori elenco con chiusura valida: 1695640
+18 misurato calcolate 111 fallite 0

@@ -1,0 +1,14 @@
+parte A: calcolate 111 fallite 0
+/home/user/agentic_trading_system/stock/ricerca/prova_029/combinazione.py:182: RuntimeWarning: divide by zero encountered in divide
+  w = 1.0 / sd[t]
+/home/user/agentic_trading_system/stock/ricerca/prova_029/combinazione.py:182: RuntimeWarning: divide by zero encountered in divide
+  w = 1.0 / sd[t]
+/home/user/agentic_trading_system/stock/ricerca/prova_029/combinazione.py:182: RuntimeWarning: divide by zero encountered in divide
+  w = 1.0 / sd[t]
+/home/user/agentic_trading_system/stock/ricerca/prova_029/combinazione.py:182: RuntimeWarning: divide by zero encountered in divide
+  w = 1.0 / sd[t]
+/home/user/agentic_trading_system/stock/ricerca/prova_029/combinazione.py:182: RuntimeWarning: divide by zero encountered in divide
+  w = 1.0 / sd[t]
+/home/user/agentic_trading_system/stock/ricerca/prova_029/combinazione.py:182: RuntimeWarning: divide by zero encountered in divide
+  w = 1.0 / sd[t]
+calcolate 117, fallite 0, candidate 0
