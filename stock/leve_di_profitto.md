@@ -67,3 +67,8 @@ poche.
   tendenza su più classi), il premio della volatilità con le opzioni (vendere protezione), mercati meno efficienti.
 * **La skill da trader** (prova 37, 26.000 operazioni simulate 2016-2024): la sua strategia di serie perde il 4,8% l'anno; il «trader che
   decide» con la macchina del tempo perde di più (−17,9%): il verdetto su poche sedute è rumore.
+
+* **13 dicembre 2026, prova 40 sul periodo chiuso**: la miglior strategia trovata sul passato (premio della varianza con TLT, Sharpe
+  1,01 nel 2008-2024) nel 2025-2026 fa Sharpe 0,42 contro 0,69 dello SPY (+11,0% contro +22,7%). Lezione: il paracadute dei titoli di
+  Stato lunghi veniva dagli anni dei tassi in discesa; nei crolli di aprile 2025 la regola era già tutta sullo SPY. Un Sharpe di 1 sul
+  passato, con il vantaggio concentrato in tre crisi, non regge in avanti (`ricerca/prova_040/CHIUSO.md`).
