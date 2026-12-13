@@ -86,7 +86,11 @@ def test_an_allowlisted_command_starts_without_extra_arguments(chiave, argomenti
     except subprocess.TimeoutExpired:
         return          # ancora al lavoro dopo N secondi: gli argomenti li aveva
 
-    if p.returncode == ARGPARSE_USAGE:
+    # argparse scrive sempre «usage:» quando esce per gli argomenti; pytest esce con lo stesso 2 quando
+    # una raccolta si interrompe (13 dicembre 2026: due `test_motore.py` con lo stesso nome nelle prove delle
+    # azioni facevano sembrare la voce 'test' senza argomenti). Quello non e' un problema di argomenti.
+    uscita = (p.stderr or "") + (p.stdout or "")
+    if p.returncode == ARGPARSE_USAGE and "usage:" in uscita.lower():
         pytest.fail(
             f"la voce '{chiave}' pretende argomenti che il canale ops non puo' "
             f"darle:\n{(p.stderr or p.stdout)[-400:]}\n"
