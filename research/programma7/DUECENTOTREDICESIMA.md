@@ -43,7 +43,8 @@ settimana k si conosce solo dal lunedì k+1: una settimana entra fra quelle da c
 Tutti dal pannello (`sc.pannello()`: chiusure, massimi, minimi, volumi, acquisti a mercato, funding); «col lato» vuol dire moltiplicato per s.
 1. forza del segnale: |p − 0,5|, p il rango percentuale di ct come in `vq.pesi_banda`;
 2. funding a 7 giorni, col lato (−s·S7: il funding che il lato incassa);
-3. cambio del funding: S7 meno la media del funding dei 28 giorni prima dei 7, col lato (−s·);
+3. cambio del funding: S7 meno un quarto della somma del funding dei 28 giorni prima dei 7 (cioè meno la somma settimanale media di
+   quelle 4 settimane), col lato (−s·);
 4. funding a 30 giorni, col lato (−s·);
 5. volatilità a 30 giorni (σ30);
 6. rendimento del prezzo degli ultimi 7 giorni, col lato;
@@ -68,7 +69,7 @@ di posizioni da cui imparare, m = 1 (F5).
 * **A — centinaia di combinazioni, scelte ogni lunedì col passato.** Sei ingredienti: 1, 3, 5, 7, 9, 12. Ogni lunedì ognuno si divide in
   terzi fra le posizioni di quel lunedì (per rango, `np.array_split` sull'ordine crescente, a parità l'ordine dei simboli). Una combinazione
   dà a ogni terzo di ogni ingrediente un moltiplicatore in {0,5; 1; 1,5} (18 numeri); m della posizione = prodotto dei 6 moltiplicatori dei
-  suoi terzi, fra 0,25 e 3. **501 combinazioni**: quella con tutti 1 (F5) più 500 estratte a caso con seme 213 (senza ripetizioni). Ogni
+  suoi terzi, **tagliato** a [0,25; 3] (sotto 0,25 vale 0,25, sopra 3 vale 3). **501 combinazioni**: quella con tutti 1 (F5) più 500 estratte a caso con seme 213 (senza ripetizioni). Ogni
   lunedì k si sceglie la combinazione con lo **Sharpe più alto sulle 52 settimane finite prima di k** (rendimenti senza costi delle
   posizioni con quei pesi; a parità la prima nell'elenco) e la si usa per la settimana k.
 * **B — un modello che impara.** `sklearn.ensemble.HistGradientBoostingRegressor(max_depth=3, learning_rate=0.05, max_iter=200,
@@ -77,6 +78,13 @@ di posizioni da cui imparare, m = 1 (F5).
   Ogni lunedì: previsione per ogni posizione, z = (previsione − media) / deviazione standard fra le posizioni di quel lunedì (z = 0 se la
   deviazione è zero), **m = 1 + z fra 0 e 3**.
 Il costo del cambio dei pesi si paga (con `te.conto`, come F5). Entrambe nel conto; nessuna scelta dal risultato.
+
+## Letture chiuse prima del calcolo (verifica di strategy-researcher, 13 dicembre)
+Ingrediente 12 con i risultati grezzi (non divisi per la volatilità); ingrediente 14 con la chiusura della domenica contro la media delle
+100 chiusure fino a quel giorno compreso; ingrediente 11 senza contare la settimana corrente; finestre di 7, 28 e 30 giorni come in
+`se.funding_7` e `ot.sigma_30`; risultato di una posizione = s·(R − F) come in `te.conto`; A usa le settimane da k−52 a k−1 e i terzi su
+tutte le posizioni del lunedì (lunghe e vendute insieme); B si allena la prima volta al primo lunedì con 52 settimane finite e poi ogni 4
+lunedì da quello. Le altre letture minori in `risultati_duecentotredicesima/VERIFICA.md`.
 
 ## Cancello 0 (descrittivo, prima di ogni giudizio, senza guardare i rendimenti)
 Quanto i pesi si allontanano da F5: la media di ½·Σ|peso variante − peso F5| (se sotto il 5% del capitale, la variante è quasi F5: si ferma
