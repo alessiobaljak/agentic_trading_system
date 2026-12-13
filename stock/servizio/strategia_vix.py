@@ -11,7 +11,7 @@ La regola (stock/ricerca/prova_034/REGOLE.md e VERIFICA.md):
 
 Sicurezza (in più del servizio): solo SPY; quantità intere; mai oltre il 100% del valore del conto; mai vendite allo scoperto; un solo
 ordine al giorno (identificativo con la data); niente ordini se i dati non sono di ieri o se manca qualcosa; interruttore: file
-/etc/trading-stock/FERMA (se c'è, nessun ordine nuovo).
+/var/lib/trading-stock/FERMA (se c'è, o non si legge, nessun ordine nuovo).
 """
 from __future__ import annotations
 
@@ -26,8 +26,9 @@ NEW_YORK = ZoneInfo("America/New_York")
 SIMBOLO = "SPY"
 R = 10
 QUOTA_MASSIMA = 1.0               # mai oltre il 100% del valore del conto
+MARGINE = 0.02                    # le quote si calcolano sul 98% del conto: il prezzo può salire fra l'ultima lettura e l'asta
 FINESTRA_PRIMA_DELLA_CHIUSURA = (20, 12)   # si ordina fra 20 e 12 minuti prima della chiusura (le aste «cls» chiudono 10 minuti prima)
-INTERRUTTORE = Path("/etc/trading-stock/FERMA")
+INTERRUTTORE = Path("/var/lib/trading-stock/FERMA")   # cartella del servizio, leggibile da lui (revisione del 13 dicembre)
 ID_PREFISSO = "vix-premio-"
 FONTE_VIX = "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
 FONTE_VIX_RISERVA = "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=3mo&interval=1d"
@@ -51,10 +52,21 @@ def premio(vix_chiusura: float, chiusure_spy: list[float]) -> float:
     return vix_chiusura ** 2 - vol ** 2
 
 
-def quote_obiettivo(valore_conto: float, prezzo: float, acceso: bool) -> int:
-    if not acceso or valore_conto <= 0 or prezzo <= 0:
+def quote_da_comprare(valore_conto: float, prezzo: float) -> int:
+    if valore_conto <= 0 or prezzo <= 0:
         return 0
-    return int(math.floor(valore_conto * QUOTA_MASSIMA / prezzo))
+    return int(math.floor(valore_conto * QUOTA_MASSIMA * (1 - MARGINE) / prezzo))
+
+
+def fermo_presente(percorso: Path) -> bool:
+    """Prudenza: se il file non c'è si opera; se c'è, o se non si riesce a sapere se c'è, ci si ferma."""
+    try:
+        percorso.stat()
+        return True
+    except FileNotFoundError:
+        return False
+    except OSError:
+        return True
 
 
 def in_finestra(adesso: datetime, chiusura: datetime) -> bool:
@@ -130,8 +142,8 @@ def giro_strategia(alpaca, alpaca_dati, http, adesso: datetime, gia_fatto: set[s
     if oggi in gia_fatto:
         stato["nota"] = "ordine di oggi già deciso"
         return stato
-    if INTERRUTTORE.exists():
-        raise Fermo("interruttore FERMA presente: nessun ordine")
+    if fermo_presente(INTERRUTTORE):
+        raise Fermo("interruttore FERMA presente (o illeggibile): nessun ordine")
     calendario = alpaca.leggi("/v2/calendar", {"start": (adesso - timedelta(days=10)).strftime("%Y-%m-%d"), "end": oggi})
     giorni = [g["date"] for g in calendario if g["date"] < oggi]
     if not giorni:
@@ -145,6 +157,14 @@ def giro_strategia(alpaca, alpaca_dati, http, adesso: datetime, gia_fatto: set[s
         raise Fermo("conto demo bloccato")
     valore = float(conto["equity"])
     prezzo = spy[-1][1]
+    try:   # l'ultimo scambio di oggi (feed IEX, gratuito); se manca si usa la chiusura di ieri
+        ultimo = float(alpaca.ultimo_prezzo(SIMBOLO))
+        prezzo = max(prezzo, ultimo) if ultimo > 0 else prezzo
+    except Exception:
+        pass
+    aperti = alpaca.leggi("/v2/orders", {"status": "open"})
+    if aperti:
+        raise Fermo(f"ci sono {len(aperti)} ordini aperti sul conto: la regola non ne aggiunge altri")
     posizioni = {p["symbol"]: p for p in alpaca.leggi("/v2/positions")}
     altre = [s for s in posizioni if s != SIMBOLO]
     if altre:
@@ -152,13 +172,18 @@ def giro_strategia(alpaca, alpaca_dati, http, adesso: datetime, gia_fatto: set[s
     attuali = int(float(posizioni.get(SIMBOLO, {}).get("qty", 0)))
     if attuali < 0:
         raise Fermo("posizione corta su SPY: non prevista dalla regola")
-    obiettivo = quote_obiettivo(valore, prezzo, d["acceso"])
-    differenza = obiettivo - attuali
-    stato.update(d, fonte_vix=fonte, valore_conto=valore, quote_attuali=attuali, quote_obiettivo=obiettivo, ordine=None)
-    if differenza != 0:
-        if abs(differenza) * prezzo > valore * QUOTA_MASSIMA * 1.1:
+    # come la prova 34: si cambia solo quando cambia lo stato (dentro / fuori), niente ribilanciamenti giornalieri
+    if d["acceso"] and attuali == 0:
+        quantita, lato = quote_da_comprare(valore, prezzo), "buy"
+        if quantita * prezzo > valore * QUOTA_MASSIMA:
             raise Fermo("ordine più grande del conto: rifiutato")
-        ordine = alpaca.ordina_alla_chiusura(SIMBOLO, abs(differenza), "buy" if differenza > 0 else "sell", ID_PREFISSO + oggi)
-        stato["ordine"] = {"lato": ordine.get("side"), "quantita": abs(differenza), "stato": ordine.get("status"), "id": ordine.get("id")}
+    elif not d["acceso"] and attuali > 0:
+        quantita, lato = attuali, "sell"
+    else:
+        quantita, lato = 0, None
+    stato.update(d, fonte_vix=fonte, valore_conto=valore, prezzo_riferimento=prezzo, quote_attuali=attuali, ordine=None)
+    if quantita > 0:
+        ordine = alpaca.ordina_alla_chiusura(SIMBOLO, quantita, lato, ID_PREFISSO + oggi)
+        stato["ordine"] = {"lato": ordine.get("side"), "quantita": quantita, "stato": ordine.get("status"), "id": ordine.get("id")}
     gia_fatto.add(oggi)
     return stato

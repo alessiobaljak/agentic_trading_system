@@ -22,10 +22,21 @@ def test_premio_servono_undici_chiusure():
         sv.premio(20.0, [100] * 10)
 
 
-def test_quote_mai_oltre_il_conto():
-    assert sv.quote_obiettivo(100000, 600.0, True) == 166
-    assert sv.quote_obiettivo(100000, 600.0, False) == 0
-    assert sv.quote_obiettivo(-5, 600.0, True) == 0
+def test_quote_con_margine():
+    assert sv.quote_da_comprare(100000, 600.0) == 163
+    assert sv.quote_da_comprare(-5, 600.0) == 0
+    # anche se oggi lo SPY sale dell'1,9%, la posizione resta dentro il conto
+    assert 163 * 600.0 * 1.019 < 100000
+
+
+def test_fermo_illeggibile_vale_come_fermo(tmp_path, monkeypatch):
+    assert sv.fermo_presente(tmp_path / "manca") is False
+    (tmp_path / "c").write_text("")
+    assert sv.fermo_presente(tmp_path / "c") is True
+    def nega(self, *a, **k):
+        raise PermissionError("negato")
+    monkeypatch.setattr(sv.Path, "stat", nega)
+    assert sv.fermo_presente(tmp_path / "manca") is True
 
 
 def test_finestra():
@@ -49,14 +60,17 @@ def test_vix_cboe():
 
 
 class _Alpaca:
-    def __init__(self, posizioni, aperta=True):
-        self.ordini, self._pos, self._aperta = [], posizioni, aperta
+    def __init__(self, posizioni, aperta=True, aperti=None, ultimo=600.0):
+        self.ordini, self._pos, self._aperta, self._aperti, self._ultimo = [], posizioni, aperta, aperti or [], ultimo
+
+    def ultimo_prezzo(self, s):
+        return self._ultimo
 
     def leggi(self, p, par=None):
         return {"/v2/clock": {"is_open": self._aperta, "next_close": "2026-12-14T16:00:00-05:00"},
                 "/v2/calendar": [{"date": "2026-12-10"}, {"date": "2026-12-11"}, {"date": "2026-12-14"}],
                 "/v2/account": {"equity": "100000"},
-                "/v2/positions": self._pos}[p]
+                "/v2/positions": self._pos, "/v2/orders": self._aperti}[p]
 
     def ordina_alla_chiusura(self, s, q, lato, idc):
         self.ordini.append((s, q, lato, idc))
@@ -82,7 +96,7 @@ def test_giro_compra_una_volta_sola(monkeypatch, tmp_path):
     adesso = datetime(2026, 12, 14, 20, 42, tzinfo=timezone.utc)   # 15:42 a New York
     fatti = set()
     st = sv.giro_strategia(a, _dati, _Http(), adesso, fatti)
-    assert st["acceso"] and a.ordini == [("SPY", 166, "buy", "vix-premio-2026-12-14")]
+    assert st["acceso"] and a.ordini == [("SPY", 163, "buy", "vix-premio-2026-12-14")]   # 98% di 100.000 / 601,1 (la chiusura di ieri, più alta dell'ultimo)
     st2 = sv.giro_strategia(a, _dati, _Http(), adesso, fatti)
     assert len(a.ordini) == 1 and st2["nota"] == "ordine di oggi già deciso"
 
@@ -97,3 +111,37 @@ def test_interruttore_e_posizioni_estranee(monkeypatch, tmp_path):
     f.unlink()
     with pytest.raises(sv.Fermo):
         sv.giro_strategia(_Alpaca([{"symbol": "AAPL", "qty": "1"}]), _dati, _Http(), adesso, set())
+
+
+def test_niente_ribilanciamento_se_gia_dentro(monkeypatch, tmp_path):
+    monkeypatch.setattr(sv, "INTERRUTTORE", tmp_path / "FERMA")
+    a = _Alpaca([{"symbol": "SPY", "qty": "150"}], ultimo=620.0)
+    st = sv.giro_strategia(a, _dati, _Http(), datetime(2026, 12, 14, 20, 42, tzinfo=timezone.utc), set())
+    assert st["acceso"] and a.ordini == []
+
+
+def test_prezzo_di_oggi_piu_alto_usa_il_piu_alto(monkeypatch, tmp_path):
+    monkeypatch.setattr(sv, "INTERRUTTORE", tmp_path / "FERMA")
+    a = _Alpaca([], ultimo=650.0)
+    sv.giro_strategia(a, _dati, _Http(), datetime(2026, 12, 14, 20, 42, tzinfo=timezone.utc), set())
+    assert a.ordini[0][1] == 150 and 150 * 650.0 <= 100000
+
+
+def test_ordini_aperti_fermano(monkeypatch, tmp_path):
+    monkeypatch.setattr(sv, "INTERRUTTORE", tmp_path / "FERMA")
+    with pytest.raises(sv.Fermo):
+        sv.giro_strategia(_Alpaca([], aperti=[{"id": "x"}]), _dati, _Http(), datetime(2026, 12, 14, 20, 42, tzinfo=timezone.utc), set())
+
+
+def test_segnale_spento_vende_tutto(monkeypatch, tmp_path):
+    monkeypatch.setattr(sv, "INTERRUTTORE", tmp_path / "FERMA")
+
+    class _HttpAlto:
+        def get(self, url, **k):
+            class R:
+                status_code = 200
+                text = "DATE,OPEN,HIGH,LOW,CLOSE\n12/11/2026,0,0,0,0.0\n"   # VIX quasi zero: premio negativo
+            return R()
+    a = _Alpaca([{"symbol": "SPY", "qty": "150"}])
+    st = sv.giro_strategia(a, _dati, _HttpAlto(), datetime(2026, 12, 14, 20, 42, tzinfo=timezone.utc), set())
+    assert not st["acceso"] and a.ordini == [("SPY", 150, "sell", "vix-premio-2026-12-14")]

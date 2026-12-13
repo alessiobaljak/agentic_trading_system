@@ -106,6 +106,13 @@ class AlpacaDemo:
             raise RuntimeError(f"Alpaca ordine: risposta {r.status_code}")
         return r.json()
 
+    def ultimo_prezzo(self, simbolo: str) -> float:
+        r = self._http.get(f"https://data.alpaca.markets/v2/stocks/{simbolo}/trades/latest", params={"feed": "iex"},
+                           timeout=ATTESA_S, allow_redirects=False)
+        if r.status_code != 200:
+            raise RuntimeError(f"Alpaca ultimo prezzo: risposta {r.status_code}")
+        return float(r.json()["trade"]["p"])
+
     def barre_giornaliere(self, simbolo: str, inizio: str, fine: str) -> dict:
         """Barre giornaliere aggiustate (dividendi e frazionamenti) dai dati di Alpaca, con le stesse chiavi del conto demo."""
         r = self._http.get("https://data.alpaca.markets/v2/stocks/bars",

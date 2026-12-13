@@ -47,6 +47,11 @@ cd /root/agentic_trading_system && git pull
 sudo bash stock/servizio/installa.sh                                   # copia anche strategia_vix.py
 echo 'STRATEGIA_VIX=accesa' | sudo tee -a /etc/trading-stock/servizio.conf
 ```
-Il servizio la legge al giro dopo (ogni 5 minuti). Per fermarla subito, senza toccare altro: `sudo touch /etc/trading-stock/FERMA`
-(nessun ordine nuovo; si riparte con `sudo rm /etc/trading-stock/FERMA`). Per spegnerla del tutto: togli la riga `STRATEGIA_VIX=accesa`.
+Il servizio la legge al giro dopo (ogni 5 minuti). Per fermarla subito, senza toccare altro: `sudo touch /var/lib/trading-stock/FERMA`
+(nessun ordine nuovo; si riparte con `sudo rm /var/lib/trading-stock/FERMA`). Per spegnerla del tutto: togli la riga `STRATEGIA_VIX=accesa`.
 Il conto demo deve avere solo la posizione su SPY di questa regola: con altre posizioni la regola si ferma e scrive un allarme.
+Prima di accendere, un giro di prova con l'interruttore: `sudo touch /var/lib/trading-stock/FERMA`, poi
+`sudo systemctl start trading-stock.service` nella finestra delle 15:40-15:48 di New York: in dashboard deve comparire l'allarme «regola VIX
+ferma: interruttore FERMA presente». La regola compra solo quando il segnale si accende e vende tutto quando si spegne (come la prova 34):
+niente ribilanciamenti ogni giorno. Un ordine già accettato si cancella dalla pagina del conto demo di Alpaca. Spegnendo la regola le quote
+di SPY restano: si vendono dalla pagina di Alpaca o lasciando che la regola le venda quando il segnale si spegne.
