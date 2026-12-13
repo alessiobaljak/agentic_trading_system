@@ -1551,3 +1551,8 @@ il funding segue di più il prezzo e non lascia guadagno. Il progetto 2 è chius
 * **13 dicembre, giro delle 12:17**: raccolta 24 fonti su 25 (44 articoli); controlli in avanti: nessuna chiusura annunciata, nessuna moneta nuova su Coinbase; test su GitHub verdi; battito della macchina 11:21; monitor e stato lanciati.
 * **13 dicembre, giro delle 16:17**: raccolta 24 fonti su 25 (50 articoli); controlli in avanti: nessuna chiusura annunciata, nessuna moneta nuova su Coinbase; test su GitHub verdi; battito della macchina 15:24; monitor e stato lanciati.
 * **13 dicembre, giro delle 20:17**: raccolta 25 fonti su 25; controlli in avanti: nessuna chiusura annunciata, nessuna moneta nuova su Coinbase; test su GitHub verdi; battito della macchina 19:26; monitor e stato lanciati; scout della sera partito.
+* **13 dicembre, sera: prove 220-222 (scout delle 20:17)**: 221, il rimbalzo di gennaio dopo le vendite per le tasse: no (2 anni su 4);
+  222, l'illusione del prezzo basso: no (−36% / −36% / −23% contro F5 +242% sul 2022-2024); 220, la calamita delle liquidazioni di
+  Hyperliquid: regole scritte, si misura dal 1° marzo 2027 sui dati raccolti dal 30 novembre. Lo scout scrive che le idee con un perché forte
+  sui dati che abbiamo sono quasi finite: la leva vera resta F5 e le misure in avanti che aspettano dati (backlog P42). Capito oggi, in tutto:
+  quindici prove (208-222), nessuna aggiunge a F5.
