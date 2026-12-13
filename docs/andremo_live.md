@@ -1548,3 +1548,4 @@ il funding segue di più il prezzo e non lascia guadagno. Il progetto 2 è chius
   caso. Capito oggi: dieci prove in un giorno (210-219), nessuna aggiunge qualcosa a F5; neanche i dati nuovi (annunci, contratti aperti,
   mercati tradizionali) scelgono le monete o i momenti meglio del caso. Strumenti nuovi: le skill del day trading sulle azioni americane
   (`.claude/skills/trader-*`, richiesta del proprietario), il caricatore delle serie della Fed (`research/programma7/dati_fred.py`).
+* **13 dicembre, giro delle 12:17**: raccolta 24 fonti su 25 (44 articoli); controlli in avanti: nessuna chiusura annunciata, nessuna moneta nuova su Coinbase; test su GitHub verdi; battito della macchina 11:21; monitor e stato lanciati.
