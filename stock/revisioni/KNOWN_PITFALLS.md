@@ -13,3 +13,7 @@
    file e chiedere la verifica a una sessione fuori dall'area.
 9. **Costi diversi da `stock/README.md`** (prova 34: 0,01% invece di 0,02% per lato, prestito 0,3% invece di 3%): segnalare e rifare con i
    valori del README.
+10. **Interruttore in cartella illeggibile** (servizio v2): file di controllo sotto `/etc/trading-stock` (700 root) con `DynamicUser`:
+    `Path.exists()` solleva o risponde «no». Cercare: percorsi in `/etc/trading-stock` letti dal codice; test che spostano il percorso.
+11. **Quote col prezzo di ieri e ribilancio ogni giorno** (servizio v2): ordine all'asta di oggi, posizione oltre il conto nei rialzi;
+    la prova non ribilancia. Cercare: `valore / prezzo` con la chiusura di ieri, ordini per ogni differenza diversa da zero.
