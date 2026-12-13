@@ -1,0 +1,192 @@
+{
+ "4|variante1": {
+  "giorni": 2254,
+  "sharpe": 0.4338766967136072,
+  "annuo_composto": 0.05163128830659702,
+  "discesa_max": -0.2842611235317004,
+  "t_robusto": 1.2740777100246312,
+  "probabilita": 0.9015500983209165,
+  "giorni_efficaci": 2173,
+  "asimmetria": 1.023293326535543,
+  "curtosi": 13.472966329424581,
+  "anni_non_positivi": [
+   2016,
+   2017,
+   2021
+  ],
+  "beta": 0.1809826266596263,
+  "costo_bp_giorno": 0.9298383500212879,
+  "p_batte_spy": 0.04148738403484945,
+  "motivi": [
+   "anni non positivi 2016,2017,2021",
+   "t robusto 1.27 sotto 3",
+   "Sharpe non sopra lo SPY",
+   "probabilita' di battere lo SPY 0.04 sotto 0,80"
+  ],
+  "passa": false,
+  "scambi": 77119
+ },
+ "4|variante2": {
+  "giorni": 2254,
+  "sharpe": 0.4398574166147587,
+  "annuo_composto": 0.04964078913571823,
+  "discesa_max": -0.3029509062685005,
+  "t_robusto": 1.2796967780827337,
+  "probabilita": 0.9018322715298835,
+  "giorni_efficaci": 2133,
+  "asimmetria": 0.7715131562599332,
+  "curtosi": 10.731503680544757,
+  "anni_non_positivi": [
+   2016,
+   2017,
+   2021
+  ],
+  "beta": 0.17077791409640192,
+  "costo_bp_giorno": 0.9033783949166165,
+  "p_batte_spy": 0.035526426174678966,
+  "motivi": [
+   "anni non positivi 2016,2017,2021",
+   "t robusto 1.28 sotto 3",
+   "Sharpe non sopra lo SPY",
+   "probabilita' di battere lo SPY 0.04 sotto 0,80"
+  ],
+  "passa": false,
+  "scambi": 78093
+ },
+ "4|variante3": {
+  "giorni": 2254,
+  "sharpe": 0.6855306280847722,
+  "annuo_composto": 0.07045164503304657,
+  "discesa_max": -0.26618231882091314,
+  "t_robusto": 1.825018704282876,
+  "probabilita": 0.9706540007055049,
+  "giorni_efficaci": 1786,
+  "asimmetria": 1.8887866525258903,
+  "curtosi": 28.833099123484516,
+  "anni_non_positivi": [
+   2016,
+   2017,
+   2019
+  ],
+  "beta": 0.14725439120171896,
+  "costo_bp_giorno": 0.4160753929050142,
+  "p_batte_spy": 0.052991614187282335,
+  "motivi": [
+   "anni non positivi 2016,2017,2019",
+   "t robusto 1.83 sotto 3",
+   "Sharpe non sopra lo SPY",
+   "probabilita' di battere lo SPY 0.05 sotto 0,80"
+  ],
+  "passa": false,
+  "scambi": 32092
+ },
+ "6|1 W=21": {
+  "giorni": 2204,
+  "sharpe": -1.2761860959076134,
+  "annuo_composto": -0.08543834921074511,
+  "discesa_max": -0.5603120923851356,
+  "t_robusto": -3.890515802171536,
+  "probabilita": 3.7275603182455424e-05,
+  "giorni_efficaci": 2342,
+  "asimmetria": -0.896000471355834,
+  "curtosi": 23.413521767218057,
+  "anni_non_positivi": [
+   2016,
+   2017,
+   2018,
+   2019,
+   2022,
+   2023,
+   2024
+  ],
+  "beta": -0.03774051025500581,
+  "beta_notte": -0.075155217853495,
+  "p_batte_spy": 1.5114487156175295e-11,
+  "costo_bp_giorno": 5.194360457559254,
+  "motivi": [
+   "netto non positivo",
+   "anni non positivi 2016,2017,2018,2019,2022,2023,2024",
+   "t robusto -3.89 sotto 3",
+   "probabilita' 0.00 sotto 0,80",
+   "Sharpe non più alto dello SPY"
+  ],
+  "passa": false,
+  "info": {
+   "saltati": 59,
+   "uscite_senza_apertura": 12,
+   "giorni": 2204
+  }
+ },
+ "6|2 W=63": {
+  "giorni": 2204,
+  "sharpe": -0.9215246405974106,
+  "annuo_composto": -0.060749495930602415,
+  "discesa_max": -0.4583567243994,
+  "t_robusto": -2.8009036523633397,
+  "probabilita": 0.0022451033082684477,
+  "giorni_efficaci": 2328,
+  "asimmetria": -0.7307734179071255,
+  "curtosi": 17.1854668222229,
+  "anni_non_positivi": [
+   2016,
+   2017,
+   2018,
+   2019,
+   2022,
+   2023,
+   2024
+  ],
+  "beta": -0.026240690458298636,
+  "beta_notte": -0.04232817056568297,
+  "p_batte_spy": 1.8153516193590392e-08,
+  "costo_bp_giorno": 5.20807500730736,
+  "motivi": [
+   "netto non positivo",
+   "anni non positivi 2016,2017,2018,2019,2022,2023,2024",
+   "t robusto -2.80 sotto 3",
+   "probabilita' 0.00 sotto 0,80",
+   "Sharpe non più alto dello SPY"
+  ],
+  "passa": false,
+  "info": {
+   "saltati": 59,
+   "uscite_senza_apertura": 24,
+   "giorni": 2204
+  }
+ },
+ "6|3 W=252": {
+  "giorni": 2036,
+  "sharpe": -0.3279669396248923,
+  "annuo_composto": -0.02457127949595017,
+  "discesa_max": -0.2732929945612027,
+  "t_robusto": -0.9815119158887683,
+  "probabilita": 0.1619217317656807,
+  "giorni_efficaci": 2257,
+  "asimmetria": -0.5660199447089223,
+  "curtosi": 10.2481504919882,
+  "anni_non_positivi": [
+   2017,
+   2018,
+   2019,
+   2022,
+   2023
+  ],
+  "beta": -0.0024119945642294043,
+  "beta_notte": 0.004236918717152709,
+  "p_batte_spy": 0.0001888370726800518,
+  "costo_bp_giorno": 5.219934232769992,
+  "motivi": [
+   "netto non positivo",
+   "anni non positivi 2017,2018,2019,2022,2023",
+   "t robusto -0.98 sotto 3",
+   "probabilita' 0.16 sotto 0,80",
+   "Sharpe non più alto dello SPY"
+  ],
+  "passa": false,
+  "info": {
+   "saltati": 227,
+   "uscite_senza_apertura": 27,
+   "giorni": 2036
+  }
+ }
+}

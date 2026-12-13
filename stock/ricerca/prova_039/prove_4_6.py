@@ -51,7 +51,7 @@ def prova4(modo):
     spy, op, cl, vo, dv, membri = p4.carica()
     sp = spy["Close"].pct_change()
     R = cs.rango_mensile(cl.index, cl.columns)
-    p4.CM = cs.costo_da_rango(R, "apertura") if modo == "misurato" else None
+    p4.CM = cs.costo_da_rango(R, "chiusura" if modo == "sens_apertura" else "apertura") if modo != "stima" else None
     out = {}
     for v in (1, 2, 3):
         try:
@@ -80,16 +80,16 @@ def prova6(modo):
     spy_cc = (spy["Close"] / spy["Close"].shift(1) - 1).dropna()
     spy_notte = (spy["Open"] / spy["Close"].shift(1) - 1).dropna()
     notte, elig, scambi = p6.prepara(P, u)
-    if modo == "misurato":
+    if modo != "stima":
         R = cs.rango_mensile(cal, notte.columns)
-        p6.CC, p6.CO = cs.costo_da_rango(R, "chiusura"), cs.costo_da_rango(R, "apertura")
+        p6.CC, p6.CO = cs.costo_da_rango(R, "chiusura"), cs.costo_da_rango(R, "chiusura" if modo == "sens_apertura" else "apertura")
     else:
         p6.CC = p6.CO = None
     out = {}
     for nome, W in p6.VARIANTI.items():
         try:
             s, info = p6.serie_variante_c(W, notte, elig, scambi, cal)
-            k = "mis" if modo == "misurato" else "meta"
+            k = "meta" if modo == "stima" else "mis"
             x = s[k]
             e = es.esame(x, spy_cc.reindex(x.index))
             e["beta_spy_giorno"] = p6.regressione(x, spy_cc); e["beta_spy_notte"] = p6.regressione(x, spy_notte)
