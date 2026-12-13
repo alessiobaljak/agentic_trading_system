@@ -286,6 +286,18 @@ meglio cambiare tutte le strategie attuali a 300%? Come se fino a ieri era 200 e
   resta su F5 al 300%: il codice lo fa già, perché legge i pesi del paper di F5. Ha chiesto poi cosa succederebbe aprendolo subito con 250
   dollari: oggi non partirebbe (minimo di 500 USDT nel codice, ancora da confermare da lui) e mancano i passi dell'accensione.
 
+## 13 dicembre 2026: le decisioni per il conto vero (1, 4, 6, 7, 8)
+Le parole del proprietario sulle dieci decisioni: «punto 8 [...] non è accettabile che la settimana si salti, dobbiamo nel caso fare in
+modo che il bot non sia mai bloccato»; «7 quantità ferme per una settimana, perché dovrebbe essere un problema in live e non sul paper?»;
+«6 [...] il valore deve essere sempre il disponibile su binance non un valore che dici tu al bot [...] l'unico valore è che si parte con
+1000»; «4 [...] se verso più soldi il lunedì dopo questi verranno usati come nuovo base corretto?»; «1 non capisco la copia del codice e
+non la voglio [...] non sei tu che gestisci gli sviluppi e rilasci?». Cosa cambia (`docs/da_fare_proprietario.md`):
+* 8: la decisione del lunedì si esegue appena un blocco finisce, mai saltata.
+* 7: le quantità ferme restano (come paper e prove).
+* 6: il valore è sempre il saldo di Binance; un prelievo abbassa il riferimento dello stop della stessa cifra, senza chiudere niente.
+* 4: confermato, il versamento entra al lunedì dopo come capitale nuovo.
+* 1: niente copia separata; i lavori di GitHub avranno una chiave di Firebase di sola lettura.
+
 ## 12 dicembre 2026, sera: strategie per quando il mercato sale; il periodo chiuso aperto per la 205
 Le parole del proprietario: «ho capito che la migliore è F5 ma voglio trovare altre perché quando il mercato sale questa strategia non
 performa come quando scende» (misura: F5 +2,75% a settimana quando Bitcoin scende oltre il 5%, +0,51% quando sale oltre il 5%). Poi, sulla
