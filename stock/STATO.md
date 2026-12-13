@@ -68,3 +68,7 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
   giornalieri oltre il conto), corretto, ricontrollo **APPROVE** (`revisioni/2026-12-13-servizio-v2.md`). Restano nel backlog: motivo
   degli ordini respinti ed esito dopo l'asta (Medio 5); ultimo prezzo mancante = si usa la chiusura di ieri con il 2% di margine (Basso 12).
 * Da fare dal proprietario: installare e accendere (`servizio/INSTALLARE.md`, «Versione 2»), con il conto demo vuoto.
+* **13 dicembre**: il proprietario ha installato e acceso la regola («fatto, regola VIX accesa sulla macchina»). Primo giro utile: lunedì
+  14 dicembre fra le 15:40 e le 15:48 di New York. In dashboard (Azioni → Conto demo) c'è ora la sezione «Regola sul VIX».
+* Modifica di solo resoconto in `giro_vix` (la decisione del giorno non viene più coperta dalle note dei giri dopo): da rivedere con il
+  prossimo gruppo di modifiche al percorso degli ordini e da installare con il prossimo `installa.sh`; non cambia gli ordini.

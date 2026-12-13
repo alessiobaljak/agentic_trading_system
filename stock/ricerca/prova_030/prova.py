@@ -38,11 +38,15 @@ def carica(prefisso: str, univ: pd.DataFrame, prezzi: pd.DataFrame, giorni_elenc
     vuoti = []
     for g in giorni_elenco:
         f = DATI / f"{prefisso}_cella_{g}.csv.gz"
-        d = pd.read_csv(f, dtype={"simbolo": str}, keep_default_na=False, na_values={"mezzo_scarto": [""], "mid": [""]})
+        d = pd.read_csv(f, dtype={"simbolo": str, "codici": str}, keep_default_na=False)
+        for c in ("mezzo_scarto", "dim_denaro", "dim_lettera", "mid", "ultimo_mid"):
+            if c in d:
+                d[c] = pd.to_numeric(d[c], errors="coerce")
         if d.empty or "giorno" not in d:
             vuoti.append(g)
             continue
         ch = pd.read_csv(DATI / f"{prefisso}_chiusura_{g}.csv.gz", dtype={"simbolo": str}, keep_default_na=False)
+        ch["chiusura"] = pd.to_numeric(ch["chiusura"], errors="coerce")
         d = d.merge(ch, on="simbolo", how="left")
         pezzi.append(d)
     d = pd.concat(pezzi, ignore_index=True)
@@ -165,12 +169,14 @@ def main(modo: str) -> None:
         gg, _ = giorni()
         univ = universo_mensile(500)
         prezzi = pd.read_csv(DATI / "p30_prezzi_raw.csv", parse_dates=["mese"], dtype={"simbolo": str}, keep_default_na=False)
+        prezzi["prezzo_raw_mese_prima"] = pd.to_numeric(prezzi["prezzo_raw_mese_prima"], errors="coerce")
         d = carica("p30", univ, prezzi, gg)
         suff, anni = "", ANNI_SV
     else:
         from stock.ricerca.prova_030.scarica import calendario_chiuso, universo_chiuso
         gg = calendario_chiuso()
         prezzi = pd.read_csv(DATI / "p30_chiuso_prezzi_raw.csv", parse_dates=["mese"], dtype={"simbolo": str}, keep_default_na=False)
+        prezzi["prezzo_raw_mese_prima"] = pd.to_numeric(prezzi["prezzo_raw_mese_prima"], errors="coerce")
         d = carica("p30_chiuso", universo_chiuso(), prezzi, gg)
         suff, anni = "_chiuso", sorted(d["anno"].unique())
     d = aggiungi_costi(d)

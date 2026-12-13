@@ -246,7 +246,11 @@ def giro_vix(alpaca: "AlpacaDemo", adesso: datetime, stato_dir: Path, segreti: l
             f.write_text(json.dumps(sorted(fatti)[-30:]), encoding="utf-8")
         except OSError:
             pass
-        return {"strategie/vix_premio": stato, "allarmi/vix": None}
+        # la decisione del giorno resta visibile; i giri fuori dalla finestra scrivono solo una nota a parte (solo resoconto, nessun
+        # effetto sugli ordini: da rivedere con il prossimo gruppo di modifiche al percorso degli ordini)
+        if "giorno_segnale" in stato:
+            return {"strategie/vix_premio": stato, "strategie/vix_premio_nota": None, "allarmi/vix": None}
+        return {"strategie/vix_premio_nota": stato, "allarmi/vix": None}
     except sv.Fermo as e:
         return {"allarmi/vix": {"ora": ora, "testo": f"regola VIX ferma: {e}"[:300]}}
     except Exception as e:

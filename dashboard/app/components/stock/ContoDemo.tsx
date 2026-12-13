@@ -22,6 +22,14 @@ interface Demo {
 interface Azioni {
   battito?: number; soglia_battito_s?: number; demo?: Demo; demo_giorni?: Giorni;
   allarmi?: Record<string, { ora?: number; testo?: string } | null>;
+  strategie?: { vix_premio?: StatoVix };
+}
+
+/** Lo stato della regola sul VIX scritto dal servizio (stock/servizio/strategia_vix.py), un giro al giorno verso le 15:40 di New York. */
+interface StatoVix {
+  giorno?: string; ora?: number; nota?: string; giorno_segnale?: string; vix?: number; premio?: number; acceso?: boolean;
+  fonte_vix?: string; valore_conto?: number; prezzo_riferimento?: number; quote_attuali?: number;
+  ordine?: { lato?: string; quantita?: number; stato?: string } | null;
 }
 
 const FUSO = 'America/New_York';
@@ -94,6 +102,23 @@ export default function ContoDemo() {
             <span>Fonte: {demo.fonte ?? 'Alpaca, conto demo'}</span>
           </>
         )} />
+
+      <section aria-label="regola sul VIX">
+        <h3 style={{ margin: '0 0 8px' }}>Regola sul VIX (prova 34)</h3>
+        {(() => {
+          const v = dati?.strategie?.vix_premio;
+          if (!v) return <p style={{ margin: 0 }}>Nessun giro ancora: la regola decide ogni giorno di borsa verso le 15:40 di New York (21:40 in Italia).</p>;
+          return (
+            <p style={{ margin: 0, lineHeight: 1.6 }}>
+              {v.giorno_segnale
+                ? <>Segnale con le chiusure del {v.giorno_segnale}: <b>{v.acceso ? 'acceso (comprati SPY)' : 'spento (fuori)'}</b> · VIX {v.vix?.toFixed(2)} · premio {v.premio?.toFixed(1)} · quote di SPY {v.quote_attuali ?? 0}</>
+                : <>Ultimo giro {v.giorno}: {v.nota ?? '—'}</>}
+              {v.ordine ? <><br />Ordine all&apos;asta di chiusura: {v.ordine.lato === 'buy' ? 'acquisto' : 'vendita'} di {v.ordine.quantita} quote ({v.ordine.stato})</> : null}
+              <br /><small>Fonte: servizio sulla macchina{v.fonte_vix ? `, VIX da ${v.fonte_vix}` : ''}, {v.ora ? oraItaliana(v.ora) : '—'}</small>
+            </p>
+          );
+        })()}
+      </section>
 
       <section aria-label="posizioni">
         <h3 style={{ margin: '0 0 8px' }}>Posizioni ({posizioni.length})</h3>

@@ -84,15 +84,14 @@ def insiemi():
     out = []
     for g in cal:
         m = g.to_period("M").to_timestamp()
-        if m not in top:
-            continue
-        T = top[m]
+        T = top.get(m, [])          # gennaio 2016: nessun universo (serve il mese prima), ma servono le barre da 5 minuti per la storia di febbraio
         H = set()
         for mm in mesi:
             if mm > m and mm - pd.Timedelta(days=GIORNI_STORIA) <= g:
                 H |= set(top[mm])
         H -= set(T)
-        out.append((g, T, sorted(H)))
+        if T or H:
+            out.append((g, T, sorted(H)))
     return out
 
 

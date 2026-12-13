@@ -29,6 +29,7 @@ URL_B = "https://data.alpaca.markets/v2/stocks/bars"
 # codici di condizione scartati (VERIFICA.md punto 1): apertura, chiusura, chiuse, non vincolante, notizie, squilibrio, sospensione
 ESCLUSI = set("OCLNDJKPISVXZT")
 MAX_SCARTO_REL = 0.05
+FINE_MENSILI = "2026-11-30"            # il piano rifiuta i dati SIP recenti (ultimi 15 minuti): l'ultimo mese intero basta per l'universo
 LIMITE_MIN = 190                       # il piano concede 200 richieste al minuto
 _lock, _ultime = threading.Lock(), collections.deque()
 
@@ -242,7 +243,7 @@ def universo_chiuso(n: int = 500, prezzo_minimo: float = 5.0) -> pd.DataFrame:
         return pd.read_csv(f, parse_dates=["mese"], dtype={"simbolo": str}, keep_default_na=False)
     import re
     simboli = [s for s in elenco_titoli()["simbolo"] if re.fullmatch(r"[A-Z]{1,5}(\.[A-Z])?", s)]
-    d = barre_mensili(simboli, "2024-12-01", dt.date.today().isoformat(), "all")
+    d = barre_mensili(simboli, "2024-12-01", FINE_MENSILI, "all")
     nomi = elenco_titoli().set_index("simbolo")["nome"].astype(str)
     fondi = nomi[nomi.str.contains(r"\bETF\b|\bETN\b|\bFund\b|iShares|SPDR|ProShares|Direxion|Invesco|Vanguard|\b[23]X\b|"
                                    r"Leveraged|Ultra|\bIndex\b|Select Sector|VelocityShares|\bTrust Series\b", case=False,
@@ -288,7 +289,7 @@ def main(modo: str) -> None:
     else:
         gg = calendario_chiuso()
         univ = universo_chiuso()
-        prezzi_mese_prima(sorted(univ["simbolo"].unique()), "2024-12-01", dt.date.today().isoformat(), "p30_chiuso_prezzi_raw.csv")
+        prezzi_mese_prima(sorted(univ["simbolo"].unique()), "2024-12-01", FINE_MENSILI, "p30_chiuso_prezzi_raw.csv")
         prefisso = "p30_chiuso"
     for i, g in enumerate(gg, 1):
         scarica_giorno(univ, g, prefisso)
