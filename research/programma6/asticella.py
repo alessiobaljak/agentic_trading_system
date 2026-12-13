@@ -368,6 +368,14 @@ def serie_programma7() -> dict:
         f = p7 / "risultati_centottantottesima" / f"settimane_{v}.csv.gz"  # sviluppo fino al 2024; i riferimenti non contano)
         if f.exists():
             out[f"188 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 213: F5 con la misura imparata dai dati (13 dicembre; periodo
+        f = p7 / "risultati_duecentotredicesima" / f"settimane_{v}.csv.gz"  # di sviluppo fino al 2024; il riferimento non conta)
+        if f.exists():
+            out[f"213 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 212: F5 con più peso dove il segnale è più forte (13 dicembre;
+        f = p7 / "risultati_duecentododicesima" / f"settimane_{v}.csv.gz"  # periodo di sviluppo fino al 2024; il riferimento non conta)
+        if f.exists():
+            out[f"212 {v}"] = pd.read_csv(f, index_col=0)["netto"]
     for v in ("A", "B"):                                               # 211: il carry a pronti su BTC ed ETH, da solo (12 dicembre;
         f = p7 / "risultati_duecentoundicesima" / f"settimane_{v}.csv.gz"  # famiglia nuova; periodo di sviluppo fino al 2024)
         if f.exists():
