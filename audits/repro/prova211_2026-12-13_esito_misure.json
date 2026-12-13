@@ -1,0 +1,45 @@
+{
+ "settimane": 208,
+ "settimane_negative": 19,
+ "discesa_max": -0.004929478051354685,
+ "durata_discesa_settimane": 18,
+ "sortino_52": 51.01002703075512,
+ "esposizione": "100% delle settimane (sempre dentro)",
+ "quota_5_settimane_migliori": 0.23057671238322192,
+ "quota_3_mesi_migliori": 0.34752820857626254,
+ "3_mesi_migliori": {
+  "2021-02": 0.0573087350368503,
+  "2021-01": 0.0432854575955674,
+  "2021-03": 0.034048169950608304
+ },
+ "quota_2021": 0.6014900143581947,
+ "annuo_senza_2021": 0.05274679381013092,
+ "clima_definizione": "Bitcoin, chiusura della domenica prima su quella di 13 settimane prima: oltre +20% rialzo, sotto -20% ribasso",
+ "per_clima": {
+  "rialzo": {
+   "settimane": 83,
+   "media_annua": 0.19136913037195957
+  },
+  "laterale": {
+   "settimane": 82,
+   "media_annua": 0.039419890740767204
+  },
+  "ribasso": {
+   "settimane": 43,
+   "media_annua": 0.02395854956312566
+  }
+ },
+ "funding_per_nozionale_l_anno": 0.14655518129387113,
+ "tasso_base_per_nozionale_l_anno": 0.1092,
+ "quota_del_tasso_base_nel_funding": 0.7451118345726253,
+ "per_anno_funding_su_nozionale": {
+  "2021": 0.35102860069399733,
+  "2022": 0.02631747152007566,
+  "2023": 0.08212018135438742,
+  "2024": 0.12675447160702408
+ },
+ "settimane_con_funding_sotto_base": 136,
+ "settimane_con_funding_negativo": 18,
+ "spese_medie_settimana_su_capitale": 1.3461538461538463e-05,
+ "netto_medio_settimana": 0.0018626374346181547
+}

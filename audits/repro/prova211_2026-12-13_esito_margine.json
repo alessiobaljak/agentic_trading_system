@@ -1,0 +1,57 @@
+{
+ "soglie_liquidazione_rialzo": {
+  "margine_0.5": 0.49253731343283585,
+  "margine_0.4": 0.3930348258706468,
+  "margine_0.3": 0.2935323383084577,
+  "margine_0.2": 0.1940298507462687
+ },
+ "mmr_ipotizzato": 0.005,
+ "rialzo_peggiore_settimana": {
+  "btc": 0.3618232281152718,
+  "eth": 0.3893790958781278,
+  "insieme_stesso_giorno": 0.31742351076459463,
+  "insieme_massimi": 0.3282148145520716
+ },
+ "settimane_peggiori": {
+  "2021-01-04": {
+   "btc": 0.2744,
+   "eth": 0.382,
+   "insieme_stesso_giorno": 0.3174,
+   "insieme_massimi": 0.3282
+  },
+  "2021-07-26": {
+   "btc": 0.3618,
+   "eth": 0.2335,
+   "insieme_stesso_giorno": 0.237,
+   "insieme_massimi": 0.2976
+  },
+  "2021-02-01": {
+   "btc": 0.2375,
+   "eth": 0.3458,
+   "insieme_stesso_giorno": 0.2844,
+   "insieme_massimi": 0.2917
+  },
+  "2021-05-24": {
+   "btc": 0.1802,
+   "eth": 0.3894,
+   "insieme_stesso_giorno": 0.2848,
+   "insieme_massimi": 0.2848
+  },
+  "2023-01-09": {
+   "btc": 0.2581,
+   "eth": 0.2755,
+   "insieme_stesso_giorno": 0.2668,
+   "insieme_massimi": 0.2668
+  }
+ },
+ "settimane_oltre": {
+  "10%": 62,
+  "20%": 11,
+  "30%": 1,
+  "40%": 0
+ },
+ "senza_ritocchi_prima_liquidazione": "2021-02-06",
+ "giorni_perdita_futures_oltre_5%_del_capitale": 42,
+ "giorni_perdita_futures_oltre_5%_del_conto_futures": 288,
+ "giorni": 1458
+}

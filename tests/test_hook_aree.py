@@ -147,3 +147,21 @@ def test_le_azioni_lavorano_sui_file_di_oggi(x):
 def test_le_azioni_non_aprono_le_pagine_della_storia_su_github():
     assert "ripartita da zero" in _m("WebFetch", {"url": "https://github.com/alessiobaljak/agentic_trading_system/commits/x"}, "stock")
     assert _m("WebFetch", {"url": "https://www.sec.gov/edgar"}, "stock") == ""
+
+
+@pytest.mark.parametrize("x,bloccato", [
+    ("git restore audits/AUDIT_LOG.md audits/INDEX.md audits/KNOWN_PITFALLS.md", False),
+    ("git restore -- audits/INDEX.md", False),
+    ("git restore --staged --worktree audits/INDEX.md", False),
+    ("git restore -SW audits/INDEX.md", False),
+    ("git restore --source=HEAD~1 audits/INDEX.md", True),
+    ("git restore --source HEAD~1 audits/INDEX.md", True),
+    ("git restore -s HEAD~1 audits/INDEX.md", True),
+    ("git restore -Ws HEAD~1 audits/INDEX.md", True),
+    ("git checkout -- audits/INDEX.md", True),
+    ("git add audits/INDEX.md", True),
+])
+def test_si_scartano_le_modifiche_locali_di_unaltra_area(x, bloccato):
+    """Richiesta del proprietario del 13 dicembre 2026: `git restore` senza sorgente riporta un file di un'altra area alla versione
+    salvata (scarta solo le modifiche locali, nessun contenuto nuovo); con una sorgente scelta resta bloccato."""
+    assert bool(_m("Bash", x, "stock")) is bloccato, x

@@ -1,0 +1,70 @@
+{
+ "giorni": {
+  "da": 18631,
+  "a": 20087
+ },
+ "BTCUSDT": {
+  "giorni_mancanti_archivio": [],
+  "candele_non_finite": 0,
+  "volume_zero": 0,
+  "salti_apertura_oltre_2%": 0,
+  "salto_max": 0.0005666942339253023,
+  "alto_sotto_basso": 0,
+  "funding_nan": 0,
+  "funding_stimato": 0,
+  "funding_pannello_vs_regolamenti_max": 0.0,
+  "ore_dei_regolamenti": {
+   "8.0": 1456,
+   "16.0": 1456,
+   "0.0": 1456
+  },
+  "giorni_con_regolamenti_diversi_da_3": {},
+  "funding_8h_min": -0.00119172,
+  "funding_8h_max": 0.00248993
+ },
+ "ETHUSDT": {
+  "giorni_mancanti_archivio": [],
+  "candele_non_finite": 0,
+  "volume_zero": 0,
+  "salti_apertura_oltre_2%": 0,
+  "salto_max": 0.0005309431890787586,
+  "alto_sotto_basso": 0,
+  "funding_nan": 0,
+  "funding_stimato": 0,
+  "funding_pannello_vs_regolamenti_max": 0.0,
+  "ore_dei_regolamenti": {
+   "8.0": 1456,
+   "16.0": 1456,
+   "0.0": 1456
+  },
+  "giorni_con_regolamenti_diversi_da_3": {},
+  "funding_8h_min": -0.00356332,
+  "funding_8h_max": 0.00375
+ },
+ "pronti_BTCUSDT": {
+  "righe": 1458,
+  "duplicati": 0,
+  "giorni_mancanti": [],
+  "n_mancanti": 0,
+  "ordine": true,
+  "apertura_vs_chiusura_prima_oltre_0,5%": 0,
+  "continuita_max": 0.0018973905993231455,
+  "lunedi_tutti_presenti": true,
+  "pronti_su_perpetuo_mediana_abs": 0.00046192127058919397,
+  "pronti_su_perpetuo_max_abs": 0.0019143060661610534,
+  "pronti_su_perpetuo_oltre_0,5%": 0
+ },
+ "pronti_ETHUSDT": {
+  "righe": 1458,
+  "duplicati": 0,
+  "giorni_mancanti": [],
+  "n_mancanti": 0,
+  "ordine": true,
+  "apertura_vs_chiusura_prima_oltre_0,5%": 0,
+  "continuita_max": 0.0034159776732117786,
+  "lunedi_tutti_presenti": true,
+  "pronti_su_perpetuo_mediana_abs": 0.00046569284374164965,
+  "pronti_su_perpetuo_max_abs": 0.005154195029099973,
+  "pronti_su_perpetuo_oltre_0,5%": 1
+ }
+}

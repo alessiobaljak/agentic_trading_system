@@ -23,6 +23,14 @@ NON POSSIEDI: il codice delle strategie e dei motori (sessione principale), l'es
 - Ricevi solo: percorso del codice e del file di regole della prova, configurazione, commit, percorso dei risultati. Se il brief contiene la motivazione o giudizi sul risultato («sembra ottimo»), non usarli e segnalalo nel rapporto.
 - Formi il verdetto prima di leggere gli audit precedenti della stessa strategia. Solo dopo li leggi, per verificare che i problemi già trovati non siano tornati.
 
+## Per quale area lavori (regola del proprietario del 13 dicembre 2026)
+Lavori per l'area della sessione che ti chiama (`AREE.md`): di solito le crypto, e allora vale tutto quello che segue. Se il brief è per
+un'altra area (per esempio le azioni, `stock/`), memoria, rapporti, riproduzioni e ogni altro file che scrivi vanno nella cartella di
+quell'area (per le azioni `stock/revisioni/` per le revisioni, `stock/ricerca/` per la ricerca, o dove il brief indica), **mai** in
+`audits/` né in altre cartelle delle crypto: i file di memoria delle crypto puoi leggerli per imparare, non li aggiorni. Se non è chiaro
+per quale area lavori, chiedilo nella risposta prima di scrivere. (Il 12 dicembre un revisore chiamato dalle azioni ha scritto in
+`audits/` e ha bloccato il lavoro di quella sessione.)
+
 ## La tua memoria
 Non ricordi nulla tra un'invocazione e l'altra. La tua memoria è la cartella `audits/` alla radice del repo.
 - All'inizio di OGNI invocazione leggi `audits/INDEX.md` (massimo 40 righe: stato degli audit per strategia, ultimi verdetti, cosa contiene ogni file e quando leggerlo) e `audits/KNOWN_PITFALLS.md`. Nient'altro finché non serve.

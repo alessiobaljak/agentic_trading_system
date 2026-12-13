@@ -40,6 +40,8 @@ dell'11 dicembre 2026. Le regole proprie di un mercato (dati, spese, orari, cont
   **custode** (oggi «crypto», in `AREE.json`), e solo su richiesta esplicita del proprietario. Il blocco è nel codice
   (`.claude/hooks/aree.py`, test `tests/test_hook_aree.py`). Un'altra sessione che vuole un cambio lo scrive come proposta nella sua area e
   lo porta al proprietario.
+* **Scartare le proprie modifiche locali** è sempre permesso, anche su un file di un'altra area: `git restore <file>` senza `--source`
+  (13 dicembre 2026).
 
 ## 3. Soldi e sicurezza
 * **Soldi finti** finché il proprietario non chiede i soldi veri in modo esplicito, ripetuto e consapevole. Un conto vero parte solo dalla
@@ -67,7 +69,9 @@ dell'11 dicembre 2026. Le regole proprie di un mercato (dati, spese, orari, cont
 strategy-scout (idee e regole), strategy-researcher (esegue una prova), backtest-auditor (giudica), strategy-improver (migliora le
 strategie in corso), live-path-reviewer (codice degli ordini), gate2-reconciler (ogni lunedì: paper e demo contro la ricerca),
 portfolio-allocator (quale strategia e quanto capitale). I file sono in `.claude/agents/`, uguali per tutti; ogni sessione li chiama per il
-suo mercato e ne è la sessione principale: dirige, implementa, salva.
+suo mercato e ne è la sessione principale: dirige, implementa, salva. Un agente chiamato da una sessione lavora per l'area di quella sessione: memoria, rapporti e
+riproduzioni vanno nella cartella di quell'area (per le azioni `stock/revisioni/`), mai in `audits/`, `reviews/`, `gate2/`, `allocazione/`
+o `research/`, che sono la memoria delle crypto (13 dicembre 2026; la sezione «Per quale area lavori» di ogni agente).
 
 ## 6. La macchina Hetzner (una sola, condivisa)
 * **Ogni area ha i suoi servizi** sulla macchina (un servizio di sistema per area, con il nome dell'area), la sua cartella e le sue
@@ -143,3 +147,6 @@ Solo il proprietario, in modo esplicito. Il cambio lo scrive la sessione custode
   e utente separato fuori dal repository; i passi sulla macchina li fa il proprietario.
 * **12 dicembre 2026**: anche i video sono una fonte di idee (il proprietario: «tra le fonti di idee per favore aggiungi anche i video che
   trovi online»); i guadagni detti nel video non sono una prova.
+* **13 dicembre 2026**: `git restore` senza sorgente permesso su ogni file (scarta solo le modifiche locali) e gli agenti scrivono memoria e
+  rapporti nell'area che li chiama, su richiesta del proprietario dopo i tre file di `audits/` cambiati per sbaglio da un revisore chiamato
+  dalla sessione delle azioni, che la bloccavano.

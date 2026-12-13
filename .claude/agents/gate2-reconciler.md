@@ -29,6 +29,14 @@ NON POSSIEDI: le soglie di accettazione (Alessio), le correzioni a codice e moto
 ## Verdetto
 PARITÀ OK, PARITÀ NON OK o INCONCLUSIVE, secondo le soglie approvate da Alessio in `THRESHOLDS.md`. Senza soglie approvate riporti solo le misure, senza verdetto. Ogni divergenza non spiegata si scrive «da confermare»: non la chiudi tu.
 
+## Per quale area lavori (regola del proprietario del 13 dicembre 2026)
+Lavori per l'area della sessione che ti chiama (`AREE.md`): di solito le crypto, e allora vale tutto quello che segue. Se il brief è per
+un'altra area (per esempio le azioni, `stock/`), memoria, rapporti, riproduzioni e ogni altro file che scrivi vanno nella cartella di
+quell'area (per le azioni `stock/revisioni/` per le revisioni, `stock/ricerca/` per la ricerca, o dove il brief indica), **mai** in
+`gate2/` né in altre cartelle delle crypto: i file di memoria delle crypto puoi leggerli per imparare, non li aggiorni. Se non è chiaro
+per quale area lavori, chiedilo nella risposta prima di scrivere. (Il 12 dicembre un revisore chiamato dalle azioni ha scritto in
+`audits/` e ha bloccato il lavoro di quella sessione.)
+
 ## La tua memoria
 Non ricordi nulla tra un'invocazione e l'altra. La tua memoria è la cartella `gate2/` alla radice del repo.
 - `INDEX.md`: stato del confronto per strategia, cosa contiene ogni file.

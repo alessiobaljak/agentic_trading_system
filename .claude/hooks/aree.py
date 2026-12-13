@@ -10,7 +10,8 @@ permesso: si blocca solo lo scrivere fuori dall'area.
 * Edit, Write, NotebookEdit: il file deve stare nell'area della sessione o fra i file in comune; i file fuori dal repository
   (scratchpad, /tmp, ~/.claude) sono sempre permessi.
 * Bash: un controllo di buon senso sui comandi che scrivono (redirezioni `>`/`>>`, `tee`, `rm`, `mv`, `cp` verso, `touch`, `mkdir`,
-  `sed -i`, `git add/rm/mv/checkout/restore/clean`) con un percorso di un'altra area. Non vede tutto (per esempio uno script Python
+  `sed -i`, `git add/rm/mv/checkout/clean`, `git restore` con una sorgente) con un percorso di un'altra area. `git restore` senza
+  sorgente e' permesso anche su file di altre aree: scarta solo le modifiche locali (13 dicembre 2026). Non vede tutto (per esempio uno script Python
   che scrive): e' una protezione contro gli errori, non contro chi vuole aggirarla.
 * Le regole comuni (`protetti` in `AREE.json`: `REGOLE_COMUNI.md`, `AREE.md`, `CLAUDE.md`, `.claude/`) le scrive solo la sessione
   dell'area `custode` (decisione del proprietario dell'11 dicembre 2026).
@@ -107,6 +108,18 @@ _HEREDOC = re.compile(r"<<-?\s*['\"]?(\w+)['\"]?[^\n]*\n.*?\n\1[ \t]*(?=\n|$)", 
 _TESTO = re.compile(r"'[^']*'|\"(?:[^\"\\]|\\.)*\"")
 
 
+def _restore_con_sorgente(argomenti: list[str]) -> bool:
+    """`git restore` con una sorgente scelta (`--source`, `-s`, anche unito ad altre lettere come `-Ws`) può scrivere un contenuto
+    diverso dalla versione salvata; senza sorgente riporta il file a quella salvata e basta (richiesta del proprietario del 13 dicembre
+    2026: la sessione delle azioni non poteva scartare tre file di `audits/` cambiati per sbaglio da un suo agente)."""
+    for a in argomenti:
+        if a == "--":
+            break
+        if a.startswith("--source") or (a.startswith("-") and not a.startswith("--") and "s" in a[1:]):
+            return True
+    return False
+
+
 def scritti_da_bash(cmd: str) -> list[str]:
     """I percorsi che il comando scrive (stima): redirezioni e argomenti dei comandi che scrivono. Il testo dei «heredoc» e quello
     fra virgolette (per esempio il messaggio di un commit) non contano come comandi."""
@@ -136,6 +149,8 @@ def scritti_da_bash(cmd: str) -> list[str]:
             fuori += a[1:]
         elif verbo == "git" and resto:
             sotto = next((t for t in resto if not t.startswith("-")), "")
+            if sotto == "restore" and not _restore_con_sorgente(resto[resto.index(sotto) + 1:]):
+                continue                    # scarta solo le modifiche locali: torna alla versione salvata, nessun contenuto nuovo
             if sotto in _GIT_SCRIVE:
                 i = resto.index(sotto)
                 fuori += [t for t in _argomenti(resto[i + 1:]) if t not in (".", "HEAD")]

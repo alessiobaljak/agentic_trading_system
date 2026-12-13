@@ -1,27 +1,19 @@
 # Errori ricorrenti di questo repo (catalogo dell'auditor)
 
 Ogni voce: cosa succede, dove è stato trovato, come cercarlo. La lista cresce e non si accorcia; oltre le 300 righe si
-raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 12 dicembre 2026 (prova 204: voci 61-63, note a 1, 16, 26, 30, 45, 49, 51; prova 205: note a 61-62, voce 64).
+raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 13 dicembre 2026 (prova 211: voci 65-66, note a 1, 42, 43; voce 1 condensata, nessun errore tolto).
 
 ## Dati
 
-1. **Giorno mancante nell'archivio pubblico di Binance.** Il 28 ottobre 2026 manca per tutte le monete (file del giorno 404, mensile di ottobre con 30 righe).
-   Le candele giornaliere lo prendono dall'interfaccia pubblica (`giorni_api`, `research/programma6/buchi_archivio.py`; `seconda.candele`,
+1. **Giorno mancante nell'archivio pubblico di Binance.** Il 28 ottobre 2026 manca per tutte le monete (file del giorno 404, mensile di ottobre con 30
+   righe). Le candele giornaliere lo prendono dall'interfaccia pubblica (`giorni_api`, `research/programma6/buchi_archivio.py`; `seconda.candele`,
    `seconda.py:62-73`). Cercare con `buchi_archivio.giorni_mancanti(simbolo, dal)` (sola lettura; il `main` scarica e scrive in `research/data/`: mai
-   eseguirlo). Da controllare anche per candele orarie e da 1 minuto. **Anche nel 2022** (11 nov, prova 28): mancano 26-28 febbraio (48 monete) e 1-2 aprile
-   (49); `buchi_archivio` riempie solo dal 1° settembre 2026. Il movimento nel buco si perde (`seconda.rendimenti`) e la moneta esce dall'universo del lunedì
-   dopo. Misura: `audits/repro/prova28_buchi_2026-11-11.py`. **27 nov (F5)**: per 50 monete i file orari mensili non hanno quei giorni;
-   `www.binance.com/fapi/v1/klines` sì: 237 giorni-moneta riempiti in cartella temporanea, F5 1,880 → 1,872 (`f5_conto_vero_2026-11-27.py buchi`). **12 dic
-   (204)**: ancora nel pannello di sviluppo ricostruito: 76 buchi fra le 119 monete della 184, una uscita forzata (LUNA 0,9%); nelle prove giornaliere che
-   azzerano il peso se manca la candela dopo, il buco costa un'uscita e un rientro. file mensile di ottobre con 30 righe). Le candele giornaliere lo prendono
-   dall'interfaccia pubblica (`giorni_api`, `research/programma6/buchi_archivio.py`; `seconda.candele`, `seconda.py:62-73`). Cercare: giorni mancanti fra la
-   prima e l'ultima candela con `buchi_archivio.giorni_mancanti(simbolo, dal)` (sola lettura). Attenzione: il `main` di `buchi_archivio` scarica e scrive in
-   `research/data/`: l'auditor non lo esegue. Da controllare anche per le candele orarie e da 1 minuto, che non passano da `giorni_api`. **Anche nel 2022**
-   (trovato l'11 nov 2026, prova 28): mancano 26-28 febbraio (48 monete) e 1-2 aprile 2022 (49 monete); `buchi_archivio` riempie solo dal 1° settembre 2026.
-   Il movimento fra l'ultima chiusura prima del buco e la prima apertura dopo si perde (`seconda.rendimenti`) e la moneta esce dall'universo del lunedì dopo
-   (uscita implicita all'ultima chiusura). Misura: `audits/repro/prova28_buchi_2026-11-11.py`. **27 nov 2026 (F5)**: per 50 monete i file orari mensili non
-   hanno quei giorni; l'interfaccia `www.binance.com/fapi/v1/klines` (raggiungibile da qui) sì: 237 giorni-moneta riempiti in una cartella temporanea, F5
-   1,880 → 1,872 (−1,2 punti); `audits/repro/f5_conto_vero_2026-11-27.py buchi`.
+   eseguirlo). Da controllare anche per candele orarie e da 1 minuto (non passano da `giorni_api`). **Anche nel 2022** (11 nov, prova 28): mancano 26-28
+   febbraio (48 monete) e 1-2 aprile (49); `buchi_archivio` riempie solo dal 1° settembre 2026. Il movimento nel buco si perde (`seconda.rendimenti`) e la
+   moneta esce dall'universo del lunedì dopo (uscita implicita all'ultima chiusura). Misura: `audits/repro/prova28_buchi_2026-11-11.py`. **27 nov (F5)**:
+   per 50 monete i file orari mensili non hanno quei giorni; `www.binance.com/fapi/v1/klines` sì: 237 giorni-moneta riempiti in cartella temporanea, F5
+   1,880 → 1,872 (`f5_conto_vero_2026-11-27.py buchi`). **12 dic (204)**: nel pannello di sviluppo ricostruito 76 buchi fra le 119 monete della 184, una
+   uscita forzata (LUNA 0,9%); dove il peso si azzera senza la candela dopo, il buco costa un'uscita e un rientro. 13 dic (211): BTC ed ETH puliti 2021-2024.
 2. **Simboli tolti dal listino tenuti a rendimento zero** (prezzo fermo, volume zero): sembrano posizioni piatte e abbassano la volatilità.
    `research/programma6/controllo_zombi.py`; il pannello azzera il loro funding (`seconda.py:133-134`). Cercare: giorni con `quote_volume == 0` e chiusura
    uguale al giorno prima dentro il periodo.
@@ -35,7 +27,6 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 12 dicembre
 12. **File di risultati usati come ingredienti e non rigenerati dopo una correzione.** `ventottesima.py:38-40` legge F5 e M7 da `risultati_ventiquattresima/`
     e `risultati_venticinquesima/`; `asticella.le_prove` legge le serie salvate (per la prova 28 quelle di prima della correzione delle parità, 1,720 e 2,107
     contro 1,78 e 2,15 di oggi). Cercare: `pd.read_csv(QUI / "risultati_` negli script delle prove e confrontare con un ricalcolo.
-
 20. **Eventi persi in silenzio dalla lettura oraria di prima del 25 ottobre 2026** (`esecuzione.ore_di`, corretta in `4561064`): per le 100 monete con le
     barre del programma 5 i file mensili non si leggevano, e dove le barre cominciano dopo l'evento l'evento spariva come «senza candele a 1 ora». Non solo le
     14 monete della revisione 105: nella prova 32 19 eventi (ICP, OP, APT, SEI, PENDLE, GALA, SHIB...). La 32 non è stata rifatta (la voce P27 del backlog non
@@ -48,7 +39,6 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 12 dicembre
     il bot no (`bot/portafoglio/f5.py:196-202`, tipo del sottostante). Confermati PAYP («Equity Perpetual») e QNTX («TradFi»); circa 20 sospetti fra gli
     eventi della 32; quasi tutti i perpetui nati dopo il 22 ottobre (ABBV, PFE, BAC...). Cercare: simboli nuovi del 2026 non in `ESCLUSI`; titoli «Equity
     Perpetual», «TradFi», «Pre-IPO» negli annunci.
-
 27. **Pari merito nel rango che svuotano un lato** (G1, 12 nov 2026): quando molte monete hanno lo stesso funding dei 7 giorni (il tasso di base),
     `rankdata(method="average")` le mette tutte al centro e un lato resta con 5-9 monete; con l'inverso della volatilita' una sola moneta arriva al 43,7% del
     capitale (BLZ venduta, 5 febbraio 2024; 67 giorni con meno di 10 vendute, 2021 e 2024). Cercare: numero di monete per lato e peso massimo per giorno
@@ -64,7 +54,6 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 12 dicembre
     ingredienti di M7 (`quattordicesima.py:69,132`: arrotondandoli cambia il 17,6% delle previsioni, C3 −0,02, M7 +0,03) ne' nelle prove fino alla 56. Effetto
     per strategia molto diverso: F5 −0,09, C3 −0,003. Cercare: `cumsum`, `rolling(...).sum()` del funding usati in un rango senza `np.round(..., 12)`; misura:
     `audits/repro/prova55_2026-11-12.py m7r`.
-
 57. **Dati della ricerca ricostruiti dopo il cambio di contenitore** (8 dic 2026, backlog P38): senza le barre orarie del programma 6, 80 monete tenute da F5
     non hanno candele orarie (454 monete-settimana, 1,9% del peso; nella 174: 0), 573 variazioni a limite a mercato (25). I rifacimenti non tornano al 1e-12
     (F5 al 300% +6.337% contro +6.298%, stessi stop). Cercare: `rapporti_orari(...)[1]["coppie"]` e il terzo numero di `spese_a_limite` diversi da zero; dirlo
@@ -88,6 +77,9 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 12 dicembre
     (`audits/repro/prova28_tempi_2026-11-11.py`). Prova 28: miscela 2,15 → 2,11 (01:00) → 1,89 (un giorno dopo). Anche nelle prove a eventi orari (prova 96,
     12 nov): entrata all'apertura dell'ora dopo il segnale; con 1-5 minuti di ritardo (minuti dell'archivio giornaliero) +0,61% → +0,57-0,58%, con 15 minuti
     +0,47%. `audits/repro/prova96_2026-11-12.py entrata`.
+68. **Uscita alla chiusura della barra subito prima di un evento** (dalla revisione delle azioni, prova 17, 12 dic 2026): la chiusura della barra
+    prima dell'annuncio è un prezzo di un istante prima; un ordine vero parte prima (là t da 2,84 a 2,63 uscendo 4 minuti prima). Per le
+    crypto: uscite all'ultima candela prima di un regolamento del funding, di una quotazione o di una notizia programmata.
 
 ## Costi
 
@@ -137,7 +129,13 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 12 dicembre
     dei future scatta in 224-338 giorni per moneta (sul patrimonio 1-2); la leva massima 2 in alta volatilita' (`hard_limits.py:33-37`) e' sotto la leva che
     la regola accetta (2,2, nella giornata 3,27). Un limite che chiude il perpetuo lascia il pronti scoperto. Cercare: strategie con due gambe su portafogli
     diversi; misura `audits/repro/prova161_2026-11-15.py limiti_bot`. Da misurare anche la quota del guadagno dal tasso di base del funding (0,01% ogni 8 ore,
-    fissato dalla borsa): 161 il 29-30%, senza il 2022 diventa negativo (`... tasso_base`).
+    fissato dalla borsa): 161 il 29-30%, senza il 2022 diventa negativo (`... tasso_base`). 211 A: 27-31%, senza il 2022 −0,34%, dal 2022 +2,6% (`prova211_2026-12-13.py
+    tasso_base`).
+65. **Conto «per unità di nozionale» ricomposto ogni settimana = ritocco del margine non scritto e non costato** (prova 211, 13 dic 2026): con due gambe
+    (pronti e perpetuo venduto, capitale 1,5 × nozionale) `rs - rp + funding` diviso il capitale e composto presuppone di spostare ogni lunedì il guadagno
+    del pronti nel conto dei future e rifare quantità e pesi (giro a pronti circa 3 volte il capitale l'anno), mentre le regole dicono «posizione tenuta»:
+    tenuta davvero è liquidata l'8 febbraio 2021; con il ritocco costato 10,1% → 9,6%. Cercare: prove coperte o a leva con serie settimanali per nozionale
+    e nessun margine; rifare giorno per giorno con ritocco del lunedì, a banda e «mai» (`audits/repro/prova211_2026-12-13.py conto`, `margine`).
 44. **Posizioni sotto il minimo che il bot non chiude** (F5 sul conto vero, 27 nov 2026): `demo_binance.ordini_del_giorno` (`demo_binance.py:280`) e il resto
     a mercato (`:1420`) saltano ogni ordine sotto la quantità o il valore minimo, anche le chiusure che Binance accetterebbe come «solo riduzione» (testo
     dell'errore −4164, da verificare). In una strategia a settimana su un conto piccolo restano posizioni non volute (F5 a 280 USDT: 2.132 settimane-moneta,
@@ -192,9 +190,15 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 12 dicembre
     «promettente e revisione»; anche la 205 (0,66/0,69; regole riga 23). Cercare: «promettente» senza `asticella.esame`; dire sempre i due esiti.
 64. **Condizione vera per costruzione** (prova 205, condizione 3): «guadagno nelle settimane con Bitcoin oltre +5% più alto di F5» è sempre vera se si
     aggiunge una gamba comprata (0,2 × (quota − F5) con la quota sopra +5%). Cercare: condizioni che la miscela soddisfa senza segnale; confrontare con la banale.
+66. **Idea già provata presentata come «famiglia nuova» e periodo chiuso già visto per quell'idea** (prova 211): le regole riaprono «l'idea 40, chiusa senza
+    dati», ma 157 e 161 (stessa idea, correlazione 0,97-0,99) hanno risultati fino al 2026; l'esame la mette nella loro famiglia. Cercare: «famiglia nuova»
+    e «riapre l'idea» nelle regole contro le famiglie dell'esame (`gruppo` in `esame.json`); per il periodo chiuso, prove della stessa famiglia prima della 184.
 63. **Settimana come somma dei giorni** (prova 184, `centottantaquattresima.py:149` `groupby(lun).sum()`): +38,3% contro +45,3% composto in 208 settimane; e
     il «+62,2%» del rapporto, sul conto giornaliero dal 1° gennaio, contiene 3 giorni fuori dalle settimane (+12%). Cercare: `.sum()` di rendimenti
     giornalieri composti per fare la settimana; numeri del rapporto e della serie su giorni diversi.
+67. **Uno scostamento di prezzo usato come «costo misurato»** (dalla revisione delle azioni, prova 13, 12 dic 2026; appunti in
+    `stock/revisioni/proposta_memoria_revisore_2026-12-12.diff`): la differenza fra il prezzo d'esecuzione e una barra vicina non è un costo e
+    può far sparire le commissioni vere. Chiedere sempre la sensibilità a costi più alti (là: Sharpe da 1,17 a −0,17 con 2 punti base per lato).
 
 ## Misure
 
@@ -254,7 +258,8 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 12 dicembre
     corretto con le settimane efficaci resta 0,97-0,99 (non e' l'autocorrelazione a saturarlo, e' la volatilita' quasi nulla). Cercare: volatilita' annua
     sotto il 3%, `w.autocorr(1)` sopra 0,3, serie usate in miscele pesate sulla volatilita'. Misura: `audits/repro/prova161_2026-11-15.py robustezza_t`. 27
     nov 2026: il segnale (correlazione a una settimana sopra 0,3) non scatta per G1 (0,19), ma il t robusto di G1 con 4 ritardi e' 3,72 contro 4,73. Da oggi
-    `asticella.esame` scrive il t robusto accanto per ogni prova.
+    `asticella.esame` scrive il t robusto accanto per ogni prova. 13 dic (211 A, carry sempre dentro): correlazione 0,73, t 4,68 / 3,24 / 2,82 / 2,56 con
+    4 / 13 / 26 / 52 ritardi, probabilità sempre 0,97-1,00; la 211 non è in `INCASSO_FISSO` (`asticella.py:45`).
 46. **Il numero dell'esame «alla scelta» dipende da quale scelta** (F5, 27 nov 2026, decisione del 23 novembre): N alla prova in cui la strategia è nata (24:
     0,959), a quella che ne ha cambiato l'esecuzione (56: 0,899), alla scelta per i soldi veri (N di oggi: 0,506); una configurazione mai registrata (F5 a 280
     USDT) come «variante» prende N di oggi (0,13-0,24). Riportare sempre i tre e chiedere. Misura: `audits/repro/f5_conto_vero_2026-11-27.py corretto` (mazzo

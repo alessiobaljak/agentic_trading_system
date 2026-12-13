@@ -1,0 +1,36 @@
+{
+ "capitale": 1000.0,
+ "nozionale_per_moneta": 333.3333333333333,
+ "filtri": {
+  "BTCUSDT": {
+   "passo": 0.001,
+   "quantita_minima": 0.001,
+   "valore_minimo": 50.0
+  },
+  "ETHUSDT": {
+   "passo": 0.001,
+   "quantita_minima": 0.001,
+   "valore_minimo": 20.0
+  }
+ },
+ "BTCUSDT": {
+  "quota_del_voluto_min": 0.8753850000000001,
+  "quota_del_voluto_max": 1.1418408,
+  "settimane_con_scarto_oltre_10%": 3,
+  "valore_di_un_passo_max_usdt": 104.4605,
+  "sotto_valore_minimo": 0
+ },
+ "ETHUSDT": {
+  "quota_del_voluto_min": 0.9948122400000001,
+  "quota_del_voluto_max": 1.0055003400000002,
+  "settimane_con_scarto_oltre_10%": 0,
+  "valore_di_un_passo_max_usdt": 4.6297500000000005,
+  "sotto_valore_minimo": 0
+ },
+ "ritocchi_lunedi_btc": {
+  "mediana_usdt": 13.597302251391849,
+  "sotto_mezzo_passo": 124,
+  "sotto_valore_minimo_50": 192,
+  "ritocchi": 207
+ }
+}
