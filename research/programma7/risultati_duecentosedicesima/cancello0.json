@@ -1,0 +1,49 @@
+{
+ "settimane": 208,
+ "k0": 86,
+ "k0_giorno": 18869,
+ "k0_prima_del_giudizio": false,
+ "A": {
+  "distanza_media_da_F5_tutte_le_settimane": 0.6982080928767557,
+  "distanza_media_settimane_con_posizioni": 0.6982080928767557,
+  "distanza_media_dal_k0": 0.8346395593009491,
+  "giro_medio_settimanale_peso": 1.5154337160538003,
+  "quota_monete_stesso_lato_di_F5": 0.7637236712866965,
+  "quota_monete_di_F5_nella_variante": 0.7057444314185228,
+  "combinazioni_diverse_scelte_dal_k0": 20,
+  "cambi_dal_k0": 38,
+  "quota_settimane_con_cambio_dal_k0": 0.21965317919075145,
+  "quota_F5_scelta_dal_k0": 0.011494252873563218,
+  "combinazioni_diverse_nel_giudizio": 20
+ },
+ "B": {
+  "distanza_media_da_F5_tutte_le_settimane": 0.616168416606278,
+  "distanza_media_settimane_con_posizioni": 0.616168416606278,
+  "distanza_media_dal_k0": 0.7365691416902632,
+  "giro_medio_settimanale_peso": 1.3203052101131827,
+  "quota_monete_stesso_lato_di_F5": 0.6380617217108825,
+  "quota_monete_di_F5_nella_variante": 0.9624853458382181
+ },
+ "F5": {
+  "giro_medio_settimanale_peso": 1.3274344620011154
+ },
+ "135_singole": {
+  "sharpe_F5": 2.028916814009491,
+  "percentuale_sopra_F5": 0.0,
+  "F5_fra_prime_5pct": true,
+  "min": 0.2259862933130352,
+  "p25": 0.7991833998851141,
+  "mediana": 1.0771912921606912,
+  "p75": 1.3380685864118722,
+  "p95": 1.6556408458322844,
+  "max": 2.028916814009491,
+  "migliore": [
+   "(7, (0.2, 0.4), 30, 'nessuno')"
+  ]
+ },
+ "somma_lati_ok": true,
+ "per_variante": {
+  "A": "passa",
+  "B": "passa"
+ }
+}
