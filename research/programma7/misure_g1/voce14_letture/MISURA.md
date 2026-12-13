@@ -1,14 +1,14 @@
 # La misura della voce 14 di G1
 
-Regole: `VOCE14_REGOLE.md`, punti 6-9. Script: `research/programma7/misure_g1/voce14_misura.py`. Generato il 2026-12-12T13:39:13+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (impronte dei file in `misura.json`).
+Regole: `VOCE14_REGOLE.md`, punti 6-9. Script: `research/programma7/misure_g1/voce14_misura.py`. Generato il 2026-12-13T04:21:36+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (impronte dei file in `misura.json`).
 
-**Esito: IN CORSO.** Mattine lette 19; mattine con almeno un «sì» e misura completa 9; «sì» con la misura completa 11. Media delle differenze (sì meno le altre) -0.45 punti, t -0.63, soglia del t di oggi 2.46 (f = 0.55; da 10 mattine con un «sì» e 10 «sì»). Prima di 20 mattine e 20 «sì» non si dice mai «non serve».
+**Esito: IN CORSO.** Mattine lette 20; mattine con almeno un «sì» e misura completa 9; «sì» con la misura completa 11. Media delle differenze (sì meno le altre) -0.45 punti, t -0.63, soglia del t di oggi 2.46 (f = 0.55; da 10 mattine con un «sì» e 10 «sì»). Prima di 20 mattine e 20 «sì» non si dice mai «non serve».
 
 «Sì» salite più del 10%: 0 su 11. Fiammate sopra il 10% fra le «no» delle stesse mattine (mancate): 21. Effetto sul conto di G1 delle monete «sì» (somma peso × rendimento, in punti del conto; negativo = perdita per G1): +0.91 punti.
 
 Secondo orizzonte, solo descrittivo (24 ore dalla stessa ora): media delle differenze 1.00 punti su 9 mattine.
 
-Mattine con un «sì» scritto ma non misurabili (orizzonte non finito): 2026-12-11.
+Mattine con un «sì» scritto ma non misurabili (orizzonte non finito): 2026-12-11, 2026-12-13.
 
 ## Ogni mattina con almeno un «sì»
 
@@ -26,6 +26,7 @@ Rendimenti dalla partenza (prima ora intera dopo il commit) all'apertura delle 0
 | 2026-12-07 | XMR (-5.74%, +4.62%) | +4.62% | +3.11% | +1.51 | 0 | H, PIEVERSE, BLESS, AKE | -0.27 | +4.90 |
 | 2026-12-08 | HYPE (-16.34%, +0.15%) | +0.15% | +0.20% | -0.06 | 0 | AGT | -0.02 | +0.67 |
 | 2026-12-11 | n/c | | | | | | | |
+| 2026-12-13 | n/c | | | | | | | |
 
 ## Come ho letto le regole (scelte da controllare)
 
