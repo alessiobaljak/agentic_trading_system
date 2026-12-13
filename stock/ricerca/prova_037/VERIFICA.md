@@ -35,6 +35,6 @@ storia coincidono con le loro funzioni su migliaia di casi inventati).
 ## Peso dello scarico (misurato)
 Titoli: i 100 più scambiati del mese prima (circa 99 al giorno; la prova 19 aveva già i 30 più scambiati, riusati). Giorni: 2.245 con universo +
 20 di gennaio 2016. Minuti per i 100 titoli: circa 38.000 righe al giorno; barre da 5 minuti per circa 25 titoli al giorno che servono solo alla
-storia. Prova di un mese (giugno 2019, 20 giorni): 100 richieste, 6 secondi, 220 KB al giorno per file; lo scarico intero ha richiesto circa un'ora
-(limite del piano: 200 richieste al minuto, qualche risposta «troppe richieste» ripetuta). Ben sotto le 8 ore: restano i 100 titoli, non i 50.
+storia. Prova di un mese (giugno 2019, 20 giorni): 100 richieste, 6 secondi, 220 KB al giorno per file; lo scarico intero ha richiesto **51 minuti**
+(12.080 richieste, 2.367 risposte «troppe richieste» ripetute; limite del piano 200 richieste al minuto; 2,1 GB in `dati/`, ignorati da git). Ben sotto le 8 ore: restano i 100 titoli, non i 50.
 Limite dichiarato: la skill guarda circa 6.000 titoli; qui i 100 più scambiati.

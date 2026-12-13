@@ -65,3 +65,5 @@ poche.
   negativi (Sharpe massimo 0,23). Conclusione al 13 dicembre: i segnali fra azioni americane grandi, dai prezzi e dai bilanci pubblici,
   2016-2024, non danno un guadagno sfruttabile dopo i costi. Le strade rimaste: premi di rischio diversificati con leva (miscele,
   tendenza su più classi), il premio della volatilità con le opzioni (vendere protezione), mercati meno efficienti.
+* **La skill da trader** (prova 37, 26.000 operazioni simulate 2016-2024): la sua strategia di serie perde il 4,8% l'anno; il «trader che
+  decide» con la macchina del tempo perde di più (−17,9%): il verdetto su poche sedute è rumore.
