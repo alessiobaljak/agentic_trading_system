@@ -47,7 +47,7 @@ def test_posizione_di_ieri_non_dipende_dal_futuro():
 
 def test_ordine_alla_chiusura_del_giorno_dopo():
     d = np.zeros(40)
-    d[10] = 2.0                                   # segnale alla chiusura del giorno 10 (sigma 1, K 1,5)
+    d[10:20] = 2.0                                # segnale alla chiusura del giorno 10 (sigma 1, K 1,5)
     d[20] = -0.1                                  # incrocio alla chiusura del 20
     ev = cp.eventi_coppia(d, np.ones(40, bool), 5, 39, 1.0, 1.5, 0.0)
     assert ev == [(11, 21, 1, "incrocio")]        # entra alla chiusura del 11, esce alla chiusura del 21
@@ -55,15 +55,14 @@ def test_ordine_alla_chiusura_del_giorno_dopo():
 
 def test_stop_scadenza_e_riapertura():
     d = np.zeros(60)
-    d[10] = 2.0; d[12] = 3.5                      # perdita: esce alla chiusura del 13, poi non si riapre
-    d[20] = 2.0
+    d[10:12] = 2.0; d[12] = 3.5; d[13:] = 3.5                      # perdita: esce alla chiusura del 13, poi non si riapre
     ev = cp.eventi_coppia(d, np.ones(60, bool), 5, 59, 1.0, 1.5, 0.0)
     assert ev == [(11, 13, 1, "perdita")]
     d = np.zeros(60)
-    d[10] = 2.0; d[11:30] = 1.0; d[30] = 0.0       # incrocio a 30, poi riapre una volta sola
-    d[35] = -2.0; d[36] = -1.0; d[40] = 0.0; d[45] = 2.0
+    d[10:30] = 2.0; d[30] = 0.0                   # incrocio a 30, poi riapre una volta sola
+    d[31:35] = 0.0; d[35:40] = -2.0; d[40] = 0.0; d[41:45] = 0.0; d[45:55] = 2.0; d[55:] = 0.0
     ev = cp.eventi_coppia(d, np.ones(60, bool), 5, 59, 1.0, 1.5, 0.0)
-    assert [e[3] for e in ev] == ["incrocio", "incrocio"]
+    assert [e[3] for e in ev] == ["incrocio", "incrocio"]  # la terza apertura (giorno 45) non c'e'
 
 
 def test_adf_di_una_serie_stazionaria_e_sotto_il_critico():
