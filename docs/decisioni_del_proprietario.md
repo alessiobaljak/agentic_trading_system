@@ -292,6 +292,9 @@ capitale, ogni anno positivo, discesa −0,5%, esame 1,00; «no» per la condizi
 avanti come strategia a parte eth e BTC». Cosa cambia: la variante A della 211 segue il flusso di una strategia nuova, da sola e non in
 miscela con F5: revisione di backtest-auditor → se PASS, periodo chiuso aperto una volta (`research/VAULT.md`, regola 4) → se regge, paper
 (lo decide la sessione principale) → demo e soldi veri solo con il suo ok.
+Poi, dopo la revisione (FAIL del calcolo: margine non simulato; dal 2022 circa +5% l'anno, +2,6% senza l'interesse fisso di Binance, quasi
+come l'interesse sulla garanzia scartato il 12 dicembre; il bot non sa comprare a pronti), il proprietario: «lasciala stare, avanti con le
+altre strategie». Il carry è chiuso.
 
 ## 13 dicembre 2026: le decisioni per il conto vero (1, 4, 6, 7, 8)
 Le parole del proprietario sulle dieci decisioni: «punto 8 [...] non è accettabile che la settimana si salti, dobbiamo nel caso fare in

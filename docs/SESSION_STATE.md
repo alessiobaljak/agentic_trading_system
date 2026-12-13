@@ -6,10 +6,10 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
 ## 13 dicembre 2026, 06:40 UTC: in corso
 * **Conto vero**: il codice qui sotto è **fermo** finché il proprietario non dice di ripartire («aspetta per il conto vero, voglio sistemare i
   dubbi»).
-* **Carry di Bitcoin ed Ether (prova 211 A) come strategia a parte** (il proprietario: «si porta avanti come strategia a parte eth e BTC»):
-  backtest-auditor in corso (`audits/reports/2026-12-13-PROVA_211_CARRY.md`) → se PASS, periodo chiuso aperto una volta con lo stesso codice
-  → se regge, paper.
-* **Prova 212** (F5 con più peso dove il segnale è più forte, domanda del proprietario sulla leva per moneta): strategy-researcher in corso.
+* **Carry di Bitcoin ed Ether (prova 211 A)**: revisione FAIL del calcolo; il proprietario: «lasciala stare» → chiuso.
+* **Prova 212**: no. **Prova 213** (la misura di ogni moneta imparata dai dati, 501 combinazioni e un modello): strategy-researcher in corso.
+* **Sessione delle azioni bloccata** da tre file di `audits/` scritti dal suo revisore: controllo delle aree e agenti corretti (eb95a5d);
+  il comando per sbloccarsi le arriva con un messaggio programmato alle 06:45 UTC.
 * Dashboard: colonna «Le posizioni, del giorno (stima)» nel profitto (52a6771).
 
 ## 13 dicembre 2026: il lavoro di codice del conto vero, deciso con il proprietario
