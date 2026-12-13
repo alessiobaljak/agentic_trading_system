@@ -182,9 +182,11 @@ def scarica_giorno(univ: pd.DataFrame, giorno: str, prefisso: str) -> None:
     if not simboli:
         pd.DataFrame(columns=["simbolo", "finestra"]).to_csv(f, index=False)   # giorno senza universo: vuoto, si conta
         return
-    righe = []
-    for ora, sec in FINESTRE:
-        righe += cella(simboli, giorno, ora, sec)
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(8) as ex:            # il tempo è fatto di attese di rete: 8 richieste insieme, sotto il limite del piano
+        pezzi = list(ex.map(lambda p: cella(p[2], giorno, p[0], p[1]),
+                            [(ora, sec, simboli[i:i + GRUPPO]) for ora, sec in FINESTRE for i in range(0, len(simboli), GRUPPO)]))
+    righe = [r for p in pezzi for r in p]
     d = pd.DataFrame(righe)
     d["giorno"] = giorno
     ch = chiusure(simboli, giorno)
