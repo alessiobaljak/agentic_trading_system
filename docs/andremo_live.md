@@ -1540,3 +1540,4 @@ il funding segue di più il prezzo e non lascia guadagno. Il progetto 2 è chius
   0,01). 216, le impostazioni di F5 scelte ogni lunedì fra 135 combinazioni: peggio di F5 (Sharpe 1,64 e 1,71 contro 2,10), e F5 è la
   migliore delle 135 anche da sola. Capito oggi: cinque modi di rendere F5 o la scelta delle monete «più intelligente» con i dati di ogni
   moneta (212, 213, 214, 215, 216) non battono F5; i modelli che imparano non trovano niente oltre il funding e il mercato.
+* **13 dicembre, giro delle 08:17**: raccolta 24 fonti su 25 (20 articoli); controlli in avanti: nessuna chiusura annunciata, nessuna moneta nuova su Coinbase; test su GitHub rossi da 5ffcddc per due `stock/ricerca/prova_0XX/test_motore.py` con lo stesso nome (pytest esce con 2 come argparse): corretto il nostro test della lista bianca (d742cae); battito della macchina 07:20; monitor e stato lanciati; leva 5: scout partito su informazioni diverse dal prezzo e dal funding.

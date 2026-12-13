@@ -1020,6 +1020,16 @@ scrivono con e senza le serie a incasso quasi fisso.
   prova sulle ore: riscaricare le 32 monete e rifare le barre dai minuti; e mettere `research/data` al riparo (una copia fuori dal
   contenitore, da decidere con il proprietario se costa).
 
+### P42. Dati gratuiti da cominciare a salvare oggi, perché il passato non si compra (strategy-scout, 13 dicembre 2026, `research/programma7/bozze/idee_2026-12-13_giro0817.md`)
+* **Le opzioni di Deribit** (riepilogo pubblico: gamma, rapporto vendita/acquisto, scadenze): nessuno storico gratuito; salvarlo ogni 4 ore
+  nella raccolta (`research/notizie/raccolta.py`) da oggi; lo storico a pagamento (Tardis) ha un prezzo non verificato.
+* **Le liquidazioni vere**: Binance non dà lo storico (`liquidationSnapshot` vuoto, 13 dicembre); servirebbe registrare dalla macchina il
+  flusso in tempo reale (`!forceOrder@arr`, gratis: un servizio nuovo sulla macchina, quindi revisione e ok del proprietario) o la chiave
+  gratuita di Coinalyze (idea 133, la registrazione la fa il proprietario).
+* **Il calendario di CoinMarketCap** (idea 146): controllare se il salvataggio di ogni giorno è partito.
+Perché non subito: oggi si danno le prove con i dati che ci sono (217-219); ogni giorno di attesa però è un giorno di storia in meno.
+Atteso stimato dallo scout circa 1 USDT l'anno su 1.000 per ciascuna (ordini di grandezza).
+
 ### P41. La ripartenza da sola del conto vero: i punti Medi e Bassi delle revisioni del 12 dicembre 2026 (`reviews/reports/2026-12-12-conto-vero-ripartenza-e-mancanti.md`, `-2.md`)
 * **C352** (decisione del proprietario, chiesta il 12 dicembre): la ripartenza com'è (solo sopra il 65% del capitale di partenza, da 500
   USDT) o come le prove 174/187/188 (sempre, con una fase nuova).

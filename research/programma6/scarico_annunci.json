@@ -19,5 +19,12 @@
   "sha256": "6eb7fa640b3e47899e48c3fa7ca80c048a6a9126e9647f7f615962035139e765",
   "primo": 1645069676026,
   "ultimo": 1796716801997
+ },
+ "manutenzione": {
+  "annunci": 628,
+  "totale_dichiarato": 628,
+  "sha256": "7df6e8c81fc9509b4eebcaf2444f52127581e82b80b06f234c99f7fc3ca39b80",
+  "primo": 1644922528718,
+  "ultimo": 1796886004028
  }
 }

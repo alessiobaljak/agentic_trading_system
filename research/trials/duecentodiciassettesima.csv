@@ -1,0 +1,2 @@
+ora_utc,id_prova,id_variante,parametri,impronta,scala,commit,seme,n,misure,esito,note
+2026-12-13 08:36:00,duecentodiciassettesima,A,"{""controllo"": ""5 ore a caso +-720 ore"", ""posizione"": ""A: long moneta, short BTC, 72 ore"", ""quota_gamba"": 0.1, ""seme"": 217, ""sviluppo_fino_al"": ""2024-12-31""}",4a3dcd4694bee742,"eventi, 72 ore",5ac70df,217,182,"{""diff_controllo"": -0.001987763723020781, ""media"": -0.004091095246621361, ""mediana"": -0.005121436745158924, ""p"": 0.7727227277272273, ""promettente"": false}",non promettente,variante unica

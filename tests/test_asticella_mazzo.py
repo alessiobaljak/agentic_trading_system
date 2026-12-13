@@ -24,7 +24,8 @@ P6_DALLA_49 = ("quarantanovesima", "cinquantesima", "cinquantunesima", "cinquant
 EVENTI_DAL_REGISTRO = {"75 G16": 3494, "76 G17": 393, "78 G19": 11638, "81 P9C": 409, "82 P9C lunga": 2389, "83 P9D": 461,
                        "96 G22": 46, "98 G23": 67, "99 G24": 445, "103 LV": 200, "105 CB": 104, "107 G13C": 77, "113 N3G": 87,
                        "115 BL": 65, "126 GT": 167, "128 BP": 818, "129 IM": 80, "130 TE": 116, "133 QO": 23969,
-                       "134 PM": 668, "136 NT": 3483, "140 QH": 63, "141 FS": 3896, "146 AT": 28}
+                       "134 PM": 668, "136 NT": 3483, "140 QH": 63, "141 FS": 3896, "146 AT": 28,
+                       "217 A": 182}
 
 
 def _conto_del_registro() -> dict:
