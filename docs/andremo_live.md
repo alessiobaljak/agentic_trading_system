@@ -1535,3 +1535,8 @@ il funding segue di più il prezzo e non lascia guadagno. Il progetto 2 è chius
   era bloccata da tre file di `audits/` scritti dal suo revisore).
 * Dashboard: colonna «Le posizioni, del giorno (stima)». In calcolo: prove 214 (momento dei fattori), 215 (solo acquisto imparato), 216
   (parametri di F5 scelti in avanti).
+* **Più tardi, prove 214-216 (scout del mattino)**: tutte no. 214, il momento dei fattori fra monete: in perdita (A −2,5%, B −54%; C
+  solo mercato con leva). 215, un modello che impara a scegliere le monete da comprare: come il paniere di tutte (−52% contro −60%, Sharpe
+  0,01). 216, le impostazioni di F5 scelte ogni lunedì fra 135 combinazioni: peggio di F5 (Sharpe 1,64 e 1,71 contro 2,10), e F5 è la
+  migliore delle 135 anche da sola. Capito oggi: cinque modi di rendere F5 o la scelta delle monete «più intelligente» con i dati di ogni
+  moneta (212, 213, 214, 215, 216) non battono F5; i modelli che imparano non trovano niente oltre il funding e il mercato.
