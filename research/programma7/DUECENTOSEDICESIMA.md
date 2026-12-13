@@ -25,14 +25,17 @@ Motore della 174 come nella 186, 206, 212, 213: `pan = sc.pannello()`, `ps = te.
 `W5 = vq.pesi_banda(np.where(np.isfinite(sig), -S7, np.nan), ps["U"], sig)`: 100 monete, entrata nel 20%, uscita sotto il 40%, pesi inverso della volatilità, esposizione 200%, quantità
 ferme dal lunedì al lunedì, ordini limite come la 56, funding vero, costi confermati (0,05% a mercato, 0,02% a limite, scarto 0,01% su BTC, ETH, SOL; 0,02% le altre).
 
-## Le combinazioni (fisse, 405)
+## Le combinazioni (fisse, 135)
 Il segnale ct di ogni moneta ogni lunedì, noto con i dati fino alla domenica; il resto del conto è quello di F5 con `vq.pesi_banda` o l'equivalente con i parametri qui sotto.
 * **Finestra del funding** (somma del funding delle ultime w giornate piene): w ∈ {3, 7, 14, 21, 28}.
 * **Banda** (entrata nel quantile estremo / uscita oltre): (10%, 30%), (20%, 40%) [F5], (25%, 50%).
 * **Volatilità per i pesi**: σ a 14, 30 o 60 giorni (stessa definizione di `ot.sigma_30` con la finestra cambiata).
 * **Un secondo ingrediente nel segnale**: nessuno [F5]; oppure il rango del funding combinato con il rango del rendimento a 7 giorni cambiato di segno (il segno è fissato: ct = rango(−S_w)·0,5 + rango(−rendimento 7 giorni)·0,5); oppure con il rango del rendimento 28 giorni
   cambiato di segno (50/50).
-5 × 3 × 3 × 3 = **405 combinazioni**; quella con (7, 20/40, σ30, nessuno) è F5. Tutte con esposizione 200% e quantità ferme una settimana.
+5 × 3 × 3 × 3 = **135 combinazioni** (la bozza diceva 135: errore di conto, corretto prima del calcolo dalla verifica del 13 dicembre); quella con (7, 20/40, σ30, nessuno) è F5. Tutte con esposizione 200% e quantità ferme una settimana.
+
+**Prima del primo lunedì con almeno 52 settimane finite di posizioni di F5** (circa fine agosto 2021) A e B usano F5, come nella 213
+(chiuso prima del calcolo, 13 dicembre). Le altre letture minori in `risultati_duecentosedicesima/VERIFICA.md`.
 
 ## Le 2 varianti (fisse)
 * **A — la migliore del passato**: ogni lunedì k si sceglie la combinazione con lo **Sharpe più alto sulle 52 settimane finite prima di k** (rendimenti netti dei costi **della combinazione
@@ -44,22 +47,22 @@ Nessuna scelta dal risultato.
 ## Cancello 0
 Contro F5: media sulle settimane di ½·Σ|peso variante − peso F5| (sotto il 5% del capitale: quasi F5, si ferma e si scrive); quante combinazioni diverse A sceglie in 4 anni e quante volte
 cambia (se sempre la stessa: F5 con un altro nome, si ferma); quota di monete sullo stesso lato di F5 (a caso circa 25%, qui attesa alta: si riporta, il confronto è con F5 stessa);
-giro medio contro F5. Si riporta anche lo Sharpe di ognuna delle 405 combinazioni **da sola** sullo sviluppo (distribuzione, non una scelta): se F5 è fra le prime 5% si scrive (la
+giro medio contro F5. Si riporta anche lo Sharpe di ognuna delle 135 combinazioni **da sola** sullo sviluppo (distribuzione, non una scelta): se F5 è fra le prime 5% si scrive (la
 scelta fissa del 2021 era già buona).
 
 ## Cosa si misura e come si giudica
 Per F5 ricalcolata, A e B: composto l'anno, Sharpe a 52 settimane, discesa, ogni anno 2021-2024, spese e funding l'anno, giro medio, differenza settimana per settimana con F5
 (media e t robusto), esame in vigore (`asticella.esame`) con F5 da sola accanto, conto senza la settimana migliore.
-**Controllo contro il caso**: 200 giri (semi 216+i) in cui ogni lunedì la combinazione è estratta a caso fra le 405 (A) o 10 a caso (B); percentile dello Sharpe.
+**Controllo contro il caso**: 200 giri (semi 216+i) in cui ogni lunedì la combinazione è estratta a caso fra le 135 (A) o 10 a caso (B); percentile dello Sharpe.
 **Condizione per dire promettente** (tutte, scritta prima): (1) Sharpe di almeno 0,10 sopra quello di F5; (2) discesa più grande non più profonda di 3 punti rispetto a F5; (3) differenza con
 F5 positiva in almeno 3 anni su 4 e anche senza la settimana migliore; (4) Sharpe sopra il 95° percentile dei 200 giri; (5) cancello 0 passato.
 
 ## Conto delle prove
-Famiglia di F5, 2 varianti: conto +2, N invariato (la sessione principale conferma). La ricerca fra le 405 è dentro la procedura, non conta come prove separate.
+Famiglia di F5, 2 varianti: conto +2, N invariato (la sessione principale conferma). La ricerca fra le 135 è dentro la procedura, non conta come prove separate.
 
 ## Cosa si consegna
 `research/programma7/duecentosedicesima.py` (provvisorio), risultati, trials; indice dei giorni, colonna `netto`; a schermo 20 righe; nessun dato dopo il 31 dicembre 2024.
 
 ## Riga del registro proposta
-`216: PF: F5 con finestra del funding, banda, volatilità e secondo ingrediente scelti ogni lunedì fra 405 combinazioni con le 52 settimane prima (idea del proprietario del 13 dicembre;
+`216: PF: F5 con finestra del funding, banda, volatilità e secondo ingrediente scelti ogni lunedì fra 135 combinazioni con le 52 settimane prima (idea del proprietario del 13 dicembre;
 Bailey e altri 2014): A la migliore, B la media delle 10 migliori; sviluppo fino al 31 dicembre 2024, periodo chiuso dal 2025.`
