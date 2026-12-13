@@ -1,0 +1,168 @@
+{
+ "eventi_con_perpetuo": 185,
+ "eventi_con_perpetuo_per_anno": {
+  "2022": 40,
+  "2023": 79,
+  "2024": 66
+ },
+ "filtri": {
+  "sigle_totali": 265,
+  "senza perpetuo USDT o e' BTC": 56,
+  "perpetuo non ancora attivo all'ora dell'annuncio": 23,
+  "stessa moneta entro 7 giorni (saltato)": 1,
+  "senza candela di entrata o di uscita": 3
+ },
+ "cancello_0_minimo": 50,
+ "eventi_eseguiti": 182,
+ "chiusi_a_fine_dati": 0,
+ "A": {
+  "media": -0.004091095246621361,
+  "basso": -0.014502611260982205,
+  "alto": 0.006666427003293518,
+  "p": 0.7727227277272273,
+  "p_negativo": 0.2273772622737726,
+  "annunci": 163,
+  "eventi": 182,
+  "mediana": -0.005121436745158924,
+  "vinti": 0.45054945054945056,
+  "per_anno": {
+   "2022": {
+    "eventi": 40,
+    "media": -0.020935115045631465
+   },
+   "2023": {
+    "eventi": 76,
+    "media": 0.0014142215061761897
+   },
+   "2024": {
+    "eventi": 66,
+    "media": -0.00022205405347302834
+   }
+  },
+  "senza_3_migliori": -0.007370516980943833,
+  "prima_meta": -0.009058703455158527,
+  "seconda_meta": 0.0008765129619158046
+ },
+ "solo_moneta": {
+  "media": -0.000785550139148415,
+  "basso": -0.013983905037997811,
+  "alto": 0.012946800884931952,
+  "p": 0.5429457054294571,
+  "p_negativo": 0.45715428457154283,
+  "annunci": 163,
+  "eventi": 182,
+  "mediana": 0.0013264161322440026,
+  "vinti": 0.5164835164835165,
+  "per_anno": {
+   "2022": {
+    "eventi": 40,
+    "media": -0.038492148700697656
+   },
+   "2023": {
+    "eventi": 76,
+    "media": 0.016991275187077038
+   },
+   "2024": {
+    "eventi": 66,
+    "media": 0.001596650128561206
+   }
+  },
+  "senza_3_migliori": -0.005331166938163865,
+  "prima_meta": -0.00811377942160426,
+  "seconda_meta": 0.006542679143307432
+ },
+ "controllo": {
+  "eventi_con_controllo": 182,
+  "media_controllo": -0.0021033315236005817,
+  "differenza": {
+   "media": -0.001987763723020781,
+   "basso": -0.013173948886492735,
+   "alto": 0.009313338650184194,
+   "p": 0.64003599640036,
+   "p_negativo": 0.36006399360063995,
+   "annunci": 163
+  },
+  "media_controllo_solo_moneta": -0.00039169582169831644,
+  "differenza_solo_moneta": {
+   "media": -0.0003938543174500941,
+   "basso": -0.013279420149745275,
+   "alto": 0.013191578117913123,
+   "p": 0.5221477852214779,
+   "p_negativo": 0.47795220477952205,
+   "annunci": 163
+  }
+ },
+ "costo_medio": 0.0025978021978021967,
+ "funding_medio_netto": 0.00021449417582416954,
+ "prezzo_medio": -0.0017077872246433316,
+ "hard_fork": {
+  "media": -0.005758653179261736,
+  "basso": -0.019402524049646864,
+  "alto": 0.008308681468677342,
+  "p": 0.7917208279172083,
+  "p_negativo": 0.20837916208379162,
+  "annunci": 92,
+  "eventi": 107,
+  "mediana": -0.005569753127516076,
+  "vinti": 0.45794392523364486,
+  "per_anno": {
+   "2022": {
+    "eventi": 19,
+    "media": -0.03611511064482547
+   },
+   "2023": {
+    "eventi": 46,
+    "media": 0.007698872220723908
+   },
+   "2024": {
+    "eventi": 42,
+    "media": -0.006765164525776706
+   }
+  },
+  "senza_3_migliori": -0.011149473476364514,
+  "prima_meta": -0.011532209674271989,
+  "seconda_meta": -9.201439712204341e-05
+ },
+ "solo_upgrade": {
+  "media": -0.0017120459293877633,
+  "basso": -0.017812625520585455,
+  "alto": 0.014726589632019955,
+  "p": 0.5866413358664133,
+  "p_negativo": 0.41345865413458655,
+  "annunci": 71,
+  "eventi": 75,
+  "mediana": -0.004673120362801772,
+  "vinti": 0.44,
+  "per_anno": {
+   "2022": {
+    "eventi": 21,
+    "media": -0.007200833313027372
+   },
+   "2023": {
+    "eventi": 30,
+    "media": -0.008222242922796975
+   },
+   "2024": {
+    "eventi": 24,
+    "media": 0.01122838927305841
+   }
+  },
+  "senza_3_migliori": -0.008942914057572192,
+  "prima_meta": -0.01351527714439598,
+  "seconda_meta": 0.009780573937857077
+ },
+ "condizioni": {
+  "almeno_50": true,
+  "media_ge_0_8": false,
+  "intervallo_sopra_zero": false,
+  "p_le_0_02": false,
+  "mediana_positiva": false,
+  "ogni_anno_positivo": false,
+  "senza_3_migliori_positiva": false,
+  "diff_controllo_ge_0_6": false,
+  "p_controllo_le_0_05": false
+ },
+ "promettente": false,
+ "negativo_p_le_0_02": false,
+ "esito": "non promettente"
+}

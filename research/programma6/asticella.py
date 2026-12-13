@@ -902,6 +902,10 @@ def _eventi_mancanti(p7: Path) -> dict:
     if d is not None and d32.exists():                                           # 113: le monete gratis, durate dalla prova 32
         d = d[d["gratis"].astype(bool)].merge(pd.read_csv(d32)[["data", "simbolo", "giorni"]], on=["data", "simbolo"], how="left")
         out["113 N3G"] = port(d, *giorni(d), simbolo="simbolo")
+    d = leggi("risultati_duecentodiciassettesima/eventi_A.csv")                     # 217: la moneta contro il Bitcoin per 72 ore
+    if d is not None:                                                              # dall'ora piena dopo l'annuncio (13 dicembre)
+        d = d[d["netto"].notna()].reset_index(drop=True)
+        out["217 A"] = port(d, d["h_in"].to_numpy(), d["h_in"].to_numpy() + 72, simbolo="simbolo", r="netto")
     d = leggi("risultati_settantanovesima/eventi_FS.csv")                          # 141: 7 giorni (l'uscita a -30% non ha l'ora)
     if d is not None:
         o = gg(d["data"]) * 24
