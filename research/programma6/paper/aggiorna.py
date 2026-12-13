@@ -534,8 +534,9 @@ def rapporto(r: dict) -> str:
              f"Regole in `REGOLE.md` (scritte il 19 ottobre 2026, prima dei dati nuovi). Dati fino al **{r['dati_fino_al']}**"
              + (f"; funding stimato dall'indice del premio dal {r['funding_stimato_dal']} (si ricalcola quando l'archivio "
                 "pubblica il file del mese)." if r["funding_stimato_dal"] else "."),
-             "Periodo P: giorni dal 20 ottobre 2026 (A1), settimane dal 26 ottobre 2026 (F2, C1). Verdetto a 52 e 104 "
-             "settimane, mai prima.", "", "| Candidata | Periodi nel periodo P | Rendimento totale | Sharpe da quando è partita |",
+             "Periodo P: giorni dal 20 ottobre 2026 (A1), settimane dal 26 ottobre 2026 (F2, C1). Nessuna attesa fissa "
+             "(decisione del proprietario del 1° novembre 2026, `REGOLE.md` sezione 17): i numeri sono informazione ogni settimana, "
+             "non c'è un verdetto a data fissa.", "", "| Candidata | Periodi nel periodo P | Rendimento totale | Sharpe da quando è partita |",
              "|---|---|---|---|"]
     for n, c in r["candidate"].items():
         sh = f"{c['sharpe']:.2f}" if "sharpe" in c else "—"

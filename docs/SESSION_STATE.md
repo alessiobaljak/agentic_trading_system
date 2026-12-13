@@ -3,6 +3,15 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## 13 dicembre 2026: il lavoro di codice del conto vero, deciso con il proprietario
+Le dieci decisioni sono chiuse (`docs/da_fare_proprietario.md`). Da scrivere nel codice, in un blocco solo, poi live-path-reviewer:
+1. **la settimana non si salta mai**: se alla decisione del lunedì il bot è bloccato, la esegue appena il blocco finisce (punto 8);
+2. **il prelievo**: il valore è sempre il saldo di Binance; un prelievo abbassa il riferimento dello stop della stessa cifra, senza chiudere
+   (punto 6, C283);
+3. **la memoria**: copia dello stato su Firebase e ripristino da lì; se persa lo stesso, lo stop resta attivo dal saldo di Binance (punto 9, 70);
+4. **GitHub con una chiave di Firebase di sola lettura** (punto 1, 54 parte ii): regole e lavori di GitHub;
+5. i Medi rimasti (C352-C354, C281) e i testi.
+
 ## 12 dicembre 2026, 16:15 UTC: a che punto sono i due progetti
 - **Ricerca**: 18 prove nella giornata (183-200), sempre tre insieme dal pomeriggio: nessuna passa. Coda vuota: la riempie lo scout
   delle 20:17 (istruzioni: idee a guadagno alto, cancello contro F5 sullo stesso lato).

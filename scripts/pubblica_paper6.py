@@ -81,7 +81,7 @@ def documento(paper: dict, adesso: float | None = None) -> dict:
         "dati_fino_al": paper.get("dati_fino_al"),
         "funding_stimato_dal": paper.get("funding_stimato_dal"),
         "inizio_misura": {"giorni": "2026-10-20", "settimane": "2026-10-26"},
-        "verdetto": "a 52 settimane (25 ottobre 2027) e a 104 settimane, mai prima",
+        "verdetto": "nessuna attesa fissa (decisione del proprietario del 1° novembre 2026): i numeri sono informazione ogni settimana",
         "candidate": candidate,
         "posizioni": posizioni,
         "nuove_nell_universo": paper.get("nuove_nell_universo") or [],

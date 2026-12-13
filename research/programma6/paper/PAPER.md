@@ -1,7 +1,7 @@
 # Programma 6 — il paper delle candidate
 
 Regole in `REGOLE.md` (scritte il 19 ottobre 2026, prima dei dati nuovi). Dati fino al **2026-12-10**.
-Periodo P: giorni dal 20 ottobre 2026 (A1), settimane dal 26 ottobre 2026 (F2, C1). Verdetto a 52 e 104 settimane, mai prima.
+Periodo P: giorni dal 20 ottobre 2026 (A1), settimane dal 26 ottobre 2026 (F2, C1). Nessuna attesa fissa (decisione del proprietario del 1° novembre 2026, `REGOLE.md` sezione 17): i numeri sono informazione ogni settimana, non c'è un verdetto a data fissa.
 
 | Candidata | Periodi nel periodo P | Rendimento totale | Sharpe da quando è partita |
 |---|---|---|---|

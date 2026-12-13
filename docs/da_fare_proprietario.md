@@ -45,8 +45,8 @@ Tre decisioni dalla revisione dell'8 dicembre (`audits/reports/2026-12-08-F5_300
 1. **Niente copia separata del codice** («non la voglio»): gli sviluppi e i rilasci li gestisce la sessione. Per chiudere il rischio che un
    lavoro di GitHub possa scrivere l'approvazione della versione, i lavori di GitHub useranno una chiave di Firebase che può **solo leggere**
    (la chiave piena resta solo sulla macchina, per il bot). Da fare: la sessione (codice e regole), lui pubblica le regole.
-2. Dopo uno stop si riparte da soli il lunedì dopo, sopra il 65% del capitale e da 500 USDT in su: **da confermare** («ok»).
-3. Capitale minimo 500 USDT: **da confermare**.
+2. **Confermato** (13 dicembre): dopo uno stop si riparte da soli il lunedì dopo, sopra il 65% del capitale e da 500 USDT in su.
+3. **Confermato**: capitale minimo 500 USDT.
 4. **Confermato**: un versamento si aggiunge al capitale alla decisione del lunedì dopo, e il riferimento dello stop sale della stessa cifra.
 5. Spiegato: Binance non accetta ordini sotto circa 5 USDT (il paper simula 10.000 USDT e non ha minimi). Se a conto sotto il minimo una
    chiusura viene rifiutata, il bot riprova ogni minuto con l'ordine di sola chiusura e lo avvisa; resta la proposta: aspetta il suo
@@ -56,8 +56,9 @@ Tre decisioni dalla revisione dell'8 dicembre (`audits/reports/2026-12-08-F5_300
 7. **Va bene così**: le quantità ferme per la settimana sono come nel paper e nelle prove; la protezione è lo stop sul conto.
 8. **Deciso**: la settimana non si salta mai. Se alla decisione del lunedì il bot è bloccato, la esegue appena il blocco finisce, in
    qualunque giorno. Da fare: la sessione (codice e revisione).
-9. Prima della prima accensione, con stato e Firebase persi, nessuno stop finché il conto non riparte: **da confermare**.
-10. Si parte con circa 1.000 USDT e si misura prima di crescere: **da confermare**.
+9. **Deciso** («fai in modo che non accada»): la memoria del bot non si deve perdere: una copia dello stato su Firebase da cui il bot
+   si rimette da solo; e se si perde lo stesso, lo stop resta attivo con il saldo di Binance come nuovo massimo. Da fare: la sessione.
+10. **Confermato**: si parte con circa 1.000 USDT e si misura prima di crescere.
 
 ## Cosa fa la sessione nel frattempo (senza aspettare)
 Le correzioni rimaste per l'accensione (la ripartenza da sola il lunedì dopo uno stop, decisa il 12 dicembre; backlog P36: il secondo prelievo nella stessa settimana, il file del capitale con un prelievo,
