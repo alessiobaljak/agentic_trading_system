@@ -69,9 +69,10 @@ def carica_minuti(g, simboli: list):
 
 
 def mezza_giornata(barre: np.ndarray) -> bool:
-    """Chiusura alle 13:00 (come la prova 37): il volume 13:00-15:59 e' una piccola frazione di quello 12:00-12:59."""
+    """Chiusura alle 13:00: il volume dalle 13:05 alle 15:59 e' una piccola frazione di quello 12:00-12:59 (i minuti 13:00-13:04 portano l'asta di chiusura e
+    restano fuori: con il minuto 13:00 il rapporto dava 0,53 e nessuna mezza giornata veniva riconosciuta). Controllo: le 18 date trovate sono le mezze giornate del 2016-2024."""
     v = np.nan_to_num(barre[:, :, 4].astype(np.float64))
-    return bool(v[:, 210:].sum() < 0.15 * v[:, 150:210].sum())
+    return bool(v[:, 215:].sum() < 0.15 * v[:, 150:210].sum())
 
 
 def candidati(g, righe, blocchi: dict, b5: dict, nomi_schemi: list, early: bool):

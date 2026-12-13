@@ -6,9 +6,13 @@ import re
 
 import pandas as pd
 
+from stock.ricerca import dati_comuni as dc
+
 from stock.ricerca.prova_032 import leggi_rapporti as lr, scarica_rapporti as sc
 
 ANNI = range(2015, 2025)
+REGEX_FONDI = (r"\bETF\b|\bETN\b|\bFund\b|iShares|SPDR|ProShares|Direxion|Invesco|Vanguard|\b[23]X\b|"
+               r"Leveraged|Ultra|\bIndex\b|Select Sector|VelocityShares|\bTrust Series\b")   # la stessa di dati_comuni.universo_mensile
 SIMBOLO_VALIDO = re.compile(r"[A-Z]{1,5}(\.[A-Z])?")
 
 
@@ -59,10 +63,22 @@ def costruisci_eventi() -> tuple[pd.DataFrame, pd.DataFrame]:
                                    mancanti=("stato", lambda s: int((s == "mancante").sum())),
                                    con_testo_senza_righe=("righe", lambda s: 0), righe_st_lette=("righe_st", "sum"))
     conti["con_testo_senza_righe"] = st[(st["stato"] == "testo") & (st["righe"] == 0)].groupby("anno")["doc_id"].count().reindex(conti.index).fillna(0).astype(int)
-    conti["righe_tipo_non_st"] = (r[r["asset_type"] != "ST"].groupby("anno").size().reindex(conti.index).fillna(0).astype(int))
-    s = r[(r["asset_type"] == "ST") & (r["type"].isin(["P", "S", "S (partial)"]))].copy()
+    conti["righe_tipo_non_st"] = (r[~r["asset_type"].isin(["ST", ""])].groupby("anno").size().reindex(conti.index).fillna(0).astype(int))
+    # I rapporti fino al 2018 circa NON hanno il codice titolo [ST] (VERIFICA.md punto 25): le righe senza codice si tengono se hanno un simbolo
+    # presente nell'elenco di Alpaca (azioni di NYSE, NASDAQ, AMEX, anche uscite) e il nome non e' un fondo; i codici OP, MF, ... restano fuori.
+    s = r[r["asset_type"].isin(["ST", ""]) & (r["type"].isin(["P", "S", "S (partial)"]))].copy()
     s["tipo"] = s["type"].str[0]
     s["ticker"] = s["ticker"].map(normalizza_simbolo)
+    tit = dc.elenco_titoli()
+    nomi = tit.set_index("simbolo")["nome"].astype(str)
+    fondi = set(nomi[nomi.str.contains(REGEX_FONDI, case=False, regex=True)].index) | set(dc.FONDI)
+    s["codice"] = ["ST" if a == "ST" else "assente" for a in s["asset_type"]]
+    conti["righe_senza_codice"] = s[s["codice"] == "assente"].groupby("anno").size().reindex(conti.index).fillna(0).astype(int)
+    fuori = (s["codice"] == "assente") & ~s["ticker"].isin(set(tit["simbolo"]))
+    conti["righe_senza_codice_non_in_elenco"] = s[fuori].groupby("anno").size().reindex(conti.index).fillna(0).astype(int)
+    isfondo = s["ticker"].isin(fondi)
+    conti["righe_fondo_tolte"] = s[isfondo & ~fuori].groupby("anno").size().reindex(conti.index).fillna(0).astype(int)
+    s = s[~fuori & ~isfondo]
     conti["righe_st_tipo_pse"] = s.groupby("anno").size().reindex(conti.index).fillna(0).astype(int)
     senza = (s["ticker"] == "") | ~s["ticker"].str.fullmatch(SIMBOLO_VALIDO)
     conti["righe_senza_simbolo_valido"] = s[senza].groupby("anno").size().reindex(conti.index).fillna(0).astype(int)
@@ -72,7 +88,7 @@ def costruisci_eventi() -> tuple[pd.DataFrame, pd.DataFrame]:
     s["data_operazione"] = pd.to_datetime(s["date"])
     # doppioni dentro lo stesso rapporto (punto 3) -> un evento per (rapporto, membro, titolo, tipo)
     g = s.groupby(["doc_id", "membro", "ticker", "tipo"], sort=False)
-    e = g.agg(depositato=("depositato", "first"), importo=("importo", "max"), solo_membro=("solo_membro_riga", "all"),
+    e = g.agg(codice=("codice", "first"), depositato=("depositato", "first"), importo=("importo", "max"), solo_membro=("solo_membro_riga", "all"),
               data_operazione=("data_operazione", "min"), data_op_chiave=("date", lambda x: "|".join(sorted(set(x)))),
               fascia_chiave=("importo", lambda x: "|".join(str(int(v)) for v in sorted(set(x))))).reset_index()
     conti["eventi_dopo_doppioni_rapporto"] = e.groupby(e["depositato"].dt.year).size().reindex(conti.index).fillna(0).astype(int)

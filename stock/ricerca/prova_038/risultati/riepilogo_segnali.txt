@@ -1,0 +1,8 @@
+Prova 38, segnali dello scanner (prezzo >= 5 $; il filtro del volume di 1.000.000 azioni sul giorno t e' quello di scan.py daily). Giorni con almeno uno schema: 2234.
+schema            senza filtro volume   con filtro volume   medio al giorno (con filtro)
+breakout_20d              165.827            141.898              63,5
+bull_flag                  42.044             35.100              15,7
+reclaim_ma20               64.316             55.038              24,6
+oversold                   39.034             35.565              15,9
+oversold_bounce            20.586             18.699               8,4
+Il filtro del volume toglie da 8,9% (oversold) a 14,4% (breakout_20d) dei titoli-giorno con lo schema; titoli-giorno con almeno uno schema dopo il filtro: 268.201 (su 311.281).

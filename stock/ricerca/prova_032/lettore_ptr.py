@@ -1,10 +1,16 @@
 """Prova 32: lettore dei rapporti P della Camera. La logica di lettura e' copiata dalla skill `.claude/skills/trader-pelosi/ptr.py`
-(licenza MIT, vedi la skill): `iso`, le espressioni regolari e `parse_ptr_text`, senza cambiamenti di logica. Qui sotto, i pezzi nostri:
+(licenza MIT, vedi la skill): `iso`, le espressioni regolari e `parse_ptr_text`. Due cambiamenti (13 dicembre 2026, dopo aver visto i rapporti del
+2015): le date con giorno o mese di una cifra («05/5/2015») i simboli, i proprietari e i tipi con maiuscole/minuscole mescolate (le righe senza spazio fra simbolo e tipo non cambiano). Qui sotto, i pezzi nostri:
 lettura dei file zip della prova, rapporti scansionati, righe [ST] (azioni), doppioni e controllo del dato."""
 from __future__ import annotations
 
 import datetime as _dt
 import re
+
+TXN_TYPES = {"P": "purchase", "S": "sale", "S (partial)": "partial sale", "E": "exchange"}
+OWNERS = {"SP": "spouse", "JT": "joint", "DC": "dependent child", "": "self"}
+LATE_DAYS = 45
+PAROLE_NON_SIMBOLO = {"ADR", "ADS", "NEW", "CLASS", "COMMON", "INC", "CORP", "ETF", "THE", "OLD", "USD", "SHARES", "STOCK"}
 
 def iso(mdy):
     """'8/21/2026' or '08/21/2026' -> '2026-08-21' (two-digit years -> 20xx)."""
@@ -25,7 +31,7 @@ def iso(mdy):
 
 TXN = re.compile(
     r"^\s*(?:(?P<owner>SP|JT|DC)\s+)?(?P<asset>.*?)\s+(?P<type>S \(partial\)|P|S|E)\s+"
-    r"(?P<date>\d{2}/\d{2}/\d{4})\s+(?P<notified>\d{2}/\d{2}/\d{4})\s+(?P<amount>\S.*?)\s*$")
+    r"(?P<date>\d{1,2}/\d{1,2}/\d{4})\s+(?P<notified>\d{1,2}/\d{1,2}/\d{4})\s+(?P<amount>\S.*?)\s*$", re.I)
 LABELS = [
     ("status", re.compile(r"^\s*F(?:ILING)?\s+S(?:TATUS)?\s*:\s*(.*)$", re.I)),
     ("description", re.compile(r"^\s*D(?:ESCRIPTION)?\s*:\s*(.*)$", re.I)),
@@ -52,7 +58,9 @@ def _amount(text):
 
 def _finish(row, filed):
     asset = " ".join(row.pop("_asset").split())
-    tick = re.findall(r"\(([A-Z][A-Z0-9.\-/]{0,9})\)", asset)
+    # PROVA 32: i rapporti fino al 2018 hanno le lettere in maiuscolo/minuscolo mescolate ("(uNP)"): simbolo letto senza badare alle maiuscole e
+    # portato in maiuscolo; parole che non sono simboli saltate (ADR, NEW, ...)
+    tick = [x.upper() for x in re.findall(r"\(([A-Za-z][A-Za-z0-9.\-/]{0,9})\)", asset) if x.upper() not in PAROLE_NON_SIMBOLO]
     code = re.findall(r"\[([A-Z]{2})\]", asset)
     row["ticker"] = tick[-1] if tick else None
     row["asset_type"] = code[-1] if code else None
@@ -118,10 +126,10 @@ def parse_ptr_text(text, filed=None):
         if t and iso(t.group("date")):
             if cur:
                 rows.append(cur)
-            owner = t.group("owner") or ""
+            owner = (t.group("owner") or "").upper()
             cur = {"owner": owner, "owner_name": OWNERS.get(owner, owner),
-                   "_asset": t.group("asset"), "type": t.group("type"),
-                   "type_name": TXN_TYPES.get(t.group("type"), t.group("type")),
+                   "_asset": t.group("asset"), "type": t.group("type").upper().replace("(PARTIAL)", "(partial)"),
+                   "type_name": TXN_TYPES.get(t.group("type").upper(), t.group("type")),
                    "date": iso(t.group("date")), "notified": iso(t.group("notified")),
                    "amount": t.group("amount"), "status": None, "account": None}
             amount_open = cur["amount"].endswith("-")
