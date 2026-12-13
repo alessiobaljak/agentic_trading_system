@@ -1,10 +1,10 @@
 # Stato sistema (snapshot)
-_Generato: 2026-12-13 06:25 UTC_
+_Generato: 2026-12-13 06:44 UTC_
 - macchina: non letta qui (lo stato lo fa GitHub): disco, memoria e orologio sono nella risposta «stato» della macchina
 
 ## Il bot (un solo processo: paper, demo e conto vero)
 - stato: **running** (🟢 online)
-- ultimo heartbeat: 2026-12-13 06:25 UTC
+- ultimo heartbeat: 2026-12-13 06:44 UTC
 - DRY_RUN: True
 
 ## Paper F5 (strategie nuove, eseguito dal bot)
@@ -40,7 +40,7 @@ _Generato: 2026-12-13 06:25 UTC_
 - pesi maggiori: HYPEUSDT -13.6%, AEROUSDT -13.2%, MEGAUSDT -10.6%, MAGMAUSDT -10.2%, AINUSDT -9.8%, FARTCOINUSDT -9.1%, VVVUSDT -8.1%, XMRUSDT -7.9%, UAIUSDT -7.7%, ONUSDT -6.9%
 
 ## Paper N3 ed E4 (eventi, eseguito dal bot)
-- stato: **acceso** (2026-12-13 05:27 UTC)
+- stato: **acceso** (2026-12-13 06:27 UTC)
 - equity: **$10,834.81** su $10,000 (+8.35%) · aperte N3 0, E4 0 · chiuse 2, media +81.90% a operazione · E4 in attesa 0
 
 ## G1 sul conto demo di Binance (ordini veri, soldi finti)
@@ -99,14 +99,14 @@ Funding e spese veri, in % dell'equity del giorno (funding: + incassato; spese: 
 - sul demo, dal 2026-11-07 (37 giorni): funding incassato +77.22 USDT, commissioni pagate 3.04 USDT
 
 ## F5 sul conto vero di Binance (soldi veri; nasce spento, si accende solo con il gesto del proprietario)
-- stato: **spento: manca l'interruttore ops/conto_vero_acceso** (2026-12-10 06:16 UTC)
+- stato: **spento: manca l'interruttore ops/conto_vero_acceso** (2026-12-13 06:27 UTC)
 - chiavi del conto vero: non lette qui (lo stato lo fa GitHub): sono nella risposta «stato» della macchina
 
 ## G1 sul demo: esecuzioni, commissioni e funding letti da Binance (sola lettura)
 - non letto: manca la chiave del conto demo (BINANCE_DEMO_API_KEY nel .env; c'è solo sulla macchina)
 
 ## G1 oggi, moneta per moneta: paper e demo (sola lettura)
-Letto il 2026-12-13 06:26 UTC. In % del conto, paper/demo; + comprato, − venduto. Paper G1: `/paper_g1/posizioni` (l'ultimo ribilancio, ai prezzi di allora); demo: `positionRisk`, valore della posizione ai prezzi di adesso sull'equity del conto ridotto (1,070.94 USDT). La differenza mescola esecuzione e movimento dei prezzi dal ribilancio (problema 87): lo scarto di esecuzione allo stesso prezzo è il confronto del bot, nella sezione del demo.
+Letto il 2026-12-13 06:44 UTC. In % del conto, paper/demo; + comprato, − venduto. Paper G1: `/paper_g1/posizioni` (l'ultimo ribilancio, ai prezzi di allora); demo: `positionRisk`, valore della posizione ai prezzi di adesso sull'equity del conto ridotto (1,070.94 USDT). La differenza mescola esecuzione e movimento dei prezzi dal ribilancio (problema 87): lo scarto di esecuzione allo stesso prezzo è il confronto del bot, nella sezione del demo.
 - demo: non letto: manca la chiave del conto demo (c'è solo sulla macchina)
 - HYPEUSDT -12.76/— · AEROUSDT -12.41/— · MEGAUSDT -9.90/— · MAGMAUSDT -9.56/— · AINUSDT -9.18/— · FARTCOINUSDT -8.54/—
 - VVVUSDT -7.57/— · XMRUSDT -7.37/— · UAIUSDT -7.23/— · ADAUSDT +7.01/— · AVAXUSDT +7.00/— · 1000SHIBUSDT +6.96/—
@@ -145,13 +145,13 @@ _Nessuna coppia ha passato in questo run._
 
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
-| consistency | 17 | 1.3% |
-| pf_ex_top | 3 | 0.2% |
-| recovery | 64 | 4.8% |
-| trades | 6 | 0.5% |
-| total_return | 1207 | 91.4% |
-| holdout | 1 | 0.1% |
 | regime | 22 | 1.7% |
+| trades | 6 | 0.5% |
+| consistency | 17 | 1.3% |
+| total_return | 1207 | 91.4% |
+| pf_ex_top | 3 | 0.2% |
+| holdout | 1 | 0.1% |
+| recovery | 64 | 4.8% |
 
 - quasi-passaggi (un solo criterio, di poco): **1** — sono i semi delle mutazioni del run successivo
 
@@ -159,13 +159,13 @@ _Nessuna coppia ha passato in questo run._
 
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
-| consistency | 589 | 1.7% |
-| pf_ex_top | 242 | 0.7% |
-| recovery | 2737 | 8.1% |
 | total_return | 26463 | 78.0% |
 | trades | 936 | 2.8% |
-| holdout | 153 | 0.5% |
 | regime | 2815 | 8.3% |
+| consistency | 589 | 1.7% |
+| pf_ex_top | 242 | 0.7% |
+| holdout | 153 | 0.5% |
+| recovery | 2737 | 8.1% |
 
 - quasi-passaggi (un solo criterio, di poco): **40** — sono i semi delle mutazioni del run successivo
 
