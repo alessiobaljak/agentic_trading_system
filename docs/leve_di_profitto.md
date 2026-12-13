@@ -51,6 +51,11 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   **Leva 6 chiusa: no** (prova 188): in sette parti gli stop restano 2, il rischio di stop entro un anno scende dal 34% al 28%, ma il
   guadagno scende da +129% a +100% l'anno sullo sviluppo; il lunedì di F5 rende più degli altri giorni (da capire, non è una prova).
   Prossima leva: un'idea nuova (5) dallo scout, poi le voci aperte di G1 e F5 (8), poi i costi (4, 7).
+* **13 dicembre, 08:17**: leva 5. Prima, nella notte e al mattino, cinque idee su come usare a fondo i dati di ogni moneta (prove
+  212-216, due su richiesta del proprietario: il peso per moneta e «centinaia di combinazioni»): **tutte no**; F5 resta la migliore anche
+  fra le 135 combinazioni delle sue impostazioni. Il carry di Bitcoin ed Ether (211) chiuso dal proprietario. **Partito lo scout** con una
+  direzione nuova: informazioni diverse dal prezzo e dal funding (eventi programmati, flussi, liquidazioni, notizie, conti grandi di
+  Hyperliquid), priorità ai rialzi. Prossima: la migliore delle sue idee; poi le voci di G1 e F5 (8), poi i costi (4, 7).
 
 ## La tabella, in ordine di guadagno atteso
 
