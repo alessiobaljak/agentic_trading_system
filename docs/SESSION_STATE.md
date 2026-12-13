@@ -3,6 +3,15 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## 13 dicembre 2026, 06:40 UTC: in corso
+* **Conto vero**: il codice qui sotto è **fermo** finché il proprietario non dice di ripartire («aspetta per il conto vero, voglio sistemare i
+  dubbi»).
+* **Carry di Bitcoin ed Ether (prova 211 A) come strategia a parte** (il proprietario: «si porta avanti come strategia a parte eth e BTC»):
+  backtest-auditor in corso (`audits/reports/2026-12-13-PROVA_211_CARRY.md`) → se PASS, periodo chiuso aperto una volta con lo stesso codice
+  → se regge, paper.
+* **Prova 212** (F5 con più peso dove il segnale è più forte, domanda del proprietario sulla leva per moneta): strategy-researcher in corso.
+* Dashboard: colonna «Le posizioni, del giorno (stima)» nel profitto (52a6771).
+
 ## 13 dicembre 2026: il lavoro di codice del conto vero, deciso con il proprietario
 Le dieci decisioni sono chiuse (`docs/da_fare_proprietario.md`). Da scrivere nel codice, in un blocco solo, poi live-path-reviewer:
 1. **la settimana non si salta mai**: se alla decisione del lunedì il bot è bloccato, la esegue appena il blocco finisce (punto 8);

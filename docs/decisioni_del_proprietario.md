@@ -286,6 +286,13 @@ meglio cambiare tutte le strategie attuali a 300%? Come se fino a ieri era 200 e
   resta su F5 al 300%: il codice lo fa già, perché legge i pesi del paper di F5. Ha chiesto poi cosa succederebbe aprendolo subito con 250
   dollari: oggi non partirebbe (minimo di 500 USDT nel codice, ancora da confermare da lui) e mancano i passi dell'accensione.
 
+## 13 dicembre 2026, mattina: il carry di Bitcoin ed Ether diventa una strategia a parte
+Alla domanda se portare avanti il funding incassato su Bitcoin ed Ether coperto a pronti (prova 211, variante A: +10,1% l'anno sul
+capitale, ogni anno positivo, discesa −0,5%, esame 1,00; «no» per la condizione scritta della miscela con F5), il proprietario: «si porta
+avanti come strategia a parte eth e BTC». Cosa cambia: la variante A della 211 segue il flusso di una strategia nuova, da sola e non in
+miscela con F5: revisione di backtest-auditor → se PASS, periodo chiuso aperto una volta (`research/VAULT.md`, regola 4) → se regge, paper
+(lo decide la sessione principale) → demo e soldi veri solo con il suo ok.
+
 ## 13 dicembre 2026: le decisioni per il conto vero (1, 4, 6, 7, 8)
 Le parole del proprietario sulle dieci decisioni: «punto 8 [...] non è accettabile che la settimana si salti, dobbiamo nel caso fare in
 modo che il bot non sia mai bloccato»; «7 quantità ferme per una settimana, perché dovrebbe essere un problema in live e non sul paper?»;
