@@ -61,3 +61,7 @@ poche.
 * Fra paesi e classi (prova 28, 102 strategie, 28 anni): nessuna passa, ma le **miscele di SPY, obbligazioni e oro** sono tutte positive
   (Sharpe fino a 0,98 contro 0,58 dello SPY, discese più piccole). Non sono «punti al giorno»: sono un modo di tenere il capitale con meno
   rischio. Con la leva potrebbero rendere di più: da provare con regole scritte prima.
+* **Universo per valore di borsa (prova 31)**: con le aziende giuste (come negli studi) i 37 segnali e la combinazione restano piatti o
+  negativi (Sharpe massimo 0,23). Conclusione al 13 dicembre: i segnali fra azioni americane grandi, dai prezzi e dai bilanci pubblici,
+  2016-2024, non danno un guadagno sfruttabile dopo i costi. Le strade rimaste: premi di rischio diversificati con leva (miscele,
+  tendenza su più classi), il premio della volatilità con le opzioni (vendere protezione), mercati meno efficienti.

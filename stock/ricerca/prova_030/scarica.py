@@ -100,7 +100,7 @@ def riassumi(q: list[dict]) -> dict:
     ap = np.array([x.get("ap", 0) for x in q], float)
     bs = np.array([x.get("bs", 0) for x in q], float)
     asz = np.array([x.get("as", 0) for x in q], float)
-    irreg = np.array([bool(set(x.get("c") or []) & ESCLUSI) for x in q])
+    irreg = np.array([bool(set(x.get("c") or []) & ESCLUSI) for x in q], dtype=bool)
     cod = collections.Counter(c for x in q for c in (x.get("c") or []))
     zero = (bp <= 0) | (ap <= 0)
     inv = ~zero & (ap < bp)

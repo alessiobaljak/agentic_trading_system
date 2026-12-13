@@ -25,7 +25,11 @@ if __name__ == "__main__":
     assert list(z["simboli"]) == list(pann.simboli)
     nuovo_grezzo, nuovo, top = pannello_nuovo(pann, rango)
     conti = pd.read_csv(RIS / "conti_universo.csv")
-    out = ["# Controllo dei dati della prova 31 (prima di ogni rendimento di variante)\n"]
+    out = ["# Controllo dei dati della prova 31 (prima di ogni rendimento di variante; con le correzioni di REGOLE.md)\n"]
+    info = json.loads((RIS / "fatti_scartati.json").read_text())
+    out.append(f"Fatti scartati dal filtro del rapporto (oltre 5 volte dalla mediana degli ultimi 3, senza frazionamento): {info['fatti_scartati_rapporto']}; "
+               f"scartati per valore oltre 3.500 miliardi (conto per mese-simbolo): {int(conti.scartati_per_valore.sum())}. "
+               f"Simboli con più scarti: {', '.join(f'{a} {b}' for a, b in info['elenco'][:15])}.")
     # (1) prime 20 alle tre date
     sc = json.loads((DATI / "p22_sec/simboli_cik.json").read_text())
     for mese in ("2016-02", "2020-01", "2024-01"):
@@ -73,7 +77,16 @@ if __name__ == "__main__":
     out.append(f"\n## Limite del bacino: delle 500 per valore, quante non sono fra le 500 per scambi del vecchio universo (pannello vecchio, con 63 giorni di storia)\n")
     out.append(f"media {f.quota.mean():.1%}, minimo {f.quota.min():.1%}, massimo {f.quota.max():.1%} (mesi dal 2016-03). Per anno: " +
                ", ".join(f"{a}: {g.quota.mean():.0%}" for a, g in f.assign(a=f.mese.str[:4]).groupby("a")))
-    # (3) correlazioni con RSP e con il vecchio
+    # salti residui del valore di borsa mese su mese (dopo il filtro)
+    mm_ = pann.date.to_period("M"); ix = [int(np.flatnonzero(mm_ == m)[0]) for m in mm_.unique()]
+    V_ = valore[ix]; rg_ = rango[ix]
+    rap = V_[1:] / V_[:-1]
+    salti = np.isfinite(rap) & ((rap > 15) | (rap < 1 / 15))
+    senza_az = int((~np.isfinite(V_[:, np.array([s in sc for s in pann.simboli])])).all(axis=0).sum())
+    out.append(f"\n## Dopo il filtro: valore massimo {np.nanmax(V_) / 1e9:.0f} miliardi; salti oltre 15 volte mese su mese: {int(salti.sum())} (di cui in classifica {int((salti & (rg_[1:] >= 0)).sum())}); "
+               f"titoli con CIK che non hanno mai un valore di borsa: {senza_az}; senza fatto per mese (media 2017-2024, fra i titoli quotati): "
+               f"{conti[conti.mese >= '2017-01'].senza_fatto.mean():.0f}; senza CIK (media): {conti[conti.mese >= '2017-01'].senza_cik.mean():.0f}.")
+    # (3) correlazioni
     nv, vc = media_pesi_uguali(pann, nuovo), media_pesi_uguali(pann, pann.ammessi)
     try:
         rsp = dc.barre_alpaca("RSP", "1Day", "2016-01-01", "2024-12-31")
