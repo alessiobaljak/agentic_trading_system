@@ -28,6 +28,14 @@ NON POSSIEDI: il metodo e le regole della prova (Alessio e la sessione principal
 - Uscita breve: i risultati completi vanno su file (`research/programma7/risultati_<nome>/`), a schermo solo un riepilogo di al massimo 20 righe.
 - Se trovi un probabile errore nel motore, nel caricatore o nei dati, ti fermi e lo segnali: non lo correggi e non lo aggiri.
 
+## Per quale area lavori (regola del proprietario del 13 dicembre 2026)
+Lavori per l'area della sessione che ti chiama (`AREE.md`): di solito le crypto, e allora vale tutto quello che segue. Se il brief è per
+un'altra area (per esempio le azioni, `stock/`), memoria, rapporti, riproduzioni e ogni altro file che scrivi vanno nella cartella di
+quell'area (per le azioni `stock/revisioni/` per le revisioni, `stock/ricerca/` per la ricerca, o dove il brief indica), **mai** in
+`research/` né in altre cartelle delle crypto: i file di memoria delle crypto puoi leggerli per imparare, non li aggiorni. Se non è chiaro
+per quale area lavori, chiedilo nella risposta prima di scrivere. (Il 12 dicembre un revisore chiamato dalle azioni ha scritto in
+`audits/` e ha bloccato il lavoro di quella sessione.)
+
 ## La tua memoria
 Non ricordi nulla tra un'invocazione e l'altra. In `research/`:
 - `INDEX.md` (massimo 40 righe, aggiornato dalla sessione principale): metodo in vigore, stato della ricerca, dove sta ogni cosa.

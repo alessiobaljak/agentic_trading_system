@@ -1,0 +1,65 @@
+{
+ "taglio_interruttore_diverse": 0,
+ "giorno_decisione_tutte_domeniche": true,
+ "ore": {
+  "00:00": {
+   "lunedi_senza_ora": 0,
+   "A": {
+    "sharpe": 2.2533034893077093,
+    "annuo": 0.7196483002870662,
+    "discesa": -0.16375450281946646,
+    "quota_annuo": 0.13405778661688483
+   },
+   "B": {
+    "sharpe": 2.2922345246874145,
+    "annuo": 0.6864116123325492,
+    "discesa": -0.1637545028194668,
+    "quota_annuo": 0.08631786551507425
+   }
+  },
+  "01:00": {
+   "lunedi_senza_ora": 0,
+   "A": {
+    "sharpe": 2.2421212357553784,
+    "annuo": 0.7188452006316259,
+    "discesa": -0.16293390486837045,
+    "quota_annuo": 0.1346734472896698
+   },
+   "B": {
+    "sharpe": 2.2746078115233317,
+    "annuo": 0.6823160699938537,
+    "discesa": -0.16293390486837045,
+    "quota_annuo": 0.07603930670567549
+   }
+  },
+  "04:00": {
+   "lunedi_senza_ora": 0,
+   "A": {
+    "sharpe": 2.2576989192119292,
+    "annuo": 0.7201816548868967,
+    "discesa": -0.16430711267633802,
+    "quota_annuo": 0.12888813886546857
+   },
+   "B": {
+    "sharpe": 2.261647535708767,
+    "annuo": 0.6703828650075383,
+    "discesa": -0.1643071126763379,
+    "quota_annuo": 0.03407302491042663
+   }
+  }
+ },
+ "B_decisione_1_giorni_prima": {
+  "sharpe": 2.317523471747198,
+  "annuo": 0.7062558820180675,
+  "discesa": -0.16375450281946669,
+  "settimane_lunghe": 120,
+  "cambi_rispetto_alla_domenica": 2
+ },
+ "B_decisione_2_giorni_prima": {
+  "sharpe": 2.305491759229891,
+  "annuo": 0.6960252212199356,
+  "discesa": -0.16375450281946657,
+  "settimane_lunghe": 118,
+  "cambi_rispetto_alla_domenica": 4
+ }
+}

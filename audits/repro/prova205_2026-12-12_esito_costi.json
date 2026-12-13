@@ -1,0 +1,58 @@
+{
+ "A": {
+  "giro_btc_medio_settimana": 0.011437767328708647,
+  "giro_f5_in_piu_medio": 0.022875534657417294,
+  "con_riporto": {
+   "f5_a_limite_0_02_piu_scarto": {
+    "sharpe": 2.250040503149362,
+    "annuo": 0.7182302229040676,
+    "punti_annui_persi": 0.0008326694615299894
+   },
+   "f5_a_mercato_0_05_piu_scarto": {
+    "sharpe": 2.248641965004736,
+    "annuo": 0.7176228205283384,
+    "punti_annui_persi": 0.0011895278021856993
+   }
+  },
+  "senza_riporto": {
+   "sharpe": 2.2533034893077093,
+   "annuo": 0.7196483002870662
+  },
+  "riapre_ogni_lunedi": {
+   "sharpe": 2.2046792529709442,
+   "annuo": 0.698621326711319
+  },
+  "costi_doppi_quota": {
+   "sharpe": 2.2531795965660097,
+   "annuo": 0.719550976087538
+  }
+ },
+ "B": {
+  "giro_btc_medio_settimana": 0.005685269843256951,
+  "giro_f5_in_piu_medio": 0.017431246839432347,
+  "con_riporto": {
+   "f5_a_limite_0_02_piu_scarto": {
+    "sharpe": 2.2900838519117808,
+    "annuo": 0.6855132680706844,
+    "punti_annui_persi": 0.0005399503533698097
+   },
+   "f5_a_mercato_0_05_piu_scarto": {
+    "sharpe": 2.2889904929334968,
+    "annuo": 0.6850606190494251,
+    "punti_annui_persi": 0.0008118778040649544
+   }
+  },
+  "senza_riporto": {
+   "sharpe": 2.2922345246874145,
+   "annuo": 0.6864116123325492
+  },
+  "riapre_ogni_lunedi": {
+   "sharpe": 2.2668744878825082,
+   "annuo": 0.6758578502359149
+  },
+  "costi_doppi_quota": {
+   "sharpe": 2.2893611902814155,
+   "annuo": 0.6852134845410733
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "giorni_controllati": "2020-09-25..2024-12-30",
+ "n_giorni": 1558,
+ "mancanti_open": 0,
+ "mancanti_high": 0,
+ "mancanti_low": 0,
+ "mancanti_close": 0,
+ "mancanti_quote_volume": 0,
+ "mancanti_funding": 0,
+ "volume_zero": 0,
+ "funding_stimato_nel_periodo": 0,
+ "candele_incoerenti": 0,
+ "salto_apertura_max": 0.0005666942339253023,
+ "giorni_salto_oltre_0_5pc": [],
+ "rendimento_giornaliero_min_max": [
+  -0.1540841793809078,
+  0.19568125510788503
+ ],
+ "candele_archivio": {
+  "righe": 1558,
+  "indice_unico": true,
+  "in_ordine": true,
+  "giorni_mancanti": []
+ },
+ "pannello_uguale_archivio_close": 0.0,
+ "regolamenti": {
+  "n": 4674,
+  "minuti_ora": [
+   0,
+   800,
+   1600
+  ],
+  "per_giorno": {
+   "3": 1558
+  },
+  "giorni_senza": 0
+ },
+ "funding_pannello_meno_vero_max": 0.0,
+ "indici_tutti_lunedi": true,
+ "passi_di_7": true,
+ "f5_mancanti": 0,
+ "funding_annuo_quota_A": {
+  "2021": 0.31216512172076005,
+  "2022": 0.042245869385122446,
+  "2023": 0.08038990593779252,
+  "2024": 0.12173842539975648
+ }
+}

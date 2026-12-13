@@ -1,0 +1,549 @@
+{
+ "commit": "18102d2",
+ "cancello_0": {
+  "quota_lunedi_con_R_1": 0.5673076923076923,
+  "lunedi": 208,
+  "A": {
+   "lunedi_in_mercato": 111,
+   "monete_in_lista_mediana": 20.0,
+   "monete_in_lista_minimo": 8,
+   "quota_nel_lungo_di_F5": 0.5360284394982653,
+   "quota_nel_venduto_di_F5": 0.008011874188344778,
+   "correlazione_rango_con_F5_media": 0.7121475233882297,
+   "e_il_lato_lungo_di_F5": true
+  },
+  "B": {
+   "lunedi_in_mercato": 201,
+   "monete_in_lista_mediana": 20.0,
+   "monete_in_lista_minimo": 8,
+   "quota_nel_lungo_di_F5": 0.564699529861971,
+   "quota_nel_venduto_di_F5": 0.0052773463001733415,
+   "correlazione_rango_con_F5_media": 0.7120845460644214,
+   "e_il_lato_lungo_di_F5": true
+  },
+  "corr_184A": {
+   "A": 0.6228095697318909,
+   "B": 0.6487352621415231
+  },
+  "corr_207A": {
+   "A": 0.8509498692430606,
+   "B": 0.650447638998732
+  },
+  "sovrapposta_184A_o_207A_sopra_0_85": {
+   "A": true,
+   "B": false
+  }
+ },
+ "riferimento_F5": {
+  "misure": {
+   "settimane": 208,
+   "rendimento_composto": 9.82281738671205,
+   "annuo_composto": 0.8174943978606553,
+   "discesa_max": -0.2665931100240435,
+   "sharpe_52": 2.096467573436009,
+   "asimmetria": 0.29802650765722033,
+   "curtosi": 5.7726700020970485,
+   "per_anno_composto": {
+    "2021": 2.166279462434128,
+    "2022": 0.36527317077748855,
+    "2023": 0.3346271104875662,
+    "2024": 0.875908228071453
+   },
+   "composto_senza_settimana_migliore": 8.120683854212112
+  },
+  "bitcoin": {
+   "rialzo_oltre_5": {
+    "settimane": 52,
+    "guadagno_medio": 0.008855749946052788,
+    "quota_positive": 0.6346153846153846
+   },
+   "ribasso_oltre_5": {
+    "settimane": 40,
+    "guadagno_medio": 0.029016482497084106,
+    "quota_positive": 0.8
+   },
+   "altre": {
+    "settimane": 116,
+    "guadagno_medio": 0.008273280961784108,
+    "quota_positive": 0.5517241379310345
+   }
+  }
+ },
+ "TS": {
+  "A": {
+   "misure": {
+    "settimane": 208,
+    "rendimento_composto": 1.1691593457553133,
+    "annuo_composto": 0.21439948908783446,
+    "discesa_max": -0.6994068013237054,
+    "sharpe_52": 0.6167999119751988,
+    "asimmetria": 0.44782010605435835,
+    "curtosi": 5.703877433146563,
+    "per_anno_composto": {
+     "2021": 2.6606970581211216,
+     "2022": -0.420699934279089,
+     "2023": 0.26391301268603096,
+     "2024": -0.1907049144277102
+    },
+    "composto_senza_settimana_migliore": 0.6410402277486078,
+    "spese_annue": 0.015332730687769856,
+    "funding_annuo": 0.06017793606030879,
+    "giro_medio": 0.6376735055374518,
+    "costo_medio_per_unita_di_giro": 0.0004623999632625759,
+    "settimane_in_mercato": 111,
+    "monete_medie_in_mercato": 19.756756756756758,
+    "ordini_limite": [
+     3382,
+     3303,
+     22
+    ]
+   },
+   "bitcoin": {
+    "rialzo_oltre_5": {
+     "settimane": 52,
+     "guadagno_medio": 0.05714476764486036,
+     "quota_positive": 0.46153846153846156
+    },
+    "ribasso_oltre_5": {
+     "settimane": 40,
+     "guadagno_medio": -0.06215867371407452,
+     "quota_positive": 0.025
+    },
+    "altre": {
+     "settimane": 116,
+     "guadagno_medio": 0.009175871841051663,
+     "quota_positive": 0.3017241379310345
+    }
+   }
+  },
+  "B": {
+   "misure": {
+    "settimane": 208,
+    "rendimento_composto": 0.3552252754190799,
+    "annuo_composto": 0.07923546225743561,
+    "discesa_max": -0.8510361712868492,
+    "sharpe_52": 0.5178259577048139,
+    "asimmetria": -0.21452158585247397,
+    "curtosi": 4.555885092269703,
+    "per_anno_composto": {
+     "2021": 1.7925258332350116,
+     "2022": -0.8104288677971705,
+     "2023": 1.2131599318707043,
+     "2024": 0.15672278561018826
+    },
+    "composto_senza_settimana_migliore": 0.022738946196920073,
+    "spese_annue": 0.021639013238280692,
+    "funding_annuo": 0.01670638056102207,
+    "giro_medio": 1.0204160348092253,
+    "costo_medio_per_unita_di_giro": 0.0004078090266826668,
+    "settimane_in_mercato": 201,
+    "monete_medie_in_mercato": 19.134328358208954,
+    "ordini_limite": [
+     5716,
+     5584,
+     41
+    ]
+   },
+   "bitcoin": {
+    "rialzo_oltre_5": {
+     "settimane": 52,
+     "guadagno_medio": 0.10497313333991952,
+     "quota_positive": 0.8846153846153846
+    },
+    "ribasso_oltre_5": {
+     "settimane": 40,
+     "guadagno_medio": -0.12624624142088442,
+     "quota_positive": 0.025
+    },
+    "altre": {
+     "settimane": 116,
+     "guadagno_medio": 0.011157972019850672,
+     "quota_positive": 0.5431034482758621
+    }
+   }
+  }
+ },
+ "correlazioni": {
+  "A": {
+   "184_A": 0.6228095697318909,
+   "207_A": 0.8509498692430606,
+   "F5": -0.08390831750470439,
+   "G1": -0.04475454865606866,
+   "G1_settimane_comuni": 208,
+   "beta_su_bitcoin": 0.502215843754515,
+   "beta_su_F5": -0.17123762326866393,
+   "intercetta_annua": 0.49788056115378454,
+   "sharpe_dopo_F5": 0.7935925205590966,
+   "t_intercetta_F5": 1.5871850411181931,
+   "sharpe_senza_funding_TS": 0.697815755493341,
+   "sharpe_senza_funding_207A": 0.707066821570817,
+   "sharpe_con_funding_TS": 0.6167999119751988,
+   "sharpe_con_funding_207A": 0.5410202365499104
+  },
+  "B": {
+   "184_A": 0.6487352621415231,
+   "207_A": 0.650447638998732,
+   "F5": -0.02439108403062283,
+   "G1": 0.005973153619958106,
+   "G1_settimane_comuni": 208,
+   "beta_su_bitcoin": 0.9700093178652457,
+   "beta_su_F5": -0.06516369794913002,
+   "intercetta_annua": 0.46781408505302763,
+   "sharpe_dopo_F5": 0.5677540191876441,
+   "t_intercetta_F5": 1.1355080383752882,
+   "sharpe_senza_funding_TS": 0.5297174435943911,
+   "sharpe_senza_funding_207A": 0.707066821570817,
+   "sharpe_con_funding_TS": 0.5178259577048139,
+   "sharpe_con_funding_207A": 0.5410202365499104
+  }
+ },
+ "mercato_fermo": {
+  "A": {
+   "m_btc_settimanale": 0.0059305426599700105,
+   "pos_media": 0.5336538461538461,
+   "media": 0.004285057054207119,
+   "media_annua": 0.22282296681877017,
+   "t_robusto": 0.6348349352671003,
+   "settimane_efficaci": 166,
+   "t_semplice": 0.7110905272380509,
+   "descrittivo_btc_sotto_media_100": {
+    "settimane": 90,
+    "media": -6.562195139450269e-05,
+    "t_semplice": -2.0791663676720313
+   },
+   "condizione_6": false
+  },
+  "B": {
+   "m_btc_settimanale": 0.0059305426599700105,
+   "pos_media": 0.9663461538461539,
+   "media": 0.002456918060043965,
+   "media_annua": 0.12775973912228616,
+   "t_robusto": 0.2884725982476916,
+   "settimane_efficaci": 179,
+   "t_semplice": 0.31079135702434957,
+   "descrittivo_btc_sotto_media_100": {
+    "settimane": 90,
+    "media": -0.0043293672923789125,
+    "t_semplice": -0.36595463263991496
+   },
+   "condizione_6": false
+  }
+ },
+ "miscele": {
+  "A": {
+   "principale": {
+    "peso_F5": 0.75,
+    "misure": {
+     "settimane": 208,
+     "rendimento_composto": 7.791155177317526,
+     "annuo_composto": 0.7251305478197967,
+     "discesa_max": -0.1345449799904226,
+     "sharpe_52": 2.166601969684008,
+     "asimmetria": 1.1842184029659422,
+     "curtosi": 6.605463732375024,
+     "per_anno_composto": {
+      "2021": 2.5055372449201014,
+      "2022": 0.12325905283590788,
+      "2023": 0.37123159944296913,
+      "2024": 0.6281732683362564
+     },
+     "composto_senza_settimana_migliore": 6.544285733947164
+    },
+    "bitcoin": {
+     "rialzo_oltre_5": {
+      "settimane": 52,
+      "guadagno_medio": 0.020928004370754684,
+      "quota_positive": 0.75
+     },
+     "ribasso_oltre_5": {
+      "settimane": 40,
+      "guadagno_medio": 0.006222693444294455,
+      "quota_positive": 0.55
+     },
+     "altre": {
+      "settimane": 116,
+      "guadagno_medio": 0.008498928681601,
+      "quota_positive": 0.5689655172413793
+     }
+    }
+   },
+   "sens_10": {
+    "peso_F5": 0.9,
+    "misure": {
+     "settimane": 208,
+     "rendimento_composto": 9.110571423129073,
+     "annuo_composto": 0.7867201772219556,
+     "discesa_max": -0.19519893609423822,
+     "sharpe_52": 2.2215335692407994,
+     "asimmetria": 0.5870482204186701,
+     "curtosi": 5.962947874470292,
+     "per_anno_composto": {
+      "2021": 2.315085908379777,
+      "2022": 0.26446198583343583,
+      "2023": 0.3535178530390999,
+      "2024": 0.7820141496594737
+     },
+     "composto_senza_settimana_migliore": 7.589846091212522
+    },
+    "bitcoin": {
+     "rialzo_oltre_5": {
+      "settimane": 52,
+      "guadagno_medio": 0.013684651715933544,
+      "quota_positive": 0.6923076923076923
+     },
+     "ribasso_oltre_5": {
+      "settimane": 40,
+      "guadagno_medio": 0.019898966875968253,
+      "quota_positive": 0.775
+     },
+     "altre": {
+      "settimane": 116,
+      "guadagno_medio": 0.008363540049710863,
+      "quota_positive": 0.5344827586206896
+     }
+    }
+   },
+   "sens_40": {
+    "peso_F5": 0.6,
+    "misure": {
+     "settimane": 208,
+     "rendimento_composto": 6.303628715877698,
+     "annuo_composto": 0.6467437888978598,
+     "discesa_max": -0.1807804442120895,
+     "sharpe_52": 1.812712577606864,
+     "asimmetria": 1.37576857247379,
+     "curtosi": 6.936565071645849,
+     "per_anno_composto": {
+      "2021": 2.649642443968884,
+      "2022": -0.006405664801645172,
+      "2023": 0.37580312690012563,
+      "2024": 0.4639389633822617
+     },
+     "composto_senza_settimana_migliore": 5.139538925550037
+    },
+    "bitcoin": {
+     "rialzo_oltre_5": {
+      "settimane": 52,
+      "guadagno_medio": 0.02817135702557582,
+      "quota_positive": 0.7692307692307693
+     },
+     "ribasso_oltre_5": {
+      "settimane": 40,
+      "guadagno_medio": -0.007453579987379342,
+      "quota_positive": 0.475
+     },
+     "altre": {
+      "settimane": 116,
+      "guadagno_medio": 0.00863431731349113,
+      "quota_positive": 0.5431034482758621
+     }
+    }
+   }
+  },
+  "B": {
+   "principale": {
+    "peso_F5": 0.75,
+    "misure": {
+     "settimane": 208,
+     "rendimento_composto": 7.75683385221704,
+     "annuo_composto": 0.7234385297722301,
+     "discesa_max": -0.22685168413550916,
+     "sharpe_52": 1.9335837336952668,
+     "asimmetria": 0.7834392658626768,
+     "curtosi": 5.451038409923001,
+     "per_anno_composto": {
+      "2021": 2.449439486030573,
+      "2022": -0.11007352220223343,
+      "2023": 0.5863393139261193,
+      "2024": 0.7982429378829947
+     },
+     "composto_senza_settimana_migliore": 6.514832280094611
+    },
+    "bitcoin": {
+     "rialzo_oltre_5": {
+      "settimane": 52,
+      "guadagno_medio": 0.03288509579451947,
+      "quota_positive": 0.8269230769230769
+     },
+     "ribasso_oltre_5": {
+      "settimane": 40,
+      "guadagno_medio": -0.009799198482408017,
+      "quota_positive": 0.275
+     },
+     "altre": {
+      "settimane": 116,
+      "guadagno_medio": 0.008994453726300752,
+      "quota_positive": 0.5689655172413793
+     }
+    }
+   },
+   "sens_10": {
+    "peso_F5": 0.9,
+    "misure": {
+     "settimane": 208,
+     "rendimento_composto": 9.17517732330625,
+     "annuo_composto": 0.7895774059933662,
+     "discesa_max": -0.19519893609423822,
+     "sharpe_52": 2.1716457424791553,
+     "asimmetria": 0.588173865199388,
+     "curtosi": 5.661930152915405,
+     "per_anno_composto": {
+      "2021": 2.3045207824192713,
+      "2022": 0.1559313848167656,
+      "2023": 0.43546065708616966,
+      "2024": 0.8557101771382667
+     },
+     "composto_senza_settimana_migliore": 7.644734654467868
+    },
+    "bitcoin": {
+     "rialzo_oltre_5": {
+      "settimane": 52,
+      "guadagno_medio": 0.018467488285439457,
+      "quota_positive": 0.7115384615384616
+     },
+     "ribasso_oltre_5": {
+      "settimane": 40,
+      "guadagno_medio": 0.013490210105287264,
+      "quota_positive": 0.7
+     },
+     "altre": {
+      "settimane": 116,
+      "guadagno_medio": 0.008561750067590766,
+      "quota_positive": 0.5431034482758621
+     }
+    }
+   },
+   "sens_40": {
+    "peso_F5": 0.6,
+    "misure": {
+     "settimane": 208,
+     "rendimento_composto": 6.023360457748977,
+     "annuo_composto": 0.6306584764286824,
+     "discesa_max": -0.4183015542603705,
+     "sharpe_52": 1.4935266263541813,
+     "asimmetria": 0.5039914795347311,
+     "curtosi": 5.343203194546742,
+     "per_anno_composto": {
+      "2021": 2.50768962184539,
+      "2022": -0.32492696562996304,
+      "2023": 0.7337364326312772,
+      "2024": 0.7107634545940016
+     },
+     "composto_senza_settimana_migliore": 4.903941259332869
+    },
+    "bitcoin": {
+     "rialzo_oltre_5": {
+      "settimane": 52,
+      "guadagno_medio": 0.04730270330359947,
+      "quota_positive": 0.8653846153846154
+     },
+     "ribasso_oltre_5": {
+      "settimane": 40,
+      "guadagno_medio": -0.0330886070701033,
+      "quota_positive": 0.15
+     },
+     "altre": {
+      "settimane": 116,
+      "guadagno_medio": 0.009427157385010735,
+      "quota_positive": 0.5431034482758621
+     }
+    }
+   }
+  }
+ },
+ "condizioni": {
+  "A": {
+   "1_sharpe_sopra_di_0_10": false,
+   "2_discesa_non_piu_profonda": true,
+   "3_guadagno_rialzo_sale": true,
+   "4_annuo_almeno_80_per_cento": true,
+   "5_corr_F5_sotto_0_3": true,
+   "6_mercato_fermo_media_positiva_e_t_robusto_2": false,
+   "7_sopra_F5_senza_la_migliore_di_TS": true,
+   "8_non_sotto_207A_senza_funding": false,
+   "dettaglio": {
+    "sharpe_miscela": 2.166601969684008,
+    "sharpe_F5": 2.096467573436009,
+    "sharpe_miscela_senza_migliore": 2.1050727236969546,
+    "sharpe_F5_senza_stessa_settimana": 2.069883781700373,
+    "corr_F5": -0.08390831750470439
+   },
+   "promettente": false,
+   "esame_TS_sola": {
+    "esito": "NON PROMETTENTE: anni non positivi 2022,2024; t robusto 1.09 sotto 3; probabilita' che non sia fortuna 0.01 sotto 0,80",
+    "probabilita": 0.006521314006019034,
+    "t": 1.0878105359252126,
+    "settimane_efficaci": 162,
+    "ogni_anno_positivo": false,
+    "per_anno": {
+     "2021": 2.6606970581211216,
+     "2022": -0.420699934279089,
+     "2023": 0.26391301268603096,
+     "2024": -0.1907049144277102
+    }
+   },
+   "esame_miscela": {
+    "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.61 sotto 0,80",
+    "probabilita": 0.60515787197171,
+    "t": 3.1239179986654073,
+    "settimane_efficaci": 108,
+    "ogni_anno_positivo": true,
+    "per_anno": {
+     "2021": 2.5055372449201014,
+     "2022": 0.12325905283590788,
+     "2023": 0.37123159944296913,
+     "2024": 0.6281732683362564
+    }
+   }
+  },
+  "B": {
+   "1_sharpe_sopra_di_0_10": false,
+   "2_discesa_non_piu_profonda": true,
+   "3_guadagno_rialzo_sale": true,
+   "4_annuo_almeno_80_per_cento": true,
+   "5_corr_F5_sotto_0_3": true,
+   "6_mercato_fermo_media_positiva_e_t_robusto_2": false,
+   "7_sopra_F5_senza_la_migliore_di_TS": false,
+   "8_non_sotto_207A_senza_funding": false,
+   "dettaglio": {
+    "sharpe_miscela": 1.9335837336952668,
+    "sharpe_F5": 2.096467573436009,
+    "sharpe_miscela_senza_migliore": 1.8719742611141754,
+    "sharpe_F5_senza_stessa_settimana": 2.069883781700373,
+    "corr_F5": -0.02439108403062283
+   },
+   "promettente": false,
+   "esame_TS_sola": {
+    "esito": "NON PROMETTENTE: anni non positivi 2022; t robusto 0.96 sotto 3; probabilita' che non sia fortuna 0.00 sotto 0,80",
+    "probabilita": 0.0031925450526110654,
+    "t": 0.9613784388423713,
+    "settimane_efficaci": 179,
+    "ogni_anno_positivo": false,
+    "per_anno": {
+     "2021": 1.7925258332350116,
+     "2022": -0.8104288677971705,
+     "2023": 1.2131599318707043,
+     "2024": 0.15672278561018826
+    }
+   },
+   "esame_miscela": {
+    "esito": "NON PROMETTENTE: anni non positivi 2022; t robusto 2.96 sotto 3; probabilita' che non sia fortuna 0.45 sotto 0,80",
+    "probabilita": 0.4545665973471618,
+    "t": 2.9592764554808064,
+    "settimane_efficaci": 122,
+    "ogni_anno_positivo": false,
+    "per_anno": {
+     "2021": 2.449439486030573,
+     "2022": -0.11007352220223343,
+     "2023": 0.5863393139261193,
+     "2024": 0.7982429378829947
+    }
+   }
+  }
+ },
+ "gruppi_bitcoin": {
+  "rialzo_oltre_5": 52,
+  "ribasso_oltre_5": 40,
+  "altre": 116
+ }
+}

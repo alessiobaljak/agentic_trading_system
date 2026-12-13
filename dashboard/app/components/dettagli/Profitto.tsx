@@ -12,6 +12,17 @@ import { Suggerimento } from '../comuni/Suggerimento';
  */
 const segno = (x: number, unita: '$' | 'USDT') => `${x >= 0 ? '+' : '−'}${soldi(Math.abs(x), unita)}`;
 
+/** Il proprietario, 13 dicembre 2026: «io mi aspetto che con il 300% il guadagno o la perdita siano più alti»: il movimento medio delle
+ * posizioni del giorno è il guadagno del conto diviso l'esposizione nominale (la leva). Stima: sul demo l'esposizione vera è un po' più bassa
+ * (monete che non ci sono, ordini sotto il minimo). 300% da quando vale per ogni strategia (decisione del 7 dicembre: G1 dalla mezzanotte
+ * dell'8, F5 dal lunedì 14), prima 200%; niente per gli eventi. */
+function esposizione(ramo: string, giorno: string): number | null {
+  const daG1 = '2026-12-08', daF5 = '2026-12-14';
+  if (['demo_binance', 'paper_g1', 'paper_g1n', 'paper_g11'].includes(ramo)) return giorno >= daG1 ? 3 : 2;
+  if (['paper_f5', 'conto_vero'].includes(ramo)) return giorno >= daF5 ? 3 : 2;
+  return null;
+}
+
 /** I pulsanti del periodo, in una riga sopra i grafici (un solo stato per la pagina: vale anche per «Giorno per giorno»). */
 export function SceltaPeriodo({ periodo, onPeriodo }: { periodo: Periodo; onPeriodo: (p: Periodo) => void }) {
   return (
@@ -72,14 +83,20 @@ export default function Profitto({ def, dati }: { def: DefStrategia; dati: DatiP
         <div className="cr-scorre">
           <table className="cr-tabella">
             <thead>
-              <tr><th>Giorno</th><th>Profitto</th><th>In soldi</th><th>Valore</th></tr>
+              <tr><th>Giorno</th><th>Del giorno</th><th>In soldi, del giorno</th><th>Le posizioni, del giorno (stima)</th>
+                <th>Dalla partenza</th><th>Valore</th></tr>
             </thead>
             <tbody>
-              {[...righe].reverse().map((r) => (
+              {/* il proprietario, 13 dicembre 2026: «non si capisce il profitto vero del giorno»: accanto a quello dalla partenza, quello
+                  del solo giorno (valore del giorno contro quello del giorno prima) */}
+              {righe.map((r, i) => ({ r, prima: i > 0 ? righe[i - 1] : null })).reverse().map(({ r, prima }) => (
                 <tr key={r.giorno}>
                   <td>{giornoBreve(r.giorno)}{r.partenza ? ' (partenza)' : r.inCorso ? ' (oggi)' : ''}</td>
-                  <td>{pct(r.p)}</td>
-                  <td>{segno(r.guadagno, def.unita)}</td>
+                  <td>{prima && prima.valore ? pct(r.valore / prima.valore - 1) : '—'}</td>
+                  <td>{prima ? segno(r.valore - prima.valore, def.unita) : '—'}</td>
+                  <td>{prima && prima.valore && esposizione(def.ramo, r.giorno)
+                    ? pct((r.valore / prima.valore - 1) / (esposizione(def.ramo, r.giorno) as number)) : '—'}</td>
+                  <td>{pct(r.p)} ({segno(r.guadagno, def.unita)})</td>
                   <td>{soldi(r.valore, def.unita)}</td>
                 </tr>
               ))}

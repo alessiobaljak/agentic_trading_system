@@ -1,0 +1,13 @@
+{
+ "settimane": 208,
+ "diff_netto_max": 9.71445146547012e-17,
+ "diff_netto_mercato_max": 9.71445146547012e-17,
+ "ordini": [
+  12960,
+  12637,
+  125
+ ],
+ "composto_rifatto": 9.822817386712073,
+ "composto_salvato": 9.82281738671205,
+ "secondi": 30.844011783599854
+}

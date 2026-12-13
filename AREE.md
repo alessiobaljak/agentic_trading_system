@@ -19,6 +19,12 @@ legge è `AREE.json`.
 * Blocca le scritture con Edit e Write e i comandi che scrivono in un'altra area (redirezioni, `rm`, `mv`, `cp`, `sed -i`,
   `git add`...). È una protezione contro gli errori, non contro chi la vuole aggirare: uno script che scrive da solo non lo vede.
 * Leggere è sempre permesso: una sessione può guardare il lavoro delle altre per imparare (`stock/LEZIONI_DALLE_CRYPTO.md`).
+* Scartare le proprie modifiche locali è sempre permesso, anche su un file di un'altra area: `git restore <file>` senza `--source`
+  riporta il file alla versione salvata e non scrive niente di nuovo (13 dicembre 2026, dopo i tre file di `audits/` cambiati per sbaglio
+  da un agente chiamato dalla sessione delle azioni). Con `--source` resta bloccato.
+* Gli agenti (`.claude/agents/`) chiamati da una sessione lavorano per l'area di quella sessione: rapporti e memoria vanno nella sua
+  cartella (per le azioni `stock/revisioni/`), mai nelle cartelle di memoria delle crypto (`audits/`, `reviews/`, `gate2/`,
+  `allocazione/`, `research/`).
 
 ## Un'area nuova (per esempio Forex)
 1. Una cartella in cima al repository, `forex/`, con il suo `README.md`.

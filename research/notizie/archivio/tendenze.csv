@@ -4184,3 +4184,63 @@ ora,posizione,id,sigla,nome,rango_capitalizzazione
 2026-12-12 16:18,13,aero,AERO,Aero,119
 2026-12-12 16:18,14,injective-protocol,INJ,Injective,95
 2026-12-12 16:18,15,virtual-protocol,VIRTUAL,Virtuals Protocol,155
+2026-12-12 20:18,1,bitcoin,BTC,Bitcoin,1
+2026-12-12 20:18,2,hyperliquid,HYPE,Hyperliquid,10
+2026-12-12 20:18,3,pons,PONS,Pons,229
+2026-12-12 20:18,4,ripple,XRP,XRP,6
+2026-12-12 20:18,5,solana,SOL,Solana,7
+2026-12-12 20:18,6,litecoin,LTC,Litecoin,25
+2026-12-12 20:18,7,evaa-protocol,EVAA,EVAA Protocol,895
+2026-12-12 20:18,8,avalanche-2,AVAX,Avalanche,29
+2026-12-12 20:18,9,pudgy-penguins,PENGU,Pudgy Penguins,141
+2026-12-12 20:18,10,bitway,BTW,Bitway,24
+2026-12-12 20:18,11,quant-network,QNT,Quant,43
+2026-12-12 20:18,12,peaq-2,PEAQ,peaq,364
+2026-12-12 20:18,13,pearl-2,PEARL,Pearl,81
+2026-12-12 20:18,14,sui,SUI,Sui,33
+2026-12-12 20:18,15,ondo-finance,ONDO,Ondo,62
+2026-12-13 00:18,1,monad,MON,Monad,149
+2026-12-13 00:18,2,pudgy-penguins,PENGU,Pudgy Penguins,141
+2026-12-13 00:18,3,pearl-2,PEARL,Pearl,80
+2026-12-13 00:18,4,bitcoin,BTC,Bitcoin,1
+2026-12-13 00:18,5,pons,PONS,Pons,227
+2026-12-13 00:18,6,quant-network,QNT,Quant,43
+2026-12-13 00:18,7,evaa-protocol,EVAA,EVAA Protocol,884
+2026-12-13 00:18,8,solana,SOL,Solana,7
+2026-12-13 00:18,9,near,NEAR,NEAR Protocol,23
+2026-12-13 00:18,10,sui,SUI,Sui,33
+2026-12-13 00:18,11,bitway,BTW,Bitway,25
+2026-12-13 00:18,12,kaspa,KAS,Kaspa,83
+2026-12-13 00:18,13,pepe,PEPE,Pepe,50
+2026-12-13 00:18,14,litecoin,LTC,Litecoin,24
+2026-12-13 00:18,15,layerzero,ZRO,LayerZero,100
+2026-12-13 04:18,1,pudgy-penguins,PENGU,Pudgy Penguins,139
+2026-12-13 04:18,2,bitcoin,BTC,Bitcoin,1
+2026-12-13 04:18,3,pons,PONS,Pons,230
+2026-12-13 04:18,4,monad,MON,Monad,151
+2026-12-13 04:18,5,ripple,XRP,XRP,6
+2026-12-13 04:18,6,fight-2,FIGHT,FIGHT,296
+2026-12-13 04:18,7,hyperliquid,HYPE,Hyperliquid,10
+2026-12-13 04:18,8,power-protocol,POWER,Power Protocol,507
+2026-12-13 04:18,9,algorand,ALGO,Algorand,69
+2026-12-13 04:18,10,arbitrum,ARB,Arbitrum,78
+2026-12-13 04:18,11,solana,SOL,Solana,7
+2026-12-13 04:18,12,pi-network,PI,Pi Network,84
+2026-12-13 04:18,13,near,NEAR,NEAR Protocol,23
+2026-12-13 04:18,14,jupiter-exchange-solana,JUP,Jupiter,81
+2026-12-13 04:18,15,avalanche-2,AVAX,Avalanche,29
+2026-12-13 06:13,1,pudgy-penguins,PENGU,Pudgy Penguins,137
+2026-12-13 06:13,2,pi-network,PI,Pi Network,84
+2026-12-13 06:13,3,lighter,LIT,Lighter,92
+2026-12-13 06:13,4,bitcoin,BTC,Bitcoin,1
+2026-12-13 06:13,5,bitway,BTW,Bitway,25
+2026-12-13 06:13,6,monad,MON,Monad,151
+2026-12-13 06:13,7,hyperliquid,HYPE,Hyperliquid,10
+2026-12-13 06:13,8,starknet,STRK,Starknet,116
+2026-12-13 06:13,9,skyai,SKYAI,SkyAI,430
+2026-12-13 06:13,10,aero,AERO,Aero,118
+2026-12-13 06:13,11,solana,SOL,Solana,7
+2026-12-13 06:13,12,pons,PONS,Pons,226
+2026-12-13 06:13,13,litecoin,LTC,Litecoin,24
+2026-12-13 06:13,14,aave,AAVE,Aave,52
+2026-12-13 06:13,15,peaq-2,PEAQ,peaq,364

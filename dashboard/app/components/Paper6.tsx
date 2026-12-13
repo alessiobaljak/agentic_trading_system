@@ -53,7 +53,7 @@ export default function Paper6({ aperta = false }: { aperta?: boolean }) {
             Senza soldi veri e senza ordini: ogni mattina si ricalcolano le regole sui dati pubblici del giorno prima. Dati
             fino al {doc.dati_fino_al ?? '—'}
             {doc.funding_stimato_dal ? `; funding stimato dall'indice del premio dal ${doc.funding_stimato_dal}` : ''}.
-            Verdetto {doc.verdetto ?? 'a 52 settimane'}.
+            {' '}Nessuna attesa fissa: i numeri sono informazione ogni settimana (decisione del 1° novembre 2026).
           </p>
           <table className="tabella-report" style={{ width: "100%", fontSize: 12.5 }}>
             <thead>

@@ -1,0 +1,290 @@
+{
+ "nel_mazzo_di_oggi_204": [
+  "204 A",
+  "204 B"
+ ],
+ "nel_mazzo_186": [
+  "186 A",
+  "186 B"
+ ],
+ "nel_mazzo_184": [
+  "184 A",
+  "184 B"
+ ],
+ "nel_mazzo_F5": [
+  "24 F5",
+  "25 F5+M7",
+  "28 F5+M7+K2",
+  "33 F5+N3",
+  "61 F5T",
+  "86 F5N",
+  "86 F5 120/80",
+  "89 F5C",
+  "92 F5 clima",
+  "179 F5_A",
+  "179 F5_B",
+  "179 F5_C",
+  "178 F5_A",
+  "178 F5_B"
+ ],
+ "come_il_codice": {
+  "famiglie": 215,
+  "in_v": 173,
+  "dev_v": 0.7206383914552965,
+  "serie": 351,
+  "F5": {
+   "p": 0.555470460584536,
+   "t": 3.4170157293166197,
+   "eff": 138,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.56 sotto 0,80",
+   "gruppo_n": 75,
+   "gruppo_primi": [
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "15 F3+M1",
+    "19 P1",
+    "19 P2",
+    "24 F5",
+    "25 F5+M7"
+   ],
+   "p_regola_prima": 0.22779247460703056
+  },
+  "A": {
+   "p": 0.6507205511663416,
+   "t": 3.443118483059066,
+   "eff": 123,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.65 sotto 0,80",
+   "gruppo_n": 75,
+   "gruppo_primi": [
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "15 F3+M1",
+    "19 P1",
+    "19 P2",
+    "24 F5",
+    "25 F5+M7"
+   ],
+   "p_regola_prima": 0.307793760528776
+  },
+  "B": {
+   "p": 0.6293034540017695,
+   "t": 3.3271680364208427,
+   "eff": 119,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.63 sotto 0,80",
+   "gruppo_n": 75,
+   "gruppo_primi": [
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "15 F3+M1",
+    "19 P1",
+    "19 P2",
+    "24 F5",
+    "25 F5+M7"
+   ],
+   "p_regola_prima": 0.25914538112798047
+  }
+ },
+ "pubblicato": {
+  "F5": {
+   "p": 0.5577493795775126,
+   "t": 3.4170157293166197
+  },
+  "A": {
+   "p": 0.6529288805079759,
+   "t": 3.4431184830590666
+  },
+  "B": {
+   "p": 0.6316891186006968,
+   "t": 3.3271680364208427
+  }
+ },
+ "senza_204_F5": {
+  "famiglie": 215,
+  "in_v": 173,
+  "dev_v": 0.7206383914552965,
+  "serie": 350,
+  "A": {
+   "p": 0.6507205511663416,
+   "t": 3.443118483059066,
+   "eff": 123,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.65 sotto 0,80",
+   "gruppo_n": 74,
+   "gruppo_primi": [
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "15 F3+M1",
+    "19 P1",
+    "19 P2",
+    "24 F5",
+    "25 F5+M7"
+   ],
+   "p_regola_prima": 0.3078538331986679
+  },
+  "B": {
+   "p": 0.6293034540017695,
+   "t": 3.3271680364208427,
+   "eff": 119,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.63 sotto 0,80",
+   "gruppo_n": 74,
+   "gruppo_primi": [
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "15 F3+M1",
+    "19 P1",
+    "19 P2",
+    "24 F5",
+    "25 F5+M7"
+   ],
+   "p_regola_prima": 0.2592048971811934
+  }
+ },
+ "mazzo_senza_204_poi_nuove": {
+  "famiglie": 215,
+  "in_v": 173,
+  "dev_v": 0.7206383914552965,
+  "serie": 351,
+  "F5": {
+   "p": 0.555470460584536,
+   "t": 3.4170157293166197,
+   "eff": 138,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.56 sotto 0,80",
+   "gruppo_n": 75,
+   "gruppo_primi": [
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "15 F3+M1",
+    "19 P1",
+    "19 P2",
+    "24 F5",
+    "25 F5+M7"
+   ],
+   "p_regola_prima": 0.22779247460703056
+  },
+  "A": {
+   "p": 0.6507205511663416,
+   "t": 3.443118483059066,
+   "eff": 123,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.65 sotto 0,80",
+   "gruppo_n": 75,
+   "gruppo_primi": [
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "15 F3+M1",
+    "19 P1",
+    "19 P2",
+    "24 F5",
+    "25 F5+M7"
+   ],
+   "p_regola_prima": 0.307793760528776
+  },
+  "B": {
+   "p": 0.6293034540017695,
+   "t": 3.3271680364208427,
+   "eff": 119,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.63 sotto 0,80",
+   "gruppo_n": 75,
+   "gruppo_primi": [
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "15 F3+M1",
+    "19 P1",
+    "19 P2",
+    "24 F5",
+    "25 F5+M7"
+   ],
+   "p_regola_prima": 0.25914538112798047
+  }
+ },
+ "mazzo_fino_alla_24": {
+  "famiglie": 30,
+  "in_v": 29,
+  "dev_v": 0.4818195071779684,
+  "serie": 32,
+  "F5": {
+   "p": 0.961539210320088,
+   "t": 3.4170157293166197,
+   "eff": 138,
+   "esito": "PROMETTENTE",
+   "gruppo_n": 9,
+   "gruppo_primi": [
+    "6 F1",
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "19 P1",
+    "19 P2",
+    "24 F5",
+    "204 F5"
+   ],
+   "p_regola_prima": 0.9700584782956411
+  },
+  "A": {
+   "p": 0.980954735070552,
+   "t": 3.443118483059066,
+   "eff": 123,
+   "esito": "PROMETTENTE",
+   "gruppo_n": 9,
+   "gruppo_primi": [
+    "6 F1",
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "19 P1",
+    "19 P2",
+    "24 F5",
+    "204 F5"
+   ],
+   "p_regola_prima": 0.9913536281552773
+  }
+ },
+ "mazzo_fino_alla_56": {
+  "famiglie": 64,
+  "in_v": 59,
+  "dev_v": 0.728636429813882,
+  "serie": 103,
+  "F5": {
+   "p": 0.724551845675345,
+   "t": 3.4170157293166197,
+   "eff": 138,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.72 sotto 0,80",
+   "gruppo_n": 16,
+   "gruppo_primi": [
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "15 F3+M1",
+    "19 P1",
+    "19 P2",
+    "24 F5",
+    "25 F5+M7"
+   ],
+   "p_regola_prima": 0.7196359697793308
+  },
+  "A": {
+   "p": 0.8051745607821341,
+   "t": 3.443118483059066,
+   "eff": 123,
+   "esito": "PROMETTENTE",
+   "gruppo_n": 16,
+   "gruppo_primi": [
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "15 F3+M1",
+    "19 P1",
+    "19 P2",
+    "24 F5",
+    "25 F5+M7"
+   ],
+   "p_regola_prima": 0.8300882789919853
+  }
+ }
+}

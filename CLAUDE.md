@@ -108,6 +108,9 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
   dei costi; anche i video sono una fonte di idee (`docs/leve_di_profitto.md`, `.claude/agents/strategy-scout.md`). Lo stesso giorno: «si
   parte al 300%»: il conto vero (spento) partirà con F5 al 300%, non al 200% proposto dalla revisione dell'8 dicembre; dopo uno stop
   riparte da solo il lunedì dopo; lo scout cerca idee «almeno due volte al giorno» (giri delle 08:17 e delle 20:17).
+  La sera: «devi per forza trovare qualcosa per fare bene quando il mercato sale, in pratica altre strategie»: priorità alle strategie che
+  guadagnano nei rialzi per un motivo proprio, da affiancare a F5; il periodo chiuso aperto per la prova 205 (F5 + 20% Bitcoin) anche
+  sotto l'esame, per sua scelta.
 
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e

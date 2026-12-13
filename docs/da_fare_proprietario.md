@@ -40,21 +40,25 @@ Tre decisioni dalla revisione dell'8 dicembre (`audits/reports/2026-12-08-F5_300
 - Accettazione scritta di ciò che il 300% sfora (probabilità 0,68 contro 0,80, 3 stop contro 2): data con la scelta del 300% il 12
   dicembre; nella risposta gli è stato ripetuto che sul passato una partenza su quattro tocca lo stop entro un anno.
 
-**Le decisioni per l'accensione, tutte insieme** (revisione del 12 dicembre, `reviews/reports/2026-12-12-conto-vero-ripartenza-e-mancanti.md`,
-sezione «Decisioni per Alessio»): basta un «ok» per prendere le proposte, o il numero da cambiare.
-1. Chi ha la chiave di amministratore di Firebase può scrivere l'approvazione della versione. Proposta: per i soldi veri un'installazione
-   che non esegue da sola il codice del branch, e la chiave di amministratore fuori da GitHub.
-2. Dopo uno stop: si riparte solo sopra il 65% del capitale di partenza (com'è nel bot, più prudente della prova) e solo da 500 USDT in su.
-3. Capitale minimo 500 USDT.
-4. Versamenti e prelievi in proporzione, come le quote di un fondo.
-5. Se Binance rifiuta una chiusura sotto il minimo: il bot si ferma e aspetta il «riparti».
-6. Un prelievo con le posizioni aperte: il bot chiude subito tutto (poi riparte al lunedì).
-7. I pesi restano fermi fino a 7 giorni: basta lo stop sul conto (la prova 187 dice che un tetto per moneta non toglie stop).
-8. Se un blocco copre il lunedì, quella settimana si salta (con un allarme al telefono).
-9. Prima della prima accensione, con stato e Firebase persi, nessuno stop finché il conto non riparte: accettato.
-10. Si parte con circa 1.000 USDT e si misura prima di crescere (sopra 1.000 F5 non è misurata).
-Da sapere: F5 non è mai passata da un conto demo (il demo esegue G1); nessuno stop per singola posizione; i premi di Binance entrano nel
-saldo USDT come un versamento.
+**Le decisioni per l'accensione** (revisione del 12 dicembre, `reviews/reports/2026-12-12-conto-vero-ripartenza-e-mancanti.md`, sezione
+«Decisioni per Alessio»). Risposte del proprietario del 13 dicembre e cosa ne segue:
+1. **Niente copia separata del codice** («non la voglio»): gli sviluppi e i rilasci li gestisce la sessione. Per chiudere il rischio che un
+   lavoro di GitHub possa scrivere l'approvazione della versione, i lavori di GitHub useranno una chiave di Firebase che può **solo leggere**
+   (la chiave piena resta solo sulla macchina, per il bot). Da fare: la sessione (codice e regole), lui pubblica le regole.
+2. **Confermato** (13 dicembre): dopo uno stop si riparte da soli il lunedì dopo, sopra il 65% del capitale e da 500 USDT in su.
+3. **Confermato**: capitale minimo 500 USDT.
+4. **Confermato**: un versamento si aggiunge al capitale alla decisione del lunedì dopo, e il riferimento dello stop sale della stessa cifra.
+5. Spiegato: Binance non accetta ordini sotto circa 5 USDT (il paper simula 10.000 USDT e non ha minimi). Se a conto sotto il minimo una
+   chiusura viene rifiutata, il bot riprova ogni minuto con l'ordine di sola chiusura e lo avvisa; resta la proposta: aspetta il suo
+   «riparti» prima di riaprire. **Da confermare.**
+6. **Deciso**: il valore è sempre il saldo letto da Binance. Un prelievo non chiude niente: il bot usa subito il saldo nuovo e abbassa il
+   riferimento dello stop della stessa cifra, così il prelievo non sembra una perdita. Da fare: la sessione (codice e revisione).
+7. **Va bene così**: le quantità ferme per la settimana sono come nel paper e nelle prove; la protezione è lo stop sul conto.
+8. **Deciso**: la settimana non si salta mai. Se alla decisione del lunedì il bot è bloccato, la esegue appena il blocco finisce, in
+   qualunque giorno. Da fare: la sessione (codice e revisione).
+9. **Deciso** («fai in modo che non accada»): la memoria del bot non si deve perdere: una copia dello stato su Firebase da cui il bot
+   si rimette da solo; e se si perde lo stesso, lo stop resta attivo con il saldo di Binance come nuovo massimo. Da fare: la sessione.
+10. **Confermato**: si parte con circa 1.000 USDT e si misura prima di crescere.
 
 ## Cosa fa la sessione nel frattempo (senza aspettare)
 Le correzioni rimaste per l'accensione (la ripartenza da sola il lunedì dopo uno stop, decisa il 12 dicembre; backlog P36: il secondo prelievo nella stessa settimana, il file del capitale con un prelievo,

@@ -1,0 +1,131 @@
+{
+ "N": 215,
+ "in_v": 173,
+ "famiglia_211A": [
+  "97 CC",
+  "157 A",
+  "157 B",
+  "161 A",
+  "161 B",
+  "211 A",
+  "211 B"
+ ],
+ "famiglia_sharpe": 3.71036626926611,
+ "famiglia_t": 7.42073253853222,
+ "candidate": {
+  "211 A (salvata)": {
+   "sharpe": 4.225594964926274,
+   "annuo_composto": 0.1013190450662953,
+   "per_anno": {
+    "2021": 0.2609004967240134,
+    "2022": 0.017502795179103137,
+    "2023": 0.05505675562510981,
+    "2024": 0.08682682392958463
+   },
+   "autocorrelazione_1": 0.7323867223279574,
+   "autocorrelazione_4": 0.6027897486097837,
+   "ritardi_4": {
+    "t": 4.675227381165368,
+    "settimane_efficaci": 64,
+    "probabilita": 0.999951517825574,
+    "probabilita_famiglia_in_v": 0.9998598045908857
+   },
+   "ritardi_13": {
+    "t": 3.235396249176996,
+    "settimane_efficaci": 30,
+    "probabilita": 0.995911934246731,
+    "probabilita_famiglia_in_v": 0.9931439267531988
+   },
+   "ritardi_26": {
+    "t": 2.820662286554362,
+    "settimane_efficaci": 23,
+    "probabilita": 0.989374925243674,
+    "probabilita_famiglia_in_v": 0.984093001293027
+   },
+   "ritardi_52": {
+    "t": 2.557360932966322,
+    "settimane_efficaci": 19,
+    "probabilita": 0.9814018732593797,
+    "probabilita_famiglia_in_v": 0.9739192971397873
+   }
+  },
+  "conto ritocco ogni lunedi con spese": {
+   "sharpe": 4.03882033754631,
+   "annuo_composto": 0.09564596473058917,
+   "per_anno": {
+    "2021": 0.251843397273116,
+    "2022": 0.011909723091403368,
+    "2023": 0.05163756968807487,
+    "2024": 0.08174054880469628
+   },
+   "autocorrelazione_1": 0.7327394244715139,
+   "autocorrelazione_4": 0.5996489227708801,
+   "ritardi_4": {
+    "t": 4.46930586607613,
+    "settimane_efficaci": 64,
+    "probabilita": 0.9999176736058458,
+    "probabilita_famiglia_in_v": 0.9997565470459924
+   },
+   "ritardi_13": {
+    "t": 3.096534630096499,
+    "settimane_efficaci": 31,
+    "probabilita": 0.9953397713130705,
+    "probabilita_famiglia_in_v": 0.9919546321061908
+   },
+   "ritardi_26": {
+    "t": 2.705106572636773,
+    "settimane_efficaci": 23,
+    "probabilita": 0.9870119024000431,
+    "probabilita_famiglia_in_v": 0.9803534408050149
+   },
+   "ritardi_52": {
+    "t": 2.455956009738314,
+    "settimane_efficaci": 19,
+    "probabilita": 0.9779955510161326,
+    "probabilita_famiglia_in_v": 0.9688629239704237
+   }
+  },
+  "conto banda 45-60%": {
+   "sharpe": 4.063517686146486,
+   "annuo_composto": 0.08883605798230154,
+   "per_anno": {
+    "2021": 0.23207829885746323,
+    "2022": 0.007659940831246992,
+    "2023": 0.05017519304172602,
+    "2024": 0.07804259572359618
+   },
+   "autocorrelazione_1": 0.7445534913043077,
+   "autocorrelazione_4": 0.6022093203347034,
+   "ritardi_4": {
+    "t": 4.455809650410953,
+    "settimane_efficaci": 63,
+    "probabilita": 0.9999085471516681,
+    "probabilita_famiglia_in_v": 0.9997366736090858
+   },
+   "ritardi_13": {
+    "t": 3.086929714359654,
+    "settimane_efficaci": 30,
+    "probabilita": 0.9947496868544706,
+    "probabilita_famiglia_in_v": 0.9911303774386698
+   },
+   "ritardi_26": {
+    "t": 2.7031215154606683,
+    "settimane_efficaci": 23,
+    "probabilita": 0.987085239942103,
+    "probabilita_famiglia_in_v": 0.9805445365932453
+   },
+   "ritardi_52": {
+    "t": 2.455910941641285,
+    "settimane_efficaci": 19,
+    "probabilita": 0.9780997052854564,
+    "probabilita_famiglia_in_v": 0.9691174462442022
+   }
+  }
+ },
+ "confronto_con_file": {
+  "probabilita_file": 0.999951517825574,
+  "probabilita_rifatta": 0.999951517825574,
+  "t_file": 4.675227381165462,
+  "t_rifatto": 4.675227381165368
+ }
+}

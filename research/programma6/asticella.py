@@ -368,6 +368,37 @@ def serie_programma7() -> dict:
         f = p7 / "risultati_centottantottesima" / f"settimane_{v}.csv.gz"  # sviluppo fino al 2024; i riferimenti non contano)
         if f.exists():
             out[f"188 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for n, cartella, varianti in ((216, "risultati_duecentosedicesima", ("A", "B")),             # 214-216: strategy-scout del 13
+                                  (215, "risultati_duecentoquindicesima", ("A", "B")),           # dicembre (periodo di sviluppo fino
+                                  (214, "risultati_duecentoquattordicesima", ("A", "B", "C"))):  # al 2024; i riferimenti non contano)
+        for v in varianti:
+            f = p7 / cartella / f"settimane_{v}.csv.gz"
+            if f.exists():
+                out[f"{n} {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 213: F5 con la misura imparata dai dati (13 dicembre; periodo
+        f = p7 / "risultati_duecentotredicesima" / f"settimane_{v}.csv.gz"  # di sviluppo fino al 2024; il riferimento non conta)
+        if f.exists():
+            out[f"213 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 212: F5 con più peso dove il segnale è più forte (13 dicembre;
+        f = p7 / "risultati_duecentododicesima" / f"settimane_{v}.csv.gz"  # periodo di sviluppo fino al 2024; il riferimento non conta)
+        if f.exists():
+            out[f"212 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 211: il carry a pronti su BTC ed ETH, da solo (12 dicembre;
+        f = p7 / "risultati_duecentoundicesima" / f"settimane_{v}.csv.gz"  # famiglia nuova; periodo di sviluppo fino al 2024)
+        if f.exists():
+            out[f"211 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 210: le monete forti senza la folla del funding, miscela con F5
+        f = p7 / "risultati_duecentodecima" / f"settimane_{v}.csv.gz"  # (12 dicembre; periodo di sviluppo fino al 2024)
+        if f.exists():
+            out[f"210 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 209: Bitcoin ed Ether a volatilità controllata, miscela con F5
+        f = p7 / "risultati_duecentonovesima" / f"settimane_{v}.csv.gz"  # (12 dicembre; periodo di sviluppo fino al 2024)
+        if f.exists():
+            out[f"209 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B"):                                               # 208: la capitolazione dei minatori, miscela con F5 (12 dicembre;
+        f = p7 / "risultati_duecentottesima" / f"settimane_{v}.csv.gz"  # periodo di sviluppo fino al 2024)
+        if f.exists():
+            out[f"208 {v}"] = pd.read_csv(f, index_col=0)["netto"]
     for v in ("A", "B"):                                               # 207: le monete forti nei rialzi, miscela con F5 (12 dicembre;
         f = p7 / "risultati_duecentosettesima" / f"settimane_{v}.csv.gz"  # periodo di sviluppo fino al 2024)
         if f.exists():

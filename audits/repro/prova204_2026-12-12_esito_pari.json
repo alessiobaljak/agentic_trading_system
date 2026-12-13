@@ -1,0 +1,49 @@
+{
+ "lordo_medio_A": 1.6528989566636594,
+ "rapporto_vol": 1.267851972582793,
+ "A_alla_vol_di_F5": {
+  "sharpe": 2.2420372838674876,
+  "annuo": 0.897465773312887,
+  "discesa": -0.22411492977369962,
+  "rialzo": 0.018750420624509687,
+  "condizioni_contro_F5": {
+   "sharpe_sopra_di_0_10": true,
+   "discesa_non_piu_profonda": true,
+   "rialzo_oltre_5_sale": true,
+   "annuo_almeno_80_per_cento": true,
+   "promettente": true,
+   "delta_sharpe": 0.1455697104314786,
+   "quota_annuo": 1.1028331865468344
+  }
+ },
+ "A_al_lordo_200": {
+  "sharpe": 2.2420372838674885,
+  "annuo": 0.8466344780612718,
+  "discesa": -0.2143685667456674,
+  "rialzo": 0.017894771370531668,
+  "condizioni_contro_F5": {
+   "sharpe_sopra_di_0_10": true,
+   "discesa_non_piu_profonda": true,
+   "rialzo_oltre_5_sale": true,
+   "annuo_almeno_80_per_cento": true,
+   "promettente": true,
+   "delta_sharpe": 0.14556971043147948,
+   "quota_annuo": 1.0403701478599006
+  }
+ },
+ "F5_alla_vol_di_A": {
+  "sharpe": 2.0964675734360085,
+  "annuo": 0.6124808989387027,
+  "discesa": -0.2135430506026199,
+  "rialzo": 0.00698484534279848,
+  "condizioni_A_contro_F5_riscalata": {
+   "sharpe_sopra_di_0_10": true,
+   "discesa_non_piu_profonda": true,
+   "rialzo_oltre_5_sale": true,
+   "annuo_almeno_80_per_cento": true,
+   "promettente": true,
+   "delta_sharpe": 0.14556971043147904,
+   "quota_annuo": 1.094901783824995
+  }
+ }
+}

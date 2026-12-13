@@ -1,0 +1,137 @@
+{
+ "impronta_file_potenza": "01f5fb2875f189049015959bf4a3053fef11d0018d3bdff548d297ba1ed2e5a5",
+ "giorni_mancanti_dal_2020_11_01": 0,
+ "segnali_distinti": [
+  {
+   "giorno": "2021-05-17",
+   "giorni_capitolazione": 21
+  },
+  {
+   "giorno": "2021-08-07",
+   "giorni_capitolazione": 65
+  },
+  {
+   "giorno": "2022-07-04",
+   "giorni_capitolazione": 25
+  },
+  {
+   "giorno": "2022-08-19",
+   "giorni_capitolazione": 45
+  },
+  {
+   "giorno": "2023-01-14",
+   "giorni_capitolazione": 48
+  },
+  {
+   "giorno": "2024-06-17",
+   "giorni_capitolazione": 34
+  },
+  {
+   "giorno": "2024-07-23",
+   "giorni_capitolazione": 34
+  }
+ ],
+ "n_segnali": 7,
+ "A": {
+  "settimane_in_posizione": 90,
+  "operazioni": 5,
+  "elenco": [
+   {
+    "segnale": "2021-05-17",
+    "ingresso": "2021-05-24",
+    "settimane": 2,
+    "uscita": "M30 sotto M60"
+   },
+   {
+    "segnale": "2021-08-07",
+    "ingresso": "2021-08-09",
+    "settimane": 26,
+    "uscita": "26 settimane"
+   },
+   {
+    "segnale": "2022-07-04",
+    "ingresso": null,
+    "settimane": 0,
+    "uscita": "nessun ingresso"
+   },
+   {
+    "segnale": "2022-08-19",
+    "ingresso": "2022-08-22",
+    "settimane": 14,
+    "uscita": "M30 sotto M60"
+   },
+   {
+    "segnale": "2023-01-14",
+    "ingresso": "2023-01-16",
+    "settimane": 26,
+    "uscita": "26 settimane"
+   },
+   {
+    "segnale": "2024-06-17",
+    "ingresso": null,
+    "settimane": 0,
+    "uscita": "nessun ingresso"
+   },
+   {
+    "segnale": "2024-07-23",
+    "ingresso": "2024-07-29",
+    "settimane": 22,
+    "uscita": "fine dei dati"
+   }
+  ],
+  "quota_in_posizione_anche_205B": 0.6444444444444445
+ },
+ "B": {
+  "settimane_in_posizione": 86,
+  "operazioni": 4,
+  "elenco": [
+   {
+    "segnale": "2021-05-17",
+    "ingresso": null,
+    "settimane": 0,
+    "uscita": "nessun ingresso"
+   },
+   {
+    "segnale": "2021-08-07",
+    "ingresso": "2021-08-09",
+    "settimane": 26,
+    "uscita": "26 settimane"
+   },
+   {
+    "segnale": "2022-07-04",
+    "ingresso": null,
+    "settimane": 0,
+    "uscita": "nessun ingresso"
+   },
+   {
+    "segnale": "2022-08-19",
+    "ingresso": "2022-09-05",
+    "settimane": 12,
+    "uscita": "M30 sotto M60"
+   },
+   {
+    "segnale": "2023-01-14",
+    "ingresso": "2023-01-16",
+    "settimane": 26,
+    "uscita": "26 settimane"
+   },
+   {
+    "segnale": "2024-06-17",
+    "ingresso": null,
+    "settimane": 0,
+    "uscita": "nessun ingresso"
+   },
+   {
+    "segnale": "2024-07-23",
+    "ingresso": "2024-07-29",
+    "settimane": 22,
+    "uscita": "fine dei dati"
+   }
+  ],
+  "quota_in_posizione_anche_205B": 0.6744186046511628
+ },
+ "cancello_ok": {
+  "A": true,
+  "B": true
+ }
+}

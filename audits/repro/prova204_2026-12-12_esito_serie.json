@@ -1,0 +1,195 @@
+{
+ "settimane": 208,
+ "primo": "2021-01-04",
+ "ultimo_lunedi": "2024-12-23",
+ "ultimo_giorno": "2024-12-29",
+ "indice_lunedi": true,
+ "doppioni": 0,
+ "settimane_mancanti": 0,
+ "diff_max_salvata_A": 1.0408340855860843e-16,
+ "diff_max_salvata_B": 9.71445146547012e-17,
+ "misure": {
+  "F5": {
+   "settimane": 208,
+   "rendimento_composto": 9.82281738671205,
+   "annuo_composto": 0.8137819792338776,
+   "discesa_max": -0.2665931100240435,
+   "durata_discesa_max_settimane": 37,
+   "sharpe_52": 2.096467573436009,
+   "sortino_52": 3.8959368327475667,
+   "per_anno_composto": {
+    "2021": 2.166279462434128,
+    "2022": 0.36527317077748855,
+    "2023": 0.3346271104875662,
+    "2024": 0.875908228071453
+   },
+   "per_anno_somma52": {
+    "2021": 1.24986537988972,
+    "2022": 0.3310621052424987,
+    "2023": 0.3184392787470024,
+    "2024": 0.6814921247658452
+   },
+   "settimane_positive": 0.6201923076923077
+  },
+  "A": {
+   "settimane": 208,
+   "rendimento_composto": 6.789267044214201,
+   "annuo_composto": 0.6706064288067222,
+   "discesa_max": -0.17857432795679717,
+   "durata_discesa_max_settimane": 36,
+   "sharpe_52": 2.2420372838674876,
+   "sortino_52": 4.719378895491311,
+   "per_anno_composto": {
+    "2021": 1.7999228590282264,
+    "2022": 0.2301215350015744,
+    "2023": 0.3257161753874154,
+    "2024": 0.7058936410820607
+   },
+   "per_anno_somma52": {
+    "2021": 1.092021355258822,
+    "2022": 0.21841033029670337,
+    "2023": 0.30081030818340887,
+    "2024": 0.5657177087521927
+   },
+   "settimane_positive": 0.6057692307692307
+  },
+  "B": {
+   "settimane": 208,
+   "rendimento_composto": 4.923348791033564,
+   "annuo_composto": 0.5600618856778561,
+   "discesa_max": -0.12483861767167814,
+   "durata_discesa_max_settimane": 35,
+   "sharpe_52": 2.1968350592640324,
+   "sortino_52": 5.047701092293387,
+   "per_anno_composto": {
+    "2021": 1.5126307451953402,
+    "2022": 0.13541676637272815,
+    "2023": 0.31521473108957565,
+    "2024": 0.5786529636015445
+   },
+   "per_anno_somma52": {
+    "2021": 0.9736383367856485,
+    "2022": 0.13392149908735693,
+    "2023": 0.2875885802607137,
+    "2024": 0.47888689674195334
+   },
+   "settimane_positive": 0.6009615384615384
+  },
+  "tendenza": {
+   "settimane": 208,
+   "rendimento_composto": 0.38349777515428385,
+   "annuo_composto": 0.08453760758089901,
+   "discesa_max": -0.43310190447666264,
+   "durata_discesa_max_settimane": 190,
+   "sharpe_52": 0.4051549157896404,
+   "sortino_52": 0.6435639313804582,
+   "per_anno_composto": {
+    "2021": 0.3401063371101656,
+    "2022": -0.21310849117239217,
+    "2023": 0.2357435290111345,
+    "2024": 0.061685779333890745
+   },
+   "per_anno_somma52": {
+    "2021": 0.4606452567352304,
+    "2022": -0.23219676948647777,
+    "2023": 0.23029442592903465,
+    "2024": 0.10262004469758251
+   },
+   "settimane_positive": 0.4519230769230769
+  }
+ },
+ "tabella_bitcoin": {
+  "F5": {
+   "rialzo_oltre_5": {
+    "settimane": 52,
+    "guadagno_medio": 0.008855749946052788,
+    "quota_positive": 0.6346153846153846
+   },
+   "ribasso_oltre_5": {
+    "settimane": 40,
+    "guadagno_medio": 0.029016482497084106,
+    "quota_positive": 0.8
+   },
+   "altre": {
+    "settimane": 116,
+    "guadagno_medio": 0.008273280961784108,
+    "quota_positive": 0.5517241379310345
+   }
+  },
+  "A": {
+   "rialzo_oltre_5": {
+    "settimane": 52,
+    "guadagno_medio": 0.014789124464043256,
+    "quota_positive": 0.6730769230769231
+   },
+   "ribasso_oltre_5": {
+    "settimane": 40,
+    "guadagno_medio": 0.015297266894486622,
+    "quota_positive": 0.725
+   },
+   "altre": {
+    "settimane": 116,
+    "guadagno_medio": 0.006862366849839763,
+    "quota_positive": 0.5344827586206896
+   }
+  },
+  "B": {
+   "rialzo_oltre_5": {
+    "settimane": 52,
+    "guadagno_medio": 0.019239155352536116,
+    "quota_positive": 0.7692307692307693
+   },
+   "ribasso_oltre_5": {
+    "settimane": 40,
+    "guadagno_medio": 0.005007855192538506,
+    "quota_positive": 0.6
+   },
+   "altre": {
+    "settimane": 116,
+    "guadagno_medio": 0.005804181265881503,
+    "quota_positive": 0.5258620689655172
+   }
+  },
+  "tendenza": {
+   "rialzo_oltre_5": {
+    "settimane": 52,
+    "guadagno_medio": 0.03852262253600514,
+    "quota_positive": 0.9230769230769231
+   },
+   "ribasso_oltre_5": {
+    "settimane": 40,
+    "guadagno_medio": -0.03957959551590334,
+    "quota_positive": 0.025
+   },
+   "altre": {
+    "settimane": 116,
+    "guadagno_medio": 0.0012187104020623793,
+    "quota_positive": 0.3879310344827586
+   }
+  }
+ },
+ "condizioni": {
+  "A": {
+   "sharpe_sopra_di_0_10": true,
+   "discesa_non_piu_profonda": true,
+   "rialzo_oltre_5_sale": true,
+   "annuo_almeno_80_per_cento": true,
+   "promettente": true,
+   "delta_sharpe": 0.1455697104314786,
+   "quota_annuo": 0.8240615372658585
+  },
+  "B": {
+   "sharpe_sopra_di_0_10": true,
+   "discesa_non_piu_profonda": true,
+   "rialzo_oltre_5_sale": true,
+   "annuo_almeno_80_per_cento": false,
+   "promettente": false,
+   "delta_sharpe": 0.10036748582802346,
+   "quota_annuo": 0.6882210468768523
+  }
+ },
+ "diff_max_con_pubblicato": 5.204170427930421e-18,
+ "correlazione_F5_tendenza": -0.19037712117333755,
+ "correlazione_F5_bitcoin": -0.151797522494778,
+ "correlazione_tendenza_bitcoin": 0.6508102021047067
+}

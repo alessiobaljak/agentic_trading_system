@@ -1,0 +1,143 @@
+{
+ "commit": "5d4cc0e",
+ "settimane": 100,
+ "primo_lunedi": 20094,
+ "ultimo_lunedi": 20787,
+ "ultimo_giorno_dati": 20797,
+ "controllo_F5_vs_sviluppo_max_diff": 9.71445146547012e-17,
+ "misure": {
+  "F5": {
+   "settimane": 100,
+   "rendimento_composto": 1.6748509216410365,
+   "annuo_composto": 0.6679989880554953,
+   "discesa_max": -0.173445268101321,
+   "sharpe_52": 2.125466073056619,
+   "asimmetria": -0.33626444020997037,
+   "curtosi": 3.22025215827451,
+   "per_anno_composto": {
+    "2025": 0.621378856048131,
+    "2026": 0.6497383764832032
+   }
+  },
+  "A": {
+   "settimane": 100,
+   "rendimento_composto": 0.941811992771495,
+   "annuo_composto": 0.41210741355934255,
+   "discesa_max": -0.1688862278408232,
+   "sharpe_52": 1.6735831896405382,
+   "asimmetria": -0.1549501909574915,
+   "curtosi": 4.519383402083511,
+   "per_anno_composto": {
+    "2025": 0.4639436755977224,
+    "2026": 0.326425343501457
+   }
+  },
+  "B": {
+   "settimane": 100,
+   "rendimento_composto": 1.1102424719651522,
+   "annuo_composto": 0.474527331749679,
+   "discesa_max": -0.16589761599559671,
+   "sharpe_52": 1.9231896518328158,
+   "asimmetria": -0.36063255740554656,
+   "curtosi": 4.224960576259807,
+   "per_anno_composto": {
+    "2025": 0.4823795883319031,
+    "2026": 0.42355068065917756
+   }
+  },
+  "quota_A": {
+   "settimane": 100,
+   "rendimento_composto": -0.5660646670014634,
+   "annuo_composto": -0.3521700722873945,
+   "discesa_max": -0.6400986524471519,
+   "sharpe_52": -0.7636254705067315,
+   "asimmetria": 0.04386877634096226,
+   "curtosi": 6.104187193062405,
+   "per_anno_composto": {
+    "2025": -0.11624535229273747,
+    "2026": -0.5089866467754354
+   }
+  },
+  "quota_B": {
+   "settimane": 100,
+   "rendimento_composto": -0.24910850900884107,
+   "annuo_composto": -0.13841102080809808,
+   "discesa_max": -0.383784920959634,
+   "sharpe_52": -0.5671594668567863,
+   "asimmetria": -0.23864618184302444,
+   "curtosi": 8.936489735988902,
+   "per_anno_composto": {
+    "2025": -0.013725839544739937,
+    "2026": -0.2386584571529783
+   }
+  }
+ },
+ "tabella_bitcoin": {
+  "F5": {
+   "rialzo_oltre_5": {
+    "settimane": 13,
+    "guadagno_medio": 0.011965338872010536
+   },
+   "ribasso_oltre_5": {
+    "settimane": 16,
+    "guadagno_medio": 0.007766893243376141
+   },
+   "altre": {
+    "settimane": 71,
+    "guadagno_medio": 0.010871618582329585
+   }
+  },
+  "A": {
+   "rialzo_oltre_5": {
+    "settimane": 13,
+    "guadagno_medio": 0.02777831074339596
+   },
+   "ribasso_oltre_5": {
+    "settimane": 16,
+    "guadagno_medio": -0.012829640817526551
+   },
+   "altre": {
+    "settimane": 71,
+    "guadagno_medio": 0.007838289137948559
+   }
+  },
+  "B": {
+   "rialzo_oltre_5": {
+    "settimane": 13,
+    "guadagno_medio": 0.015585650482916841
+   },
+   "ribasso_oltre_5": {
+    "settimane": 16,
+    "guadagno_medio": 0.00282375406969937
+   },
+   "altre": {
+    "settimane": 71,
+    "guadagno_medio": 0.007685138893594683
+   }
+  }
+ },
+ "condizioni": {
+  "A": {
+   "1_sharpe_sopra_di_0_10": false,
+   "2_discesa_non_piu_profonda": true,
+   "3_rialzo_oltre_5_sale": true,
+   "4_annuo_almeno_80_per_cento": false,
+   "5_ogni_anno_positivo": true,
+   "6_senza_settimana_migliore_sopra_F5": false,
+   "tutte": false
+  },
+  "B": {
+   "1_sharpe_sopra_di_0_10": false,
+   "2_discesa_non_piu_profonda": true,
+   "3_rialzo_oltre_5_sale": true,
+   "4_annuo_almeno_80_per_cento": false,
+   "5_ogni_anno_positivo": true,
+   "6_senza_settimana_migliore_sopra_F5": false,
+   "tutte": false
+  }
+ },
+ "correlazione_F5_quota": {
+  "A": -0.03032659098312028,
+  "B": 0.09524902482327553
+ }
+}

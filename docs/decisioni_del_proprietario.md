@@ -286,6 +286,39 @@ meglio cambiare tutte le strategie attuali a 300%? Come se fino a ieri era 200 e
   resta su F5 al 300%: il codice lo fa già, perché legge i pesi del paper di F5. Ha chiesto poi cosa succederebbe aprendolo subito con 250
   dollari: oggi non partirebbe (minimo di 500 USDT nel codice, ancora da confermare da lui) e mancano i passi dell'accensione.
 
+## 13 dicembre 2026, mattina: il carry di Bitcoin ed Ether diventa una strategia a parte
+Alla domanda se portare avanti il funding incassato su Bitcoin ed Ether coperto a pronti (prova 211, variante A: +10,1% l'anno sul
+capitale, ogni anno positivo, discesa −0,5%, esame 1,00; «no» per la condizione scritta della miscela con F5), il proprietario: «si porta
+avanti come strategia a parte eth e BTC». Cosa cambia: la variante A della 211 segue il flusso di una strategia nuova, da sola e non in
+miscela con F5: revisione di backtest-auditor → se PASS, periodo chiuso aperto una volta (`research/VAULT.md`, regola 4) → se regge, paper
+(lo decide la sessione principale) → demo e soldi veri solo con il suo ok.
+Poi, dopo la revisione (FAIL del calcolo: margine non simulato; dal 2022 circa +5% l'anno, +2,6% senza l'interesse fisso di Binance, quasi
+come l'interesse sulla garanzia scartato il 12 dicembre; il bot non sa comprare a pronti), il proprietario: «lasciala stare, avanti con le
+altre strategie». Il carry è chiuso.
+
+## 13 dicembre 2026: le decisioni per il conto vero (1, 4, 6, 7, 8)
+Le parole del proprietario sulle dieci decisioni: «punto 8 [...] non è accettabile che la settimana si salti, dobbiamo nel caso fare in
+modo che il bot non sia mai bloccato»; «7 quantità ferme per una settimana, perché dovrebbe essere un problema in live e non sul paper?»;
+«6 [...] il valore deve essere sempre il disponibile su binance non un valore che dici tu al bot [...] l'unico valore è che si parte con
+1000»; «4 [...] se verso più soldi il lunedì dopo questi verranno usati come nuovo base corretto?»; «1 non capisco la copia del codice e
+non la voglio [...] non sei tu che gestisci gli sviluppi e rilasci?». Cosa cambia (`docs/da_fare_proprietario.md`):
+* 8: la decisione del lunedì si esegue appena un blocco finisce, mai saltata.
+* 7: le quantità ferme restano (come paper e prove).
+* 6: il valore è sempre il saldo di Binance; un prelievo abbassa il riferimento dello stop della stessa cifra, senza chiudere niente.
+* 4: confermato, il versamento entra al lunedì dopo come capitale nuovo.
+* 1: niente copia separata; i lavori di GitHub avranno una chiave di Firebase di sola lettura.
+
+## 12 dicembre 2026, sera: strategie per quando il mercato sale; il periodo chiuso aperto per la 205
+Le parole del proprietario: «ho capito che la migliore è F5 ma voglio trovare altre perché quando il mercato sale questa strategia non
+performa come quando scende» (misura: F5 +2,75% a settimana quando Bitcoin scende oltre il 5%, +0,51% quando sale oltre il 5%). Poi, sulla
+miscela F5 + 20% Bitcoin (prova 205: PASS tecnico, esame 0,66 e 0,69 sotto 0,80, miglioramento che viene dal rialzo di Bitcoin): «si apri
+lo stesso così vediamo come va... devi per forza trovare qualcosa per fare bene quando il mercato sale, in pratica altre strategie».
+Cosa cambia:
+* Il periodo chiuso (2025-settembre 2026) si apre per la prova 205 anche se l'esame non la promuove (`research/vault/aperture.json`):
+  eccezione del proprietario a `research/VAULT.md` regola 4, solo per questa prova.
+* La ricerca ha una priorità in più: strategie che guadagnino quando il mercato sale, per un motivo proprio (non solo perché Bitcoin sale),
+  da affiancare a F5.
+
 ## 12 dicembre 2026, pomeriggio: «voglio maggiori risultati»
 Le parole del proprietario: «voglio maggiori risultati, non ti stai impegnando a fondo a mio avviso». Cosa cambia: sempre tre prove in
 calcolo insieme, rilanciate appena una finisce (non solo nei giri delle 08:17 e delle 20:17); il conto vero con F5 si porta fino in fondo

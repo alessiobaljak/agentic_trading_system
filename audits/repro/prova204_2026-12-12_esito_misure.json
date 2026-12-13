@@ -1,0 +1,96 @@
+{
+ "F5": {
+  "quota_log_5_settimane_migliori": 0.2795833525678592,
+  "quota_log_3_mesi_migliori": 0.35045620634811836,
+  "mesi_migliori": [
+   "2024-12",
+   "2021-03",
+   "2021-04"
+  ],
+  "composto_senza_5_migliori": 4.561039672134185,
+  "settimana_peggiore": -0.1468433311652136,
+  "settimana_peggiore_lunedi": "2024-02-26",
+  "settimana_migliore": 0.1866234549631783
+ },
+ "A": {
+  "quota_log_5_settimane_migliori": 0.2872848541238616,
+  "quota_log_3_mesi_migliori": 0.3637332060404479,
+  "mesi_migliori": [
+   "2024-11",
+   "2021-03",
+   "2021-04"
+  ],
+  "composto_senza_5_migliori": 3.318999209175482,
+  "settimana_peggiore": -0.09593390193178722,
+  "settimana_peggiore_lunedi": "2024-02-26",
+  "settimana_migliore": 0.17134589931380267
+ },
+ "tendenza": {
+  "quota_log_5_settimane_migliori": 2.343937140687769,
+  "quota_log_3_mesi_migliori": 1.8828779810903657,
+  "mesi_migliori": [
+   "2021-02",
+   "2024-02",
+   "2024-11"
+  ],
+  "composto_senza_5_migliori": -0.35355168951490956,
+  "settimana_peggiore": -0.2279146684509628,
+  "settimana_peggiore_lunedi": "2021-02-22",
+  "settimana_migliore": 0.2924225749985936
+ },
+ "clima_def": "Bitcoin dalla domenica di 13 settimane prima alla domenica prima del lunedi': rialzo > +15%, ribasso < -15%",
+ "clima": {
+  "rialzo": {
+   "settimane": 93,
+   "F5": {
+    "media_52": 1.0011840422566043,
+    "sharpe": 2.5647033976142533
+   },
+   "A": {
+    "media_52": 0.8983982043033338,
+    "sharpe": 2.9357033092357847
+   },
+   "tendenza": {
+    "media_52": 0.487254852490252,
+    "sharpe": 1.0289449931475931
+   }
+  },
+  "ribasso": {
+   "settimane": 48,
+   "F5": {
+    "media_52": 0.3740199871948176,
+    "sharpe": 1.6645904491180494
+   },
+   "A": {
+    "media_52": 0.29365679718565035,
+    "sharpe": 1.6953305039375852
+   },
+   "tendenza": {
+    "media_52": -0.02779596285101856,
+    "sharpe": -0.19305881554119117
+   }
+  },
+  "laterale": {
+   "settimane": 67,
+   "F5": {
+    "media_52": 0.34539681931832833,
+    "sharpe": 1.675829585423333
+   },
+   "A": {
+    "media_52": 0.2321693323047364,
+    "sharpe": 1.4203256542248797
+   },
+   "tendenza": {
+    "media_52": -0.2207406157496316,
+    "sharpe": -1.0674418564323638
+   }
+  }
+ },
+ "tendenza_esposizione": {
+  "media": 0.26449478331829657,
+  "quota_giorni_in_contanti": 0.06023271731690623,
+  "massima": 0.9552599119781384,
+  "monete_medie": 10.121834360027378
+ },
+ "F5_monete_medie": 49.21153846153846
+}

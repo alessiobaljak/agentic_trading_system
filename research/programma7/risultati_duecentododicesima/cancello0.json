@@ -1,0 +1,30 @@
+{
+ "settimane": 208,
+ "A": {
+  "distanza_media_da_F5_tutte_le_settimane": 0.3485689598766943,
+  "distanza_media_settimane_con_posizioni": 0.3485689598766943,
+  "monete_lungo_medie": 24.629807692307693,
+  "monete_corto_medie": 24.58173076923077,
+  "giro_medio_settimanale_peso": 1.6938620991379594
+ },
+ "B": {
+  "distanza_media_da_F5_tutte_le_settimane": 0.224116123891724,
+  "distanza_media_settimane_con_posizioni": 0.224116123891724,
+  "monete_lungo_medie": 24.629807692307693,
+  "monete_corto_medie": 24.58173076923077,
+  "giro_medio_settimanale_peso": 1.5678171558941292
+ },
+ "F5": {
+  "monete_lungo_medie": 24.629807692307693,
+  "monete_corto_medie": 24.58173076923077,
+  "giro_medio_settimanale_peso": 1.3274344620011154
+ },
+ "somma_lati_ok": true,
+ "stesse_monete_di_F5": true,
+ "esito": "passa",
+ "nota": "esito FERMA se almeno una variante e' sotto il 5%; sotto, esito per variante",
+ "per_variante": {
+  "A": "passa",
+  "B": "passa"
+ }
+}

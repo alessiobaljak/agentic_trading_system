@@ -1,0 +1,46 @@
+{
+ "fonte_filtri": "Binance, /fapi/v1/exchangeInfo del conto vero (www.binance.com), riletto il 6 dicembre 2026 (ora del listino 5 dicembre 02:54 UTC): 522 perpetui in USDT in negoziazione, tutti identici alla copia del 6 novembre (nessuna moneta nuova, nessuna sparita, nessun filtro cambiato). Dati pubblici, senza chiavi. Prima: Binance, /fapi/v1/exchangeInfo del conto vero (www.binance.com), 6 novembre 2026 alle 06:00 UTC circa; copia di research/programma7/risultati_ottantaseiesima/filtri_binance_2026-11-06.json. Dati pubblici, senza chiavi.",
+ "capitale_1000": {
+  "parte_tendenza": 200.0,
+  "ordini": 2409,
+  "ordini_sotto_minimo_non_chiusure": 1625,
+  "quota_ordini_sotto": 0.6745537567455375,
+  "quota_valore_sotto": 0.6187666964192491,
+  "posizioni_giorno": 16868,
+  "posizioni_sotto_minimo": 13407,
+  "quota_posizioni_sotto": 0.7948185914156983
+ },
+ "capitale_3000": {
+  "parte_tendenza": 600.0,
+  "ordini": 2409,
+  "ordini_sotto_minimo_non_chiusure": 649,
+  "quota_ordini_sotto": 0.2694063926940639,
+  "quota_valore_sotto": 0.25626363446804484,
+  "posizioni_giorno": 16868,
+  "posizioni_sotto_minimo": 6294,
+  "quota_posizioni_sotto": 0.3731325586910126
+ },
+ "monete_senza_filtro_nel_file": [
+  "BAKEUSDT",
+  "BLZUSDT",
+  "BNXUSDT",
+  "EOSUSDT",
+  "FTMUSDT",
+  "LINAUSDT",
+  "LRCUSDT",
+  "LUNAUSDT",
+  "MATICUSDT",
+  "MKRUSDT",
+  "OCEANUSDT",
+  "OMGUSDT",
+  "REEFUSDT",
+  "RNDRUSDT",
+  "SRMUSDT",
+  "STMXUSDT",
+  "STORJUSDT",
+  "SXPUSDT",
+  "TOMOUSDT",
+  "UNFIUSDT",
+  "WAVESUSDT"
+ ]
+}

@@ -1,8 +1,8 @@
 # La misura dei fatti gravi (idea 158)
 
-Regole: `research/notizie/FATTI_GRAVI.md`, punti 6-8. Script: `research/notizie/fatti_gravi_misura.py`. Generato il 2026-12-12T13:37:57+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (file giornalieri, impronte in `misura.json`).
+Regole: `research/notizie/FATTI_GRAVI.md`, punti 6-8. Script: `research/notizie/fatti_gravi_misura.py`. Generato il 2026-12-13T04:21:32+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (file giornalieri, impronte in `misura.json`).
 
-**Esito: IN CORSO.** Casi segnati 32, contati (senza i ripetuti nei 7 giorni) 28, con i 7 giorni completi 19. Media netta a 7 giorni +1.82%, t sui casi 0.51, t con i giorni insieme 0.82 (11 giorni), direzione giusta 13/19 (+68%), soglia del t di oggi 2.57 (da 15 casi; a 40 casi 2). Prima dei 40 casi non si dice mai «non serve».
+**Esito: IN CORSO.** Casi segnati 34, contati (senza i ripetuti nei 7 giorni) 30, con i 7 giorni completi 19. Media netta a 7 giorni +1.82%, t sui casi 0.51, t con i giorni insieme 0.82 (11 giorni), direzione giusta 13/19 (+68%), soglia del t di oggi 2.57 (da 15 casi; a 40 casi 2). Prima dei 40 casi non si dice mai «non serve».
 
 ## Per orizzonte (casi contati, rendimento netto: segno girato per «giù», meno il Bitcoin, spese tolte)
 
@@ -63,6 +63,8 @@ Rendimenti netti. «Partenza» = prima ora intera dopo il commit. «n/c» = oriz
 | 2026-12-08 | NEARUSDT | su | 1 | 17 | 12-08 05:00 | 77f1e15 | -4.32% | -10.21% | n/c | ripetuto (già il 2026-12-05): non conta; aggiunto da una correzione |
 | 2026-12-08 | STRKUSDT | su | 1 | 20 | 12-08 05:00 | 77f1e15 | -26.56% | -27.19% | n/c | aggiunto da una correzione |
 | 2026-12-12 | ATOMUSDT | su | 1 | 12.4 | 12-12 05:00 | 7c66393 | n/c | n/c | n/c |  |
+| 2026-12-13 | BABYUSDT | giù | 1 | 9.4 | 12-13 05:00 | f12c300 | n/c | n/c | n/c |  |
+| 2026-12-13 | CFXUSDT | giù | 1 | 2.9 | 12-13 05:00 | f12c300 | n/c | n/c | n/c |  |
 
 ## Come ho letto le regole (scelte da controllare)
 

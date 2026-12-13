@@ -1,0 +1,89 @@
+{
+ "F5": {
+  "quota_5_settimane_migliori": 0.2765301772710128,
+  "quota_3_mesi_migliori": 0.3422963142366843,
+  "mesi_migliori": [
+   "2021-04",
+   "2021-03",
+   "2024-12"
+  ],
+  "esposizione_lorda_media": null,
+  "clima": {
+   "rialzo_oltre_5": {
+    "settimane": 52,
+    "media": 0.008855749946052788,
+    "positive": 0.6346153846153846
+   },
+   "ribasso_oltre_5": {
+    "settimane": 40,
+    "media": 0.029016482497084106,
+    "positive": 0.8
+   },
+   "laterale": {
+    "settimane": 116,
+    "media": 0.008273280961784108,
+    "positive": 0.5517241379310345
+   }
+  }
+ },
+ "A": {
+  "quota_5_settimane_migliori": 0.258706693436354,
+  "quota_3_mesi_migliori": 0.33552043872612697,
+  "mesi_migliori": [
+   "2021-04",
+   "2021-03",
+   "2024-11"
+  ],
+  "esposizione_lorda_media": null,
+  "miglioramento_somma": -0.27348896756294777,
+  "quota_del_miglioramento_5_settimane_migliori_della_differenza": -0.9919630395194373,
+  "settimane_lunghe": 208,
+  "clima": {
+   "rialzo_oltre_5": {
+    "settimane": 52,
+    "media": 0.02935905183168891,
+    "positive": 0.8076923076923077
+   },
+   "ribasso_oltre_5": {
+    "settimane": 40,
+    "media": 0.0010523083881897714,
+    "positive": 0.425
+   },
+   "laterale": {
+    "settimane": 116,
+    "media": 0.006367300778506071,
+    "positive": 0.5258620689655172
+   }
+  }
+ },
+ "B": {
+  "quota_5_settimane_migliori": 0.2600831392148219,
+  "quota_3_mesi_migliori": 0.3359887874443781,
+  "mesi_migliori": [
+   "2021-04",
+   "2021-03",
+   "2024-11"
+  ],
+  "esposizione_lorda_media": null,
+  "miglioramento_somma": -0.3665559637890374,
+  "quota_del_miglioramento_5_settimane_migliori_della_differenza": -0.7401078534761191,
+  "settimane_lunghe": 118,
+  "clima": {
+   "rialzo_oltre_5": {
+    "settimane": 52,
+    "media": 0.02015416986830189,
+    "positive": 0.75
+   },
+   "ribasso_oltre_5": {
+    "settimane": 40,
+    "media": 0.011132764448833123,
+    "positive": 0.625
+   },
+   "laterale": {
+    "settimane": 116,
+    "media": 0.0062153061530259126,
+    "positive": 0.5172413793103449
+   }
+  }
+ }
+}

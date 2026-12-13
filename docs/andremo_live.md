@@ -1515,3 +1515,28 @@ il funding segue di più il prezzo e non lascia guadagno. Il progetto 2 è chius
 - **12 dic 2026, giro delle 16:17**: raccolta (24 fonti su 25, 55 articoli), controlli in avanti (niente di nuovo), test di GitHub verdi (26ea19a, anche il commit della ripartenza da sola), battito 16:12, monitor e stato lanciati.
 - **12 dic 2026, sera**: prove 201 (funding nelle 2 ore del regolamento), 202 (ore piene contro fine settimana), 203 (giorno della settimana, fermata dalle spese): tutte no. In giornata 21 prove (183-203), nessuna passa. Capito: anche la struttura oraria dei perpetui (regolamenti, sessioni) non dà un vantaggio che regga alle spese.
 - **12 dic 2026, sera**: richiesta del proprietario (F5 rende poco quando il mercato sale): prove 204-207. Tre miscele di F5 con una parte lunga sul mercato sono promettenti sullo sviluppo: 204 A (80% F5 + 20% tendenza in acquisto, Sharpe 2,24, discesa −17,9%), 205 A e B (80% F5 + 20% Bitcoin, sempre o sopra la media dei 100 giorni: Sharpe 2,25 e 2,29, discesa −16,4%), 207 A e B (75% F5 + 25% monete forti: Sharpe 2,24 e 2,29, discesa −13,9%); F5 da sola 2,10 e −26,7%. La 206 (F5 senza lato venduto nei rialzi) no. Capito: F5 è corta sul mercato (correlazione −0,18 con Bitcoin), quindi una piccola parte lunga la bilancia; il guadagno sta nei pesi bassi (al 35-40% si perde). Revisori al lavoro su 204 e 205.
+- **12 dic 2026, giro delle 20:17**: raccolta (24 fonti su 25, 49 articoli), controlli in avanti (niente di nuovo), test di GitHub verdi (1dfe446), battito 20:14, monitor e stato lanciati. Periodo chiuso aperto per la prova 205 (decisione del proprietario); scout delle 20:17 sulle strategie per i rialzi con un motivo proprio.
+- **12 dic 2026, sera**: prova 205 sul periodo chiuso (aperto per decisione del proprietario): **bocciata**. Nel 2025-2026 F5 da sola fa +66,8% l'anno, Sharpe 2,13, discesa −17,3%; con il 20% di Bitcoin +41-48%, Sharpe 1,67-1,92. Capito: F5 regge anche sul periodo mai visto (2,13 contro 2,10 dello sviluppo); la quota di Bitcoin aiutava solo negli anni di grande rialzo.
+- **12 dic 2026, notte**: prove 208-210 (strategie per i rialzi con la condizione «a mercato fermo»): tutte no. Capito: tutte le strategie che guadagnano nei rialzi provate oggi (204-210) guadagnano solo perché il mercato sale; tolto il rendimento di Bitcoin, nessuna ha un guadagno suo (t sotto 1). Nel 2025-2026 F5 da sola ha fatto meglio di ogni miscela (prova 205 sul periodo chiuso).
+- **12 dic 2026, notte**: prova 211 (il funding incassato su Bitcoin ed Ether coperto a pronti, idea 40 riaperta): **no per la condizione scritta** (correlazione con Bitcoin 0,29; in miscela non aiuta nei rialzi), ma il carry da solo passa l'esame: +10,1% l'anno sul capitale, 2021 +26%, discesa −0,5%, t 4,68. Capito: è l'unica cosa trovata oggi che guadagna di più negli anni di rialzo senza scommettere sul prezzo; piccola rispetto a F5.
+- **13 dic 2026, giro delle 00:17**: raccolta (24 fonti su 25, 30 articoli), controlli in avanti (niente di nuovo), test di GitHub verdi (82b5c58), battito 00:17, monitor e stato lanciati.
+- **13 dic 2026, giro delle 04:17**: raccolta (24 fonti su 25, 24 articoli); fatti gravi: due sì (CFX giù per il blocco dei depositi su Upbit e Bithumb, BABY giù per il calo del 92% dei depositi); voce 14: un sì (HYPE); le due misure in corso (fatti gravi 19 casi completi, t 0,51; voce 14 9 mattine); ribilancio della mezzanotte regolare (17 ordini, 0 rifiutati; dal 9 novembre demo +6,37%, paper G1 +2,82%; il 12 dicembre −2,7% tutti e due); controlli in avanti, test e battito ok.
+
+### 13 dicembre 2026, mattina: cosa abbiamo capito
+* **Il peso di ogni moneta dentro F5 non si migliora**, né con una regola fissa (prova 212: più peso al segnale forte, Sharpe 1,75 e 1,80
+  contro 2,10) né imparato dai dati in avanti a finestra (prova 213, richiesta del proprietario: 501 combinazioni scelte ogni lunedì 1,80,
+  modello ad alberi su 15 ingredienti 1,50; la scelta fra centinaia di combinazioni sta al 37° percentile delle scelte a caso). Fonti:
+  `research/programma7/RISULTATI_DUECENTODODICESIMA.md`, `RISULTATI_DUECENTOTREDICESIMA.md`. Quello che si è capito: i pesi semplici di
+  F5 (inverso della volatilità) sono già vicini al meglio che i dati del 2021-2024 sanno dire; il guadagno di F5 sta nella scelta delle
+  monete, non nella misura.
+* **Il carry di Bitcoin ed Ether (prova 211 A)**: la revisione ha trovato il margine non simulato (come scritta, liquidata a febbraio
+  2021); dal 2022 circa +5% l'anno; il proprietario: «lasciala stare» (`audits/reports/2026-12-13-PROVA_211_CARRY.md`).
+* **Le aree**: `git restore` senza sorgente permesso su ogni file; gli agenti scrivono nell'area che li chiama (la sessione delle azioni
+  era bloccata da tre file di `audits/` scritti dal suo revisore).
+* Dashboard: colonna «Le posizioni, del giorno (stima)». In calcolo: prove 214 (momento dei fattori), 215 (solo acquisto imparato), 216
+  (parametri di F5 scelti in avanti).
+* **Più tardi, prove 214-216 (scout del mattino)**: tutte no. 214, il momento dei fattori fra monete: in perdita (A −2,5%, B −54%; C
+  solo mercato con leva). 215, un modello che impara a scegliere le monete da comprare: come il paniere di tutte (−52% contro −60%, Sharpe
+  0,01). 216, le impostazioni di F5 scelte ogni lunedì fra 135 combinazioni: peggio di F5 (Sharpe 1,64 e 1,71 contro 2,10), e F5 è la
+  migliore delle 135 anche da sola. Capito oggi: cinque modi di rendere F5 o la scelta delle monete «più intelligente» con i dati di ogni
+  moneta (212, 213, 214, 215, 216) non battono F5; i modelli che imparano non trovano niente oltre il funding e il mercato.

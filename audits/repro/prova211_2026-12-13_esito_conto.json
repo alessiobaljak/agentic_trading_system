@@ -1,0 +1,118 @@
+{
+ "prova_salvata": {
+  "annuo_composto": 0.1013190450662953,
+  "sharpe_52": 4.225594964926274,
+  "discesa_max": -0.004929478051354685,
+  "per_anno_composto": {
+   "2021": 0.2609004967240134,
+   "2022": 0.017502795179103137,
+   "2023": 0.05505675562510981,
+   "2024": 0.08682682392958463
+  }
+ },
+ "lunedi_senza_spese_ritocco": {
+  "ritocchi": 207,
+  "liquidazioni": [],
+  "min_margine_su_nozionale": 0.1972508668630747,
+  "spese_totali_su_capitale_iniziale": 0.003466774445764159,
+  "giro_pronti": 12.323141571600841,
+  "giro_perp": 12.323220970987466,
+  "ritocco_btc_mediano_per_usdt": 0.013597302251391778,
+  "misure": {
+   "annuo_composto": 0.10121036469668598,
+   "sharpe_52": 4.240985851869015,
+   "discesa_max": -0.0049858132806706035,
+   "per_anno_composto": {
+    "2021": 0.26059177393301325,
+    "2022": 0.017270611667690616,
+    "2023": 0.055242855658721,
+    "2024": 0.08672028544798915
+   }
+  },
+  "corr_con_salvata": 0.9999520654533883,
+  "diff_media_annua_con_salvata": -0.00010126163346661081,
+  "giro_l_anno_pronti_su_capitale": 3.0807853929002103
+ },
+ "lunedi": {
+  "ritocchi": 207,
+  "liquidazioni": [],
+  "min_margine_su_nozionale": 0.19725086686307472,
+  "spese_totali_su_capitale_iniziale": 0.029033773865037794,
+  "giro_pronti": 12.19447718037396,
+  "giro_perp": 12.194569362273437,
+  "ritocco_btc_mediano_per_usdt": 0.013597302251391849,
+  "misure": {
+   "annuo_composto": 0.09564596473058917,
+   "sharpe_52": 4.03882033754631,
+   "discesa_max": -0.005653529548767522,
+   "per_anno_composto": {
+    "2021": 0.251843397273116,
+    "2022": 0.011909723091403368,
+    "2023": 0.05163756968807487,
+    "2024": 0.08174054880469628
+   }
+  },
+  "corr_con_salvata": 0.9996279953570778,
+  "diff_media_annua_con_salvata": -0.00517874888593748,
+  "giro_l_anno_pronti_su_capitale": 3.04861929509349
+ },
+ "banda_45_60": {
+  "ritocchi": 288,
+  "liquidazioni": [],
+  "min_margine_su_nozionale": 0.25929307288493086,
+  "spese_totali_su_capitale_iniziale": 0.03922616363460408,
+  "giro_pronti": 17.116612545940736,
+  "giro_perp": 17.11705087954133,
+  "ritocco_btc_mediano_per_usdt": 0.019798087074220108,
+  "misure": {
+   "annuo_composto": 0.08883605798230154,
+   "sharpe_52": 4.063517686146486,
+   "discesa_max": -0.005916326144117967,
+   "per_anno_composto": {
+    "2021": 0.23207829885746323,
+    "2022": 0.007659940831246992,
+    "2023": 0.05017519304172602,
+    "2024": 0.07804259572359618
+   }
+  },
+  "corr_con_salvata": 0.9962747771314524,
+  "diff_media_annua_con_salvata": -0.011460203371526902,
+  "giro_l_anno_pronti_su_capitale": 4.279153136485184
+ },
+ "banda_40_60": {
+  "ritocchi": 182,
+  "liquidazioni": [],
+  "min_margine_su_nozionale": 0.2592930728849309,
+  "spese_totali_su_capitale_iniziale": 0.03249702754777874,
+  "giro_pronti": 13.857007167093206,
+  "giro_perp": 13.857167141882398,
+  "ritocco_btc_mediano_per_usdt": 0.02482710663261127,
+  "misure": {
+   "annuo_composto": 0.09182568441424777,
+   "sharpe_52": 4.122607661227295,
+   "discesa_max": -0.00590363156473106,
+   "per_anno_composto": {
+    "2021": 0.23901338313656328,
+    "2022": 0.00921251462488093,
+    "2023": 0.0514903305008112,
+    "2024": 0.08080991035589413
+   }
+  },
+  "corr_con_salvata": 0.9958722990311899,
+  "diff_media_annua_con_salvata": -0.008706042054481314,
+  "giro_l_anno_pronti_su_capitale": 3.4642517917733016
+ },
+ "mai": {
+  "ritocchi": 0,
+  "liquidazioni": [
+   "2021-02-08"
+  ],
+  "min_margine_su_nozionale": 0.09091029252490489,
+  "spese_totali_su_capitale_iniziale": 0.0013999999999999998,
+  "giro_pronti": 0.0,
+  "giro_perp": 0.0,
+  "ritocco_btc_mediano_per_usdt": null,
+  "settimane_simulate": 5,
+  "giro_l_anno_pronti_su_capitale": 0.0
+ }
+}

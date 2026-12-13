@@ -1,0 +1,110 @@
+{
+ "F5_spese_limite_anno": 0.0314205325835886,
+ "F5_spese_mercato_anno": 0.05043880666781055,
+ "F5_giro_medio": 1.3938009788024575,
+ "F5_lordo_esposizione_media_somma_pesi": null,
+ "tendenza_spese_anno": 0.006830029178916435,
+ "tendenza_spese_limite_anno": 0.0038224913067875853,
+ "tendenza_funding_anno": 0.06445831132029081,
+ "tendenza_lordo_anno": 0.24011008446769966,
+ "tendenza_esposizione_media": 0.26449478331829657,
+ "tendenza_giro_medio_giorno": 0.027447299768462375,
+ "misure": {
+  "F5_limite": {
+   "annuo_composto": 0.8137819792338776,
+   "sharpe_52": 2.096467573436009,
+   "discesa_max": -0.2665931100240435,
+   "per_anno_composto": {
+    "2021": 2.166279462434128,
+    "2022": 0.36527317077748855,
+    "2023": 0.3346271104875662,
+    "2024": 0.875908228071453
+   }
+  },
+  "F5_mercato": {
+   "annuo_composto": 0.7795274749692229,
+   "sharpe_52": 2.0289168140094906,
+   "discesa_max": -0.26855248295635226,
+   "per_anno_composto": {
+    "2021": 2.091853786065335,
+    "2022": 0.3458644013568495,
+    "2023": 0.3077331691713745,
+    "2024": 0.8428050659483011
+   }
+  },
+  "A_F5limite_TRmercato(pubblicato)": {
+   "annuo_composto": 0.6706064288067222,
+   "sharpe_52": 2.2420372838674876,
+   "discesa_max": -0.17857432795679717,
+   "per_anno_composto": {
+    "2021": 1.7999228590282264,
+    "2022": 0.2301215350015744,
+    "2023": 0.3257161753874154,
+    "2024": 0.7058936410820607
+   }
+  },
+  "A_F5mercato_TRmercato": {
+   "annuo_composto": 0.6453376451688217,
+   "sharpe_52": 2.1723937755889526,
+   "discesa_max": -0.1802994407968047,
+   "per_anno_composto": {
+    "2021": 1.7472236834234764,
+    "2022": 0.21619529898914114,
+    "2023": 0.30431153774186126,
+    "2024": 0.6816726441020322
+   }
+  },
+  "A_F5limite_TRlimite": {
+   "annuo_composto": 0.6715862460880453,
+   "sharpe_52": 2.244419448674203,
+   "discesa_max": -0.17829468735104248,
+   "per_anno_composto": {
+    "2021": 1.801943389788974,
+    "2022": 0.23059395882640588,
+    "2023": 0.3265037964027693,
+    "2024": 0.7069960798710739
+   }
+  }
+ },
+ "condizioni_A_tutto_a_mercato_contro_F5_mercato": {
+  "sharpe_sopra_di_0_10": true,
+  "discesa_non_piu_profonda": true,
+  "rialzo_oltre_5_sale": true,
+  "annuo_almeno_80_per_cento": true,
+  "promettente": true,
+  "delta_sharpe": 0.143476961579462,
+  "quota_annuo": 0.8278574724955022
+ },
+ "condizioni_A_tutto_a_mercato_contro_F5_limite": {
+  "sharpe_sopra_di_0_10": false,
+  "discesa_non_piu_profonda": true,
+  "rialzo_oltre_5_sale": true,
+  "annuo_almeno_80_per_cento": false,
+  "promettente": false,
+  "delta_sharpe": 0.07592620215294366,
+  "quota_annuo": 0.7930104888490709
+ },
+ "ribilanciamento": {
+  "A": {
+   "spostamento_medio_settimana": 0.006813590508411413,
+   "spostamento_massimo": 0.07093225723142582,
+   "costo_anno_mercato": 0.0005860708942706858,
+   "costo_anno_F5limite": 0.0003734868704082496,
+   "sharpe_senza": 2.2420372838674876,
+   "sharpe_con_costo_mercato": 2.239572552410417,
+   "annuo_senza": 0.6706064288067222,
+   "annuo_con": 0.6696335588562523
+  },
+  "B": {
+   "spostamento_medio_settimana": 0.009694984437835896,
+   "spostamento_massimo": 0.09456811875814186,
+   "costo_anno_mercato": 0.0008326305724225874,
+   "costo_anno_F5limite": 0.0005301470579621075,
+   "sharpe_senza": 2.1968350592640324,
+   "sharpe_con_costo_mercato": 2.1929322995023486,
+   "annuo_senza": 0.5600618856778561,
+   "annuo_con": 0.558773691273577
+  }
+ },
+ "lordo_F5_dalla_cache": true
+}

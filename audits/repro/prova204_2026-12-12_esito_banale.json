@@ -1,0 +1,128 @@
+{
+ "tendenza_184A": {
+  "da_sola": {
+   "annuo_composto": 0.08453760758089901,
+   "sharpe_52": 0.4051549157896404,
+   "discesa_max": -0.43310190447666264,
+   "per_anno_composto": {
+    "2021": 0.3401063371101656,
+    "2022": -0.21310849117239217,
+    "2023": 0.2357435290111345,
+    "2024": 0.061685779333890745
+   }
+  },
+  "corr_F5": -0.19037712117333755,
+  "miscela_0.80": {
+   "sharpe": 2.2420372838674876,
+   "annuo": 0.6706064288067222,
+   "discesa": -0.17857432795679717,
+   "rialzo": 0.014789124464043256,
+   "sharpe_sopra_di_0_10": true,
+   "discesa_non_piu_profonda": true,
+   "rialzo_oltre_5_sale": true,
+   "annuo_almeno_80_per_cento": true,
+   "promettente": true,
+   "delta_sharpe": 0.1455697104314786,
+   "quota_annuo": 0.8240615372658585
+  },
+  "miscela_0.65": {
+   "sharpe": 2.1968350592640324,
+   "annuo": 0.5600618856778561,
+   "discesa": -0.12483861767167814,
+   "rialzo": 0.019239155352536116,
+   "sharpe_sopra_di_0_10": true,
+   "discesa_non_piu_profonda": true,
+   "rialzo_oltre_5_sale": true,
+   "annuo_almeno_80_per_cento": false,
+   "promettente": false,
+   "delta_sharpe": 0.10036748582802346,
+   "quota_annuo": 0.6882210468768523
+  }
+ },
+ "sempre_dentro_20": {
+  "da_sola": {
+   "annuo_composto": 0.010720394526389176,
+   "sharpe_52": 0.4374326785365862,
+   "discesa_max": -0.8569721345442604,
+   "per_anno_composto": {
+    "2021": 0.9515353666965529,
+    "2022": -0.7531793686069069,
+    "2023": 0.9759918172223674,
+    "2024": 0.0964304528301585
+   }
+  },
+  "corr_F5": -0.16821808887455938,
+  "miscela_0.80": {
+   "sharpe": 2.167925374244954,
+   "annuo": 0.7304384873122136,
+   "discesa": -0.1513851494280335,
+   "rialzo": 0.02990107222263912,
+   "sharpe_sopra_di_0_10": false,
+   "discesa_non_piu_profonda": true,
+   "rialzo_oltre_5_sale": true,
+   "annuo_almeno_80_per_cento": true,
+   "promettente": false,
+   "delta_sharpe": 0.07145780080894504,
+   "quota_annuo": 0.8975849870746383
+  },
+  "miscela_0.65": {
+   "sharpe": 1.7118440972899485,
+   "annuo": 0.6342649356353811,
+   "discesa": -0.292868749416097,
+   "rialzo": 0.045685063930078866,
+   "sharpe_sopra_di_0_10": false,
+   "discesa_non_piu_profonda": false,
+   "rialzo_oltre_5_sale": true,
+   "annuo_almeno_80_per_cento": false,
+   "promettente": false,
+   "delta_sharpe": -0.3846234761460605,
+   "quota_annuo": 0.7794040072409811
+  }
+ },
+ "bitcoin_comprato": {
+  "da_sola": {
+   "annuo_composto": 0.14830368958185614,
+   "sharpe_52": 0.5350926060982834,
+   "discesa_max": -0.7666321906687777,
+   "per_anno_composto": {
+    "2021": 0.08182941792618137,
+    "2022": -0.6539577101022436,
+    "2023": 1.3168001985464919,
+    "2024": 1.0047050992462125
+   }
+  },
+  "corr_F5": -0.1605906256038877,
+  "miscela_0.80": {
+   "sharpe": 2.2678140459521927,
+   "annuo": 0.7249866461574417,
+   "discesa": -0.16228529688113436,
+   "rialzo": 0.029002246414365114,
+   "sharpe_sopra_di_0_10": true,
+   "discesa_non_piu_profonda": true,
+   "rialzo_oltre_5_sale": true,
+   "annuo_almeno_80_per_cento": true,
+   "promettente": true,
+   "delta_sharpe": 0.17134647251618373,
+   "quota_annuo": 0.8908855991625289
+  },
+  "miscela_0.65": {
+   "sharpe": 2.005539165137976,
+   "annuo": 0.6393527120017786,
+   "discesa": -0.2602870311751977,
+   "rialzo": 0.04411211876559938,
+   "sharpe_sopra_di_0_10": false,
+   "discesa_non_piu_profonda": true,
+   "rialzo_oltre_5_sale": true,
+   "annuo_almeno_80_per_cento": false,
+   "promettente": false,
+   "delta_sharpe": -0.09092840829803306,
+   "quota_annuo": 0.785656021289249
+  }
+ },
+ "tendenza_su_F5_e_sempre_dentro": {
+  "beta_F5": -0.06361672529672865,
+  "beta_sempre": 0.34223644000107795,
+  "alfa_annuo": 0.06081889672952133,
+  "t_alfa_nw4": 0.6854146417991082
+ }
+}

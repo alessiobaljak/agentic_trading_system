@@ -1,0 +1,49 @@
+{
+ "miscele": {
+  "205 A": {
+   "probabilita": 0.6627976651282051,
+   "t_robusto": 3.668607843130834,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.66 sotto 0,80",
+   "regola_fino_al_27_nov": 0.32334204281347845,
+   "probabilita_famiglia_in_v": 0.6338217308039467,
+   "famiglia": {
+    "membri": 74,
+    "sharpe": 2.0521735180357648
+   },
+   "N": 215,
+   "in_v": 173
+  },
+  "205 B": {
+   "probabilita": 0.6843532284621591,
+   "t_robusto": 3.6236213805603685,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.68 sotto 0,80",
+   "regola_fino_al_27_nov": 0.35100381839908257,
+   "probabilita_famiglia_in_v": 0.6564812649515059,
+   "famiglia": {
+    "membri": 74,
+    "sharpe": 2.0521735180357648
+   },
+   "N": 215,
+   "in_v": 173
+  }
+ },
+ "F5_sola_stesse_settimane": {
+  "205 F5 sola": {
+   "probabilita": 0.5568975294680385,
+   "t_robusto": 3.4170157293166197,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.56 sotto 0,80",
+   "regola_fino_al_27_nov": 0.22879609999471495,
+   "probabilita_famiglia_in_v": 0.5276382644763566,
+   "famiglia": {
+    "membri": 75,
+    "sharpe": 2.0542791480903095
+   },
+   "N": 215,
+   "in_v": 173
+  }
+ },
+ "pubblicate": {
+  "205 A": 0.6636335295333711,
+  "205 B": 0.6851555005375511
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "settimane": 208,
+ "primo": 18631,
+ "ultimo": 20080,
+ "indice_uguale": true,
+ "diff_codice_vs_file": 9.952975943416931e-17,
+ "diff_indipendente_vs_file": 9.952975943416931e-17,
+ "misure_rifatte": {
+  "annuo_composto": 0.10131904506629752,
+  "sharpe_52": 4.22559496492636,
+  "discesa_max": -0.004929478051354574
+ },
+ "misure_file": {
+  "annuo_composto": 0.10131904506629752,
+  "sharpe_52": 4.22559496492636,
+  "discesa_max": -0.004929478051354574
+ },
+ "costo_giro": 0.0021000000000000003,
+ "capitale": 1.5
+}
