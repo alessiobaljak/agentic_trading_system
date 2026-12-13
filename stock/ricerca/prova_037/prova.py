@@ -78,6 +78,12 @@ def carica_giorno(g, T: list, H: list):
     return barre, b5, mancanti
 
 
+def mezza_giornata(barre: np.ndarray) -> bool:
+    """Chiusura alle 13:00 (la skill ha il calendario solo per il 2026-27): il volume 13:00-15:59 (dopoborsa) e' una piccola frazione di quello 12:00-12:59."""
+    v = np.nan_to_num(barre[:, :, 4].astype(np.float64))
+    return bool(v[:, 210:].sum() < 0.15 * v[:, 150:210].sum())
+
+
 class Storia:
     """Per ogni titolo, l'esito della regola su ogni seduta COMPLETA (78 barre) vista finora (parte «history» di trader-timemachine)."""
 
@@ -180,8 +186,9 @@ def sharpe_famiglia_19() -> list:
     return [m["sharpe"] for m in j["variabili"].values() if m["famiglia"] == "rottura dell'apertura"]
 
 
-def main(prova: bool = False):
+def main(prova: bool = False, secco: bool = False):
     RIS.mkdir(exist_ok=True)
+    scrivi = not (prova or secco)       # --secco: tutti i giorni ma niente registro e niente file (controllo tecnico)
     t0 = time.time()
     lv = [x for x in insiemi()]
     giorni_prova = [x for x in lv if x[1]]
@@ -203,7 +210,7 @@ def main(prova: bool = False):
         for k, (g, T, H) in enumerate(lv):
             barre, b5g, mancanti = carica_giorno(g, T, H)
             mancanti_tot += len(mancanti)
-            early = bool(len(T)) and not np.isfinite(barre[:, 215:, 3]).any()
+            early = bool(len(T)) and mezza_giornata(barre)
             if early:
                 early_giorni.append(str(g.date()))
             if g in giorni_set and len(T):
@@ -272,8 +279,8 @@ def main(prova: bool = False):
             registra({**righe[n], **{k: r.get(k, "") for k in ("giorni", "inizio", "operazioni", "sharpe", "annuo_somma", "annuo_composto", "discesa_max", "t_robusto",
                                                                   "probabilita", "p_sconto_4", "p_sconto_52", "giorni_in_guadagno", "costo_medio_usd")},
                       "anni_non_positivi": ",".join(map(str, r["anni_non_positivi"])), "quota_vinti": r.get("quota_vinti_netto", ""), "r_medio": r.get("R_medio_netto", ""),
-                      "esito": "calcolata", "note": "; ".join(r["motivi"])}) if not prova else None
-        if not prova:
+                      "esito": "calcolata", "note": "; ".join(r["motivi"])}) if scrivi else None
+        if scrivi:
             pd.DataFrame(serie).to_csv(RIS / "serie_nette.csv.gz")
             pd.concat([miss[n]["df"].assign(variante=n) for n in var_nomi]).to_csv(RIS / "operazioni.csv.gz", index=False)
             (RIS / "risultati.json").write_text(json.dumps({"varianti": out, "giorni_mancanti_dati": mancanti_tot, "giorni_chiusura_anticipata": early_giorni,
@@ -287,11 +294,11 @@ def main(prova: bool = False):
     except Exception as ex:
         tb = traceback.format_exc()
         print(tb[-1500:])
-        if not prova:
+        if scrivi:
             for n in var_nomi:
                 registra({**righe[n], "esito": "FALLITA", "note": (str(ex) + " | " + tb.replace("\n", " | "))[:400]})
         raise
 
 
 if __name__ == "__main__":
-    main(prova="--prova" in sys.argv)
+    main(prova="--prova" in sys.argv, secco="--secco" in sys.argv)
