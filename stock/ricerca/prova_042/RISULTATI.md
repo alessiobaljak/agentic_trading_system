@@ -21,14 +21,14 @@ verificarle con `git log` (blocco dell'area sulla storia di git). Il codice dell
 ## Risultati
 | variante | giorni | annuo comp. | discesa max | Sharpe | t robusto | p sconto N=32 | p batte SPY | anni non positivi | costo bp/giorno |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 media M=50 | 4280 | 8,0% | -28,9% | 0,69 | 3,13 | 0,78 | 0,65 | 2008, 2018, 2022 | 0,13 |
-| 2 media M=100 | 4280 | 8,7% | -30,0% | 0,75 | 3,40 | 0,85 | 0,74 | 2008, 2018, 2022 | 0,10 |
-| 3 prodotto M=50 | 4280 | 4,9% | -30,3% | 0,50 | 2,22 | 0,45 | 0,31 | 2014, 2015, 2018, 2022 | 0,19 |
-| 4 prodotto M=100 | 4280 | 6,1% | -32,2% | 0,62 | 2,73 | 0,66 | 0,52 | 2008, 2014, 2015, 2018, 2022 | 0,14 |
-| accanto: 36 sola | 4280 | 11,1% | -29,7% | 0,78 | 3,66 | 0,89 | 0,79 | 2008, 2018, 2022 | 0,11 |
-| accanto: voto_C solo M=50 | 4280 | 4,6% | -39,1% | 0,45 | 1,98 | 0,37 | 0,24 | 2009, 2011, 2014, 2015, 2018, 2022 | 0,16 |
-| accanto: voto_C solo M=100 | 4280 | 5,9% | -40,4% | 0,56 | 2,42 | 0,57 | 0,42 | 2008, 2014, 2015, 2018, 2022 | 0,11 |
-SPY comprato e tenuto: Sharpe 0,60, 10,6% l'anno, discesa massima -51,9%. (I giorni: il numero esatto è in `risultati.json`, campo `giorni`; la colonna qui è indicativa se differisce.)
+| 1 media M=50 | 4279 | 8,0% | -28,9% | 0,69 | 3,13 | 0,78 | 0,65 | 2008, 2018, 2022 | 0,13 |
+| 2 media M=100 | 4279 | 8,7% | -30,0% | 0,75 | 3,40 | 0,85 | 0,74 | 2008, 2018, 2022 | 0,10 |
+| 3 prodotto M=50 | 4279 | 4,9% | -30,3% | 0,50 | 2,22 | 0,45 | 0,31 | 2014, 2015, 2018, 2022 | 0,19 |
+| 4 prodotto M=100 | 4279 | 6,1% | -32,2% | 0,62 | 2,73 | 0,66 | 0,52 | 2008, 2014, 2015, 2018, 2022 | 0,14 |
+| accanto: 36 sola | 4279 | 11,1% | -29,7% | 0,78 | 3,66 | 0,89 | 0,79 | 2008, 2018, 2022 | 0,11 |
+| accanto: voto_C solo M=50 | 4279 | 4,6% | -39,1% | 0,45 | 1,98 | 0,37 | 0,24 | 2009, 2011, 2014, 2015, 2018, 2022 | 0,16 |
+| accanto: voto_C solo M=100 | 4279 | 5,9% | -40,4% | 0,56 | 2,42 | 0,57 | 0,42 | 2008, 2014, 2015, 2018, 2022 | 0,11 |
+SPY comprato e tenuto: Sharpe 0,60, 10,6% l'anno, discesa massima -51,9%.
 Anni chiave (composto netto), 2008 / 2018 / 2022: SPY -36,8 / -4,6 / -18,2; 36 sola -8,1 / -1,1 / -10,3; media M=50 -3,5 / -3,7 / -23,3; media M=100 -7,4 / -1,0 / -22,7; prodotto M=50 +0,4 / -4,2 / -23,1;
 prodotto M=100 -6,8 / -2,4 / -22,3. Il credito aiuta solo nel 2008 (M=50), e solo per un po'; nel 2022 (azioni e obbligazioni scendono insieme: HYG/IEF non dà l'allarme) non serve e fa perdere i rialzi.
 Correlazione dei voti (2008-2024): voto_C con w36 0,23 (M=50) e 0,25 (M=100); con la maggioranza della 36 0,22; con voto_S della 41 0,35 (soglia 0,95) / 0,34 (1,00) per M=50 e 0,36 / 0,33 per M=100.
