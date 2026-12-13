@@ -330,3 +330,8 @@ file delle prove; la riga nel registro la scrive la sessione principale.
 - 13 dicembre 2026 (mattina, rialzi con motivo proprio e uso dei dati di ogni moneta): **3 bozze di regole** in `research/programma7/bozze/` (numeri provvisori 214-216): FM momento dei fattori
   (24 regole fra monete, segno dal passato; Fieberg-Liedtke-Metko-Zaremba QF 2023; atteso circa 9), LO solo acquisto con procedura che impara in avanti (Gu-Kelly-Xiu RFS 2020; circa 6), PF F5 con
   le leve scelte fra 405 combinazioni (circa 5). Elenco: `idee_2026-12-13_mattina.md`. Due ricerche di video: solo titoli.
+
+- 13 dicembre 2026 (08:17, richiesta: informazioni diverse da prezzo e funding, anche se il dato manca): **3 bozze di regole** in `research/programma7/bozze/` (numeri provvisori 217-219): AU aggiornamenti di rete annunciati da Binance
+  (sezione 157, mai scaricata; atteso circa 2), OA crescita dell'interesse aperto in monete fra le monete (dati dal 1 dicembre 2021; atteso circa 4; la regola della 185 la fermerebbe: primo lunedì il 3 gennaio 2022),
+  MT interruttore dai mercati tradizionali (FRED: Nasdaq 100, dollaro, liquidità netta; atteso circa 1). Elenco con le idee non scritte (opzioni di Deribit, liquidazioni vere, afflussi alle borse, fondi su ETH/SOL/XRP) e il dato che serve:
+  `idee_2026-12-13_giro0817.md`. Quattro ricerche web (due di video): nessuna regola verificabile nei video.
