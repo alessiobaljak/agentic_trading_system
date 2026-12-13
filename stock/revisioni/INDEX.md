@@ -5,6 +5,7 @@ La memoria delle crypto (`audits/`) si può leggere per imparare, non si aggiorn
 ## Stato delle revisioni
 | Oggetto | Data | Verdetto | Note |
 |---|---|---|---|
+| Prova 40 (premio della varianza + IEF/TLT/GLD nel resto) | 2026-12-13 | PASS tecnico del «non promettente» | rifatta identica (1e-16); 2022 negativo in tutte; Alto condizionato: nessun filtro sul 2022 senza contarlo; Medi: crisi dei titoli di Stato 64% del contributo, giorni efficaci, git; `2026-12-13-prova-040.md` |
 | Servizio v2 (ordini demo, regola VIX) | 2026-12-13 | APPROVE al ricontrollo (prima REQUEST CHANGES) | interruttore `/var/lib/trading-stock/FERMA`, 98% del conto col prezzo più alto, ordini solo ai cambi di stato, ordini aperti fermano; Medio 5 e Bassi 12-15 al backlog; `2026-12-13-servizio-v2.md` |
 | Prova 34 (VIX sullo SPY), B premio R=10 positivo, lungo o fuori | 2026-12-13 | PASS tecnico; «non candidata» giusto | Alti condizionati: regola degli anni non cambiabile su questo risultato; R=10 picco (vicini 0,66-0,87, batte SPY sotto 0,80) |
 | Prova 17 (prima della Fed), variante 3 | 2026-12-12 | PASS tecnico del «no» | esame «batte lo SPY» corretto il 12 dicembre (controllato nella 34: non tornato) |
@@ -14,5 +15,5 @@ La memoria delle crypto (`audits/`) si può leggere per imparare, non si aggiorn
 ## File
 * `AUDIT_LOG.md`: una riga per revisione (aperte e ultime 10).
 * `KNOWN_PITFALLS.md`: errori trovati nelle prove delle azioni, con file e schema da cercare.
-* `AAAA-MM-GG-<oggetto>.md`: rapporti completi; `repro_<prova>.py` e `_esito.json`: riproduzioni indipendenti.
+* `AAAA-MM-GG-<oggetto>.md`: rapporti completi; `repro_<prova>.py` e `_esito.json`: riproduzioni indipendenti (`repro_prova040.py` riscrive il segnale da zero, senza importare la 36).
 * `proposta_memoria_revisore_2026-12-12.diff`: righe che il revisore del 12 dicembre proponeva per `audits/` (non applicate lì).

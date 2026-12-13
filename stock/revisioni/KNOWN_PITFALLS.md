@@ -11,9 +11,15 @@
 7. **Picco della griglia** (prova 34): la variante migliore a R=10 con i vicini 0,66-0,87; giudicare la famiglia, non il punto.
 8. **Storia di git bloccata per l'area** (prove 13, 17, 34): l'ordine regole → calcolo non si verifica con `git log`; usare gli orari dei
    file e chiedere la verifica a una sessione fuori dall'area.
-9. **Costi diversi da `stock/README.md`** (prova 34: 0,01% invece di 0,02% per lato, prestito 0,3% invece di 3%): segnalare e rifare con i
+9. **Costi diversi da `stock/README.md`** (prova 34: 0,01% invece di 0,02% per lato, prestito 0,3% invece di 3%; prova 40: fondi IEF, TLT, GLD a 0,02% invece dello 0,05% «sulle altre»): segnalare e rifare con i
    valori del README.
 10. **Interruttore in cartella illeggibile** (servizio v2): file di controllo sotto `/etc/trading-stock` (700 root) con `DynamicUser`:
     `Path.exists()` solleva o risponde «no». Cercare: percorsi in `/etc/trading-stock` letti dal codice; test che spostano il percorso.
 11. **Quote col prezzo di ieri e ribilancio ogni giorno** (servizio v2): ordine all'asta di oggi, posizione oltre il conto nei rialzi;
     la prova non ribilancia. Cercare: `valore / prezzo` con la chiusura di ieri, ordini per ogni differenza diversa da zero.
+12. **Conto N sbagliato fra prove sorelle** (prova 40: N=32 con «12 varianti delle 40, 41, 42», ma la 41 ne ha 5 → 33). Cercare: N scritto nelle
+    regole contro il numero di varianti nelle regole delle prove citate.
+13. **Fondo nel resto che guadagna in poche crisi** (prova 40): il contributo di TLT viene per il 64% da 2008, 2011, 2020. Cercare: scomporre
+    il contributo del secondo fondo per anno e in tempismo e livello; sotto-periodi prima e dopo il 2022 (titoli e azioni insieme).
+14. **Rilancio che spegne il registro in silenzio** (prova 40, `prova.py:57-58`): anche le FALLITE non si registrano. Cercare: `registra = lambda`.
+15. **Riga del registro senza regole e commit** (`stock/REGISTRO.md` righe 40-42): colonna «regole» mancante, colonne spostate.
