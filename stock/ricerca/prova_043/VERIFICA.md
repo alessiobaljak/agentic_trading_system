@@ -1,0 +1,25 @@
+# Prova 43: verifica delle regole prima del calcolo (13 dicembre 2026)
+
+Scritta PRIMA di calcolare qualsiasi rendimento della strategia. Prima ho scaricato i dati e li ho controllati (`controllo_dati.md`: solo buchi, salti e confronto Yahoo/Alpaca).
+Regole lette: `REGOLE.md` (8 varianti). Non ho potuto controllare con `git log` che le regole siano committate (il blocco dell'area sulla storia di git lo vieta):
+mi fido del commit 96a0c2f scritto nel brief. Nessuna lettura sotto cambia varianti, parametri, periodo o soglie: sono scelte di realizzazione.
+
+| # | Ambiguità | Come la chiudo |
+|---|---|---|
+| 1 | Prezzo | `AdjClose` di Yahoo (rendimento totale), rendimento giornaliero = variazione di AdjClose. Il Close grezzo di Yahoo è già aggiustato per le divisioni e i raggruppamenti (nessun salto oltre ±50%): le divisioni inverse di SQQQ, SPXU ecc. non creano salti. Alpaca «all» è il controllo accanto (rendimento totale 2016-2024 uguale entro 0,01). |
+| 2 | Periodo | Dal primo giorno in cui esistono entrambi i fondi della coppia al 31/12/2024 (le date vere sono quelle dei dati: TNA/TZA dal 19/11/2008, UPRO/SPXU dal 25/06/2009, TQQQ/SQQQ dall'11/02/2010, SOXL/SOXS dal 11/03/2010; le regole dicevano «2010-2011»: uso i dati). Le coppie hanno quindi periodi diversi e non sono confrontabili anno per anno. |
+| 3 | Primo ingresso | Alla chiusura del primo giorno comune si vendono allo scoperto i due fondi, metà del capitale ciascuno (nessun rendimento quel giorno). Il primo periodo è parziale. |
+| 4 | Giorni di ribilancio | Ultimo giorno di borsa del mese (mensile) o del trimestre di calendario (marzo, giugno, settembre, dicembre) nell'indice della coppia (= giorni dello SPY: nessun buco). Ribilancio alla chiusura: i valori dei due fondi tornano a metà del capitale ciascuno (lordo 1,0). Ultimo ribilancio 31/12/2024 senza effetto sui rendimenti. |
+| 5 | Serie giornaliera | Serve per esame, t robusto e Sharpe. Il capitale E al ribilancio vale 1; durante il periodo il guadagno è -0,5 (PA/PA0 - 1) - 0,5 (PB/PB0 - 1); rendimento del giorno = variazione di E (E_t/E_(t-1) - 1). Composto sul mese dà esattamente la formula delle regole (prima dei costi). Test con un caso a mano. Se E <= 0 la variante si ferma e si scrive. |
+| 6 | Costi di scambio | Alla chiusura del ribilancio: 0,05% per lato sul valore scambiato (somma dei due |valore obiettivo - valore corrente|), più 0,00206% (20,60 $ per milione) sul valore **venduto** (aumenti della posizione corta); al primo ingresso: due vendite per 1,0. I costi si tolgono dal rendimento di quel giorno. Il sottostante non cambia per i test lunghi: stessi costi. |
+| 7 | Prestito | 5% l'anno sul valore corrente venduto (a chiusura del giorno precedente), per giorno di calendario trascorso (giorni / 365, quindi il weekend paga tre giorni), tolto dal rendimento del giorno. Accanto 3% e 10%. Nessun interesse sui liquidi di vendita (prudente, come scritto). |
+| 8 | «Ordini all'anno» | 2 ordini per ribilancio mensile (24 l'anno) o trimestrale (8): contati e riportati. Mai sopra 24: vero per costruzione. |
+| 9 | Conti accanto | (a) prestito 3% e 10%; (b) lordo 0,5 (ogni fondo 0,25 del capitale) con prestito 5%; (c) i due fondi LUNGHI in uguale valore, stessi ribilanci e costi (nessun prestito, nessuna tassa SEC: non si vende), mostra il decadimento; (d) ogni fondo da solo corto, valore 1,0, ribilancio come la variante; (e) correlazione giornaliera con lo SPY e beta; (f) i 5 mesi peggiori di ogni variante e il mese peggiore (serie dei rendimenti mensili composti). Sono fuori da `varianti.csv` e dal conto N. |
+| 10 | Esame | `prova_001/esame.py`: serie giornaliera netta contro SPY (AdjClose di `dati/SPY.csv`) sugli stessi giorni; passa se: (a) probabilità con sconto N = 8 ≥ 0,80, (b) probabilità di battere lo SPY ≥ 0,80 e Sharpe più alto, (c) ogni anno positivo (media annua > 0 di esame.py; anche il composto accanto; il primo e l'ultimo anno sono parziali/interi come sono), (d) t robusto ≥ 3, (e) discesa massima non oltre -35%, (f) nessun mese sotto -25%, (g) netto positivo. Sconto: V = dispersione degli 8 Sharpe netti di questa prova (`conto.sharpe_corretto`, `n_prove = 8`); accanto non ufficiale N = 100. «Strategia in pari»: riporto Sharpe e rendimento per unità di rischio dello SPY sugli stessi giorni. |
+| 11 | Anni da riportare | 2011, 2015, 2018, 2020, 2022 (composto netto); per le coppie che non esistono in un anno scrivo «n.d.». |
+| 12 | Mese peggiore | Rendimento composto netto del mese di calendario (con i costi del ribilancio di fine mese). Mensile e trimestrale hanno lo stesso modo di misura. |
+| 13 | Disponibilità del prestito | Dato mancante come scritto nelle regole: non si legge dal conto demo Alpaca in questa prova (nessun accesso); si riporta come domanda aperta. |
+| 14 | Periodo chiuso | Solo `vault.taglia` e `vault.controlla_serie`; nessun dato dal 2025. Seme 0 (nessuna casualità). |
+| 15 | Rischio nascosto | Una variante con mese sotto -25% non passa, qualunque Sharpe (regola). Un rialzo di un fondo inverso oltre +100% in un mese farebbe E <= 0: segnalato come anomalia. |
+
+Esito: nessuna ambiguità rende la prova ineseguibile.
