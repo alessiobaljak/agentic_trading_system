@@ -101,3 +101,9 @@ poche.
   quattro settimane dopo un salto, Sharpe 0,87 contro 0,88, t 3,04 ma probabilità con sconto 0,74 e un anno negativo, il 2022). Le uscite per livello alto dell'indice rendono meno
   (Sharpe 0,55-0,61) e restano esposte nel 2022; il corto perde (Sharpe -0,59). Lezione: l'indice dei giornali dice poco di più del VIX (la variante migliore è correlata 0,7-0,9 con le
   uscite sul VIX già provate); da non riprovare senza una versione dell'indice con la data della prima pubblicazione (`ricerca/prova_056/RISULTATI.md`).
+
+* **14 dicembre 2026, prova 55 (ampiezza del mercato: quota di 500 azioni sopra la media, nuovi massimi, spinta di Zweig, capitolazione; 2017-2024)**: nessuna delle 8 varianti passa l'esame.
+  La migliore (comprato se più della metà delle azioni è sopra la media dei 200 giorni, altrimenti fuori) fa Sharpe 0,96 contro 0,82 dello SPY, discesa -19%, ma t robusto 2,91, il 2022 negativo e
+  probabilità di battere lo SPY 0,66; le varianti vicine (media a 50 giorni 0,63, a rango 0,28, con il corto 0,43) la ridimensionano. Lezione: l'ampiezza dei prezzi di 500 azioni non protegge dal 2022
+  e non batte lo SPY con probabilità 0,80; gli eventi rari (Zweig 8 eventi, capitolazione 5) non sono giudicabili. Il dato comincia il 4 gennaio 2016: l'ampiezza esiste dal 30 dicembre 2016 (252 barre) e
+  l'universo dei primi anni ha più sopravvivenza (9% delle azioni dell'universo poi uscite, ma l'elenco cresce del 49% in otto anni). Da non riprovare in altre forme senza un dato nuovo (`ricerca/prova_055/RISULTATI.md`).
