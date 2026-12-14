@@ -14,3 +14,4 @@ Regola dell'8 novembre: nessuna strategia del paper o del demo si spegne; si sce
 - `reports/2026-11-16.md`, `reports/2026-11-23.md`: giri successivi (TIENI).
 - `reports/2026-11-30.md`: giro prima dei soldi veri (G1 a 250, condizioni).
 - `reports/2026-12-07.md`: giro sul 300% (TIENI; F5 al 300% non adatta al conto vero).
+- `reports/2026-12-14.md`: giro del 14 dic (TIENI; parità di F5 non verificata, A19/A24/A25; prove 212-222 tutte no).
