@@ -96,3 +96,8 @@ poche.
   t robusto 0,41; lordo massimo 0,24, e i costi di 2,2 punti base a ordine mangiano il resto). Il segno non è stabile (la variante e il suo contrario hanno lordo ±0,23). Lezione: il Bitcoin di sabato e domenica
   non anticipa il lunedì dello SPY in modo sfruttabile; solo le ultime 24 ore (variante 8) danno un t −3,06 con segno contrario alla tesi, ma scelto a posteriori: serve una prova nuova con regole scritte prima
   (`ricerca/prova_054/RISULTATI.md`).
+
+* **14 dicembre 2026, prova 56 (incertezza dai giornali: indice giornaliero della politica economica, FRED, 2016-2024)**: nessuna delle 8 varianti batte lo SPY (migliore: via per
+  quattro settimane dopo un salto, Sharpe 0,87 contro 0,88, t 3,04 ma probabilità con sconto 0,74 e un anno negativo, il 2022). Le uscite per livello alto dell'indice rendono meno
+  (Sharpe 0,55-0,61) e restano esposte nel 2022; il corto perde (Sharpe -0,59). Lezione: l'indice dei giornali dice poco di più del VIX (la variante migliore è correlata 0,7-0,9 con le
+  uscite sul VIX già provate); da non riprovare senza una versione dell'indice con la data della prima pubblicazione (`ricerca/prova_056/RISULTATI.md`).
