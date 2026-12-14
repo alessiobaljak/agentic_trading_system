@@ -1,0 +1,9 @@
+ora_utc,prova,variante,descrizione,commit_regole,seme,giorni,ordini,sharpe,annuo_somma,t_robusto,prob_sconto8,prob_senza_sconto,prob_battere_spy,sharpe_spy,anni_non_positivi,beta,discesa_max,cambi,costo_annuo,esito
+2026-12-14T11:44:45+00:00,52,1,"attenzione sopra la media di 3 settimane = si vende, p = media(-segno dN) sulle pagine",879d1dc,nessuno,,,,,,,,,,,,,,,FALLITA: RuntimeError('solo 0 pagine buone su 10 (servono 8): la prova non si giudica')
+2026-12-14T11:44:45+00:00,52,2,"come 1, solo comprato o fuori",879d1dc,nessuno,,,,,,,,,,,,,,,FALLITA: RuntimeError('solo 0 pagine buone su 10 (servono 8): la prova non si giudica')
+2026-12-14T11:44:45+00:00,52,3,come 1 con dN1 (una settimana di confronto),879d1dc,nessuno,,,,,,,,,,,,,,,FALLITA: RuntimeError('solo 0 pagine buone su 10 (servono 8): la prova non si giudica')
+2026-12-14T11:44:45+00:00,52,4,"p = clip(-Z/2, -1, +1)",879d1dc,nessuno,,,,,,,,,,,,,,,FALLITA: RuntimeError('solo 0 pagine buone su 10 (servono 8): la prova non si giudica')
+2026-12-14T11:44:45+00:00,52,5,"come 4, solo comprato o fuori",879d1dc,nessuno,,,,,,,,,,,,,,,FALLITA: RuntimeError('solo 0 pagine buone su 10 (servono 8): la prova non si giudica')
+2026-12-14T11:44:45+00:00,52,6,"fuori se Z > +1, altrimenti +1",879d1dc,nessuno,,,,,,,,,,,,,,,FALLITA: RuntimeError('solo 0 pagine buone su 10 (servono 8): la prova non si giudica')
+2026-12-14T11:44:45+00:00,52,7,"contrario (controllo): p = clip(+Z/2, -1, +1)",879d1dc,nessuno,,,,,,,,,,,,,,,FALLITA: RuntimeError('solo 0 pagine buone su 10 (servono 8): la prova non si giudica')
+2026-12-14T11:44:45+00:00,52,8,"nucleo della paura: come 1 su Recession, Stock_market_crash, Debt",879d1dc,nessuno,,,,,,,,,,,,,,,FALLITA: RuntimeError('solo 0 pagine buone su 10 (servono 8): la prova non si giudica')

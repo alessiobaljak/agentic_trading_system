@@ -87,3 +87,7 @@ poche.
   varianti batte lo SPY (migliore Sharpe 0,79 contro 0,84; t robusto 2,5; con il corto Sharpe 0,2-0,4 e tre anni negativi). Lezione: il segnale di liquidità
   settimanale della banca centrale, noto il giovedì e tradato il venerdì, non anticipa i cali dello SPY (2018 e 2020 non protetti): senza corto è solo un modo
   di tenere meno SPY (beta 0,5-0,8). Da non riprovare in altre forme senza un dato nuovo (`ricerca/prova_053/RISULTATI.md`).
+
+* **14 dicembre 2026, prova 52 (visite di Wikipedia)**: non eseguita, dati non ottenuti: l'API di Wikimedia risponde 429 quasi sempre (3 anni su 100 in 50 minuti,
+  una richiesta ogni 15 secondi). Lezione: per un dato con limite di richieste va provato lo scarico intero (una richiesta per intervallo lungo, o un altro ambiente)
+  prima di scrivere le regole (`ricerca/prova_052/RISULTATI.md`).
