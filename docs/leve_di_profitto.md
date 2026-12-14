@@ -56,6 +56,12 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   fra le 135 combinazioni delle sue impostazioni. Il carry di Bitcoin ed Ether (211) chiuso dal proprietario. **Partito lo scout** con una
   direzione nuova: informazioni diverse dal prezzo e dal funding (eventi programmati, flussi, liquidazioni, notizie, conti grandi di
   Hyperliquid), priorità ai rialzi. Prossima: la migliore delle sue idee; poi le voci di G1 e F5 (8), poi i costi (4, 7).
+* **14 dicembre, 08:17**: leva 5 **esaurita per ora**: dal 13 dicembre 15 prove (208-222) tutte no, e lo scout del mattino non trova idee
+  con un perché forte sui dati che abbiamo (`research/programma7/bozze/idee_2026-12-14_giro0817.md`); restano le misure in avanti che
+  aspettano dati (prova 220 dal 1° marzo 2027, backlog P42). Il punto A19 del confronto di oggi (ordini a limite più cari del tutto a
+  mercato) non è un problema: nel totale F5 ha pagato 51 USD contro 80 a mercato, G1 76 contro 158; i giorni più cari sono quelli in cui il
+  prezzo scappa. **Proposta**: la leva 1, il conto vero con F5 al 300% (circa 33 USDT al mese su 1.000 per ogni mese di anticipo, stima della
+  tabella); il proprietario l'aveva fermata il 13 dicembre per i dubbi, ora chiusi: si aspetta il suo via.
 
 ## La tabella, in ordine di guadagno atteso
 
