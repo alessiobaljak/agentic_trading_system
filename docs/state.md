@@ -1,57 +1,57 @@
 # Stato sistema (snapshot)
-_Generato: 2026-12-14 08:18 UTC_
+_Generato: 2026-12-14 12:21 UTC_
 - macchina: non letta qui (lo stato lo fa GitHub): disco, memoria e orologio sono nella risposta «stato» della macchina
 
 ## Il bot (un solo processo: paper, demo e conto vero)
 - stato: **running** (🟢 online)
-- ultimo heartbeat: 2026-12-14 08:18 UTC
+- ultimo heartbeat: 2026-12-14 12:20 UTC
 - DRY_RUN: True
 
 ## Paper F5 (strategie nuove, eseguito dal bot)
-- stato: **acceso** (2026-12-14 08:07 UTC)
+- stato: **acceso** (2026-12-14 12:08 UTC)
 - prova a secco (2026-10-25 08:29 UTC, pesi del 2026-10-19): universo 100, 20 long, 20 short; pesi maggiori CRVUSDT -6.3%, ETHFIUSDT -6.2%, LITUSDT -6.0%, MORPHOUSDT -7.9%, POLUSDT +6.3%, TRXUSDT +38.1%, WLFIUSDT -14.2%, XMRUSDT -11.7%, ZECUSDT -5.8%, ZENUSDT -6.6%
-- equity: **$12,614.12** su $10,000 (+26.14%) · costi $51.14 · funding pagato $-858.78
+- equity: **$12,571.93** su $10,000 (+25.72%) · costi $51.14 · funding pagato $-863.25
 - posizioni: 28 long, 25 short · ultimo ribilancio 2026-12-14
 - ordini limite: 495 eseguiti su 500 · tutto a mercato sarebbe costato $80.32 · in attesa del controllo dell'ora: 0
 - pesi maggiori: HYPEUSDT -13.4%, SKYUSDT -9.9%, LITUSDT -9.7%, ZROUSDT -9.2%, FARTCOINUSDT -9.1%, ASTERUSDT -9.1%, PROMUSDT -8.3%, VVVUSDT -8.0%, ATOMUSDT +8.0%, XLMUSDT +7.8%
 
 ## Paper G1 (F5 decisa ogni giorno, eseguito dal bot)
-- stato: **acceso** (2026-12-14 08:12 UTC)
+- stato: **acceso** (2026-12-14 12:13 UTC)
 - prova a secco (2026-10-23 20:32 UTC, pesi del 2026-10-23): universo 100, 20 long, 20 short; pesi maggiori 1000BONKUSDT +8.6%, ACEUSDT +7.3%, ALGOUSDT +7.5%, ASTERUSDT -11.2%, ATOMUSDT +7.4%, PENGUUSDT -6.6%, POLUSDT +9.6%, STXUSDT +6.4%, WLFIUSDT -10.5%, XMRUSDT -11.2%
-- equity: **$11,175.15** su $10,000 (+11.75%) · costi $75.82 · funding pagato $-882.05
+- equity: **$11,128.74** su $10,000 (+11.29%) · costi $75.82 · funding pagato $-885.37
 - posizioni: 35 long, 24 short · ultimo ribilancio 2026-12-14
 - ordini limite: 2846 eseguiti su 2910 · tutto a mercato sarebbe costato $157.96 · in attesa del controllo dell'ora: 0
 - pesi maggiori: AEROUSDT -14.5%, HYPEUSDT -13.8%, SKYUSDT -10.2%, LITUSDT -10.0%, FARTCOINUSDT -9.4%, PROMUSDT -8.6%, VVVUSDT -8.3%, XMRUSDT -8.0%, USELESSUSDT -7.1%, LABUSDT -6.6%
 
 ## Paper G11 (G1 con il funding fresco, a confronto con G1)
-- stato: **acceso** (2026-12-14 08:16 UTC)
+- stato: **acceso** (2026-12-14 12:18 UTC)
 - prova a secco (2026-10-23 20:36 UTC, pesi del 2026-10-23): universo 100, 20 long, 20 short; pesi maggiori ACEUSDT +7.4%, ADAUSDT +9.6%, ASTERUSDT -11.3%, ATOMUSDT +7.4%, AVAXUSDT +8.8%, PENGUUSDT -6.6%, POLUSDT +9.7%, WLFIUSDT -10.5%, XMRUSDT -11.3%, ZENUSDT -6.2%
-- equity: **$11,320.78** su $10,000 (+13.21%) · costi $102.83 · funding pagato $-874.25
+- equity: **$11,423.90** su $10,000 (+14.24%) · costi $102.83 · funding pagato $-878.09
 - posizioni: 30 long, 20 short · ultimo ribilancio 2026-12-14
 - ordini limite: 2925 eseguiti su 2959 · tutto a mercato sarebbe costato $214.24 · in attesa del controllo dell'ora: 0
 - pesi maggiori: AEROUSDT -18.8%, SKYUSDT -13.2%, LITUSDT -12.9%, PROMUSDT -11.1%, VVVUSDT -10.7%, XMRUSDT -10.3%, LABUSDT -8.5%, ARIAUSDT -8.5%, ELSAUSDT -7.1%, ADAUSDT +7.0%
 
 ## Paper G1N (G1 neutra al mercato, a confronto con G1; per i soldi veri resta G1, revisione del 29 ottobre)
-- stato: **acceso** (2026-12-14 07:20 UTC)
+- stato: **acceso** (2026-12-14 11:22 UTC)
 - prova a secco (2026-10-25 08:33 UTC, pesi del 2026-10-25): universo 100, 20 long, 20 short; pesi maggiori ALGOUSDT +6.1%, ASTERUSDT -8.9%, ATOMUSDT +5.7%, BTCUSDT -15.2%, LABUSDT -4.9%, POLUSDT +8.3%, TRXUSDT +45.0%, WLFIUSDT -9.4%, XMRUSDT -7.8%, ZENUSDT -5.2%
-- equity: **$11,290.07** su $10,000 (+12.90%) · costi $91.15 · funding pagato $-879.58
+- equity: **$11,206.63** su $10,000 (+12.07%) · costi $91.15 · funding pagato $-883.88
 - posizioni: 35 long, 24 short · ultimo ribilancio 2026-12-14
 - ordini limite: 2765 eseguiti su 2802 · tutto a mercato sarebbe costato $148.77 · in attesa del controllo dell'ora: 0
 - pesi maggiori: AEROUSDT -14.9%, HYPEUSDT -14.2%, SKYUSDT -10.4%, LITUSDT -10.2%, FARTCOINUSDT -9.6%, PROMUSDT -8.8%, VVVUSDT -8.5%, XMRUSDT -8.2%, USELESSUSDT -7.3%, LABUSDT -6.7%
 
 ## Paper N3 ed E4 (eventi, eseguito dal bot)
-- stato: **acceso** (2026-12-14 07:35 UTC)
+- stato: **acceso** (2026-12-14 11:36 UTC)
 - equity: **$10,834.81** su $10,000 (+8.35%) · aperte N3 0, E4 0 · chiuse 2, media +81.90% a operazione · E4 in attesa 0
 
 ## G1 sul conto demo di Binance (ordini veri, soldi finti)
-- stato: **acceso** (2026-12-14 07:28 UTC)
-- equity: **$1,098.94** su $1,000.00 (+9.89%) · posizioni 34 long, 20 short · ordini limite eseguiti 1175 su 1242 · in attesa 0
-- conto ridotto: il demo lavora come un conto di $1,000 (prova 148, il capitale del proprietario); valore vero del conto demo $5,446.85
+- stato: **acceso** (2026-12-14 11:30 UTC)
+- equity: **$1,088.99** su $1,000.00 (+8.90%) · posizioni 34 long, 20 short · ordini limite eseguiti 1175 su 1242 · in attesa 0
+- conto ridotto: il demo lavora come un conto di $1,000 (prova 148, il capitale del proprietario); valore vero del conto demo $5,436.90
 - ultima decisione 2026-12-14: 43 ordini, eseguiti a limite 37, a mercato 6; sotto il minimo 18 variazioni (4.6% del conto); monete che sul demo non ci sono: ELSAUSDT, EVAAUSDT, LITUSDT, MMTUSDT, PIEVERSEUSDT
 - peso nel paper G1 delle monete rifiutate o mancanti sul demo (MIGLIORARE_G1.md, voce 4): ELSAUSDT -5.49%, EVAAUSDT -1.17%, LITUSDT -9.98%, MMTUSDT +1.39%, PIEVERSEUSDT -4.11%
-- stop sul conto: si chiude tutto sotto $725.12 (il più alto fra −35% dal massimo, $1,115.56, e il 65% del capitale di partenza); ora -1.49% dal massimo
-- margine (2026-12-14 07:28 UTC): unico su tutte le monete
-- posizioni vere contro volute (2026-12-14 07:28 UTC): 54 monete, scarto totale 4.8% del conto; nessuna moneta oltre il 2%
+- stop sul conto: si chiude tutto sotto $725.12 (il più alto fra −35% dal massimo, $1,115.56, e il 65% del capitale di partenza); ora -2.38% dal massimo
+- margine (2026-12-14 11:30 UTC): unico su tutte le monete
+- posizioni vere contro volute (2026-12-14 11:30 UTC): 54 monete, scarto totale 4.8% del conto; nessuna moneta oltre il 2%
 - ultimo errore (2026-11-25 17:36 UTC): `HTTPSConnectionPool(host='demo-fapi.binance.com', port=443): Read timed out. (read timeout=15)`
 
 ## G1: il demo contro il paper, giorno per giorno
@@ -72,9 +72,9 @@ Equity a fine giorno (l'ultimo valore scritto). Dal 6 novembre il demo lavora co
 | 2026-12-11 | +2.25% | +2.69% | -0.45% | -0.03% | — |
 | 2026-12-12 | -2.67% | -2.74% | +0.07% | +0.05% | — |
 | 2026-12-13 | +1.11% | +0.95% | +0.16% | +0.00% | — |
-| 2026-12-14 | +2.64% | +2.35% | +0.29% | +0.00% | — |
+| 2026-12-14 | +1.71% | +1.92% | -0.21% | +0.00% | — |
 
-- dal 2026-11-09 (36 giorni): demo +10.42%, paper +6.79%; differenza media al giorno +0.090%, oscillazione 0.681%
+- dal 2026-11-09 (36 giorni): demo +9.42%, paper +6.34%; differenza media al giorno +0.076%, oscillazione 0.682%
 - demo meno paper senza le monete che il demo non ha: non letto (prezzi non letti: ELSAUSDT, EVAAUSDT, LITUSDT, MMTUSDT, PIEVERSEUSDT); quelle di oggi pesano nel paper G1 il 22.13% lordo del conto (5 monete, elenco nella sezione del demo)
 
 Funding e spese veri, in % dell'equity del giorno (funding: + incassato; spese: + pagate; nel paper dal 6 novembre); gli ultimi 14 giorni.
@@ -94,9 +94,9 @@ Funding e spese veri, in % dell'equity del giorno (funding: + incassato; spese: 
 | 2026-12-11 | +0.451% | +0.514% | +0.004% | +0.003% |
 | 2026-12-12 | +0.543% | +0.337% | +0.004% | +0.033% |
 | 2026-12-13 | +0.453% | +0.308% | +0.003% | +0.029% |
-| 2026-12-14 | +0.101% | +0.108% | +0.023% | +0.056% |
+| 2026-12-14 | +0.152% | +0.138% | +0.023% | +0.056% |
 
-- sul demo, dal 2026-11-07 (38 giorni): funding incassato +81.68 USDT, commissioni pagate 3.29 USDT
+- sul demo, dal 2026-11-07 (38 giorni): funding incassato +82.22 USDT, commissioni pagate 3.29 USDT
 
 ## F5 sul conto vero di Binance (soldi veri; nasce spento, si accende solo con il gesto del proprietario)
 - stato: **spento: manca l'interruttore ops/conto_vero_acceso** (2026-12-13 06:27 UTC)
@@ -106,7 +106,7 @@ Funding e spese veri, in % dell'equity del giorno (funding: + incassato; spese: 
 - non letto: manca la chiave del conto demo (BINANCE_DEMO_API_KEY nel .env; c'è solo sulla macchina)
 
 ## G1 oggi, moneta per moneta: paper e demo (sola lettura)
-Letto il 2026-12-14 08:19 UTC. In % del conto, paper/demo; + comprato, − venduto. Paper G1: `/paper_g1/posizioni` (l'ultimo ribilancio, ai prezzi di allora); demo: `positionRisk`, valore della posizione ai prezzi di adesso sull'equity del conto ridotto (1,098.94 USDT). La differenza mescola esecuzione e movimento dei prezzi dal ribilancio (problema 87): lo scarto di esecuzione allo stesso prezzo è il confronto del bot, nella sezione del demo.
+Letto il 2026-12-14 12:21 UTC. In % del conto, paper/demo; + comprato, − venduto. Paper G1: `/paper_g1/posizioni` (l'ultimo ribilancio, ai prezzi di allora); demo: `positionRisk`, valore della posizione ai prezzi di adesso sull'equity del conto ridotto (1,088.99 USDT). La differenza mescola esecuzione e movimento dei prezzi dal ribilancio (problema 87): lo scarto di esecuzione allo stesso prezzo è il confronto del bot, nella sezione del demo.
 - demo: non letto: manca la chiave del conto demo (c'è solo sulla macchina)
 - AEROUSDT -14.53/— · HYPEUSDT -13.81/— · SKYUSDT -10.16/— · LITUSDT -9.98/— · FARTCOINUSDT -9.36/— · PROMUSDT -8.57/—
 - VVVUSDT -8.26/— · XMRUSDT -7.98/— · USELESSUSDT -7.10/— · LABUSDT -6.57/— · ARIAUSDT -6.55/— · ADAUSDT +6.35/—
@@ -146,12 +146,12 @@ _Nessuna coppia ha passato in questo run._
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
 | pf_ex_top | 3 | 0.2% |
-| recovery | 64 | 4.8% |
-| trades | 6 | 0.5% |
-| holdout | 1 | 0.1% |
-| consistency | 17 | 1.3% |
 | total_return | 1207 | 91.4% |
+| holdout | 1 | 0.1% |
 | regime | 22 | 1.7% |
+| consistency | 17 | 1.3% |
+| trades | 6 | 0.5% |
+| recovery | 64 | 4.8% |
 
 - quasi-passaggi (un solo criterio, di poco): **1** — sono i semi delle mutazioni del run successivo
 
@@ -160,18 +160,18 @@ _Nessuna coppia ha passato in questo run._
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
 | pf_ex_top | 242 | 0.7% |
-| recovery | 2737 | 8.1% |
-| trades | 936 | 2.8% |
-| consistency | 589 | 1.7% |
-| holdout | 153 | 0.5% |
 | total_return | 26463 | 78.0% |
+| holdout | 153 | 0.5% |
 | regime | 2815 | 8.3% |
+| consistency | 589 | 1.7% |
+| trades | 936 | 2.8% |
+| recovery | 2737 | 8.1% |
 
 - quasi-passaggi (un solo criterio, di poco): **40** — sono i semi delle mutazioni del run successivo
 
 ## Supervisore (taratura automatica)
 
-- ultimo giro: 2026-12-14 08:04 UTC · coppie validate: **278** · GATE 1 pronto: True
+- ultimo giro: 2026-12-14 12:01 UTC · coppie validate: **278** · GATE 1 pronto: True
 - tasso di passaggio misurato: **0.320%**
 
 **Parametri modificati rispetto ai default:**
