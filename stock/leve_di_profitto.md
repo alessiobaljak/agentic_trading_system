@@ -76,3 +76,9 @@ poche.
 * **13 dicembre 2026, giro della sera (prove 43-45, pochi scambi)**: anche con pochi scambi l'anno nessuna passa. Fondi con leva in
   coppia: il decadimento c'è ma il prestito lo mangia (Sharpe 0,46). Ribilancio dei fondi bilanciati: segno instabile fra varianti
   vicine (0,44). Scorpori: non misurabili con dati gratuiti (44 casi, servono 120). In tutto, oggi 13 dicembre: 10 prove, zero promosse.
+
+* **14 dicembre 2026, prove 46-47 (212 segnali pubblicati)**: nel 2016-2024 nessuno dei 212 segnali degli studi regge da solo (603
+  serie, la migliore Sharpe netto 0,81 contro 0,95 dello SPY), e nemmeno le miscele scelte sul 1995-2015 (la migliore 0,46). Lezione:
+  le anomalie pubblicate fra le azioni americane, in avanti e dopo i costi, non battono lo SPY. Da non riprovare in altre forme senza
+  un dato nuovo che gli studi non avevano. Da correggere nelle prove mensili future: allineare le date di fine mese con lo SPY
+  (nelle 46-47 restavano 76 mesi su 108).
