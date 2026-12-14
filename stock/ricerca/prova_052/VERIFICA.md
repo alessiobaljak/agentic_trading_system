@@ -1,0 +1,23 @@
+# Prova 52: verifica delle regole prima del calcolo (14 dicembre 2026)
+
+Regole lette: `REGOLE.md` (8 varianti, 10 pagine). Non ho potuto controllare con `git log` che siano committate (il blocco dell'area sulla storia di git lo vieta);
+mi fido del commit 879d1dc scritto nel brief. Nessun rendimento è stato guardato prima di scrivere questa pagina (è stato solo avviato lo scarico).
+Codice riusato senza modifiche: `prova_049/prova.py` (calendario, costi, `rendimenti`, mensile), `prova_001/esame.py`, `prova_018/conto.py`, `vault.py`.
+
+| # | Ambiguità | Come la chiudo |
+|---|---|---|
+| 1 | Settimane e giorni mancanti | Settimana = lunedì-domenica; `n_i(t)` = somma delle visite dei 7 giorni, i giorni assenti dall'API valgono 0. Prima settimana intera: 6 luglio 2015. Ultima settimana usata: quella che finisce domenica 29 dicembre 2024 (la settimana 30 dicembre - 5 gennaio è oltre il 31 dicembre e non si usa). |
+| 2 | Ordine | La settimana t è completa il lunedì dopo; l'ordine è all'asta di chiusura del primo giorno di borsa con data >= quel lunedì (festa: martedì); il peso vale dal rendimento del giorno dopo l'ordine fino al giorno dell'ordine successivo compreso (come 049). Primo ordine: lunedì 11 luglio 2016 (settimana 4-10 luglio 2016, 52 settimane di storia da 6 luglio 2015). Ultimo ordine: 30 dicembre 2024; il periodo tenuto è tagliato al 31 dicembre 2024. |
+| 3 | `dN`: finestra | Media delle 3 settimane precedenti t-3, t-2, t-1 (t esclusa). `dN1 = n(t) - n(t-1)`. `segno(0) = 0` (p di quella pagina 0). |
+| 4 | `z` | Media e deviazione standard (n-1, come 049) delle 52 settimane t-52..t-1, t esclusa. Se la deviazione è 0: pagina senza voto quella settimana (non capita). `Z(t)` = media di `z_i` sulle pagine tenute. |
+| 5 | Pagine tolte | «Più del 5% di giorni senza dato»: giorni senza riga fra il 1° luglio 2015 e il 31 dicembre 2024 (3.471) divisi per quelli del periodo. Una pagina con 404 su tutti gli anni, o con più del 5% di buchi, esce da **tutte** le varianti (compresa la 8 se è una delle tre del nucleo: allora la 8 usa le restanti e lo scrivo). Servono almeno 8 pagine. Un anno solo senza dati (404 su un anno) conta come buchi, non toglie da solo la pagina. |
+| 6 | Posizione e costi | `p` per variante come scritta; costo 1,5 punti base per lato sulla variazione del peso (tenendo conto della deriva del peso nella settimana), tassa SEC 0,00206% sulle vendite (come 049); nessun prestito; l'entrata nella posizione iniziale costa come una variazione da 0. |
+| 7 | Variante 1 e 3, scala | `p = media sulle pagine di (-segno)`: valori da -1 a +1 a gradini di 1/10. Variante 8: solo le 3 pagine (gradini di 1/3). Variante 6: `Z > +1` stretto = fuori (p 0), altrimenti +1. |
+| 8 | Esame, periodo | Dal primo ordine (11 luglio 2016) al 31 dicembre 2024, stesse date dello SPY; esame con `esame.py` sui rendimenti giornalieri (252 giorni, t robusto con 20 ritardi); «ogni anno positivo» = media giornaliera netta > 0 per ogni anno solare con posizione, 2016 da luglio; un anno senza alcuna posizione si scrive e non si giudica. |
+| 9 | «Battere lo SPY» | Tutte e 8 le varianti hanno corto o fuori (1, 3, 4, 7, 8 vendono; 2, 5, 6 stanno fuori): la condizione ufficiale è lo **Sharpe netto sopra lo SPY** (VAULT.md: guadagno per unità di rischio); accanto la probabilità di battere lo SPY (sconto N=1) come numero non ufficiale. |
+| 10 | Sconto N = 8 e V | N = 8 (le 8 varianti); V (ufficiale, come nella 49) = dispersione degli Sharpe delle 8 varianti con `conto.v_simmetrica` (esclusi quelli con |t| sopra 3; restano in N). Accanto, non ufficiali: V di tutte e 8 senza esclusioni, e V con le famiglie per correlazione (`conto.gruppi`, taglio 0,5). |
+| 11 | Accanto (non giudicano) | Beta sullo SPY; rendimento medio per periodo di un ordine (settimana) quando lo SPY scende e nelle 20 settimane peggiori dello SPY; cambi di segno del peso; correlazioni fra le 8 e con le serie nette delle prove 36 e 40 (`serie_nette.csv.gz`) sui giorni in comune; correlazione di `Z` con il livello del VIX (`p34_yahoo_VIX.csv`, chiusura del giorno dell'ordine; accanto con la variazione settimanale): sopra 0,8 si scrive «è il VIX con un altro nome». |
+| 12 | Registro | `varianti.csv`, 8 righe (più eventuali FALLITA), sola aggiunta, commit di regole 879d1dc, seme «nessuno». |
+| 13 | Dati | Pagine scaricate dall'API con `scarica.py` (una richiesta ogni 15 s, 6 tentativi, solo visite di persone); piano B (file mensili) solo se una pagina resta senza dati. Periodo chiuso: non si apre, ogni serie passa da `vault.taglia`/`controlla_serie`. Non si usa www.sec.gov. |
+
+Esito: nessuna ambiguità rende la prova ineseguibile; la 5 (pagine tolte) può ridurre le pagine ma non cambia le varianti.
