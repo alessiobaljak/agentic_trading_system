@@ -1,0 +1,14 @@
+{
+ "serie": 603,
+ "sufficienti": 567,
+ "N_ufficiale": 636,
+ "sr0_annuo_ufficiale": 1.183652227690513,
+ "sr0_annuo_N603": 1.1776905462207157,
+ "sr0_annuo_Vtutti": 1.3132798103468382,
+ "n_in_V": 547,
+ "sd_V_annua": 0.3788738433344403,
+ "sd_tutti_annua": 0.4203661831401794,
+ "sharpe_spy": 0.9487131181334423,
+ "mesi_spy": 108,
+ "spy_ultimo": "2024-12-31"
+}
