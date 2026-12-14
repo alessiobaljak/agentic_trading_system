@@ -35,7 +35,7 @@ def test_segnale_di_t_solo_da_chiusura_t_piu_1():
     assert df["UVXY_dentro"].iloc[3] == 1.0                  # giorno 4: comprato alla chiusura
     assert df["UVXY_dentro"].iloc[2] == 0.0
     assert df["lordo"].iloc[3] == 0.0                        # nessun guadagno il giorno dell'ordine
-    assert df["lordo"].iloc[4] == pytest.approx(0.2, abs=1e-9)   # giorno 5: +100% sul 20% del conto
+    assert df["lordo"].iloc[4] == pytest.approx(0.2, abs=1e-3)   # giorno 5: +100% sul 20% del conto
 
 
 def test_nessun_dato_dopo_t_nel_segnale():

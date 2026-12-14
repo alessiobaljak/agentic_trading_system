@@ -112,3 +112,8 @@ poche.
   La migliore (QQQ, tutte le 491 riaperture: lunedì e giorni dopo le feste) fa Sharpe 0,70 contro 0,84 dello SPY, t robusto 2,05, 2017 e 2022 negativi, probabilità con sconto N=12 0,29 e di battere lo SPY 0,33.
   Il lordo è lo specchio esatto della variante 8 della 54 (0,73 contro -0,73 sui lunedì): il segno è stabile ma vale 0,06% per evento (errore 0,04%) e i costi ne tolgono 0,02%. Le sole feste (70 eventi) non si distinguono da zero.
   Lezione: una direzione scelta guardando un risultato negativo non diventa un segnale con t sopra 3 se l'effetto è piccolo; da non riprovare in altre forme senza un dato nuovo (`ricerca/prova_057/RISULTATI.md`).
+
+* **14 dicembre 2026, prova 59 (l'eccesso di giorno dei fondi dei paesi asiatici che la notte rientra: EWJ, EWY, EWT, EWH, EWA, EWS; 2016-2024)**: nessuna delle 4 varianti passa l'esame.
+  La meno peggio (rientro solo nei giorni con lo SPY oltre 1%) fa Sharpe netto -0,11, t robusto -0,36; il rientro continuo fa +0,52 al lordo e -1,85 al netto, il suo contrario -0,52 al lordo: il segno del rientro c'è ma vale circa 0,02% al giorno,
+  contro 4,4 punti base al giorno di costi (due scambi, 0,05% a lato). Lezione: un effetto di notte che si paga con due scambi al giorno sui fondi per paese non si salva con soglie; da non riprovare in altre forme senza ordini a costo molto più basso o un
+  dato di apertura delle borse asiatiche (`ricerca/prova_059/RISULTATI.md`).
