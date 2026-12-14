@@ -1,0 +1,333 @@
+{
+ "commit": "116bf4e",
+ "eventi_giudicati": [
+  2021,
+  2022,
+  2023,
+  2024
+ ],
+ "eventi_saltati": [],
+ "per_evento": {
+  "2021": {
+   "A": {
+    "netto": -0.08082360448653592,
+    "lordo": -0.08212764153346688,
+    "spese": 0.0027322207599026218,
+    "funding": -0.004036257806833586,
+    "peggiore_valore_orario": -0.11321062179510108,
+    "esposizione_lorda": 2.0,
+    "lordo_lungo": 0.19090348708959462,
+    "lordo_corto": -0.27303112862306145,
+    "lungo_meno_corto": -0.08212764153346683
+   },
+   "B": {
+    "netto": -0.0010046861744471003,
+    "lordo": -0.0024319334726777275,
+    "spese": 0.0027322207599026218,
+    "funding": -0.004159468058133262,
+    "peggiore_valore_orario": -0.11321062179510108,
+    "esposizione_lorda": 2.0,
+    "lordo_lungo": 0.35898395022061064,
+    "lordo_corto": -0.3614158836932884,
+    "lungo_meno_corto": -0.002431933472677783
+   },
+   "C": {
+    "netto": 0.3289207322678383,
+    "lordo": 0.35898395022061064,
+    "spese": 0.0013858801168808678,
+    "funding": 0.028677337835891454,
+    "peggiore_valore_orario": -0.02770478660238543,
+    "esposizione_lorda": 1.0
+   },
+   "opposto_di_A": {
+    "netto": 0.07535916296673068,
+    "lordo": 0.08212764153346688,
+    "spese": 0.0027322207599026218,
+    "funding": 0.004036257806833586,
+    "peggiore_valore_orario": -0.04046376189737981,
+    "esposizione_lorda": 2.0
+   },
+   "BTC_14g": {
+    "netto": 0.2760612021809032,
+    "lordo": 0.31588128218090317
+   },
+   "A50": {
+    "netto": -0.08129254851426364,
+    "lordo_lungo": 0.18158188387979224,
+    "lordo_corto": -0.26882172856541264,
+    "lungo_meno_corto": -0.0872398446856204
+   },
+   "B50": {
+    "netto": 0.015175079795717986,
+    "lordo_lungo": 0.36435920588391907,
+    "lordo_corto": -0.3566273449617894,
+    "lungo_meno_corto": 0.007731860922129685
+   }
+  },
+  "2022": {
+   "A": {
+    "netto": 0.02520537741216737,
+    "lordo": 0.028786671859124688,
+    "spese": 0.0027873332659996094,
+    "funding": 0.0007939611809577045,
+    "peggiore_valore_orario": -0.004051649096863079,
+    "esposizione_lorda": 2.0,
+    "lordo_lungo": -0.07937131366768194,
+    "lordo_corto": 0.10815798552680662,
+    "lungo_meno_corto": 0.028786671859124688
+   },
+   "B": {
+    "netto": -0.012263376046227922,
+    "lordo": -0.006149066915834497,
+    "spese": 0.0027873332659996094,
+    "funding": 0.003326975864393817,
+    "peggiore_valore_orario": -0.021320273986662287,
+    "esposizione_lorda": 2.0,
+    "lordo_lungo": -0.08354220934354627,
+    "lordo_corto": 0.07739314242771178,
+    "lungo_meno_corto": -0.006149066915834486
+   },
+   "C": {
+    "netto": -0.08654974709767321,
+    "lordo": -0.08354220934354627,
+    "spese": 0.0014,
+    "funding": 0.0016075377541269343,
+    "peggiore_valore_orario": -0.1809568167977324,
+    "esposizione_lorda": 1.0
+   },
+   "opposto_di_A": {
+    "netto": -0.03078004394416658,
+    "lordo": -0.028786671859124688,
+    "spese": 0.0027873332659996094,
+    "funding": -0.0007939611809577045,
+    "peggiore_valore_orario": -0.0700451815486424,
+    "esposizione_lorda": 2.0
+   },
+   "BTC_14g": {
+    "netto": -0.08542912480423663,
+    "lordo": -0.08128023480423663
+   },
+   "A50": {
+    "netto": 0.050972383075869133,
+    "lordo_lungo": -0.07186499575957486,
+    "lordo_corto": 0.1280824024312877,
+    "lungo_meno_corto": 0.05621740667171285
+   },
+   "B50": {
+    "netto": 0.011158397002268923,
+    "lordo_lungo": -0.04805004670026441,
+    "lordo_corto": 0.0688544647574408,
+    "lungo_meno_corto": 0.020804418057176387
+   }
+  },
+  "2023": {
+   "A": {
+    "netto": 0.07018846462791212,
+    "lordo": 0.07342851189898102,
+    "spese": 0.002768694935244926,
+    "funding": 0.0004713523358239632,
+    "peggiore_valore_orario": -0.0022105730197912424,
+    "esposizione_lorda": 2.0000000000000004,
+    "lordo_lungo": 0.1559144264118713,
+    "lordo_corto": -0.0824859145128903,
+    "lungo_meno_corto": 0.07342851189898102
+   },
+   "B": {
+    "netto": 0.28087841551982523,
+    "lordo": 0.2858821847345522,
+    "spese": 0.002768694935244926,
+    "funding": 0.002235074279482061,
+    "peggiore_valore_orario": -0.0022105730197912424,
+    "esposizione_lorda": 2.0000000000000004,
+    "lordo_lungo": 0.6496591008241619,
+    "lordo_corto": -0.36377691608960966,
+    "lungo_meno_corto": 0.28588218473455224
+   },
+   "C": {
+    "netto": 0.6504443040829198,
+    "lordo": 0.6496591008241619,
+    "spese": 0.0013896154168553476,
+    "funding": -0.002174818675613275,
+    "peggiore_valore_orario": 0.0,
+    "esposizione_lorda": 1.0
+   },
+   "opposto_di_A": {
+    "netto": -0.07572585449840198,
+    "lordo": -0.07342851189898102,
+    "spese": 0.002768694935244926,
+    "funding": -0.0004713523358239632,
+    "peggiore_valore_orario": -0.08134825961187493,
+    "esposizione_lorda": 2.0000000000000004
+   },
+   "BTC_14g": {
+    "netto": 0.24982932021116622,
+    "lordo": 0.2538110402111662
+   },
+   "A50": {
+    "netto": 0.1529408878022833,
+    "lordo_lungo": 0.22271014061194236,
+    "lordo_corto": -0.070292898316545,
+    "lungo_meno_corto": 0.15241724229539735
+   },
+   "B50": {
+    "netto": 0.5410459481579251,
+    "lordo_lungo": 0.8716266029308157,
+    "lordo_corto": -0.329585327575597,
+    "lungo_meno_corto": 0.5420412753552187
+   }
+  },
+  "2024": {
+   "A": {
+    "netto": -0.03670977168168277,
+    "lordo": -0.03476269708138573,
+    "spese": 0.0027894661672259544,
+    "funding": -0.0008423915669289205,
+    "peggiore_valore_orario": -0.0521252751917005,
+    "esposizione_lorda": 1.9999999999999998,
+    "lordo_lungo": -0.1313837677102826,
+    "lordo_corto": 0.09662107062889684,
+    "lungo_meno_corto": -0.034762697081385754
+   },
+   "B": {
+    "netto": 0.050967450035658494,
+    "lordo": 0.052603055899470876,
+    "spese": 0.0027894661672259544,
+    "funding": -0.0011538603034135634,
+    "peggiore_valore_orario": -0.07164121699538521,
+    "esposizione_lorda": 1.9999999999999998,
+    "lordo_lungo": 0.04365525445997007,
+    "lordo_corto": 0.008947801439500806,
+    "lungo_meno_corto": 0.05260305589947088
+   },
+   "C": {
+    "netto": 0.03633885840337564,
+    "lordo": 0.04365525445997007,
+    "spese": 0.0014,
+    "funding": 0.0059163960565944435,
+    "peggiore_valore_orario": -0.14560549513363394,
+    "esposizione_lorda": 1.0
+   },
+   "opposto_di_A": {
+    "netto": 0.03113083934723085,
+    "lordo": 0.03476269708138573,
+    "spese": 0.0027894661672259544,
+    "funding": 0.0008423915669289205,
+    "peggiore_valore_orario": 0.0,
+    "esposizione_lorda": 1.9999999999999998
+   },
+   "BTC_14g": {
+    "netto": -0.0034328328251084475,
+    "lordo": 0.003805677174891553
+   },
+   "A50": {
+    "netto": 0.01887713346361159,
+    "lordo_lungo": -0.11776070136645547,
+    "lordo_corto": 0.1383633775619064,
+    "lungo_meno_corto": 0.02060267619545092
+   },
+   "B50": {
+    "netto": 0.15148836832913046,
+    "lordo_lungo": 0.0940151362957754,
+    "lordo_corto": 0.059256309116048476,
+    "lungo_meno_corto": 0.1532714454118239
+   }
+  }
+ },
+ "universo": {
+  "2021": {
+   "candidate_dopo_filtri": 60,
+   "universo": 60
+  },
+  "2022": {
+   "candidate_dopo_filtri": 123,
+   "universo": 100
+  },
+  "2023": {
+   "candidate_dopo_filtri": 138,
+   "universo": 100
+  },
+  "2024": {
+   "candidate_dopo_filtri": 184,
+   "universo": 100
+  }
+ },
+ "A": {
+  "media": -0.005534883532034799,
+  "positivi": 2
+ },
+ "B": {
+  "media": 0.07964445083370218,
+  "positivi": 2
+ },
+ "C": {
+  "media": 0.2322885369141151,
+  "positivi": 3
+ },
+ "C_meno_BTC": [
+  0.052859530086935114,
+  -0.0011206222934365823,
+  0.40061498387175354,
+  0.03977169122848409
+ ],
+ "BTC_14g": [
+  0.2760612021809032,
+  -0.08542912480423663,
+  0.24982932021116622,
+  -0.0034328328251084475
+ ],
+ "A50_media": 0.035374463956875095,
+ "B50_media": 0.17971694832126062,
+ "condizioni": {
+  "1_A_e_B_positivi_in_almeno_3_eventi_su_4": false,
+  "2_media_A>=2%_e_B>=3%": false,
+  "3_C_meno_BTC_positivo_in_3_su_4": true,
+  "4_ordine_dei_lati_con_le_50_piu_grandi": false,
+  "5_cancello0": true
+ },
+ "condizione2_letta_per_unita_di_esposizione_lorda": false,
+ "condizione4_solo_segno_netto": false,
+ "condizione4_solo_segno_lungo_meno_corto": false,
+ "verdetto": "no (condizione non passata)",
+ "cancello0": {
+  "per_evento": {
+   "2021": {
+    "quota_stesso_lato_F5": 0.25,
+    "corr_ytd_con_F5_meno_S7": -0.09430921432814128,
+    "corr_ytd_con_rendimento_28g": 0.5834398444012227,
+    "universo": 60,
+    "n_lungo": 12,
+    "n_corto": 12
+   },
+   "2022": {
+    "quota_stesso_lato_F5": 0.15,
+    "corr_ytd_con_F5_meno_S7": -0.007263392267446933,
+    "corr_ytd_con_rendimento_28g": 0.35480348034803477,
+    "universo": 100,
+    "n_lungo": 20,
+    "n_corto": 20
+   },
+   "2023": {
+    "quota_stesso_lato_F5": 0.225,
+    "corr_ytd_con_F5_meno_S7": 0.07473147314731472,
+    "corr_ytd_con_rendimento_28g": 0.4628022802280227,
+    "universo": 100,
+    "n_lungo": 20,
+    "n_corto": 20
+   },
+   "2024": {
+    "quota_stesso_lato_F5": 0.2,
+    "corr_ytd_con_F5_meno_S7": 0.10498649864986496,
+    "corr_ytd_con_rendimento_28g": 0.38777077707770774,
+    "universo": 100,
+    "n_lungo": 20,
+    "n_corto": 20
+   }
+  },
+  "media_corr_rendimento_28g": 0.44720409551374696,
+  "media_quota_stesso_lato_F5": 0.20625,
+  "media_corr_con_F5": 0.01953634130039787,
+  "passa": true,
+  "alcuni_eventi_sopra_0_6": []
+ },
+ "tempo_s": 29.557734489440918
+}

@@ -1,0 +1,176 @@
+{
+ "scelti_il": "2026-12-14 00:18",
+ "conti_in_classifica": 47948,
+ "regola": "dal 30 novembre 2026 si saltano i conti con il conto a leva a zero, sotto i 10.000 dollari (GIUDICE_BALENE.md, nota del 27 novembre)",
+ "esclusi_conto_a_leva_zero": [
+  "0x85ecf584f25db6f146718b86d493e33c5af72052",
+  "0xff4cd3826ecee12acd4329aada4a2d3419fc463c",
+  "0xecc846a664e910103c179827dd23fea82cfcd8ce",
+  "0x49e96e255ba418d08e66c35b588e2f2f3766e1d0",
+  "0x0ddf9bae2af4b874b96d287a5ad42eb47138a902",
+  "0x4ba3979955f52158c0e4e3378b18985475182ce2"
+ ],
+ "non_letti": 0,
+ "conti": [
+  {
+   "indirizzo": "0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf",
+   "conto": 111761115.90510899,
+   "rendimento_mese": 0.286026104,
+   "guadagno_mese": 40736182.834511004,
+   "volume_mese": 24825879677.439995,
+   "conto_a_leva": 9582685.69
+  },
+  {
+   "indirizzo": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53",
+   "conto": 88571462.516,
+   "rendimento_mese": 0.0870575474,
+   "guadagno_mese": 9630261.310223,
+   "volume_mese": 34570553834.84,
+   "conto_a_leva": 432440.87
+  },
+  {
+   "indirizzo": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+   "conto": 80158463.437178,
+   "rendimento_mese": 0.4767194205,
+   "guadagno_mese": 22946698.977785002,
+   "volume_mese": 17414693871.16,
+   "conto_a_leva": 29871067.07
+  },
+  {
+   "indirizzo": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+   "conto": 68844021.112914,
+   "rendimento_mese": 0.1299337646,
+   "guadagno_mese": 10355372.166023,
+   "volume_mese": 5702825726.77,
+   "conto_a_leva": 22100766.21
+  },
+  {
+   "indirizzo": "0xe867fbdad3291530e41530301ecb77693850c78e",
+   "conto": 68369128.917485,
+   "rendimento_mese": 0.6631484226,
+   "guadagno_mese": 123363.803389,
+   "volume_mese": 35197164.31,
+   "conto_a_leva": 43874.99
+  },
+  {
+   "indirizzo": "0x856c35038594767646266bc7fd68dc26480e910d",
+   "conto": 54420017.824312,
+   "rendimento_mese": 0.183610136,
+   "guadagno_mese": 9560286.723264,
+   "volume_mese": 2245420132.83,
+   "conto_a_leva": 271771.76
+  },
+  {
+   "indirizzo": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
+   "conto": 51864783.432982005,
+   "rendimento_mese": 0.5422536043,
+   "guadagno_mese": 28550782.015798,
+   "volume_mese": 340234759.40999997,
+   "conto_a_leva": 11335043.36
+  },
+  {
+   "indirizzo": "0xf818fa41af44a1b42ba7433f4ec472be40a2c268",
+   "conto": 45381354.03287101,
+   "rendimento_mese": 0.2077518417,
+   "guadagno_mese": 7806288.969595,
+   "volume_mese": 112815061.83,
+   "conto_a_leva": 364347.74
+  },
+  {
+   "indirizzo": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
+   "conto": 43680806.636734,
+   "rendimento_mese": 1.3385078597,
+   "guadagno_mese": 4664738.952167,
+   "volume_mese": 212000511.7,
+   "conto_a_leva": 981600.96
+  },
+  {
+   "indirizzo": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+   "conto": 38309755.941432,
+   "rendimento_mese": 0.4495775514,
+   "guadagno_mese": 10799040.561697999,
+   "volume_mese": 837289539.83,
+   "conto_a_leva": 9651155.04
+  },
+  {
+   "indirizzo": "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0",
+   "conto": 35074042.446979,
+   "rendimento_mese": 0.8523625455,
+   "guadagno_mese": 10432931.830909,
+   "volume_mese": 20433557.4,
+   "conto_a_leva": 3136039.75
+  },
+  {
+   "indirizzo": "0x0b8aa35c28b7c6ab18f11dc168f437a8a69fd4f8",
+   "conto": 34588741.11009099,
+   "rendimento_mese": 1.0053395702,
+   "guadagno_mese": 18610523.291515004,
+   "volume_mese": 778832007.9399998,
+   "conto_a_leva": 160832.52
+  },
+  {
+   "indirizzo": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
+   "conto": 33038036.13804,
+   "rendimento_mese": 0.3270467581,
+   "guadagno_mese": 7415544.366202001,
+   "volume_mese": 19921598837.83,
+   "conto_a_leva": 2115729.94
+  },
+  {
+   "indirizzo": "0x484bc1608211d0604bf70bae72792a56884562f8",
+   "conto": 31094574.892402,
+   "rendimento_mese": 2.1261813961,
+   "guadagno_mese": 12722205.266154,
+   "volume_mese": 40903118.81,
+   "conto_a_leva": 120220.77
+  },
+  {
+   "indirizzo": "0xb0a55f13d22f66e6d495ac98113841b2326e9540",
+   "conto": 30000000.0,
+   "rendimento_mese": 0.0254964217,
+   "guadagno_mese": 764892.65,
+   "volume_mese": 59336101.64,
+   "conto_a_leva": 30000000.0
+  },
+  {
+   "indirizzo": "0x156115e100141e9330620c253225cc5ee598a31a",
+   "conto": 29523136.291617,
+   "rendimento_mese": 0.0617301418,
+   "guadagno_mese": 338974.316467,
+   "volume_mese": 18674671.17,
+   "conto_a_leva": 1518592.39
+  },
+  {
+   "indirizzo": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
+   "conto": 28337034.293734,
+   "rendimento_mese": 1.2925175642,
+   "guadagno_mese": 34544961.34758,
+   "volume_mese": 2026298645.78,
+   "conto_a_leva": 14648960.27
+  },
+  {
+   "indirizzo": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
+   "conto": 27047712.64737,
+   "rendimento_mese": 0.5056365847,
+   "guadagno_mese": 19702819.287039,
+   "volume_mese": 1958331069.72,
+   "conto_a_leva": 6184758.59
+  },
+  {
+   "indirizzo": "0xc26cbb6483229e0d0f9a1cab675271eda535b8f4",
+   "conto": 26226740.63122,
+   "rendimento_mese": 0.0467866902,
+   "guadagno_mese": 894433.91176,
+   "volume_mese": 332542642.98,
+   "conto_a_leva": 5169534.59
+  },
+  {
+   "indirizzo": "0x519c721de735f7c9e6146d167852e60d60496a47",
+   "conto": 25788786.063795,
+   "rendimento_mese": 0.5699166339,
+   "guadagno_mese": 5185164.586475,
+   "volume_mese": 155909582.04,
+   "conto_a_leva": 755037.17
+  }
+ ]
+}

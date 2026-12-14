@@ -335,3 +335,7 @@ file delle prove; la riga nel registro la scrive la sessione principale.
   (sezione 157, mai scaricata; atteso circa 2), OA crescita dell'interesse aperto in monete fra le monete (dati dal 1 dicembre 2021; atteso circa 4; la regola della 185 la fermerebbe: primo lunedì il 3 gennaio 2022),
   MT interruttore dai mercati tradizionali (FRED: Nasdaq 100, dollaro, liquidità netta; atteso circa 1). Elenco con le idee non scritte (opzioni di Deribit, liquidazioni vere, afflussi alle borse, fondi su ETH/SOL/XRP) e il dato che serve:
   `idee_2026-12-13_giro0817.md`. Quattro ricerche web (due di video): nessuna regola verificabile nei video.
+
+- 13 dicembre 2026 (20:17, cercare chi è costretto a comprare o vendere a un momento noto): **3 bozze di regole** in `research/programma7/bozze/` (numeri provvisori 220-222): LH la calamita delle liquidazioni di Hyperliquid
+  (idea 151 con le regole intere, da eseguire dal 1° marzo 2027; atteso circa 2), TL le vendite per le tasse a fine anno (Cong-Landsman-Maydew-Rabetti NBER 30716; solo 4 eventi, il primo in avanti il 1° gennaio 2027; circa 2),
+  PN il prezzo per unità basso (Birru-Wang JFE 2016, verificato; circa 2). Elenco: `idee_2026-12-13_giro2017.md`. Il pozzo è quasi vuoto: l'atteso migliore è circa 2 USDT l'anno. Due ricerche di video: solo titoli.

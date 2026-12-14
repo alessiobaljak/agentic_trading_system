@@ -368,6 +368,10 @@ def serie_programma7() -> dict:
         f = p7 / "risultati_centottantottesima" / f"settimane_{v}.csv.gz"  # sviluppo fino al 2024; i riferimenti non contano)
         if f.exists():
             out[f"188 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B", "C"):                                          # 222: l'illusione del prezzo basso (13 dicembre; sviluppo fino al
+        f = p7 / "risultati_duecentoventiduesima" / f"settimane_{v}.csv.gz"  # 2024; i riferimenti non contano)
+        if f.exists():
+            out[f"222 {v}"] = pd.read_csv(f, index_col=0)["netto"]
     for n, cartella, varianti in ((219, "risultati_duecentodiciannovesima", ("A", "B", "C")),     # 218-219: scout del 13 dicembre,
                                   (218, "risultati_duecentodiciottesima", ("A", "B", "C"))):     # giro delle 08:17 (sviluppo fino al
         for v in varianti:                                                                       # 2024; riferimenti ed eccessi no)
@@ -525,6 +529,7 @@ FUORI_DAL_MAZZO = {
     "programma6/risultati_cinquantesima": "prova 50: conferma, il registro non la conta (fuori come le conferme 7, 22, 27, 38)",
     "programma7/risultati_quarantaquattresima": "prova 106: conferma, il registro non la conta",
     "programma7/risultati_centocinquesima": "prova 167: campione troppo piccolo (26 eventi), nessun rendimento calcolato, non entra nel conto",
+    "programma7/risultati_duecentoventunesima": "prova 221: 4 eventi (gennaio 2021-2024), solo descrittiva per regola; esito «no», non entra nel conto",
     "trader_copiati/risultati_verifica_direzione": "prova 175: misura in avanti di un mese su giri da 4 ore (la copia contro la direzione), "
                                                     "fuori dal conto come la copia stessa",
     "programma7/risultati_capitale_finale": "aggiunta alle prove 158 e 174 (le stesse serie allungate al 29 novembre per il capitale finale, "
