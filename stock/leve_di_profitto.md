@@ -82,3 +82,8 @@ poche.
   le anomalie pubblicate fra le azioni americane, in avanti e dopo i costi, non battono lo SPY. Da non riprovare in altre forme senza
   un dato nuovo che gli studi non avevano. Da correggere nelle prove mensili future: allineare le date di fine mese con lo SPY
   (nelle 46-47 restavano 76 mesi su 108).
+
+* **14 dicembre 2026, prova 53 (liquidità netta della Fed: bilancio meno conto del Tesoro meno fondi parcheggiati, FRED, 2016-2024)**: nessuna delle 8
+  varianti batte lo SPY (migliore Sharpe 0,79 contro 0,84; t robusto 2,5; con il corto Sharpe 0,2-0,4 e tre anni negativi). Lezione: il segnale di liquidità
+  settimanale della banca centrale, noto il giovedì e tradato il venerdì, non anticipa i cali dello SPY (2018 e 2020 non protetti): senza corto è solo un modo
+  di tenere meno SPY (beta 0,5-0,8). Da non riprovare in altre forme senza un dato nuovo (`ricerca/prova_053/RISULTATI.md`).
