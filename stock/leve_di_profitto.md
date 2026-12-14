@@ -107,3 +107,8 @@ poche.
   probabilità di battere lo SPY 0,66; le varianti vicine (media a 50 giorni 0,63, a rango 0,28, con il corto 0,43) la ridimensionano. Lezione: l'ampiezza dei prezzi di 500 azioni non protegge dal 2022
   e non batte lo SPY con probabilità 0,80; gli eventi rari (Zweig 8 eventi, capitolazione 5) non sono giudicabili. Il dato comincia il 4 gennaio 2016: l'ampiezza esiste dal 30 dicembre 2016 (252 barre) e
   l'universo dei primi anni ha più sopravvivenza (9% delle azioni dell'universo poi uscite, ma l'elenco cresce del 49% in otto anni). Da non riprovare in altre forme senza un dato nuovo (`ricerca/prova_055/RISULTATI.md`).
+
+* **14 dicembre 2026, prova 57 (il contrario delle ultime 24 ore di Bitcoin prima della riapertura della borsa; 2016-2024; idea nata dopo il risultato della prova 54)**: nessuna delle 4 varianti passa l'esame.
+  La migliore (QQQ, tutte le 491 riaperture: lunedì e giorni dopo le feste) fa Sharpe 0,70 contro 0,84 dello SPY, t robusto 2,05, 2017 e 2022 negativi, probabilità con sconto N=12 0,29 e di battere lo SPY 0,33.
+  Il lordo è lo specchio esatto della variante 8 della 54 (0,73 contro -0,73 sui lunedì): il segno è stabile ma vale 0,06% per evento (errore 0,04%) e i costi ne tolgono 0,02%. Le sole feste (70 eventi) non si distinguono da zero.
+  Lezione: una direzione scelta guardando un risultato negativo non diventa un segnale con t sopra 3 se l'effetto è piccolo; da non riprovare in altre forme senza un dato nuovo (`ricerca/prova_057/RISULTATI.md`).
