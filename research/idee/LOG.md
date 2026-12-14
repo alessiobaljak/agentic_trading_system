@@ -339,3 +339,5 @@ file delle prove; la riga nel registro la scrive la sessione principale.
 - 13 dicembre 2026 (20:17, cercare chi è costretto a comprare o vendere a un momento noto): **3 bozze di regole** in `research/programma7/bozze/` (numeri provvisori 220-222): LH la calamita delle liquidazioni di Hyperliquid
   (idea 151 con le regole intere, da eseguire dal 1° marzo 2027; atteso circa 2), TL le vendite per le tasse a fine anno (Cong-Landsman-Maydew-Rabetti NBER 30716; solo 4 eventi, il primo in avanti il 1° gennaio 2027; circa 2),
   PN il prezzo per unità basso (Birru-Wang JFE 2016, verificato; circa 2). Elenco: `idee_2026-12-13_giro2017.md`. Il pozzo è quasi vuoto: l'atteso migliore è circa 2 USDT l'anno. Due ricerche di video: solo titoli.
+
+- 14 dicembre 2026 (08:17, richiesta: solo idee con un perché davvero forte, strategie da punti percentuali e rialzi): **zero idee**, nessuna regola scritta (223 e 224 libere). Elenco onesto: `research/programma7/bozze/idee_2026-12-14_giro0817.md`. Due ricerche di video (arbitraggio dei perpetui, coppie con cointegrazione: solo titoli; coppie = prova 40) e due di studi (Brigida 2026, Borri e altri 2026: nulla di nuovo da operare).

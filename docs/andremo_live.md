@@ -1558,3 +1558,12 @@ il funding segue di più il prezzo e non lascia guadagno. Il progetto 2 è chius
   quindici prove (208-222), nessuna aggiunge a F5.
 * **14 dicembre, giro delle 00:17**: raccolta 25 fonti su 25 (35 articoli); controlli in avanti: nessuna chiusura annunciata, nessuna moneta nuova su Coinbase; test su GitHub verdi; battito della macchina 23:28; monitor e stato lanciati.
 - **14 dic 2026, giro delle 04:17**: raccolta (25 fonti su 25, 34 articoli); fatti gravi: un sì (BTW giù, il fondatore accusato da ZachXBT); voce 14: nessun sì; misure in corso (fatti gravi 21 casi completi, t 0,54; voce 14 21 mattine, t −1,07); ribilancio della mezzanotte regolare (43 ordini, 0 rifiutati; dal 9 novembre demo +10,00%, paper G1 +6,44%; F5 al 300% dal primo lunedì); il bot è ripartito il 13 dicembre alle 06:27 UTC con il codice 27c2dcc (non da questa sessione); controlli in avanti, test e battito ok.
+**14 dicembre, mattino (lunedì)**: raccolta delle 06:13 (24 fonti su 25); programma 5 (nessuna procedura passa; seconda tornata 249/298/192
+trade su 400); programma 6 con i dati fino al 12 dicembre (monete entrate: tutte monete); notizie in avanti: la seconda settimana si conta con
+i dati fino al 13; copia di Hyperliquid dal 2 novembre migliori +45,7%, a esposizione uguale +38,7%, balene +87,4% (dal 5). Settimana 7-14
+dicembre (`ops/results/0814`, `0830`): F5 +1,99%, G1 −1,75%, G11 −2,48%, G1N −1,66%, eventi +0,19%, demo −0,46%. Confronto settimanale
+(`gate2/reports/2026-12-14-G1.md`): nessun verdetto; Alti nuovi o confermati: funding del demo 2-3 volte quello vero (A21), monete mancanti
+sul demo 22% (A24), ordini a limite del paper più cari del tutto a mercato (A19: F5 oggi 29,76 contro 18,18 USD), F5 senza controllo di
+parità con la ricerca (A25: il 7 dicembre 29 lunghi contro 28). Allocatore (`allocazione/reports/2026-12-14.md`): tieni; prima di accendere
+il conto vero sei passi, fra cui la parità di F5 e le spese a limite.
+* **14 dicembre, giro delle 08:17**: raccolta; controlli in avanti: niente di nuovo; test su GitHub verdi; battito 07:32; monitor e stato lanciati; analisi di F5 e G1 del 13 dicembre (`research/programma7/misure_g1/f5_g1_13dic.md`): sui prezzi F5 −0,84 punti, G1 −0,42; la differenza viene da ICNT ed EVAA che solo G1 aveva; scout partito.

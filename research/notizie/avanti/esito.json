@@ -1,26 +1,40 @@
 {
  "regole": "research/notizie/REGOLE.md, sezione 3 e nota del 27 novembre 2026",
- "dati_fino_al": "2026-12-04",
+ "dati_fino_al": "2026-12-12",
  "articoli": {
-  "righe": 17539,
+  "righe": 20058,
   "doppie": 17,
   "senza_ora": 0,
-  "contati": 17522
+  "contati": 20041
  },
- "settimane_finite": 0,
+ "settimane_finite": 1,
  "numeri": {
   "GA2C (parole di oggi)": {
-   "settimane": 0,
+   "settimane": 1,
    "positive": 0,
-   "media_settimana": null,
-   "somma": null,
+   "media_settimana": -0.06357642693529361,
+   "somma": -0.06357642693529361,
    "sharpe": null
   },
   "GA2C (senza le sigle del 27 novembre)": {
-   "settimane": 0,
+   "settimane": 1,
    "positive": 0,
-   "media_settimana": null,
-   "somma": null,
+   "media_settimana": -0.05033483199349977,
+   "somma": -0.05033483199349977,
+   "sharpe": null
+  },
+  "G1 a mercato": {
+   "settimane": 1,
+   "positive": 1,
+   "media_settimana": 0.03465572463073518,
+   "somma": 0.03465572463073518,
+   "sharpe": null
+  },
+  "G1 a limite": {
+   "settimane": 1,
+   "positive": 1,
+   "media_settimana": 0.030529629258424736,
+   "somma": 0.030529629258424736,
    "sharpe": null
   }
  },
