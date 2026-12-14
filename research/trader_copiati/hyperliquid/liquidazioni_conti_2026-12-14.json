@@ -1,0 +1,4812 @@
+{
+"scelti_il": "2026-12-14 00:18",
+"conti_in_classifica": 47948,
+"regola": "dal 30 novembre 2026: fra i conti con almeno 1 milione di volume nel mese, letti dal pi\u00f9 grande in classifica fino a 1.500 in al pi\u00f9 4 minuti, i 600 con pi\u00f9 posizioni aperte in dollari (LIQUIDAZIONI.md, nota del 27 novembre)",
+"candidati": 1500,
+"candidati_tentati": 1350,
+"candidati_letti": 1350,
+"letti_da": "2026-12-14 00:18:30",
+"letti_a": "2026-12-14 00:22:29",
+"conti": [
+{
+"indirizzo": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
+"conto": 51864783.432982005,
+"volume_mese": 340234759.40999997,
+"posto": 8,
+"posizioni_aperte": 106946818.42,
+"conto_a_leva": 11321965.61
+},
+{
+"indirizzo": "0x45d26f28196d226497130c4bac709d808fed4029",
+"conto": 47768406.334835,
+"volume_mese": 9793913.05,
+"posto": 10,
+"posizioni_aperte": 88052057.33,
+"conto_a_leva": 17135806.1
+},
+{
+"indirizzo": "0x64b766b07362405a9cc19c2226490f3015929da9",
+"conto": 28121235.486666,
+"volume_mese": 1588477255.69,
+"posto": 26,
+"posizioni_aperte": 86639699.7,
+"conto_a_leva": 11431879.22
+},
+{
+"indirizzo": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
+"conto": 28337034.293734,
+"volume_mese": 2026298645.78,
+"posto": 25,
+"posizioni_aperte": 77385357.5,
+"conto_a_leva": 14612409.28
+},
+{
+"indirizzo": "0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
+"conto": 21425355.255995,
+"volume_mese": 72463879.74,
+"posto": 40,
+"posizioni_aperte": 70751262.23,
+"conto_a_leva": 10917814.75
+},
+{
+"indirizzo": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+"conto": 13501908.232216,
+"volume_mese": 4687087491.48,
+"posto": 68,
+"posizioni_aperte": 66835333.39,
+"conto_a_leva": 8158907.57
+},
+{
+"indirizzo": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+"conto": 80158463.437178,
+"volume_mese": 17414693871.16,
+"posto": 3,
+"posizioni_aperte": 66698097.9,
+"conto_a_leva": 29850792.07
+},
+{
+"indirizzo": "0x99466e1f59811cce3f71a8fa8bf3430ec367f6b9",
+"conto": 8887422.609413,
+"volume_mese": 72957302.14,
+"posto": 121,
+"posizioni_aperte": 55414728.26,
+"conto_a_leva": 7721086.65
+},
+{
+"indirizzo": "0x15a4f009bb324a3fb9e36137136b201e3fe0dfdb",
+"conto": 25354550.657798998,
+"volume_mese": 275884603.88,
+"posto": 33,
+"posizioni_aperte": 53858600.0,
+"conto_a_leva": 5380714.51
+},
+{
+"indirizzo": "0x218a65e21eddeece7a9df38c6bbdd89f692b7da2",
+"conto": 12273818.941492,
+"volume_mese": 18369106.89,
+"posto": 75,
+"posizioni_aperte": 53008973.85,
+"conto_a_leva": 11336627.61
+},
+{
+"indirizzo": "0xca4903c207a0df58bf37d4bc8bbc5210726f53c8",
+"conto": 15018076.301157,
+"volume_mese": 102251151.61999999,
+"posto": 62,
+"posizioni_aperte": 44014505.17,
+"conto_a_leva": 12716167.64
+},
+{
+"indirizzo": "0x04889bbfa46fcf754ba06b1ca6d3e83265dcd87d",
+"conto": 2957983.824597,
+"volume_mese": 6442441761.77,
+"posto": 372,
+"posizioni_aperte": 40676580.0,
+"conto_a_leva": 3115709.87
+},
+{
+"indirizzo": "0x9c6a5b4662c722d2c47f43d6c9813cb080ffa4ed",
+"conto": 8386573.889297,
+"volume_mese": 273669023.98,
+"posto": 139,
+"posizioni_aperte": 38415000.0,
+"conto_a_leva": 8240363.97
+},
+{
+"indirizzo": "0x10e14ba2d77263543be1bdb2851b0933ddf4f4bd",
+"conto": 15760709.144974,
+"volume_mese": 96332234.52,
+"posto": 59,
+"posizioni_aperte": 36384765.56,
+"conto_a_leva": 11180648.73
+},
+{
+"indirizzo": "0x37b81ab9e3ab04b9e3738e4891621205aaa31fd5",
+"conto": 10884392.778245,
+"volume_mese": 161488349.42,
+"posto": 94,
+"posizioni_aperte": 32790241.58,
+"conto_a_leva": 3268576.66
+},
+{
+"indirizzo": "0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5",
+"conto": 11720148.654699,
+"volume_mese": 647329471.22,
+"posto": 85,
+"posizioni_aperte": 32467609.96,
+"conto_a_leva": 2679205.64
+},
+{
+"indirizzo": "0xde8d9e530b0528ffa7b1190f862536c055dd9524",
+"conto": 6975695.976882,
+"volume_mese": 61703050.93,
+"posto": 171,
+"posizioni_aperte": 29552000.0,
+"conto_a_leva": 6340741.52
+},
+{
+"indirizzo": "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0",
+"conto": 35074042.446979,
+"volume_mese": 20433557.4,
+"posto": 15,
+"posizioni_aperte": 29399859.4,
+"conto_a_leva": 3124764.24
+},
+{
+"indirizzo": "0x866c38e48068087ec794a19be9e157703056fccb",
+"conto": 1481496.176752,
+"volume_mese": 240303584.79,
+"posto": 655,
+"posizioni_aperte": 28081230.73,
+"conto_a_leva": 956708.01
+},
+{
+"indirizzo": "0x603351dc1d59709d75f230e2fef348d069db520a",
+"conto": 9683736.288521,
+"volume_mese": 68946794.25,
+"posto": 104,
+"posizioni_aperte": 26051433.37,
+"conto_a_leva": 7605391.99
+},
+{
+"indirizzo": "0x939f95036d2e7b6d7419ec072bf9d967352204d2",
+"conto": 4069659.207236,
+"volume_mese": 158700785.14,
+"posto": 288,
+"posizioni_aperte": 25944915.15,
+"conto_a_leva": 3679228.68
+},
+{
+"indirizzo": "0xfb1898bb5955fdd11704e397104c6a0e0725eb17",
+"conto": 3343666.179334,
+"volume_mese": 22030133.69,
+"posto": 336,
+"posizioni_aperte": 25053681.9,
+"conto_a_leva": 2532325.29
+},
+{
+"indirizzo": "0xb1ec7febea4f841d525785955b7fe0e812d6e86a",
+"conto": 7670306.840792,
+"volume_mese": 426667985.19,
+"posto": 155,
+"posizioni_aperte": 24413778.46,
+"conto_a_leva": 3571890.06
+},
+{
+"indirizzo": "0x5559da6ec434c5723d0ce9c4da7f29e3f8a3d43b",
+"conto": 2913090.40339,
+"volume_mese": 33921001.53,
+"posto": 380,
+"posizioni_aperte": 23952168.42,
+"conto_a_leva": 2518907.56
+},
+{
+"indirizzo": "0x212dce60dcd9aba27b8f3ee21940129fe468f28c",
+"conto": 5757821.698287,
+"volume_mese": 359490695.23,
+"posto": 198,
+"posizioni_aperte": 23924000.0,
+"conto_a_leva": 2506940.26
+},
+{
+"indirizzo": "0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e",
+"conto": 19191012.374250997,
+"volume_mese": 146616035.84000003,
+"posto": 50,
+"posizioni_aperte": 23324518.01,
+"conto_a_leva": 5025038.42
+},
+{
+"indirizzo": "0x874226b22939904f436ff0434e1fd0ab257c8427",
+"conto": 5857665.304307,
+"volume_mese": 384267535.58,
+"posto": 193,
+"posizioni_aperte": 22731266.91,
+"conto_a_leva": 2627212.37
+},
+{
+"indirizzo": "0x3f35bbc704ac31f777dbb30a742834cdbeb33fcd",
+"conto": 5248258.514675,
+"volume_mese": 51438496.63,
+"posto": 219,
+"posizioni_aperte": 22503076.41,
+"conto_a_leva": 3023387.24
+},
+{
+"indirizzo": "0xe81309ec9b79309e4d108ae3a92d1aa618cd6d74",
+"conto": 9090414.783609,
+"volume_mese": 70708283.52,
+"posto": 116,
+"posizioni_aperte": 22105963.28,
+"conto_a_leva": 3601336.69
+},
+{
+"indirizzo": "0x27c9fa86c91b84ddfa15de58c482ff662498d65d",
+"conto": 3749916.491889,
+"volume_mese": 458765802.36,
+"posto": 310,
+"posizioni_aperte": 20842217.19,
+"conto_a_leva": 2315378.98
+},
+{
+"indirizzo": "0xc7d0b62b029d099a1982fbac6e8eb31aadc3e161",
+"conto": 8285851.973332,
+"volume_mese": 21767046.49,
+"posto": 141,
+"posizioni_aperte": 20684995.27,
+"conto_a_leva": 4083183.82
+},
+{
+"indirizzo": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+"conto": 68844021.112914,
+"volume_mese": 5702825726.77,
+"posto": 4,
+"posizioni_aperte": 20411080.22,
+"conto_a_leva": 22100247.9
+},
+{
+"indirizzo": "0xceec48581b3145a575508719f45da07dc57fa7ce",
+"conto": 13454155.642401,
+"volume_mese": 38462365.6,
+"posto": 70,
+"posizioni_aperte": 20309520.0,
+"conto_a_leva": 2015923.8
+},
+{
+"indirizzo": "0xf08193e61aedd3139bcb0c95c773e3c65de9e39e",
+"conto": 7430218.748992,
+"volume_mese": 177643672.85,
+"posto": 163,
+"posizioni_aperte": 19346382.86,
+"conto_a_leva": 7429977.25
+},
+{
+"indirizzo": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
+"conto": 27047712.64737,
+"volume_mese": 1958331069.72,
+"posto": 29,
+"posizioni_aperte": 19333235.21,
+"conto_a_leva": 6176341.09
+},
+{
+"indirizzo": "0xb829fd12a23c88e0f1eb85238799f8fd400a3a81",
+"conto": 2638373.306373,
+"volume_mese": 81450161.52,
+"posto": 402,
+"posizioni_aperte": 19272048.67,
+"conto_a_leva": 2281367.22
+},
+{
+"indirizzo": "0x8cc94dc843e1ea7a19805e0cca43001123512b6a",
+"conto": 6347108.826076,
+"volume_mese": 23067074.67,
+"posto": 184,
+"posizioni_aperte": 18084706.8,
+"conto_a_leva": 3265748.49
+},
+{
+"indirizzo": "0x77662182fbcc368f94a1dcfd55cacffc1ec10471",
+"conto": 10428122.129847,
+"volume_mese": 67901945.04,
+"posto": 100,
+"posizioni_aperte": 17904213.16,
+"conto_a_leva": 1917373.75
+},
+{
+"indirizzo": "0x31b1ecf848443472e34d204a134812d86ab01434",
+"conto": 4084199.565001,
+"volume_mese": 52529594.11,
+"posto": 286,
+"posizioni_aperte": 17734800.0,
+"conto_a_leva": 3131403.0
+},
+{
+"indirizzo": "0xba5d9cc840745aeeeeedac5712e32f13ab8ea352",
+"conto": 4583851.818919,
+"volume_mese": 29513722.46,
+"posto": 252,
+"posizioni_aperte": 17215011.29,
+"conto_a_leva": 2916793.79
+},
+{
+"indirizzo": "0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
+"conto": 8863873.069625,
+"volume_mese": 47332283.03,
+"posto": 123,
+"posizioni_aperte": 17117122.28,
+"conto_a_leva": 2296799.09
+},
+{
+"indirizzo": "0xb581d667c53fd8a50bf7ffd817be0e62daa16f4f",
+"conto": 5351609.814854,
+"volume_mese": 9291324.53,
+"posto": 213,
+"posizioni_aperte": 16959945.07,
+"conto_a_leva": 4472081.7
+},
+{
+"indirizzo": "0xe927f4a34074229d5432c17091af8828514498ef",
+"conto": 5326880.005243,
+"volume_mese": 42526777.72,
+"posto": 215,
+"posizioni_aperte": 16453100.0,
+"conto_a_leva": 1891826.64
+},
+{
+"indirizzo": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+"conto": 24712617.547177,
+"volume_mese": 181561210.98,
+"posto": 34,
+"posizioni_aperte": 16196805.24,
+"conto_a_leva": 2227477.11
+},
+{
+"indirizzo": "0x52a139ec4940ac130b0e50de39da8a696ba6633a",
+"conto": 15215952.082463,
+"volume_mese": 165060511.75,
+"posto": 61,
+"posizioni_aperte": 15786870.0,
+"conto_a_leva": 1559266.5
+},
+{
+"indirizzo": "0x9321d8117e73b0c79035f0e87debcfd8dbb1d75a",
+"conto": 8649506.453063,
+"volume_mese": 279201945.49,
+"posto": 131,
+"posizioni_aperte": 15670180.0,
+"conto_a_leva": 1767476.22
+},
+{
+"indirizzo": "0x156115e100141e9330620c253225cc5ee598a31a",
+"conto": 29523136.291617,
+"volume_mese": 18674671.17,
+"posto": 23,
+"posizioni_aperte": 15643019.78,
+"conto_a_leva": 1529715.26
+},
+{
+"indirizzo": "0x7a8dcc5e6f70afe4d710fdc270224971088dacf4",
+"conto": 10909768.843498,
+"volume_mese": 65887829.34,
+"posto": 93,
+"posizioni_aperte": 15365366.99,
+"conto_a_leva": 3055396.66
+},
+{
+"indirizzo": "0xc26cbb6483229e0d0f9a1cab675271eda535b8f4",
+"conto": 26226740.63122,
+"volume_mese": 332542642.98,
+"posto": 30,
+"posizioni_aperte": 14867764.45,
+"conto_a_leva": 5176469.71
+},
+{
+"indirizzo": "0xc63a0f0db2c9604283172e83bd035902e0f0a3cd",
+"conto": 3777777.913986,
+"volume_mese": 28040019.17,
+"posto": 307,
+"posizioni_aperte": 14779000.0,
+"conto_a_leva": 3185970.76
+},
+{
+"indirizzo": "0x5f94a51948d2376ad34a6fadfa2544e651b74b96",
+"conto": 6990627.88483,
+"volume_mese": 9713955.93,
+"posto": 170,
+"posizioni_aperte": 14449859.16,
+"conto_a_leva": 2641329.79
+},
+{
+"indirizzo": "0x16bf84af3f85f8c8a97597bf2be549dfe0dee637",
+"conto": 5170237.099365,
+"volume_mese": 39613064.58,
+"posto": 224,
+"posizioni_aperte": 14355900.0,
+"conto_a_leva": 4983173.2
+},
+{
+"indirizzo": "0x08bf75d17046412ae08c95b6106993f714487872",
+"conto": 2484734.602159,
+"volume_mese": 2023656.24,
+"posto": 422,
+"posizioni_aperte": 14209907.52,
+"conto_a_leva": 750775.55
+},
+{
+"indirizzo": "0xd1df0d14303dd96ecab9409ad8bd838acec2b413",
+"conto": 4823377.196279,
+"volume_mese": 14217657.71,
+"posto": 239,
+"posizioni_aperte": 13899574.33,
+"conto_a_leva": 1108176.52
+},
+{
+"indirizzo": "0x07fd993f0fa3a185f7207adccd29f7a87404689d",
+"conto": 4273143.107604,
+"volume_mese": 79025512.92,
+"posto": 269,
+"posizioni_aperte": 13846108.89,
+"conto_a_leva": 4275642.42
+},
+{
+"indirizzo": "0xe187055ff406f8cdf59fbae53ec20d4ecd9b771d",
+"conto": 8526070.396935,
+"volume_mese": 31522311.09,
+"posto": 132,
+"posizioni_aperte": 13761569.56,
+"conto_a_leva": 891212.49
+},
+{
+"indirizzo": "0xd6e56265890b76413d1d527eb9b75e334c0c5b42",
+"conto": 9320010.04284,
+"volume_mese": 36098964.12,
+"posto": 107,
+"posizioni_aperte": 13518114.55,
+"conto_a_leva": 9333478.98
+},
+{
+"indirizzo": "0xb695651daa495f59dd2725c6fe98322d8b51a92d",
+"conto": 20292182.720023,
+"volume_mese": 162113490.14,
+"posto": 46,
+"posizioni_aperte": 13345338.7,
+"conto_a_leva": 7138223.03
+},
+{
+"indirizzo": "0x9aa589355bf745db9784c8ef3c646360f11b58af",
+"conto": 9363764.943538,
+"volume_mese": 162947838.28,
+"posto": 106,
+"posizioni_aperte": 13249462.73,
+"conto_a_leva": 1286230.36
+},
+{
+"indirizzo": "0x51f63885534cb494f4592a0311551f369bff2b39",
+"conto": 2435878.958411,
+"volume_mese": 65266555.13,
+"posto": 432,
+"posizioni_aperte": 13208913.65,
+"conto_a_leva": 2424928.44
+},
+{
+"indirizzo": "0x5ece3095b6b9fcd6e4566dfd440be4f7609baded",
+"conto": 4095429.977626,
+"volume_mese": 19363352.63,
+"posto": 283,
+"posizioni_aperte": 13127701.81,
+"conto_a_leva": 1305853.27
+},
+{
+"indirizzo": "0xcc76b68ad97dc2516bdbb27d0e04c363037a28a4",
+"conto": 2127263.840707,
+"volume_mese": 762132072.95,
+"posto": 475,
+"posizioni_aperte": 13082607.41,
+"conto_a_leva": 2069241.6
+},
+{
+"indirizzo": "0xacb66d1996501bcc82a0e7819c9e041599f5efbd",
+"conto": 5556175.078196,
+"volume_mese": 51814926.51,
+"posto": 204,
+"posizioni_aperte": 12845117.63,
+"conto_a_leva": 994262.7
+},
+{
+"indirizzo": "0x6ea486a3426563e23023125f18867117878f0ea7",
+"conto": 2537539.485935,
+"volume_mese": 26613296.55,
+"posto": 417,
+"posizioni_aperte": 12816767.5,
+"conto_a_leva": 2602996.84
+},
+{
+"indirizzo": "0x83b60765df7af084b81bfa5245fee7fdc172e049",
+"conto": 3010527.596741,
+"volume_mese": 299595198.52,
+"posto": 368,
+"posizioni_aperte": 12417786.35,
+"conto_a_leva": 1569722.96
+},
+{
+"indirizzo": "0x32470ba8705fe6ef0dbb2875339560b90bee680a",
+"conto": 1738296.848359,
+"volume_mese": 55146816.93,
+"posto": 573,
+"posizioni_aperte": 11977200.0,
+"conto_a_leva": 1650938.69
+},
+{
+"indirizzo": "0x123dbca6a27005a3c4ce10cb66ee8ece8fc13bff",
+"conto": 2455465.179654,
+"volume_mese": 30055330.36,
+"posto": 425,
+"posizioni_aperte": 11902645.76,
+"conto_a_leva": 1972861.52
+},
+{
+"indirizzo": "0xbd1c84113c6deb5044be0c2221f9e9403811ff0e",
+"conto": 4818749.656781,
+"volume_mese": 2581655.83,
+"posto": 240,
+"posizioni_aperte": 11821600.0,
+"conto_a_leva": 1515964.12
+},
+{
+"indirizzo": "0xb86dad6ceedd625cb860e6762516f9647f2ef2f3",
+"conto": 6858338.348638,
+"volume_mese": 10582153.55,
+"posto": 175,
+"posizioni_aperte": 11306351.09,
+"conto_a_leva": 2411597.58
+},
+{
+"indirizzo": "0x015354106478dda69c4aae3c0cf801290b738052",
+"conto": 12014179.621786,
+"volume_mese": 15583252.61,
+"posto": 82,
+"posizioni_aperte": 11241966.55,
+"conto_a_leva": 7557514.37
+},
+{
+"indirizzo": "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
+"conto": 3796143.973003,
+"volume_mese": 38873386.7,
+"posto": 306,
+"posizioni_aperte": 11165841.12,
+"conto_a_leva": 924052.26
+},
+{
+"indirizzo": "0x7717a7a245d9f950e586822b8c9b46863ed7bd7e",
+"conto": 8280692.712061,
+"volume_mese": 1259888580.83,
+"posto": 142,
+"posizioni_aperte": 10706880.47,
+"conto_a_leva": 4498221.23
+},
+{
+"indirizzo": "0x67fcc46ed2a63971697dad2fc7bb0091fe89e51d",
+"conto": 8665310.675673999,
+"volume_mese": 21261859.11,
+"posto": 130,
+"posizioni_aperte": 10691346.14,
+"conto_a_leva": 1047922.77
+},
+{
+"indirizzo": "0x0c5d0549a1f7ad185286a08bfc10f8e9a1c936b3",
+"conto": 4021954.346412,
+"volume_mese": 1815804.61,
+"posto": 292,
+"posizioni_aperte": 10392592.8,
+"conto_a_leva": 1315078.11
+},
+{
+"indirizzo": "0x1ee7a73cb5b0b6b056d8138085b2009e6a6bedf5",
+"conto": 872870.96314,
+"volume_mese": 999638663.62,
+"posto": 1007,
+"posizioni_aperte": 10101484.7,
+"conto_a_leva": 925871.16
+},
+{
+"indirizzo": "0x4b1c09fa8322548360a76a3747e32a60a864bc38",
+"conto": 1857690.398024,
+"volume_mese": 33387183.43,
+"posto": 534,
+"posizioni_aperte": 9661991.93,
+"conto_a_leva": 1836256.43
+},
+{
+"indirizzo": "0x4fd04553468610e5a88a2cffa38e057c954312da",
+"conto": 10163559.691091,
+"volume_mese": 5552084.82,
+"posto": 101,
+"posizioni_aperte": 9642025.24,
+"conto_a_leva": 957343.56
+},
+{
+"indirizzo": "0xd7f2e49d9cfe629e4134b65a8c41b3f2e5cd299f",
+"conto": 1828863.397645,
+"volume_mese": 209936931.29,
+"posto": 540,
+"posizioni_aperte": 9580203.83,
+"conto_a_leva": 998521.97
+},
+{
+"indirizzo": "0x99b807575a97d8bc68e758fea7ae311a828ec23b",
+"conto": 2852191.271812,
+"volume_mese": 148830179.45,
+"posto": 385,
+"posizioni_aperte": 9570960.0,
+"conto_a_leva": 980100.0
+},
+{
+"indirizzo": "0x7eb9026d0183942458bd4660371c3cc0a2df3beb",
+"conto": 2258547.161121,
+"volume_mese": 108345699.26,
+"posto": 453,
+"posizioni_aperte": 9570000.0,
+"conto_a_leva": 2113363.72
+},
+{
+"indirizzo": "0x3440f23a87f1950e7a88cd248fd270e92d1132c5",
+"conto": 1710846.482263,
+"volume_mese": 17139177.83,
+"posto": 580,
+"posizioni_aperte": 9553061.45,
+"conto_a_leva": 953740.69
+},
+{
+"indirizzo": "0x09dccb6f33b986987457d33db6801b74d2a2c094",
+"conto": 3706408.110481,
+"volume_mese": 1757310.79,
+"posto": 311,
+"posizioni_aperte": 9310770.0,
+"conto_a_leva": 996298.44
+},
+{
+"indirizzo": "0x92cbb22a9b9fc01da9914c9b39ed904dd61b859c",
+"conto": 11341809.457686,
+"volume_mese": 559302720.99,
+"posto": 88,
+"posizioni_aperte": 9300078.79,
+"conto_a_leva": 929331.92
+},
+{
+"indirizzo": "0x03ef8f736498047c3349bb2c18311d1bb4a79054",
+"conto": 12067527.371667,
+"volume_mese": 9184625.74,
+"posto": 80,
+"posizioni_aperte": 9104785.51,
+"conto_a_leva": 935031.48
+},
+{
+"indirizzo": "0x36784a2d9d952e6d4fd6abfa25aea218a5ceb209",
+"conto": 2363230.95321,
+"volume_mese": 88238421.07,
+"posto": 438,
+"posizioni_aperte": 9033704.76,
+"conto_a_leva": 938247.6
+},
+{
+"indirizzo": "0xa117e35a5fd59649b522734fc797b71347057b2c",
+"conto": 4280871.472561,
+"volume_mese": 37639352.78,
+"posto": 268,
+"posizioni_aperte": 8999188.4,
+"conto_a_leva": 839294.75
+},
+{
+"indirizzo": "0x888e000c78b8f1aada5b3c99f880794907b76d77",
+"conto": 4111631.970201,
+"volume_mese": 122122050.2,
+"posto": 280,
+"posizioni_aperte": 8796588.47,
+"conto_a_leva": 1160847.74
+},
+{
+"indirizzo": "0xb632c6580173a16154f17cdafc6eb27e95cf73b7",
+"conto": 1879764.716045,
+"volume_mese": 49352349.9,
+"posto": 527,
+"posizioni_aperte": 8622342.86,
+"conto_a_leva": 1313860.03
+},
+{
+"indirizzo": "0x28bbaaa5b431ed61ea6a9b3394f76616e00cfca6",
+"conto": 1741333.426535,
+"volume_mese": 34565494.5,
+"posto": 571,
+"posizioni_aperte": 8475947.09,
+"conto_a_leva": 766815.63
+},
+{
+"indirizzo": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
+"conto": 43680806.636734,
+"volume_mese": 212000511.7,
+"posto": 13,
+"posizioni_aperte": 8426246.76,
+"conto_a_leva": 977243.39
+},
+{
+"indirizzo": "0x0748e296e5a350ec36c8487a1cea406e1b57d4b2",
+"conto": 4147134.4662610004,
+"volume_mese": 46853772.66,
+"posto": 275,
+"posizioni_aperte": 8330730.72,
+"conto_a_leva": 1605444.54
+},
+{
+"indirizzo": "0xd9012a0c82242b04ee09e45e98b24903f982d975",
+"conto": 4176059.027706,
+"volume_mese": 223849557.28,
+"posto": 272,
+"posizioni_aperte": 8240813.49,
+"conto_a_leva": 793842.75
+},
+{
+"indirizzo": "0x654016a8c9fcf0c4cb7ed6078aba21f7f399f7b7",
+"conto": 2981921.000823,
+"volume_mese": 25112206.67,
+"posto": 370,
+"posizioni_aperte": 8225291.91,
+"conto_a_leva": 3011123.12
+},
+{
+"indirizzo": "0xbcd420d13362532756c968f663f96ba95e240dd2",
+"conto": 2188150.123275,
+"volume_mese": 235168111.88,
+"posto": 462,
+"posizioni_aperte": 8154861.63,
+"conto_a_leva": 815292.27
+},
+{
+"indirizzo": "0x61a3a9f991fba2a1ead7dbb091ea37e1871d48bf",
+"conto": 4698092.910951,
+"volume_mese": 178814820.96,
+"posto": 246,
+"posizioni_aperte": 8133158.83,
+"conto_a_leva": 3964166.69
+},
+{
+"indirizzo": "0xdd53c5297309130ab5fe5623dc905752e3342b13",
+"conto": 8837671.371861,
+"volume_mese": 38740887.64,
+"posto": 124,
+"posizioni_aperte": 8068593.72,
+"conto_a_leva": 8855199.97
+},
+{
+"indirizzo": "0x2d23b731e5f04996a2dfdbe434c7d922afdb5e00",
+"conto": 4322461.639993999,
+"volume_mese": 807598618.4399999,
+"posto": 263,
+"posizioni_aperte": 7979842.17,
+"conto_a_leva": 751727.25
+},
+{
+"indirizzo": "0x6c93641c0a049a171bf80b34d639c51c31b259a4",
+"conto": 3216234.574802,
+"volume_mese": 2097607.94,
+"posto": 351,
+"posizioni_aperte": 7853676.6,
+"conto_a_leva": 1008345.68
+},
+{
+"indirizzo": "0x0c4a3a7ac74d43732f9b5ea507f01ab72a381b19",
+"conto": 2511346.068968,
+"volume_mese": 173243263.56,
+"posto": 420,
+"posizioni_aperte": 7824780.68,
+"conto_a_leva": 2475346.26
+},
+{
+"indirizzo": "0x482b0f4dad512fe086e121882a81e34c374acae4",
+"conto": 2148889.22064,
+"volume_mese": 151610821.23,
+"posto": 472,
+"posizioni_aperte": 7702003.17,
+"conto_a_leva": 934171.68
+},
+{
+"indirizzo": "0xbfc79c444c41a74516bf31237ebf586a231480b4",
+"conto": 4946925.063082,
+"volume_mese": 8602015.52,
+"posto": 234,
+"posizioni_aperte": 7621426.2,
+"conto_a_leva": 880293.24
+},
+{
+"indirizzo": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+"conto": 38309755.941432,
+"volume_mese": 837289539.83,
+"posto": 14,
+"posizioni_aperte": 7569271.95,
+"conto_a_leva": 9649022.31
+},
+{
+"indirizzo": "0x26ae45a9972e48bea4e22be17a848c41804e2b51",
+"conto": 1530076.9969,
+"volume_mese": 37884996.56,
+"posto": 633,
+"posizioni_aperte": 7442794.5,
+"conto_a_leva": 614135.34
+},
+{
+"indirizzo": "0x418aa6bf98a2b2bc93779f810330d88cde488888",
+"conto": 2099166.076785,
+"volume_mese": 29480139.54,
+"posto": 482,
+"posizioni_aperte": 7392000.0,
+"conto_a_leva": 525110.9
+},
+{
+"indirizzo": "0x6c30aa0cde2f656b31bef31413cf16e2cd206b2f",
+"conto": 3311625.079821,
+"volume_mese": 208029969.39,
+"posto": 340,
+"posizioni_aperte": 7390994.97,
+"conto_a_leva": 649514.97
+},
+{
+"indirizzo": "0xe4d1fa7e6141f9131345117bdb8b5701bca67662",
+"conto": 925128.825319,
+"volume_mese": 382107899.21,
+"posto": 961,
+"posizioni_aperte": 7323030.0,
+"conto_a_leva": 881704.57
+},
+{
+"indirizzo": "0xfeec88b13fc0be31695069f02bac18538a154e9c",
+"conto": 788067.975148,
+"volume_mese": 4791748.57,
+"posto": 1083,
+"posizioni_aperte": 7316710.84,
+"conto_a_leva": 553714.32
+},
+{
+"indirizzo": "0x91a9cadcd7e36cbe8ff604cb634307d7b7643f70",
+"conto": 4088275.067432,
+"volume_mese": 2085745.61,
+"posto": 285,
+"posizioni_aperte": 7225699.18,
+"conto_a_leva": 867201.27
+},
+{
+"indirizzo": "0x36197aa51293bce4eea86312d0848d2c067c2c8a",
+"conto": 2728147.171976,
+"volume_mese": 10053348.13,
+"posto": 394,
+"posizioni_aperte": 7217950.51,
+"conto_a_leva": 1654103.12
+},
+{
+"indirizzo": "0xad59ed47c226987cf458a63428ca10887773ba81",
+"conto": 13560670.583053,
+"volume_mese": 1315480.72,
+"posto": 67,
+"posizioni_aperte": 7187532.58,
+"conto_a_leva": 1503951.57
+},
+{
+"indirizzo": "0x519c721de735f7c9e6146d167852e60d60496a47",
+"conto": 25788786.063795,
+"volume_mese": 155909582.04,
+"posto": 32,
+"posizioni_aperte": 7172700.0,
+"conto_a_leva": 752037.17
+},
+{
+"indirizzo": "0x7e1ad5e2bbe30d6d202e7c41036ea0a07c560be9",
+"conto": 1180657.315569,
+"volume_mese": 63548752.92,
+"posto": 789,
+"posizioni_aperte": 7092063.33,
+"conto_a_leva": 730376.53
+},
+{
+"indirizzo": "0x5647249079e257329ecb6f46ed41821d3c69e7de",
+"conto": 5301539.778457,
+"volume_mese": 62090634.9,
+"posto": 217,
+"posizioni_aperte": 6975825.21,
+"conto_a_leva": 1023101.89
+},
+{
+"indirizzo": "0x1c421e23d8fa25bf2dcbd54c1f51273128ba22b5",
+"conto": 1199866.102314,
+"volume_mese": 20665328.35,
+"posto": 777,
+"posizioni_aperte": 6890483.59,
+"conto_a_leva": 693856.3
+},
+{
+"indirizzo": "0xb82359e0fdf3095dd8471df3f3c26aba5b369763",
+"conto": 2088867.477299,
+"volume_mese": 32698884.24,
+"posto": 484,
+"posizioni_aperte": 6826372.33,
+"conto_a_leva": 695021.65
+},
+{
+"indirizzo": "0x97f8219e401f07752a60ddb0a75efda96d1389d9",
+"conto": 10968702.656183999,
+"volume_mese": 254177514.22,
+"posto": 92,
+"posizioni_aperte": 6634771.23,
+"conto_a_leva": 897950.83
+},
+{
+"indirizzo": "0x9eec98d048d06d9cd75318fffa3f3960e081daab",
+"conto": 2283911.205388,
+"volume_mese": 41852101.1,
+"posto": 448,
+"posizioni_aperte": 6623671.02,
+"conto_a_leva": 477949.43
+},
+{
+"indirizzo": "0x7c27f4de1cad1b759fefa780e1158c8c8976c626",
+"conto": 1951376.517707,
+"volume_mese": 11125146.85,
+"posto": 511,
+"posizioni_aperte": 6619416.82,
+"conto_a_leva": 725583.08
+},
+{
+"indirizzo": "0xd47587702a91731dc1089b5db0932cf820151a91",
+"conto": 10554016.352143,
+"volume_mese": 6839874.5,
+"posto": 98,
+"posizioni_aperte": 6608467.1,
+"conto_a_leva": 923159.94
+},
+{
+"indirizzo": "0xebe126adabe1a8f08d3ce53b45e7cc994ca14070",
+"conto": 18867682.107142,
+"volume_mese": 308657818.78999996,
+"posto": 51,
+"posizioni_aperte": 6600729.54,
+"conto_a_leva": 4918719.58
+},
+{
+"indirizzo": "0xd21d931890d27b6e7e2e668f27931e17698e90f1",
+"conto": 2920631.827731,
+"volume_mese": 21166165.98,
+"posto": 377,
+"posizioni_aperte": 6548031.75,
+"conto_a_leva": 2742719.53
+},
+{
+"indirizzo": "0x77435010f5e34e2fa04f5ce7d49e57a8bd8de4fe",
+"conto": 3217956.110654,
+"volume_mese": 67442012.33,
+"posto": 349,
+"posizioni_aperte": 6283728.42,
+"conto_a_leva": 669730.32
+},
+{
+"indirizzo": "0x0283c3c2df1d88cfb13ec35d007d01b128932aa7",
+"conto": 9041428.091198,
+"volume_mese": 19387516.07,
+"posto": 117,
+"posizioni_aperte": 6220370.0,
+"conto_a_leva": 546491.41
+},
+{
+"indirizzo": "0x77eeda199553e33b246e4b4666849b9ad0972902",
+"conto": 2600992.981324,
+"volume_mese": 256065125.03,
+"posto": 406,
+"posizioni_aperte": 6184235.54,
+"conto_a_leva": 606168.97
+},
+{
+"indirizzo": "0xe657c2b5c2c985f40d1dda3bab6b10220cf3f300",
+"conto": 5867019.315064,
+"volume_mese": 220930655.07,
+"posto": 192,
+"posizioni_aperte": 6100620.0,
+"conto_a_leva": 616612.22
+},
+{
+"indirizzo": "0x99460c6b44fd9d93528b3b6e3365793acb40bb46",
+"conto": 672971.753553,
+"volume_mese": 66302856.72,
+"posto": 1199,
+"posizioni_aperte": 6041015.0,
+"conto_a_leva": 619323.69
+},
+{
+"indirizzo": "0x837686cfda8a79adfb8465d39240c54166bf9a1e",
+"conto": 3841331.66942,
+"volume_mese": 1936767.42,
+"posto": 298,
+"posizioni_aperte": 6022147.47,
+"conto_a_leva": 994459.62
+},
+{
+"indirizzo": "0x79f4b5b3eb1af0cc33576d09d1566f89e7b009c8",
+"conto": 572382.584808,
+"volume_mese": 174760957.25,
+"posto": 1337,
+"posizioni_aperte": 5992123.59,
+"conto_a_leva": 591755.46
+},
+{
+"indirizzo": "0xfce053a5e461683454bf37ad66d20344c0e3f4c0",
+"conto": 4938410.326331,
+"volume_mese": 9786266.99,
+"posto": 235,
+"posizioni_aperte": 5910800.0,
+"conto_a_leva": 570136.0
+},
+{
+"indirizzo": "0x95dd806ffa5d1e46cf85537425bd0f9835cd43f7",
+"conto": 1523861.700061,
+"volume_mese": 3778646.54,
+"posto": 635,
+"posizioni_aperte": 5619144.05,
+"conto_a_leva": 1385308.14
+},
+{
+"indirizzo": "0xd9e7a8ea48fb62cc9bdb2a4a7befbc2675824aff",
+"conto": 2276226.029477,
+"volume_mese": 1318592.18,
+"posto": 450,
+"posizioni_aperte": 5616400.0,
+"conto_a_leva": 597354.72
+},
+{
+"indirizzo": "0x926a8a1bc7fa22e2fdd4459c443158aa38adaf36",
+"conto": 1634517.959369,
+"volume_mese": 220811084.83,
+"posto": 600,
+"posizioni_aperte": 5588120.0,
+"conto_a_leva": 353251.66
+},
+{
+"indirizzo": "0x47f5a6397b79deaaca5c456503e7c1a49357b942",
+"conto": 2130187.39617,
+"volume_mese": 13429199.51,
+"posto": 474,
+"posizioni_aperte": 5577428.21,
+"conto_a_leva": 1052481.42
+},
+{
+"indirizzo": "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e",
+"conto": 3228937.84218,
+"volume_mese": 2635337.51,
+"posto": 347,
+"posizioni_aperte": 5532637.1,
+"conto_a_leva": 785393.23
+},
+{
+"indirizzo": "0x051c2e6d49cf82ebc47f08f9b85800f94fc9693c",
+"conto": 2628951.384051,
+"volume_mese": 40482359.88,
+"posto": 403,
+"posizioni_aperte": 5473877.27,
+"conto_a_leva": 565324.95
+},
+{
+"indirizzo": "0x5ad96a3986b9d2cfab1d39c68002edd17263f5ef",
+"conto": 3565168.895076,
+"volume_mese": 232244668.02,
+"posto": 318,
+"posizioni_aperte": 5454557.91,
+"conto_a_leva": 2712761.66
+},
+{
+"indirizzo": "0xe73fcbcf1450395bdae5eaea4201f17bdcdb5929",
+"conto": 1193378.888749,
+"volume_mese": 27085327.97,
+"posto": 781,
+"posizioni_aperte": 5432200.2,
+"conto_a_leva": 698967.15
+},
+{
+"indirizzo": "0x0400ad96331e0a3d41e75a1d7950b93e466d1173",
+"conto": 16775423.408977998,
+"volume_mese": 33619821.5,
+"posto": 55,
+"posizioni_aperte": 5424145.81,
+"conto_a_leva": 851393.92
+},
+{
+"indirizzo": "0x2d99fe0f36c1aebd28a1a2c0e82e8ca13c2ea351",
+"conto": 4788970.410686,
+"volume_mese": 15225363.07,
+"posto": 242,
+"posizioni_aperte": 5324225.57,
+"conto_a_leva": 3416945.31
+},
+{
+"indirizzo": "0x9bbf17b0298ba2d8ac62c17530c92bd4577ae490",
+"conto": 1794600.862575,
+"volume_mese": 5530871.16,
+"posto": 555,
+"posizioni_aperte": 5269110.0,
+"conto_a_leva": 1141545.27
+},
+{
+"indirizzo": "0xaac091f502a773498fb9336f41500fd13098245b",
+"conto": 1206816.966155,
+"volume_mese": 18676244.58,
+"posto": 774,
+"posizioni_aperte": 5235420.0,
+"conto_a_leva": 732926.15
+},
+{
+"indirizzo": "0x8c830d21e41ad688dbf1727ae4425573849daf41",
+"conto": 5615759.39759,
+"volume_mese": 19423459.31,
+"posto": 202,
+"posizioni_aperte": 5222402.28,
+"conto_a_leva": 390327.93
+},
+{
+"indirizzo": "0xd4c1f7e8d876c4749228d515473d36f919583d1d",
+"conto": 2851435.513717,
+"volume_mese": 712805786.56,
+"posto": 386,
+"posizioni_aperte": 5200895.37,
+"conto_a_leva": 2000696.44
+},
+{
+"indirizzo": "0xe2823659be02e0f48a4660e4da008b5e1abfdf29",
+"conto": 2558597.791613,
+"volume_mese": 18556203.34,
+"posto": 414,
+"posizioni_aperte": 5195404.05,
+"conto_a_leva": 931584.02
+},
+{
+"indirizzo": "0x404ca2035b37bf2e83505134ebcf8d03babb5f03",
+"conto": 1144763.732724,
+"volume_mese": 2911716.05,
+"posto": 810,
+"posizioni_aperte": 5184306.84,
+"conto_a_leva": 701139.09
+},
+{
+"indirizzo": "0xf71ab4e4172730ed096b832f37982942935c7215",
+"conto": 983888.4935870001,
+"volume_mese": 2128776550.5400002,
+"posto": 918,
+"posizioni_aperte": 5020050.69,
+"conto_a_leva": 485360.64
+},
+{
+"indirizzo": "0x713611895aea6e327c2731757c492c51df6ffa77",
+"conto": 798127.359338,
+"volume_mese": 145783987.32,
+"posto": 1072,
+"posizioni_aperte": 4956620.79,
+"conto_a_leva": 509225.14
+},
+{
+"indirizzo": "0x3fc56e944aa7b1594c85861b2d46a07f82a2c0c1",
+"conto": 9131519.325564,
+"volume_mese": 25542355.94,
+"posto": 113,
+"posizioni_aperte": 4946296.89,
+"conto_a_leva": 515373.24
+},
+{
+"indirizzo": "0xf2500dbc34617daf22b5186a1bfb9f5f3a33ae13",
+"conto": 4295391.607969,
+"volume_mese": 20320704.19,
+"posto": 267,
+"posizioni_aperte": 4944367.05,
+"conto_a_leva": 2279387.04
+},
+{
+"indirizzo": "0x0514f2f3e0277c47117e3f33d9390efb0acfbdfe",
+"conto": 885528.949007,
+"volume_mese": 5807291.79,
+"posto": 994,
+"posizioni_aperte": 4912497.0,
+"conto_a_leva": 404679.53
+},
+{
+"indirizzo": "0x7e23ead98212f5476768cf51b5dd76da34a35a5a",
+"conto": 3909102.07872,
+"volume_mese": 1190924.55,
+"posto": 296,
+"posizioni_aperte": 4894759.5,
+"conto_a_leva": 2499474.0
+},
+{
+"indirizzo": "0x023a3d058020fb76cca98f01b3c48c8938a22355",
+"conto": 5758955.728883,
+"volume_mese": 1123155663.4299998,
+"posto": 197,
+"posizioni_aperte": 4885506.74,
+"conto_a_leva": 1591777.8
+},
+{
+"indirizzo": "0x7df034b39420cb594128b3428c501dae8176ceb3",
+"conto": 1917152.673822,
+"volume_mese": 39588890.66,
+"posto": 519,
+"posizioni_aperte": 4885401.54,
+"conto_a_leva": 845546.67
+},
+{
+"indirizzo": "0x7583b5364597736a6a72c4ba61ede0a4a37ef4de",
+"conto": 1823814.501103,
+"volume_mese": 1027851.36,
+"posto": 543,
+"posizioni_aperte": 4809182.2,
+"conto_a_leva": 966108.54
+},
+{
+"indirizzo": "0x1525b082ac0e0224bea7069b76632ed109ad2f3f",
+"conto": 1980999.212893,
+"volume_mese": 7563631.58,
+"posto": 502,
+"posizioni_aperte": 4787300.0,
+"conto_a_leva": 957266.29
+},
+{
+"indirizzo": "0xd70832ce681c2dabaf7ba90357229a27ac3b206a",
+"conto": 5806850.096456,
+"volume_mese": 17164221.82,
+"posto": 196,
+"posizioni_aperte": 4784800.0,
+"conto_a_leva": 730002.11
+},
+{
+"indirizzo": "0x28473085ba4aa761eb541914f50a75dd685cd47b",
+"conto": 4568666.263293,
+"volume_mese": 173406553.63,
+"posto": 253,
+"posizioni_aperte": 4770467.65,
+"conto_a_leva": 1406062.45
+},
+{
+"indirizzo": "0xe86b057f5eb764c9738d6b0d38170befd0723664",
+"conto": 5302188.060244999,
+"volume_mese": 356261486.56,
+"posto": 216,
+"posizioni_aperte": 4715464.9,
+"conto_a_leva": 2366216.56
+},
+{
+"indirizzo": "0x33b7e8a405bfc66107726ed68019d4d10dcbf0af",
+"conto": 23287501.791837,
+"volume_mese": 15082438.78,
+"posto": 37,
+"posizioni_aperte": 4689155.36,
+"conto_a_leva": 1561738.59
+},
+{
+"indirizzo": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
+"conto": 1552953.558992,
+"volume_mese": 7447982.39,
+"posto": 624,
+"posizioni_aperte": 4679449.61,
+"conto_a_leva": 790448.77
+},
+{
+"indirizzo": "0x73ce82fb75868af2a687e9889fcf058dd1cf8ce9",
+"conto": 1135078.562771,
+"volume_mese": 3088440.03,
+"posto": 822,
+"posizioni_aperte": 4670709.2,
+"conto_a_leva": 1152571.82
+},
+{
+"indirizzo": "0x2fcb6898d5a0623de19c3691904927685014c4d8",
+"conto": 2846290.55549,
+"volume_mese": 22649738.85,
+"posto": 387,
+"posizioni_aperte": 4611128.95,
+"conto_a_leva": 626545.95
+},
+{
+"indirizzo": "0xeee0d806e4f0a427277433d6b580619918770b53",
+"conto": 1434157.287407,
+"volume_mese": 29414839.52,
+"posto": 673,
+"posizioni_aperte": 4586062.41,
+"conto_a_leva": 606672.26
+},
+{
+"indirizzo": "0x58b27998b4ff896949d5f57466b259e50ee211f3",
+"conto": 8513700.187052,
+"volume_mese": 330462085.12,
+"posto": 134,
+"posizioni_aperte": 4571603.17,
+"conto_a_leva": 472594.18
+},
+{
+"indirizzo": "0xa98143608a6846453c88f29506d64a8b85532e65",
+"conto": 7847943.767304,
+"volume_mese": 4427971.13,
+"posto": 152,
+"posizioni_aperte": 4532533.18,
+"conto_a_leva": 516469.89
+},
+{
+"indirizzo": "0x8717fc75e3d24701080b34fb388da2f0f4196a97",
+"conto": 1845017.919984,
+"volume_mese": 5207383.1,
+"posto": 537,
+"posizioni_aperte": 4489954.51,
+"conto_a_leva": 436225.21
+},
+{
+"indirizzo": "0xf47237079aeec748370d5ac827747f490e8f5d8b",
+"conto": 3359297.260389,
+"volume_mese": 6982133.02,
+"posto": 334,
+"posizioni_aperte": 4489253.17,
+"conto_a_leva": 512116.26
+},
+{
+"indirizzo": "0x17c3c8fdbcb7d1b240ce08965e09b1fc91cba868",
+"conto": 9952332.029794002,
+"volume_mese": 247239968.85,
+"posto": 103,
+"posizioni_aperte": 4470176.1,
+"conto_a_leva": 1693007.63
+},
+{
+"indirizzo": "0xa4dedda59f2908b92ae192cfd494839373bcb3c4",
+"conto": 1206828.513225,
+"volume_mese": 262370614.44,
+"posto": 773,
+"posizioni_aperte": 4437900.0,
+"conto_a_leva": 454374.0
+},
+{
+"indirizzo": "0x1338a67b37aeaf796357d78501a0c3695c51c48e",
+"conto": 3060198.246713,
+"volume_mese": 83542609.08,
+"posto": 363,
+"posizioni_aperte": 4346235.6,
+"conto_a_leva": 1502708.47
+},
+{
+"indirizzo": "0x970181c8e347f026da8932b7a9352fafc5bc2a31",
+"conto": 917073.011886,
+"volume_mese": 920198499.36,
+"posto": 967,
+"posizioni_aperte": 4338200.07,
+"conto_a_leva": 505639.45
+},
+{
+"indirizzo": "0x9c16bc8f1104e4d2f72267eb981fa12de7cc4a6f",
+"conto": 970912.037513,
+"volume_mese": 3955125.3,
+"posto": 926,
+"posizioni_aperte": 4317475.83,
+"conto_a_leva": 629994.01
+},
+{
+"indirizzo": "0x89720b1831fd8457ea9026f5ffb476ed6d35e6bd",
+"conto": 4416000.040567,
+"volume_mese": 2170415.48,
+"posto": 258,
+"posizioni_aperte": 4274838.92,
+"conto_a_leva": 851550.69
+},
+{
+"indirizzo": "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3",
+"conto": 33527820.789646,
+"volume_mese": 31692354.84,
+"posto": 18,
+"posizioni_aperte": 4228416.22,
+"conto_a_leva": 712536.63
+},
+{
+"indirizzo": "0x4f0e9b49e7fa7ab3855591c8078b540a7e88ee03",
+"conto": 1199146.627208,
+"volume_mese": 4442934.71,
+"posto": 778,
+"posizioni_aperte": 4186591.44,
+"conto_a_leva": 1216334.28
+},
+{
+"indirizzo": "0x8afacaa08de7189d84db9d87b9c21c2f1ac28113",
+"conto": 2206513.260824,
+"volume_mese": 202697205.8,
+"posto": 460,
+"posizioni_aperte": 4177294.93,
+"conto_a_leva": 1233462.96
+},
+{
+"indirizzo": "0x0d438ba1817d0958ae3bf70b23faaf1d0117c930",
+"conto": 1269397.204519,
+"volume_mese": 16198241.25,
+"posto": 747,
+"posizioni_aperte": 4103629.24,
+"conto_a_leva": 540848.64
+},
+{
+"indirizzo": "0xa6a1140c06c35619038823f58a54f25eb33c29eb",
+"conto": 2619484.397871,
+"volume_mese": 281352409.73,
+"posto": 405,
+"posizioni_aperte": 4009001.8,
+"conto_a_leva": 1183713.45
+},
+{
+"indirizzo": "0xbf5a73e783866d34db7d76f07fda07daf22488ba",
+"conto": 2006501.308065,
+"volume_mese": 24279663.69,
+"posto": 498,
+"posizioni_aperte": 3983301.95,
+"conto_a_leva": 371278.8
+},
+{
+"indirizzo": "0x53f8f390fd4f70941c5d160a964f6893c8dbceff",
+"conto": 4360909.161292,
+"volume_mese": 2266999.79,
+"posto": 260,
+"posizioni_aperte": 3964570.34,
+"conto_a_leva": 4376776.35
+},
+{
+"indirizzo": "0xf02d16a272a842f8bac1d9a9e773aba1933454c6",
+"conto": 12107122.205106,
+"volume_mese": 31269767.24,
+"posto": 78,
+"posizioni_aperte": 3846500.0,
+"conto_a_leva": 775850.0
+},
+{
+"indirizzo": "0xfd7777d5df0f51adb17068e91fa71906cfa345fc",
+"conto": 575724.220582,
+"volume_mese": 10445970.11,
+"posto": 1334,
+"posizioni_aperte": 3830880.0,
+"conto_a_leva": 336025.27
+},
+{
+"indirizzo": "0x8607a7d180de23645db594d90621d837749408d5",
+"conto": 8514595.024256,
+"volume_mese": 12968000.5,
+"posto": 133,
+"posizioni_aperte": 3718288.84,
+"conto_a_leva": 442534.07
+},
+{
+"indirizzo": "0x51f3a19c1dfd8d7fe670e43ce0f66648789c8b34",
+"conto": 1129586.031172,
+"volume_mese": 97122525.14,
+"posto": 828,
+"posizioni_aperte": 3697380.0,
+"conto_a_leva": 480348.71
+},
+{
+"indirizzo": "0x61ceef212ff4a86933c69fb6aca2fe35d8f2a62b",
+"conto": 4105369.00262,
+"volume_mese": 170236881.38,
+"posto": 281,
+"posizioni_aperte": 3696036.98,
+"conto_a_leva": 3978366.82
+},
+{
+"indirizzo": "0xb33b01c9821a99d3d4ec14b1c9a2197524b9af97",
+"conto": 4023367.665592,
+"volume_mese": 20655236.19,
+"posto": 291,
+"posizioni_aperte": 3692719.55,
+"conto_a_leva": 322759.95
+},
+{
+"indirizzo": "0xf29c6bc1147a841519b382459a6d7a373c6b9971",
+"conto": 5393303.6811730005,
+"volume_mese": 485040485.15000004,
+"posto": 211,
+"posizioni_aperte": 3692640.0,
+"conto_a_leva": 602034.47
+},
+{
+"indirizzo": "0xe78c669e99b4dd20291bef01f712f8ca17326b50",
+"conto": 1443944.548908,
+"volume_mese": 17954765.13,
+"posto": 669,
+"posizioni_aperte": 3672409.83,
+"conto_a_leva": 1447282.98
+},
+{
+"indirizzo": "0xeec43209eae3cdc9209e97f6ff5bc763ca8ffebe",
+"conto": 1245094.658232,
+"volume_mese": 5836216.04,
+"posto": 760,
+"posizioni_aperte": 3592575.0,
+"conto_a_leva": 391206.87
+},
+{
+"indirizzo": "0x3ee505ba316879d246a8fd2b3d7ee63b51b44fab",
+"conto": 1068529.82675,
+"volume_mese": 11177178.85,
+"posto": 859,
+"posizioni_aperte": 3585914.22,
+"conto_a_leva": 650862.94
+},
+{
+"indirizzo": "0xad227f63d34e7251c1d0ab65e64eeea07aee4e44",
+"conto": 1630522.235472,
+"volume_mese": 17731329.99,
+"posto": 601,
+"posizioni_aperte": 3555206.56,
+"conto_a_leva": 414241.12
+},
+{
+"indirizzo": "0x960b6c2c4b1498681b8422eb572a8b3a6aa3f0fc",
+"conto": 20100158.864628,
+"volume_mese": 84731670.57,
+"posto": 48,
+"posizioni_aperte": 3546571.28,
+"conto_a_leva": 2465240.16
+},
+{
+"indirizzo": "0xc69ae428f6049e78d445f053d2c1df879c59b34c",
+"conto": 762292.833598,
+"volume_mese": 15196643.83,
+"posto": 1105,
+"posizioni_aperte": 3539701.16,
+"conto_a_leva": 558514.88
+},
+{
+"indirizzo": "0x617eb09d7869de4ea8a9768c5c657ff7c2d80f97",
+"conto": 701217.933223,
+"volume_mese": 8597078.53,
+"posto": 1167,
+"posizioni_aperte": 3499928.3,
+"conto_a_leva": 315530.03
+},
+{
+"indirizzo": "0x817c8cc95d732f0413a158cb038d39537698bc80",
+"conto": 1641415.120523,
+"volume_mese": 31443658.84,
+"posto": 599,
+"posizioni_aperte": 3472890.93,
+"conto_a_leva": 329919.37
+},
+{
+"indirizzo": "0x9475e4bfdfadb5cf4ce7cf805044c0db5a8a6f8e",
+"conto": 5029026.466934,
+"volume_mese": 219409140.09,
+"posto": 229,
+"posizioni_aperte": 3439988.52,
+"conto_a_leva": 498450.93
+},
+{
+"indirizzo": "0xd7eb3e84a7da39016d9893e261e8b3e76099d47b",
+"conto": 1605356.723544,
+"volume_mese": 128673379.11,
+"posto": 610,
+"posizioni_aperte": 3416557.52,
+"conto_a_leva": 899216.78
+},
+{
+"indirizzo": "0x5e9eadc22514f35af45de3ea4c3c9e56d21435ee",
+"conto": 588624.847778,
+"volume_mese": 6350844.32,
+"posto": 1309,
+"posizioni_aperte": 3371032.17,
+"conto_a_leva": 292474.51
+},
+{
+"indirizzo": "0xd1dd6d99c5fb5d31ff52eacce5046c7158859e85",
+"conto": 10515503.580322,
+"volume_mese": 190823563.55,
+"posto": 99,
+"posizioni_aperte": 3338798.8,
+"conto_a_leva": 518949.5
+},
+{
+"indirizzo": "0x2057d4f2b6ea957b63371980775b0a5505a438f0",
+"conto": 4149861.9236529996,
+"volume_mese": 3212965.21,
+"posto": 274,
+"posizioni_aperte": 3333647.29,
+"conto_a_leva": 347260.34
+},
+{
+"indirizzo": "0x41f9ae0b64a0ec4adc788ee5c82d4b824f839017",
+"conto": 1351360.990035,
+"volume_mese": 2957627.04,
+"posto": 705,
+"posizioni_aperte": 3309607.11,
+"conto_a_leva": 366411.63
+},
+{
+"indirizzo": "0xfd6a531508649697c6e133adcb82efcd0c737737",
+"conto": 4588694.750802,
+"volume_mese": 11150259.63,
+"posto": 250,
+"posizioni_aperte": 3300019.36,
+"conto_a_leva": 395985.88
+},
+{
+"indirizzo": "0x9e2cbb5d800181c1ef21b25010dc4ea80eeb5508",
+"conto": 2548726.152882,
+"volume_mese": 168787407.18,
+"posto": 415,
+"posizioni_aperte": 3264969.6,
+"conto_a_leva": 499906.06
+},
+{
+"indirizzo": "0x2d143da9d3af1bf62351477c5d007f95e7fdd8cf",
+"conto": 758077.837908,
+"volume_mese": 6142469.52,
+"posto": 1107,
+"posizioni_aperte": 3238127.93,
+"conto_a_leva": 256643.63
+},
+{
+"indirizzo": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
+"conto": 886404.415828,
+"volume_mese": 6082801.89,
+"posto": 993,
+"posizioni_aperte": 3215721.66,
+"conto_a_leva": 509238.56
+},
+{
+"indirizzo": "0x6dd3146cead144385974e958305d7e4c352846b7",
+"conto": 1101584.786531,
+"volume_mese": 17744636.85,
+"posto": 842,
+"posizioni_aperte": 3159939.56,
+"conto_a_leva": 386421.1
+},
+{
+"indirizzo": "0xe9ec1d90652e13521623fb048f1c77883c597859",
+"conto": 3412040.005377,
+"volume_mese": 45490282.71,
+"posto": 332,
+"posizioni_aperte": 3146339.42,
+"conto_a_leva": 857702.5
+},
+{
+"indirizzo": "0x997f2f901ec568fcf1014c74f9ab4a3c6515a4c3",
+"conto": 907635.011726,
+"volume_mese": 8780845.4,
+"posto": 978,
+"posizioni_aperte": 3122168.67,
+"conto_a_leva": 509123.43
+},
+{
+"indirizzo": "0x8eff8ff863c1a54ec6697b7ad98fe30aa344bd5e",
+"conto": 986398.921507,
+"volume_mese": 2995015.47,
+"posto": 915,
+"posizioni_aperte": 3065642.79,
+"conto_a_leva": 566148.5
+},
+{
+"indirizzo": "0xe86351e0f69bd808def36e7bb2f9107443838bb8",
+"conto": 2874774.140109,
+"volume_mese": 330880623.53,
+"posto": 384,
+"posizioni_aperte": 3029693.55,
+"conto_a_leva": 501089.99
+},
+{
+"indirizzo": "0x4c38ac78bfdda318bd6f15312b34585b0ca72d07",
+"conto": 1438510.246767,
+"volume_mese": 374408870.39,
+"posto": 671,
+"posizioni_aperte": 2996871.46,
+"conto_a_leva": 292820.92
+},
+{
+"indirizzo": "0xb3e475368ed0fa0ad23c04de0423d48a0758806f",
+"conto": 5466359.685211,
+"volume_mese": 8396833.38,
+"posto": 209,
+"posizioni_aperte": 2995133.4,
+"conto_a_leva": 459484.35
+},
+{
+"indirizzo": "0xce7089226233f3e736ada9adc2616f889cc0130d",
+"conto": 1761237.42392,
+"volume_mese": 95331368.87,
+"posto": 566,
+"posizioni_aperte": 2984250.98,
+"conto_a_leva": 388689.56
+},
+{
+"indirizzo": "0xb45f5c538dd6573cae750d29b22117e45e0f9a6d",
+"conto": 946410.589004,
+"volume_mese": 9030034.95,
+"posto": 940,
+"posizioni_aperte": 2971381.08,
+"conto_a_leva": 612379.17
+},
+{
+"indirizzo": "0xe7b34f28c54f85533896f8827edc92edac28b17f",
+"conto": 1806354.397753,
+"volume_mese": 76348183.03,
+"posto": 550,
+"posizioni_aperte": 2941510.54,
+"conto_a_leva": 351382.17
+},
+{
+"indirizzo": "0x903ecf32568b769d4e110ae4e3ab7b20fd948627",
+"conto": 807384.140256,
+"volume_mese": 2946297.73,
+"posto": 1063,
+"posizioni_aperte": 2930976.35,
+"conto_a_leva": 795038.98
+},
+{
+"indirizzo": "0x03a0e649350042eb4a927056c3f33851ebbe50f1",
+"conto": 669180.254669,
+"volume_mese": 10186000.82,
+"posto": 1204,
+"posizioni_aperte": 2877520.25,
+"conto_a_leva": 356482.55
+},
+{
+"indirizzo": "0x1ce8ed87b7b4cb60f0cc3664bf1fe216163ff55a",
+"conto": 1735154.054694,
+"volume_mese": 7731999.32,
+"posto": 574,
+"posizioni_aperte": 2870474.38,
+"conto_a_leva": 1020931.87
+},
+{
+"indirizzo": "0xe912cac1a6641004a8803687ee7699227fdb0550",
+"conto": 1719216.120994,
+"volume_mese": 16449017.56,
+"posto": 578,
+"posizioni_aperte": 2865206.19,
+"conto_a_leva": 884634.81
+},
+{
+"indirizzo": "0xd3b02d999c681bd8b75f340fa7e078ce9097bf23",
+"conto": 7626458.80728,
+"volume_mese": 31067547.32,
+"posto": 156,
+"posizioni_aperte": 2809562.23,
+"conto_a_leva": 1433415.84
+},
+{
+"indirizzo": "0x08c14b32c8a48894e4b933090ebcc9ce33b21135",
+"conto": 881953.197436,
+"volume_mese": 2255705.45,
+"posto": 996,
+"posizioni_aperte": 2804295.71,
+"conto_a_leva": 427739.43
+},
+{
+"indirizzo": "0xc6392ae79d3bbc35fa991f4a097963e472a4e2de",
+"conto": 1715234.475951,
+"volume_mese": 1310622.25,
+"posto": 579,
+"posizioni_aperte": 2801311.41,
+"conto_a_leva": 274230.1
+},
+{
+"indirizzo": "0x29054963d56291f4c76308a511622380a86fcbba",
+"conto": 818077.685865,
+"volume_mese": 4997665.55,
+"posto": 1056,
+"posizioni_aperte": 2758909.45,
+"conto_a_leva": 237807.95
+},
+{
+"indirizzo": "0x66799bc69d7a7daaf50b6aa03cd5c6a2df1a9454",
+"conto": 7029249.737263,
+"volume_mese": 13998295.75,
+"posto": 169,
+"posizioni_aperte": 2747474.41,
+"conto_a_leva": 195209.5
+},
+{
+"indirizzo": "0x38e63ae67369fa99918dc72807c7472901356a01",
+"conto": 782986.857879,
+"volume_mese": 39071833.26,
+"posto": 1088,
+"posizioni_aperte": 2741215.65,
+"conto_a_leva": 570500.21
+},
+{
+"indirizzo": "0x0b23968e02c549f99ff77b6471be3a78cbfff37b",
+"conto": 605160.698966,
+"volume_mese": 1555667.78,
+"posto": 1282,
+"posizioni_aperte": 2722440.0,
+"conto_a_leva": 430373.02
+},
+{
+"indirizzo": "0x0ed1b80bc091ba567ac06c5cafb0b475f8300b70",
+"conto": 960820.351134,
+"volume_mese": 3028612.6,
+"posto": 930,
+"posizioni_aperte": 2714656.7,
+"conto_a_leva": 923956.17
+},
+{
+"indirizzo": "0x5bc43f38c2ddcd85857f218674cd384f172c3b0c",
+"conto": 2438837.320915,
+"volume_mese": 3313756.03,
+"posto": 430,
+"posizioni_aperte": 2714022.82,
+"conto_a_leva": 558291.64
+},
+{
+"indirizzo": "0xc435249d0e837efa5eb431ad74c9fa8889f2c905",
+"conto": 778071.040633,
+"volume_mese": 3100438.26,
+"posto": 1092,
+"posizioni_aperte": 2712264.29,
+"conto_a_leva": 707693.94
+},
+{
+"indirizzo": "0xcac1f1c3e4599e044dc2a9d38a9b6ef1af1bdae8",
+"conto": 1667316.411404,
+"volume_mese": 5044756.35,
+"posto": 593,
+"posizioni_aperte": 2706565.8,
+"conto_a_leva": 267219.84
+},
+{
+"indirizzo": "0x31ca8395cf837de08b24da3f660e77761dfb974b",
+"conto": 3011519.676223,
+"volume_mese": 235897848.28,
+"posto": 367,
+"posizioni_aperte": 2703633.05,
+"conto_a_leva": 3009252.75
+},
+{
+"indirizzo": "0x92d1c553dd602a9b727eb234762afabd0c27c60e",
+"conto": 920197.161497,
+"volume_mese": 33530351.32,
+"posto": 965,
+"posizioni_aperte": 2696782.86,
+"conto_a_leva": 528341.93
+},
+{
+"indirizzo": "0x94b60c2a5db13689bb06a73657ac1216424de5b3",
+"conto": 810593.588993,
+"volume_mese": 9701414.38,
+"posto": 1060,
+"posizioni_aperte": 2691840.99,
+"conto_a_leva": 274085.77
+},
+{
+"indirizzo": "0xc0dc617df5f8fa62d7f61ff3754e1ebe801ed6c9",
+"conto": 1627673.896909,
+"volume_mese": 18601715.59,
+"posto": 604,
+"posizioni_aperte": 2662840.96,
+"conto_a_leva": 1129824.89
+},
+{
+"indirizzo": "0x51a04fc0b977d4d453c60f70d43119a3023a3543",
+"conto": 4146499.831667,
+"volume_mese": 90899699.07,
+"posto": 276,
+"posizioni_aperte": 2662809.54,
+"conto_a_leva": 288479.19
+},
+{
+"indirizzo": "0x010461c14e146ac35fe42271bdc1134ee31c703a",
+"conto": 3216945.56059,
+"volume_mese": 214755674.66,
+"posto": 350,
+"posizioni_aperte": 2623189.38,
+"conto_a_leva": 3218514.16
+},
+{
+"indirizzo": "0x1e37a337ed460039d1b15bd3bc489de789768d5e",
+"conto": 8079786.451193,
+"volume_mese": 49528918.25,
+"posto": 147,
+"posizioni_aperte": 2549138.27,
+"conto_a_leva": 8088909.09
+},
+{
+"indirizzo": "0x6c00ba1a0840b99dfb4f6d1bc7a68cd462a21261",
+"conto": 3812164.397526,
+"volume_mese": 37980929.59,
+"posto": 303,
+"posizioni_aperte": 2547527.82,
+"conto_a_leva": 292911.72
+},
+{
+"indirizzo": "0x14c624428f50785e26d94779769e3b0f3340b280",
+"conto": 1487513.706641,
+"volume_mese": 82815590.69,
+"posto": 651,
+"posizioni_aperte": 2545700.0,
+"conto_a_leva": 665998.19
+},
+{
+"indirizzo": "0x1249351002268a45594b9c429a328a35e6981488",
+"conto": 2711615.871569,
+"volume_mese": 23585132.54,
+"posto": 397,
+"posizioni_aperte": 2535267.38,
+"conto_a_leva": 244916.33
+},
+{
+"indirizzo": "0x1cc4db7ae58178412a09d3f198289c768237b897",
+"conto": 1081811.987534,
+"volume_mese": 4308577.57,
+"posto": 852,
+"posizioni_aperte": 2532102.25,
+"conto_a_leva": 590325.05
+},
+{
+"indirizzo": "0x24fb6523036ebcb3cc51deff138066dccf6bed0f",
+"conto": 1655240.540512,
+"volume_mese": 712106587.01,
+"posto": 598,
+"posizioni_aperte": 2519419.19,
+"conto_a_leva": 240690.38
+},
+{
+"indirizzo": "0x23b4564f88b0173243fbc6282e62088dbeb53651",
+"conto": 2245494.144622,
+"volume_mese": 5966013.62,
+"posto": 455,
+"posizioni_aperte": 2505406.3,
+"conto_a_leva": 257157.97
+},
+{
+"indirizzo": "0x11eee2e0a613af4f636e23ff295e2dac6a191d1d",
+"conto": 994820.693636,
+"volume_mese": 83779940.02,
+"posto": 905,
+"posizioni_aperte": 2474986.0,
+"conto_a_leva": 378131.37
+},
+{
+"indirizzo": "0xe6df4ed7a6ccb8426cbc87bdcdd3cc6d0e6c0690",
+"conto": 1469539.009255,
+"volume_mese": 68303111.3,
+"posto": 659,
+"posizioni_aperte": 2468020.87,
+"conto_a_leva": 289448.9
+},
+{
+"indirizzo": "0xca0736756a24f8c8d2b1840b3b46e4133966f5bb",
+"conto": 940944.1357,
+"volume_mese": 6701487.74,
+"posto": 950,
+"posizioni_aperte": 2459581.44,
+"conto_a_leva": 214386.36
+},
+{
+"indirizzo": "0xb40da15b8cc492fff87d9b1e06bb45769d7e75d9",
+"conto": 1089106.844135,
+"volume_mese": 473807417.7,
+"posto": 849,
+"posizioni_aperte": 2444332.0,
+"conto_a_leva": 249740.99
+},
+{
+"indirizzo": "0x19251ef4717b94a68dea3e6f39b9fa4b10ed8069",
+"conto": 2529191.401812,
+"volume_mese": 1479009.54,
+"posto": 419,
+"posizioni_aperte": 2440281.4,
+"conto_a_leva": 236001.77
+},
+{
+"indirizzo": "0xae551d73161bac3315c5ade0e2d499a44ebe2236",
+"conto": 945872.896576,
+"volume_mese": 1154465.44,
+"posto": 941,
+"posizioni_aperte": 2414759.31,
+"conto_a_leva": 307384.61
+},
+{
+"indirizzo": "0xb4a9964201c213af0c9c7f62af561813c9a2f1f7",
+"conto": 5591918.725808,
+"volume_mese": 10274316.68,
+"posto": 203,
+"posizioni_aperte": 2413887.38,
+"conto_a_leva": 242543.05
+},
+{
+"indirizzo": "0xa4247526997374fdab0bad6f63c9f3daca8f22d4",
+"conto": 1596066.56921,
+"volume_mese": 23300473.67,
+"posto": 613,
+"posizioni_aperte": 2395150.0,
+"conto_a_leva": 557942.74
+},
+{
+"indirizzo": "0x7be483983eda2f347fcc590caaa1c7c2c49aa288",
+"conto": 598693.869124,
+"volume_mese": 2960600.64,
+"posto": 1291,
+"posizioni_aperte": 2394249.24,
+"conto_a_leva": 205091.13
+},
+{
+"indirizzo": "0x4da577b56741299e2c3fcdfa3ffa41a771b80abe",
+"conto": 2315184.749758,
+"volume_mese": 73652357.0,
+"posto": 442,
+"posizioni_aperte": 2392500.0,
+"conto_a_leva": 242432.37
+},
+{
+"indirizzo": "0xb9c13d8164b9b298f04e446b9156224d637e9102",
+"conto": 8765630.343602,
+"volume_mese": 2212456.41,
+"posto": 127,
+"posizioni_aperte": 2392400.0,
+"conto_a_leva": 2388539.46
+},
+{
+"indirizzo": "0x71dfc07de32c2ebf1c4801f4b1c9e40b76d4a23d",
+"conto": 3582201.863685,
+"volume_mese": 1841695.79,
+"posto": 315,
+"posizioni_aperte": 2388127.97,
+"conto_a_leva": 1220657.07
+},
+{
+"indirizzo": "0x1e771e1b95c86491299d6e2a5c3b3842d03b552e",
+"conto": 5888807.288731,
+"volume_mese": 24108021.21,
+"posto": 190,
+"posizioni_aperte": 2370082.77,
+"conto_a_leva": 396788.31
+},
+{
+"indirizzo": "0xd223626a37fdd7f3aa0727edebcf1b94d2e5ae69",
+"conto": 1516774.718244,
+"volume_mese": 165394801.14,
+"posto": 636,
+"posizioni_aperte": 2367206.13,
+"conto_a_leva": 450908.3
+},
+{
+"indirizzo": "0xf215c807672f168f6894bb2f5154000de11b4d85",
+"conto": 1601198.079399,
+"volume_mese": 2779861.72,
+"posto": 611,
+"posizioni_aperte": 2359046.35,
+"conto_a_leva": 233141.69
+},
+{
+"indirizzo": "0x844b6ab0079fb36e6a99cba877574acd8f1e7f42",
+"conto": 864217.182872,
+"volume_mese": 12225395.86,
+"posto": 1013,
+"posizioni_aperte": 2354916.99,
+"conto_a_leva": 298341.76
+},
+{
+"indirizzo": "0x5ccaf678b74464fac20f6cae8cbaa9b402010c45",
+"conto": 1801895.661799,
+"volume_mese": 11591997.04,
+"posto": 553,
+"posizioni_aperte": 2346183.56,
+"conto_a_leva": 270726.92
+},
+{
+"indirizzo": "0x001a1a5eb6800e78197b92a527b3ba8b8d5bfef6",
+"conto": 875295.084952,
+"volume_mese": 10208585.28,
+"posto": 1005,
+"posizioni_aperte": 2337416.51,
+"conto_a_leva": 328683.25
+},
+{
+"indirizzo": "0x8ab947b3a29ede9e7995b859d217a685fbce43a2",
+"conto": 1446808.7709350002,
+"volume_mese": 1007559.36,
+"posto": 667,
+"posizioni_aperte": 2324179.99,
+"conto_a_leva": 166357.46
+},
+{
+"indirizzo": "0x856c35038594767646266bc7fd68dc26480e910d",
+"conto": 54420017.824312,
+"volume_mese": 2245420132.83,
+"posto": 7,
+"posizioni_aperte": 2289560.73,
+"conto_a_leva": 271516.56
+},
+{
+"indirizzo": "0x9606f4e2f924cb0216b83ca7deca2ab486e64e5d",
+"conto": 913037.08575,
+"volume_mese": 2855355.19,
+"posto": 973,
+"posizioni_aperte": 2281958.62,
+"conto_a_leva": 787099.67
+},
+{
+"indirizzo": "0xec0b9ebf2a304c99cafe85c548c14dd7783cb078",
+"conto": 1468429.111131,
+"volume_mese": 306463088.21,
+"posto": 661,
+"posizioni_aperte": 2273220.01,
+"conto_a_leva": 122038.75
+},
+{
+"indirizzo": "0x757df2c060ec6c7ba898fa6570aa98c1f46294ba",
+"conto": 5869423.867979,
+"volume_mese": 51342741.26,
+"posto": 191,
+"posizioni_aperte": 2261460.0,
+"conto_a_leva": 223143.0
+},
+{
+"indirizzo": "0x98e073b579fd483eac8f10d5bd0b32c8c3bbd7e0",
+"conto": 1835950.390688,
+"volume_mese": 97706614.54,
+"posto": 538,
+"posizioni_aperte": 2255424.63,
+"conto_a_leva": 316425.66
+},
+{
+"indirizzo": "0x29de2668d0c8a5879ebb2f6afbec1c6f485a3e93",
+"conto": 1445323.046043,
+"volume_mese": 11647612.13,
+"posto": 668,
+"posizioni_aperte": 2254941.62,
+"conto_a_leva": 585489.89
+},
+{
+"indirizzo": "0xdbe0780a5c5a0e3b345101bbc01ac2218196d6d5",
+"conto": 1908103.218645,
+"volume_mese": 1435157.03,
+"posto": 521,
+"posizioni_aperte": 2244082.16,
+"conto_a_leva": 1215769.63
+},
+{
+"indirizzo": "0x9a0825ca6c4c577a1202a8fae3b8f044c1d5711d",
+"conto": 840634.137382,
+"volume_mese": 28710373.38,
+"posto": 1036,
+"posizioni_aperte": 2215714.5,
+"conto_a_leva": 338861.43
+},
+{
+"indirizzo": "0xbeccae9ffcb69e9d42a1d4e744abf8056149562d",
+"conto": 1787091.217435,
+"volume_mese": 3138965901.85,
+"posto": 558,
+"posizioni_aperte": 2180101.37,
+"conto_a_leva": 517006.31
+},
+{
+"indirizzo": "0x98265c164a55b7b348bc3c4ab0bf109e047fed8a",
+"conto": 4055378.666093,
+"volume_mese": 16891321.39,
+"posto": 289,
+"posizioni_aperte": 2166681.49,
+"conto_a_leva": 214216.76
+},
+{
+"indirizzo": "0x0fd6f65d35cf13ae51795036d0ae9af42f3cbcb4",
+"conto": 4144252.983603,
+"volume_mese": 37024796.11,
+"posto": 277,
+"posizioni_aperte": 2154667.68,
+"conto_a_leva": 879862.96
+},
+{
+"indirizzo": "0xaea8e3bd369217cc6e3e6abddf0da318fba8e59b",
+"conto": 2100164.796362,
+"volume_mese": 8887787.71,
+"posto": 481,
+"posizioni_aperte": 2141828.18,
+"conto_a_leva": 187373.61
+},
+{
+"indirizzo": "0x329c54289ff5d6b7b7dae13592c6b1eda1543ed4",
+"conto": 1104195.244004,
+"volume_mese": 3617790.44,
+"posto": 840,
+"posizioni_aperte": 2137665.45,
+"conto_a_leva": 1088423.21
+},
+{
+"indirizzo": "0xba1a0cfc670743b1441dabf7895eb8d39783ceca",
+"conto": 1212181.783303,
+"volume_mese": 3985489.54,
+"posto": 768,
+"posizioni_aperte": 2095520.0,
+"conto_a_leva": 370042.98
+},
+{
+"indirizzo": "0x09055b0704f97f8d928a3254137bbca6f29ea80e",
+"conto": 3431376.595494,
+"volume_mese": 16742324.57,
+"posto": 330,
+"posizioni_aperte": 2094322.82,
+"conto_a_leva": 209388.93
+},
+{
+"indirizzo": "0x50de937de04ca9f572c887b9e601f6faaca05ddc",
+"conto": 1188125.81319,
+"volume_mese": 1952781.83,
+"posto": 784,
+"posizioni_aperte": 2091534.08,
+"conto_a_leva": 179685.85
+},
+{
+"indirizzo": "0x4fe260d11bf48ba3a94459771259c910a398ac59",
+"conto": 3772463.516071,
+"volume_mese": 7022268.93,
+"posto": 309,
+"posizioni_aperte": 2074729.71,
+"conto_a_leva": 144501.36
+},
+{
+"indirizzo": "0x38f58afc3bf31ca7e1eec0565478c6355ff6e562",
+"conto": 1210186.795823,
+"volume_mese": 33488599.51,
+"posto": 770,
+"posizioni_aperte": 2073322.99,
+"conto_a_leva": 398962.14
+},
+{
+"indirizzo": "0x7e43945db4f3299dffb88c669c0c2651fcf75ce3",
+"conto": 1012334.47751,
+"volume_mese": 4866378.54,
+"posto": 889,
+"posizioni_aperte": 2071076.0,
+"conto_a_leva": 220716.15
+},
+{
+"indirizzo": "0xb0fbfefc6c325964d0ffc3f909bdda80b8421326",
+"conto": 589477.07027,
+"volume_mese": 4295480.6,
+"posto": 1307,
+"posizioni_aperte": 2067962.93,
+"conto_a_leva": 128578.17
+},
+{
+"indirizzo": "0x8923cdff38a43d1fd59d323c35b900047e431bac",
+"conto": 695937.690641,
+"volume_mese": 171673962.35999998,
+"posto": 1175,
+"posizioni_aperte": 2050763.5,
+"conto_a_leva": 213986.49
+},
+{
+"indirizzo": "0x2171b50becc88d34254c7def78e8e08f9d82887b",
+"conto": 1183505.244192,
+"volume_mese": 126884699.96,
+"posto": 787,
+"posizioni_aperte": 2032407.27,
+"conto_a_leva": 642442.49
+},
+{
+"indirizzo": "0x2de373887b9742162c9a5885ddb5debea8e4486d",
+"conto": 1009037.50822,
+"volume_mese": 12757046.72,
+"posto": 891,
+"posizioni_aperte": 2030652.19,
+"conto_a_leva": 220812.14
+},
+{
+"indirizzo": "0xbd108d958b14a3548f21f1773f6d447b1a3d0dca",
+"conto": 786216.57993,
+"volume_mese": 5288318.15,
+"posto": 1085,
+"posizioni_aperte": 2011212.0,
+"conto_a_leva": 339577.98
+},
+{
+"indirizzo": "0x6ba889db7f923622d3548f621ecc2054b80c1817",
+"conto": 6965547.823765001,
+"volume_mese": 1485652845.76,
+"posto": 173,
+"posizioni_aperte": 2009783.33,
+"conto_a_leva": 1511659.02
+},
+{
+"indirizzo": "0x2b3349ff0c4cf96f7df87fd5f3d583ee625733f7",
+"conto": 3097002.953355,
+"volume_mese": 1412238.78,
+"posto": 361,
+"posizioni_aperte": 2000541.58,
+"conto_a_leva": 728140.73
+},
+{
+"indirizzo": "0x5a72a5f89b44473a33136a7c3253c519c474eec4",
+"conto": 2347032.378976,
+"volume_mese": 17477990.77,
+"posto": 440,
+"posizioni_aperte": 1991364.73,
+"conto_a_leva": 280345.16
+},
+{
+"indirizzo": "0x563bf0731cf71ad7cea05b9c48a802d8c53e7dc4",
+"conto": 1974859.820972,
+"volume_mese": 20970057.18,
+"posto": 504,
+"posizioni_aperte": 1987239.0,
+"conto_a_leva": 198161.43
+},
+{
+"indirizzo": "0x21eaaee21905a7b9fbbb093caba2ee27fc1e9352",
+"conto": 1733972.385611,
+"volume_mese": 12366417.79,
+"posto": 575,
+"posizioni_aperte": 1973832.79,
+"conto_a_leva": 977941.4
+},
+{
+"indirizzo": "0x43205d143bf6ffd55c5126c9338f13ff5f774385",
+"conto": 2100213.111038,
+"volume_mese": 4232296.24,
+"posto": 480,
+"posizioni_aperte": 1962448.65,
+"conto_a_leva": 134900.8
+},
+{
+"indirizzo": "0x75dacaf3c87ffa170aaf0482af68086e091ccdaa",
+"conto": 694093.594894,
+"volume_mese": 17193936.89,
+"posto": 1178,
+"posizioni_aperte": 1956894.43,
+"conto_a_leva": 272302.21
+},
+{
+"indirizzo": "0x780f32fe419d276786a7ffe1fbb0d0cdb1865ccc",
+"conto": 851170.815915,
+"volume_mese": 91338813.06,
+"posto": 1023,
+"posizioni_aperte": 1940645.55,
+"conto_a_leva": 193972.86
+},
+{
+"indirizzo": "0x50d42b3a114f693146ab035f93548451f92a545d",
+"conto": 1826266.517862,
+"volume_mese": 15877875.04,
+"posto": 541,
+"posizioni_aperte": 1940130.4,
+"conto_a_leva": 1433385.52
+},
+{
+"indirizzo": "0x7f1e97d8eb3ddb8659cb59d611becc438f89b7a2",
+"conto": 701634.54754,
+"volume_mese": 12493821.21,
+"posto": 1166,
+"posizioni_aperte": 1936975.0,
+"conto_a_leva": 436953.94
+},
+{
+"indirizzo": "0xda744273f80b22412417f7cfe0503f3d721f987d",
+"conto": 2988062.429469,
+"volume_mese": 13619553.39,
+"posto": 369,
+"posizioni_aperte": 1930142.96,
+"conto_a_leva": 310307.37
+},
+{
+"indirizzo": "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c",
+"conto": 2443946.352867,
+"volume_mese": 6043770.97,
+"posto": 427,
+"posizioni_aperte": 1928947.17,
+"conto_a_leva": 219008.85
+},
+{
+"indirizzo": "0x880ac484a1743862989a441d6d867238c7aa311c",
+"conto": 1684435.367772,
+"volume_mese": 98199096.06,
+"posto": 587,
+"posizioni_aperte": 1917527.32,
+"conto_a_leva": 191856.09
+},
+{
+"indirizzo": "0x94b227df8fe384dfa9273334c72e5efbf934599e",
+"conto": 2560845.08941,
+"volume_mese": 7208806.07,
+"posto": 413,
+"posizioni_aperte": 1909511.51,
+"conto_a_leva": 130238.89
+},
+{
+"indirizzo": "0x9836e286fbf4f71998827d4bd6ea3b470c26457e",
+"conto": 2739103.7756,
+"volume_mese": 14029159.99,
+"posto": 392,
+"posizioni_aperte": 1909426.93,
+"conto_a_leva": 191624.42
+},
+{
+"indirizzo": "0x57df61a52b6e80a4f728f06f3d55df1243a485bc",
+"conto": 932134.948456,
+"volume_mese": 1476507.76,
+"posto": 954,
+"posizioni_aperte": 1892242.16,
+"conto_a_leva": 193581.02
+},
+{
+"indirizzo": "0xa38f19c4ccbcfd64cff676d72c436f7e6239dccf",
+"conto": 1377492.686035,
+"volume_mese": 238881665.8,
+"posto": 693,
+"posizioni_aperte": 1888816.42,
+"conto_a_leva": 952852.51
+},
+{
+"indirizzo": "0x3eea372582e72f1d189ce02e7a65968015622a01",
+"conto": 2085659.235343,
+"volume_mese": 4176592.7,
+"posto": 485,
+"posizioni_aperte": 1884570.63,
+"conto_a_leva": 498711.02
+},
+{
+"indirizzo": "0x2f80a52f4f4cc773182b0c2182b6e06451dbf203",
+"conto": 760360.595095,
+"volume_mese": 1920654.96,
+"posto": 1106,
+"posizioni_aperte": 1884001.02,
+"conto_a_leva": 183983.79
+},
+{
+"indirizzo": "0x96c9487af21d18ac5f4c841af44a011968445709",
+"conto": 1142530.530671,
+"volume_mese": 23175670.53,
+"posto": 812,
+"posizioni_aperte": 1881969.84,
+"conto_a_leva": 387268.94
+},
+{
+"indirizzo": "0x780825f3f0ad6799e304fb843387934c1fa06e70",
+"conto": 1542232.658615,
+"volume_mese": 147833769.79,
+"posto": 629,
+"posizioni_aperte": 1868430.77,
+"conto_a_leva": 1530890.55
+},
+{
+"indirizzo": "0xf0ae4d359f07fb630a5bcb197ac3beaba4cc2f74",
+"conto": 3176462.901446,
+"volume_mese": 12562520.73,
+"posto": 353,
+"posizioni_aperte": 1831929.25,
+"conto_a_leva": 405860.5
+},
+{
+"indirizzo": "0x189e040c40d457157741a40bf453d5f463d00185",
+"conto": 685415.581679,
+"volume_mese": 1845419.38,
+"posto": 1186,
+"posizioni_aperte": 1819475.0,
+"conto_a_leva": 234308.66
+},
+{
+"indirizzo": "0xfc079a49e371976f559bea0cd1c1f87a5f5b9464",
+"conto": 2275395.69934,
+"volume_mese": 63440409.15,
+"posto": 451,
+"posizioni_aperte": 1808620.43,
+"conto_a_leva": 535995.61
+},
+{
+"indirizzo": "0xab81fef97356d57cd30f8ceb15285b988682c608",
+"conto": 2730432.861441,
+"volume_mese": 122550656.69,
+"posto": 393,
+"posizioni_aperte": 1808431.67,
+"conto_a_leva": 131664.56
+},
+{
+"indirizzo": "0x054a01da80ee37d5220af5471b1eedbdcd2cdb2f",
+"conto": 1102058.738278,
+"volume_mese": 1676376.77,
+"posto": 841,
+"posizioni_aperte": 1786752.48,
+"conto_a_leva": 214381.79
+},
+{
+"indirizzo": "0x5986347c1d0133d02d307f08bb1efd44c2eb89d9",
+"conto": 993899.337364,
+"volume_mese": 206790221.72,
+"posto": 908,
+"posizioni_aperte": 1774298.07,
+"conto_a_leva": 151369.61
+},
+{
+"indirizzo": "0xaa53412d2249fe47c5d2790ab5728b3c564dd265",
+"conto": 796058.756574,
+"volume_mese": 2834817.0,
+"posto": 1076,
+"posizioni_aperte": 1771900.0,
+"conto_a_leva": 145161.01
+},
+{
+"indirizzo": "0x6b1ac4247f413777806cc510abc40d887ef381f7",
+"conto": 715395.68957,
+"volume_mese": 2268282.45,
+"posto": 1149,
+"posizioni_aperte": 1770647.49,
+"conto_a_leva": 615320.33
+},
+{
+"indirizzo": "0xa522301c25e833b75b223a21a7f528eef9862d0e",
+"conto": 1747586.414603,
+"volume_mese": 125040946.43,
+"posto": 568,
+"posizioni_aperte": 1747779.62,
+"conto_a_leva": 175966.4
+},
+{
+"indirizzo": "0xf3eb9dc9626800f5c2157a14adfaba2177e1f7b5",
+"conto": 1108366.837114,
+"volume_mese": 1299823.24,
+"posto": 837,
+"posizioni_aperte": 1714310.01,
+"conto_a_leva": 346527.24
+},
+{
+"indirizzo": "0x744a26a3e5a56efb7d95119752a63183c236bbd0",
+"conto": 1285363.46105,
+"volume_mese": 20886369.2,
+"posto": 738,
+"posizioni_aperte": 1713134.95,
+"conto_a_leva": 255230.32
+},
+{
+"indirizzo": "0x456f1049c0f2ec990091bbd3f30af62aca3fcdf1",
+"conto": 861066.523491,
+"volume_mese": 64689780.46,
+"posto": 1018,
+"posizioni_aperte": 1699040.04,
+"conto_a_leva": 168694.82
+},
+{
+"indirizzo": "0xe09726ff25f5001f37b15049f54116cb83d7d0fe",
+"conto": 910136.796054,
+"volume_mese": 127662203.7,
+"posto": 976,
+"posizioni_aperte": 1688281.16,
+"conto_a_leva": 247721.44
+},
+{
+"indirizzo": "0x2e30c32738a28833e3d85189c04895c25ee54cb5",
+"conto": 4705480.842702,
+"volume_mese": 249987780.6,
+"posto": 245,
+"posizioni_aperte": 1679732.75,
+"conto_a_leva": 834131.92
+},
+{
+"indirizzo": "0x35f584a1c4b6fecda63201dbff110841b45523ea",
+"conto": 1335031.013427,
+"volume_mese": 1637679.85,
+"posto": 713,
+"posizioni_aperte": 1678946.52,
+"conto_a_leva": 167804.73
+},
+{
+"indirizzo": "0xa01280fbfd7a4e3f7e9ce03827950d513d874184",
+"conto": 1338405.143908,
+"volume_mese": 2593642.89,
+"posto": 710,
+"posizioni_aperte": 1671258.25,
+"conto_a_leva": 336770.12
+},
+{
+"indirizzo": "0x8fbb1aad00013c4e32bb033337b7cb792ab2fc4e",
+"conto": 1153687.111447,
+"volume_mese": 6895639.22,
+"posto": 803,
+"posizioni_aperte": 1664045.0,
+"conto_a_leva": 174572.42
+},
+{
+"indirizzo": "0x24d02e64d4a2580d570666546ac937adab2b3e08",
+"conto": 783462.047152,
+"volume_mese": 2095609.41,
+"posto": 1086,
+"posizioni_aperte": 1632560.48,
+"conto_a_leva": 313498.81
+},
+{
+"indirizzo": "0xec85bc052ec5b6d6cb2b40f5caa45e39b61a77fe",
+"conto": 11286430.194966,
+"volume_mese": 394732392.05,
+"posto": 89,
+"posizioni_aperte": 1625299.89,
+"conto_a_leva": 811862.38
+},
+{
+"indirizzo": "0x72988778525f0ce15c5ac1804ac460606a987d6c",
+"conto": 2035478.302159,
+"volume_mese": 2480312.66,
+"posto": 493,
+"posizioni_aperte": 1623503.93,
+"conto_a_leva": 221381.65
+},
+{
+"indirizzo": "0x6e25e5d971bda9799f7a5242f4720b5b3f939200",
+"conto": 1819665.536143,
+"volume_mese": 10643277.91,
+"posto": 545,
+"posizioni_aperte": 1618191.75,
+"conto_a_leva": 195210.07
+},
+{
+"indirizzo": "0x9dea4d13ac1c469b7fe9049d43835df1be143ec0",
+"conto": 1139177.487413,
+"volume_mese": 110552883.33,
+"posto": 818,
+"posizioni_aperte": 1615034.08,
+"conto_a_leva": 194593.12
+},
+{
+"indirizzo": "0xd71a6221e12e9f0c6169f2bc027b640ac4b0f35e",
+"conto": 1490789.802947,
+"volume_mese": 99035587.97,
+"posto": 650,
+"posizioni_aperte": 1611787.63,
+"conto_a_leva": 297733.73
+},
+{
+"indirizzo": "0x3c363e96d22c056d748f199fb728fc80d70e461a",
+"conto": 1610273.211991,
+"volume_mese": 77916455.28,
+"posto": 606,
+"posizioni_aperte": 1603834.87,
+"conto_a_leva": 1604369.43
+},
+{
+"indirizzo": "0xbc5bf88fd012612ba92c5bd96e183955801b7fdc",
+"conto": 607041.056959,
+"volume_mese": 6964859.81,
+"posto": 1276,
+"posizioni_aperte": 1590667.5,
+"conto_a_leva": 611415.6
+},
+{
+"indirizzo": "0x8dea9139b0e84d5cc2933072f5ba43c2b043f6db",
+"conto": 2159782.693593,
+"volume_mese": 55688692.73,
+"posto": 470,
+"posizioni_aperte": 1567542.69,
+"conto_a_leva": 151252.34
+},
+{
+"indirizzo": "0xa559edb06548fb5d9b2066ec43320e5f9726ff95",
+"conto": 643460.539375,
+"volume_mese": 4461823.23,
+"posto": 1227,
+"posizioni_aperte": 1541525.0,
+"conto_a_leva": 225640.66
+},
+{
+"indirizzo": "0x4f24303e0af2e4a94abcd516a3c80d38262bde6a",
+"conto": 1899187.130883,
+"volume_mese": 16557530.21,
+"posto": 525,
+"posizioni_aperte": 1540120.0,
+"conto_a_leva": 265763.17
+},
+{
+"indirizzo": "0x7a26c8c737efabf5b4edbf4938a6fa9224aa3ac8",
+"conto": 851050.424422,
+"volume_mese": 24457903.26,
+"posto": 1024,
+"posizioni_aperte": 1538986.47,
+"conto_a_leva": 152433.63
+},
+{
+"indirizzo": "0x778a089374cf94f372958ad26a0b7cc397c0236d",
+"conto": 2437263.39701,
+"volume_mese": 13601527.89,
+"posto": 431,
+"posizioni_aperte": 1535953.1,
+"conto_a_leva": 156774.7
+},
+{
+"indirizzo": "0x95da8596c44dd09f4b8becce87ad3b7894fb2328",
+"conto": 892749.96339,
+"volume_mese": 4605799.45,
+"posto": 990,
+"posizioni_aperte": 1534819.37,
+"conto_a_leva": 299072.27
+},
+{
+"indirizzo": "0xccaeb98ce9ca54f76bf0029cf9f12c894e253dd6",
+"conto": 831291.412678,
+"volume_mese": 7656415.52,
+"posto": 1042,
+"posizioni_aperte": 1508388.89,
+"conto_a_leva": 106670.78
+},
+{
+"indirizzo": "0x578897d11febe9c1866f96210efa1a96d375f20b",
+"conto": 2569347.962055,
+"volume_mese": 3119316.73,
+"posto": 410,
+"posizioni_aperte": 1504801.46,
+"conto_a_leva": 484704.88
+},
+{
+"indirizzo": "0x26e850e94b0b7b672544a5b60ac3463957a817ba",
+"conto": 614071.304152,
+"volume_mese": 5528903.95,
+"posto": 1265,
+"posizioni_aperte": 1486642.95,
+"conto_a_leva": 158800.69
+},
+{
+"indirizzo": "0x4e6b51c5f3e4b74c866e78983d335e9d7339b7d4",
+"conto": 767509.817217,
+"volume_mese": 7192193.77,
+"posto": 1101,
+"posizioni_aperte": 1477766.03,
+"conto_a_leva": 113832.72
+},
+{
+"indirizzo": "0xf818fa41af44a1b42ba7433f4ec472be40a2c268",
+"conto": 45381354.03287101,
+"volume_mese": 112815061.83,
+"posto": 12,
+"posizioni_aperte": 1474217.57,
+"conto_a_leva": 363454.22
+},
+{
+"indirizzo": "0x20cefd42eb2b45cba170eb60335a8024173c664d",
+"conto": 1683783.526168,
+"volume_mese": 3753759.64,
+"posto": 588,
+"posizioni_aperte": 1469051.23,
+"conto_a_leva": 173346.27
+},
+{
+"indirizzo": "0x601ced9aa14005d645d0b495acc60f21edab4f54",
+"conto": 3310709.688025,
+"volume_mese": 1835606.8,
+"posto": 341,
+"posizioni_aperte": 1461822.68,
+"conto_a_leva": 374601.95
+},
+{
+"indirizzo": "0xe4e106dd562e4d08845e99ae50e0acdbe1dcadcd",
+"conto": 4192824.512328,
+"volume_mese": 1558988.18,
+"posto": 271,
+"posizioni_aperte": 1459405.69,
+"conto_a_leva": 723431.13
+},
+{
+"indirizzo": "0xc0b2a1ce425d0cd8bc321c445fa6ae0eaed2e688",
+"conto": 827900.641496,
+"volume_mese": 2998592.71,
+"posto": 1047,
+"posizioni_aperte": 1455745.15,
+"conto_a_leva": 164931.21
+},
+{
+"indirizzo": "0x67d4efe87d546d1351952263aed60921cffc8eee",
+"conto": 627267.609246,
+"volume_mese": 73104500.2,
+"posto": 1249,
+"posizioni_aperte": 1436370.0,
+"conto_a_leva": 500074.94
+},
+{
+"indirizzo": "0x25554a80781ee62414c3747e81c3f50157c634b1",
+"conto": 752707.187623,
+"volume_mese": 1808423.05,
+"posto": 1112,
+"posizioni_aperte": 1418984.35,
+"conto_a_leva": 298115.95
+},
+{
+"indirizzo": "0xe225f9491871a4135a8dc351664165dec17f474f",
+"conto": 641476.262421,
+"volume_mese": 1241283.98,
+"posto": 1230,
+"posizioni_aperte": 1410962.96,
+"conto_a_leva": 204120.77
+},
+{
+"indirizzo": "0x34ea1e25034eb9d49f23c5c55483c84a9d642f47",
+"conto": 2043814.858705,
+"volume_mese": 7145812.12,
+"posto": 492,
+"posizioni_aperte": 1410930.6,
+"conto_a_leva": 287460.27
+},
+{
+"indirizzo": "0x0daf132c5554fd7d5eb422585426af557d8847e0",
+"conto": 1672873.789733,
+"volume_mese": 1112307.16,
+"posto": 592,
+"posizioni_aperte": 1392711.47,
+"conto_a_leva": 310449.81
+},
+{
+"indirizzo": "0x09a700b6165bd6c3d21285de792de4581c32a44e",
+"conto": 645061.15427,
+"volume_mese": 1509595.61,
+"posto": 1226,
+"posizioni_aperte": 1390839.21,
+"conto_a_leva": 379118.14
+},
+{
+"indirizzo": "0x6fec1427c201917a80835a1aa0b587f6cac81a09",
+"conto": 578144.61589,
+"volume_mese": 2894431.08,
+"posto": 1329,
+"posizioni_aperte": 1363901.08,
+"conto_a_leva": 108679.34
+},
+{
+"indirizzo": "0x8cf051405995581de2cbbdc9a3e9951325607e18",
+"conto": 994177.02546,
+"volume_mese": 11871322.6,
+"posto": 907,
+"posizioni_aperte": 1356344.0,
+"conto_a_leva": 132319.0
+},
+{
+"indirizzo": "0xe5c18c818bc279af36d48592ebf592a80becf5ca",
+"conto": 865104.347381,
+"volume_mese": 1955804.45,
+"posto": 1011,
+"posizioni_aperte": 1355948.0,
+"conto_a_leva": 127296.86
+},
+{
+"indirizzo": "0x1d639a688b78f3d7e57166e59d9a8886b1bfb5a5",
+"conto": 903048.943475,
+"volume_mese": 7645356.23,
+"posto": 981,
+"posizioni_aperte": 1350407.07,
+"conto_a_leva": 329666.62
+},
+{
+"indirizzo": "0x31dea2516beee92135b96f464eeec3cf292a13f2",
+"conto": 11092403.163052,
+"volume_mese": 3320438470.45,
+"posto": 91,
+"posizioni_aperte": 1330154.74,
+"conto_a_leva": 7860206.48
+},
+{
+"indirizzo": "0x6797222501ed2054992948b4d71a92a5d1e44235",
+"conto": 1313812.31678,
+"volume_mese": 5779510.45,
+"posto": 720,
+"posizioni_aperte": 1324616.61,
+"conto_a_leva": 1313075.32
+},
+{
+"indirizzo": "0x39be8fad61f5fa0cdfa2fc97c30a59833f58705d",
+"conto": 2168416.422316,
+"volume_mese": 2537201.08,
+"posto": 467,
+"posizioni_aperte": 1324031.77,
+"conto_a_leva": 176788.73
+},
+{
+"indirizzo": "0xf736381cd7d51e8584eb22571a8d1e267f1bec5a",
+"conto": 1124358.444246,
+"volume_mese": 5675227.74,
+"posto": 831,
+"posizioni_aperte": 1312255.54,
+"conto_a_leva": 403137.25
+},
+{
+"indirizzo": "0xa26968e0b711f3716db59648b60a663e5e9901dc",
+"conto": 616396.425875,
+"volume_mese": 3762668.37,
+"posto": 1263,
+"posizioni_aperte": 1308943.32,
+"conto_a_leva": 237098.45
+},
+{
+"indirizzo": "0x9a12c794fba37287b3e7c1e86149d8b79770ebad",
+"conto": 793842.386585,
+"volume_mese": 18300520.71,
+"posto": 1079,
+"posizioni_aperte": 1308087.9,
+"conto_a_leva": 205459.04
+},
+{
+"indirizzo": "0x668cec05549105e5b05bcc779a43186735d7ea2e",
+"conto": 5028377.653269,
+"volume_mese": 183910674.79,
+"posto": 230,
+"posizioni_aperte": 1306741.0,
+"conto_a_leva": 132863.85
+},
+{
+"indirizzo": "0x0c7aafb0a737a800b2e908974be6a1c9f9892f50",
+"conto": 778121.359579,
+"volume_mese": 2667806.02,
+"posto": 1091,
+"posizioni_aperte": 1300182.87,
+"conto_a_leva": 105672.4
+},
+{
+"indirizzo": "0x929781596752e22382e604ab7d38e4f159334383",
+"conto": 1365426.829758,
+"volume_mese": 4046486.89,
+"posto": 700,
+"posizioni_aperte": 1296217.44,
+"conto_a_leva": 83788.12
+},
+{
+"indirizzo": "0xc0e29d686084dcf72331f37f326cf7a8c99b3c87",
+"conto": 1050940.62936,
+"volume_mese": 3909733.37,
+"posto": 870,
+"posizioni_aperte": 1295236.9,
+"conto_a_leva": 83546.55
+},
+{
+"indirizzo": "0xdcd62a213d1009992da52d8428b5562adee065b0",
+"conto": 1532570.483435,
+"volume_mese": 40035850.24,
+"posto": 632,
+"posizioni_aperte": 1293852.0,
+"conto_a_leva": 153804.47
+},
+{
+"indirizzo": "0x7a87ac0f820afeb0e1cdb846ef1ab068d21bf740",
+"conto": 654680.122715,
+"volume_mese": 54905100.0,
+"posto": 1219,
+"posizioni_aperte": 1292405.04,
+"conto_a_leva": 656400.17
+},
+{
+"indirizzo": "0xe06508f3b0c49e42533b891151a2842d30430f85",
+"conto": 605965.15459,
+"volume_mese": 6383992.05,
+"posto": 1279,
+"posizioni_aperte": 1285792.68,
+"conto_a_leva": 121769.98
+},
+{
+"indirizzo": "0xda1d57bdedab38c16bf44549b03b4dd3ab15b2f0",
+"conto": 1307331.249404,
+"volume_mese": 6523754.3,
+"posto": 724,
+"posizioni_aperte": 1281612.8,
+"conto_a_leva": 213048.62
+},
+{
+"indirizzo": "0x0b8aa35c28b7c6ab18f11dc168f437a8a69fd4f8",
+"conto": 34588741.11009099,
+"volume_mese": 778832007.9399998,
+"posto": 16,
+"posizioni_aperte": 1277335.83,
+"conto_a_leva": 160535.58
+},
+{
+"indirizzo": "0xcafe9392d902f6f517b1573371923ebf7ffa7b3b",
+"conto": 843921.366069,
+"volume_mese": 15972690.84,
+"posto": 1034,
+"posizioni_aperte": 1273821.45,
+"conto_a_leva": 178601.38
+},
+{
+"indirizzo": "0x201680ed70ee42d67349dd25856baa5de382a215",
+"conto": 595280.416189,
+"volume_mese": 19968748.51,
+"posto": 1298,
+"posizioni_aperte": 1265855.0,
+"conto_a_leva": 139863.57
+},
+{
+"indirizzo": "0x185611e0343c14f53a4406891cb0fdc9e81808ae",
+"conto": 669732.295941,
+"volume_mese": 42170024.44,
+"posto": 1202,
+"posizioni_aperte": 1252846.98,
+"conto_a_leva": 213809.67
+},
+{
+"indirizzo": "0xd6ee4644748c0abf3c0aec9532adcd6645437777",
+"conto": 3597693.280446,
+"volume_mese": 6105063.42,
+"posto": 312,
+"posizioni_aperte": 1249860.0,
+"conto_a_leva": 140838.0
+},
+{
+"indirizzo": "0xa2710511e1dac83973de2b394f669183a175a3f7",
+"conto": 663323.475113,
+"volume_mese": 17194740.71,
+"posto": 1212,
+"posizioni_aperte": 1248740.79,
+"conto_a_leva": 306181.46
+},
+{
+"indirizzo": "0x27a3144d9d1acdec3b6bcef17693f7bdbc3d044b",
+"conto": 1151973.509185,
+"volume_mese": 11035627.18,
+"posto": 805,
+"posizioni_aperte": 1232460.0,
+"conto_a_leva": 196297.1
+},
+{
+"indirizzo": "0xdf9ea6ec3b7109935ccb4fb267e15ac1fb077ab1",
+"conto": 6367852.153182998,
+"volume_mese": 18917545212.41,
+"posto": 183,
+"posizioni_aperte": 1230880.62,
+"conto_a_leva": 878537.12
+},
+{
+"indirizzo": "0x4c3d48cbe2186beeafecc6723630ab8eda4117fc",
+"conto": 7229726.388695,
+"volume_mese": 73350665.53,
+"posto": 165,
+"posizioni_aperte": 1229604.66,
+"conto_a_leva": 124896.79
+},
+{
+"indirizzo": "0x3ca146d2692f61746a28fa926dc9d18086ce37c6",
+"conto": 823460.7383539999,
+"volume_mese": 10259019.0,
+"posto": 1053,
+"posizioni_aperte": 1228684.1,
+"conto_a_leva": 455060.5
+},
+{
+"indirizzo": "0x722ce39581c22de003754df78dd54e7c148843f3",
+"conto": 1090472.3263609998,
+"volume_mese": 4385288.34,
+"posto": 848,
+"posizioni_aperte": 1224871.49,
+"conto_a_leva": 204570.19
+},
+{
+"indirizzo": "0xf3c5de0eab23702287d4793acbf0e18bf755b833",
+"conto": 810346.15564,
+"volume_mese": 5136336.4,
+"posto": 1061,
+"posizioni_aperte": 1218929.63,
+"conto_a_leva": 404159.25
+},
+{
+"indirizzo": "0xad8bf9037834a6987ceab4763710971a8cfd11b7",
+"conto": 1797670.671812,
+"volume_mese": 1245439.36,
+"posto": 554,
+"posizioni_aperte": 1197525.0,
+"conto_a_leva": 116507.5
+},
+{
+"indirizzo": "0x18a794ea0363e75ab119d0392f172edc19625df3",
+"conto": 1153573.384048,
+"volume_mese": 2020077.11,
+"posto": 804,
+"posizioni_aperte": 1197072.11,
+"conto_a_leva": 255396.83
+},
+{
+"indirizzo": "0xc3602c55a23475df22818f78ac9d84c8b96dbda0",
+"conto": 632972.367265,
+"volume_mese": 63569648.98,
+"posto": 1244,
+"posizioni_aperte": 1181399.4,
+"conto_a_leva": 150207.86
+},
+{
+"indirizzo": "0xf58b673c1633ccef0ac58263cdc95ed80f817fc7",
+"conto": 4080672.4217649996,
+"volume_mese": 1907995591.58,
+"posto": 287,
+"posizioni_aperte": 1172818.72,
+"conto_a_leva": 374389.57
+},
+{
+"indirizzo": "0x2cef0a7f84e722c77b271862da5fe2387028fa20",
+"conto": 797289.582497,
+"volume_mese": 71990558.24,
+"posto": 1073,
+"posizioni_aperte": 1132603.42,
+"conto_a_leva": 110077.05
+},
+{
+"indirizzo": "0x321f7193eadbacb67eff00f76b975a487e5b1c84",
+"conto": 971006.929575,
+"volume_mese": 33743115.62,
+"posto": 925,
+"posizioni_aperte": 1113981.87,
+"conto_a_leva": 86441.84
+},
+{
+"indirizzo": "0xadd12adbbd5db87674b38af99b6dd34dd2a45e0d",
+"conto": 1165572.794194,
+"volume_mese": 31746698.73,
+"posto": 799,
+"posizioni_aperte": 1110509.19,
+"conto_a_leva": 271373.58
+},
+{
+"indirizzo": "0xccf135ab352d561a15eb7be2a243cc4fcb7f0ab1",
+"conto": 1374629.113073,
+"volume_mese": 29467352.9,
+"posto": 696,
+"posizioni_aperte": 1108968.43,
+"conto_a_leva": 108724.84
+},
+{
+"indirizzo": "0x96488f9fcd0c6997c771a26d85d1f61cacfa502c",
+"conto": 833942.993555,
+"volume_mese": 1223800.11,
+"posto": 1039,
+"posizioni_aperte": 1101836.11,
+"conto_a_leva": 791322.41
+},
+{
+"indirizzo": "0x5df2fed8188902f86f2074b70fd36ed3a39a1256",
+"conto": 861883.0801120001,
+"volume_mese": 4144332.9,
+"posto": 1016,
+"posizioni_aperte": 1100279.9,
+"conto_a_leva": 109996.2
+},
+{
+"indirizzo": "0x72dae3560e7f4c59a305e2e739d6bd6777f738b5",
+"conto": 877892.7270570002,
+"volume_mese": 10406610.58,
+"posto": 1003,
+"posizioni_aperte": 1100166.9,
+"conto_a_leva": 121475.1
+},
+{
+"indirizzo": "0xd494766856cb00bbe141c34a952ac6cb7db4a4e2",
+"conto": 721117.749003,
+"volume_mese": 2204350.58,
+"posto": 1141,
+"posizioni_aperte": 1095681.0,
+"conto_a_leva": 235129.33
+},
+{
+"indirizzo": "0x461cc78cc9ddd66b0778aea759bdf0866a5ad2f2",
+"conto": 589747.718782,
+"volume_mese": 64851898.25,
+"posto": 1305,
+"posizioni_aperte": 1090890.0,
+"conto_a_leva": 113782.78
+},
+{
+"indirizzo": "0x6788e111b25a244e7168847fe19bb1456a8398d4",
+"conto": 1980874.681184,
+"volume_mese": 9202094.87,
+"posto": 503,
+"posizioni_aperte": 1090661.27,
+"conto_a_leva": 154400.93
+},
+{
+"indirizzo": "0xc84b3f4b3fa29d38e60b318e5d8a84802ef7cbeb",
+"conto": 1283315.379016,
+"volume_mese": 7690030.6,
+"posto": 739,
+"posizioni_aperte": 1085979.62,
+"conto_a_leva": 69163.22
+},
+{
+"indirizzo": "0x585f4fbe2d2a889c286fa71fb81d01f30773f4b1",
+"conto": 10683731.132816,
+"volume_mese": 10369205.82,
+"posto": 97,
+"posizioni_aperte": 1072892.67,
+"conto_a_leva": 106446.06
+},
+{
+"indirizzo": "0x67450916a71c4cce8f86e0b43d4dfbd6b5fa8732",
+"conto": 1606210.10903,
+"volume_mese": 111179220.35000002,
+"posto": 608,
+"posizioni_aperte": 1061577.86,
+"conto_a_leva": 355857.4
+},
+{
+"indirizzo": "0x4c226d5a21ae3b9883f98cbda1a3be63e565f308",
+"conto": 641412.582035,
+"volume_mese": 69597728.44,
+"posto": 1232,
+"posizioni_aperte": 1050706.86,
+"conto_a_leva": 525364.37
+},
+{
+"indirizzo": "0xa61c57d0d1a83c02542092b431999b9870dd66b9",
+"conto": 2508903.667357,
+"volume_mese": 148207786.06,
+"posto": 421,
+"posizioni_aperte": 1017036.0,
+"conto_a_leva": 75981.25
+},
+{
+"indirizzo": "0x436c9c7c0eb3611565591eedee51ad149b76b3d1",
+"conto": 1868438.680056,
+"volume_mese": 5509993.88,
+"posto": 530,
+"posizioni_aperte": 1016421.41,
+"conto_a_leva": 404200.55
+},
+{
+"indirizzo": "0xa9d90f0eb0993390bd02a2c50cee658ebd01b48e",
+"conto": 957381.798096,
+"volume_mese": 15061975.32,
+"posto": 932,
+"posizioni_aperte": 1013437.06,
+"conto_a_leva": 125566.96
+},
+{
+"indirizzo": "0x6041f881358c71d64bc9253c9ba0391df69f7d98",
+"conto": 2170848.525277,
+"volume_mese": 4260667.38,
+"posto": 466,
+"posizioni_aperte": 1012361.52,
+"conto_a_leva": 164800.29
+},
+{
+"indirizzo": "0x248ee78390f5505d34f36ce2df87d79fbcdb6be2",
+"conto": 2124308.456166,
+"volume_mese": 30953353.2,
+"posto": 477,
+"posizioni_aperte": 1005547.8,
+"conto_a_leva": 73385.73
+},
+{
+"indirizzo": "0xf2c57c681d6104244e8a029e4dd555031ec24503",
+"conto": 930307.16044,
+"volume_mese": 1985557.19,
+"posto": 956,
+"posizioni_aperte": 982504.59,
+"conto_a_leva": 217805.47
+},
+{
+"indirizzo": "0x535694f279284faee42c7764dc2eee958d255a14",
+"conto": 1658974.341164,
+"volume_mese": 26965020.19,
+"posto": 597,
+"posizioni_aperte": 982144.09,
+"conto_a_leva": 95654.42
+},
+{
+"indirizzo": "0x87a73f5f93a59553dfdf03292e627b9196809fa2",
+"conto": 1139759.976288,
+"volume_mese": 2925827.18,
+"posto": 815,
+"posizioni_aperte": 979797.7,
+"conto_a_leva": 113309.31
+},
+{
+"indirizzo": "0xa30ecf14316316f355b33eb6f5fb4f6e8ed8be51",
+"conto": 742479.087257,
+"volume_mese": 1955323.56,
+"posto": 1119,
+"posizioni_aperte": 972579.4,
+"conto_a_leva": 225208.93
+},
+{
+"indirizzo": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
+"conto": 33038036.13804,
+"volume_mese": 19921598837.83,
+"posto": 19,
+"posizioni_aperte": 964425.94,
+"conto_a_leva": 2116381.44
+},
+{
+"indirizzo": "0x5c180d12a23e4956f1a4b10f1c4598f619832709",
+"conto": 893164.753616,
+"volume_mese": 21275201.59,
+"posto": 989,
+"posizioni_aperte": 963116.27,
+"conto_a_leva": 105671.63
+},
+{
+"indirizzo": "0x78dd1a37d929803ba903688c0c9df8ea472eb389",
+"conto": 1200387.739515,
+"volume_mese": 52005066.34,
+"posto": 776,
+"posizioni_aperte": 958060.0,
+"conto_a_leva": 95561.89
+},
+{
+"indirizzo": "0xb5370db89a2ddc34d76a4eb998fd541b435739ac",
+"conto": 586679.646321,
+"volume_mese": 1038511.98,
+"posto": 1311,
+"posizioni_aperte": 957929.0,
+"conto_a_leva": 172619.56
+},
+{
+"indirizzo": "0x970ca5d7a03bc0ba304997ea709464bbfb662a93",
+"conto": 3528277.362672,
+"volume_mese": 61803860.27,
+"posto": 320,
+"posizioni_aperte": 957040.0,
+"conto_a_leva": 89898.39
+},
+{
+"indirizzo": "0x1116b5fcc070945062e8879841c29807db373d0d",
+"conto": 3798156.260414,
+"volume_mese": 302454950.42,
+"posto": 305,
+"posizioni_aperte": 957000.0,
+"conto_a_leva": 2357064.15
+},
+{
+"indirizzo": "0x007d76eec0ba411ce873a8819df50dd443d967a0",
+"conto": 14146506.794681,
+"volume_mese": 504851546.63,
+"posto": 64,
+"posizioni_aperte": 956840.0,
+"conto_a_leva": 94667.35
+},
+{
+"indirizzo": "0x016b8816db87f0a0f8190e3f2ca88357809984a9",
+"conto": 676539.5372250001,
+"volume_mese": 1563531.01,
+"posto": 1196,
+"posizioni_aperte": 940680.77,
+"conto_a_leva": 307344.53
+},
+{
+"indirizzo": "0x770493a14c49ea81192b5191a536f0530041311b",
+"conto": 1743245.225623,
+"volume_mese": 1660128.38,
+"posto": 569,
+"posizioni_aperte": 932414.08,
+"conto_a_leva": 312636.27
+},
+{
+"indirizzo": "0x63d417a577b50c96f4f09148d4e4d70950db0522",
+"conto": 1951427.395254,
+"volume_mese": 16316905.61,
+"posto": 510,
+"posizioni_aperte": 932276.89,
+"conto_a_leva": 434044.11
+},
+{
+"indirizzo": "0x743f533c24ca18f6477a1962a9b721142c111bde",
+"conto": 945853.22922,
+"volume_mese": 3194332.33,
+"posto": 942,
+"posizioni_aperte": 929960.09,
+"conto_a_leva": 474397.93
+},
+{
+"indirizzo": "0x0087188d27ac73b715ad38dff9b99554861a2b55",
+"conto": 1762484.929591,
+"volume_mese": 42443253.59,
+"posto": 565,
+"posizioni_aperte": 924297.0,
+"conto_a_leva": 102147.67
+},
+{
+"indirizzo": "0xa8cde6a19789e4d7964ce0e3da14aa29291d7275",
+"conto": 8088193.610552001,
+"volume_mese": 14384241.02,
+"posto": 146,
+"posizioni_aperte": 923190.5,
+"conto_a_leva": 92641.72
+},
+{
+"indirizzo": "0x8a9683697f7e534d86d9e5e433ed725047991954",
+"conto": 733529.8957069999,
+"volume_mese": 14555731.91,
+"posto": 1130,
+"posizioni_aperte": 921239.04,
+"conto_a_leva": 180436.7
+},
+{
+"indirizzo": "0xf94d90bb71d0321067fd7c6201044e3265943b29",
+"conto": 726415.185449,
+"volume_mese": 1697477.58,
+"posto": 1133,
+"posizioni_aperte": 916016.99,
+"conto_a_leva": 258590.13
+},
+{
+"indirizzo": "0xfd81b27d9796a1ba7d7171ea70010c9befb2a62a",
+"conto": 1281746.410987,
+"volume_mese": 2322660.25,
+"posto": 741,
+"posizioni_aperte": 914895.97,
+"conto_a_leva": 132977.85
+},
+{
+"indirizzo": "0x31e60e6f6be0f5a4a2de743be66d3dd312788b48",
+"conto": 3802432.346581,
+"volume_mese": 49552097.97,
+"posto": 304,
+"posizioni_aperte": 905679.29,
+"conto_a_leva": 434319.6
+},
+{
+"indirizzo": "0x44c9c226cdfae773002b3f86d3966af3cd8f277c",
+"conto": 713647.08504,
+"volume_mese": 3251991.38,
+"posto": 1153,
+"posizioni_aperte": 904128.27,
+"conto_a_leva": 187521.73
+},
+{
+"indirizzo": "0x999510ad3dd8c94a6659d6401d983137565283e3",
+"conto": 1095727.102165,
+"volume_mese": 14064692.28,
+"posto": 845,
+"posizioni_aperte": 900330.54,
+"conto_a_leva": 84706.64
+},
+{
+"indirizzo": "0x95fde6cf0d305078b7eeac44182a931c169dd947",
+"conto": 915324.946285,
+"volume_mese": 48595265.2,
+"posto": 969,
+"posizioni_aperte": 900273.22,
+"conto_a_leva": 177023.29
+},
+{
+"indirizzo": "0xd6e1a6f7bb47aca69aaa511210227d40926ff256",
+"conto": 5454715.068375,
+"volume_mese": 573501748.4100001,
+"posto": 210,
+"posizioni_aperte": 879993.7,
+"conto_a_leva": 564251.73
+},
+{
+"indirizzo": "0xc3b972d8dd1d74e1b63d39c14a34757aec9d2507",
+"conto": 1064674.475144,
+"volume_mese": 1034312.79,
+"posto": 862,
+"posizioni_aperte": 878855.78,
+"conto_a_leva": 278091.6
+},
+{
+"indirizzo": "0xc6877a65349b0fa45cc61a267ee682c7abf2b369",
+"conto": 655642.077212,
+"volume_mese": 4073991.44,
+"posto": 1218,
+"posizioni_aperte": 877848.7,
+"conto_a_leva": 271226.06
+},
+{
+"indirizzo": "0x9fb470376f12af151c9ce88bf7b4acaa13bad02b",
+"conto": 583565.093762,
+"volume_mese": 3448884.78,
+"posto": 1319,
+"posizioni_aperte": 876711.44,
+"conto_a_leva": 87678.15
+},
+{
+"indirizzo": "0x1c2c96e78a42958892e637bdc0d94ce259f109fe",
+"conto": 1067724.074721,
+"volume_mese": 2116342.93,
+"posto": 860,
+"posizioni_aperte": 873996.3,
+"conto_a_leva": 112436.55
+},
+{
+"indirizzo": "0x6c3468ae46210da305e42eac2bed190e1608852f",
+"conto": 1560606.823248,
+"volume_mese": 7328113.29,
+"posto": 622,
+"posizioni_aperte": 872656.41,
+"conto_a_leva": 98924.22
+},
+{
+"indirizzo": "0xd67f9ed4f542cfa6b70d8a92b40070a2bc080a5e",
+"conto": 1168228.808102,
+"volume_mese": 5181407.96,
+"posto": 796,
+"posizioni_aperte": 868041.0,
+"conto_a_leva": 232724.42
+},
+{
+"indirizzo": "0x0c83f9f0cec0598a37900dd19731fde34bb2fb2c",
+"conto": 677679.535644,
+"volume_mese": 1466481.77,
+"posto": 1192,
+"posizioni_aperte": 863253.82,
+"conto_a_leva": 85228.92
+},
+{
+"indirizzo": "0xba4a366fb9fe27eb74d1c71500380589fa89aa5d",
+"conto": 1323455.502137,
+"volume_mese": 80976578.07,
+"posto": 718,
+"posizioni_aperte": 862610.0,
+"conto_a_leva": 83140.95
+},
+{
+"indirizzo": "0xf02d028ffeddc120a3ec59602a6617303ca55eb3",
+"conto": 7584007.211483,
+"volume_mese": 27355243.5,
+"posto": 160,
+"posizioni_aperte": 860546.37,
+"conto_a_leva": 71977.47
+},
+{
+"indirizzo": "0x047f3853f3d89e5a61344749519de7a66fd4f9c4",
+"conto": 830672.699135,
+"volume_mese": 36041947.22,
+"posto": 1043,
+"posizioni_aperte": 850468.69,
+"conto_a_leva": 183493.21
+},
+{
+"indirizzo": "0x8fc7c0442e582bca195978c5a4fdec2e7c5bb0f7",
+"conto": 953029.923612,
+"volume_mese": 8579415.3,
+"posto": 933,
+"posizioni_aperte": 828128.95,
+"conto_a_leva": 956651.18
+},
+{
+"indirizzo": "0x4950dccf19af5522eab5b20971da56aa22676b77",
+"conto": 1492789.6485130002,
+"volume_mese": 37196411.53000001,
+"posto": 648,
+"posizioni_aperte": 823083.61,
+"conto_a_leva": 97196.71
+},
+{
+"indirizzo": "0x48c6aaa647ad5197e85797f8eb95d7b9ce1ec5b6",
+"conto": 1134204.203833,
+"volume_mese": 6827032.17,
+"posto": 823,
+"posizioni_aperte": 820426.5,
+"conto_a_leva": 139828.7
+},
+{
+"indirizzo": "0x5c1b55d30981425dbc58dda9caba0171eb44a11d",
+"conto": 1423471.620178,
+"volume_mese": 43230770.01,
+"posto": 675,
+"posizioni_aperte": 816235.21,
+"conto_a_leva": 81572.18
+},
+{
+"indirizzo": "0x13d92e015d4a8a99ab8490fef42fe83e754116e1",
+"conto": 609138.264837,
+"volume_mese": 55859977.87,
+"posto": 1274,
+"posizioni_aperte": 797352.75,
+"conto_a_leva": 183960.38
+},
+{
+"indirizzo": "0xd60723d50681568d15373aa7db12020d4c685baf",
+"conto": 850614.976231,
+"volume_mese": 10179889.82,
+"posto": 1026,
+"posizioni_aperte": 781857.89,
+"conto_a_leva": 46186.56
+},
+{
+"indirizzo": "0x30b18d1799cbbbfb82a070b2df4c6dd991a1cacd",
+"conto": 993758.198633,
+"volume_mese": 7301951.18,
+"posto": 909,
+"posizioni_aperte": 770004.68,
+"conto_a_leva": 406703.35
+},
+{
+"indirizzo": "0x389bc420bc8d09d463c0afd8674107000dc1a93b",
+"conto": 3226230.538196,
+"volume_mese": 23505795.09,
+"posto": 348,
+"posizioni_aperte": 765695.66,
+"conto_a_leva": 98971.18
+},
+{
+"indirizzo": "0xaa8253fb249498d0b6c31106539aaea0c76b9556",
+"conto": 2194937.315794,
+"volume_mese": 16639112.06,
+"posto": 461,
+"posizioni_aperte": 761405.94,
+"conto_a_leva": 135641.4
+},
+{
+"indirizzo": "0xdabec242bad4f7408a5f772a874e09808b8248f5",
+"conto": 917199.962579,
+"volume_mese": 1881193.72,
+"posto": 966,
+"posizioni_aperte": 757989.8,
+"conto_a_leva": 81608.48
+},
+{
+"indirizzo": "0x577a00a0ee907ee481791049477a3c1fa1470568",
+"conto": 694813.935299,
+"volume_mese": 1148339282.46,
+"posto": 1177,
+"posizioni_aperte": 746094.67,
+"conto_a_leva": 74674.79
+},
+{
+"indirizzo": "0xee7ada00c9e5f654c8f8ea0f355a1f3c50942732",
+"conto": 3835046.770749,
+"volume_mese": 2995112.19,
+"posto": 299,
+"posizioni_aperte": 743984.74,
+"conto_a_leva": 429627.17
+},
+{
+"indirizzo": "0xa5fd942d4badbab4fe84a9e10f565dd40d5f15ff",
+"conto": 1450733.06631,
+"volume_mese": 9913861.4,
+"posto": 665,
+"posizioni_aperte": 738044.91,
+"conto_a_leva": 466135.12
+},
+{
+"indirizzo": "0x7cb42a9fd91d7f2b506de9205254e41bede28439",
+"conto": 576951.79476,
+"volume_mese": 61172740.51,
+"posto": 1332,
+"posizioni_aperte": 734903.33,
+"conto_a_leva": 372104.51
+},
+{
+"indirizzo": "0xe5250bf1ee0d01c54866702b3e4a12a57939693d",
+"conto": 641674.5787569999,
+"volume_mese": 3998551.81,
+"posto": 1229,
+"posizioni_aperte": 732683.0,
+"conto_a_leva": 109203.85
+},
+{
+"indirizzo": "0x413c2724b62975c18b1415650f998a8f0a67886c",
+"conto": 4399092.744312,
+"volume_mese": 7584810.38,
+"posto": 259,
+"posizioni_aperte": 726320.0,
+"conto_a_leva": 334142.37
+},
+{
+"indirizzo": "0xebda3d76bebc6babaa485719cff42587e9179b5f",
+"conto": 1177875.005829,
+"volume_mese": 22979695.83,
+"posto": 792,
+"posizioni_aperte": 724080.4,
+"conto_a_leva": 129450.74
+},
+{
+"indirizzo": "0x6e4d47dad1e97833f4ecb0ef56347ba8e6fd1c0e",
+"conto": 1144643.430459,
+"volume_mese": 14793393.91,
+"posto": 811,
+"posizioni_aperte": 722481.0,
+"conto_a_leva": 127308.2
+},
+{
+"indirizzo": "0x53ff3bd91ce2753542dca34991c45b0a305dcc32",
+"conto": 878580.278806,
+"volume_mese": 11288129.11,
+"posto": 1002,
+"posizioni_aperte": 718110.0,
+"conto_a_leva": 123499.53
+},
+{
+"indirizzo": "0xad4e801ff1bf05878dc46ba642274734394f67f5",
+"conto": 862701.320749,
+"volume_mese": 78900476.5,
+"posto": 1015,
+"posizioni_aperte": 718110.0,
+"conto_a_leva": 243528.04
+},
+{
+"indirizzo": "0x030330e4523b730814e31c7e8f80a5e3fa847c70",
+"conto": 706111.811086,
+"volume_mese": 26804466.13,
+"posto": 1160,
+"posizioni_aperte": 716175.91,
+"conto_a_leva": 408235.17
+},
+{
+"indirizzo": "0x8af3032c19e57cebfb0562cfec638f4f9952e9ee",
+"conto": 724858.406848,
+"volume_mese": 2964626.0,
+"posto": 1137,
+"posizioni_aperte": 707876.3,
+"conto_a_leva": 72050.12
+},
+{
+"indirizzo": "0x14ecb3f4932522b8d508fa6e237e2746a4999feb",
+"conto": 713016.501842,
+"volume_mese": 5893693.74,
+"posto": 1154,
+"posizioni_aperte": 705527.87,
+"conto_a_leva": 711708.82
+},
+{
+"indirizzo": "0x7a51ce9751493a2448c3ebc76667c6e7cf27900d",
+"conto": 905283.937365,
+"volume_mese": 258389979.5,
+"posto": 980,
+"posizioni_aperte": 704158.3,
+"conto_a_leva": 211562.42
+},
+{
+"indirizzo": "0xae78adaba70f18c15418001263504af373884520",
+"conto": 1179146.161855,
+"volume_mese": 225529214.67,
+"posto": 791,
+"posizioni_aperte": 701032.82,
+"conto_a_leva": 48377.46
+},
+{
+"indirizzo": "0xf5079c84c34051d7c4cd87494fda534fe7ecdf6d",
+"conto": 2404692.082668,
+"volume_mese": 66424035.50000001,
+"posto": 435,
+"posizioni_aperte": 701002.68,
+"conto_a_leva": 141571.81
+},
+{
+"indirizzo": "0x88497f0031801369be6a87845e179ea02ce9aa2c",
+"conto": 1377273.239899,
+"volume_mese": 1864607.32,
+"posto": 694,
+"posizioni_aperte": 700087.8,
+"conto_a_leva": 75470.2
+},
+{
+"indirizzo": "0xfe7e0a8b33061f13fa1f72774b164667c3b911b4",
+"conto": 565466.184495,
+"volume_mese": 3576056.8,
+"posto": 1349,
+"posizioni_aperte": 699771.4,
+"conto_a_leva": 569179.58
+},
+{
+"indirizzo": "0x525232cb6ed5030d2b052b36bfc0baec96986ee3",
+"conto": 2263641.84604,
+"volume_mese": 5835269.35,
+"posto": 452,
+"posizioni_aperte": 698271.7,
+"conto_a_leva": 65942.86
+},
+{
+"indirizzo": "0xd440715f2ce6f7ed1924f282e0096c863e7049f7",
+"conto": 1192705.1169,
+"volume_mese": 3750183.27,
+"posto": 782,
+"posizioni_aperte": 692584.16,
+"conto_a_leva": 62955.87
+},
+{
+"indirizzo": "0xd10e2b1b66001bd4086d61e43e836ab9c168fd9a",
+"conto": 1578284.137878,
+"volume_mese": 8950025.54,
+"posto": 617,
+"posizioni_aperte": 686596.32,
+"conto_a_leva": 179184.6
+},
+{
+"indirizzo": "0x484bc1608211d0604bf70bae72792a56884562f8",
+"conto": 31094574.892402,
+"volume_mese": 40903118.81,
+"posto": 21,
+"posizioni_aperte": 685171.42,
+"conto_a_leva": 119734.23
+},
+{
+"indirizzo": "0xf324004d164c75a4cea6fd90a6dab98d1fd88af0",
+"conto": 1606025.317677,
+"volume_mese": 1700453.47,
+"posto": 609,
+"posizioni_aperte": 677994.76,
+"conto_a_leva": 110469.25
+},
+{
+"indirizzo": "0xb61bf450d3dbacf51b7fcc73b511bc1bc8700645",
+"conto": 2946578.002872,
+"volume_mese": 3342408.44,
+"posto": 374,
+"posizioni_aperte": 676704.33,
+"conto_a_leva": 330357.18
+},
+{
+"indirizzo": "0xab6e47c9cf13402d106612eda631e9d4c7555da6",
+"conto": 1275471.979354,
+"volume_mese": 8325317.39,
+"posto": 745,
+"posizioni_aperte": 668054.11,
+"conto_a_leva": 223153.89
+},
+{
+"indirizzo": "0x4101ce19ee81f24da894976e585f1e79119dbd93",
+"conto": 638752.945424,
+"volume_mese": 1371795.75,
+"posto": 1236,
+"posizioni_aperte": 662311.82,
+"conto_a_leva": 183511.07
+},
+{
+"indirizzo": "0x6ec4bc23b0f83603c0858101f73fe5078b42a0e6",
+"conto": 1106081.092566,
+"volume_mese": 1101884.26,
+"posto": 839,
+"posizioni_aperte": 660538.38,
+"conto_a_leva": 130691.29
+},
+{
+"indirizzo": "0xa9156670a7db314211cce45e34861c411b89a2a5",
+"conto": 1222701.965516,
+"volume_mese": 14834336.63,
+"posto": 766,
+"posizioni_aperte": 657344.28,
+"conto_a_leva": 300639.61
+},
+{
+"indirizzo": "0xa0f2e2f7b3ab58e3e52b74f08d94ae52778d46df",
+"conto": 2408652.675044,
+"volume_mese": 3041906.85,
+"posto": 434,
+"posizioni_aperte": 633615.97,
+"conto_a_leva": 699847.31
+},
+{
+"indirizzo": "0x98785f2a43fe32f972476b86ed5a5cfaf5240f00",
+"conto": 720092.228213,
+"volume_mese": 6522163.12,
+"posto": 1143,
+"posizioni_aperte": 616771.0,
+"conto_a_leva": 63181.0
+},
+{
+"indirizzo": "0x53845d839c8c92822b784f2748c4932385617049",
+"conto": 1065691.827787,
+"volume_mese": 117358029.8,
+"posto": 861,
+"posizioni_aperte": 616250.0,
+"conto_a_leva": 70110.96
+},
+{
+"indirizzo": "0x3e4ca2a9f6614732f00072dcac194932a1bdb6c6",
+"conto": 1409068.610301,
+"volume_mese": 4406985.19,
+"posto": 681,
+"posizioni_aperte": 616160.0,
+"conto_a_leva": 150812.28
+},
+{
+"indirizzo": "0x6891ed9ee6a9d0649ffac2bcee814e6899a0e075",
+"conto": 2940810.619831,
+"volume_mese": 1148891.68,
+"posto": 375,
+"posizioni_aperte": 615940.0,
+"conto_a_leva": 60417.0
+},
+{
+"indirizzo": "0x60eb6c9f71c61df4955581b312be977c8221b330",
+"conto": 801402.6530360001,
+"volume_mese": 2239378.84,
+"posto": 1068,
+"posizioni_aperte": 612406.91,
+"conto_a_leva": 71118.06
+},
+{
+"indirizzo": "0x2beb240185b37c2f280d3e7d71cb9f3eeb2cfea0",
+"conto": 1596690.892676,
+"volume_mese": 762613308.86,
+"posto": 612,
+"posizioni_aperte": 611554.22,
+"conto_a_leva": 60965.9
+},
+{
+"indirizzo": "0x99b7c4dd1998468350aab8266e782574c16c9094",
+"conto": 654219.372846,
+"volume_mese": 19437551.16,
+"posto": 1220,
+"posizioni_aperte": 610901.36,
+"conto_a_leva": 51265.18
+},
+{
+"indirizzo": "0x8f8d2d2565bfb10608a7ce64b48e2aea7875a344",
+"conto": 5754208.171779,
+"volume_mese": 25973930.85,
+"posto": 199,
+"posizioni_aperte": 598100.0,
+"conto_a_leva": 56021.47
+},
+{
+"indirizzo": "0x422f1f07f40f11bac71db4f520dd0ea1ff20f2c4",
+"conto": 829914.9719219999,
+"volume_mese": 5357499.22,
+"posto": 1044,
+"posizioni_aperte": 592261.65,
+"conto_a_leva": 77806.15
+},
+{
+"indirizzo": "0x1bf629cd9f4dbcc9fca616ccf7a19891007f5bfa",
+"conto": 1179541.482999,
+"volume_mese": 4828053.86,
+"posto": 790,
+"posizioni_aperte": 591856.4,
+"conto_a_leva": 52896.24
+},
+{
+"indirizzo": "0xe02e420ec55b4e03924d77c7b342c012541ba2d3",
+"conto": 5528388.747774,
+"volume_mese": 79624313.9,
+"posto": 205,
+"posizioni_aperte": 591828.59,
+"conto_a_leva": 117367.84
+},
+{
+"indirizzo": "0xbbcb0c0aef0b28125af2f719f81d6a5b76f56f30",
+"conto": 3534515.014229,
+"volume_mese": 34085021.14,
+"posto": 319,
+"posizioni_aperte": 587412.0,
+"conto_a_leva": 346565.34
+},
+{
+"indirizzo": "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b",
+"conto": 1824115.798181,
+"volume_mese": 6346159.41,
+"posto": 542,
+"posizioni_aperte": 586532.6,
+"conto_a_leva": 48634.22
+},
+{
+"indirizzo": "0x558072bed86151b5f992144785e4c4f8059f9c55",
+"conto": 11525191.900817,
+"volume_mese": 14412034.639999999,
+"posto": 87,
+"posizioni_aperte": 580136.66,
+"conto_a_leva": 71152.45
+},
+{
+"indirizzo": "0x92ae4209e3a5760903aff0c423312392eb3f86a8",
+"conto": 4464486.839540999,
+"volume_mese": 37011761.48,
+"posto": 256,
+"posizioni_aperte": 572084.68,
+"conto_a_leva": 57037.14
+},
+{
+"indirizzo": "0x198b91b0c40dd00826b84a7467ed1fbf43d39e95",
+"conto": 733265.453964,
+"volume_mese": 16646382.51,
+"posto": 1131,
+"posizioni_aperte": 571895.4,
+"conto_a_leva": 103360.39
+},
+{
+"indirizzo": "0x4c6d679eac539bf7c5a0b7ebd8949ae93b1e5ee9",
+"conto": 1543432.588615,
+"volume_mese": 79288293.69,
+"posto": 628,
+"posizioni_aperte": 567156.51,
+"conto_a_leva": 395085.29
+},
+{
+"indirizzo": "0x4fe53e953f1ff4454d144cb6f4fee3f2ca9363fe",
+"conto": 4534021.473979,
+"volume_mese": 12437952.75,
+"posto": 254,
+"posizioni_aperte": 556982.25,
+"conto_a_leva": 56030.54
+},
+{
+"indirizzo": "0xab5cf6a5abdc364ad7e23124a9181b2c7b7ef4ec",
+"conto": 696836.866388,
+"volume_mese": 9595786.86,
+"posto": 1173,
+"posizioni_aperte": 534919.15,
+"conto_a_leva": 83403.57
+},
+{
+"indirizzo": "0x5740affc8faf8913f9f2d5fbb9bdc6e8119ea9da",
+"conto": 796314.701539,
+"volume_mese": 7414113.23,
+"posto": 1075,
+"posizioni_aperte": 534641.5,
+"conto_a_leva": 144330.95
+},
+{
+"indirizzo": "0xbee0000c04ee2efe66234bec57f7eaf38818fbca",
+"conto": 641283.624744,
+"volume_mese": 6969274.11,
+"posto": 1233,
+"posizioni_aperte": 530140.4,
+"conto_a_leva": 638681.74
+},
+{
+"indirizzo": "0x81d4163289cf61a0eaaac4862cb88ef0f4215c29",
+"conto": 1042975.740786,
+"volume_mese": 34040161.339999996,
+"posto": 875,
+"posizioni_aperte": 528734.68,
+"conto_a_leva": 164143.49
+},
+{
+"indirizzo": "0xab04d040dec929a204298d44701476968b238b69",
+"conto": 1740123.830603,
+"volume_mese": 322091176.07,
+"posto": 572,
+"posizioni_aperte": 527703.34,
+"conto_a_leva": 67018.77
+},
+{
+"indirizzo": "0x39a04e90140793ec048323284425cd2ff53480d6",
+"conto": 618878.776841,
+"volume_mese": 4547860.78,
+"posto": 1259,
+"posizioni_aperte": 527324.46,
+"conto_a_leva": 80847.79
+},
+{
+"indirizzo": "0x1e0b469b0f10f59bd6c76a010c4b0dd24742b1ef",
+"conto": 728205.652037,
+"volume_mese": 18661270.93,
+"posto": 1132,
+"posizioni_aperte": 526856.0,
+"conto_a_leva": 166822.77
+},
+{
+"indirizzo": "0xbf8b822c8dbca25e8f747157b74fb9c6cce2adc5",
+"conto": 1771248.031456,
+"volume_mese": 2237769.81,
+"posto": 562,
+"posizioni_aperte": 524929.81,
+"conto_a_leva": 52567.19
+},
+{
+"indirizzo": "0x7f65b96a4f09e26b5b085b81e8fa3271a06d9de0",
+"conto": 584915.809015,
+"volume_mese": 1093471.85,
+"posto": 1313,
+"posizioni_aperte": 523650.67,
+"conto_a_leva": 72068.62
+},
+{
+"indirizzo": "0xa33e1ba6e16f18a50c78d36eb423f24b6417cd71",
+"conto": 757166.604614,
+"volume_mese": 2473911.32,
+"posto": 1110,
+"posizioni_aperte": 521979.2,
+"conto_a_leva": 757321.98
+},
+{
+"indirizzo": "0x025c62433ecf89ed45edf7f41bf05318204d0b2b",
+"conto": 1497452.413945,
+"volume_mese": 23593184.97,
+"posto": 647,
+"posizioni_aperte": 511642.34,
+"conto_a_leva": 170502.33
+},
+{
+"indirizzo": "0xddfe0b953e0c88aaa8f01f769ffeb8c856e80f51",
+"conto": 597137.046032,
+"volume_mese": 194754047.68,
+"posto": 1293,
+"posizioni_aperte": 498957.3,
+"conto_a_leva": 75120.85
+},
+{
+"indirizzo": "0x00897e2d7168165b81558c3cd9257efb007f2410",
+"conto": 1914638.7634530002,
+"volume_mese": 175035736.20999998,
+"posto": 520,
+"posizioni_aperte": 498141.96,
+"conto_a_leva": 413087.32
+},
+{
+"indirizzo": "0x09714a3282fca963a8da97c72a4226bdcec3814d",
+"conto": 2047521.64975,
+"volume_mese": 1234938.59,
+"posto": 490,
+"posizioni_aperte": 493156.06,
+"conto_a_leva": 49330.02
+},
+{
+"indirizzo": "0xd7a712a13a1d13f176eb7d54ddcc8c578866ee9a",
+"conto": 1816603.609609,
+"volume_mese": 8234519.43,
+"posto": 546,
+"posizioni_aperte": 489826.05,
+"conto_a_leva": 158449.77
+},
+{
+"indirizzo": "0x217a1b7f4f8cdd0dc8e2f734477683642646edaa",
+"conto": 3166687.993319,
+"volume_mese": 2326482.76,
+"posto": 356,
+"posizioni_aperte": 486811.69,
+"conto_a_leva": 458989.64
+},
+{
+"indirizzo": "0xcb15941180ed7cff8b3547117eca6b78cbdeaf9c",
+"conto": 2136849.410413,
+"volume_mese": 49958595.40999999,
+"posto": 473,
+"posizioni_aperte": 481962.3,
+"conto_a_leva": 84199.64
+},
+{
+"indirizzo": "0x82b56f288a9aad6c3d60c2c290e1c4d17419d688",
+"conto": 1545598.077436,
+"volume_mese": 42085819.05,
+"posto": 627,
+"posizioni_aperte": 479030.0,
+"conto_a_leva": 58753.74
+},
+{
+"indirizzo": "0x3eb823225dbd53ba51e75be771463c17270a6ba4",
+"conto": 866487.498496,
+"volume_mese": 2164889.51,
+"posto": 1010,
+"posizioni_aperte": 478740.0,
+"conto_a_leva": 62443.5
+},
+{
+"indirizzo": "0x9751cec58be43e0e27d57ba49ac3d68ec269a97e",
+"conto": 8771857.813418001,
+"volume_mese": 23243336.08,
+"posto": 126,
+"posizioni_aperte": 477352.83,
+"conto_a_leva": 242564.85
+},
+{
+"indirizzo": "0xc8116a8778191e351067c64bc9b80196ad3cf6e0",
+"conto": 716684.117362,
+"volume_mese": 38901298.04,
+"posto": 1147,
+"posizioni_aperte": 473814.67,
+"conto_a_leva": 79550.98
+},
+{
+"indirizzo": "0xd2b2a8ab7a8c903501f4db4ee45c67522a4511ed",
+"conto": 6645464.827583,
+"volume_mese": 10080926.77,
+"posto": 177,
+"posizioni_aperte": 472721.15,
+"conto_a_leva": 60838.71
+},
+{
+"indirizzo": "0x203f3695e42adead8b0561ddaadc9f3e0e1a6b74",
+"conto": 928397.035529,
+"volume_mese": 8895577.5,
+"posto": 958,
+"posizioni_aperte": 470282.95,
+"conto_a_leva": 102961.07
+},
+{
+"indirizzo": "0x1864e1605a39335e87d618582a28093e1fd9711c",
+"conto": 885183.639287,
+"volume_mese": 10480097.02,
+"posto": 995,
+"posizioni_aperte": 467097.72,
+"conto_a_leva": 177020.16
+},
+{
+"indirizzo": "0xbb29e0d7124f61a4af2f133407b2135854592a80",
+"conto": 913622.221276,
+"volume_mese": 2753043.18,
+"posto": 972,
+"posizioni_aperte": 465514.62,
+"conto_a_leva": 61789.61
+},
+{
+"indirizzo": "0x2025137a136bea7446deba681cbfc7cf1970840e",
+"conto": 3831438.9988870006,
+"volume_mese": 147071531.88,
+"posto": 301,
+"posizioni_aperte": 465397.14,
+"conto_a_leva": 1317033.98
+},
+{
+"indirizzo": "0xd4f0e0b9d37d0941a49710a875242e68ea453b0e",
+"conto": 1325842.875523,
+"volume_mese": 130477658.32,
+"posto": 716,
+"posizioni_aperte": 461431.27,
+"conto_a_leva": 95484.41
+},
+{
+"indirizzo": "0x4e2d6465249145cab0a40eaa45ce8f7dc0abb504",
+"conto": 898573.34871,
+"volume_mese": 12823475.33,
+"posto": 984,
+"posizioni_aperte": 450016.78,
+"conto_a_leva": 553072.86
+},
+{
+"indirizzo": "0x099c352a33ec06b672bfd95baa6955eed2d82f66",
+"conto": 1379494.918035,
+"volume_mese": 1279154.18,
+"posto": 691,
+"posizioni_aperte": 443599.2,
+"conto_a_leva": 44521.92
+},
+{
+"indirizzo": "0x369daedbefcb30b82154338c8fd613a70c60d251",
+"conto": 1885094.428829,
+"volume_mese": 2241225.29,
+"posto": 526,
+"posizioni_aperte": 441259.98,
+"conto_a_leva": 119362.44
+},
+{
+"indirizzo": "0xc807c13f52d966ed3d080a24bb6fa8b685d67f01",
+"conto": 668223.078573,
+"volume_mese": 1168734.39,
+"posto": 1207,
+"posizioni_aperte": 436630.37,
+"conto_a_leva": 148131.5
+},
+{
+"indirizzo": "0xdb284f152634dc2a5c4fb6cb37d1b85f938976c5",
+"conto": 595817.563308,
+"volume_mese": 6854815.56,
+"posto": 1297,
+"posizioni_aperte": 431641.0,
+"conto_a_leva": 115766.68
+},
+{
+"indirizzo": "0x77746ff04a7014752ab12d81d531aa5e50775343",
+"conto": 6438769.276223,
+"volume_mese": 1208218.83,
+"posto": 180,
+"posizioni_aperte": 430808.0,
+"conto_a_leva": 83137.47
+},
+{
+"indirizzo": "0xd08a4557671ca465e7bba41110a93148c90f9931",
+"conto": 672791.825846,
+"volume_mese": 1898765.48,
+"posto": 1200,
+"posizioni_aperte": 425157.17,
+"conto_a_leva": 106190.07
+},
+{
+"indirizzo": "0x349bd094209d50280dfaca12779576c748395c15",
+"conto": 1290563.6102,
+"volume_mese": 3650018.94,
+"posto": 734,
+"posizioni_aperte": 423019.23,
+"conto_a_leva": 126205.89
+},
+{
+"indirizzo": "0xb919448d2f1797e5d9e7b9e88cd909a5089e6d4e",
+"conto": 841134.853274,
+"volume_mese": 2228343.32,
+"posto": 1035,
+"posizioni_aperte": 415928.31,
+"conto_a_leva": 28140.95
+},
+{
+"indirizzo": "0x4b8600a7851bb0a693e5f566561ba1408346df9d",
+"conto": 1353997.50915,
+"volume_mese": 46828381.89,
+"posto": 703,
+"posizioni_aperte": 411809.33,
+"conto_a_leva": 137706.85
+},
+{
+"indirizzo": "0x0de45b8add81926a00aacd351e31167f0c7a0def",
+"conto": 805167.8423,
+"volume_mese": 4952977.33,
+"posto": 1064,
+"posizioni_aperte": 405374.2,
+"conto_a_leva": 52026.29
+},
+{
+"indirizzo": "0xd0584dba197cc63e5df8a7641d01bc4aa8bc5c18",
+"conto": 598240.524701,
+"volume_mese": 19710822.32,
+"posto": 1292,
+"posizioni_aperte": 401874.3,
+"conto_a_leva": 43739.74
+},
+{
+"indirizzo": "0x2aa262671b509f965af3d5f701247feac042a272",
+"conto": 800694.089454,
+"volume_mese": 1547177.98,
+"posto": 1070,
+"posizioni_aperte": 399353.92,
+"conto_a_leva": 64614.71
+},
+{
+"indirizzo": "0x4c2a1ec71baec30074f4c4a246367bc028a35001",
+"conto": 2104947.913596,
+"volume_mese": 1414804.36,
+"posto": 479,
+"posizioni_aperte": 397187.39,
+"conto_a_leva": 72876.86
+},
+{
+"indirizzo": "0x230963164d9637a4c536270a06b4e3636d44a2d9",
+"conto": 704222.557761,
+"volume_mese": 22155644.14,
+"posto": 1163,
+"posizioni_aperte": 395762.42,
+"conto_a_leva": 41830.15
+},
+{
+"indirizzo": "0x15baf1cefcced43e971da85b7b4de5a0391f7b29",
+"conto": 568630.679921,
+"volume_mese": 8256204.5,
+"posto": 1342,
+"posizioni_aperte": 394996.11,
+"conto_a_leva": 132180.29
+},
+{
+"indirizzo": "0xb7658d7c63b6c1fc7254fe9402a95d044db70dbc",
+"conto": 881509.422738,
+"volume_mese": 5833038.68,
+"posto": 997,
+"posizioni_aperte": 393276.22,
+"conto_a_leva": 85093.32
+},
+{
+"indirizzo": "0xdfa019f827384f5ebd2bec9714098ff980ff24ac",
+"conto": 3281175.796354,
+"volume_mese": 926901391.24,
+"posto": 343,
+"posizioni_aperte": 391379.47,
+"conto_a_leva": 798989.03
+},
+{
+"indirizzo": "0xe71cbf47fff309813bcea54f3ecf49a5f129264d",
+"conto": 3352962.8491839995,
+"volume_mese": 9408467.68,
+"posto": 335,
+"posizioni_aperte": 386837.47,
+"conto_a_leva": 38702.96
+},
+{
+"indirizzo": "0xefe31cff3d9eca260d5c83e9e12e9e3df547958b",
+"conto": 813964.360339,
+"volume_mese": 3259995.02,
+"posto": 1058,
+"posizioni_aperte": 386749.28,
+"conto_a_leva": 45017.4
+},
+{
+"indirizzo": "0x622fc18a3f1a616a331b96e4c17f1b457feb5c6f",
+"conto": 1763737.543585,
+"volume_mese": 24097175.86,
+"posto": 564,
+"posizioni_aperte": 386182.63,
+"conto_a_leva": 39083.58
+},
+{
+"indirizzo": "0xdaf9ff5428ad5ad9d76d0b06b02db75e193a529a",
+"conto": 667209.350241,
+"volume_mese": 5841505.49,
+"posto": 1208,
+"posizioni_aperte": 385328.43,
+"conto_a_leva": 96496.33
+},
+{
+"indirizzo": "0xcd532243888d26791881064e24d4a25fd0041d98",
+"conto": 1629204.063933,
+"volume_mese": 2472204.52,
+"posto": 603,
+"posizioni_aperte": 383529.13,
+"conto_a_leva": 47440.08
+},
+{
+"indirizzo": "0x3ed46593ed1fd21f1ca11dd45541d51076957039",
+"conto": 1901630.120641,
+"volume_mese": 144686335.89999998,
+"posto": 524,
+"posizioni_aperte": 383208.0,
+"conto_a_leva": 84969.24
+},
+{
+"indirizzo": "0x59629e23c52a0d7c092436870ef2db1dc382ddf8",
+"conto": 1699924.113407,
+"volume_mese": 252401713.86,
+"posto": 583,
+"posizioni_aperte": 381428.88,
+"conto_a_leva": 72825.86
+},
+{
+"indirizzo": "0x0c684f333a7e120bce61383da670bbb0157e82d0",
+"conto": 4493540.273393,
+"volume_mese": 56645576.54,
+"posto": 255,
+"posizioni_aperte": 373335.24,
+"conto_a_leva": 59229.82
+},
+{
+"indirizzo": "0x64bddab5f13a99576fca6747f0aa205422c5f708",
+"conto": 1123265.246064,
+"volume_mese": 4457731.43,
+"posto": 832,
+"posizioni_aperte": 371881.72,
+"conto_a_leva": 42608.56
+},
+{
+"indirizzo": "0x006abdd1fbe34fa75ae4e986232f37ecedbc3537",
+"conto": 942737.193124,
+"volume_mese": 30974687.49,
+"posto": 947,
+"posizioni_aperte": 370473.22,
+"conto_a_leva": 123291.92
+},
+{
+"indirizzo": "0x2f9beb4d627ec674e76989e672cac0ab06711118",
+"conto": 1319817.235909,
+"volume_mese": 19324750.29,
+"posto": 719,
+"posizioni_aperte": 369690.0,
+"conto_a_leva": 36952.8
+},
+{
+"indirizzo": "0xf03176787e391f759c0623f7007c89e7470ac936",
+"conto": 849230.65656,
+"volume_mese": 45258110.85,
+"posto": 1029,
+"posizioni_aperte": 359032.5,
+"conto_a_leva": 117263.48
+},
+{
+"indirizzo": "0x8aa077f5998d234ac8641d73d6bc4976e2a210fc",
+"conto": 1007050.553141,
+"volume_mese": 7264658.83,
+"posto": 892,
+"posizioni_aperte": 353331.55,
+"conto_a_leva": 36222.3
+},
+{
+"indirizzo": "0xff9f9242d59df199b3a03048920e78d7d5d6d501",
+"conto": 695727.110177,
+"volume_mese": 2327539.71,
+"posto": 1176,
+"posizioni_aperte": 351807.29,
+"conto_a_leva": 351521.1
+},
+{
+"indirizzo": "0x40a632026febd007b0e4431a29170507f7aa3896",
+"conto": 994815.401365,
+"volume_mese": 16708674.11,
+"posto": 906,
+"posizioni_aperte": 348742.47,
+"conto_a_leva": 124586.49
+},
+{
+"indirizzo": "0x0000000000005ef5a16bd687b9b9c41b498435db",
+"conto": 1077251.8473099999,
+"volume_mese": 3979963.51,
+"posto": 855,
+"posizioni_aperte": 346706.02,
+"conto_a_leva": 35050.86
+},
+{
+"indirizzo": "0x523852be2db1a76a0e088ecbff32e849544054e5",
+"conto": 3149499.737158,
+"volume_mese": 278094642.39,
+"posto": 357,
+"posizioni_aperte": 343944.0,
+"conto_a_leva": 183870.28
+},
+{
+"indirizzo": "0xd448a685712ad225f58af0c364293f913faaf6e3",
+"conto": 565830.691154,
+"volume_mese": 2221415.49,
+"posto": 1347,
+"posizioni_aperte": 342580.0,
+"conto_a_leva": 141230.89
+},
+{
+"indirizzo": "0x1223776bf953ee798a53a34109de5e680cf58180",
+"conto": 824864.999067,
+"volume_mese": 2139250.99,
+"posto": 1050,
+"posizioni_aperte": 338817.24,
+"conto_a_leva": 95116.2
+},
+{
+"indirizzo": "0x32cf9a6521b6b9939c3b98981d927edca843ba22",
+"conto": 847139.377923,
+"volume_mese": 2137454.71,
+"posto": 1030,
+"posizioni_aperte": 334363.59,
+"conto_a_leva": 35761.78
+},
+{
+"indirizzo": "0x1700acdd94010de35087b45b601d0e1b90c2697f",
+"conto": 697432.073108,
+"volume_mese": 17538373.84,
+"posto": 1171,
+"posizioni_aperte": 333150.06,
+"conto_a_leva": 698975.89
+},
+{
+"indirizzo": "0x8231fdf9997c003a267374b45fb25c0455aa1dcb",
+"conto": 913028.072638,
+"volume_mese": 7056283.04,
+"posto": 974,
+"posizioni_aperte": 324507.84,
+"conto_a_leva": 913291.75
+},
+{
+"indirizzo": "0x19ae423cbb2b06701a64896d12bb318e26e3e64f",
+"conto": 603706.558195,
+"volume_mese": 1158015.61,
+"posto": 1284,
+"posizioni_aperte": 321775.07,
+"conto_a_leva": 80113.19
+},
+{
+"indirizzo": "0xb5101614ad71468a041a83e64d8b834aa17a1ed6",
+"conto": 704687.594386,
+"volume_mese": 2760905.96,
+"posto": 1161,
+"posizioni_aperte": 318357.97,
+"conto_a_leva": 44745.84
+},
+{
+"indirizzo": "0xa96e8f0b9e6592b77d567c712beac79f956a2d7d",
+"conto": 1149008.423619,
+"volume_mese": 107275900.47,
+"posto": 806,
+"posizioni_aperte": 316383.66,
+"conto_a_leva": 505347.47
+},
+{
+"indirizzo": "0xc4643e390f49d1616b5108bf0eac309f7c0eb868",
+"conto": 879741.957016,
+"volume_mese": 4239332.04,
+"posto": 999,
+"posizioni_aperte": 316036.0,
+"conto_a_leva": 25061.59
+},
+{
+"indirizzo": "0x643430283b19fa5bd70a1138b495c2b43523cdd5",
+"conto": 1279554.415976,
+"volume_mese": 1050993.1,
+"posto": 743,
+"posizioni_aperte": 313978.2,
+"conto_a_leva": 130500.44
+},
+{
+"indirizzo": "0xccdb3c6ad374dae16fd1fe4b6fb437967a5ff968",
+"conto": 1052196.023872,
+"volume_mese": 1107480.0,
+"posto": 869,
+"posizioni_aperte": 310439.97,
+"conto_a_leva": 18416.37
+},
+{
+"indirizzo": "0xdd0c5de50d72e5eaa96816e920e41ce89c4b8888",
+"conto": 1120303.847506,
+"volume_mese": 190786979.31,
+"posto": 834,
+"posizioni_aperte": 310177.13,
+"conto_a_leva": 62190.78
+},
+{
+"indirizzo": "0x9020d2115a4d6151b5307aa9a58b9e8601e2187d",
+"conto": 688434.344908,
+"volume_mese": 4112602.39,
+"posto": 1184,
+"posizioni_aperte": 308365.0,
+"conto_a_leva": 51418.67
+},
+{
+"indirizzo": "0x5b00540a02dad48fbaa3a7ffc14b273f215dc26c",
+"conto": 1486616.220433,
+"volume_mese": 772534233.57,
+"posto": 652,
+"posizioni_aperte": 301235.7,
+"conto_a_leva": 28896.57
+},
+{
+"indirizzo": "0xf1e79e5cf063073deec9a0d86c178f7cde84d479",
+"conto": 3485539.3830589997,
+"volume_mese": 292669563.81,
+"posto": 326,
+"posizioni_aperte": 295561.02,
+"conto_a_leva": 256121.91
+},
+{
+"indirizzo": "0x65f1de0d3715941dad6a1279d8d0a96a2eeb8171",
+"conto": 822158.799209,
+"volume_mese": 4804983.29,
+"posto": 1054,
+"posizioni_aperte": 290145.82,
+"conto_a_leva": 27697.88
+},
+{
+"indirizzo": "0x3927af597c09774f91ef84bf765ded4109e9f8ea",
+"conto": 604001.9782789999,
+"volume_mese": 2456822.94,
+"posto": 1283,
+"posizioni_aperte": 289307.4,
+"conto_a_leva": 36713.43
+},
+{
+"indirizzo": "0x646be0d5f96edd60d9933c4646b5d3ac165001dc",
+"conto": 770281.022281,
+"volume_mese": 88767003.49,
+"posto": 1097,
+"posizioni_aperte": 287328.0,
+"conto_a_leva": 54904.37
+},
+{
+"indirizzo": "0xbe3f79ae0ab3294aaa3230c1155e912c05b6a55b",
+"conto": 1515976.744711,
+"volume_mese": 87487505.07,
+"posto": 637,
+"posizioni_aperte": 284829.98,
+"conto_a_leva": 99829.89
+},
+{
+"indirizzo": "0xa9766690bcab4e140f9cec86a48448ec24d295f9",
+"conto": 1511858.1771709998,
+"volume_mese": 6566644.66,
+"posto": 640,
+"posizioni_aperte": 283076.5,
+"conto_a_leva": 32545.04
+},
+{
+"indirizzo": "0x4fc851a7ef45dbeec07739c55f43671919312d40",
+"conto": 927508.81123,
+"volume_mese": 2541745.37,
+"posto": 959,
+"posizioni_aperte": 277415.42,
+"conto_a_leva": 102092.79
+},
+{
+"indirizzo": "0xc3ff20a75d873e2e9f1bfaca6617b68669645c31",
+"conto": 1081953.958163,
+"volume_mese": 56732447.72,
+"posto": 851,
+"posizioni_aperte": 276507.5,
+"conto_a_leva": 63600.32
+},
+{
+"indirizzo": "0xf53cab0c6f25f48f985d1e2c40e03fc7c1963364",
+"conto": 579393.804956,
+"volume_mese": 4106188.75,
+"posto": 1327,
+"posizioni_aperte": 273806.25,
+"conto_a_leva": 27398.15
+},
+{
+"indirizzo": "0x2ec32326e420abe736a4ac74bdc95580219a8469",
+"conto": 2539113.044118,
+"volume_mese": 20037554.64,
+"posto": 416,
+"posizioni_aperte": 272762.14,
+"conto_a_leva": 199989.05
+},
+{
+"indirizzo": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53",
+"conto": 88571462.516,
+"volume_mese": 34570553834.84,
+"posto": 2,
+"posizioni_aperte": 272308.52,
+"conto_a_leva": 432349.27
+},
+{
+"indirizzo": "0x3ee399f637bebaf462db86ef9a9323e045f37428",
+"conto": 983424.614114,
+"volume_mese": 2889794.79,
+"posto": 919,
+"posizioni_aperte": 266397.94,
+"conto_a_leva": 321195.81
+},
+{
+"indirizzo": "0xbbdbd3053f9e47314b71844064e7ef66b1bd70a7",
+"conto": 756215.459085,
+"volume_mese": 1186541.85,
+"posto": 1111,
+"posizioni_aperte": 266374.6,
+"conto_a_leva": 50392.68
+},
+{
+"indirizzo": "0xdb3a56575b99abf9a58e3dcbd9227d45f203cf3b",
+"conto": 581077.462343,
+"volume_mese": 16954921.6,
+"posto": 1321,
+"posizioni_aperte": 264709.23,
+"conto_a_leva": 579559.62
+},
+{
+"indirizzo": "0x7177edd4e52e01f5f78093a8834529c31424c621",
+"conto": 1148469.366634,
+"volume_mese": 3526013.97,
+"posto": 807,
+"posizioni_aperte": 262537.48,
+"conto_a_leva": 151886.38
+},
+{
+"indirizzo": "0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c",
+"conto": 677162.972291,
+"volume_mese": 11489112.3,
+"posto": 1194,
+"posizioni_aperte": 258589.41,
+"conto_a_leva": 24174.05
+},
+{
+"indirizzo": "0xfb941d2344b72ea9101400392b818173772d0ddf",
+"conto": 3056908.068794,
+"volume_mese": 46246873.53,
+"posto": 364,
+"posizioni_aperte": 255612.74,
+"conto_a_leva": 62981.37
+},
+{
+"indirizzo": "0x4adab952d0e5c11ef5296a040cce5d5f1169e56f",
+"conto": 639566.864346,
+"volume_mese": 1953454.47,
+"posto": 1234,
+"posizioni_aperte": 255055.18,
+"conto_a_leva": 40886.56
+},
+{
+"indirizzo": "0x69369ad76474577121293fcf015a4c90e49b9417",
+"conto": 1001060.420705,
+"volume_mese": 72234501.34,
+"posto": 898,
+"posizioni_aperte": 254820.0,
+"conto_a_leva": 421930.76
+},
+{
+"indirizzo": "0xb65dd7c56afbf3b272ab5fc49be44b47dca18003",
+"conto": 593844.797669,
+"volume_mese": 5355890.69,
+"posto": 1300,
+"posizioni_aperte": 254072.35,
+"conto_a_leva": 593742.21
+},
+{
+"indirizzo": "0x4860d039cbc7cffb0267f86e63f4b4442b71505e",
+"conto": 951695.385165,
+"volume_mese": 1366075.92,
+"posto": 935,
+"posizioni_aperte": 251481.34,
+"conto_a_leva": 18953.01
+},
+{
+"indirizzo": "0x30372cab9f2f7e4a3bfab04f41b6ee2e14e8c9e1",
+"conto": 620976.970895,
+"volume_mese": 9646868.17,
+"posto": 1257,
+"posizioni_aperte": 248509.7,
+"conto_a_leva": 41140.53
+},
+{
+"indirizzo": "0x5ad18f6dafe70b7cee5fcc299a9a12f59cad1725",
+"conto": 1381155.783012,
+"volume_mese": 21092255.29,
+"posto": 690,
+"posizioni_aperte": 247879.66,
+"conto_a_leva": 60677.75
+},
+{
+"indirizzo": "0x29754d7a9f9f344327158e2d01508efa415bd558",
+"conto": 1791851.802655,
+"volume_mese": 3454234.95,
+"posto": 557,
+"posizioni_aperte": 247035.25,
+"conto_a_leva": 53700.65
+},
+{
+"indirizzo": "0x923cdf1c5bc99959c054e527efcf1963218cb4ed",
+"conto": 1938727.88043,
+"volume_mese": 119402610.01,
+"posto": 516,
+"posizioni_aperte": 246376.0,
+"conto_a_leva": 24947.2
+},
+{
+"indirizzo": "0xfc98b6ec7f59ea13354bae6171a9120692fb8777",
+"conto": 1450761.8788609998,
+"volume_mese": 228218641.06,
+"posto": 664,
+"posizioni_aperte": 244400.0,
+"conto_a_leva": 35037.17
+}
+]
+}

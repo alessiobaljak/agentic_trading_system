@@ -1556,3 +1556,4 @@ il funding segue di più il prezzo e non lascia guadagno. Il progetto 2 è chius
   Hyperliquid: regole scritte, si misura dal 1° marzo 2027 sui dati raccolti dal 30 novembre. Lo scout scrive che le idee con un perché forte
   sui dati che abbiamo sono quasi finite: la leva vera resta F5 e le misure in avanti che aspettano dati (backlog P42). Capito oggi, in tutto:
   quindici prove (208-222), nessuna aggiunge a F5.
+* **14 dicembre, giro delle 00:17**: raccolta 25 fonti su 25 (35 articoli); controlli in avanti: nessuna chiusura annunciata, nessuna moneta nuova su Coinbase; test su GitHub verdi; battito della macchina 23:28; monitor e stato lanciati.
