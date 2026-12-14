@@ -1568,3 +1568,4 @@ parità con la ricerca (A25: il 7 dicembre 29 lunghi contro 28). Allocatore (`al
 il conto vero sei passi, fra cui la parità di F5 e le spese a limite.
 * **14 dicembre, giro delle 08:17**: raccolta; controlli in avanti: niente di nuovo; test su GitHub verdi; battito 07:32; monitor e stato lanciati; analisi di F5 e G1 del 13 dicembre (`research/programma7/misure_g1/f5_g1_13dic.md`): sui prezzi F5 −0,84 punti, G1 −0,42; la differenza viene da ICNT ed EVAA che solo G1 aveva; scout partito.
 * **14 dicembre, giro delle 12:17**: raccolta 25 fonti su 25 (116 articoli); controlli in avanti: niente di nuovo; test su GitHub verdi; battito 11:35; monitor e stato lanciati.
+* **14 dicembre, giro delle 16:17**: raccolta 25 fonti su 25 (201 articoli, molti più del solito); controlli in avanti: niente di nuovo; test su GitHub verdi; battito 15:37; monitor e stato lanciati.
