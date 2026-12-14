@@ -1,1 +1,61 @@
-{}
+{
+ "2026-11-30": {
+  "parole di oggi": {
+   "monete_con_il_segnale": 54,
+   "long": {
+    "1000SHIBUSDT": 0.134086,
+    "XLMUSDT": 0.124928,
+    "XRPUSDT": 0.118804,
+    "LINKUSDT": 0.114789,
+    "ADAUSDT": 0.107154,
+    "STXUSDT": 0.079967,
+    "NIGHTUSDT": 0.077536,
+    "XMRUSDT": 0.074376,
+    "MEGAUSDT": 0.067787,
+    "ZROUSDT": 0.063996,
+    "WLFIUSDT": 0.036577
+   },
+   "short": {
+    "BCHUSDT": -0.15738,
+    "ETHUSDT": -0.141266,
+    "DOTUSDT": -0.140262,
+    "SUIUSDT": -0.120204,
+    "1000PEPEUSDT": -0.10797,
+    "ENAUSDT": -0.102177,
+    "TIAUSDT": -0.099269,
+    "ZECUSDT": -0.079589,
+    "PIEVERSEUSDT": -0.029377,
+    "INITUSDT": -0.022506
+   }
+  },
+  "senza le sigle del 27 novembre": {
+   "monete_con_il_segnale": 55,
+   "long": {
+    "1000SHIBUSDT": 0.134086,
+    "XLMUSDT": 0.124928,
+    "XRPUSDT": 0.118804,
+    "LINKUSDT": 0.114789,
+    "ADAUSDT": 0.107154,
+    "STXUSDT": 0.079967,
+    "NIGHTUSDT": 0.077536,
+    "XMRUSDT": 0.074376,
+    "MEGAUSDT": 0.067787,
+    "ZROUSDT": 0.063996,
+    "WLFIUSDT": 0.036577
+   },
+   "short": {
+    "BCHUSDT": -0.138039,
+    "ETHUSDT": -0.123906,
+    "DOTUSDT": -0.123025,
+    "LTCUSDT": -0.122892,
+    "SUIUSDT": -0.105432,
+    "1000PEPEUSDT": -0.094702,
+    "ENAUSDT": -0.089621,
+    "TIAUSDT": -0.08707,
+    "ZECUSDT": -0.069808,
+    "PIEVERSEUSDT": -0.025767,
+    "INITUSDT": -0.01974
+   }
+  }
+ }
+}
