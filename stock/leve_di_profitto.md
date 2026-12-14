@@ -91,3 +91,8 @@ poche.
 * **14 dicembre 2026, prova 52 (visite di Wikipedia)**: non eseguita, dati non ottenuti: l'API di Wikimedia risponde 429 quasi sempre (3 anni su 100 in 50 minuti,
   una richiesta ogni 15 secondi). Lezione: per un dato con limite di richieste va provato lo scarico intero (una richiesta per intervallo lungo, o un altro ambiente)
   prima di scrivere le regole (`ricerca/prova_052/RISULTATI.md`).
+
+* **14 dicembre 2026, prova 54 (Bitcoin del fine settimana contro il lunedì dello SPY, Yahoo BTC-USD, 2016-2024)**: nessuna delle 8 varianti batte lo SPY (migliore Sharpe 0,13 contro 0,84;
+  t robusto 0,41; lordo massimo 0,24, e i costi di 2,2 punti base a ordine mangiano il resto). Il segno non è stabile (la variante e il suo contrario hanno lordo ±0,23). Lezione: il Bitcoin di sabato e domenica
+  non anticipa il lunedì dello SPY in modo sfruttabile; solo le ultime 24 ore (variante 8) danno un t −3,06 con segno contrario alla tesi, ma scelto a posteriori: serve una prova nuova con regole scritte prima
+  (`ricerca/prova_054/RISULTATI.md`).
