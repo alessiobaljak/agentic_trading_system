@@ -56,7 +56,7 @@ Con la protezione aggiunta la variante 1 non migliora: 5 (-0,19) e 6 (0,15). Tut
 
 ## Anomalie e possibili errori di motore o dati
 * **Il 5 febbraio 2018 nei dati**: SVXY -32,0% il 5/2 e -83,0% il 6/2 (Yahoo registra la perdita del dopo-borsa nella chiusura del 6/2); UVXY +66,2% il 5/2. Prezzi già corretti: nessun salto da raggruppamento non aggiustato (massimo salto in su di UVXY +66,2%, nessun giorno oltre -83%).
-  Nel 2018 la variante 1 perde -1,4% (non -20%): il segnale era già spento prima (S ≥ 0,90 il 1° febbraio); la perdita del premio c'è in altri momenti (2022 -5,8%, 2024 -8,0%).
+  Nel 2018 la variante 1 perde -1,4% (non -20%): la posizione era già fuori dal 30 gennaio (S sopra 0,90 dal 29 gennaio); la protezione, accesa dal segnale del 2 febbraio (S 1,016), compra alla chiusura del 5 e perde il rialzo del 5 febbraio (+66% di UVXY): il ritardo di un giorno costa proprio nel giorno chiave; la perdita del premio c'è in altri momenti (2022 -5,8%, 2024 -8,0%).
 * Le regole attendevano salti oltre il 60% anche il 9-12 marzo 2020: nei dati non ci sono (massimo +57,5% UVXY il 16/3). Le regole dicono «83 aperture vuote» del VIX nel 2016-2024: nel file ne trovo 0. Nessun effetto (si usa solo `Close`).
 * `Close` di UVXY ha livelli di 5e11 (storia ricalcolata dopo ogni raggruppamento): nessun problema per i rapporti, ma non vanno letti come prezzi veri.
 * Nessun errore del motore né dei caricatori; il codice `esame.py` e `conto.py` usati come sono (il confronto con lo SPY: probabilità oppure Sharpe sopra lo SPY, come scritto nelle regole; la prova 56 usava in più il requisito «con parte fuori»).
@@ -64,10 +64,10 @@ Con la protezione aggiunta la variante 1 non migliora: 5 (-0,19) e 6 (0,15). Tut
 ## Varianti non previste che proporrei (non eseguite)
 * SVXY con peso 50% o 100% solo in calma profonda (S<0,85): la variante 1 ha t 1,44 e Sharpe 0,50 con il 15% di peso medio; un peso maggiore alza il rendimento ma anche l'eventualità del 2018 senza correggere il segno degli anni 2019, 2021, 2022 e 2024. Non la considero promettente.
 * La protezione solo con tempesta «fresca» (prime 5 giorni dopo l'accensione): il rendimento della protezione sta nei primi giorni (2020: +21,8%) e il resto del tempo perde il decadimento.
-* Un panno diverso: VIX9D/VIX come segnale della protezione (già un segnale della prova 50). Nessuna delle tre sarebbe nuova rispetto a ciò che già si sa: il premio c'è poco (Sharpe 0,5) e la copertura costa.
+* Un segnale diverso: VIX9D/VIX come segnale della protezione (già un segnale della prova 50). Nessuna delle tre sarebbe nuova rispetto a ciò che già si sa: il premio c'è poco (Sharpe 0,5) e la copertura costa.
 
 ## Domande aperte
 1. Il 5 febbraio 2018 è nei dati con la perdita registrata il 6 febbraio: va bene la lettura «come i dati lo mostrano»? (Non cambia l'esito.)
 2. Lo stato iniziale spento è stato applicato al 4/10/2011 (primo giorno comune), non al 4/1/2016: confermato come lettura (VERIFICA.md punto 3).
 3. «Ogni anno solare positivo» con un anno senza posizione (V3, V4): contato come non positivo, scritto a parte. Non cambia l'esito (tutte falliscono comunque su t e probabilità).
-4. Il registro condiviso e `research/` non sono toccati: serve la riga della prova 58 nel registro della sessione principale (esito: non promettente, 6 varianti).
+4. Il registro condiviso (`stock/REGISTRO.md`) non è toccato: serve la riga della prova 58 scritta dalla sessione principale (esito: non promettente, 6 varianti).

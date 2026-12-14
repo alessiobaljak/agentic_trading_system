@@ -72,3 +72,8 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
   14 dicembre fra le 15:40 e le 15:48 di New York. In dashboard (Azioni → Conto demo) c'è ora la sezione «Regola sul VIX».
 * Modifica di solo resoconto in `giro_vix` (la decisione del giorno non viene più coperta dalle note dei giri dopo): da rivedere con il
   prossimo gruppo di modifiche al percorso degli ordini e da installare con il prossimo `installa.sh`; non cambia gli ordini.
+
+## Ricerca del 14 dicembre 2026 (giri delle idee)
+* Prove 51-59 scritte prima del calcolo ed eseguite: 0 passano (vendite allo scoperto FINRA, liquidità Fed, Bitcoin del fine settimana e il suo contrario, ampiezza, incertezza dai giornali, volatilità negoziata, fondi asiatici di notte). Dettagli in `REGISTRO.md`.
+* Ferme per dati bloccati da questa macchina: 48 (13F, www.sec.gov 403) e 52 (Wikipedia, 429). Servono lo scarico dal server (cassetta delle richieste, `da_fare_proprietario.md`).
+* Lezione ricorrente: dove il segnale lordo c'è (57, 59), è di pochi centesimi di punto per operazione e i costi lo superano; le regole di uscita dallo SPY riducono la discesa ma rendono meno.

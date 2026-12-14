@@ -117,3 +117,8 @@ poche.
   La meno peggio (rientro solo nei giorni con lo SPY oltre 1%) fa Sharpe netto -0,11, t robusto -0,36; il rientro continuo fa +0,52 al lordo e -1,85 al netto, il suo contrario -0,52 al lordo: il segno del rientro c'è ma vale circa 0,02% al giorno,
   contro 4,4 punti base al giorno di costi (due scambi, 0,05% a lato). Lezione: un effetto di notte che si paga con due scambi al giorno sui fondi per paese non si salva con soglie; da non riprovare in altre forme senza ordini a costo molto più basso o un
   dato di apertura delle borse asiatiche (`ricerca/prova_059/RISULTATI.md`).
+* **14 dicembre 2026, prova 58 (la volatilità negoziata: SVXY per incassare il premio in calma, UVXY per proteggersi in tempesta, segnale VIX/VIX3M; 2016-2024)**: nessuna delle 6 varianti passa l'esame.
+  La migliore (SVXY al 25% quando VIX/VIX3M è sotto 0,90) fa Sharpe 0,50 contro 0,84 dello SPY, 3,7% l'anno, discesa -14%, t robusto 1,44, 5 anni negativi su 9, probabilità di battere lo SPY 0,17; con l'uscita sul picco scende a 0,31.
+  La protezione con UVXY perde in 8 anni su 9 (Sharpe -0,33; confermata dal prezzo 0,00): guadagna nei giorni con lo SPY sotto -2% (+1,2% / +1,9% al giorno) ma perde il decadimento tutti gli altri; l'unico anno buono è il 2020. Le miscele non aiutano (-0,19; 0,15).
+  Lezione: il premio sulla volatilità c'è ma è piccolo e già contenuto nel segnale delle prove 34 e 36 (correlazione 0,4-0,66); la copertura con i prodotti lunghi costa più di quello che incassa, anche scegliendo la tempesta con la struttura a termine.
+  I dati sono giusti (prezzi aggiustati, febbraio 2018 presente: SVXY -32% il 5 e -83% il 6). Da non riprovare in altre forme senza un dato nuovo (`ricerca/prova_058/RISULTATI.md`).
