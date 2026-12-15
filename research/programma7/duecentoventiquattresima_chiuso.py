@@ -63,20 +63,25 @@ def g1_serie(chiuso: bool) -> pd.Series:
 
 
 def f5_serie(chiuso: bool) -> pd.Series:
-    s = pd.read_csv(d207.QUI / "risultati_centottantaseiesima" / "settimane_riferimento.csv.gz", index_col=0)["netto"].astype(float)
+    # la F5 della prova 24 (come la 224): arriva al 2026; la 186 finisce nel 2024
+    s = pd.read_csv(d207.QUI.parent / "programma6" / "risultati_ventiquattresima" / "settimane_F5.csv.gz", index_col=0)["netto"].astype(float)
     return s if chiuso else s[s.index <= d224.ULTIMO]
 
 
-def quote_buchi(pan: dict, ps: dict, ok, A, Rb, sig, r0: int, r1: int, lun_dal_t0) -> dict:
-    """Quote scritte accanto (risposta 3): per i lunedi' r0..r1 (inclusi), monete dell'universo escluse perche' mancano chiusure nei 90 giorni prima,
-    lunedi' con l'interruttore acceso e monete escluse, lunedi' con l'interruttore acceso e meno di 20 monete ammesse, e i giorni con un buco comune."""
+def quote_buchi(pan: dict, ps: dict, ok, A, Rb, sig, r0: int, r1: int, lun_dal_t0, W=None, ctx=None) -> dict:
+    """Quote scritte accanto (risposta 3): per i lunedi' r0..r1 (inclusi) monete dell'universo escluse perche' mancano chiusure nei 90 giorni prima,
+    lunedi' con l'interruttore acceso e monete escluse (elenco dei lunedi' e delle monete), lunedi' acceso con meno di 20 monete ammesse, giorni
+    con un buco comune (anche di piu' giorni: moneta con prezzi prima e dopo il buco), funding stimato e funding zero sui giorni tenuti da 207 A,
+    variazioni senza candele orarie nelle sole settimane del periodo."""
+    from research.programma6 import cinquantaseiesima as cs, terza as te
     U, C = ps["U"], pan["close"]
+    t0 = int(pan["t0"])
+    simboli = list(ps["simboli"])
     righe = np.arange(r0, r1 + 1)
     nU = U[righe].sum(axis=1)
     escluse = (U[righe] & ~ok[righe]).sum(axis=1)
     ammesse = np.array([int((U[r] & ok[r] & np.isfinite(A[r]) & np.isfinite(sig[r]) & (sig[r] > 0)).sum()) for r in righe])
     R = Rb[righe]
-    from research.programma6 import terza as te
     out = {"lunedi": int(len(righe)), "lunedi_interruttore_acceso": int(R.sum()),
            "monete_universo_media": float(nU.mean()),
            "lunedi_con_monete_escluse_per_buchi": int((escluse > 0).sum()),
@@ -86,19 +91,47 @@ def quote_buchi(pan: dict, ps: dict, ok, A, Rb, sig, r0: int, r1: int, lun_dal_t
            "lunedi_acceso_con_oltre_10pc_escluse": int((R & (escluse > 0.10 * nU)).sum()),
            "lunedi_acceso_con_meno_di_20_ammesse": int((R & (ammesse < te.MIN_MONETE)).sum()),
            "monete_ammesse_media_con_interruttore": float(ammesse[R].mean()) if R.any() else 0.0}
-    t0 = int(pan["t0"])
-    g0 = int(lun_dal_t0[r0]) - 91
-    g1 = int(lun_dal_t0[r1]) - 1
+    out["lunedi_toccati"] = [{"lunedi": d224.sc.data(int(lun_dal_t0[r]) + t0), "interruttore": bool(Rb[r]), "monete_escluse": int(e),
+                              "monete": [simboli[x] for x in np.flatnonzero(U[r] & ~ok[r])]} for r, e in zip(righe, escluse) if e > 0]
+    # buchi comuni: un giorno senza chiusura per una moneta che ha chiusure sia prima sia dopo (buchi di un giorno o di piu')
+    fin = np.isfinite(C)
+    prima = np.maximum.accumulate(fin, axis=0)
+    dopo = np.maximum.accumulate(fin[::-1], axis=0)[::-1]
+    g0, g1 = max(int(lun_dal_t0[r0]) - 91, 0), int(lun_dal_t0[r1]) - 1
     giorni = []
-    for g in range(max(g0, 1), g1 + 1):
-        vicini = np.isfinite(C[g - 1]) & np.isfinite(C[g + 1]) if g + 1 < C.shape[0] else np.isfinite(C[g - 1])
-        n = int(vicini.sum())
+    for g in range(g0, g1 + 1):
+        base = prima[g] & dopo[g]
+        n = int(base.sum())
         if n >= 20:
-            quota = float((vicini & ~np.isfinite(C[g])).sum() / n)
-            if quota >= SOGLIA_BUCO:
-                giorni.append({"giorno": d224.sc.data(g + t0) if hasattr(d224.sc, "data") else int(g + t0), "quota_monete_senza_chiusura": quota})
+            mancano = base & ~fin[g]
+            quota_ = float(mancano.sum() / n)
+            if quota_ >= SOGLIA_BUCO:
+                giorni.append({"giorno": d224.sc.data(g + t0), "quota_monete_senza_chiusura": quota_, "monete_senza_chiusura": int(mancano.sum())})
     out["giorni_con_buco_comune_30pc"] = giorni
     out["giorni_con_buco_comune_30pc_numero"] = len(giorni)
+    if W is not None:
+        # giorni tenuti da 207 A (peso > 0 il lunedi', 7 giorni) con funding stimato o funding esattamente zero
+        stim, fund = pan["funding_stimato"], np.nan_to_num(pan["funding"])
+        tot = st = zero = 0
+        for r in righe:
+            nz = np.flatnonzero(W[r] > 0)
+            g = int(lun_dal_t0[r])
+            if len(nz):
+                tot += 7 * len(nz)
+                st += int(stim[g:g + 7][:, nz].sum())
+                zero += int((fund[g:g + 7][:, nz] == 0).sum())
+        out["giorni_moneta_tenuti"] = tot
+        out["giorni_moneta_con_funding_stimato"] = st
+        out["quota_funding_stimato"] = st / tot if tot else 0.0
+        out["giorni_moneta_con_funding_zero"] = zero
+        out["quota_funding_zero"] = zero / tot if tot else 0.0
+        # variazioni di 207 A nelle sole settimane del periodo, con e senza candele a 1 ora (differenza fra due conteggi dalla prima settimana)
+        W5 = W
+        def conteggio(fino):
+            _, nt, nl, ns = cs.spese_a_limite(W5[:fino], ctx["R"][:fino], ctx["lunedi"][:fino], ctx["simboli"], ctx["costo"], ore_di=ctx["ore"])
+            return nt, nl, ns
+        a, bb = conteggio(r0), conteggio(r1 + 1)
+        out["variazioni_nel_periodo"] = {"totali": bb[0] - a[0], "con_il_limite": bb[1] - a[1], "senza_candele_a_1_ora": bb[2] - a[2]}
     return out
 
 
@@ -235,7 +268,7 @@ def main(modo: str) -> int:
         dif = {"207A_netto_contro_settimane_A": float((s["207A_sola"] - saved_A.reindex(finestra)).abs().max()),
                "207A_netto_mercato_contro_conto_A": float((s["207A_sola_mercato"] - saved_c["netto_mercato"].reindex(finestra)).abs().max()),
                "miscela_contro_file_224": float((s["miscela_G1_207A"] - mix_224.reindex(finestra)).abs().max())}
-        qt = quote_buchi(pan, ps, ok, A, Rb, sig, int(righe[0]), riga_ultima, lun)
+        qt = quote_buchi(pan, ps, ok, A, Rb, sig, int(righe[0]), riga_ultima, lun, WA, ctx)
         out = {"commit": cm, "impronta_pannello": imp, "settimane": len(finestra), "differenze_massime": dif,
                "uguali_entro_1e-9": bool(all(v < 1e-9 for v in dif.values())), "criterio_224_sullo_sviluppo": crit,
                "miscela_e_riferimenti": {k: {x: mis[k][x] for x in ("rendimento_composto", "discesa_max", "sharpe_52")} for k in mis},
@@ -272,8 +305,8 @@ def main(modo: str) -> int:
         ix = pd.Index(comuni)
         mf = d207.PESI_MISCELA["principale"] * f5.reindex(ix) + (1 - d207.PESI_MISCELA["principale"]) * s["207A_sola"].reindex(ix)
         f5info |= {"F5_sola": misura(f5.reindex(ix)), "miscela_75_25": misura(mf)}
-    qt = quote_buchi(pan, ps, ok, A, Rb, sig, int(np.flatnonzero(ps["lunedi"] == finestra[0])[0]), riga_ultima, lun)
-    qtd = quote_buchi(pan, ps, ok, A, Rb, sig, int(righe[0]), int(np.flatnonzero(ps["lunedi"] == dev_idx[-1])[0]), lun)
+    qt = quote_buchi(pan, ps, ok, A, Rb, sig, int(np.flatnonzero(ps["lunedi"] == finestra[0])[0]), riga_ultima, lun, WA, ctx)
+    qtd = quote_buchi(pan, ps, ok, A, Rb, sig, int(righe[0]), int(np.flatnonzero(ps["lunedi"] == dev_idx[-1])[0]), lun, WA, ctx)
     # stesse misure su 207 A: ordini, spese, funding
     dd = dA.loc[(dA.index >= finestra[0]) & (dA.index <= ultima)]
     inm = dd["monete"] > 0
