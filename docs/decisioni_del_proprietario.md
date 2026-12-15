@@ -286,6 +286,12 @@ meglio cambiare tutte le strategie attuali a 300%? Come se fino a ieri era 200 e
   resta su F5 al 300%: il codice lo fa già, perché legge i pesi del paper di F5. Ha chiesto poi cosa succederebbe aprendolo subito con 250
   dollari: oggi non partirebbe (minimo di 500 USDT nel codice, ancora da confermare da lui) e mancano i passi dell'accensione.
 
+## 15 dicembre 2026, sera: F5 neutra al 300% al revisore e sul 2025-2026
+Sulla prova 223 (F5 neutra al 300% con lo stop: «no» per le condizioni scritte, ma sullo sviluppo +136% l'anno contro +128%, discesa −26,5%
+contro −40,5%, nessuno stop contro 2), il proprietario: «Fai controllare F5 al revisore e provala su 2025 e 2026». Cosa cambia: revisione di
+backtest-auditor; poi il periodo chiuso si apre per la 223 con lo stesso codice (eccezione del proprietario a `research/VAULT.md` regola 4,
+come per la 205: l'esame dà 0,67). Sulla 207 A accanto a G1 (prova 224) nessuna risposta: il periodo chiuso resta chiuso.
+
 ## 15 dicembre 2026, più tardi: la regola delle compagne
 Le parole del proprietario: «una strategia che non è profittevole tutti gli anni non è da buttare se per gli anni che perde abbiamo un'altra
 strategia che vince, il sistema dovrebbe averne diverse che poi nel caso combina e sceglie quale è meglio usare in quale periodo»; poi, sulla
