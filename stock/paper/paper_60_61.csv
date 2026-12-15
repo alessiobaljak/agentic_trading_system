@@ -1,1 +1,7 @@
 data,linea,tipo,quota,lordo,costi,rendimento_netto,valore
+2026-12-16,60-V1,partenza,0.5488,,,,100.000000
+2026-12-16,60-V5,partenza,0.7318,,,,100.000000
+2026-12-16,61-V1,partenza,SPY=1.0000|TLT=-0.3437|GLD=-0.1478|DBC=+0.2303|UUP=+0.5000,,,,100.000000
+2026-12-16,61-V2,partenza,SPY=1.0000|TLT=-0.3437|GLD=-0.1478|DBC=+0.2303|UUP=+0.5000,,,,100.000000
+2026-12-16,SPY,partenza,SPY=1.0000,,,,100.000000
+2026-12-16,SPY-apertura,partenza,SPY=1.0000,,,,100.000000
