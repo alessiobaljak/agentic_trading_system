@@ -144,3 +144,8 @@ Il proprietario: trovare idee profittevoli «non importa se il mercato scende o 
 Per lo scout: prima le idee che guadagnano anche nel 2018 e nel 2022 (lungo-corto, coperte, corto), poi le altre. Lezione delle prove
 51-62 da tenere a mente: i lungo-corto a rotazione alta muoiono nei costi (51, 59); servono rotazione bassa o un guadagno per operazione
 di molti centesimi di punto.
+
+* **15 dicembre 2026, prova 65 (fondi di fattore coperti con lo SPY: SPLV contro SPHB pari beta e tendenza dei fattori su USMV, MTUM, QUAL, VLUE, SPLV; 2016-2024)**: nessuna delle 6 varianti passa l'esame.
+  La migliore (tendenza a 6 mesi coperta) fa Sharpe 0,22, 0,9% l'anno, t robusto 0,73, probabilita' di battere la gamba lunga tenuta 0,05; la gamba A pari beta fa Sharpe -0,12 (-2,7% l'anno) con 2018 +7,7% e 2022 +1,5% come previsto ma 2020 -34%.
+  Lezione: il segno della bassa contro l'alta volatilita' c'e' negli anni di calo, ma i fondi ad alto beta lo restituiscono nei rimbalzi (2020); la tendenza dei fattori fra pochi fondi costa 50-60 punti base l'anno (prestito del corto 0,5% incluso) per uno Sharpe lordo di 0,1-0,2.
+  Da non riprovare in altre forme senza un dato di fattore piu' pulito dei fondi (`ricerca/prova_065/RISULTATI.md`).
