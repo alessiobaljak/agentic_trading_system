@@ -1581,3 +1581,5 @@ il conto vero sei passi, fra cui la parità di F5 e le spese a limite.
   G1 da sola +144%, G1 + 20% di monete forti +105% (discesa −14% contro −18%), 207 A da sola −18%. Capito: nel 2025-2026 nessuna compagna
   provata migliora G1 o F5 sul rendimento; tolgono qualche punto di discesa e molti punti di guadagno.
 * **15 dicembre, giro delle 08:17**: raccolta (26 articoli nuovi da 25 fonti su 25); controlli in avanti: niente di nuovo; test su GitHub verdi; battito 07:49; monitor e stato lanciati; scout sulle prove per i dati di Coinalyze ed Etherscan; leva 1 (il codice del conto vero per gennaio) ripartita.
+* **15 dicembre, giro delle 12:17**: raccolta (106 articoli nuovi da 25 fonti su 25); controlli in avanti: niente di nuovo; test su GitHub controllati; ultimo giro: 2026-12-15 10:51 UTC; monitor e stato lanciati.
+* Annuncio di Binance del 15 dicembre alle 11:14: chiusura e liquidazione d'ufficio di PNUTUSDT (16 dicembre 11:30) e di LYNUSDT e GUAUSDT (17 dicembre 09:00); nessuna delle tre è nelle posizioni di G1 (stato del 15 dicembre) né in F5 della ricerca del 14 dicembre.
