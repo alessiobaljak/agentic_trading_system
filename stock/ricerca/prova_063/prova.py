@@ -68,7 +68,7 @@ class Dati:
         d = vault.taglia(d.set_index("ora")).reset_index()
         d["V"] = d["Volume"] * d["PrezzoMedio"].fillna(d["Close"])
         spy = pd.read_csv(dc.DATI / "SPY.csv", parse_dates=["Date"]).set_index("Date")
-        spy = vault.taglia(spy)
+        spy = vault.taglia(spy).rename(columns={"Adj Close": "AdjClose"})
         spy = spy[spy.index >= "2015-01-01"]
         self.cal = spy.index[spy.index >= "2016-01-04"]
         C = d.pivot(index="ora", columns="simbolo", values="Close").reindex(self.cal)
@@ -84,7 +84,7 @@ class Dati:
         self.V60 = V.rolling(60, min_periods=40).mean().to_numpy(float)
         ok = np.isfinite(self.C)
         self.ultimo = np.where(ok, np.arange(len(self.cal))[:, None], -1).max(0)
-        self.ret = pd.DataFrame(self.C, index=self.cal).pct_change().to_numpy(float)
+        self.ret = pd.DataFrame(self.C, index=self.cal).pct_change(fill_method=None).to_numpy(float)
         # prezzi non aggiustati: file della prova 20 (universo delle 500) + scaricati dalla prova 63 per gli altri
         r = pd.read_csv(dc.DATI / "p20_raw_universo.csv.gz", usecols=["simbolo", "ora", "Close"], parse_dates=["ora"], dtype={"simbolo": str},
                         keep_default_na=False)

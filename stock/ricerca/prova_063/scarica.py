@@ -1,6 +1,6 @@
 """Prova 63: scarica da EDGAR (data.sec.gov, mai www.sec.gov) i fatti annuali delle societa' dell'universo con prezzi.
 Lancio: python3 -I /home/user/agentic_trading_system/stock/ricerca/prova_063/scarica.py   (riprende da dove era arrivato)
-Regole: User-Agent «ricerca-azioni/1.0», al massimo 4,5 richieste al secondo in totale, su 403/429/5xx attesa e fino a 6 tentativi.
+Regole: User-Agent «ricerca-azioni/1.0», al massimo 3 richieste al secondo in totale, su 403/429/5xx attesa e fino a 6 tentativi.
 Per ogni CIK salva (ridotto, tagliato al 31/12/2024 sulla data di deposito) in dati/p63_sec/fatti_<cik>.json.gz:
   annuali: InterestExpense, OperatingIncomeLoss, NetCashProvidedByUsedInOperatingActivities (modulo 10-K, USD)
   azioni: dei/EntityCommonStockSharesOutstanding (10-K e 10-Q)
@@ -26,7 +26,7 @@ OUT = DATI / "p63_sec"
 RIS = RADICE / "stock/ricerca/prova_063/risultati"
 FINE = "2024-12-31"
 UA = {"User-Agent": "ricerca-azioni/1.0"}
-PAUSA = 1 / 4.5
+PAUSA = 1 / 3.0
 _blocco = threading.Lock()
 _ultimo = [0.0]
 CONC = {"us-gaap": ["InterestExpense", "OperatingIncomeLoss", "NetCashProvidedByUsedInOperatingActivities"]}
@@ -41,7 +41,7 @@ def _attesa() -> None:
 
 
 def prendi(url: str, S: requests.Session):
-    for t in range(6):
+    for t in range(12):
         _attesa()
         try:
             r = S.get(url, timeout=120)
@@ -54,7 +54,7 @@ def prendi(url: str, S: requests.Session):
         if r.status_code == 404:
             return "404"
         print("stato", r.status_code, url, "attendo", flush=True)
-        time.sleep(60 if r.status_code in (403, 429) else 15)
+        time.sleep(150 if r.status_code in (403, 429) else 15)
     raise RuntimeError("troppi tentativi: " + url)
 
 
@@ -120,7 +120,7 @@ def main() -> None:
     ciks = sorted(set(m.values()))
     print(len(m), "simboli con CIK,", len(ciks), "CIK, senza CIK:", len(senza), flush=True)
     n404, fatti = [], 0
-    with ThreadPoolExecutor(4) as ex:
+    with ThreadPoolExecutor(3) as ex:
         for c, st in ex.map(un_cik, ciks):
             fatti += 1
             if st == "404":

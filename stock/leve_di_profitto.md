@@ -161,3 +161,9 @@ senza di loro 7,0% l'anno e 2020 a -6,9%. Con un prestito realistico per fondi p
 Per i corti coperti il confronto che conta è la copertura tenuta da sola (QQQ o SPY), non il paniere comprato: qui 0,72 e 0,799, sotto 0,80.
 Lezione: per le prove su fondi o titoli scelti dall'elenco di Alpaca serve una regola scritta prima contro i simboli riusati (stato,
 primo prezzo, volume del primo giorno, data di lancio da una fonte).
+
+* **15 dicembre 2026, prova 63 (le società «zombie» vendute allo scoperto, coperte con lo SPY, con titoli sani o per beta, tenute un anno; 1° maggio 2016-2024)**: nessuna delle 6 varianti passa l'esame.
+  Tutte perdono: Sharpe netto da -0,46 a -0,29, da -14,5% a -24,8% l'anno, discesa 88-95%, t robusto da -1,2 a -0,7, probabilità di battere il paniere comprato 0,00-0,02 e lo SPY 0,00. Il paniere delle stesse zombie comprato e tenuto fa Sharpe 0,51-0,70:
+  nel 2020 vale +145% (Novavax 17 → 238 $) e il corto perde il 57-63%, nel 2021 il 13-76%. Nel 2018 il corto coperto guadagna poco (+0,8%) e nel 2022 perde (-9,5%) perché lo SPY coperto scende quanto le zombie.
+  Limite grande: solo sopravvissuti (649 dei 651 usciti con prezzi non hanno CIK nell'elenco SEC di oggi: 0 usciti entrano), quindi il corto delle zombie fallite manca e il risultato è un limite inferiore.
+  Lezione: con il segnale a etichetta rara «copertura degli interessi sotto 1 per tre anni» il corto non guadagna nei rialzi di rimbalzo dei titoli deboli (2020-2021); da non riprovare in altre forme senza una fonte per il CIK dei titoli usciti (`ricerca/prova_063/RISULTATI.md`).
