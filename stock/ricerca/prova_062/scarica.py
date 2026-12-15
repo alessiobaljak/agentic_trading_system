@@ -59,7 +59,7 @@ def prova_data(d, simboli, s) -> tuple:
             esito = "errore"; time.sleep(5); continue
         time.sleep(PAUSA)
         if r.status_code == 200:
-            x = pd.read_csv(io.StringIO(r.text), sep="|", dtype={"symbolCode": str}, keep_default_na=False)
+            x = pd.read_csv(io.StringIO(r.text), sep="|", dtype={"symbolCode": str}, keep_default_na=False, quoting=3)
             x = x[x["symbolCode"].isin(simboli)][["symbolCode", "currentShortPositionQuantity", "averageDailyVolumeQuantity", "settlementDate"]]
             x.insert(0, "data", g)
             vault.controlla_serie(x.set_index("data"))
@@ -76,7 +76,7 @@ def tassi() -> None:
             continue
         for k in range(4):
             try:
-                r = requests.get(FRED.format(sid), timeout=120, headers=INTESTAZIONE); r.raise_for_status()
+                r = requests.get(FRED.format(sid), timeout=120); r.raise_for_status()
                 break
             except requests.RequestException:
                 if k == 3:
