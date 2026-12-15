@@ -1,0 +1,41 @@
+# Prova 66: le società comprate per contanti: il titolo «inchiodato» dopo il salto dell'offerta, tenuto fino alla chiusura dell'accordo (regole scritte prima del calcolo, 15 dicembre 2026)
+
+## Perché
+Quando una società annuncia di essere comprata per contanti, il titolo salta e poi resta quasi fermo sotto il prezzo dell'offerta: la differenza (lo «scarto dell'accordo») è il premio per chi tiene il rischio che l'accordo salti. Chi vende: chi non vuole aspettare 3-9 mesi (fondi che devono uscire da titoli prossimi alla cancellazione, risparmiatori); chi compra e guadagna: chi ha capitale paziente e diversifica su molti accordi. Fonti (estremi da ricontrollare, non letti per intero): Mitchell e Pulvino, «Characteristics of Risk and Return in Risk Arbitrage» (Journal of Finance 56(6), 2001: circa 4 punti l'anno sopra i contanti, rendimento quasi senza legame con la borsa salvo nei crolli); Baker e Savasoglu, «Limited Arbitrage in Mergers and Acquisitions» (Journal of Financial Economics 64(1), 2002); Jetley e Ji, «The Shrinking Merger Arbitrage Spread» (Financial Analysts Journal 66(6), 2010: lo scarto si è ristretto negli anni 2000).
+**Perché è diversa dalle prove già fatte**: la 20 e la 27 guardano notizie e documenti (8-K) con segnali per titolo; la 44 gli scorpori; la 7 e la 64 le quotazioni nuove. Qui l'evento è un **salto del prezzo seguito da prezzo inchiodato**, riconosciuto **solo dal prezzo e dal volume del titolo stesso** (nessuna etichetta «fusione» presa dopo), e **tutti** i casi che somigliano a un accordo entrano, anche quelli poi falliti: non si usa mai il fatto che il titolo sia poi uscito dalla borsa (sarebbe guardare il futuro). **Dato quasi mai usato come evento**: i titoli usciti dalla borsa con prezzi in `dati/` (CTXS, TWTR, ATVI, XLNX, CERN e altri).
+**Guadagna anche quando la borsa scende?** Sì: il prezzo di un accordo per contanti non segue la borsa (beta vicino a 0); nel 2018 e nel 2022 gli scarti sono rimasti positivi; il rischio è un accordo che salta (−15/−30% sul titolo) e il marzo 2020, quando gli scarti si sono allargati per qualche settimana. **Il 2020-2021** è un anno di molti accordi, non di corti che muoiono nei rimbalzi: la prova non ha gambe corte.
+Stima nostra: 5-8 punti l'anno sul capitale se regge (venti posizioni al 5% con scarto medio del 4-6% in 4-6 mesi, meno gli accordi falliti), probabilità 0,2; guadagno atteso circa 1,2. Il limite grande: il campione sono i titoli già in `dati/` (circa 2.370 simboli), non tutti gli accordi americani.
+
+## Dato (verificato il 15 dicembre 2026, una richiesta, nessun rendimento calcolato)
+`stock/ricerca/dati/alpaca_<SIMBOLO>_1Day_2015-01-01_2024-12-31_raw.csv.gz` e `_all.csv.gz` (prezzi non aggiustati e aggiustati, colonne `ora, Close, High, Low, Scambi, Open, Volume, PrezzoMedio`): 4.738 file «raw», cioè circa 2.369 simboli, **compresi i titoli usciti**: CTXS finisce il 2022-09-29 (chiusura 103,90), TWTR il 2022-10-27 (53,70), ATVI il 2023-10-13 (94,42, ultima riga con volume 0: le righe finali con volume 0 si tolgono). FRED `DTB3`, SPY da `dati/SPY.csv`. Periodo giudicato 2016-2024 (decisioni dal 4 gennaio 2016; il 2015 serve alle finestre); nessun dato dal 2025.
+**Limiti scritti**: l'universo è quello già scaricato (non è l'elenco di tutti gli accordi); gli accordi con pagamento in azioni sono quasi tutti esclusi dal filtro del prezzo inchiodato (il titolo segue l'acquirente): la prova misura i soli accordi per contanti; i titoli usciti senza prezzi non ci sono; l'ultimo prezzo si prende come incasso (i giorni fino al pagamento vero e i diritti di valore contingente mancano).
+
+## Il segnale (tutto dal prezzo e dal volume del titolo, solo dati fino alla decisione)
+Si usano i prezzi **aggiustati** («all») per i rendimenti e i **non aggiustati** («raw») per riconoscere frazionamenti: se il rapporto `raw/aggiustato` cambia fra `D−1` e `D` (frazionamento o dividendo straordinario), l'evento è scartato.
+- Giorno `D` = giorno di borsa con rendimento chiusura-chiusura **≥ +15%** (variante 5: ≥ +25%) **e** volume ≥ 5 volte la mediana del volume dei 60 giorni prima, **e** prezzo di chiusura prima del salto ≥ 3 $ (fuori le monetine).
+- **Prezzo inchiodato**: nei 5 giorni `D+1 … D+5` ogni rendimento chiusura-chiusura ha valore assoluto ≤ 1,0% e ogni giorno ha `(Massimo − Minimo)/Chiusura ≤ 2,0%`, e `|Chiusura(D+5)/Chiusura(D) − 1| ≤ 2,5%` (variante 4: 2,0%, 4,0% e 5,0%; variante 6: nessuna condizione di prezzo inchiodato).
+- La decisione è presa alla chiusura di `D+5`; **ordine d'acquisto all'apertura di `D+6`**. Mai due posizioni aperte sullo stesso simbolo; l'evento è saltato se dopo l'apertura di `D+6` il titolo ha meno di 20 giorni di prezzo in `dati/` (fuori dal campione per fine dati).
+- Posizione: **5% del capitale** per titolo, al massimo **20 insieme** (oltre 20 si saltano gli eventi più recenti finché non c'è posto); il resto in contanti a `DTB3`.
+- Uscita: all'**ultimo giorno con prezzo e volume > 0** se il titolo esce dalla borsa prima della tenuta massima (chiusura di quel giorno); altrimenti alla **chiusura del giorno `D+6+H`** (`H` secondo la variante). Variante 3: **stop** se la chiusura scende sotto 0,85 volte il prezzo d'ingresso, uscita all'apertura del giorno dopo.
+
+## Varianti (6, tutte e sole queste)
+1. Salto ≥ 15%, inchiodato (2,5%), `H = 126`, nessuno stop.
+2. Come la 1, `H = 252`.
+3. Come la 1 con lo stop a −15%.
+4. Come la 1 con il filtro di inchiodatura più largo (2,0% / 4,0% / 5,0%): lascia entrare più accordi con pagamento misto.
+5. Come la 1 con salto ≥ 25%.
+6. **Controllo «tenere lo stesso titolo»**: salto ≥ 15% con volume, **senza** filtro di prezzo inchiodato, `H = 126`, entrata all'apertura di `D+6`: i titoli che saltano comprati e tenuti.
+Perché 6: base (1), tenuta lunga (2), protezione dal fallimento (3), filtro largo (4), premio grande (5), controllo senza filtro (6). Nessuna soglia decisa dopo il calcolo.
+
+## Costi
+Commissione 0,05% per lato; scarto 0,02% per lato (titoli inchiodati: denaro-lettera di pochi centesimi); accanto, senza giudicare, scarto 0,10% per lato. Nessun corto, nessun prestito. Prima del 2018 nessuna tassa sugli acquisti. Il ricavato dell'uscita per accordo si prende al prezzo dell'ultimo giorno.
+
+## Confronto con il tenere lo stesso titolo
+Base principale: la **variante 6** (gli stessi salti senza filtro, stessa regola di tenuta e di pesi): la variante scelta deve batterla con probabilità almeno 0,80. Secondo confronto: **SPY tenuto con la stessa esposizione** (stessi giorni, stessi pesi) e contanti a `DTB3`. Per un titolo inchiodato la base «stesso titolo tenuto» è la 6; lo si scrive.
+
+## L'esame (2016-2024)
+`stock/ricerca/prova_001/esame.py`: Sharpe netto, t robusto da 3, probabilità almeno 0,80 con sconto **N = 9** (6 varianti + le famiglie vicine 20, 27 e 44, una ciascuna); accanto, senza giudicare, N = 6 e N = 71 (6 + una per ognuna delle 65 prove già nel registro). Ogni anno solare positivo (rendimento netto totale con i contanti); accanto la stessa misura **sopra i contanti**. Batte la variante 6 con probabilità almeno 0,80. Accanto, senza giudicare: **2018, 2020, 2021, 2022**; quanti accordi per anno, quota con salto di prezzo oltre −15% dopo l'ingresso (accordi falliti), scarto medio all'ingresso (prezzo di uscita meno prezzo d'ingresso per gli usciti dalla borsa), tenuta media, correlazione con lo SPY, posizioni aperte in media. Se un anno ha meno di 3 accordi lo dice senza giudicarlo.
+
+## Cosa si consegna
+`scarica.py` (elenco di `dati/` con ultima data per simbolo; nessun nuovo scarico se i file ci sono), `prova.py`, `RISULTATI.md`, `varianti.csv` (6 righe), `risultati/controllo_dati.md` (elenco degli eventi con simbolo, `D`, ingresso, uscita, motivo di uscita; simboli riusati: regola sotto), test (decisione a `D+5` e ordine all'apertura di `D+6`; nessuna informazione dopo la decisione; scarto degli eventi con frazionamento; massimo 20 posizioni; righe finali con volume 0 tolte; uscita all'ultimo giorno).
+**Simboli riusati** (regola scritta prima): un evento si tiene solo se la serie del simbolo non ha vuoti di prezzo oltre 20 giorni di borsa nei 252 giorni prima di `D`, ha almeno 60 giorni di prezzo prima di `D`, e il primo giorno del simbolo in `dati/` ha volume > 0; gli scartati sono elencati con il motivo.
