@@ -1168,6 +1168,49 @@ def parte_senzastop():
 
 PARTI["senzastop"] = parte_senzastop
 
+# ---------------------------------------------------------------------------------------------------------------------------------
+# pronte: `duecentoventitreesima_chiuso.righe_pronte` provata sul SOLO sviluppo (mai sul periodo chiuso): dove si ferma e perche'
+# ---------------------------------------------------------------------------------------------------------------------------------
+def parte_pronte():
+    from research.programma6 import sesta as se
+    from research.programma7 import duecentoventitreesima_chiuso as dc
+    pan, ps, ctx, lun = dc.costruisci(vault.pannello_sviluppo(), vault.ore_sviluppo)
+    stim = pan["funding_stimato"]
+    out = {"funding_stimato_tipo": str(stim.dtype), "funding_stimato_nan": int(np.isnan(stim).sum()) if stim.dtype.kind == "f" else 0}
+    W5, lunedi, t0 = ctx["W5"], ctx["lunedi"], int(pan["t0"])
+    fall = []
+    for k in range(int(np.flatnonzero(lunedi >= se.INIZIO)[0]), len(lunedi)):
+        nz = np.flatnonzero(W5[k])
+        g = int(lunedi[k]) - t0
+        motivi = []
+        if g + 7 > stim.shape[0]:
+            motivi.append("fine del pannello")
+        else:
+            fs = [ps["simboli"][j] for j in nz if stim[g:g + 7, j].any()]
+            if fs:
+                motivi.append("funding stimato: " + ",".join(fs[:4]))
+        ultima = (int(lunedi[k]) + 7) * 24 - 1
+        senza = [ps["simboli"][j] for j in nz if ctx["ore"](ps["simboli"][j]).empty]
+        corte = [(ps["simboli"][j], int(ctx["ore"](ps["simboli"][j]).index.max()) - ultima) for j in nz
+                 if not ctx["ore"](ps["simboli"][j]).empty and int(ctx["ore"](ps["simboli"][j]).index.max()) < ultima]
+        if senza:
+            motivi.append("senza candele orarie: " + ",".join(senza[:4]))
+        if corte:
+            motivi.append("candele orarie finite prima: " + ",".join(f"{a}({b_}h)" for a, b_ in corte[:4]))
+        if motivi:
+            fall.append((sc.data(int(lunedi[k])), motivi))
+    out["settimane_dello_sviluppo_che_non_passano"] = len(fall)
+    out["elenco"] = fall[:40]
+    for d_ in ((2021, 1, 4), (2022, 1, 3), (2023, 1, 2), (2024, 1, 1)):
+        r0 = int(np.flatnonzero(lunedi == sc.giorno(*d_))[0])
+        restano = int((lunedi + 6 <= vault.GIORNO_FINE).sum()) - r0
+        out[f"righe_pronte dal {sc.data(sc.giorno(*d_))}"] = {"pronte": dc.righe_pronte(ctx, pan, r0), "settimane_fino_alla_fine": restano}
+        log(d_, out[f"righe_pronte dal {sc.data(sc.giorno(*d_))}"])
+    salva("pronte", out)
+
+
+PARTI["pronte"] = parte_pronte
+
 
 if __name__ == "__main__":
     for parte in A.parte.split(","):

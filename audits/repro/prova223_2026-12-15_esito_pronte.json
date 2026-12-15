@@ -1,0 +1,274 @@
+{
+ "funding_stimato_tipo": "bool",
+ "funding_stimato_nan": 0,
+ "settimane_dello_sviluppo_che_non_passano": 73,
+ "elenco": [
+  [
+   "2021-10-25",
+   [
+    "senza candele orarie: BTTUSDT"
+   ]
+  ],
+  [
+   "2021-11-01",
+   [
+    "senza candele orarie: BTTUSDT"
+   ]
+  ],
+  [
+   "2021-11-08",
+   [
+    "senza candele orarie: BTTUSDT"
+   ]
+  ],
+  [
+   "2021-11-15",
+   [
+    "senza candele orarie: BTTUSDT"
+   ]
+  ],
+  [
+   "2021-11-22",
+   [
+    "senza candele orarie: BTTUSDT"
+   ]
+  ],
+  [
+   "2021-11-29",
+   [
+    "funding stimato: ICPUSDT",
+    "senza candele orarie: BTTUSDT"
+   ]
+  ],
+  [
+   "2021-12-06",
+   [
+    "funding stimato: ICPUSDT"
+   ]
+  ],
+  [
+   "2021-12-13",
+   [
+    "funding stimato: ICPUSDT",
+    "senza candele orarie: BTTUSDT",
+    "candele orarie finite prima: BZRXUSDT(-21h)"
+   ]
+  ],
+  [
+   "2021-12-20",
+   [
+    "funding stimato: ICPUSDT",
+    "senza candele orarie: BTTUSDT"
+   ]
+  ],
+  [
+   "2021-12-27",
+   [
+    "funding stimato: ICPUSDT"
+   ]
+  ],
+  [
+   "2022-01-03",
+   [
+    "funding stimato: ICPUSDT"
+   ]
+  ],
+  [
+   "2022-01-10",
+   [
+    "funding stimato: ICPUSDT",
+    "senza candele orarie: BTTUSDT"
+   ]
+  ],
+  [
+   "2022-01-17",
+   [
+    "funding stimato: ICPUSDT",
+    "senza candele orarie: KEEPUSDT"
+   ]
+  ],
+  [
+   "2022-01-24",
+   [
+    "funding stimato: ICPUSDT",
+    "senza candele orarie: KEEPUSDT"
+   ]
+  ],
+  [
+   "2022-01-31",
+   [
+    "senza candele orarie: KEEPUSDT"
+   ]
+  ],
+  [
+   "2022-02-14",
+   [
+    "funding stimato: KEEPUSDT",
+    "senza candele orarie: KEEPUSDT"
+   ]
+  ],
+  [
+   "2022-03-21",
+   [
+    "funding stimato: ICPUSDT,TLMUSDT_prima_del_2023-03-29"
+   ]
+  ],
+  [
+   "2022-03-28",
+   [
+    "funding stimato: ICPUSDT,TLMUSDT_prima_del_2023-03-29"
+   ]
+  ],
+  [
+   "2022-04-04",
+   [
+    "funding stimato: ICPUSDT,TLMUSDT_prima_del_2023-03-29"
+   ]
+  ],
+  [
+   "2022-04-11",
+   [
+    "funding stimato: ICPUSDT,TLMUSDT_prima_del_2023-03-29"
+   ]
+  ],
+  [
+   "2022-04-18",
+   [
+    "funding stimato: ICPUSDT,TLMUSDT_prima_del_2023-03-29"
+   ]
+  ],
+  [
+   "2022-04-25",
+   [
+    "funding stimato: ICPUSDT,TLMUSDT_prima_del_2023-03-29"
+   ]
+  ],
+  [
+   "2022-05-02",
+   [
+    "funding stimato: ICPUSDT,TLMUSDT_prima_del_2023-03-29"
+   ]
+  ],
+  [
+   "2022-05-09",
+   [
+    "funding stimato: ICPUSDT,TLMUSDT_prima_del_2023-03-29",
+    "candele orarie finite prima: LUNAUSDT(-65h)"
+   ]
+  ],
+  [
+   "2022-05-23",
+   [
+    "funding stimato: ICPUSDT,TLMUSDT_prima_del_2023-03-29",
+    "candele orarie finite prima: DODOUSDT(-62h)"
+   ]
+  ],
+  [
+   "2022-05-30",
+   [
+    "funding stimato: ICPUSDT,TLMUSDT_prima_del_2023-03-29"
+   ]
+  ],
+  [
+   "2022-11-07",
+   [
+    "funding stimato: BNXUSDT_prima_del_2023-02-22",
+    "senza candele orarie: FTTUSDT"
+   ]
+  ],
+  [
+   "2022-11-14",
+   [
+    "senza candele orarie: FTTUSDT"
+   ]
+  ],
+  [
+   "2023-10-02",
+   [
+    "senza candele orarie: PERPUSDT"
+   ]
+  ],
+  [
+   "2023-10-09",
+   [
+    "senza candele orarie: PERPUSDT"
+   ]
+  ],
+  [
+   "2023-10-16",
+   [
+    "senza candele orarie: PERPUSDT"
+   ]
+  ],
+  [
+   "2023-10-23",
+   [
+    "senza candele orarie: PERPUSDT"
+   ]
+  ],
+  [
+   "2023-10-30",
+   [
+    "senza candele orarie: PERPUSDT,XVSUSDT"
+   ]
+  ],
+  [
+   "2023-11-06",
+   [
+    "senza candele orarie: PERPUSDT"
+   ]
+  ],
+  [
+   "2023-11-27",
+   [
+    "senza candele orarie: XVSUSDT"
+   ]
+  ],
+  [
+   "2023-12-04",
+   [
+    "senza candele orarie: XVSUSDT"
+   ]
+  ],
+  [
+   "2024-01-01",
+   [
+    "senza candele orarie: XVSUSDT"
+   ]
+  ],
+  [
+   "2024-03-11",
+   [
+    "senza candele orarie: MDTUSDT"
+   ]
+  ],
+  [
+   "2024-03-18",
+   [
+    "senza candele orarie: MDTUSDT"
+   ]
+  ],
+  [
+   "2024-04-15",
+   [
+    "senza candele orarie: FRONTUSDT,KEYUSDT"
+   ]
+  ]
+ ],
+ "righe_pronte dal 2021-01-04": {
+  "pronte": 42,
+  "settimane_fino_alla_fine": 208
+ },
+ "righe_pronte dal 2022-01-03": {
+  "pronte": 0,
+  "settimane_fino_alla_fine": 156
+ },
+ "righe_pronte dal 2023-01-02": {
+  "pronte": 39,
+  "settimane_fino_alla_fine": 104
+ },
+ "righe_pronte dal 2024-01-01": {
+  "pronte": 0,
+  "settimane_fino_alla_fine": 52
+ }
+}

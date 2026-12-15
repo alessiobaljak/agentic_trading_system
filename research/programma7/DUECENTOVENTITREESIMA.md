@@ -80,3 +80,11 @@ revisione:
    `vault.pannello_aperto(223)` e `vault.ore_aperte(223, ...)`, parte dal 6 gennaio 2025 e chiama **senza cambiarle** le funzioni della 223,
    della 174 e della 86; scrive solo file `vault_*`; costi come nello sviluppo (limite al tocco) e, accanto, tutto a mercato. Si committa e lo
    rivede backtest-auditor **prima** di eseguirlo; l'apertura si segna con `vault.segna_apertura(223, ...)` solo allora.
+
+**Correzioni prima dell'apertura (revisione del programma, 15 dicembre; scelte della sessione principale):**
+* **La fine si decide solo con le date**: dal lunedì 6 gennaio 2025 all'ultima settimana (da lunedì a domenica) finita entro **domenica 29
+  novembre 2026**. Dentro il periodo, monete senza candele, tolte dal listino o rilanciate e funding stimato si trattano **come nello
+  sviluppo** (le stesse funzioni), e se ne scrivono le quote accanto (settimane e peso toccati). Il punto 2 di sopra è sostituito da questo.
+* **Per passare la regola 3 di `VAULT.md`**: rendimento netto positivo, Sharpe almeno **1,126** (metà di 2,2522) e discesa a fine settimana
+  non oltre **−39,8%** (1,5 × −26,5%).
+* La prova a secco si rifà sulle 208 settimane dello sviluppo con la stessa regola di fine (le date dello sviluppo: fino al 29 dicembre 2024).

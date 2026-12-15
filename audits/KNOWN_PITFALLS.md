@@ -185,10 +185,10 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 15 dicembre
 69. **Vantaggio di una variante che nasce dagli stop del riferimento** (prova 223, 15 dic 2026): N3 +2.958% contro R +2.585% con lo stop, ma senza stop
     +2.958% contro +2.972% (t della differenza 0,05); dopo il primo stop di R, R rende di più in 12 partenze su 14. Cercare: confronti fra varianti con lo
     stop del conto; rifarli senza stop, da più partenze e con lo stop ±10/20% (`prova223_2026-12-15.py senzastop partenze anni soglie`).
-70. **Codice della prova che non può girare sul periodo chiuso** (223; anche 211): `prepara()` con `vault.pannello_sviluppo()` fisso
-    (`duecentoquattordicesima.py:40,51`), `assert len(righe) == 208`, `controlla_serie`, serie con il nome che `asticella.py` rilegge per l'esame; le regole
-    non dicono partenza, ultima settimana, discesa e confronto del periodo chiuso. Cercare prima dell'apertura (`... vault`); serve un programma committato
-    e rivisto prima, che importa senza cambiarle le funzioni della prova e scrive solo `vault_*`.
+70. **Codice della prova che non può girare sul periodo chiuso** (223; anche 211): `prepara()` con `pannello_sviluppo()` fisso (`duecentoquattordicesima.py:40,51`),
+    `assert len(righe) == 208`, `controlla_serie`, serie rilette dall'esame; serve un programma committato e rivisto prima (`... vault`). Nel programma della 223
+    (`duecentoventitreesima_chiuso.righe_pronte`) la fine del periodo la decideva il primo buco del portafoglio (candele orarie, delisting, funding stimato):
+    sullo sviluppo 42/208, 0, 39/104, 0 settimane (`... pronte`); e il criterio aveva perso la discesa della regola 3. Fine solo per date, dentro come lo sviluppo.
 71. **Condizioni già viste in una misura sugli stessi dati pochi minuti prima delle regole** (223: misura della voce 3 alle 05:52:22, regole alle 05:53:28):
     le condizioni 1-3 non sono una prova. Cercare: `git log` di `research/miglioramenti/` e dei `misure_*` contro il commit delle regole; numeri dello stesso
     periodo nel «Perché». Collegata: colonne del pannello di sviluppo con date di rilancio del 2025-2026 (`LITUSDT_prima_del_2025-12-23`; nessun effetto).

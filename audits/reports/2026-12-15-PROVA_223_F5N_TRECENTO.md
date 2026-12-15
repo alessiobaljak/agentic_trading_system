@@ -247,3 +247,55 @@ Letti dopo il verdetto: la tabella dei problemi e le domande di `audits/reports/
 4. Il controllo dello stop al minuto (come il bot) fa parte del giudizio del periodo chiuso o resta un controllo dell'auditor? Lo «stesso
    codice» lo fa sulle ore.
 5. La condizione 5 si legge con il 60% scritto (allora «no») o il proprietario la cambia sapendo che è dopo il risultato?
+
+---
+
+## Aggiunta (15 dicembre 2026, 06:45): revisione del programma del periodo chiuso, prima dell'apertura
+
+Oggetto: regole `DUECENTOVENTITREESIMA.md`, sezione «Il periodo chiuso (2025-2026)» (commit `f205196`, 06:34:14); programma
+`research/programma7/duecentoventitreesima_chiuso.py` (commit `91083fa`, 06:37:44, non eseguito sul periodo chiuso); prova a secco
+`risultati_duecentoventitreesima/vault_secco.json`. Non l'ho eseguito sul periodo chiuso. Ho provato `righe_pronte` solo sullo sviluppo
+(parte `pronte` di `audits/repro/prova223_2026-12-15.py`, esito `audits/repro/prova223_2026-12-15_esito_pronte.json`).
+
+### Verdetto: CORREGGERE (1 Bloccante, 2 Alti)
+
+**Bloccante 1 — la fine del periodo la decide il primo buco nei dati del portafoglio** (`duecentoventitreesima_chiuso.py:57-72`, regola 2 della
+sezione). `righe_pronte` conta le settimane di fila dal 6 gennaio 2025 e si ferma alla prima dove anche una sola moneta tenuta non ha candele
+orarie, ha le candele orarie che finiscono prima della fine della settimana (moneta tolta dal listino, vecchio contratto di un rilancio) o ha
+un giorno di funding stimato. Provata sullo sviluppo: dal 4 gennaio 2021 si ferma dopo 42 settimane su 208 (25 ottobre 2021, BTTUSDT senza
+candele orarie); dal 3 gennaio 2022 dopo 0 (l'`assert n >= 4` ferma tutto); dal 2 gennaio 2023 dopo 39 su 104 (PERPUSDT); dal 1° gennaio 2024
+dopo 0 (XVSUSDT). In tutto 73 settimane su 208 dello sviluppo non passano il controllo, e la 223 le ha contate tutte (le monete senza
+candele orarie usano il rendimento della settimana, `centosettantaquattresima.py:114-120`). Sul periodo chiuso la lunghezza giudicata sarebbe
+quella che i dati decidono, probabilmente poche settimane o zero, e la fine cadrebbe proprio prima di una moneta tolta dal listino (un fatto
+che pesa sul risultato). **Correzione**: (a) riscrivere la regola 2 con una fine fissata solo dalle date, prima dell'apertura: per esempio
+l'ultima settimana intera prima del primo giorno della coda del pannello con il funding stimato per l'universo, o l'ultimo giorno scaricato
+meno i giorni pubblicati a metà; (b) dentro il periodo trattare le monete senza candele orarie, quelle tolte dal listino e il funding
+stimato come nello sviluppo, scrivendo accanto le quote (`candele_a_1_ora`: `coppie`, `quota_peso_senza_candele`; giorni stimati per moneta);
+(c) togliere la fermata alla prima settimana «non pronta».
+
+**Alto 1 — il criterio per passare non guarda la discesa** (regola 3 della sezione; `duecentoventitreesima_chiuso.py:176-178`). La regola di
+base di `VAULT.md` (regola 3) ha tre condizioni: netto positivo, Sharpe almeno la metà, discesa non oltre 1,5 volte quella dello sviluppo. Le
+regole scritte ne tengono due e tolgono la discesa, che è proprio la sola cosa che N3 migliora nello sviluppo (stesso guadagno di R, meno
+discesa e meno stop). **Correzione**, da scrivere prima dell'apertura: discesa a fine settimana non oltre 1,5 × −26,5% = −39,8% (e dire se
+conta anche quella sulle chiusure orarie, −31,2% → −46,9%). La soglia dello Sharpe è la metà di 2,2522, cioè 1,126, non 1,12 (`:34`).
+
+**Alto 2 — la prova a secco non prova la parte nuova** (`:148-149`): a secco il numero di settimane è fisso (26), quindi `righe_pronte` non gira
+mai. Dopo la correzione del Bloccante, la prova a secco va rifatta sulle 208 settimane dello sviluppo con la stessa logica della fine
+del periodo che userà `chiuso`.
+
+**Medi e Bassi**
+* Medio: il programma non scrive l'impronta del pannello (data e orario del file, ultimo giorno dei dati). La sessione principale sta
+  scaricando dati proprio ora (`scarico_giorni.json` alle 06:17, `buchi_archivio.json` e `tipi_contratto.json` alle 06:19): scriverli in
+  `vault_risultati.json` e non eseguire durante uno scarico.
+* Medio: nello sviluppo il funding di ICP manca per 396 giorni (11 maggio 2021 - 10 giugno 2022) e il pannello lo mette a 0 (`funding_stimato`
+  vero). Buchi così possono esserci anche nel 2025-2026: vanno contati e scritti accanto, non usati per fermare il periodo.
+* Basso: `vault_secco.json` e la riga `vault_secco` del registro hanno il nome dei file del periodo chiuso ma contengono dati dello sviluppo.
+  Un altro nome (per esempio `secco_chiuso.json`) rende chiara la regola 5 di `VAULT.md`.
+* Il controllo dello stop al minuto (regola 4) lo faccio io dopo l'apertura, con il prezzo mark da 1 minuto delle settimane del 2025-2026.
+
+**Cosa è giusto (verificato leggendo e con la prova a secco):** in modo `chiuso` la prima lettura è `vault.pannello_aperto(223)` (`:132`),
+che oggi rifiuta (nessuna apertura scritta). `costruisci` (`:37-54`) fa le stesse operazioni di `prepara()` (`duecentoquattordicesima.py:40-55`).
+La partenza da capo funziona: `taglia` (`:75-79`) fa ripartire il conto della settimana e le spese da zero, quindi la prima settimana paga
+l'apertura dal vuoto; nella prova a secco la prima settimana differisce di +0,79 punti (N3) e +0,61 (R), le altre 25 sono uguali a 1e-16.
+Le funzioni della 223, della 174 e della 86 sono chiamate senza cambiamenti; si scrivono solo file `vault_*`; le serie della 223 lette
+dall'esame non vengono toccate; c'è anche la variante tutta a mercato.
