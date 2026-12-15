@@ -1,0 +1,15 @@
+# Verifica della prova 224 (15 dicembre 2026, regole 1b6f215)
+
+Nessuna ambiguita' che cambia i numeri in modo decisivo. Letture scelte (le stesse usate nel codice):
+1. F5 = `risultati_ventiquattresima/settimane_F5.csv.gz` (colonna netto, fino al 5 ottobre 2026). Non e' identica alla F5 della 186 su cui e' costruita la 205 A (differenza massima 0,079 in una settimana; Sharpe 2,088 contro 2,096). Riferimento con Bitcoin per F5 nella scelta: il file 205 A come scritto; per la conferma 0,8 x F5 della 24 + 0,2 x quota Bitcoin della 205 A (stessa funzione `quota`, pannello intero; il file `vault_` della 205 non si legge). Controllo: ricalcolando anche la scelta con la F5 della 24 nessun criterio 4 cambia.
+2. G1 = «57 G1» di `serie_nuove()`, gia' settimanale (tutte le 291 serie hanno passo di 7 giorni): niente composizione da giorni.
+3. Riferimento G1: 0,8 G1 + 0,2 quota Bitcoin A della 205 (tenuta di continuo, costi di apertura e chiusura una volta, funding) piu' 0,05% (a mercato, senza scarto) sullo spostamento di ribilancio del lunedi' (frazione del portafoglio spostata dalla deriva dei pesi).
+4. «Almeno 150 settimane nel 2021-2024» = righe presenti nell'indice fra il 4 gennaio 2021 e il 23 dicembre 2024 (si riporta anche il numero di settimane non zero). Le serie senza varianza (correlazione non calcolabile) sono fuori (22 su 291, compresa la base G1 per G1).
+5. Correlazione di Pearson sulle 208 settimane (mancanti = 0). Esclusa se sopra 0,5; esclusa anche una copia della base (|corr| oltre 0,9999).
+6. Sharpe = `asticella.sharpe` (52 settimane, deviazione con ddof 1) sulle 208 settimane; discesa sul conto composto da 1; anni negativi = anni solari (lunedi') con composto sotto zero.
+7. Criterio 4: miscela con Sharpe strettamente sopra il riferimento e discesa non piu' profonda. Criterio 5: 200 permutazioni delle 208 settimane della candidata (zeri compresi), generatore `default_rng(224)` rifatto per ogni coppia; vero sopra il 95° percentile (strettamente).
+8. Conferma: finestra dal 6 gennaio 2025 all'ultima settimana in cui esistono sia la base sia la candidata (le settimane dopo la fine della candidata NON si riempiono di zeri: lo zero vale per i buchi dentro la scelta); sotto 26 settimane = non valutabile. Passa se: composto miscela >= composto base, discesa non piu' profonda, Sharpe sopra quello del riferimento Bitcoin nella stessa finestra.
+9. Settimana del 30 dicembre 2024 (finisce il 5 gennaio 2025): fuori sia dalla scelta sia dalla conferma.
+10. Serie delle prove dalla 184: tagliate a fine 2024 appena lette. `serie_nuove()` ne restituisce una con righe oltre il 2024 (217 A): tagliata, non usata oltre.
+11. Scambio trimestrale (non calcolato, zero compagne): letture previste: primo lunedi' di gennaio/aprile/luglio/ottobre, Sharpe delle 26 settimane sulle serie proprie, settimane prima dei dati = 0, ribilancio settimanale alle quote, «batte» = Sharpe piu' alto.
+12. Una riga nel registro delle varianti per coppia base-candidata (le prime 13 righe sono di un avvio interrotto per un errore di scrittura dell'id, corretto; una riga «avvio_2» lo dice).

@@ -1,0 +1,262 @@
+{
+ "commit": "ea012f5",
+ "serie_tagliate_al_2024": [
+  "217 A"
+ ],
+ "risultati": {
+  "F5": {
+   "base": {
+    "settimane": 208,
+    "rendimento_composto": 10.107603903826355,
+    "discesa_max": -0.3099824309600826,
+    "sharpe_52": 2.0879866361549717,
+    "anni_negativi": 0,
+    "per_anno_composto": {
+     "2021": 2.089963108615054,
+     "2022": 0.43421125216709466,
+     "2023": 0.28514895222678005,
+     "2024": 0.9502958567742323
+    }
+   },
+   "base_conferma": {
+    "settimane": 93,
+    "rendimento_composto": 0.9151492874705833,
+    "discesa_max": -0.20854840131144137,
+    "sharpe_52": 1.53472141859537,
+    "anni_negativi": 0,
+    "per_anno_composto": {
+     "2025": 0.6291325203243607,
+     "2026": 0.17556384368858846
+    }
+   },
+   "riferimento_btc": {
+    "settimane": 208,
+    "rendimento_composto": 7.744974332491864,
+    "discesa_max": -0.16375450281946646,
+    "sharpe_52": 2.2533034893077093,
+    "anni_negativi": 0,
+    "per_anno_composto": {
+     "2021": 1.7311180650886713,
+     "2022": 0.06729531679987666,
+     "2023": 0.5335611685296315,
+     "2024": 0.956286046298118
+    }
+   },
+   "riferimento_btc_conferma": {
+    "settimane": 93,
+    "rendimento_composto": 0.6487692512742953,
+    "discesa_max": -0.17725432492744164,
+    "sharpe_52": 1.3411677172440062,
+    "anni_negativi": 0,
+    "per_anno_composto": {
+     "2025": 0.46971165497986545,
+     "2026": 0.12183178631517566
+    }
+   },
+   "riferimento_ricalcolato_con_F5_24": {
+    "settimane": 208,
+    "rendimento_composto": 7.934958161584019,
+    "discesa_max": -0.1668144306776026,
+    "sharpe_52": 2.2411121878874383,
+    "anni_negativi": 0,
+    "per_anno_composto": {
+     "2021": 1.6776028784262098,
+     "2022": 0.11185612731008687,
+     "2023": 0.4871835428605302,
+     "2024": 1.0180559017348356
+    }
+   },
+   "controllo_205A_contro_ricalcolo_max_diff": 0.0628566245201905,
+   "candidate_totali": 269,
+   "escluse_correlazione": 67,
+   "candidate_valutate": 202,
+   "passano_scelta": 1,
+   "passano_scelta_e_conferma": 0,
+   "passano_scelta_conferma_da_fare": 0,
+   "elenco_passano_scelta": [
+    {
+     "candidata": "149 BNBUSDT_1d_B",
+     "prova": 149,
+     "settimane_sviluppo": 208,
+     "settimane_non_zero": 164,
+     "correlazione": -0.19810628657415721,
+     "sharpe_base": 2.0879866361549717,
+     "sharpe_miscela": 2.31441044044026,
+     "discesa_base": -0.3099824309600826,
+     "discesa_miscela": -0.15498527358083558,
+     "anni_neg_base": 0.0,
+     "anni_neg_miscela": 0.0,
+     "sharpe_rif_btc": 2.2533034893077093,
+     "discesa_rif_btc": -0.16375450281946646,
+     "guadagno_vero": 0.2264238042852882,
+     "p95_caso": 0.11870382853969862,
+     "c1_sharpe_piu_0_10": true,
+     "c2_discesa": true,
+     "c3_anni_negativi": true,
+     "c4_meglio_rif_btc": true,
+     "c4_con_rif_ricalcolato": true,
+     "c5_contro_il_caso": true,
+     "passa_scelta": true,
+     "scelta_cambia_con_rif_ricalcolato": false,
+     "conferma": "no",
+     "esito": null,
+     "settimane_conferma": 93.0,
+     "conf_composto_miscela": 0.6547547853638247,
+     "conf_composto_base": 0.9151492874705833,
+     "conf_discesa_miscela": -0.1866914686136094,
+     "conf_discesa_base": -0.20854840131144137,
+     "conf_sharpe_miscela": 1.2826877083401953,
+     "conf_sharpe_rif_btc": 1.3411677172440062,
+     "conf_sharpe_base": 1.53472141859537,
+     "conferma_finestra_corta": false
+    }
+   ],
+   "miscele_nuove": {}
+  },
+  "G1": {
+   "base": {
+    "settimane": 208,
+    "rendimento_composto": 6.355397243645244,
+    "discesa_max": -0.28750519322105517,
+    "sharpe_52": 1.8353203022802305,
+    "anni_negativi": 0,
+    "per_anno_composto": {
+     "2021": 1.7807618067301374,
+     "2022": 0.3285233178918432,
+     "2023": 0.05024437052678321,
+     "2024": 0.8957575709075722
+    }
+   },
+   "base_conferma": {
+    "settimane": 91,
+    "rendimento_composto": 1.4398829230154067,
+    "discesa_max": -0.17938160053444274,
+    "sharpe_52": 2.418612088439223,
+    "anni_negativi": 0,
+    "per_anno_composto": {
+     "2025": 1.0197149076605556,
+     "2026": 0.2080333287441709
+    }
+   },
+   "riferimento_btc": {
+    "settimane": 208,
+    "rendimento_composto": 5.350170433451345,
+    "discesa_max": -0.1676307625469018,
+    "sharpe_52": 1.954033155635108,
+    "anni_negativi": 0,
+    "per_anno_composto": {
+     "2021": 1.4319382173961186,
+     "2022": 0.04729769865575317,
+     "2023": 0.27144414894071844,
+     "2024": 0.9609449741757541
+    }
+   },
+   "riferimento_btc_conferma": {
+    "settimane": 91,
+    "rendimento_composto": 1.0163943505179756,
+    "discesa_max": -0.17371485656865782,
+    "sharpe_52": 2.0962410502884645,
+    "anni_negativi": 0,
+    "per_anno_composto": {
+     "2025": 0.7390338392536959,
+     "2026": 0.15949115250299428
+    }
+   },
+   "riferimento_ricalcolato_con_F5_24": {
+    "settimane": 208,
+    "rendimento_composto": 5.350170433451345,
+    "discesa_max": -0.1676307625469018,
+    "sharpe_52": 1.954033155635108,
+    "anni_negativi": 0,
+    "per_anno_composto": {
+     "2021": 1.4319382173961186,
+     "2022": 0.04729769865575317,
+     "2023": 0.27144414894071844,
+     "2024": 0.9609449741757541
+    }
+   },
+   "controllo_205A_contro_ricalcolo_max_diff": 0.0,
+   "candidate_totali": 268,
+   "escluse_correlazione": 68,
+   "candidate_valutate": 200,
+   "passano_scelta": 2,
+   "passano_scelta_e_conferma": 0,
+   "passano_scelta_conferma_da_fare": 1,
+   "elenco_passano_scelta": [
+    {
+     "candidata": "207 A",
+     "prova": 207,
+     "settimane_sviluppo": 208,
+     "settimane_non_zero": 129,
+     "correlazione": -0.14026125155381144,
+     "sharpe_base": 1.8353203022802305,
+     "sharpe_miscela": 1.9916062779462793,
+     "discesa_base": -0.28750519322105517,
+     "discesa_miscela": -0.15393720684658407,
+     "anni_neg_base": 0.0,
+     "anni_neg_miscela": 0.0,
+     "sharpe_rif_btc": 1.954033155635108,
+     "discesa_rif_btc": -0.1676307625469018,
+     "guadagno_vero": 0.15628597566604885,
+     "p95_caso": 0.12206899649671595,
+     "c1_sharpe_piu_0_10": true,
+     "c2_discesa": true,
+     "c3_anni_negativi": true,
+     "c4_meglio_rif_btc": true,
+     "c4_con_rif_ricalcolato": true,
+     "c5_contro_il_caso": true,
+     "passa_scelta": true,
+     "scelta_cambia_con_rif_ricalcolato": false,
+     "conferma": "conferma da fare (periodo chiuso, non aperto)",
+     "esito": null,
+     "settimane_conferma": null,
+     "conf_composto_miscela": null,
+     "conf_composto_base": null,
+     "conf_discesa_miscela": null,
+     "conf_discesa_base": null,
+     "conf_sharpe_miscela": null,
+     "conf_sharpe_rif_btc": null,
+     "conf_sharpe_base": null,
+     "conferma_finestra_corta": null
+    },
+    {
+     "candidata": "149 BNBUSDT_1d_B",
+     "prova": 149,
+     "settimane_sviluppo": 208,
+     "settimane_non_zero": 164,
+     "correlazione": -0.1253918690162623,
+     "sharpe_base": 1.8353203022802305,
+     "sharpe_miscela": 1.9912661310748665,
+     "discesa_base": -0.28750519322105517,
+     "discesa_miscela": -0.16249400405925518,
+     "anni_neg_base": 0.0,
+     "anni_neg_miscela": 0.0,
+     "sharpe_rif_btc": 1.954033155635108,
+     "discesa_rif_btc": -0.1676307625469018,
+     "guadagno_vero": 0.15594582879463603,
+     "p95_caso": 0.13432665065751379,
+     "c1_sharpe_piu_0_10": true,
+     "c2_discesa": true,
+     "c3_anni_negativi": true,
+     "c4_meglio_rif_btc": true,
+     "c4_con_rif_ricalcolato": true,
+     "c5_contro_il_caso": true,
+     "passa_scelta": true,
+     "scelta_cambia_con_rif_ricalcolato": false,
+     "conferma": "no",
+     "esito": null,
+     "settimane_conferma": 91.0,
+     "conf_composto_miscela": 1.0376755801017263,
+     "conf_composto_base": 1.4398829230154067,
+     "conf_discesa_miscela": -0.1665308783184004,
+     "conf_discesa_base": -0.17938160053444274,
+     "conf_sharpe_miscela": 2.000861916025276,
+     "conf_sharpe_rif_btc": 2.0962410502884645,
+     "conf_sharpe_base": 2.418612088439223,
+     "conferma_finestra_corta": false
+    }
+   ],
+   "miscele_nuove": {}
+  }
+ }
+}
