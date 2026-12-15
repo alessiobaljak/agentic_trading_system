@@ -1,0 +1,98 @@
+{
+ "settimane": 208,
+ "periodo": [
+  "2021-01-04",
+  "2024-12-23"
+ ],
+ "commit": "1aa85c0",
+ "N3_x1_contro_86_F5N": {
+  "lunedi_confrontati": 208,
+  "differenza_massima_netto": 0.004868935345762923,
+  "settimane_oltre_5e-7": 18,
+  "prime_diverse": [
+   [
+    "2023-02-27",
+    0.0012902921504333296
+   ],
+   [
+    "2023-03-06",
+    0.0009395424952281517
+   ],
+   [
+    "2023-03-13",
+    0.003512421552006425
+   ],
+   [
+    "2023-03-20",
+    0.003498877785308595
+   ],
+   [
+    "2023-03-27",
+    0.00026511130033064073
+   ]
+  ],
+  "differenza_massima_per_colonna": {
+   "lordo": 0.005005262422327628,
+   "funding": 0.00019422022848524,
+   "giro": 0.14705283291400661,
+   "monete": 2.0,
+   "spese": 0.00010291387890452104
+  }
+ },
+ "F5_x1_contro_86_F5": {
+  "lunedi_confrontati": 208,
+  "differenza_massima_netto": 0.006196030378700243,
+  "settimane_oltre_5e-7": 17,
+  "prime_diverse": [
+   [
+    "2023-02-27",
+    0.0010345196316494838
+   ],
+   [
+    "2023-03-06",
+    0.00016548767401365627
+   ],
+   [
+    "2023-03-13",
+    0.0029892268072458147
+   ],
+   [
+    "2023-03-20",
+    0.003546184060606565
+   ],
+   [
+    "2023-03-27",
+    8.264142437943052e-05
+   ]
+  ],
+  "differenza_massima_per_colonna": {
+   "lordo": 0.0063418597558048545,
+   "funding": 0.00017632369996685047,
+   "giro": 0.16290871224271708,
+   "monete": 2.0,
+   "spese": 0.0001140119936196048
+  }
+ },
+ "R_contro_174": {
+  "differenza_massima_netto_senza_stop": 0.0016648139882013135,
+  "differenza_massima_rendimento_con_stop": 0.0016648139882013135,
+  "settimane_con_stop_oltre_5e-7": 67,
+  "composto_mio_sviluppo_regola_174": 28.21312334818011,
+  "composto_174_stesse_208_settimane": 28.18875992823695,
+  "stop_miei": [
+   [
+    "2021-02-08",
+    123,
+    "2021-02-22"
+   ],
+   [
+    "2024-01-08",
+    110,
+    "2024-01-15"
+   ]
+  ],
+  "nota": "il +6.298% della 174 e' sul 2021-2026: qui solo le 208 settimane di sviluppo, righe della 174 prese fino al 30 dic 2024",
+  "differenza_relativa_composto": 0.0008346849952878266
+ },
+ "valida": true
+}
