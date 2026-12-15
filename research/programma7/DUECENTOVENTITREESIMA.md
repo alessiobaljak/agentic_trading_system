@@ -62,3 +62,21 @@ Rapporto in `research/programma7/RISULTATI_F5N_TRECENTO.md` (scritto dal ricerca
 * Confermati: la lettura della condizione 7 (punto 8 di `risultati_duecentoventitreesima/VERIFICA.md`) e la ripartenza del lunedì dopo
   (decisione del 12 dicembre) come regola principale per la variante e il riferimento, con quella della 174 come sensibilità.
 * Da guardare a parte (backlog): perché il caricatore di oggi e le tabelle della 86 si separano dopo il rilancio di BNX.
+
+## Il periodo chiuso (2025-2026): regole scritte prima dell'apertura (15 dicembre 2026, sessione principale)
+Il proprietario, 15 dicembre: «Fai controllare F5 al revisore e provala su 2025 e 2026» (eccezione a `research/VAULT.md` regola 4: l'esame dà
+0,67; la revisione, `audits/reports/2026-12-15-PROVA_223_F5N_TRECENTO.md`, dà PASS tecnico dei numeri e conferma il «no» delle condizioni).
+Il periodo chiuso **non è cieco per l'idea**: la prova 86 ha già visto F5 neutra al 200% sul 2025-2026. Le risposte alle domande della
+revisione:
+1. **Partenza**: il conto di N3 e quello di R ripartono da capo il **6 gennaio 2025** con capitale 1 e lo stop a −35% dal massimo (come il conto
+   vero che parte a gennaio), non continuano lo stato del 29 dicembre 2024.
+2. **Fino a quale settimana**: l'ultima settimana finita con candele orarie e funding vero per tutte le monete in portafoglio.
+3. **Cosa si giudica**: la regola 3 di `VAULT.md` per N3 (rendimento netto positivo e Sharpe almeno la metà dello sviluppo, 2,25 → 1,12);
+   **in più si riporta N3 contro R sulle stesse settimane** (rendimento, discesa a fine settimana e sulle chiusure orarie, stop): è la domanda
+   del conto vero, e la decisione resta del proprietario.
+4. Il controllo dello stop al minuto è un controllo della revisione, non del giudizio.
+5. La condizione 5 resta letta con il 60% scritto: per le regole la prova resta «no»; il proprietario decide sapendolo.
+6. **Il programma**: uno script piccolo e nuovo (`duecentoventitreesima_chiuso.py`) che costruisce il contesto come `prepara()` con
+   `vault.pannello_aperto(223)` e `vault.ore_aperte(223, ...)`, parte dal 6 gennaio 2025 e chiama **senza cambiarle** le funzioni della 223,
+   della 174 e della 86; scrive solo file `vault_*`; costi come nello sviluppo (limite al tocco) e, accanto, tutto a mercato. Si committa e lo
+   rivede backtest-auditor **prima** di eseguirlo; l'apertura si segna con `vault.segna_apertura(223, ...)` solo allora.
