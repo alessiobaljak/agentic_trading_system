@@ -2,7 +2,7 @@
 
 Una lista sola, corta, con quello che sblocca ogni passo (4 dicembre 2026, punto 3 dell'autocritica: «aspetto invece di spingere»). La
 sessione la tiene aggiornata e la mette davanti al proprietario quando blocca il lavoro e nel riepilogo del lunedì. Mai segreti qui:
-chiavi e identificativi si mandano solo in chat o si mettono solo sulla macchina.
+chiavi e identificativi si danno solo nel modulo sicuro dell'ambiente o si mettono solo sulla macchina, mai in chat.
 
 ## Per accendere il conto vero (F5, tutto il saldo dei future di Binance)
 Prima che il conto vero possa guadagnare servono queste cose sue, in quest'ordine; insieme circa 20 minuti.
@@ -66,6 +66,11 @@ una regola sola per versamenti e prelievi, lo stop dopo un prelievo, il capitale
 la chiave di amministratore di Firebase (problema 54), la prova della chiusura «solo riduzione» sul demo, una revisione sola alla fine.
 
 ## Altre cose aperte
+- **Le due iscrizioni gratuite** (15 dicembre, «faccio punto 1 io»): Coinalyze (storico delle liquidazioni) ed Etherscan (movimenti delle
+  monete verso le borse). Sbloccano le prove 225, 226 e 227, già scritte. Quando le hai, dillo alla sessione: ti mostra un modulo sicuro dove
+  incollarle (mai in chat, mai nel repository).
+- **Il conto vero a gennaio: 300% o 200%** (15 dicembre): sul 2025-2026 F5 al 300% +81% l'anno, discesa −39%, uno stop; al 200% +67%, −17%,
+  nessuno stop (prove 223 e 205).
 - Nessuna spesa per ora (4 dicembre): niente servizi a pagamento.
 - **Canale della macchina per le azioni** (11 dicembre): il blocco di comandi sulla macchina (cartella `/etc/trading-ops`, utente `azioni`,
   chiavi leggibili solo da root). Sblocca i comandi della sessione azioni sulla macchina.

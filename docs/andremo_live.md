@@ -1580,3 +1580,4 @@ il conto vero sei passi, fra cui la parità di F5 e le spese a limite.
 * **15 dicembre, mattina: 207 A accanto a G1 sul periodo chiuso** (aperto per decisione del proprietario dopo la revisione): sul 2025-2026
   G1 da sola +144%, G1 + 20% di monete forti +105% (discesa −14% contro −18%), 207 A da sola −18%. Capito: nel 2025-2026 nessuna compagna
   provata migliora G1 o F5 sul rendimento; tolgono qualche punto di discesa e molti punti di guadagno.
+* **15 dicembre, giro delle 08:17**: raccolta (26 articoli nuovi da 25 fonti su 25); controlli in avanti: niente di nuovo; test su GitHub verdi; battito 07:49; monitor e stato lanciati; scout sulle prove per i dati di Coinalyze ed Etherscan; leva 1 (il codice del conto vero per gennaio) ripartita.
