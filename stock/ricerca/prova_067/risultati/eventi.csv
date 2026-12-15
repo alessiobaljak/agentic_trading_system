@@ -1,0 +1,207 @@
+E,A,n,entra,nome_entra,esce,nome_esce,motivo,esito_evento,gamba_entrata,gamba_uscita
+2016-01-05,2015-12-28,5.0,WLTW,Willis Towers Watson,FOSL,Fossil Group,Willis Holdings merged with Towers Watson and was renamed Willis Towers Watson.,tenuto,valida,motivo non valido per il corto: Willis Holdings merged with Towers Wat
+2016-01-19,2016-01-15,1.0,EXR,Extra Space Storage,ACE,Chubb,ACE Ltd acquired Chubb and retained the CB ticker.,"escluso: E-A = 1 giorno di borsa (l'ordine all'apertura dopo A cade in E, l'uscita e' alla chiusura prima di E)",-,-
+2016-02-01,2016-01-26,4.0,CFG,Citizens,PCP,Precision Castparts Corporation,,tenuto,valida,motivo non valido per il corto: 
+2016-02-01,2016-01-22,6.0,FRT,Federal Realty Investment Trust,BRCM,Broadcom Corporation,,tenuto,valida,motivo non valido per il corto: 
+2016-02-22,2016-02-16,4.0,CXO,Concho Resources,PCL,Plum Creek Timber,Weyerhaeuser acquired Plum Creek Timber.,tenuto,valida,motivo non valido per il corto: Weyerhaeuser acquired Plum Creek Timbe
+2016-03-04,2016-03-01,3.0,AWK,American Water Works,CNX,Consol Energy,,tenuto,valida,motivo non valido per il corto: 
+2016-03-07,2016-03-04,1.0,UDR,UDR,GMCR,Keurig Green Mountain,JAB Holding Company acquired Keurig Green Mountain.,"escluso: E-A = 1 giorno di borsa (l'ordine all'apertura dopo A cade in E, l'uscita e' alla chiusura prima di E)",-,-
+2016-03-30,2016-03-24,3.0,CNC,Centene Corporation,ESV,Ensco,Centene acquired Health Net.,tenuto,valida,motivo non valido per il corto: Centene acquired Health Net.
+2016-03-30,2016-03-24,3.0,HOLX,Hologic,POM,Pepco Holdings,Exelon acquired Pepco.,tenuto,valida,motivo non valido per il corto: Exelon acquired Pepco.
+2016-04-04,2016-03-28,5.0,FL,Foot Locker,CAM,Cameron International,Schlumberger acquired Cameron.,tenuto,valida,motivo non valido per il corto: Schlumberger acquired Cameron.
+2016-04-08,,,UA.C,Under Armour (Class C),,,Under Armour distribution of second class of stock.,"escluso: senza data (nessun riferimento di S&P (spglobal.com, spice-indices.com, spdji))",-,-
+2016-04-18,2016-04-07,7.0,ULTA,Ulta Beauty,THC,Tenet Healthcare,,tenuto,valida,motivo non valido per il corto: 
+2016-04-25,2017-04-19,-248.0,GPN,Global Payments,GME,GameStop,Global Payments acquired Heartland Payment Systems.,escluso: E-A = -248 giorni di borsa (fuori da 1-15),-,-
+2016-05-03,2016-04-26,5.0,AYI,Acuity Brands,ADT,ADT,ADT was acquired by Apollo.,tenuto,valida,motivo non valido per il corto: ADT was acquired by Apollo.
+2016-05-13,2016-05-10,3.0,ALK,Alaska Air Group,SNDK,SanDisk,Sandisk was acquired by Western Digital.,tenuto,valida,motivo non valido per il corto: Sandisk was acquired by Western Digita
+2016-05-18,2016-05-13,3.0,DLR,Digital Realty,TWC,Time Warner Cable,Time Warner Cable was acquired by Charter.,tenuto,valida,motivo non valido per il corto: Time Warner Cable was acquired by Char
+2016-05-23,2016-05-18,3.0,LKQ,LKQ Corporation,ARG,Airgas,Airgas was acquired by Air Liquide.,tenuto,valida,motivo non valido per il corto: Airgas was acquired by Air Liquide.
+2016-05-31,2016-05-24,4.0,AJG,Arthur J. Gallagher & Co.,CCE,Coca-Cola Enterprises,Coca-Cola Enterprises merged with European bottlers.,tenuto,valida,motivo non valido per il corto: Coca-Cola Enterprises merged with Euro
+2016-06-03,2016-05-27,4.0,TDG,TransDigm Group,BXLT,Baxalta,SHPG acquired Baxalta.,tenuto,valida,motivo non valido per il corto: SHPG acquired Baxalta.
+2016-06-22,2016-06-21,1.0,FBHS,Fortune Brands Home & Security,CVC,Cablevision Systems,Cablevision Systems was acquired by Altice.,"escluso: E-A = 1 giorno di borsa (l'ordine all'apertura dopo A cade in E, l'uscita e' alla chiusura prima di E)",-,-
+2016-07-01,2016-06-23,6.0,ALB,Albemarle Corporation,TE,TECO Energy,TECO Energy was acquired by EMA.,tenuto,valida,motivo non valido per il corto: TECO Energy was acquired by EMA.
+2016-07-01,2016-06-29,2.0,LNT,Alliant Energy Corp,GAS,AGL Resources,AGL Resources was acquired by Southern Company.,tenuto,valida,motivo non valido per il corto: AGL Resources was acquired by Southern
+2016-07-05,2016-06-23,7.0,FTV,Fortive Corp,CPGX,Columbia Pipeline Group,CPGX was acquired by TRP.,tenuto,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa n,motivo non valido per il corto: CPGX was acquired by TRP.
+2016-09-06,2016-08-25,7.0,MTD,Mettler Toledo,TYC,Tyco International,TYC acquired JCI and retained JCI ticker.,tenuto,valida,motivo non valido per il corto: TYC acquired JCI and retained JCI tick
+2016-09-08,2016-08-31,5.0,CHTR,Charter Communications,EMC,EMC Corporation,Dell acquired EMC.,tenuto,valida,motivo non valido per il corto: Dell acquired EMC.
+2016-09-22,2016-09-10,9.0,COO,The Cooper Companies,HOT,Starwood Hotels and Resorts,MAR acquired Starwood Hotels,tenuto,valida,motivo non valido per il corto: MAR acquired Starwood Hotels
+2016-09-30,2016-09-27,3.0,COTY,Coty,DO,Diamond Offshore Drilling,Siris Capital Group acquired Polycom.,tenuto,valida,motivo non valido per il corto: Siris Capital Group acquired Polycom.
+2016-11-01,,,ARNC,Arconic,AA,Alcoa,Alcoa completed the corporate spin-off off Arconic.,escluso: senza data (nessun riferimento),-,-
+2016-12-02,2016-11-29,3.0,EVHC,Envision Healthcare,LM,Legg Mason,Market capitalization changes.,tenuto,valida,valida
+2016-12-02,2016-11-29,3.0,MAA,Mid-America Apartments,OI,Owens-Illinois,Market capitalization changes.,tenuto,valida,"simbolo riusato: nome Alpaca ['O-I Glass, Inc.'] senza «owensillinois»"
+2017-01-05,2017-01-03,2.0,IDXX,Idexx Laboratories,STJ,St Jude Medical,Abbott Laboratories acquired St. Jude Medical.,tenuto,valida,motivo non valido per il corto: Abbott Laboratories acquired St. Jude 
+2017-02-28,2017-02-23,3.0,INCY,Incyte,SE,Spectra Energy,SE was acquired by ENB,tenuto,valida,motivo non valido per il corto: SE was acquired by ENB
+2017-03-01,2017-02-23,4.0,CBOE,Cboe Holdings,PBI,Pitney Bowes,CBOE acquired BATS.,tenuto,valida,motivo non valido per il corto: CBOE acquired BATS.
+2017-03-02,2017-02-23,5.0,REG,Regency Centers,ENDP,Endo International,Regency Centers acquired EQY.,tenuto,valida,motivo non valido per il corto: Regency Centers acquired EQY.
+2017-03-13,2017-03-06,5.0,DISH,Dish Network,LLTC,Linear Technology,Analog Devices acquired Linear Technology.,tenuto,valida,motivo non valido per il corto: Analog Devices acquired Linear Technol
+2017-03-16,2017-03-13,3.0,SNPS,Synopsys,HAR,Harman International,Samsung Electronics acquired Harman International Industries.,tenuto,valida,motivo non valido per il corto: Samsung Electronics acquired Harman In
+2017-03-20,2017-03-10,6.0,AMD,Advanced Micro Devices,URBN,Urban Outfitters,Market capitalization changes.,tenuto,valida,valida
+2017-03-20,2017-03-10,6.0,ARE,Alexandria Real Estate Equities,FSLR,First Solar,Market capitalization changes.,tenuto,valida,valida
+2017-03-20,2017-03-10,6.0,RJF,Raymond James Financial,FTR,Frontier Communications,Market capitalization changes.,tenuto,valida,valida
+2017-04-04,2017-03-28,5.0,DXC,DXC Technology,SWN,Southwestern Energy,"HPE completed the corporate spin-off of Everett, merged with CSC to form DXC Technology.",tenuto,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa n,motivo non valido per il corto: HPE completed the corporate spin-off o
+2017-04-05,2017-03-29,5.0,IT,Gartner,DNB,Dun & Bradstreet,Gartner acquired CEB.,tenuto,valida,motivo non valido per il corto: Gartner acquired CEB.
+2017-06-02,2017-05-24,6.0,INFO,IHS Markit,TGNA,Tegna,TGNA completed the corporate spin-off of Cars.com.,tenuto,simbolo riusato: nome Alpaca ['Harbor PanAgora Dynamic Large Cap Core ,motivo non valido per il corto: TGNA completed the corporate spin-off 
+2017-06-19,2017-06-09,6.0,ALGN,Align Technology,TDC,Teradata,Market capitalization changes.,tenuto,valida,valida
+2017-06-19,2017-06-09,6.0,ANSS,Ansys,R,Ryder System,Market capitalization changes.,tenuto,simbolo riusato: nome Alpaca ['Leverage Shares 1X Short Anthropic Dail,valida
+2017-06-19,2017-06-09,6.0,HLT,Hilton,YHOO,Yahoo!,Verizon acquired Yahoo operations; remainder of Yahoo became Altaba.,tenuto,valida,motivo non valido per il corto: Verizon acquired Yahoo operations; rem
+2017-06-19,2017-06-12,5.0,RE,Everest Re,MJN,Mead Johnson,Reckitt Benckiser acquired Mead Johnson Nutrition.,tenuto,valida,motivo non valido per il corto: Reckitt Benckiser acquired Mead Johnso
+2017-07-07,,,BKR,Baker Hughes,BHI,Baker Hughes,Baker Hughes merged with GE Oil & Gas to form a new company.,"escluso: senza data (nessun riferimento di S&P (spglobal.com, spice-indices.com, spdji))",-,-
+2017-07-26,2017-07-19,5.0,AOS,A. O. Smith,BBBY,Bed Bath & Beyond,Market capitalization changes.,tenuto,valida,valida
+2017-07-26,2017-07-19,5.0,DRE,Duke Realty,RIG,Transocean,Market capitalization changes.,tenuto,valida,valida
+2017-07-26,2017-07-19,5.0,MGM,MGM Resorts International,RAI,Reynolds American,British American Tobacco (NYSE MKT:BTI) acquired Reynolds American.,tenuto,valida,motivo non valido per il corto: British American Tobacco (NYSE MKT:BTI
+2017-07-26,2017-07-19,5.0,PKG,Packaging Corporation of America,MUR,Murphy Oil,Market capitalization changes.,tenuto,valida,valida
+2017-07-26,2017-07-19,5.0,RMD,ResMed,MNK,Mallinckrodt,Market capitalization changes.,tenuto,valida,valida
+2017-08-08,2017-07-31,6.0,BHF,Brighthouse Financial,AN,AutoNation,MetLife completed the corporate spin-off of Brighthouse Financial.,tenuto,simbolo riusato o storia insufficiente: vuoto di 109 giorni di borsa n,motivo non valido per il corto: MetLife completed the corporate spin-o
+2017-08-29,2017-08-24,3.0,Q,QuintilesIMS,WFM,Whole Foods Market,Amazon acquired Whole Foods Market.,tenuto,"simbolo riusato: nome Alpaca ['Qnity Electronics, Inc.'] senza «quinti",motivo non valido per il corto: Amazon acquired Whole Foods Market.
+2017-09-01,2017-08-24,6.0,DWDP,DuPont,DOW,Dow Chemical Company,The Dow Chemical Company renamed to DowDuPont Inc.,tenuto,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa n,motivo non valido per il corto: The Dow Chemical Company renamed to Do
+2017-09-01,2017-08-24,6.0,SBAC,SBA Communications,DD,DuPont,The Dow Chemical Company acquired DuPont.,tenuto,valida,motivo non valido per il corto: The Dow Chemical Company acquired DuPo
+2017-09-18,2017-08-24,16.0,CDNS,Cadence Design Systems,SPLS,Staples,Sycamore Partners acquired Staples.,escluso: E-A = 16 giorni di borsa (fuori da 1-15),-,-
+2017-10-13,2017-10-04,7.0,NCLH,Norwegian Cruise Line Holdings,LVLT,Level 3 Communications,CenturyLink acquired Level 3 Communications.,tenuto,valida,motivo non valido per il corto: CenturyLink acquired Level 3 Communica
+2017-11-15,,,IQV,IQVIA,Q,QuintilesIMS,QuintilesIMS changed its name to IQVIA and ticker symbol from Q to IQV.,"escluso: senza data (nessun riferimento di S&P (spglobal.com, spice-indices.com, spdji))",-,-
+2018-01-03,2017-12-28,3.0,HII,Huntington Ingalls Industries,BCR,CR Bard,Becton Dickinson acquired CR Bard.,tenuto,valida,motivo non valido per il corto: Becton Dickinson acquired CR Bard.
+2018-03-07,2018-03-02,3.0,IPGP,IPG Photonics,SNI,Scripps Networks Interactive,Discovery Communications acquired Scripps Networks Interactive.,tenuto,valida,motivo non valido per il corto: Discovery Communications acquired Scri
+2018-03-19,2018-03-09,6.0,NKTR,Nektar Therapeutics,CHK,Chesapeake Energy,Market capitalization changes.,tenuto,valida,valida
+2018-03-19,2018-03-09,6.0,SIVB,SVB Financial Group,PDCO,Patterson Companies,Market capitalization changes.,tenuto,valida,valida
+2018-03-19,2018-03-09,6.0,TTWO,Take-Two Interactive,SIG,Signet Jewelers,Market capitalization changes.,tenuto,valida,valida
+2018-04-04,2018-03-28,4.0,MSCI,MSCI,CSRA,CSRA,General Dynamics acquired CSRA.,tenuto,valida,motivo non valido per il corto: General Dynamics acquired CSRA.
+2018-05-31,2018-05-25,3.0,ABMD,Abiomed,WYN,Wyndham Worldwide,Wyndham Worldwide completed the corporate spin-off of Wyndham Hotels & Resorts.,tenuto,valida,motivo non valido per il corto: Wyndham Worldwide completed the corpor
+2018-06-05,2018-05-31,3.0,EVRG,Evergy,NAVI,Navient,Westar Energy acquired Great Plains Energy and changed name to Evergy.,tenuto,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa n,motivo non valido per il corto: Westar Energy acquired Great Plains En
+2018-06-07,2018-06-04,3.0,TWTR,Twitter,MON,Monsanto,Bayer acquired Monsanto.,tenuto,valida,motivo non valido per il corto: Bayer acquired Monsanto.
+2018-06-18,2018-06-08,6.0,BR,Broadridge Financial Solutions,RRC,Range Resources,Market capitalization changes.,tenuto,valida,valida
+2018-06-18,2018-06-08,6.0,HFC,HollyFrontier,AYI,Acuity Brands,Market capitalization changes.,tenuto,valida,valida
+2018-06-20,2018-06-15,3.0,FLT,FleetCor Technologies,TWX,Time Warner,AT&T acquired Time Warner.,tenuto,valida,motivo non valido per il corto: AT&T acquired Time Warner.
+2018-07-02,2018-06-25,5.0,CPRT,Copart,DPS,Dr Pepper Snapple Group,DPS was acquired by Keurig Green Mountain.,tenuto,valida,motivo non valido per il corto: DPS was acquired by Keurig Green Mount
+2018-08-28,2018-08-23,3.0,ANET,Arista Networks,GGP,GGP Inc.,GGP was acquired by Brookfield Property Partners.,tenuto,valida,motivo non valido per il corto: GGP was acquired by Brookfield Propert
+2018-09-14,2018-09-11,3.0,WCG,WellCare,XL,XL Group,XL was acquired by Axa.,tenuto,valida,motivo non valido per il corto: XL was acquired by Axa.
+2018-10-01,2018-09-25,4.0,ROL,Rollins,ANDV,Andeavor,ANDV was acquired by Marathon Petroleum.,tenuto,valida,motivo non valido per il corto: ANDV was acquired by Marathon Petroleu
+2018-10-11,2018-10-04,5.0,FTNT,Fortinet,EVHC,Envision Healthcare,EVHC was acquired by KKR.,tenuto,valida,motivo non valido per il corto: EVHC was acquired by KKR.
+2018-11-06,2018-10-30,5.0,KEYS,Keysight,CA,CA Technologies,CA was acquired by Broadcom.,tenuto,valida,motivo non valido per il corto: CA was acquired by Broadcom.
+2018-11-13,2018-11-07,4.0,JKHY,Jack Henry & Associates,EQT,EQT Corporation,EQT completed the corporate spin-off of ETRN.,tenuto,valida,motivo non valido per il corto: EQT completed the corporate spin-off o
+2018-12-03,2018-11-26,5.0,FANG,Diamondback Energy,SRCL,Stericycle,Market capitalization changes.,tenuto,valida,valida
+2018-12-03,2018-11-26,5.0,LW,Lamb Weston,COL,Rockwell Collins,UTX acquired Rockwell Collins.,tenuto,valida,motivo non valido per il corto: UTX acquired Rockwell Collins.
+2018-12-03,2018-11-26,5.0,MXIM,Maxim Integrated,AET,Aetna,CVS acquired Aetna.,tenuto,valida,motivo non valido per il corto: CVS acquired Aetna.
+2018-12-24,2018-12-27,-2.0,CE,Celanese,ESRX,Express Scripts,Cigna acquired Express Scripts.,escluso: E-A = -2 giorni di borsa (fuori da 1-15),-,-
+2019-01-02,2018-12-27,3.0,FRC,First Republic Bank,SCG,SCANA,Dominion Energy acquired SCANA.,tenuto,valida,motivo non valido per il corto: Dominion Energy acquired SCANA.
+2019-01-18,2019-01-15,3.0,TFX,Teleflex,PCG,Pacific Gas & Electric Company,Pacific Gas & Electric Company filed for bankruptcy.,tenuto,valida,motivo non valido per il corto: Pacific Gas & Electric Company filed f
+2019-02-15,2019-02-08,5.0,ATO,Atmos Energy,NFX,Newfield Exploration,Encana acquired Newfield Exploration.,tenuto,valida,motivo non valido per il corto: Encana acquired Newfield Exploration.
+2019-02-27,2019-02-21,4.0,WAB,Wabtec,GT,The Goodyear Tire & Rubber Company,Wabtec acquired GE transportation business,tenuto,valida,motivo non valido per il corto: Wabtec acquired GE transportation busi
+2019-03-19,2019-03-14,3.0,FOX,Fox Corporation,,,Fox Corporation was added following its spin-off from 21st Century Fox.,tenuto,valida,gamba assente nella riga
+2019-03-19,2019-03-14,3.0,FOXA,Fox Corporation,,,Fox Corporation was added following its spin-off from 21st Century Fox.,tenuto,valida,gamba assente nella riga
+2019-03-20,2019-03-14,4.0,,,TFCF,21st Century Fox,21st Century Fox's Class B shares changed ticker from FOX to TFCF effective March 19; the ,tenuto,gamba assente nella riga,motivo non valido per il corto: 21st Century Fox's Class B shares chan
+2019-03-20,2019-03-14,4.0,,,TFCFA,21st Century Fox,21st Century Fox's Class A shares changed ticker from FOXA to TFCFA effective March 19; th,tenuto,gamba assente nella riga,motivo non valido per il corto: 21st Century Fox's Class A shares chan
+2019-04-02,2019-03-26,5.0,DOW,Dow,BHF,Brighthouse Financial,DowDuPont completed the corporate spin-off of Dow Inc.,tenuto,valida,motivo non valido per il corto: DowDuPont completed the corporate spin
+2019-06-03,2019-05-28,4.0,CTVA,Corteva,FLR,Fluor Corporation,DowDuPont completed the corporate spin-off of Corteva.,tenuto,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa n,motivo non valido per il corto: DowDuPont completed the corporate spin
+2019-06-03,2019-05-28,4.0,DD,DuPont,DWDP,DuPont,DWDP changed to DD after spinning off Corteva.,tenuto,valida,motivo non valido per il corto: DWDP changed to DD after spinning off 
+2019-06-07,2019-06-03,4.0,BMS,Bemis,MAT,Mattel,Merger of Bemis and Amcor; Bemis was the surviving entity.,tenuto,valida,motivo non valido per il corto: Merger of Bemis and Amcor; Bemis was t
+2019-06-11,2019-06-03,6.0,AMCR,Amcor,BMS,Bemis,BMS changed to AMCR post merger with Amcor; subsequently renamed to Amcor.,tenuto,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa n,motivo non valido per il corto: BMS changed to AMCR post merger with A
+2019-07-01,2019-06-24,5.0,MKTX,MarketAxess,LLL,L3 Technologies,L3 was acquired by Harris Corporation.,tenuto,valida,motivo non valido per il corto: L3 was acquired by Harris Corporation.
+2019-07-15,2019-07-09,4.0,TMUS,T-Mobile US,RHT,Red Hat,IBM acquired Red Hat.,tenuto,valida,motivo non valido per il corto: IBM acquired Red Hat.
+2019-08-09,2019-08-01,6.0,IEX,IDEX Corporation,FL,Foot Locker,Market capitalization changes.,tenuto,valida,valida
+2019-08-09,2019-08-01,6.0,LDOS,Leidos,APC,Anadarko Petroleum,Occidental Petroleum acquired Anadarko Petroleum.,tenuto,valida,motivo non valido per il corto: Occidental Petroleum acquired Anadarko
+2019-09-23,2019-09-17,4.0,CDW,CDW,TSS,TSYS,Global Payments acquired TSS.,tenuto,valida,motivo non valido per il corto: Global Payments acquired TSS.
+2019-09-26,2019-09-20,4.0,NVR,NVR,JEF,Jefferies Financial Group,SPB completed the corporate spin-off of Jefferies Financial Group.,tenuto,valida,motivo non valido per il corto: SPB completed the corporate spin-off o
+2019-10-03,2019-09-20,9.0,LVS,Las Vegas Sands,NKTR,Nektar Therapeutics,Market capitalization changes.,tenuto,valida,valida
+2019-11-21,2019-11-18,3.0,NOW,ServiceNow,CELG,Celgene,Bristol-Myers Squibb acquired Celgene.,tenuto,valida,motivo non valido per il corto: Bristol-Myers Squibb acquired Celgene.
+2019-12-05,2019-11-27,5.0,WRB,W. R. Berkley Corporation,VIAB,Viacom,CBS acquired Viacom to form ViacomCBS.,tenuto,valida,motivo non valido per il corto: CBS acquired Viacom to form ViacomCBS.
+2019-12-09,2019-12-02,5.0,ODFL,Old Dominion Freight Line,STI,SunTrust Banks,BB&T acquired SunTrust to form Truist Financial.,tenuto,valida,motivo non valido per il corto: BB&T acquired SunTrust to form Truist 
+2019-12-23,2019-12-13,6.0,LYV,Live Nation Entertainment,AMG,Affiliated Managers Group,Market capitalization changes.,tenuto,valida,valida
+2019-12-23,2019-12-13,6.0,STE,Steris,MAC,Macerich,Market capitalization changes.,tenuto,valida,valida
+2019-12-23,2019-12-13,6.0,ZBRA,Zebra Technologies,TRIP,TripAdvisor,Market capitalization changes.,tenuto,valida,valida
+2020-01-28,2020-01-22,4.0,PAYC,Paycom,WCG,WellCare,Centene acquired Wellcare.,tenuto,valida,motivo non valido per il corto: Centene acquired Wellcare.
+2020-03-03,2020-02-27,3.0,IR,Ingersoll Rand,XEC,Cimarex Energy,Gardner Denver acquired Ingersoll Rand's industrial businesses then changed its name to th,tenuto,valida,motivo non valido per il corto: Gardner Denver acquired Ingersoll Rand
+2020-04-01,,,HWM,Howmet Aerospace,ARNC,Arconic,Arconic separated into 2 companies - Howmet remained in the index.,"escluso: senza data (nessun riferimento di S&P (spglobal.com, spice-indices.com, spdji))",-,-
+2020-04-03,2020-03-31,3.0,CARR,Carrier,,,United Technologies completed the corporate spin-off of Otis and Carrier and acquired Rayt,tenuto,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa n,gamba assente nella riga
+2020-04-03,2020-03-31,3.0,OTIS,Otis Worldwide,,,United Technologies corporate spin-off of Otis and Carrier and acquired Raytheon Company.,tenuto,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa n,gamba assente nella riga
+2020-04-06,2020-03-31,4.0,,,M,Macy's,Market capitalization changes.,tenuto,gamba assente nella riga,valida
+2020-04-06,2020-03-31,4.0,,,RTN,Raytheon Company,United Technologies corporate spin-off of Otis and Carrier and acquired Raytheon Company.,tenuto,gamba assente nella riga,motivo non valido per il corto: United Technologies corporate spin-off
+2020-05-12,2020-05-06,4.0,DPZ,Domino's Pizza,CPRI,Capri Holdings,Market capitalization changes.,tenuto,valida,valida
+2020-05-12,2020-05-06,4.0,DXCM,Dexcom,AGN,Allergan,Allergan was acquired by AbbVie.,tenuto,valida,motivo non valido per il corto: Allergan was acquired by AbbVie.
+2020-05-22,2020-05-18,4.0,WST,West Pharmaceutical Services,HP,Helmerich & Payne,Market capitalization changes.,tenuto,valida,valida
+2020-06-22,2020-06-12,6.0,BIO,Bio-Rad Laboratories,ADS,Alliance Data Systems,Market capitalization changes.,tenuto,valida,valida
+2020-06-22,2020-06-12,6.0,TDY,Teledyne,HOG,Harley-Davidson,Market capitalization changes.,tenuto,valida,valida
+2020-06-22,2020-06-12,6.0,TYL,Tyler Technologies,JWN,Nordstrom,Market capitalization changes.,tenuto,valida,valida
+2020-09-21,2020-09-04,10.0,CTLT,Catalent,KSS,Kohl's,Market capitalization changes.,tenuto,valida,valida
+2020-09-21,2020-09-04,10.0,ETSY,Etsy,HRB,H&R Block,Market capitalization changes.,tenuto,valida,valida
+2020-09-21,2020-09-04,10.0,TER,Teradyne,COTY,Coty,Market capitalization changes.,tenuto,valida,valida
+2020-10-07,2020-10-01,4.0,POOL,Pool Corporation,ETFC,E-Trade,Morgan Stanley acquired E*Trade.,tenuto,valida,motivo non valido per il corto: Morgan Stanley acquired E*Trade.
+2020-10-09,2020-10-05,4.0,VNT,Vontier,,,Fortive completed the corporate spin-off of Vontier.,tenuto,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa n,gamba assente nella riga
+2020-10-12,2020-10-05,5.0,,,NBL,Noble Energy,Chevron acquired Noble Energy.,tenuto,gamba assente nella riga,motivo non valido per il corto: Chevron acquired Noble Energy.
+2020-12-21,2020-12-11,6.0,TSLA,Tesla,AIV,Aimco,Aimco completed the corporate spin-off of Apartment Income REIT.,tenuto,valida,motivo non valido per il corto: Aimco completed the corporate spin-off
+2021-01-07,2020-12-30,5.0,ENPH,Enphase Energy,TIF,Tiffany & Co,LVMH Moet Hennessy-Louis Vuitton SE acquired Tiffany & Co.,tenuto,valida,motivo non valido per il corto: LVMH Moet Hennessy-Louis Vuitton SE ac
+2021-01-21,2021-01-15,3.0,TRMB,Trimble,CXO,Concho Resources,ConocoPhillips acquired Concho Resources.,tenuto,valida,motivo non valido per il corto: ConocoPhillips acquired Concho Resourc
+2021-02-12,2021-02-08,4.0,MPWR,Monolithic Power Systems,FTI,TechnipFMC,Corporate spin-off of Technip Energies.,tenuto,valida,motivo non valido per il corto: Corporate spin-off of Technip Energies
+2021-03-22,2021-03-12,6.0,CZR,Caesars Entertainment,VNT,Vontier,Market capitalization changes.,tenuto,valida,simbolo riusato o storia insufficiente: vuoto di 14 giorni di borsa ne
+2021-03-22,2021-03-12,6.0,GNRC,Generac Holdings,XRX,Xerox,Market capitalization changes.,tenuto,valida,valida
+2021-03-22,2021-03-12,6.0,NXPI,NXP,FLS,Flowserve,Market capitalization changes.,tenuto,valida,valida
+2021-03-22,2021-03-12,6.0,PENN,Penn National Gaming,SLG,SL Green Realty,Market capitalization changes.,tenuto,valida,valida
+2021-04-20,2021-04-15,3.0,PTC,PTC,VAR,Varian Medical Systems,Siemens Healthineers acquired Varian Medical Systems.,tenuto,valida,motivo non valido per il corto: Siemens Healthineers acquired Varian M
+2021-05-14,2021-05-10,4.0,CRL,Charles River Laboratories,FLIR,FLIR Systems,Teledyne Technologies acquired FLIR Systems.,tenuto,valida,motivo non valido per il corto: Teledyne Technologies acquired FLIR Sy
+2021-06-03,2022-01-26,-164.0,OGN,Organon & Co.,,,Merck completed the corporate spin-off of Organon.,escluso: E-A = -164 giorni di borsa (fuori da 1-15),-,-
+2021-06-04,2022-01-26,-163.0,,,HFC,HollyFrontier,Market capitalization changes.,escluso: E-A = -163 giorni di borsa (fuori da 1-15),-,-
+2021-07-21,2021-07-15,4.0,MRNA,Moderna,ALXN,Alexion Pharmaceuticals,AstraZeneca acquired Alexion Pharmaceuticals.,tenuto,valida,motivo non valido per il corto: AstraZeneca acquired Alexion Pharmaceu
+2021-08-30,2021-08-24,4.0,TECH,Bio-Techne,MXIM,Maxim Integrated,Analog Devices acquired Maxim Integrated Products.,tenuto,valida,motivo non valido per il corto: Analog Devices acquired Maxim Integrat
+2021-09-20,2021-09-03,10.0,BRO,Brown & Brown,NOV,Nov,Market capitalization changes.,tenuto,valida,valida
+2021-09-20,2021-09-03,10.0,CDAY,Ceridian,UNM,Unum,Market capitalization changes.,tenuto,valida,valida
+2021-09-20,2021-09-03,10.0,MTCH,Match Group,PRGO,Perrigo,Market capitalization changes.,tenuto,valida,valida
+2021-12-14,2021-12-07,5.0,EPAM,EPAM Systems,KSU,Kansas City Southern,Canadian Pacific acquired Kansas City Southern.,tenuto,valida,motivo non valido per il corto: Canadian Pacific acquired Kansas City 
+2021-12-20,2021-12-03,11.0,FDS,FactSet,WU,Western Union,Market capitalization changes.,tenuto,valida,valida
+2021-12-20,2021-12-03,11.0,SBNY,Signature Bank,LEG,Leggett & Platt,Market capitalization changes.,tenuto,valida,valida
+2021-12-20,2021-12-03,11.0,SEDG,SolarEdge,HBI,Hanesbrands,Market capitalization changes.,tenuto,valida,valida
+2022-01-10,,,WTW,Willis Towers Watson,WLTW,Willis Towers Watson,Willis Towers Watson changed its ticker symbol from WLTW to WTW.,"escluso: senza data (nessun riferimento di S&P (spglobal.com, spice-indices.com, spdji))",-,-
+2022-02-02,2022-01-26,5.0,CEG,Constellation Energy,,,Exelon completed the corporate spin-off of Constellation Energy.,tenuto,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa n,gamba assente nella riga
+2022-02-03,2022-01-26,6.0,,,GPS,Gap,Market capitalization changes.,tenuto,gamba assente nella riga,valida
+2022-02-15,2022-02-10,3.0,NDSN,Nordson Corporation,XLNX,Xilinx,Advanced Micro Devices acquired Xilinx.,tenuto,valida,motivo non valido per il corto: Advanced Micro Devices acquired Xilinx
+2022-03-02,2022-02-25,3.0,MOH,Molina Healthcare,INFO,IHS Markit,S&P Global acquired IHS Markit.,tenuto,valida,motivo non valido per il corto: S&P Global acquired IHS Markit.
+2022-04-04,2022-03-29,4.0,CPT,Camden Property Trust,PBCT,People's United Financial,M&T Bank acquired People's United Financial.,tenuto,valida,motivo non valido per il corto: M&T Bank acquired People's United Fina
+2022-04-11,2022-04-07,2.0,,,DISCK,"Discovery, Inc.",WarnerMedia and Discovery merged to create Warner Bros. Discovery.,tenuto,gamba assente nella riga,motivo non valido per il corto: WarnerMedia and Discovery merged to cr
+2022-04-11,2022-04-07,2.0,WBD,Warner Bros. Discovery,DISCA,"Discovery, Inc.",WarnerMedia and Discovery merged to create Warner Bros. Discovery.,tenuto,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa n,motivo non valido per il corto: WarnerMedia and Discovery merged to cr
+2022-06-08,2022-06-03,3.0,VICI,Vici Properties,CERN,Cerner,Oracle acquired Cerner.,tenuto,valida,motivo non valido per il corto: Oracle acquired Cerner.
+2022-06-21,2022-06-03,11.0,,,UA,Under Armour (Class C),Market capitalization changes.,tenuto,gamba assente nella riga,valida
+2022-06-21,2022-06-03,11.0,KDP,Keurig Dr Pepper,UAA,Under Armour (Class A),Market capitalization changes.,tenuto,valida,valida
+2022-06-21,2022-06-03,11.0,ON,ON Semiconductor,IPGP,IPG Photonics,Market capitalization changes.,tenuto,valida,valida
+2022-09-19,2022-09-02,10.0,CSGP,CoStar Group,PVH,PVH,Market capitalization changes.,tenuto,valida,valida
+2022-09-19,2022-09-02,10.0,INVH,Invitation Homes,PENN,Penn Entertainment,Market capitalization changes.,tenuto,valida,valida
+2022-10-03,2022-09-23,6.0,EQT,EQT Corporation,DRE,Duke Realty,Prologis acquired Duke Realty.,tenuto,valida,motivo non valido per il corto: Prologis acquired Duke Realty.
+2022-10-03,2022-09-23,6.0,PCG,PG&E,CTXS,Citrix Systems,Vista Equity Partners acquired Citrix Systems.,tenuto,valida,motivo non valido per il corto: Vista Equity Partners acquired Citrix 
+2022-10-12,2022-10-06,4.0,TRGP,Targa Resources,NLSN,Nielsen Holdings,Elliott Investment Management acquired Nielsen Holdings.,tenuto,valida,motivo non valido per il corto: Elliott Investment Management acquired
+2022-11-01,2022-10-27,3.0,ACGL,Arch Capital Group,TWTR,Twitter,Elon Musk acquired Twitter.,tenuto,valida,motivo non valido per il corto: Elon Musk acquired Twitter.
+2022-12-15,2022-12-12,3.0,MBC,MasterBrand,,,Fortune Brands Home & Security completed the corporate spin-off of MasterBrand.,tenuto,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa n,gamba assente nella riga
+2022-12-19,2022-12-12,5.0,,,MBC,MasterBrand,Market capitalization changes.,tenuto,gamba assente nella riga,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa n
+2022-12-19,2022-12-12,5.0,FSLR,First Solar,FBHS,Fortune Brands Home & Security,Market capitalization changes.,tenuto,valida,valida
+2022-12-22,2022-12-19,3.0,STLD,Steel Dynamics,ABMD,Abiomed,Johnson & Johnson acquired Abiomed.,tenuto,valida,motivo non valido per il corto: Johnson & Johnson acquired Abiomed.
+2023-01-04,2022-12-28,4.0,GEHC,GE HealthCare,,,General Electric completed the corporate spin-off of GE HealthCare.,tenuto,simbolo riusato o storia insufficiente: vuoto di 111 giorni di borsa n,gamba assente nella riga
+2023-01-05,2022-12-28,5.0,,,VNO,Vornado Realty Trust,Market capitalization changes.,tenuto,gamba assente nella riga,valida
+2023-03-15,2023-03-13,2.0,BG,Bunge Global,SBNY,Signature Bank,The FDIC placed Signature Bank into FDIC Receivership.,tenuto,valida,motivo non valido per il corto: The FDIC placed Signature Bank into FD
+2023-03-15,2023-03-10,3.0,PODD,Insulet,SIVB,SVB Financial Group,"The FDIC placed SVB's main subsidiary, Silicon Valley Bank, into receivership.",tenuto,valida,"motivo non valido per il corto: The FDIC placed SVB's main subsidiary,"
+2023-03-20,2023-03-03,11.0,FICO,Fair Isaac,LUMN,Lumen Technologies,Market capitalization changes.,tenuto,valida,valida
+2023-05-04,2023-05-01,3.0,AXON,Axon Enterprise,FRC,First Republic Bank,The Federal Deposit Insurance Corporation (FDIC) placed First Republic Bank into receivers,tenuto,valida,motivo non valido per il corto: The Federal Deposit Insurance Corporat
+2023-06-20,2023-06-02,11.0,PANW,Palo Alto Networks,DISH,Dish Network,Market capitalization changes.,tenuto,valida,valida
+2023-08-25,2023-08-21,4.0,KVUE,Kenvue,AAP,Advance Auto Parts,Johnson & Johnson offered to exchange the shares of Kenvue held for shares of Johnson & Jo,tenuto,simbolo riusato o storia insufficiente: vuoto di 45 giorni di borsa ne,motivo non valido per il corto: Johnson & Johnson offered to exchange 
+2023-09-18,,,ABNB,Airbnb,NWL,Newell Brands,Market capitalization changes.,escluso: senza data (riferimento di S&P senza |date= leggibile),-,-
+2023-09-18,,,BX,Blackstone,LNC,Lincoln National Corporation,Market capitalization changes.,escluso: senza data (riferimento di S&P senza |date= leggibile),-,-
+2023-10-02,2023-09-28,2.0,VLTO,Veralto,,,Danaher Corporation completed the corporate spin-off of Veralto.,tenuto,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa n,gamba assente nella riga
+2023-10-03,2023-09-28,3.0,,,DXC,DXC Technology,Market capitalization changes.,tenuto,gamba assente nella riga,valida
+2023-10-18,2023-10-13,3.0,HUBB,Hubbell,OGN,Organon & Co.,Market capitalization changes.,tenuto,valida,valida
+2023-10-18,2023-10-13,3.0,LULU,Lululemon Athletica,ATVI,Activision Blizzard,Acquisition of Activision Blizzard by Microsoft.,tenuto,valida,motivo non valido per il corto: Acquisition of Activision Blizzard by 
+2023-12-18,2023-12-01,11.0,BLDR,Builders FirstSource,SEDG,SolarEdge,Market capitalization changes.,tenuto,valida,valida
+2023-12-18,2023-12-01,11.0,JBL,Jabil,ALK,Alaska Air Group,Market capitalization changes.,tenuto,valida,valida
+2023-12-18,2023-12-01,11.0,UBER,Uber,SEE,Sealed Air,Market capitalization changes.,tenuto,valida,valida
+2024-03-18,2024-03-01,11.0,DECK,Deckers Brands,ZION,Zions Bancorporation,Market capitalization changes.,tenuto,valida,valida
+2024-03-18,2024-03-01,11.0,SMCI,Supermicro,WHR,Whirlpool Corporation,Market capitalization changes.,tenuto,valida,valida
+2024-04-01,2024-03-27,2.0,SOLV,Solventum,,,3M completed the corporate spin-off of Solventum.,tenuto,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa n,gamba assente nella riga
+2024-04-02,2024-03-27,3.0,GEV,GE Vernova,,,General Electric completed the corporate spin-off of GE Vernova.,tenuto,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa n,gamba assente nella riga
+2024-04-03,2024-03-27,4.0,,,VFC,VF Corporation,Market capitalization changes.,tenuto,gamba assente nella riga,valida
+2024-04-03,2024-03-27,4.0,,,XRAY,Dentsply Sirona,Market capitalization changes.,tenuto,gamba assente nella riga,valida
+2024-05-08,2024-05-03,3.0,VST,Vistra,PXD,Pioneer Natural Resources,ExxonMobil acquired Pioneer Natural Resources.,tenuto,valida,motivo non valido per il corto: ExxonMobil acquired Pioneer Natural Re
+2024-06-24,2024-06-07,10.0,CRWD,CrowdStrike,CMA,Comerica,Market capitalization changes.,tenuto,valida,valida
+2024-06-24,2024-06-07,10.0,GDDY,GoDaddy,ILMN,"Illumina, Inc.",Market capitalization changes.,tenuto,valida,valida
+2024-06-24,2024-06-07,10.0,KKR,KKR,RHI,Robert Half,Market capitalization changes.,tenuto,valida,valida
+2024-09-23,2024-09-06,11.0,DELL,Dell Technologies,ETSY,Etsy,Market capitalization changes.,tenuto,valida,valida
+2024-09-23,2024-09-06,11.0,ERIE,Erie Indemnity,BIO,Bio-Rad Laboratories,Market capitalization changes.,tenuto,valida,valida
+2024-09-23,2024-09-06,11.0,PLTR,Palantir Technologies,AAL,American Airlines Group,Market capitalization changes.,tenuto,valida,valida
+2024-09-30,2024-09-24,4.0,AMTM,Amentum,,,Jacobs Solutions completed the corporate spin-off of its Critical Mission Solutions and Cy,tenuto,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa n,gamba assente nella riga
+2024-10-01,2024-09-24,5.0,,,BBWI,"Bath & Body Works, Inc.",Market capitalization changes.,tenuto,gamba assente nella riga,valida
+2024-11-26,2024-11-21,3.0,TPL,Texas Pacific Land Corporation,MRO,Marathon Oil,ConocoPhillips acquired Marathon Oil.,tenuto,valida,motivo non valido per il corto: ConocoPhillips acquired Marathon Oil.
+2024-12-23,2024-12-06,11.0,APO,Apollo Global Management,QRVO,Qorvo,Market capitalization changes.,tenuto,valida,valida
+2024-12-23,2024-12-18,3.0,LII,Lennox International,CTLT,Catalent,Novo Holdings A/S acquired Catalent.,tenuto,valida,motivo non valido per il corto: Novo Holdings A/S acquired Catalent.
+2024-12-23,2024-12-06,11.0,WDAY,"Workday, Inc.",AMTM,Amentum,Market capitalization changes.,tenuto,valida,simbolo riusato o storia insufficiente: vuoto di 71 giorni di borsa ne
