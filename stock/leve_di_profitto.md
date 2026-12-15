@@ -138,3 +138,9 @@ poche.
   le tre varianti con leva rendono 18,6-21,5% ma hanno il 2022 negativo e Sharpe 0,86-0,89. Tutte e quattro stanno tra 0,86 e 0,89: il segnale aggiunge quasi nulla allo SPY intero e non evita i giorni sotto -2% (le varianti con leva perdono di più).
   Lezione: l'indice delle posizioni corte (Rapach e altri) su 6 anni (145 date) non dà un guadagno di Sharpe misurabile; il campione corto non permette un giudizio forte, ma nemmeno lascia vedere un segnale. Il conto dello sconto con 4 varianti quasi uguali non protegge (0,99): contano il t e la probabilità di battere lo SPY.
   Da non riprovare in altre forme senza un campione più lungo (il dato FINRA non esiste prima del 29/12/2017) (`ricerca/prova_062/RISULTATI.md`).
+
+## 15 dicembre 2026: la direzione del proprietario per le prove nuove
+Il proprietario: trovare idee profittevoli «non importa se il mercato scende o il mercato sale», che battano il tenere lo stesso titolo.
+Per lo scout: prima le idee che guadagnano anche nel 2018 e nel 2022 (lungo-corto, coperte, corto), poi le altre. Lezione delle prove
+51-62 da tenere a mente: i lungo-corto a rotazione alta muoiono nei costi (51, 59); servono rotazione bassa o un guadagno per operazione
+di molti centesimi di punto.

@@ -84,3 +84,11 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 * Correzione (fonte cdn-api.cboe.com, Yahoo con agente da browser): revisione APPROVE (`revisioni/2026-12-15-fonte-vix.md`), 23 test;
   installata dal proprietario il 15 dicembre («fatto installato»). Primo giro utile: 15 dicembre 15:40-15:48 di New York.
 * Da fare (Medio del revisore): se la Cboe risponde 200 senza il giorno di ieri, provare Yahoo invece di fermarsi.
+
+## Decisione del proprietario, 15 dicembre 2026: guadagnare sia quando sale sia quando scende
+* Testo: «devi trovare delle idee che, diciamo, performano, battendo ovviamente il fatto di tenere solamente quella specifica azione. Cioè
+  noi dobbiamo trovare qualcosa che ci renda profittevoli, non importa se il mercato scende o il mercato sale».
+* Lettura della sessione per le prove dalla 63: (1) il confronto è con il tenere lo stesso titolo che la strategia scambia (SPY per le
+  regole sull'indice, il singolo titolo per le regole su un titolo, il paniere per un paniere), sempre con probabilità 0,80; (2) la
+  priorità va alle strategie che guadagnano anche negli anni di calo (2018, 2022), cioè lungo-corto, coperte o con il corto; le regole
+  che restano solo comprate o fuori passano in coda. L'esame (`prova_001/esame.py`) resta lo stesso.
