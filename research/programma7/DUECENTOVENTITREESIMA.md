@@ -1,4 +1,4 @@
-# Prova 223 (numero provvisorio): F5 neutra al mercato al 300%, con lo stop del conto vero
+# Prova 223: F5 neutra al mercato al 300%, con lo stop del conto vero
 
 Regole di strategy-improver del 15 dicembre 2026 (voce 3 di `MIGLIORARE_F5.md`), scritte prima di ogni calcolo nuovo; numero confermato e committate dalla sessione principale lo stesso giorno (bozza in `bozze/regole_f5n_trecento_2026-12-15.md`).
 
