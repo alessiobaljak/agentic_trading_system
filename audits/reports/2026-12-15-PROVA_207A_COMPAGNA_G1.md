@@ -315,3 +315,59 @@ miscela fa 2,00 contro 1,97 con Bitcoin sempre e 1,95 con Bitcoin con l'interrut
 4. La G1 del programma è la stessa della scelta («57 G1», settimana come somma dei giorni) o quella composta che dicono le regole della 224?
 5. La regola delle compagne del proprietario (15 dicembre) sostituisce l'esame per le compagne, o vale ancora la regola 4 del periodo chiuso
    (esame e revisione)? Per la 205 e la 223 l'apertura è stata un'eccezione scritta del proprietario.
+
+---
+
+## Aggiunta (15 dicembre 2026): revisione del programma del periodo chiuso, prima dell'apertura
+
+**Oggetto**: risposte nelle regole `DUECENTOVENTIQUATTRESIMA.md` («Risposte alla revisione di 207 A accanto a G1», commit `0bf984c`, 07:11:14),
+programma `research/programma7/duecentoventiquattresima_chiuso.py` (`b4be2c5`, 07:15:02), prova a secco
+`risultati_duecentoventiquattresima/vault_secco.json` (`94106cf`). Non eseguito sul periodo chiuso. Riproduzione:
+`python3 -I audits/repro/prova224_chiuso_2026-12-15.py secco|chiuso|buchi` (cartelle dei risultati dirottate nella cartella temporanea,
+registro spento; esiti `audits/repro/prova224_chiuso_2026-12-15_esito_*.json`).
+
+**Verdetto: APPROVA.** Nessun Bloccante né Alto. Tre Medi da correggere prima di eseguire: sono solo quote e informazioni accanto, non
+cambiano il criterio che decide.
+
+Verificato:
+* **Si ferma senza apertura**: `main("chiuso")` si ferma con `PeriodoChiuso` alla riga 129, prima di leggere dati o scrivere file (parte
+  `chiuso`: nella cartella dirottata resta solo la copia d'ingresso).
+* **Prova a secco rifatta da me**: stessi numeri del file committato (207 A 1,0e-16, a mercato 9,9e-17, miscela contro il file della 224
+  1,1e-16), stessa impronta del pannello di sviluppo `43704f62480f0686`, stesso criterio. Sullo sviluppo il criterio dà composto no, discesa sì,
+  Sharpe sì, quindi superato = no, come detto nell'Alto 4.
+* **Risposte alle domande** applicate nel codice:
+  * fine alla settimana del 28 settembre 2026, 91 settimane decise dalle date (righe 41-45, 141-147);
+  * G1 non si riempie con zeri: il programma si ferma se manca una settimana (146-147);
+  * «57 G1» come nella scelta (58-62);
+  * 207 A con le funzioni della 207 senza cambiarle (175-176, 182);
+  * criterio della 224 come scritto (109-117; riferimento con lo 0,05% sul ribilancio come nella conferma della 224);
+  * accanto, senza che decidano: Bitcoin con l'interruttore, tutte le ammesse con l'interruttore (stessa costruzione della mia parte
+    `banale`, 1,9613 e 1,9693), la regola della 207, 207 A a mercato;
+  * lo stesso conto sullo sviluppo nella stessa esecuzione (258-260);
+  * file solo `vault_`, che `tests/test_vault.py:62` lascia fuori.
+
+**Medio 1 — Le quote dei buchi non vedono i buchi di più giorni.** `quote_buchi` (righe 93-99) conta un giorno come buco comune solo se la
+moneta ha la chiusura il giorno prima e il giorno dopo. Così i buchi del 26-28 febbraio e dell'1-2 aprile 2022 (35% delle monete, sopra la
+soglia del 30%) danno 0 giorni (`vault_secco.json`: `giorni_con_buco_comune_30pc_numero` 0). Contando le monete con prezzi prima e dopo il buco
+sono 5 giorni (parte `buchi`). La risposta 3 chiede anche quali lunedì e quali monete sono toccati: il programma dà solo i conti. Correzione:
+contare il buco come fa la parte `buchi` e scrivere l'elenco dei lunedì e delle monete.
+
+**Medio 2 — Manca la quota del funding stimato.** La regola 3 dice «buchi e funding stimato come nello sviluppo, con le quote scritte accanto».
+Il programma non conta i giorni tenuti da 207 A con `funding_stimato` vero nelle settimane chiuse. Correzione: aggiungerla, insieme ai giorni
+tenuti con funding zero e alle variazioni senza candele orarie nelle sole settimane chiuse. Oggi `ordini` somma tutto dal 2020: voce 57, nei
+dati ricostruiti mancano candele orarie.
+
+**Medio 3 — La miscela con F5 accanto (risposta 2) risulterà vuota.** `f5_serie(True)` legge `risultati_centottantaseiesima/settimane_riferimento.csv.gz`,
+che finisce il 23 dicembre 2024 (ultimo indice 20080). Sul periodo chiuso `comuni` sarà vuoto e il programma scriverà solo «settimane_con_F5: 0».
+Correzione: usare la F5 della prova 24 (`settimane_F5.csv.gz`, come la 224), oppure togliere la voce e dirlo.
+
+**Basso 1 — Nessun controllo esplicito che il pannello aperto sia lo stesso della prova a secco.** Il programma scrive l'impronta del pannello
+intero (non confrontabile con `43704f62480f0686`), e la differenza dello sviluppo (`ctrl`, riga 260) è solo scritta. Correzione: scrivere anche
+l'impronta del pannello aperto tagliato al 31 dicembre 2024 e un campo «controllo superato» (`ctrl` sotto 1e-9 e impronta uguale), da leggere
+prima del risultato.
+
+**Basso 2 — Bitcoin paga l'apertura alla prima settimana e la chiusura all'ultima, 207 A no.** `quota` sulla sola finestra (righe 209, 217)
+mette una spesa di apertura il 6 gennaio 2025 e una di chiusura alla fine, mentre il conto di 207 A è continuo: circa 0,02 punti, a sfavore del
+riferimento. Si può lasciare, ma va scritto.
+
+Per Alessio resta tutto quanto scritto sopra (Alti 1-4): la conferma la decide il criterio della 224, che lo sviluppo non passa.

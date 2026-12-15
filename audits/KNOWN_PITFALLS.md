@@ -205,7 +205,8 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 15 dicembre
 74. **Base più corta del periodo chiuso riempita di zeri**: «57 G1» finisce il 28 set 2026, regole al 29 nov; `serie_del` = `reindex().fillna(0.0)`
     (`duecentoventiquattresima.py:53-54`). Cercare `fillna(0` nei programmi del periodo chiuso e l'ultima settimana di ogni serie (`... vault`).
 75. **«Tutte le N chiusure presenti» e i buchi comuni** (207, 90 giorni): un giorno mancante toglie la moneta per N giorni (2022: 33-38 monete per 16
-    lunedì, effetto +0,001); un buco comune nel periodo chiuso (28 ott 2026 se non riempito) lascerebbe tutto in contanti fino a 90 giorni (`... buchi`).
+    lunedì, effetto +0,001); un buco comune nel periodo chiuso (28 ott 2026 se non riempito) lascerebbe tutto in contanti fino a 90 giorni (`... buchi`). Contare un buco
+    «con la chiusura il giorno prima e dopo» non vede i buchi di più giorni (programma della 224, 2022: 0 giorni invece di 5; `prova224_chiuso_... buchi`).
 
 ## Misure
 
