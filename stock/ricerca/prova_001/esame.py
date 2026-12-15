@@ -56,9 +56,16 @@ def per_anno(x: pd.Series) -> tuple[dict, dict]:
     return ({int(a): float(s.mean() * GIORNI) for a, s in g}, {int(a): float((1 + s).prod() - 1) for a, s in g})
 
 
-def esame(x: pd.Series, confronto: pd.Series | None = None) -> dict:
-    """x = serie giornaliera netta della variante; confronto = SPY comprato e tenuto sugli stessi giorni."""
+def esame(x: pd.Series, confronto: pd.Series | None = None, contanti: pd.Series | None = None) -> dict:
+    """x = serie giornaliera netta della variante; confronto = SPY comprato e tenuto sugli stessi giorni.
+    contanti = rendimento giornaliero dei contanti (`stock/ricerca/contanti.py`): se c'è, strategia e confronto si giudicano sul
+    rendimento OLTRE i contanti (decisione del proprietario del 15 dicembre 2026, obbligatoria dalla prova 69)."""
     x = x.dropna()
+    if contanti is not None:
+        c0 = contanti.reindex(x.index).fillna(0.0)
+        x = x - c0
+        if confronto is not None:
+            confronto = confronto - contanti.reindex(confronto.index).fillna(0.0)
     m = misure(x)
     anni, anni_c = per_anno(x)
     out = {"misure": m, "per_anno": anni, "per_anno_composto": anni_c}
@@ -88,4 +95,5 @@ def esame(x: pd.Series, confronto: pd.Series | None = None) -> dict:
             and out["confronto_spy"]["probabilita_di_battere_lo_spy"] >= SOGLIA_PROBABILITA)
     else:
         out["esame"]["passa_esame_e_confronto"] = bool(not motivi)
+    out["esame"]["oltre_i_contanti"] = contanti is not None
     return out

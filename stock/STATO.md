@@ -98,3 +98,6 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
   è 0,01-0,46. L'esame (`ricerca/prova_001/esame.py`) usa il rendimento totale, non quello oltre i contanti.
 * Proposta: per le strategie che tengono contanti, giudicare anche lo Sharpe oltre i contanti (tasso dei buoni a 3 mesi). Nessuna prova
   già fatta cambia esito (nessuna passava). È una modifica dell'esame: la decide il proprietario.
+* **Deciso dal proprietario il 15 dicembre**: «sì, misura il guadagno al netto degli interessi». Fatto: `esame(x, confronto, contanti=...)`
+  in `ricerca/prova_001/esame.py` e `ricerca/contanti.py` (buoni a 3 mesi, tasso del giorno prima); obbligatorio dalla prova 69 per
+  strategia e confronto; test `ricerca/test_contanti_esame.py`.
