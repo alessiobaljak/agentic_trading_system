@@ -154,9 +154,12 @@ def test_p4_blocco_tolto_a_meta_settimana_si_aspetta_il_lunedi(tmp_path, monkeyp
     assert len(_limiti(finto)) == n + 2
 
 
-def test_p5_blocco_sopra_il_lunedi_salta_la_settimana(tmp_path, monkeypatch):
-    """Un blocco attivo alle 00:05 del lunedì: la decisione della settimana non si esegue nemmeno dopo lo sblocco; le posizioni
-    della settimana prima restano fino al lunedì dopo (14 giorni con la stessa decisione)."""
+@pytest.mark.parametrize("sblocco", [0, 3])
+def test_p5_blocco_sopra_il_lunedi_la_decisione_si_esegue_appena_finisce(tmp_path, monkeypatch, sblocco):
+    """Il proprietario, 13 dicembre 2026 (`docs/da_fare_proprietario.md`, punto 8): «la settimana non si salta mai». Un blocco attivo
+    alle 00:05 del lunedì (un commit nuovo non ancora approvato): la decisione della settimana si esegue appena il blocco finisce, il
+    lunedì stesso alle 09:00 o il giovedì, e una volta sola; il lunedì dopo, la decisione nuova come sempre. Prima si saltava la
+    settimana (14 giorni con la stessa decisione)."""
     codice = [None]
     d, fb, finto = _conto_f5(tmp_path, monkeypatch, codice=lambda: codice[0])
     d.tick(_giorno(M0 + 2, 12))
@@ -165,16 +168,21 @@ def test_p5_blocco_sopra_il_lunedi_salta_la_settimana(tmp_path, monkeypatch):
     n = len(_limiti(finto))
     codice[0] = "file del codice diversi dalla versione approvata (0123abcd): bot/portafoglio/f5.py"
     d.tick(_giorno(M2 - 1, 12))                         # domenica: commit nuovo, non ancora approvato
-    _f5(tmp_path, M2)
+    _f5(tmp_path, M2, {"AUSDT": 0.4, "BUSDT": -0.4})
     d.tick(_giorno(M2))                                 # lunedì 7 dicembre: bloccato
+    for g in range(M2 + 1, M2 + sblocco + 1):
+        d.tick(_giorno(g, 9))
+    assert len(_limiti(finto)) == n
     codice[0] = None
-    d.tick(_giorno(M2, 9))                              # lunedì alle 09:00 il proprietario approva
-    for g in range(M2 + 1, M3):
+    d.tick(_giorno(M2 + sblocco, 9, 60))                # il proprietario approva: la decisione del 7 dicembre si esegue adesso
+    assert len(_limiti(finto)) == n + 2 and d.carica()["ultimo_giorno"] == M2
+    assert fb.get_rtdb("/conto_vero/ribilanciamenti/2026-12-07")["ordini"] == 2
+    for g in range(M2 + sblocco + 1, M3):
         d.tick(_giorno(g))
-    assert len(_limiti(finto)) == n                     # la decisione del 7 dicembre non si esegue mai
+    assert len(_limiti(finto)) == n + 2                 # una volta sola
     _f5(tmp_path, M3)
     d.tick(_giorno(M3))
-    assert len(_limiti(finto)) == n + 2
+    assert len(_limiti(finto)) > n + 2
 
 
 # ---- P6: di serie il conto vero legge F5 (di nuovo dal 3 dicembre 2026), il demo G1; il log d'avvio dice la strategia ----
@@ -236,11 +244,11 @@ def test_p8_dal_paper_di_f5_vero_al_conto_vero(tmp_path, monkeypatch):
 
 
 # ---- 3 dicembre 2026: il versamento con il ciclo del lunedì non sposta lo stop dal massimo vero (revisione, C287 e C294) ----
-def test_versamento_piccolo_il_massimo_cresce_in_proporzione(tmp_path, monkeypatch):
+def test_versamento_piccolo_il_massimo_sale_della_stessa_cifra(tmp_path, monkeypatch):
     """La prova V11 del revisore: il conto sale a 1.300 e scende a 900 (stop a 845, −35% da 1.300); il proprietario versa 10 USDT. Al
-    lunedì il versato si aggiunge senza chiudere niente e il massimo cresce quanto il conto (C300, 4 dicembre: in proporzione, come il
-    prelievo): 1.300 × 910/900 = 1.314,44 (nel file e su Firebase, stessa serie), stop 854,39. Con una fase nuova il massimo
-    ripartirebbe da 910 e lo stop da 591,5; senza lo spostamento resterebbe 1.300 e lo stop 845."""
+    lunedì il versato si aggiunge senza chiudere niente e il massimo sale della stessa cifra (il proprietario, 13 dicembre 2026, punto 4;
+    dal 4 dicembre al 13 in proporzione, C300: 1.314,44): 1.310 (nel file e su Firebase, stessa serie), stop 851,5. Con una fase nuova
+    il massimo ripartirebbe da 910 e lo stop da 591,5; senza lo spostamento resterebbe 1.300 e lo stop 845."""
     from tests.test_demo_binance import _attese
     _attese(monkeypatch)
     finto = T._Vero()
@@ -278,18 +286,16 @@ def test_versamento_piccolo_il_massimo_cresce_in_proporzione(tmp_path, monkeypat
     d.tick(_giorno(M2))                                           # il lunedì: il versato entra
     assert not [q for q in _post(finto)[n:] if q["type"] == "MARKET" and q.get("reduceOnly") == "true"]   # nessuna chiusura
     st = d.carica()
-    assert abs(float(st["massimo"]) - 1300.0 * 910 / 900) < 0.01 and st["massimo_dal"] == dal
-    assert abs(fb.get_rtdb("/conto_vero/massimo")["valore"] - 1300.0 * 910 / 900) < 0.01
+    assert abs(float(st["massimo"]) - 1310.0) < 0.01 and st["massimo_dal"] == dal
+    assert abs(float(st["capitale_iniziale"]) - 1010.0) < 0.01
+    assert abs(fb.get_rtdb("/conto_vero/massimo")["valore"] - 1310.0) < 0.01
     assert fb.get_rtdb("/conto_vero/massimo")["dal"] == dal
     d.tick(_giorno(M2, 1, 400))
-    assert abs(fb.get_rtdb("/conto_vero/stato")["stop_a"] - 0.65 * 1300.0 * 910 / 900) < 0.01
+    assert abs(fb.get_rtdb("/conto_vero/stato")["stop_a"] - 0.65 * 1310.0) < 0.01
 
 
-def test_prelievo_piccolo_lo_stop_resta_alla_stessa_distanza(tmp_path, monkeypatch):
-    """Revisione del 3 dicembre 2026, C287 per il prelievo (prova V16): il conto sale a 1.300 e scende a 900 (stop a 845); il
-    proprietario preleva 10 USDT. Il lunedì la fase nuova chiude tutto e riparte da 890, ma il massimo dello stop e il capitale di
-    partenza restano quelli di prima ridotti di 890/900: massimo circa 1.285,6, stop circa 835,6 (prima del 3 dicembre il massimo
-    ripartiva da 890 e lo stop da 578,5)."""
+def _sale_a_1300_e_scende_a_900(tmp_path, monkeypatch):
+    """Conto da 1.000 acceso; il primo lunedì la prima fase; il conto sale a 1.300 (massimo dello stop) e scende a 900 (stop a 845)."""
     from tests.test_demo_binance import _attese
     _attese(monkeypatch)
     finto = T._Vero()
@@ -300,41 +306,74 @@ def test_prelievo_piccolo_lo_stop_resta_alla_stessa_distanza(tmp_path, monkeypat
     _f5(tmp_path, M1)
     d.tick(_giorno(M1))
     d.tick(_giorno(M1, 1, 400))
-
-    def riga(tipo, importo, t):
-        return (tipo, int(t * 1000), importo, "USDT")
     t = _giorno(M1 + 1, 10)
     finto.equity = "1300"
-    finto.entrate.append(riga("REALIZED_PNL", 300.0, t - 600))
+    finto.entrate.append(_riga_t("REALIZED_PNL", 300.0, t - 600))
     d.tick(t)
     d.tick(t + 3700)
     t2 = _giorno(M1 + 3, 10)
     finto.equity = "900"
-    finto.entrate.append(riga("REALIZED_PNL", -400.0, t2 - 600))
+    finto.entrate.append(_riga_t("REALIZED_PNL", -400.0, t2 - 600))
     d.tick(t2)
     d.tick(t2 + 3700)
+    assert abs(fb.get_rtdb("/conto_vero/stato")["stop_a"] - 845.0) < 0.01
+    return d, fb, finto
+
+
+def test_prelievo_piccolo_capitale_massimo_e_pavimento_scendono_della_stessa_cifra_subito(tmp_path, monkeypatch):
+    """Il proprietario, 13 dicembre 2026 (punto 6): il conto sale a 1.300 e scende a 900 (stop a 845); il proprietario preleva 10 USDT.
+    Appena il prelievo si vede (tre letture e la riga del movimento), senza chiudere niente e senza aspettare il lunedì: capitale 890,
+    massimo dello stop 1.290 e capitale di partenza 990 (meno 10, non in proporzione come dal 3 dicembre: 1.285,6 e 988,9), stop a
+    838,5, stessa serie del massimo. Il lunedì un ribilancio normale, niente fase nuova."""
+    d, fb, finto = _sale_a_1300_e_scende_a_900(tmp_path, monkeypatch)
     dal = d.carica()["massimo_dal"]
     t3 = _giorno(M1 + 5, 10)
     finto.equity = "890"
-    finto.entrate.append(riga("TRANSFER", -10.0, t3 - 120))
+    finto.entrate.append(_riga_t("TRANSFER", -10.0, t3 - 120))
+    n = len(_post(finto))
     for k in range(3):
         d.tick(t3 + 60 * k)
-    assert d.carica()["prelievo"]["saldo"] == 890.0
-    _f5(tmp_path, M2)
-    d.tick(_giorno(M2))                                           # il lunedì: fase nuova del prelievo
     st = d.carica()
-    cr = fb.get_rtdb("/conto_vero/conto_ridotto")
-    assert cr["perche"] == "prelievo" and cr["capitale"] == 890.0
-    assert abs(float(st["massimo"]) - 1300.0 * 890 / 900) < 0.05 and st["massimo_dal"] == dal
-    assert abs(float(st["capitale_iniziale"]) - 1000.0 * 890 / 900) < 0.05
-    assert abs(fb.get_rtdb("/conto_vero/massimo")["valore"] - 1300.0 * 890 / 900) < 0.05
-    d.tick(_giorno(M2, 1, 400))
-    assert abs(fb.get_rtdb("/conto_vero/stato")["stop_a"] - 0.65 * 1300.0 * 890 / 900) < 0.05
+    assert not {"prelievo", "saldo_sotto", "capitale_in_attesa", "fase_nuova"} & set(st) and _post(finto)[n:] == []
+    assert st["conto_ridotto"]["capitale"] == 890.0 and st["conto_ridotto"]["prelievi"] == [{"ora": t3 + 120, "usdt": 10.0}]
+    assert abs(float(st["massimo"]) - 1290.0) < 1e-6 and st["massimo_dal"] == dal
+    assert abs(float(st["capitale_iniziale"]) - 990.0) < 1e-6
+    assert abs(fb.get_rtdb("/conto_vero/massimo")["valore"] - 1290.0) < 0.01 and fb.get_rtdb("/conto_vero/massimo")["dal"] == dal
+    d.tick(t3 + 3700)
+    assert abs(fb.get_rtdb("/conto_vero/stato")["stop_a"] - 0.65 * 1290.0) < 0.01
+    dal_fase = fb.get_rtdb("/conto_vero/conto_ridotto")["dal"]
+    _f5(tmp_path, M2)
+    d.tick(_giorno(M2))                                           # il lunedì: ribilancio normale, la fase resta
+    assert fb.get_rtdb("/conto_vero/conto_ridotto")["dal"] == dal_fase and d.carica()["conto_ridotto"]["capitale"] == 890.0
+    assert not [q for q in _post(finto)[n:] if q["type"] == "MARKET" and q.get("reduceOnly") == "true"]
 
 
 def test_due_prelievi_nella_stessa_settimana_contano_tutti_e_due(tmp_path, monkeypatch):
-    """Revisione del 3 dicembre, C298 (prova W2): prelievi di 10 e poi di 100 nella stessa settimana da 900. Il prelevato si misura
-    alla decisione (110), non alla prima lettura (10): massimo dello stop 1.300 × 790/900, non 1.300 × 890/900."""
+    """Revisione del 3 dicembre, C298 (prova W2), con la regola del 13 dicembre: prelievi di 10 e poi di 100 nella stessa settimana da
+    900. Ognuno vale appena si vede: capitale 790, massimo dello stop 1.300 − 110, capitale di partenza 1.000 − 110."""
+    d, fb, finto = _sale_a_1300_e_scende_a_900(tmp_path, monkeypatch)
+    t3 = _giorno(M1 + 4, 10)
+    finto.equity = "890"
+    finto.entrate.append(_riga_t("TRANSFER", -10.0, t3 - 120))
+    for k in range(3):
+        d.tick(t3 + 60 * k)
+    assert abs(float(d.carica()["massimo"]) - 1290.0) < 1e-6
+    t4 = _giorno(M1 + 5, 10)
+    finto.equity = "790"
+    finto.entrate.append(_riga_t("TRANSFER", -100.0, t4 - 120))
+    for k in range(3):
+        d.tick(t4 + 60 * k)
+    st = d.carica()
+    assert st["conto_ridotto"]["capitale"] == 790.0 and st["conto_ridotto"]["movimenti_aggiunti"] == -110.0
+    assert [p["usdt"] for p in st["conto_ridotto"]["prelievi"]] == [10.0, 100.0]
+    assert abs(float(st["massimo"]) - 1190.0) < 1e-6 and abs(float(st["capitale_iniziale"]) - 890.0) < 1e-6
+    assert not {"prelievo", "capitale_in_attesa"} & set(st)
+
+
+def test_prelievo_degli_utili_il_capitale_resta_il_saldo_e_niente_si_ferma(tmp_path, monkeypatch):
+    """Il proprietario preleva quasi tutto l'utile: 1.000 di capitale, 300 di utile realizzato (saldo 1.300), prelievo di 1.100. Il
+    capitale diventa il saldo (200, gli utili entrano nel capitale: non 1.000 − 1.100), il massimo 1.300 − 1.100 = 200, il capitale di
+    partenza non sotto zero (0): nessun motivo «capitale fuori dal limite» che fermi le posizioni; stop a 130."""
     from tests.test_demo_binance import _attese
     _attese(monkeypatch)
     finto = T._Vero()
@@ -345,35 +384,41 @@ def test_due_prelievi_nella_stessa_settimana_contano_tutti_e_due(tmp_path, monke
     _f5(tmp_path, M1)
     d.tick(_giorno(M1))
     d.tick(_giorno(M1, 1, 400))
-
-    def riga(tipo, importo, t):
-        return (tipo, int(t * 1000), importo, "USDT")
     t = _giorno(M1 + 1, 10)
     finto.equity = "1300"
-    finto.entrate.append(riga("REALIZED_PNL", 300.0, t - 600))
+    finto.entrate.append(_riga_t("REALIZED_PNL", 300.0, t - 600))
     d.tick(t)
-    d.tick(t + 3700)
-    t2 = _giorno(M1 + 3, 10)
-    finto.equity = "900"
-    finto.entrate.append(riga("REALIZED_PNL", -400.0, t2 - 600))
-    d.tick(t2)
+    t2 = _giorno(M1 + 2, 10)
+    finto.equity = "200"
+    finto.entrate.append(_riga_t("TRANSFER", -1100.0, t2 - 120))
+    for k in range(3):
+        d.tick(t2 + 60 * k)
+    st = d.carica()
+    assert st["conto_ridotto"]["capitale"] == 200.0 and st["conto_ridotto"]["redditi_nel_capitale"] == 300.0
+    assert st["redditi"]["somma"] == 0.0 and float(st["massimo"]) == 200.0 and st["capitale_iniziale"] == 0.0
     d.tick(t2 + 3700)
-    t3 = _giorno(M1 + 4, 10)
-    finto.equity = "890"
-    finto.entrate.append(riga("TRANSFER", -10.0, t3 - 120))
+    assert fb.get_rtdb("/conto_vero/allarmi/ordini_vietati") is None and not d.carica().get("fermo")
+    assert abs(fb.get_rtdb("/conto_vero/stato")["stop_a"] - 130.0) < 0.01
+    assert abs(fb.get_rtdb("/conto_vero/stato")["equity"] - 200.0) < 0.01
+
+
+def test_dopo_il_prelievo_lo_stop_guarda_subito_il_valore_nuovo(tmp_path, monkeypatch):
+    """Revisione del 12 dicembre, C283 (prelievo con le posizioni aperte), deciso il 13 dicembre: prima, fino al lunedì, lo stop guardava
+    il valore del bot senza il prelievo (300 in più del vero). Ora, dopo il prelievo di 300 da 1.000 (capitale 700, massimo 700, stop a
+    455), una perdita che porta il conto a 450 fa scattare lo stop subito, il mercoledì; prima il valore del bot era 750 e lo stop a 650
+    non scattava."""
+    d, fb, finto = _acceso_al_primo_lunedi(tmp_path, monkeypatch, equity="1000", minimo=False)
+    t = _giorno(M1 + 1, 10)
+    finto.equity = "700"
+    finto.entrate.append(_riga_t("TRANSFER", -300.0, t - 120))
     for k in range(3):
-        d.tick(t3 + 60 * k)
-    t4 = _giorno(M1 + 5, 10)
-    finto.equity = "790"
-    finto.entrate.append(riga("TRANSFER", -100.0, t4 - 120))
-    for k in range(3):
-        d.tick(t4 + 60 * k)
-    _f5(tmp_path, M2)
-    d.tick(_giorno(M2))
-    cr = fb.get_rtdb("/conto_vero/conto_ridotto")
-    assert cr["perche"] == "prelievo" and cr["capitale"] == 790.0
-    assert abs(cr["prelievo_portato_avanti"]["prelevato"] - 110.0) < 0.01
-    assert abs(float(d.carica()["massimo"]) - 1300.0 * 790 / 900) < 0.05
+        d.tick(t + 60 * k)
+    assert d.carica()["conto_ridotto"]["capitale"] == 700.0 and not d.carica().get("fermo")
+    t2 = _giorno(M1 + 2, 10)
+    finto.equity, finto.non_realizzato = "450", -250.0
+    d.tick(t2)
+    st = d.carica()
+    assert st.get("fermo") and st["fermo"]["motivo"].startswith("stop sul conto")
 
 
 # ---- 5 dicembre 2026: il capitale minimo (C285, C304, C306), il versamento con gli utili non realizzati (C305), i redditi in errore (C307) ----
@@ -445,9 +490,10 @@ def test_minimo_un_prelievo_sotto_il_minimo_chiude_tutto_resta_vuoto_e_riparte_c
     assert cr["capitale"] == 600.0 and cr["perche"] == "saldo tornato sopra il minimo"
 
 
-def test_versamento_con_utili_non_realizzati_la_quota_sul_valore(tmp_path, monkeypatch):
-    """C305 (prova Z1): 200 di utili non realizzati e 1.000 versati: la quota si calcola sul valore con gli utili (1.200), non sul saldo
-    (1.000): capitale di partenza 1.000 × 2.200/1.200, non × 2."""
+def test_versamento_con_utili_non_realizzati_sale_del_versato(tmp_path, monkeypatch):
+    """C305 (prova Z1) con la regola del 13 dicembre (punto 4, la stessa cifra): 200 di utili non realizzati e 1.000 versati: il
+    capitale di partenza sale di 1.000 (prima in proporzione sul valore con gli utili, × 2.200/1.200), qualunque sia l'utile non
+    realizzato; il massimo dello stop sale di 1.000."""
     d, fb, finto = _acceso_al_primo_lunedi(tmp_path, monkeypatch, equity="1000", minimo=False)
     iniziale = float(d.carica()["capitale_iniziale"])
     t = _giorno(M1 + 2, 10)
@@ -459,33 +505,83 @@ def test_versamento_con_utili_non_realizzati_la_quota_sul_valore(tmp_path, monke
     for k in range(3):
         d.tick(t2 + 60 * k)
     assert d.carica().get("versamento")
+    massimo = float(d.carica()["massimo"])
+    assert abs(massimo - 1200.0) < 0.01                                  # il massimo con l'utile non realizzato
     _f5(tmp_path, M2)
     d.tick(_giorno(M2))
-    assert abs(float(d.carica()["capitale_iniziale"]) - iniziale * 2200 / 1200) < 0.05
+    st = d.carica()
+    assert abs(float(st["capitale_iniziale"]) - (iniziale + 1000.0)) < 0.01
+    assert abs(float(st["massimo"]) - (massimo + 1000.0)) < 0.01
 
 
-def test_prelievo_con_i_redditi_in_errore_la_fase_aspetta(tmp_path, monkeypatch):
-    """C307 (prova Z5): con la lettura dei redditi in errore alla decisione la fase nuova del prelievo non parte (niente chiusure); quando
-    i redditi tornano leggibili parte, con il prelevato dei movimenti letti."""
+def test_versamento_e_poi_prelievo_della_stessa_somma_riporta_lo_stop_dov_era(tmp_path, monkeypatch):
+    """Il proprietario, 13 dicembre 2026 (punti 4 e 6): versamento e prelievo spostano massimo e capitale di partenza della stessa
+    cifra, in su e in giù. Il conto a 1.300 dopo un massimo di 1.300, poi a 900; 500 versati (aggiunti il lunedì), poi gli stessi 500
+    ripresi: massimo e capitale di partenza tornano quelli di prima (1.300 e 1.000)."""
+    d, fb, finto = _sale_a_1300_e_scende_a_900(tmp_path, monkeypatch)
+    prima = d.carica()
+    t3 = _giorno(M1 + 5, 10)
+    finto.equity = "1400"
+    finto.entrate.append(_riga_t("TRANSFER", 500.0, t3 - 120))
+    for k in range(3):
+        d.tick(t3 + 60 * k)
+    _f5(tmp_path, M2)
+    d.tick(_giorno(M2))
+    st = d.carica()
+    assert (float(st["massimo"]), float(st["capitale_iniziale"])) == (1800.0, 1500.0)
+    t4 = _giorno(M2 + 2, 10)
+    finto.equity = "900"
+    finto.entrate.append(_riga_t("TRANSFER", -500.0, t4 - 120))
+    for k in range(3):
+        d.tick(t4 + 60 * k)
+    st = d.carica()
+    assert (float(st["massimo"]), float(st["capitale_iniziale"])) == (float(prima["massimo"]), float(prima["capitale_iniziale"]))
+
+
+def test_prelievo_durante_il_fermo_vale_subito(tmp_path, monkeypatch):
+    """Il conto fermo dal pulsante e vuoto; il proprietario preleva 400 da 1.000: il prelievo vale subito anche da fermo (capitale 600,
+    massimo dello stop e capitale di partenza 600), così il controllo del «riparti» e lo stop dopo guardano il saldo vero."""
     d, fb, finto = _acceso_al_primo_lunedi(tmp_path, monkeypatch, equity="1000", minimo=False)
+    fb.proprietario(cv.COMANDO_CHIUDI, True)
+    t = _giorno(M1 + 1, 10)
+    d.tick(t)
+    d.tick(t + 70)
+    assert d.carica()["fermo"].get("vuoto")
+    finto.equity = "600"
+    finto.entrate.append(_riga_t("TRANSFER", -400.0, t + 100))
+    for k in range(3):
+        d.tick(t + 200 + 60 * k)
+    st = d.carica()
+    assert st.get("fermo") and st["conto_ridotto"]["capitale"] == 600.0
+    assert (float(st["massimo"]), float(st["capitale_iniziale"])) == (600.0, 600.0)
+
+
+def test_prelievo_con_i_redditi_in_errore_aspetta_poi_vale_senza_chiudere(tmp_path, monkeypatch):
+    """C307 (prova Z5) con la regola del 13 dicembre: con i redditi in errore il prelievo non si misura dai movimenti, e vale la regola
+    di prima (niente ordini nuovi; alla decisione la fase nuova aspetta i redditi, niente chiusure). Quando i redditi tornano leggibili
+    il prelievo vale subito (capitale 900), la fase nuova si toglie e la decisione del lunedì, bloccata fin lì, si esegue senza
+    chiudere niente."""
+    d, fb, finto = _acceso_al_primo_lunedi(tmp_path, monkeypatch, equity="1000", minimo=False)
+    finto.redditi_rotti = True
     t = _giorno(M1 + 3, 10)
     finto.equity = "900"
     finto.entrate.append(_riga_t("TRANSFER", -100.0, t - 120))
     for k in range(3):
         d.tick(t + 60 * k)
-    assert d.carica()["prelievo"]["saldo"] == 900.0
-    finto.redditi_rotti = True
-    d.tick(_giorno(M2) - 300)
-    d.tick(_giorno(M2) - 200)
-    assert int(d.carica()["redditi"]["errori"]) > 0
+    st = d.carica()
+    assert st["prelievo"]["saldo"] == 900.0 and st["fase_nuova"]["perche"] == "prelievo" and int(st["redditi"]["errori"]) > 0
+    assert "senza un prelievo nei movimenti letti" in fb.get_rtdb("/conto_vero/allarmi/ordini_vietati")["testo"]
     n = len(_post(finto))
     _f5(tmp_path, M2)
     d.tick(_giorno(M2))
-    assert not [q for q in _post(finto)[n:] if q.get("reduceOnly") == "true"]                  # aspetta
+    assert _post(finto)[n:] == []                                                              # aspetta (C307)
     finto.redditi_rotti = False
     d.tick(_giorno(M2) + 120)
-    cr = fb.get_rtdb("/conto_vero/conto_ridotto")
-    assert cr["perche"] == "prelievo" and abs(cr["prelievo_portato_avanti"]["prelevato"] - 100.0) < 0.01
+    st = d.carica()
+    assert st["conto_ridotto"]["capitale"] == 900.0 and not {"prelievo", "capitale_in_attesa", "fase_nuova"} & set(st)
+    nuovi = _post(finto)[n:]
+    assert not [q for q in nuovi if q["type"] == "MARKET"]                                     # niente chiuso
+    assert [q for q in nuovi if q["type"] == "LIMIT"] and st["ultimo_giorno"] == M2            # la decisione del lunedì si esegue
 
 
 M4 = M0 + 28
@@ -624,6 +720,39 @@ def test_dopo_lo_stop_riparte_da_solo_e_compra_il_lunedi_dopo(tmp_path, monkeypa
     _f5(tmp_path, M2)
     d.tick(_giorno(M2))
     assert len(_limiti(finto)) > n                      # il lunedì dopo compra
+
+
+def test_c354_ripartenza_in_ritardo_il_lunedi_compra_la_decisione_di_quel_lunedi(tmp_path, monkeypatch):
+    """C354 (revisione del 12 dicembre; il proprietario, 13 dicembre: «la settimana non si salta mai»), prova S2: lo stop di domenica
+    sera; a mezzanotte Firebase non scrive per mezz'ora (la ripartenza non può consumare il comando) e F5 decide alle 00:05. La
+    ripartenza arriva alle 00:30 e compra la decisione di quel lunedì, il primo dopo il giorno dello stop (prima restava fuori fino al
+    lunedì dopo)."""
+    finto = T._Vero()
+    finto.posizioni_vive = True
+    d, fb, finto = _conto_f5(tmp_path, monkeypatch, finto)
+    d.tick(_giorno(M0 + 2, 12))
+    _f5(tmp_path, M1)
+    d.tick(_giorno(M1))
+    d.tick(_giorno(M1, 1, 400))
+    finto.equity, finto.non_realizzato = "430", 150.0
+    d.tick(_giorno(M1 + 1, 10))
+    finto.equity, finto.non_realizzato = "270", -10.0
+    d.tick(_giorno(M2 - 1, 20))                         # domenica sera: stop sul conto
+    assert d.carica()["fermo"]["motivo"].startswith("stop sul conto")
+    d.tick(_giorno(M2 - 1, 20, 500))                    # conto vuoto
+    assert d.carica()["fermo"].get("vuoto")
+    n = len(_limiti(finto))
+    fb.scritture_ferme = True
+    d.tick(_giorno(M2, 0, 30))                          # la ripartenza è dovuta, ma il comando non si consuma
+    assert d.carica().get("fermo")
+    _f5(tmp_path, M2)
+    d.tick(_giorno(M2, 0, 400))                         # F5 ha deciso: ancora fermo
+    assert d.carica().get("fermo") and len(_limiti(finto)) == n
+    fb.scritture_ferme = False
+    d.tick(_giorno(M2, 0, 1800))                        # 00:30: riparte e compra la decisione di questo lunedì
+    st = d.carica()
+    assert not st.get("fermo") and st["ultimo_giorno"] == M2 and len(_limiti(finto)) > n
+    assert fb.get_rtdb("/conto_vero/ripartenza_da_sola")["compra_alla_decisione_dopo_il"] == "2026-12-06"
 
 
 def test_dopo_il_pulsante_non_riparte_da_solo(tmp_path, monkeypatch):

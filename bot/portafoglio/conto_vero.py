@@ -39,24 +39,33 @@ revisione dell'8 novembre 2026 (`reviews/reports/2026-11-08-fase2-conto-vero.md`
   riduzione». Le protezioni (stop sul conto, pulsante, chiusure da fermo, margine unico) restano attive. **Senza (a) o (b)** (problema
   53): se il conto vero non è mai stato acceso, nessuna richiesta a Binance e nessuna chiave letta; se è stato acceso, le protezioni
   restano finché Binance non dice il conto vuoto (posizioni e ordini), poi nessuna richiesta.
-* **Parte vuoto e compra solo alla mezzanotte** (il proprietario, 7 novembre 2026): alla prima accensione, e a ogni riaccensione
-  dopo un blocco, il conto aspetta la prima decisione di G1 dopo (00:05 UTC). Alla prima accensione il conto dei future deve essere
+* **Parte vuoto e compra solo alla mezzanotte** (il proprietario, 7 novembre 2026): alla prima accensione il conto aspetta la prima
+  decisione della strategia dopo (00:05 UTC). **La settimana non si salta mai** (il proprietario, 13 dicembre 2026,
+  `docs/da_fare_proprietario.md` punto 8): se alla decisione il conto è bloccato (versione non approvata, Binance o Firebase che non
+  rispondono, dati mancanti, spento dopo un'accensione), la decisione non ancora eseguita si esegue appena il blocco finisce, in
+  qualunque giorno (`_ordini_nuovi_ammessi`); uno stop sul conto non è un blocco (la ripartenza da sola compra alla prima decisione
+  con data dopo il giorno dello stop, anche se la ripartenza arriva in ritardo). Alla prima accensione il conto dei future deve essere
   vuoto: con posizioni o ordini non del bot niente ordini e l'allarme `conto_non_vuoto` (problema 59). Un ribilancio in corso quando
   arriva un blocco non si annulla: gli ordini limite vivono la loro ora, poi quelli non eseguiti si annullano senza il resto a
   mercato (problema 56). **Niente eventi.**
 * **Il valore del conto** (problema 58): il capitale più i redditi del conto da quando la fase è partita (utili e perdite realizzati,
-  funding, commissioni: `REDDITI_DEL_CONTO`, letti da `/fapi/v1/income`), più gli utili non realizzati; non il saldo. Versamenti,
-  prelievi e ogni altro movimento non cambiano il valore (si scrivono in `/conto_vero/movimenti_non_contati`); un saldo vero sotto il
-  valore del bot (un prelievo) ferma gli ordini nuovi e fa partire una fase nuova alla decisione di G1 dopo (sotto).
+  funding, commissioni: `REDDITI_DEL_CONTO`, letti da `/fapi/v1/income`), più gli utili non realizzati; non il saldo. Versamenti e
+  ogni altro movimento non cambiano il valore (si scrivono in `/conto_vero/movimenti_non_contati`). **Un prelievo** (il proprietario,
+  13 dicembre 2026, punto 6: «il valore è sempre il saldo letto da Binance») non chiude niente: appena si vede (il saldo vero sotto il
+  valore del bot in ``LETTURE_SALDO_SOTTO`` letture, spiegato dalle righe dei movimenti) il capitale diventa il saldo nuovo e il
+  massimo dello stop e il capitale di partenza (il pavimento del 65%) scendono della stessa cifra (`_prelievo_subito`); un saldo
+  sotto il valore del bot che i movimenti non spiegano ferma gli ordini nuovi e fa partire una fase nuova alla decisione dopo, come
+  prima (sotto).
 * **Il capitale** (28 novembre 2026, il proprietario: «250 non è il valore esatto, il sistema deve leggere il valore in Binance
   future»): non si scrive più a mano. Ogni fase parte dal conto vuoto alla decisione di G1 (`parti_da_zero`, dopo le chiusure) con
   il capitale = il più basso fra il saldo del portafoglio dei future in USDT (`demo.saldo_usdt`: ``walletBalance`` della riga USDT
   di `/fapi/v2/account`, non il margine disponibile né gli utili non realizzati), `CAPITALE_MASSIMO` (il tetto del codice) e il
   numero del file `ops/conto_vero_capitale`, che resta solo come limite più basso facoltativo. Saldo sopra il tetto: il conto
   lavora con il tetto e lo scrive nel log e in `/conto_vero/conto_ridotto` (``limitato_dal_tetto``). Saldo non letto o a zero:
-  niente ordini nuovi. **Una fase nuova parte** (il bot rilegge il saldo) solo: alla prima accensione; dopo un prelievo (il saldo
-  vero sotto il valore del bot in ``LETTURE_SALDO_SOTTO`` letture: niente ordini nuovi subito, e alla decisione di G1 dopo chiude
-  tutto e riparte con il saldo che c'è); con un numero nuovo nel file (o il file tolto), la richiesta esplicita del proprietario.
+  niente ordini nuovi. **Una fase nuova parte** (il bot rilegge il saldo) solo: alla prima accensione; con il saldo vero sotto il
+  valore del bot in ``LETTURE_SALDO_SOTTO`` letture senza un prelievo letto nei movimenti (niente ordini nuovi subito, e alla
+  decisione dopo chiude tutto e riparte con il saldo che c'è), o con un prelievo che porta il capitale sotto `CAPITALE_MINIMO`;
+  con un numero nuovo nel file (o il file tolto), la richiesta esplicita del proprietario.
   **Non** dopo uno stop e «riparti»: le perdite sono già nel valore del bot (che a conto vuoto è il saldo vero) e il pavimento del
   65% resta sul capitale di partenza della fase (decisione dell'8 novembre 2026); sotto il pavimento serve la sua richiesta. **Un
   versamento** (3 dicembre 2026, il proprietario: «non esiste un massimo il conto vero userà sempre il valore presente su Binance
@@ -65,9 +74,14 @@ revisione dell'8 novembre 2026 (`reviews/reports/2026-11-08-fase2-conto-vero.md`
   niente (`_aggiungi_versamento`); con il file del capitale la fase è limitata da lui e il versamento non conta. `CAPITALE_MASSIMO`
   non è più un tetto voluto: è solo un limite tecnico (10 milioni) contro un saldo letto sbagliato. Il prelievo e il valore oltre
   ``VALORE_MASSIMO_PER_ORDINI`` non fermano la partenza della fase nuova (che chiude tutto e riparte da zero); gli altri motivi sì.
-* **Lo stato perso** (problema 57): senza `data/conto_vero.json` (o con il file illeggibile) dopo un'accensione già avvenuta (Firebase
-  `/conto_vero/acceso_dal` o `/conto_vero/fermo`) il conto parte fermo: chiusure fino al conto vuoto, poi serve «riparti». Se lo
-  stato locale non dice niente e Firebase non risponde, niente prima accensione finché non risponde (problema 66).
+* **Lo stato non si perde** (il proprietario, 13 dicembre 2026, punto 9: «fai in modo che non accada»): a ogni salvataggio, dopo
+  l'accensione, una copia dello stato va su Firebase in `/conto_vero/stato_copia` (``{ora, stato}``, lo stato come testo JSON). Senza
+  `data/conto_vero.json` (o con il file illeggibile) dopo un'accensione già avvenuta (Firebase `/conto_vero/acceso_dal` o
+  `/conto_vero/fermo`) il bot si rimette dall'ultimo stato salvato da questo processo, o dalla copia su Firebase; se la copia è più
+  vecchia dell'ultimo fermo scritto su Firebase, resta fermo (problema 57: chiusure fino al conto vuoto, poi «riparti»). Senza copia
+  e senza fermo su Firebase **non chiude niente**: lo stop resta attivo con il saldo di Binance come nuovo massimo e capitale di
+  partenza, le posizioni restano e la decisione dopo procede normalmente, con l'allarme `stato_perso`. Se lo stato locale non dice
+  niente e Firebase non risponde, niente prima accensione finché non risponde (problema 66).
 * **Filtri veri**: dal vero `exchangeInfo` di `fapi.binance.com`, riletti a ogni ribilancio e a ogni resto a mercato.
 * **Stato e comandi suoi**: `data/conto_vero.json`, RTDB `/conto_vero`, il pulsante `/commands/conto_vero_chiudi_tutto` (o un testo
   nuovo in `ops/conto_vero_chiudi_tutto`). **«Riparti» in due passi, solo dalla dashboard** (12 novembre 2026): la richiesta in
@@ -178,6 +192,11 @@ QUANDO_DECIDE = "il lunedì a mezzanotte UTC, alle 00:05"   # nel log dell'accen
 TOLLERANZA_SALDO = 0.005
 TOLLERANZA_SALDO_MINIMA = 1.0
 LETTURE_SALDO_SOTTO = 3
+# il proprietario, 13 dicembre 2026 (punto 9, «fai in modo che non accada»): la copia dello stato su Firebase, da cui il bot si rimette
+# se il file di stato si perde. Ripresa da una copia con il saldo di Binance sotto il valore del bot (una copia vecchia), niente
+# ordini nuovi per ``ATTESA_DOPO_LA_COPIA_S``: intanto si rileggono i redditi e i movimenti, e un ribilancio non parte su un capitale vecchio
+RAMO_COPIA = "stato_copia"
+ATTESA_DOPO_LA_COPIA_S = 300
 
 
 def _url(percorso: str) -> str:
@@ -440,6 +459,9 @@ class ContoVeroG1(demo.DemoG1):
         self._saldo_della_fase: Optional[float] = None    # il saldo USDT letto per la fase nuova (`_capitale_dopo_le_chiusure`)
         self._info_capitale: Optional[dict] = None        # il capitale della fase in corso, per `/conto_vero/stato`
         self.orologio: Callable[[], float] = time.time   # l'ora vera (problema 65); nei test un orologio finto
+        # 13 dicembre 2026 (punto 9): l'ultimo stato salvato da questo processo (dopo l'accensione) e l'ultima copia arrivata su Firebase
+        self._in_memoria: Optional[str] = None
+        self._copia_scritta: Optional[str] = None
 
     # ---- niente eventi sul conto vero ----
     def eventi_accesi(self) -> bool:
@@ -594,7 +616,7 @@ class ContoVeroG1(demo.DemoG1):
         print(f"[{self.NOME}] {testo}")
         self._scrivi("stato", {"stato": testo, "acceso": False, "aggiornato": now})
         st = self.carica()
-        if st and st.get("blocco") != motivo:          # alla riaccensione si aspetta la decisione di G1 dopo
+        if st and st.get("blocco") != motivo:          # alla riaccensione la decisione non ancora eseguita si esegue (13 dicembre)
             st["blocco"] = motivo
             self.salva(st)
 
@@ -697,21 +719,124 @@ class ContoVeroG1(demo.DemoG1):
                                                                    ", tutto"))
         return st
 
+    # ---- lo stato non si perde (il proprietario, 13 dicembre 2026, punto 9) ----
+    def salva(self, st: dict) -> None:
+        """Come il demo (il file locale, scritto per intero e poi sostituito); in più, dopo l'accensione (``acceso_dal`` o ``fermo``
+        nello stato), lo stato resta in memoria e va su Firebase in `/conto_vero/stato_copia` (``{ora, stato}``, lo stato come testo
+        JSON: Firebase non accetta tutte le chiavi dello stato e perde liste e oggetti vuoti), quando cambia e finché la scrittura non
+        arriva. Prima dell'accensione niente copia: così uno stato perso e non ancora ripreso (quasi vuoto) non cancella la copia
+        buona. Un errore di Firebase non ferma niente."""
+        super().salva(st)
+        if not (st.get("acceso_dal") or st.get("fermo")):
+            return
+        testo = json.dumps(st, ensure_ascii=False, sort_keys=True)
+        self._in_memoria = testo
+        if self.fb is None or testo == self._copia_scritta:
+            return
+        try:
+            if self.fb.set_rtdb(f"/{self.NOME}/{RAMO_COPIA}", {"ora": self.orologio(), "stato": testo}) is not False:
+                self._copia_scritta = testo
+        except Exception:  # noqa: BLE001
+            pass
+
+    @staticmethod
+    def _stato_da_testo(testo) -> Optional[dict]:
+        """Lo stato da una copia (il testo JSON): solo un oggetto con ``acceso_dal`` o ``fermo``; altrimenti None."""
+        if not isinstance(testo, str) or not testo:
+            return None
+        try:
+            st = json.loads(testo)
+        except ValueError:
+            return None
+        return st if isinstance(st, dict) and (st.get("acceso_dal") or st.get("fermo")) else None
+
     def _stato_perso(self, c: ClienteVero, st: dict, now: float) -> dict:
-        """Problema 57: il file di stato manca (o non si legge) ma il conto vero era già stato acceso (Firebase): il conto parte fermo
-        (chiusure fino al conto vuoto), la richiesta di «riparti» che c'era non vale, serve un «riparti» nuovo in due passi dalla
-        dashboard."""
+        """Il file di stato manca (o non si legge) ma il conto vero era già stato acceso (Firebase): il proprietario, 13 dicembre 2026
+        (punto 9): la memoria non si deve perdere. In ordine: (1) l'ultimo stato salvato da questo processo; (2) la copia su Firebase
+        (`salva`), se Firebase risponde davvero: se il fermo scritto su Firebase non è quello della copia (un fermo arrivato dopo
+        l'ultima copia), il conto resta fermo come prima (problema 57: chiusure fino al conto vuoto, poi «riparti» in due passi);
+        (3) senza copia, con un fermo su Firebase, lo stesso fermo dello stato perso; senza copia e senza fermo niente si chiude: lo stop
+        resta attivo con il saldo di Binance come nuovo massimo (`_stato_ricostruito`). Con Firebase che non risponde la copia non si
+        legge: lo stato resta segnato (``stato_da_riprendere``, nel file: vale anche dopo un riavvio), niente ordini nuovi
+        (`motivo_niente_ordini`) e si riprova al giro dopo. Uno stato che c'è, anche senza ``acceso_dal`` né ``fermo`` (prima
+        dell'accensione), non è perso: perso vuol dire il file mancante o illeggibile (``carica`` dà {}), o il segno."""
         if st.get("acceso_dal") or st.get("fermo"):
             return st
-        illeggibile = self.file_stato.exists() and not st
+        segno_perso = st.get("stato_da_riprendere")
+        if st and not segno_perso:
+            return st
+        illeggibile = bool(segno_perso.get("illeggibile")) if segno_perso else self.file_stato.exists()
         prima = self._acceso_su_firebase()
         if not (illeggibile or prima):
+            if self._firebase_letto is None:           # Firebase non ha ancora detto se il conto era acceso (66): si riguarda dopo
+                st["stato_da_riprendere"] = {"ora": now, "illeggibile": False}
+            else:                                      # ha risposto: mai acceso, niente da riprendere
+                st.pop("stato_da_riprendere", None)
             return st
-        motivo = (f"stato del conto vero perso ({self.file_stato.name} {'illeggibile' if illeggibile else 'mancante'}) dopo "
-                  f"un'accensione: fermo, chiusure fino al conto vuoto, poi «Riparti» in due passi dalla dashboard")
-        st = {"fermo": {"motivo": motivo, "ora": now, "equity": None, "chiuse": 0, "errori": [], "tentativi": 0,
-                        "ultimo_controllo": 0.0, "riparti_pulito": False}, "stato_perso": now}
-        if prima and prima.get("ora") and "compra_alla_decisione_di_g1_dopo_il" in prima:
+        nome = f"{self.file_stato.name} {'illeggibile' if illeggibile else 'mancante'}"
+        ripreso, da = self._stato_da_testo(self._in_memoria), "dall'ultimo stato salvato da questo processo"
+        if ripreso is None:
+            risposto_c, copia = _letto_davvero(self.fb, f"/{self.NOME}/{RAMO_COPIA}")
+            risposto_f, fermo_fb = _letto_davvero(self.fb, f"/{self.NOME}/fermo")
+            if not (risposto_c and risposto_f):
+                motivo = (f"stato del conto vero perso ({nome}) e Firebase non risponde: la copia dello stato non si legge; niente "
+                          f"ordini nuovi finché non risponde (il pulsante resta)")
+                if (segno_perso or {}).get("motivo") != motivo:
+                    print(f"[{self.NOME}] {motivo}")
+                st["stato_da_riprendere"] = {"ora": now, "illeggibile": illeggibile, "motivo": motivo}
+                return st
+            fermo_fb = fermo_fb if isinstance(fermo_fb, dict) and fermo_fb else None
+            ripreso = self._stato_da_testo(copia.get("stato") if isinstance(copia, dict) else None)
+            if ripreso is None:
+                if fermo_fb:
+                    return self._fermo_dello_stato_perso({}, now, prima, (
+                        f"stato del conto vero perso ({nome}), nessuna copia su Firebase e un fermo su Firebase: fermo, chiusure fino "
+                        f"al conto vuoto, poi «Riparti» in due passi dalla dashboard"))
+                if not prima:
+                    # il file illeggibile ma per Firebase il conto non è mai stato acceso (nessuna traccia, nessuna copia): la prima
+                    # accensione di sempre, con il conto da trovare vuoto (problema 59); con la traccia non ancora letta si riguarda
+                    if self._firebase_letto is None:
+                        st["stato_da_riprendere"] = {"ora": now, "illeggibile": illeggibile}
+                    else:
+                        st.pop("stato_da_riprendere", None)
+                    return st
+                return self._stato_ricostruito(c, now, nome, prima)
+            ora_copia = float(copia.get("ora") or 0)
+            da = f"dalla copia su Firebase delle {time.strftime('%H:%M UTC del %Y-%m-%d', time.gmtime(ora_copia))}"
+            if fermo_fb and (ripreso.get("fermo") or {}).get("ora") != fermo_fb.get("ora"):
+                return self._fermo_dello_stato_perso(ripreso, now, prima, (
+                    f"stato del conto vero perso ({nome}); la copia su Firebase è più vecchia dell'ultimo fermo: fermo, chiusure fino "
+                    f"al conto vuoto, poi «Riparti» in due passi dalla dashboard"))
+        segno = {"ora": now, "da": da}
+        cr = ripreso.get("conto_ridotto")
+        if cr and da.startswith("dalla copia"):
+            # una copia vecchia: il saldo di adesso sotto il valore del bot della copia (oltre la tolleranza) vuol dire perdite o
+            # prelievi non ancora letti, e un ribilancio su quel valore sarebbe troppo grande: niente ordini nuovi per
+            # ``ATTESA_DOPO_LA_COPIA_S``, intanto si rileggono redditi e movimenti (un saldo più alto è il verso prudente: si aspetta
+            # la regola del versamento)
+            self._capitale_cr = None
+            self._conto(c)
+            base = float(cr.get("capitale") or 0) + float((ripreso.get("redditi") or {}).get("somma") or 0)
+            if base - float(self._saldo_conto()) > max(self.TOLLERANZA_SALDO_MINIMA, self.TOLLERANZA_SALDO * base):
+                segno["attesa_fino"] = now + ATTESA_DOPO_LA_COPIA_S
+        ripreso["ripreso_dalla_copia"] = segno
+        self._allarme(ripreso, now, "stato_perso", f"stato del conto vero perso ({nome}): ripreso {da}; niente chiusure"
+                      + (f", niente ordini nuovi per {ATTESA_DOPO_LA_COPIA_S // 60} minuti (il saldo di Binance è sotto il valore "
+                         f"del bot della copia: si rileggono redditi e movimenti)" if "attesa_fino" in segno else ""))
+        self.salva(ripreso)
+        print(f"[{self.NOME}] stato perso ({nome}): ripreso {da}")
+        return ripreso
+
+    def _fermo_dello_stato_perso(self, st: dict, now: float, prima: Optional[dict], motivo: str) -> dict:
+        """Problema 57: il conto fermo (chiusure fino al conto vuoto), la richiesta di «riparti» che c'era non vale, serve un «riparti»
+        nuovo in due passi dalla dashboard. ``st``: lo stato della copia (capitale, massimo, pavimento restano) o vuoto."""
+        st = dict(st)
+        for k in ("ordini", "stato_da_riprendere"):
+            st.pop(k, None)
+        st["fermo"] = {"motivo": motivo, "ora": now, "equity": None, "chiuse": 0, "errori": [], "tentativi": 0,
+                       "ultimo_controllo": 0.0, "riparti_pulito": False}
+        st["stato_perso"] = now
+        if not st.get("acceso_dal") and prima and prima.get("ora") and "compra_alla_decisione_di_g1_dopo_il" in prima:
             st["acceso_dal"] = float(prima["ora"])
         st["fermo"]["riparti_pulito"] = self._pulisci_riparti(st)   # la richiesta e la conferma che c'erano non contano
         try:
@@ -722,6 +847,44 @@ class ContoVeroG1(demo.DemoG1):
         self._allarme(st, now, "stato_perso", motivo)
         self.salva(st)
         print(f"[{self.NOME}] ALLARME: {motivo}")
+        return st
+
+    def _stato_ricostruito(self, c: ClienteVero, now: float, nome: str, prima: Optional[dict]) -> dict:
+        """Il proprietario, 13 dicembre 2026 (punto 9): stato perso, nessuna copia e nessun fermo su Firebase. Niente si chiude: una fase
+        dal saldo USDT dei future letto adesso (al massimo il tetto e il file del capitale), con quello come massimo dello stop e capitale
+        di partenza (lo stop resta attivo); le posizioni restano; la decisione della strategia nel file si conta come eseguita e la dopo
+        procede normalmente. Allarme `stato_perso`, tolto alla decisione dopo. Saldo non letto: errore, si riprova al giro dopo."""
+        self._capitale_cr = None                       # il valore vero del conto, non quello di una fase di prima
+        self._conto(c)
+        saldo = self._saldo_usdt
+        if saldo is None or not saldo > 0:
+            raise RuntimeError(f"stato del conto vero perso e saldo del portafoglio USDT non letto o a zero ({saldo}): lo stato non si "
+                               f"ricostruisce, si riprova al giro dopo")
+        limite = self.capitale_voluto()
+        tetto = min(self.CAPITALE_MASSIMO, limite) if limite is not None else self.CAPITALE_MASSIMO
+        capitale = min(float(saldo), tetto)
+        self._saldo_della_fase = float(saldo)
+        cr = {"capitale": capitale, "valore_vero_all_avvio": float(self._valore_vero), "dal": now,
+              "data": time.strftime("%Y-%m-%d", time.gmtime(now)), "da_zero": False, "chiuse_prima": 0, "errori_di_chiusura": [],
+              **self._dati_della_fase(tetto), "perche": "stato perso"}
+        inizio = int(self.orologio() * 1000) + int(getattr(c, "scarto_ora_ms", 0) or 0)
+        acceso = (float(prima["ora"]) if prima and prima.get("ora") and "compra_alla_decisione_di_g1_dopo_il" in prima else now)
+        st = {"acceso_dal": acceso, "conto_ridotto": cr, "capitale_iniziale": capitale, "ultimo_giorno": self._giorno_g1(now),
+              "redditi": {"fase": now, "inizio_ms": inizio, "letto_fino_ms": inizio, "somma": 0.0, "visti": {}, "non_contati": {}},
+              "stato_ricostruito": now}
+        try:
+            st["eseguito_chiudi"] = self.file_chiudi.read_text(encoding="utf-8").strip() if self.file_chiudi.exists() else ""
+        except Exception:  # noqa: BLE001
+            pass
+        self._fissa_massimo(st, capitale, now, nuova_serie=True)
+        self._capitale_cr, self._redditi = capitale, 0.0
+        self._scrivi("conto_ridotto", cr)
+        testo = (f"stato del conto vero perso ({nome}) e nessuna copia su Firebase: niente chiusure; lo stop resta attivo con il saldo "
+                 f"di Binance ({capitale:,.2f} USDT) come nuovo massimo e capitale di partenza; le posizioni restano; la decisione di "
+                 f"{self.STRATEGIA} dopo procede normalmente")
+        self._allarme(st, now, "stato_perso", testo)
+        self.salva(st)
+        print(f"[{self.NOME}] ALLARME: {testo}")
         return st
 
     def _aggiorna_redditi(self, c: ClienteVero, st: dict, now: float) -> None:
@@ -800,9 +963,72 @@ class ContoVeroG1(demo.DemoG1):
     def protezioni(self, c: ClienteVero, st: dict, now: float) -> dict:
         self._pulsante_visto = False
         try:
-            return super().protezioni(c, st, now)
+            st = super().protezioni(c, st, now)
         finally:
             self._pulsante_visto = False
+        self._prelievo_subito(st, now)                 # 13 dicembre 2026: a ogni giro, anche da fermo o spento con le protezioni
+        return st
+
+    # ---- il prelievo (il proprietario, 13 dicembre 2026, punto 6 di docs/da_fare_proprietario.md) ----
+    def _prelievo_subito(self, st: dict, now: float) -> None:
+        """Il saldo vero sotto il valore del bot in ``LETTURE_SALDO_SOTTO`` letture (problema 64), con la lettura del conto più recente:
+        se le righe dei movimenti (`/fapi/v1/income`, `_prelevato`) lo spiegano, il prelievo vale subito (`_applica_prelievo`), senza
+        chiudere niente; se non lo spiegano (o i redditi sono in errore) resta la regola di prima: ``st['prelievo']``, niente ordini nuovi
+        e fase nuova alla decisione dopo (`_fase_dal_saldo`, `motivo_niente_ordini`). Il saldo tornato al valore del bot toglie il segno,
+        salvo quello di un prelievo che ha portato il capitale sotto il minimo (lo toglie la fase nuova)."""
+        cr = st.get("conto_ridotto")
+        if not cr or self._capitale_cr is None or self._valore_vero is None or self._saldo_vero is None:
+            return
+        _, base = self._valori(float(self._valore_vero), float(self._saldo_vero))
+        if not self._saldo_sotto(st, now, base):
+            if "saldo_sotto" not in st and st.get("prelievo") and not st["prelievo"].get("sotto_il_minimo"):
+                st.pop("prelievo", None)
+                self._fase_dal_saldo(st, now)          # la fase nuova chiesta per quel saldo si toglie in questo giro, non al dopo
+                print(f"[{self.NOME}] il saldo vero è tornato al valore del bot: niente fase nuova per il prelievo")
+            return
+        prelevato = self._prelevato(st, cr)
+        if prelevato > max(self.TOLLERANZA_SALDO_MINIMA, self.TOLLERANZA_SALDO * base):
+            self._applica_prelievo(st, cr, base, prelevato, now)
+        elif not st.get("prelievo"):
+            st["prelievo"] = {"visto": now, "saldo": self._saldo_usdt, "valore_del_bot": round(base, 2)}
+            self._fase_dal_saldo(st, now)              # la fase nuova si chiede subito
+
+    def _applica_prelievo(self, st: dict, cr: dict, base: float, prelevato: float, now: float) -> None:
+        """Il proprietario, 13 dicembre 2026: «il valore è sempre il saldo letto da Binance. Un prelievo non chiude niente: il bot usa
+        subito il saldo nuovo e abbassa il riferimento dello stop della stessa cifra». Il capitale della fase diventa il valore del bot
+        meno il prelevato (i redditi della fase entrano nel capitale: un prelievo degli utili non porta il capitale sotto zero), il
+        massimo dello stop e il capitale di partenza (il pavimento del 65%) scendono del prelevato (non sotto zero), il movimento si
+        segna aggiunto (``movimenti_aggiunti``, come il versamento). Le quantità restano fino alla decisione dopo. Con il capitale
+        nuovo sotto `CAPITALE_MINIMO` resta il segno ``prelievo`` (``sotto_il_minimo``): alla decisione dopo la fase nuova chiude tutto e
+        il conto resta vuoto finché non si versa (la regola del minimo)."""
+        r = st.setdefault("redditi", {})
+        nuovo = round(base - prelevato, 8)
+        cr["movimenti_aggiunti"] = round(float(cr.get("movimenti_aggiunti") or 0.0) - prelevato, 8)
+        cr["redditi_nel_capitale"] = round(float(cr.get("redditi_nel_capitale") or 0.0) + float(r.get("somma") or 0.0), 8)
+        cr["capitale"] = nuovo
+        if "saldo_usdt_letto" in cr:
+            cr["saldo_usdt_letto"] = round(float(cr["saldo_usdt_letto"]) - prelevato, 8)
+        cr["valore_vero_all_avvio"] = float(cr["valore_vero_all_avvio"]) - prelevato
+        cr["prelievi"] = (cr.get("prelievi") or []) + [{"ora": now, "usdt": round(prelevato, 2)}]
+        r["somma"], self._redditi = 0.0, 0.0
+        massimo = max(float(st.get("massimo", base)) - prelevato, 0.0)
+        st["massimo"] = massimo
+        self._scrivi("massimo", {"valore": round(massimo, 2), "dal": st.get("massimo_dal"), "ora": now})
+        self._massimo_scritto = massimo
+        st["capitale_iniziale"] = max(float(st.get("capitale_iniziale") or 0.0) - prelevato, 0.0)
+        self._capitale_cr = nuovo
+        self._scarto = float(cr["valore_vero_all_avvio"]) - nuovo
+        for k in ("prelievo", "saldo_sotto"):
+            st.pop(k, None)
+        if nuovo < self.CAPITALE_MINIMO:
+            st["prelievo"] = {"visto": now, "saldo": self._saldo_usdt, "valore_del_bot": round(nuovo, 2), "sotto_il_minimo": True}
+        self._fase_dal_saldo(st, now)                  # toglie la fase nuova di un prelievo segnato prima (o la chiede, sotto il minimo)
+        self._scrivi("conto_ridotto", cr)
+        print(f"[{self.NOME}] prelievo di {prelevato:,.2f} USDT: capitale {nuovo:,.2f}, massimo dello stop {massimo:,.2f} e capitale "
+              f"di partenza {float(st['capitale_iniziale']):,.2f} scesi della stessa cifra, niente chiuso"
+              + (f"; sotto il minimo di {self.CAPITALE_MINIMO:,.0f}: alla decisione dopo si chiude tutto" if nuovo < self.CAPITALE_MINIMO
+                 else ""))
+        self.salva(st)
 
     def _da_fermo(self, c: ClienteVero, st: dict, now: float) -> dict:
         if self._pulsante_visto and st.get("fermo") and not st["fermo"].get("pulsante"):
@@ -813,6 +1039,7 @@ class ContoVeroG1(demo.DemoG1):
             self.salva(st)
             print(f"[{self.NOME}] pulsante premuto da fermo: il conto resta fermo fino al «riparti» del proprietario")
         fermo = dict(st.get("fermo") or {})
+        ultimo_prima = int(st.get("ultimo_giorno") or 0)   # C354: la decisione eseguita prima dello stop
         self._conferma_attesa = codice_riparti(st.get("fermo"))   # la conferma che vale per QUESTO fermo, e solo in questo giro
         self._riparti_da_solo, self._esito_da_solo = self._ripartenza_da_sola_dovuta(st, now), None
         try:
@@ -821,7 +1048,7 @@ class ContoVeroG1(demo.DemoG1):
             self._conferma_attesa = None
             da_solo, esito, self._riparti_da_solo, self._esito_da_solo = self._riparti_da_solo, self._esito_da_solo, False, None
         if da_solo:
-            self._dopo_la_ripartenza_da_sola(st, fermo, esito, now)
+            self._dopo_la_ripartenza_da_sola(st, fermo, esito, now, ultimo_prima)
         if not st.get("fermo"):                        # problema 68: il «riparti» accettato spegne l'allarme dello stato perso
             st.pop("stato_perso", None)
             self._allarme(st, now, "stato_perso", None)
@@ -844,13 +1071,16 @@ class ContoVeroG1(demo.DemoG1):
             return False
         return int(now // 86400) > giorno_stop
 
-    def _dopo_la_ripartenza_da_sola(self, st: dict, fermo: dict, esito: Optional[bool], now: float) -> None:
+    def _dopo_la_ripartenza_da_sola(self, st: dict, fermo: dict, esito: Optional[bool], now: float, ultimo_prima: int = 0) -> None:
         """Ripartito: il conto compra solo alla prima decisione di F5 con data DOPO il giorno dello stop (una decisione dello stesso
         giorno, presa prima dello stop, non vale). Rifiutato dal controllo del «riparti» (sotto il pavimento): non riprova, serve il
-        proprietario. Non letto (None) o comando non consumato: riprova al minuto dopo."""
+        proprietario. Non letto (None) o comando non consumato: riprova al minuto dopo. C354 (revisione del 12 dicembre; il
+        proprietario, 13 dicembre: «la settimana non si salta mai»): ``ultimo_giorno`` è il più alto fra la decisione eseguita prima
+        dello stop (``ultimo_prima``) e il giorno dello stop, non la decisione nel file al momento della ripartenza: una ripartenza
+        arrivata in ritardo (Firebase o Binance che non rispondono a mezzanotte) dopo la decisione del lunedì dopo la esegue."""
         giorno_stop = int(float(fermo.get("ora") or now) // 86400)
         if not st.get("fermo"):
-            st["ultimo_giorno"] = max(int(st.get("ultimo_giorno") or 0), giorno_stop)
+            st["ultimo_giorno"] = max(int(ultimo_prima or 0), giorno_stop)
             nota = {"ora": now, "stop": fermo.get("ora"), "motivo": fermo.get("motivo"),
                     "compra_alla_decisione_dopo_il": time.strftime("%Y-%m-%d", time.gmtime(giorno_stop * 86400))}
             self._scrivi("ripartenza_da_sola", nota)
@@ -962,7 +1192,7 @@ class ContoVeroG1(demo.DemoG1):
         prima = st.get("conto_ridotto")
         perche = (st.get("fase_nuova") or {}).get("perche") if st.get("capitale_in_attesa") else None
         # 3 dicembre 2026 (revisione, C287 per il prelievo): la fase nuova del prelievo non rimette il massimo dello stop e il capitale di
-        # partenza al capitale nuovo: li porta avanti, ridotti nella stessa proporzione del conto (`_porta_avanti_lo_stop`)
+        # partenza al capitale nuovo: li porta avanti (`_porta_avanti_lo_stop`; dal 13 dicembre meno il prelevato, non in proporzione)
         vecchi = None
         if perche == "prelievo" and prima and st.get("massimo") is not None:
             self._conto(c)                             # il saldo di adesso, per il prelevato misurato alla decisione (C298)
@@ -1018,13 +1248,13 @@ class ContoVeroG1(demo.DemoG1):
         cr["saldo_usdt_letto"] = round(float(cr.get("saldo_usdt_letto") or 0.0) + versato, 8)
         cr["valore_vero_all_avvio"] = float(cr["valore_vero_all_avvio"]) + versato
         cr["versamenti"] = (cr.get("versamenti") or []) + [{"ora": now, "usdt": round(versato, 2)}]
-        # revisione del 3 dicembre, C300: una regola sola nei due versi, in proporzione (come le quote di un fondo): il massimo dello stop
-        # e il capitale di partenza crescono quanto il conto (valore del bot più il versato, sul valore del bot); la distanza dallo stop in
-        # percentuale resta quella di prima, e versare e poi riprendere la stessa somma riporta tutto com'era
-        valore = base + float(self._valore_vero or 0.0) - float(self._saldo_vero or 0.0)   # con gli utili non realizzati (C305)
-        quota = (valore + versato) / valore if valore > 0 else 1.0
-        st["capitale_iniziale"] = float(st.get("capitale_iniziale") or 0.0) * quota
-        self._fissa_massimo(st, float(st.get("massimo", st["capitale_iniziale"] / quota)) * quota, now)
+        # il proprietario, 13 dicembre 2026 (`docs/da_fare_proprietario.md`, punto 4: «il riferimento dello stop sale della stessa
+        # cifra»; prima, dalla revisione del 3 dicembre, C300, in proporzione): il massimo dello stop e il capitale di partenza salgono
+        # del versato, come il prelievo li fa scendere della stessa cifra (`_applica_prelievo`): versare e poi riprendere la stessa somma
+        # riporta tutto com'era
+        iniziale = float(st.get("capitale_iniziale") or 0.0)
+        st["capitale_iniziale"] = iniziale + versato
+        self._fissa_massimo(st, float(st.get("massimo", iniziale)) + versato, now)
         self._capitale_cr = float(cr["capitale"])
         self._scarto = float(cr["valore_vero_all_avvio"]) - float(cr["capitale"])
         self._scrivi("conto_ridotto", cr)
@@ -1056,23 +1286,23 @@ class ContoVeroG1(demo.DemoG1):
         return min(-netto, sotto) if netto < 0 else 0.0
 
     def _porta_avanti_lo_stop(self, st: dict, cr: dict, vecchi: dict, now: float) -> None:
-        """Revisione del 3 dicembre 2026, C287: dopo un prelievo il massimo dello stop e il capitale di partenza (il pavimento del 65%)
-        restano quelli della fase di prima, ridotti nella proporzione del prelievo sul conto (capitale nuovo / capitale nuovo più il
-        prelevato): la distanza dallo stop in percentuale resta quella di prima, e un prelievo non sposta più lo stop in basso fino al
-        capitale nuovo. La serie del massimo resta la stessa."""
+        """Revisione del 3 dicembre 2026, C287: dopo la fase nuova di un prelievo il massimo dello stop e il capitale di partenza (il
+        pavimento del 65%) restano quelli della fase di prima, e la serie del massimo resta la stessa: un prelievo non sposta lo stop in
+        basso fino al capitale nuovo. Dal 13 dicembre 2026 (il proprietario, punto 6: «abbassa il riferimento dello stop della stessa
+        cifra») scendono del prelevato, non più in proporzione; il prelievo letto nei movimenti vale già prima, appena si vede
+        (`_applica_prelievo`), e qui il prelevato è quello rimasto (di solito zero: lo stop resta dov'era, la scelta prudente)."""
         cap, prelevato = float(cr["capitale"]), float(vecchi["prelevato"])
-        quota = cap / (cap + prelevato) if cap + prelevato > 0 else 1.0
-        massimo = max(vecchi["massimo"] * quota, cap)
+        massimo = max(vecchi["massimo"] - prelevato, cap)
         st["massimo"] = massimo
         if vecchi.get("massimo_dal") is not None:
             st["massimo_dal"] = vecchi["massimo_dal"]
         self._scrivi("massimo", {"valore": round(massimo, 2), "dal": st.get("massimo_dal"), "ora": now})
         self._massimo_scritto = massimo
-        st["capitale_iniziale"] = vecchi["capitale_iniziale"] * quota if vecchi["capitale_iniziale"] > 0 else cap
-        cr["prelievo_portato_avanti"] = {"prelevato": round(prelevato, 2), "quota": round(quota, 6), "massimo": round(massimo, 2),
+        st["capitale_iniziale"] = max(vecchi["capitale_iniziale"] - prelevato, 0.0) if vecchi["capitale_iniziale"] > 0 else cap
+        cr["prelievo_portato_avanti"] = {"prelevato": round(prelevato, 2), "massimo": round(massimo, 2),
                                          "capitale_iniziale": round(float(st["capitale_iniziale"]), 2)}
-        print(f"[{self.NOME}] prelievo di {prelevato:,.2f} USDT: massimo dello stop {massimo:,.2f} e capitale di partenza "
-              f"{float(st['capitale_iniziale']):,.2f} portati avanti dalla fase di prima (× {quota:.4f})")
+        print(f"[{self.NOME}] fase nuova dopo un prelievo ({prelevato:,.2f} USDT ancora da contare): massimo dello stop "
+              f"{massimo:,.2f} e capitale di partenza {float(st['capitale_iniziale']):,.2f} portati avanti dalla fase di prima")
 
     # ---- il capitale della fase nuova dal saldo di Binance (28 novembre 2026), per `DemoG1.parti_da_zero` ----
     def _capitale_oltre_il_valore(self, voluto: float, vero_prima: float) -> bool:
@@ -1121,6 +1351,12 @@ class ContoVeroG1(demo.DemoG1):
         if not st.get("acceso_dal") and not self._mai_acceso_detto_da_firebase():
             ragioni.append("Firebase non risponde e lo stato locale non dice se il conto vero è già stato acceso: niente prima "
                            "accensione finché non risponde")
+        elif (st.get("stato_da_riprendere") or {}).get("motivo"):     # 13 dicembre 2026: la copia dello stato non si legge
+            ragioni.append(st["stato_da_riprendere"]["motivo"])
+        ripreso_attesa = float((st.get("ripreso_dalla_copia") or {}).get("attesa_fino") or 0)
+        if now < ripreso_attesa:                       # 13 dicembre 2026: una copia vecchia, il saldo ancora da riconciliare
+            ragioni.append(f"stato ripreso dalla copia su Firebase con il saldo di Binance sotto il valore del bot: niente ordini "
+                           f"nuovi fino alle {time.strftime('%H:%M UTC', time.gmtime(ripreso_attesa))} (si rileggono redditi e movimenti)")
         # (d) il capitale (28 novembre 2026): dal saldo USDT del portafoglio dei future; il file, se c'è, è solo un limite più basso
         self.capitale_voluto()                         # un file che non vale: `capitale_errato`
         cr = st.get("conto_ridotto")
@@ -1139,15 +1375,19 @@ class ContoVeroG1(demo.DemoG1):
         if cr:
             cap = float(cr.get("capitale") or 0)
             valore, base = self._valori(float(self._valore_vero), float(self._saldo_vero))
-            if self._saldo_sotto(st, now, base):
-                if not st.get("prelievo"):
-                    st["prelievo"] = {"visto": now, "saldo": saldo, "valore_del_bot": round(base, 2)}
-                    self._fase_dal_saldo(st, now)      # la fase nuova si chiede subito
+            # 13 dicembre 2026: il saldo sotto il valore del bot si guarda a ogni giro dopo le protezioni (`_prelievo_subito`); un
+            # prelievo letto nei movimenti vale subito e non ferma niente; qui restano il saldo sotto senza movimenti (la regola di
+            # prima) e il prelievo che ha portato il capitale sotto il minimo
+            prelievo = st.get("prelievo") or {}
+            if prelievo.get("sotto_il_minimo"):
+                della_fase.append(f"un prelievo ha portato il capitale della fase ({cap:,.2f} USDT) sotto il minimo di "
+                                  f"{self.CAPITALE_MINIMO:,.0f}: alla prossima decisione di {self.STRATEGIA} il bot chiude tutto e il "
+                                  f"conto resta vuoto finché il saldo non torna sopra (un versamento)")
+            elif prelievo:
                 della_fase.append(f"il saldo vero del conto ({float(self._saldo_conto()):,.2f} USDT) è sotto il valore del bot "
-                                  f"({base:,.2f}) in {self.LETTURE_SALDO_SOTTO} letture di fila: un prelievo? alla prossima "
-                                  f"decisione di {self.STRATEGIA} il bot chiude tutto, rilegge il saldo di Binance e riparte da zero")
-            elif "saldo_sotto" not in st and st.pop("prelievo", None):
-                print(f"[{self.NOME}] il saldo vero è tornato al valore del bot: niente fase nuova per il prelievo")
+                                  f"({base:,.2f}) in {self.LETTURE_SALDO_SOTTO} letture di fila senza un prelievo nei movimenti letti: "
+                                  f"alla prossima decisione di {self.STRATEGIA} il bot chiude tutto, rilegge il saldo di Binance e "
+                                  f"riparte da zero")
             # 3 dicembre 2026, il proprietario: il conto vero usa sempre il valore su Binance. Un versamento (il saldo vero sopra il
             # valore del bot in `LETTURE_SALDO_SOTTO` letture di fila, oltre la tolleranza) non ferma niente: alla decisione dopo si
             # aggiunge al capitale, al capitale di partenza e al massimo dello stop, senza chiudere niente (`_aggiungi_versamento`;
@@ -1176,6 +1416,8 @@ class ContoVeroG1(demo.DemoG1):
                         self._fase_dal_saldo(st, now)
                     della_fase.append(f"il capitale della fase ({cap:,.2f} USDT) è sotto il minimo di {self.CAPITALE_MINIMO:,.0f}, ma il "
                                       f"saldo ({saldo:,.2f}) è tornato sopra: alla prossima decisione di {self.STRATEGIA} si riparte con tutto")
+                elif prelievo.get("sotto_il_minimo"):
+                    pass                               # 13 dicembre: le posizioni ci sono ancora; la fase nuova le chiude (sopra)
                 else:
                     st.pop("sopra_il_minimo", None)
                     ragioni.append(f"il capitale della fase ({cap:,.2f} USDT) è sotto il minimo di {self.CAPITALE_MINIMO:,.0f}: il conto "
@@ -1255,23 +1497,32 @@ class ContoVeroG1(demo.DemoG1):
                 print(f"[{self.NOME}] niente ordini nuovi: {motivo}")
             if not self._solo_della_fase:
                 st["blocco_duro"] = True               # un motivo che la fase nuova non toglie
-            elif st.pop("blocco_duro", None):          # tolto quello: la fase nuova aspetta la decisione dopo (mai a metà giornata)
-                st["ultimo_giorno"] = max(int(st.get("ultimo_giorno") or 0), self._giorno_g1(now))
+            else:                                      # tolto quello: la fase nuova parte alla decisione non ancora eseguita, anche
+                st.pop("blocco_duro", None)            # questa settimana (13 dicembre 2026: la settimana non si salta mai)
             st["blocco"] = motivo
             if st.get("ordini") and now >= float(st["ordini"]["piazzati"]) + demo.VALIDITA_LIMITE_S:
                 self._ordini_scaduti_senza_mercato(c, st, now)
             return False
         if "blocco" in st or not st.get("acceso_dal"):
-            # l'accensione: si compra solo alla prima decisione della strategia dopo (per G1 la mezzanotte UTC), mai a metà giornata
             st.pop("blocco", None)
             st.pop("blocco_duro", None)
             giorno = self._giorno_g1(now)
-            st["ultimo_giorno"] = max(int(st.get("ultimo_giorno") or 0), giorno)
+            if st.get("acceso_dal"):
+                # la fine di un blocco dopo l'accensione (il proprietario, 13 dicembre 2026, punto 8: «la settimana non si salta mai»):
+                # la decisione della strategia non ancora eseguita si esegue adesso, in qualunque giorno; quella già eseguita resta
+                ultimo = int(st.get("ultimo_giorno") or 0)
+                dopo = time.strftime("%Y-%m-%d", time.gmtime(ultimo * 86400))
+                print(f"[{self.NOME}] blocco finito: " + (
+                    f"esegue adesso la decisione di {self.STRATEGIA} del {time.strftime('%Y-%m-%d', time.gmtime(giorno * 86400))}"
+                    if giorno > ultimo else f"la decisione di {self.STRATEGIA} del {dopo} era già eseguita; ordini dalla prossima"))
+            else:
+                # la prima accensione: si compra solo alla prima decisione della strategia dopo, mai a metà settimana (7 novembre)
+                st["ultimo_giorno"] = max(int(st.get("ultimo_giorno") or 0), giorno)
+                dopo = time.strftime("%Y-%m-%d", time.gmtime(giorno * 86400))
+                print(f"[{self.NOME}] acceso: ordini solo dalla prima decisione di {self.STRATEGIA} dopo quella del {dopo} "
+                      f"({self.QUANDO_DECIDE})")
             st["acceso_dal"] = now
-            dopo = time.strftime("%Y-%m-%d", time.gmtime(giorno * 86400))
             self._scrivi("acceso_dal", {"ora": now, "compra_alla_decisione_di_g1_dopo_il": dopo})
-            print(f"[{self.NOME}] acceso: ordini solo dalla prima decisione di {self.STRATEGIA} dopo quella del {dopo} "
-                  f"({self.QUANDO_DECIDE})")
         return True
 
     def _fase_nuova_adesso(self, st: dict) -> bool:
@@ -1346,7 +1597,12 @@ class ContoVeroG1(demo.DemoG1):
             return st
         if getattr(c, "blocco", None):
             raise RuntimeError(f"niente ordini nuovi: {c.blocco}")
-        return super().ribilancia(c, st, pesi, giorno, now, solo)
+        st = super().ribilancia(c, st, pesi, giorno, now, solo)
+        # 13 dicembre 2026 (punto 9): la prima decisione eseguita dopo uno stato ripreso o ricostruito toglie l'allarme `stato_perso`
+        segni = [st.pop(k, None) for k in ("stato_ricostruito", "ripreso_dalla_copia")]
+        if any(s is not None for s in segni):
+            self._allarme(st, now, "stato_perso", None)
+        return st
 
     def _filtri_degli_ordini(self, info: dict, st: dict, now: float, ribilancio: bool = False) -> dict:
         """I filtri del vero exchangeInfo di fapi.binance.com, riletto a ogni ribilancio e a ogni resto a mercato; mai la copia fissa
@@ -1370,7 +1626,13 @@ class ContoVeroG1(demo.DemoG1):
                     "valore": "capitale più redditi del conto (versamenti e prelievi esclusi)",
                     "capitale": (f"il saldo USDT del portafoglio dei future (walletBalance) all'inizio di ogni fase, al massimo "
                                  f"{self.CAPITALE_MASSIMO:,.0f} (limite tecnico) e il numero facoltativo in ops/{self.file_capitale.name}"),
-                    "riparti": "in due passi dalla dashboard (richiesta e conferma), nessun file"})
+                    "riparti": "in due passi dalla dashboard (richiesta e conferma), nessun file",
+                    # le tre decisioni del proprietario del 13 dicembre 2026 (docs/da_fare_proprietario.md, punti 6, 8 e 9)
+                    "settimana_dopo_un_blocco": "la decisione non ancora eseguita si esegue appena il blocco finisce, in qualunque giorno",
+                    "prelievo": ("subito, senza chiudere niente: il capitale diventa il saldo nuovo, massimo dello stop e capitale di "
+                                 "partenza scendono della stessa cifra"),
+                    "stato_perso": (f"si riprende dalla copia su Firebase (/{self.NOME}/{RAMO_COPIA}); senza copia niente chiusure, lo "
+                                    f"stop resta con il saldo di Binance come nuovo massimo")})
         return amb
 
 

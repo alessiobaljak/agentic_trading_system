@@ -181,10 +181,11 @@ def test_capitale_saldo_che_non_si_legge_piu_dopo_l_accensione_niente_ordini_nuo
     assert "saldo del portafoglio USDT" in fb.get_rtdb("/conto_vero/allarmi/ordini_vietati")["testo"]
 
 
-def test_capitale_prelievo_dopo_l_accensione_fase_nuova_alla_decisione_dopo(tmp_path, monkeypatch):
-    """Il proprietario preleva 100 USDT dopo l'accensione: niente stop (il valore del bot non conta i prelievi), niente ordini nuovi
-    dalla terza lettura del saldo sotto il valore, e alla decisione di G1 dopo il bot chiude tutto, rilegge il saldo (180) e riparte
-    da zero con quello (prima restava bloccato finché non si scriveva un capitale nuovo, e nemmeno quello lo sbloccava)."""
+def test_capitale_prelievo_dopo_l_accensione_vale_subito_e_la_decisione_dopo_riduce(tmp_path, monkeypatch):
+    """Il proprietario preleva 100 USDT dopo l'accensione: niente stop (il valore del bot non conta i prelievi come perdite). Dal 13
+    dicembre 2026 (punto 6) niente ordini fermati e niente fase nuova: dalla terza lettura del saldo sotto il valore, con la riga del
+    movimento, il capitale è 180 (il saldo) e il massimo dello stop e il capitale di partenza scendono di 100; alla decisione dopo il
+    ribilancio riduce le posizioni a 0,5 × 180, senza chiudere tutto (prima: chiusure intere e riapertura da zero)."""
     _attese(monkeypatch)
     finto = T._Vero()
     finto.equity, finto.posizioni_vive = "280", True
@@ -196,24 +197,21 @@ def test_capitale_prelievo_dopo_l_accensione_fase_nuova_alla_decisione_dopo(tmp_
     for k in range(3):                                                     # tre letture di fila, a un minuto (problema 64)
         d.tick(T.DOPO + 3800 + 60 * k)
     st = d.carica()
-    assert "fermo" not in st and st["prelievo"]["saldo"] == 180.0
-    assert st["capitale_in_attesa"] == 10_000_000.0 and st["fase_nuova"]["perche"] == "prelievo"          # il limite tecnico
-    vietati = fb.get_rtdb("/conto_vero/allarmi/ordini_vietati")["testo"]
-    assert "un prelievo?" in vietati and "rilegge il saldo di Binance e riparte da zero" in vietati
+    assert "fermo" not in st and not {"prelievo", "capitale_in_attesa", "fase_nuova"} & set(st)
+    assert st["conto_ridotto"]["capitale"] == 180.0 and st["conto_ridotto"]["saldo_usdt_letto"] == 180.0
+    assert (float(st["massimo"]), st["capitale_iniziale"]) == (180.0, 180.0)
+    assert fb.get_rtdb("/conto_vero/allarmi/ordini_vietati") is None
     n = len(_post(finto))
     d.tick(T.DOPO + 7200)                                                  # a metà giornata niente
     assert _post(finto)[n:] == []
     T._decisione(tmp_path, T.GIORNO + 2)
     d.tick(G2)
     nuovi = _post(finto)[n:]
-    chiusure = [(q["symbol"], q["side"]) for q in nuovi if q["type"] == "MARKET" and q.get("reduceOnly") == "true"]
-    assert sorted(chiusure) == [("AUSDT", "SELL"), ("BUSDT", "BUY")]       # prima si chiude tutto
-    assert _limiti(finto, n) == {"AUSDT": ("BUY", "0.899"), "BUSDT": ("SELL", "1.799")}   # poi 0,5 × 180
+    assert not [q for q in nuovi if q["type"] == "MARKET"]                 # niente chiuso
+    assert _limiti(finto, n) == {"AUSDT": ("SELL", "0.499"), "BUSDT": ("BUY", "0.999")}   # da 0,5 × 280 a 0,5 × 180 (al passo)
+    assert all(q.get("reduceOnly") == "true" for q in nuovi)
     cr = fb.get_rtdb("/conto_vero/conto_ridotto")
-    assert cr["capitale"] == 180.0 and cr["perche"] == "prelievo" and cr["saldo_usdt_letto"] == 180.0
-    st = d.carica()
-    assert not {"prelievo", "saldo_sotto", "fase_nuova", "capitale_in_attesa", "fermo"} & set(st)
-    assert fb.get_rtdb("/conto_vero/allarmi/ordini_vietati") is None
+    assert cr["capitale"] == 180.0 and cr["perche"] == "prima fase" and cr["prelievi"][0]["usdt"] == 100.0
 
 
 def test_capitale_versamento_si_aggiunge_alla_decisione_senza_chiudere_e_sposta_stop_e_pavimento(tmp_path, monkeypatch):
@@ -279,8 +277,9 @@ def test_capitale_il_versato_sono_i_movimenti_letti_non_un_reddito_non_ancora_le
 
 
 def test_prelievo_e_numero_nuovo_nel_file_vince_il_file_senza_stop_portato(tmp_path, monkeypatch):
-    """Revisione del 3 dicembre, C299 (prova W3): un prelievo in attesa e poi un numero più basso nel file del capitale: la fase nuova
-    è quella del file (capitale 150) e lo stop non si porta avanti su quel capitale (il massimo riparte da 150)."""
+    """Revisione del 3 dicembre, C299 (prova W3): un prelievo (dal 13 dicembre vale subito: capitale 180) e poi un numero più basso
+    nel file del capitale: la fase nuova è quella del file (capitale 150) e lo stop non si porta avanti su quel capitale (il massimo
+    riparte da 150)."""
     _attese(monkeypatch)
     finto = T._Vero()
     finto.equity, finto.posizioni_vive = "280", True
@@ -290,7 +289,7 @@ def test_prelievo_e_numero_nuovo_nel_file_vince_il_file_senza_stop_portato(tmp_p
     finto.entrate.append(T._riga("TRANSFER", -100.0, dopo_s=3750))
     for k in range(3):
         d.tick(T.DOPO + 3800 + 60 * k)
-    assert d.carica()["prelievo"]["saldo"] == 180.0
+    assert d.carica()["conto_ridotto"]["capitale"] == 180.0 and "prelievo" not in d.carica()
     (tmp_path / "conto_vero_capitale").write_text("150")
     d.tick(T.DOPO + 4100)
     T._decisione(tmp_path, T.GIORNO + 2)
@@ -655,14 +654,15 @@ G3 = (T.GIORNO + 3) * 86400.0 + 400
 
 
 def _prelievo(tmp_path, monkeypatch, motivo):
+    """Il saldo vero sotto il valore del bot di 20 USDT in tre letture, senza una riga di prelievo fra i movimenti letti: dal 13 dicembre
+    2026 è il solo caso con la regola di prima (niente ordini nuovi, fase nuova alla decisione); un prelievo letto vale subito."""
     _attese(monkeypatch)
     finto = T._Vero()
     finto.equity, finto.posizioni_vive = "280", True
     d, fb, finto = T._conto(tmp_path, monkeypatch, finto, capitale=None, codice=lambda: motivo[0])
     T._fino_alla_decisione_dopo(d, tmp_path)
     d.tick(T.DOPO + 3700)
-    finto.equity = "180"
-    finto.entrate.append(T._riga("TRANSFER", -100.0, dopo_s=3750))
+    finto.equity = "260"
     for k in range(3):
         d.tick(T.DOPO + 3800 + 60 * k)
     assert d.carica()["fase_nuova"]["perche"] == "prelievo"
@@ -670,6 +670,9 @@ def _prelievo(tmp_path, monkeypatch, motivo):
 
 
 def test_prelievo_e_versione_non_approvata_alla_decisione_niente_fase_nuova(tmp_path, monkeypatch):   # M1, M4
+    """La fase nuova del saldo sotto il valore non scavalca un motivo duro (la versione non approvata) alla decisione. Tolto il motivo
+    duro, dal 13 dicembre 2026 («la settimana non si salta mai») la fase nuova parte alla decisione non ancora eseguita, quella di
+    oggi (prima aspettava la decisione dopo)."""
     motivo = [None]
     d, fb, finto = _prelievo(tmp_path, monkeypatch, motivo)
     motivo[0] = "nessuna versione approvata dal proprietario"
@@ -682,12 +685,10 @@ def test_prelievo_e_versione_non_approvata_alla_decisione_niente_fase_nuova(tmp_
     assert d.carica().get("blocco_duro") is True
     motivo[0] = None
     d.tick(G2 + 4000)
+    assert _post(finto)[n:] == [] and "blocco_duro" not in d.carica()
     d.tick(G2 + 4100)
-    assert [q for q in _post(finto)[n:] if q.get("reduceOnly") != "true"] == []
-    T._decisione(tmp_path, T.GIORNO + 3)
-    d.tick(G3)
     assert [q for q in _post(finto)[n:] if q.get("reduceOnly") != "true"]
-    assert fb.get_rtdb("/conto_vero/conto_ridotto")["capitale"] == 180.0
+    assert fb.get_rtdb("/conto_vero/conto_ridotto")["capitale"] == 260.0 and d.carica()["ultimo_giorno"] == T.GIORNO + 2
 
 
 def test_prelievo_poi_fermo_sotto_il_pavimento_riparti_rifiutato(tmp_path, monkeypatch):   # M3
@@ -697,7 +698,7 @@ def test_prelievo_poi_fermo_sotto_il_pavimento_riparti_rifiutato(tmp_path, monke
     d.tick(T.DOPO + 4300)
     assert d.carica().get("fermo")
     finto.entrate.append(T._riga("REALIZED_PNL", -110.0, dopo_s=4250))
-    finto.equity = "70"
+    finto.equity = "150"                               # il valore del bot 170, sotto il 65% dei 280 di partenza
     for k in range(3):
         d.tick(T.DOPO + 4400 + 60 * k)
     st = d.carica()
@@ -716,12 +717,11 @@ def test_b_saldo_tornato_alla_decisione_niente_fase_nuova(tmp_path, monkeypatch)
     n = len(_post(finto))
     T._decisione(tmp_path, T.GIORNO + 2)
     d.tick(G2)
-    nuovi = _post(finto)[n:]
-    st = d.carica()
     d.tick(G2 + 60)
     st = d.carica()
-    assert "capitale_in_attesa" not in st and "fase_nuova" not in st
+    assert "capitale_in_attesa" not in st and "fase_nuova" not in st and "prelievo" not in st
     assert fb.get_rtdb("/conto_vero/conto_ridotto")["capitale"] == 280.0
+    assert not [q for q in _post(finto)[n:] if q["type"] == "MARKET" and q.get("reduceOnly") == "true"]   # nessuna chiusura intera
 
 
 # 274 (riesame del 28 novembre, reviews/reports/2026-11-28-conto-vero-G1-bis.md): il resto a mercato segue la regola delle sole

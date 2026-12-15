@@ -185,6 +185,8 @@ def test_i_limiti_del_conto_vero_sono_fissati():
     assert cv.STRATEGIA == "F5" and cv.FILE_STRATEGIA == f5.FILE_STATO and cv.FILE_STRATEGIA.name == "paper_f5.json"
     assert cv.ContoVeroG1.STRATEGIA == "F5" and cv.ContoVeroG1.QUANDO_DECIDE == cv.QUANDO_DECIDE      # 3 dicembre 2026
     assert (cv.TOLLERANZA_SALDO, cv.TOLLERANZA_SALDO_MINIMA, cv.LETTURE_SALDO_SOTTO) == (0.005, 1.0, 3)          # problema 64
+    assert cv.RIPARTENZA_DA_SOLA is True and cv.ContoVeroG1.RIPARTENZA_DA_SOLA is True                # 12 dicembre 2026 (C355 c)
+    assert (cv.RAMO_COPIA, cv.ATTESA_DOPO_LA_COPIA_S) == ("stato_copia", 300)                      # 13 dicembre 2026, punto 9
     assert (cv.RITARDO_REDDITI_S, cv.SOVRAPPOSIZIONE_REDDITI_S, cv.ERRORI_REDDITI_PRIMA_DELL_ALLARME) == (60, 900, 3)
     assert cv.PERCORSI_DEGLI_ORDINI == ("bot/portafoglio", "bot/execution", "bot/risk", "bot/config.py", "bot/main.py")
     # 12 novembre 2026: la versione la approva il proprietario su Firebase, non un tag di git; «riparti» in due passi, senza file
@@ -360,23 +362,39 @@ def test_blocco_a_meta_ribilancio_gli_ordini_limite_vivono_la_loro_ora(tmp_path,
     assert "ordini" not in d.carica()
 
 
-def test_dopo_un_blocco_si_riparte_alla_decisione_di_g1_dopo(tmp_path, monkeypatch):
-    """Ogni riaccensione aspetta la mezzanotte: tolto il blocco a metà giornata, niente fino alla decisione dopo."""
+def _limite(finto):
+    return [q for q in _post(finto) if q["type"] == "LIMIT"]
+
+
+def test_dopo_un_blocco_la_decisione_non_eseguita_si_esegue_appena_finisce(tmp_path, monkeypatch):
+    """Il proprietario, 13 dicembre 2026 (`docs/da_fare_proprietario.md`, punto 8): «la settimana non si salta mai». Un blocco (la
+    versione non approvata) sopra la decisione di G1: tolto il blocco a metà giornata, la decisione di oggi, non ancora eseguita, si
+    esegue subito e una volta sola (prima si aspettava la decisione dopo). Un blocco tolto dopo una decisione già eseguita non la
+    rifà."""
     codice = [None]
     d, fb, finto = _conto(tmp_path, monkeypatch, codice=lambda: codice[0])
     _fino_alla_decisione_dopo(d, tmp_path)
-    assert len(_aperture(finto)) == 2
+    assert len(_limite(finto)) == 2
     codice[0] = "nessuna versione approvata dal proprietario"
     d.tick(DOPO + 7200)
+    codice[0] = None
+    d.tick(DOPO + 9000)                                # sbloccato: la decisione di oggi era già eseguita, niente di nuovo
+    assert len(_limite(finto)) == 2 and d.carica()["ultimo_giorno"] == GIORNO + 1
+    codice[0] = "nessuna versione approvata dal proprietario"
+    d.tick(DOPO + 10800)
     _decisione(tmp_path, GIORNO + 2)
     d.tick((GIORNO + 2) * 86400.0 + 400)
+    assert len(_limite(finto)) == 2                    # bloccato alla decisione: niente
     codice[0] = None
-    d.tick((GIORNO + 2) * 86400.0 + 12 * 3600)         # sbloccato a metà giornata, con la decisione di oggi nel file
+    d.tick((GIORNO + 2) * 86400.0 + 12 * 3600)         # sbloccato a metà giornata, con la decisione di oggi nel file: si esegue
+    assert {q["symbol"] for q in _limite(finto)[2:]} == {"AUSDT", "BUSDT"}
+    assert d.carica()["ultimo_giorno"] == GIORNO + 2 and fb.get_rtdb("/conto_vero/allarmi/ordini_vietati") is None
     d.tick((GIORNO + 2) * 86400.0 + 13 * 3600)
-    assert len(_aperture(finto)) == 2 and fb.get_rtdb("/conto_vero/allarmi/ordini_vietati") is None
+    d.tick((GIORNO + 2) * 86400.0 + 14 * 3600)
+    assert len(_limite(finto)) == 4                    # una volta sola
     _decisione(tmp_path, GIORNO + 3)
     d.tick((GIORNO + 3) * 86400.0 + 400)
-    assert {q["symbol"] for q in _aperture(finto)[2:]} == {"AUSDT", "BUSDT"}
+    assert len(_limite(finto)) > 4
 
 
 def test_codice_non_approvato_all_avvio_serve_un_riavvio(tmp_path, monkeypatch):
@@ -430,20 +448,38 @@ def test_un_versamento_non_cambia_il_valore_del_conto(tmp_path, monkeypatch):
     assert fb.get_rtdb("/conto_vero/movimenti_non_contati")["movimenti"] == {"TRANSFER USDT": 250.0}
 
 
-def test_un_prelievo_non_fa_scattare_lo_stop_ma_ferma_gli_ordini_nuovi(tmp_path, monkeypatch):
+def test_un_prelievo_non_fa_scattare_lo_stop_e_vale_subito_senza_chiudere(tmp_path, monkeypatch):
+    """Il proprietario, 13 dicembre 2026 (punto 6): «il valore è sempre il saldo letto da Binance. Un prelievo non chiude niente: il
+    bot usa subito il saldo nuovo e abbassa il riferimento dello stop della stessa cifra». 180 USDT prelevati da 280: niente stop
+    (prima del problema 58 valeva come una perdita del 64%), niente ordini fermati (prima fino alla fase nuova del lunedì); appena il
+    prelievo si vede (tre letture e la riga del movimento) il capitale è 100, massimo dello stop e capitale di partenza scendono di 180;
+    la decisione dopo riduce le posizioni su 100, senza chiudere tutto."""
     finto = _Vero()
     finto.equity, finto.posizioni_vive = "280", True
     d, fb, finto = _conto(tmp_path, monkeypatch, finto)
     _fino_alla_decisione_dopo(d, tmp_path)
+    d.tick(DOPO + 3700)                                # il resto a mercato del primo ribilancio
+    st = d.carica()
+    massimo, iniziale = float(st["massimo"]), float(st["capitale_iniziale"])
     finto.equity = "100"                               # 180 USDT prelevati
-    finto.entrate.append(_riga("TRANSFER", -180.0))
+    finto.entrate.append(_riga("TRANSFER", -180.0, dopo_s=3750))
     for k in range(3):                                 # tre letture di fila (problema 64)
-        d.tick(DOPO + 600 + 60 * k)
-    assert "fermo" not in d.carica()                   # prima il prelievo valeva come una perdita del 64%: stop
+        d.tick(DOPO + 3800 + 60 * k)
+    st = d.carica()
+    assert "fermo" not in st and not {"prelievo", "saldo_sotto", "capitale_in_attesa", "fase_nuova"} & set(st)
+    cr = st["conto_ridotto"]
+    assert cr["capitale"] == 100.0 and cr["prelievi"][0]["usdt"] == 180.0 and cr["movimenti_aggiunti"] == -180.0
+    assert float(st["massimo"]) == massimo - 180.0 and float(st["capitale_iniziale"]) == iniziale - 180.0
+    assert fb.get_rtdb("/conto_vero/massimo")["valore"] == round(massimo - 180.0, 2)
+    assert fb.get_rtdb("/conto_vero/conto_ridotto")["capitale"] == 100.0
+    assert fb.get_rtdb("/conto_vero/allarmi/ordini_vietati") is None
+    n = len(_post(finto))
     _decisione(tmp_path, GIORNO + 2)
     d.tick((GIORNO + 2) * 86400.0 + 400)
-    assert len(_aperture(finto)) == 2
-    assert "sotto il valore del bot" in fb.get_rtdb("/conto_vero/allarmi/ordini_vietati")["testo"]
+    nuovi = _post(finto)[n:]
+    assert nuovi and all(q.get("reduceOnly") == "true" for q in nuovi)      # solo riduzioni, a limite: niente chiuso a mercato
+    assert {(q["symbol"], q["side"], q["type"]) for q in nuovi} == {("AUSDT", "SELL", "LIMIT"), ("BUSDT", "BUY", "LIMIT")}
+    assert d.carica()["conto_ridotto"]["capitale"] == 100.0 and "fermo" not in d.carica()
 
 
 def test_i_redditi_del_conto_fanno_il_valore_e_oltre_il_doppio_del_tetto_niente_ordini(tmp_path, monkeypatch):
@@ -843,10 +879,11 @@ def test_spento_e_svuotato_da_binance_poi_nessuna_richiesta(tmp_path, monkeypatc
 
 
 @pytest.mark.parametrize("perdita", ["cancellato", "illeggibile"])
-def test_stato_perso_dopo_un_fermo_si_riparte_solo_con_un_riparti_nuovo(tmp_path, monkeypatch, perdita):
-    """Problema 57 (prova p3c): il pulsante della dashboard ferma il conto, poi il file di stato si perde: il conto vero non riapre
-    alla mezzanotte; resta fermo finché non arriva un «riparti» nuovo in due passi dalla dashboard (la conferma del fermo di prima
-    non vale: il fermo dello stato perso ha la sua ora)."""
+def test_stato_perso_dopo_un_fermo_si_riprende_e_resta_fermo_fino_al_riparti(tmp_path, monkeypatch, perdita):
+    """Problema 57 (prova p3c) e il proprietario, 13 dicembre 2026 (punto 9: la memoria non si deve perdere): il pulsante della
+    dashboard ferma il conto, poi il file di stato si perde (cancellato con il bot acceso, o illeggibile e il bot riavviato). Il bot si
+    rimette dall'ultimo stato salvato da questo processo o, dopo il riavvio, dalla copia su Firebase: lo stesso fermo, il conto non
+    riapre alla mezzanotte e riparte solo con il «riparti» in due passi per quel fermo (prima: un fermo nuovo «stato perso»)."""
     finto = _Vero()
     finto.equity, finto.posizioni_vive = "290", True
     d, fb, finto = _conto(tmp_path, monkeypatch, finto)
@@ -854,38 +891,50 @@ def test_stato_perso_dopo_un_fermo_si_riparte_solo_con_un_riparti_nuovo(tmp_path
     d.tick(DOPO + 3700)
     fb.set_rtdb(cv.COMANDO_CHIUDI, True)
     d.tick(DOPO + 3800)
-    assert d.carica()["fermo"]["motivo"] == "pulsante della dashboard"
-    conferma_di_prima = _conferma_della_dashboard(fb)
+    fermo = d.carica()["fermo"]
+    assert fermo["motivo"] == "pulsante della dashboard"
     for k in range(3):
         d.tick(DOPO + 3900 + 60 * k)
-    if perdita == "cancellato":                        # il segno dell'accensione resta su Firebase
+    prima = d.carica()
+    assert prima["fermo"].get("vuoto")
+    assert json.loads(fb.get_rtdb("/conto_vero/stato_copia")["stato"]) == prima           # la copia è lo stato del file
+    if perdita == "cancellato":                        # con il bot acceso: l'ultimo stato salvato da questo processo
         (tmp_path / "st.json").unlink()
-    else:                                              # illeggibile, e dopo un riavvio con Firebase senza tracce: basta il file
+    else:                                              # illeggibile, e il bot riavviato: lo stesso database, la memoria vuota
         (tmp_path / "st.json").write_text("{rotto")
-        d, fb, _ = _conto(tmp_path, monkeypatch, finto)
+        d, fb, _ = _conto(tmp_path, monkeypatch, finto, fb=_Fb(vero=fb.vero))
         _decisione(tmp_path, GIORNO + 1)
     aperture = len(_aperture(finto))
-    fb.proprietario(cv.COMANDO_RIPARTI, True)          # una richiesta e una conferma rimaste da prima: non valgono
-    fb.proprietario(cv.COMANDO_RIPARTI_CONFERMA, conferma_di_prima)
-    for k in range(3):
-        d.tick(DOPO + 4200 + 60 * k)
+    d.tick(DOPO + 4200)
+    st = d.carica()
+    assert st["fermo"]["ora"] == fermo["ora"] and st["fermo"]["motivo"] == "pulsante della dashboard"
+    assert st["conto_ridotto"] == prima["conto_ridotto"] and st["massimo"] == prima["massimo"]
+    assert "ripreso" in fb.get_rtdb("/conto_vero/allarmi/stato_perso")["testo"]
     _decisione(tmp_path, GIORNO + 2)
     d.tick((GIORNO + 2) * 86400.0 + 400)
-    assert len(_aperture(finto)) == aperture
-    assert "stato del conto vero perso" in d.carica()["fermo"]["motivo"] and "dashboard" in d.carica()["fermo"]["motivo"]
-    assert fb.get_rtdb("/conto_vero/allarmi/stato_perso")
-    assert _conferma_della_dashboard(fb) != conferma_di_prima
-    fb.proprietario(cv.COMANDO_RIPARTI, True)          # la conferma del fermo di prima, anche con una richiesta nuova: niente
-    fb.proprietario(cv.COMANDO_RIPARTI_CONFERMA, conferma_di_prima)
-    d.tick((GIORNO + 2) * 86400.0 + 460)
-    assert d.carica().get("fermo")
+    assert len(_aperture(finto)) == aperture and d.carica().get("fermo")      # senza «riparti» non compra
     _riparti_in_due_passi(fb)
-    d.tick((GIORNO + 2) * 86400.0 + 520)
+    d.tick((GIORNO + 2) * 86400.0 + 460)
     assert "fermo" not in d.carica()
     assert fb.get_rtdb("/conto_vero/allarmi/stato_perso") is None             # problema 68: si spegne al «riparti»
     _decisione(tmp_path, GIORNO + 3)
     d.tick((GIORNO + 3) * 86400.0 + 400)
     assert {q["symbol"] for q in _aperture(finto)[aperture:]} == {"AUSDT", "BUSDT"}
+
+
+def test_stato_illeggibile_e_firebase_senza_tracce_vale_la_prima_accensione(tmp_path, monkeypatch):
+    """Il file di stato illeggibile e un Firebase senza nessuna traccia dell'accensione (né `acceso_dal`, né fermo, né copia: un
+    database nuovo): niente da riprendere, vale la prima accensione di sempre, con il conto da trovare vuoto (problema 59) e gli ordini
+    solo dalla decisione dopo."""
+    finto = _Vero(simboli=("AUSDT", "BUSDT", "CUSDT"))
+    finto.equity = "280"
+    finto.posizioni["CUSDT"] = 10.0                    # una posizione sul conto
+    (tmp_path / "st.json").write_text("{rotto")
+    d, fb, finto = _conto(tmp_path, monkeypatch, finto)
+    _fino_alla_decisione_dopo(d, tmp_path)
+    st = d.carica()
+    assert not st.get("fermo") and not st.get("acceso_dal") and "stato_perso" not in (st.get("allarmi") or {})
+    assert _scritture(finto) == [] and "il conto non è vuoto" in fb.get_rtdb("/conto_vero/allarmi/conto_non_vuoto")["testo"]
 
 
 @pytest.mark.parametrize("estraneo", ["posizione", "ordine"])
@@ -1177,7 +1226,8 @@ def test_firebase_muto_alla_prima_lettura_si_rilegge(tmp_path):
 def test_66_stato_perso_e_firebase_muto_al_primo_giro_non_si_riarma(tmp_path, monkeypatch):
     """Problema 66 (prova r1 della revisione dell'8 novembre 2026): pulsante, conto vuoto, file di stato perso, riavvio con Firebase
     muto proprio al primo giro. Prima il conto si riarmava subito e alla mezzanotte comprava senza «riparti»; ora niente prima
-    accensione finché Firebase non risponde, e quando risponde il conto è fermo e aspetta il «riparti»."""
+    accensione finché Firebase non risponde, e quando risponde il conto si rimette dalla copia dello stato (13 dicembre 2026): è
+    fermo, con il fermo del pulsante, e aspetta il «riparti»."""
     finto = _Vero()
     finto.equity, finto.posizioni_vive = "280", True
     d, fb, finto = _conto(tmp_path, monkeypatch, finto)
@@ -1197,10 +1247,12 @@ def test_66_stato_perso_e_firebase_muto_al_primo_giro_non_si_riarma(tmp_path, mo
     assert not st.get("acceso_dal") and not st.get("fermo")
     assert "Firebase non risponde" in st["allarmi"]["ordini_vietati"] and "già stato acceso" in st["allarmi"]["ordini_vietati"]
     d2.tick(DOPO + 360)                                # ancora muto: ancora niente
-    assert not d2.carica().get("acceso_dal")
+    assert not d2.carica().get("acceso_dal") and d2.carica().get("stato_da_riprendere")
     riavviato.muto = False
     d2.tick(DOPO + 420)
-    assert "stato del conto vero perso" in d2.carica()["fermo"]["motivo"]
+    assert d2.carica()["fermo"]["motivo"] == "pulsante della dashboard"        # lo stato ripreso dalla copia su Firebase
+    assert "ripreso dalla copia su Firebase" in d2.carica()["allarmi"]["stato_perso"]
+    assert "stato_da_riprendere" not in d2.carica()
     _decisione(tmp_path, GIORNO + 2)
     d2.tick((GIORNO + 2) * 86400.0 + 400)
     assert len(_aperture(finto)) == aperture           # senza «riparti» non compra
@@ -1210,6 +1262,190 @@ def test_66_stato_perso_e_firebase_muto_al_primo_giro_non_si_riarma(tmp_path, mo
     _decisione(tmp_path, GIORNO + 3)
     d2.tick((GIORNO + 3) * 86400.0 + 400)
     assert {q["symbol"] for q in _aperture(finto)[aperture:]} == {"AUSDT", "BUSDT"}
+
+
+# ---- il proprietario, 13 dicembre 2026 (`docs/da_fare_proprietario.md`, punto 9, «fai in modo che non accada»): la memoria non si
+# perde. Una copia dello stato su Firebase a ogni salvataggio; senza file il bot si rimette da lì; senza copia non chiude niente ----
+def _acceso_con_posizioni(tmp_path, monkeypatch):
+    finto = _Vero()
+    finto.equity, finto.posizioni_vive = "280", True
+    d, fb, finto = _conto(tmp_path, monkeypatch, finto)
+    _fino_alla_decisione_dopo(d, tmp_path)
+    d.tick(DOPO + 3700)                                # il resto a mercato: AUSDT lunga, BUSDT corta
+    assert finto.posizioni["AUSDT"] > 0 > finto.posizioni["BUSDT"]
+    return d, fb, finto
+
+
+def _riavvio(tmp_path, monkeypatch, finto, fb, giorno=GIORNO + 1):
+    """Il bot riavviato: lo stesso database di Firebase, lo specchio e la memoria del processo vuoti (`_conto` riscrive la decisione
+    del 24 ottobre: qui si rimette quella di ``giorno``)."""
+    d2, fb2, _ = _conto(tmp_path, monkeypatch, finto, fb=_Fb(vero=fb.vero))
+    _decisione(tmp_path, giorno)
+    return d2, fb2
+
+
+def test_9_la_copia_dello_stato_va_su_firebase_dopo_l_accensione_e_quando_cambia(tmp_path, monkeypatch):
+    """La copia (`/conto_vero/stato_copia`: l'ora e lo stato come testo JSON) si scrive a ogni salvataggio dopo l'accensione, uguale
+    al file; non prima (uno stato perso e non ancora ripreso, quasi vuoto, non cancella la copia buona); non di nuovo se lo stato non
+    cambia; di nuovo se la scrittura di prima non è arrivata."""
+    d, fb, finto = _conto(tmp_path, monkeypatch)
+    d.salva({"blocco": "prima dell'accensione"})
+    assert fb.get_rtdb("/conto_vero/stato_copia") is None
+    d.tick(MEZZOGIORNO)                                # acceso: la copia è il file
+    copia = fb.get_rtdb("/conto_vero/stato_copia")
+    assert json.loads(copia["stato"]) == d.carica() and copia["ora"] == MEZZOGIORNO + 1.0
+    st = d.carica()
+    n = fb.scritti.count("/conto_vero/stato_copia")
+    d.salva(st)
+    assert fb.scritti.count("/conto_vero/stato_copia") == n          # lo stesso stato: niente
+    fb.scritture_ferme = True
+    st["prova"] = 1
+    d.salva(st)
+    fb.scritture_ferme = False
+    assert "prova" not in json.loads(fb.get_rtdb("/conto_vero/stato_copia")["stato"])
+    d.salva(st)                                        # la scrittura di prima non è arrivata: si riscrive
+    assert json.loads(fb.get_rtdb("/conto_vero/stato_copia")["stato"])["prova"] == 1
+    d.salva({"capitale_in_attesa": 1.0})               # uno stato senza accensione non tocca la copia
+    assert json.loads(fb.get_rtdb("/conto_vero/stato_copia")["stato"])["prova"] == 1
+
+
+def test_9_file_perso_e_riavvio_si_riprende_dalla_copia_senza_chiudere_niente(tmp_path, monkeypatch):
+    """Il file di stato cancellato e il bot riavviato: lo stato torna dalla copia su Firebase (capitale, massimo, pavimento, l'ultima
+    decisione eseguita, gli obiettivi), niente si chiude e niente si ferma; la decisione dopo si esegue come sempre e toglie l'allarme
+    `stato_perso`. La copia è di adesso (il saldo è il valore del bot): nessuna attesa."""
+    d, fb, finto = _acceso_con_posizioni(tmp_path, monkeypatch)
+    prima = d.carica()
+    (tmp_path / "st.json").unlink()
+    d2, fb2 = _riavvio(tmp_path, monkeypatch, finto, fb)
+    n = len(_post(finto))
+    d2.tick(DOPO + 3800)
+    st = d2.carica()
+    for k in ("acceso_dal", "conto_ridotto", "massimo", "massimo_dal", "capitale_iniziale", "ultimo_giorno", "obiettivi"):
+        assert st[k] == prima[k], k
+    assert "fermo" not in st and _post(finto)[n:] == [] and "attesa_fino" not in st["ripreso_dalla_copia"]
+    assert "ripreso dalla copia su Firebase" in fb2.get_rtdb("/conto_vero/allarmi/stato_perso")["testo"]
+    assert fb2.get_rtdb("/conto_vero/allarmi/ordini_vietati") is None
+    _decisione(tmp_path, GIORNO + 2, {"AUSDT": 0.4, "BUSDT": -0.4})
+    d2.tick((GIORNO + 2) * 86400.0 + 400)
+    nuovi = _post(finto)[n:]
+    assert {(q["symbol"], q["side"], q.get("reduceOnly")) for q in nuovi} == {("AUSDT", "SELL", "true"), ("BUSDT", "BUY", "true")}
+    assert fb2.get_rtdb("/conto_vero/allarmi/stato_perso") is None and "ripreso_dalla_copia" not in d2.carica()
+
+
+def test_9_file_perso_con_il_bot_acceso_si_riprende_dalla_memoria_anche_senza_firebase(tmp_path, monkeypatch):
+    """Il file di stato si perde mentre il bot gira, con Firebase muto e senza copia: il bot si rimette dall'ultimo stato che ha
+    salvato lui (in memoria), senza aspettare Firebase e senza ricostruire niente."""
+    d, fb, finto = _acceso_con_posizioni(tmp_path, monkeypatch)
+    prima = d.carica()
+    (tmp_path / "st.json").unlink()
+    fb.vero.set_rtdb("/conto_vero/stato_copia", None)
+    fb.muto = True
+    n = len(_post(finto))
+    d.tick(DOPO + 3800)
+    st = d.carica()
+    assert st["conto_ridotto"] == prima["conto_ridotto"] and st["massimo"] == prima["massimo"] and "fermo" not in st
+    assert "dall'ultimo stato salvato da questo processo" in st["allarmi"]["stato_perso"] and _post(finto)[n:] == []
+
+
+def test_9_senza_copia_niente_chiusure_e_lo_stop_resta_con_il_saldo_come_massimo(tmp_path, monkeypatch):
+    """Il file di stato e la copia persi (la traccia dell'accensione su Firebase resta, nessun fermo): prima il conto si fermava e
+    chiudeva tutto fino al conto vuoto; ora niente chiusure, le posizioni restano, lo stop resta attivo con il saldo di Binance (270)
+    come nuovo massimo e capitale di partenza, la decisione dopo procede normalmente, con l'allarme `stato_perso`; sotto il 65% del
+    saldo lo stop scatta."""
+    d, fb, finto = _acceso_con_posizioni(tmp_path, monkeypatch)
+    acceso = fb.vero.get_rtdb("/conto_vero/acceso_dal")["ora"]
+    (tmp_path / "st.json").unlink()
+    fb.vero.set_rtdb("/conto_vero/stato_copia", None)
+    finto.equity, finto.non_realizzato = "250", -20.0  # saldo 270, 20 di perdita non realizzata
+    d2, fb2 = _riavvio(tmp_path, monkeypatch, finto, fb)
+    n = len(_post(finto))
+    d2.tick(DOPO + 3800)
+    st = d2.carica()
+    assert "fermo" not in st and _post(finto)[n:] == [] and finto.posizioni["AUSDT"] > 0 > finto.posizioni["BUSDT"]
+    cr = st["conto_ridotto"]
+    assert cr["capitale"] == 270.0 and cr["perche"] == "stato perso" and cr["saldo_usdt_letto"] == 270.0
+    assert (float(st["massimo"]), st["capitale_iniziale"], st["ultimo_giorno"], st["acceso_dal"]) == (270.0, 270.0, GIORNO + 1, acceso)
+    testo = fb2.get_rtdb("/conto_vero/allarmi/stato_perso")["testo"]
+    assert "nessuna copia" in testo and "niente chiusure" in testo and "270.00" in testo
+    assert abs(fb2.get_rtdb("/conto_vero/stato")["stop_a"] - 0.65 * 270.0) < 0.01
+    assert json.loads(fb2.get_rtdb("/conto_vero/stato_copia")["stato"]) == st                 # la copia nuova
+    _decisione(tmp_path, GIORNO + 2)
+    d2.tick((GIORNO + 2) * 86400.0 + 400)
+    assert [q for q in _post(finto)[n:] if q["type"] == "LIMIT"] and not d2.carica().get("fermo")
+    assert fb2.get_rtdb("/conto_vero/allarmi/stato_perso") is None
+    finto.equity, finto.non_realizzato = "170", -100.0  # sotto il 65% dei 270
+    d2.tick((GIORNO + 2) * 86400.0 + 600)
+    assert d2.carica()["fermo"]["motivo"].startswith("stop sul conto")
+
+
+def test_9_la_copia_piu_vecchia_dell_ultimo_fermo_resta_ferma(tmp_path, monkeypatch):
+    """Il pulsante ferma il conto, ma la copia arrivata su Firebase è quella di prima del fermo (la sua scrittura non è arrivata) e il
+    file si perde: il fermo su Firebase non è quello della copia, quindi il conto resta fermo (lo stato perso, problema 57) con il
+    capitale e il massimo della copia, e riparte solo con il «riparti» in due passi."""
+    d, fb, finto = _acceso_con_posizioni(tmp_path, monkeypatch)
+    copia = fb.vero.get_rtdb("/conto_vero/stato_copia")
+    fb.proprietario(cv.COMANDO_CHIUDI, True)
+    d.tick(DOPO + 3800)
+    assert fb.get_rtdb("/conto_vero/fermo")["motivo"] == "pulsante della dashboard"
+    fb.vero.set_rtdb("/conto_vero/stato_copia", copia)
+    (tmp_path / "st.json").unlink()
+    d2, fb2 = _riavvio(tmp_path, monkeypatch, finto, fb)
+    d2.tick(DOPO + 3900)
+    st = d2.carica()
+    assert "più vecchia dell'ultimo fermo" in st["fermo"]["motivo"] and st.get("stato_perso")
+    assert st["conto_ridotto"] == json.loads(copia["stato"])["conto_ridotto"] and "ordini" not in st
+    n = len(_aperture(finto))
+    _decisione(tmp_path, GIORNO + 2)
+    d2.tick((GIORNO + 2) * 86400.0 + 400)
+    assert len(_aperture(finto)) == n and d2.carica().get("fermo")
+
+
+def test_9_con_firebase_muto_la_copia_non_si_legge_niente_ordini_finche_non_risponde(tmp_path, monkeypatch):
+    """Il file si perde con Firebase muto (la memoria del processo vuota, come dopo un riavvio; la traccia dell'accensione già letta):
+    la copia non si legge, niente ordini nuovi nemmeno alla decisione, e il segno resta nel file; quando Firebase risponde lo stato
+    torna dalla copia e la decisione bloccata si esegue subito."""
+    d, fb, finto = _acceso_con_posizioni(tmp_path, monkeypatch)
+    prima = d.carica()
+    (tmp_path / "st.json").unlink()
+    d._in_memoria = None
+    fb.muto = True
+    _decisione(tmp_path, GIORNO + 2, {"AUSDT": 0.4, "BUSDT": -0.4})
+    t = (GIORNO + 2) * 86400.0 + 400
+    n = len(_post(finto))
+    d.tick(t)
+    d.tick(t + 60)
+    st = d.carica()
+    assert "la copia dello stato non si legge" in st["stato_da_riprendere"]["motivo"] and _post(finto)[n:] == []
+    assert "la copia dello stato non si legge" in st["allarmi"]["ordini_vietati"]
+    assert not st.get("acceso_dal") and not st.get("fermo")
+    fb.muto = False
+    d.tick(t + 120)
+    st = d.carica()
+    assert st["conto_ridotto"] == prima["conto_ridotto"] and "stato_da_riprendere" not in st and st["ultimo_giorno"] == GIORNO + 2
+    assert {(q["symbol"], q["side"]) for q in _post(finto)[n:]} == {("AUSDT", "SELL"), ("BUSDT", "BUY")}
+
+
+def test_9_copia_con_il_saldo_sotto_il_valore_niente_ordini_per_cinque_minuti(tmp_path, monkeypatch):
+    """Una copia vecchia: mentre il bot era giù una perdita realizzata di 30 (saldo 250). Ripreso alla decisione, il valore del bot della
+    copia (280) è sopra il saldo: niente ordini nuovi per 5 minuti, intanto si rileggono i redditi; poi la decisione si esegue sul
+    valore giusto (250), senza chiudere tutto."""
+    d, fb, finto = _acceso_con_posizioni(tmp_path, monkeypatch)
+    (tmp_path / "st.json").unlink()
+    finto.equity = "250"
+    finto.entrate.append(_riga("REALIZED_PNL", -30.0, dopo_s=3750))
+    d2, fb2 = _riavvio(tmp_path, monkeypatch, finto, fb, giorno=GIORNO + 2)
+    t = (GIORNO + 2) * 86400.0 + 400
+    n = len(_post(finto))
+    d2.tick(t)
+    st = d2.carica()
+    assert st["ripreso_dalla_copia"]["attesa_fino"] == t + cv.ATTESA_DOPO_LA_COPIA_S and _post(finto)[n:] == []
+    assert "sotto il valore del bot" in st["allarmi"]["ordini_vietati"]
+    d2.tick(t + 200)
+    assert _post(finto)[n:] == []
+    d2.tick(t + cv.ATTESA_DOPO_LA_COPIA_S + 20)
+    nuovi = _post(finto)[n:]
+    assert nuovi and all(q.get("reduceOnly") == "true" and q["type"] == "LIMIT" for q in nuovi)    # su 250, solo riduzioni
+    assert d2._redditi == -30.0 and d2.carica()["ultimo_giorno"] == GIORNO + 2
 
 
 def test_prima_accensione_lo_stop_non_chiude_le_posizioni_non_del_bot(tmp_path, monkeypatch):
@@ -1469,8 +1705,9 @@ def test_la_versione_si_pubblica_anche_da_spento_senza_richieste_a_binance(tmp_p
 
 def test_firebase_muto_niente_ordini_nuovi_anche_con_l_approvazione_nello_specchio(tmp_path, monkeypatch):
     """Se Firebase non risponde non è mai «approvato»: l'ultima approvazione letta (ancora nello specchio in memoria) non vale e
-    alla decisione di G1 non parte nessun ordine; dopo tre controlli l'allarme. Quando Firebase torna, l'allarme si spegne e il
-    conto ricompra alla decisione di G1 dopo."""
+    alla decisione di G1 non parte nessun ordine; dopo tre controlli l'allarme. Quando Firebase torna, l'allarme si spegne e la
+    decisione che il buco ha bloccato si esegue subito (il proprietario, 13 dicembre 2026: «la settimana non si salta mai»; prima
+    si aspettava la decisione dopo)."""
     repo = tmp_path / "repo"
     primo = _repo(repo)
     finto = _Vero()
@@ -1495,10 +1732,8 @@ def test_firebase_muto_niente_ordini_nuovi_anche_con_l_approvazione_nello_specch
     fb.muto = False
     d.tick(DOPO + 180)
     assert "versione_approvata" not in d.carica()["allarmi"] and "ordini_vietati" not in d.carica()["allarmi"]
-    assert fb.get_rtdb("/conto_vero/allarmi/versione_approvata") is None and _scritture(finto) == []
-    _decisione(tmp_path, GIORNO + 2)
-    d.tick((GIORNO + 2) * 86400.0 + 400)
-    assert {q["symbol"] for q in _aperture(finto)} == {"AUSDT", "BUSDT"}
+    assert fb.get_rtdb("/conto_vero/allarmi/versione_approvata") is None
+    assert {q["symbol"] for q in _aperture(finto)} == {"AUSDT", "BUSDT"} and d.carica()["ultimo_giorno"] == GIORNO + 1
 
 
 def test_una_sola_lettura_persa_della_versione_si_riprova_subito(tmp_path, monkeypatch):
