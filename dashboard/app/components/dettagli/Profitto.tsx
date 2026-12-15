@@ -62,7 +62,7 @@ export default function Profitto({ def, dati }: { def: DefStrategia; dati: DatiP
                 const g = payload[0].payload as PuntoProfitto;
                 return (
                   <Suggerimento
-                    titolo={`${giornoBreve(g.giorno)}${g.partenza ? ' · partenza' : g.inCorso ? ' · oggi, in corso' : ''}`}
+                    titolo={`${giornoBreve(g.giorno)}${g.partenza ? (dati.dalCapitale ? ' · partenza' : ' · inizio del periodo') : g.inCorso ? ' · oggi, in corso' : ''}`}
                     voci={[{ chiave: 'p', nome: def.breve, colore: def.colore, forma: 'linea', valore: pct(g.p) }]}
                     nota={`${segno(g.guadagno, def.unita)} · valore ${soldi(g.valore, def.unita)}`} />
                 );
@@ -84,14 +84,16 @@ export default function Profitto({ def, dati }: { def: DefStrategia; dati: DatiP
           <table className="cr-tabella">
             <thead>
               <tr><th>Giorno</th><th>Del giorno</th><th>In soldi, del giorno</th><th>Le posizioni, del giorno (stima)</th>
-                <th>Dalla partenza</th><th>Valore</th></tr>
+                <th>{dati.dalCapitale ? 'Dalla partenza' : "Dall'inizio del periodo"}</th><th>Valore</th></tr>
             </thead>
             <tbody>
               {/* il proprietario, 13 dicembre 2026: «non si capisce il profitto vero del giorno»: accanto a quello dalla partenza, quello
                   del solo giorno (valore del giorno contro quello del giorno prima) */}
               {righe.map((r, i) => ({ r, prima: i > 0 ? righe[i - 1] : null })).reverse().map(({ r, prima }) => (
                 <tr key={r.giorno}>
-                  <td>{giornoBreve(r.giorno)}{r.partenza ? ' (partenza)' : r.inCorso ? ' (oggi)' : ''}</td>
+                  {/* il proprietario, 15 dicembre 2026: «il grafico è sbagliato, la partenza è il 7 novembre»: con 7 o 30 giorni la prima
+                      riga è l'inizio del periodo scelto, non la partenza del conto («Dall'inizio» parte dal capitale) */}
+                  <td>{giornoBreve(r.giorno)}{r.partenza ? (dati.dalCapitale ? ' (partenza)' : ' (inizio del periodo)') : r.inCorso ? ' (oggi)' : ''}</td>
                   <td>{prima && prima.valore ? pct(r.valore / prima.valore - 1) : '—'}</td>
                   <td>{prima ? segno(r.valore - prima.valore, def.unita) : '—'}</td>
                   <td>{prima && prima.valore && esposizione(def.ramo, r.giorno)

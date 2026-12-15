@@ -286,6 +286,13 @@ meglio cambiare tutte le strategie attuali a 300%? Come se fino a ieri era 200 e
   resta su F5 al 300%: il codice lo fa già, perché legge i pesi del paper di F5. Ha chiesto poi cosa succederebbe aprendolo subito con 250
   dollari: oggi non partirebbe (minimo di 500 USDT nel codice, ancora da confermare da lui) e mancano i passi dell'accensione.
 
+## 15 dicembre 2026: il conto vero a gennaio; fino a fine anno strategie nuove o migliori
+Le parole del proprietario: «il conto vero si apre a gennaio; da qui a fine anno devi trovare altre strategie o migliorare quelle
+attuali: questo è il tuo obiettivo finché non ce la fai». Cosa cambia: il progetto in corso (`docs/SESSION_STATE.md`) è trovare strategie
+nuove o migliorare F5 e G1 entro il 31 dicembre; il codice del conto vero si finisce per l'apertura di gennaio (le revisioni e la sua
+richiesta esplicita restano). Lo stesso giorno, sulla tabella del demo che partiva dal 15 novembre: «il grafico è sbagliato, la partenza è il
+7 novembre»: con il periodo di 30 giorni la prima riga è l'inizio del periodo, ora scritto così.
+
 ## 13 dicembre 2026, mattina: il carry di Bitcoin ed Ether diventa una strategia a parte
 Alla domanda se portare avanti il funding incassato su Bitcoin ed Ether coperto a pronti (prova 211, variante A: +10,1% l'anno sul
 capitale, ogni anno positivo, discesa −0,5%, esame 1,00; «no» per la condizione scritta della miscela con F5), il proprietario: «si porta
