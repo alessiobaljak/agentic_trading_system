@@ -286,6 +286,11 @@ meglio cambiare tutte le strategie attuali a 300%? Come se fino a ieri era 200 e
   resta su F5 al 300%: il codice lo fa già, perché legge i pesi del paper di F5. Ha chiesto poi cosa succederebbe aprendolo subito con 250
   dollari: oggi non partirebbe (minimo di 500 USDT nel codice, ancora da confermare da lui) e mancano i passi dell'accensione.
 
+## 15 dicembre 2026: il conto vero a gennaio parte al 300%
+Alla domanda «il conto vero a gennaio parte al 300% o al 200%?» (sul 2025-2026 F5 al 300% +81% l'anno, discesa −39%, uno stop; al 200%
++67%, −17%, nessuno stop: prove 223 e 205), il proprietario: «Parte a 300». Resta F5 al 300% come deciso il 12 dicembre; il codice del conto
+vero si finisce per gennaio.
+
 ## 15 dicembre 2026, sera: F5 neutra al 300% al revisore e sul 2025-2026
 Sulla prova 223 (F5 neutra al 300% con lo stop: «no» per le condizioni scritte, ma sullo sviluppo +136% l'anno contro +128%, discesa −26,5%
 contro −40,5%, nessuno stop contro 2), il proprietario: «Fai controllare F5 al revisore e provala su 2025 e 2026». Cosa cambia: revisione di

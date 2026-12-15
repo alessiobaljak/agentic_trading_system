@@ -69,8 +69,7 @@ la chiave di amministratore di Firebase (problema 54), la prova della chiusura �
 - **Le due iscrizioni gratuite** (15 dicembre, «faccio punto 1 io»): Coinalyze (storico delle liquidazioni) ed Etherscan (movimenti delle
   monete verso le borse). Sbloccano le prove 225, 226 e 227, già scritte. Quando le hai, dillo alla sessione: ti mostra un modulo sicuro dove
   incollarle (mai in chat, mai nel repository).
-- **Il conto vero a gennaio: 300% o 200%** (15 dicembre): sul 2025-2026 F5 al 300% +81% l'anno, discesa −39%, uno stop; al 200% +67%, −17%,
-  nessuno stop (prove 223 e 205).
+- ~~Il conto vero a gennaio: 300% o 200%~~ **deciso il 15 dicembre: 300%**.
 - Nessuna spesa per ora (4 dicembre): niente servizi a pagamento.
 - **Canale della macchina per le azioni** (11 dicembre): il blocco di comandi sulla macchina (cartella `/etc/trading-ops`, utente `azioni`,
   chiavi leggibili solo da root). Sblocca i comandi della sessione azioni sulla macchina.

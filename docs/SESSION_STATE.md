@@ -3,6 +3,11 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## 15 dicembre 2026, mattina: il conto vero per gennaio (F5 al 300%, decisione del proprietario «Parte a 300»)
+Il codice in corso (settimana mai saltata, prelievo che abbassa lo stop della stessa cifra, memoria su Firebase e niente chiusura se si
+perde): scritto da un agente, poi live-path-reviewer, poi commit; poi la chiave di Firebase di sola lettura per GitHub e i punti Medi (P41).
+Prove 223 e 224 chiuse (no anche sul periodo chiuso); prove 225-227 aspettano le chiavi di Coinalyze ed Etherscan del proprietario.
+
 ## 15 dicembre 2026: il progetto fino a fine anno (decisione del proprietario)
 **Trovare strategie nuove o migliorare F5 e G1 entro il 31 dicembre**; il conto vero si apre a gennaio. Strade: (1) un piano per migliorare F5
 come quello di G1 (`research/programma7/MIGLIORARE_F5.md`, strategy-improver); (2) lo scout due volte al giorno; (3) i dati gratuiti da
