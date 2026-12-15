@@ -149,3 +149,8 @@ di molti centesimi di punto.
   La migliore (tendenza a 6 mesi coperta) fa Sharpe 0,22, 0,9% l'anno, t robusto 0,73, probabilita' di battere la gamba lunga tenuta 0,05; la gamba A pari beta fa Sharpe -0,12 (-2,7% l'anno) con 2018 +7,7% e 2022 +1,5% come previsto ma 2020 -34%.
   Lezione: il segno della bassa contro l'alta volatilita' c'e' negli anni di calo, ma i fondi ad alto beta lo restituiscono nei rimbalzi (2020); la tendenza dei fattori fra pochi fondi costa 50-60 punti base l'anno (prestito del corto 0,5% incluso) per uno Sharpe lordo di 0,1-0,2.
   Da non riprovare in altre forme senza un dato di fattore piu' pulito dei fondi (`ricerca/prova_065/RISULTATI.md`).
+
+* **15 dicembre 2026, prova 64 (fondi tematici nuovi venduti allo scoperto e coperti con QQQ o SPY; 137 fondi, 2016-2024)**: nessuna delle 6 varianti passa l'esame, tutte (tranne la 4) battono il paniere dei fondi comprati.
+  La migliore (tenuta 126 giorni, copertura QQQ) fa Sharpe 1,13, 7,7% l'anno, t robusto 3,74, probabilita' con sconto 0,99, 2018 +6,2%, 2022 +12,8%, ma 2020 -5,1%: l'unico anno negativo che la ferma. Con 252 giorni (V1) Sharpe 0,89, 2017 e 2020 negativi; con 504 giorni 0,63 e discesa -46%.
+  Lezione: il guadagno e' nei primi mesi dopo il lancio (tenute corte meglio), la copertura con lo SPY invece del QQQ lo dimezza (il tema sale con i titoli tecnologici), il 2020 (rialzo del tema) costa 3-30 punti; il prestito al 3% pesa 1-2 punti l'anno e al 6% porta la V1 a Sharpe 0,70. Dati: Alpaca parte dal 2016, simboli riusati (BBB con salto di 2.500 volte), 46 fondi nati prima dei dati.
+  Prossima idea con un perche' (solo da scrivere come prova nuova): tenuta corta con uscita se il fondo sale oltre una soglia, per togliere il 2020 (`ricerca/prova_064/RISULTATI.md`).
