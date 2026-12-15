@@ -1577,3 +1577,6 @@ il conto vero sei passi, fra cui la parità di F5 e le spese a limite.
   evitati, con «0 stop» sul filo; sul 2025-2026 (99 settimane, conto da capo) F5 neutra +162% contro F5 al 300% +209%, discesa −40,3% contro
   −38,9%, uno stop ciascuno. Capito: la neutralità al mercato non protegge F5 al 300% negli anni nuovi; il conto vero resta su F5.
 **15 dicembre, mattino**: raccolta delle 06:13 (24 fonti su 25); programma 5 (nessuna procedura passa; seconda tornata 254/299/197 trade su 400); programma 6 con i dati nuovi (monete entrate: tutte monete); copia di Hyperliquid aggiornata.
+* **15 dicembre, mattina: 207 A accanto a G1 sul periodo chiuso** (aperto per decisione del proprietario dopo la revisione): sul 2025-2026
+  G1 da sola +144%, G1 + 20% di monete forti +105% (discesa −14% contro −18%), 207 A da sola −18%. Capito: nel 2025-2026 nessuna compagna
+  provata migliora G1 o F5 sul rendimento; tolgono qualche punto di discesa e molti punti di guadagno.
