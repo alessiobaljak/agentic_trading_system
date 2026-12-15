@@ -1,0 +1,263 @@
+{
+ "rc": 0,
+ "secondi": 89.54610824584961,
+ "condizioni_uguali": true,
+ "esito": [
+  "no: 5_nessuna_liquidazione_e_peso_moneta_max_60, 6_esame_in_vigore_p080_t3, 7_senza_i_maggiori_episodi_a_favore_di_N3",
+  "no: 5_nessuna_liquidazione_e_peso_moneta_max_60, 6_esame_in_vigore_p080_t3, 7_senza_i_maggiori_episodi_a_favore_di_N3"
+ ],
+ "confronto": {
+  "N3_12dic": {
+   "rendimento_composto": [
+    29.576026263277456,
+    29.576026263277456,
+    0.0
+   ],
+   "annuo_composto": [
+    1.3584163924085049,
+    1.3584163924085049,
+    0.0
+   ],
+   "discesa_fine_settimana": [
+    -0.26525974541819564,
+    -0.26525974541819564,
+    0.0
+   ],
+   "discesa_dentro_chiusure_orarie": [
+    -0.31242133952250717,
+    -0.31242133952250717,
+    0.0
+   ],
+   "discesa_dentro_caso_peggiore": [
+    -0.5117765590493547,
+    -0.5117765590493547,
+    0.0
+   ],
+   "stop_scatti": [
+    0,
+    0,
+    0
+   ],
+   "liquidazioni_1pc": [
+    0,
+    0,
+    0
+   ],
+   "peso_massimo_moneta_lunedi": [
+    0.7168345230762185,
+    0.7168345230762185,
+    0.0
+   ],
+   "sharpe": [
+    2.252163000911947,
+    2.252163000911947
+   ]
+  },
+  "R_12dic": {
+   "rendimento_composto": [
+    25.850437207594926,
+    25.850437207594926,
+    0.0
+   ],
+   "annuo_composto": [
+    1.2827829424826898,
+    1.2827829424826898,
+    0.0
+   ],
+   "discesa_fine_settimana": [
+    -0.4046367828139886,
+    -0.4046367828139886,
+    0.0
+   ],
+   "discesa_dentro_chiusure_orarie": [
+    -0.42966503990992033,
+    -0.42966503990992033,
+    0.0
+   ],
+   "discesa_dentro_caso_peggiore": [
+    -0.517991826400783,
+    -0.517991826400783,
+    0.0
+   ],
+   "stop_scatti": [
+    2,
+    2,
+    0
+   ],
+   "liquidazioni_1pc": [
+    0,
+    0,
+    0
+   ],
+   "peso_massimo_moneta_lunedi": [
+    0.6560068532939488,
+    0.6560068532939488,
+    0.0
+   ],
+   "sharpe": [
+    1.9867979504986155,
+    1.9867979504986155
+   ]
+  },
+  "N3_174": {
+   "rendimento_composto": [
+    29.576026263277456,
+    29.576026263277456,
+    0.0
+   ],
+   "annuo_composto": [
+    1.3584163924085049,
+    1.3584163924085049,
+    0.0
+   ],
+   "discesa_fine_settimana": [
+    -0.26525974541819564,
+    -0.26525974541819564,
+    0.0
+   ],
+   "discesa_dentro_chiusure_orarie": [
+    -0.31242133952250717,
+    -0.31242133952250717,
+    0.0
+   ],
+   "discesa_dentro_caso_peggiore": [
+    -0.5117765590493547,
+    -0.5117765590493547,
+    0.0
+   ],
+   "stop_scatti": [
+    0,
+    0,
+    0
+   ],
+   "liquidazioni_1pc": [
+    0,
+    0,
+    0
+   ],
+   "peso_massimo_moneta_lunedi": [
+    0.7168345230762185,
+    0.7168345230762185,
+    0.0
+   ],
+   "sharpe": [
+    2.252163000911947,
+    2.252163000911947
+   ]
+  },
+  "R_174": {
+   "rendimento_composto": [
+    28.21312334818011,
+    28.21312334818011,
+    0.0
+   ],
+   "annuo_composto": [
+    1.3315928828782435,
+    1.3315928828782435,
+    0.0
+   ],
+   "discesa_fine_settimana": [
+    -0.40463678281398874,
+    -0.40463678281398874,
+    0.0
+   ],
+   "discesa_dentro_chiusure_orarie": [
+    -0.42966503990992044,
+    -0.42966503990992044,
+    0.0
+   ],
+   "discesa_dentro_caso_peggiore": [
+    -0.517991826400783,
+    -0.517991826400783,
+    0.0
+   ],
+   "stop_scatti": [
+    2,
+    2,
+    0
+   ],
+   "liquidazioni_1pc": [
+    0,
+    0,
+    0
+   ],
+   "peso_massimo_moneta_lunedi": [
+    0.6560068532939488,
+    0.6560068532939488,
+    0.0
+   ],
+   "sharpe": [
+    2.040458344038088,
+    2.040458344038088
+   ]
+  },
+  "223 N3": [
+   0.674747240305011,
+   0.674747240305011,
+   3.446209622965621,
+   3.446209622965621
+  ],
+  "223 R": [
+   0.500038917480791,
+   0.500038917480791,
+   3.2738402854714126,
+   3.2738402854714126
+  ]
+ },
+ "settimane": {
+  "settimane_A.csv.gz": {
+   "righe": [
+    208,
+    208
+   ],
+   "differenza_massima": 0.0,
+   "ultimo_lunedi": "2024-12-23"
+  },
+  "settimane_riferimento.csv.gz": {
+   "righe": [
+    208,
+    208
+   ],
+   "differenza_massima": 0.0,
+   "ultimo_lunedi": "2024-12-23"
+  },
+  "settimane_A_regola174.csv.gz": {
+   "righe": [
+    208,
+    208
+   ],
+   "differenza_massima": 0.0,
+   "ultimo_lunedi": "2024-12-23"
+  },
+  "settimane_riferimento_regola174.csv.gz": {
+   "righe": [
+    208,
+    208
+   ],
+   "differenza_massima": 0.0,
+   "ultimo_lunedi": "2024-12-23"
+  }
+ },
+ "registro_spento": [
+  [
+   "parita",
+   "parita superata"
+  ],
+  [
+   "N3_12dic",
+   "no: 5_nessuna_liquidazione_e_peso_moneta_max_60, 6_esame_in_vigore_p080_t3, 7_senza_i_maggiori_episodi_a_favore_di_N3"
+  ],
+  [
+   "N3_174",
+   "sensibilita descrittiva"
+  ],
+  [
+   "R_12dic",
+   "riferimento"
+  ],
+  [
+   "R_174",
+   "riferimento"
+  ]
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "aperture_scritte": [
+  "205"
+ ],
+ "pannello_aperto_223": "rifiutato: la prova 223 non ha un'apertura scritta in /home/user/agentic_trading_system/research/vault/aperture.json",
+ "nel_codice": {
+  "pannello_sviluppo": true,
+  "ore_sviluppo": true,
+  "pannello_aperto": false,
+  "ore_aperte": false,
+  "GIORNO_FINE": true,
+  "controlla_serie": true,
+  "len(righe) == 208": true,
+  "vault_": false
+ }
+}

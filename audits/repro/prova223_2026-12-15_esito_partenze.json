@@ -1,0 +1,445 @@
+{
+ "N3": {
+  "2021-01-04": {
+   "stop": 0,
+   "quando": [],
+   "composto": 29.78395540785281,
+   "annuo": 1.3624294960530912,
+   "discesa_fine_settimana": -0.26525974541819564,
+   "discesa_chiusure_orarie": -0.31092520316417394
+  },
+  "2021-01-11": {
+   "stop": 0,
+   "quando": [],
+   "composto": 25.300898373394286,
+   "annuo": 1.2799879067876545,
+   "discesa_fine_settimana": -0.26525974541819564,
+   "discesa_chiusure_orarie": -0.31092520316417416
+  },
+  "2021-01-18": {
+   "stop": 0,
+   "quando": [],
+   "composto": 22.481274161084503,
+   "annuo": 1.2243115726124705,
+   "discesa_fine_settimana": -0.26525974541819575,
+   "discesa_chiusure_orarie": -0.3109252031641746
+  },
+  "2021-01-25": {
+   "stop": 0,
+   "quando": [],
+   "composto": 21.918996086461313,
+   "annuo": 1.219269590620926,
+   "discesa_fine_settimana": -0.26525974541819575,
+   "discesa_chiusure_orarie": -0.3109252031641745
+  },
+  "2021-02-01": {
+   "stop": 0,
+   "quando": [],
+   "composto": 22.880330784168144,
+   "annuo": 1.2514974118054263,
+   "discesa_fine_settimana": -0.26525974541819575,
+   "discesa_chiusure_orarie": -0.31092520316417427
+  },
+  "2021-02-08": {
+   "stop": 0,
+   "quando": [],
+   "composto": 19.30540970112404,
+   "annuo": 1.168228218873061,
+   "discesa_fine_settimana": -0.26525974541819575,
+   "discesa_chiusure_orarie": -0.3109252031641747
+  },
+  "2021-02-15": {
+   "stop": 0,
+   "quando": [],
+   "composto": 19.27210029759815,
+   "annuo": 1.1756283076521794,
+   "discesa_fine_settimana": -0.26525974541819575,
+   "discesa_chiusure_orarie": -0.31092520316417405
+  },
+  "2021-02-22": {
+   "stop": 0,
+   "quando": [],
+   "composto": 20.41267744899118,
+   "annuo": 1.2153144265360618,
+   "discesa_fine_settimana": -0.26525974541819586,
+   "discesa_chiusure_orarie": -0.3109252031641744
+  },
+  "2021-03-01": {
+   "stop": 0,
+   "quando": [],
+   "composto": 18.80187199255678,
+   "annuo": 1.1792216161219464,
+   "discesa_fine_settimana": -0.26525974541819575,
+   "discesa_chiusure_orarie": -0.3109252031641745
+  },
+  "2021-03-08": {
+   "stop": 0,
+   "quando": [],
+   "composto": 18.05316717925715,
+   "annuo": 1.1657701112545715,
+   "discesa_fine_settimana": -0.26525974541819575,
+   "discesa_chiusure_orarie": -0.3109252031641744
+  },
+  "2021-03-15": {
+   "stop": 0,
+   "quando": [],
+   "composto": 16.871282428650378,
+   "annuo": 1.1378550970935217,
+   "discesa_fine_settimana": -0.26525974541819564,
+   "discesa_chiusure_orarie": -0.31092520316417405
+  },
+  "2021-03-22": {
+   "stop": 0,
+   "quando": [],
+   "composto": 15.387155390801656,
+   "annuo": 1.097396382453951,
+   "discesa_fine_settimana": -0.26525974541819575,
+   "discesa_chiusure_orarie": -0.3109252031641745
+  },
+  "2021-03-29": {
+   "stop": 0,
+   "quando": [],
+   "composto": 15.394563522886923,
+   "annuo": 1.1055909081366377,
+   "discesa_fine_settimana": -0.26525974541819575,
+   "discesa_chiusure_orarie": -0.31092520316417427
+  },
+  "2021-07-05": {
+   "stop": 0,
+   "quando": [],
+   "composto": 6.403779162188283,
+   "annuo": 0.7752860794161542,
+   "discesa_fine_settimana": -0.26525974541819586,
+   "discesa_chiusure_orarie": -0.3109252031641745
+  },
+  "2021-10-04": {
+   "stop": 0,
+   "quando": [],
+   "composto": 4.405108652801999,
+   "annuo": 0.6836530173432278,
+   "discesa_fine_settimana": -0.26525974541819597,
+   "discesa_chiusure_orarie": -0.3109252031641745
+  },
+  "2022-01-03": {
+   "stop": 0,
+   "quando": [],
+   "composto": 3.9270709049024415,
+   "annuo": 0.7047305180312571,
+   "discesa_fine_settimana": -0.26525974541819586,
+   "discesa_chiusure_orarie": -0.3109252031641746
+  },
+  "2022-07-04": {
+   "stop": 0,
+   "quando": [],
+   "composto": 2.6115496547483734,
+   "annuo": 0.6743394066039543,
+   "discesa_fine_settimana": -0.26525974541819564,
+   "discesa_chiusure_orarie": -0.31092520316417427
+  },
+  "2023-01-02": {
+   "stop": 0,
+   "quando": [],
+   "composto": 2.682349004520126,
+   "annuo": 0.9232446321150043,
+   "discesa_fine_settimana": -0.26525974541819575,
+   "discesa_chiusure_orarie": -0.31092520316417427
+  },
+  "2023-07-03": {
+   "stop": 0,
+   "quando": [],
+   "composto": 1.4500712488822538,
+   "annuo": 0.8211405009313364,
+   "discesa_fine_settimana": -0.2652597454181955,
+   "discesa_chiusure_orarie": -0.3109252031641744
+  },
+  "2024-01-01": {
+   "stop": 0,
+   "quando": [],
+   "composto": 1.283128612640406,
+   "annuo": 1.2896104242777762,
+   "discesa_fine_settimana": -0.22518490970250227,
+   "discesa_chiusure_orarie": -0.26611418829701505
+  }
+ },
+ "R": {
+  "2021-01-04": {
+   "stop": 2,
+   "quando": [
+    [
+     "2021-02-08",
+     123
+    ],
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 25.987050022366972,
+   "annuo": 1.2856910304270377,
+   "discesa_fine_settimana": -0.4046367828139886,
+   "discesa_chiusure_orarie": -0.4296650399099202
+  },
+  "2021-01-11": {
+   "stop": 2,
+   "quando": [
+    [
+     "2021-02-08",
+     123
+    ],
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 21.440314846625622,
+   "annuo": 1.1905561905729618,
+   "discesa_fine_settimana": -0.40463678281398885,
+   "discesa_chiusure_orarie": -0.42966503990992055
+  },
+  "2021-01-18": {
+   "stop": 2,
+   "quando": [
+    [
+     "2021-02-08",
+     123
+    ],
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 18.99689388026469,
+   "annuo": 1.1356301970585116,
+   "discesa_fine_settimana": -0.40463678281398885,
+   "discesa_chiusure_orarie": -0.42966503990992055
+  },
+  "2021-01-25": {
+   "stop": 2,
+   "quando": [
+    [
+     "2021-02-08",
+     123
+    ],
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 18.505352853092347,
+   "annuo": 1.130013495405652,
+   "discesa_fine_settimana": -0.40463678281398874,
+   "discesa_chiusure_orarie": -0.42966503990992044
+  },
+  "2021-02-01": {
+   "stop": 2,
+   "quando": [
+    [
+     "2021-02-08",
+     123
+    ],
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 19.839910541303517,
+   "annuo": 1.1744210013969525,
+   "discesa_fine_settimana": -0.40463678281398885,
+   "discesa_chiusure_orarie": -0.42966503990992044
+  },
+  "2021-02-08": {
+   "stop": 2,
+   "quando": [
+    [
+     "2021-02-08",
+     123
+    ],
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 17.769546061351374,
+   "annuo": 1.1248345313688084,
+   "discesa_fine_settimana": -0.40463678281398885,
+   "discesa_chiusure_orarie": -0.42966503990992055
+  },
+  "2021-02-15": {
+   "stop": 1,
+   "quando": [
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 24.86050605395689,
+   "annuo": 1.3168500619320027,
+   "discesa_fine_settimana": -0.40463678281398885,
+   "discesa_chiusure_orarie": -0.42966503990992044
+  },
+  "2021-02-22": {
+   "stop": 1,
+   "quando": [
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 27.13608386931257,
+   "annuo": 1.3780524396239024,
+   "discesa_fine_settimana": -0.40463678281398874,
+   "discesa_chiusure_orarie": -0.42966503990992033
+  },
+  "2021-03-01": {
+   "stop": 1,
+   "quando": [
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 23.041826352481717,
+   "annuo": 1.2923690972358197,
+   "discesa_fine_settimana": -0.40463678281398874,
+   "discesa_chiusure_orarie": -0.42966503990992033
+  },
+  "2021-03-08": {
+   "stop": 1,
+   "quando": [
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 21.774817481307235,
+   "annuo": 1.2694987002214577,
+   "discesa_fine_settimana": -0.40463678281398874,
+   "discesa_chiusure_orarie": -0.42966503990992033
+  },
+  "2021-03-15": {
+   "stop": 1,
+   "quando": [
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 20.3727624206005,
+   "annuo": 1.241071454058026,
+   "discesa_fine_settimana": -0.40463678281398885,
+   "discesa_chiusure_orarie": -0.42966503990992055
+  },
+  "2021-03-22": {
+   "stop": 1,
+   "quando": [
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 18.91533644091763,
+   "annuo": 1.2085662632281475,
+   "discesa_fine_settimana": -0.4046367828139886,
+   "discesa_chiusure_orarie": -0.42966503990992033
+  },
+  "2021-03-29": {
+   "stop": 1,
+   "quando": [
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 18.876336260155725,
+   "annuo": 1.2163557223236272,
+   "discesa_fine_settimana": -0.4046367828139885,
+   "discesa_chiusure_orarie": -0.4296650399099201
+  },
+  "2021-07-05": {
+   "stop": 1,
+   "quando": [
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 7.291035053318554,
+   "annuo": 0.8338379121461301,
+   "discesa_fine_settimana": -0.4046367828139886,
+   "discesa_chiusure_orarie": -0.42966503990992033
+  },
+  "2021-10-04": {
+   "stop": 1,
+   "quando": [
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 5.290433780138155,
+   "annuo": 0.7643786330370475,
+   "discesa_fine_settimana": -0.40463678281398874,
+   "discesa_chiusure_orarie": -0.42966503990992044
+  },
+  "2022-01-03": {
+   "stop": 1,
+   "quando": [
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 4.663324629687743,
+   "annuo": 0.7860180811345547,
+   "discesa_fine_settimana": -0.4046367828139885,
+   "discesa_chiusure_orarie": -0.4296650399099202
+  },
+  "2022-07-04": {
+   "stop": 1,
+   "quando": [
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 2.7372543137397063,
+   "annuo": 0.6974912103161046,
+   "discesa_fine_settimana": -0.40463678281398885,
+   "discesa_chiusure_orarie": -0.42966503990992044
+  },
+  "2023-01-02": {
+   "stop": 1,
+   "quando": [
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 2.6025549728237456,
+   "annuo": 0.9022212418906008,
+   "discesa_fine_settimana": -0.4046367828139886,
+   "discesa_chiusure_orarie": -0.4296650399099202
+  },
+  "2023-07-03": {
+   "stop": 1,
+   "quando": [
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 1.3299705030347564,
+   "annuo": 0.7609267292642712,
+   "discesa_fine_settimana": -0.4046367828139886,
+   "discesa_chiusure_orarie": -0.42966503990992033
+  },
+  "2024-01-01": {
+   "stop": 0,
+   "quando": [],
+   "composto": 1.4659940519105206,
+   "annuo": 1.4736494329297813,
+   "discesa_fine_settimana": -0.2941700069142583,
+   "discesa_chiusure_orarie": -0.3177262329518047
+  }
+ }
+}

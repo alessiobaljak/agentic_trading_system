@@ -1,0 +1,204 @@
+{
+ "come_la_prova": {
+  "223 N3": {
+   "probabilita": 0.6747472403050104,
+   "t_robusto": 3.4462096229656187,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.67 sotto 0,80",
+   "sharpe": 2.252163000911946,
+   "settimane_efficaci": 122,
+   "probabilita_famiglia_in_v": 0.6457628549401052,
+   "famiglia": {
+    "membri": 85,
+    "sharpe": 2.071615171863208
+   },
+   "regola_fino_al_27_novembre": 0.3358884518649825,
+   "controllo_13_ritardi": 0.6635035415524841
+  },
+  "223 R": {
+   "probabilita": 0.5000389174807902,
+   "t_robusto": 3.2738402854714104,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.50 sotto 0,80",
+   "sharpe": 1.9867979504986142,
+   "settimane_efficaci": 141,
+   "probabilita_famiglia_in_v": 0.471107040391897,
+   "famiglia": {
+    "membri": 85,
+    "sharpe": 2.071615171863208
+   },
+   "regola_fino_al_27_novembre": 0.1931669577411585,
+   "controllo_13_ritardi": 0.5000400139623842
+  },
+  "_mazzo": {
+   "famiglie": 221,
+   "in_v": 179,
+   "dev_v": 0.7100550816873401,
+   "serie": 383
+  }
+ },
+ "senza_223_A_nel_mazzo": {
+  "223 N3": {
+   "probabilita": 0.6747472403050104,
+   "t_robusto": 3.4462096229656187,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.67 sotto 0,80",
+   "sharpe": 2.252163000911946,
+   "settimane_efficaci": 122,
+   "probabilita_famiglia_in_v": 0.6459605831649541,
+   "famiglia": {
+    "membri": 84,
+    "sharpe": 2.064956113201601
+   },
+   "regola_fino_al_27_novembre": 0.3360905095530107,
+   "controllo_13_ritardi": 0.6635035415524841
+  },
+  "223 R": {
+   "probabilita": 0.5000389174807902,
+   "t_robusto": 3.2738402854714104,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.50 sotto 0,80",
+   "sharpe": 1.9867979504986142,
+   "settimane_efficaci": 141,
+   "probabilita_famiglia_in_v": 0.47130099936655423,
+   "famiglia": {
+    "membri": 84,
+    "sharpe": 2.064956113201601
+   },
+   "regola_fino_al_27_novembre": 0.19329644927994105,
+   "controllo_13_ritardi": 0.5000400139623842
+  },
+  "_mazzo": {
+   "famiglie": 221,
+   "in_v": 179,
+   "dev_v": 0.7100550816873401,
+   "serie": 382
+  }
+ },
+ "solo_N3_senza_223_A_e_R": {
+  "223 N3": {
+   "probabilita": 0.6747472403050104,
+   "t_robusto": 3.4462096229656187,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.67 sotto 0,80",
+   "sharpe": 2.252163000911946,
+   "settimane_efficaci": 122,
+   "probabilita_famiglia_in_v": 0.64597071884761,
+   "famiglia": {
+    "membri": 83,
+    "sharpe": 2.0646142096284468
+   },
+   "regola_fino_al_27_novembre": 0.33610086878514966,
+   "controllo_13_ritardi": 0.6635035415524841
+  },
+  "_mazzo": {
+   "famiglie": 221,
+   "in_v": 179,
+   "dev_v": 0.7100550816873401,
+   "serie": 381
+  }
+ },
+ "stop_al_minuto": {
+  "223 N3": {
+   "probabilita": 0.6747472403050104,
+   "t_robusto": 3.4462096229656187,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.67 sotto 0,80",
+   "sharpe": 2.252163000911946,
+   "settimane_efficaci": 122,
+   "probabilita_famiglia_in_v": 0.6457696200817651,
+   "famiglia": {
+    "membri": 85,
+    "sharpe": 2.0713876762300703
+   },
+   "regola_fino_al_27_novembre": 0.33589536414328824,
+   "controllo_13_ritardi": 0.6635035415524841
+  },
+  "223 R": {
+   "probabilita": 0.4889818946152002,
+   "t_robusto": 3.1830952504103,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.49 sotto 0,80",
+   "sharpe": 1.969018352244817,
+   "settimane_efficaci": 136,
+   "probabilita_famiglia_in_v": 0.46021110989978453,
+   "famiglia": {
+    "membri": 85,
+    "sharpe": 2.0713876762300703
+   },
+   "regola_fino_al_27_novembre": 0.18062493146645614,
+   "controllo_13_ritardi": 0.4887797635179101
+  },
+  "_mazzo": {
+   "famiglie": 221,
+   "in_v": 179,
+   "dev_v": 0.7100550816873401,
+   "serie": 383
+  }
+ },
+ "mercato": {
+  "223 N3": {
+   "probabilita": 0.6292082223444694,
+   "t_robusto": 3.3414690259786393,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.63 sotto 0,80",
+   "sharpe": 2.179849320188465,
+   "settimane_efficaci": 122,
+   "probabilita_famiglia_in_v": 0.5990059600664811,
+   "famiglia": {
+    "membri": 85,
+    "sharpe": 2.069072967368417
+   },
+   "regola_fino_al_27_novembre": 0.2792154985677286,
+   "controllo_13_ritardi": 0.6212028740735352
+  },
+  "223 R": {
+   "probabilita": 0.45984962112076844,
+   "t_robusto": 3.1722876444166537,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.46 sotto 0,80",
+   "sharpe": 1.922867641850935,
+   "settimane_efficaci": 142,
+   "probabilita_famiglia_in_v": 0.4310026793393757,
+   "famiglia": {
+    "membri": 85,
+    "sharpe": 2.069072967368417
+   },
+   "regola_fino_al_27_novembre": 0.16045809195013327,
+   "controllo_13_ritardi": 0.45859251709399235
+  },
+  "_mazzo": {
+   "famiglie": 221,
+   "in_v": 179,
+   "dev_v": 0.7100550816873401,
+   "serie": 383
+  }
+ },
+ "oltre5": {
+  "223 N3": {
+   "probabilita": 0.5799959214045705,
+   "t_robusto": 3.23820080010437,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.58 sotto 0,80",
+   "sharpe": 2.105203978578359,
+   "settimane_efficaci": 123,
+   "probabilita_famiglia_in_v": 0.5490404550732961,
+   "famiglia": {
+    "membri": 85,
+    "sharpe": 2.06686534769071
+   },
+   "regola_fino_al_27_novembre": 0.2275025086111646,
+   "controllo_13_ritardi": 0.5753245610410272
+  },
+  "223 R": {
+   "probabilita": 0.42359138955013576,
+   "t_robusto": 3.0777696771503305,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.42 sotto 0,80",
+   "sharpe": 1.8645030240008553,
+   "settimane_efficaci": 142,
+   "probabilita_famiglia_in_v": 0.395321365964328,
+   "famiglia": {
+    "membri": 85,
+    "sharpe": 2.06686534769071
+   },
+   "regola_fino_al_27_novembre": 0.13506550583739285,
+   "controllo_13_ritardi": 0.4214811132904126
+  },
+  "_mazzo": {
+   "famiglie": 221,
+   "in_v": 179,
+   "dev_v": 0.7100550816873401,
+   "serie": 383
+  }
+ }
+}

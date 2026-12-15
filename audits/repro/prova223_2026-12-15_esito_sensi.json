@@ -1,0 +1,532 @@
+{
+ "N3": {
+  "beta_giorni (72, 45, (0.5, 1.5))": {
+   "composto": 26.8749320409412,
+   "annuo": 1.3043274545554202,
+   "sharpe": 2.2046632623023203,
+   "discesa_fine_settimana": -0.27483530110182397,
+   "discesa_chiusure_orarie": -0.3230068498885408,
+   "discesa_caso_peggiore": -0.4871742774453235,
+   "stop": 0,
+   "stop_quando": [],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 4.8835286371921915,
+    "2022": 0.29499511885966423,
+    "2023": 0.6115417838608534,
+    "2024": 1.2702111052750293
+   },
+   "probabilita": 0.6457428066229686,
+   "t_robusto": 3.397637967519171,
+   "settimane_efficaci": 124,
+   "senza_stop_composto": 26.8749320409412
+  },
+  "beta_giorni (81, 45, (0.5, 1.5))": {
+   "composto": 29.082313482318302,
+   "annuo": 1.3488049999221081,
+   "sharpe": 2.247244441002163,
+   "discesa_fine_settimana": -0.2786609866050155,
+   "discesa_chiusure_orarie": -0.3268022044557499,
+   "discesa_caso_peggiore": -0.49970383991959777,
+   "stop": 0,
+   "stop_quando": [],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 5.123918520167489,
+    "2022": 0.34941149106069846,
+    "2023": 0.6353652078988592,
+    "2024": 1.225987241804662
+   },
+   "probabilita": 0.670460271817378,
+   "t_robusto": 3.4425663532429955,
+   "settimane_efficaci": 122,
+   "senza_stop_composto": 29.082313482318302
+  },
+  "beta_giorni (99, 45, (0.5, 1.5))": {
+   "composto": 28.63487982832874,
+   "annuo": 1.3399919313707298,
+   "sharpe": 2.228322882467033,
+   "discesa_fine_settimana": -0.27393438242320645,
+   "discesa_chiusure_orarie": -0.3211805881420099,
+   "discesa_caso_peggiore": -0.5189814630148519,
+   "stop": 0,
+   "stop_quando": [],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 5.166436353880893,
+    "2022": 0.304176859980386,
+    "2023": 0.6033191864331728,
+    "2024": 1.298330271470193
+   },
+   "probabilita": 0.6586168748521773,
+   "t_robusto": 3.3835039534866924,
+   "settimane_efficaci": 120,
+   "senza_stop_composto": 28.63487982832874
+  },
+  "beta_giorni (108, 45, (0.5, 1.5))": {
+   "composto": 31.935970005685135,
+   "annuo": 1.4028162464137477,
+   "sharpe": 2.289329092273734,
+   "discesa_fine_settimana": -0.2655942014793935,
+   "discesa_chiusure_orarie": -0.3133157818534217,
+   "discesa_caso_peggiore": -0.4960528207806443,
+   "stop": 0,
+   "stop_quando": [],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 5.379722208803796,
+    "2022": 0.3417104553120691,
+    "2023": 0.6405924253789825,
+    "2024": 1.345358215911371
+   },
+   "probabilita": 0.6941792773736994,
+   "t_robusto": 3.453480300229992,
+   "settimane_efficaci": 118,
+   "senza_stop_composto": 31.935970005685135
+  },
+  "minimo_giorni (90, 36, (0.5, 1.5))": {
+   "composto": 29.576026263277456,
+   "annuo": 1.3584163924085049,
+   "sharpe": 2.252163000911947,
+   "discesa_fine_settimana": -0.26525974541819564,
+   "discesa_chiusure_orarie": -0.31242133952250717,
+   "discesa_caso_peggiore": -0.5117765590493547,
+   "stop": 0,
+   "stop_quando": [],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 5.204039451700803,
+    "2022": 0.33805545723191854,
+    "2023": 0.6105564036027524,
+    "2024": 1.2869487871927006
+   },
+   "probabilita": 0.674747240305011,
+   "t_robusto": 3.446209622965621,
+   "settimane_efficaci": 122,
+   "senza_stop_composto": 29.576026263277456
+  },
+  "minimo_giorni (90, 40, (0.5, 1.5))": {
+   "composto": 29.576026263277456,
+   "annuo": 1.3584163924085049,
+   "sharpe": 2.252163000911947,
+   "discesa_fine_settimana": -0.26525974541819564,
+   "discesa_chiusure_orarie": -0.31242133952250717,
+   "discesa_caso_peggiore": -0.5117765590493547,
+   "stop": 0,
+   "stop_quando": [],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 5.204039451700803,
+    "2022": 0.33805545723191854,
+    "2023": 0.6105564036027524,
+    "2024": 1.2869487871927006
+   },
+   "probabilita": 0.674747240305011,
+   "t_robusto": 3.446209622965621,
+   "settimane_efficaci": 122,
+   "senza_stop_composto": 29.576026263277456
+  },
+  "minimo_giorni (90, 50, (0.5, 1.5))": {
+   "composto": 29.576026263277456,
+   "annuo": 1.3584163924085049,
+   "sharpe": 2.252163000911947,
+   "discesa_fine_settimana": -0.26525974541819564,
+   "discesa_chiusure_orarie": -0.31242133952250717,
+   "discesa_caso_peggiore": -0.5117765590493547,
+   "stop": 0,
+   "stop_quando": [],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 5.204039451700803,
+    "2022": 0.33805545723191854,
+    "2023": 0.6105564036027524,
+    "2024": 1.2869487871927006
+   },
+   "probabilita": 0.674747240305011,
+   "t_robusto": 3.446209622965621,
+   "settimane_efficaci": 122,
+   "senza_stop_composto": 29.576026263277456
+  },
+  "minimo_giorni (90, 54, (0.5, 1.5))": {
+   "composto": 29.576026263277456,
+   "annuo": 1.3584163924085049,
+   "sharpe": 2.252163000911947,
+   "discesa_fine_settimana": -0.26525974541819564,
+   "discesa_chiusure_orarie": -0.31242133952250717,
+   "discesa_caso_peggiore": -0.5117765590493547,
+   "stop": 0,
+   "stop_quando": [],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 5.204039451700803,
+    "2022": 0.33805545723191854,
+    "2023": 0.6105564036027524,
+    "2024": 1.2869487871927006
+   },
+   "probabilita": 0.674747240305011,
+   "t_robusto": 3.446209622965621,
+   "settimane_efficaci": 122,
+   "senza_stop_composto": 29.576026263277456
+  },
+  "limiti (90, 45, (0.4, 1.6))": {
+   "composto": 29.576026263277456,
+   "annuo": 1.3584163924085049,
+   "sharpe": 2.252163000911947,
+   "discesa_fine_settimana": -0.26525974541819564,
+   "discesa_chiusure_orarie": -0.31242133952250717,
+   "discesa_caso_peggiore": -0.5117765590493547,
+   "stop": 0,
+   "stop_quando": [],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 5.204039451700803,
+    "2022": 0.33805545723191854,
+    "2023": 0.6105564036027524,
+    "2024": 1.2869487871927006
+   },
+   "probabilita": 0.674747240305011,
+   "t_robusto": 3.446209622965621,
+   "settimane_efficaci": 122,
+   "senza_stop_composto": 29.576026263277456
+  },
+  "limiti (90, 45, (0.45, 1.55))": {
+   "composto": 29.576026263277456,
+   "annuo": 1.3584163924085049,
+   "sharpe": 2.252163000911947,
+   "discesa_fine_settimana": -0.26525974541819564,
+   "discesa_chiusure_orarie": -0.31242133952250717,
+   "discesa_caso_peggiore": -0.5117765590493547,
+   "stop": 0,
+   "stop_quando": [],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 5.204039451700803,
+    "2022": 0.33805545723191854,
+    "2023": 0.6105564036027524,
+    "2024": 1.2869487871927006
+   },
+   "probabilita": 0.674747240305011,
+   "t_robusto": 3.446209622965621,
+   "settimane_efficaci": 122,
+   "senza_stop_composto": 29.576026263277456
+  },
+  "limiti (90, 45, (0.55, 1.45))": {
+   "composto": 29.576026263277456,
+   "annuo": 1.3584163924085049,
+   "sharpe": 2.252163000911947,
+   "discesa_fine_settimana": -0.26525974541819564,
+   "discesa_chiusure_orarie": -0.31242133952250717,
+   "discesa_caso_peggiore": -0.5117765590493547,
+   "stop": 0,
+   "stop_quando": [],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 5.204039451700803,
+    "2022": 0.33805545723191854,
+    "2023": 0.6105564036027524,
+    "2024": 1.2869487871927006
+   },
+   "probabilita": 0.674747240305011,
+   "t_robusto": 3.446209622965621,
+   "settimane_efficaci": 122,
+   "senza_stop_composto": 29.576026263277456
+  },
+  "limiti (90, 45, (0.6, 1.4))": {
+   "composto": 29.576026263277456,
+   "annuo": 1.3584163924085049,
+   "sharpe": 2.252163000911947,
+   "discesa_fine_settimana": -0.26525974541819564,
+   "discesa_chiusure_orarie": -0.31242133952250717,
+   "discesa_caso_peggiore": -0.5117765590493547,
+   "stop": 0,
+   "stop_quando": [],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 5.204039451700803,
+    "2022": 0.33805545723191854,
+    "2023": 0.6105564036027524,
+    "2024": 1.2869487871927006
+   },
+   "probabilita": 0.674747240305011,
+   "t_robusto": 3.446209622965621,
+   "settimane_efficaci": 122,
+   "senza_stop_composto": 29.576026263277456
+  },
+  "regola (90, 45, (0.5, 1.5))": {
+   "composto": 29.576026263277456,
+   "annuo": 1.3584163924085049,
+   "sharpe": 2.252163000911947,
+   "discesa_fine_settimana": -0.26525974541819564,
+   "discesa_chiusure_orarie": -0.31242133952250717,
+   "discesa_caso_peggiore": -0.5117765590493547,
+   "stop": 0,
+   "stop_quando": [],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 5.204039451700803,
+    "2022": 0.33805545723191854,
+    "2023": 0.6105564036027524,
+    "2024": 1.2869487871927006
+   },
+   "probabilita": 0.674747240305011,
+   "t_robusto": 3.446209622965621,
+   "settimane_efficaci": 122,
+   "senza_stop_composto": 29.576026263277456
+  },
+  "leva m=1.2": {
+   "composto": 15.331190554348943,
+   "annuo": 1.0150965402659349,
+   "sharpe": 2.252456705992645,
+   "discesa_fine_settimana": -0.2169841249950667,
+   "discesa_chiusure_orarie": -0.2524659406409606,
+   "discesa_caso_peggiore": -0.4132805274495275,
+   "stop": 0,
+   "stop_quando": [],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 3.425253929467649,
+    "2022": 0.27047582723415164,
+    "2023": 0.476252456790933,
+    "2024": 0.9676715672242067
+   },
+   "probabilita": 0.6749818794930729,
+   "t_robusto": 3.4470368120641526,
+   "settimane_efficaci": 122
+  },
+  "leva m=1.35": {
+   "composto": 21.424366776484128,
+   "annuo": 1.1819242173966829,
+   "sharpe": 2.252335706206341,
+   "discesa_fine_settimana": -0.24140661944291397,
+   "discesa_chiusure_orarie": -0.28196446292011734,
+   "discesa_caso_peggiore": -0.46275221991277415,
+   "stop": 0,
+   "stop_quando": [],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 4.248452351241441,
+    "2022": 0.30434946357208115,
+    "2023": 0.5427282452340763,
+    "2024": 1.1232715205323096
+   },
+   "probabilita": 0.6748830805804172,
+   "t_robusto": 3.446662455976565,
+   "settimane_efficaci": 122
+  },
+  "leva m=1.5": {
+   "composto": 29.576026263277456,
+   "annuo": 1.3584163924085049,
+   "sharpe": 2.252163000911947,
+   "discesa_fine_settimana": -0.26525974541819564,
+   "discesa_chiusure_orarie": -0.31242133952250717,
+   "discesa_caso_peggiore": -0.5117765590493547,
+   "stop": 0,
+   "stop_quando": [],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 5.204039451700803,
+    "2022": 0.33805545723191854,
+    "2023": 0.6105564036027524,
+    "2024": 1.2869487871927006
+   },
+   "probabilita": 0.674747240305011,
+   "t_robusto": 3.446209622965621,
+   "settimane_efficaci": 122
+  },
+  "leva m=1.65": {
+   "composto": 40.40598670336698,
+   "annuo": 1.5448023663564214,
+   "sharpe": 2.251952946572573,
+   "discesa_fine_settimana": -0.2887308939139228,
+   "discesa_chiusure_orarie": -0.3433341757282432,
+   "discesa_caso_peggiore": -0.5603642089757792,
+   "stop": 0,
+   "stop_quando": [],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 6.31012048003969,
+    "2022": 0.3715354729225082,
+    "2023": 0.6796638004210256,
+    "2024": 1.458720694027019
+   },
+   "probabilita": 0.6745861610938799,
+   "t_robusto": 3.445705360628089,
+   "settimane_efficaci": 122
+  },
+  "leva m=1.8": {
+   "composto": 28.131247761332826,
+   "annuo": 1.3299518607519993,
+   "sharpe": 1.8608781735521438,
+   "discesa_fine_settimana": -0.3514048059696959,
+   "discesa_chiusure_orarie": -0.39194218144063,
+   "discesa_caso_peggiore": -0.608525499382842,
+   "stop": 2,
+   "stop_quando": [
+    [
+     "2021-01-04",
+     72
+    ],
+    [
+     "2024-06-17",
+     109
+    ]
+   ],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 3.6743145384814246,
+    "2022": 0.40472576699430807,
+    "2023": 0.7499775875130474,
+    "2024": 1.5352285588643335
+   },
+   "probabilita": 0.4211822031385295,
+   "t_robusto": 3.0103353168027396,
+   "settimane_efficaci": 136
+  }
+ },
+ "R": {
+  "leva m=1.2": {
+   "composto": 15.623316180520916,
+   "annuo": 1.0240788300079244,
+   "sharpe": 2.096347926160557,
+   "discesa_fine_settimana": -0.3151532798577703,
+   "discesa_chiusure_orarie": -0.33829433753174776,
+   "discesa_caso_peggiore": -0.4173198978696221,
+   "stop": 0,
+   "stop_quando": [],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 2.897649194675398,
+    "2022": 0.44618423687620234,
+    "2023": 0.4038369545185678,
+    "2024": 1.1007512138068596
+   },
+   "probabilita": 0.5701054457792761,
+   "t_robusto": 3.4165452725719416,
+   "settimane_efficaci": 138
+  },
+  "leva m=1.35": {
+   "composto": 19.660716194865486,
+   "annuo": 1.1375457414988381,
+   "sharpe": 1.9970239020506875,
+   "discesa_fine_settimana": -0.3364543215608433,
+   "discesa_chiusure_orarie": -0.40543932729276877,
+   "discesa_caso_peggiore": -0.4678257602818271,
+   "stop": 2,
+   "stop_quando": [
+    [
+     "2021-02-08",
+     124
+    ],
+    [
+     "2024-03-18",
+     100
+    ]
+   ],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 3.039021355841478,
+    "2022": 0.5084572226905109,
+    "2023": 0.45579850662541466,
+    "2024": 1.329351100838109
+   },
+   "probabilita": 0.5063612220337838,
+   "t_robusto": 3.3119523913924094,
+   "settimane_efficaci": 143
+  },
+  "leva m=1.5": {
+   "composto": 25.850437207594926,
+   "annuo": 1.2827829424826898,
+   "sharpe": 1.9867979504986155,
+   "discesa_fine_settimana": -0.4046367828139886,
+   "discesa_chiusure_orarie": -0.42966503990992033,
+   "discesa_caso_peggiore": -0.517991826400783,
+   "stop": 2,
+   "stop_quando": [
+    [
+     "2021-02-08",
+     123
+    ],
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 3.739880216847009,
+    "2022": 0.5720350861968388,
+    "2023": 0.5076436771979915,
+    "2024": 1.3901384016866176
+   },
+   "probabilita": 0.500038917480791,
+   "t_robusto": 3.2738402854714126,
+   "settimane_efficaci": 141
+  },
+  "leva m=1.65": {
+   "composto": 35.17254889216053,
+   "annuo": 1.4599862080756418,
+   "sharpe": 2.0089538860189244,
+   "discesa_fine_settimana": -0.45337301107782113,
+   "discesa_chiusure_orarie": -0.47859106404404983,
+   "discesa_caso_peggiore": -0.567825999316189,
+   "stop": 2,
+   "stop_quando": [
+    [
+     "2021-02-08",
+     122
+    ],
+    [
+     "2023-12-25",
+     162
+    ]
+   ],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 4.653965613770517,
+    "2022": 0.6368635151595632,
+    "2023": 0.46745379089426087,
+    "2024": 1.663477585545317
+   },
+   "probabilita": 0.5139392105807069,
+   "t_robusto": 3.262879741085559,
+   "settimane_efficaci": 137
+  },
+  "leva m=1.8": {
+   "composto": 28.252091257684143,
+   "annuo": 1.332372701868247,
+   "sharpe": 1.7736622618680689,
+   "discesa_fine_settimana": -0.4522352993037254,
+   "discesa_chiusure_orarie": -0.47984965070347074,
+   "discesa_caso_peggiore": -0.6173359589029048,
+   "stop": 4,
+   "stop_quando": [
+    [
+     "2021-01-04",
+     72
+    ],
+    [
+     "2021-02-08",
+     121
+    ],
+    [
+     "2023-12-18",
+     148
+    ],
+    [
+     "2024-03-18",
+     111
+    ]
+   ],
+   "liquidazioni_1pc": 0,
+   "per_anno": {
+    "2021": 2.7219818526113624,
+    "2022": 0.7028785511160358,
+    "2023": 0.5913572854104181,
+    "2024": 1.9002223585999625
+   },
+   "probabilita": 0.367659584165834,
+   "t_robusto": 3.0029732725476577,
+   "settimane_efficaci": 149
+  }
+ }
+}
