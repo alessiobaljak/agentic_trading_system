@@ -145,3 +145,27 @@ def test_segnale_spento_vende_tutto(monkeypatch, tmp_path):
     a = _Alpaca([{"symbol": "SPY", "qty": "150"}])
     st = sv.giro_strategia(a, _dati, _HttpAlto(), datetime(2026, 12, 14, 20, 42, tzinfo=timezone.utc), set())
     assert not st["acceso"] and a.ordini == [("SPY", 150, "sell", "vix-premio-2026-12-14")]
+
+
+def test_leggi_vix_indirizzo_e_agente():
+    """15 dic 2026: la Cboe serve il file da cdn-api.cboe.com; Yahoo vuole un agente da browser."""
+    assert sv.FONTE_VIX.startswith("https://cdn-api.cboe.com/")
+    chiamate = []
+
+    class Risposta:
+        def __init__(self, codice, testo=""):
+            self.status_code, self.text = codice, testo
+
+        def json(self):
+            return {"chart": {"result": [{"timestamp": [], "indicators": {"quote": [{"close": []}]}}]}}
+
+    class Http:
+        def get(self, url, timeout, allow_redirects, headers):
+            chiamate.append((url, allow_redirects, headers["User-Agent"]))
+            if "cboe" in url:
+                return Risposta(200, "DATE,OPEN,HIGH,LOW,CLOSE\n12/11/2026,1,2,1,15.5\n")
+            return Risposta(429)
+
+    v, fonte = sv.leggi_vix(Http())
+    assert v == {"2026-12-11": 15.5} and fonte == "cdn-api.cboe.com"
+    assert chiamate == [(sv.FONTE_VIX, False, "ricerca-azioni/1.0")]
