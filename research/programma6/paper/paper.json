@@ -1,5 +1,5 @@
 {
- "dati_fino_al": "2026-12-12",
+ "dati_fino_al": "2026-12-13",
  "funding_stimato_dal": null,
  "funding_senza_dato_vero": {
   "giorni_moneta": 0,
@@ -65,12 +65,13 @@
     "2026-11-09": 0.012256,
     "2026-11-16": 0.004612,
     "2026-11-23": -0.009518,
-    "2026-11-30": 0.066192
+    "2026-11-30": 0.066192,
+    "2026-12-07": 0.000492
    },
-   "periodi": 6,
-   "totale": 0.11520701410321621,
-   "media": 0.018691677191670034,
-   "sharpe": 4.565612950513481
+   "periodi": 7,
+   "totale": 0.11575571616882208,
+   "media": 0.016091725896628727,
+   "sharpe": 4.171947926058021
   },
   "F5": {
    "settimane": {
@@ -79,12 +80,13 @@
     "2026-11-09": 0.044083,
     "2026-11-16": 2e-06,
     "2026-11-23": 0.087931,
-    "2026-11-30": 0.074036
+    "2026-11-30": 0.074036,
+    "2026-12-07": -0.006636
    },
-   "periodi": 6,
-   "totale": 0.2584720057679113,
-   "media": 0.039574350761984865,
-   "sharpe": 7.947420222100531
+   "periodi": 7,
+   "totale": 0.250120526635754,
+   "media": 0.03297284269210592,
+   "sharpe": 6.401642271156058
   },
   "K1": {
    "settimane": {
@@ -93,12 +95,13 @@
     "2026-11-09": 0.056057,
     "2026-11-16": -0.012354,
     "2026-11-23": -0.010816,
-    "2026-11-30": -0.146969
+    "2026-11-30": -0.146969,
+    "2026-12-07": -0.029508
    },
-   "periodi": 6,
-   "totale": -0.11482944086880709,
-   "media": -0.017997391868473284,
-   "sharpe": -1.8822087916691688
+   "periodi": 7,
+   "totale": -0.14094892017908545,
+   "media": -0.01964174290536902,
+   "sharpe": -2.244884312066642
   },
   "K2": {
    "settimane": {
@@ -107,12 +110,13 @@
     "2026-11-09": 0.046534,
     "2026-11-16": 0.018633,
     "2026-11-23": -0.016786,
-    "2026-11-30": -0.136146
+    "2026-11-30": -0.136146,
+    "2026-12-07": 0.000653
    },
-   "periodi": 6,
-   "totale": -0.08261458855799086,
-   "media": -0.012388205819801814,
-   "sharpe": -1.3759914005629417
+   "periodi": 7,
+   "totale": -0.08201512647859754,
+   "media": -0.010525112663472069,
+   "sharpe": -1.2762263385848303
   },
   "M1": {
    "settimane": {
@@ -121,12 +125,13 @@
     "2026-11-09": -0.056875,
     "2026-11-16": -0.058902,
     "2026-11-23": -0.032486,
-    "2026-11-30": 0.009095
+    "2026-11-30": 0.009095,
+    "2026-12-07": -0.0181
    },
-   "periodi": 6,
-   "totale": -0.1048171661158066,
-   "media": -0.017729022255485356,
-   "sharpe": -3.536598373265196
+   "periodi": 7,
+   "totale": -0.12102013233495457,
+   "media": -0.01778204411903424,
+   "sharpe": -3.885700650196518
   },
   "M6": {
    "settimane": {
@@ -135,12 +140,13 @@
     "2026-11-09": -0.031715,
     "2026-11-16": -0.044019,
     "2026-11-23": -0.046594,
-    "2026-11-30": -0.004658
+    "2026-11-30": -0.004658,
+    "2026-12-07": -0.00915
    },
-   "periodi": 6,
-   "totale": -0.09442736666533902,
-   "media": -0.016009136244452885,
-   "sharpe": -3.806796656408959
+   "periodi": 7,
+   "totale": -0.10271364547215756,
+   "media": -0.015029305262242183,
+   "sharpe": -3.89785242216406
   },
   "M7": {
    "settimane": {
@@ -149,12 +155,13 @@
     "2026-11-09": -0.020568,
     "2026-11-16": -0.067116,
     "2026-11-23": -0.001194,
-    "2026-11-30": -0.002556
+    "2026-11-30": -0.002556,
+    "2026-12-07": -0.014021
    },
-   "periodi": 6,
-   "totale": -0.023320599038228473,
-   "media": -0.0032454147501610824,
-   "sharpe": -0.5825622933493891
+   "periodi": 7,
+   "totale": -0.037014594330081585,
+   "media": -0.004784780182436674,
+   "sharpe": -0.9351103609124483
   },
   "F2": {
    "settimane": {
@@ -163,12 +170,13 @@
     "2026-11-09": 0.058109,
     "2026-11-16": -0.000424,
     "2026-11-23": -0.1806,
-    "2026-11-30": 0.06263
+    "2026-11-30": 0.06263,
+    "2026-12-07": 0.037676
    },
-   "periodi": 6,
-   "totale": -0.09930739705877456,
-   "media": -0.013729289844450066,
-   "sharpe": -1.1205530076208448
+   "periodi": 7,
+   "totale": -0.0653732877789528,
+   "media": -0.006385738109903824,
+   "sharpe": -0.5550561869751335
   },
   "C1": {
    "settimane": {
@@ -177,12 +185,13 @@
     "2026-11-09": -0.172903,
     "2026-11-16": 0.035997,
     "2026-11-23": -0.003749,
-    "2026-11-30": -0.197323
+    "2026-11-30": -0.197323,
+    "2026-12-07": -0.013123
    },
-   "periodi": 6,
-   "totale": -0.26868695648325247,
-   "media": -0.045180061367528494,
-   "sharpe": -2.935172359416925
+   "periodi": 7,
+   "totale": -0.2782842621131,
+   "media": -0.04060053675902862,
+   "sharpe": -2.8689719373825433
   },
   "metà F3 + metà K1 (derivata)": {
    "settimane": {
@@ -191,12 +200,13 @@
     "2026-11-09": 0.034156,
     "2026-11-16": -0.003871,
     "2026-11-23": -0.010167,
-    "2026-11-30": -0.040388
+    "2026-11-30": -0.040388,
+    "2026-12-07": -0.014508
    },
-   "periodi": 6,
-   "totale": 6.787526134766075e-05,
-   "media": 0.0003471426615983761,
-   "sharpe": 0.08817676047694005
+   "periodi": 7,
+   "totale": -0.014441024967389748,
+   "media": -0.0017750085043701442,
+   "sharpe": -0.48269945987457413
   },
   "F3 + M1 a rischio uguale": {
    "settimane": {
@@ -205,12 +215,13 @@
     "2026-11-09": -0.013996,
     "2026-11-16": -0.019311,
     "2026-11-23": -0.018073,
-    "2026-11-30": 0.044996
+    "2026-11-30": 0.044996,
+    "2026-12-07": -0.006485
    },
-   "periodi": 6,
-   "totale": 0.028770659252855157,
-   "media": 0.005046708462697278,
-   "sharpe": 1.3296347853856916
+   "periodi": 7,
+   "totale": 0.022099423488491254,
+   "media": 0.003399369024825229,
+   "sharpe": 0.9665047882069259
   },
   "F5 + M7 a rischio uguale (informazione)": {
    "settimane": {
@@ -219,12 +230,13 @@
     "2026-11-09": 0.019422,
     "2026-11-16": -0.025818,
     "2026-11-23": 0.054281,
-    "2026-11-30": 0.044212
+    "2026-11-30": 0.044212,
+    "2026-12-07": -0.009698
    },
-   "periodi": 6,
-   "totale": 0.14527105269862228,
-   "media": 0.023180312791997518,
-   "sharpe": 6.043136948971545
+   "periodi": 7,
+   "totale": 0.13416426081800958,
+   "media": 0.018483416800799502,
+   "sharpe": 4.736082828016516
   },
   "M7 + M8 a rischio uguale (informazione)": {
    "settimane": {
@@ -233,12 +245,13 @@
     "2026-11-09": -0.0158,
     "2026-11-16": -0.075783,
     "2026-11-23": -0.000927,
-    "2026-11-30": -0.078118
+    "2026-11-30": -0.078118,
+    "2026-12-07": -0.017046
    },
-   "periodi": 6,
-   "totale": -0.11854977595162242,
-   "media": -0.019850893695739058,
-   "sharpe": -3.0274123926917964
+   "periodi": 7,
+   "totale": -0.13357539594307277,
+   "media": -0.01945026258046729,
+   "sharpe": -3.2484538616418055
   },
   "F5 + M7 + K2 a rischio uguale (informazione)": {
    "settimane": {
@@ -247,12 +260,13 @@
     "2026-11-09": 0.032386,
     "2026-11-16": -0.004877,
     "2026-11-23": 0.020626,
-    "2026-11-30": -0.04223
+    "2026-11-30": -0.04223,
+    "2026-12-07": -0.005795
    },
-   "periodi": 6,
-   "totale": 0.035980630752551646,
-   "media": 0.0062167384933671695,
-   "sharpe": 1.6577136826108505
+   "periodi": 7,
+   "totale": 0.029977482455844973,
+   "media": 0.004500825419194048,
+   "sharpe": 1.2930266183713162
   },
   "EWIL (informazione, dal 2 novembre)": {
    "settimane": {
@@ -260,12 +274,13 @@
     "2026-11-09": -0.025839,
     "2026-11-16": 0.033637,
     "2026-11-23": -0.137045,
-    "2026-11-30": -0.185088
+    "2026-11-30": -0.185088,
+    "2026-12-07": -0.089101
    },
-   "periodi": 5,
-   "totale": -0.2928121310340084,
-   "media": -0.06312601923441766,
-   "sharpe": -4.872278557848757
+   "periodi": 6,
+   "totale": -0.35582314832637196,
+   "media": -0.0674551522884409,
+   "sharpe": -5.774640734695711
   },
   "HLI (informazione, dal 2 novembre)": {
    "giorni": {
@@ -308,12 +323,13 @@
     "2026-12-08": -0.00695,
     "2026-12-09": -0.005726,
     "2026-12-10": -0.009148,
-    "2026-12-11": -0.001205
+    "2026-12-11": -0.001205,
+    "2026-12-12": -0.003105
    },
-   "periodi": 40,
-   "totale": -0.06091766551384459,
-   "media": -0.001516068986775114,
-   "sharpe": -2.7466060236017333
+   "periodi": 41,
+   "totale": -0.06383306329365246,
+   "media": -0.001554811639632383,
+   "sharpe": -2.8518696298350057
   },
   "G1 sulle stesse monete di HLI (informazione, dal 2 novembre)": {
    "giorni": {
@@ -356,12 +372,13 @@
     "2026-12-08": -0.007448,
     "2026-12-09": -0.029644,
     "2026-12-10": 0.009317,
-    "2026-12-11": 0.018656
+    "2026-12-11": 0.018656,
+    "2026-12-12": -0.025661
    },
-   "periodi": 40,
-   "totale": 0.3044609256998754,
-   "media": 0.0067957576501965185,
-   "sharpe": 7.950786822090938
+   "periodi": 41,
+   "totale": 0.27098774568682904,
+   "media": 0.00600414048007029,
+   "sharpe": 6.78667025879805
   },
   "DXI (informazione, dal 2 novembre)": {
    "giorni": {
@@ -404,12 +421,13 @@
     "2026-12-08": -0.023774,
     "2026-12-09": -0.013287,
     "2026-12-10": 0.003779,
-    "2026-12-11": 0.011361
+    "2026-12-11": 0.011361,
+    "2026-12-12": -0.011701
    },
-   "periodi": 40,
-   "totale": 0.18040009064325147,
-   "media": 0.004282669954649024,
-   "sharpe": 5.032079449919101
+   "periodi": 41,
+   "totale": 0.16658839132700964,
+   "media": 0.003892827696338378,
+   "sharpe": 4.577297098154775
   },
   "G1 sulle stesse monete di DXI (informazione, dal 2 novembre)": {
    "giorni": {
@@ -452,12 +470,13 @@
     "2026-12-08": -0.011112,
     "2026-12-09": -0.033937,
     "2026-12-10": 0.012319,
-    "2026-12-11": 0.018527
+    "2026-12-11": 0.018527,
+    "2026-12-12": -0.028584
    },
-   "periodi": 40,
-   "totale": 0.29539605742521746,
-   "media": 0.006629208267504147,
-   "sharpe": 7.503675507760118
+   "periodi": 41,
+   "totale": 0.25836823305196965,
+   "media": 0.005770345321729597,
+   "sharpe": 6.281582589692252
   },
   "A1": {
    "giorni": {
@@ -514,12 +533,13 @@
     "2026-12-09": -0.000211,
     "2026-12-10": -0.001197,
     "2026-12-11": -0.000107,
-    "2026-12-12": -3.6e-05
+    "2026-12-12": -3.6e-05,
+    "2026-12-13": -1.9e-05
    },
-   "periodi": 54,
-   "totale": -0.02181339040065422,
-   "media": -0.00040681344378398234,
-   "sharpe": -4.414138635666584
+   "periodi": 55,
+   "totale": -0.021831689688375677,
+   "media": -0.00039975696948848594,
+   "sharpe": -4.376332433674712
   }
  },
  "eventi_N3": [
@@ -583,340 +603,338 @@
  ],
  "adesso": {
   "F3": {
-   "lunedi": "2026-12-07",
+   "lunedi": "2026-12-14",
    "long": {
-    "1000BONKUSDT": 0.0651,
-    "1000PEPEUSDT": 0.0549,
-    "ALGOUSDT": 0.0502,
-    "BARDUSDT": 0.0296,
-    "CYBERUSDT": 0.0568,
-    "ERAUSDT": 0.0411,
-    "EVAAUSDT": 0.0063,
-    "FETUSDT": 0.0642,
-    "HUMAUSDT": 0.027,
-    "INJUSDT": 0.0549,
-    "KAVAUSDT": 0.0282,
-    "MMTUSDT": 0.0183,
-    "ONEUSDT": 0.0345,
-    "RIVERUSDT": 0.0236,
-    "STRKUSDT": 0.0173,
-    "TRUMPUSDT": 0.0553,
-    "TRXUSDT": 0.1961,
-    "WLDUSDT": 0.0653,
-    "WLFIUSDT": 0.0294,
-    "XLMUSDT": 0.0819
+    "1000BONKUSDT": 0.0635,
+    "1000LUNCUSDT": 0.0599,
+    "1000PEPEUSDT": 0.0604,
+    "ACEUSDT": 0.0377,
+    "ALGOUSDT": 0.0429,
+    "ATOMUSDT": 0.0775,
+    "BARDUSDT": 0.0379,
+    "BERAUSDT": 0.0543,
+    "BLURUSDT": 0.0316,
+    "DOTUSDT": 0.0648,
+    "EIGENUSDT": 0.0554,
+    "ERAUSDT": 0.0445,
+    "FETUSDT": 0.064,
+    "INJUSDT": 0.0543,
+    "KAVAUSDT": 0.027,
+    "ONEUSDT": 0.0565,
+    "SEIUSDT": 0.0604,
+    "STRKUSDT": 0.0165,
+    "WLDUSDT": 0.0627,
+    "WLFIUSDT": 0.0282
    },
    "short": {
-    "AGTUSDT": -0.0157,
-    "AINUSDT": -0.0529,
-    "AIOTUSDT": -0.0419,
-    "AKEUSDT": -0.0094,
-    "ARIAUSDT": -0.0599,
-    "BLESSUSDT": -0.0263,
-    "BULLAUSDT": -0.0225,
-    "ELSAUSDT": -0.0546,
-    "HUSDT": -0.0524,
-    "IDOLUSDT": -0.0372,
-    "JCTUSDT": -0.0108,
-    "LABUSDT": -0.0678,
-    "MAGMAUSDT": -0.0776,
-    "MEGAUSDT": -0.1037,
-    "ONUSDT": -0.0526,
-    "PIEVERSEUSDT": -0.0375,
-    "UAIUSDT": -0.0455,
-    "USELESSUSDT": -0.0661,
-    "VVVUSDT": -0.0809,
-    "XMRUSDT": -0.0846
+    "AGTUSDT": -0.0388,
+    "AKEUSDT": -0.0387,
+    "ARIAUSDT": -0.0622,
+    "BLESSUSDT": -0.0244,
+    "BULLAUSDT": -0.0223,
+    "ELSAUSDT": -0.0521,
+    "EVAAUSDT": -0.0111,
+    "FIGHTUSDT": -0.0116,
+    "IDOLUSDT": -0.0398,
+    "INITUSDT": -0.0388,
+    "JCTUSDT": -0.046,
+    "LABUSDT": -0.0625,
+    "LITUSDT": -0.0948,
+    "PIEVERSEUSDT": -0.0391,
+    "PROMUSDT": -0.0814,
+    "RIVERUSDT": -0.0348,
+    "SKYUSDT": -0.0966,
+    "SOPHUSDT": -0.0507,
+    "VVVUSDT": -0.0785,
+    "XMRUSDT": -0.0758
    }
   },
   "F5": {
-   "lunedi": "2026-12-07",
+   "lunedi": "2026-12-14",
    "long": {
-    "1000BONKUSDT": 0.0441,
-    "1000PEPEUSDT": 0.0372,
-    "ALGOUSDT": 0.034,
-    "APTUSDT": 0.0416,
-    "ATOMUSDT": 0.0508,
-    "BARDUSDT": 0.0201,
-    "BCHUSDT": 0.0451,
-    "CYBERUSDT": 0.0384,
-    "ERAUSDT": 0.0278,
-    "EVAAUSDT": 0.0043,
-    "FETUSDT": 0.0435,
-    "HUMAUSDT": 0.0183,
-    "INJUSDT": 0.0372,
-    "JUPUSDT": 0.037,
-    "KAVAUSDT": 0.0191,
-    "MMTUSDT": 0.0124,
-    "ONEUSDT": 0.0234,
-    "RIVERUSDT": 0.0159,
+    "1000BONKUSDT": 0.0436,
+    "1000LUNCUSDT": 0.0412,
+    "1000PEPEUSDT": 0.0415,
+    "ACEUSDT": 0.0259,
+    "ALGOUSDT": 0.0295,
+    "APTUSDT": 0.0413,
+    "ATOMUSDT": 0.0533,
+    "BARDUSDT": 0.026,
+    "BCHUSDT": 0.0442,
+    "BERAUSDT": 0.0374,
+    "BLURUSDT": 0.0217,
+    "DOTUSDT": 0.0445,
+    "EIGENUSDT": 0.0381,
+    "ERAUSDT": 0.0306,
+    "FETUSDT": 0.044,
+    "INJUSDT": 0.0373,
+    "JUPUSDT": 0.0373,
+    "KAVAUSDT": 0.0185,
+    "MMTUSDT": 0.0121,
+    "ONEUSDT": 0.0389,
     "SANDUSDT": 0.0461,
-    "SEIUSDT": 0.0424,
-    "SOPHUSDT": 0.0165,
-    "STRKUSDT": 0.0117,
-    "STXUSDT": 0.0434,
-    "TRUMPUSDT": 0.0374,
-    "TRXUSDT": 0.1328,
-    "WLDUSDT": 0.0442,
-    "WLFIUSDT": 0.0199,
-    "XLMUSDT": 0.0554
+    "SEIUSDT": 0.0415,
+    "STRKUSDT": 0.0113,
+    "STXUSDT": 0.0432,
+    "TRUMPUSDT": 0.0363,
+    "WLDUSDT": 0.0431,
+    "WLFIUSDT": 0.0194,
+    "XLMUSDT": 0.0519
    },
    "short": {
-    "AGTUSDT": -0.0103,
-    "AINUSDT": -0.0348,
-    "AIOTUSDT": -0.0275,
-    "AKEUSDT": -0.0062,
-    "ARIAUSDT": -0.0393,
-    "ASTERUSDT": -0.06,
-    "BLESSUSDT": -0.0172,
-    "BULLAUSDT": -0.0148,
-    "ELSAUSDT": -0.0359,
-    "FARTCOINUSDT": -0.0603,
-    "HUSDT": -0.0344,
-    "HYPEUSDT": -0.1046,
-    "IDOLUSDT": -0.0245,
-    "JCTUSDT": -0.0071,
-    "LABUSDT": -0.0445,
-    "MAGMAUSDT": -0.0509,
-    "MEGAUSDT": -0.0681,
-    "ONUSDT": -0.0346,
-    "PIEVERSEUSDT": -0.0246,
-    "UAIUSDT": -0.0299,
-    "USELESSUSDT": -0.0434,
-    "VVVUSDT": -0.0532,
-    "XMRUSDT": -0.0555,
-    "XPLUSDT": -0.0543,
-    "ZROUSDT": -0.064
+    "AGTUSDT": -0.0264,
+    "AKEUSDT": -0.0264,
+    "ARIAUSDT": -0.0424,
+    "ASTERUSDT": -0.0606,
+    "BLESSUSDT": -0.0166,
+    "BULLAUSDT": -0.0152,
+    "ELSAUSDT": -0.0356,
+    "EVAAUSDT": -0.0076,
+    "FARTCOINUSDT": -0.0607,
+    "FIGHTUSDT": -0.0079,
+    "HYPEUSDT": -0.0895,
+    "IDOLUSDT": -0.0271,
+    "INITUSDT": -0.0265,
+    "JCTUSDT": -0.0314,
+    "LABUSDT": -0.0426,
+    "LITUSDT": -0.0647,
+    "PIEVERSEUSDT": -0.0266,
+    "PROMUSDT": -0.0555,
+    "RIVERUSDT": -0.0237,
+    "SKYUSDT": -0.0659,
+    "SOPHUSDT": -0.0346,
+    "USELESSUSDT": -0.046,
+    "VVVUSDT": -0.0535,
+    "XMRUSDT": -0.0517,
+    "ZROUSDT": -0.0612
    }
   },
   "K1": {
-   "lunedi": "2026-12-07",
+   "lunedi": "2026-12-14",
    "long": {
-    "1000BONKUSDT": 0.0529,
-    "ADAUSDT": 0.0685,
-    "AEROUSDT": 0.0611,
-    "ALGOUSDT": 0.0408,
-    "BARDUSDT": 0.0241,
-    "EVAAUSDT": 0.0051,
-    "HBARUSDT": 0.0512,
-    "HYPEUSDT": 0.0692,
-    "INJUSDT": 0.0447,
-    "JUPUSDT": 0.0444,
-    "LITUSDT": 0.0436,
-    "MEGAUSDT": 0.0451,
-    "SOLUSDT": 0.0633,
-    "STRKUSDT": 0.0141,
-    "TRUMPUSDT": 0.045,
-    "TRXUSDT": 0.1595,
-    "USELESSUSDT": 0.0287,
-    "VVVUSDT": 0.0352,
-    "XLMUSDT": 0.0666,
-    "ZECUSDT": 0.0369
+    "1000BONKUSDT": 0.0542,
+    "1000LUNCUSDT": 0.0512,
+    "1000PEPEUSDT": 0.0515,
+    "1000SHIBUSDT": 0.0679,
+    "AAVEUSDT": 0.0544,
+    "BARDUSDT": 0.0323,
+    "BLURUSDT": 0.027,
+    "BTCUSDT": 0.0654,
+    "DOTUSDT": 0.0553,
+    "ENAUSDT": 0.0392,
+    "ETCUSDT": 0.0613,
+    "ETHUSDT": 0.0709,
+    "ICNTUSDT": 0.0194,
+    "JUPUSDT": 0.0464,
+    "LTCUSDT": 0.0604,
+    "ONDOUSDT": 0.0686,
+    "PIEVERSEUSDT": 0.018,
+    "RENDERUSDT": 0.0581,
+    "TRUMPUSDT": 0.0451,
+    "WLDUSDT": 0.0535
    },
    "short": {
-    "AINUSDT": -0.0352,
-    "AIOTUSDT": -0.0279,
-    "AKEUSDT": -0.0063,
-    "ARIAUSDT": -0.0399,
-    "ASTERUSDT": -0.0608,
-    "BULLAUSDT": -0.015,
-    "DASHUSDT": -0.0874,
-    "HUSDT": -0.0349,
-    "ICNTUSDT": -0.0302,
-    "JCTUSDT": -0.0072,
-    "LABUSDT": -0.0452,
-    "LDOUSDT": -0.0851,
-    "LTCUSDT": -0.0978,
-    "ONUSDT": -0.035,
-    "SEIUSDT": -0.0779,
-    "SOPHUSDT": -0.0304,
-    "XMRUSDT": -0.0563,
-    "XPLUSDT": -0.0551,
-    "XRPUSDT": -0.1075,
-    "ZROUSDT": -0.0648
+    "ARIAUSDT": -0.0374,
+    "ASTERUSDT": -0.0535,
+    "BLESSUSDT": -0.0146,
+    "BULLAUSDT": -0.0134,
+    "CRVUSDT": -0.0792,
+    "ERAUSDT": -0.0496,
+    "ETHFIUSDT": -0.0698,
+    "EVAAUSDT": -0.0067,
+    "HBARUSDT": -0.0673,
+    "HUMAUSDT": -0.0299,
+    "HYPEUSDT": -0.079,
+    "ICPUSDT": -0.0651,
+    "LABUSDT": -0.0376,
+    "LINKUSDT": -0.0975,
+    "LITUSDT": -0.057,
+    "PROMUSDT": -0.049,
+    "SOPHUSDT": -0.0305,
+    "USELESSUSDT": -0.0406,
+    "WIFUSDT": -0.0734,
+    "ZECUSDT": -0.0489
    }
   },
   "M1": {
-   "lunedi": "2026-11-30",
+   "lunedi": "2026-12-07",
    "long": {
-    "1000SHIBUSDT": 0.0569,
-    "AAVEUSDT": 0.0404,
-    "ADAUSDT": 0.0455,
-    "APTUSDT": 0.0358,
-    "ATOMUSDT": 0.0409,
-    "AVAXUSDT": 0.04,
-    "BNBUSDT": 0.0636,
-    "BTCUSDT": 0.0668,
-    "DOGEUSDT": 0.0486,
-    "DOTUSDT": 0.0473,
-    "ETCUSDT": 0.0478,
-    "ETHUSDT": 0.0476,
-    "HBARUSDT": 0.0494,
-    "LINKUSDT": 0.0487,
-    "LTCUSDT": 0.0472,
-    "SOLUSDT": 0.0496,
-    "TRXUSDT": 0.0889,
-    "XLMUSDT": 0.053,
-    "XMRUSDT": 0.0316,
-    "XRPUSDT": 0.0504
+    "1000BONKUSDT": 0.0438,
+    "AEROUSDT": 0.0506,
+    "ATOMUSDT": 0.0505,
+    "AVAXUSDT": 0.0515,
+    "DOTUSDT": 0.0466,
+    "ENAUSDT": 0.0451,
+    "FETUSDT": 0.0432,
+    "ICPUSDT": 0.0391,
+    "LINKUSDT": 0.0626,
+    "LITUSDT": 0.0361,
+    "ONDOUSDT": 0.0539,
+    "ONEUSDT": 0.0232,
+    "PENGUUSDT": 0.0441,
+    "QNTUSDT": 0.0464,
+    "RENDERUSDT": 0.0479,
+    "SEIUSDT": 0.0421,
+    "SUIUSDT": 0.0536,
+    "TRXUSDT": 0.132,
+    "XPLUSDT": 0.0298,
+    "XRPUSDT": 0.0581
    },
    "short": {
-    "AGTUSDT": -0.0165,
-    "AIOTUSDT": -0.0429,
-    "AKEUSDT": -0.0094,
-    "APRUSDT": -0.0802,
-    "ARIAUSDT": -0.0616,
-    "BLESSUSDT": -0.0275,
-    "BULLAUSDT": -0.0291,
-    "CYBERUSDT": -0.0902,
-    "ERAUSDT": -0.1195,
-    "EVAAUSDT": -0.0142,
-    "HUMAUSDT": -0.0495,
-    "ICNTUSDT": -0.0494,
-    "IDOLUSDT": -0.033,
-    "INITUSDT": -0.0318,
-    "JCTUSDT": -0.0112,
-    "SOPHUSDT": -0.0454,
-    "TRUMPUSDT": -0.111,
-    "UAIUSDT": -0.0339,
-    "USELESSUSDT": -0.0787,
-    "WLFIUSDT": -0.065
+    "AGTUSDT": -0.017,
+    "AIOTUSDT": -0.0453,
+    "AKEUSDT": -0.0102,
+    "BLESSUSDT": -0.0284,
+    "BULLAUSDT": -0.0243,
+    "ERAUSDT": -0.0832,
+    "ICNTUSDT": -0.0491,
+    "IDOLUSDT": -0.0403,
+    "INITUSDT": -0.0342,
+    "JCTUSDT": -0.0117,
+    "KAVAUSDT": -0.057,
+    "MAGMAUSDT": -0.0839,
+    "MMTUSDT": -0.037,
+    "PIEVERSEUSDT": -0.0406,
+    "PROMUSDT": -0.091,
+    "RAYSOLUSDT": -0.112,
+    "STRKUSDT": -0.0351,
+    "UAIUSDT": -0.0492,
+    "WLFIUSDT": -0.0595,
+    "XMRUSDT": -0.0914
    }
   },
   "F2": {
-   "lunedi": "2026-12-07",
+   "lunedi": "2026-12-14",
    "long": {
     "1000BONKUSDT": 0.05,
+    "1000LUNCUSDT": 0.05,
     "1000PEPEUSDT": 0.05,
+    "ACEUSDT": 0.05,
     "ALGOUSDT": 0.05,
+    "ATOMUSDT": 0.05,
     "BARDUSDT": 0.05,
-    "CYBERUSDT": 0.05,
+    "BERAUSDT": 0.05,
+    "BLURUSDT": 0.05,
+    "DOTUSDT": 0.05,
+    "EIGENUSDT": 0.05,
     "ERAUSDT": 0.05,
-    "EVAAUSDT": 0.05,
     "FETUSDT": 0.05,
-    "HUMAUSDT": 0.05,
     "INJUSDT": 0.05,
     "KAVAUSDT": 0.05,
-    "MMTUSDT": 0.05,
     "ONEUSDT": 0.05,
-    "RIVERUSDT": 0.05,
+    "SEIUSDT": 0.05,
     "STRKUSDT": 0.05,
-    "TRUMPUSDT": 0.05,
-    "TRXUSDT": 0.05,
     "WLDUSDT": 0.05,
-    "WLFIUSDT": 0.05,
-    "XLMUSDT": 0.05
+    "WLFIUSDT": 0.05
    },
    "short": {
     "AGTUSDT": -0.05,
-    "AINUSDT": -0.05,
-    "AIOTUSDT": -0.05,
     "AKEUSDT": -0.05,
     "ARIAUSDT": -0.05,
     "BLESSUSDT": -0.05,
     "BULLAUSDT": -0.05,
     "ELSAUSDT": -0.05,
-    "HUSDT": -0.05,
+    "EVAAUSDT": -0.05,
+    "FIGHTUSDT": -0.05,
     "IDOLUSDT": -0.05,
+    "INITUSDT": -0.05,
     "JCTUSDT": -0.05,
     "LABUSDT": -0.05,
-    "MAGMAUSDT": -0.05,
-    "MEGAUSDT": -0.05,
-    "ONUSDT": -0.05,
+    "LITUSDT": -0.05,
     "PIEVERSEUSDT": -0.05,
-    "UAIUSDT": -0.05,
-    "USELESSUSDT": -0.05,
+    "PROMUSDT": -0.05,
+    "RIVERUSDT": -0.05,
+    "SKYUSDT": -0.05,
+    "SOPHUSDT": -0.05,
     "VVVUSDT": -0.05,
     "XMRUSDT": -0.05
    }
   },
   "C1": {
-   "lunedi": "2026-11-30",
+   "lunedi": "2026-12-07",
    "long": [
+    "1000PEPEUSDT",
+    "AGTUSDT",
     "AINUSDT",
-    "APRUSDT",
+    "AIOTUSDT",
     "ARIAUSDT",
-    "BCHUSDT",
-    "DASHUSDT",
-    "IRYSUSDT",
-    "JUPUSDT",
+    "ATOMUSDT",
+    "BLESSUSDT",
+    "ELSAUSDT",
+    "ICNTUSDT",
+    "IDOLUSDT",
+    "INITUSDT",
     "LITUSDT",
-    "LSKUSDT",
     "MAGMAUSDT",
-    "ONUSDT",
+    "MEGAUSDT",
+    "NEARUSDT",
+    "ONEUSDT",
     "PIEVERSEUSDT",
     "PUMPUSDT",
-    "QUSDT",
-    "RENDERUSDT",
     "SANDUSDT",
-    "STXUSDT",
-    "TIAUSDT",
-    "VVVUSDT",
-    "XPLUSDT"
+    "SKYUSDT"
    ],
    "short": [
-    "1000BONKUSDT",
-    "AAVEUSDT",
-    "AGTUSDT",
-    "AKEUSDT",
-    "ATOMUSDT",
+    "BNBUSDT",
+    "BTCUSDT",
+    "BULLAUSDT",
     "CRVUSDT",
     "DOTUSDT",
-    "ETHFIUSDT",
-    "FARTCOINUSDT",
-    "FILUSDT",
-    "ICPUSDT",
-    "LDOUSDT",
+    "ETCUSDT",
+    "ETHUSDT",
+    "HUSDT",
+    "LABUSDT",
+    "LTCUSDT",
     "MONUSDT",
-    "OPUSDT",
-    "PENDLEUSDT",
-    "TRUMPUSDT",
+    "RIVERUSDT",
+    "TRXUSDT",
+    "UAIUSDT",
     "VIRTUALUSDT",
     "WLFIUSDT",
     "XMRUSDT",
-    "ZECUSDT"
+    "XPLUSDT",
+    "XRPUSDT",
+    "ZROUSDT"
    ]
   },
   "A1": {
-   "giorno": "2026-12-12",
+   "giorno": "2026-12-13",
    "pesi": {
     "1000PEPEUSDT": 0.0013,
-    "AKEUSDT": 0.0002,
+    "UNIUSDT": 0.0013,
     "EVAAUSDT": 0.0002
    }
   }
  },
  "nuove_nell_universo": [
-  "AIOTUSDT",
+  "1000LUNCUSDT",
+  "ACEUSDT",
   "ALGOUSDT",
   "BARDUSDT",
+  "BERAUSDT",
   "BLESSUSDT",
-  "BULLAUSDT",
-  "CYBERUSDT",
+  "BLURUSDT",
+  "EIGENUSDT",
   "ELSAUSDT",
-  "EVAAUSDT",
-  "HUSDT",
-  "IDOLUSDT",
+  "FIGHTUSDT",
   "KAVAUSDT",
   "LABUSDT",
-  "MEGAUSDT",
   "MMTUSDT",
   "MONUSDT",
   "NIGHTUSDT",
   "ONEUSDT",
-  "ONUSDT",
   "PIEVERSEUSDT",
+  "PORTALUSDT",
   "PROMUSDT",
   "RIVERUSDT",
   "SKYUSDT",
-  "SOPHUSDT",
-  "UAIUSDT"
+  "SOPHUSDT"
  ],
  "settimana_in_corso": {
   "F5": {
-   "lunedi": "2026-12-07",
-   "fino_al": "2026-12-12",
-   "netto_senza_costi": 0.0024007589298974267
+   "lunedi": "2026-12-14",
+   "fino_al": "2026-12-13",
+   "netto_senza_costi": null
   }
  },
  "passato": {
@@ -1204,6 +1222,10 @@
    [
     "2026-11",
     2655.11
+   ],
+   [
+    "2026-12",
+    2637.49
    ]
   ],
   "F5 + M7 + K2": [
@@ -1442,6 +1464,10 @@
    [
     "2026-11",
     742.71
+   ],
+   [
+    "2026-12",
+    738.41
    ]
   ]
  }
