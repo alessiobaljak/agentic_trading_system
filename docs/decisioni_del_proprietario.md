@@ -286,6 +286,29 @@ meglio cambiare tutte le strategie attuali a 300%? Come se fino a ieri era 200 e
   resta su F5 al 300%: il codice lo fa già, perché legge i pesi del paper di F5. Ha chiesto poi cosa succederebbe aprendolo subito con 250
   dollari: oggi non partirebbe (minimo di 500 USDT nel codice, ancora da confermare da lui) e mancano i passi dell'accensione.
 
+## 15 dicembre 2026, sera: F5 neutra al 300% al revisore e sul 2025-2026
+Sulla prova 223 (F5 neutra al 300% con lo stop: «no» per le condizioni scritte, ma sullo sviluppo +136% l'anno contro +128%, discesa −26,5%
+contro −40,5%, nessuno stop contro 2), il proprietario: «Fai controllare F5 al revisore e provala su 2025 e 2026». Cosa cambia: revisione di
+backtest-auditor; poi il periodo chiuso si apre per la 223 con lo stesso codice (eccezione del proprietario a `research/VAULT.md` regola 4,
+come per la 205: l'esame dà 0,67). Poi, sulla 207 A accanto a G1 (prova 224): «Fai lo stesso per G1 monete forti»: revisione, poi il periodo chiuso per la 207 (regole in
+`research/programma7/DUECENTOVENTIQUATTRESIMA.md`, sezione del periodo chiuso).
+
+## 15 dicembre 2026, più tardi: la regola delle compagne
+Le parole del proprietario: «una strategia che non è profittevole tutti gli anni non è da buttare se per gli anni che perde abbiamo un'altra
+strategia che vince, il sistema dovrebbe averne diverse che poi nel caso combina e sceglie quale è meglio usare in quale periodo»; poi, sulla
+regola proposta dalla sessione: «sì approvo la regola, provale ma prima di qualsiasi decisione fammi vedere i risultati, ma non limitarti a F5
+fai anche G1 ma prova anche nuove strategie combinate». Cosa cambia: una strategia accanto a F5 o a G1 non deve guadagnare ogni anno da sola;
+passa se la miscela con quote fisse scritte prima batte la base da sola e la base con il 20% di Bitcoin, sul 2021-2024 e su un periodo diverso;
+lo scambio secondo il periodo passa solo se batte le quote fisse. Prova 224 (`research/programma7/DUECENTOVENTIQUATTRESIMA.md`). Lo stesso
+giorno ha detto che fa lui le iscrizioni gratuite a Coinalyze (liquidazioni) ed Etherscan (movimenti verso le borse).
+
+## 15 dicembre 2026: il conto vero a gennaio; fino a fine anno strategie nuove o migliori
+Le parole del proprietario: «il conto vero si apre a gennaio; da qui a fine anno devi trovare altre strategie o migliorare quelle
+attuali: questo è il tuo obiettivo finché non ce la fai». Cosa cambia: il progetto in corso (`docs/SESSION_STATE.md`) è trovare strategie
+nuove o migliorare F5 e G1 entro il 31 dicembre; il codice del conto vero si finisce per l'apertura di gennaio (le revisioni e la sua
+richiesta esplicita restano). Lo stesso giorno, sulla tabella del demo che partiva dal 15 novembre: «il grafico è sbagliato, la partenza è il
+7 novembre»: con il periodo di 30 giorni la prima riga è l'inizio del periodo, ora scritto così.
+
 ## 13 dicembre 2026, mattina: il carry di Bitcoin ed Ether diventa una strategia a parte
 Alla domanda se portare avanti il funding incassato su Bitcoin ed Ether coperto a pronti (prova 211, variante A: +10,1% l'anno sul
 capitale, ogni anno positivo, discesa −0,5%, esame 1,00; «no» per la condizione scritta della miscela con F5), il proprietario: «si porta

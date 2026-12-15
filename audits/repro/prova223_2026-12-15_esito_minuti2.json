@@ -1,0 +1,319 @@
+{
+ "N3": {
+  "stop": [],
+  "n_stop": 0,
+  "composto": 29.576026263277456,
+  "sharpe": 2.252163000911947,
+  "discesa_fine_settimana": -0.26525974541819564,
+  "per_anno": {
+   "2021": 5.204039451700803,
+   "2022": 0.33805545723191854,
+   "2023": 0.6105564036027524,
+   "2024": 1.2869487871927006
+  },
+  "settimane_controllate_al_minuto": [
+   {
+    "lunedi": "2021-01-04",
+    "minimo_su_livello": 1.0135905230394744,
+    "minuto_del_minimo": "2021-01-07 01:03",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 17,
+     "klines": 0,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 17
+   },
+   {
+    "lunedi": "2021-02-22",
+    "minimo_su_livello": 1.12772716704681,
+    "minuto_del_minimo": "2021-02-22 05:24",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 21,
+     "klines": 0,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 21
+   },
+   {
+    "lunedi": "2021-04-12",
+    "minimo_su_livello": 1.4213009849587461,
+    "minuto_del_minimo": "2021-04-16 13:06",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 31,
+     "klines": 0,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 31
+   },
+   {
+    "lunedi": "2021-05-17",
+    "minimo_su_livello": 1.3424105794631962,
+    "minuto_del_minimo": "2021-05-19 13:56",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 30,
+     "klines": 5,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 35
+   },
+   {
+    "lunedi": "2022-05-09",
+    "minimo_su_livello": 1.3475440320965655,
+    "minuto_del_minimo": "2022-05-11 12:59",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 49,
+     "klines": 0,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 49
+   },
+   {
+    "lunedi": "2024-01-01",
+    "minimo_su_livello": 1.163367105040105,
+    "minuto_del_minimo": "2024-01-03 16:32",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 55,
+     "klines": 0,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 55
+   },
+   {
+    "lunedi": "2024-01-08",
+    "minimo_su_livello": 1.065713077403108,
+    "minuto_del_minimo": "2024-01-10 21:13",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 57,
+     "klines": 0,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 57
+   },
+   {
+    "lunedi": "2024-03-04",
+    "minimo_su_livello": 1.1998527788113835,
+    "minuto_del_minimo": "2024-03-05 19:45",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 52,
+     "klines": 0,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 52
+   },
+   {
+    "lunedi": "2024-04-08",
+    "minimo_su_livello": 1.1279794641031353,
+    "minuto_del_minimo": "2024-04-08 05:55",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 54,
+     "klines": 0,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 54
+   },
+   {
+    "lunedi": "2024-06-03",
+    "minimo_su_livello": 1.10992918140125,
+    "minuto_del_minimo": "2024-06-05 07:41",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 51,
+     "klines": 0,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 51
+   },
+   {
+    "lunedi": "2024-06-17",
+    "minimo_su_livello": 1.1277859721008603,
+    "minuto_del_minimo": "2024-06-17 05:12",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 33,
+     "klines": 0,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 33
+   },
+   {
+    "lunedi": "2024-07-01",
+    "minimo_su_livello": 1.1021448974867676,
+    "minuto_del_minimo": "2024-07-05 04:16",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 51,
+     "klines": 0,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 51
+   }
+  ]
+ },
+ "R": {
+  "stop": [
+   {
+    "quando": "2021-02-13 03:00",
+    "tipo": "minuto",
+    "prima": 1.4303709952397325,
+    "dopo": 1.066840415792151
+   },
+   {
+    "quando": "2023-12-31 20:25",
+    "tipo": "minuto",
+    "prima": 11.4657222347974,
+    "dopo": 10.48487105429995
+   }
+  ],
+  "n_stop": 2,
+  "composto": 24.85562965495247,
+  "sharpe": 1.9690183522448175,
+  "discesa_fine_settimana": -0.44204311777310434,
+  "per_anno": {
+   "2021": 3.870263782130472,
+   "2022": 0.5720350861968388,
+   "2023": 0.3694569201626161,
+   "2024": 1.4659940519105206
+  },
+  "settimane_controllate_al_minuto": [
+   {
+    "lunedi": "2021-02-08",
+    "minimo_su_livello": 0.9146567099463306,
+    "minuto_del_minimo": "2021-02-14 02:11",
+    "stop": true,
+    "fonti": {
+     "markPriceKlines": 0,
+     "klines": 19,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 19
+   },
+   {
+    "lunedi": "2021-04-12",
+    "minimo_su_livello": 1.4304518437922091,
+    "minuto_del_minimo": "2021-04-16 13:06",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 31,
+     "klines": 0,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 31
+   },
+   {
+    "lunedi": "2021-05-17",
+    "minimo_su_livello": 1.3380236437887485,
+    "minuto_del_minimo": "2021-05-19 13:56",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 30,
+     "klines": 5,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 35
+   },
+   {
+    "lunedi": "2022-05-09",
+    "minimo_su_livello": 1.3738056615944407,
+    "minuto_del_minimo": "2022-05-11 10:42",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 49,
+     "klines": 0,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 49
+   },
+   {
+    "lunedi": "2023-12-25",
+    "minimo_su_livello": 0.985456857367969,
+    "minuto_del_minimo": "2023-12-31 20:26",
+    "stop": true,
+    "fonti": {
+     "markPriceKlines": 56,
+     "klines": 0,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 56
+   },
+   {
+    "lunedi": "2024-03-04",
+    "minimo_su_livello": 1.1668861917353726,
+    "minuto_del_minimo": "2024-03-05 14:30",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 52,
+     "klines": 0,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 52
+   },
+   {
+    "lunedi": "2024-04-01",
+    "minimo_su_livello": 1.0780463160335894,
+    "minuto_del_minimo": "2024-04-01 00:00",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 54,
+     "klines": 0,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 54
+   },
+   {
+    "lunedi": "2024-04-08",
+    "minimo_su_livello": 1.1153373912202786,
+    "minuto_del_minimo": "2024-04-08 08:04",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 54,
+     "klines": 0,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 54
+   },
+   {
+    "lunedi": "2024-06-03",
+    "minimo_su_livello": 1.1114209260034444,
+    "minuto_del_minimo": "2024-06-05 07:41",
+    "stop": false,
+    "fonti": {
+     "markPriceKlines": 51,
+     "klines": 0,
+     "nessuna": 0
+    },
+    "peso_senza_minuti": 0.0,
+    "monete": 51
+   }
+  ]
+ },
+ "nota": "percorso della prova (ripartenza del 12 dicembre) con lo stop controllato ogni minuto nelle settimane dove il caso peggiore dell'ora (lunghi al minimo, corti al massimo) scende sotto il livello: valore minuto per minuto col prezzo mark da 1 minuto dell'archivio giornaliero di Binance (prima di aprile 2021 o se manca: prezzo scambiato da 1 minuto; senza: chiusura oraria)"
+}

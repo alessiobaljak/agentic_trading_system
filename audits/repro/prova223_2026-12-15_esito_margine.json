@@ -1,0 +1,293 @@
+{
+ "N3": {
+  "composto_controllo": 29.576026263277452,
+  "settimane_piu_vicine_allo_stop_chiusure": [
+   {
+    "lunedi": "2021-01-04",
+    "k": 0,
+    "min_chiusure_su_livello": 1.0578133238115273,
+    "ora": 72,
+    "min_peggiore_su_livello": 0.9800356282187038
+   },
+   {
+    "lunedi": "2024-06-24",
+    "k": 181,
+    "min_chiusure_su_livello": 1.0601150720551156,
+    "ora": 77,
+    "min_peggiore_su_livello": 1.0136597562903669
+   },
+   {
+    "lunedi": "2024-06-17",
+    "k": 180,
+    "min_chiusure_su_livello": 1.0754248139202425,
+    "ora": 109,
+    "min_peggiore_su_livello": 0.9510585586870041
+   },
+   {
+    "lunedi": "2024-01-08",
+    "k": 157,
+    "min_chiusure_su_livello": 1.0793555217836315,
+    "ora": 68,
+    "min_peggiore_su_livello": 0.9926319451642696
+   },
+   {
+    "lunedi": "2024-01-01",
+    "k": 156,
+    "min_chiusure_su_livello": 1.0811371627691677,
+    "ora": 162,
+    "min_peggiore_su_livello": 0.8082625922758667
+   },
+   {
+    "lunedi": "2024-01-15",
+    "k": 158,
+    "min_chiusure_su_livello": 1.0831803852121036,
+    "ora": 72,
+    "min_peggiore_su_livello": 1.035226351697393
+   },
+   {
+    "lunedi": "2024-03-25",
+    "k": 168,
+    "min_chiusure_su_livello": 1.0834256683647634,
+    "ora": 55,
+    "min_peggiore_su_livello": 1.0367508262215073
+   },
+   {
+    "lunedi": "2024-03-18",
+    "k": 167,
+    "min_chiusure_su_livello": 1.0890453461625975,
+    "ora": 114,
+    "min_peggiore_su_livello": 1.0395031384701556
+   }
+  ],
+  "settimane_con_il_caso_peggiore_sotto_il_livello": [
+   "2021-01-04",
+   "2021-02-22",
+   "2021-04-12",
+   "2021-05-17",
+   "2022-05-09",
+   "2024-01-01",
+   "2024-01-08",
+   "2024-03-04",
+   "2024-04-08",
+   "2024-06-03",
+   "2024-06-17",
+   "2024-07-01"
+  ],
+  "n_candidate": 12,
+  "soglia_0.62": {
+   "stop": 0,
+   "quando": [],
+   "composto": 29.576026263277456,
+   "discesa_fine_settimana": -0.26525974541819564
+  },
+  "soglia_0.65": {
+   "stop": 0,
+   "quando": [],
+   "composto": 29.576026263277456,
+   "discesa_fine_settimana": -0.26525974541819564
+  },
+  "soglia_0.6825": {
+   "stop": 0,
+   "quando": [],
+   "composto": 29.576026263277456,
+   "discesa_fine_settimana": -0.26525974541819564
+  },
+  "soglia_0.7": {
+   "stop": 2,
+   "quando": [
+    [
+     "2021-01-04",
+     72
+    ],
+    [
+     "2024-06-17",
+     109
+    ]
+   ],
+   "composto": 17.073427983932262,
+   "discesa_fine_settimana": -0.28975374354609407
+  },
+  "soglia_0.72": {
+   "stop": 2,
+   "quando": [
+    [
+     "2021-01-04",
+     72
+    ],
+    [
+     "2024-01-01",
+     146
+    ]
+   ],
+   "composto": 17.46181810078226,
+   "discesa_fine_settimana": -0.28975374354609407
+  }
+ },
+ "R": {
+  "composto_controllo": 25.850437207594936,
+  "settimane_piu_vicine_allo_stop_chiusure": [
+   {
+    "lunedi": "2021-02-08",
+    "k": 5,
+    "min_chiusure_su_livello": 0.9649477741492404,
+    "ora": 123,
+    "min_peggiore_su_livello": 0.865462926549673
+   },
+   {
+    "lunedi": "2024-01-08",
+    "k": 157,
+    "min_chiusure_su_livello": 0.9997361510659768,
+    "ora": 110,
+    "min_peggiore_su_livello": 0.9191782760417241
+   },
+   {
+    "lunedi": "2023-12-25",
+    "k": 155,
+    "min_chiusure_su_livello": 1.0121597137677787,
+    "ora": 165,
+    "min_peggiore_su_livello": 0.9398408201089367
+   },
+   {
+    "lunedi": "2024-01-01",
+    "k": 156,
+    "min_chiusure_su_livello": 1.0162849943099348,
+    "ora": 162,
+    "min_peggiore_su_livello": 0.766965759889375
+   },
+   {
+    "lunedi": "2024-03-25",
+    "k": 168,
+    "min_chiusure_su_livello": 1.0496519493049152,
+    "ora": 55,
+    "min_peggiore_su_livello": 1.0041889199429548
+   },
+   {
+    "lunedi": "2024-03-18",
+    "k": 167,
+    "min_chiusure_su_livello": 1.0538714856810816,
+    "ora": 166,
+    "min_peggiore_su_livello": 1.0249317654914192
+   },
+   {
+    "lunedi": "2023-12-18",
+    "k": 154,
+    "min_chiusure_su_livello": 1.0576173545926382,
+    "ora": 160,
+    "min_peggiore_su_livello": 1.0049564633405532
+   },
+   {
+    "lunedi": "2024-04-01",
+    "k": 169,
+    "min_chiusure_su_livello": 1.0812401307541353,
+    "ora": 0,
+    "min_peggiore_su_livello": 0.9985633285721388
+   }
+  ],
+  "settimane_con_il_caso_peggiore_sotto_il_livello": [
+   "2021-02-08",
+   "2021-04-12",
+   "2021-05-17",
+   "2022-05-09",
+   "2023-12-25",
+   "2024-01-01",
+   "2024-01-08",
+   "2024-03-04",
+   "2024-04-01",
+   "2024-04-08",
+   "2024-06-03"
+  ],
+  "n_candidate": 11,
+  "soglia_0.62": {
+   "stop": 2,
+   "quando": [
+    [
+     "2021-02-08",
+     124
+    ],
+    [
+     "2024-03-18",
+     69
+    ]
+   ],
+   "composto": 26.727647265721753,
+   "discesa_fine_settimana": -0.36616274447847763
+  },
+  "soglia_0.65": {
+   "stop": 2,
+   "quando": [
+    [
+     "2021-02-08",
+     123
+    ],
+    [
+     "2024-01-08",
+     110
+    ]
+   ],
+   "composto": 25.850437207594926,
+   "discesa_fine_settimana": -0.4046367828139886
+  },
+  "soglia_0.6825": {
+   "stop": 3,
+   "quando": [
+    [
+     "2021-02-08",
+     122
+    ],
+    [
+     "2023-12-25",
+     162
+    ],
+    [
+     "2024-03-25",
+     55
+    ]
+   ],
+   "composto": 25.578856595326837,
+   "discesa_fine_settimana": -0.4295404079956895
+  },
+  "soglia_0.7": {
+   "stop": 3,
+   "quando": [
+    [
+     "2021-02-08",
+     121
+    ],
+    [
+     "2023-12-18",
+     148
+    ],
+    [
+     "2024-03-18",
+     112
+    ]
+   ],
+   "composto": 29.064275555192502,
+   "discesa_fine_settimana": -0.3870269380418344
+  },
+  "soglia_0.72": {
+   "stop": 4,
+   "quando": [
+    [
+     "2021-01-04",
+     72
+    ],
+    [
+     "2021-02-08",
+     120
+    ],
+    [
+     "2023-12-18",
+     139
+    ],
+    [
+     "2024-03-18",
+     69
+    ]
+   ],
+   "composto": 18.90893187298782,
+   "discesa_fine_settimana": -0.3588609603966888
+  }
+ },
+ "nota": "rapporto valore/livello dello stop (livello = 65% del massimo corrente o del capitale della fase); 1 = stop. Soglie: 0,65 = stop a -35% (regola); 0,6825 = -31,5% (stop piu' stretto del 10%); 0,72 = -28% (del 20%); 0,62 = -38% (+~10%); 0,70 = -30%"
+}

@@ -1,0 +1,455 @@
+{
+ "commit": "f839b5d",
+ "impronta_pannello": "e9482c65e2e9ffe2",
+ "quote_toccate": {
+  "settimane": 99,
+  "funding_stimato": {
+   "settimane": 0,
+   "peso": 0.0,
+   "quota_peso": 0.0
+  },
+  "senza_candela_giornaliera": {
+   "settimane": 0,
+   "peso": 0.0,
+   "quota_peso": 0.0
+  },
+  "peso_totale": 198.0
+ },
+ "periodo": [
+  "2025-01-06",
+  "2026-11-29"
+ ],
+ "settimane": 99,
+ "risultati": {
+  "vault_R_limite": {
+   "rendimento_composto": 2.093144942838966,
+   "annuo_composto": 0.8132953223619062,
+   "per_anno_composto": {
+    "2025": 1.0226999859500618,
+    "2026": 0.5292158819025825
+   },
+   "settimanale_da_equity": {
+    "settimane": 99,
+    "annuo": 0.6818891770384868,
+    "volatilita": 0.4113456552699412,
+    "sharpe": 1.6577036083947556,
+    "discesa_max": -0.3890805844832932,
+    "asimmetria": -0.7151427804334924,
+    "curtosi": 4.3878779882225665,
+    "t": 2.287298305842062
+   },
+   "discesa_fine_settimana": -0.3890805844832932,
+   "discesa_fine_giorno": -0.41889380456541736,
+   "discesa_dentro_chiusure_orarie": -0.4469528616276014,
+   "discesa_dentro_caso_peggiore": -0.7065384090224166,
+   "ora_punto_piu_basso_chiusure": "2026-08-20 07:00 UTC",
+   "ora_punto_piu_basso_caso_peggiore": "2025-10-10 22:00 UTC",
+   "perdita_una_ora_chiusure": -0.062406445393403565,
+   "perdita_una_ora_chiusure_quando": "2025-04-13 18:00 UTC",
+   "perdita_una_ora_caso_peggiore": -0.7063806557545694,
+   "perdita_una_ora_caso_peggiore_quando": "2025-10-10 21:00 UTC",
+   "giorno_peggiore": -0.12575175506212133,
+   "giorno_peggiore_data": "2026-08-06",
+   "settimana_peggiore": -0.197090728487777,
+   "settimana_peggiore_data": "2026-08-03",
+   "spese_annue_punti": 0.05361486543671538,
+   "funding_annuo_punti": -0.522067792454855,
+   "stop_scatti": 1,
+   "stop_eventi": [
+    {
+     "data": "2026-08-03",
+     "ora": 78,
+     "valore_conto_allo_stop_su_capitale_lunedi": 0.7995971341142737,
+     "livello": 1.5520891067748634,
+     "sotto_il_livello_di": 0.0019329449960694411,
+     "pavimento_superato": false,
+     "riparte": "2026-08-10",
+     "settimane_fuori": 0,
+     "conto_dopo": 1.5565773080999055
+    }
+   ],
+   "settimane_fuori": 0,
+   "rendimento_perso_settimane_fuori_senza_stop": 0.0,
+   "liquidazioni_1pc": 0,
+   "liquidazioni_2_5pc": 0,
+   "liquidazioni_1pc_elenco": [],
+   "garanzia": {
+    "max": 0.8812699460705035,
+    "max_lunedi": 0.6,
+    "ore_sopra_100": 0,
+    "prima_sopra_100": null,
+    "esposizione_max": 4.406349730352518,
+    "peso_moneta_max": 0.4554690147008541,
+    "settimane_peso_moneta_oltre_60": 0,
+    "peso_moneta_max_lunedi": 0.43512021869499745,
+    "lunedi_oltre_60": 0
+   },
+   "equity_finale": 3.093144942838966,
+   "settimane_con_perdita_oltre_10pc": 0.04040404040404041,
+   "costo_medio_per_unita_di_giro": 0.0005215658839286755,
+   "spese_annue_senza_stop": 0.052291332127978145,
+   "senza_stop_composto": 2.765325897953436,
+   "lunedi_peso_moneta_oltre_60": 0
+  },
+  "vault_N3_limite": {
+   "rendimento_composto": 1.623491117526524,
+   "annuo_composto": 0.6625438989008723,
+   "per_anno_composto": {
+    "2025": 0.7521602543203798,
+    "2026": 0.49728948083239843
+   },
+   "settimanale_da_equity": {
+    "settimane": 99,
+    "annuo": 0.5929085220502309,
+    "volatilita": 0.4090927697019824,
+    "sharpe": 1.449325351025283,
+    "discesa_max": -0.40305913324626996,
+    "asimmetria": -0.4667697755246225,
+    "curtosi": 4.39018440690272,
+    "t": 1.9997781287477647
+   },
+   "discesa_fine_settimana": -0.40305913324626996,
+   "discesa_fine_giorno": -0.4322652144822884,
+   "discesa_dentro_chiusure_orarie": -0.45683248682460875,
+   "discesa_dentro_caso_peggiore": -0.7572319953949533,
+   "ora_punto_piu_basso_chiusure": "2026-08-20 07:00 UTC",
+   "ora_punto_piu_basso_caso_peggiore": "2025-10-10 22:00 UTC",
+   "perdita_una_ora_chiusure": -0.06393321645486005,
+   "perdita_una_ora_chiusure_quando": "2025-04-13 18:00 UTC",
+   "perdita_una_ora_caso_peggiore": -0.7535158447638294,
+   "perdita_una_ora_caso_peggiore_quando": "2025-10-10 21:00 UTC",
+   "giorno_peggiore": -0.11696201050682908,
+   "giorno_peggiore_data": "2026-08-06",
+   "settimana_peggiore": -0.1862917764045816,
+   "settimana_peggiore_data": "2026-08-03",
+   "spese_annue_punti": 0.052370876299562434,
+   "funding_annuo_punti": -0.5266937916952983,
+   "stop_scatti": 1,
+   "stop_eventi": [
+    {
+     "data": "2026-08-03",
+     "ora": 77,
+     "valore_conto_allo_stop_su_capitale_lunedi": 0.8104270872403284,
+     "livello": 1.3876545400260065,
+     "sotto_il_livello_di": 0.03151535038668274,
+     "pavimento_superato": false,
+     "riparte": "2026-08-10",
+     "settimane_fuori": 0,
+     "conto_dopo": 1.3616297237882253
+    }
+   ],
+   "settimane_fuori": 0,
+   "rendimento_perso_settimane_fuori_senza_stop": 0.0,
+   "liquidazioni_1pc": 0,
+   "liquidazioni_2_5pc": 0,
+   "liquidazioni_1pc_elenco": [],
+   "garanzia": {
+    "max": 0.8434407742730712,
+    "max_lunedi": 0.6,
+    "ore_sopra_100": 0,
+    "prima_sopra_100": null,
+    "esposizione_max": 4.2172038713653555,
+    "peso_moneta_max": 0.5277715808162959,
+    "settimane_peso_moneta_oltre_60": 0,
+    "peso_moneta_max_lunedi": 0.4968018869259129,
+    "lunedi_oltre_60": 0
+   },
+   "equity_finale": 2.623491117526524,
+   "settimane_con_perdita_oltre_10pc": 0.030303030303030304,
+   "costo_medio_per_unita_di_giro": 0.0005094512505813837,
+   "spese_annue_senza_stop": 0.051050147621482696,
+   "senza_stop_composto": 2.1544226244017803,
+   "lunedi_peso_moneta_oltre_60": 0
+  },
+  "vault_R_mercato": {
+   "rendimento_composto": 1.9887982051856046,
+   "annuo_composto": 0.7807931008708433,
+   "per_anno_composto": {
+    "2025": 0.9722832755069994,
+    "2026": 0.5154000656509621
+   },
+   "settimanale_da_equity": {
+    "settimane": 99,
+    "annuo": 0.6639069028297125,
+    "volatilita": 0.41177820045966035,
+    "sharpe": 1.6122924965153704,
+    "discesa_max": -0.39219060539479245,
+    "asimmetria": -0.7255634716034592,
+    "curtosi": 4.393421227718542,
+    "t": 2.22464008470885
+   },
+   "discesa_fine_settimana": -0.39219060539479245,
+   "discesa_fine_giorno": -0.4225140420264283,
+   "discesa_dentro_chiusure_orarie": -0.4504220937294162,
+   "discesa_dentro_caso_peggiore": -0.7073973567604189,
+   "ora_punto_piu_basso_chiusure": "2026-08-20 07:00 UTC",
+   "ora_punto_piu_basso_caso_peggiore": "2025-10-10 22:00 UTC",
+   "perdita_una_ora_chiusure": -0.06247498951177122,
+   "perdita_una_ora_chiusure_quando": "2025-04-13 18:00 UTC",
+   "perdita_una_ora_caso_peggiore": -0.7069868495656993,
+   "perdita_una_ora_caso_peggiore_quando": "2025-10-10 21:00 UTC",
+   "giorno_peggiore": -0.12585739248882089,
+   "giorno_peggiore_data": "2026-08-06",
+   "settimana_peggiore": -0.1978615801040561,
+   "settimana_peggiore_data": "2026-08-03",
+   "spese_annue_punti": 0.07159713964548961,
+   "funding_annuo_punti": -0.522067792454855,
+   "stop_scatti": 1,
+   "stop_eventi": [
+    {
+     "data": "2026-08-03",
+     "ora": 78,
+     "valore_conto_allo_stop_su_capitale_lunedi": 0.7988262824979946,
+     "livello": 1.5247094040255187,
+     "sotto_il_livello_di": 0.007340235706937648,
+     "pavimento_superato": false,
+     "riparte": "2026-08-10",
+     "settimane_fuori": 0,
+     "conto_dopo": 1.5236605676866233
+    }
+   ],
+   "settimane_fuori": 0,
+   "rendimento_perso_settimane_fuori_senza_stop": 0.0,
+   "liquidazioni_1pc": 0,
+   "liquidazioni_2_5pc": 0,
+   "liquidazioni_1pc_elenco": [],
+   "garanzia": {
+    "max": 0.8819507282414956,
+    "max_lunedi": 0.6,
+    "ore_sopra_100": 0,
+    "prima_sopra_100": null,
+    "esposizione_max": 4.409753641207478,
+    "peso_moneta_max": 0.45593302703364935,
+    "settimane_peso_moneta_oltre_60": 0,
+    "peso_moneta_max_lunedi": 0.43512021869499745,
+    "lunedi_oltre_60": 0
+   },
+   "equity_finale": 2.9887982051856046,
+   "settimane_con_perdita_oltre_10pc": 0.04040404040404041,
+   "costo_medio_per_unita_di_giro": 0.000697482469704687,
+   "spese_annue_senza_stop": 0.06992843780740433,
+   "senza_stop_composto": 2.6415479045131502,
+   "lunedi_peso_moneta_oltre_60": 0
+  },
+  "vault_N3_mercato": {
+   "rendimento_composto": 1.5296831431288926,
+   "annuo_composto": 0.6309420577339653,
+   "per_anno_composto": {
+    "2025": 0.7076571238698997,
+    "2026": 0.4813765057215442
+   },
+   "settimanale_da_equity": {
+    "settimane": 99,
+    "annuo": 0.5737313067105396,
+    "volatilita": 0.4092466570954157,
+    "sharpe": 1.4019205698161008,
+    "discesa_max": -0.4062068210562936,
+    "asimmetria": -0.47841029879604813,
+    "curtosi": 4.396626456431681,
+    "t": 1.9343690440359484
+   },
+   "discesa_fine_settimana": -0.4062068210562936,
+   "discesa_fine_giorno": -0.4359127107148575,
+   "discesa_dentro_chiusure_orarie": -0.4603431861703495,
+   "discesa_dentro_caso_peggiore": -0.7580545120582325,
+   "ora_punto_piu_basso_chiusure": "2026-08-20 07:00 UTC",
+   "ora_punto_piu_basso_caso_peggiore": "2025-10-10 22:00 UTC",
+   "perdita_una_ora_chiusure": -0.06400176368016719,
+   "perdita_una_ora_chiusure_quando": "2025-04-13 18:00 UTC",
+   "perdita_una_ora_caso_peggiore": -0.7541456372661206,
+   "perdita_una_ora_caso_peggiore_quando": "2025-10-10 21:00 UTC",
+   "giorno_peggiore": -0.1170596172470495,
+   "giorno_peggiore_data": "2026-08-06",
+   "settimana_peggiore": -0.18706013158957413,
+   "settimana_peggiore_data": "2026-08-03",
+   "spese_annue_punti": 0.07154809163925376,
+   "funding_annuo_punti": -0.5266937916952983,
+   "stop_scatti": 1,
+   "stop_eventi": [
+    {
+     "data": "2026-08-03",
+     "ora": 77,
+     "valore_conto_allo_stop_su_capitale_lunedi": 0.8096587320553359,
+     "livello": 1.3606136283854733,
+     "sotto_il_livello_di": 0.035893205129966965,
+     "pavimento_superato": false,
+     "riparte": "2026-08-10",
+     "settimane_fuori": 0,
+     "conto_dopo": 1.3300888435157805
+    }
+   ],
+   "settimane_fuori": 0,
+   "rendimento_perso_settimane_fuori_senza_stop": 0.0,
+   "liquidazioni_1pc": 0,
+   "liquidazioni_2_5pc": 0,
+   "liquidazioni_1pc_elenco": [],
+   "garanzia": {
+    "max": 0.8440547086991349,
+    "max_lunedi": 0.6,
+    "ore_sopra_100": 0,
+    "prima_sopra_100": null,
+    "esposizione_max": 4.220273543495674,
+    "peso_moneta_max": 0.5283169705753278,
+    "settimane_peso_moneta_oltre_60": 0,
+    "peso_moneta_max_lunedi": 0.4968018869259129,
+    "lunedi_oltre_60": 0
+   },
+   "equity_finale": 2.5296831431288926,
+   "settimane_con_perdita_oltre_10pc": 0.030303030303030304,
+   "costo_medio_per_unita_di_giro": 0.0006973647840719349,
+   "spese_annue_senza_stop": 0.06988023904597043,
+   "senza_stop_composto": 2.04431781986261,
+   "lunedi_peso_moneta_oltre_60": 0
+  }
+ },
+ "regola_3_vault_N3_a_limite": {
+  "rendimento_netto_positivo": true,
+  "sharpe_52": 1.449325351025283,
+  "sharpe_almeno_1_126": true,
+  "discesa_fine_settimana": -0.40305913324626996,
+  "discesa_non_oltre_meno_39_8": false,
+  "superata": false
+ },
+ "N3_contro_R": {
+  "limite": {
+   "rendimento_composto": {
+    "N3": 1.623491117526524,
+    "R": 2.093144942838966
+   },
+   "per_anno_composto": {
+    "N3": {
+     "2025": 0.7521602543203798,
+     "2026": 0.49728948083239843
+    },
+    "R": {
+     "2025": 1.0226999859500618,
+     "2026": 0.5292158819025825
+    }
+   },
+   "discesa_fine_settimana": {
+    "N3": -0.40305913324626996,
+    "R": -0.3890805844832932
+   },
+   "discesa_dentro_chiusure_orarie": {
+    "N3": -0.45683248682460875,
+    "R": -0.4469528616276014
+   },
+   "discesa_dentro_caso_peggiore": {
+    "N3": -0.7572319953949533,
+    "R": -0.7065384090224166
+   },
+   "stop_scatti": {
+    "N3": 1,
+    "R": 1
+   },
+   "settimane_fuori": {
+    "N3": 0,
+    "R": 0
+   },
+   "liquidazioni_1pc": {
+    "N3": 0,
+    "R": 0
+   },
+   "liquidazioni_2_5pc": {
+    "N3": 0,
+    "R": 0
+   }
+  },
+  "mercato": {
+   "rendimento_composto": {
+    "N3": 1.5296831431288926,
+    "R": 1.9887982051856046
+   },
+   "per_anno_composto": {
+    "N3": {
+     "2025": 0.7076571238698997,
+     "2026": 0.4813765057215442
+    },
+    "R": {
+     "2025": 0.9722832755069994,
+     "2026": 0.5154000656509621
+    }
+   },
+   "discesa_fine_settimana": {
+    "N3": -0.4062068210562936,
+    "R": -0.39219060539479245
+   },
+   "discesa_dentro_chiusure_orarie": {
+    "N3": -0.4603431861703495,
+    "R": -0.4504220937294162
+   },
+   "discesa_dentro_caso_peggiore": {
+    "N3": -0.7580545120582325,
+    "R": -0.7073973567604189
+   },
+   "stop_scatti": {
+    "N3": 1,
+    "R": 1
+   },
+   "settimane_fuori": {
+    "N3": 0,
+    "R": 0
+   },
+   "liquidazioni_1pc": {
+    "N3": 0,
+    "R": 0
+   },
+   "liquidazioni_2_5pc": {
+    "N3": 0,
+    "R": 0
+   }
+  }
+ },
+ "correlazione_N3_R": 0.9689121972192939,
+ "candele_a_1_ora": {
+  "R": {
+   "coppie": 374,
+   "totale": 5296,
+   "peso_senza": 9.165597947564372,
+   "peso_tot": 198.00000000000026,
+   "ore_mancanti_dentro": 0,
+   "per_anno": {
+    "2025": {
+     "monete_settimana": 137,
+     "su": 2813,
+     "quota_peso": 0.029473279721316494
+    },
+    "2026": {
+     "monete_settimana": 237,
+     "su": 2483,
+     "quota_peso": 0.06489762613348371
+    }
+   },
+   "quota_peso_senza_candele": 0.04629089872507253,
+   "differenza_chiusura_ora167_e_R_media": 0.00017948470503978523,
+   "differenza_chiusura_ora167_e_R_massima": 0.011111111111111627
+  },
+  "N3": {
+   "coppie": 374,
+   "totale": 5296,
+   "peso_senza": 8.924000766551261,
+   "peso_tot": 198.00000000000009,
+   "ore_mancanti_dentro": 0,
+   "per_anno": {
+    "2025": {
+     "monete_settimana": 137,
+     "su": 2813,
+     "quota_peso": 0.02913958387366431
+    },
+    "2026": {
+     "monete_settimana": 237,
+     "su": 2483,
+     "quota_peso": 0.06269663876266146
+    }
+   },
+   "quota_peso_senza_candele": 0.045070710942178065,
+   "differenza_chiusura_ora167_e_R_media": 0.00017948470503978523,
+   "differenza_chiusura_ora167_e_R_massima": 0.011111111111111627
+  }
+ },
+ "beta_e_scalatura": {
+  "beta_long_medio": 0.8874697112075243,
+  "beta_short_medio": 0.9393460416810623,
+  "settimane_a_o_b_al_limite": 0
+ }
+}

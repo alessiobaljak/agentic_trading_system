@@ -111,6 +111,10 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
   La sera: «devi per forza trovare qualcosa per fare bene quando il mercato sale, in pratica altre strategie»: priorità alle strategie che
   guadagnano nei rialzi per un motivo proprio, da affiancare a F5; il periodo chiuso aperto per la prova 205 (F5 + 20% Bitcoin) anche
   sotto l'esame, per sua scelta.
+* **15 dicembre**: «il conto vero si apre a gennaio; da qui a fine anno devi trovare altre strategie o migliorare quelle attuali: questo è
+  il tuo obiettivo finché non ce la fai»: il progetto in corso fino al 31 dicembre è questo (`docs/SESSION_STATE.md`).
+  Lo stesso giorno, **la regola delle compagne**: una strategia che perde in qualche anno va bene se, accanto a F5 o G1 con quote fisse, batte
+  la base da sola e la base + 20% Bitcoin, anche su un periodo diverso; «prima di qualsiasi decisione fammi vedere i risultati» (prova 224).
 
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e

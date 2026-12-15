@@ -2,5 +2,9 @@
  "205": {
   "aperto": "2026-12-12 20:19 UTC",
   "motivo": "decisione del proprietario del 12 dicembre 2026 («si apri lo stesso così vediamo come va»): la miscela F5 + 20% Bitcoin (prova 205, A e B) ha PASS tecnico ma esame 0,66 e 0,69 sotto 0,80; si apre lo stesso per sua scelta, con lo stesso codice"
+ },
+ "223": {
+  "aperto": "2026-12-15 06:48 UTC",
+  "motivo": "Decisione del proprietario del 15 dicembre 2026 («Fai controllare F5 al revisore e provala su 2025 e 2026»), eccezione alla regola 4 (esame 0,67); revisione audits/reports/2026-12-15-PROVA_223_F5N_TRECENTO.md: PASS tecnico dei numeri e APPROVA del programma duecentoventitreesima_chiuso.py (commit 7bf3cc6); una sola esecuzione."
  }
 }

@@ -3,6 +3,11 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## 15 dicembre 2026: il progetto fino a fine anno (decisione del proprietario)
+**Trovare strategie nuove o migliorare F5 e G1 entro il 31 dicembre**; il conto vero si apre a gennaio. Strade: (1) un piano per migliorare F5
+come quello di G1 (`research/programma7/MIGLIORARE_F5.md`, strategy-improver); (2) lo scout due volte al giorno; (3) i dati gratuiti da
+salvare subito (backlog P42). Le idee sui dati di prezzo e funding delle monete sono quasi finite (prove 208-222, tutte no).
+
 ## 13 dicembre 2026, 06:40 UTC: in corso
 * **Conto vero**: il codice qui sotto è **fermo** finché il proprietario non dice di ripartire («aspetta per il conto vero, voglio sistemare i
   dubbi»).

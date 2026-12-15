@@ -1,8 +1,8 @@
 # La misura della voce 14 di G1
 
-Regole: `VOCE14_REGOLE.md`, punti 6-9. Script: `research/programma7/misure_g1/voce14_misura.py`. Generato il 2026-12-14T04:22:03+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (impronte dei file in `misura.json`).
+Regole: `VOCE14_REGOLE.md`, punti 6-9. Script: `research/programma7/misure_g1/voce14_misura.py`. Generato il 2026-12-15T04:21:43+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (impronte dei file in `misura.json`).
 
-**Esito: IN CORSO.** Mattine lette 21; mattine con almeno un «sì» e misura completa 10; «sì» con la misura completa 12. Media delle differenze (sì meno le altre) -0.78 punti, t -1.07, soglia del t di oggi 2.40 (f = 0.60; da 10 mattine con un «sì» e 10 «sì»). Prima di 20 mattine e 20 «sì» non si dice mai «non serve».
+**Esito: IN CORSO.** Mattine lette 22; mattine con almeno un «sì» e misura completa 10; «sì» con la misura completa 12. Media delle differenze (sì meno le altre) -0.78 punti, t -1.07, soglia del t di oggi 2.40 (f = 0.60; da 10 mattine con un «sì» e 10 «sì»). Prima di 20 mattine e 20 «sì» non si dice mai «non serve».
 
 «Sì» salite più del 10%: 0 su 12. Fiammate sopra il 10% fra le «no» delle stesse mattine (mancate): 22. Effetto sul conto di G1 delle monete «sì» (somma peso × rendimento, in punti del conto; negativo = perdita per G1): +1.16 punti.
 

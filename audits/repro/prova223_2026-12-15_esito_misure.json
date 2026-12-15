@@ -1,0 +1,183 @@
+{
+ "N3": {
+  "settimane": 208,
+  "positive": 125,
+  "composto": 29.57602626327748,
+  "quota_log_5_settimane_migliori": 0.29289283876390154,
+  "5_settimane_migliori": [
+   [
+    "2021-02-01",
+    0.1754612719057501
+   ],
+   [
+    "2021-04-19",
+    0.2048757817559377
+   ],
+   [
+    "2021-03-29",
+    0.2115757945037283
+   ],
+   [
+    "2024-11-18",
+    0.2336252956423508
+   ],
+   [
+    "2021-04-12",
+    0.286391068314651
+   ]
+  ],
+  "composto_senza_5_migliori": 10.228547292331438,
+  "quota_log_3_mesi_migliori": 0.35749150900870347,
+  "3_mesi_migliori": {
+   "2024-11": 0.418855586151732,
+   "2021-03": 0.46318728686094013,
+   "2021-04": 0.6359611912552237
+  },
+  "sortino": 4.937354930740971,
+  "discesa_durata_settimane_max": 50,
+  "settimana_peggiore": -0.1498153949817315,
+  "esposizione_netta_media": 0.14736573283553486,
+  "esposizione_netta_min_max": [
+   -0.32771191349735107,
+   0.5326521434087014
+  ],
+  "esposizione_lorda_max": 3.000000000000001,
+  "beta_a_posteriori_su_bitcoin": 0.04135663791476065,
+  "beta_a_posteriori_sul_mercato_dell_universo": 0.06072691466028305,
+  "correlazione_bitcoin": 0.05944122300219365,
+  "correlazione_mercato": 0.13326953777181794,
+  "per_clima_trimestre_bitcoin": {
+   "rialzo": {
+    "settimane": 77,
+    "media_settimana": 0.02994794192329578,
+    "composto": 7.184665962760464,
+    "sharpe": 3.114754868630059
+   },
+   "laterale": {
+    "settimane": 105,
+    "media_settimana": 0.005654739539555544,
+    "composto": 0.6697909515549427,
+    "sharpe": 1.0414244673032735
+   },
+   "ribasso": {
+    "settimane": 26,
+    "media_settimana": 0.0339378350279075,
+    "composto": 1.2372678407895012,
+    "sharpe": 3.2328325128067714
+   }
+  },
+  "rendimento_medio_settimana": 0.018183283127272607,
+  "spese_medie_settimana_senza_stop": 0.0009181457086736496,
+  "funding_medio_settimana_senza_stop": -0.005419138001022995,
+  "lordo_medio_settimana_senza_stop": 0.013682290834923271,
+  "giro_medio_settimana": 2.067648364897104
+ },
+ "R": {
+  "settimane": 208,
+  "positive": 129,
+  "composto": 25.850437207594876,
+  "quota_log_5_settimane_migliori": 0.29337276063707235,
+  "5_settimane_migliori": [
+   [
+    "2021-02-22",
+    0.170268137295889
+   ],
+   [
+    "2024-11-18",
+    0.1886205674830538
+   ],
+   [
+    "2021-01-04",
+    0.1963902091254886
+   ],
+   [
+    "2021-04-19",
+    0.2326192808161588
+   ],
+   [
+    "2021-04-12",
+    0.2799263417141375
+   ]
+  ],
+  "composto_senza_5_migliori": 9.226710356678346,
+  "quota_log_3_mesi_migliori": 0.3706950613882766,
+  "3_mesi_migliori": {
+   "2024-12": 0.36630912105451596,
+   "2021-03": 0.4093621096097255,
+   "2021-04": 0.7584646968641182
+  },
+  "sortino": 3.5139511889590076,
+  "discesa_durata_settimane_max": 49,
+  "settimana_peggiore": -0.2741186344422804,
+  "esposizione_netta_media": -1.7313874692922362e-17,
+  "esposizione_netta_min_max": [
+   -6.106226635438361e-16,
+   4.440892098500626e-16
+  ],
+  "esposizione_lorda_max": 3.000000000000001,
+  "beta_a_posteriori_su_bitcoin": -0.12830333499423077,
+  "beta_a_posteriori_sul_mercato_dell_universo": -0.07157395785269445,
+  "correlazione_bitcoin": -0.16367379866788612,
+  "correlazione_mercato": -0.13941304533835802,
+  "per_clima_trimestre_bitcoin": {
+   "rialzo": {
+    "settimane": 77,
+    "media_settimana": 0.020891673934567388,
+    "composto": 2.837987585745629,
+    "sharpe": 1.8789003537980897
+   },
+   "laterale": {
+    "settimane": 105,
+    "media_settimana": 0.010401639621716547,
+    "composto": 1.6702959445486867,
+    "sharpe": 1.6601604664120866
+   },
+   "ribasso": {
+    "settimane": 26,
+    "media_settimana": 0.0407049605082417,
+    "composto": 1.6199222302390224,
+    "sharpe": 3.5629763065406155
+   }
+  },
+  "rendimento_medio_settimana": 0.018072884742577934,
+  "spese_medie_settimana_senza_stop": 0.0009200280038521246,
+  "funding_medio_settimana_senza_stop": -0.005878552661789361,
+  "lordo_medio_settimana_senza_stop": 0.013639771994312322,
+  "giro_medio_settimana": 2.0987561179553516
+ },
+ "scalatura": {
+  "a_min_max": [
+   0.890762695500883,
+   1.177550714469567
+  ],
+  "quantili_a": [
+   0.9489457091541252,
+   1.0104273378689437,
+   1.0462449452747316,
+   1.0926102205248636,
+   1.1280413762759574
+  ]
+ },
+ "N3_meno_R": {
+  "media": 0.00011039838469467355,
+  "t_semplice": 0.0534073436681909,
+  "senza_le_2_settimane_degli_stop_di_R": -0.0014597771655961824,
+  "t_senza_quelle_2": -0.9255413719278026
+ },
+ "N3_meno_R_senza_stop": {
+  "media": -0.0004150135249769426,
+  "t": -0.22626114897573654,
+  "composti_senza_stop_limite": [
+   29.576026263277456,
+   29.72163768626479
+  ],
+  "composti_senza_stop_mercato": [
+   26.42175959963103,
+   26.43069107133992
+  ],
+  "sharpe_senza_stop_limite": [
+   2.252163000911947,
+   2.0960448838538284
+  ]
+ }
+}

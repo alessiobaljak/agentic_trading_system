@@ -1,0 +1,476 @@
+{
+ "creato": "2026-12-15 06:04 UTC",
+ "completo": false,
+ "letture_firestore": 2088,
+ "tetto_letture": 20000,
+ "byte_totali": 98881732,
+ "file": [
+  {
+   "file": "firestore/trades.json.gz",
+   "tipo": "firestore",
+   "voci": 784,
+   "byte": 1048708,
+   "sha256": "c63668642aa20a170673ea3b072764539c43f4ccff5d24a744414c35cb9263cc"
+  },
+  {
+   "file": "firestore/strategy_registry.json.gz",
+   "tipo": "firestore",
+   "voci": 2,
+   "byte": 92505,
+   "sha256": "45c73838e160a5da7ae51aaebeaf4c85fba6251f9f95db11ec1a2ef94446ad31"
+  },
+  {
+   "file": "firestore/discovered_strategies.json.gz",
+   "tipo": "firestore",
+   "voci": 1,
+   "byte": 39866,
+   "sha256": "1b5769622c0ba5e037f7a424c07ffde17ef99359afef4359e4d7f319053c7d49"
+  },
+  {
+   "file": "firestore/strategy_params.json.gz",
+   "tipo": "firestore",
+   "voci": 4,
+   "byte": 83061,
+   "sha256": "b505e18a967137b301be0ead85cfb6bcf5f5883aeaa9728421c902f0c932480d"
+  },
+  {
+   "file": "firestore/strategy_weights.json.gz",
+   "tipo": "firestore",
+   "voci": 91,
+   "byte": 35178,
+   "sha256": "e13122972d62a29a0bfdeb92d24d4bdbfc01c53958b504e3d8a3dd8283e1228e"
+  },
+  {
+   "file": "firestore/gate_history.json.gz",
+   "tipo": "firestore",
+   "voci": 2,
+   "byte": 7720,
+   "sha256": "2d47429ab190a7a361ad859c1da8e9eb24153cd12fe98c6d8a2edebee99daf42"
+  },
+  {
+   "file": "firestore/gate_autopsy.json.gz",
+   "tipo": "firestore",
+   "voci": 3,
+   "byte": 2373,
+   "sha256": "93c66f9a9c6289f916cdb6a6e50305d4cd9ecaf00b652f8a421ca5a6da6a76c4"
+  },
+  {
+   "file": "firestore/drift.json.gz",
+   "tipo": "firestore",
+   "voci": 1,
+   "byte": 9016,
+   "sha256": "d5ac4eb99133ac19f2457c0f7d5c5e86ef79e6c3666e0662952cfa423564c186"
+  },
+  {
+   "file": "firestore/learning.json.gz",
+   "tipo": "firestore",
+   "voci": 2,
+   "byte": 1476,
+   "sha256": "ee5b646b8abe0eda861dc44ccc7f1cc1890fc9e3edd34c2043439c39c5834956"
+  },
+  {
+   "file": "firestore/calibration.json.gz",
+   "tipo": "firestore",
+   "voci": 1,
+   "byte": 261,
+   "sha256": "781f1f8e9c4ea05b7ee1643febecfec1a784143ca60846fb46d128c6fc4f042f"
+  },
+  {
+   "file": "firestore/supervisor.json.gz",
+   "tipo": "firestore",
+   "voci": 1,
+   "byte": 484,
+   "sha256": "f4f3c801a533297e2491518d9bdf6ac5655554cfccd53bc9a70c01992ac42af0"
+  },
+  {
+   "file": "firestore/selector.json.gz",
+   "tipo": "firestore",
+   "voci": 3,
+   "byte": 1411,
+   "sha256": "d629868df9ac2b107896a8d9f20553f29caba0569d0ce60d787c2c1f8bdeb0bf"
+  },
+  {
+   "file": "firestore/portfolio.json.gz",
+   "tipo": "firestore",
+   "voci": 1,
+   "byte": 3622,
+   "sha256": "ce061a220e9407af47cb867233269a9c1243c1c029a5e0526f863ba2167d5c77"
+  },
+  {
+   "file": "firestore/memory.json.gz",
+   "tipo": "firestore",
+   "voci": 3,
+   "byte": 15325,
+   "sha256": "6baac190b04eb19ea51f5f097147243874c66a738cfff38e97d3744fd73d98da"
+  },
+  {
+   "file": "firestore/insights.json.gz",
+   "tipo": "firestore",
+   "voci": 11,
+   "byte": 4316,
+   "sha256": "98cf983bd3887842b8b168d4737afe8d7ffb92df7ed9b361fbd1e391b06b214d"
+  },
+  {
+   "file": "firestore/report_giornaliero.json.gz",
+   "tipo": "firestore",
+   "voci": 76,
+   "byte": 74652,
+   "sha256": "7ab27c969dc9d0153672520220dbb9febf48d5295a90a4e51d068fe5aa6518ce"
+  },
+  {
+   "file": "firestore/dashboard.json.gz",
+   "tipo": "firestore",
+   "voci": 5,
+   "byte": 47472,
+   "sha256": "2129596647d5f0c50c494d719583eda3289d17439afeaef2949c78f11687e8a3"
+  },
+  {
+   "file": "firestore/asset_scores.json.gz",
+   "tipo": "firestore",
+   "voci": 1,
+   "byte": 1794,
+   "sha256": "01ded676e99411d30798385a0ac34ceec146ae86889f30987ca0e1c81c97f21d"
+  },
+  {
+   "file": "firestore/ai_hypotheses.json.gz",
+   "tipo": "firestore",
+   "voci": 2,
+   "byte": 1040,
+   "sha256": "56ab73fba67b87d473f776ada6448ea7f2402862bbccc852bc2df14bcb738850"
+  },
+  {
+   "file": "firestore/ai_shadow.json.gz",
+   "tipo": "firestore",
+   "voci": 240,
+   "byte": 69810,
+   "sha256": "58d31f07c2915d463e63251cc79af4d43ff8bcdda8636ff83456eace54bfa0ae"
+  },
+  {
+   "file": "firestore/_healthcheck.json.gz",
+   "tipo": "firestore",
+   "voci": 2,
+   "byte": 72,
+   "sha256": "d0ef7d84b054bf72b79af46b5c7fa4f66c4f1ef77cecd289853c0bca2c6627f8"
+  },
+  {
+   "file": "firestore/ai_spesa.json.gz",
+   "tipo": "firestore",
+   "voci": 16,
+   "byte": 900,
+   "sha256": "f2c8d9f3441621ad88957643443c2b27d65281a7d24a702179ae5ac35934e217"
+  },
+  {
+   "file": "firestore/discover_shards.json.gz",
+   "tipo": "firestore",
+   "voci": 6,
+   "byte": 1708,
+   "sha256": "1f0ba8f18fe5c4584fd841e1155425ead3cc0fa5c61a478cfab50522b1d3acb8"
+  },
+  {
+   "file": "firestore/giorni.json.gz",
+   "tipo": "firestore",
+   "voci": 58,
+   "byte": 3786,
+   "sha256": "3b1de544e2ed616f46d6b9bcbab16eb28123142c23290620222c235b25218e2d"
+  },
+  {
+   "file": "firestore/optimize_shards.json.gz",
+   "tipo": "firestore",
+   "voci": 8,
+   "byte": 1065,
+   "sha256": "a3cf703596439268406eecc1f0e8f39cea0962b298499e19d07262cc1ecff18d"
+  },
+  {
+   "file": "firestore/segnali_rifiutati.json.gz",
+   "tipo": "firestore",
+   "voci": 738,
+   "byte": 56595,
+   "sha256": "87cd70e48129debb75864ad76630770ff1e65504266e035afe07c85bab0d1bce"
+  },
+  {
+   "file": "rtdb/_healthcheck.json.gz",
+   "tipo": "rtdb",
+   "voci": 1,
+   "byte": 45,
+   "sha256": "f753aa988ce1a987f76dd97a612e3fc9160be9848d054a34467413d3e303f34d"
+  },
+  {
+   "file": "rtdb/account.json.gz",
+   "tipo": "rtdb",
+   "voci": 4,
+   "byte": 131,
+   "sha256": "372597e101d4692eac34f6a6ee7e83171188c543c83bedcbb8db73539d6c9240"
+  },
+  {
+   "file": "rtdb/adapt_state.json.gz",
+   "tipo": "rtdb",
+   "voci": 3,
+   "byte": 1485,
+   "sha256": "c98f568e587f3096ee6ac03bc1c17391ed39eb75c7a12a8ff9a740c0de07c734"
+  },
+  {
+   "file": "rtdb/avvii.json.gz",
+   "tipo": "rtdb",
+   "voci": 20,
+   "byte": 206,
+   "sha256": "14884729fb9a7bd52da84808a77cb7ba9da52cd49c0a96d01966e5f4171ae6a7"
+  },
+  {
+   "file": "rtdb/avvii_config.json.gz",
+   "tipo": "rtdb",
+   "voci": 42,
+   "byte": 2491,
+   "sha256": "485ae72befe28164b5715269344efec3a30342182240a3f1e15cd3f9d068f840"
+  },
+  {
+   "file": "rtdb/azioni.json.gz",
+   "tipo": "rtdb",
+   "voci": 6,
+   "byte": 425,
+   "sha256": "ba6ed6f19f56af664cc7ef915deb49ea0459cca72264565b5be997ec696ee586"
+  },
+  {
+   "file": "rtdb/backlog.json.gz",
+   "tipo": "rtdb",
+   "voci": 5,
+   "byte": 17739,
+   "sha256": "873c6d98c6d944a00129a2d9586965bed03c6fd7cc08aa58b19a5806ab714f7d"
+  },
+  {
+   "file": "rtdb/bot_active.json.gz",
+   "tipo": "rtdb",
+   "voci": 1,
+   "byte": 25,
+   "sha256": "13d374d6d43f45e3354dbf931cbcac4c8e0b9bc7d9b446562e2fcb18faa0650f"
+  },
+  {
+   "file": "rtdb/bot_status.json.gz",
+   "tipo": "rtdb",
+   "voci": 11,
+   "byte": 349,
+   "sha256": "bac05a7c946f214e0b6a140d84db8638b35b8f9d91e7942e6b91f62b34f9728d"
+  },
+  {
+   "file": "rtdb/btc_history.json.gz",
+   "tipo": "rtdb",
+   "voci": 200,
+   "byte": 2600,
+   "sha256": "80197d2cf2352d00b07211a49ebaf87aa29af72e1db0d85d0a085a02c2cfe4f8"
+  },
+  {
+   "file": "rtdb/commands.json.gz",
+   "tipo": "rtdb",
+   "voci": 4,
+   "byte": 471,
+   "sha256": "adaede55b2fd32423e58b1c780b72dd7c43f259adb499d39a5d48ad1777bfd9d"
+  },
+  {
+   "file": "rtdb/conto_vero.json.gz",
+   "tipo": "rtdb",
+   "voci": 2,
+   "byte": 323,
+   "sha256": "f4605f4477acba7eed6d567e0fa58d2bfa5d76f98aaf2b62494c751dcfcc073a"
+  },
+  {
+   "file": "rtdb/controllo.json.gz",
+   "tipo": "rtdb",
+   "voci": 5,
+   "byte": 4477,
+   "sha256": "972cadfcab5e501464969a0e45438b46378cf0a196efc94498c7b79c1726b55b"
+  },
+  {
+   "file": "rtdb/decision_status.json.gz",
+   "tipo": "rtdb",
+   "voci": 16,
+   "byte": 360,
+   "sha256": "544a197163209ae530efce5de2907795e773afcc5204b5f8da75b9ea6d0d0b08"
+  },
+  {
+   "file": "rtdb/demo_binance.json.gz",
+   "tipo": "rtdb",
+   "voci": 12,
+   "byte": 136842,
+   "sha256": "e401a2428fa95a329f50f8d88a1d091fa208bb5e5de4249c8b44855842c24ad2"
+  },
+  {
+   "file": "rtdb/gate.json.gz",
+   "tipo": "rtdb",
+   "voci": 5,
+   "byte": 14644,
+   "sha256": "c9a82085c2fe8c99a55fbf08fc71604b7cd77bc584bc7a146932fdb852a31c52"
+  },
+  {
+   "file": "rtdb/giorni_fatti.json.gz",
+   "tipo": "rtdb",
+   "voci": 58,
+   "byte": 705,
+   "sha256": "15f8e80c419118eeaca5e54ff5767f5c0327b24500a6bce1e68a6853c9e7b214"
+  },
+  {
+   "file": "rtdb/learning_giorni.json.gz",
+   "tipo": "rtdb",
+   "voci": 36,
+   "byte": 95061,
+   "sha256": "cb42a5cb1494217480382d3d62c640a01c420a08e919354dad797a7777c907af"
+  },
+  {
+   "file": "rtdb/learning_indice.json.gz",
+   "tipo": "rtdb",
+   "voci": 36,
+   "byte": 445,
+   "sha256": "47fadd680f8cb0d47daf2b11c177346ae2db24af2f525672425307d03e283bfd"
+  },
+  {
+   "file": "rtdb/misure.json.gz",
+   "tipo": "rtdb",
+   "voci": 1,
+   "byte": 23540,
+   "sha256": "daea792c7a0b9d6b4001283567d59df1864a8f2ff3502a96c197c57acf90f64d"
+  },
+  {
+   "file": "rtdb/ops.json.gz",
+   "tipo": "rtdb",
+   "voci": 1,
+   "byte": 105,
+   "sha256": "98b340044ef2a0131d0f4c07ca29c4d75dae032ce73f7f1f6199fe8e104a37d7"
+  },
+  {
+   "file": "rtdb/paper.json.gz",
+   "tipo": "rtdb",
+   "voci": 1,
+   "byte": 6753,
+   "sha256": "d85b86f30212181e30a917f5c10f7d6ddee3158510db33a63d39bd8e4be67a01"
+  },
+  {
+   "file": "rtdb/paper6.json.gz",
+   "tipo": "rtdb",
+   "voci": 12,
+   "byte": 4570,
+   "sha256": "6b38de64b1cd88165863db98c7c5b96e546088e02bd0dff286c454a8cd70f160"
+  },
+  {
+   "file": "rtdb/paper_eventi.json.gz",
+   "tipo": "rtdb",
+   "voci": 5,
+   "byte": 4028,
+   "sha256": "485baf2872a7379de9b84ce3c894355b7e20986764ff2affc2cd00fa8081c09d"
+  },
+  {
+   "file": "rtdb/paper_f5.json.gz",
+   "tipo": "rtdb",
+   "voci": 7,
+   "byte": 5074,
+   "sha256": "2d8a397385d90205c026a7889b21555aa44c653845d439f53c21218cbd0d18d1"
+  },
+  {
+   "file": "rtdb/paper_g1.json.gz",
+   "tipo": "rtdb",
+   "voci": 9,
+   "byte": 174779,
+   "sha256": "7ba947f9f0bf69c3c071f5023d4315196c2ebc0fcea4b3bd74f65c7d3f8bedc6"
+  },
+  {
+   "file": "rtdb/paper_g11.json.gz",
+   "tipo": "rtdb",
+   "voci": 7,
+   "byte": 9769,
+   "sha256": "6ff99d084b54c152274d8bfb92426ab33a1d511085e719dde1e195368576495a"
+  },
+  {
+   "file": "rtdb/paper_g1n.json.gz",
+   "tipo": "rtdb",
+   "voci": 7,
+   "byte": 11117,
+   "sha256": "dab7ad9df47d4fdc7f7f7c364ec0cccd751344bba31cf86421eada9076802ee9"
+  },
+  {
+   "file": "rtdb/regime_history.json.gz",
+   "tipo": "rtdb",
+   "voci": 48,
+   "byte": 637,
+   "sha256": "f31f198cc78e2adaa157c6083a92ccb0e7aeb92b79891be6da863fbcab7c3a17"
+  },
+  {
+   "file": "rtdb/report_giornaliero.json.gz",
+   "tipo": "rtdb",
+   "voci": 2,
+   "byte": 6026,
+   "sha256": "dbed075db87157cf3f1e326ad44aabd81d18510b54bb18213cdcbf37d2dadf9a"
+  },
+  {
+   "file": "rtdb/risk_state.json.gz",
+   "tipo": "rtdb",
+   "voci": 7,
+   "byte": 194,
+   "sha256": "6bf268b80ea52c2e5d069419f7e6822b8e695fb333f7a1970b365057c58a2eb5"
+  },
+  {
+   "file": "macchina/file_sciolti.tar.gz",
+   "tipo": "macchina",
+   "voci": 8,
+   "byte": 26577,
+   "sha256": "b27c92ba1a6dea3a72a6485266724893a99c3351abc5509724739653eca23a86"
+  },
+  {
+   "file": "macchina/backup_radice.tar.gz",
+   "tipo": "macchina",
+   "voci": 2,
+   "byte": 219127,
+   "sha256": "30c2d93eb570e2d708612590aec2c6d4999b329f6880c8941b0f0062e5ca1b70"
+  },
+  {
+   "file": "macchina/voto_t.tar.gz",
+   "tipo": "macchina",
+   "voci": 4,
+   "byte": 11228,
+   "sha256": "a0c54767663371c6303d4ec442a487359cd6032e0ff1455e11c2799a00fc9e34"
+  },
+  {
+   "file": "macchina/replay_gate.tar.gz",
+   "tipo": "macchina",
+   "voci": 1149,
+   "byte": 70211,
+   "sha256": "f5373e9fe889de3c31844800a1279cd11a71007c0630a7d66d6c5dd6b4454fef"
+  },
+  {
+   "file": "macchina/gate_storia.tar.gz",
+   "tipo": "macchina",
+   "voci": 1,
+   "byte": 4264020,
+   "sha256": "68fe4d0d7733af4092fa4db0bbdd18be8fffad89af076f8815e32679eaa34b96"
+  },
+  {
+   "file": "macchina/gruppo_controllo.tar.gz",
+   "tipo": "macchina",
+   "voci": 239,
+   "byte": 13207437,
+   "sha256": "bf3ddc7f0552bc0d6660fe3c0ec51c32a5839ffce06a4f9a4370dbad1925d3bf"
+  },
+  {
+   "file": "macchina/selettore_parte1.tar.gz",
+   "tipo": "macchina",
+   "voci": 282,
+   "byte": 39176291,
+   "sha256": "db963b6ea72d17f320a9ee0a7b441be8af6a80c714bfe333c6f1783c7787083c"
+  },
+  {
+   "file": "macchina/selettore_parte2.tar.gz",
+   "tipo": "macchina",
+   "voci": 175,
+   "byte": 39777209,
+   "sha256": "2b30cab2e7cf9b9218f097a6c6c1d449be0bc370d282703b68f2ded7d5c40526"
+  }
+ ],
+ "cartelle_finite": [
+  "voto_t",
+  "replay_gate",
+  "gate_storia",
+  "gruppo_controllo"
+ ],
+ "fuori": [
+  {
+   "file": "(il resto)",
+   "motivo": "tempo del giro finito (780 s): rilanciare esporta-storia, riprende da qui"
+  }
+ ]
+}
