@@ -1,0 +1,30 @@
+{
+ "vault_N3_limite": {
+  "settimane_confrontate": 26,
+  "differenza_prima_settimana": 0.007904886245574977,
+  "differenza_massima_dalla_seconda": 9.71445146547012e-17,
+  "uguali_entro_1e-9": true,
+  "prime_diverse": [
+   [
+    "2021-01-04",
+    0.007904886245574977,
+    0.17032014047332839,
+    0.1624152542277534
+   ]
+  ]
+ },
+ "vault_R_limite": {
+  "settimane_confrontate": 26,
+  "differenza_prima_settimana": 0.0060871349233793115,
+  "differenza_massima_dalla_seconda": 9.71445146547012e-17,
+  "uguali_entro_1e-9": true,
+  "prime_diverse": [
+   [
+    "2021-01-04",
+    0.0060871349233793115,
+    0.2024773440488679,
+    0.1963902091254886
+   ]
+  ]
+ }
+}
