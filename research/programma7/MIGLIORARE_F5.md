@@ -133,3 +133,18 @@ Paper F5 contro ricerca F5 al 200% a limite, 5 settimane complete (lunedì 26 ot
 * **Non risolto**: A19 il 14 dicembre (29,76 contro 18,18, 0,24% del conto) cade nel primo lunedì al 300%, con il salto 200%→300% e senza
   una ricerca di confronto; si rilegge dopo il lunedì 21 dicembre. Il passo dopo: rifare la ricerca di F5 al 300% per le settimane dal 30
   novembre (motore della prova 174) e confrontare spese e prezzo per moneta.
+
+### Voce 3, misura sul periodo di sviluppo (15 dicembre 2026)
+Script `research/miglioramenti/misure_f5/voce3_settimane_stop.py`, serie in `voce3_serie_sviluppo.csv`; 209 settimane, 4 gen 2021 - 30 dic 2024, solo
+chiusure di fine settimana (non le ore). F5 al 300% da `risultati_centosettantaquattresima/settimane_A_senza_stop.csv.gz`; F5 neutra da
+`risultati_ventiquattresima/settimane_F5N.csv.gz` (prova 86) moltiplicata per 1,5 (approssimazione: le spese non sono riscalate).
+* Nello sviluppo F5 al 300% ha 2 stop (8 feb 2021, 8 gen 2024). Settimane che li hanno causati: 8 feb 2021 F5 −19,6% contro neutra +0,1%;
+  dicembre 2023 (settimane 4, 11, 18 dic) F5 −7,8/−5,4/−15,7% contro neutra −5,8/−7,1/−10,0%. Peggior settimana: 26 feb 2024 F5 −22,0%
+  contro neutra −15,0%.
+* Discesa a fine settimana: F5 300% −38,5%, neutra 300% **−27,1%**; settimane sotto −10%: 4 contro 1; sotto −35% (stop): F5 1 (con le sole
+  chiusure), neutra 0. Nelle 10 settimane peggiori di F5: media −12,0% contro −8,0% della neutra.
+* Costo: composto 3.008% contro 2.770% (−8%); correlazione settimanale 0,91.
+* Limiti: la neutra è F5N della prova 86 (dal 24 ottobre non cambia), il vantaggio può venire da pochi episodi (come per G1N, audit del 29
+  ottobre): dentro lo sviluppo i due stop sono due soli episodi; periodo chiuso non toccato.
+* Esito: la misura **non chiude la voce**: la neutra evita entrambi gli stop e taglia la discesa di 11 punti per 8% di composto, ma su soli
+  due episodi. Se la sessione principale vuole la variante, servono le regole scritte in un file nuovo (non scritte: aspetto il via).
