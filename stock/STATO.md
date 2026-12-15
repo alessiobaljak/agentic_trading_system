@@ -92,3 +92,9 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
   regole sull'indice, il singolo titolo per le regole su un titolo, il paniere per un paniere), sempre con probabilità 0,80; (2) la
   priorità va alle strategie che guadagnano anche negli anni di calo (2018, 2022), cioè lungo-corto, coperte o con il corto; le regole
   che restano solo comprate o fuori passano in coda. L'esame (`prova_001/esame.py`) resta lo stesso.
+
+## Da decidere: lo Sharpe dell'esame conta gli interessi sui contanti (15 dicembre 2026)
+* Prove 66 e 67: con il capitale fermo al 90-98% lo Sharpe sale a 1,8-2,4 solo per gli interessi (5% nel 2023-2024); sopra i contanti
+  è 0,01-0,46. L'esame (`ricerca/prova_001/esame.py`) usa il rendimento totale, non quello oltre i contanti.
+* Proposta: per le strategie che tengono contanti, giudicare anche lo Sharpe oltre i contanti (tasso dei buoni a 3 mesi). Nessuna prova
+  già fatta cambia esito (nessuna passava). È una modifica dell'esame: la decide il proprietario.
