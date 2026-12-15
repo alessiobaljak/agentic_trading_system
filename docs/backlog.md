@@ -1037,6 +1037,9 @@ scrivono con e senza le serie a incasso quasi fisso.
   flusso in tempo reale (`!forceOrder@arr`, gratis: un servizio nuovo sulla macchina, quindi revisione e ok del proprietario) o la chiave
   gratuita di Coinalyze (idea 133, la registrazione la fa il proprietario).
 * **Il calendario di CoinMarketCap** (idea 146): controllare se il salvataggio di ogni giorno è partito.
+* **Il libro delle opzioni di Deribit** (scout del 15 dicembre, `research/programma7/bozze/idee_2026-12-15_giro2017_opzioni.md`): una fotografia
+  ogni ora, gratis, fa nascere uno storico vero da oggi (lo storico pubblico degli scambi oggi parte solo dal 22 novembre 2024; Tardis costa da
+  350 dollari al mese). Serve per la prova scritta in `bozze/regole_vendita_opzioni_prezzi_veri_2026-12-15.md`.
 Perché non subito: oggi si danno le prove con i dati che ci sono (217-219); ogni giorno di attesa però è un giorno di storia in meno.
 Atteso stimato dallo scout circa 1 USDT l'anno su 1.000 per ciascuna (ordini di grandezza).
 
