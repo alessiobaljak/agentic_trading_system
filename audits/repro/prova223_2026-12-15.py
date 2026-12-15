@@ -1211,6 +1211,28 @@ def parte_pronte():
 
 PARTI["pronte"] = parte_pronte
 
+# ---------------------------------------------------------------------------------------------------------------------------------
+# secco_chiuso: la prova a secco del programma del periodo chiuso (`7bf3cc6`), SOLO sviluppo, uscite dirottate e registro spento
+# ---------------------------------------------------------------------------------------------------------------------------------
+def parte_secco_chiuso():
+    from research.programma7 import duecentoventitreesima_chiuso as dc
+    from research.src import prove
+    righe_reg = []
+    prove.registra = lambda *a, **k: righe_reg.append(a[1] if len(a) > 1 else k.get("id_variante"))
+    out_dir = CACHE / "secco_chiuso"
+    out_dir.mkdir(exist_ok=True)
+    for f in ("settimane_A.csv.gz", "settimane_riferimento.csv.gz"):
+        (out_dir / f).write_bytes((RIS223 / f).read_bytes())
+    dc.RIS = out_dir
+    rc = dc.main("secco")
+    mio = json.loads((out_dir / "vault_secco.json").read_text())
+    rif = json.loads((RIS223 / "vault_secco.json").read_text())
+    salva("secco_chiuso", {"rc": rc, "uguale_al_committato": mio == rif, "mio": mio, "registro_spento": righe_reg,
+                           "settimane_chiuso_attese": int(len(range(dc.PARTENZA, dc.FINE_CHIUSO - 6 + 1, 7)))})
+
+
+PARTI["secco_chiuso"] = parte_secco_chiuso
+
 
 if __name__ == "__main__":
     for parte in A.parte.split(","):

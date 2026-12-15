@@ -299,3 +299,35 @@ La partenza da capo funziona: `taglia` (`:75-79`) fa ripartire il conto della se
 l'apertura dal vuoto; nella prova a secco la prima settimana differisce di +0,79 punti (N3) e +0,61 (R), le altre 25 sono uguali a 1e-16.
 Le funzioni della 223, della 174 e della 86 sono chiamate senza cambiamenti; si scrivono solo file `vault_*`; le serie della 223 lette
 dall'esame non vengono toccate; c'è anche la variante tutta a mercato.
+
+## Seconda revisione del programma del periodo chiuso (15 dicembre 2026, 06:50): APPROVA
+
+Oggetto: regole «Correzioni prima dell'apertura» (`DUECENTOVENTITREESIMA.md`, commit `844f7ad`, 06:42:15) e programma corretto
+(`duecentoventitreesima_chiuso.py`, commit `7bf3cc6`, 06:46:09). Non l'ho eseguito sul periodo chiuso, e la 223 non è in `aperture.json`.
+
+**Nessun Bloccante, nessun Alto.** I tre punti della prima revisione sono corretti:
+* **Fine decisa solo dalle date** (`FINE_CHIUSO` = domenica 29 novembre 2026, `FINE_SECCO` = 29 dicembre 2024; settimane con lunedì + 6 entro
+  la fine, consecutive, controllate): sul periodo chiuso sono 99 settimane, dal 6 gennaio al 23 novembre 2026, contate solo dalle date.
+  `righe_pronte` è tolta. Buchi, monete tolte dal listino, rilanci e funding stimato passano dalle stesse funzioni dello sviluppo; le quote si
+  scrivono accanto (`quote_toccate` e `candele_a_1_ora`). Sullo sviluppo il funding stimato tocca 21 settimane (0,28% del peso) e le
+  candele giornaliere mancanti 6 (0,40%).
+* **Regola 3 con la discesa**: netto positivo, Sharpe almeno 1,126, discesa a fine settimana non oltre −39,8%, tutte e tre per passare
+  (`:198-203`).
+* **Prova a secco sulle 208 settimane**: l'ho rifatta col codice di `7bf3cc6` (parte `secco_chiuso` di
+  `audits/repro/prova223_2026-12-15.py`, uscite nella cartella temporanea, registro spento). Ha dato esito 0 ed è identica al file
+  committato: prima settimana +0,79 punti (N3) e +0,61 (R) per la partenza dal vuoto, dalla seconda alla 208ª differenza massima 1e-16, stop
+  compresi; a mercato N3 +2.642% e R +2.303%, come nella revisione. L'impronta del pannello di sviluppo, 43704f62480f0686, è uguale a quella
+  del commit: lo scarico dei dati in corso non ha toccato lo sviluppo.
+
+**Bassi (non fermano l'apertura):**
+* l'`assert n >= 4` (`:166`) sul periodo chiuso può essere `n == 99`, che si sa dalle sole date;
+* la discesa −0,398 è arrotondata (1,5 × −0,26526 = −0,3979): differenza trascurabile;
+* `vault_secco.json` ha ancora il nome dei file del periodo chiuso ma contiene dati dello sviluppo.
+
+**Dopo l'esecuzione, da guardare nella revisione del risultato:**
+* le ore mancanti nella settimana del 26 ottobre 2026: il 28 ottobre manca nell'archivio pubblico, voce 1 del catalogo, e lì lo stop
+  orario non vede il percorso;
+* la quota di peso senza candele orarie (voce 57);
+* lo stop controllato al minuto col prezzo mark (regola 4).
+L'apertura (`vault.segna_apertura(223, ...)`) la scrive la sessione principale; il programma va eseguito una volta sola, così com'è nel
+commit `7bf3cc6`.

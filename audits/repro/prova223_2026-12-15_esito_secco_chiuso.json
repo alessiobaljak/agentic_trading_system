@@ -1,0 +1,53 @@
+{
+ "rc": 0,
+ "uguale_al_committato": true,
+ "mio": {
+  "vault_N3_limite": {
+   "settimane_confrontate": 208,
+   "differenza_prima_settimana": 0.007904886245574977,
+   "differenza_massima_dalla_seconda": 9.71445146547012e-17,
+   "uguali_entro_1e-9": true,
+   "prime_diverse": [
+    [
+     "2021-01-04",
+     0.007904886245574977,
+     0.17032014047332839,
+     0.1624152542277534
+    ]
+   ]
+  },
+  "vault_R_limite": {
+   "settimane_confrontate": 208,
+   "differenza_prima_settimana": 0.0060871349233793115,
+   "differenza_massima_dalla_seconda": 9.71445146547012e-17,
+   "uguali_entro_1e-9": true,
+   "prime_diverse": [
+    [
+     "2021-01-04",
+     0.0060871349233793115,
+     0.2024773440488679,
+     0.1963902091254886
+    ]
+   ]
+  },
+  "impronta_pannello": "43704f62480f0686",
+  "quote_toccate": {
+   "settimane": 208,
+   "funding_stimato": {
+    "settimane": 21,
+    "peso": 1.1539034696507011,
+    "quota_peso": 0.00277380641742957
+   },
+   "senza_candela_giornaliera": {
+    "settimane": 6,
+    "peso": 1.6739232034267166,
+    "quota_peso": 0.0040238538543911455
+   },
+   "peso_totale": 416.0
+  }
+ },
+ "registro_spento": [
+  "vault_secco"
+ ],
+ "settimane_chiuso_attese": 99
+}
