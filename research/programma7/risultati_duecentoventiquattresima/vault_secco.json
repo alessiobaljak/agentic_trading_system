@@ -1,0 +1,106 @@
+{
+ "commit": "0bf984c",
+ "impronta_pannello": "43704f62480f0686",
+ "settimane": 208,
+ "differenze_massime": {
+  "207A_netto_contro_settimane_A": 9.996344030316351e-17,
+  "207A_netto_mercato_contro_conto_A": 9.920449878242366e-17,
+  "miscela_contro_file_224": 1.1275702593849246e-16
+ },
+ "uguali_entro_1e-9": true,
+ "criterio_224_sullo_sviluppo": {
+  "composto_miscela": 5.600015139952165,
+  "composto_G1": 6.355397243645244,
+  "discesa_miscela": -0.15393720684658407,
+  "discesa_G1": -0.28750519322105517,
+  "sharpe_miscela": 1.9916062779462798,
+  "sharpe_G1": 1.8353203022802305,
+  "sharpe_G1_piu_20_bitcoin": 1.954033155635108,
+  "discesa_G1_piu_20_bitcoin": -0.1676307625469018,
+  "a_composto_almeno_G1": false,
+  "b_discesa_non_piu_profonda": true,
+  "c_sharpe_sopra_G1_bitcoin": true,
+  "superato": false
+ },
+ "miscela_e_riferimenti": {
+  "G1": {
+   "rendimento_composto": 6.355397243645244,
+   "discesa_max": -0.28750519322105517,
+   "sharpe_52": 1.8353203022802305
+  },
+  "207A_sola": {
+   "rendimento_composto": 0.7796292870909696,
+   "discesa_max": -0.7297830833748072,
+   "sharpe_52": 0.5410202365499103
+  },
+  "207A_sola_mercato": {
+   "rendimento_composto": 0.7569103557994359,
+   "discesa_max": -0.73245604026872,
+   "sharpe_52": 0.5360111200514085
+  },
+  "miscela_G1_207A": {
+   "rendimento_composto": 5.600015139952165,
+   "discesa_max": -0.15393720684658407,
+   "sharpe_52": 1.9916062779462798
+  },
+  "miscela_G1_207A_mercato": {
+   "rendimento_composto": 5.583874007796524,
+   "discesa_max": -0.15429467830506838,
+   "sharpe_52": 1.9880978408379184
+  },
+  "G1_piu_20_bitcoin_sempre": {
+   "rendimento_composto": 5.350170433451345,
+   "discesa_max": -0.1676307625469018,
+   "sharpe_52": 1.954033155635108
+  },
+  "G1_piu_20_bitcoin_sempre_senza_costo_ribilancio": {
+   "rendimento_composto": 5.357584272443247,
+   "discesa_max": -0.16759997495628332,
+   "sharpe_52": 1.9551815495306544
+  },
+  "G1_piu_20_bitcoin_interruttore": {
+   "rendimento_composto": 4.868667446239784,
+   "discesa_max": -0.1675999749562832,
+   "sharpe_52": 1.96127009567398
+  },
+  "G1_piu_20_tutte_ammesse_interruttore": {
+   "rendimento_composto": 5.880479693555763,
+   "discesa_max": -0.15527359164992827,
+   "sharpe_52": 1.9692527821496117
+  },
+  "bitcoin_sempre_solo": {
+   "rendimento_composto": 0.6540199346098232,
+   "discesa_max": -0.7742953779320982,
+   "sharpe_52": 0.5103145627167446
+  },
+  "bitcoin_interruttore_solo": {
+   "rendimento_composto": 0.3926041591349596,
+   "discesa_max": -0.5629985274925553,
+   "sharpe_52": 0.4075935900821904
+  },
+  "tutte_ammesse_interruttore_sola": {
+   "rendimento_composto": 1.1454870620584505,
+   "discesa_max": -0.7410932333427412,
+   "sharpe_52": 0.6124783267881007
+  }
+ },
+ "ordini_207A": [
+  3664,
+  3574,
+  32
+ ],
+ "quote_buchi_sviluppo": {
+  "lunedi": 208,
+  "lunedi_interruttore_acceso": 118,
+  "monete_universo_media": 92.77884615384616,
+  "lunedi_con_monete_escluse_per_buchi": 26,
+  "lunedi_acceso_con_monete_escluse": 4,
+  "monete_escluse_media_nei_lunedi_con_esclusioni": 23.884615384615383,
+  "monete_escluse_massimo": 38,
+  "lunedi_acceso_con_oltre_10pc_escluse": 3,
+  "lunedi_acceso_con_meno_di_20_ammesse": 0,
+  "monete_ammesse_media_con_interruttore": 89.40677966101696,
+  "giorni_con_buco_comune_30pc": [],
+  "giorni_con_buco_comune_30pc_numero": 0
+ }
+}
