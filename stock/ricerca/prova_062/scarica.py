@@ -74,7 +74,14 @@ def tassi() -> None:
         f = DATI / f"p62_fred_{sid}.csv"
         if f.exists():
             continue
-        r = requests.get(FRED.format(sid), timeout=120, headers=INTESTAZIONE); r.raise_for_status()
+        for k in range(4):
+            try:
+                r = requests.get(FRED.format(sid), timeout=120, headers=INTESTAZIONE); r.raise_for_status()
+                break
+            except requests.RequestException:
+                if k == 3:
+                    raise
+                time.sleep(10)
         d = pd.read_csv(io.StringIO(r.text)); d.columns = ["Date", sid]
         d["Date"] = pd.to_datetime(d["Date"]); d[sid] = pd.to_numeric(d[sid], errors="coerce")
         d = vault.taglia(d.set_index("Date").sort_index()); vault.controlla_serie(d); d.to_csv(f)

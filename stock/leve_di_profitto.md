@@ -122,3 +122,8 @@ poche.
   La protezione con UVXY perde in 8 anni su 9 (Sharpe -0,33; confermata dal prezzo 0,00): guadagna nei giorni con lo SPY sotto -2% (+1,2% / +1,9% al giorno) ma perde il decadimento tutti gli altri; l'unico anno buono è il 2020. Le miscele non aiutano (-0,19; 0,15).
   Lezione: il premio sulla volatilità c'è ma è piccolo e già contenuto nel segnale delle prove 34 e 36 (correlazione 0,4-0,66); la copertura con i prodotti lunghi costa più di quello che incassa, anche scegliendo la tempesta con la struttura a termine.
   I dati sono giusti (prezzi aggiustati, febbraio 2018 presente: SVXY -32% il 5 e -83% il 6). Da non riprovare in altre forme senza un dato nuovo (`ricerca/prova_058/RISULTATI.md`).
+
+* **15 dicembre 2026, prova 60 (lo SPY con la quota dosata dalla volatilita' degli ultimi giorni, tetto 1, 1,5 o 2, prestito a DFF + 1%; 2016-2024)**: nessuna delle 5 varianti passa l'esame.
+  Tutte sono vicine allo SPY (Sharpe 0,93-1,02 contro 0,93; rendimento 13,0-18,4% contro 15,2%), con 2018 e 2022 negativi e probabilita' di battere lo SPY 0,50-0,61. La riduzione di quota (variante senza leva) da' lo Sharpe piu' alto (1,02),
+  la leva (variante a 2) alza il rendimento al 18,4% ma non lo Sharpe (0,93) e porta la discesa a -29%. Il 14 febbraio 2020 la quota era 1,0-1,5: la decisione settimanale non evita il crollo di marzo (2020: 3-8% contro 21%).
+  Lezione: la volatilita' gestita sullo SPY non batte la quota fissa su 2016-2024, in linea con Cederburg e altri 2020; da non riprovare in altre forme senza un segnale piu' veloce della volatilita' realizzata (`ricerca/prova_060/RISULTATI.md`).

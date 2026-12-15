@@ -1,6 +1,6 @@
 # Prova 60: verifica delle regole (15 dicembre 2026, PRIMA di ogni rendimento)
 
-Stato: **lavoro fermo prima del calcolo**. Nessun rendimento calcolato, nessuna variante registrata (`varianti.csv` non esiste).
+Stato iniziale: lavoro fermo prima del calcolo (superato: vedi in fondo). Nessun rendimento calcolato, nessuna variante registrata (`varianti.csv` non esiste).
 Motivo: lo scarico di FRED (DFF e DTB3) con `scarica.py` ha dato un errore del proxy (connessione chiusa) al primo tentativo; il secondo tentativo e' stato negato dal
 controllo automatico dei permessi. Non ho cercato altre vie. Senza DFF e DTB3 il costo del prestito e il rendimento dei contanti non si possono calcolare, quindi non si parte.
 Il log di git per la cartella e' bloccato dal controllo dell'area: il commit 096bedc delle regole non l'ho verificato io, e' quello dato dal brief.
@@ -36,3 +36,13 @@ Nessuna variante nuova proposta.
 ## Cosa serve per ripartire
 Che il proprietario o la sessione principale ammetta lo scarico di DFF e DTB3 da FRED (`python3 -m stock.ricerca.prova_060.scarica`), oppure metta i due file CSV in `stock/ricerca/dati/p60_fred_DFF.csv` e `p60_fred_DTB3.csv`
 (colonne Date, serie). Poi: `prova.py`, i test, le 5 varianti, `RISULTATI.md`, lezioni in `leve_di_profitto.md`.
+
+## Aggiornamento (15 dicembre 2026, dopo il messaggio della sessione principale)
+Niente scarico da FRED. DFF e DTB3 letti in sola lettura da `dati/p61_fred_DFF.csv` e `dati/p61_fred_DTB3.csv` (scaricati dalla prova 61). Controllo con `vault.controlla_serie`: nessun errore.
+DFF: colonna `DFF`, 6.940 righe 2006-01-01 / 2024-12-31, 0 vuoti. DTB3: colonna `DTB3`, 4.956 righe 2006-01-03 / 2024-12-31, 202 vuoti (festivi: riempiti col valore precedente). `scarica.py` ora legge solo questi file.
+N = 7 confermato dalla sessione principale. Letture aggiunte durante la scrittura del codice (non cambiano le regole):
+13. Il conto parte dalla prima decisione dal 2016-01-04 (primo ultimo-giorno-di-settimana: 8 gennaio; ordine l'11, quota dal 12 gennaio 2016). I dati prima servono solo per le finestre.
+14. Costi di scambio addebitati nel giorno in cui la nuova quota comincia a rendere (apertura-apertura successivo). Prima apertura: costo 0,01% della quota piena.
+15. V3: la ricorsione parte dalla varianza dei primi 60 rendimenti disponibili del file (1993) e arriva al 2016 convergita (memoria 0,94: effetto della partenza nullo).
+16. Giorni con SPY sotto -2%: rendimento apertura-apertura dello SPY dello stesso giorno della serie (non chiusura-chiusura).
+17. L'1,0% di prestito e DFF sono presi il giorno prima di ogni intervallo; l'interesse sul contante e' sulla parte `1 - E` (se E < 1).
