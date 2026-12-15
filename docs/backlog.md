@@ -1020,6 +1020,16 @@ scrivono con e senza le serie a incasso quasi fisso.
   prova sulle ore: riscaricare le 32 monete e rifare le barre dai minuti; e mettere `research/data` al riparo (una copia fuori dal
   contenitore, da decidere con il proprietario se costa).
 
+### P43. Il conto vero per gennaio: i punti della revisione del 15 dicembre 2026 (`reviews/reports/2026-12-15-conto-vero-gennaio.md`)
+* **C360 (Alto, c'era già prima, vale anche per il demo di oggi)**: `chiudi_tutto` salva lo stato prima di chiudere; con il disco della macchina
+  pieno il salvataggio fallisce e nessuna chiusura parte (sonda: −40% per tre giri, zero chiusure). Correzione: se il salvataggio fallisce,
+  allarme e chiusura lo stesso, poi si riprova a salvare; test con il file che dà errore. **Prima dell'accensione**, con il prossimo riavvio
+  approvato dal proprietario.
+* Medi: C361 (prelievo di tutto il saldo: divisione per zero), C362 (massimo abbassato perso se la scrittura su Firebase si perde), C363
+  (ripresa dello stato prima del pulsante), C364 (una chiamata a Firebase prima delle chiusure dello stop), C365 (un prelievo vicino allo stop
+  chiude tutto: decisione del proprietario), C366 (copia dello stato su Firebase usata senza controlli, sotto il 54 ii). Bassi C367-C370.
+* Perché non subito: il commit del 15 dicembre è approvato; questi punti vanno chiusi in un gruppo prima dell'accensione di gennaio.
+
 ### P42. Dati gratuiti da cominciare a salvare oggi, perché il passato non si compra (strategy-scout, 13 dicembre 2026, `research/programma7/bozze/idee_2026-12-13_giro0817.md`)
 * **Le opzioni di Deribit** (riepilogo pubblico: gamma, rapporto vendita/acquisto, scadenze): nessuno storico gratuito; salvarlo ogni 4 ore
   nella raccolta (`research/notizie/raccolta.py`) da oggi; lo storico a pagamento (Tardis) ha un prezzo non verificato.
