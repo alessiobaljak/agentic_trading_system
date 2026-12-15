@@ -1,0 +1,589 @@
+{
+ "campione_nome_fondi": 300,
+ "campione_alla_lettera": 629,
+ "doppi": [
+  "ARVR",
+  "AT",
+  "BKCH",
+  "EMAG",
+  "GNMX",
+  "HECO",
+  "TCAI",
+  "THRO"
+ ],
+ "tenuti": 137,
+ "scartati": {
+  "nato prima": 46,
+  "tardi": 14,
+  "salto": 1
+ },
+ "varianti": {
+  "V1": {
+   "sharpe": 0.8845987770485365,
+   "annuo_composto": 0.08569876247794928,
+   "discesa": -0.31123316053535277,
+   "t_robusto": 2.972262756116532,
+   "t_con_tetto": 2.6119273481850334,
+   "giorni": 2197,
+   "giorni_efficaci": 2845,
+   "anni_neg": [
+    2017,
+    2020
+   ],
+   "anni": {
+    "2016": 0.009,
+    "2017": -0.0028,
+    "2018": 0.0938,
+    "2019": 0.113,
+    "2020": -0.097,
+    "2021": 0.2579,
+    "2022": 0.0726,
+    "2023": 0.2687,
+    "2024": 0.0816
+   },
+   "asim": 0.05872532306955725,
+   "curt": 14.78855363898157,
+   "prob_battere": 0.9924665590430648,
+   "sharpe_confronto": 0.1583478722393004,
+   "n_pos": 120,
+   "max_esposizione_lorda": 3.2416826586220258,
+   "giorni_cassa_libera_negativa": 276,
+   "diff_max_dal_motore": 7.720307207489474e-05,
+   "corr_col_motore": 0.9999983262313327,
+   "giorni_uguali": true
+  },
+  "V2": {
+   "sharpe": 0.4529314422964196,
+   "annuo_composto": 0.041926026436013064,
+   "discesa": -0.46122048845262087,
+   "t_robusto": 1.2547593331620972,
+   "t_con_tetto": 1.2547593331620972,
+   "giorni": 2197,
+   "giorni_efficaci": 1934,
+   "anni_neg": [
+    2017,
+    2020
+   ],
+   "anni": {
+    "2016": 0.0161,
+    "2017": -0.0397,
+    "2018": 0.0831,
+    "2019": 0.0628,
+    "2020": -0.3114,
+    "2021": 0.2937,
+    "2022": 0.2349,
+    "2023": 0.0738,
+    "2024": 0.0781
+   },
+   "asim": 0.5918230338126925,
+   "curt": 20.421043070762316,
+   "prob_battere": 0.7942348971187472,
+   "sharpe_confronto": 0.1583478722393004,
+   "n_pos": 120,
+   "max_esposizione_lorda": 3.6103058761338476,
+   "giorni_cassa_libera_negativa": 276,
+   "diff_max_dal_motore": 5.837283863499294e-05,
+   "corr_col_motore": 0.9999993475698084,
+   "giorni_uguali": true
+  },
+  "V3": {
+   "sharpe": 1.1248683901481273,
+   "annuo_composto": 0.07637270786818884,
+   "discesa": -0.19936998547651097,
+   "t_robusto": 3.7274001817154163,
+   "t_con_tetto": 3.3213639760385494,
+   "giorni": 2197,
+   "giorni_efficaci": 2767,
+   "anni_neg": [
+    2020
+   ],
+   "anni": {
+    "2016": 0.0101,
+    "2017": 0.0013,
+    "2018": 0.0617,
+    "2019": 0.119,
+    "2020": -0.0509,
+    "2021": 0.1563,
+    "2022": 0.1288,
+    "2023": 0.1774,
+    "2024": 0.0837
+   },
+   "asim": -0.7290802034080113,
+   "curt": 22.269201386505234,
+   "prob_battere": 0.9999277207357449,
+   "sharpe_confronto": -0.06628289321110517,
+   "n_pos": 137,
+   "max_esposizione_lorda": 1.8142757881572953,
+   "giorni_cassa_libera_negativa": 0,
+   "diff_max_dal_motore": 3.2538540496681624e-05,
+   "corr_col_motore": 0.999999635786714,
+   "giorni_uguali": true
+  },
+  "V4": {
+   "sharpe": 0.611684830414421,
+   "annuo_composto": 0.07287540180583019,
+   "discesa": -0.45636472216575485,
+   "t_robusto": 1.8487581414327448,
+   "t_con_tetto": 1.8061028100897867,
+   "giorni": 2197,
+   "giorni_efficaci": 2302,
+   "anni_neg": [
+    2017,
+    2020
+   ],
+   "anni": {
+    "2016": 0.009,
+    "2017": -0.0038,
+    "2018": 0.1106,
+    "2019": 0.0657,
+    "2020": -0.2511,
+    "2021": 0.3682,
+    "2022": 0.0574,
+    "2023": 0.269,
+    "2024": 0.1288
+   },
+   "asim": 0.29569749835526,
+   "curt": 9.597010727308959,
+   "prob_battere": 0.6156507205392737,
+   "sharpe_confronto": 0.5147643794599005,
+   "n_pos": 75,
+   "max_esposizione_lorda": 5.133634381064628,
+   "giorni_cassa_libera_negativa": 988,
+   "diff_max_dal_motore": 0.00022347527344247428,
+   "corr_col_motore": 0.9999947994013946,
+   "giorni_uguali": true
+  },
+  "V6": {
+   "sharpe": 0.7592887899976494,
+   "annuo_composto": 0.07249635889837602,
+   "discesa": -0.2704535903837063,
+   "t_robusto": 2.5956693399122144,
+   "t_con_tetto": 2.220910697325143,
+   "giorni": 2156,
+   "giorni_efficaci": 2945,
+   "anni_neg": [
+    2020
+   ],
+   "anni": {
+    "2016": 0.0131,
+    "2017": 0.0002,
+    "2018": 0.0701,
+    "2019": 0.0759,
+    "2020": -0.0287,
+    "2021": 0.1806,
+    "2022": 0.0306,
+    "2023": 0.1846,
+    "2024": 0.1143
+   },
+   "asim": -0.11287562208788778,
+   "curt": 10.989528361074314,
+   "prob_battere": 0.9458397574300735,
+   "sharpe_confronto": 0.2868785493531395,
+   "n_pos": 121,
+   "max_esposizione_lorda": 2.45123639052935,
+   "giorni_cassa_libera_negativa": 244,
+   "diff_max_dal_motore": 0.00011410526780398882,
+   "corr_col_motore": 0.9999977669696918,
+   "giorni_uguali": true
+  }
+ },
+ "V3": {
+  "contro_qqq_tenuto": {
+   "sharpe": 1.1248683901481273,
+   "annuo_composto": 0.07637270786818884,
+   "discesa": -0.19936998547651097,
+   "t_robusto": 3.7274001817154163,
+   "t_con_tetto": 3.3213639760385494,
+   "giorni": 2197,
+   "giorni_efficaci": 2767,
+   "anni_neg": [
+    2020
+   ],
+   "anni": {
+    "2016": 0.0101,
+    "2017": 0.0013,
+    "2018": 0.0617,
+    "2019": 0.119,
+    "2020": -0.0509,
+    "2021": 0.1563,
+    "2022": 0.1288,
+    "2023": 0.1774,
+    "2024": 0.0837
+   },
+   "asim": -0.7290802034080113,
+   "curt": 22.269201386505234,
+   "prob_battere": 0.7186182551433008,
+   "sharpe_confronto": 0.9434667753943654
+  },
+  "contro_spy_tenuto": {
+   "sharpe": 1.1248683901481273,
+   "annuo_composto": 0.07637270786818884,
+   "discesa": -0.19936998547651097,
+   "t_robusto": 3.7274001817154163,
+   "t_con_tetto": 3.3213639760385494,
+   "giorni": 2197,
+   "giorni_efficaci": 2767,
+   "anni_neg": [
+    2020
+   ],
+   "anni": {
+    "2016": 0.0101,
+    "2017": 0.0013,
+    "2018": 0.0617,
+    "2019": 0.119,
+    "2020": -0.0509,
+    "2021": 0.1563,
+    "2022": 0.1288,
+    "2023": 0.1774,
+    "2024": 0.0837
+   },
+   "asim": -0.7290802034080113,
+   "curt": 22.269201386505234,
+   "prob_battere": 0.7988599408706578,
+   "sharpe_confronto": 0.8623436485948625
+  },
+  "somma_guadagni_posizioni": 13.544789244526928,
+  "quota_5_migliori_posizioni": 0.2333650741612507,
+  "5_migliori": [
+   {
+    "s": "SDC",
+    "entrata": "2019-10-14",
+    "r_fondo": -0.62,
+    "r_indice": 0.097
+   },
+   {
+    "s": "CNBS",
+    "entrata": "2019-08-22",
+    "r_fondo": -0.464,
+    "r_indice": 0.178
+   },
+   {
+    "s": "PSY",
+    "entrata": "2021-06-30",
+    "r_fondo": -0.498,
+    "r_indice": 0.135
+   },
+   {
+    "s": "YOLO",
+    "entrata": "2019-05-21",
+    "r_fondo": -0.508,
+    "r_indice": 0.121
+   },
+   {
+    "s": "ILIT",
+    "entrata": "2023-07-27",
+    "r_fondo": -0.429,
+    "r_indice": 0.112
+   }
+  ],
+  "5_peggiori": [
+   {
+    "s": "DAPP",
+    "entrata": "2021-05-14",
+    "r_fondo": 0.349,
+    "r_indice": 0.22
+   },
+   {
+    "s": "LRNZ",
+    "entrata": "2020-04-01",
+    "r_fondo": 0.744,
+    "r_indice": 0.497
+   },
+   {
+    "s": "BUYZ",
+    "entrata": "2020-03-30",
+    "r_fondo": 0.95,
+    "r_indice": 0.481
+   },
+   {
+    "s": "BETZ",
+    "entrata": "2020-07-07",
+    "r_fondo": 0.671,
+    "r_indice": 0.196
+   },
+   {
+    "s": "MSOS",
+    "entrata": "2020-10-05",
+    "r_fondo": 0.943,
+    "r_indice": 0.199
+   }
+  ],
+  "quota_posizioni_in_guadagno": 0.781021897810219,
+  "quota_3_mesi_migliori_log": 0.28933821350886874,
+  "quota_5_giorni_migliori_log": 0.17945108643771543,
+  "esposizione_tempo": 0.9271734182976786,
+  "clima_media_mese": {
+   "ribasso": 0.0028390333819867373,
+   "laterale": 0.007068679832628348,
+   "rialzo": 0.0069949002167340535
+  },
+  "clima_n_mesi": {
+   "ribasso": 19,
+   "laterale": 42,
+   "rialzo": 44
+  },
+  "sensibilita": {
+   "S22_H101": {
+    "sharpe": 1.0782917785137416,
+    "t_con_tetto": 3.1838386607543185,
+    "anni_neg": [
+     2020
+    ],
+    "2020": -0.0582
+   },
+   "S22_H113": {
+    "sharpe": 1.125774696681623,
+    "t_con_tetto": 3.3240399992053176,
+    "anni_neg": [
+     2017,
+     2020
+    ],
+    "2020": -0.0446
+   },
+   "S22_H139": {
+    "sharpe": 0.982427359251052,
+    "t_con_tetto": 2.9007827659389034,
+    "anni_neg": [
+     2017,
+     2020
+    ],
+    "2020": -0.0847
+   },
+   "S22_H151": {
+    "sharpe": 0.96623286445551,
+    "t_con_tetto": 2.8529657838855864,
+    "anni_neg": [
+     2020
+    ],
+    "2020": -0.0923
+   },
+   "S18_H126": {
+    "sharpe": 1.1309380509732418,
+    "t_con_tetto": 3.3423241522650975,
+    "anni_neg": [
+     2020
+    ],
+    "2020": -0.0781
+   },
+   "S20_H126": {
+    "sharpe": 1.120823277186725,
+    "t_con_tetto": 3.3109260898667574,
+    "anni_neg": [
+     2020
+    ],
+    "2020": -0.0519
+   },
+   "S24_H126": {
+    "sharpe": 1.059261514897308,
+    "t_con_tetto": 3.1262246682769224,
+    "anni_neg": [
+     2017,
+     2020
+    ],
+    "2020": -0.0556
+   },
+   "S26_H126": {
+    "sharpe": 1.00106992120738,
+    "t_con_tetto": 2.9531360683417383,
+    "anni_neg": [
+     2017,
+     2020
+    ],
+    "2020": -0.0553
+   },
+   "attesa_del_posto": {
+    "sharpe": 1.1248683901481273,
+    "anni_neg": [
+     2020
+    ]
+   }
+  },
+  "prestito_sul_valore_di_mercato": 1.125993651815129,
+  "con_interessi_sul_debito": 1.1248683901481273,
+  "scarto_stimato_mediana": 0.0,
+  "scarto_stimato_quartile_alto": 0.0027874824544841517,
+  "dollari_giorno_mediana_prima_entrata": 114396.15000000001,
+  "quota_fondi_sotto_100mila_dollari_giorno": 0.48905109489051096,
+  "scarto_stimato_prestito_3": {
+   "sharpe": 1.1267431660753082,
+   "annuo": 0.07653041024054774,
+   "anni_neg": [
+    2020
+   ]
+  },
+  "scarto_stimato_prestito_6": {
+   "sharpe": 0.9583368278404611,
+   "annuo": 0.06458417995843302,
+   "anni_neg": [
+    2017,
+    2020
+   ]
+  },
+  "scarto_stimato_prestito_10": {
+   "sharpe": 0.7335992412784372,
+   "annuo": 0.04873180029285229,
+   "anni_neg": [
+    2016,
+    2017,
+    2020
+   ]
+  },
+  "scarto_stimato_prestito_15": {
+   "sharpe": 0.45251225265299716,
+   "annuo": 0.029037625378559806,
+   "anni_neg": [
+    2016,
+    2017,
+    2020
+   ]
+  }
+ },
+ "V3_info": {
+  "max_esposizione_lorda": 1.8142757881572953,
+  "giorni_cassa_libera_negativa": 0
+ },
+ "fondi_con_buco_oltre_60_giorni": [],
+ "primi_giorni_noti": {
+  "HACK": "2016-06-27",
+  "BOTZ": "2016-09-13",
+  "FINX": "2016-09-13",
+  "SNSR": "2016-09-16",
+  "BLOK": "2018-01-17",
+  "ROBT": "2018-02-22",
+  "DRIV": "2018-04-17",
+  "AIQ": "2018-05-16",
+  "ESPO": "2018-10-17",
+  "ARKF": "2019-02-04",
+  "UFO": "2019-04-11",
+  "CLOU": "2019-04-16",
+  "WCLD": "2019-09-06",
+  "BUG": "2019-10-31",
+  "THNQ": "2020-05-11",
+  "ARKX": "2021-03-30",
+  "METV": "2021-06-30",
+  "HYDR": "2021-07-14"
+ },
+ "senza_intrusi": {
+  "tutti_V3": {
+   "sharpe": 1.125,
+   "annuo": 0.0764,
+   "t_robusto": 3.73,
+   "t_con_tetto": 3.32,
+   "anni_neg": [
+    2020
+   ],
+   "2020": -0.0509,
+   "prob_paniere": 1.0,
+   "prob_qqq": 0.719,
+   "n": 137
+  },
+  "tutti_V1": {
+   "sharpe": 0.885,
+   "annuo": 0.0857,
+   "t_robusto": 2.97,
+   "t_con_tetto": 2.61,
+   "anni_neg": [
+    2017,
+    2020
+   ],
+   "2020": -0.097,
+   "prob_paniere": 0.992,
+   "prob_qqq": 0.422,
+   "n": 120
+  },
+  "tutti_V6": {
+   "sharpe": 0.759,
+   "annuo": 0.0725,
+   "t_robusto": 2.6,
+   "t_con_tetto": 2.22,
+   "anni_neg": [
+    2020
+   ],
+   "2020": -0.0287,
+   "prob_paniere": 0.946,
+   "prob_qqq": 0.26,
+   "n": 121
+  },
+  "senza_4_societa_V3": {
+   "sharpe": 1.186,
+   "annuo": 0.0695,
+   "t_robusto": 3.79,
+   "t_con_tetto": 3.5,
+   "anni_neg": [
+    2020
+   ],
+   "2020": -0.0685,
+   "prob_paniere": 1.0,
+   "prob_qqq": 0.781,
+   "n": 133
+  },
+  "senza_4_societa_V1": {
+   "sharpe": 0.864,
+   "annuo": 0.0791,
+   "t_robusto": 2.92,
+   "t_con_tetto": 2.55,
+   "anni_neg": [
+    2017,
+    2020
+   ],
+   "2020": -0.0971,
+   "prob_paniere": 0.986,
+   "prob_qqq": 0.394,
+   "n": 118
+  },
+  "senza_4_societa_V6": {
+   "sharpe": 0.807,
+   "annuo": 0.0734,
+   "t_robusto": 2.76,
+   "t_con_tetto": 2.36,
+   "anni_neg": [
+    2020
+   ],
+   "2020": -0.0407,
+   "prob_paniere": 0.961,
+   "prob_qqq": 0.314,
+   "n": 119
+  },
+  "senza_8_V3": {
+   "sharpe": 1.183,
+   "annuo": 0.0681,
+   "t_robusto": 3.73,
+   "t_con_tetto": 3.47,
+   "anni_neg": [
+    2020
+   ],
+   "2020": -0.0735,
+   "prob_paniere": 1.0,
+   "prob_qqq": 0.754,
+   "n": 129
+  },
+  "senza_8_V1": {
+   "sharpe": 0.838,
+   "annuo": 0.079,
+   "t_robusto": 2.7,
+   "t_con_tetto": 2.46,
+   "anni_neg": [
+    2017,
+    2020
+   ],
+   "2020": -0.1246,
+   "prob_paniere": 0.98,
+   "prob_qqq": 0.341,
+   "n": 116
+  },
+  "senza_8_V6": {
+   "sharpe": 0.843,
+   "annuo": 0.0761,
+   "t_robusto": 2.87,
+   "t_con_tetto": 2.45,
+   "anni_neg": [
+    2017,
+    2020
+   ],
+   "2020": -0.0332,
+   "prob_paniere": 0.977,
+   "prob_qqq": 0.366,
+   "n": 116
+  }
+ }
+}

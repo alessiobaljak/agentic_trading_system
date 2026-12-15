@@ -144,3 +144,26 @@ Il proprietario: trovare idee profittevoli «non importa se il mercato scende o 
 Per lo scout: prima le idee che guadagnano anche nel 2018 e nel 2022 (lungo-corto, coperte, corto), poi le altre. Lezione delle prove
 51-62 da tenere a mente: i lungo-corto a rotazione alta muoiono nei costi (51, 59); servono rotazione bassa o un guadagno per operazione
 di molti centesimi di punto.
+
+* **15 dicembre 2026, prova 65 (fondi di fattore coperti con lo SPY: SPLV contro SPHB pari beta e tendenza dei fattori su USMV, MTUM, QUAL, VLUE, SPLV; 2016-2024)**: nessuna delle 6 varianti passa l'esame.
+  La migliore (tendenza a 6 mesi coperta) fa Sharpe 0,22, 0,9% l'anno, t robusto 0,73, probabilita' di battere la gamba lunga tenuta 0,05; la gamba A pari beta fa Sharpe -0,12 (-2,7% l'anno) con 2018 +7,7% e 2022 +1,5% come previsto ma 2020 -34%.
+  Lezione: il segno della bassa contro l'alta volatilita' c'e' negli anni di calo, ma i fondi ad alto beta lo restituiscono nei rimbalzi (2020); la tendenza dei fattori fra pochi fondi costa 50-60 punti base l'anno (prestito del corto 0,5% incluso) per uno Sharpe lordo di 0,1-0,2.
+  Da non riprovare in altre forme senza un dato di fattore piu' pulito dei fondi (`ricerca/prova_065/RISULTATI.md`).
+
+* **15 dicembre 2026, prova 64 (fondi tematici nuovi venduti allo scoperto e coperti con QQQ o SPY; 137 fondi, 2016-2024)**: nessuna delle 6 varianti passa l'esame, tutte (tranne la 4) battono il paniere dei fondi comprati.
+  La migliore (tenuta 126 giorni, copertura QQQ) fa Sharpe 1,13, 7,7% l'anno, t robusto 3,74, probabilita' con sconto 0,99, 2018 +6,2%, 2022 +12,8%, ma 2020 -5,1%: l'unico anno negativo che la ferma. Con 252 giorni (V1) Sharpe 0,89, 2017 e 2020 negativi; con 504 giorni 0,63 e discesa -46%.
+  Lezione: il guadagno e' nei primi mesi dopo il lancio (tenute corte meglio), la copertura con lo SPY invece del QQQ lo dimezza (il tema sale con i titoli tecnologici), il 2020 (rialzo del tema) costa 3-30 punti; il prestito al 3% pesa 1-2 punti l'anno e al 6% porta la V1 a Sharpe 0,70. Dati: Alpaca parte dal 2016, simboli riusati (BBB con salto di 2.500 volte), 46 fondi nati prima dei dati.
+  Prossima idea con un perche' (solo da scrivere come prova nuova): tenuta corta con uscita se il fondo sale oltre una soglia, per togliere il 2020 (`ricerca/prova_064/RISULTATI.md`).
+
+## 15 dicembre 2026: correzione della prova 64 dopo la revisione
+I numeri della variante 3 scritti sopra contengono 4 società entrate nel campione per simboli poi riusati da fondi (SDC, HLTH, STRN, CAPA):
+senza di loro 7,0% l'anno e 2020 a -6,9%. Con un prestito realistico per fondi piccoli (6%) lo Sharpe scende a 0,96 e perde anche il 2017.
+Per i corti coperti il confronto che conta è la copertura tenuta da sola (QQQ o SPY), non il paniere comprato: qui 0,72 e 0,799, sotto 0,80.
+Lezione: per le prove su fondi o titoli scelti dall'elenco di Alpaca serve una regola scritta prima contro i simboli riusati (stato,
+primo prezzo, volume del primo giorno, data di lancio da una fonte).
+
+* **15 dicembre 2026, prova 63 (le società «zombie» vendute allo scoperto, coperte con lo SPY, con titoli sani o per beta, tenute un anno; 1° maggio 2016-2024)**: nessuna delle 6 varianti passa l'esame.
+  Tutte perdono: Sharpe netto da -0,46 a -0,29, da -14,5% a -24,8% l'anno, discesa 88-95%, t robusto da -1,2 a -0,7, probabilità di battere il paniere comprato 0,00-0,02 e lo SPY 0,00. Il paniere delle stesse zombie comprato e tenuto fa Sharpe 0,51-0,70:
+  nel 2020 vale +145% (Novavax 17 → 238 $) e il corto perde il 57-63%, nel 2021 il 13-76%. Nel 2018 il corto coperto guadagna poco (+0,8%) e nel 2022 perde (-9,5%) perché lo SPY coperto scende quanto le zombie.
+  Limite grande: solo sopravvissuti (649 dei 651 usciti con prezzi non hanno CIK nell'elenco SEC di oggi: 0 usciti entrano), quindi il corto delle zombie fallite manca e il risultato è un limite inferiore.
+  Lezione: con il segnale a etichetta rara «copertura degli interessi sotto 1 per tre anni» il corto non guadagna nei rialzi di rimbalzo dei titoli deboli (2020-2021); da non riprovare in altre forme senza una fonte per il CIK dei titoli usciti (`ricerca/prova_063/RISULTATI.md`).

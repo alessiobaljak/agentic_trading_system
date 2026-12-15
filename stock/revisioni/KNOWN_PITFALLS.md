@@ -25,3 +25,10 @@
 15. **Riga del registro senza regole e commit** (`stock/REGISTRO.md` righe 40-42): colonna «regole» mancante, colonne spostate.
 16. **Fonte che risponde 200 con dati vecchi** (servizio, 15 dicembre): il primo 200 vince e la riserva non si prova; il giorno si ferma.
     Cercare: `if v: return` nei lettori di dati senza controllo del giorno richiesto.
+17. **Simbolo di una società riusato da un fondo** (prova 64): Alpaca non tiene la storia dei simboli; SDC, HLTH, STRN, CAPA sono società con il
+    simbolo poi preso da un fondo nato dopo il 2024. La regola «attivo e uscito» non le vede. Cercare: stato attivo con ultimo prezzo prima della
+    fine dei dati, volume del primo giorno sopra 1 milione, prezzo che va quasi a zero; primo prezzo Alpaca dopo il lancio vero (HACK).
+18. **Esposizione che cresce senza ribilancio oltre il margine** (prova 64): quote fisse sul 5% del capitale, corti che salgono, capitale che
+    scende: lorda fino a 5 volte, contanti negativi senza interessi. Cercare: `max(0.0, eq_prec - lunghe)`; misurare lungo + corto / capitale.
+19. **Corto confrontato con il suo specchio** (prova 64): per un corto coperto «battere il paniere comprato» è quasi automatico; misurare anche
+    contro la gamba lunga tenuta (QQQ o SPY).
