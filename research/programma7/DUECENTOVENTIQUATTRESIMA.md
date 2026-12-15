@@ -75,3 +75,16 @@ Sharpe 1,99 contro 1,84, discesa −15,4% contro −28,8%); è una prova dalla 1
 4. **Cosa si giudica** (la conferma della 224, scritta prima): sulle stesse settimane la miscela deve avere rendimento composto almeno pari a
    G1 da sola, discesa non più profonda di G1 da sola, e Sharpe sopra G1 + 20% Bitcoin. Si riporta anche 207 A da sola. La decisione resta del
    proprietario.
+
+**Risposte alla revisione di 207 A accanto a G1, prima del programma (15 dicembre 2026, sessione principale;
+`audits/reports/2026-12-15-PROVA_207A_COMPAGNA_G1.md`: PASS tecnico dei numeri; il vantaggio viene in gran parte dall'interruttore su Bitcoin):**
+1. **Fine**: l'ultima settimana della serie «57 G1», cioè quella del **28 settembre 2026** (91 settimane dal 6 gennaio 2025); il punto 3 di
+   sopra è corretto così (G1 non va riempita con zeri).
+2. **Cosa decide**: il criterio della 224 contro G1 (punto 4 di sopra); si riportano accanto, solo come informazione, la regola della 207
+   (207 A da sola: rendimento netto positivo e Sharpe almeno la metà dello sviluppo) e la miscela con F5.
+3. **Buchi** come nello sviluppo (anche un giorno che manca a molte monete), con le quote scritte accanto (lunedì e monete toccate).
+4. **G1** è la stessa della scelta: «57 G1» con la settimana come somma dei giorni.
+5. Per le compagne vale la regola del proprietario del 15 dicembre al posto dell'esame; l'apertura della 207 è per sua decisione («Fai lo
+   stesso per G1 monete forti»), una sola per tutta la 207.
+6. **Accanto, senza che decidano**: G1 + 20% Bitcoin con lo stesso interruttore (sopra la media delle 100 chiusure) e G1 + 20% di tutte le
+   monete ammesse con l'interruttore, sulle stesse settimane: dicono se il risultato viene dalle monete forti o dall'interruttore.

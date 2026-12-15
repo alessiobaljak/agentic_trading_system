@@ -1,8 +1,9 @@
 # Indice della memoria dell'auditor (massimo 40 righe)
-Aggiornato: 2026-12-15 (prova 223 N3). Leggere all'inizio di ogni invocazione questo file e `KNOWN_PITFALLS.md`; il resto solo se serve.
+Aggiornato: 2026-12-15 (prova 207 A come compagna di G1). Leggere all'inizio di ogni invocazione questo file e `KNOWN_PITFALLS.md`; il resto solo se serve.
 ## Stato degli audit per strategia
 | Strategia | Ultimo audit | Verdetto | Note |
 |---|---|---|---|
+| Prova 207 A al 20% accanto a G1 (80% G1 + 20% 207 A, scelta dalla 224) | 2026-12-15 | PASS tecnico dei numeri (sviluppo) | Alti: Bitcoin con lo stesso interruttore passa gli stessi 5 criteri (1,961), l'8% di 200 scelte a caso pure; margine +0,038 nel rumore, media di Bitcoin ±10/20% tutte fuori; esame 0,50; conferma («composto ≥ G1») già falsa sullo sviluppo (+560% contro +636%); programma da scrivere: «57 G1» finisce il 28 set 2026, zeri, buchi a 90 giorni |
 | Prova 223 N3: F5 neutra al beta × 1,5 con lo stop, contro F5 al 300% (R) | 2026-12-15 | PASS tecnico dei numeri e del «no» | Alti: esame 0,675, condizioni 5 e 7 no; rendimento uguale senza stop (vantaggio dagli stop di R), meno discesa e meno stop; «0 stop» a 1,4% dal livello al minuto; niente F5 neutra nel bot; programma del periodo chiuso: `91083fa` CORREGGERE, `7bf3cc6` APPROVA (99 settimane per date; poi rivedere il risultato con lo stop al minuto) |
 | Prova 211 A: carry a pronti BTC ed ETH, sempre dentro, capitale 1,5 × nozionale | 2026-12-13 | FAIL del calcolo | Bloccante: margine non modellato, ritocco del lunedì implicito e gratis (tenuta: liquidata 8 feb 2021; costato 9,56%); Alti: t 2,82 a 26 ritardi, bot senza pronti, periodo chiuso già visto (157/161) |
 | Prova 205 A e B: 80% F5 (186) + 20% Bitcoin comprato (A sempre, B sopra la media dei 100 giorni) | 2026-12-12 | PASS tecnico A e B | Alti: esame 0,66/0,69 (famiglia in V 0,63/0,66; F5 sola 0,56) ma «promettente»; a media zero A 2,02/B 2,14 contro F5 2,10 (serve che Bitcoin salga) |
@@ -20,9 +21,11 @@ Aggiornato: 2026-12-15 (prova 223 N3). Leggere all'inizio di ogni invocazione qu
 - `reports/AAAA-MM-GG-<strategia>.md`: rapporto completo. Da leggere solo DOPO aver formato il verdetto, per i problemi tornati.
 - `repro/` (esiti in `*_esito*.json`; vedi l'intestazione di ognuno): `prova28_*`, `g1_*`, `prova113_*`, `prova96_*`, `prova55_*`, `mazzo_2026-11-12.py`, `prova157_*`, `prova161_*`; `f5_conto_vero_2026-11-27.py` (F5 a 200%: filtri, polvere, tempi, taglio, parità del bot); `g1_conto_vero_250_2026-11-28.py`;
   **`f5_300_conto_vero_2026-12-08.py`** (F5 al 300%, periodo intero: `rifai` prima; `conto` = conto vero con filtri e stop orario; `minuti2` = stop al minuto col mark dell'archivio giornaliero; cache in `--cache`); **`prova205_2026-12-12.py`**; **`prova204_2026-12-12.py`** (`banale` = Bitcoin comprato e «sempre dentro»); **`prova211_2026-12-13.py`** (`conto` = due gambe con ritocco del lunedì, a banda, «mai»);
+  **`prova207a_2026-12-15.py`** (`rifai` prima; `banale caso_scelta` = Bitcoin con l'interruttore e scelte a caso; `sensi tempi bootstrap esame vault buchi`);
   **`prova223_2026-12-15.py`** (solo sviluppo, `prepara()` della 214; `rifai` poi `base`; `minuti2 soglie` scaricano i minuti 2021-2024; `senzastop partenze anni` per gli stop; `simula_conto` = conto vero con filtri sul solo sviluppo; `vault`).
 
 ## Decisioni aperte per Alessio
+- (15 dic) Prova 207 A con G1: aprire il periodo chiuso sotto l'esame (0,50) e con la conferma già falsa sullo sviluppo? fine 28 set o 29 nov 2026; quale criterio (207 o 224); Bitcoin con l'interruttore accanto; capitale.
 - (15 dic) Prova 223: N3 al posto di F5 al 300% contro il «no» (stesso guadagno, meno discesa e stop)? regole e programma del periodo chiuso (partenza, discesa, confronto con R, ultima settimana); tetto per moneta (71,7%); stop −35% e leva 1,5.
 - (13 dic) Prova 211 A: portarla avanti (dal 2022 ~5%, come BFUSD)? prova nuova con margine e ritocchi scritti prima; periodo chiuso già visto (157/161); paper a tavolino o codice a pronti nel bot; capitale (BTC a passi di 30-100 USDT).
 - (12 dic) Prove 204 e 205: aprire il periodo chiuso a una miscela sotto l'esame (0,65; 205 0,66/0,69)? Bitcoin comprato accanto a F5 come scelta di portafoglio? quale N per miscele con F5; una sola fra 204, 205, 207; capitale.

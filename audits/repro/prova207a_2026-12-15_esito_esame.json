@@ -1,0 +1,86 @@
+{
+ "224 miscela G1 207A": {
+  "in_vigore": {
+   "probabilita": 0.5032426138716185,
+   "t": 2.9506484936771384,
+   "settimane_efficaci": 114,
+   "esito": "NON PROMETTENTE: t robusto 2.95 sotto 3; probabilita' che non sia fortuna 0.50 sotto 0,80"
+  },
+  "regola_prima": {
+   "probabilita": 0.15460299582975912,
+   "t": 3.9832125558925586,
+   "settimane": 208.0,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.15 sotto 0,80",
+   "passerebbe": false
+  },
+  "gruppo": [
+   "6 F2",
+   "8 F3",
+   "12 K1",
+   "15 F3+M1",
+   "19 P1",
+   "19 P2",
+   "24 F5",
+   "25 F5+M7"
+  ],
+  "gruppo_n": 84,
+  "famiglie": 221,
+  "in_v": 179
+ },
+ "224 G1 + 20% Bitcoin": {
+  "in_vigore": {
+   "probabilita": 0.4776359161213765,
+   "t": 3.15080550278692,
+   "settimane_efficaci": 135,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.48 sotto 0,80"
+  },
+  "regola_prima": {
+   "probabilita": 0.14922844641569583,
+   "t": 3.908066311270216,
+   "settimane": 208.0,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.15 sotto 0,80",
+   "passerebbe": false
+  },
+  "gruppo": [
+   "6 F2",
+   "8 F3",
+   "12 K1",
+   "15 F3+M1",
+   "19 P1",
+   "19 P2",
+   "24 F5",
+   "25 F5+M7"
+  ],
+  "gruppo_n": 84,
+  "famiglie": 221,
+  "in_v": 179
+ },
+ "57 G1 (sviluppo)": {
+  "in_vigore": {
+   "probabilita": 0.4037171433491943,
+   "t": 2.7773300037140425,
+   "settimane_efficaci": 119,
+   "esito": "NON PROMETTENTE: t robusto 2.78 sotto 3; probabilita' che non sia fortuna 0.40 sotto 0,80"
+  },
+  "regola_prima": {
+   "probabilita": 0.09805259471755057,
+   "t": 3.670640604560461,
+   "settimane": 208.0,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.10 sotto 0,80",
+   "passerebbe": false
+  },
+  "gruppo": [
+   "6 F2",
+   "8 F3",
+   "12 K1",
+   "15 F3+M1",
+   "19 P1",
+   "19 P2",
+   "24 F5",
+   "25 F5+M7"
+  ],
+  "gruppo_n": 84,
+  "famiglie": 221,
+  "in_v": 179
+ }
+}

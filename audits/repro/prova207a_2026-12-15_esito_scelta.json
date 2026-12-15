@@ -1,0 +1,166 @@
+{
+ "rifatto": {
+  "sharpe_miscela": 1.9916062779462793,
+  "sharpe_base": 1.8353203022802305,
+  "discesa_miscela": -0.15393720684658407,
+  "discesa_base": -0.28750519322105517,
+  "anni_neg_miscela": 0,
+  "sharpe_rif": 1.954033155635108,
+  "discesa_rif": -0.1676307625469018,
+  "guadagno": 0.15628597566604885,
+  "p95_caso": 0.12206899649671595,
+  "corr_base": -0.14026125155381144,
+  "composto_miscela": 5.600015139952166,
+  "sharpe_sola": 0.5410202365499104,
+  "composto_sola": 0.7796292870909705,
+  "c1": true,
+  "c2": true,
+  "c3": true,
+  "c4": true,
+  "c5": true,
+  "passa": true,
+  "margine_su_rif": 0.03757312231117127
+ },
+ "dalla_tabella": {
+  "sharpe_miscela": 1.9916062779462795,
+  "discesa_miscela": -0.153937206846584,
+  "sharpe_rif_btc": 1.954033155635108,
+  "discesa_rif_btc": -0.1676307625469018,
+  "guadagno_vero": 0.1562859756660488,
+  "p95_caso": 0.1220689964967159,
+  "passa_scelta": true
+ },
+ "diff_miscela_salvata": 9.71445146547012e-17,
+ "p_mescolamento_10000": 0.0211,
+ "p95_50_semi": {
+  "min": 0.11283897752246906,
+  "max": 0.14844048140357047,
+  "quota_semi_dove_c5_fallisce": 0.0
+ },
+ "miscela_con_207A_a_media_zero": {
+  "sharpe": 1.7162087880618926,
+  "discesa": -0.18545845329376243,
+  "composto": 4.00278166958264
+ },
+ "senza_3_migliori_di_207A": {
+  "miscela": 1.8541039931834913,
+  "rif": 1.889766660795082,
+  "g1": 1.8554620555938148,
+  "settimane": [
+   "2021-02-01",
+   "2021-02-08",
+   "2024-03-04"
+  ]
+ },
+ "anni": {
+  "miscela": {
+   "2021": 2.1734938150803744,
+   "2022": 0.15660491231542895,
+   "2023": 0.10875131598545473,
+   "2024": 0.621765639468457
+  },
+  "g1": {
+   "2021": 1.7807618067301374,
+   "2022": 0.3285233178918432,
+   "2023": 0.05024437052678321,
+   "2024": 0.8957575709075722
+  },
+  "rif": {
+   "2021": 1.4319382173961186,
+   "2022": 0.04729769865575317,
+   "2023": 0.27144414894071844,
+   "2024": 0.9609449741757541
+  },
+  "207A": {
+   "2021": 2.9029370387211784,
+   "2022": -0.39560843566016635,
+   "2023": 0.15520420289715142,
+   "2024": -0.34692833032847514
+  }
+ },
+ "sharpe_per_anno": {
+  "2021": {
+   "miscela": 3.566704718955267,
+   "rif": 2.8692955506245776,
+   "g1": 2.9353471770037083
+  },
+  "2022": {
+   "miscela": 0.866492013808412,
+   "rif": 0.3312314629525734,
+   "g1": 1.312395062494573
+  },
+  "2023": {
+   "miscela": 0.7123337667204308,
+   "rif": 1.3703457885777817,
+   "g1": 0.3212010358126491
+  },
+  "2024": {
+   "miscela": 2.0154436843759687,
+   "rif": 2.729686833671431,
+   "g1": 2.2880127022129493
+  }
+ },
+ "candidate_valutate": 200,
+ "margini_su_rif_primi_10": [
+  {
+   "candidata": "149 BNBUSDT_1d_A",
+   "marg": 0.20016598961623022,
+   "c4_meglio_rif_btc": false,
+   "c5_contro_il_caso": false
+  },
+  {
+   "candidata": "110 SS",
+   "marg": 0.179249035155429,
+   "c4_meglio_rif_btc": false,
+   "c5_contro_il_caso": false
+  },
+  {
+   "candidata": "84 G20",
+   "marg": 0.15847837783810825,
+   "c4_meglio_rif_btc": false,
+   "c5_contro_il_caso": false
+  },
+  {
+   "candidata": "149 SOLUSDT_1d_A",
+   "marg": 0.14675058359412962,
+   "c4_meglio_rif_btc": false,
+   "c5_contro_il_caso": false
+  },
+  {
+   "candidata": "206 A",
+   "marg": 0.09093857907956138,
+   "c4_meglio_rif_btc": false,
+   "c5_contro_il_caso": false
+  },
+  {
+   "candidata": "149 LTCUSDT_1d_C",
+   "marg": 0.07482824548981593,
+   "c4_meglio_rif_btc": false,
+   "c5_contro_il_caso": false
+  },
+  {
+   "candidata": "206 B",
+   "marg": 0.06053457006212626,
+   "c4_meglio_rif_btc": false,
+   "c5_contro_il_caso": false
+  },
+  {
+   "candidata": "101 VS",
+   "marg": 0.05529116647633603,
+   "c4_meglio_rif_btc": false,
+   "c5_contro_il_caso": false
+  },
+  {
+   "candidata": "114 KP",
+   "marg": 0.041582304312411944,
+   "c4_meglio_rif_btc": false,
+   "c5_contro_il_caso": true
+  },
+  {
+   "candidata": "219 B",
+   "marg": 0.03820050601455227,
+   "c4_meglio_rif_btc": true,
+   "c5_contro_il_caso": false
+  }
+ ]
+}
