@@ -23,3 +23,5 @@
     il contributo del secondo fondo per anno e in tempismo e livello; sotto-periodi prima e dopo il 2022 (titoli e azioni insieme).
 14. **Rilancio che spegne il registro in silenzio** (prova 40, `prova.py:57-58`): anche le FALLITE non si registrano. Cercare: `registra = lambda`.
 15. **Riga del registro senza regole e commit** (`stock/REGISTRO.md` righe 40-42): colonna «regole» mancante, colonne spostate.
+16. **Fonte che risponde 200 con dati vecchi** (servizio, 15 dicembre): il primo 200 vince e la riserva non si prova; il giorno si ferma.
+    Cercare: `if v: return` nei lettori di dati senza controllo del giorno richiesto.

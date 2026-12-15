@@ -30,7 +30,7 @@ MARGINE = 0.02                    # le quote si calcolano sul 98% del conto: il 
 FINESTRA_PRIMA_DELLA_CHIUSURA = (20, 12)   # si ordina fra 20 e 12 minuti prima della chiusura (le aste «cls» chiudono 10 minuti prima)
 INTERRUTTORE = Path("/var/lib/trading-stock/FERMA")   # cartella del servizio, leggibile da lui (revisione del 13 dicembre)
 ID_PREFISSO = "vix-premio-"
-FONTE_VIX = "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+FONTE_VIX = "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"   # 15 dic 2026: cdn.cboe.com rinvia qui (307) e il servizio non segue i rinvii
 FONTE_VIX_RISERVA = "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=3mo&interval=1d"
 
 
@@ -95,7 +95,8 @@ def vix_yahoo(j: dict) -> dict[str, float]:
 def leggi_vix(http) -> tuple[dict[str, float], str]:
     for url, lettore in ((FONTE_VIX, lambda r: vix_cboe(r.text)), (FONTE_VIX_RISERVA, lambda r: vix_yahoo(r.json()))):
         try:
-            r = http.get(url, timeout=20, allow_redirects=False, headers={"User-Agent": "ricerca-azioni/1.0"})
+            agente = "Mozilla/5.0" if "yahoo" in url else "ricerca-azioni/1.0"   # Yahoo risponde 429 a un nome di programma
+            r = http.get(url, timeout=20, allow_redirects=False, headers={"User-Agent": agente})
             if r.status_code == 200:
                 v = lettore(r)
                 if v:
