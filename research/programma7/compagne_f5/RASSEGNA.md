@@ -14,3 +14,7 @@ fortuna; per le prove prima della 184 il 2025-2026 è già stato visto.
   dollaro (219 B) 2,28. Batte F5 + 20% di Bitcoin sia nello Sharpe sia nella discesa una sola: BNB a un giorno con la rottura (149 B).
 * Cosa serve: la regola per le compagne scritta prima (decisione del proprietario), poi le candidate provate con quella regola e con il
   periodo chiuso dove non è ancora stato visto.
+
+**Correzione del 15 dicembre, sera**: la serie «110 SS» (vendere le opzioni ogni settimana) è fatta con **prezzi stimati**; la revisione
+`research/programma7/REVISIONE_110.md` l'aveva già rifatta con gli scambi veri di Deribit: +0,009% a settimana, Sharpe 0,01, in perdita dal
+2023. Il «2,38 accanto a F5» di sopra non vale.
