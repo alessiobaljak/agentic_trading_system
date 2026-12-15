@@ -77,3 +77,10 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 * Prove 51-59 scritte prima del calcolo ed eseguite: 0 passano (vendite allo scoperto FINRA, liquidità Fed, Bitcoin del fine settimana e il suo contrario, ampiezza, incertezza dai giornali, volatilità negoziata, fondi asiatici di notte). Dettagli in `REGISTRO.md`.
 * Ferme per dati bloccati da questa macchina: 48 (13F, www.sec.gov 403) e 52 (Wikipedia, 429). Servono lo scarico dal server (cassetta delle richieste, `da_fare_proprietario.md`).
 * Lezione ricorrente: dove il segnale lordo c'è (57, 59), è di pochi centesimi di punto per operazione e i costi lo superano; le regole di uscita dallo SPY riducono la discesa ma rendono meno.
+
+## La regola sul VIX: nessun ordine il 14 dicembre, correzione installata il 15
+* Il 14 dicembre il segnale era acceso (VIX 23,25 contro volatilità di 10 giorni 18,44, chiusura dell'11) ma nessun ordine: la Cboe rinvia
+  (307) da cdn.cboe.com a cdn-api.cboe.com, il servizio non segue i rinvii, e la riserva Yahoo rispondeva 429 al nome di programma.
+* Correzione (fonte cdn-api.cboe.com, Yahoo con agente da browser): revisione APPROVE (`revisioni/2026-12-15-fonte-vix.md`), 23 test;
+  installata dal proprietario il 15 dicembre («fatto installato»). Primo giro utile: 15 dicembre 15:40-15:48 di New York.
+* Da fare (Medio del revisore): se la Cboe risponde 200 senza il giorno di ieri, provare Yahoo invece di fermarsi.
