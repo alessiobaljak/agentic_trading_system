@@ -214,6 +214,15 @@ def max_contemporanee(tenute: list[dict], n: int) -> int:
 
 
 # ------------------------------------------------------------------ il conto giornaliero
+def riempi(sym: dict) -> dict:
+    """Chiusura riportata avanti nei giorni senza barra e apertura = chiusura di ieri se manca (come la prova 64). Solo per il conto, non per il riconoscimento."""
+    if "Cf" not in sym:
+        cf = pd.Series(sym["C"]).ffill()
+        of = pd.Series(sym["O"]).fillna(cf.shift(1))
+        sym["Cf"] = cf.to_numpy(float); sym["Of"] = of.to_numpy(float)
+    return sym
+
+
 def simula(tenute: list[dict], cal, dtb3, strumento: str = "titolo", spy_: dict | None = None, scarto: float = SCARTO) -> pd.DataFrame:
     """strumento 'titolo': le posizioni vere; 'spy': stessi giorni e stessi pesi su SPY. Capitale da 1; nessun prestito (la quota si riduce se non c'e' capitale)."""
     n = len(cal)
@@ -226,7 +235,7 @@ def simula(tenute: list[dict], cal, dtb3, strumento: str = "titolo", spy_: dict 
     aperte, righe = [], []
     for t in range(n):
         eq_prec = eq
-        px = (lambda q: q["sym"]) if strumento == "titolo" else (lambda q: spy_)
+        px = (lambda q: {"C": riempi(q["sym"])["Cf"], "O": q["sym"]["Of"]}) if strumento == "titolo" else (lambda q: spy_)
         mv_prec = sum(a["Nq"] * px(a)["C"][t - 1] for a in aperte) if t > 0 else 0.0
         contanti = max(0.0, eq_prec - mv_prec)
         interessi = contanti * dtb3[t - 1] * giorni_cal[t] / BASE_TASSO if t > 0 else 0.0
@@ -265,15 +274,15 @@ def misure_eventi(tenute: list[dict], cal) -> dict:
     falliti = 0
     scarto_usciti = []
     for q in tenute:
-        s = q["sym"]
-        c = s["C"][q["E"]:q["X"] + 1]
+        s = riempi(q["sym"])
+        c = s["Cf"][q["E"]:q["X"] + 1]
         rr = c[1:] / c[:-1] - 1
-        primo = c[0] / s["O"][q["E"]] - 1
+        primo = c[0] / s["Of"][q["E"]] - 1
         mn = min(float(np.nanmin(rr)) if len(rr) else 0.0, primo)
         q["salto_peggiore"] = mn
         if mn <= -0.15:
             falliti += 1
-        q["rend_posizione"] = float(s["C"][q["X"]] / s["O"][q["E"]] - 1) if q["modo"] == "chiusura" else float(s["O"][q["X"]] / s["O"][q["E"]] - 1)
+        q["rend_posizione"] = float(s["Cf"][q["X"]] / s["Of"][q["E"]] - 1) if q["modo"] == "chiusura" else float(s["Of"][q["X"]] / s["Of"][q["E"]] - 1)
         if q["motivo"] == "uscito dalla borsa":
             scarto_usciti.append(q["rend_posizione"])
     anni = pd.Series([cal[q["E"]].year for q in tenute]).value_counts().sort_index().to_dict() if tenute else {}
@@ -361,7 +370,7 @@ def riga_da(v: int, r: dict | None, errore: str | None = None) -> dict:
                                  "prob_battere_v6", "prob_battere_spy", "sharpe_v6", "sharpe_spy_stessa_esposizione", "costo_medio_per_posizione", "sharpe_scarto010")}
     vals["n_usciti_borsa"] = r["n_usciti_borsa"]
     return {**base, **vals, "anni_non_positivi": ",".join(map(str, r["anni_non_positivi"])), "esito": "passa esame" if r["passa"] else "non promettente",
-            "note": f"prob_sconto con N={N_PROVE}; ordini = accordi tenuti; costo_medio = costo totale / posizioni (quota di capitale); " + "; ".join(r["motivi"])}
+            "note": f"CORSA VALIDA: sostituisce le prime 6 righe del file, scritte da una corsa con un errore (giorni senza barra davano NaN, serie vuote); prob_sconto con N={N_PROVE}; ordini = accordi tenuti; costo_medio = costo totale / posizioni (quota di capitale); " + "; ".join(r["motivi"])}
 
 
 # ------------------------------------------------------------------ preparazione, controllo, corsa

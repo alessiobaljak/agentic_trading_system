@@ -53,3 +53,8 @@ Per anno: {2016: 2, 2019: 15, 2020: 12}, totale 29 (scelta: spindices.com contat
 * V4: tenuti 57, senza gamba valida 133, non migrazioni 0, n troppo corto 0, senza barra all'ingresso 0, saltati per posti pieni 0, massimo di gambe insieme 8, uscita per fine dati o titolo uscito 0/1; per anno {2016: 1, 2017: 8, 2018: 6, 2019: 5, 2020: 8, 2021: 9, 2022: 5, 2023: 6, 2024: 9}
 * V5: tenuti 60, senza gamba valida 36, non migrazioni 94, n troppo corto 0, senza barra all'ingresso 0, saltati per posti pieni 0, massimo di gambe insieme 4, uscita per fine dati o titolo uscito 0/0; per anno {2016: 2, 2017: 8, 2018: 6, 2019: 5, 2020: 8, 2021: 10, 2022: 5, 2023: 6, 2024: 10}
 * V6: tenuti 57, senza gamba valida 133, non migrazioni 0, n troppo corto 0, senza barra all'ingresso 0, saltati per posti pieni 0, massimo di gambe insieme 8, uscita per fine dati o titolo uscito 0/1; per anno {2016: 1, 2017: 8, 2018: 6, 2019: 5, 2020: 8, 2021: 9, 2022: 5, 2023: 6, 2024: 9}
+
+## Errore dei dati trovato dopo il calcolo (dichiarato, non corretto, non aggirato)
+Il simbolo EVHC (entrata del 2 dicembre 2016, AmSurg-Envision): la serie Alpaca passa da 22,6 dollari (30 novembre 2016) a 70,6 (9 dicembre): salto di circa +210% in un giorno
+dopo la fusione; la serie unisce due società con lo stesso simbolo (nome Alpaca uguale, nessun vuoto, salto sotto 50 volte: la regola del simbolo riusato non lo vede).
+Colpisce solo la variante 4 (l'unica che tiene oltre l'entrata in vigore): +10,4% nel 2016 con un solo evento. Le altre varianti escono prima del salto. Nessun altro evento ha un giorno oltre il 25% o un totale oltre il 50%.
