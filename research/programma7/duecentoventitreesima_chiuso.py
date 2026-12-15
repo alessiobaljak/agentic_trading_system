@@ -7,7 +7,7 @@ Scrive solo file `vault_*` in risultati_duecentoventitreesima/.
 
 Uso:
   python3 -m research.programma7.duecentoventitreesima_chiuso chiuso      # SOLO dopo vault.segna_apertura(223, ...) e dopo la revisione
-  python3 -m research.programma7.duecentoventitreesima_chiuso secco [N]   # prova a secco: periodo di sviluppo, prime N settimane (26)
+  python3 -m research.programma7.duecentoventitreesima_chiuso secco      # prova a secco: le 208 settimane dello sviluppo (fino al 29 dicembre 2024)
 Senza l'apertura scritta, `chiuso` si ferma con vault.PeriodoChiuso prima di leggere qualunque dato.
 """
 from __future__ import annotations
@@ -31,7 +31,8 @@ ID = d223.ID
 SEME = d223.SEME
 M = d223.M
 PARTENZA = (date(2025, 1, 6) - date(1970, 1, 1)).days       # lunedi' 6 gennaio 2025
-SOGLIA_SHARPE_VAULT = 1.12                                    # regola 3 di VAULT.md: meta' di 2,25 dello sviluppo
+SOGLIA_SHARPE_VAULT = 1.126                                   # regola 3 di VAULT.md: meta' di 2,2522
+SOGLIA_DISCESA_VAULT = -0.398                                 # 1,5 x -26,5%
 
 
 def costruisci(pannello: dict, ore_di):
@@ -54,22 +55,38 @@ def costruisci(pannello: dict, ore_di):
     return pan, ps, ctx, lun
 
 
-def righe_pronte(ctx, pan, r0: int) -> int:
-    """Da r0, quante settimane di fila sono finite con funding vero (nessun giorno stimato) e candele a 1 ora fino all'ultima ora per ogni moneta
-    in portafoglio. Si ferma alla prima che non lo e'."""
+FINE_CHIUSO = (date(2026, 11, 29) - date(1970, 1, 1)).days    # domenica: l'ultima settimana finita entro questo giorno (lunedi' 23 novembre 2026)
+FINE_SECCO = (date(2024, 12, 29) - date(1970, 1, 1)).days    # sviluppo: 208 settimane dal 4 gennaio 2021
+
+
+def impronta_pannello(pan: dict) -> str:
+    """Impronta (sha256, 16 caratteri) del pannello usato: date, monete e le matrici di prezzi, volumi e funding."""
+    import hashlib
+    h = hashlib.sha256()
+    h.update(json.dumps([int(pan["t0"]), list(pan["simboli"])]).encode())
+    for k in ("open", "high", "low", "close", "quote_volume", "funding", "funding_stimato"):
+        x = np.ascontiguousarray(np.asarray(pan[k]))
+        h.update(k.encode() + str(x.shape).encode() + x.tobytes())
+    return h.hexdigest()[:16]
+
+
+def quote_toccate(ctx, pan, r0: int, n: int) -> dict:
+    """Settimane e peso (somma dei pesi assoluti di F5) toccati da funding stimato o da moneta senza candela di chiusura in qualche giorno della settimana."""
     W5, lunedi, t0 = ctx["W5"], ctx["lunedi"], int(pan["t0"])
-    stim = pan["funding_stimato"]
-    n = 0
-    for k in range(r0, len(lunedi)):
+    stim, C = pan["funding_stimato"], pan["close"]
+    out = {"settimane": n, "funding_stimato": [0, 0.0], "senza_candela_giornaliera": [0, 0.0], "peso_totale": 0.0}
+    for k in range(r0, r0 + n):
         nz = np.flatnonzero(W5[k])
         g = int(lunedi[k]) - t0
-        if g + 7 > stim.shape[0] or stim[g:g + 7][:, nz].any():
-            break
-        ultima = (int(lunedi[k]) + 7) * 24 - 1
-        if any(ctx["ore"](ctx["simboli"][j]).empty or int(ctx["ore"](ctx["simboli"][j]).index.max()) < ultima for j in nz):
-            break
-        n += 1
-    return n
+        pk = np.abs(W5[k])
+        out["peso_totale"] += float(pk.sum())
+        fs = stim[g:g + 7][:, nz].any(axis=0)
+        sc_ = ~np.isfinite(C[g:g + 7][:, nz]).all(axis=0)
+        out["funding_stimato"][0] += int(fs.any()); out["funding_stimato"][1] += float(pk[nz][fs].sum())
+        out["senza_candela_giornaliera"][0] += int(sc_.any()); out["senza_candela_giornaliera"][1] += float(pk[nz][sc_].sum())
+    for k in ("funding_stimato", "senza_candela_giornaliera"):
+        out[k] = {"settimane": out[k][0], "peso": out[k][1], "quota_peso": out[k][1] / out["peso_totale"] if out["peso_totale"] else 0.0}
+    return out
 
 
 def taglia(ctx, WN, r0: int, n: int):
@@ -122,7 +139,7 @@ def conti_e_varianti(cR, cN, n: int, cm: str, log):
     return res, ser, sim, {"R": stR, "N3": stN}, scala
 
 
-def main(modo: str, nsec: int = 26) -> int:
+def main(modo: str) -> int:
     from research.programma6 import sesta as se, seconda as sc
     from research.src import prove, vault
     t0 = time.time()
@@ -142,13 +159,16 @@ def main(modo: str, nsec: int = 26) -> int:
     inizio = PARTENZA if chiuso else se.INIZIO
     r0 = int(np.flatnonzero(ctx["lunedi"] >= inizio)[0])
     assert int(ctx["lunedi"][r0]) == inizio, "il primo lunedi' non e' quello previsto"
-    if chiuso:
-        n = righe_pronte(ctx, pan, r0)
-        assert n >= 4, f"settimane pronte: {n}"
-    else:
-        n = min(nsec, int((ctx["lunedi"] + 6 <= vault.GIORNO_FINE).sum()) - r0)
+    fine = FINE_CHIUSO if chiuso else FINE_SECCO
+    ok = np.flatnonzero((ctx["lunedi"] >= inizio) & (ctx["lunedi"] + 6 <= fine))
+    n = len(ok)
+    assert n and ok[0] == r0 and ok[-1] == r0 + n - 1, "settimane non consecutive nel pannello"
+    assert (n == 208) if not chiuso else n >= 4, n
+    imp = impronta_pannello(pan)
+    qt = quote_toccate(ctx, pan, r0, n)
     cR, cN = taglia(ctx, WN, r0, n)
     lg = cR["lunedi"]
+    log(f"[{modo}] impronta pannello {imp}; quote {json.dumps(qt)}")
     log(f"[{modo}] settimane {n}: dal {sc.data(int(lg[0]))} al {sc.data(int(lg[-1]))} (ultimo giorno {sc.data(int(lg[-1]) + 6)})")
     res, ser, sim, st, scala = conti_e_varianti(cR, cN, n, cm, log)
 
@@ -165,23 +185,28 @@ def main(modo: str, nsec: int = 26) -> int:
                         "uguali_entro_1e-9": bool(len(c) == n and dif.iloc[1:].max() < 1e-9),
                     "prime_diverse": [(sc.data(int(i)), float(v), float(mio.loc[i]), float(rif.loc[i])) for i, v in dif[dif > 1e-9].head(4).items()]}
         (RIS / "vault_secco.json").write_text(json.dumps(out, indent=1, default=b.conv))
-        prove.registra(ID, "vault_secco", {"settimane": n, "da": int(lg[0])}, "settimanale", n, out, "controllo a secco, non variante",
+        out["impronta_pannello"], out["quote_toccate"] = imp, qt
+        (RIS / "vault_secco.json").write_text(json.dumps(out, indent=1, default=b.conv))
+        prove.registra(ID, "vault_secco", {"settimane": n, "da": int(lg[0]), "impronta_pannello": imp}, "settimanale", n, out, "controllo a secco, non variante",
                        note="periodo di sviluppo; nessun dato chiuso", seme=SEME, commit=cm)
         log("SECCO " + json.dumps(out))
-        return 0 if all(v["uguali_entro_1e-9"] for v in out.values()) else 1
+        return 0 if all(v["uguali_entro_1e-9"] for k, v in out.items() if k.startswith("vault_N3") or k.startswith("vault_R")) else 1
 
     # ---- periodo chiuso: file vault_*
     corr = float(np.corrcoef(ser["vault_N3_limite"].to_numpy(), ser["vault_R_limite"].to_numpy())[0, 1])
     N, R = res["vault_N3_limite"], res["vault_R_limite"]
     regola3 = {"rendimento_netto_positivo": bool(N["rendimento_composto"] > 0), "sharpe_52": N["settimanale_da_equity"]["sharpe"],
                "sharpe_almeno_1_12": bool(N["settimanale_da_equity"]["sharpe"] >= SOGLIA_SHARPE_VAULT)}
-    regola3["superata"] = regola3["rendimento_netto_positivo"] and regola3["sharpe_almeno_1_12"]
+    regola3["sharpe_almeno_1_126"] = regola3.pop("sharpe_almeno_1_12")
+    regola3["discesa_fine_settimana"] = N["discesa_fine_settimana"]
+    regola3["discesa_non_oltre_meno_39_8"] = bool(N["discesa_fine_settimana"] >= SOGLIA_DISCESA_VAULT)
+    regola3["superata"] = regola3["rendimento_netto_positivo"] and regola3["sharpe_almeno_1_126"] and regola3["discesa_non_oltre_meno_39_8"]
     conf = {
         c: {k: {"N3": res[f"vault_N3_{c}"][k], "R": res[f"vault_R_{c}"][k]}
             for k in ("rendimento_composto", "per_anno_composto", "discesa_fine_settimana", "discesa_dentro_chiusure_orarie",
                       "discesa_dentro_caso_peggiore", "stop_scatti", "settimane_fuori", "liquidazioni_1pc", "liquidazioni_2_5pc")}
         for c in ("limite", "mercato")}
-    out = {"commit": cm, "periodo": [sc.data(int(lg[0])), sc.data(int(lg[-1]) + 6)], "settimane": n, "risultati": res, "regola_3_vault_N3_a_limite": regola3,
+    out = {"commit": cm, "impronta_pannello": imp, "quote_toccate": qt, "periodo": [sc.data(int(lg[0])), sc.data(int(lg[-1]) + 6)], "settimane": n, "risultati": res, "regola_3_vault_N3_a_limite": regola3,
            "N3_contro_R": conf, "correlazione_N3_R": corr, "candele_a_1_ora": st,
            "beta_e_scalatura": {"beta_long_medio": float(np.nanmean(bl_[r0:r0 + n])), "beta_short_medio": float(np.nanmean(bs_[r0:r0 + n])),
                                 "settimane_a_o_b_al_limite": int(((a_[r0:r0 + n] <= 0.5) | (a_[r0:r0 + n] >= 1.5) | (b_[r0:r0 + n] <= 0.5) | (b_[r0:r0 + n] >= 1.5)).sum())}}
@@ -197,7 +222,7 @@ def main(modo: str, nsec: int = 26) -> int:
             misure["regola_3_vault"] = regola3
         nome, costi = idv.split("_")[1], idv.split("_")[2]
         prove.registra(ID, idv, {"variante": nome, "m": M, "esposizione_lorda": 3.0, "stop": 0.35, "pavimento": 0.65, "ripartenza": "12dic", "costi": costi,
-                                 "partenza": "capitale 1 il 2025-01-06"}, scala, n, misure, "periodo chiuso, da giudicare (revisore e proprietario)",
+                                 "partenza": "capitale 1 il 2025-01-06", "impronta_pannello": imp}, scala, n, misure, "periodo chiuso, da giudicare (revisore e proprietario)",
                        note=f"periodo chiuso aperto per la 223; {sc.data(int(lg[0]))}..{sc.data(int(lg[-1]) + 6)}", seme=SEME, commit=cm)
     log(f"N3 limite: comp {N['rendimento_composto']:+.3f} sharpe {regola3['sharpe_52']:.2f} stop {N['stop_scatti']} | "
         f"R limite: comp {R['rendimento_composto']:+.3f} stop {R['stop_scatti']} | regola 3 {regola3['superata']}")
@@ -210,4 +235,4 @@ if __name__ == "__main__":
     if not a or a[0] not in ("chiuso", "secco"):
         print(__doc__)
         sys.exit(2)
-    sys.exit(main(a[0], int(a[1]) if len(a) > 1 else 26))
+    sys.exit(main(a[0]))
