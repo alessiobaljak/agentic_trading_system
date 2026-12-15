@@ -60,3 +60,18 @@ A schermo al massimo 20 righe. Per le prove dalla 184 nessun dato dopo il 31 dic
 ## Conto delle prove
 È una scelta fra serie già nel conto: non aggiunge varianti al conto (le miscele non sono strategie nuove finché il proprietario non
 decide). Il controllo contro il caso (criterio 5) e la conferma sul 2025-2026 sostituiscono lo sconto per il numero delle candidate.
+
+## Il periodo chiuso per 207 A accanto a G1 (regole scritte prima dell'apertura, 15 dicembre 2026, sessione principale)
+Il proprietario, 15 dicembre: «Fai lo stesso per G1 monete forti» (cioè come per la 223: revisione, poi la prova sul 2025-2026). 207 A (le
+monete forti nei rialzi, solo acquisto, `DUECENTOSETTESIMA.md`) è l'unica compagna che passa la scelta accanto a G1 (80% G1 + 20% 207 A:
+Sharpe 1,99 contro 1,84, discesa −15,4% contro −28,8%); è una prova dalla 184, quindi il suo 2025-2026 è chiuso. Regole:
+1. **Revisione prima**: backtest-auditor rivede la 207 (variante A) e la scelta della 224 per G1.
+2. **Il programma**: uno script nuovo (`duecentoventiquattresima_chiuso.py`) che rifà 207 A sul periodo chiuso con il codice della 207 senza
+   cambiarlo, aprendo con `vault.pannello_aperto(207)`, e la mette accanto a G1 («57 G1», che arriva già al 2026) con la miscela 80/20 della
+   224; scrive solo file `vault_*`; lo rivede backtest-auditor prima di eseguirlo; l'apertura si segna con `vault.segna_apertura(207, ...)`
+   solo allora.
+3. **Le date**: dal lunedì 6 gennaio 2025 all'ultima settimana finita entro domenica 29 novembre 2026, decise solo dalle date; buchi e
+   funding stimato come nello sviluppo, con le quote scritte accanto.
+4. **Cosa si giudica** (la conferma della 224, scritta prima): sulle stesse settimane la miscela deve avere rendimento composto almeno pari a
+   G1 da sola, discesa non più profonda di G1 da sola, e Sharpe sopra G1 + 20% Bitcoin. Si riporta anche 207 A da sola. La decisione resta del
+   proprietario.

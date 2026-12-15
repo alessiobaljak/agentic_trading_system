@@ -290,7 +290,8 @@ meglio cambiare tutte le strategie attuali a 300%? Come se fino a ieri era 200 e
 Sulla prova 223 (F5 neutra al 300% con lo stop: «no» per le condizioni scritte, ma sullo sviluppo +136% l'anno contro +128%, discesa −26,5%
 contro −40,5%, nessuno stop contro 2), il proprietario: «Fai controllare F5 al revisore e provala su 2025 e 2026». Cosa cambia: revisione di
 backtest-auditor; poi il periodo chiuso si apre per la 223 con lo stesso codice (eccezione del proprietario a `research/VAULT.md` regola 4,
-come per la 205: l'esame dà 0,67). Sulla 207 A accanto a G1 (prova 224) nessuna risposta: il periodo chiuso resta chiuso.
+come per la 205: l'esame dà 0,67). Poi, sulla 207 A accanto a G1 (prova 224): «Fai lo stesso per G1 monete forti»: revisione, poi il periodo chiuso per la 207 (regole in
+`research/programma7/DUECENTOVENTIQUATTRESIMA.md`, sezione del periodo chiuso).
 
 ## 15 dicembre 2026, più tardi: la regola delle compagne
 Le parole del proprietario: «una strategia che non è profittevole tutti gli anni non è da buttare se per gli anni che perde abbiamo un'altra
