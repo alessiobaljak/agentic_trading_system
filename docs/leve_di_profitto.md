@@ -62,6 +62,11 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   mercato) non è un problema: nel totale F5 ha pagato 51 USD contro 80 a mercato, G1 76 contro 158; i giorni più cari sono quelli in cui il
   prezzo scappa. **Proposta**: la leva 1, il conto vero con F5 al 300% (circa 33 USDT al mese su 1.000 per ogni mese di anticipo, stima della
   tabella); il proprietario l'aveva fermata il 13 dicembre per i dubbi, ora chiusi: si aspetta il suo via.
+* **15 dicembre, 08:17**: il proprietario: «il conto vero si apre a gennaio; da qui a fine anno devi trovare altre strategie o migliorare
+  quelle attuali». Leva 1 **riparte**: il codice del conto vero per gennaio (la settimana mai saltata, il prelievo, la memoria su Firebase, la
+  chiave di sola lettura per GitHub, i punti Medi), poi live-path-reviewer. Le prove 223 (F5 neutra) e 224 (le compagne, con 207 A sul periodo
+  chiuso) sono no: sul 2025-2026 F5 al 200% +67% l'anno, discesa −17%, nessuno stop (prova 205); al 300% +81%, −39%, uno stop (prova 223).
+  Leva 5: lo scout scrive prima le prove sui dati delle iscrizioni del proprietario (Coinalyze, Etherscan).
 
 ## La tabella, in ordine di guadagno atteso
 
