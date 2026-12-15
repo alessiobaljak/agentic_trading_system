@@ -52,3 +52,13 @@ Registrare ogni numero anche se fallisce, anche le parità non riuscite, in `res
 
 ## Dopo il calcolo
 Rapporto in `research/programma7/RISULTATI_F5N_TRECENTO.md` (scritto dal ricercatore), serie in una cartella accanto. Non tocca il bot né il registro.
+
+## Chiuso prima del calcolo delle varianti (verifica e parità di strategy-researcher, 15 dicembre; scelta della sessione principale)
+* **Le parità con le tabelle vecchie** (prova 86 e 174) non reggono a 5e-7 in 17-18 settimane del 2021-2023 (differenza massima 6e-3 a
+  settimana), anche per la F5 semplice: il caricatore di oggi tratta in modo diverso i simboli rilanciati (BNX dal 22 febbraio 2023, TLM dal 29
+  marzo 2023; sospetto, non verificato). Si va avanti con **l'opzione (a)**: riferimento e variante si rifanno con i caricatori di oggi (la
+  neutra a ×1 confrontata con la F5 di oggi, il riferimento con se stesso), e le tabelle vecchie restano come confronto con la tolleranza
+  dichiarata. La parità di R si scrive come composto sulle 208 settimane dello sviluppo (28,19 la 174, 28,21 oggi: +0,1%).
+* Confermati: la lettura della condizione 7 (punto 8 di `risultati_duecentoventitreesima/VERIFICA.md`) e la ripartenza del lunedì dopo
+  (decisione del 12 dicembre) come regola principale per la variante e il riferimento, con quella della 174 come sensibilità.
+* Da guardare a parte (backlog): perché il caricatore di oggi e le tabelle della 86 si separano dopo il rilancio di BNX.
