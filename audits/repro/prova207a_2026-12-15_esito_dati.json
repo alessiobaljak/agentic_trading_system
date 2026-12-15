@@ -1,0 +1,169 @@
+{
+ "pannello": {
+  "giorni": 1827,
+  "primo": "2020-01-01",
+  "ultimo": "2024-12-31"
+ },
+ "settimane_moneta_tenute": 2710,
+ "giorni_moneta_tenuti": 18970,
+ "giorni_tenuti_senza_candela": [],
+ "giorni_tenuti_volume_zero": [],
+ "giorni_tenuti_fermi": [],
+ "giorni_tenuti_funding_stimato": 0,
+ "giorni_tenuti_funding_zero": 43,
+ "giorni_tenuti_funding_mancante": 0,
+ "monete_tenute_finite_prima_del_2025": {
+  "AKROUSDT": "2022-05-27",
+  "ANTUSDT": "2024-05-28",
+  "AUDIOUSDT": "2024-05-28",
+  "BZRXUSDT": "2021-12-19",
+  "FRONTUSDT": "2024-09-11",
+  "GALUSDT": "2024-07-30",
+  "HNTUSDT": "2024-05-28",
+  "LUNAUSDT": "2022-05-13",
+  "MATICUSDT": "2024-09-11",
+  "RNDRUSDT": "2024-07-30",
+  "SRMUSDT": "2024-05-28",
+  "TOMOUSDT": "2024-05-28",
+  "YFIIUSDT": "2022-04-12"
+ },
+ "esclusioni_per_buco": {
+  "settimane_moneta": 582,
+  "esempi": [
+   [
+    "2022-03-07",
+    "FILUSDT",
+    3
+   ],
+   [
+    "2022-03-07",
+    "FTMUSDT",
+    3
+   ],
+   [
+    "2022-03-07",
+    "GRTUSDT",
+    3
+   ],
+   [
+    "2022-03-07",
+    "GTCUSDT",
+    3
+   ],
+   [
+    "2022-03-07",
+    "HBARUSDT",
+    3
+   ],
+   [
+    "2022-03-07",
+    "HOTUSDT",
+    3
+   ],
+   [
+    "2022-03-07",
+    "IOTAUSDT",
+    3
+   ],
+   [
+    "2022-03-07",
+    "KNCUSDT",
+    3
+   ],
+   [
+    "2022-03-07",
+    "KSMUSDT",
+    3
+   ],
+   [
+    "2022-03-07",
+    "LINAUSDT",
+    3
+   ],
+   [
+    "2022-03-07",
+    "LITUSDT_prima_del_2025-12-23",
+    3
+   ],
+   [
+    "2022-03-07",
+    "LRCUSDT",
+    3
+   ],
+   [
+    "2022-03-07",
+    "LTCUSDT",
+    3
+   ],
+   [
+    "2022-03-07",
+    "LUNAUSDT",
+    3
+   ],
+   [
+    "2022-03-07",
+    "MANAUSDT",
+    3
+   ]
+  ],
+  "lunedi_toccati": [
+   "2022-03-07",
+   "2022-03-14",
+   "2022-03-21",
+   "2022-04-04",
+   "2022-04-11",
+   "2022-04-18",
+   "2022-04-25",
+   "2022-05-02",
+   "2022-05-09",
+   "2022-05-16",
+   "2022-05-23",
+   "2022-05-30",
+   "2022-06-06",
+   "2022-06-13",
+   "2022-06-20",
+   "2022-06-27",
+   "2022-10-24",
+   "2022-10-31",
+   "2022-11-07",
+   "2022-11-14",
+   "2022-11-21",
+   "2022-11-28",
+   "2022-12-05",
+   "2022-12-12",
+   "2022-12-19"
+  ]
+ },
+ "giorni_con_buco_comune": [],
+ "funding_confronto": {
+  "BTCUSDT": {
+   "giorni_confrontati": 1827,
+   "diff_max": 0.0
+  },
+  "SOLUSDT": {
+   "giorni_confrontati": 1571,
+   "diff_max": 0.0
+  },
+  "FTMUSDT": {
+   "giorni_confrontati": 1561,
+   "diff_max": 0.0
+  },
+  "VETUSDT": {
+   "giorni_confrontati": 1783,
+   "diff_max": 0.0
+  },
+  "XRPUSDT": {
+   "giorni_confrontati": 1822,
+   "diff_max": 0.0
+  }
+ },
+ "ore_doppioni": {},
+ "ore_fuori_ordine": [],
+ "indice_pannello_continuo": true,
+ "monete_senza_candela_2022-02-26": 48,
+ "monete_senza_candela_2022-02-27": 48,
+ "monete_senza_candela_2022-02-28": 48,
+ "monete_senza_candela_2022-04-01": 49,
+ "monete_senza_candela_2022-04-02": 49,
+ "monete_senza_candela_2024-10-28": 0
+}

@@ -1,0 +1,39 @@
+{
+ "settimane": 208,
+ "prima": "2021-01-04",
+ "ultima": "2024-12-23",
+ "diff_max_netto": 9.996344030316351e-17,
+ "diff_max_netto_mercato": 9.920449878242366e-17,
+ "ordini": [
+  3664,
+  3574,
+  32
+ ],
+ "secondi": 30.9,
+ "monete_universo": 259,
+ "monete_senza_candele_orarie": [
+  "AEVOUSDT",
+  "BONDUSDT",
+  "BTTUSDT",
+  "ETHWUSDT",
+  "FRONTUSDT",
+  "FTTUSDT",
+  "KEEPUSDT",
+  "KEYUSDT",
+  "LOOMUSDT",
+  "MDTUSDT",
+  "MYROUSDT",
+  "NFPUSDT",
+  "NTRNUSDT",
+  "PERPUSDT",
+  "RADUSDT",
+  "TOKENUSDT",
+  "XVSUSDT"
+ ],
+ "diff_max_con_candele_ridotte": 0.0,
+ "monete_tenute": 218,
+ "peso_massimo": 0.25,
+ "somma_pesi_max": 1.0000000000000004,
+ "somma_pesi_media_in_mercato": 0.9993185581209905,
+ "settimane_in_mercato": 118
+}

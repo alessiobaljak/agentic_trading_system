@@ -6,5 +6,9 @@
  "223": {
   "aperto": "2026-12-15 06:48 UTC",
   "motivo": "Decisione del proprietario del 15 dicembre 2026 («Fai controllare F5 al revisore e provala su 2025 e 2026»), eccezione alla regola 4 (esame 0,67); revisione audits/reports/2026-12-15-PROVA_223_F5N_TRECENTO.md: PASS tecnico dei numeri e APPROVA del programma duecentoventitreesima_chiuso.py (commit 7bf3cc6); una sola esecuzione."
+ },
+ "207": {
+  "aperto": "2026-12-15 07:20 UTC",
+  "motivo": "Decisione del proprietario del 15 dicembre 2026 («Fai lo stesso per G1 monete forti»): 207 A accanto a G1 (prova 224, regola delle compagne al posto dell esame); revisione audits/reports/2026-12-15-PROVA_207A_COMPAGNA_G1.md: PASS tecnico dei numeri e APPROVA del programma duecentoventiquattresima_chiuso.py; una sola esecuzione, una sola apertura per tutta la 207."
  }
 }

@@ -1,0 +1,28 @@
+{
+ "come_la_224": {
+  "sharpe_miscela": 1.9916062779462793,
+  "sharpe_rif": 1.954033155635108,
+  "margine": 0.03757312231117127,
+  "discesa_miscela": -0.15393720684658407,
+  "discesa_rif": -0.1676307625469018,
+  "c4": true
+ },
+ "costo_a_tutte_e_due": {
+  "sharpe_miscela": 1.9905284857741794,
+  "sharpe_rif": 1.954033155635108,
+  "margine": 0.03649533013907136,
+  "discesa_miscela": -0.15398788433199773,
+  "discesa_rif": -0.1676307625469018,
+  "c4": true
+ },
+ "senza_costo_a_tutte_e_due": {
+  "sharpe_miscela": 1.9916062779462793,
+  "sharpe_rif": 1.9551815495306544,
+  "margine": 0.03642472841562494,
+  "discesa_miscela": -0.15393720684658407,
+  "discesa_rif": -0.16759997495628332,
+  "c4": true
+ },
+ "spostamento_medio_207A": 0.010970146498259333,
+ "spostamento_medio_btc": 0.011337754742405507
+}

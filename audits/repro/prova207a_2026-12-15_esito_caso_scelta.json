@@ -1,0 +1,12 @@
+{
+ "scelte": 200,
+ "passano_tutti_e_cinque": 16,
+ "quota": 0.08,
+ "per_criterio": {
+  "c1": 117,
+  "c2": 200,
+  "c3": 200,
+  "c4": 70,
+  "c5": 38
+ }
+}

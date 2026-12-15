@@ -1,0 +1,228 @@
+{
+ "207A": {
+  "settimane": 208,
+  "composto": 0.7796292870909705,
+  "annuo": 0.15500106867562935,
+  "sharpe": 0.5410202365499104,
+  "sortino": 0.8501942347841772,
+  "discesa": -0.7297830833748069,
+  "discesa_dal": "2021-11-15",
+  "discesa_fondo": "2024-10-28",
+  "durata_settimane_fino_al_recupero": null,
+  "recuperata": false,
+  "quota_5_settimane_migliori": 1.0490959067467904,
+  "quota_3_mesi_migliori": 1.2666008121197712,
+  "settimane_negative": 64,
+  "peggiore": -0.2348448904558667,
+  "migliore": 0.3912909567506314,
+  "per_anno": {
+   "2021": 2.9029370387211784,
+   "2022": -0.39560843566016635,
+   "2023": 0.15520420289715142,
+   "2024": -0.34692833032847514
+  },
+  "clima": {
+   "rialzo_oltre_5": {
+    "settimane": 52,
+    "media": 0.07105185898268489
+   },
+   "ribasso_oltre_5": {
+    "settimane": 40,
+    "media": -0.06970672612169501
+   },
+   "laterale": {
+    "settimane": 116,
+    "media": 0.004222838803710345
+   }
+  },
+  "interruttore": {
+   "R1": 0.011882065552455781,
+   "R0": -6.452013030631889e-05
+  },
+  "esposizione": {
+   "settimane_in_mercato": 118,
+   "somma_pesi_media_in_mercato": 0.9993185581209905,
+   "rendimento_medio_settimana_in_mercato": 0.011882065552455785,
+   "spese_medie_settimana_in_mercato": 0.00037674134808722163,
+   "funding_medio_settimana_in_mercato": 0.0041754637097124354,
+   "giro_medio": 0.42905084334210336
+  },
+  "giorni_peggiori": [
+   [
+    "2022-11-09",
+    -0.17974026511658084
+   ],
+   [
+    "2022-11-08",
+    -0.170239666373633
+   ],
+   [
+    "2021-01-21",
+    -0.1632478809632965
+   ],
+   [
+    "2024-12-09",
+    -0.15924629716725658
+   ],
+   [
+    "2021-09-20",
+    -0.1572790630239947
+   ]
+  ],
+  "giorni_peggiori_al_minimo": [
+   [
+    "2021-09-07",
+    -0.3424172235505178
+   ],
+   [
+    "2021-12-04",
+    -0.32575157758624645
+   ],
+   [
+    "2021-02-23",
+    -0.325265217093426
+   ],
+   [
+    "2021-04-18",
+    -0.315263905264722
+   ],
+   [
+    "2024-12-09",
+    -0.28657717680629485
+   ]
+  ]
+ },
+ "miscela": {
+  "settimane": 208,
+  "composto": 5.600015139952166,
+  "annuo": 0.6028254622199294,
+  "sharpe": 1.9916062779462793,
+  "sortino": 4.392100636246551,
+  "discesa": -0.15393720684658407,
+  "discesa_dal": "2023-11-20",
+  "discesa_fondo": "2024-01-08",
+  "durata_settimane_fino_al_recupero": 51,
+  "recuperata": true,
+  "quota_5_settimane_migliori": 0.31472695345828117,
+  "quota_3_mesi_migliori": 0.4413941241912389,
+  "settimane_negative": 87,
+  "peggiore": -0.06300621052661873,
+  "migliore": 0.13397765405887693,
+  "per_anno": {
+   "2021": 2.1734938150803744,
+   "2022": 0.15660491231542895,
+   "2023": 0.10875131598545473,
+   "2024": 0.621765639468457
+  },
+  "clima": {
+   "rialzo_oltre_5": {
+    "settimane": 52,
+    "media": 0.01956139554877692
+   },
+   "ribasso_oltre_5": {
+    "settimane": 40,
+    "media": 0.005036936390177552
+   },
+   "laterale": {
+    "settimane": 116,
+    "media": 0.0069037550975141896
+   }
+  },
+  "interruttore": {
+   "R1": 0.012707842993780987,
+   "R0": 0.0057775571354332375
+  }
+ },
+ "g1": {
+  "settimane": 208,
+  "composto": 6.355397243645244,
+  "annuo": 0.6468404784105921,
+  "sharpe": 1.8353203022802305,
+  "sortino": 3.644598724211238,
+  "discesa": -0.28750519322105517,
+  "discesa_dal": "2023-11-20",
+  "discesa_fondo": "2024-03-25",
+  "durata_settimane_fino_al_recupero": 47,
+  "recuperata": true,
+  "quota_5_settimane_migliori": 0.3034750217306133,
+  "quota_3_mesi_migliori": 0.4066421660600187,
+  "settimane_negative": 87,
+  "peggiore": -0.0745929080365633,
+  "migliore": 0.1492273878708476,
+  "per_anno": {
+   "2021": 1.7807618067301374,
+   "2022": 0.3285233178918432,
+   "2023": 0.05024437052678321,
+   "2024": 0.8957575709075722
+  },
+  "clima": {
+   "rialzo_oltre_5": {
+    "settimane": 52,
+    "media": 0.006688779690299935
+   },
+   "ribasso_oltre_5": {
+    "settimane": 40,
+    "media": 0.023722852018145685
+   },
+   "laterale": {
+    "settimane": 116,
+    "media": 0.00757398417096515
+   }
+  },
+  "interruttore": {
+   "R1": 0.012914287354112288,
+   "R0": 0.007238076451868128
+  }
+ },
+ "rif": {
+  "settimane": 208,
+  "composto": 5.350170433451345,
+  "annuo": 0.5874364398834875,
+  "sharpe": 1.954033155635108,
+  "sortino": 3.954804834435299,
+  "discesa": -0.1676307625469018,
+  "discesa_dal": "2023-11-20",
+  "discesa_fondo": "2024-01-08",
+  "durata_settimane_fino_al_recupero": 36,
+  "recuperata": true,
+  "quota_5_settimane_migliori": 0.2953034234742565,
+  "quota_3_mesi_migliori": 0.4000274918157217,
+  "settimane_negative": 90,
+  "peggiore": -0.07609008986458544,
+  "migliore": 0.1436410224968478,
+  "per_anno": {
+   "2021": 1.4319382173961186,
+   "2022": 0.04729769865575317,
+   "2023": 0.27144414894071844,
+   "2024": 0.9609449741757541
+  },
+  "clima": {
+   "rialzo_oltre_5": {
+    "settimane": 52,
+    "media": 0.027617077820965306
+   },
+   "ribasso_oltre_5": {
+    "settimane": 40,
+    "media": -0.003193310362096273
+   },
+   "laterale": {
+    "settimane": 116,
+    "media": 0.005805166781565892
+   }
+  },
+  "interruttore": {
+   "R1": 0.01161564004598496,
+   "R0": 0.006790105038241813
+  }
+ },
+ "g1_settimane_dai_giorni_diff_max": 0.006045136058295077,
+ "giorni": {
+  "g1_sotto_5": 4,
+  "207A_sotto_5": 92,
+  "miscela_sotto_5": 2,
+  "miscela_peggiore": -0.059083547227894766,
+  "g1_peggiore": -0.0850486878830435,
+  "giorni": 1458,
+  "miscela_peggiore_data": "2021-01-30"
+ }
+}

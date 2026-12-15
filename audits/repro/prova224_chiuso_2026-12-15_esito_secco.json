@@ -1,0 +1,25 @@
+{
+ "ritorno": 0,
+ "differenze": {
+  "207A_netto_contro_settimane_A": 9.996344030316351e-17,
+  "207A_netto_mercato_contro_conto_A": 9.920449878242366e-17,
+  "miscela_contro_file_224": 1.1275702593849246e-16
+ },
+ "impronta": "43704f62480f0686",
+ "impronta_committata": "43704f62480f0686",
+ "criterio_uguale_al_committato": true,
+ "quote_buchi": {
+  "lunedi": 208,
+  "lunedi_interruttore_acceso": 118,
+  "monete_universo_media": 92.77884615384616,
+  "lunedi_con_monete_escluse_per_buchi": 26,
+  "lunedi_acceso_con_monete_escluse": 4,
+  "monete_escluse_media_nei_lunedi_con_esclusioni": 23.884615384615383,
+  "monete_escluse_massimo": 38,
+  "lunedi_acceso_con_oltre_10pc_escluse": 3,
+  "lunedi_acceso_con_meno_di_20_ammesse": 0,
+  "monete_ammesse_media_con_interruttore": 89.40677966101696,
+  "giorni_con_buco_comune_30pc": [],
+  "giorni_con_buco_comune_30pc_numero": 0
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "lunedi": [
+  {
+   "lunedi": "2021-01-04",
+   "diff_max_pesi": 0.0,
+   "monete": 6,
+   "interruttore": true
+  },
+  {
+   "lunedi": "2021-02-08",
+   "diff_max_pesi": 0.0,
+   "monete": 11,
+   "interruttore": true
+  },
+  {
+   "lunedi": "2021-09-13",
+   "diff_max_pesi": 0.0,
+   "monete": 26,
+   "interruttore": true
+  },
+  {
+   "lunedi": "2021-10-11",
+   "diff_max_pesi": 0.0,
+   "monete": 24,
+   "interruttore": true
+  },
+  {
+   "lunedi": "2023-01-16",
+   "diff_max_pesi": 0.0,
+   "monete": 20,
+   "interruttore": true
+  },
+  {
+   "lunedi": "2023-04-10",
+   "diff_max_pesi": 0.0,
+   "monete": 27,
+   "interruttore": true
+  },
+  {
+   "lunedi": "2023-08-14",
+   "diff_max_pesi": 0.0,
+   "monete": 25,
+   "interruttore": true
+  },
+  {
+   "lunedi": "2023-12-18",
+   "diff_max_pesi": 0.0,
+   "monete": 28,
+   "interruttore": true
+  },
+  {
+   "lunedi": "2024-01-01",
+   "diff_max_pesi": 0.0,
+   "monete": 28,
+   "interruttore": true
+  },
+  {
+   "lunedi": "2024-04-01",
+   "diff_max_pesi": 0.0,
+   "monete": 32,
+   "interruttore": true
+  },
+  {
+   "lunedi": "2024-07-22",
+   "diff_max_pesi": 0.0,
+   "monete": 20,
+   "interruttore": true
+  },
+  {
+   "lunedi": "2024-12-23",
+   "diff_max_pesi": 0.0,
+   "monete": 26,
+   "interruttore": true
+  }
+ ]
+}

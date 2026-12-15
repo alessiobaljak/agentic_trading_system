@@ -1,0 +1,61 @@
+{
+ "blocco_4": {
+  "contro_rif_btc": {
+   "media": 0.027743411874383155,
+   "dev": 0.22440819002996418,
+   "p_sotto_zero": 0.4474
+  },
+  "contro_btc_interruttore": {
+   "media": 0.021913902180288075,
+   "dev": 0.154938101192068,
+   "p_sotto_zero": 0.4438
+  },
+  "contro_g1": {
+   "media": 0.1467668402311313,
+   "dev": 0.25711387825611326,
+   "p_sotto_0_10": 0.431,
+   "p_sotto_zero": 0.2884
+  }
+ },
+ "blocco_8": {
+  "contro_rif_btc": {
+   "media": 0.02130146388441929,
+   "dev": 0.23312432952507706,
+   "p_sotto_zero": 0.4552
+  },
+  "contro_btc_interruttore": {
+   "media": 0.01752609283620303,
+   "dev": 0.15283074503915137,
+   "p_sotto_zero": 0.4454
+  },
+  "contro_g1": {
+   "media": 0.14573687214158912,
+   "dev": 0.24834462059265294,
+   "p_sotto_0_10": 0.4254,
+   "p_sotto_zero": 0.2814
+  }
+ },
+ "blocco_13": {
+  "contro_rif_btc": {
+   "media": 0.01764046387686771,
+   "dev": 0.24545305446716872,
+   "p_sotto_zero": 0.4592
+  },
+  "contro_btc_interruttore": {
+   "media": 0.014632606610443457,
+   "dev": 0.15135626772645142,
+   "p_sotto_zero": 0.4456
+  },
+  "contro_g1": {
+   "media": 0.14106582615041133,
+   "dev": 0.23512862635366086,
+   "p_sotto_0_10": 0.434,
+   "p_sotto_zero": 0.2778
+  }
+ },
+ "vero": {
+  "contro_rif_btc": 0.03757312231117127,
+  "contro_btc_interruttore": 0.030336182272299395,
+  "contro_g1": 0.15628597566604885
+ }
+}
