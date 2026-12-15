@@ -1,0 +1,105 @@
+"""Paper 60-61: periodo chiuso (nessuna riga di rendimento prima del 16/12/2026) e idempotenza, su dati finti."""
+import filecmp
+import shutil
+from datetime import datetime
+
+import numpy as np
+import pandas as pd
+import pytest
+
+from stock.paper import aggiorna as A
+from stock.ricerca import vault
+
+
+def _dati(fine="2027-02-26", dff_fino=None, seme=3):
+    giorni = [d for d in pd.bdate_range("2025-06-02", fine) if d.date() not in A.FESTIVI]
+    idx = pd.DatetimeIndex(giorni)
+    rng = np.random.default_rng(seme)
+    out = {}
+    for k, s in enumerate(A.SIMBOLI):
+        r = rng.normal(0.0003, 0.01 + 0.002 * k, len(idx))
+        c = 100 * np.cumprod(1 + r)
+        o = c * (1 + rng.normal(0, 0.003, len(idx)))
+        out[s] = pd.DataFrame({"Open": o, "Close": c * 1.01, "AdjClose": c}, index=idx)
+    cal = pd.date_range("2025-06-01", dff_fino or fine)
+    out["DFF"] = pd.Series(4.0, index=cal)
+    out["DTB3"] = pd.Series(3.8, index=cal)
+    return out
+
+
+def _ora(g, h=17, m=0):
+    return datetime(*map(int, g.split("-")), h, m, tzinfo=A.NY)
+
+
+def test_guardia_rifiuta_partenza_prima_del_16_dicembre():
+    d = A.prepara(_dati(), _ora("2027-02-26"))
+    with pytest.raises(vault.PeriodoChiuso):
+        A.linea_60(d["SPY"], d["DFF"], d["DTB3"], A.P60.VARIANTI[1], pd.Timestamp("2026-11-13"))
+    with pytest.raises(vault.PeriodoChiuso):
+        A.linea_61(d["SPY"], d["fondi"], d["DFF"], A.P61.VARIANTI[1], pd.Timestamp("2026-11-30"))
+    with pytest.raises(vault.PeriodoChiuso):
+        A.controlla_righe([{"data": "2026-12-15", "linea": "60-V1", "tipo": "giorno"}])
+
+
+def test_nessuna_riga_prima_del_16_dicembre(tmp_path):
+    A.aggiorna(_dati(), tmp_path, _ora("2027-01-29"))
+    f = pd.read_csv(tmp_path / A.NOME_CSV, parse_dates=["data"])
+    assert len(f) and f["data"].min() == A.INIZIO
+    g = f[f["tipo"] == "giorno"]
+    assert (g["data"] >= A.INIZIO).all()
+    assert g.loc[g["linea"].str.startswith("60"), "data"].min() == pd.Timestamp("2026-12-17")   # apertura-apertura: prima riga il giorno dopo
+    assert g.loc[g["linea"].str.startswith("61"), "data"].min() == A.INIZIO
+    assert set(f["linea"]) == set(A.LINEE)
+    assert (f[f["tipo"] == "partenza"]["valore"] == 100).all()
+
+
+def test_rendimenti_non_dipendono_dai_giorni_prima_della_partenza_se_non_per_i_segnali(tmp_path):
+    """Il motore non usa rendimenti di strategia prima del 16/12/2026: con il segnale fisso, i prezzi prima del 15/12 non entrano nei conti."""
+    d = A.prepara(_dati(), _ora("2027-01-29"))
+    _, _, df = A.linea_60(d["SPY"], d["DFF"], d["DTB3"], A.P60.VARIANTI[1])
+    assert df.index.min() == pd.Timestamp("2026-12-17")
+    _, _, _, _, df61 = A.linea_61(d["SPY"], d["fondi"], d["DFF"], A.P61.VARIANTI[1])
+    assert df61.index.min() == A.INIZIO
+
+
+def test_idempotente_e_solo_in_coda(tmp_path):
+    dati = _dati()
+    A.aggiorna(dati, tmp_path, _ora("2026-12-15", 15, 0))          # la seduta del 15/12 non e' chiusa: solo l'intestazione
+    assert len(pd.read_csv(tmp_path / A.NOME_CSV)) == 0
+    A.aggiorna(dati, tmp_path, _ora("2026-12-15", 17, 0))          # chiusa: solo le quote di partenza
+    f = pd.read_csv(tmp_path / A.NOME_CSV)
+    assert len(f) == len(A.LINEE) and (f["tipo"] == "partenza").all()
+    A.aggiorna(dati, tmp_path, _ora("2026-12-22"))
+    copia = tmp_path / "copia.csv"
+    shutil.copy(tmp_path / A.NOME_CSV, copia)
+    out = A.aggiorna(dati, tmp_path, _ora("2026-12-22"))           # stesso giorno: niente di nuovo
+    assert out["nuove"] == 0 and not out["avvisi"] and filecmp.cmp(copia, tmp_path / A.NOME_CSV, shallow=False)
+    A.aggiorna(dati, tmp_path, _ora("2027-01-15"))
+    vecchio = copia.read_text(encoding="utf-8")
+    nuovo = (tmp_path / A.NOME_CSV).read_text(encoding="utf-8")
+    assert nuovo.startswith(vecchio) and len(nuovo) > len(vecchio)
+    # una corsa sola fino al 15/01 da' lo stesso file
+    altro = tmp_path / "altro"
+    altro.mkdir()
+    A.aggiorna(dati, altro, _ora("2027-01-15"))
+    a = pd.read_csv(altro / A.NOME_CSV).sort_values(["data", "linea", "tipo"]).reset_index(drop=True)
+    b = pd.read_csv(tmp_path / A.NOME_CSV).sort_values(["data", "linea", "tipo"]).reset_index(drop=True)
+    pd.testing.assert_frame_equal(a, b)
+    # il valore e' la catena dei rendimenti netti
+    for n, g in b.groupby("linea"):
+        g = g.sort_values(["data", "tipo"], key=lambda s: s if s.name == "data" else (s != "partenza"))
+        r = g["rendimento_netto"].fillna(0.0)
+        assert np.isclose(g["valore"].iloc[-1], 100 * np.prod(1 + r), rtol=1e-6)
+
+
+def test_attende_il_tasso(tmp_path):
+    """Senza il DFF del giorno prima la riga non si scrive (si aspetta il giro dopo): cosi' una riga scritta non cambia piu'."""
+    A.aggiorna(_dati(dff_fino="2026-12-18"), tmp_path, _ora("2026-12-23"))
+    f = pd.read_csv(tmp_path / A.NOME_CSV, parse_dates=["data"])
+    assert f["data"].max() == pd.Timestamp("2026-12-18")    # il 21/12 chiede il DFF del 20/12, che non c'e'
+
+
+def test_stato_al_massimo_30_righe(tmp_path):
+    out = A.aggiorna(_dati(), tmp_path, _ora("2027-01-29"))
+    assert len(out["stato"].splitlines()) <= 30
+    assert "2026-12-15" not in (tmp_path / A.NOME_CSV).read_text(encoding="utf-8")

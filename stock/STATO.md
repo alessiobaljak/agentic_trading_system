@@ -101,3 +101,8 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 * **Deciso dal proprietario il 15 dicembre**: «sì, misura il guadagno al netto degli interessi». Fatto: `esame(x, confronto, contanti=...)`
   in `ricerca/prova_001/esame.py` e `ricerca/contanti.py` (buoni a 3 mesi, tasso del giorno prima); obbligatorio dalla prova 69 per
   strategia e confronto; test `ricerca/test_contanti_esame.py`.
+
+## Paper a tavolino delle prove 60 e 61 (deciso dal proprietario il 15 dicembre: «60 e 61 paper»)
+* `paper/` (README, `aggiorna.py`, test di parità con le prove e sul periodo chiuso): linee 60-V1, 60-V5, 61-V1, 61-V2 più lo SPY, da 100,
+  dal 16 dicembre 2026. Nessun ordine, nessun conto. Si aggiorna con `python3 -m stock.paper.aggiorna` dopo la chiusura di New York.
+* Le prove non avevano passato l'esame (probabilità di battere lo SPY 0,50-0,61): il paper è per scelta del proprietario.

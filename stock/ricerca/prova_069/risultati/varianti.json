@@ -1,0 +1,2753 @@
+[
+ {
+  "variante": "V1",
+  "giorni": 2264,
+  "operazioni": 239,
+  "put": 239,
+  "leap": 0,
+  "assegnate": 22,
+  "chiuse_50": 215,
+  "quota_assegnate": 0.09205020920502092,
+  "rend_medio_per_put_su_garanzia": 0.030160121094132776,
+  "sharpe": 0.916558910191014,
+  "sharpe_totale": 1.0046379631962412,
+  "annuo_composto_conto": 0.21957514163866332,
+  "annuo_composto_oltre": 0.19587175295785064,
+  "annuo_somma_oltre": 0.20419118408557924,
+  "discesa_max": -0.4429284220721693,
+  "discesa_max_oltre": -0.44332898988572633,
+  "giorni_sott_acqua": 1273,
+  "marzo2020": {
+   "rendimento": -0.3656511942769446,
+   "discesa_max": -0.44080879059171996,
+   "assegnate": 2,
+   "perdita_assegnate_dollari": -84222.73746375905,
+   "perdita_assegnate_su_conto": -0.3374757563931446,
+   "put_toccate": 5,
+   "titolo_tenuto": -0.6540304769648065,
+   "titolo_discesa": -0.7430774946148424
+  },
+  "anno2022": {
+   "rendimento": -0.23636093523997093,
+   "per_mese": {
+    "1": -0.07761847008470857,
+    "2": -0.008827202934574951,
+    "3": 0.019691314431276474,
+    "4": -0.08767469696515628,
+    "5": 0.08372506998548035,
+    "6": -0.14644762860792504,
+    "7": 0.034053179965624514,
+    "8": -0.08079251668311982,
+    "9": -0.06026458220180697,
+    "10": -0.006195830039482875,
+    "11": 0.06737690386135209,
+    "12": 0.024424117776039367
+   },
+   "discesa_max": -0.38339748068261914,
+   "assegnate": 11,
+   "perdita_assegnate_dollari": -186171.85205675685,
+   "perdita_assegnate_su_conto": -0.5208479138650117,
+   "titolo_tenuto": -0.8201605988760696,
+   "titolo_discesa": -0.8547119368253709
+  },
+  "per_anno_composto": {
+   "2016": 0.20323957066101572,
+   "2017": 0.08103822631391377,
+   "2018": 0.2960171177191524,
+   "2019": 0.37057507360901765,
+   "2020": 0.11258115157082882,
+   "2021": 0.31432238500744925,
+   "2022": -0.25159035899213256,
+   "2023": 0.4721164681867782,
+   "2024": 0.34000527956734294
+  },
+  "per_anno_somma": {
+   "2016": 0.18826384358551046,
+   "2017": 0.07889095095089228,
+   "2018": 0.27453649897576304,
+   "2019": 0.3222421095008671,
+   "2020": 0.17854900681826277,
+   "2021": 0.29114612039660936,
+   "2022": -0.22133286821331852,
+   "2023": 0.4024716411003943,
+   "2024": 0.32272210016615865
+  },
+  "t_robusto": 2.7472509014898128,
+  "t_senza_tetto": 2.966059155567148,
+  "giorni_efficaci_tetto": 2264,
+  "prob_sconto7": 0.9648839569472575,
+  "prob_altri_N": {
+   "N=6": 0.9685152149364541,
+   "N=71": 0.8912217613662085
+  },
+  "prob_senza_sconto": 0.9952662738797494,
+  "prob_battere_titolo": 0.6279514132373328,
+  "prob_battere_spy": 0.6970294256271891,
+  "sharpe_titolo": 0.8012488504876271,
+  "annuo_composto_titolo": 0.37204551933156194,
+  "discesa_titolo": -0.856586316196989,
+  "sharpe_spy": 0.7343292732497151,
+  "annuo_composto_spy": 0.12188975172658845,
+  "titolo_stessa_esposizione": {
+   "esposizione_media": 0.279282953917524,
+   "annuo_somma_oltre": 0.17259888580400704,
+   "discesa": -0.35945258282940495,
+   "sharpe": 0.801248850487627
+  },
+  "quota_tempo_con_posizione": 0.6307420494699647,
+  "quota_tempo_con_garanzia": 0.6298586572438163,
+  "anni_non_positivi": [
+   2022
+  ],
+  "correlazione_spy": 0.7227493919629939,
+  "operazioni_per_anno_titolo": {
+   "2016": {
+    "TQQQ": 3,
+    "SOXL": 13
+   },
+   "2017": {
+    "SOXL": 8
+   },
+   "2018": {
+    "TQQQ": 3,
+    "SOXL": 19
+   },
+   "2019": {
+    "SOXL": 25,
+    "TQQQ": 1
+   },
+   "2020": {
+    "SOXL": 25,
+    "TQQQ": 8
+   },
+   "2021": {
+    "TQQQ": 6,
+    "SOXL": 22
+   },
+   "2022": {
+    "SOXL": 34,
+    "TQQQ": 2
+   },
+   "2023": {
+    "SOXL": 32,
+    "TQQQ": 2
+   },
+   "2024": {
+    "SOXL": 36
+   }
+  },
+  "serie_vittorie": {
+   "operazioni_chiuse": 238,
+   "peggiore_perdita_dollari": -69881.15712955433,
+   "peggiore_data": "2024-08-12",
+   "peggiore_titolo": "SOXL",
+   "peggiore_tipo": "put",
+   "serie_vinte_piu_lunga_prima": 42,
+   "vinte_subito_prima": 42,
+   "operazioni_prima_della_peggiore": 221
+  },
+  "motivi": [
+   "anni non positivi 2022",
+   "t robusto 2.75 sotto 3",
+   "non batte il titolo tenuto (probabilita' 0.63)",
+   "non batte lo SPY (probabilita' 0.70)"
+  ],
+  "passa": false
+ },
+ {
+  "variante": "V2",
+  "giorni": 2264,
+  "operazioni": 238,
+  "put": 237,
+  "leap": 1,
+  "assegnate": 23,
+  "chiuse_50": 212,
+  "quota_assegnate": 0.0970464135021097,
+  "rend_medio_per_put_su_garanzia": 0.030153698955085424,
+  "sharpe": 0.837905928389352,
+  "sharpe_totale": 0.9222193237966495,
+  "annuo_composto_conto": 0.20567773608794293,
+  "annuo_composto_oltre": 0.1822427511187501,
+  "annuo_somma_oltre": 0.19504380862390733,
+  "discesa_max": -0.4429284220721693,
+  "discesa_max_oltre": -0.4476755062080263,
+  "giorni_sott_acqua": 1297,
+  "marzo2020": {
+   "rendimento": -0.3656511942769446,
+   "discesa_max": -0.44080879059171996,
+   "assegnate": 2,
+   "perdita_assegnate_dollari": -84222.73746375905,
+   "perdita_assegnate_su_conto": -0.3374757563931446,
+   "put_toccate": 5,
+   "titolo_tenuto": -0.6540304769648065,
+   "titolo_discesa": -0.7430774946148424
+  },
+  "anno2022": {
+   "rendimento": -0.31179533960590067,
+   "per_mese": {
+    "1": -0.07761847008470857,
+    "2": -0.008827202934574951,
+    "3": 0.019691314431276474,
+    "4": -0.08767469696515628,
+    "5": 0.09524828889929138,
+    "6": -0.1923934097908897,
+    "7": 0.06655122472521136,
+    "8": -0.11359081096730872,
+    "9": -0.10307767949934754,
+    "10": -0.013630590312676327,
+    "11": 0.09623882372119197,
+    "12": -0.002274239359707053
+   },
+   "discesa_max": -0.4413147750933145,
+   "assegnate": 12,
+   "perdita_assegnate_dollari": -179646.94622761803,
+   "perdita_assegnate_su_conto": -0.5025933627514709,
+   "titolo_tenuto": -0.8201605988760696,
+   "titolo_discesa": -0.8547119368253709
+  },
+  "per_anno_composto": {
+   "2016": 0.20323957066101572,
+   "2017": 0.08103822631391377,
+   "2018": 0.2960171177191524,
+   "2019": 0.37057507360901765,
+   "2020": 0.11258115157082882,
+   "2021": 0.31432238500744925,
+   "2022": -0.3255290370646673,
+   "2023": 0.47365482632228817,
+   "2024": 0.34000527956734383
+  },
+  "per_anno_somma": {
+   "2016": 0.18826384358551046,
+   "2017": 0.07889095095089228,
+   "2018": 0.27453649897576304,
+   "2019": 0.3222421095008671,
+   "2020": 0.17854900681826277,
+   "2021": 0.29114612039660936,
+   "2022": -0.30580704846544055,
+   "2023": 0.4044450858926241,
+   "2024": 0.3227221001661589
+  },
+  "t_robusto": 2.5115001245818167,
+  "t_senza_tetto": 2.6971085681480687,
+  "giorni_efficaci_tetto": 2264,
+  "prob_sconto7": 0.9451310115439564,
+  "prob_altri_N": {
+   "N=6": 0.9503981023054032,
+   "N=71": 0.8456104283620818
+  },
+  "prob_senza_sconto": 0.9915619837325838,
+  "prob_battere_titolo": 0.5416265770435604,
+  "prob_battere_spy": 0.6161414251909849,
+  "sharpe_titolo": 0.8012488504876271,
+  "annuo_composto_titolo": 0.37204551933156194,
+  "discesa_titolo": -0.856586316196989,
+  "sharpe_spy": 0.7343292732497151,
+  "annuo_composto_spy": 0.12188975172658845,
+  "titolo_stessa_esposizione": {
+   "esposizione_media": 0.2777370985419909,
+   "annuo_somma_oltre": 0.17164353599948604,
+   "discesa": -0.35773649685614695,
+   "sharpe": 0.8012488504876267
+  },
+  "quota_tempo_con_posizione": 0.642226148409894,
+  "quota_tempo_con_garanzia": 0.6285335689045937,
+  "anni_non_positivi": [
+   2022
+  ],
+  "correlazione_spy": 0.7357507573324082,
+  "operazioni_per_anno_titolo": {
+   "2016": {
+    "TQQQ": 3,
+    "SOXL": 13
+   },
+   "2017": {
+    "SOXL": 8
+   },
+   "2018": {
+    "TQQQ": 3,
+    "SOXL": 19
+   },
+   "2019": {
+    "SOXL": 25,
+    "TQQQ": 1
+   },
+   "2020": {
+    "SOXL": 25,
+    "TQQQ": 8
+   },
+   "2021": {
+    "TQQQ": 6,
+    "SOXL": 22
+   },
+   "2022": {
+    "SOXL": 33,
+    "TQQQ": 2
+   },
+   "2023": {
+    "SOXL": 31,
+    "TQQQ": 2
+   },
+   "2024": {
+    "SOXL": 36
+   }
+  },
+  "serie_vittorie": {
+   "operazioni_chiuse": 237,
+   "peggiore_perdita_dollari": -63043.917513551874,
+   "peggiore_data": "2024-08-12",
+   "peggiore_titolo": "SOXL",
+   "peggiore_tipo": "put",
+   "serie_vinte_piu_lunga_prima": 42,
+   "vinte_subito_prima": 42,
+   "operazioni_prima_della_peggiore": 220
+  },
+  "motivi": [
+   "anni non positivi 2022",
+   "t robusto 2.51 sotto 3",
+   "non batte il titolo tenuto (probabilita' 0.54)",
+   "non batte lo SPY (probabilita' 0.62)"
+  ],
+  "passa": false
+ },
+ {
+  "variante": "V3",
+  "giorni": 2264,
+  "operazioni": 233,
+  "put": 233,
+  "leap": 0,
+  "assegnate": 24,
+  "chiuse_50": 207,
+  "quota_assegnate": 0.10300429184549356,
+  "rend_medio_per_put_su_garanzia": 0.029174324022798157,
+  "sharpe": 0.8648837911239258,
+  "sharpe_totale": 0.9514717794712843,
+  "annuo_composto_conto": 0.20855637186485887,
+  "annuo_composto_oltre": 0.1850667042914118,
+  "annuo_somma_oltre": 0.19599587677030225,
+  "discesa_max": -0.44292842207216976,
+  "discesa_max_oltre": -0.44332898988572667,
+  "giorni_sott_acqua": 1246,
+  "marzo2020": {
+   "rendimento": -0.3656511942769447,
+   "discesa_max": -0.4408087905917204,
+   "assegnate": 2,
+   "perdita_assegnate_dollari": -76907.71561293423,
+   "perdita_assegnate_su_conto": -0.33747575639314453,
+   "put_toccate": 5,
+   "titolo_tenuto": -0.7093419236079153,
+   "titolo_discesa": -0.7972543352601157
+  },
+  "anno2022": {
+   "rendimento": -0.24072522745746405,
+   "per_mese": {
+    "1": -0.07761847008470824,
+    "2": -0.008827202934575062,
+    "3": 0.019691314431275808,
+    "4": -0.08767469696515606,
+    "5": 0.08372506998548035,
+    "6": -0.1464476286079247,
+    "7": 0.03405317996562429,
+    "8": -0.0891935544509268,
+    "9": -0.05402534589505148,
+    "10": -0.007613861781030518,
+    "11": 0.06552172942793377,
+    "12": 0.02442411777603959
+   },
+   "discesa_max": -0.3871847993044859,
+   "assegnate": 12,
+   "perdita_assegnate_dollari": -170014.2828963781,
+   "perdita_assegnate_su_conto": -0.5212297759003789,
+   "titolo_tenuto": -0.8578150272018821,
+   "titolo_discesa": -0.9038834951456312
+  },
+  "per_anno_composto": {
+   "2016": 0.17399271260336024,
+   "2017": 0.08103822631391377,
+   "2018": 0.20238059536987008,
+   "2019": 0.3825998137041535,
+   "2020": 0.10229243958356982,
+   "2021": 0.32571224535174625,
+   "2022": -0.2558681128971749,
+   "2023": 0.49543389597824716,
+   "2024": 0.3400052795673414
+  },
+  "per_anno_somma": {
+   "2016": 0.16207260715851496,
+   "2017": 0.07889095095089238,
+   "2018": 0.20457185616588944,
+   "2019": 0.33131573925958996,
+   "2020": 0.16876918124799115,
+   "2021": 0.3032422404604216,
+   "2022": -0.22659597361618222,
+   "2023": 0.4187424392332463,
+   "2024": 0.3227221001661581
+  },
+  "t_robusto": 2.5923623112822662,
+  "t_senza_tetto": 2.7998946341039774,
+  "giorni_efficaci_tetto": 2264,
+  "prob_sconto7": 0.9525388406402685,
+  "prob_altri_N": {
+   "N=6": 0.9572067433493858,
+   "N=71": 0.8622738005535897
+  },
+  "prob_senza_sconto": 0.9929955106568199,
+  "prob_battere_titolo": 0.5932128731498246,
+  "prob_battere_spy": 0.6446402766461191,
+  "sharpe_titolo": 0.7818752335784955,
+  "annuo_composto_titolo": 0.3335394481043026,
+  "discesa_titolo": -0.905055487053021,
+  "sharpe_spy": 0.7343292732497151,
+  "annuo_composto_spy": 0.12188975172658845,
+  "titolo_stessa_esposizione": {
+   "esposizione_media": 0.27957634437317985,
+   "annuo_somma_oltre": 0.20567710976598502,
+   "discesa": -0.40727476582146716,
+   "sharpe": 0.7818752335784958
+  },
+  "quota_tempo_con_posizione": 0.6179328621908127,
+  "quota_tempo_con_garanzia": 0.6170494699646644,
+  "anni_non_positivi": [
+   2022
+  ],
+  "correlazione_spy": 0.7070342596508224,
+  "operazioni_per_anno_titolo": {
+   "2016": {
+    "SOXL": 13
+   },
+   "2017": {
+    "SOXL": 8
+   },
+   "2018": {
+    "SOXL": 22
+   },
+   "2019": {
+    "SOXL": 26
+   },
+   "2020": {
+    "SOXL": 32
+   },
+   "2021": {
+    "SOXL": 26
+   },
+   "2022": {
+    "SOXL": 36
+   },
+   "2023": {
+    "SOXL": 34
+   },
+   "2024": {
+    "SOXL": 36
+   }
+  },
+  "serie_vittorie": {
+   "operazioni_chiuse": 232,
+   "peggiore_perdita_dollari": -64409.183338323055,
+   "peggiore_data": "2024-08-12",
+   "peggiore_titolo": "SOXL",
+   "peggiore_tipo": "put",
+   "serie_vinte_piu_lunga_prima": 42,
+   "vinte_subito_prima": 42,
+   "operazioni_prima_della_peggiore": 215
+  },
+  "motivi": [
+   "anni non positivi 2022",
+   "t robusto 2.59 sotto 3",
+   "non batte il titolo tenuto (probabilita' 0.59)",
+   "non batte lo SPY (probabilita' 0.64)"
+  ],
+  "passa": false
+ },
+ {
+  "variante": "V4",
+  "giorni": 2264,
+  "operazioni": 127,
+  "put": 127,
+  "leap": 0,
+  "assegnate": 16,
+  "chiuse_50": 111,
+  "quota_assegnate": 0.12598425196850394,
+  "rend_medio_per_put_su_garanzia": 0.01793664006723998,
+  "sharpe": 0.3898838112045771,
+  "sharpe_totale": 0.49706379755270885,
+  "annuo_composto_conto": 0.0768755376971999,
+  "annuo_composto_oltre": 0.05593138456174529,
+  "annuo_somma_oltre": 0.07146581062648209,
+  "discesa_max": -0.3079149059604558,
+  "discesa_max_oltre": -0.3082831116544982,
+  "giorni_sott_acqua": 1100,
+  "marzo2020": {
+   "rendimento": -0.19861741806346644,
+   "discesa_max": -0.3079149059604557,
+   "assegnate": 1,
+   "perdita_assegnate_dollari": -17014.84317892107,
+   "perdita_assegnate_su_conto": -0.12610795533033775,
+   "put_toccate": 4,
+   "titolo_tenuto": -0.5965447154471546,
+   "titolo_discesa": -0.6904463040446305
+  },
+  "anno2022": {
+   "rendimento": -0.22376974943162542,
+   "per_mese": {
+    "1": -0.01423581928492712,
+    "2": -0.0003433950361678706,
+    "3": 0.0014993431198169205,
+    "4": -0.1376254919422446,
+    "5": -0.0035430167269020485,
+    "6": -0.07601103742445448,
+    "7": 0.06621651026344666,
+    "8": -0.027670306260579314,
+    "9": -0.08280584987636419,
+    "10": 0.06239130498702883,
+    "11": 0.03629090907856636,
+    "12": -0.05374464780021737
+   },
+   "discesa_max": -0.27985275167333457,
+   "assegnate": 10,
+   "perdita_assegnate_dollari": -68953.9042052962,
+   "perdita_assegnate_su_conto": -0.37311733088700716,
+   "titolo_tenuto": -0.7919672919672924,
+   "titolo_discesa": -0.8111266947171579
+  },
+  "per_anno_composto": {
+   "2016": 0.0684954922487464,
+   "2017": -5.551115123125783e-15,
+   "2018": 0.07717710337907357,
+   "2019": 0.1103013388138494,
+   "2020": 0.15223951103159994,
+   "2021": 0.18629720549397044,
+   "2022": -0.2392528558316841,
+   "2023": 0.1665309331669922,
+   "2024": 0.051895463491869576
+  },
+  "per_anno_somma": {
+   "2016": 0.06866650424452263,
+   "2017": -1.7894276309097596e-16,
+   "2018": 0.08505374531219959,
+   "2019": 0.10792341867539172,
+   "2020": 0.21038564708434637,
+   "2021": 0.1820274319011376,
+   "2022": -0.22061989955648745,
+   "2023": 0.15772690918879276,
+   "2024": 0.05077313710011451
+  },
+  "t_robusto": 1.1686195397793206,
+  "t_senza_tetto": 1.651947459850778,
+  "giorni_efficaci_tetto": 2264,
+  "prob_sconto7": 0.6296864947727268,
+  "prob_altri_N": {
+   "N=6": 0.6486932807434419,
+   "N=71": 0.3946306140903232
+  },
+  "prob_senza_sconto": 0.8736353566785955,
+  "prob_battere_titolo": 0.11941974108906706,
+  "prob_battere_spy": 0.15614000884154278,
+  "sharpe_titolo": 0.791407827454962,
+  "annuo_composto_titolo": 0.3502593106916212,
+  "discesa_titolo": -0.8175660419959364,
+  "sharpe_spy": 0.7343292732497151,
+  "annuo_composto_spy": 0.12188975172658845,
+  "titolo_stessa_esposizione": {
+   "esposizione_media": 0.1366193090402768,
+   "annuo_somma_oltre": 0.07103364152776113,
+   "discesa": -0.16307046704004868,
+   "sharpe": 0.7914078274549621
+  },
+  "quota_tempo_con_posizione": 0.3122791519434629,
+  "quota_tempo_con_garanzia": 0.3118374558303887,
+  "anni_non_positivi": [
+   2017,
+   2022
+  ],
+  "correlazione_spy": 0.7402794819838869,
+  "operazioni_per_anno_titolo": {
+   "2016": {
+    "TQQQ": 7
+   },
+   "2018": {
+    "TQQQ": 12
+   },
+   "2019": {
+    "TQQQ": 8
+   },
+   "2020": {
+    "TQQQ": 30
+   },
+   "2021": {
+    "TQQQ": 19
+   },
+   "2022": {
+    "TQQQ": 36
+   },
+   "2023": {
+    "TQQQ": 10
+   },
+   "2024": {
+    "TQQQ": 5
+   }
+  },
+  "serie_vittorie": {
+   "operazioni_chiuse": 127,
+   "peggiore_perdita_dollari": -17014.84317892107,
+   "peggiore_data": "2020-03-30",
+   "peggiore_titolo": "TQQQ",
+   "peggiore_tipo": "put",
+   "serie_vinte_piu_lunga_prima": 17,
+   "vinte_subito_prima": 9,
+   "operazioni_prima_della_peggiore": 27
+  },
+  "motivi": [
+   "anni non positivi 2017,2022",
+   "t robusto 1.17 sotto 3",
+   "probabilita' con sconto N=7 0.63 sotto 0,80",
+   "non batte il titolo tenuto (probabilita' 0.12)",
+   "non batte lo SPY (probabilita' 0.16)"
+  ],
+  "passa": false
+ },
+ {
+  "variante": "V5",
+  "giorni": 2264,
+  "operazioni": 221,
+  "put": 221,
+  "leap": 0,
+  "assegnate": 24,
+  "chiuse_50": 195,
+  "quota_assegnate": 0.1085972850678733,
+  "rend_medio_per_put_su_garanzia": 0.031077969254674098,
+  "sharpe": 0.8508020004726029,
+  "sharpe_totale": 0.9392585211619894,
+  "annuo_composto_conto": 0.20113583363626364,
+  "annuo_composto_oltre": 0.17778994956203542,
+  "annuo_somma_oltre": 0.1887310532466202,
+  "discesa_max": -0.44190053215915137,
+  "discesa_max_oltre": -0.4423018773000825,
+  "giorni_sott_acqua": 1246,
+  "marzo2020": {
+   "rendimento": -0.36490855036976866,
+   "discesa_max": -0.4397291234456264,
+   "assegnate": 2,
+   "perdita_assegnate_dollari": -79217.22722016637,
+   "perdita_assegnate_su_conto": -0.3377226570205287,
+   "put_toccate": 5,
+   "titolo_tenuto": -0.6540304769648065,
+   "titolo_discesa": -0.7430774946148424
+  },
+  "anno2022": {
+   "rendimento": -0.28083424160755976,
+   "per_mese": {
+    "1": -0.08022819041023499,
+    "2": -0.01086250634931396,
+    "3": 0.01690870830781388,
+    "4": -0.13184398909939088,
+    "5": 0.0795352943509906,
+    "6": -0.15105350496421321,
+    "7": 0.04069298404803123,
+    "8": -0.0828624520465141,
+    "9": -0.06465120869177288,
+    "10": -0.007193648973681688,
+    "11": 0.07666975363957618,
+    "12": 0.02380579717498743
+   },
+   "discesa_max": -0.42379722136218356,
+   "assegnate": 12,
+   "perdita_assegnate_dollari": -187749.7716106953,
+   "perdita_assegnate_su_conto": -0.556760991288421,
+   "titolo_tenuto": -0.8201605988760696,
+   "titolo_discesa": -0.8547119368253709
+  },
+  "per_anno_composto": {
+   "2016": 0.1916861145518025,
+   "2017": 0.04775257851780723,
+   "2018": 0.2639319632506001,
+   "2019": 0.37018948543226005,
+   "2020": 0.13836891802991347,
+   "2021": 0.2949081442895567,
+   "2022": -0.29517732851486145,
+   "2023": 0.4315709568525026,
+   "2024": 0.35251738086127626
+  },
+  "per_anno_somma": {
+   "2016": 0.178591122390306,
+   "2017": 0.047124118330979944,
+   "2018": 0.2504298508118414,
+   "2019": 0.32200408422429094,
+   "2020": 0.20080608827115748,
+   "2021": 0.27484205597484024,
+   "2022": -0.2799776634651375,
+   "2023": 0.37264120911780313,
+   "2024": 0.3313532501613401
+  },
+  "t_robusto": 2.5501542091828875,
+  "t_senza_tetto": 2.7133294904566303,
+  "giorni_efficaci_tetto": 2264,
+  "prob_sconto7": 0.9485735465097828,
+  "prob_altri_N": {
+   "N=6": 0.9535584328012379,
+   "N=71": 0.8534531096307145
+  },
+  "prob_senza_sconto": 0.9922141713413483,
+  "prob_battere_titolo": 0.5560168571010646,
+  "prob_battere_spy": 0.629726211443391,
+  "sharpe_titolo": 0.8012488504876271,
+  "annuo_composto_titolo": 0.37204551933156194,
+  "discesa_titolo": -0.856586316196989,
+  "sharpe_spy": 0.7343292732497151,
+  "annuo_composto_spy": 0.12188975172658845,
+  "titolo_stessa_esposizione": {
+   "esposizione_media": 0.2608919713474612,
+   "annuo_somma_oltre": 0.16123312553862698,
+   "discesa": -0.3388364127793412,
+   "sharpe": 0.8012488504876267
+  },
+  "quota_tempo_con_posizione": 0.5874558303886925,
+  "quota_tempo_con_garanzia": 0.5865724381625441,
+  "anni_non_positivi": [
+   2022
+  ],
+  "correlazione_spy": 0.7195749900983617,
+  "operazioni_per_anno_titolo": {
+   "2016": {
+    "TQQQ": 3,
+    "SOXL": 11
+   },
+   "2017": {
+    "SOXL": 4
+   },
+   "2018": {
+    "SOXL": 19,
+    "TQQQ": 2
+   },
+   "2019": {
+    "SOXL": 24
+   },
+   "2020": {
+    "SOXL": 25,
+    "TQQQ": 8
+   },
+   "2021": {
+    "TQQQ": 9,
+    "SOXL": 16
+   },
+   "2022": {
+    "SOXL": 34,
+    "TQQQ": 2
+   },
+   "2023": {
+    "SOXL": 27,
+    "TQQQ": 1
+   },
+   "2024": {
+    "SOXL": 36
+   }
+  },
+  "serie_vittorie": {
+   "operazioni_chiuse": 220,
+   "peggiore_perdita_dollari": -54074.10539163371,
+   "peggiore_data": "2024-08-12",
+   "peggiore_titolo": "SOXL",
+   "peggiore_tipo": "put",
+   "serie_vinte_piu_lunga_prima": 36,
+   "vinte_subito_prima": 36,
+   "operazioni_prima_della_peggiore": 203
+  },
+  "motivi": [
+   "anni non positivi 2022",
+   "t robusto 2.55 sotto 3",
+   "non batte il titolo tenuto (probabilita' 0.56)",
+   "non batte lo SPY (probabilita' 0.63)"
+  ],
+  "passa": false
+ },
+ {
+  "variante": "V6",
+  "giorni": 2264,
+  "operazioni": 107,
+  "put": 107,
+  "leap": 0,
+  "assegnate": 13,
+  "chiuse_50": 94,
+  "quota_assegnate": 0.12149532710280374,
+  "rend_medio_per_put_su_garanzia": 0.016984466079404844,
+  "sharpe": 0.6449146041682224,
+  "sharpe_totale": 0.8472363652010441,
+  "annuo_composto_conto": 0.08055817308312263,
+  "annuo_composto_oltre": 0.05954447449122413,
+  "annuo_somma_oltre": 0.06257098353254997,
+  "discesa_max": -0.16516352502527143,
+  "discesa_max_oltre": -0.17466351809571745,
+  "giorni_sott_acqua": 1416,
+  "marzo2020": {
+   "rendimento": 0.013656053462457907,
+   "discesa_max": -0.01256391564607584,
+   "assegnate": 0,
+   "perdita_assegnate_dollari": 0.0,
+   "perdita_assegnate_su_conto": 0.0,
+   "put_toccate": 1,
+   "titolo_tenuto": -0.6540304769648065,
+   "titolo_discesa": -0.7430774946148424
+  },
+  "anno2022": {
+   "rendimento": -0.07333315630929915,
+   "per_mese": {
+    "1": -0.04806788308084364,
+    "2": 0.008779595263989082,
+    "3": 0.018968542411649914,
+    "4": -0.06727053139144412,
+    "5": 0.01799796949332655,
+    "6": -0.08031596417640152,
+    "7": -0.015571643621339781,
+    "8": 0.016779618480930125,
+    "9": 0.018111712005997482,
+    "10": 0.020137183082409305,
+    "11": 0.013292870928234057,
+    "12": 0.029483465422228683
+   },
+   "discesa_max": -0.1651635250252721,
+   "assegnate": 3,
+   "perdita_assegnate_dollari": -35991.822798307345,
+   "perdita_assegnate_su_conto": -0.22468929005216126,
+   "titolo_tenuto": -0.8201605988760696,
+   "titolo_discesa": -0.8547119368253709
+  },
+  "per_anno_composto": {
+   "2016": 0.00038375411537305837,
+   "2017": 0.07382995863144126,
+   "2018": -0.012961143512993267,
+   "2019": 0.043528312698865035,
+   "2020": 0.20764484332729416,
+   "2021": 0.1330867178256494,
+   "2022": -0.09179726180759562,
+   "2023": 0.06551742356066348,
+   "2024": 0.14759230090817677
+  },
+  "per_anno_somma": {
+   "2016": 0.0034201333576029946,
+   "2017": 0.07200358645738004,
+   "2018": -0.005023351620506792,
+   "2019": 0.04845938387493303,
+   "2020": 0.19189603013813403,
+   "2021": 0.1278878799482672,
+   "2022": -0.08438872045004012,
+   "2023": 0.0672409497469231,
+   "2024": 0.14035285498157524
+  },
+  "t_robusto": 1.9330369362901703,
+  "t_senza_tetto": 2.4161254013480216,
+  "giorni_efficaci_tetto": 2264,
+  "prob_sconto7": 0.8589730164068381,
+  "prob_altri_N": {
+   "N=6": 0.8699862458901251,
+   "N=71": 0.6841508670663947
+  },
+  "prob_senza_sconto": 0.970341630716667,
+  "prob_battere_titolo": 0.32378250349979865,
+  "prob_battere_spy": 0.3968675562056864,
+  "sharpe_titolo": 0.8012488504876271,
+  "annuo_composto_titolo": 0.37204551933156194,
+  "discesa_titolo": -0.856586316196989,
+  "sharpe_spy": 0.7343292732497151,
+  "annuo_composto_spy": 0.12188975172658845,
+  "titolo_stessa_esposizione": {
+   "esposizione_media": 0.13467844537227602,
+   "annuo_somma_oltre": 0.08323225347987163,
+   "discesa": -0.18559705356779654,
+   "sharpe": 0.8012488504876268
+  },
+  "quota_tempo_con_posizione": 0.44081272084805656,
+  "quota_tempo_con_garanzia": 0.4386042402826855,
+  "anni_non_positivi": [
+   2018,
+   2022
+  ],
+  "correlazione_spy": 0.5493487409577379,
+  "operazioni_per_anno_titolo": {
+   "2016": {
+    "TQQQ": 6,
+    "SOXL": 5
+   },
+   "2017": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2018": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2019": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2020": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2021": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2022": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2023": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2024": {
+    "TQQQ": 6,
+    "SOXL": 6
+   }
+  },
+  "serie_vittorie": {
+   "operazioni_chiuse": 107,
+   "peggiore_perdita_dollari": -16386.668042727324,
+   "peggiore_data": "2022-07-05",
+   "peggiore_titolo": "SOXL",
+   "peggiore_tipo": "put",
+   "serie_vinte_piu_lunga_prima": 31,
+   "vinte_subito_prima": 1,
+   "operazioni_prima_della_peggiore": 76
+  },
+  "motivi": [
+   "anni non positivi 2018,2022",
+   "t robusto 1.93 sotto 3",
+   "non batte il titolo tenuto (probabilita' 0.32)",
+   "non batte lo SPY (probabilita' 0.40)"
+  ],
+  "passa": false
+ },
+ {
+  "variante": "K1s",
+  "giorni": 2264,
+  "operazioni": 233,
+  "put": 233,
+  "leap": 0,
+  "assegnate": 23,
+  "chiuse_50": 208,
+  "quota_assegnate": 0.09871244635193133,
+  "rend_medio_per_put_su_garanzia": 0.026499840558705738,
+  "sharpe": 0.7532280490492228,
+  "sharpe_totale": 0.8377013478750166,
+  "annuo_composto_conto": 0.18184525362885018,
+  "annuo_composto_oltre": 0.1588721524844976,
+  "annuo_somma_oltre": 0.17501135713361757,
+  "discesa_max": -0.4694701862270757,
+  "discesa_max_oltre": -0.46985228847670457,
+  "giorni_sott_acqua": 1344,
+  "marzo2020": {
+   "rendimento": -0.37773117075447593,
+   "discesa_max": -0.46738902600781806,
+   "assegnate": 2,
+   "perdita_assegnate_dollari": -79523.42816461831,
+   "perdita_assegnate_su_conto": -0.3391889411028255,
+   "put_toccate": 5,
+   "titolo_tenuto": -0.6540304769648065,
+   "titolo_discesa": -0.7430774946148424
+  },
+  "anno2022": {
+   "rendimento": -0.3051695092741985,
+   "per_mese": {
+    "1": -0.08453924938725188,
+    "2": -0.007561824950226836,
+    "3": 0.002697218973019888,
+    "4": -0.12771510463515456,
+    "5": 0.07185984038752835,
+    "6": -0.15508931742858534,
+    "7": 0.04007942162210143,
+    "8": -0.08724287620193383,
+    "9": -0.061802221673401436,
+    "10": -0.004187874070344488,
+    "11": 0.06860063915763415,
+    "12": 0.01870805262501829
+   },
+   "discesa_max": -0.4362099536635293,
+   "assegnate": 12,
+   "perdita_assegnate_dollari": -171745.15060846414,
+   "perdita_assegnate_su_conto": -0.5383670250104797,
+   "titolo_tenuto": -0.8201605988760696,
+   "titolo_discesa": -0.8547119368253709
+  },
+  "per_anno_composto": {
+   "2016": 0.17602072057439377,
+   "2017": 0.07503779207717343,
+   "2018": 0.27298282953354835,
+   "2019": 0.34661892327545063,
+   "2020": 0.09756398466874106,
+   "2021": 0.26766793412728074,
+   "2022": -0.31902896445926654,
+   "2023": 0.4103543093601931,
+   "2024": 0.2986888708791742
+  },
+  "per_anno_somma": {
+   "2016": 0.1656281675616345,
+   "2017": 0.07333928974442662,
+   "2018": 0.25759041673206695,
+   "2019": 0.3040690029360805,
+   "2020": 0.17663990057701445,
+   "2021": 0.2552336004719328,
+   "2022": -0.3117159516445964,
+   "2023": 0.3585190558324938,
+   "2024": 0.2952414563462087
+  },
+  "t_robusto": 2.257690600974726,
+  "t_senza_tetto": 2.4517819553393045,
+  "giorni_efficaci_tetto": 2264,
+  "prob_sconto7": 0.9131133731296237,
+  "prob_altri_N": {
+   "N=6": 0.9206734244843271,
+   "N=71": 0.7816031607049393
+  },
+  "prob_senza_sconto": 0.9842827826048774,
+  "prob_battere_titolo": 0.44544932581136043,
+  "prob_battere_spy": 0.5215255202446187,
+  "sharpe_titolo": 0.8012488504876271,
+  "annuo_composto_titolo": 0.37204551933156194,
+  "discesa_titolo": -0.856586316196989,
+  "sharpe_spy": 0.7343292732497151,
+  "annuo_composto_spy": 0.12188975172658845,
+  "titolo_stessa_esposizione": {
+   "esposizione_media": 0.2754667629408936,
+   "annuo_somma_oltre": 0.17024045217480593,
+   "discesa": -0.3552105596990086,
+   "sharpe": 0.801248850487627
+  },
+  "quota_tempo_con_posizione": 0.6183745583038869,
+  "quota_tempo_con_garanzia": 0.6174911660777385,
+  "anni_non_positivi": [
+   2022
+  ],
+  "correlazione_spy": 0.7168954089476717,
+  "operazioni_per_anno_titolo": {
+   "2016": {
+    "TQQQ": 3,
+    "SOXL": 11
+   },
+   "2017": {
+    "SOXL": 8
+   },
+   "2018": {
+    "TQQQ": 3,
+    "SOXL": 19
+   },
+   "2019": {
+    "SOXL": 25,
+    "TQQQ": 1
+   },
+   "2020": {
+    "SOXL": 25,
+    "TQQQ": 8
+   },
+   "2021": {
+    "TQQQ": 7,
+    "SOXL": 20
+   },
+   "2022": {
+    "SOXL": 34,
+    "TQQQ": 2
+   },
+   "2023": {
+    "SOXL": 29,
+    "TQQQ": 2
+   },
+   "2024": {
+    "SOXL": 36
+   }
+  },
+  "serie_vittorie": {
+   "operazioni_chiuse": 232,
+   "peggiore_perdita_dollari": -54226.05238499122,
+   "peggiore_data": "2024-08-12",
+   "peggiore_titolo": "SOXL",
+   "peggiore_tipo": "put",
+   "serie_vinte_piu_lunga_prima": 39,
+   "vinte_subito_prima": 39,
+   "operazioni_prima_della_peggiore": 215
+  },
+  "motivi": [
+   "anni non positivi 2022",
+   "t robusto 2.26 sotto 3",
+   "non batte il titolo tenuto (probabilita' 0.45)",
+   "non batte lo SPY (probabilita' 0.52)"
+  ],
+  "passa": false
+ },
+ {
+  "variante": "K1v",
+  "giorni": 2264,
+  "operazioni": 227,
+  "put": 227,
+  "leap": 0,
+  "assegnate": 24,
+  "chiuse_50": 201,
+  "quota_assegnate": 0.10572687224669604,
+  "rend_medio_per_put_su_garanzia": 0.025204840443704097,
+  "sharpe": 0.7013112031818396,
+  "sharpe_totale": 0.7823868118075047,
+  "annuo_composto_conto": 0.1732489331392828,
+  "annuo_composto_oltre": 0.15043868962149154,
+  "annuo_somma_oltre": 0.16988682650255346,
+  "discesa_max": -0.438740596104655,
+  "discesa_max_oltre": -0.439144548859317,
+  "giorni_sott_acqua": 1195,
+  "marzo2020": {
+   "rendimento": -0.3510408416325894,
+   "discesa_max": -0.4352073097312861,
+   "assegnate": 2,
+   "perdita_assegnate_dollari": -60785.477391777604,
+   "perdita_assegnate_su_conto": -0.3334755135101676,
+   "put_toccate": 5,
+   "titolo_tenuto": -0.6540304769648065,
+   "titolo_discesa": -0.7430774946148424
+  },
+  "anno2022": {
+   "rendimento": -0.2098681724595879,
+   "per_mese": {
+    "1": -0.08277534759758254,
+    "2": -0.024139351872962678,
+    "3": -0.0022280711377625773,
+    "4": -0.10337499984753162,
+    "5": 0.10108104242581262,
+    "6": -0.10164516882374353,
+    "7": 0.043225503402663845,
+    "8": -0.026526848982519446,
+    "9": -0.083371708711098,
+    "10": 0.019460651534158435,
+    "11": 0.06656032852227711,
+    "12": -0.014457427779057674
+   },
+   "discesa_max": -0.3311896485443113,
+   "assegnate": 10,
+   "perdita_assegnate_dollari": -141890.59417209786,
+   "perdita_assegnate_su_conto": -0.47606616924425327,
+   "titolo_tenuto": -0.8201605988760696,
+   "titolo_discesa": -0.8547119368253709
+  },
+  "per_anno_composto": {
+   "2016": 0.13993251868391998,
+   "2017": 0.019919279963244163,
+   "2018": 0.15376745682491144,
+   "2019": 0.25593946408298884,
+   "2020": 0.1761642315672789,
+   "2021": 0.42172046538815233,
+   "2022": -0.22562346487957474,
+   "2023": 0.42622321001675534,
+   "2024": 0.13201300924407833
+  },
+  "per_anno_somma": {
+   "2016": 0.14010564945945875,
+   "2017": 0.019885945218853267,
+   "2018": 0.17608634091356493,
+   "2019": 0.24018150745956182,
+   "2020": 0.2424904734139034,
+   "2021": 0.37671787968069503,
+   "2022": -0.18730945493715326,
+   "2023": 0.3728165156599187,
+   "2024": 0.14734093912676172
+  },
+  "t_robusto": 2.1020774701373948,
+  "t_senza_tetto": 2.6236943259815977,
+  "giorni_efficaci_tetto": 2264,
+  "prob_sconto7": 0.8918218823678711,
+  "prob_altri_N": {
+   "N=6": 0.900901800724812,
+   "N=71": 0.7395600793611423
+  },
+  "prob_senza_sconto": 0.9795011634533266,
+  "prob_battere_titolo": 0.38544584960996914,
+  "prob_battere_spy": 0.4616763037773973,
+  "sharpe_titolo": 0.8012488504876271,
+  "annuo_composto_titolo": 0.37204551933156194,
+  "discesa_titolo": -0.856586316196989,
+  "sharpe_spy": 0.7343292732497151,
+  "annuo_composto_spy": 0.12188975172658845,
+  "titolo_stessa_esposizione": {
+   "esposizione_media": 0.2530628147956673,
+   "annuo_somma_oltre": 0.156394650154899,
+   "discesa": -0.32992743655141166,
+   "sharpe": 0.8012488504876267
+  },
+  "quota_tempo_con_posizione": 0.5742049469964664,
+  "quota_tempo_con_garanzia": 0.5737632508833922,
+  "anni_non_positivi": [
+   2022
+  ],
+  "correlazione_spy": 0.7663848346787535,
+  "operazioni_per_anno_titolo": {
+   "2016": {
+    "SOXL": 16,
+    "TQQQ": 1
+   },
+   "2017": {
+    "SOXL": 2
+   },
+   "2018": {
+    "SOXL": 18,
+    "TQQQ": 7
+   },
+   "2019": {
+    "SOXL": 17,
+    "TQQQ": 5
+   },
+   "2020": {
+    "SOXL": 30,
+    "TQQQ": 4
+   },
+   "2021": {
+    "SOXL": 35,
+    "TQQQ": 1
+   },
+   "2022": {
+    "SOXL": 31,
+    "TQQQ": 5
+   },
+   "2023": {
+    "SOXL": 31,
+    "TQQQ": 1
+   },
+   "2024": {
+    "SOXL": 22,
+    "TQQQ": 1
+   }
+  },
+  "serie_vittorie": {
+   "operazioni_chiuse": 225,
+   "peggiore_perdita_dollari": -38823.80627920841,
+   "peggiore_data": "2020-03-23",
+   "peggiore_titolo": "SOXL",
+   "peggiore_tipo": "put",
+   "serie_vinte_piu_lunga_prima": 22,
+   "vinte_subito_prima": 14,
+   "operazioni_prima_della_peggiore": 68
+  },
+  "motivi": [
+   "anni non positivi 2022",
+   "t robusto 2.10 sotto 3",
+   "non batte il titolo tenuto (probabilita' 0.39)",
+   "non batte lo SPY (probabilita' 0.46)"
+  ],
+  "passa": false
+ },
+ {
+  "variante": "K2s",
+  "giorni": 2264,
+  "operazioni": 234,
+  "put": 233,
+  "leap": 1,
+  "assegnate": 23,
+  "chiuse_50": 208,
+  "quota_assegnate": 0.09871244635193133,
+  "rend_medio_per_put_su_garanzia": 0.02649547818070143,
+  "sharpe": 0.7398418561532912,
+  "sharpe_totale": 0.8238206570331986,
+  "annuo_composto_conto": 0.17898940998096613,
+  "annuo_composto_oltre": 0.1560715041170686,
+  "annuo_somma_oltre": 0.1729183814088442,
+  "discesa_max": -0.4694701862270757,
+  "discesa_max_oltre": -0.46985228847670457,
+  "giorni_sott_acqua": 1359,
+  "marzo2020": {
+   "rendimento": -0.37773117075447593,
+   "discesa_max": -0.46738902600781806,
+   "assegnate": 2,
+   "perdita_assegnate_dollari": -79523.42816461831,
+   "perdita_assegnate_su_conto": -0.3391889411028255,
+   "put_toccate": 5,
+   "titolo_tenuto": -0.6540304769648065,
+   "titolo_discesa": -0.7430774946148424
+  },
+  "anno2022": {
+   "rendimento": -0.3203010689935861,
+   "per_mese": {
+    "1": -0.08453924938725188,
+    "2": -0.007561824950226836,
+    "3": 0.002697218973019888,
+    "4": -0.12771510463515456,
+    "5": 0.07089139300045066,
+    "6": -0.16394367628579276,
+    "7": 0.04706726450150778,
+    "8": -0.08795841810612093,
+    "9": -0.07054767284052899,
+    "10": -0.00692808838446024,
+    "11": 0.06813116072289538,
+    "12": 0.014711648272649924
+   },
+   "discesa_max": -0.4442277038749952,
+   "assegnate": 12,
+   "perdita_assegnate_dollari": -171610.39531431446,
+   "perdita_assegnate_su_conto": -0.5379446095503706,
+   "titolo_tenuto": -0.8201605988760696,
+   "titolo_discesa": -0.8547119368253709
+  },
+  "per_anno_composto": {
+   "2016": 0.17602072057439377,
+   "2017": 0.07503779207717343,
+   "2018": 0.27298282953354835,
+   "2019": 0.34661892327545063,
+   "2020": 0.09756398466874106,
+   "2021": 0.26766793412728074,
+   "2022": -0.33386035945084114,
+   "2023": 0.4107523963814337,
+   "2024": 0.29868887087917195
+  },
+  "per_anno_somma": {
+   "2016": 0.1656281675616345,
+   "2017": 0.07333928974442662,
+   "2018": 0.25759041673206695,
+   "2019": 0.3040690029360805,
+   "2020": 0.17663990057701445,
+   "2021": 0.2552336004719328,
+   "2022": -0.3309604744778709,
+   "2023": 0.35888656859355567,
+   "2024": 0.2952414563462068
+  },
+  "t_robusto": 2.217567451123725,
+  "t_senza_tetto": 2.400078171720095,
+  "giorni_efficaci_tetto": 2264,
+  "prob_sconto7": 0.9071558342263977,
+  "prob_altri_N": {
+   "N=6": 0.9151137399406206,
+   "N=71": 0.770417130488982
+  },
+  "prob_senza_sconto": 0.9828144256538671,
+  "prob_battere_titolo": 0.4303030616998542,
+  "prob_battere_spy": 0.5062886934879877,
+  "sharpe_titolo": 0.8012488504876271,
+  "annuo_composto_titolo": 0.37204551933156194,
+  "discesa_titolo": -0.856586316196989,
+  "sharpe_spy": 0.7343292732497151,
+  "annuo_composto_spy": 0.12188975172658845,
+  "titolo_stessa_esposizione": {
+   "esposizione_media": 0.27537968859915457,
+   "annuo_somma_oltre": 0.17018663960173097,
+   "discesa": -0.355113549784951,
+   "sharpe": 0.801248850487627
+  },
+  "quota_tempo_con_posizione": 0.6276501766784452,
+  "quota_tempo_con_garanzia": 0.6188162544169611,
+  "anni_non_positivi": [
+   2022
+  ],
+  "correlazione_spy": 0.7201566197144712,
+  "operazioni_per_anno_titolo": {
+   "2016": {
+    "TQQQ": 3,
+    "SOXL": 11
+   },
+   "2017": {
+    "SOXL": 8
+   },
+   "2018": {
+    "TQQQ": 3,
+    "SOXL": 19
+   },
+   "2019": {
+    "SOXL": 25,
+    "TQQQ": 1
+   },
+   "2020": {
+    "SOXL": 25,
+    "TQQQ": 8
+   },
+   "2021": {
+    "TQQQ": 7,
+    "SOXL": 20
+   },
+   "2022": {
+    "SOXL": 34,
+    "TQQQ": 2
+   },
+   "2023": {
+    "SOXL": 29,
+    "TQQQ": 2
+   },
+   "2024": {
+    "SOXL": 36
+   }
+  },
+  "serie_vittorie": {
+   "operazioni_chiuse": 233,
+   "peggiore_perdita_dollari": -53060.124686345865,
+   "peggiore_data": "2024-08-12",
+   "peggiore_titolo": "SOXL",
+   "peggiore_tipo": "put",
+   "serie_vinte_piu_lunga_prima": 39,
+   "vinte_subito_prima": 39,
+   "operazioni_prima_della_peggiore": 216
+  },
+  "motivi": [
+   "anni non positivi 2022",
+   "t robusto 2.22 sotto 3",
+   "non batte il titolo tenuto (probabilita' 0.43)",
+   "non batte lo SPY (probabilita' 0.51)"
+  ],
+  "passa": false
+ },
+ {
+  "variante": "K2v",
+  "giorni": 2264,
+  "operazioni": 226,
+  "put": 225,
+  "leap": 1,
+  "assegnate": 24,
+  "chiuse_50": 199,
+  "quota_assegnate": 0.10666666666666667,
+  "rend_medio_per_put_su_garanzia": 0.0248349864152727,
+  "sharpe": 0.6422458877143328,
+  "sharpe_totale": 0.7207506596759087,
+  "annuo_composto_conto": 0.16020983807028233,
+  "annuo_composto_oltre": 0.13765156880067542,
+  "annuo_somma_oltre": 0.1606847090288502,
+  "discesa_max": -0.438740596104655,
+  "discesa_max_oltre": -0.439144548859317,
+  "giorni_sott_acqua": 1220,
+  "marzo2020": {
+   "rendimento": -0.3510408416325894,
+   "discesa_max": -0.4352073097312861,
+   "assegnate": 2,
+   "perdita_assegnate_dollari": -60785.477391777604,
+   "perdita_assegnate_su_conto": -0.3334755135101676,
+   "put_toccate": 5,
+   "titolo_tenuto": -0.6540304769648065,
+   "titolo_discesa": -0.7430774946148424
+  },
+  "anno2022": {
+   "rendimento": -0.27994586733389326,
+   "per_mese": {
+    "1": -0.08277534759758254,
+    "2": -0.024139351872962678,
+    "3": -0.0022280711377625773,
+    "4": -0.10337499984753162,
+    "5": 0.1091586004116003,
+    "6": -0.15425247747973103,
+    "7": 0.07688178841515958,
+    "8": -0.06117859278594995,
+    "9": -0.10872886013205973,
+    "10": 0.02061455538679202,
+    "11": 0.09491410983169968,
+    "12": -0.04803179817281267
+   },
+   "discesa_max": -0.3866978237417489,
+   "assegnate": 10,
+   "perdita_assegnate_dollari": -138123.2143070022,
+   "perdita_assegnate_su_conto": -0.46342599312173544,
+   "titolo_tenuto": -0.8201605988760696,
+   "titolo_discesa": -0.8547119368253709
+  },
+  "per_anno_composto": {
+   "2016": 0.13993251868391998,
+   "2017": 0.019919279963244163,
+   "2018": 0.15376745682491144,
+   "2019": 0.25593946408298884,
+   "2020": 0.1761642315672789,
+   "2021": 0.42172046538815233,
+   "2022": -0.29431125388924895,
+   "2023": 0.4155188769983511,
+   "2024": 0.1320130092440801
+  },
+  "per_anno_somma": {
+   "2016": 0.14010564945945875,
+   "2017": 0.019885945218853267,
+   "2018": 0.17608634091356493,
+   "2019": 0.24018150745956182,
+   "2020": 0.2424904734139034,
+   "2021": 0.37671787968069503,
+   "2022": -0.26321834424377727,
+   "2023": 0.3656946646819115,
+   "2024": 0.14734093912676305
+  },
+  "t_robusto": 1.9250378501406056,
+  "t_senza_tetto": 2.381855118065969,
+  "giorni_efficaci_tetto": 2264,
+  "prob_sconto7": 0.8572573810323311,
+  "prob_altri_N": {
+   "N=6": 0.8683649515133475,
+   "N=71": 0.681396367876254
+  },
+  "prob_senza_sconto": 0.9698316553470158,
+  "prob_battere_titolo": 0.3209574011425257,
+  "prob_battere_spy": 0.3938459851840368,
+  "sharpe_titolo": 0.8012488504876271,
+  "annuo_composto_titolo": 0.37204551933156194,
+  "discesa_titolo": -0.856586316196989,
+  "sharpe_spy": 0.7343292732497151,
+  "annuo_composto_spy": 0.12188975172658845,
+  "titolo_stessa_esposizione": {
+   "esposizione_media": 0.25241175376430053,
+   "annuo_somma_oltre": 0.15599228972785525,
+   "discesa": -0.3291830137860404,
+   "sharpe": 0.801248850487627
+  },
+  "quota_tempo_con_posizione": 0.5901060070671378,
+  "quota_tempo_con_garanzia": 0.573321554770318,
+  "anni_non_positivi": [
+   2022
+  ],
+  "correlazione_spy": 0.7775618015291431,
+  "operazioni_per_anno_titolo": {
+   "2016": {
+    "SOXL": 16,
+    "TQQQ": 1
+   },
+   "2017": {
+    "SOXL": 2
+   },
+   "2018": {
+    "SOXL": 18,
+    "TQQQ": 7
+   },
+   "2019": {
+    "SOXL": 17,
+    "TQQQ": 5
+   },
+   "2020": {
+    "SOXL": 30,
+    "TQQQ": 4
+   },
+   "2021": {
+    "SOXL": 35,
+    "TQQQ": 1
+   },
+   "2022": {
+    "SOXL": 30,
+    "TQQQ": 5
+   },
+   "2023": {
+    "SOXL": 30,
+    "TQQQ": 1
+   },
+   "2024": {
+    "SOXL": 22,
+    "TQQQ": 1
+   }
+  },
+  "serie_vittorie": {
+   "operazioni_chiuse": 224,
+   "peggiore_perdita_dollari": -38823.80627920841,
+   "peggiore_data": "2020-03-23",
+   "peggiore_titolo": "SOXL",
+   "peggiore_tipo": "put",
+   "serie_vinte_piu_lunga_prima": 22,
+   "vinte_subito_prima": 14,
+   "operazioni_prima_della_peggiore": 68
+  },
+  "motivi": [
+   "anni non positivi 2022",
+   "t robusto 1.93 sotto 3",
+   "non batte il titolo tenuto (probabilita' 0.32)",
+   "non batte lo SPY (probabilita' 0.39)"
+  ],
+  "passa": false
+ },
+ {
+  "variante": "K3s",
+  "giorni": 2264,
+  "operazioni": 225,
+  "put": 225,
+  "leap": 0,
+  "assegnate": 26,
+  "chiuse_50": 197,
+  "quota_assegnate": 0.11555555555555555,
+  "rend_medio_per_put_su_garanzia": 0.025191511001051974,
+  "sharpe": 0.6912592390489006,
+  "sharpe_totale": 0.7749718758943093,
+  "annuo_composto_conto": 0.1660581166365922,
+  "annuo_composto_oltre": 0.1433913812880132,
+  "annuo_somma_oltre": 0.16206837616293657,
+  "discesa_max": -0.4694701862270757,
+  "discesa_max_oltre": -0.4698522884767047,
+  "giorni_sott_acqua": 1329,
+  "marzo2020": {
+   "rendimento": -0.3777311707544756,
+   "discesa_max": -0.46738902600781795,
+   "assegnate": 2,
+   "perdita_assegnate_dollari": -72614.1168847471,
+   "perdita_assegnate_su_conto": -0.33918894110282544,
+   "put_toccate": 5,
+   "titolo_tenuto": -0.7093419236079153,
+   "titolo_discesa": -0.7972543352601157
+  },
+  "anno2022": {
+   "rendimento": -0.30937032469213877,
+   "per_mese": {
+    "1": -0.08453924938725232,
+    "2": -0.007561824950226503,
+    "3": 0.002697218973019,
+    "4": -0.12771510463515467,
+    "5": 0.07185984038752857,
+    "6": -0.15508931742858578,
+    "7": 0.04007942162210165,
+    "8": -0.09536913232040334,
+    "9": -0.0559179071140794,
+    "10": -0.00582478617087534,
+    "11": 0.0667551402760278,
+    "12": 0.018708053507693112
+   },
+   "discesa_max": -0.43978516210925755,
+   "assegnate": 13,
+   "perdita_assegnate_dollari": -151690.25951510586,
+   "perdita_assegnate_su_conto": -0.5389850432130603,
+   "titolo_tenuto": -0.8578150272018821,
+   "titolo_discesa": -0.9038834951456312
+  },
+  "per_anno_composto": {
+   "2016": 0.1464752709823689,
+   "2017": 0.07503779207717387,
+   "2018": 0.18188307084911348,
+   "2019": 0.3585220719233442,
+   "2020": 0.08743881457184388,
+   "2021": 0.2361734833218605,
+   "2022": -0.3231464744119674,
+   "2023": 0.425334499340585,
+   "2024": 0.2986888708791724
+  },
+  "per_anno_somma": {
+   "2016": 0.1384865257237446,
+   "2017": 0.0733392897444274,
+   "2018": 0.18639325250610453,
+   "2019": 0.3133735298465613,
+   "2020": 0.16683205461526956,
+   "2021": 0.23340432493096794,
+   "2022": -0.31744692608601155,
+   "2023": 0.3684525330894621,
+   "2024": 0.2952414563462068
+  },
+  "t_robusto": 2.071948181971722,
+  "t_senza_tetto": 2.25133518054468,
+  "giorni_efficaci_tetto": 2264,
+  "prob_sconto7": 0.8825428613819282,
+  "prob_altri_N": {
+   "N=6": 0.8920352731149968,
+   "N=71": 0.7267316345739443
+  },
+  "prob_senza_sconto": 0.9762736883770899,
+  "prob_battere_titolo": 0.3974904415902255,
+  "prob_battere_spy": 0.4508529885475016,
+  "sharpe_titolo": 0.7818752335784955,
+  "annuo_composto_titolo": 0.3335394481043026,
+  "discesa_titolo": -0.905055487053021,
+  "sharpe_spy": 0.7343292732497151,
+  "annuo_composto_spy": 0.12188975172658845,
+  "titolo_stessa_esposizione": {
+   "esposizione_media": 0.27327909435572384,
+   "annuo_somma_oltre": 0.2010443852557335,
+   "discesa": -0.39955379005369396,
+   "sharpe": 0.7818752335784959
+  },
+  "quota_tempo_con_posizione": 0.6046819787985865,
+  "quota_tempo_con_garanzia": 0.6037985865724381,
+  "anni_non_positivi": [
+   2022
+  ],
+  "correlazione_spy": 0.7010655087054315,
+  "operazioni_per_anno_titolo": {
+   "2016": {
+    "SOXL": 11
+   },
+   "2017": {
+    "SOXL": 8
+   },
+   "2018": {
+    "SOXL": 21
+   },
+   "2019": {
+    "SOXL": 26
+   },
+   "2020": {
+    "SOXL": 32
+   },
+   "2021": {
+    "SOXL": 24
+   },
+   "2022": {
+    "SOXL": 36
+   },
+   "2023": {
+    "SOXL": 31
+   },
+   "2024": {
+    "SOXL": 36
+   }
+  },
+  "serie_vittorie": {
+   "operazioni_chiuse": 224,
+   "peggiore_perdita_dollari": -48054.81644399742,
+   "peggiore_data": "2024-08-12",
+   "peggiore_titolo": "SOXL",
+   "peggiore_tipo": "put",
+   "serie_vinte_piu_lunga_prima": 39,
+   "vinte_subito_prima": 39,
+   "operazioni_prima_della_peggiore": 207
+  },
+  "motivi": [
+   "anni non positivi 2022",
+   "t robusto 2.07 sotto 3",
+   "non batte il titolo tenuto (probabilita' 0.40)",
+   "non batte lo SPY (probabilita' 0.45)"
+  ],
+  "passa": false
+ },
+ {
+  "variante": "K3v",
+  "giorni": 2264,
+  "operazioni": 225,
+  "put": 225,
+  "leap": 0,
+  "assegnate": 23,
+  "chiuse_50": 200,
+  "quota_assegnate": 0.10222222222222223,
+  "rend_medio_per_put_su_garanzia": 0.02207360553240276,
+  "sharpe": 0.6024488142502054,
+  "sharpe_totale": 0.6816841093945923,
+  "annuo_composto_conto": 0.14778634650351585,
+  "annuo_composto_oltre": 0.1254699005481128,
+  "annuo_somma_oltre": 0.14931841895633452,
+  "discesa_max": -0.4387405961046543,
+  "discesa_max_oltre": -0.4391445488593163,
+  "giorni_sott_acqua": 1294,
+  "marzo2020": {
+   "rendimento": -0.34003245758035994,
+   "discesa_max": -0.4352073097312852,
+   "assegnate": 2,
+   "perdita_assegnate_dollari": -58379.723009411995,
+   "perdita_assegnate_su_conto": -0.33347551351016747,
+   "put_toccate": 5,
+   "titolo_tenuto": -0.7093419236079153,
+   "titolo_discesa": -0.7972543352601157
+  },
+  "anno2022": {
+   "rendimento": -0.2937968912016611,
+   "per_mese": {
+    "1": -0.08277534759758243,
+    "2": -0.02413935187296301,
+    "3": -0.002221803947603851,
+    "4": -0.12186316650103379,
+    "5": 0.10545930470356057,
+    "6": -0.1769055786034377,
+    "7": 0.03492341610413252,
+    "8": -0.02160935287902621,
+    "9": -0.08337170871109811,
+    "10": 0.019460651534158435,
+    "11": 0.06235007767353595,
+    "12": -0.015477615596755978
+   },
+   "discesa_max": -0.39924053585493524,
+   "assegnate": 10,
+   "perdita_assegnate_dollari": -152258.90922673204,
+   "perdita_assegnate_su_conto": -0.5580099426568168,
+   "titolo_tenuto": -0.8578150272018821,
+   "titolo_discesa": -0.9038834951456312
+  },
+  "per_anno_composto": {
+   "2016": 0.12567413272982542,
+   "2017": 0.019919279963244163,
+   "2018": 0.15887481741378573,
+   "2019": 0.21612440488743978,
+   "2020": 0.12283888034281953,
+   "2021": 0.4195697795958462,
+   "2022": -0.3078829417875013,
+   "2023": 0.4391698668906858,
+   "2024": 0.12572244080948436
+  },
+  "per_anno_somma": {
+   "2016": 0.1274863069241385,
+   "2017": 0.019885945218853267,
+   "2018": 0.18212771760815671,
+   "2019": 0.20687769339503936,
+   "2020": 0.19740804694839534,
+   "2021": 0.37541039291878103,
+   "2022": -0.2932338845855838,
+   "2023": 0.38221713719369044,
+   "2024": 0.14520440042147262
+  },
+  "t_robusto": 1.8057519594735287,
+  "t_senza_tetto": 2.3050174161074333,
+  "giorni_efficaci_tetto": 2264,
+  "prob_sconto7": 0.8298192987058721,
+  "prob_altri_N": {
+   "N=6": 0.8423498500864848,
+   "N=71": 0.6390326784655956
+  },
+  "prob_senza_sconto": 0.9612349805082551,
+  "prob_battere_titolo": 0.299538930256944,
+  "prob_battere_spy": 0.34959453523035944,
+  "sharpe_titolo": 0.7818752335784955,
+  "annuo_composto_titolo": 0.3335394481043026,
+  "discesa_titolo": -0.905055487053021,
+  "sharpe_spy": 0.7343292732497151,
+  "annuo_composto_spy": 0.12188975172658845,
+  "titolo_stessa_esposizione": {
+   "esposizione_media": 0.25325122979304554,
+   "annuo_somma_oltre": 0.18631040156597667,
+   "discesa": -0.37454661822046853,
+   "sharpe": 0.7818752335784956
+  },
+  "quota_tempo_con_posizione": 0.5693462897526502,
+  "quota_tempo_con_garanzia": 0.5693462897526502,
+  "anni_non_positivi": [
+   2022
+  ],
+  "correlazione_spy": 0.7655193565054985,
+  "operazioni_per_anno_titolo": {
+   "2016": {
+    "SOXL": 16
+   },
+   "2017": {
+    "SOXL": 2
+   },
+   "2018": {
+    "SOXL": 25
+   },
+   "2019": {
+    "SOXL": 21
+   },
+   "2020": {
+    "SOXL": 34
+   },
+   "2021": {
+    "SOXL": 36
+   },
+   "2022": {
+    "SOXL": 36
+   },
+   "2023": {
+    "SOXL": 32
+   },
+   "2024": {
+    "SOXL": 23
+   }
+  },
+  "serie_vittorie": {
+   "operazioni_chiuse": 223,
+   "peggiore_perdita_dollari": -37287.2461318836,
+   "peggiore_data": "2020-03-23",
+   "peggiore_titolo": "SOXL",
+   "peggiore_tipo": "put",
+   "serie_vinte_piu_lunga_prima": 21,
+   "vinte_subito_prima": 14,
+   "operazioni_prima_della_peggiore": 66
+  },
+  "motivi": [
+   "anni non positivi 2022",
+   "t robusto 1.81 sotto 3",
+   "non batte il titolo tenuto (probabilita' 0.30)",
+   "non batte lo SPY (probabilita' 0.35)"
+  ],
+  "passa": false
+ },
+ {
+  "variante": "K4s",
+  "giorni": 2264,
+  "operazioni": 118,
+  "put": 118,
+  "leap": 0,
+  "assegnate": 15,
+  "chiuse_50": 103,
+  "quota_assegnate": 0.1271186440677966,
+  "rend_medio_per_put_su_garanzia": 0.015378973004577938,
+  "sharpe": 0.3025562035992686,
+  "sharpe_totale": 0.4051807658549035,
+  "annuo_composto_conto": 0.06071940475140636,
+  "annuo_composto_oltre": 0.04008806035571677,
+  "annuo_somma_oltre": 0.05792122898153487,
+  "discesa_max": -0.3278522069580778,
+  "discesa_max_oltre": -0.3282369982643606,
+  "giorni_sott_acqua": 1176,
+  "marzo2020": {
+   "rendimento": -0.2106840530129832,
+   "discesa_max": -0.3278522069580777,
+   "assegnate": 1,
+   "perdita_assegnate_dollari": -16789.940471455426,
+   "perdita_assegnate_su_conto": -0.12674626681386414,
+   "put_toccate": 4,
+   "titolo_tenuto": -0.5965447154471546,
+   "titolo_discesa": -0.6904463040446305
+  },
+  "anno2022": {
+   "rendimento": -0.24178025024047012,
+   "per_mese": {
+    "1": -0.016958424468434097,
+    "2": -0.0021165914590797197,
+    "3": 0.00038944046527933374,
+    "4": -0.14099463146201496,
+    "5": -0.00495950871875539,
+    "6": -0.07862078269085082,
+    "7": 0.06781472523906151,
+    "8": -0.031647035032634996,
+    "9": -0.0864574831798669,
+    "10": 0.06483857860696096,
+    "11": 0.03504178746708142,
+    "12": -0.057678186488350436
+   },
+   "discesa_max": -0.29287619427903155,
+   "assegnate": 10,
+   "perdita_assegnate_dollari": -64642.71387776167,
+   "perdita_assegnate_su_conto": -0.3750546982655534,
+   "titolo_tenuto": -0.7919672919672924,
+   "titolo_discesa": -0.8111266947171579
+  },
+  "per_anno_composto": {
+   "2016": 0.06637518646242291,
+   "2017": -5.551115123125783e-15,
+   "2018": 0.07164667661149626,
+   "2019": 0.09791047187841029,
+   "2020": 0.1273126324658329,
+   "2021": 0.15179332642656984,
+   "2022": -0.25690551046754584,
+   "2023": 0.13935658627750613,
+   "2024": 0.03206921767033255
+  },
+  "per_anno_somma": {
+   "2016": 0.0668502476325629,
+   "2017": -1.7894276309097596e-16,
+   "2018": 0.0801099590630105,
+   "2019": 0.09624771087795442,
+   "2020": 0.1970077991976207,
+   "2021": 0.153121408019437,
+   "2022": -0.23961606572057922,
+   "2023": 0.1345792453577326,
+   "2024": 0.03172472334628992
+  },
+  "t_robusto": 0.9068678443333246,
+  "t_senza_tetto": 1.2874519403312534,
+  "giorni_efficaci_tetto": 2264,
+  "prob_sconto7": 0.5299677315218277,
+  "prob_altri_N": {
+   "N=6": 0.5502113092090855,
+   "N=71": 0.29948946454450276
+  },
+  "prob_senza_sconto": 0.8137142339922021,
+  "prob_battere_titolo": 0.07483469924727867,
+  "prob_battere_spy": 0.10160071966919193,
+  "sharpe_titolo": 0.791407827454962,
+  "annuo_composto_titolo": 0.3502593106916212,
+  "discesa_titolo": -0.8175660419959364,
+  "sharpe_spy": 0.7343292732497151,
+  "annuo_composto_spy": 0.12188975172658845,
+  "titolo_stessa_esposizione": {
+   "esposizione_media": 0.13464680541400334,
+   "annuo_somma_oltre": 0.0700080609089951,
+   "discesa": -0.16081465634101144,
+   "sharpe": 0.7914078274549623
+  },
+  "quota_tempo_con_posizione": 0.29814487632508835,
+  "quota_tempo_con_garanzia": 0.29770318021201414,
+  "anni_non_positivi": [
+   2017,
+   2022
+  ],
+  "correlazione_spy": 0.737432864135144,
+  "operazioni_per_anno_titolo": {
+   "2016": {
+    "TQQQ": 7
+   },
+   "2018": {
+    "TQQQ": 12
+   },
+   "2019": {
+    "TQQQ": 5
+   },
+   "2020": {
+    "TQQQ": 30
+   },
+   "2021": {
+    "TQQQ": 17
+   },
+   "2022": {
+    "TQQQ": 36
+   },
+   "2023": {
+    "TQQQ": 8
+   },
+   "2024": {
+    "TQQQ": 3
+   }
+  },
+  "serie_vittorie": {
+   "operazioni_chiuse": 118,
+   "peggiore_perdita_dollari": -16789.940471455426,
+   "peggiore_data": "2020-03-30",
+   "peggiore_titolo": "TQQQ",
+   "peggiore_tipo": "put",
+   "serie_vinte_piu_lunga_prima": 24,
+   "vinte_subito_prima": 24,
+   "operazioni_prima_della_peggiore": 24
+  },
+  "motivi": [
+   "anni non positivi 2017,2022",
+   "t robusto 0.91 sotto 3",
+   "probabilita' con sconto N=7 0.53 sotto 0,80",
+   "non batte il titolo tenuto (probabilita' 0.07)",
+   "non batte lo SPY (probabilita' 0.10)"
+  ],
+  "passa": false
+ },
+ {
+  "variante": "K4v",
+  "giorni": 2264,
+  "operazioni": 106,
+  "put": 106,
+  "leap": 0,
+  "assegnate": 17,
+  "chiuse_50": 89,
+  "quota_assegnate": 0.16037735849056603,
+  "rend_medio_per_put_su_garanzia": 0.016641110797899178,
+  "sharpe": 0.3055831063796769,
+  "sharpe_totale": 0.4295038174276753,
+  "annuo_composto_conto": 0.0568437525413108,
+  "annuo_composto_oltre": 0.036288482994866644,
+  "annuo_somma_oltre": 0.04843991467878052,
+  "discesa_max": -0.31658543437019004,
+  "discesa_max_oltre": -0.3169650276046925,
+  "giorni_sott_acqua": 1097,
+  "marzo2020": {
+   "rendimento": -0.21878024426118592,
+   "discesa_max": -0.31658543437019004,
+   "assegnate": 1,
+   "perdita_assegnate_dollari": -17721.805352987903,
+   "perdita_assegnate_su_conto": -0.13042576318636714,
+   "put_toccate": 4,
+   "titolo_tenuto": -0.5965447154471546,
+   "titolo_discesa": -0.6904463040446305
+  },
+  "anno2022": {
+   "rendimento": -0.23729773030358348,
+   "per_mese": {
+    "1": -0.09813199381545124,
+    "2": -0.011557360417422058,
+    "3": 0.00782000607177502,
+    "4": -0.12150876283031131,
+    "5": -0.01912005752445045,
+    "6": -0.028116232300954724,
+    "7": 0.06894956565685084,
+    "8": -0.016385169364751873,
+    "9": -0.0832339521359371,
+    "10": 0.04736505800185675,
+    "11": 0.03936523302688921,
+    "12": -0.03394261691995426
+   },
+   "discesa_max": -0.3017688513362067,
+   "assegnate": 11,
+   "perdita_assegnate_dollari": -68155.56702570575,
+   "perdita_assegnate_su_conto": -0.40258495967672503,
+   "titolo_tenuto": -0.7919672919672924,
+   "titolo_discesa": -0.8111266947171579
+  },
+  "per_anno_composto": {
+   "2016": 0.060942423495090825,
+   "2017": -5.551115123125783e-15,
+   "2018": 0.06332753014162651,
+   "2019": 0.14077729745927048,
+   "2020": 0.17541293346624087,
+   "2021": 0.05783304877945872,
+   "2022": -0.25250681512593576,
+   "2023": 0.09568671079792401,
+   "2024": 0.051040249473217836
+  },
+  "per_anno_somma": {
+   "2016": 0.05981369078985126,
+   "2017": -1.7894276309097596e-16,
+   "2018": 0.07115966703349406,
+   "2019": 0.1347757020738765,
+   "2020": 0.21172435722343594,
+   "2021": 0.05681529934232962,
+   "2022": -0.24549981350751104,
+   "2023": 0.09453619792593035,
+   "2024": 0.05108352897936115
+  },
+  "t_robusto": 0.9159405414613965,
+  "t_senza_tetto": 0.9939376538522207,
+  "giorni_efficaci_tetto": 2264,
+  "prob_sconto7": 0.5332398831470953,
+  "prob_altri_N": {
+   "N=6": 0.553299933199723,
+   "N=71": 0.30408360642174115
+  },
+  "prob_senza_sconto": 0.8141170678034104,
+  "prob_battere_titolo": 0.07780560012539489,
+  "prob_battere_spy": 0.10507439096757737,
+  "sharpe_titolo": 0.791407827454962,
+  "annuo_composto_titolo": 0.3502593106916212,
+  "discesa_titolo": -0.8175660419959364,
+  "sharpe_spy": 0.7343292732497151,
+  "annuo_composto_spy": 0.12188975172658845,
+  "titolo_stessa_esposizione": {
+   "esposizione_media": 0.13192966102973305,
+   "annuo_somma_oltre": 0.06859531287559284,
+   "discesa": -0.15770309684071904,
+   "sharpe": 0.7914078274549621
+  },
+  "quota_tempo_con_posizione": 0.28180212014134276,
+  "quota_tempo_con_garanzia": 0.28180212014134276,
+  "anni_non_positivi": [
+   2017,
+   2022
+  ],
+  "correlazione_spy": 0.7072721430314178,
+  "operazioni_per_anno_titolo": {
+   "2016": {
+    "TQQQ": 5
+   },
+   "2018": {
+    "TQQQ": 15
+   },
+   "2019": {
+    "TQQQ": 8
+   },
+   "2020": {
+    "TQQQ": 27
+   },
+   "2021": {
+    "TQQQ": 7
+   },
+   "2022": {
+    "TQQQ": 35
+   },
+   "2023": {
+    "TQQQ": 4
+   },
+   "2024": {
+    "TQQQ": 5
+   }
+  },
+  "serie_vittorie": {
+   "operazioni_chiuse": 106,
+   "peggiore_perdita_dollari": -17721.805352987903,
+   "peggiore_data": "2020-03-30",
+   "peggiore_titolo": "TQQQ",
+   "peggiore_tipo": "put",
+   "serie_vinte_piu_lunga_prima": 14,
+   "vinte_subito_prima": 14,
+   "operazioni_prima_della_peggiore": 28
+  },
+  "motivi": [
+   "anni non positivi 2017,2022",
+   "t robusto 0.92 sotto 3",
+   "probabilita' con sconto N=7 0.53 sotto 0,80",
+   "non batte il titolo tenuto (probabilita' 0.08)",
+   "non batte lo SPY (probabilita' 0.11)"
+  ],
+  "passa": false
+ },
+ {
+  "variante": "K5s",
+  "giorni": 2264,
+  "operazioni": 216,
+  "put": 216,
+  "leap": 0,
+  "assegnate": 24,
+  "chiuse_50": 190,
+  "quota_assegnate": 0.1111111111111111,
+  "rend_medio_per_put_su_garanzia": 0.028547769761394115,
+  "sharpe": 0.726347671933963,
+  "sharpe_totale": 0.811343877833614,
+  "annuo_composto_conto": 0.17364979503045275,
+  "annuo_composto_oltre": 0.1508359978994116,
+  "annuo_somma_oltre": 0.16771831578713645,
+  "discesa_max": -0.4685229376531551,
+  "discesa_max_oltre": -0.4689057672618958,
+  "giorni_sott_acqua": 1371,
+  "marzo2020": {
+   "rendimento": -0.37620853355489026,
+   "discesa_max": -0.4663910014445366,
+   "assegnate": 2,
+   "perdita_assegnate_dollari": -73759.69744931262,
+   "perdita_assegnate_su_conto": -0.3395220717894861,
+   "put_toccate": 5,
+   "titolo_tenuto": -0.6540304769648065,
+   "titolo_discesa": -0.7430774946148424
+  },
+  "anno2022": {
+   "rendimento": -0.3227201591253359,
+   "per_mese": {
+    "1": -0.08750962312151878,
+    "2": -0.009530342941986403,
+    "3": -0.012153436282832164,
+    "4": -0.13280025003336693,
+    "5": 0.07551323495298967,
+    "6": -0.1605326345019955,
+    "7": 0.05084796773400946,
+    "8": -0.08948824552618806,
+    "9": -0.06642587751201068,
+    "10": -0.005073363652367213,
+    "11": 0.07120642922023968,
+    "12": 0.017728619154985026
+   },
+   "discesa_max": -0.45097764488608094,
+   "assegnate": 12,
+   "perdita_assegnate_dollari": -166666.86361610112,
+   "perdita_assegnate_su_conto": -0.5507479600067188,
+   "titolo_tenuto": -0.8201605988760696,
+   "titolo_discesa": -0.8547119368253709
+  },
+  "per_anno_composto": {
+   "2016": 0.1700381541793916,
+   "2017": 0.027019015053406426,
+   "2018": 0.24261332317908457,
+   "2019": 0.34513278267620007,
+   "2020": 0.12138996950009262,
+   "2021": 0.26997169251257147,
+   "2022": -0.3362299743840119,
+   "2023": 0.412322895143858,
+   "2024": 0.3175601765234517
+  },
+  "per_anno_somma": {
+   "2016": 0.16038172583621008,
+   "2017": 0.026879948580716975,
+   "2018": 0.23455774909813482,
+   "2019": 0.30392372555871217,
+   "2020": 0.19699705187704505,
+   "2021": 0.2566134977563289,
+   "2022": -0.33633974418556,
+   "2023": 0.3590059309206422,
+   "2024": 0.306553049897192
+  },
+  "t_robusto": 2.1771206131199428,
+  "t_senza_tetto": 2.355413801467602,
+  "giorni_efficaci_tetto": 2264,
+  "prob_sconto7": 0.9004995730235807,
+  "prob_altri_N": {
+   "N=6": 0.9088782155209412,
+   "N=71": 0.758469148414202
+  },
+  "prob_senza_sconto": 0.9810703048226965,
+  "prob_battere_titolo": 0.4152281983601399,
+  "prob_battere_spy": 0.49089828123557855,
+  "sharpe_titolo": 0.8012488504876271,
+  "annuo_composto_titolo": 0.37204551933156194,
+  "discesa_titolo": -0.856586316196989,
+  "sharpe_spy": 0.7343292732497151,
+  "annuo_composto_spy": 0.12188975172658845,
+  "titolo_stessa_esposizione": {
+   "esposizione_media": 0.2581069638544065,
+   "annuo_somma_oltre": 0.1595119707616727,
+   "discesa": -0.33567636109674914,
+   "sharpe": 0.8012488504876268
+  },
+  "quota_tempo_con_posizione": 0.5830388692579506,
+  "quota_tempo_con_garanzia": 0.5821554770318021,
+  "anni_non_positivi": [
+   2022
+  ],
+  "correlazione_spy": 0.7140969636459227,
+  "operazioni_per_anno_titolo": {
+   "2016": {
+    "TQQQ": 3,
+    "SOXL": 10
+   },
+   "2017": {
+    "SOXL": 2
+   },
+   "2018": {
+    "SOXL": 18,
+    "TQQQ": 2
+   },
+   "2019": {
+    "SOXL": 24
+   },
+   "2020": {
+    "SOXL": 24,
+    "TQQQ": 9
+   },
+   "2021": {
+    "TQQQ": 9,
+    "SOXL": 16
+   },
+   "2022": {
+    "SOXL": 33,
+    "TQQQ": 3
+   },
+   "2023": {
+    "SOXL": 28
+   },
+   "2024": {
+    "SOXL": 35
+   }
+  },
+  "serie_vittorie": {
+   "operazioni_chiuse": 215,
+   "peggiore_perdita_dollari": -44903.843706193846,
+   "peggiore_data": "2024-08-12",
+   "peggiore_titolo": "SOXL",
+   "peggiore_tipo": "put",
+   "serie_vinte_piu_lunga_prima": 35,
+   "vinte_subito_prima": 35,
+   "operazioni_prima_della_peggiore": 198
+  },
+  "motivi": [
+   "anni non positivi 2022",
+   "t robusto 2.18 sotto 3",
+   "non batte il titolo tenuto (probabilita' 0.42)",
+   "non batte lo SPY (probabilita' 0.49)"
+  ],
+  "passa": false
+ },
+ {
+  "variante": "K5v",
+  "giorni": 2264,
+  "operazioni": 202,
+  "put": 202,
+  "leap": 0,
+  "assegnate": 22,
+  "chiuse_50": 179,
+  "quota_assegnate": 0.10891089108910891,
+  "rend_medio_per_put_su_garanzia": 0.02923079137437255,
+  "sharpe": 0.7069152899493993,
+  "sharpe_totale": 0.7896318146953188,
+  "annuo_composto_conto": 0.17236483245401968,
+  "annuo_composto_oltre": 0.14957022751014382,
+  "annuo_somma_oltre": 0.16788923839590705,
+  "discesa_max": -0.37500266494415724,
+  "discesa_max_oltre": -0.37537262678438454,
+  "giorni_sott_acqua": 1170,
+  "marzo2020": {
+   "rendimento": -0.26843217549102993,
+   "discesa_max": -0.3750026649441571,
+   "assegnate": 1,
+   "perdita_assegnate_dollari": -25173.42416950752,
+   "perdita_assegnate_su_conto": -0.15058389343116046,
+   "put_toccate": 4,
+   "titolo_tenuto": -0.6540304769648065,
+   "titolo_discesa": -0.7430774946148424
+  },
+  "anno2022": {
+   "rendimento": -0.21583835873561574,
+   "per_mese": {
+    "1": -0.08304601374073217,
+    "2": -0.02572911982317405,
+    "3": -0.0015055504267605935,
+    "4": -0.10552617027494549,
+    "5": 0.10402849314472618,
+    "6": -0.10713812988219551,
+    "7": 0.045681287328598996,
+    "8": -0.026781329720030222,
+    "9": -0.08539448060085097,
+    "10": 0.017633235591823393,
+    "11": 0.0693529127531014,
+    "12": -0.015661319341988666
+   },
+   "discesa_max": -0.33730547542332856,
+   "assegnate": 10,
+   "perdita_assegnate_dollari": -155000.76797246467,
+   "perdita_assegnate_su_conto": -0.488735910144367,
+   "titolo_tenuto": -0.8201605988760696,
+   "titolo_discesa": -0.8547119368253709
+  },
+  "per_anno_composto": {
+   "2016": 0.10200010865798048,
+   "2017": -5.551115123125783e-15,
+   "2018": 0.14341536887144768,
+   "2019": 0.23079375507969724,
+   "2020": 0.3469368065810421,
+   "2021": 0.4350598233851459,
+   "2022": -0.23147502389244934,
+   "2023": 0.3658406312668261,
+   "2024": 0.11176372494454756
+  },
+  "per_anno_somma": {
+   "2016": 0.1056876549110693,
+   "2017": -1.7894276309097596e-16,
+   "2018": 0.16405619420323778,
+   "2019": 0.219169361147241,
+   "2020": 0.3731298374157202,
+   "2021": 0.3860727510518141,
+   "2022": -0.19298695482986467,
+   "2023": 0.3265551974841854,
+   "2024": 0.1276504249866748
+  },
+  "t_robusto": 2.1188748982710615,
+  "t_senza_tetto": 2.7795633642999222,
+  "giorni_efficaci_tetto": 2264,
+  "prob_sconto7": 0.8961340322131323,
+  "prob_altri_N": {
+   "N=6": 0.9049949218676745,
+   "N=71": 0.7460511824745146
+  },
+  "prob_senza_sconto": 0.9808560316192245,
+  "prob_battere_titolo": 0.39109598384488925,
+  "prob_battere_spy": 0.467982529572196,
+  "sharpe_titolo": 0.8012488504876271,
+  "annuo_composto_titolo": 0.37204551933156194,
+  "discesa_titolo": -0.856586316196989,
+  "sharpe_spy": 0.7343292732497151,
+  "annuo_composto_spy": 0.12188975172658845,
+  "titolo_stessa_esposizione": {
+   "esposizione_media": 0.22895601304132213,
+   "annuo_somma_oltre": 0.141496472286418,
+   "discesa": -0.3019986239147232,
+   "sharpe": 0.8012488504876267
+  },
+  "quota_tempo_con_posizione": 0.5185512367491166,
+  "quota_tempo_con_garanzia": 0.5185512367491166,
+  "anni_non_positivi": [
+   2017,
+   2022
+  ],
+  "correlazione_spy": 0.7618245955698111,
+  "operazioni_per_anno_titolo": {
+   "2016": {
+    "SOXL": 13
+   },
+   "2018": {
+    "SOXL": 15,
+    "TQQQ": 8
+   },
+   "2019": {
+    "SOXL": 15,
+    "TQQQ": 4
+   },
+   "2020": {
+    "SOXL": 30,
+    "TQQQ": 3
+   },
+   "2021": {
+    "SOXL": 35,
+    "TQQQ": 1
+   },
+   "2022": {
+    "SOXL": 31,
+    "TQQQ": 5
+   },
+   "2023": {
+    "SOXL": 24,
+    "TQQQ": 1
+   },
+   "2024": {
+    "SOXL": 16,
+    "TQQQ": 1
+   }
+  },
+  "serie_vittorie": {
+   "operazioni_chiuse": 201,
+   "peggiore_perdita_dollari": -25173.42416950752,
+   "peggiore_data": "2020-03-30",
+   "peggiore_titolo": "SOXL",
+   "peggiore_tipo": "put",
+   "serie_vinte_piu_lunga_prima": 16,
+   "vinte_subito_prima": 14,
+   "operazioni_prima_della_peggiore": 57
+  },
+  "motivi": [
+   "anni non positivi 2017,2022",
+   "t robusto 2.12 sotto 3",
+   "non batte il titolo tenuto (probabilita' 0.39)",
+   "non batte lo SPY (probabilita' 0.47)"
+  ],
+  "passa": false
+ },
+ {
+  "variante": "K6s",
+  "giorni": 2264,
+  "operazioni": 107,
+  "put": 107,
+  "leap": 0,
+  "assegnate": 13,
+  "chiuse_50": 94,
+  "quota_assegnate": 0.12149532710280374,
+  "rend_medio_per_put_su_garanzia": 0.015512770894716312,
+  "sharpe": 0.5668161656224021,
+  "sharpe_totale": 0.759461047386032,
+  "annuo_composto_conto": 0.07485158931096692,
+  "annuo_composto_oltre": 0.05394844047726832,
+  "annuo_somma_oltre": 0.057762325205648564,
+  "discesa_max": -0.16900335715172043,
+  "discesa_max_oltre": -0.17846020367602267,
+  "giorni_sott_acqua": 1470,
+  "marzo2020": {
+   "rendimento": 0.011159302346240851,
+   "discesa_max": -0.012962414631847441,
+   "assegnate": 0,
+   "perdita_assegnate_dollari": 0.0,
+   "perdita_assegnate_su_conto": 0.0,
+   "put_toccate": 1,
+   "titolo_tenuto": -0.6540304769648065,
+   "titolo_discesa": -0.7430774946148424
+  },
+  "anno2022": {
+   "rendimento": -0.0782041943944628,
+   "per_mese": {
+    "1": -0.050268158300251,
+    "2": 0.008909760893522911,
+    "3": 0.025897161635214605,
+    "4": -0.06841281488796958,
+    "5": 0.016761075445592688,
+    "6": -0.08535591022379352,
+    "7": -0.012779073368635818,
+    "8": 0.015429177862306354,
+    "9": 0.017324651112657463,
+    "10": 0.019023382256460053,
+    "11": 0.013779228141375999,
+    "12": 0.027381945872037683
+   },
+   "discesa_max": -0.16900335715172032,
+   "assegnate": 3,
+   "perdita_assegnate_dollari": -35273.23628600038,
+   "perdita_assegnate_su_conto": -0.22818800153290064,
+   "titolo_tenuto": -0.8201605988760696,
+   "titolo_discesa": -0.8547119368253709
+  },
+  "per_anno_composto": {
+   "2016": -0.0014060002266697014,
+   "2017": 0.07144293880798558,
+   "2018": -0.021528293842481783,
+   "2019": 0.03864810384135109,
+   "2020": 0.1959091149695018,
+   "2021": 0.12357112030357542,
+   "2022": -0.0965718721777572,
+   "2023": 0.06268514304131778,
+   "2024": 0.1429846905826937
+  },
+  "per_anno_somma": {
+   "2016": 0.00178916414100877,
+   "2017": 0.06981377515609573,
+   "2018": -0.013301480159720965,
+   "2019": 0.04424039533841033,
+   "2020": 0.18311190361541385,
+   "2021": 0.11965115653908606,
+   "2022": -0.08811609487801082,
+   "2023": 0.06480285141932952,
+   "2024": 0.13661465527652236
+  },
+  "t_robusto": 1.6989483214566323,
+  "t_senza_tetto": 2.1577808868369788,
+  "giorni_efficaci_tetto": 2264,
+  "prob_sconto7": 0.8025769199952368,
+  "prob_altri_N": {
+   "N=6": 0.816386892149878,
+   "N=71": 0.5994821404108278
+  },
+  "prob_senza_sconto": 0.9519784270624104,
+  "prob_battere_titolo": 0.24561099173160528,
+  "prob_battere_spy": 0.3114056009533318,
+  "sharpe_titolo": 0.8012488504876271,
+  "annuo_composto_titolo": 0.37204551933156194,
+  "discesa_titolo": -0.856586316196989,
+  "sharpe_spy": 0.7343292732497151,
+  "annuo_composto_spy": 0.12188975172658845,
+  "titolo_stessa_esposizione": {
+   "esposizione_media": 0.13721958260604206,
+   "annuo_somma_oltre": 0.08480269467247166,
+   "discesa": -0.18888328673675758,
+   "sharpe": 0.8012488504876268
+  },
+  "quota_tempo_con_posizione": 0.44787985865724383,
+  "quota_tempo_con_garanzia": 0.4456713780918728,
+  "anni_non_positivi": [
+   2018,
+   2022
+  ],
+  "correlazione_spy": 0.5506436932266054,
+  "operazioni_per_anno_titolo": {
+   "2016": {
+    "TQQQ": 6,
+    "SOXL": 5
+   },
+   "2017": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2018": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2019": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2020": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2021": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2022": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2023": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2024": {
+    "TQQQ": 6,
+    "SOXL": 6
+   }
+  },
+  "serie_vittorie": {
+   "operazioni_chiuse": 107,
+   "peggiore_perdita_dollari": -16051.100142728283,
+   "peggiore_data": "2022-07-05",
+   "peggiore_titolo": "SOXL",
+   "peggiore_tipo": "put",
+   "serie_vinte_piu_lunga_prima": 31,
+   "vinte_subito_prima": 1,
+   "operazioni_prima_della_peggiore": 76
+  },
+  "motivi": [
+   "anni non positivi 2018,2022",
+   "t robusto 1.70 sotto 3",
+   "non batte il titolo tenuto (probabilita' 0.25)",
+   "non batte lo SPY (probabilita' 0.31)"
+  ],
+  "passa": false
+ },
+ {
+  "variante": "K6v",
+  "giorni": 2264,
+  "operazioni": 107,
+  "put": 107,
+  "leap": 0,
+  "assegnate": 16,
+  "chiuse_50": 90,
+  "quota_assegnate": 0.14953271028037382,
+  "rend_medio_per_put_su_garanzia": 0.008094474442651435,
+  "sharpe": 0.28404949780761496,
+  "sharpe_totale": 0.4578002771822665,
+  "annuo_composto_conto": 0.046367671822346024,
+  "annuo_composto_oltre": 0.02601530411221442,
+  "annuo_somma_oltre": 0.03211056336357291,
+  "discesa_max": -0.19372224009281414,
+  "discesa_max_oltre": -0.2029114083453747,
+  "giorni_sott_acqua": 1646,
+  "marzo2020": {
+   "rendimento": -0.08500645199203205,
+   "discesa_max": -0.14534902957912021,
+   "assegnate": 0,
+   "perdita_assegnate_dollari": 0.0,
+   "perdita_assegnate_su_conto": 0.0,
+   "put_toccate": 1,
+   "titolo_tenuto": -0.6540304769648065,
+   "titolo_discesa": -0.7430774946148424
+  },
+  "anno2022": {
+   "rendimento": -0.16623959343052996,
+   "per_mese": {
+    "1": -0.04146060832198617,
+    "2": 0.0030141423038523296,
+    "3": 0.01666678629326679,
+    "4": -0.08571141493770418,
+    "5": 0.01574923434642095,
+    "6": -0.0909432636239409,
+    "7": -0.013400208417566395,
+    "8": 0.0192459284501858,
+    "9": 0.014428887174807503,
+    "10": 0.018488799204884998,
+    "11": 0.017695808233851418,
+    "12": -0.0444157916411938
+   },
+   "discesa_max": -0.19372224009281558,
+   "assegnate": 4,
+   "perdita_assegnate_dollari": -39624.38552360321,
+   "perdita_assegnate_su_conto": -0.2793413582419441,
+   "titolo_tenuto": -0.8201605988760696,
+   "titolo_discesa": -0.8547119368253709
+  },
+  "per_anno_composto": {
+   "2016": 0.07709425401086545,
+   "2017": 0.06949205901609612,
+   "2018": 0.002613471580156901,
+   "2019": 0.02172711229462232,
+   "2020": 0.04336957984653034,
+   "2021": 0.08895311921986782,
+   "2022": -0.18286408742830662,
+   "2023": 0.06315591159013678,
+   "2024": 0.0813571775230062
+  },
+  "per_anno_somma": {
+   "2016": 0.07639655280059715,
+   "2017": 0.0681171726173285,
+   "2018": 0.011737653792711512,
+   "2019": 0.027740201614677988,
+   "2020": 0.05632148162021539,
+   "2021": 0.08848585697004747,
+   "2022": -0.18935380405766358,
+   "2023": 0.06495797093693918,
+   "2024": 0.08393981425171426
+  },
+  "t_robusto": 0.8513967081036506,
+  "t_senza_tetto": 1.0792575681349792,
+  "giorni_efficaci_tetto": 2264,
+  "prob_sconto7": 0.5082780285863137,
+  "prob_altri_N": {
+   "N=6": 0.5287049551135704,
+   "N=71": 0.27983409894135974
+  },
+  "prob_senza_sconto": 0.7999219025225048,
+  "prob_battere_titolo": 0.06277083206695987,
+  "prob_battere_spy": 0.0911495907524818,
+  "sharpe_titolo": 0.8012488504876271,
+  "annuo_composto_titolo": 0.37204551933156194,
+  "discesa_titolo": -0.856586316196989,
+  "sharpe_spy": 0.7343292732497151,
+  "annuo_composto_spy": 0.12188975172658845,
+  "titolo_stessa_esposizione": {
+   "esposizione_media": 0.14107629699000368,
+   "annuo_somma_oltre": 0.08718617206054256,
+   "discesa": -0.19385522691721602,
+   "sharpe": 0.801248850487627
+  },
+  "quota_tempo_con_posizione": 0.4575971731448763,
+  "quota_tempo_con_garanzia": 0.4553886925795053,
+  "anni_non_positivi": [
+   2022
+  ],
+  "correlazione_spy": 0.6836503286482022,
+  "operazioni_per_anno_titolo": {
+   "2016": {
+    "SOXL": 6,
+    "TQQQ": 5
+   },
+   "2017": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2018": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2019": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2020": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2021": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2022": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2023": {
+    "TQQQ": 6,
+    "SOXL": 6
+   },
+   "2024": {
+    "TQQQ": 6,
+    "SOXL": 6
+   }
+  },
+  "serie_vittorie": {
+   "operazioni_chiuse": 107,
+   "peggiore_perdita_dollari": -16150.070892851036,
+   "peggiore_data": "2022-07-05",
+   "peggiore_titolo": "SOXL",
+   "peggiore_tipo": "put",
+   "serie_vinte_piu_lunga_prima": 27,
+   "vinte_subito_prima": 1,
+   "operazioni_prima_della_peggiore": 76
+  },
+  "motivi": [
+   "anni non positivi 2022",
+   "t robusto 0.85 sotto 3",
+   "probabilita' con sconto N=7 0.51 sotto 0,80",
+   "non batte il titolo tenuto (probabilita' 0.06)",
+   "non batte lo SPY (probabilita' 0.09)"
+  ],
+  "passa": false
+ }
+]
