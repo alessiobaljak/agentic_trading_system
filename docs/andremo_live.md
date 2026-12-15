@@ -1570,3 +1570,4 @@ il conto vero sei passi, fra cui la parità di F5 e le spese a limite.
 * **14 dicembre, giro delle 12:17**: raccolta 25 fonti su 25 (116 articoli); controlli in avanti: niente di nuovo; test su GitHub verdi; battito 11:35; monitor e stato lanciati.
 * **14 dicembre, giro delle 16:17**: raccolta 25 fonti su 25 (201 articoli, molti più del solito); controlli in avanti: niente di nuovo; test su GitHub verdi; battito 15:37; monitor e stato lanciati.
 * **14 dicembre, giro delle 20:17**: raccolta (139 articoli nuovi da 25 fonti su 25); controlli in avanti: niente di nuovo; test su GitHub verdi; battito 19:40; monitor e stato lanciati; scout della sera: nessuna idea con un perché forte (`research/programma7/bozze/idee_2026-12-14_giro2017.md`).
+* **15 dicembre, giro delle 00:17**: raccolta 25 fonti su 25 (132 articoli); controlli in avanti: niente di nuovo; test su GitHub verdi; battito 23:43; monitor e stato lanciati.
