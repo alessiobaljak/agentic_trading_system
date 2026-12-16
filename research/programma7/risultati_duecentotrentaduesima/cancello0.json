@@ -1,0 +1,73 @@
+{
+ "A": {
+  "giorni_decisione": 701,
+  "giorni_con_posizioni": 701,
+  "giorni_saltati_meno_di_20": 0,
+  "monete_con_segnale_mediana": 81.0,
+  "quota_stesso_lato_G1": {
+   "long": 0.5666502469413618,
+   "short": 0.34076639963295835
+  },
+  "quota_stesso_lato_F5": {
+   "long": 0.5066666128816089,
+   "short": 0.28816608671881383
+  },
+  "corr_rango_x_punteggio_F5": 0.350588499951269,
+  "corr_rango_x_rend7": -0.04806221905017092,
+  "corr_rango_x_rend28": -0.03619482726185939,
+  "corr_rango_x_ln_volume30": -0.14261024798582272,
+  "si_ferma": true,
+  "motivi": [
+   "quota stesso lato sopra 35%",
+   "correlazione con il punteggio di F5 sopra +0,30"
+  ],
+  "corr_rango_e_b": -0.350588499951269
+ },
+ "B": {
+  "giorni_decisione": 100,
+  "giorni_con_posizioni": 100,
+  "giorni_saltati_meno_di_20": 0,
+  "monete_con_segnale_mediana": 81.0,
+  "quota_stesso_lato_G1": {
+   "long": 0.5590835814898272,
+   "short": 0.33390532076917856
+  },
+  "quota_stesso_lato_F5": {
+   "long": 0.5429983336463818,
+   "short": 0.30809185388877136
+  },
+  "corr_rango_x_punteggio_F5": 0.34710809360263595,
+  "corr_rango_x_rend7": -0.05477396032143903,
+  "corr_rango_x_rend28": -0.036669043920281134,
+  "corr_rango_x_ln_volume30": -0.14314315023666827,
+  "si_ferma": true,
+  "motivi": [
+   "quota stesso lato sopra 35%",
+   "correlazione con il punteggio di F5 sopra +0,30"
+  ],
+  "corr_rango_e_b": -0.34710809360263595
+ },
+ "C": {
+  "giorni_decisione": 100,
+  "giorni_con_posizioni": 100,
+  "giorni_saltati_meno_di_20": 0,
+  "monete_con_segnale_mediana": 81.0,
+  "quota_stesso_lato_G1": {
+   "long": 0.49460363440359073,
+   "short": 0.30337417587921023
+  },
+  "quota_stesso_lato_F5": {
+   "long": 0.49868995455631954,
+   "short": 0.2812669638734856
+  },
+  "corr_rango_x_punteggio_F5": 0.24645954826674185,
+  "corr_rango_x_rend7": -0.015497875779948551,
+  "corr_rango_x_rend28": -0.05134114043840323,
+  "corr_rango_x_ln_volume30": -0.16557246306011272,
+  "si_ferma": true,
+  "motivi": [
+   "quota stesso lato sopra 35%"
+  ],
+  "corr_rango_e_b": -0.3186770135899249
+ }
+}
