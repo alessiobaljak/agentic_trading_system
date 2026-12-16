@@ -1,0 +1,7 @@
+ora_utc,id_prova,variante,parametri,impronta,scala,commit,seme,notti,sharpe_oltre_contanti,sharpe_lordo,annuo_composto,t_robusto,prob_N8,prob_battere_spy,anni_non_positivi,sopra_p90_caso,esito,note
+2026-12-16T20:06:41+00:00,84,V1,"[""SPY"", ""lungo_dopo_debole""]",c00318ec76,giorno (notte),5adf618+codice non committato,7,70,-0.1073,-0.0223,-0.00242,-0.319,0.0698,0.0017,"2016,2018,2019,2020,2022,2023",False,non misurabile,
+2026-12-16T20:06:41+00:00,84,V2,"[""SPY"", ""contro""]",3c3c9f0439,giorno (notte),5adf618+codice non committato,7,121,0.216,0.2876,0.00878,0.57,0.3142,0.0377,"2016,2018,2019,2021,2023",False,non misurabile,
+2026-12-16T20:06:41+00:00,84,V3,"[""SPY"", ""con""]",11319251e0,giorno (notte),5adf618+codice non committato,7,121,-0.4074,-0.3346,-0.01928,-1.066,0.0047,0.0,"2016,2017,2020,2021,2022,2024",,non misurabile,
+2026-12-16T20:06:41+00:00,84,V4,"[""QQQ"", ""contro""]",780464e43c,giorno (notte),5adf618+codice non committato,7,94,0.0534,0.1078,0.00143,0.159,0.161,0.0073,"2017,2018,2019,2021,2023,2024",False,non misurabile,
+2026-12-16T20:06:41+00:00,84,V5,"[""IWM"", ""contro""]",5e9ee5d82a,giorno (notte),5adf618+codice non committato,7,74,0.3251,0.3742,0.01202,0.966,0.4278,0.0411,"2016,2017,2019,2021,2023",False,non misurabile,
+2026-12-16T20:06:41+00:00,84,V6,"[""SPY"", ""calendario""]",3c606e8bf2,giorno (notte),5adf618+codice non committato,7,474,0.0922,0.3239,0.00341,0.274,0.1978,0.0131,"2019,2022,2023",False,non promettente,
