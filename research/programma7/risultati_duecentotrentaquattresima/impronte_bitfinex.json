@@ -1,0 +1,385 @@
+{
+ "scritto": "2026-12-16 19:27:36",
+ "fine_ms_esclusa": 1735689600000,
+ "pausa_secondi": 6.2,
+ "file": {
+  "fUSD_funding.pkl": {
+   "sha256": "1224c90aa14903e7fbc0be1381c056ddd90dd6a0e87754dba4f09eb68d956b28",
+   "righe": 52589,
+   "primo_ms": 1546301101000,
+   "ultimo_ms": 1735686300000,
+   "richieste": 217,
+   "stato": "finita"
+  },
+  "tADAUSD_long.pkl": {
+   "sha256": "8a8e08a7a42ed872f3cb0b3310473af492689c8e897bd3d925ab8f79a8971958",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tADAUSD_short.pkl": {
+   "sha256": "569d65bc68b07bc8c93d4aaccd7fbd24db9f1f315c2539745d0be3f1a130acb1",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tALGUSD_long.pkl": {
+   "sha256": "d5123414f07ae0f44ab0ab02dad184b4b49e88de89b49b7f3fe249adbd279da4",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tALGUSD_short.pkl": {
+   "sha256": "7ca0e09d8b26494ed9f5a030990c08898a2294648c511075c4df537872bdf5e9",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tAPTUSD_long.pkl": {
+   "sha256": "5546f8ffb4d787620f5b2c549e2ddd76879f015a757c0c239c743656de80ee1c",
+   "righe": 16807,
+   "primo_ms": 1675148400000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 2,
+   "stato": "finita"
+  },
+  "tAPTUSD_short.pkl": {
+   "sha256": "ac8a15698e0a2c5a879b5ee37f85a83a9fe51452b056869a218bc539fb258826",
+   "righe": 14992,
+   "primo_ms": 1675123200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 2,
+   "stato": "finita"
+  },
+  "tAVAX:USD_long.pkl": {
+   "sha256": "48103354148fe7a8f3896471f98d663c4d6055afdd22584be28bd22c60c6c94a",
+   "righe": 29850,
+   "primo_ms": 1628193600000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 3,
+   "stato": "finita"
+  },
+  "tAVAX:USD_short.pkl": {
+   "sha256": "e422ad2c359c69b4050c41c2e47090a24d03fac9e2c49de26769c712f1b56fba",
+   "righe": 29826,
+   "primo_ms": 1628175600000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 3,
+   "stato": "finita"
+  },
+  "tBCHN:USD_long.pkl": {
+   "sha256": "1b176f38429d33c4280c015c4385c21fe0c2b7cdaf5079e54be72024a6f334a6",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tBCHN:USD_short.pkl": {
+   "sha256": "c6e7bb6a08c3f44c49dd581e8657c6f11b44dbf35ceb3b26878c784574c0ba0d",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tBTCUSD_long.pkl": {
+   "sha256": "3b6b6aa25e080db26c66b0670dc1baefb4d76429d9c4d142f11cfeeeb6adde81",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tBTCUSD_short.pkl": {
+   "sha256": "e8bc10a1d0f2ea36d3c2a2f70d78261d350e0de4527a4c7ac805ae89bbc75ff9",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tDOGE:USD_long.pkl": {
+   "sha256": "9fb60f36dbb049d088e5c7c98af418696d9c4859fbf771ea166548982ec7aa6c",
+   "righe": 32090,
+   "primo_ms": 1620122400000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tDOGE:USD_short.pkl": {
+   "sha256": "9a97084296f78dfa75bc8b55368783a7e88869b89c4da395da1b0387de7d94d4",
+   "righe": 32089,
+   "primo_ms": 1620126000000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tDOTUSD_long.pkl": {
+   "sha256": "db7bf481ad9114a3a78511d2d3770d0d8880e2310d8efc2e9e1fbe49af8158fe",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tDOTUSD_short.pkl": {
+   "sha256": "d0422bb8aab33af81a70d7ca8f61a00fdf96e2b98770865f90058d8973b8a041",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tDSHUSD_long.pkl": {
+   "sha256": "0664d2a747c21019900d72e84cd4be8e9dac1d35cc70c3cdbbaf520a9216ff14",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tDSHUSD_short.pkl": {
+   "sha256": "5e886495a6514de9d48a98266645a932560f423ce1015551da4484e8d308d6bb",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tETCUSD_long.pkl": {
+   "sha256": "c5ce2ead89ea32b81bd87ef2f9d0608763b17c6cb51bf5acdaf45adb387e5ce7",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tETCUSD_short.pkl": {
+   "sha256": "96ffe8c1d97089e27e2b62720d97fb22be12256dc36b5f8b23420b83ca05c22f",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tETHUSD_long.pkl": {
+   "sha256": "96ea2bb5594cc7dd12148838852b92a2d0be3b157b59ab451df642703baad938",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tETHUSD_short.pkl": {
+   "sha256": "f30a7d62c62b91ffd182de67d6cbfca4e5e554b26504908fc33807139c9c0039",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tFILUSD_long.pkl": {
+   "sha256": "586862b9f3f28e7ec1f376854c82e6dbb9f71e63acd4fefad0c7989db9c3ea75",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tFILUSD_short.pkl": {
+   "sha256": "160959ada71c5275effed00a08520e5545883f4e6a05d0eea10ac8ed893747ed",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tIOTUSD_long.pkl": {
+   "sha256": "4078ee36c8984e1f20d4f2bb95d418e76bc653e688f512bae7d8f23eaaaf589d",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tIOTUSD_short.pkl": {
+   "sha256": "eea39aaa2b196ffc2d5c2cfc73f9e97cb87fe933e461812f07e1cc1376203391",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tLINK:USD_long.pkl": {
+   "sha256": "c00ef09f9299e024279dffc314fa80cb73e2bdad3df174cde42bc0e4a2b4fdbb",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tLINK:USD_short.pkl": {
+   "sha256": "606c58788060c708107ee75515f60e221fc0d2a207a92c0620668de9e4fc0870",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tLTCUSD_long.pkl": {
+   "sha256": "e17f3200893f4ddd58ad44b43848fa113c1115b20b6344c3b2ca3f7949d49266",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tLTCUSD_short.pkl": {
+   "sha256": "0c37b783b3d925bbd9bc58fd881fa75b4b299fba4b32e490a81f9f9bca42d1fe",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tSHIB:USD_long.pkl": {
+   "sha256": "a4846c2c779820521ebda4c1fce6d5fac45d587a1567bc3aed42b839daba0049",
+   "righe": 27552,
+   "primo_ms": 1636466400000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 3,
+   "stato": "finita"
+  },
+  "tSHIB:USD_short.pkl": {
+   "sha256": "790ba1a1634000bc934803d8cb188404426effa78825d98a0edff9b58735a029",
+   "righe": 25926,
+   "primo_ms": 1636498800000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 3,
+   "stato": "finita"
+  },
+  "tSOLUSD_long.pkl": {
+   "sha256": "eb9896357499fbdab79a7d197da5fc10dfadf7ef29d8ae934e39582ca7cca484",
+   "righe": 31442,
+   "primo_ms": 1622455200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tSOLUSD_short.pkl": {
+   "sha256": "b76ffafdfaf1bb3e40aeebdf20077768c73d0f874a904405435ac315a0f65062",
+   "righe": 31440,
+   "primo_ms": 1622458800000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tTRXUSD_long.pkl": {
+   "sha256": "33094759ba114e07dcf7375090f3ab4c9aab34c13ce26b96800ae50422d6bd06",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tTRXUSD_short.pkl": {
+   "sha256": "4e25cb51d3dda533f51c34c63c43bffcc000f6d71bd07aec0e5e99b8c7cc807f",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tUNIUSD_long.pkl": {
+   "sha256": "7803d547308a02ea6541aeb1f474a6e1be780af9d836609a39d3880d008b9c1c",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tUNIUSD_short.pkl": {
+   "sha256": "09db9b6a3b13f8db6857f7efdfe83f149089d1e3574b526a0aace66c2555edb0",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tXLMUSD_long.pkl": {
+   "sha256": "20332d778645b17ca9355d7af3d9424430a27f6630f0323c1881f3902a973c6e",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tXLMUSD_short.pkl": {
+   "sha256": "33d669906f00537f92167427dfce0f81894e4c6373eece7768645856f07ccaac",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tXMRUSD_long.pkl": {
+   "sha256": "88dd956f3b22f6f5641bd5e27cbaa992f6b3ae53eb82ce3b367f254763107ccb",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tXMRUSD_short.pkl": {
+   "sha256": "a81ddc44b14f0a8e55a96c11d046da4d6e507db734215e81ebcc353cf72f7e53",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tXRPUSD_long.pkl": {
+   "sha256": "26bf2ec0a2f962aba9f3b6ec21df77837e30fd14ffbe650e8e18c69fa5d44640",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tXRPUSD_short.pkl": {
+   "sha256": "313a1a94c02cd772ad034a977aafc31358b0af18385b5319a4e21745df7cb1f6",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tZECUSD_long.pkl": {
+   "sha256": "a122c07678cb651546e8af83d3ffb8c0db07ad2f6812da006a4c10bb54a3cf76",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  },
+  "tZECUSD_short.pkl": {
+   "sha256": "0ddd3ab4463e62af067286aafdc5b1a1e4fe080d4b4e1ac67e07216410b56def",
+   "righe": 33787,
+   "primo_ms": 1614013200000,
+   "ultimo_ms": 1735686000000,
+   "richieste": 4,
+   "stato": "finita"
+  }
+ },
+ "richieste_totali": 393,
+ "mancanti": []
+}

@@ -1,0 +1,127 @@
+{
+ "dati": {
+  "a_serie_trovate": 46,
+  "monete_senza_perpetuo_nel_pannello": [],
+  "b_ore_con_q_fuori_0_1_o_quantita_negative": {},
+  "b_passato": true,
+  "c_q_media_feb2021": {
+   "tBTCUSD": 0.05338167905123763,
+   "tETHUSD": 0.3253010239085909
+  },
+  "c_passato": false,
+  "d_monete_valide_ogni_13_lunedi": {
+   "2021-01-04": 0,
+   "2021-04-05": 18,
+   "2021-07-05": 20,
+   "2021-10-04": 21,
+   "2022-01-03": 22,
+   "2022-04-04": 22,
+   "2022-07-04": 22,
+   "2022-10-03": 22,
+   "2023-01-02": 22,
+   "2023-04-03": 23,
+   "2023-07-03": 22,
+   "2023-10-02": 23,
+   "2024-01-01": 23,
+   "2024-04-01": 22,
+   "2024-07-01": 22,
+   "2024-09-30": 23
+  },
+  "d_primo_lunedi_operativo": "2021-03-29",
+  "coppie_moneta_lunedi_escluse_solo_dalla_soglia_0.0001": 4
+ },
+ "fermata": "controlli di dati",
+ "A": {
+  "lunedi_operativi": 196,
+  "lunedi_che_contano": 196,
+  "monete_in_comune_mediana": 21.0,
+  "quota_stesso_lato_F5": {
+   "long": 0.21774983803045025,
+   "short": 0.140337227964779
+  },
+  "quota_stesso_lato_F5_lettura_ii": {
+   "long": 0.20800129575639775,
+   "short": 0.14103572164796652
+  },
+  "quota_stesso_lato_G1": {
+   "long": 0.2363338192419825,
+   "short": 0.14843975468975468
+  },
+  "quota_stesso_lato_G1_lettura_ii": {
+   "long": 0.2262309685779073,
+   "short": 0.1491443222310569
+  },
+  "corr_rango_x_punteggio_F5": -0.1819469458527453,
+  "corr_rango_x_punteggio_G1": -0.1819469458527453,
+  "corr_rango_x_rend7": 0.0028227034797381994,
+  "corr_rango_x_rend28": 0.039394078918664935,
+  "corr_rango_x_ln_volume30": 0.1630440758830845,
+  "valide_media": 21.637755102040817,
+  "lunedi_con_lista_sotto_3": 0.0,
+  "lunedi_saltati_dopo_il_primo": 0,
+  "si_ferma": false,
+  "motivi": []
+ },
+ "B": {
+  "lunedi_operativi": 196,
+  "lunedi_che_contano": 196,
+  "monete_in_comune_mediana": 21.0,
+  "quota_stesso_lato_F5": {
+   "long": 0.2238459669582118,
+   "short": 0.1599854227405248
+  },
+  "quota_stesso_lato_F5_lettura_ii": {
+   "long": 0.22313532555879492,
+   "short": 0.15899943310657594
+  },
+  "quota_stesso_lato_G1": {
+   "long": 0.2321489310009718,
+   "short": 0.1765427599611273
+  },
+  "quota_stesso_lato_G1_lettura_ii": {
+   "long": 0.22932661159701978,
+   "short": 0.17481980887593132
+  },
+  "corr_rango_x_punteggio_F5": -0.11890193704408776,
+  "corr_rango_x_punteggio_G1": -0.11890193704408776,
+  "corr_rango_x_rend7": 0.020722303949671655,
+  "corr_rango_x_rend28": 0.047541652501902794,
+  "corr_rango_x_ln_volume30": -0.007014647083970003,
+  "valide_media": 21.637755102040817,
+  "lunedi_con_lista_sotto_3": 0.0,
+  "lunedi_saltati_dopo_il_primo": 0,
+  "si_ferma": false,
+  "motivi": []
+ },
+ "C": {
+  "lunedi_operativi": 196,
+  "lunedi_che_contano": 196,
+  "monete_in_comune_mediana": 21.0,
+  "quota_stesso_lato_F5": {
+   "long": 0.3045371720116618,
+   "short": 0.2297254616132167
+  },
+  "quota_stesso_lato_F5_lettura_ii": {
+   "long": 0.3103721250404924,
+   "short": 0.2300635730482669
+  },
+  "quota_stesso_lato_G1": {
+   "long": 0.31843820861677996,
+   "short": 0.24778709102688695
+  },
+  "quota_stesso_lato_G1_lettura_ii": {
+   "long": 0.3208778749595076,
+   "short": 0.24710074505992874
+  },
+  "corr_rango_x_punteggio_F5": 0.11890193704408775,
+  "corr_rango_x_punteggio_G1": 0.11890193704408775,
+  "corr_rango_x_rend7": -0.02072230394967166,
+  "corr_rango_x_rend28": -0.04754165250190281,
+  "corr_rango_x_ln_volume30": 0.0070146470839700095,
+  "valide_media": 21.637755102040817,
+  "lunedi_con_lista_sotto_3": 0.0,
+  "lunedi_saltati_dopo_il_primo": 0,
+  "si_ferma": false,
+  "motivi": []
+ }
+}
