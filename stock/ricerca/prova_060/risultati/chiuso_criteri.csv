@@ -1,0 +1,9 @@
+variante,criterio,vero,numeri
+"V1_21g_target15_tetto1,5",1 rendimento netto positivo,True,0.15160192278808093
+"V1_21g_target15_tetto1,5",2 Sharpe oltre i contanti >= meta' del 2016-2024,False,"[0.2896863441252038, 0.43082928348443295]"
+"V1_21g_target15_tetto1,5","3 discesa <= 1,5 x quella del 2016-2024",True,"[-0.18558187683395622, -0.33852886952398425]"
+"V1_21g_target15_tetto1,5",4 Sharpe oltre i contanti piu' alto dello SPY,False,"[0.2896863441252038, 0.43636719108207017]"
+"V5_21g_target20_tetto2,0",1 rendimento netto positivo,True,0.1612425846092107
+"V5_21g_target20_tetto2,0",2 Sharpe oltre i contanti >= meta' del 2016-2024,False,"[0.2850662495428436, 0.4165966243361926]"
+"V5_21g_target20_tetto2,0","3 discesa <= 1,5 x quella del 2016-2024",True,"[-0.24132028255750404, -0.4358021500657434]"
+"V5_21g_target20_tetto2,0",4 Sharpe oltre i contanti piu' alto dello SPY,False,"[0.2850662495428436, 0.43636719108207017]"

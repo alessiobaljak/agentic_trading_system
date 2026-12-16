@@ -195,3 +195,9 @@ primo prezzo, volume del primo giorno, data di lancio da una fonte).
   Scaricati i moduli di 11.991 società (frames 2015-2023 + `submissions`, 0 mancanti; `dati/p70_sec/`, riutilizzabile): 2.260 eventi 2016-2023, ma solo 931 (41,2%) con un simbolo valido contro la soglia del 60%.
   Il prefisso del documento del bilancio dà il simbolo solo per le società che depositano da sole (di solito dal 2019): 604 eventi (27%) hanno il prefisso del fornitore dei documenti (`F`, `A`, `FORM`, `V`, `TM`: altre società in borsa) e 215 (10%) un documento `d` + cifre; per anno 2016 80/303, 2021 186/344.
   Lezione: il simbolo di una società uscita non si ricava dal nome del documento prima del 2019; serve un'altra fonte (nome della società contro l'elenco di Alpaca con i titoli non più attivi, o il simbolo scritto nella copertina dei bilanci dal 2019). Prima di ogni altra prova su società uscite misurare la copertura del simbolo; vale anche per la prova 72 (`ricerca/prova_070/RISULTATI.md`).
+
+## 16 dicembre 2026: il periodo chiuso delle prove 60 e 61
+Sul 2025-2026 (oltre i contanti) la leva dosata dalla volatilità (60) rende meno dello SPY (+15-16% contro +21,5%): ridurre la quota nei
+giorni agitati è costato più di quanto la leva ha reso. Lo SPY con la gamba di tendenza a 126 giorni (61-V2) fa +26,7% contro +22,7%,
+Sharpe 0,51 contro 0,46: la prima strategia delle azioni che regge sul periodo chiuso, ma con un margine piccolo e una variante scelta
+dopo aver visto il 2016-2024; tutte hanno perso più dello SPY nell'aprile 2025. Si segue in avanti nel paper (`paper/`).
