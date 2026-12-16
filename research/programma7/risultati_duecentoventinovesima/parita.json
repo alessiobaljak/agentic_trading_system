@@ -1,0 +1,38 @@
+{
+ "F5": {
+  "settimane_in_comune": 208,
+  "settimane_mie": 208,
+  "settimane_file": 260,
+  "media_assoluta_punti": 0.015450046603177616,
+  "massima_punti": 0.6196030378700215,
+  "differenza_media_punti": -0.004333174963965869,
+  "ok": true
+ },
+ "G1": {
+  "settimane_in_comune": 208,
+  "settimane_mie": 208,
+  "settimane_file": 208,
+  "media_assoluta_punti": 0.02157118735915536,
+  "massima_punti": 0.5018494268866552,
+  "differenza_media_punti": 0.002552631779405221,
+  "ok": true
+ },
+ "G11": {
+  "settimane_in_comune": 208,
+  "settimane_mie": 208,
+  "settimane_file": 208,
+  "media_assoluta_punti": 0.031244868193302848,
+  "massima_punti": 0.7035452726372987,
+  "differenza_media_punti": 0.0077367994366509835,
+  "ok": true
+ },
+ "G1N": {
+  "settimane_in_comune": 208,
+  "settimane_mie": 208,
+  "settimane_file": 208,
+  "media_assoluta_punti": 0.020819487868379956,
+  "massima_punti": 0.4452598481680531,
+  "differenza_media_punti": 0.00524021367638009,
+  "ok": true
+ }
+}
