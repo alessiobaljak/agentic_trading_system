@@ -31,3 +31,10 @@ di F5 sopra +0,30; correlazione con il rendimento a 7 e a 28 giorni sopra 0,6 in
 
 ## Conto delle prove
 Tre varianti (A, B, C), nella stessa famiglia della 231 e della 232. Atteso stimato: circa 8 USDT l'anno su 1.000 (probabilità circa 0,04).
+
+## Chiuso prima del calcolo (16 dicembre 2026, dopo la verifica e il cancello 0, prima di ogni rendimento)
+Il cancello 0 è passato per A, B e C (long sullo stesso lato di G1 o F5 25-28%, correlazione con F5 da −0,06 a −0,04).
+* **La banda** (opzione 1 del ricercatore): si entra quando la moneta è nel quinto alto (long) o basso (short) della sua fascia di b del
+  giorno, e si resta finché sta nel 40% alto (o basso) della sua fascia del giorno di decisione; si esce quando ne esce.
+* **I pesi**: inverso della volatilità a 30 giorni, normalizzato sull'unione dei long delle cinque fasce (e così per gli short), ogni lato
+  al 100% del valore (esposizione 200%, come nella 231); non fascia per fascia.
