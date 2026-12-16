@@ -1,0 +1,724 @@
+{
+ "V1": {
+  "nome": "V1",
+  "fondo": "SPY",
+  "regola": "lungo_dopo_debole",
+  "giorni": 2224,
+  "notti": 70,
+  "notti_lunghe": 70,
+  "notti_corte": 0,
+  "notti_l_anno": 7.777777777777778,
+  "sharpe_oltre_contanti": -0.10728943288514815,
+  "sharpe_lordo_oltre_contanti": -0.022266475269317194,
+  "annuo_composto": -0.0024175928635306043,
+  "annuo_somma": -0.0022075649921567014,
+  "discesa_max": -0.058639083362707844,
+  "t_robusto": -0.3187308278529749,
+  "giorni_efficaci": 2224,
+  "probabilita_N1": 0.3661053330113384,
+  "anni": {
+   "2016": -0.013172930751562506,
+   "2017": 0.0022441013360146654,
+   "2018": -0.014103978821602565,
+   "2019": -0.0001001167737580327,
+   "2020": -0.025631981851129068,
+   "2021": 0.009989540517075596,
+   "2022": -0.01021954205291933,
+   "2023": -0.0006639173177422258,
+   "2024": 0.030701338741314477
+  },
+  "anni_non_positivi": [
+   2016,
+   2018,
+   2019,
+   2020,
+   2022,
+   2023
+  ],
+  "lordo_bp_per_notte": 0.30405864934438376,
+  "costo_bp_per_notte": 2.206,
+  "netto_bp_per_notte": -1.9019413506556175,
+  "prestito_bp_medio_corte": 0.0,
+  "per_tipo": {
+   "ordinaria": {
+    "notti": 58,
+    "lordo_bp": -2.0211858322931753
+   },
+   "weekend": {
+    "notti": 9,
+    "lordo_bp": 35.70541041611142
+   },
+   "vigilia": {
+    "notti": 3,
+    "lordo_bp": -60.945270005963906
+   }
+  },
+  "anni_speciali": {
+   "2018": {
+    "notti": 13,
+    "lordo_bp": -7.727427126309643,
+    "netto_bp": -9.933427126309644,
+    "rendimento_oltre_contanti_composto": -0.014352799232578928,
+    "annuo_somma": -0.014103978821602565
+   },
+   "2020": {
+    "notti": 8,
+    "lordo_bp": -28.95967220847659,
+    "netto_bp": -31.165672208476593,
+    "rendimento_oltre_contanti_composto": -0.02549643659454226,
+    "annuo_somma": -0.025631981851129068
+   },
+   "2022": {
+    "notti": 8,
+    "lordo_bp": -9.598491633084489,
+    "netto_bp": -11.804491633084485,
+    "rendimento_oltre_contanti_composto": -0.010333574300800286,
+    "annuo_somma": -0.01021954205291933
+   }
+  },
+  "spy": {
+   "sharpe": 0.8124378817502486,
+   "annuo_composto": 0.129753634124262,
+   "prob_battere": 0.0016765947969424157
+  },
+  "correlazione_spy": 0.07580255226938701,
+  "asim": -7.223061943996681,
+  "curt": 197.91384125101212,
+  "motivi_esame": [
+   "netto non positivo",
+   "anni non positivi 2016,2018,2019,2020,2022,2023",
+   "t robusto -0.33 sotto 3",
+   "probabilita' 0.37 sotto 0,80"
+  ],
+  "prestito_alternativo": {
+   "prestito_0%": {
+    "sharpe": -0.10728943288514815,
+    "annuo_composto": -0.0024175928635306043
+   },
+   "prestito_3%": {
+    "sharpe": -0.10728943288514815,
+    "annuo_composto": -0.0024175928635306043
+   }
+  },
+  "caso": {
+   "p90": 0.5156111962608106,
+   "mediana": 0.06651126623514612,
+   "quota_battute": 0.306,
+   "sopra_p90": false
+  },
+  "V_usate": 6,
+  "nota_V": "",
+  "prob_N8": 0.06980867585595911,
+  "prob_N6": 0.08820391280867546,
+  "prob_N82": 0.011702009971900294,
+  "condizioni": {
+   "oltre_contanti_positivo": false,
+   "ogni_anno_positivo": false,
+   "t_robusto_3": false,
+   "prob_N8_080": false,
+   "sopra_p90_caso": false,
+   "batte_spy_080": false,
+   "almeno_200_notti": false
+  },
+  "esito": "non misurabile"
+ },
+ "V2": {
+  "nome": "V2",
+  "fondo": "SPY",
+  "regola": "contro",
+  "giorni": 2224,
+  "notti": 121,
+  "notti_lunghe": 70,
+  "notti_corte": 51,
+  "notti_l_anno": 13.444444444444445,
+  "sharpe_oltre_contanti": 0.21596559731658588,
+  "sharpe_lordo_oltre_contanti": 0.28759621369726646,
+  "annuo_composto": 0.00878403820174678,
+  "annuo_somma": 0.009727481371505189,
+  "discesa_max": -0.08883420419974564,
+  "t_robusto": 0.5696069274738939,
+  "giorni_efficaci": 1753,
+  "probabilita_N1": 0.7400837865665872,
+  "anni": {
+   "2016": -0.005676494959860983,
+   "2017": 0.000606105802940009,
+   "2018": -0.02541946326600997,
+   "2019": -0.005649512433601962,
+   "2020": 0.12204782414106578,
+   "2021": -0.00017483900111916334,
+   "2022": 0.012336062039219865,
+   "2023": -0.02336196662854688,
+   "2024": 0.012604187107390268
+  },
+  "anni_non_positivi": [
+   2016,
+   2018,
+   2019,
+   2021,
+   2023
+  ],
+  "lordo_bp_per_notte": 10.237096212195834,
+  "costo_bp_per_notte": 2.206,
+  "netto_bp_per_notte": 7.865806955997487,
+  "prestito_bp_medio_corte": 0.39215686274509665,
+  "per_tipo": {
+   "ordinaria": {
+    "notti": 101,
+    "lordo_bp": 12.508526266572847
+   },
+   "weekend": {
+    "notti": 17,
+    "lordo_bp": 9.303723457042947
+   },
+   "vigilia": {
+    "notti": 3,
+    "lordo_bp": -60.945270005963906
+   }
+  },
+  "anni_speciali": {
+   "2018": {
+    "notti": 24,
+    "lordo_bp": -7.303730008930004,
+    "netto_bp": -9.680962885642332,
+    "rendimento_oltre_contanti_composto": -0.025739716157358483,
+    "annuo_somma": -0.02541946326600997
+   },
+   "2020": {
+    "notti": 16,
+    "lordo_bp": 77.44997345508389,
+    "netto_bp": 75.00424742768664,
+    "rendimento_oltre_contanti_composto": 0.11986037463313015,
+    "annuo_somma": 0.12204782414106578
+   },
+   "2022": {
+    "notti": 16,
+    "lordo_bp": 10.814068065604019,
+    "netto_bp": 8.368342038206759,
+    "rendimento_oltre_contanti_composto": 0.011821718365275125,
+    "annuo_somma": 0.012336062039219865
+   }
+  },
+  "spy": {
+   "sharpe": 0.8124378817502486,
+   "annuo_composto": 0.129753634124262,
+   "prob_battere": 0.03773808035867149
+  },
+  "correlazione_spy": -0.13802190002839926,
+  "asim": 18.033687574595096,
+  "curt": 609.7383726557014,
+  "motivi_esame": [
+   "anni non positivi 2016,2018,2019,2021,2023",
+   "t robusto 0.57 sotto 3",
+   "probabilita' 0.74 sotto 0,80"
+  ],
+  "prestito_alternativo": {
+   "prestito_0%": {
+    "sharpe": 0.22083479663672484,
+    "annuo_composto": 0.009011299292803754
+   },
+   "prestito_3%": {
+    "sharpe": 0.2062023461129919,
+    "annuo_composto": 0.008329633175069517
+   }
+  },
+  "caso": {
+   "p90": 0.33919928379148756,
+   "mediana": -0.09527077564435196,
+   "quota_battute": 0.811,
+   "sopra_p90": false
+  },
+  "V_usate": 6,
+  "nota_V": "",
+  "prob_N8": 0.31421277953530236,
+  "prob_N6": 0.35898826511822324,
+  "prob_N82": 0.10428606688399888,
+  "condizioni": {
+   "oltre_contanti_positivo": true,
+   "ogni_anno_positivo": false,
+   "t_robusto_3": false,
+   "prob_N8_080": false,
+   "sopra_p90_caso": false,
+   "batte_spy_080": false,
+   "almeno_200_notti": false
+  },
+  "esito": "non misurabile"
+ },
+ "V3": {
+  "nome": "V3",
+  "fondo": "SPY",
+  "regola": "con",
+  "giorni": 2224,
+  "notti": 121,
+  "notti_lunghe": 51,
+  "notti_corte": 70,
+  "notti_l_anno": 13.444444444444445,
+  "sharpe_oltre_contanti": -0.40743072518164974,
+  "sharpe_lordo_oltre_contanti": -0.33457993733396596,
+  "annuo_composto": -0.019283329379336855,
+  "annuo_somma": -0.01841181626851908,
+  "discesa_max": -0.19555303284413172,
+  "t_robusto": -1.0662864790999218,
+  "giorni_efficaci": 1726,
+  "probabilita_N1": 0.08928199482870791,
+  "anni": {
+   "2016": -0.0008735247519340626,
+   "2017": -0.006696707508391954,
+   "2018": 0.009922188424176887,
+   "2019": 0.0004153746991023218,
+   "2020": -0.13069728580153944,
+   "2021": -0.005078969826886923,
+   "2022": -0.022462946598123968,
+   "2023": 0.013616194025807155,
+   "2024": -0.023500472655060396
+  },
+  "anni_non_positivi": [
+   2016,
+   2017,
+   2020,
+   2021,
+   2022,
+   2024
+  ],
+  "lordo_bp_per_notte": -10.237096212195834,
+  "costo_bp_per_notte": 2.206,
+  "netto_bp_per_notte": -12.658198668892313,
+  "prestito_bp_medio_corte": 0.3718199608610564,
+  "per_tipo": {
+   "ordinaria": {
+    "notti": 101,
+    "lordo_bp": -12.508526266572847
+   },
+   "weekend": {
+    "notti": 17,
+    "lordo_bp": -9.303723457042947
+   },
+   "vigilia": {
+    "notti": 3,
+    "lordo_bp": 60.945270005963906
+   }
+  },
+  "anni_speciali": {
+   "2018": {
+    "notti": 24,
+    "lordo_bp": 7.303730008930004,
+    "netto_bp": 4.869419506646899,
+    "rendimento_oltre_contanti_composto": 0.008896652525747228,
+    "annuo_somma": 0.009922188424176887
+   },
+   "2020": {
+    "notti": 16,
+    "lordo_bp": -77.44997345508389,
+    "netto_bp": -79.82720633179622,
+    "rendimento_oltre_contanti_composto": -0.1264791071524478,
+    "annuo_somma": -0.13069728580153944
+   },
+   "2022": {
+    "notti": 16,
+    "lordo_bp": -10.814068065604019,
+    "netto_bp": -13.208424229987578,
+    "rendimento_oltre_contanti_composto": -0.022519018872252494,
+    "annuo_somma": -0.022462946598123968
+   }
+  },
+  "spy": {
+   "sharpe": 0.8124378817502486,
+   "annuo_composto": 0.129753634124262,
+   "prob_battere": 2.8178472479833365e-05
+  },
+  "correlazione_spy": 0.13851240378034121,
+  "asim": -18.43795118904233,
+  "curt": 615.3896998306993,
+  "motivi_esame": [
+   "netto non positivo",
+   "anni non positivi 2016,2017,2020,2021,2022,2024",
+   "t robusto -1.07 sotto 3",
+   "probabilita' 0.09 sotto 0,80"
+  ],
+  "prestito_alternativo": {
+   "prestito_0%": {
+    "sharpe": -0.4009476983183828,
+    "annuo_composto": -0.018993807401642138
+   },
+   "prestito_3%": {
+    "sharpe": -0.42038363699126646,
+    "annuo_composto": -0.019862160923809546
+   }
+  },
+  "V_usate": 6,
+  "nota_V": "",
+  "prob_N8": 0.004738000258065163,
+  "prob_N6": 0.006978658515641267,
+  "prob_N82": 0.0002788423691573484,
+  "condizioni": {
+   "oltre_contanti_positivo": false,
+   "ogni_anno_positivo": false,
+   "t_robusto_3": false,
+   "prob_N8_080": false,
+   "sopra_p90_caso": false,
+   "batte_spy_080": false,
+   "almeno_200_notti": false
+  },
+  "esito": "non misurabile"
+ },
+ "V4": {
+  "nome": "V4",
+  "fondo": "QQQ",
+  "regola": "contro",
+  "giorni": 2224,
+  "notti": 94,
+  "notti_lunghe": 56,
+  "notti_corte": 38,
+  "notti_l_anno": 10.444444444444445,
+  "sharpe_oltre_contanti": 0.05335773325642767,
+  "sharpe_lordo_oltre_contanti": 0.10781668324055362,
+  "annuo_composto": 0.0014283127676670837,
+  "annuo_somma": 0.002461719315372708,
+  "discesa_max": -0.08679224117574358,
+  "t_robusto": 0.15851285663318676,
+  "giorni_efficaci": 2224,
+  "probabilita_N1": 0.5681001857711445,
+  "anni": {
+   "2016": 0.002603433743691294,
+   "2017": -0.002639343592505552,
+   "2018": -0.03168234135991531,
+   "2019": -0.0005599674619335094,
+   "2020": 0.07887043515076685,
+   "2021": -0.0054682358623212145,
+   "2022": 0.023934619551494445,
+   "2023": -0.032845270213746974,
+   "2024": -0.009566377132644086
+  },
+  "anni_non_positivi": [
+   2017,
+   2018,
+   2019,
+   2021,
+   2023,
+   2024
+  ],
+  "lordo_bp_per_notte": 5.412174297195677,
+  "costo_bp_per_notte": 2.206,
+  "netto_bp_per_notte": 3.0487857807281777,
+  "prestito_bp_medio_corte": 0.3893294881038192,
+  "per_tipo": {
+   "ordinaria": {
+    "notti": 77,
+    "lordo_bp": 6.996178727382786
+   },
+   "weekend": {
+    "notti": 14,
+    "lordo_bp": 14.569116355094755
+   },
+   "vigilia": {
+    "notti": 3,
+    "lordo_bp": -77.97633568113582
+   }
+  },
+  "anni_speciali": {
+   "2018": {
+    "notti": 22,
+    "lordo_bp": -11.089904714937546,
+    "netto_bp": -13.457797616556473,
+    "rendimento_oltre_contanti_composto": -0.032246488932569095,
+    "annuo_somma": -0.03168234135991531
+   },
+   "2020": {
+    "notti": 12,
+    "lordo_bp": 67.19259655194413,
+    "netto_bp": 64.71262394920441,
+    "rendimento_oltre_contanti_composto": 0.0741778203593626,
+    "annuo_somma": 0.07887043515076685
+   },
+   "2022": {
+    "notti": 10,
+    "lordo_bp": 26.77576010082483,
+    "netto_bp": 24.405376539181,
+    "rendimento_oltre_contanti_composto": 0.023555279073644186,
+    "annuo_somma": 0.023934619551494445
+   }
+  },
+  "spy": {
+   "sharpe": 0.8124378817502486,
+   "annuo_composto": 0.129753634124262,
+   "prob_battere": 0.007336278345481032
+  },
+  "correlazione_spy": -0.10288667426598665,
+  "asim": 15.374873165977986,
+  "curt": 550.585712540496,
+  "motivi_esame": [
+   "anni non positivi 2017,2018,2019,2021,2023,2024",
+   "t robusto 0.17 sotto 3",
+   "probabilita' 0.57 sotto 0,80"
+  ],
+  "prestito_alternativo": {
+   "prestito_0%": {
+    "sharpe": 0.05695847615876672,
+    "annuo_composto": 0.0015951048807221202
+   },
+   "prestito_3%": {
+    "sharpe": 0.04614326142230095,
+    "annuo_composto": 0.001094785089392314
+   }
+  },
+  "caso": {
+   "p90": 0.36410635273207065,
+   "mediana": -0.07054275282071298,
+   "quota_battute": 0.642,
+   "sopra_p90": false
+  },
+  "V_usate": 6,
+  "nota_V": "",
+  "prob_N8": 0.1609852510341782,
+  "prob_N6": 0.19355695138354112,
+  "prob_N82": 0.03741945160935487,
+  "condizioni": {
+   "oltre_contanti_positivo": true,
+   "ogni_anno_positivo": false,
+   "t_robusto_3": false,
+   "prob_N8_080": false,
+   "sopra_p90_caso": false,
+   "batte_spy_080": false,
+   "almeno_200_notti": false
+  },
+  "esito": "non misurabile"
+ },
+ "V5": {
+  "nome": "V5",
+  "fondo": "IWM",
+  "regola": "contro",
+  "giorni": 2224,
+  "notti": 74,
+  "notti_lunghe": 49,
+  "notti_corte": 25,
+  "notti_l_anno": 8.222222222222221,
+  "sharpe_oltre_contanti": 0.3250726108698382,
+  "sharpe_lordo_oltre_contanti": 0.3742449931213107,
+  "annuo_composto": 0.012016855833976603,
+  "annuo_somma": 0.012690700483799328,
+  "discesa_max": -0.0585604655280304,
+  "t_robusto": 0.9657117163233147,
+  "giorni_efficaci": 2224,
+  "probabilita_N1": 0.8768221971860132,
+  "anni": {
+   "2016": -0.006788857953159201,
+   "2017": -0.0028304805020029225,
+   "2018": 0.017921496303100613,
+   "2019": -0.010878575544045838,
+   "2020": 0.09506011893453148,
+   "2021": -0.011752370858136588,
+   "2022": 0.027202097679791162,
+   "2023": -0.03680907409535462,
+   "2024": 0.04238281314965811
+  },
+  "anni_non_positivi": [
+   2016,
+   2017,
+   2019,
+   2021,
+   2023
+  ],
+  "lordo_bp_per_notte": 18.254132562203505,
+  "costo_bp_per_notte": 2.206,
+  "netto_bp_per_notte": 15.92225325824201,
+  "prestito_bp_medio_corte": 0.3726027397260241,
+  "per_tipo": {
+   "ordinaria": {
+    "notti": 65,
+    "lordo_bp": 16.56355240644063
+   },
+   "weekend": {
+    "notti": 7,
+    "lordo_bp": 54.64440339106662
+   },
+   "vigilia": {
+    "notti": 2,
+    "lordo_bp": -54.16796027652382
+   }
+  },
+  "anni_speciali": {
+   "2018": {
+    "notti": 19,
+    "lordo_bp": 12.432142934432536,
+    "netto_bp": 10.139625270409464,
+    "rendimento_oltre_contanti_composto": 0.01732907045320453,
+    "annuo_somma": 0.017921496303100613
+   },
+   "2020": {
+    "notti": 13,
+    "lordo_bp": 74.29201387042907,
+    "netto_bp": 71.93849016126153,
+    "rendimento_oltre_contanti_composto": 0.09266653177531947,
+    "annuo_somma": 0.09506011893453148
+   },
+   "2022": {
+    "notti": 10,
+    "lordo_bp": 30.06418018352841,
+    "netto_bp": 27.61160484106266,
+    "rendimento_oltre_contanti_composto": 0.026994878687715662,
+    "annuo_somma": 0.027202097679791162
+   }
+  },
+  "spy": {
+   "sharpe": 0.8124378817502486,
+   "annuo_composto": 0.129753634124262,
+   "prob_battere": 0.04110529135146153
+  },
+  "correlazione_spy": 0.06976424217474585,
+  "asim": 13.896699725488741,
+  "curt": 394.6290178260392,
+  "motivi_esame": [
+   "anni non positivi 2016,2017,2019,2021,2023",
+   "t robusto 1.01 sotto 3"
+  ],
+  "prestito_alternativo": {
+   "prestito_0%": {
+    "sharpe": 0.3276066332699912,
+    "annuo_composto": 0.01212293384739338
+   },
+   "prestito_3%": {
+    "sharpe": 0.3199935351982691,
+    "annuo_composto": 0.011804717164928258
+   }
+  },
+  "caso": {
+   "p90": 0.4175414095490264,
+   "mediana": -0.01376187104642071,
+   "quota_battute": 0.831,
+   "sopra_p90": false
+  },
+  "V_usate": 6,
+  "nota_V": "",
+  "prob_N8": 0.42781892027853274,
+  "prob_N6": 0.4835444386331982,
+  "prob_N82": 0.14271435223187118,
+  "condizioni": {
+   "oltre_contanti_positivo": true,
+   "ogni_anno_positivo": false,
+   "t_robusto_3": false,
+   "prob_N8_080": false,
+   "sopra_p90_caso": false,
+   "batte_spy_080": false,
+   "almeno_200_notti": false
+  },
+  "esito": "non misurabile"
+ },
+ "V6": {
+  "nome": "V6",
+  "fondo": "SPY",
+  "regola": "calendario",
+  "giorni": 2224,
+  "notti": 474,
+  "notti_lunghe": 474,
+  "notti_corte": 0,
+  "notti_l_anno": 52.666666666666664,
+  "sharpe_oltre_contanti": 0.09215523853364613,
+  "sharpe_lordo_oltre_contanti": 0.32389683443541023,
+  "annuo_composto": 0.003408148906440811,
+  "annuo_somma": 0.004706915895136174,
+  "discesa_max": -0.17006363566444738,
+  "t_robusto": 0.27377081487848376,
+  "giorni_efficaci": 2224,
+  "probabilita_N1": 0.6120102709971187,
+  "anni": {
+   "2016": 0.03133468587640399,
+   "2017": 0.028082616309403684,
+   "2018": 0.04284364390702923,
+   "2019": -0.056037194198458526,
+   "2020": 0.10299550718132203,
+   "2021": 0.027981337146520055,
+   "2022": -0.1256525299256802,
+   "2023": -0.021055375272728983,
+   "2024": 0.014723571844197493
+  },
+  "anni_non_positivi": [
+   2019,
+   2022,
+   2023
+  ],
+  "lordo_bp_per_notte": 3.875452895886315,
+  "costo_bp_per_notte": 2.206,
+  "netto_bp_per_notte": 1.6694528958863137,
+  "prestito_bp_medio_corte": 0.0,
+  "per_tipo": {
+   "ordinaria": {
+    "notti": 0,
+    "lordo_bp": null
+   },
+   "weekend": {
+    "notti": 392,
+    "lordo_bp": 4.988896677102163
+   },
+   "vigilia": {
+    "notti": 82,
+    "lordo_bp": -1.4473515216333495
+   }
+  },
+  "anni_speciali": {
+   "2018": {
+    "notti": 56,
+    "lordo_bp": 10.534349867382565,
+    "netto_bp": 8.328349867382567,
+    "rendimento_oltre_contanti_composto": 0.04224026147797533,
+    "annuo_somma": 0.04284364390702923
+   },
+   "2020": {
+    "notti": 51,
+    "lordo_bp": 22.151526201203342,
+    "netto_bp": 19.945526201203336,
+    "rendimento_oltre_contanti_composto": 0.10164316753040836,
+    "annuo_somma": 0.10299550718132203
+   },
+   "2022": {
+    "notti": 52,
+    "lordo_bp": -20.992513798397482,
+    "netto_bp": -23.19851379839748,
+    "rendimento_oltre_contanti_composto": -0.1187690681078184,
+    "annuo_somma": -0.1256525299256802
+   }
+  },
+  "spy": {
+   "sharpe": 0.8124378817502486,
+   "annuo_composto": 0.129753634124262,
+   "prob_battere": 0.01306981580789135
+  },
+  "correlazione_spy": 0.318764108848556,
+  "asim": -0.16150081042645342,
+  "curt": 48.408722422851675,
+  "motivi_esame": [
+   "anni non positivi 2019,2022,2023",
+   "t robusto 0.28 sotto 3",
+   "probabilita' 0.61 sotto 0,80"
+  ],
+  "prestito_alternativo": {
+   "prestito_0%": {
+    "sharpe": 0.09215523853364613,
+    "annuo_composto": 0.003408148906440811
+   },
+   "prestito_3%": {
+    "sharpe": 0.09215523853364613,
+    "annuo_composto": 0.003408148906440811
+   }
+  },
+  "caso": {
+   "p90": 0.516408808135332,
+   "mediana": 0.1296068440559087,
+   "quota_battute": 0.455,
+   "sopra_p90": false
+  },
+  "V_usate": 6,
+  "nota_V": "",
+  "prob_N8": 0.19780852231765061,
+  "prob_N6": 0.23355466446460338,
+  "prob_N82": 0.052625455181565466,
+  "condizioni": {
+   "oltre_contanti_positivo": true,
+   "ogni_anno_positivo": false,
+   "t_robusto_3": false,
+   "prob_N8_080": false,
+   "sopra_p90_caso": false,
+   "batte_spy_080": false,
+   "almeno_200_notti": true
+  },
+  "esito": "non promettente"
+ }
+}
