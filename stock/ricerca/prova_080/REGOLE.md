@@ -33,3 +33,10 @@ Il periodo chiuso (dal 1/1/2025) non si legge (`VAULT.md`).
 
 ## Cosa si consegna
 `scarica.py` (CFTC, Yahoo, DTB3; controllo dei nomi dei mercati), `prova.py`, `RISULTATI.md` (max 25 righe, «cosa può sbagliare» in cima), `varianti.csv` (6 righe), `risultati/controllo_dati.md`, test: ordine all'apertura dopo il venerdì; finestra senza settimane non note; placebo sfasato di 52 settimane; isteresi 40-60; quota 1/6; prestito solo sul corto; settimane senza pubblicazione.
+
+## Correzione della sessione principale (16 dicembre 2026, prima di ogni rendimento)
+La verifica ha trovato che euro (099741) e yen (097741) non sono nel rapporto CFTC per categoria (stanno nel rapporto finanziario, senza
+commerciali né fondi gestiti). Decisione (lettura A): la prova si fa con **4 mercati**, oro, argento, petrolio e rame, quota 1/4 ciascuno,
+paniere dei 4 fondi (GLD, SLV, USO, CPER) come confronto; tutto il resto invariato. Euro e yen non si sostituiscono. Il controllo a caso
+è il placebo sfasato di 52 settimane (variante 6). Sconto ufficiale N = 9, gli altri conteggi solo accanto. Il registro va in
+`risultati/varianti.csv`.
