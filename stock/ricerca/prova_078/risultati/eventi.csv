@@ -1,0 +1,982 @@
+indice,E,A,fonte_A,n,entra,esce,nome_esce,classe,indice_arrivo,esito_evento,motivo_titolo,motivo
+400,2016-01-05,,,,FOSL,TW,Towers Watson,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,Willis Group merged with Towers Watson. The combined company replaces Fossil Group in the S&P 500.
+500,2016-01-05,2015-12-28,date=,,WLTW,FOSL,Fossil Group,esclusa: il motivo contiene «merg»,,escluso: esclusa: il motivo contiene «merg»,,Willis Holdings merged with Towers Watson and was renamed Willis Towers Watson.
+400,2016-01-19,,,,MSCC,ATW,Atwood Oceanics,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,Microsemi acquired PMC-Sierra Inc. (NASD: PMCS) and the combined company's market capitalization was more representative
+400,2016-01-19,,,,EPR,EXR,Extra Space Storage,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P 500 constituent ACE Ltd. (NYSE:ACE) acquired Chubb. S&P MidCap 400 constituent Extra Space Storage Inc. (NYSE:EXR) r
+500,2016-01-19,2016-01-15,date=,,EXR,ACE,Chubb,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,ACE Ltd acquired Chubb and retained the CB ticker.
+400,2016-01-27,,,,POOL,BMR,BioMed Realty Trust,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,Private equity firm Blackstone Real Estate Partners acquired BioMed Realty Trust.
+400,2016-02-01,,,,SCOR,CC,Chemours,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,comScore acquired Rentrak Corp. (NASD:RENT). The combined company's market capitalization will be more representative of
+400,2016-02-01,,,,CW,FRT,Federal Realty Investment Trust,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P 500 constituent Avago Technologies Ltd. (NASD:AVGO) acquired Broadcom. S&P MidCap 400 constituent Federal Realty Inv
+500,2016-02-01,2016-01-22,date=,,FRT,BRCM,Broadcom Corporation,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,
+500,2016-02-01,2016-01-26,date=,,CFG,PCP,Precision Castparts Corporation,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,
+400,2016-02-09,,,,FNB,RCII,Rent-A-Center,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,F.N.B. acquired Metro Bancorp.
+400,2016-02-09,,,,SFM,SWI,SolarWinds,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,Private equity firms Silver Lake Partners and Thoma Bravo LLC acquired SolarWinds.
+500,2016-02-22,2016-02-16,date=,,CXO,PCL,Plum Creek Timber,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Weyerhaeuser acquired Plum Creek Timber.
+400,2016-02-25,,,,LNCE,CRC,California Resources,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,"Snyder's-Lance acquired Diamond Foods. California Resources had a low stock price, and its low market capitalization ran"
+400,2016-03-01,,,,PVTB,SIRO,Sirona Dental Systems,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P 500 constituent Dentsply International Inc. (NASD:XRAY) acquired Sirona Dental Systems.
+400,2016-03-04,,,,CNX,SLH,Solera Holdings,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,Vista Equity Partners acquired Solera.
+500,2016-03-04,2016-03-01,date=,3.0,AWK,CNX,Consol Energy,migrazione_basso,400,scartato: simbolo riusato: nome Alpaca ['CNX Resources Corporation'] s,simbolo riusato: nome Alpaca ['CNX Resources Corporation'] senza «consol»,
+400,2016-03-07,,,,HR,UDR,"UDR, Inc.",,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P MidCap 400 constituent UDR Inc. (NYSE: UDR) replaced Keurig Green Mountain Inc. (NASD:GMCR) in the S&P 500. JAB Hold
+500,2016-03-07,2016-03-04,date=,,UDR,GMCR,Keurig Green Mountain,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,JAB Holding Company acquired Keurig Green Mountain.
+400,2016-03-08,,,,NJR,SFG,StanCorp Financial,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,Meiji Yasuda Life Insurance Co. acquired StanCorp Financial.
+400,2016-03-30,,,,ESV,CNC,Centene,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P MidCap 400 constituent Centene Corp. (NYSE: CNC) replaced Ensco plc (NYSE: ESV) in the S&P 500.
+400,2016-03-30,,,,FR,HNT,Health Net,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,Centene acquired Health Net.
+400,2016-03-30,,,,ABMD,HOLX,Hologic,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,Exelon acquired Pepco Holdings. Hologic moved to S&P 500 to replace Pepco Holdings.
+500,2016-03-30,2016-03-24,date=,,CNC,ESV,Ensco,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Centene acquired Health Net.
+500,2016-03-30,2016-03-24,date=,,HOLX,POM,Pepco Holdings,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Exelon acquired Pepco.
+400,2016-04-04,,,,DCT,FL,Foot Locker,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P MidCap 400 constituent Foot Locker Inc. (NYSE:FL) replaced Cameron International Corp. (NYSE:CAM) in the S&P 500. S&
+400,2016-04-04,,,,WBMD,SUNE,SunEdison,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,SunEdison has a market capitalization that is no longer representative of the mid-cap market space.
+500,2016-04-04,2016-03-28,date=,,FL,CAM,Cameron International,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Schlumberger acquired Cameron.
+400,2016-04-06,,,,RH,ATML,Atmel,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P 500 constituent Microchip Technology Inc. (NASD: MCHP) acquired Atmel.
+400,2016-04-14,,,,PBH,CNL,CLECO,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,Macquarie Infrastructure Partners acquired Cleco.
+400,2016-04-18,,,,THC,JAH,Jarden,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,"S&P 500 constituent Newell Rubbermaid Inc. (NYSE:NWL) acquired Jarden. Ulta Salon, Cosmetics & Fragrance Inc. (NASD:ULTA"
+500,2016-04-18,2016-04-07,date=,7.0,ULTA,THC,Tenet Healthcare,migrazione_basso,400,tenuto,,
+400,2016-04-22,,,,GME,GPN,Global Payments Inc,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,"Global Payments is acquiring Heartland Payment Systems. Post-merger, Global Payment's market capitalization will be more"
+500,2016-04-25,2017-04-19,date=,,GPN,GME,GameStop,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Global Payments acquired Heartland Payment Systems.
+400,2016-05-03,,,,VSAT,AYI,Acuity Brands,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,"S&P MidCap 400 constituent Acuity Brands, Inc. (NYSE: AYI) will replace The ADT Corp. (NYSE: ADT) in the S&P 500. Apollo"
+500,2016-05-03,2016-04-26,date=,,AYI,ADT,ADT,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,ADT was acquired by Apollo.
+400,2016-05-12,,,,TXRH,ALK,Alaska Air Group,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P 500 constituent Western Digital Corp. (NASD:WDC) is acquiring SanDisk Corp. in a deal expected to be completed on or
+500,2016-05-13,2016-05-10,date=,,ALK,SNDK,SanDisk,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Sandisk was acquired by Western Digital.
+500,2016-05-18,2016-05-13,date=,,DLR,TWC,Time Warner Cable,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Time Warner Cable was acquired by Charter.
+400,2016-05-23,,,,MPW,LKQ,LKQ Corp,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P MidCap 400 constituent LKQ Corp. (NASD:LKQ) will replace Airgas Inc. (NYSE:ARG) in the S&P 500. Air Liquide SA acqui
+500,2016-05-23,2016-05-18,date=,,LKQ,ARG,Airgas,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Airgas was acquired by Air Liquide.
+400,2016-05-27,,,,EDR,AJG,Arthur J. Gallagher & Co.,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,Coca-Cola Enterprises has merged with Coca-Cola Iberian Partners SA and Coca-Cola Erfrischungsgetränke AG to form a new 
+400,2016-05-31,,,,BRCD,MDC,MDC Holdings,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,Brocade Communications Systems is acquiring Ruckus Wireless. MDC has a market capitalization more representative of the 
+400,2016-05-31,,,,HELE,WCN,Waste Connections,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,"Progressive Waste Solutions Ltd. (TSX:BIN, NYSE: BIN) and Waste Connections are merging to form a new company called Was"
+500,2016-05-31,2016-05-24,date=,,AJG,CCE,Coca-Cola Enterprises,esclusa: il motivo contiene «merg»,,escluso: esclusa: il motivo contiene «merg»,,Coca-Cola Enterprises merged with European bottlers.
+500,2016-06-03,2016-05-27,date=,,TDG,BXLT,Baxalta,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,SHPG acquired Baxalta.
+500,2016-06-22,2016-06-21,date=,,FBHS,CVC,Cablevision Systems,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Cablevision Systems was acquired by Altice.
+400,2016-06-24,,,,CHDN,FBHS,Fortune Brands Home & Security,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P MidCap 400 constituent Fortune Brands Home & Security Inc. (NYSE:FBHS) replaced Cablevision Systems Corp. (NYSE:CVC)
+400,2016-06-30,,,,EME,ALB,Albemarle Corporation,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,Emera Inc. (TSX: EMA) is acquiring TECO Energy in a deal expected to be completed on or about that date pending final co
+400,2016-06-30,,,,SWX,LNT,Alliant Energy,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P 100 & 500 constituent Southern Co. (NYSE:SO) is acquiring AGL Resources.
+500,2016-07-01,2016-06-29,date=,,LNT,GAS,AGL Resources,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,AGL Resources was acquired by Southern Company.
+500,2016-07-01,2016-06-23,date=,,ALB,TE,TECO Energy,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,TECO Energy was acquired by EMA.
+500,2016-07-05,2016-06-23,date=,,FTV,CPGX,Columbia Pipeline Group,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CPGX was acquired by TRP.
+400,2016-07-29,,,,MBFI,FNFG,First Niagara Bank,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P 500 constituent KeyCorp acquired First Niagara Bank.
+400,2016-08-19,,,,DY,FMER,FirstMerit,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P 500 constituent Huntington Bancshares Inc. (NASD:HBAN) acquired FirstMerit.
+400,2016-08-26,,,,ENS,DWA,DreamWorks Animation,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P 500 constituent Comcast Corp (NASD: CMCSA) acquired DreamWorks Animation.
+400,2016-09-01,,,,CHFC,SVU,SuperValu,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,Chemical Financial acquired Talmer Bancorp.
+400,2016-09-02,,,,MPWR,MTD,Mettler-Toledo,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P MidCap 400 constituent Mettler-Toledo International Inc. (NYSE: MTD) replaced Johnson Controls Inc. (NYSE: JCI) in t
+500,2016-09-06,2016-08-25,date=,,MTD,TYC,Tyco International,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,TYC acquired JCI and retained JCI ticker.
+500,2016-09-08,2016-08-31,date=,,CHTR,EMC,EMC Corporation,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Dell acquired EMC.
+400,2016-09-16,,,,CAR,STR,Questar,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,"S&P 500 constituent Dominion Resources, Inc. (NYSE: D) is acquiring Questar in a deal expected to be completed soon pend"
+400,2016-09-21,,,,CRUS,FCS,Fairchild Semiconductor,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,ON Semiconductor (NASD: ON) acquired Fairchild Semiconductor.
+400,2016-09-22,,,,NWE,COO,The Cooper Companies,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,The Cooper Companies Inc. (NYSE: COO) replaces Starwood Hotels & Resorts Worldwide Inc. (NYSE: HOT) in the S&P 500. S&P 
+400,2016-09-22,,,,NUVA,FEIC,FEI Company,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P 500 constituent Thermo Fisher Scientific Inc. (NYSE: TMO) acquired FEI.
+500,2016-09-22,2016-09-10,date=,,COO,HOT,Starwood Hotels and Resorts,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,MAR acquired Starwood Hotels
+400,2016-09-27,,,,SBH,RRD,RR Donnelley,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,"R.R. Donnelly & Sons is spinning off certain operations and assets. Post spin-offs, the R.R. Donnelly & Sons stub will b"
+400,2016-09-30,,,,DO,PLCM,Polycom,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,"Siris Capital Group acquired Polycom. Coty, Inc. replaces Diamond Offshore in the S&P 500 index."
+500,2016-09-30,2016-09-27,date=,,COTY,DO,Diamond Offshore Drilling,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Siris Capital Group acquired Polycom.
+400,2016-10-03,,,,VSM,ANF,Abercrombie & Fitch,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P 500 constituent Air Products and Chemicals Inc. (NYSE: APD) is spinning off Versum Materials. Air Products and Chemi
+400,2016-10-05,,,,CUZ,CYH,Community Health Systems,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,Cousins Properties is acquiring Parkway Properties. Community Health Systems is ranked near the bottom of the S&P MidCap
+400,2016-11-01,,,,QCP,GES,Guess? Inc,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P 500 constituent HCP Inc. (NYSE: HCP) is spinning off Quality Care Properties.
+500,2016-11-01,,,,ARNC,AA,Alcoa,esclusa: il motivo contiene «spin»,,escluso: esclusa: il motivo contiene «spin»,,Alcoa completed the corporate spin-off off Arconic.
+400,2016-11-03,,,,HLS,RAX,Rackspace,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,Apollo Global Management LLC acquired Rackspace Hosting.
+400,2016-11-10,,,,LW,ASNA,Ascena Retail Group,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P 500 constituent ConAgra Foods Inc. (NYSE: CAG) spun off Lamb Weston Holdings.
+400,2016-11-28,,,,LFUS,LXK,Lexmark International,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,Apex Technology and PAG Asia Capital acquired Lexmark International.
+400,2016-12-01,,,,LM,AMSG,AmSurg Corp,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,"AmSurg Corp. (NASD: AMSG) will replace Legg Mason Inc. (NYSE: LM) in the S&P 500, and Legg Mason will replace AmSurg in "
+400,2016-12-01,,,,OI,MAA,Mid-America Apartments,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,OI replaces MAA. Owens-Illinois is ranked near the bottom of the S&P 500 and has a market capitalization more representa
+400,2016-12-01,,,,PZZA,PPS,Post Properties,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,S&P SmallCap 600 constituent Papa John's International Inc. (NASD: PZZA) will replace Post Properties Inc. (NYSE: PPS) i
+500,2016-12-02,2016-11-29,date=,3.0,EVHC,LM,Legg Mason,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2016-12-02,2016-11-29,date=,3.0,MAA,OI,Owens-Illinois,migrazione_basso,400,"scartato: simbolo riusato: nome Alpaca ['O-I Glass, Inc.'] senza «owen","simbolo riusato: nome Alpaca ['O-I Glass, Inc.'] senza «owensillinois»",Market capitalization changes.
+400,2016-12-06,,,,UMBF,IM,Ingram Micro,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,Tianjin Tianhai Investment Company Ltd acquired Ingram Micro.
+400,2016-12-06,,,,GMED,TLN,Talen Energy,,,escluso: anno 2016 del 400 con meno del 50% di righe con data,,Riverstone Holdings LLC acquired Talen Energy.
+400,2017-01-04,,,,CC,IDXX,IDEXX Laboratories,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,S&P 100 & 500 constituent Abbott Laboratories (NYSE:ABT) acquired St. Jude Medical. S&P MidCap 400 constituent IDEXX Lab
+500,2017-01-05,2017-01-03,date=,,IDXX,STJ,St Jude Medical,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Abbott Laboratories acquired St. Jude Medical.
+400,2017-02-02,,,,LOGM,TGI,Triumph Group,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,"S&P 500 constituent Citrix Systems (NASD: CTXS) spun-off GetGo Inc., which was immediately acquired by LogMeIn."
+400,2017-02-03,,,,BIVV,RH,Restoration Hardware,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,S&P 100 & 500 constituent Biogen Inc. (NASD: BIIB) spun off Bioverativ. RH replaced Ciber Inc. (NYSE:CBR) in the S&P Sma
+400,2017-02-13,,,,CTB,SCOR,comScore,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,NASDAQ announced that comScore will be delisted from its exchange due to non-compliance.
+400,2017-02-28,,,,DDS,ISIL,Intersil,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Renesas Electronics acquired Intersil.
+500,2017-02-28,2017-02-23,date=,,INCY,SE,Spectra Energy,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,SE was acquired by ENB
+400,2017-03-01,,,,PBI,CBOE,CBOE Holdings,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,"CBOE acquired Bats Global Markets Inc. (BATS:BATS). Post acquisition, CBOE Holdings Inc. (NASD:CBOE) will replace Pitney"
+400,2017-03-01,,,,CONE,CLC,CLARCOR Inc.,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,S&P 500 constituent Parker-Hannifin Corp. (NYSE:PH) acquired CLARCOR.
+500,2017-03-01,2017-02-23,date=,,CBOE,PBI,Pitney Bowes,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CBOE acquired BATS.
+400,2017-03-02,,,,NUS,EQY,Equity One,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Equity One acquired by Regency Centers.
+400,2017-03-02,,,,ENDP,REG,Regency Centers,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Regency Centers acquired Equity One. S&P MidCap 400 constituent Regency Centers Corp. (NYSE:REG) replaced Endo Internati
+500,2017-03-02,2017-02-23,date=,,REG,ENDP,Endo International,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Regency Centers acquired EQY.
+500,2017-03-13,2017-03-06,date=,,DISH,LLTC,Linear Technology,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Analog Devices acquired Linear Technology.
+400,2017-03-16,,,,GEO,SNPS,Synopsys,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Synopsys Inc. replaced Harman International Industries Inc. (NYSE:HAR) in the S&P 500.
+500,2017-03-16,2017-03-13,date=,,SNPS,HAR,Harman International,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Samsung Electronics acquired Harman International Industries.
+400,2017-03-20,2017-03-10,date=,,URBN,AMD,Advanced Micro Devices,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Market capitalization changes
+400,2017-03-20,2017-03-10,date=,,FSLR,ARE,Alexandria Real Estate Equities,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Market capitalization changes
+400,2017-03-20,2017-03-10,date=,,MASI,DNR,Denbury Resources,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Market capitalization changes
+400,2017-03-20,2017-03-10,date=,,TTWO,FOSL,Fossil Group,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Market capitalization changes
+400,2017-03-20,2017-03-10,date=,,FTR,RJF,Raymond James Financial,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Market capitalization changes
+400,2017-03-20,2017-03-10,date=,,COHR,VSTO,Vista Outdoor,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Market capitalization changes
+500,2017-03-20,2017-03-10,date=,6.0,ARE,FSLR,First Solar,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2017-03-20,2017-03-10,date=,6.0,RJF,FTR,Frontier Communications,migrazione_basso,400,scartato: chiusura 2.67 sotto 5 $,chiusura 2.67 sotto 5 $,Market capitalization changes.
+500,2017-03-20,2017-03-10,date=,6.0,AMD,URBN,Urban Outfitters,migrazione_basso,400,tenuto,,Market capitalization changes.
+400,2017-03-29,,,,TCBI,ENH,Endurance Specialty Holdings,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,SOMPO Holdings Inc. acquired Endurance Specialty Holdings.
+400,2017-03-29,,,,MIK,WETF,WisdomTree Investments,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,WisdomTree Investments moved to the S&P SmallCap 600.
+400,2017-04-03,2017-03-29,date=,,WTFC,MENT,Mentor Graphics,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Siemens Industry Inc. acquired Mentor Graphics.
+400,2017-04-04,,,,SWN,CSC,Computer Sciences Corp.,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Computer Sciences Corp. replaced Southwestern Energy Co. in the S&P 500.
+500,2017-04-04,2017-03-28,date=,,DXC,SWN,Southwestern Energy,esclusa: il motivo contiene «merg»,,escluso: esclusa: il motivo contiene «merg»,,"HPE completed the corporate spin-off of Everett, merged with CSC to form DXC Technology."
+400,2017-04-05,2017-03-29,date=,,INCR,CEB,CEB Inc.,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Gartner acquired CEB.
+400,2017-04-05,2017-03-29,date=,,DNB,IT,Gartner,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Gartner Inc. replaced The Dun & Bradstreet Corp. in the S&P 500.
+500,2017-04-05,2017-03-29,date=,,IT,DNB,Dun & Bradstreet,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Gartner acquired CEB.
+400,2017-04-06,2017-04-03,date=,,ACHC,JOY,Joy Global,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Komatsu Limited acquired Joy Global.
+400,2017-04-12,2017-04-06,date=,,UBSI,WWAV,WhiteWave Foods,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Danone SA acquired WhiteWave Foods.
+400,2017-04-19,2017-04-13,date=,,SABR,BEAV,B/E Aerospace,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,S&P 500 constituent Rockwell Collins Inc. (NYSE:COL) acquired B/E Aerospace.
+400,2017-04-28,,,,PBF,WDR,Waddell & Reed,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Waddell & Reed Financial replaced Stillwater Mining Co. (NYSE: SWC) in the S&P SmallCap 600.
+400,2017-05-16,2017-05-08,date=,,VVV,NE,Noble Corporation,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,S&P MidCap 400 constituent Ashland Global Holdings Inc. (NYSE:ASH) spun off its remaining stake in Valvoline.
+400,2017-06-02,,,,TGNA,JCP,J. C. Penney,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,IHS Markit Ltd. (NASD:INFO) replaced TEGNA Inc. in the S&P 500.
+400,2017-06-02,,,,CARS,TIME,Time Inc.,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,TEGNA spun off Cars.com.
+400,2017-06-02,,,,HOMB,VAL,Valspar,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,S&P 500 constituent The Sherwin-Williams Co. (NYSE:SHW) acquired Valspar.
+400,2017-06-02,,,,MTDR,WNR,Western Refining,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,S&P 500 constituent Tesoro Corp. (NYSE:TSO) acquired Western Refining.
+500,2017-06-02,2017-05-24,date=,,INFO,TGNA,Tegna,esclusa: il motivo contiene «spin»,,escluso: esclusa: il motivo contiene «spin»,,TGNA completed the corporate spin-off of Cars.com.
+400,2017-06-19,,,,TDC,ALGN,Align Technology,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Market capitalization changes
+400,2017-06-19,,,,R,ANSS,ANSYS Inc,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Market capitalization changes
+400,2017-06-19,2017-06-12,date=,,PNFP,RE,Everest Re,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Everest Re Group Ltd replaced Mead Johnson Nutrition Co. in the S&P 500.
+500,2017-06-19,2017-06-12,date=,,RE,MJN,Mead Johnson,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Reckitt Benckiser acquired Mead Johnson Nutrition.
+500,2017-06-19,2017-06-09,date=,6.0,ANSS,R,Ryder System,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2017-06-19,2017-06-09,date=,6.0,ALGN,TDC,Teradata,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2017-06-19,2017-06-09,date=,,HLT,YHOO,Yahoo!,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Verizon acquired Yahoo operations; remainder of Yahoo became Altaba.
+400,2017-06-26,2017-06-20,date=,,MDSO,PVTB,PrivateBancorp,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Canadian Imperial Bank of Commerce acquired PrivateBancorp.
+400,2017-06-29,2017-06-26,date=,,BLKB,CST,CST Brands,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Alimentation Couche-Tard acquired CST Brands.
+500,2017-07-07,,,,BKR,BHI,Baker Hughes,esclusa: il motivo contiene «merg»,,escluso: esclusa: il motivo contiene «merg»,,Baker Hughes merged with GE Oil & Gas to form a new company.
+400,2017-07-12,,,,KNX,KATE,Kate Spade & Company,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,"S&P 500 constituent Coach, Inc. (NYSE:COH) acquired Kate Spade."
+400,2017-07-12,,,,CLB,PNRA,Panera Bread,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,JAB Holdings B.V. acquired Panera Bread.
+400,2017-07-19,2017-07-11,date=,,JBGS,CHS,Chico's FAS,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,S&P 500 constituent Vornado Realty Trust (NYSE:VNO) spun off JBG SMITH Properties.
+400,2017-07-26,,,,BBBY,AOS,A.O. Smith,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Market capitalization changes
+400,2017-07-26,,,,RIG,DRE,Duke Realty,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Market capitalization changes
+400,2017-07-26,,,,MUR,PKG,Packaging Corporation of America,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Market capitalization changes
+400,2017-07-26,,,,MNK,RMD,ResMed,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Market capitalization changes
+500,2017-07-26,2017-07-19,date=,5.0,AOS,BBBY,Bed Bath & Beyond,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2017-07-26,2017-07-19,date=,5.0,RMD,MNK,Mallinckrodt,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2017-07-26,2017-07-19,date=,5.0,PKG,MUR,Murphy Oil,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2017-07-26,2017-07-19,date=,,MGM,RAI,Reynolds American,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,British American Tobacco (NYSE MKT:BTI) acquired Reynolds American.
+500,2017-07-26,2017-07-19,date=,5.0,DRE,RIG,Transocean,migrazione_basso,400,tenuto,,Market capitalization changes.
+400,2017-08-08,2017-07-31,date=,,AN,FCN,FTI Consulting,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Brighthouse Financial Inc. (NASD: BHF) replaced AutoNation in the S&P 500.
+500,2017-08-08,2017-07-31,date=,,BHF,AN,AutoNation,esclusa: il motivo contiene «spin»,,escluso: esclusa: il motivo contiene «spin»,,MetLife completed the corporate spin-off of Brighthouse Financial.
+400,2017-08-10,2017-08-07,date=,,COR,NSR,Neustar,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,NeuStar was acquired by a private investment group led by Golden Gate Capital.
+400,2017-08-17,2017-08-10,date=,,SBRA,CCP,Care Capital Properties,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Sabra Health Care REIT acquired Care Capital Properties.
+500,2017-08-29,2017-08-24,date=,,Q,WFM,Whole Foods Market,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Amazon acquired Whole Foods Market.
+500,2017-09-01,2017-08-24,date=,,SBAC,DD,DuPont,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,The Dow Chemical Company acquired DuPont.
+500,2017-09-01,2017-08-24,date=,,DWDP,DOW,Dow Chemical Company,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,The Dow Chemical Company renamed to DowDuPont Inc.
+400,2017-09-18,,,,ILG,CDNS,Cadence Design Systems,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Cadence Design Systems replaced Staples Inc. in the S&P 500.
+400,2017-09-18,,,,CPE,WBMD,WebMD,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Internet Brands acquired WebMD Health.
+400,2017-09-18,,,,BCO,WOOF,VCA Inc.,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Mars Inc. acquired VCA.
+500,2017-09-18,2017-08-24,date=,,CDNS,SPLS,Staples,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Sycamore Partners acquired Staples.
+400,2017-09-26,2017-09-20,date=,,SAFM,CAB,Cabela's,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Bass Pro Shops acquired Cabela's.
+400,2017-10-02,,,,STL,OIS,Oil States International,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Sterling Bancorp acquired Astoria Financial.
+400,2017-10-02,,,,SIX,PRXL,PAREXEL,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,Pamplona Capital Management acquired PAREXEL.
+500,2017-10-13,2017-10-04,date=,,NCLH,LVLT,Level 3 Communications,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CenturyLink acquired Level 3 Communications.
+500,2017-11-15,,,,IQV,Q,QuintilesIMS,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,QuintilesIMS changed its name to IQVIA and ticker symbol from Q to IQV.
+400,2017-11-22,,,,MKSI,BRCD,Brocade Communications,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,S&P 500 constituent Broadcom Limited acquired Brocade Communications Systems.
+400,2017-12-06,2017-11-28,date=,,DLPH,FTR,Frontier Communications,,,escluso: anno 2017 del 400 con meno del 50% di righe con data,,"S&P 500 constituent Delphi Automotive plc (NYSE: DLPH), to be renamed Aptiv plc and trade under new symbol APTV, spun of"
+400,2018-01-02,,,,EHC,HLS,HealthSouth,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,S&P 400 constituent HealthSouth (NYSE: HLS) renamed Encompass Health and changed to new symbol.
+400,2018-01-02,2017-12-20,date=,,IBKR,HSNI,HSN Inc,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 600 constituent Interactive Brokers Group Inc. replaced Home Shopping Network Inc. (HSN) after Liberty Interactive C
+400,2018-01-03,,,,SGMS,HII,Huntington Ingalls,migrazione_alto,,escluso: senza data d'annuncio,,Huntington Ingalls Industries Inc. replaced C. R. Bard Inc. (NYSE:BCR) in the S&P 500.
+500,2018-01-03,2017-12-28,date=,,HII,BCR,CR Bard,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Becton Dickinson acquired CR Bard.
+400,2018-02-05,2018-01-29,date=,,HCSG,BWLD,Buffalo Wild Wings,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Arby's Restaurant Group acquired Buffalo Wild Wings.
+400,2018-02-13,2018-02-06,date=,,BYD,CAA,CalAtlantic Homes,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent Lennar acquired CalAtlantic.
+400,2018-03-07,2018-03-02,date=,3.0,ALE,IPGP,IPG Photonics,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,IPG Photonics Corp. replaced Scripps Networks Interactive Inc. (NASD: SNI) in the S&P 500.
+500,2018-03-07,2018-03-02,date=,,IPGP,SNI,Scripps Networks Interactive,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Discovery Communications acquired Scripps Networks Interactive.
+400,2018-03-08,2018-03-02,date=,,TREE,BIVV,Bioverativ,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Sanofi acquired Bioverativ.
+400,2018-03-19,,,,CMD,AVP,Avon Products,pura,,escluso: senza data d'annuncio,,Market capitalization changes
+400,2018-03-19,,,,CHK,DF,Dean Foods,pura,,escluso: senza data d'annuncio,,Market capitalization changes
+400,2018-03-19,,,,ICUI,OMI,Owens & Minor,pura,,escluso: senza data d'annuncio,,Market capitalization changes
+400,2018-03-19,,,,PDCO,SIVB,SVB Financial,migrazione_alto,,escluso: senza data d'annuncio,,Market capitalization changes
+400,2018-03-19,,,,SIG,TTWO,Take-Two Interactive,migrazione_alto,,escluso: senza data d'annuncio,,Market capitalization changes
+500,2018-03-19,2018-03-09,date=,6.0,NKTR,CHK,Chesapeake Energy,migrazione_basso,400,scartato: chiusura 3.10 sotto 5 $,chiusura 3.10 sotto 5 $,Market capitalization changes.
+500,2018-03-19,2018-03-09,date=,6.0,SIVB,PDCO,Patterson Companies,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2018-03-19,2018-03-09,date=,6.0,TTWO,SIG,Signet Jewelers,migrazione_basso,400,tenuto,,Market capitalization changes.
+400,2018-03-26,2018-03-21,date=,,EVR,LNCE,Snyder's-Lance,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent Campbell's (NYSE:CPB) acquired Snyder's-Lance.
+400,2018-04-04,2018-03-28,date=,4.0,LITE,MSCI,MSCI Inc,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,MSCI Inc. replaced CSRA Inc. (NYSE: CSRA) in the S&P 500.
+500,2018-04-04,2018-03-28,date=,,MSCI,CSRA,CSRA,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,General Dynamics acquired CSRA.
+400,2018-04-19,2018-04-16,date=,,FIVE,DST,DST Systems,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,SS&C Technologies Holdings Inc. (NASD: SSNC) acquired DST Systems.
+400,2018-05-01,2018-04-26,date=,3.0,OAS,WPG,Washington Prime Group,pura,,tenuto,,Market capitalization changes
+400,2018-05-02,2018-04-24,date=,,NVT,KN,Knowles Corporation,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,S&P 500 constituent Pentair plc (NYSE: PNR) spun off nVent Electric.
+400,2018-05-10,,,,MDR,DBD,Diebold Nixdorf,esclusa: il motivo contiene «merg»,,escluso: esclusa: il motivo contiene «merg»,,McDermott International merged with Chicago Bridge & Iron Company N.V. (NYSE: CBI).
+400,2018-05-10,2018-05-02,date=,,APY,DDD,3D Systems,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,S&P 500 constituent Dover Corp. (NYSE: DOV) spun off Apergy.
+400,2018-05-31,2018-05-25,date=,3.0,PRAH,ABMD,Abiomed,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,ABIOMED Inc. replaced Wyndham Worldwide Corp. (NYSE:WYN) in the S&P 500.
+400,2018-05-31,2018-05-25,date=,,WYND,MSCC,Microsemi,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent Microchip Technology Inc. (NASD:MCHP) acquired Microsemi.
+500,2018-05-31,2018-05-25,date=,,ABMD,WYN,Wyndham Worldwide,esclusa: il motivo contiene «spin»,,escluso: esclusa: il motivo contiene «spin»,,Wyndham Worldwide completed the corporate spin-off of Wyndham Hotels & Resorts.
+400,2018-06-05,,,,IART,GXP,Great Plains Energy,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Westar Energy acquired Great Plains Energy which moved the combined company to the S&P 500.
+400,2018-06-05,,,,NAVI,WR,Westar Energy (renamed Evergy),pura,,escluso: senza data d'annuncio,,Navient had a market capitalization closer to the mid-cap market space.
+500,2018-06-05,2018-05-31,date=,,EVRG,NAVI,Navient,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Westar Energy acquired Great Plains Energy and changed name to Evergy.
+500,2018-06-07,2018-06-04,date=,,TWTR,MON,Monsanto,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Bayer acquired Monsanto.
+400,2018-06-11,,,,OLLI,OA,Orbital ATK,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent Northrop Grumman Corp. (NYSE: NOC) acquired Orbital ATK.
+400,2018-06-18,,,,RRC,BR,Broadridge Financial Solutions,migrazione_alto,,escluso: senza data d'annuncio,,Market capitalization changes
+400,2018-06-18,,,,HAE,CTB,Cooper Tire & Rubber Co.,pura,,escluso: senza data d'annuncio,,Market capitalization changes
+400,2018-06-18,,,,CHE,ENDP,Endo International,pura,,escluso: senza data d'annuncio,,Market capitalization changes
+400,2018-06-18,,,,AYI,HFC,HollyFrontier,migrazione_alto,,escluso: senza data d'annuncio,,Market capitalization changes
+500,2018-06-18,2018-06-08,date=,6.0,HFC,AYI,Acuity Brands,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2018-06-18,2018-06-08,date=,6.0,BR,RRC,Range Resources,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2018-06-20,2018-06-15,date=,,FLT,TWX,Time Warner,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,AT&T acquired Time Warner.
+400,2018-07-02,,,,EXEL,CPRT,Copart,migrazione_alto,,escluso: senza data d'annuncio,,Copart replaced Dr Pepper Snapple Group Inc. (NYSE: DPS) in the S&P 500.
+500,2018-07-02,2018-06-25,date=,,CPRT,DPS,Dr Pepper Snapple Group,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,DPS was acquired by Keurig Green Mountain.
+400,2018-07-11,2018-07-05,date=,,VC,WGL,WGL Holdings,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,AltaGas Ltd. (TSX:ALA) acquired WGL Holdings.
+400,2018-08-01,2018-07-26,date=,,WWE,QCP,Quality Care Properties,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent Welltower Inc. (NYSE:WELL) acquired Quality Care Properties.
+400,2018-08-20,2018-08-14,date=,,ERI,PAY,VeriFone,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Francisco Partners acquired VeriFone Systems.
+400,2018-08-22,2018-08-14,date=,,ADNT,DCT,DCT Industrial Trust,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent ProLogis Inc. acquired DCT Industrial Trust.
+500,2018-08-28,2018-08-23,date=,,ANET,GGP,GGP Inc.,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,GGP was acquired by Brookfield Property Partners.
+400,2018-09-04,2018-08-28,date=,,VAC,ILG,"ILG, Inc.",esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Marriott Vacations Worldwide acquired ILG.
+500,2018-09-14,2018-09-11,date=,,WCG,XL,XL Group,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,XL was acquired by Axa.
+400,2018-09-17,2018-09-11,date=,,HQY,WCG,WellCare,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,"WellCare Health Plans, Inc. replaced XL Group (NYSE: XL) in the S&P 500."
+400,2018-09-18,2018-09-07,date=,,WTW,KLXI,KLX Inc.,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent Boeing acquired KLX.
+400,2018-09-20,2018-09-13,date=,,RLGY,EDR,Education Realty Trust,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Greystar Real Estate Partners acquired Education Realty Trust.
+500,2018-10-01,2018-09-25,date=,,ROL,ANDV,Andeavor,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,ANDV was acquired by Marathon Petroleum.
+400,2018-10-10,2018-10-04,date=,,PENN,CVG,Convergys,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P MidCap 400 constituent SYNNEX Corporation acquired Convergys.
+400,2018-10-11,2018-10-04,date=,5.0,ASGN,FTNT,Fortinet,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Fortinet replaced Envision Healthcare Corp. in the S&P 500.
+500,2018-10-11,2018-10-04,date=,,FTNT,EVHC,Envision Healthcare,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,EVHC was acquired by KKR.
+400,2018-11-06,2018-11-13,indirizzo,,NSP,LPNT,LifePoint Health Inc.,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Insperity will replace LifePointHealth Inc.
+500,2018-11-06,2018-10-30,date=,,KEYS,CA,CA Technologies,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CA was acquired by Broadcom.
+400,2018-11-12,2018-11-07,indirizzo,,MTZ,UNFI,United Natural Foods,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,United Natural Foods will replace MiMedx Group Inc. (NASD: MDXG) in the S&P SmallCap 600.
+400,2018-11-13,2018-10-30,date=,10.0,EQT,JKHY,Jack Henry & Associates,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,EQT replaced Jack Henry & Associates in the S&P MidCap 400.
+400,2018-11-13,2018-10-30,date=,,LGND,KEYS,Keysight Technologies,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Keysight replaced CA Inc. in the S&P 500.
+500,2018-11-13,2018-11-07,date=,,JKHY,EQT,EQT Corporation,esclusa: il motivo contiene «spin»,,escluso: esclusa: il motivo contiene «spin»,,EQT completed the corporate spin-off of ETRN.
+400,2018-11-14,2018-10-30,date=,,,SPN,Superior Energy Services,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Superior Energy Services Inc. (NYSE: SPN) was removed from the S&P MidCap 400 and added to the S&P SmallCap 600.
+400,2018-12-03,2018-11-26,indirizzo,,SRCL,EGN,Energen,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Stericycle replaced Energen Corp. (NYSE:EGN) in the S&P MidCap 400.
+400,2018-12-03,2018-11-26,indirizzo,,PEB,LHO,LaSalle Hotel Properties,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Pebblebrook Hotel Trust is acquiring LaSalle Hotel Properties.
+400,2018-12-03,2018-11-26,indirizzo,5.0,CACI,LW,Lamb Weston Holdings,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,CACI International Inc. replaced Lamb Weston Holdings in the S&P MidCap 400.
+500,2018-12-03,2018-11-26,date=,,MXIM,AET,Aetna,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CVS acquired Aetna.
+500,2018-12-03,2018-11-26,date=,,LW,COL,Rockwell Collins,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,UTX acquired Rockwell Collins.
+500,2018-12-03,2018-11-26,date=,5.0,FANG,SRCL,Stericycle,migrazione_basso,400,tenuto,,Market capitalization changes.
+400,2018-12-10,2018-12-04,indirizzo,,OLED,NBR,Nabors Industries,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Nabors Industries Ltd. (NYSE: NBR) will replace Sonic Corp. (NASD: SONC) in the S&P SmallCap 600.
+400,2018-12-12,2018-12-06,indirizzo,,YELP,GPOR,Gulfport Energy Corp,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Gulfport Energy Corp.(NASD:GPOR) will replace OclaroInc. (NASD: OCLR) in the S&P SmallCap 600.
+500,2018-12-24,2018-12-27,date=,,CE,ESRX,Express Scripts,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Cigna acquired Express Scripts.
+500,2019-01-02,2018-12-27,date=,,FRC,SCG,SCANA,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Dominion Energy acquired SCANA.
+400,2019-01-18,2019-01-15,indirizzo,3.0,GDOT,TFX,Teleflex,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,TeleflexInc.(NYSE:TFX) will replace PG&E Corp.(NYSE:PCG) in the S&P 500.
+500,2019-01-18,2019-01-15,date=,,TFX,PCG,Pacific Gas & Electric Company,esclusa: il motivo contiene «bankrupt»,,escluso: esclusa: il motivo contiene «bankrupt»,,Pacific Gas & Electric Company filed for bankruptcy.
+400,2019-02-04,2019-01-29,indirizzo,,CZR,DRQ,Dril-Quip,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Dril-Quip will replace Essendant Inc. (NASD:ESND) in the S&P SmallCap 600.
+400,2019-02-06,2019-01-31,indirizzo,,BRX,VVC,Vectren,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CenterPoint Energy Inc. (NYSE:CNP)is acquiring Vectren.
+400,2019-02-11,,,,CVET,DNB,Dun & Bradstreet Corp,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Cannae Holdings Inc. (CNNE) is acquiring Dun & Bradstreet.
+500,2019-02-15,2019-02-08,date=,,ATO,NFX,Newfield Exploration,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Encana acquired Newfield Exploration.
+400,2019-02-21,2019-02-14,indirizzo,,AMED,AHL,Aspen Insurance Holdings,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Apollo Global Management (NYSE: APO) is acquiring Aspen Insurance Holdings.
+400,2019-02-27,2019-02-21,indirizzo,4.0,GT,WAB,Wabtec,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,The Goodyear Tire & Rubber will replace Wabtec in the S&P MidCap 400.
+500,2019-02-27,2019-02-21,date=,,WAB,GT,The Goodyear Tire & Rubber Company,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Wabtec acquired GE transportation business
+400,2019-03-18,2019-03-08,indirizzo,,CFX,BIG,Big Lots,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Colfax Corp. (NYSE:CFX) will replace and Big Lots Inc. (NYSE:BIG) in the S&P MidCap 400.
+400,2019-03-18,2019-03-08,indirizzo,,XPO,DO,Diamond Offshore Drilling,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Diamond Offshore Drilling will replace Maiden Holding Ltd. (NASD:MHLD) in the S&P SmallCap 600.
+400,2019-03-18,2019-03-08,indirizzo,,NGVT,ESL,Esterline Technologies,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,TransDigm Group Inc. (NYSE:TDG) is acquiring Esterline Technologies.
+500,2019-03-20,2019-03-14,date=,,,TFCF,21st Century Fox,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,21st Century Fox's Class B shares changed ticker from FOX to TFCF effective March 19; the company was removed from the i
+500,2019-03-20,2019-03-14,date=,,,TFCFA,21st Century Fox,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,21st Century Fox's Class A shares changed ticker from FOXA to TFCFA effective March 19; the company was removed from the
+400,2019-03-22,2019-03-18,indirizzo,,FFIN,MBFI,MB Financial,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Fifth Third Bancorp (NASD: FITB) is acquiring MB Financial.
+400,2019-04-01,2019-03-26,indirizzo,,TREX,IDTI,Integrated Device Technology,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Renesas Electronics Corp. acquired Integrated Device Technology.
+500,2019-04-02,2019-03-26,date=,,DOW,BHF,Brighthouse Financial,esclusa: il motivo contiene «spin»,,escluso: esclusa: il motivo contiene «spin»,,DowDuPont completed the corporate spin-off of Dow Inc.
+400,2019-04-03,2019-03-26,indirizzo,,BHF,PBI,Pitney Bowes,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Pitney Bowes will replace Carbo Ceramics Inc. (NYSE:CRR) in the S&P SmallCap 600.
+400,2019-04-11,2019-04-04,indirizzo,,SMTC,ARRS,Arris International,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CommScope Holding Company Inc.(NASD:COMM) acquired ARRIS International.
+400,2019-04-11,2019-04-04,indirizzo,,PSB,RDC,Rowan Companies,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P MidCap 400 constituent Ensco plc (NYSE:ESV) is acquiring Rowan Companies.
+400,2019-05-07,2019-05-01,indirizzo,,EGP,ULTI,Ultimate Software Group,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Hellman & Friedman acquired Ultimate Software Group.
+500,2019-06-03,2019-05-28,date=,,DD,DWDP,DuPont,esclusa: il motivo contiene «spin»,,escluso: esclusa: il motivo contiene «spin»,,DWDP changed to DD after spinning off Corteva.
+500,2019-06-03,2019-05-28,date=,,CTVA,FLR,Fluor Corporation,esclusa: il motivo contiene «spin»,,escluso: esclusa: il motivo contiene «spin»,,DowDuPont completed the corporate spin-off of Corteva.
+400,2019-06-04,2019-05-30,indirizzo,3.0,FLR,RLGY,Realogy,pura,,tenuto,,Fluor has a market capitalization more representative of the mid-cap market space.
+400,2019-06-07,2019-06-03,indirizzo,,MAT,BMS,Bemis Company,esclusa: il motivo contiene «merg»,,escluso: esclusa: il motivo contiene «merg»,,Amcor Limited (ASX: AMC) is merging with Bemis.
+500,2019-06-07,2019-06-03,date=,,BMS,MAT,Mattel,esclusa: il motivo contiene «merg»,,escluso: esclusa: il motivo contiene «merg»,,Merger of Bemis and Amcor; Bemis was the surviving entity.
+500,2019-06-11,2019-06-03,date=,,AMCR,BMS,Bemis,esclusa: il motivo contiene «merg»,,escluso: esclusa: il motivo contiene «merg»,,BMS changed to AMCR post merger with Amcor; subsequently renamed to Amcor.
+400,2019-07-01,2019-06-24,indirizzo,5.0,AAXN,MKTX,MarketAxess,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,MarketAxess Holdings Inc. (NASD:MKTX) will replace L3 Technologies Inc. (NYSE:LLL) in the S&P 500.
+500,2019-07-01,2019-06-24,date=,,MKTX,LLL,L3 Technologies,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,L3 was acquired by Harris Corporation.
+400,2019-07-09,2019-07-01,indirizzo,5.0,SRC,SM,SM Energy,pura,,tenuto,,Market capitalization
+500,2019-07-15,2019-07-09,date=,,TMUS,RHT,Red Hat,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,IBM acquired Red Hat.
+400,2019-08-01,2019-07-25,indirizzo,,TTEK,CHFC,Chemical Financial,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Chemical Financial Corp. (NASD: CHFC) acquired TCF Financial Corporation and was renamed TCF Financial Corporation
+400,2019-08-09,2019-08-01,indirizzo,6.0,FL,IEX,IDEX Corp.,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization
+400,2019-08-09,2019-08-01,indirizzo,6.0,GRUB,LDOS,Leidos Holdings,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization
+500,2019-08-09,2019-08-01,date=,,LDOS,APC,Anadarko Petroleum,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Occidental Petroleum acquired Anadarko Petroleum.
+500,2019-08-09,2019-08-01,date=,6.0,IEX,FL,Foot Locker,migrazione_basso,400,tenuto,,Market capitalization changes.
+400,2019-09-18,2019-09-12,indirizzo,4.0,PK,INGN,Inogen,pura,,tenuto,,Market capitalization changes.
+400,2019-09-23,2019-09-06,indirizzo,11.0,OC,CARS,Cars.com,pura,,tenuto,,Market capitalization changes
+400,2019-09-23,2019-09-06,indirizzo,11.0,AM,MDR,McDermott International,pura,,scartato: chiusura 4.97 sotto 5 $,chiusura 4.97 sotto 5 $,Market capitalization changes
+400,2019-09-23,2019-09-06,indirizzo,11.0,ETSY,MIK,The Michaels Companies,pura,,tenuto,,Market capitalization changes
+400,2019-09-23,2019-09-06,indirizzo,11.0,PEN,MNK,Mallinckrodt,pura,,scartato: chiusura 1.87 sotto 5 $,chiusura 1.87 sotto 5 $,Market capitalization changes
+400,2019-09-23,2019-09-06,indirizzo,11.0,PPC,QEP,QEP Resources,pura,,scartato: chiusura 3.79 sotto 5 $,chiusura 3.79 sotto 5 $,Market capitalization changes
+400,2019-09-23,2019-09-06,indirizzo,11.0,RGEN,RRC,Range Resources Corp,pura,,scartato: chiusura 3.93 sotto 5 $,chiusura 3.93 sotto 5 $,Market capitalization changes
+400,2019-09-23,2019-09-06,indirizzo,11.0,SIGI,SIG,Signet Jewelers Ltd,pura,,tenuto,,Market capitalization changes
+400,2019-09-23,2019-09-06,indirizzo,11.0,FCFS,TUP,Tupperware Brands Corp,pura,,tenuto,,Market capitalization changes
+400,2019-09-23,2019-09-06,indirizzo,11.0,KAR,VAL,Valaris Limited,pura,,scartato: simbolo riusato: salto di prezzo oltre 50 volte in un giorno,simbolo riusato: salto di prezzo oltre 50 volte in un giorno,Market capitalization changes
+500,2019-09-23,2019-09-17,date=,,CDW,TSS,TSYS,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Global Payments acquired TSS.
+400,2019-09-26,2019-09-20,indirizzo,4.0,IIVI,CPE,Callon Petroleum,pura,,scartato: chiusura 4.53 sotto 5 $,chiusura 4.53 sotto 5 $,Market capitalization changes.
+400,2019-09-26,2019-09-20,indirizzo,4.0,JEF,NVR,NVR,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization changes.
+500,2019-09-26,2019-09-20,date=,,NVR,JEF,Jefferies Financial Group,esclusa: il motivo contiene «spin»,,escluso: esclusa: il motivo contiene «spin»,,SPB completed the corporate spin-off of Jefferies Financial Group.
+400,2019-10-03,2019-09-26,indirizzo,5.0,NKTR,BID,Sotheby's,pura,,scartato: simbolo riusato: nome Alpaca ['Tribeca Strategic Acquisition,"simbolo riusato: nome Alpaca ['Tribeca Strategic Acquisition Corp. Class A Ordinary Shares', 'Tribeca Strategic Acquisition Corp. Class A Ordinary Shares'] senza «sothebys»",Market capitalization change.
+500,2019-10-03,2019-09-20,date=,9.0,LVS,NKTR,Nektar Therapeutics,migrazione_basso,400,tenuto,,Market capitalization changes.
+400,2019-10-08,2019-10-02,indirizzo,,MRCY,VSM,Versum Materials,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Merck KGaAis acquiring Versum Materialsin a deal expected to be completed on or about that date pending final conditions
+400,2019-10-18,2019-10-14,indirizzo,,SEDG,ISCA,International Speedway,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,NASCAR Holdings Inc. acquired International Speedway.
+400,2019-10-24,2019-10-24,indirizzo,,FCN,MDSO,Medidata Solutions,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Dassault Systèmes SA is acquiring Medidata Solutions in a transaction expected to be completed on or about that date pen
+400,2019-10-30,2019-10-30,indirizzo,0.0,BJ,CVET,Covetrus,pura,,escluso: E-A = 0 giorni di borsa (fuori da 1-15),,Market capitalization changes.
+400,2019-10-30,2019-10-30,indirizzo,0.0,CDAY,OII,Oceaneering International,pura,,escluso: E-A = 0 giorni di borsa (fuori da 1-15),,Market capitalization changes.
+500,2019-11-21,2019-11-18,date=,,NOW,CELG,Celgene,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Bristol-Myers Squibb acquired Celgene.
+400,2019-11-27,2019-11-27,indirizzo,,RLI,WRB,W.R. Berkley,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,S&P SmallCap 600 constituent RLI Corp. (NYSE:RLI) replaced W.R. Berkley.
+400,2019-12-02,2019-12-02,indirizzo,,CCMP,ODFL,Old Dominion Freight Line,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,S&P SmallCap 600 constituent Cabot Microelectronics Corp. (NASD: CCMP) replaced Old Dominion Freight Line.
+500,2019-12-05,2019-11-27,date=,,WRB,VIAB,Viacom,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CBS acquired Viacom to form ViacomCBS.
+500,2019-12-09,2019-12-02,date=,,ODFL,STI,SunTrust Banks,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,BB&T acquired SunTrust to form Truist Financial.
+400,2019-12-10,2019-12-10,indirizzo,,CHH,PLT,Plantronics,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Choice Hotels International Inc. (NYSE: CHH) replaced Plantronics Inc. (NYSE: PLT).
+400,2019-12-13,2019-12-13,indirizzo,0.0,ARWR,GVA,Granite Construction,pura,,escluso: E-A = 0 giorni di borsa (fuori da 1-15),,Market capitalization changes.
+400,2019-12-13,2019-12-13,indirizzo,0.0,AMG,LYV,Live Nation Entertainment,pura,,escluso: E-A = 0 giorni di borsa (fuori da 1-15),,Market capitalization changes.
+400,2019-12-13,2019-12-13,indirizzo,0.0,LOPE,OAS,Oasis Petroleum,pura,,escluso: E-A = 0 giorni di borsa (fuori da 1-15),,Market capitalization changes.
+400,2019-12-13,2019-12-13,indirizzo,0.0,MAC,STE,STERIS plc,pura,,escluso: E-A = 0 giorni di borsa (fuori da 1-15),,Market capitalization changes.
+400,2019-12-13,2019-12-13,indirizzo,0.0,LEA,SWN,Southwestern Energy,pura,,escluso: E-A = 0 giorni di borsa (fuori da 1-15),,Market capitalization changes.
+400,2019-12-13,2019-12-13,indirizzo,0.0,TRIP,ZBRA,Zebra Technologies,pura,,escluso: E-A = 0 giorni di borsa (fuori da 1-15),,Market capitalization changes.
+400,2019-12-17,2019-12-17,indirizzo,,COLM,UNIT,Uniti Group,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Columbia Sportswear Company (NASD: COLM) replaced Uniti Group Inc. (NASD: UNIT).
+600,2019-12-17,2019-12-10,date=,,PLT,VSI,Vitamin Shoppe,,,escluso: S&P 600 prima del 2020,,PLT replaced VSI as Vitamin Shoppe was acquired by Franchise Group.
+500,2019-12-23,2019-12-13,date=,6.0,LYV,AMG,Affiliated Managers Group,pura,,tenuto,,Market capitalization changes.
+500,2019-12-23,2019-12-13,date=,6.0,STE,MAC,Macerich,pura,,tenuto,,Market capitalization changes.
+500,2019-12-23,2019-12-13,date=,6.0,ZBRA,TRIP,TripAdvisor,pura,,tenuto,,Market capitalization changes.
+600,2019-12-23,2019-12-17,date=,,UNIT,CRZO,Carrizo Oil & Gas,,,escluso: S&P 600 prima del 2020,,UNIT replaced CRZO as Carrizo Oil & Gas was acquired by Callon Petroleum Company.
+600,2019-12-23,2019-12-13,date=,,SWN,FTR,Frontier Communications,,,escluso: S&P 600 prima del 2020,,SWN replaced FTR which was no longer representative of the small-cap market space.
+600,2019-12-23,2019-12-13,date=,,OAS,UNIT,Unit Corp,,,escluso: S&P 600 prima del 2020,,OAS replaced UNIT which was no longer representative of the small-cap market space.
+400,2019-12-26,2019-12-26,indirizzo,,RH,GWR,Genesee & Wyoming,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,S&P SmallCap 600 constituent RH (NYSE: RH) replaced Genesee & Wyoming Inc. (NYSE: GWR).
+600,2020-01-02,2019-12-26,date=,4.0,FBM,RH,RH,pura,,tenuto,,FBM replaced RH which was no longer representative of the small-cap market space.
+400,2020-01-21,2020-01-21,indirizzo,,CIT,SKT,Tanger Factory Outlet Centers,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,"CIT Group Inc. (NYSE:CIT) replaced Tanger Factory Outlet Centers, Inc. (NYSE:SKT)."
+600,2020-01-27,2020-01-21,date=,,SKT,MDR,McDermott International,esclusa: il motivo contiene «bankrupt»,,escluso: esclusa: il motivo contiene «bankrupt»,,SKT replaced MDR which filed for Chapter 11 bankruptcy.
+500,2020-01-28,2020-01-22,date=,,PAYC,WCG,WellCare,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Centene acquired Wellcare.
+400,2020-01-29,2020-01-29,indirizzo,,DAR,LPT,Liberty Property Trust,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,S&P SmallCap 600 constituent Darling Ingredients Inc. (NYSE: DAR) replaced Liberty Property Trust (NYSE: LPT).
+400,2020-01-31,2020-01-31,indirizzo,,TMHC,GDOT,Green Dot Corp,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Taylor Morrison Home Corp. (NYSE: TMHC) replaced Green Dot Corp. (NYSE: GDOT).
+600,2020-02-04,2020-01-29,date=,4.0,RUN,DAR,Darling Ingredients,pura,,tenuto,,RUN replaced DAR which was no longer representative of the small-cap market space.
+600,2020-02-06,2020-01-31,date=,,GDOT,WLH,William Lyon Homes,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,GDOT replaced WLH as William Lyon Homes was acquired by Taylor Morrison.
+400,2020-02-07,2020-02-07,indirizzo,,GNRC,ALEX,Alexander & Baldwin,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Generac Holdings Inc. (NYSE:GNRC) replaced Alexander & Baldwin Inc. (NYSE:ALEX).
+600,2020-02-13,2020-02-07,date=,,CRMT,CRCM,Care.com,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CRMT replaced CRCM as Care.com was acquired by IAC.
+600,2020-02-13,2020-02-07,date=,,ALEX,DPLO,Diplomat Pharmacy,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,ALEX replaced DPLO as Diplomat Pharmacy was acquired by UnitedHealth Group.
+400,2020-02-27,2020-02-27,indirizzo,0.0,XEC,CHK,Chesapeake Energy,pura,,escluso: E-A = 0 giorni di borsa (fuori da 1-15),,Market capitalization change.
+500,2020-03-03,2020-02-27,date=,,IR,XEC,Cimarex Energy,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"Gardner Denver acquired Ingersoll Rand's industrial businesses then changed its name to the ""new"" Ingersoll Rand Inc."
+500,2020-04-01,,,,HWM,ARNC,Arconic,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Arconic separated into 2 companies - Howmet remained in the index.
+500,2020-04-06,2020-03-31,date=,4.0,,M,Macy's,pura,,scartato: chiusura 4.91 sotto 5 $,chiusura 4.91 sotto 5 $,Market capitalization changes.
+500,2020-04-06,2020-03-31,date=,,,RTN,Raytheon Company,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,United Technologies corporate spin-off of Otis and Carrier and acquired Raytheon Company.
+400,2020-04-13,2020-04-13,indirizzo,,LHCG,CY,Cypress Semiconductor,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,S&P SmallCap 600 constituent LHC Group Inc. (NASD: LHCG) replaced Cypress Semiconductor Corp. (NASD: CY).
+600,2020-04-17,2020-04-13,date=,4.0,YETI,LHCG,LHC Group,pura,,tenuto,,YETI replaced LHCG which was no longer representative of the small-cap market space.
+400,2020-04-27,2020-04-27,indirizzo,,ENPH,CLB,Core Laboratories,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,S&P 400 to S&P 600 moves
+400,2020-04-27,2020-04-27,indirizzo,,PCTY,MDP,Meredith Corp,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,S&P 400 to S&P 600 moves
+600,2020-05-01,2020-04-27,date=,,CLB,AKRX,Akorn,esclusa: il motivo contiene «bankrupt»,,escluso: esclusa: il motivo contiene «bankrupt»,,CLB replaced AKRX which filed for Chapter 11 bankruptcy.
+600,2020-05-01,2020-04-27,date=,,MDP,DO,Diamond Offshore Drilling,esclusa: il motivo contiene «bankrupt»,,escluso: esclusa: il motivo contiene «bankrupt»,,MDP replaced DO which filed for Chapter 11 bankruptcy.
+400,2020-05-06,2020-05-06,indirizzo,,STOR,DPZ,Domino's Pizza,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,STORE Capital Corp. (NYSE:STOR) replaced Domino's Pizza.
+500,2020-05-12,2020-05-06,date=,,DXCM,AGN,Allergan,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Allergan was acquired by AbbVie.
+500,2020-05-12,2020-05-06,date=,4.0,DPZ,CPRI,Capri Holdings,migrazione_basso,600,tenuto,,Market capitalization changes.
+600,2020-05-12,2020-05-06,date=,4.0,CPRI,ACOR,Acorda Therapeutics,pura,,scartato: simbolo riusato: nome Alpaca ['Allspring Funds Trust Allspri,simbolo riusato: nome Alpaca ['Allspring Funds Trust Allspring Large Cap Core Fund'] senza «acorda»,CPRI replaced ACOR which was no longer representative of the small-cap market space.
+400,2020-05-18,2020-05-18,indirizzo,,DOC,WST,West Pharmaceutical Services,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Physicians Realty Trust replaced West Pharmaceutical Services.
+500,2020-05-22,2020-05-18,date=,4.0,WST,HP,Helmerich & Payne,migrazione_basso,600,tenuto,,Market capitalization changes.
+600,2020-05-22,2020-05-18,date=,,HP,JCP,JCPenney,esclusa: il motivo contiene «bankrupt»,,escluso: esclusa: il motivo contiene «bankrupt»,,HP replaced JCP which filed for Chapter 11 bankruptcy.
+400,2020-05-26,2020-05-26,indirizzo,,ESNT,PTEN,Patterson-UTI Energy,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Essent Group Ltd. (NYSE:ESNT) replaced Patterson-UTI Energy Inc. (NASD:PTEN).
+400,2020-05-27,2020-05-27,indirizzo,,HPP,DHC,Diversified Healthcare Trust,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Hudson Pacific Properties Inc. (NYSE:HPP) replaced Diversified Healthcare Trust (NASD:DHC).
+600,2020-06-01,2020-05-27,date=,,DHC,FG,FGL Holdings,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,DHC replaced FG as FGL Holdings was acquired by Fidelity National Financial.
+600,2020-06-01,2020-05-27,date=,3.0,PLMR,LXU,LSB Industries,pura,,scartato: chiusura 1.43 sotto 5 $,chiusura 1.43 sotto 5 $,PLMR replaced LXU which was no longer representative of the small-cap market space.
+600,2020-06-01,2020-05-26,date=,4.0,PTEN,NE,Noble Corporation,pura,,scartato: simbolo riusato o storia insufficiente: vuoto di 120 giorni ,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa nei 120 giorni prima di A,PTEN replaced NE which was no longer representative of the small-cap market space.
+600,2020-06-01,2020-05-26,date=,,CHRS,OPB,Opus Bank,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CHRS replaced OPB as Opus Bank was acquired by Pacific Premier Bancorp.
+600,2020-06-01,2020-05-27,date=,,SLP,TIVO,TiVo Inc.,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,SLP replaced TIVO as TiVo Inc. was acquired by Xperi.
+400,2020-06-22,2020-06-12,indirizzo,6.0,STRA,BBBY,Bed Bath & Beyond,migrazione_basso,600,tenuto,,Market capitalization changes
+400,2020-06-22,2020-06-12,indirizzo,6.0,JWN,BIO,Bio-Rad Laboratories,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization changes
+400,2020-06-22,2020-06-12,indirizzo,6.0,HXL,CAKE,Cheesecake Factory,migrazione_basso,600,tenuto,,Market capitalization changes
+400,2020-06-22,2020-06-12,indirizzo,6.0,MIDD,DDS,Dillard's,pura,,tenuto,,Market capitalization changes
+400,2020-06-22,2020-06-12,indirizzo,6.0,QDEL,DNOW,DNOW Inc.,migrazione_basso,600,tenuto,,Market capitalization changes
+400,2020-06-22,2020-06-12,indirizzo,6.0,GBCI,MDRX,Allscripts Healthcare Solutions,migrazione_basso,600,scartato: simbolo riusato: nome Alpaca ['VERADIGM INC COM'] senza «all,simbolo riusato: nome Alpaca ['VERADIGM INC COM'] senza «allscripts»,Market capitalization changes
+400,2020-06-22,2020-06-12,indirizzo,6.0,QLYS,MTDR,Matador Resources,migrazione_basso,600,tenuto,,Market capitalization changes
+400,2020-06-22,2020-06-12,indirizzo,6.0,UNVR,REZI,Resideo Technologies,migrazione_basso,600,tenuto,,Market capitalization changes
+400,2020-06-22,2020-06-12,indirizzo,6.0,ADS,TDY,Teledyne Technologies,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization changes
+400,2020-06-22,2020-06-12,indirizzo,6.0,HOG,TYL,Tyler Technologies,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization changes
+500,2020-06-22,2020-06-12,date=,6.0,BIO,ADS,Alliance Data Systems,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2020-06-22,2020-06-12,date=,6.0,TDY,HOG,Harley-Davidson,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2020-06-22,2020-06-12,date=,6.0,TYL,JWN,Nordstrom,migrazione_basso,400,tenuto,,Market capitalization changes.
+600,2020-06-22,2020-06-12,date=,6.0,CAKE,CBL,CBL & Associates Properties,pura,,scartato: simbolo riusato: salto di prezzo oltre 50 volte in un giorno,simbolo riusato: salto di prezzo oltre 50 volte in un giorno,CAKE replaced CBL which was no longer representative of the small-cap market space.
+600,2020-06-22,2020-06-12,date=,6.0,MDRX,GBCI,Glacier Bancorp,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,MDRX replaced GBCI which was no longer representative of the small-cap market space.
+600,2020-06-22,2020-06-12,date=,6.0,REZI,HPR,HighPoint Resources,pura,,scartato: chiusura 0.47 sotto 5 $,chiusura 0.47 sotto 5 $,REZI replaced HPR which was no longer representative of the small-cap market space.
+600,2020-06-22,2020-06-12,date=,6.0,MTDR,QLYS,Qualys,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,MTDR replaced QLYS which was no longer representative of the small-cap market space.
+600,2020-06-22,2020-06-12,date=,6.0,BBBY,STRA,"Strategic Education, Inc.",migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,BBBY replaced STRA which was no longer representative of the small-cap market space.
+600,2020-06-22,2020-06-12,date=,6.0,DNOW,TLRD,Tailored Brands,pura,,scartato: chiusura 1.27 sotto 5 $,chiusura 1.27 sotto 5 $,DNOW replaced TLRD which was no longer representative of the small-cap market space.
+600,2020-06-22,2020-06-12,date=,6.0,BSIG,TTI,TETRA Technologies,pura,,scartato: chiusura 0.50 sotto 5 $,chiusura 0.50 sotto 5 $,BSIG replaced TTI which was no longer representative of the small-cap market space.
+400,2020-06-25,2020-06-22,date=,3.0,GO,EAT,Brinker International,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2020-06-25,2020-06-22,date=,,EAT,AXE,Anixter,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,EAT replaced AXE as Anixter International was acquired by WESCO International.
+400,2020-06-30,2020-06-24,date=,,BLD,TECD,Tech Data,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Apollo Global Management acquired Tech Data.
+600,2020-06-30,2020-06-24,date=,4.0,BDN,BGG,Briggs & Stratton,pura,,scartato: chiusura 1.34 sotto 5 $,chiusura 1.34 sotto 5 $,BDN replaced BGG which was no longer representative of the small-cap market space.
+600,2020-06-30,2020-06-24,date=,4.0,RPAI,BLD,TopBuild,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,RPAI replaced BLD which was no longer representative of the small-cap market space.
+400,2020-07-24,2020-07-20,date=,,EBS,CZR,Caesars Entertainment,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P MidCap 400 constituent Eldorado Resorts (NASD:ERI) acquired Caesars Entertainment.
+600,2020-07-24,2020-07-20,date=,4.0,FHB,EBS,Emergent BioSolutions,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,FHB replaced EBS which was no longer representative of the small-cap market space.
+400,2020-08-03,2020-07-28,date=,4.0,REXR,CRS,Carpenter Technology,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2020-08-03,2020-07-28,date=,4.0,IAA,DLX,Deluxe Corporation,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2020-08-03,2020-07-28,date=,,RUN,LM,Legg Mason,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent Franklin Resources acquired Legg Mason.
+600,2020-08-03,2020-07-28,date=,4.0,CRS,CDR,Cedar Realty Trust,pura,,scartato: chiusura 0.95 sotto 5 $,chiusura 0.95 sotto 5 $,CRS replaced CDR which was no longer representative of the small-cap market space.
+600,2020-08-03,2020-07-28,date=,,DLX,EE,El Paso Electric,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,DLX replaced EE as El Paso Electric was acquired.
+600,2020-08-03,2020-07-28,date=,4.0,BANF,RUN,Sunrun,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,BANF replaced RUN which was no longer representative of the small-cap market space.
+400,2020-08-17,2020-08-11,date=,4.0,BLDR,CXW,CoreCivic,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2020-08-17,2020-08-11,date=,,FBK,FSB,Franklin Financial Network,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,FBK replaced FSB as Franklin Financial Network was acquired by FB Financial
+600,2020-08-17,2020-08-11,date=,4.0,CXW,VAL,Valaris,pura,,scartato: simbolo riusato: salto di prezzo oltre 50 volte in un giorno,simbolo riusato: salto di prezzo oltre 50 volte in un giorno,CXW replaced VAL which was no longer representative of the small-cap market space.
+400,2020-09-01,2020-08-25,date=,,LAD,LOGM,LogMeIn,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Francisco Partners and Elliott Management acquired LogMeIn.
+600,2020-09-01,2020-08-25,date=,,BKU,LAD,Lithia Motors,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,BKU replaced LAD which replaced LogMeIn in the S&P 400 after it was acquired by Francisco Partners and Elliott Managemen
+600,2020-09-01,2020-08-25,date=,5.0,TRUP,REI,Ring Energy,pura,,scartato: chiusura 0.97 sotto 5 $,chiusura 0.97 sotto 5 $,TRUP replaced REI which was no longer representative of the small-cap market space.
+400,2020-09-21,2020-09-04,date=,10.0,MEDP,ATI,Allegheny Technologies,migrazione_basso,600,scartato: simbolo riusato: nome Alpaca ['ATI Inc.'] senza «allegheny»,simbolo riusato: nome Alpaca ['ATI Inc.'] senza «allegheny»,Market capitalization change.
+400,2020-09-21,2020-09-04,date=,10.0,FOXF,CLI,Mack-Cali Realty,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2020-09-21,2020-09-04,date=,10.0,KSS,CTLT,Catalent,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2020-09-21,2020-09-04,date=,10.0,HRB,ETSY,Etsy,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2020-09-21,2020-09-04,date=,10.0,WING,PBF,PBF Energy,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2020-09-21,2020-09-04,date=,10.0,JAZZ,RIG,Transocean,pura,,scartato: chiusura 1.34 sotto 5 $,chiusura 1.34 sotto 5 $,Market capitalization change.
+400,2020-09-21,2020-09-04,date=,10.0,COTY,TER,Teradyne,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+500,2020-09-21,2020-09-04,date=,10.0,TER,COTY,Coty,migrazione_basso,400,scartato: chiusura 3.87 sotto 5 $,chiusura 3.87 sotto 5 $,Market capitalization changes.
+500,2020-09-21,2020-09-04,date=,10.0,ETSY,HRB,H&R Block,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2020-09-21,2020-09-04,date=,10.0,CTLT,KSS,Kohl's,migrazione_basso,400,tenuto,,Market capitalization changes.
+600,2020-09-21,2020-09-04,date=,10.0,COOP,EXPR,"Express, Inc.",pura,,scartato: chiusura 0.98 sotto 5 $,chiusura 0.98 sotto 5 $,COOP replaced EXPR which was no longer representative of the small-cap market space.
+600,2020-09-21,2020-09-04,date=,10.0,CLI,FOXF,Fox Factory Holding Corp.,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,FOXF was moved from the S&P 600 to the S&P 400 replacing CLI which was moved from the S&P 400 to the S&P 600 based on ma
+600,2020-09-21,2020-09-04,date=,10.0,ATI,MEDP,Medpace,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,MEDP was moved from the S&P 600 to the S&P 400 replacing ATI which was moved from the S&P 400 to the S&P 600 based on ma
+600,2020-09-21,2020-09-04,date=,10.0,RCM,PEI,Pennsylvania Real Estate,pura,,scartato: chiusura 1.01 sotto 5 $,chiusura 1.01 sotto 5 $,RCM replaced PEI which was no longer representative of the small-cap market space.
+600,2020-09-21,2020-09-04,date=,10.0,PBF,WING,Wingstop,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,WING was moved from the S&P 600 to the S&P 400 replacing PBF which was moved from the S&P 400 to the S&P 600 based on ma
+600,2020-09-25,2020-09-21,date=,4.0,FLGT,GTX,Garrett Motion,pura,,scartato: simbolo riusato o storia insufficiente: vuoto di 120 giorni ,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa nei 120 giorni prima di A,FLGT replaced GTX which was no longer representative of the small-cap market space.
+600,2020-10-01,2020-09-25,date=,,CPK,MNTA,Momenta Pharmaceuticals,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CPK replaced MNTA after it was acquired by Johnson & Johnson.
+400,2020-10-05,2020-09-30,date=,3.0,SAIL,SBH,Sally Beauty Holdings,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2020-10-05,2020-09-30,date=,3.0,SBH,OAS,Oasis Petroleum,pura,,scartato: simbolo riusato: salto di prezzo oltre 50 volte in un giorno,simbolo riusato: salto di prezzo oltre 50 volte in un giorno,SBH moved down from the S&P 400 and replaced OAS which was no longer representative of the small-cap market space.
+400,2020-10-07,2020-10-01,date=,,SSD,DLPH,Delphi Technologies,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent BorgWarner acquired Delphi Technologies.
+400,2020-10-07,2020-10-01,date=,4.0,NEOG,POOL,Pool Corporation,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+500,2020-10-07,2020-10-01,date=,,POOL,ETFC,E-Trade,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Morgan Stanley acquired E*Trade.
+600,2020-10-07,2020-10-01,date=,4.0,CFFN,NEOG,Neogen Corp.,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,CFFN replaced NEOG which replaced Pool Corp. in the S&P 400 after it was moved to the S&P 500.
+600,2020-10-07,2020-10-01,date=,4.0,RNST,NR,"Newpark Resources, Inc.",pura,,scartato: chiusura 0.94 sotto 5 $,chiusura 0.94 sotto 5 $,RNST replaced NR which was no longer representative of the small-cap market space.
+600,2020-10-07,2020-10-01,date=,,AGO,SSD,Simpson Manufacturing Company,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"AGO replaced SSD which replaced Delphi Technologies in the S&P 400 after it was acquired by BorgWarner, Inc."
+500,2020-10-12,2020-10-05,date=,,,NBL,Noble Energy,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Chevron acquired Noble Energy.
+400,2020-11-13,2020-11-05,date=,6.0,MTG,GEO,GEO Group,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2020-11-13,2020-11-05,date=,6.0,HALO,MD,Mednax,migrazione_basso,600,"scartato: simbolo riusato: nome Alpaca ['Pediatrix Medical Group, Inc.","simbolo riusato: nome Alpaca ['Pediatrix Medical Group, Inc.'] senza «mednax»",Market capitalization change.
+600,2020-11-13,2020-11-05,date=,,FBNC,AMAG,AMAG Pharmaceuticals,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,FBNC replaced AMAG after it was acquired by Covis Group.
+600,2020-11-13,2020-11-05,date=,6.0,GEO,GPOR,Gulfport Energy,pura,,scartato: simbolo riusato: salto di prezzo oltre 50 volte in un giorno,simbolo riusato: salto di prezzo oltre 50 volte in un giorno,GEO moved down from the S&P 400 and replaced GPOR which was no longer representative of the small-cap market space.
+600,2020-11-13,2020-11-05,date=,6.0,MD,WPG,Washington Prime Group,pura,,scartato: chiusura 0.64 sotto 5 $,chiusura 0.64 sotto 5 $,MD moved down from the S&P 400 and replaced WPG which was no longer representative of the small-cap market space.
+400,2020-12-02,2020-11-25,date=,4.0,,AMCX,AMC Networks,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2020-12-02,2020-11-25,date=,4.0,AAN,GEOS,Geospace Technologies,pura,,"scartato: volume medio a 20 giorni 59,608 sotto 100.000","volume medio a 20 giorni 59,608 sotto 100.000","AAN was spun off from S&P 400 parent Aaron's Holding Company, Inc. () and moved down to replace GEOS which was no longer"
+600,2020-12-02,2020-11-25,date=,4.0,AMCX,RRD,R.R. Donnelley & Sons,pura,,scartato: chiusura 1.72 sotto 5 $,chiusura 1.72 sotto 5 $,AMCX moved down from the S&P 400 and replaced RRD which was no longer representative of the small-cap market space.
+400,2020-12-21,2020-12-11,date=,,AIRC,DNKN,Dunkin' Brands,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Inspire Brands acquired Dunkin' Brands Group.
+500,2020-12-21,2020-12-11,date=,,TSLA,AIV,Aimco,esclusa: il motivo contiene «spin»,,escluso: esclusa: il motivo contiene «spin»,,Aimco completed the corporate spin-off of Apartment Income REIT.
+400,2020-12-29,2020-12-21,date=,,KNSL,TCO,Taubman Centers,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500/100 constituent Simon Property Group acquired Taubman Centers.
+600,2020-12-29,2020-12-21,date=,,SMPL,KNSL,Kinsale Capital Group,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,SMPL replaced KNSL which replaced Taubman Centers in the S&P 400 after it was acquired by Simon Property Group.
+400,2021-01-07,2020-12-30,date=,5.0,CPRI,ENPH,Enphase Energy,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2021-01-07,2020-12-30,date=,,BRKS,WPX,WPX Energy,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent Devon Energy acquired WPX Energy.
+500,2021-01-07,2020-12-30,date=,,ENPH,TIF,Tiffany & Co,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,LVMH Moet Hennessy-Louis Vuitton SE acquired Tiffany & Co.
+600,2021-01-07,2020-12-30,date=,,ELF,BRKS,"Brooks Automation, Inc.",esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,ELF replaced BRKS which replaced WPX Energy in the S&P 400 after it was acquired by Devon Energy Corp.
+600,2021-01-07,2020-12-30,date=,5.0,CELH,CPRI,Capri Holdings,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,CELH replaced CPRI which replaced Enphase Energy in the S&P 400 after it was moved to the S&P 500.
+400,2021-01-21,2021-01-15,date=,3.0,YETI,TRMB,Trimble Inc.,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Trimble Inc. replaced Concho Resources in the S&P 500.
+500,2021-01-21,2021-01-15,date=,,TRMB,CXO,Concho Resources,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,ConocoPhillips acquired Concho Resources.
+600,2021-01-21,2021-01-15,date=,3.0,HTH,YETI,Yeti Holdings,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,HTH replaced YETI which replaced Trimble Inc. in the S&P 400 after it was moved to the S&P 500.
+400,2021-01-29,2021-01-25,date=,4.0,STAA,PBH,Prestige Brands,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2021-01-29,2021-01-25,date=,,PBH,FBM,"Foundation Building Materials, Inc.",esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,FBM was acquired by American Securities LLC. PBH was moved from the S&P 400 to replace it as it was more representative 
+600,2021-02-10,2021-02-02,date=,,ISBC,BEAT,"BioTelemetry, Inc.",esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,ISBC replaced BEAT after it was acquired by multinational comglomerate Koninklijke Philips N.V.
+400,2021-02-12,2021-02-08,date=,4.0,IRDM,MPWR,Monolithic Power Systems,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Monolithic Power Systems replaced TechnipFMC in the S&P 500.
+500,2021-02-12,2021-02-08,date=,,MPWR,FTI,TechnipFMC,esclusa: il motivo contiene «spin»,,escluso: esclusa: il motivo contiene «spin»,,Corporate spin-off of Technip Energies.
+600,2021-02-12,2021-02-08,date=,4.0,COLL,IRDM,Iridium Communications,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,COLL replaced IRDM which replaced Monolithic Power Systems in the S&P 400 after it was moved to the S&P 500.
+400,2021-02-16,2021-02-10,date=,3.0,AMKR,HNI,HNI Corporation,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2021-02-16,2021-02-10,date=,,HNI,VRTU,Virtusa Corporation,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,VRTU was acquired by Baring Private Equity Asia. HNI was moved from the S&P 400 to replace it as it was more representat
+400,2021-03-01,2021-02-23,date=,,CLF,EV,Eaton Vance,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500/100 constituent Morgan Stanley acquired Eaton Vance.
+600,2021-03-01,2021-02-23,date=,,WSFS,CLF,Cleveland-Cliffs,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,WSFS replaced CLF which replaced Eaton Vance in the S&P 400 after it was acquired by Morgan Stanley.
+400,2021-03-22,2021-03-12,date=,6.0,VNT,CZR,Caesars Entertainment,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2021-03-22,2021-03-12,date=,6.0,FLS,EPC,Edgewell Personal Care,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2021-03-22,2021-03-12,date=,6.0,XRX,GNRC,Generac Holdings,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2021-03-22,2021-03-12,date=,6.0,SLG,PENN,Penn National Gaming,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+500,2021-03-22,2021-03-12,date=,6.0,NXPI,FLS,Flowserve,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2021-03-22,2021-03-12,date=,6.0,PENN,SLG,SL Green Realty,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2021-03-22,2021-03-12,date=,6.0,CZR,VNT,Vontier,migrazione_basso,400,scartato: simbolo riusato o storia insufficiente: vuoto di 14 giorni d,simbolo riusato o storia insufficiente: vuoto di 14 giorni di borsa nei 120 giorni prima di A,Market capitalization changes.
+500,2021-03-22,2021-03-12,date=,6.0,GNRC,XRX,Xerox,migrazione_basso,400,tenuto,,Market capitalization changes.
+600,2021-03-22,2021-03-12,date=,6.0,EPC,EXTN,Exterran Corporation,pura,,scartato: chiusura 4.40 sotto 5 $,chiusura 4.40 sotto 5 $,EPC moved down from the S&P 400 and replaced EXTN which was no longer representative of the small-cap market space.
+600,2021-03-22,2021-03-17,date=,,VCEL,QEP,QEP Resources,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,VCEL replaced QEP after it was acquired by Diamondback Energy.
+400,2021-03-30,2021-03-24,date=,4.0,NBIX,OI,O-I Glass,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2021-03-30,2021-03-24,date=,,OI,HMSY,HMS Holdings,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,HMSY was acquired by Veritas Capital. OI was moved from the S&P 400 to replace it as it was more representative of the s
+600,2021-04-08,2021-04-05,date=,,CARA,MTSC,MTS Systems Corporation,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CARA replaced MTSC after it was acquired by Amphenol Corp.
+400,2021-04-12,2021-04-06,date=,4.0,NVST,IDCC,InterDigital,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2021-04-12,2021-04-06,date=,,IDCC,CKH,SEACOR Holdings,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CKH was acquired by American Industrial Partners. IDCC was moved from the S&P 400 to replace it as it was more represent
+600,2021-04-15,2021-04-12,date=,,RILY,MIK,The Michaels Companies,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,RILY replaced MIK after it was acquired by Apollo Global Management.
+400,2021-04-20,2021-04-15,date=,3.0,LSCC,PTC,PTC Inc.,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,PTC replaced Varian Medical Systems in the S&P 500.
+400,2021-04-20,2021-04-15,date=,3.0,PGNY,UFS,Domtar,migrazione_basso,600,tenuto,,Market capitalization change.
+500,2021-04-20,2021-04-15,date=,,PTC,VAR,Varian Medical Systems,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Siemens Healthineers acquired Varian Medical Systems.
+600,2021-04-20,2021-04-15,date=,,UFS,EGOV,NIC Inc.,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,EGOV was acquired component Tyler Technologies. UFS was moved from the S&P 400 to replace it as it was more representati
+400,2021-05-03,2021-04-27,date=,4.0,G,GNW,Genworth Financial,migrazione_basso,600,scartato: chiusura 3.82 sotto 5 $,chiusura 3.82 sotto 5 $,Market capitalization change.
+600,2021-05-03,2021-04-27,date=,,GNW,GLUU,Glu Mobile,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,GLUU was acquired by Electronic Arts. GNW was moved from the S&P 400 to replace it as it was more representative of the 
+600,2021-05-03,2021-04-27,date=,,UTL,WDR,Waddell & Reed,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,UTL replaced WDR after it was acquired by Macquarie Group.
+400,2021-05-07,2021-05-03,date=,,RCM,PRSP,Perspecta Inc.,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Veritas Capital acquired Perspecta.
+600,2021-05-07,2021-05-03,date=,,TBBK,RCM,R1 RCM,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,TBBK replaced RCM which replaced Perspecta Inc. in the S&P 400 after it was acquired by Veritas Capital.
+400,2021-05-14,2021-05-10,date=,4.0,NSA,CRL,Charles River Laboratories,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Charles River Laboratories replaced FLIR Systems in the S&P 500.
+500,2021-05-14,2021-05-10,date=,,CRL,FLIR,FLIR Systems,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Teledyne Technologies acquired FLIR Systems.
+600,2021-05-14,2021-05-10,date=,4.0,EFC,NSA,National Storage Affiliates Trust,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,EFC replaced NSA which replaced Charles River Laboratories in the S&P 400 after it was moved to the S&P 500.
+400,2021-05-17,2021-05-10,date=,5.0,AZPN,AVNS,Avanos Medical,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2021-05-17,2021-05-10,date=,,AVNS,AEGN,Aegion Corp.,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,AEGN was acquired by New Mountain Capital. AVNS was moved from the S&P 400 to replace it as it was more representative o
+600,2021-05-27,2021-05-24,date=,,JYNT,CUB,Cubic Corporation,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,JYNT replaced CUB after it was acquired by Veritas Capital.
+400,2021-06-02,2021-05-26,date=,,CROX,CMD,Cantel Medical Corporation,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent STERIS plc acquired Cantel Medical.
+600,2021-06-02,2021-05-26,date=,,ORGO,CROX,"Crocs, Inc.",esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,ORGO replaced CROX which replaced Cantel Medical Corporation in the S&P 400 after it was acquired by Steris plc.
+400,2021-06-04,2021-05-27,date=,5.0,HFC,SVC,Service Properties Trust,migrazione_basso,600,tenuto,,Market capitalization change.
+500,2021-06-04,2022-01-26,date=,-163.0,,HFC,HollyFrontier,migrazione_basso,400,escluso: E-A = -163 giorni di borsa (fuori da 1-15),,Market capitalization changes.
+600,2021-06-04,2021-05-27,date=,5.0,SVC,LCI,"Lannett Company, Inc.",pura,,scartato: chiusura 4.94 sotto 5 $,chiusura 4.94 sotto 5 $,SVC moved down from the S&P 400 and replaced LCI which was no longer representative of the small-cap market space.
+400,2021-06-09,2021-06-03,date=,,TRGP,CLGX,CoreLogic,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Stone Point Capital and Insight Partners acquired CoreLogic.
+400,2021-06-09,2021-06-03,date=,,ENV,TCF,TCF Financial Corporation,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent Huntington Bancshares acquired TCF Financial Corporation.
+600,2021-06-10,2021-06-07,date=,,SLQT,CTB,Cooper Tire & Rubber Company,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,SLQT replaced CTB after it was acquired by Goodyear Tire and Rubber Company.
+400,2021-06-15,2021-06-10,date=,,ELY,GRUB,Grubhub,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Just Eat Takeaway.com NV acquired GrubHub.
+600,2021-06-15,2021-06-10,date=,,AMEH,ELY,Callaway Golf Company,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,AMEH replaced ELY which replaced Grubhub in the S&P 400 after it was acquired by Just Eat Takeaway.
+600,2021-06-22,2021-06-16,date=,,TWO,CATM,Cardtronics,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,TWO replaced CATM after it was acquired by NCR Corporation.
+400,2021-07-02,2021-06-28,date=,,DTM,PRAH,PRA Health Sciences,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,ICON plc acquired PRA Health Sciences.
+400,2021-07-07,2021-07-01,date=,3.0,CRNC,ATGE,Adtalem Global Education,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2021-07-07,2021-07-01,date=,,ATGE,BPFH,Boston Private Financial Holdings,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,ATGE moved down from the S&P 400 and replaced BPFH which was acquired by SVB Financial Group.
+600,2021-07-15,2021-07-12,date=,,MSEX,LMNX,Luminex Corporation,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,MSEX replaced LMNX after it was acquired by DiaSorin.
+500,2021-07-21,2021-07-15,date=,,MRNA,ALXN,Alexion Pharmaceuticals,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,AstraZeneca acquired Alexion Pharmaceuticals.
+400,2021-08-03,2021-07-27,date=,5.0,,STRA,"Strategic Education, Inc.",migrazione_basso,600,tenuto,,Market capitalization change.
+600,2021-08-03,2021-07-27,date=,5.0,STRA,BELFB,"Bel Fuse, Inc.",pura,,"scartato: volume medio a 20 giorni 68,879 sotto 100.000","volume medio a 20 giorni 68,879 sotto 100.000",STRA moved down from the S&P 400 and replaced BELFB which was no longer representative of the small-cap market space.
+400,2021-08-04,2021-07-27,date=,6.0,VSCO,INT,World Fuel Services,migrazione_basso,600,scartato: simbolo riusato: nome Alpaca ['Corgi INTC 2x Daily ETF'] sen,simbolo riusato: nome Alpaca ['Corgi INTC 2x Daily ETF'] senza «world»,S&P 500 constituent L Brands spun off Victoria's Secret.
+400,2021-08-04,2021-07-27,date=,,GME,WRI,Weingarten Realty,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent Kimco Realty acquired Weingarten Realty.
+600,2021-08-04,2021-07-27,date=,,LKFN,GME,GameStop Corp.,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,LKFN replaced GME which replaced Weingarten Realty Investors in the S&P 400 after it was acquired by Kimco Realty.
+600,2021-08-04,2021-07-27,date=,6.0,INT,SPOK,"Spok Holdings, Inc.",pura,,tenuto,,INT moved down from the S&P 400 and replaced SPOK which was no longer representative of the small-cap market space.
+400,2021-08-30,2021-08-24,date=,4.0,MIME,CNK,Cinemark Holdings,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2021-08-30,2021-08-24,date=,4.0,SAIA,TECH,Bio-Techne,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2021-08-30,2021-08-24,date=,4.0,OPCH,TRMK,Trustmark Corporation,migrazione_basso,600,tenuto,,Market capitalization change.
+500,2021-08-30,2021-08-24,date=,,TECH,MXIM,Maxim Integrated,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Analog Devices acquired Maxim Integrated Products.
+600,2021-08-30,2021-08-24,date=,4.0,BLFS,SAIA,"Saia, Inc.",migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,BLFS replaced SAIA which replaced Bio-Techne in the S&P 400 after it was moved to the S&P 500.
+600,2021-08-30,2021-08-24,date=,,TRMK,SYKE,|Sykes Enterprises,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,SYKE was acquired by Sitel Group. TRMK was moved from the S&P 400 to replace it as it was more representative of the sma
+600,2021-08-30,2021-08-24,date=,,CNK,USCR,U.S. Concrete,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,USCR was acquired by Vulcan Materials Company. CNK was moved from the S&P 400 to replace it as it was more representativ
+400,2021-09-03,2021-08-30,date=,4.0,PFGC,THS,TreeHouse Foods,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2021-09-03,2021-08-30,date=,,THS,CORE,"Core-Mark Holding Company, Inc.",esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CORE was acquired by Performance Food Group. THS was moved from the S&P 400 to replace it as it was more representative 
+400,2021-09-07,2021-08-30,date=,5.0,APPS,LGND,Ligand Pharmaceuticals,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2021-09-07,2021-08-30,date=,,LGND,CBB,Cincinnati Bell,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CBB was acquired by Macquarie Infrastructure and Real Assets. LGND was moved from the S&P 400 to replace it as it was mo
+400,2021-09-20,2021-09-03,date=,10.0,NOV,BRO,Brown & Brown,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2021-09-20,2021-09-03,date=,10.0,UNM,CDAY,Ceridian,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2021-09-20,2021-09-03,date=,10.0,TNDM,HCSG,Healthcare Services Group,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2021-09-20,2021-09-03,date=,10.0,PRGO,WW,WW International,migrazione_basso,600,tenuto,,Market capitalization change.
+500,2021-09-20,2021-09-03,date=,10.0,BRO,NOV,Nov,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2021-09-20,2021-09-03,date=,10.0,MTCH,PRGO,Perrigo,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2021-09-20,2021-09-03,date=,10.0,CDAY,UNM,Unum,migrazione_basso,400,tenuto,,Market capitalization changes.
+600,2021-09-20,2021-09-03,date=,10.0,HCSG,MSTR,"MicroStrategy, Inc.",pura,,scartato: simbolo riusato: nome Alpaca ['Strategy Inc Common Stock Cla,simbolo riusato: nome Alpaca ['Strategy Inc Common Stock Class A'] senza «microstrategy»,HCSG moved down from the S&P 400 and replaced MSTR which was no longer representative of the small-cap market space.
+600,2021-09-20,2021-09-03,date=,10.0,WW,TISI,"Team, Inc",pura,,scartato: chiusura 4.51 sotto 5 $,chiusura 4.51 sotto 5 $,WW moved down from the S&P 400 and replaced TISI which was no longer representative of the small-cap market space.
+600,2021-09-20,2021-09-03,date=,10.0,QURE,UIHC,United Insurance Holdings Corp.,pura,,scartato: chiusura 3.71 sotto 5 $,chiusura 3.71 sotto 5 $,QURE replaced UIHC which was no longer representative of the small-cap market space.
+600,2021-10-04,2021-09-29,date=,,OPRX,LDL,"Lydall, Inc.",esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,OPRX replaced LDL after it was acquired by Clearlake Capital.
+600,2021-10-04,2021-09-28,date=,,SLVM,STMP,"Stamps.com, Inc.",esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,SLVM was spun off from S&P 500 constituent International Paper and moved down to replace STMP which was acquired by Thom
+400,2021-10-05,2021-09-30,date=,,SPWR,XEC,Cimarex Energy,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent Cabot Oil & Gas acquired Cimarex Energy.
+600,2021-10-11,2021-10-05,date=,,CCSI,RGS,Regis Corporation,esclusa: il motivo contiene «spin»,,escluso: esclusa: il motivo contiene «spin»,,CCSI was spun off from S&P 400 constituent J2 Global and moved down to replace RGS which was no longer representative of
+600,2021-10-19,,,,FBRT,CMO,Capstead Mortgage Corporation,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,"After the close of trading on October 18, 2021, CMO ceased to be publicly traded on the New York Stock Exchange. At the "
+400,2021-10-22,2021-10-18,date=,4.0,KRG,TREE,LendingTree,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2021-10-22,2021-10-18,date=,4.0,TREE,KRG,Kite Realty Group Trust,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,TREE moved down from the S&P 400 and swapped places with KRG which moved up. TREE has a market capitalization that is mo
+600,2021-10-22,2021-10-18,date=,,HRMY,RPAI,Retail Properties of America,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,HRMY replaced RPAI after it was acquired by Kite Realty Group Trust.
+600,2021-10-29,2021-10-25,date=,,CDMO,CADE,Cadence Bank,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CDMO replaced CADE after it was acquired by BancorpSouth.
+400,2021-11-05,2021-11-01,date=,4.0,KD,NTCT,NetScout Systems,migrazione_basso,600,tenuto,,S&P 500 and 100 constituent IBM spun off Kyndryl Holdings.
+600,2021-11-05,2021-11-01,date=,4.0,NTCT,IVC,Invacare Corporation,pura,,scartato: chiusura 4.81 sotto 5 $,chiusura 4.81 sotto 5 $,NTCT moved down from the S&P 400 and replaced IVC which was no longer representative of the small-cap market space.
+600,2021-11-09,2021-11-04,date=,3.0,LYLT,AAOI,Applied Optoelectronics,pura,,tenuto,,LYLT was spun off from Alliance Data and moved down to replace AAOI which was no longer representative of the small-cap 
+600,2021-11-16,2021-11-09,date=,5.0,ONL,DAKT,"Daktronics, Inc.",pura,,tenuto,,ONL was spun off from Realty Income and moved down to replace DAKT which was no longer representative of the small-cap m
+600,2021-11-24,2021-11-17,date=,,THRY,ECHO,Echo Global Logistics,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,THRY replaced ECHO after it was acquired by The Jordan Company.
+400,2021-11-30,2021-11-22,date=,5.0,SITM,EBS,Emergent BioSolutions,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2021-11-30,2021-11-22,date=,,EBS,UFS,Domtar Corp.,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,UFS was acquired by Paper Excellence. EBS was moved from the S&P 400 to replace it as it was more representative of the 
+400,2021-12-02,2021-11-24,date=,5.0,BRKR,KAR,KAR Auction Services,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2021-12-02,2021-11-24,date=,,CARS,DSPG,DSP Group,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"CARS replaced DSPG after it was acquired by Synaptics, Inc."
+600,2021-12-02,2021-11-24,date=,,KAR,MDP,Meredith Corporation,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,MDP was acquired in a two-step transaction by Gray Television and Dotdash. KAR was moved from the S&P 400 to replace it 
+600,2021-12-02,2021-11-24,date=,,NVEE,RAVN,Raven Industries,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,NVEE replaced RAVN after it was acquired by CNH Industrial.
+500,2021-12-14,2021-12-07,date=,,EPAM,KSU,Kansas City Southern,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Canadian Pacific acquired Kansas City Southern.
+400,2021-12-20,2021-12-03,date=,11.0,WU,FDS,FactSet,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2021-12-20,2021-12-13,date=,,AA,HRC,Hillrom,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent Baxter International acquired Hill-Rom.
+400,2021-12-20,2021-12-03,date=,11.0,POWI,NKTR,Nektar Therapeutics,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2021-12-20,2021-12-03,date=,11.0,LEG,SBNY,Signature Bank,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2021-12-20,2021-12-03,date=,11.0,HBI,SEDG,SolarEdge,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2021-12-20,2021-12-03,date=,11.0,VICR,TDS,Telephone and Data Systems,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2021-12-20,2021-12-03,date=,11.0,M,TR,Tootsie Roll,migrazione_basso,600,tenuto,,Market capitalization change.
+500,2021-12-20,2021-12-03,date=,11.0,SEDG,HBI,Hanesbrands,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2021-12-20,2021-12-03,date=,11.0,SBNY,LEG,Leggett & Platt,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2021-12-20,2021-12-03,date=,11.0,FDS,WU,Western Union,migrazione_basso,400,tenuto,,Market capitalization changes.
+600,2021-12-20,2021-12-03,date=,11.0,TR,M,"Macy's, Inc.",migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,TR moved down from the S&P 400 and swapped places with M which moved up.
+600,2021-12-20,2021-12-03,date=,11.0,NKTR,POWI,Power Integrations,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,NKTR moved down from the S&P 400 and swapped places with POWI which moved up.
+600,2021-12-20,2021-12-03,date=,11.0,TDS,VICR,Vicor Corporation,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,TDS moved down from the S&P 400 and swapped places with VICR which moved up.
+400,2021-12-28,2021-12-21,date=,,VOYA,COR,CoreSite,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500/100 constituent American Tower acquired CoreSite Realty.
+600,2021-12-30,2021-12-28,date=,,DOUG,MTRX,Matrix Service Company,esclusa: il motivo contiene «spin»,,escluso: esclusa: il motivo contiene «spin»,,DOUG was spun off from S&P 600 constituent Vector Group and replaced MTRX which was no longer representative of the smal
+400,2022-01-04,2021-12-28,date=,,CALX,CIT,CIT Group,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,First Citizens BancShares acquired CIT Group.
+600,2022-01-05,2021-12-31,date=,,ITOS,MGLN,Magellan Health,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,ITOS replaced MGLN after it was acquired by S&P 500 constituent Centene Corporation.
+500,2022-01-10,,,,WTW,WLTW,Willis Towers Watson,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Willis Towers Watson changed its ticker symbol from WLTW to WTW.
+400,2022-02-01,2022-01-26,date=,4.0,EEFT,CMP,Compass Minerals,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2022-02-01,2022-01-26,date=,,WTS,STL,Sterling Bancorp,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Webster Bank acquired Sterling Bancorp.
+600,2022-02-01,2022-01-26,date=,,CMP,GWB,"Great Western Bancorp, Inc.",esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,GWB was acquired by First Interstate BancSystem. CMP was moved from the S&P 400 to replace it as it was more representat
+600,2022-02-01,2022-01-26,date=,,TWNK,WTS,Watts Water Technologies,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,TWNK replaced WTS which replaced Sterling Bancorp in the S&P 400 after it was acquired by Webster Bank.
+400,2022-02-03,2022-01-26,date=,6.0,GPS,JACK,Jack in the Box,migrazione_basso,600,tenuto,,Market capitalization change.
+500,2022-02-03,2022-01-26,date=,6.0,,GPS,Gap,migrazione_basso,400,tenuto,,Market capitalization changes.
+600,2022-02-03,2022-01-26,date=,6.0,JACK,SPPI,Spectrum Pharmaceuticals,pura,,scartato: chiusura 0.95 sotto 5 $,chiusura 0.95 sotto 5 $,JACK was moved from the S&P 400 to replace SPPI which was no longer representative of the small-cap market space.
+400,2022-02-15,2022-02-10,date=,3.0,PDCE,NDSN,Nordson,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+500,2022-02-15,2022-02-10,date=,,NDSN,XLNX,Xilinx,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Advanced Micro Devices acquired Xilinx.
+600,2022-02-15,2022-02-10,date=,3.0,XPEL,PDCE,"PDC Energy, Inc.",migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,XPEL replaced PDCE which replaced Nordson Corporation in the S&P 400 after it was moved to the S&P 500.
+400,2022-02-18,2022-02-15,date=,3.0,ONB,UE,Urban Edge Properties,migrazione_basso,600,scartato: simbolo riusato: nome Alpaca ['UBRAN EDGE PROPERTIES'] senza,simbolo riusato: nome Alpaca ['UBRAN EDGE PROPERTIES'] senza «urban»,Market capitalization change.
+600,2022-02-18,2022-02-15,date=,,CRSR,FMBI,First Midwest Bancorp,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CRSR replaced FMBI after it was acquired by Old National Bancorp.
+600,2022-02-18,2022-02-15,date=,,UE,ONB,Old National Bancorp,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,UE moved down from the S&P 400 and swapped places with ONB which moved up. ONB acquired First Midwest Bancorp and post-m
+400,2022-03-02,2022-02-25,date=,3.0,RRC,MOH,Molina Healthcare,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+500,2022-03-02,2022-02-25,date=,,MOH,INFO,IHS Markit,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P Global acquired IHS Markit.
+600,2022-03-02,2022-02-25,date=,3.0,GDEN,RRC,Range Resources,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,GDEN replaced RRC which replaced Molina Healthcare in the S&P 400 after it was moved to the S&P 500.
+600,2022-03-02,2022-02-23,date=,5.0,ZIMV,TRHC,Tabula Rasa HealthCare,pura,,tenuto,,ZIMV was spun off from S&P 500 constituent Zimmer Biomet and replaced TRHC which was no longer representative of the sma
+400,2022-03-14,2022-03-04,date=,6.0,BRBR,CRNC,Cerence,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2022-03-14,2022-03-04,date=,6.0,CRNC,CPS,"Cooper-Standard Holdings, Inc.",pura,,tenuto,,CRNC was moved from the S&P 400 to replace CPS which was no longer representative of the small-cap market space.
+600,2022-03-16,2022-03-11,date=,,ASO,KRA,Kraton,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"ASO replaced KRA after it was acquired by DL Chemical Co., Ltd."
+400,2022-03-30,2022-03-25,date=,,GTLS,CONE,CyrusOne,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Global Infrastructure Partners acquired CyrusOne.
+600,2022-03-30,2022-03-25,date=,,SONO,GTLS,"Chart Industries, Inc.",esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,SONO replaced GTLS which replaced CyrusOne in the S&P 400 after it was acquired by Kohlberg Kravis Roberts and Global In
+400,2022-04-04,2022-03-29,date=,4.0,MTDR,CPT,Camden,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+500,2022-04-04,2022-03-29,date=,,CPT,PBCT,People's United Financial,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,M&T Bank acquired People's United Financial.
+600,2022-04-04,2022-03-25,date=,6.0,EMBC,BNED,"Barnes & Noble Education, Inc.",pura,,scartato: chiusura 4.08 sotto 5 $,chiusura 4.08 sotto 5 $,"EMBC was spun off from S&P 500 constituent Becton, Dickinson and Company and replaced BNED which was no longer represent"
+600,2022-04-04,2022-03-29,date=,4.0,VIR,MTDR,Matador Resources,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,VIR replaced MTDR which replaced Camden Property Trust in the S&P 400 after it was moved to the S&P 500.
+400,2022-04-06,2022-03-30,date=,5.0,,PRG,PROG Holdings,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2022-04-06,2022-03-30,date=,5.0,PRG,FRGI,Fiesta Restaurant Group,pura,,tenuto,,PRG was moved from the S&P 400 to replace FRGI which was no longer representative of the small-cap market space.
+600,2022-04-07,2022-04-04,date=,,RCUS,ISBC,"Investors Bancorp, Inc.",esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,RCUS replaced ISBC after it was acquired by Citizens Financial Group.
+600,2022-04-08,2022-04-05,date=,,GOGO,FLOW,"SPX FLOW, Inc.",esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,GOGO replaced FLOW after it was acquired by Lone Star Funds.
+500,2022-04-11,2022-04-07,date=,,WBD,DISCA,"Discovery, Inc.",esclusa: il motivo contiene «merg»,,escluso: esclusa: il motivo contiene «merg»,,WarnerMedia and Discovery merged to create Warner Bros. Discovery.
+500,2022-04-11,2022-04-07,date=,,,DISCK,"Discovery, Inc.",esclusa: il motivo contiene «merg»,,escluso: esclusa: il motivo contiene «merg»,,WarnerMedia and Discovery merged to create Warner Bros. Discovery.
+600,2022-04-26,2022-04-21,date=,,ATEN,FOE,Ferro Corporation,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"ATEN replaced FOE after it was acquired by Prince International Corp., a portfolio company of American Securities LLC."
+400,2022-05-03,2022-04-28,date=,3.0,NARI,TPH,Tri Pointe Homes,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2022-05-03,2022-04-28,date=,,TPH,ECOL,US Ecology,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,ECOL was acquired by Republic Services. TPH was moved from the S&P 400 to replace it as it was more representative of th
+600,2022-05-17,2022-05-12,date=,,DVAX,EPAY,Bottomline Technologies,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,DVAX replaced EPAY after it was acquired by Thoma Bravo.
+400,2022-05-19,2022-05-12,date=,,IRT,MIME,Mimecast,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Permira Holdings Ltd. acquired Mimecast.
+600,2022-05-19,2022-05-12,date=,,AOSL,IRT,Independence Realty Trust,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"AOSL replaced IRT which replaced Mimecast in the S&P 400 after it was acquired by Permira Holdings, Inc."
+500,2022-06-08,2022-06-03,date=,,VICI,CERN,Cerner,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Oracle acquired Cerner.
+600,2022-06-16,2022-06-13,date=,,EYE,REGI,Renewable Energy Group,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,EYE replaced REGI after it was acquired by Chevron Corporation.
+400,2022-06-21,2022-06-03,date=,11.0,SWAV,RAMP,LiveRamp,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2022-06-21,2022-06-03,date=,11.0,UA,TRN,Trinity Industries,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2022-06-21,2022-06-03,date=,11.0,SHC,URBN,Urban Outfitters,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2022-06-21,2022-06-03,date=,11.0,IPGP,YELP,Yelp,migrazione_basso,600,tenuto,,Market capitalization change.
+500,2022-06-21,2022-06-03,date=,11.0,ON,IPGP,IPG Photonics,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2022-06-21,2022-06-03,date=,11.0,,UA,Under Armour (Class C),migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2022-06-21,2022-06-03,date=,11.0,KDP,UAA,Under Armour (Class A),pura,,tenuto,,Market capitalization changes.
+600,2022-06-21,2022-06-03,date=,11.0,TRN,ENDP,Endo International,pura,,scartato: chiusura 0.59 sotto 5 $,chiusura 0.59 sotto 5 $,TRN was moved from the S&P 400 as it was more representative of the small cap market space. ENDP was removed from the S&
+600,2022-06-21,2022-06-03,date=,11.0,IRWD,GHL,Greenhill & Co.,pura,,tenuto,,IRWD replaced GHL which was no longer representative of the small-cap market space.
+600,2022-06-21,2022-06-03,date=,11.0,YELP,RRGB,Red Robin,pura,,tenuto,,YELP was moved from the S&P 400 as it was more representative of the small cap market space. RRGB was removed from the S
+600,2022-06-21,2022-06-03,date=,11.0,URBN,TCMD,Tactile Systems Technology,pura,,tenuto,,URBN was moved from the S&P 400 as it was more representative of the small cap market space. TCMD was removed from the S
+600,2022-06-21,2022-06-03,date=,11.0,RAMP,VRA,Vera Bradley,pura,,tenuto,,RAMP was moved from the S&P 400 as it was more representative of the small cap market space. VRA was removed from the S&
+400,2022-06-29,2022-06-24,date=,3.0,POR,APPS,Digital Turbine,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2022-06-29,2022-06-24,date=,,APPS,TVTY,Tivity Health,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,TVTY was acquired by Stone Point Capital LLC. APPS was moved from the S&P 400 to replace it as it was more representativ
+400,2022-07-05,2022-06-28,date=,,OMCL,COHR,Coherent,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P MidCap 400 constituent II-VI Inc. acquired Coherent.
+600,2022-07-05,2022-06-28,date=,4.0,EHAB,LYLT,Loyalty Ventures,pura,,scartato: chiusura 4.20 sotto 5 $,chiusura 4.20 sotto 5 $,EHAB was spun off from S&P 400 constituent Encompass Health and replaced LYLT which was no longer representative of the 
+600,2022-07-05,2022-06-28,date=,,SNCY,NP,"Neenah, Inc.",esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"SNCY replaced NP after it was acquired by Schweitzer- Mauduit International, Inc."
+600,2022-07-05,2022-06-28,date=,,LRN,OMCL,Omnicell,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"LRN replaced OMCL which replaced Coherent, Inc. in the S&P 400 after it was acquired by II-VI Incorporated."
+400,2022-07-06,2022-06-28,date=,,SWN,CDK,CDK Global,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Brookfield Business Partners acquired CDK Global in a tender offer.
+600,2022-07-06,2022-06-28,date=,,FTDR,SWN,Southwestern Energy,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,FTDR replaced SWN which replaced CDK Global in the S&P 400 after it was acquired by Brookfield Business Partners.
+400,2022-07-07,2022-06-28,date=,,ORA,CCMP,CMC Materials,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Entegris acquired CMC Materials.
+400,2022-07-20,2022-07-13,date=,,COKE,PSB,PS Business Parks,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Blackstone Inc. acquired PS Business Parks.
+600,2022-07-20,2022-07-13,date=,,GRBK,COKE,Coca-Cola Bottling Co. Consolidated,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,GRBK replaced COKE which replaced PS Business Parks in the S&P 400 after it was acquired by Blackstone Inc.
+400,2022-07-21,2022-07-13,date=,,HTA,HR,Healthcare Realty Trust,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"Healthcare Trust of America acquired Healthcare Realty Trust. Post-merger, Healthcare Trust of America changed its name "
+600,2022-07-21,2022-07-18,date=,,SHO,VG,Vonage,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,SHO replaced VG after it was acquired by Ericsson.
+400,2022-07-26,2022-07-21,date=,3.0,NOVT,SIX,Six Flags,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2022-07-26,2022-07-21,date=,,SIX,NTUS,Natus Medical,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,NTUS was acquired by Archimed. SIX was moved from the S&P 400 to replace it as it was more representative of the small c
+400,2022-07-27,2022-07-22,date=,,MP,SAFM,Sanderson Farms,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Cargill and Continental Grain Co. acquired Sanderson Farms.
+600,2022-08-04,2022-07-21,date=,,AHCO,MTOR,Meritor,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,AHCO replaced MTOR after it was acquired by Cummins.
+400,2022-08-10,2022-08-04,date=,,CELH,ACC,American Campus Communities,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Blackstone Inc. acquired American Campus Communities.
+600,2022-08-10,2022-08-04,date=,,CLFD,CELH,Celsius Holdings,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CLFD replaced CELH which replaced American Campus Communities in the S&P 400 after it was acquired by Blackstone Inc.
+400,2022-08-17,2022-08-12,date=,,MTSI,SAIL,SailPoint Technologies,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Thoma Bravo acquired SailPoint Technologies Holdings.
+600,2022-09-01,2022-08-29,date=,,AVID,POLY,Plantronics,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,AVID replaced POLY after it was acquired by HP Inc.
+600,2022-09-15,2022-09-12,date=,,CPRX,MANT,ManTech International,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CPRX replaced MANT after it was acquired by The Carlyle Group.
+400,2022-09-19,2022-09-02,date=,10.0,DT,AEO,American Eagle Outfitters,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2022-09-19,2022-09-02,date=,10.0,PVH,HPP,Hudson Pacific Properties,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2022-09-19,2022-09-02,date=,10.0,PENN,MCY,Mercury General,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2022-09-19,2022-09-02,date=,10.0,NLY,MTX,Minerals Technologies,migrazione_basso,600,tenuto,,Market capitalization change.
+500,2022-09-19,2022-09-02,date=,10.0,INVH,PENN,Penn Entertainment,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2022-09-19,2022-09-02,date=,10.0,CSGP,PVH,PVH,migrazione_basso,400,tenuto,,Market capitalization changes.
+600,2022-09-19,2022-09-02,date=,10.0,HPP,APEI,American Public Education,pura,,tenuto,,HPP was moved from the S&P 400 as it was more representative of the small cap market space. APEI was removed from the S&
+600,2022-09-19,2022-09-02,date=,10.0,AEO,CAMP,CalAmp,pura,,scartato: simbolo riusato: nome Alpaca ['CAMP4 Therapeutics Corporatio,simbolo riusato: nome Alpaca ['CAMP4 Therapeutics Corporation Common Stock'] senza «calamp»,AEO was moved from the S&P 400 as it was more representative of the small cap market space. CAMP was removed from the S&
+600,2022-09-19,2022-09-02,date=,10.0,MCY,EHTH,eHealth,pura,,tenuto,,MCY was moved from the S&P 400 as it was more representative of the small cap market space. EHTH was removed from the S&
+600,2022-09-19,2022-09-02,date=,10.0,OUT,FOSL,Fossil Group,pura,,scartato: chiusura 4.31 sotto 5 $,chiusura 4.31 sotto 5 $,OUT was moved from the S&P 400 as it was more representative of the small cap market space. FOSL was removed from the S&
+600,2022-09-19,2022-09-02,date=,10.0,MTX,GLT,Glatfelter,pura,,scartato: chiusura 4.94 sotto 5 $,chiusura 4.94 sotto 5 $,MTX was moved from the S&P 400 as it was more representative of the small cap market space. GLT was removed from the S&P
+600,2022-09-28,2022-09-23,date=,,LESL,GCP,GCP Applied Technologies,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,LESL replaced GCP after it was acquired by Compagnie de Saint-Gobain S.A.
+400,2022-10-03,2022-09-23,date=,6.0,EXLS,EQT,EQT Corporation,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2022-10-03,2022-09-27,date=,4.0,FYBR,HAIN,Hain Celestial Group,migrazione_basso,600,tenuto,,Market capitalization change.
+500,2022-10-03,2022-09-23,date=,,PCG,CTXS,Citrix Systems,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Vista Equity Partners acquired Citrix Systems.
+500,2022-10-03,2022-09-23,date=,,EQT,DRE,Duke Realty,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Prologis acquired Duke Realty.
+600,2022-10-03,2022-09-23,date=,,STEL,ABTX,Allegiance Bancshares,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"ABTX was acquired by CBTX, Inc. and post merger the combined company changed its name and ticker symbol to Stellar Banco"
+600,2022-10-03,2022-09-23,date=,6.0,MCW,EXLS,EXL Service Holdings,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,MCW replaced EXLS which replaced EQT Corp. in the S&P 400 after it was moved to the S&P 500.
+600,2022-10-03,2022-09-27,date=,,HAIN,HNGR,"Hanger, Inc.",esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"HNGR was acquired by Patient Square Capital, LP. HAIN was moved from the S&P 400 to replace it as it was more representa"
+600,2022-10-03,2022-09-23,date=,,XPER,SLQT,SelectQuote,esclusa: il motivo contiene «spin»,,escluso: esclusa: il motivo contiene «spin»,,Xperi Holding Corporation spun off Xperi Incorporated. Post spin off both companies remained in the S&P 600 but Xperi Ho
+400,2022-10-12,2022-10-06,date=,4.0,LNTH,TRGP,Targa Resources,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+500,2022-10-12,2022-10-06,date=,,TRGP,NLSN,Nielsen Holdings,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Elliott Investment Management acquired Nielsen Holdings.
+600,2022-10-12,2022-10-06,date=,4.0,PAYO,LNTH,Lantheus Holdings,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,PAYO replaced LNTH which replaced Targa Resources in the S&P 400 after it was moved to the S&P 500.
+400,2022-10-18,2022-10-13,date=,3.0,WLK,MLKN,MillerKnoll,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2022-10-18,2022-10-13,date=,,MLKN,CVET,Covetrus,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"CVET was acquired by Clayton, Dubilier & Rice. MLKN was moved from the S&P 400 to replace it as it was more representati"
+400,2022-10-20,2022-10-20,date=,,AR,Y,Alleghany,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent Berkshire Hathaway acquired Alleghany.
+500,2022-11-01,2022-10-27,date=,,ACGL,TWTR,Twitter,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Elon Musk acquired Twitter.
+400,2022-11-02,2022-10-27,date=,4.0,,BFH,Bread Financial,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2022-11-02,2022-10-27,date=,4.0,BFH,UFI,Unifi,pura,,"scartato: volume medio a 20 giorni 96,504 sotto 100.000","volume medio a 20 giorni 96,504 sotto 100.000",BFH was moved from the S&P 400 as it was more representative of the small cap market space. UFI was removed from the S&P
+400,2022-12-01,2022-11-28,date=,3.0,PBF,NUS,Nu Skin Enterprises,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2022-12-01,2022-11-28,date=,3.0,NXST,SABR,Sabre,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2022-12-01,2022-11-28,date=,,SABR,FBC,Flagstar Bancorp,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,FBC was acquired by New York Community Bancorp. SABR was moved from the S&P 400 to replace it as it was more representat
+600,2022-12-01,2022-11-28,date=,3.0,NUS,PBF,PBF Energy,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,NUS was moved from the S&P 400 as it was more representative of the small cap market space. PBF was removed from the S&P
+400,2022-12-19,2022-12-12,date=,5.0,FBIN,FSLR,First Solar,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2022-12-19,2022-12-02,date=,11.0,CUBE,NUVA,NuVasive,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2022-12-19,2022-12-02,date=,11.0,ALGM,SMTC,Semtech,migrazione_basso,600,tenuto,,Market capitalization change.
+500,2022-12-19,2022-12-12,date=,5.0,FSLR,FBHS,Fortune Brands Home & Security,pura,,tenuto,,Market capitalization changes.
+500,2022-12-19,2022-12-12,date=,5.0,,MBC,MasterBrand,migrazione_basso,600,scartato: simbolo riusato o storia insufficiente: vuoto di 120 giorni ,simbolo riusato o storia insufficiente: vuoto di 120 giorni di borsa nei 120 giorni prima di A,Market capitalization changes.
+600,2022-12-19,2022-12-02,date=,11.0,SJW,CATO,Cato Corporation,pura,,"scartato: volume medio a 20 giorni 63,105 sotto 100.000","volume medio a 20 giorni 63,105 sotto 100.000",SJW was moved from the S&P 400 as it was more representative of the small cap market space. CATO was removed from the S&
+600,2022-12-19,2022-12-12,date=,5.0,MBC,CONN,Conn's,pura,,tenuto,,MBC was spun off from Fortune Brands Innovations and replaced CONN which was no longer representative of the small-cap m
+600,2022-12-19,2022-12-02,date=,11.0,CWK,DBD,Diebold Nixdorf,pura,,scartato: simbolo riusato: salto di prezzo oltre 50 volte in un giorno,simbolo riusato: salto di prezzo oltre 50 volte in un giorno,CWK was moved from the S&P 400 as it was more representative of the small cap market space. DBD was removed from the S&P
+600,2022-12-19,2022-12-02,date=,11.0,SMTC,DHC,Diversified Healthcare Trust,pura,,scartato: chiusura 0.99 sotto 5 $,chiusura 0.99 sotto 5 $,SMTC was moved from the S&P 400 as it was more representative of the small cap market space. DHC was removed from the S&
+600,2022-12-19,2022-12-02,date=,11.0,AGTI,LL,LL Flooring,pura,,tenuto,,AGTI was moved from the S&P 400 as it was more representative of the small cap market space. LL was removed from the S&P
+600,2022-12-19,2022-12-02,date=,11.0,NUVA,TUP,Tupperware Brands,pura,,scartato: chiusura 4.66 sotto 5 $,chiusura 4.66 sotto 5 $,NUVA was moved from the S&P 400 as it was more representative of the small cap market space. TUP was removed from the S&
+400,2022-12-22,2022-12-19,date=,3.0,SMCI,STLD,Steel Dynamics,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+500,2022-12-22,2022-12-19,date=,,STLD,ABMD,Abiomed,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Johnson & Johnson acquired Abiomed.
+400,2023-01-05,2022-12-28,date=,5.0,VNO,RXO,RXO,migrazione_basso,600,scartato: simbolo riusato o storia insufficiente: vuoto di 80 giorni d,simbolo riusato o storia insufficiente: vuoto di 80 giorni di borsa nei 120 giorni prima di A,Market capitalization change.
+500,2023-01-05,2022-12-28,date=,5.0,,VNO,Vornado Realty Trust,migrazione_basso,400,tenuto,,Market capitalization changes.
+600,2023-01-05,2022-12-28,date=,5.0,RXO,JYNT,The Joint Corp.,pura,,tenuto,,RXO was moved from the S&P 400 as it was more representative of the small cap market space. JYNT was removed from the S&
+600,2023-01-31,2023-01-25,date=,,DV,VIVO,Meridian Bioscience,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,DV replaced VIVO after it was acquired by SD Biosensor.
+600,2023-02-02,2023-01-26,date=,,NOG,SJI,South Jersey Industries,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,NOG replaced SJI after it was acquired by Infrastructure Investments Fund.
+400,2023-02-06,2023-01-30,date=,,ADC,STOR,Store Capital,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Store Capital was acquired by GIC and Oak Street Capital.
+600,2023-02-06,2023-01-30,date=,,CRK,ADC,Agree Realty Corp.,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CRK replaced ADC which replaced Store Capital in the S&P 400 after it was acquired by GIC and Oak Street.
+400,2023-02-23,2023-02-16,date=,,UFPI,LHCG,LHC Group,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent UnitedHealth Group acquired LHC Group.
+600,2023-02-23,2023-02-16,date=,,OTTR,UFPI,UFP Industries,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"OTTR replaced UFP which replaced LHC Group, Inc. in the S&P 400 after it was acquired by UnitedHealth Group."
+400,2023-03-01,2023-02-23,date=,,COLB,UMPQ,Umpqua Bank,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Columbia Banking System acquired Umpqua Bank.
+600,2023-03-01,2023-03-01,date=,,VRRM,COLB,Columbia Banking System,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,VRRM replaced COLB which replaced Umpqua Holdings Corporation in the S&P 400. COLB acquired Umpqua Holdings and post-mer
+500,2023-03-15,2023-03-13,date=,,BG,SBNY,Signature Bank,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,The FDIC placed Signature Bank into FDIC Receivership.
+500,2023-03-15,2023-03-10,date=,,PODD,SIVB,SVB Financial Group,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,"The FDIC placed SVB's main subsidiary, Silicon Valley Bank, into receivership."
+400,2023-03-20,2023-03-03,date=,11.0,ALV,CBRL,Cracker Barrel,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11.0,CHRD,DY,Dycom Industries,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11.0,VAL,FICO,Fair Isaac,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11.0,ARMK,HBI,Hanesbrands,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11.0,HGV,JBGS,JBG Smith,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11.0,WMS,KMT,Kennametal,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11.0,HTZ,PEB,Pebblebrook Hotel Trust,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11.0,AXTA,SLG,SL Green Realty,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11.0,USFD,TNDM,Tandem Diabetes Care,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11.0,STWD,VSAT,Viasat,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11.0,SSB,WAFD,"WaFd, Inc.",migrazione_basso,600,tenuto,,Market capitalization change.
+500,2023-03-20,2023-03-03,date=,11.0,FICO,LUMN,Lumen Technologies,migrazione_basso,600,scartato: chiusura 3.17 sotto 5 $,chiusura 3.17 sotto 5 $,Market capitalization changes.
+600,2023-03-20,2023-03-03,date=,11.0,LUMN,BBBY,Bed Bath & Beyond,pura,,scartato: chiusura 1.49 sotto 5 $,chiusura 1.49 sotto 5 $,LUMN was moved from the S&P 500 as it was more representative of the small cap market space. BBBY was removed from the S
+600,2023-03-20,2023-03-03,date=,11.0,AUB,FSP,Franklin Street Properties Corp.,pura,,scartato: chiusura 2.42 sotto 5 $,chiusura 2.42 sotto 5 $,AUB replaced FSB which was no longer representative of the small-cap market space.
+600,2023-03-20,2023-03-03,date=,11.0,JBGS,GPMT,Granite Point Mortgage Trust,pura,,tenuto,,JBGS was moved from the S&P 400 as it was more representative of the small cap market space. GPMT was removed from the S
+600,2023-03-20,2023-03-03,date=,11.0,DY,HT,Hersha Hospitality Trust,pura,,tenuto,,DY was moved from the S&P 400 as it was more representative of the small cap market space. HT was removed from the S&P 6
+600,2023-03-20,2023-03-03,date=,11.0,PEB,ILPT,Industrial Logistics Properties Trust,pura,,scartato: chiusura 4.23 sotto 5 $,chiusura 4.23 sotto 5 $,PEB was moved from the S&P 400 as it was more representative of the small cap market space. ILPT was removed from the S&
+600,2023-03-20,2023-03-03,date=,11.0,NEX,MPAA,Motorcar Parts of America,pura,,"scartato: volume medio a 20 giorni 83,565 sotto 100.000","volume medio a 20 giorni 83,565 sotto 100.000",NEX replaced MPAA which was no longer representative of the small-cap market space.
+600,2023-03-20,2023-03-03,date=,11.0,HBI,OPRX,OptimizeRx,pura,,tenuto,,HBI was moved from the S&P 400 as it was more representative of the small cap market space. OPRX was removed from the S&
+600,2023-03-20,2023-03-03,date=,11.0,VSAT,ORGO,Organogenesis,pura,,scartato: chiusura 2.92 sotto 5 $,chiusura 2.92 sotto 5 $,VSAT was moved from the S&P 400 as it was more representative of the small cap market space. ORGO was removed from the S
+600,2023-03-20,2023-03-03,date=,11.0,KMT,PKE,Park Aerospace Corp,pura,,tenuto,,KMT was moved from the S&P 400 as it was more representative of the small cap market space. PKE was removed from the S&P
+600,2023-03-20,2023-03-03,date=,11.0,SLG,PNTG,Pennant Group,pura,,tenuto,,SLG was moved from the S&P 400 as it was more representative of the small cap market space. PNTG was removed from the S&
+600,2023-03-20,2023-03-03,date=,11.0,WAFD,SRDX,Surmodics,pura,,tenuto,,WAFD was moved from the S&P 400 as it was more representative of the small cap market space. SRDX was removed from the S
+600,2023-03-20,2023-03-03,date=,11.0,RDN,UEIC,Universal Electronics Inc,pura,,tenuto,,RDN replaced UEIC which was no longer representative of the small-cap market space.
+600,2023-03-20,2023-03-03,date=,11.0,CBRL,UIS,Unisys,pura,,scartato: chiusura 4.88 sotto 5 $,chiusura 4.88 sotto 5 $,CBRL was moved from the S&P 400 as it was more representative of the small cap market space. UIS was removed from the S&
+600,2023-03-20,2023-03-03,date=,11.0,KW,WW,WW International,pura,,scartato: chiusura 4.25 sotto 5 $,chiusura 4.25 sotto 5 $,KW replaced WW which was no longer representative of the small-cap market space.
+600,2023-03-20,2023-03-03,date=,11.0,TNDM,ZIMV,ZimVie,pura,,tenuto,,TNDM was moved from the S&P 400 as it was more representative of the small cap market space. ZIMV was removed from the S
+600,2023-03-21,2023-03-15,date=,,CVI,AAWW,Atlas Air Worldwide Holdings,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CVI replaced AAWW after it was acquired by Apollo Global Management.
+400,2023-03-22,2023-03-15,date=,,EXPO,IAA,"IAA, Inc.",esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Ritchie Bros. Auctioneers acquired IAA.
+600,2023-03-22,2023-03-15,date=,,CERT,EXPO,Exponent,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"CERT replaced EXPO which replaced IAA, Inc. in the S&P 400 after it was acquired by Ritchie Bros. Auctioneers."
+600,2023-04-03,2023-03-28,date=,,NABL,STAR,iStar,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"NABL replaced STAR after it was acquired by Safehold, Inc."
+400,2023-04-05,2023-03-29,date=,5.0,,PACW,PacWest Bancorp,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2023-04-05,2023-03-29,date=,5.0,PACW,NKTR,Nektar Therapeutics,pura,,scartato: chiusura 0.73 sotto 5 $,chiusura 0.73 sotto 5 $,PACW was moved from the S&P 400 as it was more representative of the small cap market space. NKTR was removed from the S
+600,2023-05-01,2023-04-25,date=,,CTKB,CSII,Cardiovascular Systems,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CTKB replaced CSII after it was acquired by Abbott Laboratories.
+400,2023-05-04,2023-05-01,date=,3.0,STAG,AXON,Axon Enterprise,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+500,2023-05-04,2023-05-01,date=,,AXON,FRC,First Republic Bank,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,The Federal Deposit Insurance Corporation (FDIC) placed First Republic Bank into receivership.
+400,2023-06-01,2023-05-25,date=,4.0,KNF,BOH,Bank of Hawaii,migrazione_basso,600,tenuto,,S&P MidCap 400 constituent MDU Resources Group Inc. (NYSE:MDU) spun off Knife River Corp. Bank of Hawaii moved due to ma
+600,2023-06-01,2023-05-25,date=,4.0,BOH,HMST,HomeStreet Bank,pura,,tenuto,,BOH was moved from the S&P 400 as it was more representative of the small cap market space. HMST was removed from the S&
+600,2023-06-14,2023-06-07,date=,,EXPI,HSKA,Heska Corporation,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"EXPI replaced HSKA after it was acquired by Mars, Incorporated."
+600,2023-06-14,2023-06-07,date=,,PRVA,RUTH,Ruth's Hospitality Group,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,PRVA replaced RUTH after it was acquired by Darden Restaurants.
+400,2023-06-19,2023-06-02,date=,11.0,DOCS,DAN,Dana Incorporated,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-06-19,2023-06-02,date=,11.0,DBX,DEI,Douglas Emmett,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-06-19,2023-06-02,date=,11.0,CCK,FULT,Fulton Financial Corporation,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-06-19,2023-06-02,date=,11.0,OVV,MAC,Macerich,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-06-19,2023-06-02,date=,11.0,WCC,NAVI,Navient,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-06-19,2023-06-02,date=,11.0,PLNT,NGVT,Ingevity Corp.,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-06-19,2023-06-02,date=,11.0,ZI,SITM,SiTime,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-06-19,2023-06-02,date=,11.0,BWXT,SPWR,SunPower,migrazione_basso,600,"scartato: volume medio a 20 giorni 56,407 sotto 100.000","volume medio a 20 giorni 56,407 sotto 100.000",Market capitalization change.
+400,2023-06-19,2023-06-02,date=,11.0,GPK,VSCO,Victoria's Secret,pura,,tenuto,,Market capitalization change.
+400,2023-06-19,2023-06-02,date=,11.0,BERY,WLY,John Wiley & Sons,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2023-06-19,2023-06-02,date=,11.0,UFPT,BIG,Big Lots,pura,,tenuto,,BIG was removed from the S&P 600 and replaced with UFPT as it was no longer representative of the small-cap market space
+600,2023-06-19,2023-06-02,date=,11.0,MAC,BOOM,Dynamic Materials Corporation,pura,,scartato: simbolo riusato: nome Alpaca ['DMC Global Inc. Common Stock',simbolo riusato: nome Alpaca ['DMC Global Inc. Common Stock'] senza «dynamic»,MAC was moved from the S&P 400 as it was more representative of the small cap market space. BOOM was removed from the S&
+600,2023-06-19,2023-06-02,date=,11.0,SDGR,CARA,Cara Therapeutics,pura,,scartato: chiusura 3.09 sotto 5 $,chiusura 3.09 sotto 5 $,CARA was removed from the S&P 600 and replaced with SDGR as it was no longer representative of the small-cap market spac
+600,2023-06-19,2023-06-02,date=,11.0,WLY,CMTL,Comtech Telecommunications Corp.,pura,,tenuto,,WLY was moved from the S&P 400 as it was more representative of the small cap market space. CMTL was removed from the S&
+600,2023-06-19,2023-06-02,date=,11.0,DISH,CUTR,"Cutera, Inc.",pura,,tenuto,,DISH was moved from the S&P 500 as it was more representative of the small cap market space. CUTR was removed from the S
+600,2023-06-19,2023-06-02,date=,11.0,MC,DOUG,Douglas Elliman,pura,,scartato: chiusura 2.94 sotto 5 $,chiusura 2.94 sotto 5 $,DOUG was removed from the S&P 600 and replaced with MC as it was no longer representative of the small-cap market space.
+600,2023-06-19,2023-06-02,date=,11.0,SPWR,EGRX,"Eagle Pharmaceuticals, Inc.",pura,,tenuto,,SPWR was moved from the S&P 400 as it was more representative of the small cap market space. EGRX was removed from the S
+600,2023-06-19,2023-06-02,date=,11.0,PECO,FARO,FARO Technologies,pura,,tenuto,,FARO was removed from the S&P 600 and replaced with PECO as it was no longer representative of the small-cap market spac
+600,2023-06-19,2023-06-02,date=,11.0,VSXY,GCI,Gannett,pura,,scartato: chiusura 2.25 sotto 5 $,chiusura 2.25 sotto 5 $,VSCO (now VSXY) moved from the S&P 400 as more representative of the small cap market space. GCI was removed from the S&
+600,2023-06-19,2023-06-02,date=,11.0,SITM,GCO,Genesco,pura,,tenuto,,SITM was moved from the S&P 400 as it was more representative of the small cap market space. GCO was removed from the S&
+600,2023-06-19,2023-06-02,date=,11.0,CARG,INGN,Inogen,pura,,tenuto,,INGN was removed from the S&P 600 and replaced with CARG as it was no longer representative of the small-cap market spac
+600,2023-06-19,2023-06-02,date=,11.0,DEI,LPSN,LivePerson,pura,,scartato: chiusura 3.75 sotto 5 $,chiusura 3.75 sotto 5 $,DEI was moved from the S&P 400 as it was more representative of the small cap market space. LPSN was removed from the S&
+600,2023-06-19,2023-06-02,date=,11.0,DAN,PETS,PetMed Express,pura,,tenuto,,DAN was moved from the S&P 400 as it was more representative of the small cap market space. PETS was removed from the S&
+600,2023-06-19,2023-06-02,date=,11.0,NGVT,PLCE,The Children's Place,pura,,tenuto,,NGVT was moved from the S&P 400 as it was more representative of the small cap market space. PLCE was removed from the S
+600,2023-06-19,2023-06-02,date=,11.0,FULT,RYAM,Rayonier Advanced Materials,pura,,scartato: chiusura 3.75 sotto 5 $,chiusura 3.75 sotto 5 $,FULT was moved from the S&P 400 as it was more representative of the small cap market space. RYAM was removed from the S
+600,2023-06-19,2023-06-02,date=,11.0,CRC,TG,Tredegar Corporation,pura,,tenuto,,TG was removed from the S&P 600 and replaced with CRC as it was no longer representative of the small-cap market space.
+600,2023-06-19,2023-06-02,date=,11.0,APAM,TREE,LendingTree,pura,,tenuto,,TREE was removed from the S&P 600 and replaced with APAM as it was no longer representative of the small-cap market spac
+600,2023-06-19,2023-06-02,date=,11.0,NAVI,ZUMZ,Zumiez,pura,,tenuto,,NAVI was moved from the S&P 400 as it was more representative of the small cap market space. ZUMZ was removed from the S
+500,2023-06-20,2023-06-02,date=,11.0,PANW,DISH,Dish Network,migrazione_basso,600,tenuto,,Market capitalization changes.
+600,2023-06-23,2023-06-20,date=,,ABR,ROCC,Ranger Oil,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,ABR replaced ROCC after it was acquired by Baytex Energy.
+600,2023-07-03,2023-06-28,date=,3.0,PHIN,LOCO,El Pollo Loco,pura,,tenuto,,PHIN was spun off from BorgWarner and replaced LOCO which was no longer representative of the small-cap market space.
+600,2023-07-03,2023-06-28,date=,3.0,FTRE,SENEA,Seneca Foods,pura,,"scartato: volume medio a 20 giorni 44,155 sotto 100.000","volume medio a 20 giorni 44,155 sotto 100.000",FTRE was spun off from Labcorp and replaced SENEA which was no longer representative of the small-cap market space.
+400,2023-07-24,2023-07-19,date=,,ELS,LSI,Life Storage,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent Extra Space Storage acquired Life Storage.
+600,2023-08-01,2023-07-27,date=,,MSGS,AJRD,Aerojet Rocketdyne,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,MSGS replaced AJRD after it was acquired by L3Harris.
+400,2023-08-04,2023-08-01,date=,,PAG,UNVR,Univar Solutions,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Apollo Global Management acquired Univar Solutions.
+400,2023-08-08,2023-08-01,date=,,ERIE,PDCE,PDC Energy,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 & 100 constituent Chevron Corp. acquired PDC Energy.
+400,2023-08-21,2023-08-16,date=,3.0,CHK,MRCY,Mercury Systems,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2023-08-21,2023-08-01,date=,,MRCY,ARNC,Arconic,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,ARNC was acquired by Apollo Global Management. MRCY was moved from the S&P 400 to replace it as it was more representati
+400,2023-08-22,2023-08-17,date=,3.0,DLB,STAA,STAAR Surgical,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2023-08-22,2023-08-17,date=,,STAA,UBA,Urstadt Biddle Properties,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,UBA was acquired by Regency Centers. STAA was moved from the S&P 400 to replace it as it was more representative of the 
+500,2023-08-25,2023-08-21,date=,4.0,KVUE,AAP,Advance Auto Parts,migrazione_basso,600,tenuto,,Johnson & Johnson offered to exchange the shares of Kenvue held for shares of Johnson & Johnson in a split-off exchange 
+600,2023-08-25,2023-08-21,date=,4.0,AAP,EBS,Emergent BioSolutions,pura,,scartato: chiusura 4.76 sotto 5 $,chiusura 4.76 sotto 5 $,AAP was moved from the S&P 500 as it was more representative of the small cap market space. EBS was removed from the S&P
+600,2023-09-01,2023-08-28,date=,,JXN,NEX,NexTier Oilfield Solutions,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,JXN replaced NEX after it was acquired by Patterson-UTI.
+600,2023-09-01,2023-08-28,date=,,GSHD,NUVA,NuVasive,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,GSHD replaced NUVA after it was acquired by Globus Medical.
+400,2023-09-18,2023-09-01,date=,10.0,MORN,CATY,Cathay Bank,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10.0,ALLY,ENR,Energizer,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10.0,FNF,FL,Foot Locker,pura,,tenuto,,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10.0,RBC,HE,Hawaiian Electric Industries,pura,,tenuto,,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10.0,MTN,HIW,Highwoods Properties,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10.0,WFRD,JBLU,JetBlue,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10.0,PR,OMCL,Omnicell,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10.0,GLPI,PZZA,Papa John's,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10.0,GDDY,SXT,Sensient Technologies,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10.0,ST,TRIP,Tripadvisor,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10.0,VST,XRX,Xerox,migrazione_basso,600,tenuto,,Market capitalization change.
+500,2023-09-18,,,,BX,LNC,Lincoln National Corporation,migrazione_basso,600,escluso: senza data d'annuncio,,Market capitalization changes.
+500,2023-09-18,,,,ABNB,NWL,Newell Brands,migrazione_basso,600,escluso: senza data d'annuncio,,Market capitalization changes.
+600,2023-09-18,2023-09-01,date=,10.0,PZZA,AAN,"Aaron's, Inc.",pura,,tenuto,,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10.0,HIW,ANGO,AngioDynamics,pura,,tenuto,,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10.0,CATY,CHRS,Coherus Biosciences,pura,,tenuto,,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10.0,APLE,CPSI,Computer Programs and Systems,pura,,tenuto,,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10.0,ENR,EGHT,8x8,pura,,scartato: chiusura 3.15 sotto 5 $,chiusura 3.15 sotto 5 $,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10.0,HASI,FF,FutureFuel,pura,,tenuto,,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10.0,SXT,NTGR,Netgear,pura,,tenuto,,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10.0,JBLU,ONL,Orion Office REIT,pura,,tenuto,,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10.0,XRX,OPI,Office Properties Income Trust,pura,,tenuto,,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10.0,LNC,QURE,UniQure,pura,,tenuto,,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10.0,BXMT,RMAX,RE/MAX,pura,,"scartato: volume medio a 20 giorni 77,236 sotto 100.000","volume medio a 20 giorni 77,236 sotto 100.000",Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10.0,OMCL,TSE,Trinseo,pura,,tenuto,,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10.0,NWL,UVE,Universal Insurance Holdings,pura,,tenuto,,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10.0,TRIP,VNDA,Vanda Pharmaceuticals,pura,,tenuto,,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10.0,LBRT,ZYXI,Zynex,pura,,tenuto,,Market capitalization change.
+400,2023-09-29,2023-09-26,date=,,CIVI,SYNH,Syneos Health,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Elliott Investment Management acquired Syneos Health.
+600,2023-09-29,2023-09-26,date=,3.0,HAYW,CIVI,Civitas Resources,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,HAYW replaced CIVI which replaced Syneos Health in the S&P 400.
+400,2023-10-03,2023-09-28,date=,3.0,,KSS,Kohl's,migrazione_basso,600,tenuto,,Market capitalization change.
+500,2023-10-03,2023-09-28,date=,3.0,,DXC,DXC Technology,migrazione_basso,600,tenuto,,Market capitalization changes.
+600,2023-10-03,2023-09-28,date=,3.0,KLG,AVD,American Vanguard Corporation,pura,,tenuto,,"KLG was spun off from S&P 500 constituent Kellogg's, renamed WK Kellogg, and replaced AVD which was no longer representa"
+600,2023-10-03,2023-09-28,date=,3.0,DXC,EBIX,Ebix,pura,,tenuto,,DXC was moved from the S&P 500 as it was more representative of the small cap market space. EBIX was removed from the S&
+600,2023-10-03,2023-09-28,date=,3.0,KSS,HA,Hawaiian Holdings,pura,,tenuto,,KSS was moved from the S&P 400 as it was more representative of the small cap market space. HA was removed from the S&P 
+400,2023-10-12,2023-10-09,date=,,H,NATI,National Instruments,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent Emerson Electric acquired National Instruments.
+400,2023-10-18,2023-10-13,date=,3.0,ONTO,HUBB,Hubbell Incorporated,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+500,2023-10-18,2023-10-13,date=,,LULU,ATVI,Activision Blizzard,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Acquisition of Activision Blizzard by Microsoft.
+500,2023-10-18,2023-10-13,date=,3.0,HUBB,OGN,Organon & Co.,migrazione_basso,600,tenuto,,Market capitalization changes.
+600,2023-10-18,2023-10-11,date=,5.0,NATL,ITOS,iTeos Therapeutics,pura,,tenuto,,"NATL was spun off from S&P 400 constituent NCR Corporation, renamed NCR Atleos, and replaced iTeos which was no longer r"
+600,2023-10-18,2023-10-13,date=,3.0,OGN,ONTO,Onto Innovation,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,OGN was moved from the S&P 500 as it was more representative of the small cap market space. ONTO was moved to the S&P 40
+400,2023-10-20,2023-10-17,date=,3.0,FND,VICR,Vicor,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2023-10-20,2023-10-17,date=,,VICR,CIR,CIRCOR International,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CIR was acquired by KKR & Co. Inc. VICR was moved from the S&P 400 to replace it as it was more representative of the sm
+400,2023-11-07,2023-11-02,date=,3.0,BURL,ENV,Envestnet,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2023-11-07,2023-11-02,date=,,ENV,TWNK,Hostess Brands,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,TWNK was acquired by The J.M. Smucker Company. ENV was moved from the S&P 400 to replace it as it was more representativ
+600,2023-11-10,2023-11-07,date=,,AMR,AVID,Avid Technology,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,AMR replaced AVID after it was acquired by Symphony Technology Group.
+400,2023-11-13,2023-11-08,date=,3.0,CNM,ACIW,ACI Worldwide,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2023-11-13,2023-11-08,date=,,ACIW,NXGN,NextGen Healthcare,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,NXGN was acquired by Thoma Bravo. ACIW was moved from the S&P 400 to replace it as it was more representative of the sma
+400,2023-11-30,2023-11-27,date=,3.0,CG,ICUI,ICU Medical,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-11-30,2023-11-27,date=,3.0,WPC,WOR,Worthington Industries,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2023-11-30,2023-11-27,date=,,WOR,AVTA,Avantax,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"AVTA was acquired by Aretec Group, Inc. WOR was moved from the S&P 400 to replace it as it was more representative of th"
+600,2023-11-30,2023-11-27,date=,,ICUI,PACW,PacWest Bancorp,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,PACW was acquired by Banc of California. ICUI was moved from the S&P 400 to replace it as it was more representative of 
+600,2023-11-30,2023-11-27,date=,,CWEN,VRTV,Veritiv,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"CWEN replaced VRTV after it was acquired by Clayton, Dubilier & Rice."
+600,2023-12-04,2023-11-28,date=,,WS,SNBR,Sleep Number,esclusa: il motivo contiene «spin»,,escluso: esclusa: il motivo contiene «spin»,,"WS was spun off from Worthington Industries, and replaced SNBR which was no longer representative of the small-cap marke"
+400,2023-12-18,2023-12-01,date=,11.0,FIX,BLDR,Builders FirstSource,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2023-12-18,2023-12-01,date=,11.0,RMBS,JBL,Jabil,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2023-12-18,2023-12-01,date=,11.0,HLI,MODG,Topgolf Callaway Brands,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2023-12-18,2023-12-01,date=,11.0,EQH,VSTS,Vestis,migrazione_basso,600,scartato: simbolo riusato o storia insufficiente: vuoto di 76 giorni d,simbolo riusato o storia insufficiente: vuoto di 76 giorni di borsa nei 120 giorni prima di A,Market capitalization change.
+500,2023-12-18,2023-12-01,date=,11.0,JBL,ALK,Alaska Air Group,pura,,tenuto,,Market capitalization changes.
+500,2023-12-18,2023-12-01,date=,11.0,BLDR,SEDG,SolarEdge,migrazione_basso,600,tenuto,,Market capitalization changes.
+500,2023-12-18,2023-12-01,date=,11.0,UBER,SEE,Sealed Air,migrazione_basso,600,tenuto,,Market capitalization changes.
+600,2023-12-18,2023-12-01,date=,11.0,NHC,CDMO,Avid Bioservices,pura,,scartato: chiusura 5.00 sotto 5 $,chiusura 5.00 sotto 5 $,NHC replaced CDMO as it was no longer representative of the small-cap market space.
+600,2023-12-18,2023-12-01,date=,11.0,MODG,CLFD,Clearfield,pura,,tenuto,,MODG was moved from the S&P 400 as it was more representative of the small cap market space. CLFD was removed from the S
+600,2023-12-18,2023-12-01,date=,11.0,ALKS,CYH,"Community Health Systems, Inc.",pura,,scartato: chiusura 2.73 sotto 5 $,chiusura 2.73 sotto 5 $,ALKS replaced CYH as it was no longer representative of the small-cap market space.
+600,2023-12-18,2023-12-01,date=,11.0,SEDG,FIX,Comfort Systems USA,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,SEDG was moved from the S&P 500 as it was more representative of the small cap market space. FIX was removed from the S&
+600,2023-12-18,2023-12-01,date=,11.0,AWI,IVR,Invesco Mortgage Capital,pura,,tenuto,,AWI replaced IVR as it was no longer representative of the small-cap market space.
+600,2023-12-18,2023-12-01,date=,11.0,PJT,JRVR,James River Group Holdings,pura,,tenuto,,PJT replaced JRVR as it was no longer representative of the small-cap market space.
+600,2023-12-18,2023-12-01,date=,11.0,SEE,OFIX,Orthofix Medical,pura,,tenuto,,SEE was moved from the S&P 500 as it was more representative of the small cap market space. OFIX was moved to the S&P 40
+600,2023-12-18,2023-12-01,date=,11.0,VSTS,OSPN,OneSpan,pura,,tenuto,,VSTS was moved from the S&P 400 as it was more representative of the small cap market space. OSPN was removed from the S
+600,2023-12-18,2023-12-01,date=,11.0,ALSK,RMBS,Rambus,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,ALSK was moved from the S&P 500 as it was more representative of the small cap market space. RMBS was moved to the S&P 4
+400,2024-01-02,2023-12-19,date=,8.0,ALTM,VYX,NCR Voyix,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2024-01-02,2023-12-27,date=,,SATS,DISH,Dish Network,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,SATS replaced DISH after it acquired the company.
+600,2024-01-02,2023-12-19,date=,,VYX,LTHM,Livent Corp.,esclusa: il motivo contiene «merg»,,escluso: esclusa: il motivo contiene «merg»,,"LTHM was merged with Allkem. The combined company, renamed Arcadium Lithium, will have a projected total market capitali"
+600,2024-01-02,2023-12-19,date=,,RUSHA,RPT,RPT Realty,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,RUSHA replaced RPT after it was acquired by Kimco Realty.
+400,2024-01-05,2024-01-02,date=,3.0,PSTG,PDCO,Patterson Companies,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2024-01-05,2024-01-02,date=,,PDCO,CHS,Chico's FAS,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CHS was acquired by Sycamore Partners. PDCO was moved from the S&P 400 to replace it as it was more representative of th
+400,2024-01-23,2024-01-17,date=,,ELF,SRC,Spirit Realty,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent Realty Income acquired Spirit Realty Capital.
+600,2024-01-23,2024-01-17,date=,,BTU,ELF,"e.l.f. Beauty, Inc.",esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"BTU replaced ELF, which replaced Spirit Realty Capital in the S&P 400 after it was acquired by Realty Income."
+400,2024-03-01,2024-02-26,date=,,AMH,DOC,Physicians Realty Trust,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent Healthpeak Properties acquired Physicians Realty Trust.
+600,2024-03-04,2024-02-28,date=,,CXM,MDRX,Veradigm,esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,CXM replaced MDRX after it was suspended from the Nasdaq Stock Market due to non-compliance with listing rules and is no
+400,2024-03-18,2024-03-01,date=,11.0,CYTK,CALX,Calix,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2024-03-18,2024-03-01,date=,11.0,ZION,DECK,Deckers Brands,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2024-03-18,2024-03-01,date=,11.0,AIT,MPW,Medical Properties Trust,migrazione_basso,600,scartato: chiusura 4.38 sotto 5 $,chiusura 4.38 sotto 5 $,Market capitalization change.
+400,2024-03-18,2024-03-01,date=,11.0,WHR,SMCI,Supermicro,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+500,2024-03-18,2024-03-01,date=,11.0,SMCI,WHR,Whirlpool Corporation,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2024-03-18,2024-03-01,date=,11.0,DECK,ZION,Zions Bancorporation,migrazione_basso,400,tenuto,,Market capitalization changes.
+600,2024-03-18,2024-03-01,date=,11.0,MPW,AIT,Applied Industrial Technologies,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,MPW was moved from the S&P 400 as it was more representative of the small cap market space. AIT was moved to the S&P 400
+600,2024-03-18,2024-03-01,date=,11.0,BL,APPS,Digital Turbine,pura,,scartato: chiusura 3.21 sotto 5 $,chiusura 3.21 sotto 5 $,BL replaced APPS as it was no longer representative of the small-cap market space.
+600,2024-03-18,2024-03-01,date=,11.0,ARCH,CCSI,Consensus Cloud Solutions,pura,,tenuto,,ARCH replaced CCSI as it was no longer representative of the small-cap market space.
+600,2024-03-18,2024-03-01,date=,11.0,MGY,CRMT,Americas Carmart,pura,,"scartato: volume medio a 20 giorni 84,385 sotto 100.000","volume medio a 20 giorni 84,385 sotto 100.000",MGY replaced CRMT as it was no longer representative of the small-cap market space.
+600,2024-03-18,2024-03-01,date=,11.0,CALX,CYTK,Cytokinetics,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,CALX was moved from the S&P 400 as it was more representative of the small cap market space. CYTK was moved to the S&P 4
+600,2024-03-18,2024-03-01,date=,11.0,BOX,FORR,Forrester Research,pura,,tenuto,,BOX replaced FORR as it was no longer representative of the small-cap market space.
+600,2024-03-18,2024-03-01,date=,11.0,MGEE,IRBT,iRobot,pura,,tenuto,,MGEE replaced IRBT as it was no longer representative of the small-cap market space.
+600,2024-03-18,2024-03-01,date=,11.0,BGC,OIS,Oil States International,pura,,tenuto,,BGC replaced OIS as it was no longer representative of the small-cap market space.
+600,2024-03-18,2024-03-01,date=,11.0,AL,TBI,TrueBlue,pura,,tenuto,,AL replaced TBI as it was no longer representative of the small-cap market space.
+400,2024-04-01,2024-03-25,date=,4.0,APPF,NARI,Inari Medical,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2024-04-01,2024-03-26,date=,3.0,ROIV,RUN,Sunrun,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2024-04-01,2024-03-25,date=,,NARI,CPE,Callon Petroleum,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CPE was acquired by APA Corporation. NARI was moved from the S&P 400 to replace it as it was more representative of the 
+600,2024-04-01,2024-03-26,date=,,RUN,PGTI,PGT Innovations,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,PGTI was acquired by MITER Brands. RUN was moved from the S&P 400 to replace it as it was more representative of the sma
+400,2024-04-03,2024-03-27,date=,4.0,XRAY,FOXF,Fox Factory,migrazione_basso,600,tenuto,,Market capitalization change.
+500,2024-04-03,2024-03-27,date=,4.0,,VFC,VF Corporation,migrazione_basso,600,tenuto,,Market capitalization changes.
+500,2024-04-03,2024-03-27,date=,4.0,,XRAY,Dentsply Sirona,migrazione_basso,400,tenuto,,Market capitalization changes.
+600,2024-04-03,2024-03-27,date=,4.0,VFC,MODV,ModivCare,pura,,tenuto,,VFC was moved from the S&P 500 as it was more representative of the small cap market space. MODV was removed from the S&
+600,2024-04-03,2024-03-27,date=,4.0,FOXF,SSP,E. W. Scripps Company,pura,,scartato: chiusura 3.96 sotto 5 $,chiusura 3.96 sotto 5 $,FOXF was moved from the S&P 400 as it was more representative of the small cap market space. SSP was removed from the S&
+400,2024-04-22,2024-04-17,date=,3.0,DUOL,CABO,Cable One,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2024-04-22,2024-04-17,date=,,CABO,MDC,MDC Holdings,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,MDC was acquired by Sekisui House. CABO was moved from the S&P 400 to replace it as it was more representative of the sm
+600,2024-04-23,2024-04-18,date=,,CNS,KAMN,Kaman Corporation,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CNS replaced KAMN after it was acquired by Arcline Investment Management.
+400,2024-05-03,2024-05-03,date=,0.0,AAON,VST,Vistra,pura,,escluso: E-A = 0 giorni di borsa (fuori da 1-15),,Market capitalization change.
+600,2024-05-06,2024-05-01,date=,,IAC,AEL,American Equity Investment Life Holding Co.,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,IAC replaced AEL after it was acquired by Brookfield Reinsurance.
+600,2024-05-07,2024-04-30,date=,,DOCN,AGTI,Agiliti,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,DOCN replaced AGTI after it was acquired by Thomas H. Lee Partners.
+500,2024-05-08,2024-05-03,date=,,VST,PXD,Pioneer Natural Resources,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,ExxonMobil acquired Pioneer Natural Resources.
+600,2024-05-08,2024-05-03,date=,3.0,MARA,AAON,AAON,pura,,tenuto,,"MARA replaced AAON, which replaced Vistra Corp in the S&P 400 after it was moved to the S&P 500."
+400,2024-06-03,2024-05-29,date=,,SRPT,SWAV,Shockwave Medical,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent Johnson & Johnson acquired Shockwave Medical.
+400,2024-06-24,2024-06-07,date=,10.0,ILMN,GDDY,GoDaddy,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2024-06-24,2024-06-07,date=,10.0,NXT,GO,Grocery Outlet,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2024-06-24,2024-06-07,date=,10.0,RBA,HTZ,Hertz,migrazione_basso,600,scartato: chiusura 3.73 sotto 5 $,chiusura 3.73 sotto 5 $,Market capitalization change.
+400,2024-06-24,2024-06-07,date=,10.0,BMRN,IART,Integra LifeSciences,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2024-06-24,2024-06-07,date=,10.0,ALTR,LEG,Leggett & Platt,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2024-06-24,2024-06-07,date=,10.0,WMG,PENN,Penn Entertainment,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2024-06-24,2024-06-07,date=,10.0,TPL,WERN,Werner Enterprises,migrazione_basso,600,tenuto,,Market capitalization change.
+500,2024-06-24,2024-06-07,date=,10.0,CRWD,CMA,Comerica,migrazione_basso,600,tenuto,,Market capitalization changes.
+500,2024-06-24,2024-06-07,date=,10.0,GDDY,ILMN,"Illumina, Inc.",migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2024-06-24,2024-06-07,date=,10.0,KKR,RHI,Robert Half,migrazione_basso,600,tenuto,,Market capitalization changes.
+600,2024-06-24,2024-06-07,date=,10.0,CMA,ADTN,ADTRAN,pura,,tenuto,,CMA was moved from the S&P 500 as it was more representative of the small cap market space. ADTN was removed from the S&
+600,2024-06-24,2024-06-07,date=,10.0,WERN,ATNI,ATN International,pura,,tenuto,,WERN was moved from the S&P 400 as it was more representative of the small cap market space. ATNI was removed from the S
+600,2024-06-24,2024-06-07,date=,10.0,HTZ,CLDT,Chatham Lodging Trust,pura,,tenuto,,HTZ was moved from the S&P 400 as it was more representative of the small cap market space. CLDT was removed from the S&
+600,2024-06-24,2024-06-07,date=,10.0,TDW,CRNC,Cerence,pura,,scartato: chiusura 3.04 sotto 5 $,chiusura 3.04 sotto 5 $,TDW replaced CRNC as it was no longer representative of the small-cap market space.
+600,2024-06-24,2024-06-07,date=,10.0,RHI,HOUS,Anywhere Real Estate,pura,,scartato: chiusura 3.82 sotto 5 $,chiusura 3.82 sotto 5 $,RHI was moved from the S&P 500 as it was more representative of the small cap market space. HOUS was removed from the S&
+600,2024-06-24,2024-06-07,date=,10.0,VIRT,MCS,Marcus Corporation,pura,,tenuto,,VIRT replaced MCS as it was no longer representative of the small-cap market space.
+600,2024-06-24,2024-06-07,date=,10.0,WHD,MED,Medifast,pura,,tenuto,,WHD replaced MED as it was no longer representative of the small-cap market space.
+600,2024-06-24,2024-06-07,date=,10.0,LEG,MEI,Methode Electronics,pura,,tenuto,,LEG was moved from the S&P 400 as it was more representative of the small cap market space. MEI was removed from the S&P
+600,2024-06-24,2024-06-07,date=,10.0,GO,NFBK,"Northfield Bancorp,",pura,,tenuto,,GO was moved from the S&P 400 as it was more representative of the small cap market space. NFBK was removed from the S&P
+600,2024-06-24,2024-06-07,date=,10.0,KRYS,OSUR,OraSure Technologies,pura,,scartato: chiusura 4.69 sotto 5 $,chiusura 4.69 sotto 5 $,KRYS replaced OSUR as it was no longer representative of the small-cap market space.
+600,2024-06-24,2024-06-07,date=,10.0,IART,RGP,Resources Connection,pura,,tenuto,,IART was moved from the S&P 400 as it was more representative of the small cap market space. RGP was removed from the S&
+600,2024-06-24,2024-06-07,date=,10.0,STEP,TTEC,TTEC Holdings,pura,,tenuto,,STEP replaced TTEC as it was no longer representative of the small-cap market space.
+600,2024-06-24,2024-06-07,date=,10.0,PENN,XPER,Xperi,pura,,tenuto,,PENN was moved from the S&P 400 as it was more representative of the small cap market space. XPER was removed from the S
+400,2024-06-28,2024-06-20,date=,,RYAN,AIRC,Apartment Income REIT,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Blackstone Inc. acquired Apartment Income REIT.
+600,2024-07-03,2024-06-27,date=,,PTGX,WIRE,Encore Wire Corporation,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,PTGX replaced WIRE after it was acquired by Prysmian Group.
+400,2024-07-22,2024-07-16,date=,,ANF,ETRN,Equitrans Midstream,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P 500 constituent EQT Corporation acquired Equitrans Midstream.
+600,2024-07-22,2024-07-16,date=,,GTES,ANF,Abercrombie & Fitch Company,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"GTES replaced ANF, which replaced Equitrans Midstream in the S&P 400 after it was acquired by EQT Corporation."
+400,2024-07-26,2024-07-23,date=,3.0,AVTR,QDEL,QuidelOrtho,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2024-07-26,2024-07-23,date=,,QDEL,HIBB,Hibbett Sports,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,HIBB was acquired by JD Sports. QDEL was moved from the S&P 400 to replace it as it was more representative of the small
+600,2024-07-31,2024-07-23,date=,,SNDR,SLCA,U.S. Silica Holdings,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,SNDR replaced SLCA after it was acquired by Apollo Global Management.
+600,2024-08-09,2024-08-06,date=,,SWI,SPWR,SunPower,esclusa: il motivo contiene «bankrupt»,,escluso: esclusa: il motivo contiene «bankrupt»,,SWI replaced SPWR after it filed for Chapter 11 bankruptcy and is no longer eligible for continued inclusion in the S&P 
+600,2024-09-06,,,,INVX,DRQ,"[https://drilquip.gcs-web.com/ Dril-Quip, Inc.]",esclusa: il motivo contiene «merg»,,escluso: esclusa: il motivo contiene «merg»,,Dril-Quip (DRQ) merged with Innovex and began trading under symbol INVX.
+400,2024-09-23,2024-09-06,date=,11.0,PSN,ADNT,Adient,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2024-09-23,2024-09-06,date=,11.0,BIO,ERIE,Erie Indemnity,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2024-09-23,2024-09-06,date=,11.0,VNOM,HELE,Helen of Troy Limited,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2024-09-23,2024-09-06,date=,11.0,CNH,MP,MP Materials,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2024-09-23,2024-09-06,date=,11.0,WAL,PGNY,Progyny,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2024-09-23,2024-09-06,date=,11.0,AAL,TGNA,Tegna Inc.,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2024-09-23,2024-09-06,date=,11.0,HLNE,WOLF,Wolfspeed,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2024-09-23,2024-09-06,date=,11.0,FN,ZD,Ziff Davis,migrazione_basso,600,tenuto,,Market capitalization change.
+500,2024-09-23,2024-09-06,date=,11.0,PLTR,AAL,American Airlines Group,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2024-09-23,2024-09-06,date=,11.0,ERIE,BIO,Bio-Rad Laboratories,migrazione_basso,400,tenuto,,Market capitalization changes.
+500,2024-09-23,2024-09-06,date=,11.0,DELL,ETSY,Etsy,migrazione_basso,600,tenuto,,Market capitalization changes.
+600,2024-09-23,2024-09-06,date=,11.0,CSW,AMCX,AMC Networks,pura,,tenuto,,CSW replaced AMCX as it was no longer representative of the small-cap market space.
+600,2024-09-23,2024-09-06,date=,11.0,ZWS,CHCT,Community Healthcare Trust,pura,,tenuto,,ZWS replaced CHCT as it was no longer representative of the small-cap market space.
+600,2024-09-23,2024-09-06,date=,11.0,WOLF,CMP,Compass Minerals,pura,,tenuto,,WOLF was moved from the S&P 400 as it was more representative of the small cap market space. CMP was removed from the S&
+600,2024-09-23,2024-09-06,date=,11.0,MP,CVGW,"Calavo Growers, Inc.",pura,,tenuto,,MP was moved from the S&P 400 as it was more representative of the small cap market space. CVGW was removed from the S&P
+600,2024-09-23,2024-09-06,date=,11.0,TGNA,DBI,Designer Brands,pura,,tenuto,,TGNA was moved from the S&P 400 as it was more representative of the small cap market space. DBI was removed from the S&
+600,2024-09-23,2024-09-06,date=,11.0,HELE,DDD,3D Systems Corporation,pura,,scartato: chiusura 1.88 sotto 5 $,chiusura 1.88 sotto 5 $,HELE was moved from the S&P 400 as it was more representative of the small cap market space. DDD was removed from the S&
+600,2024-09-23,2024-09-06,date=,11.0,TGTX,DIN,Dine Brands Global,pura,,tenuto,,TGTX replaced DIN as it was no longer representative of the small-cap market space.
+600,2024-09-23,2024-09-06,date=,11.0,PGNY,EHAB,Enhabit,pura,,tenuto,,PGNY was moved from the S&P 400 as it was more representative of the small cap market space. EHAB was removed from the S
+600,2024-09-23,2024-09-06,date=,11.0,ZD,FN,Fabrinet,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,ZD was moved from the S&P 400 as it was more representative of the small cap market space. FN was moved to the S&P 400 a
+600,2024-09-23,2024-09-06,date=,11.0,ETSY,HVT,Havertys,pura,,"scartato: simbolo riusato: nome Alpaca ['Haverty Furniture Companies, ","simbolo riusato: nome Alpaca ['Haverty Furniture Companies, Inc.'] senza «havertys»",ETSY was moved from the S&P 500 as it was more representative of the small cap market space. HVT was removed from the S&
+600,2024-09-23,2024-09-06,date=,11.0,ADNT,MERC,Mercer International,pura,,tenuto,,ADNT was moved from the S&P 400 as it was more representative of the small cap market space. MERC was removed from the S
+600,2024-09-23,2024-09-06,date=,11.0,INSP,NUS,Nu Skin Enterprises,pura,,tenuto,,INSP replaced NUS as it was no longer representative of the small-cap market space.
+600,2024-09-23,2024-09-06,date=,11.0,PI,RILY,B. Riley Financial,pura,,tenuto,,PI replaced RILY as it was no longer representative of the small-cap market space.
+600,2024-09-23,2024-09-06,date=,11.0,YOU,VREX,Varex Imaging,pura,,tenuto,,YOU replaced VREX as it was no longer representative of the small-cap market space.
+600,2024-09-23,2024-09-06,date=,11.0,ADMA,ZEUS,Olympic Steel,pura,,tenuto,,ADMA replaced ZEUS as it was no longer representative of the small-cap market space.
+400,2024-10-01,2024-09-26,date=,,ENSG,SWN,Southwestern Energy,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,S&P MidCap 400 constituent Chesapeake Energy Corp. acquired Southwestern Energy. The combined company renamed to Expand 
+500,2024-10-01,2024-09-24,date=,5.0,,BBWI,"Bath & Body Works, Inc.",migrazione_basso,600,tenuto,,Market capitalization changes.
+600,2024-10-01,2024-09-26,date=,3.0,CURB,CCRN,Cross Country Healthcare,pura,,tenuto,,CURB was spun off from SITE Centers and replaced CCRN which was no longer representative of the small-cap market space.
+600,2024-10-01,2024-09-26,date=,,TMDX,ENSG,Ensign Group,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"TMDX replaced ENSG, which replaced Southwestern Energy in the S&P 400 after it was acquired by Chesapeake Energy."
+600,2024-10-01,2024-09-24,date=,5.0,BBWI,MOV,Movado,pura,,tenuto,,BBWI was moved from the S&P 500 as it was more representative of the small cap market space. MOV was removed from the S&
+600,2024-10-04,2024-10-01,date=,,CRGY,PRFT,Perficient,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CRGY replaced PRFT after it was acquired by EQT AB.
+600,2024-10-09,2024-10-04,date=,,HIMS,VGR,Vector Group,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,HIMS replaced VGR after it was acquired by JT Group.
+400,2024-10-11,2024-10-07,date=,4.0,DOCU,MDU,MDU Resources,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2024-10-11,2024-10-07,date=,,MDU,CHUY,Chuy's,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,CHUY was acquired by Darden Restaurants. MDU was moved from the S&P 400 to replace it as it announced its intention to s
+600,2024-10-15,,,,PENG,SGH,"Smart Global Holdings, Inc.",esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,escluso: esclusa: motivo non riconosciuto (ne' fusione ne' uscita per dimensione),,Smart Global Holdings (SGH) rebranded as Penguin Solutions (PENG).
+600,2024-11-04,2024-10-29,date=,4.0,ECG,CLW,Clearwater Paper Corporation,pura,,tenuto,,ECG was spun off from MDU Resources and replaced CLW which was no longer representative of the small-cap market space.
+400,2024-11-06,2024-11-01,date=,,CHWY,SRCL,Stericycle,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"S&P 500 constituent Waste Management, Inc. acquired Stericycle."
+400,2024-11-20,2024-11-15,date=,,FOUR,RCM,R1 RCM,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,"TowerBrook Capital Partners and Clayton, Dubilier & Rice acquired R1 RCM."
+400,2024-11-25,2024-11-19,date=,4.0,FLEX,AZTA,Azenta,migrazione_basso,600,tenuto,,Market capitalization change.
+600,2024-11-25,2024-11-19,date=,,AZTA,ENV,Envestnet,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,ENV was acquired by Bain Capital. AZTA was moved from the S&P 400 to replace it as it was more representative of the sma
+600,2024-11-25,2024-11-20,date=,,DFH,HAYN,Haynes International,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,DFH replaced HAYN after it was acquired by Acerinox.
+400,2024-11-26,2024-11-21,date=,3.0,MLI,TPL,Texas Pacific Land Corporation,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+500,2024-11-26,2024-11-21,date=,,TPL,MRO,Marathon Oil,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,ConocoPhillips acquired Marathon Oil.
+600,2024-11-26,2024-11-21,date=,3.0,AESI,MLI,Mueller Industries,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,"AESI replaced MLI, which replaced Texas Pacific Land Corporation in the S&P 400 after it was moved to the S&P 500."
+600,2024-11-27,2024-11-19,date=,6.0,CON,MYE,Myers Industries,pura,,tenuto,,CON replaced MYE as it was no longer representative of the small-cap market space.
+400,2024-12-23,2024-12-06,date=,11.0,CRS,CRI,Carter's,migrazione_basso,600,tenuto,,Market capitalization change.
+400,2024-12-23,2024-12-18,date=,3.0,BILL,LII,Lennox International,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,Market capitalization change.
+400,2024-12-23,2024-12-06,date=,11.0,CMA,VSH,Vishay Intertechnology,migrazione_basso,600,tenuto,,Market capitalization change.
+500,2024-12-23,2024-12-06,date=,11.0,WDAY,AMTM,Amentum,migrazione_basso,600,scartato: simbolo riusato o storia insufficiente: vuoto di 71 giorni d,simbolo riusato o storia insufficiente: vuoto di 71 giorni di borsa nei 120 giorni prima di A,Market capitalization changes.
+500,2024-12-23,2024-12-18,date=,,LII,CTLT,Catalent,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,Novo Holdings A/S acquired Catalent.
+500,2024-12-23,2024-12-06,date=,11.0,APO,QRVO,Qorvo,migrazione_basso,600,tenuto,,Market capitalization changes.
+600,2024-12-23,2024-12-06,date=,11.0,VSH,CMA,Comerica,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,VSH was moved from the S&P 400 as it was more representative of the small cap market space. CMA was moved to the S&P 400
+600,2024-12-23,2024-12-06,date=,11.0,CRI,CRS,Carpenter Technology,migrazione_alto,,escluso: migrazione verso l'alto (non si vende allo scoperto),,CRI was moved from the S&P 400 as it was more representative of the small cap market space. CRS was moved to the S&P 400
+600,2024-12-23,2024-12-06,date=,11.0,TRNO,HPP,Hudson Pacific Properties,pura,,scartato: chiusura 3.56 sotto 5 $,chiusura 3.56 sotto 5 $,TRNO replaced HPP as it was no longer representative of the small-cap market space.
+600,2024-12-23,2024-12-06,date=,11.0,QRVO,KELYA,Kelly Services,pura,,tenuto,,QRVO was moved from the S&P 500 as it was more representative of the small cap market space. KELYA was removed from the 
+600,2024-12-23,2024-12-06,date=,11.0,SKY,RGNX,REGENXBIO,pura,,tenuto,,SKY replaced RGNX as it was no longer representative of the small-cap market space.
+600,2024-12-23,2024-12-06,date=,11.0,AMTM,SVC,Service Properties Trust,pura,,scartato: chiusura 2.78 sotto 5 $,chiusura 2.78 sotto 5 $,AMTM was moved from the S&P 500 as it was more representative of the small cap market space. SVC was removed from the S&
+600,2024-12-30,2024-12-23,date=,,INSW,CNSL,Consolidated Communications,esclusa: il motivo contiene «acquir»,,escluso: esclusa: il motivo contiene «acquir»,,INSW replaced CNSL after it was acquired by British Columbia Investment Management Corporation and Searchlight Capital.
