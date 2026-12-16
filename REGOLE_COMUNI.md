@@ -150,3 +150,6 @@ Solo il proprietario, in modo esplicito. Il cambio lo scrive la sessione custode
 * **13 dicembre 2026**: `git restore` senza sorgente permesso su ogni file (scarta solo le modifiche locali) e gli agenti scrivono memoria e
   rapporti nell'area che li chiama, su richiesta del proprietario dopo i tre file di `audits/` cambiati per sbaglio da un revisore chiamato
   dalla sessione delle azioni, che la bloccavano.
+* **16 dicembre 2026**: il revisore (backtest-auditor, uguale per tutte le aree) dice con lo stesso peso cosa regge e cosa no: il suo compito
+  è dire se un risultato è vero o falso, non dimostrare che è falso; spiegare da dove viene un guadagno non è un difetto; ogni dubbio va con
+  il suo numero; la checklist resta intera (il proprietario: «non è che ha l'obbligo di smontare tutto», «sì fai i tre cambi al revisore»).
