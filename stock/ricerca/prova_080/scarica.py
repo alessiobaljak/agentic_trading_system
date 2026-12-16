@@ -26,8 +26,6 @@ MERCATI = {  # nome breve: codice CFTC, fondo, parola attesa nel nome del mercat
     "argento": {"codice": "084691", "fondo": "SLV", "parola": ("SILVER",)},
     "petrolio": {"codice": "067651", "fondo": "USO", "parola": ("WTI", "CRUDE OIL, LIGHT SWEET")},
     "rame": {"codice": "085692", "fondo": "CPER", "parola": ("COPPER",)},
-    "euro": {"codice": "099741", "fondo": "FXE", "parola": ("EURO FX",)},
-    "yen": {"codice": "097741", "fondo": "FXY", "parola": ("JAPANESE YEN",)},
 }
 NUM = ["prod_merc_positions_long", "prod_merc_positions_short", "m_money_positions_long_all", "m_money_positions_short_all", "open_interest_all"]
 
