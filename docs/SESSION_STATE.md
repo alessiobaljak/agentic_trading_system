@@ -3,6 +3,15 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## 16 dicembre 2026, 08:30 UTC
+* **Mettere insieme le strategie** (richieste del proprietario): prove 228, 229 (anche sul periodo chiuso, aperto per sua richiesta) e 230,
+  tutte no; le quattro in corso a quote fisse sono più regolari di F5 sola in tutti e due i periodi. Chiesto al proprietario se valutare le
+  quattro insieme per il conto vero di gennaio (aspetta la risposta). Voce P44: il file vecchio di F5 nelle prove 224, 228, 230.
+* **Revisore**: istruzioni cambiate (cosa regge e cosa no, con lo stesso peso; cc35d08).
+* **Conto vero**: un agente corregge C360 e i Medi C361-C364, C366 (non C365, aspetta (a)/(b)); poi live-path-reviewer, poi l'ok del
+  proprietario per il riavvio.
+* **Scout delle 08:17** al lavoro; la migliore idea si prova subito.
+
 ## 15 dicembre 2026, mattina: il conto vero per gennaio (F5 al 300%, decisione del proprietario «Parte a 300»)
 Il codice in corso (settimana mai saltata, prelievo che abbassa lo stop della stessa cifra, memoria su Firebase e niente chiusura se si
 perde): scritto da un agente, poi live-path-reviewer, poi commit; poi la chiave di Firebase di sola lettura per GitHub e i punti Medi (P41).
