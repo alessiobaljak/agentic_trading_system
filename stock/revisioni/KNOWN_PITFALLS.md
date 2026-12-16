@@ -36,3 +36,5 @@
     giorno il giro della finestra non ha mai deciso. Cercare: `timedelta(days=1)` nella fine delle richieste di barre.
 21. **Allarme cancellato dal giro dopo** (servizio, 16 dicembre): un giro senza decisione che scrive `allarmi/...: None` nasconde in 5 minuti il
     problema della finestra. Cercare: azzeramenti di allarmi nei rami che non hanno fatto il lavoro.
+22. **Ordine «cls» sul demo di Alpaca** (servizio, 16 dicembre): scade o si esegue in parte; con un ordine a mercato l'esecuzione parziale lascia mezza
+    posizione senza allarme se la regola compra solo con posizione zero. Cercare: `attuali == 0` come condizione d'acquisto senza rilettura dell'ordine.

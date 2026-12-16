@@ -93,7 +93,7 @@ def test_percorso_non_previsto():
 def test_un_solo_tipo_di_ordine_nel_codice():
     testo = (Path(__file__).parent / "servizio_azioni.py").read_text()
     assert testo.count(".post(") == 1 and ".delete(" not in testo and ".patch(" not in testo
-    assert '"time_in_force": "cls"' in testo
+    assert '"time_in_force": "day"' in testo and '"cls"' not in testo
 
 
 def test_giro_vix_senza_decisione_non_cancella_l_allarme(monkeypatch, tmp_path):

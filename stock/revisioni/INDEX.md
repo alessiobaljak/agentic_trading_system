@@ -5,6 +5,7 @@ La memoria delle crypto (`audits/`) si può leggere per imparare, non si aggiorn
 ## Stato delle revisioni
 | Oggetto | Data | Verdetto | Note |
 |---|---|---|---|
+| Servizio: ordine «day» a mercato al posto di «cls» | 2026-12-16 | APPROVE | un solo ordine, solo SPY, solo demo; doppioni fermati da giorni fatti, ordini aperti, posizione, id del cliente; Medio 1 parziale e esito non riletto; Medio 2 racconto del 14 dicembre in STATO.md contraddetto; Bassi 3-6; 25 passed; `2026-12-16-ordine-day.md` |
 | Servizio: barre dello SPY fino a ieri e allarme VIX che resta | 2026-12-16 | APPROVE | nessun invariante cambiato; decidi() ferma ancora senza la barra di ieri; 403 = allarme; Bassi 1-5 (barra di ieri provata da una sola osservazione, errori notturni che restano, test del 403, regola spenta, scrittura fallita); 25 passed; `2026-12-16-barre-spy-allarmi.md` |
 | Prova 64 (fondi tematici nuovi corti, coperti con QQQ o SPY) | 2026-12-15 | PASS tecnico del «non passa» | rifatta da zero (3e-5); 2020 negativo ovunque; Alto 1: 4 società nel campione (SDC, HLTH, STRN, CAPA); Alto condizionato: niente uscite a +50% o tenute nuove senza contarle; Medi: leva fino a 5x senza margine, t col tetto (V1 sotto 3), prestito; `2026-12-15-prova-064.md` |
 | Servizio: fonte del VIX (cdn-api.cboe.com, Yahoo con agente da browser) | 2026-12-15 | APPROVE | rinvii ancora spenti, Fermo se manca ieri verificato; Medio 1: Cboe 200 senza ieri non prova Yahoo; Bassi 2-3 sui test; 23 passed; `2026-12-15-fonte-vix.md` |

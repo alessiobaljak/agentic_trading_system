@@ -95,11 +95,14 @@ class AlpacaDemo:
         return r.json()
 
     def ordina_alla_chiusura(self, simbolo: str, quantita: int, lato: str, id_cliente: str) -> dict:
-        """L'UNICO ordine che il servizio sa mandare (versione 2, 13 dicembre 2026): a mercato all'asta di chiusura («cls»), quantità
+        """L'UNICO ordine che il servizio sa mandare (versione 2, 13 dicembre 2026): a mercato, valido per il giorno, poco prima della chiusura, quantità
         intera, sul conto demo (l'indirizzo è controllato in config_alpaca). L'id del cliente rende l'ordine unico nel giorno."""
         if simbolo != "SPY" or lato not in ("buy", "sell") or not (isinstance(quantita, int) and quantita > 0):
             raise ValueError("ordine non previsto")
-        corpo = {"symbol": simbolo, "qty": str(quantita), "side": lato, "type": "market", "time_in_force": "cls",
+        # 16 dic 2026: sul conto demo l'ordine «cls» del 14 dicembre è scaduto senza esecuzione (0 su 41 quote, stato «expired»): il demo
+        # di Alpaca non simula bene l'asta di chiusura. Si manda un ordine a mercato valido per il giorno, nella stessa finestra di
+        # 20-12 minuti prima della chiusura: si esegue subito al prezzo di quel momento.
+        corpo = {"symbol": simbolo, "qty": str(quantita), "side": lato, "type": "market", "time_in_force": "day",
                  "client_order_id": id_cliente}
         r = self._http.post(self._cfg["indirizzo"] + "/v2/orders", json=corpo, timeout=ATTESA_S, allow_redirects=False)
         if r.status_code not in (200, 201):

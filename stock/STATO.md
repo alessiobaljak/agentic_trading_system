@@ -113,3 +113,16 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 * Correzione: fine della richiesta = ieri; un giro senza decisione non cancella più l'allarme. Revisione APPROVE
   (`revisioni/2026-12-16-barre-spy-allarmi.md`), 25 test. Da installare dal proprietario (due file: strategia_vix.py e servizio_azioni.py).
 * Bassi del revisore da fare: test del 403 delle barre senza ordine; allarme vecchio quando la regola è spenta.
+
+## Correzione del 16 dicembre: cosa è successo davvero il 14 e il 15 dicembre, e terza correzione
+* **Il 14 dicembre un ordine è partito** (pagina degli ordini del conto demo, vista dal proprietario): SPY a mercato all'asta di chiusura
+  («cls»), 41 quote, alle 15:40:55 di New York, stato «expired», 0 eseguite. La sezione sopra («nessun ordine il 14 dicembre», causa la
+  fonte del VIX) era sbagliata: la fonte del VIX era stata provata da questa macchina, non dal server. Il 15 dicembre nessun ordine per il
+  403 delle barre (corretto la mattina del 16).
+* Causa probabile del «expired»: sul conto demo di Alpaca gli ordini «cls» scadono o si eseguono in parte (forum di Alpaca, discussione
+  19155). Correzione: ordine a mercato valido per il giorno («day»), stessa finestra di 20-12 minuti prima della chiusura. Revisione
+  APPROVE (`revisioni/2026-12-16-ordine-day.md`), 25 test.
+* Scarto atteso dalla prova 34: nei giorni di cambio (circa 18 l'anno) il demo prende il prezzo di 12-20 minuti prima della chiusura invece
+  della chiusura; in media vicino a zero (stima del revisore, non misurata).
+* Da fare (Medio del revisore): rileggere l'esito dell'ordine e dare un allarme se, con il segnale acceso, la posizione è sotto il 90%
+  delle quote (esecuzione parziale). Bassi: testi che parlano ancora di «cls» in strategia_vix.py e README.
