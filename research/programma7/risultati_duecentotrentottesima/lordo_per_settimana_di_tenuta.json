@@ -1,0 +1,64 @@
+{
+ "A": {
+  "1": {
+   "lordo_prezzo_sett": 0.00821575934083807,
+   "funding_incassato_sett": 0.003997396699001177,
+   "n": 208,
+   "F5_stesse_settimane_lordo": 0.009093181329541547,
+   "F5_stesse_settimane_funding_incassato": 0.003919035107859574
+  },
+  "2": {
+   "lordo_prezzo_sett": 0.004154432503271587,
+   "funding_incassato_sett": 0.0029711556174375235,
+   "n": 207,
+   "F5_stesse_settimane_lordo": 0.008499870570107395,
+   "F5_stesse_settimane_funding_incassato": 0.0038920285324743373
+  }
+ },
+ "B": {
+  "1": {
+   "lordo_prezzo_sett": 0.0066628192787552675,
+   "funding_incassato_sett": 0.0037657743431774135,
+   "n": 208,
+   "F5_stesse_settimane_lordo": 0.009093181329541547,
+   "F5_stesse_settimane_funding_incassato": 0.003919035107859574
+  },
+  "2": {
+   "lordo_prezzo_sett": 0.002671143922806901,
+   "funding_incassato_sett": 0.0028984875623678428,
+   "n": 207,
+   "F5_stesse_settimane_lordo": 0.008499870570107395,
+   "F5_stesse_settimane_funding_incassato": 0.0038920285324743373
+  }
+ },
+ "C": {
+  "1": {
+   "lordo_prezzo_sett": 0.005673405923730127,
+   "funding_incassato_sett": 0.003505884468197579,
+   "n": 208,
+   "F5_stesse_settimane_lordo": 0.009093181329541549,
+   "F5_stesse_settimane_funding_incassato": 0.003919035107859574
+  },
+  "2": {
+   "lordo_prezzo_sett": -0.0011624651575526535,
+   "funding_incassato_sett": 0.0028098494574815163,
+   "n": 207,
+   "F5_stesse_settimane_lordo": 0.008499870570107397,
+   "F5_stesse_settimane_funding_incassato": 0.0038920285324743373
+  },
+  "3": {
+   "lordo_prezzo_sett": -0.0012053945369292034,
+   "funding_incassato_sett": 0.002393931509507345,
+   "n": 206,
+   "F5_stesse_settimane_lordo": 0.008172137807965786,
+   "F5_stesse_settimane_funding_incassato": 0.003883184667332445
+  },
+  "4": {
+   "lordo_prezzo_sett": 0.0007891631715062115,
+   "funding_incassato_sett": 0.0021329255026786564,
+   "n": 205,
+   "F5_stesse_settimane_lordo": 0.008164278481159058,
+   "F5_stesse_settimane_funding_incassato": 0.003866857646535689
+  }
+ }
+}
