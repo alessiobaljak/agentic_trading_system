@@ -616,6 +616,12 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
   disponibili sul demo; 34 variazioni sotto il minimo (8,3% del conto); scarto delle posizioni 8,5%, nessuna moneta oltre il 2%; nessun
   errore nel registro. Esposizione lorda paper 300%, demo 269,8%. **Dal 9 novembre (37 giorni) demo +7,32%, paper +5,06%**. Equity: demo
   1.068,03 (−2,4% in un giorno), G1 nel paper 10.994,17, F5 12.318,90 (−1,9%). Voce 14: nessun «sì».
+* **16 dicembre 2026, 04:27 UTC, voce 8** (`ops/results/0835`, `0836`): 9 ordini, tutti a limite, 0 rifiutati; 5 monete non disponibili
+  sul demo (ELSA, EVAA, LIT, MMT, PIEVERSE: 20,8% del peso del paper); 44 variazioni sotto il minimo (10,5% del conto); scarto delle
+  posizioni 10,6%, nessuna moneta oltre il 2%. Un errore di collegamento con il demo il 15 dicembre dalle 16:46 alle 16:52 UTC (protezioni,
+  tempo scaduto verso demo-fapi.binance.com), poi passato da solo. Esposizione lorda paper 300%, demo 275,2%. **Dal 9 novembre (38 giorni)
+  demo +8,22%, paper +5,16%**. Equity: demo 1.077,02 (+1,04% nel giorno), G1 nel paper 11.004,85, F5 12.242,05 (−0,6%). Voce 14: HYPE «sì»
+  (Bitwise chiede un prodotto quotato in Italia).
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,
