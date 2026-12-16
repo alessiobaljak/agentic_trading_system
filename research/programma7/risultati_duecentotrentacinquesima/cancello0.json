@@ -1,0 +1,153 @@
+{
+ "dati": {
+  "b_ore_con_q_fuori_0_1_o_quantita_negative": {},
+  "c_q_media_feb2021_24_28": {
+   "tBTCUSD": 0.05338167905123763,
+   "tETHUSD": 0.3253010239085909
+  },
+  "c_passato": true,
+  "primo_lunedi": "2021-05-31",
+  "ultimo_lunedi": "2024-12-23",
+  "settimane": 187,
+  "settimane_con_Z_mancante": 0,
+  "tBTCUSD_settimane_senza_z": 0,
+  "tBTCUSD_min_giorni_validi_su_90": 90,
+  "tBTCUSD_max_ore_mancanti_7g": 7,
+  "tETHUSD_settimane_senza_z": 0,
+  "tETHUSD_min_giorni_validi_su_90": 90,
+  "tETHUSD_max_ore_mancanti_7g": 7,
+  "sensibilita_min12ore_decisioni_diverse": {
+   "A": 0,
+   "B": 0,
+   "C": 0
+  }
+ },
+ "riferimenti": {
+  "F5": {
+   "settimane": 187,
+   "annuo": 0.6834407591638524,
+   "volatilita": 0.38670306373861235,
+   "sharpe": 1.7673528431774115,
+   "discesa_max": -0.3848521160199684,
+   "asimmetria": -0.3150883084674246,
+   "curtosi": 5.081482699154373,
+   "composto_annuo": 0.8316006265062681,
+   "rendimento_composto": 7.8141397618287165,
+   "per_anno": {
+    "2021": 0.7740642504026197,
+    "2022": 0.4965393637106075,
+    "2023": 0.47747276847766973,
+    "2024": 1.0222846024493994
+   },
+   "per_anno_composto": {
+    "2021": 0.5059078686446834,
+    "2022": 0.5720350861968388,
+    "2023": 0.5076436771979915,
+    "2024": 1.4695657000213531
+   },
+   "spese_annue": 0.0456910084853549,
+   "funding_annuo": -0.2746638706124366,
+   "giro_medio": 2.056789274083054,
+   "costo_medio_per_giro": 0.00042720625354034086,
+   "long_annuo": 0.4035477410971643,
+   "short_annuo": 0.27674432606475463,
+   "corr_btc": -0.11684774531191784
+  },
+  "G1": {
+   "settimane": 187,
+   "annuo": 0.33192811374005304,
+   "volatilita": 0.2609390530380431,
+   "sharpe": 1.272052266134576,
+   "discesa_max": -0.28763541333552034,
+   "asimmetria": 0.3364114896967797,
+   "curtosi": 3.299573876853027,
+   "composto_annuo": 0.34667368307285784,
+   "rendimento_composto": 1.916401952753084,
+   "per_anno": {
+    "2021": 0.18928448940867604,
+    "2022": 0.31746508848420213,
+    "2023": 0.07566589459221759,
+    "2024": 0.6876909034182142
+   },
+   "per_anno_composto": {
+    "2021": 0.09784613254021002,
+    "2022": 0.3354463891076984,
+    "2023": 0.04862034897988421,
+    "2024": 0.8969730665017832
+   },
+   "spese_annue": 0.061182753302842674,
+   "funding_annuo": -0.2044660773894545,
+   "giro_medio": 2.603668263421016,
+   "costo_medio_per_giro": 0.00045189758856763976,
+   "long_annuo": 0.2941841896477455,
+   "short_annuo": 0.03277599732735891,
+   "corr_btc": -0.12998016975611687
+  },
+  "tenuto": {
+   "settimane": 187,
+   "annuo": 0.2830655542656602,
+   "volatilita": 0.574710421432159,
+   "sharpe": 0.49253596891504137,
+   "discesa_max": -0.755535115941978,
+   "asimmetria": -0.07259006489240259,
+   "curtosi": 3.3632217879355073,
+   "composto_annuo": 0.12461102084352937,
+   "rendimento_composto": 0.5255001114326989,
+   "per_anno": {
+    "2021": 0.7054622228712597,
+    "2022": -0.8680032330810084,
+    "2023": 0.8216116412387205,
+    "2024": 0.6437748560474683
+   },
+   "per_anno_composto": {
+    "2021": 0.3736513486272719,
+    "2022": -0.6691099412315238,
+    "2023": 1.048519799873576,
+    "2024": 0.6383694505906732
+   },
+   "spese_annue": 0.00026683463124631995,
+   "funding_annuo": 0.08635803368983719,
+   "giro_medio": 0.025560748612978523,
+   "costo_medio_per_giro": 0.00020075449643403194,
+   "long_annuo": 0.2825348935401816,
+   "short_annuo": 0.0,
+   "corr_btc": 0.9344080213274666
+  }
+ },
+ "A": {
+  "settimane": 187,
+  "in_posizione": 33,
+  "quota_in_posizione": 0.17647058823529413,
+  "corr_F5": 0.01794964381185179,
+  "corr_G1": -0.016554282600445325,
+  "corr_Bitcoin_tenuto": 0.3457525984071836,
+  "corr_50_50_tenuti": 0.38834135249768775,
+  "si_ferma": false,
+  "motivi": [],
+  "e_il_bitcoin_con_contanti": false
+ },
+ "B": {
+  "settimane": 187,
+  "in_posizione": 44,
+  "quota_in_posizione": 0.23529411764705882,
+  "corr_F5": 0.0660339126382858,
+  "corr_G1": -0.06400936518366021,
+  "corr_Bitcoin_tenuto": 0.5069201776922607,
+  "corr_50_50_tenuti": 0.5395765630507434,
+  "si_ferma": false,
+  "motivi": [],
+  "e_il_bitcoin_con_contanti": false
+ },
+ "C": {
+  "settimane": 187,
+  "in_posizione": 76,
+  "quota_in_posizione": 0.40641711229946526,
+  "corr_F5": -0.04082647132890597,
+  "corr_G1": -0.09638995128434692,
+  "corr_Bitcoin_tenuto": 0.5596438134909484,
+  "corr_50_50_tenuti": 0.5874487346595456,
+  "si_ferma": false,
+  "motivi": [],
+  "e_il_bitcoin_con_contanti": false
+ }
+}

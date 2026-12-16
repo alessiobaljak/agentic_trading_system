@@ -395,6 +395,10 @@ def serie_programma7() -> dict:
         f = p7 / "risultati_duecentotrentaquattresima" / f"settimane_{v}.csv.gz"  # sviluppo 2021-2024; F5, F5 ristretta e G1 no)
         if f.exists():
             out[f"234 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B", "C"):                                          # 235: i corti di Bitfinex su Bitcoin ed Ether (16 dicembre;
+        f = p7 / "risultati_duecentotrentacinquesima" / f"settimane_{v}.csv.gz"  # sviluppo 2021-2024; F5, G1 e il tenuto no)
+        if f.exists():
+            out[f"235 {v}"] = pd.read_csv(f, index_col=0)["netto"]
     for v in ("A", "B", "C"):                                          # 222: l'illusione del prezzo basso (13 dicembre; sviluppo fino al
         f = p7 / "risultati_duecentoventiduesima" / f"settimane_{v}.csv.gz"  # 2024; i riferimenti non contano)
         if f.exists():
