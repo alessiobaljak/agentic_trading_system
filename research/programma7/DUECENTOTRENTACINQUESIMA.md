@@ -47,3 +47,7 @@ Atteso (stima mia): +100 / 0,05 / circa 5.
 F5 di confronto: dal suo motore sugli stessi giorni, o dal file `programma6/risultati_controllo_parita/settimane_F5.csv.gz`; mai
 `programma6/risultati_ventiquattresima/settimane_F5.csv.gz` (senza la correzione del funding del 23 ottobre, voce P44 del backlog). I dati di
 Bitfinex si scaricano solo fino al 31 dicembre 2024 per il calcolo (periodo chiuso, `research/VAULT.md`).
+
+## Chiuso prima del calcolo (16 dicembre 2026, sessione principale, prima di ogni rendimento)
+Il controllo di dati dell'Ether (quota dei corti fra 1% e 20%) vale **fra 1% e 50%**, come nella prova 234 (Ether 32,6% nel febbraio
+2021 su Bitfinex: dato coerente, soglia scritta a memoria). Il pavimento 0,0001 si legge come nella 234 (esclusione).

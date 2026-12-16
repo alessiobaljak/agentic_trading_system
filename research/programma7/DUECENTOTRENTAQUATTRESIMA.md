@@ -76,3 +76,14 @@ Famiglia nuova «l'interesse allo scoperto di Bitfinex fra le monete», 3 varian
 F5 di confronto: dal suo motore sugli stessi giorni, o dal file `programma6/risultati_controllo_parita/settimane_F5.csv.gz`; mai
 `programma6/risultati_ventiquattresima/settimane_F5.csv.gz` (senza la correzione del funding del 23 ottobre, voce P44 del backlog). I dati di
 Bitfinex si scaricano solo fino al 31 dicembre 2024 per il calcolo (periodo chiuso, `research/VAULT.md`).
+
+## Chiuso prima del calcolo (16 dicembre 2026, sessione principale, dopo i controlli di dati e prima di ogni rendimento)
+* **Controllo (c)**: l'intervallo 1%-20% per l'Ether era scritto a memoria; il dato di Bitfinex è coerente (Bitcoin 5,1%, come atteso;
+  Ether 32,6% nel febbraio 2021, 37,1% a marzo: i corti a margine sull'Ether erano molto più grandi). Il controllo serve a trovare errori di
+  unità, non a giudicare il valore: per l'Ether vale **fra 1% e 50%**; per il Bitcoin resta fra 1% e 20%. Passa.
+* Pavimento 0,0001: si esclude la moneta nel lunedì se q7 o q28 è sotto 0,0001 (la condizione di validità scritta per prima).
+* Cancello 0, «solo le monete in comune con F5»: le liste come sarebbero scambiate, contando solo i membri nell'universo di F5 (almeno 10
+  in comune); la lettura con le liste rifatte nelle sole monete in comune resta accanto, solo da mostrare.
+* «Valida» richiede anche il perpetuo di Binance con apertura, chiusura precedente e volatilità a 30 giorni (come F5).
+* F5 di confronto al 300% (pesi ×1,5, tetto del 90% per moneta, spese a limite) come nelle prove 231-233.
+* La storia dei corti comincia il 22 febbraio 2021 (non il 24); il primo lunedì operativo è il 29 marzo 2021.
