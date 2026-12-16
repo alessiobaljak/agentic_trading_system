@@ -1,0 +1,28 @@
+# Prova 75: verifica delle regole (scritta PRIMA di ogni rendimento, 16 dicembre 2026)
+
+Regole: `REGOLE.md` (commit 36342fc indicato dalla sessione principale; non ho potuto controllarlo con la storia di git: il controllo delle aree la blocca).
+Fatti solo lo scarico (`scarica.py`, curl) e i controlli dei dati: nessun rendimento di strategia calcolato prima di questo file.
+
+## Dati (nessun rendimento)
+* FRED con curl, risposta 200: DFF 6.940 righe (1/1/2006-31/12/2024, nessun valore mancante), DTB3 4.956, DGS10 4.956 (come nelle regole). File in `dati/p75/`.
+* IEF da Yahoo («Mozilla/5.0», risposta 200): 4.781 righe dal 3/1/2006 (le regole dicono 4.529 dal 3/1/2007: ho chiesto un anno in piu', dal 2007 ne restano 4.529). `period2` = 1/1/2025 00:00 UTC, cosi' c'e' il 31/12/2024; ogni riga dopo viene tolta da `vault.taglia`.
+* SPY da `dati/SPY.csv`, 4.781 giorni 2006-2024, nessun buco, stessi giorni di IEF. Calendario della prova = giorni di SPY.
+
+## Ambiguita' e come le ho chiuse (nessuna guarda un rendimento)
+1. **Finestre di D(L)** al giorno di decisione `t` (indice `i` nel calendario): media di DFF sui giorni `i-21 ... i-1` (21 giorni che finiscono a `t-1`) meno media sui giorni `i-1-L-20 ... i-1-L` (21 giorni che finiscono `L` giorni prima di `t-1`). Il valore di `t` non si usa. DFF e' giornaliero (anche weekend): per ogni giorno di borsa si prende il valore con quella data.
+2. **Soglia**: rialzo se `D > +0,10` (stretto, con arrotondamento a 10 decimali); `D = +0,10` e' «non rialzo». Variante 3: tagli se `D <= -0,25`, rialzi se `D > +0,25`.
+3. **Ordine**: segnale all'ultimo giorno di borsa del mese `t` (con il solo DFF fino a `t-1`); ordine all'apertura del primo giorno di borsa dopo `t`. La notte prima si tiene la quota vecchia, dall'apertura la nuova.
+4. **Rendimento del giorno**: parte notturna (chiusura prima -> apertura) con la quota vecchia, parte di giornata (apertura -> chiusura) con la quota nuova, su prezzi aggiustati (aperture aggiustate = Open x AdjClose/Close). Dividendi dentro i prezzi aggiustati.
+5. **Contanti e prestito**: i contanti rendono DTB3 del giorno di borsa prima /252 (`contanti_giornalieri`) sulla quota non investita a fine giornata (quota nuova). Sopra 100% (variante 3) si paga (DFF del giorno prima + 1,0%)/252 sulla parte sopra 1; sotto 100% la parte non investita rende DTB3. Nel regime «rialzo» a contanti pieni la serie e' uguale ai contanti: oltre i contanti 0, meno i costi del cambio.
+6. **Costi**: 0,05% commissione + 0,02% scarto = 0,07% del valore scambiato per lato, sul valore |quota nuova - quota vecchia| di SPY (e, variante 4, anche sulla gamba IEF, stessi costi: le regole non dicono nulla di IEF, scelgo gli stessi). Tolti dal rendimento del giorno dell'ordine. Le quote sono obiettivi giornalieri: nessun costo per la deriva dei pesi fra un ordine e l'altro (conta solo per la variante 3 e 5).
+7. **Variante 4**: nel regime «rialzo» quota 1 di IEF (stessi giorni, stessa regola dell'ordine) al posto dei contanti; IEF con apertura/chiusura aggiustate come lo SPY.
+8. **Variante 5**: quota SPY = (numero di orizzonti 63/126/252 con D <= +0,10) / 3; il resto contanti.
+9. **Variante 6 (placebo)**: lo stato di regime della variante 1 (D(126) > 0,10) si calcola ogni giorno; alla decisione di fine mese `t` il placebo usa lo stato del giorno `i-252` (la decisione di un anno prima), poi ordine come sempre.
+10. **Partenza**: la prima decisione ammessa e' il primo fine mese in cui tutte le varianti (placebo compreso) hanno i dati; fino ad allora nessun rendimento. Il periodo giudicato e' 2016-01-04 / 2024-12-31 (la quota in vigore il primo giorno e' quella decisa a fine dicembre 2015). Colonna 2008-2015 = tutta la serie dal 2 gennaio 2008.
+11. **Esame**: `esame.esame(x, spy, contanti=...)` con x = rendimento netto giornaliero della variante, SPY = rendimento dei prezzi aggiustati senza costi. Sconto: `conto.sharpe_corretto` con N = 8 (accanto N = 6 e N = 75; N = 8 come scritto, non ricontato con `asticella`: la nota dice «da confermare», la conferma resta alla sessione principale), V = Sharpe delle 6 varianti (oltre i contanti, V simmetrica `v_simmetrica`; se meno di 2 restano, tutte), come nelle prove 60-71. t robusto dell'esame (giorni efficaci dell'esame, senza tetto).
+12. **«Batte lo SPY»**: probabilita' `prob_non_fortuna` con soglia = Sharpe SPY oltre i contanti >= 0,80, **oppure** (Sharpe oltre i contanti sopra quello dello SPY **e** discesa massima almeno 8 punti piu' bassa). Variante 6: controllo, non si giudica.
+13. **Placebo**: probabilita' di battere il placebo = `prob_non_fortuna` con soglia = Sharpe del placebo (variante 6) >= 0,80, per le varianti 1-5.
+14. **Anni negativi**: decide l'esame comune (ogni anno positivo, oltre i contanti, come `esame.py`). Accanto, senza decidere (nota della sessione principale): lettura delle regole «ammessi solo se perde meno dello SPY (2018, 2022)» = anni non positivi in cui il rendimento annuo oltre i contanti e' sopra quello dello SPY.
+15. **Accanto, per mese 2018, 2020-2023** = rendimento composto di ogni mese (netto, non oltre i contanti) piu' lo SPY. Cambi l'anno = numero di ordini con quota diversa. Tenuta media = giorni fra due cambi. Guadagno medio per cambio = rendimento composto della variante meno quello dello SPY fra un cambio e il successivo. Sensibilita' orizzonti 84 e 168 (variante 1 con L = 84 e 168, non giudicata, non registrata fra le varianti).
+16. **Registro**: `varianti.csv` con le 6 varianti (anche se fallite); le sensibilita' sono su `risultati/`.
+17. **Commit**: il codice non e' committato (non committo); nel registro il commit e' quello di HEAD con la nota.

@@ -201,3 +201,7 @@ Sul 2025-2026 (oltre i contanti) la leva dosata dalla volatilità (60) rende men
 giorni agitati è costato più di quanto la leva ha reso. Lo SPY con la gamba di tendenza a 126 giorni (61-V2) fa +26,7% contro +22,7%,
 Sharpe 0,51 contro 0,46: la prima strategia delle azioni che regge sul periodo chiuso, ma con un margine piccolo e una variante scelta
 dopo aver visto il 2016-2024; tutte hanno perso più dello SPY nell'aprile 2025. Si segue in avanti nel paper (`paper/`).
+
+* **16 dicembre 2026, prova 75 (SPY secondo la direzione dei tassi della Fed: rialzo = contanti; 6 varianti, 2016-2024 oltre i contanti)**: nessuna passa (non promettente).
+  La migliore (orizzonte 63 giorni) fa Sharpe 0,66 contro 0,73 dello SPY, 8,7% l'anno oltre i contanti contro 12,2%, t robusto 2,20, probabilità di battere lo SPY 0,40, solo il 2022 negativo (−4,3% contro −18,2% dello SPY). La base (126 giorni): Sharpe 0,55, 2018, 2022 e 2023 non positivi (fuori mercato tutto il 2018 e il 2023: salva 4,6 punti nel 2018 e ne perde 26 nel 2023).
+  Lezione: la direzione dei tassi evita il 2022 ma costa i rialzi lunghi; ogni cambio costa in media 2-9 punti contro lo SPY; il placebo sfasato di un anno rende quasi come la regola (Sharpe 0,48 contro 0,55) e nel 2008-2015 la regola non evita il 2008. Da non riprovare con altre soglie sullo stesso dato.
