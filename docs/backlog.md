@@ -1040,6 +1040,13 @@ scrivono con e senza le serie a incasso quasi fisso.
 * Medi: C361 (prelievo di tutto il saldo: divisione per zero), C362 (massimo abbassato perso se la scrittura su Firebase si perde), C363
   (ripresa dello stato prima del pulsante), C364 (una chiamata a Firebase prima delle chiusure dello stop), C365 (un prelievo vicino allo stop
   chiude tutto: decisione del proprietario), C366 (copia dello stato su Firebase usata senza controlli, sotto il 54 ii). Bassi C367-C370.
+* **16 dicembre**: corretti C360 (Alto), C361, C362, C364, C368 (prima parte), C363 e C366 in parte; revisione APPROVE per il commit
+  (`reviews/reports/2026-12-16-conto-vero-correzioni.md`). Nuovi Medi: **C371** (copia con campi non controllati: `_aggiorna_redditi`
+  solleva a ogni giro prima del pulsante e dello stop; un errore non di Binance nella ripresa deve valere il fermo dello stato perso),
+  **C373** (ripresa da una copia con un ribilancio in corso: annullata anche la gamba di copertura; rifare la decisione dal file della
+  strategia). Bassi: C372 (risposta malformata di Binance alla ripresa → fermo), C374 (disco pieno + pulsante + riavvio: il fermo si
+  perde), C375 (prelievo di tutto con posizioni aperte: lo stop scatta solo a −86%), C376 (buchi nei test: mutazioni P4, P5, P9, P14, N1,
+  N3). Decisioni per il proprietario: C365, conto riacceso a metà settimana, C367, C373, C375 (proposte nel rapporto).
 * Perché non subito: il commit del 15 dicembre è approvato; questi punti vanno chiusi in un gruppo prima dell'accensione di gennaio.
 
 ### P42. Dati gratuiti da cominciare a salvare oggi, perché il passato non si compra (strategy-scout, 13 dicembre 2026, `research/programma7/bozze/idee_2026-12-13_giro0817.md`)

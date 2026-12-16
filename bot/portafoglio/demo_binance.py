@@ -310,9 +310,14 @@ def livello_di_stop(st: dict, stop: float = STOP_CONTO, pavimento: float = PAVIM
 
 
 def motivo_dello_stop(st: dict, equity: float, stop: float = STOP_CONTO, pavimento: float = PAVIMENTO_RIPARTI) -> str:
-    if (1 - stop) * float(st["massimo"]) >= _pavimento(st, pavimento):
-        return f"stop sul conto: {100 * (equity / st['massimo'] - 1):.1f}% dal massimo"
-    return f"stop sul conto: {100 * (equity / float(st['capitale_iniziale']) - 1):.1f}% dal capitale di partenza della fase"
+    """Il motivo del fermo dello stop; mai una divisione per zero (revisione del 15 dicembre 2026, C361: un massimo o un capitale di
+    partenza a zero facevano cadere le protezioni a ogni giro)."""
+    massimo, iniziale = float(st["massimo"]), float(st.get("capitale_iniziale") or 0)
+    rif, dove = (massimo, "dal massimo") if (1 - stop) * massimo >= _pavimento(st, pavimento) else (
+        iniziale, "dal capitale di partenza della fase")
+    if not rif > 0:
+        return f"stop sul conto: il conto vale {equity:,.2f} USDT, con il riferimento {dove} a zero"
+    return f"stop sul conto: {100 * (equity / rif - 1):.1f}% {dove}"
 
 
 def con_tetto(q: float, massimo: float, passo: float) -> float:
@@ -711,6 +716,11 @@ class DemoG1:
         self._avviato = False                       # il log d'avvio (problema 22)
         self._valore_vero: Optional[float] = None   # il valore vero del conto all'ultima lettura (problema 41)
         self._saldo_usdt: Optional[float] = None    # il saldo del portafoglio in USDT all'ultima lettura (`saldo_usdt`)
+        # C360 (revisione del 15 dicembre 2026): lo stato che il file non ha preso (disco pieno) resta qui, e `carica` dà questo, finché
+        # un salvataggio non riesce; l'ora dell'allarme `stato_non_salvato` acceso, e l'ora del giro in corso
+        self._non_salvato: Optional[str] = None
+        self._file_in_errore: Optional[float] = None
+        self._ora_del_giro: Optional[float] = None
 
     # ---- stato ----
     def _livello_di_stop(self, st: dict) -> float:
@@ -1042,21 +1052,83 @@ class DemoG1:
         return self._cliente
 
     def carica(self) -> dict:
+        if self._non_salvato is not None:              # C360: il file è più vecchio dello stato in memoria (un salvataggio fallito)
+            try:
+                return json.loads(self._non_salvato)
+            except ValueError:
+                pass
         try:
             return json.loads(self.file_stato.read_text(encoding="utf-8"))
         except Exception:  # noqa: BLE001
             return {}
 
     def salva(self, st: dict) -> None:
-        self.file_stato.parent.mkdir(parents=True, exist_ok=True)
-        tmp = self.file_stato.with_suffix(".tmp")
-        tmp.write_text(json.dumps(st, ensure_ascii=False), encoding="utf-8")
-        tmp.replace(self.file_stato)
+        """Il file di stato, scritto per intero e poi sostituito. C360 (revisione del 15 dicembre 2026): se il file non si scrive (disco
+        pieno, permessi), lo stato resta in memoria (`carica` dà quello) finché un salvataggio non riesce, con l'errore nel log e
+        l'allarme `stato_non_salvato`; l'errore risale (il giro non manda ordini nuovi finché il file non si scrive), ma le chiusure
+        non lo aspettano (`_salva_senza_fermare`)."""
+        testo = json.dumps(st, ensure_ascii=False)
+        try:
+            self.file_stato.parent.mkdir(parents=True, exist_ok=True)
+            tmp = self.file_stato.with_suffix(".tmp")
+            tmp.write_text(testo, encoding="utf-8")
+            tmp.replace(self.file_stato)
+        except Exception as exc:  # noqa: BLE001
+            self._non_salvato = testo
+            self._allarme_del_file(exc)
+            raise
+        self._non_salvato = None
+        if self._file_in_errore is not None or "stato_non_salvato" in self._accesi:
+            self._allarme_del_file(None)
+
+    def _salva_senza_fermare(self, st: dict) -> None:
+        """C360: il salvataggio prima delle chiusure (e accanto, nel fermo): un file che non si scrive non le ferma; lo stato resta in
+        memoria e l'allarme lo scrive `salva`; si riprova a salvare al giro dopo."""
+        try:
+            self.salva(st)
+        except Exception as exc:  # noqa: BLE001
+            print(f"[{self.NOME}] stato non salvato su file ({senza_firma(exc)[:150]}): resta in memoria, le chiusure partono lo stesso")
+
+    def _allarme_del_file(self, exc: Optional[BaseException]) -> None:
+        """C360: l'allarme `stato_non_salvato` (scritto diretto su Firebase, come gli errori di fila: lo stato non si salva), al telefono
+        quando si accende; si spegne al primo salvataggio riuscito. Non solleva mai."""
+        try:
+            tipo = "stato_non_salvato"
+            if exc is None:
+                self._file_in_errore = None
+                if tipo in self._accesi:
+                    self._accesi.discard(tipo)
+                    self._telefono_di.pop(tipo, None)
+                    self._attesa_telefono.pop(tipo, None)
+                    self._scrivi(f"allarmi/{tipo}", None)
+                    print(f"[{self.NOME}] il file di stato si scrive di nuovo: allarme {tipo} spento")
+                return
+            if self._file_in_errore is not None:
+                return
+            ora = self._ora_del_giro if self._ora_del_giro is not None else time.time()
+            testo = (f"il file di stato {self.file_stato.name} non si scrive ({type(exc).__name__}: {senza_firma(exc)[:150]}): lo stato "
+                     f"resta in memoria, stop, pulsante e chiusure continuano; niente ordini nuovi finché il file non si scrive; si "
+                     f"riprova a ogni giro")
+            self._file_in_errore = ora
+            self._accesi.add(tipo)
+            self._telefono_di.pop(tipo, None)
+            self._attesa_telefono.pop(tipo, None)
+            self._scrivi(f"allarmi/{tipo}", {"ora": ora, "testo": testo})
+            print(f"[{self.NOME}] ALLARME ({tipo}): {testo}")
+            if self._puo_telefonare(tipo, ora):
+                self._telefono(tipo, testo, ora, nodo=("allarmi", tipo))
+        except Exception as exc2:  # noqa: BLE001
+            print(f"[{self.NOME}] allarme del file di stato non scritto ({type(exc2).__name__})")
 
     def _scrivi(self, ramo: str, valore) -> None:
+        """Una scrittura su Firebase. Non solleva mai (C360, revisione del 15 dicembre 2026): come il client vero, che dice False quando
+        la scrittura non arriva; un Firebase che solleva non ferma le chiusure né le protezioni."""
         self._ricorda_scritto(ramo, valore)
         if self.fb is not None:
-            self.fb.set_rtdb(f"/{self.NOME}/{ramo}", valore)
+            try:
+                self.fb.set_rtdb(f"/{self.NOME}/{ramo}", valore)
+            except Exception as exc:  # noqa: BLE001
+                print(f"[{self.NOME}] scrittura di /{self.NOME}/{ramo} su Firebase non riuscita ({type(exc).__name__})")
 
     # ---- il massimo dello stop sul conto, anche su Firebase (revisione del 7 novembre 2026, problema 15) ----
     def _fissa_massimo(self, st: dict, valore: float, now: float, nuova_serie: bool = False) -> None:
@@ -1115,7 +1187,9 @@ class DemoG1:
         ``_da_fermo`` richiude ogni minuto quello che resta finché il conto è vuoto (revisione del 7 novembre 2026, problema 3).
         Il fermo si scrive e si salva PRIMA delle chiusure (revisione dell'8 novembre 2026, problema 40): se Binance limita le
         richieste a metà (``LimiteBinance``) o c'è un altro errore, il demo resta fermo con il tentativo e l'errore segnati, l'errore
-        risale (l'attesa resta) e dopo ``_da_fermo`` richiude quello che manca."""
+        risale (l'attesa resta) e dopo ``_da_fermo`` richiude quello che manca. C360 (revisione del 15 dicembre 2026): un file che non
+        si scrive (disco pieno) o un Firebase che sbaglia non fermano le chiusure: il fermo resta in memoria (`salva`, `carica`), l'errore
+        va nel log e nell'allarme `stato_non_salvato`, e il salvataggio si riprova al giro dopo."""
         ultime = set(st.get("obiettivi") or {}) | {o.get("simbolo") for o in (st.get("ordini") or {}).get("lista") or []}
         st.pop("ordini", None)
         self._allarme(st, now, "ordini", None)        # gli ordini bloccati li toglie questa chiusura (problema 46)
@@ -1124,7 +1198,7 @@ class DemoG1:
         st["fermo"] = fermo
         fermo["riparti_pulito"] = self._pulisci_riparti(st)
         self._scrivi("fermo", fermo)
-        self.salva(st)
+        self._salva_senza_fermare(st)
         # salute-6: il fermo (lo stop sul conto o il pulsante) al telefono, dopo le chiusure: l'avviso non le fa aspettare. Sempre, senza
         # il limite di uno all'ora (220); `telefono` nel fermo solo quando Telegram l'ha accettato (211, `_esiti_del_telefono`)
         tipo_telefono = "stop" if str(motivo).startswith("stop sul conto") else "fermo"
@@ -1135,7 +1209,7 @@ class DemoG1:
             fermo["tentativi"], fermo["chiuse"] = 1, len(getattr(exc, "chiuse", []))
             fermo["errori"] = list(getattr(exc, "errori", [])) or [{"simbolo": "*", "errore": senza_firma(exc)[:200]}]
             self._scrivi("fermo", fermo)
-            self.salva(st)
+            self._salva_senza_fermare(st)              # C360: l'errore che risale è quello delle chiusure, non quello del file
             interrotta = senza_firma(exc)[:150]
             print(f"[{self.NOME}] CHIUDI TUTTO interrotto ({motivo}): fermo segnato, si richiude dopo: {interrotta}")
             self._telefono(tipo_telefono, f"fermo: {motivo}; chiusura interrotta ({interrotta}): si richiude ogni minuto "
@@ -1153,6 +1227,7 @@ class DemoG1:
     # ---- il giro ----
     def tick(self, now: float) -> None:
         """Il giro di ogni minuto (`_giro`); prima e dopo, gli esiti degli avvisi al telefono già finiti (problema 211)."""
+        self._ora_del_giro = now
         self._esiti_del_telefono()
         try:
             self._giro(now)
@@ -1399,7 +1474,10 @@ class DemoG1:
             if not st.get("fermo"):
                 st = self.chiudi_tutto(c, st, now, "pulsante della dashboard" if da_dashboard else "comando chiudi tutto")
             if da_dashboard:
-                self.fb.set_rtdb(self.COMANDO_CHIUDI, False)
+                try:                                   # C360: un Firebase che sbaglia non salta le chiusure del fermo qui sotto
+                    self.fb.set_rtdb(self.COMANDO_CHIUDI, False)
+                except Exception as exc:  # noqa: BLE001
+                    print(f"[{self.NOME}] pulsante non rimesso a falso su Firebase ({type(exc).__name__}): si riprova al giro dopo")
         if st.get("fermo"):
             return self._da_fermo(c, st, now)
         self._allarme(st, now, "riparti", None)       # acceso: l'allarme del «riparti» rifiutato non vale più (problema 46)
@@ -1463,7 +1541,7 @@ class DemoG1:
             fermo["errori"] = [{"simbolo": "*", "errore": f"limiti di Binance: {senza_firma(exc)[:150]}"}]
             self._allarme_del_fermo(fermo, now, "il conto non si legge (Binance limita le richieste)", [])
             self._scrivi("fermo", fermo)
-            self.salva(st)
+            self._salva_senza_fermare(st)              # C360: risale il limite di Binance, non l'errore del file
             raise
         if posizioni or aperti or aperti is None:     # anche gli ordini rimasti aperti senza posizioni (problema 31)
             fermo["tentativi"] = int(fermo.get("tentativi", 0)) + 1
@@ -1478,7 +1556,7 @@ class DemoG1:
                                     sorted(posizioni))
             self._scrivi("fermo", fermo)
             if limite is not None:
-                self.salva(st)
+                self._salva_senza_fermare(st)
                 raise limite
         elif not fermo.get("vuoto"):
             fermo["vuoto"] = now

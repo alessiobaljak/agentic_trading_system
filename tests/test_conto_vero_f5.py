@@ -324,7 +324,8 @@ def test_prelievo_piccolo_capitale_massimo_e_pavimento_scendono_della_stessa_cif
     """Il proprietario, 13 dicembre 2026 (punto 6): il conto sale a 1.300 e scende a 900 (stop a 845); il proprietario preleva 10 USDT.
     Appena il prelievo si vede (tre letture e la riga del movimento), senza chiudere niente e senza aspettare il lunedì: capitale 890,
     massimo dello stop 1.290 e capitale di partenza 990 (meno 10, non in proporzione come dal 3 dicembre: 1.285,6 e 988,9), stop a
-    838,5, stessa serie del massimo. Il lunedì un ribilancio normale, niente fase nuova."""
+    838,5, una serie nuova del massimo (C362, revisione del 15 dicembre 2026: prima la stessa serie, e una scrittura persa riportava al
+    riavvio il massimo di prima del prelievo). Il lunedì un ribilancio normale, niente fase nuova."""
     d, fb, finto = _sale_a_1300_e_scende_a_900(tmp_path, monkeypatch)
     dal = d.carica()["massimo_dal"]
     t3 = _giorno(M1 + 5, 10)
@@ -336,9 +337,9 @@ def test_prelievo_piccolo_capitale_massimo_e_pavimento_scendono_della_stessa_cif
     st = d.carica()
     assert not {"prelievo", "saldo_sotto", "capitale_in_attesa", "fase_nuova"} & set(st) and _post(finto)[n:] == []
     assert st["conto_ridotto"]["capitale"] == 890.0 and st["conto_ridotto"]["prelievi"] == [{"ora": t3 + 120, "usdt": 10.0}]
-    assert abs(float(st["massimo"]) - 1290.0) < 1e-6 and st["massimo_dal"] == dal
+    assert abs(float(st["massimo"]) - 1290.0) < 1e-6 and st["massimo_dal"] == t3 + 120 != dal
     assert abs(float(st["capitale_iniziale"]) - 990.0) < 1e-6
-    assert abs(fb.get_rtdb("/conto_vero/massimo")["valore"] - 1290.0) < 0.01 and fb.get_rtdb("/conto_vero/massimo")["dal"] == dal
+    assert abs(fb.get_rtdb("/conto_vero/massimo")["valore"] - 1290.0) < 0.01 and fb.get_rtdb("/conto_vero/massimo")["dal"] == t3 + 120
     d.tick(t3 + 3700)
     assert abs(fb.get_rtdb("/conto_vero/stato")["stop_a"] - 0.65 * 1290.0) < 0.01
     dal_fase = fb.get_rtdb("/conto_vero/conto_ridotto")["dal"]

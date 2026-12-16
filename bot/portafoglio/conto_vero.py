@@ -501,6 +501,13 @@ class ContoVeroG1(demo.DemoG1):
         return self._cliente
 
     def tick(self, now: float) -> None:
+        self._ora_del_giro = now
+        try:
+            self._giro_del_conto_vero(now)
+        finally:                                       # C364: la copia dello stato una volta per giro, dopo le chiusure
+            self._copia_su_firebase()
+
+    def _giro_del_conto_vero(self, now: float) -> None:
         self._esiti_del_telefono()                     # problema 211: anche da spento, quando il giro del demo qui sotto non parte
         self._controlla_versione(now)                  # anche da spento: la dashboard mostra la versione prima dell'accensione
         motivo = self.motivo_spento()
@@ -656,7 +663,11 @@ class ContoVeroG1(demo.DemoG1):
             valore = {**valore, "capitale_della_fase": self._info_capitale}   # 28 novembre 2026: saldo letto, tetto, limitato
         if self.fb is None:                            # come il demo (`DemoG1._scrivi`), più l'esito del fermo
             return
-        arrivata = self.fb.set_rtdb(f"/{self.NOME}/{ramo}", valore) is not False
+        try:                                           # C360: un Firebase che solleva vale come una scrittura non arrivata
+            arrivata = self.fb.set_rtdb(f"/{self.NOME}/{ramo}", valore) is not False
+        except Exception as exc:  # noqa: BLE001
+            print(f"[{self.NOME}] scrittura di /{self.NOME}/{ramo} su Firebase non riuscita ({type(exc).__name__})")
+            arrivata = False
         if ramo == "fermo":                            # problema 76: si riscrive a ogni giro finché non arriva
             self._fermo_da_riscrivere = not arrivata
 
@@ -722,22 +733,27 @@ class ContoVeroG1(demo.DemoG1):
     # ---- lo stato non si perde (il proprietario, 13 dicembre 2026, punto 9) ----
     def salva(self, st: dict) -> None:
         """Come il demo (il file locale, scritto per intero e poi sostituito); in più, dopo l'accensione (``acceso_dal`` o ``fermo``
-        nello stato), lo stato resta in memoria e va su Firebase in `/conto_vero/stato_copia` (``{ora, stato}``, lo stato come testo
-        JSON: Firebase non accetta tutte le chiavi dello stato e perde liste e oggetti vuoti), quando cambia e finché la scrittura non
-        arriva. Prima dell'accensione niente copia: così uno stato perso e non ancora ripreso (quasi vuoto) non cancella la copia
-        buona. Un errore di Firebase non ferma niente."""
-        super().salva(st)
-        if not (st.get("acceso_dal") or st.get("fermo")):
-            return
-        testo = json.dumps(st, ensure_ascii=False, sort_keys=True)
-        self._in_memoria = testo
-        if self.fb is None or testo == self._copia_scritta:
+        nello stato), lo stato resta in memoria (anche quando il file non si scrive, C360) e alla fine del giro va su Firebase in
+        `/conto_vero/stato_copia` (`_copia_su_firebase`). Prima dell'accensione niente copia: così uno stato perso e non ancora ripreso
+        (quasi vuoto) non cancella la copia buona."""
+        try:
+            super().salva(st)
+        finally:
+            if st.get("acceso_dal") or st.get("fermo"):
+                self._in_memoria = json.dumps(st, ensure_ascii=False, sort_keys=True)
+
+    def _copia_su_firebase(self) -> None:
+        """La copia dello stato (``{ora, stato}``, lo stato come testo JSON: Firebase non accetta tutte le chiavi dello stato e perde liste
+        e oggetti vuoti), quando cambia e finché la scrittura non arriva. C364 (revisione del 15 dicembre 2026): una volta per giro, alla
+        fine di `tick`, dopo le chiusure (prima era a ogni salvataggio, anche prima delle chiusure dello stop). Non solleva mai."""
+        testo = self._in_memoria
+        if self.fb is None or testo is None or testo == self._copia_scritta:
             return
         try:
             if self.fb.set_rtdb(f"/{self.NOME}/{RAMO_COPIA}", {"ora": self.orologio(), "stato": testo}) is not False:
                 self._copia_scritta = testo
-        except Exception:  # noqa: BLE001
-            pass
+        except Exception as exc:  # noqa: BLE001
+            print(f"[{self.NOME}] copia dello stato su Firebase non scritta ({type(exc).__name__}): si riprova al giro dopo")
 
     @staticmethod
     def _stato_da_testo(testo) -> Optional[dict]:
@@ -774,6 +790,38 @@ class ContoVeroG1(demo.DemoG1):
                 st.pop("stato_da_riprendere", None)
             return st
         nome = f"{self.file_stato.name} {'illeggibile' if illeggibile else 'mancante'}"
+        # C363 (revisione del 15 dicembre 2026): la ripresa gira prima del pulsante e dello stop; se non riesce per un dato che non va
+        # (la copia malformata, la riga USDT del saldo che manca o a zero) vale il fermo dello stato perso di prima (problema 57: fermo,
+        # chiusure fino al conto vuoto, «riparti» in due passi), che non ha bisogno né di Binance né della copia. Binance che limita,
+        # rifiuta o non risponde: si riprova al giro dopo (lì nemmeno le chiusure potrebbero partire)
+        try:
+            return self._riprendi_lo_stato(c, st, now, nome, illeggibile, segno_perso, prima)
+        except (demo.LimiteBinance, requests.RequestException, RuntimeError):
+            raise
+        except Exception as exc:  # noqa: BLE001
+            errore = f"{type(exc).__name__}: {demo.senza_firma(exc)[:120]}"
+            print(f"[{self.NOME}] ripresa dello stato perso non riuscita ({errore}): fermo dello stato perso")
+            return self._fermo_dello_stato_perso({}, now, prima, (
+                f"stato del conto vero perso ({nome}) e ripresa non riuscita ({errore}): fermo, chiusure fino al conto vuoto, poi "
+                f"«Riparti» in due passi dalla dashboard"))
+
+    @staticmethod
+    def _controlla_la_copia(st: dict) -> None:
+        """C363: le parti e i numeri della copia su Firebase che il giro usa subito dopo la ripresa; una copia malformata solleva
+        ``ValueError`` (o ``TypeError``, ``KeyError``) e vale il fermo dello stato perso."""
+        for k in ("conto_ridotto", "redditi", "fermo", "allarmi", "obiettivi", "ordini"):
+            if st.get(k) is not None and not isinstance(st[k], dict):
+                raise ValueError(f"copia malformata: «{k}» non è un oggetto")
+        cr = st.get("conto_ridotto")
+        numeri = [st.get("massimo"), st.get("capitale_iniziale"), st.get("ultimo_giorno"), (st.get("redditi") or {}).get("somma")]
+        numeri += [cr["capitale"], cr["valore_vero_all_avvio"]] if cr else []
+        for v in numeri:
+            if v is not None and not math.isfinite(float(v)):
+                raise ValueError("copia malformata: un numero non finito")
+
+    def _riprendi_lo_stato(self, c: ClienteVero, st: dict, now: float, nome: str, illeggibile: bool, segno_perso: Optional[dict],
+                           prima: Optional[dict]) -> dict:
+        """La ripresa dello stato perso di `_stato_perso` (dalla memoria, dalla copia o ricostruito); un errore risale."""
         ripreso, da = self._stato_da_testo(self._in_memoria), "dall'ultimo stato salvato da questo processo"
         if ripreso is None:
             risposto_c, copia = _letto_davvero(self.fb, f"/{self.NOME}/{RAMO_COPIA}")
@@ -801,6 +849,7 @@ class ContoVeroG1(demo.DemoG1):
                         st.pop("stato_da_riprendere", None)
                     return st
                 return self._stato_ricostruito(c, now, nome, prima)
+            self._controlla_la_copia(ripreso)          # C363
             ora_copia = float(copia.get("ora") or 0)
             da = f"dalla copia su Firebase delle {time.strftime('%H:%M UTC del %Y-%m-%d', time.gmtime(ora_copia))}"
             if fermo_fb and (ripreso.get("fermo") or {}).get("ora") != fermo_fb.get("ora"):
@@ -819,11 +868,27 @@ class ContoVeroG1(demo.DemoG1):
             base = float(cr.get("capitale") or 0) + float((ripreso.get("redditi") or {}).get("somma") or 0)
             if base - float(self._saldo_conto()) > max(self.TOLLERANZA_SALDO_MINIMA, self.TOLLERANZA_SALDO * base):
                 segno["attesa_fino"] = now + ATTESA_DOPO_LA_COPIA_S
+        tolti = ""
+        if da.startswith("dalla copia"):
+            # C366 (revisione del 15 dicembre 2026): gli ordini di una copia (vecchia, o scritta da chi ha la chiave di Firebase) non
+            # diventano ordini veri: il ribilancio in corso della copia si toglie (niente resto a mercato verso i suoi obiettivi) e gli
+            # ordini aperti su Binance si annullano (non finiscono eseguiti all'insaputa del bot); gli obiettivi restano solo per il
+            # confronto di ogni ora (il conto vero non ha eventi: nessun ordine parte da loro) e il ribilancio vero li rifà
+            ordini = ripreso.pop("ordini", None)
+            aperti = sorted({o["symbol"] for o in c.chiedi("GET", "/fapi/v1/openOrders", firmata=True) or []})
+            for s in aperti:
+                c.chiedi("DELETE", "/fapi/v1/allOpenOrders", {"symbol": s}, firmata=True)
+            if ordini or aperti:
+                segno["ordini_tolti"] = {"dalla_copia": bool(ordini), "annullati": aperti}
+                tolti = (f"; il ribilancio in corso della copia tolto (niente resto a mercato) e {len(aperti)} monete con ordini aperti "
+                         f"annullati")
+        if ripreso.get("fermo"):                       # C368: la dashboard legge il fermo da Firebase, che può non averlo più
+            self._fermo_da_riscrivere = True
         ripreso["ripreso_dalla_copia"] = segno
         self._allarme(ripreso, now, "stato_perso", f"stato del conto vero perso ({nome}): ripreso {da}; niente chiusure"
                       + (f", niente ordini nuovi per {ATTESA_DOPO_LA_COPIA_S // 60} minuti (il saldo di Binance è sotto il valore "
-                         f"del bot della copia: si rileggono redditi e movimenti)" if "attesa_fino" in segno else ""))
-        self.salva(ripreso)
+                         f"del bot della copia: si rileggono redditi e movimenti)" if "attesa_fino" in segno else "") + tolti)
+        self._salva_senza_fermare(ripreso)            # C363: il disco pieno non diventa il fermo dello stato perso
         print(f"[{self.NOME}] stato perso ({nome}): ripreso {da}")
         return ripreso
 
@@ -845,7 +910,7 @@ class ContoVeroG1(demo.DemoG1):
             pass
         self._scrivi("fermo", st["fermo"])
         self._allarme(st, now, "stato_perso", motivo)
-        self.salva(st)
+        self._salva_senza_fermare(st)                 # C360: prima delle chiusure del fermo (in memoria se il disco è pieno)
         print(f"[{self.NOME}] ALLARME: {motivo}")
         return st
 
@@ -853,13 +918,14 @@ class ContoVeroG1(demo.DemoG1):
         """Il proprietario, 13 dicembre 2026 (punto 9): stato perso, nessuna copia e nessun fermo su Firebase. Niente si chiude: una fase
         dal saldo USDT dei future letto adesso (al massimo il tetto e il file del capitale), con quello come massimo dello stop e capitale
         di partenza (lo stop resta attivo); le posizioni restano; la decisione della strategia nel file si conta come eseguita e la dopo
-        procede normalmente. Allarme `stato_perso`, tolto alla decisione dopo. Saldo non letto: errore, si riprova al giro dopo."""
+        procede normalmente. Allarme `stato_perso`, tolto alla decisione dopo. Saldo USDT che manca o a zero: ``ValueError``, e
+        `_stato_perso` dà il fermo dello stato perso (C363); Binance che non risponde: l'errore risale, si riprova al giro dopo."""
         self._capitale_cr = None                       # il valore vero del conto, non quello di una fase di prima
         self._conto(c)
         saldo = self._saldo_usdt
-        if saldo is None or not saldo > 0:
-            raise RuntimeError(f"stato del conto vero perso e saldo del portafoglio USDT non letto o a zero ({saldo}): lo stato non si "
-                               f"ricostruisce, si riprova al giro dopo")
+        if saldo is None or not saldo > 0:             # C363: un dato che manca, non un errore di Binance: vale il fermo dello stato perso
+            raise ValueError(f"stato del conto vero perso e saldo del portafoglio USDT non letto o a zero ({saldo}): lo stato non si "
+                             f"ricostruisce")
         limite = self.capitale_voluto()
         tetto = min(self.CAPITALE_MASSIMO, limite) if limite is not None else self.CAPITALE_MASSIMO
         capitale = min(float(saldo), tetto)
@@ -883,7 +949,7 @@ class ContoVeroG1(demo.DemoG1):
                  f"di Binance ({capitale:,.2f} USDT) come nuovo massimo e capitale di partenza; le posizioni restano; la decisione di "
                  f"{self.STRATEGIA} dopo procede normalmente")
         self._allarme(st, now, "stato_perso", testo)
-        self.salva(st)
+        self._salva_senza_fermare(st)                 # C363: il disco pieno non diventa il fermo dello stato perso
         print(f"[{self.NOME}] ALLARME: {testo}")
         return st
 
@@ -1001,8 +1067,21 @@ class ContoVeroG1(demo.DemoG1):
         segna aggiunto (``movimenti_aggiunti``, come il versamento). Le quantità restano fino alla decisione dopo. Con il capitale
         nuovo sotto `CAPITALE_MINIMO` resta il segno ``prelievo`` (``sotto_il_minimo``): alla decisione dopo la fase nuova chiude tutto e
         il conto resta vuoto finché non si versa (la regola del minimo)."""
-        r = st.setdefault("redditi", {})
         nuovo = round(base - prelevato, 8)
+        if nuovo <= max(self.TOLLERANZA_SALDO_MINIMA, self.TOLLERANZA_SALDO * base):
+            # C361 (revisione del 15 dicembre 2026): prelevato tutto (o quasi). Il capitale, il massimo e il capitale di partenza non
+            # vanno a zero (lo stop andava in errore a ogni giro e il capitale zero bloccava per sempre anche la fase nuova): vale la
+            # regola di prima del prelievo, il segno ``prelievo`` (``tutto``) e la fase nuova alla decisione dopo, che rilegge il saldo di
+            # Binance (con il saldo a zero niente ordini finché non si versa); un versamento che riporta il saldo al valore del bot
+            # toglie il segno, come sempre
+            if not (st.get("prelievo") or {}).get("tutto"):
+                st["prelievo"] = {"visto": now, "saldo": self._saldo_usdt, "valore_del_bot": round(base, 2), "tutto": True}
+                self._fase_dal_saldo(st, now)
+                print(f"[{self.NOME}] prelievo di {prelevato:,.2f} USDT su {base:,.2f}: resta {nuovo:,.2f}, niente chiuso; capitale, "
+                      f"massimo dello stop e capitale di partenza restano, alla decisione dopo si riparte dal saldo di Binance")
+                self.salva(st)
+            return
+        r = st.setdefault("redditi", {})
         cr["movimenti_aggiunti"] = round(float(cr.get("movimenti_aggiunti") or 0.0) - prelevato, 8)
         cr["redditi_nel_capitale"] = round(float(cr.get("redditi_nel_capitale") or 0.0) + float(r.get("somma") or 0.0), 8)
         cr["capitale"] = nuovo
@@ -1012,9 +1091,9 @@ class ContoVeroG1(demo.DemoG1):
         cr["prelievi"] = (cr.get("prelievi") or []) + [{"ora": now, "usdt": round(prelevato, 2)}]
         r["somma"], self._redditi = 0.0, 0.0
         massimo = max(float(st.get("massimo", base)) - prelevato, 0.0)
-        st["massimo"] = massimo
-        self._scrivi("massimo", {"valore": round(massimo, 2), "dal": st.get("massimo_dal"), "ora": now})
-        self._massimo_scritto = massimo
+        # C362 (revisione del 15 dicembre 2026): una serie nuova del massimo (``massimo_dal`` adesso), così se questa scrittura su
+        # Firebase si perde il massimo di prima del prelievo non torna al riavvio (`_unisci_massimo` prende solo la stessa serie)
+        self._fissa_massimo(st, massimo, now, nuova_serie=True)
         st["capitale_iniziale"] = max(float(st.get("capitale_iniziale") or 0.0) - prelevato, 0.0)
         self._capitale_cr = nuovo
         self._scarto = float(cr["valore_vero_all_avvio"]) - nuovo
@@ -1036,7 +1115,7 @@ class ContoVeroG1(demo.DemoG1):
             # conto: niente ripartenza da sola, serve il «riparti» in due passi del proprietario
             st["fermo"]["pulsante"] = now
             self._scrivi("fermo", st["fermo"])
-            self.salva(st)
+            self._salva_senza_fermare(st)              # C360: prima delle chiusure del fermo, un file che non si scrive non le ferma
             print(f"[{self.NOME}] pulsante premuto da fermo: il conto resta fermo fino al «riparti» del proprietario")
         fermo = dict(st.get("fermo") or {})
         ultimo_prima = int(st.get("ultimo_giorno") or 0)   # C354: la decisione eseguita prima dello stop
@@ -1287,17 +1366,15 @@ class ContoVeroG1(demo.DemoG1):
 
     def _porta_avanti_lo_stop(self, st: dict, cr: dict, vecchi: dict, now: float) -> None:
         """Revisione del 3 dicembre 2026, C287: dopo la fase nuova di un prelievo il massimo dello stop e il capitale di partenza (il
-        pavimento del 65%) restano quelli della fase di prima, e la serie del massimo resta la stessa: un prelievo non sposta lo stop in
-        basso fino al capitale nuovo. Dal 13 dicembre 2026 (il proprietario, punto 6: «abbassa il riferimento dello stop della stessa
-        cifra») scendono del prelevato, non più in proporzione; il prelievo letto nei movimenti vale già prima, appena si vede
+        pavimento del 65%) restano quelli della fase di prima (dal 16 dicembre in una serie nuova del massimo, C362): un prelievo non
+        sposta lo stop in basso fino al capitale nuovo. Dal 13 dicembre 2026 (il proprietario, punto 6: «abbassa il riferimento dello
+        stop della stessa cifra») scendono del prelevato, non più in proporzione; il prelievo letto nei movimenti vale già prima, appena si vede
         (`_applica_prelievo`), e qui il prelevato è quello rimasto (di solito zero: lo stop resta dov'era, la scelta prudente)."""
         cap, prelevato = float(cr["capitale"]), float(vecchi["prelevato"])
         massimo = max(vecchi["massimo"] - prelevato, cap)
-        st["massimo"] = massimo
-        if vecchi.get("massimo_dal") is not None:
-            st["massimo_dal"] = vecchi["massimo_dal"]
-        self._scrivi("massimo", {"valore": round(massimo, 2), "dal": st.get("massimo_dal"), "ora": now})
-        self._massimo_scritto = massimo
+        # C362 (revisione del 15 dicembre 2026): una serie nuova del massimo (prima restava quella della fase di prima): se questa
+        # scrittura su Firebase si perde, al riavvio non torna il massimo di prima del prelievo
+        self._fissa_massimo(st, massimo, now, nuova_serie=True)
         st["capitale_iniziale"] = max(vecchi["capitale_iniziale"] - prelevato, 0.0) if vecchi["capitale_iniziale"] > 0 else cap
         cr["prelievo_portato_avanti"] = {"prelevato": round(prelevato, 2), "massimo": round(massimo, 2),
                                          "capitale_iniziale": round(float(st["capitale_iniziale"]), 2)}
@@ -1383,6 +1460,10 @@ class ContoVeroG1(demo.DemoG1):
                 della_fase.append(f"un prelievo ha portato il capitale della fase ({cap:,.2f} USDT) sotto il minimo di "
                                   f"{self.CAPITALE_MINIMO:,.0f}: alla prossima decisione di {self.STRATEGIA} il bot chiude tutto e il "
                                   f"conto resta vuoto finché il saldo non torna sopra (un versamento)")
+            elif prelievo.get("tutto"):                # C361: prelevato tutto (o quasi)
+                della_fase.append(f"un prelievo ha lasciato nel conto {float(self._saldo_conto()):,.2f} USDT, sotto la tolleranza del "
+                                  f"valore del bot ({base:,.2f}): alla prossima decisione di {self.STRATEGIA} il bot chiude tutto, "
+                                  f"rilegge il saldo di Binance e riparte da zero")
             elif prelievo:
                 della_fase.append(f"il saldo vero del conto ({float(self._saldo_conto()):,.2f} USDT) è sotto il valore del bot "
                                   f"({base:,.2f}) in {self.LETTURE_SALDO_SOTTO} letture di fila senza un prelievo nei movimenti letti: "

@@ -1285,11 +1285,13 @@ def _riavvio(tmp_path, monkeypatch, finto, fb, giorno=GIORNO + 1):
 
 
 def test_9_la_copia_dello_stato_va_su_firebase_dopo_l_accensione_e_quando_cambia(tmp_path, monkeypatch):
-    """La copia (`/conto_vero/stato_copia`: l'ora e lo stato come testo JSON) si scrive a ogni salvataggio dopo l'accensione, uguale
-    al file; non prima (uno stato perso e non ancora ripreso, quasi vuoto, non cancella la copia buona); non di nuovo se lo stato non
-    cambia; di nuovo se la scrittura di prima non è arrivata."""
+    """La copia (`/conto_vero/stato_copia`: l'ora e lo stato come testo JSON) si scrive dopo l'accensione, uguale al file, una volta per
+    giro alla fine del giro (C364, revisione del 15 dicembre 2026: prima a ogni salvataggio, anche prima delle chiusure dello stop); non
+    prima dell'accensione (uno stato perso e non ancora ripreso, quasi vuoto, non cancella la copia buona); non di nuovo se lo stato non
+    cambia; di nuovo al giro dopo se la scrittura di prima non è arrivata."""
     d, fb, finto = _conto(tmp_path, monkeypatch)
     d.salva({"blocco": "prima dell'accensione"})
+    d._copia_su_firebase()
     assert fb.get_rtdb("/conto_vero/stato_copia") is None
     d.tick(MEZZOGIORNO)                                # acceso: la copia è il file
     copia = fb.get_rtdb("/conto_vero/stato_copia")
@@ -1297,15 +1299,19 @@ def test_9_la_copia_dello_stato_va_su_firebase_dopo_l_accensione_e_quando_cambia
     st = d.carica()
     n = fb.scritti.count("/conto_vero/stato_copia")
     d.salva(st)
+    d._copia_su_firebase()
     assert fb.scritti.count("/conto_vero/stato_copia") == n          # lo stesso stato: niente
-    fb.scritture_ferme = True
     st["prova"] = 1
     d.salva(st)
+    assert fb.scritti.count("/conto_vero/stato_copia") == n          # C364: il salvataggio da solo non scrive la copia
+    fb.scritture_ferme = True
+    d._copia_su_firebase()                             # la fine del giro: la scrittura non arriva
     fb.scritture_ferme = False
     assert "prova" not in json.loads(fb.get_rtdb("/conto_vero/stato_copia")["stato"])
-    d.salva(st)                                        # la scrittura di prima non è arrivata: si riscrive
+    d._copia_su_firebase()                             # il giro dopo: si riscrive
     assert json.loads(fb.get_rtdb("/conto_vero/stato_copia")["stato"])["prova"] == 1
     d.salva({"capitale_in_attesa": 1.0})               # uno stato senza accensione non tocca la copia
+    d._copia_su_firebase()
     assert json.loads(fb.get_rtdb("/conto_vero/stato_copia")["stato"])["prova"] == 1
 
 
