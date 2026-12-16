@@ -67,6 +67,10 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   chiave di sola lettura per GitHub, i punti Medi), poi live-path-reviewer. Le prove 223 (F5 neutra) e 224 (le compagne, con 207 A sul periodo
   chiuso) sono no: sul 2025-2026 F5 al 200% +67% l'anno, discesa −17%, nessuno stop (prova 205); al 300% +81%, −39%, uno stop (prova 223).
   Leva 5: lo scout scrive prima le prove sui dati delle iscrizioni del proprietario (Coinalyze, Etherscan).
+* **16 dicembre**: il proprietario chiede perché non si sceglie di volta in volta fra le strategie in corso (G11 meglio di G1 e F5 in 4
+  giorni). Prova 228: ogni lunedì quella andata meglio nelle 4, 13 o 26 settimane prima: **no** (Sharpe 1,61 / 1,86 / 1,68 contro F5 2,09 e
+  le quattro a quote fisse 2,11; la migliore di prima è la migliore dopo il 27-32% delle volte, il caso 25%). Il revisore dice con lo stesso
+  peso cosa regge e cosa no (decisione del proprietario).
 
 ## La tabella, in ordine di guadagno atteso
 
