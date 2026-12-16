@@ -71,6 +71,10 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   giorni). Prova 228: ogni lunedì quella andata meglio nelle 4, 13 o 26 settimane prima: **no** (Sharpe 1,61 / 1,86 / 1,68 contro F5 2,09 e
   le quattro a quote fisse 2,11; la migliore di prima è la migliore dopo il 27-32% delle volte, il caso 25%). Il revisore dice con lo stesso
   peso cosa regge e cosa no (decisione del proprietario).
+  Dopo le 08:17: prove 229 (il selettore ogni giorno, anche sul periodo chiuso: al meglio +133,6% contro F5 +160,9%) e 230 (il gestore di 267
+  strategie: al meglio Sharpe 0,99 contro 1,77) **no**; le quattro in corso a quote fisse sono più regolari di F5 sola. Leva 5 (idee nuove):
+  il funding di Gate contro Binance (231, 232 ferme al primo controllo: era F5 con un altro nome; 233 a parità di Binance, Sharpe al meglio
+  0,24): **famiglia chiusa**. Leva 1: le correzioni del conto vero (C360 e i Medi) dal revisore degli ordini.
 
 ## La tabella, in ordine di guadagno atteso
 
