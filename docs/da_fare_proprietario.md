@@ -17,6 +17,16 @@ Prima che il conto vero possa guadagnare servono queste cose sue, in quest'ordin
 | 6 | Quando la sessione dice che il codice è finale: «Approva questa versione» nella scheda del conto vero | dashboard | 1 minuto | il bot accetta solo il codice approvato da lui |
 | 7 | Scrivere in chat: «accendi il conto vero» | chat | — | l'accensione (interruttore, `DRY_RUN` spento solo per il conto vero, riavvio) |
 
+**16 dicembre: cinque scelte nuove** (revisione `reviews/reports/2026-12-16-conto-vero-correzioni.md`), con la proposta:
+1. **Prelievo vicino allo stop**: oggi un prelievo grande con il conto già in perdita può far scattare lo stop e chiudere tutto. Proposta
+   del revisore: restare così (la sessione aveva proposto l'altra strada: il prelievo non chiude mai).
+2. **Conto spento e riacceso a metà settimana**: oggi compra subito. Proposta: compra subito.
+3. **Stato del bot perso e ricostruito**: lo stop riparte dal saldo di Binance o dal massimo rimasto su Firebase? Oggi dal saldo, come ha deciso il 13 dicembre;
+   proposta: restare così.
+4. **Ribilancio rimasto a metà dopo una ripresa**: si rifà la decisione dal file della strategia. Proposta: sì.
+5. **Prelievo di tutto il saldo**: chiude tutto e resta fermo fino al suo «riparti». Proposta: sì.
+E il **riavvio del bot** (porta sul demo, insieme, le correzioni del 7, dell'8 e del 16 dicembre): solo con il suo ok.
+
 Le decisioni sì o no del revisore (lettere a-l di `docs/conto_vero.md`): la sessione propone le risposte, al proprietario basta «ok».
 
 Tre scelte sue (4-5 dicembre), con la proposta della sessione:

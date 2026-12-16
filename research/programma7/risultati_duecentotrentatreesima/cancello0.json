@@ -1,0 +1,59 @@
+{
+ "A": {
+  "giorni_decisione": 701,
+  "giorni_con_liste": 701,
+  "monete_per_lato_medie": 14.98002853067047,
+  "quota_stesso_lato_G1": {
+   "long": 0.26750900074723183,
+   "short": 0.22804157326268593
+  },
+  "quota_stesso_lato_F5": {
+   "long": 0.2527341892534474,
+   "short": 0.1905848787446505
+  },
+  "corr_rango_x_punteggio_F5": -0.06357815662494401,
+  "corr_rango_x_rend7": -0.0686422985911439,
+  "corr_rango_x_rend28": -0.047188221897972574,
+  "corr_rango_x_b": 0.06357815662494401,
+  "si_ferma": false,
+  "motivi": []
+ },
+ "B": {
+  "giorni_decisione": 100,
+  "giorni_con_liste": 100,
+  "monete_per_lato_medie": 14.98,
+  "quota_stesso_lato_G1": {
+   "long": 0.26785714285714285,
+   "short": 0.23085714285714284
+  },
+  "quota_stesso_lato_F5": {
+   "long": 0.2625238095238095,
+   "short": 0.20347619047619045
+  },
+  "corr_rango_x_punteggio_F5": -0.059708869230394895,
+  "corr_rango_x_rend7": -0.062435637136774566,
+  "corr_rango_x_rend28": -0.04040747147545948,
+  "corr_rango_x_b": 0.059708869230394895,
+  "si_ferma": false,
+  "motivi": []
+ },
+ "C": {
+  "giorni_decisione": 100,
+  "giorni_con_liste": 100,
+  "monete_per_lato_medie": 14.98,
+  "quota_stesso_lato_G1": {
+   "long": 0.27847619047619043,
+   "short": 0.23361904761904756
+  },
+  "quota_stesso_lato_F5": {
+   "long": 0.26914285714285713,
+   "short": 0.2155238095238095
+  },
+  "corr_rango_x_punteggio_F5": -0.04065980193511897,
+  "corr_rango_x_rend7": -0.016635946339720754,
+  "corr_rango_x_rend28": -0.06433413785454581,
+  "corr_rango_x_b": 0.059004876559645834,
+  "si_ferma": false,
+  "motivi": []
+ }
+}

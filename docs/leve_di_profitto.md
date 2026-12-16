@@ -71,17 +71,21 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   giorni). Prova 228: ogni lunedì quella andata meglio nelle 4, 13 o 26 settimane prima: **no** (Sharpe 1,61 / 1,86 / 1,68 contro F5 2,09 e
   le quattro a quote fisse 2,11; la migliore di prima è la migliore dopo il 27-32% delle volte, il caso 25%). Il revisore dice con lo stesso
   peso cosa regge e cosa no (decisione del proprietario).
+  Dopo le 08:17: prove 229 (il selettore ogni giorno, anche sul periodo chiuso: al meglio +133,6% contro F5 +160,9%) e 230 (il gestore di 267
+  strategie: al meglio Sharpe 0,99 contro 1,77) **no**; le quattro in corso a quote fisse sono più regolari di F5 sola. Leva 5 (idee nuove):
+  il funding di Gate contro Binance (231, 232 ferme al primo controllo: era F5 con un altro nome; 233 a parità di Binance, Sharpe al meglio
+  0,24): **famiglia chiusa**. Leva 1: le correzioni del conto vero (C360 e i Medi) dal revisore degli ordini.
 
 ## La tabella, in ordine di guadagno atteso
 
 | # | Leva | Se riesce, l'anno (1.000 / 10.000) | Probabilità | Atteso l'anno (1.000 / 10.000) | Già provata? | Cosa serve | Tempo |
 |---|---|---|---|---|---|---|---|
 | 1 | **Accendere il conto vero (F5 al 300%) il prima possibile** | 795 / 7.950 | 0,67 | **532 / 5.320**; ogni mese di attesa ne costa **33 / 335** | sì: prove 174 e capitale finale; revisione del 27 novembre | proprietario (20 minuti + 3 scelte + «accendi»), correzioni del codice, revisioni | sessione 3-5 giorni (stima) + i dati; 11 gennaio 2027 se si aspettano i 28 giorni |
-| 2 | **Lo stop del conto guardato a fine settimana** (non dentro la settimana) per F5 al 300% | 85 / 850 | 0,25 (stima) | **21 / 213** | no: proposta della prova 174, mai fatta | regole scritte prima, prova, revisore, codice degli ordini, ok del proprietario | 2-3 giorni dopo i dati, poi revisione |
+| 2 | **Lo stop del conto guardato a fine settimana** (non dentro la settimana) per F5 al 300% | 85 / 850 | 0,25 (stima) | **21 / 213** | **sì: prova 183, no** (il guadagno viene da un solo episodio; lo stop resta com'è) | regole scritte prima, prova, revisore, codice degli ordini, ok del proprietario | 2-3 giorni dopo i dati, poi revisione |
 | 3 | ~~**Un interesse sui soldi della garanzia**~~ **scartata dal proprietario il 12 dicembre** (una moneta stabile di Binance che rende e vale come garanzia) | 30-50 / 300-500 (stima) | 0,35 (stima) | **14 / 140** | no (`--cerca BFUSD`: 0) | leggere le condizioni di Binance, codice + revisione, il proprietario cambia la modalità del conto | 2-4 giorni |
 | 4 | **Ordini «solo nel libro»** (mai eseguiti subito a commissione piena) | fino a 12 / 117 | 0,4 (stima) | **5 / 47** | solo la stima massima, su G1 (backlog P33) | codice + revisione + riavvio con l'ok; misura sul demo | 1 giorno + 2 settimane di misura |
 | 5 | **Un'idea nuova della coda** (ognuna) | 100-200 / 1.000-2.000 (stima) | 0,03 | **3-6 / 30-60** | — | il flusso di sempre | giorni, dopo i dati |
-| 6 | **F5 divisa in sette parti**, ognuna ribilanciata in un giorno diverso | 40 / 400 (stima) | 0,10 (stima) | **4 / 40** | no (`--cerca` sfalsato, tranche, settimo: 0) | regole scritte prima e prova | 1-2 giorni dopo i dati |
+| 6 | **F5 divisa in sette parti**, ognuna ribilanciata in un giorno diverso | 40 / 400 (stima) | 0,10 (stima) | **4 / 40** | **sì: prova 188, no** | regole scritte prima e prova | 1-2 giorni dopo i dati |
 | 7 | **Commissioni pagate in BNB** (sconto del 10%) | 3 / 33 | 0,8 | **3 / 26** | no | il proprietario accende lo sconto e compra poco BNB; codice che conti le commissioni in BNB + revisione | 1 giorno |
 | 8 | **Le voci aperte di G1 e F5** (notizie del mattino; uscita in giornata per F5) | 40-75 / 400-750 (stima) | 0,02-0,05 | **1-2 / 10-20** | in parte: prova 179 (no) | misura in corso; una prova | settimane |
 | 9 | **G1 e F5 insieme** sullo stesso conto | circa 0 | — | **circa 0** | sì: prova 168 + calcolo mio | — | — |
