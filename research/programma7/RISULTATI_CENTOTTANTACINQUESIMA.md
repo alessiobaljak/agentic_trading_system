@@ -51,3 +51,18 @@ Nessuna.
 5. A: il filtro rango ≥ 0,5 entra nell'universo di `pesi_banda`, che mantiene lo stato di banda dal primo lunedì del pannello (non dal 6 dicembre 2021). Le monete senza dato (rango 0,5) restano ammesse.
 6. B: ogni lato (lunghi, corti) riportato alla stessa somma di F5 di quel lunedì.
 7. Esame e confronto sulla serie netta a ordini limite (come F5 del bot).
+
+## Il periodo chiuso (16 dicembre 2026, una sola esecuzione; decisione del proprietario «Prova B sul 2025-2026»)
+Programma `centottantacinquesima_chiuso.py` al commit approvato 3668033, apertura registrata il 16 dicembre alle 22:45 UTC (34b03ca);
+99 lunedì dal 6 gennaio 2025 al 23 novembre 2026; copertura dell'interesse aperto sul peso di F5: 100% ogni lunedì (378 monete).
+
+| | composto | discesa a fine settimana | Sharpe | 2025 | 2026 |
+|---|---|---|---|---|---|
+| F5 (stessi lunedì) | +150,0% | −17,3% | 2,02 | +62,1% | +54,2% |
+| **B** | **+152,3%** | **−16,4%** | 1,94 | +63,1% | +54,7% |
+| A (solo da mostrare) | +89,2% | −38,2% | 1,09 | +66,5% | +13,6% |
+
+* **Domanda scritta prima** (B batte F5: composto più alto e discesa non più profonda): **sì**, di poco: +2,3 punti in quasi due anni,
+  discesa 0,9 punti meno profonda. Criterio di prima (netto positivo, Sharpe almeno metà dello sviluppo): sì.
+* Detto onestamente: la differenza settimanale da F5 ha t 0,15; B fa meglio di F5 in 52 settimane su 99; senza la settimana migliore
+  (5,4 punti) non batte F5 (+140,4%). Sul periodo chiuso B è quasi uguale a F5, con la discesa un po' più bassa.
