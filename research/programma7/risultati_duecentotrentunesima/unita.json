@@ -1,0 +1,15 @@
+{
+ "BTC_USDT": {
+  "regolamenti": 1098,
+  "mediana_assoluta": 0.0001
+ },
+ "ETH_USDT": {
+  "regolamenti": 1098,
+  "mediana_assoluta": 0.0001
+ },
+ "SOL_USDT": {
+  "regolamenti": 1098,
+  "mediana_assoluta": 0.0001
+ },
+ "ok": true
+}
