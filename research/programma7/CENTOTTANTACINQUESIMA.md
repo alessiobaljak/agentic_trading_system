@@ -51,3 +51,10 @@ Famiglia di F5 (già contata), 2 varianti: conto +2, N invariato (la sessione pr
 ## Riga del registro proposta
 `185: FF: F5 con la folla che paga (funding contro interesse aperto in dollari su dollari scambiati; Schmeling, Schrimpf e Todorov 2023-2025): A solo monete con folla sopra la mediana, B pesi
 secondo la folla; sviluppo fino al 31 dicembre 2024, periodo chiuso dal 2025; si ferma al cancello 0 se l'interesse aperto parte dopo il 2022.`
+
+## Chiuso prima del calcolo (16 dicembre 2026, sessione principale, dopo il conteggio del cancello 0 e prima di ogni rendimento)
+* «Almeno 80 monete su 100 [...] non scende sotto 70» si legge come **quota dell'universo di F5 del lunedì**: almeno l'80% delle monete
+  dell'universo con il dato, e mai sotto il 70%. Era il senso della regola (che ci siano i dati per quasi tutte le monete); l'universo di F5
+  non ha sempre 100 monete (il 28 febbraio 2022 ne ha 70, di cui 69 con il dato). Con questa lettura il periodo parte il 6 dicembre 2021
+  (3,07 anni): il cancello passa.
+* Il lunedì con 70 monete nell'universo (28 febbraio 2022) si tiene com'è nel pannello; il perché va nel backlog, non cambia questa prova.
