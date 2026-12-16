@@ -39,6 +39,10 @@ Aperture vuote o <= 0: nessuna. Salti di AdjClose oltre il 5% in un giorno: FXA 
 12. **Giudizio**: oltre i contanti > 0; ogni anno solare 2009-2024 positivo; t robusto >= 3; probabilità con N=8 >= 0,80; probabilità di battere il paniere >= 0,80; V1 sopra il 90° percentile del placebo. 2007-2008 e 2016-2024 solo accanto.
 13. **Cambio di classifica**: ogni gamba che si apre è un «cambio»; costo per cambio = costi totali / gambe aperte; lordo per cambio = guadagno lordo delle gambe / gambe aperte.
 
-## Cosa serve per ripartire
+## Aggiornamento: file di FRED messi dalla sessione principale (controllati)
+`scarica.fred` legge i file locali se esistono (non riscarica). Forma: colonne Date e nome della serie, nessun vuoto. AUD, GBP, CAD, EUR, CHF: 300 mesi 2000-01 / 2024-12; JPY: 273 mesi 2002-04 / 2024-12;
+VIXCLS 6.522 giorni 2000-01-03 / 2024-12-31 (213 vuoti nei giorni festivi, la media a 252 giorni usa le chiusure presenti). Nessuna data oltre il 31/12/2024. Letture accettate dalla sessione principale: 13 sopra, contanti prudenti (2), date dei fondi (3).
+
+## (storico) Cosa serve per ripartire
 Solo i file `stock/ricerca/dati/p81_fred_<SERIE>.csv` (sei tassi e `VIXCLS`; `DTB3` c'è già come `p61_fred_DTB3.csv`): basta rilanciare
 `python3 -m stock.ricerca.prova_081.scarica` quando FRED risponde (usa curl, taglia al 31/12/2024). Poi si scrivono `prova.py` e i test.
