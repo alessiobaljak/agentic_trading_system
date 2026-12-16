@@ -399,3 +399,16 @@ chiaro?». Cosa cambia (supera «nessun vault per data» del 7 novembre):
 * Regole: `research/VAULT.md`; codice: `research/src/vault.py`; controllo: `tests/test_vault.py`; istruzioni di scout, ricercatore e
   revisore aggiornate.
 
+## 16 dicembre 2026: il revisore dice cosa regge e cosa no, con lo stesso peso
+
+Il proprietario (15 dicembre, sulla revisione di F5 neutra): «va bene che il revisore deve fare challenge, ma non è che ha l'obbligo di
+smontare tutto»; il 16 dicembre, dopo la proposta dei tre cambi: «sì fai i tre cambi al revisore».
+
+* **Il compito**: dire se un risultato è vero o falso, con la stessa cura nelle due direzioni (prima: «dimostrare che un risultato è
+  falso»). La checklist si fa sempre per intero; smontare un risultato vero è un errore come approvarne uno falso.
+* **«Cosa regge»**: una sezione nuova del rapporto, con lo stesso spazio dei problemi, con i punti solidi e i loro numeri.
+* **Spiegare non è bocciare**: dire da dove viene il guadagno (per esempio dagli stop evitati) è un'informazione; è un problema solo ciò che
+  rende falso o gonfiato il numero. Ogni dubbio sul futuro va con quanto cambierebbe il risultato; un dubbio senza numero non abbassa il
+  verdetto.
+* Restano uguali: il revisore non riceve la motivazione né giudizi sul risultato; il verdetto resta passa / non passa / non si può dire.
+  Vale per tutte le aree (lo stesso revisore). File: `.claude/agents/backtest-auditor.md`.

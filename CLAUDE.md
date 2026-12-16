@@ -115,6 +115,9 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
   il tuo obiettivo finché non ce la fai»: il progetto in corso fino al 31 dicembre è questo (`docs/SESSION_STATE.md`).
   Lo stesso giorno, **la regola delle compagne**: una strategia che perde in qualche anno va bene se, accanto a F5 o G1 con quote fisse, batte
   la base da sola e la base + 20% Bitcoin, anche su un periodo diverso; «prima di qualsiasi decisione fammi vedere i risultati» (prova 224).
+* **16 dicembre**: «va bene che il revisore deve fare challenge, ma non è che ha l'obbligo di smontare tutto», poi «sì fai i tre cambi al
+  revisore»: il revisore dice se un risultato è vero o falso (non «dimostra che è falso»), scrive «cosa regge» con lo stesso spazio dei
+  problemi, e spiegare da dove viene un guadagno non è un difetto; la checklist resta intera (`.claude/agents/backtest-auditor.md`).
 
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e
@@ -268,7 +271,7 @@ Principio del proprietario: chi scrive una strategia non la valuta, chi la valut
 
 * **strategy-researcher** (modello medio): esegue UNA prova del registro, con le regole già scritte e committate; più istanze in
   parallelo su prove diverse (al massimo 3 insieme).
-* **backtest-auditor** (modello più potente): attacca ogni prova promettente prima di proporre paper, demo o soldi veri; verdetto PASS / FAIL / INCONCLUSIVE.
+* **backtest-auditor** (modello più potente): controlla ogni prova promettente prima di proporre paper, demo o soldi veri e dice con lo stesso peso cosa regge e cosa no (16 dicembre); verdetto PASS / FAIL / INCONCLUSIVE.
 * **gate2-reconciler** (modello medio; prima dei soldi veri si chiama con il modello più potente): confronta ogni settimana paper e
   demo con la ricerca sugli stessi giorni, e sempre prima dei soldi veri.
 * **live-path-reviewer** (modello più potente): rivede ogni modifica al percorso degli ordini (`bot/execution/`, `bot/risk/`, `bot/portafoglio/`,
