@@ -10,5 +10,9 @@
  "207": {
   "aperto": "2026-12-15 07:20 UTC",
   "motivo": "Decisione del proprietario del 15 dicembre 2026 («Fai lo stesso per G1 monete forti»): 207 A accanto a G1 (prova 224, regola delle compagne al posto dell esame); revisione audits/reports/2026-12-15-PROVA_207A_COMPAGNA_G1.md: PASS tecnico dei numeri e APPROVA del programma duecentoventiquattresima_chiuso.py; una sola esecuzione, una sola apertura per tutta la 207."
+ },
+ "229": {
+  "aperto": "2026-12-16 07:44 UTC",
+  "motivo": "Richiesta del proprietario del 16 dicembre 2026 («crea un algoritmo che negli ultimi 4 giorni avrebbe usato G11»), scritta nelle regole prima del calcolo (DUECENTOVENTINOVESIMA.md, commit 2834f14 e d01646a): dopo il calcolo sul periodo di sviluppo (nessuna variante passa) si esegue una volta sola lo stesso codice, duecentoventinovesima_chiuso.py al commit 28f88da, per mostrare cosa avrebbe scelto negli ultimi giorni; nessun ritocco dopo."
  }
 }
