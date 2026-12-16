@@ -1,0 +1,19 @@
+# Prova 84: la notte scelta (SPY, QQQ, IWM; 2016-2024, oltre i contanti, sconto N = 8)
+**Cosa può sbagliare:** il costo di 2,2 punti base per notte è un'ipotesi (asta di chiusura e di apertura dei fondi non misurate; la prova 30 misura 1,4-2,7 per lato su azioni grandi); prezzi di entrata e uscita sono sostituti dell'asta (barra 389, barra 0); le 20 sedute corte sono attraversate; con 74-121 notti per variante gli anni hanno 5-24 notti: un anno si decide con poche notti (2020 di V2: 16 notti, +12,0%).
+**Esito: nessuna variante promettente.** Solo la 6 ha 200 notti (474) ed è «non promettente»; le 1, 2, 4, 5 sono «non misurabili» (70, 121, 94, 74 notti, soglia 200) e comunque non passano le altre condizioni; la 3 è il controllo del segno.
+Codice: `prova.py`, `dati084.py` (commit corrente + codice non committato); 7 test in `test_prova084_regole.py` passano; registro `risultati/varianti.csv` (6 righe), dettagli `risultati/varianti.json`; dati: `risultati/controllo_dati.md`; chiarimenti: `VERIFICA.md`.
+| Var | Notti (l/c) | Sharpe lordo | Sharpe oltre contanti | Annuo | t rob. | N=8 (6/82) | Batte SPY | Anni non positivi | Caso (quota battute; p90) |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 SPY lungo dopo debole | 70 (70/0) | -0,02 | -0,11 | -0,24% | -0,32 | 0,07 (0,09/0,01) | 0,00 | 6 su 9 | 0,31 no |
+| 2 SPY contro | 121 (70/51) | 0,29 | 0,22 | 0,88% | 0,57 | 0,31 (0,36/0,10) | 0,04 | 5 | 0,81 no |
+| 3 SPY con (controllo) | 121 (51/70) | -0,33 | -0,41 | -1,93% | -1,07 | 0,00 | 0,00 | 6 | - |
+| 4 QQQ contro | 94 (56/38) | 0,11 | 0,05 | 0,14% | 0,16 | 0,16 (0,19/0,04) | 0,01 | 6 | 0,64 no |
+| 5 IWM contro | 74 (49/25) | 0,37 | 0,33 | 1,20% | 0,97 | 0,43 (0,48/0,14) | 0,04 | 5 | 0,83 no |
+| 6 SPY weekend+vigilia | 474 | 0,32 | 0,09 | 0,34% | 0,27 | 0,20 (0,23/0,05) | 0,01 | 2019, 2022, 2023 | 0,46 no |
+SPY tenuto oltre i contanti: Sharpe 0,81, 13,0% l'anno. Discesa massima: 1: -5,9%, 2: -8,9%, 3: -19,6%, 4: -8,7%, 5: -5,9%, 6: -17,0%. V ha 6 serie. Prestito 0% e 3%: Sharpe 2: 0,22/0,21, 5: 0,33/0,32 (non cambia).
+**Guadagno lordo per notte contro il costo (2,2 punti base, 2,6 con il prestito dei corti):** 1: 0,3; 2: 10,2 (netto 7,9); 3: -10,2; 4: 5,4; 5: 18,3 (netto 15,9); 6: 3,9 (netto 1,7). Per tipo di notte (lordo): V6 weekend 5,0 su 392, vigilia -1,4 su 82; V2 ordinaria 12,5 su 101, weekend 9,3 su 17, vigilia -60,9 su 3.
+**2018, 2020, 2022 (notti, lordo in punti base, oltre i contanti composto):** V2: 24, -7,3, -2,6% | 16, 77,4, +12,0% | 16, 10,8, +1,2%. V5: 19, 12,4, +1,7% | 13, 74,3, +9,3% | 10, 30,1, +2,7%. V6: 56, 10,5, +4,2% | 51, 22,2, +10,2% | 52, -21,0, -11,9%. V4: 22, -11,1, -3,2% | 12, 67,2, +7,4% | 10, 26,8, +2,4%. V1: 13, -7,7, -1,4% | 8, -29,0, -2,6% | 8, -9,6, -1,0%.
+Migliore: la 5 (IWM) per Sharpe (0,33), non misurabile e sotto il 90° percentile del caso (batte l'83% delle estrazioni; vicine 2 e 4: 0,22 e 0,05, stesso segnale con altri fondi: non stabile). La 6 è la sola misurabile (Sharpe lordo 0,32, il costo toglie 0,23). Il segno opposto (3) perde quanto la 2 guadagna in lordo (±10,2 punti base): un segnale c'è ma è piccolo e concentrato nel 2020.
+Correlazione con lo SPY tenuto: 0,08, -0,14, 0,14, -0,10, 0,07, 0,32. Anomalie nei dati: nessuna barra 389, 0, 315, 374 mancante nelle sedute usate; 2020-03-09/12/16/18 con meno di 380 barre. Varianti non previste: nessuna da eseguire (soglie più basse o costi diversi sarebbero ritocchi dopo il risultato).
+Letture scelte (VERIFICA.md): sedute corte attraversate; prestito per giorni di calendario / 365; contanti nei giorni fermi; vigilia prima di weekend; 2016 da febbraio; «sopra il 90° percentile» stretto; tetto ai giorni efficaci.
+Domande aperte: (1) il costo dell'asta dei fondi va misurato con una prova come la 30 prima di giudicare di nuovo? (2) la soglia di 0,5 U dà solo 7-13 notti l'anno: è quella scritta, non cambiata.
