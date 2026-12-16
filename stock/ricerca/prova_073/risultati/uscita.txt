@@ -1,0 +1,12 @@
+giudizio dal 2016-01-04 al 2024-12-30 giorni 2263 falliti []
+V1: Sharpe 0.51 (SPY 0.74) annuo 7.5% (SPY 14.5%) t 1.84 p27 0.82 vsSPY 0.21 anni neg [2018, 2022] gamba -7.2% costo 55bp -> no
+V2: Sharpe 0.62 (SPY 0.74) annuo 9.0% (SPY 14.5%) t 2.09 p27 0.89 vsSPY 0.35 anni neg [2018, 2022] gamba -5.8% costo 27bp -> no
+V3: Sharpe 0.69 (SPY 0.74) annuo 13.4% (SPY 14.5%) t 2.45 p27 0.94 vsSPY 0.44 anni neg [2018, 2022] gamba -1.0% costo 164bp -> no
+V4: Sharpe 0.88 (SPY 0.74) annuo 13.7% (SPY 14.5%) t 3.12 p27 0.99 vsSPY 0.69 anni neg [2018, 2022] gamba -1.3% costo 25bp -> no
+V5: Sharpe 0.59 (SPY 0.74) annuo 8.1% (SPY 14.5%) t 2.05 p27 0.88 vsSPY 0.30 anni neg [2018, 2022] gamba -6.7% costo 54bp -> no
+V6: Sharpe 0.68 (SPY 0.74) annuo 9.1% (SPY 14.5%) t 2.14 p27 0.91 vsSPY 0.42 anni neg [2018, 2022] gamba -5.9% costo 17bp -> no
+cond a falsa
+cond b falsa
+cond c falsa
+cond d falsa
+cond e VERA

@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import csv
 import hashlib
+import warnings
 import json
 import subprocess
 import sys
@@ -26,6 +27,7 @@ from stock.ricerca.prova_001 import esame as E
 from stock.ricerca.prova_018 import conto as C
 from stock.ricerca.prova_073 import scarica
 
+warnings.filterwarnings("ignore", category=DeprecationWarning)
 QUI = Path(__file__).parent
 RIS = QUI / "risultati"
 REGISTRO = QUI / "varianti.csv"
