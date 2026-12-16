@@ -20,7 +20,7 @@ con il codice delle loro prove, importato e non modificato: G1 `research/program
 `research/programma7/tredicesima.py`, G1 neutra `research/programma7/ventiseiesima.py`, F5 `research/programma6/ventiquattresima.py` (pesi
 del lunedì tenuti fino alla domenica). **Controllo di parità**: le settimane composte dai giorni devono stare entro 0,10 punti in media
 assoluta dalle serie settimanali delle prove (`risultati_prima/settimane_G1.csv.gz`, `risultati_tredicesima/settimane_G11.csv.gz`,
-`risultati_ventiseiesima/settimane_G1N.csv.gz`, `programma6/risultati_ventiquattresima/settimane_F5.csv.gz`); se una non ci sta, ci si
+`risultati_ventiseiesima/settimane_G1N.csv.gz`, `programma6/risultati_controllo_parita/settimane_F5.csv.gz`, vedi sotto); se una non ci sta, ci si
 ferma e lo si scrive.
 Periodo di sviluppo: dal primo giorno in cui esistono tutte e quattro al **31 dicembre 2024** (`research/src/vault.py`, `pannello_sviluppo`).
 
@@ -86,3 +86,22 @@ A schermo al massimo 20 righe.
 
 ## Conto delle prove
 Tre varianti (A, B, C), una famiglia nuova: «il selettore fra le strategie in corso».
+
+## Chiuso prima del calcolo (16 dicembre 2026, dopo la verifica di strategy-researcher, prima di ogni risultato)
+* **Il riferimento di F5 per la parità** è `programma6/risultati_controllo_parita/settimane_F5.csv.gz` (lo stesso di `prima.py`), non
+  `programma6/risultati_ventiquattresima/settimane_F5.csv.gz` scritto prima: quel file non ha la correzione del funding del 23 ottobre
+  (differenza media 0,24 punti a settimana, massimo 7,9). Con il riferimento corretto la parità di F5 è 0,0155 punti (G1 0,022, G11 0,031,
+  G1 neutra 0,021): sta sotto 0,10.
+* Settimana = somma dei netti giornalieri (come `prima.per_settimana`), non il composto.
+* Le serie di A, B e C comprendono i primi 365 giorni con F5 tenuta; anni e discesa sono su tutto il periodo; accanto, solo da mostrare, i
+  numeri dal giorno 365 in poi.
+* F5 giornaliera: pesi del lunedì tenuti («compra e tieni») fino alla domenica, a somma settimanale esatta; le spese proprie stanno nel
+  lunedì; per le spese del cambio si usano i pesi nominali del lunedì.
+* A: «la strategia del giorno prima» è lo stato della regola; G1 neutra è solo un'uscita e non cambia lo stato. Terzo alto = sopra il taglio
+  dei 2/3, terzo basso = sotto il taglio di 1/3, tagli sui 365 giorni prima.
+* B e C: l'andamento proprio è quello della strategia stessa (5 e 20 giorni, composto), più le 8 misure del mercato; con le spese doppie
+  raddoppia anche la soglia del cambio.
+* Distanza recuperata = (variante − quote fisse) / (perfetta − quote fisse), sul rendimento annuo e sullo Sharpe.
+* Periodo chiuso: composto e discesa sui giorni; nello sviluppo si salva anche la discesa giornaliera, per il tetto di 1,5 volte.
+* L'esame conta le tre varianti nelle famiglie per correlazione, come la prova 228.
+* Il 30 e il 31 dicembre 2024 stanno in una settimana incompleta: sono nei file giornalieri, non in quelli settimanali.

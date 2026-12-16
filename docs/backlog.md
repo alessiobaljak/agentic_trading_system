@@ -1020,6 +1020,18 @@ scrivono con e senza le serie a incasso quasi fisso.
   prova sulle ore: riscaricare le 32 monete e rifare le barre dai minuti; e mettere `research/data` al riparo (una copia fuori dal
   contenitore, da decidere con il proprietario se costa).
 
+### P44. Il file vecchio di F5 usato come riferimento nelle prove 224, 228 e 230 (trovato il 16 dicembre 2026 dal ricercatore della 229)
+* `research/programma6/risultati_ventiquattresima/settimane_F5.csv.gz` non ha la correzione del funding del 23 ottobre; quello corretto è
+  `research/programma6/risultati_controllo_parita/settimane_F5.csv.gz` (lo usa `prima.py`). Differenza media 0,24 punti a settimana,
+  massimo 7,9. Sul 2021-2024 il vecchio dà Sharpe 2,09, il corretto 2,04; sul 2022-2024 1,77 contro 1,69 (calcolo della sessione
+  principale, 16 dicembre).
+* Usato come F5 nelle prove 224 (`duecentoventiquattresima.py:108`), 228 e 230 (`FILE` in testa ai due programmi) e nel conto delle prove
+  come «24 F5» (`asticella.py:110`). L'F5 vecchio è un po' più alto: le rivali sono state confrontate con un'asticella un po' più alta. Gli
+  esiti di 228 e 230 non cambiano (le varianti restano sotto anche l'F5 corretto: 228 al massimo 1,86 contro 2,04; 230 al massimo 0,99
+  contro 1,69); per la 224 i criteri sono tutti relativi alla base e la differenza è piccola, ma va rifatto il conto con il file corretto.
+* Da fare: rifare la tabella della 224 con l'F5 corretto (stesso codice, solo il file), e decidere se nel conto delle prove «24 F5» resta la
+  serie della prova com'era (scelta di oggi: resta, è la serie della prova 24) o passa a quella corretta.
+
 ### P43. Il conto vero per gennaio: i punti della revisione del 15 dicembre 2026 (`reviews/reports/2026-12-15-conto-vero-gennaio.md`)
 * **C360 (Alto, c'era già prima, vale anche per il demo di oggi)**: `chiudi_tutto` salva lo stato prima di chiudere; con il disco della macchina
   pieno il salvataggio fallisce e nessuna chiusura parte (sonda: −40% per tre giri, zero chiusure). Correzione: se il salvataggio fallisce,

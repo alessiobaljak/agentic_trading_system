@@ -67,3 +67,8 @@ Il ricercatore ha stampato, per controllare i file di partenza, la prima e l'ult
 righe erano di una settimana del 2026. Sono serie di prove fatte prima della 184 (F5, G1, G11, G1 neutra), il cui 2025-2026 era già stato
 visto da quelle prove e dal paper; nessuna di quelle righe è entrata in un calcolo, e nessuna regola è stata scritta o cambiata dopo. Il
 periodo chiuso per questa prova non è aperto (nessuna variante passa).
+
+## Nota del 16 dicembre 2026 (dopo il calcolo): il file di F5
+Il file di F5 usato qui (`programma6/risultati_ventiquattresima/settimane_F5.csv.gz`) non ha la correzione del funding del 23 ottobre;
+quello corretto (`programma6/risultati_controllo_parita/settimane_F5.csv.gz`) dà uno Sharpe un po' più basso (2021-2024: 2,04 contro 2,09;
+2022-2024: 1,69 contro 1,77). L'esito non cambia: nessuna variante arriva nemmeno all'F5 corretto. Voce P44 del backlog.

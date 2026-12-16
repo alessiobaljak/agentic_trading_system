@@ -74,3 +74,8 @@ Nessuna con un perché forte: il problema sembra essere il filo spezzato fra sce
 
 ## Domande aperte
 * Nessuna che cambi i numeri. Da decidere al lettore: se la scelta perfetta (tetto) vale la pena di restare nella tabella con un composto di miliardi, o se riportare solo il rendimento annuo.
+
+## Nota del 16 dicembre 2026 (dopo il calcolo): il file di F5
+Il file di F5 usato qui (`programma6/risultati_ventiquattresima/settimane_F5.csv.gz`) non ha la correzione del funding del 23 ottobre;
+quello corretto (`programma6/risultati_controllo_parita/settimane_F5.csv.gz`) dà uno Sharpe un po' più basso (2021-2024: 2,04 contro 2,09;
+2022-2024: 1,69 contro 1,77). L'esito non cambia: nessuna variante arriva nemmeno all'F5 corretto. Voce P44 del backlog.
