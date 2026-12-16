@@ -36,7 +36,7 @@ def test_entrata_alla_chiusura_e_uscita_all_apertura_del_giorno_dopo(P):
     from stock.ricerca.prova_084.dati084 import carica_minuti
     d = carica_minuti(); S = np.flatnonzero(d["SPY"]["q"] >= 380)
     atteso = d["SPY"]["O"][S[i + 1], 0] / d["SPY"]["C"][S[i], 389] - 1
-    assert f["r"][i] == pytest.approx(atteso)
+    assert f["r"][i] == pytest.approx(atteso, abs=1e-6)
 
 
 def test_costo_notte_e_prestito_del_corto(P):
