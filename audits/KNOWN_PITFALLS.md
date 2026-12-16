@@ -1,7 +1,7 @@
 # Errori ricorrenti di questo repo (catalogo dell'auditor)
 
 Ogni voce: cosa succede, dove è stato trovato, come cercarlo. La lista cresce e non si accorcia; oltre le 300 righe si
-raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 15 dicembre 2026 (prova 207 A con G1: voci 72-75, note a 45, 51, 62, 63, 70; voci 4-10, 17-18, 48-49 raggruppate, nessun errore tolto).
+raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 16 dicembre 2026 (prova 185: voci 76-78, nota a 73; voci 20-21, 31, 39, 53, 56 condensate, nessun errore tolto).
 
 ## Dati
 
@@ -24,14 +24,11 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 15 dicembre
 12. **File di risultati usati come ingredienti e non rigenerati dopo una correzione.** `ventottesima.py:38-40` legge F5 e M7 da `risultati_ventiquattresima/`
     e `risultati_venticinquesima/`; `asticella.le_prove` legge le serie salvate (per la prova 28 quelle di prima della correzione delle parità, 1,720 e 2,107
     contro 1,78 e 2,15 di oggi). Cercare: `pd.read_csv(QUI / "risultati_` negli script delle prove e confrontare con un ricalcolo.
-20. **Eventi persi in silenzio dalla lettura oraria di prima del 25 ottobre 2026** (`esecuzione.ore_di`, corretta in `4561064`): per le 100 monete con le
-    barre del programma 5 i file mensili non si leggevano, e dove le barre cominciano dopo l'evento l'evento spariva come «senza candele a 1 ora». Non solo le
-    14 monete della revisione 105: nella prova 32 19 eventi (ICP, OP, APT, SEI, PENDLE, GALA, SHIB...). La 32 non è stata rifatta (la voce P27 del backlog non
-    la elenca) e il suo file `eventi_N3B.csv` lo leggono 113, 33, `programma7/terza|nona|ventottesima|ventinovesima|conto_unico`. Cercare: un contatore «senza
-    ore» diverso da zero; file di risultati committati prima del 25 ottobre 13:14 con `ore_di` o `trentaduesima.ore`.
-21. **Tenute troncate dal mese non ancora pubblicato**: le prove a eventi scaricano solo i file mensili orari; una tenuta che entra in un mese non pubblicato
-    esce «all'ultimo prezzo» (`trentesima.py:112`) prima del termine (prova 32: TEAM, GPRO, PONS a 18-22 giorni invece di 30; PONS +20% → +61%). Cercare:
-    `giorni` minore della durata senza uscita di protezione, entrate negli ultimi 45 giorni prima del calcolo.
+20-21. **Eventi persi o troncati dalle candele orarie.** 20: la lettura di prima del 25 ott 2026 (`esecuzione.ore_di`, corretta in `4561064`) perdeva in
+    silenzio gli eventi delle 100 monete del programma 5 («senza candele a 1 ora»; prova 32: 19 eventi, ICP, OP, APT, SEI...; la 32 non è rifatta, il suo
+    `eventi_N3B.csv` lo leggono 113, 33, `programma7/terza|nona|ventottesima|ventinovesima|conto_unico`). Cercare un contatore «senza ore» diverso da zero e
+    risultati prima del 25 ott 13:14. 21: una tenuta che entra in un mese orario non pubblicato esce «all'ultimo prezzo» (`trentesima.py:112`; TEAM, GPRO,
+    PONS a 18-22 giorni invece di 30, PONS +20% → +61%): cercare `giorni` sotto la durata senza uscita di protezione, entrate negli ultimi 45 giorni.
 22. **Contratti su azioni, fondi e TradFi nati dal 2026 e non in `ESCLUSI`** (aggiornato l'ultima volta il 19 ottobre 2026): la ricerca li tiene come monete,
     il bot no (`bot/portafoglio/f5.py:196-202`, tipo del sottostante). Confermati PAYP («Equity Perpetual») e QNTX («TradFi»); circa 20 sospetti fra gli
     eventi della 32; quasi tutti i perpetui nati dopo il 22 ottobre (ABBV, PFE, BAC...). Cercare: simboli nuovi del 2026 non in `ESCLUSI`; titoli «Equity
@@ -55,6 +52,10 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 15 dicembre
     non hanno candele orarie (454 monete-settimana, 1,9% del peso; nella 174: 0), 573 variazioni a limite a mercato (25). I rifacimenti non tornano al 1e-12
     (F5 al 300% +6.337% contro +6.298%, stessi stop). Cercare: `rapporti_orari(...)[1]["coppie"]` e il terzo numero di `spese_a_limite` diversi da zero; dirlo
     accanto a ogni rifacimento.
+76. **File dei metrics dell'archivio non in ordine di tempo** (prova 185, 16 dic 2026): nel 2024 l'86% dei file giornalieri dei lunedì non è in ordine
+    e nel 45% la prima riga non è delle 00:00 (mediana 01:00, fino alle 22:20); nel 2021-2023 tutti in ordine. `centottantacinquesima._un_giorno` (`:83`)
+    prende `iloc[0]` come «valore delle 00:00»: sguardo nel futuro su 1/7 della media del lunedì (là non gonfia: senza il lunedì B +252,2% contro +246,8%).
+    Cercare `iloc[0]`/`iloc[-1]` su file dell'archivio senza ordinare per `create_time`; campione: `audits/repro/prova185_2026-12-16.py campione`.
 
 ## Sguardo nel futuro e tempi
 
@@ -138,11 +139,9 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 15 dicembre
     media 26%) ha il 67% degli ordini e il 79% delle posizioni sotto i minimi veri (a 3.000 USDT 27% e 37%): misurare ogni parte di una miscela al capitale
     vero (`prova204_... minimi`). 15 dic (207 A, parte di 200 USDT): 56% degli ordini e 20% delle posizioni sotto i minimi.
 
-53. **Il capitale del conto vero simulato in un modo solo** (G1 a 250 USDT, 28 nov 2026): oltre 600 USDT di valore il conto vero non manda ordini
-    (`conto_vero.py:127,811`) finché non c'è un capitale nuovo, che chiude tutto e riapre da zero (`demo_binance.parti_da_zero`). Simulato come una riduzione
-    senza chiusura G1 fa 1,75, come il bot (chiusura e riapertura) 1,91; capitale fisso 250 1,86, che si compone senza tetto 1,95; capitali fissi da 200 a 400
-    fra 1,56 e 1,88, non in ordine. Riportare sempre le basi (fissa, tetto come il bot, composta) e leggere ogni differenza sotto 0,15 come rumore.
-    `audits/repro/g1_conto_vero_250_2026-11-28.py conto`, `rumore`.
+53. **Il capitale del conto vero simulato in un modo solo** (G1 a 250 USDT): oltre 600 USDT il conto vero non manda ordini (`conto_vero.py:127,811`) fino a
+    un capitale nuovo, che chiude e riapre (`demo_binance.parti_da_zero`): riduzione senza chiusura 1,75, come il bot 1,91, fisso 250 1,86, composto 1,95,
+    fissi 200-400 fra 1,56 e 1,88. Dare sempre fissa, tetto come il bot e composta; sotto 0,15 è rumore (`g1_conto_vero_250_2026-11-28.py conto rumore`).
 54. **«Chiusure solo riduzione» con due significati** (prova 148 contro questo audit): la A2 della 148 permette sotto il valore minimo tutte le riduzioni
     (`ottantaseiesima.py:81-82`) e conclude «permettere le chiusure peggiora» (1,83 contro 1,90); permettendo solo le chiusure a zero il conto migliora in 8
     capitali su 9 (da +0,01 a +0,11) e la polvere sparisce. Cercare: `riduce` contro `obi == 0` nei simulatori; dire sempre quale delle due.
@@ -150,12 +149,9 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 15 dicembre
     BCH, LTC, ETC e LINK (20 USDT) per il 45%, le altre per il 90%; sono le monete meno volatili, cioè quelle col peso più grande nell'inverso della
     volatilità, e il conto si sposta sulle più volatili. Esposizione netta fino a −45%/+40% (G1 la tiene a zero): settimana peggiore −13,0% contro −7,5%
     (21-27 marzo 2022, netta fra −17% e −38%). Misura: `... mancanti`.
-56. **Demo a un capitale diverso da quello del conto vero** (G1, 28 nov 2026): il demo gira a 1.000 USDT, il conto vero a 250; a 1.000 il portafoglio vero si
-    scosta da quello voluto di circa il 10% del conto, a 250 di circa il 45%, e lo scarto giornaliero dalla ricerca raddoppia o triplica. La prova in avanti
-    del demo non misura la configurazione da promuovere. Controllo utile: il simulatore a 1.000 dalla partenza dell'8 novembre rifà gli ordini «sotto il
-    minimo» del demo (23 nov 34 contro 31, 26 nov 52 contro 48; `ops/results/*stato*.md`, riga «ultima decisione»): convalida il simulatore sul bot vero (`...
-    avanti`).
-
+56. **Demo a un capitale diverso da quello del conto vero** (G1: demo 1.000, conto vero 250 USDT): scostamento dal portafoglio voluto 10% contro 45%, scarto
+    dalla ricerca doppio o triplo: il demo non misura la configurazione da promuovere. Controllo: il simulatore a 1.000 dall'8 nov rifà gli ordini «sotto
+    il minimo» del demo (34/31, 52/48; `ops/results/*stato*.md`, «ultima decisione»; `... avanti`).
 58-60. **Lo stop del conto** (F5 al 300%, 8 dic 2026). 58: **sul filo**: scatta per scarti dello 0,03% (livello 0,9455, minimo 0,9453); due simulatori
     quasi uguali mettono il secondo stop all'8 gennaio o al 26 febbraio 2024; leva ±10/20% 0/2/3/3/5 stop. Leggere «N stop» come ±2. 15 dic (223): lo «0 stop»
     di N3 passa a 1,4% dal livello al minuto (7 gen 2021, prima settimana); stop a −31,5% → 1 stop e +1.770% invece di +2.958%; a −28% e −42% R batte N3.
@@ -187,6 +183,13 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 15 dicembre
 71. **Condizioni già viste in una misura sugli stessi dati pochi minuti prima delle regole** (223: misura della voce 3 alle 05:52:22, regole alle 05:53:28):
     le condizioni 1-3 non sono una prova. Cercare: `git log` di `research/miglioramenti/` e dei `misure_*` contro il commit delle regole; numeri dello stesso
     periodo nel «Perché». Collegata: colonne del pannello di sviluppo con date di rilancio del 2025-2026 (`LITUSDT_prima_del_2025-12-23`; nessun effetto).
+77. **Programma del periodo chiuso che scarica un dato solo per le monete dello sviluppo** (185, `centottantacinquesima_chiuso.py:55-58`): le monete
+    nuove del 2025-2026 prendono il valore neutro. Stima sullo sviluppo (elenco 2021-2022, prova 2023-2024): 24% dell'universo senza dato, B +147,3% →
+    +135,4%, Sharpe 1,77 → 1,64 (nello sviluppo 0,2% senza dato). Cercare elenchi di simboli fatti con `pannello_sviluppo()` usati per il periodo chiuso;
+    chiedere la copertura minima scritta prima (`... proxy_chiuso`). Prova a secco del programma sullo sviluppo con apertura finta: `... chiuso`.
+78. **Lettura di una regola chiusa dopo aver visto il conteggio del cancello** (185: alla lettera 2,82 anni e «si ferma»; in quote 3,07 anni, chiusura 41
+    secondi dopo la riga del registro): non gonfia i rendimenti, ma decide se la prova esiste. Rifare dal lunedì della lettura alla lettera (185: dal 7
+    marzo 2022 B +228,9% contro F5 +201,1%, esame 0,617). Cercare «Chiuso prima del calcolo» dopo la riga `cancello` in `research/trials/`.
 66. **Idea già provata presentata come «famiglia nuova» e periodo chiuso già visto per quell'idea** (prova 211): le regole riaprono «l'idea 40, chiusa senza
     dati», ma 157 e 161 (stessa idea, correlazione 0,97-0,99) hanno risultati fino al 2026; l'esame la mette nella loro famiglia. Cercare: «famiglia nuova»
     e «riapre l'idea» nelle regole contro le famiglie dell'esame (`gruppo` in `esame.json`); per il periodo chiuso, prove della stessa famiglia prima della 184.
@@ -202,6 +205,7 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 15 dicembre
     miscele; rifarle con la banale con lo stesso filtro di mercato e con scelte a caso (`audits/repro/prova207a_2026-12-15.py banale caso_scelta`).
 73. **Conferma con un criterio che la candidata non passa nemmeno sullo sviluppo** (224 per 207 A: «composto almeno pari a G1», sviluppo +560% contro +636%):
     un «no» non distingue, un «sì» misura il mercato. Cercare criteri del periodo chiuso diversi da quelli della scelta e calcolarli sullo sviluppo prima.
+    Anche **criterio che passa la base da sola** (185 B: «netto positivo e Sharpe ≥ metà», correlazione 0,96 con F5, F5 nel 2025-2026 già nota positiva).
 74. **Base più corta del periodo chiuso riempita di zeri**: «57 G1» finisce il 28 set 2026, regole al 29 nov; `serie_del` = `reindex().fillna(0.0)`
     (`duecentoventiquattresima.py:53-54`). Cercare `fillna(0` nei programmi del periodo chiuso e l'ultima settimana di ogni serie (`... vault`).
 75. **«Tutte le N chiusure presenti» e i buchi comuni** (207, 90 giorni): un giorno mancante toglie la moneta per N giorni (2022: 33-38 monete per 16
@@ -232,10 +236,8 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 15 dicembre
     tutti e due. Prova 161 (15 nov): 1,00 con l'aggiunta (asticella 1,885), 0,0000 senza (asticella 10,16), e 1,00 anche per «sempre dentro»: il valore non ha
     vie di mezzo e non distingue il segnale. Controllo: rifare sempre con la versione banale della strategia (`audits/repro/prova161_2026-11-15.py corretti`).
     12 dic 2026 (204): la versione banale ribalta il perché di una miscela: vedi voce 61.
-31. **Controllo su «giorni a caso» più calmi degli eventi** (prova 96, 12 nov 2026): le medie di 46 giorni senza riunione hanno la dispersione dei giorni
-    calmi (1,48% contro 2,05% per operazione), e «nessuna delle 2.000 estrazioni arriva alla media» sembra una p di zero; a pari dispersione la quota è 0,95%.
-    Cercare: `quota_caso`, `estrazioni` di giorni senza evento citate a sostegno; confrontare le deviazioni e riportare la quota a pari dispersione
-    (`audits/repro/prova96_2026-11-12.py controllo`).
+31. **Controllo su «giorni a caso» più calmi degli eventi** (prova 96): dispersione 1,48% contro 2,05%; «nessuna delle 2.000 estrazioni» sembra p zero, a pari
+    dispersione 0,95%. Cercare `quota_caso`, `estrazioni`; confrontare le deviazioni (`audits/repro/prova96_2026-11-12.py controllo`).
 32. **Prove non nel mazzo dello Sharpe corretto** (12 nov, prova 55): `asticella.serie_programma7` aveva gli eventi fino alla 74 e i portafogli fino alla 102
     (la 96 fuori): lo Sharpe corretto è un massimo. Cercare il numero della prova in `serie_programma7`. Dopo `78235da` (fino alla 152) restano fuori 27
     varianti senza serie (108, 111, CC della 110; contro `ASTICELLA.md:31-32`) e la 151, dentro le conferme 50 e 106. Confronto: `mazzo_2026-11-12.py
@@ -246,9 +248,8 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 15 dicembre
     copertura`, `gemelle`); media di `r` contro la riga del registro.
 38. **`asticella.corretto_rivisto` con le sole serie della prova** conta il mazzo fino alla 48 (56 famiglie): prova 152 0,88 invece di 0,744; la 153
     (`novantunesima.py:253`) lo chiama cosi'. Cercare: `corretto_rivisto(` senza `serie_nuove()` nel primo argomento.
-39. **Etichetta della settimana spostata**: 110 SS vende il venerdi' g0 e chiude il venerdi' dopo, etichetta `g0 - 4` (il lunedi' prima: una settimana in
-    anticipo; `quarantottesima.py:131`); 139 CF tre settimane di domenica (`settantasettesima.py:69`, rapporto del lunedi' + 6). Cercare: indice `% 7 != 4`;
-    correlazione con serie vicine piu' alta a una settimana che alla stessa (`mazzo_2026-11-12.py allinea`).
+39. **Etichetta della settimana spostata**: 110 SS etichetta `g0 - 4` (una settimana in anticipo, `quarantottesima.py:131`); 139 CF di domenica
+    (`settantasettesima.py:69`). Cercare indice `% 7 != 4`; correlazione più alta a una settimana di ritardo (`mazzo_2026-11-12.py allinea`).
 34. **Confronto fra strategie su periodi diversi nel verdetto** (prova 55, 12 nov 2026): «C3 non migliora F5, 1,88 contro 1,93» mette C3 dal 2022 (250
     settimane) contro F5 dal 2021 (302); sulle stesse settimane F5 fa 1,69 (1,61 dopo le parita') e C3 e' sopra. Cercare: Sharpe di un'altra prova citati nel
     verdetto e presi da un altro `RISULTATI_*.md` o `esame.json` con un `inizio` diverso; rifare sempre sulle stesse settimane
@@ -262,9 +263,8 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 15 dicembre
     0,959), a quella che ne ha cambiato l'esecuzione (56: 0,899), alla scelta per i soldi veri (N di oggi: 0,506); una configurazione mai registrata (F5 a 280
     USDT) come «variante» prende N di oggi (0,13-0,24). Riportare sempre i tre e chiedere. Misura: `audits/repro/f5_conto_vero_2026-11-27.py corretto` (mazzo
     tagliato per numero di prova).
-47. **Lunedì saltati in una strategia a settimana** (F5): con i pesi di una settimana prima Sharpe 1,09 contro 1,88; un lunedì su 4 saltato 1,49. Il conto
-    vero salta la settimana se è bloccato quando arriva la decisione (`conto_vero.py:851`). Cercare: una validità lunga della decisione (8 giorni e 2 ore)
-    letta come «il ritardo non costa» (`... tempi`).
+47. **Lunedì saltati in una strategia a settimana** (F5): pesi di una settimana prima 1,09 contro 1,88, un lunedì su 4 saltato 1,49; il conto vero salta la
+    settimana se è bloccato alla decisione (`conto_vero.py:851`). Cercare una validità lunga (8 giorni e 2 ore) letta come «il ritardo non costa» (`... tempi`).
 
 ## Procedura dell'audit
 

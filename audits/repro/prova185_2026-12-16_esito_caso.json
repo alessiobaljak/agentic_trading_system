@@ -1,0 +1,104 @@
+{
+ "vera": {
+  "A": {
+   "vantaggio_composto": 0.3191916045607073,
+   "diff_sharpe": -0.08492408874889446,
+   "diff_discesa": 0.002339678329133954,
+   "t": 0.4079036837155498,
+   "t_robusto": 0.40301265822827237,
+   "meglio": 85,
+   "n": 160
+  },
+  "B": {
+   "vantaggio_composto": 0.385524704300102,
+   "diff_sharpe": 0.1725543522464963,
+   "diff_discesa": 0.049505125755720414,
+   "t": 0.9628214019679514,
+   "t_robusto": 0.9301916208266712,
+   "meglio": 89,
+   "n": 160
+  }
+ },
+ "vera_misure": {
+  "A": {
+   "composto": 2.4020349854359324,
+   "sharpe": 1.4762730210572688,
+   "discesa": -0.26425343169491056
+  },
+  "B": {
+   "composto": 2.468368085175327,
+   "sharpe": 1.7337514620526595,
+   "discesa": -0.2170879842683241
+  }
+ },
+ "contrario_B": {
+  "settimane": 160,
+  "composto": 1.4768338344793963,
+  "sharpe": 1.1958400420813207,
+  "sortino": 1.8602710519888612,
+  "discesa": -0.3357952404760637,
+  "durata_discesa_settimane": 52,
+  "per_anno": {
+   "2021": -0.10740620597682027,
+   "2022": 0.18130658731169547,
+   "2023": 0.45335445918506223,
+   "2024": 0.6162511075853823
+  },
+  "settimane_negative": 71,
+  "peggiore": -0.1733143073893622,
+  "migliore": 0.15501062044664166,
+  "contro_F5": {
+   "vantaggio_composto": -0.6060095463958288,
+   "diff_sharpe": -0.36535706772484255,
+   "diff_discesa": -0.06920213045201917,
+   "t": -1.5041173288178085,
+   "t_robusto": -1.4276630664164307,
+   "meglio": 66,
+   "n": 160
+  }
+ },
+ "A": {
+  "estrazioni": 200,
+  "quota_vantaggio_composto_almeno_vero": 0.18,
+  "quota_diff_sharpe_almeno_vera": 0.105,
+  "quota_discesa_almeno_vera": 0.095,
+  "quota_batte_F5_composto": 0.255,
+  "vantaggio_mediana_q05_q95": [
+   -0.771592076804128,
+   -1.87898589386949,
+   1.7378262503902344
+  ],
+  "diff_sharpe_mediana_q05_q95": [
+   -0.6435018338010724,
+   -1.2136406072875299,
+   0.0010499968506073657
+  ],
+  "discesa_mediana_q05_q95": [
+   -0.4052317606080247,
+   -0.5961699782411761,
+   -0.23976494770655343
+  ]
+ },
+ "B": {
+  "estrazioni": 200,
+  "quota_vantaggio_composto_almeno_vero": 0.07,
+  "quota_diff_sharpe_almeno_vera": 0.04,
+  "quota_discesa_almeno_vera": 0.04,
+  "quota_batte_F5_composto": 0.33,
+  "vantaggio_mediana_q05_q95": [
+   -0.09480920306020946,
+   -0.5721697005855477,
+   0.4189032931039441
+  ],
+  "diff_sharpe_mediana_q05_q95": [
+   -0.0765119685994079,
+   -0.3185472855912835,
+   0.14607530039203814
+  ],
+  "discesa_mediana_q05_q95": [
+   -0.27812386327207295,
+   -0.3367654408756218,
+   -0.21922113210948788
+  ]
+ }
+}

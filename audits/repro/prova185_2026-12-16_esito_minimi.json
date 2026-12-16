@@ -1,0 +1,42 @@
+{
+ "capitale_1000": {
+  "riferimento": {
+   "ordini": 10455,
+   "sotto_minimo": 2447,
+   "quota": 0.23405069344811094,
+   "quota_valore": 0.026626606733468318
+  },
+  "A": {
+   "ordini": 5511,
+   "sotto_minimo": 504,
+   "quota": 0.0914534567229178,
+   "quota_valore": 0.006948443920164805
+  },
+  "B": {
+   "ordini": 10455,
+   "sotto_minimo": 1811,
+   "quota": 0.1732185557149689,
+   "quota_valore": 0.021215591121739336
+  }
+ },
+ "capitale_3000": {
+  "riferimento": {
+   "ordini": 10455,
+   "sotto_minimo": 921,
+   "quota": 0.08809182209469153,
+   "quota_valore": 0.004695291718349687
+  },
+  "A": {
+   "ordini": 5511,
+   "sotto_minimo": 174,
+   "quota": 0.031573217201959713,
+   "quota_valore": 0.0010500136726087172
+  },
+  "B": {
+   "ordini": 10455,
+   "sotto_minimo": 691,
+   "quota": 0.06609277857484457,
+   "quota_valore": 0.003567870148778508
+  }
+ }
+}

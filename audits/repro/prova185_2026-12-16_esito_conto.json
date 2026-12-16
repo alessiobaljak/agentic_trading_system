@@ -1,0 +1,17 @@
+{
+ "riferimento": {
+  "diff_max": 1.0061396160665481e-16,
+  "quota_limite": 0.9728359636537541,
+  "senza_ore": 118
+ },
+ "A": {
+  "diff_max": 1.0061396160665481e-16,
+  "quota_limite": 0.9793140990745781,
+  "senza_ore": 36
+ },
+ "B": {
+  "diff_max": 9.71445146547012e-17,
+  "quota_limite": 0.97168818747011,
+  "senza_ore": 118
+ }
+}

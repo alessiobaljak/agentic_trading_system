@@ -1,0 +1,70 @@
+{
+ "monete_in_lista_2021_2022": 143,
+ "settimane": 104,
+ "quota_universo_2023_2024_fuori_lista": 0.24211538461538462,
+ "quota_peso_F5_2023_2024_fuori_lista": 0.24421746457675242,
+ "riferimento": {
+  "settimane": 104,
+  "composto": 1.5032040086567107,
+  "sharpe": 1.784625697014925,
+  "sortino": 2.9267018807876015,
+  "discesa": -0.2665931100240443,
+  "durata_discesa_settimane": 37,
+  "per_anno": {
+   "2023": 0.33439577224422834,
+   "2024": 0.8759082280714545
+  },
+  "settimane_negative": 41,
+  "peggiore": -0.14684333116521361,
+  "migliore": 0.12570232513530336
+ },
+ "B_tutti_i_dati": {
+  "settimane": 104,
+  "composto": 1.4733890980292608,
+  "sharpe": 1.7705986889796266,
+  "sortino": 3.013570149324687,
+  "discesa": -0.21708798426832387,
+  "durata_discesa_settimane": 36,
+  "per_anno": {
+   "2023": 0.2086705557325932,
+   "2024": 1.046371599190734
+  },
+  "settimane_negative": 45,
+  "peggiore": -0.1254270288689681,
+  "migliore": 0.09837614823061334,
+  "contro_F5": {
+   "vantaggio_composto": -0.029814910627449898,
+   "diff_sharpe": -0.014027008035298438,
+   "diff_discesa": 0.049505125755720414,
+   "t": -0.12768712292285347,
+   "t_robusto": -0.11704230622335766,
+   "meglio": 50,
+   "n": 104
+  }
+ },
+ "B_lista_2021_2022": {
+  "settimane": 104,
+  "composto": 1.3535774803999465,
+  "sharpe": 1.643162029587742,
+  "sortino": 2.6244561492934713,
+  "discesa": -0.24618119569411534,
+  "durata_discesa_settimane": 36,
+  "per_anno": {
+   "2023": 0.22152758604850442,
+   "2024": 0.9267493483413585
+  },
+  "settimane_negative": 44,
+  "peggiore": -0.16570218359151317,
+  "migliore": 0.12152688794043612,
+  "contro_F5": {
+   "vantaggio_composto": -0.14962652825676415,
+   "diff_sharpe": -0.14146366742718297,
+   "diff_discesa": 0.02041191432992895,
+   "t": -0.7403866290951508,
+   "t_robusto": -0.6406275380881699,
+   "meglio": 56,
+   "n": 104
+  }
+ },
+ "corr_rango_tenute": 0.8464394351548747
+}

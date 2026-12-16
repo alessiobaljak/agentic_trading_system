@@ -1,0 +1,47 @@
+{
+ "senza_apertura": "fermato: la prova 185 non ha un'apertura scritta in /home/user/agentic_trading_system/research/vault/aperture.json",
+ "file_scritti_senza_apertura": [],
+ "codice_uscita_secco": 0,
+ "registro_spento": [
+  [
+   "chiuso_A",
+   "criterio superato (solo da mostrare)"
+  ],
+  [
+   "chiuso_B",
+   "criterio superato"
+  ],
+  [
+   "chiuso_riferimento",
+   "riferimento F5 (non variante)"
+  ]
+ ],
+ "riferimento": {
+  "lunedi_uguali": true,
+  "diff_max": 0.0,
+  "settimane": 160
+ },
+ "A": {
+  "lunedi_uguali": true,
+  "diff_max": 0.0,
+  "settimane": 160
+ },
+ "B": {
+  "lunedi_uguali": true,
+  "diff_max": 0.0,
+  "settimane": 160
+ },
+ "criterio_B_secco": {
+  "netto_positivo": true,
+  "sharpe_almeno_meta_sviluppo": true,
+  "passa": true
+ },
+ "quota_senza_dato_secco": {
+  "media": 0.0017142857142857144,
+  "minimo": 0.0,
+  "massimo": 0.014285714285714285,
+  "ultimo": 0.0,
+  "ultimo_lunedi": "2024-12-23",
+  "lunedi": 160
+ }
+}

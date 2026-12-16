@@ -1,0 +1,21 @@
+{
+ "alto_basso_nel_pannello": true,
+ "riferimento": {
+  "peggiore_chiusure_m1": -0.1518121270459585,
+  "peggiore_caso_giorno_m1": -0.3383716932327397,
+  "giorno": "2022-05-11",
+  "peggiore_caso_giorno_m1_5": -0.5075575398491096
+ },
+ "A": {
+  "peggiore_chiusure_m1": -0.14213293287841605,
+  "peggiore_caso_giorno_m1": -0.27446135470942734,
+  "giorno": "2024-03-02",
+  "peggiore_caso_giorno_m1_5": -0.411692032064141
+ },
+ "B": {
+  "peggiore_chiusure_m1": -0.1302358655787937,
+  "peggiore_caso_giorno_m1": -0.31326431071926597,
+  "giorno": "2022-05-11",
+  "peggiore_caso_giorno_m1_5": -0.46989646607889896
+ }
+}

@@ -58,3 +58,15 @@ secondo la folla; sviluppo fino al 31 dicembre 2024, periodo chiuso dal 2025; si
   non ha sempre 100 monete (il 28 febbraio 2022 ne ha 70, di cui 69 con il dato). Con questa lettura il periodo parte il 6 dicembre 2021
   (3,07 anni): il cancello passa.
 * Il lunedì con 70 monete nell'universo (28 febbraio 2022) si tiene com'è nel pannello; il perché va nel backlog, non cambia questa prova.
+
+## Il periodo chiuso per B (16 dicembre 2026, sessione principale, prima dell'apertura; revisione `audits/reports/2026-12-16-PROVA_185_FOLLA.md`)
+Decisione del proprietario: «Prova B sul 2025-2026». Scritto qui prima di aprire, dopo la revisione (PASS tecnico dei numeri):
+* **Periodo**: dal primo lunedì del 2025 all'ultimo lunedì **23 novembre 2026** (settimana fino al 29 novembre; l'ultimo mese ha il funding
+  stimato), come per la prova 223.
+* **La domanda vera**: B regge se **batte F5 sugli stessi lunedì**: rendimento composto più alto **e** discesa più grande non più profonda
+  di quella di F5; accanto, il criterio scritto prima (netto positivo, Sharpe almeno la metà di quello dello sviluppo), che da solo
+  misurerebbe F5 (correlazione 0,96).
+* **I dati**: l'interesse aperto si scarica per tutte le monete dell'universo di F5 del periodo chiuso (l'elenco si fa dopo l'apertura, dal
+  pannello aperto, e i file mancanti si scaricano prima del calcolo, senza mostrare risultati). **Copertura**: quota del peso di F5 con il
+  dato; almeno l'80% al primo lunedì e mai sotto il 70%; se no, «pochi dati»: si scrivono i numeri ma non si giudica.
+* Il valore delle 00:00 si legge come nello sviluppo (la prima riga del file), per avere lo stesso codice.
