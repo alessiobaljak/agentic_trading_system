@@ -42,3 +42,12 @@ C. Ritirare la prova e mettere il caso nel registro.
 7. Il «controllo a caso» del brief = il placebo (variante 6); nessun seme.
 8. Registro in `risultati/varianti.csv` (come dice il brief; le regole dicono `varianti.csv`).
 9. N «tutte le varianti registrate fino alla 79» = somma delle righe dei `varianti.csv` delle prove 1-79 (da contare con uno script, accanto, non giudicata).
+
+## Ripresa dopo la correzione (lettura A, commit ecc07de), prima di ogni rendimento
+Euro e yen tolti da `scarica.py`. Dati scaricati e controllati (`risultati/controllo_dati.md`): 4 mercati x 969 rapporti (13/6/2006-31/12/2024), nomi che tornano (petrolio con due nomi, stesso codice: ok dalla sessione principale),
+nessun duplicato, nessun interesse aperto a zero, 13 rapporti non di martedi' per mercato (settimane di festa), 8 rapporti per mercato nei due periodi senza pubblicazione regolare. Fondi: GLD 5.032 righe dal 3/1/2005, SLV 4.700, USO 4.713, CPER 3.301 dal 15/11/2011, tutti fino al 30/12/2024
+(Yahoo con period2 = 31/12/2024 00:00 UTC non da' il 31/12). Calendario della prova = giorni di GLD fino al 30/12/2024. Anomalia dei dati: CPER ha due coppie di salti opposti (4-5/12/2014 -33%/+50%; 2-3/2/2015 -29%/+46%), prima del 2016 (giudizio), non corretti.
+Letture mie aggiuntive: 10. Quota 1/4 per mercato con posizione, il resto in contanti a DTB3 (media fra posizione di inizio e di fine giornata); corto = meno il rendimento del fondo; prestito 2% sul valore corto per giorni di calendario/365.
+11. Paniere = media dei fondi disponibili a pesi uguali, ribilanciato ogni giorno, senza costi (dal 2016 sono tutti e 4). 12. Variante 3: «corto se indice di F >= 90, lungo se <= 10», uscita 40-60.
+13. Operazione = tratto di quota costante non nulla; lordo per posizione = contributo / quota (dall'apertura d'ingresso alla notte del giorno d'uscita); costo = scambi, SEC e prestito attribuiti al tratto. 14. Tutti i fondi (non solo il rame) entrano 104 settimane dopo il loro primo giorno di Yahoo: non cambia nulla dal 2016.
+15. «Tutte le varianti registrate fino alla 79» = righe dei `varianti.csv` delle prove 1-79 + 6, solo accanto.
