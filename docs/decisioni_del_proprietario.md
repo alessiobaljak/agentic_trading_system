@@ -412,3 +412,11 @@ smontare tutto»; il 16 dicembre, dopo la proposta dei tre cambi: «sì fai i tr
   verdetto.
 * Restano uguali: il revisore non riceve la motivazione né giudizi sul risultato; il verdetto resta passa / non passa / non si può dire.
   Vale per tutte le aree (lo stesso revisore). File: `.claude/agents/backtest-auditor.md`.
+
+## 16 dicembre 2026, sera: la folla che paga (prova 185 B) sul 2025-2026
+
+Il proprietario, dopo i risultati della prova 185 (B: +247% contro F5 +208% sullo sviluppo, discesa −22% contro −27%, esame non
+passato: probabilità 0,59): «Prova B sul 2025-2026». Eccezione alla regola 4 di `research/VAULT.md`, come per le prove 205, 207 e 223:
+prima la revisione di backtest-auditor, poi l'apertura del periodo chiuso una volta sola per la 185, con lo stesso codice
+(`centottantacinquesima_chiuso.py`); nessun ritocco dopo. Lo stesso giorno, prima: «non ti preoccupare ora del conto vero, devi trovare
+strategie capito?»: il lavoro va sulle strategie; il conto vero resta com'è (correzioni del 16 committate).
