@@ -1,0 +1,32 @@
+# Prova 79: gli avvisi di cancellazione dalla borsa (8-K voce 3.01) di tutte le società, anche uscite: corto coperto per pochi giorni (regole scritte prima del calcolo, 16 dicembre 2026)
+
+## Perché
+Un avviso di cancellazione o di mancato rispetto delle regole di quotazione obbliga alcuni fondi a vendere (limiti di mandato, titoli sotto 1 $, fuori dagli indici) e spinge chi ha fretta a uscire: è un'altra vendita forzata, come le uscite dagli indici (67 e 78) e come gli accordi (66), ma con movimenti per operazione molto più grandi. Fonti da ricontrollare: Macey, O'Hara e Pompilio 2008, «Down and out in the stock market: the law and economics of the delisting process», *Journal of Legal Studies* 37; Sanger e Peterson 1990, *Journal of Finance* 45 (effetti degli avvisi); Harris, Panchapegesan e Werner 2008 (SEC/NBER) sui titoli tolti dalla borsa. **Perché ora**: la prova 27 aveva già misurato gli allarmi 8-K (voce 3.01 compresa) ma **solo su 1.292 società quotate oggi** (limite scritto da lei stessa): chi ha ricevuto l'avviso ed è fallito o è uscito non c'era (guasto da sopravvissuti, nel verso che premia il lungo e punisce il corto). Qui l'elenco è tutta la SEC (`dati/p70_sec/ciks.csv`, circa 10.000 società, anche uscite). **Cercato nel registro** (27, 3.01, cancellazione, 8-K): solo la 27. **Famiglia nuova (vendite forzate di titoli piccoli); N conta anche la 27 e la 78.**
+Stima nostra: 3-8% per operazione lordo sul corto ma con prestito caro e rimbalzi; 2-5 punti l'anno se regge (circa 100-200 avvisi l'anno, quota 4%); probabilità 0,08 (le uscite vere sono spesso già nei prezzi, e i titoli sono quasi impossibili da vendere allo scoperto); guadagno atteso circa 0,3.
+
+## Dato (verificato il 16 dicembre 2026, UNA richiesta, nessun rendimento)
+`https://data.sec.gov/submissions/CIK0000886158.json` (Bed Bath & Beyond): risposta **200**; il blocco `recent` ha moduli `8-K` con la colonna `items` («3.01,7.01,8.01,9.01», deposito 2023-04-25) e l'ora di accettazione. Per ogni società del 70 (`ciks.csv`) si scaricano i moduli 8-K (e se il blocco `recent` non arriva al 1/1/2015, i file di `filings.files` come nella 70) tenendo `items` che contiene `3.01`, solo con accettazione fino al **31/12/2024**; al massimo 3 richieste al secondo, intestazione generica, si riprende dai file salvati (circa un'ora). Simboli: **la fonte dei simboli della prova 77** (`prova_077/simboli.py`: strada A dal documento, strada B per nome, controllo a-e); se la 77 non è ancora fatta, si scrive nello stesso modo dentro questa prova. Prezzi Alpaca come la 70; IWM da `dati/`; contanti `DTB3`.
+**Limite scritto**: la voce 3.01 comprende anche cambi di borsa volontari, rinunce alla quotazione e avvisi per prezzo sotto 1 $ con 180 giorni di tempo: il testo sta su `www.sec.gov` (bloccato), quindi non si distinguono. La disponibilità del prestito nel passato non è nota; il costo è ipotizzato.
+
+## Evento
+Primo 8-K con `3.01` della società nel 2016-2024, se non ne ha avuti negli ultimi 252 giorni di borsa (una posizione per società). Giorno `D` = giorno di borsa dell'accettazione (dopo le 16:00 di New York: il giorno dopo). **Ordine all'apertura di `D+1`**. Filtri di operabilità, tutti con dati fino a `D`: chiusura non aggiustata ≥ 2 $; volume medio a 20 giorni ≥ 100.000 azioni e valore scambiato ≥ 500.000 $ al giorno; nessun vuoto di prezzo oltre 20 giorni nei 252 prima; nessun frazionamento (rapporto `raw/aggiustato`) fra `D−1` e la fine della tenuta; i controlli sul simbolo riusato della 70 (a)-(e). **Copertura dei simboli prima di ogni calcolo**: soglia 60% degli eventi trovati, sotto «non misurabile» (come la 70 e la 77).
+
+## Varianti (6, tutte e sole queste)
+Quota 4% del capitale per gamba, al massimo 20 gambe (oltre, si saltano gli eventi più recenti); corto coperto con IWM lungo per beta a 252 giorni fino a `D`, tagliata fra 0,3 e 2,0; resto in contanti a `DTB3`.
+1. Corto coperto, chiusura della posizione alla chiusura di `D+20`.
+2. Come la 1 con tenuta fino alla chiusura di `D+60`.
+3. **Il contrario**: lungo coperto con IWM corto, a `D+20` (misura il rimbalzo dopo la vendita forzata).
+4. Come la 1 senza copertura (corto puro).
+5. Come la 1 solo per il **primo 3.01 mai avuto** dalla società (avviso nuovo, non seguito di un avviso già noto).
+6. **Controllo senza informazione**: come la 1 con le stesse società ma ordine e chiusura spostati **60 giorni di borsa prima** di `D` (stessa tenuta): se anche questo guadagna, è la deriva dei titoli in difficoltà, non l'avviso.
+Perché 6: corto breve (1), lungo (2), rimbalzo (3), senza copertura (4), avviso nuovo (5), controllo (6). Nessuna soglia decisa dopo il calcolo.
+
+## Costi
+Commissione 0,05% per lato; scarto 0,05% per lato su questi titoli (illiquidi); accanto, senza giudicare, 0,02% e 0,15%; tassa SEC sulle vendite. **Prestito del corto: 10% l'anno**; accanto, senza giudicare, 3% e 30%. Gamba coperta: IWM scarto 0,01%, nessun prestito.
+
+## L'esame (2016-2024, oltre i contanti)
+`stock/ricerca/prova_001/esame.py` **con `contanti=contanti_giornalieri(indice)`**: Sharpe oltre i contanti, t robusto da 3, probabilità almeno 0,80 con sconto **N = 9** (6 varianti + le famiglie vicine 27, 20 e le uscite forzate 67/78 come una, una ciascuna); accanto, senza giudicare, N = 6 e N = tutte le varianti registrate fino alla 76. Ogni anno solare positivo (anni con meno di 5 eventi: detti, non giudicati). **Due confronti, tutti e due con probabilità almeno 0,80** (lezione 19 di `KNOWN_PITFALLS.md`): la variante 6 (controllo senza informazione) e la sola copertura IWM tenuta lunga sugli stessi giorni. Accanto, senza giudicare: 2018, 2020, 2021 (rialzo dei titoli piccoli e senza valore), 2022; eventi per anno; rendimento lordo medio per evento diviso per costo medio; quota di eventi che finiscono in cancellazione davvero (`25-NSE` entro 365 giorni); risultato con prestito 3% e 30%; **quanti avvisi di titoli già fuori dai filtri di operabilità** (la parte che nessuno può vendere).
+Il periodo chiuso (dal 1/1/2025) non si legge (`VAULT.md`).
+
+## Cosa si consegna
+`scarica.py` (8-K con voce 3.01, riprende), `prova.py`, `RISULTATI.md` (max 25 righe, «cosa può sbagliare» in cima), `varianti.csv` (6 righe), `risultati/copertura.md`, `risultati/eventi.csv`, test (ordine all'apertura di `D+1`; accettazione dopo le 16:00 spostata al giorno dopo; nessun dato dopo `D` nei filtri e nel beta; una posizione per società in 252 giorni; prestito; massimo 20 gambe; controllo spostato di 60 giorni; frazionamento scartato; simbolo riusato scartato).
