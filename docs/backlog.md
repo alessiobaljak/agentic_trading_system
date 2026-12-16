@@ -1020,6 +1020,13 @@ scrivono con e senza le serie a incasso quasi fisso.
   prova sulle ore: riscaricare le 32 monete e rifare le barre dai minuti; e mettere `research/data` al riparo (una copia fuori dal
   contenitore, da decidere con il proprietario se costa).
 
+### P45. Due anomalie del pannello di F5 trovate dalla prova 185 (16 dicembre 2026)
+* Il lunedì 28 febbraio 2022 l'universo di F5 ha 70 monete invece di 100 (i lunedì vicini 100): errore del pannello o di
+  `pannello_settimane`, da guardare.
+* Il riferimento di F5 ricalcolato oggi dal motore e `risultati_controllo_parita/settimane_F5.csv.gz` differiscono in 16 lunedì di fila,
+  dal 27 febbraio al 12 giugno 2023 (al massimo 0,0063 a settimana sul lordo, 0,00018 sul funding); probabile causa: le tabelle di
+  ottobre sono prima delle correzioni del pannello del 27 novembre. Non cambia l'esito della 185; da verificare quale dei due è giusto.
+
 ### P44. Il file vecchio di F5 usato come riferimento nelle prove 224, 228 e 230 (trovato il 16 dicembre 2026 dal ricercatore della 229)
 * `research/programma6/risultati_ventiquattresima/settimane_F5.csv.gz` non ha la correzione del funding del 23 ottobre; quello corretto è
   `research/programma6/risultati_controllo_parita/settimane_F5.csv.gz` (lo usa `prima.py`). Differenza media 0,24 punti a settimana,

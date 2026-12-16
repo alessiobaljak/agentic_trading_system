@@ -3,6 +3,12 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## 16 dicembre 2026, 17:00 UTC: solo strategie
+Il proprietario: «non ti preoccupare ora del conto vero, devi trovare strategie capito?». Il conto vero resta com'è (correzioni del 16
+committate e approvate, 6c1796e; le cinque scelte e il riavvio aspettano lui, senza sollecitarlo). Tutto il lavoro va sulle strategie:
+prova 185 (la folla che paga) ripresa; scout straordinario sui dati gratuiti mai usati, con le regole delle tre idee migliori; poi tre
+ricercatori insieme. Le chiavi di Coinalyze ed Etherscan sbloccano le prove 225-227.
+
 ## 16 dicembre 2026, 08:30 UTC
 * **Mettere insieme le strategie** (richieste del proprietario): prove 228, 229 (anche sul periodo chiuso, aperto per sua richiesta) e 230,
   tutte no; le quattro in corso a quote fisse sono più regolari di F5 sola in tutti e due i periodi. Chiesto al proprietario se valutare le

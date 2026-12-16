@@ -1,0 +1,138 @@
+{
+ "monete_tenute": 254,
+ "buchi_nelle_chiusure": {
+  "monete": 51,
+  "giorni": 273,
+  "esempi": [
+   [
+    "BNXUSDT_prima_del_2023-02-22",
+    5
+   ],
+   [
+    "FILUSDT",
+    5
+   ],
+   [
+    "FLMUSDT",
+    5
+   ],
+   [
+    "FLOWUSDT",
+    5
+   ],
+   [
+    "FTMUSDT",
+    5
+   ],
+   [
+    "GMTUSDT",
+    2
+   ],
+   [
+    "GRTUSDT",
+    5
+   ],
+   [
+    "GTCUSDT",
+    5
+   ],
+   [
+    "HBARUSDT",
+    5
+   ],
+   [
+    "HOTUSDT",
+    5
+   ],
+   [
+    "ICPUSDT",
+    26
+   ],
+   [
+    "IMXUSDT",
+    5
+   ],
+   [
+    "IOTAUSDT",
+    5
+   ],
+   [
+    "KNCUSDT",
+    5
+   ],
+   [
+    "KSMUSDT",
+    5
+   ]
+  ]
+ },
+ "zombi": {
+  "monete": 33,
+  "esempi": [
+   [
+    "AGIXUSDT",
+    187
+   ],
+   [
+    "ANTUSDT",
+    57
+   ],
+   [
+    "AUDIOUSDT",
+    12
+   ],
+   [
+    "BLZUSDT",
+    6
+   ],
+   [
+    "BONDUSDT",
+    13
+   ],
+   [
+    "BTSUSDT",
+    649
+   ],
+   [
+    "BTTUSDT",
+    12
+   ],
+   [
+    "CTKUSDT_prima_del_2025-04-30",
+    272
+   ],
+   [
+    "CVCUSDT_prima_del_2025-05-16",
+    761
+   ],
+   [
+    "DARUSDT",
+    3
+   ]
+  ]
+ },
+ "funding_stimato_giorni_moneta": 646,
+ "quota_peso_F5_senza_dato_oi": 0.0020421562641309747,
+ "settimane_con_monete_tenute_senza_dato": 18,
+ "oi_zeri": 103,
+ "oi_salti_x10": 205,
+ "oi_salti_x3": 304,
+ "monete_universo_min_med": [
+  70,
+  100.0
+ ],
+ "moltiplicatore_B_sulle_tenute": {
+  "min": 0.5,
+  "max": 1.5,
+  "media": 1.0114718817948714
+ },
+ "rango_medio_lunghe_corte_F5": [
+  0.47549989893942396,
+  0.5476927166309503
+ ],
+ "28_febbraio_2022": {
+  "universo": 70,
+  "universo_settimana_prima": 100,
+  "universo_settimana_dopo": 100
+ }
+}

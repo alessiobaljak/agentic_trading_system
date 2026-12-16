@@ -1,0 +1,250 @@
+{
+ "definizione_clima": "rendimento del Bitcoin nelle 13 settimane che finiscono con la settimana: sopra +15% rialzo, sotto -15% ribasso, altrimenti laterale",
+ "settimane_per_clima": {
+  "laterale": 61,
+  "rialzo": 59,
+  "ribasso": 28,
+  "primi_12": 12
+ },
+ "riferimento": {
+  "settimane": 160,
+  "composto": 2.082843380875225,
+  "sharpe": 1.5611971098061632,
+  "sortino": 2.529853175780174,
+  "discesa": -0.2665931100240445,
+  "durata_discesa_settimane": 37,
+  "per_anno": {
+   "2021": -0.098095871528733,
+   "2022": 0.3652731707774912,
+   "2023": 0.3346271104875653,
+   "2024": 0.8759082280714545
+  },
+  "settimane_negative": 66,
+  "peggiore": -0.14684333116521361,
+  "migliore": 0.12570232513530336,
+  "quota_5_settimane_migliori": 0.3718429519256038,
+  "quota_3_mesi_migliori": 0.48084089998580287,
+  "mesi_migliori": {
+   "2024-12": 0.21987164481851781,
+   "2024-07": 0.2036828910785673,
+   "2024-11": 0.168110694060345
+  },
+  "per_clima": {
+   "primi_12": {
+    "settimane": 12,
+    "somma": -0.016164442059231676,
+    "media": -0.0013470368382693064
+   },
+   "ribasso": {
+    "settimane": 28,
+    "somma": 0.2107424136725561,
+    "media": 0.007526514774019861
+   },
+   "laterale": {
+    "settimane": 61,
+    "somma": 0.4133525702608222,
+    "media": 0.006776271643620036
+   },
+   "rialzo": {
+    "settimane": 59,
+    "somma": 0.6225497063220848,
+    "media": 0.010551689937662454
+   }
+  },
+  "lordo_l_anno": 0.2527325573291202,
+  "spese_l_anno": 0.03193930834235542,
+  "funding_l_anno": -0.17911283167701048,
+  "netto_medio_settimana": 0.007690501551226447,
+  "spese_medie_settimana": 0.0006142174681222196,
+  "giro_medio": 1.3777162315344378,
+  "esposizione_lorda_media": 2.0,
+  "settimane_con_posizioni": 160,
+  "monete_lunghe_media_min": [
+   26.38125,
+   17
+  ],
+  "monete_corte_media_min": [
+   26.2,
+   5
+  ],
+  "peso_massimo_moneta": 0.43733790219596586,
+  "peso_massimo_mediano_per_settimana": 0.08217608683602201,
+  "settimane_peso_oltre_0_6_a_m1_5": 0
+ },
+ "A": {
+  "settimane": 160,
+  "composto": 2.4020349854359324,
+  "sharpe": 1.4762730210572688,
+  "sortino": 2.5008852708626566,
+  "discesa": -0.26425343169491056,
+  "durata_discesa_settimane": 26,
+  "per_anno": {
+   "2021": -0.14168205214923857,
+   "2022": 0.8139942544730194,
+   "2023": 0.15416190104315053,
+   "2024": 0.8931627044462473
+  },
+  "settimane_negative": 71,
+  "peggiore": -0.13123280497246848,
+  "migliore": 0.1292490664364313,
+  "quota_5_settimane_migliori": 0.3802722040998514,
+  "quota_3_mesi_migliori": 0.443702264488217,
+  "mesi_migliori": {
+   "2024-12": 0.26950965819181616,
+   "2024-07": 0.1749556130811583,
+   "2022-01": 0.1619313829817663
+  },
+  "per_clima": {
+   "primi_12": {
+    "settimane": 12,
+    "somma": 0.01443926548027796,
+    "media": 0.0012032721233564967
+   },
+   "ribasso": {
+    "settimane": 28,
+    "somma": 0.41022568109993396,
+    "media": 0.014650917182140498
+   },
+   "laterale": {
+    "settimane": 61,
+    "somma": 0.39827248661579645,
+    "media": 0.006529057157636007
+   },
+   "rialzo": {
+    "settimane": 59,
+    "somma": 0.5437372556388157,
+    "media": 0.009215885688793486
+   }
+  },
+  "lordo_l_anno": 0.30697775719999737,
+  "spese_l_anno": 0.033995619199469446,
+  "funding_l_anno": -0.17118713587078987,
+  "netto_medio_settimana": 0.00854171680521765,
+  "spese_medie_settimana": 0.0006537619076821047,
+  "giro_medio": 1.6836275192529762,
+  "esposizione_lorda_media": 2.0,
+  "settimane_con_posizioni": 160,
+  "monete_lunghe_media_min": [
+   12.60625,
+   9
+  ],
+  "monete_corte_media_min": [
+   12.58125,
+   2
+  ],
+  "peso_massimo_moneta": 0.6719689969932285,
+  "peso_massimo_mediano_per_settimana": 0.14480909972866096,
+  "settimane_peso_oltre_0_6_a_m1_5": 1,
+  "quota_differenza_5_settimane_migliori": 2.4502293593521856,
+  "differenza_per_anno": {
+   "2021": -0.046647255376990444,
+   "2022": 0.2931572877752465,
+   "2023": -0.13683684620403197,
+   "2024": 0.026521254444368342
+  },
+  "differenza_per_clima": {
+   "primi_12": 0.03060370753950963,
+   "ribasso": 0.1994832674273778,
+   "laterale": -0.015080083645025721,
+   "rialzo": -0.0788124506832693
+  },
+  "differenza_settimana_migliore": [
+   20038,
+   "2024-11-11",
+   0.08599620611920236
+  ],
+  "differenza_settimana_peggiore": [
+   20045,
+   "2024-11-18",
+   -0.067847731458581
+  ]
+ },
+ "B": {
+  "settimane": 160,
+  "composto": 2.468368085175327,
+  "sharpe": 1.7337514620526595,
+  "sortino": 2.951067700739664,
+  "discesa": -0.2170879842683241,
+  "durata_discesa_settimane": 36,
+  "per_anno": {
+   "2021": -0.09067580781588058,
+   "2022": 0.5421630201968388,
+   "2023": 0.20862521698815262,
+   "2024": 1.046371599190734
+  },
+  "settimane_negative": 67,
+  "peggiore": -0.1254270288689681,
+  "migliore": 0.09837614823061334,
+  "quota_5_settimane_migliori": 0.3296944479938964,
+  "quota_3_mesi_migliori": 0.4372655598692011,
+  "mesi_migliori": {
+   "2024-12": 0.22910433436879382,
+   "2024-07": 0.2007230623167801,
+   "2024-11": 0.1585468308303694
+  },
+  "per_clima": {
+   "primi_12": {
+    "settimane": 12,
+    "somma": 0.008024645037845439,
+    "media": 0.0006687204198204533
+   },
+   "ribasso": {
+    "settimane": 28,
+    "somma": 0.30631781168059097,
+    "media": 0.010939921845735391
+   },
+   "laterale": {
+    "settimane": 61,
+    "somma": 0.4460836588491488,
+    "media": 0.007312846866379489
+   },
+   "rialzo": {
+    "settimane": 59,
+    "somma": 0.5851503064400005,
+    "media": 0.009917801804067806
+   }
+  },
+  "lordo_l_anno": 0.2952112341284652,
+  "spese_l_anno": 0.032158035092807985,
+  "funding_l_anno": -0.17425913811680815,
+  "netto_medio_settimana": 0.00840985263754741,
+  "spese_medie_settimana": 0.0006184237517847689,
+  "giro_medio": 1.430317692577923,
+  "esposizione_lorda_media": 2.0,
+  "settimane_con_posizioni": 160,
+  "monete_lunghe_media_min": [
+   26.38125,
+   17
+  ],
+  "monete_corte_media_min": [
+   26.2,
+   5
+  ],
+  "peso_massimo_moneta": 0.5439057802071551,
+  "peso_massimo_mediano_per_settimana": 0.10837480306814011,
+  "settimane_peso_oltre_0_6_a_m1_5": 0,
+  "quota_differenza_5_settimane_migliori": 1.1284019905272968,
+  "differenza_per_anno": {
+   "2021": 0.007847788207735082,
+   "2022": 0.12093205531699412,
+   "2023": -0.10025875491795518,
+   "2024": 0.08657508520458015
+  },
+  "differenza_per_clima": {
+   "primi_12": 0.024189087097077115,
+   "ribasso": 0.09557539800803488,
+   "laterale": 0.03273108858832666,
+   "rialzo": -0.03739939988208446
+  },
+  "differenza_settimana_migliore": [
+   20038,
+   "2024-11-11",
+   0.04789673808547371
+  ],
+  "differenza_settimana_peggiore": [
+   20045,
+   "2024-11-18",
+   -0.028741263794838295
+  ]
+ }
+}

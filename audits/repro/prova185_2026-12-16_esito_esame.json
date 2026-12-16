@@ -1,0 +1,324 @@
+{
+ "serie_185_gia_nel_mazzo": [
+  "185 A",
+  "185 B"
+ ],
+ "committate": {
+  "185 A": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.40 sotto 3; probabilita' che non sia fortuna 0.44 sotto 0,80",
+   "probabilita": 0.44229226113969505,
+   "t_robusto": 2.4035835821932796,
+   "settimane_efficaci": 138,
+   "per_anno": {
+    "2021": -1.9130867071693818,
+    "2022": 0.6242193930177454,
+    "2023": 0.18160243254297048,
+    "2024": 0.7080133792102146
+   },
+   "regola_prima": 0.26043529277516153,
+   "controllo_13": 0.4335629827030141,
+   "gruppo_n": 90,
+   "gruppo_esempi": [
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "15 F3+M1",
+    "19 P1",
+    "19 P2"
+   ],
+   "sharpe": 1.4762730210572699,
+   "probabilita_famiglia_in_v": 1.533420112035084e-37,
+   "famiglia": {
+    "membri": 90,
+    "sharpe": 2.0850142796160407
+   }
+  },
+  "185 B": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.56 sotto 3; probabilita' che non sia fortuna 0.59 sotto 0,80",
+   "probabilita": 0.5932450034169625,
+   "t_robusto": 2.56279939334467,
+   "settimane_efficaci": 114,
+   "per_anno": {
+    "2021": -1.2046511405679516,
+    "2022": 0.4519941605594925,
+    "2023": 0.21818052382904732,
+    "2024": 0.7680672099704253
+   },
+   "regola_prima": 0.42364912478151956,
+   "controllo_13": 0.6031987874383731,
+   "gruppo_n": 90,
+   "gruppo_esempi": [
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "15 F3+M1",
+    "19 P1",
+    "19 P2"
+   ],
+   "sharpe": 1.7337514620526595,
+   "probabilita_famiglia_in_v": 5.699427690131747e-28,
+   "famiglia": {
+    "membri": 90,
+    "sharpe": 2.0850142796160407
+   }
+  },
+  "_mazzo": {
+   "famiglie": 228,
+   "in_v": 176,
+   "dev_v": 0.5580148017165613
+  }
+ },
+ "riferimento_F5_stesse_settimane": {
+  "185 R": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.29 sotto 3; probabilita' che non sia fortuna 0.50 sotto 0,80",
+   "probabilita": 0.49685568408573694,
+   "t_robusto": 2.2856082029406655,
+   "settimane_efficaci": 111,
+   "per_anno": {
+    "2021": -1.306672387268508,
+    "2022": 0.3310621052424987,
+    "2023": 0.3184392787470024,
+    "2024": 0.6814921247658452
+   },
+   "regola_prima": 0.31799356239454846,
+   "controllo_13": 0.4964527432584991,
+   "gruppo_n": 91,
+   "gruppo_esempi": [
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "15 F3+M1",
+    "19 P1",
+    "19 P2"
+   ],
+   "sharpe": 1.5611971098061632
+  },
+  "_mazzo": {
+   "famiglie": 228,
+   "in_v": 176,
+   "dev_v": 0.5580148017165613
+  }
+ },
+ "dal_7_marzo_2022": {
+  "185 A": {
+   "esito": "NON PROMETTENTE: t robusto 2.37 sotto 3; probabilita' che non sia fortuna 0.46 sotto 0,80",
+   "probabilita": 0.46477775192224835,
+   "t_robusto": 2.3672640175276554,
+   "settimane_efficaci": 128,
+   "per_anno": {
+    "2022": 0.4812791617314356,
+    "2023": 0.18160243254297048,
+    "2024": 0.7080133792102146
+   },
+   "regola_prima": 0.28690995101769384,
+   "controllo_13": 0.46023353335057804,
+   "gruppo_n": 90,
+   "gruppo_esempi": [
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "15 F3+M1",
+    "19 P1",
+    "19 P2"
+   ],
+   "sharpe": 1.5098810287491395
+  },
+  "185 B": {
+   "esito": "NON PROMETTENTE: t robusto 2.52 sotto 3; probabilita' che non sia fortuna 0.62 sotto 0,80",
+   "probabilita": 0.6166258789658915,
+   "t_robusto": 2.5238286968097987,
+   "settimane_efficaci": 104,
+   "per_anno": {
+    "2022": 0.3626179687190667,
+    "2023": 0.21818052382904732,
+    "2024": 0.7680672099704253
+   },
+   "regola_prima": 0.4609170471939375,
+   "controllo_13": 0.6270890204555045,
+   "gruppo_n": 90,
+   "gruppo_esempi": [
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "15 F3+M1",
+    "19 P1",
+    "19 P2"
+   ],
+   "sharpe": 1.7872937155840816
+  },
+  "_mazzo": {
+   "famiglie": 228,
+   "in_v": 176,
+   "dev_v": 0.5580148017165613
+  }
+ },
+ "senza_2021": {
+  "185 A": {
+   "esito": "NON PROMETTENTE: t robusto 2.74 sotto 3; probabilita' che non sia fortuna 0.58 sotto 0,80",
+   "probabilita": 0.5825663358024408,
+   "t_robusto": 2.7449372534264715,
+   "settimane_efficaci": 136,
+   "per_anno": {
+    "2022": 0.6242193930177454,
+    "2023": 0.18160243254297048,
+    "2024": 0.7080133792102146
+   },
+   "regola_prima": 0.3995201144006603,
+   "controllo_13": 0.5919447322643374,
+   "gruppo_n": 90,
+   "gruppo_esempi": [
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "15 F3+M1",
+    "19 P1",
+    "19 P2"
+   ],
+   "sharpe": 1.698560105059877
+  },
+  "185 B": {
+   "esito": "NON PROMETTENTE: t robusto 2.80 sotto 3; probabilita' che non sia fortuna 0.68 sotto 0,80",
+   "probabilita": 0.6825307865222573,
+   "t_robusto": 2.7983516700712086,
+   "settimane_efficaci": 112,
+   "per_anno": {
+    "2022": 0.4519941605594925,
+    "2023": 0.21818052382904732,
+    "2024": 0.7680672099704253
+   },
+   "regola_prima": 0.5395835564272363,
+   "controllo_13": 0.6976855870157715,
+   "gruppo_n": 90,
+   "gruppo_esempi": [
+    "6 F2",
+    "8 F3",
+    "12 K1",
+    "15 F3+M1",
+    "19 P1",
+    "19 P2"
+   ],
+   "sharpe": 1.9091863404364953
+  },
+  "_mazzo": {
+   "famiglie": 228,
+   "in_v": 176,
+   "dev_v": 0.5580148017165613
+  }
+ },
+ "vicini": {
+  "A_q0.4": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.82 sotto 3; probabilita' che non sia fortuna 0.65 sotto 0,80",
+   "probabilita": 0.650328998443866,
+   "t_robusto": 2.816227553199052,
+   "sharpe": 1.8196373384679196
+  },
+  "A_q0.45": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.47 sotto 3; probabilita' che non sia fortuna 0.51 sotto 0,80",
+   "probabilita": 0.5051899963937009,
+   "t_robusto": 2.4653949387305483,
+   "sharpe": 1.5752943628290557
+  },
+  "A_q0.5": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.40 sotto 3; probabilita' che non sia fortuna 0.44 sotto 0,80",
+   "probabilita": 0.4422922611396943,
+   "t_robusto": 2.403583582193278,
+   "sharpe": 1.4762730210572688
+  },
+  "A_q0.55": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.36 sotto 3; probabilita' che non sia fortuna 0.43 sotto 0,80",
+   "probabilita": 0.4283682641930627,
+   "t_robusto": 2.35995608348851,
+   "sharpe": 1.453398801871539
+  },
+  "A_q0.6": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.81 sotto 3; probabilita' che non sia fortuna 0.62 sotto 0,80",
+   "probabilita": 0.6158541767426626,
+   "t_robusto": 2.8130329381236967,
+   "sharpe": 1.7589272321609173
+  },
+  "B_a0.4": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.58 sotto 3; probabilita' che non sia fortuna 0.60 sotto 0,80",
+   "probabilita": 0.5975148946599445,
+   "t_robusto": 2.578948649760408,
+   "sharpe": 1.740954266753997
+  },
+  "B_a0.45": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.57 sotto 3; probabilita' che non sia fortuna 0.60 sotto 0,80",
+   "probabilita": 0.5954222223791648,
+   "t_robusto": 2.570815078461181,
+   "sharpe": 1.7374517155251212
+  },
+  "B_a0.5": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.56 sotto 3; probabilita' che non sia fortuna 0.59 sotto 0,80",
+   "probabilita": 0.5932450034169625,
+   "t_robusto": 2.56279939334467,
+   "sharpe": 1.7337514620526595
+  },
+  "B_a0.55": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.56 sotto 3; probabilita' che non sia fortuna 0.59 sotto 0,80",
+   "probabilita": 0.5906422480257959,
+   "t_robusto": 2.5550013279345194,
+   "sharpe": 1.7299622136242918
+  },
+  "B_a0.6": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.55 sotto 3; probabilita' che non sia fortuna 0.59 sotto 0,80",
+   "probabilita": 0.5884496651979151,
+   "t_robusto": 2.547459629019612,
+   "sharpe": 1.7261501981090466
+  },
+  "B_k0.8": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.53 sotto 3; probabilita' che non sia fortuna 0.58 sotto 0,80",
+   "probabilita": 0.5820855291926361,
+   "t_robusto": 2.5265296726628477,
+   "sharpe": 1.7149676983571873
+  },
+  "B_k0.9": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.55 sotto 3; probabilita' che non sia fortuna 0.59 sotto 0,80",
+   "probabilita": 0.5879655486451929,
+   "t_robusto": 2.545821230040756,
+   "sharpe": 1.725305179695769
+  },
+  "B_k1.0": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.56 sotto 3; probabilita' che non sia fortuna 0.59 sotto 0,80",
+   "probabilita": 0.5932450034169625,
+   "t_robusto": 2.56279939334467,
+   "sharpe": 1.7337514620526595
+  },
+  "B_k1.1": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.58 sotto 3; probabilita' che non sia fortuna 0.60 sotto 0,80",
+   "probabilita": 0.5971440554955711,
+   "t_robusto": 2.577467472125208,
+   "sharpe": 1.7403386281239581
+  },
+  "B_k1.2": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.59 sotto 3; probabilita' che non sia fortuna 0.60 sotto 0,80",
+   "probabilita": 0.6004858681780062,
+   "t_robusto": 2.589800545653632,
+   "sharpe": 1.7450841784670417
+  },
+  "A_n6": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.32 sotto 3; probabilita' che non sia fortuna 0.44 sotto 0,80",
+   "probabilita": 0.4446040983151903,
+   "t_robusto": 2.3227056274712967,
+   "sharpe": 1.4770851776823937
+  },
+  "B_n6": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.54 sotto 3; probabilita' che non sia fortuna 0.59 sotto 0,80",
+   "probabilita": 0.5880177666369775,
+   "t_robusto": 2.54161621412095,
+   "sharpe": 1.7253866086359264
+  },
+  "A_n8": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.49 sotto 3; probabilita' che non sia fortuna 0.44 sotto 0,80",
+   "probabilita": 0.43926640963868546,
+   "t_robusto": 2.487948655045129,
+   "sharpe": 1.474744763457086
+  },
+  "B_n8": {
+   "esito": "NON PROMETTENTE: anni non positivi 2021; t robusto 2.55 sotto 3; probabilita' che non sia fortuna 0.59 sotto 0,80",
+   "probabilita": 0.5882592416330231,
+   "t_robusto": 2.5534058377867614,
+   "sharpe": 1.724615450923167
+  }
+ }
+}

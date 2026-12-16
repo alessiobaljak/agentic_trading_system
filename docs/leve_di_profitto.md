@@ -75,6 +75,9 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   strategie: al meglio Sharpe 0,99 contro 1,77) **no**; le quattro in corso a quote fisse sono più regolari di F5 sola. Leva 5 (idee nuove):
   il funding di Gate contro Binance (231, 232 ferme al primo controllo: era F5 con un altro nome; 233 a parità di Binance, Sharpe al meglio
   0,24): **famiglia chiusa**. Leva 1: le correzioni del conto vero (C360 e i Medi) dal revisore degli ordini.
+  Pomeriggio: prova 185 (F5 con la folla che paga) **no** all'esame, ma B batte F5 sugli stessi lunedì (+247% contro +208%, discesa −22%
+  contro −27%; sugli stessi 3 anni F5 ha probabilità 0,50 e B 0,60): revisore e periodo chiuso per decisione del proprietario. Dati nuovi
+  di Bitfinex (corti a margine e prestito in dollari): prove 234, 235, 236 **no**, famiglia chiusa.
 
 ## La tabella, in ordine di guadagno atteso
 
