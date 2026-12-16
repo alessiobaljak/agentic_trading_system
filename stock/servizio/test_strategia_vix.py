@@ -169,3 +169,15 @@ def test_leggi_vix_indirizzo_e_agente():
     v, fonte = sv.leggi_vix(Http())
     assert v == {"2026-12-11": 15.5} and fonte == "cdn-api.cboe.com"
     assert chiamate == [(sv.FONTE_VIX, False, "ricerca-azioni/1.0")]
+
+
+def test_chiusure_spy_non_chiede_oggi():
+    """16 dic 2026: la richiesta delle barre finisce a ieri, mai a oggi (Alpaca gratuito risponde 403 ai dati recenti)."""
+    chieste = []
+
+    def dati(simbolo, inizio, fine):
+        chieste.append(fine)
+        return _dati(simbolo, inizio, fine)
+
+    spy = sv.chiusure_spy(dati, "2026-12-11")
+    assert chieste == ["2026-12-11"] and spy[-1][0] == "2026-12-11"

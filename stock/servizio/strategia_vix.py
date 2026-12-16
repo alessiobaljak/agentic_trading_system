@@ -109,8 +109,9 @@ def leggi_vix(http) -> tuple[dict[str, float], str]:
 def chiusure_spy(alpaca_dati, fino_a: str) -> list[tuple[str, float]]:
     """Barre giornaliere di SPY aggiustate per i dividendi (Alpaca, adjustment=all) fino al giorno `fino_a` compreso."""
     inizio = (datetime.fromisoformat(fino_a) - timedelta(days=40)).strftime("%Y-%m-%d")
-    fine = (datetime.fromisoformat(fino_a) + timedelta(days=1)).strftime("%Y-%m-%d")   # la barra del giorno ha ora 05:00 UTC
-    j = alpaca_dati(SIMBOLO, inizio, fine)
+    # 16 dic 2026: la fine è il giorno `fino_a` stesso (la barra del giorno ha ora 05:00 UTC ed è inclusa). Con «fino_a + 1 giorno»
+    # la richiesta arrivava a oggi e il piano gratuito di Alpaca rispondeva 403 («recent SIP data»): il 15 dicembre nessun ordine.
+    j = alpaca_dati(SIMBOLO, inizio, fino_a)
     barre = (j.get("bars") or {}).get(SIMBOLO, []) if "bars" in j and isinstance(j["bars"], dict) else j.get("bars") or []
     fuori = [(datetime.fromisoformat(b["t"].replace("Z", "+00:00")).astimezone(NEW_YORK).strftime("%Y-%m-%d"), float(b["c"])) for b in barre]
     return [x for x in fuori if x[0] <= fino_a]

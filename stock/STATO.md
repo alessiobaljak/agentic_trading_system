@@ -106,3 +106,10 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 * `paper/` (README, `aggiorna.py`, test di parità con le prove e sul periodo chiuso): linee 60-V1, 60-V5, 61-V1, 61-V2 più lo SPY, da 100,
   dal 16 dicembre 2026. Nessun ordine, nessun conto. Si aggiorna con `python3 -m stock.paper.aggiorna` dopo la chiusura di New York.
 * Le prove non avevano passato l'esame (probabilità di battere lo SPY 0,50-0,61): il paper è per scelta del proprietario.
+
+## La regola sul VIX: nessun ordine anche il 15 dicembre, seconda correzione (16 dicembre)
+* Causa: le barre dello SPY si chiedevano fino a «oggi» e il piano gratuito di Alpaca risponde 403 ai dati recenti; l'allarme del giro della
+  finestra veniva poi cancellato dal giro dopo (5 minuti), quindi in dashboard non si vedeva.
+* Correzione: fine della richiesta = ieri; un giro senza decisione non cancella più l'allarme. Revisione APPROVE
+  (`revisioni/2026-12-16-barre-spy-allarmi.md`), 25 test. Da installare dal proprietario (due file: strategia_vix.py e servizio_azioni.py).
+* Bassi del revisore da fare: test del 403 delle barre senza ordine; allarme vecchio quando la regola è spenta.

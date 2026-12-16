@@ -2,5 +2,13 @@
  "40": {
   "motivo": "decisione del proprietario del 13 dicembre 2026; criteri in prova_040/APERTURA.md; solo la variante X2 (TLT), costo 0,05%",
   "data": "2026-12-13T14:45:50.903647+00:00"
+ },
+ "60": {
+  "motivo": "decisione del proprietario del 16 dicembre 2026; criteri in prova_060/APERTURA.md; solo 60-V1 e 60-V5",
+  "data": "2026-12-16T05:21:37.312739+00:00"
+ },
+ "61": {
+  "motivo": "decisione del proprietario del 16 dicembre 2026; criteri in prova_061/APERTURA.md; solo 61-V1 e 61-V2",
+  "data": "2026-12-16T05:21:37.313470+00:00"
  }
 }

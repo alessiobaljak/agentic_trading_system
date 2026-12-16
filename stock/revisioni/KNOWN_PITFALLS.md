@@ -32,3 +32,7 @@
     scende: lorda fino a 5 volte, contanti negativi senza interessi. Cercare: `max(0.0, eq_prec - lunghe)`; misurare lungo + corto / capitale.
 19. **Corto confrontato con il suo specchio** (prova 64): per un corto coperto «battere il paniere comprato» è quasi automatico; misurare anche
     contro la gamba lunga tenuta (QQQ o SPY).
+20. **Richiesta di dati che arriva a oggi** (servizio, 16 dicembre): il piano gratuito di Alpaca risponde 403 ai dati SIP recenti; con fine = ieri + 1
+    giorno il giro della finestra non ha mai deciso. Cercare: `timedelta(days=1)` nella fine delle richieste di barre.
+21. **Allarme cancellato dal giro dopo** (servizio, 16 dicembre): un giro senza decisione che scrive `allarmi/...: None` nasconde in 5 minuti il
+    problema della finestra. Cercare: azzeramenti di allarmi nei rami che non hanno fatto il lavoro.

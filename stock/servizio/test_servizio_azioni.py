@@ -94,3 +94,27 @@ def test_un_solo_tipo_di_ordine_nel_codice():
     testo = (Path(__file__).parent / "servizio_azioni.py").read_text()
     assert testo.count(".post(") == 1 and ".delete(" not in testo and ".patch(" not in testo
     assert '"time_in_force": "cls"' in testo
+
+
+def test_giro_vix_senza_decisione_non_cancella_l_allarme(monkeypatch, tmp_path):
+    """16 dic 2026: l'allarme scritto nella finestra degli ordini resta finché un giro non decide davvero."""
+    import strategia_vix as sv
+    from datetime import datetime, timezone
+    import servizio_azioni as s
+
+    class A:
+        barre_giornaliere = None
+    a = A()
+    monkeypatch.setattr(sv, "giro_strategia", lambda *a, **k: {"giorno": "2026-12-15", "nota": "fuori dalla finestra degli ordini"})
+    out = s.giro_vix(a, datetime(2026, 12, 15, 21, 0, tzinfo=timezone.utc), tmp_path, [])
+    assert "allarmi/vix" not in out and out["strategie/vix_premio_nota"]["nota"].startswith("fuori")
+
+    def ferma(*a, **k):
+        raise sv.Fermo("prova")
+    monkeypatch.setattr(sv, "giro_strategia", ferma)
+    out = s.giro_vix(a, datetime(2026, 12, 15, 20, 45, tzinfo=timezone.utc), tmp_path, [])
+    assert out["allarmi/vix"]["testo"] == "regola VIX ferma: prova"
+
+    monkeypatch.setattr(sv, "giro_strategia", lambda *a, **k: {"giorno": "2026-12-16", "giorno_segnale": "2026-12-15", "acceso": True})
+    out = s.giro_vix(a, datetime(2026, 12, 16, 20, 45, tzinfo=timezone.utc), tmp_path, [])
+    assert out["allarmi/vix"] is None

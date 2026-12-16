@@ -250,7 +250,8 @@ def giro_vix(alpaca: "AlpacaDemo", adesso: datetime, stato_dir: Path, segreti: l
         # effetto sugli ordini: da rivedere con il prossimo gruppo di modifiche al percorso degli ordini)
         if "giorno_segnale" in stato:
             return {"strategie/vix_premio": stato, "strategie/vix_premio_nota": None, "allarmi/vix": None}
-        return {"strategie/vix_premio_nota": stato, "allarmi/vix": None}
+        # 16 dic 2026: un giro senza decisione non cancella più l'allarme del giro della finestra (prima lo cancellava 5 minuti dopo)
+        return {"strategie/vix_premio_nota": stato}
     except sv.Fermo as e:
         return {"allarmi/vix": {"ora": ora, "testo": f"regola VIX ferma: {e}"[:300]}}
     except Exception as e:
