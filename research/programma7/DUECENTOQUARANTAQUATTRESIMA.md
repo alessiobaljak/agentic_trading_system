@@ -1,6 +1,4 @@
-# Prova 244 (HN)
-
-# Prova (numero da dare) — HN: le monete nuove di Hyperliquid senza perpetuo su Binance, short contro il Bitcoin (la regola N3 della prova 30 su una piattaforma nuova)
+# Prova 244 — HN: le monete nuove di Hyperliquid senza perpetuo su Binance, short contro il Bitcoin (la regola N3 della prova 30 su una piattaforma nuova)
 
 Bozza di strategy-scout del 17 dicembre 2026 (giro delle 08:17), **scritta prima di ogni calcolo**: nessun rendimento di queste monete è stato guardato, nessun
 grafico, nessun conteggio degli eventi (la lettura di `research/data` è vietata allo scout). La esegue strategy-researcher (prima in modalità verifica); giudizio di
