@@ -1,0 +1,63 @@
+{
+ "commit": "92b41ee",
+ "primo_lunedi": "2021-04-12",
+ "ultimo_lunedi": "2024-12-23",
+ "lunedi": 194,
+ "A": {
+  "monete_con_segnale": {
+   "min": 57,
+   "mediana": 100.0,
+   "max": 100
+  },
+  "settimane_sotto_40": 0,
+  "lunedi_saltati": [],
+  "monete_in_lista_mediana": 48.0,
+  "quota_stesso_lato_F5": 0.25890559784178585,
+  "quota_stesso_lato_G1": 0.26560538734706113,
+  "quota_stesso_lato_F5_massimo": 0.4423076923076923,
+  "quota_stesso_lato_G1_massimo": 0.4791666666666667,
+  "quota_lunga_e_corta_F5": {
+   "long": 0.2667401489999469,
+   "short": 0.25154348072571
+  },
+  "quota_lunga_e_corta_G1": {
+   "long": 0.2663442697224454,
+   "short": 0.2653871582429178
+  },
+  "quota_qualunque_lato_F5": 0.5576908901829164,
+  "rango_con_segnale_F5": -0.04634918160304176,
+  "rango_con_rendimento_grezzo_7_giorni": 0.8670013728252157,
+  "rango_con_196_A_scarto_tipico": -0.05825337639017649,
+  "si_ferma": false,
+  "motivi": []
+ },
+ "B": {
+  "monete_con_segnale": {
+   "min": 57,
+   "mediana": 100.0,
+   "max": 100
+  },
+  "settimane_sotto_40": 0,
+  "lunedi_saltati": [],
+  "monete_in_lista_mediana": 48.0,
+  "quota_stesso_lato_F5": 0.26833158393173623,
+  "quota_stesso_lato_G1": 0.279727031526574,
+  "quota_stesso_lato_F5_massimo": 0.5,
+  "quota_stesso_lato_G1_massimo": 0.5,
+  "quota_lunga_e_corta_F5": {
+   "long": 0.2885765940518485,
+   "short": 0.24782466065302058
+  },
+  "quota_lunga_e_corta_G1": {
+   "long": 0.29391430326504686,
+   "short": 0.2653976022317825
+  },
+  "quota_qualunque_lato_F5": 0.5463165968093785,
+  "rango_con_segnale_F5": -0.021764056027960964,
+  "rango_con_rendimento_grezzo_3_giorni": 0.8932831798097486,
+  "rango_con_196_A_scarto_tipico": -0.11407742394077883,
+  "si_ferma": false,
+  "motivi": []
+ },
+ "rango_A_con_B": 0.5683791079944862
+}
