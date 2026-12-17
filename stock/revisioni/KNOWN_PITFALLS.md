@@ -53,3 +53,5 @@
 28. **Placebo dentro la dispersione dello sconto** (prova 88; stesso schema nella 80): il placebo e i controlli negativi allargano V e alzano la
     soglia (0,83 contro 0,12 senza): la prob. con sconto della V3 passa da 0,998 a 0,71. Non è un errore se scritto prima, ma decide l'esito:
     misurare con e senza e chiedere una regola sola per l'area. Cercare: `tutti = [...] for v in fin` con il placebo, `v_simmetrica(tutti)`.
+29. **Orario controllato prima di scaricare i dati** (secondo demo, 17 dicembre): `/v2/clock` letto all'inizio, poi minuti di scarichi, poi l'ordine;
+    un ordine «day» a borsa chiusa Alpaca lo mette in coda per l'apertura. Cercare: `minuti`/`is_open` calcolati una volta e usati dopo scarichi lenti.
