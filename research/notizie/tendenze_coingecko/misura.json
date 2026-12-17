@@ -1,0 +1,102 @@
+{
+ "regole": "research/programma7/DUECENTOCINQUANTACINQUESIMA.md",
+ "seme": 0,
+ "generato": "2026-12-17T20:32:57+00:00",
+ "fonte_ora_commit": "storia vera del repository (gh api)",
+ "giudizio": "IN CORSO (0 casi con le 72 ore complete: il giudizio comincia da 30)",
+ "eventi_validi_dal_18_dicembre": 0,
+ "scartati_dalla_lettura": 0,
+ "ammessi": 0,
+ "scartati_volume_o_non_attivi": 0,
+ "in_attesa_dei_file_del_volume": 0,
+ "in_attesa_commit": 0,
+ "soglie_t": {
+  "30": 2.76,
+  "40": 2.57,
+  "50": 2.41,
+  "60": 2.28
+ },
+ "per_orizzonte_ore": {
+  "24": {
+   "su": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   },
+   "giù": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   }
+  },
+  "72": {
+   "su": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   },
+   "giù": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   }
+  },
+  "168": {
+   "su": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   },
+   "giù": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   }
+  }
+ },
+ "gruppi_72_ore": {},
+ "casi": [],
+ "impronte_file_usati": {}
+}

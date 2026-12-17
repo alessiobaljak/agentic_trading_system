@@ -66,3 +66,12 @@ registro (idea 126 → misura in avanti TC) e la riga nel diario. Nessuna spesa,
 Regole di strategy-scout (strategy-scout, giro delle 20:17 del 17 dicembre; riprende l'idea 126; Barber e Odean 2008, Da, Engelberg e Gao 2011), committate dalla sessione principale prima di ogni calcolo (bozza: `bozze/regole_tendenza_coingecko_2026-12-17.md`).
 F5 di confronto: dal suo motore sugli stessi giorni, o `programma6/risultati_controllo_parita/settimane_F5.csv.gz`; mai
 `programma6/risultati_ventiquattresima/settimane_F5.csv.gz` (voce P44 del backlog). Solo il periodo di sviluppo (`research/VAULT.md`).
+
+## Chiuso prima della prima misura (17 dicembre 2026, sessione principale; nessun evento valido ancora)
+* Il foglio giornaliero scrive «abbinata (il volume si controlla nella misura)»: il filtro dei 5 milioni lo applica la misura, con le
+  candele del giorno dopo; la regola resta la stessa.
+* **Il funding**: quello vero dei file mensili di data.binance.vision quando ci sono; per i giorni del mese in corso, la stima dal premio
+  come fa il paper del programma 6, segnata come stima; il giudizio si rifà con il funding vero quando esce il file del mese.
+* Il funding si conta sulle due gambe (la moneta e il Bitcoin, ognuna con il suo verso); il netto senza la gamba del Bitcoin resta accanto.
+* Cartella delle uscite: `research/notizie/tendenze_coingecko/`. Il volume abbassato a 2 milioni (punto 8) si decide a mano, con la nota
+  scritta, se dopo 3 settimane gli ammessi sono meno di 40.
