@@ -1,0 +1,16 @@
+{
+ "controllo": {
+  "settimane_comuni": 99,
+  "differenza_massima_B": 9.71445146547012e-17,
+  "differenza_massima_F5": 9.71445146547012e-17
+ },
+ "scarico": {
+  "monete": 380,
+  "coppie_moneta_giorno": 70700,
+  "da_scaricare": 630,
+  "scaricati": 630,
+  "404": 0
+ },
+ "ultima_finita": 20794,
+ "conta": null
+}
