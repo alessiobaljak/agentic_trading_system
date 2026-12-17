@@ -1,4 +1,5 @@
 'use client';
+// Pagina «Strategie» dell'area Azioni (17 dicembre 2026).
 
 import { Fragment, useState } from 'react';
 import type { CSSProperties } from 'react';
