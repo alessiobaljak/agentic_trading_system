@@ -1,0 +1,2 @@
+combinazione,quote,n_strategie,sharpe,composto,discesa,anni_neg,corr_F5,guadagno_sharpe,c1_sharpe_piu_0_10,c2_discesa,c3_anni_neg,c4_meglio_rif_btc,in_paper_o_demo,compagne,rango,tipo
+24 F5 + 84 G20 + 206 A + 110 SS + 123 RRB + 83 P9D + 211 A + 128 BP + 90 N3V + 161 A,0.10/0.10/0.10/0.10/0.10/0.10/0.10/0.10/0.10/0.10,10,4.032628492445584,2.190694005011233,-0.03149575144929562,0,0.6313314200660181,1.9983649390876166,True,True,True,True,24 F5=paper;84 G20=no;206 A=no;110 SS=no;123 RRB=no;83 P9D=no;211 A=no;128 BP=no;90 N3V=no;161 A=no,True,1,grande
