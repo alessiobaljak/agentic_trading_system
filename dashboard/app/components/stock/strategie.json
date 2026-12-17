@@ -1,0 +1,3813 @@
+{
+ "aggiornato": "2026-12-17",
+ "aggiornato_elenco": "17 dicembre 2026",
+ "fonte": "stock/ELENCO_PROVE.md e stock/ricerca/prova_NNN/risultati/chiuso_2025_2026.csv",
+ "capitale_ipotesi": 10000.0,
+ "fine_2026": "2026-12-11",
+ "motivi": [
+  {
+   "lettera": "A",
+   "frase": "Il guadagno c'è ma i costi se lo mangiano"
+  },
+  {
+   "lettera": "B",
+   "frase": "Non c'è proprio un vantaggio"
+  },
+  {
+   "lettera": "C",
+   "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+  },
+  {
+   "lettera": "D",
+   "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+  },
+  {
+   "lettera": "E",
+   "frase": "Perde soldi in qualche anno"
+  },
+  {
+   "lettera": "F",
+   "frase": "Non misurabile"
+  }
+ ],
+ "spy": {
+  "numero": "SPY",
+  "nome": "La borsa tenuta (SPY, l'indice S&P 500)",
+  "esito": "confronto",
+  "perche": "",
+  "motivi": [],
+  "con_numeri": true,
+  "riga_tabella": "SPY (borsa tenuta)",
+  "versione": "SPY · SPY_tenuto",
+  "sharpe": 0.73,
+  "annuo": 14.4,
+  "discesa": -33.7,
+  "giorni_guadagno": 55.0,
+  "giorni_n": 2258,
+  "giorni_nota": null,
+  "anni": {
+   "2016": 12.0,
+   "2017": 21.7,
+   "2018": -4.6,
+   "2019": 31.2,
+   "2020": 18.3,
+   "2021": 28.7,
+   "2022": -18.2,
+   "2023": 26.2,
+   "2024": 24.9,
+   "2025": 17.7,
+   "2026": 4.2
+  },
+  "chiuso": {
+   "versione": "SPY tenuto",
+   "sharpe": 0.46,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "fine": null,
+   "file": "(dai file chiuso_2025_2026.csv)"
+  },
+  "capitale": {
+   "iniziale": 10000.0,
+   "finale": 41074.6,
+   "profitto": 31074.6,
+   "dal": "2016",
+   "al": "2026"
+  }
+ },
+ "prove": [
+  {
+   "numero": 1,
+   "nome": "Tenere la borsa solo di notte",
+   "esito": "no",
+   "perche": "A",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 2,
+   "nome": "Comprare negli ultimi e primi giorni del mese",
+   "esito": "no",
+   "perche": "D, E",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 3,
+   "nome": "Azioni che salgono dopo i conti trimestrali",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "3",
+   "versione": "rendimenti_variante_3 · netto",
+   "sharpe": 0.09,
+   "annuo": 2.4,
+   "discesa": -22.9,
+   "giorni_guadagno": 50.9,
+   "giorni_n": 2203,
+   "giorni_nota": null,
+   "anni": {
+    "2016": -3.1,
+    "2017": 4.3,
+    "2018": 4.1,
+    "2019": 2.2,
+    "2020": -8.5,
+    "2021": 6.3,
+    "2022": -8.9,
+    "2023": 13.1,
+    "2024": 14.2,
+    "2025": 3.9,
+    "2026": 10.4
+   },
+   "chiuso": {
+    "versione": "rendimenti_variante_3 · netto (S 8%, H 20)",
+    "sharpe": 0.46,
+    "annuo": 7.3,
+    "discesa": -6.9,
+    "giorni_guadagno": 51.0,
+    "fine": null,
+    "file": "stock/ricerca/prova_003/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 14115.48,
+    "profitto": 4115.48,
+    "dal": "2016",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 4,
+   "nome": "Comprare le azioni scese di più in settimana",
+   "esito": "no",
+   "perche": "A",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "004->039",
+   "versione": "p4_misurato_variante3 · rendimento",
+   "sharpe": 0.55,
+   "annuo": 7.6,
+   "discesa": -26.9,
+   "giorni_guadagno": 50.2,
+   "giorni_n": 921,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 0.3,
+    "2017": -0.2,
+    "2018": -0.4,
+    "2019": -4.2,
+    "2020": 34.1,
+    "2021": 3.6,
+    "2022": 26.3,
+    "2023": 7.7,
+    "2024": 6.3,
+    "2025": 9.8,
+    "2026": 0.0
+   },
+   "chiuso": {
+    "versione": "p4_misurato_variante3 · rendimento (variante 3, costi misurati)",
+    "sharpe": 0.14,
+    "annuo": 5.0,
+    "discesa": -12.7,
+    "giorni_guadagno": 50.4,
+    "fine": null,
+    "file": "stock/ricerca/prova_004/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 21066.85,
+    "profitto": 11066.85,
+    "dal": "2016",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 5,
+   "nome": "La settimana dei conti trimestrali",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "5",
+   "versione": "rendimenti_variante_3 · netto",
+   "sharpe": 0.39,
+   "annuo": 4.3,
+   "discesa": -8.1,
+   "giorni_guadagno": 53.1,
+   "giorni_n": 64,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": 1.1,
+    "2019": -0.5,
+    "2020": 3.3,
+    "2021": 1.3,
+    "2022": 0.7,
+    "2023": 5.2,
+    "2024": 16.6,
+    "2025": -1.9,
+    "2026": -6.1
+   },
+   "chiuso": {
+    "versione": "rendimenti_variante_3 · netto (settimana, solo date ripetute)",
+    "sharpe": -1.08,
+    "annuo": -4.2,
+    "discesa": -10.4,
+    "giorni_guadagno": 45.5,
+    "fine": null,
+    "file": "stock/ricerca/prova_005/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 11977.39,
+    "profitto": 1977.39,
+    "dal": "2018",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 6,
+   "nome": "Le azioni che rendono di più di notte",
+   "esito": "no",
+   "perche": "A",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "006->039",
+   "versione": "p6_misurato_W252 · mis",
+   "sharpe": -1.82,
+   "annuo": -10.1,
+   "discesa": -60.0,
+   "giorni_guadagno": 42.4,
+   "giorni_n": 2036,
+   "giorni_nota": null,
+   "anni": {
+    "2016": -0.8,
+    "2017": -11.3,
+    "2018": -16.3,
+    "2019": -18.1,
+    "2020": -1.4,
+    "2021": -3.7,
+    "2022": -8.8,
+    "2023": -17.1,
+    "2024": -1.9,
+    "2025": -1.1,
+    "2026": 4.0
+   },
+   "chiuso": {
+    "versione": "p6_misurato_W252 · mis (W = 252, costi misurati)",
+    "sharpe": -0.05,
+    "annuo": 1.5,
+    "discesa": -14.1,
+    "giorni_guadagno": 53.7,
+    "fine": null,
+    "file": "stock/ricerca/prova_006/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 4369.14,
+    "profitto": -5630.86,
+    "dal": "2016",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 7,
+   "nome": "Vendere allo scoperto le azioni appena quotate",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "7",
+   "versione": "serie_v3_scritti · rendimento_netto",
+   "sharpe": 0.36,
+   "annuo": 6.9,
+   "discesa": -60.4,
+   "giorni_guadagno": 48.8,
+   "giorni_n": 2106,
+   "giorni_nota": null,
+   "anni": {
+    "2016": -14.8,
+    "2017": -13.1,
+    "2018": -15.8,
+    "2019": -9.7,
+    "2020": -17.6,
+    "2021": 38.5,
+    "2022": 103.0,
+    "2023": 34.4,
+    "2024": 3.5,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 18141.44,
+    "profitto": 8141.44,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 8,
+   "nome": "L'ultima mezz'ora segue la prima",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "8",
+   "versione": "rendimenti_3_ufficiale · netto",
+   "sharpe": -1.39,
+   "annuo": -3.8,
+   "discesa": -29.7,
+   "giorni_guadagno": 42.3,
+   "giorni_n": 977,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": -2.7,
+    "2018": -3.9,
+    "2019": -2.1,
+    "2020": -5.9,
+    "2021": -10.0,
+    "2022": -7.2,
+    "2023": 3.6,
+    "2024": -1.2,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 7364.03,
+    "profitto": -2635.97,
+    "dal": "2017",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 9,
+   "nome": "Entrate e uscite dall'S&P 500",
+   "esito": "—",
+   "perche": "F (poi fatta come 67)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 10,
+   "nome": "Rimbalzo settimanale fra 12 fondi",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "10",
+   "versione": "serie_yahoo_2 · netto",
+   "sharpe": 0.07,
+   "annuo": 2.2,
+   "discesa": -12.5,
+   "giorni_guadagno": 49.5,
+   "giorni_n": 1010,
+   "giorni_nota": null,
+   "anni": {
+    "2016": -2.1,
+    "2017": 2.1,
+    "2018": -1.0,
+    "2019": -1.5,
+    "2020": 7.6,
+    "2021": 0.8,
+    "2022": 1.1,
+    "2023": 5.7,
+    "2024": 7.8,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 12178.61,
+    "profitto": 2178.61,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 11,
+   "nome": "Comprare i settori più forti, vendere i più deboli",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "11",
+   "versione": "serie_variante_2 · rendimento_netto",
+   "sharpe": -0.04,
+   "annuo": 1.3,
+   "discesa": -14.8,
+   "giorni_guadagno": 49.5,
+   "giorni_n": 2264,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 0.3,
+    "2017": -1.5,
+    "2018": 4.1,
+    "2019": 1.3,
+    "2020": 12.2,
+    "2021": -9.2,
+    "2022": 12.0,
+    "2023": -3.6,
+    "2024": -1.8,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 11253.37,
+    "profitto": 1253.37,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 12,
+   "nome": "Come la 6, con meno operazioni",
+   "esito": "no",
+   "perche": "A",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "12",
+   "versione": "serie_2 · meta",
+   "sharpe": 0.22,
+   "annuo": 3.9,
+   "discesa": -22.2,
+   "giorni_guadagno": 51.7,
+   "giorni_n": 2063,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 1.3,
+    "2017": 11.6,
+    "2018": 0.4,
+    "2019": -7.5,
+    "2020": 7.0,
+    "2021": 8.8,
+    "2022": 3.4,
+    "2023": -10.3,
+    "2024": 21.0,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 13717.03,
+    "profitto": 3717.03,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 13,
+   "nome": "Come la 6, con i costi veri misurati",
+   "esito": "no",
+   "perche": "A, E",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "13",
+   "versione": "serie_1 · netto",
+   "sharpe": 1.17,
+   "annuo": 10.5,
+   "discesa": -9.1,
+   "giorni_guadagno": 56.0,
+   "giorni_n": 2036,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 1.2,
+    "2017": 9.3,
+    "2018": 3.0,
+    "2019": 1.1,
+    "2020": 20.8,
+    "2021": 17.9,
+    "2022": 12.1,
+    "2023": 1.7,
+    "2024": 19.6,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 22368.02,
+    "profitto": 12368.02,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 14,
+   "nome": "La stessa mezz'ora del giorno prima",
+   "esito": "no",
+   "perche": "A (guadagno 2 centesimi, costo quasi 10)",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "14",
+   "versione": "serie_variante_2 · netto",
+   "sharpe": -8.06,
+   "annuo": -21.3,
+   "discesa": -88.2,
+   "giorni_guadagno": 24.9,
+   "giorni_n": 2245,
+   "giorni_nota": null,
+   "anni": {
+    "2016": -21.4,
+    "2017": -23.0,
+    "2018": -19.5,
+    "2019": -22.8,
+    "2020": -22.5,
+    "2021": -21.8,
+    "2022": -23.0,
+    "2023": -17.0,
+    "2024": -18.9,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 1181.48,
+    "profitto": -8818.52,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 15,
+   "nome": "Il mese in cui si paga il dividendo",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "15",
+   "versione": "rendimenti_variante_2 · netto",
+   "sharpe": -0.32,
+   "annuo": 0.9,
+   "discesa": -13.6,
+   "giorni_guadagno": 47.2,
+   "giorni_n": 1761,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": 0.2,
+    "2019": 0.1,
+    "2020": -9.0,
+    "2021": 7.1,
+    "2022": 8.0,
+    "2023": -1.1,
+    "2024": 2.2,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 10670.96,
+    "profitto": 670.96,
+    "dal": "2018",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 16,
+   "nome": "Azioni vicine al massimo dell'anno",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "16",
+   "versione": "serie_1 · netto",
+   "sharpe": 0.13,
+   "annuo": 2.8,
+   "discesa": -37.4,
+   "giorni_guadagno": 53.5,
+   "giorni_n": 2012,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": -1.3,
+    "2018": 6.3,
+    "2019": -7.3,
+    "2020": -7.6,
+    "2021": 12.3,
+    "2022": 30.5,
+    "2023": -17.9,
+    "2024": 15.7,
+    "2025": -6.6,
+    "2026": 1.7
+   },
+   "chiuso": {
+    "versione": "serie_1 · netto (50 lunghi / 50 corti, massimo a 252 giorni)",
+    "sharpe": -0.23,
+    "annuo": -2.6,
+    "discesa": -23.6,
+    "giorni_guadagno": 49.2,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_016/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 11883.29,
+    "profitto": 1883.29,
+    "dal": "2017",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 17,
+   "nome": "Comprare il giorno prima della banca centrale",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "17",
+   "versione": "serie_v3_peso1_senza_leva · 0",
+   "sharpe": 0.22,
+   "annuo": 2.6,
+   "discesa": -3.8,
+   "giorni_guadagno": 63.4,
+   "giorni_n": 71,
+   "giorni_nota": null,
+   "anni": {
+    "2016": -1.1,
+    "2017": 0.4,
+    "2018": 3.6,
+    "2019": 0.5,
+    "2020": 5.3,
+    "2021": -1.4,
+    "2022": 11.2,
+    "2023": 2.0,
+    "2024": 3.4,
+    "2025": -0.1,
+    "2026": 0.4
+   },
+   "chiuso": {
+    "versione": "serie_v3_peso1_senza_leva · 0 (QQQ, peso 1, senza leva)",
+    "sharpe": -2.91,
+    "annuo": 0.2,
+    "discesa": -1.4,
+    "giorni_guadagno": 1.8,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_017/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 12626.58,
+    "profitto": 2626.58,
+    "dal": "2016",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 18,
+   "nome": "111 segnali da manuale sulle azioni",
+   "esito": "no",
+   "perche": "A, B",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    },
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "018->039",
+   "versione": "serie_nette · 2 tendenza K252 S21",
+   "sharpe": 0.41,
+   "annuo": 8.1,
+   "discesa": -28.9,
+   "giorni_guadagno": 53.7,
+   "giorni_n": 2006,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": 1.0,
+    "2018": -1.8,
+    "2019": 3.2,
+    "2020": 24.7,
+    "2021": -5.5,
+    "2022": 22.2,
+    "2023": 1.9,
+    "2024": 23.4,
+    "2025": 24.7,
+    "2026": -2.1
+   },
+   "chiuso": {
+    "versione": "018->039 · serie_nette · 2 tendenza K252 S21 | H5 (costi misurati)",
+    "sharpe": 0.37,
+    "annuo": 10.8,
+    "discesa": -33.0,
+    "giorni_guadagno": 56.4,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_018/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 22626.66,
+    "profitto": 12626.66,
+    "dal": "2017",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 19,
+   "nome": "462 strategie dentro la giornata",
+   "esito": "no",
+   "perche": "A",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "19",
+   "versione": "serie_nette · VWAP",
+   "sharpe": 0.81,
+   "annuo": 4.1,
+   "discesa": -2.0,
+   "giorni_guadagno": 55.9,
+   "giorni_n": 1433,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 1.3,
+    "2017": 0.1,
+    "2018": 3.6,
+    "2019": 1.8,
+    "2020": 12.4,
+    "2021": 3.9,
+    "2022": 2.4,
+    "2023": 4.7,
+    "2024": 6.0,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 14193.37,
+    "profitto": 4193.37,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 20,
+   "nome": "556 strategie su eventi (salti, notizie)",
+   "esito": "no",
+   "perche": "A, B",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    },
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "20",
+   "versione": "serie_nette · CAL",
+   "sharpe": 1.13,
+   "annuo": 12.1,
+   "discesa": -13.1,
+   "giorni_guadagno": 51.9,
+   "giorni_n": 801,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 10.2,
+    "2017": 10.7,
+    "2018": 14.2,
+    "2019": 15.1,
+    "2020": 23.0,
+    "2021": 7.9,
+    "2022": -0.6,
+    "2023": 18.4,
+    "2024": 11.6,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 27951.14,
+    "profitto": 17951.14,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 21,
+   "nome": "Gli stessi segnali sulle azioni piccole",
+   "esito": "no",
+   "perche": "A, B",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    },
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "021->039",
+   "versione": "serie_nette · ASIMM",
+   "sharpe": 0.33,
+   "annuo": 5.0,
+   "discesa": -34.6,
+   "giorni_guadagno": 51.7,
+   "giorni_n": 1991,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": 22.4,
+    "2018": -6.8,
+    "2019": 1.3,
+    "2020": -9.7,
+    "2021": -3.6,
+    "2022": 9.0,
+    "2023": 19.1,
+    "2024": 12.1,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 14639.14,
+    "profitto": 4639.14,
+    "dal": "2017",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 22,
+   "nome": "Dati dei bilanci (utili, qualità, riacquisti)",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "22",
+   "versione": "serie_nette · RIACQUISTI",
+   "sharpe": 0.97,
+   "annuo": 7.2,
+   "discesa": -5.9,
+   "giorni_guadagno": 51.6,
+   "giorni_n": 2138,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 8.0,
+    "2017": 0.9,
+    "2018": 6.8,
+    "2019": 9.5,
+    "2020": 4.1,
+    "2021": 9.4,
+    "2022": 5.1,
+    "2023": 11.5,
+    "2024": 6.0,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 18028.18,
+    "profitto": 8028.18,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 23,
+   "nome": "Riacquisti di azioni proprie, dati puliti",
+   "esito": "no",
+   "perche": "D",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "23",
+   "versione": "serie_nette · RIACQUISTI_PULITI",
+   "sharpe": 0.39,
+   "annuo": 4.6,
+   "discesa": -11.3,
+   "giorni_guadagno": 50.2,
+   "giorni_n": 2138,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 10.6,
+    "2017": 1.8,
+    "2018": 0.3,
+    "2019": 7.7,
+    "2020": -0.5,
+    "2021": 7.4,
+    "2022": 5.5,
+    "2023": 3.9,
+    "2024": 2.5,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 14602.89,
+    "profitto": 4602.89,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 24,
+   "nome": "Acquisti dei dirigenti",
+   "esito": "—",
+   "perche": "F (dati bloccati)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 25,
+   "nome": "Cambi nel testo dei bilanci",
+   "esito": "—",
+   "perche": "F (dati troppo grandi)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 26,
+   "nome": "Ora e giorno dei comunicati degli utili",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "26",
+   "versione": "serie_nette · VENERDI",
+   "sharpe": 0.11,
+   "annuo": 2.4,
+   "discesa": -14.7,
+   "giorni_guadagno": 50.2,
+   "giorni_n": 2200,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 0.1,
+    "2017": 0.4,
+    "2018": 2.8,
+    "2019": 2.9,
+    "2020": -2.4,
+    "2021": 4.8,
+    "2022": -5.9,
+    "2023": 10.1,
+    "2024": 9.4,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 12324.85,
+    "profitto": 2324.85,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 27,
+   "nome": "Allarmi nei documenti delle società",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "27",
+   "versione": "serie_nette · SC_13D",
+   "sharpe": 0.55,
+   "annuo": 2.1,
+   "discesa": -0.0,
+   "giorni_guadagno": 75.0,
+   "giorni_n": 4,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 0.2,
+    "2017": 1.7,
+    "2018": 1.9,
+    "2019": 2.1,
+    "2020": 0.4,
+    "2021": 0.0,
+    "2022": 2.0,
+    "2023": 5.2,
+    "2024": 5.1,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 12004.41,
+    "profitto": 2004.41,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 28,
+   "nome": "102 strategie fra paesi, obbligazioni e oro",
+   "esito": "no",
+   "perche": "E",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "28",
+   "versione": "serie_nette · G miscele classi",
+   "sharpe": 0.92,
+   "annuo": 10.6,
+   "discesa": -21.5,
+   "giorni_guadagno": 55.4,
+   "giorni_n": 2264,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 8.7,
+    "2017": 16.4,
+    "2018": 0.5,
+    "2019": 21.6,
+    "2020": 19.6,
+    "2021": 6.7,
+    "2022": -14.3,
+    "2023": 21.0,
+    "2024": 20.8,
+    "2025": 27.4,
+    "2026": 2.5
+   },
+   "chiuso": {
+    "versione": "G miscele classi · inverso_volatilita_63 · SPY,TLT,GLD",
+    "sharpe": 0.99,
+    "annuo": 14.8,
+    "discesa": -8.6,
+    "giorni_guadagno": 55.3,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_028/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 32277.82,
+    "profitto": 22277.82,
+    "dal": "2016",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 29,
+   "nome": "Combinare i 37 segnali della 18",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "29",
+   "versione": "serie_nette · b media dei segni",
+   "sharpe": -0.65,
+   "annuo": -4.6,
+   "discesa": -34.1,
+   "giorni_guadagno": 48.8,
+   "giorni_n": 1656,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": -0.4,
+    "2019": -2.3,
+    "2020": -18.5,
+    "2021": -10.4,
+    "2022": 12.0,
+    "2023": -5.9,
+    "2024": -1.8,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 7354.25,
+    "profitto": -2645.75,
+    "dal": "2018",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 30,
+   "nome": "Misura dei costi veri (non una strategia)",
+   "esito": "—",
+   "perche": "serve alle altre",
+   "motivi": [],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 31,
+   "nome": "I segnali della 18 sulle azioni grandi",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "031->039",
+   "versione": "serie_nette · 1 rimbalzo K3",
+   "sharpe": 0.42,
+   "annuo": 5.2,
+   "discesa": -22.1,
+   "giorni_guadagno": 49.5,
+   "giorni_n": 2196,
+   "giorni_nota": null,
+   "anni": {
+    "2016": -1.2,
+    "2017": 1.4,
+    "2018": 0.8,
+    "2019": -2.5,
+    "2020": 25.4,
+    "2021": 1.4,
+    "2022": 13.8,
+    "2023": 1.9,
+    "2024": 6.9,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 15519.93,
+    "profitto": 5519.93,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 32,
+   "nome": "Copiare gli acquisti dei politici della Camera",
+   "esito": "no",
+   "perche": "B (arrivano 24-32 giorni dopo)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "32",
+   "versione": "serie_nette · A acquisti",
+   "sharpe": 0.38,
+   "annuo": 4.8,
+   "discesa": -16.5,
+   "giorni_guadagno": 50.1,
+   "giorni_n": 2216,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 2.9,
+    "2017": 6.0,
+    "2018": -6.6,
+    "2019": 4.5,
+    "2020": 5.2,
+    "2021": 11.8,
+    "2022": 12.3,
+    "2023": 6.2,
+    "2024": 2.1,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 15246.56,
+    "profitto": 5246.56,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 33,
+   "nome": "Coppie di azioni simili",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "33",
+   "versione": "serie_nette · B residuo",
+   "sharpe": -0.22,
+   "annuo": 1.9,
+   "discesa": -1.7,
+   "giorni_guadagno": 48.3,
+   "giorni_n": 2002,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": -0.8,
+    "2018": -0.1,
+    "2019": 2.9,
+    "2020": 0.3,
+    "2021": -0.8,
+    "2022": 2.1,
+    "2023": 6.6,
+    "2024": 5.4,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 11639.35,
+    "profitto": 1639.35,
+    "dal": "2017",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 34,
+   "nome": "La regola sul VIX (quella sul conto demo)",
+   "esito": "no",
+   "perche": "E (un anno negativo); la più forte delle prime",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "34",
+   "versione": "serie_nette · B premio",
+   "sharpe": 1.08,
+   "annuo": 16.9,
+   "discesa": -16.8,
+   "giorni_guadagno": 53.4,
+   "giorni_n": 1973,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 8.6,
+    "2017": 19.4,
+    "2018": -3.4,
+    "2019": 22.2,
+    "2020": 32.5,
+    "2021": 26.4,
+    "2022": 0.1,
+    "2023": 24.9,
+    "2024": 27.2,
+    "2025": 7.0,
+    "2026": 13.1
+   },
+   "chiuso": {
+    "versione": "B premio|R=10|positivo|lungo_o_fuori",
+    "sharpe": 0.44,
+    "annuo": 10.4,
+    "discesa": -17.3,
+    "giorni_guadagno": 52.0,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_034/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 49337.31,
+    "profitto": 39337.31,
+    "dal": "2016",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 35,
+   "nome": "Ritorno alla media da manuale (RSI)",
+   "esito": "no",
+   "perche": "D",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "35",
+   "versione": "serie_nette · A IBS",
+   "sharpe": 0.82,
+   "annuo": 11.0,
+   "discesa": -13.2,
+   "giorni_guadagno": 61.0,
+   "giorni_n": 415,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 0.4,
+    "2017": 5.3,
+    "2018": 8.5,
+    "2019": 16.0,
+    "2020": 14.3,
+    "2021": 11.3,
+    "2022": 17.9,
+    "2023": 15.9,
+    "2024": 10.6,
+    "2025": -2.1,
+    "2026": 7.2
+   },
+   "chiuso": {
+    "versione": "A IBS|QQQ|soglia=0.1|uscita=t+2",
+    "sharpe": -0.1,
+    "annuo": 2.6,
+    "discesa": -9.9,
+    "giorni_guadagno": 52.4,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_035/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 26848.56,
+    "profitto": 16848.56,
+    "dal": "2016",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 36,
+   "nome": "La regola sul VIX in 17 versioni insieme",
+   "esito": "no",
+   "perche": "D, E",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "36",
+   "versione": "serie_nette · V2_maggioranza_9_su_17",
+   "sharpe": 0.9,
+   "annuo": 14.5,
+   "discesa": -19.5,
+   "giorni_guadagno": 53.7,
+   "giorni_n": 2008,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 12.1,
+    "2017": 21.9,
+    "2018": 2.8,
+    "2019": 15.8,
+    "2020": 26.6,
+    "2021": 26.8,
+    "2022": -11.4,
+    "2023": 20.3,
+    "2024": 21.0,
+    "2025": 10.5,
+    "2026": 6.9
+   },
+   "chiuso": {
+    "versione": "V2_maggioranza_9_su_17",
+    "sharpe": 0.37,
+    "annuo": 9.0,
+    "discesa": -17.4,
+    "giorni_guadagno": 52.2,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_036/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 39782.19,
+    "profitto": 29782.19,
+    "dal": "2016",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 37,
+   "nome": "La skill da trader: rottura della prima mezz'ora",
+   "esito": "no",
+   "perche": "B (perde −4,8% l'anno)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "37",
+   "versione": "serie_nette · 1_di_serie",
+   "sharpe": -0.34,
+   "annuo": -3.7,
+   "discesa": -48.6,
+   "giorni_guadagno": 42.4,
+   "giorni_n": 2245,
+   "giorni_nota": null,
+   "anni": {
+    "2016": -16.6,
+    "2017": 0.9,
+    "2018": -14.9,
+    "2019": -16.1,
+    "2020": 2.4,
+    "2021": 8.9,
+    "2022": -21.3,
+    "2023": 11.1,
+    "2024": 21.8,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 7135.31,
+    "profitto": -2864.69,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 38,
+   "nome": "Gli schemi dello scanner della skill",
+   "esito": "no",
+   "perche": "B (perdono tutti)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "38",
+   "versione": "serie_nette · 5_oversold_bounce",
+   "sharpe": -0.04,
+   "annuo": 0.6,
+   "discesa": -38.4,
+   "giorni_guadagno": 42.3,
+   "giorni_n": 1589,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 5.5,
+    "2017": -4.9,
+    "2018": -32.1,
+    "2019": 9.1,
+    "2020": 20.7,
+    "2021": -1.1,
+    "2022": -4.3,
+    "2023": 13.0,
+    "2024": 10.4,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 10592.31,
+    "profitto": 592.31,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 39,
+   "nome": "Rifatte le 4, 6, 18, 21, 31 con i costi veri",
+   "esito": "no",
+   "perche": "A",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 40,
+   "nome": "Regola VIX con obbligazioni quando si esce",
+   "esito": "no",
+   "perche": "E; sul 2025-2026 rende la metà della borsa",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "40",
+   "versione": "serie_nette · X2_TLT",
+   "sharpe": 0.98,
+   "annuo": 16.5,
+   "discesa": -22.7,
+   "giorni_guadagno": 54.9,
+   "giorni_n": 2259,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 13.0,
+    "2017": 22.1,
+    "2018": 2.3,
+    "2019": 17.7,
+    "2020": 32.0,
+    "2021": 27.3,
+    "2022": -9.2,
+    "2023": 26.1,
+    "2024": 23.7,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 39538.41,
+    "profitto": 29538.41,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 41,
+   "nome": "Regola VIX più la curva del VIX",
+   "esito": "no",
+   "perche": "E (2022 −19%)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "41",
+   "versione": "serie_nette · V5_ordine_apertura_w36",
+   "sharpe": 0.87,
+   "annuo": 13.7,
+   "discesa": -20.0,
+   "giorni_guadagno": 55.3,
+   "giorni_n": 2217,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 8.8,
+    "2017": 21.4,
+    "2018": -0.8,
+    "2019": 17.1,
+    "2020": 20.5,
+    "2021": 29.3,
+    "2022": -12.2,
+    "2023": 23.8,
+    "2024": 21.8,
+    "2025": 8.6,
+    "2026": 1.0
+   },
+   "chiuso": {
+    "versione": "V5_ordine_apertura_w36",
+    "sharpe": 0.13,
+    "annuo": 4.9,
+    "discesa": -19.4,
+    "giorni_guadagno": 53.4,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_041/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 34714.86,
+    "profitto": 24714.86,
+    "dal": "2016",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 42,
+   "nome": "Regola VIX più il credito",
+   "esito": "no",
+   "perche": "C",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "42",
+   "versione": "serie_nette · V1_media_M50",
+   "sharpe": 0.61,
+   "annuo": 8.8,
+   "discesa": -28.9,
+   "giorni_guadagno": 53.8,
+   "giorni_n": 2222,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 6.2,
+    "2017": 16.6,
+    "2018": -3.7,
+    "2019": 12.7,
+    "2020": 24.2,
+    "2021": 24.6,
+    "2022": -23.3,
+    "2023": 14.4,
+    "2024": 17.3,
+    "2025": 11.9,
+    "2026": 12.3
+   },
+   "chiuso": {
+    "versione": "V1_media_M50",
+    "sharpe": 0.78,
+    "annuo": 12.5,
+    "discesa": -10.5,
+    "giorni_guadagno": 52.3,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_042/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 26899.37,
+    "profitto": 16899.37,
+    "dal": "2016",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 43,
+   "nome": "Fondi a leva venduti in coppia",
+   "esito": "no",
+   "perche": "C",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "43",
+   "versione": "serie_nette · V5_SOXL_SOXS_mensile",
+   "sharpe": 0.46,
+   "annuo": 9.8,
+   "discesa": -28.6,
+   "giorni_guadagno": 46.5,
+   "giorni_n": 2264,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 0.5,
+    "2017": -1.5,
+    "2018": 10.7,
+    "2019": -12.7,
+    "2020": 53.4,
+    "2021": 26.3,
+    "2022": 4.9,
+    "2023": -16.2,
+    "2024": 42.4,
+    "2025": 34.2,
+    "2026": -31.3
+   },
+   "chiuso": {
+    "versione": "V5_SOXL_SOXS_mensile",
+    "sharpe": 0.14,
+    "annuo": -4.1,
+    "discesa": -64.9,
+    "giorni_guadagno": 43.2,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_043/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 21391.03,
+    "profitto": 11391.03,
+    "dal": "2016",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 44,
+   "nome": "Società separate dalla madre",
+   "esito": "—",
+   "perche": "F (troppo pochi casi)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 45,
+   "nome": "Ribilanciamento dei fondi bilanciati",
+   "esito": "no",
+   "perche": "C",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "45",
+   "versione": "serie_nette · mensile",
+   "sharpe": 0.24,
+   "annuo": 3.3,
+   "discesa": -13.6,
+   "giorni_guadagno": 38.7,
+   "giorni_n": 432,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 9.3,
+    "2017": -0.7,
+    "2018": 8.4,
+    "2019": 0.5,
+    "2020": -8.6,
+    "2021": 2.4,
+    "2022": 2.6,
+    "2023": 6.5,
+    "2024": 11.1,
+    "2025": 5.3,
+    "2026": 4.9
+   },
+   "chiuso": {
+    "versione": "mensile|finestra A|forma 1",
+    "sharpe": 0.27,
+    "annuo": 5.3,
+    "discesa": -2.8,
+    "giorni_guadagno": 43.5,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_045/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 14839.72,
+    "profitto": 4839.72,
+    "dal": "2016",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 46,
+   "nome": "I 212 segnali degli studi pubblicati",
+   "esito": "no",
+   "perche": "B (358 su 567 negativi)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 47,
+   "nome": "Miscele dei segnali pubblicati",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 48,
+   "nome": "I portafogli dei grandi gestori",
+   "esito": "—",
+   "perche": "F (sito bloccato)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 49,
+   "nome": "Posizioni dei grandi nei futures sulla borsa",
+   "esito": "no",
+   "perche": "C",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "49",
+   "versione": "rendimenti_giornalieri · 7",
+   "sharpe": 0.43,
+   "annuo": 6.0,
+   "discesa": -25.1,
+   "giorni_guadagno": 52.8,
+   "giorni_n": 2258,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 8.4,
+    "2017": 6.5,
+    "2018": -3.2,
+    "2019": 23.7,
+    "2020": -2.4,
+    "2021": -21.7,
+    "2022": 9.8,
+    "2023": 21.2,
+    "2024": 20.5,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 16940.55,
+    "profitto": 6940.55,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 50,
+   "nome": "Indici delle strategie con le opzioni",
+   "esito": "no",
+   "perche": "C",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "50",
+   "versione": "serie_nette · B3_VIX9D_sopra_VIX_fuori",
+   "sharpe": 0.74,
+   "annuo": 10.3,
+   "discesa": -16.9,
+   "giorni_guadagno": 50.9,
+   "giorni_n": 1859,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 11.7,
+    "2017": 16.0,
+    "2018": 1.6,
+    "2019": 16.2,
+    "2020": 19.3,
+    "2021": 18.3,
+    "2022": -8.5,
+    "2023": 13.6,
+    "2024": 7.1,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 24033.95,
+    "profitto": 14033.95,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 51,
+   "nome": "Vendite allo scoperto di ogni giorno",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "51",
+   "versione": "serie_nette · 12_C_H10_spy",
+   "sharpe": -0.36,
+   "annuo": -1.4,
+   "discesa": -27.5,
+   "giorni_guadagno": 50.1,
+   "giorni_n": 1489,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": -1.2,
+    "2020": -18.8,
+    "2021": 1.2,
+    "2022": 6.4,
+    "2023": 1.8,
+    "2024": 4.3,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 9172.07,
+    "profitto": -827.93,
+    "dal": "2019",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 52,
+   "nome": "Le visite su Wikipedia",
+   "esito": "—",
+   "perche": "F (sito bloccato)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 53,
+   "nome": "I soldi messi in giro dalla banca centrale",
+   "esito": "no",
+   "perche": "C",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "53",
+   "versione": "rendimenti_giornalieri · 8",
+   "sharpe": 0.65,
+   "annuo": 11.9,
+   "discesa": -33.7,
+   "giorni_guadagno": 53.6,
+   "giorni_n": 1935,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 19.5,
+    "2017": 15.6,
+    "2018": -13.2,
+    "2019": 34.3,
+    "2020": 0.9,
+    "2021": 24.7,
+    "2022": -6.5,
+    "2023": 16.4,
+    "2024": 24.6,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 27476.52,
+    "profitto": 17476.52,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 54,
+   "nome": "Il Bitcoin del fine settimana",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "54",
+   "versione": "rendimenti_giornalieri · 1",
+   "sharpe": -0.53,
+   "annuo": 0.2,
+   "discesa": -11.3,
+   "giorni_guadagno": 51.5,
+   "giorni_n": 229,
+   "giorni_nota": null,
+   "anni": {
+    "2016": -1.0,
+    "2017": 1.1,
+    "2018": -10.3,
+    "2019": 0.6,
+    "2020": 9.2,
+    "2021": -5.4,
+    "2022": 3.2,
+    "2023": 5.5,
+    "2024": 0.1,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 10168.5,
+    "profitto": 168.5,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 55,
+   "nome": "Quante azioni salgono insieme",
+   "esito": "no",
+   "perche": "C, E",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "55",
+   "versione": "rendimenti_giornalieri · 1",
+   "sharpe": 0.77,
+   "annuo": 11.5,
+   "discesa": -19.0,
+   "giorni_guadagno": 54.9,
+   "giorni_n": 1593,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": 15.0,
+    "2018": 1.3,
+    "2019": 21.4,
+    "2020": 17.6,
+    "2021": 28.7,
+    "2022": -17.1,
+    "2023": 4.8,
+    "2024": 24.9,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 23226.84,
+    "profitto": 13226.84,
+    "dal": "2017",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 56,
+   "nome": "L'incertezza dai giornali",
+   "esito": "no",
+   "perche": "C, E",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "56",
+   "versione": "rendimenti_giornalieri · 4",
+   "sharpe": 0.74,
+   "annuo": 12.3,
+   "discesa": -24.4,
+   "giorni_guadagno": 53.5,
+   "giorni_n": 1981,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 10.9,
+    "2017": 16.0,
+    "2018": 2.5,
+    "2019": 15.8,
+    "2020": 20.6,
+    "2021": 26.2,
+    "2022": -17.0,
+    "2023": 26.2,
+    "2024": 16.3,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 28310.39,
+    "profitto": 18310.39,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 57,
+   "nome": "Il Bitcoin al contrario prima della riapertura",
+   "esito": "no",
+   "perche": "A (guadagno 0,06% a volta)",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "57",
+   "versione": "rendimenti_giornalieri · 4",
+   "sharpe": 0.44,
+   "annuo": 5.1,
+   "discesa": -23.9,
+   "giorni_guadagno": 52.3,
+   "giorni_n": 491,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 4.0,
+    "2017": -1.1,
+    "2018": 24.1,
+    "2019": 3.3,
+    "2020": 18.4,
+    "2021": 1.9,
+    "2022": -14.4,
+    "2023": 1.7,
+    "2024": 12.7,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 15607.96,
+    "profitto": 5607.96,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 58,
+   "nome": "Fondi che comprano o vendono la paura",
+   "esito": "no",
+   "perche": "C, E",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "58",
+   "versione": "rendimenti_giornalieri · V1_SVXY_calma",
+   "sharpe": 0.25,
+   "annuo": 3.7,
+   "discesa": -14.1,
+   "giorni_guadagno": 53.9,
+   "giorni_n": 1470,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 21.8,
+    "2017": 26.2,
+    "2018": -1.4,
+    "2019": -2.8,
+    "2020": 1.3,
+    "2021": -2.1,
+    "2022": -5.8,
+    "2023": 9.6,
+    "2024": -8.0,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 13876.86,
+    "profitto": 3876.86,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 59,
+   "nome": "Fondi asiatici che tornano indietro di notte",
+   "esito": "no",
+   "perche": "A",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "59",
+   "versione": "rendimenti_giornalieri · 2",
+   "sharpe": -0.11,
+   "annuo": 1.6,
+   "discesa": -7.3,
+   "giorni_guadagno": 44.8,
+   "giorni_n": 355,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 0.1,
+    "2017": 0.6,
+    "2018": 2.2,
+    "2019": 1.0,
+    "2020": 7.9,
+    "2021": -2.3,
+    "2022": -3.2,
+    "2023": 5.1,
+    "2024": 3.0,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 11482.48,
+    "profitto": 1482.48,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 60,
+   "nome": "Più borsa quando è calma (anche il doppio)",
+   "esito": "no",
+   "perche": "D; sul 2025-2026 sotto la borsa",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "60",
+   "versione": "rendimenti_giornalieri · V2",
+   "sharpe": 0.86,
+   "annuo": 13.0,
+   "discesa": -21.3,
+   "giorni_guadagno": 56.4,
+   "giorni_n": 2258,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 16.0,
+    "2017": 21.8,
+    "2018": -5.0,
+    "2019": 25.5,
+    "2020": 5.2,
+    "2021": 27.9,
+    "2022": -14.8,
+    "2023": 25.2,
+    "2024": 24.0,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 29979.51,
+    "profitto": 19979.51,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 61,
+   "nome": "Borsa più scommesse di tendenza su 4 investimenti",
+   "esito": "no",
+   "perche": "D; sul 2025-2026 sopra la borsa, ma con 20 investimenti sparisce (73)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "61",
+   "versione": "rendimenti_giornalieri · V2_126_lunghe_e_cort",
+   "sharpe": 0.22,
+   "annuo": 3.6,
+   "discesa": -19.2,
+   "giorni_guadagno": 52.1,
+   "giorni_n": 2264,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 4.2,
+    "2017": -5.8,
+    "2018": -3.4,
+    "2019": 12.8,
+    "2020": 21.0,
+    "2021": 5.3,
+    "2022": 13.8,
+    "2023": -12.5,
+    "2024": 0.9,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 13691.78,
+    "profitto": 3691.78,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 62,
+   "nome": "Scommesse al ribasso su tutta la borsa",
+   "esito": "no",
+   "perche": "D",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "62",
+   "versione": "rendimenti_giornalieri · V2",
+   "sharpe": 0.78,
+   "annuo": 18.6,
+   "discesa": -36.7,
+   "giorni_guadagno": 55.5,
+   "giorni_n": 1502,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": 32.6,
+    "2020": 21.8,
+    "2021": 33.1,
+    "2022": -14.2,
+    "2023": 21.9,
+    "2024": 22.9,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 27631.96,
+    "profitto": 17631.96,
+    "dal": "2019",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 63,
+   "nome": "Ribasso sulle società «zombie»",
+   "esito": "no",
+   "perche": "B (il 2020 le fa salire del 145%)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "63",
+   "versione": "serie_4 · netto",
+   "sharpe": -0.35,
+   "annuo": -14.9,
+   "discesa": -90.0,
+   "giorni_guadagno": 50.3,
+   "giorni_n": null,
+   "giorni_nota": "solo giorni con posizione",
+   "anni": {
+    "2016": -9.9,
+    "2017": -4.8,
+    "2018": 1.1,
+    "2019": 2.9,
+    "2020": -62.1,
+    "2021": -29.3,
+    "2022": -5.1,
+    "2023": 2.6,
+    "2024": 6.4,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 2477.09,
+    "profitto": -7522.91,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 64,
+   "nome": "Ribasso sui fondi a tema appena nati",
+   "esito": "no",
+   "perche": "E, D (revisore: dati sporchi e prestito caro)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    },
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "64",
+   "versione": "rendimenti_giornalieri · V3",
+   "sharpe": 0.83,
+   "annuo": 7.7,
+   "discesa": -19.9,
+   "giorni_guadagno": 52.8,
+   "giorni_n": null,
+   "giorni_nota": "solo giorni con posizione",
+   "anni": {
+    "2016": 1.0,
+    "2017": 0.1,
+    "2018": 6.2,
+    "2019": 11.9,
+    "2020": -5.1,
+    "2021": 15.6,
+    "2022": 12.8,
+    "2023": 17.9,
+    "2024": 8.5,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 19018.96,
+    "profitto": 9018.96,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 65,
+   "nome": "Fondi di azioni calme contro agitate",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "65",
+   "versione": "rendimenti_giornalieri · V4_tendenza_fattori_",
+   "sharpe": -0.23,
+   "annuo": 0.9,
+   "discesa": -14.0,
+   "giorni_guadagno": 50.4,
+   "giorni_n": 2264,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 3.1,
+    "2017": -0.5,
+    "2018": 0.7,
+    "2019": 0.9,
+    "2020": 7.5,
+    "2021": -1.9,
+    "2022": -3.6,
+    "2023": -0.5,
+    "2024": 2.6,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 10817.51,
+    "profitto": 817.51,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 66,
+   "nome": "Società comprate in contanti",
+   "esito": "no",
+   "perche": "D (vantaggio vero ma capitale quasi fermo)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "66",
+   "versione": "rendimenti_giornalieri · V4",
+   "sharpe": 0.12,
+   "annuo": 2.4,
+   "discesa": -14.5,
+   "giorni_guadagno": 52.0,
+   "giorni_n": null,
+   "giorni_nota": "solo giorni con posizione",
+   "anni": {
+    "2016": 0.0,
+    "2017": 0.8,
+    "2018": 4.9,
+    "2019": 2.5,
+    "2020": -2.7,
+    "2021": 0.5,
+    "2022": -0.6,
+    "2023": 8.5,
+    "2024": 8.3,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 12378.94,
+    "profitto": 2378.94,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 67,
+   "nome": "Entrate e uscite dall'S&P 500",
+   "esito": "no",
+   "perche": "D (vantaggio piccolo solo sulle uscite)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "67",
+   "versione": "rendimenti_giornalieri · V2",
+   "sharpe": 0.51,
+   "annuo": 2.8,
+   "discesa": -1.6,
+   "giorni_guadagno": 49.5,
+   "giorni_n": null,
+   "giorni_nota": "solo giorni con posizione",
+   "anni": {
+    "2016": -0.1,
+    "2017": 1.3,
+    "2018": 2.9,
+    "2019": 2.4,
+    "2020": 2.0,
+    "2021": 0.6,
+    "2022": 2.2,
+    "2023": 5.6,
+    "2024": 5.4,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 12446.4,
+    "profitto": 2446.4,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 68,
+   "nome": "Ultima mezz'ora nei giorni di grandi movimenti",
+   "esito": "no",
+   "perche": "D (troppo raro)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "68",
+   "versione": "rendimenti_giornalieri_netti · V4",
+   "sharpe": 0.3,
+   "annuo": 3.1,
+   "discesa": -10.3,
+   "giorni_guadagno": 48.2,
+   "giorni_n": 276,
+   "giorni_nota": null,
+   "anni": {
+    "2016": -0.1,
+    "2017": 1.4,
+    "2018": 4.5,
+    "2019": 1.2,
+    "2020": 6.4,
+    "2021": -2.8,
+    "2022": 8.8,
+    "2023": 3.6,
+    "2024": 5.4,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 13162.47,
+    "profitto": 3162.47,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 69,
+   "nome": "Il post Instagram: vendere assicurazioni su TQQQ e SOXL",
+   "esito": "no",
+   "perche": "E (−37% a marzo 2020, −24% nel 2022)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "69",
+   "versione": "rendimenti_giornalieri_conto · V1",
+   "sharpe": 0.92,
+   "annuo": 22.0,
+   "discesa": -44.3,
+   "giorni_guadagno": 62.0,
+   "giorni_n": 1526,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 20.7,
+    "2017": 9.1,
+    "2018": 32.1,
+    "2019": 39.9,
+    "2020": 11.7,
+    "2021": 31.5,
+    "2022": -23.6,
+    "2023": 54.8,
+    "2024": 40.8,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 59524.87,
+    "profitto": 49524.87,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 70,
+   "nome": "Tutte le società comprate in contanti",
+   "esito": "—",
+   "perche": "F (simboli solo per il 41%)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 71,
+   "nome": "Fondi chiusi comprati a sconto",
+   "esito": "no",
+   "perche": "A (la protezione costa troppo)",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "71",
+   "versione": "rendimenti_giornalieri_conto · V2",
+   "sharpe": 0.47,
+   "annuo": 7.3,
+   "discesa": -34.3,
+   "giorni_guadagno": 55.6,
+   "giorni_n": 2081,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 13.4,
+    "2017": 10.0,
+    "2018": -7.5,
+    "2019": 15.4,
+    "2020": 13.3,
+    "2021": 1.8,
+    "2022": -6.9,
+    "2023": 16.5,
+    "2024": 13.0,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 18822.83,
+    "profitto": 8822.83,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 72,
+   "nome": "Tutte le società separate dalla madre",
+   "esito": "—",
+   "perche": "F (simboli)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 73,
+   "nome": "La 61 su 20 investimenti",
+   "esito": "no",
+   "perche": "B (il caso fa meglio)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "73",
+   "versione": "rendimenti_giornalieri · V4_quattro_fondi_gam",
+   "sharpe": -0.22,
+   "annuo": 0.4,
+   "discesa": -14.6,
+   "giorni_guadagno": 47.7,
+   "giorni_n": 2263,
+   "giorni_nota": null,
+   "anni": {
+    "2016": -5.5,
+    "2017": -3.6,
+    "2018": 0.7,
+    "2019": -3.5,
+    "2020": 5.3,
+    "2021": -2.4,
+    "2022": 11.5,
+    "2023": 0.3,
+    "2024": 2.2,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 10398.5,
+    "profitto": 398.5,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 74,
+   "nome": "Valore contro crescita coi tassi",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "74",
+   "versione": "rendimenti_giornalieri_conto · V5",
+   "sharpe": 0.34,
+   "annuo": 4.3,
+   "discesa": -7.9,
+   "giorni_guadagno": 51.1,
+   "giorni_n": 2263,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 1.6,
+    "2017": 1.1,
+    "2018": -5.3,
+    "2019": 2.2,
+    "2020": 19.5,
+    "2021": 8.1,
+    "2022": 6.3,
+    "2023": 6.2,
+    "2024": 0.8,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 14613.61,
+    "profitto": 4613.61,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 75,
+   "nome": "Borsa secondo i tassi della banca centrale",
+   "esito": "no",
+   "perche": "C",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "75",
+   "versione": "rendimenti_giornalieri_conto · V2",
+   "sharpe": 0.66,
+   "annuo": 10.8,
+   "discesa": -34.0,
+   "giorni_guadagno": 56.1,
+   "giorni_n": 1243,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 3.6,
+    "2017": 5.3,
+    "2018": 2.2,
+    "2019": 11.5,
+    "2020": 17.6,
+    "2021": 28.7,
+    "2022": -2.3,
+    "2023": 9.6,
+    "2024": 24.9,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 25163.28,
+    "profitto": 15163.28,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 76,
+   "nome": "Il direttore d'orchestra (la tua idea)",
+   "esito": "no",
+   "perche": "D (rischia poco ma rende 1,4% oltre gli interessi)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "76",
+   "versione": "rendimenti_giornalieri_conto · V2 (dal 2019)",
+   "sharpe": 0.92,
+   "annuo": 3.9,
+   "discesa": -3.8,
+   "giorni_guadagno": 64.5,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": 4.6,
+    "2020": 1.0,
+    "2021": -0.6,
+    "2022": -0.9,
+    "2023": 9.1,
+    "2024": 11.0,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 12602.62,
+    "profitto": 2602.62,
+    "dal": "2019",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 77,
+   "nome": "Società comprate in contanti, simboli per nome",
+   "esito": "—",
+   "perche": "F (simboli solo per il 43,5%)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": "77",
+   "versione": "nessuna serie giornaliera salvata (non misurabile: simboli trovati solo per il 43,5% degli accordi, nessun rendimento calcolato)",
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 78,
+   "nome": "Uscite dagli indici delle società medie e piccole",
+   "esito": "no",
+   "perche": "B (il calo avviene prima dell'annuncio)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "78",
+   "versione": "rendimenti_giornalieri · V4",
+   "sharpe": 0.06,
+   "annuo": 2.2,
+   "discesa": -10.7,
+   "giorni_guadagno": 49.5,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": -0.3,
+    "2017": 1.1,
+    "2018": 2.9,
+    "2019": 0.8,
+    "2020": -0.7,
+    "2021": -0.2,
+    "2022": 0.9,
+    "2023": 9.3,
+    "2024": 5.9,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 12100.67,
+    "profitto": 2100.67,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 79,
+   "nome": "Avvisi di uscita dalla borsa",
+   "esito": "—",
+   "perche": "F (simboli)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": "79",
+   "versione": "nessuna serie giornaliera salvata (prova non eseguita: manca il dato dei simboli; ci sono solo le regole)",
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 80,
+   "nome": "Posizioni dei grandi su oro, argento, petrolio, rame",
+   "esito": "no",
+   "perche": "B (il caso fa meglio)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "80",
+   "versione": "rendimenti_giornalieri · V2_solo_lunghi",
+   "sharpe": 0.11,
+   "annuo": 2.6,
+   "discesa": -27.4,
+   "giorni_guadagno": 51.2,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 4.6,
+    "2017": 5.9,
+    "2018": -2.7,
+    "2019": 17.6,
+    "2020": -24.4,
+    "2021": 2.8,
+    "2022": 10.4,
+    "2023": 7.2,
+    "2024": 8.0,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 12590.71,
+    "profitto": 2590.71,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 81,
+   "nome": "Valute con interessi alti contro bassi",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "81",
+   "versione": "rendimenti_giornalieri · V5",
+   "sharpe": -0.34,
+   "annuo": 1.2,
+   "discesa": -4.2,
+   "giorni_guadagno": 50.4,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 0.3,
+    "2017": 0.9,
+    "2018": 0.5,
+    "2019": 2.5,
+    "2020": 0.4,
+    "2021": 0.0,
+    "2022": -3.3,
+    "2023": 4.8,
+    "2024": 5.1,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 11148.24,
+    "profitto": 1148.24,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 82,
+   "nome": "Settori che anticipano la borsa",
+   "esito": "no",
+   "perche": "C (funzionano al contrario)",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "82",
+   "versione": "rendimenti_giornalieri_conto · V4",
+   "sharpe": 0.58,
+   "annuo": 7.3,
+   "discesa": -21.6,
+   "giorni_guadagno": 54.2,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 5.4,
+    "2017": 13.9,
+    "2018": 5.3,
+    "2019": 7.0,
+    "2020": 13.2,
+    "2021": 21.2,
+    "2022": -20.0,
+    "2023": 9.2,
+    "2024": 16.5,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 18887.05,
+    "profitto": 8887.05,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 83,
+   "nome": "Il ciclo della banca centrale in settimane",
+   "esito": "no",
+   "perche": "B (il contrario fa meglio)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "83",
+   "versione": "rendimenti_giornalieri_conto · V3",
+   "sharpe": 0.59,
+   "annuo": 10.8,
+   "discesa": -21.5,
+   "giorni_guadagno": 46.8,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 27.9,
+    "2017": 8.4,
+    "2018": -14.1,
+    "2019": 18.8,
+    "2020": 5.1,
+    "2021": 8.5,
+    "2022": -8.3,
+    "2023": 48.0,
+    "2024": 14.3,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 25027.6,
+    "profitto": 15027.6,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 84,
+   "nome": "Tenere la borsa solo in certe notti",
+   "esito": "no",
+   "perche": "F, D (troppe poche notti)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    },
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "84",
+   "versione": "serie_giornaliere_passate_all_esame · V5",
+   "sharpe": 0.33,
+   "annuo": 3.2,
+   "discesa": -3.9,
+   "giorni_guadagno": 55.4,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": -0.3,
+    "2017": 0.6,
+    "2018": 3.7,
+    "2019": 1.0,
+    "2020": 9.7,
+    "2021": -1.1,
+    "2022": 4.8,
+    "2023": 1.3,
+    "2024": 9.5,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 13248.94,
+    "profitto": 3248.94,
+    "dal": "2016",
+    "al": "2024"
+   }
+  },
+  {
+   "numero": 85,
+   "nome": "Stare in borsa solo nella prima metà del mese",
+   "esito": "no",
+   "perche": "C, E (ma l'effetto c'è, anche nel 1993-2015)",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "85",
+   "versione": "rendimenti_giornalieri_conto · V1",
+   "sharpe": 0.74,
+   "annuo": 11.7,
+   "discesa": -26.8,
+   "giorni_guadagno": 52.4,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 0.9,
+    "2017": 12.8,
+    "2018": -0.6,
+    "2019": 21.4,
+    "2020": 14.4,
+    "2021": 31.2,
+    "2022": -13.9,
+    "2023": 24.5,
+    "2024": 22.3,
+    "2025": null,
+    "2026": null
+   },
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 27024.9,
+    "profitto": 17024.9,
+    "dal": "2016",
+    "al": "2024"
+   }
+  }
+ ]
+}

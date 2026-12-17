@@ -131,3 +131,12 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 * Pagina degli ordini di Alpaca (vista dal proprietario): SPY, a mercato, acquisto di 42 quote alle 15:40:42 di New York, stato «filled»,
   42 su 42, prezzo medio 697,32 $. Posizione: 42 quote, 29.287,54 $ di costo. La terza correzione (ordine «day») funziona.
 * Da qui in avanti la regola vende tutto quando il segnale si spegne (VIX² sotto la volatilità di 10 giorni al quadrato).
+
+## Decisioni del proprietario del 17 dicembre 2026
+* «focalizziamoci solo dal 2016 ad oggi»: ogni prova si giudica sul 2016-2024 e poi sul 2025-2026; gli anni prima del 2016 non decidono più
+  (restano accanto, solo come informazione).
+* «dopo aver finito 2025 e 2026 aggiorni la tabella e promuovi in auto quelle a paper/demo»: regola scritta ora, prima di vedere il
+  2025-2026: va nel paper a tavolino ogni versione fissata in `ricerca/CHIUSO_TUTTE.md` che ha lo Sharpe oltre i contanti più alto dello SPY
+  tenuto sia nel 2016-2024 sia nel 2025-2026, e rendimento positivo in entrambi i periodi. Il conto demo ha un solo conto ed è tutto alla
+  regola sul VIX: per il demo serve un secondo conto o una divisione del capitale (decisione del proprietario).
+* «voglio che la stessa tabella md sia nella dashboard, una sezione in stock che si chiama strategie»: scheda Azioni → Strategie.
