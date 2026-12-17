@@ -71,3 +71,9 @@ operativo. A schermo al massimo 20 righe. Nessun dato dopo il 31 dicembre 2024 l
 Regole di strategy-scout (libreria del proprietario del 17 dicembre, Neely, Rapach, Tu e Zhou 2014; strategy-scout), committate dalla sessione principale prima di ogni calcolo (bozza: `bozze/regole_indicatori_con_flusso_bitcoin_ether_2026-12-17.md`).
 F5 di confronto: dal suo motore sugli stessi giorni, o `programma6/risultati_controllo_parita/settimane_F5.csv.gz`; mai
 `programma6/risultati_ventiquattresima/settimane_F5.csv.gz` (voce P44 del backlog). Solo il periodo di sviluppo (`research/VAULT.md`).
+
+## Chiuso prima del calcolo (17 dicembre 2026, sessione principale, dopo il cancello 0 e prima di ogni rendimento)
+* Il cancello 0 si legge **variante per variante**: B (Ether) è ferma (in acquisto il 98,2% delle settimane, sopra il 90%: è il solo
+  prezzo); **A (Bitcoin) passa e si calcola da sola**; il conto delle prove sale di 1 per A.
+* Cancello 3: si scrivono le due letture (chiusura del giorno prima e del settimo giorno prima sopra la media dei 100 giorni): non cambiano
+  l'esito. «Validi dal giorno 84»: il primo lunedì valido è il 30 marzo 2020 in tutte e due le letture.
