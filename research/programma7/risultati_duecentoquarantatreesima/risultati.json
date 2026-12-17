@@ -1,0 +1,735 @@
+{
+ "commit": "9fb4f77",
+ "strategie": 296,
+ "settimane": 208,
+ "combinazioni_calcolate": 4409661,
+ "ammesse": {
+  "coppie": 23395,
+  "terne": 884363
+ },
+ "ammesse_2021_22": {
+  "coppie": 32670,
+  "terne": 1105809
+ },
+ "F5": {
+  "annuo": 0.7833475831285541,
+  "composto": 9.114490018292337,
+  "discesa": -0.2685524829563526,
+  "sharpe": 2.034263553357967
+ },
+ "F5G11": {
+  "annuo": 0.7990110811255882,
+  "composto": 9.474549505088289,
+  "discesa": -0.2636803135410478,
+  "sharpe": 2.163072009718323
+ },
+ "osservato_media_diff": {
+  "coppie": 0.008809115164794693,
+  "terne": 0.008907297819462931,
+  "grande": 0.009638884080438106
+ },
+ "p": 0.776,
+ "p_per_tipo": {
+  "coppie": 0.726,
+  "terne": 0.824,
+  "grande": 0.166
+ },
+ "secondi_per_giro": 0.18070958375930787,
+ "scelta": [
+  {
+   "tipo": "coppia",
+   "combinazione": "149 MATICUSDT_1d_B + 174 A",
+   "quote": "0.30/0.70",
+   "annuo_2021_22": 2.8121150820002376,
+   "annuo_F5_2021_22": 1.0399058666678052,
+   "discesa_2021_22": -0.17348492044804464,
+   "composto_2023_24": 1.4813340883845,
+   "discesa_2023_24": -0.4116061295022716,
+   "sharpe_2023_24": 1.3968002554622017,
+   "composto_F5_2023_24": 1.4306573252397516,
+   "discesa_F5_2023_24": -0.2685524829563525,
+   "sharpe_F5_2023_24": 1.7305470729778276,
+   "composto_F5G11_2023_24": 1.0433397535881435,
+   "discesa_F5G11_2023_24": -0.26368031354104804,
+   "sharpe_F5G11_2023_24": 1.522873714106533,
+   "passa_contro_F5": false,
+   "passa_contro_F5G11": false
+  },
+  {
+   "tipo": "terna",
+   "combinazione": "110 SS + 149 MATICUSDT_1d_B + 174 B",
+   "quote": "0.33/0.33/0.33",
+   "annuo_2021_22": 2.778627343808455,
+   "annuo_F5_2021_22": 1.0399058666678052,
+   "discesa_2021_22": -0.1411836365781316,
+   "composto_2023_24": 1.007482552297009,
+   "discesa_2023_24": -0.3350333756201538,
+   "sharpe_2023_24": 1.3119226976264644,
+   "composto_F5_2023_24": 1.4306573252397516,
+   "discesa_F5_2023_24": -0.2685524829563525,
+   "sharpe_F5_2023_24": 1.7305470729778276,
+   "composto_F5G11_2023_24": 1.0433397535881435,
+   "discesa_F5G11_2023_24": -0.26368031354104804,
+   "sharpe_F5G11_2023_24": 1.522873714106533,
+   "passa_contro_F5": false,
+   "passa_contro_F5G11": false
+  },
+  {
+   "tipo": "grande",
+   "combinazione": "24 F5 + 223 A + 158 B + 174 B + 149 MATICUSDT_1d_B",
+   "quote": "0.20/0.20/0.20/0.20/0.20",
+   "annuo_2021_22": 2.483953016545542,
+   "annuo_F5_2021_22": 1.0399058666678052,
+   "discesa_2021_22": -0.15537233348364388,
+   "composto_2023_24": 2.071915214477488,
+   "discesa_2023_24": -0.36734184182835583,
+   "sharpe_2023_24": 1.6999474802374102,
+   "composto_F5_2023_24": 1.4306573252397516,
+   "discesa_F5_2023_24": -0.2685524829563525,
+   "sharpe_F5_2023_24": 1.7305470729778276,
+   "composto_F5G11_2023_24": 1.0433397535881435,
+   "discesa_F5G11_2023_24": -0.26368031354104804,
+   "sharpe_F5G11_2023_24": 1.522873714106533,
+   "passa_contro_F5": false,
+   "passa_contro_F5G11": false
+  }
+ ],
+ "esami": {
+  "coppia_01": {
+   "in_vigore": {
+    "probabilita": 0.8617462049572162,
+    "t": 3.191759570586772,
+    "settimane_efficaci": 107,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.5133104162940567,
+    "ritardi": 4,
+    "t_semplice": 4.454922268684721,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.4980701448660496,
+     "2022": 0.43851471805725034,
+     "2023": 0.24520837134347587,
+     "2024": 1.1643015162437511
+    },
+    "ogni_anno_positivo": true,
+    "esito": "PROMETTENTE"
+   }
+  },
+  "coppia_02": {
+   "in_vigore": {
+    "probabilita": 0.8483218454479764,
+    "t": 3.342302062109585,
+    "settimane_efficaci": 121,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.583906113671153,
+    "ritardi": 4,
+    "t_semplice": 4.373953741430747,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.034357990247978,
+     "2022": 0.4239708231672552,
+     "2023": 0.5715722413735573,
+     "2024": 1.0850217854117947
+    },
+    "ogni_anno_positivo": true,
+    "esito": "PROMETTENTE"
+   }
+  },
+  "coppia_03": {
+   "in_vigore": {
+    "probabilita": 0.806997712736492,
+    "t": 3.2414606918150795,
+    "settimane_efficaci": 127,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.6127762466074375,
+    "ritardi": 4,
+    "t_semplice": 4.140852856898208,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.118536902721832,
+     "2022": 0.058552895783416256,
+     "2023": 0.7128989348129559,
+     "2024": 1.208502263059775
+    },
+    "ogni_anno_positivo": true,
+    "esito": "PROMETTENTE"
+   }
+  },
+  "coppia_04": {
+   "in_vigore": {
+    "probabilita": 0.8117447086755905,
+    "t": 3.293512190769939,
+    "settimane_efficaci": 126,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.605422141064806,
+    "ritardi": 4,
+    "t_semplice": 4.232823166891205,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.074982489602451,
+     "2022": 0.40214694221486,
+     "2023": 0.5206239357528253,
+     "2024": 1.0648369765505303
+    },
+    "ogni_anno_positivo": true,
+    "esito": "PROMETTENTE"
+   }
+  },
+  "coppia_05": {
+   "in_vigore": {
+    "probabilita": 0.7945519770406426,
+    "t": 3.216735693854315,
+    "settimane_efficaci": 128,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.6162700116746044,
+    "ritardi": 4,
+    "t_semplice": 4.097602825878667,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.08749756955027,
+     "2022": 0.09314671458869359,
+     "2023": 0.6800457739392828,
+     "2024": 1.198465362853412
+    },
+    "ogni_anno_positivo": true,
+    "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.79 sotto 0,80"
+   }
+  },
+  "coppia_06": {
+   "in_vigore": {
+    "probabilita": 0.7979497852906146,
+    "t": 3.019840538302772,
+    "settimane_efficaci": 112,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.538900004618477,
+    "ritardi": 4,
+    "t_semplice": 4.113674429325563,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.227204966511577,
+     "2022": 0.40480310000964553,
+     "2023": 0.2379241329642079,
+     "2024": 1.1571424021050154
+    },
+    "ogni_anno_positivo": true,
+    "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.80 sotto 0,80"
+   }
+  },
+  "coppia_07": {
+   "in_vigore": {
+    "probabilita": 0.9254755939433443,
+    "t": 3.5727628952897525,
+    "settimane_efficaci": 117,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.5635190026837055,
+    "ritardi": 4,
+    "t_semplice": 4.7593748636640125,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.2799704855651948,
+     "2022": 0.3418700730438227,
+     "2023": 0.44432871503135607,
+     "2024": 0.7903066190974422
+    },
+    "ogni_anno_positivo": true,
+    "esito": "PROMETTENTE"
+   }
+  },
+  "coppia_08": {
+   "in_vigore": {
+    "probabilita": 0.8046163741195346,
+    "t": 3.0459549556591132,
+    "settimane_efficaci": 111,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.5340730030855835,
+    "ritardi": 4,
+    "t_semplice": 4.167956368003708,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.2678294658660496,
+     "2022": 0.3829792190572504,
+     "2023": 0.18697582734347584,
+     "2024": 1.1369575932437512
+    },
+    "ogni_anno_positivo": true,
+    "esito": "PROMETTENTE"
+   }
+  },
+  "coppia_09": {
+   "in_vigore": {
+    "probabilita": 0.9036971694099181,
+    "t": 3.303137655588966,
+    "settimane_efficaci": 107,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.5137940193493739,
+    "ritardi": 4,
+    "t_semplice": 4.608208817538992,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.3652764910858055,
+     "2022": 0.22613841157468362,
+     "2023": 0.48023194583384576,
+     "2024": 0.7447814348365566
+    },
+    "ogni_anno_positivo": true,
+    "esito": "PROMETTENTE"
+   }
+  },
+  "coppia_10": {
+   "in_vigore": {
+    "probabilita": 0.9236873877153187,
+    "t": 3.586790544209206,
+    "settimane_efficaci": 117,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.562731094629985,
+    "ritardi": 4,
+    "t_semplice": 4.781405309056471,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.2232725769270067,
+     "2022": 0.3417644905974249,
+     "2023": 0.4442063149343685,
+     "2024": 0.7780398069123783
+    },
+    "ogni_anno_positivo": true,
+    "esito": "PROMETTENTE"
+   }
+  },
+  "terna_01": {
+   "in_vigore": {
+    "probabilita": 0.9108417663795136,
+    "t": 3.3845296871512565,
+    "settimane_efficaci": 106,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.5091614883828491,
+    "ritardi": 4,
+    "t_semplice": 4.743190354265365,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.440820558794524,
+     "2022": 0.42583784346290965,
+     "2023": 0.4098682429030006,
+     "2024": 1.0899900975210863
+    },
+    "ogni_anno_positivo": true,
+    "esito": "PROMETTENTE"
+   }
+  },
+  "terna_02": {
+   "in_vigore": {
+    "probabilita": 0.9142622016626423,
+    "t": 3.5091273382317385,
+    "settimane_efficaci": 116,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.5573803837612508,
+    "ritardi": 4,
+    "t_semplice": 4.700275215317525,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.336963578175069,
+     "2022": 0.37981658393270606,
+     "2023": 0.5046874541829436,
+     "2024": 0.9118972893561774
+    },
+    "ogni_anno_positivo": true,
+    "esito": "PROMETTENTE"
+   }
+  },
+  "terna_03": {
+   "in_vigore": {
+    "probabilita": 0.9081901119547262,
+    "t": 3.4072303542527607,
+    "settimane_efficaci": 111,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.5328078135690513,
+    "ritardi": 4,
+    "t_semplice": 4.6678426042132415,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.3775854855658363,
+     "2022": 0.32470626894740173,
+     "2023": 0.5217842307555577,
+     "2024": 0.8902186301843271
+    },
+    "ogni_anno_positivo": true,
+    "esito": "PROMETTENTE"
+   }
+  },
+  "terna_04": {
+   "in_vigore": {
+    "probabilita": 0.9132388751311609,
+    "t": 3.516697256313754,
+    "settimane_efficaci": 116,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.5581218599722899,
+    "ritardi": 4,
+    "t_semplice": 4.707284706672423,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.3099645740616466,
+     "2022": 0.37976630657727856,
+     "2023": 0.5046291684224733,
+     "2024": 0.9060559502204326
+    },
+    "ogni_anno_positivo": true,
+    "esito": "PROMETTENTE"
+   }
+  },
+  "terna_05": {
+   "in_vigore": {
+    "probabilita": 0.9128899896430465,
+    "t": 3.513809923931522,
+    "settimane_efficaci": 116,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.5578482613519359,
+    "ritardi": 4,
+    "t_semplice": 4.70457312296288,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.3099645740616466,
+     "2022": 0.37976630657727856,
+     "2023": 0.5046291684224733,
+     "2024": 0.9020196497046082
+    },
+    "ogni_anno_positivo": true,
+    "esito": "PROMETTENTE"
+   }
+  },
+  "terna_06": {
+   "in_vigore": {
+    "probabilita": 0.907811555784847,
+    "t": 3.375358649440328,
+    "settimane_efficaci": 108,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.5199319067865835,
+    "ritardi": 4,
+    "t_semplice": 4.681086763587361,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.4287954716339257,
+     "2022": 0.3706890967147966,
+     "2023": 0.34580740255944376,
+     "2024": 0.946240440162473
+    },
+    "ogni_anno_positivo": true,
+    "esito": "PROMETTENTE"
+   }
+  },
+  "terna_07": {
+   "in_vigore": {
+    "probabilita": 0.9122541647976667,
+    "t": 3.540270482072497,
+    "settimane_efficaci": 119,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.5723112473201756,
+    "ritardi": 4,
+    "t_semplice": 4.679724684272149,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.2785642409827362,
+     "2022": 0.37976630657727856,
+     "2023": 0.5046291684224733,
+     "2024": 0.9258755476790734
+    },
+    "ogni_anno_positivo": true,
+    "esito": "PROMETTENTE"
+   }
+  },
+  "terna_08": {
+   "in_vigore": {
+    "probabilita": 0.9122541647976667,
+    "t": 3.540270482072497,
+    "settimane_efficaci": 119,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.5723112473201756,
+    "ritardi": 4,
+    "t_semplice": 4.679724684272149,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.2785642409827362,
+     "2022": 0.37976630657727856,
+     "2023": 0.5046291684224733,
+     "2024": 0.9258755476790734
+    },
+    "ogni_anno_positivo": true,
+    "esito": "PROMETTENTE"
+   }
+  },
+  "terna_09": {
+   "in_vigore": {
+    "probabilita": 0.8987047650582212,
+    "t": 3.2844151580694434,
+    "settimane_efficaci": 106,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.5073474332201051,
+    "ritardi": 4,
+    "t_semplice": 4.611108209997978,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.469417379024693,
+     "2022": 0.3155787817294924,
+     "2023": 0.3629041791320579,
+     "2024": 0.9245617809906228
+    },
+    "ogni_anno_positivo": true,
+    "esito": "PROMETTENTE"
+   }
+  },
+  "terna_10": {
+   "in_vigore": {
+    "probabilita": 0.9065676110729954,
+    "t": 3.3788907704724576,
+    "settimane_efficaci": 108,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.5200691602287132,
+    "ritardi": 4,
+    "t_semplice": 4.685366865944056,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 2.4017964675205032,
+     "2022": 0.37063881935936915,
+     "2023": 0.3457491167989735,
+     "2024": 0.9403991010267283
+    },
+    "ogni_anno_positivo": true,
+    "esito": "PROMETTENTE"
+   }
+  },
+  "grande": {
+   "in_vigore": {
+    "probabilita": 0.865122962615744,
+    "t": 2.8950335347201905,
+    "settimane_efficaci": 97,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "rapporto": 0.4675991226329729,
+    "ritardi": 4,
+    "t_semplice": 4.23366757955126,
+    "v": "simmetrica, senza le serie bocciate dal revisore",
+    "per_anno": {
+     "2021": 3.0314080991679835,
+     "2022": 0.26425923002326096,
+     "2023": 0.3637670327813498,
+     "2024": 0.8592523229917621
+    },
+    "ogni_anno_positivo": true,
+    "esito": "NON PROMETTENTE: t robusto 2.90 sotto 3"
+   }
+  }
+ },
+ "conferma": {
+  "coppia_01": {
+   "conf_settimane": 91,
+   "conf_composto": 3.080070408098643,
+   "conf_composto_F5": 0.8504806102951616,
+   "conf_composto_F5G11": 1.158442184922234,
+   "conf_discesa": -0.285142293448849,
+   "conf_discesa_F5": -0.230464210942933,
+   "conf_sharpe": 2.3989294569529287,
+   "conf_sharpe_F5": 1.4866457597887035,
+   "conf_meglio_di_F5": false
+  },
+  "coppia_02": {
+   "conferma": "chiusa (contiene prove dalla 184)"
+  },
+  "coppia_03": {
+   "conf_settimane": 91,
+   "conf_composto": 0.6680898707559249,
+   "conf_composto_F5": 0.8504806102951616,
+   "conf_composto_F5G11": 1.158442184922234,
+   "conf_discesa": -0.35040247339157815,
+   "conf_discesa_F5": -0.230464210942933,
+   "conf_sharpe": 0.8942518260220854,
+   "conf_sharpe_F5": 1.4866457597887035,
+   "conf_meglio_di_F5": false
+  },
+  "coppia_04": {
+   "conf_settimane": 91,
+   "conf_composto": 1.20847850044021,
+   "conf_composto_F5": 0.8504806102951616,
+   "conf_composto_F5G11": 1.158442184922234,
+   "conf_discesa": -0.32105268908276297,
+   "conf_discesa_F5": -0.230464210942933,
+   "conf_sharpe": 1.3042889445991745,
+   "conf_sharpe_F5": 1.4866457597887035,
+   "conf_meglio_di_F5": false
+  },
+  "coppia_05": {
+   "conf_settimane": 91,
+   "conf_composto": 0.7968619429069497,
+   "conf_composto_F5": 0.8504806102951616,
+   "conf_composto_F5G11": 1.158442184922234,
+   "conf_discesa": -0.3476324803458777,
+   "conf_discesa_F5": -0.230464210942933,
+   "conf_sharpe": 1.0068654325038726,
+   "conf_sharpe_F5": 1.4866457597887035,
+   "conf_meglio_di_F5": false
+  },
+  "coppia_06": {
+   "conferma": "chiusa (contiene prove dalla 184)"
+  },
+  "coppia_07": {
+   "conf_settimane": 91,
+   "conf_composto": 1.1658564045886854,
+   "conf_composto_F5": 0.8504806102951616,
+   "conf_composto_F5G11": 1.158442184922234,
+   "conf_discesa": -0.31331383598652796,
+   "conf_discesa_F5": -0.230464210942933,
+   "conf_sharpe": 1.485545066363031,
+   "conf_sharpe_F5": 1.4866457597887035,
+   "conf_meglio_di_F5": false
+  },
+  "coppia_08": {
+   "conf_settimane": 91,
+   "conf_composto": 2.277540397738307,
+   "conf_composto_F5": 0.8504806102951616,
+   "conf_composto_F5G11": 1.158442184922234,
+   "conf_discesa": -0.28395914090881813,
+   "conf_discesa_F5": -0.230464210942933,
+   "conf_sharpe": 2.0363606790407367,
+   "conf_sharpe_F5": 1.4866457597887035,
+   "conf_meglio_di_F5": false
+  },
+  "coppia_09": {
+   "conferma": "chiusa (contiene prove dalla 184)"
+  },
+  "coppia_10": {
+   "conferma": "chiusa (contiene prove dalla 184)"
+  },
+  "terna_01": {
+   "conf_settimane": 91,
+   "conf_composto": 2.312484558470799,
+   "conf_composto_F5": 0.8504806102951616,
+   "conf_composto_F5G11": 1.158442184922234,
+   "conf_discesa": -0.29396954774357,
+   "conf_discesa_F5": -0.230464210942933,
+   "conf_sharpe": 2.0766943128634785,
+   "conf_sharpe_F5": 1.4866457597887035,
+   "conf_meglio_di_F5": false
+  },
+  "terna_02": {
+   "conf_settimane": 91,
+   "conf_composto": 1.428951332546097,
+   "conf_composto_F5": 0.8504806102951616,
+   "conf_composto_F5G11": 1.158442184922234,
+   "conf_discesa": -0.3076268331746932,
+   "conf_discesa_F5": -0.230464210942933,
+   "conf_sharpe": 1.5786413202819025,
+   "conf_sharpe_F5": 1.4866457597887035,
+   "conf_meglio_di_F5": false
+  },
+  "terna_03": {
+   "conferma": "chiusa (contiene prove dalla 184)"
+  },
+  "terna_04": {
+   "conferma": "chiusa (contiene prove dalla 184)"
+  },
+  "terna_05": {
+   "conferma": "chiusa (contiene prove dalla 184)"
+  },
+  "terna_06": {
+   "conf_settimane": 91,
+   "conf_composto": 1.9435192891813098,
+   "conf_composto_F5": 0.8504806102951616,
+   "conf_composto_F5G11": 1.158442184922234,
+   "conf_discesa": -0.290301586624477,
+   "conf_discesa_F5": -0.230464210942933,
+   "conf_sharpe": 2.032761415753957,
+   "conf_sharpe_F5": 1.4866457597887035,
+   "conf_meglio_di_F5": false
+  },
+  "terna_07": {
+   "conf_settimane": 91,
+   "conf_composto": 1.5902731445140628,
+   "conf_composto_F5": 0.8504806102951616,
+   "conf_composto_F5G11": 1.158442184922234,
+   "conf_discesa": -0.26142842399583377,
+   "conf_discesa_F5": -0.230464210942933,
+   "conf_sharpe": 1.7104254727945534,
+   "conf_sharpe_F5": 1.4866457597887035,
+   "conf_meglio_di_F5": false
+  },
+  "terna_08": {
+   "conf_settimane": 91,
+   "conf_composto": 1.5902731445140628,
+   "conf_composto_F5": 0.8504806102951616,
+   "conf_composto_F5G11": 1.158442184922234,
+   "conf_discesa": -0.26142842399583377,
+   "conf_discesa_F5": -0.230464210942933,
+   "conf_sharpe": 1.7104254727945534,
+   "conf_sharpe_F5": 1.4866457597887035,
+   "conf_meglio_di_F5": false
+  },
+  "terna_09": {
+   "conferma": "chiusa (contiene prove dalla 184)"
+  },
+  "terna_10": {
+   "conferma": "chiusa (contiene prove dalla 184)"
+  },
+  "grande": {
+   "conferma": "chiusa (contiene prove dalla 184)"
+  }
+ },
+ "grande": {
+  "strategie": [
+   "24 F5",
+   "223 A",
+   "149 BNBUSDT_1d_A",
+   "174 B",
+   "158 B",
+   "149 DOGEUSDT_1d_A",
+   "149 MATICUSDT_1d_B"
+  ],
+  "passi": [
+   {
+    "passo": 1,
+    "aggiunta": "24 F5",
+    "composto_annuo": 0.7833475831285541,
+    "discesa": -0.2685524829563526,
+    "sharpe": 2.034263553357967
+   },
+   {
+    "passo": 2,
+    "aggiunta": "223 A",
+    "composto_annuo": 1.0564253367268703,
+    "discesa": -0.2652382375935112,
+    "sharpe": 2.2089846747071182
+   },
+   {
+    "passo": 3,
+    "aggiunta": "149 BNBUSDT_1d_A",
+    "composto_annuo": 1.167129023455967,
+    "discesa": -0.24495881105512496,
+    "sharpe": 2.1873157782122865
+   },
+   {
+    "passo": 4,
+    "aggiunta": "174 B",
+    "composto_annuo": 1.3474280740676656,
+    "discesa": -0.21732743613022332,
+    "sharpe": 2.447590309626717
+   },
+   {
+    "passo": 5,
+    "aggiunta": "158 B",
+    "composto_annuo": 1.4377120259846778,
+    "discesa": -0.24080858086507106,
+    "sharpe": 2.5074144410995167
+   },
+   {
+    "passo": 6,
+    "aggiunta": "149 DOGEUSDT_1d_A",
+    "composto_annuo": 1.701146768634267,
+    "discesa": -0.25218263562680343,
+    "sharpe": 2.058126607397233
+   },
+   {
+    "passo": 7,
+    "aggiunta": "149 MATICUSDT_1d_B",
+    "composto_annuo": 1.712959420830202,
+    "discesa": -0.24325055852202915,
+    "sharpe": 2.11683378977563
+   }
+  ]
+ },
+ "tempo_secondi": 1711.8588478565216
+}
