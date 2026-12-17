@@ -1,4 +1,4 @@
-# Paper a tavolino delle prove 60, 61, 35, 20, 50 e 56 (aggiornato 2026-12-17 08:12 New York)
+# Paper a tavolino delle prove 60, 61, 35, 20, 50 e 56 (aggiornato 2026-12-17 08:55 New York)
 
 Solo calcoli, nessun ordine. 60 e 61: quote decise alla chiusura del 15/12/2026, ordini all'apertura del 16/12/2026; 35: decisione alla chiusura del 17/12/2026, primo ordine all'apertura del 18/12/2026; 20 e 50: decisione alla chiusura del 17/12/2026, primo ordine alla chiusura del 18/12/2026; 56: prima decisione e primo ordine alla chiusura del 18/12/2026; ogni linea da 100. Le 60 rendono da apertura ad apertura (confronto: SPY-apertura); le 61 da chiusura a chiusura (confronto: SPY); la 35 e' nel QQQ solo nei giorni del segnale, liquidita' (zero) negli altri (confronto: QQQ tenuto, comprato all'apertura del 18/12); la 20, la 50 e la 56 sono nello SPY o fuori (zero, contanti tolti), da chiusura a chiusura (confronto: SPY dalla chiusura del 17/12; per la 56 del 18/12). Ultimo giorno chiuso usato: 2026-12-16. Righe nuove in questo giro: 0.
 
