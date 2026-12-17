@@ -1,0 +1,41 @@
+# Prova 89: la rottura dell'area di rumore sullo SPY (momentum in giornata, lungo e corto, chiuso ogni sera) (regole scritte prima del calcolo, 17 dicembre 2026)
+
+## Perché
+Zarattini, Aziz e Barbon 2024, «Beat the Market: An Effective Intraday Momentum Strategy for S&P500 ETF (SPY)» (SSRN 4824172, Swiss Finance Institute RP 24-97, versione del 3 febbraio 2025; campione degli autori 2007-inizio 2024). Idea: ogni giorno si calcola una **banda di movimento normale** (la media, sugli ultimi 14 giorni, dello spostamento assoluto rispetto all'apertura alla stessa ora); un prezzo che esce dalla banda dice che c'è uno squilibrio di domanda o di offerta; si entra **nel senso della rottura** e si esce con uno stop che segue il prezzo o alla chiusura. Chi perde: chi vende (o compra) contro uno squilibrio vero, cioè i fornitori di liquidità e i coperti dei fondi che chiudono i conti a fine giornata. Gli autori dichiarano 19,6% l'anno e Sharpe 1,33 (conto con leva fino a 4): **non conta come prova**, gli autori fanno formazione; vale come regola precisa, da provare sui nostri dati e sui nostri costi.
+**Cercato nel registro** («Zarattini», «rumore», «noise», «banda», «VWAP», 8, 14, 19, 37, 68): la 19 contiene la rottura dell'**apertura** (primo intervallo, 48 varianti), la 37 la rottura del primo quarto d'ora con obiettivo 2R, la 8 e la 14 la mezz'ora finale, la 68 l'ultima mezz'ora nei giorni grandi. **Nessuna ha una banda fatta con lo spostamento tipico alla stessa ora, né lo stop sul VWAP.** La regola «Zarattini, Barbon e Aziz 2024, A Profitable Day Trading Strategy» (SSRN 4729284) citata nella 19 è un'altra (rottura dell'apertura su azioni). **Famiglia nuova: «area di rumore (momentum in giornata su ETF)».**
+**Guadagna anche quando la borsa scende?** Sì: corto quando il prezzo rompe la banda verso il basso, e la sera si è fuori (nessuna esposizione notturna). Correlazione con lo SPY da misurare accanto (dovrebbe stare vicina a 0; nei giorni di crollo, con rottura verso il basso, è la gamba corta che lavora).
+Stima nostra, non misura: 4-8 punti l'anno sul capitale con quota 100% (gli autori usano leva fino a 4 e un periodo che include il 2008, 2020, 2022; i premi di questo tipo si sono ridotti dopo il 2015; costi: 1-3 operazioni al giorno su SPY), probabilità che regga 0,10; **guadagno atteso circa 0,6, primo in ordine**.
+
+## Dati (da controllare prima del calcolo, nessun rendimento)
+Barre al minuto Alpaca SPY e QQQ, aggiustate, seduta normale 09:30-15:59 (`stock/ricerca/dati/alpaca_SPY_1Min_*` e `alpaca_QQQ_1Min_*`, già scaricati, 2016-2024; **i file con date dal 2025 non si aprono**, `VAULT.md`); `dati/SPY.csv` e `contanti_giornalieri(indice)`. Giorni di borsa interi 2016-2024 (le mezze sedute escluse). Nessun dato nuovo da scaricare. Il controllo dati scrive: giorni per anno, minuti mancanti per giorno (se più di 10 minuti mancano alle ore di controllo, il giorno è escluso e contato), prima e ultima barra.
+Limiti scritti: la chiusura a 16:00 è un'asta, non una barra: l'uscita di fine giornata si prende al prezzo di chiusura della barra delle 15:59 (stima, come nelle prove 8 e 68; il rischio è dichiarato). Si comincia il 1° febbraio 2016 (14 giorni di partenza dal gennaio 2016, come nella 19).
+
+## Segnale e tempi (scritti ora, non cambiano)
+- `A_t` = apertura della barra delle 09:30 del giorno t; `C_{t−1}` = chiusura della barra delle 15:59 del giorno prima.
+- Spostamento tipico: per ogni minuto `m` della seduta, `σ(m)` = media sugli ultimi **14 giorni interi** (t−14 … t−1) di `|P(m)/A − 1|`, con `P(m)` = chiusura della barra del minuto `m−1` dello stesso giorno e `A` l'apertura di quel giorno (solo dati già chiusi alle `m`).
+- Banda alta `U(m) = max(A_t, C_{t−1}) × (1 + σ(m))`, banda bassa `L(m) = min(A_t, C_{t−1}) × (1 − σ(m))`.
+- VWAP di giornata: prezzo tipico `(massimo+minimo+chiusura)/3` della barra per il volume, somma dall'apertura.
+- **Controllo ogni 30 minuti**: alle 10:00, 10:30, …, 15:30. Prezzo del controllo = chiusura della barra che finisce un minuto prima. Se `P > U` e non si è in posizione e non si è già operato oggi → **lungo**; se `P < L` → **corto**. Ordine **a mercato all'apertura della barra del controllo** (cioè subito dopo aver letto il prezzo). **Una sola posizione per giorno** (niente inversione, niente seconda entrata).
+- **Stop che segue il prezzo** (solo dove scritto): per un lungo, a ogni controllo successivo, si esce se `P < max(U(m), VWAP)`; per un corto, se `P > min(L(m), VWAP)`; uscita all'apertura della barra del controllo. **Uscita comunque** alla chiusura della barra delle 15:59.
+- Quota: 100% del capitale della prova, fissa (nessuna leva; la quota che gli autori fanno variare con la volatilità **non** si prova qui, scritto).
+Questa lettura dello stop (massimo fra banda e VWAP per il lungo) è la nostra lettura del riassunto degli autori; il testo dell'articolo non è stato verificato riga per riga: **resta questa**, la variante 3 mostra l'effetto di toglierlo.
+
+## Costi
+SPY e QQQ: 0,01% per lato (scarto più commissione, come le prove 1, 8 e 68), tassa SEC sulle vendite (lunga o corta), nessun prestito (si chiude in giornata). Accanto, senza giudicare, 0,03% per lato e l'ordine un minuto dopo (barra successiva al controllo). La **prova 30** ha lo scarto misurato per momento della giornata: se ha celle per le fasce 10:00-15:30 si usa come colonna accanto.
+
+## Varianti (6, tutte e sole queste)
+1. **SPY, lungo e corto**, banda a 14 giorni, stop su banda e VWAP.
+2. **QQQ**, come la 1.
+3. **SPY senza stop**: esce solo alla chiusura delle 15:59.
+4. **SPY solo lungo** (le rotture verso il basso si ignorano): mostra la parte che guadagna con la borsa.
+5. **SPY al contrario**: le rotture verso l'alto sono vendute, quelle verso il basso comprate, con gli stessi tempi (se il contrario guadagna, il segno è quello dei rimbalzi, non del momentum).
+6. **Controllo a caso**: come la 1 ma il verso di ogni entrata è sorteggiato (1.000 serie, seme 7), stessi giorni e stessi orari di entrata e uscita; la 1 si confronta con la distribuzione.
+Perché 6: base (1), secondo titolo (2), effetto dello stop (3), solo la gamba che sale (4), segno opposto (5), caso (6). Nessuna finestra (14 giorni) né intervallo (30 minuti) provati: sono quelli degli autori.
+
+## L'esame (2016-2024, oltre i contanti, contro lo SPY tenuto)
+`stock/ricerca/prova_001/esame.py` **con `contanti=contanti_giornalieri(indice)`**. Tipo di serie: **in giornata, chiusa ogni sera, tipo E** (si passa la serie netta più i contanti del giorno, così l'esame li toglie e resta il guadagno vero; la 1 è lunga o corta di valore uguale al capitale, quindi non c'è un lato da coprire). Sharpe, t robusto da 3, probabilità con sconto **N = 11** (6 + le famiglie vicine 8, 14, 19, 37 e 68; accanto, senza giudicare, N = 6 e N = tutte fino alla 88) almeno 0,80; **ogni anno solare positivo**; la 1 sopra il 95° percentile del controllo (6); batte lo SPY tenuto con probabilità almeno 0,80 (come gli esami delle prove 69-88) **oppure**, trattandosi di una serie quasi senza rapporto con la borsa, batte la base accanto allo SPY con quote fisse 20/80 (scritto qui solo come lettura accanto, la decide la sessione principale).
+Accanto, senza giudicare: giorni con posizione per anno e quota lunga/corta; guadagno lordo medio per operazione contro costo (deve stare sopra il doppio); correlazione e beta con lo SPY, correlazione nei giorni con SPY sotto −2%; anni 2018, 2020, 2022; 2016-2019 contro 2020-2024 (gli autori dicono che l'effetto è anche nel 2007-2015: non si legge qui, la storia prima del 2016 non si usa per giudicare); gamba lunga e corta da sole; la 1 con 0,03% per lato.
+Il periodo chiuso (dal 1/1/2025) non si legge (`VAULT.md`).
+
+## Cosa si consegna
+`prova.py`, `RISULTATI.md` (max 25 righe, «cosa può sbagliare» in cima), `varianti.csv` (6 righe), `risultati/controllo_dati.md`, test: `σ(m)` usa solo i 14 giorni prima (non quello di oggi) e solo minuti già chiusi; il controllo delle 10:00 non vede la barra delle 10:00; ordine all'apertura della barra del controllo; una sola posizione al giorno; stop per il lungo = max(banda alta, VWAP) e per il corto = min(banda bassa, VWAP); uscita alle 15:59; mezze sedute escluse; il contrario (5) è davvero l'opposto della 1; controllo a caso con seme 7; nessun dato dal 2025.
