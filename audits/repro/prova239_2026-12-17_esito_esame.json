@@ -1,0 +1,298 @@
+{
+ "239 50_50": {
+  "probabilita": 0.8385367915016407,
+  "t_robusto": 3.293185928316905,
+  "sett_efficaci": 121,
+  "esito": "PROMETTENTE",
+  "sharpe": 2.163072009718323,
+  "settimane": 208.0,
+  "regola_prima": 0.7611542304802461,
+  "controllo_13": 0.8141435137912043,
+  "gruppo_n": 96,
+  "gruppo_esempi": [
+   "12 K1",
+   "124 G1M",
+   "142 G1S",
+   "148 B",
+   "15 F3+M1",
+   "152 V1",
+   "152 V2",
+   "152 V3",
+   "155 A",
+   "155 B",
+   "156 A",
+   "156 B"
+  ],
+  "probabilita_famiglia_in_v": 0.8136749719974288,
+  "famiglia": {
+   "membri": 96,
+   "sharpe": 2.0876332969948836,
+   "settimane": 301
+  },
+  "mazzo": {
+   "famiglie": 235,
+   "in_v": 183,
+   "dev_v": 0.5543291503998292,
+   "serie": 410
+  }
+ },
+ "239x F5_sola": {
+  "probabilita": 0.7783723200148341,
+  "t_robusto": 3.3199636519527305,
+  "sett_efficaci": 139,
+  "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.78 sotto 0,80",
+  "sharpe": 2.034263553357967,
+  "settimane": 208.0,
+  "regola_prima": 0.6545408609155121,
+  "controllo_13": 0.7791959573806055,
+  "gruppo_n": 96,
+  "gruppo_esempi": [
+   "12 K1",
+   "124 G1M",
+   "142 G1S",
+   "148 B",
+   "15 F3+M1",
+   "152 V1",
+   "152 V2",
+   "152 V3",
+   "155 A",
+   "155 B",
+   "156 A",
+   "156 B"
+  ],
+  "probabilita_famiglia_in_v": 0.7489197936501666,
+  "famiglia": {
+   "membri": 96,
+   "sharpe": 2.086677500649545,
+   "settimane": 301
+  },
+  "mazzo": {
+   "famiglie": 235,
+   "in_v": 183,
+   "dev_v": 0.5543291503998292,
+   "serie": 410
+  }
+ },
+ "239x G11_sola": {
+  "probabilita": 0.7697611500234256,
+  "t_robusto": 3.0512365765757763,
+  "sett_efficaci": 121,
+  "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.77 sotto 0,80",
+  "sharpe": 1.9966470184474314,
+  "settimane": 208.0,
+  "regola_prima": 0.6412797568531767,
+  "controllo_13": 0.7339533348751146,
+  "gruppo_n": 96,
+  "gruppo_esempi": [
+   "12 K1",
+   "124 G1M",
+   "142 G1S",
+   "148 B",
+   "15 F3+M1",
+   "152 V1",
+   "152 V2",
+   "152 V3",
+   "155 A",
+   "155 B",
+   "156 A",
+   "156 B"
+  ],
+  "probabilita_famiglia_in_v": 0.7382209516893912,
+  "famiglia": {
+   "membri": 96,
+   "sharpe": 2.0885599246360975,
+   "settimane": 301
+  },
+  "mazzo": {
+   "famiglie": 235,
+   "in_v": 183,
+   "dev_v": 0.5543291503998292,
+   "serie": 410
+  }
+ },
+ "239x 50_50 G11_misto0.27": {
+  "probabilita": 0.8310189740384178,
+  "t_robusto": 3.2680841104893945,
+  "sett_efficaci": 121,
+  "esito": "PROMETTENTE",
+  "sharpe": 2.1455406638130907,
+  "settimane": 208.0,
+  "regola_prima": 0.7489428882277267,
+  "controllo_13": 0.806733359840633,
+  "gruppo_n": 96,
+  "gruppo_esempi": [
+   "12 K1",
+   "124 G1M",
+   "142 G1S",
+   "148 B",
+   "15 F3+M1",
+   "152 V1",
+   "152 V2",
+   "152 V3",
+   "155 A",
+   "155 B",
+   "156 A",
+   "156 B"
+  ],
+  "probabilita_famiglia_in_v": 0.8054956151662138,
+  "famiglia": {
+   "membri": 96,
+   "sharpe": 2.08748890060128,
+   "settimane": 301
+  },
+  "mazzo": {
+   "famiglie": 235,
+   "in_v": 183,
+   "dev_v": 0.5543291503998292,
+   "serie": 410
+  }
+ },
+ "239x 50_50 G11_oltre5": {
+  "probabilita": 0.7684614055040029,
+  "t_robusto": 3.0677475271387826,
+  "sett_efficaci": 120,
+  "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.77 sotto 0,80",
+  "sharpe": 2.016352533575456,
+  "settimane": 208.0,
+  "regola_prima": 0.6509244434960161,
+  "controllo_13": 0.7483453029028516,
+  "gruppo_n": 96,
+  "gruppo_esempi": [
+   "12 K1",
+   "124 G1M",
+   "142 G1S",
+   "148 B",
+   "15 F3+M1",
+   "152 V1",
+   "152 V2",
+   "152 V3",
+   "155 A",
+   "155 B",
+   "156 A",
+   "156 B"
+  ],
+  "probabilita_famiglia_in_v": 0.7384888245909103,
+  "famiglia": {
+   "membri": 96,
+   "sharpe": 2.0864647390609874,
+   "settimane": 301
+  },
+  "mazzo": {
+   "famiglie": 235,
+   "in_v": 183,
+   "dev_v": 0.5543291503998292,
+   "serie": 410
+  }
+ },
+ "239x 50_50 G11_mercato": {
+  "probabilita": 0.8031306199760155,
+  "t_robusto": 3.171578009741223,
+  "sett_efficaci": 121,
+  "esito": "PROMETTENTE",
+  "sharpe": 2.080911037287574,
+  "settimane": 208.0,
+  "regola_prima": 0.7027493375651901,
+  "controllo_13": 0.7795645244891902,
+  "gruppo_n": 96,
+  "gruppo_esempi": [
+   "12 K1",
+   "124 G1M",
+   "142 G1S",
+   "148 B",
+   "15 F3+M1",
+   "152 V1",
+   "152 V2",
+   "152 V3",
+   "155 A",
+   "155 B",
+   "156 A",
+   "156 B"
+  ],
+  "probabilita_famiglia_in_v": 0.7751851536472221,
+  "famiglia": {
+   "membri": 96,
+   "sharpe": 2.0869801943348234,
+   "settimane": 301
+  },
+  "mazzo": {
+   "famiglie": 235,
+   "in_v": 183,
+   "dev_v": 0.5543291503998292,
+   "serie": 410
+  }
+ },
+ "239x 50_50 composta": {
+  "probabilita": 0.8396205667844943,
+  "t_robusto": 3.2909711710297582,
+  "sett_efficaci": 120,
+  "esito": "PROMETTENTE",
+  "sharpe": 2.164102390409921,
+  "settimane": 208.0,
+  "regola_prima": 0.7633787936904876,
+  "controllo_13": 0.8162169361005658,
+  "gruppo_n": 96,
+  "gruppo_esempi": [
+   "12 K1",
+   "124 G1M",
+   "142 G1S",
+   "148 B",
+   "15 F3+M1",
+   "152 V1",
+   "152 V2",
+   "152 V3",
+   "155 A",
+   "155 B",
+   "156 A",
+   "156 B"
+  ],
+  "probabilita_famiglia_in_v": 0.8147906143930475,
+  "famiglia": {
+   "membri": 96,
+   "sharpe": 2.087635492568916,
+   "settimane": 301
+  },
+  "mazzo": {
+   "famiglie": 235,
+   "in_v": 183,
+   "dev_v": 0.5543291503998292,
+   "serie": 410
+  }
+ },
+ "239x 50_50 G1": {
+  "probabilita": 0.7789994449348995,
+  "t_robusto": 3.124277783610183,
+  "sett_efficaci": 122,
+  "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.78 sotto 0,80",
+  "sharpe": 2.035737140303662,
+  "settimane": 208.0,
+  "regola_prima": 0.6655407190354301,
+  "controllo_13": 0.763061705645466,
+  "gruppo_n": 96,
+  "gruppo_esempi": [
+   "12 K1",
+   "124 G1M",
+   "142 G1S",
+   "148 B",
+   "15 F3+M1",
+   "152 V1",
+   "152 V2",
+   "152 V3",
+   "155 A",
+   "155 B",
+   "156 A",
+   "156 B"
+  ],
+  "probabilita_famiglia_in_v": 0.7496134864725006,
+  "famiglia": {
+   "membri": 96,
+   "sharpe": 2.086314962743332,
+   "settimane": 301
+  },
+  "mazzo": {
+   "famiglie": 235,
+   "in_v": 183,
+   "dev_v": 0.5543291503998292,
+   "serie": 410
+  }
+ }
+}

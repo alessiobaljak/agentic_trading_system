@@ -1,0 +1,38 @@
+{
+ "numeri_diversi": {},
+ "numeri_confrontati": 114,
+ "serie_max_diff": {
+  "miscela_30_70.csv.gz": 0.0,
+  "miscela_50_50.csv.gz": 0.0,
+  "miscela_70_30.csv.gz": 0.0,
+  "miscela_riferimento_btc_conferma.csv.gz": 0.0,
+  "miscela_riferimento_btc_sviluppo.csv.gz": 0.0
+ },
+ "esame_accanto": {
+  "in_vigore": {
+   "probabilita": 0.8385367915016404,
+   "t": 3.2931859283169036,
+   "settimane_efficaci": 121,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 0.5794694646453863,
+   "ritardi": 4,
+   "t_semplice": 4.3261440194366445,
+   "v": "simmetrica, senza le serie bocciate dal revisore",
+   "per_anno": {
+    "2021": 1.368136749332995,
+    "2022": 0.3772727057696494,
+    "2023": 0.190116003685024,
+    "2024": 0.5914362860226183
+   },
+   "ogni_anno_positivo": true,
+   "esito": "PROMETTENTE"
+  },
+  "regola_di_prima": {
+   "probabilita": 0.7611542304802457,
+   "t": 4.3261440194366445,
+   "settimane": 208.0,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.76 sotto 0,80",
+   "passerebbe": false
+  }
+ }
+}
