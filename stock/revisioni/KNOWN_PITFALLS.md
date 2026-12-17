@@ -38,3 +38,15 @@
     problema della finestra. Cercare: azzeramenti di allarmi nei rami che non hanno fatto il lavoro.
 22. **Ordine «cls» sul demo di Alpaca** (servizio, 16 dicembre): scade o si esegue in parte; con un ordine a mercato l'esecuzione parziale lascia mezza
     posizione senza allarme se la regola compra solo con posizione zero. Cercare: `attuali == 0` come condizione d'acquisto senza rilettura dell'ordine.
+23. **Elenco di Alpaca senza i titoli usciti dopo il 2022** (prove 13 e 021->039, 17 dicembre): `dati/titoli_alpaca.csv` ha 2.125 inattivi, quasi tutti
+    con ultimo prezzo nel 2018-2022; 14, 10, 17, 25 nel 2023-2026; WBA, ANSS, HES, JNPR, SPLK, PXD, ATVI mancano. Dal 2023 l'universo è fatto di
+    sopravvissuti. Cercare: anno dell'ultimo prezzo dei simboli inattivi; quota degli ammessi oggi inattivi per anno; rifare togliendo gli usciti nel 2018-2022.
+24. **Corti che guadagnano solo sui titoli non prestabili** (021->039): quota non prestabile a caso (md5) e prestito fisso al 10% lasciano vendere
+    SMX, MLGO, RGC, HOLO; nel 2025-2026 +25,0% l'anno dai non prestabili, −1,9% dai prestabili; solo prestabili −0,19. Cercare: `NON_PRESTABILE`,
+    `PREST_ALTRI`; dividere il guadagno dei corti con `facile_prestito`.
+25. **Periodo chiuso giudicato senza le regole della prova** (13): `CHIUSO_2025_2026.md` non riporta il beta che le regole chiedono (±0,3); nel 2025-2026
+    beta 1,00 sulla notte contro 0,00 prima. Cercare: condizioni del «periodo chiuso» in REGOLE.md contro le colonne di `chiuso_gruppo1.scrivi`.
+26. **Giorni saltati contati su tutto il calendario** (13): «227 giorni saltati» sono il 2016 (riempimento della finestra), letti come «227 su 488».
+    Cercare: contatori di `serie_notte`/`serie_variante` riportati nelle note del periodo chiuso.
+27. **Stesso titolo sotto due simboli** (021->039): PHH e BYAH (Park Ha Biological) entrambi nel pannello, stesso salto −92,7% lo stesso giorno.
+    Cercare: coppie di simboli con lo stesso nome nell'elenco o rendimenti identici negli stessi giorni.

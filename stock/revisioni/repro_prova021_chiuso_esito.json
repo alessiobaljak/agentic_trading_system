@@ -1,0 +1,568 @@
+{
+ "costo_per_lato_usato": 0.0003757663457414667,
+ "riproduzione": {
+  "scarto_max_con_salvata": 9.996344030316351e-17,
+  "sharpe_chiuso_oltre_contanti": 2.6202485670419957,
+  "sharpe_sviluppo": 0.32697044769299477
+ },
+ "sharpe_per_anno": {
+  "2017": 1.51,
+  "2018": -1.84,
+  "2019": -0.14,
+  "2020": -0.79,
+  "2021": -0.25,
+  "2022": 1.18,
+  "2023": 2.45,
+  "2024": 0.86,
+  "2025": 2.35,
+  "2026": 2.95
+ },
+ "senza_costi_per_anno": {
+  "2017": 1.71,
+  "2018": -1.22,
+  "2019": 0.46,
+  "2020": -0.53,
+  "2021": 0.03,
+  "2022": 1.66,
+  "2023": 2.93,
+  "2024": 1.19,
+  "2025": 2.64,
+  "2026": 3.23
+ },
+ "costo_bp_giorno_per_anno": {
+  "2017": 1.14,
+  "2018": 1.18,
+  "2019": 1.16,
+  "2020": 1.31,
+  "2021": 1.35,
+  "2022": 1.11,
+  "2023": 0.98,
+  "2024": 1.01,
+  "2025": 1.17,
+  "2026": 0.97
+ },
+ "ammessi_per_anno": {
+  "2016": 0,
+  "2017": 1424,
+  "2018": 1431,
+  "2019": 1434,
+  "2020": 1424,
+  "2021": 1366,
+  "2022": 1430,
+  "2023": 1473,
+  "2024": 1470,
+  "2025": 1462,
+  "2026": 1448
+ },
+ "k_per_anno": {
+  "2016": 0,
+  "2017": 71,
+  "2018": 71,
+  "2019": 71,
+  "2020": 71,
+  "2021": 68,
+  "2022": 71,
+  "2023": 73,
+  "2024": 73,
+  "2025": 73,
+  "2026": 72
+ },
+ "gambe_annuo": {
+  "2017": {
+   "lunghi": 0.8514,
+   "corti": -0.0593
+  },
+  "2018": {
+   "lunghi": -0.0506,
+   "corti": -0.0091
+  },
+  "2019": {
+   "lunghi": 0.1227,
+   "corti": -0.1003
+  },
+  "2020": {
+   "lunghi": 0.0903,
+   "corti": -0.1565
+  },
+  "2021": {
+   "lunghi": 0.0443,
+   "corti": -0.0412
+  },
+  "2022": {
+   "lunghi": -0.1166,
+   "corti": 0.2141
+  },
+  "2023": {
+   "lunghi": 0.1132,
+   "corti": 0.0403
+  },
+  "2024": {
+   "lunghi": 0.0366,
+   "corti": 0.0547
+  },
+  "2025": {
+   "lunghi": 0.0224,
+   "corti": 0.2444
+  },
+  "2026": {
+   "lunghi": 0.065,
+   "corti": 0.2177
+  }
+ },
+ "beta": {
+  "chiuso": {
+   "alfa_annuo": 0.26659650128182805,
+   "t_alfa": 4.463161319514651,
+   "beta": -0.15645026360088105,
+   "t_beta": -3.2220390682628692
+  },
+  "sviluppo": {
+   "alfa_annuo": 0.023087671917420394,
+   "t_alfa": 0.5499146987320648,
+   "beta": 0.0463520739305765,
+   "t_beta": 2.162321812324914
+  }
+ },
+ "costi_stima_origine": {
+  "chiuso": 2.4863442494589263,
+  "sviluppo": 0.19646727709678125,
+  "per_anno": {
+   "2017": 1.43,
+   "2018": -2.06,
+   "2019": -0.36,
+   "2020": -0.89,
+   "2021": -0.36,
+   "2022": 0.98,
+   "2023": 2.23,
+   "2024": 0.71,
+   "2025": 2.23,
+   "2026": 2.81
+  }
+ },
+ "costi_stima_piu_005": {
+  "chiuso": 2.4318436142899076,
+  "sviluppo": 0.1420967154416136
+ },
+ "segnale_di_ieri": {
+  "chiuso": 2.6123097205274615,
+  "sviluppo": 0.007099706036888493
+ },
+ "solo_attivi_oggi_per_anno": {
+  "tutti": {
+   "2017": 1.51,
+   "2018": -1.84,
+   "2019": -0.14,
+   "2020": -0.79,
+   "2021": -0.25,
+   "2022": 1.18,
+   "2023": 2.45,
+   "2024": 0.86,
+   "2025": 2.35,
+   "2026": 2.95
+  },
+  "solo_attivi": {
+   "2017": 1.67,
+   "2018": -1.82,
+   "2019": -0.42,
+   "2020": -0.73,
+   "2021": -0.2,
+   "2022": 1.77,
+   "2023": 2.33,
+   "2024": 0.99,
+   "2025": 2.34,
+   "2026": 2.95
+  }
+ },
+ "quota_ammessi_inattivi_per_anno": {
+  "2016": 0.1759,
+  "2017": 0.1792,
+  "2018": 0.1825,
+  "2019": 0.1503,
+  "2020": 0.1043,
+  "2021": 0.0655,
+  "2022": 0.025,
+  "2023": 0.0053,
+  "2024": 0.005,
+  "2025": 0.0034,
+  "2026": 0.0005
+ },
+ "vicine_ASIMM": {
+  "ASIMM|K=63|tenuta=5|quota=0.05|copertura=pari": {
+   "sviluppo": 0.213,
+   "chiuso": 2.843
+  },
+  "ASIMM|K=63|tenuta=5|quota=0.05|copertura=spy": {
+   "sviluppo": 0.19,
+   "chiuso": -0.542
+  },
+  "ASIMM|K=63|tenuta=5|quota=0.1|copertura=pari": {
+   "sviluppo": 0.21,
+   "chiuso": 2.26
+  },
+  "ASIMM|K=63|tenuta=5|quota=0.1|copertura=spy": {
+   "sviluppo": 0.179,
+   "chiuso": -0.546
+  },
+  "ASIMM|K=63|tenuta=21|quota=0.05|copertura=pari": {
+   "sviluppo": 0.217,
+   "chiuso": 2.85
+  },
+  "ASIMM|K=63|tenuta=21|quota=0.05|copertura=spy": {
+   "sviluppo": 0.139,
+   "chiuso": -0.421
+  },
+  "ASIMM|K=63|tenuta=21|quota=0.1|copertura=pari": {
+   "sviluppo": 0.195,
+   "chiuso": 2.05
+  },
+  "ASIMM|K=63|tenuta=21|quota=0.1|copertura=spy": {
+   "sviluppo": 0.096,
+   "chiuso": -0.484
+  },
+  "ASIMM|K=63|tenuta=63|quota=0.05|copertura=pari": {
+   "sviluppo": 0.14,
+   "chiuso": 1.155
+  },
+  "ASIMM|K=63|tenuta=63|quota=0.05|copertura=spy": {
+   "sviluppo": -0.07,
+   "chiuso": -0.674
+  },
+  "ASIMM|K=63|tenuta=63|quota=0.1|copertura=pari": {
+   "sviluppo": 0.052,
+   "chiuso": 0.991
+  },
+  "ASIMM|K=63|tenuta=63|quota=0.1|copertura=spy": {
+   "sviluppo": -0.186,
+   "chiuso": -0.532
+  },
+  "ASIMM|K=252|tenuta=5|quota=0.05|copertura=pari": {
+   "sviluppo": 0.224,
+   "chiuso": 2.933
+  },
+  "ASIMM|K=252|tenuta=5|quota=0.05|copertura=spy": {
+   "sviluppo": 0.195,
+   "chiuso": -0.219
+  },
+  "ASIMM|K=252|tenuta=5|quota=0.1|copertura=pari": {
+   "sviluppo": 0.217,
+   "chiuso": 2.198
+  },
+  "ASIMM|K=252|tenuta=5|quota=0.1|copertura=spy": {
+   "sviluppo": 0.184,
+   "chiuso": -0.125
+  },
+  "ASIMM|K=252|tenuta=21|quota=0.05|copertura=pari": {
+   "sviluppo": 0.327,
+   "chiuso": 2.62
+  },
+  "ASIMM|K=252|tenuta=21|quota=0.05|copertura=spy": {
+   "sviluppo": -0.092,
+   "chiuso": -0.224
+  },
+  "ASIMM|K=252|tenuta=21|quota=0.1|copertura=pari": {
+   "sviluppo": 0.209,
+   "chiuso": 1.833
+  },
+  "ASIMM|K=252|tenuta=21|quota=0.1|copertura=spy": {
+   "sviluppo": -0.219,
+   "chiuso": -0.159
+  },
+  "ASIMM|K=252|tenuta=63|quota=0.05|copertura=pari": {
+   "sviluppo": -0.053,
+   "chiuso": 1.794
+  },
+  "ASIMM|K=252|tenuta=63|quota=0.05|copertura=spy": {
+   "sviluppo": -0.521,
+   "chiuso": -0.281
+  },
+  "ASIMM|K=252|tenuta=63|quota=0.1|copertura=pari": {
+   "sviluppo": -0.025,
+   "chiuso": 1.071
+  },
+  "ASIMM|K=252|tenuta=63|quota=0.1|copertura=spy": {
+   "sviluppo": -0.463,
+   "chiuso": -0.119
+  }
+ },
+ "concentrazione_chiuso": {
+  "somma": 0.4795348407042151,
+  "5_giorni": 0.10274359957931326,
+  "3_mesi": 0.19618666558264863,
+  "sharpe_senza_5_migliori": 2.200036429571395
+ },
+ "titoli_chiuso": {
+  "migliori_10": {
+   "SMX": 0.0263,
+   "PRAX": 0.0164,
+   "QMCO": 0.0117,
+   "GPCR": 0.0113,
+   "INHD": 0.0098,
+   "HOLO": 0.0095,
+   "PDYN": 0.0094,
+   "PCVX": 0.0092,
+   "YHC": 0.0086,
+   "CORT": 0.0082
+  },
+  "peggiori_10": {
+   "NEGG": -0.0126,
+   "NVTS": -0.0121,
+   "KOD": -0.0114,
+   "WOLF": -0.011,
+   "FMC": -0.0097,
+   "NKTR": -0.0093,
+   "AIRE": -0.0091,
+   "CRNC": -0.0082,
+   "ECHO": -0.0076,
+   "DMRA": -0.0072
+  },
+  "quota_10_migliori": 0.22638481936900223
+ },
+ "salti_oltre_50pct_tenuti_chiuso": [
+  [
+   "2025-01-03",
+   "CRNC",
+   "corto",
+   1.438
+  ],
+  [
+   "2025-01-08",
+   "TPET",
+   "corto",
+   0.606
+  ],
+  [
+   "2025-01-10",
+   "WQEY",
+   "corto",
+   0.534
+  ],
+  [
+   "2025-01-17",
+   "BDMD",
+   "corto",
+   0.633
+  ],
+  [
+   "2025-01-17",
+   "BTCT",
+   "corto",
+   0.735
+  ],
+  [
+   "2025-01-31",
+   "KRSA",
+   "corto",
+   0.543
+  ],
+  [
+   "2025-02-03",
+   "HCWB",
+   "corto",
+   1.286
+  ],
+  [
+   "2025-02-03",
+   "TNXP",
+   "corto",
+   -0.545
+  ],
+  [
+   "2025-02-06",
+   "OLOX",
+   "corto",
+   0.752
+  ],
+  [
+   "2025-02-13",
+   "AMOD",
+   "corto",
+   0.967
+  ],
+  [
+   "2025-02-21",
+   "BOXL",
+   "corto",
+   0.512
+  ],
+  [
+   "2025-02-21",
+   "MLGO",
+   "corto",
+   4.53
+  ],
+  [
+   "2025-02-25",
+   "SLXN",
+   "corto",
+   0.64
+  ],
+  [
+   "2025-03-03",
+   "ACON",
+   "corto",
+   1.269
+  ],
+  [
+   "2025-03-06",
+   "ACON",
+   "corto",
+   -0.771
+  ],
+  [
+   "2025-03-25",
+   "AGPU",
+   "corto",
+   0.515
+  ],
+  [
+   "2025-04-07",
+   "SUNE",
+   "corto",
+   -0.769
+  ],
+  [
+   "2025-04-11",
+   "ALP",
+   "corto",
+   0.684
+  ],
+  [
+   "2025-04-14",
+   "SKYA",
+   "corto",
+   0.7
+  ],
+  [
+   "2025-04-16",
+   "SUNE",
+   "corto",
+   -0.522
+  ],
+  [
+   "2025-04-22",
+   "VBIO",
+   "corto",
+   1.037
+  ],
+  [
+   "2025-05-12",
+   "JYD",
+   "corto",
+   0.671
+  ],
+  [
+   "2025-05-28",
+   "HOLO",
+   "corto",
+   0.722
+  ],
+  [
+   "2025-06-03",
+   "HIND",
+   "corto",
+   0.566
+  ],
+  [
+   "2025-06-03",
+   "NCNA",
+   "corto",
+   0.574
+  ],
+  [
+   "2025-06-03",
+   "RSLS",
+   "corto",
+   0.566
+  ],
+  [
+   "2025-06-04",
+   "SKYA",
+   "corto",
+   0.687
+  ],
+  [
+   "2025-06-06",
+   "SXTC",
+   "corto",
+   0.56
+  ],
+  [
+   "2025-06-09",
+   "NCNA",
+   "corto",
+   0.527
+  ],
+  [
+   "2025-06-10",
+   "NCNA",
+   "corto",
+   0.883
+  ],
+  [
+   "2025-06-16",
+   "GPUS",
+   "corto",
+   -0.546
+  ],
+  [
+   "2025-06-16",
+   "RGC",
+   "corto",
+   2.831
+  ],
+  [
+   "2025-06-20",
+   "NXTT",
+   "corto",
+   1.586
+  ],
+  [
+   "2025-06-26",
+   "OST",
+   "corto",
+   -0.939
+  ],
+  [
+   "2025-06-30",
+   "OST",
+   "corto",
+   -0.547
+  ],
+  [
+   "2025-07-03",
+   "RGC",
+   "corto",
+   1.219
+  ],
+  [
+   "2025-07-08",
+   "BYAH",
+   "lungo",
+   -0.927
+  ],
+  [
+   "2025-07-08",
+   "PHH",
+   "lungo",
+   -0.927
+  ],
+  [
+   "2025-07-09",
+   "BYAH",
+   "lungo",
+   -0.632
+  ],
+  [
+   "2025-07-09",
+   "PHH",
+   "lungo",
+   -0.632
+  ]
+ ],
+ "corti_chiuso": {
+  "titoli": 663,
+  "quota_facile_prestito_oggi": 0.6018099547511312,
+  "quota_vendibile_oggi": 0.6018099547511312
+ },
+ "esposizione_media_chiuso": 0.9906690577745535
+}
