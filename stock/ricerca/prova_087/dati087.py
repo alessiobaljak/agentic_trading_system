@@ -83,9 +83,11 @@ def giorni_decisione(cal: pd.DatetimeIndex) -> list[pd.Timestamp]:
 
 def segnali(div: pd.DataFrame, cal, F: pd.DataFrame, decisioni, raw: pd.DataFrame | None = None) -> pd.DataFrame:
     """Per ogni decisione e simbolo con almeno 2 stacchi regolari negli ultimi 13 mesi: rate_ora, rate_prima (aggiustati per i frazionamenti), d.
-    Un solo dividendo regolare per simbolo e ex_date; tasso piu' alto se doppio (contati in controllo_dati)."""
+    Un solo stacco per simbolo e ex_date: righe uguali una volta, tassi diversi sommati (VERIFICA.md punto 4)."""
     reg = div[~div["special"] & ~div["foreign"] & (div["rate"] > 0)].copy()
-    reg = reg.sort_values(["symbol", "ex_date", "rate"]).drop_duplicates(["symbol", "ex_date"], keep="last")
+    reg = reg.drop_duplicates(["symbol", "ex_date", "rate"])                       # righe uguali: una volta
+    reg = reg.groupby(["symbol", "ex_date"], as_index=False)["rate"].sum()         # tassi diversi lo stesso giorno: somma, uno stacco
+    reg = reg.sort_values(["symbol", "ex_date"])
     Fp = F.ffill(limit=10)
     righe = []
     for D in decisioni:

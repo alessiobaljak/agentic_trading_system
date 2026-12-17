@@ -1,0 +1,509 @@
+{
+ "ufficiale": {
+  "differenze_massime": {
+   "V1": {
+    "sharpe": 1.9344260848708217e-06,
+    "prob8": 1.016133376069428e-05,
+    "t": 3.242163848415913e-05
+   },
+   "V2": {
+    "sharpe": 3.8123716643356786e-05,
+    "prob8": 3.967035438723343e-05,
+    "t": 3.672671299881358e-05
+   },
+   "V3": {
+    "sharpe": 1.273960755687753e-05,
+    "prob8": 1.1662228466269298e-05,
+    "t": 3.359345562081728e-05
+   },
+   "V4": {
+    "sharpe": 2.642431061627981e-06,
+    "prob8": 3.645322963630182e-05,
+    "t": 3.225013437013757e-05
+   },
+   "V5": {
+    "sharpe": 4.3668317267930856e-05,
+    "prob8": 2.7832762667280797e-05,
+    "t": 7.202049153276491e-06
+   }
+  },
+  "serie_giornaliere_max_diff": 0.0,
+  "giorni_efficaci_V3": 2264,
+  "per_variante": {
+   "V1": {
+    "entrate": 108,
+    "ordini": 216,
+    "lordo_per_entrata": 0.002069028099316,
+    "costo_per_entrata": 0.00022059999999999997,
+    "periodo_2016_2024": {
+     "giorni": 2264,
+     "sharpe_oltre": 0.7364980655739152,
+     "annuo_composto_oltre": 0.022003633745996565,
+     "discesa": -0.03610316687340864,
+     "spy_sharpe_oltre": 0.7343292732497151,
+     "spy_annuo_composto_oltre": 0.12188975172658845,
+     "spy_discesa": -0.33765051245502853
+    },
+    "periodo_2002_2015": {
+     "giorni": 3380,
+     "sharpe_oltre": 0.8094445479088351,
+     "annuo_composto_oltre": 0.025855278911399493,
+     "discesa": -0.08976896910020749,
+     "spy_sharpe_oltre": 0.46538160661080774,
+     "spy_annuo_composto_oltre": 0.07456854611619357,
+     "spy_discesa": -0.5615765450510695
+    },
+    "periodo_2006_2015": {
+     "giorni": 2517,
+     "sharpe_oltre": 0.8791011859810635,
+     "annuo_composto_oltre": 0.028540535981526727,
+     "discesa": -0.08976896910020671,
+     "spy_sharpe_oltre": 0.388223851893657,
+     "spy_annuo_composto_oltre": 0.06068448739503274,
+     "spy_discesa": -0.5615765450510695
+    },
+    "esame_2002_2015": {
+     "t_robusto": 3.3072961689092395,
+     "anni_non_positivi": [
+      2004,
+      2006
+     ],
+     "prob_battere_spy": 0.9208742681700063,
+     "sharpe": 0.8094445479088351
+    },
+    "compagna_80_20": {
+     "sharpe_80_20": 0.7657093511647031,
+     "sharpe_spy": 0.7343292732497151,
+     "annuo_80_20": 0.10410422027685517,
+     "annuo_spy": 0.12188975172658845,
+     "discesa_80_20": -0.27296617874768736,
+     "discesa_spy": -0.337172555955769,
+     "meglio_su_tutto": false
+    }
+   },
+   "V2": {
+    "entrate": 108,
+    "ordini": 216,
+    "lordo_per_entrata": 0.0034215626990392006,
+    "costo_per_entrata": 0.00022059999999999997,
+    "periodo_2016_2024": {
+     "giorni": 2264,
+     "sharpe_oltre": 0.5849381237166433,
+     "annuo_composto_oltre": 0.03698643187372741,
+     "discesa": -0.09857172152654625,
+     "spy_sharpe_oltre": 0.7343292732497151,
+     "spy_annuo_composto_oltre": 0.12188975172658845,
+     "spy_discesa": -0.33765051245502853
+    },
+    "periodo_2002_2015": {
+     "giorni": 3380,
+     "sharpe_oltre": 0.7448758271196181,
+     "annuo_composto_oltre": 0.047227282250958735,
+     "discesa": -0.1710165257675722,
+     "spy_sharpe_oltre": 0.46538160661080774,
+     "spy_annuo_composto_oltre": 0.07456854611619357,
+     "spy_discesa": -0.5615765450510695
+    },
+    "periodo_2006_2015": {
+     "giorni": 2517,
+     "sharpe_oltre": 0.799618945197617,
+     "annuo_composto_oltre": 0.05398063396529573,
+     "discesa": -0.1710165257675722,
+     "spy_sharpe_oltre": 0.388223851893657,
+     "spy_annuo_composto_oltre": 0.06068448739503274,
+     "spy_discesa": -0.5615765450510695
+    },
+    "esame_2002_2015": {
+     "t_robusto": 3.1410227521647527,
+     "anni_non_positivi": [
+      2004,
+      2006
+     ],
+     "prob_battere_spy": 0.8811946962650368,
+     "sharpe": 0.7448758271196181
+    },
+    "compagna_80_20": {
+     "sharpe_80_20": 0.7890063564987023,
+     "sharpe_spy": 0.7343292732497151,
+     "annuo_80_20": 0.1077138473607957,
+     "annuo_spy": 0.12188975172658845,
+     "discesa_80_20": -0.26965623362282143,
+     "discesa_spy": -0.337172555955769,
+     "meglio_su_tutto": false
+    }
+   },
+   "V3": {
+    "entrate": 108,
+    "ordini": 216,
+    "lordo_per_entrata": 0.0021743148679399965,
+    "costo_per_entrata": 0.00022059999999999997,
+    "periodo_2016_2024": {
+     "giorni": 2264,
+     "sharpe_oltre": 1.004287260392443,
+     "annuo_composto_oltre": 0.023483760691095146,
+     "discesa": -0.02603808884290959,
+     "spy_sharpe_oltre": 0.7343292732497151,
+     "spy_annuo_composto_oltre": 0.12188975172658845,
+     "spy_discesa": -0.33765051245502853
+    },
+    "periodo_2002_2015": {
+     "giorni": 3380,
+     "sharpe_oltre": 0.8817263546758203,
+     "annuo_composto_oltre": 0.02255817210098754,
+     "discesa": -0.060831729591630856,
+     "spy_sharpe_oltre": 0.46538160661080774,
+     "spy_annuo_composto_oltre": 0.07456854611619357,
+     "spy_discesa": -0.5615765450510695
+    },
+    "periodo_2006_2015": {
+     "giorni": 2517,
+     "sharpe_oltre": 0.94472352111498,
+     "annuo_composto_oltre": 0.023998661550965084,
+     "discesa": -0.06083172959163052,
+     "spy_sharpe_oltre": 0.388223851893657,
+     "spy_annuo_composto_oltre": 0.06068448739503274,
+     "spy_discesa": -0.5615765450510695
+    },
+    "esame_2002_2015": {
+     "t_robusto": 3.407676497478974,
+     "anni_non_positivi": [
+      2009
+     ],
+     "prob_battere_spy": 0.948188261108894,
+     "sharpe": 0.8817263546758203
+    },
+    "compagna_80_20": {
+     "sharpe_80_20": 0.7663911974126878,
+     "sharpe_spy": 0.7343292732497151,
+     "annuo_80_20": 0.10435108667645765,
+     "annuo_spy": 0.12188975172658845,
+     "discesa_80_20": -0.2745235146304579,
+     "discesa_spy": -0.337172555955769,
+     "meglio_su_tutto": false
+    }
+   },
+   "V4": {
+    "entrate": 107,
+    "ordini": 215,
+    "lordo_per_entrata": 0.0025124277457198477,
+    "costo_per_entrata": 0.0002217271028037383,
+    "periodo_2016_2024": {
+     "giorni": 2264,
+     "sharpe_oltre": 0.7087973575689384,
+     "annuo_composto_oltre": 0.026896146204544946,
+     "discesa": -0.07478694687309018,
+     "spy_sharpe_oltre": 0.7343292732497151,
+     "spy_annuo_composto_oltre": 0.12188975172658845,
+     "spy_discesa": -0.33765051245502853
+    },
+    "periodo_2002_2015": {
+     "giorni": 3380,
+     "sharpe_oltre": 0.47049474798881774,
+     "annuo_composto_oltre": 0.01796518035317307,
+     "discesa": -0.10585107669117755,
+     "spy_sharpe_oltre": 0.46538160661080774,
+     "spy_annuo_composto_oltre": 0.07456854611619357,
+     "spy_discesa": -0.5615765450510695
+    },
+    "periodo_2006_2015": {
+     "giorni": 2517,
+     "sharpe_oltre": 0.645991688865503,
+     "annuo_composto_oltre": 0.02528473278060095,
+     "discesa": -0.08843992617572904,
+     "spy_sharpe_oltre": 0.388223851893657,
+     "spy_annuo_composto_oltre": 0.06068448739503274,
+     "spy_discesa": -0.5615765450510695
+    },
+    "esame_2002_2015": {
+     "t_robusto": 1.936953947606191,
+     "anni_non_positivi": [
+      2004,
+      2005,
+      2006,
+      2009,
+      2013,
+      2015
+     ],
+     "prob_battere_spy": 0.5083752143945051,
+     "sharpe": 0.47049474798881774
+    },
+    "compagna_80_20": {
+     "sharpe_80_20": 0.7739439637305138,
+     "sharpe_spy": 0.7343292732497151,
+     "annuo_80_20": 0.1052557799872893,
+     "annuo_spy": 0.12188975172658845,
+     "discesa_80_20": -0.271347017369998,
+     "discesa_spy": -0.337172555955769,
+     "meglio_su_tutto": false
+    }
+   },
+   "V5": {
+    "entrate": 108,
+    "ordini": 216,
+    "lordo_per_entrata": -0.0010337688494234944,
+    "costo_per_entrata": 0.0002206,
+    "periodo_2016_2024": {
+     "giorni": 2264,
+     "sharpe_oltre": -0.45015633168273206,
+     "annuo_composto_oltre": -0.015518723461791173,
+     "discesa": -0.16421753578068476,
+     "spy_sharpe_oltre": 0.7343292732497151,
+     "spy_annuo_composto_oltre": 0.12188975172658845,
+     "spy_discesa": -0.33765051245502853
+    },
+    "periodo_2002_2015": {
+     "giorni": 3380,
+     "sharpe_oltre": 0.2533356165869307,
+     "annuo_composto_oltre": 0.007940195469839262,
+     "discesa": -0.09843853921978463,
+     "spy_sharpe_oltre": 0.46538160661080774,
+     "spy_annuo_composto_oltre": 0.07456854611619357,
+     "spy_discesa": -0.5615765450510695
+    },
+    "periodo_2006_2015": {
+     "giorni": 2517,
+     "sharpe_oltre": 0.1173322589861693,
+     "annuo_composto_oltre": 0.0034328666436806987,
+     "discesa": -0.08762330902097837,
+     "spy_sharpe_oltre": 0.388223851893657,
+     "spy_annuo_composto_oltre": 0.06068448739503274,
+     "spy_discesa": -0.5615765450510695
+    },
+    "esame_2002_2015": {
+     "t_robusto": 0.9196666103814907,
+     "anni_non_positivi": [
+      2005,
+      2006,
+      2007,
+      2008,
+      2010,
+      2012,
+      2013
+     ],
+     "prob_battere_spy": 0.2208485266224628,
+     "sharpe": 0.2533356165869307
+    }
+   }
+  }
+ },
+ "da_zero": {
+  "sharpe_varianti": {
+   "V1": 0.7364980655739152,
+   "V2": 0.5849381237166433,
+   "V3": 1.004287260392443,
+   "V4": 0.7087973575689384,
+   "V5": -0.45015633168273206
+  },
+  "t_semplice": {
+   "V1": 2.2075449292962195,
+   "V2": 1.7532662328943043,
+   "V3": 3.010203764090715,
+   "V4": 2.124516119917541,
+   "V5": -1.3492775797346206
+  },
+  "V_usata": [
+   0.7364980655739152,
+   0.5849381237166433,
+   0.7087973575689384,
+   -0.45015633168273206
+  ],
+  "V3": {
+   "giorni": 2264,
+   "sharpe": 1.004287260392443,
+   "annuo_composto_oltre": 0.023483760691095146,
+   "discesa": -0.02603808884290959,
+   "giorni_efficaci": 2658,
+   "t_senza_tetto": 3.261633593455621,
+   "t_con_tetto": 3.010203764090715,
+   "t_semplice": 3.010203764090715,
+   "prob_spy_senza_tetto": 0.8230907905022822,
+   "prob_spy_con_tetto": 0.8039193595853174,
+   "sharpe_spy": 0.7343292732497151,
+   "anni_somma_oltre": {
+    "2016": 0.03735559900963404,
+    "2017": 0.005564364301143193,
+    "2018": 0.030354002008299522,
+    "2019": 0.02909811224368311,
+    "2020": 0.03739397942570938,
+    "2021": 0.004865225943320232,
+    "2022": 0.03875808966146485,
+    "2023": 0.004333159711722488,
+    "2024": 0.023461009924481843
+   },
+   "anni_non_positivi": [],
+   "sr0": 0.8276847785918457,
+   "prob_sconto": 0.7121883377715338
+  },
+  "V3_sconto": {
+   "N=6 V con placebo": 0.8010762613504949,
+   "N=8 V con placebo": 0.7121883377715338,
+   "N=85 V con placebo": 0.10323489024101307,
+   "N=8 V senza placebo (V1,V2,V4)": 0.9975238758157006,
+   "N=85 V senza placebo (V1,V2,V4)": 0.994625617078396,
+   "N=8 V con V1-V4": 0.9910323103829947,
+   "N=85 V con V1-V4": 0.9640401396406717,
+   "sr0_con_placebo_N8": 0.8276847785918457,
+   "sr0_senza_placebo_N8": 0.11774833434768693
+  },
+  "V3_costi": {
+   "0.00%": {
+    "sharpe": 1.1162275572442983,
+    "annuo_composto_oltre": 0.026200536312287914,
+    "t_con_tetto": 3.345728385607085,
+    "prob_sconto": 0.8210936753605322,
+    "prob_spy_con_tetto": 0.8882075070509503,
+    "anni_non_positivi": []
+   },
+   "0.01%": {
+    "sharpe": 1.004287260392443,
+    "annuo_composto_oltre": 0.023483760691095146,
+    "t_con_tetto": 3.010203764090715,
+    "prob_sconto": 0.7121883377715338,
+    "prob_spy_con_tetto": 0.8039193595853174,
+    "anni_non_positivi": []
+   },
+   "0.02%": {
+    "sharpe": 0.9020286592620032,
+    "annuo_composto_oltre": 0.0210265550812343,
+    "t_con_tetto": 2.7036986054837886,
+    "prob_sconto": 0.5926957628234225,
+    "prob_spy_con_tetto": 0.7015743120145154,
+    "anni_non_positivi": []
+   },
+   "0.05%": {
+    "sharpe": 0.5930840304805394,
+    "annuo_composto_oltre": 0.013688815559229406,
+    "t_con_tetto": 1.777682393657939,
+    "prob_sconto": 0.2333252650279783,
+    "prob_spy_con_tetto": 0.3305959915810669,
+    "anni_non_positivi": [
+     2017,
+     2021,
+     2023
+    ]
+   }
+  },
+  "finestre_vicine_IEF": {
+   "T0 solo (1 giorno)": {
+    "sharpe": 0.51,
+    "t_con_tetto": 1.53,
+    "annuo_oltre": 0.0066,
+    "anni_non_positivi": [
+     2017,
+     2022
+    ]
+   },
+   "T-1..T0 (2)": {
+    "sharpe": 0.483,
+    "t_con_tetto": 1.44,
+    "annuo_oltre": 0.0085,
+    "anni_non_positivi": [
+     2017,
+     2021
+    ]
+   },
+   "T-2..T0 (3, la V3)": {
+    "sharpe": 1.004,
+    "t_con_tetto": 3.01,
+    "annuo_oltre": 0.0235,
+    "anni_non_positivi": []
+   },
+   "T-3..T0 (4)": {
+    "sharpe": 0.799,
+    "t_con_tetto": 2.4,
+    "annuo_oltre": 0.0211,
+    "anni_non_positivi": [
+     2017
+    ]
+   },
+   "T-4..T0 (5, la V1)": {
+    "sharpe": 0.736,
+    "t_con_tetto": 2.21,
+    "annuo_oltre": 0.022,
+    "anni_non_positivi": [
+     2017,
+     2021,
+     2023
+    ]
+   },
+   "T-5..T0 (6)": {
+    "sharpe": 0.644,
+    "t_con_tetto": 1.93,
+    "annuo_oltre": 0.0205,
+    "anni_non_positivi": [
+     2017,
+     2021,
+     2023
+    ]
+   },
+   "T-3..T-1 (3, un giorno prima)": {
+    "sharpe": 0.515,
+    "t_con_tetto": 1.54,
+    "annuo_oltre": 0.0117,
+    "anni_non_positivi": [
+     2017,
+     2021
+    ]
+   },
+   "T-1..T+1 (3, un giorno dopo)": {
+    "sharpe": 0.324,
+    "t_con_tetto": 0.88,
+    "annuo_oltre": 0.0077,
+    "anni_non_positivi": [
+     2016,
+     2017,
+     2018
+    ]
+   },
+   "T-2..T-1 (senza T0)": {
+    "sharpe": 0.73,
+    "t_con_tetto": 2.19,
+    "annuo_oltre": 0.0141,
+    "anni_non_positivi": [
+     2021,
+     2023
+    ]
+   },
+   "T-2..T+1 (4)": {
+    "sharpe": 0.8,
+    "t_con_tetto": 2.24,
+    "annuo_oltre": 0.0231,
+    "anni_non_positivi": [
+     2017
+    ]
+   }
+  },
+  "TLT_3_giorni": {
+   "sharpe": 0.7840241530706806,
+   "anni_non_positivi": []
+  },
+  "V3_concentrazione": {
+   "somma_oltre_totale": 0.2110012057375196,
+   "mesi_positivi": 67,
+   "mesi": 108,
+   "quota_3_mesi_migliori": 0.2282302710485531,
+   "3_mesi_migliori": [
+    "2022-06",
+    "2021-11",
+    "2020-02"
+   ],
+   "quota_5_giorni_migliori": 0.32362952899771996,
+   "quota_10_mesi_migliori": 0.6556133919625697,
+   "sharpe_senza_3_mesi_migliori": 0.8257735425384871
+  },
+  "V3_sottoperiodi": {
+   "2016-2020": 1.6009226753539754,
+   "2021-2024": 0.612675369843005
+  },
+  "V3_2002_2015": {
+   "sharpe": 0.8817263546758203,
+   "anni_non_positivi": [
+    2009
+   ]
+  },
+  "interessi": {
+   "fuori_finestra_oltre_contanti_max_abs": 0.00010000000000000002,
+   "nota": "fuori dalla finestra la serie oltre i contanti e' zero salvo i costi dei giorni d'ordine"
+  }
+ }
+}

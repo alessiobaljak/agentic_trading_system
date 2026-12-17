@@ -50,3 +50,6 @@
     Cercare: contatori di `serie_notte`/`serie_variante` riportati nelle note del periodo chiuso.
 27. **Stesso titolo sotto due simboli** (021->039): PHH e BYAH (Park Ha Biological) entrambi nel pannello, stesso salto −92,7% lo stesso giorno.
     Cercare: coppie di simboli con lo stesso nome nell'elenco o rendimenti identici negli stessi giorni.
+28. **Placebo dentro la dispersione dello sconto** (prova 88; stesso schema nella 80): il placebo e i controlli negativi allargano V e alzano la
+    soglia (0,83 contro 0,12 senza): la prob. con sconto della V3 passa da 0,998 a 0,71. Non è un errore se scritto prima, ma decide l'esito:
+    misurare con e senza e chiedere una regola sola per l'area. Cercare: `tutti = [...] for v in fin` con il placebo, `v_simmetrica(tutti)`.
