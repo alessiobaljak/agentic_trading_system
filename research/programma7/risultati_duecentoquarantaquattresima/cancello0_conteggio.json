@@ -1,0 +1,21 @@
+{
+ "contratti_in_meta": 235,
+ "motivi": {
+  "candidato": 91,
+  "nessuna candela nel 2023-2024": 59,
+  "prima candela il 1 gennaio 2023 (gia' presente)": 54,
+  "prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024": 31
+ },
+ "A": {
+  "eventi": 13,
+  "f5_stesso_lato": 0,
+  "f5_valutabili": 0,
+  "n3_vicini": 2
+ },
+ "B": {
+  "eventi": 13,
+  "f5_stesso_lato": 0,
+  "f5_valutabili": 0,
+  "n3_vicini": 3
+ }
+}

@@ -1,0 +1,236 @@
+nome,g0,data0,candele,tolto,motivo,binance_A,binance_B
+BTC,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+ETH,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+ATOM,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+MATIC,19358.0,2023-01-01,618.0,True,prima candela il 1 gennaio 2023 (gia' presente),,
+DYDX,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+SOL,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+AVAX,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+BNB,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+APE,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+OP,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+LTC,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+ARB,19439.0,2023-03-23,650.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+DOGE,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+INJ,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+SUI,19480.0,2023-05-03,609.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+kPEPE,19482.0,2023-05-05,607.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+CRV,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+LDO,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+LINK,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+STX,19409.0,2023-02-21,680.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+RNDR,19391.0,2023-02-03,535.0,True,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+CFX,19408.0,2023-02-20,681.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+FTM,19358.0,2023-01-01,731.0,True,prima candela il 1 gennaio 2023 (gia' presente),,
+GMX,19405.0,2023-02-17,684.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+SNX,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+XRP,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+BCH,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+APT,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+AAVE,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+COMP,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+MKR,19358.0,2023-01-01,731.0,True,prima candela il 1 gennaio 2023 (gia' presente),,
+WLD,19562.0,2023-07-24,527.0,False,candidato,esiste su Binance all'ingresso: WLDUSDT,esiste su Binance all'ingresso: WLDUSDT
+FXS,19377.0,2023-01-20,712.0,True,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+HPOS,19487.0,2023-05-10,602.0,True,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+RLB,19536.0,2023-06-28,553.0,True,candidato,,
+UNIBOT,19522.0,2023-06-14,380.0,True,candidato,,
+YGG,19574.0,2023-08-05,515.0,False,candidato,esiste su Binance all'ingresso: YGGUSDT,esiste su Binance all'ingresso: YGGUSDT
+TRX,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+kSHIB,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+UNI,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+SEI,19584.0,2023-08-15,505.0,False,candidato,esiste su Binance all'ingresso: SEIUSDT,esiste su Binance all'ingresso: SEIUSDT
+RUNE,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+OX,19507.0,2023-05-30,395.0,True,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+FRIEND,19590.0,2023-08-21,256.0,True,candidato,,
+SHIA,19591.0,2023-08-22,312.0,True,candidato,,
+CYBER,19590.0,2023-08-21,499.0,True,candidato,esiste su Binance all'ingresso: CYBERUSDT,esiste su Binance all'ingresso: CYBERUSDT
+ZRO,19607.0,2023-09-07,482.0,False,candidato,esiste su Binance all'ingresso: ZROUSDT,esiste su Binance all'ingresso: ZROUSDT
+BLZ,19358.0,2023-01-01,722.0,True,prima candela il 1 gennaio 2023 (gia' presente),,
+DOT,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+BANANA,19614.0,2023-09-14,475.0,False,candidato,esiste su Binance all'ingresso: BANANAUSDT,esiste su Binance all'ingresso: BANANAUSDT
+TRB,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+FTT,19625.0,2023-09-25,464.0,True,candidato,esiste su Binance all'ingresso: FTTUSDT,esiste su Binance all'ingresso: FTTUSDT
+LOOM,19628.0,2023-09-28,442.0,True,candidato,esiste su Binance all'ingresso: LOOMUSDT,esiste su Binance all'ingresso: LOOMUSDT
+OGN,19358.0,2023-01-01,731.0,True,prima candela il 1 gennaio 2023 (gia' presente),,
+RDNT,19452.0,2023-04-05,637.0,True,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+ARK,19619.0,2023-09-19,470.0,True,candidato,esiste su Binance all'ingresso: ARKUSDT,esiste su Binance all'ingresso: ARKUSDT
+BNT,19579.0,2023-08-10,510.0,True,candidato,esiste su Binance all'ingresso: BNTUSDT,esiste su Binance all'ingresso: BNTUSDT
+CANTO,19639.0,2023-10-09,310.0,True,candidato,,
+REQ,19641.0,2023-10-11,448.0,True,candidato,,
+BIGTIME,19641.0,2023-10-11,448.0,False,candidato,esiste su Binance all'ingresso: BIGTIMEUSDT,esiste su Binance all'ingresso: BIGTIMEUSDT
+KAS,19642.0,2023-10-12,447.0,False,candidato,esiste su Binance all'ingresso: KASUSDT,esiste su Binance all'ingresso: KASUSDT
+ORBS,19643.0,2023-10-13,446.0,True,candidato,esiste su Binance all'ingresso: ORBSUSDT,esiste su Binance all'ingresso: ORBSUSDT
+BLUR,19475.0,2023-04-28,614.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+TIA,19649.0,2023-10-19,440.0,False,candidato,esiste su Binance all'ingresso: TIAUSDT,esiste su Binance all'ingresso: TIAUSDT
+BSV,19650.0,2023-10-20,439.0,False,candidato,esiste su Binance all'ingresso: BSVUSDT,esiste su Binance all'ingresso: BSVUSDT
+ADA,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+TON,19652.0,2023-10-22,437.0,True,candidato,esiste su Binance all'ingresso: TONUSDT,esiste su Binance all'ingresso: TONUSDT
+MINA,19395.0,2023-02-07,694.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+POLYX,19654.0,2023-10-24,435.0,False,candidato,esiste su Binance all'ingresso: POLYXUSDT,esiste su Binance all'ingresso: POLYXUSDT
+GAS,19654.0,2023-10-24,435.0,False,candidato,esiste su Binance all'ingresso: GASUSDT,esiste su Binance all'ingresso: GASUSDT
+PENDLE,19566.0,2023-07-28,523.0,False,candidato,esiste su Binance all'ingresso: PENDLEUSDT,esiste su Binance all'ingresso: PENDLEUSDT
+STG,19358.0,2023-01-01,731.0,True,prima candela il 1 gennaio 2023 (gia' presente),,
+FET,19374.0,2023-01-17,715.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+STRAX,19641.0,2023-10-11,157.0,True,candidato,esiste su Binance all'ingresso: STRAXUSDT,esiste su Binance all'ingresso: STRAXUSDT
+NEAR,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+MEME,19664.0,2023-11-03,425.0,False,candidato,esiste su Binance all'ingresso: MEMEUSDT,esiste su Binance all'ingresso: MEMEUSDT
+ORDI,19668.0,2023-11-07,421.0,False,candidato,esiste su Binance all'ingresso: ORDIUSDT,esiste su Binance all'ingresso: ORDIUSDT
+BADGER,19670.0,2023-11-09,419.0,True,candidato,esiste su Binance all'ingresso: BADGERUSDT,esiste su Binance all'ingresso: BADGERUSDT
+NEO,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+ZEN,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+FIL,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+PYTH,19675.0,2023-11-14,414.0,False,candidato,esiste su Binance all'ingresso: PYTHUSDT,esiste su Binance all'ingresso: PYTHUSDT
+SUSHI,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+ILV,19671.0,2023-11-10,418.0,True,candidato,esiste su Binance all'ingresso: ILVUSDT,esiste su Binance all'ingresso: ILVUSDT
+IMX,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+kBONK,19680.0,2023-11-19,409.0,False,candidato,esiste su Binance all'ingresso: 1000BONKUSDT,esiste su Binance all'ingresso: 1000BONKUSDT
+GMT,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+SUPER,19687.0,2023-11-26,402.0,False,candidato,esiste su Binance all'ingresso: SUPERUSDT,esiste su Binance all'ingresso: SUPERUSDT
+USTC,19688.0,2023-11-27,401.0,True,candidato,esiste su Binance all'ingresso: USTCUSDT,esiste su Binance all'ingresso: USTCUSDT
+NFTI,19691.0,2023-11-30,209.0,True,candidato,,
+JUP,19694.0,2023-12-03,395.0,False,candidato,esiste su Binance all'ingresso: JUPUSDT,esiste su Binance all'ingresso: JUPUSDT
+kLUNC,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+RSR,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+GALA,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+JTO,19698.0,2023-12-07,391.0,False,candidato,esiste su Binance all'ingresso: JTOUSDT,esiste su Binance all'ingresso: JTOUSDT
+NTRN,19675.0,2023-11-14,414.0,True,candidato,esiste su Binance all'ingresso: NTRNUSDT,esiste su Binance all'ingresso: NTRNUSDT
+ACE,19709.0,2023-12-18,380.0,False,candidato,esiste su Binance all'ingresso: ACEUSDT,esiste su Binance all'ingresso: ACEUSDT
+MAV,19537.0,2023-06-29,552.0,True,candidato,esiste su Binance all'ingresso: MAVUSDT,esiste su Binance all'ingresso: MAVUSDT
+WIF,19713.0,2023-12-22,376.0,False,candidato,esiste su Binance all'ingresso: WIFUSDT,esiste su Binance all'ingresso: WIFUSDT
+CAKE,19663.0,2023-11-02,426.0,False,candidato,esiste su Binance all'ingresso: CAKEUSDT,esiste su Binance all'ingresso: CAKEUSDT
+PEOPLE,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+ENS,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+ETC,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+XAI,19731.0,2024-01-09,358.0,False,candidato,esiste su Binance all'ingresso: XAIUSDT,esiste su Binance all'ingresso: XAIUSDT
+MANTA,19740.0,2024-01-18,349.0,False,candidato,esiste su Binance all'ingresso: MANTAUSDT,esiste su Binance all'ingresso: MANTAUSDT
+UMA,19487.0,2023-05-10,602.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+ONDO,19742.0,2024-01-20,347.0,False,candidato,esiste su Binance all'ingresso: ONDOUSDT,esiste su Binance all'ingresso: ONDOUSDT
+ALT,19747.0,2024-01-25,342.0,False,candidato,esiste su Binance all'ingresso: ALTUSDT,esiste su Binance all'ingresso: ALTUSDT
+ZETA,19755.0,2024-02-02,334.0,False,candidato,esiste su Binance all'ingresso: ZETAUSDT,esiste su Binance all'ingresso: ZETAUSDT
+DYM,19759.0,2024-02-06,330.0,False,candidato,esiste su Binance all'ingresso: DYMUSDT,esiste su Binance all'ingresso: DYMUSDT
+MAVIA,19759.0,2024-02-06,330.0,True,candidato,esiste su Binance all'ingresso: MAVIAUSDT,esiste su Binance all'ingresso: MAVIAUSDT
+W,19760.0,2024-02-07,329.0,False,candidato,esiste su Binance all'ingresso: WUSDT,esiste su Binance all'ingresso: WUSDT
+PANDORA,19755.0,2024-02-02,147.0,True,candidato,,
+STRK,19767.0,2024-02-14,322.0,False,candidato,esiste su Binance all'ingresso: STRKUSDT,esiste su Binance all'ingresso: STRKUSDT
+PIXEL,19772.0,2024-02-19,317.0,True,candidato,esiste su Binance all'ingresso: PIXELUSDT,esiste su Binance all'ingresso: PIXELUSDT
+AI,19730.0,2024-01-08,359.0,True,candidato,esiste su Binance all'ingresso: AIUSDT,esiste su Binance all'ingresso: AIUSDT
+TAO,19772.0,2024-02-19,317.0,False,candidato,esiste su Binance all'ingresso: TAOUSDT,esiste su Binance all'ingresso: TAOUSDT
+AR,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+MYRO,19787.0,2024-03-05,302.0,True,candidato,esiste su Binance all'ingresso: MYROUSDT,esiste su Binance all'ingresso: MYROUSDT
+kFLOKI,19483.0,2023-05-06,606.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+BOME,19797.0,2024-03-15,292.0,False,candidato,esiste su Binance all'ingresso: BOMEUSDT,esiste su Binance all'ingresso: BOMEUSDT
+ETHFI,19800.0,2024-03-18,289.0,False,candidato,esiste su Binance all'ingresso: ETHFIUSDT,esiste su Binance all'ingresso: ETHFIUSDT
+ENA,19815.0,2024-04-02,274.0,False,candidato,esiste su Binance all'ingresso: ENAUSDT,esiste su Binance all'ingresso: ENAUSDT
+MNT,19818.0,2024-04-05,271.0,False,candidato,,
+TNSR,19821.0,2024-04-08,268.0,False,candidato,esiste su Binance all'ingresso: TNSRUSDT,esiste su Binance all'ingresso: TNSRUSDT
+SAGA,19822.0,2024-04-09,267.0,False,candidato,esiste su Binance all'ingresso: SAGAUSDT,esiste su Binance all'ingresso: SAGAUSDT
+MERL,19836.0,2024-04-23,253.0,False,candidato,esiste su Binance all'ingresso: MERLUSDT,esiste su Binance all'ingresso: MERLUSDT
+HBAR,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+POPCAT,19841.0,2024-04-28,248.0,False,candidato,esiste su Binance all'ingresso: POPCATUSDT,esiste su Binance all'ingresso: POPCATUSDT
+OMNI,19830.0,2024-04-17,259.0,True,candidato,esiste su Binance all'ingresso: OMNIUSDT,esiste su Binance all'ingresso: OMNIUSDT
+EIGEN,19843.0,2024-04-30,246.0,False,candidato,esiste su Binance all'ingresso: EIGENUSDT,esiste su Binance all'ingresso: EIGENUSDT
+REZ,19843.0,2024-04-30,246.0,False,candidato,esiste su Binance all'ingresso: REZUSDT,esiste su Binance all'ingresso: REZUSDT
+NOT,19859.0,2024-05-16,230.0,False,candidato,esiste su Binance all'ingresso: NOTUSDT,esiste su Binance all'ingresso: NOTUSDT
+TURBO,19873.0,2024-05-30,216.0,False,candidato,esiste su Binance all'ingresso: TURBOUSDT,esiste su Binance all'ingresso: TURBOUSDT
+BRETT,19885.0,2024-06-11,204.0,False,candidato,esiste su Binance all'ingresso: BRETTUSDT,esiste su Binance all'ingresso: BRETTUSDT
+IO,19885.0,2024-06-11,204.0,False,candidato,esiste su Binance all'ingresso: IOUSDT,esiste su Binance all'ingresso: IOUSDT
+ZK,19886.0,2024-06-12,203.0,False,candidato,esiste su Binance all'ingresso: ZKUSDT,esiste su Binance all'ingresso: ZKUSDT
+BLAST,19900.0,2024-06-26,189.0,True,candidato,,
+LISTA,19894.0,2024-06-20,195.0,True,candidato,esiste su Binance all'ingresso: LISTAUSDT,esiste su Binance all'ingresso: LISTAUSDT
+MEW,19891.0,2024-06-17,198.0,True,candidato,esiste su Binance all'ingresso: MEWUSDT,esiste su Binance all'ingresso: MEWUSDT
+RENDER,19930.0,2024-07-26,159.0,False,candidato,esiste su Binance all'ingresso: RENDERUSDT,esiste su Binance all'ingresso: RENDERUSDT
+kDOGS,19969.0,2024-09-03,120.0,True,candidato,,
+POL,19979.0,2024-09-13,110.0,False,candidato,esiste su Binance all'ingresso: POLUSDT,esiste su Binance all'ingresso: POLUSDT
+CATI,19986.0,2024-09-20,103.0,True,candidato,esiste su Binance all'ingresso: CATIUSDT,esiste su Binance all'ingresso: CATIUSDT
+CELO,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+HMSTR,19992.0,2024-09-26,97.0,False,candidato,esiste su Binance all'ingresso: HMSTRUSDT,esiste su Binance all'ingresso: HMSTRUSDT
+SCR,20005.0,2024-10-09,84.0,True,candidato,esiste su Binance all'ingresso: SCRUSDT,esiste su Binance all'ingresso: SCRUSDT
+NEIROETH,19972.0,2024-09-06,117.0,True,candidato,esiste su Binance all'ingresso: NEIROETHUSDT,esiste su Binance all'ingresso: NEIROETHUSDT
+kNEIRO,20019.0,2024-10-23,70.0,False,candidato,,
+GOAT,20019.0,2024-10-23,70.0,False,candidato,esiste su Binance all'ingresso: GOATUSDT,esiste su Binance all'ingresso: GOATUSDT
+MOODENG,20021.0,2024-10-25,68.0,False,candidato,esiste su Binance all'ingresso: MOODENGUSDT,esiste su Binance all'ingresso: MOODENGUSDT
+GRASS,20024.0,2024-10-28,65.0,False,candidato,esiste su Binance all'ingresso: GRASSUSDT,esiste su Binance all'ingresso: GRASSUSDT
+PURR,20031.0,2024-11-04,58.0,False,candidato,,
+PNUT,20038.0,2024-11-11,51.0,False,candidato,esiste su Binance all'ingresso: PNUTUSDT,esiste su Binance all'ingresso: PNUTUSDT
+XLM,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+CHILLGUY,20052.0,2024-11-25,37.0,True,candidato,esiste su Binance all'ingresso: CHILLGUYUSDT,esiste su Binance all'ingresso: CHILLGUYUSDT
+SAND,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+IOTA,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+ALGO,19358.0,2023-01-01,731.0,False,prima candela il 1 gennaio 2023 (gia' presente),,
+HYPE,20062.0,2024-12-05,27.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+ME,20067.0,2024-12-10,22.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+MOVE,20066.0,2024-12-09,23.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+VIRTUAL,20067.0,2024-12-10,22.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+PENGU,20074.0,2024-12-17,15.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+USUAL,20075.0,2024-12-18,14.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+FARTCOIN,20077.0,2024-12-20,12.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+AI16Z,,,,,nessuna candela nel 2023-2024,,
+AIXBT,20077.0,2024-12-20,11.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+ZEREBRO,,,,,nessuna candela nel 2023-2024,,
+BIO,,,,,nessuna candela nel 2023-2024,,
+GRIFFAIN,,,,,nessuna candela nel 2023-2024,,
+SPX,20067.0,2024-12-10,21.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+S,,,,,nessuna candela nel 2023-2024,,
+MORPHO,20054.0,2024-11-27,34.0,False,candidato,esiste su Binance all'ingresso: MORPHOUSDT,esiste su Binance all'ingresso: MORPHOUSDT
+TRUMP,,,,,nessuna candela nel 2023-2024,,
+MELANIA,,,,,nessuna candela nel 2023-2024,,
+ANIME,,,,,nessuna candela nel 2023-2024,,
+VINE,,,,,nessuna candela nel 2023-2024,,
+VVV,,,,,nessuna candela nel 2023-2024,,
+JELLY,,,,,nessuna candela nel 2023-2024,,
+BERA,,,,,nessuna candela nel 2023-2024,,
+TST,,,,,nessuna candela nel 2023-2024,,
+LAYER,,,,,nessuna candela nel 2023-2024,,
+IP,,,,,nessuna candela nel 2023-2024,,
+OM,19766.0,2024-02-13,322.0,True,candidato,esiste su Binance all'ingresso: OMUSDT,esiste su Binance all'ingresso: OMUSDT
+KAITO,,,,,nessuna candela nel 2023-2024,,
+NIL,,,,,nessuna candela nel 2023-2024,,
+PAXG,,,,,nessuna candela nel 2023-2024,,
+PROMPT,,,,,nessuna candela nel 2023-2024,,
+BABY,,,,,nessuna candela nel 2023-2024,,
+WCT,,,,,nessuna candela nel 2023-2024,,
+HYPER,,,,,nessuna candela nel 2023-2024,,
+ZORA,,,,,nessuna candela nel 2023-2024,,
+INIT,,,,,nessuna candela nel 2023-2024,,
+DOOD,,,,,nessuna candela nel 2023-2024,,
+LAUNCHCOIN,,,,,nessuna candela nel 2023-2024,,
+NXPC,,,,,nessuna candela nel 2023-2024,,
+SOPH,,,,,nessuna candela nel 2023-2024,,
+RESOLV,,,,,nessuna candela nel 2023-2024,,
+SYRUP,,,,,nessuna candela nel 2023-2024,,
+PUMP,,,,,nessuna candela nel 2023-2024,,
+PROVE,,,,,nessuna candela nel 2023-2024,,
+YZY,,,,,nessuna candela nel 2023-2024,,
+XPL,,,,,nessuna candela nel 2023-2024,,
+WLFI,,,,,nessuna candela nel 2023-2024,,
+LINEA,,,,,nessuna candela nel 2023-2024,,
+SKY,,,,,nessuna candela nel 2023-2024,,
+ASTER,,,,,nessuna candela nel 2023-2024,,
+AVNT,,,,,nessuna candela nel 2023-2024,,
+STBL,,,,,nessuna candela nel 2023-2024,,
+0G,,,,,nessuna candela nel 2023-2024,,
+HEMI,,,,,nessuna candela nel 2023-2024,,
+APEX,,,,,nessuna candela nel 2023-2024,,
+2Z,,,,,nessuna candela nel 2023-2024,,
+ZEC,19364.0,2023-01-07,724.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+MON,,,,,nessuna candela nel 2023-2024,,
+MET,,,,,nessuna candela nel 2023-2024,,
+MEGA,,,,,nessuna candela nel 2023-2024,,
+CC,,,,,nessuna candela nel 2023-2024,,
+ICP,19401.0,2023-02-13,687.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+AERO,20061.0,2024-12-04,27.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+STABLE,,,,,nessuna candela nel 2023-2024,,
+FOGO,,,,,nessuna candela nel 2023-2024,,
+LIT,,,,,nessuna candela nel 2023-2024,,
+XMR,19469.0,2023-04-22,619.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+AXS,19472.0,2023-04-25,616.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+DASH,19472.0,2023-04-25,616.0,False,prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024,,
+SKR,,,,,nessuna candela nel 2023-2024,,
+AZTEC,,,,,nessuna candela nel 2023-2024,,
+CHIP,,,,,nessuna candela nel 2023-2024,,
+GRAM,,,,,nessuna candela nel 2023-2024,,
+CASHCAT,,,,,nessuna candela nel 2023-2024,,
+PONS,,,,,nessuna candela nel 2023-2024,,
+USELESS,,,,,nessuna candela nel 2023-2024,,
+XTEN,,,,,nessuna candela nel 2023-2024,,
