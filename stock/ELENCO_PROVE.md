@@ -70,10 +70,10 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 50 | Indici delle strategie con le opzioni | no | C | meglio della borsa |
 | 51 | Vendite allo scoperto di ogni giorno | no | B | peggio |
 | 52 | Le visite su Wikipedia | — | F (sito bloccato) | — |
-| 53 | I soldi messi in giro dalla banca centrale | no | C | non rifatta |
+| 53 | I soldi messi in giro dalla banca centrale | no | C | peggio |
 | 54 | Il Bitcoin del fine settimana | no | B | peggio |
 | 55 | Quante azioni salgono insieme | no | C, E | peggio |
-| 56 | L'incertezza dai giornali | no | C, E | non rifatta |
+| 56 | L'incertezza dai giornali | no | C, E | meglio della borsa |
 | 57 | Il Bitcoin al contrario prima della riapertura | no | A (guadagno 0,06% a volta) | peggio |
 | 58 | Fondi che comprano o vendono la paura | no | C, E | peggio |
 | 59 | Fondi asiatici che tornano indietro di notte | no | A | meglio della borsa |
@@ -98,7 +98,7 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 78 | Uscite dagli indici delle società medie e piccole | no | B (il calo avviene prima dell'annuncio) | peggio |
 | 79 | Avvisi di uscita dalla borsa | — | F (simboli) | — |
 | 80 | Posizioni dei grandi su oro, argento, petrolio, rame | no | B (il caso fa meglio) | peggio |
-| 81 | Valute con interessi alti contro bassi | no | B | non rifatta |
+| 81 | Valute con interessi alti contro bassi | no | B | peggio |
 | 82 | Settori che anticipano la borsa | no | C (funzionano al contrario) | peggio |
 | 83 | Il ciclo della banca centrale in settimane | no | B (il contrario fa meglio) | meglio della borsa |
 | 84 | Tenere la borsa solo in certe notti | no | F, D (troppe poche notti) | non misurabile |
@@ -175,10 +175,10 @@ compresi; controlli e placebo esclusi); le 77 e 79 non hanno serie. Le righe 63,
 | 49 | rendimenti_giornalieri · 7 | 0,43 | +6,0% | -25,1% | 52,8% (2258 giorni) | +8,4 | +6,5 | -3,2 | +23,7 | -2,4 | -21,7 | +9,8 | +21,2 | +20,5 | ┃ | +12,8 | +3,7 | 0,49 |
 | 50 | serie_nette · B3_VIX9D_sopra_VIX_fuori | 0,74 | +10,3% | -16,9% | 50,9% (1859 giorni) | +11,7 | +16,0 | +1,6 | +16,2 | +19,3 | +18,3 | -8,5 | +13,6 | +7,1 | ┃ | +25,4 | +0,4 | 0,74 |
 | 51 | serie_nette · 12_C_H10_spy | -0,36 | -1,4% | -27,5% | 50,1% (1489 giorni) |  |  |  | -1,2 | -18,8 | +1,2 | +6,4 | +1,8 | +4,3 | ┃ | +3,2 | +6,0 | 0,12 |
-| 53 | rendimenti_giornalieri · 8 | 0,65 | +11,9% | -33,7% | 53,6% (1935 giorni) | +19,5 | +15,6 | -13,2 | +34,3 | +0,9 | +24,7 | -6,5 | +16,4 | +24,6 | ┃ | — | — | non rifatta (FRED non risponde) |
+| 53 | rendimenti_giornalieri · 8 | 0,65 | +11,9% | -33,7% | 53,6% (1935 giorni) | +19,5 | +15,6 | -13,2 | +34,3 | +0,9 | +24,7 | -6,5 | +16,4 | +24,6 | ┃ | +15,0 | +2,7 | 0,36 |
 | 54 | rendimenti_giornalieri · 1 (solo in giornata: tipo E, corretta) | 0,07 | +2,2% | -10,1% | 51,5% (229 giorni) | -0,6 | +2,0 | -8,5 | +2,7 | +9,6 | -5,4 | +5,3 | +10,9 | +5,2 | ┃ | +3,6 | +4,6 | 0,09 |
 | 55 | rendimenti_giornalieri · 1 | 0,77 | +11,5% | -19,0% | 54,9% (1593 giorni) |  | +15,0 | +1,3 | +21,4 | +17,6 | +28,7 | -17,1 | +4,8 | +24,9 | ┃ | +10,8 | -6,9 | -0,11 |
-| 56 | rendimenti_giornalieri · 4 | 0,74 | +12,3% | -24,4% | 53,5% (1981 giorni) | +10,9 | +16,0 | +2,5 | +15,8 | +20,6 | +26,2 | -17,0 | +26,2 | +16,3 | ┃ | — | — | non rifatta (FRED non risponde) |
+| 56 | rendimenti_giornalieri · 4 | 0,74 | +12,3% | -24,4% | 53,5% (1981 giorni) | +10,9 | +16,0 | +2,5 | +15,8 | +20,6 | +26,2 | -17,0 | +26,2 | +16,3 | ┃ | +18,5 | +7,9 | 0,61 |
 | 57 | rendimenti_giornalieri · 4 (solo in giornata: tipo E, corretta) | 0,70 | +7,2% | -23,5% | 53,0% (491 giorni) | +4,3 | -0,2 | +26,5 | +5,5 | +18,8 | +2,0 | -12,7 | +6,9 | +18,4 | ┃ | -0,4 | +10,2 | 0,16 |
 | 58 | rendimenti_giornalieri · V1_SVXY_calma | 0,25 | +3,7% | -14,1% | 53,9% (1470 giorni) | +21,8 | +26,2 | -1,4 | -2,8 | +1,3 | -2,1 | -5,8 | +9,6 | -8,0 | ┃ | +3,0 | -0,9 | -0,61 |
 | 59 | rendimenti_giornalieri · 2 | -0,11 | +1,6% | -7,3% | 44,8% (355 giorni) | +0,1 | +0,6 | +2,2 | +1,0 | +7,9 | -2,3 | -3,2 | +5,1 | +3,0 | ┃ | +6,7 | +6,1 | 1,06 |
@@ -201,7 +201,7 @@ compresi; controlli e placebo esclusi); le 77 e 79 non hanno serie. Le righe 63,
 | 78 | rendimenti_giornalieri · V4 | 0,06 | +2,2% | -10,7% | 49,5% | -0,3 | +1,1 | +2,9 | +0,8 | -0,7 | -0,2 | +0,9 | +9,3 | +5,9 | ┃ | +5,9 | +4,6 | 0,33 |
 | 79 | nessuna serie giornaliera salvata (prova non eseguita: manca il dato dei simboli; ci sono solo le regole) | — | — | — | — | | | | | | | | | | ┃ | — | — | — |
 | 80 | rendimenti_giornalieri · V2_solo_lunghi | 0,11 | +2,6% | -27,4% | 51,2% (1689 giorni) | +4,6 | +5,9 | -2,7 | +17,6 | -24,4 | +2,8 | +10,4 | +7,2 | +8,0 | ┃ | +23,6 | -16,2 | -0,03 |
-| 81 | rendimenti_giornalieri · V5 | -0,34 | +1,2% | -4,2% | 50,4% | +0,3 | +0,9 | +0,5 | +2,5 | +0,4 | +0,0 | -3,3 | +4,8 | +5,1 | ┃ | — | — | non rifatta (FRED non risponde) |
+| 81 | rendimenti_giornalieri · V5 | -0,34 | +1,2% | -4,2% | 50,4% | +0,3 | +0,9 | +0,5 | +2,5 | +0,4 | +0,0 | -3,3 | +4,8 | +5,1 | ┃ | +2,7 | +7,9 | 0,41 |
 | 82 | rendimenti_giornalieri_conto · V4 | 0,58 | +7,3% | -21,6% | 54,2% (2007 giorni) | +5,4 | +13,9 | +5,3 | +7,0 | +13,2 | +21,2 | -20,0 | +9,2 | +16,5 | ┃ | +12,1 | -1,5 | 0,17 |
 | 83 | rendimenti_giornalieri_conto · V3 | 0,59 | +10,8% | -21,5% | 46,8% (1410 giorni) | +27,9 | +8,4 | -14,1 | +18,8 | +5,1 | +8,5 | -8,3 | +48,0 | +14,3 | ┃ | +5,4 | +15,5 | 0,49 |
 | 84 | serie_giornaliere_passate_all_esame · V5 | 0,33 | +3,2% | -3,9% | 55,4% (74 giorni) | -0,3 | +0,6 | +3,7 | +1,0 | +9,7 | -1,1 | +4,8 | +1,3 | +9,5 | ┃ | +4,2 | +7,9 | non misurabile (13 notti) |
@@ -272,19 +272,20 @@ quindi la loro percentuale non è verificata. La 76 si rifà ora con i tipi gius
 ## Promosse al paper (regola del 17 dicembre)
 
 Regola scritta in `STATO.md` prima di vedere il 2025-2026: Sharpe oltre i contanti più alto dello SPY sia nel 2016-2024 (SPY 0,73) sia nel
-2025-2026 (SPY sugli stessi giorni della prova), e rendimento sul conto positivo in entrambi i periodi. Con i tipi corretti passano **tre**:
+2025-2026 (SPY sugli stessi giorni della prova), e rendimento sul conto positivo in entrambi i periodi. Con i tipi corretti passano **quattro** (la 56 aggiunta il 17 dicembre, quando FRED è tornato):
 
 | # | Cosa | Sharpe 2016-24 (SPY 0,73) | Annuo 2016-24 | Sharpe 2025-26 (SPY) | 2025 | 2026 | Giorni con posizione (2016-24 / 2025-26) |
 |---|---|---|---|---|---|---|---|
 | 13 | La notte fra azioni, lunghe e corte in pari, costi d'asta misurati | 1,17 | +10,5% | 1,04 (0,46) | +20,1% | +25,2% | 2036 / 488 |
 | 20 | SPY tenuto dai 5 giorni prima ai 5 dopo le feste (tipo C0) | 0,91 | +9,9% | 0,83 (0,46) | +17,5% | +5,3% | 801 / 176 |
 | 50 | SPY fuori quando il VIX a 9 giorni è sopra il VIX | 0,74 | +10,3% | 0,74 (0,46) | +25,4% | +0,4% | 1859 / 401 |
+| 56 | SPY fuori per 4 settimane dopo un salto dell'incertezza dai giornali | 0,74 | +12,3% | 0,61 (0,46) | +18,5% | +7,9% | 1981 / 460 |
 
 Da guardare prima di fidarsi (nessuna ha meno di 100 giorni con posizione):
-- **13**: nel 2025-2026 sono saltati 227 giorni su 488 (meno di 100 titoli nel pannello rifatto, `prova_013/CHIUSO_2025_2026.md`) e i costi sono
-  quelli misurati sul 2016-2024; l'annuo sale da +10,5% a +23,5%. Gli anni del 2016-2024 oltre i contanti hanno il 2019 e il 2023 negativi.
+- **13**: (corretto dal revisore) nel 2025-2026 non manca nessun giorno; i 227 giorni saltati sono del 2016. I costi sono quelli misurati sul 2016-2024; l'annuo sale da +10,5% a +23,5%. Gli anni del 2016-2024 oltre i contanti hanno il 2019 e il 2023 negativi.
 - **20**: passa solo con la lettura giusta C0; quella vecchia (E) gonfiava sia il 2016-2024 (1,13) sia il 2025-2026 (1,26).
 - **50**: sopra lo SPY di un soffio nel 2016-2024 (0,742 contro 0,734); il 2026 è +0,4%.
+- **56**: sopra lo SPY di un soffio nel 2016-2024 (0,74 contro 0,73), 2022 −17%; correlata 0,86-0,88 con le prove 34 e 36 (regola sul VIX).
 
 Le altre da segnalare, non promosse:
 - **28**: con il tipo vecchio sarebbe passata (0,92 e 0,99); con C0 fa 0,71 sul 2016-2024, sotto lo SPY.

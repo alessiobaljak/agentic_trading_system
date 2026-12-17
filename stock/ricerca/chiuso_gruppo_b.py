@@ -50,7 +50,7 @@ def fred_curl(serie: str, destinazione, inizio: str = "2009-01-01", nome_colonna
     if destinazione.exists():
         return
     url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={serie}&cosd={inizio}&coed=2026-12-11"
-    out = subprocess.run(["curl", "-sS", "-f", "-L", "--http1.1", "--retry", "4", "--retry-delay", "3", "-A", "Mozilla/5.0", url], capture_output=True, text=True, timeout=180)
+    out = subprocess.run(["curl", "-sS", "-f", "-L", "--http1.1", "--retry", "4", "--retry-delay", "3", url], capture_output=True, text=True, timeout=180)
     if out.returncode != 0 or serie not in out.stdout:
         raise RuntimeError(f"FRED {serie} non scaricato: " + out.stderr[:200])
     d = pd.read_csv(io.StringIO(out.stdout))
