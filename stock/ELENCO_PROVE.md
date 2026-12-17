@@ -234,6 +234,16 @@ false (la 67 dava 95%, la 35 11%). Un guadagno su un giorno vuol dire meglio dei
 2.201: il 75% è 3 giorni su 4 e l'annuo +2,1% sono quasi solo interessi (oltre i contanti +0,09% l'anno). Non vuol dire niente. Le versioni
 con tenute vere (21 e 63 giorni) hanno Sharpe −0,79 e −1,10.
 
+**Revisione del 17 dicembre (`revisioni/2026-12-17-prove-013-021.md`):**
+- **13: INCONCLUSIVE.** I conti tornano e nel 2025-2026 non manca nessun giorno (i 227 giorni saltati sono del 2016). Ma nel 2025-2026 non è più
+  neutrale verso il mercato (beta 1,00 sulla notte dello SPY, contro 0,00 prima; le sue regole chiedevano fra −0,3 e +0,3): tolto il mercato
+  resta circa 8% l'anno con t 1,0, e 5 giorni fanno il 60% del guadagno. Il costo d'asta è circa zero ma non verificato: con 2 punti base per
+  lato lo Sharpe 2025-2026 scende a 0,53 e il 2016-2024 diventa negativo. Va misurato con ordini veri prima del paper.
+- **021->039: FAIL come risultato eseguibile.** Il guadagno del 2025-2026 viene dai corti su azioni piccole che oggi non si possono prendere
+  in prestito (Alpaca non le vende allo scoperto): con i soli corti possibili lo Sharpe è fra −0,19 e +0,17.
+- Regola nuova della sessione: nelle prove delle azioni i corti fuori dalle 500 più scambiate si ammettono solo se vendibili allo scoperto su
+  Alpaca.
+
 **Le tracce vere, da cui ripartire (corretto il 17 dicembre):** la regola sul VIX (34, sul conto demo) e la prima metà del mese (85).
 Le società comprate in contanti (66) e le uscite dall'S&P 500 (67) sembravano tracce, ma i loro numeri contenevano due volte gli interessi
 dei soldi fermi: corretti, valgono Sharpe 0,12 e 0,51 oltre i contanti (vedi la nota sopra). Nessuna basta da sola.

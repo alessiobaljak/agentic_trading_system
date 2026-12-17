@@ -1,0 +1,111 @@
+{
+ "beta_chiuso": {
+  "giorno": {
+   "alfa_annuo": 0.1397135451474277,
+   "t_alfa": 1.6171038955536607,
+   "beta": 0.3998483987781012,
+   "t_beta": 3.681514739262645
+  },
+  "notte": {
+   "alfa_annuo": 0.08250675188917436,
+   "t_alfa": 1.016615189502711,
+   "beta": 1.0018792817840778,
+   "t_beta": 5.712440343507295
+  }
+ },
+ "beta_sviluppo": {
+  "giorno": {
+   "alfa_annuo": 0.08113991470229073,
+   "t_alfa": 3.3427962628701486,
+   "beta": -0.0019659184933076813,
+   "t_beta": -0.06732163108192436
+  },
+  "notte": {
+   "alfa_annuo": 0.08045229150007598,
+   "t_alfa": 3.200894718026266,
+   "beta": 0.003581944919337181,
+   "t_beta": 0.05541369609439558
+  }
+ },
+ "solo_attivi_oggi": {
+  "2016": {
+   "tutti": 3.253,
+   "solo_attivi": 0.444,
+   "annuo_tutti": 0.1206,
+   "annuo_solo_attivi": 0.0141
+  },
+  "2017": {
+   "tutti": 2.404,
+   "solo_attivi": 3.497,
+   "annuo_tutti": 0.0796,
+   "annuo_solo_attivi": 0.1117
+  },
+  "2018": {
+   "tutti": 0.317,
+   "solo_attivi": 0.828,
+   "annuo_tutti": 0.0115,
+   "annuo_solo_attivi": 0.032
+  },
+  "2019": {
+   "tutti": -0.269,
+   "solo_attivi": -0.235,
+   "annuo_tutti": -0.0071,
+   "annuo_solo_attivi": -0.0059
+  },
+  "2020": {
+   "tutti": 2.349,
+   "solo_attivi": 2.448,
+   "annuo_tutti": 0.1897,
+   "annuo_solo_attivi": 0.189
+  },
+  "2021": {
+   "tutti": 1.475,
+   "solo_attivi": 1.459,
+   "annuo_tutti": 0.1719,
+   "annuo_solo_attivi": 0.1707
+  },
+  "2022": {
+   "tutti": 1.096,
+   "solo_attivi": 1.077,
+   "annuo_tutti": 0.0977,
+   "annuo_solo_attivi": 0.0962
+  },
+  "2023": {
+   "tutti": -0.657,
+   "solo_attivi": -0.662,
+   "annuo_tutti": -0.0332,
+   "annuo_solo_attivi": -0.0335
+  },
+  "2024": {
+   "tutti": 2.088,
+   "solo_attivi": 2.088,
+   "annuo_tutti": 0.1313,
+   "annuo_solo_attivi": 0.1313
+  },
+  "2025": {
+   "tutti": 1.173,
+   "solo_attivi": 1.173,
+   "annuo_tutti": 0.1528,
+   "annuo_solo_attivi": 0.1528
+  },
+  "2026": {
+   "tutti": 1.008,
+   "solo_attivi": 1.008,
+   "annuo_tutti": 0.2253,
+   "annuo_solo_attivi": 0.2253
+  }
+ },
+ "quota_ammessi_inattivi_per_anno": {
+  "2016": 0.0867,
+  "2017": 0.0919,
+  "2018": 0.087,
+  "2019": 0.0699,
+  "2020": 0.0459,
+  "2021": 0.0252,
+  "2022": 0.0058,
+  "2023": 0.0002,
+  "2024": 0.0002,
+  "2025": 0.0003,
+  "2026": 0.0
+ }
+}
