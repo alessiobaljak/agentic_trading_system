@@ -76,8 +76,10 @@ def calcola() -> None:
     A.apri(PROVA)
     vecchi = set(S.simboli())
     S.SUFFISSO = NUOVO
-    nuovi = set(S.simboli())
-    print("simboli con raw e all fino al 2026:", len(nuovi), "(prima", len(vecchi), ", persi", len(vecchi - nuovi), ")")
+    nuovi_glob = set(S.simboli())
+    nuovi = vecchi & nuovi_glob          # solo i simboli della prova (altre prove hanno scaricato file raw o all con la stessa data finale)
+    S.simboli = lambda: sorted(nuovi)
+    print("simboli della prova con raw e all fino al 2026:", len(nuovi), "(prima", len(vecchi), ", persi", len(vecchi - nuovi), "; esclusi extra", len(nuovi_glob - vecchi), ")")
     P.calendario, P.spy, P.tasso = calendario, spy, tasso
     cal, dati, eventi, scarti = P.preparazione()
     n = len(cal)
