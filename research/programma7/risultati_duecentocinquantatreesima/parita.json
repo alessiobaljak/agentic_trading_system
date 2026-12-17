@@ -1,0 +1,13 @@
+{
+ "F5_scarto_max_netto_vs_controllo_parita": 0.007565253220455759,
+ "G1_giorni_confrontati": [
+  1456,
+  1456
+ ],
+ "G1_scarto_max_lordo": 0.0040783984901692025,
+ "G1_scarto_max_funding": 1.989409955343018e-05,
+ "G1_scarto_max_giro": 0.12735965888665102,
+ "G1_scarto_max_monete": 2.0,
+ "G1_scarto_max_spese": 0.005276280376702729,
+ "G1_scarto_max_netto": 0.005276280376702634
+}
