@@ -1,4 +1,4 @@
-"""Paper 60-61: periodo chiuso (nessuna riga di rendimento prima del 16/12/2026) e idempotenza, su dati finti."""
+"""Paper 60-61 (e 35 nei dati finti): periodo chiuso (nessuna riga di rendimento prima del 16/12/2026) e idempotenza, su dati finti."""
 import filecmp
 import shutil
 from datetime import datetime
@@ -21,6 +21,11 @@ def _dati(fine="2027-02-26", dff_fino=None, seme=3):
         c = 100 * np.cumprod(1 + r)
         o = c * (1 + rng.normal(0, 0.003, len(idx)))
         out[s] = pd.DataFrame({"Open": o, "Close": c * 1.01, "AdjClose": c}, index=idx)
+    c = 300 * np.cumprod(1 + rng.normal(0.0004, 0.013, len(idx)))      # QQQ della prova 35: barre intere, IBS uniforme (segnali frequenti)
+    lo, hi = c * (1 - np.abs(rng.normal(0, 0.008, len(idx)))), c * (1 + np.abs(rng.normal(0, 0.008, len(idx))))
+    cl = lo + rng.uniform(0, 1, len(idx)) * (hi - lo)
+    op = lo + rng.uniform(0, 1, len(idx)) * (hi - lo)
+    out["QQQ"] = pd.DataFrame({"Open": op, "High": hi, "Low": lo, "Close": cl, "AdjClose": cl * 0.99}, index=idx)
     cal = pd.date_range("2025-06-01", dff_fino or fine)
     out["DFF"] = pd.Series(4.0, index=cal)
     out["DTB3"] = pd.Series(3.8, index=cal)
@@ -68,7 +73,7 @@ def test_idempotente_e_solo_in_coda(tmp_path):
     assert len(pd.read_csv(tmp_path / A.NOME_CSV)) == 0
     A.aggiorna(dati, tmp_path, _ora("2026-12-15", 17, 0))          # chiusa: solo le quote di partenza
     f = pd.read_csv(tmp_path / A.NOME_CSV)
-    assert len(f) == len(A.LINEE) and (f["tipo"] == "partenza").all()
+    assert len(f) == len(A.LINEE_60_61) and (f["tipo"] == "partenza").all()     # la 35 decide solo alla chiusura del 17/12
     A.aggiorna(dati, tmp_path, _ora("2026-12-22"))
     copia = tmp_path / "copia.csv"
     shutil.copy(tmp_path / A.NOME_CSV, copia)
@@ -96,6 +101,7 @@ def test_attende_il_tasso(tmp_path):
     """Senza il DFF del giorno prima la riga non si scrive (si aspetta il giro dopo): cosi' una riga scritta non cambia piu'."""
     A.aggiorna(_dati(dff_fino="2026-12-18"), tmp_path, _ora("2026-12-23"))
     f = pd.read_csv(tmp_path / A.NOME_CSV, parse_dates=["data"])
+    f = f[f["linea"].isin(A.LINEE_60_61)]                   # la 35 e il QQQ non usano i tassi
     assert f["data"].max() == pd.Timestamp("2026-12-18")    # il 21/12 chiede il DFF del 20/12, che non c'e'
 
 

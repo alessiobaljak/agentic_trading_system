@@ -140,3 +140,5 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
   tenuto sia nel 2016-2024 sia nel 2025-2026, e rendimento positivo in entrambi i periodi. Il conto demo ha un solo conto ed è tutto alla
   regola sul VIX: per il demo serve un secondo conto o una divisione del capitale (decisione del proprietario).
 * «voglio che la stessa tabella md sia nella dashboard, una sezione in stock che si chiama strategie»: scheda Azioni → Strategie.
+* 17 dicembre: su richiesta del proprietario («la 35 mi raccomando in paper») la prova 35 (IBS sul QQQ, soglia 0,1, uscita a t+2) entra nel
+  paper a tavolino dal 18 dicembre, con il QQQ accanto. Nel 2025-2026 aveva Sharpe oltre i contanti -0,10 (2025 -2,1%, 2026 +7,2%).
