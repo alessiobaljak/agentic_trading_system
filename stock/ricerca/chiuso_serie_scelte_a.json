@@ -1,0 +1,13 @@
+{
+ "028": {
+  "file": "prova_028/risultati/serie_nette.csv.gz",
+  "colonna": "G miscele classi|inverso_volatilita_63|classi=SPY,TLT,GLD",
+  "tipo": "E",
+  "sharpe": 0.9214158273983586,
+  "annuo": 0.10587693665988818,
+  "discesa": -0.2147107558963337,
+  "giorni_in_guadagno": 0.5543286219081273,
+  "giorni": 2264,
+  "primo": "2016-01-04"
+ }
+}

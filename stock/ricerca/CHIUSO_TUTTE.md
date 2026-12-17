@@ -80,3 +80,11 @@ il periodo chiuso). Stesso codice della prova, nessun ritocco. Periodo: dal 2 ge
 | 84 | serie_giornaliere_passate_all_esame · V5 |
 | 85 | rendimenti_giornalieri_conto · V1 |
 | SPY (borsa tenuta) | SPY · SPY_tenuto |
+
+## Note del 17 dicembre (gruppo 16-29 finito)
+* Il tipo delle serie in `prova_076/universo.csv` va ricontrollato per tutte prima di aggiornare la tabella: per le 20 e 28 (strategie lunghe
+  sulla borsa, non in pari) «già oltre i contanti» è sbagliato; vale la lettura con i contanti tolti ogni giorno (2025-2026: 20 Sharpe 0,83,
+  28 Sharpe 0,62). Stesso errore delle 63, 64, 66, 67.
+* La 021->039 fa Sharpe 2,62 nel 2025-2026 contro 0,33 nel 2016-2024: da far controllare al revisore prima di qualunque promozione.
+* I prezzi riscaricati oggi da Alpaca hanno un'altra base di aggiustamento: sul 2016-2024 le serie rifatte hanno correlazione 0,984-0,9996
+  con quelle salvate.

@@ -1,0 +1,2 @@
+prova,versione,tipo,giorni,sharpe_oltre_contanti,annuo_conto,discesa_max,giorni_in_guadagno,anno_2025,anno_2026,inizio,fine,spy_sharpe_oltre_contanti,spy_anno_2025,spy_anno_2026,spy_giorni,nota
+34,B premio|R=10|positivo|lungo_o_fuori,C0,488,0.44483214841543794,0.10369433690180463,-0.17342100487047207,0.5199063231850117,0.07031351157547006,0.13100899977603264,2025-01-02,2026-12-11,0.46338598101513784,0.1771905127643949,0.04234922498562965,488,"dati Yahoo scaricati l'11/12/2026 (SPY, VIX); scarto massimo dalla serie salvata sul 2008-2024: 1.26e-06; giorni lungo 411"

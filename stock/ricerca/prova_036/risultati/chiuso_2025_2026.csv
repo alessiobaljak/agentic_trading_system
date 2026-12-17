@@ -1,0 +1,2 @@
+prova,versione,tipo,giorni,sharpe_oltre_contanti,annuo_conto,discesa_max,giorni_in_guadagno,anno_2025,anno_2026,inizio,fine,spy_sharpe_oltre_contanti,spy_anno_2025,spy_anno_2026,spy_giorni,nota
+36,V2_maggioranza_9_su_17,C0,488,0.3658445380735179,0.0899485220188232,-0.173585698022664,0.5219399538106235,0.10491676837199582,0.06931935017282154,2025-01-02,2026-12-11,0.46338598101513784,0.1771905127643949,0.04234922498562965,488,dati Yahoo scaricati l'11/12/2026; scarto massimo dalla serie salvata sul 2008-2024: 1.26e-06; giorni con peso>0: 423
