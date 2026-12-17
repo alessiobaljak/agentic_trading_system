@@ -83,3 +83,13 @@ coppie scelte per settimana (file a parte, non a schermo). A schermo al massimo 
 Regole di strategy-scout (libreria del proprietario del 17 dicembre, LIB-0204, 0211 e 0666; strategy-scout), committate dalla sessione principale prima di ogni calcolo (bozza: `bozze/regole_coppie_cointegrate_2026-12-17.md`).
 F5 di confronto: dal suo motore sugli stessi giorni, o `programma6/risultati_controllo_parita/settimane_F5.csv.gz`; mai
 `programma6/risultati_ventiquattresima/settimane_F5.csv.gz` (voce P44 del backlog). Solo il periodo di sviluppo (`research/VAULT.md`).
+
+## Chiuso prima del calcolo (17 dicembre 2026, sessione principale, dopo la verifica e prima di ogni rendimento)
+* **Il verso della coppia**: nella regressione `ln P_i = a + b·ln P_j` la moneta **j è quella con il volume in dollari più alto nei 90
+  giorni** della stima (la più liquida fa da riferimento); una sola regressione per coppia (non si prova il verso più favorevole).
+* **La taglia delle gambe**: neutra rispetto al rapporto: la moneta i pesa sempre il 10% e la moneta j sempre il 10% × b, qualunque sia il
+  lato (long i e short j se z ≤ −2; short i e long j se z ≥ +2).
+* Errore standard di φ con n−1 gradi di libertà; scarto tipo di z sui 90 punti della regressione (ddof 0); il giro pagato per intero con
+  righe di pesi alternate nel motore ufficiale; il caso con coppie scelte a caso fra quelle con b ammesso e |z| almeno 2, senza monete
+  ripetute, nello stesso numero delle coppie vere della settimana; le miscele con F5 ribilanciate ogni lunedì senza spese; il controllo
+  della finestra spostata solo descrittivo.
