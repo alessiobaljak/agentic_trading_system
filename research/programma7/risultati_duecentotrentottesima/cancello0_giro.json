@@ -1,0 +1,46 @@
+{
+ "settimane": 208,
+ "giro_pesi_F5": 1.3274344620011154,
+ "monete_ordine": "lunghe e corte",
+ "A": {
+  "giro_pesi_medio_fasi": 0.8421181749564801,
+  "giro_pesi_variante_su_F5": 0.6343952933743953,
+  "quota_stesso_lato_di_F5_per_eta_giorni": {
+   "0": 0.9366830169118351,
+   "7": 0.698054729280545
+  },
+  "correlazione_rango_segnale_tenuto_con_F5_per_eta_giorni": {
+   "0": 1.0,
+   "7": 0.584366064295695
+  }
+ },
+ "B": {
+  "giro_pesi_medio_fasi": 0.7424748848361467,
+  "giro_pesi_variante_su_F5": 0.5593307286273563,
+  "quota_stesso_lato_di_F5_per_eta_giorni": {
+   "0": 0.80637378165381,
+   "7": 0.6364949610811839
+  },
+  "correlazione_rango_segnale_tenuto_con_F5_per_eta_giorni": {
+   "0": 0.8489525492650235,
+   "7": 0.5565439060550854
+  }
+ },
+ "C": {
+  "giro_pesi_medio_fasi": 0.42949054951127447,
+  "giro_pesi_variante_su_F5": 0.3235493440962915,
+  "quota_stesso_lato_di_F5_per_eta_giorni": {
+   "0": 0.6875253468999826,
+   "7": 0.5750425512847941,
+   "14": 0.5045380011442687,
+   "21": 0.4610180926230322
+  },
+  "correlazione_rango_segnale_tenuto_con_F5_per_eta_giorni": {
+   "0": 0.6952387723942499,
+   "7": 0.5020640978828527,
+   "14": 0.41493994136690837,
+   "21": 0.3637944965735614
+  }
+ },
+ "esito_giro": "passa"
+}

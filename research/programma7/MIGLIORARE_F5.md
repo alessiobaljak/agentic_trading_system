@@ -110,6 +110,14 @@ parità con la ricerca e nella protezione del 300%, non in un segnale migliore.
   per le settimane dopo serve rifare il calcolo con il motore della prova 174 (non mio).
 * Il peso delle prime sei monete corte e il loro contributo (voce 6), dalla riga «pesi maggiori» di ogni stato.
 * I 28 giorni al 300% (fino all'11 gennaio): nessun peso nella scelta finché non ci sono (regola dell'allocatore).
+* **La folla che paga (prova 185 B) accanto a F5, ogni lunedì** (decisione del proprietario del 17 dicembre 2026: «Misura B ogni lunedì»;
+  regole scritte prima della prima misura): ogni lunedì, per ogni settimana finita (da lunedì a domenica) **dal 21 dicembre 2026** in poi,
+  B e F5 con lo **stesso codice** della prova 185 (`centottantacinquesima.py` e il caricamento del periodo chiuso di
+  `centottantacinquesima_chiuso.py`, senza cambiarli), F5 al 200% come nella prova, gli stessi costi; si scrivono rendimento della
+  settimana, differenza B − F5, composto e discesa dal 21 dicembre, e la copertura dell'interesse aperto sul peso di F5. Le settimane dal
+  30 novembre al 14 dicembre (dopo il periodo chiuso, prima della decisione) si scrivono a parte, come ponte, e non contano. Nessun ritocco,
+  nessuna attesa fissa (decisione del 1° novembre): i numeri vanno al proprietario nel riepilogo del lunedì; si torna a parlare del paper
+  solo se B resta sopra F5. Script: `research/miglioramenti/misure_f5/folla_avanti.py`; uscite `folla_avanti.md` e `folla_avanti.csv`.
 
 ## Domande aperte che non sono mie
 

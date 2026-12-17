@@ -1,14 +1,14 @@
 # La misura della voce 14 di G1
 
-Regole: `VOCE14_REGOLE.md`, punti 6-9. Script: `research/programma7/misure_g1/voce14_misura.py`. Generato il 2026-12-16T04:26:29+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (impronte dei file in `misura.json`).
+Regole: `VOCE14_REGOLE.md`, punti 6-9. Script: `research/programma7/misure_g1/voce14_misura.py`. Generato il 2026-12-17T04:25:48+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (impronte dei file in `misura.json`).
 
-**Esito: IN CORSO.** Mattine lette 23; mattine con almeno un «sì» e misura completa 11; «sì» con la misura completa 13. Media delle differenze (sì meno le altre) -0.52 punti, t -0.75, soglia del t di oggi 2.34 (f = 0.65; da 10 mattine con un «sì» e 10 «sì»). Prima di 20 mattine e 20 «sì» non si dice mai «non serve».
+**Esito: IN CORSO.** Mattine lette 24; mattine con almeno un «sì» e misura completa 11; «sì» con la misura completa 13. Media delle differenze (sì meno le altre) -0.52 punti, t -0.75, soglia del t di oggi 2.34 (f = 0.65; da 10 mattine con un «sì» e 10 «sì»). Prima di 20 mattine e 20 «sì» non si dice mai «non serve».
 
 «Sì» salite più del 10%: 0 su 13. Fiammate sopra il 10% fra le «no» delle stesse mattine (mancate): 22. Effetto sul conto di G1 delle monete «sì» (somma peso × rendimento, in punti del conto; negativo = perdita per G1): +1.06 punti.
 
 Secondo orizzonte, solo descrittivo (24 ore dalla stessa ora): media delle differenze 0.78 punti su 11 mattine.
 
-Mattine con un «sì» scritto ma non misurabili (orizzonte non finito): 2026-12-16.
+Mattine con un «sì» scritto ma non misurabili (orizzonte non finito): 2026-12-16, 2026-12-17.
 
 ## Ogni mattina con almeno un «sì»
 
@@ -28,6 +28,7 @@ Rendimenti dalla partenza (prima ora intera dopo il commit) all'apertura delle 0
 | 2026-12-11 | VVV (-8.11%, -3.07%) | -3.07% | +0.61% | -3.67 | 0 | AKE | +0.25 | -1.10 |
 | 2026-12-13 | HYPE (-12.76%, +0.75%) | +0.75% | -1.23% | +1.99 | 0 | - | -0.10 | +0.76 |
 | 2026-12-16 | n/c | | | | | | | |
+| 2026-12-17 | n/c | | | | | | | |
 
 ## Come ho letto le regole (scelte da controllare)
 

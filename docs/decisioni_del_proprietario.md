@@ -420,3 +420,9 @@ passato: probabilità 0,59): «Prova B sul 2025-2026». Eccezione alla regola 4 
 prima la revisione di backtest-auditor, poi l'apertura del periodo chiuso una volta sola per la 185, con lo stesso codice
 (`centottantacinquesima_chiuso.py`); nessun ritocco dopo. Lo stesso giorno, prima: «non ti preoccupare ora del conto vero, devi trovare
 strategie capito?»: il lavoro va sulle strategie; il conto vero resta com'è (correzioni del 16 committate).
+
+## 17 dicembre 2026: la folla che paga misurata ogni lunedì accanto a F5
+
+Dopo il periodo chiuso della prova 185 (B +152,3% contro F5 +150,0%, discesa −16,4% contro −17,3%, quasi uguale), alla proposta di
+misurarla a parte ogni lunedì senza toccare il bot: «Misura B ogni lunedì». Regole della misura in `research/programma7/MIGLIORARE_F5.md`
+(sezione delle misure in avanti), dal 21 dicembre 2026; nessun ritocco; i numeri nel riepilogo del lunedì.
