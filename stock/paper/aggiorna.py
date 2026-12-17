@@ -14,6 +14,12 @@ PERIODO CHIUSO (stock/VAULT.md): i prezzi dal 2025 si leggono SOLO per i segnali
 `_guardia` (il motore rifiuta una partenza prima del 16/12/2026 se i dati passano il 31/12/2024) e `controlla_righe` (prima di scrivere).
 Per la 35 la data e' il 18/12/2026 (`_guardia_35`, `controlla_righe`): l'IBS usa solo la barra del giorno, quindi il motore riceve i prezzi
 solo dalla chiusura della decisione (17/12/2026) in avanti; P35.simula_ibs si importa da prova.py senza modificarlo.
+
+Prove 20 e 50 (promosse al paper con la regola del 17 dicembre, stock/ELENCO_PROVE.md): 20-vigilia («CAL | calendario=vigilia di festa |
+entrata=-5 | uscita=5 | SPY | lungo») e 50-VIX9D (B3, fuori dallo SPY se il VIX9D supera il VIX), dal 18/12/2026: decisione alla chiusura del
+17/12/2026, primo ordine alla chiusura del 18/12/2026 (le due prove entrano ed escono alla chiusura). Si importano senza modifiche
+P20.calendari, P20.eventi_fondi, P20.simula_gambe (con fabbrica.simula della 18) e P50.su_calendario, P50.segnale, P50.simula_b. Nessuna riga
+prima del 18/12/2026 (`_guardia_nuove`, `controlla_righe`).
 """
 from __future__ import annotations
 
@@ -33,6 +39,9 @@ from stock.ricerca import vault
 from stock.ricerca.prova_060 import prova as P60
 from stock.ricerca.prova_061 import prova as P61
 from stock.ricerca.prova_035 import prova as P35
+from stock.ricerca.prova_018 import fabbrica as FB
+from stock.ricerca.prova_020 import griglia as G20, prova as P20
+from stock.ricerca.prova_050 import prova as P50
 
 QUI = Path(__file__).parent
 NOME_CSV, NOME_STATO = "paper_60_61.csv", "STATO_PAPER.md"
@@ -51,7 +60,13 @@ INIZIO_35 = pd.Timestamp("2026-12-18")              # primo giorno di borsa dell
 DECISIONE_35 = pd.Timestamp("2026-12-17")           # chiusura che decide la posizione di partenza della 35
 LINEE_60_61 = list(V60) + list(V61) + ["SPY", "SPY-apertura"]
 LINEE_35 = list(V35) + ["QQQ"]
-LINEE = LINEE_60_61 + LINEE_35
+V20 = {"20-vigilia": "CAL|calendario=vigilia di festa|entrata=-5|uscita=5|strumento=SPY|segno=lungo"}   # stock/ricerca/CHIUSO_TUTTE.md
+V50 = {"50-VIX9D": "B3_VIX9D_sopra_VIX_fuori"}                                                       # stock/ricerca/CHIUSO_TUTTE.md
+INIZIO_NUOVE = pd.Timestamp("2026-12-18")           # primo giorno di borsa di 20 e 50 (primo ordine alla chiusura)
+DECISIONE_NUOVE = pd.Timestamp("2026-12-17")        # chiusura che decide la partenza di 20 e 50
+LINEE_20_50 = list(V20) + list(V50)
+LINEE = LINEE_60_61 + LINEE_35 + LINEE_20_50
+URL_CBOE = "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/{s}_History.csv"
 SIMBOLI = ["SPY"] + list(P61.CLASSI)
 COLONNE = ["data", "linea", "tipo", "quota", "lordo", "costi", "rendimento_netto", "valore"]
 # Giorni di chiusura della borsa di New York (solo per sapere se l'ultimo giorno dei dati chiude la settimana o il mese)
@@ -76,9 +91,16 @@ def _guardia_35(decisione: pd.Timestamp, ultima: pd.Timestamp) -> None:
                                   f"nel periodo chiuso nessun rendimento prima del {INIZIO_35.date()} (stock/VAULT.md)")
 
 
+def _guardia_nuove(decisione: pd.Timestamp, ultima: pd.Timestamp, prova: str) -> None:
+    """Una partenza di 20 o 50 prima del 17/12/2026 si calcola solo su dati di sviluppo (fino al 31/12/2024: test di parita' con prova.py)."""
+    if decisione < DECISIONE_NUOVE and pd.Timestamp(ultima) > vault.FINE_SVILUPPO:
+        raise vault.PeriodoChiuso(f"{prova}: partenza {decisione.date()} prima del {DECISIONE_NUOVE.date()} con dati fino al {pd.Timestamp(ultima).date()}: "
+                                  f"nel periodo chiuso nessun rendimento prima del {INIZIO_NUOVE.date()} (stock/VAULT.md)")
+
+
 def controlla_righe(righe: list) -> None:
     for r in righe:
-        prima = INIZIO_35 if r["linea"] in LINEE_35 else INIZIO
+        prima = INIZIO_35 if r["linea"] in LINEE_35 else (INIZIO_NUOVE if r["linea"] in LINEE_20_50 else INIZIO)
         if pd.Timestamp(r["data"]) < prima:
             raise vault.PeriodoChiuso(f"riga {r['linea']} del {r['data']}: nessuna riga prima del {prima.date()} (stock/VAULT.md)")
 
@@ -99,6 +121,15 @@ def chiude_settimana(d) -> bool:
 def chiude_mese(d) -> bool:
     d0, n = pd.Timestamp(d).date(), prossimo_giorno(d)
     return (n.year, n.month) != (d0.year, d0.month)
+
+
+def futuri(dopo) -> list:
+    """Giorni di borsa dopo `dopo` fino al 31/12/2027, dal calendario pubblicato della borsa di New York (FESTIVI)."""
+    out, d = [], prossimo_giorno(dopo)
+    while d <= FINE_FESTIVI:
+        out.append(pd.Timestamp(d))
+        d = prossimo_giorno(d)
+    return out
 
 
 def giorni_chiusi(idx: pd.DatetimeIndex, adesso: datetime) -> np.ndarray:
@@ -139,9 +170,18 @@ def _fred(s: str) -> pd.Series:
     return pd.to_numeric(d.set_index("Date")[s], errors="coerce").sort_index()     # le righe con «.» (festivi) restano, vuote
 
 
+def _cboe(s: str) -> pd.Series:
+    r = requests.get(URL_CBOE.format(s=s), timeout=60, allow_redirects=True)
+    r.raise_for_status()
+    d = pd.read_csv(io.StringIO(r.text))
+    d["DATE"] = pd.to_datetime(d["DATE"], format="%m/%d/%Y")
+    c = pd.to_numeric(d.set_index("DATE").sort_index()["CLOSE"], errors="coerce")
+    return c[c.index >= DA_SCARICARE]
+
+
 def scarica_tutto() -> dict:
     """Non salva niente su disco: i prezzi del periodo chiuso restano in memoria, solo per i segnali."""
-    return {**{s: _yahoo(s) for s in SIMBOLI + ["QQQ"]}, "DFF": _fred("DFF"), "DTB3": _fred("DTB3")}
+    return {**{s: _yahoo(s) for s in SIMBOLI + ["QQQ"]}, "DFF": _fred("DFF"), "DTB3": _fred("DTB3"), "VIX9D": _cboe("VIX9D"), "VIX": _cboe("VIX")}
 
 
 def prepara(dati: dict, adesso: datetime) -> dict:
@@ -169,7 +209,13 @@ def prepara(dati: dict, adesso: datetime) -> dict:
         qqq = qqq[(qqq > 0).all(axis=1)]
         qqq = qqq[giorni_chiusi(qqq.index, adesso)].copy()
         qqq["AdjOpen"] = qqq["Open"] * qqq["AdjClose"] / qqq["Close"]
-    return {"SPY": spy, "fondi": fondi, "DFF": dff, "DTB3": dtb3, "ultimo_chiuso": px["SPY"].index[-1], "QQQ": qqq}
+    cboe = {}
+    for s in ("VIX9D", "VIX"):                           # la 50: solo valori di giorni chiusi
+        if s in dati:
+            x = dati[s].astype(float).dropna()
+            cboe[s] = x[giorni_chiusi(x.index, adesso)]
+    return {"SPY": spy, "fondi": fondi, "DFF": dff, "DTB3": dtb3, "ultimo_chiuso": px["SPY"].index[-1], "QQQ": qqq,
+            "SPY_solo": px["SPY"], **cboe}                # SPY_solo: la 20 e la 50 non dipendono dai tassi ne' dagli altri fondi
 
 
 # ------------------------------------------------------------------ prova 60
@@ -340,6 +386,110 @@ def righe_35(m: dict) -> tuple[list, dict]:
     return righe, info
 
 
+# ------------------------------------------------------------------ prove 20 e 50
+def linea_20(adj: pd.Series, v: dict, inizio: pd.Timestamp = INIZIO_NUOVE, fut: list = ()):
+    """Contabilita' di P20.simula_gambe (finestre di P20.eventi_fondi sul calendario di P20.calendari), importate senza modifiche. Il motore
+    riceve solo i giorni da `inizio` (indice 0) in avanti, piu' i giorni di borsa futuri del calendario pubblicato (prezzi vuoti), perche' la
+    vigilia di una festa e l'entrata 5 giorni prima si conoscono in anticipo: una finestra con l'entrata prima di `inizio` si salta (come nella
+    prova, VERIFICA.md punto 11), una con l'uscita dopo l'ultimo giorno dei dati resta aperta (nessun costo d'uscita finto: una riga scritta non
+    cambia). Prezzi = AdjClose / AdjClose del primo giorno (stessi rapporti: i conti non cambiano se Yahoo riaggiusta i prezzi vecchi).
+    Ritorna (righe dal giorno `inizio`, finestre [(entrata, uscita)])."""
+    reali = adj.index[adj.index >= inizio]
+    _guardia_nuove(inizio - pd.Timedelta(days=1), adj.index[-1], "20")
+    date = pd.DatetimeIndex(list(reali) + [d for d in fut if d >= inizio and (not len(reali) or d > reali[-1])])
+    if not len(date) or date[0] != inizio:
+        raise ValueError(f"20: il primo giorno del motore deve essere {inizio.date()}")
+    T = len(date)
+    a = adj.reindex(reali).to_numpy(float)
+    C = np.concatenate([a / a[0] if len(a) else a, np.full(T - len(a), np.nan)])[:, None]
+    c = P20.Ctx()
+    c.T, c.date = T, date
+    c.F = FB.Pannello(date=date, simboli=np.array(["SPY"]), O=C.copy(), C=C, V=np.zeros((T, 1)), ammessi=np.zeros((T, 1), bool),
+                      top100=np.ones((T, 1), bool), spy=C[:, 0])
+    c.calendari = P20.calendari(date)
+    assert v["strumento"] == "SPY"
+    G = P20.eventi_fondi(c, c.calendari[v["calendario"]], v["entrata"], v["uscita"], v["strumento"], v["segno"])
+    r = P20.simula_gambe(c, G, True)
+    fin = [(date[e], date[x]) for e, x in zip(G.e, G.x)]
+    n = len(reali)
+    esp = r["esposizione"].iloc[:n]
+    df = pd.DataFrame({"pos": (esp.shift(1).fillna(0.0) > 0).astype(float), "lordo": r["lordo"].iloc[:n], "costi": r["costi"].iloc[:n],
+                       "netto": r["netta"].iloc[:n]})
+    return df, fin
+
+
+def linea_50(adj: pd.Series, vix9d: pd.Series, vix: pd.Series, v: dict, decisione: pd.Timestamp = DECISIONE_NUOVE):
+    """Contabilita' di P50.simula_b con P50.su_calendario e P50.segnale (importati senza modifiche): segnale alla chiusura di t, ordine alla
+    chiusura di t+1, peso dal rendimento di t+2. Si parte da zero: peso 0 il giorno dopo la decisione, primo ordine alla sua chiusura (il costo
+    di quell'acquisto si conta, come in simula_b, nella riga del giorno dell'ordine). Una riga t si scrive solo quando c'e' anche il segnale
+    di t-1 (decide il costo dell'ordine alla chiusura di t); il segnale di un giorno c'e' solo quando il Cboe ha pubblicato i due indici fino
+    a quel giorno. Ritorna (righe dal giorno dopo la decisione, segnale)."""
+    cal = adj.index
+    if decisione not in cal:
+        raise ValueError(f"50: manca la chiusura della decisione del {decisione.date()}")
+    _guardia_nuove(decisione, cal[-1], "50")
+    d = {"VIX9D": P50.su_calendario(vix9d, cal), "VIX": P50.su_calendario(vix, cal)}
+    sig = P50.segnale(d, v)
+    sig[sig.index > min(vix9d.dropna().index[-1], vix.dropna().index[-1])] = np.nan
+    i0 = cal.get_loc(decisione)
+    pos = sig.shift(2)
+    vuoto = pd.DataFrame(columns=["pos", "lordo", "costi", "netto"], dtype=float)
+    if i0 + 1 >= len(cal):
+        return vuoto, sig
+    pos.iloc[i0 + 1] = 0.0
+    domani = sig.shift(1)                                  # peso del giorno dopo, noto alla chiusura di t
+    giorni = cal[i0 + 1:]
+    ok = (pos.reindex(giorni).notna() & domani.reindex(giorni).notna()).to_numpy()
+    giorni = giorni[:int(np.argmin(ok)) if not ok.all() else len(ok)]
+    if not len(giorni):
+        return vuoto, sig
+    extra = giorni[-1] + pd.Timedelta(days=1)            # solo per il costo dell'ordine dell'ultima chiusura; la riga si toglie
+    p = pd.concat([pos.reindex(giorni), pd.Series([domani[giorni[-1]]], index=[extra])])
+    r = pd.concat([adj.pct_change(fill_method=None).reindex(giorni), pd.Series([0.0], index=[extra])])
+    netto = P50.simula_b(p, r).iloc[:-1]
+    lordo = (p * r).iloc[:-1]
+    return pd.DataFrame({"pos": p.iloc[:-1], "lordo": lordo, "costi": lordo - netto, "netto": netto}), sig
+
+
+def righe_20_50(m: dict) -> tuple[list, dict]:
+    spy = m.get("SPY_solo")
+    righe, info = [], {}
+    if spy is None or not len(spy):
+        return righe, info
+    adj = spy["AdjClose"]
+    if pd.Timestamp(FINE_FESTIVI) - adj.index[-1] < pd.Timedelta(days=45):
+        raise ValueError("20: il calendario delle feste (FESTIVI) finisce fra meno di 45 giorni: va allungato")
+    pronta = DECISIONE_NUOVE in adj.index
+    for nome, col in V20.items():
+        v = next(x for x in G20.griglia() if x["nome"] == col)
+        df, fin = linea_20(adj, v, INIZIO_NUOVE, futuri(adj.index[-1]))
+        info[nome] = {"finestre": fin, "ultimo": adj.index[-1], "provvisoria": not pronta}
+        if not pronta:
+            continue
+        righe.append({"data": INIZIO_NUOVE.date(), "linea": nome, "tipo": "partenza", "quota": "SPY=0.0000", "valore": 100.0})
+        for d, r in df.iterrows():
+            righe.append({"data": d.date(), "linea": nome, "tipo": "giorno", "quota": f"SPY={r['pos']:.4f}", "lordo": r["lordo"], "costi": r["costi"], "netto": r["netto"]})
+    if "VIX9D" in m and "VIX" in m:
+        for nome, col in V50.items():
+            v = next(x for x in P50.VARIANTI if x["nome"] == col)
+            ult = {s: (m[s].index[-1], float(m[s].iloc[-1])) for s in ("VIX9D", "VIX")}
+            if not pronta:
+                info[nome] = {"provvisoria": True, "ult": ult}
+                continue
+            df, sig = linea_50(adj, m["VIX9D"], m["VIX"], v)
+            s0 = sig.get(DECISIONE_NUOVE, np.nan)
+            if not np.isfinite(s0):
+                info[nome] = {"provvisoria": True, "ult": ult}
+                continue
+            ok = sig.dropna()
+            info[nome] = {"provvisoria": False, "ult": ult, "data": ok.index[-1], "sig": float(ok.iloc[-1])}
+            righe.append({"data": INIZIO_NUOVE.date(), "linea": nome, "tipo": "partenza", "quota": f"SPY={s0:.4f}", "valore": 100.0})
+            for d, r in df.iterrows():
+                righe.append({"data": d.date(), "linea": nome, "tipo": "giorno", "quota": f"SPY={r['pos']:.4f}", "lordo": r["lordo"], "costi": r["costi"], "netto": r["netto"]})
+    controlla_righe(righe)
+    return righe, info
+
+
 # ------------------------------------------------------------------ righe del file
 def _pos_testo(r: pd.Series) -> str:
     return "SPY=1.0000|" + "|".join(f"{c}={r[c]:+.4f}" for c in r.index)
@@ -439,9 +589,10 @@ def _prossima(d, prova: int) -> date:
 
 def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetime, n_nuove: int, avvisi: list) -> str:
     ultimo = m["SPY"].index[-1].date() if len(m["SPY"]) else None
-    L = [f"# Paper a tavolino delle prove 60, 61 e 35 (aggiornato {adesso:%Y-%m-%d %H:%M} New York)", "",
+    L = [f"# Paper a tavolino delle prove 60, 61, 35, 20 e 50 (aggiornato {adesso:%Y-%m-%d %H:%M} New York)", "",
          f"Solo calcoli, nessun ordine. 60 e 61: quote decise alla chiusura del 15/12/2026, ordini all'apertura del 16/12/2026; 35: decisione alla "
-         f"chiusura del 17/12/2026, primo ordine all'apertura del 18/12/2026; ogni linea da 100. "
+         f"chiusura del 17/12/2026, primo ordine all'apertura del 18/12/2026; 20 e 50: decisione alla chiusura del 17/12/2026, primo ordine alla "
+         f"chiusura del 18/12/2026; ogni linea da 100. "
          f"Ultimo giorno chiuso usato: {ultimo}. Righe nuove in questo giro: {n_nuove}."]
     prov = DECISIONE_INIZIALE not in m["SPY"].index
     if prov:
@@ -450,17 +601,23 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
     ult = {}
     for r in righe_file:
         ult[r["linea"]] = r
+    spy_val = {r["data"]: float(r["valore"]) for r in righe_file if r["linea"] == "SPY" and r["tipo"] == "giorno"}
     for n in LINEE:
         r = ult.get(n)
         if r is None:
             continue
         base = "SPY-apertura" if n.startswith("60") else ("QQQ" if n in LINEE_35 else "SPY")
         v, vb = float(r["valore"]), float(ult[base]["valore"]) if base in ult else float("nan")
+        if n in LINEE_20_50:                              # stessa base: lo SPY dalla chiusura del 17/12 allo stesso giorno della linea
+            d0, d1 = str(DECISIONE_NUOVE.date()), r["data"]
+            vb = 100 * spy_val[d1] / spy_val[d0] if d0 in spy_val and d1 in spy_val else float("nan")
+            base = "SPY dal 17/12"
         conf = "" if n in ("SPY", "SPY-apertura", "QQQ") else f"{base} {vb - 100:+.2f}%"
         diff = "" if n in ("SPY", "SPY-apertura", "QQQ") else f"{(v - vb):+.2f} punti"
         L.append(f"| {n} | {v:.2f} | {v - 100:+.2f}% | {conf} | {diff} | {r['quota'].replace('|', ' ')} |")
     L += ["", "Le 60 rendono da apertura ad apertura (confronto: SPY-apertura); le 61 da chiusura a chiusura (confronto: SPY); la 35 e' nel QQQ solo "
-          "nei giorni del segnale, liquidita' (zero) negli altri (confronto: QQQ tenuto, comprato all'apertura del 18/12).", "", "## Ultima decisione"]
+          "nei giorni del segnale, liquidita' (zero) negli altri (confronto: QQQ tenuto, comprato all'apertura del 18/12); la 20 e la 50 sono nello SPY o fuori "
+          "(zero, contanti tolti), da chiusura a chiusura (confronto: SPY dalla chiusura del 17/12).", "", "## Ultima decisione"]
     for n, v in V60.items():
         if n not in info:
             continue
@@ -485,7 +642,28 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
                      f"(soglia {i['v']['soglia']}; solo informazione, non scritto).")
         else:
             L.append(f"* {n}: {i['data'].date()}: IBS {i['ibs']:.3f} (soglia {i['v']['soglia']}); giorno di borsa dopo: {i['domani']}.")
-    L += ["", f"Periodo chiuso: nessuna riga prima del {INIZIO.date()} (60 e 61) e del {INIZIO_35.date()} (35 e QQQ) (controllo `controlla_righe`, "
+    for n in V20:
+        if n not in info:
+            continue
+        i = info[n]
+        ult_d = i["ultimo"]
+        aperta = [f for f in i["finestre"] if f[0] <= ult_d < f[1]]
+        dopo = [f for f in i["finestre"] if f[0] > ult_d]
+        testo = (f"in posizione dalla chiusura del {aperta[0][0].date()}, uscita alla chiusura del {aperta[0][1].date()}" if aperta else "fuori (zero)")
+        if dopo:
+            testo += f"; prossima finestra: entrata alla chiusura del {dopo[0][0].date()}, uscita alla chiusura del {dopo[0][1].date()}"
+        L.append(f"* {n}: {ult_d.date()}{' (provvisorio)' if i['provvisoria'] else ''}: {testo}.")
+    for n in V50:
+        if n not in info:
+            continue
+        i = info[n]
+        u = i["ult"]
+        val = f"VIX9D {u['VIX9D'][1]:.2f} ({u['VIX9D'][0].date()}), VIX {u['VIX'][1]:.2f} ({u['VIX'][0].date()})"
+        if i["provvisoria"]:
+            L.append(f"* {n}: **in attesa** della chiusura del {DECISIONE_NUOVE.date()} (SPY e Cboe); ultimi valori {val} (solo informazione, non scritto).")
+        else:
+            L.append(f"* {n}: {i['data'].date()}: {val}: segnale {'SPY' if i['sig'] > 0 else 'fuori'}; ordine alla chiusura del giorno di borsa dopo.")
+    L += ["", f"Periodo chiuso: nessuna riga prima del {INIZIO.date()} (60 e 61) e del {INIZIO_35.date()} (35, QQQ, 20 e 50) (controllo `controlla_righe`, "
           f"righe nel file: {len(righe_file)})."]
     if avvisi:
         L.append(f"**Avviso**: {len(avvisi)} righe gia' scritte differiscono dal ricalcolo (restano come sono): {avvisi[0]}")
@@ -502,7 +680,8 @@ def aggiorna(dati: dict | None = None, cartella: Path = QUI, adesso: datetime | 
     if DECISIONE_INIZIALE not in m["SPY"].index:          # solo quote provvisorie, per lo stato (nessun rendimento: i giorni sono prima del paper)
         info = _provvisorie(m)
     r35, i35 = righe_35(m)
-    righe, info = righe + r35, {**info, **i35}
+    r2050, i2050 = righe_20_50(m)
+    righe, info = righe + r35 + r2050, {**info, **i35, **i2050}
     n, avvisi = scrivi_nuove(cartella / NOME_CSV, righe)
     righe_file = leggi(cartella / NOME_CSV)
     controlla_righe(righe_file)
