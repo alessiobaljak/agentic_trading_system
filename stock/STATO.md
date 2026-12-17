@@ -151,7 +151,7 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 
 ## Decisione del proprietario, 17 dicembre 2026: lo sconto resta
 * «Teniamo lo sconto»: nelle prove delle azioni la probabilità di non essere fortuna si conta con lo sconto per il numero di versioni provate (come in `REGOLE_COMUNI.md`). Vale per tutte le prove, quelle fatte e le prossime.
-* Effetto: la prova 88 (IEF negli ultimi 3 giorni del mese) resta bocciata (0,71 con lo sconto, soglia 0,80); il suo 2025-2026 non si apre. Le quattro promosse (13, 20, 50, 56) non cambiano.
+* Effetto: la prova 88 (IEF negli ultimi 3 giorni del mese) non passa l'esame (0,71 con lo sconto, soglia 0,80). CORREZIONE della sera: la regola di promozione del 17/12 non usa lo sconto (la 20 e la 56 sono state promosse così), quindi il 2025-2026 della 88 si apre come per le altre (`stock/ricerca/CHIUSO_TUTTE.md`). Le quattro promosse (13, 20, 50, 56) non cambiano.
 
 ## Secondo conto demo (17 dicembre 2026, sera)
 * Il proprietario: «ne abbiamo già due, usa l'altro». Il secondo conto demo (chiavi nei segreti dell'ambiente cloud, mai nel repository) risponde anche per gli ordini: attivo, 100.000 $ in contanti, vendita allo scoperto abilitata, nessuna posizione (letto il 17/12 da `paper-api.alpaca.markets/v2/account`).

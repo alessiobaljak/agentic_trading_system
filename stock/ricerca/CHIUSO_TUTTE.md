@@ -94,3 +94,14 @@ il periodo chiuso). Stesso codice della prova, nessun ritocco. Periodo: dal 2 ge
 * Controllo dei tipi fatto (17 dicembre, `ELENCO_PROVE.md`, nota «Controllo dei tipi»): 20 e 28 rifatte come C0 (anche nel csv del periodo chiuso, la E resta accanto),
   54 e 57 come E (solo in giornata) anche sul 2016-2024; aggiunte le righe chiuse di 40, 60 (V2, calcolata ora con lo stesso codice) e 61 (gamba della V2).
   Promosse con la regola del 17 dicembre: 13, 20, 50.
+
+## Prove dalla 86 alla 96 (fissate il 17 dicembre, sera, PRIMA di aprire)
+Regola del 17 dicembre (`stock/STATO.md`): il periodo chiuso si apre una volta per ogni prova, sulla versione migliore del 2016-2024 fissata
+prima; si promuove se lo Sharpe oltre i contanti batte quello dello SPY in tutti e due i periodi e il rendimento è positivo in tutti e due.
+Lo sconto per il numero di versioni resta nell'esame (decisione del 17/12), ma non entra nella regola di promozione: per questo la 88 si apre
+(prima, per errore, era scritto che restava chiusa).
+* 88: V3 (IEF negli ultimi 3 giorni del mese), tipo E.
+* 89: V2 (QQQ, area di rumore), tipo E.
+* 91: V1 (colleghi del settore, verso «con», soglia 5%, SIC a 3 cifre, uscita prima dei conti del collega), tipo E.
+* 96: V4 (soglia di volatilità senza modello), tipo C0.
+* Non si aprono le prove sotto lo SPY anche nel 2016-2024 (86, 87, 90, 92, 93, 94, 95): non potrebbero essere promosse.
