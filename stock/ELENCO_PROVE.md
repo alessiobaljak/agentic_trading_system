@@ -103,6 +103,15 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 83 | Il ciclo della banca centrale in settimane | no | B (il contrario fa meglio) | meglio della borsa |
 | 84 | Tenere la borsa solo in certe notti | no | F, D (troppe poche notti) | non misurabile |
 | 85 | Stare in borsa solo nella prima metà del mese | no | C, E (ma l'effetto c'è, anche nel 1993-2015) | peggio |
+| 86 | Più SPY nella prima metà del mese, meno nella seconda | no | E (2022 −25%) | non aperto |
+| 87 | Azioni che alzano o tagliano il dividendo | no | B | non aperto |
+| 88 | Titoli di Stato negli ultimi 3 giorni del mese | no | D (passa senza sconto; con lo sconto, confermato il 17/12, 0,71) | non aperto |
+| 89 | Lo SPY o il QQQ che esce dal suo movimento normale in giornata | no | E, A (2016 negativo; con costi un po' più alti perde) | non aperto |
+| 90 | Balzi con o senza notizia ufficiale | no | A, E | non aperto |
+| 91 | Dopo i conti di una società, i colleghi del settore | no | E, D (Sharpe 0,76, ma 3 anni negativi) | non aperto |
+| 92 | Le azioni salite di più nell'anno, con la quota dosata | no | E, D | non aperto |
+| 93 | Azioni staccate dal loro gruppo che tornano in linea | no | B | non aperto |
+| 94 | Le grandi del settore anticipano le piccole | no | B | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
