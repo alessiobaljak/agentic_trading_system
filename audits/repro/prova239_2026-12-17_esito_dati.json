@@ -1,0 +1,18 @@
+{
+ "sviluppo": {
+  "giorni_moneta_tenuti": 91313,
+  "tenuti_senza_chiusura": 133,
+  "tenuti_fermi_volume_zero": 44,
+  "tenuti_funding_stimato": 249,
+  "giorni_tutti_senza_chiusura": 0,
+  "rendimenti_giorno_oltre_100pct_tenuti": 4
+ },
+ "conferma": {
+  "giorni_moneta_tenuti": 42377,
+  "tenuti_senza_chiusura": 1,
+  "tenuti_fermi_volume_zero": 57,
+  "tenuti_funding_stimato": 0,
+  "giorni_tutti_senza_chiusura": 0
+ },
+ "giorni_mancanti_a_tutte": []
+}

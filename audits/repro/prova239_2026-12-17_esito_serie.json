@@ -1,0 +1,106 @@
+{
+ "F5": {
+  "colonne": [
+   "lordo",
+   "spese",
+   "funding",
+   "netto",
+   "netto_doppio",
+   "giro",
+   "long",
+   "short",
+   "monete"
+  ],
+  "primo": "2020-01-06",
+  "ultimo": "2026-10-12",
+  "righe": 354,
+  "unico": true,
+  "ordinato": true,
+  "tutti_lunedi": true,
+  "passi_diversi_da_7": 0,
+  "nan_netto": 0,
+  "netto_meno_conto_max": 2.0122792321330962e-16,
+  "sviluppo": {
+   "settimane": 208,
+   "min": -0.1471151700195376,
+   "max": 0.1858621343931595,
+   "zeri": 0,
+   "spese_annue": 0.0505024339064464,
+   "funding_annuo": -0.20392664566308363,
+   "lordo_annuo": 0.47502548730167093
+  }
+ },
+ "G11": {
+  "colonne": [
+   "lordo",
+   "spese",
+   "funding",
+   "netto",
+   "netto_doppio",
+   "giro",
+   "long",
+   "short",
+   "monete"
+  ],
+  "primo": "2021-01-04",
+  "ultimo": "2026-09-28",
+  "righe": 300,
+  "unico": true,
+  "ordinato": true,
+  "tutti_lunedi": true,
+  "passi_diversi_da_7": 0,
+  "nan_netto": 0,
+  "netto_meno_conto_max": 2.0079424234431542e-16,
+  "sviluppo": {
+   "settimane": 208,
+   "min": -0.0890387987572093,
+   "max": 0.2012139856231738,
+   "zeri": 0,
+   "spese_annue": 0.10033858799831223,
+   "funding_annuo": -0.247510909018091,
+   "lordo_annuo": 0.4878588523270579
+  }
+ },
+ "G1": {
+  "colonne": [
+   "lordo",
+   "spese",
+   "funding",
+   "netto",
+   "netto_doppio",
+   "giro",
+   "long",
+   "short",
+   "monete"
+  ],
+  "primo": "2021-01-04",
+  "ultimo": "2026-09-28",
+  "righe": 300,
+  "unico": true,
+  "ordinato": true,
+  "tutti_lunedi": true,
+  "passi_diversi_da_7": 0,
+  "nan_netto": 0,
+  "netto_meno_conto_max": 2.0014372104082412e-16,
+  "sviluppo": {
+   "settimane": 208,
+   "min": -0.0745929080365633,
+   "max": 0.1492273878708476,
+   "zeri": 0,
+   "spese_annue": 0.0656821484069024,
+   "funding_annuo": -0.23205196243165693,
+   "lordo_annuo": 0.37745838308859103
+  }
+ },
+ "comuni": {
+  "settimane": 300,
+  "primo": "2021-01-04",
+  "ultimo": "2026-09-28"
+ },
+ "lunedi_regole": {
+  "n": 208,
+  "primo": "2021-01-04",
+  "ultimo": "2024-12-23",
+  "fine_settimana_ultima": "2024-12-29"
+ }
+}

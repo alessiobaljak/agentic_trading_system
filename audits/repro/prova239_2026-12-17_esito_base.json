@@ -1,0 +1,32 @@
+{
+ "G11_tocco": {
+  "variazioni": 120014,
+  "a_limite": 114518,
+  "quota_a_limite": 0.9542053427100171
+ },
+ "G11_mercato": {
+  "variazioni": 120014,
+  "a_limite": 0,
+  "quota_a_limite": 0.0
+ },
+ "G11_misto0.27": {
+  "variazioni": 120014,
+  "a_limite": 114518,
+  "quota_a_limite": 0.9542053427100171
+ },
+ "G11_oltre5": {
+  "variazioni": 120014,
+  "a_limite": 110700,
+  "quota_a_limite": 0.9223923875547853
+ },
+ "G11_oltre10": {
+  "variazioni": 120014,
+  "a_limite": 106323,
+  "quota_a_limite": 0.8859216424750446
+ },
+ "G1_tocco": {
+  "variazioni": 117051,
+  "a_limite": 111391,
+  "quota_a_limite": 0.9516450094403295
+ }
+}

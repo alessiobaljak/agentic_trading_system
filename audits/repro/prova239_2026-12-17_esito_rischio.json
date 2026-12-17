@@ -1,0 +1,18 @@
+{
+ "sviluppo": {
+  "peggiore_limite_giorno": -0.882935224695728,
+  "data_peggiore_limite": "2021-05-19",
+  "peggiore_giorno_chiusure": -0.13282615085107644,
+  "data_peggiore_giorno": "2021-01-30",
+  "lorda_media": 2.9407534078950506,
+  "lorda_max": 4.474813994169589,
+  "netta_min": -0.1485730021935916,
+  "netta_max": 0.10204339274131186,
+  "peso_moneta_max": 0.6560068532939488,
+  "peso_moneta_p99": 0.540764624238793,
+  "compensazione_lorda_insieme_su_separate": 0.9814405119843064,
+  "monete_in_lati_opposti_media": 1.2043895747599451,
+  "monete_in_entrambe_media": 37.29355281207133
+ },
+ "liquidazione_soglie": "margine di mantenimento 1-5% del valore: con lorda 3 la liquidazione arriva fra -85% e -97% del conto"
+}

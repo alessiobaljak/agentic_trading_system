@@ -1,0 +1,91 @@
+{
+ "insieme_1000_senza": {
+  "sharpe": 2.0767140755756053,
+  "composto": 25.910933350029016,
+  "discesa": -0.381238477879724,
+  "spese_annue": 0.1457099716441632,
+  "fuori_medio": 2.564402124053892e-18,
+  "voluti": 0,
+  "saltati": 0,
+  "quota_saltati": 0.0,
+  "quota_valore_saltato": 0.0
+ },
+ "_serie_insieme_senza": null,
+ "insieme_1000_minimi": {
+  "sharpe": 2.092946846788683,
+  "composto": 26.767064768447867,
+  "discesa": -0.38228893933653807,
+  "spese_annue": 0.14327186237765263,
+  "fuori_medio": 0.014056758080187994,
+  "voluti": 93990,
+  "saltati": 22703,
+  "quota_saltati": 0.2415469730822428,
+  "quota_valore_saltato": 0.010955979995215892
+ },
+ "F5_sola_500_senza": {
+  "sharpe": 2.043086832364016,
+  "composto": 26.863106597538508,
+  "discesa": -0.3860136904242649,
+  "spese_annue": 0.07606663096139714,
+  "fuori_medio": 1.0728396147381941e-17,
+  "voluti": 0,
+  "saltati": 0,
+  "quota_saltati": 0.0,
+  "quota_valore_saltato": 0.0
+ },
+ "F5_sola_500_minimi": {
+  "sharpe": 2.0258270685061266,
+  "composto": 25.594874629295163,
+  "discesa": -0.387721529531332,
+  "spese_annue": 0.07527256246969928,
+  "fuori_medio": 0.022509999534480067,
+  "voluti": 61278,
+  "saltati": 49460,
+  "quota_saltati": 0.8071412252358106,
+  "quota_valore_saltato": 0.04431861704538139
+ },
+ "G11_sola_500_senza": {
+  "sharpe": 1.836330579845397,
+  "composto": 22.28092576099996,
+  "discesa": -0.40981446209070094,
+  "spese_annue": 0.22443955253604006,
+  "fuori_medio": 8.471351954015683e-19,
+  "voluti": 0,
+  "saltati": 0,
+  "quota_saltati": 0.0,
+  "quota_valore_saltato": 0.0
+ },
+ "G11_sola_500_minimi": {
+  "sharpe": 1.8349876894550958,
+  "composto": 22.304859127039556,
+  "discesa": -0.41117107206509507,
+  "spese_annue": 0.21997849221471794,
+  "fuori_medio": 0.021791392018108795,
+  "voluti": 81614,
+  "saltati": 13535,
+  "quota_saltati": 0.16584164481584043,
+  "quota_valore_saltato": 0.012236566732653088
+ },
+ "F5_sola_1000_senza": {
+  "sharpe": 2.043086832364016,
+  "composto": 26.863106597538508,
+  "discesa": -0.3860136904242649,
+  "spese_annue": 0.07606663096139714,
+  "fuori_medio": 1.0728396147381941e-17,
+  "voluti": 0,
+  "saltati": 0,
+  "quota_saltati": 0.0,
+  "quota_valore_saltato": 0.0
+ },
+ "F5_sola_1000_minimi": {
+  "sharpe": 2.0400863800404845,
+  "composto": 26.449152546002917,
+  "discesa": -0.3864945033244148,
+  "spese_annue": 0.07569474904589525,
+  "fuori_medio": 0.010225694749291395,
+  "voluti": 60855,
+  "saltati": 48602,
+  "quota_saltati": 0.7986525347136636,
+  "quota_valore_saltato": 0.019746719849077554
+ }
+}

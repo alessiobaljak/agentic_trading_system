@@ -1,0 +1,54 @@
+{
+ "lorda_max": {
+  "giorno": "2021-02-14",
+  "lorda": 4.474813994169589
+ },
+ "2021-05-19": {
+  "limite_giorno": -0.882935224695728,
+  "limite_ora_peggiore": -0.5117026349464473,
+  "ora": 12,
+  "chiusura_ora_peggiore": -0.05460423024181728,
+  "monete": 49,
+  "senza_ore": 0
+ },
+ "2021-09-07": {
+  "limite_giorno": -0.5313005519032988,
+  "limite_ora_peggiore": -0.23169607944680431,
+  "ora": 14,
+  "chiusura_ora_peggiore": -0.014866952545386652,
+  "monete": 56,
+  "senza_ore": 0
+ },
+ "2021-02-13": {
+  "limite_giorno": -0.5047150969317921,
+  "limite_ora_peggiore": -0.207365471095218,
+  "ora": 5,
+  "chiusura_ora_peggiore": -0.14239919732987819,
+  "monete": 26,
+  "senza_ore": 0
+ },
+ "2022-05-11": {
+  "limite_giorno": -0.5028488433391363,
+  "limite_ora_peggiore": -0.3365543172752154,
+  "ora": 12,
+  "chiusura_ora_peggiore": -0.05064358223816329,
+  "monete": 64,
+  "senza_ore": 0
+ },
+ "2021-05-24": {
+  "limite_giorno": -0.4886349823777088,
+  "limite_ora_peggiore": -0.1206434948766886,
+  "ora": 19,
+  "chiusura_ora_peggiore": -0.020725322234080003,
+  "monete": 47,
+  "senza_ore": 0
+ },
+ "2021-12-04": {
+  "limite_giorno": -0.4822154903752637,
+  "limite_ora_peggiore": -0.29656978736268114,
+  "ora": 5,
+  "chiusura_ora_peggiore": 0.002781395792372969,
+  "monete": 75,
+  "senza_ore": 1
+ }
+}
