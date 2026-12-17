@@ -1,0 +1,2 @@
+prova,versione,tipo,giorni,sharpe_oltre_contanti,annuo_conto,discesa_max,giorni_in_guadagno,anno_2025,anno_2026,inizio,fine,spy_sharpe_oltre_contanti,spy_anno_2025,spy_anno_2026,spy_giorni,nota,giorni_con_posizione
+47,"M3|V-B (50 segnali, pesi 1995-2015, scala vol 10%, costo 0,30% al mese)",E,12,0.29913208026602933,0.06768698020686026,-0.041541810992437145,0.6666666666666666,0.06768698020686026,,2025-01-31,2025-12-31,1.164894892322782,0.1771905127643969,,0,scarto massimo dalla serie salvata sul 2016-2024: 9.8e-17; mesi 2025: 12; 2026: 0 (non esiste),12

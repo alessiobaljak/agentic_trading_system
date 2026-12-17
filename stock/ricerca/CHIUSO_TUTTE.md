@@ -88,3 +88,6 @@ il periodo chiuso). Stesso codice della prova, nessun ritocco. Periodo: dal 2 ge
 * La 021->039 fa Sharpe 2,62 nel 2025-2026 contro 0,33 nel 2016-2024: da far controllare al revisore prima di qualunque promozione.
 * I prezzi riscaricati oggi da Alpaca hanno un'altra base di aggiustamento: sul 2016-2024 le serie rifatte hanno correlazione 0,984-0,9996
   con quelle salvate.
+* Gruppo 1, 2, 46, 47, 76-85 finito: la 81 è aperta ma non calcolata (FRED non risponde), come 53 e 56; la 84 nel 2025-2026 ha 13 notti:
+  «non misurabile»; la 85 si ferma al 30 novembre 2026 (va bene così); 46 e 47 hanno solo il 2025 (il dato finisce a dicembre 2025);
+  la 76 si rifà dopo la correzione dei tipi.

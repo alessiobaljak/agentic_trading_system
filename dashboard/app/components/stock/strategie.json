@@ -394,16 +394,24 @@
     "2022": 103.0,
     "2023": 34.4,
     "2024": 3.5,
-    "2025": null,
-    "2026": null
+    "2025": 3.3,
+    "2026": 10.6
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "serie_v3_scritti · rendimento_netto (entrata giorno 2, uscita giorno 21, costi scritti)",
+    "sharpe": 0.26,
+    "annuo": 7.2,
+    "discesa": -14.9,
+    "giorni_guadagno": 50.6,
+    "fine": null,
+    "file": "stock/ricerca/prova_007/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 18141.44,
-    "profitto": 8141.44,
+    "finale": 20726.56,
+    "profitto": 10726.56,
     "dal": "2016",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -436,16 +444,24 @@
     "2022": -7.2,
     "2023": 3.6,
     "2024": -1.2,
-    "2025": null,
-    "2026": null
+    "2025": -1.4,
+    "2026": -2.1
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "rendimenti_3_ufficiale · netto (variante 3, uscita ufficiale)",
+    "sharpe": -1.79,
+    "annuo": -1.8,
+    "discesa": -5.8,
+    "giorni_guadagno": 38.3,
+    "fine": null,
+    "file": "stock/ricerca/prova_008/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 7364.03,
-    "profitto": -2635.97,
+    "finale": 7108.46,
+    "profitto": -2891.54,
     "dal": "2017",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -520,16 +536,24 @@
     "2022": 1.1,
     "2023": 5.7,
     "2024": 7.8,
-    "2025": null,
-    "2026": null
+    "2025": 3.8,
+    "2026": 7.0
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "serie_yahoo_2 · netto (K=3 con filtro SPY agitato)",
+    "sharpe": 0.24,
+    "annuo": 5.6,
+    "discesa": -6.2,
+    "giorni_guadagno": 47.5,
+    "fine": null,
+    "file": "stock/ricerca/prova_010/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 12178.61,
-    "profitto": 2178.61,
+    "finale": 13526.29,
+    "profitto": 3526.29,
     "dal": "2016",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -562,16 +586,24 @@
     "2022": 12.0,
     "2023": -3.6,
     "2024": -1.8,
-    "2025": null,
-    "2026": null
+    "2025": -5.8,
+    "2026": -22.6
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "serie_variante_2 · rendimento_netto (da 126 a 21 giorni)",
+    "sharpe": -2.17,
+    "annuo": -15.1,
+    "discesa": -28.5,
+    "giorni_guadagno": 46.5,
+    "fine": null,
+    "file": "stock/ricerca/prova_011/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 11253.37,
-    "profitto": 1253.37,
+    "finale": 8204.92,
+    "profitto": -1795.08,
     "dal": "2016",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -604,16 +636,24 @@
     "2022": 3.4,
     "2023": -10.3,
     "2024": 21.0,
-    "2025": null,
-    "2026": null
+    "2025": 13.8,
+    "2026": 32.4
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "serie_2 · meta (variante 2, meta' dei costi)",
+    "sharpe": 0.86,
+    "annuo": 23.6,
+    "discesa": -15.8,
+    "giorni_guadagno": 55.3,
+    "fine": null,
+    "file": "stock/ricerca/prova_012/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 13717.03,
-    "profitto": 3717.03,
+    "finale": 20667.61,
+    "profitto": 10667.61,
     "dal": "2016",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -650,16 +690,24 @@
     "2022": 12.1,
     "2023": 1.7,
     "2024": 19.6,
-    "2025": null,
-    "2026": null
+    "2025": 20.1,
+    "2026": 25.2
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "serie_1 · netto (1 C_posizioni, costi d'asta misurati 2016-2024)",
+    "sharpe": 1.04,
+    "annuo": 23.5,
+    "discesa": -10.7,
+    "giorni_guadagno": 58.4,
+    "fine": null,
+    "file": "stock/ricerca/prova_013/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 22368.02,
-    "profitto": 12368.02,
+    "finale": 33633.72,
+    "profitto": 23633.72,
     "dal": "2016",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -734,16 +782,24 @@
     "2022": 8.0,
     "2023": -1.1,
     "2024": 2.2,
-    "2025": null,
-    "2026": null
+    "2025": 1.4,
+    "2026": 2.0
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "rendimenti_variante_2 · netto (solo pagatori regolari, 2 anni)",
+    "sharpe": -0.38,
+    "annuo": 1.8,
+    "discesa": -7.1,
+    "giorni_guadagno": 46.9,
+    "fine": null,
+    "file": "stock/ricerca/prova_015/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 10670.96,
-    "profitto": 670.96,
+    "finale": 11036.76,
+    "profitto": 1036.76,
     "dal": "2018",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -930,16 +986,24 @@
     "2022": 2.4,
     "2023": 4.7,
     "2024": 6.0,
-    "2025": null,
-    "2026": null
+    "2025": -5.0,
+    "2026": 6.0
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "serie_nette · VWAP|singolo|soglia 0,75|rientro|contro|LIMITE",
+    "sharpe": -0.51,
+    "annuo": 0.4,
+    "discesa": -9.2,
+    "giorni_guadagno": 61.7,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_019/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 14193.37,
-    "profitto": 4193.37,
+    "finale": 14292.72,
+    "profitto": 4292.72,
     "dal": "2016",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -976,16 +1040,24 @@
     "2022": -0.6,
     "2023": 18.4,
     "2024": 11.6,
-    "2025": null,
-    "2026": null
+    "2025": 22.3,
+    "2026": 9.1
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "serie_nette · CAL|vigilia di festa|-5|+5|SPY|lungo",
+    "sharpe": 1.26,
+    "annuo": 16.1,
+    "discesa": -8.0,
+    "giorni_guadagno": 52.8,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_020/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 27951.14,
-    "profitto": 17951.14,
+    "finale": 37295.01,
+    "profitto": 27295.01,
     "dal": "2016",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -1022,16 +1094,24 @@
     "2022": 9.0,
     "2023": 19.1,
     "2024": 12.1,
-    "2025": null,
-    "2026": null
+    "2025": 31.1,
+    "2026": 31.8
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "021->039 · serie_nette · ASIMM|K=252|tenuta=21|quota=0.05|pari (costi misurati)",
+    "sharpe": 2.62,
+    "annuo": 32.6,
+    "discesa": -4.9,
+    "giorni_guadagno": 56.8,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_021/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 14639.14,
-    "profitto": 4639.14,
+    "finale": 25294.93,
+    "profitto": 15294.93,
     "dal": "2017",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -1064,16 +1144,24 @@
     "2022": 5.1,
     "2023": 11.5,
     "2024": 6.0,
-    "2025": null,
-    "2026": null
+    "2025": 4.1,
+    "2026": 2.3
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "serie_nette · RIACQUISTI||tenuta=63|quota=0.1|copertura=pari",
+    "sharpe": -0.01,
+    "annuo": 3.3,
+    "discesa": -12.0,
+    "giorni_guadagno": 46.9,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_022/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 18028.18,
-    "profitto": 8028.18,
+    "finale": 19198.98,
+    "profitto": 9198.98,
     "dal": "2016",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -1106,16 +1194,24 @@
     "2022": 5.5,
     "2023": 3.9,
     "2024": 2.5,
-    "2025": null,
-    "2026": null
+    "2025": 2.7,
+    "2026": 1.9
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "serie_nette · RIACQUISTI_PULITI|tenuta=63|quota=0.1|copertura=pari",
+    "sharpe": -0.09,
+    "annuo": 2.4,
+    "discesa": -13.3,
+    "giorni_guadagno": 44.9,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_023/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 14602.89,
-    "profitto": 4602.89,
+    "finale": 15282.11,
+    "profitto": 5282.11,
     "dal": "2016",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -1232,16 +1328,24 @@
     "2022": -5.9,
     "2023": 10.1,
     "2024": 9.4,
-    "2025": null,
-    "2026": null
+    "2025": 2.6,
+    "2026": 3.6
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "serie_nette · VENERDI|tenuta=63|lato=corto|contro=spy",
+    "sharpe": -0.53,
+    "annuo": 3.2,
+    "discesa": -2.3,
+    "giorni_guadagno": 43.5,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_026/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 12324.85,
-    "profitto": 2324.85,
+    "finale": 13100.53,
+    "profitto": 3100.53,
     "dal": "2016",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -1274,16 +1378,24 @@
     "2022": 2.0,
     "2023": 5.2,
     "2024": 5.1,
-    "2025": null,
-    "2026": null
+    "2025": 4.1,
+    "2026": 3.6
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "serie_nette · SC_13D|tenuta=5|lato=lungo|contro=spy",
+    "sharpe": null,
+    "annuo": 4.0,
+    "discesa": 0.0,
+    "giorni_guadagno": null,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_027/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 12004.41,
-    "profitto": 2004.41,
+    "finale": 12946.47,
+    "profitto": 2946.47,
     "dal": "2016",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -1366,16 +1478,24 @@
     "2022": 12.0,
     "2023": -5.9,
     "2024": -1.8,
-    "2025": null,
-    "2026": null
+    "2025": -7.2,
+    "2026": 9.1
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "serie_nette · b media dei segni | banda 20%",
+    "sharpe": -0.25,
+    "annuo": 0.6,
+    "discesa": -19.3,
+    "giorni_guadagno": 48.6,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_029/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 7354.25,
-    "profitto": -2645.75,
+    "finale": 7445.8,
+    "profitto": -2554.2,
     "dal": "2018",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -1529,16 +1649,24 @@
     "2022": 2.1,
     "2023": 6.6,
     "2024": 5.4,
-    "2025": null,
-    "2026": null
+    "2025": 6.5,
+    "2026": 2.4
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "B residuo|F=252|P=20|K=1.5|tutte",
+    "sharpe": 0.28,
+    "annuo": 4.6,
+    "discesa": -1.3,
+    "giorni_guadagno": 48.2,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_033/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 11639.35,
-    "profitto": 1639.35,
+    "finale": 12693.41,
+    "profitto": 2693.41,
     "dal": "2017",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -1725,16 +1853,24 @@
     "2022": -21.3,
     "2023": 11.1,
     "2024": 21.8,
-    "2025": null,
-    "2026": null
+    "2025": -20.7,
+    "2026": -12.5
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "1_di_serie",
+    "sharpe": -1.24,
+    "annuo": -17.2,
+    "discesa": -30.3,
+    "giorni_guadagno": 38.9,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_037/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 7135.31,
-    "profitto": -2864.69,
+    "finale": 4951.01,
+    "profitto": -5048.99,
     "dal": "2016",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -1767,16 +1903,24 @@
     "2022": -4.3,
     "2023": 13.0,
     "2024": 10.4,
-    "2025": null,
-    "2026": null
+    "2025": 17.5,
+    "2026": 17.4
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "5_oversold_bounce",
+    "sharpe": 0.99,
+    "annuo": 18.1,
+    "discesa": -8.3,
+    "giorni_guadagno": 51.3,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_038/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 10592.31,
-    "profitto": 592.31,
+    "finale": 14611.56,
+    "profitto": 4611.56,
     "dal": "2016",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -2261,16 +2405,24 @@
     "2022": 9.8,
     "2023": 21.2,
     "2024": 20.5,
-    "2025": null,
-    "2026": null
+    "2025": 12.8,
+    "2026": 3.7
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "7",
+    "sharpe": 0.49,
+    "annuo": 8.4,
+    "discesa": -8.1,
+    "giorni_guadagno": 50.6,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_049/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 16940.55,
-    "profitto": 6940.55,
+    "finale": 19815.97,
+    "profitto": 9815.97,
     "dal": "2016",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {
@@ -2303,16 +2455,24 @@
     "2022": -8.5,
     "2023": 13.6,
     "2024": 7.1,
-    "2025": null,
-    "2026": null
+    "2025": 25.4,
+    "2026": 0.4
    },
-   "chiuso": null,
+   "chiuso": {
+    "versione": "B3_VIX9D_sopra_VIX_fuori",
+    "sharpe": 0.74,
+    "annuo": 12.7,
+    "discesa": -11.9,
+    "giorni_guadagno": 53.9,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_050/risultati/chiuso_2025_2026.csv"
+   },
    "capitale": {
     "iniziale": 10000.0,
-    "finale": 24033.95,
-    "profitto": 14033.95,
+    "finale": 30259.12,
+    "profitto": 20259.12,
     "dal": "2016",
-    "al": "2024"
+    "al": "2026"
    }
   },
   {

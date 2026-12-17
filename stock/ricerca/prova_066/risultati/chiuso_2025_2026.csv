@@ -1,0 +1,2 @@
+prova,versione,tipo,sharpe_oltre_contanti,annuo_conto,discesa_max,giorni_in_guadagno,giorni_con_posizione,anno_2025,anno_2026,spy_sharpe_oltre_contanti,spy_anno_2025,spy_anno_2026,giorni,inizio,fine
+66,"V4 (salto 15%, tenuta 126 giorni, filtro largo)",C,0.3855446477824974,0.05310707110121404,-0.025087245026476412,0.5030800821355236,487,0.06855253120213178,0.03448060589151347,0.46338593076610585,0.1771905127643978,0.04234922498562943,488,2025-01-02,2026-12-11

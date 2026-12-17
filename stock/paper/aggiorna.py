@@ -1,15 +1,19 @@
-"""Paper a tavolino delle prove 60 e 61 (decisione del proprietario del 15 dicembre 2026: «60 e 61 paper»). Solo calcoli e file: nessun ordine.
+"""Paper a tavolino delle prove 60 e 61 (decisione del proprietario del 15 dicembre 2026: «60 e 61 paper») e della prova 35 (17 dicembre 2026:
+«la 35 mi raccomando in paper»). Solo calcoli e file: nessun ordine.
 
     python3 -m stock.paper.aggiorna      # rilanciabile ogni giorno (idempotente): aggiunge i giorni nuovi e riscrive STATO_PAPER.md
 
 Linee (ognuna parte da 100): 60-V1, 60-V5 (prova 60), 61-V1, 61-V2 (prova 61), SPY (base chiusura, confronto delle 61) e SPY-apertura (base
-apertura-apertura, confronto delle 60). Segnali, bande, costi e tempi sono quelli di REGOLE.md e VERIFICA.md delle due prove: le funzioni del
+apertura-apertura, confronto delle 60); 35-IBS-QQQ (prova 35, «A IBS | QQQ | soglia=0.1 | uscita=t+2») e QQQ (tenuto, suo
+confronto), dal 18/12/2026. Segnali, bande, costi e tempi sono quelli di REGOLE.md e VERIFICA.md delle due prove: le funzioni del
 segnale si importano da prova.py senza modificarle (P60.sigma, P60.decisioni, P60.quote; P61.fine_mese, P61.bersagli, P61.ordini, P61.limita);
 qui c'e' solo la contabilita' giornaliera, scritta come in P60.conto e P61.simula ma che comincia dal giorno di partenza.
 
 PERIODO CHIUSO (stock/VAULT.md): i prezzi dal 2025 si leggono SOLO per i segnali (finestre di 21-252 giorni) e le quote dalla decisione del
 15/12/2026 in avanti. E' VIETATO calcolare, stampare o salvare un rendimento di strategia per una data prima del 16/12/2026: lo impediscono
 `_guardia` (il motore rifiuta una partenza prima del 16/12/2026 se i dati passano il 31/12/2024) e `controlla_righe` (prima di scrivere).
+Per la 35 la data e' il 18/12/2026 (`_guardia_35`, `controlla_righe`): l'IBS usa solo la barra del giorno, quindi il motore riceve i prezzi
+solo dalla chiusura della decisione (17/12/2026) in avanti; P35.simula_ibs si importa da prova.py senza modificarlo.
 """
 from __future__ import annotations
 
@@ -28,6 +32,7 @@ import requests
 from stock.ricerca import vault
 from stock.ricerca.prova_060 import prova as P60
 from stock.ricerca.prova_061 import prova as P61
+from stock.ricerca.prova_035 import prova as P35
 
 QUI = Path(__file__).parent
 NOME_CSV, NOME_STATO = "paper_60_61.csv", "STATO_PAPER.md"
@@ -41,7 +46,12 @@ URL_YAHOO = "https://query1.finance.yahoo.com/v8/finance/chart/{s}"
 URL_FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={s}&cosd={d}"
 V60 = {"60-V1": 1, "60-V5": 5}
 V61 = {"61-V1": 1, "61-V2": 2}
-LINEE = list(V60) + list(V61) + ["SPY", "SPY-apertura"]
+V35 = {"35-IBS-QQQ": {"fondo": "QQQ", "soglia": 0.1, "U": 2}}   # la versione fissata in stock/ricerca/CHIUSO_TUTTE.md
+INIZIO_35 = pd.Timestamp("2026-12-18")              # primo giorno di borsa della 35 (ordine all'apertura)
+DECISIONE_35 = pd.Timestamp("2026-12-17")           # chiusura che decide la posizione di partenza della 35
+LINEE_60_61 = list(V60) + list(V61) + ["SPY", "SPY-apertura"]
+LINEE_35 = list(V35) + ["QQQ"]
+LINEE = LINEE_60_61 + LINEE_35
 SIMBOLI = ["SPY"] + list(P61.CLASSI)
 COLONNE = ["data", "linea", "tipo", "quota", "lordo", "costi", "rendimento_netto", "valore"]
 # Giorni di chiusura della borsa di New York (solo per sapere se l'ultimo giorno dei dati chiude la settimana o il mese)
@@ -59,10 +69,18 @@ def _guardia(inizio: pd.Timestamp, ultima: pd.Timestamp) -> None:
                                   "nel periodo chiuso nessun rendimento prima del 16/12/2026 (stock/VAULT.md)")
 
 
+def _guardia_35(decisione: pd.Timestamp, ultima: pd.Timestamp) -> None:
+    """Una decisione della 35 prima del 17/12/2026 si calcola solo su dati di sviluppo (fino al 31/12/2024: test di parita' con prova.py)."""
+    if decisione < DECISIONE_35 and pd.Timestamp(ultima) > vault.FINE_SVILUPPO:
+        raise vault.PeriodoChiuso(f"35: decisione {decisione.date()} prima del {DECISIONE_35.date()} con dati fino al {pd.Timestamp(ultima).date()}: "
+                                  f"nel periodo chiuso nessun rendimento prima del {INIZIO_35.date()} (stock/VAULT.md)")
+
+
 def controlla_righe(righe: list) -> None:
     for r in righe:
-        if pd.Timestamp(r["data"]) < INIZIO:
-            raise vault.PeriodoChiuso(f"riga {r['linea']} del {r['data']}: nessuna riga prima del {INIZIO.date()} (stock/VAULT.md)")
+        prima = INIZIO_35 if r["linea"] in LINEE_35 else INIZIO
+        if pd.Timestamp(r["data"]) < prima:
+            raise vault.PeriodoChiuso(f"riga {r['linea']} del {r['data']}: nessuna riga prima del {prima.date()} (stock/VAULT.md)")
 
 
 # ------------------------------------------------------------------ calendario
@@ -99,7 +117,7 @@ def _yahoo(s: str) -> pd.DataFrame:
     res = r.json()["chart"]["result"][0]
     q, adj = res["indicators"]["quote"][0], res["indicators"]["adjclose"][0]["adjclose"]
     ora = pd.to_datetime(res["timestamp"], unit="s", utc=True).tz_convert(res["meta"]["exchangeTimezoneName"]).tz_localize(None).normalize()
-    d = pd.DataFrame({"Open": q["open"], "Close": q["close"], "AdjClose": adj}, index=ora)
+    d = pd.DataFrame({"Open": q["open"], "High": q["high"], "Low": q["low"], "Close": q["close"], "AdjClose": adj}, index=ora)
     d.index.name = "Date"
     return d[~d.index.duplicated(keep="last")].sort_index()
 
@@ -123,7 +141,7 @@ def _fred(s: str) -> pd.Series:
 
 def scarica_tutto() -> dict:
     """Non salva niente su disco: i prezzi del periodo chiuso restano in memoria, solo per i segnali."""
-    return {**{s: _yahoo(s) for s in SIMBOLI}, "DFF": _fred("DFF"), "DTB3": _fred("DTB3")}
+    return {**{s: _yahoo(s) for s in SIMBOLI + ["QQQ"]}, "DFF": _fred("DFF"), "DTB3": _fred("DTB3")}
 
 
 def prepara(dati: dict, adesso: datetime) -> dict:
@@ -145,7 +163,13 @@ def prepara(dati: dict, adesso: datetime) -> dict:
             break
     spy = px["SPY"].reindex(idx)
     fondi = {s: px[s].reindex(idx) for s in P61.CLASSI}
-    return {"SPY": spy, "fondi": fondi, "DFF": dff, "DTB3": dtb3, "ultimo_chiuso": px["SPY"].index[-1]}
+    qqq = None
+    if "QQQ" in dati:                                    # la 35 non dipende dai tassi ne' dagli altri fondi: solo giorni chiusi e barre intere
+        qqq = dati["QQQ"][["Open", "High", "Low", "Close", "AdjClose"]].astype(float).dropna()
+        qqq = qqq[(qqq > 0).all(axis=1)]
+        qqq = qqq[giorni_chiusi(qqq.index, adesso)].copy()
+        qqq["AdjOpen"] = qqq["Open"] * qqq["AdjClose"] / qqq["Close"]
+    return {"SPY": spy, "fondi": fondi, "DFF": dff, "DTB3": dtb3, "ultimo_chiuso": px["SPY"].index[-1], "QQQ": qqq}
 
 
 # ------------------------------------------------------------------ prova 60
@@ -254,6 +278,68 @@ def linea_61(spy: pd.DataFrame, fondi: dict, dff: pd.Series, v: dict, decisione:
     return bers, od, pos, contr, df
 
 
+# ------------------------------------------------------------------ prova 35
+def linea_35(q: pd.DataFrame, v: dict, decisione: pd.Timestamp = DECISIONE_35):
+    """Contabilita' di P35.simula_ibs (importata, non modificata): IBS(t) < soglia -> comprato all'apertura di t+1, venduto alla chiusura di
+    t+U, 0,02% per lato; niente nuova entrata mentre si e' in posizione. Il motore riceve i prezzi solo dalla chiusura della decisione in avanti
+    (l'IBS usa solo la barra del giorno): righe di rendimento dal giorno dopo la decisione. Un'operazione la cui uscita cade dopo l'ultimo giorno
+    dei dati (simula_ibs la chiude all'ultimo giorno) non paga ancora il costo d'uscita: lo paghera' il giorno vero dell'uscita, cosi' una riga
+    scritta non cambia piu'. Ritorna (righe, ibs, posizione di domani)."""
+    if decisione not in q.index:
+        raise ValueError(f"35: manca la chiusura della decisione del {decisione.date()}")
+    _guardia_35(decisione, q.index[-1])
+    d = q.loc[q.index >= decisione]
+    r = P35.simula_ibs(d, v["soglia"], v["U"])
+    T = len(d)
+    costi = r["costi"].copy()
+    pos = pd.Series(0.0, index=d.index)
+    aperta = False
+    for o in r["operazioni"]:
+        pos.iloc[o["entrata"]:o["uscita"] + 1] = 1.0
+        if o["uscita"] == T - 1 and o["uscita"] - o["entrata"] + 1 < v["U"]:
+            costi.iloc[o["uscita"]] -= P35.LATO_FONDO
+            aperta = True
+    x = pd.Series(P35.ibs(d["High"].to_numpy(float), d["Low"].to_numpy(float), d["Close"].to_numpy(float)), index=d.index)
+    if aperta:
+        domani = "in posizione, uscita alla chiusura"
+    elif x.iloc[-1] < v["soglia"]:
+        domani = f"compra all'apertura, uscita alla chiusura di t+{v['U']}"
+    else:
+        domani = "fuori (liquidita')"
+    df = pd.DataFrame({"pos": pos, "lordo": r["senza_costi"], "costi": costi, "netto": r["senza_costi"] - costi})
+    assert df.iloc[0][["lordo", "costi"]].abs().sum() == 0      # il giorno della decisione non ha rendimento
+    return df.iloc[1:], x, domani
+
+
+def righe_35(m: dict) -> tuple[list, dict]:
+    q = m.get("QQQ")
+    if q is None or not len(q):
+        return [], {}
+    if DECISIONE_35 not in q.index:                       # solo l'IBS provvisorio, per lo stato
+        if q.index[-1] < DECISIONE_35:
+            x = P35.ibs(q["High"].to_numpy(float)[-1:], q["Low"].to_numpy(float)[-1:], q["Close"].to_numpy(float)[-1:])[0]
+            return [], {n: {"provvisoria": True, "data": q.index[-1], "ibs": x, "v": v} for n, v in V35.items()}
+        return [], {}
+    righe, info = [], {}
+    for nome, v in V35.items():
+        df, x, domani = linea_35(q, v)
+        info[nome] = {"provvisoria": False, "data": q.index[-1], "ibs": float(x.iloc[-1]), "v": v, "domani": domani}
+        p0 = 1.0 if float(x.loc[DECISIONE_35]) < v["soglia"] else 0.0
+        righe.append({"data": INIZIO_35.date(), "linea": nome, "tipo": "partenza", "quota": f"QQQ={p0:.4f}", "valore": 100.0})
+        for d, r in df.iterrows():
+            righe.append({"data": d.date(), "linea": nome, "tipo": "giorno", "quota": f"QQQ={r['pos']:.4f}", "lordo": r["lordo"], "costi": r["costi"], "netto": r["netto"]})
+    righe.append({"data": INIZIO_35.date(), "linea": "QQQ", "tipo": "partenza", "quota": "QQQ=1.0000", "valore": 100.0})
+    rid = q.index[q.index >= DECISIONE_35]
+    if len(rid) > 1:
+        sa, so = q["AdjClose"].reindex(rid), q["AdjOpen"].reindex(rid)
+        rc = (sa / sa.shift(1) - 1).iloc[1:]
+        rc.iloc[0] = sa.iloc[1] / so.iloc[1] - 1                # il primo giorno il QQQ si compra all'apertura
+        for d, x in rc.items():
+            righe.append({"data": d.date(), "linea": "QQQ", "tipo": "giorno", "quota": "QQQ=1.0000", "lordo": x, "costi": 0.0, "netto": x})
+    controlla_righe(righe)
+    return righe, info
+
+
 # ------------------------------------------------------------------ righe del file
 def _pos_testo(r: pd.Series) -> str:
     return "SPY=1.0000|" + "|".join(f"{c}={r[c]:+.4f}" for c in r.index)
@@ -353,13 +439,14 @@ def _prossima(d, prova: int) -> date:
 
 def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetime, n_nuove: int, avvisi: list) -> str:
     ultimo = m["SPY"].index[-1].date() if len(m["SPY"]) else None
-    L = [f"# Paper a tavolino delle prove 60 e 61 (aggiornato {adesso:%Y-%m-%d %H:%M} New York)", "",
-         f"Solo calcoli, nessun ordine. Quote decise alla chiusura del 15/12/2026, ordini all'apertura del 16/12/2026, ogni linea da 100. "
+    L = [f"# Paper a tavolino delle prove 60, 61 e 35 (aggiornato {adesso:%Y-%m-%d %H:%M} New York)", "",
+         f"Solo calcoli, nessun ordine. 60 e 61: quote decise alla chiusura del 15/12/2026, ordini all'apertura del 16/12/2026; 35: decisione alla "
+         f"chiusura del 17/12/2026, primo ordine all'apertura del 18/12/2026; ogni linea da 100. "
          f"Ultimo giorno chiuso usato: {ultimo}. Righe nuove in questo giro: {n_nuove}."]
     prov = DECISIONE_INIZIALE not in m["SPY"].index
     if prov:
         L.append(f"**In attesa**: la chiusura del 15/12/2026 non c'e' ancora; sotto le quote **provvisorie** calcolate sulla chiusura del {ultimo} (non scritte nel file).")
-    L += ["", "| Linea | Valore | Da inizio | SPY sulla stessa base | Differenza | Quota o posizioni ora |", "|---|---|---|---|---|---|"]
+    L += ["", "| Linea | Valore | Da inizio | Confronto sulla stessa base | Differenza | Quota o posizioni ora |", "|---|---|---|---|---|---|"]
     ult = {}
     for r in righe_file:
         ult[r["linea"]] = r
@@ -367,12 +454,13 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
         r = ult.get(n)
         if r is None:
             continue
-        base = "SPY-apertura" if n.startswith("60") else "SPY"
+        base = "SPY-apertura" if n.startswith("60") else ("QQQ" if n in LINEE_35 else "SPY")
         v, vb = float(r["valore"]), float(ult[base]["valore"]) if base in ult else float("nan")
-        conf = "" if n.startswith("SPY") else f"{vb - 100:+.2f}%"
-        diff = "" if n.startswith("SPY") else f"{(v - vb):+.2f} punti"
+        conf = "" if n in ("SPY", "SPY-apertura", "QQQ") else f"{base} {vb - 100:+.2f}%"
+        diff = "" if n in ("SPY", "SPY-apertura", "QQQ") else f"{(v - vb):+.2f} punti"
         L.append(f"| {n} | {v:.2f} | {v - 100:+.2f}% | {conf} | {diff} | {r['quota'].replace('|', ' ')} |")
-    L += ["", "Le 60 rendono da apertura ad apertura (confronto: SPY-apertura); le 61 da chiusura a chiusura (confronto: SPY).", "", "## Ultima decisione"]
+    L += ["", "Le 60 rendono da apertura ad apertura (confronto: SPY-apertura); le 61 da chiusura a chiusura (confronto: SPY); la 35 e' nel QQQ solo "
+          "nei giorni del segnale, liquidita' (zero) negli altri (confronto: QQQ tenuto, comprato all'apertura del 18/12).", "", "## Ultima decisione"]
     for n, v in V60.items():
         if n not in info:
             continue
@@ -388,7 +476,17 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
         d = od.index[-1]
         L.append(f"* {n}: {d.date()}: obiettivi " + ", ".join(f"{c} {b.loc[d, c]:+.3f}" for c in b.columns) + "; posizioni dopo la soglia "
                  + ", ".join(f"{c} {od.loc[d, c]:+.3f}" for c in od.columns) + f"; prossima decisione {_prossima(m['SPY'].index[-1], 61) if prov is False else DECISIONE_INIZIALE.date()}.")
-    L += ["", f"Periodo chiuso: nessuna riga prima del {INIZIO.date()} (controllo `controlla_righe`, righe nel file: {len(righe_file)})."]
+    for n in V35:
+        if n not in info:
+            continue
+        i = info[n]
+        if i["provvisoria"]:
+            L.append(f"* {n}: **in attesa** della chiusura del {DECISIONE_35.date()}; IBS provvisorio del {i['data'].date()}: {i['ibs']:.3f} "
+                     f"(soglia {i['v']['soglia']}; solo informazione, non scritto).")
+        else:
+            L.append(f"* {n}: {i['data'].date()}: IBS {i['ibs']:.3f} (soglia {i['v']['soglia']}); giorno di borsa dopo: {i['domani']}.")
+    L += ["", f"Periodo chiuso: nessuna riga prima del {INIZIO.date()} (60 e 61) e del {INIZIO_35.date()} (35 e QQQ) (controllo `controlla_righe`, "
+          f"righe nel file: {len(righe_file)})."]
     if avvisi:
         L.append(f"**Avviso**: {len(avvisi)} righe gia' scritte differiscono dal ricalcolo (restano come sono): {avvisi[0]}")
     testo = "\n".join(L[:30]) + "\n"
@@ -403,6 +501,8 @@ def aggiorna(dati: dict | None = None, cartella: Path = QUI, adesso: datetime | 
     righe, info = righe_nuove(m) if DECISIONE_INIZIALE in m["SPY"].index else ([], {})
     if DECISIONE_INIZIALE not in m["SPY"].index:          # solo quote provvisorie, per lo stato (nessun rendimento: i giorni sono prima del paper)
         info = _provvisorie(m)
+    r35, i35 = righe_35(m)
+    righe, info = righe + r35, {**info, **i35}
     n, avvisi = scrivi_nuove(cartella / NOME_CSV, righe)
     righe_file = leggi(cartella / NOME_CSV)
     controlla_righe(righe_file)

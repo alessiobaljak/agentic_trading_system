@@ -1,0 +1,2 @@
+prova,versione,tipo,sharpe_oltre_contanti,annuo_conto,discesa_max,giorni_in_guadagno,giorni_con_posizione,anno_2025,anno_2026,spy_sharpe_oltre_contanti,spy_anno_2025,spy_anno_2026,giorni,inizio,fine
+69,"V1 (put su TQQQ e SOXL nei giorni rossi, Black-Scholes)",C,0.20997801764104018,0.04701644480713152,-0.39472297633577935,0.6379746835443038,395,0.16297773775465152,-0.06012799176371009,0.46338593076610585,0.1771905127643978,0.04234922498562943,488,2025-01-02,2026-12-11
