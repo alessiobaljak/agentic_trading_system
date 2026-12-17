@@ -78,6 +78,11 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   Pomeriggio: prova 185 (F5 con la folla che paga) **no** all'esame, ma B batte F5 sugli stessi lunedì (+247% contro +208%, discesa −22%
   contro −27%; sugli stessi 3 anni F5 ha probabilità 0,50 e B 0,60): revisore e periodo chiuso per decisione del proprietario. Dati nuovi
   di Bitfinex (corti a margine e prestito in dollari): prove 234, 235, 236 **no**, famiglia chiusa.
+* **17 dicembre**: prove 237 e 238 (ritocchi di F5) no; 185 B sul periodo chiuso quasi uguale a F5 (misurata ogni lunedì); **239: F5 e
+  G11 metà e metà passa l'esame in vigore (0,84; F5 da sola 0,78), revisione PASS tecnico**, vantaggio concentrato nel 2021, nel paper dal 15
+  dicembre senza toccare il bot; 240 e 243 (4,4 milioni di combinazioni, per Sharpe e per guadagno) no: la migliore è caso (0,51 e 0,78);
+  241 no. Leva del giorno (08:17): **anticipare le grandi mosse delle monete** (prova 242, idea del proprietario, in calcolo) e lo scout sugli
+  eventi annunciati prima.
 
 ## La tabella, in ordine di guadagno atteso
 
