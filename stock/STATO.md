@@ -152,3 +152,8 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 ## Decisione del proprietario, 17 dicembre 2026: lo sconto resta
 * «Teniamo lo sconto»: nelle prove delle azioni la probabilità di non essere fortuna si conta con lo sconto per il numero di versioni provate (come in `REGOLE_COMUNI.md`). Vale per tutte le prove, quelle fatte e le prossime.
 * Effetto: la prova 88 (IEF negli ultimi 3 giorni del mese) resta bocciata (0,71 con lo sconto, soglia 0,80); il suo 2025-2026 non si apre. Le quattro promosse (13, 20, 50, 56) non cambiano.
+
+## Secondo conto demo (17 dicembre 2026, sera)
+* Il proprietario: «ne abbiamo già due, usa l'altro». Il secondo conto demo (chiavi nei segreti dell'ambiente cloud, mai nel repository) risponde anche per gli ordini: attivo, 100.000 $ in contanti, vendita allo scoperto abilitata, nessuna posizione (letto il 17/12 da `paper-api.alpaca.markets/v2/account`).
+* Limite trovato prima di costruire: sul demo di Alpaca gli ordini alle aste («cls») scadono o si eseguono in parte (visto il 14/12 con la regola sul VIX) e i prezzi sono simulati: il demo NON misura il costo vero delle aste della prova 13. Proposta al proprietario: usare il secondo demo per le promosse su ETF (20, 50, 56) e lasciare la 13 a tavolino con i costi più alti. In attesa della sua scelta; nessun ordine mandato.
+* Libreria di fonti del proprietario (1.499 righe, 17/12): non nel repository; lo scout la legge per scrivere le prove dalla 92.
