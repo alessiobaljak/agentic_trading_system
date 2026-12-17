@@ -1,0 +1,108 @@
+{
+ "commit": "9cf56e9",
+ "primo_lunedi": "2021-04-05",
+ "ultimo_lunedi": "2024-12-23",
+ "lunedi": 195,
+ "lettura_1_t0_pannello": "2020-01-01",
+ "primo_lunedi_giorno": 18722,
+ "monete_con_segnale_A": {
+  "min": 54,
+  "mediana": 100.0,
+  "max": 100
+ },
+ "settimane_saltate_A": [],
+ "monete_con_segnale_B": {
+  "min": 54,
+  "mediana": 100.0,
+  "max": 100
+ },
+ "settimane_saltate_B": [],
+ "universo": {
+  "min": 54,
+  "mediana": 100.0,
+  "max": 100
+ },
+ "correlazione_rango_media": {
+  "A_con_funding7_F5": 0.04279483169740774,
+  "A_con_livello_ln_volume_30": -0.1637148460428316,
+  "A_con_sigma30": 0.4312406957418261,
+  "A_con_196A": 0.45628203902071185,
+  "B_con_funding7_F5": -0.01737244819067206,
+  "B_con_livello_ln_volume_30": -0.006294344496105562,
+  "B_con_sigma30": 0.5327331583737039,
+  "B_con_196A": 0.6559804009790882,
+  "A_con_B": 0.5881651281974476
+ },
+ "monete_in_lista": {
+  "A": 56.0,
+  "B": 55.0,
+  "F5": 53.0,
+  "G1": 55.0
+ },
+ "quota_in_comune": {
+  "A_con_F5": {
+   "lunedi": 195,
+   "qualunque_lato": {
+    "media": 0.5359355695375951,
+    "mediana": 0.5370370370370371,
+    "max": 0.7,
+    "lunedi_sopra_60": 22
+   },
+   "stesso_lato": {
+    "media": 0.2845300931728028,
+    "mediana": 0.2826086956521739,
+    "max": 0.45098039215686275,
+    "lunedi_sopra_60": 0
+   }
+  },
+  "A_con_G1": {
+   "lunedi": 195,
+   "qualunque_lato": {
+    "media": 0.5619374805246756,
+    "mediana": 0.5666666666666667,
+    "max": 0.7368421052631579,
+    "lunedi_sopra_60": 59
+   },
+   "stesso_lato": {
+    "media": 0.30004929168579947,
+    "mediana": 0.29411764705882354,
+    "max": 0.4807692307692308,
+    "lunedi_sopra_60": 0
+   }
+  },
+  "B_con_F5": {
+   "lunedi": 195,
+   "qualunque_lato": {
+    "media": 0.5533059081344469,
+    "mediana": 0.5576923076923077,
+    "max": 0.7192982456140351,
+    "lunedi_sopra_60": 41
+   },
+   "stesso_lato": {
+    "media": 0.26988660111491647,
+    "mediana": 0.2631578947368421,
+    "max": 0.46153846153846156,
+    "lunedi_sopra_60": 0
+   }
+  },
+  "B_con_G1": {
+   "lunedi": 195,
+   "qualunque_lato": {
+    "media": 0.5783389820345597,
+    "mediana": 0.5833333333333334,
+    "max": 0.75,
+    "lunedi_sopra_60": 73
+   },
+   "stesso_lato": {
+    "media": 0.2858288696567257,
+    "mediana": 0.2777777777777778,
+    "max": 0.4727272727272727,
+    "lunedi_sopra_60": 0
+   }
+  }
+ },
+ "si_ferma": {
+  "A": [],
+  "B": []
+ }
+}
