@@ -1,0 +1,24 @@
+# Prova 90: balzi con e senza notizia (8-K veri), 2016-2024 (eseguita il 17 dicembre 2026)
+
+**Cosa può sbagliare:** (1) i titoli usciti dalla borsa mancano (CIK e vendibilità allo scoperto sono di oggi): i corti vedono solo i sopravvissuti; (2) l'ora di accettazione dell'8-K è quella del file SEC, non controllata deposito per deposito; (3) il 13,9% di azioni-giorno senza CIK o senza 8-K nell'anno prima non entra (3.472 balzi su 21.189 non classificabili); (4) la copertura SPY è all'apertura, la notte dopo le uscite resta non aggiornata; (5) 49 balzi oltre il 50% (possibili errori di dati o fusioni) restano dentro; (6) il prestito vero dei corti nei balzi può costare più del 2%.
+**Esito secondo l'esame scritto prima: NON promettente (nessuna delle 6 varianti passa).** Nessuna sentenza di credibilità: la dà il revisore.
+
+* Regole: `REGOLE.md` (congelate); letture: `VERIFICA.md`; codice: `prova.py` (nessun commit fatto, come da brief); test: `test_prova090_regole.py` (9 passati); registro: `varianti.csv` (6 righe, copia in `risultati/varianti.csv`). Dati: `risultati/controllo_dati.md` (95,3% delle azioni-giorno con CIK, 86,1% classificabili).
+* Scala di tempo: giorni di borsa, ordine all'apertura di t+1, uscita alla chiusura di t+5 (t+2 per la V5); conto da 9/2/2016 a 31/12/2024 (2.239 giorni); SPY tenuto: Sharpe 0,80, 13,5% l'anno oltre i contanti.
+
+| Var. | Sharpe oltre contanti | Annuo oltre contanti | Discesa | t robusto | Prob. con sconto N=9 / senza | Batte SPY senza / con sconto | Anni negativi | Operazioni | Beta |
+|---|---|---|---|---|---|---|---|---|---|
+| V1 senza notizia, contro | -0,01 | -0,7% | -32% | -0,03 | 0,17 / 0,49 | 0,00 / 0,00 | 2017 2019 2021 2022 2024 | 9.872 | 0,11 |
+| V2 con notizia, nel verso | 0,03 | 0,0% | -19% | 0,11 | 0,20 / 0,54 | 0,01 / 0,00 | 2018 2020 2022 2023 | 6.313 | -0,02 |
+| **V3 insieme (migliore)** | **0,13** | **0,5%** | **-13%** | **0,43** | **0,29 / 0,67** | **0,01 / 0,00** | **2017 2019 2022** | 15.592 | 0,05 |
+| V4 senza notizia, solo in giù | -0,20 | -1,7% | -27% | -0,64 | 0,06 / 0,26 | 0,00 / 0,00 | 7 anni su 9 | 5.222 | 0,08 |
+| V5 senza notizia, 2 giorni | -0,27 | -2,8% | -29% | -0,93 | 0,04 / 0,18 | 0,00 / 0,00 | 8 anni su 9 | 10.604 | 0,08 |
+| V6 controllo del filtro | -0,41 | -2,2% | -19% | -1,32 | 0,02 / 0,09 | 0,00 / 0,00 | 6 anni su 9 | 15.523 | 0,04 |
+
+Condizioni incrociate: la 3 sta sopra la 6 (0,13 contro -0,41: sì); la 1 sta sopra la 2 invertita (-0,01 contro -0,79, `controllo_V2_invertita.csv`: sì). Costo medio per giro: 0,062% del valore (titoli, due lati con tassa SEC); costo annuo sul conto 1,2-2,2%, prestito 0,3-0,6%. Lordo medio per operazione (titolo senza copertura): V1 +0,08%, V2 +0,12%, V4 +0,31%, V5 -0,04%.
+* Variante migliore V3: base 20/80 (80% SPY + 20% V3) Sharpe 0,80 e probabilità di battere lo SPY 0,50 (accanto, non giudica); 2016-2019 Sharpe 0,12, 2020-2024 0,14; anni 2018/2020/2022 oltre i contanti +4,0% / +5,6% / -4,5% (SPY -6,4 / +17,9 / -19,8); correlazione con SPY 0,18 (0,20 di beta nei giorni sotto -2%). Vicine: V1 e V2 da sole sono a zero (Sharpe -0,01 e 0,03), quindi la V3 non è un lato forte ma la media di due serie vicine allo zero; con costi della prova 30 la V3 scende a 0,01, con prestito 0% sale a 0,21: nessuna lettura la porta vicino alla soglia.
+* Misura dell'effetto (senza costi, apertura t+1 contro SPY, `effetto_dopo_il_balzo.csv`): senza notizia dopo balzo in giù +0,45% a 5 giorni e +0,63% a 10 (t 3,9 e 4,8); dopo balzo in su -0,20% a 5 e -0,35% a 10; con notizia dopo balzo in su +0,17% a 1 giorno e +0,25% a 10; con notizia in giù -0,31% a 10. Il verso di Chan c'è ma è piccolo (0,4-0,6 punti su 5-10 giorni) contro 0,12-0,2 punti di costi per giro e rumore; a 1-2 giorni (V5) il lato senza notizia in giù è negativo.
+* Anomalie: nessun errore di motore o di dati trovato; la copertura SPY pareggia le gambe (netto 0 dopo la copertura in ogni giorno); 49 balzi oltre il 50% non controllati uno per uno; V4 con prestito 3%/1% uguale alla regola (solo lungo, prestito solo sullo SPY).
+* Varianti non previste che proporrei (non eseguite): V1 sui soli balzi in giù con tenuta 10 giorni (l'effetto misurato cresce con i giorni); un filtro sulla dimensione del balzo (oltre il 10%) dove la liquidità conta di più.
+* Domande aperte: (a) lo sconto sulla probabilità di battere lo SPY: ho letto «con sconto» come soglia = Sharpe SPY + soglia di sconto N=9 (lettura mia, `VERIFICA.md` punto 14); (b) «la 2 invertita» calcolata come controllo fuori dalle 6 varianti; (c) classe «né con né senza» (solo 8-K escluso o NT) non si entra: confermare.
+* Letture scelte da me (elenco intero in `VERIFICA.md`, 19 punti): tre classi; società con 8-K nell'anno prima; peso con spazio libero per lato; quota metà (tetto 1,25%) per V3 e V6; vendibilità allo scoperto di oggi; inizio del conto il 9/2/2016; V6 inclusa nella V dello sconto.
