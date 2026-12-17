@@ -1,0 +1,26 @@
+# Prova 95: verifica delle regole (scritta PRIMA di ogni rendimento, 17 dicembre 2026)
+
+Regole: `REGOLE.md` (file senza modifiche non salvate, `git ls-files` lo conosce; non ho potuto leggere la storia di git: il controllo dell'area la blocca). Nessun rendimento di strategia calcolato prima di questo file: ho guardato solo intestazioni, date e conteggi dei file. Esito: la prova può partire con le letture sotto (sempre la più prudente).
+
+## Dati
+1. **I file di GLD e TIP partono dal 4 gennaio 2016, non dal 2015** (il nome dice 2015-01-01, ma la prima riga è 2016-01-04; anche il file lungo). Le regole chiedono «almeno 252 giorni di storia prima» e nominano solo quei file. Lettura: uso solo i file nominati (niente GLD di Yahoo, niente fonte nuova). Il primo ribilancio è quindi il primo fine mese con 252 rendimenti di tutte le classi (fine gennaio 2017, ordini il giorno dopo): **la serie parte da febbraio 2017**, 2016 non c'è, il 2017 ha 11 mesi. Tutte le varianti, lo SPY e i confronti usano lo stesso periodo. Da segnalare alla sessione principale.
+2. Rendimenti totali: Yahoo con `AdjClose` (apertura rettificata = Open × AdjClose/Close), Alpaca file `_all` (Close e Open già rettificati; TIP lo conferma: 79,71 contro 110,11 grezzo), SPY.csv `Adj Close` (apertura rettificata come sopra). Tutti tagliati con `vault.taglia` al 31/12/2024; i file `..._2026-12-12` non si aprono.
+3. Contanti: `contanti_giornalieri(indice)` (tasso del giorno prima / 252).
+
+## Ambiguità e come le chiudo
+4. **Ultimo giorno di borsa del mese** = ultima riga del mese nel calendario dello SPY. Il dicembre 2024 non genera ordini (sarebbero nel 2025).
+5. **Volatilità** = deviazione standard (ddof 1) dei rendimenti giornalieri chiusura-chiusura degli ultimi 63 giorni, compreso il giorno del segnale. Pesi V1, V3, V4, V5 = 1/vol, somma 1. V4 ha cinque classi (SPY, IEF, TIP, GLD, DBC), peso inverso alla volatilità anche per IEF e TIP.
+6. **V2, parità di rischio vera**: covarianza a 252 giorni, pesi positivi con contributi uguali al rischio (minimo di ½ w'Σw − (1/n) Σ log w, poi somma 1; classi SPY, TLT, GLD, DBC).
+7. **Leva L** = vol63 dello SPY / vol63 del portafoglio senza leva (la serie di w·r sugli ultimi 63 giorni, con i pesi nuovi, anche per la V2), tetto 3,0, minimo 0,5. V5: L = 1 (nessuna leva, tutto investito).
+8. **Esposizioni**: ogni classe ha esposizione L·w del patrimonio all'apertura del giorno dopo. Fra due ribilanci le quote non si toccano (deriva senza costi); L non si aggiorna a metà mese.
+9. **Costo della leva**: ogni giorno (L_oggi − 1) × (contanti del giorno + 0,5%/252), dove L_oggi è l'esposizione totale vera del giorno (con la deriva). Se l'esposizione è sotto 1 la parte non investita rende i contanti **senza** spread (prudente: nessun credito oltre i contanti).
+10. **Tempi**: ordine all'apertura del giorno dopo il segnale: la parte che resta guadagna chiusura-chiusura, la parte cambiata guadagna apertura-chiusura (la notte è quella della posizione vecchia). Costo = commissione 0,05% (a mercato, la più prudente) + scarto 0,01% SPY / 0,02% altre sul valore cambiato in dollari (acquisti e vendite); niente tassa SEC (le regole non la nominano). Il primo ingresso dai contanti si paga.
+11. **Serie «sul conto» (tipo C)**: rendimento del patrimonio con i contanti dentro; l'esame toglie i contanti con `contanti=`. Prima del primo ordine il patrimonio è in contanti e non conta.
+12. **V6 (a caso)**: ogni mese i pesi della V1 di quel mese sono permutati a caso fra le classi (stessa somma, stessi valori) e la leva è quella della V1 di quel mese; 1.000 estrazioni, `numpy.random.default_rng(7)`; si confronta lo Sharpe oltre i contanti della V1 con il 95° percentile (condizione). Non si giudica da sola.
+13. **Sconto**: `conto.sharpe_corretto` con V = Sharpe oltre i contanti delle V1-V5 (`v_simmetrica`, la V6 è fuori), giorni = min(efficaci, giorni). N = 9 (6 + le famiglie vicine 28, 40, 88), accanto N = 6 e N = 92 (le «tutte»: stessa convenzione di 88 e 91, numero della prova meno 3). **Batte lo SPY**: probabilità dell'esame (senza sconto) e, accanto, con sconto (soglia = Sharpe SPY + soglia di sconto N = 9), come la 91; la decisione sulla lettura resta alla sessione principale.
+14. **Esame**: t robusto ≥ 3, probabilità con sconto N = 9 ≥ 0,80, ogni anno solare positivo (oltre i contanti, 2017-2024), batte lo SPY con probabilità ≥ 0,80, V1 sopra il 95° percentile della V6. SPY tenuto = rendimento chiusura-chiusura AdjClose sugli stessi giorni.
+15. **Accanto, senza giudicare**: 60/40 (SPY 60% IEF 40%, ribilancio giornaliero, senza costi); «SPY con la stessa volatilità» = SPY moltiplicato per la costante (volatilità realizzata della V1 / volatilità dello SPY) sullo stesso periodo, con il costo della leva della regola 9 e senza costi di ordini; correlazione SPY-TLT per anno solare (2016 incluso solo per ciò che c'è: i giorni dal 5/1/2016); anni 2018, 2020, 2022 (il 2018 e il 2020 ci sono interi, il 2022 intero).
+16. **Registro**: `varianti.csv` con 6 righe in sola aggiunta (anche fallite), copia in `risultati/varianti.csv`; commit = HEAD con nota «codice non ancora committato».
+
+## Test (`test_prova095_regole.py`)
+Pesi del mese solo con dati fino alla chiusura del segnale (cambio i dati futuri: stessi pesi); la leva costa tasso + 0,5%/252; il seme del controllo è 7; nessun dato dal 2025.
