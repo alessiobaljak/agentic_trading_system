@@ -426,3 +426,11 @@ strategie capito?»: il lavoro va sulle strategie; il conto vero resta com'è (c
 Dopo il periodo chiuso della prova 185 (B +152,3% contro F5 +150,0%, discesa −16,4% contro −17,3%, quasi uguale), alla proposta di
 misurarla a parte ogni lunedì senza toccare il bot: «Misura B ogni lunedì». Regole della misura in `research/programma7/MIGLIORARE_F5.md`
 (sezione delle misure in avanti), dal 21 dicembre 2026; nessun ritocco; i numeri nel riepilogo del lunedì.
+
+## 17 dicembre 2026: F5 e G11 insieme, poi il paper
+
+Il proprietario, dopo il confronto di G11 con G1 e F5 dal 2021 (`research/programma7/confronto_g11/CONFRONTO.md`): «non accetto un no,
+DEVI TROVARE UN MODO [...] ci deve essere un modo per usare G11 solo quando serve»; poi «prova F5 e G11 insieme e poi paper». Prova 239
+(metà e metà, regola delle compagne; `research/programma7/DUECENTOTRENTANOVESIMA.md`); il paper si misura ogni giorno dalle equity di F5 e
+G11 del paper del bot, senza toccare il bot (`research/miglioramenti/misure_f5/f5_g11_paper.py`, nel giro delle 04:17); un conto del paper
+dedicato solo se lo chiede.
