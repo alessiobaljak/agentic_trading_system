@@ -175,12 +175,18 @@ def salva_mercato(ora: datetime, medi: dict | None = None, letto_medi: datetime 
         letto_medi = datetime.now(timezone.utc)
     ctx = th._get(th.INFO, {"type": "metaAndAssetCtxs"}, timeout=30)
     letto_ctx = datetime.now(timezone.utc)
+    try:                                          # 17 dicembre 2026: i nomi dei mercati «Outcome» (Sì/No), che spariscono alla scadenza
+        esiti = th._get(th.INFO, {"type": "outcomeMeta"}, timeout=30)   # (idea HP, bozze/idee_2026-12-17_giro2017.md)
+        letto_esiti = datetime.now(timezone.utc)
+    except Exception:                             # noqa: BLE001
+        esiti, letto_esiti = None, None
     if not medi and not ctx:
         log("[liquidazioni] mercato di Hyperliquid non letto")
         return False
     riga = {"ora": ora.strftime("%Y-%m-%d %H:%M"),
             "allMids_letto": letto_medi.strftime("%Y-%m-%d %H:%M:%S") if medi and letto_medi else None, "allMids": medi or None,
-            "metaAndAssetCtxs_letto": letto_ctx.strftime("%Y-%m-%d %H:%M:%S") if ctx else None, "metaAndAssetCtxs": ctx or None}
+            "metaAndAssetCtxs_letto": letto_ctx.strftime("%Y-%m-%d %H:%M:%S") if ctx else None, "metaAndAssetCtxs": ctx or None,
+            "outcomeMeta_letto": letto_esiti.strftime("%Y-%m-%d %H:%M:%S") if esiti and letto_esiti else None, "outcomeMeta": esiti or None}
     with gzip.open(ARCHIVIO / f"mercato_{ora.strftime('%Y-%m')}.jsonl.gz", "at", encoding="utf-8") as g:
         g.write(json.dumps(riga, separators=(",", ":")) + "\n")
     n = len(ctx[1]) if isinstance(ctx, list) and len(ctx) > 1 and isinstance(ctx[1], list) else 0
