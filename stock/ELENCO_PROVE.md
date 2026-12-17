@@ -105,13 +105,16 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 85 | Stare in borsa solo nella prima metà del mese | no | C, E (ma l'effetto c'è, anche nel 1993-2015) | peggio |
 | 86 | Più SPY nella prima metà del mese, meno nella seconda | no | E (2022 −25%) | non aperto |
 | 87 | Azioni che alzano o tagliano il dividendo | no | B | non aperto |
-| 88 | Titoli di Stato negli ultimi 3 giorni del mese | no | D (passa senza sconto; con lo sconto, confermato il 17/12, 0,71) | non aperto |
-| 89 | Lo SPY o il QQQ che esce dal suo movimento normale in giornata | no | E, A (2016 negativo; con costi un po' più alti perde) | non aperto |
+| 88 | Titoli di Stato negli ultimi 3 giorni del mese | no (promossa) | D (con lo sconto 0,71) | meglio della borsa (0,52 contro 0,46) |
+| 89 | Lo SPY o il QQQ che esce dal suo movimento normale in giornata | no | E, A (2016 negativo; con costi un po' più alti perde) | peggio (0,27) |
 | 90 | Balzi con o senza notizia ufficiale | no | A, E | non aperto |
-| 91 | Dopo i conti di una società, i colleghi del settore | no | E, D (Sharpe 0,76, ma 3 anni negativi) | non aperto |
+| 91 | Dopo i conti di una società, i colleghi del settore | no | E, D (Sharpe 0,76, ma 3 anni negativi) | peggio (0,33; 2026 −8,4%) |
 | 92 | Le azioni salite di più nell'anno, con la quota dosata | no | E, D | non aperto |
 | 93 | Azioni staccate dal loro gruppo che tornano in linea | no | B | non aperto |
 | 94 | Le grandi del settore anticipano le piccole | no | B | non aperto |
+| 95 | Parità di rischio fra azioni, titoli di Stato, oro e materie prime | no | E, D (2022 −24%) | non aperto |
+| 96 | Fuori dalla borsa quando la volatilità è alta (cambio di regime) | no (promossa) | D, E (t 2,90; 2022 −19%) | meglio della borsa (0,55 contro 0,46) |
+| 97 | Inversione in giornata fra azioni | in corso | mancano i dati, si scaricano | - |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
@@ -281,7 +284,7 @@ quindi la loro percentuale non è verificata. La 76 si rifà ora con i tipi gius
 ## Promosse al paper (regola del 17 dicembre)
 
 Regola scritta in `STATO.md` prima di vedere il 2025-2026: Sharpe oltre i contanti più alto dello SPY sia nel 2016-2024 (SPY 0,73) sia nel
-2025-2026 (SPY sugli stessi giorni della prova), e rendimento sul conto positivo in entrambi i periodi. Con i tipi corretti passano **quattro** (la 56 aggiunta il 17 dicembre, quando FRED è tornato):
+2025-2026 (SPY sugli stessi giorni della prova), e rendimento sul conto positivo in entrambi i periodi. Con i tipi corretti passano **sei** (la 56 aggiunta il 17 dicembre, quando FRED è tornato; la 88 e la 96 la sera del 17 dicembre):
 
 | # | Cosa | Sharpe 2016-24 (SPY 0,73) | Annuo 2016-24 | Sharpe 2025-26 (SPY) | 2025 | 2026 | Giorni con posizione (2016-24 / 2025-26) |
 |---|---|---|---|---|---|---|---|
@@ -289,8 +292,12 @@ Regola scritta in `STATO.md` prima di vedere il 2025-2026: Sharpe oltre i contan
 | 20 | SPY tenuto dai 5 giorni prima ai 5 dopo le feste (tipo C0) | 0,91 | +9,9% | 0,83 (0,46) | +17,5% | +5,3% | 801 / 176 |
 | 50 | SPY fuori quando il VIX a 9 giorni è sopra il VIX | 0,74 | +10,3% | 0,74 (0,46) | +25,4% | +0,4% | 1859 / 401 |
 | 56 | SPY fuori per 4 settimane dopo un salto dell'incertezza dai giornali | 0,74 | +12,3% | 0,61 (0,46) | +18,5% | +7,9% | 1981 / 460 |
+| 88 | IEF (titoli di Stato a 7-10 anni) negli ultimi 3 giorni di borsa del mese, contanti il resto (tipo E) | 1,00 | +4,4% | 0,52 (0,46) | +6,9% | +2,7% | circa 324 / 69 |
+| 96 | SPY fuori quando la volatilità dello SPY supera la sua soglia (versione senza modello della prova sul cambio di regime, tipo C0) | 0,91 | +12,4% | 0,55 (0,46) | +12,4% | +8,8% | 1741 / 437 |
 
-Da guardare prima di fidarsi (nessuna ha meno di 100 giorni con posizione):
+Da guardare prima di fidarsi (solo la 88 ha meno di 100 giorni con posizione nel 2025-2026):
+- **88**: non passa l'esame stretto per lo sconto (0,71); rende poco (+4,4% l'anno sul conto) e nel 2025-2026 ha solo 69 giorni in posizione: il risultato è fragile. Nel 2016-2024 era più debole dal 2021 (0,61).
+- **96**: t 2,90 (soglia 3), 2022 −19,3%; simile alla regola sul VIX e alla 56 (tutte tolgono lo SPY quando la borsa è agitata): aggiunge poco come strategia separata.
 - **13**: (corretto dal revisore) nel 2025-2026 non manca nessun giorno; i 227 giorni saltati sono del 2016. I costi sono quelli misurati sul 2016-2024; l'annuo sale da +10,5% a +23,5%. Gli anni del 2016-2024 oltre i contanti hanno il 2019 e il 2023 negativi.
 - **20**: passa solo con la lettura giusta C0; quella vecchia (E) gonfiava sia il 2016-2024 (1,13) sia il 2025-2026 (1,26).
 - **50**: sopra lo SPY di un soffio nel 2016-2024 (0,742 contro 0,734); il 2026 è +0,4%.
