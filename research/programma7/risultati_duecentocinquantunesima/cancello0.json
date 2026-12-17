@@ -1,0 +1,177 @@
+{
+ "commit": "b9ab87f",
+ "primo_lunedi_calendario": "2021-01-04",
+ "ultimo_lunedi": "2024-12-23",
+ "lunedi_calendario": 208,
+ "varianti": {
+  "A": {
+   "N": 180,
+   "q": 7,
+   "monete_con_segnale_nell_universo": {
+    "min": 27,
+    "mediana": 100.0,
+    "max": 100
+   },
+   "lunedi_con_posizioni": 208,
+   "lunedi_saltati": [],
+   "primo_lunedi_buono": "2021-01-04",
+   "monete_per_lato_mediana": {
+    "long": 23.0,
+    "short": 22.0
+   },
+   "quota_stesso_lato": {
+    "F5": {
+     "long": 0.28753479426631984,
+     "short": 0.25147740570043475
+    },
+    "G1": {
+     "long": 0.2915693120622682,
+     "short": 0.2677490366202465
+    }
+   },
+   "quota_in_comune_189": {
+    "F5": {
+     "lunedi": 208,
+     "qualunque_lato": {
+      "media": 0.5422345181040117,
+      "mediana": 0.5476190476190477,
+      "max": 0.9090909090909091,
+      "lunedi_sopra_60": 38
+     },
+     "stesso_lato": {
+      "media": 0.2700469088122042,
+      "mediana": 0.26726190476190476,
+      "max": 0.7272727272727273,
+      "lunedi_sopra_60": 1
+     }
+    },
+    "G1": {
+     "lunedi": 208,
+     "qualunque_lato": {
+      "media": 0.5628531590674555,
+      "mediana": 0.574468085106383,
+      "max": 0.7446808510638298,
+      "lunedi_sopra_60": 57
+     },
+     "stesso_lato": {
+      "media": 0.2802961893476162,
+      "mediana": 0.28708791208791207,
+      "max": 0.4666666666666667,
+      "lunedi_sopra_60": 0
+     }
+    }
+   },
+   "correlazione_rango": {
+    "punteggio_F5_e_G1": -0.011715589081423795,
+    "z_da_solo": -0.23956925224213027,
+    "rendimento_7": -0.1946787412431809,
+    "rendimento_30": -0.07042197184286526,
+    "ln_volume_30": -0.002232996514105595,
+    "volatilita_30": -0.021201501923286476
+   },
+   "stabilita_VR_lunedi_consecutivi": 0.9257370868798294,
+   "VR_contro_VR_dei_N_giorni_prima": 0.03376203618222511,
+   "VR_medio_per_anno": {
+    "2021": 0.895917759981748,
+    "2022": 0.9339856328688207,
+    "2023": 0.9187609290191725,
+    "2024": 1.0133066084949391
+   },
+   "quota_VR_sopra_1_per_anno": {
+    "2021": 0.23551502145922748,
+    "2022": 0.3377176015473888,
+    "2023": 0.28884615384615386,
+    "2024": 0.5028846153846154
+   },
+   "si_ferma": true,
+   "motivi": [
+    "VR contro VR dei 180 giorni prima +0.03 (serve sopra 0,15)"
+   ]
+  },
+  "B": {
+   "N": 270,
+   "q": 14,
+   "monete_con_segnale_nell_universo": {
+    "min": 24,
+    "mediana": 96.0,
+    "max": 100
+   },
+   "lunedi_con_posizioni": 208,
+   "lunedi_saltati": [],
+   "primo_lunedi_buono": "2021-01-04",
+   "monete_per_lato_mediana": {
+    "long": 23.0,
+    "short": 22.0
+   },
+   "quota_stesso_lato": {
+    "F5": {
+     "long": 0.2677080272388033,
+     "short": 0.23493771346959047
+    },
+    "G1": {
+     "long": 0.2748113597202199,
+     "short": 0.2516171067699431
+    }
+   },
+   "quota_in_comune_189": {
+    "F5": {
+     "lunedi": 208,
+     "qualunque_lato": {
+      "media": 0.5307545867367532,
+      "mediana": 0.5348837209302325,
+      "max": 0.8461538461538461,
+      "lunedi_sopra_60": 33
+     },
+     "stesso_lato": {
+      "media": 0.2518848969148849,
+      "mediana": 0.25,
+      "max": 0.6923076923076923,
+      "lunedi_sopra_60": 2
+     }
+    },
+    "G1": {
+     "lunedi": 208,
+     "qualunque_lato": {
+      "media": 0.5539342334556868,
+      "mediana": 0.5609756097560976,
+      "max": 0.7692307692307693,
+      "lunedi_sopra_60": 49
+     },
+     "stesso_lato": {
+      "media": 0.26363050945191074,
+      "mediana": 0.25834175935288173,
+      "max": 0.6153846153846154,
+      "lunedi_sopra_60": 1
+     }
+    }
+   },
+   "correlazione_rango": {
+    "punteggio_F5_e_G1": -0.02544225083675787,
+    "z_da_solo": -0.22831676930409345,
+    "rendimento_7": -0.13860257541562976,
+    "rendimento_30": -0.09448864005691501,
+    "ln_volume_30": -0.011901057264734633,
+    "volatilita_30": -0.025922848132539374
+   },
+   "stabilita_VR_lunedi_consecutivi": 0.9585607250590248,
+   "VR_contro_VR_dei_N_giorni_prima": 0.07125166090246367,
+   "VR_contro_VR_dei_180_giorni_prima_lettura_letterale_con_VR_180_q7": 0.03376203618222511,
+   "VR_medio_per_anno": {
+    "2021": 0.9546003758230245,
+    "2022": 0.8984137730008205,
+    "2023": 0.8977731767934107,
+    "2024": 1.0150016924070195
+   },
+   "quota_VR_sopra_1_per_anno": {
+    "2021": 0.3728661275831087,
+    "2022": 0.25069197311190194,
+    "2023": 0.275759968416897,
+    "2024": 0.45305305305305305
+   },
+   "si_ferma": true,
+   "motivi": [
+    "VR contro VR dei 270 giorni prima +0.07 (serve sopra 0,15)"
+   ]
+  }
+ }
+}

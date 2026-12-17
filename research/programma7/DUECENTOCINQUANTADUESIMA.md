@@ -86,3 +86,13 @@ numeri del cancello 0; A schermo al massimo 20 righe. Nessun dato dopo il 31 dic
 Regole di strategy-scout (libreria del proprietario del 17 dicembre, LIB-0507, Kakushadze 2016, «101 Formulaic Alphas»; strategy-scout), committate dalla sessione principale prima di ogni calcolo (bozza: `bozze/regole_alpha101_famiglia_2026-12-17.md`).
 F5 di confronto: dal suo motore sugli stessi giorni, o `programma6/risultati_controllo_parita/settimane_F5.csv.gz`; mai
 `programma6/risultati_ventiquattresima/settimane_F5.csv.gz` (voce P44 del backlog). Solo il periodo di sviluppo (`research/VAULT.md`).
+
+## Chiuso prima del calcolo (17 dicembre 2026, sessione principale, dopo la verifica e prima di ogni rendimento)
+* **Il testo delle formule**: l'articolo pubblico arXiv 1601.00991 (pdf scaricato dalla sessione principale il 17 dicembre, sha256 che
+  comincia per `1f9c21afe32dcb3e`), appendice A, trascritto in testo con `pdftotext -layout` **fuori dal repository**. L'articolo dice che
+  le formule dell'appendice A restano di WorldQuant LLC, con i diritti: per questo né il testo né il codice che le traduce entrano nel
+  repository pubblico. Il codice delle formule sta in `research/data/alpha101/` (fuori da git); il programma della prova lo importa se c'è e
+  scrive l'impronta del file; nel repository restano solo i risultati e il resto del programma.
+* **Nessuna formula usa i dati del giorno stesso**: tutte si calcolano con i dati chiusi fino al giorno prima e si eseguono il giorno dopo
+  (le quattro dell'articolo «delay-0», 42, 48, 53 e 54, diventano «delay-1» come le altre; la 48 è comunque esclusa).
+* Il volume in dollari medio `adv{d}` è il volume in dollari del pannello; `vwap` = (alto + basso + chiusura) / 3, come già scritto.

@@ -1,0 +1,28 @@
+{
+ "commit": "59aa13b",
+ "primo_valido": 18351,
+ "primo_operativo": 18897,
+ "settimane_operative": 170,
+ "cancello0": {
+  "A": {
+   "quota_acquisto": 0.8058823529411765,
+   "corr_F5": -0.17570319914506863,
+   "corr_G1": -0.15189929756569684,
+   "coincide_media100_k_1": 0.7411764705882353,
+   "coincide_media100_k_7": 0.6941176470588235,
+   "coincide_solo_prezzo": 0.7,
+   "ferma": []
+  },
+  "B": {
+   "quota_acquisto": 0.9823529411764705,
+   "corr_F5": -0.13712872688697778,
+   "corr_G1": -0.2109911810197007,
+   "coincide_media100_k_1": 0.5647058823529412,
+   "coincide_media100_k_7": 0.5823529411764706,
+   "coincide_solo_prezzo": 0.9823529411764705,
+   "ferma": [
+    "quota in acquisto fuori da 10-90%"
+   ]
+  }
+ }
+}

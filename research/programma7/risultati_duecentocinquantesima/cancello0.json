@@ -1,0 +1,63 @@
+{
+ "A": {
+  "settimane": 208,
+  "settimane_con_posizioni": 208,
+  "settimane_saltate_meno_di_20": [],
+  "settimane_senza_posizioni": 0,
+  "monete_con_segnale_mediana": 100.0,
+  "monete_per_lato_medie": {
+   "long": 25.89423076923077,
+   "short": 24.548076923076923
+  },
+  "quota_stesso_lato_G1": {
+   "long": 0.25120955293382136,
+   "short": 0.2547264971420188
+  },
+  "quota_stesso_lato_F5": {
+   "long": 0.24943007120897467,
+   "short": 0.23436439974413126
+  },
+  "corr_rango_x_punteggio_F5": -0.06836716515369912,
+  "corr_rango_x_punteggio_G1": -0.06836716515369912,
+  "corr_rango_x_rend30": -0.8155100294471016,
+  "corr_rango_x_meno_MAX_prova66": 0.25100625804985993,
+  "corr_rango_x_meno_asimmetria": 0.38010062222498964,
+  "corr_rango_x_meno_volatilita30": 0.06492606315287666,
+  "corr_rango_x_ln_volume30": -0.21228740075229616,
+  "si_ferma": true,
+  "motivi": [
+   "\u00e8 il rendimento a 30 giorni: correlazione -0.82 sopra 0,70"
+  ]
+ },
+ "B": {
+  "settimane": 208,
+  "settimane_con_posizioni": 208,
+  "settimane_saltate_meno_di_20": [],
+  "settimane_senza_posizioni": 0,
+  "monete_con_segnale_mediana": 100.0,
+  "monete_per_lato_medie": {
+   "long": 25.346153846153847,
+   "short": 24.754807692307693
+  },
+  "quota_stesso_lato_G1": {
+   "long": 0.2683522762285434,
+   "short": 0.24506774814470902
+  },
+  "quota_stesso_lato_F5": {
+   "long": 0.2653365210491663,
+   "short": 0.22746318161150297
+  },
+  "corr_rango_x_punteggio_F5": -0.0564589370477446,
+  "corr_rango_x_punteggio_G1": -0.0564589370477446,
+  "corr_rango_x_rend30": -0.7985068272386392,
+  "corr_rango_x_meno_MAX_prova66": 0.016134586887865617,
+  "corr_rango_x_meno_asimmetria": 0.0947566368270494,
+  "corr_rango_x_meno_volatilita30": -0.11140764055708029,
+  "corr_rango_x_ln_volume30": -0.139836235084367,
+  "si_ferma": true,
+  "motivi": [
+   "\u00e8 il rendimento a 30 giorni: correlazione -0.80 sopra 0,70"
+  ]
+ },
+ "corr_rango_A_B": 0.8451909813574228
+}
