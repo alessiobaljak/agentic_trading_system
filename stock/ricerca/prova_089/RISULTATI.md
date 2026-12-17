@@ -1,0 +1,17 @@
+# Prova 89: rottura dell'area di rumore (SPY, QQQ), 1/2/2016 - 31/12/2024 (17 dicembre 2026)
+**Cosa può sbagliare:** uscita 15:59 = chiusura della barra, non l'asta delle 16:00; lettura dello stop (max fra banda e VWAP) è nostra, non dell'articolo; prezzi aggiustati per dividendi (apertura contro chiusura di ieri); costo 0,01% per lato è basso (a 0,03% la 1 perde); letture scelte in `VERIFICA.md` (16 voci).
+**Esito (esame scritto prima): nessuna variante promettente.** 6 varianti registrate in `varianti.csv` (copia in `risultati/`); nessuna fallita; seme 7; codice non ancora committato.
+| Var. | Operaz. | Sharpe oltre contanti | Annuo oltre (composto) | Discesa | t robusto | Prob. con sconto N=11 (N=6 / N=88) | Batte lo SPY senza / con sconto | Anni negativi |
+|---|---|---|---|---|---|---|---|---|
+| 1 SPY L/C stop | 1344 | 0,38 | 2,0% | -9% | 1,38 | 0,29 (0,42 / 0,07) | 0,01 / 0,00 | 2016, 2017, 2019 |
+| 2 QQQ | 1317 | 0,93 | 6,7% | -6% | 3,24 | 0,88 (0,94 / 0,59) | 0,31 / 0,01 | 2016 |
+| 3 SPY senza stop | 1344 | 0,11 | 0,6% | -19% | 0,33 | 0,09 | 0,00 / 0,00 | 2016, 2017, 2019, 2024 |
+| 4 SPY solo lungo | 746 | 0,36 | 1,2% | -5% | 1,37 | 0,26 | 0,00 / 0,00 | 2017, 2020 |
+| 5 contrario | 1344 | -1,58 | -8,6% | -56% | -5,72 | 0,00 | confronto | tutti |
+| 6 caso (1000) | | mediana -0,59, 95° perc. -0,08 | | | | la 1 (0,38) sta sopra il 99,8% | | |
+SPY tenuto: Sharpe oltre i contanti 1,04, 17,5% l'anno, discesa -25%. Senza sconto (N=1) la 1 ha probabilità 0,92 di non essere fortuna ma 0,01 di battere lo SPY.
+**Variante migliore: la 2 (QQQ)**, ma cade su 2016 (-1,5 punti, da febbraio) e non batte lo SPY (0,31 senza sconto); la stessa regola sullo SPY (la 1) ha solo 0,38: il risultato dipende dal titolo, non è robusto fra le varianti vicine. La 1 supera il controllo a caso (95° perc. -0,08) ma costo e Sharpe bassi la bocciano.
+**Accanto (senza giudicare), variante 1:** posizione in 1344 giorni su 2220 (60%; 720 lunghe, 624 corte; 139-160 l'anno); lordo medio 3,6 punti base contro costo 2,2 (rapporto 1,6, sotto il doppio richiesto; la 2: 6,7 contro 2,2 = 3,0); stop usato in 981 operazioni. Correlazione con lo SPY -0,03, beta -0,01; nei 74 giorni con SPY sotto -2% correlazione -0,17 e media +50 punti base (68 con posizione). Anni 2018 / 2020 / 2022 (oltre i contanti, composto): 1: +4,9% / +1,9% / +9,5%; SPY: -5,4% / +65,5% / -19,8%. 2016-2019 Sharpe -0,09; 2020-2024 0,66. Gamba lunga da sola Sharpe 0,43 (lordo 4,1 punti base), corta 0,13 (3,0). Con 0,03% per lato: Sharpe -0,71; con 0,03% e ordine un minuto dopo: -0,81. Compagna 80% SPY + 20% variante: nessuna variante migliora insieme Sharpe, rendimento e discesa (la 2: Sharpe 1,16 contro 1,06 dello SPY, ma non su tutto).
+**Dati:** SPY 2242 giorni interi su 2264 (22 scartati, 4 senza chiusura di ieri), QQQ 2241 (23, 7); serie di 2220 e 2216 giorni (`risultati/controllo_dati.md`). Nessuna anomalia di motore o dati; nessun dato dal 2025 letto. File: `prova.py`, `test_prova089_regole.py` (11 test passati), `risultati/` (varianti.json, operazioni_V1.csv, rendimenti_giornalieri.csv, controllo_a_caso.csv).
+**Varianti non previste che proporrei (non eseguite):** nessuna.
+**Domande aperte:** (1) la lettura «oltre 10 minuti mancanti alle ore di controllo» e l'esclusione per una barra di ordine mancante (voce 1) va bene? (2) «con sconto» per il confronto con lo SPY: soglia = Sharpe SPY + soglia di sconto N=11 (voce 11), da confermare; (3) per la 2 (QQQ) il confronto con il controllo a caso non è scritto, solo per la 1.
