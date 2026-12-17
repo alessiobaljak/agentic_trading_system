@@ -1,0 +1,81 @@
+{
+ "A": {
+  "giorni_decisione": 1456,
+  "giorni_con_posizioni": 1381,
+  "giorni_senza_segnale_sufficiente": 75,
+  "monete_con_segnale_mediana": 100.0,
+  "monete_per_lato_medie": {
+   "long": 24.70818247646633,
+   "short": 25.221578566256337
+  },
+  "quota_stesso_lato_G1": {
+   "long": 0.3271996235369729,
+   "short": 0.3025112453403634
+  },
+  "quota_stesso_lato_F5": {
+   "long": 0.30630167375342,
+   "short": 0.2843737983616098
+  },
+  "corr_rango_x_punteggio_F5": 0.055301077140345316,
+  "corr_rango_x_rend7": 0.6314879301419317,
+  "corr_rango_x_rend28": 0.27087314028470755,
+  "corr_rango_x_momento_3_settimane_prova49": 0.3234936277756676,
+  "corr_rango_x_inversione_1_settimana_prova192": -0.6314879301419317,
+  "si_ferma": true,
+  "motivi": [
+   "correlazione con il rendimento a 7 o 28 giorni sopra 0,6"
+  ]
+ },
+ "B": {
+  "giorni_decisione": 208,
+  "giorni_con_posizioni": 208,
+  "giorni_senza_segnale_sufficiente": 0,
+  "monete_con_segnale_mediana": 100.0,
+  "monete_per_lato_medie": {
+   "long": 24.322115384615383,
+   "short": 25.365384615384617
+  },
+  "quota_stesso_lato_G1": {
+   "long": 0.3236714914173717,
+   "short": 0.31248233312917767
+  },
+  "quota_stesso_lato_F5": {
+   "long": 0.3202465542175421,
+   "short": 0.29363289425782335
+  },
+  "corr_rango_x_punteggio_F5": 0.07018552767245546,
+  "corr_rango_x_rend7": 0.23869248046572802,
+  "corr_rango_x_rend28": 0.5764886199505498,
+  "corr_rango_x_momento_3_settimane_prova49": 0.46374358291177065,
+  "corr_rango_x_inversione_1_settimana_prova192": -0.238692480465728,
+  "si_ferma": false,
+  "motivi": []
+ },
+ "C": {
+  "giorni_decisione": 208,
+  "giorni_con_posizioni": 208,
+  "giorni_senza_segnale_sufficiente": 0,
+  "monete_con_segnale_mediana": 100.0,
+  "monete_per_lato_medie": {
+   "long": 13.158653846153847,
+   "short": 15.163461538461538
+  },
+  "quota_stesso_lato_G1": {
+   "long": 0.3740906248072406,
+   "short": 0.2872886227874989
+  },
+  "quota_stesso_lato_F5": {
+   "long": 0.3542635212678525,
+   "short": 0.28105781728960255
+  },
+  "corr_rango_x_punteggio_F5": 0.04192190279166048,
+  "corr_rango_x_rend7": 1.0,
+  "corr_rango_x_rend28": 0.37867657325307913,
+  "corr_rango_x_momento_3_settimane_prova49": 0.45220654352784656,
+  "corr_rango_x_inversione_1_settimana_prova192": -1.0,
+  "si_ferma": true,
+  "motivi": [
+   "quota stesso lato sopra 35%"
+  ]
+ }
+}
