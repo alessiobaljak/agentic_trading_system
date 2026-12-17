@@ -1,14 +1,15 @@
-# Paper a tavolino delle prove 60, 61, 35, 20, 50, 56 e 13
+# Paper a tavolino delle prove 60, 61, 35, 20, 50, 56, 13, 88 e 96
 
 Decisione del proprietario del 15 dicembre 2026: «60 e 61 paper». Qui si seguono in avanti, giorno per giorno, le due prove **solo con calcoli
 e file**: nessun ordine, nessun conto, niente di `stock/servizio/`. Decisione del 17 dicembre 2026: «la 35 mi raccomando in paper»: si aggiunge
 la prova 35 nella versione fissata in `stock/ricerca/CHIUSO_TUTTE.md`, «A IBS | QQQ | soglia=0.1 | uscita=t+2». Lo stesso giorno, con la regola di
 promozione di `stock/STATO.md` (sezione «Promosse al paper» di `stock/ELENCO_PROVE.md`), entrano la **20** e la **50**, con lo SPY tenuto accanto;
 poi, con la stessa regola, la **56** (versione V4 «DZ4 sopra 1 fuori»), dal 18/12/2026, e la **13** (la notte fra azioni, variante 1), dal
-18/12/2026, con tre serie di costo.
+18/12/2026, con tre serie di costo. Ancora con la stessa regola (17 dicembre), dal 18/12/2026: la **88** (variante 3, l'IEF negli ultimi 3
+giorni di borsa del mese) e la **96** (variante 4, SPY fuori quando la volatilità supera la soglia, senza modello).
 
 ## Cosa segue
-Quattordici linee, ognuna parte da 100:
+Sedici linee, ognuna parte da 100:
 
 | Linea | Cosa | Base del rendimento |
 |---|---|---|
@@ -26,6 +27,8 @@ Quattordici linee, ognuna parte da 100:
 | 13-notte | prova 13, variante 1: ogni sera 50 azioni lunghe e 50 corte in pari (0,5 + 0,5 del capitale) fra le 500 dell'universo, comprate e vendute all'asta di chiusura e chiuse all'asta d'apertura del giorno dopo; costi d'asta misurati nella prova | chiusura-apertura (la notte) |
 | 13-notte+1pb | la stessa, con 1 punto base in più per lato (ogni asta, ogni titolo) | chiusura-apertura |
 | 13-notte+2pb | la stessa, con 2 punti base in più per lato | chiusura-apertura |
+| 88-IEF-fine-mese | prova 88, variante 3: IEF comprato alla chiusura di T−3 (3 giorni di borsa prima dell'ultimo del mese) e venduto alla chiusura di T0 (l'ultimo giorno di borsa del mese); contanti (DTB3) il resto del tempo | chiusura-chiusura, sul conto |
+| 96-volatilità | prova 96, variante 4: l'ultimo giorno di borsa del mese, dopo la chiusura, SPY al 100% se la volatilità a 21 giorni dello SPY è sotto l'80° percentile dei 1.000 giorni prima, contanti (DTB3) se è sopra (il cambio solo se due giorni di fila dicono lo stesso); ordine all'apertura del giorno dopo | notte con il peso vecchio, giorno con il nuovo, sul conto |
 
 ## Da quando e con quali regole
 * Le quote di partenza si decidono alla **chiusura del 15/12/2026** e gli ordini vanno all'**apertura del 16/12/2026**, il primo giorno di
@@ -137,17 +140,49 @@ Quattordici linee, ognuna parte da 100:
   esecuzioni mancate (ordini d'asta non eseguiti, titoli non prestabili per il corto). Il paper usa i costi stimati sul 2016-2024 e suppone
   tutte le esecuzioni al prezzo d'asta: solo un conto demo con ordini d'asta veri lo può dire.
 
+## Le prove 88 e 96 (dal 18/12/2026)
+* Versioni fissate in `stock/ricerca/prova_088/chiuso_2025_2026.py` (V3) e `stock/ricerca/prova_096/chiuso_2025_2026.py` (V4); regole in
+  `REGOLE.md` e `VERIFICA.md` delle due cartelle. Funzioni importate senza modifiche: per la 88 `finestre`, `posizione`, `simula`, `LATO`, `SEC`;
+  per la 96 `segnale_soglia`, `PESO`, `posizioni`, `aggiorna`, `serie_conto`, `COMM`, `SCARTO` (l'import di `prova_096` spegne gli avvisi di
+  Python: qui lo si fa dentro `warnings.catch_warnings()`, così il resto non cambia). Qui solo la contabilità dal giorno di partenza.
+* **Contanti dentro, come nelle prove**: le due serie sono «sul conto» (fuori dal fondo la linea rende il DTB3 del giorno di borsa prima /
+  252, stessa formula di `stock/ricerca/contanti.py`, `contanti_88_96`), non zero come la 20, la 50 e la 56. Un giorno si scrive solo quando
+  FRED ha pubblicato il DTB3 fino all'ultimo giorno feriale prima; finché manca, quel giorno e i seguenti aspettano il giro dopo.
+* **88, quando decide e quando entra**: prima decisione alla chiusura di **venerdì 18/12/2026** (partenza 100, `IEF=0.0000`: quel giorno non è
+  T−3). Il calendario è quello pubblicato della borsa (`FESTIVI`), quindi T0 e T−3 si sanno prima: compra all'**asta di chiusura di T−3**,
+  vende all'**asta di chiusura di T0**; il costo (0,01% per lato, più la tassa SEC sulla vendita) sta nella riga del giorno dell'ordine; fuori
+  dalla finestra i contanti. Prima riga di rendimento lunedì 21/12. **Dicembre 2026**: nella lettura del periodo chiuso (dati fino all'11/12)
+  il mese non era finito e non era un evento; qui è la **prima finestra** (entrata alla chiusura del 28/12, uscita alla chiusura del 31/12),
+  tutta dopo la partenza: nessun giorno contato due volte. Senza calendario futuro (solo nel test di parità) una finestra che finisce
+  sull'ultimo giorno dei dati vale solo se quel giorno chiude il mese, come nella lettura del periodo chiuso.
+* **96, quando decide e quando entra**: la prova decide l'ultimo giorno di borsa di ogni mese, dopo la chiusura. Lettura mia (dichiarata): come
+  per le 60 e le 61, la **prima decisione è la chiusura del 18/12/2026** (partendo dai contanti, come la prova parte dai contanti il
+  31/12/2015), poi l'ultimo giorno di borsa di ogni mese; ordine all'**apertura del giorno di borsa dopo** (lunedì 21/12 la prima); la notte
+  rende con il peso vecchio, il giorno con il nuovo; costo 0,05% + scarto 0,01% sullo SPY solo quando il peso cambia. Servono 1.021 giorni di
+  SPY prima della decisione: lo SPY per la 96 si scarica da Yahoo dal 2022, solo per la soglia, in memoria.
+* **Dati usati prima che fossero noti**: nessuno trovato. 88: T0 e T−3 vengono dal calendario della borsa, pubblicato in anticipo (nella prova si
+  leggono dalle righe dei dati, che sono gli stessi giorni); il tasso è quello del giorno prima. 96: il segnale usa la chiusura di T0 e l'ordine è
+  all'apertura dopo; l'apertura corretta è Open × AdjClose / Close dello stesso giorno. Unico limite: i due ordini della 88 sono all'asta di
+  chiusura con il prezzo di chiusura, come nella prova (dal vivo l'ordine va mandato qualche minuto prima, ma la decisione non dipende dal prezzo).
+* Se Yahoo non dà l'IEF o lo SPY lungo, la 88 e la 96 saltano il giro (le altre linee no). Nessuna riga prima del 18/12/2026 (`_guardia_88_96`
+  rifiuta una prima decisione prima del 18/12/2026 se i dati passano il 31/12/2024; `controlla_righe`).
+* Parità (`test_paper_88_96.py`): sui dati di sviluppo (2016-2024), con la prima decisione al 31/12/2015, le righe nette sono uguali a
+  `prova_088/risultati/rendimenti_giornalieri.csv` (colonna `V3_sul_conto`) e a `prova_096/risultati/rendimenti_giornalieri.csv` (colonna `V4`)
+  entro 1e-10 (scarto massimo trovato 1e-16), le posizioni della 96 a `posizioni.csv`, i contanti a `contanti_giornalieri`. Poi, su dati finti:
+  nessuna riga prima del 18/12, entrate a T−3 e uscite a T0, cambi della 96 solo all'apertura dopo una decisione, attesa del DTB3, idempotenza.
+
 ## Il periodo chiuso (`stock/VAULT.md`)
 Dal 1° gennaio 2025 i dati sono chiusi per il giudizio delle prove. Il paper legge i prezzi dal giugno 2025 **solo** per riempire le finestre
 dei segnali (fino a 252 + 63 giorni) e calcolare le quote dalla decisione del 15/12/2026 in avanti. È **vietato** calcolare, stampare o salvare
-un rendimento di strategia per una data prima del 16/12/2026 (prima del **18/12/2026** per la 35, il QQQ, la 20, la 50, la 56 e la 13):
+un rendimento di strategia per una data prima del 16/12/2026 (prima del **18/12/2026** per la 35, il QQQ, la 20, la 50, la 56, la 13, la 88 e la 96):
 * `_guardia` in `aggiorna.py`: il motore rifiuta una partenza prima del 16/12/2026 se i dati passano il 31/12/2024 (le partenze vecchie sono
   ammesse solo sui dati di sviluppo, per il test di parità);
 * `_guardia_35`: lo stesso per la 35 (decisione prima del 17/12/2026 solo sui dati di sviluppo); `_guardia_nuove`: lo stesso per la 20 e la 50;
   `_guardia_56`: lo stesso per la 56 (partenza prima del 18/12/2026 solo sui dati di sviluppo); `_guardia_13`: lo stesso per la 13;
-* `controlla_righe`: prima di scrivere, errore se una riga ha una data prima del 16/12/2026 (18/12/2026 per le linee 35-IBS-QQQ, QQQ, 20-vigilia, 50-VIX9D, 56-incertezza e le tre 13-notte);
+  `_guardia_88_96`: lo stesso per la 88 e la 96;
+* `controlla_righe`: prima di scrivere, errore se una riga ha una data prima del 16/12/2026 (18/12/2026 per le linee 35-IBS-QQQ, QQQ, 20-vigilia, 50-VIX9D, 56-incertezza, le tre 13-notte, 88-IEF-fine-mese e 96-volatilità);
 * i prezzi scaricati non si salvano su disco (per la 13 si salva solo l'elenco dei simboli dell'universo, `universo_13.csv`);
-* `test_paper_avanti.py`, `test_paper_35.py`, `test_paper_20_50.py`, `test_paper_56.py` e `test_paper_13.py` lo controllano.
+* `test_paper_avanti.py`, `test_paper_35.py`, `test_paper_20_50.py`, `test_paper_56.py`, `test_paper_13.py` e `test_paper_88_96.py` lo controllano.
 
 ## Come si lancia
 ```
@@ -156,10 +191,10 @@ python3 -m pytest stock/paper -q                # i test
 ```
 Rilanciabile quante volte si vuole: aggiunge in coda a `paper_60_61.csv` solo le righe dei giorni nuovi (`data, linea, tipo, quota, lordo,
 costi, rendimento_netto, valore`; `tipo` è `partenza` o `giorno`; per le 61 `quota` è la posizione di ogni fondo, per la 35 `QQQ=1.0000` nei giorni in posizione e `QQQ=0.0000` negli altri, per la 20, la 50 e la 56 `SPY=1.0000` o `SPY=0.0000`, il peso sul
-rendimento del giorno, e per la 56 nel giorno della decisione anche `|ordine=` con il peso nuovo; per la 13 `lunghi=50|corti=50`; nella partenza della 50 il peso deciso alla chiusura del 17/12) e riscrive
-`STATO_PAPER.md` (al massimo 30 righe; le due serie di costo in più della 13 stanno nella riga della 13-notte: valori di oggi, rendimento da inizio, confronto con lo SPY sulla stessa base, ultima decisione).
-Dati: Alpaca per la 13 (barre giornaliere e mensili delle azioni, SPY); Yahoo con l'agente «Mozilla/5.0» (SPY, TLT, GLD, DBC, UUP, QQQ, ^VIX; prezzi aggiustati, e per il QQQ anche massimo e minimo); Cboe (VIX9D, VIX); FRED `DFF`, `DTB3` e `USEPUINDXD` (fredgraph.csv) **senza** quell'agente,
+rendimento del giorno, e per la 56 nel giorno della decisione anche `|ordine=` con il peso nuovo; per la 13 `lunghi=50|corti=50`; per la 88 `IEF=1.0000` o `IEF=0.0000` e per la 96 `SPY=1.0000` o `SPY=0.0000` (il peso tenuto quel giorno; `lordo` = rendimento sul conto prima dei costi); nella partenza della 50 il peso deciso alla chiusura del 17/12) e riscrive
+`STATO_PAPER.md` (al massimo 30 righe; le due serie di costo in più della 13 stanno nella riga della 13-notte; le due 60, le due 61, la 88 e la 96 hanno l'ultima decisione su una riga a coppia: valori di oggi, rendimento da inizio, confronto con lo SPY sulla stessa base, ultima decisione).
+Dati: Alpaca per la 13 (barre giornaliere e mensili delle azioni, SPY); Yahoo con l'agente «Mozilla/5.0» (SPY, TLT, GLD, DBC, UUP, QQQ, ^VIX, IEF, e lo SPY dal 2022 per la 96; prezzi aggiustati, e per il QQQ anche massimo e minimo); Cboe (VIX9D, VIX); FRED `DFF`, `DTB3` e `USEPUINDXD` (fredgraph.csv) **senza** quell'agente,
 perché con quello il proxy dell'ambiente chiude la connessione verso FRED (visto il 15/12/2026).
 Prima della chiusura del 15/12 il file ha solo l'intestazione e lo stato mostra quote **provvisorie** (non scritte); prima della chiusura del
-17/12 lo stato mostra per la 35 solo l'IBS provvisorio e per la 20 e la 50 solo la prossima finestra e gli ultimi VIX9D e VIX (non scritti); prima della chiusura del 18/12 per la 56 e la 13 solo il
-segnale provvisorio (non scritto).
+17/12 lo stato mostra per la 35 solo l'IBS provvisorio e per la 20 e la 50 solo la prossima finestra e gli ultimi VIX9D e VIX (non scritti); prima della chiusura del 18/12 per la 56, la 13 e la 96 solo il
+segnale provvisorio, per la 88 la prossima finestra (non scritti).

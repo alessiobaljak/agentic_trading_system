@@ -32,6 +32,13 @@ della prova 6 variante 3 con W = 252), entrata all'asta di chiusura, uscita all'
 giornaliera di Alpaca); tre serie: costi della prova, +1 e +2 punti base per lato (13-notte+1pb, 13-notte+2pb). Prima decisione alla chiusura
 del 18/12/2026. Si importano senza modifiche P6.prepara, P13.serie_notte, tassi_da_costi, posizioni_di. Nessuna riga prima del
 18/12/2026 (`_guardia_13`, `controlla_righe`). L'universo di ogni mese si salva una volta sola in universo_13.csv (solo simboli).
+
+Prove 88 e 96 (17 dicembre, stessa regola): 88-IEF-fine-mese (variante 3: IEF comprato alla chiusura di T-3 e venduto alla chiusura di T0,
+l'ultimo giorno di borsa del mese, dal calendario pubblicato; contanti DTB3 il resto) e 96-volatilità (variante 4: l'ultimo giorno di borsa del
+mese, dopo la chiusura, SPY se la volatilita' a 21 giorni e' sotto l'80 percentile dei 1.000 giorni prima, contanti se sopra, regola dei due
+giorni; ordine all'apertura dopo). Prima decisione alla chiusura del 18/12/2026, riga di partenza 100; righe sul conto (contanti dentro, come
+nelle prove). Si importano senza modifiche P88.finestre, posizione, simula e P96.segnale_soglia, PESO, posizioni, aggiorna, serie_conto.
+Nessuna riga prima del 18/12/2026 (`_guardia_88_96`, `controlla_righe`).
 """
 from __future__ import annotations
 
@@ -42,6 +49,7 @@ import re
 import subprocess
 import sys
 import time
+import warnings
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -60,6 +68,10 @@ from stock.ricerca.prova_050 import prova as P50
 from stock.ricerca.prova_056 import prova as P56
 from stock.ricerca.prova_006 import prova as P6
 from stock.ricerca.prova_013 import prova as P13
+from stock.ricerca.prova_088 import prova as P88
+from stock.ricerca import contanti as CT
+with warnings.catch_warnings():                      # prova_096 spegne gli avvisi all'import: qui solo per la durata dell'import
+    from stock.ricerca.prova_096 import prova as P96
 
 QUI = Path(__file__).parent
 NOME_CSV, NOME_STATO = "paper_60_61.csv", "STATO_PAPER.md"
@@ -93,7 +105,13 @@ INIZIO_13 = pd.Timestamp("2026-12-18")              # prima decisione e primo or
 LINEE_13 = list(V13)
 DA_SCARICARE_13 = "2025-06-01"                      # solo per le finestre del segnale (252 giorni) e degli scambi (60)
 NOME_UNIVERSO_13 = "universo_13.csv"
-LINEE = LINEE_60_61 + LINEE_35 + LINEE_20_50 + LINEE_56 + LINEE_13
+V88 = {"88-IEF-fine-mese": "V3"}                     # prova 88 variante 3 (IEF da T-3 a T0), stock/ricerca/prova_088/chiuso_2025_2026.py
+V96 = {"96-volatilità": "V4"}                        # prova 96 variante 4 (soglia di volatilita', senza modello), prova_096/chiuso_2025_2026.py
+DECISIONE_88_96 = pd.Timestamp("2026-12-18")        # prima decisione (chiusura); riga di partenza, valore 100
+LINEE_88, LINEE_96 = list(V88), list(V96)
+LINEE_88_96 = LINEE_88 + LINEE_96
+DA_SCARICARE_96 = "2022-01-01"                      # solo per la soglia della 96 (1.000 volatilita' a 21 giorni prima della decisione)
+LINEE = LINEE_60_61 + LINEE_35 + LINEE_20_50 + LINEE_56 + LINEE_13 + LINEE_88_96
 URL_CBOE = "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/{s}_History.csv"
 SIMBOLI = ["SPY"] + list(P61.CLASSI)
 COLONNE = ["data", "linea", "tipo", "quota", "lordo", "costi", "rendimento_netto", "valore"]
@@ -136,7 +154,7 @@ def _guardia_56(inizio: pd.Timestamp, ultima: pd.Timestamp) -> None:
 def controlla_righe(righe: list) -> None:
     for r in righe:
         prima = (INIZIO_35 if r["linea"] in LINEE_35 else INIZIO_NUOVE if r["linea"] in LINEE_20_50 else INIZIO_56 if r["linea"] in LINEE_56
-                 else INIZIO_13 if r["linea"] in LINEE_13 else INIZIO)
+                 else INIZIO_13 if r["linea"] in LINEE_13 else DECISIONE_88_96 if r["linea"] in LINEE_88_96 else INIZIO)
         if pd.Timestamp(r["data"]) < prima:
             raise vault.PeriodoChiuso(f"riga {r['linea']} del {r['data']}: nessuna riga prima del {prima.date()} (stock/VAULT.md)")
 
@@ -238,6 +256,12 @@ def scarica_tutto() -> dict:
     except Exception as e:                                # la 56 aspetta il giro dopo
         out.pop("EPU", None)
         out["errore_56"] = repr(e)[:200]
+    try:                                                  # 88 e 96: se Yahoo non da' IEF o lo SPY lungo, saltano il giro (le altre no)
+        out["IEF"] = _yahoo("IEF")
+        out["SPY_96"] = _yahoo("SPY", DA_SCARICARE_96)
+    except Exception as e:
+        out.pop("IEF", None)
+        out["errore_88_96"] = repr(e)[:200]
     try:                                                  # la 13: se Alpaca non risponde, salta il giro (le altre linee no)
         out["P13"] = _scarica_13()
     except Exception as e:
@@ -284,6 +308,15 @@ def prepara(dati: dict, adesso: datetime) -> dict:
         extra["VIX_Y"] = v[giorni_chiusi(v.index, adesso)]
     elif "errore_56" in dati:
         extra["errore_56"] = dati["errore_56"]
+    for s in ("IEF", "SPY_96"):                          # 88 e 96: solo giorni chiusi, prezzi positivi, apertura corretta
+        if s in dati:
+            d = dati[s][["Open", "Close", "AdjClose"]].astype(float).dropna()
+            d = d[(d > 0).all(axis=1)]
+            d = d[giorni_chiusi(d.index, adesso)].copy()
+            d["AdjOpen"] = d["Open"] * d["AdjClose"] / d["Close"]
+            extra[s] = d
+    if "errore_88_96" in dati:
+        extra["errore_88_96"] = dati["errore_88_96"]
     if "P13" in dati:                                    # la 13: giorni dello SPY di Alpaca chiusi, barre di (quasi) tutti i titoli
         extra["P13"] = prepara_13(dati["P13"], adesso)
     elif "errore_13" in dati:
@@ -816,6 +849,157 @@ def prepara_13(d: dict, adesso: datetime) -> dict:
     return {"P": P, "u": d["universo"]}
 
 
+# ------------------------------------------------------------------ prove 88 e 96
+def _guardia_88_96(decisione: pd.Timestamp, ultima: pd.Timestamp, prova: str) -> None:
+    """Una prima decisione di 88 o 96 prima del 18/12/2026 si calcola solo su dati di sviluppo (fino al 31/12/2024: test di parita')."""
+    if decisione < DECISIONE_88_96 and pd.Timestamp(ultima) > vault.FINE_SVILUPPO:
+        raise vault.PeriodoChiuso(f"{prova}: decisione {decisione.date()} prima del {DECISIONE_88_96.date()} con dati fino al {pd.Timestamp(ultima).date()}: "
+                                  f"nel periodo chiuso nessun rendimento prima del {DECISIONE_88_96.date()} (stock/VAULT.md)")
+
+
+def contanti_88_96(dtb3: pd.Series, indice) -> pd.Series:
+    """Come stock.ricerca.contanti.contanti_giornalieri (la stessa formula, qui con la serie DTB3 scaricata): tasso del giorno prima / 100 / 252."""
+    t = dtb3.astype(float).dropna()
+    indice = pd.DatetimeIndex(indice)
+    tasso = t.reindex(t.index.union(indice)).ffill().shift(1)
+    return (tasso.reindex(indice) / 100.0 / CT.GIORNI).fillna(0.0)
+
+
+def _con_tasso(giorni: pd.DatetimeIndex, dtb3: pd.Series, dopo: pd.Timestamp) -> pd.DatetimeIndex:
+    """Toglie il primo giorno dopo `dopo` (e i seguenti) per cui FRED non ha ancora il DTB3 dell'ultimo giorno feriale prima: al giro dopo."""
+    fine = dtb3.index.max()
+    for i, d in enumerate(giorni):
+        f = pd.Timestamp(d) - pd.Timedelta(days=1)
+        while f.weekday() >= 5:
+            f -= pd.Timedelta(days=1)
+        if d > dopo and fine < f:
+            return giorni[:i]
+    return giorni
+
+
+def linea_88(adj: pd.Series, dtb3: pd.Series, decisione: pd.Timestamp = DECISIONE_88_96, fut: list = ()) -> tuple[pd.DataFrame, list]:
+    """Contabilita' di P88.simula con P88.finestre (variante 3) e P88.posizione, importate senza modifiche. Il calendario parte dalla chiusura
+    della decisione (riga 0) e continua con i giorni di borsa futuri del calendario pubblicato (prezzi vuoti): T0 = ultimo giorno di borsa del
+    mese e T-3 si sanno in anticipo. IEF comprato alla chiusura di T-3, venduto alla chiusura di T0, contanti DTB3 il resto. Una finestra con
+    l'entrata prima della decisione non c'e' (P88.finestre toglie a < 0); senza calendario futuro una finestra che finisce sull'ultimo giorno dei
+    dati vale solo se quel giorno chiude il mese (come la lettura del periodo chiuso: un mese non finito non e' un evento). Ritorna (righe dal
+    giorno dopo la decisione, finestre [(entrata, uscita)])."""
+    adj = adj.astype(float).dropna()
+    vuoto = pd.DataFrame(columns=["pos", "lordo", "costi", "netto"], dtype=float)
+    if not len(adj) or decisione not in adj.index:
+        return vuoto, []
+    _guardia_88_96(decisione, adj.index[-1], "88")
+    reali = _con_tasso(adj.index[adj.index >= decisione], dtb3, decisione)
+    cal = pd.DatetimeIndex(list(reali) + [d for d in fut if d > reali[-1]])
+    n, k = len(cal), len(reali)
+    fin = [(a, b) for a, b in P88.finestre(V88[LINEE_88[0]], cal) if b < n - 1 or chiude_mese(cal[-1])]
+    pos = P88.posizione(fin, n)
+    s = P88.simula(pos, adj.reindex(cal).pct_change(fill_method=None), contanti_88_96(dtb3, cal))
+    costo = s["costo"].iloc[:k - 1].copy()
+    x = s["x"].iloc[:k - 1].copy()
+    if k > 1 and pos[1] != pos[0]:                  # entrata alla chiusura della decisione: il costo (riga 0 di simula) va nella prima riga
+        c0 = abs(pos[1] - pos[0]) * P88.LATO + max(pos[0] - pos[1], 0.0) * P88.SEC
+        costo.iloc[0] += c0
+        x.iloc[0] -= c0
+    df = pd.DataFrame({"pos": pos[1:k], "lordo": x + costo, "costi": costo, "netto": x}, index=cal[1:k])
+    return df, [(cal[a], cal[b]) for a, b in fin]
+
+
+def _fine_mese_96(cal: pd.DatetimeIndex, i: int) -> bool:
+    """Come nella prova: T0 = ultima riga del mese; sull'ultima riga dei dati si guarda il calendario pubblicato (FESTIVI)."""
+    return cal[i + 1].to_period("M") != cal[i].to_period("M") if i + 1 < len(cal) else chiude_mese(cal[i])
+
+
+def linea_96(spy: pd.DataFrame, dtb3: pd.Series, decisione: pd.Timestamp = DECISIONE_88_96) -> tuple[pd.DataFrame, dict, float]:
+    """Contabilita' di P96.serie_conto con P96.segnale_soglia, P96.PESO["V4"] e P96.posizioni, importati senza modifiche. Decisioni: la
+    chiusura di `decisione` (la prima, da contanti) e poi l'ultimo giorno di borsa di ogni mese, dopo la chiusura (volatilita' a 21 giorni contro
+    l'80 percentile dei 1.000 giorni prima, regola dei due giorni); ordine all'apertura del giorno dopo; contanti DTB3 sulla parte non investita.
+    `spy`: AdjClose e AdjOpen (= Open x AdjClose / Close) dei giorni chiusi, con almeno 1.021 giorni prima della decisione. Ritorna (righe dal
+    giorno dopo la decisione, {data della decisione: (stato T0-1, stato T0)}, peso SPY dall'apertura dopo l'ultimo giorno dei dati)."""
+    spy = spy[["AdjClose", "AdjOpen"]].astype(float).dropna()
+    vuoto = pd.DataFrame(columns=["pos", "lordo", "costi", "netto"], dtype=float)
+    cal = spy.index
+    if decisione not in cal:
+        return vuoto, {}, float("nan")
+    _guardia_88_96(decisione, cal[-1], "96")
+    i0 = cal.get_loc(decisione)
+    if i0 < 1000 + 21:
+        raise ValueError(f"96: servono almeno 1.021 giorni di borsa prima della decisione del {decisione.date()} (ce ne sono {i0})")
+    adj = spy["AdjClose"]
+    r = adj.pct_change().to_numpy(float)
+    dec = [i0] + [i for i in range(i0 + 1, len(cal)) if _fine_mese_96(cal, i)]
+    seg = {i: P96.segnale_soglia(r, i) for i in dec}
+    tab = P96.PESO[V96[LINEE_96[0]]]
+    pos = P96.posizioni(cal, seg, tab)
+    dopo = P96.aggiorna(tuple(pos[-1]), *seg[len(cal) - 1], tab) if len(cal) - 1 in seg else tuple(pos[-1])
+    sd = {cal[i]: seg[i] for i in dec}
+    giorni = _con_tasso(cal[i0 + 1:], dtb3, decisione)
+    if not len(giorni):
+        return vuoto, sd, float(dopo[0])
+    j, k = i0 + 1, i0 + 1 + len(giorni)
+    rn = np.column_stack([(spy["AdjOpen"] / adj.shift(1) - 1).to_numpy()[j:k], np.zeros(k - j)])     # la V4 non tiene mai TLT
+    ri = np.column_stack([(adj / spy["AdjOpen"] - 1).to_numpy()[j:k], np.zeros(k - j)])
+    xv, costo, _ = P96.serie_conto(pos[j:k], rn, ri, contanti_88_96(dtb3, giorni).to_numpy(float), np.zeros(2))
+    df = pd.DataFrame({"pos": pos[j:k, 0], "lordo": xv + costo, "costi": costo, "netto": xv}, index=giorni)
+    return df, sd, float(dopo[0])
+
+
+def _soglia_96(r: np.ndarray, i: int) -> tuple[float, float]:
+    """Solo per lo stato: volatilita' a 21 giorni del giorno i e soglia (80 percentile dei 1.000 giorni prima), come P96.segnale_soglia."""
+    vol = pd.Series(r).rolling(21).std().to_numpy()
+    return float(vol[i]), float(np.percentile(vol[i - 1000:i], 80))
+
+
+def righe_88_96(m: dict) -> tuple[list, dict]:
+    righe, info = [], {}
+    dtb3 = m.get("DTB3")
+    n88, n96 = LINEE_88[0], LINEE_96[0]
+    ief = m.get("IEF")
+    if ief is None or not len(ief) or dtb3 is None:
+        info[n88] = {"stato": "dati", "errore": m.get("errore_88_96", "dati mancanti")}
+    else:
+        adj = ief["AdjClose"]
+        ult = adj.index[-1]
+        if ult < DECISIONE_88_96:                           # prima della decisione: solo la prossima finestra, non scritta
+            cal = pd.DatetimeIndex([DECISIONE_88_96] + futuri(DECISIONE_88_96))
+            fin = [(cal[a], cal[b]) for a, b in P88.finestre(V88[n88], cal)]
+            info[n88] = {"stato": "provvisoria", "ultimo": ult, "finestre": fin}
+        elif DECISIONE_88_96 not in adj.index:
+            info[n88] = {"stato": "dati", "errore": f"manca la chiusura IEF del {DECISIONE_88_96.date()}"}
+        else:
+            df, fin = linea_88(adj, dtb3, DECISIONE_88_96, futuri(ult))
+            p0 = 1.0 if any(a == DECISIONE_88_96 for a, _ in fin) else 0.0
+            righe.append({"data": DECISIONE_88_96.date(), "linea": n88, "tipo": "partenza", "quota": f"IEF={p0:.4f}", "valore": 100.0})
+            for d, r in df.iterrows():
+                righe.append({"data": d.date(), "linea": n88, "tipo": "giorno", "quota": f"IEF={r['pos']:.4f}", "lordo": r["lordo"], "costi": r["costi"], "netto": r["netto"]})
+            info[n88] = {"stato": "ok", "ultimo": ult, "fine": df.index[-1] if len(df) else DECISIONE_88_96, "finestre": fin}
+    spy = m.get("SPY_96")
+    if spy is None or not len(spy) or dtb3 is None:
+        info[n96] = {"stato": "dati", "errore": m.get("errore_88_96", "dati mancanti")}
+    else:
+        cal = spy.index
+        ult = cal[-1]
+        r = spy["AdjClose"].astype(float).pct_change().to_numpy(float)
+        if ult < DECISIONE_88_96:                           # prima della decisione: solo il segnale provvisorio dell'ultima chiusura, non scritto
+            i = len(cal) - 1
+            s = P96.segnale_soglia(r, i)
+            w = P96.aggiorna((0.0, 0.0), *s, P96.PESO[V96[n96]])
+            info[n96] = {"stato": "provvisoria", "d": ult, "s": s, "w": w[0], "vs": _soglia_96(r, i)}
+        elif DECISIONE_88_96 not in cal:
+            info[n96] = {"stato": "dati", "errore": f"manca la chiusura SPY del {DECISIONE_88_96.date()}"}
+        else:
+            df, seg, w = linea_96(spy, dtb3, DECISIONE_88_96)
+            d = max(seg)
+            p0 = P96.aggiorna((0.0, 0.0), *seg[DECISIONE_88_96], P96.PESO[V96[n96]])[0]
+            righe.append({"data": DECISIONE_88_96.date(), "linea": n96, "tipo": "partenza", "quota": f"SPY={p0:.4f}", "valore": 100.0})
+            for g, x in df.iterrows():
+                righe.append({"data": g.date(), "linea": n96, "tipo": "giorno", "quota": f"SPY={x['pos']:.4f}", "lordo": x["lordo"], "costi": x["costi"], "netto": x["netto"]})
+            info[n96] = {"stato": "ok", "d": d, "s": seg[d], "vs": _soglia_96(r, cal.get_loc(d)), "w": w, "ultimo": ult,
+                         "fine": df.index[-1] if len(df) else DECISIONE_88_96}
+    controlla_righe(righe)
+    return righe, info
+
+
 # ------------------------------------------------------------------ righe del file
 def _pos_testo(r: pd.Series) -> str:
     return "SPY=1.0000|" + "|".join(f"{c}={r[c]:+.4f}" for c in r.index)
@@ -915,15 +1099,18 @@ def _prossima(d, prova: int) -> date:
 
 def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetime, n_nuove: int, avvisi: list) -> str:
     ultimo = m["SPY"].index[-1].date() if len(m["SPY"]) else None
-    L = [f"# Paper a tavolino delle prove 60, 61, 35, 20, 50, 56 e 13 (aggiornato {adesso:%Y-%m-%d %H:%M} New York)", "",
+    L = [f"# Paper a tavolino delle prove 60, 61, 35, 20, 50, 56, 13, 88 e 96 (aggiornato {adesso:%Y-%m-%d %H:%M} New York)", "",
          f"Solo calcoli, nessun ordine. 60 e 61: quote decise alla chiusura del 15/12/2026, ordini all'apertura del 16/12/2026; 35: decisione alla "
          f"chiusura del 17/12/2026, primo ordine all'apertura del 18/12/2026; 20 e 50: decisione alla chiusura del 17/12/2026, primo ordine alla "
          f"chiusura del 18/12/2026; 56: prima decisione e primo ordine alla chiusura del 18/12/2026; 13: prima decisione e primo ordine all'asta di "
-         f"chiusura del 18/12/2026, uscita all'asta d'apertura del giorno dopo; ogni linea da 100. "
+         f"chiusura del 18/12/2026, uscita all'asta d'apertura del giorno dopo; 88 e 96: prima decisione alla chiusura del 18/12/2026 (88: IEF "
+         f"comprato alla chiusura di T-3 e venduto alla chiusura di T0, l'ultimo giorno di borsa del mese; 96: decisione dopo la chiusura, ordine "
+         f"all'apertura del giorno dopo); ogni linea da 100. "
          f"Le 60 rendono da apertura ad apertura (confronto: SPY-apertura); le 61 da chiusura a chiusura (confronto: SPY); la 35 e' nel QQQ solo "
          "nei giorni del segnale, liquidita' (zero) negli altri (confronto: QQQ tenuto, comprato all'apertura del 18/12); la 20, la 50 e la 56 sono "
          "nello SPY o fuori (zero, contanti tolti), da chiusura a chiusura (confronto: SPY dalla chiusura del 17/12; per la 56 del 18/12); la 13 e' "
-         "lunga e corta in pari solo di notte (confronto: SPY dalla chiusura del 18/12, solo per riferimento). "
+         "lunga e corta in pari solo di notte (confronto: SPY dalla chiusura del 18/12, solo per riferimento); la 88 e la 96 sono sul conto con i "
+         "contanti DTB3 dentro quando fuori, come nella prova (confronto: SPY dalla chiusura del 18/12). "
          f"Ultimo giorno chiuso usato: {ultimo}. Righe nuove in questo giro: {n_nuove}."]
     prov = DECISIONE_INIZIALE not in m["SPY"].index
     if prov:
@@ -939,10 +1126,11 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
             continue
         base = "SPY-apertura" if n.startswith("60") else ("QQQ" if n in LINEE_35 else "SPY")
         v, vb = float(r["valore"]), float(ult[base]["valore"]) if base in ult else float("nan")
-        if n in LINEE_20_50 + LINEE_56 + LINEE_13:       # stessa base: lo SPY dalla chiusura del 17/12 (56 e 13: del 18/12) allo stesso giorno della linea
-            d0, d1 = str((INIZIO_56 if n in LINEE_56 + LINEE_13 else DECISIONE_NUOVE).date()), r["data"]
+        if n in LINEE_20_50 + LINEE_56 + LINEE_13 + LINEE_88_96:   # stessa base: lo SPY dalla chiusura del 17/12 (56, 13, 88, 96: del 18/12)
+            dal18 = n in LINEE_56 + LINEE_13 + LINEE_88_96
+            d0, d1 = str((INIZIO_56 if dal18 else DECISIONE_NUOVE).date()), r["data"]
             vb = 100 * spy_val[d1] / spy_val[d0] if d0 in spy_val and d1 in spy_val else (100.0 if d1 == d0 else float("nan"))
-            base = "SPY dal 18/12" if n in LINEE_56 + LINEE_13 else "SPY dal 17/12"
+            base = "SPY dal 18/12" if dal18 else "SPY dal 17/12"
         conf = "" if n in ("SPY", "SPY-apertura", "QQQ") else f"{base} {vb - 100:+.2f}%"
         diff = "" if n in ("SPY", "SPY-apertura", "QQQ") else f"{(v - vb):+.2f} punti"
         q = r["quota"].replace("|", " ")
@@ -950,6 +1138,7 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
             q += "; " + ", ".join(f"{k[8:]} {float(ult[k]['valore']):.2f}" for k in LINEE_13[1:] if k in ult)
         L.append(f"| {n} | {v:.2f} | {v - 100:+.2f}% | {conf} | {diff} | {q} |")
     L += ["", "## Ultima decisione"]
+    a0 = len(L)
     for n, v in V60.items():
         if n not in info:
             continue
@@ -958,6 +1147,8 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
         p = P60.VARIANTI[v]
         ob = float(np.clip(p["target"] / sig.loc[d], P60.MINIMO, p["tetto"]))
         L.append(f"* {n}: {d.date()}: volatilita' {sig.loc[d]*100:.1f}% l'anno, obiettivo {ob:.3f}, quota tenuta {q[d]:.3f} (banda 0,10); prossima decisione {_prossima(m['SPY'].index[-1], 60) if prov is False else DECISIONE_INIZIALE.date()}, ordine all'apertura dopo.")
+    L[a0:] = ["* " + " ".join(x[2:] for x in L[a0:])] if len(L) > a0 else []     # le due 60 su una riga (lo stato resta entro 30 righe)
+    a0 = len(L)
     for n, v in V61.items():
         if n not in info:
             continue
@@ -965,6 +1156,7 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
         d = od.index[-1]
         L.append(f"* {n}: {d.date()}: obiettivi " + ", ".join(f"{c} {b.loc[d, c]:+.3f}" for c in b.columns) + "; posizioni dopo la soglia "
                  + ", ".join(f"{c} {od.loc[d, c]:+.3f}" for c in od.columns) + f"; prossima decisione {_prossima(m['SPY'].index[-1], 61) if prov is False else DECISIONE_INIZIALE.date()}.")
+    L[a0:] = ["* " + " ".join(x[2:] for x in L[a0:])] if len(L) > a0 else []     # le due 61 su una riga
     for n in V35:
         if n not in info:
             continue
@@ -1023,7 +1215,38 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
             else:
                 L.append(f"* 13-notte (tre linee: costi della prova, +1 e +2 punti base per lato): {i['d'].date()}, {i['n']} titoli: {pp}; entrata "
                          "all'asta di chiusura, uscita all'asta d'apertura del giorno di borsa dopo.")
-    L += [f"Periodo chiuso: nessuna riga prima del {INIZIO.date()} (60 e 61) e del {INIZIO_35.date()} (35, QQQ, 20, 50, 56 e 13) (controllo `controlla_righe`, "
+    n88, n96 = LINEE_88[0], LINEE_96[0]
+    a0 = len(L)
+    if n88 in info:
+        i = info[n88]
+        if i["stato"] == "dati":
+            L.append(f"* {n88}: **dati non arrivati** in questo giro ({i['errore'][:80]}); si riprova al giro dopo.")
+        else:
+            u = i["ultimo"]
+            aperta = [f for f in i["finestre"] if f[0] <= u < f[1]]
+            dopo = [f for f in i["finestre"] if f[0] > u]
+            t = f"nell'IEF dalla chiusura del {aperta[0][0].date()}, uscita alla chiusura del {aperta[0][1].date()}" if aperta else "fuori (contanti)"
+            if dopo:
+                t += f"; prossima finestra: entrata alla chiusura del {dopo[0][0].date()}, uscita alla chiusura del {dopo[0][1].date()}"
+            pre = f"**in attesa** della decisione del {DECISIONE_88_96.date()}; " if i["stato"] == "provvisoria" else ""
+            att = f"; righe ferme al {i['fine'].date()} in attesa del tasso DTB3" if i["stato"] == "ok" and i["fine"] < u else ""
+            L.append(f"* {n88}: {pre}{u.date()}: {t}{att}{' (solo informazione, non scritto)' if pre else ''}.")
+    if n96 in info:
+        i = info[n96]
+        if i["stato"] == "dati":
+            L.append(f"* {n96}: **dati non arrivati** in questo giro ({i['errore'][:80]}); si riprova al giro dopo.")
+        else:
+            vol, so = i["vs"]
+            sg = f"volatilita' a 21 giorni {vol * 100:.2f}% al giorno, soglia {so * 100:.2f}% (stati T0-1, T0: {i['s'][0]}, {i['s'][1]})"
+            if i["stato"] == "provvisoria":
+                L.append(f"* {n96}: **in attesa** della decisione del {DECISIONE_88_96.date()}; segnale provvisorio alla chiusura del {i['d'].date()}: {sg}: "
+                         f"{'SPY' if i['w'] > 0 else 'contanti'} (solo informazione, non scritto).")
+            else:
+                att = f"; righe ferme al {i['fine'].date()} in attesa del tasso DTB3" if i["fine"] < i["ultimo"] else ""
+                ora = f"; SPY dall'apertura dopo il {i['ultimo'].date()}: {i['w']:.0%}"
+                L.append(f"* {n96}: decisione del {i['d'].date()}: {sg}{ora}; prossima decisione l'ultimo giorno di borsa del mese, ordine all'apertura dopo{att}.")
+    L[a0:] = ["* " + " ".join(x[2:] for x in L[a0:])] if len(L) > a0 else []     # 88 e 96 su una riga
+    L += [f"Periodo chiuso: nessuna riga prima del {INIZIO.date()} (60 e 61) e del {INIZIO_35.date()} (35, QQQ, 20, 50, 56, 13, 88 e 96) (controllo `controlla_righe`, "
           f"righe nel file: {len(righe_file)})."]
     if avvisi:
         L.append(f"**Avviso**: {len(avvisi)} righe gia' scritte differiscono dal ricalcolo (restano come sono): {avvisi[0]}")
@@ -1043,7 +1266,8 @@ def aggiorna(dati: dict | None = None, cartella: Path = QUI, adesso: datetime | 
     r2050, i2050 = righe_20_50(m)
     r56, i56 = righe_56(m, leggi(cartella / NOME_CSV))
     r13, i13 = righe_13(m)
-    righe, info = righe + r35 + r2050 + r56 + r13, {**info, **i35, **i2050, **i56, **i13}
+    r8896, i8896 = righe_88_96(m)
+    righe, info = righe + r35 + r2050 + r56 + r13 + r8896, {**info, **i35, **i2050, **i56, **i13, **i8896}
     n, avvisi = scrivi_nuove(cartella / NOME_CSV, righe)
     righe_file = leggi(cartella / NOME_CSV)
     controlla_righe(righe_file)

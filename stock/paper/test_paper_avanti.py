@@ -1,4 +1,4 @@
-"""Paper 60-61 (e 35, 20, 50, 56 nei dati finti): periodo chiuso (nessuna riga di rendimento prima del 16/12/2026) e idempotenza, su dati finti."""
+"""Paper 60-61 (e 35, 20, 50, 56, 13, 88, 96 nei dati finti): periodo chiuso (nessuna riga di rendimento prima del 16/12/2026) e idempotenza, su dati finti."""
 import filecmp
 import shutil
 from datetime import datetime
@@ -37,6 +37,12 @@ def _dati(fine="2027-02-26", dff_fino=None, seme=3):
     out["DFF"] = pd.Series(4.0, index=cal)
     out["DTB3"] = pd.Series(3.8, index=cal)
     out["P13"] = _dati_13(idx, rng)
+    c = 95 * np.cumprod(1 + rng.normal(0.0001, 0.004, len(idx)))          # prove 88 e 96 (in coda: le serie di sopra non cambiano)
+    out["IEF"] = pd.DataFrame({"Open": c * (1 + rng.normal(0, 0.001, len(idx))), "Close": c * 1.02, "AdjClose": c}, index=idx)
+    gl = pd.DatetimeIndex([d for d in pd.bdate_range("2022-01-03", fine) if d.date() not in A.FESTIVI])
+    sd = np.where(np.sin(np.arange(len(gl)) / 40.0) > 0.3, 0.02, 0.007)     # periodi agitati e calmi: la soglia della 96 cambia stato
+    c = 400 * np.cumprod(1 + rng.normal(0.0003, 1, len(gl)) * sd)
+    out["SPY_96"] = pd.DataFrame({"Open": c * (1 + rng.normal(0, 0.003, len(gl))), "Close": c * 1.01, "AdjClose": c}, index=gl)
     return out
 
 
