@@ -26,11 +26,19 @@ variazione a 4 settimane della z a 156 settimane dell'indice giornaliero dell'in
 ogni venerdi' (ultimo giorno di borsa della settimana) con il dato fino al giorno prima, ordine alla chiusura; prima decisione venerdi'
 18/12/2026. Si importano senza modifiche P56.serie_e5, v5_vix, giorni_decisione, giorno_dati, segnali, eventi, rendimenti (INIZIO e FINE del
 modulo si impostano solo durante la chiamata e si rimettono). Nessuna riga prima del 18/12/2026 (`_guardia_56`, `controlla_righe`).
+
+Prova 13 (17 dicembre): 13-notte, variante 1 «C_posizioni» (la notte fra azioni, 50 lunghe e 50 corte in pari fra le 500 dell'universo, segnale
+della prova 6 variante 3 con W = 252), entrata all'asta di chiusura, uscita all'asta d'apertura del giorno dopo (prezzi = Open e Close della barra
+giornaliera di Alpaca); tre serie: costi della prova, +1 e +2 punti base per lato (13-notte+1pb, 13-notte+2pb). Prima decisione alla chiusura
+del 18/12/2026. Si importano senza modifiche P6.prepara, P13.serie_notte, tassi_da_costi, posizioni_di. Nessuna riga prima del
+18/12/2026 (`_guardia_13`, `controlla_righe`). L'universo di ogni mese si salva una volta sola in universo_13.csv (solo simboli).
 """
 from __future__ import annotations
 
 import csv
 import io
+import math
+import re
 import subprocess
 import sys
 import time
@@ -42,7 +50,7 @@ import numpy as np
 import pandas as pd
 import requests
 
-from stock.ricerca import vault
+from stock.ricerca import dati_comuni as dc, vault
 from stock.ricerca.prova_060 import prova as P60
 from stock.ricerca.prova_061 import prova as P61
 from stock.ricerca.prova_035 import prova as P35
@@ -50,6 +58,8 @@ from stock.ricerca.prova_018 import fabbrica as FB
 from stock.ricerca.prova_020 import griglia as G20, prova as P20
 from stock.ricerca.prova_050 import prova as P50
 from stock.ricerca.prova_056 import prova as P56
+from stock.ricerca.prova_006 import prova as P6
+from stock.ricerca.prova_013 import prova as P13
 
 QUI = Path(__file__).parent
 NOME_CSV, NOME_STATO = "paper_60_61.csv", "STATO_PAPER.md"
@@ -78,7 +88,12 @@ INIZIO_56 = pd.Timestamp("2026-12-18")              # prima decisione (venerdi')
 LINEE_56 = list(V56)
 DA_SCARICARE_56 = "2023-01-01"                      # solo per le finestre del segnale (156 settimane + 4 + 5 giorni)
 URL_FRED_EPU = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USEPUINDXD&cosd=" + DA_SCARICARE_56
-LINEE = LINEE_60_61 + LINEE_35 + LINEE_20_50 + LINEE_56
+V13 = {"13-notte": 0.0, "13-notte+1pb": 0.0001, "13-notte+2pb": 0.0002}   # prova 13 variante 1; costo in piu' per lato (ogni asta)
+INIZIO_13 = pd.Timestamp("2026-12-18")              # prima decisione e primo ordine (asta di chiusura); riga di partenza, valore 100
+LINEE_13 = list(V13)
+DA_SCARICARE_13 = "2025-06-01"                      # solo per le finestre del segnale (252 giorni) e degli scambi (60)
+NOME_UNIVERSO_13 = "universo_13.csv"
+LINEE = LINEE_60_61 + LINEE_35 + LINEE_20_50 + LINEE_56 + LINEE_13
 URL_CBOE = "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/{s}_History.csv"
 SIMBOLI = ["SPY"] + list(P61.CLASSI)
 COLONNE = ["data", "linea", "tipo", "quota", "lordo", "costi", "rendimento_netto", "valore"]
@@ -121,7 +136,7 @@ def _guardia_56(inizio: pd.Timestamp, ultima: pd.Timestamp) -> None:
 def controlla_righe(righe: list) -> None:
     for r in righe:
         prima = (INIZIO_35 if r["linea"] in LINEE_35 else INIZIO_NUOVE if r["linea"] in LINEE_20_50 else INIZIO_56 if r["linea"] in LINEE_56
-                 else INIZIO)
+                 else INIZIO_13 if r["linea"] in LINEE_13 else INIZIO)
         if pd.Timestamp(r["data"]) < prima:
             raise vault.PeriodoChiuso(f"riga {r['linea']} del {r['data']}: nessuna riga prima del {prima.date()} (stock/VAULT.md)")
 
@@ -223,6 +238,10 @@ def scarica_tutto() -> dict:
     except Exception as e:                                # la 56 aspetta il giro dopo
         out.pop("EPU", None)
         out["errore_56"] = repr(e)[:200]
+    try:                                                  # la 13: se Alpaca non risponde, salta il giro (le altre linee no)
+        out["P13"] = _scarica_13()
+    except Exception as e:
+        out["errore_13"] = repr(e)[:200]
     return out
 
 
@@ -265,6 +284,10 @@ def prepara(dati: dict, adesso: datetime) -> dict:
         extra["VIX_Y"] = v[giorni_chiusi(v.index, adesso)]
     elif "errore_56" in dati:
         extra["errore_56"] = dati["errore_56"]
+    if "P13" in dati:                                    # la 13: giorni dello SPY di Alpaca chiusi, barre di (quasi) tutti i titoli
+        extra["P13"] = prepara_13(dati["P13"], adesso)
+    elif "errore_13" in dati:
+        extra["errore_13"] = dati["errore_13"]
     return {"SPY": spy, "fondi": fondi, "DFF": dff, "DTB3": dtb3, "ultimo_chiuso": px["SPY"].index[-1], "QQQ": qqq,
             "SPY_solo": px["SPY"], **cboe, **extra}                # SPY_solo: la 20 e la 50 non dipendono dai tassi ne' dagli altri fondi
 
@@ -637,6 +660,162 @@ def righe_56(m: dict, righe_file: list = ()) -> tuple[list, dict]:
     return righe, info
 
 
+# ------------------------------------------------------------------ prova 13
+def _guardia_13(inizio: pd.Timestamp, ultima: pd.Timestamp) -> None:
+    """Una partenza della 13 prima del 18/12/2026 si calcola solo su dati di sviluppo (fino al 31/12/2024: test di parita' con prova.py)."""
+    if inizio < INIZIO_13 and pd.Timestamp(ultima) > vault.FINE_SVILUPPO:
+        raise vault.PeriodoChiuso(f"13: partenza {inizio.date()} prima del {INIZIO_13.date()} con dati fino al {pd.Timestamp(ultima).date()}: "
+                                  f"nel periodo chiuso nessun rendimento prima del {INIZIO_13.date()} (stock/VAULT.md)")
+
+
+def tassi_13(extra: float) -> dict:
+    """Costi d'asta per gruppo (chiusura, apertura) della variante 1 della prova (P13.tassi_da_costi, «1 C_posizioni»), piu' `extra` per lato."""
+    base = P13.tassi_da_costi()["1 C_posizioni"]
+    return {g: (c + extra, a + extra) for g, (c, a) in base.items()}
+
+
+def _segnale_13(notte: pd.DataFrame) -> np.ndarray:
+    return notte.rolling(P13.W, min_periods=math.ceil(0.9 * P13.W)).mean().to_numpy()      # come P13.segnale_e_gruppi
+
+
+def linea_13(P: dict, u: pd.DataFrame, inizio: pd.Timestamp = INIZIO_13, linee: dict | None = None):
+    """Contabilita' di P13.serie_notte (importata, non modificata) con P6.prepara: segnale alla chiusura di t (media a 252 giorni della notte di
+    ogni azione), 50 lunghi e 50 corti comprati/venduti all'asta di chiusura di t, chiusi all'asta d'apertura di t+1; riga del giorno t+1.
+    Le decisioni prima di `inizio` non si prendono (eleggibili tolti): i giorni prima servono solo alle finestre del segnale e degli scambi.
+    Ritorna ({linea: DataFrame lordo, costi, netto}, posizioni dell'ultima decisione (lunghi, corti), eleggibili dell'ultima decisione)."""
+    cal = P["Close"].index
+    if inizio not in cal:
+        raise ValueError(f"13: manca la chiusura della prima decisione del {inizio.date()}")
+    _guardia_13(inizio, cal[-1])
+    notte, elig, scambi = P6.prepara(P, u)
+    elig = elig.copy()
+    elig.loc[cal < inizio] = False
+    out = {}
+    for nome, extra in (linee or V13).items():
+        s, _ = P13.serie_notte(tassi_13(extra), notte, elig, scambi)
+        out[nome] = pd.DataFrame({"lordo": s["lordo"], "costi": s["lordo"] - s["netto"], "netto": s["netto"]})
+    i = len(cal) - 1
+    pos = P13.posizioni_di(i, elig.to_numpy(), scambi.to_numpy(), _segnale_13(notte))
+    nomi = np.array(notte.columns)
+    pos = (list(nomi[sorted(pos[0])]), list(nomi[sorted(pos[1])])) if pos else None
+    return out, pos, int(elig.iloc[-1].sum())
+
+
+def _provvisoria_13(P: dict, u: pd.DataFrame) -> dict:
+    """Solo il segnale dell'ultima chiusura (prima della prima decisione): nessun rendimento."""
+    notte, elig, scambi = P6.prepara(P, u)
+    sg = _segnale_13(notte)
+    pos = P13.posizioni_di(len(notte) - 1, elig.to_numpy(), scambi.to_numpy(), sg)
+    nomi = np.array(notte.columns)
+    if not pos:
+        return {"stato": "provvisoria", "d": notte.index[-1], "pos": None, "n": int(elig.iloc[-1].sum())}
+    s = pd.Series(sg[-1], index=nomi)
+    return {"stato": "provvisoria", "d": notte.index[-1], "n": int(elig.iloc[-1].sum()),
+            "pos": (list(s.iloc[sorted(pos[0])].sort_values(ascending=False).index), list(s.iloc[sorted(pos[1])].sort_values().index))}
+
+
+def righe_13(m: dict) -> tuple[list, dict]:
+    x = m.get("P13")
+    if x is None:
+        return [], {LINEE_13[0]: {"stato": "dati", "errore": m.get("errore_13", "dati mancanti")}}
+    P, u = x["P"], x["u"]
+    cal = P["Close"].index
+    if not len(cal):
+        return [], {LINEE_13[0]: {"stato": "dati", "errore": "nessun giorno chiuso"}}
+    if cal[-1] < INIZIO_13:
+        return [], {LINEE_13[0]: _provvisoria_13(P, u)}
+    linee, pos, n = linea_13(P, u)
+    q = "lunghi=50|corti=50"
+    righe = []
+    for nome, df in linee.items():
+        righe.append({"data": INIZIO_13.date(), "linea": nome, "tipo": "partenza", "quota": q, "valore": 100.0})
+        for d, r in df.iterrows():
+            righe.append({"data": d.date(), "linea": nome, "tipo": "giorno", "quota": q, "lordo": r["lordo"], "costi": r["costi"], "netto": r["netto"]})
+    controlla_righe(righe)
+    return righe, {LINEE_13[0]: {"stato": "ok", "d": cal[-1], "pos": pos, "n": n}}
+
+
+def _ora_alpaca(adesso: datetime) -> str:
+    """Fine delle richieste: 16 minuti fa (i dati SIP gratuiti di Alpaca non danno gli ultimi 15 minuti)."""
+    return (adesso.astimezone(ZoneInfo("UTC")) - timedelta(minutes=16)).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+class _Universo:
+    """dc.universo_mensile con le barre mensili del solo mese prima (dc.mensili_tutti e vault.FINE_SVILUPPO cambiati solo durante la chiamata)."""
+    def __init__(self, barre: pd.DataFrame, mese: pd.Timestamp):
+        self.barre, self.mese = barre, mese
+
+    def __enter__(self):
+        self.vecchi = (dc.mensili_tutti, vault.FINE_SVILUPPO)
+        dc.mensili_tutti = lambda *a, **k: self.barre.copy()
+        vault.FINE_SVILUPPO = self.mese
+
+    def __exit__(self, *a):
+        dc.mensili_tutti, vault.FINE_SVILUPPO = self.vecchi
+
+
+def universo_13(cartella: Path = QUI, adesso: datetime | None = None) -> pd.DataFrame:
+    """Universo di ogni mese dal dicembre 2026 (le 500 azioni con piu' scambi in dollari nel mese prima, dc.universo_mensile). Un mese si
+    calcola una volta sola e si aggiunge a `universo_13.csv` (solo simboli, nessun prezzo): non cambia piu'."""
+    adesso = adesso or datetime.now(NY)
+    f = cartella / NOME_UNIVERSO_13
+    u = pd.read_csv(f, parse_dates=["mese"], dtype={"simbolo": str}, keep_default_na=False) if f.exists() else pd.DataFrame(columns=["mese", "simbolo"])
+    fatti = set(pd.to_datetime(u["mese"]))
+    simboli = None
+    for M in pd.period_range(INIZIO_13.to_period("M"), pd.Timestamp(adesso.date()).to_period("M")):
+        mese = M.to_timestamp()
+        if mese in fatti:
+            continue
+        if simboli is None:
+            simboli = [s for s in dc.elenco_titoli()["simbolo"] if re.fullmatch(r"[A-Z]{1,5}(\.[A-Z])?", s)]   # come dc.mensili_tutti
+        righe = []
+        for i in range(0, len(simboli), 100):
+            righe += dc._barre_molti(simboli[i:i + 100], "1Month", (M - 1).to_timestamp().strftime("%Y-%m-%d"), mese.strftime("%Y-%m-%d"))
+        b = pd.DataFrame(righe)
+        b["ora"] = pd.to_datetime(b["ora"], utc=True).dt.tz_localize(None)
+        b = b[b["ora"].dt.to_period("M") == M - 1]
+        with _Universo(b, mese):
+            nu = dc.universo_mensile(500)
+        nu = nu[nu["mese"] == mese]
+        if len(nu) < 500:
+            raise RuntimeError(f"13: universo di {M} con {len(nu)} titoli (barre mensili di {M - 1} incomplete?)")
+        nu.to_csv(f, mode="a", header=not f.exists(), index=False, date_format="%Y-%m-%d")
+        u = pd.concat([u, nu], ignore_index=True)
+    u["mese"] = pd.to_datetime(u["mese"])
+    return u
+
+
+def _scarica_13(adesso: datetime | None = None) -> dict:
+    """Barre giornaliere aggiustate di Alpaca (dc._barre_molti, come dc.giornalieri_universo) dei titoli dell'universo dal dicembre 2026 e dello
+    SPY (il calendario), dal giugno 2025 solo per le finestre del segnale (252 giorni) e degli scambi (60). In memoria, non su disco."""
+    adesso = adesso or datetime.now(NY)
+    u = universo_13(QUI, adesso)
+    fine = _ora_alpaca(adesso)
+    simboli = sorted(u["simbolo"].unique())
+    righe = []
+    for i in range(0, len(simboli), 50):
+        righe += dc._barre_molti(simboli[i:i + 50], "1Day", DA_SCARICARE_13, fine)
+    b = pd.DataFrame(righe)
+    b["ora"] = pd.to_datetime(b["ora"], utc=True).dt.tz_convert(dc.NEW_YORK).dt.tz_localize(None).dt.normalize()
+    spy = pd.DataFrame(dc._barre_molti(["SPY"], "1Day", DA_SCARICARE_13, fine))
+    giorni = pd.DatetimeIndex(pd.to_datetime(spy["ora"], utc=True).dt.tz_convert(dc.NEW_YORK).dt.tz_localize(None).dt.normalize()).unique().sort_values()
+    return {"barre": b[["simbolo", "ora", "Open", "Close", "Volume"]], "spy": giorni, "universo": u}
+
+
+def prepara_13(d: dict, adesso: datetime) -> dict:
+    """Calendario = giorni dello SPY chiusi; prezzi come in P6.carica (colonne in ordine alfabetico). Un giorno si conta solo se ha le barre di
+    almeno il 90% dei titoli che le avevano il giorno prima (Alpaca non ha ancora tutto): altrimenti aspetta il giro dopo."""
+    giorni = pd.DatetimeIndex(d["spy"])
+    cal = giorni[giorni_chiusi(giorni, adesso)]
+    b = d["barre"]
+    b = b[b["ora"].isin(cal)].drop_duplicates(["simbolo", "ora"], keep="last")
+    P = {c: b.pivot(index="ora", columns="simbolo", values=c).reindex(cal).sort_index(axis=1) for c in ("Open", "Close", "Volume")}
+    while len(cal) > 1 and P["Close"].iloc[-1].notna().sum() < 0.9 * P["Close"].iloc[-2].notna().sum():
+        cal = cal[:-1]
+        P = {c: x.reindex(cal) for c, x in P.items()}
+    return {"P": P, "u": d["universo"]}
+
+
 # ------------------------------------------------------------------ righe del file
 def _pos_testo(r: pd.Series) -> str:
     return "SPY=1.0000|" + "|".join(f"{c}={r[c]:+.4f}" for c in r.index)
@@ -736,13 +915,15 @@ def _prossima(d, prova: int) -> date:
 
 def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetime, n_nuove: int, avvisi: list) -> str:
     ultimo = m["SPY"].index[-1].date() if len(m["SPY"]) else None
-    L = [f"# Paper a tavolino delle prove 60, 61, 35, 20, 50 e 56 (aggiornato {adesso:%Y-%m-%d %H:%M} New York)", "",
+    L = [f"# Paper a tavolino delle prove 60, 61, 35, 20, 50, 56 e 13 (aggiornato {adesso:%Y-%m-%d %H:%M} New York)", "",
          f"Solo calcoli, nessun ordine. 60 e 61: quote decise alla chiusura del 15/12/2026, ordini all'apertura del 16/12/2026; 35: decisione alla "
          f"chiusura del 17/12/2026, primo ordine all'apertura del 18/12/2026; 20 e 50: decisione alla chiusura del 17/12/2026, primo ordine alla "
-         f"chiusura del 18/12/2026; 56: prima decisione e primo ordine alla chiusura del 18/12/2026; ogni linea da 100. "
+         f"chiusura del 18/12/2026; 56: prima decisione e primo ordine alla chiusura del 18/12/2026; 13: prima decisione e primo ordine all'asta di "
+         f"chiusura del 18/12/2026, uscita all'asta d'apertura del giorno dopo; ogni linea da 100. "
          f"Le 60 rendono da apertura ad apertura (confronto: SPY-apertura); le 61 da chiusura a chiusura (confronto: SPY); la 35 e' nel QQQ solo "
          "nei giorni del segnale, liquidita' (zero) negli altri (confronto: QQQ tenuto, comprato all'apertura del 18/12); la 20, la 50 e la 56 sono "
-         "nello SPY o fuori (zero, contanti tolti), da chiusura a chiusura (confronto: SPY dalla chiusura del 17/12; per la 56 del 18/12). "
+         "nello SPY o fuori (zero, contanti tolti), da chiusura a chiusura (confronto: SPY dalla chiusura del 17/12; per la 56 del 18/12); la 13 e' "
+         "lunga e corta in pari solo di notte (confronto: SPY dalla chiusura del 18/12, solo per riferimento). "
          f"Ultimo giorno chiuso usato: {ultimo}. Righe nuove in questo giro: {n_nuove}."]
     prov = DECISIONE_INIZIALE not in m["SPY"].index
     if prov:
@@ -754,17 +935,20 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
     spy_val = {r["data"]: float(r["valore"]) for r in righe_file if r["linea"] == "SPY" and r["tipo"] == "giorno"}
     for n in LINEE:
         r = ult.get(n)
-        if r is None:
+        if r is None or n in LINEE_13[1:]:               # le due serie di costo in piu' della 13 stanno nella riga della 13-notte
             continue
         base = "SPY-apertura" if n.startswith("60") else ("QQQ" if n in LINEE_35 else "SPY")
         v, vb = float(r["valore"]), float(ult[base]["valore"]) if base in ult else float("nan")
-        if n in LINEE_20_50 + LINEE_56:                   # stessa base: lo SPY dalla chiusura del 17/12 (56: del 18/12) allo stesso giorno della linea
-            d0, d1 = str((INIZIO_56 if n in LINEE_56 else DECISIONE_NUOVE).date()), r["data"]
+        if n in LINEE_20_50 + LINEE_56 + LINEE_13:       # stessa base: lo SPY dalla chiusura del 17/12 (56 e 13: del 18/12) allo stesso giorno della linea
+            d0, d1 = str((INIZIO_56 if n in LINEE_56 + LINEE_13 else DECISIONE_NUOVE).date()), r["data"]
             vb = 100 * spy_val[d1] / spy_val[d0] if d0 in spy_val and d1 in spy_val else (100.0 if d1 == d0 else float("nan"))
-            base = "SPY dal 18/12" if n in LINEE_56 else "SPY dal 17/12"
+            base = "SPY dal 18/12" if n in LINEE_56 + LINEE_13 else "SPY dal 17/12"
         conf = "" if n in ("SPY", "SPY-apertura", "QQQ") else f"{base} {vb - 100:+.2f}%"
         diff = "" if n in ("SPY", "SPY-apertura", "QQQ") else f"{(v - vb):+.2f} punti"
-        L.append(f"| {n} | {v:.2f} | {v - 100:+.2f}% | {conf} | {diff} | {r['quota'].replace('|', ' ')} |")
+        q = r["quota"].replace("|", " ")
+        if n == LINEE_13[0]:
+            q += "; " + ", ".join(f"{k[8:]} {float(ult[k]['valore']):.2f}" for k in LINEE_13[1:] if k in ult)
+        L.append(f"| {n} | {v:.2f} | {v - 100:+.2f}% | {conf} | {diff} | {q} |")
     L += ["", "## Ultima decisione"]
     for n, v in V60.items():
         if n not in info:
@@ -826,7 +1010,20 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
             att = f"; righe ferme al {i['fine'].date()} in attesa dell'indice (ultimo pubblicato {i['epu'].date()})" if i["fine"] < i["ultimo"] else ""
             L.append(f"* {n}: {i['d'].date()} (dati fino al {P56.giorno_dati(i['d']).date()}): z {i['s']['z']:+.2f}, DZ4 {i['s']['DZ4']:+.2f} (soglia +1): "
                      f"{'SPY' if i['w'] > 0 else 'fuori'}; prossima decisione l'ultimo giorno di borsa della settimana dopo, ordine alla chiusura{att}.")
-    L += [f"Periodo chiuso: nessuna riga prima del {INIZIO.date()} (60 e 61) e del {INIZIO_35.date()} (35, QQQ, 20, 50 e 56) (controllo `controlla_righe`, "
+    n13 = LINEE_13[0]
+    if n13 in info:
+        i = info[n13]
+        if i["stato"] == "dati":
+            L.append(f"* {n13}: **dati non arrivati** in questo giro ({i['errore'][:80]}); si riprova al giro dopo.")
+        else:
+            pp = (f"lunghi {', '.join(i['pos'][0][:5])} ...; corti {', '.join(i['pos'][1][:5])} ..." if i["pos"] else "meno di 100 titoli: nessuna posizione")
+            if i["stato"] == "provvisoria":
+                L.append(f"* 13-notte (tre linee: costi della prova, +1 e +2 punti base per lato): **in attesa** della prima decisione del "
+                         f"{INIZIO_13.date()}; segnale provvisorio alla chiusura del {i['d'].date()} su {i['n']} titoli: {pp} (solo informazione, non scritto).")
+            else:
+                L.append(f"* 13-notte (tre linee: costi della prova, +1 e +2 punti base per lato): {i['d'].date()}, {i['n']} titoli: {pp}; entrata "
+                         "all'asta di chiusura, uscita all'asta d'apertura del giorno di borsa dopo.")
+    L += [f"Periodo chiuso: nessuna riga prima del {INIZIO.date()} (60 e 61) e del {INIZIO_35.date()} (35, QQQ, 20, 50, 56 e 13) (controllo `controlla_righe`, "
           f"righe nel file: {len(righe_file)})."]
     if avvisi:
         L.append(f"**Avviso**: {len(avvisi)} righe gia' scritte differiscono dal ricalcolo (restano come sono): {avvisi[0]}")
@@ -845,7 +1042,8 @@ def aggiorna(dati: dict | None = None, cartella: Path = QUI, adesso: datetime | 
     r35, i35 = righe_35(m)
     r2050, i2050 = righe_20_50(m)
     r56, i56 = righe_56(m, leggi(cartella / NOME_CSV))
-    righe, info = righe + r35 + r2050 + r56, {**info, **i35, **i2050, **i56}
+    r13, i13 = righe_13(m)
+    righe, info = righe + r35 + r2050 + r56 + r13, {**info, **i35, **i2050, **i56, **i13}
     n, avvisi = scrivi_nuove(cartella / NOME_CSV, righe)
     righe_file = leggi(cartella / NOME_CSV)
     controlla_righe(righe_file)

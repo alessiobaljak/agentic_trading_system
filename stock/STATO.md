@@ -157,3 +157,10 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 * Il proprietario: «ne abbiamo già due, usa l'altro». Il secondo conto demo (chiavi nei segreti dell'ambiente cloud, mai nel repository) risponde anche per gli ordini: attivo, 100.000 $ in contanti, vendita allo scoperto abilitata, nessuna posizione (letto il 17/12 da `paper-api.alpaca.markets/v2/account`).
 * Limite trovato prima di costruire: sul demo di Alpaca gli ordini alle aste («cls») scadono o si eseguono in parte (visto il 14/12 con la regola sul VIX) e i prezzi sono simulati: il demo NON misura il costo vero delle aste della prova 13. Proposta al proprietario: usare il secondo demo per le promosse su ETF (20, 50, 56) e lasciare la 13 a tavolino con i costi più alti. In attesa della sua scelta; nessun ordine mandato.
 * Libreria di fonti del proprietario (1.499 righe, 17/12): non nel repository; lo scout la legge per scrivere le prove dalla 92.
+
+## Secondo conto demo acceso (17 dicembre 2026, sera)
+* Il proprietario: «sì le tre ETF»: sul secondo conto demo girano 20-vigilia, 50-VIX9D e 56-incertezza, un terzo del conto ciascuna, un solo ordine SPY a mercato al giorno verso le 15:40 di New York (`stock/demo2/`, README). La 13 va nel paper a tavolino con tre livelli di costo (`stock/paper/`).
+* Revisione degli ordini: `stock/revisioni/2026-12-17-secondo-demo.md`, tre giri, APPROVE finale (37 test).
+* Lancio: routine nel cloud ogni giorno di borsa alle 15:40 di New York, `bash stock/demo2/giro.sh` (salva stato e giornale nel branch). Interruttore: file `stock/demo2/FERMO`.
+* Da fare (Medi del revisore, non fermano): un push fallito dopo un ordine lascia l'ordine senza riconciliazione nel giornale; la 56 sul demo decide 1-2 giorni dopo il paper perché il dato FRED arriva tardi (domanda aperta: nella prova 56 il dato del giovedì era davvero pubblicato prima della chiusura del venerdì?).
+* Consigliato al proprietario (non obbligatorio, il codice già lo vieta): spegnere la vendita allo scoperto e portare il margine a 1 sul secondo conto.

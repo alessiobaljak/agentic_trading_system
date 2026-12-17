@@ -36,7 +36,22 @@ def _dati(fine="2027-02-26", dff_fino=None, seme=3):
     cal = pd.date_range("2025-06-01", dff_fino or fine)
     out["DFF"] = pd.Series(4.0, index=cal)
     out["DTB3"] = pd.Series(3.8, index=cal)
+    out["P13"] = _dati_13(idx, rng)
     return out
+
+
+def _dati_13(idx, rng, n=130):
+    """Prova 13: barre giornaliere di n azioni finte (formato di Alpaca dopo _scarica_13), universo di 120 a caso per mese dal 12/2026."""
+    simboli = [f"S{k:03d}" for k in range(n)]
+    righe = []
+    for k, s in enumerate(simboli):
+        mu = rng.normal(0, 0.0005)                                       # una notte media diversa per titolo: il segnale ha qualcosa da ordinare
+        c = 40 * np.exp(np.cumsum(rng.normal(0, 0.015, len(idx))))
+        o = np.r_[c[0], c[:-1]] * np.exp(mu + rng.normal(0, 0.005, len(idx)))
+        righe.append(pd.DataFrame({"simbolo": s, "ora": idx, "Open": o, "Close": c, "Volume": rng.integers(10**5, 10**7, len(idx)).astype(float)}))
+    mesi = pd.date_range("2026-12-01", idx[-1], freq="MS")
+    u = pd.concat([pd.DataFrame({"mese": m, "simbolo": sorted(rng.choice(simboli, 120, replace=False))}) for m in mesi], ignore_index=True)
+    return {"barre": pd.concat(righe, ignore_index=True), "spy": idx, "universo": u}
 
 
 def _ora(g, h=17, m=0):
