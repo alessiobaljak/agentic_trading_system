@@ -1,0 +1,54 @@
+{
+ "A": {
+  "settimane": 208,
+  "settimane_con_coppie": 67,
+  "coppie_attive_medie": 0.41346153846153844,
+  "coppie_scelte_medie": 9.25,
+  "coppie_che_passano_il_controllo_medie": 45.73076923076923,
+  "quota_stesso_lato_F5": {
+   "long": 0.3370646766169154,
+   "short": 0.19776119402985073
+  },
+  "quota_stesso_lato_G1": {
+   "long": 0.3370646766169154,
+   "short": 0.19776119402985073
+  },
+  "corr_rango_segno_vs_F5": 0.09375036135380567,
+  "corr_rango_segno_vs_G1": 0.09375036135380567,
+  "corr_rango_segno_vs_rend7": -0.775067577514542,
+  "beta_btc_paniere": 0.0037735795778489323,
+  "settore_piu_frequente": "reti principali",
+  "quota_settore_piu_frequente": 0.5062370062370062,
+  "si_ferma": true,
+  "motivi": [
+   "già provata: inversione a una settimana (correlazione con il rendimento a 7 giorni sopra 0,6)",
+   "troppo poche coppie attive (media sotto 3): inconcludente"
+  ]
+ },
+ "B": {
+  "settimane": 208,
+  "settimane_con_coppie": 66,
+  "coppie_attive_medie": 0.3701923076923077,
+  "coppie_scelte_medie": 9.629807692307692,
+  "coppie_che_passano_il_controllo_medie": 175.0528846153846,
+  "quota_stesso_lato_F5": {
+   "long": 0.27525252525252525,
+   "short": 0.17676767676767677
+  },
+  "quota_stesso_lato_G1": {
+   "long": 0.27525252525252525,
+   "short": 0.17676767676767677
+  },
+  "corr_rango_segno_vs_F5": 0.29609443155779297,
+  "corr_rango_segno_vs_G1": 0.29609443155779297,
+  "corr_rango_segno_vs_rend7": -0.8783100656536798,
+  "beta_btc_paniere": 0.0016837037390235443,
+  "settore_piu_frequente": "reti principali",
+  "quota_settore_piu_frequente": 0.3939091362955567,
+  "si_ferma": true,
+  "motivi": [
+   "già provata: inversione a una settimana (correlazione con il rendimento a 7 giorni sopra 0,6)",
+   "troppo poche coppie attive (media sotto 3): inconcludente"
+  ]
+ }
+}
