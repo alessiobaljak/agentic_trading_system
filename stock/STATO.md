@@ -126,3 +126,8 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
   della chiusura; in media vicino a zero (stima del revisore, non misurata).
 * Da fare (Medio del revisore): rileggere l'esito dell'ordine e dare un allarme se, con il segnale acceso, la posizione è sotto il 90%
   delle quote (esecuzione parziale). Bassi: testi che parlano ancora di «cls» in strategia_vix.py e README.
+
+## 16 dicembre 2026: primo ordine eseguito della regola sul VIX
+* Pagina degli ordini di Alpaca (vista dal proprietario): SPY, a mercato, acquisto di 42 quote alle 15:40:42 di New York, stato «filled»,
+  42 su 42, prezzo medio 697,32 $. Posizione: 42 quote, 29.287,54 $ di costo. La terza correzione (ordine «day») funziona.
+* Da qui in avanti la regola vende tutto quando il segnale si spegne (VIX² sotto la volatilità di 10 giorni al quadrato).
