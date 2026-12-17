@@ -216,3 +216,90 @@ in «Oggetto».
 2. In caso di dato mancante si vuole «nessun ordine per nessuna strategia» (requisito del brief) o «la strategia senza dato tiene il peso di
    prima, le altre vanno avanti» (lettura del codice)? Il codice oggi fa la seconda senza dirlo a schermo.
 3. A che ora parte il lancio automatico e chi lo fa partire? Il controllo 5-30 minuti è giusto solo se il lancio parte da `next_close`.
+
+---
+
+## Seconda revisione (17 dicembre 2026, sera): correzioni degli Alti e `giro.sh`
+
+### Riepilogo e verdetto
+**REQUEST CHANGES, solo per `stock/demo2/giro.sh`.** Le correzioni in `esegui.py` chiudono i quattro Alti della prima revisione e reggono.
+Lo script del giro viola due delle richieste date: usa il rebase fra un tentativo e l'altro (la regola del repository è fetch e merge) e non
+ha un trailer fisso (copia quello dell'ultimo commit e, se manca, mette una riserva senza la riga `Claude-Session`). Test:
+`python3 -m pytest stock/demo2 -q` → **36 passed in 0,93 s** (1.233 avvisi di deprecazione, come prima). Prova in sola lettura alle 14:43 di
+New York: pesi 0/0/0, nessun ordine («mancano 76,4 minuti»), uscita 0, nessun file scritto. `bash -n giro.sh`: sintassi giusta. Lo script non è
+stato eseguito (farebbe commit e push). Nessun ordine mandato.
+
+### Alti della prima revisione: chiusi
+* **Alto 1 chiuso.** Prima dell'ordine si rileggono orologio, giorno di borsa, posizione e interruttore (`esegui.py:585-596`); dopo la
+  rilettura c'è solo la scrittura dello stato e l'invio (`:605-609`). Test `test_esegui.py:273-283`.
+* **Alto 2 chiuso** con la decisione della sessione principale: ogni errore vero blocca l'ordine (`:249-291` restituisce gli errori,
+  `:550` li mette fra i blocchi): fonte non arrivata, calcolo fallito, la 50 senza il segnale di ieri. L'attesa normale del FRED per la 56
+  non blocca (`:291`). Note e blocchi stampati a schermo anche nel giro vero (`:632-633`). Test `:285-297`.
+* **Alto 3 chiuso.** Lo stato con l'«ordine in volo» si scrive su disco prima dell'invio (`:607-609`); al giro dopo si riconcilia con l'id del
+  cliente (`:518-538`): ordine non arrivato vuol dire che lo stesso giorno si può ancora ordinare, ordine chiuso vuol dire parti aggiornate al
+  prezzo eseguito e riga del giornale completata (`_metti_riga` `:461-467`). Giornale con file temporaneo (`:366-374`). Test `:299-326`.
+* **Alto 4 chiuso.** Impronta del numero di conto (sha256, 16 caratteri, mai il numero in chiaro, `:427-429`) salvata al primo giro e
+  controllata a ogni giro (`:493-499`). Il primo giro si rifiuta in quattro casi: SPY già nel conto, ordini aperti, giornale senza stato,
+  ordini `demo2-*` passati (`:500-510`). Un rifiuto esce con codice 2 e un messaggio (`:640-645`). Test `:328-379`.
+* Chiusi anche: Medio 3 (prezzo più vecchio di 10 minuti blocca, `:554-555`), Medio 4 (giornale), Medio 5 (interruttore `stock/demo2/FERMO`,
+  letto due volte, `:551`, `:593`), Medio 6 (test), Basso 8 (posizione non intera rifiutata, `:486-487`; posizione riletta, `:591`).
+  Medio 2 (chiusure anticipate): nel giorno corto il giro delle 15:40 trova la borsa chiusa e salta; ora è scritto (`:438`), ma resta un
+  giorno di ritardo.
+
+### Problemi nuovi
+**Alto R1: rebase fra i tentativi di push (`giro.sh:47`).** `git fetch origin "$RAMO" && git rebase "origin/$RAMO"` riscrive i commit
+locali non ancora spinti. In una copia nuova c'è solo il commit dello stato, quindi oggi nessun commit di altri si perde. Però se nella copia ci
+fossero commit locali di un'altra sessione, o un commit di merge creato dal passo 1 (`:18`), il rebase li riscriverebbe e appiattirebbe il
+merge. È contro la regola del repository (fetch e merge). Correzione: `git fetch origin "$RAMO" && git merge --no-edit "origin/$RAMO" ||
+{ git merge --abort 2>/dev/null; ...; exit 1; }`, e nel test di `giro.sh` controllare che il testo non contenga `rebase`.
+
+**Alto R2: trailer non fisso (`giro.sh:9`, `:37-38`).** Il trailer si copia dall'ultimo commit
+(`git log -1 --format='%(trailers:only,unfold)'`). Quel commit può essere del proprietario (senza trailer), di un'altra sessione (con un
+`Claude-Session` diverso) o un merge, e la copia prende anche trailer di altro tipo. La riserva (`:9`) ha solo `Co-Authored-By`, senza
+`Claude-Session`. Ogni giorno partirebbe in automatico un commit con la firma sbagliata. Correzione: due righe fisse nel messaggio,
+`Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>` e `Claude-Session: https://claude.ai/code/session_01RPSK4moBBmrFiANN18oZ7F`,
+senza leggere `git log`. Il test di `giro.sh` deve controllare le due righe esatte. Va corretta anche la frase del README «con il trailer
+dell'ultimo commit» (`README.md:41`).
+
+**Medio R3: push fallito dopo un ordine.** Se i quattro push falliscono (`giro.sh:43-52`), la copia sparisce con lo stato di oggi. Il giorno
+dopo `stato.json` è quello di ieri, senza «ordine in volo» e senza il giro di oggi. I controlli di `:500-510` guardano solo il primo giro,
+quindi l'ordine di oggi su Alpaca (`demo2-<oggi>`) non viene riconciliato. La quantità resta giusta perché si calcola sulla posizione vera,
+ma giornale e parti restano senza quell'ordine. Correzione: a ogni giro, non solo al primo, rifiutare (o riconciliare) se Alpaca ha un ordine
+`demo2-*` eseguito che non compare in `giri`. Non ferma il commit.
+
+**Basso R4.** L'impronta è un hash corto di un numero corto: chi vuole può risalire al numero. Il numero di un conto demo è poco sensibile,
+quindi va bene così.
+
+### Cosa regge in `giro.sh`
+* Aggiunge e committa solo i tre file dello stato, per nome (`:8`, `:30`, `:39`, commit con elenco dei file). Mai `git add -A` o `.`
+  (verificato anche dal test `test_esegui.py:391-397`).
+* Nessun push forzato: nessun `--force`, `-f` o `+HEAD` (`:44`).
+* Se fetch, checkout o merge falliscono prima del giro, il giro non parte (`:14-18`): un giro non usa mai uno stato vecchio. Se il giro
+  fallisce, lo stato si salva comunque (`:22-23`), quindi un «ordine in volo» arriva al branch.
+* L'interruttore `stock/demo2/FERMO` si accende con un commit sul branch e il passo 1 lo porta nella copia prima del giro.
+
+### Domande aperte
+1. `RAMO="claude/brave-albattani-1b12fv"` è il branch giusto? `CLAUDE.md` dice che si lavora sul branch di default. Qui `origin/HEAD` non è
+   impostato e l'unico branch remoto visibile è quello, quindi non si verifica. Se la routine clona il branch di default, l'interruttore
+   `FERMO` e lo stato vanno messi su `RAMO`, non sul default.
+2. Chi imposta nome e indirizzo dell'autore del commit nella routine? Senza, `git commit` fallisce e il giro resta senza stato salvato (lo
+   script esce con 1).
+
+---
+
+## Terza revisione (17 dicembre 2026, sera): `giro.sh` dopo R1 e R2
+
+**APPROVE.** Ricontrollati solo `stock/demo2/giro.sh`, il test `test_giro_sh_merge_e_trailer_fisso` (`test_esegui.py:400-406`) e la sezione
+«Dove gira» del README (`README.md:38-44`). `python3 -m pytest stock/demo2 -q` → **37 passed**; `bash -n giro.sh` → sintassi giusta. Lo script
+non è stato eseguito e non è partito nessun ordine.
+* **R1 chiuso.** Fra i tentativi di push ora ci sono fetch e merge, con `merge --abort` e uscita se il merge fallisce (`giro.sh:52`). Nessun
+  rebase in tutto il file (il test lo controlla). Un merge non riscrive i commit di altri; un conflitto sui file dello stato ferma lo script
+  senza push.
+* **R2 chiuso.** Il trailer è fisso, due righe esatte (`giro.sh:9-10`), messo nell'ultimo paragrafo del messaggio (`:40-42`). Lo script non
+  legge più `git log` (il test lo controlla).
+* L'autore del commit si imposta solo se manca: «Claude», noreply@anthropic.com (`:14-15`), mai l'indirizzo del proprietario. Va bene.
+* Restano veri: solo i tre file dello stato aggiunti e committati per nome (`:8`, `:35`, `:43`); nessun push forzato (`:47`); niente giro se
+  fetch o merge iniziali falliscono (`:18-22`).
+* Domande chiuse: il branch `claude/brave-albattani-1b12fv` è quello di default. Lo dice la sessione principale, che l'ha verificato con
+  l'API di GitHub; non l'ho verificato io. L'autore lo imposta lo script.
+* Medio R3 (push fallito dopo un ordine) va nel backlog, come deciso dalla sessione principale.
