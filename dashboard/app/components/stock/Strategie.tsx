@@ -14,12 +14,17 @@ import datiGrezzi from './strategie.json';
  */
 interface Motivo { lettera: string; frase: string }
 interface Capitale { iniziale: number; finale: number | null; profitto: number | null; dal: string | null; al: string | null }
-interface Chiuso { versione: string; sharpe: number | null; annuo: number | null; discesa: number | null; giorni_guadagno: number | null; fine: string | null; file: string }
+interface Chiuso {
+  versione: string; sharpe: number | null; annuo: number | null; discesa: number | null; giorni_guadagno: number | null; fine: string | null; file: string;
+  spy_sharpe?: number | null; tipo?: string | null; giorni_con_posizione?: number | null; nota?: string | null;
+}
 interface Prova {
   numero: number | string; nome: string; esito: string; perche: string; motivi: Motivo[]; con_numeri: boolean;
   riga_tabella: string | null; versione: string | null; sharpe: number | null; annuo: number | null; discesa: number | null;
   giorni_guadagno: number | null; giorni_n: number | null; giorni_nota: string | null;
   anni: Record<string, number | null>; chiuso: Chiuso | null; capitale: Capitale;
+  /** la parola della colonna «2025-26» di ELENCO_PROVE.md e la regola di promozione del 17 dicembre */
+  parola_2025_26?: string | null; promossa?: boolean;
 }
 interface Dati {
   aggiornato: string; aggiornato_elenco: string; fonte: string; capitale_ipotesi: number; fine_2026: string | null;
@@ -237,7 +242,11 @@ function Scheda({ p }: { p: Prova }) {
       <div className={s.testa}>
         <span className={s.numero}>#{p.numero}</span>
         <h3 className={s.nome}>{p.nome}</h3>
-        <div className={s.esito}><Etichetta p={p} /><Motivi p={p} /></div>
+        <div className={s.esito}>
+          <Etichetta p={p} />
+          {p.promossa ? <span className={`${s.chip} ${s.chipSi}`}>Promossa al paper</span> : null}
+          <Motivi p={p} />
+        </div>
       </div>
 
       {g === 'numeri' ? (
@@ -275,13 +284,14 @@ function Scheda({ p }: { p: Prova }) {
                 {p.giorni_nota ? <div><b>Giorni</b>: {p.giorni_nota}</div> : null}
                 {p.chiuso ? (
                   <div>
-                    <b>2025-2026, il periodo chiuso</b> (fino al {dataIt(p.chiuso.fine ?? dati.fine_2026)}): Sharpe {num(p.chiuso.sharpe)} (borsa {num(SPY.chiuso?.sharpe)})
+                    <b>2025-2026, il periodo chiuso</b> (fino al {dataIt(p.chiuso.fine ?? dati.fine_2026)}): Sharpe {p.chiuso.nota ?? num(p.chiuso.sharpe)} (borsa {num(p.chiuso.spy_sharpe ?? SPY.chiuso?.sharpe)})
+                    {p.parola_2025_26 ? <> · <b>{p.parola_2025_26}</b></> : null}
                     {p.chiuso.annuo != null ? <> · annuo {perc(p.chiuso.annuo)}</> : null}
                     {p.chiuso.discesa != null ? <> · perdita massima {perc(p.chiuso.discesa)}</> : null}
                     {p.chiuso.giorni_guadagno != null ? <> · giorni in guadagno {num(p.chiuso.giorni_guadagno, 1)}%</> : null}
                     <br />Versione: {p.chiuso.versione}<br /><small>Fonte: {p.chiuso.file}</small>
                   </div>
-                ) : <div><b>2025-2026</b>: il periodo chiuso non è ancora stato aperto per questa prova.</div>}
+                ) : <div><b>2025-2026</b>: {p.parola_2025_26 ? `${p.parola_2025_26} (vedi ELENCO_PROVE.md).` : 'il periodo chiuso non è ancora stato aperto per questa prova.'}</div>}
               </div>
             </div>
           ) : null}
