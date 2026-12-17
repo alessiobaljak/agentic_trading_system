@@ -1,0 +1,63 @@
+{
+ "settimane_F5": 208,
+ "giorni_G1": 1456,
+ "spearman_rho_F6_F5": [
+  0.28488111784135756,
+  208
+ ],
+ "spearman_rho_VB_A_G1": [
+  0.12100999758661111,
+  1456
+ ],
+ "spearman_rho_VB_B_G1": [
+  0.0834454425026068,
+  1456
+ ],
+ "F5_A": {
+  "quota_m_0,5": 0.4855769230769231,
+  "cambi_di_m_all_anno": 6.75,
+  "quota_passi_con_cambio": 0.13043478260869565,
+  "spese_dei_cambi_alte": false,
+  "passi_con_m_1": 107
+ },
+ "F5_B": {
+  "quota_m_0,5": 0.47596153846153844,
+  "cambi_di_m_all_anno": 7.0,
+  "quota_passi_con_cambio": 0.13526570048309178,
+  "spese_dei_cambi_alte": false,
+  "passi_con_m_1": 109
+ },
+ "G1_A": {
+  "quota_m_0,5": 0.49175824175824173,
+  "cambi_di_m_all_anno": 11.280906593406593,
+  "quota_passi_con_cambio": 0.030927835051546393,
+  "spese_dei_cambi_alte": false,
+  "passi_con_m_1": 740
+ },
+ "G1_B": {
+  "quota_m_0,5": 0.47115384615384615,
+  "cambi_di_m_all_anno": 11.531593406593407,
+  "quota_passi_con_cambio": 0.03161512027491409,
+  "spese_dei_cambi_alte": false,
+  "passi_con_m_1": 770
+ },
+ "descrittivo": {
+  "spearman_rho_vol30_F5": [
+   0.25191494241837487,
+   208
+  ],
+  "spearman_rho_btc30_F5": [
+   -0.5463440068703226,
+   208
+  ],
+  "spearman_rho_vol30_G1": [
+   0.2631240805978475,
+   1456
+  ],
+  "spearman_rho_btc30_G1": [
+   -0.5386392820928549,
+   1456
+  ]
+ },
+ "ferma": []
+}
