@@ -1,0 +1,2 @@
+prova,versione,tipo,sharpe_oltre_contanti,annuo_conto,discesa_max,giorni_in_guadagno,giorni_con_posizione,anno_2025,anno_2026,spy_sharpe_oltre_contanti,spy_anno_2025,spy_anno_2026,giorni,inizio,fine
+63,serie_4 (V4: zombie con cassa operativa negativa + SPY in dollari),C,0.49647337134709874,0.11826951984184952,-0.16703751927579924,0.49382716049382713,486,0.08363725227467778,0.14584726459056752,0.46338593076610585,0.1771905127643978,0.04234922498562943,488,2025-01-02,2026-12-11

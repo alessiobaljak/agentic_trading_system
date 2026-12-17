@@ -85,3 +85,21 @@ def scrivi_md_finale(riga: dict, cartella, come: str) -> None:
     g.scrivi_md(riga, cartella, come)
     t = f.read_text(encoding="utf-8")
     f.write_text(pre + "\n---\n" + t + f"\nGiorni con una posizione aperta: {riga.get('giorni_con_posizione')} su {riga['giorni']}.\n", encoding="utf-8")
+
+
+# ------------------------------------------------------------------ dati comuni estesi (cartella propria, i file delle prove non si toccano)
+AL = g.DATI / "chiuso_c_alias"
+
+
+def alias_base() -> "Path":
+    """Sposta la fine dei dati all'11/12/2026 e prepara in dati/chiuso_c_alias/ le copie con lo stesso formato dei file della prova:
+    SPY.csv (Yahoo, colonne Adj Close, Close, High, Low, Open, Volume) e p61_fred_DTB3.csv (DTB3 gia' scaricato con curl). Restituisce la cartella."""
+    g.sposta_fine()
+    AL.mkdir(exist_ok=True)
+    d = g.yahoo("SPY").rename(columns={"AdjClose": "Adj Close"})[["Adj Close", "Close", "High", "Low", "Open", "Volume"]]
+    d.index.name = "Date"
+    d.to_csv(AL / "SPY.csv")
+    t = g.tassi().rename("DTB3")
+    t.index.name = "Date"
+    t.to_csv(AL / "p61_fred_DTB3.csv")
+    return AL

@@ -1,0 +1,2 @@
+prova,versione,tipo,sharpe_oltre_contanti,annuo_conto,discesa_max,giorni_in_guadagno,giorni_con_posizione,anno_2025,anno_2026,spy_sharpe_oltre_contanti,spy_anno_2025,spy_anno_2026,giorni,inizio,fine
+75,"V2 (SPY secondo la direzione della Fed, orizzonte 63 giorni)",C,0.7812171494273477,0.16483458126761974,-0.18642328972130617,0.540045766590389,437,0.18047036038785236,0.13832472557938846,0.46338593076610585,0.1771905127643978,0.04234922498562943,488,2025-01-02,2026-12-11
