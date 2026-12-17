@@ -148,3 +148,7 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 * Prove nuove 89, 90, 91 (regole dello scout, eseguite sul 2016-2024): nessuna passa. La più interessante è la 91 (colleghi del settore dopo i conti): Sharpe 0,76, beta circa zero, ma 3 anni negativi e t 1,87; possibile seguito con la data dei conti stimata senza guardare avanti.
 * Da ricontrollare: nella 89 lo SPY di confronto vale 1,04 (di solito 0,73).
 * Decisioni aperte del proprietario: sconto per il numero di versioni sì o no (prova 88); secondo conto demo per la prova 13.
+
+## Decisione del proprietario, 17 dicembre 2026: lo sconto resta
+* «Teniamo lo sconto»: nelle prove delle azioni la probabilità di non essere fortuna si conta con lo sconto per il numero di versioni provate (come in `REGOLE_COMUNI.md`). Vale per tutte le prove, quelle fatte e le prossime.
+* Effetto: la prova 88 (IEF negli ultimi 3 giorni del mese) resta bocciata (0,71 con lo sconto, soglia 0,80); il suo 2025-2026 non si apre. Le quattro promosse (13, 20, 50, 56) non cambiano.
