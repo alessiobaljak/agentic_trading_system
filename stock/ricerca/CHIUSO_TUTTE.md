@@ -1,0 +1,82 @@
+# Apertura del periodo chiuso per tutte le prove (decisione del proprietario del 17 dicembre 2026)
+
+Il proprietario: «aprilo per tutte una alla volta e poi aggiorna la tabella». Prima di aprire si fissa QUI, per ogni prova, la sola
+versione che si calcola sul 2025-2026: quella della tabella di `ELENCO_PROVE.md` (Sharpe più alto sul 2016-2024, scelta prima di vedere
+il periodo chiuso). Stesso codice della prova, nessun ritocco. Periodo: dal 2 gennaio 2025 all'11 dicembre 2026. Ogni prova: prima
+`vault.segna_apertura(n, ...)`, poi il calcolo, poi `prova_NNN/CHIUSO_2025_2026.md` e `prova_NNN/risultati/chiuso_2025_2026.csv`
+(una riga: Sharpe oltre i contanti, annuo sul conto, discesa, giorni in guadagno, 2025, 2026). Le prove 40, 60 e 61 sono già aperte.
+
+| Prova | Versione fissata (file · colonna) |
+|---|---|
+| 3 | rendimenti_variante_3 · netto |
+| 004->039 | p4_misurato_variante3 · rendimento |
+| 5 | rendimenti_variante_3 · netto |
+| 006->039 | p6_misurato_W252 · mis |
+| 7 | serie_v3_scritti · rendimento_netto |
+| 8 | rendimenti_3_ufficiale · netto |
+| 10 | serie_yahoo_2 · netto |
+| 11 | serie_variante_2 · rendimento_netto |
+| 12 | serie_2 · meta |
+| 13 | serie_1 · netto |
+| 14 | serie_variante_2 · netto |
+| 15 | rendimenti_variante_2 · netto |
+| 16 | serie_1 · netto |
+| 17 | serie_v3_peso1_senza_leva · 0 |
+| 018->039 | serie_nette · 2 tendenza K252 S21 |
+| 19 | serie_nette · VWAP |
+| 20 | serie_nette · CAL |
+| 021->039 | serie_nette · ASIMM |
+| 22 | serie_nette · RIACQUISTI |
+| 23 | serie_nette · RIACQUISTI_PULITI |
+| 26 | serie_nette · VENERDI |
+| 27 | serie_nette · SC_13D |
+| 28 | serie_nette · G miscele classi |
+| 29 | serie_nette · b media dei segni |
+| 031->039 | serie_nette · 1 rimbalzo K3 |
+| 32 | serie_nette · A acquisti |
+| 33 | serie_nette · B residuo |
+| 34 | serie_nette · B premio |
+| 35 | serie_nette · A IBS |
+| 36 | serie_nette · V2_maggioranza_9_su_17 |
+| 37 | serie_nette · 1_di_serie |
+| 38 | serie_nette · 5_oversold_bounce |
+| 40 | serie_nette · X2_TLT |
+| 41 | serie_nette · V5_ordine_apertura_w36 |
+| 42 | serie_nette · V1_media_M50 |
+| 43 | serie_nette · V5_SOXL_SOXS_mensile |
+| 45 | serie_nette · mensile |
+| 49 | rendimenti_giornalieri · 7 |
+| 50 | serie_nette · B3_VIX9D_sopra_VIX_fuori |
+| 51 | serie_nette · 12_C_H10_spy |
+| 53 | rendimenti_giornalieri · 8 |
+| 54 | rendimenti_giornalieri · 1 |
+| 55 | rendimenti_giornalieri · 1 |
+| 56 | rendimenti_giornalieri · 4 |
+| 57 | rendimenti_giornalieri · 4 |
+| 58 | rendimenti_giornalieri · V1_SVXY_calma |
+| 59 | rendimenti_giornalieri · 2 |
+| 60 | rendimenti_giornalieri · V2 |
+| 61 | rendimenti_giornalieri · V2_126_lunghe_e_cort |
+| 62 | rendimenti_giornalieri · V2 |
+| 63 | serie_4 · netto |
+| 64 | rendimenti_giornalieri · V3 |
+| 65 | rendimenti_giornalieri · V4_tendenza_fattori_ |
+| 66 | rendimenti_giornalieri · V4 |
+| 67 | rendimenti_giornalieri · V2 |
+| 68 | rendimenti_giornalieri_netti · V4 |
+| 69 | rendimenti_giornalieri_conto · V1 |
+| 71 | rendimenti_giornalieri_conto · V2 |
+| 73 | rendimenti_giornalieri · V4_quattro_fondi_gam |
+| 74 | rendimenti_giornalieri_conto · V5 |
+| 75 | rendimenti_giornalieri_conto · V2 |
+| 76 | rendimenti_giornalieri_conto · V2 (dal 2019) |
+| 77 | nessuna serie giornaliera salvata (non misurabile: simboli trovati solo per il 43,5% degli accordi, nessun rendimento calcolato) |
+| 78 | rendimenti_giornalieri · V4 |
+| 79 | nessuna serie giornaliera salvata (prova non eseguita: manca il dato dei simboli; ci sono solo le regole) |
+| 80 | rendimenti_giornalieri · V2_solo_lunghi |
+| 81 | rendimenti_giornalieri · V5 |
+| 82 | rendimenti_giornalieri_conto · V4 |
+| 83 | rendimenti_giornalieri_conto · V3 |
+| 84 | serie_giornaliere_passate_all_esame · V5 |
+| 85 | rendimenti_giornalieri_conto · V1 |
+| SPY (borsa tenuta) | SPY · SPY_tenuto |

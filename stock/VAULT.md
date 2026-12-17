@@ -13,3 +13,8 @@ solo i propri dati chiusi»):
   guadagno per unità di rischio, accanto allo SPY: lo dicono le sue regole, scritte prima.
 * Il controllo nel codice: `stock/ricerca/vault.py` (scritto con la prima prova) rifiuta di salvare una serie che passa il 31 dicembre
   2024, salvo per la prova aperta, registrata in `stock/ricerca/aperture.json`.
+
+## 17 dicembre 2026: periodo chiuso aperto per tutte le prove
+Il proprietario: «aprilo per tutte una alla volta e poi aggiorna la tabella». Le versioni da calcolare sono fissate prima in
+`ricerca/CHIUSO_TUTTE.md`. Da questo momento il 2025-2026 non è più un periodo mai visto per nessuna delle prove 1-85: un'idea nuova che
+somiglia a una di queste non ha più un periodo pulito; lo si scrive nel registro.
