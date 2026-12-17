@@ -116,8 +116,9 @@ Come leggere le colonne:
 - **Anni**: guadagno o perdita del conto in quell'anno, in punti percentuali. Vuoto = la prova non copre quell'anno.
 
 «004->039» vuol dire la prova 4 rifatta nella 39 con i costi misurati. Le prove 1, 2, 46, 47 hanno salvato solo le misure riassunte (sono
-nel registro), le 9, 24, 25, 44, 48, 52, 70, 72, 77, 79 non hanno risultati (dati mancanti), la 30 è una misura dei costi; le 76-85 sono
-più nuove di questo elenco: i loro numeri sono in `REGISTRO.md` e nel `RISULTATI.md` di ciascuna.
+nel registro), le 9, 24, 25, 44, 48, 52, 70, 72, 77, 79 non hanno risultati (dati mancanti), la 30 è una misura dei costi. Le 76-85 sono
+state aggiunte il 17 dicembre 2026 con lo stesso calcolo, dalle serie salvate nella cartella `risultati/` di ciascuna (tutte sul conto, interessi
+compresi; controlli e placebo esclusi); le 77 e 79 non hanno serie. Le righe 63, 64, 66 e 67 sono state corrette lo stesso giorno (nota sotto la tabella).
 
 | # | Versione migliore (file) | Sharpe oltre i contanti | Annuo sul conto | Discesa max | Giorni in guadagno | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -171,18 +172,47 @@ più nuove di questo elenco: i loro numeri sono in `REGISTRO.md` e nel `RISULTAT
 | 60 | rendimenti_giornalieri · V2 | 0,86 | +13,0% | -21,3% | 56,4% | +16,0 | +21,8 | -5,0 | +25,5 | +5,2 | +27,9 | -14,8 | +25,2 | +24,0 |
 | 61 | rendimenti_giornalieri · V2_126_lunghe_e_cort | 0,22 | +3,6% | -19,2% | 52,1% | +4,2 | -5,8 | -3,4 | +12,8 | +21,0 | +5,3 | +13,8 | -12,5 | +0,9 |
 | 62 | rendimenti_giornalieri · V2 | 0,78 | +18,6% | -36,7% | 55,5% |  |  |  | +32,6 | +21,8 | +33,1 | -14,2 | +21,9 | +22,9 |
-| 63 | serie_4 · netto | -0,29 | -13,1% | -89,7% | 50,4% | -9,7 | -3,9 | +3,1 | +5,0 | -62,0 | -29,2 | -3,2 | +7,9 | +11,8 |
-| 64 | rendimenti_giornalieri · V3 | 1,13 | +9,9% | -19,9% | 57,7% | +1,3 | +1,1 | +8,3 | +14,3 | -4,7 | +15,7 | +15,1 | +23,9 | +14,0 |
+| 63 | serie_4 · netto | -0,35 | -14,9% | -90,0% | 50,3% | -9,9 | -4,8 | +1,1 | +2,9 | -62,1 | -29,3 | -5,1 | +2,6 | +6,4 |
+| 64 | rendimenti_giornalieri · V3 | 0,83 | +7,7% | -19,9% | 52,8% | +1,0 | +0,1 | +6,2 | +11,9 | -5,1 | +15,6 | +12,8 | +17,9 | +8,5 |
 | 65 | rendimenti_giornalieri · V4_tendenza_fattori_ | -0,23 | +0,9% | -14,0% | 50,4% | +3,1 | -0,5 | +0,7 | +0,9 | +7,5 | -1,9 | -3,6 | -0,5 | +2,6 |
-| 66 | rendimenti_giornalieri · V3 | 1,77 | +4,0% | -3,3% | 73,2% | +0,6 | +2,1 | +4,4 | +4,3 | -1,6 | +0,1 | +4,0 | +11,0 | +12,4 |
-| 67 | rendimenti_giornalieri · V2 | 2,38 | +5,0% | -1,5% | 95,0% | -0,1 | +2,3 | +4,9 | +4,6 | +2,3 | +0,7 | +4,3 | +11,1 | +10,8 |
+| 66 | rendimenti_giornalieri · V4 | 0,12 | +2,4% | -14,5% | 52,0% | +0,0 | +0,8 | +4,9 | +2,5 | -2,7 | +0,5 | -0,6 | +8,5 | +8,3 |
+| 67 | rendimenti_giornalieri · V2 | 0,51 | +2,8% | -1,6% | 49,5% | -0,1 | +1,3 | +2,9 | +2,4 | +2,0 | +0,6 | +2,2 | +5,6 | +5,4 |
 | 68 | rendimenti_giornalieri_netti · V4 | 0,30 | +3,1% | -10,3% | 48,2% | -0,1 | +1,4 | +4,5 | +1,2 | +6,4 | -2,8 | +8,8 | +3,6 | +5,4 |
 | 69 | rendimenti_giornalieri_conto · V1 | 0,92 | +22,0% | -44,3% | 62,0% | +20,7 | +9,1 | +32,1 | +39,9 | +11,7 | +31,5 | -23,6 | +54,8 | +40,8 |
 | 71 | rendimenti_giornalieri_conto · V2 | 0,47 | +7,3% | -34,3% | 55,6% | +13,4 | +10,0 | -7,5 | +15,4 | +13,3 | +1,8 | -6,9 | +16,5 | +13,0 |
 | 73 | rendimenti_giornalieri · V4_quattro_fondi_gam | -0,22 | +0,4% | -14,6% | 47,7% | -5,5 | -3,6 | +0,7 | -3,5 | +5,3 | -2,4 | +11,5 | +0,3 | +2,2 |
 | 74 | rendimenti_giornalieri_conto · V5 | 0,34 | +4,3% | -7,9% | 51,1% | +1,6 | +1,1 | -5,3 | +2,2 | +19,5 | +8,1 | +6,3 | +6,2 | +0,8 |
 | 75 | rendimenti_giornalieri_conto · V2 | 0,66 | +10,8% | -34,0% | 56,1% | +3,6 | +5,3 | +2,2 | +11,5 | +17,6 | +28,7 | -2,3 | +9,6 | +24,9 |
+| 76 | rendimenti_giornalieri_conto · V2 (dal 2019) | 0,92 | +3,9% | -3,8% | 64,5% |  |  |  | +4,6 | +1,0 | -0,6 | -0,9 | +9,1 | +11,0 |
+| 77 | nessuna serie giornaliera salvata (non misurabile: simboli trovati solo per il 43,5% degli accordi, nessun rendimento calcolato) | — | — | — | — | | | | | | | | | |
+| 78 | rendimenti_giornalieri · V4 | 0,06 | +2,2% | -10,7% | 49,5% | -0,3 | +1,1 | +2,9 | +0,8 | -0,7 | -0,2 | +0,9 | +9,3 | +5,9 |
+| 79 | nessuna serie giornaliera salvata (prova non eseguita: manca il dato dei simboli; ci sono solo le regole) | — | — | — | — | | | | | | | | | |
+| 80 | rendimenti_giornalieri · V2_solo_lunghi | 0,11 | +2,6% | -27,4% | 51,2% | +4,6 | +5,9 | -2,7 | +17,6 | -24,4 | +2,8 | +10,4 | +7,2 | +8,0 |
+| 81 | rendimenti_giornalieri · V5 | -0,34 | +1,2% | -4,2% | 50,4% | +0,3 | +0,9 | +0,5 | +2,5 | +0,4 | +0,0 | -3,3 | +4,8 | +5,1 |
+| 82 | rendimenti_giornalieri_conto · V4 | 0,58 | +7,3% | -21,6% | 54,2% | +5,4 | +13,9 | +5,3 | +7,0 | +13,2 | +21,2 | -20,0 | +9,2 | +16,5 |
+| 83 | rendimenti_giornalieri_conto · V3 | 0,59 | +10,8% | -21,5% | 46,8% | +27,9 | +8,4 | -14,1 | +18,8 | +5,1 | +8,5 | -8,3 | +48,0 | +14,3 |
+| 84 | serie_giornaliere_passate_all_esame · V5 | 0,33 | +3,2% | -3,9% | 55,4% | -0,3 | +0,6 | +3,7 | +1,0 | +9,7 | -1,1 | +4,8 | +1,3 | +9,5 |
+| 85 | rendimenti_giornalieri_conto · V1 | 0,74 | +11,7% | -26,8% | 52,4% | +0,9 | +12,8 | -0,6 | +21,4 | +14,4 | +31,2 | -13,9 | +24,5 | +22,3 |
 | SPY (borsa tenuta) | SPY · SPY_tenuto | 0,73 | +14,4% | -33,7% | 54,9% | +12,0 | +21,7 | -4,6 | +31,2 | +18,3 | +28,7 | -18,2 | +26,2 | +24,9 |
 
-**Le tracce vere, da cui ripartire:** la regola sul VIX (34, sul conto demo), le società comprate in contanti (66), le uscite dall'S&P 500
-(67), la prima metà del mese (85). Nessuna da sola basta.
+**Nota del 17 dicembre 2026 (correzioni e letture).**
+- **63, 64, 66, 67 corrette.** Le loro serie hanno già dentro gli interessi dei contanti (lo scrivono il `VERIFICA.md` e il `RISULTATI.md` di ciascuna:
+  il capitale fermo rende `DTB3`), ma nell'elenco della prova 76 (`ricerca/prova_076/universo.csv`) erano segnate «E», cioè già oltre i contanti. Così
+  gli interessi restavano nello Sharpe e venivano contati due volte nell'«annuo sul conto». Rifatte come serie sul conto (oltre i contanti = serie meno
+  i contanti): 66 da 1,77 (V3) a 0,12 (V4); 67 da 2,38 a 0,51 (V2); 64 da 1,13 a 0,83 (V3, ora uguale a `RISULTATI.md`: +7,7% l'anno, 2020 -5,1%);
+  63 da -0,29 a -0,35. I «giorni in guadagno» delle 66 e 67 (73% e 95%) erano i giorni senza posizioni, in cui la serie è solo interesse e quindi sempre
+  positiva: contando solo i giorni con una posizione sono 52,0% e 49,5% (stesso conteggio per la 64; i loro interessi sono calcolati a 360 giorni di
+  calendario, quindi nei giorni fermi il resto non è zero e va tolto a parte). Il registro lo dice già: la 67 senza interessi fa Sharpe 0,46-0,50, la 66 0,01-0,12.
+  Anche la prova 76 ha letto 66 e 67 come «E»: il guadagno della sua V2, che veniva proprio da 66 e 67, va rifatto con il tipo giusto.
+- **13 (giusta, ma da leggere bene).** È una posizione notturna lunga e corta in pari (beta 0), quindi «E» è giusto: lo Sharpe 1,17 è oltre i contanti.
+  Gli anni in tabella sono sul conto, cioè con gli interessi sul capitale fermo: per questo sembrano tutti positivi. Oltre i contanti, che è quello
+  che l'esame guarda, il 2019 fa -1,0% e il 2023 -3,3% (`prova_013/RISULTATI.md`: «bocciata solo dagli anni»). Il 2016 è un mese solo (dal 28 novembre).
+- **27 (giusta, ma senza valore).** La versione con lo Sharpe più alto (SC_13D tenuta 5, lungo contro lo SPY) ha una posizione in 3 giorni su 2.201:
+  il 75% di «giorni in guadagno» è 3 giorni su 4, e l'annuo +2,1% e gli anni sono solo gli interessi dei contanti (oltre i contanti +0,09% l'anno).
+  Le tenute 21 e 63, con posizioni vere, fanno Sharpe -0,79 e -1,10.
+- **76-85.** La 76 parte dal 2019 (le serie prima servono a scegliere). La 81 qui è misurata sul 2016-2024: il suo esame era sul 2009-2024 (Sharpe 0,06
+  nel registro). La 84 V5 ha solo 74 notti in posizione: la prova la dice «non misurabile» (soglia 200 notti).
+
+**Le tracce vere, da cui ripartire (corretto il 17 dicembre):** la regola sul VIX (34, sul conto demo) e la prima metà del mese (85).
+Le società comprate in contanti (66) e le uscite dall'S&P 500 (67) sembravano tracce, ma i loro numeri contenevano due volte gli interessi
+dei soldi fermi: corretti, valgono Sharpe 0,12 e 0,51 oltre i contanti (vedi la nota sopra). Nessuna basta da sola.
