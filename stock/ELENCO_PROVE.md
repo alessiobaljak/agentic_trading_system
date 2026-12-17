@@ -213,6 +213,10 @@ compresi; controlli e placebo esclusi); le 77 e 79 non hanno serie. Le righe 63,
 - **76-85.** La 76 parte dal 2019 (le serie prima servono a scegliere). La 81 qui è misurata sul 2016-2024: il suo esame era sul 2009-2024 (Sharpe 0,06
   nel registro). La 84 V5 ha solo 74 notti in posizione: la prova la dice «non misurabile» (soglia 200 notti).
 
+**Nota sulla prova 27 (17 dicembre):** la versione in tabella (SC_13D, tenuta 5 giorni) ha avuto una posizione aperta in soli 4 giorni su
+2.201: il 75% è 3 giorni su 4 e l'annuo +2,1% sono quasi solo interessi (oltre i contanti +0,09% l'anno). Non vuol dire niente. Le versioni
+con tenute vere (21 e 63 giorni) hanno Sharpe −0,79 e −1,10.
+
 **Le tracce vere, da cui ripartire (corretto il 17 dicembre):** la regola sul VIX (34, sul conto demo) e la prima metà del mese (85).
 Le società comprate in contanti (66) e le uscite dall'S&P 500 (67) sembravano tracce, ma i loro numeri contenevano due volte gli interessi
 dei soldi fermi: corretti, valgono Sharpe 0,12 e 0,51 oltre i contanti (vedi la nota sopra). Nessuna basta da sola.
