@@ -1,6 +1,6 @@
-# Paper a tavolino delle prove 60, 61, 35, 20 e 50 (aggiornato 2026-12-17 03:41 New York)
+# Paper a tavolino delle prove 60, 61, 35, 20, 50 e 56 (aggiornato 2026-12-17 08:12 New York)
 
-Solo calcoli, nessun ordine. 60 e 61: quote decise alla chiusura del 15/12/2026, ordini all'apertura del 16/12/2026; 35: decisione alla chiusura del 17/12/2026, primo ordine all'apertura del 18/12/2026; 20 e 50: decisione alla chiusura del 17/12/2026, primo ordine alla chiusura del 18/12/2026; ogni linea da 100. Ultimo giorno chiuso usato: 2026-12-16. Righe nuove in questo giro: 0.
+Solo calcoli, nessun ordine. 60 e 61: quote decise alla chiusura del 15/12/2026, ordini all'apertura del 16/12/2026; 35: decisione alla chiusura del 17/12/2026, primo ordine all'apertura del 18/12/2026; 20 e 50: decisione alla chiusura del 17/12/2026, primo ordine alla chiusura del 18/12/2026; 56: prima decisione e primo ordine alla chiusura del 18/12/2026; ogni linea da 100. Le 60 rendono da apertura ad apertura (confronto: SPY-apertura); le 61 da chiusura a chiusura (confronto: SPY); la 35 e' nel QQQ solo nei giorni del segnale, liquidita' (zero) negli altri (confronto: QQQ tenuto, comprato all'apertura del 18/12); la 20, la 50 e la 56 sono nello SPY o fuori (zero, contanti tolti), da chiusura a chiusura (confronto: SPY dalla chiusura del 17/12; per la 56 del 18/12). Ultimo giorno chiuso usato: 2026-12-16. Righe nuove in questo giro: 0.
 
 | Linea | Valore | Da inizio | Confronto sulla stessa base | Differenza | Quota o posizioni ora |
 |---|---|---|---|---|---|
@@ -11,8 +11,6 @@ Solo calcoli, nessun ordine. 60 e 61: quote decise alla chiusura del 15/12/2026,
 | SPY | 100.61 | +0.61% |  |  | SPY=1.0000 |
 | SPY-apertura | 100.00 | +0.00% |  |  | SPY=1.0000 |
 
-Le 60 rendono da apertura ad apertura (confronto: SPY-apertura); le 61 da chiusura a chiusura (confronto: SPY); la 35 e' nel QQQ solo nei giorni del segnale, liquidita' (zero) negli altri (confronto: QQQ tenuto, comprato all'apertura del 18/12); la 20 e la 50 sono nello SPY o fuori (zero, contanti tolti), da chiusura a chiusura (confronto: SPY dalla chiusura del 17/12).
-
 ## Ultima decisione
 * 60-V1: 2026-12-15: volatilita' 27.3% l'anno, obiettivo 0.549, quota tenuta 0.549 (banda 0,10); prossima decisione 2026-12-18, ordine all'apertura dopo.
 * 60-V5: 2026-12-15: volatilita' 27.3% l'anno, obiettivo 0.732, quota tenuta 0.732 (banda 0,10); prossima decisione 2026-12-18, ordine all'apertura dopo.
@@ -21,5 +19,5 @@ Le 60 rendono da apertura ad apertura (confronto: SPY-apertura); le 61 da chiusu
 * 35-IBS-QQQ: **in attesa** della chiusura del 2026-12-17; IBS provvisorio del 2026-12-16: 0.789 (soglia 0.1; solo informazione, non scritto).
 * 20-vigilia: 2026-12-16 (provvisorio): fuori (zero); prossima finestra: entrata alla chiusura del 2026-12-23, uscita alla chiusura del 2027-01-08.
 * 50-VIX9D: **in attesa** della chiusura del 2026-12-17 (SPY e Cboe); ultimi valori VIX9D 23.25 (2026-12-16), VIX 23.77 (2026-12-16) (solo informazione, non scritto).
-
-Periodo chiuso: nessuna riga prima del 2026-12-16 (60 e 61) e del 2026-12-18 (35, QQQ, 20 e 50) (controllo `controlla_righe`, righe nel file: 9).
+* 56-incertezza: **in attesa** della decisione del 2026-12-18; segnale provvisorio con i dati fino al 2026-12-15: z +0.94, DZ4 -0.53 (soglia +1): SPY (solo informazione, non scritto).
+Periodo chiuso: nessuna riga prima del 2026-12-16 (60 e 61) e del 2026-12-18 (35, QQQ, 20, 50 e 56) (controllo `controlla_righe`, righe nel file: 9).

@@ -1,4 +1,4 @@
-"""Paper 60-61 (e 35, 20, 50 nei dati finti): periodo chiuso (nessuna riga di rendimento prima del 16/12/2026) e idempotenza, su dati finti."""
+"""Paper 60-61 (e 35, 20, 50, 56 nei dati finti): periodo chiuso (nessuna riga di rendimento prima del 16/12/2026) e idempotenza, su dati finti."""
 import filecmp
 import shutil
 from datetime import datetime
@@ -29,6 +29,10 @@ def _dati(fine="2027-02-26", dff_fino=None, seme=3):
     v = 18 * np.exp(np.cumsum(rng.normal(0, 0.05, len(idx))))           # VIX e VIX9D della prova 50 (Cboe): il segnale cambia spesso
     out["VIX"] = pd.Series(v, index=idx)
     out["VIX9D"] = pd.Series(v * np.exp(rng.normal(-0.03, 0.08, len(idx))), index=idx)
+    gg = pd.date_range("2023-01-01", fine)                                # prova 56: indice dell'incertezza (calendario) e VIX di Yahoo (giorni di borsa)
+    out["EPU"] = pd.Series(120 * np.exp(np.cumsum(rng.normal(0, 0.12, len(gg))) * 0.3 + rng.normal(0, 0.3, len(gg))), index=gg)
+    gb = pd.DatetimeIndex([d for d in pd.bdate_range("2023-01-02", fine) if d.date() not in A.FESTIVI])
+    out["VIX_Y"] = pd.DataFrame({"Close": 17 * np.exp(np.cumsum(rng.normal(0, 0.04, len(gb))) * 0.3)}, index=gb)
     cal = pd.date_range("2025-06-01", dff_fino or fine)
     out["DFF"] = pd.Series(4.0, index=cal)
     out["DTB3"] = pd.Series(3.8, index=cal)
