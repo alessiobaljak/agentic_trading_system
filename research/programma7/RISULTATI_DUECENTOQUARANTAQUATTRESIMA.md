@@ -16,7 +16,7 @@ Regole in `research/programma7/DUECENTOQUARANTAQUATTRESIMA.md` (commit e2d079c).
 ### Cancello 0
 * Contratti in `meta`: 235 (56 tolti compresi). Senza candele 2023-2024: 59 (monete nate dopo il 2024). Prima candela 1 gennaio 2023: 54. Prima candela fuori dalla finestra 12 giugno 2023 - 30 novembre 2024: 31. Non monete/stabili: 0. Meno di 20 candele: 0. **Candidati: 91.**
 * Esclusi perché la moneta esiste già su Binance al giorno d'ingresso: 78 (A e B uguali). **Eventi: A 13, B 13.** Anche senza nessuna esclusione Binance i candidati sarebbero 91: la mancanza di eventi viene dal fatto che quasi tutte le monete nuove di Hyperliquid erano già su Binance.
-* Eventi (A): RLB, UNIBOT, FRIEND, SHIA, CANTO, REQ, NFTI, PANDORA, MNT, BLAST, kDOGS, kNEIRO, PURR (elenco in `eventi_elenco_A.csv`, `eventi_elenco_B.csv`).
+* Eventi (A): RLB, UNIBOT, FRIEND, SHIA, CANTO, REQ, NFTI, PANDORA, MNT, BLAST, kDOGS, kNEIRO, PURR (elenco in `elenco_eventi_A.csv`, `elenco_eventi_B.csv`).
 * Contro F5, stesso lato: 0 su 0 valutabili (nessuna moneta evento ha una colonna in F5, come previsto per costruzione). Correlazione settimanale con F5: non calcolata (richiede rendimenti, la prova si ferma prima).
 * Contro N3 (±30 giorni, stessa moneta, solo eventi N3 fino al 2024): A 2 su 13, B 3 su 13.
 

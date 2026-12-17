@@ -251,7 +251,7 @@ def conteggio() -> dict:
         q, tot = quota_n3(lista, n3)
         out[v] = {"eventi": len(lista), "f5_stesso_lato": a, "f5_valutabili": b, "n3_vicini": q}
         pd.DataFrame([{"nome": n, "data0": sc.data(g0), "ingresso": sc.data(e), "simboli_binance_poi": ",".join(s)}
-                      for n, g0, e, s in lista]).to_csv(RIS / f"eventi_elenco_{v}.csv", index=False)
+                      for n, g0, e, s in lista]).to_csv(RIS / f"elenco_eventi_{v}.csv", index=False)
     (RIS / "cancello0_conteggio.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     return out
 
