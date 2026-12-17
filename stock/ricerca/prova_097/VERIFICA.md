@@ -20,10 +20,6 @@ Esito: la prova può partire. Letture scelte (la più prudente, quando c'era da 
 14. **Registro**: `varianti.csv` (6 righe, solo aggiunta, anche fallite) con copia in `risultati/varianti.csv`; commit = HEAD con nota «codice non ancora committato».
 15. **Test**: segnale solo fino allo slot 11; seme 7; nessun dato dal 2025; universo del mese dal mese prima (controllato sulla funzione del caricatore, che è sua).
 
-## STOP prima del calcolo: il dato che le regole dicono di avere non c'è (17 dicembre 2026)
-Le regole (sezione Dati) dicono che `dati/p14_AAAA-MM.csv.gz` contiene lo slot 0 (9:30) e lo slot 11 (15:00-15:30). **Non è vero**: i file hanno solo gli slot **1 (10:00), 7 (13:00) e 12 (15:30)**, scaricati apposta per la prova 14 (`prova_014/scarica.py`, `SLOT = (12, 1, 7)`; controllati 2016-03, 2020-06, 2024-12). Nessun altro file a 30 minuti per le 500 azioni (l'altro è solo SPY; la 19 ha minuti per 30 azioni).
-Quindi R = Close slot 11 / Open slot 0 − 1 non si può calcolare, e una lettura prudente non esiste senza cambiare la prova:
-* Open giornaliero (apertura ufficiale) al posto dello slot 0: vicino ma non uguale.
-* Per le 15:30 manca il prezzo: il sostituto più vicino è l'apertura dello slot 12, cioè **il prezzo a cui si entra** (il segnale userebbe il prezzo d'ingresso: leggermente ottimista), oppure lo slot 7 (13:30), che è un'altra prova.
-* Scaricare le barre mancanti (slot 0 e 11, 500 azioni × 2.250 giorni) è fuori dal mio incarico («mai scaricare dati»): lo decide la sessione principale.
-Codice pronto (`prova.py`: pannelli, scelta, copertura SPY, costi, 6 varianti, controllo con seme 7, esame); provato a vuoto con 20 estrazioni (legge solo fino al 31/12/2024: i file p14 del 2025 in poi non si aprono). **Nessuna variante eseguita né registrata** (`varianti.csv` non esiste), nessun rendimento calcolato.
+## Fonte dei due slot mancanti (17 dicembre 2026)
+Le regole contavano su slot 0 e 11 nei p14, ma questi hanno solo gli slot 1, 7 e 12. La sessione principale ha scaricato `dati/p97_AAAA-MM.csv.gz` (108 mesi 2016-2024, slot 0 e 11, stesso metodo e universo della 14; `scarica.py`, committato). Regole invariate. Caricamento: p97 per gli slot 0 e 11, p14 per lo slot 12; i file dal 2025 non si aprono.
+Lettura aggiunta (V3, volume della mattina): gli slot 2-6 e 8-10 non esistono in nessun file; il volume della mattina = somma delle barre disponibili fino alle 15:30 (slot 0, 1, 7, 11), confrontata con la mediana dei 20 giorni prima della stessa misura. Limite scritto: non e' il volume di tutta la mattina.

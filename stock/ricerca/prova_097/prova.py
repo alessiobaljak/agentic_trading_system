@@ -66,11 +66,12 @@ class Mondo:
         self.spy_r = spy["Adj Close"].pct_change()                       # SPY tenuto, chiusura aggiustata su chiusura aggiustata
         cal = self.cal
         parti = []
-        for f in sorted(dc.DATI.glob("p14_20??-??.csv.gz")):
-            if int(f.name[4:8]) > 2024:                                   # periodo chiuso: i file del 2025 in poi non si aprono
-                continue
-            d = pd.read_csv(f, parse_dates=["giorno"], dtype={"simbolo": str}, keep_default_na=False)
-            parti.append(d[d["slot"] <= SLOT_ENTRATA])
+        for pre, slots in (("p14", (1, 7, SLOT_ENTRATA)), ("p97", (0, SLOT_SEGNALE))):
+            for f in sorted(dc.DATI.glob(f"{pre}_20??-??.csv.gz")):
+                if int(f.name[4:8]) > 2024:                               # periodo chiuso: i file del 2025 in poi non si aprono
+                    continue
+                d = pd.read_csv(f, parse_dates=["giorno"], dtype={"simbolo": str}, keep_default_na=False)
+                parti.append(d[d["slot"].isin(slots)])
         d = pd.concat(parti, ignore_index=True).drop_duplicates(["simbolo", "giorno", "slot"])
         vault.controlla_serie(d.set_index("giorno"))
         d = vault.taglia(d.set_index("giorno")).reset_index()
@@ -79,7 +80,7 @@ class Mondo:
         s0, s11, s12 = d[d["slot"] == 0], d[d["slot"] == SLOT_SEGNALE], d[d["slot"] == SLOT_ENTRATA]
         self.O0, self.C11 = pv(s0, "Open").to_numpy(float), pv(s11, "Close").to_numpy(float)
         self.O12, self.C12 = pv(s12, "Open").to_numpy(float), pv(s12, "Close").to_numpy(float)
-        mat = d[d["slot"] <= SLOT_SEGNALE].groupby(["giorno", "simbolo"])["Volume"].sum().rename("v").reset_index()
+        mat = d[d["slot"].isin((0, 1, 7, SLOT_SEGNALE))].groupby(["giorno", "simbolo"])["Volume"].sum().rename("v").reset_index()
         self.VM = pv(mat, "v")                                           # volume della mattina (slot 0-11)
         g = dc.giornalieri_universo(500)
         vault.controlla_serie(g.set_index("ora"))
