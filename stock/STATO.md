@@ -142,3 +142,9 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 * «voglio che la stessa tabella md sia nella dashboard, una sezione in stock che si chiama strategie»: scheda Azioni → Strategie.
 * 17 dicembre: su richiesta del proprietario («la 35 mi raccomando in paper») la prova 35 (IBS sul QQQ, soglia 0,1, uscita a t+2) entra nel
   paper a tavolino dal 18 dicembre, con il QQQ accanto. Nel 2025-2026 aveva Sharpe oltre i contanti -0,10 (2025 -2,1%, 2026 +7,2%).
+
+## Giro del 17 dicembre 2026, pomeriggio
+* Paper a tavolino aggiornato; prova 56 aggiunta (prima decisione il 18/12; il dato FRED arriva con ~2 giorni di ritardo, scritto in `stock/paper/README.md`).
+* Prove nuove 89, 90, 91 (regole dello scout, eseguite sul 2016-2024): nessuna passa. La più interessante è la 91 (colleghi del settore dopo i conti): Sharpe 0,76, beta circa zero, ma 3 anni negativi e t 1,87; possibile seguito con la data dei conti stimata senza guardare avanti.
+* Da ricontrollare: nella 89 lo SPY di confronto vale 1,04 (di solito 0,73).
+* Decisioni aperte del proprietario: sconto per il numero di versioni sì o no (prova 88); secondo conto demo per la prova 13.
