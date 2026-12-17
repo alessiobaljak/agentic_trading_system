@@ -91,3 +91,6 @@ il periodo chiuso). Stesso codice della prova, nessun ritocco. Periodo: dal 2 ge
 * Gruppo 1, 2, 46, 47, 76-85 finito: la 81 è aperta ma non calcolata (FRED non risponde), come 53 e 56; la 84 nel 2025-2026 ha 13 notti:
   «non misurabile»; la 85 si ferma al 30 novembre 2026 (va bene così); 46 e 47 hanno solo il 2025 (il dato finisce a dicembre 2025);
   la 76 si rifà dopo la correzione dei tipi.
+* Controllo dei tipi fatto (17 dicembre, `ELENCO_PROVE.md`, nota «Controllo dei tipi»): 20 e 28 rifatte come C0 (anche nel csv del periodo chiuso, la E resta accanto),
+  54 e 57 come E (solo in giornata) anche sul 2016-2024; aggiunte le righe chiuse di 40, 60 (V2, calcolata ora con lo stesso codice) e 61 (gamba della V2).
+  Promosse con la regola del 17 dicembre: 13, 20, 50.
