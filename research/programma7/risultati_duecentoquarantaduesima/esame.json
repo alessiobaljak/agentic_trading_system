@@ -1,0 +1,335 @@
+{
+ "A": {
+  "misure": {
+   "periodi": 104,
+   "settimane": 104,
+   "rendimento_composto": 0.30655562578188533,
+   "discesa_max": -0.7486226742891146,
+   "sharpe_52": 0.5950249779709779,
+   "per_anno_composto": {
+    "2023": -0.4651742084491065,
+    "2024": 1.442955531357458
+   },
+   "spese_totali": 0.2170545169587597,
+   "funding_totale": 0.5320533168333336,
+   "costo_medio_per_giro": 0.0005912678486628116,
+   "giro_medio": 3.5298091512755465
+  },
+  "successo": {
+   "periodi": 104,
+   "salita": {
+    "successo": 0.13653846153846155,
+    "base": 0.07755225411626473,
+    "rapporto": 1.760599522146267,
+    "ic95": [
+     1.4777261704309523,
+     2.071513283113001
+    ]
+   },
+   "discesa": {
+    "successo": 0.24807692307692308,
+    "base": 0.08691730958842638,
+    "rapporto": 2.8541716747978607,
+    "ic95": [
+     2.2491782185922617,
+     3.8473967899074255
+    ]
+   },
+   "tutte_e_due": {
+    "successo": 0.19230769230769232,
+    "base": 0.08223478185234556,
+    "rapporto": 2.33852012464732
+   }
+  },
+  "importanza_segnali": {
+   "btc_r7": 0.07758287350641158,
+   "btc_vol30": 0.05040236445879698,
+   "vol30": 0.017068069815165805,
+   "vol7": 0.011754344313479733,
+   "conti_7": 0.01009952709921654,
+   "fund_7": 0.009363439205306726,
+   "volume_giorno": 0.008429069148041387,
+   "top_7": 0.007846050373112553,
+   "taker_cambio30": 0.007654746711792226,
+   "dist_max30": 0.007549314970432004,
+   "taker_7": 0.0075057196571771305,
+   "rango_volume": 0.007337191127196034
+  },
+  "ordini_pos": 818,
+  "caso": {
+   "sharpe_vero": 0.5950249779709779,
+   "p95": 0.9681071106070179,
+   "media": -0.1922345789628066,
+   "quota_giri_sotto_il_vero": 0.835,
+   "sopra_p95": false
+  },
+  "correlazione": {
+   "F5": 0.18702269067310662,
+   "G1": 0.17720246281513666
+  },
+  "compagne": {
+   "sharpe_miscela": 1.5834785246960286,
+   "sharpe_F5": 1.7471718702916335,
+   "sharpe_rif_btc": 2.489679912563877,
+   "discesa_miscela": -0.3082594054374389,
+   "discesa_F5": -0.3099824309600826,
+   "discesa_rif_btc": -0.16375450281946635,
+   "anni_neg_miscela": 0,
+   "anni_neg_F5": 0,
+   "composto_miscela": 1.5241028958624905,
+   "composto_F5": 1.5064206768656376,
+   "guadagno_sharpe": -0.1636933455956049,
+   "p95_caso_settimane": 0.1396514718203199,
+   "c1_sharpe_piu_0_10": false,
+   "c2_discesa": true,
+   "c3_anni_negativi": true,
+   "c4_meglio_rif_btc": false,
+   "c5_contro_il_caso": false,
+   "passa": false
+  },
+  "esame": {
+   "esito": "NON PROMETTENTE: anni non positivi 2023; t robusto 0.77 sotto 3; probabilita' che non sia fortuna 0.10 sotto 0,80",
+   "probabilita": 0.09729849247679101,
+   "t": 0.7703018709091046,
+   "settimane_efficaci": 87,
+   "per_anno": {
+    "2023": -0.3069074551162704,
+    "2024": 1.4479817736895042
+   },
+   "ogni_anno_positivo": false,
+   "regola_prima": "NON PROMETTENTE: anni non positivi 2023; t 0.84 sotto 3; probabilita' che non sia fortuna 0.04 sotto 0,80"
+  },
+  "promettente": {
+   "indovina_il_doppio": true,
+   "esame_o_compagne": false,
+   "contro_il_caso": false,
+   "tutte_e_tre": false
+  }
+ },
+ "B": {
+  "misure": {
+   "periodi": 728,
+   "settimane": 104,
+   "rendimento_composto": 0.35053411145193714,
+   "discesa_max": -0.9563517153069755,
+   "sharpe_52": 0.9311501799190393,
+   "per_anno_composto": {
+    "2023": 1.3634599841276254,
+    "2024": -0.4285775428728351
+   },
+   "spese_totali": 1.9270841392388744,
+   "funding_totale": 0.6802406441666666,
+   "costo_medio_per_giro": 0.0008449512515709308,
+   "giro_medio": 3.13283588009856
+  },
+  "successo": {
+   "periodi": 728,
+   "salita": {
+    "successo": 0.14450549450549452,
+    "base": 0.04286779514278772,
+    "rapporto": 3.3709570091991727,
+    "ic95": [
+     3.0826326305536402,
+     3.685943157622927
+    ]
+   },
+   "discesa": {
+    "successo": 0.18076923076923077,
+    "base": 0.030242597198714947,
+    "rapporto": 5.977305109791031,
+    "ic95": [
+     5.029400024454502,
+     7.272975876794779
+    ]
+   },
+   "tutte_e_due": {
+    "successo": 0.16263736263736264,
+    "base": 0.036555196170751335,
+    "rapporto": 4.449090134208952
+   }
+  },
+  "importanza_segnali": {
+   "btc_vol30": 0.020826360386647823,
+   "btc_r7": 0.018381316648402507,
+   "vol7": 0.009252993653822835,
+   "dist_min30": 0.007548581794587135,
+   "volume_giorno": 0.0074927222747326145,
+   "vol30": 0.005182389360755472,
+   "fund_giorno": 0.004078976131539236,
+   "r1_btc": 0.0030195490671023617,
+   "rango_volume": 0.00266557179911305,
+   "fund_7": 0.0026637701740873745,
+   "vol7_su_30": 0.00249101628906509,
+   "oi_cambio1": 0.0024406722094458175
+  },
+  "ordini_pos": 3724,
+  "caso": {
+   "sharpe_vero": 0.9311501799190393,
+   "p95": 0.17733221389310871,
+   "media": -0.9680530690632425,
+   "quota_giri_sotto_il_vero": 1.0,
+   "sopra_p95": true
+  },
+  "correlazione": {
+   "F5": 0.05599191624256831,
+   "G1": 0.08510678817215327
+  },
+  "compagne": {
+   "sharpe_miscela": 1.7154653897688714,
+   "sharpe_F5": 1.7471718702916335,
+   "sharpe_rif_btc": 2.489679912563877,
+   "discesa_miscela": -0.4124794647845952,
+   "discesa_F5": -0.3099824309600826,
+   "discesa_rif_btc": -0.16375450281946635,
+   "anni_neg_miscela": 0,
+   "anni_neg_F5": 0,
+   "composto_miscela": 2.4830169811344365,
+   "composto_F5": 1.5064206768656376,
+   "guadagno_sharpe": -0.03170648052276204,
+   "p95_caso_settimane": 0.17545179910110384,
+   "c1_sharpe_piu_0_10": false,
+   "c2_discesa": false,
+   "c3_anni_negativi": true,
+   "c4_meglio_rif_btc": false,
+   "c5_contro_il_caso": false,
+   "passa": false
+  },
+  "esame": {
+   "esito": "NON PROMETTENTE: t robusto 1.32 sotto 3; probabilita' che non sia fortuna 0.18 sotto 0,80",
+   "probabilita": 0.17821502222518304,
+   "t": 1.3249940084570078,
+   "settimane_efficaci": 105,
+   "per_anno": {
+    "2023": 2.2747259471314583,
+    "2024": 0.8208706548664317
+   },
+   "ogni_anno_positivo": true,
+   "regola_prima": "NON PROMETTENTE: t 1.32 sotto 3; probabilita' che non sia fortuna 0.10 sotto 0,80"
+  },
+  "promettente": {
+   "indovina_il_doppio": true,
+   "esame_o_compagne": false,
+   "contro_il_caso": true,
+   "tutte_e_tre": false
+  }
+ },
+ "C": {
+  "misure": {
+   "periodi": 104,
+   "settimane": 104,
+   "rendimento_composto": -0.48190244980870867,
+   "discesa_max": -0.7797232252080079,
+   "sharpe_52": 0.14784669003392764,
+   "per_anno_composto": {
+    "2023": -0.2579721882905355,
+    "2024": -0.30178149387997755
+   },
+   "spese_totali": 0.12181286246330766,
+   "funding_totale": 0.0306525246666668,
+   "costo_medio_per_giro": 0.0006386553371038071,
+   "giro_medio": 1.833974376534915
+  },
+  "successo": {
+   "periodi": 104,
+   "salita": {
+    "successo": 0.13653846153846155,
+    "base": 0.07755225411626473,
+    "rapporto": 1.760599522146267,
+    "ic95": [
+     1.4777261704309523,
+     2.071513283113001
+    ]
+   },
+   "discesa": {
+    "successo": 0.24807692307692308,
+    "base": 0.08691730958842638,
+    "rapporto": 2.8541716747978607,
+    "ic95": [
+     2.2491782185922617,
+     3.8473967899074255
+    ]
+   },
+   "tutte_e_due": {
+    "successo": 0.19230769230769232,
+    "base": 0.08223478185234556,
+    "rapporto": 2.33852012464732
+   }
+  },
+  "importanza_segnali": {
+   "btc_r7": 0.07758287350641158,
+   "btc_vol30": 0.05040236445879698,
+   "vol30": 0.017068069815165805,
+   "vol7": 0.011754344313479733,
+   "conti_7": 0.01009952709921654,
+   "fund_7": 0.009363439205306726,
+   "volume_giorno": 0.008429069148041387,
+   "top_7": 0.007846050373112553,
+   "taker_cambio30": 0.007654746711792226,
+   "dist_max30": 0.007549314970432004,
+   "taker_7": 0.0075057196571771305,
+   "rango_volume": 0.007337191127196034
+  },
+  "ordini_pos": 409,
+  "caso": {
+   "sharpe_vero": 0.14784669003392764,
+   "p95": 1.1917848180657538,
+   "media": 0.5884007888806475,
+   "quota_giri_sotto_il_vero": 0.11,
+   "sopra_p95": false
+  },
+  "correlazione": {
+   "F5": -0.14423930238918595,
+   "G1": -0.15220575427727107
+  },
+  "compagne": {
+   "sharpe_miscela": 1.5487253866408235,
+   "sharpe_F5": 1.7471718702916335,
+   "sharpe_rif_btc": 2.489679912563877,
+   "discesa_miscela": -0.1998365218868533,
+   "discesa_F5": -0.3099824309600826,
+   "discesa_rif_btc": -0.16375450281946635,
+   "anni_neg_miscela": 0,
+   "anni_neg_F5": 0,
+   "composto_miscela": 1.1886627347872327,
+   "composto_F5": 1.5064206768656376,
+   "guadagno_sharpe": -0.19844648365080997,
+   "p95_caso_settimane": -0.1578393546529465,
+   "c1_sharpe_piu_0_10": false,
+   "c2_discesa": true,
+   "c3_anni_negativi": true,
+   "c4_meglio_rif_btc": false,
+   "c5_contro_il_caso": false,
+   "passa": false
+  },
+  "esame": {
+   "esito": "NON PROMETTENTE: t robusto 0.22 sotto 3; probabilita' che non sia fortuna 0.02 sotto 0,80",
+   "probabilita": 0.01755369369816746,
+   "t": 0.21991778649567162,
+   "settimane_efficaci": 115,
+   "per_anno": {
+    "2023": 0.028037940907180994,
+    "2024": 0.25667470807656834
+   },
+   "ogni_anno_positivo": true,
+   "regola_prima": "NON PROMETTENTE: t 0.21 sotto 3; probabilita' che non sia fortuna 0.01 sotto 0,80"
+  },
+  "promettente": {
+   "indovina_il_doppio": false,
+   "esame_o_compagne": false,
+   "contro_il_caso": false,
+   "tutte_e_tre": false
+  }
+ },
+ "riferimenti": {
+  "F5": {
+   "rendimento_composto": 1.5064206768656376,
+   "discesa_max": -0.3099824309600826,
+   "sharpe_52": 1.7471718702916335
+  },
+  "G1": {
+   "rendimento_composto": 0.9910087167292052,
+   "discesa_max": -0.28750519322105517,
+   "sharpe_52": 1.3950991421531855
+  }
+ }
+}
