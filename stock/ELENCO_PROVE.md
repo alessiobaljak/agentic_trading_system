@@ -100,5 +100,89 @@ probabilità di almeno 0,80. Nessuna delle 85 ci è riuscita.
 | 84 | Tenere la borsa solo in certe notti | no | F, D (troppe poche notti) |
 | 85 | Stare in borsa solo nella prima metà del mese | no | C, E (ma l'effetto c'è, anche nel 1993-2015) |
 
+
+## I numeri della versione migliore di ogni prova (2016-2024)
+
+Calcolati il 17 dicembre 2026 sulle 2.084 serie giornaliere salvate dalle prove (elenco in `ricerca/prova_076/universo.csv`), con lo stesso
+programma che le legge per la prova 76. Per ogni prova si mostra la versione con lo Sharpe più alto: è la più favorevole, quindi i numeri
+sono più belli del vero (si sceglie la migliore dopo averle viste tutte).
+
+Come leggere le colonne:
+- **Sharpe oltre i contanti**: guadagno per unità di rischio, tolti gli interessi che i soldi fermi avrebbero preso. La borsa tenuta fa 0,73.
+- **Annuo sul conto**: quanto è cresciuto il conto in media ogni anno, interessi compresi.
+- **Discesa max**: la perdita più grande dal punto più alto.
+- **Giorni in guadagno**: su quanti giorni con una posizione aperta il guadagno è stato positivo (il «win rate» giornaliero; il numero di
+  operazioni vinte non è salvato per tutte le prove).
+- **Anni**: guadagno o perdita del conto in quell'anno, in punti percentuali. Vuoto = la prova non copre quell'anno.
+
+«004->039» vuol dire la prova 4 rifatta nella 39 con i costi misurati. Le prove 1, 2, 46, 47 hanno salvato solo le misure riassunte (sono
+nel registro), le 9, 24, 25, 44, 48, 52, 70, 72, 77, 79 non hanno risultati (dati mancanti), la 30 è una misura dei costi; le 76-85 sono
+più nuove di questo elenco: i loro numeri sono in `REGISTRO.md` e nel `RISULTATI.md` di ciascuna.
+
+| # | Versione migliore (file) | Sharpe oltre i contanti | Annuo sul conto | Discesa max | Giorni in guadagno | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3 | rendimenti_variante_3 · netto | 0,09 | +2,4% | -22,9% | 50,9% | -3,1 | +4,3 | +4,1 | +2,2 | -8,5 | +6,3 | -8,9 | +13,1 | +14,2 |
+| 004->039 | p4_misurato_variante3 · rendimento | 0,55 | +7,6% | -26,9% | 50,2% | +0,3 | -0,2 | -0,4 | -4,2 | +34,1 | +3,6 | +26,3 | +7,7 | +6,3 |
+| 5 | rendimenti_variante_3 · netto | 0,39 | +4,3% | -8,1% | 53,1% |  |  | +1,1 | -0,5 | +3,3 | +1,3 | +0,7 | +5,2 | +16,6 |
+| 006->039 | p6_misurato_W252 · mis | -1,82 | -10,1% | -60,0% | 42,4% | -0,8 | -11,3 | -16,3 | -18,1 | -1,4 | -3,7 | -8,8 | -17,1 | -1,9 |
+| 7 | serie_v3_scritti · rendimento_netto | 0,36 | +6,9% | -60,4% | 48,8% | -14,8 | -13,1 | -15,8 | -9,7 | -17,6 | +38,5 | +103,0 | +34,4 | +3,5 |
+| 8 | rendimenti_3_ufficiale · netto | -1,39 | -3,8% | -29,7% | 42,3% |  | -2,7 | -3,9 | -2,1 | -5,9 | -10,0 | -7,2 | +3,6 | -1,2 |
+| 10 | serie_yahoo_2 · netto | 0,07 | +2,2% | -12,5% | 49,5% | -2,1 | +2,1 | -1,0 | -1,5 | +7,6 | +0,8 | +1,1 | +5,7 | +7,8 |
+| 11 | serie_variante_2 · rendimento_netto | -0,04 | +1,3% | -14,8% | 49,5% | +0,3 | -1,5 | +4,1 | +1,3 | +12,2 | -9,2 | +12,0 | -3,6 | -1,8 |
+| 12 | serie_2 · meta | 0,22 | +3,9% | -22,2% | 51,7% | +1,3 | +11,6 | +0,4 | -7,5 | +7,0 | +8,8 | +3,4 | -10,3 | +21,0 |
+| 13 | serie_1 · netto | 1,17 | +10,5% | -9,1% | 56,0% | +1,2 | +9,3 | +3,0 | +1,1 | +20,8 | +17,9 | +12,1 | +1,7 | +19,6 |
+| 14 | serie_variante_2 · netto | -8,06 | -21,3% | -88,2% | 24,9% | -21,4 | -23,0 | -19,5 | -22,8 | -22,5 | -21,8 | -23,0 | -17,0 | -18,9 |
+| 15 | rendimenti_variante_2 · netto | -0,32 | +0,9% | -13,6% | 47,2% |  |  | +0,2 | +0,1 | -9,0 | +7,1 | +8,0 | -1,1 | +2,2 |
+| 16 | serie_1 · netto | 0,13 | +2,8% | -37,4% | 53,5% |  | -1,3 | +6,3 | -7,3 | -7,6 | +12,3 | +30,5 | -17,9 | +15,7 |
+| 17 | serie_v3_peso1_senza_leva · 0 | 0,22 | +2,6% | -3,8% | 2,1% | -1,1 | +0,4 | +3,6 | +0,5 | +5,3 | -1,4 | +11,2 | +2,0 | +3,4 |
+| 018->039 | serie_nette · 2 tendenza K252 S21  | 0,41 | +8,1% | -28,9% | 53,7% |  | +1,0 | -1,8 | +3,2 | +24,7 | -5,5 | +22,2 | +1,9 | +23,4 |
+| 19 | serie_nette · VWAP | 0,81 | +4,1% | -2,0% | 55,9% | +1,3 | +0,1 | +3,6 | +1,8 | +12,4 | +3,9 | +2,4 | +4,7 | +6,0 |
+| 20 | serie_nette · CAL | 1,13 | +12,1% | -13,1% | 51,9% | +10,2 | +10,7 | +14,2 | +15,1 | +23,0 | +7,9 | -0,6 | +18,4 | +11,6 |
+| 021->039 | serie_nette · ASIMM | 0,33 | +5,0% | -34,6% | 51,7% |  | +22,4 | -6,8 | +1,3 | -9,7 | -3,6 | +9,0 | +19,1 | +12,1 |
+| 22 | serie_nette · RIACQUISTI | 0,97 | +7,2% | -5,9% | 51,6% | +8,0 | +0,9 | +6,8 | +9,5 | +4,1 | +9,4 | +5,1 | +11,5 | +6,0 |
+| 23 | serie_nette · RIACQUISTI_PULITI | 0,39 | +4,6% | -11,3% | 50,2% | +10,6 | +1,8 | +0,3 | +7,7 | -0,5 | +7,4 | +5,5 | +3,9 | +2,5 |
+| 26 | serie_nette · VENERDI | 0,11 | +2,4% | -14,7% | 50,2% | +0,1 | +0,4 | +2,8 | +2,9 | -2,4 | +4,8 | -5,9 | +10,1 | +9,4 |
+| 27 | serie_nette · SC_13D | 0,55 | +2,1% | -0,0% | 75,0% | +0,2 | +1,7 | +1,9 | +2,1 | +0,4 | +0,0 | +2,0 | +5,2 | +5,1 |
+| 28 | serie_nette · G miscele classi | 0,92 | +10,6% | -21,5% | 55,4% | +8,7 | +16,4 | +0,5 | +21,6 | +19,6 | +6,7 | -14,3 | +21,0 | +20,8 |
+| 29 | serie_nette · b media dei segni  | -0,65 | -4,6% | -34,1% | 48,8% |  |  | -0,4 | -2,3 | -18,5 | -10,4 | +12,0 | -5,9 | -1,8 |
+| 031->039 | serie_nette · 1 rimbalzo K3 | 0,42 | +5,2% | -22,1% | 49,5% | -1,2 | +1,4 | +0,8 | -2,5 | +25,4 | +1,4 | +13,8 | +1,9 | +6,9 |
+| 32 | serie_nette · A acquisti | 0,38 | +4,8% | -16,5% | 50,1% | +2,9 | +6,0 | -6,6 | +4,5 | +5,2 | +11,8 | +12,3 | +6,2 | +2,1 |
+| 33 | serie_nette · B residuo | -0,22 | +1,9% | -1,7% | 48,3% |  | -0,8 | -0,1 | +2,9 | +0,3 | -0,8 | +2,1 | +6,6 | +5,4 |
+| 34 | serie_nette · B premio | 1,08 | +16,9% | -16,8% | 46,6% | +8,6 | +19,4 | -3,4 | +22,2 | +32,5 | +26,4 | +0,1 | +24,9 | +27,2 |
+| 35 | serie_nette · A IBS | 0,82 | +11,0% | -13,2% | 11,3% | +0,4 | +5,3 | +8,5 | +16,0 | +14,3 | +11,3 | +17,9 | +15,9 | +10,6 |
+| 36 | serie_nette · V2_maggioranza_9_su_17 | 0,90 | +14,5% | -19,5% | 47,7% | +12,1 | +21,9 | +2,8 | +15,8 | +26,6 | +26,8 | -11,4 | +20,3 | +21,0 |
+| 37 | serie_nette · 1_di_serie | -0,34 | -3,7% | -48,6% | 42,4% | -16,6 | +0,9 | -14,9 | -16,1 | +2,4 | +8,9 | -21,3 | +11,1 | +21,8 |
+| 38 | serie_nette · 5_oversold_bounce | -0,04 | +0,6% | -38,4% | 42,3% | +5,5 | -4,9 | -32,1 | +9,1 | +20,7 | -1,1 | -4,3 | +13,0 | +10,4 |
+| 40 | serie_nette · X2_TLT | 0,98 | +16,5% | -22,7% | 54,8% | +13,0 | +22,1 | +2,3 | +17,7 | +32,0 | +27,3 | -9,2 | +26,1 | +23,7 |
+| 41 | serie_nette · V5_ordine_apertura_w36 | 0,87 | +13,7% | -20,0% | 54,2% | +8,8 | +21,4 | -0,8 | +17,1 | +20,5 | +29,3 | -12,2 | +23,8 | +21,8 |
+| 42 | serie_nette · V1_media_M50 | 0,61 | +8,8% | -28,9% | 52,9% | +6,2 | +16,6 | -3,7 | +12,7 | +24,2 | +24,6 | -23,3 | +14,4 | +17,3 |
+| 43 | serie_nette · V5_SOXL_SOXS_mensile | 0,46 | +9,8% | -28,6% | 46,5% | +0,5 | -1,5 | +10,7 | -12,7 | +53,4 | +26,3 | +4,9 | -16,2 | +42,4 |
+| 45 | serie_nette · mensile | 0,24 | +3,3% | -13,6% | 38,7% | +9,3 | -0,7 | +8,4 | +0,5 | -8,6 | +2,4 | +2,6 | +6,5 | +11,1 |
+| 49 | rendimenti_giornalieri · 7 | 0,43 | +6,0% | -25,1% | 52,7% | +8,4 | +6,5 | -3,2 | +23,7 | -2,4 | -21,7 | +9,8 | +21,2 | +20,5 |
+| 50 | serie_nette · B3_VIX9D_sopra_VIX_fuori | 0,74 | +10,3% | -16,9% | 41,9% | +11,7 | +16,0 | +1,6 | +16,2 | +19,3 | +18,3 | -8,5 | +13,6 | +7,1 |
+| 51 | serie_nette · 12_C_H10_spy | -0,36 | -1,4% | -27,5% | 50,1% |  |  |  | -1,2 | -18,8 | +1,2 | +6,4 | +1,8 | +4,3 |
+| 53 | rendimenti_giornalieri · 8 | 0,65 | +11,9% | -33,7% | 45,8% | +19,5 | +15,6 | -13,2 | +34,3 | +0,9 | +24,7 | -6,5 | +16,4 | +24,6 |
+| 54 | rendimenti_giornalieri · 1 | -0,53 | +0,2% | -11,3% | 5,3% | -1,0 | +1,1 | -10,3 | +0,6 | +9,2 | -5,4 | +3,2 | +5,5 | +0,1 |
+| 55 | rendimenti_giornalieri · 1 | 0,77 | +11,5% | -19,0% | 45,0% |  | +15,0 | +1,3 | +21,4 | +17,6 | +28,7 | -17,1 | +4,8 | +24,9 |
+| 56 | rendimenti_giornalieri · 4 | 0,74 | +12,3% | -24,4% | 47,0% | +10,9 | +16,0 | +2,5 | +15,8 | +20,6 | +26,2 | -17,0 | +26,2 | +16,3 |
+| 57 | rendimenti_giornalieri · 4 | 0,44 | +5,1% | -23,9% | 11,4% | +4,0 | -1,1 | +24,1 | +3,3 | +18,4 | +1,9 | -14,4 | +1,7 | +12,7 |
+| 58 | rendimenti_giornalieri · V1_SVXY_calma | 0,25 | +3,7% | -14,1% | 35,1% | +21,8 | +26,2 | -1,4 | -2,8 | +1,3 | -2,1 | -5,8 | +9,6 | -8,0 |
+| 59 | rendimenti_giornalieri · 2 | -0,11 | +1,6% | -7,3% | 44,8% | +0,1 | +0,6 | +2,2 | +1,0 | +7,9 | -2,3 | -3,2 | +5,1 | +3,0 |
+| 60 | rendimenti_giornalieri · V2 | 0,86 | +13,0% | -21,3% | 56,4% | +16,0 | +21,8 | -5,0 | +25,5 | +5,2 | +27,9 | -14,8 | +25,2 | +24,0 |
+| 61 | rendimenti_giornalieri · V2_126_lunghe_e_cort | 0,22 | +3,6% | -19,2% | 52,1% | +4,2 | -5,8 | -3,4 | +12,8 | +21,0 | +5,3 | +13,8 | -12,5 | +0,9 |
+| 62 | rendimenti_giornalieri · V2 | 0,78 | +18,6% | -36,7% | 55,5% |  |  |  | +32,6 | +21,8 | +33,1 | -14,2 | +21,9 | +22,9 |
+| 63 | serie_4 · netto | -0,29 | -13,1% | -89,7% | 50,4% | -9,7 | -3,9 | +3,1 | +5,0 | -62,0 | -29,2 | -3,2 | +7,9 | +11,8 |
+| 64 | rendimenti_giornalieri · V3 | 1,13 | +9,9% | -19,9% | 57,7% | +1,3 | +1,1 | +8,3 | +14,3 | -4,7 | +15,7 | +15,1 | +23,9 | +14,0 |
+| 65 | rendimenti_giornalieri · V4_tendenza_fattori_ | -0,23 | +0,9% | -14,0% | 50,4% | +3,1 | -0,5 | +0,7 | +0,9 | +7,5 | -1,9 | -3,6 | -0,5 | +2,6 |
+| 66 | rendimenti_giornalieri · V3 | 1,77 | +4,0% | -3,3% | 73,2% | +0,6 | +2,1 | +4,4 | +4,3 | -1,6 | +0,1 | +4,0 | +11,0 | +12,4 |
+| 67 | rendimenti_giornalieri · V2 | 2,38 | +5,0% | -1,5% | 95,0% | -0,1 | +2,3 | +4,9 | +4,6 | +2,3 | +0,7 | +4,3 | +11,1 | +10,8 |
+| 68 | rendimenti_giornalieri_netti · V4 | 0,30 | +3,1% | -10,3% | 48,2% | -0,1 | +1,4 | +4,5 | +1,2 | +6,4 | -2,8 | +8,8 | +3,6 | +5,4 |
+| 69 | rendimenti_giornalieri_conto · V1 | 0,92 | +22,0% | -44,3% | 62,0% | +20,7 | +9,1 | +32,1 | +39,9 | +11,7 | +31,5 | -23,6 | +54,8 | +40,8 |
+| 71 | rendimenti_giornalieri_conto · V2 | 0,47 | +7,3% | -34,3% | 55,6% | +13,4 | +10,0 | -7,5 | +15,4 | +13,3 | +1,8 | -6,9 | +16,5 | +13,0 |
+| 73 | rendimenti_giornalieri · V4_quattro_fondi_gam | -0,22 | +0,4% | -14,6% | 47,7% | -5,5 | -3,6 | +0,7 | -3,5 | +5,3 | -2,4 | +11,5 | +0,3 | +2,2 |
+| 74 | rendimenti_giornalieri_conto · V5 | 0,34 | +4,3% | -7,9% | 51,1% | +1,6 | +1,1 | -5,3 | +2,2 | +19,5 | +8,1 | +6,3 | +6,2 | +0,8 |
+| 75 | rendimenti_giornalieri_conto · V2 | 0,66 | +10,8% | -34,0% | 56,1% | +3,6 | +5,3 | +2,2 | +11,5 | +17,6 | +28,7 | -2,3 | +9,6 | +24,9 |
+| SPY (borsa tenuta) | SPY · SPY_tenuto | 0,73 | +14,4% | -33,7% | 54,9% | +12,0 | +21,7 | -4,6 | +31,2 | +18,3 | +28,7 | -18,2 | +26,2 | +24,9 |
+
 **Le tracce vere, da cui ripartire:** la regola sul VIX (34, sul conto demo), le società comprate in contanti (66), le uscite dall'S&P 500
 (67), la prima metà del mese (85). Nessuna da sola basta.
