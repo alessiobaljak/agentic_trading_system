@@ -1,0 +1,98 @@
+{
+ "F5": {
+  "composto": 1.5032040086567107,
+  "discesa": -0.2665931100240443,
+  "sharpe": 1.784625697014925,
+  "somma_10_peggiori": -0.6247639649547967
+ },
+ "controllo_F5_contro_file_max_diff": 0.07857078065023806,
+ "monete_a_rischio_medie": 10.0,
+ "settimane": 104,
+ "A": {
+  "composto": 0.9612042381179713,
+  "discesa": -0.2499679394950436,
+  "sharpe": 1.3327676371916406,
+  "anni": {
+   "2023": 0.11002835499231955,
+   "2024": 0.7668055318564724
+  },
+  "spese": 0.0701759562125514,
+  "funding": -0.2680930736906873,
+  "somma_10_peggiori_F5": -0.6271026589937324,
+  "tolto_nelle_10_peggiori_F5": -0.002338694038935718,
+  "guadagno_sharpe": -0.4518580598232844,
+  "discesa_non_piu_profonda": true,
+  "caso": {
+   "p95": 2.052294857799486,
+   "media": 1.711117168769826,
+   "quota_giri_sotto_il_vero": 0.025
+  },
+  "c1": false,
+  "c2": false,
+  "esame": {
+   "esito": "NON PROMETTENTE: t robusto 1.59 sotto 3; probabilita' che non sia fortuna 0.39 sotto 0,80",
+   "probabilita": 0.3947076582915985,
+   "t": 1.5884645897433467,
+   "settimane_efficaci": 74
+  },
+  "passa": false
+ },
+ "B": {
+  "composto": 1.2896170443103863,
+  "discesa": -0.25032596218660164,
+  "sharpe": 1.61212496156292,
+  "anni": {
+   "2023": 0.2496383635735111,
+   "2024": 0.8322237145176263
+  },
+  "spese": 0.06833323102179532,
+  "funding": -0.31292975901265163,
+  "somma_10_peggiori_F5": -0.6207492127839828,
+  "tolto_nelle_10_peggiori_F5": 0.004014752170813929,
+  "guadagno_sharpe": -0.17250073545200495,
+  "discesa_non_piu_profonda": true,
+  "caso": {
+   "p95": 2.0338817480546028,
+   "media": 1.7303996534296013,
+   "quota_giri_sotto_il_vero": 0.265
+  },
+  "c1": false,
+  "c2": false,
+  "esame": {
+   "esito": "NON PROMETTENTE: t robusto 1.88 sotto 3; probabilita' che non sia fortuna 0.52 sotto 0,80",
+   "probabilita": 0.5170088430635639,
+   "t": 1.8790601734639492,
+   "settimane_efficaci": 71
+  },
+  "passa": false
+ },
+ "C": {
+  "composto": 1.2500910026665104,
+  "discesa": -0.2163351424828046,
+  "sharpe": 1.6741315991139296,
+  "anni": {
+   "2023": 0.21757844600122755,
+   "2024": 0.8480049561128997
+  },
+  "spese": 0.06327515092442504,
+  "funding": -0.27131811506561987,
+  "somma_10_peggiori_F5": -0.5710967683473264,
+  "tolto_nelle_10_peggiori_F5": 0.053667196607470324,
+  "guadagno_sharpe": -0.1104940979009954,
+  "discesa_non_piu_profonda": true,
+  "caso": {
+   "p95": 1.9912217520230686,
+   "media": 1.7629271930402057,
+   "quota_giri_sotto_il_vero": 0.255
+  },
+  "c1": false,
+  "c2": false,
+  "esame": {
+   "esito": "NON PROMETTENTE: t robusto 1.92 sotto 3; probabilita' che non sia fortuna 0.54 sotto 0,80",
+   "probabilita": 0.5443094800504524,
+   "t": 1.9192348744863128,
+   "settimane_efficaci": 68
+  },
+  "passa": false
+ }
+}

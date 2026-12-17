@@ -1,12 +1,13 @@
 {
- "contratti": 1102,
+ "contratti": 1476,
  "per_tipo": {
-  "": 599,
-  "stocks": 466,
+  "": 969,
+  "stocks": 467,
   "indices": 18,
   "commodities": 3,
   "forex": 4,
-  "metals": 12
+  "metals": 12,
+  "errore": 3
  },
- "sha256": "a6b44a3afb622b130d45d3721b13c3ae942617d6526b6cab6c94747f9d8039ac"
+ "sha256": "da33696e8ea03c04f1fa0d9b25f458770af591fbd0241f56bd333edd55e4147f"
 }
