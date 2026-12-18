@@ -83,6 +83,14 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   dicembre senza toccare il bot; 240 e 243 (4,4 milioni di combinazioni, per Sharpe e per guadagno) no: la migliore è caso (0,51 e 0,78);
   241 no. Leva del giorno (08:17): **anticipare le grandi mosse delle monete** (prova 242, idea del proprietario, in calcolo) e lo scout sugli
   eventi annunciati prima.
+* **18 dicembre**: il proprietario chiede di chiudere al guadagno del giorno («G1 era quasi al 7% [...] la giornata si è chiusa al 2») e
+  poi di trovare da soli le soglie giuste di stop e di presa di guadagno. **Leva 8 chiusa per le uscite dentro la giornata**: prova 257
+  (+3, +5, +7%, «al picco»: tutte peggio della strategia senza regola) e prova 258 (7.028 soglie cercate, scelte sugli anni prima e provate
+  sull'anno dopo: nessuna migliora davvero; F5 con stop circa 7% e presa 8,75% la sola sopra, ×5,88 contro ×5,67, discesa −36,5% contro
+  −41,9%, ma peggio nel 2023). Dei giorni che toccano +5% due su tre continuano; giornate come il 17 dicembre (da +6-7% a +2% o meno) sono
+  2-3 per strategia in quattro anni. Bybit: scaricatore pronto e approvato, aspetta tre righe del proprietario sulla macchina; il funding
+  contro Binance come famiglia è già chiuso (prove 231-233 con Gate), i dati servono per altre idee. 08:17: lo scout cerca idee (leva 5)
+  con un'informazione diversa dal guadagno del conto e con i dati di Bybit.
 
 ## La tabella, in ordine di guadagno atteso
 

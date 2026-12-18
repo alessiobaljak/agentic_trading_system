@@ -3,6 +3,15 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## 18 dicembre 2026, 08:30 UTC
+* Progetto in corso fino al 31 dicembre: altre strategie o migliorare quelle attuali.
+* **Uscite dentro la giornata** (richieste del proprietario): prove 257 (soglie fisse) e 258 (7.028 soglie cercate, in avanti): no. In
+  attesa del proprietario: se aprire il periodo chiuso per F5 con stop 7,25% e presa 8,75% (la sola vicina).
+* **Bybit**: scaricatore pronto e approvato (b6f21bf, backlog P47); aspetta le tre righe del proprietario in `ops/allowlist`, poi
+  `bybit-prova`, `bybit-esito` e `bybit-scarica`. Bookmap gratuito: solo un visore, niente dati.
+* Backlog P46 (ripartenza dopo lo stop nel motore della 158) e la nota sotto P45 (universo del 27 febbraio 2023, `_taglia` di vault.py).
+* Scout delle 08:17 al lavoro; la migliore idea si prova subito.
+
 ## 16 dicembre 2026, 17:00 UTC: solo strategie
 Il proprietario: «non ti preoccupare ora del conto vero, devi trovare strategie capito?». Il conto vero resta com'è (correzioni del 16
 committate e approvate, 6c1796e; le cinque scelte e il riavvio aspettano lui, senza sollecitarlo). Tutto il lavoro va sulle strategie:

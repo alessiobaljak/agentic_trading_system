@@ -1619,3 +1619,4 @@ e presa circa 8,75% (×5,88 contro ×5,67, discesa −36,5% contro −41,9%), ma
 peggiorano. **Capito**: le soglie scelte stanno ai bordi larghi (regole che scattano di rado), cioè i dati dicono «non chiudere»; un giorno
 che tocca −2% finisce più in basso una volta su due, quindi lo stop non sa distinguere i giorni che continuano a scendere da quelli che
 risalgono.
+* 18 dicembre, giro delle 08:17: raccolta 24 fonti su 25; controlli in avanti: nessuna moneta nuova, un annuncio di chiusure del 15 dicembre già visto; test di GitHub verdi; battito 07:35; scout al lavoro.
