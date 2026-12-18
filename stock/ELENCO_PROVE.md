@@ -117,6 +117,7 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 97 | Inversione in giornata fra azioni | no | A (lordo 1 punto base contro 16 di costi) | non aperto |
 | 98 | La 91 senza guardare il futuro (data dei conti stimata) | no | D, E (Sharpe 0,66; regge senza sguardo avanti) | non aperto |
 | 99 | Stessa società, due tipi di azioni (GOOG e GOOGL e simili) | no | D, E (rende 1,5% l'anno) | non aperto |
+| 101 | Oro e borse emergenti quando dollaro e tassi reali scendono | no | B, E (peggio dell'oro sempre tenuto) | non aperto |
 | 103 | Titoli di Stato quando la curva dei tassi è ripida | no | B (perde anche senza costi; 2022) | non aperto |
 | 100 | Dopo i conti, seguire il balzo se la prima mezz'ora lo conferma | no | A (lordo pari ai costi) | non aperto |
 

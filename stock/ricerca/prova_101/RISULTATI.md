@@ -1,0 +1,19 @@
+# Prova 101: tassi reali e dollaro su oro ed emergenti (2016-2024, oltre i contanti, sconto N = 10)
+**Cosa può sbagliare:** FRED dà i valori di oggi, non quelli di allora (il ritardo scritto è l'unica protezione); in 2016-2024 i tassi reali salgono molto (2022), quindi un'oro «da tassi in calo» ha pochi mesi buoni; i rendimenti dell'oro di Yahoo e Alpaca differiscono fino a 3,2% in 4 giorni di marzo 2020 (uso Yahoo, come scritto); letture mie in `VERIFICA.md` (media di 5 anche sul valore di 63 giorni prima, «sceso» = stretto, sfasamento minimo 126 giorni).
+**Esito: NON promettente** (nessuna delle 5 varianti passa). Regole: `REGOLE.md`; codice `prova.py` (non ancora committato), test `test_prova101_regole.py` (5 passati); registro `varianti.csv` e `risultati/varianti.csv` (6 righe, nessuna fallita). Serie: tipo C0. Dati FRED salvati in `dati_fred/` (non in `dati/`).
+SPY tenuto 2016-2024: Sharpe oltre i contanti 0,73, +12,19% annuo oltre i contanti, discesa -33,8%. Accanto: GLD sempre tenuto 0,60 (+7,8%, -22,9%); EEM sempre tenuto 0,27 (+3,5%, -40,6%).
+
+| Var. | giorni | Sharpe oltre | annuo oltre (conto) | discesa | cambi / costo l'anno | t rob. | prob. N=10 (N=6 / N=101) | batte SPY | anni non positivi |
+|---|---|---|---|---|---|---|---|---|---|
+| V1 GLD, tasso 63 | 2264 | 0,23 | +1,8% (+3,8%) | -32,5% | 28 / 0,22% | 0,74 | 0,36 (0,43 / 0,16) | 0,05 | 2017, 2018, 2021, 2022, 2023 |
+| V2 GLD, tasso 126 | 2264 | 0,32 | +2,8% (+4,8%) | -20,1% | 15 / 0,12% | 1,10 | 0,46 (0,54 / 0,24) | 0,07 | 2016, 2018, 2021, 2022, 2023 |
+| V3 GLD, dollaro 63 | 2264 | 0,14 | +0,8% (+2,8%) | -23,4% | 22 / 0,17% | 0,45 | 0,27 (0,33 / 0,11) | 0,03 | 2018, 2021, 2022 |
+| V4 GLD, tutti e due | 2264 | -0,16 | -1,3% (+0,6%) | -31,5% | 28 / 0,22% | -0,51 | 0,07 (0,09 / 0,02) | 0,00 | 2017, 2018, 2019, 2021, 2022, 2023 |
+| V5 EEM, dollaro 63 | 2264 | 0,42 | +4,2% (+6,3%) | -17,5% | 22 / 0,17% | 1,46 | 0,59 (0,66 / 0,34) | 0,14 | 2018, 2021, 2022, 2024 |
+
+**Controllo a caso (V6, seme 7, 1.000 sfasamenti >= 126 giorni):** V1 0,23; mediana 0,36, 5° percentile -0,07, 95° percentile 0,76; la V1 sta al rango 0,28: **non supera il 95° percentile, sta sotto la mediana**.
+**Variante migliore:** V5 (EEM con dollaro in calo), Sharpe 0,42, ma sotto lo SPY (0,73) e sotto GLD tenuto (0,60). Vicine: V3 (stessa regola sul GLD) 0,14, quindi il dollaro non decide l'oro; V1/V2 (tasso reale) 0,23/0,32; il segnale peggiora quando si uniscono tasso e dollaro (V4). Tutto sotto le soglie, nessuna sensibilità da cercare.
+**Accanto, senza giudicare:** 2018 / 2020 / 2022 (composto oltre i contanti): V1 -0,6 / +18,9 / -0,3; V2 0,0 / +24,3 / -1,5; V3 -4,3 / +11,6 / 0,0; V4 0,0 / +6,7 / 0,0; V5 -9,5 / +17,4 / 0,0; SPY -6,4 / +17,9 / -19,8; GLD tenuto -3,8 / +24,3 / -2,8; EEM tenuto -16,9 / +16,8 / -22,1. Correlazione giornaliera con lo SPY: V1 0,05, V2 0,03, V3 0,01, V4 0,02, V5 0,34 (EEM tenuto 0,75, GLD tenuto 0,06); con la 88 (V3) tra -0,00 e 0,03 (V5 0,00); con la 96 (V4) V1 0,00, V5 0,44. Giorni in posizione: V1 46%, V2 46%, V3 40%, V4 24%, V5 40%. Regola delle promosse (Sharpe > 0,73): nessuna.
+**Anomalie:** nessun errore nei dati o nel motore. Differenza Yahoo contro Alpaca sul GLD: media 0,008%, massimo 3,2% (12-17 marzo 2020, 4 giorni sopra 0,5%). FRED: 235 e 194 giorni vuoti (feste), il dollaro non ha un ritardo evidente nei dati attuali (valori giornalieri); il ritardo di 7 giorni è applicato lo stesso.
+**Varianti non previste che propongo (non eseguite):** nessuna; l'oro tenuto da solo (0,60) non ha bisogno di un filtro, il filtro dei tassi lo peggiora.
+**Domande aperte:** (1) spostare i file FRED in `dati/p101_fred_*.csv` come scritto nelle regole? (2) il valore di 63 giorni prima è la media di 5 (mia lettura) o il singolo valore: non cambia l'esito atteso ma si può rifare come variante se Alessio vuole.
