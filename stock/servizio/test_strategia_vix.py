@@ -1,4 +1,5 @@
 """Test della regola sul VIX: python -m pytest stock/servizio -q"""
+import json
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -60,20 +61,26 @@ def test_vix_cboe():
 
 
 class _Alpaca:
-    def __init__(self, posizioni, aperta=True, aperti=None, ultimo=600.0, valore="100000"):
+    """Conto demo finto. `esecuzioni`: id del cliente → ordine come lo restituisce Alpaca (stato, quote eseguite, prezzo medio)."""
+
+    def __init__(self, posizioni, aperta=True, aperti=None, ultimo=600.0, valore="100000", esecuzioni=None, rifiuta=False):
         self.ordini, self._pos, self._aperta, self._aperti, self._ultimo = [], posizioni, aperta, aperti or [], ultimo
-        self._valore = valore
+        self._valore, self.esecuzioni, self._rifiuta = valore, esecuzioni or {}, rifiuta
 
     def ultimo_prezzo(self, s):
         return self._ultimo
 
     def leggi(self, p, par=None):
+        if p == "/v2/orders:by_client_order_id":
+            return self.esecuzioni[par["client_order_id"]]
         return {"/v2/clock": {"is_open": self._aperta, "next_close": "2026-12-14T16:00:00-05:00"},
                 "/v2/calendar": [{"date": "2026-12-10"}, {"date": "2026-12-11"}, {"date": "2026-12-14"}],
                 "/v2/account": {"equity": self._valore},
                 "/v2/positions": self._pos, "/v2/orders": self._aperti}[p]
 
     def ordina_alla_chiusura(self, s, q, lato, idc):
+        if self._rifiuta:
+            raise RuntimeError("Alpaca ordine: risposta 403")
         self.ordini.append((s, q, lato, idc))
         return {"side": lato, "status": "accepted", "id": "x"}
 
@@ -84,69 +91,192 @@ def _dati(simbolo, inizio, fine):
 
 
 class _Http:
+    """VIX a 15: premio positivo, segnale «dentro»."""
+    vix = "15.0"
+
     def get(self, url, **k):
+        testo = "DATE,OPEN,HIGH,LOW,CLOSE\n12/11/2026,15,16,14,%s\n" % self.vix
+
         class R:
             status_code = 200
-            text = "DATE,OPEN,HIGH,LOW,CLOSE\n12/11/2026,15,16,14,15.0\n"
+            text = testo
         return R()
 
 
-def test_giro_compra_una_volta_sola(monkeypatch, tmp_path):
+class _HttpFuori(_Http):
+    vix = "0.0"   # VIX quasi zero: premio negativo, segnale «fuori»
+
+
+ADESSO = datetime(2026, 12, 14, 20, 42, tzinfo=timezone.utc)   # 15:42 a New York
+ID_OGGI = "vix-premio-2026-12-14"
+
+
+@pytest.fixture
+def cartella(monkeypatch, tmp_path):
     monkeypatch.setattr(sv, "INTERRUTTORE", tmp_path / "FERMA")
+    return tmp_path / "stato"
+
+
+def _giro(a, cartella, http=None, fatti=None):
+    return sv.giro_strategia(a, _dati, http or _Http(), ADESSO, set() if fatti is None else fatti, cartella=cartella)
+
+
+def _cassa(cartella, **campi):
+    c = sv.cassa_nuova("2026-12-01")
+    c.update(fase="normale", **campi)
+    sv.scrivi_cassa(cartella, c)
+    return c
+
+
+def _salvata(cartella):
+    return json.loads((cartella / sv.FILE_CASSA).read_text())
+
+
+def test_giro_compra_una_volta_sola(cartella):
+    """Entrata con la cassa nuova da 10.000 $ su un conto da 100.000 $: 98% di 10.000 / 601,1 (la chiusura di ieri, più alta) = 16."""
     a = _Alpaca([])
-    adesso = datetime(2026, 12, 14, 20, 42, tzinfo=timezone.utc)   # 15:42 a New York
     fatti = set()
-    st = sv.giro_strategia(a, _dati, _Http(), adesso, fatti)
-    # conto da 100.000: valore usato 10.000 (tetto del 18 dicembre); 98% di 10.000 / 601,1 (la chiusura di ieri, più alta dell'ultimo) = 16
-    assert st["acceso"] and st["valore_usato"] == 10000 and a.ordini == [("SPY", 16, "buy", "vix-premio-2026-12-14")]
-    st2 = sv.giro_strategia(a, _dati, _Http(), adesso, fatti)
+    st = _giro(a, cartella, fatti=fatti)
+    assert st["acceso"] and a.ordini == [("SPY", 16, "buy", ID_OGGI)] and st["cassa"]["cassa"] == 10000
+    assert _salvata(cartella)["in_corso"]["quantita"] == 16 and (cartella / sv.FILE_NASCITA).exists()
+    st2 = _giro(a, cartella, fatti=fatti)
     assert len(a.ordini) == 1 and st2["nota"] == "ordine di oggi già deciso"
 
 
-def test_interruttore_e_posizioni_estranee(monkeypatch, tmp_path):
-    f = tmp_path / "FERMA"
+def test_interruttore_e_posizioni_estranee(cartella):
+    f = sv.INTERRUTTORE
     f.write_text("")
-    monkeypatch.setattr(sv, "INTERRUTTORE", f)
-    adesso = datetime(2026, 12, 14, 20, 42, tzinfo=timezone.utc)
     with pytest.raises(sv.Fermo):
-        sv.giro_strategia(_Alpaca([]), _dati, _Http(), adesso, set())
+        _giro(_Alpaca([]), cartella)
     f.unlink()
     with pytest.raises(sv.Fermo):
-        sv.giro_strategia(_Alpaca([{"symbol": "AAPL", "qty": "1"}]), _dati, _Http(), adesso, set())
+        _giro(_Alpaca([{"symbol": "AAPL", "qty": "1"}]), cartella)
 
 
-def test_niente_ribilanciamento_se_gia_dentro(monkeypatch, tmp_path):
-    monkeypatch.setattr(sv, "INTERRUTTORE", tmp_path / "FERMA")
-    a = _Alpaca([{"symbol": "SPY", "qty": "16"}], ultimo=620.0)   # 16 × 620 = 9.920, sotto il tetto
-    st = sv.giro_strategia(a, _dati, _Http(), datetime(2026, 12, 14, 20, 42, tzinfo=timezone.utc), set())
-    assert st["acceso"] and a.ordini == []
-
-
-def test_prezzo_di_oggi_piu_alto_usa_il_piu_alto(monkeypatch, tmp_path):
-    monkeypatch.setattr(sv, "INTERRUTTORE", tmp_path / "FERMA")
+def test_prezzo_di_oggi_piu_alto_usa_il_piu_alto(cartella):
     a = _Alpaca([], ultimo=650.0)
-    sv.giro_strategia(a, _dati, _Http(), datetime(2026, 12, 14, 20, 42, tzinfo=timezone.utc), set())
+    _giro(a, cartella)
     assert a.ordini[0][1] == 15 and 15 * 650.0 <= 10000
 
 
-def test_ordini_aperti_fermano(monkeypatch, tmp_path):
-    monkeypatch.setattr(sv, "INTERRUTTORE", tmp_path / "FERMA")
+def test_conto_piccolo_usa_il_conto(cartella):
+    a = _Alpaca([], valore="8000")
+    _giro(a, cartella)
+    assert a.ordini == [("SPY", 13, "buy", ID_OGGI)]   # min(10.000, 8.000): floor(7.840 / 601,1) = 13
+
+
+def test_ordini_aperti_fermano(cartella):
     with pytest.raises(sv.Fermo):
-        sv.giro_strategia(_Alpaca([], aperti=[{"id": "x"}]), _dati, _Http(), datetime(2026, 12, 14, 20, 42, tzinfo=timezone.utc), set())
+        _giro(_Alpaca([], aperti=[{"id": "x"}]), cartella)
 
 
-def test_segnale_spento_vende_tutto(monkeypatch, tmp_path):
-    monkeypatch.setattr(sv, "INTERRUTTORE", tmp_path / "FERMA")
+def test_dentro_e_sale_del_20_per_cento_nessun_ordine(cartella):
+    """Mentre è dentro la regola non aggiusta niente: 16 quote comprate a 600, oggi a 720 (+20%, 11.520 $)."""
+    _cassa(cartella, quote=16, costo=16 * 600.0)
+    a = _Alpaca([{"symbol": "SPY", "qty": "16"}], ultimo=720.0)
+    st = _giro(a, cartella)
+    assert st["acceso"] and a.ordini == [] and st["cassa"]["valore"] == pytest.approx(10000 + 16 * 120)
 
-    class _HttpAlto:
-        def get(self, url, **k):
-            class R:
-                status_code = 200
-                text = "DATE,OPEN,HIGH,LOW,CLOSE\n12/11/2026,0,0,0,0.0\n"   # VIX quasi zero: premio negativo
-            return R()
-    a = _Alpaca([{"symbol": "SPY", "qty": "150"}])
-    st = sv.giro_strategia(a, _dati, _HttpAlto(), datetime(2026, 12, 14, 20, 42, tzinfo=timezone.utc), set())
-    assert not st["acceso"] and a.ordini == [("SPY", 150, "sell", "vix-premio-2026-12-14")]
+
+def _uscita(cartella, prezzo_vendita):
+    _cassa(cartella, quote=16, costo=16 * 600.0)
+    a = _Alpaca([{"symbol": "SPY", "qty": "16"}])
+    _giro(a, cartella, http=_HttpFuori())
+    assert a.ordini == [("SPY", 16, "sell", ID_OGGI)]
+    # il giro dopo legge l'esecuzione vera da Alpaca (qui lo stesso giorno, con un nuovo elenco dei giorni fatti)
+    b = _Alpaca([], esecuzioni={ID_OGGI: {"status": "filled", "filled_qty": "16", "filled_avg_price": str(prezzo_vendita)}})
+    st = _giro(b, cartella, http=_HttpFuori())
+    assert b.ordini == [] and _salvata(cartella)["quote"] == 0 and _salvata(cartella)["in_corso"] is None
+    return st["cassa"]["cassa"]
+
+
+def test_uscita_con_guadagno_la_cassa_sale(cartella):
+    assert _uscita(cartella, 650.0) == pytest.approx(10000 + 16 * 50)
+
+
+def test_uscita_con_perdita_la_cassa_scende(cartella):
+    assert _uscita(cartella, 550.0) == pytest.approx(10000 - 16 * 50)
+
+
+def test_rientro_con_la_cassa_nuova(cartella):
+    _cassa(cartella, cassa=10800.0)
+    a = _Alpaca([])
+    _giro(a, cartella)
+    assert a.ordini == [("SPY", 17, "buy", ID_OGGI)]   # floor(10.800 × 0,98 / 601,1) = 17
+    b = _Alpaca([{"symbol": "SPY", "qty": "17"}], esecuzioni={ID_OGGI: {"status": "filled", "filled_qty": "17", "filled_avg_price": "601"}})
+    _giro(b, cartella)
+    c = _salvata(cartella)
+    assert b.ordini == [] and c["quote"] == 17 and c["costo"] == pytest.approx(17 * 601) and c["cassa"] == 10800
+
+
+def test_primo_giro_con_42_quote_e_dentro_una_vendita_sola(cartella):
+    """18 dic 2026: il conto ha 42 quote (circa 29.000 $) comprate prima della cassa; segnale «dentro» → si scende a 14, mai acquisti."""
+    a = _Alpaca([{"symbol": "SPY", "qty": "42"}], ultimo=690.0, valore="29000")
+    st = _giro(a, cartella)
+    assert st["acceso"] and a.ordini == [("SPY", 28, "sell", ID_OGGI)]   # floor(9.800 / 690) = 14 tenute
+    b = _Alpaca([{"symbol": "SPY", "qty": "14"}], ultimo=700.0, valore="29000",
+                esecuzioni={ID_OGGI: {"status": "filled", "filled_qty": "28", "filled_avg_price": "690"}})
+    _giro(b, cartella)
+    c = _salvata(cartella)
+    assert b.ordini == [] and c["fase"] == "normale" and c["quote"] == 14 and c["costo"] == pytest.approx(14 * 690) and c["cassa"] == 10000
+
+
+def test_primo_giro_con_42_quote_e_fuori_vende_tutto(cartella):
+    a = _Alpaca([{"symbol": "SPY", "qty": "42"}], ultimo=690.0, valore="29000")
+    _giro(a, cartella, http=_HttpFuori())
+    assert a.ordini == [("SPY", 42, "sell", ID_OGGI)]
+    b = _Alpaca([], valore="29000", esecuzioni={ID_OGGI: {"status": "filled", "filled_qty": "42", "filled_avg_price": "690"}})
+    _giro(b, cartella, http=_HttpFuori())
+    c = _salvata(cartella)
+    assert b.ordini == [] and c["fase"] == "normale" and c["quote"] == 0 and c["cassa"] == 10000
+
+
+def test_cassa_rotta_o_mancante_nessun_ordine(cartella):
+    cartella.mkdir(parents=True)
+    (cartella / sv.FILE_CASSA).write_text("{rotto")
+    a = _Alpaca([])
+    with pytest.raises(sv.Fermo):
+        _giro(a, cartella)
+    (cartella / sv.FILE_CASSA).write_text(json.dumps({"versione": 1, "cassa": -5}))
+    with pytest.raises(sv.Fermo):
+        _giro(a, cartella)
+    (cartella / sv.FILE_CASSA).unlink()
+    (cartella / sv.FILE_NASCITA).write_text("{}")   # la cassa era già nata: non si riparte da 10.000 $ in silenzio
+    with pytest.raises(sv.Fermo):
+        _giro(a, cartella)
+    assert a.ordini == []
+
+
+def test_quote_diverse_da_quelle_della_cassa_fermano(cartella):
+    _cassa(cartella, quote=16, costo=16 * 600.0)
+    a = _Alpaca([{"symbol": "SPY", "qty": "20"}])
+    with pytest.raises(sv.Fermo):
+        _giro(a, cartella, http=_HttpFuori())
+    assert a.ordini == []
+
+
+def test_ordine_di_ieri_non_chiuso_ferma(cartella):
+    _cassa(cartella, in_corso={"id_cliente": "vix-premio-2026-12-11", "lato": "buy", "quantita": 16, "giorno": "2026-12-11"})
+    a = _Alpaca([], esecuzioni={"vix-premio-2026-12-11": {"status": "accepted", "filled_qty": "0", "filled_avg_price": None}})
+    with pytest.raises(sv.Fermo):
+        _giro(a, cartella)
+    assert a.ordini == []
+
+
+def test_acquisto_parziale_entra_nella_cassa(cartella):
+    _cassa(cartella, in_corso={"id_cliente": "vix-premio-2026-12-11", "lato": "buy", "quantita": 16, "giorno": "2026-12-11"})
+    a = _Alpaca([{"symbol": "SPY", "qty": "10"}],
+                esecuzioni={"vix-premio-2026-12-11": {"status": "canceled", "filled_qty": "10", "filled_avg_price": "600"}})
+    _giro(a, cartella)
+    c = _salvata(cartella)
+    assert a.ordini == [] and c["quote"] == 10 and c["costo"] == pytest.approx(6000)
+
+
+def test_ordine_rifiutato_la_cassa_torna_com_era(cartella):
+    a = _Alpaca([], rifiuta=True)
+    with pytest.raises(RuntimeError):
+        _giro(a, cartella)
+    assert _salvata(cartella)["in_corso"] is None
 
 
 def test_leggi_vix_indirizzo_e_agente():
@@ -185,63 +315,3 @@ def test_chiusure_spy_non_chiede_oggi():
     assert chieste == ["2026-12-11"] and spy[-1][0] == "2026-12-11"
 
 
-ADESSO = datetime(2026, 12, 14, 20, 42, tzinfo=timezone.utc)   # 15:42 a New York
-
-
-def test_tetto_valore_usato():
-    assert sv.TETTO_CAPITALE == 10_000
-    assert sv.valore_usato(29_000) == 10_000 and sv.valore_usato(8_000) == 8_000 and sv.valore_usato(-5) == 0
-
-
-def test_tetto_dentro_con_42_quote_vende_la_parte_sopra(monkeypatch, tmp_path):
-    """18 dic 2026: conto da 29.000 $ con 42 quote e segnale «dentro» → si vende fino a stare sotto i 10.000 $, nessun acquisto."""
-    monkeypatch.setattr(sv, "INTERRUTTORE", tmp_path / "FERMA")
-    a = _Alpaca([{"symbol": "SPY", "qty": "42"}], ultimo=690.0, valore="29000")
-    st = sv.giro_strategia(a, _dati, _Http(), ADESSO, set())
-    assert st["acceso"] and st["valore_usato"] == 10000
-    assert len(a.ordini) == 1 and a.ordini[0][2] == "sell" and a.ordini[0][3] == "vix-premio-2026-12-14"
-    restano = 42 - a.ordini[0][1]
-    assert 0 < restano and restano * 690.0 <= 10000 and restano == 14   # floor(9.800 / 690) = 14: si vendono 28 quote
-
-
-def test_tetto_conto_piccolo_usa_il_conto(monkeypatch, tmp_path):
-    monkeypatch.setattr(sv, "INTERRUTTORE", tmp_path / "FERMA")
-    a = _Alpaca([], ultimo=600.0, valore="8000")
-    st = sv.giro_strategia(a, _dati, _Http(), ADESSO, set())
-    assert st["valore_usato"] == 8000 and a.ordini == [("SPY", 13, "buy", "vix-premio-2026-12-14")]   # floor(7.840 / 601,1) = 13
-
-
-def test_tetto_fuori_vende_tutto_e_resta_a_zero(monkeypatch, tmp_path):
-    monkeypatch.setattr(sv, "INTERRUTTORE", tmp_path / "FERMA")
-
-    class _HttpBasso:
-        def get(self, url, **k):
-            class R:
-                status_code = 200
-                text = "DATE,OPEN,HIGH,LOW,CLOSE\n12/11/2026,0,0,0,0.0\n"
-            return R()
-    a = _Alpaca([{"symbol": "SPY", "qty": "42"}], ultimo=690.0, valore="29000")
-    st = sv.giro_strategia(a, _dati, _HttpBasso(), ADESSO, set())
-    assert not st["acceso"] and a.ordini == [("SPY", 42, "sell", "vix-premio-2026-12-14")]
-    vuoto = _Alpaca([], valore="29000")
-    sv.giro_strategia(vuoto, _dati, _HttpBasso(), ADESSO, set())
-    assert vuoto.ordini == []
-
-
-def _dentro_con(quote, prezzo, monkeypatch, tmp_path):
-    monkeypatch.setattr(sv, "INTERRUTTORE", tmp_path / "FERMA")
-    a = _Alpaca([{"symbol": "SPY", "qty": str(quote)}], ultimo=prezzo, valore="29000")
-    st = sv.giro_strategia(a, _dati, _Http(), ADESSO, set())
-    assert st["acceso"]
-    return a.ordini
-
-
-def test_tetto_posizione_a_10500_nessun_ordine(monkeypatch, tmp_path):
-    assert _dentro_con(15, 700.0, monkeypatch, tmp_path) == []   # 10.500 $: sotto gli 11.000, nessuna vendita
-
-
-def test_tetto_posizione_a_11500_vende_fino_al_tetto(monkeypatch, tmp_path):
-    ordini = _dentro_con(16, 718.75, monkeypatch, tmp_path)   # 16 × 718,75 = 11.500 $: sopra gli 11.000
-    assert len(ordini) == 1 and ordini[0][2] == "sell"
-    restano = 16 - ordini[0][1]
-    assert restano == 13 and restano * 718.75 <= 10000   # floor(9.800 / 718,75) = 13

@@ -243,7 +243,7 @@ def giro_vix(alpaca: "AlpacaDemo", adesso: datetime, stato_dir: Path, segreti: l
         fatti = set()
     ora = int(adesso.timestamp())
     try:
-        stato = sv.giro_strategia(alpaca, alpaca.barre_giornaliere, requests.Session(), adesso, fatti)
+        stato = sv.giro_strategia(alpaca, alpaca.barre_giornaliere, requests.Session(), adesso, fatti, cartella=stato_dir)
         try:
             stato_dir.mkdir(parents=True, exist_ok=True)
             f.write_text(json.dumps(sorted(fatti)[-30:]), encoding="utf-8")
