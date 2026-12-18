@@ -1611,3 +1611,11 @@ quattro anni per strategia e due su tre finiscono **sopra** il 5% (G1: 36 su 51,
 dicembre (quasi +7% al mattino, +2% a sera) è la minoranza, e chiudere taglia più spesso i giorni buoni. Il «picco» si vede solo dopo.
 Trovato anche un errore nella ripartenza dopo lo stop del motore orario della prova 158 (backlog P46). Bybit: scaricatore per la macchina
 pronto e approvato dal revisore (backlog P47); Bookmap gratis è solo un visore (una moneta, un'ora di storico, niente esportazione).
+
+**18 dicembre 2026: le soglie dentro la giornata cercate sui dati (prova 258, richiesta del proprietario: «il numero esatto lo devi
+trovare tu»).** 7.028 regole (stop del giorno 0,5-8%, presa di guadagno 1-12%, uscita dal picco) su G1, G11, F5 e G1 neutra al 300%,
+scelte sugli anni prima e provate sull'anno dopo (2022, 2023, 2024). **Nessuna migliora davvero**: la sola sopra è F5 con stop circa 6-7%
+e presa circa 8,75% (×5,88 contro ×5,67, discesa −36,5% contro −41,9%), ma peggio nel 2023 e meglio nel 2024; G1, G11 e G1 neutra
+peggiorano. **Capito**: le soglie scelte stanno ai bordi larghi (regole che scattano di rado), cioè i dati dicono «non chiudere»; un giorno
+che tocca −2% finisce più in basso una volta su due, quindi lo stop non sa distinguere i giorni che continuano a scendere da quelli che
+risalgono.

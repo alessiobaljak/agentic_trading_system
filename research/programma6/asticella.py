@@ -452,6 +452,12 @@ def serie_programma7() -> dict:
         if f.exists():
             d = pd.read_csv(f, index_col=0)
             out[f"257 {v}"] = (1 + d["rendimento"]).groupby(_lunedi(d.index)).prod() - 1
+    for v in ("G1_stop_e_presa", "G1_picco", "G11_stop_e_presa", "G11_picco", "F5_stop_e_presa", "F5_picco",
+              "G1N_stop_e_presa", "G1N_picco"):                        # 258: soglie dentro la giornata cercate sui dati, serie in avanti
+        f = p7 / "risultati_duecentocinquantottesima" / f"giorni_avanti_{v}.csv.gz"   # 2022-2024 (18 dicembre), settimane composte
+        if f.exists():
+            d = pd.read_csv(f, index_col=0)
+            out[f"258 {v}"] = (1 + d["rendimento"]).groupby(_lunedi(d.index)).prod() - 1
     # >>> libreria
     for v in ("A", "B", "C"):                                          # 222: l'illusione del prezzo basso (13 dicembre; sviluppo fino al
         f = p7 / "risultati_duecentoventiduesima" / f"settimane_{v}.csv.gz"  # 2024; i riferimenti non contano)
@@ -626,6 +632,8 @@ FUORI_DAL_MAZZO = {
 DIFFERENZE_DAL_REGISTRO = {
     89: "il registro conta 2 (F5C e il controllo col fattore mescolato, VENTISETTESIMA.md); nel mazzo solo F5C: un controllo non e' "
         "una strategia provata",
+    258: "il registro conta le 7.028 regole cercate sul 2021-2024 (una riga ciascuna in research/trials/duecentocinquantottesima.csv); nel mazzo "
+         "le 8 serie in avanti 2022-2024 (DUECENTOCINQUANTOTTESIMA.md, «Conto delle prove»): la scelta in avanti tiene conto della ricerca",
 }
 
 

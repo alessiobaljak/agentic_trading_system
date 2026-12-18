@@ -1,0 +1,100 @@
+{
+ "commit": "133120c",
+ "serie_257_identiche_byte_per_byte": {
+  "base_G1": true,
+  "G1_A": true,
+  "G1_B": true,
+  "G1_C": true,
+  "G1_D": true,
+  "base_G11": true,
+  "G11_A": true,
+  "G11_B": true,
+  "G11_C": true,
+  "G11_D": true,
+  "base_F5": true,
+  "F5_A": true,
+  "F5_B": true,
+  "F5_C": true,
+  "F5_D": true
+ },
+ "serie_257_tutte_identiche": true,
+ "G1N_parita_100pc": {
+  "settimane_confrontate": 112,
+  "differenza_massima": {
+   "lordo": 1.8735013540549517e-16,
+   "funding": 9.93129189996722e-17,
+   "giro": 1.7763568394002505e-15,
+   "spese": 0.004452598481680633,
+   "netto": 0.004452598481680559
+  },
+  "spese_media_mia_contro_file_relativa": -0.06254997449094502,
+  "nota": "pesi (lordo, funding, giro) uguali a 1e-9; le spese a limite del file di ventiseiesima (7 dicembre) differiscono di qualche punto per cento (stessa famiglia di P45): non decidono il controllo (la parita' e' sui pesi); la differenza e' scritta nei risultati",
+  "regge": true
+ },
+ "motore_veloce_contro_simula2_senza_stop": {
+  "G1": {
+   "regole_controllate": [
+    0,
+    742,
+    517,
+    1410,
+    1292,
+    1462,
+    1687,
+    1534,
+    1504,
+    1737
+   ],
+   "differenza_relativa_massima_E": 6.439293542825908e-15,
+   "differenza_massima_discesa": 1.6653345369377348e-15
+  },
+  "G11": {
+   "regole_controllate": [
+    0,
+    813,
+    217,
+    1297,
+    464,
+    883,
+    1648,
+    1623,
+    1535,
+    1579
+   ],
+   "differenza_relativa_massima_E": 3.9968028886505635e-15,
+   "differenza_massima_discesa": 8.881784197001252e-16
+  },
+  "F5": {
+   "regole_controllate": [
+    0,
+    886,
+    1425,
+    670,
+    595,
+    456,
+    1516,
+    1515,
+    1716,
+    1754
+   ],
+   "differenza_relativa_massima_E": 3.9968028886505635e-15,
+   "differenza_massima_discesa": 4.440892098500626e-16
+  },
+  "G1N": {
+   "regole_controllate": [
+    0,
+    17,
+    1352,
+    67,
+    383,
+    559,
+    1679,
+    1680,
+    1727,
+    1632
+   ],
+   "differenza_relativa_massima_E": 2.6645352591003757e-15,
+   "differenza_massima_discesa": 4.440892098500626e-16
+  }
+ }
+}
