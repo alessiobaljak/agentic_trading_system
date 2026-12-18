@@ -94,6 +94,7 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   invecchia in un giorno. Restano due idee dello scout che aspettano i dati di Bybit (la folla dei conti di Bybit su G11 e F5; Bitcoin ed
   Ether quando i conti di Bybit vendono) e una sull'ora del ribilancio.
 
+* **18 dicembre, sera**: confronto per il conto vero (`allocazione/CONFRONTO_GENNAIO_RISULTATI.md`): il proprietario sceglie F5 per gennaio e fa preparare la miscela F5 e G11 (codice pronto e spento, approvato). Scout delle 20:17: prove 260 e 261 (i rapporti dei conti di Binance) no. Il pozzo delle idee sui dati che abbiamo è quasi vuoto: le prossime aspettano i dati di Bybit (idee 256 e 257).
 ## La tabella, in ordine di guadagno atteso
 
 | # | Leva | Se riesce, l'anno (1.000 / 10.000) | Probabilità | Atteso l'anno (1.000 / 10.000) | Già provata? | Cosa serve | Tempo |
