@@ -6,20 +6,23 @@ dato PASS tecnico ai conti ma avverte che R=10 è un picco. Il periodo chiuso 20
 
 La regola (stock/ricerca/prova_034/REGOLE.md e VERIFICA.md):
 * PV(t) = VIX(t)² − (deviazione standard dei rendimenti giornalieri dello SPY aggiustati per i dividendi sugli ultimi 10 giorni fino a t,
-  × √252 × 100)²; se PV(t) > 0 → comprati SPY per il 100% del valore usato; altrimenti fuori (contanti).
-* Dal 18 dicembre 2026 il valore usato è min(valore del conto, 10.000 $) («ognuno usi 10k al massimo»): una posizione che vale di più
-  oltre 11.000 $ (MARGINE_TETTO) si riduce alle quote che stanno in 10.000 $.
+  × √252 × 100)²; se PV(t) > 0 → comprati SPY con tutta la cassa della regola; altrimenti fuori (contanti).
+* Dal 18 dicembre 2026 la regola ha una cassa propria che parte da 10.000 $ e segue i suoi guadagni e le sue perdite (file
+  /var/lib/trading-stock/vix_cassa.json): all'entrata compra le quote intere che stanno in min(cassa, valore del conto), all'uscita vende
+  tutto e la cassa diventa cassa + guadagno realizzato (dalle esecuzioni vere di Alpaca, prezzo medio). Mentre è dentro non aggiusta niente.
 * Segnale con le chiusure del giorno t; ordine all'asta di chiusura del giorno di borsa dopo (t+1), con un ordine «cls».
 
-Sicurezza (in più del servizio): solo SPY; quantità intere; mai oltre il 100% del valore usato (al massimo 10.000 $); mai vendite allo scoperto; un solo
-ordine al giorno (identificativo con la data); niente ordini se i dati non sono di ieri o se manca qualcosa; interruttore: file
+Sicurezza (in più del servizio): solo SPY; quantità intere; mai oltre la cassa né oltre il valore del conto; mai vendite allo scoperto; un solo
+ordine al giorno; le quote sul conto devono essere quelle della cassa; cassa mancante o illeggibile dopo il primo giro = nessun ordine (identificativo con la data); niente ordini se i dati non sono di ieri o se manca qualcosa; interruttore: file
 /var/lib/trading-stock/FERMA (se c'è, o non si legge, nessun ordine nuovo).
 """
 from __future__ import annotations
 
 import csv
 import io
+import json
 import math
+import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -27,13 +30,13 @@ from zoneinfo import ZoneInfo
 NEW_YORK = ZoneInfo("America/New_York")
 SIMBOLO = "SPY"
 R = 10
-QUOTA_MASSIMA = 1.0               # mai oltre il 100% del valore usato (sotto)
-# 18 dic 2026, il proprietario: «ok fai in modo che ognuno usi 10k al massimo». Il valore usato dalla regola è
-# min(valore del conto, TETTO_CAPITALE): con un conto più grande la parte sopra il tetto resta in contanti; con uno più piccolo si usa il conto.
-TETTO_CAPITALE = 10_000.0
-# Mentre si è dentro, la parte in eccesso si vende solo se la posizione supera il tetto × 1,10 (11.000 $), e allora si scende alle quote che
-# stanno nel tetto: un guadagno normale dello SPY non fa scattare piccole vendite (decisione della sessione principale, 18 dicembre 2026).
-MARGINE_TETTO = 1.10
+QUOTA_MASSIMA = 1.0               # mai oltre il 100% della cassa (e del valore del conto)
+# 18 dic 2026, il proprietario: «ok fai in modo che ognuno usi 10k al massimo», poi «10k è la base di partenza, ovvio che il valore salirà o
+# sarà diverso giorno per giorno». La cassa della regola nasce a 10.000 $ e poi segue i guadagni e le perdite realizzati.
+CASSA_INIZIALE = 10_000.0
+FILE_CASSA = "vix_cassa.json"            # nella cartella di stato del servizio (/var/lib/trading-stock)
+FILE_NASCITA = "vix_cassa_nata.json"     # scritto alla nascita della cassa: se poi la cassa manca, non si riparte da 10.000 $ in silenzio
+STATI_FINALI = {"filled", "canceled", "expired", "rejected"}   # un ordine in uno di questi stati non cambia più
 MARGINE = 0.02                    # le quote si calcolano sul 98% del conto: il prezzo può salire fra l'ultima lettura e l'asta
 FINESTRA_PRIMA_DELLA_CHIUSURA = (20, 12)   # si ordina fra 20 e 12 minuti prima della chiusura (le aste «cls» chiudono 10 minuti prima)
 INTERRUTTORE = Path("/var/lib/trading-stock/FERMA")   # cartella del servizio, leggibile da lui (revisione del 13 dicembre)
@@ -66,9 +69,91 @@ def quote_da_comprare(valore_conto: float, prezzo: float) -> int:
     return int(math.floor(valore_conto * QUOTA_MASSIMA * (1 - MARGINE) / prezzo))
 
 
-def valore_usato(valore_conto: float) -> float:
-    """Il capitale della regola: il valore del conto, al massimo TETTO_CAPITALE (decisione del 18 dicembre 2026)."""
-    return max(0.0, min(valore_conto, TETTO_CAPITALE))
+# ------------------------------------------------------------------ la cassa della regola (18 dicembre 2026)
+
+def cassa_nuova(oggi: str) -> dict:
+    """Primo giro dopo l'installazione: 10.000 $, nessuna quota; «da_allineare» finché le quote già sul conto non sono sistemate."""
+    return {"versione": 1, "cassa": CASSA_INIZIALE, "quote": 0, "costo": 0.0, "fase": "da_allineare", "in_corso": None, "nata": oggi,
+            "storia": []}
+
+
+def _valida(c: dict) -> dict:
+    ok = (isinstance(c, dict) and c.get("versione") == 1 and c.get("fase") in ("da_allineare", "normale")
+          and isinstance(c.get("quote"), int) and c["quote"] >= 0
+          and isinstance(c.get("cassa"), (int, float)) and math.isfinite(c["cassa"]) and c["cassa"] > 0
+          and isinstance(c.get("costo"), (int, float)) and math.isfinite(c["costo"]) and c["costo"] >= 0
+          and (c.get("in_corso") is None or isinstance(c["in_corso"], dict)))
+    if not ok:
+        raise Fermo("cassa della regola non valida: nessun ordine (controllare vix_cassa.json)")
+    return c
+
+
+def leggi_cassa(cartella: Path, oggi: str) -> dict:
+    """La cassa salvata. Se manca e non è mai nata → cassa nuova da 10.000 $. Se manca dopo la nascita, o non si legge → Fermo."""
+    try:
+        return _valida(json.loads((cartella / FILE_CASSA).read_text(encoding="utf-8")))
+    except FileNotFoundError:
+        pass
+    except (OSError, ValueError) as e:
+        raise Fermo(f"cassa della regola illeggibile ({type(e).__name__}): nessun ordine") from e
+    try:
+        (cartella / FILE_NASCITA).stat()
+    except FileNotFoundError:
+        return cassa_nuova(oggi)
+    except OSError as e:
+        raise Fermo("cassa della regola mancante e nascita non verificabile: nessun ordine") from e
+    raise Fermo("cassa della regola mancante dopo il primo giro: nessun ordine (non si riparte da 10.000 $ da soli)")
+
+
+def scrivi_cassa(cartella: Path, c: dict) -> None:
+    """Scrittura con file temporaneo e rinomina: un file a metà non esiste mai. Se non si riesce → Fermo (prima dell'ordine)."""
+    try:
+        cartella.mkdir(parents=True, exist_ok=True)
+        tmp = cartella / (FILE_CASSA + ".tmp")
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(c, f)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, cartella / FILE_CASSA)
+        nascita = cartella / FILE_NASCITA
+        if not nascita.exists():
+            nascita.write_text(json.dumps({"nata": c.get("nata")}), encoding="utf-8")
+    except OSError as e:
+        raise Fermo(f"cassa della regola non salvata ({type(e).__name__}): nessun ordine") from e
+
+
+def riconcilia(alpaca, c: dict) -> dict:
+    """Legge da Alpaca l'esito dell'ultimo ordine della regola (quote eseguite e prezzo medio) e aggiorna la cassa."""
+    p = c.get("in_corso")
+    if not p:
+        return c
+    o = alpaca.leggi("/v2/orders:by_client_order_id", {"client_order_id": p["id_cliente"]})
+    if o.get("status") not in STATI_FINALI:
+        raise Fermo(f"l'ordine {p['id_cliente']} non è ancora chiuso (stato {o.get('status')}): nessun ordine nuovo")
+    eseguite = int(float(o.get("filled_qty") or 0))
+    prezzo = float(o.get("filled_avg_price") or 0)
+    if eseguite < 0 or eseguite > p["quantita"] or (eseguite > 0 and prezzo <= 0):
+        raise Fermo(f"esecuzione dell'ordine {p['id_cliente']} non coerente: nessun ordine")
+    c = dict(c, in_corso=None, storia=list(c.get("storia") or []))
+    if p.get("allineamento"):
+        # primo giro: le quote che c'erano prima della cassa; quelle tenute entrano nella cassa al prezzo della vendita (o di riferimento)
+        restano = p["prima"] - eseguite
+        if restano <= p["tenute"]:
+            c.update(fase="normale", quote=restano, costo=restano * (prezzo if eseguite > 0 else p["prezzo_riferimento"]))
+    elif p["lato"] == "buy":
+        c["quote"] += eseguite
+        c["costo"] += eseguite * prezzo
+    else:
+        if eseguite > c["quote"]:
+            raise Fermo("vendute più quote di quelle della cassa: nessun ordine")
+        medio = c["costo"] / c["quote"] if c["quote"] else 0.0
+        guadagno = eseguite * (prezzo - medio)
+        c["cassa"] += guadagno
+        c["quote"] -= eseguite
+        c["costo"] = 0.0 if c["quote"] == 0 else c["costo"] - eseguite * medio
+        c["storia"] = (c["storia"] + [{"giorno": p["giorno"], "quote": eseguite, "prezzo": prezzo, "guadagno": round(guadagno, 2),
+                                       "cassa": round(c["cassa"], 2)}])[-50:]
+    return c
 
 
 def fermo_presente(percorso: Path) -> bool:
@@ -142,8 +227,9 @@ def decidi(vix: dict[str, float], spy: list[tuple[str, float]], giorno_ieri: str
     return {"giorno_segnale": giorno_ieri, "vix": vix[giorno_ieri], "premio": pv, "acceso": pv > 0}
 
 
-def giro_strategia(alpaca, alpaca_dati, http, adesso: datetime, gia_fatto: set[str]) -> dict:
-    """Restituisce lo stato da scrivere su Firebase; manda al più un ordine «cls» su SPY. Solleva Fermo per non operare."""
+def giro_strategia(alpaca, alpaca_dati, http, adesso: datetime, gia_fatto: set[str], *, cartella: Path) -> dict:
+    """Restituisce lo stato da scrivere su Firebase; manda al più un ordine su SPY. Solleva Fermo per non operare.
+    `cartella` è la cartella di stato del servizio, dove sta la cassa della regola."""
     orologio = alpaca.leggi("/v2/clock")
     oggi = adesso.astimezone(NEW_YORK).strftime("%Y-%m-%d")
     stato = {"giorno": oggi, "ora": int(adesso.timestamp()), "simbolo": SIMBOLO, "regola": "prova 34, premio R=10, lungo o fuori"}
@@ -187,25 +273,49 @@ def giro_strategia(alpaca, alpaca_dati, http, adesso: datetime, gia_fatto: set[s
     attuali = int(float(posizioni.get(SIMBOLO, {}).get("qty", 0)))
     if attuali < 0:
         raise Fermo("posizione corta su SPY: non prevista dalla regola")
-    usato = valore_usato(valore)
-    # come la prova 34: si cambia solo quando cambia lo stato (dentro / fuori), niente ribilanciamenti giornalieri; in più, dal 18 dicembre,
-    # se la posizione vale più del valore usato × MARGINE_TETTO (11.000 $) si scende alle quote che stanno nel tetto, mai se ne comprano altre.
-    if d["acceso"] and attuali == 0:
-        quantita, lato = quote_da_comprare(usato, prezzo), "buy"
-        if quantita * prezzo > usato * QUOTA_MASSIMA:
-            raise Fermo("ordine più grande del valore usato: rifiutato")
-    elif d["acceso"] and attuali * prezzo > usato * QUOTA_MASSIMA * MARGINE_TETTO:
-        obiettivo = quote_da_comprare(usato, prezzo)
-        quantita, lato = attuali - obiettivo, "sell"
-        if not 0 < quantita <= attuali:
-            raise Fermo("vendita della parte sopra il tetto fuori misura: rifiutata")
-    elif not d["acceso"] and attuali > 0:
-        quantita, lato = attuali, "sell"
-    else:
-        quantita, lato = 0, None
-    stato.update(d, fonte_vix=fonte, valore_conto=valore, valore_usato=usato, tetto_capitale=TETTO_CAPITALE, prezzo_riferimento=prezzo, quote_attuali=attuali, ordine=None)
+    c = riconcilia(alpaca, leggi_cassa(cartella, oggi))
+    base = min(c["cassa"], valore)
+    extra = {}
+    quantita, lato = 0, None
+    if c["fase"] == "da_allineare":
+        # primo giro con la cassa: le quote già sul conto (comprate prima del 18 dicembre con tutto il conto) si portano a quelle della cassa
+        tenute = quote_da_comprare(base, prezzo) if d["acceso"] else 0
+        if attuali > tenute:
+            quantita, lato = attuali - tenute, "sell"   # UNA vendita, mai acquisti, mai oltre le quote che ci sono
+            extra = {"allineamento": True, "prima": attuali, "tenute": tenute, "prezzo_riferimento": prezzo}
+        else:
+            c = dict(c, fase="normale", quote=attuali, costo=attuali * prezzo)
+    if c["fase"] == "normale" and lato is None:
+        if attuali != c["quote"]:
+            raise Fermo(f"sul conto ci sono {attuali} quote di SPY, la cassa della regola ne ha {c['quote']}: nessun ordine")
+        # come la prova 34: si cambia solo quando cambia lo stato (dentro / fuori), niente aggiustamenti mentre si è dentro
+        if d["acceso"] and c["quote"] == 0:
+            quantita, lato = quote_da_comprare(base, prezzo), "buy"
+            if quantita * prezzo > base * QUOTA_MASSIMA:
+                raise Fermo("ordine più grande della cassa: rifiutato")
+        elif not d["acceso"] and c["quote"] > 0:
+            quantita, lato = c["quote"], "sell"
+    if lato == "sell" and not 0 < quantita <= attuali:
+        raise Fermo("vendita fuori misura: rifiutata")
+    medio = c["costo"] / c["quote"] if c["quote"] else None
+    stato.update(d, fonte_vix=fonte, valore_conto=valore, prezzo_riferimento=prezzo, quote_attuali=attuali, ordine=None,
+                 cassa={"cassa": round(c["cassa"], 2), "iniziale": CASSA_INIZIALE, "nata": c.get("nata"), "fase": c["fase"],
+                        "quote": c["quote"], "prezzo_medio": round(medio, 4) if medio else None,
+                        "valore": round(c["cassa"] + (c["quote"] * prezzo - c["costo"]), 2)})
     if quantita > 0:
-        ordine = alpaca.ordina_alla_chiusura(SIMBOLO, quantita, lato, ID_PREFISSO + oggi)
+        id_cliente = ID_PREFISSO + oggi
+        c = dict(c, in_corso={"id_cliente": id_cliente, "lato": lato, "quantita": quantita, "giorno": oggi, **extra})
+        scrivi_cassa(cartella, c)   # prima dell'ordine: se non si salva, nessun ordine
+        try:
+            ordine = alpaca.ordina_alla_chiusura(SIMBOLO, quantita, lato, id_cliente)
+        except Exception:
+            try:
+                scrivi_cassa(cartella, dict(c, in_corso=None))   # ordine non partito: la cassa torna com'era
+            except Fermo:
+                pass
+            raise
         stato["ordine"] = {"lato": ordine.get("side"), "quantita": quantita, "stato": ordine.get("status"), "id": ordine.get("id")}
+    else:
+        scrivi_cassa(cartella, c)
     gia_fatto.add(oggi)
     return stato
