@@ -69,3 +69,19 @@ massimo 20 righe.
 ## Conto delle prove
 7.028 regole cercate; la scelta in avanti tiene conto della ricerca, e nel conto delle prove entrano le 8 serie in avanti, nella famiglia
 della prova 257 («chiudere il conto dentro la giornata»).
+
+## Il periodo chiuso, aperto per decisione del proprietario (18 dicembre 2026, prima di aprirlo)
+Il proprietario, dopo i risultati: «Perché F5 non basta per esame? Apri per tutte 2025 e 2026 e prima di qualsiasi decisione scrivi».
+Nessuna delle 8 serie in avanti ha passato l'esame; il periodo chiuso si apre lo stesso, **una volta sola**, per sua scelta (come le prove
+205 e 229). Cosa si calcola, scritto prima:
+* per ognuna delle 4 strategie e delle 2 griglie, **la regola scelta su tutto il 2021-2024** con la procedura scritta sopra («Come si
+  sceglie»), senza guardare il 2025-2026; le 8 regole si scrivono nel rapporto prima del calcolo sul periodo chiuso;
+* la stessa regola, fissa, sui giorni dal 30 dicembre 2024 (primo lunedì dopo lo sviluppo) all'ultimo giorno con le candele a 1 ora per tutte le
+  monete del motore, con lo stesso motore orario pieno (stop del conto vero compreso), contro la stessa strategia senza regola sugli stessi
+  giorni;
+* si scrivono, per le 8: guadagno composto, Sharpe dei giorni, discesa più grande, ogni anno (2025 e 2026 fin dove arrivano i dati), quante
+  volte la regola è scattata, la differenza settimana per settimana (media e t con le settimane efficaci);
+* nessuna decisione: i numeri vanno al proprietario prima di qualunque passo (paper compreso).
+Il programma `duecentocinquantottesima_chiuso.py` si scrive e si controlla **prima** dell'apertura: sui giorni dello sviluppo deve ridare le
+regole scelte e i numeri del 2021-2024 già scritti; solo dopo la sessione principale scrive l'apertura (`vault.segna_apertura(258, ...)`) e lo
+si lancia una volta.

@@ -434,3 +434,8 @@ DEVI TROVARE UN MODO [...] ci deve essere un modo per usare G11 solo quando serv
 (metà e metà, regola delle compagne; `research/programma7/DUECENTOTRENTANOVESIMA.md`); il paper si misura ogni giorno dalle equity di F5 e
 G11 del paper del bot, senza toccare il bot (`research/miglioramenti/misure_f5/f5_g11_paper.py`, nel giro delle 04:17); un conto del paper
 dedicato solo se lo chiede.
+
+## 18 dicembre 2026: il periodo chiuso aperto per le soglie dentro la giornata (prova 258)
+«Perché F5 non basta per esame? Apri per tutte 2025 e 2026 e prima di qualsiasi decisione scrivi». Il periodo chiuso si apre una volta
+per la prova 258 (le 8 regole scelte sul 2021-2024: stop e presa di guadagno, uscita dal picco, per G1, G11, F5 e G1 neutra), anche se
+nessuna ha passato l'esame; i numeri vanno al proprietario prima di qualunque decisione (`research/programma7/DUECENTOCINQUANTOTTESIMA.md`).
