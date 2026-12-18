@@ -439,3 +439,10 @@ dedicato solo se lo chiede.
 «Perché F5 non basta per esame? Apri per tutte 2025 e 2026 e prima di qualsiasi decisione scrivi». Il periodo chiuso si apre una volta
 per la prova 258 (le 8 regole scelte sul 2021-2024: stop e presa di guadagno, uscita dal picco, per G1, G11, F5 e G1 neutra), anche se
 nessuna ha passato l'esame; i numeri vanno al proprietario prima di qualunque decisione (`research/programma7/DUECENTOCINQUANTOTTESIMA.md`).
+
+## 18 dicembre 2026: F5 per gennaio, e si prepara la miscela F5 e G11
+Dopo il confronto (`allocazione/CONFRONTO_GENNAIO_RISULTATI.md`) e la proposta dell'allocatore (`allocazione/reports/2026-12-18.md`), alla
+domanda «Tieni F5 per gennaio, e intanto preparo il codice per F5 e G11 metà e metà?»: **«F5 e prepara la miscela»**. Il conto vero (spento)
+resta su F5 al 300% per l'apertura di gennaio; si prepara il codice della miscela F5 e G11 metà e metà su un conto solo, che si accende
+solo con il suo sì dopo l'apertura (revisione del codice degli ordini e la versione approvata da lui). Resta aperta la sua scelta della
+regola che decide la miscela (l'esame in vigore, che la promuove, o la regola delle compagne, che no).
