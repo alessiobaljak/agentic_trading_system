@@ -1,0 +1,22 @@
+# Prova 98: verifica delle regole (scritta PRIMA di ogni rendimento, 18 dicembre 2026)
+
+Regole: `REGOLE.md` (committate: `git ls-files` la mostra, nessuna modifica non salvata; la storia di git non si apre per il blocco dell'area). Valgono per intero `REGOLE.md` e `VERIFICA.md` della 91; qui solo le letture nuove, sempre la più prudente. Nessun rendimento guardato prima di questo file.
+Il codice della 91 si importa (`prova_091.prova`) senza modificarlo; la 98 sostituisce la funzione delle colleghe (`colleghi_evento`) a runtime e porta il suo registro, la sua sconto N=17 e il suo esame.
+
+## Letture scelte
+1. **Margine.** Due righe diverse dicono «margine 2 (uscita alla chiusura di stima−2)» e «margine 0 (uscita alla chiusura del giorno prima della stima)»: non sono coerenti (margine 0 e margine 2 distano 1 giorno, non 2). Leggo le **parentesi alla lettera**: variante 1 e 3 = ultimo giorno tenuto è il giorno di borsa **stima−2**; variante 2 = **stima−1** (giorno prima della stima). Domanda aperta alla sessione principale.
+2. **Giorno di borsa della stima.** La stima è una data di calendario; si porta al primo giorno di borsa ≥ la data (`searchsorted` a sinistra sul calendario SPY). Una stima oltre l'ultimo giorno del calendario conta come lontana (l'uscita sarà `R+25`).
+3. **Stima mancante.** (a) non esiste nessun 2.02 che soddisfi la regola della stima; (b) la stima cade prima di `R+1`. La regola «prima di R+1 è mancante» è scritta dopo S_anno: la applico a **tutte e due** le stime (per S_trim non cambia nulla: l'ultimo 2.02 è a più di 40 giorni e +91 va oltre `R+50` giorni). Se la stima c'è ma **stima−margine < R+1** (uscita prima dell'entrata): il collega **non entra** (come la 91), non si usa il ripiego (non è «mancante»); conto quanti sono.
+4. **Ripiego.** Tenuta fissa `R+10` = ultimo giorno tenuto `R+10` (10 giorni di borsa dall'entrata, come la 91 V5 con 5 = `R+5`). Variante 4: sempre `R+10`, nessuna data. Variante 5: senza ripiego, chi non ha stima non entra.
+5. **Tetto 25 giorni.** Ultimo giorno = `min(stima − margine, R+25)` anche col ripiego; poi `min(.., ultimo prezzo del titolo, ultimo giorno del calendario)` come la 91.
+6. **«2.02 con reazione ≤ R».** Si usano solo i giorni di reazione già puliti dalla catena (20 giorni) con reazione ≤ `R`: la pulizia di un comunicato dipende solo dai precedenti, quindi non guarda il futuro. Il test lo verifica cambiando i comunicati dopo `R`.
+7. **S_anno.** Fra i 2.02 con giorno di reazione fra `R−425` e `R−305` giorni di calendario (estremi inclusi) si prende quello più vicino a `R−365` (a parità il più vecchio), +365 giorni di calendario, giorno di borsa successivo.
+8. **S_trim.** Ultimo 2.02 con reazione ≤ `R` (giorno di reazione, non accettazione) +91 giorni di calendario, giorno di borsa successivo.
+9. **Selezione dei colleghi.** Quella della 91 (`non_ancora_usciti`, usa solo i comunicati ≤ `R`); la data vera del prossimo comunicato che la funzione restituisce **si ignora**. Colleghi con reazione vera prima dell'uscita stimata restano e subiscono la loro reazione. Il collega con reazione vera a `R+1` (dopo le 16 di `R`) ora **entra** se la stima lo permette (nella 91 no: era leggere il futuro).
+10. **Sconto N=17 e V.** `v_simmetrica` sulle sharpe oltre i contanti delle varianti 1-5 della **98** (come la 91 con le sue 5; la 6 è una distribuzione: fuori). Accanto N=6 e N=88.
+11. **Controllo.** Variante 6 come la 91 V6 con l'uscita della 98 variante 1 (S_anno, stima−2, ripiego 10); 1.000 estrazioni, seme 7, ripescate max 20. «La migliore fra 1-5 sopra il 95° percentile»: confronto lo Sharpe della migliore (per Sharpe) con il p95; si dà anche il rango di ognuna.
+12. **Accanto.** Quota di colleghi con reazione vera ≤ uscita stimata e loro guadagno medio (rendimento con segno meno SPY, da entrata a uscita); errore della stima = reazione vera − stima in giorni di borsa (solo con tutti e due); confronto con la 91 V1 letto dal suo `varianti.csv` (Sharpe 0,7632, +3,37% l'anno oltre i contanti).
+13. **Registro.** `varianti.csv` in questa cartella (+ copia in `risultati/`), sola aggiunta, colonne come la 91 con `prob_sconto17`; commit = HEAD con nota «codice non ancora committato».
+
+## Test (`test_prova098_regole.py`)
+La data vera del collega non entra nell'uscita (conto finto, uscite uguali); S_anno usa solo 2.02 con reazione ≤ `R`; la 5 esclude chi non ha stima; entrata all'apertura di `R+1`; seme 7 ripetibile; nessun dato dal 2025.
