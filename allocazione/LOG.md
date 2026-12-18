@@ -1,7 +1,7 @@
 # Registro di portfolio-allocator (voci aperte e ultime 10; il resto in ARCHIVE.md)
 
 ## Voci aperte
-- Proposta di REGOLE.md scritta il 9 nov: attende l'ok del proprietario (domande nel rapporto 2026-11-09). Prossimo giro: misurare la correlazione dalle serie giornaliere del paper per tutte le coppie.
+- Proposta di REGOLE.md scritta il 9 nov: attende l'ok del proprietario (domande nel rapporto 2026-11-09). Correlazione in avanti dei quattro paper misurata il 18 dicembre (45 giorni, `reports/2026-12-18_misure.json`); da rifare ogni lunedì.
 
 ## Ultime voci
 - 8 novembre 2026: agente creato.
@@ -11,3 +11,4 @@
 - 30 novembre 2026: quarto giro, livello più severo (prima dei soldi veri): G1 a 250 USDT la sola scelta, NON accendere (parità non dimostrata, soglie di gate2 non approvate, codice REQUEST CHANGES, 23 giorni su 28); 1.000 non proposto (tetto 300, blocco 600); nessuna miscela. `reports/2026-11-30.md`.
 - 7 dicembre 2026: quinto giro, TIENI: F5 al 300% sul conto vero non rispetta le regole (probabilità 0,67 contro 0,80; stop 3 contro max 2; discesa -40,5% contro -32%; parità non dimostrata; revisione sulla configurazione mancante); consiglio F5 al 200% o accettazione scritta del rischio; non accendere. `reports/2026-12-07.md`.
 - 14 dicembre 2026: sesto giro, TIENI: nessuna sfidante (prove 212-222 tutte no); F5 al 300% ancora fuori dalle porte e la parità peggiora (A25 niente controllo, A19 spese a limite 29,76 contro 18,18 a mercato, A24 LIT -9,7% mancante sul demo); non accendere; consiglio F5 200% o G1, oppure rischio accettato per iscritto. `reports/2026-12-14.md`.
+- 18 dicembre 2026: confronto per il conto vero di gennaio (sei conti al 300% con lo stop), TIENI F5 al 300%: nessuna sfidante passa la sostituzione scritta prima; la metà e metà F5 + G11 è la più regolare (Sharpe 2,33 contro 2,03, 1 stop contro 3) ma dal luglio 2021 al 2024 F5 1,89 contro 1,86, il ritardo di F5 nel 2025-2026 viene quasi tutto dallo stop del 6 agosto 2026 (senza, circa ×4,2), esame +0,06 e regola delle compagne no; serve codice nuovo. `reports/2026-12-18.md`, misure `reports/2026-12-18_misure.py`.
