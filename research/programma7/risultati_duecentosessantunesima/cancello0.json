@@ -1,0 +1,35 @@
+{
+ "per_moneta": {
+  "BTCUSDT": {
+   "giorni_validi_per_anno": {
+    "2021": 364,
+    "2022": 47,
+    "2023": 365,
+    "2024": 366
+   },
+   "giorni_validi_totali": 1142,
+   "primo_giorno_con_60_di_fila": "2021-01-01",
+   "primo_giorno_con_dati": "2021-01-01",
+   "buchi_dopo_l_inizio": 319,
+   "giorni_con_z_valido": 935,
+   "correlazione_zT_zC": 0.072101004309099
+  },
+  "ETHUSDT": {
+   "giorni_validi_per_anno": {
+    "2021": 30,
+    "2022": 47,
+    "2023": 365,
+    "2024": 366
+   },
+   "giorni_validi_totali": 808,
+   "primo_giorno_con_60_di_fila": "2022-12-14",
+   "primo_giorno_con_dati": "2021-12-01",
+   "buchi_dopo_l_inizio": 0,
+   "giorni_con_z_valido": 660,
+   "correlazione_zT_zC": 0.04221381448626269
+  }
+ },
+ "giorni_con_z_validi_in_entrambe": 660,
+ "primo_giorno_z_valido_entrambe": "2023-03-13",
+ "anni_interi_con_z_valido": 1.8069815195071868
+}
