@@ -1,0 +1,150 @@
+'use client';
+
+import s from './SecondoDemo.module.css';
+import datiVeri from './demo2.json';
+
+/**
+ * La pagina «Secondo demo» dell'area Azioni (18 dicembre 2026, «sì aggiungi la sezione del secondo demo»): le cinque parti da 10.000 $ del
+ * secondo conto demo di Alpaca (prove 20, 50, 56, 88, 96), con valore, guadagno, posizione e prossima mossa, e sotto gli ultimi ordini. I dati
+ * li scrive `stock/demo2_dashboard.py` in `demo2.json` dai file del giro (stock/demo2/): la pagina non legge Firebase né Alpaca. Un numero che
+ * manca non si mostra.
+ */
+interface Prossima { regola: string; testo: string; data: string | null }
+interface Parte {
+  chiave: string; numero: number; nome: string; simbolo: string; partenza: number; valore: number | null; guadagno: number | null;
+  guadagno_pct: number | null; quote: number; dentro: boolean; voluta_dentro: boolean | null; prezzo: number | null; prezzo_del: string | null;
+  ferma: boolean; prossima: Prossima;
+}
+interface Ordine { data: string | null; ora_ny: string | null; simbolo: string | null; lato: string; quantita: number | null; prezzo: number | null; stato: string }
+export interface DatiDemo2 {
+  aggiornato: string; primo_giro: boolean; messaggio: string | null; ultimo_giro: string | null; prossimo_giro: string;
+  conto: { valore: number | null; parti: number | null; partenza_parti: number; contanti_non_usati: number | null };
+  parti: Parte[]; ordini: Ordine[]; fonte: string;
+}
+
+/* ------------------------------------------------------------------ formati (virgola italiana) */
+const ok = (x: number | null | undefined): x is number => x != null && Number.isFinite(x);
+const migliaia = (t: string) => t.replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+function cifre(x: number, n: number): string {
+  const [i, d] = Math.abs(x).toFixed(n).split('.');
+  return migliaia(i) + (d ? `,${d}` : '');
+}
+const dollari = (x: number, n = 0) => `${x < 0 ? '−' : ''}${cifre(x, n)} $`;
+const conSegno = (x: number, n = 2) => `${x > 0 ? '+' : x < 0 ? '−' : ''}${cifre(x, n)}`;
+const quote = (x: number) => cifre(x, 4).replace(/,?0+$/, '');
+const GIORNI = ['domenica', 'lunedì', 'martedì', 'mercoledì', 'giovedì', 'venerdì', 'sabato'];
+function data(iso: string | null | undefined, conGiorno = false): string {
+  const m = iso ? /^(\d{4})-(\d{2})-(\d{2})/.exec(iso) : null;
+  if (!m) return '';
+  const t = `${Number(m[3])}/${Number(m[2])}/${m[1]}`;
+  return conGiorno ? `${GIORNI[new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3])).getDay()]} ${t}` : t;
+}
+const rosso = (x: number | null | undefined) => (ok(x) && x < -0.004 ? s.neg : undefined);
+
+/* ------------------------------------------------------------------ una parte */
+function SchedaParte({ p }: { p: Parte }) {
+  return (
+    <article className={s.parte}>
+      <div className={s.testa}>
+        <span className={s.numero}>{p.numero}</span>
+        <h3>{p.nome}</h3>
+        <span className={`${s.chip} ${p.dentro ? s.chipDentro : ''}`}>{p.dentro ? `dentro · ${p.simbolo}` : 'fuori'}</span>
+      </div>
+
+      <div className={s.cifre}>
+        <div>
+          <div className={s.etichetta}>{ok(p.valore) ? 'Valore di oggi' : 'Partenza'}</div>
+          <div className={s.grande}>{dollari(ok(p.valore) ? p.valore : p.partenza)}</div>
+          {ok(p.valore) ? <div className={s.piccolo}>partenza {dollari(p.partenza)}</div> : null}
+        </div>
+        {ok(p.guadagno) ? (
+          <div>
+            <div className={s.etichetta}>Guadagno</div>
+            <div className={`${s.medio} ${rosso(p.guadagno) ?? ''}`}>{conSegno(p.guadagno)} $</div>
+            {ok(p.guadagno_pct) ? <div className={`${s.piccolo} ${rosso(p.guadagno_pct) ?? ''}`}>{conSegno(p.guadagno_pct)}%</div> : null}
+          </div>
+        ) : null}
+        <div>
+          <div className={s.etichetta}>Posizione</div>
+          <div className={s.medio}>{p.dentro ? `${quote(p.quote)} ${p.simbolo}` : 'in contanti'}</div>
+          {p.dentro && ok(p.prezzo) ? <div className={s.piccolo}>a {cifre(p.prezzo, 2)} ${p.prezzo_del ? ` (${data(p.prezzo_del)})` : ''}</div> : null}
+        </div>
+      </div>
+
+      <div className={s.mossa}>
+        <div className={s.etichetta}>Prossima mossa</div>
+        <p>{p.prossima.testo}</p>
+      </div>
+      {p.prossima.regola ? <p className={s.regola}>La regola: {p.prossima.regola[0].toLowerCase() + p.prossima.regola.slice(1)}</p> : null}
+      {p.ferma ? <p className={s.avviso}>All&apos;ultimo giro era ferma (un dato non era arrivato): ha tenuto le sue quote.</p> : null}
+    </article>
+  );
+}
+
+/* ------------------------------------------------------------------ la pagina */
+export default function SecondoDemo({ dati = datiVeri as unknown as DatiDemo2 }: { dati?: DatiDemo2 }) {
+  const c = dati.conto;
+  const guadagnoParti = ok(c.parti) ? c.parti - c.partenza_parti : null;
+  return (
+    <div className={s.guscio}>
+      <div className={s.pagina}>
+        <header>
+          <h1 className={s.titolo}>Secondo conto demo</h1>
+          <p className={s.sotto}>
+            Cinque strategie promosse, 10.000 $ ciascuna, con i soldi finti di Alpaca. Un giro al giorno alle 15:40 di New York.
+          </p>
+        </header>
+
+        {dati.primo_giro && dati.messaggio ? <p className={s.attesa}>{dati.messaggio}</p> : null}
+
+        <section className={s.riepilogo} aria-label="il conto">
+          <div>
+            <div className={s.etichetta}>Le cinque parti</div>
+            <div className={s.grande}>{dollari(ok(c.parti) ? c.parti : c.partenza_parti)}</div>
+            <div className={`${s.piccolo} ${rosso(guadagnoParti) ?? ''}`}>
+              {ok(guadagnoParti) ? `${conSegno(guadagnoParti)} $ su ${dollari(c.partenza_parti)}` : `partenza 5 × 10.000 $`}
+            </div>
+          </div>
+          {ok(c.valore) ? (
+            <div><div className={s.etichetta}>Conto intero</div><div className={s.medio}>{dollari(c.valore)}</div></div>
+          ) : null}
+          {ok(c.contanti_non_usati) ? (
+            <div><div className={s.etichetta}>Contanti non usati</div><div className={s.medio}>{dollari(c.contanti_non_usati)}</div></div>
+          ) : null}
+          <div>
+            <div className={s.etichetta}>{dati.ultimo_giro ? 'Ultimo giro' : 'Primo giro'}</div>
+            <div className={s.medio}>{data(dati.ultimo_giro ?? dati.prossimo_giro, true)}</div>
+            {dati.ultimo_giro ? <div className={s.piccolo}>prossimo {data(dati.prossimo_giro, true)}</div> : null}
+          </div>
+        </section>
+
+        <section className={s.sezione} aria-labelledby="t-parti">
+          <h2 id="t-parti" className={s.titoloSezione}>Le cinque parti</h2>
+          <div className={s.parti}>
+            {dati.parti.map((p) => <SchedaParte key={p.chiave} p={p} />)}
+          </div>
+        </section>
+
+        <section className={s.sezione} aria-labelledby="t-ordini">
+          <h2 id="t-ordini" className={s.titoloSezione}>Ultimi ordini</h2>
+          {dati.ordini.length ? (
+            <ul className={s.ordini}>
+              {dati.ordini.map((o, i) => (
+                <li key={`${o.data}-${o.simbolo}-${i}`} className={s.ordine}>
+                  <span className={s.oData}>{data(o.data)}{o.ora_ny ? <small> {o.ora_ny}</small> : null}</span>
+                  <span className={s.oCosa}>
+                    <b>{o.lato}</b> {ok(o.quantita) ? quote(o.quantita) : ''} {o.simbolo}
+                  </span>
+                  <span className={s.oPrezzo}>{ok(o.prezzo) ? `a ${cifre(o.prezzo, 2)} $` : ''}</span>
+                  <span className={s.oStato}><span className={`${s.chip} ${o.stato === 'eseguito' ? s.chipDentro : ''}`}>{o.stato}</span></span>
+                </li>
+              ))}
+            </ul>
+          ) : <p className={s.nota}>Ancora nessun ordine: il primo parte al primo giro.</p>}
+        </section>
+
+        <p className={s.fonte}>Fonte: {dati.fonte}; scritto il {data(dati.aggiornato)} da stock/demo2_dashboard.py.</p>
+      </div>
+    </div>
+  );
+}
