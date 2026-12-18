@@ -94,3 +94,10 @@ nel conto delle prove) e la tabella giorno per giorno (`analisi_giorno_per_giorn
     senza la regola è il riferimento nuovo. L'errore della 158 va nel backlog e dal revisore, non si corregge qui.
 14. **Fine dei giorni**: domenica 29 dicembre 2024 per tutte e tre (1456 giorni, 208 settimane intere): il 30 e il 31 sono di una
     settimana che il pannello tagliato non ha.
+15. **Il controllo del motore con tolleranza** (terza verifica, 18 dicembre): sul taglio al 29 dicembre 2024 G1 con la ripartenza della 158
+    dà ×18,09 contro ×18,25 del file della 158 (differenza massima 1,2%), F5 ×29,21 contro ×29,19 (0,16%). La differenza di G1 parte dal
+    lunedì 27 febbraio 2023 (51 monete nell'universo contro 50): è la stessa data delle differenze del pannello di F5 già scritte nella voce
+    P45 del backlog (tabelle prima delle correzioni del pannello del 27 novembre). Non si legge il pannello intero (periodo chiuso). Il
+    controllo **passa** se il finale differisce meno del 2% (G1, G11) e dello 0,5% (F5) e gli stop cadono negli stessi giorni; il riferimento
+    di ogni strategia senza la regola è il motore con i dati di oggi, e la differenza con le prove 158 e 174 si scrive nei risultati. Il
+    giudizio confronta sempre la strategia con e senza la regola nello stesso motore, quindi la differenza non lo tocca.

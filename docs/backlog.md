@@ -1042,6 +1042,10 @@ fare: ricalcolare la 158 con la ripartenza giusta e farla vedere al revisore; la
 * Il riferimento di F5 ricalcolato oggi dal motore e `risultati_controllo_parita/settimane_F5.csv.gz` differiscono in 16 lunedì di fila,
   dal 27 febbraio al 12 giugno 2023 (al massimo 0,0063 a settimana sul lordo, 0,00018 sul funding); probabile causa: le tabelle di
   ottobre sono prima delle correzioni del pannello del 27 novembre. Non cambia l'esito della 185; da verificare quale dei due è giusto.
+* Il 18 dicembre la prova 257 trova la stessa data per G1: dal lunedì 27 febbraio 2023 l'universo del pannello tagliato allo sviluppo ha 51
+  monete contro 50 del file della prova 57 (G1 al 300% fino al 29 dicembre 2024: ×18,09 contro ×18,25). Il ricercatore segnala anche che
+  `_taglia` di `research/src/vault.py` taglia solo gli array con la prima dimensione uguale al numero dei giorni: da far guardare al
+  revisore (un array di forma diversa resterebbe intero).
 
 ### P44. Il file vecchio di F5 usato come riferimento nelle prove 224, 228 e 230 (trovato il 16 dicembre 2026 dal ricercatore della 229)
 * `research/programma6/risultati_ventiquattresima/settimane_F5.csv.gz` non ha la correzione del funding del 23 ottobre; quello corretto è
