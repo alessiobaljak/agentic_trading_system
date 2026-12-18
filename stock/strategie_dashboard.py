@@ -24,7 +24,7 @@ USCITA = RADICE.parent / "dashboard" / "app" / "components" / "stock" / "strateg
 
 ANNI_TABELLA = [str(a) for a in range(2016, 2025)]
 CAPITALE = 10_000.0
-ULTIMA_PROVA = 103
+ULTIMA_PROVA = 106
 
 # Dove sono i soldi oggi. Costanti scritte a mano, con la fonte: cambiano solo con una decisione del proprietario. Il 18 dicembre 2026 il
 # proprietario: «fai in modo che ognuno usi 10k al massimo e se serve 13, 88 e 96 rimettili nella demo» (la 13 resta solo nel paper).

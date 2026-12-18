@@ -119,6 +119,9 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 99 | Stessa società, due tipi di azioni (GOOG e GOOGL e simili) | no | D, E (rende 1,5% l'anno) | non aperto |
 | 101 | Oro e borse emergenti quando dollaro e tassi reali scendono | no | B, E (peggio dell'oro sempre tenuto) | non aperto |
 | 102 | «Vendi a maggio»: borsa d'inverno, contanti o difensivi d'estate | no | B, E (come un calendario a caso) | non aperto |
+| 104 | Borsa intorno alla luna nuova | no | B (al contrario dello studio) | non aperto |
+| 106 | Pesi uguali (RSP) o indice normale (SPY), scelti ogni mese | no | D, E (quasi lo SPY) | non aperto |
+| 105 | Borsa dopo un mese di petrolio sceso | no | B (sotto il caso) | non aperto |
 | 103 | Titoli di Stato quando la curva dei tassi è ripida | no | B (perde anche senza costi; 2022) | non aperto |
 | 100 | Dopo i conti, seguire il balzo se la prima mezz'ora lo conferma | no | A (lordo pari ai costi) | non aperto |
 
