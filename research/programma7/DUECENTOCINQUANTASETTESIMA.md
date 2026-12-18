@@ -87,3 +87,10 @@ nel conto delle prove) e la tabella giorno per giorno (`analisi_giorno_per_giorn
 11. La strategia senza la regola si ricalcola con lo stesso motore sugli stessi giorni tagliati (anche G11, che nel motore orario non ha un
     riferimento salvato).
 12. **Esame**: le settimane vengono dalle serie dei giorni composte da lunedì a lunedì, come nella prova 158; 12 varianti, famiglia nuova.
+13. **La ripartenza dopo lo stop di G1 e G11** (seconda verifica, 18 dicembre): il motore della prova 158 calcola il «primo lunedì ≥ stop +
+    3» sull'indice del giorno invece che sul giorno dall'epoca (`novantaseiesima.py`, `lun_ok(k + 3)`): lo stop del 16 gennaio 2024
+    riparte venerdì 19 invece che lunedì 22. Qui si usa la **ripartenza giusta** (sul giorno dall'epoca, come la 174). Il controllo del
+    motore si fa due volte: con la ripartenza della 158 deve ridare ×18,46 (fino al 29 dicembre 2024), poi si passa a quella giusta e G1
+    senza la regola è il riferimento nuovo. L'errore della 158 va nel backlog e dal revisore, non si corregge qui.
+14. **Fine dei giorni**: domenica 29 dicembre 2024 per tutte e tre (1456 giorni, 208 settimane intere): il 30 e il 31 sono di una
+    settimana che il pannello tagliato non ha.

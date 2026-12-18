@@ -1020,6 +1020,13 @@ scrivono con e senza le serie a incasso quasi fisso.
   prova sulle ore: riscaricare le 32 monete e rifare le barre dai minuti; e mettere `research/data` al riparo (una copia fuori dal
   contenitore, da decidere con il proprietario se costa).
 
+### P46. La ripartenza dopo lo stop nel motore orario di G1 della prova 158 (trovato il 18 dicembre 2026 dal ricercatore della 257)
+`research/programma7/novantaseiesima.py` calcola il «primo lunedì ≥ stop + 3» con `lun_ok(k + 3)` sull'indice del giorno nel periodo, non
+sul giorno dall'epoca: lo stop di G1 al 300% del 16 gennaio 2024 riparte venerdì 19 invece che lunedì 22. La prova 174 (F5) usa i giorni
+dall'epoca ed è giusta. Effetto sui numeri della 158 (e di chi ne usa le serie: G1 al 300% nel conto delle prove, le prove 240 e 243) non
+misurato, probabilmente piccolo (uno stop nello sviluppo). Il bot non è toccato (il suo stop è in `bot/portafoglio/`, codice diverso). Da
+fare: ricalcolare la 158 con la ripartenza giusta e farla vedere al revisore; la prova 257 usa già quella giusta.
+
 ### P45. Due anomalie del pannello di F5 trovate dalla prova 185 (16 dicembre 2026)
 * Il lunedì 28 febbraio 2022 l'universo di F5 ha 70 monete invece di 100 (i lunedì vicini 100): errore del pannello o di
   `pannello_settimane`, da guardare.
