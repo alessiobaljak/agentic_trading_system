@@ -1,0 +1,98 @@
+{
+ "G1_ST": {
+  "indice": 1416,
+  "regola": [
+   "ST",
+   0.0775,
+   0.0975
+  ],
+  "punteggio": 2.739717163119987,
+  "composto_2021_2024_motore_veloce": 14.306912560551869,
+  "discesa_2021_2024_motore_veloce": -0.42760169934085834,
+  "discesa_base": -0.4276016993408581
+ },
+ "G1_PK": {
+  "indice": 1755,
+  "regola": [
+   "PK",
+   0.08,
+   0.0475
+  ],
+  "punteggio": 2.8070392150132517,
+  "composto_2021_2024_motore_veloce": 15.550029850212727,
+  "discesa_2021_2024_motore_veloce": -0.42760169934085834,
+  "discesa_base": -0.4276016993408581
+ },
+ "G11_ST": {
+  "indice": 1136,
+  "regola": [
+   "ST",
+   0.0625,
+   0.0875
+  ],
+  "punteggio": 3.3300224211481964,
+  "composto_2021_2024_motore_veloce": 26.40723467875686,
+  "discesa_2021_2024_motore_veloce": -0.40953079189462893,
+  "discesa_base": -0.4113019046704568
+ },
+ "G11_PK": {
+  "indice": 1752,
+  "regola": [
+   "PK",
+   0.08,
+   0.04
+  ],
+  "punteggio": 3.4214870847627945,
+  "composto_2021_2024_motore_veloce": 29.65668495579202,
+  "discesa_2021_2024_motore_veloce": -0.4113019046704566,
+  "discesa_base": -0.4113019046704568
+ },
+ "F5_ST": {
+  "indice": 1320,
+  "regola": [
+   "ST",
+   0.0725,
+   0.0875
+  ],
+  "punteggio": 3.730894688295036,
+  "composto_2021_2024_motore_veloce": 40.32506598374713,
+  "discesa_2021_2024_motore_veloce": -0.3501715018071153,
+  "discesa_base": -0.4107120935057129
+ },
+ "F5_PK": {
+  "indice": 1738,
+  "regola": [
+   "PK",
+   0.08,
+   0.005
+  ],
+  "punteggio": 3.4275733048920687,
+  "composto_2021_2024_motore_veloce": 32.43853072912106,
+  "discesa_2021_2024_motore_veloce": -0.410712093505713,
+  "discesa_base": -0.4107120935057129
+ },
+ "G1N_ST": {
+  "indice": 1133,
+  "regola": [
+   "ST",
+   0.0625,
+   0.08
+  ],
+  "punteggio": 2.7364651433658183,
+  "composto_2021_2024_motore_veloce": 14.417724752290614,
+  "discesa_2021_2024_motore_veloce": -0.35392408050665725,
+  "discesa_base": -0.36029634963870816
+ },
+ "G1N_PK": {
+  "indice": 1755,
+  "regola": [
+   "PK",
+   0.08,
+   0.0475
+  ],
+  "punteggio": 2.87325649848323,
+  "composto_2021_2024_motore_veloce": 16.711843304678098,
+  "discesa_2021_2024_motore_veloce": -0.3602963496387084,
+  "discesa_base": -0.36029634963870816
+ }
+}
