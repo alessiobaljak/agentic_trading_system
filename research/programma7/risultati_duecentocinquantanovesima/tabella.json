@@ -1,0 +1,266 @@
+{
+ "tabella": [
+  {
+   "variante": "G1_A",
+   "lambda": 0.5,
+   "p1": false,
+   "p2": true,
+   "p3": true,
+   "p4": false,
+   "p5": false,
+   "esito": "non promettente",
+   "sharpe": 1.7587720367840685,
+   "sharpe_base": 1.8578301647459021,
+   "composto": 11.884182761547375,
+   "composto_base": 16.095966626452935,
+   "discesa": -0.45455526417914793,
+   "discesa_base": -0.4585929657657518,
+   "per_anno": {
+    "2021": 2.660698398396574,
+    "2022": 0.3652546405641799,
+    "2023": 0.04870254484253844,
+    "2024": 1.4582550732938326
+   },
+   "per_anno_base": {
+    "2021": 3.3612032646901406,
+    "2022": 0.5025422757150417,
+    "2023": 0.06925847488361914,
+    "2024": 1.4399331720241304
+   },
+   "esame_probabilita": 0.5857186556507598,
+   "esame_t": 2.6040434229922393,
+   "esame_esito": "NON PROMETTENTE: t robusto 2.60 sotto 3; probabilita' che non sia fortuna 0.59 sotto 0,80",
+   "diff_settimane_media": -0.0016075927114801286,
+   "diff_settimane_t_efficaci": -1.547359248006801,
+   "correlazione_giorni_con_base": 0.9775846906585672,
+   "stop_conto_vero": 1,
+   "variante_extra": {
+    "spese_annue_punti_motore": 0.0778063128946499,
+    "funding_pagato_annuo_punti": -0.3273037624781841,
+    "lordo_annuo_punti": 0.49593927744494615,
+    "giro_medio_giornaliero": 0.46791159087042034,
+    "monete_medie_in_lista": 80.38667582417582,
+    "giorni_con_sbilancio_scalato": 0,
+    "tetto_lato_scattato": 0
+   },
+   "base_extra": {
+    "spese_annue_punti_motore": 0.09565398518330981,
+    "funding_pagato_annuo_punti": -0.3490459037656335,
+    "lordo_annuo_punti": 0.5656462362805977,
+    "giro_medio_giornaliero": 0.5765492509235124,
+    "monete_medie_in_lista": 51.76510989010989
+   }
+  },
+  {
+   "variante": "G1_B",
+   "lambda": 0.33,
+   "p1": false,
+   "p2": true,
+   "p3": true,
+   "p4": false,
+   "p5": false,
+   "esito": "non promettente",
+   "sharpe": 1.7914827939384563,
+   "sharpe_base": 1.8578301647459021,
+   "composto": 11.431551126027198,
+   "composto_base": 16.095966626452935,
+   "discesa": -0.36375751630753717,
+   "discesa_base": -0.4585929657657518,
+   "per_anno": {
+    "2021": 2.3349114501459147,
+    "2022": 0.2871939820570941,
+    "2023": 0.07141201974844091,
+    "2024": 1.702965475909643
+   },
+   "per_anno_base": {
+    "2021": 3.3612032646901406,
+    "2022": 0.5025422757150417,
+    "2023": 0.06925847488361914,
+    "2024": 1.4399331720241304
+   },
+   "esame_probabilita": 0.6175324820278717,
+   "esame_t": 2.751959626421632,
+   "esame_esito": "NON PROMETTENTE: t robusto 2.75 sotto 3; probabilita' che non sia fortuna 0.62 sotto 0,80",
+   "diff_settimane_media": -0.001936605121971134,
+   "diff_settimane_t_efficaci": -1.1083099537620047,
+   "correlazione_giorni_con_base": 0.9438549351274438,
+   "stop_conto_vero": 1,
+   "variante_extra": {
+    "spese_annue_punti_motore": 0.06917639425402995,
+    "funding_pagato_annuo_punti": -0.3109981490467863,
+    "lordo_annuo_punti": 0.4556776052903013,
+    "giro_medio_giornaliero": 0.41525701668203074,
+    "monete_medie_in_lista": 90.17582417582418,
+    "giorni_con_sbilancio_scalato": 0,
+    "tetto_lato_scattato": 0
+   },
+   "base_extra": {
+    "spese_annue_punti_motore": 0.09565398518330981,
+    "funding_pagato_annuo_punti": -0.3490459037656335,
+    "lordo_annuo_punti": 0.5656462362805977,
+    "giro_medio_giornaliero": 0.5765492509235124,
+    "monete_medie_in_lista": 51.76510989010989
+   }
+  },
+  {
+   "variante": "G11_A",
+   "lambda": 0.5,
+   "p1": false,
+   "p2": true,
+   "p3": true,
+   "p4": false,
+   "p5": false,
+   "esito": "non promettente",
+   "sharpe": 2.126478219062782,
+   "sharpe_base": 2.2217851841320004,
+   "composto": 21.129015188480945,
+   "composto_base": 30.343794179893877,
+   "discesa": -0.40420158838525677,
+   "discesa_base": -0.4214580590445205,
+   "per_anno": {
+    "2021": 4.4953544704546875,
+    "2022": 0.5165754659746262,
+    "2023": 0.10100300308872923,
+    "2024": 1.411647593755101
+   },
+   "per_anno_base": {
+    "2021": 6.955008640423325,
+    "2022": 0.8552507954792536,
+    "2023": 0.0796932282931253,
+    "2024": 0.9670160660896687
+   },
+   "esame_probabilita": 0.7203172926755275,
+   "esame_t": 2.943876122818608,
+   "esame_esito": "NON PROMETTENTE: t robusto 2.94 sotto 3; probabilita' che non sia fortuna 0.72 sotto 0,80",
+   "diff_settimane_media": -0.0020240209693500513,
+   "diff_settimane_t_efficaci": -1.5355142081649273,
+   "correlazione_giorni_con_base": 0.9626470835063695,
+   "stop_conto_vero": 1,
+   "variante_extra": {
+    "spese_annue_punti_motore": 0.103290478834612,
+    "funding_pagato_annuo_punti": -0.34365278789682585,
+    "lordo_annuo_punti": 0.617477814462665,
+    "giro_medio_giornaliero": 0.6250635108926168,
+    "monete_medie_in_lista": 87.7135989010989,
+    "giorni_con_sbilancio_scalato": 0,
+    "tetto_lato_scattato": 0
+   },
+   "base_extra": {
+    "spese_annue_punti_motore": 0.14550976887665973,
+    "funding_pagato_annuo_punti": -0.37232222158398687,
+    "lordo_annuo_punti": 0.7335758103111991,
+    "giro_medio_giornaliero": 0.8852077850299723,
+    "monete_medie_in_lista": 50.708104395604394
+   }
+  },
+  {
+   "variante": "G11_B",
+   "lambda": 0.33,
+   "p1": false,
+   "p2": true,
+   "p3": true,
+   "p4": false,
+   "p5": false,
+   "esito": "non promettente",
+   "sharpe": 2.0751388078071344,
+   "sharpe_base": 2.2217851841320004,
+   "composto": 17.549680274877204,
+   "composto_base": 30.343794179893877,
+   "discesa": -0.35499282090863793,
+   "discesa_base": -0.4214580590445205,
+   "per_anno": {
+    "2021": 3.55975471223816,
+    "2022": 0.37272496733158866,
+    "2023": 0.11796632496120396,
+    "2024": 1.6508349797280397
+   },
+   "per_anno_base": {
+    "2021": 6.955008640423325,
+    "2022": 0.8552507954792536,
+    "2023": 0.0796932282931253,
+    "2024": 0.9670160660896687
+   },
+   "esame_probabilita": 0.7125705151147593,
+   "esame_t": 2.93872566976364,
+   "esame_esito": "NON PROMETTENTE: t robusto 2.94 sotto 3; probabilita' che non sia fortuna 0.71 sotto 0,80",
+   "diff_settimane_media": -0.003083890651184845,
+   "diff_settimane_t_efficaci": -1.6100717206168627,
+   "correlazione_giorni_con_base": 0.9323247151859813,
+   "stop_conto_vero": 1,
+   "variante_extra": {
+    "spese_annue_punti_motore": 0.0847529536569951,
+    "funding_pagato_annuo_punti": -0.3241086592983462,
+    "lordo_annuo_punti": 0.5552332673608958,
+    "giro_medio_giornaliero": 0.512687397983081,
+    "monete_medie_in_lista": 96.08104395604396,
+    "giorni_con_sbilancio_scalato": 0,
+    "tetto_lato_scattato": 0
+   },
+   "base_extra": {
+    "spese_annue_punti_motore": 0.14550976887665973,
+    "funding_pagato_annuo_punti": -0.37232222158398687,
+    "lordo_annuo_punti": 0.7335758103111991,
+    "giro_medio_giornaliero": 0.8852077850299723,
+    "monete_medie_in_lista": 50.708104395604394
+   }
+  }
+ ],
+ "controlli": {
+  "lam_1_identica_a_base_257": {
+   "G1": true,
+   "G11": true
+  }
+ },
+ "riferimenti": {
+  "G1": {
+   "rendimento_composto": 16.095966626452935,
+   "equity_finale": 17.095966626452935,
+   "sharpe_365": 1.8578301647459021,
+   "discesa_con_chiusure_orarie": -0.4585929657657518,
+   "discesa_fine_giorno": -0.4534339698861791,
+   "per_anno_composto": {
+    "2021": 3.3612032646901406,
+    "2022": 0.5025422757150417,
+    "2023": 0.06925847488361914,
+    "2024": 1.4399331720241304
+   },
+   "giorni": 1456,
+   "giorni_fermi": 5,
+   "costo_medio_giorno_punti": 0.000262009695112556,
+   "costo_annuo_punti": 0.09563353871608295,
+   "chiusure_soglia": 0,
+   "stop_scatti": 1,
+   "giorno_peggiore": -0.12756915218220155,
+   "spese_annue_punti_motore": 0.09565398518330981,
+   "funding_pagato_annuo_punti": -0.3490459037656335,
+   "lordo_annuo_punti": 0.5656462362805977,
+   "giro_medio_giornaliero": 0.5765492509235124,
+   "monete_medie_in_lista": 51.76510989010989
+  },
+  "G11": {
+   "rendimento_composto": 30.343794179893877,
+   "equity_finale": 31.343794179893877,
+   "sharpe_365": 2.2217851841320004,
+   "discesa_con_chiusure_orarie": -0.4214580590445205,
+   "discesa_fine_giorno": -0.41903101976758617,
+   "per_anno_composto": {
+    "2021": 6.955008640423325,
+    "2022": 0.8552507954792536,
+    "2023": 0.0796932282931253,
+    "2024": 0.9670160660896687
+   },
+   "giorni": 1456,
+   "giorni_fermi": 2,
+   "costo_medio_giorno_punti": 0.0004004292494640679,
+   "costo_annuo_punti": 0.1461566760543848,
+   "chiusure_soglia": 0,
+   "stop_scatti": 1,
+   "giorno_peggiore": -0.12421183211401499,
+   "spese_annue_punti_motore": 0.14550976887665973,
+   "funding_pagato_annuo_punti": -0.37232222158398687,
+   "lordo_annuo_punti": 0.7335758103111991,
+   "giro_medio_giornaliero": 0.8852077850299723,
+   "monete_medie_in_lista": 50.708104395604394
+  }
+ }
+}

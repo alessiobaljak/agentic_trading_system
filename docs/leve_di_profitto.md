@@ -90,7 +90,9 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   −41,9%, ma peggio nel 2023). Dei giorni che toccano +5% due su tre continuano; giornate come il 17 dicembre (da +6-7% a +2% o meno) sono
   2-3 per strategia in quattro anni. Bybit: scaricatore pronto e approvato, aspetta tre righe del proprietario sulla macchina; il funding
   contro Binance come famiglia è già chiuso (prove 231-233 con Gate), i dati servono per altre idee. 08:17: lo scout cerca idee (leva 5)
-  con un'informazione diversa dal guadagno del conto e con i dati di Bybit.
+  con un'informazione diversa dal guadagno del conto e con i dati di Bybit. Prova 259 (G1 e G11 con meno scambi): no, il segnale
+  invecchia in un giorno. Restano due idee dello scout che aspettano i dati di Bybit (la folla dei conti di Bybit su G11 e F5; Bitcoin ed
+  Ether quando i conti di Bybit vendono) e una sull'ora del ribilancio.
 
 ## La tabella, in ordine di guadagno atteso
 
