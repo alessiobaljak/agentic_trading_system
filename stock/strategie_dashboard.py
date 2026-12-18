@@ -24,7 +24,7 @@ USCITA = RADICE.parent / "dashboard" / "app" / "components" / "stock" / "strateg
 
 ANNI_TABELLA = [str(a) for a in range(2016, 2025)]
 CAPITALE = 10_000.0
-ULTIMA_PROVA = 85
+ULTIMA_PROVA = 97
 
 
 def numero_it(testo: str) -> float | None:

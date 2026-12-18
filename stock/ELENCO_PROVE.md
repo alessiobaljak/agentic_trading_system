@@ -218,6 +218,8 @@ compresi; controlli e placebo esclusi); le 77 e 79 non hanno serie. Le righe 63,
 | 83 | rendimenti_giornalieri_conto · V3 | 0,59 | +10,8% | -21,5% | 46,8% (1410 giorni) | +27,9 | +8,4 | -14,1 | +18,8 | +5,1 | +8,5 | -8,3 | +48,0 | +14,3 | ┃ | +5,4 | +15,5 | 0,49 |
 | 84 | serie_giornaliere_passate_all_esame · V5 | 0,33 | +3,2% | -3,9% | 55,4% (74 giorni) | -0,3 | +0,6 | +3,7 | +1,0 | +9,7 | -1,1 | +4,8 | +1,3 | +9,5 | ┃ | +4,2 | +7,9 | non misurabile (13 notti) |
 | 85 | rendimenti_giornalieri_conto · V1 | 0,74 | +11,7% | -26,8% | 52,4% (1264 giorni) | +0,9 | +12,8 | -0,6 | +21,4 | +14,4 | +31,2 | -13,9 | +24,5 | +22,3 | ┃ | +6,4 | +12,0 (al 30/11) | 0,44 (borsa 0,59) |
+| 88 | rendimenti_giornalieri · V3 | 1,00 | +4,4% | -2,6% | 43,5% (432 giorni) | +4,1 | +1,5 | +5,1 | +5,1 | +4,2 | +0,5 | +6,0 | +5,6 | +7,6 | ┃ | +6,9 | +2,7 | 0,52 (borsa 0,46) |
+| 96 | rendimenti_giornalieri · V4 (C0) | 0,91 | +12,4% | -19,8% | 55,7% (1741 giorni) | +7,1 | +21,7 | +3,0 | +18,1 | +8,8 | +28,7 | -17,6 | +25,5 | +24,9 | ┃ | +12,4 | +8,8 | 0,55 (borsa 0,46) |
 | SPY (borsa tenuta) | SPY · SPY_tenuto | 0,73 | +14,4% | -33,7% | 55,0% (2258 giorni) | +12,0 | +21,7 | -4,6 | +31,2 | +18,3 | +28,7 | -18,2 | +26,2 | +24,9 | ┃ | +17,7 | +4,2 | 0,46 |
 
 **Nota del 17 dicembre 2026 (correzioni e letture).**
@@ -292,7 +294,7 @@ Regola scritta in `STATO.md` prima di vedere il 2025-2026: Sharpe oltre i contan
 | 20 | SPY tenuto dai 5 giorni prima ai 5 dopo le feste (tipo C0) | 0,91 | +9,9% | 0,83 (0,46) | +17,5% | +5,3% | 801 / 176 |
 | 50 | SPY fuori quando il VIX a 9 giorni è sopra il VIX | 0,74 | +10,3% | 0,74 (0,46) | +25,4% | +0,4% | 1859 / 401 |
 | 56 | SPY fuori per 4 settimane dopo un salto dell'incertezza dai giornali | 0,74 | +12,3% | 0,61 (0,46) | +18,5% | +7,9% | 1981 / 460 |
-| 88 | IEF (titoli di Stato a 7-10 anni) negli ultimi 3 giorni di borsa del mese, contanti il resto (tipo E) | 1,00 | +4,4% | 0,52 (0,46) | +6,9% | +2,7% | circa 324 / 69 |
+| 88 | IEF (titoli di Stato a 7-10 anni) negli ultimi 3 giorni di borsa del mese, contanti il resto (tipo E) | 1,00 | +4,4% | 0,52 (0,46) | +6,9% | +2,7% | 432 / 69 |
 | 96 | SPY fuori quando la volatilità dello SPY supera la sua soglia (versione senza modello della prova sul cambio di regime, tipo C0) | 0,91 | +12,4% | 0,55 (0,46) | +12,4% | +8,8% | 1741 / 437 |
 
 Da guardare prima di fidarsi (solo la 88 ha meno di 100 giorni con posizione nel 2025-2026):
