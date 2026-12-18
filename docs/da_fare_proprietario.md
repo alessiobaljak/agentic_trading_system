@@ -91,3 +91,7 @@ Confronto in `allocazione/CONFRONTO_GENNAIO_RISULTATI.md`, proposta dell'allocat
    il revisore degli ordini e il suo ok (non pronto per l'apertura).
 3. Le due regole dell'allocatore ancora proposte (la sostituzione e la miscela sopra i 500 USDT).
 Sblocca: la scelta per l'apertura di gennaio.
+**Aggiornamento del 18 dicembre, sera**: scelto F5 per gennaio e preparata la miscela (codice pronto e spento, approvato dal revisore;
+`docs/conto_vero.md`). Per accenderla, quando vorrai: la regola del punto 2; dopo un «riparti» a mano, ricomprare alla mezzanotte dopo o il
+lunedì (C392/C394); dopo uno stop di sabato o domenica, ripartire il lunedì subito dopo (C352); poi il commit che cambia la strategia, la
+sua revisione, la tua versione approvata dalla dashboard e il riavvio con il tuo ok.
