@@ -1175,7 +1175,10 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
         if n in LINEE_20_50 + LINEE_56 + LINEE_13 + LINEE_88_96:   # stessa base: lo SPY dalla chiusura del 17/12 (56, 13, 88, 96: del 18/12)
             dal18 = n in LINEE_56 + LINEE_13 + LINEE_88_96
             d0, d1 = str((INIZIO_56 if dal18 else DECISIONE_NUOVE).date()), r["data"]
-            vb = 100 * spy_val[d1] / spy_val[d0] if d0 in spy_val and d1 in spy_val else (100.0 if d1 == d0 else float("nan"))
+            # solo testo dello stato: una riga di partenza (o un giorno non ancora nella linea SPY) confronta con l'ultimo SPY disponibile
+            # fra d0 e d1; senza nessun giorno dopo la base il confronto e' 100 (stessa partenza)
+            d1s = max((x for x in spy_val if d0 <= x <= d1), default=None)
+            vb = 100 * spy_val[d1s] / spy_val[d0] if d0 in spy_val and d1s is not None else 100.0
             base = "SPY dal 18/12" if dal18 else "SPY dal 17/12"
         conf = "" if n in ("SPY", "SPY-apertura", "QQQ") else f"{base} {vb - 100:+.2f}%"
         diff = "" if n in ("SPY", "SPY-apertura", "QQQ") else f"{(v - vb):+.2f} punti"

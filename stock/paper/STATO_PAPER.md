@@ -1,4 +1,4 @@
-# Paper a tavolino delle prove 60, 61, 35, 20, 50, 56, 13, 88 e 96 (aggiornato 2026-12-18 05:56 New York)
+# Paper a tavolino delle prove 60, 61, 35, 20, 50, 56, 13, 88 e 96 (aggiornato 2026-12-18 08:51 New York)
 
 Solo calcoli, nessun ordine. 60 e 61: quote decise alla chiusura del 15/12/2026, ordini all'apertura del 16/12/2026; 35: decisione alla chiusura del 17/12/2026, primo ordine all'apertura del 18/12/2026; 20 e 50: decisione alla chiusura del 17/12/2026, primo ordine alla chiusura del 18/12/2026; 56: prima decisione e primo ordine alla chiusura del 18/12/2026; 13: prima decisione e primo ordine all'asta di chiusura del 18/12/2026, uscita all'asta d'apertura del giorno dopo; 88 e 96: prima decisione alla chiusura del 18/12/2026 (88: IEF comprato alla chiusura di T-3 e venduto alla chiusura di T0, l'ultimo giorno di borsa del mese; 96: decisione dopo la chiusura, ordine all'apertura del giorno dopo); ogni linea da 100. Le 60 rendono da apertura ad apertura (confronto: SPY-apertura); le 61 da chiusura a chiusura (confronto: SPY); la 35 e' nel QQQ solo nei giorni del segnale, liquidita' (zero) negli altri (confronto: QQQ tenuto, comprato all'apertura del 18/12); la 20, la 50 e la 56 sono nello SPY o fuori (zero, contanti tolti), da chiusura a chiusura (confronto: SPY dalla chiusura del 17/12; per la 56 del 18/12); la 13 e' lunga e corta in pari solo di notte (confronto: SPY dalla chiusura del 18/12, solo per riferimento); la 88 e la 96 sono sul conto con i contanti DTB3 dentro quando fuori, come nella prova (confronto: SPY dalla chiusura del 18/12). Ultimo giorno chiuso usato: 2026-12-17. Righe nuove in questo giro: 0.
 
@@ -12,8 +12,8 @@ Solo calcoli, nessun ordine. 60 e 61: quote decise alla chiusura del 15/12/2026,
 | SPY-apertura | 101.88 | +1.88% |  |  | SPY=1.0000 |
 | 35-IBS-QQQ | 100.00 | +0.00% | QQQ +0.00% | +0.00 punti | QQQ=0.0000 |
 | QQQ | 100.00 | +0.00% |  |  | QQQ=1.0000 |
-| 20-vigilia | 100.00 | +0.00% | SPY dal 17/12 +nan% | +nan punti | SPY=1.0000 |
-| 50-VIX9D | 100.00 | +0.00% | SPY dal 17/12 +nan% | +nan punti | SPY=1.0000 |
+| 20-vigilia | 100.00 | +0.00% | SPY dal 17/12 +0.00% | +0.00 punti | SPY=1.0000 |
+| 50-VIX9D | 100.00 | +0.00% | SPY dal 17/12 +0.00% | +0.00 punti | SPY=1.0000 |
 
 ## Ultima decisione
 * 60-V1: 2026-12-15: volatilita' 27.3% l'anno, obiettivo 0.549, quota tenuta 0.549 (banda 0,10); prossima decisione 2026-12-18, ordine all'apertura dopo. 60-V5: 2026-12-15: volatilita' 27.3% l'anno, obiettivo 0.732, quota tenuta 0.732 (banda 0,10); prossima decisione 2026-12-18, ordine all'apertura dopo.
