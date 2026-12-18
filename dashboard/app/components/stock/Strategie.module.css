@@ -1,142 +1,166 @@
-/* La pagina «Strategie» dell'area Azioni (17 dicembre 2026, rifatta a schede, per il computer e per il telefono). Solo variabili
-   della dashboard: chiaro e scuro vengono da app/globals.css. Le misure seguono la larghezza vera della pagina e della scheda
-   (container query), non quella dello schermo: col menu aperto o chiuso si adattano da sole. */
+/* La pagina «Strategie» dell'area Azioni (18 dicembre 2026, rifatta più semplice). Solo variabili della dashboard: chiaro e scuro
+   vengono da app/globals.css. Due colori di stato: verde per le promosse, grigio per il resto; rosso solo per i numeri negativi.
+   Le misure seguono la larghezza vera della pagina (container query), non quella dello schermo. */
 
 .guscio { container-type: inline-size; container-name: pagina; min-width: 0; }
-.pagina { padding: 12px 16px 28px; display: grid; gap: 16px; max-width: 1480px; min-width: 0; font-size: 15px; }
+.pagina {
+  padding: 16px 16px 40px; display: grid; gap: 36px; max-width: 1240px; min-width: 0; font-size: 15px; color: var(--text);
+}
 .pagina * { box-sizing: border-box; }
 
-.titolo { margin: 0; font-size: 21px; font-weight: 750; letter-spacing: -0.01em; }
-.sotto { margin: 4px 0 0; color: var(--text-dim); line-height: 1.5; font-size: 14.5px; max-width: 900px; }
+.titolo { margin: 0; font-size: 22px; font-weight: 750; letter-spacing: -0.01em; }
+.sotto { margin: 6px 0 0; color: var(--text-dim); line-height: 1.5; font-size: 14.5px; max-width: 760px; }
 
-/* ---------------------------------------------------------------- la sintesi */
-.sintesi {
-  background: var(--bg-panel); border: 1px solid var(--border-soft); border-radius: 16px; padding: 16px;
-  display: grid; gap: 14px; min-width: 0; container-type: inline-size;
-}
-.conti { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-.conto { background: var(--bg-elev); border-radius: 12px; padding: 10px 12px; min-width: 0; }
-.contoNum { font-size: 28px; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; }
-.contoNome { font-size: 13px; color: var(--text-dim); line-height: 1.3; margin-top: 2px; }
-.zero { color: var(--giu-testo); }
-.borsa { border-top: 1px solid var(--border-soft); padding-top: 12px; display: grid; gap: 10px; min-width: 0; }
-.borsaTesta { display: flex; align-items: baseline; justify-content: space-between; gap: 4px 12px; flex-wrap: wrap; }
-.borsaTesta h3 { margin: 0; font-size: 16px; }
-.borsaValore { font-size: 14px; color: var(--text-dim); }
-.borsaValore b { color: var(--text); font-size: 22px; font-weight: 800; }
-@container (min-width: 900px) {
-  .sintesiDentro { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 20px; align-items: start; }
-  .sintesiDentro .borsa { border-top: 0; padding-top: 0; border-left: 1px solid var(--border-soft); padding-left: 20px; }
-  .conti { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@container (min-width: 560px) and (max-width: 899px) { .conti { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-.sintesiDentro { display: grid; gap: 14px; min-width: 0; }
+.sezione { display: grid; gap: 14px; min-width: 0; }
+.titoloSezione { margin: 0; font-size: 18px; font-weight: 750; display: flex; align-items: baseline; gap: 8px; }
+.quante { font-size: 14px; font-weight: 650; color: var(--text-dim); }
+.nota { margin: 0; font-size: 13px; line-height: 1.5; color: var(--text-dim); }
+.fonte { margin: 0; font-size: 12px; line-height: 1.5; color: var(--text-faint); overflow-wrap: anywhere; }
 
-/* ---------------------------------------------------------------- i comandi */
-.comandi { display: flex; gap: 10px 24px; flex-wrap: wrap; }
-.riga { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
-.rigaNome { font-size: 13px; color: var(--text-dim); margin-right: 2px; min-width: 58px; }
+.neg { color: var(--giu-testo); }
+
+.chip {
+  display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12.5px; font-weight: 650; line-height: 1.5;
+  background: var(--bg-elev); color: var(--text-dim); border: 1px solid var(--border-soft); white-space: nowrap;
+}
+.chipVerde { background: var(--green-soft); color: var(--su-testo); border-color: color-mix(in srgb, var(--su-testo) 30%, transparent); }
+
+/* ---------------------------------------------------------------- 1. dove sono i soldi */
+.posti {
+  display: grid; grid-template-columns: minmax(0, 1fr); background: var(--bg-panel); border: 1px solid var(--border-soft);
+  border-radius: 16px; overflow: hidden;
+}
+.posto { padding: 14px 16px; display: grid; gap: 6px; min-width: 0; }
+.posto + .posto { border-top: 1px solid var(--border-soft); }
+.postoTesta { display: flex; align-items: baseline; gap: 4px 10px; flex-wrap: wrap; }
+.postoTesta h3 { margin: 0; font-size: 15.5px; font-weight: 700; }
+.postoTipo { font-size: 12.5px; color: var(--text-faint); }
+.postoCosa { margin: 0; font-size: 14px; color: var(--text-dim); line-height: 1.45; }
+.postoProve { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+.provaChip {
+  font-size: 13px; line-height: 1.4; padding: 3px 9px; border-radius: 8px; background: var(--bg-elev); color: var(--text-dim);
+  border: 1px solid var(--border-soft); max-width: 100%; overflow-wrap: anywhere;
+}
+.provaChip b { color: var(--text); font-weight: 750; margin-right: 2px; }
+.provaChipVerde { background: var(--green-soft); border-color: color-mix(in srgb, var(--su-testo) 25%, transparent); }
+.provaChipVerde b { color: var(--su-testo); }
+.anche { font-size: 13px; color: var(--text-dim); align-self: center; padding: 0 2px; }
+@container pagina (min-width: 860px) {
+  .posto { grid-template-columns: 220px minmax(0, 1fr); column-gap: 20px; align-items: start; }
+  .postoTesta { grid-row: span 2; flex-direction: column; gap: 2px; }
+}
+
+/* ---------------------------------------------------------------- 2. le promosse */
+.promosse { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); align-items: start; }
+@container pagina (min-width: 700px) { .promosse { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@container pagina (min-width: 1060px) { .promosse { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+.promossa {
+  background: var(--bg-panel); border: 1px solid var(--border-soft); border-top: 3px solid var(--su-testo); border-radius: 16px;
+  padding: 16px; display: grid; gap: 12px; min-width: 0;
+}
+.promossaTesta { display: flex; align-items: baseline; gap: 10px; }
+.promossaTesta h3 { margin: 0; font-size: 17px; font-weight: 750; line-height: 1.3; }
+.numero { font-size: 14px; font-weight: 800; color: var(--su-testo); flex: none; }
+.cosa { margin: -4px 0 0; font-size: 14px; line-height: 1.45; color: var(--text-dim); }
+
+.grandi { margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.grandi > div { min-width: 0; }
+.grandi dt { font-size: 12px; color: var(--text-dim); line-height: 1.3; min-height: 2.6em; }
+.grandi dd { margin: 2px 0 0; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; white-space: nowrap; }
+.grandi small { display: block; font-size: 12px; color: var(--text-faint); margin-top: 2px; white-space: nowrap; }
+@container pagina (max-width: 480px) { .grandi dd { font-size: 21px; } .grandi { gap: 6px; } }
+
+.dove { display: flex; gap: 6px; flex-wrap: wrap; }
+.daSapere { margin: 0; font-size: 13.5px; line-height: 1.45; color: var(--text-dim); }
+.daSapere b { color: var(--text); font-weight: 650; }
+
+.apri {
+  justify-self: start; padding: 6px 12px; border-radius: 10px; border: 1px solid var(--border); background: transparent;
+  color: var(--accent); font-weight: 650; font-size: 13.5px; cursor: pointer;
+}
+.apri:hover { border-color: var(--accent); }
+.aperta { display: grid; gap: 12px; border-top: 1px solid var(--border-soft); padding-top: 12px; min-width: 0; }
+
+/* gli anni */
+.anni { display: grid; grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); gap: 6px; }
+.anno { background: var(--bg-elev); border-radius: 8px; padding: 6px 7px; display: grid; gap: 1px; min-width: 0; }
+.annoDopo { background: var(--accent-soft); }
+.annoNome { font-size: 11.5px; color: var(--text-dim); }
+.annoValore { font-size: 14px; font-weight: 750; white-space: nowrap; }
+.annoBorsa { font-size: 11px; color: var(--text-faint); white-space: nowrap; }
+.anni + .nota { margin-top: 6px; }
+
+/* i numeri in righe */
+.righe { margin: 0; display: grid; gap: 0; font-size: 14px; }
+.righe > div {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 12px; padding: 6px 0;
+  border-bottom: 1px solid var(--border-soft);
+}
+.righe > div:last-child { border-bottom: 0; }
+.righe dt { color: var(--text-dim); }
+.righe dd { margin: 0; text-align: right; white-space: nowrap; }
+.righe dd b { font-weight: 750; }
+.righe dd small { margin-left: 8px; color: var(--text-faint); font-size: 12.5px; }
+
+/* ---------------------------------------------------------------- 3. tutte le prove */
+.comandi { display: flex; gap: 10px 24px; flex-wrap: wrap; align-items: center; }
+.gruppoPill { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.pillNome { font-size: 13px; color: var(--text-dim); margin-right: 2px; }
 .pill {
-  padding: 8px 13px; border-radius: 999px; border: 1px solid var(--border); cursor: pointer; font-size: 14px;
+  padding: 7px 13px; border-radius: 999px; border: 1px solid var(--border); cursor: pointer; font-size: 14px;
   background: var(--bg-panel); color: var(--text); font-weight: 600; line-height: 1.1;
 }
 .pill:hover { border-color: var(--accent); }
 .pill[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: #fff; }
 
-/* ---------------------------------------------------------------- le schede */
-.lista { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); align-items: start; }
-@container pagina (min-width: 1000px) { .lista { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@container pagina (min-width: 1560px) { .lista { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.tabella { background: var(--bg-panel); border: 1px solid var(--border-soft); border-radius: 16px; overflow: hidden; min-width: 0; }
+.lista { list-style: none; margin: 0; padding: 0; }
+.riga + .riga { border-top: 1px solid var(--border-soft); }
+.rigaAperta { background: var(--bg-panel-2, var(--bg-elev)); }
 
-.scheda {
-  background: var(--bg-panel); border: 1px solid var(--border-soft); border-radius: 16px; padding: 14px;
-  display: grid; gap: 12px; min-width: 0; container-type: inline-size;
+/* telefono (di serie): due livelli */
+.intestazione { display: none; }
+.rigaTasto {
+  all: unset; box-sizing: border-box; width: 100%; cursor: pointer; padding: 11px 14px; display: grid;
+  grid-template-columns: 30px minmax(0, 1fr) auto; grid-template-areas: 'num nome esito' '. sotto sotto';
+  column-gap: 8px; row-gap: 3px; align-items: baseline;
 }
-.testa { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 10px; align-items: start; }
-.numero {
-  font-size: 13px; font-weight: 800; color: var(--text-dim); background: var(--bg-elev); border-radius: 8px;
-  padding: 4px 7px; line-height: 1.2; white-space: nowrap;
-}
-.nome { margin: 0; font-size: 17px; font-weight: 700; line-height: 1.3; overflow-wrap: anywhere; }
-.esito { display: flex; gap: 8px; align-items: flex-start; flex-wrap: wrap; grid-column: 1 / -1; }
-.chip {
-  font-size: 12.5px; font-weight: 750; padding: 3px 10px; border-radius: 999px; white-space: nowrap; line-height: 1.4;
-  border: 1px solid transparent;
-}
-.chipNo { background: var(--red-soft); color: var(--giu-testo); border-color: color-mix(in srgb, var(--giu-testo) 35%, transparent); }
-.chipSi { background: var(--green-soft); color: var(--su-testo); border-color: color-mix(in srgb, var(--su-testo) 35%, transparent); }
-.chipGrigio { background: var(--bg-elev); color: var(--text-dim); border-color: var(--border); }
-.chipBlu { background: var(--accent-soft); color: var(--accent); border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
-.motivo { font-size: 14px; color: var(--text-dim); line-height: 1.45; flex: 1 1 180px; min-width: 0; }
-.motivo b { color: var(--text); font-weight: 650; }
+.rigaTasto:hover { background: var(--bg-elev); }
+.rigaTasto:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.cNum { grid-area: num; font-size: 13px; font-weight: 750; color: var(--text-faint); font-variant-numeric: tabular-nums; }
+.cNome { grid-area: nome; font-size: 14.5px; font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; }
+.cEsito { grid-area: esito; justify-self: end; }
+.secondo { grid-area: sotto; display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 13px; color: var(--text-dim); min-width: 0; }
+.secondo > span:empty { display: none; }
+.soloTelefono { font-style: normal; color: var(--text-faint); }
+.cSharpe b { color: var(--text); font-weight: 700; font-variant-numeric: tabular-nums; }
+.cSharpe b.neg { color: var(--giu-testo); }
+.meglio { color: var(--text); font-weight: 650; }
 
-.numeri { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0; }
-@container (min-width: 500px) { .numeri { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-.numeri > div { background: var(--bg-elev); border-radius: 11px; padding: 8px 10px; min-width: 0; }
-.numeri dt { font-size: 12.5px; color: var(--text-dim); line-height: 1.25; }
-.numeri dd { margin: 2px 0 0; font-size: 21px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; white-space: nowrap; }
-.numeri dd small { display: block; font-size: 12.5px; font-weight: 600; letter-spacing: 0; color: var(--text-dim); white-space: normal; }
-.su { color: var(--su-testo); }
-.giu { color: var(--giu-testo); }
+/* computer: una tabella vera */
+@container pagina (min-width: 760px) {
+  .intestazione, .rigaTasto {
+    display: grid; grid-template-columns: 44px minmax(0, 2.2fr) 128px minmax(0, 1.6fr) 96px 120px; grid-template-areas: none;
+    column-gap: 14px; align-items: center;
+  }
+  .intestazione > span { white-space: nowrap; }
+  .intestazione {
+    padding: 10px 16px; font-size: 12px; font-weight: 650; color: var(--text-dim); border-bottom: 1px solid var(--border-soft);
+    background: var(--bg-elev);
+  }
+  .rigaTasto { padding: 10px 16px; }
+  .intestazione > span, .rigaTasto > span { grid-area: auto; }
+  .secondo { display: contents; }
+  .secondo > span:empty { display: block; }
+  .cMotivo, .cSharpe, .cDopo { font-size: 13.5px; color: var(--text-dim); }
+  .cEsito { justify-self: start; }
+  .cSharpe { text-align: right; }
+  .soloTelefono { display: none; }
+}
 
-/* ---------------------------------------------------------------- la striscia degli anni */
-.striscia { display: grid; gap: 6px; min-width: 0; }
-.strisciaTesta { display: flex; justify-content: space-between; gap: 8px; font-size: 12.5px; color: var(--text-dim); flex-wrap: wrap; }
-.anni { display: flex; gap: 6px; min-width: 0; }
-.gruppo { display: flex; gap: 2px; min-width: 0; }
-.gruppoPrima { flex: 9 1 0; }
-.gruppoDopo {
-  flex: 2 1 0; background: var(--accent-soft); border-radius: 8px; padding: 0 2px;
-  outline: 1px dashed color-mix(in srgb, var(--accent) 55%, transparent);
-}
-.anno {
-  flex: 1 1 0; min-width: 0; display: grid; grid-template-rows: 64px auto auto; gap: 2px; padding: 0 0 2px; border: 0;
-  background: none; cursor: pointer; color: inherit; font: inherit; border-radius: 6px;
-}
-.anno:hover { background: var(--velo); }
-.anno:focus-visible { outline: 2px solid var(--accent); }
-.annoSel { background: var(--velo); box-shadow: inset 0 0 0 1px var(--border); }
-.campo { position: relative; height: 64px; }
-.zeroLinea { position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--asse); }
-.barra { position: absolute; left: 20%; right: 20%; border-radius: 3px; }
-.barraSu { bottom: 50%; background: var(--giorno-su); }
-.barraGiu { top: 50%; background: var(--giorno-giu); }
-.vuoto { position: absolute; left: 28%; right: 28%; top: calc(50% - 3px); height: 6px; border-radius: 3px; background: var(--bg-panel-2); }
-.segnoBorsa { position: absolute; left: 6%; right: 6%; height: 0; border-top: 2px solid var(--text); opacity: 0.7; }
-.oltre { position: absolute; left: 0; right: 0; text-align: center; font-size: 10px; font-weight: 800; line-height: 1; color: var(--text); }
-.annoNome { font-size: 11px; color: var(--text-dim); text-align: center; line-height: 1.2; }
-.annoValore { display: none; font-size: 11.5px; font-weight: 700; text-align: center; line-height: 1.2; white-space: nowrap; }
-.annoBorsa { display: none; font-size: 10.5px; color: var(--text-dim); text-align: center; line-height: 1.2; white-space: nowrap; }
-/* sul computer (scheda larga) i numeri degli anni sono sempre scritti sotto le barre */
-@container (min-width: 470px) {
-  .annoValore, .annoBorsa { display: block; }
-  .annoNome { font-size: 12px; }
-}
-.lettura {
-  font-size: 14px; line-height: 1.4; background: var(--bg-elev); border-radius: 10px; padding: 7px 10px; min-height: 34px;
-}
-.lettura small { color: var(--text-dim); }
-.dopoNome { color: var(--accent); font-weight: 700; }
-
-/* ---------------------------------------------------------------- la parte che si apre */
-.apri {
-  justify-self: start; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg-panel);
-  color: var(--accent); font-weight: 700; font-size: 14px; cursor: pointer;
-}
-.apri:hover { border-color: var(--accent); }
-.aperta { display: grid; gap: 12px; border-top: 1px solid var(--border-soft); padding-top: 12px; min-width: 0; }
-.aperta h4 { margin: 0 0 4px; font-size: 14.5px; }
-.grafico { width: 100%; max-width: 480px; height: auto; display: block; overflow: visible; }
-.chiave { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--text-dim); }
-.chiave span { display: inline-flex; align-items: center; gap: 6px; }
-.chiaveLinea { width: 18px; height: 0; border-top: 3px solid; display: inline-block; }
-.dettagli { display: grid; gap: 4px; font-size: 13.5px; line-height: 1.5; color: var(--text-dim); margin: 0; }
-.dettagli b { color: var(--text); font-weight: 650; }
-.dettagli > div { overflow-wrap: anywhere; }
-
-/* ---------------------------------------------------------------- legenda */
-.legenda { font-size: 14px; line-height: 1.55; color: var(--text-dim); display: grid; gap: 6px; max-width: 900px; }
-.legenda h3 { margin: 6px 0 2px; font-size: 16px; color: var(--text); }
-.legenda b { color: var(--text); }
-.ipotesi { background: var(--amber-soft); border-radius: 10px; padding: 8px 10px; color: var(--text); }
-.vuotoTesto { color: var(--text-dim); margin: 0; }
+.rigaDettaglio { padding: 4px 16px 16px 52px; display: grid; gap: 12px; min-width: 0; max-width: 900px; }
+@container pagina (max-width: 759px) { .rigaDettaglio { padding: 2px 14px 14px 52px; } }
+@container pagina (max-width: 420px) { .rigaDettaglio { padding: 2px 14px 14px 14px; } }
+.perche { margin: 0; font-size: 14px; line-height: 1.5; color: var(--text-dim); }
+.perche b { color: var(--text); font-weight: 650; }

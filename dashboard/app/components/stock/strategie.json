@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-18",
  "aggiornato_elenco": "17 dicembre 2026",
  "fonte": "stock/ELENCO_PROVE.md e stock/ricerca/prova_NNN/risultati/chiuso_2025_2026.csv",
  "capitale_ipotesi": 10000.0,
@@ -37,6 +37,135 @@
   56,
   88,
   96
+ ],
+ "promosse_semplici": [
+  {
+   "numero": 13,
+   "nome": "La notte fra azioni",
+   "cosa": "Ogni sera 50 azioni comprate e 50 vendute in pari all'asta di chiusura, chiuse all'apertura del giorno dopo.",
+   "da_sapere": "Tolti gli interessi dei contanti, il 2019 e il 2023 sono negativi; i costi sono quelli misurati fino al 2024.",
+   "dove": [
+    "paper"
+   ]
+  },
+  {
+   "numero": 20,
+   "nome": "Le feste di borsa",
+   "cosa": "Tiene lo SPY dai 5 giorni di borsa prima di una festa ai 5 dopo; contanti il resto del tempo.",
+   "da_sapere": "Passa solo con la lettura giusta dei giorni fuori; quella vecchia gonfiava i numeri.",
+   "dove": [
+    "demo 2",
+    "paper"
+   ]
+  },
+  {
+   "numero": 50,
+   "nome": "La paura a breve (VIX a 9 giorni)",
+   "cosa": "Tiene lo SPY, ma esce quando il VIX a 9 giorni supera il VIX normale.",
+   "da_sapere": "Batte la borsa di un soffio nel 2016-2024 (0,742 contro 0,734); il 2026 è solo +0,4%.",
+   "dove": [
+    "demo 2",
+    "paper"
+   ]
+  },
+  {
+   "numero": 56,
+   "nome": "L'incertezza dai giornali",
+   "cosa": "Ogni venerdì esce dallo SPY per una settimana se l'incertezza nei giornali è salita molto in 4 settimane.",
+   "da_sapere": "Batte la borsa di un soffio nel 2016-2024 (0,74 contro 0,73); nel 2022 −17%.",
+   "dove": [
+    "demo 2",
+    "paper"
+   ]
+  },
+  {
+   "numero": 88,
+   "nome": "Titoli di Stato a fine mese",
+   "cosa": "Tiene i titoli di Stato a 7-10 anni (IEF) negli ultimi 3 giorni di borsa del mese; contanti il resto.",
+   "da_sapere": "Rende poco (+4,4% l'anno) e nel 2025-2026 è stata in posizione solo 69 giorni: risultato fragile.",
+   "dove": [
+    "demo 2",
+    "paper"
+   ]
+  },
+  {
+   "numero": 96,
+   "nome": "Fuori quando la borsa è agitata",
+   "cosa": "Tiene lo SPY, ma passa ai contanti quando la volatilità dello SPY supera la sua soglia.",
+   "da_sapere": "Nel 2022 −19,3%; fa quasi come la regola sul VIX e la 56: aggiunge poco.",
+   "dove": [
+    "demo 2",
+    "paper"
+   ]
+  }
+ ],
+ "dove_sono_i_soldi": [
+  {
+   "posto": "Conto demo 1 (Alpaca)",
+   "tipo": "demo",
+   "cosa": "La regola sul VIX con al massimo 10.000 $: nello SPY oppure fuori (il nuovo tetto è in installazione).",
+   "prove": [
+    34
+   ],
+   "capitale": 10000,
+   "parti": 1,
+   "fonte": "stock/STATO.md, «La regola sul VIX sul conto demo» (13 dicembre 2026); tetto di 10.000 $ del 18 dicembre 2026",
+   "nomi": {
+    "34": "La regola sul VIX (quella sul conto demo)"
+   }
+  },
+  {
+   "posto": "Conto demo 2 (Alpaca)",
+   "tipo": "demo",
+   "cosa": "Cinque parti da 10.000 $, una per prova; il resto del conto resta in contanti.",
+   "prove": [
+    20,
+    50,
+    56,
+    88,
+    96
+   ],
+   "capitale": 50000,
+   "parti": 5,
+   "fonte": "stock/demo2/README.md e stock/STATO.md (17 dicembre 2026); cinque parti da 10.000 $ dal 18 dicembre 2026",
+   "nomi": {
+    "20": "Le feste di borsa",
+    "50": "La paura a breve (VIX a 9 giorni)",
+    "56": "L'incertezza dai giornali",
+    "88": "Titoli di Stato a fine mese",
+    "96": "Fuori quando la borsa è agitata"
+   }
+  },
+  {
+   "posto": "Paper a tavolino",
+   "tipo": "paper",
+   "cosa": "Solo calcoli, nessun soldo: si seguono giorno per giorno.",
+   "prove": [
+    13,
+    35,
+    60,
+    61,
+    20,
+    50,
+    56,
+    88,
+    96
+   ],
+   "capitale": null,
+   "parti": null,
+   "fonte": "stock/paper/README.md",
+   "nomi": {
+    "13": "La notte fra azioni",
+    "35": "Ritorno alla media da manuale (RSI)",
+    "60": "Più borsa quando è calma (anche il doppio)",
+    "61": "Borsa più scommesse di tendenza su 4 investimenti",
+    "20": "Le feste di borsa",
+    "50": "La paura a breve (VIX a 9 giorni)",
+    "56": "L'incertezza dai giornali",
+    "88": "Titoli di Stato a fine mese",
+    "96": "Fuori quando la borsa è agitata"
+   }
+  }
  ],
  "spy": {
   "numero": "SPY",
@@ -4723,6 +4852,606 @@
     "profitto": 22205.04,
     "dal": "2016",
     "al": "2026"
+   }
+  },
+  {
+   "numero": 86,
+   "nome": "Più SPY nella prima metà del mese, meno nella seconda",
+   "esito": "no",
+   "perche": "E (2022 −25%)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 87,
+   "nome": "Azioni che alzano o tagliano il dividendo",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 88,
+   "nome": "Titoli di Stato negli ultimi 3 giorni del mese",
+   "esito": "no (promossa)",
+   "perche": "D (con lo sconto 0,71)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "88",
+   "versione": "rendimenti_giornalieri · V3",
+   "sharpe": 1.0,
+   "annuo": 4.4,
+   "discesa": -2.6,
+   "giorni_guadagno": 43.5,
+   "giorni_n": 432,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 4.1,
+    "2017": 1.5,
+    "2018": 5.1,
+    "2019": 5.1,
+    "2020": 4.2,
+    "2021": 0.5,
+    "2022": 6.0,
+    "2023": 5.6,
+    "2024": 7.6,
+    "2025": 6.9,
+    "2026": 2.7
+   },
+   "parola_2025_26": "meglio della borsa (0,52 contro 0,46)",
+   "promossa": true,
+   "chiuso": {
+    "versione": "V3 (IEF negli ultimi 3 giorni del mese)",
+    "sharpe": 0.52,
+    "spy_sharpe": 0.46,
+    "tipo": "E",
+    "giorni_con_posizione": 69,
+    "nota": null,
+    "annuo": 5.0,
+    "discesa": -1.8,
+    "giorni_guadagno": 52.2,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_088/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 16161.67,
+    "profitto": 6161.67,
+    "dal": "2016",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 89,
+   "nome": "Lo SPY o il QQQ che esce dal suo movimento normale in giornata",
+   "esito": "no",
+   "perche": "E, A (2016 negativo; con costi un po' più alti perde)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    },
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 4.0,
+    "2026": 7.0
+   },
+   "parola_2025_26": "peggio (0,27)",
+   "promossa": false,
+   "chiuso": {
+    "versione": "V2 (QQQ, area di rumore, lungo e corto, stop su banda e VWAP)",
+    "sharpe": 0.27,
+    "spy_sharpe": 0.42,
+    "tipo": "E",
+    "giorni_con_posizione": 275,
+    "nota": null,
+    "annuo": 5.7,
+    "discesa": -4.1,
+    "giorni_guadagno": 38.5,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_089/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 11128.0,
+    "profitto": 1128.0,
+    "dal": "2025",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 90,
+   "nome": "Balzi con o senza notizia ufficiale",
+   "esito": "no",
+   "perche": "A, E",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 91,
+   "nome": "Dopo i conti di una società, i colleghi del settore",
+   "esito": "no",
+   "perche": "E, D (Sharpe 0,76, ma 3 anni negativi)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    },
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 24.6,
+    "2026": -8.4
+   },
+   "parola_2025_26": "peggio (0,33; 2026 −8,4%)",
+   "promossa": false,
+   "chiuso": {
+    "versione": "V1 (con, soglia 5%, SIC a 3 cifre, uscita prima dei conti del collega)",
+    "sharpe": 0.33,
+    "spy_sharpe": 0.46,
+    "tipo": "E",
+    "giorni_con_posizione": 483,
+    "nota": null,
+    "annuo": 7.1,
+    "discesa": -12.6,
+    "giorni_guadagno": 48.0,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_091/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 11413.36,
+    "profitto": 1413.36,
+    "dal": "2025",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 92,
+   "nome": "Le azioni salite di più nell'anno, con la quota dosata",
+   "esito": "no",
+   "perche": "E, D",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    },
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 93,
+   "nome": "Azioni staccate dal loro gruppo che tornano in linea",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 94,
+   "nome": "Le grandi del settore anticipano le piccole",
+   "esito": "no",
+   "perche": "B",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 95,
+   "nome": "Parità di rischio fra azioni, titoli di Stato, oro e materie prime",
+   "esito": "no",
+   "perche": "E, D (2022 −24%)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    },
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 96,
+   "nome": "Fuori dalla borsa quando la volatilità è alta (cambio di regime)",
+   "esito": "no (promossa)",
+   "perche": "D, E (t 2,90; 2022 −19%)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": true,
+   "riga_tabella": "96",
+   "versione": "rendimenti_giornalieri · V4 (C0)",
+   "sharpe": 0.91,
+   "annuo": 12.4,
+   "discesa": -19.8,
+   "giorni_guadagno": 55.7,
+   "giorni_n": 1741,
+   "giorni_nota": null,
+   "anni": {
+    "2016": 7.1,
+    "2017": 21.7,
+    "2018": 3.0,
+    "2019": 18.1,
+    "2020": 8.8,
+    "2021": 28.7,
+    "2022": -17.6,
+    "2023": 25.5,
+    "2024": 24.9,
+    "2025": 12.4,
+    "2026": 8.8
+   },
+   "parola_2025_26": "meglio della borsa (0,55 contro 0,46)",
+   "promossa": true,
+   "chiuso": {
+    "versione": "V4 (soglia di volatilita' senza modello)",
+    "sharpe": 0.55,
+    "spy_sharpe": 0.46,
+    "tipo": "C0",
+    "giorni_con_posizione": 437,
+    "nota": null,
+    "annuo": 11.0,
+    "discesa": -11.5,
+    "giorni_guadagno": 52.6,
+    "fine": "2026-12-11",
+    "file": "stock/ricerca/prova_096/risultati/chiuso_2025_2026.csv"
+   },
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": 35067.37,
+    "profitto": 25067.37,
+    "dal": "2016",
+    "al": "2026"
+   }
+  },
+  {
+   "numero": 97,
+   "nome": "Inversione in giornata fra azioni",
+   "esito": "no",
+   "perche": "A (lordo 1 punto base contro 16 di costi)",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
    }
   }
  ]

@@ -1,340 +1,294 @@
 'use client';
 
 import { useMemo, useState } from 'react';
-import { Info, soldi } from '../comuni';
 import s from './Strategie.module.css';
 import datiGrezzi from './strategie.json';
 
 /**
- * La pagina «Strategie» dell'area Azioni (17 dicembre 2026, rifatta a schede: «sembra una tabella incollata»). Una sintesi in cima
- * (quante prove, quante passano, la borsa come riferimento), poi una scheda per prova con l'esito in parole, i numeri grandi, la
- * striscia degli anni 2016-2026 (2025 e 2026 a parte: il periodo chiuso, visto dopo) con il segno della borsa per confronto, e,
- * aperta, la crescita dei 10.000 $ contro la borsa e i dettagli. I dati li scrive `stock/strategie_dashboard.py` in
- * `strategie.json` (si rilancia quando la tabella cambia): la pagina non legge Firebase.
+ * La pagina «Strategie» dell'area Azioni (18 dicembre 2026, rifatta: «è troppo caotica, difficile da leggere»). Dall'alto: dove sono i
+ * soldi (i due conti demo e il paper a tavolino), le sei promosse in schede corte, poi tutte le prove in una tabella sola che si apre
+ * riga per riga. Un numero che manca non si mostra. I dati li scrive `stock/strategie_dashboard.py` in `strategie.json` (si rilancia
+ * quando l'elenco cambia): la pagina non legge Firebase.
  */
 interface Motivo { lettera: string; frase: string }
 interface Capitale { iniziale: number; finale: number | null; profitto: number | null; dal: string | null; al: string | null }
 interface Chiuso {
-  versione: string; sharpe: number | null; annuo: number | null; discesa: number | null; giorni_guadagno: number | null; fine: string | null; file: string;
-  spy_sharpe?: number | null; tipo?: string | null; giorni_con_posizione?: number | null; nota?: string | null;
+  versione: string; sharpe: number | null; annuo: number | null; discesa: number | null; giorni_guadagno: number | null; fine: string | null;
+  spy_sharpe?: number | null; nota?: string | null;
 }
 interface Prova {
   numero: number | string; nome: string; esito: string; perche: string; motivi: Motivo[]; con_numeri: boolean;
-  riga_tabella: string | null; versione: string | null; sharpe: number | null; annuo: number | null; discesa: number | null;
-  giorni_guadagno: number | null; giorni_n: number | null; giorni_nota: string | null;
+  versione: string | null; sharpe: number | null; annuo: number | null; discesa: number | null;
+  giorni_guadagno: number | null; giorni_n: number | null;
   anni: Record<string, number | null>; chiuso: Chiuso | null; capitale: Capitale;
-  /** la parola della colonna «2025-26» di ELENCO_PROVE.md e la regola di promozione del 17 dicembre */
   parola_2025_26?: string | null; promossa?: boolean;
+}
+interface Promossa { numero: number; nome: string; cosa: string; da_sapere: string | null; dove: string[] }
+interface Posto {
+  posto: string; tipo: string; cosa: string; prove: number[]; capitale: number | null; parti: number | null; fonte: string;
+  nomi: Record<string, string>;
 }
 interface Dati {
   aggiornato: string; aggiornato_elenco: string; fonte: string; capitale_ipotesi: number; fine_2026: string | null;
-  motivi: Motivo[]; spy: Prova; prove: Prova[];
+  spy: Prova; prove: Prova[]; promosse: number[]; promosse_semplici: Promossa[]; dove_sono_i_soldi: Posto[];
 }
 
 const dati = datiGrezzi as unknown as Dati;
-const PRIMA = ['2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024'];
-const DOPO = ['2025', '2026'];
-const ANNI = [...PRIMA, ...DOPO];
-/** la scala delle barre, uguale per tutte le schede: oltre il 35% la barra si ferma e porta una freccia */
-const SCALA = 35;
 const SPY = dati.spy;
+const ANNI = ['2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026'];
+const PER_NUMERO = new Map(dati.prove.map((p) => [Number(p.numero), p]));
+/** per le promosse la tabella usa lo stesso nome semplice delle schede */
+const NOME_SEMPLICE = new Map(dati.promosse_semplici.map((q) => [q.numero, q.nome]));
 
-type Filtro = 'tutte' | 'numeri' | 'non' | 'meglio';
-type Ordine = 'numero' | 'sharpe' | 'valore';
-type Gruppo = 'numeri' | 'non_misurabile' | 'senza_serie' | 'servizio';
-
-/* ------------------------------------------------------------------ formati */
-function num(x: number | null | undefined, cifre = 2, segno = false): string {
-  if (x == null || !Number.isFinite(x)) return '—';
+/* ------------------------------------------------------------------ formati (virgola italiana) */
+const ok = (x: number | null | undefined): x is number => x != null && Number.isFinite(x);
+function num(x: number, cifre = 2, segno = false): string {
   const t = Math.abs(x).toFixed(cifre).replace('.', ',');
   if (x < 0 && Number(t.replace(',', '.')) !== 0) return `−${t}`;
   return segno && x > 0 ? `+${t}` : t;
 }
-const perc = (x: number | null | undefined, cifre = 1) => (x == null || !Number.isFinite(x) ? '—' : `${num(x, cifre, true)}%`);
-const dollari = (x: number | null | undefined) => (x == null || !Number.isFinite(x) ? '—'
-  : `${x < 0 ? '−' : ''}${soldi(Math.abs(Math.round(x)), '$', 0)}`);
+const perc = (x: number, cifre = 1) => `${num(x, cifre, true)}%`;
+const dollari = (x: number) => `${Math.round(x).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.')} $`;
+const rosso = (x: number | null | undefined) => (ok(x) && x < 0 && Math.abs(x) >= 0.005 ? s.neg : undefined);
 const dataIt = (iso: string | null | undefined) => {
   const m = iso ? /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso) : null;
-  return m ? `${Number(m[3])}/${Number(m[2])}/${m[1]}` : iso ?? '—';
+  return m ? `${Number(m[3])}/${Number(m[2])}/${m[1]}` : '';
 };
-const tono = (x: number | null | undefined) => (x == null || !Number.isFinite(x) || x === 0 ? undefined : x > 0 ? s.su : s.giu);
 
-/* ------------------------------------------------------------------ i conti */
-function gruppo(p: Prova): Gruppo {
-  if (p.con_numeri) return 'numeri';
-  if (p.motivi.some((m) => m.lettera === 'F')) return 'non_misurabile';
-  if (p.esito === '—') return 'servizio';
-  return 'senza_serie';
+/* ------------------------------------------------------------------ esito, motivo, 2025-26 */
+type Esito = 'promossa' | 'bocciata' | 'in corso' | 'non misurabile' | 'di servizio';
+function esitoDi(p: Prova): Esito {
+  if (p.promossa) return 'promossa';
+  if (/in corso/i.test(p.esito)) return 'in corso';
+  if (p.motivi.some((m) => m.lettera === 'F')) return 'non misurabile';
+  if (p.esito.trim() === '—') return 'di servizio';
+  return 'bocciata';
 }
 
-/** I 10.000 $ anno per anno, come `capitale()` dello script: dal primo anno coperto, fermi al primo buco. */
-function percorso(anni: Record<string, number | null>, soloAnni?: string[]): { anno: string; valore: number }[] {
-  const elenco = soloAnni ?? ANNI;
-  const punti: { anno: string; valore: number }[] = [];
-  let valore = dati.capitale_ipotesi;
-  for (const a of elenco) {
-    const v = anni[a];
-    if (v == null) { if (punti.length) break; continue; }
-    if (!punti.length) punti.push({ anno: String(Number(a) - 1), valore });
-    valore *= 1 + v / 100;
-    punti.push({ anno: a, valore });
+const MOTIVO_BREVE: Record<string, string> = {
+  A: 'i costi si mangiano il guadagno',
+  B: 'nessun vantaggio',
+  C: 'rende meno della borsa',
+  D: 'può essere fortuna',
+  E: 'perde in qualche anno',
+  F: 'mancano i dati',
+};
+function motivoBreve(p: Prova): string {
+  const e = esitoDi(p);
+  if (e === 'promossa') return 'batte la borsa prima e dopo';
+  if (e === 'di servizio') return 'misura i costi per le altre';
+  if (e === 'non misurabile') {
+    const dentro = /\(([^)]*)\)/.exec(p.perche)?.[1];
+    return dentro && !/^poi /.test(dentro) ? dentro : MOTIVO_BREVE.F;
   }
-  return punti;
+  const frasi = p.motivi.map((m) => MOTIVO_BREVE[m.lettera]).filter(Boolean);
+  return frasi.join(', ');
+}
+const maiuscola = (t: string) => (t ? t[0].toUpperCase() + t.slice(1) : t);
+
+type Parola = 'meglio' | 'peggio' | 'non aperto';
+function parola2526(p: Prova): Parola | null {
+  const t = (p.parola_2025_26 ?? '').toLowerCase();
+  if (t.startsWith('meglio')) return 'meglio';
+  if (t.startsWith('peggio')) return 'peggio';
+  if (t.startsWith('non aperto') || t.startsWith('non rifatta')) return 'non aperto';
+  return null;
 }
 
-function anniCoperti(p: Prova): string[] {
-  const c = p.capitale;
-  if (!c.dal || !c.al) return [];
-  return ANNI.filter((a) => a >= c.dal! && a <= c.al!);
+/* ------------------------------------------------------------------ pezzi piccoli */
+function Chip({ e }: { e: Esito }) {
+  return <span className={`${s.chip} ${e === 'promossa' ? s.chipVerde : ''}`}>{e}</span>;
 }
 
-/** «A, E (guadagno 2 centesimi)» → «guadagno 2 centesimi»: la parte del perché che non è già detta dalle lettere. */
-function notaPerche(p: Prova): string {
-  const t = p.perche.replace(/^\s*[A-F](\s*,\s*[A-F])*\s*/, '').trim().replace(/^[(;]\s*/, '').replace(/\)\s*$/, '').trim();
-  return t;
-}
-
-const meglioDellaBorsa = (p: Prova) => p.sharpe != null && SPY.sharpe != null && p.sharpe > SPY.sharpe;
-
-/* ------------------------------------------------------------------ la striscia degli anni */
-function Barra({ v, borsa, confronto }: { v: number | null; borsa: number | null; confronto: boolean }) {
-  const h = (x: number) => `${(Math.min(Math.abs(x), SCALA) / SCALA) * 50}%`;
-  return (
-    <div className={s.campo} aria-hidden>
-      <div className={s.zeroLinea} />
-      {v == null ? <div className={s.vuoto} /> : (
-        <div className={`${s.barra} ${v >= 0 ? s.barraSu : s.barraGiu}`}
-          style={{ height: v === 0 ? 1 : `max(2px, ${h(v)})` }} />
-      )}
-      {v != null && Math.abs(v) > SCALA ? (
-        <div className={s.oltre} style={v > 0 ? { top: 0 } : { bottom: 0 }}>{v > 0 ? '▲' : '▼'}</div>
-      ) : null}
-      {confronto && borsa != null ? (
-        <div className={s.segnoBorsa} style={{ top: `calc(${50 - (Math.max(-SCALA, Math.min(SCALA, borsa)) / SCALA) * 50}% - 1px)` }} />
-      ) : null}
-    </div>
-  );
-}
-
-function Striscia({ p, confronto = true }: { p: Prova; confronto?: boolean }) {
-  const [scelto, setScelto] = useState<string | null>(null);
-  const colonna = (a: string) => {
-    const v = p.anni[a] ?? null;
-    const b = SPY.anni[a] ?? null;
-    return (
-      <button key={a} type="button" className={`${s.anno} ${scelto === a ? s.annoSel : ''}`}
-        onClick={() => setScelto((x) => (x === a ? null : a))} aria-pressed={scelto === a}
-        aria-label={`${a}: ${v == null ? 'non coperto' : perc(v)}${confronto ? `, borsa ${perc(b)}` : ''}`}>
-        <Barra v={v} borsa={b} confronto={confronto} />
-        <span className={s.annoNome}>{`’${a.slice(2)}`}</span>
-        <span className={`${s.annoValore} ${tono(v) ?? ''}`}>{v == null ? '·' : num(v, 1, true)}</span>
-        {confronto ? <span className={s.annoBorsa}>{b == null ? '' : num(b, 0, true)}</span> : null}
-      </button>
-    );
-  };
-  const v = scelto ? p.anni[scelto] ?? null : null;
-  const b = scelto ? SPY.anni[scelto] ?? null : null;
-  return (
-    <div className={s.striscia}>
-      <div className={s.strisciaTesta}>
-        <span>Anno per anno, 2016-2024</span>
-        <span className={s.dopoNome}>2025-26: anni chiusi, visti dopo</span>
-      </div>
-      <div className={s.anni}>
-        <div className={`${s.gruppo} ${s.gruppoPrima}`}>{PRIMA.map(colonna)}</div>
-        <div className={`${s.gruppo} ${s.gruppoDopo}`}>{DOPO.map(colonna)}</div>
-      </div>
-      <div className={s.lettura} aria-live="polite">
-        {scelto ? (
-          <>
-            <b>{scelto}{scelto === '2026' && dati.fine_2026 ? ` (fino al ${dataIt(dati.fine_2026)})` : ''}</b>:{' '}
-            <b className={tono(v)}>{v == null ? 'non coperto' : perc(v)}</b>
-            {confronto ? <> · la borsa <b className={tono(b)}>{perc(b)}</b></> : null}
-            {DOPO.includes(scelto) ? <small> · anno chiuso, visto dopo</small> : null}
-          </>
-        ) : (
-          <small>Tocca un anno per il numero{confronto ? '. La lineetta scura è la borsa nello stesso anno.' : '.'}</small>
-        )}
-      </div>
-    </div>
-  );
-}
-
-/* ------------------------------------------------------------------ la crescita dei 10.000 $ */
-function Crescita({ p }: { p: Prova }) {
-  const anni = anniCoperti(p);
-  const mia = percorso(p.anni, anni);
-  const borsa = percorso(SPY.anni, anni);
-  if (mia.length < 2) return <p className={s.vuotoTesto}>Non ci sono abbastanza anni per il grafico.</p>;
-  const L = 340, H = 170, sx = 8, dx = 76, su = 12, giu = 24;
-  const tutti = [...mia, ...borsa].map((x) => x.valore);
-  const min = Math.min(...tutti, dati.capitale_ipotesi), max = Math.max(...tutti, dati.capitale_ipotesi);
-  const pad = (max - min) * 0.08 || 1000;
-  const y0 = min - pad, y1 = max + pad;
-  const x = (i: number) => sx + (i / (mia.length - 1)) * (L - sx - dx);
-  const y = (v: number) => su + (1 - (v - y0) / (y1 - y0)) * (H - su - giu);
-  const linea = (pp: { valore: number }[]) => pp.map((q, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(q.valore).toFixed(1)}`).join(' ');
-  const iChiuso = mia.findIndex((q) => q.anno === '2024');
-  const ultimaMia = mia[mia.length - 1], ultimaBorsa = borsa[Math.min(borsa.length, mia.length) - 1];
-  // le due etichette in fondo non si sovrappongono
-  let yM = y(ultimaMia.valore), yB = ultimaBorsa ? y(ultimaBorsa.valore) : 0;
-  if (ultimaBorsa && Math.abs(yM - yB) < 15) { const m = (yM + yB) / 2; if (yM <= yB) { yM = m - 8; yB = m + 8; } else { yM = m + 8; yB = m - 8; } }
+/** Gli anni coperti, con la borsa sotto: solo quelli che ci sono. */
+function Anni({ p }: { p: Prova }) {
+  const anni = ANNI.filter((a) => ok(p.anni[a]));
+  if (!anni.length) return <p className={s.nota}>Serie anno per anno non salvata.</p>;
   return (
     <div>
-      <h4>Come crescono 10.000 $ dal 1° gennaio {anni[0]}</h4>
-      <svg viewBox={`0 0 ${L} ${H}`} className={s.grafico} role="img"
-        aria-label={`10.000 dollari diventano ${dollari(ultimaMia.valore)} con la prova e ${dollari(ultimaBorsa?.valore)} con la borsa`}>
-        {iChiuso >= 0 && iChiuso < mia.length - 1 ? (
-          <g>
-            <rect x={x(iChiuso)} y={su - 6} width={x(mia.length - 1) - x(iChiuso)} height={H - su - giu + 6}
-              fill="var(--accent-soft)" />
-            <text x={x(mia.length - 1)} y={su + 4} textAnchor="end" fontSize="9.5" fill="var(--accent)" fontWeight="700">chiusi</text>
-          </g>
-        ) : null}
-        <line x1={sx} x2={L - dx} y1={y(dati.capitale_ipotesi)} y2={y(dati.capitale_ipotesi)} stroke="var(--asse)" strokeDasharray="3 3" />
-        <text x={sx} y={y(dati.capitale_ipotesi) + 12} fontSize="9.5" fill="var(--text-faint)">10.000 $</text>
-        <path d={linea(borsa.slice(0, mia.length))} fill="none" stroke="var(--text-faint)" strokeWidth="2" strokeDasharray="5 3" />
-        <path d={linea(mia)} fill="none" stroke="var(--serie-1)" strokeWidth="2.6" strokeLinejoin="round" />
-        {mia.map((q, i) => <circle key={q.anno} cx={x(i)} cy={y(q.valore)} r="2.4" fill="var(--serie-1)" />)}
-        <text x={L - dx + 6} y={yM + 4} fontSize="11.5" fontWeight="800" fill="var(--serie-1)">{dollari(ultimaMia.valore)}</text>
-        {ultimaBorsa ? <text x={L - dx + 6} y={yB + 4} fontSize="11" fontWeight="600" fill="var(--text-dim)">{dollari(ultimaBorsa.valore)}</text> : null}
-        {mia.map((q, i) => (i === 0 || i === mia.length - 1 || (q.anno === '2020' && mia.length - 1 - i >= 3)) ? (
-          <text key={q.anno} x={x(i)} y={H - 8} fontSize="10" fill="var(--text-dim)" textAnchor={i === 0 ? 'start' : i === mia.length - 1 ? 'end' : 'middle'}>
-            {i === 0 ? `inizio ${anni[0]}` : `fine ${q.anno}`}
-          </text>
-        ) : null)}
-      </svg>
-      <div className={s.chiave}>
-        <span><i className={s.chiaveLinea} style={{ borderColor: 'var(--serie-1)' }} /> questa prova</span>
-        <span><i className={s.chiaveLinea} style={{ borderColor: 'var(--text-faint)', borderTopStyle: 'dashed' }} /> la borsa (SPY) negli stessi anni</span>
+      <div className={s.anni}>
+        {anni.map((a) => {
+          const v = p.anni[a] as number;
+          const b = SPY.anni[a];
+          return (
+            <div key={a} className={`${s.anno} ${a >= '2025' ? s.annoDopo : ''}`}>
+              <span className={s.annoNome}>{a}</span>
+              <span className={`${s.annoValore} ${rosso(v) ?? ''}`}>{perc(v)}</span>
+              {ok(b) ? <span className={s.annoBorsa}>borsa {perc(b, 0)}</span> : null}
+            </div>
+          );
+        })}
       </div>
+      <p className={s.nota}>
+        In azzurro gli anni chiusi, visti dopo{dati.fine_2026 ? ` (il 2026 fino al ${dataIt(dati.fine_2026)})` : ''}.
+      </p>
     </div>
   );
 }
 
-/* ------------------------------------------------------------------ una scheda */
-function Etichetta({ p }: { p: Prova }) {
-  const g = gruppo(p);
-  if (p.esito.toLowerCase().startsWith('s') || p.esito.toLowerCase().startsWith('pass')) return <span className={`${s.chip} ${s.chipSi}`}>Passa</span>;
-  if (g === 'non_misurabile') return <span className={`${s.chip} ${s.chipGrigio}`}>Non misurabile</span>;
-  if (g === 'servizio') return <span className={`${s.chip} ${s.chipBlu}`}>Di servizio</span>;
-  return <span className={`${s.chip} ${s.chipNo}`}>Bocciata</span>;
-}
-
-function Motivi({ p }: { p: Prova }) {
-  const nota = notaPerche(p);
-  const frasi = p.motivi.filter((m) => m.frase).map((m) => m.frase);
-  if (!frasi.length && !nota) return null;
+/** I numeri che ci sono, in righe «nome: valore (borsa)». */
+function Numeri({ p, senzaGrandi = false }: { p: Prova; senzaGrandi?: boolean }) {
+  const righe: [string, string, string | undefined, string | null][] = [];
+  if (ok(p.annuo)) righe.push(['Guadagno annuo 2016-2024', perc(p.annuo), rosso(p.annuo), ok(SPY.annuo) ? `borsa ${perc(SPY.annuo)}` : null]);
+  if (ok(p.discesa)) righe.push(['Perdita massima 2016-2024', perc(p.discesa), rosso(p.discesa), ok(SPY.discesa) ? `borsa ${perc(SPY.discesa)}` : null]);
+  if (ok(p.giorni_guadagno)) {
+    righe.push(['Giorni in guadagno', `${num(p.giorni_guadagno, 1)}%`, undefined,
+      ok(p.giorni_n) ? `su ${p.giorni_n.toLocaleString('it-IT')} giorni con posizione` : null]);
+  }
+  const c = p.chiuso;
+  if (!senzaGrandi && c && ok(c.sharpe)) {
+    righe.push(['Sharpe 2025-2026', num(c.sharpe), rosso(c.sharpe), ok(c.spy_sharpe ?? SPY.chiuso?.sharpe) ? `borsa ${num((c.spy_sharpe ?? SPY.chiuso?.sharpe) as number)}` : null]);
+  }
+  if (c && ok(c.annuo)) righe.push(['Guadagno annuo 2025-2026', perc(c.annuo), rosso(c.annuo), null]);
+  if (!senzaGrandi && ok(p.capitale.finale) && p.capitale.dal) {
+    righe.push([`10.000 $ dal ${p.capitale.dal} diventano`, dollari(p.capitale.finale), undefined,
+      ok(SPY.capitale.finale) && p.capitale.dal === '2016' ? `borsa ${dollari(SPY.capitale.finale)}` : null]);
+  }
+  if (!righe.length) return null;
   return (
-    <span className={s.motivo}>
-      {frasi.length ? <b>{frasi.map((f, i) => (i ? f[0].toLowerCase() + f.slice(1) : f)).join('; ')}.</b> : null}
-      {nota ? <> {nota[0].toUpperCase() + nota.slice(1)}.</> : null}
-    </span>
+    <dl className={s.righe}>
+      {righe.map(([nome, valore, classe, borsa]) => (
+        <div key={nome}>
+          <dt>{nome}</dt>
+          <dd><b className={classe}>{valore}</b>{borsa ? <small>{borsa}</small> : null}</dd>
+        </div>
+      ))}
+    </dl>
   );
 }
 
-function Scheda({ p }: { p: Prova }) {
-  const [aperta, setAperta] = useState(false);
-  const g = gruppo(p);
-  const borsaStessiAnni = percorso(SPY.anni, anniCoperti(p)).slice(-1)[0]?.valore ?? null;
+/* ------------------------------------------------------------------ 1. dove sono i soldi */
+function DoveSoldi() {
   return (
-    <article className={s.scheda} aria-label={`prova ${p.numero}`}>
-      <div className={s.testa}>
-        <span className={s.numero}>#{p.numero}</span>
-        <h3 className={s.nome}>{p.nome}</h3>
-        <div className={s.esito}>
-          <Etichetta p={p} />
-          {p.promossa ? <span className={`${s.chip} ${s.chipSi}`}>Promossa al paper</span> : null}
-          <Motivi p={p} />
-        </div>
+    <section className={s.sezione} aria-labelledby="t-soldi">
+      <h2 id="t-soldi" className={s.titoloSezione}>Dove sono i soldi</h2>
+      <div className={s.posti}>
+        {dati.dove_sono_i_soldi.map((d, i) => {
+          // una prova già mostrata in un posto sopra (20, 50, 56 nel demo 2) qui si nomina soltanto
+          const prima = new Set(dati.dove_sono_i_soldi.slice(0, i).flatMap((x) => x.prove));
+          const nuove = d.prove.filter((n) => !prima.has(n));
+          const anche = d.prove.filter((n) => prima.has(n));
+          return (
+          <div key={d.posto} className={s.posto}>
+            <div className={s.postoTesta}>
+              <h3>{d.posto}</h3>
+              <span className={s.postoTipo}>{d.tipo === 'paper' ? 'nessun soldo' : 'soldi finti del demo'}</span>
+            </div>
+            <p className={s.postoCosa}>{d.cosa}</p>
+            <div className={s.postoProve}>
+              {nuove.map((n) => (
+                <span key={n} className={`${s.provaChip} ${dati.promosse.includes(n) ? s.provaChipVerde : ''}`}>
+                  <b>{n}</b> {d.nomi[String(n)]}
+                </span>
+              ))}
+              {anche.length ? <span className={s.anche}>e anche {anche.join(', ')}</span> : null}
+            </div>
+          </div>
+          );
+        })}
       </div>
+    </section>
+  );
+}
 
-      {g === 'numeri' ? (
-        <>
-          <dl className={s.numeri}>
-            <div>
-              <dt>Sharpe oltre i contanti</dt>
-              <dd className={meglioDellaBorsa(p) ? s.su : undefined}>{num(p.sharpe)}<small>borsa {num(SPY.sharpe)}</small></dd>
-            </div>
-            <div><dt>Guadagno annuo</dt><dd className={tono(p.annuo)}>{perc(p.annuo)}<small>borsa {perc(SPY.annuo)}</small></dd></div>
-            <div><dt>Perdita massima</dt><dd className={tono(p.discesa)}>{perc(p.discesa)}<small>borsa {perc(SPY.discesa)}</small></dd></div>
-            <div>
-              <dt>10.000 $ diventano</dt>
-              <dd>{dollari(p.capitale.finale)}
-                <small className={tono(p.capitale.profitto)}>
-                  {p.capitale.profitto == null ? '' : `${p.capitale.profitto > 0 ? '+' : ''}${dollari(p.capitale.profitto)}`}
-                  {p.capitale.dal ? ` · ${p.capitale.dal}-${p.capitale.al}` : ''}
-                </small>
-              </dd>
-            </div>
-          </dl>
-          <Striscia p={p} />
-          <button type="button" className={s.apri} onClick={() => setAperta((a) => !a)} aria-expanded={aperta}>
-            {aperta ? 'Chiudi ▴' : 'Crescita e dettagli ▾'}
-          </button>
-          {aperta ? (
-            <div className={s.aperta}>
-              <Crescita p={p} />
-              <div className={s.dettagli}>
-                <div>Negli stessi anni la borsa porta 10.000 $ a <b>{dollari(borsaStessiAnni)}</b>.</div>
-                {p.versione ? <div><b>Versione</b>: {p.versione}{p.riga_tabella && p.riga_tabella !== String(p.numero) ? ` (riga ${p.riga_tabella})` : ''}</div> : null}
-                {p.giorni_guadagno != null ? (
-                  <div><b>Giorni in guadagno</b>: {num(p.giorni_guadagno, 1)}%{p.giorni_n != null ? ` su ${p.giorni_n.toLocaleString('it-IT')} giorni con una posizione` : ''}</div>
-                ) : null}
-                {p.giorni_nota ? <div><b>Giorni</b>: {p.giorni_nota}</div> : null}
-                {p.chiuso ? (
-                  <div>
-                    <b>2025-2026, il periodo chiuso</b> (fino al {dataIt(p.chiuso.fine ?? dati.fine_2026)}): Sharpe {p.chiuso.nota ?? num(p.chiuso.sharpe)} (borsa {num(p.chiuso.spy_sharpe ?? SPY.chiuso?.sharpe)})
-                    {p.parola_2025_26 ? <> · <b>{p.parola_2025_26}</b></> : null}
-                    {p.chiuso.annuo != null ? <> · annuo {perc(p.chiuso.annuo)}</> : null}
-                    {p.chiuso.discesa != null ? <> · perdita massima {perc(p.chiuso.discesa)}</> : null}
-                    {p.chiuso.giorni_guadagno != null ? <> · giorni in guadagno {num(p.chiuso.giorni_guadagno, 1)}%</> : null}
-                    <br />Versione: {p.chiuso.versione}<br /><small>Fonte: {p.chiuso.file}</small>
-                  </div>
-                ) : <div><b>2025-2026</b>: {p.parola_2025_26 ? `${p.parola_2025_26} (vedi ELENCO_PROVE.md).` : 'il periodo chiuso non è ancora stato aperto per questa prova.'}</div>}
-              </div>
-            </div>
-          ) : null}
-        </>
-      ) : (
-        <p className={s.vuotoTesto}>
-          {g === 'non_misurabile' ? 'Nessun numero: i dati per misurarla non c’erano.'
-            : g === 'servizio' ? 'Non è una strategia: è una misura che serve alle altre prove.'
-              : 'Bocciata senza una serie di numeri salvata per la pagina.'}
-        </p>
-      )}
+/* ------------------------------------------------------------------ 2. le promosse */
+function SchedaPromossa({ q }: { q: Promossa }) {
+  const [aperta, setAperta] = useState(false);
+  const p = PER_NUMERO.get(q.numero);
+  if (!p) return null;
+  const chiusoSpy = p.chiuso?.spy_sharpe ?? SPY.chiuso?.sharpe;
+  return (
+    <article className={s.promossa}>
+      <div className={s.promossaTesta}>
+        <span className={s.numero}>{q.numero}</span>
+        <h3>{q.nome}</h3>
+      </div>
+      {q.cosa ? <p className={s.cosa}>{q.cosa}</p> : null}
+      <dl className={s.grandi}>
+        {ok(p.sharpe) ? (
+          <div><dt>Sharpe 2016-2024</dt><dd className={rosso(p.sharpe)}>{num(p.sharpe)}</dd>{ok(SPY.sharpe) ? <small>borsa {num(SPY.sharpe)}</small> : null}</div>
+        ) : null}
+        {p.chiuso && ok(p.chiuso.sharpe) ? (
+          <div><dt>Sharpe 2025-2026</dt><dd className={rosso(p.chiuso.sharpe)}>{num(p.chiuso.sharpe)}</dd>{ok(chiusoSpy) ? <small>borsa {num(chiusoSpy)}</small> : null}</div>
+        ) : null}
+        {ok(p.capitale.finale) ? (
+          <div><dt>10.000 $ diventano</dt><dd>{dollari(p.capitale.finale)}</dd>{ok(SPY.capitale.finale) ? <small>borsa {dollari(SPY.capitale.finale)}</small> : null}</div>
+        ) : null}
+      </dl>
+      <div className={s.dove}>
+        {q.dove.map((d) => <span key={d} className={s.chip}>{d}</span>)}
+      </div>
+      {q.da_sapere ? <p className={s.daSapere}><b>Da sapere:</b> {q.da_sapere}</p> : null}
+      <button type="button" className={s.apri} onClick={() => setAperta((a) => !a)} aria-expanded={aperta}>
+        {aperta ? 'Chiudi' : 'Dettagli'} <span aria-hidden>{aperta ? '▴' : '▾'}</span>
+      </button>
+      {aperta ? (
+        <div className={s.aperta}>
+          <Anni p={p} />
+          <Numeri p={p} senzaGrandi />
+        </div>
+      ) : null}
     </article>
   );
 }
 
-/* ------------------------------------------------------------------ la pagina */
-export default function Strategie() {
+/* ------------------------------------------------------------------ 3. tutte le prove */
+type Filtro = 'tutte' | 'promosse' | 'bocciate';
+type Ordine = 'numero' | 'sharpe';
+
+function Riga({ p, aperta, tocca }: { p: Prova; aperta: boolean; tocca: () => void }) {
+  const e = esitoDi(p);
+  const parola = parola2526(p);
+  const motivo = motivoBreve(p);
+  return (
+    <li className={`${s.riga} ${aperta ? s.rigaAperta : ''}`}>
+      <button type="button" className={s.rigaTasto} onClick={tocca} aria-expanded={aperta}>
+        <span className={s.cNum}>{p.numero}</span>
+        <span className={s.cNome}>{NOME_SEMPLICE.get(Number(p.numero)) ?? p.nome}</span>
+        <span className={s.cEsito}><Chip e={e} /></span>
+        <span className={s.secondo}>
+          <span className={s.cMotivo}>{maiuscola(motivo)}</span>
+          <span className={s.cSharpe}>
+            {ok(p.sharpe) ? <><i className={s.soloTelefono}>Sharpe </i><b className={rosso(p.sharpe)}>{num(p.sharpe)}</b></> : null}
+          </span>
+          <span className={`${s.cDopo} ${parola === 'meglio' ? s.meglio : ''}`}>
+            {parola ? <><i className={s.soloTelefono}>2025-26 </i>{parola}</> : null}
+          </span>
+        </span>
+      </button>
+      {aperta ? (
+        <div className={s.rigaDettaglio}>
+          {p.perche ? <p className={s.perche}><b>Perché:</b> {maiuscola(p.motivi.map((m) => m.frase.toLowerCase()).filter(Boolean).join('; ') || p.perche)}
+            {/\(([^)]*)\)/.test(p.perche) ? ` (${/\(([^)]*)\)/.exec(p.perche)![1]})` : ''}.</p> : null}
+          <Anni p={p} />
+          <Numeri p={p} />
+          {p.versione ? <p className={s.nota}>Versione misurata: {p.versione}</p> : null}
+        </div>
+      ) : null}
+    </li>
+  );
+}
+
+function TutteLeProve() {
   const [filtro, setFiltro] = useState<Filtro>('tutte');
   const [ordine, setOrdine] = useState<Ordine>('numero');
+  const [aperta, setAperta] = useState<string | null>(null);
 
-  const conti = useMemo(() => {
-    const c = { numeri: 0, non_misurabile: 0, senza_serie: 0, servizio: 0, meglio: 0, passano: 0 };
-    for (const p of dati.prove) {
-      c[gruppo(p)] += 1;
-      if (meglioDellaBorsa(p)) c.meglio += 1;
-      if (/^(s[iì]|pass)/i.test(p.esito)) c.passano += 1;
-    }
-    return c;
-  }, []);
+  const conti = useMemo(() => ({
+    tutte: dati.prove.length,
+    promosse: dati.prove.filter((p) => esitoDi(p) === 'promossa').length,
+    bocciate: dati.prove.filter((p) => esitoDi(p) === 'bocciata').length,
+  }), []);
 
   const prove = useMemo(() => {
-    const scelte = dati.prove.filter((p) => (
-      filtro === 'tutte' ? true : filtro === 'numeri' ? gruppo(p) === 'numeri'
-        : filtro === 'non' ? gruppo(p) === 'non_misurabile' : meglioDellaBorsa(p)
-    ));
-    const chiave = (p: Prova) => (ordine === 'sharpe' ? p.sharpe : ordine === 'valore' ? p.capitale.finale : null);
+    const scelte = dati.prove.filter((p) => (filtro === 'tutte' ? true
+      : filtro === 'promosse' ? esitoDi(p) === 'promossa' : esitoDi(p) === 'bocciata'));
     if (ordine === 'numero') return scelte;
     return [...scelte].sort((a, b) => {
-      const ka = chiave(a), kb = chiave(b);
-      if (ka == null && kb == null) return Number(a.numero) - Number(b.numero);
-      if (ka == null) return 1;
-      if (kb == null) return -1;
-      return kb - ka;
+      if (!ok(a.sharpe) && !ok(b.sharpe)) return Number(a.numero) - Number(b.numero);
+      if (!ok(a.sharpe)) return 1;
+      if (!ok(b.sharpe)) return -1;
+      return b.sharpe - a.sharpe;
     });
   }, [filtro, ordine]);
 
@@ -343,87 +297,71 @@ export default function Strategie() {
   );
 
   return (
+    <section className={s.sezione} aria-labelledby="t-tutte">
+      <h2 id="t-tutte" className={s.titoloSezione}>Tutte le prove <span className={s.quante}>{dati.prove.length}</span></h2>
+      <div className={s.comandi}>
+        <div className={s.gruppoPill} role="group" aria-label="quali prove">
+          {pill(filtro, setFiltro, 'tutte', `Tutte ${conti.tutte}`)}
+          {pill(filtro, setFiltro, 'promosse', `Promosse ${conti.promosse}`)}
+          {pill(filtro, setFiltro, 'bocciate', `Bocciate ${conti.bocciate}`)}
+        </div>
+        <div className={s.gruppoPill} role="group" aria-label="ordine">
+          <span className={s.pillNome}>Ordina per</span>
+          {pill(ordine, setOrdine, 'numero', 'numero')}
+          {pill(ordine, setOrdine, 'sharpe', 'Sharpe')}
+        </div>
+      </div>
+      <div className={s.tabella}>
+        <div className={s.intestazione} aria-hidden>
+          <span className={s.cNum}>#</span>
+          <span className={s.cNome}>Cosa provava</span>
+          <span className={s.cEsito}>Esito</span>
+          <span className={s.cMotivo}>Perché</span>
+          <span className={s.cSharpe}>Sharpe 2016-24</span>
+          <span className={s.cDopo}>2025-26</span>
+        </div>
+        <ul className={s.lista}>
+          {prove.map((p) => (
+            <Riga key={String(p.numero)} p={p} aperta={aperta === String(p.numero)}
+              tocca={() => setAperta((x) => (x === String(p.numero) ? null : String(p.numero)))} />
+          ))}
+        </ul>
+        {prove.length === 0 ? <p className={s.nota}>Nessuna prova con questo filtro.</p> : null}
+      </div>
+    </section>
+  );
+}
+
+/* ------------------------------------------------------------------ la pagina */
+export default function Strategie() {
+  return (
     <div className={s.guscio}>
       <div className={s.pagina}>
         <header>
-          <h2 className={s.titolo}>Le prove sulle azioni americane</h2>
+          <h1 className={s.titolo}>Strategie sulle azioni</h1>
           <p className={s.sotto}>
-            Per passare, una strategia deve guadagnare ogni anno, avere una probabilità di almeno 0,80 che non sia fortuna e battere la
-            borsa con probabilità di almeno 0,80, prima sul 2016-2024 e poi sugli anni chiusi 2025-2026.
+            Promossa = più forte della borsa sia nel 2016-2024 sia negli anni chiusi 2025-2026, e in guadagno in tutti e due.
           </p>
         </header>
 
-        <section className={s.sintesi} aria-label="sintesi">
-          <div className={s.sintesiDentro}>
-            <div className={s.conti}>
-              <div className={s.conto}><div className={s.contoNum}>{dati.prove.length}</div><div className={s.contoNome}>prove fatte</div></div>
-              <div className={s.conto}><div className={`${s.contoNum} ${conti.passano ? s.su : s.zero}`}>{conti.passano}</div><div className={s.contoNome}>passano l&apos;esame</div></div>
-              <div className={s.conto}><div className={s.contoNum}>{conti.numeri}</div><div className={s.contoNome}>con i numeri</div></div>
-              <div className={s.conto}>
-                <div className={s.contoNum}>{conti.non_misurabile}</div>
-                <div className={s.contoNome}>non misurabili (altre {conti.senza_serie + conti.servizio} senza numeri salvati)</div>
-              </div>
-            </div>
-            <div className={s.borsa}>
-              <div className={s.borsaTesta}>
-                <h3>Il riferimento: la borsa tenuta (SPY)</h3>
-                <span className={s.borsaValore}>
-                  10.000 $ dal 2016 diventano <b>{dollari(SPY.capitale.finale)}</b>{' '}
-                  <span className={tono(SPY.capitale.profitto)}>(+{dollari(SPY.capitale.profitto)})</span>
-                </span>
-              </div>
-              <dl className={s.numeri}>
-                <div><dt>Sharpe oltre i contanti</dt><dd>{num(SPY.sharpe)}<small>2025-26: {num(SPY.chiuso?.sharpe)}</small></dd></div>
-                <div><dt>Guadagno annuo</dt><dd className={tono(SPY.annuo)}>{perc(SPY.annuo)}<small>2016-2024</small></dd></div>
-                <div><dt>Perdita massima</dt><dd className={tono(SPY.discesa)}>{perc(SPY.discesa)}<small>2016-2024</small></dd></div>
-                <div><dt>Prove con Sharpe più alto</dt><dd>{conti.meglio}<small>su {conti.numeri} con i numeri</small></dd></div>
-              </dl>
-              <Striscia p={SPY} confronto={false} />
-            </div>
+        <DoveSoldi />
+
+        <section className={s.sezione} aria-labelledby="t-promosse">
+          <h2 id="t-promosse" className={s.titoloSezione}>Le promosse <span className={s.quante}>{dati.promosse_semplici.length}</span></h2>
+          <div className={s.promosse}>
+            {dati.promosse_semplici.map((q) => <SchedaPromossa key={q.numero} q={q} />)}
           </div>
+          <p className={s.nota}>
+            Sharpe = quanto guadagna per ogni unità di rischio, oltre gli interessi dei contanti: più alto è meglio. «10.000 $ diventano» è
+            un calcolo dal 1° gennaio 2016 al {dataIt(dati.fine_2026) || 'giorno più recente'}, non un conto vero.
+          </p>
         </section>
 
-        <div className={s.comandi}>
-          <div className={s.riga} role="group" aria-label="quali prove">
-            <span className={s.rigaNome}>Mostra</span>
-            {pill(filtro, setFiltro, 'tutte', `Tutte ${dati.prove.length}`)}
-            {pill(filtro, setFiltro, 'numeri', `Con numeri ${conti.numeri}`)}
-            {pill(filtro, setFiltro, 'non', `Non misurabili ${conti.non_misurabile}`)}
-            {pill(filtro, setFiltro, 'meglio', `Meglio della borsa ${conti.meglio}`)}
-            <Info etichetta="meglio della borsa">
-              «Meglio della borsa» = Sharpe oltre i contanti sul 2016-2024 più alto di quello della borsa tenuta ({num(SPY.sharpe)}). Non
-              basta per passare: serve anche ogni anno positivo e la probabilità di almeno 0,80.
-            </Info>
-          </div>
-          <div className={s.riga} role="group" aria-label="ordine">
-            <span className={s.rigaNome}>Ordina</span>
-            {pill(ordine, setOrdine, 'numero', 'Per numero')}
-            {pill(ordine, setOrdine, 'sharpe', 'Per Sharpe')}
-            {pill(ordine, setOrdine, 'valore', 'Per valore finale')}
-          </div>
-        </div>
+        <TutteLeProve />
 
-        <div className={s.lista}>
-          {prove.map((p) => <Scheda key={String(p.numero)} p={p} />)}
-        </div>
-        {prove.length === 0 ? <p className={s.vuotoTesto}>Nessuna prova con questo filtro.</p> : null}
-
-        <section className={s.legenda} aria-label="legenda">
-          <h3>Come leggere le schede</h3>
-          <div><b>Sharpe oltre i contanti</b>: quanto guadagna per ogni unità di rischio, oltre gli interessi dei soldi fermi (2016-2024).
-            Più alto è meglio; la borsa tenuta fa {num(SPY.sharpe)}.</div>
-          <div><b>Guadagno annuo</b>: quanto è cresciuto il conto in media ogni anno. <b>Perdita massima</b>: il calo più grande dal punto più alto.</div>
-          <div><b>La striscia degli anni</b>: una barra per anno, verde se l&apos;anno chiude in guadagno, arancione se in perdita, grigia
-            se l&apos;anno non è coperto; la lineetta scura è la borsa nello stesso anno; la freccia vuol dire oltre il {SCALA}%. Il 2025 e il
-            2026 sono a parte, in azzurro: sono gli <b>anni chiusi, visti dopo</b>, aperti una prova alla volta; il 2026 arriva fino
-            al {dataIt(dati.fine_2026)}.</div>
-          <div><b>I motivi</b>: {dati.motivi.map((m) => m.frase).join('; ')}.</div>
-          <div className={s.ipotesi}><b>I 10.000 $ sono un&apos;ipotesi di calcolo, non un conto vero</b>: messi il 1° gennaio del primo anno
-            coperto dalla prova (al più presto il 2016) e fatti crescere con i guadagni anno per anno che ci sono.</div>
-          <div>Per ogni prova c&apos;è la versione con lo Sharpe più alto sul 2016-2024: la più favorevole, quindi i numeri sono più belli del vero.</div>
-          <p style={{ margin: '4px 0 0' }}><small>Fonte: {dati.fonte} (elenco aggiornato al {dati.aggiornato_elenco}; dati scritti il {dati.aggiornato} da
-            stock/strategie_dashboard.py).</small></p>
-        </section>
+        <p className={s.fonte}>
+          Fonte: {dati.fonte} (elenco al {dati.aggiornato_elenco}); scritto il {dataIt(dati.aggiornato)} da stock/strategie_dashboard.py.
+        </p>
       </div>
     </div>
   );

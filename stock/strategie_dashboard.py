@@ -24,7 +24,50 @@ USCITA = RADICE.parent / "dashboard" / "app" / "components" / "stock" / "strateg
 
 ANNI_TABELLA = [str(a) for a in range(2016, 2025)]
 CAPITALE = 10_000.0
-ULTIMA_PROVA = 85
+ULTIMA_PROVA = 97
+
+# Dove sono i soldi oggi. Costanti scritte a mano, con la fonte: cambiano solo con una decisione del proprietario. Il 18 dicembre 2026 il
+# proprietario: «fai in modo che ognuno usi 10k al massimo e se serve 13, 88 e 96 rimettili nella demo» (la 13 resta solo nel paper).
+DOVE_SONO_I_SOLDI = [
+    {"posto": "Conto demo 1 (Alpaca)", "tipo": "demo",
+     "cosa": "La regola sul VIX con al massimo 10.000 $: nello SPY oppure fuori (il nuovo tetto è in installazione).",
+     "prove": [34], "capitale": 10_000, "parti": 1,
+     "fonte": "stock/STATO.md, «La regola sul VIX sul conto demo» (13 dicembre 2026); tetto di 10.000 $ del 18 dicembre 2026"},
+    {"posto": "Conto demo 2 (Alpaca)", "tipo": "demo",
+     "cosa": "Cinque parti da 10.000 $, una per prova; il resto del conto resta in contanti.",
+     "prove": [20, 50, 56, 88, 96], "capitale": 50_000, "parti": 5,
+     "fonte": "stock/demo2/README.md e stock/STATO.md (17 dicembre 2026); cinque parti da 10.000 $ dal 18 dicembre 2026"},
+    {"posto": "Paper a tavolino", "tipo": "paper",
+     "cosa": "Solo calcoli, nessun soldo: si seguono giorno per giorno.",
+     "prove": [13, 35, 60, 61, 20, 50, 56, 88, 96], "capitale": None, "parti": None,
+     "fonte": "stock/paper/README.md"},
+]
+
+# Le promosse in parole semplici (fonte: sezione «Promosse al paper» di ELENCO_PROVE.md e la tabella delle linee di stock/paper/README.md).
+PROMOSSE_SEMPLICI = {
+    13: ("La notte fra azioni",
+         "Ogni sera 50 azioni comprate e 50 vendute in pari all'asta di chiusura, chiuse all'apertura del giorno dopo."),
+    20: ("Le feste di borsa",
+         "Tiene lo SPY dai 5 giorni di borsa prima di una festa ai 5 dopo; contanti il resto del tempo."),
+    50: ("La paura a breve (VIX a 9 giorni)",
+         "Tiene lo SPY, ma esce quando il VIX a 9 giorni supera il VIX normale."),
+    56: ("L'incertezza dai giornali",
+         "Ogni venerdì esce dallo SPY per una settimana se l'incertezza nei giornali è salita molto in 4 settimane."),
+    88: ("Titoli di Stato a fine mese",
+         "Tiene i titoli di Stato a 7-10 anni (IEF) negli ultimi 3 giorni di borsa del mese; contanti il resto."),
+    96: ("Fuori quando la borsa è agitata",
+         "Tiene lo SPY, ma passa ai contanti quando la volatilità dello SPY supera la sua soglia."),
+}
+# «Da sapere»: il primo avviso di ogni voce in «Da guardare prima di fidarsi» (ELENCO_PROVE.md), riscritto senza sigle. Per la 13 il primo
+# punto è una correzione del revisore, non un avviso: si prende quello sugli anni negativi.
+DA_SAPERE = {
+    13: "Tolti gli interessi dei contanti, il 2019 e il 2023 sono negativi; i costi sono quelli misurati fino al 2024.",
+    20: "Passa solo con la lettura giusta dei giorni fuori; quella vecchia gonfiava i numeri.",
+    50: "Batte la borsa di un soffio nel 2016-2024 (0,742 contro 0,734); il 2026 è solo +0,4%.",
+    56: "Batte la borsa di un soffio nel 2016-2024 (0,74 contro 0,73); nel 2022 −17%.",
+    88: "Rende poco (+4,4% l'anno) e nel 2025-2026 è stata in posizione solo 69 giorni: risultato fragile.",
+    96: "Nel 2022 −19,3%; fa quasi come la regola sul VIX e la 56: aggiunge poco.",
+}
 
 
 def numero_it(testo: str) -> float | None:
@@ -249,6 +292,15 @@ def main() -> None:
                  "fine": spy_chiuso.get("fine"), "file": "(dai file chiuso_2025_2026.csv)"}
     spy = voce("SPY", "La borsa tenuta (SPY, l'indice S&P 500)", "confronto", "", [], motivi, spy_num, spy_c)
 
+    nomi = {p["numero"]: p["nome"] for p in prove}
+    promosse_semplici = [
+        {"numero": n, "nome": PROMOSSE_SEMPLICI.get(n, (nomi.get(n, ""), ""))[0],
+         "cosa": PROMOSSE_SEMPLICI.get(n, ("", ""))[1], "da_sapere": DA_SAPERE.get(n),
+         "dove": [d["tipo"] if d["tipo"] == "paper" else "demo 2" for d in DOVE_SONO_I_SOLDI if n in d["prove"]]}
+        for n in promosse
+    ]
+    dove = [dict(d, nomi={str(n): PROMOSSE_SEMPLICI.get(n, (nomi.get(n, ""),))[0] for n in d["prove"]}) for d in DOVE_SONO_I_SOLDI]
+
     fine_2026 = next((c["fine"] for c in chiusi.values() if c.get("fine")), None) or (spy_chiuso or {}).get("fine")
     dati = {
         "aggiornato": date.today().isoformat(),
@@ -258,6 +310,8 @@ def main() -> None:
         "fine_2026": fine_2026,
         "motivi": [{"lettera": k, "frase": v} for k, v in sorted(motivi.items())],
         "promosse": promosse,
+        "promosse_semplici": promosse_semplici,
+        "dove_sono_i_soldi": dove,
         "spy": spy,
         "prove": prove,
     }
