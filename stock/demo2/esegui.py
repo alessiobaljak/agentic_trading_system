@@ -20,8 +20,10 @@ import hashlib
 import json
 import math
 import sys
+import re
 import time
 from datetime import date, datetime, timedelta
+from decimal import ROUND_DOWN, Decimal, InvalidOperation
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -45,6 +47,9 @@ CAPITALE_PARTE = 10_000.0                               # parte fissa di ogni st
 MINUTI_MIN, MINUTI_MAX = 5, 30                          # si ordina solo se mancano fra 5 e 30 minuti alla chiusura
 TETTO_ORDINE = 1.10                                     # valore di un ordine <= 110% del valore del conto
 MARGINE_CONTANTE = 0.995                                # si compra fino al 99,5% del contante (lo scarto di prezzo di un ordine a mercato)
+PASSO = Decimal("0.0001")                               # quote frazionarie (18/12: «Frazioni di quota»): acquisti e vendite parziali per difetto a 4 decimali
+QUANTITA = re.compile(r"[0-9]+(\.[0-9]{1,9})?")         # Alpaca: quantita' frazionaria come testo, al massimo 9 decimali
+MINIMO_ORDINE_USD = 1.0                                 # differenza sotto 1 $ (resti degli arrotondamenti): nessun ordine, tranne la vendita di tutto
 ATTESA_ESECUZIONE_S = 60
 PASSO_ATTESA_S = 2
 TIMEOUT_S = 30
@@ -61,6 +66,11 @@ V88 = A.V88["88-IEF-fine-mese"]
 V96 = A.V96["96-volatilità"]
 PARTENZA = A.INIZIO_NUOVE                               # 18/12/2026: prima chiusura con un ordine possibile (come il paper)
 NON_BLOCCANTI = {"IEF"}                                 # i prezzi dell'IEF di Yahoo servono solo per la misura nel giornale
+# Le fonti di ogni strategia (revisione del 18/12, Medio 2): una fonte giu' ferma SOLO le strategie che la usano; le altre vanno avanti.
+# La 20 usa solo il calendario (lo SPY di Yahoo se c'e', altrimenti il calendario pubblicato: `calendario`), come la 50 e la 56.
+FONTI = {"20-vigilia": (), "50-VIX9D": ("VIX9D", "VIX"), "56-incertezza": ("EPU", "VIX_Y"), "88-IEF-fine-mese": ("SPY",),
+         "96-volatilità": ("SPY",)}
+assert set(FONTI) == set(STRATEGIE)
 
 QUI = Path(__file__).parent
 F_STATO = QUI / "stato.json"
@@ -85,6 +95,24 @@ def controlla_simbolo(simbolo: str) -> str:
 
 class Rifiuto(RuntimeError):
     """Un controllo di sicurezza ha detto no."""
+
+
+def quantita_valida(q) -> bool:
+    """Testo «123» o «123.456789012» (al massimo 9 decimali), maggiore di zero."""
+    return isinstance(q, str) and QUANTITA.fullmatch(q) is not None and Decimal(q) > 0
+
+
+def per_difetto(x: float) -> Decimal:
+    """x per difetto a 4 decimali (zero se x <= 0); 1e-9 di tolleranza per i resti dei float (20 calcolato come 19,999999999999996)."""
+    if not (x > 0) or not math.isfinite(x):
+        return Decimal(0)
+    return Decimal(repr(float(x) + 1e-9)).quantize(PASSO, rounding=ROUND_DOWN)
+
+
+def testo_quantita(d) -> str:
+    """Quantita' come testo senza esponente e senza zeri in coda («40», «13.9104»)."""
+    s = format(Decimal(str(d)).normalize(), "f")
+    return "0" if s in ("-0", "") else s
 
 
 # ------------------------------------------------------------------ Alpaca (solo il demo)
@@ -134,12 +162,13 @@ class Alpaca:
         ora = j["trade"].get("t")
         return float(j["trade"]["p"]), (pd.Timestamp(ora) if ora else None)
 
-    def ordina(self, simbolo: str, quantita: int, lato: str, id_cliente: str) -> dict:
-        """L'UNICO ordine che questo modulo sa mandare: SPY o IEF, a mercato, valido per il giorno («day», mai «cls»), quantita' intera."""
+    def ordina(self, simbolo: str, quantita: str, lato: str, id_cliente: str) -> dict:
+        """L'UNICO ordine che questo modulo sa mandare: SPY o IEF, a mercato, valido per il giorno («day», mai «cls»: le frazioni Alpaca le
+        accetta solo a mercato «day» in orario di borsa), quantita' frazionaria come testo, positiva, al massimo 9 decimali."""
         controlla_simbolo(simbolo)
-        if lato not in ("buy", "sell") or not (isinstance(quantita, int) and quantita > 0):
+        if lato not in ("buy", "sell") or not quantita_valida(quantita):
             raise Rifiuto("ordine non previsto")
-        corpo = {"symbol": simbolo, "qty": str(quantita), "side": lato, "type": "market", "time_in_force": "day", "client_order_id": id_cliente}
+        corpo = {"symbol": simbolo, "qty": quantita, "side": lato, "type": "market", "time_in_force": "day", "client_order_id": id_cliente}
         url = controlla_url(self.base + "/v2/orders")
         return self._risposta(self.http.post(url, json=corpo, timeout=TIMEOUT_S, allow_redirects=False), "ordine")
 
@@ -190,15 +219,19 @@ def calendario(dati: dict, g: pd.Timestamp, adesso: datetime) -> tuple[pd.Dateti
 # ------------------------------------------------------------------ quota di ogni strategia alla chiusura di `g`
 def quota_20(cal: pd.DatetimeIndex, g: pd.Timestamp) -> tuple[float, str]:
     """Finestre di A.linea_20 (P20.calendari, eventi_fondi, simula_gambe): SPY tenuto dalla chiusura dell'entrata alla chiusura dell'uscita.
-    Alla chiusura di `g` la quota e' 1 se una finestra ha entrata <= g < uscita. Le finestre dipendono solo dalle date (prezzi tutti a 1)."""
+    Alla chiusura di `g` la quota e' 1 se una finestra ha entrata <= g < uscita. Le finestre dipendono solo dalle date (prezzi tutti a 1) e si
+    contano, come nel paper, su un calendario che parte dal 2/11/2026 (A.CALENDARIO_20): la finestra di Natale, cominciata il 17/12 prima
+    della partenza, entra alla prima chiusura possibile (18/12) ed esce il 4/1/2027 come la regola; Capodanno si salta (revisione 18/12, Alto 1)."""
     if A.FINE_FESTIVI - g.date() < timedelta(days=45):
         raise Rifiuto("20: il calendario delle feste (FESTIVI del paper) finisce fra meno di 45 giorni: va allungato")
     uni = pd.Series(1.0, index=cal)
-    _, fin = A.linea_20(uni, V20, A.INIZIO_NUOVE, A.futuri(cal[-1]))
+    righe, fin = A.linea_20(uni, V20, A.INIZIO_NUOVE, A.futuri(cal[-1]))
+    spostate = dict((x, e0) for e0, x in righe.attrs.get("spostate", []))
     dentro = [(e, x) for e, x in fin if e <= g < x]
     if dentro:
         e, x = dentro[0]
-        return 1.0, f"20: dentro la finestra {e.date()} -> {x.date()}"
+        extra = f" (la regola entrava il {spostate[x].date()}, prima della partenza: entrata alla prima chiusura possibile)" if x in spostate else ""
+        return 1.0, f"20: dentro la finestra {e.date()} -> {x.date()}{extra}"
     dopo = [(e, x) for e, x in fin if e > g]
     return 0.0, "20: fuori" + (f"; prossima finestra {dopo[0][0].date()} -> {dopo[0][1].date()}" if dopo else "")
 
@@ -320,22 +353,34 @@ def quota_96(spy: pd.DataFrame, g: pd.Timestamp, adesso: datetime) -> tuple[floa
     return w, f"96: peso {w:.0f} (decisione del {cal[dec[-1]].date()}: volatilità {vol:.4f}, soglia {soglia:.4f}, stati {seg[dec[-1]]})"
 
 
-def quote_strategie(dati: dict, g: pd.Timestamp, adesso: datetime, stato: dict) -> tuple[dict, list, dict, list]:
-    """Peso (0 o 1) del suo simbolo per ognuna alla chiusura di `g`. Ritorna (pesi, note, decisioni nuove della 56, errori veri).
-    Errore vero = una fonte non arrivata, un calcolo fallito, la 50 senza il segnale del giorno prima: quel giorno NESSUN ordine (decisione
-    della sessione principale, 17/12). L'attesa normale del dato FRED della 56 NON e' un errore: la 56 tiene il peso di prima, le altre vanno."""
+def quote_strategie(dati: dict, g: pd.Timestamp, adesso: datetime, stato: dict) -> tuple[dict, list, dict, list, dict]:
+    """Peso (0 o 1) del suo simbolo per ognuna alla chiusura di `g`. Ritorna (pesi, note, decisioni nuove della 56, errori di tutto il giro,
+    strategie ferme {strategia: motivi}). Una fonte non arrivata (FONTI), un calcolo fallito o la 50 senza il segnale del giorno prima fermano
+    SOLO quella strategia (revisione del 18/12, Medio 2): tiene le sue quote e oggi non ordina; le altre vanno avanti. Una fonte che nessuna
+    strategia dichiara ferma tutto il giro. L'attesa normale del dato FRED della 56 non ferma nemmeno la 56: tiene il peso di prima."""
     prima = stato.get("pesi", {})
     err = dati.get("errori", {})
-    errori = [f"fonte {k} non arrivata: {v}" for k, v in err.items() if k not in NON_BLOCCANTI]
+    errori, ferme = [], {}
     note = [f"fonte {k} non arrivata (serve solo alla misura del giornale): {v}" for k, v in err.items() if k in NON_BLOCCANTI]
+    for k, v in err.items():
+        if k in NON_BLOCCANTI:
+            continue
+        chi = [s for s, f in FONTI.items() if k in f]
+        if not chi:
+            errori.append(f"fonte {k} non arrivata: {v} (nessuna strategia la dichiara: fermo tutto il giro)")
+        for s in chi:
+            ferme.setdefault(s, []).append(f"fonte {k} non arrivata: {v}")
     cal, n0 = calendario(dati, g, adesso)
     note += n0
     pesi, nuove56 = {}, {}
 
     def prova(nome, f, servono=()):
+        if nome in ferme:
+            pesi[nome] = None
+            return None
         if any(k not in dati for k in servono):
             pesi[nome] = None
-            note.append(f"{nome}: dati non arrivati ({', '.join(k for k in servono if k not in dati)})")
+            ferme.setdefault(nome, []).append(f"dati non arrivati ({', '.join(k for k in servono if k not in dati)})")
             return None
         try:
             out = f()
@@ -343,9 +388,7 @@ def quote_strategie(dati: dict, g: pd.Timestamp, adesso: datetime, stato: dict) 
             raise
         except Exception as e:                               # noqa: BLE001
             pesi[nome] = None
-            n = f"{nome}: calcolo fallito {e!r}"[:200]
-            errori.append(n)
-            note.append(n)
+            ferme.setdefault(nome, []).append(f"calcolo fallito {e!r}"[:200])
             return None
         return out
 
@@ -358,7 +401,7 @@ def quote_strategie(dati: dict, g: pd.Timestamp, adesso: datetime, stato: dict) 
         pesi["50-VIX9D"], n = x
         note.append(n)
         if x[0] is None:
-            errori.append(n)
+            ferme.setdefault("50-VIX9D", []).append(n)
     x = prova("56-incertezza", lambda: quota_56(cal, dati["EPU"], dati["VIX_Y"], g, adesso, stato.get("decisioni_56", {})), ("EPU", "VIX_Y"))
     if x:
         pesi["56-incertezza"], n, nuove56 = x
@@ -374,8 +417,10 @@ def quote_strategie(dati: dict, g: pd.Timestamp, adesso: datetime, stato: dict) 
     for s in STRATEGIE:
         if pesi.get(s) is None:
             pesi[s] = float(prima.get(s, 0.0))
-            note.append(f"{s}: peso di prima ({pesi[s]:.0f}) solo per il calcolo: nessun ordine oggi")
-    return pesi, note, nuove56, errori
+            ferme.setdefault(s, ["peso non calcolato"])
+        if s in ferme:
+            note.append(f"{s}: FERMA oggi ({'; '.join(ferme[s])}): tiene le sue quote, nessun ordine per lei; le altre vanno avanti")
+    return pesi, note, nuove56, errori, ferme
 
 
 # ------------------------------------------------------------------ le parti (10.000 $ ciascuna) e le quantita'
@@ -391,9 +436,13 @@ def valore_parte(p: dict, prezzo: float) -> float:
     return p["contanti"] + p["quote"] * prezzo
 
 
-def piano(parti: dict, pesi: dict, prezzi: dict, pos_prima: dict, contante: float, valore_conto: float) -> dict:
-    """Per simbolo: quote volute per parte (frazionarie, mai oltre il valore della parte), somma in quote intere (per difetto), limiti: niente
-    corti, niente leva (gli acquisti di tutti i simboli insieme al massimo il 99,5% del contante), valore di un ordine <= TETTO_ORDINE * conto."""
+def piano(parti: dict, pesi: dict, prezzi: dict, pos_prima: dict, contante: float, valore_conto: float, ferme=()) -> dict:
+    """Per simbolo: quote volute per parte (frazionarie, mai oltre il valore della parte; una strategia in `ferme` tiene le sue quote), la
+    somma e l'ordine in quote frazionarie (18/12: «Frazioni di quota»): un acquisto o una vendita parziale per difetto a 4 decimali (mai oltre
+    la somma voluta), con somma voluta zero la vendita di tutta la posizione con la quantita' esatta di /v2/positions (`pos_prima`: testo o
+    numero). Limiti: niente corti, niente leva (gli acquisti di tutti i simboli insieme al massimo il 99,5% del contante), valore di un ordine
+    <= TETTO_ORDINE * conto; una differenza sotto MINIMO_ORDINE_USD non si ordina (tranne la vendita di tutto). `qta` = quantita' dell'ordine
+    come testo ("" se nessun ordine), `diff` con il segno, `finale` = posizione dopo l'ordine."""
     if not (valore_conto > 0):
         raise Rifiuto("valore del conto non positivo")
     resto = max(contante, 0.0) * MARGINE_CONTANTE
@@ -402,40 +451,67 @@ def piano(parti: dict, pesi: dict, prezzi: dict, pos_prima: dict, contante: floa
         prezzo = prezzi[sim]
         if not (prezzo > 0 and math.isfinite(prezzo)):
             raise Rifiuto(f"prezzo di {sim} non valido")
-        vol = {s: min(max(pesi[s], 0.0), 1.0) * max(valore_parte(parti[s], prezzo), 0.0) / prezzo for s in di(sim)}
+        vol = {}
+        for s in di(sim):
+            if s in ferme:
+                vol[s] = max(float(parti[s]["quote"]), 0.0)
+            else:
+                vol[s] = min(max(pesi[s], 0.0), 1.0) * max(valore_parte(parti[s], prezzo), 0.0) / prezzo
         somma = sum(vol.values())
-        voluta = int(math.floor(somma + 1e-9))
+        voluta = per_difetto(somma)
         note = []
-        pp = pos_prima[sim]
-        massimo = pp + int(math.floor(resto / prezzo))
-        finale = min(max(voluta, 0), max(massimo, 0))
-        if finale != voluta:
-            note.append(f"{sim}: limite del contante: {voluta} -> {finale}")
-        diff = finale - pp
-        tetto = int(math.floor(TETTO_ORDINE * valore_conto / prezzo))
+        try:
+            pp = Decimal(str(pos_prima[sim]))
+        except InvalidOperation:
+            raise Rifiuto(f"posizione di {sim} illeggibile: {pos_prima[sim]!r}") from None
+        if not pp.is_finite() or pp < 0:
+            raise Rifiuto(f"posizione di {sim} non valida ({pos_prima[sim]}): mai corti")
+        if pp and pp.normalize().as_tuple().exponent < -9:
+            raise Rifiuto(f"posizione di {sim} con piu' di 9 decimali ({pos_prima[sim]}): Alpaca non accetterebbe la vendita esatta")
+        tutto = voluta == 0 and pp > 0
+        if tutto:
+            diff = -pp                                        # vendita di tutta la posizione, quantita' esatta
+        elif voluta > pp:
+            diff = (voluta - pp).quantize(PASSO, rounding=ROUND_DOWN)
+            massimo = per_difetto(resto / prezzo)
+            if diff > massimo:
+                note.append(f"{sim}: limite del contante: {testo_quantita(diff)} -> {testo_quantita(massimo)}")
+                diff = massimo
+        else:
+            diff = -((pp - voluta).quantize(PASSO, rounding=ROUND_DOWN))   # vendita parziale per difetto: resta >= la somma voluta
+        tetto = per_difetto(TETTO_ORDINE * valore_conto / prezzo)
         if abs(diff) > tetto:
-            note.append(f"{sim}: tetto dell'ordine ({TETTO_ORDINE:.0%} del conto): {abs(diff)} -> {tetto}")
-            diff = tetto if diff > 0 else -tetto
-            finale = pp + diff
-        if finale < 0:                                        # mai corti
-            finale, diff = 0, -pp
-        resto -= max(diff, 0) * prezzo
-        out[sim] = {"volute": vol, "somma": somma, "voluta": voluta, "finale": finale, "diff": diff, "note": note}
+            note.append(f"{sim}: tetto dell'ordine ({TETTO_ORDINE:.0%} del conto): {testo_quantita(abs(diff))} -> {testo_quantita(tetto)}")
+            diff, tutto = (tetto if diff > 0 else -tetto), False
+        if diff and not tutto and float(abs(diff)) * prezzo < MINIMO_ORDINE_USD:
+            note.append(f"{sim}: differenza di {testo_quantita(abs(diff))} quote (sotto {MINIMO_ORDINE_USD:.0f} $): nessun ordine")
+            diff = Decimal(0)
+        if pp + diff < 0:                                     # mai corti
+            diff = -pp
+        finale = pp + diff
+        resto -= max(float(diff), 0.0) * prezzo
+        out[sim] = {"volute": vol, "somma": somma, "voluta": float(voluta), "finale": float(finale), "diff": float(diff),
+                    "qta": testo_quantita(abs(diff)) if diff else "", "lato": "buy" if diff > 0 else "sell" if diff < 0 else "",
+                    "note": note}
     return out
 
 
-def ripartisci(parti: dict, volute: dict, q_dopo: float, prezzo: float) -> list:
+def ripartisci(parti: dict, volute: dict, q_dopo: float, prezzo: float, fisse=()) -> list:
     """Le parti di un simbolo tengono le loro quote volute scalate perche' la somma sia la posizione vera dopo l'ordine; la differenza di quote
-    si paga al prezzo dato (eseguito, o di riferimento se non serviva un ordine). Ritorna le note."""
-    somma = sum(volute.values())
-    k = q_dopo / somma if somma > 0 else 0.0
+    si paga al prezzo dato (eseguito, o di riferimento se non serviva un ordine). Le parti in `fisse` (strategie ferme oggi) tengono le loro
+    quote e i resti degli arrotondamenti vanno alle altre; se le altre sono tutte a zero si scala tutto. Ritorna le note."""
+    fermi = {s: v for s, v in volute.items() if s in fisse}
+    liberi = {s: v for s, v in volute.items() if s not in fisse}
+    resto, somma = q_dopo - sum(fermi.values()), sum(liberi.values())
+    if fermi and (somma <= 0 or resto < 0):
+        fermi, liberi, resto, somma = {}, dict(volute), q_dopo, sum(volute.values())
+    k = resto / somma if somma > 0 else 0.0
     note = []
-    if somma <= 0 and q_dopo > 0:
+    if somma <= 0 and resto > 1e-9:
         note.append(f"posizione vera {q_dopo:g} con tutte le parti a zero: non assegnata alle parti")
-    for s, v in volute.items():
-        nuova = v * k
-        parti[s]["contanti"] -= (nuova - parti[s]["quote"]) * prezzo
-        parti[s]["quote"] = nuova
+    for s, v in {**fermi, **{s: v * k for s, v in liberi.items()}}.items():
+        parti[s]["contanti"] -= (v - parti[s]["quote"]) * prezzo
+        parti[s]["quote"] = v
     return note
 
 
@@ -542,18 +618,30 @@ def _blocchi_orario(orologio: dict, minuti: float) -> list:
     return b
 
 
-def _posizioni(posizioni: list) -> dict:
-    out = {s: 0.0 for s in SIMBOLI}
+def _posizioni_testo(posizioni: list) -> dict:
+    """Quantita' esatte di /v2/positions (testo, frazionarie): la vendita di tutta la posizione usa questa quantita'."""
+    out = {s: "0" for s in SIMBOLI}
     for p in posizioni:
         if p.get("symbol") in out:
-            out[p["symbol"]] = float(p["qty"])
+            q = str(p.get("qty", ""))
+            try:
+                ok = Decimal(q).is_finite()
+            except InvalidOperation:
+                ok = False
+            if not ok:
+                raise Rifiuto(f"posizione di {p['symbol']} illeggibile ({q!r}): da guardare a mano")
+            out[p["symbol"]] = q
     return out
+
+
+def _posizioni(posizioni: list) -> dict:
+    return {s: float(q) for s, q in _posizioni_testo(posizioni).items()}
 
 
 def _esito(riga: dict, o: dict) -> float:
     q = float(o.get("filled_qty") or 0)
     riga["id_ordine"] = o.get("id", riga.get("id_ordine", ""))
-    riga["stato"], riga["quantita_eseguita"] = o.get("status", "?"), f"{q:g}"
+    riga["stato"], riga["quantita_eseguita"] = o.get("status", "?"), testo_quantita(q)
     if o.get("filled_avg_price"):
         riga["prezzo_eseguito"] = f"{float(o['filled_avg_price']):.4f}"
     return q
@@ -585,13 +673,12 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
     altre = [p["symbol"] for p in posizioni if p.get("symbol") not in SIMBOLI]
     if altre:
         note.append(f"ATTENZIONE: il conto ha anche {altre}: non toccate")
-    pos_f = _posizioni(posizioni)
+    pos_t = _posizioni_testo(posizioni)                       # quantita' esatte (frazionarie dal 18/12)
+    pos_f = {s: float(q) for s, q in pos_t.items()}
     for sim, q in pos_f.items():
         if q < 0:
             rifiuti.append(f"posizione corta su {sim} nel conto (da guardare a mano)")
-        if abs(q - round(q)) > 1e-9:
-            rifiuti.append(f"posizione di {sim} non intera ({q:g}): da guardare a mano")
-    pos_prima = {s: int(round(q)) for s, q in pos_f.items()}
+    pos_prima = dict(pos_f)
 
     # identita' del conto e primo giro
     stato = leggi_stato(f_stato)
@@ -641,7 +728,8 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
         elif o.get("status") in TERMINALI:
             q = _esito(rv, o)
             if q > 0:
-                note += ripartisci(parti, volo["volute"], volo["pos_prima"] + (q if volo["lato"] == "buy" else -q), float(o["filled_avg_price"]))
+                note += ripartisci(parti, volo["volute"], volo["pos_prima"] + (q if volo["lato"] == "buy" else -q), float(o["filled_avg_price"]),
+                                   volo.get("ferme", ()))
             note.append(f"ordine in volo {volo['id_cliente']}: {o.get('status')}, eseguite {q:g} (chiuso a questo giro)")
         else:
             chiuso = False
@@ -652,16 +740,17 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
             _metti_riga(righe, rv)                             # il giro di oggi va avanti: l'id del giorno e del simbolo ferma un doppione
 
     dati = dati if dati is not None else scarica_dati()
-    pesi, n, nuove56, errori = quote_strategie(dati, g, adesso, stato)
+    pesi, n, nuove56, errori, ferme = quote_strategie(dati, g, adesso, stato)
     note += n
     prezzi, ore_prezzo = {}, {}
     for sim in SIMBOLI:
         prezzi[sim], ore_prezzo[sim] = cliente.ultimo_prezzo(sim)
-    pl = piano(parti, pesi, prezzi, pos_prima, contante, valore_conto)
+    pl = piano(parti, pesi, prezzi, pos_t, contante, valore_conto, ferme)
     for sim in SIMBOLI:
         note += pl[sim]["note"]
 
-    # controlli prima di ordinare: per tutto il giro, poi per simbolo
+    # controlli prima di ordinare: per tutto il giro (conto, orologio, posizioni, interruttore, ordini aperti), poi per simbolo; una fonte giu'
+    # ferma solo le sue strategie (piano: tengono le loro quote), non il giro
     blocchi += rifiuti
     blocchi += [f"dati: {e}" for e in errori]
     if (cartella / FERMO).exists():
@@ -682,17 +771,18 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
             b.append(f"ordine {id_del_giorno(g, sim)} gia' mandato oggi")
         if sim in stato["in_volo"]:
             b.append(f"ordine in volo su {sim}")
+        if all(s in ferme for s in di(sim)):
+            b.append(f"tutte le strategie su {sim} ferme oggi (" + "; ".join(f"{s}: {', '.join(ferme[s])}" for s in di(sim)) + ")")
         per_sim[sim] = b
 
     righe_giro = []
     for sim in SIMBOLI:
         p = pl[sim]
-        lato = "buy" if p["diff"] > 0 else "sell"
         righe_giro.append({"data": str(g.date()), "ora_ny": adesso.strftime("%H:%M:%S"), "minuti_alla_chiusura": f"{minuti:.1f}", "simbolo": sim,
-                           "pesi": "|".join(f"{s[:2]}={pesi[s]:.0f}" for s in di(sim)),
+                           "pesi": "|".join(f"{s[:2]}={pesi[s]:.0f}" + (" ferma" if s in ferme else "") for s in di(sim)),
                            "quote_volute": "|".join(f"{s[:2]}={p['volute'][s]:.4f}" for s in di(sim)),
-                           "quantita_voluta": p["finale"], "posizione_prima": pos_prima[sim],
-                           "ordine": f"{lato} {abs(p['diff'])}" if p["diff"] else "nessuno", "id_ordine": "",
+                           "quantita_voluta": testo_quantita(p["finale"]), "posizione_prima": testo_quantita(pos_t[sim]),
+                           "ordine": f"{p['lato']} {p['qta']}" if p["qta"] else "nessuno", "id_ordine": "",
                            "prezzo_riferimento": f"{prezzi[sim]:.4f}", "prezzo_eseguito": "", "quantita_eseguita": "",
                            "valore_conto": f"{valore_conto:.2f}"})
 
@@ -718,7 +808,7 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
         sim = r["simbolo"]
         p = pl[sim]
         b = blocchi + per_sim[sim]
-        if not b and p["diff"] != 0:
+        if not b and p["qta"]:
             # subito prima dell'ordine: orologio, posizione e interruttore riletti (lo scarico dei dati puo' durare minuti)
             orologio2 = cliente.leggi("/v2/clock")
             _, _, g2, minuti2 = _orario(orologio2)
@@ -734,14 +824,14 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
         if b:
             r["stato"] = "nessun ordine: " + "; ".join(b)
             continue
-        if p["diff"] == 0:
-            note += ripartisci(parti, p["volute"], pos_prima[sim], prezzi[sim])
+        if not p["qta"]:
+            note += ripartisci(parti, p["volute"], pos_prima[sim], prezzi[sim], ferme)
             r["stato"] = "nessun ordine: posizione gia' giusta"
             continue
-        lato, qta, idc = ("buy" if p["diff"] > 0 else "sell"), abs(p["diff"]), id_del_giorno(g, sim)
+        lato, qta, idc = p["lato"], p["qta"], id_del_giorno(g, sim)
         r["stato"] = "mandato, esito non ancora letto"
         stato["in_volo"][sim] = {"id_cliente": idc, "data": r["data"], "volute": p["volute"], "pos_prima": pos_prima[sim], "lato": lato,
-                                 "quantita": qta, "riga": {**r, "note": " | ".join(note)}}
+                                 "quantita": qta, "ferme": sorted(s for s in ferme if s in p["volute"]), "riga": {**r, "note": " | ".join(note)}}
         scrivi_stato(stato, f_stato)                          # su disco PRIMA di mandare: un giro interrotto lascia traccia
         ordine = cliente.ordina(sim, qta, lato, idc)
         ordini.append(ordine)
@@ -750,8 +840,8 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
         q = _esito(r, o)
         if o.get("status") in TERMINALI:
             if q > 0:
-                note += ripartisci(parti, p["volute"], pos_prima[sim] + (q if lato == "buy" else -q), float(o["filled_avg_price"]))
-            if q < qta:
+                note += ripartisci(parti, p["volute"], pos_prima[sim] + (q if lato == "buy" else -q), float(o["filled_avg_price"]), ferme)
+            if q < float(qta) - 1e-9:
                 note.append(f"{sim}: ordine eseguito in parte: {q:g} su {qta}")
             del stato["in_volo"][sim]
         else:

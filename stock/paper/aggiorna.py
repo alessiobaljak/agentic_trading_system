@@ -94,6 +94,8 @@ V20 = {"20-vigilia": "CAL|calendario=vigilia di festa|entrata=-5|uscita=5|strume
 V50 = {"50-VIX9D": "B3_VIX9D_sopra_VIX_fuori"}                                                       # stock/ricerca/CHIUSO_TUTTE.md
 INIZIO_NUOVE = pd.Timestamp("2026-12-18")           # primo giorno di borsa di 20 e 50 (primo ordine alla chiusura)
 DECISIONE_NUOVE = pd.Timestamp("2026-12-17")        # chiusura che decide la partenza di 20 e 50
+CALENDARIO_20 = date(2026, 11, 2)                   # le finestre della 20 si contano da qui (solo date, calendario pubblicato): revisione
+                                                    # del 18/12/2026, Alto 1 (la finestra di Natale, gia' cominciata, fa saltare Capodanno)
 LINEE_20_50 = list(V20) + list(V50)
 V56 = {"56-incertezza": 4}                           # variante 4 = V4_DZ4_sopra_1_fuori (stock/ricerca/CHIUSO_TUTTE.md)
 INIZIO_56 = pd.Timestamp("2026-12-18")              # prima decisione (venerdi'), ordine alla chiusura; prima riga, valore 100
@@ -181,6 +183,17 @@ def futuri(dopo) -> list:
     """Giorni di borsa dopo `dopo` fino al 31/12/2027, dal calendario pubblicato della borsa di New York (FESTIVI)."""
     out, d = [], prossimo_giorno(dopo)
     while d <= FINE_FESTIVI:
+        out.append(pd.Timestamp(d))
+        d = prossimo_giorno(d)
+    return out
+
+
+def pubblicati(da, a) -> list:
+    """Giorni di borsa in [da, a) dal calendario pubblicato (FESTIVI): solo date, nessun prezzo."""
+    out, d = [], pd.Timestamp(da).date()
+    while d.weekday() >= 5 or d in FESTIVI:
+        d += timedelta(days=1)
+    while d < pd.Timestamp(a).date():
         out.append(pd.Timestamp(d))
         d = prossimo_giorno(d)
     return out
@@ -494,18 +507,50 @@ def righe_35(m: dict) -> tuple[list, dict]:
 
 
 # ------------------------------------------------------------------ prove 20 e 50
-def linea_20(adj: pd.Series, v: dict, inizio: pd.Timestamp = INIZIO_NUOVE, fut: list = ()):
+def finestre_20(date: pd.DatetimeIndex, v: dict, prima: list = ()):
+    """Finestre della regola (P20.calendari e P20.eventi_fondi, importate senza modifiche) contate sul calendario `prima` + `date`: `prima` sono
+    giorni di borsa prima di date[0] (solo date, nessun prezzo), cosi' la regola delle finestre che si sovrappongono (REGOLE.md riga 48,
+    VERIFICA.md riga 25) vede anche una finestra cominciata prima di date[0]. Ritorna (gambe con gli indici di `date`, spostate). Una finestra
+    con l'uscita entro date[0] non c'e' piu'; una cominciata prima di date[0] e uscita dopo entra alla prima chiusura possibile (indice 0) con
+    l'uscita della regola: `spostate` = [(entrata della regola, uscita)]. Senza `prima` le gambe sono quelle di eventi_fondi, identiche."""
+    prima = pd.DatetimeIndex([d for d in prima if d < date[0]])
+    k = len(prima)
+    tutte = prima.append(date) if k else date
+    c0 = P20.Ctx()
+    c0.T = len(tutte)
+    G0 = P20.eventi_fondi(c0, P20.calendari(tutte)[v["calendario"]], v["entrata"], v["uscita"], v["strumento"], v["segno"])
+    if not k:
+        return G0, []
+    G, spostate = P20.Gambe(G0.peso_ev, G0.scala), []
+    for ev in sorted(set(G0.ev)):
+        gambe = [i for i, x in enumerate(G0.ev) if x == ev]
+        e, x = G0.e[gambe[0]] - k, G0.x[gambe[0]] - k
+        if x <= 0:
+            continue
+        if e < 0:
+            spostate.append((tutte[e + k], date[x]))
+        G.evento([(G0.col[i], G0.w[i], max(G0.e[i] - k, 0), G0.x[i] - k, G0.top[i], G0.conta[i]) for i in gambe])
+    return G, spostate
+
+
+def linea_20(adj: pd.Series, v: dict, inizio: pd.Timestamp = INIZIO_NUOVE, fut: list = (), prima: list | None = None):
     """Contabilita' di P20.simula_gambe (finestre di P20.eventi_fondi sul calendario di P20.calendari), importate senza modifiche. Il motore
     riceve solo i giorni da `inizio` (indice 0) in avanti, piu' i giorni di borsa futuri del calendario pubblicato (prezzi vuoti), perche' la
-    vigilia di una festa e l'entrata 5 giorni prima si conoscono in anticipo: una finestra con l'entrata prima di `inizio` si salta (come nella
-    prova, VERIFICA.md punto 11), una con l'uscita dopo l'ultimo giorno dei dati resta aperta (nessun costo d'uscita finto: una riga scritta non
-    cambia). Prezzi = AdjClose / AdjClose del primo giorno (stessi rapporti: i conti non cambiano se Yahoo riaggiusta i prezzi vecchi).
-    Ritorna (righe dal giorno `inizio`, finestre [(entrata, uscita)])."""
+    vigilia di una festa e l'entrata 5 giorni prima si conoscono in anticipo. Le finestre si contano su un calendario che parte prima
+    (`prima`, solo date; di default i giorni pubblicati dal CALENDARIO_20 a `inizio`, revisione del 18/12/2026, Alto 1): una finestra
+    cominciata prima di `inizio` e con l'uscita dopo entra alla chiusura di `inizio` (la prima possibile) ed esce all'uscita della regola, e
+    la finestra dopo che le si sovrappone si salta, come nella regola (finestre_20). Con `inizio` prima del CALENDARIO_20 (parita' sul
+    2016-2024) il calendario parte da `inizio` e una finestra con l'entrata prima si salta, come nella prova (VERIFICA.md punto 11). Una
+    finestra con l'uscita dopo l'ultimo giorno dei dati resta aperta (nessun costo d'uscita finto: una riga scritta non cambia). Prezzi =
+    AdjClose / AdjClose del primo giorno (stessi rapporti: i conti non cambiano se Yahoo riaggiusta i prezzi vecchi).
+    Ritorna (righe dal giorno `inizio`, finestre [(entrata, uscita)] con l'entrata eseguita); righe.attrs["spostate"] = [(entrata della regola, uscita)]."""
     reali = adj.index[adj.index >= inizio]
     _guardia_nuove(inizio - pd.Timedelta(days=1), adj.index[-1], "20")
     date = pd.DatetimeIndex(list(reali) + [d for d in fut if d >= inizio and (not len(reali) or d > reali[-1])])
     if not len(date) or date[0] != inizio:
         raise ValueError(f"20: il primo giorno del motore deve essere {inizio.date()}")
+    if prima is None:
+        prima = pubblicati(CALENDARIO_20, inizio) if inizio.date() > CALENDARIO_20 else []
     T = len(date)
     a = adj.reindex(reali).to_numpy(float)
     C = np.concatenate([a / a[0] if len(a) else a, np.full(T - len(a), np.nan)])[:, None]
@@ -513,15 +558,15 @@ def linea_20(adj: pd.Series, v: dict, inizio: pd.Timestamp = INIZIO_NUOVE, fut: 
     c.T, c.date = T, date
     c.F = FB.Pannello(date=date, simboli=np.array(["SPY"]), O=C.copy(), C=C, V=np.zeros((T, 1)), ammessi=np.zeros((T, 1), bool),
                       top100=np.ones((T, 1), bool), spy=C[:, 0])
-    c.calendari = P20.calendari(date)
     assert v["strumento"] == "SPY"
-    G = P20.eventi_fondi(c, c.calendari[v["calendario"]], v["entrata"], v["uscita"], v["strumento"], v["segno"])
+    G, spostate = finestre_20(date, v, prima)
     r = P20.simula_gambe(c, G, True)
     fin = [(date[e], date[x]) for e, x in zip(G.e, G.x)]
     n = len(reali)
     esp = r["esposizione"].iloc[:n]
     df = pd.DataFrame({"pos": (esp.shift(1).fillna(0.0) > 0).astype(float), "lordo": r["lordo"].iloc[:n], "costi": r["costi"].iloc[:n],
                        "netto": r["netta"].iloc[:n]})
+    df.attrs["spostate"] = spostate
     return df, fin
 
 
@@ -570,10 +615,11 @@ def righe_20_50(m: dict) -> tuple[list, dict]:
     for nome, col in V20.items():
         v = next(x for x in G20.griglia() if x["nome"] == col)
         df, fin = linea_20(adj, v, INIZIO_NUOVE, futuri(adj.index[-1]))
-        info[nome] = {"finestre": fin, "ultimo": adj.index[-1], "provvisoria": not pronta}
+        info[nome] = {"finestre": fin, "ultimo": adj.index[-1], "provvisoria": not pronta, "spostate": df.attrs.get("spostate", [])}
         if not pronta:
             continue
-        righe.append({"data": INIZIO_NUOVE.date(), "linea": nome, "tipo": "partenza", "quota": "SPY=0.0000", "valore": 100.0})
+        q0 = 1.0 if any(e <= INIZIO_NUOVE < x for e, x in fin) else 0.0      # quota comprata alla prima chiusura (come la partenza della 50)
+        righe.append({"data": INIZIO_NUOVE.date(), "linea": nome, "tipo": "partenza", "quota": f"SPY={q0:.4f}", "valore": 100.0})
         for d, r in df.iterrows():
             righe.append({"data": d.date(), "linea": nome, "tipo": "giorno", "quota": f"SPY={r['pos']:.4f}", "lordo": r["lordo"], "costi": r["costi"], "netto": r["netto"]})
     if "VIX9D" in m and "VIX" in m:
@@ -1176,6 +1222,8 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
         testo = (f"in posizione dalla chiusura del {aperta[0][0].date()}, uscita alla chiusura del {aperta[0][1].date()}" if aperta else "fuori (zero)")
         if dopo:
             testo += f"; prossima finestra: entrata alla chiusura del {dopo[0][0].date()}, uscita alla chiusura del {dopo[0][1].date()}"
+        for e0, x0 in i.get("spostate", []):
+            testo += f" (finestra della regola {e0.date()} -> {x0.date()}: cominciata prima della partenza, entrata alla prima chiusura possibile)"
         L.append(f"* {n}: {ult_d.date()}{' (provvisorio)' if i['provvisoria'] else ''}: {testo}.")
     for n in V50:
         if n not in info:
