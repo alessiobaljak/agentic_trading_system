@@ -55,3 +55,18 @@
     misurare con e senza e chiedere una regola sola per l'area. Cercare: `tutti = [...] for v in fin` con il placebo, `v_simmetrica(tutti)`.
 29. **Orario controllato prima di scaricare i dati** (secondo demo, 17 dicembre): `/v2/clock` letto all'inizio, poi minuti di scarichi, poi l'ordine;
     un ordine «day» a borsa chiusa Alpaca lo mette in coda per l'apertura. Cercare: `minuti`/`is_open` calcolati una volta e usati dopo scarichi lenti.
+30. **Partenza del paper dentro una finestra già cominciata** (20, paper e secondo demo, 18 dicembre): la regola «finestre con l'entrata prima del primo
+    giorno saltate» serve all'inizio dei dati; usata alla partenza salta la finestra in corso (Natale, 17/12 → 4/1) e apre quella dopo (Capodanno,
+    23/12 → 8/1), che la regola non tiene mai perché sovrapposta (7 anni su 7 nel 2016-2024). Cercare: motore che riceve solo i giorni dalla partenza
+    (`inizio` come riga 0); confrontare le finestre con una partenza di un mese prima (solo date, `repro_regole_20.py`).
+31. **Una fonte giù ferma tutte le strategie del conto** (secondo demo): errori delle fonti in un'unica lista di blocchi del giro; entrate e uscite a
+    calendario di strategie che quella fonte non usano slittano di un giorno. Cercare: `dati["errori"]` aggiunti ai `blocchi` di tutto il giro.
+32. **Regola che usa un dato prima che sia pubblicato** (56): «dato del giovedì alla chiusura del venerdì», ma FRED lo pubblica dopo; il paper che segue
+    la regola misura una cosa non eseguibile. Cercare: `giorno_dati = d − 1` con fonti in ritardo; misurare l'ordine 1-2 giorni dopo
+    (56: Sharpe oltre i contanti 0,737 → 0,695, `repro_ritardi_56_96.py`).
+33. **Contanti senza interessi nel demo contro prove «sul conto»** (88, 96): il demo non incassa il DTB3; confrontare oltre i contanti. Cercare: prove
+    con contanti dentro eseguite su un conto che non paga interessi.
+34. **Quote intere con parti piccole** (secondo demo e regola sul VIX): una parte da 10.000 $ sullo SPY a 719 $ compra 13 quote su 13,9 (93,5%).
+    Cercare: `math.floor` sulla somma delle quote volute, margini sopra lo scarto atteso.
+35. **Testi che dicono un'uscita diversa dal codice** (18 dicembre): README del demo («la prova vende e ricompra»: il motore paga solo la differenza di
+    quote), commento «cls» rimasto, «fuori per 4 settimane» in `ELENCO_PROVE.md`. Cercare: descrizioni dell'uscita in README, docstring e schede.

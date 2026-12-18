@@ -47,6 +47,11 @@ def test_parita_prova20():
     assert np.allclose(df["netto"].to_numpy(), rif.to_numpy(), atol=1e-12)
     assert len(fin) == 73 and all(e < x for e, x in fin)                # 9-10 feste l'anno, meno le finestre sovrapposte (saltate)
     assert all(fin[i][0] >= fin[i - 1][1] for i in range(1, len(fin)))
+    assert df.attrs["spostate"] == []                                    # sul 2016-2024 il calendario parte dal primo giorno, come la prova
+    c = P20.Ctx()
+    c.T = len(adj)
+    G = P20.eventi_fondi(c, P20.calendari(adj.index)["vigilia di festa"], -5, 5, "SPY", "lungo")
+    assert fin == [(adj.index[e], adj.index[x]) for e, x in zip(G.e, G.x)]   # le stesse finestre della prova
 
 
 def test_parita_prova50():
@@ -99,19 +104,45 @@ def test_nessuna_riga_prima_del_18_dicembre(tmp_path):
 
 
 def test_vigilia_finestre_di_fine_2026(tmp_path):
-    """La finestra di Natale (entrata alla chiusura del 17/12) e' prima del primo giorno: si salta; quella di Capodanno entra il 23/12 ed
-    esce l'8/1/2027 (5 giorni di borsa dopo la vigilia del 31/12); quella della festa del 18/1/2027 entra lo stesso 8/1 (uscita uguale
-    all'entrata: si apre, VERIFICA.md punto 6)."""
+    """Le finestre si contano su un calendario che parte dal 2/11/2026 (solo date; revisione del 18/12/2026, Alto 1): la regola tiene Natale
+    (entrata alla chiusura del 17/12, uscita alla chiusura del 4/1/2027) e salta Capodanno (23/12 -> 8/1: si sovrappone, REGOLE.md riga 48);
+    poi la festa del 18/1/2027 (8/1 -> 25/1). Il 17/12 e' prima della partenza: il paper entra alla prima chiusura possibile (18/12) ed esce
+    alla chiusura del 4/1, come la regola."""
     out = A.aggiorna(_dati(), tmp_path, _ora("2027-01-29"))
-    fin = out["info"][N20]["finestre"]
-    assert fin[:2] == [(pd.Timestamp("2026-12-23"), pd.Timestamp("2027-01-08")), (pd.Timestamp("2027-01-08"), pd.Timestamp("2027-01-25"))]
+    i = out["info"][N20]
+    T = pd.Timestamp
+    assert i["finestre"][:2] == [(T("2026-12-18"), T("2027-01-04")), (T("2027-01-08"), T("2027-01-25"))]
+    assert i["spostate"] == [(T("2026-12-17"), T("2027-01-04"))]
     f = pd.read_csv(tmp_path / A.NOME_CSV, parse_dates=["data"])
+    p0 = f[(f["linea"] == N20) & (f["tipo"] == "partenza")]
+    assert len(p0) == 1 and p0["quota"].iloc[0] == "SPY=1.0000"           # comprato alla chiusura del 18/12
     g = f[(f["linea"] == N20) & (f["tipo"] == "giorno")].set_index("data")
     g = g[g.index <= "2027-01-07"]
     dentro = g["quota"] == "SPY=1.0000"
-    assert dentro[dentro].index.min() == pd.Timestamp("2026-12-24") and dentro[dentro].index.max() == pd.Timestamp("2027-01-07")
-    assert (g.loc[~dentro, "lordo"] == 0).all() and (g.loc["2026-12-18":"2026-12-22", "rendimento_netto"] == 0).all()
-    assert g.loc["2026-12-23", "costi"] > 0 and np.isclose(g["costi"].sum(), g.loc["2026-12-23", "costi"])   # entrata alla chiusura
+    assert dentro[dentro].index.min() == T("2026-12-21") and dentro[dentro].index.max() == T("2027-01-04")
+    assert (g.loc[~dentro, "lordo"] == 0).all() and (g.loc["2027-01-05":"2027-01-07", "rendimento_netto"] == 0).all()
+    assert g.loc["2026-12-18", "lordo"] == 0 and g.loc["2026-12-18", "costi"] > 0      # entrata alla chiusura del 18/12
+    assert g.loc["2027-01-04", "costi"] > 0                                            # uscita alla chiusura del 4/1
+    assert np.isclose(g["costi"].sum(), g.loc["2026-12-18", "costi"] + g.loc["2027-01-04", "costi"])
+
+
+def test_vigilia_come_la_regola_di_continuo():
+    """Le finestre del paper sono quelle della regola applicata di continuo (calendario pubblicato dal 2/1/2026, solo date): stesse uscite fino
+    a fine 2027 e stesse entrate, tranne la prima (17/12 -> 18/12); partire dal 2/1/2026 o dal 2/11/2026 non cambia niente."""
+    v = _v20()
+    cal = pd.DatetimeIndex(A.pubblicati("2025-06-02", A.INIZIO_NUOVE))
+    uni = pd.Series(1.0, index=cal)
+    _, fin = A.linea_20(uni, v, A.INIZIO_NUOVE, A.futuri(cal[-1]))
+    _, fin2 = A.linea_20(uni, v, A.INIZIO_NUOVE, A.futuri(cal[-1]), prima=A.pubblicati("2026-01-02", A.INIZIO_NUOVE))
+    assert fin == fin2 and len(fin) >= 9
+    tutte = pd.DatetimeIndex(A.pubblicati("2026-01-02", A.INIZIO_NUOVE) + A.futuri(cal[-1]))
+    c = P20.Ctx()
+    c.T = len(tutte)
+    G = P20.eventi_fondi(c, P20.calendari(tutte)[v["calendario"]], v["entrata"], v["uscita"], v["strumento"], v["segno"])
+    regola = [(tutte[e], tutte[x]) for e, x in zip(G.e, G.x) if tutte[x] > A.INIZIO_NUOVE]
+    assert [x for _, x in regola] == [x for _, x in fin]
+    assert regola[0][0] == pd.Timestamp("2026-12-17") and fin[0][0] == A.INIZIO_NUOVE and regola[1:] == fin[1:]
+    assert pd.Timestamp("2026-12-23") not in [e for e, _ in fin]                       # Capodanno saltata
 
 
 def test_idempotente_giorno_per_giorno(tmp_path):

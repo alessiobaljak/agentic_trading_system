@@ -74,9 +74,19 @@ Sedici linee, ognuna parte da 100:
   senza modifiche `calendari`, `eventi_fondi` e `simula_gambe` di `prova_020/prova.py` (con `simula` della prova 18). Lettura mia (dichiarata):
   nel paper le feste future vengono dal calendario pubblicato della borsa di New York (`FESTIVI` in `aggiorna.py`, fino al 31/12/2027: da
   allungare; il programma si ferma 45 giorni prima), perché la vigilia e l'entrata si conoscono in anticipo; la prova le leggeva dai giorni
-  mancanti dello SPY. Una chiusura fuori programma (come il 9/1/2025) si vede solo quando avviene. Il motore riceve solo i giorni dal 18/12: la
-  finestra di Natale (entrata il 17/12) comincia prima e si salta, come la prova salta le finestre prima del suo primo giorno; la prima è
-  quella di Capodanno, **entrata alla chiusura del 23/12/2026, uscita alla chiusura dell'8/1/2027**. Prezzi = rapporti dell'AdjClose di Yahoo
+  mancanti dello SPY. Una chiusura fuori programma (come il 9/1/2025) si vede solo quando avviene.
+* **20, la prima finestra (correzione del 18/12/2026, revisione `stock/revisioni/2026-12-18-regole-paper-demo.md`, Alto 1)**: le finestre si
+  contano su un calendario che parte dal **2/11/2026** (`CALENDARIO_20`; solo date del calendario pubblicato, nessun prezzo prima del 18/12),
+  così la regola delle finestre che si sovrappongono (`prova_020/REGOLE.md` riga 48, `VERIFICA.md` riga 25) vede anche quella di Natale. Come
+  la regola: **Natale tenuta (17/12/2026 → 4/1/2027), Capodanno saltata** (23/12 → 8/1, si sovrappone), poi 8/1 → 25/1/2027 (festa del 18/1).
+  Nel 2016-2024 la regola ha fatto così 7 anni su 7. **Differenza dichiarata: un giorno sull'entrata.** La regola entra alla chiusura del
+  17/12, ma il paper parte il 18/12 (decisione alla chiusura del 17/12, nessun rendimento prima del 18/12 per il periodo chiuso): una finestra
+  già cominciata entra alla **prima chiusura possibile, il 18/12** (la riga del 18/12 compra alla chiusura: guadagno zero più il costo
+  dell'acquisto; partenza `SPY=1.0000`) ed **esce alla chiusura del 4/1/2027, come la regola**. Il giorno perso è il rendimento dello SPY
+  dalla chiusura del 17/12 a quella del 18/12. Prima della correzione il motore riceveva solo i giorni dal 18/12: Natale cominciava prima e si
+  saltava, e il paper teneva Capodanno (23/12 → 8/1), una finestra che la regola non tiene mai. Il calendario dal 2/11 dà le stesse finestre di
+  quello dal 2/1/2026 (test `test_vigilia_come_la_regola_di_continuo`); sul 2016-2024 il calendario parte dal primo giorno dei dati, come la
+  prova: finestre e serie identiche (`python3 stock/revisioni/repro_regole_20.py`, `test_parita_prova20`). Prezzi = rapporti dell'AdjClose di Yahoo
   (i conti non cambiano se Yahoo riaggiusta i prezzi vecchi). Parità (`test_paper_20_50.py`): sullo SPY di Alpaca del 2016-2024 le 2.264 righe
   nette sono uguali a `prova_020/risultati/serie_nette.csv.gz` entro 1e-12 (73 finestre).
 * **50** (`stock/ricerca/prova_050/REGOLE.md`, `VERIFICA.md`): segnale alla chiusura di t (VIX9D > VIX: fuori, altrimenti SPY), ordine alla
