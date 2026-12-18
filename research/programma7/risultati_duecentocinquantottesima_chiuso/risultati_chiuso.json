@@ -1,0 +1,302 @@
+{
+ "info": {
+  "modo": "chiuso",
+  "ultimo_giorno_del_pannello": 20800,
+  "ultimo_giorno_con_candele_per_tutte_le_monete": 20793,
+  "giorni_G": 707,
+  "giorni_F5": 707,
+  "primo_giorno": 20087,
+  "ultimo_giorno_G": 20793,
+  "ultimo_giorno_F5": 20793
+ },
+ "serie": {
+  "G1_ST": {
+   "regola": [
+    "ST",
+    0.0775,
+    0.0975
+   ],
+   "con_regola": {
+    "giorni": 707,
+    "rendimento_composto": 3.4691580600583283,
+    "sharpe_365": 2.28712459618906,
+    "discesa_con_chiusure_orarie": -0.3238580621691629,
+    "per_anno_composto": {
+     "2024": 0.011482671681302792,
+     "2025": 1.6350767890811642,
+     "2026": 0.676771918161921
+    },
+    "chiusure": 1,
+    "stop_conto_vero": 0
+   },
+   "senza_regola": {
+    "giorni": 707,
+    "rendimento_composto": 3.471637402923502,
+    "sharpe_365": 2.2875707599806616,
+    "discesa_con_chiusure_orarie": -0.3238580621691627,
+    "per_anno_composto": {
+     "2024": 0.011482671681302792,
+     "2025": 1.636538643584497,
+     "2026": 0.6767719181619201
+    },
+    "chiusure": 0,
+    "stop_conto_vero": 0
+   },
+   "diff_settimane_media": -6.1851214862161625e-06,
+   "diff_settimane_t_efficaci": -1.021042035041625,
+   "settimane": 101
+  },
+  "G1_PK": {
+   "regola": [
+    "PK",
+    0.08,
+    0.0475
+   ],
+   "con_regola": {
+    "giorni": 707,
+    "rendimento_composto": 3.471637402923502,
+    "sharpe_365": 2.2875707599806616,
+    "discesa_con_chiusure_orarie": -0.3238580621691627,
+    "per_anno_composto": {
+     "2024": 0.011482671681302792,
+     "2025": 1.636538643584497,
+     "2026": 0.6767719181619201
+    },
+    "chiusure": 0,
+    "stop_conto_vero": 0
+   },
+   "senza_regola": {
+    "giorni": 707,
+    "rendimento_composto": 3.471637402923502,
+    "sharpe_365": 2.2875707599806616,
+    "discesa_con_chiusure_orarie": -0.3238580621691627,
+    "per_anno_composto": {
+     "2024": 0.011482671681302792,
+     "2025": 1.636538643584497,
+     "2026": 0.6767719181619201
+    },
+    "chiusure": 0,
+    "stop_conto_vero": 0
+   },
+   "diff_settimane_media": 0.0,
+   "diff_settimane_t_efficaci": 0.0,
+   "settimane": 101
+  },
+  "G11_ST": {
+   "regola": [
+    "ST",
+    0.0625,
+    0.0875
+   ],
+   "con_regola": {
+    "giorni": 707,
+    "rendimento_composto": 2.719545568551717,
+    "sharpe_365": 1.954079925226928,
+    "discesa_con_chiusure_orarie": -0.41461018850068687,
+    "per_anno_composto": {
+     "2024": 0.005499686799676384,
+     "2025": 1.6374637041676814,
+     "2026": 0.4025600106389744
+    },
+    "chiusure": 3,
+    "stop_conto_vero": 1
+   },
+   "senza_regola": {
+    "giorni": 707,
+    "rendimento_composto": 3.3497296787829907,
+    "sharpe_365": 2.1799509354452775,
+    "discesa_con_chiusure_orarie": -0.319305806279346,
+    "per_anno_composto": {
+     "2024": 0.005499686799676384,
+     "2025": 1.6374637041676814,
+     "2026": 0.640188779008829
+    },
+    "chiusure": 0,
+    "stop_conto_vero": 0
+   },
+   "diff_settimane_media": -0.0015153706402935524,
+   "diff_settimane_t_efficaci": -1.6306357270735727,
+   "settimane": 101
+  },
+  "G11_PK": {
+   "regola": [
+    "PK",
+    0.08,
+    0.04
+   ],
+   "con_regola": {
+    "giorni": 707,
+    "rendimento_composto": 3.3497296787829907,
+    "sharpe_365": 2.1799509354452775,
+    "discesa_con_chiusure_orarie": -0.319305806279346,
+    "per_anno_composto": {
+     "2024": 0.005499686799676384,
+     "2025": 1.6374637041676814,
+     "2026": 0.640188779008829
+    },
+    "chiusure": 0,
+    "stop_conto_vero": 0
+   },
+   "senza_regola": {
+    "giorni": 707,
+    "rendimento_composto": 3.3497296787829907,
+    "sharpe_365": 2.1799509354452775,
+    "discesa_con_chiusure_orarie": -0.319305806279346,
+    "per_anno_composto": {
+     "2024": 0.005499686799676384,
+     "2025": 1.6374637041676814,
+     "2026": 0.640188779008829
+    },
+    "chiusure": 0,
+    "stop_conto_vero": 0
+   },
+   "diff_settimane_media": 0.0,
+   "diff_settimane_t_efficaci": 0.0,
+   "settimane": 101
+  },
+  "F5_ST": {
+   "regola": [
+    "ST",
+    0.0725,
+    0.0875
+   ],
+   "con_regola": {
+    "giorni": 707,
+    "rendimento_composto": 2.5177832962385227,
+    "sharpe_365": 1.8504662500571876,
+    "discesa_con_chiusure_orarie": -0.3847043825047738,
+    "per_anno_composto": {
+     "2024": 0.012480232269830083,
+     "2025": 0.9598506278580119,
+     "2026": 0.7727992414081937
+    },
+    "chiusure": 4,
+    "stop_conto_vero": 1
+   },
+   "senza_regola": {
+    "giorni": 707,
+    "rendimento_composto": 2.460199485890649,
+    "sharpe_365": 1.7845351415699118,
+    "discesa_con_chiusure_orarie": -0.4469528616276015,
+    "per_anno_composto": {
+     "2024": 0.012480232269830083,
+     "2025": 0.9578915930521161,
+     "2026": 0.7455244759048754
+    },
+    "chiusure": 0,
+    "stop_conto_vero": 1
+   },
+   "diff_settimane_media": 9.32923972607469e-06,
+   "diff_settimane_t_efficaci": 0.010801636263864323,
+   "settimane": 101
+  },
+  "F5_PK": {
+   "regola": [
+    "PK",
+    0.08,
+    0.005
+   ],
+   "con_regola": {
+    "giorni": 707,
+    "rendimento_composto": 2.460199485890649,
+    "sharpe_365": 1.7845351415699118,
+    "discesa_con_chiusure_orarie": -0.4469528616276015,
+    "per_anno_composto": {
+     "2024": 0.012480232269830083,
+     "2025": 0.9578915930521161,
+     "2026": 0.7455244759048754
+    },
+    "chiusure": 0,
+    "stop_conto_vero": 1
+   },
+   "senza_regola": {
+    "giorni": 707,
+    "rendimento_composto": 2.460199485890649,
+    "sharpe_365": 1.7845351415699118,
+    "discesa_con_chiusure_orarie": -0.4469528616276015,
+    "per_anno_composto": {
+     "2024": 0.012480232269830083,
+     "2025": 0.9578915930521161,
+     "2026": 0.7455244759048754
+    },
+    "chiusure": 0,
+    "stop_conto_vero": 1
+   },
+   "diff_settimane_media": 0.0,
+   "diff_settimane_t_efficaci": 0.0,
+   "settimane": 101
+  },
+  "G1N_ST": {
+   "regola": [
+    "ST",
+    0.0625,
+    0.08
+   ],
+   "con_regola": {
+    "giorni": 707,
+    "rendimento_composto": 1.975391851704909,
+    "sharpe_365": 1.8108733342570007,
+    "discesa_con_chiusure_orarie": -0.37416018127075146,
+    "per_anno_composto": {
+     "2024": 0.01093256409405563,
+     "2025": 1.1740617942151395,
+     "2026": 0.3537862508250591
+    },
+    "chiusure": 1,
+    "stop_conto_vero": 1
+   },
+   "senza_regola": {
+    "giorni": 707,
+    "rendimento_composto": 2.3478220918604364,
+    "sharpe_365": 1.9878025912483208,
+    "discesa_con_chiusure_orarie": -0.34828536027965873,
+    "per_anno_composto": {
+     "2024": 0.01093256409405563,
+     "2025": 1.1740617942151395,
+     "2026": 0.5232398769836191
+    },
+    "chiusure": 0,
+    "stop_conto_vero": 0
+   },
+   "diff_settimane_media": -0.0011306549125562231,
+   "diff_settimane_t_efficaci": -1.2575036351491695,
+   "settimane": 101
+  },
+  "G1N_PK": {
+   "regola": [
+    "PK",
+    0.08,
+    0.0475
+   ],
+   "con_regola": {
+    "giorni": 707,
+    "rendimento_composto": 2.3478220918604364,
+    "sharpe_365": 1.9878025912483208,
+    "discesa_con_chiusure_orarie": -0.34828536027965873,
+    "per_anno_composto": {
+     "2024": 0.01093256409405563,
+     "2025": 1.1740617942151395,
+     "2026": 0.5232398769836191
+    },
+    "chiusure": 0,
+    "stop_conto_vero": 0
+   },
+   "senza_regola": {
+    "giorni": 707,
+    "rendimento_composto": 2.3478220918604364,
+    "sharpe_365": 1.9878025912483208,
+    "discesa_con_chiusure_orarie": -0.34828536027965873,
+    "per_anno_composto": {
+     "2024": 0.01093256409405563,
+     "2025": 1.1740617942151395,
+     "2026": 0.5232398769836191
+    },
+    "chiusure": 0,
+    "stop_conto_vero": 0
+   },
+   "diff_settimane_media": 0.0,
+   "diff_settimane_t_efficaci": 0.0,
+   "settimane": 101
+  }
+ }
+}
