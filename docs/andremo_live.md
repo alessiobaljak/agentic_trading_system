@@ -1621,3 +1621,4 @@ che tocca −2% finisce più in basso una volta su due, quindi lo stop non sa di
 risalgono.
 * 18 dicembre, giro delle 08:17: raccolta 24 fonti su 25; controlli in avanti: nessuna moneta nuova, un annuncio di chiusure del 15 dicembre già visto; test di GitHub verdi; battito 07:35; scout al lavoro.
 * 18 dicembre, mattina: prova 259 (G1 e G11 che si avvicinano ai pesi nuovi solo in parte, idea dello scout delle 08:17): no in tutte e 4 le varianti; **capito**: le spese scendono di 2-6 punti l'anno ma il guadagno prima delle spese scende di 7-18, perché il segnale di G1 e G11 vale per un giorno solo.
+* 18 dicembre, giro delle 12:17: raccolta 25 fonti su 25 (89 articoli); controlli in avanti: niente di nuovo; test di GitHub verdi; battito 11:37; Bybit: le voci della lista bianca non risultano ancora usate.
