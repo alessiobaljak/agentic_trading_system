@@ -1,14 +1,14 @@
 {
  "regole": "research/programma7/DUECENTOCINQUANTACINQUESIMA.md",
  "seme": 0,
- "generato": "2026-12-17T20:32:57+00:00",
+ "generato": "2026-12-18T04:24:55+00:00",
  "fonte_ora_commit": "storia vera del repository (gh api)",
  "giudizio": "IN CORSO (0 casi con le 72 ore complete: il giudizio comincia da 30)",
- "eventi_validi_dal_18_dicembre": 0,
- "scartati_dalla_lettura": 0,
+ "eventi_validi_dal_18_dicembre": 3,
+ "scartati_dalla_lettura": 1,
  "ammessi": 0,
  "scartati_volume_o_non_attivi": 0,
- "in_attesa_dei_file_del_volume": 0,
+ "in_attesa_dei_file_del_volume": 2,
  "in_attesa_commit": 0,
  "soglie_t": {
   "30": 2.76,
@@ -97,6 +97,35 @@
   }
  },
  "gruppi_72_ore": {},
- "casi": [],
+ "casi": [
+  {
+   "posizione": 10,
+   "id": "eigenlayer",
+   "sigla": "EIGEN",
+   "nome": "EigenCloud (prev. EigenLayer)",
+   "rango": 272,
+   "ora_scritta": "2026-12-18T00:21:00+00:00",
+   "prima_apparizione": true,
+   "ora_vera": "2026-12-18T00:23:35+00:00",
+   "simbolo": "EIGENUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-17 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 11,
+   "id": "axelar",
+   "sigla": "AXL",
+   "nome": "Axelar",
+   "rango": 481,
+   "ora_scritta": "2026-12-18T04:21:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2026-12-18T04:23:14+00:00",
+   "simbolo": "AXLUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-17 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  }
+ ],
  "impronte_file_usati": {}
 }

@@ -627,6 +627,10 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
   nessuna moneta oltre il 2%; nessun errore nuovo nel registro. Esposizione lorda paper 300%, demo 283,5%. **Dal 9 novembre (39 giorni)
   demo +6,46%, paper +2,92%**. Equity: demo 1.059,50 (−1,6% in un giorno), G1 nel paper 10.770,60 (−2,1%), G11 11.397,10 (−0,8%), F5
   11.821,75 (−3,4%). Voce 14: ZRO «sì» (aggiornamento della rete Zero il 18 dicembre).
+* **18 dicembre 2026, 04:25 UTC, voce 8** (`ops/results/0839`, `0840`): 20 ordini, 19 a limite e 1 a mercato, 0 rifiutati; 5 monete non
+  disponibili sul demo (ELSA, EVAA, LIT, MMT, PIEVERSE); 32 variazioni sotto il minimo (6,7% del conto); scarto delle posizioni 6,8%,
+  nessuna moneta oltre il 2%; nessun errore nuovo nel registro. Esposizione lorda paper 300%, demo 275,5%. **Dal 9 novembre (40 giorni)
+  demo +8,51%, paper +5,60%**. Equity: demo 1.079,85, G1 nel paper 11.050,72, G11 11.827,38, F5 12.306,40. Voce 14: nessun «sì».
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,
