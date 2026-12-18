@@ -1,16 +1,16 @@
 # Stato sistema (snapshot)
-_Generato: 2026-12-18 12:25 UTC_
+_Generato: 2026-12-18 12:46 UTC_
 - macchina: non letta qui (lo stato lo fa GitHub): disco, memoria e orologio sono nella risposta «stato» della macchina
 
 ## Il bot (un solo processo: paper, demo e conto vero)
 - stato: **running** (🟢 online)
-- ultimo heartbeat: 2026-12-18 12:24 UTC
+- ultimo heartbeat: 2026-12-18 12:46 UTC
 - DRY_RUN: True
 
 ## Paper F5 (strategie nuove, eseguito dal bot)
-- stato: **acceso** (2026-12-18 11:43 UTC)
+- stato: **acceso** (2026-12-18 12:43 UTC)
 - prova a secco (2026-10-25 08:29 UTC, pesi del 2026-10-19): universo 100, 20 long, 20 short; pesi maggiori CRVUSDT -6.3%, ETHFIUSDT -6.2%, LITUSDT -6.0%, MORPHOUSDT -7.9%, POLUSDT +6.3%, TRXUSDT +38.1%, WLFIUSDT -14.2%, XMRUSDT -11.7%, ZECUSDT -5.8%, ZENUSDT -6.6%
-- equity: **$12,109.72** su $10,000 (+21.10%) · costi $51.14 · funding pagato $-1,017.86
+- equity: **$12,093.52** su $10,000 (+20.94%) · costi $51.14 · funding pagato $-1,020.25
 - posizioni: 28 long, 25 short · ultimo ribilancio 2026-12-14
 - ordini limite: 495 eseguiti su 500 · tutto a mercato sarebbe costato $80.32 · in attesa del controllo dell'ora: 0
 - pesi maggiori: HYPEUSDT -13.4%, SKYUSDT -9.9%, LITUSDT -9.7%, ZROUSDT -9.2%, FARTCOINUSDT -9.1%, ASTERUSDT -9.1%, PROMUSDT -8.3%, VVVUSDT -8.0%, ATOMUSDT +8.0%, XLMUSDT +7.8%
@@ -106,7 +106,7 @@ Funding e spese veri, in % dell'equity del giorno (funding: + incassato; spese: 
 - non letto: manca la chiave del conto demo (BINANCE_DEMO_API_KEY nel .env; c'è solo sulla macchina)
 
 ## G1 oggi, moneta per moneta: paper e demo (sola lettura)
-Letto il 2026-12-18 12:25 UTC. In % del conto, paper/demo; + comprato, − venduto. Paper G1: `/paper_g1/posizioni` (l'ultimo ribilancio, ai prezzi di allora); demo: `positionRisk`, valore della posizione ai prezzi di adesso sull'equity del conto ridotto (1,067.49 USDT). La differenza mescola esecuzione e movimento dei prezzi dal ribilancio (problema 87): lo scarto di esecuzione allo stesso prezzo è il confronto del bot, nella sezione del demo.
+Letto il 2026-12-18 12:46 UTC. In % del conto, paper/demo; + comprato, − venduto. Paper G1: `/paper_g1/posizioni` (l'ultimo ribilancio, ai prezzi di allora); demo: `positionRisk`, valore della posizione ai prezzi di adesso sull'equity del conto ridotto (1,067.49 USDT). La differenza mescola esecuzione e movimento dei prezzi dal ribilancio (problema 87): lo scarto di esecuzione allo stesso prezzo è il confronto del bot, nella sezione del demo.
 - demo: non letto: manca la chiave del conto demo (c'è solo sulla macchina)
 - HYPEUSDT -13.95/— · AEROUSDT -12.73/— · ASTERUSDT -11.10/— · SKYUSDT -8.88/— · LITUSDT -8.83/— · ZROUSDT -8.43/—
 - SOPHUSDT -8.07/— · VVVUSDT -7.94/— · AVAXUSDT +7.90/— · ADAUSDT +7.65/— · PROMUSDT -7.25/— · 1000SHIBUSDT +7.22/—
@@ -145,13 +145,13 @@ _Nessuna coppia ha passato in questo run._
 
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
-| regime | 22 | 1.7% |
-| holdout | 1 | 0.1% |
 | consistency | 17 | 1.3% |
 | total_return | 1207 | 91.4% |
+| trades | 6 | 0.5% |
+| holdout | 1 | 0.1% |
 | recovery | 64 | 4.8% |
 | pf_ex_top | 3 | 0.2% |
-| trades | 6 | 0.5% |
+| regime | 22 | 1.7% |
 
 - quasi-passaggi (un solo criterio, di poco): **1** — sono i semi delle mutazioni del run successivo
 
@@ -159,9 +159,9 @@ _Nessuna coppia ha passato in questo run._
 
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
+| consistency | 589 | 1.7% |
 | total_return | 26463 | 78.0% |
 | trades | 936 | 2.8% |
-| consistency | 589 | 1.7% |
 | holdout | 153 | 0.5% |
 | recovery | 2737 | 8.1% |
 | pf_ex_top | 242 | 0.7% |
