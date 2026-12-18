@@ -55,3 +55,10 @@ Prima di accendere, un giro di prova con l'interruttore: `sudo touch /var/lib/tr
 ferma: interruttore FERMA presente». La regola compra solo quando il segnale si accende e vende tutto quando si spegne (come la prova 34):
 niente ribilanciamenti ogni giorno. Un ordine già accettato si cancella dalla pagina del conto demo di Alpaca. Spegnendo la regola le quote
 di SPY restano: si vendono dalla pagina di Alpaca o lasciando che la regola le venda quando il segnale si spegne.
+
+## Versione con il tetto a 10.000 $ (18 dicembre 2026)
+Il proprietario: «ognuno usi 10k al massimo». La regola sul VIX usa **min(valore del conto, 10.000 $)** (`TETTO_CAPITALE` in cima a
+`strategia_vix.py`). Mentre si è dentro, vende solo se la posizione supera 11.000 $ (`MARGINE_TETTO = 1.10`), e allora scende alle quote
+che stanno in 10.000 $: un guadagno normale non fa scattare vendite. Al primo giro dopo l'installazione, se il segnale è «dentro», le 42
+quote di oggi (circa 29.000 $) scendono a circa 14; se è «fuori», vende tutto come prima. Si reinstalla come le volte prima:
+`cd /root/agentic_trading_system && git pull && sudo bash stock/servizio/installa.sh` (le chiavi non vengono richieste di nuovo).

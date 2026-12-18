@@ -6,10 +6,12 @@ dato PASS tecnico ai conti ma avverte che R=10 è un picco. Il periodo chiuso 20
 
 La regola (stock/ricerca/prova_034/REGOLE.md e VERIFICA.md):
 * PV(t) = VIX(t)² − (deviazione standard dei rendimenti giornalieri dello SPY aggiustati per i dividendi sugli ultimi 10 giorni fino a t,
-  × √252 × 100)²; se PV(t) > 0 → comprati SPY per il 100% del valore del conto; altrimenti fuori (contanti).
+  × √252 × 100)²; se PV(t) > 0 → comprati SPY per il 100% del valore usato; altrimenti fuori (contanti).
+* Dal 18 dicembre 2026 il valore usato è min(valore del conto, 10.000 $) («ognuno usi 10k al massimo»): una posizione che vale di più
+  oltre 11.000 $ (MARGINE_TETTO) si riduce alle quote che stanno in 10.000 $.
 * Segnale con le chiusure del giorno t; ordine all'asta di chiusura del giorno di borsa dopo (t+1), con un ordine «cls».
 
-Sicurezza (in più del servizio): solo SPY; quantità intere; mai oltre il 100% del valore del conto; mai vendite allo scoperto; un solo
+Sicurezza (in più del servizio): solo SPY; quantità intere; mai oltre il 100% del valore usato (al massimo 10.000 $); mai vendite allo scoperto; un solo
 ordine al giorno (identificativo con la data); niente ordini se i dati non sono di ieri o se manca qualcosa; interruttore: file
 /var/lib/trading-stock/FERMA (se c'è, o non si legge, nessun ordine nuovo).
 """
@@ -25,7 +27,13 @@ from zoneinfo import ZoneInfo
 NEW_YORK = ZoneInfo("America/New_York")
 SIMBOLO = "SPY"
 R = 10
-QUOTA_MASSIMA = 1.0               # mai oltre il 100% del valore del conto
+QUOTA_MASSIMA = 1.0               # mai oltre il 100% del valore usato (sotto)
+# 18 dic 2026, il proprietario: «ok fai in modo che ognuno usi 10k al massimo». Il valore usato dalla regola è
+# min(valore del conto, TETTO_CAPITALE): con un conto più grande la parte sopra il tetto resta in contanti; con uno più piccolo si usa il conto.
+TETTO_CAPITALE = 10_000.0
+# Mentre si è dentro, la parte in eccesso si vende solo se la posizione supera il tetto × 1,10 (11.000 $), e allora si scende alle quote che
+# stanno nel tetto: un guadagno normale dello SPY non fa scattare piccole vendite (decisione della sessione principale, 18 dicembre 2026).
+MARGINE_TETTO = 1.10
 MARGINE = 0.02                    # le quote si calcolano sul 98% del conto: il prezzo può salire fra l'ultima lettura e l'asta
 FINESTRA_PRIMA_DELLA_CHIUSURA = (20, 12)   # si ordina fra 20 e 12 minuti prima della chiusura (le aste «cls» chiudono 10 minuti prima)
 INTERRUTTORE = Path("/var/lib/trading-stock/FERMA")   # cartella del servizio, leggibile da lui (revisione del 13 dicembre)
@@ -56,6 +64,11 @@ def quote_da_comprare(valore_conto: float, prezzo: float) -> int:
     if valore_conto <= 0 or prezzo <= 0:
         return 0
     return int(math.floor(valore_conto * QUOTA_MASSIMA * (1 - MARGINE) / prezzo))
+
+
+def valore_usato(valore_conto: float) -> float:
+    """Il capitale della regola: il valore del conto, al massimo TETTO_CAPITALE (decisione del 18 dicembre 2026)."""
+    return max(0.0, min(valore_conto, TETTO_CAPITALE))
 
 
 def fermo_presente(percorso: Path) -> bool:
@@ -174,16 +187,23 @@ def giro_strategia(alpaca, alpaca_dati, http, adesso: datetime, gia_fatto: set[s
     attuali = int(float(posizioni.get(SIMBOLO, {}).get("qty", 0)))
     if attuali < 0:
         raise Fermo("posizione corta su SPY: non prevista dalla regola")
-    # come la prova 34: si cambia solo quando cambia lo stato (dentro / fuori), niente ribilanciamenti giornalieri
+    usato = valore_usato(valore)
+    # come la prova 34: si cambia solo quando cambia lo stato (dentro / fuori), niente ribilanciamenti giornalieri; in più, dal 18 dicembre,
+    # se la posizione vale più del valore usato × MARGINE_TETTO (11.000 $) si scende alle quote che stanno nel tetto, mai se ne comprano altre.
     if d["acceso"] and attuali == 0:
-        quantita, lato = quote_da_comprare(valore, prezzo), "buy"
-        if quantita * prezzo > valore * QUOTA_MASSIMA:
-            raise Fermo("ordine più grande del conto: rifiutato")
+        quantita, lato = quote_da_comprare(usato, prezzo), "buy"
+        if quantita * prezzo > usato * QUOTA_MASSIMA:
+            raise Fermo("ordine più grande del valore usato: rifiutato")
+    elif d["acceso"] and attuali * prezzo > usato * QUOTA_MASSIMA * MARGINE_TETTO:
+        obiettivo = quote_da_comprare(usato, prezzo)
+        quantita, lato = attuali - obiettivo, "sell"
+        if not 0 < quantita <= attuali:
+            raise Fermo("vendita della parte sopra il tetto fuori misura: rifiutata")
     elif not d["acceso"] and attuali > 0:
         quantita, lato = attuali, "sell"
     else:
         quantita, lato = 0, None
-    stato.update(d, fonte_vix=fonte, valore_conto=valore, prezzo_riferimento=prezzo, quote_attuali=attuali, ordine=None)
+    stato.update(d, fonte_vix=fonte, valore_conto=valore, valore_usato=usato, tetto_capitale=TETTO_CAPITALE, prezzo_riferimento=prezzo, quote_attuali=attuali, ordine=None)
     if quantita > 0:
         ordine = alpaca.ordina_alla_chiusura(SIMBOLO, quantita, lato, ID_PREFISSO + oggi)
         stato["ordine"] = {"lato": ordine.get("side"), "quantita": quantita, "stato": ordine.get("status"), "id": ordine.get("id")}

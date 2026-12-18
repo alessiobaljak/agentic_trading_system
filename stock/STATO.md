@@ -164,3 +164,9 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 * Lancio: routine nel cloud ogni giorno di borsa alle 15:40 di New York, `bash stock/demo2/giro.sh` (salva stato e giornale nel branch). Interruttore: file `stock/demo2/FERMO`.
 * Da fare (Medi del revisore, non fermano): un push fallito dopo un ordine lascia l'ordine senza riconciliazione nel giornale; la 56 sul demo decide 1-2 giorni dopo il paper perché il dato FRED arriva tardi (domanda aperta: nella prova 56 il dato del giovedì era davvero pubblicato prima della chiusura del venerdì?).
 * Consigliato al proprietario (non obbligatorio, il codice già lo vieta): spegnere la vendita allo scoperto e portare il margine a 1 sul secondo conto.
+
+## Tetto di 10.000 $ per strategia (18 dicembre 2026)
+* Il proprietario: «ok fai in modo che ognuno usi 10k al massimo e se serve 13, 88 e 96 rimettili nella demo».
+* Secondo demo (`stock/demo2/`): cinque parti fisse da 10.000 $ (20, 50, 56, 88 su IEF, 96), il resto in contanti; la 13 resta nel paper (motivo nel README). Revisione `stock/revisioni/2026-12-18-tetto-10k.md`: APPROVE.
+* Primo demo, regola sul VIX (`stock/servizio/strategia_vix.py`): entra con min(conto, 10.000 $), vende l'eccesso solo sopra 11.000 $. APPROVE nella stessa revisione. **Da reinstallare dal proprietario** (`stock/servizio/INSTALLARE.md`, «Versione con il tetto a 10.000 $»).
+* Da fare prima del 31/12 (Medio 1 del revisore): la 96 sul demo deve fermare il giro se Yahoo non ha la chiusura del giorno di borsa prima.
