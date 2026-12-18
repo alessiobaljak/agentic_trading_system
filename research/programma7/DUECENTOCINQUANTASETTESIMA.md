@@ -65,3 +65,25 @@ nel conto delle prove) e la tabella giorno per giorno (`analisi_giorno_per_giorn
 
 ## Conto delle prove
 12 varianti (4 regole × 3 strategie), una famiglia nuova: «chiudere il conto dentro la giornata a un guadagno».
+
+## Chiuso prima del calcolo (verifica di strategy-researcher, 18 dicembre 2026; letture della sessione principale)
+1. **Periodo**: i motori delle prove 158 e 174 arrivano al 5 ottobre 2026; qui si tagliano al 31 dicembre 2024 con
+   `vault.pannello_sviluppo` e le ore dello sviluppo (F5: ultima settimana quella del lunedì 23 dicembre 2024), con `controlla_serie` prima
+   di salvare. Il controllo che il motore è quello giusto si rifà sullo stesso taglio (G1: dal file già salvato della 158, ×18,46 fino al
+   31 dicembre 2024 secondo la verifica; F5: la 174 variante A tagliata).
+2. **Il valore per la soglia** è quello che il motore usa per lo stop (spese comprese, funding escluso): `Vc[h] / Vc[00:00] − 1`.
+3. **Il funding** si conta con il pro rata lineare dei motori (G1 e G11 `(h+1)/24` del giorno, F5 1/168 della settimana per ora tenuta),
+   non agli orari veri dei pagamenti: è un'approssimazione, si scrive nei risultati.
+4. La soglia si guarda alle chiusure delle **ore 0-22**; l'ora 23 coincide con le 00:00 e resta il ribilancio normale.
+5. **Soglia e stop nello stesso giorno**: vince il primo in ordine di ora; dopo lo stop si resta fuori fino al lunedì come nei motori, dopo
+   la soglia fino alle 00:00 del giorno dopo. Il massimo dello stop continua con il valore del conto.
+6. Il giorno di F5 parte dal valore alle 00:00 (il lunedì dopo il ribilancio e le sue spese, gli altri giorni senza spese).
+7. **F5 riaperta a metà settimana**: pesi `W5` della settimana × leva sul capitale del giorno, spese di apertura piene con ordine limite
+   (0,02% più lo scarto); il lunedì dopo il ribilancio normale.
+8. Riapertura di G1 e G11 con le spese di apertura del motore (limite) sul valore intero; chiusura alla soglia a mercato.
+9. Vedi punto 3.
+10. **D «al picco»**: massimo corrente delle chiusure orarie del giorno; si chiude alla prima chiusura oraria con guadagno ≤ massimo − 2
+    punti, purché il massimo già visto sia almeno +3%; l'ora che fa il massimo non chiude.
+11. La strategia senza la regola si ricalcola con lo stesso motore sugli stessi giorni tagliati (anche G11, che nel motore orario non ha un
+    riferimento salvato).
+12. **Esame**: le settimane vengono dalle serie dei giorni composte da lunedì a lunedì, come nella prova 158; 12 varianti, famiglia nuova.
