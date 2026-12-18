@@ -1,0 +1,68 @@
+"""Test di stock/demo2_dashboard.py, senza rete: i file del giro sono finti."""
+from __future__ import annotations
+
+import json
+from datetime import date
+
+from stock import demo2_dashboard as D
+from stock.demo2 import esegui as E
+
+
+def _giro_finto(cartella, prezzo_spy=600.0):
+    """Lo stato dopo il giro del 18/12/2026: la 20 e la 50 comprano SPY, le altre restano in contanti; la 56 ha deciso il 18/12."""
+    q20, q50 = 16.0, 15.0
+    parti = {s: {"simbolo": x, "capitale_iniziale": 10_000.0, "contanti": 10_000.0, "quote": 0.0} for s, x in E.STRATEGIE.items()}
+    parti["20-vigilia"].update(contanti=10_000.0 - q20 * 599.0, quote=q20)
+    parti["50-VIX9D"].update(contanti=10_000.0 - q50 * 599.0, quote=q50)
+    stato = {"parti": parti, "pesi": {"20-vigilia": 1.0, "50-VIX9D": 1.0, "56-incertezza": 0.0, "88-IEF-fine-mese": 0.0, "96-volatilità": 0.0},
+             "decisioni_56": {"2026-12-18": {"peso": 0.0}}, "giri": {"2026-12-18": {}}, "in_volo": {}}
+    (cartella / "stato.json").write_text(json.dumps(stato), encoding="utf-8")
+    righe = [
+        {"data": "2026-12-18", "ora_ny": "15:41:02", "simbolo": "SPY", "pesi": "20=1|50=1|56=0|96=0 ferma", "ordine": "buy 31",
+         "prezzo_riferimento": "598.5", "prezzo_eseguito": "599.0", "quantita_eseguita": "31", "stato": "filled", "valore_conto": "100000.00",
+         "chiusura_del_giorno": f"{prezzo_spy}"},
+        {"data": "2026-12-18", "ora_ny": "15:41:02", "simbolo": "IEF", "pesi": "88=0", "ordine": "nessuno", "prezzo_riferimento": "95.1",
+         "stato": "nessun ordine: posizione gia' giusta", "valore_conto": "100000.00"},
+    ]
+    E.scrivi_giornale(righe, cartella / "giornale.csv")
+
+
+def test_prima_del_primo_giro(tmp_path):
+    d = D.costruisci(tmp_path, oggi=date(2026, 12, 18))
+    assert d["primo_giro"] and d["messaggio"] and d["ordini"] == []
+    per = {p["numero"]: p for p in d["parti"]}
+    assert set(per) == {20, 50, 56, 88, 96}
+    assert all(p["partenza"] == 10_000 and p["valore"] is None and not p["dentro"] for p in per.values())
+    # le date dalle funzioni del paper e del demo
+    assert per[20]["prossima"]["data"] == "2026-12-18" and "4/1/2027" in per[20]["prossima"]["testo"]
+    assert "dall'8/1/2027 al 25/1/2027" in per[20]["prossima"]["testo"]
+    assert per[88]["prossima"]["data"] == "2026-12-28" and "31/12/2026" in per[88]["prossima"]["testo"]
+    assert per[96]["prossima"]["data"] == "2026-12-21"
+    assert per[56]["prossima"]["data"] == "2026-12-18"
+    assert per[50]["prossima"]["data"] == "2026-12-18"
+    assert "—" not in json.dumps(d, ensure_ascii=False)
+
+
+def test_dopo_un_giro(tmp_path):
+    _giro_finto(tmp_path)
+    d = D.costruisci(tmp_path, oggi=date(2026, 12, 19))
+    assert not d["primo_giro"] and d["ultimo_giro"] == "2026-12-18" and d["prossimo_giro"] == "2026-12-21"
+    per = {p["numero"]: p for p in d["parti"]}
+    assert per[20]["dentro"] and per[20]["quote"] == 16.0
+    assert per[20]["valore"] == round(10_000 - 16 * 599 + 16 * 600, 2) and per[20]["guadagno"] == 16.0
+    assert not per[56]["dentro"] and per[56]["valore"] == 10_000 and per[56]["guadagno"] == 0
+    assert per[96]["ferma"] and not per[20]["ferma"]
+    assert per[20]["prossima"]["testo"].startswith("Tiene lo SPY fino al 4/1/2027")
+    assert per[56]["prossima"]["data"] == "2026-12-24"              # la decisione del 18/12 è già presa; il 25/12 è festa
+    assert per[96]["prossima"]["data"] == "2026-12-21"              # decisione del 18/12 eseguita al giro dopo
+    somma = sum(p["valore"] for p in d["parti"])
+    assert d["conto"]["parti"] == round(somma, 2) and d["conto"]["contanti_non_usati"] == round(100_000 - somma, 2)
+    assert d["ordini"] == [{"data": "2026-12-18", "ora_ny": "15:41", "simbolo": "SPY", "lato": "compra", "quantita": 31.0, "prezzo": 599.0,
+                            "stato": "eseguito"}]
+
+
+def test_dopo_l_uscita_della_20(tmp_path):
+    d = D.prossima_mossa("20-vigilia", date(2027, 1, 5), {})
+    assert d["data"] == "2027-01-08" and d["testo"].startswith("Compra lo SPY alle 15:40 dell'8/1/2027")
+    d = D.prossima_mossa("96-volatilità", date(2026, 12, 22), {})
+    assert d["data"] == "2027-01-04"                                 # decide il 31/12, il 1/1 è festa

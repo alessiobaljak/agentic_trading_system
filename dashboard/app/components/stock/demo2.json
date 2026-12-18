@@ -1,0 +1,123 @@
+{
+ "aggiornato": "2026-12-18T13:55-05:00",
+ "primo_giro": true,
+ "messaggio": "Primo giro venerdì 18/12/2026 alle 15:40 di New York: per ora le cinque parti sono in contanti.",
+ "ultimo_giro": null,
+ "prossimo_giro": "2026-12-18",
+ "conto": {
+  "valore": null,
+  "parti": null,
+  "partenza_parti": 50000.0,
+  "contanti_non_usati": null
+ },
+ "parti": [
+  {
+   "chiave": "20-vigilia",
+   "numero": 20,
+   "nome": "Le feste di borsa",
+   "simbolo": "SPY",
+   "partenza": 10000.0,
+   "valore": null,
+   "guadagno": null,
+   "guadagno_pct": null,
+   "quote": 0.0,
+   "dentro": false,
+   "voluta_dentro": null,
+   "prezzo": null,
+   "prezzo_del": null,
+   "ferma": false,
+   "prossima": {
+    "regola": "Lo SPY dai 5 giorni di borsa prima di una festa ai 5 dopo.",
+    "testo": "Compra lo SPY alle 15:40 del 18/12/2026 e lo tiene fino al 4/1/2027. Poi dall'8/1/2027 al 25/1/2027.",
+    "data": "2026-12-18"
+   }
+  },
+  {
+   "chiave": "50-VIX9D",
+   "numero": 50,
+   "nome": "La paura a breve (VIX a 9 giorni)",
+   "simbolo": "SPY",
+   "partenza": 10000.0,
+   "valore": null,
+   "guadagno": null,
+   "guadagno_pct": null,
+   "quote": 0.0,
+   "dentro": false,
+   "voluta_dentro": null,
+   "prezzo": null,
+   "prezzo_del": null,
+   "ferma": false,
+   "prossima": {
+    "regola": "Ogni giorno: SPY se ieri il VIX a 9 giorni non superava il VIX, fuori se lo superava.",
+    "testo": "Controlla ogni giorno alle 15:40; il prossimo giro è venerdì 18/12/2026.",
+    "data": "2026-12-18"
+   }
+  },
+  {
+   "chiave": "56-incertezza",
+   "numero": 56,
+   "nome": "L'incertezza dai giornali",
+   "simbolo": "SPY",
+   "partenza": 10000.0,
+   "valore": null,
+   "guadagno": null,
+   "guadagno_pct": null,
+   "quote": 0.0,
+   "dentro": false,
+   "voluta_dentro": null,
+   "prezzo": null,
+   "prezzo_del": null,
+   "ferma": false,
+   "prossima": {
+    "regola": "Una volta a settimana: fuori dallo SPY per una settimana se l'incertezza nei giornali è salita molto.",
+    "testo": "Prossima decisione: venerdì 18/12/2026, con l'incertezza fino al 17/12/2026. Esegue alle 15:40 del primo giro in cui il dato è uscito, di solito il lunedì o il martedì dopo.",
+    "data": "2026-12-18"
+   }
+  },
+  {
+   "chiave": "88-IEF-fine-mese",
+   "numero": 88,
+   "nome": "Titoli di Stato a fine mese",
+   "simbolo": "IEF",
+   "partenza": 10000.0,
+   "valore": null,
+   "guadagno": null,
+   "guadagno_pct": null,
+   "quote": 0.0,
+   "dentro": false,
+   "voluta_dentro": null,
+   "prezzo": null,
+   "prezzo_del": null,
+   "ferma": false,
+   "prossima": {
+    "regola": "I titoli di Stato (IEF) negli ultimi 3 giorni di borsa del mese.",
+    "testo": "Compra l'IEF alle 15:40 del 28/12/2026 e lo tiene fino al 31/12/2026. Poi dal 26/1/2027 al 29/1/2027.",
+    "data": "2026-12-28"
+   }
+  },
+  {
+   "chiave": "96-volatilità",
+   "numero": 96,
+   "nome": "Fuori quando la borsa è agitata",
+   "simbolo": "SPY",
+   "partenza": 10000.0,
+   "valore": null,
+   "guadagno": null,
+   "guadagno_pct": null,
+   "quote": 0.0,
+   "dentro": false,
+   "voluta_dentro": null,
+   "prezzo": null,
+   "prezzo_del": null,
+   "ferma": false,
+   "prossima": {
+    "regola": "Decide l'ultimo giorno di borsa del mese: SPY se la borsa è calma, contanti se è agitata.",
+    "testo": "Decide alla chiusura del 18/12/2026; se cambia, esegue alle 15:40 del 21/12/2026.",
+    "data": "2026-12-21"
+   }
+  }
+ ],
+ "ordini": [],
+ "ha_stato_md": false,
+ "fonte": "stock/demo2/stato.json, giornale.csv e STATO_DEMO2.md (scritti dal giro delle 15:40 di New York, stock/demo2/esegui.py)"
+}
