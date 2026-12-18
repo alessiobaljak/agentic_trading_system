@@ -165,3 +165,11 @@ La sessione non può: niente accesso a Binance, a Firebase e alla macchina.
   valgono con F5 e 1.000.
 * 3 dicembre 2026, 08:39 UTC: **riavvio del bot** con l'ok del proprietario (`ops/results/0800`): il processo esegue il commit d4ce6c0
   (con F5 e il tetto di 1.000); conto vero spento (manca l'interruttore), DRY_RUN vero, nessun errore (`ops/results/0801`, `0802`).
+
+**18 dicembre 2026: la miscela F5 e G11 pronta, spenta.** Il proprietario: «F5 e prepara la miscela». Il conto vero resta su F5 per
+l'apertura di gennaio. Pronto `bot/portafoglio/miscela.py`: con `conto_vero.STRATEGIA = "F5+G11"` il giro del conto vero compone ogni giorno
+`data/miscela_f5_g11.json` (0,5 × F5 del lunedì + 0,5 × G11 del giorno, posizione netta per moneta) dai file del paper e lo esegue come la
+decisione di F5; età massima della decisione 26 ore; dopo lo stop sul conto riparte il lunedì dopo, come F5. Accendere la miscela vuol dire
+cambiare quella riga in un commit, la revisione del codice degli ordini e la versione approvata dal proprietario dalla dashboard; prima,
+la sua scelta della regola che decide la miscela (esame in vigore o regola delle compagne). Numeri: `allocazione/CONFRONTO_GENNAIO_RISULTATI.md`
+(«come il bot»); la versione con la parte di F5 che deriva nella settimana rende di più (backlog P48).

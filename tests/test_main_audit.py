@@ -310,6 +310,20 @@ def test_l_ordine_dei_giri_ogni_conto_subito_dopo_il_suo_paper(monkeypatch):
     assert b.ordine == ["paper_f5", "conto_vero", "paper_g1", "demo_g1", "paper_g11", "paper_g1n", "paper_eventi"]
 
 
+def test_con_la_miscela_il_conto_vero_gira_anche_dopo_il_paper_di_g11(monkeypatch):
+    """Revisione del 18 dicembre 2026, C389: con la miscela F5 e G11 (spenta: `conto_vero.STRATEGIA` resta «F5») il conto vero esegue
+    anche la decisione di G11 del giorno, quindi gira una seconda volta subito dopo il paper di G11; con F5 l'ordine resta quello di
+    prima (il test sopra)."""
+    b = _bot_run(monkeypatch, fermo=True)
+    b.conto_vero.STRATEGIA = "F5+G11"
+    TradingBot.run(b, max_iterations=1, sleep_s=0)
+    assert b.ordine == ["paper_f5", "conto_vero", "paper_g1", "demo_g1", "paper_g11", "conto_vero", "paper_g1n", "paper_eventi"]
+    b = _bot_run(monkeypatch, fermo=True)
+    b.conto_vero.STRATEGIA = "F5"
+    TradingBot.run(b, max_iterations=1, sleep_s=0)
+    assert b.ordine == ["paper_f5", "conto_vero", "paper_g1", "demo_g1", "paper_g11", "paper_g1n", "paper_eventi"]
+
+
 def test_ogni_conto_legge_solo_la_decisione_del_paper_che_lo_precede():
     """Il conto vero esegue F5 (dal 3 dicembre 2026: il file che il paper di F5 scrive; niente eventi), il demo esegue G1 (il file
     del paper di G1): nessuno dei due legge un file di G11, di G1 neutra o degli eventi del giro in corso, né quello dell'altro."""

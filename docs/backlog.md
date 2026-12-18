@@ -1020,6 +1020,26 @@ scrivono con e senza le serie a incasso quasi fisso.
   prova sulle ore: riscaricare le 32 monete e rifare le barre dai minuti; e mettere `research/data` al riparo (una copia fuori dal
   contenitore, da decidere con il proprietario se costa).
 
+### P49. I punti aperti delle revisioni del 18 dicembre 2026 (miscela e Bybit; `reviews/reports/2026-12-18-miscela-f5-g11-2.md`, `2026-12-18-bybit-dalla-macchina-2.md`)
+Miscela (spenta; prima di accenderla, insieme, con una revisione): **C395** togliere `compra_dal` solo quando la decisione si esegue davvero
+(con due file del paper sbagliati insieme ricompra prima del lunedì); C393 nel doppio guasto (stato e copia persi) lo stato ricostruito
+non ha `compra_dal`; C389 fatto. Decisioni del proprietario: **C392/C394** con la miscela il «riparti» a mano ricompra alla mezzanotte
+dopo o il lunedì? **C352** dopo uno stop di sabato o domenica si riparte il lunedì subito dopo (la ricerca aspetta 3 giorni). Bybit
+(approvato, si può lanciare): C396 `fullmatch` sui nomi; C397 una risposta che non è un oggetto ferma il lancio senza scrivere il motivo;
+C398 gli altri errori dell'interfaccia lasciano un file vuoto che non si riprova; C399 testi «BTC ed ETH» e un test del 403 lungo; C400
+`bybit-prova` con un 403 senza «country» tiene l'agente fermo circa 6 minuti; C386 dopo il lancio guardare il battito. Regola di metodo:
+per i file che la macchina esegue come root, prima la revisione e poi il commit, anche per le correzioni chieste dal revisore.
+
+### P48. La miscela F5 e G11 sul conto vero: la parte di F5 che deriva nella settimana (18 dicembre 2026)
+Il codice preparato (`bot/portafoglio/miscela.py`, spento: `conto_vero.STRATEGIA` resta «F5») riporta ogni giorno tutto il conto a
+0,5 × F5 del lunedì + 0,5 × G11 del giorno. Nel confronto per gennaio (`allocazione/CONFRONTO_GENNAIO_RISULTATI.md`, sezione «come il
+bot») rende **circa 5 punti l'anno meno** delle due parti tenute separate (2021-2026 +124% contro +129% l'anno, Sharpe 2,28 contro 2,33;
+periodo chiuso +107% contro +114%), con le spese quasi uguali: la differenza viene dal riportare ogni giorno la parte di F5 ai pesi del
+lunedì, cioè vendere ogni giorno un po' di quello che sale nella settimana. Da fare, se il proprietario accende la miscela: la parte di F5
+con i pesi che derivano come una posizione tenuta (le quantità e i prezzi del paper di F5, `quantita` e `prezzi_rif` in
+`data/paper_f5.json`, con i prezzi del momento del ribilancio), misurata prima nel motore della ricerca. Non fatto ora perché chiede i
+prezzi dentro il ribilancio, cioè più codice nel percorso degli ordini, per una miscela che parte solo dopo l'apertura di gennaio.
+
 ### P47. Lo scaricatore di Bybit dalla macchina: i punti della revisione del 18 dicembre 2026 (`reviews/reports/2026-12-18-bybit-dalla-macchina.md`)
 Approvato. Corretti prima del commit: C377 (si ferma sotto i 2 GB liberi), C378 (composizione riga per riga, poca memoria), C379 (blocco
 `flock`), C380 (nomi delle monete controllati), C381 (file provvisori fuori da `ops/results`), C382 (errori passeggeri 10000 e 10018

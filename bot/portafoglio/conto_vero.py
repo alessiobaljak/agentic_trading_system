@@ -115,6 +115,7 @@ import requests
 
 from bot.config import _get_bool_sicuro
 from bot.portafoglio import demo_binance as demo
+from bot.portafoglio import miscela
 
 _IMPORTATO_ALLE = time.time()          # se l'ora d'avvio del processo non si legge, i file cambiati dopo l'import di questo modulo
 RADICE = demo.RADICE
@@ -181,10 +182,28 @@ CAPITALE_MINIMO = 500.0                # USDT (revisione del 3 dicembre, C285 e 
 # (`docs/decisioni_del_proprietario.md`): il conto vero torna a F5 (come dal 25 al 28 novembre; G1 dal 28 novembre al 3 dicembre) e
 # legge lo stato del paper di F5; il demo resta su G1. Il codice resta generico: la strategia, il suo file e l'età massima della
 # decisione sono questi quattro (i test di G1 lo provano con una sottoclasse, `tests/test_conto_vero_g1.py`).
+# 18 dicembre 2026, il proprietario: «F5 e prepara la miscela» (F5 per l'apertura di gennaio; la miscela F5 e G11 metà e metà pronta,
+# da accendere solo con il suo sì): la seconda riga di ``STRATEGIE`` (`bot/portafoglio/miscela.py`, un file di decisione composto ogni
+# giorno da quelli del paper di F5 e di G11). Si sceglie solo cambiando ``STRATEGIA`` qui sotto, in un commit che passa dalla
+# revisione del codice degli ordini e che il proprietario approva dalla dashboard (la condizione (c) in cima).
+FILE_PAPER_F5 = RADICE / "data" / "paper_f5.json"     # scritto da `f5.PaperF5` il lunedì
+FILE_PAPER_G11 = RADICE / "data" / "paper_g11.json"   # scritto da `f5.PaperG11` ogni giorno
+FILE_MISCELA = RADICE / "data" / "miscela_f5_g11.json"   # scritto da `miscela.aggiorna` nel giro del conto vero, solo con la miscela
+STRATEGIE = {
+    # F5 decide il lunedì alle 00:05 UTC; oltre 8 giorni e 2 ore il paper si è fermato
+    "F5": {"file": FILE_PAPER_F5, "eta_s": 8 * 86400 + 2 * 3600, "quando": "il lunedì a mezzanotte UTC, alle 00:05",
+           "riparte_il_lunedi": False},
+    # la miscela decide ogni giorno (G11 ogni giorno, F5 il lunedì): oltre 26 ore la decisione è vecchia, come G1 sul demo; dopo lo stop
+    # sul conto riparte il primo lunedì dopo il giorno dello stop, come F5 («va bene il lunedì dopo», 12 dicembre 2026)
+    miscela.STRATEGIA: {"file": FILE_MISCELA, "eta_s": 26 * 3600,
+                        "quando": "ogni giorno alle 00:05 UTC (metà G11 del giorno, metà F5 del lunedì)",
+                        "riparte_il_lunedi": True},
+}
 STRATEGIA = "F5"
-FILE_STRATEGIA = RADICE / "data" / "paper_f5.json"   # scritto da `f5.PaperF5` il lunedì
-ETA_MASSIMA_DECISIONE_S = 8 * 86400 + 2 * 3600   # F5 decide il lunedì alle 00:05 UTC; oltre 8 giorni e 2 ore il paper si è fermato
-QUANDO_DECIDE = "il lunedì a mezzanotte UTC, alle 00:05"   # nel log dell'accensione
+FILE_STRATEGIA = STRATEGIE[STRATEGIA]["file"]
+ETA_MASSIMA_DECISIONE_S = STRATEGIE[STRATEGIA]["eta_s"]
+QUANDO_DECIDE = STRATEGIE[STRATEGIA]["quando"]   # nel log dell'accensione
+RIPARTE_IL_LUNEDI = STRATEGIE[STRATEGIA]["riparte_il_lunedi"]
 # problema 64: «saldo vero sotto il valore del bot» (un prelievo) ferma gli ordini nuovi solo oltre lo 0,5% del valore (almeno 1 USDT)
 # e in 3 letture di fila a un minuto l'una dall'altra. Con 280 USDT la tolleranza è 1,40: un giro di funding di G1 (40 monete, 560
 # USDT lordi, 0,01%) muove 0,06 USDT, le commissioni di un ribilancio intero (circa 150 USDT a 0,05%) 0,08; un utile o una perdita
@@ -395,6 +414,7 @@ class ContoVeroG1(demo.DemoG1):
     SOMMA_PESI_MASSIMA, PESO_MASSIMO_MONETA = SOMMA_PESI_MASSIMA, PESO_MASSIMO_MONETA
     STRATEGIA = STRATEGIA                       # F5 (dal 3 dicembre 2026, decisione del proprietario; G1 dal 28 novembre al 3 dicembre)
     ETA_MASSIMA_DECISIONE_S, QUANDO_DECIDE = ETA_MASSIMA_DECISIONE_S, QUANDO_DECIDE
+    RIPARTE_IL_LUNEDI = RIPARTE_IL_LUNEDI
     VALORE_MASSIMO_PER_ORDINI = VALORE_MASSIMO_PER_ORDINI
     CAPITALE_MINIMO = CAPITALE_MINIMO
     TOLLERANZA_SALDO, TOLLERANZA_SALDO_MINIMA, LETTURE_SALDO_SOTTO = TOLLERANZA_SALDO, TOLLERANZA_SALDO_MINIMA, LETTURE_SALDO_SOTTO
@@ -411,7 +431,8 @@ class ContoVeroG1(demo.DemoG1):
     def __init__(self, fb, cliente: Optional[ClienteVero] = None, file_stato: Path = FILE_STATO, file_g1: Path = FILE_STRATEGIA,
                  interruttore: Path = INTERRUTTORE, file_chiudi: Path = FILE_CHIUDI,
                  file_capitale: Path = FILE_CAPITALE, verifica_codice: Optional[Callable[[], Optional[str]]] = None,
-                 radice: Path = RADICE, avvisa: Optional[Callable[[str], None]] = None) -> None:
+                 radice: Path = RADICE, avvisa: Optional[Callable[[str], None]] = None,
+                 file_f5: Path = FILE_PAPER_F5, file_g11: Path = FILE_PAPER_G11) -> None:
         if cliente is not None and not isinstance(cliente, ClienteVero):
             raise TypeError("il conto vero parla solo con ClienteVero (fapi.binance.com)")
         # nessun file per il «riparti» (12 novembre 2026): alla classe del demo va un file sempre vuoto, e `_comando_file` qui sotto
@@ -419,6 +440,7 @@ class ContoVeroG1(demo.DemoG1):
         super().__init__(fb, cliente=cliente, file_stato=file_stato, file_g1=file_g1, interruttore=interruttore,
                          file_chiudi=file_chiudi, file_riparti=NESSUN_FILE, file_capitale=file_capitale, avvisa=avvisa)
         self.radice = Path(radice)
+        self.file_f5, self.file_g11 = Path(file_f5), Path(file_g11)   # le due parti della miscela (solo con ``STRATEGIA`` «F5+G11»)
         self._versione: dict = {}                         # HEAD del repository all'avvio del processo (`commit_in_esecuzione`)
         self._approvata: Optional[str] = None             # il commit approvato letto da Firebase all'ultimo controllo
         self._versione_muta = 0                           # controlli di fila senza risposta di Firebase
@@ -502,10 +524,53 @@ class ContoVeroG1(demo.DemoG1):
 
     def tick(self, now: float) -> None:
         self._ora_del_giro = now
+        self._aggiorna_miscela()
         try:
             self._giro_del_conto_vero(now)
         finally:                                       # C364: la copia dello stato una volta per giro, dopo le chiusure
             self._copia_su_firebase()
+
+    def _aggiorna_miscela(self) -> None:
+        """Con la miscela (``STRATEGIA`` «F5+G11»), prima del giro: il file della decisione (``file_g1``) composto da quelli del paper di
+        F5 e di G11 (`miscela.aggiorna`), solo se c'è una decisione nuova con le due parti giuste; con F5 niente. Un errore qui non
+        ferma il giro: il file resta quello di prima, e una decisione vecchia non si esegue (``ETA_MASSIMA_DECISIONE_S``)."""
+        if self.STRATEGIA != miscela.STRATEGIA:
+            return
+        try:
+            # C388: il file della decisione non è mai uno dei due file del paper (la miscela li leggerebbe e ne riscriverebbe uno)
+            if Path(self.file_g1).resolve() in {Path(self.file_f5).resolve(), Path(self.file_g11).resolve()}:
+                raise ValueError(f"il file della decisione {self.file_g1} è un file del paper")
+            miscela.aggiorna(self.file_f5, self.file_g11, self.file_g1)
+        except Exception as exc:  # noqa: BLE001
+            print(f"[{self.NOME}] miscela: file della decisione non aggiornato ({type(exc).__name__}: {exc})")
+
+    def _compra_dal_dopo_lo_stop(self, giorno_stop: int) -> Optional[int]:
+        """Con la miscela, che decide ogni giorno, il primo giorno in cui si compra dopo lo stop sul conto: il primo lunedì dopo il
+        giorno dello stop (il proprietario, 12 dicembre 2026: «va bene il lunedì dopo»; F5 decide solo il lunedì e ci arriva da sola).
+        Con F5 None: vale ``ultimo_giorno`` come prima. Revisione del 18 dicembre, C387: un campo a parte (``compra_dal``), perché un
+        ``ultimo_giorno`` nel futuro il giro del demo lo azzera (problema 45) e la miscela ricomprerebbe il giorno dopo."""
+        if not self.RIPARTE_IL_LUNEDI:
+            return None
+        return miscela.lunedi_di(giorno_stop) + 7
+
+    def _aspetta_il_lunedi(self, st: dict, giorno: int) -> bool:
+        """Vero se la decisione del giorno ``giorno`` viene prima di ``compra_dal`` (la miscela dopo lo stop aspetta il lunedì): niente
+        ordini nuovi, senza allarme. Alla prima decisione da ``compra_dal`` in poi il campo si toglie."""
+        try:
+            compra_dal = int(st.get("compra_dal") or 0)
+        except (TypeError, ValueError):
+            compra_dal = 0
+        if not compra_dal:
+            st.pop("compra_dal", None)
+            return False
+        if giorno and int(giorno) >= compra_dal:
+            st.pop("compra_dal", None)
+            return False
+        return True
+
+    def _decisione_da_non_eseguire(self, st: dict, now: float, giorno: int, fuori: Optional[str]) -> bool:
+        da_non = super()._decisione_da_non_eseguire(st, now, giorno, fuori)
+        return self._aspetta_il_lunedi(st, giorno) or da_non
 
     def _giro_del_conto_vero(self, now: float) -> None:
         self._esiti_del_telefono()                     # problema 211: anche da spento, quando il giro del demo qui sotto non parte
@@ -813,7 +878,8 @@ class ContoVeroG1(demo.DemoG1):
             if st.get(k) is not None and not isinstance(st[k], dict):
                 raise ValueError(f"copia malformata: «{k}» non è un oggetto")
         cr = st.get("conto_ridotto")
-        numeri = [st.get("massimo"), st.get("capitale_iniziale"), st.get("ultimo_giorno"), (st.get("redditi") or {}).get("somma")]
+        numeri = [st.get("massimo"), st.get("capitale_iniziale"), st.get("ultimo_giorno"), (st.get("redditi") or {}).get("somma"),
+                  st.get("compra_dal")]
         numeri += [cr["capitale"], cr["valore_vero_all_avvio"]] if cr else []
         for v in numeri:
             if v is not None and not math.isfinite(float(v)):
@@ -1160,8 +1226,13 @@ class ContoVeroG1(demo.DemoG1):
         giorno_stop = int(float(fermo.get("ora") or now) // 86400)
         if not st.get("fermo"):
             st["ultimo_giorno"] = max(int(ultimo_prima or 0), giorno_stop)
+            compra_dal = self._compra_dal_dopo_lo_stop(giorno_stop)
+            dopo_il = giorno_stop
+            if compra_dal is not None:
+                st["compra_dal"] = compra_dal
+                dopo_il = compra_dal - 1
             nota = {"ora": now, "stop": fermo.get("ora"), "motivo": fermo.get("motivo"),
-                    "compra_alla_decisione_dopo_il": time.strftime("%Y-%m-%d", time.gmtime(giorno_stop * 86400))}
+                    "compra_alla_decisione_dopo_il": time.strftime("%Y-%m-%d", time.gmtime(dopo_il * 86400))}
             self._scrivi("ripartenza_da_sola", nota)
             print(f"[{self.NOME}] ripartito da solo dopo lo stop ({fermo.get('motivo')}): compra alla prima decisione di "
                   f"{self.STRATEGIA} dopo il {nota['compra_alla_decisione_dopo_il']}")
@@ -1194,8 +1265,9 @@ class ContoVeroG1(demo.DemoG1):
 
     def _dopo_il_fermo(self, motivo: str) -> str:
         if self.RIPARTENZA_DA_SOLA and str(motivo).startswith("stop sul conto"):
+            quando = "il primo lunedì dopo il giorno dello stop" if self.RIPARTE_IL_LUNEDI else "dopo il giorno dello stop"
             return ("riparte da solo dal giorno dopo, a conto vuoto e sopra il pavimento, e compra alla prima decisione di "
-                    f"{self.STRATEGIA} dopo il giorno dello stop; per tenerlo fermo premi «Tieni fermo» nella dashboard entro la "
+                    f"{self.STRATEGIA} {quando}; per tenerlo fermo premi «Tieni fermo» nella dashboard entro la "
                     "mezzanotte UTC")
         return "il conto resta fermo fino al «riparti» in due passi dalla dashboard"
 
@@ -1619,7 +1691,11 @@ class ContoVeroG1(demo.DemoG1):
             giorno = int(json.loads(self.file_g1.read_text(encoding="utf-8")).get("ultimo_lunedi", 0))
         except Exception:  # noqa: BLE001
             return False
-        return giorno > int(st.get("ultimo_giorno") or 0)
+        try:
+            compra_dal = int(st.get("compra_dal") or 0)       # C387: la miscela dopo lo stop aspetta il lunedì anche qui
+        except (TypeError, ValueError):
+            compra_dal = 0
+        return giorno > int(st.get("ultimo_giorno") or 0) and giorno >= compra_dal
 
     def _vuoto_da_spento(self, c: ClienteVero, st: dict, now: float) -> None:
         """Senza interruttore o con `DRY_RUN` vero, ogni minuto: se Binance dice il conto vuoto (niente posizioni, niente ordini

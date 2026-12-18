@@ -88,6 +88,9 @@ data/paper_f5.json
 data/paper_f5.tmp
 data/paper_eventi.json
 data/paper_eventi.tmp
+# la decisione della miscela F5 e G11 del conto vero (bot/portafoglio/miscela.py; revisione del 18 dicembre 2026, C391)
+data/miscela_f5_g11.json
+data/miscela_f5_g11.json.tmp
 
 # chiavi private (conto demo di Binance): mai nel repository
 *.pem

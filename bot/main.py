@@ -2759,6 +2759,14 @@ class TradingBot:
                 self.paper_g11.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[paper_g11] errore: {exc}")
+            # la miscela F5 e G11 del conto vero (bot/portafoglio/miscela.py, spenta finché `conto_vero.STRATEGIA` è «F5»): decide con
+            # il file di G11 del giorno, quindi il conto vero gira una seconda volta subito dopo il paper di G11, come ogni conto dopo il
+            # paper di cui esegue la decisione (audit del 26 novembre 2026, ordini-7; revisione del 18 dicembre, C389). Con F5 niente.
+            try:
+                if self.conto_vero is not None and getattr(self.conto_vero, "STRATEGIA", None) == "F5+G11":
+                    self.conto_vero.tick(time.time())
+            except Exception as exc:  # noqa: BLE001
+                print(f"[conto_vero] errore: {exc}")
             try:
                 self.paper_g1n.tick(time.time())
             except Exception as exc:  # noqa: BLE001
