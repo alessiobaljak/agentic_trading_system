@@ -1,0 +1,70 @@
+{
+ "da_sole_contro_le_basi": {
+  "dev_F5": 4.440892098500626e-16,
+  "dev_G1": 2.220446049250313e-16,
+  "dev_G11": 2.220446049250313e-16,
+  "dev_G1N": 1.6653345369377348e-15,
+  "chiuso_F5": 2.220446049250313e-16,
+  "chiuso_G1": 2.220446049250313e-16,
+  "chiuso_G11": 2.220446049250313e-16,
+  "chiuso_G1N": 2.220446049250313e-16
+ },
+ "conto_a_parte_sola_contro_simula2": {
+  "dev_F5": {
+   "E_differenza_relativa_massima": 1.1102230246251565e-15,
+   "stop": [
+    2,
+    2
+   ]
+  },
+  "dev_G1": {
+   "E_differenza_relativa_massima": 2.4424906541753444e-15,
+   "stop": [
+    1,
+    1
+   ]
+  },
+  "dev_G11": {
+   "E_differenza_relativa_massima": 8.881784197001252e-16,
+   "stop": [
+    1,
+    1
+   ]
+  },
+  "dev_G1N": {
+   "E_differenza_relativa_massima": 1.6653345369377348e-15,
+   "stop": [
+    1,
+    1
+   ]
+  },
+  "chiuso_F5": {
+   "E_differenza_relativa_massima": 4.440892098500626e-16,
+   "stop": [
+    1,
+    1
+   ]
+  },
+  "chiuso_G1": {
+   "E_differenza_relativa_massima": 6.661338147750939e-16,
+   "stop": [
+    0,
+    0
+   ]
+  },
+  "chiuso_G11": {
+   "E_differenza_relativa_massima": 8.881784197001252e-16,
+   "stop": [
+    0,
+    0
+   ]
+  },
+  "chiuso_G1N": {
+   "E_differenza_relativa_massima": 3.3306690738754696e-16,
+   "stop": [
+    0,
+    0
+   ]
+  }
+ }
+}
