@@ -1020,6 +1020,15 @@ scrivono con e senza le serie a incasso quasi fisso.
   prova sulle ore: riscaricare le 32 monete e rifare le barre dai minuti; e mettere `research/data` al riparo (una copia fuori dal
   contenitore, da decidere con il proprietario se costa).
 
+### P47. Lo scaricatore di Bybit dalla macchina: i punti della revisione del 18 dicembre 2026 (`reviews/reports/2026-12-18-bybit-dalla-macchina.md`)
+Approvato. Corretti prima del commit: C377 (si ferma sotto i 2 GB liberi), C378 (composizione riga per riga, poca memoria), C379 (blocco
+`flock`), C380 (nomi delle monete controllati), C381 (file provvisori fuori da `ops/results`), C382 (errori passeggeri 10000 e 10018
+riprovati), C383 (blocco per paese letto su 4000 byte, errori dell'elenco scritti nello stato), C384 (testi, `__init__.py`), C385 (test).
+Aperti: **C386** il primo push dell'agente porta 50-85 MB in una volta (limite di 120 s): dopo il lancio guardare che il battito avanzi;
+i file del 2025-2026 stanno in chiaro nel repository (il periodo chiuso resta una regola dei programmi, come per i dati di Binance: da
+far vedere al revisore delle prove alla prima prova che li usa); le finestre di open interest e del rapporto dei conti si fermano alla
+prima finestra vuota (una moneta ferma più di 200 giorni e poi tornata perde la parte vecchia).
+
 ### P46. La ripartenza dopo lo stop nel motore orario di G1 della prova 158 (trovato il 18 dicembre 2026 dal ricercatore della 257)
 `research/programma7/novantaseiesima.py` calcola il «primo lunedì ≥ stop + 3» con `lun_ok(k + 3)` sull'indice del giorno nel periodo, non
 sul giorno dall'epoca: lo stop di G1 al 300% del 16 gennaio 2024 riparte venerdì 19 invece che lunedì 22. La prova 174 (F5) usa i giorni
