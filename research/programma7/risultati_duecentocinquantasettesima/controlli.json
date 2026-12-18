@@ -1,0 +1,90 @@
+{
+ "commit": "ba43fbd",
+ "periodo": "2021-01-04..2024-12-29",
+ "giorni": 1456,
+ "G1_ripartenza_158": {
+  "equity_finale_mio": 18.09192425292897,
+  "equity_finale_158_tagliato": 18.24535929431775,
+  "differenza_relativa_massima": 0.011591847539369038,
+  "stop_miei": [
+   {
+    "giorno": 19738,
+    "ora": 3,
+    "valore_conto": 6.020792069170454,
+    "riparte_periodo": 1110,
+    "conto_dopo": 6.0080605760976225
+   }
+  ],
+  "equity_158_fino_31_dic_2024": 18.463953615245288,
+  "regge": false
+ },
+ "F5_174_A": {
+  "equity_finale_mio": 29.21312334818011,
+  "equity_finale_174_tagliato": 29.188759928237037,
+  "differenza_relativa_massima_inizio_settimane": 0.0015826562723182391,
+  "differenza_finale": 0.00083468499528494,
+  "stop_miei": [
+   {
+    "giorno": 18671,
+    "ora": 3,
+    "valore_conto": 1.018660374253017,
+    "riparte_periodo": 7,
+    "conto_dopo": 1.0382796512787713
+   },
+   {
+    "giorno": 19734,
+    "ora": 14,
+    "valore_conto": 11.18983016489754,
+    "riparte_periodo": 158,
+    "conto_dopo": 11.180298991284824
+   }
+  ],
+  "regge": false
+ },
+ "G1_criterio_15": {
+  "differenza_finale": 0.008409537949552348,
+  "soglia": 0.02,
+  "stop_158": [
+   [
+    19738,
+    3
+   ]
+  ],
+  "stop_miei": [
+   [
+    19738,
+    3
+   ]
+  ],
+  "stessi_giorni": true,
+  "stessa_ora": true,
+  "passa": true
+ },
+ "F5_criterio_15": {
+  "differenza_finale": 0.00083468499528494,
+  "soglia": 0.005,
+  "stop_174": [
+   [
+    18671,
+    3
+   ],
+   [
+    19734,
+    14
+   ]
+  ],
+  "stop_miei": [
+   [
+    18671,
+    3
+   ],
+   [
+    19734,
+    14
+   ]
+  ],
+  "stessi_giorni": true,
+  "stessa_ora": true,
+  "passa": true
+ }
+}

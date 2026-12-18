@@ -6,8 +6,8 @@
   "indices": 18,
   "commodities": 3,
   "forex": 4,
-  "metals": 12,
-  "errore": 3
+  "errore": 3,
+  "metals": 12
  },
  "sha256": "da33696e8ea03c04f1fa0d9b25f458770af591fbd0241f56bd333edd55e4147f"
 }

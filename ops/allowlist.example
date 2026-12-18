@@ -159,6 +159,15 @@ report-giornaliero: .venv/bin/python -m scripts.report_giornaliero --pubblica
 # solo lettura su Firebase, tetto di letture, segreti oscurati. Una volta prima di riscrivere il gate.
 esporta-storia: .venv/bin/python -m scripts.esporta_storia
 
+# BYBIT DALLA MACCHINA (18 dic 2026, «prepara il comando per scaricare Bybit dalla macchina»): da una sessione
+# l'interfaccia di Bybit risponde 403 per il paese, dalla Germania no. Solo richieste pubbliche, senza chiavi, nessuna
+# variabile d'ambiente letta; lavora in .cache/bybit e solo alla fine scrive ops/results/bybit/ (funding, candele di
+# un giorno, open interest, rapporto dei conti, un file per anno). `bybit-prova` scarica solo BTCUSDT senza scrivere
+# niente; `bybit-scarica` parte in sottofondo (2-4 ore, si ferma sotto i 2 GB liberi, riprende se interrotto); `bybit-esito` dice a che punto e'.
+bybit-prova:  .venv/bin/python -m research.bybit.scarica_bybit --solo-prova
+bybit-scarica: systemd-run --no-block --collect --unit=bybit-scarica --nice=15 --property=IOSchedulingClass=idle --property=WorkingDirectory=/root/agentic_trading_system /root/agentic_trading_system/.venv/bin/python -m research.bybit.scarica_bybit
+bybit-esito:  .venv/bin/python -m research.bybit.scarica_bybit --esito
+
 # ---- diagnosi del canale stesso (indispensabili se smette di rispondere) ---
 # la lista bianca stessa, per confrontarla con questo esempio quando si mette in
 # ordine: contiene solo chiavi e comandi, nessun segreto. Sola lettura.
