@@ -17,3 +17,4 @@ data,linea,tipo,quota,lordo,costi,rendimento_netto,valore
 2026-12-18,35-IBS-QQQ,partenza,QQQ=0.0000,,,,100.000000
 2026-12-18,QQQ,partenza,QQQ=1.0000,,,,100.000000
 2026-12-18,20-vigilia,partenza,SPY=0.0000,,,,100.000000
+2026-12-18,50-VIX9D,partenza,SPY=1.0000,,,,100.000000
