@@ -67,6 +67,14 @@
      0
     ]
    }
+  },
+  "le_sei_identiche_a_prima": {
+   "F5": true,
+   "G1": true,
+   "G11": true,
+   "G1N": true,
+   "F5_G11": true,
+   "quattro": true
   }
  },
  "conti": {
@@ -533,6 +541,97 @@
      }
     ],
     "chiuso": []
+   }
+  },
+  "F5_G11_bot": {
+   "sviluppo": {
+    "giorni": 1456,
+    "composto": 27.873336151341785,
+    "annuo_composto": 1.3234178969514607,
+    "sharpe_365": 2.308921740815135,
+    "discesa_oraria": -0.4201050713787571,
+    "discesa_fine_giorno": -0.41687074532712076,
+    "stop": 1,
+    "per_anno": {
+     "2021": 5.461071102188722,
+     "2022": 0.6483943974865545,
+     "2023": 0.25702824943334357,
+     "2024": 1.1566828218041119
+    },
+    "mese_peggiore": [
+     "2023-12",
+     -0.19966425276886823
+    ],
+    "saldo_da_1000": 28873.336151341784
+   },
+   "chiuso": {
+    "giorni": 707,
+    "composto": 3.0799198261753666,
+    "annuo_composto": 1.0666104461950892,
+    "sharpe_365": 2.210269505017126,
+    "discesa_oraria": -0.3027002248276246,
+    "discesa_fine_giorno": -0.2828636131357002,
+    "stop": 0,
+    "per_anno": {
+     "2024": 0.00883456843539654,
+     "2025": 1.1890704182259122,
+     "2026": 0.8474468016594778
+    },
+    "mese_peggiore": [
+     "2026-06",
+     -0.14899277207534378
+    ],
+    "saldo_da_1000": 4079.919826175367
+   },
+   "totale": {
+    "giorni": 2163,
+    "composto": 116.8008966116853,
+    "annuo_composto": 1.2361469543886558,
+    "sharpe_365": 2.2764488023511427,
+    "discesa_oraria": -0.4201050713787571,
+    "discesa_fine_giorno": -0.41687074532712076,
+    "stop": 1,
+    "per_anno": {
+     "2021": 5.461071102188722,
+     "2022": 0.6483943974865545,
+     "2023": 0.25702824943334357,
+     "2024": 1.1757361837867846,
+     "2025": 1.1890704182259113,
+     "2026": 0.8474468016594774
+    },
+    "mese_peggiore": [
+     "2023-12",
+     -0.19966425276886823
+    ],
+    "saldo_da_1000": 117800.8966116853
+   },
+   "stop_eventi": {
+    "sviluppo": [
+     {
+      "giorno": 19739,
+      "ora": 10,
+      "valore_conto": 11.490671515044314,
+      "riparte_periodo": 1113,
+      "conto_dopo": 11.467510274633891
+     }
+    ],
+    "chiuso": []
+   },
+   "extra": {
+    "dev": {
+     "spese_punti_anno_bot": 0.09920024066063544,
+     "spese_punti_anno_miscela_parti_separate": 0.09674132882447455,
+     "riporto_quote_punti_anno_miscela": 0.00061003881935445,
+     "scambio_medio_giornaliero_bot": 0.546706278105366,
+     "scambio_medio_giornaliero_miscela": 0.5627732922374481
+    },
+    "chiuso": {
+     "spese_punti_anno_bot": 0.11398830940853531,
+     "spese_punti_anno_miscela_parti_separate": 0.11097961984095338,
+     "riporto_quote_punti_anno_miscela": 0.0006056725746065218,
+     "scambio_medio_giornaliero_bot": 0.5492993824240813,
+     "scambio_medio_giornaliero_miscela": 0.5639439104091131
+    }
    }
   }
  },

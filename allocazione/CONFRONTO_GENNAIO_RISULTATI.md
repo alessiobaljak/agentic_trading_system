@@ -58,3 +58,30 @@ Regole: `allocazione/CONFRONTO_GENNAIO.md` (0c25f22). Codice: `allocazione/confr
 | le quattro un quarto | 0.97% | 6.70% | 10.7 | 210.3 |
 
 Il peso perso e la parte del peso voluto che sta in posizioni piu piccole di 5 USDT (a 300% con 1.000 USDT, peso x capitale della parte); posizioni contate sui pesi del motore di ogni giorno (F5 ogni settimana). Non e simulato lo spostamento del peso su altre monete.
+
+## F5+G11 come il bot (file di pesi unico) contro la miscela a parti separate
+
+Regola (sessione principale, 18 dicembre): ogni giorno alle 00:05 pesi voluti = 0,5 x pesi di F5 della sua settimana (300%) + 0,5 x pesi di G11 del giorno (300%), posizione netta per moneta; il bot riporta ogni giorno tutto il conto a quei pesi (anche la parte di F5 torna ogni giorno ai pesi del lunedi). Stesso motore, stesse spese (ordini limite sulle variazioni nette per moneta), stesso stop sul conto intero, stessi giorni. **Le sei strategie gia calcolate restano identiche** (metriche di tutti e tre i periodi uguali a prima).
+
+| conto | periodo | composto l'anno | Sharpe | discesa oraria | stop | saldo da 1.000 |
+|---|---|---|---|---|---|---|
+| miscela a parti separate (quote il lunedi) | sviluppo | +136% | 2.33 | -44.0% | 1 | 30.811 |
+| miscela a parti separate (quote il lunedi) | chiuso | +114% | 2.36 | -29.0% | 0 | 4.377 |
+| miscela a parti separate (quote il lunedi) | totale | +129% | 2.33 | -44.0% | 1 | 134.863 |
+| come il bot (pesi netti ogni giorno) | sviluppo | +132% | 2.31 | -42.0% | 1 | 28.873 |
+| come il bot (pesi netti ogni giorno) | chiuso | +107% | 2.21 | -30.3% | 0 | 4.080 |
+| come il bot (pesi netti ogni giorno) | totale | +124% | 2.28 | -42.0% | 1 | 117.801 |
+
+Ogni anno solare (2021 dal 4 gennaio, 2024 i due periodi, 2026 al 6 dicembre):
+| conto | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|
+| parti separate | +562% | +72% | +28% | +112% | +130% | +89% |
+| come il bot | +546% | +65% | +26% | +118% | +119% | +85% |
+
+Spese (punti l'anno, ordini limite) e scambio medio giornaliero (somma dei |cambi| di peso al giorno, in frazione del conto al 300%; senza deriva dei prezzi):
+| periodo | spese bot | spese parti separate (+ riporto quote) | scambio bot | scambio parti separate |
+|---|---|---|---|---|
+| sviluppo | 9.9 | 9.7 (+0.06) | 0.547 | 0.563 |
+| chiuso | 11.4 | 11.1 (+0.06) | 0.549 | 0.564 |
+
+Letture: i pesi netti sono costruiti dai pesi di F5 e G11 gia nel motore; i prezzi di ogni moneta sono le candele del giorno del motore di G11 (o di F5 se G11 non la tiene); serie dei giorni in `allocazione/confronto_gennaio/miscela_F5_G11_come_il_bot.csv.gz`; programma `allocazione/confronto_gennaio.py` (non committato).

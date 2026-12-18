@@ -84,6 +84,7 @@ def conto(tabs, quote, giorni):
     E = np.zeros(nd)
     Xh = np.zeros(nd * 24)
     eventi = []
+    costo_rib = 0.0
     first = True
     c, U, Eu0, K0 = {}, {}, {}, {}
     ore = np.arange(24)
@@ -104,6 +105,7 @@ def conto(tabs, quote, giorni):
             tot = sum(c.values())
             delta = sum(abs(c[i] / tot - quote[i]) for i in parti)
             cap = tot * (1 - COSTO_QUOTE * delta)
+            costo_rib += COSTO_QUOTE * delta
             for i in parti:
                 c[i] = quote[i] * cap
         for i in parti:
@@ -164,7 +166,7 @@ def conto(tabs, quote, giorni):
             for i in parti:
                 c[i] = c[i] * nxt[i] / Eu0[i]
             cap = sum(c.values())
-    return {"E": E, "Xh": Xh, "eventi": eventi}
+    return {"E": E, "Xh": Xh, "eventi": eventi, "costo_riporto_quote_somma": costo_rib}
 
 
 def metriche(E, Xh, giorni, eventi_n):
@@ -216,13 +218,42 @@ def piccolo(P_per_strat, quote, capitale=1000.0):
             "posizioni_sotto_5_usdt_medie": float(nsotto.mean()), "quota_posizioni_sotto_5_usdt": float(nsotto.sum() / nconta.sum())}, num, den
 
 
+def cattura(modo):
+    """`ch.costruisci(modo)` e, in piu', i dati del suo primo periodo giornaliero (rendimenti, funding, monete, candele, pesi) senza cambiare il programma."""
+    orig = m7.periodi_G
+    box = []
+
+    def w(cx, nome):
+        box.append(cx)
+        return orig(cx, nome)
+    m7.periodi_G = w
+    try:
+        r = ch.costruisci(modo)
+    finally:
+        m7.periodi_G = orig
+    return r, box[0]
+
+
+def pesi_giornalieri(P, cx2):
+    """Pesi (non scalati) di F5 e G11 per ogni giorno, e i pesi voluti della miscela come li porta il bot: 0,5 x F5 della settimana + 0,5 x G11 del giorno."""
+    nsym = cx2["W"]["G11"].shape[1]
+    nd = len(cx2["giorni"])
+    W5 = np.zeros((nd, nsym))
+    for k in range(P["F5"]["n"]):
+        v = np.zeros(nsym)
+        v[P["F5"]["nz"][k]] = P["F5"]["w"][k] / m7.MM
+        W5[7 * k:7 * k + 7] = v
+    W11 = cx2["W"]["G11"]
+    return W5, W11, 0.5 * W5 + 0.5 * W11
+
+
 def main() -> int:
     t0 = time.time()
     log = lambda x: print(x, flush=True)
     OUT.mkdir(parents=True, exist_ok=True)
-    Pd, gsd, infod = ch.costruisci("sviluppo")
+    (Pd, gsd, infod), cxd = cattura("sviluppo")
     log(f"[sviluppo] {time.time() - t0:.0f}s")
-    Pc, gsc, infoc = ch.costruisci("chiuso")
+    (Pc, gsc, infoc), cxc = cattura("chiuso")
     log(f"[chiuso] {time.time() - t0:.0f}s ultimo giorno {infoc['ultimo_giorno_G']}")
     assert infoc["ultimo_giorno_G"] == 20793 and infoc["ultimo_giorno_F5"] == 20793 and infod["ultimo_giorno_G"] == 20086
     giorni = {"dev": gsd["G1"], "chiuso": gsc["G1"]}
@@ -282,6 +313,45 @@ def main() -> int:
         Eall = np.concatenate([[1.0], Etot])
         pd.DataFrame({"giorno": gtot, "rendimento": Etot / Eall[:-1] - 1, "capitale_fine_giorno": Etot}).to_csv(
             OUT / (("strategia_" if len(CONTI[nome]) == 1 else "miscela_") + f"{nome}.csv.gz"), index=False)
+    # ------------------------------------------------ F5+G11 come il bot: un file di pesi unico, riportato ogni giorno alle 00:05
+    from research.programma6 import terza as te
+    bot, extra = {}, {}
+    for p, cx2, P_ in (("dev", cxd, Pd), ("chiuso", cxc, Pc)):
+        W5, W11, Wc = pesi_giornalieri(P_, cx2)
+        cx3 = dict(cx2)
+        cx3["W"] = {"FG": Wc}
+        Pfg = m7.periodi_G(cx3, "FG")
+        sim = m8.simula2(Pfg, lambda g: None, True)
+        bot[p] = sim
+        nd = len(giorni[p])
+        anni = nd / 365.25
+        # spese in punti l'anno (spese dei motori sulle variazioni di peso, ordini limite; la miscela a parti separate piu' il riporto delle quote)
+        sp_bot = float(Pfg["sp_n"].mean() * 365)
+        sp_f5 = float(P_["F5"]["sp_n"].sum() / nd * 365)
+        sp_g11 = float(P_["G11"]["sp_n"].mean() * 365)
+        mis = serie[("F5_G11", p)]
+        sp_mis = 0.5 * sp_f5 + 0.5 * sp_g11
+        rib = None
+        if "costo_riporto_quote_somma" in mis:
+            rib = float(mis["costo_riporto_quote_somma"] / nd * 365)
+        giro_bot = float(np.abs(np.diff(Wc, axis=0, prepend=0.0)).sum(axis=1).mean() * m7.MM)
+        giro_mis = float((0.5 * np.abs(np.diff(W5, axis=0, prepend=0.0)).sum(axis=1) + 0.5 * np.abs(np.diff(W11, axis=0, prepend=0.0)).sum(axis=1)).mean() * m7.MM)
+        extra[p] = {"spese_punti_anno_bot": sp_bot, "spese_punti_anno_miscela_parti_separate": sp_mis, "riporto_quote_punti_anno_miscela": rib,
+                    "scambio_medio_giornaliero_bot": giro_bot, "scambio_medio_giornaliero_miscela": giro_mis}
+    rd, rc = bot["dev"], bot["chiuso"]
+    Etot = np.concatenate([rd["E"], rd["E"][-1] * rc["E"]])
+    Xtot = np.concatenate([rd["Xh"], rd["E"][-1] * rc["Xh"]])
+    gtot = np.concatenate([giorni["dev"], giorni["chiuso"]])
+    risultati["F5_G11_bot"] = {"sviluppo": metriche(rd["E"], rd["Xh"], giorni["dev"], len(rd["eventi"])), "chiuso": metriche(rc["E"], rc["Xh"], giorni["chiuso"], len(rc["eventi"])),
+                               "totale": metriche(Etot, Xtot, gtot, len(rd["eventi"]) + len(rc["eventi"])), "stop_eventi": {"sviluppo": rd["eventi"], "chiuso": rc["eventi"]}, "extra": extra}
+    Eall = np.concatenate([[1.0], Etot])
+    pd.DataFrame({"giorno": gtot, "rendimento": Etot / Eall[:-1] - 1, "capitale_fine_giorno": Etot}).to_csv(OUT / "miscela_F5_G11_come_il_bot.csv.gz", index=False)
+    prima = json.load(open(OUT / "risultati.json"))["conti"]
+    identiche = {k: bool(json.dumps(prima[k]["sviluppo"], sort_keys=True) == json.dumps(risultati[k]["sviluppo"], sort_keys=True, default=m7.conv)
+                         and json.dumps(prima[k]["chiuso"], sort_keys=True) == json.dumps(risultati[k]["chiuso"], sort_keys=True, default=m7.conv)
+                         and json.dumps(prima[k]["totale"], sort_keys=True) == json.dumps(risultati[k]["totale"], sort_keys=True, default=m7.conv)) for k in CONTI}
+    log(f"[le sei gia' calcolate identiche a prima: {identiche}]")
+    ctrl["le_sei_identiche_a_prima"] = identiche
     # ------------------------------------------------ il conto piccolo
     pic = {}
     for nome, quote in CONTI.items():
