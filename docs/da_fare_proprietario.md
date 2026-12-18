@@ -83,3 +83,11 @@ la chiave di amministratore di Firebase (problema 54), la prova della chiusura �
 - Nessuna spesa per ora (4 dicembre): niente servizi a pagamento.
 - **Canale della macchina per le azioni** (11 dicembre): il blocco di comandi sulla macchina (cartella `/etc/trading-ops`, utente `azioni`,
   chiavi leggibili solo da root). Sblocca i comandi della sessione azioni sulla macchina.
+
+## Il conto vero di gennaio: quale strategia (18 dicembre 2026)
+Confronto in `allocazione/CONFRONTO_GENNAIO_RISULTATI.md`, proposta dell'allocatore in `allocazione/reports/2026-12-18.md` (tenere F5 al 300%).
+1. Confermare F5 al 300% per gennaio (sul passato lo stop del conto vero scatta 3 volte in 6 anni, nel primo anno in circa una partenza su quattro).
+2. F5 e G11 metà e metà: decide la regola delle compagne (no) o l'esame in vigore (sì, 0,84)? Se l'esame, serve codice nuovo per un conto solo con due parti,
+   il revisore degli ordini e il suo ok (non pronto per l'apertura).
+3. Le due regole dell'allocatore ancora proposte (la sostituzione e la miscela sopra i 500 USDT).
+Sblocca: la scelta per l'apertura di gennaio.
