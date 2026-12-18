@@ -115,6 +115,7 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 95 | Parità di rischio fra azioni, titoli di Stato, oro e materie prime | no | E, D (2022 −24%) | non aperto |
 | 96 | Fuori dalla borsa quando la volatilità è alta (cambio di regime) | no (promossa) | D, E (t 2,90; 2022 −19%) | meglio della borsa (0,55 contro 0,46) |
 | 97 | Inversione in giornata fra azioni | no | A (lordo 1 punto base contro 16 di costi) | non aperto |
+| 100 | Dopo i conti, seguire il balzo se la prima mezz'ora lo conferma | no | A (lordo pari ai costi) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
