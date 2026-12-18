@@ -281,10 +281,28 @@ def quota_88(cal: pd.DatetimeIndex, g: pd.Timestamp) -> tuple[float, str]:
     return 0.0, "88: fuori" + (f"; prossima finestra {dopo[0][0].date()} -> {dopo[0][1].date()}" if dopo else "")
 
 
+def giorno_prima(g: pd.Timestamp) -> pd.Timestamp:
+    """Il giorno di borsa prima di `g` dal calendario pubblicato (A.FESTIVI)."""
+    return giorni_borsa((g - pd.Timedelta(days=10)).date(), g.date())[-1]
+
+
+def controlla_fresco(spy: pd.DataFrame | None, g: pd.Timestamp, adesso: datetime) -> None:
+    """Errore vero se l'ultima chiusura dello SPY di Yahoo (calendario della 88, segnale della 96) non e' quella del giorno di borsa prima di
+    oggi: con un giorno mancante l'ultimo giorno del mese non si vedrebbe (revisione del 18/12, Medio 1)."""
+    if spy is None or not len(spy):
+        raise ValueError("SPY di Yahoo non arrivato")
+    i = spy["AdjClose"].astype(float).dropna().index
+    i = i[A.giorni_chiusi(i, adesso) & (i < g)]
+    atteso = giorno_prima(g)
+    if not len(i) or i[-1] != atteso:
+        raise ValueError(f"SPY di Yahoo indietro: ultima chiusura {i[-1].date() if len(i) else '-'}, serve quella del {atteso.date()}")
+
+
 def quota_96(spy: pd.DataFrame, g: pd.Timestamp, adesso: datetime) -> tuple[float, str]:
     """P96.segnale_soglia, PESO["V4"], posizioni (A._fine_mese_96 per l'ultimo giorno del mese): decisioni alla chiusura della prima decisione
     del paper (18/12/2026) e poi dell'ultimo giorno di borsa di ogni mese. La prova ordina all'apertura dopo; qui l'ordine va alle 15:40 del giorno
     di borsa dopo la decisione: il peso alla chiusura di g e' quello di P96.posizioni nella riga di g (tutte le decisioni prese prima di g)."""
+    controlla_fresco(spy, g, adesso)
     c = spy["AdjClose"].astype(float).dropna()
     c = c[A.giorni_chiusi(c.index, adesso) & (c.index < g)]
     cal = c.index
@@ -345,7 +363,7 @@ def quote_strategie(dati: dict, g: pd.Timestamp, adesso: datetime, stato: dict) 
     if x:
         pesi["56-incertezza"], n, nuove56 = x
         note.append(n)
-    x = prova("88-IEF-fine-mese", lambda: quota_88(cal, g))
+    x = prova("88-IEF-fine-mese", lambda: (controlla_fresco(dati.get("SPY"), g, adesso), quota_88(cal, g))[1], ("SPY",))
     if x:
         pesi["88-IEF-fine-mese"], n = x
         note.append(n)
@@ -582,6 +600,9 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
     imp = impronta_conto(numero) if numero else None
     if not imp:
         rifiuti.append("Alpaca non da' il numero del conto: non posso controllare di essere sul secondo demo")
+    if stato and (set(stato.get("parti") or {}) != set(STRATEGIE) or not isinstance(stato.get("in_volo"), dict)):
+        raise Rifiuto(f"stato.json di un formato vecchio (parti {sorted(stato.get('parti') or {})}, non le {len(STRATEGIE)} di oggi): "
+                      "da guardare e togliere a mano prima del giro; nessun ordine")
     if stato.get("parti"):
         if stato.get("impronta_conto") != imp:
             rifiuti.append("il conto non e' quello del primo giro (impronta diversa): chiavi di un altro conto?")

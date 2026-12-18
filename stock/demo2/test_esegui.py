@@ -363,6 +363,39 @@ def test_quota_96_ordine_il_giorno_dopo_la_decisione():
     assert "2026-12-18" in n31 and "2026-12-31" in n4 and w31 == 1.0 and w4 == 0.0
 
 
+def test_yahoo_indietro_l_ultimo_giorno_del_mese_e_un_errore():
+    # giro del 4/1/2027: serve la chiusura del 31/12 (ultimo giorno di borsa di dicembre, decisione della 96)
+    g = pd.Timestamp("2027-01-04")
+    adesso = datetime(2027, 1, 4, 15, 40, tzinfo=NY)
+    spy = _spy_finto("2027-01-04")
+    assert spy.index[-1] == pd.Timestamp("2026-12-31")
+    E.quota_96(spy, g, adesso)                                     # dati giusti: nessun errore
+    indietro = spy.iloc[:-1]                                       # Yahoo fermo al 30/12
+    with pytest.raises(ValueError, match="indietro"):
+        E.quota_96(indietro, g, adesso)
+    dati = {"SPY": indietro, "errori": {}}
+    pesi, note, _, errori = E.quote_strategie(dati, g, adesso, {})
+    assert any("96" in e and "indietro" in e for e in errori) and any("88" in e and "indietro" in e for e in errori)
+
+
+def test_yahoo_indietro_niente_ordine(tmp_path, monkeypatch):
+    monkeypatch.setattr(E, "quota_20", lambda cal, g: (1.0, "20"))
+    s = SessioneFinta()                                            # giro del 21/12: serve la chiusura del 18/12
+    spy = _spy_finto("2026-12-18")                                 # ultima chiusura 17/12
+    r = E.giro(cliente=E.Alpaca(s), dati={"SPY": spy, "errori": {}}, cartella=tmp_path, dormi=lambda x: None, stampa=lambda *a: None)
+    assert not _post(s) and all("indietro" in x["stato"] for x in r["righe"])
+
+
+def test_stato_vecchio_a_tre_parti_rifiutato(tmp_path, pesi):
+    vecchio = {"parti": {s: {"capitale_iniziale": 1, "contanti": 1, "quote": 0} for s in ("20-vigilia", "50-VIX9D", "56-incertezza")},
+               "in_volo": None, "impronta_conto": E.impronta_conto("PA2SECONDO")}
+    (tmp_path / "stato.json").write_text(json.dumps(vecchio))
+    s = SessioneFinta()
+    with pytest.raises(E.Rifiuto, match="formato vecchio"):
+        _giro(s, tmp_path)
+    assert not _post(s)
+
+
 # ------------------------------------------------------------------ correzioni della revisione del 17/12 (quattro Alti)
 def test_orologio_che_scade_durante_lo_scarico(tmp_path, pesi):
     s = SessioneFinta(ore=["15:50:00", "15:57:00"])           # prima lettura dentro la finestra, seconda a 3 minuti dalla chiusura
