@@ -1,0 +1,34 @@
+{
+ "F5_MF-u": {
+  "giri_in_piu": 4583,
+  "uscite": 4583,
+  "rientri": 0,
+  "giri_a_settimana": 22.033653846153847,
+  "settimane_con_uscite": 208,
+  "peso_scambiato_a_meta_settimana": 363.68004327504417,
+  "peso_scambiato_per_anno": 91.16979106826312,
+  "peso_tenuto_settimane_totale": 624.0,
+  "spese_meta_settimana_punti_anno": 0.05055552619779459,
+  "spese_lunedi_in_piu_punti_anno": -0.010913592957050983,
+  "spese_in_piu_punti_anno": 0.03964193324074362,
+  "soglia": 0.08,
+  "supera": false,
+  "spese_T1_s_punti_anno_senza_stop": 0.07168055015458957
+ },
+ "F5_MF-r": {
+  "giri_in_piu": 7002,
+  "uscite": 5180,
+  "rientri": 1822,
+  "giri_a_settimana": 33.66346153846154,
+  "settimane_con_uscite": 208,
+  "peso_scambiato_a_meta_settimana": 561.3052395884517,
+  "peso_scambiato_per_anno": 140.71182173748963,
+  "peso_tenuto_settimane_totale": 624.0,
+  "spese_meta_settimana_punti_anno": 0.08032977509681054,
+  "spese_lunedi_in_piu_punti_anno": -0.012640835488504216,
+  "spese_in_piu_punti_anno": 0.06768893960830634,
+  "soglia": 0.08,
+  "supera": false,
+  "spese_T1_s_punti_anno_senza_stop": 0.07168055015458957
+ }
+}

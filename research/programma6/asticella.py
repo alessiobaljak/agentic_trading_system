@@ -547,6 +547,11 @@ def serie_programma7() -> dict:
     for f in sorted((p7 / "risultati_duecentottantesima").glob("giorni_*.csv.gz")):   # 280: il filtro con cinque finestre (19 dicembre;
         d = pd.read_csv(f, index_col=0)                                                 # sviluppo, 4 varianti; le finestre singole in solo_mostra/)
         out[f"280 {f.name[len('giorni_'):-len('.csv.gz')]}"] = (1 + d["rendimento"]).groupby(_lunedi(d.index)).prod() - 1
+    for v in ("MF-u", "MF-r"):                                                   # 281: F5 con il filtro controllato ogni giorno
+        f = p7 / "risultati_duecentottantunesima" / f"giorni_F5_{v}.csv.gz"     # (19 dicembre; sviluppo), settimane composte
+        if f.exists():
+            d = pd.read_csv(f, index_col=0)
+            out[f"281 {v}"] = (1 + d["rendimento"]).groupby(_lunedi(d.index)).prod() - 1
     # >>> libreria
     for v in ("A", "B", "C"):                                          # 222: l'illusione del prezzo basso (13 dicembre; sviluppo fino al
         f = p7 / "risultati_duecentoventiduesima" / f"settimane_{v}.csv.gz"  # 2024; i riferimenti non contano)

@@ -1,0 +1,10 @@
+[pronto] 49s
+[controlli] base257 0.0e+00 T1s278 0.0e+00 MF0/257 0.0e+00 MF0/278 0.0e+00 spese lunedi 0.0e+00 fund 2.9e-16 -> True
+[cancello 0 F5_MF-u] giri 4583 (22.0 a settimana), spese in piu 3.96 punti l'anno (soglia 8) -> passa
+[cancello 0 F5_MF-r] giri 7002 (33.7 a settimana), spese in piu 6.77 punti l'anno (soglia 8) -> passa
+[F5_MF-u] 64s finale 43.459
+[F5_MF-r] 64s finale 33.017
+F5 senza filtro 22-24 +4.67 sh 1.83 disc -0.430 | T1_s +24.41 sh 2.43 disc -0.378
+F5_MF-u: 22-24 +7.39 sh 1.29 disc -0.790 punti 10000 batte T1_s 0 -> non promettente
+F5_MF-r: 22-24 +10.44 sh 1.40 disc -0.787 punti 10000 batte T1_s 0 -> non promettente
+FINITA 292s

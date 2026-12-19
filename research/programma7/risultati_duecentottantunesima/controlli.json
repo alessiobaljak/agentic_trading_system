@@ -1,0 +1,84 @@
+{
+ "F5_base_257": {
+  "finale_mio": 29.21312334818011,
+  "finale_257": 29.21312334818011,
+  "differenza_finale": 0.0,
+  "stop_uguali": true
+ },
+ "F5_T1_s_278": {
+  "finale_mio": 91.56013283272684,
+  "finale_278": 91.56013283272684,
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 5.551115123125783e-16
+ },
+ "MF_senza_uscite_filtro_spento_contro_257": {
+  "finale_mio": 29.21312334818011,
+  "finale_rif": 29.21312334818011,
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 4.440892098500626e-16,
+  "differenza_massima_spese_lunedi": 0.0,
+  "stop_mio": [
+   [
+    18671,
+    3
+   ],
+   [
+    19734,
+    14
+   ]
+  ],
+  "stop_motore": [
+   [
+    18671,
+    3
+   ],
+   [
+    19734,
+    14
+   ]
+  ]
+ },
+ "MF_senza_uscite_contro_278_T1_s": {
+  "finale_mio": 91.56013283272684,
+  "finale_rif": 91.56013283272684,
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 8.881784197001252e-16,
+  "differenza_massima_spese_lunedi": 0.0,
+  "stop_mio": [
+   [
+    18671,
+    3
+   ],
+   [
+    18872,
+    21
+   ]
+  ],
+  "stop_motore": [
+   [
+    18671,
+    3
+   ],
+   [
+    18872,
+    21
+   ]
+  ]
+ },
+ "funding_giorni_contro_settimana_max": 2.925177461365891e-16,
+ "caso_c_tutte_fuori": {
+  "Cm_167_uguale_Cm_23": true,
+  "lordo_mf_contro_somma_giorno0": 0.001111908077685686,
+  "funding_solo_giorno0": 0.0
+ },
+ "caso_b_un_giorno_fuori": {
+  "giri_registrati": [
+   1,
+   1
+  ],
+  "spese_meta_positive": true,
+  "tratto_escluso_ok": true,
+  "tratto_escluso": -0.002966076107618153
+ },
+ "regge": true
+}
