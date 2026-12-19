@@ -34,3 +34,15 @@ originale), la correlazione fra le due e la miscela metà e metà (un conto per 
 
 ## Conto delle prove
 Famiglie di G1, G11 e G1 neutra (la stessa regola su un'altra borsa: conferme, 3 serie).
+
+## Il periodo chiuso, aperto per decisione del proprietario (19 dicembre 2026, prima di aprirlo)
+Il proprietario, alla domanda «Provo G1 su Bybit sul 2025-2026, quando Bybit ha 100 monete, come eccezione?»: «Prova G1 Bybit 2025-26». Il periodo
+chiuso si apre **una volta sola** per la prova 270, per sua scelta (come le prove 205, 229, 258 e 264). Cosa si calcola, scritto prima: **G1 su Bybit**
+(e, con lo stesso codice e la stessa apertura, G11 e G1 neutra, solo da mostrare) con le regole e il codice di sopra, senza cambiare niente, dal 30 dicembre
+2024 all'ultimo giorno con i dati di Bybit interi (file 2025 e 2026 in `ops/results/bybit/`), al 300% e tutto a mercato come sopra; contro G1 su Binance sugli
+stessi giorni al 300% (le basi del periodo chiuso già calcolate: `risultati_duecentocinquantottesima_chiuso/giorni_chiuso_G1_senza_regola.csv.gz`, o
+`allocazione/confronto_gennaio/strategia_G1.csv.gz`, che sono G1 a limite e con lo stop del conto vero: si scrive anche G1 su Binance tutto a mercato e senza
+stop, rifatto con lo stesso codice di questa prova, per un confronto alla pari). Per ognuna: guadagno l'anno e composto, Sharpe, discesa più grande, 2025 e
+2026 separati, monete in media, correlazione con G1 su Binance e la miscela metà e metà. Nessuna decisione: i numeri al proprietario prima di ogni passo.
+Il programma `duecentosettantesima_chiuso.py` si controlla prima dell'apertura (sui giorni dello sviluppo deve ridare i numeri di sopra) e legge i file di
+Bybit del 2025 e del 2026 e il pannello di Binance (`vault.pannello_aperto(270)`) solo dopo che l'apertura è scritta.
