@@ -50,3 +50,22 @@ risposte alle tre domande aperte:
    vengono dal filtro), le misure sulle 208 settimane della prova.
 3. Vale l'esame con le 24 serie; quello con le sole 12 di ogni strategia si scrive accanto, senza peso.
 La regola dei 5 non è una variante (punto 9): le varianti sono 4 tendenze × 3 modi × 2 strategie = 24.
+
+## Il periodo chiuso, aperto per decisione del proprietario (19 dicembre 2026, prima di aprirlo)
+Dopo i risultati, alla domanda «Apro il periodo chiuso anche per il filtro su G11 e su F5?»: «Apri G11 e F5». Il periodo chiuso si apre **una volta sola**
+per la prova 278, per sua scelta, anche se nessuna delle due scelte passa i 5 punti. Cosa si calcola, scritto prima:
+* **G11**: T1_s (la scelta del 2021) e G11 com'è; **F5**: **T1_s** (la tendenza dei 20 giorni nel modo «sempre», la stessa del paper di G1T; **non** è la
+  scelta del 2021, che era T2_e: si prova per decisione del proprietario, dopo che la sessione l'ha proposta guardando il 2022-2024) e F5 com'è. Solo da
+  mostrare: T1_m per tutte e due, e T2_e di F5 (la scelta del 2021).
+* Con il codice della prova (`duecentosettantottesima.py`) senza cambiare niente: motore orario della 257, 300%, stop del conto vero, ripartenza giusta;
+  il motore parte dal 4 gennaio 2021 (F5 dalle settimane prima, come nella prova); le serie si leggono dal 30 dicembre 2024 (giorno 20087) con il capitale
+  riportato a 1; ultimo giorno come la 275 sul periodo chiuso (il più piccolo fra l'ultimo giorno del pannello e l'ultimo lunedì delle settimane intere
+  più 6).
+* **Le esecuzioni**, accanto, come nel periodo chiuso della 275 (`duecentosettantacinquesima_chiuso.py`): ordini limite al tocco, 27% a mercato, tutto a
+  mercato; per G11 anche l'entrata alle 00:00 e alle 01:00 (tutto a mercato, senza stop). Per F5 l'entrata ritardata non si calcola (il metodo della
+  revisione è per i giorni).
+Per ognuna: composto e guadagno l'anno, 2025 e 2026 separati, Sharpe dei giorni, discesa più grande (chiusure orarie), somma dei giorni in perdita, spese
+l'anno, stop, differenza settimana per settimana contro la strategia senza filtro (media e t con le settimane efficaci). **Nessuna decisione**: i numeri al
+proprietario prima di ogni passo. Il programma `duecentosettantottesima_chiuso.py` si controlla prima dell'apertura (sullo sviluppo deve ridare le serie della
+prova per G11, G11 T1_s, F5, F5 T1_s, T1_m e T2_e entro lo 0,1%) e legge pannello e ore del 2025-2026 solo dopo che l'apertura è scritta
+(`vault._deve_essere_aperto(278)`, `vault.pannello_aperto(278)`, `vault.ore_aperte(278, simbolo)`).

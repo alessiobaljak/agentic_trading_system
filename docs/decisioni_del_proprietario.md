@@ -466,3 +466,9 @@ per la prova 273 (`research/programma7/DUECENTOSETTANTATREESIMA.md`); i numeri a
 Alla domanda «Apro il periodo chiuso 2025-2026 per il filtro della tendenza su G1?»: «Apri periodo chiuso». Il periodo chiuso si apre una volta per la prova
 275 (`research/programma7/DUECENTOSETTANTACINQUESIMA.md`), anche se la variante non passa il punto 3 (i giorni in perdita); con accanto le esecuzioni della
 revisione (tutto a mercato, entrata alle 01:00); i numeri al proprietario prima di ogni decisione.
+
+## 19 dicembre 2026: il filtro della tendenza su G11 e F5 sul periodo chiuso
+Alla domanda «Apro il periodo chiuso anche per il filtro su G11 e su F5?»: «Apri G11 e F5». Il periodo chiuso si apre una volta per la prova 278
+(`research/programma7/DUECENTOSETTANTOTTESIMA.md`): G11 con la sua scelta del 2021 (T1_s) e F5 con T1_s, che non era la scelta del 2021 (proposta della
+sessione dopo aver visto il 2022-2024); i numeri al proprietario prima di ogni decisione. Lo stesso giorno, prima: «metterle tutte e due nel paper accanto a
+G1, senza toccare niente di quello che gira adesso» (G1T e G1TM nel paper dalle 18:40 UTC, con il riavvio del bot).
