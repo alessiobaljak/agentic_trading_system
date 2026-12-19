@@ -14,7 +14,11 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
   revisione APPROVE in due giri), partono dalla decisione di G1; riavvio chiesto alla macchina alle 18:45 UTC (0847, stato 0848).
 * Prove 277-279 (sue richieste): no. Il filtro va eseguito subito dopo la decisione (entrare un'ora dopo costa molto); l'ora della decisione
   non conta per G1, G11 e F5; il filtro su G11 come su G1 (manca il punto dei giorni in perdita), su F5 la scelta del 2021 peggiora.
-* Da fare: la scheda di G1T e G1TM in dashboard dopo i primi dati; il confronto in avanti ogni lunedì.
+* **Prova 278 sul periodo chiuso** (sua decisione): F5 con la tendenza +3.414% contro +243% di F5 (circa +2.440% con lo stop al minuto),
+  revisione PASS tecnico; G11 con la tendenza +709% contro +311% ma non distinguibile dal caso. **F5T nel paper** (decisione della sessione,
+  a5e485e, revisione APPROVE): serve un riavvio del bot prima di lunedì 21 alle 00:00 (chiesto al proprietario).
+* Da fare: la scheda di G1T, G1TM e F5T in dashboard dopo i primi dati; il confronto in avanti ogni lunedì; prima di demo o conto vero con F5T: tetto
+  per moneta e stop al minuto (backlog P50).
 * Risposta al proprietario: G1 decide alle 00:05 UTC (01:05 in Svizzera d'inverno); nessuna prova ha mai usato un'altra ora.
 
 ## 18 dicembre 2026, 08:30 UTC

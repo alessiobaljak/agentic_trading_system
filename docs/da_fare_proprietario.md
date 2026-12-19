@@ -5,6 +5,8 @@ sessione la tiene aggiornata e la mette davanti al proprietario quando blocca il
 chiavi e identificativi si danno solo nel modulo sicuro dell'ambiente o si mettono solo sulla macchina, mai in chat.
 
 ## Scelte sulle strategie (19 dicembre)
+* **Il riavvio per F5 con la tendenza nel paper** (19 dicembre): codice approvato (a5e485e); serve il suo ok per riavviare il bot prima di lunedì 21 alle
+  00:00, lontano dalla mezzanotte. Sblocca: la prima decisione di F5T lunedì, accanto a F5.
 * **Il riavvio del 18 dicembre alle 06:10 UTC**: il bot è stato riavviato senza una richiesta nel canale (commit `0db259e`), e con lui sono
   partite correzioni che aspettavano il suo ok. Serve sapere se l'ha fatto lui. Sblocca: il registro delle revisioni («in funzione» o
   «riavvio approvato»).
