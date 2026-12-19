@@ -1,0 +1,75 @@
+{
+ "ultimo_giorno": 20527,
+ "ultimo_giorno_data": "2026-03-15",
+ "giorni": 441,
+ "a3_senza_stop": {
+  "con_regola": {
+   "rendimento_composto": 2.365608757435341,
+   "sharpe_365": 2.5846473568176425,
+   "discesa_con_chiusure_orarie": -0.17870016209305917,
+   "per_anno_composto": {
+    "2024": 0.011980023792359518,
+    "2025": 1.8204971791452698,
+    "2026": 0.17914175777197605
+   },
+   "giorni": 441,
+   "chiusure": 176,
+   "stop_scatti": 0
+  },
+  "G1_com_e": {
+   "rendimento_composto": 2.037363072645495,
+   "sharpe_365": 2.9971107791317837,
+   "discesa_con_chiusure_orarie": -0.13685541371656196,
+   "per_anno_composto": {
+    "2024": 0.011980023792359518,
+    "2025": 1.6365386435844975,
+    "2026": 0.13838883522359846
+   },
+   "giorni": 441,
+   "chiusure": 0,
+   "stop_scatti": 0
+  },
+  "prese_al_giorno_sui_giorni_attivi": 5.691609977324263,
+  "prese_totali": 459,
+  "diff_settimane_media": 0.002351479716096068,
+  "diff_settimane_t_efficaci": 0.3962248070028981,
+  "settimane_efficaci": 60.52076577552847,
+  "costo_medio_giorno_punti": 0.00033470124872220306,
+  "costo_medio_giorno_punti_G1": 0.00029632415266859445
+ },
+ "a2_senza_stop": {
+  "con_regola": {
+   "rendimento_composto": 1.9357629121811462,
+   "sharpe_365": 2.196835111245927,
+   "discesa_con_chiusure_orarie": -0.24785572426565072,
+   "per_anno_composto": {
+    "2024": 0.014983238017339362,
+    "2025": 1.4586995540941592,
+    "2026": 0.17640441868866397
+   },
+   "giorni": 441,
+   "chiusure": 339,
+   "stop_scatti": 0
+  },
+  "G1_com_e": {
+   "rendimento_composto": 2.037363072645495,
+   "sharpe_365": 2.9971107791317837,
+   "discesa_con_chiusure_orarie": -0.13685541371656196,
+   "per_anno_composto": {
+    "2024": 0.011980023792359518,
+    "2025": 1.6365386435844975,
+    "2026": 0.13838883522359846
+   },
+   "giorni": 441,
+   "chiusure": 0,
+   "stop_scatti": 0
+  },
+  "prese_al_giorno_sui_giorni_attivi": 15.224489795918368,
+  "prese_totali": 1454,
+  "diff_settimane_media": 0.0002128982214321488,
+  "diff_settimane_t_efficaci": 0.03150966523208898,
+  "settimane_efficaci": 57.3782375129411,
+  "costo_medio_giorno_punti": 0.0004203446855817766,
+  "costo_medio_giorno_punti_G1": 0.00029632415266859445
+ }
+}

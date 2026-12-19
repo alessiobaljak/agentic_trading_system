@@ -57,7 +57,7 @@ def contesto_aperto(fine=None):
     simboli = pan["simboli"]
     costo = sc.costi_moneta(simboli)
     if fine is None:
-        fine = int(pan["t0"]) + int(pan["close"].shape[0]) - 1
+        fine = min(int(pan["t0"]) + int(pan["close"].shape[0]) - 1, int(ps["lunedi"][-1]) + 6)
     giorni = np.arange(se.INIZIO, fine + 1, dtype=np.int64)
     idx = giorni - pan["t0"]
     Ud = pr.universo_del_giorno(giorni, ps["lunedi"], ps["U"])

@@ -1,0 +1,22 @@
+{
+ "composto": {
+  "G1_com_e": 16.095966626452935,
+  "a3_senza_stop": 51.41144315089328,
+  "a2_senza_stop": 10.844952934009893
+ },
+ "moltiplicatori": {
+  "G1_com_e": 17.095966626452935,
+  "a3_senza_stop": 52.41144315089328,
+  "a2_senza_stop": 11.844952934009893
+ },
+ "atteso_mappa_273": {
+  "a3_senza_stop": 51.41144315089328,
+  "a2_senza_stop": 10.844952934009893
+ },
+ "tornano": {
+  "a3_senza_stop": true,
+  "a2_senza_stop": true
+ },
+ "G1_com_e_uguale_base_257_byte_per_byte": true,
+ "giorni": 1456
+}
