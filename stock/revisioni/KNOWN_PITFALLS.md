@@ -30,6 +30,7 @@
     fine dei dati, volume del primo giorno sopra 1 milione, prezzo che va quasi a zero; primo prezzo Alpaca dopo il lancio vero (HACK).
 18. **Esposizione che cresce senza ribilancio oltre il margine** (prova 64): quote fisse sul 5% del capitale, corti che salgono, capitale che
     scende: lorda fino a 5 volte, contanti negativi senza interessi. Cercare: `max(0.0, eq_prec - lunghe)`; misurare lungo + corto / capitale.
+    Tornato nella 109 come Bloccante (vedi 37).
 19. **Corto confrontato con il suo specchio** (prova 64): per un corto coperto «battere il paniere comprato» è quasi automatico; misurare anche
     contro la gamba lunga tenuta (QQQ o SPY).
 20. **Richiesta di dati che arriva a oggi** (servizio, 16 dicembre): il piano gratuito di Alpaca risponde 403 ai dati SIP recenti; con fine = ieri + 1
@@ -43,7 +44,8 @@
     sopravvissuti. Cercare: anno dell'ultimo prezzo dei simboli inattivi; quota degli ammessi oggi inattivi per anno; rifare togliendo gli usciti nel 2018-2022.
 24. **Corti che guadagnano solo sui titoli non prestabili** (021->039): quota non prestabile a caso (md5) e prestito fisso al 10% lasciano vendere
     SMX, MLGO, RGC, HOLO; nel 2025-2026 +25,0% l'anno dai non prestabili, −1,9% dai prestabili; solo prestabili −0,19. Cercare: `NON_PRESTABILE`,
-    `PREST_ALTRI`; dividere il guadagno dei corti con `facile_prestito`.
+    `PREST_ALTRI`; dividere il guadagno dei corti con `facile_prestito`. Tornato nella 109 (Alto): su Alpaca 7 prestabili su 68 candidati recenti;
+    il segno di oggi è distorto per gli eventi vecchi (arriva dopo il crollo): usare i candidati più recenti.
 25. **Periodo chiuso giudicato senza le regole della prova** (13): `CHIUSO_2025_2026.md` non riporta il beta che le regole chiedono (±0,3); nel 2025-2026
     beta 1,00 sulla notte contro 0,00 prima. Cercare: condizioni del «periodo chiuso» in REGOLE.md contro le colonne di `chiuso_gruppo1.scrivi`.
 26. **Giorni saltati contati su tutto il calendario** (13): «227 giorni saltati» sono il 2016 (riempimento della finestra), letti come «227 su 488».
@@ -70,3 +72,19 @@
     Cercare: `math.floor` sulla somma delle quote volute, margini sopra lo scarto atteso.
 35. **Testi che dicono un'uscita diversa dal codice** (18 dicembre): README del demo («la prova vende e ricompra»: il motore paga solo la differenza di
     quote), commento «cls» rimasto, «fuori per 4 settimane» in `ELENCO_PROVE.md`. Cercare: descrizioni dell'uscita in README, docstring e schede.
+36. **Scorpori registrati come raggruppamenti** (109): l'elenco `reverse_split` di Alpaca contiene separazioni di società (AA, TGNA, CNX, DLPH,
+    DDR, SRC, WRK...): al giorno D il prezzo grezzo cambia di ×0,5-1,5, non del rapporto (20 eventi su 329). Cercare: salto del grezzo a D diviso
+    il rapporto fuori da 0,5-2 (`repro_prova109.py:controlli_dati`).
+37. **Conto senza margine che attraversa i rialzi improvvisi e va sotto zero** (109): quote fisse all'entrata, nessuna chiusura forzata; un corto
+    arriva a 30 volte il conto (SDOT ×22,6), −90,7% e +609% in due giorni; con l'entrata un giorno dopo il conto scende a −28% e «risale». Cercare:
+    `Eq +=` senza controllo di `Eq <= 0`; misurare corti/conto e giorni sotto il requisito di mantenimento (corti sotto 5 $: max 2,50 $ a quota,
+    100%; da 5 $: max 5 $ a quota, 30%; lungo 25%) e rifare con la chiusura forzata (`repro_prova109.py:conto`, `forzata=True`).
+38. **Fondi quotati negli eventi delle società** (109): un quarto degli eventi sono fondi a leva, inversi, sulla volatilità o chiusi; corto su un
+    fondo inverso + SPY lungo = lungo due volte sulla borsa. Cercare: simboli di fondi nell'elenco degli eventi; dividere il guadagno fra società e
+    fondi (`repro_prova109_fondi.py`).
+39. **Eventi «senza barre» descritti come titoli ritirati** (109): sono titoli fuori borsa e fondi comuni (simboli in …F, …Y, …X); Alpaca non ha
+    barre nemmeno con `asof` = giorno dell'evento (0 su 40). Cercare: frasi sulla sopravvivenza senza un controllo a campione con `asof`.
+40. **Scorpori e distribuzioni durante un corto con prezzi aggiustati solo per i raggruppamenti** (109, SITC 1/10/2024): lo scorporo diventa un
+    guadagno del corto (0,24 contro 0,80 su Yahoo). Cercare: `adjustment=split` sulla gamba corta; confrontare con Yahoo o con «all».
+41. **Sensibilità calcolata su una variante diversa da quella scelta** (109): prestito al 40% e scarti misurati sulla V1, versione fissata V3 (che
+    con la tenuta a 113 giorni fa 0,12 contro 0,89). Cercare: «accanto» calcolato solo per la variante 1; rifare per la versione del periodo chiuso.

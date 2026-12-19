@@ -1,0 +1,327 @@
+{
+ "sharpe_spy": 0.747,
+ "base": {
+  "eventi": 329,
+  "sharpe": 0.8933,
+  "anni_neg": [
+   2016
+  ],
+  "sharpe_forzata": 0.4768,
+  "anni_neg_forzata": [
+   2016,
+   2017,
+   2020,
+   2022
+  ]
+ },
+ "H_0.8": {
+  "eventi": 387,
+  "sharpe": 0.5855,
+  "anni_neg": [
+   2016,
+   2020,
+   2021
+  ],
+  "sharpe_forzata": 0.4649,
+  "anni_neg_forzata": [
+   2016,
+   2020
+  ]
+ },
+ "H_0.9": {
+  "eventi": 358,
+  "sharpe": 0.1158,
+  "anni_neg": [
+   2016,
+   2020,
+   2021
+  ],
+  "sharpe_forzata": 0.4939,
+  "anni_neg_forzata": [
+   2016,
+   2020,
+   2021,
+   2022
+  ]
+ },
+ "H_1.1": {
+  "eventi": 301,
+  "sharpe": 1.0578,
+  "anni_neg": [
+   2016,
+   2020
+  ],
+  "sharpe_forzata": 0.8066,
+  "anni_neg_forzata": [
+   2016,
+   2020
+  ]
+ },
+ "H_1.2": {
+  "eventi": 280,
+  "sharpe": 0.5509,
+  "anni_neg": [
+   2016,
+   2020,
+   2021
+  ],
+  "sharpe_forzata": 0.3703,
+  "anni_neg_forzata": [
+   2016,
+   2020
+  ]
+ },
+ "tetto_0.8": {
+  "eventi": 268,
+  "sharpe": 1.0673,
+  "anni_neg": [
+   2016
+  ],
+  "sharpe_forzata": 0.9598,
+  "anni_neg_forzata": [
+   2016
+  ]
+ },
+ "tetto_0.9": {
+  "eventi": 300,
+  "sharpe": 1.161,
+  "anni_neg": [
+   2016
+  ],
+  "sharpe_forzata": 0.9689,
+  "anni_neg_forzata": [
+   2016,
+   2020,
+   2022
+  ]
+ },
+ "tetto_1.1": {
+  "eventi": 357,
+  "sharpe": 0.8867,
+  "anni_neg": [
+   2016
+  ],
+  "sharpe_forzata": 0.5677,
+  "anni_neg_forzata": [
+   2016,
+   2020,
+   2022
+  ]
+ },
+ "tetto_1.2": {
+  "eventi": 384,
+  "sharpe": 0.3402,
+  "anni_neg": [
+   2016,
+   2021
+  ],
+  "sharpe_forzata": 0.6557,
+  "anni_neg_forzata": [
+   2016,
+   2020,
+   2022
+  ]
+ },
+ "peso_0.8": {
+  "eventi": 329,
+  "sharpe": 0.9108,
+  "anni_neg": [
+   2016
+  ],
+  "sharpe_forzata": 0.7399,
+  "anni_neg_forzata": [
+   2016,
+   2017
+  ]
+ },
+ "peso_0.9": {
+  "eventi": 329,
+  "sharpe": 0.9027,
+  "anni_neg": [
+   2016
+  ],
+  "sharpe_forzata": 0.4166,
+  "anni_neg_forzata": [
+   2016,
+   2017,
+   2020,
+   2022
+  ]
+ },
+ "peso_1.1": {
+  "eventi": 329,
+  "sharpe": 0.882,
+  "anni_neg": [
+   2016
+  ],
+  "sharpe_forzata": 0.6063,
+  "anni_neg_forzata": [
+   2016,
+   2020,
+   2022
+  ]
+ },
+ "peso_1.2": {
+  "eventi": 329,
+  "sharpe": 0.868,
+  "anni_neg": [
+   2016
+  ],
+  "sharpe_forzata": 0.6571,
+  "anni_neg_forzata": [
+   2016,
+   2020,
+   2022
+  ]
+ },
+ "prezzo_min_0.8": {
+  "eventi": 330,
+  "sharpe": 0.8082,
+  "anni_neg": [
+   2016,
+   2020
+  ],
+  "sharpe_forzata": 0.2997,
+  "anni_neg_forzata": [
+   2016,
+   2017,
+   2020,
+   2022
+  ]
+ },
+ "prezzo_min_0.9": {
+  "eventi": 329,
+  "sharpe": 0.8666,
+  "anni_neg": [
+   2016,
+   2020
+  ],
+  "sharpe_forzata": 0.5257,
+  "anni_neg_forzata": [
+   2016,
+   2020,
+   2022
+  ]
+ },
+ "prezzo_min_1.1": {
+  "eventi": 327,
+  "sharpe": 0.8794,
+  "anni_neg": [
+   2016
+  ],
+  "sharpe_forzata": 0.4043,
+  "anni_neg_forzata": [
+   2016,
+   2017,
+   2020,
+   2022
+  ]
+ },
+ "prezzo_min_1.2": {
+  "eventi": 326,
+  "sharpe": 0.7982,
+  "anni_neg": [
+   2016,
+   2020
+  ],
+  "sharpe_forzata": 0.3701,
+  "anni_neg_forzata": [
+   2016,
+   2017,
+   2020,
+   2022
+  ]
+ },
+ "volume_min_0.8": {
+  "eventi": 337,
+  "sharpe": 0.8254,
+  "anni_neg": [
+   2016
+  ],
+  "sharpe_forzata": 0.42,
+  "anni_neg_forzata": [
+   2016,
+   2020,
+   2021
+  ]
+ },
+ "volume_min_0.9": {
+  "eventi": 332,
+  "sharpe": 0.8397,
+  "anni_neg": [
+   2016
+  ],
+  "sharpe_forzata": 0.3865,
+  "anni_neg_forzata": [
+   2016,
+   2020
+  ]
+ },
+ "volume_min_1.1": {
+  "eventi": 325,
+  "sharpe": 0.8346,
+  "anni_neg": [
+   2016,
+   2020
+  ],
+  "sharpe_forzata": 0.4708,
+  "anni_neg_forzata": [
+   2016,
+   2017,
+   2020,
+   2022
+  ]
+ },
+ "volume_min_1.2": {
+  "eventi": 325,
+  "sharpe": 0.8798,
+  "anni_neg": [
+   2016,
+   2020
+  ],
+  "sharpe_forzata": 0.3793,
+  "anni_neg_forzata": [
+   2016,
+   2020,
+   2022
+  ]
+ },
+ "senza_non_raggruppamenti": {
+  "tolti": 20,
+  "eventi": 324,
+  "sharpe": 0.9603,
+  "anni_neg": [
+   2016
+  ],
+  "sharpe_forzata": 0.6622,
+  "anni_neg_forzata": [
+   2016,
+   2017,
+   2020,
+   2022
+  ]
+ },
+ "forzata_margine_30_per_cento": {
+  "sharpe_oltre_contanti": 0.7816,
+  "annuo_conto": 0.2626,
+  "discesa": -0.6119,
+  "durata_discesa_giorni": 805,
+  "sortino": 1.035,
+  "anni": {
+   "2016": -0.1331,
+   "2017": -0.3167,
+   "2018": 0.3468,
+   "2019": 0.4636,
+   "2020": 0.0601,
+   "2021": 0.2352,
+   "2022": 0.158,
+   "2023": 1.3515,
+   "2024": 0.9517
+  },
+  "fine_conto": 8.1263,
+  "giorno_peggiore": -0.3129,
+  "giorno_migliore": 0.1631,
+  "chiusure": 7
+ },
+ "prestito_alla_pari_con_spy": 0.2786
+}

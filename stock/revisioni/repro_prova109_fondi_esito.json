@@ -1,0 +1,69 @@
+{
+ "sviluppo": {
+  "altri fondi": {
+   "n": 43,
+   "netto_medio": -0.181,
+   "somma_netti": -7.79
+  },
+  "inversi": {
+   "n": 27,
+   "netto_medio": 0.006,
+   "somma_netti": 0.16
+  },
+  "societa": {
+   "n": 250,
+   "netto_medio": 0.269,
+   "somma_netti": 67.19
+  },
+  "volatilita": {
+   "n": 9,
+   "netto_medio": 0.193,
+   "somma_netti": 1.74
+  }
+ },
+ "chiuso": {
+  "altri fondi": {
+   "n": 9,
+   "netto_medio": 0.2,
+   "somma_netti": 1.8
+  },
+  "inversi": {
+   "n": 3,
+   "netto_medio": 0.123,
+   "somma_netti": 0.37
+  },
+  "societa": {
+   "n": 67,
+   "netto_medio": 0.443,
+   "somma_netti": 29.68
+  }
+ },
+ "sviluppo_solo_societa": {
+  "eventi": 314,
+  "sharpe": 0.2744,
+  "anni": {
+   "2016": 0.0895,
+   "2017": 0.4479,
+   "2018": 0.8716,
+   "2019": 0.2931,
+   "2020": -0.1702,
+   "2021": -0.5989,
+   "2022": 0.6104,
+   "2023": 0.9083,
+   "2024": 0.9466
+  },
+  "discesa": -1.9699,
+  "sharpe_forzata": 1.2,
+  "anni_forzata": {
+   "2016": 0.0895,
+   "2017": 0.4479,
+   "2018": 0.8716,
+   "2019": 0.2931,
+   "2020": 0.1155,
+   "2021": 0.1997,
+   "2022": 0.5111,
+   "2023": 0.3236,
+   "2024": 0.6378
+  }
+ }
+}

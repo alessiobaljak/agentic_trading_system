@@ -1,10 +1,11 @@
 # Indice della memoria del revisore per le azioni (massimo 40 righe)
-Aggiornato: 2026-12-18. Leggere all'inizio di ogni revisione per l'area azioni questo file e `KNOWN_PITFALLS.md`; il resto solo se serve.
+Aggiornato: 2026-12-19. Leggere all'inizio di ogni revisione per l'area azioni questo file e `KNOWN_PITFALLS.md`; il resto solo se serve.
 La memoria delle crypto (`audits/`) si può leggere per imparare, non si aggiorna da qui.
 
 ## Stato delle revisioni
 | Oggetto | Data | Verdetto | Note |
 |---|---|---|---|
+| Prova 109, V3 (raggruppamenti venduti allo scoperto, 126 giorni, coperti con lo SPY), 2016-2024 e 2025-2026 | 2026-12-19 | FAIL | Bloccante: margine e chiusura forzata assenti, conto che va sotto zero (0,89 → 0,48; chiuso 0,84 → 1,38); Alti: tenuta e tetto, prestito (7 su 68 prestabili su Alpaca); reggono prezzi (Yahoo), tempi, stesso codice; società sole con margine 1,20 (pista); `2026-12-19-prova-109.md` |
 | Secondo demo e paper: finestra della 20 dal 2/11, fonti per strategia, frazioni di quota | 2026-12-18 | APPROVE | Alto 1 e Medio 2 della revisione delle regole chiusi; csv: solo la riga di partenza della 20; frazioni senza corti né vendite oltre la posizione; Bassi F1-F2; 117 passed; `2026-12-18-tetto-10k.md` (ultima sezione) |
 | Regole contro esecuzione: paper (11 linee), secondo demo (5), primo demo (regola sul VIX) | 2026-12-18 | 1 DIFFERENZA DA CORREGGERE, il resto conforme o scritto e motivato | Alto 1: la 20 tiene Capodanno 23/12 → 8/1 (mai tenuta nel 2016-2024) invece di Natale 17/12 → 4/1; Medio 2: una fonte giù ferma tutte e cinque (uscite che slittano); Medio 3: 56 con il dato del giovedì pubblicato dopo (0,737 → 0,696); Bassi 4-10 (quote intere 93,5%, contanti senza interessi, testi); 132 passed; `2026-12-18-regole-paper-demo.md` |
 | Tetto di 10.000 $: secondo demo con 5 parti (20, 50, 56, 88, 96; SPY e IEF) e regola sul VIX del primo demo con cassa propria | 2026-12-18 | A APPROVE (ricontrollo APPROVE); B sostituita (cassa da 10.000 $) APPROVE | A: Medio 1 e Basso 2 chiusi; B: Medio B1 timeout dell'ordine → Fermo fino a correzione a mano, Bassi B2-B4; 51 e 35 passed; `2026-12-18-tetto-10k.md` |
@@ -24,9 +25,10 @@ La memoria delle crypto (`audits/`) si può leggere per imparare, non si aggiorn
 
 ## File
 * `AUDIT_LOG.md`: una riga per revisione (aperte e ultime 10). `ARCHIVE.md`: righe vecchie del registro, con riepilogo.
-* `KNOWN_PITFALLS.md`: errori trovati nelle prove e nell'esecuzione delle azioni (35), con file e schema da cercare.
+* `KNOWN_PITFALLS.md`: errori trovati nelle prove e nell'esecuzione delle azioni (41), con file e schema da cercare.
 * `AAAA-MM-GG-<oggetto>.md`: rapporti completi; `repro_<prova>.py` e `_esito.json`: riproduzioni indipendenti (`repro_prova040.py`, `repro_prova064.py --intrusi`,
   `repro_prova013_chiuso.py`, `repro_prova013_sopravvissuti.py`, `repro_prova021_chiuso.py`, `repro_prova021_prestito.py`, `repro_prova088.py`;
-  dal 18/12 `repro_regole_20.py`, finestre della 20 con due partenze, e `repro_ritardi_56_96.py`, 56 e 96 eseguite come il demo, sul 2016-2024).
+  dal 18/12 `repro_regole_20.py`, finestre della 20 con due partenze, e `repro_ritardi_56_96.py`, 56 e 96 eseguite come il demo, sul 2016-2024;
+  dal 19/12 `repro_prova109.py` con margine e chiusura forzata per prove con corti, `repro_prova109_yahoo.py` seconda fonte, `repro_prova109_fondi.py`).
 * `proposta_memoria_revisore_2026-12-12.diff`: righe che il revisore del 12 dicembre proponeva per `audits/` (non applicate lì).
 * Per una revisione di parità regole/paper/demo: leggere `2026-12-18-regole-paper-demo.md` (tabelle per strategia) prima di rifarla.

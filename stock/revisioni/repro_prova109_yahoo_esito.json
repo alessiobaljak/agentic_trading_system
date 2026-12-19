@@ -1,0 +1,56 @@
+{
+ "sviluppo": {
+  "eventi": 59,
+  "esiti": {
+   "non verificabile": 30,
+   "coincide": 28,
+   "diverso": 1
+  },
+  "tipi": {
+   "null": 30,
+   "EQUITY": 20,
+   "ETF": 9
+  },
+  "diversi": [
+   [
+    "MOTS",
+    "2023-11-02",
+    0.0313,
+    0.0148,
+    1.0,
+    1.0
+   ]
+  ]
+ },
+ "chiuso": {
+  "eventi": 79,
+  "esiti": {
+   "coincide": 58,
+   "non verificabile": 19,
+   "diverso": 2
+  },
+  "tipi": {
+   "EQUITY": 53,
+   "null": 15,
+   "ETF": 11
+  },
+  "diversi": [
+   [
+    "SITC",
+    "2024-08-19",
+    0.2394,
+    0.8045,
+    1.005,
+    1.005
+   ],
+   [
+    "IMNN",
+    "2025-07-25",
+    0.5049,
+    0.5806,
+    1.276,
+    1.276
+   ]
+  ]
+ }
+}

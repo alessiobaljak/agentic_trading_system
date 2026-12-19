@@ -1,0 +1,290 @@
+{
+ "periodo": "chiuso",
+ "riproduzione": {
+  "scarto_max_prova_contro_revisore": 0.0006867161375536668,
+  "eventi": 407,
+  "conteggi": {
+   "candidati": 1617,
+   "oltre_2024": 258,
+   "senza_uscita": 1,
+   "saltati_tetto": 951,
+   "chiusi_per_ritiro": 37
+  },
+  "scarto_max_contro_file": 9.947554932554503e-17
+ },
+ "misure_prova": {
+  "sharpe_oltre_contanti": 0.8449,
+  "annuo_conto": 0.8994,
+  "discesa": -0.9457,
+  "durata_discesa_giorni": 97,
+  "sortino": 4.747,
+  "anni": {
+   "2025": 1.0139,
+   "2026": 0.7199
+  },
+  "fine_conto": 3.4637,
+  "giorno_peggiore": -0.9074,
+  "giorno_migliore": 6.0914
+ },
+ "spy_tenuto": {
+  "sharpe_oltre_contanti": 0.4635,
+  "annuo_conto": 0.1115,
+  "discesa": -0.1876,
+  "durata_discesa_giorni": 87,
+  "sortino": 0.674,
+  "anni": {
+   "2025": 0.1772,
+   "2026": 0.0424
+  },
+  "fine_conto": 1.2271,
+  "giorno_peggiore": -0.0585,
+  "giorno_migliore": 0.105
+ },
+ "margine": {
+  "corti_su_conto_max": 30.52,
+  "corti_su_conto_mediana": 0.592,
+  "lordo_su_conto_max": 45.52,
+  "giorni_sotto_requisito": 28,
+  "giorni": 488,
+  "primo_giorno_sotto": "2025-07-15",
+  "requisito_su_conto_max": 16.732
+ },
+ "con_chiusura_forzata": {
+  "misure": {
+   "sharpe_oltre_contanti": 1.3803,
+   "annuo_conto": 0.6276,
+   "discesa": -0.3025,
+   "durata_discesa_giorni": 107,
+   "sortino": 2.012,
+   "anni": {
+    "2025": 0.8207,
+    "2026": 0.4106
+   },
+   "fine_conto": 2.5683,
+   "giorno_peggiore": -0.1449,
+   "giorno_migliore": 0.1695
+  },
+  "chiusure": 3,
+  "esempi": [
+   [
+    "2025-07-15",
+    "CYCC",
+    0.922
+   ],
+   [
+    "2025-07-17",
+    "BNRG",
+    0.979
+   ],
+   [
+    "2026-06-08",
+    "SDOT",
+    0.947
+   ]
+  ]
+ },
+ "eventi": {
+  "n": 79,
+  "netto_medio": 0.4031,
+  "netto_mediana": 0.643,
+  "quota_vincenti": 0.823,
+  "peggiori": [
+   [
+    "EYEN",
+    "2025-02-03",
+    "-4.851849866784838"
+   ],
+   [
+    "TNXP",
+    "2025-02-05",
+    "-3.3264578540069603"
+   ],
+   [
+    "CYCC",
+    "2025-07-07",
+    "-0.9388317322816124"
+   ],
+   [
+    "QNTM",
+    "2024-08-15",
+    "-0.7502190169667611"
+   ],
+   [
+    "CNBS",
+    "2025-02-21",
+    "-0.6113695875424424"
+   ],
+   [
+    "ZSL",
+    "2026-02-26",
+    "-0.4951905092276031"
+   ],
+   [
+    "TKLF",
+    "2024-11-15",
+    "-0.41896436600384557"
+   ],
+   [
+    "SDOT",
+    "2026-05-27",
+    "-0.38910549589490545"
+   ]
+  ],
+  "migliori": [
+   [
+    "ELPW",
+    "2026-03-12",
+    "1.1067619665612014"
+   ],
+   [
+    "WHLR",
+    "2025-03-27",
+    "1.1038042408742206"
+   ],
+   [
+    "ASNS",
+    "2025-11-18",
+    "1.072767379591563"
+   ],
+   [
+    "EZGO",
+    "2025-11-21",
+    "1.0530552121238526"
+   ],
+   [
+    "SMX",
+    "2025-08-07",
+    "1.0409537574540288"
+   ]
+  ],
+  "quota_5_migliori": 0.169,
+  "somma_contributi": 1.593
+ },
+ "mesi": {
+  "tre_migliori": [
+   [
+    "2026-07",
+    0.754
+   ],
+   [
+    "2025-12",
+    0.164
+   ],
+   [
+    "2025-10",
+    0.141
+   ]
+  ],
+  "quota_log_3_migliori": 0.726,
+  "senza_3_migliori_annuo": 0.1731
+ },
+ "clima": {
+  "rialzo": {
+   "mesi": 8,
+   "media_mese": 0.0226
+  },
+  "laterale": {
+   "mesi": 12,
+   "media_mese": 0.1006
+  },
+  "ribasso": {
+   "mesi": 4,
+   "media_mese": 0.0303
+  }
+ },
+ "dati": {
+  "eventi": 79,
+  "salto_grezzo_coerente_col_rapporto": 77,
+  "incoerenti": [
+   [
+    "SING",
+    "2024-08-15",
+    "100.0",
+    "43.7063",
+    "1.0223744138203754"
+   ],
+   [
+    "AIIO",
+    "2026-06-03",
+    "10.0",
+    "1.0217",
+    "0.7762092027473028"
+   ]
+  ],
+  "con_buchi": 0,
+  "buco_oltre_5_giorni": [],
+  "cambi_aggiustamento_nella_tenuta": 16,
+  "picco_oltre_3_volte": [
+   [
+    "QNTM",
+    "2024-08-15",
+    "3.396",
+    "-0.7502190169667611"
+   ],
+   [
+    "UAVS",
+    "2024-10-15",
+    "3.562",
+    "0.36378764266162483"
+   ],
+   [
+    "EYEN",
+    "2025-02-03",
+    "5.795",
+    "-4.851849866784838"
+   ],
+   [
+    "TNXP",
+    "2025-02-05",
+    "4.424",
+    "-3.3264578540069603"
+   ],
+   [
+    "CYCC",
+    "2025-07-07",
+    "5.104",
+    "-0.9388317322816124"
+   ],
+   [
+    "KXIN",
+    "2025-12-01",
+    "4.419",
+    "0.8914005223175693"
+   ],
+   [
+    "CRDU",
+    "2026-03-10",
+    "5.082",
+    "-0.17013785643896676"
+   ],
+   [
+    "SDOT",
+    "2026-05-27",
+    "22.571",
+    "-0.38910549589490545"
+   ]
+  ]
+ },
+ "_tabella_eventi": "/home/user/agentic_trading_system/stock/revisioni/repro_prova109_chiuso_eventi.csv",
+ "prestito": {
+  "0.08": 0.8747,
+  "0.4": 0.8003,
+  "0.6": 0.7626,
+  "1.0": -0.712,
+  "2.0": -0.7459
+ },
+ "entrata_un_giorno_dopo": {
+  "sharpe_oltre_contanti": -0.3477,
+  "annuo_conto": 0.7622,
+  "discesa": -1.1177,
+  "durata_discesa_giorni": 107,
+  "sortino": -0.368,
+  "anni": {
+   "2025": 0.8095,
+   "2026": 0.6555
+  },
+  "fine_conto": 2.9957,
+  "giorno_peggiore": -3.203,
+  "giorno_migliore": 0.7314
+ }
+}
