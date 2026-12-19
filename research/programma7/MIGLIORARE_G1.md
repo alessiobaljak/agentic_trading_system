@@ -631,6 +631,14 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
   disponibili sul demo (ELSA, EVAA, LIT, MMT, PIEVERSE); 32 variazioni sotto il minimo (6,7% del conto); scarto delle posizioni 6,8%,
   nessuna moneta oltre il 2%; nessun errore nuovo nel registro. Esposizione lorda paper 300%, demo 275,5%. **Dal 9 novembre (40 giorni)
   demo +8,51%, paper +5,60%**. Equity: demo 1.079,85, G1 nel paper 11.050,72, G11 11.827,38, F5 12.306,40. Voce 14: nessun «sì».
+* **19 dicembre 2026, 04:25 UTC, voce 8** (`ops/results/0845`, `0846`): 17 ordini, 17 a limite e 0 a mercato, 0 rifiutati; 4 monete non
+  disponibili sul demo (ELSA, EVAA, LIT, PIEVERSE); 34 variazioni sotto il minimo (6,9% del conto); scarto delle posizioni 7,1%, nessuna
+  moneta oltre il 2%; nessun errore nuovo nel registro. Esposizione lorda paper 300%, demo 281,3%. **Dal 9 novembre (41 giorni) demo
+  +10,29%, paper +6,77%**. Equity: demo 1.097,64, G1 nel paper 11.172,93, G11 11.666,18, F5 12.408,24. Voce 14: nessun «sì».
+  **Il bot è stato riavviato il 18 dicembre alle 06:10:48 UTC** (systemd: fermato e ripartito pulito; nessuna richiesta di riavvio nel
+  canale della macchina): gira il commit 0db259e del 18 alle 05:34, con le correzioni del conto vero del 16 dicembre (spento, `DRY_RUN`
+  vero); la miscela F5 e G11 (sera del 18) non è caricata. Causa da chiedere al proprietario (forse lui, o un aggiornamento automatico
+  del sistema che riavvia i servizi).
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,
