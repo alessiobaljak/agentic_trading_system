@@ -1617,6 +1617,9 @@ input[type='range'] {
   --serie-5: #e87ba4; /* F5 */
   --serie-6: #008300; /* Eventi */
   --serie-7: #6250d6; /* G1 sul conto vero */
+  --serie-8: #0f8fa8; /* G1 con la tendenza */
+  --serie-9: #7c9a1e; /* G1 con la tendenza a metà */
+  --serie-10: #a3478f; /* F5 con la tendenza */
   --su-testo: #006300;
   --giu-testo: #b3261e;
   --griglia: #e8ecf1;
@@ -1659,6 +1662,9 @@ input[type='range'] {
   --serie-5: #d55181;
   --serie-6: #008300;
   --serie-7: #9085e9;
+  --serie-8: #2bb0c9;
+  --serie-9: #9dbd38;
+  --serie-10: #cf73b9;
   --su-testo: #0ca30c;
   --giu-testo: #e66767;
   --griglia: #2c2c2a;

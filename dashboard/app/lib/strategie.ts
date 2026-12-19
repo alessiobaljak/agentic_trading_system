@@ -5,7 +5,7 @@
  * che mi permetta in tempo reale di vedere come stanno andando le diverse strategie paper demo etc»).
  *
  * Chi scrive (la forma dei dati è la loro):
- *   - bot/portafoglio/f5.py      → /paper_g1, /paper_g1n, /paper_g11, /paper_f5: `stato`, `giorni/{AAAA-MM-GG}` (il valore
+ *   - bot/portafoglio/f5.py      → /paper_g1, /paper_g1n, /paper_g11, /paper_f5, /paper_g1t, /paper_g1tm, /paper_f5t: `stato`, `giorni/{AAAA-MM-GG}` (il valore
  *                                  dell'ultima ora del giorno UTC), `ribilanciamenti/{AAAA-MM-GG}`;
  *   - bot/portafoglio/eventi.py  → /paper_eventi: `stato`, `giorni` (scritti dal 3 novembre: il primo giorno registrato non è il
  *                                  primo giorno della strategia);
@@ -68,6 +68,16 @@ export const STRATEGIE: DefStrategia[] = [
     descrizione: 'Il funding fra monete: compra quelle che pagano meno funding e vende quelle che pagano di più. Decide ogni giorno.',
   },
   {
+    ramo: 'paper_g1t', pagina: 'g1tendenza', breve: 'G1 tendenza', nome: 'G1 con la tendenza', tipo: 'paper', base: 'capitale', colore: 'var(--serie-8)',
+    primoGiornoDallaBase: false, unita: '$',
+    descrizione: 'Come G1, ma compra una moneta solo se sta sopra la sua media dei 20 giorni e la vende solo se sta sotto (dal 20 dicembre 2026).',
+  },
+  {
+    ramo: 'paper_g1tm', pagina: 'g1tendenzameta', breve: 'G1 tendenza ½', nome: 'G1 con la tendenza a metà', tipo: 'paper', base: 'capitale',
+    colore: 'var(--serie-9)', primoGiornoDallaBase: false, unita: '$',
+    descrizione: 'Come G1, ma le monete contro la loro media dei 20 giorni tengono metà del peso (dal 20 dicembre 2026).',
+  },
+  {
     ramo: 'paper_g1n', pagina: 'g1neutra', breve: 'G1 neutra', nome: 'G1 neutra', tipo: 'paper', base: 'capitale', colore: 'var(--serie-4)', primoGiornoDallaBase: false,
     unita: '$',
     descrizione: 'Come G1, con i due lati pesati perché i movimenti del mercato intero contino poco.',
@@ -81,6 +91,11 @@ export const STRATEGIE: DefStrategia[] = [
     ramo: 'paper_f5', pagina: 'f5', breve: 'F5', nome: 'F5', tipo: 'paper', base: 'capitale', colore: 'var(--serie-5)', primoGiornoDallaBase: false,
     unita: '$',
     descrizione: 'Come G1, ma cambia le posizioni solo il lunedì.',
+  },
+  {
+    ramo: 'paper_f5t', pagina: 'f5tendenza', breve: 'F5 tendenza', nome: 'F5 con la tendenza', tipo: 'paper', base: 'capitale', colore: 'var(--serie-10)',
+    primoGiornoDallaBase: false, unita: '$',
+    descrizione: 'Come F5, ma il lunedì compra una moneta solo se sta sopra la sua media dei 20 giorni e la vende solo se sta sotto (dal 21 dicembre 2026).',
   },
   {
     ramo: 'paper_eventi', pagina: 'eventi', breve: 'Eventi', nome: 'Eventi', tipo: 'paper', base: 'capitale', colore: 'var(--serie-6)', primoGiornoDallaBase: false,

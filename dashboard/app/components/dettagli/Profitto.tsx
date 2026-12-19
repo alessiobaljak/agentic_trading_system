@@ -18,8 +18,8 @@ const segno = (x: number, unita: '$' | 'USDT') => `${x >= 0 ? '+' : '−'}${sold
  * dell'8, F5 dal lunedì 14), prima 200%; niente per gli eventi. */
 function esposizione(ramo: string, giorno: string): number | null {
   const daG1 = '2026-12-08', daF5 = '2026-12-14';
-  if (['demo_binance', 'paper_g1', 'paper_g1n', 'paper_g11'].includes(ramo)) return giorno >= daG1 ? 3 : 2;
-  if (['paper_f5', 'conto_vero'].includes(ramo)) return giorno >= daF5 ? 3 : 2;
+  if (['demo_binance', 'paper_g1', 'paper_g1n', 'paper_g11', 'paper_g1t', 'paper_g1tm'].includes(ramo)) return giorno >= daG1 ? 3 : 2;
+  if (['paper_f5', 'conto_vero', 'paper_f5t'].includes(ramo)) return giorno >= daF5 ? 3 : 2;
   return null;
 }
 
