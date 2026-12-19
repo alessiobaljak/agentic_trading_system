@@ -36,3 +36,13 @@ Solo fino al 31 dicembre 2024 (`research/VAULT.md`, `vault.pannello_sviluppo`). 
 
 ## Riga del registro proposta
 `MF: F5 con il filtro di tendenza T1_s controllato ogni giorno e non solo il lunedì (prova 277: la tendenza vale poco se arriva tardi): MF-u uscita sola, MF-r uscita e rientro; 2 varianti; sviluppo fino al 31 dicembre 2024.`
+
+## Chiuso prima del calcolo (verifica di strategy-researcher, 19 dicembre 2026; letture della sessione principale)
+Si accettano **tutte le 19 proposte** di `verifica_duecentottantunesima.md`, così come sono scritte lì (quel file fa parte delle regole). Le risposte alle
+quattro domande aperte:
+1. «Batte F5 T1_s in rendimento e in discesa, in almeno 2 anni su 3» è **una condizione in più** per dire la variante promettente, insieme ai 5 punti;
+   senza margine di 3 punti sulla discesa.
+2. Il lunedì si usa T1_s della 278 così com'è (con la ridistribuzione sulle monete d'accordo e la regola dei 5); a metà settimana il peso tolto resta in
+   contanti, senza ridistribuzione e senza regola dei 5: la differenza è voluta (è quello che le regole dicono).
+3. Confermato: il rientro è con la **quantità del lunedì**; le monete tolte dal filtro del lunedì non rientrano mai a metà settimana.
+4. Cancello 0: 8 **punti percentuali del capitale l'anno**, sul conto al 300%, **in più rispetto a F5 T1_s**; si decide senza stop e con il capitale a 1.
