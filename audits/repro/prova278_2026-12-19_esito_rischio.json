@@ -1,0 +1,135 @@
+{
+ "base": {
+  "peso_moneta_max_lunedi": 0.6560068532939488,
+  "data": "2024-02-05",
+  "moneta": "BLZUSDT",
+  "lunedi_oltre_0.90": 0,
+  "lunedi_oltre_0.90_chiuso": 0,
+  "lunedi_oltre_0.60": 1,
+  "peso_moneta_p99": 0.43280210271671504,
+  "peso_max_chiuso": 0.43512021869499745,
+  "peso_max_meta_settimana": 0.7263465873840794,
+  "settimane_meta_oltre_0.90": 0,
+  "peggiore_al_limite_settimana": -0.7040153508595448,
+  "data_peggiore": "2025-10-06",
+  "peggiore_al_limite_chiuso": -0.7040153508595448,
+  "data_peggiore_chiuso": "2025-10-06",
+  "peggiore_chiusure_orarie": -0.309084689045906,
+  "settimane_limite_sotto_meno_35": 3,
+  "settimane_limite_sotto_meno_60": 1,
+  "lorda_max": 3.000000000000001,
+  "netta_min": -6.522560269672795e-16,
+  "netta_max": 6.106226635438361e-16,
+  "comprate_min": 8,
+  "vendute_min": 5,
+  "stat_ore": {
+   "coppie": 479,
+   "totale": 15690,
+   "peso_senza": 12.127312385004933,
+   "peso_tot": 620.0000000000001,
+   "ore_mancanti_dentro": 2476,
+   "quota_peso_senza_candele": 0.019560181266136983,
+   "differenza_chiusura_ora167_e_R_media": 0.0002577563622866109,
+   "differenza_chiusura_ora167_e_R_massima": 0.16346421107113995
+  },
+  "stat_ore_per_anno": {
+   "2021": {
+    "monete_settimana": 8,
+    "su": 2027,
+    "quota_peso": 0.003280556950710843
+   },
+   "2022": {
+    "monete_settimana": 7,
+    "su": 2817,
+    "quota_peso": 0.002069070626100498
+   },
+   "2023": {
+    "monete_settimana": 9,
+    "su": 2751,
+    "quota_peso": 0.002677371773561744
+   },
+   "2024": {
+    "monete_settimana": 54,
+    "su": 2695,
+    "quota_peso": 0.013644186492452345
+   },
+   "2025": {
+    "monete_settimana": 137,
+    "su": 2813,
+    "quota_peso": 0.029473279721316494
+   },
+   "2026": {
+    "monete_settimana": 264,
+    "su": 2587,
+    "quota_peso": 0.06919387340152323
+   }
+  }
+ },
+ "T1_s": {
+  "peso_moneta_max_lunedi": 0.8284399024253237,
+  "data": "2026-04-20",
+  "moneta": "ATOMUSDT",
+  "lunedi_oltre_0.90": 0,
+  "lunedi_oltre_0.90_chiuso": 0,
+  "lunedi_oltre_0.60": 16,
+  "peso_moneta_p99": 0.760500392926806,
+  "peso_max_chiuso": 0.8284399024253237,
+  "peso_max_meta_settimana": 0.9947466245868952,
+  "settimane_meta_oltre_0.90": 1,
+  "peggiore_al_limite_settimana": -0.5108366293208882,
+  "data_peggiore": "2021-05-17",
+  "peggiore_al_limite_chiuso": -0.4680192349520531,
+  "data_peggiore_chiuso": "2026-08-17",
+  "peggiore_chiusure_orarie": -0.309084689045906,
+  "settimane_limite_sotto_meno_35": 5,
+  "settimane_limite_sotto_meno_60": 0,
+  "lorda_max": 3.000000000000001,
+  "netta_min": -5.273559366969494e-16,
+  "netta_max": 5.551115123125783e-16,
+  "comprate_min": 5,
+  "vendute_min": 5,
+  "stat_ore": {
+   "coppie": 300,
+   "totale": 11329,
+   "peso_senza": 13.063892306364957,
+   "peso_tot": 620.0,
+   "ore_mancanti_dentro": 2455,
+   "quota_peso_senza_candele": 0.021070794042524123,
+   "differenza_chiusura_ora167_e_R_media": 0.00029106569011259843,
+   "differenza_chiusura_ora167_e_R_massima": 0.16346421107113995
+  },
+  "stat_ore_per_anno": {
+   "2021": {
+    "monete_settimana": 6,
+    "su": 1616,
+    "quota_peso": 0.0034101687306497016
+   },
+   "2022": {
+    "monete_settimana": 6,
+    "su": 2224,
+    "quota_peso": 0.0021106208403325532
+   },
+   "2023": {
+    "monete_settimana": 7,
+    "su": 1975,
+    "quota_peso": 0.0039030285917313087
+   },
+   "2024": {
+    "monete_settimana": 38,
+    "su": 1959,
+    "quota_peso": 0.012025059410805578
+   },
+   "2025": {
+    "monete_settimana": 91,
+    "su": 2016,
+    "quota_peso": 0.02689464576917462
+   },
+   "2026": {
+    "monete_settimana": 152,
+    "su": 1539,
+    "quota_peso": 0.08175628326431851
+   }
+  }
+ },
+ "liquidazione": "lorda 3 (ogni lato 1,5): con il margine di mantenimento all'1-5% del valore la liquidazione arriva fra -85% e -97% del conto; il limite prudente orario (comprati al minimo e venduti al massimo della stessa ora) e' piu' severo di ogni percorso vero"
+}

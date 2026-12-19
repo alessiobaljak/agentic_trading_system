@@ -1,0 +1,82 @@
+{
+ "base_2025-10-06": {
+  "giorno": "2025-10-10",
+  "soglia": 30.08119287254176,
+  "minimo_al_minuto_prudente": 39.59935394339813,
+  "minuto": "21:18",
+  "margine": 0.31641567909843715,
+  "stop_al_minuto": false,
+  "peso_coperto_dai_minuti": 0.9999999999999999,
+  "valore_prudente_orario": 12.956304637037709
+ },
+ "base_2026-08-17": {
+  "giorno": "2026-08-22",
+  "soglia": 30.72860603892557,
+  "minimo_al_minuto_prudente": 39.02835101948579,
+  "minuto": "05:11",
+  "margine": 0.2700983236937755,
+  "stop_al_minuto": false,
+  "peso_coperto_dai_minuti": 1.0000000000000002,
+  "valore_prudente_orario": 28.147854385453115
+ },
+ "T1_s_2025-03-24": {
+  "giorno": "2025-03-26",
+  "soglia": 113.66403442894114,
+  "minimo_al_minuto_prudente": 114.67545570932994,
+  "minuto": "19:47",
+  "margine": 0.008898340495041124,
+  "stop_al_minuto": false,
+  "peso_coperto_dai_minuti": 1.0,
+  "valore_prudente_orario": 113.42933586367438
+ },
+ "T1_s_2025-10-06": {
+  "giorno": "2025-10-10",
+  "soglia": 169.16891186467018,
+  "minimo_al_minuto_prudente": 215.17693682748103,
+  "minuto": "14:01",
+  "margine": 0.27196501092124903,
+  "stop_al_minuto": false,
+  "peso_coperto_dai_minuti": 1.0000000000000002,
+  "valore_prudente_orario": 117.54038205814447
+ },
+ "T1_s_2026-08-03": {
+  "giorno": "2026-08-06",
+  "soglia": 1268.5055335096665,
+  "minimo_al_minuto_prudente": 1277.9447268906913,
+  "minuto": "08:03",
+  "margine": 0.007441192120706486,
+  "stop_al_minuto": false,
+  "peso_coperto_dai_minuti": 1.0000000000000002,
+  "valore_prudente_orario": 1232.982242048923
+ },
+ "T1_s_2026-08-17": {
+  "giorno": "2026-08-22",
+  "soglia": 1268.5055335096665,
+  "minimo_al_minuto_prudente": 1298.570308461704,
+  "minuto": "05:11",
+  "margine": 0.02370094111363863,
+  "stop_al_minuto": false,
+  "peso_coperto_dai_minuti": 1.0,
+  "valore_prudente_orario": 819.2757611804577
+ },
+ "T1_s_2026-08-24": {
+  "giorno": "2026-08-30",
+  "soglia": 1268.5055335096665,
+  "minimo_al_minuto_prudente": 1346.224382793716,
+  "minuto": "12:42",
+  "margine": 0.0612680411957045,
+  "stop_al_minuto": false,
+  "peso_coperto_dai_minuti": 1.0000000000000002,
+  "valore_prudente_orario": 1251.705728645523
+ },
+ "T1_s_2026-08-31": {
+  "giorno": "2026-09-02",
+  "soglia": 1268.5055335096665,
+  "minimo_al_minuto_prudente": 1183.6122318270852,
+  "minuto": "21:44",
+  "margine": -0.06692387178454073,
+  "stop_al_minuto": true,
+  "peso_coperto_dai_minuti": 0.9999999999999999,
+  "valore_prudente_orario": 1094.936372313348
+ }
+}

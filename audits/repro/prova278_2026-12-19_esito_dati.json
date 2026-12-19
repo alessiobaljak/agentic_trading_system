@@ -1,0 +1,39 @@
+{
+ "base": {
+  "monete_settimana_chiuso": 5454,
+  "funding_stimato_nella_settimana": 0,
+  "funding_stimato_nel_segnale": 0,
+  "volume_zero_nella_settimana": 11,
+  "volume_zero_la_domenica": 0
+ },
+ "T1_s": {
+  "monete_settimana_chiuso": 3609,
+  "funding_stimato_nella_settimana": 0,
+  "funding_stimato_nel_segnale": 0,
+  "volume_zero_nella_settimana": 6,
+  "volume_zero_la_domenica": 0
+ },
+ "funding_stimato_giorni_moneta_per_mese_2026": {
+  "2026-01": 0,
+  "2026-02": 0,
+  "2026-03": 0,
+  "2026-04": 0,
+  "2026-05": 0,
+  "2026-06": 0,
+  "2026-07": 0,
+  "2026-08": 0,
+  "2026-09": 0,
+  "2026-10": 0,
+  "2026-11": 0,
+  "2026-12": 0
+ },
+ "ultimo_giorno_pannello": "2026-12-17",
+ "buchi_monete_tenute_chiuso": {
+  "monete_con_buchi": 0,
+  "monete_tenute": 346,
+  "giorni_moneta": 0,
+  "esempi": {}
+ },
+ "28_ottobre_2026_chiusure_presenti": 645,
+ "27_ottobre_2026_chiusure_presenti": 645
+}

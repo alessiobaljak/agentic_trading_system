@@ -1,0 +1,21 @@
+{
+ "t_semplice_2022_2024": {
+  "T1_e": 1.2267787148973046,
+  "T1_s": 2.1926144478088885,
+  "T1_m": 1.6788960939842994,
+  "T2_e": 0.3565414741528956,
+  "T2_s": -0.020565111462140923,
+  "T2_m": -0.16875553791318507,
+  "T3_e": 0.3920974835456457,
+  "T3_s": 0.192451039881221,
+  "T3_m": -0.5180283863506069,
+  "T4_e": 0.7818469081708831,
+  "T4_s": 0.9265843011536743,
+  "T4_m": 0.4714756679520386
+ },
+ "massimo_osservato": 2.1926144478088885,
+ "variante_del_massimo": "T1_s",
+ "quota_del_caso_con_massimo_almeno_cosi": 0.08425,
+ "t_T1_s_da_sola_quota_del_caso": 0.08425,
+ "nota": "t semplice (settimane come indipendenti) sulle 156 settimane del 2022-2024; il caso = le 12 differenze a media zero, blocchi di 8"
+}

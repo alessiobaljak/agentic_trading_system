@@ -1,0 +1,37 @@
+{
+ "2026-08-31": {
+  "minimo_al_minuto_apertura_mark": 1221.5451432305022,
+  "minuto": "21:45",
+  "soglia": 1268.5055335096665,
+  "margine": -0.03702024866161646,
+  "stop": true,
+  "ripresa": "2026-09-07",
+  "valore_conto_motore_prima_della_ripresa": 1752.752873097605,
+  "valore_dopo_lo_stop": 1265.8416718892963,
+  "fattore": 0.7222020236385063,
+  "chiuso_composto_motore": 34.141020481038225,
+  "chiuso_composto_con_lo_stop_stima": 24.378916104128,
+  "nota": "dopo la ripresa gli stessi rendimenti della serie (la ripresa del motore paga l'apertura intera: piccola differenza)"
+ },
+ "2026-08-03": {
+  "minimo_al_minuto_apertura_mark": 1289.0921945848,
+  "minuto": "09:09",
+  "soglia": 1268.5055335096665,
+  "margine": 0.016229066828092442,
+  "stop": false
+ },
+ "2025-03-24": {
+  "minimo_al_minuto_apertura_mark": 115.03427996812613,
+  "minuto": "19:55",
+  "soglia": 113.66403442894114,
+  "margine": 0.012055225261616176,
+  "stop": false
+ },
+ "2026-08-17": {
+  "minimo_al_minuto_apertura_mark": 1589.7945140484594,
+  "minuto": "05:11",
+  "soglia": 1268.5055335096665,
+  "margine": 0.2532814970462598,
+  "stop": false
+ }
+}

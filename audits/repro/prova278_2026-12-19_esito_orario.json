@@ -1,0 +1,206 @@
+{
+ "monete_senza_ore": 72,
+ "monete_usate": 452,
+ "base": {
+  "ora_0": {
+   "sviluppo_composto": 25.99421514159804,
+   "chiuso_composto": 3.0538533381588753,
+   "chiuso_sharpe_sett": 2.0625072723738915
+  },
+  "ora_1": {
+   "sviluppo_composto": 24.10584887319693,
+   "chiuso_composto": 2.920153016166887,
+   "chiuso_sharpe_sett": 1.9914921139949049
+  },
+  "ora_4": {
+   "sviluppo_composto": 20.872622885971403,
+   "chiuso_composto": 2.684235924862584,
+   "chiuso_sharpe_sett": 1.8765564012912086
+  },
+  "ora_24": {
+   "sviluppo_composto": 13.914221289513995,
+   "chiuso_composto": 2.210750964243575,
+   "chiuso_sharpe_sett": 1.6168917340202074
+  }
+ },
+ "T1_s": {
+  "ora_0": {
+   "sviluppo_composto": 78.13542613032772,
+   "chiuso_composto": 33.39137118863846,
+   "chiuso_sharpe_sett": 3.396760295711356
+  },
+  "ora_1": {
+   "sviluppo_composto": 64.44645450388401,
+   "chiuso_composto": 31.80634245312129,
+   "chiuso_sharpe_sett": 3.311574488996091
+  },
+  "ora_4": {
+   "sviluppo_composto": 74.17573737514583,
+   "chiuso_composto": 32.74882035187779,
+   "chiuso_sharpe_sett": 3.1981481862349472
+  },
+  "ora_24": {
+   "sviluppo_composto": 44.03340941129458,
+   "chiuso_composto": 20.863419399120996,
+   "chiuso_sharpe_sett": 2.7302094006037607
+  }
+ },
+ "T1_m": {
+  "ora_0": {
+   "sviluppo_composto": 31.34776007233834,
+   "chiuso_composto": 5.526359085108089,
+   "chiuso_sharpe_sett": 2.6468141520966912
+  },
+  "ora_1": {
+   "sviluppo_composto": 28.455147495599405,
+   "chiuso_composto": 5.340877007068596,
+   "chiuso_sharpe_sett": 2.5684955872372837
+  },
+  "ora_4": {
+   "sviluppo_composto": 26.194107276484303,
+   "chiuso_composto": 4.968869630728593,
+   "chiuso_sharpe_sett": 2.4226001785518703
+  },
+  "ora_24": {
+   "sviluppo_composto": 17.654806310735328,
+   "chiuso_composto": 3.9962065355418854,
+   "chiuso_sharpe_sett": 2.058485067273744
+  }
+ },
+ "diff_T1_s_ora_0": {
+  "sviluppo": {
+   "media_punti": 0.6387258599702947,
+   "t_settimane_efficaci": 1.40797146734692,
+   "settimane": 208,
+   "settimane_efficaci": 192.51080135281916
+  },
+  "chiuso": {
+   "media_punti": 2.3194248441043426,
+   "t_settimane_efficaci": 3.3267668170392533,
+   "settimane": 102,
+   "settimane_efficaci": 83.25635656904467
+  }
+ },
+ "diff_T1_s_ora_1": {
+  "sviluppo": {
+   "media_punti": 0.5900803239162101,
+   "t_settimane_efficaci": 1.3500914380172986,
+   "settimane": 208,
+   "settimane_efficaci": 198.88091811125682
+  },
+  "chiuso": {
+   "media_punti": 2.309218748168747,
+   "t_settimane_efficaci": 3.245188744005816,
+   "settimane": 102,
+   "settimane_efficaci": 81.74466161015833
+  }
+ },
+ "diff_T1_s_ora_4": {
+  "sviluppo": {
+   "media_punti": 0.722574237184734,
+   "t_settimane_efficaci": 1.6444299923642354,
+   "settimane": 208,
+   "settimane_efficaci": 202.24034785642286
+  },
+  "chiuso": {
+   "media_punti": 2.4239374825491353,
+   "t_settimane_efficaci": 3.435166117352059,
+   "settimane": 102,
+   "settimane_efficaci": 88.97892713823734
+  }
+ },
+ "diff_T1_s_ora_24": {
+  "sviluppo": {
+   "media_punti": 0.644223905990998,
+   "t_settimane_efficaci": 1.3410657180677752,
+   "settimane": 208,
+   "settimane_efficaci": 201.5304202360354
+  },
+  "chiuso": {
+   "media_punti": 2.151067207575951,
+   "t_settimane_efficaci": 3.2356257258283754,
+   "settimane": 102,
+   "settimane_efficaci": 98.17883349918759
+  }
+ },
+ "quota_persa_chiuso_T1_s": {
+  "0": 0.0,
+  "1": 0.004400270162466358,
+  "4": -0.045059721900646776,
+  "24": 0.07258594170720101
+ },
+ "quota_persa_sviluppo_T1_s": {
+  "0": 0.0,
+  "1": 0.07616027329212405,
+  "4": -0.1312744362946865,
+  "24": -0.008607833759790129
+ },
+ "diff_T1_m_ora_0": {
+  "sviluppo": {
+   "media_punti": 0.08313397170387203,
+   "t_settimane_efficaci": 0.7868777916668596,
+   "settimane": 208,
+   "settimane_efficaci": 218.6853555453533
+  },
+  "chiuso": {
+   "media_punti": 0.4793373699295216,
+   "t_settimane_efficaci": 3.0676156981653007,
+   "settimane": 102,
+   "settimane_efficaci": 92.55509772319401
+  }
+ },
+ "diff_T1_m_ora_1": {
+  "sviluppo": {
+   "media_punti": 0.07745507065454318,
+   "t_settimane_efficaci": 0.7519600524137556,
+   "settimane": 208,
+   "settimane_efficaci": 221.32006307233635
+  },
+  "chiuso": {
+   "media_punti": 0.48462362224194744,
+   "t_settimane_efficaci": 2.991673627890655,
+   "settimane": 102,
+   "settimane_efficaci": 89.3462969455848
+  }
+ },
+ "diff_T1_m_ora_4": {
+  "sviluppo": {
+   "media_punti": 0.10293246045332977,
+   "t_settimane_efficaci": 1.0727256098292604,
+   "settimane": 208,
+   "settimane_efficaci": 240.85440663171465
+  },
+  "chiuso": {
+   "media_punti": 0.48981475025172433,
+   "t_settimane_efficaci": 3.0245298705942325,
+   "settimane": 102,
+   "settimane_efficaci": 97.63958740163515
+  }
+ },
+ "diff_T1_m_ora_24": {
+  "sviluppo": {
+   "media_punti": 0.09582460920440235,
+   "t_settimane_efficaci": 0.9048454390252129,
+   "settimane": 208,
+   "settimane_efficaci": 229.12199324012457
+  },
+  "chiuso": {
+   "media_punti": 0.4596089449725437,
+   "t_settimane_efficaci": 2.7426824549068645,
+   "settimane": 102,
+   "settimane_efficaci": 88.11071994060364
+  }
+ },
+ "quota_persa_chiuso_T1_m": {
+  "0": 0.0,
+  "1": -0.011028249921768207,
+  "4": -0.021858050257469452,
+  "24": 0.04115770268418384
+ },
+ "quota_persa_sviluppo_T1_m": {
+  "0": 0.0,
+  "1": 0.06831023386633583,
+  "4": -0.23815160449666828,
+  "24": -0.15265284745128138
+ }
+}
