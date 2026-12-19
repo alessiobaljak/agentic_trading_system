@@ -1,0 +1,59 @@
+{
+ "conteggi": {
+  "candidati": 747,
+  "entrati": 59,
+  "oltre_fine": 258,
+  "senza_uscita": 0,
+  "saltati_tetto": 430,
+  "eventi_2025_26_con_rapporto_2": 1935,
+  "senza_barre_alpaca": 425,
+  "scartati_filtri_entrata": {
+   "volume_sotto_500k": 500,
+   "prezzo_sotto_2": 210,
+   "senza_barra_D+1": 55
+  },
+  "chiusi_all_ultima_barra": 6,
+  "entrati_2024_usciti_dal_2025": 20
+ },
+ "controllo": {
+  "giorni": 2264,
+  "scarto_massimo": 0.12845020809123484,
+  "correlazione": 0.9800913734178544,
+  "giorni_scarto_sopra_1e6": 587,
+  "primo_giorno_con_scarto": "2022-08-30",
+  "eventi_solo_nuovi": 24,
+  "eventi_solo_vecchi": 5,
+  "solo_nuovi_con_uscita_oltre_2024": 21,
+  "solo_nuovi_esempi": [
+   "AGRI 2024-12-05",
+   "ALCE 2024-10-11",
+   "AMST 2023-02-22",
+   "AREB 2024-10-02",
+   "BITI 2024-11-07",
+   "BTC 2024-11-20",
+   "CJET 2024-07-08",
+   "GWH 2024-08-26",
+   "HYBI 2024-12-27",
+   "HYZN 2024-09-11",
+   "ICCT 2024-12-23",
+   "IWMY 2024-08-01"
+  ],
+  "solo_vecchi_esempi": [
+   "ATHX 2022-08-29",
+   "ELWS 2024-05-16",
+   "HCDI 2023-03-06",
+   "WE 2023-09-05",
+   "XRTX 2023-11-14"
+  ],
+  "eventi_vecchi": 329,
+  "eventi_nuovi_fino_2024": 348,
+  "scarto_massimo_prima_del_primo_giorno_diverso": 9.985502008591496e-17
+ },
+ "seleziona_tutto_il_periodo": {
+  "candidati": 1617,
+  "oltre_2024": 258,
+  "senza_uscita": 1,
+  "saltati_tetto": 951,
+  "chiusi_per_ritiro": 37
+ }
+}
