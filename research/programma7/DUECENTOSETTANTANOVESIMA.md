@@ -34,3 +34,13 @@ massimo 20 righe.
 
 ## Conto delle prove
 50 varianti, nella famiglia della 276: «l'ora del ribilancio».
+
+## Chiuso prima del calcolo (verifica di strategy-researcher, 19 dicembre 2026; letture della sessione principale)
+Si accettano **tutte le 16 proposte** di `verifica_duecentosettantanovesima.md`, così come sono scritte lì (quel file fa parte delle regole). Le
+risposte alle quattro domande aperte, tutte come proposto:
+1. La correzione apertura su apertura della 276 vale **anche per F5** (il rendimento della settimana è l'apertura dell'ora `s + 168` sull'apertura
+   dell'ora `s`; dentro, per lo stop, le chiusure orarie).
+2. Il controllo di F5 passa al **2%** come scritto, con gli stop negli stessi giorni e nelle stesse ore della 257; si scrive accanto anche l'esito
+   allo 0,5%.
+3. Il giorno dello stop di F5 resta relativo al periodo, come nella 257, e si scrive.
+4. T3 e T6 solo per G11.
