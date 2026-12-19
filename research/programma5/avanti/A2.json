@@ -1,19 +1,19 @@
 {
- "dati_fino_a": "BTCUSDT-1m-2026-12-16.zip",
+ "dati_fino_a": "BTCUSDT-1m-2026-12-17.zip",
  "procedure": {
   "N-001": {
-   "trade": 267,
+   "trade": 275,
    "netto": {
-    "n": 267,
-    "giorni": 56,
-    "media": -0.016783409968461366,
-    "basso": -0.03290305212516051,
-    "alto": 0.0028865525739186397,
-    "p": 0.955004499550045
+    "n": 275,
+    "giorni": 57,
+    "media": -0.01578423649793429,
+    "basso": -0.03222939882514852,
+    "alto": 0.002907787977767954,
+    "p": 0.952004799520048
    },
-   "netto_doppio": -0.018572923077075594,
-   "caso_netto": -0.007103282079116975,
-   "senza_migliore": -0.021202529454310858,
+   "netto_doppio": -0.01757405467975247,
+   "caso_netto": -0.006888918501317126,
+   "senza_migliore": -0.020041010127412946,
    "per_moneta": {
     "1000BONKUSDT": {
      "trade": 1,
@@ -48,8 +48,8 @@
      "netto": -0.051057438319327714
     },
     "ARKUSDT": {
-     "trade": 5,
-     "netto": -0.057061095127513894
+     "trade": 6,
+     "netto": -0.05052535948202138
     },
     "ARUSDT": {
      "trade": 1,
@@ -172,8 +172,8 @@
      "netto": -0.05270713255813945
     },
     "MORPHOUSDT": {
-     "trade": 7,
-     "netto": -0.044094751508288524
+     "trade": 8,
+     "netto": -0.028416296024352562
     },
     "MOVRUSDT": {
      "trade": 6,
@@ -212,8 +212,8 @@
      "netto": -0.049976678064597234
     },
     "PROMUSDT": {
-     "trade": 8,
-     "netto": -0.025635940507876775
+     "trade": 9,
+     "netto": -0.025651041514906672
     },
     "PYTHUSDT": {
      "trade": 1,
@@ -236,8 +236,8 @@
      "netto": 0.0004248437304805576
     },
     "SAGAUSDT": {
-     "trade": 6,
-     "netto": 0.012165611821065856
+     "trade": 7,
+     "netto": 0.016831640154942363
     },
     "SEIUSDT": {
      "trade": 2,
@@ -272,8 +272,8 @@
      "netto": -0.014689827047928589
     },
     "SYNUSDT": {
-     "trade": 8,
-     "netto": -0.04247687748655442
+     "trade": 9,
+     "netto": -0.03586548023964277
     },
     "TRUMPUSDT": {
      "trade": 8,
@@ -292,12 +292,16 @@
      "netto": 0.016629487179487226
     },
     "VTHOUSDT": {
-     "trade": 3,
-     "netto": -0.06469385576002568
+     "trade": 4,
+     "netto": -0.07226351296991657
     },
     "WIFUSDT": {
      "trade": 1,
      "netto": -0.01053876900212314
+    },
+    "WLDUSDT": {
+     "trade": 1,
+     "netto": 0.1482750375187594
     },
     "XLMUSDT": {
      "trade": 2,
@@ -320,29 +324,29 @@
      "netto": -0.16781366979613446
     },
     "ZETAUSDT": {
-     "trade": 12,
-     "netto": 0.0036007219685465076
+     "trade": 13,
+     "netto": 0.00237258968609974
     },
     "ZROUSDT": {
      "trade": 1,
      "netto": -0.029840057224606562
     }
    },
-   "esito": "in corso (267 trade chiusi su 400; per passare prima serve p entro 0.0074)"
+   "esito": "in corso (275 trade chiusi su 400; per passare prima serve p entro 0.0079)"
   },
   "N-002": {
-   "trade": 307,
+   "trade": 308,
    "netto": {
-    "n": 307,
-    "giorni": 42,
-    "media": -0.0047335768713202536,
-    "basso": -0.014443195999263471,
-    "alto": 0.006815019310682183,
-    "p": 0.795920407959204
+    "n": 308,
+    "giorni": 43,
+    "media": -0.00475617665670982,
+    "basso": -0.01476798826016481,
+    "alto": 0.006823207758959578,
+    "p": 0.7941205879412059
    },
-   "netto_doppio": -0.006504912376206247,
-   "caso_netto": -0.002136495654756523,
-   "senza_migliore": -0.007766652508682244,
+   "netto_doppio": -0.006527605228138391,
+   "caso_netto": -0.0016128055073614822,
+   "senza_migliore": -0.007780433765744083,
    "per_moneta": {
     "1000BONKUSDT": {
      "trade": 2,
@@ -481,8 +485,8 @@
      "netto": -0.003586498918550418
     },
     "FILUSDT": {
-     "trade": 2,
-     "netto": -0.01910552923984607
+     "trade": 3,
+     "netto": -0.016635123083666187
     },
     "GALAUSDT": {
      "trade": 2,
@@ -717,7 +721,7 @@
      "netto": -0.034582340144173315
     }
    },
-   "esito": "in corso (307 trade chiusi su 400; per passare prima serve p entro 0.0098)"
+   "esito": "in corso (308 trade chiusi su 400; per passare prima serve p entro 0.0099)"
   },
   "N-003": {
    "trade": 200,
@@ -730,7 +734,7 @@
     "p": 0.4914508549145086
    },
    "netto_doppio": -0.0008179749534451164,
-   "caso_netto": 0.011009916879006479,
+   "caso_netto": 0.010774160570122263,
    "senza_migliore": -0.021028941592837747,
    "per_moneta": {
     "1000BONKUSDT": {
