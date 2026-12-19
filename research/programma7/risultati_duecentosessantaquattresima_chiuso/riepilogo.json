@@ -1,0 +1,56 @@
+{
+ "A": {
+  "settimane": 102,
+  "giorni": 714,
+  "rendimento_composto": 0.07764064389095582,
+  "guadagno_annuo_composto": 0.038964803151221306,
+  "sharpe_365": 0.27535045639199734,
+  "discesa": -0.22795356177550308,
+  "per_anno_composto": {
+   "2024": -0.0012029221944545032,
+   "2025": 0.10558717340667423,
+   "2026": -0.02410361757169399
+  },
+  "coppie_medie": 10.0,
+  "coppie_minime": 10,
+  "coppie_massime": 10,
+  "settimane_senza_coppie": 0,
+  "spese_medie_settimana": 0.001655882352941176,
+  "spese_annue_punti": 0.08610588235294116,
+  "funding_annuo_punti": 0.16028321629411782,
+  "prezzo_annuo_punti": -0.026672354004851344,
+  "prezzo_sd_settimana": 0.013411407190534269,
+  "d7_assoluto_medio": 0.0012773016232493,
+  "correlazione_F5_settimane": 0.23407138872586009,
+  "settimane_F5_in_comune": 94,
+  "ultimo_giorno_intero": 20804,
+  "ultimo_lunedi": 20794
+ },
+ "B": {
+  "settimane": 102,
+  "giorni": 714,
+  "rendimento_composto": 0.029651204513686302,
+  "guadagno_annuo_composto": 0.015049571707694165,
+  "sharpe_365": 0.18544745704671395,
+  "discesa": -0.11918114398442203,
+  "per_anno_composto": {
+   "2024": -0.0010989571601861536,
+   "2025": 0.034539029354962336,
+   "2026": -0.00362967204344522
+  },
+  "coppie_medie": 20.0,
+  "coppie_minime": 20,
+  "coppie_massime": 20,
+  "settimane_senza_coppie": 0,
+  "spese_medie_settimana": 0.0015276470588235292,
+  "spese_annue_punti": 0.07943764705882352,
+  "funding_annuo_punti": 0.10898255282352941,
+  "prezzo_annuo_punti": -0.012379816561400253,
+  "prezzo_sd_settimana": 0.006492928886145036,
+  "d7_assoluto_medio": 0.0007812204698879553,
+  "correlazione_F5_settimane": 0.2299202031111824,
+  "settimane_F5_in_comune": 94,
+  "ultimo_giorno_intero": 20804,
+  "ultimo_lunedi": 20794
+ }
+}
