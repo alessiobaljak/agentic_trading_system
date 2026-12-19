@@ -1,0 +1,62 @@
+{
+ "per_moneta": {
+  "BTCUSDT": {
+   "primo_giorno": "2020-08-05",
+   "giorni_per_anno": {
+    "2020": 149,
+    "2021": 364,
+    "2022": 365,
+    "2023": 365,
+    "2024": 366
+   },
+   "giorni_attesi_per_anno": {
+    "2020": 149,
+    "2021": 365,
+    "2022": 365,
+    "2023": 365,
+    "2024": 366
+   },
+   "giorni_mancanti_dopo_il_primo": [
+    "2021-08-18"
+   ],
+   "primo_giorno_con_finestra_piena_A": "2021-08-04",
+   "primo_giorno_con_finestra_piena_B": "2021-08-06"
+  },
+  "ETHUSDT": {
+   "primo_giorno": "2020-10-22",
+   "giorni_per_anno": {
+    "2020": 71,
+    "2021": 364,
+    "2022": 365,
+    "2023": 365,
+    "2024": 366
+   },
+   "giorni_attesi_per_anno": {
+    "2020": 71,
+    "2021": 365,
+    "2022": 365,
+    "2023": 365,
+    "2024": 366
+   },
+   "giorni_mancanti_dopo_il_primo": [
+    "2021-08-18"
+   ],
+   "primo_giorno_con_finestra_piena_A": "2022-08-18",
+   "primo_giorno_con_finestra_piena_B": "2022-08-20"
+  }
+ },
+ "periodo_comune": {
+  "A": {
+   "primo_giorno_segnale_valido": "2022-08-18",
+   "giorni_validi": 867,
+   "buchi_dopo_l_inizio": 0,
+   "anni": 2.3737166324435317
+  },
+  "B": {
+   "primo_giorno_segnale_valido": "2022-08-20",
+   "giorni_validi": 865,
+   "buchi_dopo_l_inizio": 0,
+   "anni": 2.3682409308692676
+  }
+ }
+}

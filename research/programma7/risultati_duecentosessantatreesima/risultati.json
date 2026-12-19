@@ -1,0 +1,238 @@
+{
+ "commit": "f16ecbd",
+ "giorni": 864,
+ "primo_giorno": 19225,
+ "misure": {
+  "R0": {
+   "giorni": 864,
+   "rendimento_composto": 1.5828303416216403,
+   "annuo_composto": 0.49351872287990695,
+   "discesa_max_giorni": -0.3864410951323395,
+   "sharpe_365": 1.023850212136392,
+   "quota_giorni_in_mercato": 1.0,
+   "quota_giorni_BTC": 1.0,
+   "quota_giorni_ETH": 1.0,
+   "per_anno_composto": {
+    "2022": -0.22324922601142305,
+    "2023": 1.0570482082675579,
+    "2024": 0.6164776904387304
+   },
+   "spese_annue": 0.0005072916666666667,
+   "costo_medio_per_giro": 0.0006000000000000001,
+   "movimento_di_peso_annuo": 0.4227430555555556,
+   "settimane": {
+    "settimane": 123,
+    "rendimento_composto": 1.5396164057462793,
+    "discesa_max": -0.3427698470146804,
+    "sharpe_52": 1.0149904069260614,
+    "per_anno_composto": {
+     "2022": -0.23712697228252333,
+     "2023": 1.049625195286731,
+     "2024": 0.6242071302242578
+    }
+   },
+   "con_F5": {
+    "correlazione_settimane": -0.1901985331459561,
+    "media_nelle_settimane_F5_perde": 0.02188592848255715
+   }
+  },
+  "A": {
+   "giorni": 864,
+   "rendimento_composto": 0.7942393653538034,
+   "annuo_composto": 0.280342518041369,
+   "discesa_max_giorni": -0.4007750222367429,
+   "sharpe_365": 0.9376563218896805,
+   "quota_giorni_in_mercato": 0.2986111111111111,
+   "quota_giorni_BTC": 0.2337962962962963,
+   "quota_giorni_ETH": 0.14814814814814814,
+   "per_anno_composto": {
+    "2022": -0.25972572632904856,
+    "2023": 0.877583335469831,
+    "2024": 0.29088781653612616
+   },
+   "spese_annue": 0.03753958333333333,
+   "costo_medio_per_giro": 0.0006000000000000001,
+   "movimento_di_peso_annuo": 62.56597222222222,
+   "settimane": {
+    "settimane": 123,
+    "rendimento_composto": 0.7482221727735896,
+    "discesa_max": -0.3993243320346108,
+    "sharpe_52": 0.8129358714447502,
+    "per_anno_composto": {
+     "2022": -0.27871167907954786,
+     "2023": 0.8775833354698304,
+     "2024": 0.2908878165361253
+    }
+   },
+   "con_F5": {
+    "correlazione_settimane": -0.1503246773762536,
+    "media_nelle_settimane_F5_perde": 0.015853393298617492
+   }
+  },
+  "B": {
+   "giorni": 864,
+   "rendimento_composto": 0.4286537984942611,
+   "annuo_composto": 0.1627713258852017,
+   "discesa_max_giorni": -0.29540023932274084,
+   "sharpe_365": 0.6252848502264277,
+   "quota_giorni_in_mercato": 0.3020833333333333,
+   "quota_giorni_BTC": 0.2337962962962963,
+   "quota_giorni_ETH": 0.1527777777777778,
+   "per_anno_composto": {
+    "2022": -0.07828789748517273,
+    "2023": 0.46755052630370564,
+    "2024": 0.056181722658264155
+   },
+   "spese_annue": 0.023081770833333334,
+   "costo_medio_per_giro": 0.0006000000000000001,
+   "movimento_di_peso_annuo": 38.46961805555556,
+   "settimane": {
+    "settimane": 123,
+    "rendimento_composto": 0.3920128473228457,
+    "discesa_max": -0.205858097740107,
+    "sharpe_52": 0.587852036774137,
+    "per_anno_composto": {
+     "2022": -0.10192722016638667,
+     "2023": 0.46755052630370364,
+     "2024": 0.05618172265826393
+    }
+   },
+   "con_F5": {
+    "correlazione_settimane": -0.07703281387265182,
+    "media_nelle_settimane_F5_perde": 0.008712579631582595
+   }
+  },
+  "BTC": {
+   "giorni": 864,
+   "rendimento_composto": 2.590982078317656,
+   "annuo_composto": 0.7167716802196111,
+   "discesa_max_giorni": -0.29860684850524344,
+   "sharpe_365": 1.3330696890180547,
+   "quota_giorni_in_mercato": 1.0,
+   "quota_giorni_BTC": 1.0,
+   "quota_giorni_ETH": 0.0,
+   "per_anno_composto": {
+    "2022": -0.22602728552489315,
+    "2023": 1.3649673950579566,
+    "2024": 0.9618347802511185
+   },
+   "spese_annue": 0.0005072916666666667,
+   "costo_medio_per_giro": 0.0006000000000000001,
+   "movimento_di_peso_annuo": 0.4227430555555556,
+   "settimane": {
+    "settimane": 123,
+    "rendimento_composto": 2.5393279381128444,
+    "discesa_max": -0.25787467353733196,
+    "sharpe_52": 1.3052781314258894,
+    "per_anno_composto": {
+     "2022": -0.2360074017755427,
+     "2023": 1.3548037482667956,
+     "2024": 0.9673287325383686
+    }
+   },
+   "con_F5": {
+    "correlazione_settimane": -0.15490439793922334,
+    "media_nelle_settimane_F5_perde": 0.01795673344883948
+   }
+  },
+  "ETH": {
+   "giorni": 864,
+   "rendimento_composto": 0.7338127509774945,
+   "annuo_composto": 0.261933638411163,
+   "discesa_max_giorni": -0.48101986401201857,
+   "sharpe_365": 0.6850751452103891,
+   "quota_giorni_in_mercato": 1.0,
+   "quota_giorni_BTC": 0.0,
+   "quota_giorni_ETH": 1.0,
+   "per_anno_composto": {
+    "2022": -0.23138805553667918,
+    "2023": 0.7584056812382154,
+    "2024": 0.28285031470248323
+   },
+   "spese_annue": 0.0005072916666666667,
+   "costo_medio_per_giro": 0.0006000000000000001,
+   "movimento_di_peso_annuo": 0.4227430555555556,
+   "settimane": {
+    "settimane": 123,
+    "rendimento_composto": 0.7009348687473986,
+    "discesa_max": -0.4391919514864746,
+    "sharpe_52": 0.6713774010550168,
+    "per_anno_composto": {
+     "2022": -0.2489086458222386,
+     "2023": 0.7532735778584014,
+     "2024": 0.29165114528057945
+    }
+   },
+   "con_F5": {
+    "correlazione_settimane": -0.20170483791359525,
+    "media_nelle_settimane_F5_perde": 0.025904653438404257
+   }
+  }
+ },
+ "criteri": {
+  "A": {
+   "esame_in_vigore": {
+    "esito": "NON PROMETTENTE: anni non positivi 2022; t robusto 1.56 sotto 3; probabilita' che non sia fortuna 0.02 sotto 0,80",
+    "probabilita": 0.020542805405400048,
+    "t": 1.5630406109457247,
+    "settimane_efficaci": 192,
+    "ogni_anno_positivo": false,
+    "per_anno": {
+     "2022": -0.27871167907954786,
+     "2023": 0.8775833354698304,
+     "2024": 0.2908878165361253
+    }
+   },
+   "t_robusto_da_3": false,
+   "probabilita_da_0_80": false,
+   "nessun_anno_negativo_giorni": false,
+   "a_mercato_fermo": {
+    "m_btc_giornaliero": 0.0018190760121602134,
+    "quota_giorni_in_mercato": 0.2986111111111111,
+    "media_giornaliera": 0.00027421159578615675,
+    "media_annua_semplice": 0.10008723246194721,
+    "t_robusto": 0.5940742678669619,
+    "settimane_efficaci": 195,
+    "t_semplice_settimane": 0.4722420014457489,
+    "condizione": false
+   },
+   "a_mercato_fermo_ok": false,
+   "sharpe_sopra_BTC_ETH_sempre_tenuti": false,
+   "rendimento_sopra_BTC_ETH_sempre_tenuti": false,
+   "corr_F5": -0.1503246773762536,
+   "promettente": false
+  },
+  "B": {
+   "esame_in_vigore": {
+    "esito": "NON PROMETTENTE: anni non positivi 2022; t robusto 1.15 sotto 3; probabilita' che non sia fortuna 0.00 sotto 0,80",
+    "probabilita": 0.0026798621428186175,
+    "t": 1.1472701842391906,
+    "settimane_efficaci": 198,
+    "ogni_anno_positivo": false,
+    "per_anno": {
+     "2022": -0.10192722016638667,
+     "2023": 0.46755052630370364,
+     "2024": 0.05618172265826393
+    }
+   },
+   "t_robusto_da_3": false,
+   "probabilita_da_0_80": false,
+   "nessun_anno_negativo_giorni": false,
+   "a_mercato_fermo": {
+    "m_btc_giornaliero": 0.0018190760121602134,
+    "quota_giorni_in_mercato": 0.3020833333333333,
+    "media_giornaliera": 8.514547242991301e-06,
+    "media_annua_semplice": 0.0031078097436918247,
+    "t_robusto": -0.061991207076707404,
+    "settimane_efficaci": 206,
+    "t_semplice_settimane": -0.047888570513348466,
+    "condizione": false
+   },
+   "a_mercato_fermo_ok": false,
+   "sharpe_sopra_BTC_ETH_sempre_tenuti": false,
+   "rendimento_sopra_BTC_ETH_sempre_tenuti": false,
+   "corr_F5": -0.07703281387265182,
+   "promettente": false
+  }
+ }
+}
