@@ -1,0 +1,11 @@
+{
+ "vuoti_move_2025_2026": {
+  "grezzi": 4,
+  "dopo_riempimento": 0
+ },
+ "scarto_max": 1.0280922324943514e-06,
+ "giorni_sopra_1e-6": 2,
+ "quota_min": 0.0,
+ "quota_max": 1.0,
+ "fuori_dal_possibile": 0
+}
