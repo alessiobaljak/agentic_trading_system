@@ -48,3 +48,11 @@ da mostrare al proprietario), `risultati_duecentosettantasettesima/` con `giorni
 
 ## Conto delle prove
 52 varianti, una famiglia: «l'ora del ribilancio di G1 con la tendenza». B non entra nel conto.
+
+## Chiuso prima del calcolo (verifica di strategy-researcher, 19 dicembre 2026; letture della sessione principale)
+Si accettano **tutte le 14 proposte** di `verifica_duecentosettantasettesima.md`, così come sono scritte lì (quel file fa parte delle regole). Le
+risposte alle tre domande aperte:
+1. Nel controllo con il ripiego la tendenza delle 99 colonne senza candele a 1 ora viene dal pannello giornaliero, come nella 275 (proposta).
+2. La parte B usa il funding giornaliero del pannello, **come la revisione**, così a `h` = 1 e 4 ridà alla lettera i numeri della revisione
+   (`audits/repro/prova275_2026-12-19_esito_orario.json`); B è solo da mostrare.
+3. Se il controllo di uno dei due filtri non passa, ci si ferma su tutto (anche B e l'altro filtro) e si scrive perché (proposta).
