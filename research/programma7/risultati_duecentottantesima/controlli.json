@@ -1,0 +1,32 @@
+{
+ "G1": {
+  "finale_mio": 17.095966626452935,
+  "finale_257": 17.095966626452935,
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 2.220446049250313e-16,
+  "stop_miei": [
+   [
+    19738,
+    3
+   ]
+  ],
+  "regge": true
+ },
+ "F5": {
+  "finale_mio": 29.21312334818011,
+  "finale_257": 29.21312334818011,
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 4.440892098500626e-16,
+  "stop_miei": [
+   [
+    18671,
+    3
+   ],
+   [
+    19734,
+    14
+   ]
+  ],
+  "regge": true
+ }
+}

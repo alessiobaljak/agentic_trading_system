@@ -1,0 +1,16 @@
+{
+ "G1": {
+  "finale_mio": 62.96849428362048,
+  "finale_rif": 62.96849428362048,
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 2.220446049250313e-16,
+  "regge": true
+ },
+ "F5": {
+  "finale_mio": 91.56013283272684,
+  "finale_rif": 91.56013283272684,
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 5.551115123125783e-16,
+  "regge": true
+ }
+}

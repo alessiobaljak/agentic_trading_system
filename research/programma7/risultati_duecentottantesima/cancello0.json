@@ -1,0 +1,20 @@
+{
+ "G1": {
+  "monete_giorno": 75370,
+  "quota_stesso_stato": 0.9693113971076025,
+  "phi": 0.9385239671300848,
+  "quota_tolte_MV_m": 0.48027066472071117,
+  "quota_tolte_T1_s": 0.47887753748175665,
+  "media_q_meno_T1_s_per_MV_g": -0.0005207642297996512,
+  "sopra_0_95": true
+ },
+ "F5": {
+  "monete_giorno": 10236,
+  "quota_stesso_stato": 0.97010550996483,
+  "phi": 0.940122300476119,
+  "quota_tolte_MV_m": 0.4796795623290348,
+  "quota_tolte_T1_s": 0.48104728409534975,
+  "media_q_meno_T1_s_per_MV_g": 0.00016445225999739936,
+  "sopra_0_95": true
+ }
+}
