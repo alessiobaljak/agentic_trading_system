@@ -1,0 +1,79 @@
+{
+ "ultimo_giorno": 20800,
+ "ultimo_giorno_data": "2026-12-13",
+ "giorni": 714,
+ "conto_monete_giorno": {
+  "monete_giorno_tenute": 39239,
+  "monete_giorno_con_solo_il_giorno": 2902
+ },
+ "a3_senza_stop": {
+  "con_regola": {
+   "rendimento_composto": 1.986235127172137,
+   "sharpe_365": 1.5293594377378665,
+   "discesa_con_chiusure_orarie": -0.40835479082556536,
+   "per_anno_composto": {
+    "2024": 0.011980023792359518,
+    "2025": 1.8204971791452698,
+    "2026": 0.046228124167764006
+   },
+   "giorni": 714,
+   "chiusure": 327,
+   "stop_scatti": 1
+  },
+  "G1_com_e": {
+   "rendimento_composto": 3.225539163510085,
+   "sharpe_365": 2.185534378112821,
+   "discesa_con_chiusure_orarie": -0.32385806216916246,
+   "per_anno_composto": {
+    "2024": 0.011980023792359518,
+    "2025": 1.6365386435844975,
+    "2026": 0.583711427145996
+   },
+   "giorni": 714,
+   "chiusure": 0,
+   "stop_scatti": 0
+  },
+  "prese_al_giorno_sui_giorni_attivi": 1.0421348314606742,
+  "prese_totali": 742,
+  "diff_settimane_media": -0.0030191004562073846,
+  "diff_settimane_t_efficaci": -0.7266662840299445,
+  "settimane_efficaci": 88.50112012550017,
+  "costo_medio_giorno_punti": 0.000346517627021675,
+  "costo_medio_giorno_punti_G1": 0.0002842989689014852
+ },
+ "a2_senza_stop": {
+  "con_regola": {
+   "rendimento_composto": 1.3341099815331958,
+   "sharpe_365": 1.1883195243043863,
+   "discesa_con_chiusure_orarie": -0.4308183984157258,
+   "per_anno_composto": {
+    "2024": 0.014983238017339362,
+    "2025": 1.4586995540941592,
+    "2026": -0.06468697298825321
+   },
+   "giorni": 714,
+   "chiusure": 558,
+   "stop_scatti": 1
+  },
+  "G1_com_e": {
+   "rendimento_composto": 3.225539163510085,
+   "sharpe_365": 2.185534378112821,
+   "discesa_con_chiusure_orarie": -0.32385806216916246,
+   "per_anno_composto": {
+    "2024": 0.011980023792359518,
+    "2025": 1.6365386435844975,
+    "2026": 0.583711427145996
+   },
+   "giorni": 714,
+   "chiusure": 0,
+   "stop_scatti": 0
+  },
+  "prese_al_giorno_sui_giorni_attivi": 3.0646976090014064,
+  "prese_totali": 2179,
+  "diff_settimane_media": -0.005406757943947971,
+  "diff_settimane_t_efficaci": -1.158431758197675,
+  "settimane_efficaci": 88.76501151386509,
+  "costo_medio_giorno_punti": 0.0004270959416691128,
+  "costo_medio_giorno_punti_G1": 0.0002842989689014852
+ }
+}
