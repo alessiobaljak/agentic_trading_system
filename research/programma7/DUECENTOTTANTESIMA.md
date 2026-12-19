@@ -36,3 +36,12 @@ Solo fino al 31 dicembre 2024 (`research/VAULT.md`, `vault.pannello_sviluppo`). 
 
 ## Riga del registro proposta
 `MV: il filtro di tendenza con cinque finestre fisse (10, 15, 20, 30, 50 giorni) al posto dei soli 20, su G1 e F5 (revisione 278: finestra più alta dell'intorno; Moskowitz-Ooi-Pedersen JFE 2012): maggioranza o peso graduato; 4 varianti; sviluppo fino al 31 dicembre 2024.`
+
+## Chiuso prima del calcolo (verifica di strategy-researcher, 19 dicembre 2026; letture della sessione principale)
+Si accettano **tutte le 15 proposte** di `verifica_duecentottantesima.md`, così come sono scritte lì (quel file fa parte delle regole). Le risposte alle
+domande aperte:
+1. Il mazzo di `asticella.esame` è quello completo (`mazzo()` con `serie_nuove()`, la libreria in fondo ad `asticella.py`): contiene già le 12 serie
+   della 275, le 24 della 278 e le altre prove di oggi; la frase citata è la nota di `corretto_rivisto`, non dell'esame.
+2. Le 10 serie delle finestre singole vanno in `risultati_duecentottantesima/solo_mostra/` con nomi che non cominciano con `giorni_` (non entrano nel
+   conto); va bene così, senza voce di esclusione.
+3. Pareggio: la moneta si toglie (`q` > 0,5 per restare); una finestra con il segno 0 non conta (né su né giù). Approvate come proposte.
