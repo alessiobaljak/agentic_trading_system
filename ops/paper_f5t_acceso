@@ -1,0 +1,4 @@
+Il paper di F5T (F5 con la tendenza dei 20 giorni di ogni moneta, modo «sempre», prova 278) eseguito dal bot e' acceso
+(bot/portafoglio/f5.py, PaperF5T). Acceso il 19 dicembre 2026 dalla sessione principale (il paper lo decide lei) dopo la revisione PASS tecnico
+(audits/reports/2026-12-19-PROVA278.md): solo un confronto con F5, non comanda il demo ne' il conto vero. DRY_RUN vero, nessun ordine vero.
+Per spegnerlo (solo con l'ok del proprietario): cancellare questo file; il bot lo legge a ogni giro, non serve riavviarlo.

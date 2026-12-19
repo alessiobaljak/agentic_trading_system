@@ -22,7 +22,7 @@ from bot.main import TradingBot
 from scripts import monitor
 
 NOW = 1_795_737_600.0          # 27 novembre 2026, 00:00 UTC
-GIRI = ("paper_f5", "paper_g1", "paper_g11", "paper_g1n", "demo_g1", "conto_vero", "paper_eventi", "paper_g1t", "paper_g1tm")
+GIRI = ("paper_f5", "paper_g1", "paper_g11", "paper_g1n", "demo_g1", "conto_vero", "paper_eventi", "paper_g1t", "paper_g1tm", "paper_f5t")
 #: lo stato di oggi del vecchio sistema (audit, salute-3): EMERGENCY scritta, il pulsante gia' consumato
 EMERGENZA_SCRITTA = {"/commands/bot_state": "emergency", "/commands/kill_switch": False}
 
@@ -304,10 +304,10 @@ def test_l_ordine_dei_giri_ogni_conto_subito_dopo_il_suo_paper(monkeypatch):
     paper di F5, prima del paper di G1 e del demo (come dal 25 al 28 novembre)."""
     b = _bot_run(monkeypatch, fermo=True)
     TradingBot.run(b, max_iterations=1, sleep_s=0)
-    assert b.ordine == ["paper_f5", "conto_vero", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_g11", "paper_g1n", "paper_eventi"]
+    assert b.ordine == ["paper_f5", "conto_vero", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_f5t", "paper_g11", "paper_g1n", "paper_eventi"]
     b = _bot_run(monkeypatch, fermo=False)            # lo stesso ordine con il vecchio sistema acceso
     TradingBot.run(b, max_iterations=1, sleep_s=0)
-    assert b.ordine == ["paper_f5", "conto_vero", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_g11", "paper_g1n", "paper_eventi"]
+    assert b.ordine == ["paper_f5", "conto_vero", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_f5t", "paper_g11", "paper_g1n", "paper_eventi"]
 
 
 def test_con_la_miscela_il_conto_vero_gira_anche_dopo_il_paper_di_g11(monkeypatch):
@@ -317,11 +317,11 @@ def test_con_la_miscela_il_conto_vero_gira_anche_dopo_il_paper_di_g11(monkeypatc
     b = _bot_run(monkeypatch, fermo=True)
     b.conto_vero.STRATEGIA = "F5+G11"
     TradingBot.run(b, max_iterations=1, sleep_s=0)
-    assert b.ordine == ["paper_f5", "conto_vero", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_g11", "conto_vero", "paper_g1n", "paper_eventi"]
+    assert b.ordine == ["paper_f5", "conto_vero", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_f5t", "paper_g11", "conto_vero", "paper_g1n", "paper_eventi"]
     b = _bot_run(monkeypatch, fermo=True)
     b.conto_vero.STRATEGIA = "F5"
     TradingBot.run(b, max_iterations=1, sleep_s=0)
-    assert b.ordine == ["paper_f5", "conto_vero", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_g11", "paper_g1n", "paper_eventi"]
+    assert b.ordine == ["paper_f5", "conto_vero", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_f5t", "paper_g11", "paper_g1n", "paper_eventi"]
 
 
 def test_ogni_conto_legge_solo_la_decisione_del_paper_che_lo_precede():

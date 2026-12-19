@@ -42,7 +42,7 @@ from bot.orchestrator import Orchestrator
 from bot.portafoglio.eventi import PaperEventi
 from bot.portafoglio.demo_binance import DemoG1
 from bot.portafoglio.conto_vero import crea_conto_vero
-from bot.portafoglio.f5 import PaperF5, PaperG1, PaperG11, PaperG1N, PaperG1T, PaperG1TM
+from bot.portafoglio.f5 import PaperF5, PaperF5T, PaperG1, PaperG11, PaperG1N, PaperG1T, PaperG1TM
 from bot.risk.circuit_breakers import CircuitBreakers
 from bot.risk import kill_switch
 from bot.risk.kill_switch import BotState
@@ -504,6 +504,9 @@ class TradingBot:
         self.paper_g1tm = PaperG1TM(self.fb)
         self.paper_g1t.fonte = self.paper_g1
         self.paper_g1tm.fonte = self.paper_g1
+        # F5 con la tendenza dei 20 giorni (prova 278, revisione PASS tecnico): nel paper accanto a F5, parte dalla sua decisione del lunedi'
+        self.paper_f5t = PaperF5T(self.fb)
+        self.paper_f5t.fonte = self.paper_f5
         # G1 con ordini veri sul conto demo di Binance (Binance Demo Trading): interruttore ops/demo_binance_acceso, chiavi del
         # conto demo nel .env; parla solo con demo-fapi.binance.com
         self.demo_g1 = DemoG1(self.fb)
@@ -2771,6 +2774,10 @@ class TradingBot:
                 self.paper_g1tm.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[paper_g1tm] errore: {exc}")
+            try:
+                self.paper_f5t.tick(time.time())
+            except Exception as exc:  # noqa: BLE001
+                print(f"[paper_f5t] errore: {exc}")
             try:
                 self.paper_g11.tick(time.time())
             except Exception as exc:  # noqa: BLE001

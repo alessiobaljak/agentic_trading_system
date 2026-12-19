@@ -92,6 +92,8 @@ data/paper_g1t.json
 data/paper_g1t.tmp
 data/paper_g1tm.json
 data/paper_g1tm.tmp
+data/paper_f5t.json
+data/paper_f5t.tmp
 # la decisione della miscela F5 e G11 del conto vero (bot/portafoglio/miscela.py; revisione del 18 dicembre 2026, C391)
 data/miscela_f5_g11.json
 data/miscela_f5_g11.json.tmp

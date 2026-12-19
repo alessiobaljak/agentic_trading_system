@@ -1030,6 +1030,11 @@ avvio fra le 00:00 e le 00:05, prima decisione 30 minuti dopo; C403 in parte (ma
 «short» del ribilancio contano la banda, C406 quattro chiamate a Firebase per giro fino alla prima mezzanotte. Prima di un demo di G1T o G1TM: un
 tetto per moneta (la prova 275 ha visto una moneta all'88,5%, il demo rifiuta sopra il 90%) e la misura con l'entrata alle 00:05 (prova 277: il
 ritardo costa molto al filtro). Riavviare lontano dalla mezzanotte: il primo giro dopo il riavvio dura circa 9 minuti in più (prova a secco).
+**19 dicembre, terzo giro** (F5T, F5 con la tendenza, nel paper accanto a F5; APPROVE senza Medi): C410 corretto (il test vuole la fonte esatta);
+C403 si allarga (nessun test che un errore di F5T non fermi il giro); **C413** senza la decisione di F5 in memoria F5T parte dalla banda del paper della
+ricerca e si riallinea il lunedì dopo. Prima di un demo o del conto vero con F5T: tetto per moneta (82,8% al lunedì, fino al 99,5% a metà settimana) e
+stop al minuto sul prezzo mark (problema Alto della revisione della 278). Riavviare lontano dalla mezzanotte e mai il lunedì fra le 00:00 e le 00:20 (il
+primo giro dopo il riavvio dura circa 13 minuti in più).
 
 ### P49. I punti aperti delle revisioni del 18 dicembre 2026 (miscela e Bybit; `reviews/reports/2026-12-18-miscela-f5-g11-2.md`, `2026-12-18-bybit-dalla-macchina-2.md`)
 Miscela (spenta; prima di accenderla, insieme, con una revisione): **C395** togliere `compra_dal` solo quando la decisione si esegue davvero

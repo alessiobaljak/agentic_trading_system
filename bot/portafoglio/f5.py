@@ -894,25 +894,22 @@ def filtro_tendenza(pesi: dict, sigma: dict, tend: dict, modo: str) -> tuple:
     return out, info
 
 
-class PaperG1T(PaperG1):
-    """G1T, G1 con la tendenza dei 20 giorni di ogni moneta, modo «sempre» (research/programma7/DUECENTOSETTANTACINQUESIMA.md, variante T1_s;
-    revisione PASS tecnico `audits/reports/2026-12-19-PROVA275.md`; periodo chiuso 2025-2026 +859% contro +323% di G1, con 2 stop). Nel paper
-    accanto a G1 per decisione del proprietario del 19 dicembre 2026 («metterle tutte e due nel paper accanto a G1, senza toccare niente di
-    quello che gira adesso»): solo un confronto, non comanda il demo ne' il conto vero. Stesse scelte di G1 (banda, universo, segnale), poi il
-    filtro. Interruttore `ops/paper_g1t_acceso`, stato in `data/paper_g1t.json` e su RTDB in `/paper_g1t`."""
-    RAMO, ETICHETTA = "/paper_g1t", "paper_g1t"
+class _ConTendenza:
+    """Il filtro della tendenza dei 20 giorni (prova 275) sopra una strategia del funding (G1 o F5): stesse scelte, poi il filtro.
+    Si mette davanti alla classe della strategia (`class PaperG1T(_ConTendenza, PaperG1)`), cosi' `super()` e' la strategia."""
     MISURA_SCARTI = PUBBLICA_FUNDING = LETTURA_ORARIA = False
-    INTERRUTTORE_DI_SERIE = RADICE / "ops" / "paper_g1t_acceso"
-    FILE_DI_SERIE = RADICE / "data" / "paper_g1t.json"
     MODO_TENDENZA = "s"
-    #: il paper di G1 (lo collega il bot): G1T parte dalla sua decisione del giorno e dai dati che ha appena letto, cosi' non riscarica
-    #: tutto (circa 4 minuti) e compra subito dopo G1 (revisione del 19 dicembre 2026, C401 e C402). La banda e' quella di G1, come nei
-    #: modi «s» e «m» della ricerca. Senza G1 (spento o non collegato) G1T scarica da sola, come G1.
-    fonte: Optional["PaperG1"] = None
+
+    #: il paper di partenza (lo collega il bot: G1 per G1T e G1TM, F5 per F5T): si parte dalla sua decisione del periodo e dai dati che
+    #: ha appena letto, cosi' non si riscarica tutto (circa 4 minuti) e si compra subito dopo (revisione del 19 dicembre 2026, C401 e
+    #: C402). La banda e' quella della strategia di partenza, come nei modi «s» e «m» della ricerca. Senza di lei (spenta o non
+    #: collegata) si scarica da soli.
+    fonte: Optional["PaperF5"] = None
 
     def _dalla_fonte(self, m: int):
-        """(pesi, lunghi, corti, n_uni, giornaliere) dalla decisione di G1 del giorno m; «aspetta» se G1 e' acceso e non ha ancora deciso
-        (si riprova fra 30 minuti); None se si scarica da soli (G1 spento, non collegato, o ha gia' deciso prima di un riavvio)."""
+        """(pesi, lunghi, corti, n_uni, giornaliere) dalla decisione della fonte per il periodo m; «aspetta» se la fonte e' accesa e non
+        ha ancora deciso (si riprova fra 30 minuti); None se si scarica da soli (fonte spenta, non collegata, o ha gia' deciso prima di
+        un riavvio)."""
         f = self.fonte
         if f is None or not f.acceso():
             return None
@@ -921,13 +918,13 @@ class PaperG1T(PaperG1):
         if r is not None and r[0] == m and g:
             return r[1], r[2], r[3], r[4], g
         if int((f.carica() or {}).get("ultimo_lunedi", 0)) >= m:
-            return None                     # G1 ha deciso prima di un riavvio: la sua decisione non e' in memoria, si scarica
+            return None                     # la fonte ha deciso prima di un riavvio: la decisione non e' in memoria, si scarica
         return "aspetta"
 
     def pesi_del_lunedi(self, m: int, st: dict) -> tuple:
         d = self._dalla_fonte(m)
         if d == "aspetta":
-            print(f"[{self.ETICHETTA}] G1 non ha ancora deciso il giorno: si aspetta la sua decisione")
+            print(f"[{self.ETICHETTA}] la strategia di partenza non ha ancora deciso: si aspetta la sua decisione")
             return None
         if d is not None:
             pesi, lunghi, corti, n_uni, giornaliere = d
@@ -938,13 +935,25 @@ class PaperG1T(PaperG1):
                 return None
             pesi, lunghi, corti, n_uni = r
             giornaliere = getattr(self, "_ultime_giornaliere", {}) or {}
-        self._filtro_fonte = "G1" if d is not None else "propri"
+        self._filtro_fonte = "fonte" if d is not None else "propri"
         chiusure = {s: {d_: v[1] for d_, v in gg.items()} for s, gg in giornaliere.items() if s in pesi}
         sigma = {s: sigma_30(chiusure.get(s, {}), m) for s in pesi}
         tend = {s: tendenza_20(chiusure.get(s, {}), m) for s in pesi}
         nuovi, info = filtro_tendenza(pesi, sigma, tend, self.MODO_TENDENZA)
         self._filtro_tendenza = info | {"dati": self._filtro_fonte}
         return nuovi, set(lunghi), set(corti), n_uni
+
+
+class PaperG1T(_ConTendenza, PaperG1):
+    """G1T, G1 con la tendenza dei 20 giorni di ogni moneta, modo «sempre» (research/programma7/DUECENTOSETTANTACINQUESIMA.md, variante T1_s;
+    revisione PASS tecnico `audits/reports/2026-12-19-PROVA275.md`; periodo chiuso 2025-2026 +859% contro +323% di G1, con 2 stop). Nel paper
+    accanto a G1 per decisione del proprietario del 19 dicembre 2026 («metterle tutte e due nel paper accanto a G1, senza toccare niente di
+    quello che gira adesso»): solo un confronto, non comanda il demo ne' il conto vero. Stesse scelte di G1 (banda, universo, segnale), poi il
+    filtro. Interruttore `ops/paper_g1t_acceso`, stato in `data/paper_g1t.json` e su RTDB in `/paper_g1t`."""
+    RAMO, ETICHETTA = "/paper_g1t", "paper_g1t"
+    INTERRUTTORE_DI_SERIE = RADICE / "ops" / "paper_g1t_acceso"
+    FILE_DI_SERIE = RADICE / "data" / "paper_g1t.json"
+    MODO_TENDENZA = "s"
 
 
 class PaperG1TM(PaperG1T):
@@ -955,3 +964,16 @@ class PaperG1TM(PaperG1T):
     INTERRUTTORE_DI_SERIE = RADICE / "ops" / "paper_g1tm_acceso"
     FILE_DI_SERIE = RADICE / "data" / "paper_g1tm.json"
     MODO_TENDENZA = "m"
+
+
+class PaperF5T(_ConTendenza, PaperF5):
+    """F5T, F5 con la tendenza dei 20 giorni di ogni moneta, modo «sempre» (prova 278, `research/programma7/DUECENTOSETTANTOTTESIMA.md`,
+    variante F5 T1_s; revisione PASS tecnico `audits/reports/2026-12-19-PROVA278.md`; periodo chiuso 2025-2026
+    +3.414% contro +243% di F5, circa +2.440% con lo stop al minuto). Nel paper accanto a F5 per decisione della sessione principale del 19
+    dicembre 2026 (il paper lo decide lei, 7 novembre), dopo la revisione: solo un confronto, non comanda il demo ne' il conto vero. Decide il
+    lunedi' come F5, dalla decisione di F5; la tendenza usa le chiusure fino alla domenica. Interruttore `ops/paper_f5t_acceso`, stato in
+    `data/paper_f5t.json` e su RTDB in `/paper_f5t`."""
+    RAMO, ETICHETTA = "/paper_f5t", "paper_f5t"
+    INTERRUTTORE_DI_SERIE = RADICE / "ops" / "paper_f5t_acceso"
+    FILE_DI_SERIE = RADICE / "data" / "paper_f5t.json"
+    MODO_TENDENZA = "s"

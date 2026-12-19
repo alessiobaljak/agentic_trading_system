@@ -379,3 +379,121 @@ Cosa regge:
 
 - Restano le tre del primo giro: chi ha riavviato il bot il 18 dicembre alle 06:10 e con quale ok; i tre file non tracciati da mettere
   nel commit; i rami `/paper_g1t` e `/paper_g1tm` vuoti su Firebase.
+
+---
+
+# Terzo giro (19 dicembre 2026, notte): la classe comune della tendenza e F5 con la tendenza (F5T)
+
+## Riepilogo e verdetto
+
+**APPROVE per il commit e, dal codice, per il riavvio.** Nessun problema Bloccante né Alto.
+
+Cosa regge:
+- **G1T e G1TM non cambiano** dopo lo spostamento nella classe comune.
+  - Ordine delle classi: G1T, classe comune, G1, F5.
+  - Attributi uguali a quelli del commit `4c21f84`. Corpo dei metodi uguale salvo i testi (sonda Q1).
+  - Quattro giorni sugli stessi dati finti con il codice di `4c21f84` e con quello nuovo: stato di G1, G1T e G1TM identico e stesse
+    letture (Q2).
+- **F5 non cambia**: tre settimane con e senza F5T, stato e letture di F5 identici (Q3). Il conto vero, il demo, `bot/risk/`, `config.py`,
+  `firebase/` e `scripts/` sono invariati.
+- **F5T usa la decisione di F5 del lunedì giusto**:
+  - ogni giorno della settimana ha lo stesso lunedì e la stessa banda di F5 (Q4);
+  - non scarica né candele né l'elenco dei contratti;
+  - dal martedì alla domenica non ribilancia: solo le valutazioni di ogni ora;
+  - i pesi sono il filtro dei pesi di F5, con le chiusure fino alla domenica, prima del 300% (Q4);
+  - la decisione del lunedì prima non passa, e se F5 ha deciso prima di un riavvio F5T scarica da sola (Q5; mutazione M1 presa).
+- **Riavvio a metà settimana**: F5T scarica da sola una volta, con la stessa banda di F5 (Q6).
+- **Primo avvio di sabato**: prova a secco, poi il lunedì parte dalla decisione di F5 (Q7).
+- Un errore di F5T non ferma G11 né il demo (Q8).
+- **Le richieste della revisione della 278** (`audits/reports/2026-12-19-PROVA278.md:219-225`):
+  - filtro prima del 300%: **sì**;
+  - chiusure fino alla domenica, con m = lunedì: **sì**;
+  - volatilità di F5 e regola dei 5 per lato: **sì**;
+  - nessun ripiego sul sabato: **sì, per costruzione**. Ogni moneta nei pesi di F5 ha per forza la candela della domenica, perché
+    l'universo la richiede (`f5.py:132-137`). Un buco nei 20 giorni dà «d'accordo», mai la chiusura del sabato.
+
+## Oggetto
+
+- Non committato sopra `5498427`. Dopo `b7f205a` solo diario e ricerca: nessun file di `bot/`, `tests/`, `ops/`, `firebase/` o `scripts/`.
+- Il secondo giro è committato come `4c21f84` con le impronte approvate: `f5.py` 0ff66398, `main.py` d1cd3409, `test_paper_g1t.py`
+  9da2af44, `test_main_audit.py` 922b3e96.
+- Impronte md5 del terzo giro:
+  - `bot/portafoglio/f5.py`: b4942a11;
+  - `bot/main.py`: 54ec04be;
+  - `tests/test_paper_g1t.py`: 20f62396;
+  - `tests/test_main_audit.py`: 70f9d5c8;
+  - `tests/test_strategie_restano_accese.py`: 944809c4;
+  - `.gitignore`: 3490bae5;
+  - nuovo `ops/paper_f5t_acceso`: d7eb13d5.
+- Codice:
+  - `_ConTendenza` `f5.py:897-944`;
+  - `PaperG1T` `:947`, `PaperG1TM` `:959`, `PaperF5T` `:969-979`;
+  - `main.py:508-509` (F5T collegato a F5), `:2777-2780` (il giro dopo G1TM e prima di G11).
+
+## Checklist A–F (solo dove cambia)
+
+- **A.** Limiti e interruttori invariati: **OK**. L'interruttore di F5T dice che basta cancellare il file: vero, `acceso()` lo legge a
+  ogni giro.
+- **B.** **NON APPLICABILE** (paper, nessun ordine).
+- **C. Stato e resilienza.**
+  - Lunedì, giorni della settimana, riavvio e primo avvio: **OK** (Q4-Q7).
+  - Tempo del giro: **OK**.
+    - Il lunedì F5T aggiunge circa 15 secondi: 1 lettura dei prezzi e circa 50 del funding. Compra verso le 00:15, circa 6 minuti dopo
+      F5. La revisione della 278 dice che entrare alle 01:00 tiene il 99,6% del vantaggio.
+    - Le valutazioni di ogni ora aggiungono circa 15 secondi una volta l'ora.
+    - Il lunedì verso le 01:15 il controllo degli ordini limite costa circa 15 secondi.
+  - Funding (C409): **OK, invariato nella sostanza**. Ho rifatto il conto: nella finestra peggiore di 5 minuti a mezzanotte ci sono
+    circa 330-400 richieste di `fundingRate`, con F5T che ne aggiunge al massimo circa 50. Nel secondo giro avevo stimato circa 400 per
+    eccesso: il funding di G11 arriva circa 4 minuti e 50 secondi dopo quello di G1. Il tetto è 500 ogni 5 minuti, da confermare.
+- **D.** **OK.** File `data/paper_f5t.json` (nel `.gitignore`, anche `.tmp`), ramo `/paper_f5t`, interruttore suo. Il conto vero e la
+  miscela leggono solo `paper_f5.json` (`conto_vero.py:189`). Nessuno legge `/paper_f5t` né l'etichetta `dati` (grep su `scripts/`,
+  `dashboard/app`, `bot/learning`).
+- **E.** **OK**: niente di nuovo.
+- **F. Test.**
+  - `python3 -m pytest tests/ -q`: **3333 passed** in 231,1 s.
+  - File toccati più i test dei limiti: 90 passed.
+  - Sonde `scratchpad/g1t/sonde_f5t.py` Q1-Q9: passate.
+  - Mutazioni (`scratchpad/g1t/mutazioni3.py`): **8 su 10 prese dai test**, le altre 2 dalle sonde.
+    - Prese: T1 (G1 davanti alla classe comune), T2 (F5 davanti), T3b (F5T collegato a G1), T4 (metà peso), T6 (giro di F5T tolto),
+      T9 (la classe comune misura lo scarto), M1, M3.
+    - **T3** (F5T collegato a se stesso) e **T8** (via il `try` del giro): vive nei test, prese dalle sonde.
+
+## Problemi del terzo giro
+
+- Nessun Bloccante, Alto o Medio nuovo.
+- **C410 — Basso, si allarga.** Il test del collegamento cerca un pezzo di testo, quindi accetta anche
+  `self.paper_f5t.fonte = self.paper_f5t` (T3). Con quell'errore F5T aspetterebbe per sempre la propria decisione: non deciderebbe mai, e
+  scriverebbe solo «in attesa». Correzione: confrontare la riga intera, come la sonda Q9, oppure gli oggetti su un bot costruito nel test.
+- **C403 — Basso, si allarga.** Nessun test prova che un errore di F5T (o di G1T) non fermi il giro: T8 e M12 sono vive nei test.
+  Correzione: copiare la sonda Q8.
+- **C413 — Basso — `f5.py:969`, `:421-431`: senza decisione di F5 in memoria F5T parte da un'altra banda.**
+  - Succede al primo avvio senza stato, con F5 spento o con un riavvio il lunedì dopo la decisione di F5.
+  - In questi casi F5T scarica da sola e prende la banda di partenza di F5: quella del paper della ricerca (`paper.json`), se è della
+    settimana prima, altrimenti vuota. Non è per forza la banda di F5 di quel lunedì.
+  - Il lunedì dopo si riallinea, perché riparte dalla decisione di F5. Dura al massimo una settimana.
+- **Riavvio** (non è un problema del codice): sulla macchina gira ancora `0db259e`. Al riavvio G1T, G1TM e F5T non hanno stato e la
+  memoria di G1 e di F5 è vuota: tutte e tre fanno la prova a secco scaricando da sole, circa 4 minuti ciascuna. Il primo giro dura
+  circa 13 minuti in più, una volta sola, e in quel tempo lo stop e il pulsante del demo non si controllano.
+- Restano come prima: C405, C406, C408, C409, C411, C412.
+
+## Invarianti modificati (terzo giro)
+
+- Ordine dei giri: F5, conto vero, G1, demo, G1T, G1TM, **F5T**, G11, (conto vero con la miscela), G1 neutra, eventi
+  (`main.py:2744-2790`).
+- Il giro del lunedì a mezzanotte cresce di circa 15 secondi; ogni ora circa 15 secondi.
+- Limiti fissi, codice degli ordini, F5, demo e conto vero: invariati.
+
+## Decisioni per Alessio (terzo giro)
+
+1. Il riavvio con G1T, G1TM e F5T: il primo giro durerà circa 13 minuti in più, una volta. Meglio farlo lontano dalla mezzanotte, mai fra
+   le 00:00 e le 00:05, e non il lunedì fra le 00:00 e le 00:20.
+2. Prima di un demo o del conto vero con F5T:
+   - il tetto per moneta: la revisione della 278 ha visto l'82,8% al lunedì e il 99,5% a metà settimana, con il tetto del bot al 90%;
+   - lo stop al minuto, che nel periodo chiuso avrebbe dato uno stop in più (problema Alto della 278).
+3. Restano le decisioni 2-4 del primo giro.
+
+## Domande aperte (terzo giro)
+
+- Restano quelle del primo giro: chi ha riavviato il bot il 18 dicembre alle 06:10 UTC e con quale ok; i rami `/paper_g1t`, `/paper_g1tm`
+  e ora `/paper_f5t` vuoti su Firebase.
+- Il commit deve contenere `ops/paper_f5t_acceso`, che oggi non è tracciato.

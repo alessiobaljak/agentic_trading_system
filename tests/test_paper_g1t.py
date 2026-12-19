@@ -8,7 +8,7 @@ import pandas as pd
 import pytest
 
 from bot.portafoglio import f5
-from bot.portafoglio.f5 import PaperG1, PaperG1T, PaperG1TM, filtro_tendenza, tendenza_20
+from bot.portafoglio.f5 import PaperF5, PaperF5T, PaperG1, PaperG1T, PaperG1TM, filtro_tendenza, tendenza_20
 from research.programma7 import duecentosettantacinquesima as p275
 
 
@@ -112,9 +112,13 @@ def test_il_bot_le_fa_girare_subito_dopo_g1_e_il_demo():
     from pathlib import Path
     testo = (Path(__file__).resolve().parents[1] / "bot" / "main.py").read_text(encoding="utf-8")
     i = testo.index
-    assert i("self.paper_g1.tick(") < i("self.demo_g1.tick(") < i("self.paper_g1t.tick(") < i("self.paper_g1tm.tick(") < i("self.paper_g11.tick(")
+    assert i("self.paper_g1.tick(") < i("self.demo_g1.tick(") < i("self.paper_g1t.tick(") < i("self.paper_g1tm.tick(") < i("self.paper_f5t.tick(") \
+        < i("self.paper_g11.tick(")
+    assert i("self.paper_f5.tick(") < i("self.paper_f5t.tick(")
     assert "PaperG1T(self.fb)" in testo and "PaperG1TM(self.fb)" in testo
-    assert "self.paper_g1t.fonte = self.paper_g1" in testo and "self.paper_g1tm.fonte = self.paper_g1" in testo
+    import re
+    for nome, fonte in (("paper_g1t", "paper_g1"), ("paper_g1tm", "paper_g1"), ("paper_f5t", "paper_f5")):   # C410: la fonte giusta, non un prefisso
+        assert re.search(rf"^\s*self\.{nome}\.fonte = self\.{fonte}\s*$", testo, re.M), nome
 
 
 class _G1Finta:
@@ -155,7 +159,7 @@ def test_g1t_parte_dalla_decisione_di_g1_senza_scaricare(tmp_path):
         b.fonte = fonte
         nuovi, nl, nc, n_uni = b.pesi_del_lunedi(m, {})
         assert n_uni == 100 and nl == fonte._ultimo_risultato[2] and nc == fonte._ultimo_risultato[3]
-        assert b._filtro_tendenza["dati"] == "G1" and b._filtro_tendenza["venduto"]["contro"] == 1
+        assert b._filtro_tendenza["dati"] == "fonte" and b._filtro_tendenza["venduto"]["contro"] == 1
         if modo == "s":
             assert "C0" not in nuovi
         else:
@@ -194,3 +198,26 @@ def test_g1_tiene_in_memoria_la_decisione_del_giorno():
     import inspect
     sorgente = inspect.getsource(f5.PaperF5.pesi_del_lunedi)
     assert "self._ultimo_risultato = (m, dict(pesi), set(lunghi), set(corti), len(uni))" in sorgente
+
+
+def test_f5t_parte_dalla_decisione_del_lunedi_di_f5_con_le_chiusure_fino_alla_domenica(tmp_path):
+    lunedi = 20_000 - ((20_000 + 3) % 7)                     # un lunedi' (giorno dall'epoca)
+    assert (lunedi + 3) % 7 == 0
+    pesi = {f"L{i}": 0.1 for i in range(10)} | {f"C{i}": -0.1 for i in range(10)}
+    su = {s: s.startswith("L") or s == "C0" for s in pesi}
+    giornaliere = _giornaliere(lunedi, su)
+    giornaliere["C1"][lunedi] = (1.0, 999.0, 1e9)            # la candela del lunedi', ancora aperta: non deve contare
+    fonte = _G1Finta((lunedi, dict(pesi), {s for s in pesi if s[0] == "L"}, {s for s in pesi if s[0] == "C"}, 100), giornaliere)
+    b = PaperF5T(None, chiedi=_non_chiamare, file_stato=tmp_path / "f5t.json", interruttore=tmp_path / "acceso")
+    b.fonte = fonte
+    nuovi, nl, nc, n_uni = b.pesi_del_lunedi(lunedi, {})
+    assert "C0" not in nuovi and nuovi["C1"] < 0                 # C0 sale (contro), C1 scende fino alla domenica
+    assert b._filtro_tendenza["dati"] == "fonte" and b._filtro_tendenza["venduto"]["contro"] == 1
+    assert b.giorno_di_decisione(lunedi + 4) == lunedi           # decide il lunedi', come F5
+    assert PaperF5T.ESPOSIZIONE == PaperF5.ESPOSIZIONE == 1.5
+
+
+def test_f5t_ha_file_rami_e_interruttore_suoi():
+    for attributo in ("RAMO", "ETICHETTA", "INTERRUTTORE_DI_SERIE", "FILE_DI_SERIE"):
+        assert getattr(PaperF5T, attributo) != getattr(PaperF5, attributo)
+    assert PaperF5T.MODO_TENDENZA == "s" and not (PaperF5T.MISURA_SCARTI or PaperF5T.PUBBLICA_FUNDING or PaperF5T.LETTURA_ORARIA)
