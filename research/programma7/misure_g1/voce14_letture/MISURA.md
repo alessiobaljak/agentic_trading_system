@@ -1,14 +1,14 @@
 # La misura della voce 14 di G1
 
-Regole: `VOCE14_REGOLE.md`, punti 6-9. Script: `research/programma7/misure_g1/voce14_misura.py`. Generato il 2026-12-18T04:24:51+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (impronte dei file in `misura.json`).
+Regole: `VOCE14_REGOLE.md`, punti 6-9. Script: `research/programma7/misure_g1/voce14_misura.py`. Generato il 2026-12-19T04:25:16+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (impronte dei file in `misura.json`).
 
-**Esito: IN CORSO.** Mattine lette 25; mattine con almeno un «sì» e misura completa 11; «sì» con la misura completa 13. Media delle differenze (sì meno le altre) -0.52 punti, t -0.75, soglia del t di oggi 2.34 (f = 0.65; da 10 mattine con un «sì» e 10 «sì»). Prima di 20 mattine e 20 «sì» non si dice mai «non serve».
+**Esito: IN CORSO.** Mattine lette 26; mattine con almeno un «sì» e misura completa 12; «sì» con la misura completa 14. Media delle differenze (sì meno le altre) -0.53 punti, t -0.83, soglia del t di oggi 2.28 (f = 0.70; da 10 mattine con un «sì» e 10 «sì»). Prima di 20 mattine e 20 «sì» non si dice mai «non serve».
 
-«Sì» salite più del 10%: 0 su 13. Fiammate sopra il 10% fra le «no» delle stesse mattine (mancate): 22. Effetto sul conto di G1 delle monete «sì» (somma peso × rendimento, in punti del conto; negativo = perdita per G1): +1.06 punti.
+«Sì» salite più del 10%: 0 su 14. Fiammate sopra il 10% fra le «no» delle stesse mattine (mancate): 23. Effetto sul conto di G1 delle monete «sì» (somma peso × rendimento, in punti del conto; negativo = perdita per G1): +1.08 punti.
 
-Secondo orizzonte, solo descrittivo (24 ore dalla stessa ora): media delle differenze 0.78 punti su 11 mattine.
+Secondo orizzonte, solo descrittivo (24 ore dalla stessa ora): media delle differenze 0.90 punti su 12 mattine.
 
-Mattine con un «sì» scritto ma non misurabili (orizzonte non finito): 2026-12-16, 2026-12-17.
+Mattine con un «sì» scritto ma non misurabili (orizzonte non finito): 2026-12-17.
 
 ## Ogni mattina con almeno un «sì»
 
@@ -27,7 +27,7 @@ Rendimenti dalla partenza (prima ora intera dopo il commit) all'apertura delle 0
 | 2026-12-08 | HYPE (-16.34%, +0.15%) | +0.15% | +0.20% | -0.06 | 0 | AGT | -0.02 | +0.67 |
 | 2026-12-11 | VVV (-8.11%, -3.07%) | -3.07% | +0.61% | -3.67 | 0 | AKE | +0.25 | -1.10 |
 | 2026-12-13 | HYPE (-12.76%, +0.75%) | +0.75% | -1.23% | +1.99 | 0 | - | -0.10 | +0.76 |
-| 2026-12-16 | n/c | | | | | | | |
+| 2026-12-16 | HYPE (-14.42%, -0.13%) | -0.13% | +0.47% | -0.61 | 0 | AGT | +0.02 | +2.17 |
 | 2026-12-17 | n/c | | | | | | | |
 
 ## Come ho letto le regole (scelte da controllare)
