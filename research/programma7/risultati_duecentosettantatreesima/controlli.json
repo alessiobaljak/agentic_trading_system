@@ -1,0 +1,9 @@
+{
+ "commit": "1cb8466",
+ "nessuna_uscita_uguale_a_base_G1_257_byte_per_byte": true,
+ "sguardo_nel_futuro": {
+  "controlli": 40,
+  "differenza_massima": 0.0,
+  "regge": true
+ }
+}
