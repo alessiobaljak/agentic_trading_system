@@ -1,0 +1,10 @@
+{
+ "commit": "bab875c",
+ "senza_regola_uguale_a_base_G1_257_byte_per_byte": true,
+ "regola_gain5_uguale_a_A_257_byte_per_byte": true,
+ "nessuno_sguardo_nel_futuro": {
+  "giorni_provati": 60,
+  "informazioni_uguali_fino_a_h_con_futuro_cambiato": true,
+  "giorni_in_cui_le_ore_dopo_h_cambiano": 60
+ }
+}
