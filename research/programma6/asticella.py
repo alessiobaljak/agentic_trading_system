@@ -703,6 +703,7 @@ def serie_programma7() -> dict:
 # l'elenco intero in MAZZO_ASTICELLA.md). Il test `tests/test_asticella_mazzo.py` fallisce se una cartella di risultati dalla
 # prova 49 in poi ha una serie o degli eventi ma non e' ne' nel mazzo ne' qui.
 FUORI_DAL_MAZZO = {
+    "programma7/risultati_duecentosettantottesima_chiuso": "prova 278: il periodo chiuso 2025-2026, aperto per decisione del proprietario; una conferma sui dati chiusi, non entra nel conto (come gli altri periodi chiusi)",
     "programma7/risultati_duecentosettantacinquesima_chiuso": "prova 275: il periodo chiuso 2025-2026, aperto per decisione del proprietario; una conferma sui dati chiusi, non entra nel conto (come gli altri periodi chiusi)",
     "programma7/risultati_duecentosettantatreesima_chiuso": "prova 273: il periodo chiuso 2025-2026, aperto per decisione del proprietario; una conferma sui dati chiusi, non entra nel conto (come gli altri periodi chiusi)",
     "programma7/risultati_duecentosettantesima_chiuso": "prova 270: il periodo chiuso 2025-2026, aperto per decisione del proprietario; una conferma sui dati chiusi, non entra nel conto (come gli altri periodi chiusi)",

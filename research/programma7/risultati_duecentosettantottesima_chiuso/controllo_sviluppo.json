@@ -1,0 +1,546 @@
+{
+ "commit": "ba19469",
+ "giorni": 1456,
+ "controlli": {
+  "G11_base_tocco_contro_serie_della_prova": {
+   "ok": true,
+   "finale_mio": 31.343794179893877,
+   "finale_prova": 31.34379417989388,
+   "differenza_finale": 1.1102230246251565e-16,
+   "differenza_massima_giornaliera": 2.220446049250313e-16,
+   "stop": [
+    [
+     19734,
+     14
+    ]
+   ],
+   "giorni_fermi_uguali": true
+  },
+  "G11_base_contro_257": {
+   "ok": true,
+   "finale_mio": 31.343794179893877,
+   "finale_257": 31.34379417989388,
+   "differenza_finale": 1.1102230246251565e-16,
+   "stop_miei": [
+    [
+     19734,
+     14
+    ]
+   ],
+   "stop_attesi": "uno solo"
+  },
+  "G11_T1_s_tocco_contro_serie_della_prova": {
+   "ok": true,
+   "finale_mio": 107.19366001206036,
+   "finale_prova": 107.19366001206036,
+   "differenza_finale": 0.0,
+   "differenza_massima_giornaliera": 2.220446049250313e-16,
+   "stop": [
+    [
+     19738,
+     21
+    ]
+   ],
+   "giorni_fermi_uguali": true
+  },
+  "G11_T1_m_tocco_contro_serie_della_prova": {
+   "ok": true,
+   "finale_mio": 45.901679313013034,
+   "finale_prova": 45.90167931301304,
+   "differenza_finale": 1.1102230246251565e-16,
+   "differenza_massima_giornaliera": 2.220446049250313e-16,
+   "stop": [
+    [
+     19738,
+     2
+    ]
+   ],
+   "giorni_fermi_uguali": true
+  },
+  "F5_base_tocco_contro_serie_della_prova": {
+   "ok": true,
+   "finale_mio": 29.21312334818011,
+   "finale_prova": 29.21312334818011,
+   "differenza_finale": 0.0,
+   "differenza_massima_giornaliera": 4.440892098500626e-16,
+   "stop": [
+    [
+     18671,
+     3
+    ],
+    [
+     19734,
+     14
+    ]
+   ],
+   "giorni_fermi_uguali": true
+  },
+  "F5_base_contro_257": {
+   "ok": true,
+   "finale_mio": 29.21312334818011,
+   "finale_257": 29.21312334818011,
+   "differenza_finale": 0.0,
+   "stop_miei": [
+    [
+     18671,
+     3
+    ],
+    [
+     19734,
+     14
+    ]
+   ],
+   "stop_attesi": [
+    [
+     18671,
+     3
+    ],
+    [
+     19734,
+     14
+    ]
+   ]
+  },
+  "F5_T1_s_tocco_contro_serie_della_prova": {
+   "ok": true,
+   "finale_mio": 91.56013283272684,
+   "finale_prova": 91.56013283272684,
+   "differenza_finale": 0.0,
+   "differenza_massima_giornaliera": 5.551115123125783e-16,
+   "stop": [
+    [
+     18671,
+     3
+    ],
+    [
+     18872,
+     21
+    ]
+   ],
+   "giorni_fermi_uguali": true
+  },
+  "F5_T1_m_tocco_contro_serie_della_prova": {
+   "ok": true,
+   "finale_mio": 36.58262998656681,
+   "finale_prova": 36.58262998656681,
+   "differenza_finale": 0.0,
+   "differenza_massima_giornaliera": 4.440892098500626e-16,
+   "stop": [
+    [
+     18671,
+     3
+    ]
+   ],
+   "giorni_fermi_uguali": true
+  },
+  "F5_T2_e_tocco_contro_serie_della_prova": {
+   "ok": true,
+   "finale_mio": 30.20056439531201,
+   "finale_prova": 30.20056439531201,
+   "differenza_finale": 0.0,
+   "differenza_massima_giornaliera": 4.440892098500626e-16,
+   "stop": [
+    [
+     19715,
+     16
+    ],
+    [
+     19784,
+     7
+    ]
+   ],
+   "giorni_fermi_uguali": true
+  },
+  "G11_base_esecuzioni_girano": {
+   "ok": true,
+   "spese_totali": {
+    "tocco": 0.5830249872196829,
+    "misto27": 0.6687188892610234,
+    "mercato": 0.9000917159871807
+   },
+   "capitale_finale": {
+    "tocco": 31.343794179893877,
+    "misto27": 28.78293047495541,
+    "mercato": 23.16064205249228
+   },
+   "stop": {
+    "tocco": 1,
+    "misto27": 1,
+    "mercato": 1
+   }
+  },
+  "G11_T1_s_esecuzioni_girano": {
+   "ok": true,
+   "spese_totali": {
+    "tocco": 1.1169386977232874,
+    "misto27": 1.2937922979982888,
+    "mercato": 1.7758499440991575
+   },
+   "capitale_finale": {
+    "tocco": 107.19366001206036,
+    "misto27": 91.26500319777324,
+    "mercato": 53.952713363009295
+   },
+   "stop": {
+    "tocco": 1,
+    "misto27": 1,
+    "mercato": 1
+   }
+  },
+  "G11_T1_m_esecuzioni_girano": {
+   "ok": true,
+   "spese_totali": {
+    "tocco": 0.6924894288152076,
+    "misto27": 0.7963043525756834,
+    "mercato": 1.0800851022770563
+   },
+   "capitale_finale": {
+    "tocco": 45.901679313013034,
+    "misto27": 41.432843147794564,
+    "mercato": 31.54349134083755
+   },
+   "stop": {
+    "tocco": 1,
+    "misto27": 1,
+    "mercato": 1
+   }
+  },
+  "F5_base_esecuzioni_girano": {
+   "ok": true,
+   "spese_totali": {
+    "tocco": 0.196258817603333,
+    "misto27": 0.22599870755489035,
+    "mercato": 0.3066160683766958
+   },
+   "capitale_finale": {
+    "tocco": 29.21312334818011,
+    "misto27": 28.37850218342602,
+    "mercato": 26.183511433597843
+   },
+   "stop": {
+    "tocco": 2,
+    "misto27": 2,
+    "mercato": 2
+   }
+  },
+  "F5_T1_s_esecuzioni_girano": {
+   "ok": true,
+   "spese_totali": {
+    "tocco": 0.28851329301814627,
+    "misto27": 0.33919032903700697,
+    "mercato": 0.4761751969339753
+   },
+   "capitale_finale": {
+    "tocco": 91.56013283272684,
+    "misto27": 87.23489914211011,
+    "mercato": 78.74006172085535
+   },
+   "stop": {
+    "tocco": 2,
+    "misto27": 2,
+    "mercato": 2
+   }
+  },
+  "F5_T1_m_esecuzioni_girano": {
+   "ok": true,
+   "spese_totali": {
+    "tocco": 0.21277513613663906,
+    "misto27": 0.24604139537205102,
+    "mercato": 0.33598350367520136
+   },
+   "capitale_finale": {
+    "tocco": 36.58262998656681,
+    "misto27": 35.398046768590845,
+    "mercato": 32.376372340545366
+   },
+   "stop": {
+    "tocco": 1,
+    "misto27": 1,
+    "mercato": 1
+   }
+  },
+  "F5_T2_e_esecuzioni_girano": {
+   "ok": true,
+   "spese_totali": {
+    "tocco": 0.21914128512040007,
+    "misto27": 0.2429574399253327,
+    "mercato": 0.3073492658794095
+   },
+   "capitale_finale": {
+    "tocco": 30.20056439531201,
+    "misto27": 29.469495136300054,
+    "mercato": 27.570408863861008
+   },
+   "stop": {
+    "tocco": 2,
+    "misto27": 2,
+    "mercato": 2
+   }
+  },
+  "a_secco_G11_base_tocco": {
+   "ok": true,
+   "composto_dal_2024": 0.9670160660896696,
+   "sharpe": 1.8533991665785783
+  },
+  "a_secco_G11_T1_s_tocco": {
+   "ok": true,
+   "composto_dal_2024": 1.6249359361007647,
+   "sharpe": 2.1279573489469152
+  },
+  "a_secco_G11_T1_m_tocco": {
+   "ok": true,
+   "composto_dal_2024": 1.1753756180637263,
+   "sharpe": 2.1059073050383232
+  },
+  "a_secco_F5_base_tocco": {
+   "ok": true,
+   "composto_dal_2024": 1.390138401686618,
+   "sharpe": 2.293604769008747
+  },
+  "a_secco_F5_T1_s_tocco": {
+   "ok": true,
+   "composto_dal_2024": 2.6194669568708755,
+   "sharpe": 2.6854458806949544
+  },
+  "a_secco_F5_T1_m_tocco": {
+   "ok": true,
+   "composto_dal_2024": 1.6505609042997755,
+   "sharpe": 2.5289358944230353
+  },
+  "a_secco_F5_T2_e_tocco": {
+   "ok": true,
+   "composto_dal_2024": 1.9558429502589556,
+   "sharpe": 2.3134912113188584
+  },
+  "a_secco_G11_base_misto27": {
+   "ok": true,
+   "composto_dal_2024": 0.9231859245794687,
+   "sharpe": 1.7983122559827385
+  },
+  "a_secco_G11_T1_s_misto27": {
+   "ok": true,
+   "composto_dal_2024": 1.5718210283771419,
+   "sharpe": 2.092430376048577
+  },
+  "a_secco_G11_T1_m_misto27": {
+   "ok": true,
+   "composto_dal_2024": 1.12388119151354,
+   "sharpe": 2.047120127331158
+  },
+  "a_secco_F5_base_misto27": {
+   "ok": true,
+   "composto_dal_2024": 1.3751444427189923,
+   "sharpe": 2.276776502324294
+  },
+  "a_secco_F5_T1_s_misto27": {
+   "ok": true,
+   "composto_dal_2024": 2.589567421968,
+   "sharpe": 2.6702014199208923
+  },
+  "a_secco_F5_T1_m_misto27": {
+   "ok": true,
+   "composto_dal_2024": 1.632764405733989,
+   "sharpe": 2.512413403449891
+  },
+  "a_secco_F5_T2_e_misto27": {
+   "ok": true,
+   "composto_dal_2024": 1.936267908617257,
+   "sharpe": 2.300956259769907
+  },
+  "a_secco_G11_base_mercato": {
+   "ok": true,
+   "composto_dal_2024": 0.8339150518009366,
+   "sharpe": 1.6824623230689684
+  },
+  "a_secco_G11_T1_s_mercato": {
+   "ok": true,
+   "composto_dal_2024": 1.2238805666931274,
+   "sharpe": 1.8028279146611594
+  },
+  "a_secco_G11_T1_m_mercato": {
+   "ok": true,
+   "composto_dal_2024": 0.9996699689384185,
+   "sharpe": 1.8872970075377522
+  },
+  "a_secco_F5_base_mercato": {
+   "ok": true,
+   "composto_dal_2024": 1.330410345595312,
+   "sharpe": 2.2296742429160137
+  },
+  "a_secco_F5_T1_s_mercato": {
+   "ok": true,
+   "composto_dal_2024": 2.50905426714273,
+   "sharpe": 2.6270376397619666
+  },
+  "a_secco_F5_T1_m_mercato": {
+   "ok": true,
+   "composto_dal_2024": 1.585042223364955,
+   "sharpe": 2.4668013995562856
+  },
+  "a_secco_F5_T2_e_mercato": {
+   "ok": true,
+   "composto_dal_2024": 1.8838772368963252,
+   "sharpe": 2.2667767690530938
+  },
+  "a_secco_G11_base_orario_00": {
+   "ok": true,
+   "composto_dal_2024": 0.8431445901753469,
+   "sharpe": 1.694023589158069
+  },
+  "a_secco_G11_T1_s_orario_00": {
+   "ok": true,
+   "composto_dal_2024": 1.2823668314188508,
+   "sharpe": 1.8522452887736456
+  },
+  "a_secco_G11_T1_m_orario_00": {
+   "ok": true,
+   "composto_dal_2024": 1.0270178345399334,
+   "sharpe": 1.919826446236962
+  },
+  "a_secco_G11_base_orario_01": {
+   "ok": true,
+   "composto_dal_2024": 0.7898754102973098,
+   "sharpe": 1.599774944025864
+  },
+  "a_secco_G11_T1_s_orario_01": {
+   "ok": true,
+   "composto_dal_2024": 1.0186525189803435,
+   "sharpe": 1.6072869008561246
+  },
+  "a_secco_G11_T1_m_orario_01": {
+   "ok": true,
+   "composto_dal_2024": 0.9117109738942399,
+   "sharpe": 1.753096730644953
+  },
+  "orario_monete_G11": {
+   "ok": true,
+   "monete_senza_ore": 16,
+   "monete_usate": 257
+  },
+  "G11_base_tocco_spese_dal_2024": {
+   "ok": true,
+   "spese_prima": 0.4197078128383321,
+   "spese_totali": 0.5830249872196829,
+   "serie_prima_uguale": true
+  },
+  "G11_base_mercato_spese_dal_2024": {
+   "ok": true,
+   "spese_prima": 0.6535468961093379,
+   "spese_totali": 0.9000917159871807,
+   "serie_prima_uguale": true
+  },
+  "G11_T1_s_tocco_spese_dal_2024": {
+   "ok": true,
+   "spese_prima": 0.785708950036215,
+   "spese_totali": 1.1169386977232874,
+   "serie_prima_uguale": true
+  },
+  "G11_T1_s_mercato_spese_dal_2024": {
+   "ok": true,
+   "spese_prima": 1.3084114193878404,
+   "spese_totali": 1.7758499440991575,
+   "serie_prima_uguale": true
+  },
+  "G11_T1_m_tocco_spese_dal_2024": {
+   "ok": true,
+   "spese_prima": 0.4969155874153986,
+   "spese_totali": 0.6924894288152076,
+   "serie_prima_uguale": true
+  },
+  "G11_T1_m_mercato_spese_dal_2024": {
+   "ok": true,
+   "spese_prima": 0.7893676542198176,
+   "spese_totali": 1.0800851022770563,
+   "serie_prima_uguale": true
+  },
+  "F5_base_tocco_spese_dal_2024": {
+   "ok": true,
+   "spese_prima": 0.1410759695422896,
+   "spese_totali": 0.196258817603333,
+   "serie_prima_uguale": true
+  },
+  "F5_base_mercato_spese_dal_2024": {
+   "ok": true,
+   "spese_prima": 0.22336267416434766,
+   "spese_totali": 0.3066160683766958,
+   "serie_prima_uguale": true
+  },
+  "F5_T1_s_tocco_spese_dal_2024": {
+   "ok": true,
+   "spese_prima": 0.19842327015834055,
+   "spese_totali": 0.28851329301814627,
+   "serie_prima_uguale": true
+  },
+  "F5_T1_s_mercato_spese_dal_2024": {
+   "ok": true,
+   "spese_prima": 0.3492006687156312,
+   "spese_totali": 0.4761751969339753,
+   "serie_prima_uguale": true
+  },
+  "F5_T1_m_tocco_spese_dal_2024": {
+   "ok": true,
+   "spese_prima": 0.1515360677092926,
+   "spese_totali": 0.21277513613663906,
+   "serie_prima_uguale": true
+  },
+  "F5_T1_m_mercato_spese_dal_2024": {
+   "ok": true,
+   "spese_prima": 0.24780305805107963,
+   "spese_totali": 0.33598350367520136,
+   "serie_prima_uguale": true
+  },
+  "F5_T2_e_tocco_spese_dal_2024": {
+   "ok": true,
+   "spese_prima": 0.1672319352058862,
+   "spese_totali": 0.21914128512040007,
+   "serie_prima_uguale": true
+  },
+  "F5_T2_e_mercato_spese_dal_2024": {
+   "ok": true,
+   "spese_prima": 0.22904884654684035,
+   "spese_totali": 0.3073492658794095,
+   "serie_prima_uguale": true
+  }
+ },
+ "tutti_passano": true,
+ "fallite": [],
+ "a_secco_dal_2024_composto": {
+  "tocco": {
+   "G11_base": 0.967,
+   "G11_T1_s": 1.6249,
+   "G11_T1_m": 1.1754,
+   "F5_base": 1.3901,
+   "F5_T1_s": 2.6195,
+   "F5_T1_m": 1.6506,
+   "F5_T2_e": 1.9558
+  },
+  "misto27": {
+   "G11_base": 0.9232,
+   "G11_T1_s": 1.5718,
+   "G11_T1_m": 1.1239,
+   "F5_base": 1.3751,
+   "F5_T1_s": 2.5896,
+   "F5_T1_m": 1.6328,
+   "F5_T2_e": 1.9363
+  },
+  "mercato": {
+   "G11_base": 0.8339,
+   "G11_T1_s": 1.2239,
+   "G11_T1_m": 0.9997,
+   "F5_base": 1.3304,
+   "F5_T1_s": 2.5091,
+   "F5_T1_m": 1.585,
+   "F5_T2_e": 1.8839
+  },
+  "orario_00": {
+   "G11_base": 0.8431,
+   "G11_T1_s": 1.2824,
+   "G11_T1_m": 1.027
+  },
+  "orario_01": {
+   "G11_base": 0.7899,
+   "G11_T1_s": 1.0187,
+   "G11_T1_m": 0.9117
+  }
+ }
+}
