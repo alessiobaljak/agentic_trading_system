@@ -56,3 +56,8 @@ sviluppo deve ridare ×52,4 per a = 3 e ×11,8 per a = 2) e legge il pannello e 
 Nota del 19 dicembre 2026, 11:05 UTC: il primo lancio sul periodo chiuso si è fermato con un errore prima di calcolare (i giorni arrivavano oltre l'ultima
 settimana intera del pannello dell'universo); nessun numero è stato visto. Correzione del solo limite dei giorni (fine = il più piccolo fra l'ultimo giorno
 del pannello e l'ultimo lunedì delle settimane intere più 6), committata prima del secondo lancio; regole, motore e sviluppo invariati.
+Nota del 19 dicembre 2026, 11:30 UTC: il secondo lancio si è fermato al **15 marzo 2026**, perché la lettura scelta («ogni moneta con peso in G1 ha tutte
+le 24 candele a 1 ora») si ferma al primo giorno in cui una moneta ha un buco nelle candele orarie. Il periodo chiuso deciso dal proprietario è tutto il
+2025-2026: si allunga con **la regola della prova 258 sul periodo chiuso** (stessi giorni, fino al 6 dicembre 2026; le monete senza candele a 1 ora quel giorno
+si trattano con il solo giorno e non possono uscire, come nella prova 272). La regola provata non cambia (a = 3 e a = 2, nessuno stop): si aggiungono solo i
+giorni che mancano, e si scrivono sia i numeri fino al 15 marzo sia quelli fino al 6 dicembre.
