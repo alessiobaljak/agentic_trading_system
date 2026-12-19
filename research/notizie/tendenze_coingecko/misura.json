@@ -1,14 +1,14 @@
 {
  "regole": "research/programma7/DUECENTOCINQUANTACINQUESIMA.md",
  "seme": 0,
- "generato": "2026-12-18T04:24:55+00:00",
+ "generato": "2026-12-19T04:25:32+00:00",
  "fonte_ora_commit": "storia vera del repository (gh api)",
  "giudizio": "IN CORSO (0 casi con le 72 ore complete: il giudizio comincia da 30)",
- "eventi_validi_dal_18_dicembre": 3,
- "scartati_dalla_lettura": 1,
- "ammessi": 0,
+ "eventi_validi_dal_18_dicembre": 13,
+ "scartati_dalla_lettura": 5,
+ "ammessi": 1,
  "scartati_volume_o_non_attivi": 0,
- "in_attesa_dei_file_del_volume": 2,
+ "in_attesa_dei_file_del_volume": 7,
  "in_attesa_commit": 0,
  "soglie_t": {
   "30": 2.76,
@@ -96,7 +96,216 @@
    }
   }
  },
- "gruppi_72_ore": {},
+ "gruppi_72_ore": {
+  "posizione 1-3": {
+   "su": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   },
+   "giù": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   }
+  },
+  "posizione 4-15": {
+   "su": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   },
+   "giù": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   }
+  },
+  "rango sotto 300": {
+   "su": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   },
+   "giù": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   }
+  },
+  "rango 300 o più": {
+   "su": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   },
+   "giù": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   }
+  },
+  "salita 24 ore prima oltre +15%": {
+   "su": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   },
+   "giù": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   }
+  },
+  "salita 24 ore prima non oltre +15%": {
+   "su": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   },
+   "giù": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   }
+  },
+  "con articoli nelle 24 ore prima": {
+   "su": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   },
+   "giù": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   }
+  },
+  "senza articoli nelle 24 ore prima": {
+   "su": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   },
+   "giù": {
+    "n": 0,
+    "media": null,
+    "dev": null,
+    "t": null,
+    "giuste": 0,
+    "quota_giuste": null,
+    "giorni": 0,
+    "t_giorni": null,
+    "t_minimo": null,
+    "soglia_t": null
+   }
+  }
+ },
  "casi": [
   {
    "posizione": 10,
@@ -109,8 +318,16 @@
    "ora_vera": "2026-12-18T00:23:35+00:00",
    "simbolo": "EIGENUSDT",
    "motivo": "abbinata",
-   "volume_24h": null,
-   "nota_volume": "file delle candele del 2026-12-17 non disponibile (perpetuo non attivo o file non ancora uscito)"
+   "volume_24h": 23362827.161757,
+   "nota_volume": "ok",
+   "ingresso": "2026-12-18T02:00:00+00:00",
+   "misure": {
+    "24": null,
+    "72": null,
+    "168": null
+   },
+   "rend_24h_prima": null,
+   "articoli": true
   },
   {
    "posizione": 11,
@@ -124,8 +341,99 @@
    "simbolo": "AXLUSDT",
    "motivo": "abbinata",
    "volume_24h": null,
-   "nota_volume": "file delle candele del 2026-12-17 non disponibile (perpetuo non attivo o file non ancora uscito)"
+   "nota_volume": "file delle candele del 2026-12-18 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 10,
+   "id": "akash-network",
+   "sigla": "AKT",
+   "nome": "Akash Network",
+   "rango": 209,
+   "ora_scritta": "2026-12-18T06:14:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2026-12-18T06:18:02+00:00",
+   "simbolo": "AKTUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-18 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 2,
+   "id": "elrond-erd-2",
+   "sigla": "EGLD",
+   "nome": "MultiversX",
+   "rango": 270,
+   "ora_scritta": "2026-12-18T08:20:00+00:00",
+   "prima_apparizione": true,
+   "ora_vera": "2026-12-18T08:25:16+00:00",
+   "simbolo": "EGLDUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-18 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 14,
+   "id": "filecoin",
+   "sigla": "FIL",
+   "nome": "Filecoin",
+   "rango": 104,
+   "ora_scritta": "2026-12-18T12:20:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2026-12-18T12:23:51+00:00",
+   "simbolo": "FILUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-18 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 2,
+   "id": "gala",
+   "sigla": "GALA",
+   "nome": "GALA",
+   "rango": 349,
+   "ora_scritta": "2026-12-18T20:20:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2026-12-18T20:23:12+00:00",
+   "simbolo": "GALAUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-18 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 10,
+   "id": "bless-2",
+   "sigla": "BLESS",
+   "nome": "Bless",
+   "rango": 769,
+   "ora_scritta": "2026-12-19T04:21:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2026-12-19T04:23:05+00:00",
+   "simbolo": "BLESSUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-18 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 14,
+   "id": "pha",
+   "sigla": "PHA",
+   "nome": "PHALA",
+   "rango": 679,
+   "ora_scritta": "2026-12-19T04:21:00+00:00",
+   "prima_apparizione": true,
+   "ora_vera": "2026-12-19T04:23:05+00:00",
+   "simbolo": "PHAUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-18 non disponibile (perpetuo non attivo o file non ancora uscito)"
   }
  ],
- "impronte_file_usati": {}
+ "impronte_file_usati": {
+  "EIGENUSDT-1h-2026-12-17.zip": "a2cc88e3b2b773eca6930ed59a1fe7224aa6accdd9cd01a2bad5ee4ea43984fc",
+  "AXLUSDT-1h-2026-12-17.zip": "3b39760e54be4824cf28ad93c8ae1c25170e09c55f96f415d09879af76a3e3fb",
+  "AKTUSDT-1h-2026-12-17.zip": "653fcd6b59264c1d10085c81e96dfc16def8c94a38c584fa70c6b884eb9a5190",
+  "EGLDUSDT-1h-2026-12-17.zip": "d13c97fe3b56b0cbcd73250d16d3ac5f2dfc5c6e098836aa0c35b4404e67d2fb",
+  "FILUSDT-1h-2026-12-17.zip": "8c2a76f52a6edbb94181c7991ada2bf2bbebd35bcec3e8de7c0cc2f358d07113",
+  "GALAUSDT-1h-2026-12-17.zip": "b244bb87450aed6622c48ce68f72f201ff3caca2d217de835f089868bb4722d9"
+ }
 }

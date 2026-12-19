@@ -1,11 +1,11 @@
 # Prova 255, la misura: monete che entrano nella lista di tendenza di CoinGecko
 
-Regole: `research/programma7/DUECENTOCINQUANTACINQUESIMA.md`. Script: `research/notizie/tendenza_coingecko_misura.py` (legge gli eventi da `tendenza_coingecko_lettura.py`). Generato il 2026-12-18 04:24 UTC. Seme 0.
+Regole: `research/programma7/DUECENTOCINQUANTACINQUESIMA.md`. Script: `research/notizie/tendenza_coingecko_misura.py` (legge gli eventi da `tendenza_coingecko_lettura.py`). Generato il 2026-12-19 04:25 UTC. Seme 0.
 
 **Giudizio: IN CORSO (0 casi con le 72 ore complete: il giudizio comincia da 30).**
 
-* Eventi validi (ora vera dal 18 dicembre 2026): 3; scartati dalla lettura (senza perpetuo, ambigui, esclusi): 1; abbinati 2.
-* Ammessi dopo il volume (almeno 5 milioni di USDT nelle 24 ore prima): 0; scartati (volume basso o perpetuo non attivo): 0; in attesa dei file del volume: 2; in attesa del commit: 0.
+* Eventi validi (ora vera dal 18 dicembre 2026): 13; scartati dalla lettura (senza perpetuo, ambigui, esclusi): 5; abbinati 8.
+* Ammessi dopo il volume (almeno 5 milioni di USDT nelle 24 ore prima): 1; scartati (volume basso o perpetuo non attivo): 0; in attesa dei file del volume: 7; in attesa del commit: 0.
 * Soglia del t (punto 9): 30 casi 2.76, 40 casi 2.57, 50 casi 2.41, 60 casi 2.28 (da 60 in su 2,28). Il verso serve con media netta a 72 ore almeno +1%, direzione giusta almeno 55% e t (il più basso fra t sui casi e t con i giorni insieme) sopra soglia.
 
 ## Per orizzonte e per verso (casi ammessi con l'orizzonte completo; netto = segno del verso, meno Bitcoin, meno spese, funding vero)
@@ -23,6 +23,22 @@ Regole: `research/programma7/DUECENTOCINQUANTACINQUESIMA.md`. Script: `research/
 
 | gruppo | verso | casi | media netta | t | direzione giusta |
 |---|---|---|---|---|---|
+| posizione 1-3 | su | 0 | n/d | n/d | n/d |
+| posizione 1-3 | giù | 0 | n/d | n/d | n/d |
+| posizione 4-15 | su | 0 | n/d | n/d | n/d |
+| posizione 4-15 | giù | 0 | n/d | n/d | n/d |
+| rango sotto 300 | su | 0 | n/d | n/d | n/d |
+| rango sotto 300 | giù | 0 | n/d | n/d | n/d |
+| rango 300 o più | su | 0 | n/d | n/d | n/d |
+| rango 300 o più | giù | 0 | n/d | n/d | n/d |
+| salita 24 ore prima oltre +15% | su | 0 | n/d | n/d | n/d |
+| salita 24 ore prima oltre +15% | giù | 0 | n/d | n/d | n/d |
+| salita 24 ore prima non oltre +15% | su | 0 | n/d | n/d | n/d |
+| salita 24 ore prima non oltre +15% | giù | 0 | n/d | n/d | n/d |
+| con articoli nelle 24 ore prima | su | 0 | n/d | n/d | n/d |
+| con articoli nelle 24 ore prima | giù | 0 | n/d | n/d | n/d |
+| senza articoli nelle 24 ore prima | su | 0 | n/d | n/d | n/d |
+| senza articoli nelle 24 ore prima | giù | 0 | n/d | n/d | n/d |
 
 Non calcolati in questa versione: la quota degli eventi nel lato venduto di G1 quel giorno (serve leggere `ops/results`) e la correlazione fra i casi dello stesso giorno (il t con i giorni insieme la tiene già in conto).
 
@@ -30,8 +46,14 @@ Non calcolati in questa versione: la quota degli eventi nel lato venduto di G1 q
 
 | ora vera | sigla | perpetuo | pos. | rango | volume 24 h (USDT) | ingresso | 24 ore su | 72 ore su | 72 ore giù | 168 ore su | nota |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 12-18 00:23 | EIGEN | EIGENUSDT | 10 | 272 | n/d | 12-18 02:00 | n/c | n/c | n/c | n/c | in attesa del file del volume |
+| 12-18 00:23 | EIGEN | EIGENUSDT | 10 | 272 | 23.4 mln | 12-18 02:00 | n/c | n/c | n/c | n/c |  |
 | 12-18 04:23 | AXL | AXLUSDT | 11 | 481 | n/d | 12-18 06:00 | n/c | n/c | n/c | n/c | in attesa del file del volume |
+| 12-18 06:18 | AKT | AKTUSDT | 10 | 209 | n/d | 12-18 08:00 | n/c | n/c | n/c | n/c | in attesa del file del volume |
+| 12-18 08:25 | EGLD | EGLDUSDT | 2 | 270 | n/d | 12-18 10:00 | n/c | n/c | n/c | n/c | in attesa del file del volume |
+| 12-18 12:23 | FIL | FILUSDT | 14 | 104 | n/d | 12-18 14:00 | n/c | n/c | n/c | n/c | in attesa del file del volume |
+| 12-18 20:23 | GALA | GALAUSDT | 2 | 349 | n/d | 12-18 22:00 | n/c | n/c | n/c | n/c | in attesa del file del volume |
+| 12-19 04:23 | BLESS | BLESSUSDT | 10 | 769 | n/d | 12-19 06:00 | n/c | n/c | n/c | n/c | in attesa del file del volume |
+| 12-19 04:23 | PHA | PHAUSDT | 14 | 679 | n/d | 12-19 06:00 | n/c | n/c | n/c | n/c | in attesa del file del volume |
 
 ## Come ho letto le regole (scelte da controllare)
 
