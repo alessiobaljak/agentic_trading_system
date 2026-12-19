@@ -40,3 +40,13 @@ una volta sola, con lo stesso codice.
 
 ## Conto delle prove
 24 varianti, nella famiglia della 275: «la tendenza del prezzo come filtro delle scelte del funding».
+
+## Chiuso prima del calcolo (verifica di strategy-researcher, 19 dicembre 2026; letture della sessione principale)
+Si accettano **tutte le 16 proposte** di `verifica_duecentosettantottesima.md`, così come sono scritte lì (quel file fa parte delle regole). Le
+risposte alle tre domande aperte:
+1. Le 12 serie della 275 non si mettono fra le «nuove» dell'esame: sono già nel mazzo, e l'esame conta le famiglie per correlazione su tutto il
+   mazzo; le nuove sono le 24 di questa prova, le candidate le 2 scelte.
+2. F5: il filtro si applica a tutte le 260 righe settimanali (anche le 52 prima del 4 gennaio 2021: lo stato della banda e la prima settimana
+   vengono dal filtro), le misure sulle 208 settimane della prova.
+3. Vale l'esame con le 24 serie; quello con le sole 12 di ogni strategia si scrive accanto, senza peso.
+La regola dei 5 non è una variante (punto 9): le varianti sono 4 tendenze × 3 modi × 2 strategie = 24.
