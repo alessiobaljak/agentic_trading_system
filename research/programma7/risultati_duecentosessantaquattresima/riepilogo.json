@@ -1,0 +1,81 @@
+{
+ "risultati": {
+  "A": {
+   "settimane": 208,
+   "giorni": 1456,
+   "rendimento_composto": 0.5715892026542289,
+   "guadagno_annuo_composto": 0.12000408670383522,
+   "sharpe_365": 3.7103597639549277,
+   "discesa": -0.07836666156142602,
+   "per_anno_composto": {
+    "2021": 0.30162917746366813,
+    "2022": 0.11858365492380796,
+    "2023": -0.0322191438289986,
+    "2024": 0.11533739937943843
+   },
+   "coppie_medie": 9.629807692307692,
+   "coppie_minime": 5,
+   "coppie_massime": 10,
+   "settimane_senza_coppie": 0,
+   "spese_medie_settimana": 0.0014366826923076924,
+   "spese_annue_punti": 0.07470750000000001,
+   "funding_annuo_punti": 0.18349924874999995,
+   "prezzo_annuo_punti": 0.005344164713303177,
+   "prezzo_sd_settimana": 0.003117346237274861,
+   "d7_assoluto_medio": 0.0007581204525717338,
+   "correlazione_F5_settimane": 0.1003091627201002,
+   "settimane_F5_in_comune": 208,
+   "esito_prova": "non promettente",
+   "esame": {
+    "esito": "NON PROMETTENTE: anni non positivi 2023",
+    "probabilita": 0.9681050446578685,
+    "t": 3.837610965832383
+   }
+  },
+  "B": {
+   "settimane": 208,
+   "giorni": 1456,
+   "rendimento_composto": 0.3771151036865723,
+   "guadagno_annuo_composto": 0.0835226817075041,
+   "sharpe_365": 3.7766659726960103,
+   "discesa": -0.04285552152812511,
+   "per_anno_composto": {
+    "2021": 0.2015300843311829,
+    "2022": 0.0904612707374628,
+    "2023": -0.014377048498049216,
+    "2024": 0.06638625467653525
+   },
+   "coppie_medie": 18.14903846153846,
+   "coppie_minime": 5,
+   "coppie_massime": 20,
+   "settimane_senza_coppie": 0,
+   "spese_medie_settimana": 0.0012345432692307695,
+   "spese_annue_punti": 0.06419625000000001,
+   "funding_annuo_punti": 0.13764031893750006,
+   "prezzo_annuo_punti": 0.007045636840603412,
+   "prezzo_sd_settimana": 0.001773284683365586,
+   "d7_assoluto_medio": 0.0005757222965574756,
+   "correlazione_F5_settimane": 0.08039133766185794,
+   "settimane_F5_in_comune": 208,
+   "esito_prova": "non promettente",
+   "esame": {
+    "esito": "NON PROMETTENTE: anni non positivi 2023",
+    "probabilita": 0.9838845936736873,
+    "t": 3.605561218949268
+   }
+  }
+ },
+ "soglia": {
+  "giro_completo_coppia_per_gamba_unitaria_scarto_0.02%": 0.0016,
+  "d7_minimo_una_settimana_per_giorno": 0.0002285714285714286,
+  "d7_minimo_annuo_equivalente": 0.08342857142857144,
+  "con_scarto_0.01%": 0.00017142857142857145,
+  "a_mercato_scarto_0.02%": 0.00041428571428571426,
+  "A_spese_settimana_osservate_per_gamba_unitaria": 0.0004973040439340989,
+  "A_d7_assoluto_medio_scelto": 0.0007581204525717338,
+  "A_settimane_con_d7_minimo_sotto_soglia_una_settimana": 0.3605769230769231,
+  "B_spese_settimana_osservate_per_gamba_unitaria": 0.0004534834437086093,
+  "B_d7_assoluto_medio_scelto": 0.0005757222965574756,
+  "B_settimane_con_d7_minimo_sotto_soglia_una_settimana": 0.6682692307692307
+ }
+}

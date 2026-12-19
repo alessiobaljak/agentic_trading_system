@@ -1,0 +1,13 @@
+{
+ "giro_completo_coppia_per_gamba_unitaria_scarto_0.02%": 0.0016,
+ "d7_minimo_una_settimana_per_giorno": 0.0002285714285714286,
+ "d7_minimo_annuo_equivalente": 0.08342857142857144,
+ "con_scarto_0.01%": 0.00017142857142857145,
+ "a_mercato_scarto_0.02%": 0.00041428571428571426,
+ "A_spese_settimana_osservate_per_gamba_unitaria": 0.0004973040439340989,
+ "A_d7_assoluto_medio_scelto": 0.0007581204525717338,
+ "A_settimane_con_d7_minimo_sotto_soglia_una_settimana": 0.3605769230769231,
+ "B_spese_settimana_osservate_per_gamba_unitaria": 0.0004534834437086093,
+ "B_d7_assoluto_medio_scelto": 0.0005757222965574756,
+ "B_settimane_con_d7_minimo_sotto_soglia_una_settimana": 0.6682692307692307
+}
