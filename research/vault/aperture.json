@@ -30,5 +30,9 @@
  "270": {
   "aperto": "2026-12-19 09:12 UTC",
   "motivo": "Il proprietario, 19 dicembre 2026, alla domanda «Provo G1 su Bybit sul 2025-2026 come eccezione?»: «Prova G1 Bybit 2025-26». Programma duecentosettantesima_chiuso.py (commit 34aba80) controllato sullo sviluppo prima dell apertura; G1 su Bybit, con G11 e G1 neutra solo da mostrare; nessuna decisione prima di mostrare i numeri."
+ },
+ "273": {
+  "aperto": "2026-12-19 10:55 UTC",
+  "motivo": "Il proprietario, 19 dicembre 2026, alla domanda «Provo la presa a 3 volte la volatilità, senza stop, sul 2025-2026 come eccezione?»: «Prova sul 2025-2026». Programma duecentosettantatreesima_chiuso.py (commit 0c8b900) controllato sullo sviluppo prima dell apertura (a=3 x52,41, a=2 x11,84); nessuna decisione prima di mostrare i numeri."
  }
 }

@@ -53,3 +53,6 @@ nello stesso motore. Solo da mostrare, accanto: a = 2 e nessuno stop (la vicina 
 grande (alle chiusure orarie), 2025 e 2026 separati, prese scattate al giorno, differenza settimana per settimana (media e t con le settimane efficaci).
 Nessuna decisione: i numeri al proprietario prima di ogni passo. Il programma `duecentosettantatreesima_chiuso.py` si controlla prima dell'apertura (sullo
 sviluppo deve ridare ×52,4 per a = 3 e ×11,8 per a = 2) e legge il pannello e le ore del 2025-2026 solo dopo che l'apertura è scritta.
+Nota del 19 dicembre 2026, 11:05 UTC: il primo lancio sul periodo chiuso si è fermato con un errore prima di calcolare (i giorni arrivavano oltre l'ultima
+settimana intera del pannello dell'universo); nessun numero è stato visto. Correzione del solo limite dei giorni (fine = il più piccolo fra l'ultimo giorno
+del pannello e l'ultimo lunedì delle settimane intere più 6), committata prima del secondo lancio; regole, motore e sviluppo invariati.
