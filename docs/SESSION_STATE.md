@@ -10,7 +10,11 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
   mezzanotte (scelta sul 2021, prova sul 2022-2024), **275** la tendenza di ogni moneta per confermare le scelte, **276** G1 deciso alle
   altre 23 ore e il conto diviso in parti a ore diverse. **274 e 276 no.** **275** no come scritta (giorni in perdita), revisione PASS
   tecnico, periodo chiuso aperto per decisione del proprietario: T1_s +859% contro +323% di G1 sul 2025-2026, più rischio (2 stop); T1_m a metà
-  peso +436% con meno rischio. Chiesto al proprietario se metterlo nel paper accanto a G1 (codice, live-path-reviewer, riavvio con il suo ok).
+  peso +436% con meno rischio. **Nel paper dal 19 dicembre** (richiesta del proprietario): G1T e G1TM (`bot/portafoglio/f5.py`, 4c21f84,
+  revisione APPROVE in due giri), partono dalla decisione di G1; riavvio chiesto alla macchina alle 18:45 UTC (0847, stato 0848).
+* Prove 277-279 (sue richieste): no. Il filtro va eseguito subito dopo la decisione (entrare un'ora dopo costa molto); l'ora della decisione
+  non conta per G1, G11 e F5; il filtro su G11 come su G1 (manca il punto dei giorni in perdita), su F5 la scelta del 2021 peggiora.
+* Da fare: la scheda di G1T e G1TM in dashboard dopo i primi dati; il confronto in avanti ogni lunedì.
 * Risposta al proprietario: G1 decide alle 00:05 UTC (01:05 in Svizzera d'inverno); nessuna prova ha mai usato un'altra ora.
 
 ## 18 dicembre 2026, 08:30 UTC

@@ -5,9 +5,9 @@ sessione la tiene aggiornata e la mette davanti al proprietario quando blocca il
 chiavi e identificativi si danno solo nel modulo sicuro dell'ambiente o si mettono solo sulla macchina, mai in chat.
 
 ## Scelte sulle strategie (19 dicembre)
-* **Il filtro della tendenza su G1 (prova 275)**: periodo chiuso aperto il 19 dicembre (sua decisione): sul 2025-2026 +859% contro +323% di
-  G1, con più rischio (discesa −41% contro −32%, 2 stop contro 0); a metà peso +436% con meno rischio di G1. Serve un sì per metterlo nel paper
-  accanto a G1 (codice nuovo nel bot, revisione del percorso degli ordini, poi un riavvio con il suo ok). Sblocca: la misura in avanti.
+* **Il riavvio del 18 dicembre alle 06:10 UTC**: il bot è stato riavviato senza una richiesta nel canale (commit `0db259e`), e con lui sono
+  partite correzioni che aspettavano il suo ok. Serve sapere se l'ha fatto lui. Sblocca: il registro delle revisioni («in funzione» o
+  «riavvio approvato»).
 
 ## Per accendere il conto vero (F5, tutto il saldo dei future di Binance)
 Prima che il conto vero possa guadagnare servono queste cose sue, in quest'ordine; insieme circa 20 minuti.
