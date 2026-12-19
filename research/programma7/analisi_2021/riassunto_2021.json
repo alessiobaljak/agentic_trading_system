@@ -1,0 +1,95 @@
+{
+ "giorni": 362,
+ "in_perdita": 168,
+ "perdita_media": -0.018742370752486873,
+ "guadagno_medio": 0.024759480737729732,
+ "nei_giorni_in_perdita_perde_il_lato_comprato": 62,
+ "nei_giorni_in_perdita_perde_il_lato_venduto": 119,
+ "perdita_media_dal_lato_comprato": 0.008120631855863312,
+ "perdita_media_dal_lato_venduto": -0.027970049187177066,
+ "giorni_in_perdita_con_bitcoin_su_oltre_3": 46,
+ "giorni_in_perdita_con_bitcoin_giu_oltre_3": 29,
+ "giorni_in_perdita_con_bitcoin_fra_meno3_e_3": 93,
+ "g1_medio_quando_bitcoin_sale_oltre_3": -0.0025383634884699764,
+ "g1_medio_quando_bitcoin_scende_oltre_3": 0.014051781125375001,
+ "g1_medio_quando_bitcoin_fermo": 0.00418235930704883,
+ "monete_piu_spesso_fra_le_peggiori": [
+  [
+   "IOTAUSDT",
+   16,
+   -0.315771817362308
+  ],
+  [
+   "ETHUSDT",
+   15,
+   -0.23662279436275946
+  ],
+  [
+   "XRPUSDT",
+   7,
+   -0.2138323236141409
+  ],
+  [
+   "ZRXUSDT",
+   7,
+   -0.19603820495575613
+  ],
+  [
+   "ATOMUSDT",
+   18,
+   -0.19489384097563775
+  ],
+  [
+   "LINKUSDT",
+   14,
+   -0.1891403572273882
+  ],
+  [
+   "XLMUSDT",
+   12,
+   -0.1723061410758974
+  ],
+  [
+   "BTCUSDT",
+   10,
+   -0.17228232281718167
+  ],
+  [
+   "ONTUSDT",
+   9,
+   -0.17164092791722718
+  ],
+  [
+   "ALGOUSDT",
+   15,
+   -0.16737407160617224
+  ],
+  [
+   "NEOUSDT",
+   8,
+   -0.1627491174002335
+  ],
+  [
+   "IOSTUSDT",
+   6,
+   -0.16164291155277502
+  ],
+  [
+   "ZILUSDT",
+   5,
+   -0.1493626194868854
+  ],
+  [
+   "XTZUSDT",
+   7,
+   -0.14030506477370902
+  ],
+  [
+   "SXPUSDT",
+   10,
+   -0.13086486215165397
+  ]
+ ],
+ "peggiori_dal_lato_venduto": 366,
+ "peggiori_dal_lato_comprato": 138
+}
