@@ -277,3 +277,22 @@ Stime nostre, non misure. Cercate nel registro per autore, titolo e nome prima d
 * 108: la leva non aggiunge: SSO 0,73 e SPXL 0,74 contro 0,73 dello SPY e 0,77 della tendenza senza leva; aperta la V6 (senza leva): 0,26 contro 0,46 nel 2025-2026. Chiusa.
 * 109: c'è qualcosa (V6, titoli già scesi del 50%: t 3,80, nessun anno negativo, probabilità 0,76 di battere lo SPY), ma il controllo a date spostate fa più della V1: conta il titolo debole, non il raggruppamento. La serie della V3 ha giorni impossibili nel 2017 e nel 2026: al revisore. Se il revisore trova un errore nei dati o nel calcolo, l'idea che resta è «corti sui titoli deboli e piccoli», con regole nuove.
 * 110: il debito di margine non batte la tendenza semplice sul 2016-2024 (0,72 la migliore); evita le due grandi discese del 2000 e del 2008 (solo riportato). Chiusa.
+
+## 19 dicembre, pomeriggio: idee del secondo giro dello scout (prove 111-113 con regole; le altre in coda)
+Stime nostre, non misure (guadagno atteso = punti l'anno se riesce × probabilità). Cercate nel registro per autore, titolo e parola prima di scriverle. Il giro ha anche controllato che i dati esistano: **le notizie di Alpaca (API news) non hanno storia** (risponde solo dagli ultimi mesi, 2026; prima è vuoto), quindi ogni idea sulle notizie scritte resta senza dato gratuito.
+
+| Prova | Idea (fonte) | Perché | Guadagno atteso (stima) |
+|---|---|---|---|
+| 111 | «Stocks on the Move»: momento da libro, solo lungo, pendenza × R² a 90 giorni, 20 titoli, peso dal rischio (ATR), si compra solo con SPY sopra la media a 200 giorni (Clenow 2015; Jegadeesh e Titman 1993) | non c'è in registro il portafoglio lungo da libro (la 92 è lungo-corto dosato); sta fuori nei ribassi lunghi; controllo con titoli a caso | circa 0,9 (12-18% l'anno, probabilità 0,06) |
+| 112 | Rimbalzo fra azioni acceso solo con il VIX alto (Nagel 2012 RFS; Brunnermeier e Pedersen 2009) | chi vende per forza nei giorni di paura paga il compenso; la 4, 18, 93, 97 erano sempre accese e perdevano per i costi; guadagna dopo i cali; con margine e chiusura forzata | circa 0,6 (8-15%, probabilità 0,05) |
+| 113 | Volatilità delle obbligazioni (MOVE) e di petrolio e oro (OVX, GVZ) come luce di rischio per lo SPY, anche «tre luci» con la regola della 96 (Brunnermeier e Pedersen 2009; Adrian, Etula e Muir 2014) | dato mai usato (Yahoo dal 2002); la 96-V4 ha solo il 2022 negativo e il MOVE era ai massimi; sta fuori nei ribassi | circa 0,3 (+2-4 punti, probabilità 0,08) |
+
+**In coda senza regole (motivo)**
+* **Corto dei titoli dopo le scadenze del blocco delle quotazioni nuove** (lock-up a 90 e 180 giorni; Field e Hanka 2001 *Journal of Finance*): le quotazioni nuove si prestano male (prova 7, solo 1 candidato su 10 prestabile) e la data di quotazione si ricava solo dalla prima barra dopo il 2016; bassa priorità (probabilità 0,03).
+* **Finestra dei riacquisti delle società** (periodo di silenzio prima dei conti, SPY lungo nelle settimane di finestra aperta; Cziraki, Lyandres e Michaely 2021): è un calendario, famiglia che ha perso in cinque prove (85, 88, 102, 104, 83); si prova solo con il controllo di tutti i calendari a caso come la 102; probabilità 0,03.
+* **Settimana della scadenza delle opzioni mensili sullo SPY** (Ni, Pearson e Poteshman 2005 *JFE*; Stivers e Sun 2013): stesso motivo dei calendari; probabilità 0,02.
+* **Quota di scambi fuori borsa (FINRA, dati settimanali)**: risponde ma i dati arrivano con 2-4 settimane di ritardo e la storia gratuita è corta; non misurata la copertura.
+* **Corto sul mercato nei ribassi con fondi inversi (SH, SDS)** quando lo SPY sta sotto la media: copre la 108 e la 96 (2018, 2020, 2022: i ritorni di fiamma cancellano il guadagno); non scritto, il segnale è lo stesso della 28 e della 108.
+* **Notizie scritte con un modello linguistico**: nessuna storia gratuita (vedi sopra); riaprire se si trova un archivio di titoli datati prima del 2025.
+* **Ricerca automatica di regole (programmazione genetica) su SPY e QQQ con anni nascosti**: idea per l'intelligenza artificiale; molte prove (alza N fortemente), da scrivere solo dopo le 111-113.
+* **Doppio MOVE-VIX con la regola della 96 in paper**: se la 113 passa si misura come aggiunta alla 96-V4 (quota a tre luci), non da sola.
