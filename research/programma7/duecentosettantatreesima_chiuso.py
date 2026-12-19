@@ -86,7 +86,36 @@ def ultimo_giorno_completo(cx):
     return ultimo
 
 
-def calcola(cx, i0_giorno):
+def solo_giorno(cx, P, T, i0_giorno):
+    """Opzione «esteso» (regola della 258 sul periodo chiuso, nota abb7d19): dai giorni da `i0_giorno` in poi, la moneta tenuta senza tutte le 24 chiusure a 1 ora
+    quel giorno si tratta con il solo giorno (rapporti 1 fino alle 23, chiusura = 1 + rendimento del giorno) e non puo' uscire (come la 272). Ritorna il conto."""
+    R0 = np.nan_to_num(cx["R"])
+    giorni, simboli, ore = cx["giorni"], cx["simboli"], cx["ore"]
+    n_tot = n_solo = 0
+    for k in range(len(giorni)):
+        if int(giorni[k]) < i0_giorno:
+            continue
+        nz = P["nz"][k]
+        h = np.arange(int(giorni[k]) * 24, int(giorni[k]) * 24 + 24)
+        for q, j in enumerate(nz):
+            n_tot += 1
+            b = ore(simboli[j])
+            if (not b.empty) and np.isfinite(b["close"].reindex(h).to_numpy(float)).all() and np.isfinite(b["open"].reindex(h[:1]).to_numpy(float)).all():
+                continue
+            n_solo += 1
+            P["C"][k][:23, q] = 1.0
+            P["C"][k][23, q] = 1 + R0[k, j]
+            T[k]["hi"][:, q] = P["C"][k][:, q]
+            T[k]["lo"][:, q] = P["C"][k][:, q]
+            T[k]["senza_candele"][q] = True
+        w = P["w"][k]
+        lungo = w > 0
+        T[k]["fav"] = np.where(lungo[None, :], T[k]["hi"] - 1, 1 - T[k]["lo"])
+        T[k]["adv"] = np.where(lungo[None, :], T[k]["lo"] - 1, 1 - T[k]["hi"])
+    return {"monete_giorno_tenute": n_tot, "monete_giorno_con_solo_il_giorno": n_solo}
+
+
+def calcola(cx, i0_giorno, esteso=False):
     """Le tre serie (G1 com'e', a=3, a=2, senza stop) nel motore della 273; ritorna anche il periodo intero per i controlli."""
     from research.programma6 import cinquantunesima as cu
     P = m7.periodi_G(cx, "G1")
@@ -94,6 +123,7 @@ def calcola(cx, i0_giorno):
     pan = cx["pan"]
     idx = giorni - pan["t0"]
     T = m73.costruisci_tabelle(cx, P)
+    conto_solo = solo_giorno(cx, P, T, i0_giorno) if esteso else None
     D = cu.variazioni(cx["W"]["G1"] * m7.MM, cx["R"])
     costi = m73.Costi(cx)
     sig, vx, fp = m73.livello_dati(pan["close"], pan["quote_volume"], pan["funding"], idx)
@@ -106,6 +136,7 @@ def calcola(cx, i0_giorno):
         else:
             esc = m73.esc_A(T, None, lambda g, a=a, b=b: (a, b), day0, costo)
         out[nome] = m73.simula5(P, T, cx, D, costi, esc)
+    out["_conto_solo_giorno"] = conto_solo
     return P, out
 
 
@@ -115,6 +146,7 @@ def sviluppo() -> int:
     cm = m7.commit()
     cx = m7.contesto()
     P, s = calcola(cx, None)
+    s.pop("_conto_solo_giorno")
     giorni = cx["giorni"]
     ris = {n: float(x["E"][-1] - 1) for n, x in s.items()}
     rg0 = s["G1_com_e"]["E"] / np.concatenate([[1.0], s["G1_com_e"]["E"][:-1]]) - 1
@@ -131,7 +163,7 @@ def sviluppo() -> int:
     return 0 if (all(ok.values()) and ok0) else 1
 
 
-def chiuso() -> int:
+def chiuso(esteso=False) -> int:
     from research.programma6 import asticella as ast
     from research.src import prove, vault
     vault._deve_essere_aperto(PROVA)                      # prima di ogni lettura
@@ -139,13 +171,15 @@ def chiuso() -> int:
     cm = m7.commit()
     cx = contesto_aperto()                                 # fino all'ultimo giorno del pannello; si taglia sotto
     fine_pan = int(cx["giorni"][-1])
-    D = ultimo_giorno_completo(cx)
+    D = fine_pan if esteso else ultimo_giorno_completo(cx)
     if D is None or D < GIORNO_INIZIO_CHIUSO:
         print("nessun giorno completo nel periodo chiuso")
         return 1
     if D < fine_pan:
         cx = contesto_aperto(D)
-    P, s = calcola(cx, GIORNO_INIZIO_CHIUSO)
+    P, s = calcola(cx, GIORNO_INIZIO_CHIUSO, esteso)
+    conto_solo = s.pop("_conto_solo_giorno")
+    suf = "_esteso" if esteso else ""
     giorni = cx["giorni"]
     i0 = int(np.flatnonzero(giorni == GIORNO_INIZIO_CHIUSO)[0])
     mm, rr, EE, wk, lun = {}, {}, {}, {}, {}
@@ -154,21 +188,21 @@ def chiuso() -> int:
         mm[nome], rr[nome], EE[nome], wk[nome], lun[nome] = m8.serie_in_avanti(x, giorni, i0)
     RIS.mkdir(parents=True, exist_ok=True)
     nd = len(giorni) - i0
-    ris = {"ultimo_giorno": D, "ultimo_giorno_data": str(pd.to_datetime(D * 86400, unit="s").date()), "giorni": nd}
+    ris = {"ultimo_giorno": D, "ultimo_giorno_data": str(pd.to_datetime(D * 86400, unit="s").date()), "giorni": nd, "conto_monete_giorno": conto_solo}
     for nome in ("a3_senza_stop", "a2_senza_stop"):
         x = s[nome]
         diff = pd.Series(wk[nome] - wk["G1_com_e"])
         neff = len(diff) * ast.rapporto_robusto(diff.to_numpy(), ast.RITARDI)
         sdv = diff.std(ddof=1)
         tt = float(diff.mean() / (sdv / math.sqrt(neff))) if sdv > 0 else 0.0
-        ris[nome] = {"con_regola": mm[nome], "G1_com_e": mm["G1_com_e"], "prese_al_giorno_sui_giorni_attivi": float(x["n_uscite"] / max(1, int(x["attivo"][i0:].sum()))),
+        ris[nome] = {"con_regola": mm[nome], "G1_com_e": mm["G1_com_e"], "prese_al_giorno_sui_giorni_attivi": float(x["ex_giorno"][i0:].sum() / max(1, int(x["attivo"][i0:].sum()))),
                      "prese_totali": int(x["ex_giorno"][i0:].sum()), "diff_settimane_media": float(diff.mean()), "diff_settimane_t_efficaci": tt, "settimane_efficaci": float(neff),
                      "costo_medio_giorno_punti": float(x["spese_g"][i0:].sum() / nd), "costo_medio_giorno_punti_G1": float(s["G1_com_e"]["spese_g"][i0:].sum() / nd)}
-        prove.registra(ID, f"chiuso_{nome}", {"variante": nome, "periodo": f"{GIORNO_INIZIO_CHIUSO}..{D}", "a_sigma": float(m73.AV[VARIANTI[nome][0]]), "stop": None}, "giornaliera con candele a 1 ora", nd,
+        prove.registra(ID, f"chiuso{suf}_{nome}", {"variante": nome, "periodo": f"{GIORNO_INIZIO_CHIUSO}..{D}", "a_sigma": float(m73.AV[VARIANTI[nome][0]]), "stop": None}, "giornaliera con candele a 1 ora", nd,
                        ris[nome], "aperto una volta", note="periodo chiuso aperto una volta per la prova 273", seme=SEME, commit=cm)
     for nome in s:
-        pd.DataFrame({"giorno": giorni[i0:], "rendimento": rr[nome], "capitale_fine_giorno": EE[nome]}).to_csv(RIS / f"giorni_chiuso_{nome}.csv.gz", index=False)
-    (RIS / "risultati_chiuso.json").write_text(json.dumps(ris, indent=1, default=m7.conv))
+        pd.DataFrame({"giorno": giorni[i0:], "rendimento": rr[nome], "capitale_fine_giorno": EE[nome]}).to_csv(RIS / f"giorni_chiuso{suf}_{nome}.csv.gz", index=False)
+    (RIS / f"risultati_chiuso{suf}.json").write_text(json.dumps(ris, indent=1, default=m7.conv))
     print(f"ultimo giorno {ris['ultimo_giorno_data']} ({nd} giorni) {time.time() - t0:.0f}s")
     for nome in ("a3_senza_stop", "a2_senza_stop"):
         r = ris[nome]
@@ -185,5 +219,7 @@ if __name__ == "__main__":
         sys.exit(sviluppo())
     if modo == "chiuso":
         sys.exit(chiuso())
+    if modo == "esteso":
+        sys.exit(chiuso(True))
     print("uso: sviluppo | chiuso")
     sys.exit(2)
