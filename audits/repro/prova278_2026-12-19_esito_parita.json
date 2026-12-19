@@ -1,0 +1,10 @@
+{
+ "righe": 328,
+ "uguali_s": 328,
+ "uguali_m": 328,
+ "diff_max_s": 1.1102230246251565e-16,
+ "diff_max_m": 8.326672684688674e-17,
+ "sigma_diff_max": 4.440892098500626e-16,
+ "tend_diverse": 0,
+ "esempi": []
+}

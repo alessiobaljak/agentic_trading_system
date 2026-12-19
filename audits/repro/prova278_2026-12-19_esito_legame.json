@@ -1,0 +1,42 @@
+{
+ "file_275": [
+  "giorni_G1_tocco.csv.gz",
+  "giorni_T1_m_tocco.csv.gz",
+  "giorni_T1_s_tocco.csv.gz"
+ ],
+ "file_usati_275": [
+  "giorni_T1_s_tocco.csv.gz",
+  "giorni_G1_tocco.csv.gz"
+ ],
+ "settimane_comuni": 102,
+ "correlazione_F5_G1": 0.45792949608296685,
+ "correlazione_F5_G11": 0.37255771994944853,
+ "correlazione_G1_G11": 0.839015496166873,
+ "F5_su_G1_coefficiente": 0.3739025181143968,
+ "F5_residuo_dopo_G1": {
+  "media_punti": 2.047640415076466,
+  "t_settimane_efficaci": 3.5252346171980045,
+  "settimane": 102,
+  "settimane_efficaci": 98.23939470136642,
+  "nota": "residuo con la media intera di F5 meno b x G1"
+ },
+ "F5_diff": {
+  "media_punti": 2.481868786222231,
+  "t_settimane_efficaci": 3.568871134847564,
+  "settimane": 102,
+  "settimane_efficaci": 86.72190544948825
+ },
+ "G1_diff": {
+  "media_punti": 1.1613411253168164,
+  "t_settimane_efficaci": 1.4388614685784695,
+  "settimane": 102,
+  "settimane_efficaci": 96.56584009535479
+ },
+ "G11_diff": {
+  "media_punti": 1.029127245614791,
+  "t_settimane_efficaci": 1.2226988644826582,
+  "settimane": 102,
+  "settimane_efficaci": 86.32985975016196
+ },
+ "stesso_segno_F5_G1": 0.7254901960784313
+}

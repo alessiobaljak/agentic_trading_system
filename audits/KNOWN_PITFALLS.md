@@ -1,7 +1,7 @@
 # Errori ricorrenti di questo repo (catalogo dell'auditor)
 
 Ogni voce: cosa succede, dove è stato trovato, come cercarlo. La lista cresce e non si accorcia; oltre le 300 righe si
-raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 19 dicembre 2026 (prova 275: aggiunte a 14, 26, 27; voci 8-10 e 25 condensate, nessun errore tolto).
+raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 19 dicembre 2026 (prova 278: aggiunte a 14, 51, 58-60, 66, 72; alcune voci rifasciate su righe più lunghe, nessun errore tolto).
 
 ## Dati
 
@@ -26,30 +26,25 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 19 dicembre
     `eventi_N3B.csv` lo leggono 113, 33, `programma7/terza|nona|ventottesima|ventinovesima|conto_unico`). Cercare un contatore «senza ore» diverso da zero e
     risultati prima del 25 ott 13:14. 21: una tenuta che entra in un mese orario non pubblicato esce «all'ultimo prezzo» (`trentesima.py:112`; TEAM, GPRO,
     PONS a 18-22 giorni invece di 30, PONS +20% → +61%): cercare `giorni` sotto la durata senza uscita di protezione, entrate negli ultimi 45 giorni.
-22. **Contratti su azioni, fondi e TradFi nati dal 2026 e non in `ESCLUSI`** (aggiornato l'ultima volta il 19 ottobre 2026): la ricerca li tiene come monete,
-    il bot no (`bot/portafoglio/f5.py:196-202`, tipo del sottostante). Confermati PAYP («Equity Perpetual») e QNTX («TradFi»); circa 20 sospetti fra gli
-    eventi della 32; quasi tutti i perpetui nati dopo il 22 ottobre (ABBV, PFE, BAC...). Cercare: simboli nuovi del 2026 non in `ESCLUSI`; titoli «Equity
-    Perpetual», «TradFi», «Pre-IPO» negli annunci.
-27. **Pari merito nel rango che svuotano un lato** (G1, 12 nov 2026): quando molte monete hanno lo stesso funding dei 7 giorni (il tasso di base),
-    `rankdata(method="average")` le mette tutte al centro e un lato resta con 5-9 monete; con l'inverso della volatilita' una sola moneta arriva al 43,7% del
-    capitale (BLZ venduta, 5 febbraio 2024; 67 giorni con meno di 10 vendute, 2021 e 2024). Cercare: numero di monete per lato e peso massimo per giorno
-    (`audits/repro/g1_esposizione_2026-11-12.py`). Verificato: il 5 febbraio 2024 63 monete su 100 al funding 0,0021; nel gennaio 2021 la causa e' l'universo
-    piccolo (27 monete: 200 giorni di vita dai dati che partono dal 1° gennaio 2020). 8 dic 2026: al 300% la stessa moneta pesa il 65,6% il lunedì e il 72,7%
-    in settimana; 15 dic (223, neutra al beta): 71,7% e 80,2% (b sopra 1 quando il lato venduto ha il beta basso; 5 monete nel lato). 19 dic (275 T1_s, filtro
-    che toglie monete dai lati, minimo 5): 88,5% (TRX, 2 ott 2024) contro il tetto del bot 90%, 38 giorni sopra il 60%.
-35. **Fine del periodo scritta nelle regole e non nel codice** (prova 55, 12 nov 2026): `CINQUANTACINQUESIMA.md:23` «al 5 ottobre 2026»,
-    `cinquantacinquesima.py:56-61` passa a `te.esame` tutte le settimane del pannello (fino al 12 ottobre): una settimana in piu', +10,5%, Sharpe 1,83 → 1,88.
-    Convenzione del repository: «al <lunedi'>» = ultimo lunedi' (`asticella.periodo`). Cercare: «al <data>» nelle regole e `te.esame(df, ...)` o
-    `numeri_settimana(...)` senza `df.index <= FINE`; per la checklist e' Bloccante.
-36. **Residuo delle parita' del funding** (`CONTROLLO_PARITA.md`, 23 ott): la differenza di somme cumulate o mobili lascia circa 1e-17, che decide l'ordine
-    delle monete con lo stesso funding (circa il 6% per settimana) e non a caso. Corretto solo in `sesta.funding_7` (dalla prova 57); **non** negli
-    ingredienti di M7 (`quattordicesima.py:69,132`: arrotondandoli cambia il 17,6% delle previsioni, C3 −0,02, M7 +0,03) ne' nelle prove fino alla 56. Effetto
-    per strategia molto diverso: F5 −0,09, C3 −0,003. Cercare: `cumsum`, `rolling(...).sum()` del funding usati in un rango senza `np.round(..., 12)`; misura:
-    `audits/repro/prova55_2026-11-12.py m7r`.
-57. **Dati della ricerca ricostruiti dopo il cambio di contenitore** (8 dic 2026, backlog P38): senza le barre orarie del programma 6, 80 monete tenute da F5
-    non hanno candele orarie (454 monete-settimana, 1,9% del peso; nella 174: 0), 573 variazioni a limite a mercato (25). I rifacimenti non tornano al 1e-12
-    (F5 al 300% +6.337% contro +6.298%, stessi stop). Cercare: `rapporti_orari(...)[1]["coppie"]` e il terzo numero di `spese_a_limite` diversi da zero; dirlo
-    accanto a ogni rifacimento.
+22. **Contratti su azioni, fondi e TradFi nati dal 2026 e non in `ESCLUSI`** (aggiornato l'ultima volta il 19 ottobre 2026): la ricerca li tiene come monete, il bot no
+    (`bot/portafoglio/f5.py:196-202`, tipo del sottostante). Confermati PAYP («Equity Perpetual») e QNTX («TradFi»); circa 20 sospetti fra gli eventi della 32; quasi tutti i
+    perpetui nati dopo il 22 ottobre (ABBV, PFE, BAC...). Cercare: simboli nuovi del 2026 non in `ESCLUSI`; titoli «Equity Perpetual», «TradFi», «Pre-IPO» negli annunci.
+27. **Pari merito nel rango che svuotano un lato** (G1, 12 nov 2026): quando molte monete hanno lo stesso funding dei 7 giorni (il tasso di base), `rankdata(method="average")`
+    le mette tutte al centro e un lato resta con 5-9 monete; con l'inverso della volatilita' una sola moneta arriva al 43,7% del capitale (BLZ venduta, 5 febbraio 2024; 67
+    giorni con meno di 10 vendute, 2021 e 2024). Cercare: numero di monete per lato e peso massimo per giorno (`audits/repro/g1_esposizione_2026-11-12.py`). Verificato: il 5
+    febbraio 2024 63 monete su 100 al funding 0,0021; nel gennaio 2021 la causa e' l'universo piccolo (27 monete: 200 giorni di vita dai dati che partono dal 1° gennaio 2020).
+    8 dic 2026: al 300% la stessa moneta pesa il 65,6% il lunedì e il 72,7% in settimana; 15 dic (223, neutra al beta): 71,7% e 80,2% (b sopra 1 quando il lato venduto ha il
+    beta basso; 5 monete nel lato). 19 dic (275 T1_s, filtro che toglie monete dai lati, minimo 5): 88,5% (TRX, 2 ott 2024) contro il tetto del bot 90%, 38 giorni sopra il 60%.
+35. **Fine del periodo scritta nelle regole e non nel codice** (prova 55, 12 nov 2026): `CINQUANTACINQUESIMA.md:23` «al 5 ottobre 2026», `cinquantacinquesima.py:56-61` passa a
+    `te.esame` tutte le settimane del pannello (fino al 12 ottobre): una settimana in piu', +10,5%, Sharpe 1,83 → 1,88. Convenzione del repository: «al <lunedi'>» = ultimo
+    lunedi' (`asticella.periodo`). Cercare: «al <data>» nelle regole e `te.esame(df, ...)` o `numeri_settimana(...)` senza `df.index <= FINE`; per la checklist e' Bloccante.
+36. **Residuo delle parita' del funding** (`CONTROLLO_PARITA.md`, 23 ott): la differenza di somme cumulate o mobili lascia circa 1e-17, che decide l'ordine delle monete con lo
+    stesso funding (circa il 6% per settimana) e non a caso. Corretto solo in `sesta.funding_7` (dalla prova 57); **non** negli ingredienti di M7 (`quattordicesima.py:69,132`:
+    arrotondandoli cambia il 17,6% delle previsioni, C3 −0,02, M7 +0,03) ne' nelle prove fino alla 56. Effetto per strategia molto diverso: F5 −0,09, C3 −0,003. Cercare:
+    `cumsum`, `rolling(...).sum()` del funding usati in un rango senza `np.round(..., 12)`; misura: `audits/repro/prova55_2026-11-12.py m7r`.
+57. **Dati della ricerca ricostruiti dopo il cambio di contenitore** (8 dic 2026, backlog P38): senza le barre orarie del programma 6, 80 monete tenute da F5 non hanno candele
+    orarie (454 monete-settimana, 1,9% del peso; nella 174: 0), 573 variazioni a limite a mercato (25). I rifacimenti non tornano al 1e-12 (F5 al 300% +6.337% contro +6.298%,
+    stessi stop). Cercare: `rapporti_orari(...)[1]["coppie"]` e il terzo numero di `spese_a_limite` diversi da zero; dirlo accanto a ogni rifacimento.
 76. **File dei metrics dell'archivio non in ordine di tempo** (prova 185, 16 dic 2026): nel 2024 l'86% dei file giornalieri dei lunedì non è in ordine
     e nel 45% la prima riga non è delle 00:00 (mediana 01:00, fino alle 22:20); nel 2021-2023 tutti in ordine. `centottantacinquesima._un_giorno` (`:83`)
     prende `iloc[0]` come «valore delle 00:00»: sguardo nel futuro su 1/7 della media del lunedì (là non gonfia: senza il lunedì B +252,2% contro +246,8%).
@@ -65,13 +60,15 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 19 dicembre
 13. **Miscela con una gamba che vale zero prima di cominciare.** `quindicesima.combina` calcola la volatilità delle 26 settimane anche sugli zeri delle
     settimane senza posizioni: la gamba nuova pesa troppo all'inizio (M7 al 52% invece del 33% nel primo trimestre 2022). Cercare: `combina(` con serie a
     `netto == 0` prima della prima posizione.
-14. **Entrata all'istante della decisione.** Le prove settimanali entrano all'apertura delle 00:00 del lunedì, lo stesso istante della chiusura della domenica
-    e del regolamento delle 00:00 usato nel segnale. Controllo: entrata all'01:00 e alle 04:00 con le candele orarie (`esecuzione.ore_di`) e un giorno dopo
-    (`audits/repro/prova28_tempi_2026-11-11.py`). Prova 28: miscela 2,15 → 2,11 (01:00) → 1,89 (un giorno dopo). Anche nelle prove a eventi orari (prova 96,
-    12 nov): entrata all'apertura dell'ora dopo il segnale; con 1-5 minuti di ritardo (minuti dell'archivio giornaliero) +0,61% → +0,57-0,58%, con 15 minuti
-    +0,47%. `audits/repro/prova96_2026-11-12.py entrata`. **Filtri di prezzo su G1** (275, 19 dic: chiusura di ieri contro la media dei 20 giorni): G1 entrando
-    alle 01:00 perde il 6%, il vantaggio della variante il 41% (+0,073 → +0,043 punti al giorno, t 1,77 → 0,99); i primi 5 minuti (il bot decide alle 00:05) ne
-    valgono il 16% (candele da 5 minuti dell'archivio mensile, `prova275_2026-12-19.py orario cinque`). Un segnale dal prezzo dell'ultimo istante va misurato così.
+14. **Entrata all'istante della decisione.** Le prove settimanali entrano all'apertura delle 00:00 del lunedì, lo stesso istante della chiusura della domenica e del regolamento
+    delle 00:00 usato nel segnale. Controllo: entrata all'01:00 e alle 04:00 con le candele orarie (`esecuzione.ore_di`) e un giorno dopo
+    (`audits/repro/prova28_tempi_2026-11-11.py`). Prova 28: miscela 2,15 → 2,11 (01:00) → 1,89 (un giorno dopo). Anche nelle prove a eventi orari (prova 96, 12 nov): entrata
+    all'apertura dell'ora dopo il segnale; con 1-5 minuti di ritardo (minuti dell'archivio giornaliero) +0,61% → +0,57-0,58%, con 15 minuti +0,47%.
+    `audits/repro/prova96_2026-11-12.py entrata`. **Filtri di prezzo su G1** (275, 19 dic: chiusura di ieri contro la media dei 20 giorni): G1 entrando alle 01:00 perde il 6%,
+    il vantaggio della variante il 41% (+0,073 → +0,043 punti al giorno, t 1,77 → 0,99); i primi 5 minuti (il bot decide alle 00:05) ne valgono il 16% (candele da 5 minuti
+    dell'archivio mensile, `prova275_2026-12-19.py orario cinque`). Un segnale dal prezzo dell'ultimo istante va misurato così. **Decisioni settimanali** (278 F5 T1_s, filtro
+    della tendenza al lunedì): entrata alle 01:00 99,6% del vantaggio, primi 5 minuti 0,3% (`prova278_2026-12-19.py orario cinque`); ma la tendenza di un giorno prima (sabato)
+    lo dimezza (t 3,57 → 1,47; `... ritardo`): misurare sempre anche il segnale di un giorno prima, non solo l'entrata ritardata.
 68. **Uscita alla chiusura della barra subito prima di un evento** (dalla revisione delle azioni, prova 17, 12 dic 2026): la chiusura della barra
     prima dell'annuncio è un prezzo di un istante prima; un ordine vero parte prima (là t da 2,84 a 2,63 uscendo 4 minuti prima). Per le
     crypto: uscite all'ultima candela prima di un regolamento del funding, di una quotazione o di una notizia programmata.
@@ -81,14 +78,12 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 19 dicembre
 6. **Funding caricato e mai applicato** (BTCORA, `strategia.py:26` contro `:43-50`): cercare una colonna `funding` letta e non sottratta nel conto. 7. **Scarto
    di prezzo assente** (costo = sola commissione): valori del repo `motore5.SCARTO` (0,01% BTC/ETH/SOL, 0,02% le altre, `motore5.py:47-48`).
 
-15. **Capitale non dichiarato e limiti fissi non simulati nelle prove a portafoglio.** Con il valore minimo dell'ordine
-    (`bot/portafoglio/filtri_conto_vero.json`) la prova 28 a 280 USDT fissi scende da 2,22 a 1,53 (71% delle variazioni saltate); a 1.000 USDT 2,17. La
-    perdita giornaliera del 5% (`hard_limits.DAILY_LOSS_LIMIT`) e il 3% a operazione non sono mai simulati nei portafogli (K2: 3 giorni sotto −5%). Modello:
-    `audits/repro/prova28_conto_vero_2026-11-11.py`.
+15. **Capitale non dichiarato e limiti fissi non simulati nelle prove a portafoglio.** Con il valore minimo dell'ordine (`bot/portafoglio/filtri_conto_vero.json`) la prova 28 a
+    280 USDT fissi scende da 2,22 a 1,53 (71% delle variazioni saltate); a 1.000 USDT 2,17. La perdita giornaliera del 5% (`hard_limits.DAILY_LOSS_LIMIT`) e il 3% a operazione
+    non sono mai simulati nei portafogli (K2: 3 giorni sotto −5%). Modello: `audits/repro/prova28_conto_vero_2026-11-11.py`.
 
-23. **Perdite oltre il 100% nei numeri «senza l'uscita» delle vendite allo scoperto a leva 1**: manca la liquidazione (prova 113: 30 eventi su 632 sotto
-    −100%, il peggiore −246%; la differenza «senza uscita» scende da +13,6 a +9,4 punti fermando la perdita a −100%). Cercare: `r_senza < -1` e numeri «per
-    capire» citati a sostegno del perché.
+23. **Perdite oltre il 100% nei numeri «senza l'uscita» delle vendite allo scoperto a leva 1**: manca la liquidazione (prova 113: 30 eventi su 632 sotto −100%, il peggiore
+    −246%; la differenza «senza uscita» scende da +13,6 a +9,4 punti fermando la perdita a −100%). Cercare: `r_senza < -1` e numeri «per capire» citati a sostegno del perché.
 
 26. **Ordine limite della ricerca contro quello del conto vero** (G1, 12 nov 2026): la ricerca paga lo 0,02% su ogni limite il cui prezzo passa l'apertura delle
     00:00 (95-98%; `cinquantaseiesima.py:30` `l < o`); il bot manda `LIMIT GTC` al mark verso le 00:05 (`demo_binance.py:1332`), eseguito subito da mercato se il mark
@@ -99,20 +94,18 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 19 dicembre
     miscela 2,163/2,146/2,081/2,016, esame 0,839/0,831/0,803/0,768, guadagno su F5 +0,13/+0,11/+0,05/−0,02. **Varianti che cambiano il giro** (275 T1_s, giro 2,5
     volte G1): vantaggio a settimana su G1 +0,73/+0,65/+0,52/+0,35/+0,10 punti (tocco/27%/mercato/0,05%/0,10%), esame 0,861/0,806/0,707/0,247: confrontarle con G1
     sempre con lo stesso modello e con tutti e cinque (`prova275_2026-12-19.py costi esame`). Demo 9-14 dic: 0,0283% (38% da mercato), paper di G1 2,2 volte il modello.
-28. **Conto a capitale fisso con i minimi: non neutrale e rumoroso** (prova 148): gli ordini saltati fanno derivare l'esposizione netta fra −20% e +25% (fino
-    a +47%); la differenza con G1 e' rumore (+30 punti nel 2021, −15 nel 2025), il capitale non e' monotono (250 USDT 1,83, 225 USDT 1,89). Leggere ogni «x%
-    di G1» con ±0,1 di Sharpe.
+28. **Conto a capitale fisso con i minimi: non neutrale e rumoroso** (prova 148): gli ordini saltati fanno derivare l'esposizione netta fra −20% e +25% (fino a +47%); la
+    differenza con G1 e' rumore (+30 punti nel 2021, −15 nel 2025), il capitale non e' monotono (250 USDT 1,83, 225 USDT 1,89). Leggere ogni «x% di G1» con ±0,1 di Sharpe.
 33. **Strategia sugli eventi macro dentro la finestra vietata dai limiti fissi** (prova 96, 12 nov 2026): `hard_limits.py:29` `MACRO_FLAT_HOURS` = 2 ore fuori
     dal mercato prima e dopo un evento macro; la prova entra un'ora dopo il comunicato della Fed e il guadagno sta in quell'ora (alla prima ora permessa p da
     0,02 a 0,18). Cercare: prove su riunioni, dati macro, comunicati con entrata entro 2 ore dall'evento; rifarle con l'entrata dopo la finestra.
 
-40. **Margine della gamba venduta contato senza le perdite chiuse** (prova 157, 15 nov 2026): `novantacinquesima.py:64-76` confronta la sola perdita aperta
-    della quantita' rimasta (`L = Q * (P - Pe)`) con la riserva accresciuta delle vendite (`Rc += e`) e dimentica la perdita chiusa `q * (P - Pe)` della parte
-    ridotta; scatta a margine zero, senza mantenimento, una volta al giorno. Il margine vero va sotto zero (BTC 335 aperture, −22% del nozionale), la leva
-    supera 5 per 987 giorni, 9 liquidazioni nella giornata; il conto pubblicato guadagna di piu' (10,5% contro 7,3% con un margine possibile) perche' tiene
-    fino a 2,3 volte il nozionale. Cercare: `riserva`, `Rc`, `margine` in ogni prova coperta (pronti contro perpetuo, trimestrali come la 159) o a leva;
-    rifare con il portafoglio dei future a patrimonio (`audits/repro/prova157_2026-11-15.py margine`, convalida a 1e-16; esempio minimo `esempio`). Il pronti
-    nel portafoglio a pronti non fa da margine.
+40. **Margine della gamba venduta contato senza le perdite chiuse** (prova 157, 15 nov 2026): `novantacinquesima.py:64-76` confronta la sola perdita aperta della quantita'
+    rimasta (`L = Q * (P - Pe)`) con la riserva accresciuta delle vendite (`Rc += e`) e dimentica la perdita chiusa `q * (P - Pe)` della parte ridotta; scatta a margine zero,
+    senza mantenimento, una volta al giorno. Il margine vero va sotto zero (BTC 335 aperture, −22% del nozionale), la leva supera 5 per 987 giorni, 9 liquidazioni nella
+    giornata; il conto pubblicato guadagna di piu' (10,5% contro 7,3% con un margine possibile) perche' tiene fino a 2,3 volte il nozionale. Cercare: `riserva`, `Rc`, `margine`
+    in ogni prova coperta (pronti contro perpetuo, trimestrali come la 159) o a leva; rifare con il portafoglio dei future a patrimonio (`audits/repro/prova157_2026-11-15.py
+    margine`, convalida a 1e-16; esempio minimo `esempio`). Il pronti nel portafoglio a pronti non fa da margine.
 41. **Massimo del giorno del prezzo scambiato al posto del mark** (prova 157): le liquidazioni le decide il prezzo mark; il massimo del pannello ha picchi che
     il mark non ha (BTC +36,2% sull'apertura il 26 luglio 2021). L'archivio del mark orario (`data/futures/um/monthly/markPriceKlines/<S>/1h/`) manca di 216
     ore su BTC (fra cui 24-27 luglio 2021) e 72 su ETH: riempire col prezzo scambiato orario (piu' severo) e dirlo. Scarico in cartella temporanea:
@@ -152,13 +145,15 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 19 dicembre
 56. **Demo a un capitale diverso da quello del conto vero** (G1: demo 1.000, conto vero 250 USDT): scostamento dal portafoglio voluto 10% contro 45%, scarto
     dalla ricerca doppio o triplo: il demo non misura la configurazione da promuovere. Controllo: il simulatore a 1.000 dall'8 nov rifà gli ordini «sotto
     il minimo» del demo (34/31, 52/48; `ops/results/*stato*.md`, «ultima decisione»; `... avanti`).
-58-60. **Lo stop del conto** (F5 al 300%, 8 dic 2026). 58 **sul filo**: scatta per scarti dello 0,03% (livello 0,9455, minimo 0,9453); due simulatori quasi
-    uguali mettono il secondo stop all'8 gen o al 26 feb 2024; leva ±10/20% 0/2/3/3/5 stop: leggere «N stop» come ±2. 223: «0 stop» di N3 a 1,4% dal livello al
-    minuto (7 gen 2021); a −31,5% 1 stop e +1.770% invece di +2.958%; a −28% e −42% R batte N3: dare la tabella ±10/20% al minuto (`prova223_2026-12-15.py soglie`).
-    59 **ore contro minuto**: il caso peggiore dell'ora esagera (9 stop contro 3); misura giusta col mark da 1 minuto (`data/futures/um/daily/markPriceKlines/<S>/1m/`,
-    dove manca il prezzo scambiato; `... minuti2`) nelle settimane dove il caso peggiore passa il livello. 60 **ripartenza**: 174 il primo lunedì ≥ stop + 3 giorni, il
-    bot (8 dic) col «riparti» (`demo_binance.py:295-309`; senza, +3,8% in 5,75 anni); dal 12 dic il lunedì dopo (`duecentoventitreesima.lun_12dic`). Cercare `attesa`,
-    `fuori_fino`, `lun_ok(`; dare «lunedì dopo», «28 giorni», «mai». 239: miscela F5 + G11 al 300% −37,6% contro lo stop a −35% (serie senza stop).
+58-60. **Lo stop del conto** (F5 al 300%, 8 dic 2026). 58 **sul filo**: scatta per scarti dello 0,03% (livello 0,9455, minimo 0,9453); due simulatori quasi uguali mettono il
+    secondo stop all'8 gen o al 26 feb 2024; leva ±10/20% 0/2/3/3/5 stop: leggere «N stop» come ±2. 223: «0 stop» di N3 a 1,4% dal livello al minuto (7 gen 2021); a −31,5% 1
+    stop e +1.770% invece di +2.958%; a −28% e −42% R batte N3: dare la tabella ±10/20% al minuto (`prova223_2026-12-15.py soglie`). 59 **ore contro minuto**: il caso peggiore
+    dell'ora esagera (9 stop contro 3); misura giusta col mark da 1 minuto (`data/futures/um/daily/markPriceKlines/<S>/1m/`, dove manca il prezzo scambiato; `... minuti2`)
+    nelle settimane dove il caso peggiore passa il livello. 60 **ripartenza**: 174 il primo lunedì ≥ stop + 3 giorni, il bot (8 dic) col «riparti» (`demo_binance.py:295-309`;
+    senza, +3,8% in 5,75 anni); dal 12 dic il lunedì dopo (`duecentoventitreesima.lun_12dic`). Cercare `attesa`, `fuori_fino`, `lun_ok(`; dare «lunedì dopo», «28 giorni»,
+    «mai». 239: miscela F5 + G11 al 300% −37,6% contro lo stop a −35% (serie senza stop). 278 (F5 T1_s nel periodo chiuso): 0 stop all'ora, 1 al minuto col mark (2 set 2026
+    21:45, −3,7% dalla soglia; il conto vero controlla ogni minuto, `demo_binance.py:111`): chiuso +3.414% → circa +2.438% (stima); il limite prudente orario passa la soglia in
+    6 settimane, il minuto in 1, altre 2 a 1,2-1,6% (`prova278_2026-12-19.py stop minuti impatto`).
 61. **Miscela «promettente» per l'esposizione al mercato, non per il segnale** (prova 204, 12 dic 2026): F5 ha correlazione −0,15 con Bitcoin, quindi qualunque
     parte comprata accanto alza lo Sharpe: 80% F5 + 20% Bitcoin sempre comprato 2,27 (+72,5% l'anno) contro 80% F5 + 20% tendenza 2,24 (+67,1%); tendenza sopra F5 e
     sopra le stesse monete sempre comprate +6% l'anno, t 0,69; differenza con F5 sotto 0,10 nel 42% dei ricampionamenti. Cercare miscele di F5 o G1 con una gamba
@@ -186,21 +181,24 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 19 dicembre
 78. **Lettura di una regola chiusa dopo aver visto il conteggio del cancello** (185: alla lettera 2,82 anni e «si ferma»; in quote 3,07 anni, chiusura 41
     secondi dopo la riga del registro): non gonfia i rendimenti, ma decide se la prova esiste. Rifare dal lunedì della lettura alla lettera (185: dal 7
     marzo 2022 B +228,9% contro F5 +201,1%, esame 0,617). Cercare «Chiuso prima del calcolo» dopo la riga `cancello` in `research/trials/`.
-66. **Idea già provata presentata come «famiglia nuova» e periodo chiuso già visto per quell'idea** (prova 211): le regole riaprono «l'idea 40, chiusa senza
-    dati», ma 157 e 161 (stessa idea, correlazione 0,97-0,99) hanno risultati fino al 2026; l'esame la mette nella loro famiglia. Cercare: «famiglia nuova»
-    e «riapre l'idea» nelle regole contro le famiglie dell'esame (`gruppo` in `esame.json`); per il periodo chiuso, prove della stessa famiglia prima della 184.
+66. **Idea già provata presentata come «famiglia nuova» e periodo chiuso già visto per quell'idea** (prova 211): le regole riaprono «l'idea 40, chiusa senza dati», ma 157 e 161
+    (stessa idea, correlazione 0,97-0,99) hanno risultati fino al 2026; l'esame la mette nella loro famiglia. Cercare: «famiglia nuova» e «riapre l'idea» nelle regole contro le
+    famiglie dell'esame (`gruppo` in `esame.json`); per il periodo chiuso, prove della stessa famiglia prima della 184. 278 (F5 T1_s): la gemella su G1 (275) aperta e letta 8
+    minuti prima delle regole della stessa idea su F5: misura con la correlazione delle differenze settimanali nel chiuso (0,46) e il t residuo tolta la gemella (3,53;
+    `prova278_2026-12-19.py legame`).
 63. **Settimana come somma dei giorni** (prova 184, `centottantaquattresima.py:149` `groupby(lun).sum()`): +38,3% contro +45,3% composto in 208 settimane; e
     il «+62,2%» del rapporto, sul conto giornaliero dal 1° gennaio, contiene 3 giorni fuori dalle settimane (+12%). Cercare: `.sum()` di rendimenti
     giornalieri composti per fare la settimana; numeri del rapporto e della serie su giorni diversi. Anche «57 G1» (`prima.py:46`; nella 224 nessun effetto, 1,986 contro 1,992).
 67. **Uno scostamento di prezzo usato come «costo misurato»** (dalla revisione delle azioni, prova 13, 12 dic 2026; appunti in
     `stock/revisioni/proposta_memoria_revisore_2026-12-12.diff`): la differenza fra il prezzo d'esecuzione e una barra vicina non è un costo e
     può far sparire le commissioni vere. Chiedere sempre la sensibilità a costi più alti (là: Sharpe da 1,17 a −0,17 con 2 punti base per lato).
-72. **Scelta fra molte candidate con criteri che passa anche la versione banale** (224 per G1, 15 dic 2026): G1 + 20% Bitcoin con lo stesso interruttore della
-    207 A (quota della 205 B) passa tutti e cinque i criteri (1,961; 207 A 1,992); l'8% di 200 scelte a caso con la stessa banda e lo stesso interruttore passa tutto.
-    Il criterio delle **settimane della compagna mescolate** misura solo la correlazione con la base: con correlazione negativa passa (224), con una compagna correlata
-    positivamente manca per costruzione (239: 0,74 → −0,006 mescolata, il «caso» guadagna +0,83 di sola diversificazione; manca anche F5 spostata di 26 settimane).
-    Al suo posto il ricampionamento a blocchi accoppiato del guadagno (239: ≤ 0 nel 25-30%). Cercare scelte di compagne o miscele; rifarle con la banale con lo
-    stesso filtro e con scelte a caso (`prova207a_2026-12-15.py banale caso_scelta`; `prova239_2026-12-17.py caso`).
+72. **Scelta fra molte candidate con criteri che passa anche la versione banale** (224 per G1, 15 dic 2026): G1 + 20% Bitcoin con lo stesso interruttore della 207 A (quota
+    della 205 B) passa tutti e cinque i criteri (1,961; 207 A 1,992); l'8% di 200 scelte a caso con la stessa banda e lo stesso interruttore passa tutto. Il criterio delle
+    **settimane della compagna mescolate** misura solo la correlazione con la base: con correlazione negativa passa (224), con una compagna correlata positivamente manca per
+    costruzione (239: 0,74 → −0,006 mescolata, il «caso» guadagna +0,83 di sola diversificazione; manca anche F5 spostata di 26 settimane). Al suo posto il ricampionamento a
+    blocchi accoppiato del guadagno (239: ≤ 0 nel 25-30%). Cercare scelte di compagne o miscele; rifarle con la banale con lo stesso filtro e con scelte a caso
+    (`prova207a_2026-12-15.py banale caso_scelta`; `prova239_2026-12-17.py caso`). Esempio che la passa (278 F5 T1_s): togliendo a caso lo stesso numero di monete per lato, 40
+    estrazioni, chiuso in mediana +131% (massimo +567%) contro +3.414%; filtro rovesciato +144% (`prova278_2026-12-19.py caso`).
 73. **Conferma con un criterio che la candidata non passa nemmeno sullo sviluppo** (224 per 207 A: «composto almeno pari a G1», sviluppo +560% contro +636%):
     un «no» non distingue, un «sì» misura il mercato. Cercare criteri del periodo chiuso diversi da quelli della scelta e calcolarli sullo sviluppo prima.
     Anche **criterio che passa la base da sola** (185 B: «netto positivo e Sharpe ≥ metà», correlazione 0,96 con F5, F5 nel 2025-2026 già nota positiva).
@@ -291,10 +289,11 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 19 dicembre
 50. **La V simmetrica toglie da V la famiglia della candidata** (esame dal 27 nov 2026; prova 168): la famiglia di G1 (46 serie, t sopra +3) esce da V e la
     candidata si abbassa la soglia: 168 B 0,852 → 0,822 con la famiglia in V, A 0,842 → 0,810, G1 0,765 → 0,724. Riportare sempre i due numeri:
     `audits/repro/prova168_2026-11-27.py esame` (`esame_con(..., famiglia_in_v=True)`).
-51. **Esito dell'esame che cambia nell'intorno anche con lo Sharpe stabile** (prova 168): con ±10% e ±20% dei parametri Sharpe di B fra 1,91 e 2,22 (nessun
-    picco isolato), probabilità fra 0,72 e 0,89, 5 vicini su 24 sotto 0,80 (anche l'universo a 90 monete, −10%). Per un esito a pochi centesimi dalla soglia
-    rifare la probabilità nell'intorno con V e N fermi (`... sensi`). 12 dic 2026 (204): una condizione con due vincoli opposti (Sharpe almeno +0,10 e
-    guadagno almeno l'80% di F5) passa solo con il peso di F5 fra 0,78 e 0,88: ±10% e ±20% del peso danno «no» con lo Sharpe quasi fermo (2,13-2,25).
-    Riportare la tabella dei pesi (`prova204_... sensi`). 15 dic (207 A con G1): media di Bitcoin ±10/20% → tutte fuori dalla scelta (a 110: 4 settimane).
+51. **Esito dell'esame che cambia nell'intorno anche con lo Sharpe stabile** (prova 168): con ±10% e ±20% dei parametri Sharpe di B fra 1,91 e 2,22 (nessun picco isolato),
+    probabilità fra 0,72 e 0,89, 5 vicini su 24 sotto 0,80 (anche l'universo a 90 monete, −10%). Per un esito a pochi centesimi dalla soglia rifare la probabilità nell'intorno
+    con V e N fermi (`... sensi`). 12 dic 2026 (204): una condizione con due vincoli opposti (Sharpe almeno +0,10 e guadagno almeno l'80% di F5) passa solo con il peso di F5
+    fra 0,78 e 0,88: ±10% e ±20% del peso danno «no» con lo Sharpe quasi fermo (2,13-2,25). Riportare la tabella dei pesi (`prova204_... sensi`). 15 dic (207 A con G1): media
+    di Bitcoin ±10/20% → tutte fuori dalla scelta (a 110: 4 settimane). 19 dic (278 F5 T1_s, periodo chiuso): finestra 16/18/20/22/24 → +460/+1.057/+3.414/+2.004/+1.816%: il
+    valore scelto in cima all'intorno anche senza essere scelto su quei dati; dare l'intorno accanto al numero del periodo chiuso (`prova278_... sensi`).
 52. **Limite prudente ora per ora per il rischio nel giorno** (metodo, prova 168): lunghi al minimo e corti al massimo della stessa ora (B −47,5% il 10 ott 2025
     alle 21:00) sta fra il giornaliero (−62,6%) e le chiusure orarie (−0,6%); serve per lo stop, non decide la liquidazione (lorda 2: circa −95%; `... ore_rischio`; il mark al minuto da misurare).

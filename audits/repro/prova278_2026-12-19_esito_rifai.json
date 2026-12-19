@@ -1,0 +1,256 @@
+{
+ "ultimo_giorno": "2026-12-13",
+ "ultimo_giorno_prova": "2026-12-13",
+ "giorni_chiuso": 714,
+ "confronti": {
+  "G11_base_tocco": {
+   "mio_composto": 3.1124817602490324,
+   "prova_composto": 3.1124817602490324,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "G11_T1_s_tocco": {
+   "mio_composto": 7.085946338973516,
+   "prova_composto": 7.085946338973516,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "G11_T1_m_tocco": {
+   "mio_composto": 3.9707619636961837,
+   "prova_composto": 3.9707619636961837,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "F5_base_tocco": {
+   "mio_composto": 2.427647281449627,
+   "prova_composto": 2.427647281449627,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "F5_T1_s_tocco": {
+   "mio_composto": 34.141020481038225,
+   "prova_composto": 34.141020481038225,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "F5_T1_m_tocco": {
+   "mio_composto": 5.702893398666492,
+   "prova_composto": 5.702893398666492,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "F5_T2_e_tocco": {
+   "mio_composto": 2.636019652149316,
+   "prova_composto": 2.636019652149316,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "G11_base_misto27": {
+   "mio_composto": 2.9785335597202702,
+   "prova_composto": 2.9785335597202702,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "G11_T1_s_misto27": {
+   "mio_composto": 6.675102816212402,
+   "prova_composto": 6.675102816212402,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "G11_T1_m_misto27": {
+   "mio_composto": 3.798579841255184,
+   "prova_composto": 3.798579841255184,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "F5_base_misto27": {
+   "mio_composto": 2.400371088142911,
+   "prova_composto": 2.400371088142911,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "F5_T1_s_misto27": {
+   "mio_composto": 33.95427938201352,
+   "prova_composto": 33.95427938201352,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "F5_T1_m_misto27": {
+   "mio_composto": 5.655343062921845,
+   "prova_composto": 5.655343062921845,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "F5_T2_e_misto27": {
+   "mio_composto": 2.619888185321701,
+   "prova_composto": 2.619888185321701,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "G11_base_mercato": {
+   "mio_composto": 2.6368852564870693,
+   "prova_composto": 2.6368852564870693,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "G11_T1_s_mercato": {
+   "mio_composto": 5.618278260159286,
+   "prova_composto": 5.618278260159286,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "G11_T1_m_mercato": {
+   "mio_composto": 3.360298061652311,
+   "prova_composto": 3.360298061652311,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "F5_base_mercato": {
+   "mio_composto": 2.327197636521212,
+   "prova_composto": 2.327197636521212,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "F5_T1_s_mercato": {
+   "mio_composto": 33.39137118863855,
+   "prova_composto": 33.39137118863855,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "F5_T1_m_mercato": {
+   "mio_composto": 5.526359085108096,
+   "prova_composto": 5.526359085108096,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "F5_T2_e_mercato": {
+   "mio_composto": 2.797999839550737,
+   "prova_composto": 2.797999839550737,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "G11_base_orario_00": {
+   "mio_composto": 2.6368852564870724,
+   "prova_composto": 2.6368852564870724,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "G11_T1_s_orario_00": {
+   "mio_composto": 5.675818226790787,
+   "prova_composto": 5.675818226790787,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "G11_T1_m_orario_00": {
+   "mio_composto": 3.3602980616523164,
+   "prova_composto": 3.3602980616523164,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "G11_base_orario_01": {
+   "mio_composto": 2.5965359297226263,
+   "prova_composto": 2.5965359297226263,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "G11_T1_s_orario_01": {
+   "mio_composto": 4.070375028110442,
+   "prova_composto": 4.070375028110442,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  },
+  "G11_T1_m_orario_01": {
+   "mio_composto": 3.0880169010685217,
+   "prova_composto": 3.0880169010685217,
+   "rendimento_composto": 0.0,
+   "sharpe_365": 0.0,
+   "perdite_somma": 0.0,
+   "serie_salvata_max": 2.220446049250313e-16
+  }
+ },
+ "differenza_peggiore": 2.220446049250313e-16,
+ "sviluppo_contro_file_della_prova_max": {
+  "G11_base": 2.220446049250313e-16,
+  "F5_base": 4.440892098500626e-16,
+  "G11_T1_s": 2.220446049250313e-16,
+  "G11_T1_m": 2.220446049250313e-16,
+  "F5_T1_s": 5.551115123125783e-16,
+  "F5_T1_m": 4.440892098500626e-16,
+  "F5_T2_e": 4.440892098500626e-16
+ },
+ "registro_righe": 27,
+ "registro_differenza_max": 0.0,
+ "registro_confrontate": 27,
+ "F5_T1_s_stat_ore": {
+  "coppie": 300,
+  "totale": 11329,
+  "peso_senza": 13.063892306364957,
+  "peso_tot": 620.0,
+  "ore_mancanti_dentro": 2455,
+  "quota_peso_senza_candele": 0.021070794042524123,
+  "differenza_chiusura_ora167_e_R_media": 0.00029106569011259843,
+  "differenza_chiusura_ora167_e_R_massima": 0.16346421107113995
+ },
+ "F5_base_stat_ore": {
+  "coppie": 479,
+  "totale": 15690,
+  "peso_senza": 12.127312385004933,
+  "peso_tot": 620.0000000000001,
+  "ore_mancanti_dentro": 2476,
+  "quota_peso_senza_candele": 0.019560181266136983,
+  "differenza_chiusura_ora167_e_R_media": 0.0002577563622866109,
+  "differenza_chiusura_ora167_e_R_massima": 0.16346421107113995
+ }
+}

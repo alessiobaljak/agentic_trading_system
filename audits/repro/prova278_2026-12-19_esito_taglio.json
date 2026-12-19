@@ -1,0 +1,98 @@
+{
+ "2021-03-01": {
+  "universo_uguale": true,
+  "pesi_uguali": {
+   "base": true,
+   "T1_s": true,
+   "T1_m": true,
+   "T2_e": true
+  },
+  "tendenza_T1_uguale": true,
+  "monete_con_peso_T1_s": 25,
+  "il_lunedi_dopo_cambia": true
+ },
+ "2022-06-13": {
+  "universo_uguale": true,
+  "pesi_uguali": {
+   "base": true,
+   "T1_s": true,
+   "T1_m": true,
+   "T2_e": true
+  },
+  "tendenza_T1_uguale": true,
+  "monete_con_peso_T1_s": 51,
+  "il_lunedi_dopo_cambia": true
+ },
+ "2024-03-04": {
+  "universo_uguale": true,
+  "pesi_uguali": {
+   "base": true,
+   "T1_s": true,
+   "T1_m": true,
+   "T2_e": true
+  },
+  "tendenza_T1_uguale": true,
+  "monete_con_peso_T1_s": 27,
+  "il_lunedi_dopo_cambia": true
+ },
+ "2025-01-06": {
+  "universo_uguale": true,
+  "pesi_uguali": {
+   "base": true,
+   "T1_s": true,
+   "T1_m": true,
+   "T2_e": true
+  },
+  "tendenza_T1_uguale": true,
+  "monete_con_peso_T1_s": 31,
+  "il_lunedi_dopo_cambia": true
+ },
+ "2025-04-07": {
+  "universo_uguale": true,
+  "pesi_uguali": {
+   "base": true,
+   "T1_s": true,
+   "T1_m": true,
+   "T2_e": true
+  },
+  "tendenza_T1_uguale": true,
+  "monete_con_peso_T1_s": 57,
+  "il_lunedi_dopo_cambia": true
+ },
+ "2025-10-13": {
+  "universo_uguale": true,
+  "pesi_uguali": {
+   "base": true,
+   "T1_s": true,
+   "T1_m": true,
+   "T2_e": true
+  },
+  "tendenza_T1_uguale": true,
+  "monete_con_peso_T1_s": 52,
+  "il_lunedi_dopo_cambia": true
+ },
+ "2026-06-01": {
+  "universo_uguale": true,
+  "pesi_uguali": {
+   "base": true,
+   "T1_s": true,
+   "T1_m": true,
+   "T2_e": true
+  },
+  "tendenza_T1_uguale": true,
+  "monete_con_peso_T1_s": 22,
+  "il_lunedi_dopo_cambia": true
+ },
+ "2026-11-30": {
+  "universo_uguale": true,
+  "pesi_uguali": {
+   "base": true,
+   "T1_s": true,
+   "T1_m": true,
+   "T2_e": true
+  },
+  "tendenza_T1_uguale": true,
+  "monete_con_peso_T1_s": 43,
+  "il_lunedi_dopo_cambia": true
+ }
+}

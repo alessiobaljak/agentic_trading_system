@@ -1,0 +1,20 @@
+{
+ "mesi_moneta_scelti": 934,
+ "scaricati_ora": 934,
+ "copertura_della_differenza_dei_pesi_chiuso": 0.8500552467046955,
+ "prezzo_00_00_a_00_05": {
+  "media_settimana_punti": 0.005495855911219984,
+  "t": 0.22319010763424255
+ },
+ "prezzo_00_05_a_01_00": {
+  "media_settimana_punti": 0.05923878539660111,
+  "t": 1.0894572993474778
+ },
+ "prezzo_settimana_stesse_coppie": {
+  "media_settimana_punti": 1.7139763285439222,
+  "t": 2.783283074755845
+ },
+ "quota_della_settimana_nei_primi_5_minuti": 0.00320649464038333,
+ "quota_nella_prima_ora": 0.037768690401235164,
+ "nota": "solo il prezzo, pesi della differenza T1_s - F5 al 300%, senza spese e senza composizione; lunedi'-moneta con le tre aperture"
+}
