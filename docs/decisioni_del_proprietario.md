@@ -457,3 +457,7 @@ suo ok; le chiavi mai in chat né nel repository).
 ## 19 dicembre 2026: G1 su Bybit sul periodo chiuso
 Alla domanda «Provo G1 su Bybit sul 2025-2026, quando Bybit ha 100 monete, come eccezione?»: «Prova G1 Bybit 2025-26». Il periodo chiuso si apre una volta
 per la prova 270 (`research/programma7/DUECENTOSETTANTESIMA.md`); i numeri al proprietario prima di ogni decisione.
+
+## 19 dicembre 2026: la presa a 3 volte la volatilità sul periodo chiuso
+Alla domanda «Provo la presa a 3 volte la volatilità, senza stop, sul 2025-2026 come eccezione?»: «Prova sul 2025-2026». Il periodo chiuso si apre una volta
+per la prova 273 (`research/programma7/DUECENTOSETTANTATREESIMA.md`); i numeri al proprietario prima di ogni decisione.

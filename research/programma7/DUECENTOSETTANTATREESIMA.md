@@ -43,3 +43,13 @@ Solo lo sviluppo (`research/VAULT.md`). Una regola che passa va dal revisore; po
 ## Cosa si consegna
 `research/programma7/duecentosettantatreesima.py`, `RISULTATI_DUECENTOSETTANTATREESIMA.md`, `risultati_duecentosettantatreesima/` con
 `giorni_avanti_<variante>.csv.gz` (colonne della 257), la mappa di A e la tabella della previsione di B; registro delle varianti. A schermo al massimo 20 righe.
+
+## Il periodo chiuso, aperto per decisione del proprietario (19 dicembre 2026, prima di aprirlo)
+Dopo i risultati, alla domanda «Provo la presa a 3 volte la volatilità, senza stop, sul 2025-2026 come eccezione?»: «Prova sul 2025-2026». Il periodo chiuso
+si apre **una volta sola** per la prova 273, per sua scelta. Cosa si calcola, scritto prima: la regola A con **a = 3 e nessuno stop** (presa di guadagno a 3
+volte σ della moneta, σ dei 30 giorni prima, dal prezzo delle 00:00), con il codice di sopra senza cambiare niente, G1 al 300% nel motore orario della 257
+con lo stop del conto vero, dal 30 dicembre 2024 all'ultimo giorno con le candele a 1 ora di tutte le monete del motore; contro G1 com'è sugli stessi giorni
+nello stesso motore. Solo da mostrare, accanto: a = 2 e nessuno stop (la vicina della griglia). Per ognuna: guadagno l'anno e composto, Sharpe, discesa più
+grande (alle chiusure orarie), 2025 e 2026 separati, prese scattate al giorno, differenza settimana per settimana (media e t con le settimane efficaci).
+Nessuna decisione: i numeri al proprietario prima di ogni passo. Il programma `duecentosettantatreesima_chiuso.py` si controlla prima dell'apertura (sullo
+sviluppo deve ridare ×52,4 per a = 3 e ×11,8 per a = 2) e legge il pannello e le ore del 2025-2026 solo dopo che l'apertura è scritta.
