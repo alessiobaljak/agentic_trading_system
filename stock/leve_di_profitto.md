@@ -272,3 +272,8 @@ Stime nostre, non misure. Cercate nel registro per autore, titolo e nome prima d
 * **Offerte di azioni nuove** (moduli 424B5 e S-3, Loughran e Ritter 1995): la parte del prezzo si perde prima di poter vendere; i simboli delle società uscite non si ricavano dai documenti (lezione delle prove 70 e 77): prima misurare la copertura.
 * **SPAC sotto il valore del fondo fiduciario**: nessun elenco affidabile e i titoli liquidati mancano (sopravvivenza); a pagamento.
 * **NAAIM** (esposizione dei gestori, settimanale dal 2006): la pagina risponde ma il file non è stato trovato; **AAII** risponde 403; **CNN Fear & Greed** risponde 418. Da riprovare più avanti.
+
+**Esiti del 19 dicembre (dopo il calcolo)**
+* 108: la leva non aggiunge: SSO 0,73 e SPXL 0,74 contro 0,73 dello SPY e 0,77 della tendenza senza leva; aperta la V6 (senza leva): 0,26 contro 0,46 nel 2025-2026. Chiusa.
+* 109: c'è qualcosa (V6, titoli già scesi del 50%: t 3,80, nessun anno negativo, probabilità 0,76 di battere lo SPY), ma il controllo a date spostate fa più della V1: conta il titolo debole, non il raggruppamento. La serie della V3 ha giorni impossibili nel 2017 e nel 2026: al revisore. Se il revisore trova un errore nei dati o nel calcolo, l'idea che resta è «corti sui titoli deboli e piccoli», con regole nuove.
+* 110: il debito di margine non batte la tendenza semplice sul 2016-2024 (0,72 la migliore); evita le due grandi discese del 2000 e del 2008 (solo riportato). Chiusa.
