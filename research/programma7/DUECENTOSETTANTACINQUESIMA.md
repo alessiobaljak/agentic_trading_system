@@ -70,3 +70,22 @@ regole). Le principali:
 6. Misure con `metriche` della 257; il 2022-2024 dalla stessa corsa continua del 2021-2024; perdite = somma dei rendimenti negativi dei
    giorni; parità del 2021 entro 0,1 punti percentuali, poi chi toglie meno monete, poi l'ordine T1-T4 ed e, s, m.
 7. Esame: `asticella.esame` con le 12 serie settimanali (lunedì-lunedì) e la sola variante scelta come candidata.
+
+## Il periodo chiuso, aperto per decisione del proprietario (19 dicembre 2026, prima di aprirlo)
+Dopo i risultati e la revisione (`audits/reports/2026-12-19-PROVA275.md`, PASS tecnico con due problemi Alti), alla domanda «Apro il periodo chiuso
+2025-2026 per il filtro della tendenza su G1?»: «Apri periodo chiuso». Il periodo chiuso si apre **una volta sola** per la prova 275, per sua scelta,
+anche se la variante non passa il punto 3. Cosa si calcola, scritto prima:
+* **T1_s** (la variante scelta sul 2021) e **G1 com'è**, con il codice della prova (`duecentosettantacinquesima.py`) senza cambiare niente: motore
+  orario della 257, 300%, stop del conto vero, ripartenza giusta. Il motore parte dal 4 gennaio 2021 (stato del conto, banda e tendenze dipendono dal
+  passato); le serie si leggono dal 30 dicembre 2024 (giorno 20087) con il capitale riportato a 1. Ultimo giorno: il più piccolo fra l'ultimo giorno del
+  pannello e l'ultimo lunedì delle settimane intere più 6 (come la 273). Le monete senza candele a 1 ora in un giorno hanno il rendimento del giorno, come
+  nel motore (`rapporti_giorno`).
+* **Le esecuzioni della revisione**, accanto, per T1_s e per G1, con il codice di `audits/repro/prova275_2026-12-19.py` (`corri`, `parte_orario`):
+  ordini limite riempiti al tocco (la prova), 27% a mercato, tutto a mercato; e l'entrata all'apertura delle 01:00 invece delle 00:00 (tutto a mercato,
+  senza stop, come nella revisione).
+* **Solo da mostrare**: T1_m (la stessa tendenza a metà peso).
+Per ognuna: composto e guadagno l'anno, 2025 e 2026 separati, Sharpe dei giorni, discesa più grande (chiusure orarie), somma dei giorni in perdita, spese
+l'anno, differenza settimana per settimana contro G1 (media e t con le settimane efficaci). **Nessuna decisione**: i numeri al proprietario prima di ogni
+passo (paper o demo li decide lui dopo). Il programma `duecentosettantacinquesima_chiuso.py` si controlla prima dell'apertura: sullo sviluppo deve ridare
+T1_s ×63,0 (+6.196,8%) e G1 ×17,096 con il motore della prova, e i numeri della revisione per tutto a mercato; legge il pannello e le ore del 2025-2026
+solo dopo che l'apertura è scritta (`vault._deve_essere_aperto(275)`, `vault.pannello_aperto(275)`, `vault.ore_aperte(275, simbolo)`).
