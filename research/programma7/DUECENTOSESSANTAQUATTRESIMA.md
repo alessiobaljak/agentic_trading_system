@@ -29,3 +29,13 @@ grande vuol dire che il prezzo non si annulla); si scrive la correlazione con F5
 
 ## Conto delle prove
 Famiglia «dati di Bybit» (prove 262-267).
+
+## Il periodo chiuso, aperto per decisione del proprietario (19 dicembre 2026, prima di aprirlo)
+Il proprietario, dopo i risultati: «Quella interessante: il funding preso fra le due borse, senza rischio di prezzo portala avanti anche nel 2025
+e 2026 anche se un anno è andato in perdita». Il periodo chiuso si apre **una volta sola** per la prova 264, per sua scelta (come le prove 205, 229
+e 258). Cosa si calcola, scritto prima: A e B con le regole e il codice di sopra, senza cambiare niente, sulle settimane dal lunedì 30 dicembre 2024
+all'ultimo lunedì con una settimana intera di dati sulle due borse (funding di Bybit dei file 2025 e 2026 in `ops/results/bybit/`, funding e prezzi di
+Binance dal pannello aperto con `vault.pannello_aperto(264)`); per ognuna: guadagno l'anno e composto, Sharpe, discesa più grande, 2025 e 2026 separati,
+coppie in media, spese e funding incassato, correlazione con F5 sulle stesse settimane. Nessuna decisione: i numeri al proprietario prima di ogni passo.
+Il programma `duecentosessantaquattresima_chiuso.py` si controlla prima dell'apertura (sui giorni dello sviluppo deve ridare i numeri di sopra) e legge i
+file di Bybit del 2025 e del 2026 solo dopo che l'apertura è scritta.
