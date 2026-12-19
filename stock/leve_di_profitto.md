@@ -301,3 +301,4 @@ Stime nostre, non misure (guadagno atteso = punti l'anno se riesce × probabilit
 * 111 (Clenow): la classifica per pendenza × R² non batte la scelta a caso; la migliore (vende tutto sotto la media) pareggia lo SPY (0,726 contro 0,734). Chiusa.
 * 112 (rimbalzo con il VIX alto): il filtro trasforma −0,55 in +0,20, ma i costi e il prestito mangiano tutto; guadagna solo negli anni di crisi (2020, 2022). Chiusa; resta l'indizio che il rimbalzo fra azioni paga solo nelle crisi.
 * 113 (MOVE e luci di rischio): sul 2016-2024 la V6 fa 0,92 e la V1 0,87 (sopra il controllo a caso), ma nel 2025-2026 la V6 fa 0,22 contro 0,46. Chiusa. Il MOVE è un segnale poco legato alla 96 (0,24): da tenere come dato per idee future, non come strategia.
+* 19/12, valute con i fondi quotati di Alpaca (FXF franco, FXY yen, UUP dollaro; FXE euro senza scoperto; forex vero assente su Alpaca, verificato sul conto demo): proposta al proprietario, risposta «Non ora». In coda.
