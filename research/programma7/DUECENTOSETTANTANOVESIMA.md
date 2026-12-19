@@ -1,0 +1,36 @@
+# Prova 279 (OG): G11 e F5 decisi a un'altra ora
+
+Regole della sessione principale del 19 dicembre 2026, **scritte prima di ogni calcolo**.
+
+## Da dove viene
+Il proprietario (19 dicembre 2026): «poi riprova le stesse nuove di G1 su G11 e F5». Per G1 la prova 276 ha deciso e ribilanciato a ognuna
+delle 24 ore: nessuna ora è meglio delle 00:00 fuori dal caso (la migliore, le 14 UTC, t +0,50). Qui la stessa domanda per G11 (ogni giorno) e
+per F5 (il lunedì). **La regola di mezzanotte della prova 274 non si ripete** su G11 e F5: ha fallito su G1 perché togliere le vendite nei
+rialzi del Bitcoin toglie la protezione nei ribassi (2022 −44%), e la prova 206 ha già trovato lo stesso su F5; G11 sceglie quasi le stesse
+monete di G1. Si scrive nel registro.
+
+## Le varianti
+* **G11 a H0 … H23** e **T3**, **T6** (il conto in 3 o 6 parti a ore diverse), nel motore della prova 276
+  (`research/programma7/duecentosettantaseiesima.py`, con le sue chiusure e la correzione apertura su apertura). Il segnale di G11 all'ora `h`:
+  la media dei ranghi del funding dei 7 giorni (le 168 ore prima, regolamenti veri, come la 276) e del funding dell'ultimo giorno (le 24 ore
+  prima), come `tredicesima.segnale_fresco` a `h` = 0. 26 varianti.
+* **F5 il lunedì a H0 … H23**: la settimana va dal lunedì all'ora `h` al lunedì dopo alla stessa ora; segnale, volatilità e universo come la 276
+  all'ora d'inizio del lunedì; nel motore della 276 con periodi di 168 ore (la parte di F5 del motore della 257, `periodi_F5`, con l'ora
+  d'inizio spostata). 24 varianti.
+**50 varianti.** Il controllo del motore: H0 con il ripiego della 257 ridà `base_G11.csv.gz` e `base_F5.csv.gz` della 257 entro il 2% del
+capitale finale, stop negli stessi giorni; se non passa ci si ferma. Poi tutte le ore senza le monete senza candele a 1 ora, come la 276.
+
+## Quando passa (sul 2021-2024, contro H0 della stessa strategia)
+Gli stessi criteri della 276: composto più alto e più alto in almeno 3 dei 4 anni; differenza settimanale con t almeno 3; un'ora vicina con t
+almeno 2; esame con le 50 varianti nel conto, nessun anno negativo. T3 e T6 di G11 come nella 276.
+
+## Il periodo chiuso
+Solo lo sviluppo, fino al 31 dicembre 2024 (`research/VAULT.md`).
+
+## Cosa si consegna
+`research/programma7/duecentosettantanovesima.py`, `RISULTATI_DUECENTOSETTANTANOVESIMA.md` (le due curve delle 24 ore),
+`risultati_duecentosettantanovesima/` con `giorni_<strategia>_<variante>.csv.gz` e `research/trials/duecentosettantanovesima.csv`. A schermo al
+massimo 20 righe.
+
+## Conto delle prove
+50 varianti, nella famiglia della 276: «l'ora del ribilancio».

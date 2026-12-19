@@ -1,0 +1,42 @@
+# Prova 278 (TG): la tendenza di ogni moneta su G11 e su F5
+
+Regole della sessione principale del 19 dicembre 2026, **scritte prima di ogni calcolo**.
+
+## Da dove viene
+Il proprietario (19 dicembre 2026), dopo la prova 275 (la tendenza dei 20 giorni come conferma delle scelte di G1, che regge sul periodo
+chiuso): «poi riprova le stesse nuove di G1 su G11 e F5». G11 sceglie come G1 con anche il funding dell'ultimo giorno; F5 sceglie come G1 ma
+decide il lunedì. Su F5 la prova 45 ha messo la tendenza dei 20 giorni **solo sulle entrate** e ha peggiorato (Sharpe 1,02 contro 1,93, lati
+con 0-2 monete); i modi «sempre» e «a metà» e la regola dei 5 non sono mai stati provati su F5, e niente su G11.
+
+## Le strategie e il motore
+G11 e F5 **al 300%** con lo stop del conto vero nel motore orario della prova 257 (`research/programma7/duecentocinquantasettesima.py`, punti
+1-15; G11 con `periodi_G`, F5 con `periodi_F5`), senza le regole di uscita della 257; il motore si copia nel file della prova. Senza il filtro
+il motore deve ridare `risultati_duecentocinquantasettesima/base_G11.csv.gz` e `base_F5.csv.gz` (capitale finale entro lo 0,1%, stop negli
+stessi giorni).
+
+## Le varianti
+**Le stesse 12 della 275** per ognuna delle due strategie (4 tendenze T1-T4 × 3 modi e, s, m; regola dei 5; tendenza non calcolabile «d'accordo»;
+tutte le chiusure di «Chiuso prima del calcolo» della 275 e di `verifica_duecentosettantacinquesima.md`): **24 varianti**.
+* **G11**: le tendenze si leggono il giorno k come nella 275 (righe del pannello prima del giorno k); il modo «e» usa lo stato della banda di G11
+  con il segnale di G11 (`tredicesima.segnale_fresco`).
+* **F5**: decide il lunedì: le tendenze si leggono al lunedì (righe del pannello prima del lunedì, `C[i-1]` = la chiusura della domenica); il
+  modo «e» usa lo stato della banda settimanale di F5; nei modi «s» e «m» il filtro tocca i pesi del lunedì, che restano per tutta la settimana.
+
+## Come si sceglie e come si prova
+Come la 275 (e la 274), per ognuna delle due strategie separata: la variante con il rendimento composto più alto sul 2021 (parità entro 0,1
+punti percentuali, poi chi toglie meno monete, poi l'ordine T1-T4 ed e, s, m), scritta in `scelta_2021.json` prima delle misure del 2022-2024;
+poi sul 2022-2024 contro la stessa strategia senza il filtro, gli stessi 5 punti della 275 (composto più alto e in almeno 2 dei 3 anni; Sharpe
+non più basso; somma dei giorni in perdita più piccola; discesa oraria non più profonda di oltre 3 punti; esame con le 24 varianti nel conto e
+nessun anno negativo). Per F5 i «giorni» sono quelli del motore orario (la serie dei giorni di `periodi_F5`), le settimane per l'esame dal
+lunedì. Si scrive accanto, senza peso, **T1_s e T1_m** (le due della 275 nel paper) per tutte e due le strategie, anche se non sono le scelte.
+
+## Il periodo chiuso
+Solo lo sviluppo, fino al 31 dicembre 2024 (`research/VAULT.md`). Una variante che passa i 5 punti va dal revisore; il periodo chiuso si apre
+una volta sola, con lo stesso codice.
+
+## Cosa si consegna
+`research/programma7/duecentosettantottesima.py`, `RISULTATI_DUECENTOSETTANTOTTESIMA.md`, `risultati_duecentosettantottesima/` con
+`giorni_<strategia>_<tendenza>_<modo>.csv.gz` e `research/trials/duecentosettantottesima.csv`. A schermo al massimo 20 righe.
+
+## Conto delle prove
+24 varianti, nella famiglia della 275: «la tendenza del prezzo come filtro delle scelte del funding».
