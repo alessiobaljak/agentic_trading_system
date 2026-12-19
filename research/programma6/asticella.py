@@ -480,6 +480,9 @@ def serie_programma7() -> dict:
         if f.exists():
             d = pd.read_csv(f, index_col=0)
             out[f"262 {v}"] = (1 + d["rendimento"]).groupby(_lunedi(d.index)).prod() - 1
+    f = p7 / "risultati_duecentosessantaseiesima" / "settimane_A.csv.gz"   # 266: N3 sulle monete nuove di Bybit (19 dicembre; sviluppo
+    if f.exists():                                                           # fino al 2024; B, senza l'uscita, solo per capire)
+        out["266 A"] = pd.read_csv(f, index_col=0)["netto"]
     # >>> libreria
     for v in ("A", "B", "C"):                                          # 222: l'illusione del prezzo basso (13 dicembre; sviluppo fino al
         f = p7 / "risultati_duecentoventiduesima" / f"settimane_{v}.csv.gz"  # 2024; i riferimenti non contano)
