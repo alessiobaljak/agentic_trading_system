@@ -34,3 +34,10 @@ e `settimane_B.csv.gz` (colonna `netto`), registro delle varianti. A schermo al 
 
 ## Conto delle prove
 Famiglia di F5 (stessa regola su un'altra borsa: una conferma, 2 serie).
+
+## Correzione dopo il primo calcolo (19 dicembre 2026, sessione principale)
+Il ricercatore ha trovato due differenze fra queste regole e F5 vera: la storia minima (qui scritto «30 giorni», in F5 sono **200**, `terza.STORIA_MIN`)
+e il volume minimo di 2 milioni di F5 (non scritto qui; il ricercatore l'ha tenuto); in più nell'universo di Bybit c'è USDCUSDT, una moneta stabile. Lo
+sbaglio è della sessione principale, che ha descritto F5 male. A e B restano come sono state calcolate (no). Si aggiungono, scritte **dopo** aver visto A e
+B e quindi contate nel conto delle prove: **C** = F5 vera su Bybit (storia minima 200 giorni, volume minimo di 2 milioni, fuori le monete stabili) al
+200%; **D** = lo stesso al 300%. Stesso esame, stessi confronti.

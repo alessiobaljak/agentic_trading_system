@@ -11,7 +11,8 @@ monete appena quotate è già stata provata su Bybit (prova 266, no).
 
 ## Le regole (fisse: quelle delle tre prove, con Bybit al posto di Binance)
 * Universo di ogni giorno, segnale, lati, banda, pesi: **come nelle tre prove**, con le monete di Bybit (i 100 perpetui in USDT con il controvalore
-  scambiato più alto nei 30 giorni prima, almeno 30 giorni di storia, solo monete) e il funding di Bybit sommato per giorno UTC.
+  scambiato più alto nei 30 giorni prima, con **la storia minima e il volume minimo delle prove originali** (quelli di F5: 200 giorni,
+  `terza.STORIA_MIN`, e 2 milioni), solo monete: fuori anche le monete stabili come USDCUSDT) e il funding di Bybit sommato per giorno UTC.
 * Esposizione **300%** (come oggi nel paper), senza lo stop del conto (lo stop del conto vero solo da mostrare); chiusure giornaliere di Bybit; costi
   di Bybit (0,055% a mercato, 0,02% a limite, scarto 0,01% su BTC, ETH e SOL e 0,02% sulle altre); le variazioni del giorno **a limite** come nelle
   tre prove, con la regola di esecuzione delle prove 57 e 69 sulle candele di un giorno (se quella regola chiede candele a 1 ora, che di Bybit non
