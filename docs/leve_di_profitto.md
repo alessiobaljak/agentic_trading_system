@@ -112,6 +112,8 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
 | 9 | **G1 e F5 insieme** sullo stesso conto | circa 0 | — | **circa 0** | sì: prova 168 + calcolo mio | — | — |
 | 10 | **Livelli di commissione più bassi** (VIP di Binance) | 0 | 0 | **0** | — | un volume 170 volte più alto | — |
 
+**Idee del 19 dicembre (20:17), tutte sul filtro di tendenza di G1 e F5** (stime mie, atteso l'anno su 1.000 USDT; regole in `research/programma7/bozze/`, `idee_2026-12-19_giro2017.md`): MV filtro con cinque finestre fisse **circa 25** (la prima da provare: la finestra dei 20 giorni è la più alta dell'intorno); MF F5 con il filtro riguardato ogni giorno **circa 22**; DS punteggio unico funding e tendenza **circa 10**; RT tendenza contro Bitcoin e contro il mercato **circa 10**; CB prezzo contro il costo medio dei compratori **circa 4**. Il periodo chiuso del filtro è già stato aperto una volta: una nuova apertura la decide il proprietario.
+
 Già chiuse o già decise (non sono leve): la leva al 400% e la leva che cambia nel tempo (prove 174 e 178: più stop, nessun guadagno
 sicuro), G1 su Hyperliquid (172: no), il funding coperto senza rischio di prezzo (97 e 161: +3-6% l'anno, meno di F5), le correzioni
 delle perdite (179: no), la volatilità a bersaglio (173: no), il tetto per moneta (61 e 152: no).
