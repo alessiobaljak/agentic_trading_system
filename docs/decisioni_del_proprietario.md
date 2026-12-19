@@ -446,3 +446,10 @@ domanda «Tieni F5 per gennaio, e intanto preparo il codice per F5 e G11 metà e
 resta su F5 al 300% per l'apertura di gennaio; si prepara il codice della miscela F5 e G11 metà e metà su un conto solo, che si accende
 solo con il suo sì dopo l'apertura (revisione del codice degli ordini e la versione approvata da lui). Resta aperta la sua scelta della
 regola che decide la miscela (l'esame in vigore, che la promuove, o la regola delle compagne, che no).
+
+## 19 dicembre 2026: il funding fra Binance e Bybit sul periodo chiuso, e Bybit come seconda borsa
+«Quella interessante: il funding preso fra le due borse, senza rischio di prezzo portala avanti anche nel 2025 e 2026 anche se un anno è andato
+in perdita... poi io ho bybit dimmi dove mettere le chiavi API per il suo conto demo ma soprattutto se ti serve un API per scaricare i dati
+[...] potremmo fare trading anche su bybit nessuno ci obbliga a stare solo su binance». Il periodo chiuso si apre una volta per la prova 264
+(`research/programma7/DUECENTOSESSANTAQUATTRESIMA.md`); Bybit diventa una borsa possibile per il trading (prima il demo, con il codice rivisto e il
+suo ok; le chiavi mai in chat né nel repository).

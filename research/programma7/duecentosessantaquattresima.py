@@ -25,7 +25,7 @@ VARIANTI = {"A": (10, 0.15), "B": (20, 0.075)}
 ULTIMO_GIORNO = 20086                 # domenica 29 dicembre 2024
 
 
-def carica_bybit(pan):
+def carica_bybit(pan, anni=ANNI):
     simboli = pan["simboli"]
     col = {s: j for j, s in enumerate(simboli)}
     t0, T, S = int(pan["t0"]), pan["close"].shape[0], len(simboli)
@@ -33,7 +33,7 @@ def carica_bybit(pan):
     NF = np.zeros((T, S), int)
     OB = np.full((T, S), np.nan)
     CB = np.full((T, S), np.nan)
-    for a in ANNI:
+    for a in anni:
         d = pd.read_csv(BYBIT / f"funding_{a}.csv.gz")
         d = d[(d["ts"] > 0) & d["simbolo"].isin(col)]
         g = (d["ts"].to_numpy() // 86400000).astype(np.int64) - t0
@@ -56,7 +56,7 @@ def carica_bybit(pan):
     return FB, NF > 0, RB
 
 
-def motore(pan, ps, FB, FBok, RB, nome):
+def motore(pan, ps, FB, FBok, RB, nome, da=18630, ultimo=ULTIMO_GIORNO):
     from research.programma5.strumenti import motore5 as m5
     from research.programma6 import seconda as sc
     n_coppie, w_gamba = VARIANTI[nome]
@@ -70,7 +70,7 @@ def motore(pan, ps, FB, FBok, RB, nome):
     RN = sc.rendimenti(pan)
     RNok = np.isfinite(pan["open"])
     lun_all = ps["lunedi"]
-    lun = lun_all[(lun_all >= 18630) & (lun_all + 6 <= ULTIMO_GIORNO)]       # 18630 = 4 gennaio 2021 (come F5)
+    lun = lun_all[(lun_all >= da) & (lun_all + 6 <= ultimo)]       # 18630 = 4 gennaio 2021 (come F5)
     U = {int(l): ps["U"][k] for k, l in enumerate(lun_all)}
     posN = np.zeros(S)
     posB = np.zeros(S)

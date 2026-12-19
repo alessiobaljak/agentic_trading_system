@@ -22,5 +22,9 @@
  "258": {
   "aperto": "2026-12-18 13:52 UTC",
   "motivo": "Il proprietario, 18 dicembre 2026: «Perché F5 non basta per esame? Apri per tutte 2025 e 2026 e prima di qualsiasi decisione scrivi». Le 8 regole scelte sul 2021-2024 (regole_scelte_2021_2024.json, commit dd1659b), nessuna con l esame passato; programma duecentocinquantottesima_chiuso.py controllato sullo sviluppo prima dell apertura."
+ },
+ "264": {
+  "aperto": "2026-12-19 07:36 UTC",
+  "motivo": "Il proprietario, 19 dicembre 2026: «Quella interessante: il funding preso fra le due borse, senza rischio di prezzo portala avanti anche nel 2025 e 2026 anche se un anno è andato in perdita». Programma duecentosessantaquattresima_chiuso.py (commit 4d03462) controllato sullo sviluppo prima dell apertura; nessuna decisione prima di mostrare i numeri."
  }
 }

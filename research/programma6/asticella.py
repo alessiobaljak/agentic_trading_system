@@ -495,6 +495,10 @@ def serie_programma7() -> dict:
         f = p7 / "risultati_duecentosessantaquattresima" / f"settimane_{v}.csv.gz"   # dicembre; sviluppo fino al 2024)
         if f.exists():
             out[f"264 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B", "C", "D"):                                     # 269: F5 su Bybit (19 dicembre; sviluppo fino al 2024; C e D con
+        f = p7 / "risultati_duecentosessantanovesima" / f"settimane_{v}.csv.gz"   # le regole vere di F5, dopo A e B)
+        if f.exists():
+            out[f"269 {v}"] = pd.read_csv(f, index_col=0)["netto"]
     # >>> libreria
     for v in ("A", "B", "C"):                                          # 222: l'illusione del prezzo basso (13 dicembre; sviluppo fino al
         f = p7 / "risultati_duecentoventiduesima" / f"settimane_{v}.csv.gz"  # 2024; i riferimenti non contano)
@@ -654,6 +658,7 @@ def serie_programma7() -> dict:
 # l'elenco intero in MAZZO_ASTICELLA.md). Il test `tests/test_asticella_mazzo.py` fallisce se una cartella di risultati dalla
 # prova 49 in poi ha una serie o degli eventi ma non e' ne' nel mazzo ne' qui.
 FUORI_DAL_MAZZO = {
+    "programma7/risultati_duecentosessantaquattresima_chiuso": "prova 264: il periodo chiuso 2025-2026, aperto per decisione del proprietario; una conferma sui dati chiusi, non entra nel conto (come gli altri periodi chiusi)",
     "programma7/risultati_duecentocinquantottesima_chiuso": "prova 258: il periodo chiuso 2025-2026, aperto per decisione del proprietario; una conferma sui dati chiusi, non entra nel conto (come gli altri periodi chiusi)",
     "programma6/risultati_cinquantesima": "prova 50: conferma, il registro non la conta (fuori come le conferme 7, 22, 27, 38)",
     "programma7/risultati_quarantaquattresima": "prova 106: conferma, il registro non la conta",
