@@ -1,9 +1,9 @@
 {
- "aggiornato": "2026-12-18T14:55-05:00",
+ "aggiornato": "2026-12-19T01:54-05:00",
  "primo_giro": true,
  "messaggio": "Primo giro venerdì 18/12/2026 alle 15:40 di New York: per ora le cinque parti sono in contanti.",
  "ultimo_giro": null,
- "prossimo_giro": "2026-12-18",
+ "prossimo_giro": "2026-12-21",
  "conto": {
   "valore": null,
   "parti": null,
@@ -28,8 +28,8 @@
    "ferma": false,
    "prossima": {
     "regola": "Lo SPY dai 5 giorni di borsa prima di una festa ai 5 dopo.",
-    "testo": "Compra lo SPY alle 15:40 del 18/12/2026 e lo tiene fino al 4/1/2027. Poi dall'8/1/2027 al 25/1/2027.",
-    "data": "2026-12-18"
+    "testo": "Tiene lo SPY fino al 4/1/2027: vende alle 15:40 di quel giorno. Poi di nuovo dall'8/1/2027 al 25/1/2027.",
+    "data": "2027-01-04"
    }
   },
   {
@@ -49,8 +49,8 @@
    "ferma": false,
    "prossima": {
     "regola": "Ogni giorno: SPY se ieri il VIX a 9 giorni non superava il VIX, fuori se lo superava.",
-    "testo": "Controlla ogni giorno alle 15:40; il prossimo giro è venerdì 18/12/2026.",
-    "data": "2026-12-18"
+    "testo": "Controlla ogni giorno alle 15:40; il prossimo giro è lunedì 21/12/2026.",
+    "data": "2026-12-21"
    }
   },
   {
@@ -70,7 +70,7 @@
    "ferma": false,
    "prossima": {
     "regola": "Una volta a settimana: fuori dallo SPY per una settimana se l'incertezza nei giornali è salita molto.",
-    "testo": "Prossima decisione: venerdì 18/12/2026, con l'incertezza fino al 17/12/2026. Esegue alle 15:40 del primo giro in cui il dato è uscito, di solito il lunedì o il martedì dopo.",
+    "testo": "Prossima decisione: venerdì 18/12/2026 (in attesa del dato), con l'incertezza fino al 17/12/2026. Esegue alle 15:40 del primo giro in cui il dato è uscito, di solito il lunedì o il martedì dopo.",
     "data": "2026-12-18"
    }
   },
