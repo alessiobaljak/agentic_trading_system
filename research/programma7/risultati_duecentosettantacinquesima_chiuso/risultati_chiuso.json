@@ -1,0 +1,530 @@
+{
+ "commit": "fdc6fec",
+ "ultimo_giorno": 20800,
+ "ultimo_giorno_data": "2026-12-13",
+ "giorni": 714,
+ "esecuzioni": {
+  "tocco": {
+   "G1": {
+    "rendimento_composto": 3.225539163510085,
+    "sharpe_365": 2.185534378112821,
+    "discesa_con_chiusure_orarie": -0.32385806216916246,
+    "per_anno_composto": {
+     "2024": 0.011980023792359518,
+     "2025": 1.6365386435844975,
+     "2026": 0.583711427145996
+    },
+    "giorni": 714,
+    "chiusure": 0,
+    "stop_scatti": 0,
+    "perdite_somma": -4.390363910662219,
+    "giorni_in_perdita": 320,
+    "sharpe_per_anno": {
+     "2025": 3.182644306872987,
+     "2026": 1.3769837262339673
+    },
+    "giorni_per_anno": {
+     "2024": 2,
+     "2025": 365,
+     "2026": 347
+    },
+    "guadagno_annuo_composto": 1.0890736467057902,
+    "spese_l_anno_punti": 0.10376912364904171,
+    "spese_medie_giorno_punti": 0.00028429896890148416,
+    "giorno_peggiore": -0.0721205921204423
+   },
+   "T1_s": {
+    "rendimento_composto": 8.590115981374533,
+    "sharpe_365": 2.1283491782398865,
+    "discesa_con_chiusure_orarie": -0.40651851715138776,
+    "per_anno_composto": {
+     "2024": 0.01199111584125534,
+     "2025": 2.151036091672849,
+     "2026": 2.007417911965975
+    },
+    "giorni": 714,
+    "chiusure": 0,
+    "stop_scatti": 2,
+    "perdite_somma": -6.923617587372409,
+    "giorni_in_perdita": 309,
+    "sharpe_per_anno": {
+     "2025": 2.2840207160945467,
+     "2026": 2.0002350457340565
+    },
+    "giorni_per_anno": {
+     "2024": 2,
+     "2025": 365,
+     "2026": 347
+    },
+    "guadagno_annuo_composto": 2.176235952425556,
+    "spese_l_anno_punti": 0.33023473368925016,
+    "spese_medie_giorno_punti": 0.0009047526950390415,
+    "giorno_peggiore": -0.13011441572761417,
+    "diff_settimane_contro_G1_stessa_esecuzione": {
+     "media_punti": 1.161341125316816,
+     "t_settimane_efficaci": 1.4388614685784695,
+     "settimane": 102,
+     "settimane_efficaci": 96.56584009535489
+    },
+    "diff_settimane_contro_G1_tocco": {
+     "media_punti": 1.161341125316816,
+     "t_settimane_efficaci": 1.4388614685784695,
+     "settimane": 102,
+     "settimane_efficaci": 96.56584009535489
+    },
+    "diff_giorni_media_punti": 0.15160764383242792
+   },
+   "T1_m": {
+    "rendimento_composto": 4.35670838574804,
+    "sharpe_365": 2.38484708591161,
+    "discesa_con_chiusure_orarie": -0.30305464962293305,
+    "per_anno_composto": {
+     "2024": 0.011986818768527918,
+     "2025": 1.7895806301395387,
+     "2026": 0.8975106837367162
+    },
+    "giorni": 714,
+    "chiusure": 0,
+    "stop_scatti": 0,
+    "perdite_somma": -4.59708772140042,
+    "giorni_in_perdita": 314,
+    "sharpe_per_anno": {
+     "2025": 3.073891768761858,
+     "2026": 1.7831644369571273
+    },
+    "giorni_per_anno": {
+     "2024": 2,
+     "2025": 365,
+     "2026": 347
+    },
+    "guadagno_annuo_composto": 1.3583916396360363,
+    "spese_l_anno_punti": 0.14988820774083583,
+    "spese_medie_giorno_punti": 0.00041065262394749546,
+    "giorno_peggiore": -0.08093520576414903,
+    "diff_settimane_contro_G1_stessa_esecuzione": {
+     "media_punti": 0.2570268241756266,
+     "t_settimane_efficaci": 1.4865138764568961,
+     "settimane": 102,
+     "settimane_efficaci": 107.76915323079892
+    },
+    "diff_settimane_contro_G1_tocco": {
+     "media_punti": 0.2570268241756266,
+     "t_settimane_efficaci": 1.4865138764568961,
+     "settimane": 102,
+     "settimane_efficaci": 107.76915323079892
+    },
+    "diff_giorni_media_punti": 0.03571315452151232
+   }
+  },
+  "misto27": {
+   "G1": {
+    "rendimento_composto": 3.149295172251824,
+    "sharpe_365": 2.1606624225755375,
+    "discesa_con_chiusure_orarie": -0.32583612353253943,
+    "per_anno_composto": {
+     "2024": 0.01218155515162378,
+     "2025": 1.601688833917577,
+     "2026": 0.5756529204509111
+    },
+    "giorni": 714,
+    "chiusure": 0,
+    "stop_scatti": 0,
+    "perdite_somma": -4.39415681012739,
+    "giorni_in_perdita": 321,
+    "sharpe_per_anno": {
+     "2025": 3.1399216497510634,
+     "2026": 1.3646083653256713
+    },
+    "giorni_per_anno": {
+     "2024": 2,
+     "2025": 365,
+     "2026": 347
+    },
+    "guadagno_annuo_composto": 1.0697183375755723,
+    "spese_l_anno_punti": 0.11312931509921761,
+    "spese_medie_giorno_punti": 0.00030994332903895236,
+    "giorno_peggiore": -0.07214452538707206
+   },
+   "T1_s": {
+    "rendimento_composto": 8.175999861218235,
+    "sharpe_365": 2.0934663337972914,
+    "discesa_con_chiusure_orarie": -0.4066375405957424,
+    "per_anno_composto": {
+     "2024": 0.012199928952553396,
+     "2025": 2.030927258060533,
+     "2026": 1.9909667312340162
+    },
+    "giorni": 714,
+    "chiusure": 0,
+    "stop_scatti": 2,
+    "perdite_somma": -6.93433431838491,
+    "giorni_in_perdita": 312,
+    "sharpe_per_anno": {
+     "2025": 2.2166141082582804,
+     "2026": 1.9925666984168402
+    },
+    "giorni_per_anno": {
+     "2024": 2,
+     "2025": 365,
+     "2026": 347
+    },
+    "guadagno_annuo_composto": 2.105365556255925,
+    "spese_l_anno_punti": 0.35384421523787507,
+    "spese_medie_giorno_punti": 0.0009694362061311646,
+    "giorno_peggiore": -0.13032329556941002,
+    "diff_settimane_contro_G1_stessa_esecuzione": {
+     "media_punti": 1.1341172854555093,
+     "t_settimane_efficaci": 1.4099491328012779,
+     "settimane": 102,
+     "settimane_efficaci": 96.93970915422824
+    },
+    "diff_settimane_contro_G1_tocco": {
+     "media_punti": 1.1159903232853723,
+     "t_settimane_efficaci": 1.3878656701878753,
+     "settimane": 102,
+     "settimane_efficaci": 96.93941004389582
+    },
+    "diff_giorni_media_punti": 0.14792746814243837
+   },
+   "T1_m": {
+    "rendimento_composto": 4.2376147799582915,
+    "sharpe_365": 2.356203087826828,
+    "discesa_con_chiusure_orarie": -0.3058505008400595,
+    "per_anno_composto": {
+     "2024": 0.012192683911950386,
+     "2025": 1.7412726561872978,
+     "2026": 0.8876354526224939
+    },
+    "giorni": 714,
+    "chiusure": 0,
+    "stop_scatti": 0,
+    "perdite_somma": -4.602773553279075,
+    "giorni_in_perdita": 314,
+    "sharpe_per_anno": {
+     "2025": 3.0235859329657213,
+     "2026": 1.771513124703393
+    },
+    "giorni_per_anno": {
+     "2024": 2,
+     "2025": 365,
+     "2026": 347
+    },
+    "guadagno_annuo_composto": 1.3314402804210546,
+    "spese_l_anno_punti": 0.16146617738177257,
+    "spese_medie_giorno_punti": 0.0004423730887171851,
+    "giorno_peggiore": -0.08088899514135006,
+    "diff_settimane_contro_G1_stessa_esecuzione": {
+     "media_punti": 0.2525715095151177,
+     "t_settimane_efficaci": 1.4677427822198765,
+     "settimane": 102,
+     "settimane_efficaci": 108.45459306776654
+    },
+    "diff_settimane_contro_G1_tocco": {
+     "media_punti": 0.2344445473449809,
+     "t_settimane_efficaci": 1.3660419541431175,
+     "settimane": 102,
+     "settimane_efficaci": 108.52470635799563
+    },
+    "diff_giorni_media_punti": 0.03510554405829074
+   }
+  },
+  "mercato": {
+   "G1": {
+    "rendimento_composto": 2.9494942237378523,
+    "sharpe_365": 2.0924320629464717,
+    "discesa_con_chiusure_orarie": -0.33115630307073385,
+    "per_anno_composto": {
+     "2024": 0.01272619081957016,
+     "2025": 1.5096922434811084,
+     "2026": 0.5539211322890678
+    },
+    "giorni": 714,
+    "chiusure": 0,
+    "stop_scatti": 0,
+    "perdite_somma": -4.408303225508333,
+    "giorni_in_perdita": 322,
+    "sharpe_per_anno": {
+     "2025": 3.023927687007947,
+     "2026": 1.330302945302578
+    },
+    "giorni_per_anno": {
+     "2024": 2,
+     "2025": 365,
+     "2026": 347
+    },
+    "guadagno_annuo_composto": 1.0181557502879142,
+    "spese_l_anno_punti": 0.1384364993904341,
+    "spese_medie_giorno_punti": 0.00037927808052173726,
+    "giorno_peggiore": -0.07220923384870082
+   },
+   "T1_s": {
+    "rendimento_composto": 7.174114256985996,
+    "sharpe_365": 1.9984429065079194,
+    "discesa_con_chiusure_orarie": -0.40969088923428876,
+    "per_anno_composto": {
+     "2024": 0.01276427301442662,
+     "2025": 1.7281025410119448,
+     "2026": 1.9585004617070858
+    },
+    "giorni": 714,
+    "chiusure": 0,
+    "stop_scatti": 2,
+    "perdite_somma": -7.003440574953683,
+    "giorni_in_perdita": 317,
+    "sharpe_per_anno": {
+     "2025": 2.0330776607290346,
+     "2026": 1.9724935801201975
+    },
+    "giorni_per_anno": {
+     "2024": 2,
+     "2025": 365,
+     "2026": 347
+    },
+    "guadagno_annuo_composto": 1.9271419057230599,
+    "spese_l_anno_punti": 0.4169507455150711,
+    "spese_medie_giorno_punti": 0.0011423308096303317,
+    "giorno_peggiore": -0.1327275038920387,
+    "diff_settimane_contro_G1_stessa_esecuzione": {
+     "media_punti": 1.0647273264023258,
+     "t_settimane_efficaci": 1.3399947542093418,
+     "settimane": 102,
+     "settimane_efficaci": 98.69290812461605
+    },
+    "diff_settimane_contro_G1_tocco": {
+     "media_punti": 0.9976166164863314,
+     "t_settimane_efficaci": 1.2559231307867975,
+     "settimane": 102,
+     "settimane_efficaci": 98.72734724685075
+    },
+    "diff_giorni_media_punti": 0.13880579944645277
+   },
+   "T1_m": {
+    "rendimento_composto": 3.927359447366638,
+    "sharpe_365": 2.276618943045008,
+    "discesa_con_chiusure_orarie": -0.3133557635770393,
+    "per_anno_composto": {
+     "2024": 0.012749049163745418,
+     "2025": 1.6147172110259915,
+     "2026": 0.860748489906815
+    },
+    "giorni": 714,
+    "chiusure": 0,
+    "stop_scatti": 0,
+    "perdite_somma": -4.627181902324799,
+    "giorni_in_perdita": 313,
+    "sharpe_per_anno": {
+     "2025": 2.887012073300101,
+     "2026": 1.7375752091685102
+    },
+    "giorni_per_anno": {
+     "2024": 2,
+     "2025": 365,
+     "2026": 347
+    },
+    "guadagno_annuo_composto": 1.2597870011659986,
+    "spese_l_anno_punti": 0.19276957678134066,
+    "spese_medie_giorno_punti": 0.0005281358267981936,
+    "giorno_peggiore": -0.08076405530933839,
+    "diff_settimane_contro_G1_stessa_esecuzione": {
+     "media_punti": 0.24053677497100678,
+     "t_settimane_efficaci": 1.4136877006436739,
+     "settimane": 102,
+     "settimane_efficaci": 110.33073897292309
+    },
+    "diff_settimane_contro_G1_tocco": {
+     "media_punti": 0.17342606505501218,
+     "t_settimane_efficaci": 1.021465499813853,
+     "settimane": 102,
+     "settimane_efficaci": 110.56856769049458
+    },
+    "diff_giorni_media_punti": 0.03346274539846782
+   }
+  },
+  "orario_00": {
+   "G1": {
+    "rendimento_composto": 2.949494223737845,
+    "sharpe_365": 2.092432062946471,
+    "discesa_fine_giorno": -0.3081820076030327,
+    "per_anno_composto": {
+     "2024": 0.01272619081957016,
+     "2025": 1.5096922434811075,
+     "2026": 0.5539211322890689
+    },
+    "sharpe_per_anno": {
+     "2025": 3.023927687007943,
+     "2026": 1.3303029453025803
+    },
+    "giorni": 714,
+    "perdite_somma": -4.408303225508333,
+    "giorni_in_perdita": 322,
+    "guadagno_annuo_composto": 1.0181557502879124,
+    "spese_l_anno_punti": 0.1384364993904343,
+    "media_giorno_punti": 0.21101861519937248,
+    "giorno_peggiore": -0.07220923384870083
+   },
+   "T1_s": {
+    "rendimento_composto": 7.425065549580161,
+    "sharpe_365": 2.024180113186545,
+    "discesa_fine_giorno": -0.3578106508115856,
+    "per_anno_composto": {
+     "2024": 0.01276427301442662,
+     "2025": 1.728102541011948,
+     "2026": 2.049328592029736
+    },
+    "sharpe_per_anno": {
+     "2025": 2.0330776607290333,
+     "2026": 2.0201658078019755
+    },
+    "giorni": 714,
+    "perdite_somma": -7.014003315037503,
+    "giorni_in_perdita": 321,
+    "guadagno_annuo_composto": 1.9727419607199312,
+    "spese_l_anno_punti": 0.41857577830706516,
+    "media_giorno_punti": 0.3539329271866565,
+    "giorno_peggiore": -0.13088804477130309,
+    "diff_settimane_contro_G1_stessa_esecuzione": {
+     "media_punti": 1.0916463261693683,
+     "t_settimane_efficaci": 1.3640365648881045,
+     "settimane": 102,
+     "settimane_efficaci": 96.1325302413501
+    },
+    "diff_settimane_contro_G1_tocco": {
+     "media_punti": 1.0245356162533705,
+     "t_settimane_efficaci": 1.2805065120438657,
+     "settimane": 102,
+     "settimane_efficaci": 96.17173857431128
+    },
+    "diff_giorni_media_punti": 0.1429143119872839
+   },
+   "T1_m": {
+    "rendimento_composto": 3.927359447366654,
+    "sharpe_365": 2.2766189430450083,
+    "discesa_fine_giorno": -0.2905421481752192,
+    "per_anno_composto": {
+     "2024": 0.012749049163745418,
+     "2025": 1.6147172110259986,
+     "2026": 0.8607484899068147
+    },
+    "sharpe_per_anno": {
+     "2025": 2.8870120733001032,
+     "2026": 1.7375752091685097
+    },
+    "giorni": 714,
+    "perdite_somma": -4.627181902324799,
+    "giorni_in_perdita": 313,
+    "guadagno_annuo_composto": 1.2597870011660022,
+    "spese_l_anno_punti": 0.19276957678134066,
+    "media_giorno_punti": 0.24448136059784048,
+    "giorno_peggiore": -0.08076405530933833,
+    "diff_settimane_contro_G1_stessa_esecuzione": {
+     "media_punti": 0.24053677497101342,
+     "t_settimane_efficaci": 1.4136877006437143,
+     "settimane": 102,
+     "settimane_efficaci": 110.33073897292297
+    },
+    "diff_settimane_contro_G1_tocco": {
+     "media_punti": 0.1734260650550158,
+     "t_settimane_efficaci": 1.0214654998138761,
+     "settimane": 102,
+     "settimane_efficaci": 110.56856769049475
+    },
+    "diff_giorni_media_punti": 0.03346274539846799
+   }
+  },
+  "orario_01": {
+   "G1": {
+    "rendimento_composto": 2.844272066414984,
+    "sharpe_365": 1.994265343132331,
+    "discesa_fine_giorno": -0.32467629133512454,
+    "per_anno_composto": {
+     "2024": 0.017920400235541978,
+     "2025": 1.481434784840887,
+     "2026": 0.5219396510631522
+    },
+    "sharpe_per_anno": {
+     "2025": 2.917109600788103,
+     "2026": 1.2415249698841297
+    },
+    "giorni": 714,
+    "perdite_somma": -4.551916677570285,
+    "giorni_in_perdita": 321,
+    "guadagno_annuo_composto": 0.9904881529379672,
+    "spese_l_anno_punti": 0.13865187936044165,
+    "media_giorno_punti": 0.20864816712571127,
+    "giorno_peggiore": -0.07350284487255297
+   },
+   "T1_s": {
+    "rendimento_composto": 5.43603904025284,
+    "sharpe_365": 1.8054236004589987,
+    "discesa_fine_giorno": -0.35988891872816153,
+    "per_anno_composto": {
+     "2024": 0.017947842057218555,
+     "2025": 1.4634535159814566,
+     "2026": 1.5665443422373864
+    },
+    "sharpe_per_anno": {
+     "2025": 1.8797760700550528,
+     "2026": 1.7439093536496972
+    },
+    "giorni": 714,
+    "perdite_somma": -7.24769388313074,
+    "giorni_in_perdita": 323,
+    "guadagno_annuo_composto": 1.5904158460116897,
+    "spese_l_anno_punti": 0.419024957427354,
+    "media_giorno_punti": 0.3167043113735859,
+    "giorno_peggiore": -0.12964211256297725,
+    "diff_settimane_contro_G1_stessa_esecuzione": {
+     "media_punti": 0.8264261069045233,
+     "t_settimane_efficaci": 1.1175581149950122,
+     "settimane": 102,
+     "settimane_efficaci": 104.39236890942105
+    },
+    "diff_settimane_contro_G1_tocco": {
+     "media_punti": 0.7382593000710431,
+     "t_settimane_efficaci": 1.0137978832199523,
+     "settimane": 102,
+     "settimane_efficaci": 108.12849015763642
+    },
+    "diff_giorni_media_punti": 0.10805614424787462
+   },
+   "T1_m": {
+    "rendimento_composto": 3.6027338409141594,
+    "sharpe_365": 2.132090026921142,
+    "discesa_fine_giorno": -0.31977412359901325,
+    "per_anno_composto": {
+     "2024": 0.017937968360179912,
+     "2025": 1.5636573578567567,
+     "2026": 0.7637400175781877
+    },
+    "sharpe_per_anno": {
+     "2025": 2.787228417419405,
+     "2026": 1.5595047295576925
+    },
+    "giorni": 714,
+    "perdite_somma": -4.793921154525562,
+    "giorni_in_perdita": 312,
+    "guadagno_annuo_composto": 1.182411694412206,
+    "spese_l_anno_punti": 0.19308392747485653,
+    "media_giorno_punti": 0.2362964278007737,
+    "giorno_peggiore": -0.08222766410805635,
+    "diff_settimane_contro_G1_stessa_esecuzione": {
+     "media_punti": 0.19821856515809616,
+     "t_settimane_efficaci": 1.20287672614261,
+     "settimane": 102,
+     "settimane_efficaci": 113.96133673937972
+    },
+    "diff_settimane_contro_G1_tocco": {
+     "media_punti": 0.11005175832461585,
+     "t_settimane_efficaci": 0.6934051263394143,
+     "settimane": 102,
+     "settimane_efficaci": 141.9262377541272
+    },
+    "diff_giorni_media_punti": 0.027648260675062403
+   }
+  }
+ },
+ "orario_conteggi": {
+  "monete_senza_ore": 76,
+  "monete_usate": 458
+ }
+}
