@@ -322,3 +322,8 @@ Stime nostre, non misure (guadagno atteso = punti l'anno se riesce × probabilit
 * **Rotolamento dei fondi sulle materie prime** (UNG, USO: corto del fondo con costo di rotolamento): senza la curva dei futures non c'è un segnale, e corto tenuto a lungo perde nei picchi (2021-2022); si riapre se si trova una fonte gratuita della curva.
 * **Dato a pagamento da chiedere**: elenco storico del Russell 2000 (FTSE Russell, costo da chiedere); opzioni storiche prima del 2024 (Cboe DataShop o OptionMetrics, costo da chiedere: serve per vendere premio su singoli titoli); notizie datate prima del 2025 (nessuna fonte gratuita).
 * **Idee non scritte perché già nel registro**: finestra di fine trimestre dei fondi (prova 20, famiglia vetrina), frazionamenti (20), rapporti fra le due classi (99), cambi di dividendo (87), reverse split (109).
+
+**Esiti del 19 dicembre, sera (dopo il calcolo)**
+* 114 (fine del silenzio dopo la quotazione): +1 punto base per evento contro 44 di costi; la data spostata fa come quella vera. Chiusa; se l'effetto c'era, c'era solo nel 2016-2019.
+* 115 (aste del Tesoro): comprare dopo l'asta perde ogni anno (−1,72, anche −0,46 senza costi); il contrario non copre i costi di 0,14% a giro. Chiusa.
+* Lezione del giorno (8 prove, 108-115): con i dati gratuiti e i costi veri, le regole sullo SPY e gli eventi semplici non bastano. Le promosse restano 13, 20, 50, 56, 88, 96.
