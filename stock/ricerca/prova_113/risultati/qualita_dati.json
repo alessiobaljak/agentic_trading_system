@@ -1,0 +1,38 @@
+{
+ "VIX": {
+  "vuoti_grezzi": 0,
+  "max_di_fila": 0,
+  "vuoti_rimasti": 0,
+  "quota_vuoti_rimasti": 0.0,
+  "giorni": 2264,
+  "max_di_fila_dopo_riempimento": 0,
+  "max_di_fila_grezzo": 0
+ },
+ "MOVE": {
+  "vuoti_grezzi": 0,
+  "max_di_fila": 0,
+  "vuoti_rimasti": 0,
+  "quota_vuoti_rimasti": 0.0,
+  "giorni": 2264,
+  "max_di_fila_dopo_riempimento": 0,
+  "max_di_fila_grezzo": 2
+ },
+ "OVX": {
+  "vuoti_grezzi": 0,
+  "max_di_fila": 0,
+  "vuoti_rimasti": 0,
+  "quota_vuoti_rimasti": 0.0,
+  "giorni": 2264,
+  "max_di_fila_dopo_riempimento": 0,
+  "max_di_fila_grezzo": 0
+ },
+ "GVZ": {
+  "vuoti_grezzi": 0,
+  "max_di_fila": 0,
+  "vuoti_rimasti": 0,
+  "quota_vuoti_rimasti": 0.0,
+  "giorni": 2264,
+  "max_di_fila_dopo_riempimento": 0,
+  "max_di_fila_grezzo": 0
+ }
+}

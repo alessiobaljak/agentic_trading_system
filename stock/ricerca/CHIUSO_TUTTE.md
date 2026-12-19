@@ -114,3 +114,6 @@ una serie: 97 e 100 bocciate dai costi, 107 ferma per i dati), quindi non potreb
 * 109: V3 (raggruppamenti venduti allo scoperto, tenuti 126 giorni, coperti con lo SPY), Sharpe oltre i contanti 0,89 contro 0,75 dello SPY
   nel calcolo della prova, tipo sul conto con i contanti dentro. Prima del paper, se promossa, va dal revisore delle prove (discesa -61%,
   tre corti con perdite di 2,5-3,2 volte la posizione da verificare, titoli ritirati mancanti).
+* 113 (fissata il 19 dicembre, pomeriggio, PRIMA di aprire): V6 «tre luci» (quota di SPY = segnali spenti su 3: MOVE sopra l'80° percentile,
+  volatilità a 21 giorni dello SPY sopra l'80° percentile, SPY sotto la media a 200 giorni; ordine all'apertura di t+2), Sharpe oltre i contanti
+  0,92 contro 0,73 dello SPY nel 2016-2024, tipo C0 (contanti dentro sulla parte non investita, tolti ogni giorno).
