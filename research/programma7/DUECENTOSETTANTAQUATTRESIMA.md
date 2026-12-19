@@ -70,3 +70,22 @@ con la serie dei giorni di ogni regola (`giorni_<segnale>_<azione>.csv.gz`, colo
 
 ## Conto delle prove
 57 varianti, una famiglia: «ridurre l'esposizione di G1 con un segnale noto a mezzanotte».
+
+## Chiuso prima del calcolo (verifica di strategy-researcher, 19 dicembre 2026; letture della sessione principale)
+Si accettano **tutte le 19 proposte** di `verifica_duecentosettantaquattresima.md`, così come sono scritte lì (quel file fa parte delle
+regole), con una sola correzione: la scelta del 2021 si scrive in `risultati_duecentosettantaquattresima/scelta_2021.json` prima di calcolare le
+misure del 2022-2024; il registro lo scrive solo la sessione principale. Le principali:
+1. «Sopra» e «sotto» sempre stretti; S4 con la chiusura `i-1` dentro la media; un controllo automatico azzera le righe del pannello da `i`
+   in poi e verifica che i segnali del giorno k non cambino.
+2. S5: denominatore = monete dell'universo del giorno con le due chiusure finite; con 0 monete la regola non agisce.
+3. S6 con `W1[k-1]` senza il 300% e `R[k-1]` (−2% è del lato venduto, non del conto); S7 con il rendimento del giorno k-1 della base
+   riprodotta (`< 0` stretto; i giorni fermi dopo lo stop non accendono); il 4 gennaio 2021 S6 e S7 non agiscono.
+4. Pesi della regola `W_r = W1 · 1,5 · f`; `te.conto`, `spese_a_limite` e `apertura` si rifanno su `W_r`; candele orarie e `nz` dai pesi senza
+   regola, con `w = W_r[:, nz]`.
+5. Una corsa sola e continua per regola dal 2021 al 2024: lo stato dello stop passa al 2022-2024 (scritto come limite). Parità del 2021: 0,001
+   sul composto, poi meno giorni accesi, poi l'ordine della tabella.
+6. Punti 1-4: composto e anni sui 1.094 giorni del 2022-2024, «più alto» stretto; Sharpe con `ddof=1` e √365, giorni fermi compresi, `≥`
+   senza tolleranza; punto 3 = somma dei rendimenti negativi in valore assoluto, stretto; discesa `dd_regola ≥ dd_G1 − 0,03`.
+7. Esame: le 57 serie in `nuove` come nella 257, la scelta come candidata; si scrive quante famiglie conta `asticella`. Accanto, senza peso,
+   i numeri del solo 2022-2024.
+8. Controllo del motore: capitale finale entro lo 0,1% di `base_G1` e stessi giorni di stop.
