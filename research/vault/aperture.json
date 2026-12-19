@@ -34,5 +34,9 @@
  "273": {
   "aperto": "2026-12-19 10:55 UTC",
   "motivo": "Il proprietario, 19 dicembre 2026, alla domanda «Provo la presa a 3 volte la volatilità, senza stop, sul 2025-2026 come eccezione?»: «Prova sul 2025-2026». Programma duecentosettantatreesima_chiuso.py (commit 0c8b900) controllato sullo sviluppo prima dell apertura (a=3 x52,41, a=2 x11,84); nessuna decisione prima di mostrare i numeri."
+ },
+ "275": {
+  "aperto": "2026-12-19 17:45 UTC",
+  "motivo": "decisione del proprietario del 19 dicembre 2026 («Apri periodo chiuso»), dopo la revisione PASS tecnico; programma 81ac518 controllato sullo sviluppo"
  }
 }
