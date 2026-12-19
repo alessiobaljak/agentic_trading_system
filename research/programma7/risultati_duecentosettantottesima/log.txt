@@ -1,0 +1,33 @@
+[pronto] 3s: pesi_e senza filtro = W11 e W5 esatti
+[controllo G11] finale 31.3438 contro 31.3438 diff 1.11e-16 (max 2.22e-16) stop [(19734, 14)] fermi [19735, 19736].. -> True
+[controllo F5] finale 29.2131 contro 29.2131 diff 0.00e+00 (max 2.22e-16) stop [(18671, 3), (19734, 14)] fermi [18672, 18673, 18674].. -> True
+[G11_T1_e] 69s finale 27.020
+[G11_T1_s] 81s finale 107.194
+[G11_T1_m] 98s finale 45.902
+[G11_T2_e] 112s finale 21.252
+[G11_T2_s] 127s finale 86.862
+[G11_T2_m] 146s finale 43.033
+[G11_T3_e] 160s finale 25.750
+[G11_T3_s] 175s finale 42.417
+[G11_T3_m] 195s finale 33.202
+[G11_T4_e] 211s finale 22.431
+[G11_T4_s] 227s finale 2.457
+[G11_T4_m] 248s finale 17.828
+[F5_T1_e] 251s finale 31.362
+[F5_T1_s] 255s finale 91.560
+[F5_T1_m] 258s finale 36.583
+[F5_T2_e] 261s finale 30.201
+[F5_T2_s] 264s finale 27.114
+[F5_T2_m] 268s finale 28.586
+[F5_T3_e] 271s finale 28.399
+[F5_T3_s] 274s finale 18.295
+[F5_T3_m] 278s finale 24.699
+[F5_T4_e] 280s finale 20.313
+[F5_T4_s] 284s finale 27.779
+[F5_T4_m] 288s finale 27.682
+SCELTA SUL 2021: G11 T1_s (2021 +11.357; senza filtro +6.955; parita ['T1_s']); F5 T2_e (2021 +4.543; senza filtro +4.153; parita ['T2_e'])
+G11 senza filtro: 2021-24 +30.34 2022-24 +2.94 sharpe22-24 1.48 perdite -6.339 disc -0.421
+  scelta T1_s: 22-24 +7.67 sh 1.73 perd -8.139 disc -0.366 punti 11011 -> non promettente
+F5 senza filtro: 2021-24 +28.21 2022-24 +4.67 sharpe22-24 1.83 perdite -6.385 disc -0.430
+  scelta T2_e: 22-24 +4.45 sh 1.55 perd -7.463 disc -0.539 punti 00000 -> non promettente
+FINITA 732s

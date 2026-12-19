@@ -1,0 +1,1199 @@
+{
+ "base": {
+  "G11": {
+   "comp": 2.9401332665587048,
+   "sharpe": 1.4818190091776684,
+   "perdite": -6.339415745252047,
+   "giorni_perdita": 513,
+   "disc": -0.4214580590445205,
+   "per_anno": {
+    "2021": 6.955008640423325,
+    "2022": 0.8552507954792536,
+    "2023": 0.0796932282931253,
+    "2024": 0.9670160660896687
+   },
+   "mb": {
+    "rendimento_composto": 30.343794179893877,
+    "equity_finale": 31.343794179893877,
+    "sharpe_365": 2.2217851841320004,
+    "discesa_con_chiusure_orarie": -0.4214580590445205,
+    "discesa_fine_giorno": -0.41903101976758617,
+    "per_anno_composto": {
+     "2021": 6.955008640423325,
+     "2022": 0.8552507954792536,
+     "2023": 0.0796932282931253,
+     "2024": 0.9670160660896687
+    },
+    "giorni": 1456,
+    "giorni_fermi": 2,
+    "costo_medio_giorno_punti": 0.0004004292494640679,
+    "costo_annuo_punti": 0.1461566760543848,
+    "chiusure_soglia": 0,
+    "stop_scatti": 1,
+    "giorno_peggiore": -0.12421183211401499
+   }
+  },
+  "F5": {
+   "comp": 4.6689867043414335,
+   "sharpe": 1.8253722858789996,
+   "perdite": -6.38458774385024,
+   "giorni_perdita": 493,
+   "disc": -0.42966503990992044,
+   "per_anno": {
+    "2021": 4.153147268066119,
+    "2022": 0.5783592360630199,
+    "2023": 0.5027146931133077,
+    "2024": 1.3901384016866185
+   },
+   "mb": {
+    "rendimento_composto": 28.21312334818011,
+    "equity_finale": 29.21312334818011,
+    "sharpe_365": 2.1464341271012914,
+    "discesa_con_chiusure_orarie": -0.42966503990992044,
+    "discesa_fine_giorno": -0.4190832525419492,
+    "per_anno_composto": {
+     "2021": 4.153147268066119,
+     "2022": 0.5783592360630199,
+     "2023": 0.5027146931133077,
+     "2024": 1.3901384016866185
+    },
+    "giorni": 1456,
+    "giorni_fermi": 10,
+    "costo_medio_giorno_punti": 0.0001347931439583331,
+    "costo_annuo_punti": 0.04919949754479158,
+    "chiusure_soglia": 0,
+    "stop_scatti": 2,
+    "giorno_peggiore": -0.16201906199634197
+   }
+  }
+ },
+ "tabella": {
+  "G11": [
+   {
+    "variante": "G11_T1_e",
+    "comp_2021_2024": 26.020244933915738,
+    "comp_2022_2024": 3.065904211984286,
+    "per_anno": {
+     "2021": 5.64556849477008,
+     "2022": 0.7869284455950054,
+     "2023": 0.3967205950662689,
+     "2024": 0.6290726167989951
+    },
+    "sharpe_2022_2024": 1.2693980887658236,
+    "sharpe_2021_2024": 1.819089814758471,
+    "perdite_2022_2024": -7.811104454642514,
+    "giorni_perdita_2022_2024": 506,
+    "discesa_orarie_2021_2024": -0.4614219326893563,
+    "costo_annuo_punti": 0.1347754034759006,
+    "costo_medio_giorno_punti": 0.0003692476807558921,
+    "stop": 3,
+    "tolte_media_comprati": 7.097527472527473,
+    "tolte_media_venduti": 6.27815934065934,
+    "dimezzate_media_comprati": 0.0,
+    "dimezzate_media_venduti": 0.0,
+    "lati_spenti_dai_5_comprati": 1,
+    "lati_spenti_dai_5_venduti": 17,
+    "comp_2021": 5.64556849477008,
+    "diff_settimane_2021_2024": {
+     "media": 0.00047700118974251056,
+     "t_efficaci": 0.17698623622924192,
+     "settimane_efficaci": 257.6981915956059
+    },
+    "diff_settimane_2022_2024": {
+     "media": 0.0008221802548807347,
+     "t_efficaci": 0.26818834999487623,
+     "settimane_efficaci": 130.80600916885749
+    },
+    "p1_comp_e_2_anni_su_3": false,
+    "p2_sharpe": false,
+    "p3_perdite": false,
+    "p4_discesa": false,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "G11_T1_s",
+    "comp_2021_2024": 106.19366001206036,
+    "comp_2022_2024": 7.674788551528893,
+    "per_anno": {
+     "2021": 11.3569190620984,
+     "2022": 1.2657970791160693,
+     "2023": 0.4585427958730237,
+     "2024": 1.6249359361007611
+    },
+    "sharpe_2022_2024": 1.7306904740383973,
+    "sharpe_2021_2024": 2.4486276528270756,
+    "perdite_2022_2024": -8.139255805204588,
+    "giorni_perdita_2022_2024": 529,
+    "discesa_orarie_2021_2024": -0.3663247292328997,
+    "costo_annuo_punti": 0.28000180265728014,
+    "costo_medio_giorno_punti": 0.0007671282264583017,
+    "stop": 1,
+    "tolte_media_comprati": 7.212912087912088,
+    "tolte_media_venduti": 5.3791208791208796,
+    "dimezzate_media_comprati": 0.0,
+    "dimezzate_media_venduti": 0.0,
+    "lati_spenti_dai_5_comprati": 393,
+    "lati_spenti_dai_5_venduti": 384,
+    "comp_2021": 11.3569190620984,
+    "diff_settimane_2021_2024": {
+     "media": 0.007183672181553965,
+     "t_efficaci": 2.4491191037146325,
+     "settimane_efficaci": 292.75467129779935
+    },
+    "diff_settimane_2022_2024": {
+     "media": 0.0061637867931762765,
+     "t_efficaci": 1.7255462316450925,
+     "settimane_efficaci": 199.0186101127923
+    },
+    "p1_comp_e_2_anni_su_3": true,
+    "p2_sharpe": true,
+    "p3_perdite": false,
+    "p4_discesa": true,
+    "p5_esame": true,
+    "esame": {
+     "esito": "PROMETTENTE",
+     "probabilita": 0.8917460456622583,
+     "t": 3.925622409375093,
+     "settimane_efficaci": 166,
+     "esame_intero": {
+      "probabilita": 0.8917460456622583,
+      "t": 3.925622409375093,
+      "settimane_efficaci": 166,
+      "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+      "rapporto": 0.7986487615812664,
+      "ritardi": 4,
+      "t_semplice": 4.392690581154886,
+      "v": "simmetrica, senza le serie bocciate dal revisore",
+      "per_anno": {
+       "2021": 11.3569190620984,
+       "2022": 1.2657970791160693,
+       "2023": 0.4585427958730237,
+       "2024": 1.6249359361007611
+      },
+      "ogni_anno_positivo": true,
+      "esito": "PROMETTENTE"
+     }
+    },
+    "esame_con_12_non_ufficiale": {
+     "esito": "PROMETTENTE",
+     "probabilita": 0.8917460456622583,
+     "t": 3.925622409375093,
+     "N": null,
+     "V": null
+    },
+    "esito": "non promettente"
+   },
+   {
+    "variante": "G11_T1_m",
+    "comp_2021_2024": 44.901679313013034,
+    "comp_2022_2024": 4.106643871610118,
+    "per_anno": {
+     "2021": 7.98861962319301,
+     "2022": 1.0295349470668587,
+     "2023": 0.1566575085351365,
+     "2024": 1.175375618063725
+    },
+    "sharpe_2022_2024": 1.6767267803163934,
+    "sharpe_2021_2024": 2.414383832881693,
+    "perdite_2022_2024": -6.315646820033107,
+    "giorni_perdita_2022_2024": 517,
+    "discesa_orarie_2021_2024": -0.3874411117214869,
+    "costo_annuo_punti": 0.17359796807524092,
+    "costo_medio_giorno_punti": 0.0004756108714390162,
+    "stop": 1,
+    "tolte_media_comprati": 0.0,
+    "tolte_media_venduti": 0.0,
+    "dimezzate_media_comprati": 7.212912087912088,
+    "dimezzate_media_venduti": 5.3791208791208796,
+    "lati_spenti_dai_5_comprati": 393,
+    "lati_spenti_dai_5_venduti": 384,
+    "comp_2021": 7.98861962319301,
+    "diff_settimane_2021_2024": {
+     "media": 0.001953434454817015,
+     "t_efficaci": 2.3552170370175074,
+     "settimane_efficaci": 308.077654525161
+    },
+    "diff_settimane_2022_2024": {
+     "media": 0.0017972052946620765,
+     "t_efficaci": 1.872207035997844,
+     "settimane_efficaci": 219.6254198318179
+    },
+    "p1_comp_e_2_anni_su_3": true,
+    "p2_sharpe": true,
+    "p3_perdite": true,
+    "p4_discesa": true,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "G11_T2_e",
+    "comp_2021_2024": 20.251537380110936,
+    "comp_2022_2024": 3.079352902782408,
+    "per_anno": {
+     "2021": 4.2095363864243955,
+     "2022": 0.964982544055331,
+     "2023": -0.05071988412457196,
+     "2024": 1.1869466912985889
+    },
+    "sharpe_2022_2024": 1.3399958846493958,
+    "sharpe_2021_2024": 1.7643865355166548,
+    "perdite_2022_2024": -7.335812001940679,
+    "giorni_perdita_2022_2024": 512,
+    "discesa_orarie_2021_2024": -0.41468985787119905,
+    "costo_annuo_punti": 0.14122729768090472,
+    "costo_medio_giorno_punti": 0.0003869241032353554,
+    "stop": 2,
+    "tolte_media_comprati": 5.396978021978022,
+    "tolte_media_venduti": 5.719093406593407,
+    "dimezzate_media_comprati": 0.0,
+    "dimezzate_media_venduti": 0.0,
+    "lati_spenti_dai_5_comprati": 1,
+    "lati_spenti_dai_5_venduti": 10,
+    "comp_2021": 4.2095363864243955,
+    "diff_settimane_2021_2024": {
+     "media": -0.001000109628451844,
+     "t_efficaci": -0.504040276750869,
+     "settimane_efficaci": 313.48371249693486
+    },
+    "diff_settimane_2022_2024": {
+     "media": 0.0005646385133039262,
+     "t_efficaci": 0.30581710403223616,
+     "settimane_efficaci": 173.55190891578442
+    },
+    "p1_comp_e_2_anni_su_3": true,
+    "p2_sharpe": false,
+    "p3_perdite": false,
+    "p4_discesa": true,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "G11_T2_s",
+    "comp_2021_2024": 85.8618445320355,
+    "comp_2022_2024": 7.422195373025364,
+    "per_anno": {
+     "2021": 9.313444498121822,
+     "2022": 3.4098639947263685,
+     "2023": -0.21788232043671518,
+     "2024": 1.4419007770055283
+    },
+    "sharpe_2022_2024": 1.079834581360962,
+    "sharpe_2021_2024": 1.6115854163341705,
+    "perdite_2022_2024": -8.03677086567648,
+    "giorni_perdita_2022_2024": 509,
+    "discesa_orarie_2021_2024": -0.48540998247031475,
+    "costo_annuo_punti": 0.3291532389672524,
+    "costo_medio_giorno_punti": 0.0009017896958006915,
+    "stop": 3,
+    "tolte_media_comprati": 6.866071428571429,
+    "tolte_media_venduti": 5.535714285714286,
+    "dimezzate_media_comprati": 0.0,
+    "dimezzate_media_venduti": 0.0,
+    "lati_spenti_dai_5_comprati": 389,
+    "lati_spenti_dai_5_venduti": 443,
+    "comp_2021": 9.313444498121822,
+    "diff_settimane_2021_2024": {
+     "media": 0.008658735146238276,
+     "t_efficaci": 1.2986914135296623,
+     "settimane_efficaci": 222.43498200344084
+    },
+    "diff_settimane_2022_2024": {
+     "media": 0.009288198841329094,
+     "t_efficaci": 1.0820954835229215,
+     "settimane_efficaci": 165.7460614060948
+    },
+    "p1_comp_e_2_anni_su_3": true,
+    "p2_sharpe": false,
+    "p3_perdite": false,
+    "p4_discesa": false,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "G11_T2_m",
+    "comp_2021_2024": 42.0331937431802,
+    "comp_2022_2024": 3.78929183073594,
+    "per_anno": {
+     "2021": 7.985293706056655,
+     "2022": 1.2066577780336716,
+     "2023": -0.018513238902632123,
+     "2024": 1.2113214053673498
+    },
+    "sharpe_2022_2024": 1.5504917234678226,
+    "sharpe_2021_2024": 2.3064740989483012,
+    "perdite_2022_2024": -6.436905689809308,
+    "giorni_perdita_2022_2024": 512,
+    "discesa_orarie_2021_2024": -0.40796774378718703,
+    "costo_annuo_punti": 0.18983806130477393,
+    "costo_medio_giorno_punti": 0.0005201042775473258,
+    "stop": 1,
+    "tolte_media_comprati": 0.0,
+    "tolte_media_venduti": 0.0,
+    "dimezzate_media_comprati": 6.866071428571429,
+    "dimezzate_media_venduti": 5.535714285714286,
+    "lati_spenti_dai_5_comprati": 389,
+    "lati_spenti_dai_5_venduti": 443,
+    "comp_2021": 7.985293706056655,
+    "diff_settimane_2021_2024": {
+     "media": 0.0017421278932773824,
+     "t_efficaci": 1.7306103445298129,
+     "settimane_efficaci": 225.4092937289952
+    },
+    "diff_settimane_2022_2024": {
+     "media": 0.001527429127097832,
+     "t_efficaci": 1.3314228420721068,
+     "settimane_efficaci": 158.74678439398357
+    },
+    "p1_comp_e_2_anni_su_3": true,
+    "p2_sharpe": true,
+    "p3_perdite": false,
+    "p4_discesa": true,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "G11_T3_e",
+    "comp_2021_2024": 24.750168136072265,
+    "comp_2022_2024": 4.2809761450944235,
+    "per_anno": {
+     "2021": 3.87602432364554,
+     "2022": 0.969487019979034,
+     "2023": 0.2663151777781758,
+     "2024": 1.1174797733799755
+    },
+    "sharpe_2022_2024": 1.2593616318051963,
+    "sharpe_2021_2024": 1.6450675243437816,
+    "perdite_2022_2024": -8.278654367564489,
+    "giorni_perdita_2022_2024": 501,
+    "discesa_orarie_2021_2024": -0.48264171180801685,
+    "costo_annuo_punti": 0.1305316478282264,
+    "costo_medio_giorno_punti": 0.00035762095295404495,
+    "stop": 3,
+    "tolte_media_comprati": 8.109203296703297,
+    "tolte_media_venduti": 6.2864010989010985,
+    "dimezzate_media_comprati": 0.0,
+    "dimezzate_media_venduti": 0.0,
+    "lati_spenti_dai_5_comprati": 2,
+    "lati_spenti_dai_5_venduti": 26,
+    "comp_2021": 3.87602432364554,
+    "diff_settimane_2021_2024": {
+     "media": 0.0006763611080108004,
+     "t_efficaci": 0.21014545840943025,
+     "settimane_efficaci": 273.28984686752705
+    },
+    "diff_settimane_2022_2024": {
+     "media": 0.0033710727425638786,
+     "t_efficaci": 1.0169175746441779,
+     "settimane_efficaci": 232.71817061462903
+    },
+    "p1_comp_e_2_anni_su_3": true,
+    "p2_sharpe": false,
+    "p3_perdite": false,
+    "p4_discesa": false,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "G11_T3_s",
+    "comp_2021_2024": 41.41704428292006,
+    "comp_2022_2024": 3.6055240657896928,
+    "per_anno": {
+     "2021": 8.210036399114323,
+     "2022": 0.3328113774185193,
+     "2023": 0.7338027806169014,
+     "2024": 0.9930154688362756
+    },
+    "sharpe_2022_2024": 1.2919837169450374,
+    "sharpe_2021_2024": 2.015195112240509,
+    "perdite_2022_2024": -9.004104309146818,
+    "giorni_perdita_2022_2024": 541,
+    "discesa_orarie_2021_2024": -0.3908765948031805,
+    "costo_annuo_punti": 0.2424120922878337,
+    "costo_medio_giorno_punti": 0.0006641427185968046,
+    "stop": 2,
+    "tolte_media_comprati": 7.822115384615385,
+    "tolte_media_venduti": 4.657967032967033,
+    "dimezzate_media_comprati": 0.0,
+    "dimezzate_media_venduti": 0.0,
+    "lati_spenti_dai_5_comprati": 345,
+    "lati_spenti_dai_5_venduti": 393,
+    "comp_2021": 8.210036399114323,
+    "diff_settimane_2021_2024": {
+     "media": 0.0026924998501417978,
+     "t_efficaci": 0.7161283405177871,
+     "settimane_efficaci": 188.77000713902027
+    },
+    "diff_settimane_2022_2024": {
+     "media": 0.0024456234268675514,
+     "t_efficaci": 0.5349221145976932,
+     "settimane_efficaci": 133.36896522165404
+    },
+    "p1_comp_e_2_anni_su_3": true,
+    "p2_sharpe": false,
+    "p3_perdite": false,
+    "p4_discesa": true,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "G11_T3_m",
+    "comp_2021_2024": 32.2022015307595,
+    "comp_2022_2024": 2.8185444737056597,
+    "per_anno": {
+     "2021": 7.694988826079806,
+     "2022": 0.7196316482510738,
+     "2023": 0.10423682076319962,
+     "2024": 1.0109450302362673
+    },
+    "sharpe_2022_2024": 1.4252119146348678,
+    "sharpe_2021_2024": 2.2259655763297848,
+    "perdite_2022_2024": -6.610845406335829,
+    "giorni_perdita_2022_2024": 527,
+    "discesa_orarie_2021_2024": -0.4085346712398863,
+    "costo_annuo_punti": 0.16490135756407373,
+    "costo_medio_giorno_punti": 0.00045178454127143484,
+    "stop": 1,
+    "tolte_media_comprati": 0.0,
+    "tolte_media_venduti": 0.0,
+    "dimezzate_media_comprati": 7.822115384615385,
+    "dimezzate_media_venduti": 4.657967032967033,
+    "lati_spenti_dai_5_comprati": 345,
+    "lati_spenti_dai_5_venduti": 393,
+    "comp_2021": 7.694988826079806,
+    "diff_settimane_2021_2024": {
+     "media": 0.000341995777385178,
+     "t_efficaci": 0.4248435607756418,
+     "settimane_efficaci": 221.8051281654783
+    },
+    "diff_settimane_2022_2024": {
+     "media": -8.546882737565681e-05,
+     "t_efficaci": -0.09856909747419151,
+     "settimane_efficaci": 156.95594983141999
+    },
+    "p1_comp_e_2_anni_su_3": false,
+    "p2_sharpe": false,
+    "p3_perdite": false,
+    "p4_discesa": true,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "G11_T4_e",
+    "comp_2021_2024": 21.431176168820812,
+    "comp_2022_2024": 3.7039289546284513,
+    "per_anno": {
+     "2021": 3.7686043699171003,
+     "2022": 0.8438372784692987,
+     "2023": 0.1293424329606243,
+     "2024": 1.2589806782744852
+    },
+    "sharpe_2022_2024": 1.53933456483071,
+    "sharpe_2021_2024": 1.8958292368324703,
+    "perdite_2022_2024": -6.812201742613725,
+    "giorni_perdita_2022_2024": 506,
+    "discesa_orarie_2021_2024": -0.4153975923230022,
+    "costo_annuo_punti": 0.1396586513248376,
+    "costo_medio_giorno_punti": 0.0003826264419858564,
+    "stop": 2,
+    "tolte_media_comprati": 2.980769230769231,
+    "tolte_media_venduti": 3.467032967032967,
+    "dimezzate_media_comprati": 0.0,
+    "dimezzate_media_venduti": 0.0,
+    "lati_spenti_dai_5_comprati": 2,
+    "lati_spenti_dai_5_venduti": 1,
+    "comp_2021": 3.7686043699171003,
+    "diff_settimane_2021_2024": {
+     "media": -0.001312754700756916,
+     "t_efficaci": -0.7131676412207798,
+     "settimane_efficaci": 203.87188317213017
+    },
+    "diff_settimane_2022_2024": {
+     "media": 0.0012774012109275645,
+     "t_efficaci": 0.959612150349515,
+     "settimane_efficaci": 146.7655833980151
+    },
+    "p1_comp_e_2_anni_su_3": true,
+    "p2_sharpe": true,
+    "p3_perdite": false,
+    "p4_discesa": true,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "G11_T4_s",
+    "comp_2021_2024": 1.457459629525037,
+    "comp_2022_2024": -0.47887676844904803,
+    "per_anno": {
+     "2021": 3.7156977097551698,
+     "2022": 0.048918734853385715,
+     "2023": -0.42183877853122653,
+     "2024": -0.14069046135140362
+    },
+    "sharpe_2022_2024": -0.24170686694150234,
+    "sharpe_2021_2024": 0.6864260183273955,
+    "perdite_2022_2024": -9.419500100484536,
+    "giorni_perdita_2022_2024": 540,
+    "discesa_orarie_2021_2024": -0.8069944990889839,
+    "costo_annuo_punti": 0.44219467896261905,
+    "costo_medio_giorno_punti": 0.0012114922711304631,
+    "stop": 5,
+    "tolte_media_comprati": 7.28021978021978,
+    "tolte_media_venduti": 5.540521978021978,
+    "dimezzate_media_comprati": 0.0,
+    "dimezzate_media_venduti": 0.0,
+    "lati_spenti_dai_5_comprati": 360,
+    "lati_spenti_dai_5_venduti": 454,
+    "comp_2021": 3.7156977097551698,
+    "diff_settimane_2021_2024": {
+     "media": -0.011697087069189437,
+     "t_efficaci": -3.718787285973551,
+     "settimane_efficaci": 192.84863601542204
+    },
+    "diff_settimane_2022_2024": {
+     "media": -0.012648213699425814,
+     "t_efficaci": -3.7975875035771143,
+     "settimane_efficaci": 150.4088907146884
+    },
+    "p1_comp_e_2_anni_su_3": false,
+    "p2_sharpe": false,
+    "p3_perdite": false,
+    "p4_discesa": false,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "G11_T4_m",
+    "comp_2021_2024": 16.828366696667324,
+    "comp_2022_2024": 1.4810994727522537,
+    "per_anno": {
+     "2021": 6.185671873482175,
+     "2022": 0.6590103101231526,
+     "2023": -0.04799045291899984,
+     "2024": 0.5709189830907799
+    },
+    "sharpe_2022_2024": 1.0239954575662795,
+    "sharpe_2021_2024": 1.8697293673165412,
+    "perdite_2022_2024": -6.781294740655343,
+    "giorni_perdita_2022_2024": 522,
+    "discesa_orarie_2021_2024": -0.4385753949255028,
+    "costo_annuo_punti": 0.21444196439293842,
+    "costo_medio_giorno_punti": 0.0005875122312135299,
+    "stop": 1,
+    "tolte_media_comprati": 0.0,
+    "tolte_media_venduti": 0.0,
+    "dimezzate_media_comprati": 7.28021978021978,
+    "dimezzate_media_venduti": 5.540521978021978,
+    "lati_spenti_dai_5_comprati": 360,
+    "lati_spenti_dai_5_venduti": 454,
+    "comp_2021": 6.185671873482175,
+    "diff_settimane_2021_2024": {
+     "media": -0.0028089574653200494,
+     "t_efficaci": -3.2185386221061236,
+     "settimane_efficaci": 200.55418294126383
+    },
+    "diff_settimane_2022_2024": {
+     "media": -0.0030621555687592042,
+     "t_efficaci": -3.3146106025451214,
+     "settimane_efficaci": 161.7813043402436
+    },
+    "p1_comp_e_2_anni_su_3": false,
+    "p2_sharpe": false,
+    "p3_perdite": false,
+    "p4_discesa": true,
+    "esito": "non scelta"
+   }
+  ],
+  "F5": [
+   {
+    "variante": "F5_T1_e",
+    "comp_2021_2024": 30.361601127706855,
+    "comp_2022_2024": 7.2435589986692115,
+    "per_anno": {
+     "2021": 2.8043763783057476,
+     "2022": 0.6334782547001121,
+     "2023": 0.3806049508679754,
+     "2024": 2.655375247400009
+    },
+    "sharpe_2022_2024": 1.8804237122066259,
+    "sharpe_2021_2024": 1.9136927259815206,
+    "perdite_2022_2024": -7.401319514742173,
+    "giorni_perdita_2022_2024": 483,
+    "discesa_orarie_2021_2024": -0.4171434786056172,
+    "costo_annuo_punti": 0.055070953171112484,
+    "costo_medio_giorno_punti": 0.00015087932375647256,
+    "stop": 2,
+    "tolte_media_comprati": 6.028846153846154,
+    "tolte_media_venduti": 6.822115384615385,
+    "dimezzate_media_comprati": 0.0,
+    "dimezzate_media_venduti": 0.0,
+    "lati_spenti_dai_5_comprati": 1,
+    "lati_spenti_dai_5_venduti": 6,
+    "comp_2021": 2.8043763783057476,
+    "diff_settimane_2021_2024": {
+     "media": 0.0010921023829422278,
+     "t_efficaci": 0.39679371602848174,
+     "settimane_efficaci": 191.80337891956725
+    },
+    "diff_settimane_2022_2024": {
+     "media": 0.003146216890206183,
+     "t_efficaci": 1.1114986036752437,
+     "settimane_efficaci": 128.0589618834468
+    },
+    "p1_comp_e_2_anni_su_3": true,
+    "p2_sharpe": true,
+    "p3_perdite": false,
+    "p4_discesa": true,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "F5_T1_s",
+    "comp_2021_2024": 90.56013283272684,
+    "comp_2022_2024": 24.410402270586047,
+    "per_anno": {
+     "2021": 2.603253968895756,
+     "2022": 1.4147486959904318,
+     "2023": 1.9073343801924398,
+     "2024": 2.619466956870885
+    },
+    "sharpe_2022_2024": 2.4269254601078702,
+    "sharpe_2021_2024": 2.332108621359532,
+    "perdite_2022_2024": -8.12026365113213,
+    "giorni_perdita_2022_2024": 503,
+    "discesa_orarie_2021_2024": -0.37768341448601206,
+    "costo_annuo_punti": 0.07232647798875233,
+    "costo_medio_giorno_punti": 0.0001981547342157598,
+    "stop": 2,
+    "tolte_media_comprati": 6.706730769230769,
+    "tolte_media_venduti": 5.389423076923077,
+    "dimezzate_media_comprati": 0.0,
+    "dimezzate_media_venduti": 0.0,
+    "lati_spenti_dai_5_comprati": 52,
+    "lati_spenti_dai_5_venduti": 58,
+    "comp_2021": 2.603253968895756,
+    "diff_settimane_2021_2024": {
+     "media": 0.006766621271583285,
+     "t_efficaci": 1.4740622578104239,
+     "settimane_efficaci": 192.2859247597271
+    },
+    "diff_settimane_2022_2024": {
+     "media": 0.010955298231433831,
+     "t_efficaci": 2.1290924587392777,
+     "settimane_efficaci": 147.09201546703534
+    },
+    "p1_comp_e_2_anni_su_3": true,
+    "p2_sharpe": true,
+    "p3_perdite": false,
+    "p4_discesa": true,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "F5_T1_m",
+    "comp_2021_2024": 35.58262998656681,
+    "comp_2022_2024": 6.562573062567694,
+    "per_anno": {
+     "2021": 3.8373258259994847,
+     "2022": 0.7401607500581346,
+     "2023": 0.6396170538590515,
+     "2024": 1.650560904299771
+    },
+    "sharpe_2022_2024": 2.0722050805367327,
+    "sharpe_2021_2024": 2.2724416267814314,
+    "perdite_2022_2024": -6.419976335571433,
+    "giorni_perdita_2022_2024": 502,
+    "discesa_orarie_2021_2024": -0.3749777319537462,
+    "costo_annuo_punti": 0.05333992080348438,
+    "costo_medio_giorno_punti": 0.00014613676932461475,
+    "stop": 1,
+    "tolte_media_comprati": 0.0,
+    "tolte_media_venduti": 0.0,
+    "dimezzate_media_comprati": 6.706730769230769,
+    "dimezzate_media_venduti": 5.389423076923077,
+    "lati_spenti_dai_5_comprati": 52,
+    "lati_spenti_dai_5_venduti": 58,
+    "comp_2021": 3.8373258259994847,
+    "diff_settimane_2021_2024": {
+     "media": 0.0010459877661263663,
+     "t_efficaci": 0.9632262391738325,
+     "settimane_efficaci": 210.79126812270394
+    },
+    "diff_settimane_2022_2024": {
+     "media": 0.0018191254710383357,
+     "t_efficaci": 1.7926485789368434,
+     "settimane_efficaci": 177.855493225663
+    },
+    "p1_comp_e_2_anni_su_3": true,
+    "p2_sharpe": true,
+    "p3_perdite": false,
+    "p4_discesa": true,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "F5_T2_e",
+    "comp_2021_2024": 29.20056439531201,
+    "comp_2022_2024": 4.447943869987445,
+    "per_anno": {
+     "2021": 4.5434793595591065,
+     "2022": 0.30998976022031965,
+     "2023": 0.40696524008054946,
+     "2024": 1.9558429502589578
+    },
+    "sharpe_2022_2024": 1.5465329208821963,
+    "sharpe_2021_2024": 1.8855573534956447,
+    "perdite_2022_2024": -7.462939693716265,
+    "giorni_perdita_2022_2024": 484,
+    "discesa_orarie_2021_2024": -0.5390948864412166,
+    "costo_annuo_punti": 0.0549358304044959,
+    "costo_medio_giorno_punti": 0.00015050912439587918,
+    "stop": 2,
+    "tolte_media_comprati": 5.850961538461538,
+    "tolte_media_venduti": 7.033653846153846,
+    "dimezzate_media_comprati": 0.0,
+    "dimezzate_media_venduti": 0.0,
+    "lati_spenti_dai_5_comprati": 0,
+    "lati_spenti_dai_5_venduti": 4,
+    "comp_2021": 4.5434793595591065,
+    "diff_settimane_2021_2024": {
+     "media": 0.0010774829267961338,
+     "t_efficaci": 0.34337288655750603,
+     "settimane_efficaci": 220.13966833567986
+    },
+    "diff_settimane_2022_2024": {
+     "media": 0.0008499576318528587,
+     "t_efficaci": 0.3471717300883593,
+     "settimane_efficaci": 147.90852092966082
+    },
+    "p1_comp_e_2_anni_su_3": false,
+    "p2_sharpe": false,
+    "p3_perdite": false,
+    "p4_discesa": false,
+    "p5_esame": false,
+    "esame": {
+     "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.63 sotto 0,80",
+     "probabilita": 0.6331101575315521,
+     "t": 3.06024113469145,
+     "settimane_efficaci": 150,
+     "esame_intero": {
+      "probabilita": 0.6331101575315521,
+      "t": 3.06024113469145,
+      "settimane_efficaci": 150,
+      "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+      "rapporto": 0.7196724639677159,
+      "ritardi": 4,
+      "t_semplice": 3.6073493690824847,
+      "v": "simmetrica, senza le serie bocciate dal revisore",
+      "per_anno": {
+       "2021": 4.5434793595591065,
+       "2022": 0.30998976022031965,
+       "2023": 0.40696524008054946,
+       "2024": 1.9558429502589578
+      },
+      "ogni_anno_positivo": true,
+      "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.63 sotto 0,80"
+     }
+    },
+    "esame_con_12_non_ufficiale": {
+     "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.63 sotto 0,80",
+     "probabilita": 0.6331101575315521,
+     "t": 3.06024113469145,
+     "N": null,
+     "V": null
+    },
+    "esito": "non promettente"
+   },
+   {
+    "variante": "F5_T2_s",
+    "comp_2021_2024": 26.113997440501393,
+    "comp_2022_2024": 3.962888207395557,
+    "per_anno": {
+     "2021": 4.463350433744798,
+     "2022": 0.736256366856898,
+     "2023": 0.23212531881711285,
+     "2024": 1.3198812738196168
+    },
+    "sharpe_2022_2024": 1.3667326970228064,
+    "sharpe_2021_2024": 1.7882577412210345,
+    "perdite_2022_2024": -8.507175182185641,
+    "giorni_perdita_2022_2024": 511,
+    "discesa_orarie_2021_2024": -0.43203595078510637,
+    "costo_annuo_punti": 0.0868223854733737,
+    "costo_medio_giorno_punti": 0.00023786954924211973,
+    "stop": 4,
+    "tolte_media_comprati": 6.538461538461538,
+    "tolte_media_venduti": 5.490384615384615,
+    "dimezzate_media_comprati": 0.0,
+    "dimezzate_media_venduti": 0.0,
+    "lati_spenti_dai_5_comprati": 56,
+    "lati_spenti_dai_5_venduti": 66,
+    "comp_2021": 4.463350433744798,
+    "diff_settimane_2021_2024": {
+     "media": 0.0005065722274102701,
+     "t_efficaci": 0.18163955590221453,
+     "settimane_efficaci": 189.91615896192917
+    },
+    "diff_settimane_2022_2024": {
+     "media": -6.379016493859358e-05,
+     "t_efficaci": -0.019723977579814277,
+     "settimane_efficaci": 143.4998553608238
+    },
+    "p1_comp_e_2_anni_su_3": false,
+    "p2_sharpe": false,
+    "p3_perdite": false,
+    "p4_discesa": true,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "F5_T2_m",
+    "comp_2021_2024": 27.585800769828555,
+    "comp_2022_2024": 4.479314235224146,
+    "per_anno": {
+     "2021": 4.217039859853762,
+     "2022": 0.6688511015471479,
+     "2023": 0.3344123371663217,
+     "2024": 1.46047280587217
+    },
+    "sharpe_2022_2024": 1.7601701566500738,
+    "sharpe_2021_2024": 2.1003953842442367,
+    "perdite_2022_2024": -6.5252212290154255,
+    "giorni_perdita_2022_2024": 503,
+    "discesa_orarie_2021_2024": -0.4471289520881855,
+    "costo_annuo_punti": 0.05715479727789285,
+    "costo_medio_giorno_punti": 0.00015658848569285712,
+    "stop": 2,
+    "tolte_media_comprati": 0.0,
+    "tolte_media_venduti": 0.0,
+    "dimezzate_media_comprati": 6.538461538461538,
+    "dimezzate_media_venduti": 5.490384615384615,
+    "lati_spenti_dai_5_comprati": 56,
+    "lati_spenti_dai_5_venduti": 66,
+    "comp_2021": 4.217039859853762,
+    "diff_settimane_2021_2024": {
+     "media": -1.6778232644028385e-05,
+     "t_efficaci": -0.02347293785417969,
+     "settimane_efficaci": 248.9790286309422
+    },
+    "diff_settimane_2022_2024": {
+     "media": -0.00014848683148009954,
+     "t_efficaci": -0.20430894168727007,
+     "settimane_efficaci": 228.65635674013242
+    },
+    "p1_comp_e_2_anni_su_3": false,
+    "p2_sharpe": false,
+    "p3_perdite": false,
+    "p4_discesa": true,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "F5_T3_e",
+    "comp_2021_2024": 27.398673385025507,
+    "comp_2022_2024": 4.80367628090431,
+    "per_anno": {
+     "2021": 3.8932214704091725,
+     "2022": 0.26144350427982843,
+     "2023": 0.5402348287900154,
+     "2024": 1.9870908793491253
+    },
+    "sharpe_2022_2024": 1.5413549764639045,
+    "sharpe_2021_2024": 1.8143148385419772,
+    "perdite_2022_2024": -8.17681895606877,
+    "giorni_perdita_2022_2024": 505,
+    "discesa_orarie_2021_2024": -0.520244399278067,
+    "costo_annuo_punti": 0.05406939836383113,
+    "costo_medio_giorno_punti": 0.00014813533798309898,
+    "stop": 2,
+    "tolte_media_comprati": 7.076923076923077,
+    "tolte_media_venduti": 6.903846153846154,
+    "dimezzate_media_comprati": 0.0,
+    "dimezzate_media_venduti": 0.0,
+    "lati_spenti_dai_5_comprati": 0,
+    "lati_spenti_dai_5_venduti": 8,
+    "comp_2021": 3.8932214704091725,
+    "diff_settimane_2021_2024": {
+     "media": 0.0006473544828778089,
+     "t_efficaci": 0.21849893351437405,
+     "settimane_efficaci": 195.05986559458657
+    },
+    "diff_settimane_2022_2024": {
+     "media": 0.0009880719108214437,
+     "t_efficaci": 0.37095310427742506,
+     "settimane_efficaci": 139.62863995796832
+    },
+    "p1_comp_e_2_anni_su_3": true,
+    "p2_sharpe": false,
+    "p3_perdite": false,
+    "p4_discesa": false,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "F5_T3_s",
+    "comp_2021_2024": 17.295332714879642,
+    "comp_2022_2024": 4.090430930373083,
+    "per_anno": {
+     "2021": 2.5940636392327576,
+     "2022": -0.09207158821802686,
+     "2023": 1.4640357909415629,
+     "2024": 1.2753904479811795
+    },
+    "sharpe_2022_2024": 1.342110040565224,
+    "sharpe_2021_2024": 1.5789855855843937,
+    "perdite_2022_2024": -9.311884282952144,
+    "giorni_perdita_2022_2024": 526,
+    "discesa_orarie_2021_2024": -0.530591079328389,
+    "costo_annuo_punti": 0.06796640816866172,
+    "costo_medio_giorno_punti": 0.00018620933744838828,
+    "stop": 4,
+    "tolte_media_comprati": 7.634615384615385,
+    "tolte_media_venduti": 4.3125,
+    "dimezzate_media_comprati": 0.0,
+    "dimezzate_media_venduti": 0.0,
+    "lati_spenti_dai_5_comprati": 46,
+    "lati_spenti_dai_5_venduti": 59,
+    "comp_2021": 2.5940636392327576,
+    "diff_settimane_2021_2024": {
+     "media": -0.0006159472934501148,
+     "t_efficaci": -0.15625860062163177,
+     "settimane_efficaci": 180.32550446831266
+    },
+    "diff_settimane_2022_2024": {
+     "media": 0.0008590053219859845,
+     "t_efficaci": 0.18780901827317095,
+     "settimane_efficaci": 148.56515460106604
+    },
+    "p1_comp_e_2_anni_su_3": false,
+    "p2_sharpe": false,
+    "p3_perdite": false,
+    "p4_discesa": false,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "F5_T3_m",
+    "comp_2021_2024": 23.69918471929394,
+    "comp_2022_2024": 4.128697867147727,
+    "per_anno": {
+     "2021": 3.8158782909608338,
+     "2022": 0.4260937492445185,
+     "2023": 0.6058771320085206,
+     "2024": 1.239477613157641
+    },
+    "sharpe_2022_2024": 1.6890937506797328,
+    "sharpe_2021_2024": 2.01373647555487,
+    "perdite_2022_2024": -6.6965603562017115,
+    "giorni_perdita_2022_2024": 498,
+    "discesa_orarie_2021_2024": -0.4607421013058832,
+    "costo_annuo_punti": 0.05203053529462986,
+    "costo_medio_giorno_punti": 0.0001425494117661092,
+    "stop": 2,
+    "tolte_media_comprati": 0.0,
+    "tolte_media_venduti": 0.0,
+    "dimezzate_media_comprati": 7.634615384615385,
+    "dimezzate_media_venduti": 4.3125,
+    "lati_spenti_dai_5_comprati": 46,
+    "lati_spenti_dai_5_venduti": 59,
+    "comp_2021": 3.8158782909608338,
+    "diff_settimane_2021_2024": {
+     "media": -0.000679135125042977,
+     "t_efficaci": -0.768926982314682,
+     "settimane_efficaci": 217.09333662169152
+    },
+    "diff_settimane_2022_2024": {
+     "media": -0.0005405509323098661,
+     "t_efficaci": -0.593493045673669,
+     "settimane_efficaci": 204.76171125412208
+    },
+    "p1_comp_e_2_anni_su_3": false,
+    "p2_sharpe": false,
+    "p3_perdite": false,
+    "p4_discesa": false,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "F5_T4_e",
+    "comp_2021_2024": 19.312764593794107,
+    "comp_2022_2024": 5.794937738227217,
+    "per_anno": {
+     "2021": 1.989396720961523,
+     "2022": 0.46340041771924434,
+     "2023": 0.29330996494490136,
+     "2024": 2.5902086023142927
+    },
+    "sharpe_2022_2024": 1.763304304472922,
+    "sharpe_2021_2024": 1.7268962739874445,
+    "perdite_2022_2024": -7.462339694026814,
+    "giorni_perdita_2022_2024": 492,
+    "discesa_orarie_2021_2024": -0.4046955452616825,
+    "costo_annuo_punti": 0.050276848285255596,
+    "costo_medio_giorno_punti": 0.00013774478982261806,
+    "stop": 2,
+    "tolte_media_comprati": 6.100961538461538,
+    "tolte_media_venduti": 7.0048076923076925,
+    "dimezzate_media_comprati": 0.0,
+    "dimezzate_media_venduti": 0.0,
+    "lati_spenti_dai_5_comprati": 0,
+    "lati_spenti_dai_5_venduti": 1,
+    "comp_2021": 1.989396720961523,
+    "diff_settimane_2021_2024": {
+     "media": -0.001069854182550102,
+     "t_efficaci": -0.4533716041115707,
+     "settimane_efficaci": 193.1459432157885
+    },
+    "diff_settimane_2022_2024": {
+     "media": 0.0015945569564832344,
+     "t_efficaci": 0.8101313923170262,
+     "settimane_efficaci": 167.4912310897161
+    },
+    "p1_comp_e_2_anni_su_3": false,
+    "p2_sharpe": false,
+    "p3_perdite": false,
+    "p4_discesa": true,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "F5_T4_s",
+    "comp_2021_2024": 26.77947777879709,
+    "comp_2022_2024": 8.540834981984396,
+    "per_anno": {
+     "2021": 1.9116401060548807,
+     "2022": 0.5168547488094701,
+     "2023": 0.5721298589307571,
+     "2024": 3.0008656935030897
+    },
+    "sharpe_2022_2024": 1.8491395767201027,
+    "sharpe_2021_2024": 1.7212178205519255,
+    "perdite_2022_2024": -8.340738649750369,
+    "giorni_perdita_2022_2024": 486,
+    "discesa_orarie_2021_2024": -0.4212183672916645,
+    "costo_annuo_punti": 0.08437919825148468,
+    "costo_medio_giorno_punti": 0.000231175885620506,
+    "stop": 3,
+    "tolte_media_comprati": 7.2451923076923075,
+    "tolte_media_venduti": 5.716346153846154,
+    "dimezzate_media_comprati": 0.0,
+    "dimezzate_media_venduti": 0.0,
+    "lati_spenti_dai_5_comprati": 54,
+    "lati_spenti_dai_5_venduti": 57,
+    "comp_2021": 1.9116401060548807,
+    "diff_settimane_2021_2024": {
+     "media": 0.0010707787614291193,
+     "t_efficaci": 0.27573880601626816,
+     "settimane_efficaci": 238.11438903781396
+    },
+    "diff_settimane_2022_2024": {
+     "media": 0.004241846157607366,
+     "t_efficaci": 0.9964940935471164,
+     "settimane_efficaci": 180.42810195234807
+    },
+    "p1_comp_e_2_anni_su_3": true,
+    "p2_sharpe": true,
+    "p3_perdite": false,
+    "p4_discesa": true,
+    "esito": "non scelta"
+   },
+   {
+    "variante": "F5_T4_m",
+    "comp_2021_2024": 26.682406987755463,
+    "comp_2022_2024": 5.201647898405796,
+    "per_anno": {
+     "2021": 3.4637179409801,
+     "2022": 0.5626692551825188,
+     "2023": 0.4793908635173265,
+     "2024": 1.6826073205203436
+    },
+    "sharpe_2022_2024": 1.8901532402486705,
+    "sharpe_2021_2024": 2.0778156536360473,
+    "perdite_2022_2024": -6.464345992292082,
+    "giorni_perdita_2022_2024": 487,
+    "discesa_orarie_2021_2024": -0.3640389104315377,
+    "costo_annuo_punti": 0.0566346743186951,
+    "costo_medio_giorno_punti": 0.00015516349128409616,
+    "stop": 2,
+    "tolte_media_comprati": 0.0,
+    "tolte_media_venduti": 0.0,
+    "dimezzate_media_comprati": 7.2451923076923075,
+    "dimezzate_media_venduti": 5.716346153846154,
+    "lati_spenti_dai_5_comprati": 54,
+    "lati_spenti_dai_5_venduti": 57,
+    "comp_2021": 3.4637179409801,
+    "diff_settimane_2021_2024": {
+     "media": -0.0002794629730433794,
+     "t_efficaci": -0.27489475923059264,
+     "settimane_efficaci": 215.84095198532276
+    },
+    "diff_settimane_2022_2024": {
+     "media": 0.000459184781054644,
+     "t_efficaci": 0.5206308941840424,
+     "settimane_efficaci": 190.22425876559336
+    },
+    "p1_comp_e_2_anni_su_3": false,
+    "p2_sharpe": true,
+    "p3_perdite": false,
+    "p4_discesa": true,
+    "esito": "non scelta"
+   }
+  ]
+ },
+ "scelta": {
+  "G11": {
+   "scelta": "T1_s",
+   "rendimento_2021": 11.3569190620984,
+   "G11_senza_filtro_2021": 6.955008640423325,
+   "in_parita": [
+    "T1_s"
+   ],
+   "rendimenti_2021": {
+    "T1_e": 5.64556849477008,
+    "T1_s": 11.3569190620984,
+    "T1_m": 7.98861962319301,
+    "T2_e": 4.2095363864243955,
+    "T2_s": 9.313444498121822,
+    "T2_m": 7.985293706056655,
+    "T3_e": 3.87602432364554,
+    "T3_s": 8.210036399114323,
+    "T3_m": 7.694988826079806,
+    "T4_e": 3.7686043699171003,
+    "T4_s": 3.7156977097551698,
+    "T4_m": 6.185671873482175
+   },
+   "monete_tolte_2021_somma_lati_per_riga": {
+    "T1_e": 10.497237569060774,
+    "T1_s": 8.80110497237569,
+    "T1_m": 4.400552486187845,
+    "T2_e": 8.290055248618785,
+    "T2_s": 8.56353591160221,
+    "T2_m": 4.281767955801105,
+    "T3_e": 11.342541436464089,
+    "T3_s": 7.966850828729282,
+    "T3_m": 3.983425414364641,
+    "T4_e": 4.737569060773481,
+    "T4_s": 9.348066298342541,
+    "T4_m": 4.6740331491712706
+   }
+  },
+  "F5": {
+   "scelta": "T2_e",
+   "rendimento_2021": 4.5434793595591065,
+   "F5_senza_filtro_2021": 4.153147268066119,
+   "in_parita": [
+    "T2_e"
+   ],
+   "rendimenti_2021": {
+    "T1_e": 2.8043763783057476,
+    "T1_s": 2.603253968895756,
+    "T1_m": 3.8373258259994847,
+    "T2_e": 4.5434793595591065,
+    "T2_s": 4.463350433744798,
+    "T2_m": 4.217039859853762,
+    "T3_e": 3.8932214704091725,
+    "T3_s": 2.5940636392327576,
+    "T3_m": 3.8158782909608338,
+    "T4_e": 1.989396720961523,
+    "T4_s": 1.9116401060548807,
+    "T4_m": 3.4637179409801
+   },
+   "monete_tolte_2021_somma_lati_per_riga": {
+    "T1_e": 9.961538461538462,
+    "T1_s": 7.903846153846154,
+    "T1_m": 3.951923076923077,
+    "T2_e": 9.461538461538462,
+    "T2_s": 7.0,
+    "T2_m": 3.5,
+    "T3_e": 11.173076923076923,
+    "T3_s": 7.903846153846154,
+    "T3_m": 3.951923076923077,
+    "T4_e": 10.653846153846153,
+    "T4_s": 10.961538461538462,
+    "T4_m": 5.480769230769231
+   }
+  }
+ },
+ "esame_conto": {}
+}
