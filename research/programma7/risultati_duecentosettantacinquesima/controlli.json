@@ -1,0 +1,16 @@
+{
+ "finale_mio": 17.095966626452935,
+ "finale_257": 17.095966626452935,
+ "differenza_finale": 0.0,
+ "differenza_massima_giornaliera": 2.220446049250313e-16,
+ "stop_miei": [
+  {
+   "giorno": 19738,
+   "ora": 3,
+   "valore_conto": 6.020792069170454,
+   "riparte_periodo": 1113,
+   "conto_dopo": 6.0080605760976225
+  }
+ ],
+ "regge": true
+}
