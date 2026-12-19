@@ -1,0 +1,438 @@
+{
+ "riassunto_candele": [
+  {
+   "livello": 0.01,
+   "posizioni_a_favore": 61797,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.009163073612214917,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.04594916335160732,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.513795168050229,
+   "posizioni_contro": 61812,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.008417787094748703,
+   "quota_contro_che_chiude_oltre_il_livello": 0.4908593800556526,
+   "quota_contro_che_chiude_in_positivo": 0.4011680579822688
+  },
+  {
+   "livello": 0.02,
+   "posizioni_a_favore": 49205,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.018875108401030346,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.046527110004664717,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.5211868712529214,
+   "posizioni_contro": 49427,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.017802227279178257,
+   "quota_contro_che_chiude_oltre_il_livello": 0.4806886924150768,
+   "quota_contro_che_chiude_in_positivo": 0.3139984219151476
+  },
+  {
+   "livello": 0.03,
+   "posizioni_a_favore": 38624,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.02900645677609898,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.047504159666741944,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.5261495443247721,
+   "posizioni_contro": 38773,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.02767961608583525,
+   "quota_contro_che_chiude_oltre_il_livello": 0.4702757073221056,
+   "quota_contro_che_chiude_in_positivo": 0.24364893095710932
+  },
+  {
+   "livello": 0.04,
+   "posizioni_a_favore": 30255,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.03889213061104718,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.0491451769854448,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.5313501900512312,
+   "posizioni_contro": 30108,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.037678344373509615,
+   "quota_contro_che_chiude_oltre_il_livello": 0.4641955626411585,
+   "quota_contro_che_chiude_in_positivo": 0.18911917098445596
+  },
+  {
+   "livello": 0.05,
+   "posizioni_a_favore": 23608,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.049187224538333116,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.05101526347158431,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.5365554049474754,
+   "posizioni_contro": 23465,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.04747775145792767,
+   "quota_contro_che_chiude_oltre_il_livello": 0.45761772853185595,
+   "quota_contro_che_chiude_in_positivo": 0.15116130406989134
+  },
+  {
+   "livello": 0.06,
+   "posizioni_a_favore": 18586,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.05884130145345763,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.05363394798232785,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.5468632303884644,
+   "posizioni_contro": 18279,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.05715730002590147,
+   "quota_contro_che_chiude_oltre_il_livello": 0.4507358170578259,
+   "quota_contro_che_chiude_in_positivo": 0.12172438317194595
+  },
+  {
+   "livello": 0.07,
+   "posizioni_a_favore": 14567,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.06858235613784856,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.057062187622755944,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.5488432758975768,
+   "posizioni_contro": 14218,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.06701037279727222,
+   "quota_contro_che_chiude_oltre_il_livello": 0.44499929666619775,
+   "quota_contro_che_chiude_in_positivo": 0.10050640033760022
+  },
+  {
+   "livello": 0.08,
+   "posizioni_a_favore": 11641,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.07790832705174418,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.0605460046131036,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.5594880164934284,
+   "posizioni_contro": 11204,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.07692476311235617,
+   "quota_contro_che_chiude_oltre_il_livello": 0.43546947518743306,
+   "quota_contro_che_chiude_in_positivo": 0.08505890753302392
+  },
+  {
+   "livello": 0.09,
+   "posizioni_a_favore": 9234,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.08721958659798815,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.06522439642832882,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.5618366904916613,
+   "posizioni_contro": 8883,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.08625222263543805,
+   "quota_contro_che_chiude_oltre_il_livello": 0.4272205336035123,
+   "quota_contro_che_chiude_in_positivo": 0.0747495215580322
+  },
+  {
+   "livello": 0.1,
+   "posizioni_a_favore": 7411,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.09640500477383945,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.07022680955725807,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.5730670624746997,
+   "posizioni_contro": 7137,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.0950177925882876,
+   "quota_contro_che_chiude_oltre_il_livello": 0.41768249964971277,
+   "quota_contro_che_chiude_in_positivo": 0.06557377049180328
+  },
+  {
+   "livello": 0.11,
+   "posizioni_a_favore": 5995,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.10588784511036382,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.07534874270380172,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.5844870725604671,
+   "posizioni_contro": 5780,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.10400004566898417,
+   "quota_contro_che_chiude_oltre_il_livello": 0.40501730103806227,
+   "quota_contro_che_chiude_in_positivo": 0.058996539792387545
+  },
+  {
+   "livello": 0.12,
+   "posizioni_a_favore": 4922,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.11550447105417731,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.08019698977370654,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.5963023161316539,
+   "posizioni_contro": 4675,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.11352078026281819,
+   "quota_contro_che_chiude_oltre_il_livello": 0.3972192513368984,
+   "quota_contro_che_chiude_in_positivo": 0.04983957219251337
+  },
+  {
+   "livello": 0.13,
+   "posizioni_a_favore": 4060,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.12499066925873739,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.0857845567758947,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.6014778325123152,
+   "posizioni_contro": 3845,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.12245475174336476,
+   "quota_contro_che_chiude_oltre_il_livello": 0.38985695708712614,
+   "quota_contro_che_chiude_in_positivo": 0.04187256176853056
+  },
+  {
+   "livello": 0.14,
+   "posizioni_a_favore": 3399,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.1341827192632044,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.09139576663237849,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.6057664018829068,
+   "posizioni_contro": 3182,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.13166285308497833,
+   "quota_contro_che_chiude_oltre_il_livello": 0.382149591451917,
+   "quota_contro_che_chiude_in_positivo": 0.03519798868636078
+  },
+  {
+   "livello": 0.15,
+   "posizioni_a_favore": 2876,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.14376377689090905,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.0965328508225334,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.6126564673157163,
+   "posizioni_contro": 2657,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.1401400388989271,
+   "quota_contro_che_chiude_oltre_il_livello": 0.38389160707564923,
+   "quota_contro_che_chiude_in_positivo": 0.033496424538953705
+  },
+  {
+   "livello": 0.16,
+   "posizioni_a_favore": 2483,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.15163092771917955,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.10220232512055295,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.6206202174788562,
+   "posizioni_contro": 2249,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.14943110224858924,
+   "quota_contro_che_chiude_oltre_il_livello": 0.3712761227212094,
+   "quota_contro_che_chiude_in_positivo": 0.029346376167185415
+  },
+  {
+   "livello": 0.17,
+   "posizioni_a_favore": 2139,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.16050326187911484,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.10766324396336102,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.6334735857877513,
+   "posizioni_contro": 1909,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.15822098320034697,
+   "quota_contro_che_chiude_oltre_il_livello": 0.3719224724986904,
+   "quota_contro_che_chiude_in_positivo": 0.026191723415400735
+  },
+  {
+   "livello": 0.18,
+   "posizioni_a_favore": 1843,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.16970862228875866,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.11349258436302297,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.6391752577319587,
+   "posizioni_contro": 1612,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.1689669697595325,
+   "quota_contro_che_chiude_oltre_il_livello": 0.37034739454094295,
+   "quota_contro_che_chiude_in_positivo": 0.02109181141439206
+  },
+  {
+   "livello": 0.19,
+   "posizioni_a_favore": 1613,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.17691583935769115,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.12031582473791524,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.643521388716677,
+   "posizioni_contro": 1411,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.17719816638573163,
+   "quota_contro_che_chiude_oltre_il_livello": 0.3664068036853296,
+   "quota_contro_che_chiude_in_positivo": 0.020552799433026223
+  },
+  {
+   "livello": 0.2,
+   "posizioni_a_favore": 1427,
+   "chiusura_media_nel_verso_di_quelle_a_favore": 0.18508948225099436,
+   "guadagno_medio_lasciato_dal_massimo_alla_chiusura": 0.12547392398271418,
+   "quota_a_favore_che_chiude_sotto_il_livello": 0.6538192011212334,
+   "posizioni_contro": 1250,
+   "chiusura_media_nel_verso_di_quelle_contro": -0.18474890595840907,
+   "quota_contro_che_chiude_oltre_il_livello": 0.3608,
+   "quota_contro_che_chiude_in_positivo": 0.0192
+  }
+ ],
+ "migliore_2021_2024": {
+  "coppia": [
+   0.15,
+   0.15
+  ],
+  "composto": 4.879261510456711,
+  "discesa": -0.4482787820382311,
+  "composto_senza_regola": 16.095966626452935,
+  "discesa_senza_regola": -0.4585929657657518
+ },
+ "prime_10": [
+  {
+   "coppia": [
+    0.15,
+    0.15
+   ],
+   "composto": 4.879261510456711,
+   "composto_lisciato_log": 1.2728494373677361,
+   "discesa": -0.4482787820382311,
+   "uscite_presa": 2681,
+   "uscite_stop": 2476
+  },
+  {
+   "coppia": [
+    0.1,
+    0.1
+   ],
+   "composto": 1.513567219973622,
+   "composto_lisciato_log": 0.6259418770638551,
+   "discesa": -0.391697074592917,
+   "uscite_presa": 6891,
+   "uscite_stop": 6638
+  },
+  {
+   "coppia": [
+    null,
+    null
+   ],
+   "composto": 16.095966626452935,
+   "composto_lisciato_log": -2.0891480932772395,
+   "discesa": -0.4585929657657518,
+   "uscite_presa": 0,
+   "uscite_stop": 0
+  },
+  {
+   "coppia": [
+    null,
+    0.02
+   ],
+   "composto": -0.9996630036547978,
+   "composto_lisciato_log": -2.9619892088963056,
+   "discesa": -0.9997010510752953,
+   "uscite_presa": 0,
+   "uscite_stop": 44079
+  },
+  {
+   "coppia": [
+    null,
+    0.05
+   ],
+   "composto": -0.9411962698973408,
+   "composto_lisciato_log": -2.037814924082764,
+   "discesa": -0.9680734337852974,
+   "uscite_presa": 0,
+   "uscite_stop": 21653
+  },
+  {
+   "coppia": [
+    null,
+    0.07
+   ],
+   "composto": -0.8211543504655818,
+   "composto_lisciato_log": -0.91656025322018,
+   "discesa": -0.9181604775381131,
+   "uscite_presa": 0,
+   "uscite_stop": 12867
+  },
+  {
+   "coppia": [
+    null,
+    0.03
+   ],
+   "composto": -0.9967212447678394,
+   "composto_lisciato_log": -4.967405491747147,
+   "discesa": -0.9978204892238562,
+   "uscite_presa": 0,
+   "uscite_stop": 34654
+  },
+  {
+   "coppia": [
+    null,
+    0.04
+   ],
+   "composto": -0.9879444910601963,
+   "composto_lisciato_log": -3.3536416777719276,
+   "discesa": -0.9925940032086065,
+   "uscite_presa": 0,
+   "uscite_stop": 27759
+  },
+  {
+   "coppia": [
+    0.02,
+    null
+   ],
+   "composto": 12.177260827800742,
+   "composto_lisciato_log": -2.1409233162843466,
+   "discesa": -0.5705618564448375,
+   "uscite_presa": 47620,
+   "uscite_stop": 0
+  },
+  {
+   "coppia": [
+    0.02,
+    0.02
+   ],
+   "composto": -0.9969066144659685,
+   "composto_lisciato_log": -2.9067839809844185,
+   "discesa": -0.9970117616557203,
+   "uscite_presa": 32229,
+   "uscite_stop": 33979
+  }
+ ],
+ "in_avanti": {
+  "p1": false,
+  "p2": true,
+  "p3": true,
+  "p4": false,
+  "esito": "non promettente",
+  "con_regola": {
+   "rendimento_composto": 2.9200114254861695,
+   "sharpe_365": 1.455950548324748,
+   "discesa_con_chiusure_orarie": -0.4585929657657518,
+   "per_anno_composto": {
+    "2022": 0.5025422757150355,
+    "2023": 0.06925847488361914,
+    "2024": 1.439933172024133
+   },
+   "giorni": 1094,
+   "chiusure": 0,
+   "stop_scatti": 1
+  },
+  "senza_regola": {
+   "rendimento_composto": 2.9200114254861695,
+   "sharpe_365": 1.455950548324748,
+   "discesa_con_chiusure_orarie": -0.4585929657657518,
+   "per_anno_composto": {
+    "2022": 0.5025422757150355,
+    "2023": 0.06925847488361914,
+    "2024": 1.439933172024133
+   },
+   "giorni": 1094,
+   "chiusure": 0,
+   "stop_scatti": 1
+  },
+  "esame": {
+   "probabilita": 0.3572511238772874,
+   "t": 1.904320941214556,
+   "settimane_efficaci": 104,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 0.6647754591338931,
+   "ritardi": 4,
+   "t_semplice": 2.3356225192409545,
+   "v": "simmetrica, senza le serie bocciate dal revisore",
+   "per_anno": {
+    "2022": 0.5025422757150355,
+    "2023": 0.06925847488361914,
+    "2024": 1.439933172024133
+   },
+   "ogni_anno_positivo": true,
+   "esito": "NON PROMETTENTE: t robusto 1.90 sotto 3; probabilita' che non sia fortuna 0.36 sotto 0,80"
+  },
+  "diff_settimane_media": 0.0,
+  "diff_settimane_t_efficaci": 0.0,
+  "scelte": {
+   "2022": {
+    "indice": 0,
+    "coppia": [
+     null,
+     null
+    ],
+    "composto_sul_prima": 3.3612032646901406,
+    "discesa_sul_prima": -0.25470043052635283,
+    "discesa_senza_regola_sul_prima": -0.25470043052635283
+   },
+   "2023": {
+    "indice": 0,
+    "coppia": [
+     null,
+     null
+    ],
+    "composto_sul_prima": 5.552892278183393,
+    "discesa_sul_prima": -0.25470043052635283,
+    "discesa_senza_regola_sul_prima": -0.25470043052635283
+   },
+   "2024": {
+    "indice": 0,
+    "coppia": [
+     null,
+     null
+    ],
+    "composto_sul_prima": 6.006735603447029,
+    "discesa_sul_prima": -0.2665457761708614,
+    "discesa_senza_regola_sul_prima": -0.2665457761708614
+   }
+  },
+  "uscite_presa": 0,
+  "uscite_stop": 0,
+  "giorni_con_uscite": 0,
+  "stop_conto_vero": 1
+ },
+ "controlli": {
+  "commit": "b94a979",
+  "nessuna_presa_nessuno_stop_uguale_a_base_G1_257_byte_per_byte": true
+ }
+}
