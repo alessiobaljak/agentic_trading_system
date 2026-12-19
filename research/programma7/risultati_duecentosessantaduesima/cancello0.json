@@ -1,0 +1,98 @@
+{
+ "copertura": {
+  "2021": {
+   "giorni": 362,
+   "quota_media_monete_con_dato": 0.2722780877528044,
+   "quota_minima": 0.0,
+   "giorni_sotto_60": 338,
+   "monete_universo_nell_anno": 111,
+   "monete_universo_con_qualche_dato_in_Bybit": 105,
+   "ok": false
+  },
+  "2022": {
+   "giorni": 365,
+   "quota_media_monete_con_dato": 0.9014794520547944,
+   "quota_minima": 0.68,
+   "giorni_sotto_60": 0,
+   "monete_universo_nell_anno": 142,
+   "monete_universo_con_qualche_dato_in_Bybit": 134,
+   "ok": true
+  },
+  "2023": {
+   "giorni": 365,
+   "quota_media_monete_con_dato": 0.9669041095890412,
+   "quota_minima": 0.93,
+   "giorni_sotto_60": 0,
+   "monete_universo_nell_anno": 170,
+   "monete_universo_con_qualche_dato_in_Bybit": 165,
+   "ok": true
+  },
+  "2024": {
+   "giorni": 364,
+   "quota_media_monete_con_dato": 0.9226923076923077,
+   "quota_minima": 0.87,
+   "giorni_sotto_60": 0,
+   "monete_universo_nell_anno": 221,
+   "monete_universo_con_qualche_dato_in_Bybit": 216,
+   "ok": true
+  }
+ },
+ "cancello0": {
+  "G11": {
+   "per_anno": {
+    "2021": {
+     "correlazione_media": -0.17011815690244722,
+     "correlazione_mediana": -0.1598616233895887,
+     "giorni": 134,
+     "quota_monete_tenute_da_A_fra_quelle_della_base_con_dato": 0.6015849451875626
+    },
+    "2022": {
+     "correlazione_media": -0.11038476619829085,
+     "correlazione_mediana": -0.10907042026542504,
+     "giorni": 365,
+     "quota_monete_tenute_da_A_fra_quelle_della_base_con_dato": 0.5585655168501974
+    },
+    "2023": {
+     "correlazione_media": -0.06535906010563734,
+     "correlazione_mediana": -0.05942286787900918,
+     "giorni": 365,
+     "quota_monete_tenute_da_A_fra_quelle_della_base_con_dato": 0.5180749059093132
+    },
+    "2024": {
+     "correlazione_media": -0.0813209678063885,
+     "correlazione_mediana": -0.0635725109616816,
+     "giorni": 364,
+     "quota_monete_tenute_da_A_fra_quelle_della_base_con_dato": 0.5411120939467552
+    }
+   },
+   "correlazione_media_tutti_i_giorni": -0.09490485497344228,
+   "giorni": 1228
+  },
+  "F5": {
+   "per_anno": {
+    "2021": {
+     "correlazione_media": -0.1698200085600104,
+     "lunedi": 19,
+     "quota_monete_tenute_da_A_fra_quelle_della_base_con_dato": 0.6137053921604072
+    },
+    "2022": {
+     "correlazione_media": -0.11985403117883672,
+     "lunedi": 52,
+     "quota_monete_tenute_da_A_fra_quelle_della_base_con_dato": 0.5604830975915099
+    },
+    "2023": {
+     "correlazione_media": -0.06835562767258474,
+     "lunedi": 52,
+     "quota_monete_tenute_da_A_fra_quelle_della_base_con_dato": 0.5234311172944703
+    },
+    "2024": {
+     "correlazione_media": -0.08397546173834401,
+     "lunedi": 52,
+     "quota_monete_tenute_da_A_fra_quelle_della_base_con_dato": 0.5548773727448842
+    }
+   },
+   "correlazione_media_tutti_i_lunedi": -0.0993154653331886,
+   "lunedi": 175
+  }
+ }
+}
