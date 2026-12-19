@@ -359,3 +359,4 @@ file delle prove; la riga nel registro la scrive la sessione principale.
 - 18 dicembre 2026 (08:17, monetizzare G1, G11, F5 con informazioni diverse dal guadagno; dati di Bybit): **3 bozze di regole** in `research/programma7/bozze/` (numeri da dare):
   RA ritmo di adeguamento di G1 e G11 (Gârleanu-Pedersen JF 2013; le spese sono 9,6 e 14,6 punti l'anno; circa 3-5 punti, 30%), BF/BY folla dei conti di Bybit su G11/F5 e su Bitcoin+Ether in acquisto (dati non arrivati; circa 6 e 4),
   OR ora del ribilancio cercata in avanti (circa 1-3). Elenco: `idee_2026-12-18_giro0817.md`. Tre ricerche web (due di video): solo spiegazioni.
+* 2026-12-19, giro delle 08:17: nessuna idea con un perché forte (`research/programma7/bozze/idee_2026-12-19_giro0817.md`); da tenere d'occhio: un blog dice che il funding medio è sceso molto nel 2026 (non verificato).

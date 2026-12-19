@@ -499,6 +499,20 @@ def serie_programma7() -> dict:
         f = p7 / "risultati_duecentosessantanovesima" / f"settimane_{v}.csv.gz"   # le regole vere di F5, dopo A e B)
         if f.exists():
             out[f"269 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("G1", "G11", "G1N"):                                     # 270: G1, G11 e G1 neutra su Bybit (19 dicembre; sviluppo fino al
+        f = p7 / "risultati_duecentosettantesima" / f"giorni_{v}.csv.gz"   # 29 dicembre 2024), settimane composte
+        if f.exists():
+            d = pd.read_csv(f, index_col=0)
+            out[f"270 {v}"] = (1 + d["rendimento"]).groupby(_lunedi(d.index)).prod() - 1
+    for v in ('A_K030', 'A_K060', 'B_K030', 'B_K060'):   # 271: prevedere il resto della giornata di G1 (19 dicembre),
+        f = p7 / "risultati_duecentosettantunesima" / f"giorni_avanti_{v}.csv.gz"   # serie in avanti 2022-2024, settimane composte
+        if f.exists():
+            d = pd.read_csv(f, index_col=0)
+            out[f"271 {v}"] = (1 + d["rendimento"]).groupby(_lunedi(d.index)).prod() - 1
+    f = p7 / "risultati_duecentosettantaduesima" / "giorni_avanti_TS.csv.gz"   # 272: presa e stop su ogni moneta di G1 (19 dicembre),
+    if f.exists():                                                             # serie in avanti 2022-2024, settimane composte
+        d = pd.read_csv(f, index_col=0)
+        out["272 TS"] = (1 + d["rendimento"]).groupby(_lunedi(d.index)).prod() - 1
     # >>> libreria
     for v in ("A", "B", "C"):                                          # 222: l'illusione del prezzo basso (13 dicembre; sviluppo fino al
         f = p7 / "risultati_duecentoventiduesima" / f"settimane_{v}.csv.gz"  # 2024; i riferimenti non contano)
@@ -658,6 +672,7 @@ def serie_programma7() -> dict:
 # l'elenco intero in MAZZO_ASTICELLA.md). Il test `tests/test_asticella_mazzo.py` fallisce se una cartella di risultati dalla
 # prova 49 in poi ha una serie o degli eventi ma non e' ne' nel mazzo ne' qui.
 FUORI_DAL_MAZZO = {
+    "programma7/risultati_duecentosettantesima_chiuso": "prova 270: il periodo chiuso 2025-2026, aperto per decisione del proprietario; una conferma sui dati chiusi, non entra nel conto (come gli altri periodi chiusi)",
     "programma7/risultati_duecentosessantaquattresima_chiuso": "prova 264: il periodo chiuso 2025-2026, aperto per decisione del proprietario; una conferma sui dati chiusi, non entra nel conto (come gli altri periodi chiusi)",
     "programma7/risultati_duecentocinquantottesima_chiuso": "prova 258: il periodo chiuso 2025-2026, aperto per decisione del proprietario; una conferma sui dati chiusi, non entra nel conto (come gli altri periodi chiusi)",
     "programma6/risultati_cinquantesima": "prova 50: conferma, il registro non la conta (fuori come le conferme 7, 22, 27, 38)",
