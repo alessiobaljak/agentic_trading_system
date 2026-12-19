@@ -8,7 +8,9 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
 * **I giorni in perdita di G1** (richiesta del proprietario): analisi del 2021 giorno per giorno consegnata (`research/programma7/analisi_2021/`,
   a3d7b05): il lato venduto perde nei rialzi di tutto il mercato. Tre prove con le regole scritte prima (9d99e14): **274** una regola nota a
   mezzanotte (scelta sul 2021, prova sul 2022-2024), **275** la tendenza di ogni moneta per confermare le scelte, **276** G1 deciso alle
-  altre 23 ore e il conto diviso in parti a ore diverse. Verifica dei ricercatori in corso, poi le chiusure, poi il calcolo.
+  altre 23 ore e il conto diviso in parti a ore diverse. **274 e 276 no.** **275** no come scritta (giorni in perdita), revisione PASS
+  tecnico, periodo chiuso aperto per decisione del proprietario: T1_s +859% contro +323% di G1 sul 2025-2026, più rischio (2 stop); T1_m a metà
+  peso +436% con meno rischio. Chiesto al proprietario se metterlo nel paper accanto a G1 (codice, live-path-reviewer, riavvio con il suo ok).
 * Risposta al proprietario: G1 decide alle 00:05 UTC (01:05 in Svizzera d'inverno); nessuna prova ha mai usato un'altra ora.
 
 ## 18 dicembre 2026, 08:30 UTC

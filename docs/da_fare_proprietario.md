@@ -5,9 +5,9 @@ sessione la tiene aggiornata e la mette davanti al proprietario quando blocca il
 chiavi e identificativi si danno solo nel modulo sicuro dell'ambiente o si mettono solo sulla macchina, mai in chat.
 
 ## Scelte sulle strategie (19 dicembre)
-* **Il filtro della tendenza su G1 (prova 275)**: non passa come scritta (i giorni in perdita sommano di più), ma rende molto di più sul
-  2022-2024 e la revisione dice che i numeri sono veri. Serve un sì per aprire il periodo chiuso 2025-2026 con lo stesso codice, con accanto
-  i conti a mercato e con l'entrata un'ora dopo. Sblocca: sapere se il filtro regge sui dati mai visti, prima del paper.
+* **Il filtro della tendenza su G1 (prova 275)**: periodo chiuso aperto il 19 dicembre (sua decisione): sul 2025-2026 +859% contro +323% di
+  G1, con più rischio (discesa −41% contro −32%, 2 stop contro 0); a metà peso +436% con meno rischio di G1. Serve un sì per metterlo nel paper
+  accanto a G1 (codice nuovo nel bot, revisione del percorso degli ordini, poi un riavvio con il suo ok). Sblocca: la misura in avanti.
 
 ## Per accendere il conto vero (F5, tutto il saldo dei future di Binance)
 Prima che il conto vero possa guadagnare servono queste cose sue, in quest'ordine; insieme circa 20 minuti.
