@@ -1029,6 +1029,9 @@ dopo o il lunedì? **C352** dopo uno stop di sabato o domenica si riparte il lun
 C398 gli altri errori dell'interfaccia lasciano un file vuoto che non si riprova; C399 testi «BTC ed ETH» e un test del 403 lungo; C400
 `bybit-prova` con un 403 senza «country» tiene l'agente fermo circa 6 minuti; C386 dopo il lancio guardare il battito. Regola di metodo:
 per i file che la macchina esegue come root, prima la revisione e poi il commit, anche per le correzioni chieste dal revisore.
+**19 dicembre**: lo scaricamento è finito il 18 alle 23:58 UTC (`ops/results/bybit/LEGGIMI.md`: 1.182 monete con funding, 45,5 MB, 10 dati non dati
+dall'interfaccia); il battito della macchina è avanzato dopo il push (C386 a posto). Da sapere per chi usa i dati: una riga di funding di LDOUSDT con l'ora 0
+del 1970 (file `funding_1970.csv.gz`) da scartare; le monete tolte prima del 2022 l'interfaccia le dà poco (102 monete con funding nel 2021).
 
 ### P48. La miscela F5 e G11 sul conto vero: la parte di F5 che deriva nella settimana (18 dicembre 2026)
 Il codice preparato (`bot/portafoglio/miscela.py`, spento: `conto_vero.STRATEGIA` resta «F5») riporta ogni giorno tutto il conto a

@@ -9,7 +9,7 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
   attesa del proprietario: se aprire il periodo chiuso per F5 con stop 7,25% e presa 8,75% (la sola vicina).
 * **Bybit**: righe aggiunte dal proprietario il 18 dicembre sera; `bybit-prova` riuscita (0842: Bitcoin dal 2020, funding, candele,
   open interest, rapporto dei conti), disco 60 GB liberi (0841); `bybit-scarica` partito alle 21:24 UTC (0843), 1.185 monete; controllo
-  programmato alle 02:15 UTC. Poi le idee 256 e 257. Bookmap gratuito: solo un visore, niente dati.
+  finito alle 23:58 UTC (`ops/results/bybit/`, 1.182 monete, 45,5 MB). Poi le idee 256 e 257 (giro delle 08:17). Bookmap gratuito: solo un visore, niente dati.
 * Backlog P46 (ripartenza dopo lo stop nel motore della 158) e la nota sotto P45 (universo del 27 febbraio 2023, `_taglia` di vault.py).
 * Scout delle 08:17 al lavoro; la migliore idea si prova subito.
 
