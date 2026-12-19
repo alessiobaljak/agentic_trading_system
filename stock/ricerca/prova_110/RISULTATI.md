@@ -1,0 +1,19 @@
+# Prova 110: debito di margine FINRA, risultati (sviluppo 2016-2024, nessun dato dal 2025; codice non ancora committato, seme 110)
+**Cosa può sbagliare:** (1) il file FINRA è la versione di oggi (scaricato il 2026-12-19 11:05 UTC, `dati/p110_finra_margine_scarico.txt`): valori rivisti nel tempo, ritardo di uscita non storico; (2) campione piccolo: 9 anni, 2 soli cali veri (2018, 2022), da 6 a 16 cambi di stato; (3) il debito segue il prezzo; (4) i miei 4 modi di leggere le regole sono in fondo; (5) 7 prove, ma la scelta della migliore (V4) è fatta guardando i risultati.
+**Esito: NON passa l'esame scritto prima, nessuna delle 6 varianti.** Migliore per Sharpe: V4 (fuori se debito +40% sull'anno).
+| Var | Sharpe oltre contanti (SPY 0,73) | t robusto | cambi | anni negativi | prob. con sconto N=7 (N=10 / N=109) | batte SPY | vs tendenza 10 mesi (0,54) |
+|---|---|---|---|---|---|---|---|
+| V1 DD<=-10% | 0,68 | 2,26 | 14 | 2018, 2022 | 0,92 (0,91 / 0,82) | 0,43 | sopra |
+| V2 DD<=-5% | 0,39 | 1,47 | 9 | 2018, 2019, 2020, 2022 | 0,71 (0,69 / 0,53) | 0,10 | sotto |
+| V3 G12<0 | 0,41 | 1,54 | 10 | 2018, 2019, 2020, 2022 | 0,74 (0,71 / 0,56) | 0,12 | sotto |
+| V4 G12>+40% | 0,72 | 2,43 | 6 | 2018, 2022 | 0,94 (0,93 / 0,85) | 0,48 | sopra |
+| V5 z di R>1 | 0,43 | 1,41 | 8 | 2018, 2022, 2024 | 0,75 (0,73 / 0,58) | 0,16 | sotto |
+| V6 G12<0 o >+40% | 0,39 | 1,47 | 16 | 2018, 2019, 2020, 2022 | 0,72 (0,69 / 0,53) | 0,10 | sotto |
+**Motivi del no:** tutte hanno anni non positivi (almeno 2018 e 2022) e t robusto sotto 3 (massimo 2,43); nessuna batte lo SPY con probabilità 0,80 (massimo 0,48) e nessuna ha Sharpe oltre quello dello SPY (V4 0,72 contro 0,73).
+**Controllo a caso (V7):** 1.000 sfasamenti della V1, Sharpe 5%/50%/95% = 0,35 / 0,55 / 0,86. Nessuna variante supera il 95° (0,86): V1 sta al 75° percentile, V4 all'84°. Condizione «sotto il 95° percentile» scattata per tutte.
+**Tendenza a 10 mesi accanto:** Sharpe 0,54 (t 1,76, 18 cambi, anni neg. 2018 e 2022); a 210 giorni 0,60. V1 e V4 stanno sopra (0,68 e 0,72), le altre sotto; il vantaggio non è dimostrato (t sotto 3). Correlazione stato fuori / tendenza: V1 0,24, V2 0,33, V3 0,21, V4 -0,13, V5 -0,10, V6 0,14.
+**Seconda storia 1998-2015 (solo riportata, contanti a zero prima del 2006):** Sharpe SPY 0,33; V1 0,45, V2 0,50, V3 0,48, V4 0,38, V5 0,20, V6 0,59, tendenza 10 mesi 0,53. V1 evita 2000-02 (SPY -47,5%, V1 -5,8%) e 2007-09 (SPY -55,2%, V1 -20,7%): la condizione sulle due discese è rispettata.
+**Anni 2018 / 2020 / 2022 oltre i contanti (V1):** -6,4% / +8,5% / -4,4%; SPY -6,4% / +17,9% / -19,8%. V1 mesi fuori per anno 2016-2024: 4,0,0,8,2,0,9,7,1; V4: 0,0,0,0,0,7,1,0,0 (fuori nel 2021, non nei cali).
+**Costi:** 0,06% per cambio (0,05% a mercato + 0,01% di scarto), solo ai cambi di stato; contanti da DTB3 (0 prima del 2006).
+**Letture scelte:** (a) segnale all'ultimo giorno di borsa del mese T con il mese M=T-2 (usabile dal primo giorno di T), ordine all'apertura del primo giorno di T+1; (b) rendimento del giorno di cambio: apertura corretta = Open×AdjClose/Close, il resto del giorno ai contanti; (c) tendenza a 10 mesi = chiusura di fine mese sotto la media delle ultime 10 chiusure di fine mese (la 28 B usa 126/210 giorni: messa accanto a 210 giorni); (d) V7 = rotazione circolare dei mesi di V1 in 2016-2024, solo la distribuzione dello Sharpe, riga con il mediano; sconto con V dei 6 Sharpe e del mediano, N=10 = 7 + 3 famiglie vicine, N=109 = tutte le prove prima della 110; (e) segnale mancante = dentro (V5 solo dal 2002 nella seconda storia); la «metà della perdita» = V1 perde meno della metà dello SPY da picco a fondo; z con scarto a n-1.
+File: `prova.py`, `scarica.py`, `varianti.csv` (7 righe), `test_prova110_regole.py` (7 test passati), `risultati/` (json, serie, stati mensili), `dati/`.

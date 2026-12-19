@@ -1,0 +1,35 @@
+{
+ "eventi_scaricati": 3890,
+ "con_rapporto_almeno_2": 3830,
+ "con_prezzi_e_filtri": 874,
+ "per_anno": {
+  "2016": 58,
+  "2017": 56,
+  "2018": 53,
+  "2019": 53,
+  "2020": 142,
+  "2021": 63,
+  "2022": 104,
+  "2023": 122,
+  "2024": 223
+ },
+ "rapporto_2_per_anno": {
+  "2016": 217,
+  "2017": 161,
+  "2018": 153,
+  "2019": 191,
+  "2020": 726,
+  "2021": 418,
+  "2022": 542,
+  "2023": 752,
+  "2024": 670
+ },
+ "scartati_per_motivo": {
+  "senza_barre_alpaca": 1398,
+  "volume_sotto_500k": 938,
+  "prezzo_sotto_2": 286,
+  "senza_barra_D+1": 243,
+  "senza_storia_volumi": 91
+ },
+ "passa": true
+}

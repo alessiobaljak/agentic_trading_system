@@ -105,3 +105,12 @@ Lo sconto per il numero di versioni resta nell'esame (decisione del 17/12), ma n
 * 91: V1 (colleghi del settore, verso «con», soglia 5%, SIC a 3 cifre, uscita prima dei conti del collega), tipo E.
 * 96: V4 (soglia di volatilità senza modello), tipo C0.
 * Non si aprono le prove sotto lo SPY anche nel 2016-2024 (86, 87, 90, 92, 93, 94, 95): non potrebbero essere promosse.
+
+## Prove dalla 97 alla 110 (fissate il 19 dicembre, PRIMA di aprire)
+Stessa regola del 17 dicembre. Le prove 97-107 e la 110 non si aprono: la loro versione migliore sta sotto lo SPY nel 2016-2024 (o non ha
+una serie: 97 e 100 bocciate dai costi, 107 ferma per i dati), quindi non potrebbero essere promosse. Si aprono:
+* 108: V6 (SPY se lo SPY sta sopra la media a 200 giorni, contanti sotto, senza leva), Sharpe oltre i contanti 0,77 contro 0,73 dello SPY
+  nel 2016-2024, tipo C0 (contanti dentro, tolti ogni giorno). Nota: è la versione senza leva, cioè la tendenza classica.
+* 109: V3 (raggruppamenti venduti allo scoperto, tenuti 126 giorni, coperti con lo SPY), Sharpe oltre i contanti 0,89 contro 0,75 dello SPY
+  nel calcolo della prova, tipo sul conto con i contanti dentro. Prima del paper, se promossa, va dal revisore delle prove (discesa -61%,
+  tre corti con perdite di 2,5-3,2 volte la posizione da verificare, titoli ritirati mancanti).
