@@ -1641,3 +1641,4 @@ risalgono.
 * 19 dicembre: la presa di guadagno a 3 volte la volatilità della moneta senza stop (prova 273, la sola che sul 2021-2024 sembrava ottima, ×52 contro ×17) sul periodo chiuso aperto per decisione del proprietario: **non regge** (×3,16 contro G1 ×4,47; 2026 +10,8% contro +67,7%). **Capito**: era fortuna di pochi giorni, come diceva il punto isolato della griglia; vendere le monete che salgono molto toglie a G1 proprio i giorni che fanno l'anno.
 * 19 dicembre, giro delle 12:17: raccolta 21 fonti su 25 (19 articoli); controlli in avanti: niente di nuovo; test di GitHub verdi; battito 11:54.
 * 19 dicembre, giro delle 16:17: raccolta fatta; controlli in avanti: niente di nuovo; test e battito controllati.
+* 19 dicembre, giro delle 16:17, nota: i controlli in avanti si fermano sulla lettura delle monete di Coinbase (HTTP 503, servizio di Coinbase non disponibile, tre tentativi); si riprova al giro dopo.
