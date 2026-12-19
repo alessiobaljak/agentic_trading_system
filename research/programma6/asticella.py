@@ -695,6 +695,8 @@ FUORI_DAL_MAZZO = {
 DIFFERENZE_DAL_REGISTRO = {
     89: "il registro conta 2 (F5C e il controllo col fattore mescolato, VENTISETTESIMA.md); nel mazzo solo F5C: un controllo non e' "
         "una strategia provata",
+    273: "il registro conta le 36 coppie di soglie cercate e le 3 serie (research/trials/duecentosettantatreesima.csv); nel mazzo le 3 serie in "
+         "avanti 2022-2024 (A, B1, B2): la scelta in avanti tiene conto della ricerca, come la 258",
     258: "il registro conta le 7.028 regole cercate sul 2021-2024 (una riga ciascuna in research/trials/duecentocinquantottesima.csv); nel mazzo "
          "le 8 serie in avanti 2022-2024 (DUECENTOCINQUANTOTTESIMA.md, «Conto delle prove»): la scelta in avanti tiene conto della ricerca",
 }
