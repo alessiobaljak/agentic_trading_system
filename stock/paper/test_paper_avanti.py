@@ -129,8 +129,9 @@ def test_attende_il_tasso(tmp_path):
     """Senza il DFF del giorno prima la riga non si scrive (si aspetta il giro dopo): cosi' una riga scritta non cambia piu'."""
     A.aggiorna(_dati(dff_fino="2026-12-18"), tmp_path, _ora("2026-12-23"))
     f = pd.read_csv(tmp_path / A.NOME_CSV, parse_dates=["data"])
-    f = f[f["linea"].isin(A.LINEE_60_61)]                   # la 35 e il QQQ non usano i tassi
-    assert f["data"].max() == pd.Timestamp("2026-12-18")    # il 21/12 chiede il DFF del 20/12, che non c'e'
+    g = f[f["linea"].isin(list(A.V60) + list(A.V61))]       # la 35, il QQQ, SPY e SPY-apertura non usano i tassi
+    assert g["data"].max() == pd.Timestamp("2026-12-18")    # il 21/12 chiede il DFF del 20/12, che non c'e'
+    assert f[f["linea"].isin(["SPY", "SPY-apertura"])]["data"].max() == pd.Timestamp("2026-12-23")   # dal 19/12/2026: solo lo SPY
 
 
 def test_stato_al_massimo_30_righe(tmp_path):

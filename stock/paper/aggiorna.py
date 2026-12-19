@@ -39,6 +39,18 @@ mese, dopo la chiusura, SPY se la volatilita' a 21 giorni e' sotto l'80 percenti
 giorni; ordine all'apertura dopo). Prima decisione alla chiusura del 18/12/2026, riga di partenza 100; righe sul conto (contanti dentro, come
 nelle prove). Si importano senza modifiche P88.finestre, posizione, simula e P96.segnale_soglia, PESO, posizioni, aggiorna, serie_conto.
 Nessuna riga prima del 18/12/2026 (`_guardia_88_96`, `controlla_righe`).
+
+FONTI (19/12/2026: FRED risponde 403 «Access Denied» a questa macchina e il giro si fermava tutto). Ogni fonte si scarica da sola; una che
+non risponde ferma SOLO le linee che la usano (tabella FONTI, come quella di stock/demo2/esegui.py): quel giorno non scrivono righe e lo
+stato lo dice; le altre scrivono come sempre. Riserve, usate solo se FRED non risponde e solo se danno gli stessi numeri di FRED:
+* DFF: il tasso effettivo dei fondi federali della New York Fed (FRED riempie i giorni senza tasso, fine settimana e feste della Fed, con il
+  giorno lavorativo prima: `dff_da_effr`). A ogni uso si confronta con le copie FRED salvate in casa (COPIE_FRED, `coincide`): se una data o
+  un valore non coincide, la riserva non si usa e le 60 e 61 restano ferme. Confronto del 19/12/2026: uguale su tutti i 3.939 giorni dal
+  1/3/2016 al 12/12/2026 (8 copie, differenza massima 0).
+* USEPUINDXD (la 56): NESSUNA riserva. Il file di policyuncertainty.com (da cui FRED prende l'indice) il 19/12/2026 dava gli stessi numeri
+  delle copie FRED fino al 17/11/2026 ma non negli ultimi 30 giorni (l'indice si rivede per circa un mese e le due fonti non sono allineate:
+  per il 17/12 FRED 792,07, il file 644,28): sono proprio i giorni del segnale. La 56 resta ferma finche' FRED non torna.
+* DTB3 (60, 88, 96): NESSUNA riserva (i tassi dei buoni del Tesoro non sono la stessa serie): restano ferme finche' FRED non torna.
 """
 from __future__ import annotations
 
@@ -117,6 +129,26 @@ LINEE = LINEE_60_61 + LINEE_35 + LINEE_20_50 + LINEE_56 + LINEE_13 + LINEE_88_96
 URL_CBOE = "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/{s}_History.csv"
 SIMBOLI = ["SPY"] + list(P61.CLASSI)
 COLONNE = ["data", "linea", "tipo", "quota", "lordo", "costi", "rendimento_netto", "valore"]
+# Le fonti di ogni linea (le chiavi dei dati scaricati): una fonte non arrivata ferma solo queste linee (linee_ferme)
+FONTI = {**{n: ("SPY", "DFF", "DTB3") for n in V60}, **{n: tuple(SIMBOLI) + ("DFF",) for n in V61}, "SPY": ("SPY",), "SPY-apertura": ("SPY",),
+         **{n: ("QQQ",) for n in LINEE_35}, **{n: ("SPY",) for n in V20}, **{n: ("SPY", "VIX9D", "VIX") for n in V50},
+         **{n: ("SPY", "EPU", "VIX_Y") for n in V56}, **{n: ("P13",) for n in V13}, **{n: ("IEF", "DTB3") for n in V88},
+         **{n: ("SPY_96", "DTB3") for n in V96}}
+assert set(FONTI) == set(LINEE)
+NOMI_FONTI = {**{s: f"Yahoo {s}" for s in SIMBOLI + ["QQQ", "IEF"]}, "SPY_96": "Yahoo SPY dal 2022", "VIX_Y": "Yahoo ^VIX",
+              "DFF": "FRED DFF", "DTB3": "FRED DTB3", "EPU": "FRED USEPUINDXD", "VIX9D": "Cboe VIX9D", "VIX": "Cboe VIX", "P13": "Alpaca"}
+assert {f for x in FONTI.values() for f in x} == set(NOMI_FONTI)
+SENZA_RISERVA = {"DTB3": "nessuna riserva con gli stessi numeri: i tassi del Tesoro non sono la stessa serie; ferme finche' FRED non torna",
+                 "EPU": "la riserva di policyuncertainty.com non da' gli stessi numeri di FRED negli ultimi 30 giorni: non usata; ferma finche' "
+                        "FRED non torna"}
+URL_NYFED = "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json"
+INIZIO_NYFED = "2016-03-01"                         # primo giorno del tasso effettivo pubblicato dalla New York Fed
+_DATI_RICERCA = QUI.parent / "ricerca" / "dati"
+COPIE_FRED = {"DFF": [_DATI_RICERCA / "p6c_fred_DFF.csv", _DATI_RICERCA / "p68_fred_DFF.csv", _DATI_RICERCA / "p61_fred_DFF.csv",
+                      _DATI_RICERCA / "p62_fred_DFF.csv", _DATI_RICERCA / "p65_fred_DFF.csv", _DATI_RICERCA / "p74" / "fred_DFF.csv",
+                      _DATI_RICERCA / "p75" / "fred_DFF.csv", QUI.parent / "ricerca" / "prova_073" / "dati" / "fred_DFF.csv"]}
+TOLLERANZA = 0.005                                  # tassi con due decimali: «stessi valori entro gli arrotondamenti»
+MINIMO_COMUNI = 250                                 # giorni in comune con le copie FRED, almeno
 # Giorni di chiusura della borsa di New York (solo per sapere se l'ultimo giorno dei dati chiude la settimana o il mese)
 FESTIVI = {date(*d) for d in [(2026, 1, 1), (2026, 1, 19), (2026, 2, 16), (2026, 4, 3), (2026, 5, 25), (2026, 6, 19), (2026, 7, 3), (2026, 9, 7),
                               (2026, 11, 26), (2026, 12, 25), (2027, 1, 1), (2027, 1, 18), (2027, 2, 15), (2027, 3, 26), (2027, 5, 31), (2027, 6, 18),
@@ -259,83 +291,205 @@ def _fred_epu() -> pd.Series:
     return pd.to_numeric(d.set_index("Date")["EPU"], errors="coerce").sort_index()
 
 
-def scarica_tutto() -> dict:
-    """Non salva niente su disco: i prezzi del periodo chiuso restano in memoria, solo per i segnali. Se l'indice dell'incertezza o il VIX di
-    Yahoo non arrivano, la 56 salta il giro (le altre linee no)."""
-    out = {**{s: _yahoo(s) for s in SIMBOLI + ["QQQ"]}, "DFF": _fred("DFF"), "DTB3": _fred("DTB3"), "VIX9D": _cboe("VIX9D"), "VIX": _cboe("VIX")}
+def _effr_nyfed(da: str = INIZIO_NYFED) -> pd.Series:
+    """Tasso effettivo dei fondi federali (EFFR) della New York Fed, in percento, solo i giorni lavorativi della Fed."""
+    a = (pd.Timestamp.now(tz=NY) + pd.Timedelta(days=1)).strftime("%Y-%m-%d")
+    r = requests.get(URL_NYFED, params={"startDate": da, "endDate": a}, timeout=120)
+    r.raise_for_status()
+    x = {pd.Timestamp(v["effectiveDate"]): float(v["percentRate"]) for v in r.json()["refRates"] if v.get("type") == "EFFR"}
+    if not x:
+        raise RuntimeError("New York Fed: nessun tasso effettivo nella risposta")
+    return pd.Series(x).sort_index()
+
+
+def dff_da_effr(effr: pd.Series) -> pd.Series:
+    """DFF come lo scrive FRED, dal tasso della New York Fed: ogni giorno di calendario; i giorni senza tasso (fine settimana, feste della Fed)
+    hanno il tasso del giorno lavorativo prima. Dopo l'ultimo giorno pubblicato solo il sabato e la domenica che seguono (il loro valore e'
+    gia' quello), mai un giorno feriale: un giorno feriale senza tasso (una festa della Fed) aspetta il tasso del giorno dopo."""
+    e = effr.dropna().sort_index()
+    fine = e.index[-1]
+    while (fine + pd.Timedelta(days=1)).weekday() >= 5:
+        fine += pd.Timedelta(days=1)
+    return e.reindex(pd.date_range(e.index[0], fine)).ffill()
+
+
+def _leggi_copia(f: Path) -> pd.Series:
+    """Una copia FRED salvata (due colonne: data, valore; «.» = vuoto)."""
+    d = pd.read_csv(f)
+    return pd.to_numeric(pd.Series(d.iloc[:, 1].to_numpy(), index=pd.to_datetime(d.iloc[:, 0])), errors="coerce").sort_index()
+
+
+def coincide(riserva: pd.Series, copie: list) -> tuple[bool, str]:
+    """La riserva da' gli stessi numeri di FRED? Per ogni copia FRED salvata che c'e', nel tratto in comune: le stesse date (giorni di
+    calendario) e gli stessi valori entro TOLLERANZA. No se una copia non coincide, se non c'e' nessuna copia o se i giorni in comune sono
+    meno di MINIMO_COMUNI."""
+    r = riserva.dropna()
+    n = viste = 0
+    for f in copie:
+        if not Path(f).exists():
+            continue
+        c = _leggi_copia(Path(f))
+        a, b = max(c.index[0], r.index[0]), min(c.index[-1], r.index[-1])
+        if a > b:
+            continue
+        cc, rr = c[(c.index >= a) & (c.index <= b)], r[(r.index >= a) & (r.index <= b)]
+        viste += 1
+        if not cc.index.equals(rr.index) or cc.isna().any():
+            return False, f"date diverse dalla copia FRED {Path(f).name} fra il {a.date()} e il {b.date()}"
+        d = (cc - rr).abs()
+        fuori = d[d > TOLLERANZA + 1e-9]
+        if len(fuori):
+            return False, f"{len(fuori)} valori diversi dalla copia FRED {Path(f).name} (il primo il {fuori.index[0].date()})"
+        n = max(n, len(cc))
+    if not viste:
+        return False, "nessuna copia FRED in casa per il confronto"
+    if n < MINIMO_COMUNI:
+        return False, f"solo {n} giorni in comune con le copie FRED"
+    return True, f"stessi numeri di FRED su {n} giorni ({viste} copie salvate)"
+
+
+def riserva_dff(copie: list | None = None, effr: pd.Series | None = None) -> tuple[pd.Series, str]:
+    """DFF dalla New York Fed (dal 2016, per il confronto), solo se coincide con le copie FRED salvate; altrimenti RuntimeError. Ritorna la
+    serie da DA_SCARICARE (come _fred) e la nota del confronto."""
+    dff = dff_da_effr(_effr_nyfed() if effr is None else effr)
+    ok, testo = coincide(dff, COPIE_FRED["DFF"] if copie is None else copie)
+    if not ok:
+        raise RuntimeError("riserva della New York Fed non usata: " + testo)
+    return dff[dff.index >= DA_SCARICARE], testo
+
+
+def dff_con_riserva(copie: list | None = None) -> tuple[pd.Series, str | None]:
+    """FRED DFF; se FRED non risponde, la riserva della New York Fed, solo se da' gli stessi numeri (riserva_dff). Ritorna (serie, nota
+    sulla riserva, None se e' FRED); RuntimeError se non arriva ne' l'una ne' l'altra."""
     try:
-        out["EPU"] = _fred_epu()
-        out["VIX_Y"] = _yahoo("^VIX", DA_SCARICARE_56)
-    except Exception as e:                                # la 56 aspetta il giro dopo
-        out.pop("EPU", None)
-        out["errore_56"] = repr(e)[:200]
-    try:                                                  # 88 e 96: se Yahoo non da' IEF o lo SPY lungo, saltano il giro (le altre no)
-        out["IEF"] = _yahoo("IEF")
-        out["SPY_96"] = _yahoo("SPY", DA_SCARICARE_96)
-    except Exception as e:
-        out.pop("IEF", None)
-        out["errore_88_96"] = repr(e)[:200]
-    try:                                                  # la 13: se Alpaca non risponde, salta il giro (le altre linee no)
-        out["P13"] = _scarica_13()
-    except Exception as e:
-        out["errore_13"] = repr(e)[:200]
+        return _fred("DFF"), None
+    except Exception as e:                               # noqa: BLE001
+        errore = repr(e)[:120]
+    try:
+        dff, testo = riserva_dff(copie)
+    except Exception as e2:                              # noqa: BLE001
+        raise RuntimeError(f"FRED: {errore}; {e2}"[:300]) from None
+    return dff, f"FRED non arrivata ({_breve(errore)[:60]}): usata la riserva della New York Fed, {testo}"
+
+
+def scarica_tutto() -> dict:
+    """Non salva niente su disco: i prezzi del periodo chiuso restano in memoria, solo per i segnali. Ogni fonte da sola: una che non
+    risponde finisce in «errori» e ferma solo le linee che la usano (FONTI); il DFF, se FRED non risponde, dalla riserva (dff_con_riserva)."""
+    out, errori, riserve = {}, {}, {}
+
+    def prendi(k, f):
+        try:
+            out[k] = f()
+        except Exception as e:                           # noqa: BLE001
+            errori[k] = repr(e)[:200]
+
+    for s in SIMBOLI + ["QQQ", "IEF"]:
+        prendi(s, lambda s=s: _yahoo(s))
+    prendi("SPY_96", lambda: _yahoo("SPY", DA_SCARICARE_96))
+    prendi("VIX_Y", lambda: _yahoo("^VIX", DA_SCARICARE_56))
+    try:
+        out["DFF"], nota = dff_con_riserva()
+        if nota:
+            riserve["DFF"] = nota
+    except Exception as e:                               # noqa: BLE001
+        errori["DFF"] = str(e)[:300]
+    prendi("DTB3", lambda: _fred("DTB3"))
+    prendi("EPU", _fred_epu)
+    prendi("VIX9D", lambda: _cboe("VIX9D"))
+    prendi("VIX", lambda: _cboe("VIX"))
+    prendi("P13", _scarica_13)
+    out["errori"], out["riserve"] = errori, riserve
     return out
 
 
+def _barre(d: pd.DataFrame, adesso: datetime, colonne=("Open", "Close", "AdjClose")) -> pd.DataFrame:
+    """Solo giorni chiusi e prezzi positivi; apertura corretta AdjOpen = Open x AdjClose / Close."""
+    d = d[list(colonne)].astype(float).dropna()
+    d = d[(d > 0).all(axis=1)]
+    d = d[giorni_chiusi(d.index, adesso)].copy()
+    d["AdjOpen"] = d["Open"] * d["AdjClose"] / d["Close"]
+    return d
+
+
+def _con_tassi(idx: pd.DatetimeIndex, dff: pd.Series, dtb3: pd.Series | None = None) -> pd.DatetimeIndex:
+    """Dal 16/12/2026 solo i giorni con i tassi del giorno prima pubblicati (DFF del giorno di calendario prima; DTB3, se la linea lo usa, del
+    giorno di borsa prima): il primo giorno senza e i seguenti aspettano il giro dopo, cosi' una riga scritta non cambia piu' al rilancio.
+    I giorni prima del paper non hanno righe di rendimento: non servono tassi."""
+    for i, d in enumerate(idx):
+        if d >= INIZIO and not (dff.index.max() >= d - pd.Timedelta(days=1) and (dtb3 is None or dtb3.index.max() >= idx[i - 1])):
+            return idx[:i]
+    return idx
+
+
 def prepara(dati: dict, adesso: datetime) -> dict:
-    """Solo giorni chiusi, presenti per tutti i fondi e con i tassi del giorno prima pubblicati (DFF del giorno di calendario prima, DTB3 del
-    giorno di borsa prima): cosi' una riga scritta non cambia piu' al rilancio."""
-    px = {}
-    for s in SIMBOLI:
-        d = dati[s][["Open", "Close", "AdjClose"]].astype(float).dropna()
-        d = d[(d > 0).all(axis=1)]
-        d = d[giorni_chiusi(d.index, adesso)].copy()
-        d["AdjOpen"] = d["Open"] * d["AdjClose"] / d["Close"]
-        px[s] = d
-    ultimo = min(px[s].index[-1] for s in SIMBOLI)
-    idx = px["SPY"].index[px["SPY"].index <= ultimo]
-    dff, dtb3 = dati["DFF"], dati["DTB3"]
-    for i, d in enumerate(idx):                          # i giorni prima del paper non hanno righe di rendimento: non servono tassi
-        if d >= INIZIO and not (dff.index.max() >= d - pd.Timedelta(days=1) and dtb3.index.max() >= idx[i - 1]):
-            idx = idx[:i]                                 # si aspetta il tasso: questo giorno e i seguenti al prossimo giro
-            break
-    spy = px["SPY"].reindex(idx)
-    fondi = {s: px[s].reindex(idx) for s in P61.CLASSI}
+    """Solo giorni chiusi. Ogni gruppo di linee con le sue fonti (FONTI): la 60 con lo SPY e i due tassi del giorno prima pubblicati (DFF
+    del giorno di calendario prima, DTB3 del giorno di borsa prima); la 61 con lo SPY, i quattro fondi (i giorni che hanno tutti) e il DFF;
+    SPY e SPY-apertura, la 20 e la 50 con lo SPY solo. Una fonte che manca (non arrivata, o senza giorni chiusi) va in «mancanti» con il suo
+    errore e ferma solo le linee che la usano (linee_ferme)."""
+    errori = dict(dati.get("errori", {}))
+    for k, fonti in (("errore_56", ("EPU", "VIX_Y")), ("errore_88_96", ("IEF", "SPY_96")), ("errore_13", ("P13",))):   # i nomi di prima
+        for f in fonti:
+            if k in dati:
+                errori.setdefault(f, dati[k])
+    px = {s: _barre(dati[s], adesso) for s in SIMBOLI if s in dati}
+    spy_solo = px.get("SPY")
+    if spy_solo is not None and not len(spy_solo):
+        spy_solo = None
+    dff, dtb3 = dati.get("DFF"), dati.get("DTB3")
+    spy60 = spy61 = fondi = None
+    if spy_solo is not None and dff is not None and dtb3 is not None:
+        spy60 = spy_solo.reindex(_con_tassi(spy_solo.index, dff, dtb3))
+    if spy_solo is not None and dff is not None and all(s in px and len(px[s]) for s in SIMBOLI):
+        ultimo = min(px[s].index[-1] for s in SIMBOLI)
+        idx = _con_tassi(spy_solo.index[spy_solo.index <= ultimo], dff)
+        spy61, fondi = spy_solo.reindex(idx), {s: px[s].reindex(idx) for s in P61.CLASSI}
     qqq = None
     if "QQQ" in dati:                                    # la 35 non dipende dai tassi ne' dagli altri fondi: solo giorni chiusi e barre intere
-        qqq = dati["QQQ"][["Open", "High", "Low", "Close", "AdjClose"]].astype(float).dropna()
-        qqq = qqq[(qqq > 0).all(axis=1)]
-        qqq = qqq[giorni_chiusi(qqq.index, adesso)].copy()
-        qqq["AdjOpen"] = qqq["Open"] * qqq["AdjClose"] / qqq["Close"]
+        qqq = _barre(dati["QQQ"], adesso, ("Open", "High", "Low", "Close", "AdjClose"))
     cboe = {}
     for s in ("VIX9D", "VIX"):                           # la 50: solo valori di giorni chiusi
         if s in dati:
             x = dati[s].astype(float).dropna()
             cboe[s] = x[giorni_chiusi(x.index, adesso)]
     extra = {}
-    if "EPU" in dati and "VIX_Y" in dati:                # la 56: indice per giorno di calendario (vuoti finali tolti), VIX di Yahoo dei giorni chiusi
+    if "EPU" in dati:                                    # la 56: indice per giorno di calendario (vuoti finali tolti)
         e = dati["EPU"].astype(float)
         ok = e.notna().to_numpy()
         extra["EPU"] = e.iloc[:len(ok) - int(np.argmax(ok[::-1]))] if ok.any() else e.iloc[:0]
+    if "VIX_Y" in dati:                                  # e il VIX di Yahoo dei giorni chiusi
         v = dati["VIX_Y"]["Close"].astype(float).dropna()
         extra["VIX_Y"] = v[giorni_chiusi(v.index, adesso)]
-    elif "errore_56" in dati:
-        extra["errore_56"] = dati["errore_56"]
     for s in ("IEF", "SPY_96"):                          # 88 e 96: solo giorni chiusi, prezzi positivi, apertura corretta
         if s in dati:
-            d = dati[s][["Open", "Close", "AdjClose"]].astype(float).dropna()
-            d = d[(d > 0).all(axis=1)]
-            d = d[giorni_chiusi(d.index, adesso)].copy()
-            d["AdjOpen"] = d["Open"] * d["AdjClose"] / d["Close"]
-            extra[s] = d
-    if "errore_88_96" in dati:
-        extra["errore_88_96"] = dati["errore_88_96"]
+            extra[s] = _barre(dati[s], adesso)
     if "P13" in dati:                                    # la 13: giorni dello SPY di Alpaca chiusi, barre di (quasi) tutti i titoli
         extra["P13"] = prepara_13(dati["P13"], adesso)
-    elif "errore_13" in dati:
-        extra["errore_13"] = dati["errore_13"]
-    return {"SPY": spy, "fondi": fondi, "DFF": dff, "DTB3": dtb3, "ultimo_chiuso": px["SPY"].index[-1], "QQQ": qqq,
-            "SPY_solo": px["SPY"], **cboe, **extra}                # SPY_solo: la 20 e la 50 non dipendono dai tassi ne' dagli altri fondi
+    presenti = {**{s: px[s] for s in px}, "QQQ": qqq, "DFF": dff, "DTB3": dtb3, **cboe, **extra}
+    mancanti = {}
+    for f in NOMI_FONTI:
+        x = presenti.get(f)
+        if x is None:
+            mancanti[f] = errori.get(f, "dati mancanti")
+        elif f != "P13" and not len(x):
+            mancanti[f] = errori.get(f, "nessun giorno chiuso nei dati")
+    vuoto = pd.DataFrame(columns=["Open", "Close", "AdjClose", "AdjOpen"], index=pd.DatetimeIndex([]), dtype=float)
+    return {"SPY": spy_solo if spy_solo is not None else vuoto, "SPY_solo": spy_solo, "SPY_60": spy60, "SPY_61": spy61, "fondi": fondi,
+            "DFF": dff, "DTB3": dtb3, "QQQ": qqq, **cboe, **extra, "mancanti": mancanti, "riserve": dict(dati.get("riserve", {}))}
+
+
+def _breve(errore) -> str:
+    """Un errore in breve per lo stato: senza l'indirizzo e senza gli a capo."""
+    return re.sub(r"\s+", " ", re.sub(r" for url: [^'\"\s)]+", "", str(errore).replace("\\n", " "))).strip()
+
+
+def linee_ferme(m: dict) -> dict:
+    """{linea: motivo} delle linee con almeno una fonte non arrivata (FONTI): in questo giro non scrivono righe."""
+    manc, out = m.get("mancanti", {}), {}
+    for n, fonti in FONTI.items():
+        x = [f"{NOMI_FONTI[f]} non arrivata ({_breve(manc[f])[:90]})" for f in fonti if f in manc]
+        if x:
+            out[n] = "; ".join(x)
+    return out
 
 
 # ------------------------------------------------------------------ prova 60
@@ -477,7 +631,10 @@ def linea_35(q: pd.DataFrame, v: dict, decisione: pd.Timestamp = DECISIONE_35):
     return df.iloc[1:], x, domani
 
 
-def righe_35(m: dict) -> tuple[list, dict]:
+def righe_35(m: dict, ferme: dict | None = None) -> tuple[list, dict]:
+    ferme = ferme or {}
+    if any(n in ferme for n in LINEE_35):
+        return [], {n: {"stato": "dati", "errore": ferme[n]} for n in V35}
     q = m.get("QQQ")
     if q is None or not len(q):
         return [], {}
@@ -603,9 +760,10 @@ def linea_50(adj: pd.Series, vix9d: pd.Series, vix: pd.Series, v: dict, decision
     return pd.DataFrame({"pos": p.iloc[:-1], "lordo": lordo, "costi": lordo - netto, "netto": netto}), sig
 
 
-def righe_20_50(m: dict) -> tuple[list, dict]:
+def righe_20_50(m: dict, ferme: dict | None = None) -> tuple[list, dict]:
+    ferme = ferme or {}
     spy = m.get("SPY_solo")
-    righe, info = [], {}
+    righe, info = [], {n: {"stato": "dati", "errore": ferme[n]} for n in LINEE_20_50 if n in ferme}
     if spy is None or not len(spy):
         return righe, info
     adj = spy["AdjClose"]
@@ -613,6 +771,8 @@ def righe_20_50(m: dict) -> tuple[list, dict]:
         raise ValueError("20: il calendario delle feste (FESTIVI) finisce fra meno di 45 giorni: va allungato")
     pronta = DECISIONE_NUOVE in adj.index
     for nome, col in V20.items():
+        if nome in ferme:
+            continue
         v = next(x for x in G20.griglia() if x["nome"] == col)
         df, fin = linea_20(adj, v, INIZIO_NUOVE, futuri(adj.index[-1]))
         info[nome] = {"finestre": fin, "ultimo": adj.index[-1], "provvisoria": not pronta, "spostate": df.attrs.get("spostate", [])}
@@ -624,6 +784,8 @@ def righe_20_50(m: dict) -> tuple[list, dict]:
             righe.append({"data": d.date(), "linea": nome, "tipo": "giorno", "quota": f"SPY={r['pos']:.4f}", "lordo": r["lordo"], "costi": r["costi"], "netto": r["netto"]})
     if "VIX9D" in m and "VIX" in m:
         for nome, col in V50.items():
+            if nome in ferme:
+                continue
             v = next(x for x in P50.VARIANTI if x["nome"] == col)
             ult = {s: (m[s].index[-1], float(m[s].iloc[-1])) for s in ("VIX9D", "VIX")}
             if not pronta:
@@ -711,11 +873,12 @@ def _fisse_56(righe_file: list, nome: str) -> dict:
     return out
 
 
-def righe_56(m: dict, righe_file: list = ()) -> tuple[list, dict]:
+def righe_56(m: dict, righe_file: list = (), ferme: dict | None = None) -> tuple[list, dict]:
+    ferme = ferme or {}
     spy, epu, vix = m.get("SPY_solo"), m.get("EPU"), m.get("VIX_Y")
     righe, info = [], {}
-    if spy is None or epu is None or vix is None or not len(spy) or not len(epu) or not len(vix):
-        return righe, {n: {"stato": "dati", "errore": m.get("errore_56", "dati mancanti")} for n in V56}
+    if (any(n in ferme for n in V56) or spy is None or epu is None or vix is None or not len(spy) or not len(epu) or not len(vix)):
+        return righe, {n: {"stato": "dati", "errore": ferme.get(n, "dati mancanti")} for n in V56}
     adj = spy["AdjClose"]
     for nome, v in V56.items():
         if adj.index[-1] < INIZIO_56:                       # prima della decisione: solo il segnale provvisorio, non scritto
@@ -793,10 +956,11 @@ def _provvisoria_13(P: dict, u: pd.DataFrame) -> dict:
             "pos": (list(s.iloc[sorted(pos[0])].sort_values(ascending=False).index), list(s.iloc[sorted(pos[1])].sort_values().index))}
 
 
-def righe_13(m: dict) -> tuple[list, dict]:
+def righe_13(m: dict, ferme: dict | None = None) -> tuple[list, dict]:
+    ferme = ferme or {}
     x = m.get("P13")
-    if x is None:
-        return [], {LINEE_13[0]: {"stato": "dati", "errore": m.get("errore_13", "dati mancanti")}}
+    if x is None or any(n in ferme for n in LINEE_13):
+        return [], {LINEE_13[0]: {"stato": "dati", "errore": ferme.get(LINEE_13[0], "dati mancanti")}}
     P, u = x["P"], x["u"]
     cal = P["Close"].index
     if not len(cal):
@@ -996,13 +1160,14 @@ def _soglia_96(r: np.ndarray, i: int) -> tuple[float, float]:
     return float(vol[i]), float(np.percentile(vol[i - 1000:i], 80))
 
 
-def righe_88_96(m: dict) -> tuple[list, dict]:
+def righe_88_96(m: dict, ferme: dict | None = None) -> tuple[list, dict]:
+    ferme = ferme or {}
     righe, info = [], {}
     dtb3 = m.get("DTB3")
     n88, n96 = LINEE_88[0], LINEE_96[0]
     ief = m.get("IEF")
-    if ief is None or not len(ief) or dtb3 is None:
-        info[n88] = {"stato": "dati", "errore": m.get("errore_88_96", "dati mancanti")}
+    if n88 in ferme or ief is None or not len(ief) or dtb3 is None:
+        info[n88] = {"stato": "dati", "errore": ferme.get(n88, "dati mancanti")}
     else:
         adj = ief["AdjClose"]
         ult = adj.index[-1]
@@ -1020,8 +1185,8 @@ def righe_88_96(m: dict) -> tuple[list, dict]:
                 righe.append({"data": d.date(), "linea": n88, "tipo": "giorno", "quota": f"IEF={r['pos']:.4f}", "lordo": r["lordo"], "costi": r["costi"], "netto": r["netto"]})
             info[n88] = {"stato": "ok", "ultimo": ult, "fine": df.index[-1] if len(df) else DECISIONE_88_96, "finestre": fin}
     spy = m.get("SPY_96")
-    if spy is None or not len(spy) or dtb3 is None:
-        info[n96] = {"stato": "dati", "errore": m.get("errore_88_96", "dati mancanti")}
+    if n96 in ferme or spy is None or not len(spy) or dtb3 is None:
+        info[n96] = {"stato": "dati", "errore": ferme.get(n96, "dati mancanti")}
     else:
         cal = spy.index
         ult = cal[-1]
@@ -1051,31 +1216,46 @@ def _pos_testo(r: pd.Series) -> str:
     return "SPY=1.0000|" + "|".join(f"{c}={r[c]:+.4f}" for c in r.index)
 
 
-def righe_nuove(m: dict) -> tuple[list, dict]:
-    """Tutte le righe dal 16/12/2026 (partenza e giorni), ricalcolate da capo, con il valore che parte da 100; e le informazioni per lo stato."""
-    spy, fondi = m["SPY"], m["fondi"]
+def _pronta(s: pd.DataFrame | None, linee, ferme: dict) -> bool:
+    """Il gruppo di linee ha i suoi dati (nessuna fonte ferma) e la chiusura della decisione del 15/12/2026."""
+    return s is not None and not any(n in ferme for n in linee) and DECISIONE_INIZIALE in s.index
+
+
+def righe_nuove(m: dict, ferme: dict | None = None) -> tuple[list, dict]:
+    """Tutte le righe dal 16/12/2026 (partenza e giorni), ricalcolate da capo, con il valore che parte da 100; e le informazioni per lo stato.
+    Tre gruppi, ognuno con le sue fonti: le 60 (SPY_60), le 61 (SPY_61 e fondi), SPY e SPY-apertura (lo SPY solo). Un gruppo con una fonte
+    ferma (`ferme`, linee_ferme) non scrive righe; gli altri si'."""
+    ferme = ferme or {}
     info, righe = {}, []
-    if DECISIONE_INIZIALE not in spy.index:
-        return [], info
+    s60 = m.get("SPY_60")
+    if _pronta(s60, V60, ferme):
+        giorni_dopo = s60.index[s60.index > DECISIONE_INIZIALE]
+        for nome, v in V60.items():
+            q, sig = quote_60(s60, P60.VARIANTI[v], DECISIONE_INIZIALE)
+            info[nome] = {"q": q, "sig": sig, "ultimo": s60.index[-1]}
+            righe.append({"data": INIZIO.date(), "linea": nome, "tipo": "partenza", "quota": f"{q[DECISIONE_INIZIALE]:.4f}", "valore": 100.0})
+            if not len(giorni_dopo):
+                continue
+            _, _, df = linea_60(s60, m["DFF"], m["DTB3"], P60.VARIANTI[v])
+            for d, r in df.iterrows():
+                righe.append({"data": d.date(), "linea": nome, "tipo": "giorno", "quota": f"{r['E']:.4f}", "lordo": r["lordo"], "costi": r["costi"], "netto": r["netto"]})
+    s61, fondi = m.get("SPY_61"), m.get("fondi")
+    if fondi is not None and _pronta(s61, V61, ferme):
+        giorni_dopo = s61.index[s61.index > DECISIONE_INIZIALE]
+        for nome, v in V61.items():
+            bers, od = ordini_61(s61, fondi, P61.VARIANTI[v], DECISIONE_INIZIALE)
+            info[nome] = {"bers": bers, "od": od, "ultimo": s61.index[-1]}
+            righe.append({"data": INIZIO.date(), "linea": nome, "tipo": "partenza", "quota": _pos_testo(od.iloc[0]), "valore": 100.0})
+            if not len(giorni_dopo):
+                continue
+            _, _, pos, _, df = linea_61(s61, fondi, m["DFF"], P61.VARIANTI[v])
+            for d, r in df.iterrows():
+                righe.append({"data": d.date(), "linea": nome, "tipo": "giorno", "quota": _pos_testo(pos.loc[d]), "lordo": r["lordo"], "costi": r["gamba_costi"], "netto": r["netto"]})
+    spy = m.get("SPY_solo")
+    if not _pronta(spy, ("SPY", "SPY-apertura"), ferme):
+        controlla_righe(righe)
+        return righe, info
     giorni_dopo = spy.index[spy.index > DECISIONE_INIZIALE]
-    for nome, v in V60.items():
-        q, sig = quote_60(spy, P60.VARIANTI[v], DECISIONE_INIZIALE)
-        info[nome] = {"q": q, "sig": sig}
-        righe.append({"data": INIZIO.date(), "linea": nome, "tipo": "partenza", "quota": f"{q[DECISIONE_INIZIALE]:.4f}", "valore": 100.0})
-        if not len(giorni_dopo):
-            continue
-        _, _, df = linea_60(spy, m["DFF"], m["DTB3"], P60.VARIANTI[v])
-        for d, r in df.iterrows():
-            righe.append({"data": d.date(), "linea": nome, "tipo": "giorno", "quota": f"{r['E']:.4f}", "lordo": r["lordo"], "costi": r["costi"], "netto": r["netto"]})
-    for nome, v in V61.items():
-        bers, od = ordini_61(spy, fondi, P61.VARIANTI[v], DECISIONE_INIZIALE)
-        info[nome] = {"bers": bers, "od": od}
-        righe.append({"data": INIZIO.date(), "linea": nome, "tipo": "partenza", "quota": _pos_testo(od.iloc[0]), "valore": 100.0})
-        if not len(giorni_dopo):
-            continue
-        _, _, pos, _, df = linea_61(spy, fondi, m["DFF"], P61.VARIANTI[v])
-        for d, r in df.iterrows():
-            righe.append({"data": d.date(), "linea": nome, "tipo": "giorno", "quota": _pos_testo(pos.loc[d]), "lordo": r["lordo"], "costi": r["gamba_costi"], "netto": r["netto"]})
     righe.append({"data": INIZIO.date(), "linea": "SPY", "tipo": "partenza", "quota": "SPY=1.0000", "valore": 100.0})
     righe.append({"data": INIZIO.date(), "linea": "SPY-apertura", "tipo": "partenza", "quota": "SPY=1.0000", "valore": 100.0})
     if len(giorni_dopo):
@@ -1143,7 +1323,21 @@ def _prossima(d, prova: int) -> date:
     return x
 
 
-def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetime, n_nuove: int, avvisi: list) -> str:
+def nota_fonti(m: dict) -> str:
+    """Una riga per lo stato: le fonti non arrivate con le linee che fermano (e perche' non c'e' una riserva), le riserve usate."""
+    parti = []
+    for k, err in m.get("mancanti", {}).items():
+        chi = [n for n in LINEE if k in FONTI[n]]
+        if chi:
+            parti.append(f"{NOMI_FONTI[k]} non arrivata ({_breve(err)[:110]}): {'ferma' if len(chi) == 1 else 'ferme'} {', '.join(chi)}"
+                         + (f" ({SENZA_RISERVA[k]})" if k in SENZA_RISERVA else ""))
+    parti += [f"{NOMI_FONTI[k]}: {t}" for k, t in m.get("riserve", {}).items()]
+    return "* **Fonti in questo giro**: " + "; ".join(parti) + "." if parti else ""
+
+
+def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetime, n_nuove: int, avvisi: list, ferme: dict | None = None) -> str:
+    """Al massimo 30 righe: le fonti e gli avvisi in alto (non si tagliano), la tabella, l'ultima decisione di ogni linea (a gruppi)."""
+    ferme = ferme or {}
     ultimo = m["SPY"].index[-1].date() if len(m["SPY"]) else None
     L = [f"# Paper a tavolino delle prove 60, 61, 35, 20, 50, 56, 13, 88 e 96 (aggiornato {adesso:%Y-%m-%d %H:%M} New York)", "",
          f"Solo calcoli, nessun ordine. 60 e 61: quote decise alla chiusura del 15/12/2026, ordini all'apertura del 16/12/2026; 35: decisione alla "
@@ -1157,21 +1351,33 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
          "nello SPY o fuori (zero, contanti tolti), da chiusura a chiusura (confronto: SPY dalla chiusura del 17/12; per la 56 del 18/12); la 13 e' "
          "lunga e corta in pari solo di notte (confronto: SPY dalla chiusura del 18/12, solo per riferimento); la 88 e la 96 sono sul conto con i "
          "contanti DTB3 dentro quando fuori, come nella prova (confronto: SPY dalla chiusura del 18/12). "
-         f"Ultimo giorno chiuso usato: {ultimo}. Righe nuove in questo giro: {n_nuove}."]
-    prov = DECISIONE_INIZIALE not in m["SPY"].index
+         f"Ultimo giorno chiuso usato: {ultimo}. Righe nuove in questo giro: {n_nuove}. Periodo chiuso: nessuna riga prima del {INIZIO.date()} "
+         f"(60 e 61) e del {INIZIO_35.date()} (35, QQQ, 20, 50, 56, 13, 88 e 96) (controllo `controlla_righe`, righe nel file: {len(righe_file)})."]
+    fonti = nota_fonti(m)
+    if fonti:
+        L.append(fonti)
+    if avvisi:
+        L.append(f"* **Avviso**: {len(avvisi)} righe gia' scritte differiscono dal ricalcolo (restano come sono): {avvisi[0]}")
+    prov = len(m["SPY"]) > 0 and DECISIONE_INIZIALE not in m["SPY"].index     # senza lo SPY (fonte ferma) non e' un'attesa
     if prov:
         L.append(f"**In attesa**: la chiusura del 15/12/2026 non c'e' ancora; sotto le quote **provvisorie** calcolate sulla chiusura del {ultimo} (non scritte nel file).")
     L += ["", "| Linea | Valore | Da inizio | Confronto sulla stessa base | Differenza | Quota o posizioni ora |", "|---|---|---|---|---|---|"]
-    ult = {}
+    ult, val = {}, {}
     for r in righe_file:
         ult[r["linea"]] = r
+        val.setdefault(r["linea"], {})[r["data"]] = float(r["valore"])     # nello stesso giorno la riga del giorno viene dopo la partenza
     spy_val = {r["data"]: float(r["valore"]) for r in righe_file if r["linea"] == "SPY" and r["tipo"] == "giorno"}
+
+    def alla_data(b, d1):                                # valore della base nell'ultimo giorno fino a d1 (una linea ferma resta indietro)
+        x = [d for d in val.get(b, {}) if d <= d1]
+        return val[b][max(x)] if x else float("nan")
+
     for n in LINEE:
         r = ult.get(n)
         if r is None or n in LINEE_13[1:]:               # le due serie di costo in piu' della 13 stanno nella riga della 13-notte
             continue
         base = "SPY-apertura" if n.startswith("60") else ("QQQ" if n in LINEE_35 else "SPY")
-        v, vb = float(r["valore"]), float(ult[base]["valore"]) if base in ult else float("nan")
+        v, vb = float(r["valore"]), alla_data(base, r["data"])
         if n in LINEE_20_50 + LINEE_56 + LINEE_13 + LINEE_88_96:   # stessa base: lo SPY dalla chiusura del 17/12 (56, 13, 88, 96: del 18/12)
             dal18 = n in LINEE_56 + LINEE_13 + LINEE_88_96
             d0, d1 = str((INIZIO_56 if dal18 else DECISIONE_NUOVE).date()), r["data"]
@@ -1185,28 +1391,45 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
         q = r["quota"].replace("|", " ")
         if n == LINEE_13[0]:
             q += "; " + ", ".join(f"{k[8:]} {float(ult[k]['valore']):.2f}" for k in LINEE_13[1:] if k in ult)
+        if n in ferme:
+            q += f" (**ferma** in questo giro, righe fino al {r['data']})"
         L.append(f"| {n} | {v:.2f} | {v - 100:+.2f}% | {conf} | {diff} | {q} |")
     L += ["", "## Ultima decisione"]
+
+    def ferma(n):                                        # una linea ferma: il motivo al posto della decisione (l'errore e' nelle fonti)
+        manca = ", ".join(NOMI_FONTI[k] for k in FONTI[n] if k in m.get("mancanti", {})) or ferme[n][:110]
+        L.append(f"* {n}: **ferma** in questo giro (non arrivata: {manca}); nessuna riga, si riprova al giro dopo.")
+
     a0 = len(L)
     for n, v in V60.items():
+        if n in ferme:
+            ferma(n)
+            continue
         if n not in info:
             continue
-        q, sig = info[n]["q"], info[n]["sig"]
-        d = max(x for x in q if x <= m["SPY"].index[-1]) if len(m["SPY"]) else None
+        q, sig, u = info[n]["q"], info[n]["sig"], info[n]["ultimo"]
+        d = max(x for x in q if x <= u)
         p = P60.VARIANTI[v]
         ob = float(np.clip(p["target"] / sig.loc[d], P60.MINIMO, p["tetto"]))
-        L.append(f"* {n}: {d.date()}: volatilita' {sig.loc[d]*100:.1f}% l'anno, obiettivo {ob:.3f}, quota tenuta {q[d]:.3f} (banda 0,10); prossima decisione {_prossima(m['SPY'].index[-1], 60) if prov is False else DECISIONE_INIZIALE.date()}, ordine all'apertura dopo.")
+        L.append(f"* {n}: {d.date()}: volatilita' {sig.loc[d]*100:.1f}% l'anno, obiettivo {ob:.3f}, quota tenuta {q[d]:.3f} (banda 0,10); prossima decisione {_prossima(u, 60) if prov is False else DECISIONE_INIZIALE.date()}, ordine all'apertura dopo.")
     L[a0:] = ["* " + " ".join(x[2:] for x in L[a0:])] if len(L) > a0 else []     # le due 60 su una riga (lo stato resta entro 30 righe)
     a0 = len(L)
     for n, v in V61.items():
+        if n in ferme:
+            ferma(n)
+            continue
         if n not in info:
             continue
         b, od = info[n]["bers"], info[n]["od"]
         d = od.index[-1]
         L.append(f"* {n}: {d.date()}: obiettivi " + ", ".join(f"{c} {b.loc[d, c]:+.3f}" for c in b.columns) + "; posizioni dopo la soglia "
-                 + ", ".join(f"{c} {od.loc[d, c]:+.3f}" for c in od.columns) + f"; prossima decisione {_prossima(m['SPY'].index[-1], 61) if prov is False else DECISIONE_INIZIALE.date()}.")
+                 + ", ".join(f"{c} {od.loc[d, c]:+.3f}" for c in od.columns) + f"; prossima decisione {_prossima(info[n]['ultimo'], 61) if prov is False else DECISIONE_INIZIALE.date()}.")
     L[a0:] = ["* " + " ".join(x[2:] for x in L[a0:])] if len(L) > a0 else []     # le due 61 su una riga
+    a0 = len(L)
     for n in V35:
+        if n in ferme:
+            ferma(n)
+            continue
         if n not in info:
             continue
         i = info[n]
@@ -1216,6 +1439,9 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
         else:
             L.append(f"* {n}: {i['data'].date()}: IBS {i['ibs']:.3f} (soglia {i['v']['soglia']}); giorno di borsa dopo: {i['domani']}.")
     for n in V20:
+        if n in ferme:
+            ferma(n)
+            continue
         if n not in info:
             continue
         i = info[n]
@@ -1229,21 +1455,25 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
             testo += f" (finestra della regola {e0.date()} -> {x0.date()}: cominciata prima della partenza, entrata alla prima chiusura possibile)"
         L.append(f"* {n}: {ult_d.date()}{' (provvisorio)' if i['provvisoria'] else ''}: {testo}.")
     for n in V50:
+        if n in ferme:
+            ferma(n)
+            continue
         if n not in info:
             continue
         i = info[n]
         u = i["ult"]
-        val = f"VIX9D {u['VIX9D'][1]:.2f} ({u['VIX9D'][0].date()}), VIX {u['VIX'][1]:.2f} ({u['VIX'][0].date()})"
+        vx = f"VIX9D {u['VIX9D'][1]:.2f} ({u['VIX9D'][0].date()}), VIX {u['VIX'][1]:.2f} ({u['VIX'][0].date()})"
         if i["provvisoria"]:
-            L.append(f"* {n}: **in attesa** della chiusura del {DECISIONE_NUOVE.date()} (SPY e Cboe); ultimi valori {val} (solo informazione, non scritto).")
+            L.append(f"* {n}: **in attesa** della chiusura del {DECISIONE_NUOVE.date()} (SPY e Cboe); ultimi valori {vx} (solo informazione, non scritto).")
         else:
-            L.append(f"* {n}: {i['data'].date()}: {val}: segnale {'SPY' if i['sig'] > 0 else 'fuori'}; ordine alla chiusura del giorno di borsa dopo.")
+            L.append(f"* {n}: {i['data'].date()}: {vx}: segnale {'SPY' if i['sig'] > 0 else 'fuori'}; ordine alla chiusura del giorno di borsa dopo.")
+    L[a0:] = ["* " + " ".join(x[2:] for x in L[a0:])] if len(L) > a0 else []     # 35, 20 e 50 su una riga
     for n in V56:
         if n not in info:
             continue
         i = info[n]
         if i["stato"] == "dati":
-            L.append(f"* {n}: **dati non arrivati** in questo giro ({i['errore'][:80]}); si riprova al giro dopo.")
+            L.append(f"* {n}: **dati non arrivati** in questo giro ({i['errore'][:110]}); nessuna riga, si riprova al giro dopo.")
         elif i["stato"] == "provvisoria":
             L.append(f"* {n}: **in attesa** della decisione del {INIZIO_56.date()}; segnale provvisorio con i dati fino al {i['c'].date()}: z {i['s']['z']:+.2f}, "
                      f"DZ4 {i['s']['DZ4']:+.2f} (soglia +1): {'SPY' if i['w'] > 0 else 'fuori'} (solo informazione, non scritto).")
@@ -1257,7 +1487,7 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
     if n13 in info:
         i = info[n13]
         if i["stato"] == "dati":
-            L.append(f"* {n13}: **dati non arrivati** in questo giro ({i['errore'][:80]}); si riprova al giro dopo.")
+            L.append(f"* {n13}: **dati non arrivati** in questo giro ({i['errore'][:110]}); nessuna riga, si riprova al giro dopo.")
         else:
             pp = (f"lunghi {', '.join(i['pos'][0][:5])} ...; corti {', '.join(i['pos'][1][:5])} ..." if i["pos"] else "meno di 100 titoli: nessuna posizione")
             if i["stato"] == "provvisoria":
@@ -1271,7 +1501,7 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
     if n88 in info:
         i = info[n88]
         if i["stato"] == "dati":
-            L.append(f"* {n88}: **dati non arrivati** in questo giro ({i['errore'][:80]}); si riprova al giro dopo.")
+            L.append(f"* {n88}: **dati non arrivati** in questo giro ({i['errore'][:110]}); nessuna riga, si riprova al giro dopo.")
         else:
             u = i["ultimo"]
             aperta = [f for f in i["finestre"] if f[0] <= u < f[1]]
@@ -1285,7 +1515,7 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
     if n96 in info:
         i = info[n96]
         if i["stato"] == "dati":
-            L.append(f"* {n96}: **dati non arrivati** in questo giro ({i['errore'][:80]}); si riprova al giro dopo.")
+            L.append(f"* {n96}: **dati non arrivati** in questo giro ({i['errore'][:110]}); nessuna riga, si riprova al giro dopo.")
         else:
             vol, so = i["vs"]
             sg = f"volatilita' a 21 giorni {vol * 100:.2f}% al giorno, soglia {so * 100:.2f}% (stati T0-1, T0: {i['s'][0]}, {i['s'][1]})"
@@ -1297,10 +1527,6 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
                 ora = f"; SPY dall'apertura dopo il {i['ultimo'].date()}: {i['w']:.0%}"
                 L.append(f"* {n96}: decisione del {i['d'].date()}: {sg}{ora}; prossima decisione l'ultimo giorno di borsa del mese, ordine all'apertura dopo{att}.")
     L[a0:] = ["* " + " ".join(x[2:] for x in L[a0:])] if len(L) > a0 else []     # 88 e 96 su una riga
-    L += [f"Periodo chiuso: nessuna riga prima del {INIZIO.date()} (60 e 61) e del {INIZIO_35.date()} (35, QQQ, 20, 50, 56, 13, 88 e 96) (controllo `controlla_righe`, "
-          f"righe nel file: {len(righe_file)})."]
-    if avvisi:
-        L.append(f"**Avviso**: {len(avvisi)} righe gia' scritte differiscono dal ricalcolo (restano come sono): {avvisi[0]}")
     testo = "\n".join(L[:30]) + "\n"
     f.write_text(testo, encoding="utf-8")
     return testo
@@ -1310,35 +1536,41 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
 def aggiorna(dati: dict | None = None, cartella: Path = QUI, adesso: datetime | None = None) -> dict:
     adesso = adesso or datetime.now(NY)
     m = prepara(dati if dati is not None else scarica_tutto(), adesso)
-    righe, info = righe_nuove(m) if DECISIONE_INIZIALE in m["SPY"].index else ([], {})
-    if DECISIONE_INIZIALE not in m["SPY"].index:          # solo quote provvisorie, per lo stato (nessun rendimento: i giorni sono prima del paper)
-        info = _provvisorie(m)
-    r35, i35 = righe_35(m)
-    r2050, i2050 = righe_20_50(m)
-    r56, i56 = righe_56(m, leggi(cartella / NOME_CSV))
-    r13, i13 = righe_13(m)
-    r8896, i8896 = righe_88_96(m)
+    ferme = linee_ferme(m)                                # le linee con una fonte non arrivata: nessuna riga in questo giro
+    righe, info = righe_nuove(m, ferme)
+    info = {**_provvisorie(m, ferme), **info}             # prima del 15/12: solo quote provvisorie, per lo stato (nessun rendimento)
+    r35, i35 = righe_35(m, ferme)
+    r2050, i2050 = righe_20_50(m, ferme)
+    r56, i56 = righe_56(m, leggi(cartella / NOME_CSV), ferme)
+    r13, i13 = righe_13(m, ferme)
+    r8896, i8896 = righe_88_96(m, ferme)
     righe, info = righe + r35 + r2050 + r56 + r13 + r8896, {**info, **i35, **i2050, **i56, **i13, **i8896}
+    righe = [r for r in righe if r["linea"] not in ferme]   # una linea ferma non scrive mai, nemmeno per sbaglio di un gruppo
     n, avvisi = scrivi_nuove(cartella / NOME_CSV, righe)
     righe_file = leggi(cartella / NOME_CSV)
     controlla_righe(righe_file)
-    stato = scrivi_stato(cartella / NOME_STATO, righe_file, info, m, adesso, n, avvisi)
-    return {"nuove": n, "avvisi": avvisi, "stato": stato, "info": info, "righe_file": righe_file}
+    stato = scrivi_stato(cartella / NOME_STATO, righe_file, info, m, adesso, n, avvisi, ferme)
+    return {"nuove": n, "avvisi": avvisi, "stato": stato, "info": info, "righe_file": righe_file, "ferme": ferme}
 
 
-def _provvisorie(m: dict) -> dict:
-    """Quote che si prenderebbero se si decidesse ora (ultima chiusura prima del 15/12/2026): solo segnali, nessun rendimento."""
-    spy, fondi = m["SPY"], m["fondi"]
-    d = spy.index[-1]
-    info = {}
-    for n, v in V60.items():
-        sig = P60.sigma(spy["AdjClose"].pct_change(), P60.VARIANTI[v])
-        p = P60.VARIANTI[v]
-        info[n] = {"q": {d: float(np.clip(p["target"] / sig.iloc[-1], P60.MINIMO, p["tetto"]))}, "sig": sig}
-    for n, v in V61.items():
-        adj = pd.DataFrame({c: fondi[c]["AdjClose"] for c in P61.CLASSI})
-        b = P61.bersagli(adj, P61.VARIANTI[v], pd.DatetimeIndex([d]))
-        info[n] = {"bers": b, "od": P61.ordini(b)}
+def _provvisorie(m: dict, ferme: dict | None = None) -> dict:
+    """Quote che si prenderebbero se si decidesse ora (ultima chiusura prima del 15/12/2026): solo segnali, nessun rendimento. Solo per i
+    gruppi (60, 61) con i loro dati e senza ancora la chiusura del 15/12."""
+    ferme, info = ferme or {}, {}
+    s60, s61, fondi = m.get("SPY_60"), m.get("SPY_61"), m.get("fondi")
+    if s60 is not None and len(s60) and s60.index[-1] < DECISIONE_INIZIALE and not any(n in ferme for n in V60):
+        d = s60.index[-1]
+        for n, v in V60.items():
+            sig = P60.sigma(s60["AdjClose"].pct_change(), P60.VARIANTI[v])
+            p = P60.VARIANTI[v]
+            info[n] = {"q": {d: float(np.clip(p["target"] / sig.iloc[-1], P60.MINIMO, p["tetto"]))}, "sig": sig, "ultimo": d}
+    if (s61 is not None and fondi is not None and len(s61) and s61.index[-1] < DECISIONE_INIZIALE
+            and not any(n in ferme for n in V61)):
+        d = s61.index[-1]
+        for n, v in V61.items():
+            adj = pd.DataFrame({c: fondi[c]["AdjClose"] for c in P61.CLASSI})
+            b = P61.bersagli(adj, P61.VARIANTI[v], pd.DatetimeIndex([d]))
+            info[n] = {"bers": b, "od": P61.ordini(b), "ultimo": d}
     return info
 
 

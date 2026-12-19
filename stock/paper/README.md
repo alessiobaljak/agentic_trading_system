@@ -205,6 +205,16 @@ rendimento del giorno, e per la 56 nel giorno della decisione anche `|ordine=` c
 `STATO_PAPER.md` (al massimo 30 righe; le due serie di costo in più della 13 stanno nella riga della 13-notte; le due 60, le due 61, la 88 e la 96 hanno l'ultima decisione su una riga a coppia: valori di oggi, rendimento da inizio, confronto con lo SPY sulla stessa base, ultima decisione).
 Dati: Alpaca per la 13 (barre giornaliere e mensili delle azioni, SPY); Yahoo con l'agente «Mozilla/5.0» (SPY, TLT, GLD, DBC, UUP, QQQ, ^VIX, IEF, e lo SPY dal 2022 per la 96; prezzi aggiustati, e per il QQQ anche massimo e minimo); Cboe (VIX9D, VIX); FRED `DFF`, `DTB3` e `USEPUINDXD` (fredgraph.csv) **senza** quell'agente,
 perché con quello il proxy dell'ambiente chiude la connessione verso FRED (visto il 15/12/2026).
+**Fonti ferme (dal 19/12/2026, quando FRED ha cominciato a rispondere 403 a questa macchina e il giro si fermava tutto)**: ogni fonte si
+scarica da sola e una che non risponde ferma solo le linee che la usano (tabella `FONTI` di `aggiorna.py`): quel giorno non scrivono righe,
+lo stato lo dice in alto («Fonti in questo giro») e nella tabella («ferma»); le altre scrivono come sempre, e quando la fonte torna la linea
+ferma recupera i giorni mancanti con gli stessi numeri (le righe già scritte non cambiano). Riserve, solo se FRED non risponde e solo se
+danno gli stessi numeri di FRED: per `DFF` il tasso effettivo della New York Fed (`markets.newyorkfed.org`), confrontato a ogni uso con
+le copie FRED salvate in `stock/ricerca/dati/` (il 19/12/2026 uguale su tutti i 3.939 giorni dal 1/3/2016 al 12/12/2026); se non coincide
+non si usa e le 60 e 61 restano ferme. Per `USEPUINDXD` il file di `policyuncertainty.com` **non** si usa: negli ultimi 30 giorni non dà
+gli stessi numeri di FRED (l'indice si rivede per circa un mese; per il 17/12 FRED 792,07, il file 644,28), e sono i giorni del segnale
+della 56. Per `DTB3` nessuna riserva (i tassi del Tesoro non sono la stessa serie): 60, 88 e 96 restano ferme finché FRED non torna.
+`test_paper_fonti.py` lo controlla.
 Prima della chiusura del 15/12 il file ha solo l'intestazione e lo stato mostra quote **provvisorie** (non scritte); prima della chiusura del
 17/12 lo stato mostra per la 35 solo l'IBS provvisorio e per la 20 e la 50 solo la prossima finestra e gli ultimi VIX9D e VIX (non scritti); prima della chiusura del 18/12 per la 56, la 13 e la 96 solo il
 segnale provvisorio, per la 88 la prossima finestra (non scritti).
