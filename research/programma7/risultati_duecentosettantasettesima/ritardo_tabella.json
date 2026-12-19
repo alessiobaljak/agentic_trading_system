@@ -1,0 +1,416 @@
+{
+ "G1_0": {
+  "composto_senza_stop": 13.764409169876071,
+  "sharpe_365": 1.769707759345825,
+  "media_giorno_punti": 0.2104834528812425,
+  "sharpe_2022_2024": 1.383876277705425
+ },
+ "G1_1": {
+  "composto_senza_stop": 12.941936275464887,
+  "sharpe_365": 1.7408197971263093,
+  "media_giorno_punti": 0.20656147197555866,
+  "sharpe_2022_2024": 1.44040583401898,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.034619140548518015,
+   "t": -0.5058403317434151,
+   "settimane_efficaci": 316.4015820520898,
+   "media_giorno_punti": -0.003921980905683855
+  }
+ },
+ "G1_2": {
+  "composto_senza_stop": 13.409437707866818,
+  "sharpe_365": 1.7507311504237368,
+  "media_giorno_punti": 0.209159482112776,
+  "sharpe_2022_2024": 1.410858157670633,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.02259211351897757,
+   "t": -0.28331253055078554,
+   "settimane_efficaci": 345.5189322069178,
+   "media_giorno_punti": -0.0013239707684665188
+  }
+ },
+ "G1_3": {
+  "composto_senza_stop": 12.056973205477187,
+  "sharpe_365": 1.7088477903640664,
+  "media_giorno_punti": 0.2018014031479081,
+  "sharpe_2022_2024": 1.4281487519004565,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.07233076425830834,
+   "t": -0.7583153115824468,
+   "settimane_efficaci": 319.1508688122958,
+   "media_giorno_punti": -0.008682049733334425
+  }
+ },
+ "G1_4": {
+  "composto_senza_stop": 12.106996756904145,
+  "sharpe_365": 1.7241234352734236,
+  "media_giorno_punti": 0.20159333747222155,
+  "sharpe_2022_2024": 1.4771539935444662,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.07219976368806566,
+   "t": -0.6952096595380078,
+   "settimane_efficaci": 316.6969190474162,
+   "media_giorno_punti": -0.008890115409021003
+  }
+ },
+ "G1_5": {
+  "composto_senza_stop": 11.773520961036825,
+  "sharpe_365": 1.6807166101224038,
+  "media_giorno_punti": 0.2009894220287864,
+  "sharpe_2022_2024": 1.4545864898055199,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.08564926481034917,
+   "t": -0.7738845689367302,
+   "settimane_efficaci": 308.4494503499574,
+   "media_giorno_punti": -0.009494030852456165
+  }
+ },
+ "G1_6": {
+  "composto_senza_stop": 12.468025262617449,
+  "sharpe_365": 1.7334950148008375,
+  "media_giorno_punti": 0.20381744787088793,
+  "sharpe_2022_2024": 1.4488851613267688,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.06303083786990288,
+   "t": -0.5844471947115302,
+   "settimane_efficaci": 321.4112757416075,
+   "media_giorno_punti": -0.006666005010354565
+  }
+ },
+ "G1_7": {
+  "composto_senza_stop": 10.808339788293774,
+  "sharpe_365": 1.6350511971466517,
+  "media_giorno_punti": 0.19565529429053174,
+  "sharpe_2022_2024": 1.3476209909868195,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.12384786981611594,
+   "t": -1.0224046967110572,
+   "settimane_efficaci": 295.47794763969944,
+   "media_giorno_punti": -0.01482815859071077
+  }
+ },
+ "G1_8": {
+  "composto_senza_stop": 11.366425326448486,
+  "sharpe_365": 1.6359071186686818,
+  "media_giorno_punti": 0.1998800315059098,
+  "sharpe_2022_2024": 1.3917183612321338,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.09984545510911642,
+   "t": -0.7947723319360213,
+   "settimane_efficaci": 296.25128357989297,
+   "media_giorno_punti": -0.010603421375332737
+  }
+ },
+ "T1_s_0": {
+  "composto_senza_stop": 35.157296619985736,
+  "sharpe_365": 1.9745531381909744,
+  "media_giorno_punti": 0.28359521386582714,
+  "sharpe_2022_2024": 1.627555346997102,
+  "contro_G1_stessa_ora": {
+   "media_settimana_punti": 0.5260066707852266,
+   "t": 1.8373360887386172,
+   "settimane_efficaci": 277.8225575371765,
+   "media_giorno_punti": 0.07311176098458469
+  }
+ },
+ "T1_s_1": {
+  "composto_senza_stop": 20.68800388053097,
+  "sharpe_365": 1.717321796527705,
+  "media_giorno_punti": 0.2496951281518932,
+  "sharpe_2022_2024": 1.3709140176573882,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.24363147065407123,
+   "t": -1.920578922475389,
+   "settimane_efficaci": 195.19567581788237,
+   "media_giorno_punti": -0.03390008571393397
+  },
+  "contro_G1_stessa_ora": {
+   "media_settimana_punti": 0.31699434067967325,
+   "t": 1.064047605032549,
+   "settimane_efficaci": 269.33116470381685,
+   "media_giorno_punti": 0.04313365617633458
+  }
+ },
+ "T1_s_2": {
+  "composto_senza_stop": 23.50698530033222,
+  "sharpe_365": 1.7720888688428282,
+  "media_giorno_punti": 0.2583493361553661,
+  "sharpe_2022_2024": 1.4161150144942918,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.20058538977862053,
+   "t": -1.2353243448046225,
+   "settimane_efficaci": 215.5849254588872,
+   "media_giorno_punti": -0.025245877710461103
+  },
+  "contro_G1_stessa_ora": {
+   "media_settimana_punti": 0.34801339452558355,
+   "t": 1.1425076240167702,
+   "settimane_efficaci": 239.00998556210584,
+   "media_giorno_punti": 0.04918985404259011
+  }
+ },
+ "T1_s_3": {
+  "composto_senza_stop": 18.518702367672503,
+  "sharpe_365": 1.6624508256676735,
+  "media_giorno_punti": 0.24272995127578986,
+  "sharpe_2022_2024": 1.3250174315897147,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.3136107296115999,
+   "t": -1.8677850791112398,
+   "settimane_efficaci": 245.1533074013337,
+   "media_giorno_punti": -0.04086526259003736
+  },
+  "contro_G1_stessa_ora": {
+   "media_settimana_punti": 0.2847267054319349,
+   "t": 0.9183804361875856,
+   "settimane_efficaci": 226.49539613539446,
+   "media_giorno_punti": 0.040928548127881735
+  }
+ },
+ "T1_s_4": {
+  "composto_senza_stop": 18.058864765744435,
+  "sharpe_365": 1.6524835979449681,
+  "media_giorno_punti": 0.2410595540472456,
+  "sharpe_2022_2024": 1.350882178779165,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.32849965574495216,
+   "t": -1.6102142885695234,
+   "settimane_efficaci": 214.056124293613,
+   "media_giorno_punti": -0.04253565981858164
+  },
+  "contro_G1_stessa_ora": {
+   "media_settimana_punti": 0.26970677872834004,
+   "t": 0.8544286941014827,
+   "settimane_efficaci": 211.150440867731,
+   "media_giorno_punti": 0.03946621657502406
+  }
+ },
+ "T1_s_5": {
+  "composto_senza_stop": 16.971528737110756,
+  "sharpe_365": 1.609959544956254,
+  "media_giorno_punti": 0.2381418439324471,
+  "sharpe_2022_2024": 1.344013741165581,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.3665474286112289,
+   "t": -1.7038687477796504,
+   "settimane_efficaci": 222.54333730277557,
+   "media_giorno_punti": -0.04545336993338011
+  },
+  "contro_G1_stessa_ora": {
+   "media_settimana_punti": 0.24510850698434677,
+   "t": 0.7863110084061572,
+   "settimane_efficaci": 203.28022432736978,
+   "media_giorno_punti": 0.03715242190366073
+  }
+ },
+ "T1_s_6": {
+  "composto_senza_stop": 20.09852706964221,
+  "sharpe_365": 1.7003185104691285,
+  "media_giorno_punti": 0.2481701996295058,
+  "sharpe_2022_2024": 1.335042295509401,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.2876234396680202,
+   "t": -1.3852739040538709,
+   "settimane_efficaci": 255.18596886657048,
+   "media_giorno_punti": -0.035425014236321474
+  },
+  "contro_G1_stessa_ora": {
+   "media_settimana_punti": 0.3014140689871092,
+   "t": 0.9972887488735828,
+   "settimane_efficaci": 210.41398283479063,
+   "media_giorno_punti": 0.04435275175861778
+  }
+ },
+ "T1_s_7": {
+  "composto_senza_stop": 18.594806576628176,
+  "sharpe_365": 1.6553654757037086,
+  "media_giorno_punti": 0.24380142814504885,
+  "sharpe_2022_2024": 1.3026119227312998,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.31823323410854865,
+   "t": -1.4937960247642372,
+   "settimane_efficaci": 265.2894551099681,
+   "media_giorno_punti": -0.03979378572077833
+  },
+  "contro_G1_stessa_ora": {
+   "media_settimana_punti": 0.3316213064927938,
+   "t": 1.0768016458006517,
+   "settimane_efficaci": 201.8946976004072,
+   "media_giorno_punti": 0.048146133854517124
+  }
+ },
+ "T1_s_8": {
+  "composto_senza_stop": 17.33697448575829,
+  "sharpe_365": 1.610842532302132,
+  "media_giorno_punti": 0.24020483783349691,
+  "sharpe_2022_2024": 1.372186955181975,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.3481537273712958,
+   "t": -1.5033450224825116,
+   "settimane_efficaci": 258.15980062851844,
+   "media_giorno_punti": -0.04339037603233026
+  },
+  "contro_G1_stessa_ora": {
+   "media_settimana_punti": 0.2776983985230471,
+   "t": 0.9000479275082239,
+   "settimane_efficaci": 198.0989842168207,
+   "media_giorno_punti": 0.04032480632758714
+  }
+ },
+ "T1_m_0": {
+  "composto_senza_stop": 18.83291470291048,
+  "sharpe_365": 1.921674496418411,
+  "media_giorno_punti": 0.2313816355296473,
+  "sharpe_2022_2024": 1.5455654094936373,
+  "contro_G1_stessa_ora": {
+   "media_settimana_punti": 0.1472027575967743,
+   "t": 1.9957449426346174,
+   "settimane_efficaci": 312.54671761792315,
+   "media_giorno_punti": 0.02089818264840481
+  }
+ },
+ "T1_m_1": {
+  "composto_senza_stop": 15.402712774661957,
+  "sharpe_365": 1.8198450569645106,
+  "media_giorno_punti": 0.2183208095676072,
+  "sharpe_2022_2024": 1.5048257345623886,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.09679407983789301,
+   "t": -1.2371266810392294,
+   "settimane_efficaci": 277.46426193556965,
+   "media_giorno_punti": -0.01306082596204017
+  },
+  "contro_G1_stessa_ora": {
+   "media_settimana_punti": 0.08502781830739926,
+   "t": 1.0876809565316619,
+   "settimane_efficaci": 289.7396088717544,
+   "media_giorno_punti": 0.011759337592048497
+  }
+ },
+ "T1_m_2": {
+  "composto_senza_stop": 15.739048166573454,
+  "sharpe_365": 1.8231532099143464,
+  "media_giorno_punti": 0.22002596477172248,
+  "sharpe_2022_2024": 1.4665698365111144,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.09278241348441996,
+   "t": -1.0059841864210988,
+   "settimane_efficaci": 295.7528322655787,
+   "media_giorno_punti": -0.0113556707579249
+  },
+  "contro_G1_stessa_ora": {
+   "media_settimana_punti": 0.07701245763133188,
+   "t": 0.9994457118808122,
+   "settimane_efficaci": 270.8867756891618,
+   "media_giorno_punti": 0.010866482658946434
+  }
+ },
+ "T1_m_3": {
+  "composto_senza_stop": 13.637702657861945,
+  "sharpe_365": 1.7562579663549127,
+  "media_giorno_punti": 0.2104052689534525,
+  "sharpe_2022_2024": 1.4417977505889001,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.15887957803290254,
+   "t": -1.560194256136368,
+   "settimane_efficaci": 305.3334148465191,
+   "media_giorno_punti": -0.020976366576194838
+  },
+  "contro_G1_stessa_ora": {
+   "media_settimana_punti": 0.06065394382218007,
+   "t": 0.7888511508294839,
+   "settimane_efficaci": 263.9540151680806,
+   "media_giorno_punti": 0.008603865805544378
+  }
+ },
+ "T1_m_4": {
+  "composto_senza_stop": 13.35140812850105,
+  "sharpe_365": 1.754272323808571,
+  "media_giorno_punti": 0.20871326834039886,
+  "sharpe_2022_2024": 1.485393886519001,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.1704659103862119,
+   "t": -1.460861765721799,
+   "settimane_efficaci": 276.4933963229655,
+   "media_giorno_punti": -0.022668367189248428
+  },
+  "contro_G1_stessa_ora": {
+   "media_settimana_punti": 0.048936610898628004,
+   "t": 0.6236845613302996,
+   "settimane_efficaci": 245.04040805795657,
+   "media_giorno_punti": 0.007119930868177379
+  }
+ },
+ "T1_m_5": {
+  "composto_senza_stop": 12.773319470400068,
+  "sharpe_365": 1.6988348128314406,
+  "media_giorno_punti": 0.20721536571485927,
+  "sharpe_2022_2024": 1.4693493977809797,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.19147673841715535,
+   "t": -1.5284556594201175,
+   "settimane_efficaci": 270.3145882436571,
+   "media_giorno_punti": -0.024166269814788064
+  },
+  "contro_G1_stessa_ora": {
+   "media_settimana_punti": 0.04137528398996809,
+   "t": 0.5241089896173494,
+   "settimane_efficaci": 236.37385304240044,
+   "media_giorno_punti": 0.006225943686072905
+  }
+ },
+ "T1_m_6": {
+  "composto_senza_stop": 14.141591649235778,
+  "sharpe_365": 1.7732815812686344,
+  "media_giorno_punti": 0.21295107877898822,
+  "sharpe_2022_2024": 1.4627645429826568,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.1473789975152439,
+   "t": -1.2194627648443264,
+   "settimane_efficaci": 297.43786664312216,
+   "media_giorno_punti": -0.01843055675065911
+  },
+  "contro_G1_stessa_ora": {
+   "media_settimana_punti": 0.06285459795143325,
+   "t": 0.7921952631732412,
+   "settimane_efficaci": 234.25414092456896,
+   "media_giorno_punti": 0.009133630908100258
+  }
+ },
+ "T1_m_7": {
+  "composto_senza_stop": 12.318549280621534,
+  "sharpe_365": 1.6794480458549546,
+  "media_giorno_punti": 0.20497551873201483,
+  "sharpe_2022_2024": 1.367788121437888,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.20716043009374202,
+   "t": -1.5802841282265698,
+   "settimane_efficaci": 289.0851130005255,
+   "media_giorno_punti": -0.02640611679763249
+  },
+  "contro_G1_stessa_ora": {
+   "media_settimana_punti": 0.06389019731914819,
+   "t": 0.8282882005980474,
+   "settimane_efficaci": 237.8729318388346,
+   "media_giorno_punti": 0.009320224441483092
+  }
+ },
+ "T1_m_8": {
+  "composto_senza_stop": 12.548663591974233,
+  "sharpe_365": 1.6696445818741832,
+  "media_giorno_punti": 0.2069718560341051,
+  "sharpe_2022_2024": 1.4272578360491306,
+  "contro_ora_0": {
+   "media_settimana_punti": -0.19776235000614212,
+   "t": -1.4370389119691538,
+   "settimane_efficaci": 282.5051026074927,
+   "media_giorno_punti": -0.024409779495542242
+  },
+  "contro_G1_stessa_ora": {
+   "media_settimana_punti": 0.049285862699748585,
+   "t": 0.6206096740959358,
+   "settimane_efficaci": 228.65882099744027,
+   "media_giorno_punti": 0.007091824528195291
+  }
+ }
+}

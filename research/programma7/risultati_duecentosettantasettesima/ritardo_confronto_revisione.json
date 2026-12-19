@@ -1,0 +1,52 @@
+{
+ "confronto": {
+  "G1_0": {
+   "mio": 13.764409169876071,
+   "revisione": 13.764409169876071,
+   "differenza_relativa_sul_capitale": 0.0
+  },
+  "G1_1": {
+   "mio": 12.941936275464887,
+   "revisione": 12.941936275464887,
+   "differenza_relativa_sul_capitale": 0.0
+  },
+  "G1_4": {
+   "mio": 12.106996756904145,
+   "revisione": 12.106996756904145,
+   "differenza_relativa_sul_capitale": 0.0
+  },
+  "T1_s_0": {
+   "mio": 35.157296619985736,
+   "revisione": 35.157296619985736,
+   "differenza_relativa_sul_capitale": 0.0
+  },
+  "T1_s_1": {
+   "mio": 20.68800388053097,
+   "revisione": 20.68800388053097,
+   "differenza_relativa_sul_capitale": 0.0
+  },
+  "T1_s_4": {
+   "mio": 18.058864765744435,
+   "revisione": 18.058864765744435,
+   "differenza_relativa_sul_capitale": 0.0
+  },
+  "T1_m_0": {
+   "mio": 18.83291470291048,
+   "revisione": 18.83291470291048,
+   "differenza_relativa_sul_capitale": 0.0
+  },
+  "T1_m_1": {
+   "mio": 15.402712774661957,
+   "revisione": 15.402712774661957,
+   "differenza_relativa_sul_capitale": 0.0
+  },
+  "T1_m_4": {
+   "mio": 13.35140812850105,
+   "revisione": 13.35140812850105,
+   "differenza_relativa_sul_capitale": 0.0
+  }
+ },
+ "passa_entro_0.1%": true,
+ "monete_senza_ore": 16,
+ "monete_usate": 257
+}

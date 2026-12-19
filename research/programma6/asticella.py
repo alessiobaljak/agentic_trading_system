@@ -534,6 +534,16 @@ def serie_programma7() -> dict:
     for f in sorted((p7 / "risultati_duecentosettantottesima").glob("giorni_*.csv.gz")):   # 278: la tendenza di ogni moneta su G11 e
         d = pd.read_csv(f, index_col=0)                                                     # F5 (19 dicembre; sviluppo, 24 varianti)
         out[f"278 {f.name[len('giorni_'):-len('.csv.gz')]}"] = (1 + d["rendimento"]).groupby(_lunedi(d.index)).prod() - 1
+    for v in [f"G11_H{h}" for h in range(24)] + ["G11_T3", "G11_T6"] + [f"F5_H{h}" for h in range(24)]:   # 279: G11 e F5 decisi a
+        f = p7 / "risultati_duecentosettantanovesima" / f"giorni_{v}.csv.gz"                          # un'altra ora (19 dicembre; sviluppo)
+        if f.exists():
+            d = pd.read_csv(f, index_col=0)
+            out[f"279 {v}"] = (1 + d["rendimento"]).groupby(_lunedi(d.index)).prod() - 1
+    for v in [f"{fl}_{o}" for fl in ("T1_s", "T1_m") for o in [f"H{h}" for h in range(24)] + ["T3", "T6"]]:   # 277: G1 con la tendenza
+        f = p7 / "risultati_duecentosettantasettesima" / f"giorni_{v}.csv.gz"                               # a un'altra ora (19 dicembre)
+        if f.exists():
+            d = pd.read_csv(f, index_col=0)
+            out[f"277 {v}"] = (1 + d["rendimento"]).groupby(_lunedi(d.index)).prod() - 1
     # >>> libreria
     for v in ("A", "B", "C"):                                          # 222: l'illusione del prezzo basso (13 dicembre; sviluppo fino al
         f = p7 / "risultati_duecentoventiduesima" / f"settimane_{v}.csv.gz"  # 2024; i riferimenti non contano)

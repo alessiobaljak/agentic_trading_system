@@ -1,0 +1,37 @@
+{
+ "rendimento_composto": 16.06139796354123,
+ "equity_finale": 17.06139796354123,
+ "sharpe_365": 1.8074164500962773,
+ "discesa_con_chiusure_orarie": -0.5003471953920733,
+ "discesa_fine_giorno": -0.4887671401357816,
+ "per_anno_composto": {
+  "2021": 4.316123539368588,
+  "2022": 0.8741703213752277,
+  "2023": 0.05164095071764763,
+  "2024": 0.6283321697101949
+ },
+ "giorni": 1456,
+ "giorni_fermi": 4,
+ "spese_annue_punti": 0.1626833405364538,
+ "funding_incassato_annuo_punti": 0.36838265699406425,
+ "stop_scatti": 1,
+ "giorno_peggiore": -0.19552077548475744,
+ "stat": {
+  "monete_periodo_senza_candele": 82,
+  "su": 73252,
+  "ordini": [
+   81032,
+   78902,
+   120
+  ]
+ },
+ "eventi_stop": [
+  {
+   "giorno": 19739,
+   "ora": 14,
+   "valore_conto": 8.387867470912445,
+   "riparte_periodo": 1113,
+   "conto_dopo": 8.371354238035632
+  }
+ ]
+}

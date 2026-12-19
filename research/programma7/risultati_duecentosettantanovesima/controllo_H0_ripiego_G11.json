@@ -1,0 +1,54 @@
+{
+ "finale_mio": 31.344910073056777,
+ "finale_base_G11": 31.34379417989388,
+ "differenza_relativa": 3.5601725703493514e-05,
+ "soglia": 0.02,
+ "stop_miei": [
+  {
+   "giorno": 19734,
+   "ora": 14,
+   "valore_conto": 13.222117253714947,
+   "riparte_periodo": 1106,
+   "conto_dopo": 13.194368569970413
+  }
+ ],
+ "stop_giorno_atteso": 19734,
+ "giorni_fermi_miei": [
+  19735,
+  19736
+ ],
+ "giorni_fermi_base": [
+  19735,
+  19736
+ ],
+ "stat": {
+  "monete_periodo_senza_candele": 550,
+  "su": 73831,
+  "ordini": [
+   81627,
+   79531,
+   640
+  ]
+ },
+ "metriche": {
+  "rendimento_composto": 30.344910073056777,
+  "equity_finale": 31.344910073056777,
+  "sharpe_365": 2.2218041691778283,
+  "discesa_con_chiusure_orarie": -0.42146465207515227,
+  "discesa_fine_giorno": -0.41903764045661773,
+  "per_anno_composto": {
+   "2021": 6.955008640423325,
+   "2022": 0.8553379889340258,
+   "2023": 0.07969322829312775,
+   "2024": 0.9669936500878871
+  },
+  "giorni": 1456,
+  "giorni_fermi": 2,
+  "spese_annue_punti": 0.14615669538677079,
+  "funding_incassato_annuo_punti": 0.37224537841773364,
+  "stop_scatti": 1,
+  "giorno_peggiore": -0.12421183211401499
+ },
+ "nota_ora_stop": "l'ora dello stop della 257 non e' salvata nei file: non si confronta",
+ "passa": true
+}

@@ -1,0 +1,10 @@
+{
+ "segnale_G11_h0_differenza_massima_su_celle_senza_giorni_stimati": 0.0,
+ "celle_segnale_diverse_oltre_1e-12": 0,
+ "celle_valutate": 134689,
+ "celle_con_NaN_diverso": 0,
+ "pesi_G11_celle_diverse_oltre_1e-9": 87,
+ "pesi_G11_celle_universo": 135086,
+ "pesi_G11_quota_uguali": 0.9993559658291755,
+ "passa": true
+}

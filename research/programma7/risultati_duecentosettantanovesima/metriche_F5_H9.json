@@ -1,0 +1,47 @@
+{
+ "rendimento_composto": 16.274459315983407,
+ "equity_finale": 17.274459315983407,
+ "sharpe_365": 1.6810763492309262,
+ "discesa_con_chiusure_orarie": -0.4998691569979913,
+ "discesa_fine_giorno": -0.48998987671869554,
+ "per_anno_composto": {
+  "2021": 2.477692245683034,
+  "2022": 0.3865130637314036,
+  "2023": 0.2812847911983656,
+  "2024": 1.7960419245825512
+ },
+ "giorni": 1456,
+ "giorni_fermi": 11,
+ "spese_annue_punti": 0.05091880065320629,
+ "funding_incassato_annuo_punti": 0.29708073959007447,
+ "stop_scatti": 2,
+ "giorno_peggiore": -0.19284034621040735,
+ "stat": {
+  "monete_periodo_senza_candele": 0,
+  "su": 10110,
+  "ordini": [
+   12551,
+   12259,
+   22
+  ]
+ },
+ "eventi_stop": [
+  {
+   "giorno": 18669,
+   "ora": 15,
+   "ora_nel_periodo": 87,
+   "valore_conto": 0.8085998573058834,
+   "riparte_periodo": 6,
+   "conto_dopo": 0.8207638524113371
+  },
+  {
+   "giorno": 19714,
+   "ora": 19,
+   "ora_nel_periodo": 139,
+   "valore_conto": 6.170506284762079,
+   "riparte_periodo": 156,
+   "conto_dopo": 6.178183225404429
+  }
+ ],
+ "nota": "il giorno dello stop e' relativo al periodo (lunedi' + t // 24)"
+}
