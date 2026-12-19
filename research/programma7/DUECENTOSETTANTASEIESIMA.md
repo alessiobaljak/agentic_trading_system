@@ -66,3 +66,21 @@ dei giorni (`giorni_<variante>.csv.gz`, colonne `rendimento` e `capitale_fine_gi
 
 ## Conto delle prove
 26 varianti, una famiglia: «l'ora del ribilancio di ogni giorno».
+
+## Chiuso prima del calcolo (verifica di strategy-researcher, 19 dicembre 2026; letture della sessione principale)
+Si accettano **tutte le 21 proposte** di `verifica_duecentosettantaseiesima.md`, così come sono scritte lì (quel file fa parte delle
+regole), con una correzione e le risposte alle tre domande aperte:
+1. **Le monete senza nessuna candela a 1 ora** (99 colonne, 0,3-1,3% del peso di G1) **si tolgono dall'universo a tutte le ore, H0
+   compreso**: a un'ora diversa da mezzanotte non si possono prezzare, e un rendimento 0 solo per le altre ore falserebbe il confronto. Il
+   controllo del motore si fa su **«H0 con il ripiego»** (le monete dentro, il ripiego della 257 sul pannello): entro il 2% di `base_G1`
+   (×17,096) e lo stop lo stesso giorno (19738); se non passa ci si ferma. **La base dei confronti è H0 senza quelle monete**, calcolata come
+   tutte le altre ore; si scrivono tutte e due.
+2. Il rendimento del periodo si prende dalle candele a 1 ora (chiusura dell'ultima ora sull'apertura dell'ora d'inizio) per tutte le ore,
+   H0 compreso.
+3. T3 e T6: il valore del conto alle 00:00 UTC è la somma delle parti, con spese e funding vero cumulati fino a quell'ora (proposta
+   accettata).
+4. Funding dei giorni stimati dal pannello: il valore del pannello diviso 24 su ogni ora di quel giorno; lo stop si valuta senza funding e,
+   se scatta, si paga il funding vero fino a quell'ora.
+5. Periodo chiuso: matrice oraria dei regolamenti con le sole ore dei giorni di `pannello_sviluppo`, controllo sull'ultima ora usata,
+   `vault.controlla_serie` su ogni serie consegnata; candele solo da `ore_sviluppo`.
+6. Esame: le 26 serie con i nomi «276 …», H0 compreso; si scrive quante famiglie conta `asticella`.
