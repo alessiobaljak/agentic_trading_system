@@ -3,6 +3,14 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## 19 dicembre 2026, 16:45 UTC
+* Progetto in corso fino al 31 dicembre: altre strategie o migliorare quelle attuali.
+* **I giorni in perdita di G1** (richiesta del proprietario): analisi del 2021 giorno per giorno consegnata (`research/programma7/analisi_2021/`,
+  a3d7b05): il lato venduto perde nei rialzi di tutto il mercato. Tre prove con le regole scritte prima (9d99e14): **274** una regola nota a
+  mezzanotte (scelta sul 2021, prova sul 2022-2024), **275** la tendenza di ogni moneta per confermare le scelte, **276** G1 deciso alle
+  altre 23 ore e il conto diviso in parti a ore diverse. Verifica dei ricercatori in corso, poi le chiusure, poi il calcolo.
+* Risposta al proprietario: G1 decide alle 00:05 UTC (01:05 in Svizzera d'inverno); nessuna prova ha mai usato un'altra ora.
+
 ## 18 dicembre 2026, 08:30 UTC
 * Progetto in corso fino al 31 dicembre: altre strategie o migliorare quelle attuali.
 * **Uscite dentro la giornata** (richieste del proprietario): prove 257 (soglie fisse) e 258 (7.028 soglie cercate, in avanti): no. In
