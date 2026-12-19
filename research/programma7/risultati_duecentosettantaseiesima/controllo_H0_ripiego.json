@@ -1,0 +1,48 @@
+{
+ "finale_mio": 17.096624677284332,
+ "finale_base_G1": 17.095966626452935,
+ "differenza_relativa": 3.849158376212358e-05,
+ "soglia": 0.02,
+ "stop_miei": [
+  {
+   "giorno": 19738,
+   "ora": 3,
+   "valore_conto": 6.021211842751659,
+   "riparte_periodo": 1113,
+   "conto_dopo": 6.008291835864537
+  }
+ ],
+ "stop_base_G1": [
+  19738
+ ],
+ "stessi_giorni": true,
+ "passa": true,
+ "stat": {
+  "monete_periodo_senza_candele": 620,
+  "su": 75370,
+  "ordini": [
+   79693,
+   77575,
+   691
+  ]
+ },
+ "metriche": {
+  "rendimento_composto": 16.096624677284332,
+  "equity_finale": 17.096624677284332,
+  "sharpe_365": 1.857849773350145,
+  "discesa_con_chiusure_orarie": -0.4585813553694704,
+  "discesa_fine_giorno": -0.45345103744702586,
+  "per_anno_composto": {
+   "2021": 3.361203264690144,
+   "2022": 0.5026470339502911,
+   "2023": 0.06925847488361936,
+   "2024": 1.4398569804835275
+  },
+  "giorni": 1456,
+  "giorni_fermi": 5,
+  "spese_annue_punti": 0.09563352444159014,
+  "funding_incassato_annuo_punti": 0.3485433438965488,
+  "stop_scatti": 1,
+  "giorno_peggiore": -0.12756915218220133
+ }
+}
