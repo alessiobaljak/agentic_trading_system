@@ -43,18 +43,19 @@ def commit() -> str:
     return subprocess.run(["git", "rev-parse", "--short", "HEAD"], capture_output=True, text=True, cwd=QUI).stdout.strip()
 
 
-def pannello_bybit() -> dict:
+def pannello_bybit(anni: tuple = ANNI, fine: int | None = None) -> dict:
     """Il pannello giornaliero di Bybit (stesso formato di `seconda.pannello`), solo 2020-2024, senza monete stabili ne' non-monete."""
-    c = pd.concat([pd.read_csv(BYBIT / f"candele_{a}.csv.gz") for a in ANNI], ignore_index=True)
+    c = pd.concat([pd.read_csv(BYBIT / f"candele_{a}.csv.gz") for a in anni], ignore_index=True)
+    fine = vault.GIORNO_FINE if fine is None else fine      # i valori di prima: 2020-2024, fino al 31 dicembre 2024
     c["giorno"] = c["ts"] // 86_400_000
-    c = c[c["giorno"] <= vault.GIORNO_FINE].drop_duplicates(["simbolo", "giorno"], keep="last")
-    fu = pd.concat([pd.read_csv(BYBIT / f"funding_{a}.csv.gz") for a in ANNI], ignore_index=True)     # niente funding_1970
+    c = c[c["giorno"] <= fine].drop_duplicates(["simbolo", "giorno"], keep="last")
+    fu = pd.concat([pd.read_csv(BYBIT / f"funding_{a}.csv.gz") for a in anni], ignore_index=True)     # niente funding_1970
     fu = fu[fu["ts"] > 1_500_000_000_000].drop_duplicates(["simbolo", "ts"])
     fu["tenuta"] = (fu["ts"] // 60_000 - 1) // 1440
     somme = fu.groupby(["simbolo", "tenuta"])["tasso"].sum()
     fuori = set(ESCLUSI) | set(STABILI)
     simboli = sorted(s for s in c["simbolo"].unique() if s not in fuori)
-    t0, t1 = int(c["giorno"].min()), int(vault.GIORNO_FINE)
+    t0, t1 = int(c["giorno"].min()), int(fine)
     T = t1 - t0 + 1
     P = {k: np.full((T, len(simboli)), np.nan) for k in ("open", "high", "low", "close", "quote_volume")}
     F = np.zeros((T, len(simboli)))
