@@ -84,3 +84,10 @@ regole), con una correzione e le risposte alle tre domande aperte:
 5. Periodo chiuso: matrice oraria dei regolamenti con le sole ore dei giorni di `pannello_sviluppo`, controllo sull'ultima ora usata,
    `vault.controlla_serie` su ogni serie consegnata; candele solo da `ore_sviluppo`.
 6. Esame: le 26 serie con i nomi «276 …», H0 compreso; si scrive quante famiglie conta `asticella`.
+
+## Correzione dopo il controllo del motore (19 dicembre 2026, prima di calcolare le varianti)
+Il controllo di «H0 con il ripiego» non è passato (17,599 contro 17,096, 2,94% sopra la soglia del 2%; stop lo stesso giorno) per il punto 2
+qui sopra: la chiusura dell'ultima ora sull'apertura dell'ora d'inizio non conta il salto fra la chiusura delle 23 e l'apertura dopo, che il
+pannello conta (apertura su apertura). Nessuna variante era stata calcolata. **Il punto 2 diventa: il rendimento del periodo è l'apertura
+dell'ora `s + 24` sull'apertura dell'ora `s`, per tutte le ore** (come il pannello); dentro il periodo, per lo stop e la discesa, restano le
+chiusure orarie, con l'ultima ora (`C[23]`) all'apertura dell'ora `s + 24`. Il controllo resta lo stesso (entro il 2% e stop lo stesso giorno).
