@@ -1,0 +1,510 @@
+{
+ "regola_scelta": "S4_50_b",
+ "composto_2021_scelta": 27.148687079888738,
+ "composto_2021_G1_senza_regola": 3.3612032646901406,
+ "giorni_2021": 362,
+ "pari_entro_0_001": [
+  "S4_50_b"
+ ],
+ "cinque_migliori_2021": [
+  {
+   "pos": 34,
+   "regola": "S4_50_b",
+   "segnale": "S4_50",
+   "azione": "b",
+   "composto_2021": 27.148687079888738,
+   "giorni_accesi_2021": 215
+  },
+  {
+   "pos": 13,
+   "regola": "S2_0_b",
+   "segnale": "S2_0",
+   "azione": "b",
+   "composto_2021": 17.45756493268954,
+   "giorni_accesi_2021": 185
+  },
+  {
+   "pos": 37,
+   "regola": "S4_100_b",
+   "segnale": "S4_100",
+   "azione": "b",
+   "composto_2021": 16.596924959343056,
+   "giorni_accesi_2021": 248
+  },
+  {
+   "pos": 16,
+   "regola": "S2_3_b",
+   "segnale": "S2_3",
+   "azione": "b",
+   "composto_2021": 15.73051403474409,
+   "giorni_accesi_2021": 139
+  },
+  {
+   "pos": 33,
+   "regola": "S4_50_a",
+   "segnale": "S4_50",
+   "azione": "a",
+   "composto_2021": 13.304819873292338,
+   "giorni_accesi_2021": 215
+  }
+ ],
+ "tabella_2021": [
+  {
+   "pos": 0,
+   "regola": "S1_0_a",
+   "segnale": "S1_0",
+   "azione": "a",
+   "composto_2021": 2.186422213586567,
+   "giorni_accesi_2021": 184
+  },
+  {
+   "pos": 1,
+   "regola": "S1_0_b",
+   "segnale": "S1_0",
+   "azione": "b",
+   "composto_2021": 1.792461984019337,
+   "giorni_accesi_2021": 184
+  },
+  {
+   "pos": 2,
+   "regola": "S1_0_c",
+   "segnale": "S1_0",
+   "azione": "c",
+   "composto_2021": 1.9476301003296146,
+   "giorni_accesi_2021": 184
+  },
+  {
+   "pos": 3,
+   "regola": "S1_1_a",
+   "segnale": "S1_1",
+   "azione": "a",
+   "composto_2021": 4.835891429855598,
+   "giorni_accesi_2021": 139
+  },
+  {
+   "pos": 4,
+   "regola": "S1_1_b",
+   "segnale": "S1_1",
+   "azione": "b",
+   "composto_2021": 4.528623531869933,
+   "giorni_accesi_2021": 139
+  },
+  {
+   "pos": 5,
+   "regola": "S1_1_c",
+   "segnale": "S1_1",
+   "azione": "c",
+   "composto_2021": 2.0997335750144854,
+   "giorni_accesi_2021": 139
+  },
+  {
+   "pos": 6,
+   "regola": "S1_2_a",
+   "segnale": "S1_2",
+   "azione": "a",
+   "composto_2021": 8.135104033442886,
+   "giorni_accesi_2021": 108
+  },
+  {
+   "pos": 7,
+   "regola": "S1_2_b",
+   "segnale": "S1_2",
+   "azione": "b",
+   "composto_2021": 11.194052079684026,
+   "giorni_accesi_2021": 108
+  },
+  {
+   "pos": 8,
+   "regola": "S1_2_c",
+   "segnale": "S1_2",
+   "azione": "c",
+   "composto_2021": 2.486449185970892,
+   "giorni_accesi_2021": 108
+  },
+  {
+   "pos": 9,
+   "regola": "S1_3_a",
+   "segnale": "S1_3",
+   "azione": "a",
+   "composto_2021": 7.033221512448211,
+   "giorni_accesi_2021": 76
+  },
+  {
+   "pos": 10,
+   "regola": "S1_3_b",
+   "segnale": "S1_3",
+   "azione": "b",
+   "composto_2021": 10.816988264700301,
+   "giorni_accesi_2021": 76
+  },
+  {
+   "pos": 11,
+   "regola": "S1_3_c",
+   "segnale": "S1_3",
+   "azione": "c",
+   "composto_2021": 2.64429007430715,
+   "giorni_accesi_2021": 76
+  },
+  {
+   "pos": 12,
+   "regola": "S2_0_a",
+   "segnale": "S2_0",
+   "azione": "a",
+   "composto_2021": 9.703286692496844,
+   "giorni_accesi_2021": 185
+  },
+  {
+   "pos": 13,
+   "regola": "S2_0_b",
+   "segnale": "S2_0",
+   "azione": "b",
+   "composto_2021": 17.45756493268954,
+   "giorni_accesi_2021": 185
+  },
+  {
+   "pos": 14,
+   "regola": "S2_0_c",
+   "segnale": "S2_0",
+   "azione": "c",
+   "composto_2021": 1.8976701276079346,
+   "giorni_accesi_2021": 185
+  },
+  {
+   "pos": 15,
+   "regola": "S2_3_a",
+   "segnale": "S2_3",
+   "azione": "a",
+   "composto_2021": 6.429746388530168,
+   "giorni_accesi_2021": 139
+  },
+  {
+   "pos": 16,
+   "regola": "S2_3_b",
+   "segnale": "S2_3",
+   "azione": "b",
+   "composto_2021": 15.73051403474409,
+   "giorni_accesi_2021": 139
+  },
+  {
+   "pos": 17,
+   "regola": "S2_3_c",
+   "segnale": "S2_3",
+   "azione": "c",
+   "composto_2021": 1.987487590827676,
+   "giorni_accesi_2021": 139
+  },
+  {
+   "pos": 18,
+   "regola": "S2_6_a",
+   "segnale": "S2_6",
+   "azione": "a",
+   "composto_2021": 5.766636541326319,
+   "giorni_accesi_2021": 75
+  },
+  {
+   "pos": 19,
+   "regola": "S2_6_b",
+   "segnale": "S2_6",
+   "azione": "b",
+   "composto_2021": 8.538371660992413,
+   "giorni_accesi_2021": 75
+  },
+  {
+   "pos": 20,
+   "regola": "S2_6_c",
+   "segnale": "S2_6",
+   "azione": "c",
+   "composto_2021": 2.7137257348823387,
+   "giorni_accesi_2021": 75
+  },
+  {
+   "pos": 21,
+   "regola": "S3_0_a",
+   "segnale": "S3_0",
+   "azione": "a",
+   "composto_2021": 6.3632291340672005,
+   "giorni_accesi_2021": 196
+  },
+  {
+   "pos": 22,
+   "regola": "S3_0_b",
+   "segnale": "S3_0",
+   "azione": "b",
+   "composto_2021": 8.774006217170605,
+   "giorni_accesi_2021": 196
+  },
+  {
+   "pos": 23,
+   "regola": "S3_0_c",
+   "segnale": "S3_0",
+   "azione": "c",
+   "composto_2021": 1.918345812278258,
+   "giorni_accesi_2021": 196
+  },
+  {
+   "pos": 24,
+   "regola": "S3_5_a",
+   "segnale": "S3_5",
+   "azione": "a",
+   "composto_2021": 5.677172223302693,
+   "giorni_accesi_2021": 126
+  },
+  {
+   "pos": 25,
+   "regola": "S3_5_b",
+   "segnale": "S3_5",
+   "azione": "b",
+   "composto_2021": 5.709319833274725,
+   "giorni_accesi_2021": 126
+  },
+  {
+   "pos": 26,
+   "regola": "S3_5_c",
+   "segnale": "S3_5",
+   "azione": "c",
+   "composto_2021": 2.0571817643455175,
+   "giorni_accesi_2021": 126
+  },
+  {
+   "pos": 27,
+   "regola": "S3_10_a",
+   "segnale": "S3_10",
+   "azione": "a",
+   "composto_2021": 4.6922779726529935,
+   "giorni_accesi_2021": 73
+  },
+  {
+   "pos": 28,
+   "regola": "S3_10_b",
+   "segnale": "S3_10",
+   "azione": "b",
+   "composto_2021": 6.156061187158817,
+   "giorni_accesi_2021": 73
+  },
+  {
+   "pos": 29,
+   "regola": "S3_10_c",
+   "segnale": "S3_10",
+   "azione": "c",
+   "composto_2021": 2.6645950986953375,
+   "giorni_accesi_2021": 73
+  },
+  {
+   "pos": 30,
+   "regola": "S4_20_a",
+   "segnale": "S4_20",
+   "azione": "a",
+   "composto_2021": 6.411846215510438,
+   "giorni_accesi_2021": 190
+  },
+  {
+   "pos": 31,
+   "regola": "S4_20_b",
+   "segnale": "S4_20",
+   "azione": "b",
+   "composto_2021": 9.23823678074639,
+   "giorni_accesi_2021": 190
+  },
+  {
+   "pos": 32,
+   "regola": "S4_20_c",
+   "segnale": "S4_20",
+   "azione": "c",
+   "composto_2021": 1.7837416481518082,
+   "giorni_accesi_2021": 190
+  },
+  {
+   "pos": 33,
+   "regola": "S4_50_a",
+   "segnale": "S4_50",
+   "azione": "a",
+   "composto_2021": 13.304819873292338,
+   "giorni_accesi_2021": 215
+  },
+  {
+   "pos": 34,
+   "regola": "S4_50_b",
+   "segnale": "S4_50",
+   "azione": "b",
+   "composto_2021": 27.148687079888738,
+   "giorni_accesi_2021": 215
+  },
+  {
+   "pos": 35,
+   "regola": "S4_50_c",
+   "segnale": "S4_50",
+   "azione": "c",
+   "composto_2021": 2.089641343817364,
+   "giorni_accesi_2021": 215
+  },
+  {
+   "pos": 36,
+   "regola": "S4_100_a",
+   "segnale": "S4_100",
+   "azione": "a",
+   "composto_2021": 10.598408738285857,
+   "giorni_accesi_2021": 248
+  },
+  {
+   "pos": 37,
+   "regola": "S4_100_b",
+   "segnale": "S4_100",
+   "azione": "b",
+   "composto_2021": 16.596924959343056,
+   "giorni_accesi_2021": 248
+  },
+  {
+   "pos": 38,
+   "regola": "S4_100_c",
+   "segnale": "S4_100",
+   "azione": "c",
+   "composto_2021": 1.5083907200751652,
+   "giorni_accesi_2021": 248
+  },
+  {
+   "pos": 39,
+   "regola": "S5_50_a",
+   "segnale": "S5_50",
+   "azione": "a",
+   "composto_2021": 1.8187754764489519,
+   "giorni_accesi_2021": 195
+  },
+  {
+   "pos": 40,
+   "regola": "S5_50_b",
+   "segnale": "S5_50",
+   "azione": "b",
+   "composto_2021": 1.6992642928120927,
+   "giorni_accesi_2021": 195
+  },
+  {
+   "pos": 41,
+   "regola": "S5_50_c",
+   "segnale": "S5_50",
+   "azione": "c",
+   "composto_2021": 1.7023348784944168,
+   "giorni_accesi_2021": 195
+  },
+  {
+   "pos": 42,
+   "regola": "S5_60_a",
+   "segnale": "S5_60",
+   "azione": "a",
+   "composto_2021": 1.956678013173684,
+   "giorni_accesi_2021": 175
+  },
+  {
+   "pos": 43,
+   "regola": "S5_60_b",
+   "segnale": "S5_60",
+   "azione": "b",
+   "composto_2021": 2.2183308735863396,
+   "giorni_accesi_2021": 175
+  },
+  {
+   "pos": 44,
+   "regola": "S5_60_c",
+   "segnale": "S5_60",
+   "azione": "c",
+   "composto_2021": 2.3057359738751306,
+   "giorni_accesi_2021": 175
+  },
+  {
+   "pos": 45,
+   "regola": "S5_70_a",
+   "segnale": "S5_70",
+   "azione": "a",
+   "composto_2021": 1.8745355043648284,
+   "giorni_accesi_2021": 152
+  },
+  {
+   "pos": 46,
+   "regola": "S5_70_b",
+   "segnale": "S5_70",
+   "azione": "b",
+   "composto_2021": 2.110240228475473,
+   "giorni_accesi_2021": 152
+  },
+  {
+   "pos": 47,
+   "regola": "S5_70_c",
+   "segnale": "S5_70",
+   "azione": "c",
+   "composto_2021": 2.1216925036910927,
+   "giorni_accesi_2021": 152
+  },
+  {
+   "pos": 48,
+   "regola": "S6_0_a",
+   "segnale": "S6_0",
+   "azione": "a",
+   "composto_2021": 1.8892290263221456,
+   "giorni_accesi_2021": 219
+  },
+  {
+   "pos": 49,
+   "regola": "S6_0_b",
+   "segnale": "S6_0",
+   "azione": "b",
+   "composto_2021": 2.7100535158458783,
+   "giorni_accesi_2021": 219
+  },
+  {
+   "pos": 50,
+   "regola": "S6_0_c",
+   "segnale": "S6_0",
+   "azione": "c",
+   "composto_2021": 1.5509750115963024,
+   "giorni_accesi_2021": 219
+  },
+  {
+   "pos": 51,
+   "regola": "S6_m2_a",
+   "segnale": "S6_m2",
+   "azione": "a",
+   "composto_2021": 2.2867494614342077,
+   "giorni_accesi_2021": 153
+  },
+  {
+   "pos": 52,
+   "regola": "S6_m2_b",
+   "segnale": "S6_m2",
+   "azione": "b",
+   "composto_2021": 2.784504178766522,
+   "giorni_accesi_2021": 153
+  },
+  {
+   "pos": 53,
+   "regola": "S6_m2_c",
+   "segnale": "S6_m2",
+   "azione": "c",
+   "composto_2021": 1.8994299762323439,
+   "giorni_accesi_2021": 153
+  },
+  {
+   "pos": 54,
+   "regola": "S7_a",
+   "segnale": "S7",
+   "azione": "a",
+   "composto_2021": 6.202995456698756,
+   "giorni_accesi_2021": 168
+  },
+  {
+   "pos": 55,
+   "regola": "S7_b",
+   "segnale": "S7",
+   "azione": "b",
+   "composto_2021": 4.854215111303202,
+   "giorni_accesi_2021": 168
+  },
+  {
+   "pos": 56,
+   "regola": "S7_c",
+   "segnale": "S7",
+   "azione": "c",
+   "composto_2021": 1.7430736135563163,
+   "giorni_accesi_2021": 168
+  }
+ ],
+ "errori": {}
+}
