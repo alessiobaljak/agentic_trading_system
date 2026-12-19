@@ -8,7 +8,7 @@ from pathlib import Path
 
 from bot.portafoglio.demo_binance import INTERRUTTORE as DEMO
 from bot.portafoglio.eventi import INTERRUTTORE as EVENTI
-from bot.portafoglio.f5 import PaperF5, PaperG1, PaperG11, PaperG1N
+from bot.portafoglio.f5 import PaperF5, PaperG1, PaperG11, PaperG1N, PaperG1T, PaperG1TM
 
 RADICE = Path(__file__).resolve().parents[1]
 
@@ -20,6 +20,8 @@ IN_CORSO = {
     "G11 (paper)": ("paper_g11_acceso", "paper_g11"),
     "F5, il lunedi' (paper)": ("paper_f5_acceso", "paper_f5"),
     "Eventi (paper)": ("paper_eventi_acceso", "paper_eventi"),
+    "G1 con la tendenza, pieno (paper)": ("paper_g1t_acceso", "paper_g1t"),
+    "G1 con la tendenza, a meta' peso (paper)": ("paper_g1tm_acceso", "paper_g1tm"),
 }
 
 
@@ -30,7 +32,8 @@ def test_gli_interruttori_ci_sono_tutti():
 
 def test_ogni_strategia_legge_il_suo_interruttore():
     letti = {p.name for p in (DEMO, EVENTI, PaperF5.INTERRUTTORE_DI_SERIE, PaperG1.INTERRUTTORE_DI_SERIE,
-                              PaperG11.INTERRUTTORE_DI_SERIE, PaperG1N.INTERRUTTORE_DI_SERIE)}
+                              PaperG11.INTERRUTTORE_DI_SERIE, PaperG1N.INTERRUTTORE_DI_SERIE,
+                              PaperG1T.INTERRUTTORE_DI_SERIE, PaperG1TM.INTERRUTTORE_DI_SERIE)}
     assert letti == {file for file, _ in IN_CORSO.values()}
 
 

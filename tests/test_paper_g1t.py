@@ -1,0 +1,196 @@
+"""G1 con la tendenza dei 20 giorni di ogni moneta nel paper (prova 275, decisione del proprietario del 19 dicembre 2026).
+
+Parità del filtro del bot (`bot/portafoglio/f5.py`, `tendenza_20`, `filtro_tendenza`) con la ricerca
+(`research/programma7/duecentosettantacinquesima.py`, `tendenze` T1 e `pesi_sm`), e separazione da G1: file, rami e interruttori suoi.
+"""
+import numpy as np
+import pandas as pd
+import pytest
+
+from bot.portafoglio import f5
+from bot.portafoglio.f5 import PaperG1, PaperG1T, PaperG1TM, filtro_tendenza, tendenza_20
+from research.programma7 import duecentosettantacinquesima as p275
+
+
+def test_la_tendenza_usa_solo_i_giorni_prima():
+    m = 100
+    chiusure = {d: 1.0 for d in range(m - 20, m)}
+    chiusure[m - 1] = 2.0                                   # sopra la media
+    chiusure[m] = 0.001                                     # la candela del giorno, ancora aperta: non conta
+    assert tendenza_20(chiusure, m) == 1
+    chiusure[m - 1] = 0.5
+    assert tendenza_20(chiusure, m) == -1
+    del chiusure[m - 7]                                     # una chiusura mancante: «d'accordo»
+    assert tendenza_20(chiusure, m) == 0
+    piatte = {d: 3.0 for d in range(m - 20, m)}
+    assert tendenza_20(piatte, m) == 0                      # segno zero: «d'accordo»
+
+
+def test_la_tendenza_e_quella_della_ricerca():
+    rng = np.random.default_rng(275)
+    T, S = 60, 6
+    C = np.exp(np.cumsum(rng.normal(0, 0.03, (T, S)), axis=0))
+    C[30, 2] = np.nan                                       # un buco: la ricerca dà 0 per i 20 giorni dopo
+    idx = np.arange(25, T)
+    ricerca = p275.tendenze({"close": C}, idx)["T1"]
+    for k, i in enumerate(idx):
+        for j in range(S):
+            chiusure = {d: C[d, j] for d in range(T) if np.isfinite(C[d, j])}
+            assert tendenza_20(chiusure, int(i)) == int(ricerca[k, j]), (i, j)
+
+
+@pytest.mark.parametrize("modo", ["s", "m"])
+def test_il_filtro_e_quello_della_ricerca(modo):
+    rng = np.random.default_rng(19 if modo == "s" else 20)
+    for prova in range(200):
+        S = 40
+        nl, nc = rng.integers(3, 15), rng.integers(3, 15)
+        scelte = rng.permutation(S)
+        lunghi, corti = scelte[:nl], scelte[nl:nl + nc]
+        sig = rng.uniform(0.02, 0.1, S)
+        W1 = np.zeros((1, S))
+        W1[0, lunghi] = (1 / sig[lunghi]) / (1 / sig[lunghi]).sum()
+        W1[0, corti] = -(1 / sig[corti]) / (1 / sig[corti]).sum()
+        tend = rng.integers(-1, 2, (1, S)).astype(np.int8)
+        attesi, _ = p275.pesi_sm(W1, sig[None, :], tend, modo)
+        nomi = [f"M{j:02d}USDT" for j in range(S)]
+        pesi = {nomi[j]: float(W1[0, j]) for j in range(S) if W1[0, j] != 0}
+        nuovi, info = filtro_tendenza(pesi, {nomi[j]: float(sig[j]) for j in range(S)}, {nomi[j]: int(tend[0, j]) for j in range(S)}, modo)
+        for j in range(S):
+            assert nuovi.get(nomi[j], 0.0) == pytest.approx(float(attesi[0, j]), abs=1e-12), (prova, j)
+        for nome, segno in (("comprato", 1.0), ("venduto", -1.0)):
+            somma = sum(w for w in nuovi.values() if w * segno > 0)
+            assert somma == pytest.approx(segno, abs=1e-12)
+            assert info[nome]["monete"] == sum(1 for w in pesi.values() if w * segno > 0)
+
+
+def test_meno_di_5_d_accordo_il_lato_resta_com_e():
+    pesi = {f"A{i}": 0.25 for i in range(4)} | {f"B{i}": -0.2 for i in range(5)}
+    sigma = {s: 0.05 for s in pesi}
+    tend = {s: -1 for s in pesi}                            # tutte giù: 0 comprate d'accordo, 5 vendute d'accordo
+    tend["A0"] = 1
+    nuovi, info = filtro_tendenza(pesi, sigma, tend, "s")
+    assert {s: nuovi[s] for s in pesi if s.startswith("A")} == {s: pesi[s] for s in pesi if s.startswith("A")}
+    assert not info["comprato"]["applicato"] and info["comprato"]["contro"] == 3
+    assert not info["venduto"]["applicato"] and info["venduto"]["contro"] == 0
+
+
+def test_g1t_e_g1tm_hanno_file_rami_e_interruttori_loro():
+    classi = (PaperG1, PaperG1T, PaperG1TM)
+    for attributo in ("RAMO", "ETICHETTA", "INTERRUTTORE_DI_SERIE", "FILE_DI_SERIE"):
+        valori = [getattr(c, attributo) for c in classi]
+        assert len(set(valori)) == 3, attributo
+    assert PaperG1T.MODO_TENDENZA == "s" and PaperG1TM.MODO_TENDENZA == "m"
+    for c in (PaperG1T, PaperG1TM):
+        assert not (c.MISURA_SCARTI or c.PUBBLICA_FUNDING or c.LETTURA_ORARIA)
+        assert c.ESPOSIZIONE == PaperG1.ESPOSIZIONE == 1.5
+
+
+def test_g1t_filtra_i_pesi_di_g1_senza_toccare_la_banda(monkeypatch, tmp_path):
+    m = 20_000
+    pesi = {f"L{i}": 0.1 for i in range(10)} | {f"C{i}": -0.1 for i in range(10)}
+    lunghi, corti = {s for s in pesi if s[0] == "L"}, {s for s in pesi if s[0] == "C"}
+    monkeypatch.setattr(PaperG1, "pesi_del_lunedi", lambda self, m, st: (dict(pesi), set(lunghi), set(corti), 100))
+    b = PaperG1T(None, file_stato=tmp_path / "g1t.json", interruttore=tmp_path / "acceso")
+    rng = np.random.default_rng(1)
+    giornaliere = {}
+    for s in pesi:
+        su = s in ("L0", "L1", "C0")                         # L0, L1 su (d'accordo); C0 su (contro); le altre giù
+        base = np.linspace(1.0, 1.5 if su else 0.6, 40) * (1 + rng.normal(0, 0.001, 40))
+        giornaliere[s] = {m - 39 + i: (base[i], base[i], 1e9) for i in range(40)}
+    b._ultime_giornaliere = giornaliere
+    nuovi, nl, nc, n_uni = b.pesi_del_lunedi(m, {})
+    assert nl == lunghi and nc == corti and n_uni == 100     # la banda di G1 non cambia
+    assert set(s for s, w in nuovi.items() if w > 0) == set(f"L{i}" for i in range(10))   # comprato: solo 2 d'accordo, resta com'è
+    assert "C0" not in nuovi and all(nuovi[f"C{i}"] < 0 for i in range(1, 10))        # venduto: 9 d'accordo, esce C0
+    assert sum(w for w in nuovi.values() if w < 0) == pytest.approx(-1.0)
+    assert b._filtro_tendenza["venduto"] == {"monete": 10, "contro": 1, "applicato": True}
+    assert b._filtro_tendenza["comprato"]["applicato"] is False
+
+
+def test_il_bot_le_fa_girare_subito_dopo_g1_e_il_demo():
+    from pathlib import Path
+    testo = (Path(__file__).resolve().parents[1] / "bot" / "main.py").read_text(encoding="utf-8")
+    i = testo.index
+    assert i("self.paper_g1.tick(") < i("self.demo_g1.tick(") < i("self.paper_g1t.tick(") < i("self.paper_g1tm.tick(") < i("self.paper_g11.tick(")
+    assert "PaperG1T(self.fb)" in testo and "PaperG1TM(self.fb)" in testo
+    assert "self.paper_g1t.fonte = self.paper_g1" in testo and "self.paper_g1tm.fonte = self.paper_g1" in testo
+
+
+class _G1Finta:
+    """Il paper di G1 visto da G1T: acceso, con la decisione del giorno in memoria (o no) e il suo stato su file."""
+
+    def __init__(self, risultato=None, giornaliere=None, ultimo=0, acceso=True):
+        self._ultimo_risultato = risultato
+        self._ultime_giornaliere = giornaliere
+        self._ultimo = ultimo
+        self._acceso = acceso
+
+    def acceso(self):
+        return self._acceso
+
+    def carica(self):
+        return {"ultimo_lunedi": self._ultimo} if self._ultimo else {}
+
+
+def _giornaliere(m, su):
+    out = {}
+    for s, sale in su.items():
+        base = np.linspace(1.0, 1.5 if sale else 0.6, 40)
+        out[s] = {m - 39 + i: (base[i], base[i], 1e9) for i in range(40)}
+    return out
+
+
+def _non_chiamare(*a, **k):
+    raise AssertionError("G1T non deve scaricare niente quando G1 ha appena deciso")
+
+
+def test_g1t_parte_dalla_decisione_di_g1_senza_scaricare(tmp_path):
+    m = 20_000
+    pesi = {f"L{i}": 0.1 for i in range(10)} | {f"C{i}": -0.1 for i in range(10)}
+    su = {s: (s in ("L0", "L1", "C0") or s.startswith("L")) for s in pesi}      # tutte le comprate su, C0 su (contro)
+    fonte = _G1Finta((m, dict(pesi), {s for s in pesi if s[0] == "L"}, {s for s in pesi if s[0] == "C"}, 100), _giornaliere(m, su))
+    for classe, modo in ((PaperG1T, "s"), (PaperG1TM, "m")):
+        b = classe(None, chiedi=_non_chiamare, file_stato=tmp_path / f"{modo}.json", interruttore=tmp_path / "acceso")
+        b.fonte = fonte
+        nuovi, nl, nc, n_uni = b.pesi_del_lunedi(m, {})
+        assert n_uni == 100 and nl == fonte._ultimo_risultato[2] and nc == fonte._ultimo_risultato[3]
+        assert b._filtro_tendenza["dati"] == "G1" and b._filtro_tendenza["venduto"]["contro"] == 1
+        if modo == "s":
+            assert "C0" not in nuovi
+        else:
+            assert nuovi["C0"] < 0 and abs(nuovi["C0"]) < abs(nuovi["C1"])
+        assert fonte._ultimo_risultato[1] == pesi                                     # i pesi di G1 non si toccano
+
+
+def test_g1t_aspetta_g1_che_non_ha_ancora_deciso(tmp_path):
+    m = 20_000
+    vecchio = (m - 1, {"L0": 1.0}, {"L0"}, set(), 100)
+    b = PaperG1T(None, chiedi=_non_chiamare, file_stato=tmp_path / "g1t.json", interruttore=tmp_path / "acceso")
+    b.fonte = _G1Finta(vecchio, {"L0": {}}, ultimo=m - 1)
+    assert b.pesi_del_lunedi(m, {}) is None                                        # si riprova fra 30 minuti, senza scaricare
+
+
+def test_g1t_scarica_da_sola_se_g1_e_spento_o_ha_deciso_prima_di_un_riavvio(monkeypatch, tmp_path):
+    m = 20_000
+    pesi = {f"L{i}": 0.2 for i in range(5)} | {f"C{i}": -0.2 for i in range(5)}
+    chiamate = []
+
+    def propria(self, m, st):
+        chiamate.append(m)
+        self._ultime_giornaliere = _giornaliere(m, {s: s[0] == "L" for s in pesi})
+        return dict(pesi), {s for s in pesi if s[0] == "L"}, {s for s in pesi if s[0] == "C"}, 50
+
+    monkeypatch.setattr(PaperG1, "pesi_del_lunedi", propria)
+    for fonte in (None, _G1Finta(acceso=False), _G1Finta(None, None, ultimo=m)):
+        b = PaperG1T(None, file_stato=tmp_path / "g1t.json", interruttore=tmp_path / "acceso")
+        b.fonte = fonte
+        r = b.pesi_del_lunedi(m, {})
+        assert r is not None and r[3] == 50 and b._filtro_tendenza["dati"] == "propri"
+    assert chiamate == [m, m, m]
+
+
+def test_g1_tiene_in_memoria_la_decisione_del_giorno():
+    import inspect
+    sorgente = inspect.getsource(f5.PaperF5.pesi_del_lunedi)
+    assert "self._ultimo_risultato = (m, dict(pesi), set(lunghi), set(corti), len(uni))" in sorgente

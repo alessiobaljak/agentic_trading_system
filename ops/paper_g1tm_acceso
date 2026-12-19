@@ -1,0 +1,4 @@
+Il paper di G1TM (G1 con la tendenza dei 20 giorni di ogni moneta, a meta' peso, prova 275) eseguito dal bot e' acceso
+(bot/portafoglio/f5.py, PaperG1TM). Acceso il 19 dicembre 2026 su richiesta del proprietario («metterle tutte e due nel paper accanto a G1,
+senza toccare niente di quello che gira adesso»): solo un confronto con G1, non comanda il demo ne' il conto vero. DRY_RUN vero, nessun ordine vero.
+Per spegnerlo (solo con l'ok del proprietario): cancellare questo file; il bot lo legge a ogni giro, non serve riavviarlo.

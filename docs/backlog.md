@@ -1020,6 +1020,17 @@ scrivono con e senza le serie a incasso quasi fisso.
   prova sulle ore: riscaricare le 32 monete e rifare le barre dai minuti; e mettere `research/data` al riparo (una copia fuori dal
   contenitore, da decidere con il proprietario se costa).
 
+### P50. G1 con la tendenza nel paper: i punti aperti della revisione del 19 dicembre 2026 (`reviews/reports/2026-12-19-paper-g1-tendenza.md`)
+Approvato in due giri (C401 giro lungo, C402 confronto non alla pari e C407 chiusi: G1T e G1TM partono dalla decisione di G1, circa +35 secondi a
+mezzanotte). Bassi aperti: **C409** le richieste del funding fra le 00:09 e le 00:14 salgono a circa 400 (tetto di Binance 500 ogni 5 minuti, da
+confermare): se si superasse, G11 potrebbe decidere con il funding a zero per al massimo il 10% delle monete; correzione possibile, una pausa più
+lunga per G1T e G1TM o il funding letto da G1; C408 una moneta dei pesi senza giornaliere rende «non un numero» quel lato di G1T; C410 il test del
+collegamento passa anche con un'altra fonte; C411 G1T può eseguire una decisione che G1 non ha eseguito (si riallinea il giorno dopo); C412 primo
+avvio fra le 00:00 e le 00:05, prima decisione 30 minuti dopo; C403 in parte (manca il test che un errore di G1T non fermi il giro), C405 «long» e
+«short» del ribilancio contano la banda, C406 quattro chiamate a Firebase per giro fino alla prima mezzanotte. Prima di un demo di G1T o G1TM: un
+tetto per moneta (la prova 275 ha visto una moneta all'88,5%, il demo rifiuta sopra il 90%) e la misura con l'entrata alle 00:05 (prova 277: il
+ritardo costa molto al filtro). Riavviare lontano dalla mezzanotte: il primo giro dopo il riavvio dura circa 9 minuti in più (prova a secco).
+
 ### P49. I punti aperti delle revisioni del 18 dicembre 2026 (miscela e Bybit; `reviews/reports/2026-12-18-miscela-f5-g11-2.md`, `2026-12-18-bybit-dalla-macchina-2.md`)
 Miscela (spenta; prima di accenderla, insieme, con una revisione): **C395** togliere `compra_dal` solo quando la decisione si esegue davvero
 (con due file del paper sbagliati insieme ricompra prima del lunedì); C393 nel doppio guasto (stato e copia persi) lo stato ricostruito

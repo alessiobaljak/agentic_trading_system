@@ -42,7 +42,7 @@ from bot.orchestrator import Orchestrator
 from bot.portafoglio.eventi import PaperEventi
 from bot.portafoglio.demo_binance import DemoG1
 from bot.portafoglio.conto_vero import crea_conto_vero
-from bot.portafoglio.f5 import PaperF5, PaperG1, PaperG11, PaperG1N
+from bot.portafoglio.f5 import PaperF5, PaperG1, PaperG11, PaperG1N, PaperG1T, PaperG1TM
 from bot.risk.circuit_breakers import CircuitBreakers
 from bot.risk import kill_switch
 from bot.risk.kill_switch import BotState
@@ -498,6 +498,12 @@ class TradingBot:
         self.paper_g11 = PaperG11(self.fb)
         # G1N, G1 neutra al mercato (prova 88): nel paper dal 25 ottobre a confronto con G1; per i soldi veri resta G1 (REVISIONE_G1N.md)
         self.paper_g1n = PaperG1N(self.fb)
+        # G1 con la tendenza dei 20 giorni di ogni moneta (prova 275), pieno e a meta' peso: nel paper accanto a G1 per decisione del
+        # proprietario del 19 dicembre 2026; solo un confronto, partono dalla decisione di G1 e non comandano nessun conto
+        self.paper_g1t = PaperG1T(self.fb)
+        self.paper_g1tm = PaperG1TM(self.fb)
+        self.paper_g1t.fonte = self.paper_g1
+        self.paper_g1tm.fonte = self.paper_g1
         # G1 con ordini veri sul conto demo di Binance (Binance Demo Trading): interruttore ops/demo_binance_acceso, chiavi del
         # conto demo nel .env; parla solo con demo-fapi.binance.com
         self.demo_g1 = DemoG1(self.fb)
@@ -2755,6 +2761,16 @@ class TradingBot:
                 self.demo_g1.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[demo_binance] errore: {exc}")
+            # G1T e G1TM subito dopo G1 e il demo: partono dalla decisione di G1 appena presa (nessuno scaricamento, pochi secondi),
+            # cosi' comprano quasi alla stessa ora di G1 (revisione del 19 dicembre 2026, C401 e C402)
+            try:
+                self.paper_g1t.tick(time.time())
+            except Exception as exc:  # noqa: BLE001
+                print(f"[paper_g1t] errore: {exc}")
+            try:
+                self.paper_g1tm.tick(time.time())
+            except Exception as exc:  # noqa: BLE001
+                print(f"[paper_g1tm] errore: {exc}")
             try:
                 self.paper_g11.tick(time.time())
             except Exception as exc:  # noqa: BLE001

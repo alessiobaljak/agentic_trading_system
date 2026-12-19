@@ -528,6 +528,7 @@ class PaperF5:
                 "equity_prima": equity, "equity_dopo": equity - costo, "eseguito": now,
                 "funding_medio_7": getattr(self, "_funding_medio_7", None),
                 "neutralita": getattr(self, "_neutralita", None),
+                "filtro_tendenza": getattr(self, "_filtro_tendenza", None),
                 "prezzi_letti": round(letti, 1), "ordini_limite_dal": da_ms // 1000})
             self.fb.set_rtdb(f"{self.RAMO}/posizioni", {s: round(w, 6) for s, w in pesi.items()})
         print(f"[{self.ETICHETTA}] ribilancio del {data}: universo {n_uni}, long {len(lunghi)}, short {len(corti)}, "
@@ -588,6 +589,9 @@ class PaperF5:
             print(f"[{self.ETICHETTA}] regolamento delle 00:00 non ancora pubblicato per {len(mancanti)} monete su {len(uni)}")
             return None
         pesi, lunghi, corti = pesi_banda(segnale, sigma, set(st.get("lunghi") or []), set(st.get("corti") or []))
+        # la decisione del giorno resta in memoria per G1T e G1TM (sotto), che partono dai dati appena letti invece di riscaricarli
+        # (revisione del 19 dicembre 2026, C401 e C402); nessun effetto su questa strategia
+        self._ultimo_risultato = (m, dict(pesi), set(lunghi), set(corti), len(uni))
         return pesi, lunghi, corti, len(uni)
 
     def segnali(self, funding: dict, m: int) -> dict:
@@ -844,3 +848,110 @@ class PaperG11(PaperG1):
         r7 = rango_centrato({s: (-funding_7(f, m) if f is not None else None) for s, f in funding.items()})
         r1 = rango_centrato({s: (-round(f.get(m - 1, 0.0), 12) if f is not None else None) for s, f in funding.items()})
         return {s: ((r7[s] + r1[s]) / 2 if s in r7 and s in r1 else float("nan")) for s in funding}
+
+
+# ---------------------------------------------------------------------------
+# G1 con la tendenza di ogni moneta (prova 275, nel paper dal 19 dicembre 2026)
+# ---------------------------------------------------------------------------
+
+GIORNI_TENDENZA = 20
+MIN_LATO_TENDENZA = 5
+
+
+def tendenza_20(chiusure: dict, m: int) -> int:
+    """Il segno della chiusura del giorno prima meno la media delle 20 chiusure dei giorni m-20..m-1 (prova 275, T1); 0 («d'accordo») se
+    una delle 20 manca o il segno e' zero. Solo giorni prima di m: la candela del giorno m, ancora aperta, non conta."""
+    c = [chiusure.get(d) for d in range(m - GIORNI_TENDENZA, m)]
+    if any(x is None or not np.isfinite(x) for x in c):
+        return 0
+    return int(np.sign(c[-1] - float(np.mean(c))))
+
+
+def filtro_tendenza(pesi: dict, sigma: dict, tend: dict, modo: str) -> tuple:
+    """I pesi di G1 (un lato da 1 per parte, senza il 300%) con il filtro della prova 275 nei modi «s» e «m» (`pesi_sm` della ricerca): la
+    banda resta quella di G1; nel lato comprato le monete con la tendenza giu' e nel venduto quelle con la tendenza su escono (s) o tengono
+    meta' del coefficiente (m); poi inverso della volatilita' e somma 1 per lato. Se un lato ha meno di 5 monete d'accordo con la tendenza,
+    quel lato resta com'e'. Restituisce (pesi nuovi, riassunto)."""
+    out = dict(pesi)
+    info = {}
+    for nome, segno in (("comprato", 1.0), ("venduto", -1.0)):
+        lato = sorted(s for s, w in pesi.items() if w * segno > 0)
+        contro = [s for s in lato if tend.get(s, 0) * segno < 0]
+        accordo = [s for s in lato if s not in contro]
+        applica = len(accordo) >= MIN_LATO_TENDENZA and len(contro) > 0
+        info[nome] = {"monete": len(lato), "contro": len(contro), "applicato": bool(applica)}
+        if not applica:
+            continue
+        coef = {s: (1.0 if s in accordo else (0.5 if modo == "m" else 0.0)) for s in lato}
+        num = {s: coef[s] / sigma[s] for s in lato}
+        den = sum(num.values())
+        for s in lato:
+            w = segno * num[s] / den
+            if w:
+                out[s] = float(w)
+            else:
+                out.pop(s, None)
+    return out, info
+
+
+class PaperG1T(PaperG1):
+    """G1T, G1 con la tendenza dei 20 giorni di ogni moneta, modo «sempre» (research/programma7/DUECENTOSETTANTACINQUESIMA.md, variante T1_s;
+    revisione PASS tecnico `audits/reports/2026-12-19-PROVA275.md`; periodo chiuso 2025-2026 +859% contro +323% di G1, con 2 stop). Nel paper
+    accanto a G1 per decisione del proprietario del 19 dicembre 2026 («metterle tutte e due nel paper accanto a G1, senza toccare niente di
+    quello che gira adesso»): solo un confronto, non comanda il demo ne' il conto vero. Stesse scelte di G1 (banda, universo, segnale), poi il
+    filtro. Interruttore `ops/paper_g1t_acceso`, stato in `data/paper_g1t.json` e su RTDB in `/paper_g1t`."""
+    RAMO, ETICHETTA = "/paper_g1t", "paper_g1t"
+    MISURA_SCARTI = PUBBLICA_FUNDING = LETTURA_ORARIA = False
+    INTERRUTTORE_DI_SERIE = RADICE / "ops" / "paper_g1t_acceso"
+    FILE_DI_SERIE = RADICE / "data" / "paper_g1t.json"
+    MODO_TENDENZA = "s"
+    #: il paper di G1 (lo collega il bot): G1T parte dalla sua decisione del giorno e dai dati che ha appena letto, cosi' non riscarica
+    #: tutto (circa 4 minuti) e compra subito dopo G1 (revisione del 19 dicembre 2026, C401 e C402). La banda e' quella di G1, come nei
+    #: modi «s» e «m» della ricerca. Senza G1 (spento o non collegato) G1T scarica da sola, come G1.
+    fonte: Optional["PaperG1"] = None
+
+    def _dalla_fonte(self, m: int):
+        """(pesi, lunghi, corti, n_uni, giornaliere) dalla decisione di G1 del giorno m; «aspetta» se G1 e' acceso e non ha ancora deciso
+        (si riprova fra 30 minuti); None se si scarica da soli (G1 spento, non collegato, o ha gia' deciso prima di un riavvio)."""
+        f = self.fonte
+        if f is None or not f.acceso():
+            return None
+        r = getattr(f, "_ultimo_risultato", None)
+        g = getattr(f, "_ultime_giornaliere", None)
+        if r is not None and r[0] == m and g:
+            return r[1], r[2], r[3], r[4], g
+        if int((f.carica() or {}).get("ultimo_lunedi", 0)) >= m:
+            return None                     # G1 ha deciso prima di un riavvio: la sua decisione non e' in memoria, si scarica
+        return "aspetta"
+
+    def pesi_del_lunedi(self, m: int, st: dict) -> tuple:
+        d = self._dalla_fonte(m)
+        if d == "aspetta":
+            print(f"[{self.ETICHETTA}] G1 non ha ancora deciso il giorno: si aspetta la sua decisione")
+            return None
+        if d is not None:
+            pesi, lunghi, corti, n_uni, giornaliere = d
+            pesi = dict(pesi)
+        else:
+            r = super().pesi_del_lunedi(m, st)
+            if r is None:
+                return None
+            pesi, lunghi, corti, n_uni = r
+            giornaliere = getattr(self, "_ultime_giornaliere", {}) or {}
+        self._filtro_fonte = "G1" if d is not None else "propri"
+        chiusure = {s: {d_: v[1] for d_, v in gg.items()} for s, gg in giornaliere.items() if s in pesi}
+        sigma = {s: sigma_30(chiusure.get(s, {}), m) for s in pesi}
+        tend = {s: tendenza_20(chiusure.get(s, {}), m) for s in pesi}
+        nuovi, info = filtro_tendenza(pesi, sigma, tend, self.MODO_TENDENZA)
+        self._filtro_tendenza = info | {"dati": self._filtro_fonte}
+        return nuovi, set(lunghi), set(corti), n_uni
+
+
+class PaperG1TM(PaperG1T):
+    """G1TM, come G1T ma le monete contro la tendenza tengono meta' del peso (variante T1_m della prova 275, «solo da mostrare» nel periodo
+    chiuso: +436%, Sharpe 2,38, discesa −30,3%, nessuno stop). Nel paper accanto a G1 per la stessa decisione del proprietario. Interruttore
+    `ops/paper_g1tm_acceso`, stato in `data/paper_g1tm.json` e su RTDB in `/paper_g1tm`."""
+    RAMO, ETICHETTA = "/paper_g1tm", "paper_g1tm"
+    INTERRUTTORE_DI_SERIE = RADICE / "ops" / "paper_g1tm_acceso"
+    FILE_DI_SERIE = RADICE / "data" / "paper_g1tm.json"
+    MODO_TENDENZA = "m"
