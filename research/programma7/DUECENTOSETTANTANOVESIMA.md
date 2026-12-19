@@ -44,3 +44,11 @@ risposte alle quattro domande aperte, tutte come proposto:
    allo 0,5%.
 3. Il giorno dello stop di F5 resta relativo al periodo, come nella 257, e si scrive.
 4. T3 e T6 solo per G11.
+
+## Correzione dopo il controllo del motore di F5 (19 dicembre 2026, prima di calcolare le varianti)
+Il controllo di F5 non è passato (H0 con il ripiego ×23,93 contro ×29,21, −18,1%; stop negli stessi giorni e ore) per il punto 7 della verifica:
+la banda di F5 partiva con la memoria vuota al 4 gennaio 2021, mentre la 257 la calcola su tutte le settimane del pannello e arriva al 2021 con
+la sua memoria. Il controllo di G11 era passato (×31,3449 contro ×31,3438); nessuna variante era stata calcolata. **Per F5, a ogni ora, la memoria
+della banda (lunghi e corti) all'inizio è quella che F5 della 257 ha nella settimana prima del 4 gennaio 2021**; da lì le 208 settimane si
+calcolano con i dati dell'ora `h`. Con questa memoria H0 con il ripiego fa ×28,96 (−0,85%): passa il 2% scritto, non lo 0,5% scritto accanto, e si
+scrive. Il controllo resta lo stesso.
