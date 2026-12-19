@@ -1,0 +1,122 @@
+{
+ "2021-03-01": {
+  "universo_uguale": true,
+  "sigma_uguale": true,
+  "W1_uguale": true,
+  "tendenze_uguali": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": true
+  },
+  "T1_s_uguale": true,
+  "T1_e_uguale": true,
+  "monete_rimescolate_giorno_k": 91,
+  "controllo_che_il_rimescolo_cambia_il_giorno_dopo": true
+ },
+ "2021-05-19": {
+  "universo_uguale": true,
+  "sigma_uguale": true,
+  "W1_uguale": true,
+  "tendenze_uguali": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": true
+  },
+  "T1_s_uguale": true,
+  "T1_e_uguale": true,
+  "monete_rimescolate_giorno_k": 113,
+  "controllo_che_il_rimescolo_cambia_il_giorno_dopo": true
+ },
+ "2021-11-10": {
+  "universo_uguale": true,
+  "sigma_uguale": true,
+  "W1_uguale": true,
+  "tendenze_uguali": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": true
+  },
+  "T1_s_uguale": true,
+  "T1_e_uguale": true,
+  "monete_rimescolate_giorno_k": 131,
+  "controllo_che_il_rimescolo_cambia_il_giorno_dopo": true
+ },
+ "2022-05-09": {
+  "universo_uguale": true,
+  "sigma_uguale": true,
+  "W1_uguale": true,
+  "tendenze_uguali": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": true
+  },
+  "T1_s_uguale": true,
+  "T1_e_uguale": true,
+  "monete_rimescolate_giorno_k": 144,
+  "controllo_che_il_rimescolo_cambia_il_giorno_dopo": true
+ },
+ "2022-11-09": {
+  "universo_uguale": true,
+  "sigma_uguale": true,
+  "W1_uguale": true,
+  "tendenze_uguali": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": true
+  },
+  "T1_s_uguale": true,
+  "T1_e_uguale": true,
+  "monete_rimescolate_giorno_k": 150,
+  "controllo_che_il_rimescolo_cambia_il_giorno_dopo": true
+ },
+ "2023-03-13": {
+  "universo_uguale": true,
+  "sigma_uguale": true,
+  "W1_uguale": true,
+  "tendenze_uguali": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": true
+  },
+  "T1_s_uguale": true,
+  "T1_e_uguale": true,
+  "monete_rimescolate_giorno_k": 169,
+  "controllo_che_il_rimescolo_cambia_il_giorno_dopo": true
+ },
+ "2024-03-05": {
+  "universo_uguale": true,
+  "sigma_uguale": true,
+  "W1_uguale": true,
+  "tendenze_uguali": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": true
+  },
+  "T1_s_uguale": true,
+  "T1_e_uguale": true,
+  "monete_rimescolate_giorno_k": 267,
+  "controllo_che_il_rimescolo_cambia_il_giorno_dopo": true
+ },
+ "2024-08-05": {
+  "universo_uguale": true,
+  "sigma_uguale": true,
+  "W1_uguale": true,
+  "tendenze_uguali": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": true
+  },
+  "T1_s_uguale": true,
+  "T1_e_uguale": true,
+  "monete_rimescolate_giorno_k": 278,
+  "controllo_che_il_rimescolo_cambia_il_giorno_dopo": true
+ }
+}

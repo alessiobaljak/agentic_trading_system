@@ -4,6 +4,11 @@ Una lista sola, corta, con quello che sblocca ogni passo (4 dicembre 2026, punto
 sessione la tiene aggiornata e la mette davanti al proprietario quando blocca il lavoro e nel riepilogo del lunedì. Mai segreti qui:
 chiavi e identificativi si danno solo nel modulo sicuro dell'ambiente o si mettono solo sulla macchina, mai in chat.
 
+## Scelte sulle strategie (19 dicembre)
+* **Il filtro della tendenza su G1 (prova 275)**: non passa come scritta (i giorni in perdita sommano di più), ma rende molto di più sul
+  2022-2024 e la revisione dice che i numeri sono veri. Serve un sì per aprire il periodo chiuso 2025-2026 con lo stesso codice, con accanto
+  i conti a mercato e con l'entrata un'ora dopo. Sblocca: sapere se il filtro regge sui dati mai visti, prima del paper.
+
 ## Per accendere il conto vero (F5, tutto il saldo dei future di Binance)
 Prima che il conto vero possa guadagnare servono queste cose sue, in quest'ordine; insieme circa 20 minuti.
 

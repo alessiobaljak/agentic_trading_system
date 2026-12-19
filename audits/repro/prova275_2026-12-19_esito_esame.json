@@ -1,0 +1,193 @@
+{
+ "come_la_prova": {
+  "_mazzo": {
+   "famiglie": 245,
+   "in_v": 191,
+   "dev_v": 0.5640771213329735,
+   "serie": 565
+  },
+  "T1_s_275": {
+   "probabilita": 0.8605133586051417,
+   "t_robusto": 3.831988576450969,
+   "sett_efficaci": 169,
+   "esito": "PROMETTENTE",
+   "sharpe": 2.1282149621690873,
+   "regola_prima": 0.6703511697567246,
+   "controllo_13": 0.8384971828059669,
+   "gruppo_n": 182,
+   "varianti_275_nel_gruppo": [
+    "T1_e_275",
+    "T1_m_275",
+    "T1_s_275",
+    "T2_e_275",
+    "T2_m_275",
+    "T2_s_275",
+    "T3_e_275",
+    "T3_m_275",
+    "T3_s_275",
+    "T4_e_275",
+    "T4_m_275",
+    "T4_s_275"
+   ],
+   "probabilita_famiglia_in_v": 0.8366440110158044,
+   "famiglia": {
+    "membri": 182,
+    "sharpe": 1.9948908725328869,
+    "settimane": 301
+   }
+  }
+ },
+ "T1_s_misto27": {
+  "_mazzo": {
+   "famiglie": 245,
+   "in_v": 191,
+   "dev_v": 0.5640771213329735,
+   "serie": 565
+  },
+  "T1_s_275": {
+   "probabilita": 0.8060859539999189,
+   "t_robusto": 3.6188714346459325,
+   "sett_efficaci": 166,
+   "esito": "PROMETTENTE",
+   "sharpe": 2.0262442230776148,
+   "regola_prima": 0.5829473244298531,
+   "controllo_13": 0.7834827830770259,
+   "gruppo_n": 182,
+   "varianti_275_nel_gruppo": [
+    "T1_e_275",
+    "T1_m_275",
+    "T1_s_275",
+    "T2_e_275",
+    "T2_m_275",
+    "T2_s_275",
+    "T3_e_275",
+    "T3_m_275",
+    "T3_s_275",
+    "T4_e_275",
+    "T4_m_275",
+    "T4_s_275"
+   ],
+   "probabilita_famiglia_in_v": 0.7772920593739576,
+   "famiglia": {
+    "membri": 182,
+    "sharpe": 1.9941404218705252,
+    "settimane": 301
+   }
+  }
+ },
+ "T1_s_mercato": {
+  "_mazzo": {
+   "famiglie": 245,
+   "in_v": 191,
+   "dev_v": 0.5640771213329735,
+   "serie": 565
+  },
+  "T1_s_275": {
+   "probabilita": 0.7066017216862751,
+   "t_robusto": 3.33447413617244,
+   "sett_efficaci": 166,
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.71 sotto 0,80",
+   "sharpe": 1.8678605129596053,
+   "regola_prima": 0.44157554625607837,
+   "controllo_13": 0.689780381177492,
+   "gruppo_n": 182,
+   "varianti_275_nel_gruppo": [
+    "T1_e_275",
+    "T1_m_275",
+    "T1_s_275",
+    "T2_e_275",
+    "T2_m_275",
+    "T2_s_275",
+    "T3_e_275",
+    "T3_m_275",
+    "T3_s_275",
+    "T4_e_275",
+    "T4_m_275",
+    "T4_s_275"
+   ],
+   "probabilita_famiglia_in_v": 0.6712580670485967,
+   "famiglia": {
+    "membri": 182,
+    "sharpe": 1.9929298174335175,
+    "settimane": 301
+   }
+  }
+ },
+ "T1_s_oltre10": {
+  "_mazzo": {
+   "famiglie": 245,
+   "in_v": 191,
+   "dev_v": 0.5640771213329735,
+   "serie": 565
+  },
+  "T1_s_275": {
+   "probabilita": 0.2470649349093499,
+   "t_robusto": 2.2397418584887436,
+   "sett_efficaci": 168,
+   "esito": "NON PROMETTENTE: t robusto 2.24 sotto 3; probabilita' che non sia fortuna 0.25 sotto 0,80",
+   "sharpe": 1.2463467645228645,
+   "regola_prima": 0.06800923087517512,
+   "controllo_13": 0.26345884688871757,
+   "gruppo_n": 182,
+   "varianti_275_nel_gruppo": [
+    "T1_e_275",
+    "T1_m_275",
+    "T1_s_275",
+    "T2_e_275",
+    "T2_m_275",
+    "T2_s_275",
+    "T3_e_275",
+    "T3_m_275",
+    "T3_s_275",
+    "T4_e_275",
+    "T4_m_275",
+    "T4_s_275"
+   ],
+   "probabilita_famiglia_in_v": 0.21751935594733024,
+   "famiglia": {
+    "membri": 182,
+    "sharpe": 1.988810349997033,
+    "settimane": 301
+   }
+  }
+ },
+ "G1_300_confronto": {
+  "_mazzo": {
+   "famiglie": 245,
+   "in_v": 191,
+   "dev_v": 0.5640771213329735,
+   "serie": 566
+  },
+  "G1x300_275": {
+   "probabilita": 0.6241153165839395,
+   "t_robusto": 2.6851719626597053,
+   "sett_efficaci": 116,
+   "esito": "NON PROMETTENTE: t robusto 2.69 sotto 3; probabilita' che non sia fortuna 0.62 sotto 0,80",
+   "sharpe": 1.7940568808726174,
+   "regola_prima": 0.38213341028691167,
+   "controllo_13": 0.6095946784411629,
+   "gruppo_n": 183,
+   "varianti_275_nel_gruppo": [
+    "G1x300_275",
+    "T1_e_275",
+    "T1_m_275",
+    "T1_s_275",
+    "T2_e_275",
+    "T2_m_275",
+    "T2_s_275",
+    "T3_e_275",
+    "T3_m_275",
+    "T3_s_275",
+    "T4_e_275",
+    "T4_m_275",
+    "T4_s_275"
+   ],
+   "probabilita_famiglia_in_v": 0.5933423834782838,
+   "famiglia": {
+    "membri": 183,
+    "sharpe": 1.9938974629898367,
+    "settimane": 301
+   }
+  }
+ }
+}

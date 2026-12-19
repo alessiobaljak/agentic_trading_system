@@ -1,0 +1,83 @@
+{
+ "G1": {
+  "peggiore_limite_giorno": -0.8947640642848103,
+  "data": "2021-05-19",
+  "p01_limite": -0.3958823060374224,
+  "peso_moneta_max": 0.6560068532939488,
+  "data_peso_max": "2024-02-05",
+  "moneta_peso_max": "BLZUSDT",
+  "peso_moneta_p99": 0.5413063216045981,
+  "giorni_oltre_0.90": 0,
+  "giorni_oltre_0.60": 5,
+  "lorda_max": 3.000000000000001,
+  "netta_min": -1.0824674490095276e-15,
+  "netta_max": 7.771561172376096e-16,
+  "monete_comprate_min": 6,
+  "monete_vendute_min": 5,
+  "comprate_mediana": 27.0,
+  "vendute_mediana": 28.0,
+  "ore_dei_giorni_peggiori": {
+   "2021-05-19": {
+    "limite_giorno": -0.8947640642848103,
+    "limite_ora_peggiore": -0.5348925781618277,
+    "senza_ore": 0
+   },
+   "2022-05-11": {
+    "limite_giorno": -0.5641682661304788,
+    "limite_ora_peggiore": -0.398220824723813,
+    "senza_ore": 0
+   },
+   "2021-09-07": {
+    "limite_giorno": -0.5462387230939451,
+    "limite_ora_peggiore": -0.23234191914970095,
+    "senza_ore": 0
+   },
+   "2021-05-20": {
+    "limite_giorno": -0.54603032742112,
+    "limite_ora_peggiore": -0.24080656307875734,
+    "senza_ore": 0
+   }
+  }
+ },
+ "T1_s": {
+  "peggiore_limite_giorno": -0.9515825248985512,
+  "data": "2021-05-19",
+  "p01_limite": -0.3863951333720671,
+  "peso_moneta_max": 0.8847561056692126,
+  "data_peso_max": "2024-10-02",
+  "moneta_peso_max": "TRXUSDT",
+  "peso_moneta_p99": 0.6828266516689883,
+  "giorni_oltre_0.90": 0,
+  "giorni_oltre_0.60": 38,
+  "lorda_max": 3.000000000000001,
+  "netta_min": -6.661338147750939e-16,
+  "netta_max": 8.326672684688674e-16,
+  "monete_comprate_min": 5,
+  "monete_vendute_min": 5,
+  "comprate_mediana": 20.0,
+  "vendute_mediana": 22.0,
+  "ore_dei_giorni_peggiori": {
+   "2021-05-19": {
+    "limite_giorno": -0.9515825248985512,
+    "limite_ora_peggiore": -0.5302561486824257,
+    "senza_ore": 0
+   },
+   "2022-05-11": {
+    "limite_giorno": -0.5602537494108235,
+    "limite_ora_peggiore": -0.39944778539762155,
+    "senza_ore": 0
+   },
+   "2021-09-07": {
+    "limite_giorno": -0.5462387230939451,
+    "limite_ora_peggiore": -0.23234191914970095,
+    "senza_ore": 0
+   },
+   "2021-05-20": {
+    "limite_giorno": -0.54603032742112,
+    "limite_ora_peggiore": -0.24080656307875734,
+    "senza_ore": 0
+   }
+  }
+ },
+ "liquidazione": "margine di mantenimento 1-5% del valore: con lorda 3 la liquidazione arriva fra -85% e -97% del conto"
+}

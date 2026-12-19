@@ -1,0 +1,170 @@
+{
+ "G1": {
+  "giorni": 1456,
+  "volatilita_annua": 0.4331116576477808,
+  "sortino": 3.103001181060084,
+  "discesa_giorni_max": -0.4534339698861791,
+  "durata_discesa_piu_lunga_giorni": 360,
+  "quota_log_5_giorni_migliori": 0.23530072674343613,
+  "composto_senza_5_giorni_migliori": 7.76582682962955,
+  "giorni_migliori": [
+   [
+    "2021-01-15",
+    0.09823533155424746
+   ],
+   [
+    "2021-04-26",
+    0.10535871478314607
+   ],
+   [
+    "2021-04-18",
+    0.1494033528025971
+   ],
+   [
+    "2022-06-07",
+    0.16370199578235134
+   ],
+   [
+    "2021-01-10",
+    0.20112411039812894
+   ]
+  ],
+  "quota_log_3_mesi_migliori": 0.4607313469553864,
+  "mesi_migliori": [
+   [
+    "2024-11",
+    0.3855063380818713
+   ],
+   [
+    "2024-12",
+    0.4639571306088004
+   ],
+   [
+    "2021-04",
+    0.8234584890036956
+   ]
+  ],
+  "composto_senza_3_mesi_migliori": 3.6223295365918666,
+  "giorni_positivi": 0.5281593406593407,
+  "media_giorno_punti": 0.22045148007702672,
+  "costo_medio_giorno_punti": 0.0262009695112556,
+  "climi": {
+   "rialzo": {
+    "mesi": 17,
+    "media_giorno_punti": 0.10195581217910832,
+    "composto": 0.48960134261825816
+   },
+   "laterale": {
+    "mesi": 21,
+    "media_giorno_punti": 0.242306826778391,
+    "composto": 2.9341722055670965
+   },
+   "ribasso": {
+    "mesi": 10,
+    "media_giorno_punti": 0.3754443749831058,
+    "composto": 1.9172271074096483
+   }
+  }
+ },
+ "T1_s": {
+  "giorni": 1456,
+  "volatilita_annua": 0.5238831640639238,
+  "sortino": 3.798532500440747,
+  "discesa_giorni_max": -0.3516596328385275,
+  "durata_discesa_piu_lunga_giorni": 266,
+  "quota_log_5_giorni_migliori": 0.1817987484948857,
+  "composto_senza_5_giorni_migliori": 28.651382185689453,
+  "giorni_migliori": [
+   [
+    "2024-01-03",
+    0.1139488086622793
+   ],
+   [
+    "2024-04-12",
+    0.1158326608655118
+   ],
+   [
+    "2021-01-10",
+    0.14546709914638045
+   ],
+   [
+    "2021-04-18",
+    0.1494033528025971
+   ],
+   [
+    "2022-06-07",
+    0.29765422183615753
+   ]
+  ],
+  "quota_log_3_mesi_migliori": 0.35560803291327964,
+  "mesi_migliori": [
+   [
+    "2021-03",
+    0.5324172052334919
+   ],
+   [
+    "2024-12",
+    0.6365204877153681
+   ],
+   [
+    "2021-04",
+    0.739739542587408
+   ]
+  ],
+  "composto_senza_3_mesi_migliori": 13.432468150877238,
+  "giorni_positivi": 0.5384615384615384,
+  "media_giorno_punti": 0.3217238433404733,
+  "costo_medio_giorno_punti": 0.06634161133326762,
+  "climi": {
+   "rialzo": {
+    "mesi": 17,
+    "media_giorno_punti": 0.19894113620747272,
+    "composto": 1.3367209343674897
+   },
+   "laterale": {
+    "mesi": 21,
+    "media_giorno_punti": 0.3347316612815576,
+    "composto": 5.687831652428362
+   },
+   "ribasso": {
+    "mesi": 10,
+    "media_giorno_punti": 0.502262114030195,
+    "composto": 3.0293141290525094
+   }
+  }
+ },
+ "differenza_settimane": {
+  "somma_punti": 151.61815040009935,
+  "quota_5_settimane_migliori": 0.5904272199259188,
+  "settimane_migliori": [
+   [
+    "2021-09-06",
+    0.11183249717532262
+   ],
+   [
+    "2021-10-25",
+    0.1446199315022757
+   ],
+   [
+    "2024-03-04",
+    0.17737299280148255
+   ],
+   [
+    "2023-08-28",
+    0.1895730112043441
+   ],
+   [
+    "2022-06-06",
+    0.27179639762697994
+   ]
+  ],
+  "settimane_T1s_meglio": 0.5528846153846154,
+  "per_anno_punti": {
+   "2021": 36.47686621855475,
+   "2022": 29.741205382264326,
+   "2023": 44.698803022432024,
+   "2024": 40.70127577684824
+  }
+ },
+ "definizione_climi": "mese solare di Bitcoin (rendimento apertura-apertura composto) oltre +10% rialzo, sotto -10% ribasso, altrimenti laterale"
+}

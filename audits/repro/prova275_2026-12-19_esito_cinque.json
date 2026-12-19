@@ -1,0 +1,27 @@
+{
+ "file_letti": 1953,
+ "copertura_della_differenza_dei_pesi": 0.7922850377616865,
+ "differenza_prezzo_00_00_a_00_05": {
+  "media_giorno_punti": 0.010411301922523078,
+  "t": 2.4183909250422717,
+  "media_2022_2024": 0.011464323809042394
+ },
+ "differenza_prezzo_00_05_a_01_00": {
+  "media_giorno_punti": 0.028431789079470148,
+  "t": 2.6241715093738693,
+  "media_2022_2024": 0.031096351164592438
+ },
+ "differenza_prezzo_giorno_intero_stesse_coppie": {
+  "media_giorno_punti": 0.06591415088075499,
+  "t": 1.6264973110142618,
+  "media_2022_2024": 0.08611491150320803
+ },
+ "quota_del_giorno_nei_primi_5_minuti": 0.15795245457015933,
+ "quota_del_giorno_nella_prima_ora": 0.5892982080928889,
+ "G1_prezzo_00_00_a_00_05_coppie_coperte": {
+  "media_giorno_punti": -0.016377054304960476,
+  "t": -2.428207624532995,
+  "media_2022_2024": -0.013252099753575367
+ },
+ "nota": "solo il prezzo (pesi della differenza per il rendimento), senza spese e senza composizione; coppie giorno-moneta con le tre aperture"
+}

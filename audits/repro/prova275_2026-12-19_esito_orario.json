@@ -1,0 +1,94 @@
+{
+ "G1": {
+  "ora_0": {
+   "composto_senza_stop": 13.764409169876071,
+   "sharpe": 1.769707759345825,
+   "media_giorno_punti": 0.2104834528812425,
+   "sharpe_2022_2024": 1.383876277705425
+  },
+  "ora_1": {
+   "composto_senza_stop": 12.941936275464887,
+   "sharpe": 1.7408197971263093,
+   "media_giorno_punti": 0.20656147197555866,
+   "sharpe_2022_2024": 1.44040583401898
+  },
+  "ora_4": {
+   "composto_senza_stop": 12.106996756904145,
+   "sharpe": 1.7241234352734236,
+   "media_giorno_punti": 0.20159333747222155,
+   "sharpe_2022_2024": 1.4771539935444662
+  }
+ },
+ "T1_s": {
+  "ora_0": {
+   "composto_senza_stop": 35.157296619985736,
+   "sharpe": 1.9745531381909744,
+   "media_giorno_punti": 0.28359521386582714,
+   "sharpe_2022_2024": 1.627555346997102
+  },
+  "ora_1": {
+   "composto_senza_stop": 20.68800388053097,
+   "sharpe": 1.717321796527705,
+   "media_giorno_punti": 0.2496951281518932,
+   "sharpe_2022_2024": 1.3709140176573882
+  },
+  "ora_4": {
+   "composto_senza_stop": 18.058864765744435,
+   "sharpe": 1.6524835979449681,
+   "media_giorno_punti": 0.2410595540472456,
+   "sharpe_2022_2024": 1.350882178779165
+  }
+ },
+ "T1_m": {
+  "ora_0": {
+   "composto_senza_stop": 18.83291470291048,
+   "sharpe": 1.921674496418411,
+   "media_giorno_punti": 0.2313816355296473,
+   "sharpe_2022_2024": 1.5455654094936373
+  },
+  "ora_1": {
+   "composto_senza_stop": 15.402712774661957,
+   "sharpe": 1.8198450569645106,
+   "media_giorno_punti": 0.2183208095676072,
+   "sharpe_2022_2024": 1.5048257345623886
+  },
+  "ora_4": {
+   "composto_senza_stop": 13.35140812850105,
+   "sharpe": 1.754272323808571,
+   "media_giorno_punti": 0.20871326834039886,
+   "sharpe_2022_2024": 1.485393886519001
+  }
+ },
+ "differenza_T1_s_ora_0": {
+  "media_giorno_punti": 0.07311176098458469,
+  "t_giorni": 1.772134855909811,
+  "media_2022_2024": 0.07369511714041581
+ },
+ "differenza_T1_m_ora_0": {
+  "media_giorno_punti": 0.02089818264840481,
+  "t_giorni": 1.829113523464762,
+  "media_2022_2024": 0.021060834197261024
+ },
+ "differenza_T1_s_ora_1": {
+  "media_giorno_punti": 0.04313365617633458,
+  "t_giorni": 0.9923839870028252,
+  "media_2022_2024": 0.0356037911269113
+ },
+ "differenza_T1_m_ora_1": {
+  "media_giorno_punti": 0.011759337592048497,
+  "t_giorni": 0.9930772687505538,
+  "media_2022_2024": 0.01034085605781025
+ },
+ "differenza_T1_s_ora_4": {
+  "media_giorno_punti": 0.03946621657502406,
+  "t_giorni": 0.9085410348187821,
+  "media_2022_2024": 0.03071304680497701
+ },
+ "differenza_T1_m_ora_4": {
+  "media_giorno_punti": 0.007119930868177379,
+  "t_giorni": 0.6104917826583499,
+  "media_2022_2024": 0.004995021153228235
+ },
+ "monete_senza_ore": 16,
+ "monete_usate": 257
+}

@@ -1,0 +1,337 @@
+{
+ "base": {
+  "diff_max_contro_257": 2.220446049250313e-16,
+  "finale": 17.095966626452935,
+  "stop": [
+   [
+    "2024-01-16",
+    3
+   ]
+  ]
+ },
+ "T1_e": {
+  "diff_max_file": 2.220446049250313e-16,
+  "comp_mio": 13.450131838509902,
+  "comp_registro": 13.450131838509902,
+  "c22_mio": 3.090173270125957,
+  "c22_registro": 3.090173270125957,
+  "perdite_mie": -7.585782690429845,
+  "perdite_registro": -7.585782690429845,
+  "sharpe22_mio": 1.327032562061304,
+  "sharpe22_registro": 1.327032562061304,
+  "comp21_mio": 2.5328899007901713,
+  "criteri": {
+   "p1": true,
+   "p2": false,
+   "p3": false,
+   "p4": true
+  },
+  "stat_ore": {
+   "monete_giorno_senza_candele": 498,
+   "su": 59188,
+   "ordini": [
+    62541,
+    60885,
+    552
+   ]
+  }
+ },
+ "T1_s": {
+  "diff_max_file": 2.220446049250313e-16,
+  "comp_mio": 61.96849428362048,
+  "comp_registro": 61.96849428362048,
+  "c22_mio": 9.53535603526924,
+  "c22_registro": 9.53535603526924,
+  "perdite_mie": -8.092873650631184,
+  "perdite_registro": -8.092873650631184,
+  "sharpe22_mio": 1.905027563967674,
+  "sharpe22_registro": 1.905027563967674,
+  "comp21_mio": 4.97687387809398,
+  "criteri": {
+   "p1": true,
+   "p2": true,
+   "p3": false,
+   "p4": true
+  },
+  "stat_ore": {
+   "monete_giorno_senza_candele": 458,
+   "su": 56442,
+   "ordini": [
+    64996,
+    63209,
+    565
+   ]
+  }
+ },
+ "T1_m": {
+  "diff_max_file": 2.220446049250313e-16,
+  "comp_mio": 23.986666511997903,
+  "comp_registro": 23.986666511997903,
+  "c22_mio": 4.179120749761766,
+  "c22_registro": 4.179120749761766,
+  "perdite_mie": -6.523484797302071,
+  "perdite_registro": -6.523484797302071,
+  "sharpe22_mio": 1.6682348719825904,
+  "sharpe22_registro": 1.6682348719825904,
+  "comp21_mio": 3.8244997016428446,
+  "criteri": {
+   "p1": true,
+   "p2": true,
+   "p3": false,
+   "p4": true
+  },
+  "stat_ore": {
+   "monete_giorno_senza_candele": 620,
+   "su": 75370,
+   "ordini": [
+    79693,
+    77537,
+    691
+   ]
+  }
+ },
+ "T2_e": {
+  "diff_max_file": 2.220446049250313e-16,
+  "comp_mio": 15.281448683954626,
+  "comp_registro": 15.281448683954626,
+  "c22_mio": 3.6430542661199246,
+  "c22_registro": 3.6430542661199246,
+  "perdite_mie": -7.11548164265753,
+  "perdite_registro": -7.11548164265753,
+  "sharpe22_mio": 1.487471333064611,
+  "sharpe22_registro": 1.487471333064611,
+  "comp21_mio": 2.506624680818257,
+  "criteri": {
+   "p1": true,
+   "p2": true,
+   "p3": false,
+   "p4": true
+  },
+  "stat_ore": {
+   "monete_giorno_senza_candele": 501,
+   "su": 62103,
+   "ordini": [
+    65602,
+    63904,
+    558
+   ]
+  }
+ },
+ "T2_s": {
+  "diff_max_file": 2.220446049250313e-16,
+  "comp_mio": 61.64490808305223,
+  "comp_registro": 61.64490808305223,
+  "c22_mio": 12.072170682586693,
+  "c22_registro": 12.072170682586693,
+  "perdite_mie": -8.138295080359537,
+  "perdite_registro": -8.138295080359537,
+  "sharpe22_mio": 1.4140770476150175,
+  "sharpe22_registro": 1.4140770476150175,
+  "comp21_mio": 3.7922345572262826,
+  "criteri": {
+   "p1": true,
+   "p2": false,
+   "p3": false,
+   "p4": true
+  },
+  "stat_ore": {
+   "monete_giorno_senza_candele": 468,
+   "su": 56583,
+   "ordini": [
+    67035,
+    65131,
+    582
+   ]
+  }
+ },
+ "T2_m": {
+  "diff_max_file": 2.220446049250313e-16,
+  "comp_mio": 24.211024066669115,
+  "comp_registro": 24.211024066669115,
+  "c22_mio": 4.189665537470468,
+  "c22_registro": 4.189665537470468,
+  "perdite_mie": -6.575535769183777,
+  "perdite_registro": -6.575535769183777,
+  "sharpe22_mio": 1.6013219122066724,
+  "sharpe22_registro": 1.6013219122066724,
+  "comp21_mio": 3.8579284897341193,
+  "criteri": {
+   "p1": true,
+   "p2": true,
+   "p3": false,
+   "p4": true
+  },
+  "stat_ore": {
+   "monete_giorno_senza_candele": 620,
+   "su": 75370,
+   "ordini": [
+    79693,
+    77486,
+    691
+   ]
+  }
+ },
+ "T3_e": {
+  "diff_max_file": 2.220446049250313e-16,
+  "comp_mio": 17.37995068189172,
+  "comp_registro": 17.37995068189172,
+  "c22_mio": 3.525916360605615,
+  "c22_registro": 3.525916360605615,
+  "perdite_mie": -8.115345098654384,
+  "perdite_registro": -8.115345098654384,
+  "sharpe22_mio": 1.2701675482242418,
+  "sharpe22_registro": 1.2701675482242418,
+  "comp21_mio": 3.061045149193232,
+  "criteri": {
+   "p1": true,
+   "p2": false,
+   "p3": false,
+   "p4": true
+  },
+  "stat_ore": {
+   "monete_giorno_senza_candele": 398,
+   "su": 56234,
+   "ordini": [
+    59444,
+    57911,
+    455
+   ]
+  }
+ },
+ "T3_s": {
+  "diff_max_file": 2.220446049250313e-16,
+  "comp_mio": 23.749559528586193,
+  "comp_registro": 23.749559528586193,
+  "c22_mio": 3.262744491687261,
+  "c22_registro": 3.262744491687261,
+  "perdite_mie": -9.325667169487616,
+  "perdite_registro": -9.325667169487616,
+  "sharpe22_mio": 1.2205495444756882,
+  "sharpe22_registro": 1.2205495444756882,
+  "comp21_mio": 4.8060152507029406,
+  "criteri": {
+   "p1": true,
+   "p2": false,
+   "p3": false,
+   "p4": false
+  },
+  "stat_ore": {
+   "monete_giorno_senza_candele": 453,
+   "su": 56582,
+   "ordini": [
+    63297,
+    61598,
+    542
+   ]
+  }
+ },
+ "T3_m": {
+  "diff_max_file": 2.220446049250313e-16,
+  "comp_mio": 18.03017397629558,
+  "comp_registro": 18.03017397629558,
+  "c22_mio": 2.8555190042416885,
+  "c22_registro": 2.8555190042416885,
+  "perdite_mie": -6.815478994971535,
+  "perdite_registro": -6.815478994971535,
+  "sharpe22_mio": 1.406790726741812,
+  "sharpe22_registro": 1.406790726741812,
+  "comp21_mio": 3.9358267863183505,
+  "criteri": {
+   "p1": false,
+   "p2": false,
+   "p3": false,
+   "p4": true
+  },
+  "stat_ore": {
+   "monete_giorno_senza_candele": 620,
+   "su": 75370,
+   "ordini": [
+    79693,
+    77575,
+    691
+   ]
+  }
+ },
+ "T4_e": {
+  "diff_max_file": 2.220446049250313e-16,
+  "comp_mio": 16.209097458044706,
+  "comp_registro": 16.209097458044706,
+  "c22_mio": 3.788730249012011,
+  "c22_registro": 3.788730249012011,
+  "perdite_mie": -6.693972993067598,
+  "perdite_registro": -6.693972993067598,
+  "sharpe22_mio": 1.5734294054028517,
+  "sharpe22_registro": 1.5734294054028517,
+  "comp21_mio": 2.5936660791438833,
+  "criteri": {
+   "p1": true,
+   "p2": true,
+   "p3": false,
+   "p4": true
+  },
+  "stat_ore": {
+   "monete_giorno_senza_candele": 573,
+   "su": 69516,
+   "ordini": [
+    73515,
+    71528,
+    641
+   ]
+  }
+ },
+ "T4_s": {
+  "diff_max_file": 2.220446049250313e-16,
+  "comp_mio": 0.08717288008116619,
+  "comp_registro": 0.08717288008116619,
+  "c22_mio": -0.6192178920179745,
+  "c22_registro": -0.6192178920179745,
+  "perdite_mie": -9.456766664240474,
+  "perdite_registro": -9.456766664240474,
+  "sharpe22_mio": -0.47564068229651735,
+  "sharpe22_registro": -0.47564068229651735,
+  "comp21_mio": 1.8551049466128942,
+  "criteri": {
+   "p1": false,
+   "p2": false,
+   "p3": false,
+   "p4": false
+  },
+  "stat_ore": {
+   "monete_giorno_senza_candele": 470,
+   "su": 56360,
+   "ordini": [
+    72919,
+    71009,
+    623
+   ]
+  }
+ },
+ "T4_m": {
+  "diff_max_file": 2.220446049250313e-16,
+  "comp_mio": 8.926676584605035,
+  "comp_registro": 8.926676584605035,
+  "c22_mio": 1.4557405377176704,
+  "c22_registro": 1.4557405377176704,
+  "perdite_mie": -6.88070581008939,
+  "perdite_registro": -6.88070581008939,
+  "sharpe22_mio": 0.9997785823114006,
+  "sharpe22_registro": 0.9997785823114006,
+  "comp21_mio": 3.0422334656863805,
+  "criteri": {
+   "p1": false,
+   "p2": false,
+   "p3": false,
+   "p4": true
+  },
+  "stat_ore": {
+   "monete_giorno_senza_candele": 620,
+   "su": 75370,
+   "ordini": [
+    79693,
+    77567,
+    691
+   ]
+  }
+ },
+ "scelta_rifatta": "T1_s"
+}

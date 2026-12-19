@@ -1,0 +1,37 @@
+{
+ "G1": {
+  "prezzo_comprati_annuo_punti": 111.02236399530719,
+  "prezzo_venduti_annuo_punti": -54.457740367247425,
+  "funding_pagato_comprati_annuo_punti": -2.509047425985768,
+  "funding_pagato_venduti_annuo_punti": -32.395542950577585,
+  "spese_mercato_annue_punti": 14.6427537029696,
+  "giro_medio_giorno": 0.5765492509235124
+ },
+ "T1_s": {
+  "prezzo_comprati_annuo_punti": 150.5611981685213,
+  "prezzo_venduti_annuo_punti": -48.319890822120776,
+  "funding_pagato_comprati_annuo_punti": -6.737498922997462,
+  "funding_pagato_venduti_annuo_punti": -32.59595827215089,
+  "spese_mercato_annue_punti": 38.062511480521934,
+  "giro_medio_giorno": 1.4970218267757756
+ },
+ "giorni_con_filtro_attivo": 1192,
+ "differenza_media_giorno_punti_filtro_attivo": 0.1252955588006193,
+ "differenza_media_giorno_punti_filtro_spento": -0.007196004464999973,
+ "ricampionamento_2021_2024": {
+  "media_punti": 0.728933415385093,
+  "quota_media_non_positiva": 0.00125,
+  "intervallo_90_punti": [
+   0.3291602442058391,
+   1.1684822062260116
+  ]
+ },
+ "ricampionamento_2022_2024": {
+  "media_punti": 0.7380851550099012,
+  "quota_media_non_positiva": 0.00775,
+  "intervallo_90_punti": [
+   0.19252961405586694,
+   1.2476073349884822
+  ]
+ }
+}
