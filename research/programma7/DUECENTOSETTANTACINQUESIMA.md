@@ -56,3 +56,17 @@ serie dei giorni (`giorni_<tendenza>_<modo>.csv.gz`, colonne `rendimento` e `cap
 
 ## Conto delle prove
 12 varianti, una famiglia: «la tendenza del prezzo come filtro delle scelte del funding», accanto alla prova 45 (F5).
+
+## Chiuso prima del calcolo (verifica di strategy-researcher, 19 dicembre 2026; letture della sessione principale)
+Si accettano **tutte le 14 proposte** di `verifica_duecentosettantacinquesima.md`, così come sono scritte lì (quel file fa parte delle
+regole). Le principali:
+1. Nei modi **s** e **m** lo stato della banda è quello di G1 puro (`pesi_banda` della 257): il filtro tocca solo i pesi del giorno. Nel
+   modo **e** lo stato porta il filtro, come nella 45 (chi non entra non è nello stato).
+2. Regola dei 5: in **e** si conta lo stato del lato dopo le entrate filtrate (sotto 5, quel giorno le entrate di quel lato non si
+   filtrano); in **s** le monete che restano; in **m** le monete d'accordo con la tendenza. I due lati sono indipendenti.
+3. In **m**: coefficiente 1 per le d'accordo e 0,5 per le contro, per l'inverso della volatilità, poi somma 1 per lato.
+4. Tendenza non calcolabile (un valore mancante nella finestra) o segno 0: vale «d'accordo». È una scelta voluta, diversa dalla 45.
+5. Base: `regola=None, stop=True, restart="giusto"`, 1.456 giorni, capitale finale entro lo 0,1% di `base_G1` (×17,096).
+6. Misure con `metriche` della 257; il 2022-2024 dalla stessa corsa continua del 2021-2024; perdite = somma dei rendimenti negativi dei
+   giorni; parità del 2021 entro 0,1 punti percentuali, poi chi toglie meno monete, poi l'ordine T1-T4 ed e, s, m.
+7. Esame: `asticella.esame` con le 12 serie settimanali (lunedì-lunedì) e la sola variante scelta come candidata.
