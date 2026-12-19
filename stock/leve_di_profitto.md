@@ -251,3 +251,24 @@ dopo aver visto il 2016-2024; tutte hanno perso più dello SPY nell'aprile 2025.
 
 * **17 dicembre 2026, prova 87 (i cambi del dividendo: lungo il quinto più alto, lungo e corto sui tagli, aumenti forti, tagli da soli, tutti coperti con lo SPY; 2017-07 / 2024-12 oltre i contanti, sconto N = 7)**: nessuna delle 4 varianti giudicate è promettente; tutte hanno Sharpe oltre i contanti negativo (-0,12 la migliore, la 1) e probabilità di battere lo SPY 0,00-0,01.
   Lezione: l'aumento del dividendo non dà guadagno oltre lo SPY nel 2017-2024 (lungo contro SPY +0,0% l'anno lordo; il quinto più alto di d ha d medio +76% su 44 titoli a trimestre) e la copertura con costi e prestito lo porta a -1,4% l'anno; il lato dei tagli ha segno contrario a quello dello studio (chi vende allo scoperto i titoli che tagliano perde l'1,4% l'anno contro lo SPY; la 4 perde -19,2% nel 2020, -15,2% nel 2021 e -15,9% nel 2022). Il controllo a caso (titoli con dividendo a caso, coperti) ha mediana -0,36 di Sharpe: la copertura con lo SPY di titoli che pagano dividendi costa da sola, perché lo SPY ha reso di più. Il dato di Alpaca ha solo l'ex_date (nessuna data di annuncio): serve il tasso aggiustato per i frazionamenti (241 casi su 16.345 cambiano di oltre 2 punti) e un simbolo riusato resta un limite. Vicine: 15, 23 (`ricerca/prova_087/RISULTATI.md`).
+
+## 19 dicembre 2026: idee del giro dello scout (prove 108-110 con regole; le altre in coda)
+Stime nostre, non misure. Cercate nel registro per autore, titolo e nome prima di scriverle.
+
+| Prova | Idea (fonte) | Perché | Guadagno atteso (stima) |
+|---|---|---|---|
+| 109 | Raggruppamenti di azioni venduti allo scoperto, coperti con SPY (Desai e Jain 1997 JB; Kim, Klein, Rosenfeld 2008 JBF) | la prova 20 ignora gli inversi; molti eventi, neutra alla borsa; limite: prestito caro e dati dei titoli ritirati | circa 1,0 (10-20% lordo, probabilità 0,08) |
+| 108 | Rotazione con la leva vera: SSO o SPXL sopra la media a 200 giorni di SPY, contanti o IEF sotto (Gayed e Bilello 2016; Bogleheads; video «Can You Time Leveraged ETFs?») | fuori nelle discese lunghe; nuova rispetto alla 28 (senza leva) e alla 60 (leva dalla volatilità); «ogni anno positivo» dura | circa 0,8 (12-20% oltre i contanti, probabilità 0,05) |
+| 110 | Debito di margine dei clienti (FINRA, mensile dal 1997, mai usato) per stare in contanti nel ritiro della leva (Hardouvelis e Peristiani 1992; Jylhä 2011) | dato nuovo, 28 anni; ma segue il prezzo: si confronta con la tendenza a 10 mesi | circa 0,1 (probabilità 0,05) |
+
+**In coda senza regole (motivo)**
+* **Notte dell'oro e dei titoli di Stato** (GLD, TLT, IEF comprati alla chiusura e venduti all'apertura; Blose e Gondhalekar 2014 *Applied Economics Letters*; Blose, Gondhalekar e Kort 2018 *Journal of Economics and Finance*; Boyarchenko, Larsen e Whelan, «The Overnight Drift», CEPR DP14462): un blog di prove (Quantified Strategies) dà circa 0,04% a notte sull'oro, meno dei costi di due ordini (0,04-0,10%) e l'effetto si è indebolito; resta vicina della 1 e della 84, si riapre solo se il proprietario conferma ordini d'asta senza commissione.
+* **Cambio in coppia** (Quantpedia, «Paired Switching»: si tiene la perdente fra due fondi con correlazione negativa, per esempio SPY e TLT): vicina alla 28 (G) e alla 61; non misurata, bassa priorità (probabilità 0,04).
+* **Momento fra fondi con copertura a correlazione** (Pauchlyová e Vojtko 2025, QuantConnect research 21050): vicina alla 73 e alla 28 (venti fondi già provati, nessuna passa).
+* **Annunci macro** (Savor e Wilson 2013 *JFQA*, 2014 *JFE*: premio nei giorni di CPI, PPI, occupazione): le date vengono dal calendario del BLS, che risponde 403 da questa macchina, e da FRED (403 dal 19/12); servono le date a mano. Dato gratuito ma bloccato.
+* **Entrata nel Russell 2000 alla ricostruzione di giugno** (Chang, Hong e Liskovich 2015 *RFS*): l'elenco ufficiale è a pagamento (FTSE Russell, costo da chiedere); la stima per valore di borsa ha troppo errore al confine.
+* **Perdenti dell'anno comprati a gennaio** (Reinganum 1983; Grinblatt e Moskowitz 2004 *JFE*): un solo evento l'anno, 9 osservazioni nel 2016-2024, il t da 3 non è raggiungibile (come la 63).
+* **Meteo di New York** (Hirshleifer e Shumway 2003 *JF*; Novy-Marx 2014 lo mostra spurio): probabilità 0,02, dato NOAA da verificare.
+* **Offerte di azioni nuove** (moduli 424B5 e S-3, Loughran e Ritter 1995): la parte del prezzo si perde prima di poter vendere; i simboli delle società uscite non si ricavano dai documenti (lezione delle prove 70 e 77): prima misurare la copertura.
+* **SPAC sotto il valore del fondo fiduciario**: nessun elenco affidabile e i titoli liquidati mancano (sopravvivenza); a pagamento.
+* **NAAIM** (esposizione dei gestori, settimanale dal 2006): la pagina risponde ma il file non è stato trovato; **AAII** risponde 403; **CNN Fear & Greed** risponde 418. Da riprovare più avanti.
