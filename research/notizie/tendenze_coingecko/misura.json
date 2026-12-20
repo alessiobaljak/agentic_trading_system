@@ -1,14 +1,14 @@
 {
  "regole": "research/programma7/DUECENTOCINQUANTACINQUESIMA.md",
  "seme": 0,
- "generato": "2026-12-19T04:25:32+00:00",
+ "generato": "2026-12-20T04:26:02+00:00",
  "fonte_ora_commit": "storia vera del repository (gh api)",
  "giudizio": "IN CORSO (0 casi con le 72 ore complete: il giudizio comincia da 30)",
- "eventi_validi_dal_18_dicembre": 13,
- "scartati_dalla_lettura": 5,
- "ammessi": 1,
- "scartati_volume_o_non_attivi": 0,
- "in_attesa_dei_file_del_volume": 7,
+ "eventi_validi_dal_18_dicembre": 24,
+ "scartati_dalla_lettura": 7,
+ "ammessi": 4,
+ "scartati_volume_o_non_attivi": 2,
+ "in_attesa_dei_file_del_volume": 11,
  "in_attesa_commit": 0,
  "soglie_t": {
   "30": 2.76,
@@ -326,7 +326,7 @@
     "72": null,
     "168": null
    },
-   "rend_24h_prima": null,
+   "rend_24h_prima": 0.13914884149148388,
    "articoli": true
   },
   {
@@ -340,8 +340,8 @@
    "ora_vera": "2026-12-18T04:23:14+00:00",
    "simbolo": "AXLUSDT",
    "motivo": "abbinata",
-   "volume_24h": null,
-   "nota_volume": "file delle candele del 2026-12-18 non disponibile (perpetuo non attivo o file non ancora uscito)"
+   "volume_24h": 1466584.9601959998,
+   "nota_volume": "ok"
   },
   {
    "posizione": 10,
@@ -354,8 +354,8 @@
    "ora_vera": "2026-12-18T06:18:02+00:00",
    "simbolo": "AKTUSDT",
    "motivo": "abbinata",
-   "volume_24h": null,
-   "nota_volume": "file delle candele del 2026-12-18 non disponibile (perpetuo non attivo o file non ancora uscito)"
+   "volume_24h": 2808235.9266600003,
+   "nota_volume": "ok"
   },
   {
    "posizione": 2,
@@ -368,8 +368,16 @@
    "ora_vera": "2026-12-18T08:25:16+00:00",
    "simbolo": "EGLDUSDT",
    "motivo": "abbinata",
-   "volume_24h": null,
-   "nota_volume": "file delle candele del 2026-12-18 non disponibile (perpetuo non attivo o file non ancora uscito)"
+   "volume_24h": 166756378.15309998,
+   "nota_volume": "ok",
+   "ingresso": "2026-12-18T10:00:00+00:00",
+   "misure": {
+    "24": null,
+    "72": null,
+    "168": null
+   },
+   "rend_24h_prima": 0.09859813084112146,
+   "articoli": false
   },
   {
    "posizione": 14,
@@ -382,8 +390,16 @@
    "ora_vera": "2026-12-18T12:23:51+00:00",
    "simbolo": "FILUSDT",
    "motivo": "abbinata",
-   "volume_24h": null,
-   "nota_volume": "file delle candele del 2026-12-18 non disponibile (perpetuo non attivo o file non ancora uscito)"
+   "volume_24h": 128509991.19129,
+   "nota_volume": "ok",
+   "ingresso": "2026-12-18T14:00:00+00:00",
+   "misure": {
+    "24": null,
+    "72": null,
+    "168": null
+   },
+   "rend_24h_prima": 0.010164332441273016,
+   "articoli": false
   },
   {
    "posizione": 2,
@@ -396,8 +412,16 @@
    "ora_vera": "2026-12-18T20:23:12+00:00",
    "simbolo": "GALAUSDT",
    "motivo": "abbinata",
-   "volume_24h": null,
-   "nota_volume": "file delle candele del 2026-12-18 non disponibile (perpetuo non attivo o file non ancora uscito)"
+   "volume_24h": 36787234.533797,
+   "nota_volume": "ok",
+   "ingresso": "2026-12-18T22:00:00+00:00",
+   "misure": {
+    "24": null,
+    "72": null,
+    "168": null
+   },
+   "rend_24h_prima": -0.11602542537934468,
+   "articoli": true
   },
   {
    "posizione": 10,
@@ -411,7 +435,7 @@
    "simbolo": "BLESSUSDT",
    "motivo": "abbinata",
    "volume_24h": null,
-   "nota_volume": "file delle candele del 2026-12-18 non disponibile (perpetuo non attivo o file non ancora uscito)"
+   "nota_volume": "file delle candele del 2026-12-19 non disponibile (perpetuo non attivo o file non ancora uscito)"
   },
   {
    "posizione": 14,
@@ -425,15 +449,153 @@
    "simbolo": "PHAUSDT",
    "motivo": "abbinata",
    "volume_24h": null,
-   "nota_volume": "file delle candele del 2026-12-18 non disponibile (perpetuo non attivo o file non ancora uscito)"
+   "nota_volume": "file delle candele del 2026-12-19 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 15,
+   "id": "terra-luna",
+   "sigla": "LUNC",
+   "nome": "Terra Luna Classic",
+   "rango": 141,
+   "ora_scritta": "2026-12-19T06:14:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2026-12-19T06:17:07+00:00",
+   "simbolo": "1000LUNCUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-19 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 13,
+   "id": "shiba-inu",
+   "sigla": "SHIB",
+   "nome": "Shiba Inu",
+   "rango": 42,
+   "ora_scritta": "2026-12-19T08:20:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2026-12-19T08:22:44+00:00",
+   "simbolo": "1000SHIBUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-19 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 12,
+   "id": "momentum-3",
+   "sigla": "MMT",
+   "nome": "Momentum",
+   "rango": 445,
+   "ora_scritta": "2026-12-19T12:21:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2026-12-19T12:24:37+00:00",
+   "simbolo": "MMTUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-19 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 13,
+   "id": "raydium",
+   "sigla": "RAY",
+   "nome": "Raydium",
+   "rango": 114,
+   "ora_scritta": "2026-12-19T16:20:00+00:00",
+   "prima_apparizione": true,
+   "ora_vera": "2026-12-19T16:23:04+00:00",
+   "simbolo": "RAYUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-19 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 14,
+   "id": "morpho",
+   "sigla": "MORPHO",
+   "nome": "Morpho",
+   "rango": 58,
+   "ora_scritta": "2026-12-19T16:20:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2026-12-19T16:23:04+00:00",
+   "simbolo": "MORPHOUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-19 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 9,
+   "id": "useless-3",
+   "sigla": "USELESS",
+   "nome": "Useless Coin",
+   "rango": 210,
+   "ora_scritta": "2026-12-20T00:20:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2026-12-20T00:22:55+00:00",
+   "simbolo": "USELESSUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-19 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 12,
+   "id": "jelly-my-jelly",
+   "sigla": "JELLYJELLY",
+   "nome": "Jelly-My-Jelly",
+   "rango": 607,
+   "ora_scritta": "2026-12-20T00:20:00+00:00",
+   "prima_apparizione": true,
+   "ora_vera": "2026-12-20T00:22:55+00:00",
+   "simbolo": "JELLYJELLYUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-19 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 8,
+   "id": "cosmos",
+   "sigla": "ATOM",
+   "nome": "Cosmos Hub",
+   "rango": 91,
+   "ora_scritta": "2026-12-20T04:21:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2026-12-20T04:23:58+00:00",
+   "simbolo": "ATOMUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-19 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 11,
+   "id": "vechain",
+   "sigla": "VET",
+   "nome": "VeChain",
+   "rango": 101,
+   "ora_scritta": "2026-12-20T04:21:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2026-12-20T04:23:58+00:00",
+   "simbolo": "VETUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-19 non disponibile (perpetuo non attivo o file non ancora uscito)"
   }
  ],
  "impronte_file_usati": {
   "EIGENUSDT-1h-2026-12-17.zip": "a2cc88e3b2b773eca6930ed59a1fe7224aa6accdd9cd01a2bad5ee4ea43984fc",
   "AXLUSDT-1h-2026-12-17.zip": "3b39760e54be4824cf28ad93c8ae1c25170e09c55f96f415d09879af76a3e3fb",
+  "AXLUSDT-1h-2026-12-18.zip": "1bc3fe427f35ed540994b6373e5f1847a5eb29193c92df857a620359663acd1b",
   "AKTUSDT-1h-2026-12-17.zip": "653fcd6b59264c1d10085c81e96dfc16def8c94a38c584fa70c6b884eb9a5190",
+  "AKTUSDT-1h-2026-12-18.zip": "c5499e1755e666f5d1704cde8df01804cf73f2f98e80677e3f1cc95d2beec377",
   "EGLDUSDT-1h-2026-12-17.zip": "d13c97fe3b56b0cbcd73250d16d3ac5f2dfc5c6e098836aa0c35b4404e67d2fb",
+  "EGLDUSDT-1h-2026-12-18.zip": "b96b9bbb4eb542e815e44b3f7668455dd0d25a26d0decb8c8c16c8e17cbccb57",
   "FILUSDT-1h-2026-12-17.zip": "8c2a76f52a6edbb94181c7991ada2bf2bbebd35bcec3e8de7c0cc2f358d07113",
-  "GALAUSDT-1h-2026-12-17.zip": "b244bb87450aed6622c48ce68f72f201ff3caca2d217de835f089868bb4722d9"
+  "FILUSDT-1h-2026-12-18.zip": "bfa6c1347189c826ebf993d1647b8142d5a329b94db4ef3480717987481a1b71",
+  "GALAUSDT-1h-2026-12-17.zip": "b244bb87450aed6622c48ce68f72f201ff3caca2d217de835f089868bb4722d9",
+  "GALAUSDT-1h-2026-12-18.zip": "d9d643e76ff9341b3dd88904192fc814d5046f56e87ada34eecd9070f9e73206",
+  "BLESSUSDT-1h-2026-12-18.zip": "5de613852f4af292d4f057af82b0d6f3711ae9c47e99ee72b4fe4777692c9504",
+  "PHAUSDT-1h-2026-12-18.zip": "c212f63a87df80044b4a5b3625cc239114bc07ef94010a434ad8f1ae25eed78f",
+  "1000LUNCUSDT-1h-2026-12-18.zip": "a678a4a797d855b84dd02ad13a7d79a4f525f074b82d713481dd5fac59055785",
+  "1000SHIBUSDT-1h-2026-12-18.zip": "6645ca8d698b6266a67fe5859335495a0623074a5d4a266592d238dfd326dd8b",
+  "MMTUSDT-1h-2026-12-18.zip": "ee0dc1655bff0947136e9395b2f6cc5833574bbfee64d3bf5513d2d18de0e4f3",
+  "RAYUSDT-1h-2026-12-18.zip": "4234d38075eb10c401a11fa4e08b7c38014ba92111f08c74c4340d460a791a5a",
+  "MORPHOUSDT-1h-2026-12-18.zip": "be32d1d15ab086ebee4254bfb7cda981823615e21a5956e58973accb97f5ab99"
  }
 }
