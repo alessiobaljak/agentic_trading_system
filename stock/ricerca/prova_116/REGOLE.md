@@ -21,7 +21,7 @@ Posizione: il 100% del capitale in SPY (o la quota scritta) nei giorni «verdi»
 1. **DIX**: SPY se D50, contanti altrimenti.
 2. **GEX**: SPY se non G20, contanti altrimenti.
 3. **Due luci**: SPY sempre, tranne quando G20 e non D50 insieme (contanti).
-4. **Lungo-corto**: come la 3; in più SPY corto al 100% quando G20 e D20 insieme (luci rosse piene); mai contanti negli altri giorni (lungo).
+4. **Lungo-corto**: come la 3; in più SPY corto al 100% quando G20 e D20 insieme (luci rosse piene); mai contanti negli altri giorni (lungo). **Chiarimento del 20 dicembre, prima di ogni calcolo (domanda della verifica in `AMBIGUITA.md`)**: tre casi, nell'ordine: (G20 e D20) = SPY corto al 100%; (G20, non D50, non D20) = contanti, come nella 3; tutti gli altri giorni = SPY lungo al 100%.
 5. **Quota dosata**: SPY al 125% se non G20 e D50; al 50% se G20; al 100% altrimenti; prestito 3% sulla parte oltre il 100%.
 6. **Voto delle tre luci**: quota SPY = (D50 + non G20 + dD) diviso 3 (0, 1/3, 2/3, 1).
 7. **Controllo a caso**: stessa frazione di giorni «fuori» della V3, scelti a caso in blocchi della stessa lunghezza media (200 estrazioni, seme 116); la V3 deve stare sopra il 95° percentile.
