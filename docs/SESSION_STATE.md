@@ -17,8 +17,7 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
 * **Prova 278 sul periodo chiuso** (sua decisione): F5 con la tendenza +3.414% contro +243% di F5 (circa +2.440% con lo stop al minuto),
   revisione PASS tecnico; G11 con la tendenza +709% contro +311% ma non distinguibile dal caso. **F5T nel paper** (decisione della sessione,
   a5e485e, revisione APPROVE): serve un riavvio del bot prima di lunedì 21 alle 00:00 (chiesto al proprietario).
-* Dashboard: le schede di G1T, G1TM e F5T sono nel codice (6814326, costruzione riuscita), ma Vercel ha fermato le pubblicazioni per 24 ore
-  (backlog P51): ricontrollare il 20 dicembre dopo le 21:00 UTC.
+* Dashboard: le schede di G1T, G1TM e F5T pubblicate il 20 dicembre alle 06:55 UTC (e3a42ed; il blocco di Vercel era finito prima del previsto).
 * Da fare: il confronto in avanti ogni lunedì; prima di demo o conto vero con F5T: tetto
   per moneta e stop al minuto (backlog P50).
 * Risposta al proprietario: G1 decide alle 00:05 UTC (01:05 in Svizzera d'inverno); nessuna prova ha mai usato un'altra ora.

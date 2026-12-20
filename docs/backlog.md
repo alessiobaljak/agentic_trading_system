@@ -1026,6 +1026,8 @@ l'ultima pubblicazione riuscita è b7f205a (20:13 UTC). Il piano gratuito ha un 
 giorno (ricerca, risposte della macchina ogni ora): anche quelle saltate da `ignoreCommand` (`dashboard/vercel.json`) possono contare. Da fare: il 20
 dicembre dopo le 21:00 UTC controllare che una pubblicazione nuova parta (un push che tocca `dashboard/`, o «Redeploy» dal pannello di Vercel); poi
 valutare come ridurre i push che arrivano a Vercel (per esempio pubblicare solo da un branch della dashboard, o meno merge con le risposte della macchina).
+**20 dicembre, 06:55 UTC**: pubblicata (e3a42ed); il blocco era già finito. I commit che non toccano `dashboard/` sono «Canceled by Ignored Build Step»
+(contano comunque fra le pubblicazioni del giorno? da capire se il blocco torna).
 
 ### P50. G1 con la tendenza nel paper: i punti aperti della revisione del 19 dicembre 2026 (`reviews/reports/2026-12-19-paper-g1-tendenza.md`)
 Approvato in due giri (C401 giro lungo, C402 confronto non alla pari e C407 chiusi: G1T e G1TM partono dalla decisione di G1, circa +35 secondi a
