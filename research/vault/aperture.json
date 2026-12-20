@@ -46,5 +46,9 @@
  "283": {
   "aperto": "2026-12-20 07:18 UTC",
   "motivo": "richiesta del proprietario del 20 dicembre 2026 («fai due simulazioni con 1000 e con 10000» sulle tabelle del 2025-2026); programma bb8bfac controllato sullo sviluppo"
+ },
+ "282": {
+  "aperto": "2026-12-20 08:27 UTC",
+  "motivo": "richiesta del proprietario del 20 dicembre 2026 («aggiungi alla simulazione anche F5 con tendenza e tetto»), dopo la revisione PASS tecnico; programma b79ca1e controllato sullo sviluppo"
  }
 }
