@@ -98,3 +98,8 @@ dell'apertura si decide così:
    monete senza candele a 1 ora che partono dalla chiusura del giorno prima, il funding nel valore. Sullo sviluppo deve ridare i numeri della revisione per C
    (+2.334/+2.348% sul 2022-2024).
 La versione della prova (codice com'è, con il punto 1) resta quella principale; le due si scrivono una accanto all'altra.
+
+## Correzione dei limiti sul periodo chiuso (20 dicembre 2026, prima di ogni rendimento del chiuso)
+La prima passata del chiuso si è fermata prima di calcolare: **572 giorni a rischio in tutto (167 nel chiuso) e 26.461 file**, oltre i 450 e 20.000 contati
+su sviluppo e chiuso insieme (la versione «come il bot» aggiunge giorni suoi). I file dello sviluppo sono già nell'archivio compatto: il limite serviva a
+non scaricare troppo. **I limiti diventano 650 giorni e 30.000 file in tutto**, e al più 12.000 file nuovi da scaricare; oltre, ci si ferma di nuovo.

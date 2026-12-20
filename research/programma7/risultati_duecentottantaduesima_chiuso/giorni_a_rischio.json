@@ -1,0 +1,15 @@
+{
+ "giorni_a_rischio_per_serie_orario": {
+  "R": 393,
+  "A": 359,
+  "B": 328,
+  "C": 416
+ },
+ "giorni_distinti": 572,
+ "file_da_leggere": 26461,
+ "limiti": {
+  "giorni": 450,
+  "file": 20000
+ },
+ "giorni_nel_chiuso": 167
+}

@@ -40,6 +40,8 @@ from research.programma7 import duecentocinquantasettesima as d257
 from research.programma7 import duecentosettantacinquesima as d275
 from research.programma7 import duecentosettantottesima as d278
 from research.programma7 import duecentottantaduesima as d282
+d282.MAX_GIORNI, d282.MAX_FILE = 650, 30000   # correzione dei limiti sul periodo chiuso (DUECENTOTTANTADUESIMA.md, 20 dicembre 2026)
+NUOVI_MAX = 12000
 from research.programma7.duecentocinquantasettesima import MM
 from research.programma7.duecentosettantacinquesima import pesi_sm
 
@@ -519,6 +521,14 @@ def chiuso() -> int:
     print(f"[prima passata] giorni a rischio {len(distinti)} (nel chiuso {pri['giorni_nel_chiuso']}), file {len(file_tot)}", flush=True)
     if len(distinti) > d282.MAX_GIORNI or len(file_tot) > d282.MAX_FILE:
         print(f"FERMATO: oltre i limiti ({d282.MAX_GIORNI} giorni, {d282.MAX_FILE} file); elenco in {RIS / 'giorni_a_rischio.json'}")
+        return 1
+    # correzione dei limiti sul periodo chiuso (DUECENTOTTANTADUESIMA.md, 20 dicembre 2026): al più 12.000 file nuovi da scaricare
+    from research.programma6 import seconda as _sc
+    nuovi = [(s, g) for s, g in file_tot if not any((d282.MARK / f"{_sc.simbolo_base(s)[0]}-1m-{dt.date(1970, 1, 1) + dt.timedelta(days=int(g))}{suf}").exists()
+                                                    for suf in (".npz", ".mese.npz"))]
+    print(f"[prima passata] file nuovi da scaricare {len(nuovi)} (limite {NUOVI_MAX})", flush=True)
+    if len(nuovi) > NUOVI_MAX:
+        print(f"FERMATO: {len(nuovi)} file nuovi oltre il limite di {NUOVI_MAX}")
         return 1
     mark = MarkLim(ultimo)
     try:
