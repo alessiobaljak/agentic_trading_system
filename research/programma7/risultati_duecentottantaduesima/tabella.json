@@ -1,0 +1,1920 @@
+{
+ "base_minuto": {
+  "R_minuto": {
+   "rendimento_composto": 27.299410690047058,
+   "composto_2022_2024": 4.491675129375334,
+   "per_anno_composto": {
+    "2021": 4.153147268066119,
+    "2022": 0.5783592360630203,
+    "2023": 0.36488776418402735,
+    "2024": 1.5491890327928344
+   },
+   "sharpe_2022_2024": 1.7851118924593063,
+   "discesa_al_minuto_dove_letto": -0.4474863522022131,
+   "costo_annuo_punti": 0.04898713432021718
+  }
+ },
+ "riferimenti_orario": {
+  "R_ora": {
+   "rendimento_composto": 28.21312334818011,
+   "composto_2022_2024": 4.6689867043414335,
+   "per_anno_composto": {
+    "2021": 4.153147268066119,
+    "2022": 0.5783592360630203,
+    "2023": 0.5027146931133077,
+    "2024": 1.3901384016866172
+   },
+   "sharpe_2022_2024": 1.825372285878999,
+   "discesa_con_chiusure_orarie": -0.42966503990992044,
+   "stop": [
+    [
+     18671,
+     3,
+     null
+    ],
+    [
+     19734,
+     14,
+     null
+    ]
+   ],
+   "peso_massimo_lunedi": 0.6560068532939488,
+   "peso_massimo_settimana": 0.7269851856450492,
+   "costo_annuo_punti": 0.04919949754479158
+  },
+  "A_ora": {
+   "rendimento_composto": 90.56013283272684,
+   "composto_2022_2024": 24.410402270586047,
+   "per_anno_composto": {
+    "2021": 2.6032539688957534,
+    "2022": 1.4147486959904318,
+    "2023": 1.9073343801924376,
+    "2024": 2.619466956870885
+   },
+   "sharpe_2022_2024": 2.4269254601078702,
+   "discesa_con_chiusure_orarie": -0.37768341448601206,
+   "stop": [
+    [
+     18671,
+     3,
+     null
+    ],
+    [
+     18872,
+     21,
+     null
+    ]
+   ],
+   "peso_massimo_lunedi": 0.7683136987016199,
+   "peso_massimo_settimana": 0.8559262417438083,
+   "costo_annuo_punti": 0.07232647798875233
+  },
+  "B_ora": {
+   "rendimento_composto": 86.23113956885389,
+   "composto_2022_2024": 23.208990074487197,
+   "per_anno_composto": {
+    "2021": 2.6032539688957534,
+    "2022": 1.4147486959904318,
+    "2023": 1.905152531724068,
+    "2024": 2.4509271609975714
+   },
+   "sharpe_2022_2024": 2.399577959876287,
+   "discesa_con_chiusure_orarie": -0.37768341448601206,
+   "stop": [
+    [
+     18671,
+     3,
+     null
+    ],
+    [
+     18872,
+     21,
+     null
+    ],
+    [
+     19872,
+     17,
+     null
+    ]
+   ],
+   "peso_massimo_lunedi": 0.5,
+   "peso_massimo_settimana": 0.6782642706728803,
+   "costo_annuo_punti": 0.0729238446248432
+  },
+  "C_ora": {
+   "rendimento_composto": 84.00913138212023,
+   "composto_2022_2024": 25.498854049635582,
+   "per_anno_composto": {
+    "2021": 2.208030476445798,
+    "2022": 1.5190937791636627,
+    "2023": 2.2131128022127924,
+    "2024": 2.273834983791057
+   },
+   "sharpe_2022_2024": 2.4296436451806542,
+   "discesa_con_chiusure_orarie": -0.3785879682275318,
+   "stop": [
+    [
+     18671,
+     3,
+     null
+    ],
+    [
+     18872,
+     21,
+     null
+    ]
+   ],
+   "peso_massimo_lunedi": 0.3000000000000003,
+   "peso_massimo_settimana": 0.6334383245001259,
+   "costo_annuo_punti": 0.07243852764605832
+  }
+ },
+ "tabella": {
+  "A": {
+   "composto_2021_2024": 88.68980426515667,
+   "composto_2022_2024": 23.61082256453439,
+   "per_anno": {
+    "2021": 2.644323712869513,
+    "2022": 1.4147486959904292,
+    "2023": 1.907334380192446,
+    "2024": 2.505574532240178
+   },
+   "sharpe_2022_2024": 2.4056143643689647,
+   "sharpe_2021_2024": 2.324716721597026,
+   "discesa_al_minuto": -0.37980245179249494,
+   "discesa_al_minuto_2022_2024": -0.3595872080493788,
+   "costo_annuo_punti": 0.07278305427034862,
+   "stop": [
+    [
+     18671,
+     3,
+     null
+    ],
+    [
+     18872,
+     20,
+     46
+    ],
+    [
+     19872,
+     17,
+     1
+    ]
+   ],
+   "peso_massimo_lunedi": 0.7683136987016199,
+   "peso_massimo_settimana": 0.8559262417438083,
+   "diff_contro_R_2021_2024": {
+    "media": 0.006813065649501037,
+    "t_efficaci": 1.4681292788772649,
+    "settimane_efficaci": 190.4496135785847
+   },
+   "diff_contro_R_2022_2024": {
+    "media": 0.010954268071895234,
+    "t_efficaci": 2.0902243153384257,
+    "settimane_efficaci": 145.29271985860436
+   }
+  },
+  "B": {
+   "composto_2021_2024": 87.21748602131855,
+   "composto_2022_2024": 23.206819418864647,
+   "per_anno": {
+    "2021": 2.644323712869513,
+    "2022": 1.4147486959904292,
+    "2023": 1.9051525317240725,
+    "2024": 2.4506177398105664
+   },
+   "sharpe_2022_2024": 2.3995060323996054,
+   "sharpe_2021_2024": 2.320010869015645,
+   "discesa_al_minuto": -0.37980245179249494,
+   "discesa_al_minuto_2022_2024": -0.3580578466592025,
+   "costo_annuo_punti": 0.07292050179291253,
+   "stop": [
+    [
+     18671,
+     3,
+     null
+    ],
+    [
+     18872,
+     20,
+     46
+    ],
+    [
+     19872,
+     16,
+     58
+    ]
+   ],
+   "peso_massimo_lunedi": 0.5,
+   "peso_massimo_settimana": 0.6782642706728803,
+   "diff_contro_R_2021_2024": {
+    "media": 0.006723756306119475,
+    "t_efficaci": 1.4542799794908354,
+    "settimane_efficaci": 191.96675462964177
+   },
+   "diff_contro_R_2022_2024": {
+    "media": 0.010835188947386483,
+    "t_efficaci": 2.0771967130994744,
+    "settimane_efficaci": 146.7955216407171
+   },
+   "p1_composto_e_2_anni_su_3": true,
+   "p2_sharpe": true,
+   "p3_discesa": true,
+   "p4_esame": true,
+   "p5_vantaggio": {
+    "rapporto_composto": 0.9788691861370971,
+    "rapporto_logaritmo": 0.9889650537707766,
+    "A_meno_R": 19.119147435159057,
+    "passa": true
+   },
+   "esame": {
+    "esito": "PROMETTENTE",
+    "probabilita": 0.862066029985594,
+    "t": 3.8824223704561005,
+    "settimane_efficaci": 166,
+    "esame_intero": {
+     "probabilita": 0.862066029985594,
+     "t": 3.8824223704561005,
+     "settimane_efficaci": 166,
+     "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+     "rapporto": 0.7995675238311096,
+     "ritardi": 4,
+     "t_semplice": 4.341853920223706,
+     "v": "simmetrica, senza le serie bocciate dal revisore",
+     "per_anno": {
+      "2021": 2.644323712869513,
+      "2022": 1.4147486959904292,
+      "2023": 1.9051525317240725,
+      "2024": 2.4506177398105664
+     },
+     "ogni_anno_positivo": true,
+     "esito": "PROMETTENTE"
+    }
+   },
+   "esito": "promettente"
+  },
+  "C": {
+   "composto_2021_2024": 85.00199298774345,
+   "composto_2022_2024": 25.498854049635597,
+   "per_anno": {
+    "2021": 2.2454985723779286,
+    "2022": 1.519093779163661,
+    "2023": 2.213112802212789,
+    "2024": 2.2738349837910596
+   },
+   "sharpe_2022_2024": 2.4296436451806516,
+   "sharpe_2021_2024": 2.293285321298711,
+   "discesa_al_minuto": -0.3798043991360375,
+   "discesa_al_minuto_2022_2024": -0.3481378846620128,
+   "costo_annuo_punti": 0.07243431852776519,
+   "stop": [
+    [
+     18671,
+     3,
+     null
+    ],
+    [
+     18872,
+     20,
+     46
+    ]
+   ],
+   "peso_massimo_lunedi": 0.3000000000000003,
+   "peso_massimo_settimana": 0.6334383245001259,
+   "diff_contro_R_2021_2024": {
+    "media": 0.006731692054259491,
+    "t_efficaci": 1.3487420302779967,
+    "settimane_efficaci": 182.5312377958969
+   },
+   "diff_contro_R_2022_2024": {
+    "media": 0.011577733754058458,
+    "t_efficaci": 2.046482524398716,
+    "settimane_efficaci": 137.86397658240037
+   },
+   "p1_composto_e_2_anni_su_3": true,
+   "p2_sharpe": true,
+   "p3_discesa": true,
+   "p4_esame": true,
+   "p5_vantaggio": {
+    "rapporto_composto": 1.0987508199047213,
+    "rapporto_logaritmo": 1.0492783460675732,
+    "A_meno_R": 19.119147435159057,
+    "passa": true
+   },
+   "esame": {
+    "esito": "PROMETTENTE",
+    "probabilita": 0.8446180442020412,
+    "t": 3.8090322648622235,
+    "settimane_efficaci": 167,
+    "esame_intero": {
+     "probabilita": 0.8446180442020412,
+     "t": 3.8090322648622235,
+     "settimane_efficaci": 167,
+     "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+     "rapporto": 0.8047576936384068,
+     "ritardi": 4,
+     "t_semplice": 4.246020462173487,
+     "v": "simmetrica, senza le serie bocciate dal revisore",
+     "per_anno": {
+      "2021": 2.2454985723779286,
+      "2022": 1.519093779163661,
+      "2023": 2.213112802212789,
+      "2024": 2.2738349837910596
+     },
+     "ogni_anno_positivo": true,
+     "esito": "PROMETTENTE"
+    }
+   },
+   "esito": "promettente"
+  }
+ },
+ "tetto": {
+  "B": {
+   "tetto": 0.5,
+   "contanti_medi_lunghi": -1.0675221390626506e-18,
+   "contanti_medi_corti": 0.0,
+   "contanti_medi_per_anno": {
+    "2021": {
+     "lunghi": 0.0,
+     "corti": 0.0
+    },
+    "2022": {
+     "lunghi": 0.0,
+     "corti": 0.0
+    },
+    "2023": {
+     "lunghi": 0.0,
+     "corti": 0.0
+    },
+    "2024": {
+     "lunghi": -4.270088556250602e-18,
+     "corti": 0.0
+    }
+   },
+   "righe_con_contanti": 0,
+   "peso_massimo_lunedi": 0.5
+  },
+  "C": {
+   "tetto": 0.3,
+   "contanti_medi_lunghi": -3.2025664171879517e-18,
+   "contanti_medi_corti": -5.337610695313253e-18,
+   "contanti_medi_per_anno": {
+    "2021": {
+     "lunghi": -8.540177112501205e-18,
+     "corti": 4.270088556250602e-18
+    },
+    "2022": {
+     "lunghi": 4.270088556250602e-18,
+     "corti": 8.540177112501205e-18
+    },
+    "2023": {
+     "lunghi": 0.0,
+     "corti": -8.540177112501205e-18
+    },
+    "2024": {
+     "lunghi": -8.540177112501205e-18,
+     "corti": -2.5620531337503614e-17
+    }
+   },
+   "righe_con_contanti": 0,
+   "peso_massimo_lunedi": 0.3000000000000003
+  }
+ },
+ "cambi_orario_minuto": {
+  "R": {
+   "stop_orario": 2,
+   "stop_minuto": 2,
+   "stessi_giorni": 1,
+   "solo_minuto": [
+    19722
+   ],
+   "solo_orario": [
+    19734
+   ],
+   "statistiche": {
+    "giorni_letti": 213,
+    "giorni_non_letti_per_monete_mancanti": [
+     {
+      "giorno": 18663,
+      "monete": [
+       "ALGOUSDT",
+       "BNBUSDT",
+       "COMPUSDT",
+       "DASHUSDT",
+       "DOGEUSDT",
+       "ETHUSDT",
+       "IOSTUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "ONTUSDT",
+       "THETAUSDT",
+       "TRXUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 1.0
+     },
+     {
+      "giorno": 18664,
+      "monete": [
+       "ALGOUSDT",
+       "BNBUSDT",
+       "COMPUSDT",
+       "DASHUSDT",
+       "DOGEUSDT",
+       "ETHUSDT",
+       "IOSTUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "ONTUSDT",
+       "THETAUSDT",
+       "TRXUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 1.0
+     },
+     {
+      "giorno": 18668,
+      "monete": [
+       "ADAUSDT",
+       "ALGOUSDT",
+       "BNBUSDT",
+       "BTCUSDT",
+       "COMPUSDT",
+       "DASHUSDT",
+       "DOGEUSDT",
+       "IOSTUSDT",
+       "IOTAUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "NEOUSDT",
+       "THETAUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.9999999999999999
+     },
+     {
+      "giorno": 18669,
+      "monete": [
+       "ADAUSDT",
+       "ALGOUSDT",
+       "BNBUSDT",
+       "BTCUSDT",
+       "COMPUSDT",
+       "DASHUSDT",
+       "DOGEUSDT",
+       "IOSTUSDT",
+       "IOTAUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "NEOUSDT",
+       "THETAUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.9999999999999999
+     },
+     {
+      "giorno": 18670,
+      "monete": [
+       "ADAUSDT",
+       "ALGOUSDT",
+       "BNBUSDT",
+       "BTCUSDT",
+       "COMPUSDT",
+       "DASHUSDT",
+       "DOGEUSDT",
+       "IOSTUSDT",
+       "IOTAUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "NEOUSDT",
+       "THETAUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.9999999999999999
+     },
+     {
+      "giorno": 18671,
+      "monete": [
+       "ADAUSDT",
+       "ALGOUSDT",
+       "BNBUSDT",
+       "BTCUSDT",
+       "COMPUSDT",
+       "DASHUSDT",
+       "DOGEUSDT",
+       "IOSTUSDT",
+       "IOTAUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "NEOUSDT",
+       "THETAUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.9999999999999999
+     },
+     {
+      "giorno": 18766,
+      "monete": [
+       "BALUSDT",
+       "BZRXUSDT",
+       "HNTUSDT",
+       "SXPUSDT",
+       "THETAUSDT"
+      ],
+      "quota_peso": 0.14015758558985672
+     },
+     {
+      "giorno": 18767,
+      "monete": [
+       "BALUSDT",
+       "BZRXUSDT",
+       "HNTUSDT",
+       "SXPUSDT",
+       "THETAUSDT"
+      ],
+      "quota_peso": 0.14015758558985672
+     },
+     {
+      "giorno": 18768,
+      "monete": [
+       "BALUSDT",
+       "BZRXUSDT",
+       "HNTUSDT",
+       "SXPUSDT",
+       "THETAUSDT"
+      ],
+      "quota_peso": 0.14015758558985672
+     },
+     {
+      "giorno": 18771,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18772,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18773,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18774,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18775,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18778,
+      "monete": [
+       "BALUSDT",
+       "HNTUSDT",
+       "KNCUSDT",
+       "LRCUSDT",
+       "OCEANUSDT",
+       "RLCUSDT",
+       "RUNEUSDT",
+       "STORJUSDT",
+       "TRXUSDT",
+       "XMRUSDT",
+       "ZILUSDT"
+      ],
+      "quota_peso": 0.3004499854447881
+     },
+     {
+      "giorno": 18780,
+      "monete": [
+       "BALUSDT",
+       "HNTUSDT",
+       "OCEANUSDT",
+       "RLCUSDT",
+       "RUNEUSDT",
+       "STORJUSDT",
+       "TRXUSDT",
+       "XMRUSDT",
+       "ZILUSDT"
+      ],
+      "quota_peso": 0.23941091736255474
+     },
+     {
+      "giorno": 18782,
+      "monete": [
+       "BALUSDT",
+       "HNTUSDT",
+       "KNCUSDT",
+       "LRCUSDT",
+       "OCEANUSDT",
+       "RLCUSDT",
+       "RUNEUSDT",
+       "STORJUSDT",
+       "TRXUSDT",
+       "XMRUSDT",
+       "ZILUSDT"
+      ],
+      "quota_peso": 0.3004499854447881
+     },
+     {
+      "giorno": 18783,
+      "monete": [
+       "BALUSDT",
+       "HNTUSDT",
+       "KNCUSDT",
+       "OCEANUSDT",
+       "STORJUSDT"
+      ],
+      "quota_peso": 0.15335119680958822
+     },
+     {
+      "giorno": 18785,
+      "monete": [
+       "BALUSDT",
+       "BTCUSDT",
+       "EOSUSDT",
+       "ETCUSDT",
+       "HNTUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "LTCUSDT",
+       "RSRUSDT",
+       "STORJUSDT",
+       "XTZUSDT"
+      ],
+      "quota_peso": 0.3036022821371146
+     },
+     {
+      "giorno": 18786,
+      "monete": [
+       "BALUSDT",
+       "BTCUSDT",
+       "EOSUSDT",
+       "ETCUSDT",
+       "HNTUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "LTCUSDT",
+       "RSRUSDT",
+       "STORJUSDT",
+       "XTZUSDT"
+      ],
+      "quota_peso": 0.3036022821371146
+     },
+     {
+      "giorno": 18788,
+      "monete": [
+       "BALUSDT",
+       "BTCUSDT",
+       "EOSUSDT",
+       "ETCUSDT",
+       "HNTUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "LTCUSDT",
+       "RSRUSDT",
+       "STORJUSDT",
+       "XTZUSDT"
+      ],
+      "quota_peso": 0.3036022821371146
+     },
+     {
+      "giorno": 18789,
+      "monete": [
+       "BALUSDT",
+       "BTCUSDT",
+       "HNTUSDT",
+       "LINKUSDT",
+       "RSRUSDT",
+       "STORJUSDT",
+       "XTZUSDT"
+      ],
+      "quota_peso": 0.21027269899417977
+     },
+     {
+      "giorno": 18805,
+      "monete": [
+       "BALUSDT",
+       "BLZUSDT",
+       "BNBUSDT",
+       "COMPUSDT",
+       "CTKUSDT_prima_del_2025-04-30",
+       "HNTUSDT",
+       "ICXUSDT",
+       "KAVAUSDT",
+       "LINKUSDT",
+       "MATICUSDT",
+       "NEOUSDT",
+       "OCEANUSDT",
+       "OMGUSDT",
+       "RLCUSDT",
+       "RSRUSDT",
+       "RUNEUSDT",
+       "SRMUSDT",
+       "STORJUSDT",
+       "SUSHIUSDT",
+       "SXPUSDT",
+       "TRXUSDT",
+       "UNIUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XMRUSDT",
+       "XTZUSDT",
+       "YFIIUSDT",
+       "ZECUSDT",
+       "ZENUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.701452697767327
+     },
+     {
+      "giorno": 18806,
+      "monete": [
+       "BALUSDT",
+       "BNBUSDT",
+       "COMPUSDT",
+       "CRVUSDT",
+       "CTKUSDT_prima_del_2025-04-30",
+       "HNTUSDT",
+       "ICXUSDT",
+       "KAVAUSDT",
+       "LINKUSDT",
+       "MATICUSDT",
+       "NEOUSDT",
+       "OCEANUSDT",
+       "OMGUSDT",
+       "QTUMUSDT",
+       "RLCUSDT",
+       "RSRUSDT",
+       "RUNEUSDT",
+       "SRMUSDT",
+       "STORJUSDT",
+       "SUSHIUSDT",
+       "SXPUSDT",
+       "THETAUSDT",
+       "TRBUSDT",
+       "UNIUSDT",
+       "VETUSDT",
+       "WAVESUSDT",
+       "XLMUSDT",
+       "XMRUSDT",
+       "XTZUSDT",
+       "YFIIUSDT",
+       "ZECUSDT",
+       "ZENUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.7202604547245994
+     }
+    ],
+    "stop_orari_non_confermati": 0,
+    "stop_al_minuto_senza_stop_orario": 1,
+    "stop_al_minuto": 1,
+    "stop_orari_nei_giorni_non_letti": 1,
+    "monete_mancanti_sotto_5": 3,
+    "scarto_mark_ora23": null
+   }
+  },
+  "A": {
+   "stop_orario": 2,
+   "stop_minuto": 3,
+   "stessi_giorni": 2,
+   "solo_minuto": [
+    19872
+   ],
+   "solo_orario": [],
+   "statistiche": {
+    "giorni_letti": 222,
+    "giorni_non_letti_per_monete_mancanti": [
+     {
+      "giorno": 18668,
+      "monete": [
+       "ADAUSDT",
+       "ALGOUSDT",
+       "BNBUSDT",
+       "BTCUSDT",
+       "COMPUSDT",
+       "DASHUSDT",
+       "DOGEUSDT",
+       "IOSTUSDT",
+       "IOTAUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "NEOUSDT",
+       "THETAUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.9999999999999999
+     },
+     {
+      "giorno": 18669,
+      "monete": [
+       "ADAUSDT",
+       "ALGOUSDT",
+       "BNBUSDT",
+       "BTCUSDT",
+       "COMPUSDT",
+       "DASHUSDT",
+       "DOGEUSDT",
+       "IOSTUSDT",
+       "IOTAUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "NEOUSDT",
+       "THETAUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.9999999999999999
+     },
+     {
+      "giorno": 18670,
+      "monete": [
+       "ADAUSDT",
+       "ALGOUSDT",
+       "BNBUSDT",
+       "BTCUSDT",
+       "COMPUSDT",
+       "DASHUSDT",
+       "DOGEUSDT",
+       "IOSTUSDT",
+       "IOTAUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "NEOUSDT",
+       "THETAUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.9999999999999999
+     },
+     {
+      "giorno": 18671,
+      "monete": [
+       "ADAUSDT",
+       "ALGOUSDT",
+       "BNBUSDT",
+       "BTCUSDT",
+       "COMPUSDT",
+       "DASHUSDT",
+       "DOGEUSDT",
+       "IOSTUSDT",
+       "IOTAUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "NEOUSDT",
+       "THETAUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.9999999999999999
+     },
+     {
+      "giorno": 18766,
+      "monete": [
+       "BZRXUSDT",
+       "SXPUSDT",
+       "THETAUSDT"
+      ],
+      "quota_peso": 0.11329869894194829
+     },
+     {
+      "giorno": 18767,
+      "monete": [
+       "BZRXUSDT",
+       "SXPUSDT",
+       "THETAUSDT"
+      ],
+      "quota_peso": 0.11329869894194829
+     },
+     {
+      "giorno": 18768,
+      "monete": [
+       "BZRXUSDT",
+       "SXPUSDT",
+       "THETAUSDT"
+      ],
+      "quota_peso": 0.11329869894194829
+     },
+     {
+      "giorno": 18771,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18772,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18773,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18774,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18775,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18778,
+      "monete": [
+       "BALUSDT",
+       "HNTUSDT",
+       "KNCUSDT",
+       "LRCUSDT",
+       "OCEANUSDT",
+       "RLCUSDT",
+       "RUNEUSDT",
+       "STORJUSDT",
+       "TRXUSDT",
+       "XMRUSDT",
+       "ZILUSDT"
+      ],
+      "quota_peso": 0.3004499854447881
+     },
+     {
+      "giorno": 18780,
+      "monete": [
+       "BALUSDT",
+       "HNTUSDT",
+       "OCEANUSDT",
+       "RLCUSDT",
+       "RUNEUSDT",
+       "STORJUSDT",
+       "TRXUSDT",
+       "XMRUSDT",
+       "ZILUSDT"
+      ],
+      "quota_peso": 0.23941091736255474
+     },
+     {
+      "giorno": 18782,
+      "monete": [
+       "BALUSDT",
+       "HNTUSDT",
+       "KNCUSDT",
+       "LRCUSDT",
+       "OCEANUSDT",
+       "RLCUSDT",
+       "RUNEUSDT",
+       "STORJUSDT",
+       "TRXUSDT",
+       "XMRUSDT",
+       "ZILUSDT"
+      ],
+      "quota_peso": 0.3004499854447881
+     },
+     {
+      "giorno": 18783,
+      "monete": [
+       "BALUSDT",
+       "HNTUSDT",
+       "KNCUSDT",
+       "OCEANUSDT",
+       "STORJUSDT"
+      ],
+      "quota_peso": 0.15335119680958822
+     },
+     {
+      "giorno": 18785,
+      "monete": [
+       "BTCUSDT",
+       "EOSUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "LTCUSDT",
+       "STORJUSDT"
+      ],
+      "quota_peso": 0.2939969756907348
+     },
+     {
+      "giorno": 18786,
+      "monete": [
+       "BTCUSDT",
+       "EOSUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "LTCUSDT",
+       "STORJUSDT"
+      ],
+      "quota_peso": 0.2939969756907348
+     },
+     {
+      "giorno": 18788,
+      "monete": [
+       "BTCUSDT",
+       "EOSUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "LTCUSDT",
+       "STORJUSDT"
+      ],
+      "quota_peso": 0.2939969756907348
+     },
+     {
+      "giorno": 18789,
+      "monete": [
+       "BTCUSDT",
+       "LINKUSDT",
+       "STORJUSDT"
+      ],
+      "quota_peso": 0.17084808422950135
+     },
+     {
+      "giorno": 18805,
+      "monete": [
+       "BALUSDT",
+       "BLZUSDT",
+       "BNBUSDT",
+       "COMPUSDT",
+       "CTKUSDT_prima_del_2025-04-30",
+       "HNTUSDT",
+       "ICXUSDT",
+       "KAVAUSDT",
+       "LINKUSDT",
+       "MATICUSDT",
+       "NEOUSDT",
+       "OCEANUSDT",
+       "OMGUSDT",
+       "RLCUSDT",
+       "RSRUSDT",
+       "RUNEUSDT",
+       "SRMUSDT",
+       "STORJUSDT",
+       "SUSHIUSDT",
+       "TRXUSDT",
+       "UNIUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XMRUSDT",
+       "XTZUSDT",
+       "YFIIUSDT",
+       "ZECUSDT",
+       "ZENUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.6930153051758866
+     },
+     {
+      "giorno": 18806,
+      "monete": [
+       "BALUSDT",
+       "BNBUSDT",
+       "COMPUSDT",
+       "CRVUSDT",
+       "CTKUSDT_prima_del_2025-04-30",
+       "HNTUSDT",
+       "ICXUSDT",
+       "KAVAUSDT",
+       "LINKUSDT",
+       "MATICUSDT",
+       "NEOUSDT",
+       "OCEANUSDT",
+       "OMGUSDT",
+       "QTUMUSDT",
+       "RLCUSDT",
+       "RSRUSDT",
+       "RUNEUSDT",
+       "SRMUSDT",
+       "STORJUSDT",
+       "SUSHIUSDT",
+       "SXPUSDT",
+       "THETAUSDT",
+       "TRBUSDT",
+       "UNIUSDT",
+       "VETUSDT",
+       "WAVESUSDT",
+       "XLMUSDT",
+       "XMRUSDT",
+       "XTZUSDT",
+       "YFIIUSDT",
+       "ZECUSDT",
+       "ZENUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.7202604547245994
+     }
+    ],
+    "stop_orari_non_confermati": 0,
+    "stop_al_minuto_senza_stop_orario": 1,
+    "stop_al_minuto": 2,
+    "stop_orari_nei_giorni_non_letti": 1,
+    "monete_mancanti_sotto_5": 3,
+    "scarto_mark_ora23": null
+   }
+  },
+  "B": {
+   "stop_orario": 3,
+   "stop_minuto": 3,
+   "stessi_giorni": 3,
+   "solo_minuto": [],
+   "solo_orario": [],
+   "statistiche": {
+    "giorni_letti": 224,
+    "giorni_non_letti_per_monete_mancanti": [
+     {
+      "giorno": 18668,
+      "monete": [
+       "ADAUSDT",
+       "ALGOUSDT",
+       "BNBUSDT",
+       "BTCUSDT",
+       "COMPUSDT",
+       "DASHUSDT",
+       "DOGEUSDT",
+       "IOSTUSDT",
+       "IOTAUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "NEOUSDT",
+       "THETAUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.9999999999999999
+     },
+     {
+      "giorno": 18669,
+      "monete": [
+       "ADAUSDT",
+       "ALGOUSDT",
+       "BNBUSDT",
+       "BTCUSDT",
+       "COMPUSDT",
+       "DASHUSDT",
+       "DOGEUSDT",
+       "IOSTUSDT",
+       "IOTAUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "NEOUSDT",
+       "THETAUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.9999999999999999
+     },
+     {
+      "giorno": 18670,
+      "monete": [
+       "ADAUSDT",
+       "ALGOUSDT",
+       "BNBUSDT",
+       "BTCUSDT",
+       "COMPUSDT",
+       "DASHUSDT",
+       "DOGEUSDT",
+       "IOSTUSDT",
+       "IOTAUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "NEOUSDT",
+       "THETAUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.9999999999999999
+     },
+     {
+      "giorno": 18671,
+      "monete": [
+       "ADAUSDT",
+       "ALGOUSDT",
+       "BNBUSDT",
+       "BTCUSDT",
+       "COMPUSDT",
+       "DASHUSDT",
+       "DOGEUSDT",
+       "IOSTUSDT",
+       "IOTAUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "NEOUSDT",
+       "THETAUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.9999999999999999
+     },
+     {
+      "giorno": 18766,
+      "monete": [
+       "BZRXUSDT",
+       "SXPUSDT",
+       "THETAUSDT"
+      ],
+      "quota_peso": 0.11329869894194829
+     },
+     {
+      "giorno": 18767,
+      "monete": [
+       "BZRXUSDT",
+       "SXPUSDT",
+       "THETAUSDT"
+      ],
+      "quota_peso": 0.11329869894194829
+     },
+     {
+      "giorno": 18768,
+      "monete": [
+       "BZRXUSDT",
+       "SXPUSDT",
+       "THETAUSDT"
+      ],
+      "quota_peso": 0.11329869894194829
+     },
+     {
+      "giorno": 18771,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18772,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18773,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18774,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18775,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18778,
+      "monete": [
+       "BALUSDT",
+       "HNTUSDT",
+       "KNCUSDT",
+       "LRCUSDT",
+       "OCEANUSDT",
+       "RLCUSDT",
+       "RUNEUSDT",
+       "STORJUSDT",
+       "TRXUSDT",
+       "XMRUSDT",
+       "ZILUSDT"
+      ],
+      "quota_peso": 0.3004499854447881
+     },
+     {
+      "giorno": 18780,
+      "monete": [
+       "BALUSDT",
+       "HNTUSDT",
+       "OCEANUSDT",
+       "RLCUSDT",
+       "RUNEUSDT",
+       "STORJUSDT",
+       "TRXUSDT",
+       "XMRUSDT",
+       "ZILUSDT"
+      ],
+      "quota_peso": 0.23941091736255474
+     },
+     {
+      "giorno": 18782,
+      "monete": [
+       "BALUSDT",
+       "HNTUSDT",
+       "KNCUSDT",
+       "LRCUSDT",
+       "OCEANUSDT",
+       "RLCUSDT",
+       "RUNEUSDT",
+       "STORJUSDT",
+       "TRXUSDT",
+       "XMRUSDT",
+       "ZILUSDT"
+      ],
+      "quota_peso": 0.3004499854447881
+     },
+     {
+      "giorno": 18783,
+      "monete": [
+       "BALUSDT",
+       "HNTUSDT",
+       "KNCUSDT",
+       "OCEANUSDT",
+       "STORJUSDT"
+      ],
+      "quota_peso": 0.15335119680958822
+     },
+     {
+      "giorno": 18785,
+      "monete": [
+       "BTCUSDT",
+       "EOSUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "LTCUSDT",
+       "STORJUSDT"
+      ],
+      "quota_peso": 0.2939969756907348
+     },
+     {
+      "giorno": 18786,
+      "monete": [
+       "BTCUSDT",
+       "EOSUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "LTCUSDT",
+       "STORJUSDT"
+      ],
+      "quota_peso": 0.2939969756907348
+     },
+     {
+      "giorno": 18788,
+      "monete": [
+       "BTCUSDT",
+       "EOSUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "LTCUSDT",
+       "STORJUSDT"
+      ],
+      "quota_peso": 0.2939969756907348
+     },
+     {
+      "giorno": 18789,
+      "monete": [
+       "BTCUSDT",
+       "LINKUSDT",
+       "STORJUSDT"
+      ],
+      "quota_peso": 0.17084808422950135
+     },
+     {
+      "giorno": 18805,
+      "monete": [
+       "BALUSDT",
+       "BLZUSDT",
+       "BNBUSDT",
+       "COMPUSDT",
+       "CTKUSDT_prima_del_2025-04-30",
+       "HNTUSDT",
+       "ICXUSDT",
+       "KAVAUSDT",
+       "LINKUSDT",
+       "MATICUSDT",
+       "NEOUSDT",
+       "OCEANUSDT",
+       "OMGUSDT",
+       "RLCUSDT",
+       "RSRUSDT",
+       "RUNEUSDT",
+       "SRMUSDT",
+       "STORJUSDT",
+       "SUSHIUSDT",
+       "TRXUSDT",
+       "UNIUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XMRUSDT",
+       "XTZUSDT",
+       "YFIIUSDT",
+       "ZECUSDT",
+       "ZENUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.6930153051758866
+     },
+     {
+      "giorno": 18806,
+      "monete": [
+       "BALUSDT",
+       "BNBUSDT",
+       "COMPUSDT",
+       "CRVUSDT",
+       "CTKUSDT_prima_del_2025-04-30",
+       "HNTUSDT",
+       "ICXUSDT",
+       "KAVAUSDT",
+       "LINKUSDT",
+       "MATICUSDT",
+       "NEOUSDT",
+       "OCEANUSDT",
+       "OMGUSDT",
+       "QTUMUSDT",
+       "RLCUSDT",
+       "RSRUSDT",
+       "RUNEUSDT",
+       "SRMUSDT",
+       "STORJUSDT",
+       "SUSHIUSDT",
+       "SXPUSDT",
+       "THETAUSDT",
+       "TRBUSDT",
+       "UNIUSDT",
+       "VETUSDT",
+       "WAVESUSDT",
+       "XLMUSDT",
+       "XMRUSDT",
+       "XTZUSDT",
+       "YFIIUSDT",
+       "ZECUSDT",
+       "ZENUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.7202604547245994
+     }
+    ],
+    "stop_orari_non_confermati": 0,
+    "stop_al_minuto_senza_stop_orario": 0,
+    "stop_al_minuto": 2,
+    "stop_orari_nei_giorni_non_letti": 1,
+    "monete_mancanti_sotto_5": 3,
+    "scarto_mark_ora23": null
+   }
+  },
+  "C": {
+   "stop_orario": 2,
+   "stop_minuto": 2,
+   "stessi_giorni": 2,
+   "solo_minuto": [],
+   "solo_orario": [],
+   "statistiche": {
+    "giorni_letti": 311,
+    "giorni_non_letti_per_monete_mancanti": [
+     {
+      "giorno": 18664,
+      "monete": [
+       "ALGOUSDT",
+       "BNBUSDT",
+       "COMPUSDT",
+       "DOGEUSDT",
+       "ETHUSDT",
+       "IOSTUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "TRXUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 1.0
+     },
+     {
+      "giorno": 18668,
+      "monete": [
+       "ADAUSDT",
+       "ALGOUSDT",
+       "BNBUSDT",
+       "BTCUSDT",
+       "COMPUSDT",
+       "DASHUSDT",
+       "DOGEUSDT",
+       "IOSTUSDT",
+       "IOTAUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "NEOUSDT",
+       "THETAUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.9999999999999999
+     },
+     {
+      "giorno": 18669,
+      "monete": [
+       "ADAUSDT",
+       "ALGOUSDT",
+       "BNBUSDT",
+       "BTCUSDT",
+       "COMPUSDT",
+       "DASHUSDT",
+       "DOGEUSDT",
+       "IOSTUSDT",
+       "IOTAUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "NEOUSDT",
+       "THETAUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.9999999999999999
+     },
+     {
+      "giorno": 18670,
+      "monete": [
+       "ADAUSDT",
+       "ALGOUSDT",
+       "BNBUSDT",
+       "BTCUSDT",
+       "COMPUSDT",
+       "DASHUSDT",
+       "DOGEUSDT",
+       "IOSTUSDT",
+       "IOTAUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "NEOUSDT",
+       "THETAUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.9999999999999999
+     },
+     {
+      "giorno": 18671,
+      "monete": [
+       "ADAUSDT",
+       "ALGOUSDT",
+       "BNBUSDT",
+       "BTCUSDT",
+       "COMPUSDT",
+       "DASHUSDT",
+       "DOGEUSDT",
+       "IOSTUSDT",
+       "IOTAUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "NEOUSDT",
+       "THETAUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XRPUSDT",
+       "XTZUSDT",
+       "ZILUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.9999999999999999
+     },
+     {
+      "giorno": 18766,
+      "monete": [
+       "BZRXUSDT",
+       "SXPUSDT",
+       "THETAUSDT"
+      ],
+      "quota_peso": 0.11329869894194829
+     },
+     {
+      "giorno": 18767,
+      "monete": [
+       "BZRXUSDT",
+       "SXPUSDT",
+       "THETAUSDT"
+      ],
+      "quota_peso": 0.11329869894194829
+     },
+     {
+      "giorno": 18768,
+      "monete": [
+       "BZRXUSDT",
+       "SXPUSDT",
+       "THETAUSDT"
+      ],
+      "quota_peso": 0.11329869894194829
+     },
+     {
+      "giorno": 18771,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18772,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18773,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18774,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18775,
+      "monete": [
+       "BTCUSDT"
+      ],
+      "quota_peso": 0.052387596118651444
+     },
+     {
+      "giorno": 18778,
+      "monete": [
+       "BALUSDT",
+       "HNTUSDT",
+       "KNCUSDT",
+       "LRCUSDT",
+       "OCEANUSDT",
+       "RLCUSDT",
+       "RUNEUSDT",
+       "STORJUSDT",
+       "TRXUSDT",
+       "XMRUSDT",
+       "ZILUSDT"
+      ],
+      "quota_peso": 0.3004499854447881
+     },
+     {
+      "giorno": 18780,
+      "monete": [
+       "BALUSDT",
+       "HNTUSDT",
+       "OCEANUSDT",
+       "RLCUSDT",
+       "RUNEUSDT",
+       "STORJUSDT",
+       "TRXUSDT",
+       "XMRUSDT",
+       "ZILUSDT"
+      ],
+      "quota_peso": 0.23941091736255474
+     },
+     {
+      "giorno": 18782,
+      "monete": [
+       "BALUSDT",
+       "HNTUSDT",
+       "KNCUSDT",
+       "LRCUSDT",
+       "OCEANUSDT",
+       "RLCUSDT",
+       "RUNEUSDT",
+       "STORJUSDT",
+       "TRXUSDT",
+       "XMRUSDT",
+       "ZILUSDT"
+      ],
+      "quota_peso": 0.3004499854447881
+     },
+     {
+      "giorno": 18783,
+      "monete": [
+       "BALUSDT",
+       "HNTUSDT",
+       "KNCUSDT",
+       "OCEANUSDT",
+       "STORJUSDT"
+      ],
+      "quota_peso": 0.15335119680958822
+     },
+     {
+      "giorno": 18785,
+      "monete": [
+       "BTCUSDT",
+       "EOSUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "LTCUSDT",
+       "STORJUSDT"
+      ],
+      "quota_peso": 0.2939969756907348
+     },
+     {
+      "giorno": 18786,
+      "monete": [
+       "BTCUSDT",
+       "EOSUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "LTCUSDT",
+       "STORJUSDT"
+      ],
+      "quota_peso": 0.2939969756907348
+     },
+     {
+      "giorno": 18788,
+      "monete": [
+       "BTCUSDT",
+       "EOSUSDT",
+       "KNCUSDT",
+       "LINKUSDT",
+       "LTCUSDT",
+       "STORJUSDT"
+      ],
+      "quota_peso": 0.2939969756907348
+     },
+     {
+      "giorno": 18789,
+      "monete": [
+       "BTCUSDT",
+       "LINKUSDT",
+       "STORJUSDT"
+      ],
+      "quota_peso": 0.17084808422950135
+     },
+     {
+      "giorno": 18805,
+      "monete": [
+       "BALUSDT",
+       "BLZUSDT",
+       "BNBUSDT",
+       "COMPUSDT",
+       "CTKUSDT_prima_del_2025-04-30",
+       "HNTUSDT",
+       "ICXUSDT",
+       "KAVAUSDT",
+       "LINKUSDT",
+       "MATICUSDT",
+       "NEOUSDT",
+       "OCEANUSDT",
+       "OMGUSDT",
+       "RLCUSDT",
+       "RSRUSDT",
+       "RUNEUSDT",
+       "SRMUSDT",
+       "STORJUSDT",
+       "SUSHIUSDT",
+       "TRXUSDT",
+       "UNIUSDT",
+       "VETUSDT",
+       "XLMUSDT",
+       "XMRUSDT",
+       "XTZUSDT",
+       "YFIIUSDT",
+       "ZECUSDT",
+       "ZENUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.6930153051758866
+     },
+     {
+      "giorno": 18806,
+      "monete": [
+       "BALUSDT",
+       "BNBUSDT",
+       "COMPUSDT",
+       "CRVUSDT",
+       "CTKUSDT_prima_del_2025-04-30",
+       "HNTUSDT",
+       "ICXUSDT",
+       "KAVAUSDT",
+       "LINKUSDT",
+       "MATICUSDT",
+       "NEOUSDT",
+       "OCEANUSDT",
+       "OMGUSDT",
+       "QTUMUSDT",
+       "RLCUSDT",
+       "RSRUSDT",
+       "RUNEUSDT",
+       "SRMUSDT",
+       "STORJUSDT",
+       "SUSHIUSDT",
+       "SXPUSDT",
+       "THETAUSDT",
+       "TRBUSDT",
+       "UNIUSDT",
+       "VETUSDT",
+       "WAVESUSDT",
+       "XLMUSDT",
+       "XMRUSDT",
+       "XTZUSDT",
+       "YFIIUSDT",
+       "ZECUSDT",
+       "ZENUSDT",
+       "ZRXUSDT"
+      ],
+      "quota_peso": 0.7202604547245994
+     }
+    ],
+    "stop_orari_non_confermati": 0,
+    "stop_al_minuto_senza_stop_orario": 0,
+    "stop_al_minuto": 1,
+    "stop_orari_nei_giorni_non_letti": 1,
+    "monete_mancanti_sotto_5": 3,
+    "scarto_mark_ora23": null
+   }
+  }
+ },
+ "esame_conto": {}
+}

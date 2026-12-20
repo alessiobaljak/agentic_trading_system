@@ -1,0 +1,30 @@
+[pronto] 2s
+tetto: {"B": {"tetto": 0.5, "contanti_medi_lunghi": -1.0675221390626506e-18, "contanti_medi_corti": 0.0, "contanti_medi_per_anno": {"2021": {"lunghi": 0.0, "corti": 0.0}, "2022": {"lunghi": 0.0, "corti": 0.0}, "2023": {"lunghi": 0.0, "corti": 0.0}, "2024": {"lunghi": -4.270088556250602e-18, "corti": 0.0}}, "righe_con_contanti": 0, "peso_massimo_lunedi": 0.5}, "C": {"tetto": 0.3, "contanti_medi_lunghi": -3.2025664171879517e-18, "contanti_medi_corti": -5.337610695313253e-18, "contanti_medi_per_anno": {"2021": {"lunghi": -8.540177112501205e-18, "corti": 4.270088556250602e-18}, "2022": {"lunghi": 4.270088556250602e-18, "corti": 8.540177112501205e-18}, "2023": {"lunghi": 0.0, "corti": -8.540177112501205e-18}, "2024": {"lunghi": -8.540177112501205e-18, "corti": -2.5620531337503614e-17}}, "righe_con_contanti": 0, "peso_massimo_lunedi": 0.3000000000000003}}
+[periodi] 47s riempiti dal pannello: {'R': 534, 'A': 387, 'B': 387, 'C': 387}
+[prima passata] giorni a rischio distinti 405, file 18012
+controlli {"R_ora_contro_base_F5_257": true, "A_ora_contro_F5_T1_s_278": true} {'R_ora_contro_base_F5_257': 0.0, 'A_ora_contro_F5_T1_s_278': 0.0}
+[precarica] 785s scaricati 17518 assenti 147 errori 0
+[R_ora] 785s finale 29.213 stop 2 giorni letti 0 file 0 scaricati 17518
+[A_ora] 785s finale 91.560 stop 2 giorni letti 0 file 0 scaricati 17518
+[B_ora] 785s finale 87.231 stop 3 giorni letti 0 file 0 scaricati 17518
+[C_ora] 785s finale 85.009 stop 2 giorni letti 0 file 0 scaricati 17518
+[R_minuto] 789s finale 28.299 stop 2 giorni letti 213 file 11515 scaricati 17518
+[A_minuto] 791s finale 89.690 stop 3 giorni letti 222 file 15622 scaricati 17518
+[B_minuto] 791s finale 88.217 stop 3 giorni letti 224 file 15634 scaricati 17518
+[C_minuto] 792s finale 86.002 stop 2 giorni letti 311 file 17596 scaricati 17518
+[pronto] 2s
+tetto: {"B": {"tetto": 0.5, "contanti_medi_lunghi": -1.0675221390626506e-18, "contanti_medi_corti": 0.0, "contanti_medi_per_anno": {"2021": {"lunghi": 0.0, "corti": 0.0}, "2022": {"lunghi": 0.0, "corti": 0.0}, "2023": {"lunghi": 0.0, "corti": 0.0}, "2024": {"lunghi": -4.270088556250602e-18, "corti": 0.0}}, "righe_con_contanti": 0, "peso_massimo_lunedi": 0.5}, "C": {"tetto": 0.3, "contanti_medi_lunghi": -3.2025664171879517e-18, "contanti_medi_corti": -5.337610695313253e-18, "contanti_medi_per_anno": {"2021": {"lunghi": -8.540177112501205e-18, "corti": 4.270088556250602e-18}, "2022": {"lunghi": 4.270088556250602e-18, "corti": 8.540177112501205e-18}, "2023": {"lunghi": 0.0, "corti": -8.540177112501205e-18}, "2024": {"lunghi": -8.540177112501205e-18, "corti": -2.5620531337503614e-17}}, "righe_con_contanti": 0, "peso_massimo_lunedi": 0.3000000000000003}}
+FINITA 998s
+[periodi] 49s riempiti dal pannello: {'R': 534, 'A': 387, 'B': 387, 'C': 387}
+[prima passata] giorni a rischio distinti 405, file 18012
+controlli {"R_ora_contro_base_F5_257": true, "A_ora_contro_F5_T1_s_278": true} {'R_ora_contro_base_F5_257': 0.0, 'A_ora_contro_F5_T1_s_278': 0.0}
+[precarica] 76s scaricati 0 assenti 0 errori 0
+[R_ora] 76s finale 29.213 stop 2 giorni letti 0 file 0 scaricati 0
+[A_ora] 76s finale 91.560 stop 2 giorni letti 0 file 0 scaricati 0
+[B_ora] 76s finale 87.231 stop 3 giorni letti 0 file 0 scaricati 0
+[C_ora] 76s finale 85.009 stop 2 giorni letti 0 file 0 scaricati 0
+[R_minuto] 80s finale 28.299 stop 2 giorni letti 213 file 11515 scaricati 0
+[A_minuto] 82s finale 89.690 stop 3 giorni letti 222 file 15622 scaricati 0
+[B_minuto] 82s finale 88.217 stop 3 giorni letti 224 file 15634 scaricati 0
+[C_minuto] 83s finale 86.002 stop 2 giorni letti 311 file 17596 scaricati 0
+FINITA 275s
