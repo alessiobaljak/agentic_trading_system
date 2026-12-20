@@ -47,3 +47,14 @@ questa prova, una volta sola, con il programma controllato prima sullo sviluppo 
 
 ## Conto delle prove
 Misura dell'esecuzione, non una strategia nuova: le serie con i minimi non entrano nel conto delle prove (nessun nome `giorni_*`).
+
+## Chiuso prima del periodo chiuso (verifica e sviluppo di strategy-researcher, 20 dicembre 2026; letture della sessione principale)
+Si accettano le letture di `verifica_duecentottantatreesima.md`, con le risposte alle tre domande:
+1. Il controllo «senza minimi contro il conto delle prove» passa per G1, G1 con la tendenza e a metà (entro lo 0,015%) e non per F5 e F5 con la tendenza
+   (0,11% e 5,3%): il conto settimanale delle prove conta il funding sui pesi del lunedì, il motore giornaliero sulle posizioni che seguono i prezzi
+   (senza funding coincidono entro lo 0,02%). Il motore giornaliero è più vicino al conto vero e **resta il riferimento**: ogni strategia con i minimi si
+   confronta con se stessa senza minimi nello stesso motore. Lo si scrive accanto ai numeri.
+2. Le chiusure sotto il valore minimo: vale **il bot di oggi** (`ordine_saltato`: la chiusura intera parte anche sotto il minimo; le riduzioni parziali e gli
+   ordini sotto la quantità minima si saltano). Era l'intenzione delle regole («come il bot oggi»); la frase «anche le chiusure» era sbagliata.
+3. Sul 2025-2026 i conti partono vuoti il 30 dicembre 2024 con 1.000 e 10.000 USDT (i pesi continuano dal 2021).
+Sviluppo 2021-2024: con i minimi il guadagno è circa quello senza minimi (rapporto 0,99-1,02) a 1.000 e a 10.000 USDT; ordini saltati dal 5% al 23%.

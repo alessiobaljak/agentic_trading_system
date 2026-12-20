@@ -1,0 +1,85 @@
+{
+ "commit": "337ed2b",
+ "giorni": 1456,
+ "controlli": {
+  "senza_minimi_contro_conto_delle_prove_G1": {
+   "ok": true,
+   "finale_mio": 18.077308138536154,
+   "finale_prove": 18.074575368138103,
+   "differenza_finale": 0.00015119416873643488,
+   "differenza_massima_sulla_curva": 0.0001519524581556908
+  },
+  "senza_minimi_contro_conto_delle_prove_G1_T1_s": {
+   "ok": true,
+   "finale_mio": 62.19436237626876,
+   "finale_prove": 62.1945185065157,
+   "differenza_finale": 2.510353817264388e-06,
+   "differenza_massima_sulla_curva": 7.640483623760908e-05
+  },
+  "senza_minimi_contro_conto_delle_prove_G1_T1_m": {
+   "ok": true,
+   "finale_mio": 26.06329667553678,
+   "finale_prove": 26.059263504847102,
+   "differenza_finale": 0.00015476917407619695,
+   "differenza_massima_sulla_curva": 0.00015510002584662175
+  },
+  "senza_minimi_contro_conto_delle_prove_F5": {
+   "ok": false,
+   "finale_mio": 30.843953601128057,
+   "finale_prove": 30.877946850479834,
+   "differenza_finale": 0.001100890856389647,
+   "differenza_massima_sulla_curva": 0.020354864525229166
+  },
+  "senza_minimi_contro_conto_delle_prove_F5_T1_s": {
+   "ok": false,
+   "finale_mio": 103.14694864817744,
+   "finale_prove": 97.93436575918084,
+   "differenza_finale": 0.0532252682558263,
+   "differenza_massima_sulla_curva": 0.05716404384129814
+  },
+  "capitale_fisso_280_contro_variante_A_148": {
+   "ok": true,
+   "sharpe_mio": 1.901024164157585,
+   "sharpe_148": 1.915538120429173,
+   "differenza": 0.014513956271588135,
+   "stessi_giorni": true,
+   "annuo_mio": 0.6285668211016232,
+   "annuo_148": 0.6334560775000001,
+   "discesa_mia": -0.2682146651002656,
+   "discesa_148": -0.2681350259477314,
+   "ordini_saltati_mio": 79024,
+   "ordini_voluti_mio": 88726
+  },
+  "prova_a_secco_chiuso_dal_2024": {
+   "ok": true,
+   "giorni": 364,
+   "saldi": {
+    "G1|senza_minimi": 2574.469835616651,
+    "G1|10000": 25883.441205528565,
+    "G1|1000": 2717.469739481449,
+    "G1 T1_s|senza_minimi": 3370.570711629552,
+    "G1 T1_s|10000": 33742.14750888212,
+    "G1 T1_s|1000": 3509.035490194912,
+    "G1 T1_m|senza_minimi": 2867.721653424187,
+    "G1 T1_m|10000": 28734.593856559582,
+    "G1 T1_m|1000": 3021.340702532521,
+    "F5|senza_minimi": 2466.89260944808,
+    "F5|10000": 24661.40459174061,
+    "F5|1000": 2485.0143169366133,
+    "F5 T1_s|senza_minimi": 3602.4828256472633,
+    "F5 T1_s|10000": 36059.00041998012,
+    "F5 T1_s|1000": 3629.693305726631
+   }
+  }
+ },
+ "per_capire_280_regola_bot": {
+  "sharpe": 1.9811469377268585,
+  "annuo": 0.6452565767251751,
+  "discesa": -0.26814298928716196
+ },
+ "tutti_passano": false,
+ "fallite": [
+  "senza_minimi_contro_conto_delle_prove_F5",
+  "senza_minimi_contro_conto_delle_prove_F5_T1_s"
+ ]
+}
