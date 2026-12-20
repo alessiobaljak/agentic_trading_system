@@ -1,0 +1,11 @@
+{
+ "giorni_distinti": 399,
+ "file_chiesti": 17596,
+ "scaricati_ora": 0,
+ "file_assenti_404": 0,
+ "errori_di_rete": 0,
+ "limiti": {
+  "giorni": 450,
+  "file": 20000
+ }
+}
