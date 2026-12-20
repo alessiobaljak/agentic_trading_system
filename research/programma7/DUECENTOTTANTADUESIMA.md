@@ -60,3 +60,13 @@ apertura la decide il proprietario.
 
 ## Conto delle prove
 3 varianti, nella famiglia della 275 («la tendenza del prezzo come filtro delle scelte del funding»).
+
+## Chiuso prima del calcolo (verifica di strategy-researcher, 20 dicembre 2026; letture della sessione principale)
+Si accettano **tutte le 17 proposte** di `verifica_duecentottantaduesima.md`, così come sono scritte lì (quel file fa parte delle regole). Le risposte alle
+quattro domande aperte, tutte come proposto:
+1. Il filtro dei giorni a rischio usa il **massimo per eccesso** (le comprate al loro massimo dell'ora, le vendute al minimo) e un **margine del 3%** sulla
+   soglia, con il minimo e il massimo del giorno dal pannello per le monete senza candele a 1 ora, e il controllo che ogni stop orario cada in un giorno a
+   rischio.
+2. Nei giorni letti al minuto il controllo al minuto **sostituisce** quello orario: uno stop orario non confermato dal prezzo mark non scatta, e si conta.
+3. Il punto 5 dei criteri è sul rendimento composto del 2022-2024, `(B − R)/(A − R)`; nell'esame le candidate sono B e C insieme.
+4. I file del mark a 1 minuto vanno in `research/programma7/risultati_duecentottantaduesima/mark_1m/`, ignorata da git (riga aggiunta a `.gitignore`).
