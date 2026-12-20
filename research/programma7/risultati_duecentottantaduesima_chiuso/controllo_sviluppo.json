@@ -1,0 +1,188 @@
+{
+ "commit": "b3468c5",
+ "controlli": {
+  "periodi_uguale_alla_282": {
+   "ok": true
+  },
+  "limiti_prima_passata": {
+   "ok": true,
+   "giorni_distinti": 405,
+   "file": 18012
+  },
+  "R_minuto_contro_serie_della_282": {
+   "ok": true,
+   "finale_mio": 28.299410690047058,
+   "finale_prova": 28.299410690047058,
+   "differenza_finale": 0.0,
+   "differenza_massima_giornaliera": 2.220446049250313e-16,
+   "giorni_fermi_uguali": true,
+   "stop_miei": [
+    [
+     18671,
+     3,
+     null
+    ],
+    [
+     19722,
+     20,
+     25
+    ]
+   ]
+  },
+  "A_minuto_contro_serie_della_282": {
+   "ok": true,
+   "finale_mio": 89.68980426515667,
+   "finale_prova": 89.68980426515667,
+   "differenza_finale": 0.0,
+   "differenza_massima_giornaliera": 2.220446049250313e-16,
+   "giorni_fermi_uguali": true,
+   "stop_miei": [
+    [
+     18671,
+     3,
+     null
+    ],
+    [
+     18872,
+     20,
+     46
+    ],
+    [
+     19872,
+     17,
+     1
+    ]
+   ],
+   "stop_attesi": [
+    [
+     18671,
+     3,
+     null
+    ],
+    [
+     18872,
+     20,
+     46
+    ],
+    [
+     19872,
+     17,
+     1
+    ]
+   ],
+   "stop_uguali": true
+  },
+  "B_minuto_contro_serie_della_282": {
+   "ok": true,
+   "finale_mio": 88.21748602131855,
+   "finale_prova": 88.21748602131855,
+   "differenza_finale": 0.0,
+   "differenza_massima_giornaliera": 2.220446049250313e-16,
+   "giorni_fermi_uguali": true,
+   "stop_miei": [
+    [
+     18671,
+     3,
+     null
+    ],
+    [
+     18872,
+     20,
+     46
+    ],
+    [
+     19872,
+     16,
+     58
+    ]
+   ],
+   "stop_attesi": [
+    [
+     18671,
+     3,
+     null
+    ],
+    [
+     18872,
+     20,
+     46
+    ],
+    [
+     19872,
+     16,
+     58
+    ]
+   ],
+   "stop_uguali": true
+  },
+  "C_minuto_contro_serie_della_282": {
+   "ok": true,
+   "finale_mio": 86.00199298774345,
+   "finale_prova": 86.00199298774345,
+   "differenza_finale": 0.0,
+   "differenza_massima_giornaliera": 2.220446049250313e-16,
+   "giorni_fermi_uguali": true,
+   "stop_miei": [
+    [
+     18671,
+     3,
+     null
+    ],
+    [
+     18872,
+     20,
+     46
+    ]
+   ],
+   "stop_attesi": [
+    [
+     18671,
+     3,
+     null
+    ],
+    [
+     18872,
+     20,
+     46
+    ]
+   ],
+   "stop_uguali": true
+  },
+  "nessun_file_nuovo_scaricato_dopo_la_precarica": {
+   "ok": true,
+   "giorni_letti": 399,
+   "file_chiesti": 17596,
+   "scaricati_in_questa_corsa": 0
+  },
+  "a_secco_R": {
+   "ok": true,
+   "composto_dal_2024": 1.5491890327928317,
+   "sharpe": 2.4634929945234405,
+   "discesa": -0.31770484008888633,
+   "stop_dal_2024": 0
+  },
+  "a_secco_A": {
+   "ok": true,
+   "composto_dal_2024": 2.505574532240173,
+   "sharpe": 2.6259055504779103,
+   "discesa": -0.3595872080493788,
+   "stop_dal_2024": 0
+  },
+  "a_secco_B": {
+   "ok": true,
+   "composto_dal_2024": 2.4506177398105664,
+   "sharpe": 2.6128887833401175,
+   "discesa": -0.3580578466592025,
+   "stop_dal_2024": 0
+  },
+  "a_secco_C": {
+   "ok": true,
+   "composto_dal_2024": 2.2738349837910596,
+   "sharpe": 2.520060424466881,
+   "discesa": -0.3481378846620127,
+   "stop_dal_2024": 0
+  }
+ },
+ "tutti_passano": true,
+ "fallite": []
+}
