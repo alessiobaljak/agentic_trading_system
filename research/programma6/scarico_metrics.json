@@ -5,9 +5,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "1000BONKUSDT": {
-"file": 8,
-"giorni": 951,
-"sha256": "e2acf3070f3105bd56bc4a348a5a880cc5a01191deb1f2b0e796263bfd9bb4bb"
+"file": 9,
+"giorni": 952,
+"sha256": "1d986ab6cae8b2979a61b250266eaa13780858802325fadde4bf0e52f50ed5dc"
 },
 "1000FLOKIUSDT": {
 "file": 0,
@@ -20,9 +20,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "1000PEPEUSDT": {
-"file": 8,
-"giorni": 1147,
-"sha256": "68bb75599039325081e38dad8f3cdcd187868f62ca2b6fbe53990826a5bdecbd"
+"file": 9,
+"giorni": 1148,
+"sha256": "31ec5ee5f96681b3e0357b325c4b46c8f5d0300ca6de7860d9b1d746419404e8"
 },
 "1000RATSUSDT": {
 "file": 0,
@@ -35,9 +35,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "1000SHIBUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "b949c38902a4e8576faa97289032f7be86bc195175f418fee08256f62e7a96e4"
+"file": 9,
+"giorni": 1841,
+"sha256": "d0e83a7c95233a7c699c8a846eaa49fc0ac89c9abebb40136dc84798afb86766"
 },
 "1000XECUSDT": {
 "file": 0,
@@ -55,9 +55,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "AAVEUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "edb924835e6d36850ff9aab59bff6dd6998b6967512a0b1886fd015092f5dc56"
+"file": 9,
+"giorni": 1841,
+"sha256": "8f4bd34da58c7109defe77e9bd4dbfdd4441a385dae327b15d28e18ac2e2f558"
 },
 "ACEUSDT": {
 "file": 0,
@@ -75,9 +75,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "ADAUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "4b374239a5211a70448497a3822fa5930a9b31bb48925c434d1414521b76f7c0"
+"file": 9,
+"giorni": 1841,
+"sha256": "b999a66c353e71c2edb73b4bcd7e90aa698ce88801be934f18b4012814a7bff0"
 },
 "AERGOUSDT": {
 "file": 0,
@@ -85,9 +85,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "AEROUSDT": {
-"file": 8,
-"giorni": 395,
-"sha256": "669c5bc0356884d51307ff76f293a015f178bdfb582476e3071b24b4a0b8d3e5"
+"file": 9,
+"giorni": 396,
+"sha256": "0fe1cd798242881c7eef53ac6fcd7feeaac88bed6755a1ffd5c8c36bddcb1ec9"
 },
 "AEVOUSDT": {
 "file": 0,
@@ -105,9 +105,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "AGTUSDT": {
-"file": 8,
-"giorni": 76,
-"sha256": "6171264750397d833967af7dc5a32c6857eab09ae388c22b92c7bef035c30de5"
+"file": 9,
+"giorni": 77,
+"sha256": "f4841b906287fe6d0dc112f4866b9bf73a1b38163cfb09f2cf7c534cd1ec341a"
 },
 "AI16ZUSDT": {
 "file": 0,
@@ -115,14 +115,14 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "AINUSDT": {
-"file": 8,
-"giorni": 97,
-"sha256": "9f38784366144acfe7d8fdcec71c926dad58494badd20eb95e77cdc06eb89eb6"
+"file": 9,
+"giorni": 98,
+"sha256": "3c08b65ec46b3a71c70b5265f4f52578a95fc9f0f4c389b5a19079cf55fd13b5"
 },
 "AIOTUSDT": {
-"file": 8,
-"giorni": 113,
-"sha256": "67b50695f90f9abbc7ea48ff281b91de4d3dad3ad844ac30b2f08e025b9c3e62"
+"file": 9,
+"giorni": 114,
+"sha256": "7bf4fb2086c77e1cbde52feabafd5d34ce35ba475a0237f568433969f3a14aa2"
 },
 "AIOUSDT": {
 "file": 0,
@@ -140,9 +140,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "AKEUSDT": {
-"file": 8,
-"giorni": 174,
-"sha256": "b46bba2f84ac0ee1f8240024d2b4ec0263a83f67fe6bcbb6eb13eb99771b6783"
+"file": 9,
+"giorni": 175,
+"sha256": "ff1fa573e810575079c3662bae0606245e7d186dc8dae05d602786df1b89c3b1"
 },
 "AKROUSDT": {
 "file": 0,
@@ -160,9 +160,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "ALGOUSDT": {
-"file": 41,
-"giorni": 1760,
-"sha256": "34c7a86da376be65051a7947ed52ae7baf35e3c4eb9ee38d43e1b890b20f9d52"
+"file": 42,
+"giorni": 1761,
+"sha256": "924141ef672e85fc938db819d26e066dac519c242fb237301bbc5ae34841f1e8"
 },
 "ALICEUSDT": {
 "file": 0,
@@ -220,14 +220,14 @@
 "sha256": "a47aca82b0997b128bf30fbb5439d261b17d7b7b507a3919a7949ed5e30c9c30"
 },
 "APTUSDT": {
-"file": 8,
-"giorni": 1350,
-"sha256": "cd8f58f1066266650bb11bf0f70200ffc59b013496cde9c6f3ffd834117dc404"
+"file": 9,
+"giorni": 1351,
+"sha256": "502a44b0d567c4b582c2317ce146fce04966464ba9cd77bb32e854c04a879804"
 },
 "ARBUSDT": {
-"file": 8,
-"giorni": 1196,
-"sha256": "dfbe93a74c4ba98e8fe9939e232311bd7cfd2e995b55017be12795d8a5793361"
+"file": 9,
+"giorni": 1197,
+"sha256": "3900481e47c919734c86dceae08eb7b7a1595d2d60dec16b9a28e6c1e222d911"
 },
 "ARCUSDT": {
 "file": 0,
@@ -235,9 +235,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "ARIAUSDT": {
-"file": 8,
-"giorni": 134,
-"sha256": "c98439b675591b4244baa4ecbcdef354c072b78a6e3770dcadfe7725f6e8e3b3"
+"file": 9,
+"giorni": 135,
+"sha256": "e2f307c23a40452ac858757f933186749ab9ba2ccbc0991c38dc0ad1a75bda02"
 },
 "ARKMUSDT": {
 "file": 0,
@@ -260,9 +260,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "ASTERUSDT": {
-"file": 8,
-"giorni": 279,
-"sha256": "1f4afe32cd1bebe085c7fadd9b219136fad5c5ad080977d6c0973218acca1dfd"
+"file": 9,
+"giorni": 280,
+"sha256": "3c37b638bcdbd760234c100d9b04425be508ab4e12594bfd6d0491c4415e1ac4"
 },
 "ASTRUSDT": {
 "file": 0,
@@ -280,9 +280,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "ATOMUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "697cb68ab9df916ad9f18ef2a73fd99fb5885f16726ff4aedf633f61c36b6350"
+"file": 9,
+"giorni": 1841,
+"sha256": "57c3abebe892b2087b6f7e74ee592fa04d38cb9f904290d5ed27e5811f656c77"
 },
 "AUCTIONUSDT": {
 "file": 0,
@@ -300,9 +300,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "AVAXUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "4f73d82450635f9220f526a5e4b7b8ec2829dcd922b9bb6d082c098db1a78d9e"
+"file": 9,
+"giorni": 1841,
+"sha256": "c194c6569be15963bf287517069e88649de06ad71dfeb7b7d3a0c87e30ba411c"
 },
 "AWEUSDT": {
 "file": 0,
@@ -355,9 +355,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "BARDUSDT": {
-"file": 41,
-"giorni": 99,
-"sha256": "a89e47675875fb4c674286b7938428f7c871e40421569c5527b4090bc37c3094"
+"file": 42,
+"giorni": 100,
+"sha256": "0a2af37e0e70e8d459912b51f9cba3a2b361c1eb2f1c85ad577d419dd8011f82"
 },
 "BASUSDT": {
 "file": 0,
@@ -375,9 +375,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "BCHUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "5917a21ae08ae4b17648bb3fe6a1a4ba0651bd3b622e75bab37e565cceab2c71"
+"file": 9,
+"giorni": 1841,
+"sha256": "c971de49a60df763d49af17859ad472e44348482d889129c289a7f7052d7e93c"
 },
 "BEAMXUSDT": {
 "file": 3,
@@ -420,9 +420,9 @@
 "sha256": "673c9eeecf99b1bf6251ffd976f11ba023eab0949ab782e39b553292b6ea10d8"
 },
 "BLESSUSDT": {
-"file": 8,
-"giorni": 150,
-"sha256": "1667f1907e38cbd18e48a97e57caf9fb2bf5a8b3eb610a21e2e3d8ac78cffcdb"
+"file": 9,
+"giorni": 151,
+"sha256": "28744d1afc21ac798f6db5a0be3676ee278088999508e201689ac3b9d5451956"
 },
 "BLURUSDT": {
 "file": 0,
@@ -440,9 +440,9 @@
 "sha256": "7e4235fab7a9d7f8c9555b305fa6c59866fd22ae22a9e04e88b35ccb3cc99604"
 },
 "BNBUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "8764c63ce3004243c793fe70a0ff2f57ba9c4006f29d126b13e9015355edbdca"
+"file": 9,
+"giorni": 1841,
+"sha256": "3e7223820b12d64a6ef45f92547cb5d42759fd5a639f211b784f86d381833c9e"
 },
 "BNXUSDT": {
 "file": 0,
@@ -480,9 +480,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "BTCUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "f0f5cf06b73f5434cb5a032ac6c066b0870beccda5114fd215641b2602e02ddb"
+"file": 9,
+"giorni": 1841,
+"sha256": "38cdca67a6babefaa378cadd64cf8d96b1908a4c84daa44d28a43f1141e14751"
 },
 "BTRUSDT": {
 "file": 0,
@@ -500,9 +500,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "BULLAUSDT": {
-"file": 8,
-"giorni": 245,
-"sha256": "42789fa3ab920cf178104e3a89936ff0fada97f84ec87424bda26ba9652a932e"
+"file": 9,
+"giorni": 246,
+"sha256": "3ee29ab3a9adbff2488ad98d6825571cb9a9b993f28275a79405988c66bc657c"
 },
 "C98USDT": {
 "file": 0,
@@ -595,9 +595,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "CRVUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "ecefd3758d3ac6a7972722638ba32f7d6cccdd1f75d4b4f208f02eef795b9225"
+"file": 9,
+"giorni": 1841,
+"sha256": "0957316e46b61f9d55419b5edc965c7be9a787e1509df620df416ebc43259f9b"
 },
 "CTKUSDT": {
 "file": 0,
@@ -620,9 +620,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "CYBERUSDT": {
-"file": 8,
-"giorni": 157,
-"sha256": "cb6e57fea19a4e48bf9cf639a2776f7665962fb1273f0bd4c7d6444e0f08612a"
+"file": 9,
+"giorni": 158,
+"sha256": "bde30e152e0518bb4e8c707fe5ca68244e98807a8b49ae14632bacc050954426"
 },
 "CYSUSDT": {
 "file": 0,
@@ -635,9 +635,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "DASHUSDT": {
-"file": 8,
-"giorni": 1072,
-"sha256": "e7a018947c7144e7fe5b9412dd53847ec26967a9b351330c0599b805e0aab8af"
+"file": 9,
+"giorni": 1073,
+"sha256": "3dcf6e868c291c98b834c96b597774441aeb58b2660c9daa8dc970d48e3874f0"
 },
 "DEGOUSDT": {
 "file": 0,
@@ -670,9 +670,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "DOGEUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "656a42d93a157458bf73c15ce25ec8c06f25347dac239eb21240d7b1c02e520d"
+"file": 9,
+"giorni": 1841,
+"sha256": "d9bd1e599979960c5f4e036a7b50535c7fb8297f97a03c81fd4c7e5b6c61596a"
 },
 "DOGSUSDT": {
 "file": 0,
@@ -690,9 +690,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "DOTUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "f7be84c7a51ee627d74df4c703734f3645b0489357f4125fd7b6d47148e7f17e"
+"file": 9,
+"giorni": 1841,
+"sha256": "53335d908b5edb22a77115d816e23075619ada1e7932b695fdc8bd86b2a9cc77"
 },
 "DRIFTUSDT": {
 "file": 0,
@@ -740,14 +740,14 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "ELSAUSDT": {
-"file": 41,
-"giorni": 41,
-"sha256": "fb98b45eadd76689e451dc55cb95686aa3bac606d3451e49144313b1b4295c22"
+"file": 42,
+"giorni": 42,
+"sha256": "498681536fae5d9bbdaedf6de34bd3921fc41eff69e68181a40b40aa492a1826"
 },
 "ENAUSDT": {
-"file": 8,
-"giorni": 818,
-"sha256": "fa1f1e89f5a498b749a45878b6ad799c0521623b4bf03989a4f8c35bbd1ee8bb"
+"file": 9,
+"giorni": 819,
+"sha256": "0281903d541f36cc1738735b1d5b34c045e908217233672bf217d5d23b85a76c"
 },
 "ENJUSDT": {
 "file": 0,
@@ -770,9 +770,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "ERAUSDT": {
-"file": 8,
-"giorni": 113,
-"sha256": "8e41ddc0830fad742853cabedc19d0531e036a886ca28ff148b8209ff195a83a"
+"file": 9,
+"giorni": 114,
+"sha256": "a68f4b7e886ccc2de1918ff8a80606bb590c7b98b4f5a207e0899ee872886042"
 },
 "ESPORTSUSDT": {
 "file": 0,
@@ -785,19 +785,19 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "ETCUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "e721146aaf28de92c97dee650fea8e6cadc6a4d52bee10b29b7e774c6f4a721f"
+"file": 9,
+"giorni": 1841,
+"sha256": "702901489502812dfda1ad2941d40ec97af2e065018573e2dd5550ec90650b1e"
 },
 "ETHFIUSDT": {
-"file": 8,
-"giorni": 832,
-"sha256": "7bd8627b54ca94ac08cff50942478fb7e49807b9f0769de29e5d9f410bbf60d2"
+"file": 9,
+"giorni": 833,
+"sha256": "18ae29b89d589bf74c9a62c0a6cd37c0833ffb2515329e90c91b70841a55980a"
 },
 "ETHUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "40442fe4b5aa1a77fe7e1106cda7d583d14f661117a4a9c4e2c0da34999da94d"
+"file": 9,
+"giorni": 1841,
+"sha256": "878812ca3ec1d088774b5f73e92d9ed6cd4b50ad0f188d7b9f2d1c49486bf1da"
 },
 "ETHWUSDT": {
 "file": 0,
@@ -810,19 +810,19 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "EVAAUSDT": {
-"file": 8,
-"giorni": 134,
-"sha256": "5c250168bd1b8c6df59cf4375dd7d3b84d8750e6ad845e853cee2635e207210f"
+"file": 9,
+"giorni": 135,
+"sha256": "edf01c945bea30ab0026cd8f6826771d1fab299a523c643f6e0a3e9f23e73eef"
 },
 "FARTCOINUSDT": {
-"file": 8,
-"giorni": 552,
-"sha256": "bf67cf0b12edc690386828f25660e96a8039661835afe94de334db4b7a245fd2"
+"file": 9,
+"giorni": 553,
+"sha256": "b2d6020cd7923a38aa7e4d7525f56079c3f79e355430999c2cbfc547430e797e"
 },
 "FETUSDT": {
-"file": 8,
-"giorni": 1259,
-"sha256": "3f6aaf9c939cab3f45828ccea09ef0d4a7e77f9df474bb2219b171c78e386d34"
+"file": 9,
+"giorni": 1260,
+"sha256": "d47442af5489b4e7d01922317fb630fd42dd46737eb2a75aa26fc3d13a79c793"
 },
 "FFUSDT": {
 "file": 0,
@@ -840,9 +840,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "FILUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "abf70737598e0ceb106f33abae27cdf36e049637064d509df731179ca34b0838"
+"file": 9,
+"giorni": 1841,
+"sha256": "36467c7e65796eb3446f509d3f329fb856cb4a241afbdfdb0c7906efd9f6753c"
 },
 "FLMUSDT": {
 "file": 0,
@@ -970,9 +970,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "HBARUSDT": {
-"file": 8,
-"giorni": 1788,
-"sha256": "e3d8dbe8f5b90b6fc78a52ec9b7b1e932583c2698c3f2b5aa98afcd5cc7262e8"
+"file": 9,
+"giorni": 1789,
+"sha256": "a47d2ad43f319aa5b14b98399a06eb29032206627cad7b7d6bfc18e466da765f"
 },
 "HEIUSDT": {
 "file": 0,
@@ -1030,29 +1030,29 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "HUMAUSDT": {
-"file": 8,
-"giorni": 141,
-"sha256": "234cb026eb89d92a97764ed93c4185dda4054d70079e798364c565d1df1d9a47"
+"file": 9,
+"giorni": 142,
+"sha256": "9b460c2d0108ed582833a981ba403e7b16c7d2e5195021c7be1202f452f3441a"
 },
 "HUSDT": {
-"file": 41,
-"giorni": 297,
-"sha256": "1163c6cf70844ff815ea5bd0ac0924e7da16404d0d636a62bf7853caa497f4c9"
+"file": 42,
+"giorni": 298,
+"sha256": "09c390e62c61bb52ee618cbf52c4c874b8e6f5396d231fd34c0bcc2a51f1cb9d"
 },
 "HYPEUSDT": {
-"file": 8,
-"giorni": 391,
-"sha256": "15a64641a22336b952fe298e31bc444d049ee67257baf8e1d5333ed98e537a4d"
+"file": 9,
+"giorni": 392,
+"sha256": "17f503a60058c17865db9d36ea1427c915e7ee8abc75edd5c86711a0f1a19b99"
 },
 "ICNTUSDT": {
-"file": 8,
-"giorni": 113,
-"sha256": "a6f9fc8f8fe567ae73bbab3829698c329fb2a1bb4ec909e1e02ea104b97a22fd"
+"file": 9,
+"giorni": 114,
+"sha256": "9e7cb5453b7c359b1a899e6200faac8a8022e2e3b53502d4b3e4df8423f0d3e1"
 },
 "ICPUSDT": {
-"file": 8,
-"giorni": 1542,
-"sha256": "51c0a06e3a3bdb8c3a5abafb892b3c8fbf093610ed5dda62300e48f0d66d910d"
+"file": 9,
+"giorni": 1543,
+"sha256": "1ef5cf4bf77e8f600bd721931f2cd7591fee1497b0f712fb5b6047f5f62a988f"
 },
 "ICXUSDT": {
 "file": 0,
@@ -1060,9 +1060,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "IDOLUSDT": {
-"file": 8,
-"giorni": 62,
-"sha256": "871f6c6c518942630e93096cd4aea4588a144d1238de6196677643a038cfce7c"
+"file": 9,
+"giorni": 63,
+"sha256": "9d6a2c9cc1b8b27582949ea29e2efd6b9549f383740fab0b9745ceec1e87418e"
 },
 "IDUSDT": {
 "file": 0,
@@ -1075,14 +1075,14 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "INITUSDT": {
-"file": 8,
-"giorni": 106,
-"sha256": "11a86f8fac602a80736be5aafc901b06dccd587a8d229d340d5db9314223d1bf"
+"file": 9,
+"giorni": 107,
+"sha256": "629b5d7a68d14a7ab786cbf36fc81b4d1443a0c6b46efe6c2eeaa941a71a98a5"
 },
 "INJUSDT": {
-"file": 8,
-"giorni": 1413,
-"sha256": "edc4f7e4a239fe432d9d62aad2a6e67593df26e61f16e8d39c6259a44cd79158"
+"file": 9,
+"giorni": 1414,
+"sha256": "423bf33bee6a0fdc6066a3589ea34ec4f4308f81461bc613c4638eb9f505fbc7"
 },
 "IOSTUSDT": {
 "file": 0,
@@ -1120,9 +1120,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "JCTUSDT": {
-"file": 8,
-"giorni": 76,
-"sha256": "f4d4a271fa9db1c6148c85c74658c7a30ac4f4d7d50e7836014c201f8f405e0a"
+"file": 9,
+"giorni": 77,
+"sha256": "d74f2bfa5479387f120bd68c1e8672806027cd723b0922ed54458c6dee981483"
 },
 "JELLYJELLYUSDT": {
 "file": 0,
@@ -1140,9 +1140,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "JUPUSDT": {
-"file": 8,
-"giorni": 876,
-"sha256": "7cca238384ee053d9e63f6211117a516c3da712d4323964f6059f48c857c5587"
+"file": 9,
+"giorni": 877,
+"sha256": "c8027609328f88b92896ee94ef18622bc5e65429d76bc58f139f64f709768217"
 },
 "KAIAUSDT": {
 "file": 0,
@@ -1160,9 +1160,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "KAVAUSDT": {
-"file": 41,
-"giorni": 969,
-"sha256": "a51fd883b45ec031c370dc8d7330a7c442778f1ed39348524db8015d1e2b9af1"
+"file": 42,
+"giorni": 970,
+"sha256": "51c22dcb3657a0d359f096d509a6450c9ae649e61eeac4eaa5aa84adb9c1a9f0"
 },
 "KEEPUSDT": {
 "file": 0,
@@ -1200,9 +1200,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "LABUSDT": {
-"file": 41,
-"giorni": 232,
-"sha256": "58844cdc38f103873e8b4bc4e415083b170e88f5f35008aec1d2d46eb4516b9c"
+"file": 42,
+"giorni": 233,
+"sha256": "c51465620de892d15168455981f4ef9edc5e2876fada7d0bca9fd104810ce13a"
 },
 "LAUSDT": {
 "file": 0,
@@ -1210,9 +1210,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "LDOUSDT": {
-"file": 8,
-"giorni": 1378,
-"sha256": "0674e6901cbb9bdae328d4fbf94bb4cdd82103be8f9418b22def0b0ae4e3d0c1"
+"file": 9,
+"giorni": 1379,
+"sha256": "4087bb0bcb91a27fe9ae32a37b8d19b8c204b5d08b25ee9c468fcb63c0ed8b64"
 },
 "LEVERUSDT": {
 "file": 0,
@@ -1230,9 +1230,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "LINKUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "aeeddb2a3922b05d0f20ffdf1d230d95fc0c11278502d6cada2e781722be7378"
+"file": 9,
+"giorni": 1841,
+"sha256": "8101bc9184544f756dd6de1b507459b21229e8b0da0c5c653d084849447fcd9b"
 },
 "LISTAUSDT": {
 "file": 0,
@@ -1240,9 +1240,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "LITUSDT": {
-"file": 8,
-"giorni": 873,
-"sha256": "7e20280a042b1480fc7a1195225caaaddbff04d5400bb22331a138e95596cb3f"
+"file": 9,
+"giorni": 874,
+"sha256": "cf0f34d4adcc60ee1994b6fee366af06f9d4bc8f1d2598d9e23532b3b2e10db0"
 },
 "LOOMUSDT": {
 "file": 0,
@@ -1270,9 +1270,9 @@
 "sha256": "dac6755354dfaaa0fad8229e8fa13c1a3937f04476fac286b8630f32c6bb8a7c"
 },
 "LTCUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "ef9fa6d4c25fdafec5fe4dfa3557a1130d99e030632ca154b8904dbec0a72e83"
+"file": 9,
+"giorni": 1841,
+"sha256": "b217c7feb989d693e3a680d92957a2e66f45c8ab55012c886f2591e2c8520027"
 },
 "LUNA2USDT": {
 "file": 0,
@@ -1295,9 +1295,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "MAGMAUSDT": {
-"file": 8,
-"giorni": 171,
-"sha256": "96c6f455b14708edc1855867065b2e198afb4fab1da84677a94cd902b8177ef7"
+"file": 9,
+"giorni": 172,
+"sha256": "8f43e2e3ca442f377f825892459791faa38bdd25877d78a645976c993ffd5847"
 },
 "MANAUSDT": {
 "file": 0,
@@ -1330,9 +1330,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "MEGAUSDT": {
-"file": 8,
-"giorni": 55,
-"sha256": "df5e839893beda20b8064cbd8602278100df08b097552ba129dce013b28659ce"
+"file": 9,
+"giorni": 56,
+"sha256": "463f358a29782dce1939816a45b5c8884138583a22dc3dd512160fc47b395af2"
 },
 "MEMEUSDT": {
 "file": 0,
@@ -1365,14 +1365,14 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "MMTUSDT": {
-"file": 41,
-"giorni": 92,
-"sha256": "4d648ee4085fe8dd1837fc1f2f4a0f9c47245f562c2afd43be559f3035e1203c"
+"file": 42,
+"giorni": 93,
+"sha256": "c68ea41777666f23b95f4f16eb3ebb45ada3eb433259c8bc0fbc4cc79c6c1842"
 },
 "MONUSDT": {
-"file": 8,
-"giorni": 204,
-"sha256": "42ed6cbec4e72951faeefcb4ea489a31696807475b2eece73c18cbc2345bb603"
+"file": 9,
+"giorni": 205,
+"sha256": "bad5c908ece38d18f492400936984c2dbf6a638f9bd593ea6d34e43217811720"
 },
 "MOODENGUSDT": {
 "file": 0,
@@ -1425,9 +1425,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "NEARUSDT": {
-"file": 8,
-"giorni": 1839,
-"sha256": "95e00af0c8004cb0a07e301880cc9b05b61f0e9e3aa3953375692772d4409802"
+"file": 9,
+"giorni": 1840,
+"sha256": "681c55543c991c317179dc0e2112fb02f7c327ad4302e6b722cde13608e054ea"
 },
 "NEIROETHUSDT": {
 "file": 0,
@@ -1450,9 +1450,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "NIGHTUSDT": {
-"file": 8,
-"giorni": 48,
-"sha256": "c02bbc0bfca94c055a340cc699fe8b6e8d975091d10569820d40f2f3d0291338"
+"file": 9,
+"giorni": 49,
+"sha256": "373b27d0973e5a02c8007dcb2cc8f4f4aa029c8b00e2d43b96207c3b3f111740"
 },
 "NILUSDT": {
 "file": 0,
@@ -1510,14 +1510,14 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "ONDOUSDT": {
-"file": 8,
-"giorni": 888,
-"sha256": "1eb24cefb2b2cda2f3bf17acf58b2f822b5d8cfb8adec78f5785936ec1e2c354"
+"file": 9,
+"giorni": 889,
+"sha256": "897e387eb20e26c066387758575d4b814eb39019413f5a13927ba1d28ca58631"
 },
 "ONEUSDT": {
-"file": 8,
-"giorni": 621,
-"sha256": "83875e6ac14432325d1c02d6607271393d47a5d6dd26a2422d951c90c434f849"
+"file": 9,
+"giorni": 622,
+"sha256": "20c4af96a4791a7c6f3b1e1a1fadad4fca9671703c1f949e0b0d034a2192f306"
 },
 "ONGUSDT": {
 "file": 0,
@@ -1530,9 +1530,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "ONUSDT": {
-"file": 8,
-"giorni": 120,
-"sha256": "9e44953a198d25b766c0f18e0471385e94300cd94ceaee0a71696ccea9210a5e"
+"file": 9,
+"giorni": 121,
+"sha256": "71d3f45ffb4c5a3b20bd9f537ec7cf13f55af9e73427d6b2d68f5cf49cfc4d14"
 },
 "OPENUSDT": {
 "file": 0,
@@ -1540,9 +1540,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "OPUSDT": {
-"file": 8,
-"giorni": 1490,
-"sha256": "13bf843747bae3d78dbe7350b95aa90cffb9f736d2f3582bb87e99c92c532eba"
+"file": 9,
+"giorni": 1491,
+"sha256": "9165c0afe77ac92703b25292ea2d5f1434f7848f0d004cd79fc0df61e25b713f"
 },
 "ORBSUSDT": {
 "file": 0,
@@ -1570,9 +1570,9 @@
 "sha256": "a6dfa016ba30777314055d3e7a229b624eaf4674d67999870d934553b9a4ece8"
 },
 "PENGUUSDT": {
-"file": 8,
-"giorni": 559,
-"sha256": "8820b06348cd81cc2753304b766da85fa0ebc8b6fbfd7d1d8fc9fbf2cd317ef1"
+"file": 9,
+"giorni": 560,
+"sha256": "ba76d19add39695eca091ea79c705f0988abe9e56434c657ce37da498200a73f"
 },
 "PEOPLEUSDT": {
 "file": 0,
@@ -1595,9 +1595,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "PIEVERSEUSDT": {
-"file": 8,
-"giorni": 85,
-"sha256": "c334e1c0ea8c364314a9bc9263169e386592d148a0973a79ec814738b072d83d"
+"file": 9,
+"giorni": 86,
+"sha256": "391346d56e80b91d07a3fbf8e8dc2d5dc4361ef78ffd551ae11083564fde66c8"
 },
 "PIPPINUSDT": {
 "file": 0,
@@ -1650,9 +1650,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "PROMUSDT": {
-"file": 8,
-"giorni": 148,
-"sha256": "9f893170e7ee1680e07b4db2b35fa44f5186816bd4bfd2768e39cfb9f77ae3bb"
+"file": 9,
+"giorni": 149,
+"sha256": "751096269dd87e96a2386eced5f8ff32c51788b43d75658af69749a772fa5d71"
 },
 "PTBUSDT": {
 "file": 0,
@@ -1660,19 +1660,19 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "PUMPUSDT": {
-"file": 8,
-"giorni": 356,
-"sha256": "a0c0279b54b668bedf7a0aee53fdfc1520944f8bd6a712d1d4de844297155803"
+"file": 9,
+"giorni": 357,
+"sha256": "33de39d34da63aa8e7e0909d8e6e8d41cff70d7064815cded2c76dac3931cdf6"
 },
 "PYTHUSDT": {
-"file": 8,
-"giorni": 725,
-"sha256": "7c1a6aa4a6292a5560e50f854e29d91b24516a30db2deec18d6271201c771652"
+"file": 9,
+"giorni": 726,
+"sha256": "54c29dadfa9bbfe195d015b4189c1b3fe057d6fddb3fd18fbaca44489391847a"
 },
 "QNTUSDT": {
-"file": 8,
-"giorni": 127,
-"sha256": "a432f07632710901e6c5174ffa2a9c0aa3816aaba30ab7ed2a96622cecd7b7ef"
+"file": 9,
+"giorni": 128,
+"sha256": "c9a79a8729d5a5f1103baad78114b09413ffc258549e397c975b7e2cc7b999fa"
 },
 "QTUMUSDT": {
 "file": 0,
@@ -1700,9 +1700,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "RAYSOLUSDT": {
-"file": 8,
-"giorni": 239,
-"sha256": "f346be8fefee9f5b585793dc9d8c856b3c935b65e732ef187f55a4bc2210799e"
+"file": 9,
+"giorni": 240,
+"sha256": "80cadc3ee512cb410558e631ae626378361020166a741b362ff963592b0450be"
 },
 "RAYUSDT": {
 "file": 0,
@@ -1725,9 +1725,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "RENDERUSDT": {
-"file": 8,
-"giorni": 699,
-"sha256": "7ede7a8275b8b8133811e52bb14f843077aff66d39cb46f66479bdaaea7f96e5"
+"file": 9,
+"giorni": 700,
+"sha256": "7c3e94f7b95ce37e3a2109353a38c4c8de36534f91c19fbfbdfbf24f690fbfa4"
 },
 "RENUSDT": {
 "file": 0,
@@ -1750,9 +1750,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "RIVERUSDT": {
-"file": 41,
-"giorni": 218,
-"sha256": "b3088746892caaf1a8a9d2ae1781dd058d983c54e320bf591e26e08e454c34b9"
+"file": 42,
+"giorni": 219,
+"sha256": "e3b95e659a67e82c19efd7a967ef50fa04a8423b785361c0870398794ccc18ab"
 },
 "RLCUSDT": {
 "file": 0,
@@ -1800,9 +1800,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "SANDUSDT": {
-"file": 8,
-"giorni": 1763,
-"sha256": "d5b0f2488564c45b82003bdc8f448ec4915fb3d14debed606ea44df8b7491e8a"
+"file": 9,
+"giorni": 1764,
+"sha256": "3f785ea4feffff954f015a9cb83206323fc49acf67a23e4d046b1be46155886c"
 },
 "SCUSDT": {
 "file": 0,
@@ -1810,9 +1810,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "SEIUSDT": {
-"file": 8,
-"giorni": 1049,
-"sha256": "c79cb5aa0c8a6b65f1c8fbdc921eecbf07e1f6537412bb97057886e052a8d3b9"
+"file": 9,
+"giorni": 1050,
+"sha256": "184231484be5c80f740bfc370ae441a3df199b42ca2706cdcf4b8aedd585e4c2"
 },
 "SFPUSDT": {
 "file": 0,
@@ -1840,9 +1840,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "SKYUSDT": {
-"file": 41,
-"giorni": 71,
-"sha256": "970bb477b364e9439deb866ede90496a1586d44131bc59745f35e5ecc5135689"
+"file": 42,
+"giorni": 72,
+"sha256": "4e4f524834d086f1f56f234d3b6d22f355740c48ed7306c93be5a4c157a6d0a8"
 },
 "SNXUSDT": {
 "file": 0,
@@ -1850,9 +1850,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "SOLUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "e663a46090bcb3fd2d92a0a6b97afa4945207c78e22c639798eee39cd0acdc7a"
+"file": 9,
+"giorni": 1841,
+"sha256": "370a8ec49b76d2a5bbc3e75206073c4a42f0381832fc1de0485698da8376af43"
 },
 "SOONUSDT": {
 "file": 0,
@@ -1860,9 +1860,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "SOPHUSDT": {
-"file": 8,
-"giorni": 55,
-"sha256": "d7a45460ea4e61fc24a878c547c198c76bebaa42703c854fd931fb72d2277cf5"
+"file": 9,
+"giorni": 56,
+"sha256": "7acc1c4b91d94ea4511dac03140fe6b415c27d037c6d79d62483e7b826070b69"
 },
 "SPELLUSDT": {
 "file": 0,
@@ -1920,19 +1920,19 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "STRKUSDT": {
-"file": 8,
-"giorni": 773,
-"sha256": "165654b810b36beceae30368fca2ccb32e3f628f17d1f780c582cd34790349c0"
+"file": 9,
+"giorni": 774,
+"sha256": "447982a8774b3e0ed9b78c1d6f8e7e045839ac134a8eb2412da411a012aa1eb8"
 },
 "STXUSDT": {
-"file": 8,
-"giorni": 919,
-"sha256": "5bfd4e837865748a6a9118f8bfe61ab28c038a1916929d73b22eee247e151a9d"
+"file": 9,
+"giorni": 920,
+"sha256": "a7b17e3abaf491d05359a6f805151eed6143a6b9f049f4325910f71da49e0f04"
 },
 "SUIUSDT": {
-"file": 8,
-"giorni": 1153,
-"sha256": "ec12394ebce815c0e94a10a0b7a4c794f30b62a38ee508e7ffa9a5fa44e32d5a"
+"file": 9,
+"giorni": 1154,
+"sha256": "d6ee71c8ab5e97ca15e8ad90af4d58ea4a6a36d28c09f6b5cf9018fcdc3c35dd"
 },
 "SUPERUSDT": {
 "file": 0,
@@ -1975,9 +1975,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "TAOUSDT": {
-"file": 8,
-"giorni": 811,
-"sha256": "8e77564338147ee7eee2020f925729f3bfcbf6afb504724525664fbe51230f49"
+"file": 9,
+"giorni": 812,
+"sha256": "8db2bc8f03419c3ea7897c0c3c7a65049d6c4dc73565b8bd45dfe3adca1aa113"
 },
 "THETAUSDT": {
 "file": 0,
@@ -1990,9 +1990,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "TIAUSDT": {
-"file": 8,
-"giorni": 972,
-"sha256": "e2061a3f2e32b2897cff82f0d93057bab22c9f134c9d99dc33a7338552a2f03b"
+"file": 9,
+"giorni": 973,
+"sha256": "d7c3240d08aed3f1c7d5d6a1229ad355db8925eed7e1b6bff78fef636d3f1b01"
 },
 "TLMUSDT": {
 "file": 0,
@@ -2030,9 +2030,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "TRUMPUSDT": {
-"file": 8,
-"giorni": 524,
-"sha256": "56fe0501e98a84510eaadb33d5c9992a83556be9621a3a7620b5fc1937661e8c"
+"file": 9,
+"giorni": 525,
+"sha256": "124978c97bd91510487f766ae64b1116776413bf37565480ddcb521716dd526d"
 },
 "TRUUSDT": {
 "file": 0,
@@ -2040,9 +2040,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "TRXUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "45298e7cc255619cb5672c85349eb958456fec6e4ec4558027cf258529f29aff"
+"file": 9,
+"giorni": 1841,
+"sha256": "2b98b58af95d03efd1d81efdc6551d55ef7674d239206dd0ce578865236873e4"
 },
 "TSTUSDT": {
 "file": 0,
@@ -2065,9 +2065,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "UAIUSDT": {
-"file": 8,
-"giorni": 148,
-"sha256": "5e4818b9bd650e15b21dec3d07c768919b85d31ca32c31c40c70e2f36a762b07"
+"file": 9,
+"giorni": 149,
+"sha256": "454bad698120951b3fe2caa26de3e9993dae5c262fc4b139a0472e50a0e1a25c"
 },
 "UBUSDT": {
 "file": 0,
@@ -2085,14 +2085,14 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "UNIUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "441c4a225ac8ae919962817e4d63282be0fe0793a02a2c2c25170d309bd1e63d"
+"file": 9,
+"giorni": 1841,
+"sha256": "3f36f50c1f8a00038ebcdffbceea2df1e565f261d0d51c394b659064f6bb7769"
 },
 "USELESSUSDT": {
-"file": 8,
-"giorni": 215,
-"sha256": "7e29c47ae94b627b5e0dbe8376dcf3edfa444a9498e47f2db58fccd1e26ac680"
+"file": 9,
+"giorni": 216,
+"sha256": "d9bb352f612a8ac7a93a5ada6cd8282b1a60b34e9c93a4c5c38ec55dcc10cedb"
 },
 "USTCUSDT": {
 "file": 0,
@@ -2140,9 +2140,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "VIRTUALUSDT": {
-"file": 8,
-"giorni": 566,
-"sha256": "b0fd896e84bd30101786c7aeb46d2d55d8229352edc29c87eef16ee409c5ed11"
+"file": 9,
+"giorni": 567,
+"sha256": "08457201a1b2ebee6b9f7db5cabc2dc4fe2b264317641e2a54ff13ef323863f2"
 },
 "VOXELUSDT": {
 "file": 0,
@@ -2155,9 +2155,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "VVVUSDT": {
-"file": 8,
-"giorni": 321,
-"sha256": "cfdf4d5ebd55cbebef3f9e60a282893c85e191c32d4c74ecb5e1dde9cae0242b"
+"file": 9,
+"giorni": 322,
+"sha256": "e8d7de8ad9ae1824b1085ba1f9bac56b0bd6d595e61043a925f29b8c22681fb1"
 },
 "WALUSDT": {
 "file": 0,
@@ -2170,19 +2170,19 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "WIFUSDT": {
-"file": 8,
-"giorni": 895,
-"sha256": "47fe3d219f252999df7e8734615543039dba5a4e92491f27b4f91b30a337ce30"
+"file": 9,
+"giorni": 896,
+"sha256": "023b8a452fba165c13b94eba1b7f410bec1ea3296d648aba50cc42630ef0f257"
 },
 "WLDUSDT": {
-"file": 8,
-"giorni": 1070,
-"sha256": "ee03dbfcb0145c4720f7807638b7b4806c9c0ea57e460b0a5137216802be7fdc"
+"file": 9,
+"giorni": 1071,
+"sha256": "a6cbf52e214b775bccf7e9dd6bb52b1b5763174baa7d74bcc735a934ce8b867a"
 },
 "WLFIUSDT": {
-"file": 8,
-"giorni": 307,
-"sha256": "0e1fec7a243e03c735ea118567f0c62f2f5a08daa651332f659f7b6fe13303ff"
+"file": 9,
+"giorni": 308,
+"sha256": "60decf61a2fa228de0cf4bedd63c2ce7529c8e39a2e4a43b6eed591ba37f7390"
 },
 "WOOUSDT": {
 "file": 0,
@@ -2205,24 +2205,24 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "XLMUSDT": {
-"file": 8,
-"giorni": 1827,
-"sha256": "a698cda200fc9a02a8ab9711419c8e4340fd710727295e389fea8509753dc0bc"
+"file": 9,
+"giorni": 1828,
+"sha256": "34d023c75066078101f441285635023bf8e43f4ca34a4213c704e3bc6bd84578"
 },
 "XMRUSDT": {
-"file": 8,
-"giorni": 1585,
-"sha256": "395bf85414ece6fc1363181bc0ceeb5c6529a0888e158d04ae8072a8811c1334"
+"file": 9,
+"giorni": 1586,
+"sha256": "0bd199b04405ab662f0e226407bad6895dd2c640a3ba4705cfe3b42046bc5b73"
 },
 "XPLUSDT": {
-"file": 8,
-"giorni": 307,
-"sha256": "d03167961766832af5d239af85cf1d200c5a01fc7a1a68cf484d5e695b960aa7"
+"file": 9,
+"giorni": 308,
+"sha256": "8d458f1e46607a91f4408a8b216d31ae9db10952f2d7fa7a3fcecb6fb43a9d65"
 },
 "XRPUSDT": {
-"file": 8,
-"giorni": 1840,
-"sha256": "3b4a982e70f367f955cad52ce2d504d48c305875bb04daee7d193893afbccf46"
+"file": 9,
+"giorni": 1841,
+"sha256": "1b8026957faa26f85ab4052a71f594c7bf6c50289c7a95d3d2e40cfb066f98ee"
 },
 "XTZUSDT": {
 "file": 0,
@@ -2265,9 +2265,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "ZECUSDT": {
-"file": 8,
-"giorni": 1358,
-"sha256": "1db4b55967649d35e67b2b7afc63a8d4bf8cd731dec7f641afd9363b13f93f07"
+"file": 9,
+"giorni": 1359,
+"sha256": "c8a04e4cbe785f05472bbd7e0edd2a584d4ba792d6a4ef75ececb120a53cd46e"
 },
 "ZENUSDT": {
 "file": 0,
@@ -2295,9 +2295,9 @@
 "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 },
 "ZROUSDT": {
-"file": 8,
-"giorni": 689,
-"sha256": "aa0567247d681e866803d23bb539cf6a5ee2de41b2ad34ca754bcdeac4049800"
+"file": 9,
+"giorni": 690,
+"sha256": "1560a57304a506d0a4f9d8926aa23d57f119b565e1617ca846d70b57557d77e7"
 },
 "ZRXUSDT": {
 "file": 0,
