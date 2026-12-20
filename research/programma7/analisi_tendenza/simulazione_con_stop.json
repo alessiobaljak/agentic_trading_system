@@ -159,9 +159,148 @@
    }
   ]
  },
- "F5 con la tendenza e il tetto": {
-  "manca": [
-   "/home/user/agentic_trading_system/research/programma7/risultati_duecentottantaduesima_chiuso/giorni_F5T_C_chiuso.csv.gz"
+ "F5 con la tendenza, stop al minuto": {
+  "stop_controllato": "minuto",
+  "dal": "2021-01-04",
+  "al": "2026-12-13",
+  "saldo_fine_anno_da_1000": {
+   "2021": 3644.3237128695364,
+   "2022": 8800.125933418769,
+   "2023": 25584.908676251736,
+   "2024": 90829.2143785657,
+   "2025": 447726.580180885,
+   "2026": 2239758.8252495523
+  },
+  "saldo_finale": {
+   "1000": 2239758.8252495523,
+   "10000": 22397588.25249552
+  },
+  "discesa_massima_fine_giorno": -0.3686859074421607,
+  "stop": [
+   {
+    "giorno": "2021-02-13",
+    "giorni_fermo": 8,
+    "discesa_dal_massimo": -0.3434105027530544,
+    "ripartenza": "2021-02-22"
+   },
+   {
+    "giorno": "2021-09-02",
+    "giorni_fermo": 3,
+    "discesa_dal_massimo": -0.34947087492283835,
+    "ripartenza": "2021-09-06"
+   },
+   {
+    "giorno": "2024-05-29",
+    "giorni_fermo": 4,
+    "discesa_dal_massimo": -0.3461706983798125,
+    "ripartenza": "2024-06-03"
+   },
+   {
+    "giorno": "2026-09-02",
+    "giorni_fermo": 4,
+    "discesa_dal_massimo": -0.3686859074421607,
+    "ripartenza": "2026-09-07"
+   }
+  ]
+ },
+ "F5 con la tendenza e il tetto 50%": {
+  "stop_controllato": "minuto",
+  "dal": "2021-01-04",
+  "al": "2026-12-13",
+  "saldo_fine_anno_da_1000": {
+   "2021": 3644.3237128695364,
+   "2022": 8800.125933418769,
+   "2023": 25565.708134962435,
+   "2024": 89338.19195412518,
+   "2025": 439768.52592804504,
+   "2026": 2232702.966394004
+  },
+  "saldo_finale": {
+   "1000": 2232702.966394004,
+   "10000": 22327029.66394004
+  },
+  "discesa_massima_fine_giorno": -0.3762992984686885,
+  "stop": [
+   {
+    "giorno": "2021-02-13",
+    "giorni_fermo": 8,
+    "discesa_dal_massimo": -0.3434105027530544,
+    "ripartenza": "2021-02-22"
+   },
+   {
+    "giorno": "2021-09-02",
+    "giorni_fermo": 3,
+    "discesa_dal_massimo": -0.34947087492283835,
+    "ripartenza": "2021-09-06"
+   },
+   {
+    "giorno": "2024-05-29",
+    "giorni_fermo": 4,
+    "discesa_dal_massimo": -0.3446115962968529,
+    "ripartenza": "2024-06-03"
+   },
+   {
+    "giorno": "2026-09-02",
+    "giorni_fermo": 4,
+    "discesa_dal_massimo": -0.3762992984686885,
+    "ripartenza": "2026-09-07"
+   }
+  ]
+ },
+ "F5 con la tendenza e il tetto 30%": {
+  "stop_controllato": "minuto",
+  "dal": "2021-01-04",
+  "al": "2026-12-13",
+  "saldo_fine_anno_da_1000": {
+   "2021": 3245.4985723779523,
+   "2022": 8175.715263961889,
+   "2023": 26269.495381882727,
+   "2024": 87094.55352331855,
+   "2025": 484637.22270960023,
+   "2026": 1634648.3854458404
+  },
+  "saldo_finale": {
+   "1000": 1634648.3854458404,
+   "10000": 16346483.854458405
+  },
+  "discesa_massima_fine_giorno": -0.5278819489803672,
+  "stop": [
+   {
+    "giorno": "2021-02-13",
+    "giorni_fermo": 8,
+    "discesa_dal_massimo": -0.3434124653453272,
+    "ripartenza": "2021-02-22"
+   },
+   {
+    "giorno": "2021-09-02",
+    "giorni_fermo": 3,
+    "discesa_dal_massimo": -0.3502356327065874,
+    "ripartenza": "2021-09-06"
+   },
+   {
+    "giorno": "2025-03-23",
+    "giorni_fermo": 7,
+    "discesa_dal_massimo": -0.26382112895429566,
+    "ripartenza": "2025-03-31"
+   },
+   {
+    "giorno": "2026-07-03",
+    "giorni_fermo": 2,
+    "discesa_dal_massimo": -0.2254695806701228,
+    "ripartenza": "2026-07-06"
+   },
+   {
+    "giorno": "2026-08-06",
+    "giorni_fermo": 3,
+    "discesa_dal_massimo": -0.4033582011639888,
+    "ripartenza": "2026-08-10"
+   },
+   {
+    "giorno": "2026-09-02",
+    "giorni_fermo": 4,
+    "discesa_dal_massimo": -0.5278819489803672,
+    "ripartenza": "2026-09-07"
+   }
   ]
  }
 }

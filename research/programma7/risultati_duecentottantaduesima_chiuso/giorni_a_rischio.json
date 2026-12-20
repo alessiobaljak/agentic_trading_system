@@ -8,8 +8,8 @@
  "giorni_distinti": 572,
  "file_da_leggere": 26461,
  "limiti": {
-  "giorni": 450,
-  "file": 20000
+  "giorni": 650,
+  "file": 30000
  },
  "giorni_nel_chiuso": 167
 }

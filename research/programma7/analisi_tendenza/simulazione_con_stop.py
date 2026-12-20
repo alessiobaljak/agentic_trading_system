@@ -25,8 +25,12 @@ SERIE = {
                                   "ora"),
     "F5": ("risultati_duecentocinquantasettesima/base_F5.csv.gz", "risultati_duecentosettantottesima_chiuso/giorni_F5_base_tocco.csv.gz", "ora"),
     "F5 con la tendenza": ("risultati_duecentosettantottesima/giorni_F5_T1_s.csv.gz", "risultati_duecentosettantottesima_chiuso/giorni_F5_T1_s_tocco.csv.gz", "ora"),
-    "F5 con la tendenza e il tetto": ("risultati_duecentottantaduesima/giorni_F5T_C.csv.gz", "risultati_duecentottantaduesima_chiuso/giorni_F5T_C_chiuso.csv.gz",
-                                      "minuto"),
+    "F5 con la tendenza, stop al minuto": ("risultati_duecentottantaduesima/giorni_F5T_A.csv.gz",
+                                           "risultati_duecentottantaduesima_chiuso/giorni_F5T_A_chiuso.csv.gz", "minuto"),
+    "F5 con la tendenza e il tetto 50%": ("risultati_duecentottantaduesima/giorni_F5T_B.csv.gz", "risultati_duecentottantaduesima_chiuso/giorni_F5T_B_chiuso.csv.gz",
+                                          "minuto"),
+    "F5 con la tendenza e il tetto 30%": ("risultati_duecentottantaduesima/giorni_F5T_C.csv.gz", "risultati_duecentottantaduesima_chiuso/giorni_F5T_C_chiuso.csv.gz",
+                                          "minuto"),
 }
 CAPITALI = (1000.0, 10000.0)
 

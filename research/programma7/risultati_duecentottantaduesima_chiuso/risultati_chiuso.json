@@ -1,0 +1,532 @@
+{
+ "commit": "94651db",
+ "ultimo_giorno": 20800,
+ "ultimo_giorno_data": "2026-12-13",
+ "giorni": 714,
+ "tetto": {
+  "B": {
+   "tetto": 0.5,
+   "peso_massimo_lunedi": 0.5,
+   "righe_con_contanti": 0
+  },
+  "C": {
+   "tetto": 0.3,
+   "peso_massimo_lunedi": 0.3000000000000003,
+   "righe_con_contanti": 0
+  }
+ },
+ "serie": {
+  "R": {
+   "giorni": 714,
+   "composto": 2.407970455730333,
+   "per_anno": {
+    "2024": 0.012703897870459668,
+    "2025": 0.9578916437603464,
+    "2026": 0.718797394763508
+   },
+   "sharpe_365": 1.7512614599656648,
+   "discesa_al_minuto_dove_letto": -0.4501276959272684,
+   "stop_nel_periodo": [
+    [
+     20671,
+     "2026-08-06",
+     5,
+     31
+    ]
+   ],
+   "stop_tutti_dal_2021": 3,
+   "peso_massimo_lunedi": 0.43512021869499745,
+   "peso_massimo_settimana": 0.4554690147008541,
+   "peso_massimo_settimana_moneta_e_data": [
+    "TRXUSDT",
+    "2026-10-26"
+   ],
+   "settimane_oltre_90": 0,
+   "dal_2021_capitale_finale_per_1": 99.36926058192823,
+   "dal_2021_discesa_giornaliera": -0.4372528600552439,
+   "statistiche_minuti": {
+    "giorni_letti": 381,
+    "giorni_non_letti_per_monete_mancanti": [],
+    "stop_orari_non_confermati": 0,
+    "stop_al_minuto_senza_stop_orario": 1,
+    "stop_al_minuto": 3,
+    "stop_orari_nei_giorni_non_letti": 0,
+    "monete_mancanti_sotto_5": 0
+   },
+   "capitale_finale_da_1000": 99369.26058192823,
+   "capitale_finale_da_10000": 993692.6058192824,
+   "stop_orario_nel_periodo": [
+    [
+     20671,
+     6
+    ]
+   ]
+  },
+  "A": {
+   "giorni": 714,
+   "composto": 23.97227910797841,
+   "per_anno": {
+    "2024": 0.012703897870459668,
+    "2025": 3.9293234918316964,
+    "2026": 4.00251475877232
+   },
+   "sharpe_365": 2.8544339122882865,
+   "discesa_al_minuto_dove_letto": -0.36637228157401536,
+   "stop_nel_periodo": [
+    [
+     20698,
+     "2026-09-02",
+     21,
+     44
+    ]
+   ],
+   "stop_tutti_dal_2021": 4,
+   "peso_massimo_lunedi": 0.8284399024253237,
+   "peso_massimo_settimana": 0.9961454861314554,
+   "peso_massimo_settimana_moneta_e_data": [
+    "WLDUSDT",
+    "2026-08-17"
+   ],
+   "settimane_oltre_90": 1,
+   "dal_2021_capitale_finale_per_1": 2307.713600188164,
+   "dal_2021_discesa_giornaliera": -0.36868590744216145,
+   "statistiche_minuti": {
+    "giorni_letti": 319,
+    "giorni_non_letti_per_monete_mancanti": [],
+    "stop_orari_non_confermati": 0,
+    "stop_al_minuto_senza_stop_orario": 2,
+    "stop_al_minuto": 4,
+    "stop_orari_nei_giorni_non_letti": 0,
+    "monete_mancanti_sotto_5": 0
+   },
+   "capitale_finale_da_1000": 2307713.600188164,
+   "capitale_finale_da_10000": 23077136.00188164,
+   "stop_orario_nel_periodo": []
+  },
+  "B": {
+   "giorni": 714,
+   "composto": 24.30907495883913,
+   "per_anno": {
+    "2024": 0.012703897870459668,
+    "2025": 3.9225142831842907,
+    "2026": 4.076995816565788
+   },
+   "sharpe_365": 2.8242201781145537,
+   "discesa_al_minuto_dove_letto": -0.372499071678705,
+   "stop_nel_periodo": [
+    [
+     20698,
+     "2026-09-02",
+     21,
+     44
+    ]
+   ],
+   "stop_tutti_dal_2021": 4,
+   "peso_massimo_lunedi": 0.5,
+   "peso_massimo_settimana": 0.6848594499739763,
+   "peso_massimo_settimana_moneta_e_data": [
+    "ASTERUSDT",
+    "2026-08-17"
+   ],
+   "settimane_oltre_90": 0,
+   "dal_2021_capitale_finale_per_1": 2300.4436650244334,
+   "dal_2021_discesa_giornaliera": -0.3762992984686895,
+   "statistiche_minuti": {
+    "giorni_letti": 324,
+    "giorni_non_letti_per_monete_mancanti": [],
+    "stop_orari_non_confermati": 0,
+    "stop_al_minuto_senza_stop_orario": 1,
+    "stop_al_minuto": 4,
+    "stop_orari_nei_giorni_non_letti": 0,
+    "monete_mancanti_sotto_5": 0
+   },
+   "capitale_finale_da_1000": 2300443.6650244333,
+   "capitale_finale_da_10000": 23004436.650244333,
+   "stop_orario_nel_periodo": []
+  },
+  "C": {
+   "giorni": 714,
+   "composto": 18.007098889891125,
+   "per_anno": {
+    "2024": 0.012703897870459668,
+    "2025": 4.564495173396112,
+    "2026": 2.3729319764308103
+   },
+   "sharpe_365": 2.3554516007887965,
+   "discesa_al_minuto_dove_letto": -0.557449283544351,
+   "stop_nel_periodo": [
+    [
+     20170,
+     "2025-03-23",
+     13,
+     0
+    ],
+    [
+     20637,
+     "2026-07-03",
+     22,
+     23
+    ],
+    [
+     20671,
+     "2026-08-06",
+     5,
+     36
+    ],
+    [
+     20698,
+     "2026-09-02",
+     21,
+     44
+    ]
+   ],
+   "stop_tutti_dal_2021": 6,
+   "peso_massimo_lunedi": 0.30000000000000027,
+   "peso_massimo_settimana": 0.5403209124467075,
+   "peso_massimo_settimana_moneta_e_data": [
+    "ACEUSDT",
+    "2026-08-17"
+   ],
+   "settimane_oltre_90": 0,
+   "dal_2021_capitale_finale_per_1": 1684.24440835453,
+   "dal_2021_discesa_giornaliera": -0.5278819489803674,
+   "statistiche_minuti": {
+    "giorni_letti": 411,
+    "giorni_non_letti_per_monete_mancanti": [],
+    "stop_orari_non_confermati": 0,
+    "stop_al_minuto_senza_stop_orario": 2,
+    "stop_al_minuto": 6,
+    "stop_orari_nei_giorni_non_letti": 0,
+    "monete_mancanti_sotto_5": 0
+   },
+   "capitale_finale_da_1000": 1684244.4083545299,
+   "capitale_finale_da_10000": 16842444.083545297,
+   "stop_orario_nel_periodo": [
+    [
+     20170,
+     15
+    ],
+    [
+     20638,
+     0
+    ],
+    [
+     20671,
+     7
+    ]
+   ]
+  }
+ },
+ "serie_bot": {
+  "R": {
+   "giorni": 714,
+   "composto": 2.423578274716341,
+   "per_anno": {
+    "2024": 0.012703897870459668,
+    "2025": 0.95789164376035,
+    "2026": 0.7266691410006185
+   },
+   "sharpe_365": 1.7592001388702683,
+   "discesa_al_minuto_dove_letto": -0.44760939141176037,
+   "stop_nel_periodo": [
+    [
+     20671,
+     "2026-08-06",
+     5,
+     29
+    ]
+   ],
+   "stop_tutti_dal_2021": 3,
+   "peso_massimo_lunedi": 0.43512021869499745,
+   "peso_massimo_settimana": 0.4554690147008541,
+   "peso_massimo_settimana_moneta_e_data": [
+    "TRXUSDT",
+    "2026-10-26"
+   ],
+   "settimane_oltre_90": 0,
+   "dal_2021_capitale_finale_per_1": 98.7538788077659,
+   "dal_2021_discesa_giornaliera": -0.43725286005524366,
+   "stop_orario_nel_periodo": null,
+   "capitale_finale_da_1000": 98753.8788077659,
+   "capitale_finale_da_10000": 987538.788077659
+  },
+  "A": {
+   "giorni": 714,
+   "composto": 24.34549801832879,
+   "per_anno": {
+    "2024": 0.012703897870459668,
+    "2025": 3.929323491831701,
+    "2026": 4.077278984304469
+   },
+   "sharpe_365": 2.8715304663592063,
+   "discesa_al_minuto_dove_letto": -0.35650784862948515,
+   "stop_nel_periodo": [
+    [
+     20698,
+     "2026-09-02",
+     21,
+     44
+    ]
+   ],
+   "stop_tutti_dal_2021": 4,
+   "peso_massimo_lunedi": 0.8284399024253237,
+   "peso_massimo_settimana": 0.9961454861314554,
+   "peso_massimo_settimana_moneta_e_data": [
+    "WLDUSDT",
+    "2026-08-17"
+   ],
+   "settimane_oltre_90": 1,
+   "dal_2021_capitale_finale_per_1": 2341.120206549008,
+   "dal_2021_discesa_giornaliera": -0.3592507110512161,
+   "stop_orario_nel_periodo": null,
+   "capitale_finale_da_1000": 2341120.206549008,
+   "capitale_finale_da_10000": 23411202.06549008
+  },
+  "B": {
+   "giorni": 714,
+   "composto": 25.242894875185176,
+   "per_anno": {
+    "2024": 0.012703897870459668,
+    "2025": 3.9225142831842907,
+    "2026": 4.2643199213157565
+   },
+   "sharpe_365": 2.8116841158568433,
+   "discesa_al_minuto_dove_letto": -0.526189399412947,
+   "stop_nel_periodo": [
+    [
+     20671,
+     "2026-08-06",
+     8,
+     1
+    ]
+   ],
+   "stop_tutti_dal_2021": 4,
+   "peso_massimo_lunedi": 0.5,
+   "peso_massimo_settimana": 0.6848594499739763,
+   "peso_massimo_settimana_moneta_e_data": [
+    "ASTERUSDT",
+    "2026-08-17"
+   ],
+   "settimane_oltre_90": 0,
+   "dal_2021_capitale_finale_per_1": 2378.743432376358,
+   "dal_2021_discesa_giornaliera": -0.4742093124425252,
+   "stop_orario_nel_periodo": null,
+   "capitale_finale_da_1000": 2378743.432376358,
+   "capitale_finale_da_10000": 23787434.323763583
+  },
+  "C": {
+   "giorni": 714,
+   "composto": 23.37181267322023,
+   "per_anno": {
+    "2024": 0.012703897870459668,
+    "2025": 4.4149658612198,
+    "2026": 3.4443640591517575
+   },
+   "sharpe_365": 2.509004550632987,
+   "discesa_al_minuto_dove_letto": -0.4758134117984044,
+   "stop_nel_periodo": [
+    [
+     20171,
+     "2025-03-24",
+     3,
+     19
+    ],
+    [
+     20671,
+     "2026-08-06",
+     5,
+     31
+    ],
+    [
+     20698,
+     "2026-09-02",
+     21,
+     44
+    ]
+   ],
+   "stop_tutti_dal_2021": 6,
+   "peso_massimo_lunedi": 0.30000000000000027,
+   "peso_massimo_settimana": 0.5403209124467075,
+   "peso_massimo_settimana_moneta_e_data": [
+    "ACEUSDT",
+    "2026-08-17"
+   ],
+   "settimane_oltre_90": 0,
+   "dal_2021_capitale_finale_per_1": 1962.4802197525912,
+   "dal_2021_discesa_giornaliera": -0.4814450458435111,
+   "stop_orario_nel_periodo": null,
+   "capitale_finale_da_1000": 1962480.219752591,
+   "capitale_finale_da_10000": 19624802.19752591
+  }
+ },
+ "serie_bot_1pc": {
+  "R": {
+   "giorni": 714,
+   "composto": 2.436902380792244,
+   "per_anno": {
+    "2024": 0.012703897870459668,
+    "2025": 0.9578916437603451,
+    "2026": 0.7333891050109624
+   },
+   "sharpe_365": 1.7659336847721505,
+   "discesa_al_minuto_dove_letto": -0.4454595614754857,
+   "stop_nel_periodo": [
+    [
+     20671,
+     "2026-08-06",
+     5,
+     28
+    ]
+   ],
+   "stop_tutti_dal_2021": 3,
+   "peso_massimo_lunedi": 0.43512021869499745,
+   "peso_massimo_settimana": 0.4554690147008541,
+   "peso_massimo_settimana_moneta_e_data": [
+    "TRXUSDT",
+    "2026-10-26"
+   ],
+   "settimane_oltre_90": 0,
+   "dal_2021_capitale_finale_per_1": 100.73842671849678,
+   "dal_2021_discesa_giornaliera": -0.42816943834943544,
+   "stop_orario_nel_periodo": null,
+   "capitale_finale_da_1000": 100738.42671849678,
+   "capitale_finale_da_10000": 1007384.2671849679
+  },
+  "A": {
+   "giorni": 714,
+   "composto": 17.599767012712274,
+   "per_anno": {
+    "2024": 0.012703897870459668,
+    "2025": 3.929323491831714,
+    "2026": 2.7259558324050817
+   },
+   "sharpe_365": 2.5755932131701194,
+   "discesa_al_minuto_dove_letto": -0.527773962802182,
+   "stop_nel_periodo": [
+    [
+     20671,
+     "2026-08-06",
+     8,
+     2
+    ],
+    [
+     20698,
+     "2026-09-02",
+     21,
+     44
+    ]
+   ],
+   "stop_tutti_dal_2021": 5,
+   "peso_massimo_lunedi": 0.8284399024253237,
+   "peso_massimo_settimana": 0.9961454861314554,
+   "peso_massimo_settimana_moneta_e_data": [
+    "WLDUSDT",
+    "2026-08-17"
+   ],
+   "settimane_oltre_90": 1,
+   "dal_2021_capitale_finale_per_1": 1758.4000105686584,
+   "dal_2021_discesa_giornaliera": -0.5297868095000542,
+   "stop_orario_nel_periodo": null,
+   "capitale_finale_da_1000": 1758400.0105686584,
+   "capitale_finale_da_10000": 17584000.105686583
+  },
+  "B": {
+   "giorni": 714,
+   "composto": 16.049397970551638,
+   "per_anno": {
+    "2024": 0.012703897870459668,
+    "2025": 3.3834141781083567,
+    "2026": 2.840732484817821
+   },
+   "sharpe_365": 2.4832900338854573,
+   "discesa_al_minuto_dove_letto": -0.5250060657792912,
+   "stop_nel_periodo": [
+    [
+     20174,
+     "2025-03-27",
+     3,
+     47
+    ],
+    [
+     20671,
+     "2026-08-06",
+     7,
+     59
+    ],
+    [
+     20698,
+     "2026-09-02",
+     21,
+     44
+    ]
+   ],
+   "stop_tutti_dal_2021": 6,
+   "peso_massimo_lunedi": 0.5,
+   "peso_massimo_settimana": 0.6848594499739763,
+   "peso_massimo_settimana_moneta_e_data": [
+    "ASTERUSDT",
+    "2026-08-17"
+   ],
+   "settimane_oltre_90": 0,
+   "dal_2021_capitale_finale_per_1": 1503.1200220407634,
+   "dal_2021_discesa_giornaliera": -0.5281722436408627,
+   "stop_orario_nel_periodo": null,
+   "capitale_finale_da_1000": 1503120.0220407634,
+   "capitale_finale_da_10000": 15031200.220407633
+  },
+  "C": {
+   "giorni": 714,
+   "composto": 23.810912301904207,
+   "per_anno": {
+    "2024": 0.012703897870459668,
+    "2025": 4.452216254384354,
+    "2026": 3.493525172293773
+   },
+   "sharpe_365": 2.523333043523144,
+   "discesa_al_minuto_dove_letto": -0.4700151477887222,
+   "stop_nel_periodo": [
+    [
+     20171,
+     "2025-03-24",
+     0,
+     26
+    ],
+    [
+     20671,
+     "2026-08-06",
+     5,
+     29
+    ],
+    [
+     20698,
+     "2026-09-02",
+     21,
+     44
+    ]
+   ],
+   "stop_tutti_dal_2021": 6,
+   "peso_massimo_lunedi": 0.30000000000000027,
+   "peso_massimo_settimana": 0.5403209124467075,
+   "peso_massimo_settimana_moneta_e_data": [
+    "ACEUSDT",
+    "2026-08-17"
+   ],
+   "settimane_oltre_90": 0,
+   "dal_2021_capitale_finale_per_1": 2043.9835353313981,
+   "dal_2021_discesa_giornaliera": -0.47570907587517686,
+   "stop_orario_nel_periodo": null,
+   "capitale_finale_da_1000": 2043983.535331398,
+   "capitale_finale_da_10000": 20439835.353313982
+  }
+ },
+ "minuti_letti": {
+  "giorni_distinti": 568,
+  "file_chiesti": 26091,
+  "scaricati": 8495,
+  "assenti_404": 0,
+  "file_dai_mensili": 272,
+  "mesi_assenti": 0,
+  "errori_di_rete": 0,
+  "spazio_libero_gb": 44.32847595214844
+ }
+}
