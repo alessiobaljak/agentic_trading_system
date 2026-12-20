@@ -144,8 +144,8 @@ fermo e stop sempre (`:156`), 429 oltre 30 minuti una volta (`:1281-1311`); moni
 | Demo | file `ops/demo_binance_chiudi_tutto`, testo nuovo | sì (con il `git pull` dell'agente, ogni minuto) | 1 min + un giro; come sopra |
 | Demo | stop sul conto −35% dal massimo o sotto il 65% del capitale della fase | sì | 1 minuto + un giro; come sopra; dal 16 dic (`6c1796e`, non caricato: oggi il disco pieno la ferma) anche con il disco pieno (G8, H1) |
 | Demo, da fermo | conto rimasto aperto, ordini rimasti | sì | richiuso ogni minuto, allarme al terzo tentativo, anche con la lettura degli ordini in errore |
-| Secondo demo (20 dic) | file `ops/demo_binance_2_chiudi_tutto`; RTDB `/commands/demo_binance_2_chiudi_tutto` e `_riparti`: dal 20 dic sera pulsanti in dashboard (`ComandiDemo.tsx:28-29`, ramo da `SchedaStrategia.tsx:78`) e regole nel repo (`database.rules.json:26-33`), non committati, regole da pubblicare; da bloccato (C414) il pulsante resta e vale allo sblocco (C430); niente «Tieni fermo» (C429); stop come il demo, ripartenza da sola il giorno dopo lo stop come il conto vero, ma non dopo uno stop sul pavimento (P5, C428) | file sì | come il demo |
-| Conto vero (fase 2) | RTDB `/commands/conto_vero_chiudi_tutto`, file `ops/conto_vero_chiudi_tutto`, stop | file sì | come il demo; anche spento, se acceso una volta e non vuoto (53); pulsante in dashboard e regola nel repository dal 12 nov (non committati; regole non pubblicate) |
+| Secondo demo (20 dic) | file `ops/demo_binance_2_chiudi_tutto`; RTDB `/commands/demo_binance_2_chiudi_tutto` e `_riparti`: dal 20 dic sera pulsanti in dashboard (`ComandiDemo.tsx:28-29`, ramo da `SchedaStrategia.tsx:78`) e regole nel repo (`database.rules.json:26-33`), committati `736d670`; regole pubblicate da Alessio il 20 dic (non viste: le controlla la «Prova i pulsanti», `ProvaPulsanti.tsx`, che scrive solo `false` con una transazione nei cinque comandi dei tre conti); da bloccato (C414) il pulsante resta e vale allo sblocco (C430); niente «Tieni fermo» (C429); stop come il demo, ripartenza da sola il giorno dopo lo stop come il conto vero, ma non dopo uno stop sul pavimento (P5, C428) | file sì | come il demo |
+| Conto vero (fase 2) | RTDB `/commands/conto_vero_chiudi_tutto`, file `ops/conto_vero_chiudi_tutto`, stop | file sì | come il demo; anche spento, se acceso una volta e non vuoto (53); pulsante in dashboard e regola nel repository dal 12 nov; regole pubblicate il 20 dic (da provare); da spento e mai acceso il pulsante non si legge: un `true` rimasto scatta alla prima accensione (`conto_vero.py:670-674`) |
 | Vecchio bot | RTDB `/commands/kill_switch` e `/commands/bot_state` (`kill_switch.py:40-59`) | **no** | valutato dopo tre uscite anticipate del giro; chiude solo posizioni di prova |
 
 ## 9. Vecchio ramo reale (`bot/execution/executor.py`): **bloccato dal `9f47972c`**
@@ -161,7 +161,7 @@ impostato, nessun identificativo d'ordine. Tutte le chiamate passano da `self.dr
 - Regole nel repo: `firebase/firestore.rules` (solo `user_risk_settings` scrivibile), `firebase/database.rules.json` (`kill_switch`,
   `close_position`, i due comandi del demo, `close_position_meta`; dal 12 nov, non committati, i quattro del conto vero e `/azioni`),
   utenti segnaposto. **Pubblicate** (foto di Alessio, 12 nov, `docs/conto_vero.md:85-90`): chiuse e con il suo identificativo, ma senza
-  i blocchi del demo e del conto vero (i loro pulsanti in dashboard sono rifiutati).
+  i blocchi del demo e del conto vero (i loro pulsanti in dashboard sono rifiutati). 20 dic sera: ripubblicate da Alessio con i comandi dei due demo e del conto vero (detto, non visto).
 - **La chiave di amministratore ignora le regole**: ce l'hanno il bot, `scripts/ops_agent.py:419-423` (27 nov; riletto dal branch ogni minuto)
   e i flussi di GitHub `connectivity.yml:24`, `monitoring.yml:24`, `learning.yml:25`, `snapshot.yml:33,43` (anche a ogni push).
 

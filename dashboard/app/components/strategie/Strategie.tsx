@@ -4,6 +4,7 @@ import { useMemo } from 'react';
 import { DEMO_VUOTO, STRATEGIE, giornoUtc, useAdesso, useSerie, useStrategie } from '../../lib/strategie';
 import CurveA100, { type SerieCurva } from '../comuni/CurveA100';
 import ConfrontoBreve from './ConfrontoBreve';
+import ProvaPulsanti from './ProvaPulsanti';
 import SchedaStrategia from './SchedaStrategia';
 
 /**
@@ -34,6 +35,7 @@ export default function Strategie() {
             demo={s.tipo === 'demo' ? dati.demi[s.ramo] ?? DEMO_VUOTO : undefined} contoVero={s.tipo === 'vero' ? dati.contoVero : undefined} />
         ))}
       </div>
+      <ProvaPulsanti />
 
       <h2 className="cr-gruppo-titolo">Paper <span>ordini simulati con i prezzi veri, 10.000 dollari virtuali ciascuna</span></h2>
       <div className="cr-griglia">

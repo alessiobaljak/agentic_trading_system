@@ -2054,3 +2054,21 @@ def test_i_pulsanti_dei_due_conti_demo_scrivono_i_comandi_che_il_bot_legge():
         assert percorso.lstrip("/") not in comandi, percorso
     scheda = (RADICE / "dashboard" / "app" / "components" / "strategie" / "SchedaStrategia.tsx").read_text(encoding="utf-8")
     assert "def.ramo === 'demo_binance' || def.ramo === 'demo_binance_2' ? def.ramo : null" in scheda    # C431: nessun altro conto
+
+
+def test_la_prova_dei_pulsanti_scrive_solo_false_nei_comandi_dei_conti():
+    """`ProvaPulsanti.tsx` (20 dicembre 2026): scrive solo `false` (con una transazione che si annulla se il comando vale già `true`)
+    e solo nei comandi «chiudi tutto» e «riparti» dei due demo e nel «chiudi tutto» del conto vero; mai `set`, mai un `true`."""
+    testo = (RADICE / "dashboard" / "app" / "components" / "strategie" / "ProvaPulsanti.tsx").read_text(encoding="utf-8")
+    codice = "\n".join(r for r in testo.splitlines() if not r.lstrip().startswith(("*", "/**", "//")))
+    percorsi = set(re.findall(r"'(commands/[a-z0-9_]+)'", codice))
+    assert percorsi == {dm.COMANDO_CHIUDI.lstrip("/"), dm.COMANDO_RIPARTI.lstrip("/"), dm2.COMANDO_CHIUDI.lstrip("/"),
+                        dm2.COMANDO_RIPARTI.lstrip("/"), cv.COMANDO_CHIUDI.lstrip("/")}, percorsi
+    assert "(adesso) => (adesso === null || adesso === false ? false : undefined)" in codice     # C437: solo dove è assente o falso
+    # C436: una sola importazione da Firebase (solo ref e runTransaction), nessun `true` fuori dai testi, nessun percorso composto
+    assert re.findall(r"from 'firebase/[a-z]+'", codice) == ["from 'firebase/database'"]
+    assert "import { ref, runTransaction } from 'firebase/database';" in codice and "import *" not in codice
+    assert codice.count("runTransaction(") == 1 and "`" not in codice
+    assert not re.search(r"(?<![A-Za-z])(set|update|push|remove)\(ref", codice)
+    resto = codice.replace("setInCorso(true)", "").replace('aria-hidden="true"', "")
+    assert not re.search(r"(?<![A-Za-z'])true(?![A-Za-z'])", resto), "nessun altro true nel codice"
