@@ -40,6 +40,13 @@ giorni; ordine all'apertura dopo). Prima decisione alla chiusura del 18/12/2026,
 nelle prove). Si importano senza modifiche P88.finestre, posizione, simula e P96.segnale_soglia, PESO, posizioni, aggiorna, serie_conto.
 Nessuna riga prima del 18/12/2026 (`_guardia_88_96`, `controlla_righe`).
 
+Prova 116 (promossa il 20 dicembre 2026): 116-DIX-GEX, versione V5 «quota dosata» (SPY al 125% se non G20 e D50, al 50% se G20, al 100%
+altrimenti; soglie dai 504 valori del DIX e della GEX di SqueezeMetrics prima di ogni giorno; prestito 3% l'anno sulla parte oltre il 100%,
+contanti DTB3 sulla parte non investita). Il dato del giorno t decide la quota dall'apertura di t+2. Partenza lunedi' 21/12/2026 (valore 100):
+prima quota dal DIX del 17/12/2026. Si importano senza modifiche P116.segnali, bersagli, sul_calendario, simula. Nessuna riga prima del
+21/12/2026 (`_guardia_116`, `controlla_righe`). Prezzi: barre giornaliere aggiustate dello SPY di Alpaca, come la prova (REGOLE.md non ammette
+altre fonti).
+
 FONTI (19/12/2026: FRED risponde 403 «Access Denied» a questa macchina e il giro si fermava tutto). Ogni fonte si scarica da sola; una che
 non risponde ferma SOLO le linee che la usano (tabella FONTI, come quella di stock/demo2/esegui.py): quel giorno non scrivono righe e lo
 stato lo dice; le altre scrivono come sempre. Riserve, usate solo se FRED non risponde e solo se danno gli stessi numeri di FRED:
@@ -51,6 +58,9 @@ stato lo dice; le altre scrivono come sempre. Riserve, usate solo se FRED non ri
   delle copie FRED fino al 17/11/2026 ma non negli ultimi 30 giorni (l'indice si rivede per circa un mese e le due fonti non sono allineate:
   per il 17/12 FRED 792,07, il file 644,28): sono proprio i giorni del segnale. La 56 resta ferma finche' FRED non torna.
 * DTB3 (60, 88, 96): NESSUNA riserva (i tassi dei buoni del Tesoro non sono la stessa serie): restano ferme finche' FRED non torna.
+* La 116 usa il DTB3 solo nei giorni con la quota sotto 1 (meta' in contanti): non e' nella tabella FONTI. Con la quota da 1 in su i contanti
+  sono zero e il tasso non entra nel conto (uguale al bit). Senza il DTB3 la 116 scrive fino al giorno prima del primo giorno al 50% e poi
+  aspetta che FRED torni (`linea_116`).
 """
 from __future__ import annotations
 
@@ -82,8 +92,9 @@ from stock.ricerca.prova_006 import prova as P6
 from stock.ricerca.prova_013 import prova as P13
 from stock.ricerca.prova_088 import prova as P88
 from stock.ricerca import contanti as CT
-with warnings.catch_warnings():                      # prova_096 spegne gli avvisi all'import: qui solo per la durata dell'import
+with warnings.catch_warnings():                      # prova_096 e prova_116 spengono gli avvisi all'import: qui solo per la durata dell'import
     from stock.ricerca.prova_096 import prova as P96
+    from stock.ricerca.prova_116 import prova as P116
 
 QUI = Path(__file__).parent
 NOME_CSV, NOME_STATO = "paper_60_61.csv", "STATO_PAPER.md"
@@ -125,7 +136,14 @@ DECISIONE_88_96 = pd.Timestamp("2026-12-18")        # prima decisione (chiusura)
 LINEE_88, LINEE_96 = list(V88), list(V96)
 LINEE_88_96 = LINEE_88 + LINEE_96
 DA_SCARICARE_96 = "2022-01-01"                      # solo per la soglia della 96 (1.000 volatilita' a 21 giorni prima della decisione)
-LINEE = LINEE_60_61 + LINEE_35 + LINEE_20_50 + LINEE_56 + LINEE_13 + LINEE_88_96
+V116 = {"116-DIX-GEX": "V5"}                         # prova 116 variante 5 «quota dosata», stock/ricerca/prova_116/chiuso_2025_2026.py
+INIZIO_116 = pd.Timestamp("2026-12-21")             # partenza (valore 100) e primo ordine, all'apertura, con la quota del DIX del 17/12
+DECISIONE_116 = pd.Timestamp("2026-12-17")          # la riga del DIX che decide la quota del primo giorno (ordine all'apertura di t+2)
+LINEE_116 = list(V116)
+URL_DIX = "https://squeezemetrics.com/monitor/static/DIX.csv"
+DA_SCARICARE_116 = "2026-12-01"                     # SPY di Alpaca: servono solo i giorni dalla partenza (il segnale usa solo il DIX)
+RITARDO_ALPACA = timedelta(minutes=16)              # Alpaca gratuito non da' gli ultimi 15 minuti: la barra del giorno e' intera dalle 16:31
+LINEE = LINEE_60_61 + LINEE_35 + LINEE_20_50 + LINEE_56 + LINEE_13 + LINEE_88_96 + LINEE_116
 URL_CBOE = "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/{s}_History.csv"
 SIMBOLI = ["SPY"] + list(P61.CLASSI)
 COLONNE = ["data", "linea", "tipo", "quota", "lordo", "costi", "rendimento_netto", "valore"]
@@ -133,10 +151,11 @@ COLONNE = ["data", "linea", "tipo", "quota", "lordo", "costi", "rendimento_netto
 FONTI = {**{n: ("SPY", "DFF", "DTB3") for n in V60}, **{n: tuple(SIMBOLI) + ("DFF",) for n in V61}, "SPY": ("SPY",), "SPY-apertura": ("SPY",),
          **{n: ("QQQ",) for n in LINEE_35}, **{n: ("SPY",) for n in V20}, **{n: ("SPY", "VIX9D", "VIX") for n in V50},
          **{n: ("SPY", "EPU", "VIX_Y") for n in V56}, **{n: ("P13",) for n in V13}, **{n: ("IEF", "DTB3") for n in V88},
-         **{n: ("SPY_96", "DTB3") for n in V96}}
+         **{n: ("SPY_96", "DTB3") for n in V96}, **{n: ("SPY_116", "DIX") for n in V116}}   # la 116 e il DTB3: in testa al file e linea_116
 assert set(FONTI) == set(LINEE)
 NOMI_FONTI = {**{s: f"Yahoo {s}" for s in SIMBOLI + ["QQQ", "IEF"]}, "SPY_96": "Yahoo SPY dal 2022", "VIX_Y": "Yahoo ^VIX",
-              "DFF": "FRED DFF", "DTB3": "FRED DTB3", "EPU": "FRED USEPUINDXD", "VIX9D": "Cboe VIX9D", "VIX": "Cboe VIX", "P13": "Alpaca"}
+              "DFF": "FRED DFF", "DTB3": "FRED DTB3", "EPU": "FRED USEPUINDXD", "VIX9D": "Cboe VIX9D", "VIX": "Cboe VIX", "P13": "Alpaca",
+              "SPY_116": "Alpaca SPY", "DIX": "SqueezeMetrics DIX"}
 assert {f for x in FONTI.values() for f in x} == set(NOMI_FONTI)
 SENZA_RISERVA = {"DTB3": "nessuna riserva con gli stessi numeri: i tassi del Tesoro non sono la stessa serie; ferme finche' FRED non torna",
                  "EPU": "la riserva di policyuncertainty.com non da' gli stessi numeri di FRED negli ultimi 30 giorni: non usata; ferma finche' "
@@ -188,7 +207,8 @@ def _guardia_56(inizio: pd.Timestamp, ultima: pd.Timestamp) -> None:
 def controlla_righe(righe: list) -> None:
     for r in righe:
         prima = (INIZIO_35 if r["linea"] in LINEE_35 else INIZIO_NUOVE if r["linea"] in LINEE_20_50 else INIZIO_56 if r["linea"] in LINEE_56
-                 else INIZIO_13 if r["linea"] in LINEE_13 else DECISIONE_88_96 if r["linea"] in LINEE_88_96 else INIZIO)
+                 else INIZIO_13 if r["linea"] in LINEE_13 else DECISIONE_88_96 if r["linea"] in LINEE_88_96
+                 else INIZIO_116 if r["linea"] in LINEE_116 else INIZIO)
         if pd.Timestamp(r["data"]) < prima:
             raise vault.PeriodoChiuso(f"riga {r['linea']} del {r['data']}: nessuna riga prima del {prima.date()} (stock/VAULT.md)")
 
@@ -289,6 +309,33 @@ def _fred_epu() -> pd.Series:
     d.columns = ["Date", "EPU"]
     d["Date"] = pd.to_datetime(d["Date"])
     return pd.to_numeric(d.set_index("Date")["EPU"], errors="coerce").sort_index()
+
+
+def _dix() -> pd.DataFrame:
+    """Il file DIX di SqueezeMetrics (date, price, dix, gex), tutto dal 2011 (le soglie usano i 504 valori prima di ogni giorno), letto come
+    la prova (`pd.read_csv(..., index_col=0, parse_dates=True)`). La riga del giorno t esce verso le 17:59 di New York dello stesso giorno. In
+    memoria, non su disco. Errore (la 116 si ferma) se mancano le colonne, se ci sono valori vuoti o date doppie o fuori ordine: le soglie e
+    il conto delle righe (ordine a t+2) li prenderebbero per buoni."""
+    r = requests.get(URL_DIX, timeout=60)
+    r.raise_for_status()
+    d = pd.read_csv(io.StringIO(r.text), index_col=0, parse_dates=True)
+    if not {"dix", "gex"} <= set(d.columns) or not len(d):
+        raise RuntimeError(f"DIX: colonne {list(d.columns)[:5]}, righe {len(d)}")
+    if d[["dix", "gex"]].isna().any().any() or not d.index.is_monotonic_increasing or d.index.duplicated().any():
+        raise RuntimeError("DIX: valori vuoti o date doppie o fuori ordine")
+    return d
+
+
+def _alpaca_spy_116(adesso: datetime | None = None) -> pd.DataFrame:
+    """Barre giornaliere aggiustate (adjustment=all, feed sip) dello SPY di Alpaca, come la prova (dc._barre_molti, come la 13), dal
+    DA_SCARICARE_116; indice = giorno di New York. In memoria, non su disco."""
+    adesso = adesso or datetime.now(NY)
+    b = pd.DataFrame(dc._barre_molti(["SPY"], "1Day", DA_SCARICARE_116, _ora_alpaca(adesso)))
+    if not len(b):
+        raise RuntimeError("Alpaca: nessuna barra dello SPY")
+    giorno = pd.to_datetime(b["ora"], utc=True).dt.tz_convert(dc.NEW_YORK).dt.tz_localize(None).dt.normalize()
+    d = pd.DataFrame({"Open": b["Open"].to_numpy(float), "Close": b["Close"].to_numpy(float)}, index=pd.DatetimeIndex(giorno, name="Date"))
+    return d[~d.index.duplicated(keep="last")].sort_index()
 
 
 def _effr_nyfed(da: str = INIZIO_NYFED) -> pd.Series:
@@ -398,6 +445,8 @@ def scarica_tutto() -> dict:
     prendi("VIX9D", lambda: _cboe("VIX9D"))
     prendi("VIX", lambda: _cboe("VIX"))
     prendi("P13", _scarica_13)
+    prendi("DIX", _dix)
+    prendi("SPY_116", _alpaca_spy_116)
     out["errori"], out["riserve"] = errori, riserve
     return out
 
@@ -464,6 +513,13 @@ def prepara(dati: dict, adesso: datetime) -> dict:
             extra[s] = _barre(dati[s], adesso)
     if "P13" in dati:                                    # la 13: giorni dello SPY di Alpaca chiusi, barre di (quasi) tutti i titoli
         extra["P13"] = prepara_13(dati["P13"], adesso)
+    if "SPY_116" in dati:                                # la 116: barre di Alpaca dei giorni chiusi da almeno 16 minuti (RITARDO_ALPACA)
+        s = dati["SPY_116"][["Open", "Close"]].astype(float).dropna()
+        s = s[(s > 0).all(axis=1)]
+        extra["SPY_116"] = s[giorni_chiusi(s.index, adesso - RITARDO_ALPACA)]
+    if "DIX" in dati:                                    # e le righe del DIX fino a oggi (una riga di un giorno che deve ancora venire non c'e')
+        x = dati["DIX"]
+        extra["DIX"] = x[np.array([d.date() for d in x.index]) <= adesso.date()]
     presenti = {**{s: px[s] for s in px}, "QQQ": qqq, "DFF": dff, "DTB3": dtb3, **cboe, **extra}
     mancanti = {}
     for f in NOMI_FONTI:
@@ -1178,7 +1234,9 @@ def righe_88_96(m: dict, ferme: dict | None = None) -> tuple[list, dict]:
         elif DECISIONE_88_96 not in adj.index:
             info[n88] = {"stato": "dati", "errore": f"manca la chiusura IEF del {DECISIONE_88_96.date()}"}
         else:
-            df, fin = linea_88(adj, dtb3, DECISIONE_88_96, futuri(ult))
+            # calendario futuro dalla decisione, non dall'ultimo IEF: se il DTB3 e' in ritardo, i giorni fra l'ultimo tasso e l'ultimo IEF
+            # non devono sparire dal calendario (le finestre di fine mese si sposterebbero); con il tasso aggiornato e' identico a prima
+            df, fin = linea_88(adj, dtb3, DECISIONE_88_96, futuri(DECISIONE_88_96))
             p0 = 1.0 if any(a == DECISIONE_88_96 for a, _ in fin) else 0.0
             righe.append({"data": DECISIONE_88_96.date(), "linea": n88, "tipo": "partenza", "quota": f"IEF={p0:.4f}", "valore": 100.0})
             for d, r in df.iterrows():
@@ -1209,6 +1267,123 @@ def righe_88_96(m: dict, ferme: dict | None = None) -> tuple[list, dict]:
                          "fine": df.index[-1] if len(df) else DECISIONE_88_96}
     controlla_righe(righe)
     return righe, info
+
+
+# ------------------------------------------------------------------ prova 116
+def _guardia_116(partenza: pd.Timestamp, ultima: pd.Timestamp) -> None:
+    """Una partenza della 116 prima del 21/12/2026 si calcola solo su dati di sviluppo (fino al 31/12/2024: test di parita' con prova.py)."""
+    if partenza < INIZIO_116 and pd.Timestamp(ultima) > vault.FINE_SVILUPPO:
+        raise vault.PeriodoChiuso(f"116: partenza {partenza.date()} prima del {INIZIO_116.date()} con dati fino al {pd.Timestamp(ultima).date()}: "
+                                  f"nel periodo chiuso nessun rendimento prima del {INIZIO_116.date()} (stock/VAULT.md)")
+
+
+def quote_116(dix: pd.DataFrame, cal, s: pd.DataFrame | None = None) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Quota di SPY dall'apertura di ogni giorno di `cal`, con P116.segnali, P116.bersagli e P116.sul_calendario importati senza modifiche
+    (variante V116): il DIX e la GEX della riga t del file (soglie dai 504 valori prima, t escluso) decidono la quota dall'apertura della riga
+    t+2. Solo segnali, nessun rendimento. Dopo l'ultima riga del file i giorni di borsa del calendario pubblicato (FESTIVI) contano come righe
+    ancora vuote: un giorno di borsa la cui riga non e' ancora uscita (verso le 17:59 di New York) non sposta il conto delle righe; fino
+    all'ultima riga vale il file, come nella prova. `s`: i segnali gia' calcolati (P116.segnali sullo stesso file), per non rifarli.
+    Ritorna (DataFrame su `cal`: quota, fonte = giorno della riga che decide, pronta = quella riga c'e' nel file e ha i 504 valori prima;
+    segnali di ogni riga del file)."""
+    cal = pd.DatetimeIndex(cal)
+    if len(cal) and cal.max() > pd.Timestamp(FINE_FESTIVI):
+        raise ValueError("116: il calendario delle feste (FESTIVI) finisce prima dei giorni da contare: va allungato")
+    if s is None:
+        s = P116.segnali(dix["dix"].to_numpy(float), dix["gex"].to_numpy(float))
+        s.index = dix.index
+    tg = P116.bersagli(s)[V116[LINEE_116[0]]]
+    ult = dix.index[-1]
+    vuote = pd.DatetimeIndex([d for d in futuri(ult) if d <= cal.max()] if len(cal) and cal.max() > ult else [])
+    righe = pd.concat([tg, pd.Series(np.nan, index=vuote, dtype=float)])
+    q = P116.sul_calendario(righe, cal)
+    k = P116.sul_calendario(pd.Series(np.arange(len(righe), dtype=float), index=righe.index), cal).to_numpy(float)   # quale riga decide
+    fonte = [righe.index[int(i)] if not np.isnan(i) else pd.NaT for i in k]
+    pronta = [not np.isnan(i) and righe.index[int(i)] <= ult and not np.isnan(righe.iloc[int(i)]) for i in k]
+    return pd.DataFrame({"quota": q.to_numpy(float), "fonte": pd.DatetimeIndex(fonte), "pronta": pronta}, index=cal), s
+
+
+def _dtb3_pronto(d: pd.Timestamp, dtb3: pd.Series | None) -> bool:
+    """FRED ha pubblicato il DTB3 fino all'ultimo giorno feriale prima di d (come `_con_tasso`)?"""
+    if dtb3 is None or not len(dtb3):
+        return False
+    f = pd.Timestamp(d) - pd.Timedelta(days=1)
+    while f.weekday() >= 5:
+        f -= pd.Timedelta(days=1)
+    return dtb3.index.max() >= f
+
+
+def linea_116(spy: pd.DataFrame, dix: pd.DataFrame, dtb3: pd.Series | None, partenza: pd.Timestamp = INIZIO_116,
+              s: pd.DataFrame | None = None) -> tuple[pd.DataFrame, str | None]:
+    """Contabilita' di P116.simula (importata senza modifiche) dal giorno di partenza, sul conto come nella prova: il conto parte in contanti
+    e compra all'apertura della partenza; ogni apertura si riporta alla quota del giorno (quote_116), la notte rende con la quota di prima, il
+    giorno con la nuova; scarto 0,02% per lato e tassa SEC sulle vendite; contanti DTB3 sulla parte non investita (quota sotto 1, formula di
+    `contanti_88_96`), prestito P116.PRESTITO (3% l'anno) sulla parte oltre il 100%; margine e chiusura forzata della prova. `spy`: Open e
+    Close aggiustati di Alpaca dei giorni chiusi. Un giorno si scrive solo se la riga del DIX che lo decide c'e' e, con la quota sotto 1, se
+    FRED ha pubblicato il DTB3 fino all'ultimo giorno feriale prima; altrimenti quel giorno e i seguenti aspettano il giro dopo, cosi' una riga
+    scritta non cambia piu'. Con la quota da 1 in su i contanti sono zero (in P116.simula liquidi = 0) e il tasso non entra: si passa 0.
+    Ritorna (righe dalla partenza: quota, fonte, lordo, costi, netto; perche' le righe si fermano prima dell'ultimo giorno chiuso, o None)."""
+    spy = spy[["Open", "Close"]].astype(float).dropna()
+    vuoto = pd.DataFrame(columns=["quota", "fonte", "lordo", "costi", "netto"])
+    if not len(spy) or spy.index[-1] < partenza:
+        return vuoto, None
+    _guardia_116(partenza, spy.index[-1])
+    if partenza not in spy.index:
+        raise ValueError(f"116: manca la barra dello SPY del {partenza.date()}")
+    o, cl = spy["Open"].to_numpy(float), spy["Close"].to_numpy(float)
+    rn_all = np.r_[0.0, o[1:] / cl[:-1] - 1]            # come la prova: notte = apertura / chiusura prima (il primo giorno il conto e' in contanti)
+    ri_all = cl / o - 1
+    j = spy.index.get_loc(partenza)
+    cal = spy.index[j:]
+    qq, _ = quote_116(dix, cal, s)
+    k, attesa = len(cal), None
+    for i, d in enumerate(cal):
+        if not qq.at[d, "pronta"]:
+            k, attesa = i, f"manca ancora la riga del DIX del {qq.at[d, 'fonte'].date()}, che decide il {d.date()}"
+            break
+        if qq.at[d, "quota"] < 1 and not _dtb3_pronto(d, dtb3):
+            k, attesa = i, (f"il {d.date()} la quota e' {qq.at[d, 'quota']:.0%} (contanti DTB3 sul resto): manca il tasso DTB3 di FRED fino al "
+                            "giorno feriale prima")
+            break
+    if not k:
+        return vuoto, attesa
+    g, w = cal[:k], qq["quota"].to_numpy(float)[:k]
+    c = contanti_88_96(dtb3, g).to_numpy(float) if dtb3 is not None and len(dtb3) else np.zeros(k)
+    c = np.where(w < 1, c, 0.0)
+    r = P116.simula(w, rn_all[j:j + k], ri_all[j:j + k], c)
+    df = pd.DataFrame({"quota": w, "fonte": qq["fonte"].iloc[:k], "lordo": r["x"] + r["costo"], "costi": r["costo"], "netto": r["x"]}, index=g)
+    return df, attesa
+
+
+def _luci_116(s: pd.DataFrame, d) -> str:
+    """Le due luci della riga del DIX del giorno d (per lo stato)."""
+    x = s.loc[d]
+    return f"DIX sopra la mediana: {'si' if x['D50'] else 'no'}, GEX sotto il 20° percentile: {'si' if x['G20'] else 'no'}"
+
+
+def righe_116(m: dict, ferme: dict | None = None) -> tuple[list, dict]:
+    ferme = ferme or {}
+    n = LINEE_116[0]
+    spy, dix = m.get("SPY_116"), m.get("DIX")
+    if n in ferme or spy is None or dix is None or not len(spy) or not len(dix):
+        return [], {n: {"stato": "dati", "errore": ferme.get(n, "dati mancanti")}}
+    ult = spy.index[-1]
+    prossimi = pd.DatetimeIndex(futuri(max(ult, INIZIO_116 - pd.Timedelta(days=1)))[:2])   # i due giorni di borsa dopo l'ultimo chiuso
+    qp, s = quote_116(dix, prossimi)
+    info = {"stato": "attesa", "ultimo": ult, "dix": dix.index[-1], "prossimi": qp, "segnali": s, "attesa": None}
+    if ult < INIZIO_116:                                # prima della prima chiusura: solo le quote gia' decise, non scritte
+        return [], {n: info}
+    if INIZIO_116 not in spy.index:
+        return [], {n: {"stato": "dati", "errore": f"manca la barra dello SPY di Alpaca del {INIZIO_116.date()}"}}
+    df, info["attesa"] = linea_116(spy, dix, m.get("DTB3"), INIZIO_116, s)
+    righe = []
+    if len(df):
+        info.update({"stato": "ok", "fine": df.index[-1], "oggi": df.iloc[-1]})
+        righe.append({"data": INIZIO_116.date(), "linea": n, "tipo": "partenza", "quota": f"SPY={df['quota'].iloc[0]:.4f}", "valore": 100.0})
+        for d, r in df.iterrows():
+            righe.append({"data": d.date(), "linea": n, "tipo": "giorno", "quota": f"SPY={r['quota']:.4f}", "lordo": r["lordo"], "costi": r["costi"],
+                          "netto": r["netto"]})
+    controlla_righe(righe)
+    return righe, {n: info}
 
 
 # ------------------------------------------------------------------ righe del file
@@ -1339,20 +1514,23 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
     """Al massimo 30 righe: le fonti e gli avvisi in alto (non si tagliano), la tabella, l'ultima decisione di ogni linea (a gruppi)."""
     ferme = ferme or {}
     ultimo = m["SPY"].index[-1].date() if len(m["SPY"]) else None
-    L = [f"# Paper a tavolino delle prove 60, 61, 35, 20, 50, 56, 13, 88 e 96 (aggiornato {adesso:%Y-%m-%d %H:%M} New York)", "",
+    L = [f"# Paper a tavolino delle prove 60, 61, 35, 20, 50, 56, 13, 88, 96 e 116 (aggiornato {adesso:%Y-%m-%d %H:%M} New York)", "",
          f"Solo calcoli, nessun ordine. 60 e 61: quote decise alla chiusura del 15/12/2026, ordini all'apertura del 16/12/2026; 35: decisione alla "
          f"chiusura del 17/12/2026, primo ordine all'apertura del 18/12/2026; 20 e 50: decisione alla chiusura del 17/12/2026, primo ordine alla "
          f"chiusura del 18/12/2026; 56: prima decisione e primo ordine alla chiusura del 18/12/2026; 13: prima decisione e primo ordine all'asta di "
          f"chiusura del 18/12/2026, uscita all'asta d'apertura del giorno dopo; 88 e 96: prima decisione alla chiusura del 18/12/2026 (88: IEF "
          f"comprato alla chiusura di T-3 e venduto alla chiusura di T0, l'ultimo giorno di borsa del mese; 96: decisione dopo la chiusura, ordine "
-         f"all'apertura del giorno dopo); ogni linea da 100. "
+         f"all'apertura del giorno dopo); 116: quota di SPY (50%, 100% o 125%) decisa dal DIX e dalla GEX del giorno t, ordine all'apertura di "
+         f"t+2, prima quota dal DIX del 17/12/2026, partenza e primo ordine all'apertura del 21/12/2026; ogni linea da 100. "
          f"Le 60 rendono da apertura ad apertura (confronto: SPY-apertura); le 61 da chiusura a chiusura (confronto: SPY); la 35 e' nel QQQ solo "
          "nei giorni del segnale, liquidita' (zero) negli altri (confronto: QQQ tenuto, comprato all'apertura del 18/12); la 20, la 50 e la 56 sono "
          "nello SPY o fuori (zero, contanti tolti), da chiusura a chiusura (confronto: SPY dalla chiusura del 17/12; per la 56 del 18/12); la 13 e' "
          "lunga e corta in pari solo di notte (confronto: SPY dalla chiusura del 18/12, solo per riferimento); la 88 e la 96 sono sul conto con i "
-         "contanti DTB3 dentro quando fuori, come nella prova (confronto: SPY dalla chiusura del 18/12). "
+         "contanti DTB3 dentro quando fuori, come nella prova (confronto: SPY dalla chiusura del 18/12); la 116 e' sul conto come nella prova "
+         "(contanti DTB3 sulla parte fuori, prestito 3% l'anno sulla parte oltre il 100%; confronto: SPY dalla chiusura del 18/12). "
          f"Ultimo giorno chiuso usato: {ultimo}. Righe nuove in questo giro: {n_nuove}. Periodo chiuso: nessuna riga prima del {INIZIO.date()} "
-         f"(60 e 61) e del {INIZIO_35.date()} (35, QQQ, 20, 50, 56, 13, 88 e 96) (controllo `controlla_righe`, righe nel file: {len(righe_file)})."]
+         f"(60 e 61), del {INIZIO_35.date()} (35, QQQ, 20, 50, 56, 13, 88 e 96) e del {INIZIO_116.date()} (116) (controllo `controlla_righe`, "
+         f"righe nel file: {len(righe_file)})."]
     fonti = nota_fonti(m)
     if fonti:
         L.append(fonti)
@@ -1378,8 +1556,8 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
             continue
         base = "SPY-apertura" if n.startswith("60") else ("QQQ" if n in LINEE_35 else "SPY")
         v, vb = float(r["valore"]), alla_data(base, r["data"])
-        if n in LINEE_20_50 + LINEE_56 + LINEE_13 + LINEE_88_96:   # stessa base: lo SPY dalla chiusura del 17/12 (56, 13, 88, 96: del 18/12)
-            dal18 = n in LINEE_56 + LINEE_13 + LINEE_88_96
+        if n in LINEE_20_50 + LINEE_56 + LINEE_13 + LINEE_88_96 + LINEE_116:   # stessa base: lo SPY dalla chiusura del 17/12 (56, 13, 88, 96, 116: del 18/12)
+            dal18 = n in LINEE_56 + LINEE_13 + LINEE_88_96 + LINEE_116
             d0, d1 = str((INIZIO_56 if dal18 else DECISIONE_NUOVE).date()), r["data"]
             # solo testo dello stato: una riga di partenza (o un giorno non ancora nella linea SPY) confronta con l'ultimo SPY disponibile
             # fra d0 e d1; senza nessun giorno dopo la base il confronto e' 100 (stessa partenza)
@@ -1526,7 +1704,32 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
                 att = f"; righe ferme al {i['fine'].date()} in attesa del tasso DTB3" if i["fine"] < i["ultimo"] else ""
                 ora = f"; SPY dall'apertura dopo il {i['ultimo'].date()}: {i['w']:.0%}"
                 L.append(f"* {n96}: decisione del {i['d'].date()}: {sg}{ora}; prossima decisione l'ultimo giorno di borsa del mese, ordine all'apertura dopo{att}.")
-    L[a0:] = ["* " + " ".join(x[2:] for x in L[a0:])] if len(L) > a0 else []     # 88 e 96 su una riga
+    n116 = LINEE_116[0]
+    if n116 in ferme:
+        ferma(n116)
+    elif n116 in info:
+        i = info[n116]
+        if i["stato"] == "dati":
+            L.append(f"* {n116}: **dati non arrivati** in questo giro ({i['errore'][:110]}); nessuna riga, si riprova al giro dopo.")
+        else:
+            pr = i["prossimi"]
+            dopo = "; ".join(f"{d.date()}: SPY {x['quota']:.0%} (DIX del {x['fonte'].date()})" if x["pronta"] else
+                             f"{d.date()}: la decide il DIX del {x['fonte'].date()} (esce verso le 17:59 di New York)" for d, x in pr.iterrows())
+            if i["stato"] == "ok":
+                o = i["oggi"]
+                t = (f"{i['fine'].date()}: quota SPY {o['quota']:.0%} dall'apertura (DIX del {o['fonte'].date()}: {_luci_116(i['segnali'], o['fonte'])}); "
+                     f"prossime quote, ordine all'apertura: {dopo}")
+            elif i["ultimo"] < INIZIO_116:
+                x = pr.iloc[0]
+                luci = f": {_luci_116(i['segnali'], x['fonte'])}" if x["pronta"] else ""
+                t = (f"**in attesa della prima chiusura** (partenza lunedi' {INIZIO_116.date()}, valore 100; nessuna riga prima); quota del primo giorno "
+                     f"dal DIX del {x['fonte'].date()}{luci}; quote, ordine all'apertura: {dopo}")
+            else:
+                t = f"**in attesa**, nessuna riga ancora; quote, ordine all'apertura: {dopo}"
+            if i.get("attesa"):
+                t += f"; righe ferme in attesa: {i['attesa']}"
+            L.append(f"* {n116}: {t}; ultimo DIX nel file: {i['dix'].date()}.")
+    L[a0:] = ["* " + " ".join(x[2:] for x in L[a0:])] if len(L) > a0 else []     # 88, 96 e 116 su una riga (lo stato resta entro 30 righe)
     testo = "\n".join(L[:30]) + "\n"
     f.write_text(testo, encoding="utf-8")
     return testo
@@ -1544,7 +1747,8 @@ def aggiorna(dati: dict | None = None, cartella: Path = QUI, adesso: datetime | 
     r56, i56 = righe_56(m, leggi(cartella / NOME_CSV), ferme)
     r13, i13 = righe_13(m, ferme)
     r8896, i8896 = righe_88_96(m, ferme)
-    righe, info = righe + r35 + r2050 + r56 + r13 + r8896, {**info, **i35, **i2050, **i56, **i13, **i8896}
+    r116, i116 = righe_116(m, ferme)
+    righe, info = righe + r35 + r2050 + r56 + r13 + r8896 + r116, {**info, **i35, **i2050, **i56, **i13, **i8896, **i116}
     righe = [r for r in righe if r["linea"] not in ferme]   # una linea ferma non scrive mai, nemmeno per sbaglio di un gruppo
     n, avvisi = scrivi_nuove(cartella / NOME_CSV, righe)
     righe_file = leggi(cartella / NOME_CSV)

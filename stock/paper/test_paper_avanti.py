@@ -43,6 +43,12 @@ def _dati(fine="2027-02-26", dff_fino=None, seme=3):
     sd = np.where(np.sin(np.arange(len(gl)) / 40.0) > 0.3, 0.02, 0.007)     # periodi agitati e calmi: la soglia della 96 cambia stato
     c = 400 * np.cumprod(1 + rng.normal(0.0003, 1, len(gl)) * sd)
     out["SPY_96"] = pd.DataFrame({"Open": c * (1 + rng.normal(0, 0.003, len(gl))), "Close": c * 1.01, "AdjClose": c}, index=gl)
+    gd = pd.DatetimeIndex([d for d in pd.bdate_range("2024-06-03", fine) if d.date() not in A.FESTIVI])   # prova 116 (in coda): DIX e GEX
+    t = np.arange(len(gd))                                                # con onde corte: le tre quote (50%, 100%, 125%) si alternano
+    out["DIX"] = pd.DataFrame({"price": 5000.0, "dix": 0.43 + 0.02 * np.sin(t / 7.0) + rng.normal(0, 0.01, len(gd)),
+                               "gex": 4e9 + 3e9 * np.sin(t / 11.0) + rng.normal(0, 1e9, len(gd))}, index=gd)
+    c = 600 * np.cumprod(1 + rng.normal(0.0004, 0.01, len(idx)))          # e lo SPY di Alpaca (Open e Close aggiustati)
+    out["SPY_116"] = pd.DataFrame({"Open": np.r_[c[0], c[:-1]] * (1 + rng.normal(0, 0.003, len(idx))), "Close": c}, index=idx)
     return out
 
 

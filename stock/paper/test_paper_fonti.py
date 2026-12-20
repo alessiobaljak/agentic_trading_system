@@ -1,6 +1,7 @@
 """Fonti del paper (19/12/2026: FRED risponde 403 a questa macchina): una fonte giu' ferma solo le linee che la usano, le altre scrivono
 come sempre; la riserva del DFF (New York Fed) si usa solo se da' gli stessi numeri delle copie FRED salvate; nessuna riga gia' scritta
-cambia. Dati finti, senza rete."""
+cambia. La 116 usa il DTB3 solo nei giorni con la quota sotto 1: senza il DTB3 non e' ferma, scrive fino al giorno prima del primo
+giorno al 50% e poi aspetta. Dati finti, senza rete."""
 import pandas as pd
 import pytest
 import requests
@@ -10,6 +11,7 @@ from stock.paper.test_paper_avanti import _dati, _ora
 
 ORA = "2027-01-15"
 DTB3_LINEE = {"60-V1", "60-V5", "88-IEF-fine-mese", "96-volatilità"}
+N116 = "116-DIX-GEX"
 
 
 def _csv(cartella):
@@ -21,6 +23,27 @@ def _senza(dati, *fonti):
     out = {k: v for k, v in dati.items() if k not in fonti}
     out["errori"] = {k: "HTTPError('403 Client Error: Forbidden')" for k in fonti}
     return out
+
+
+def _prefisso_116(f, pieno):
+    """Senza il DTB3 la 116 scrive le righe di `pieno` fino al giorno prima del primo giorno con la quota sotto 1 (meta' in contanti), poi
+    niente: nessuna riga con un tasso che non c'e'."""
+    a = f[f["linea"] == N116].reset_index(drop=True)
+    p = pieno[pieno["linea"] == N116].reset_index(drop=True)
+    g = p[p["tipo"] == "giorno"]
+    primo = g[g["quota"].str.split("=").str[1].astype(float) < 1]["data"].min()
+    assert isinstance(primo, str) and primo > "2026-12-21"            # nei dati finti il primo giorno al 50% non e' la partenza
+    pd.testing.assert_frame_equal(a, p[p["data"] < primo].reset_index(drop=True))
+
+
+def _confronta(f, pieno, ferme, dtb3_giu=False):
+    """Le linee ferme non scrivono; le altre come in `pieno`, con gli stessi numeri; con il DTB3 giu' la 116 (che non e' ferma) come
+    `_prefisso_116`."""
+    assert not f["linea"].isin(set(ferme)).any()
+    escluse = set(ferme) | ({N116} if dtb3_giu else set())
+    pd.testing.assert_frame_equal(f[~f["linea"].isin(escluse)].reset_index(drop=True), pieno[~pieno["linea"].isin(escluse)].reset_index(drop=True))
+    if dtb3_giu:
+        _prefisso_116(f, pieno)
 
 
 @pytest.fixture(scope="module")
@@ -37,17 +60,15 @@ def test_fonti_dichiarate():
     assert {n for n in A.LINEE if "EPU" in A.FONTI[n]} == {"56-incertezza"}
     assert A.FONTI["SPY"] == A.FONTI["SPY-apertura"] == ("SPY",) and A.FONTI["QQQ"] == ("QQQ",)
     assert set(A.SENZA_RISERVA) == {"DTB3", "EPU"}                # DFF ha la riserva della New York Fed, le altre due no
+    assert A.FONTI[N116] == ("SPY_116", "DIX") and A.NOMI_FONTI["SPY_116"] == "Alpaca SPY"   # il DTB3 della 116: solo con la quota sotto 1
 
 
-@pytest.mark.parametrize("fonte", ["DTB3", "DFF", "EPU", "VIX9D", "VIX_Y", "QQQ", "TLT", "IEF", "SPY_96", "P13", "SPY"])
+@pytest.mark.parametrize("fonte", ["DTB3", "DFF", "EPU", "VIX9D", "VIX_Y", "QQQ", "TLT", "IEF", "SPY_96", "P13", "SPY", "DIX", "SPY_116"])
 def test_fonte_giu_ferma_solo_le_sue_linee(tmp_path, pieno, fonte):
     out = A.aggiorna(_senza(_dati(), fonte), tmp_path, _ora(ORA))
     colpite = {n for n in A.LINEE if fonte in A.FONTI[n]}
     assert set(out["ferme"]) == colpite and colpite
-    f = _csv(tmp_path)
-    assert not f["linea"].isin(colpite).any()                    # la linea ferma non scrive righe quel giorno
-    altre = pieno[~pieno["linea"].isin(colpite)].reset_index(drop=True)
-    pd.testing.assert_frame_equal(f, altre)                       # le altre scrivono come sempre, con gli stessi numeri
+    _confronta(_csv(tmp_path), pieno, colpite, fonte == "DTB3")   # la linea ferma non scrive righe quel giorno, le altre come sempre
     assert "**Fonti in questo giro**" in out["stato"] and f"{A.NOMI_FONTI[fonte]} non arrivata" in out["stato"]
     assert len(out["stato"].splitlines()) <= 30
     if fonte == "DTB3":
@@ -57,11 +78,12 @@ def test_fonte_giu_ferma_solo_le_sue_linee(tmp_path, pieno, fonte):
 
 
 def test_due_fonti_giu_insieme(tmp_path, pieno):
-    """Il caso del 19/12/2026 senza la riserva: FRED giu' per DFF, DTB3 e l'indice; restano 35, QQQ, SPY, SPY-apertura, 20, 50 e 13."""
+    """Il caso del 19/12/2026 senza la riserva: FRED giu' per DFF, DTB3 e l'indice; restano 35, QQQ, SPY, SPY-apertura, 20, 50, 13 e 116
+    (questa fino al primo giorno al 50%)."""
     out = A.aggiorna(_senza(_dati(), "DFF", "DTB3", "EPU"), tmp_path, _ora(ORA))
-    vive = {"35-IBS-QQQ", "QQQ", "SPY", "SPY-apertura", "20-vigilia", "50-VIX9D", *A.LINEE_13}
+    vive = {"35-IBS-QQQ", "QQQ", "SPY", "SPY-apertura", "20-vigilia", "50-VIX9D", *A.LINEE_13, N116}
     assert set(out["ferme"]) == set(A.LINEE) - vive
-    pd.testing.assert_frame_equal(_csv(tmp_path), pieno[pieno["linea"].isin(vive)].reset_index(drop=True))
+    _confronta(_csv(tmp_path), pieno, set(A.LINEE) - vive, True)
     assert len(out["stato"].splitlines()) <= 30
 
 
@@ -154,7 +176,7 @@ def test_dff_con_riserva_solo_se_fred_non_risponde(tmp_path, monkeypatch):
 
 
 def _rete_finta(monkeypatch, dati, copia):
-    """scarica_tutto con le fonti finte: Yahoo, Cboe e Alpaca rispondono, FRED risponde 403 a tutto, la New York Fed risponde."""
+    """scarica_tutto con le fonti finte: Yahoo, Cboe, Alpaca e SqueezeMetrics rispondono, FRED risponde 403 a tutto, la New York Fed risponde."""
     def yahoo(s, da=A.DA_SCARICARE):
         return dati["SPY_96"] if (s, da) == ("SPY", A.DA_SCARICARE_96) else dati["VIX_Y"] if s == "^VIX" else dati[s]
 
@@ -166,6 +188,8 @@ def _rete_finta(monkeypatch, dati, copia):
     monkeypatch.setattr(A, "_yahoo", yahoo)
     monkeypatch.setattr(A, "_cboe", lambda s: dati[s])
     monkeypatch.setattr(A, "_scarica_13", lambda: dati["P13"])
+    monkeypatch.setattr(A, "_dix", lambda: dati["DIX"])
+    monkeypatch.setattr(A, "_alpaca_spy_116", lambda: dati["SPY_116"])
     monkeypatch.setattr(A, "_fred", giu)
     monkeypatch.setattr(A, "_fred_epu", giu_epu)
     monkeypatch.setattr(A, "_effr_nyfed", lambda *a: _effr())
@@ -185,7 +209,7 @@ def test_giro_con_fred_giu_e_riserva(tmp_path, monkeypatch, pieno):
     cartella.mkdir()
     out = A.aggiorna(scaricati, cartella, _ora(ORA))
     assert set(out["ferme"]) == DTB3_LINEE | {"56-incertezza"}
-    pd.testing.assert_frame_equal(_csv(cartella), pieno[~pieno["linea"].isin(out["ferme"])].reset_index(drop=True))
+    _confronta(_csv(cartella), pieno, out["ferme"], True)
     assert "usata la riserva della New York Fed" in out["stato"] and "FRED DTB3 non arrivata" in out["stato"]
 
 
@@ -200,5 +224,5 @@ def test_giro_con_fred_giu_e_riserva_diversa(tmp_path, monkeypatch, pieno):
     cartella.mkdir()
     out = A.aggiorna(scaricati, cartella, _ora(ORA))
     assert set(out["ferme"]) == DTB3_LINEE | {"56-incertezza", "61-V1", "61-V2"}
-    pd.testing.assert_frame_equal(_csv(cartella), pieno[~pieno["linea"].isin(out["ferme"])].reset_index(drop=True))
+    _confronta(_csv(cartella), pieno, out["ferme"], True)
     assert "FRED DFF non arrivata" in out["stato"] and "non usata" in out["stato"]
