@@ -327,3 +327,21 @@ Stime nostre, non misure (guadagno atteso = punti l'anno se riesce × probabilit
 * 114 (fine del silenzio dopo la quotazione): +1 punto base per evento contro 44 di costi; la data spostata fa come quella vera. Chiusa; se l'effetto c'era, c'era solo nel 2016-2019.
 * 115 (aste del Tesoro): comprare dopo l'asta perde ogni anno (−1,72, anche −0,46 senza costi); il contrario non copre i costi di 0,14% a giro. Chiusa.
 * Lezione del giorno (8 prove, 108-115): con i dati gratuiti e i costi veri, le regole sullo SPY e gli eventi semplici non bastano. Le promosse restano 13, 20, 50, 56, 88, 96.
+
+## 20 dicembre 2026: idee del giro dello scout (prova 116 con regole; le altre scartate o in coda)
+Stime nostre, non misure (guadagno atteso = punti l'anno se riesce × probabilità; soglia per scrivere le regole 0,3). Cercate nel registro per autore, titolo e parola. Dati controllati il 20 dicembre: **DIX e GEX di SqueezeMetrics** (`squeezemetrics.com/monitor/static/DIX.csv`) rispondono, 2011-2026, mai usati nel registro; i **futures VIX** del Cboe (`cdn.cboe.com/data/us/futures/market_statistics/historical_data/VX/`) rispondono, ma il segnale (curva dei futures) è quello delle prove 34, 41 e 58; i file degli indici Cboe di strategie con indirizzo `/api/global/us_indices/daily_prices/` rispondono con un rinvio (307, non letti).
+
+| Prova | Idea (fonte) | Perché | Guadagno atteso (stima) |
+|---|---|---|---|
+| 116 | DIX e GEX come luci per lo SPY: due luci, lungo-corto, quota dosata, voto (SqueezeMetrics 2016-2017; Barbon e Buraschi, «Gamma Fragility»; Baltussen e altri, JFE 2021; Ni e altri, RFS 2021) | dato mai usato; motivo meccanico (coperture obbligate dei grandi operatori di opzioni); non dipende da prezzo né da VIX; dichiarato: effetto forse già consumato | circa 0,35 (4-6 punti, probabilità 0,07) |
+
+**Scartate o in coda (motivo)**
+* **Opzioni su Alpaca**: i prezzi storici gratuiti partono dal 2024, quindi con il periodo 2016-2024 non c'è nulla da giudicare; con gli indici del Cboe (PUT, BXM, WPUT, CLL, CNDR, BFLY) la prova 50 ha già risposto: tutte sotto lo SPY (Sharpe da −0,19 a 0,47). Altri indici (PPUT, VXTH, collare a costo zero) sono assicurazioni che costano premio: guadagno atteso sotto 0,1, e i file non si leggono da qui (rinvio 307). Il prezzo vero delle opzioni resta dato a pagamento (Cboe DataShop o OptionMetrics, costo da chiedere).
+* **Gamma negativa nell'ultima mezz'ora** (Baltussen e altri 2021: la mossa del giorno continua nell'ultima mezz'ora, più forte con gamma negativa; barre al minuto di Alpaca): circa 50 giorni l'anno, due ordini al giorno (0,04%) contro un effetto di pochi punti base; vicina alle prove 8 e 68; guadagno atteso circa 0,15. In coda: si riapre solo se la 116 mostra che la GEX ha un contenuto.
+* **Compro dopo il crollo con gamma negativa** (rimbalzo dopo un giorno da −1,5% con GEX bassa): pochi eventi, non ogni anno ne ha, quindi «ogni anno positivo» non si può raggiungere; si prova solo come aggiunta alla 116 se la GEX regge.
+* **Posizioni dei fondi nei futures VIX (CFTC)**: circa 470 settimane, dato con 3 giorni di ritardo, t da 3 difficile; probabilità 0,04, guadagno atteso circa 0,1.
+* **Curva dei futures VIX con SVXY e UVXY**: stesso segnale delle prove 34, 41 e 58; la curva vera dei futures non cambia il motivo; probabilità 0,03.
+* **Notte su titoli di Stato e oro, rotolamento UNG e USO, SPAC, blocco delle quotazioni, Russell 2000, Nasdaq-100, notizie scritte**: già in coda il 19 dicembre con il loro motivo; senza dato nuovo non si riscrivono.
+* **Ritenute fiscali giornaliere del Tesoro come stima dell'occupazione**: l'effetto sullo SPY è già la prova 53 (liquidità); probabilità 0,02.
+* Ricerche in forum e video (tre ricerche del 20 dicembre, due su youtube.com e una sul web): titoli di video su DIX, GEX e strategie per i ribassi, senza regole precise né numeri verificabili; nessuna regola nuova da scrivere.
+* **Giudizio del giro**: dopo 8 prove consecutive senza promozione, le idee semplici con dati gratuiti sono quasi esaurite; resta una prova sola con dato nuovo (116). Non si gonfia la coda: le altre idee stanno sotto 0,3.
