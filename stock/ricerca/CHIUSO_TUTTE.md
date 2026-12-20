@@ -117,3 +117,6 @@ una serie: 97 e 100 bocciate dai costi, 107 ferma per i dati), quindi non potreb
 * 113 (fissata il 19 dicembre, pomeriggio, PRIMA di aprire): V6 «tre luci» (quota di SPY = segnali spenti su 3: MOVE sopra l'80° percentile,
   volatilità a 21 giorni dello SPY sopra l'80° percentile, SPY sotto la media a 200 giorni; ordine all'apertura di t+2), Sharpe oltre i contanti
   0,92 contro 0,73 dello SPY nel 2016-2024, tipo C0 (contanti dentro sulla parte non investita, tolti ogni giorno).
+* 116 (fissata il 20 dicembre, PRIMA di aprire): V5 «quota dosata» (SPY al 125% se non G20 e D50, al 50% se G20, al 100% altrimenti; prestito
+  3% sulla parte oltre il 100%; ordine all'apertura di t+2), Sharpe oltre i contanti 0,79 contro 0,75 dello SPY sugli stessi giorni nel
+  2016-2024, tipo C0 (sul conto, contanti tolti ogni giorno).
