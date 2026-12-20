@@ -70,3 +70,11 @@ quattro domande aperte, tutte come proposto:
 2. Nei giorni letti al minuto il controllo al minuto **sostituisce** quello orario: uno stop orario non confermato dal prezzo mark non scatta, e si conta.
 3. Il punto 5 dei criteri è sul rendimento composto del 2022-2024, `(B − R)/(A − R)`; nell'esame le candidate sono B e C insieme.
 4. I file del mark a 1 minuto vanno in `research/programma7/risultati_duecentottantaduesima/mark_1m/`, ignorata da git (riga aggiunta a `.gitignore`).
+
+## Correzione dei limiti dopo la prima passata (20 dicembre 2026, prima di ogni calcolo dei rendimenti)
+La prima passata, senza scaricare niente e senza calcolare rendimenti, ha trovato **405 giorni a rischio** e circa **18.012 file** del mark a 1 minuto
+(limiti scritti 150 e 1.800; F5 tiene circa 44 monete a settimana). Il filtro resta com'è (è il limite sicuro chiesto dalla revisione). **I limiti salgono
+a 450 giorni e 20.000 file**, anche durante il calcolo (giorni nuovi dopo uno stop diverso); oltre, ci si ferma di nuovo. Per non riempire il disco: ogni
+file si scarica, se ne tengono solo le chiusure del minuto delle monete e dei giorni che servono in un archivio compatto della prova (in `mark_1m/`,
+ignorata da git), e lo zip si cancella subito. Nel valore al minuto si sottraggono le spese di apertura della settimana, come fa il motore (lettura del
+ricercatore, accettata: va nel verso prudente).
