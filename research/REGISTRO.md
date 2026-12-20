@@ -837,3 +837,4 @@ Trovate ma già fatte o varianti (non si rifanno): il funding molto negativo sul
 280. **Il prezzo contro il costo medio dei compratori** (strategy-scout, stesso giro; Grinblatt e Han 2005, Frazzini 2006; bozza `programma7/bozze/regole_costo_medio_dei_compratori_2026-12-19.md`): in coda; probabilmente la tendenza con un altro nome (il cancello 0 delle regole lo controlla).
 281. **F5 con la tendenza, con lo stop al minuto e un tetto per moneta** (revisione della prova 278, problemi Alto e Medio) → **prova 282**.
 282. **Le strategie con 1.000 e con 10.000 USDT veri** (il proprietario, 20 dicembre) → **prova 283**.
+283. **Il capitale massimo per il quale F5 con la tendenza non muove il prezzo** (il proprietario, 20 dicembre: «lo facciamo dopo»): dai volumi di ogni moneta tenuta, quanto si può comprare e vendere a ogni ribilancio senza spostare il prezzo oltre lo scarto delle prove; in coda.

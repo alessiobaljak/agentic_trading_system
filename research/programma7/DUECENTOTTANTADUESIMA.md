@@ -78,3 +78,13 @@ a 450 giorni e 20.000 file**, anche durante il calcolo (giorni nuovi dopo uno st
 file si scarica, se ne tengono solo le chiusure del minuto delle monete e dei giorni che servono in un archivio compatto della prova (in `mark_1m/`,
 ignorata da git), e lo zip si cancella subito. Nel valore al minuto si sottraggono le spese di apertura della settimana, come fa il motore (lettura del
 ricercatore, accettata: va nel verso prudente).
+
+## Il periodo chiuso, per richiesta del proprietario (20 dicembre 2026, prima di aprirlo)
+Il proprietario: «aggiungi alla simulazione anche F5 con tendenza e tetto» (la simulazione dal 2021 a oggi con 1.000 e 10.000 USDT, il guadagno reinvestito e
+lo stop che chiude tutto). Il periodo chiuso si apre **una volta sola** per la prova 282, **dopo** la revisione in corso sullo sviluppo (se la revisione chiede
+correzioni al programma, si fanno prima di aprire). Cosa si calcola, scritto prima: le stesse quattro serie (R, A, B, C) con lo stop al minuto sul prezzo mark,
+con il codice della prova senza cambiarlo, dal 4 gennaio 2021 (lo stato dello stop e della banda viene dal passato) e lette dal 30 dicembre 2024 al 13
+dicembre 2026 con il capitale riportato a 1; stessi limiti dei file del mark (450 giorni a rischio e 20.000 file in tutto, oltre ci si ferma). Per ognuna: 2025
+e 2026 separati, composto, Sharpe, discesa al minuto, stop, peso massimo di una moneta. Nessuna decisione: i numeri al proprietario. Il programma
+`duecentottantaduesima_chiuso.py` si controlla prima sullo sviluppo (deve ridare le quattro serie della prova) e legge il periodo chiuso solo dopo che
+l'apertura è scritta (`vault._deve_essere_aperto(282)`).

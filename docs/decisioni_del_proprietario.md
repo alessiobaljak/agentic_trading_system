@@ -476,3 +476,10 @@ G1, senza toccare niente di quello che gira adesso» (G1T e G1TM nel paper dalle
 ## 20 dicembre 2026: le strategie con 1.000 e con 10.000 USDT sul 2025-2026
 Sulle tabelle del 2025-2026 delle prove 275 e 278: «la tabella considera il 300%? fai due simulazioni con 1000 e con 10000». La simulazione con i minimi degli
 ordini di Binance si fa anche sul periodo chiuso, aperto per la prova 283 per sua richiesta (`research/programma7/DUECENTOTTANTATREESIMA.md`).
+
+## 20 dicembre 2026: la simulazione con lo stop e F5 con la tendenza e il tetto sul periodo chiuso
+«ti ho chiesto una simulazione per cui deve anche calcolare ogni volta che le strategie hanno toccato lo stop che chiudeva tutto, poi aggiungi alla simulazione
+anche F5 con tendenza e tetto»: la simulazione dal 2021 a oggi si fa con le serie del motore con lo stop (`research/programma7/analisi_tendenza/
+simulazione_con_stop.py`), e il periodo chiuso si apre per la prova 282 dopo la sua revisione. «Per la casistica quando il conto diventa troppo grande dovremmo
+valutare il capitale massimo per il quale questa strategia non muove il prezzo (ma lo facciamo dopo)»: in coda (idea 283). Lo stesso giorno, sulla versione con
+il tetto: «appena revisore termina se è ok mettila in paper / demo» (il demo: chiesto se un secondo conto o al posto di G1).
