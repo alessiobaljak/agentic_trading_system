@@ -106,8 +106,12 @@ def build() -> str:
                               interruttore="ops/paper_g11_acceso")
     lines += sezione_paper_f5(fb, ramo="/paper_g1n", titolo="## Paper G1N (G1 neutra al mercato, a confronto con G1; per i soldi veri resta G1, revisione del 29 ottobre)",
                               interruttore="ops/paper_g1n_acceso")
+    # le versioni con la tendenza (prove 275, 278, 282; nel paper dal 20 e dal 21 dicembre 2026): una riga ciascuna, perché la risposta stia nei
+    # 20.000 caratteri dell'agente (revisione del 20 dicembre 2026, C424)
+    lines += sezione_paper_tendenza(fb)
     lines += sezione_paper_eventi(fb)
     lines += sezione_demo_binance(fb)
+    lines += sezione_secondo_demo(fb)
     lines += sezione_demo_contro_paper(fb)
     lines += sezione_conto_vero(fb)
     # un solo cliente di sola lettura del demo per le due sezioni che leggono Binance (revisione del 14 novembre 2026, problema 84): il
@@ -707,6 +711,56 @@ def sezione_paper_eventi(fb) -> list:
     if isinstance(aperte, dict) and aperte:
         righe.append("- aperte: " + ", ".join(f"{p.get('tipo')} {p.get('simbolo')} {100 * float(p.get('rendimento_ora') or 0):+.1f}% "
                                               f"(fino al {p.get('uscita_giorno')})" for p in aperte.values() if isinstance(p, dict)))
+    return righe + [""]
+
+
+PAPER_TENDENZA = (("/paper_g1t", "G1 con la tendenza"), ("/paper_g1tm", "G1 con la tendenza a metà"), ("/paper_f5t", "F5 con la tendenza"),
+                  ("/paper_f5tc", "F5 con la tendenza e il tetto al 30%"), ("/paper_f5tb", "F5 con la tendenza e il tetto al 50%"))
+
+
+def _numero_o_none(v):
+    """Un numero o None (C426: un campo non numerico non ferma lo «stato»)."""
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def sezione_paper_tendenza(fb) -> list:
+    """Le versioni con la tendenza nel paper, una riga ciascuna: stato, equity, rendimento, posizioni, ultimo ribilancio. Solo letture."""
+    righe = ["## Paper con la tendenza (una riga ciascuno)"]
+    for ramo, nome in PAPER_TENDENZA:
+        st = fb.get_rtdb(f"{ramo}/stato") or {}
+        st = st if isinstance(st, dict) else {}
+        if not st:
+            righe.append(f"- {nome}: nessuno stato scritto")
+            continue
+        eq, ren = _numero_o_none(st.get("equity")), _numero_o_none(st.get("rendimento"))
+        righe.append(f"- {nome}: {str(st.get('stato', '?'))[:60]}" + (f", equity ${eq:,.2f}" if eq is not None else "")
+                     + (f" ({100 * ren:+.2f}%)" if ren is not None else "") + f", {st.get('long', 0)} long e {st.get('short', 0)} short"
+                     + (f", ultimo cambio {st.get('ultimo_lunedi')}" if st.get("ultimo_lunedi") else ""))
+    return righe + [""]
+
+
+def sezione_secondo_demo(fb) -> list:
+    """Il secondo conto demo (RTDB /demo_binance_2, `bot/portafoglio/demo_binance_2.py`; revisione del 20 dicembre 2026, C416, C425): stato, avvio, ultimo
+    errore e allarmi accesi, sempre letti (con le chiavi rifiutate da Binance il bot scrive avvio ed errore ma non lo stato). Solo letture; nessuna chiave."""
+    titolo = "## F5 con la tendenza e il tetto al 50% sul secondo conto demo di Binance"
+    st, avvio, err, allarmi = (fb.get_rtdb(f"/demo_binance_2/{k}") or {} for k in ("stato", "avvio", "errore", "allarmi"))
+    st, avvio, err, allarmi = (x if isinstance(x, dict) else {} for x in (st, avvio, err, allarmi))
+    if not (st or avvio or err or allarmi):
+        return [titolo, "- niente scritto su Firebase (spento, mai partito, o il bot non è stato riavviato)", ""]
+    righe = [titolo, f"- stato: **{str(st.get('stato', 'non scritto'))[:200]}** ({_ts(st.get('aggiornato'))})"]
+    eq, ren = _numero_o_none(st.get("equity")), _numero_o_none(st.get("rendimento"))
+    if eq is not None:
+        righe.append(f"- equity: **${eq:,.2f}**" + (f" ({100 * ren:+.2f}%)" if ren is not None else "")
+                     + f" · posizioni {st.get('long', 0)} long, {st.get('short', 0)} short")
+    if avvio:
+        righe.append(f"- avvio: {_ts(avvio.get('ora'))}, decisione da {avvio.get('file_della_decisione')}, indirizzo {avvio.get('indirizzo')}")
+    if err:
+        righe.append(f"- ultimo errore ({_ts(err.get('ora'))}): `{str(err.get('testo', ''))[:200]}`")
+    accesi = sorted(k for k, v in allarmi.items() if v)
+    righe.append(f"- allarmi accesi: {', '.join(accesi) if accesi else 'nessuno'}")
     return righe + [""]
 
 
