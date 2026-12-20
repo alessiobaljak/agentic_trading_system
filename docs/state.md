@@ -1,10 +1,10 @@
 # Stato sistema (snapshot)
-_Generato: 2026-12-20 00:24 UTC_
+_Generato: 2026-12-20 00:58 UTC_
 - macchina: non letta qui (lo stato lo fa GitHub): disco, memoria e orologio sono nella risposta «stato» della macchina
 
 ## Il bot (un solo processo: paper, demo e conto vero)
 - stato: **running** (🟢 online)
-- ultimo heartbeat: 2026-12-20 00:24 UTC
+- ultimo heartbeat: 2026-12-20 00:58 UTC
 - DRY_RUN: True
 
 ## Paper F5 (strategie nuove, eseguito dal bot)
@@ -133,13 +133,13 @@ _Nessuna coppia ha passato in questo run._
 
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
-| holdout | 1 | 0.1% |
-| total_return | 1207 | 91.4% |
-| regime | 22 | 1.7% |
 | recovery | 64 | 4.8% |
-| pf_ex_top | 3 | 0.2% |
-| consistency | 17 | 1.3% |
+| regime | 22 | 1.7% |
+| holdout | 1 | 0.1% |
 | trades | 6 | 0.5% |
+| total_return | 1207 | 91.4% |
+| consistency | 17 | 1.3% |
+| pf_ex_top | 3 | 0.2% |
 
 - quasi-passaggi (un solo criterio, di poco): **1** — sono i semi delle mutazioni del run successivo
 
@@ -147,13 +147,13 @@ _Nessuna coppia ha passato in questo run._
 
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
-| total_return | 26463 | 78.0% |
-| holdout | 153 | 0.5% |
-| regime | 2815 | 8.3% |
 | recovery | 2737 | 8.1% |
-| pf_ex_top | 242 | 0.7% |
-| consistency | 589 | 1.7% |
+| regime | 2815 | 8.3% |
+| holdout | 153 | 0.5% |
 | trades | 936 | 2.8% |
+| total_return | 26463 | 78.0% |
+| consistency | 589 | 1.7% |
+| pf_ex_top | 242 | 0.7% |
 
 - quasi-passaggi (un solo criterio, di poco): **40** — sono i semi delle mutazioni del run successivo
 
