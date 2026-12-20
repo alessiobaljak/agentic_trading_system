@@ -1,0 +1,378 @@
+{
+ "commit": "c3ffcee",
+ "ultimo_giorno": 20800,
+ "ultimo_giorno_data": "2026-12-13",
+ "giorni": 714,
+ "serie": {
+  "G1|senza_minimi": {
+   "giorni": 714,
+   "saldo_finale_usdt": 4223.46128371977,
+   "rendimento": 3.22346128371977,
+   "per_anno": {
+    "2024": 0.011482189066303716,
+    "2025": 1.6366773552667877,
+    "2026": 0.5836284243779528
+   },
+   "giorni_per_anno": {
+    "2024": 2,
+    "2025": 365,
+    "2026": 347
+   },
+   "sharpe_365": 2.184858205301577,
+   "discesa_fine_giorno": -0.3004791270556104,
+   "quota_ordini_saltati": 0.0,
+   "ordini_voluti": 41352,
+   "ordini_saltati": 0,
+   "fuori_dai_pesi_media": 4.650285855891468e-17,
+   "costo_medio_giorno_punti": 0.02849909380978424,
+   "spese_l_anno_punti": 10.402169240571247,
+   "fermato_al_giorno": null
+  },
+  "G1|10000": {
+   "giorni": 714,
+   "saldo_finale_usdt": 41985.055074712975,
+   "rendimento": 3.198505507471298,
+   "per_anno": {
+    "2024": 0.011518888891177914,
+    "2025": 1.6240610974566323,
+    "2026": 0.5817825762783193
+   },
+   "giorni_per_anno": {
+    "2024": 2,
+    "2025": 365,
+    "2026": 347
+   },
+   "sharpe_365": 2.1759040567016137,
+   "discesa_fine_giorno": -0.30046580642509957,
+   "quota_ordini_saltati": 0.06815687771363138,
+   "ordini_voluti": 41918,
+   "ordini_saltati": 2857,
+   "fuori_dai_pesi_media": 0.02817968025949391,
+   "costo_medio_giorno_punti": 0.028409262818388622,
+   "spese_l_anno_punti": 10.369380928711847,
+   "fermato_al_giorno": null,
+   "rapporto_guadagno_con_minimi_su_senza": 0.9922580809719936
+  },
+  "G1|1000": {
+   "giorni": 714,
+   "saldo_finale_usdt": 4077.059087446448,
+   "rendimento": 3.0770590874464476,
+   "per_anno": {
+    "2024": 0.011821613632001071,
+    "2025": 1.5320615911274644,
+    "2026": 0.591361283866261
+   },
+   "giorni_per_anno": {
+    "2024": 2,
+    "2025": 365,
+    "2026": 347
+   },
+   "sharpe_365": 2.129472161644879,
+   "discesa_fine_giorno": -0.29998100235161607,
+   "quota_ordini_saltati": 0.42075003578415,
+   "ordini_voluti": 41918,
+   "ordini_saltati": 17637,
+   "fuori_dai_pesi_media": 0.07523915414354437,
+   "costo_medio_giorno_punti": 0.026997315303345322,
+   "spese_l_anno_punti": 9.854020085721043,
+   "fermato_al_giorno": null,
+   "rapporto_guadagno_con_minimi_su_senza": 0.9545823003946928
+  },
+  "G1 T1_s|senza_minimi": {
+   "giorni": 714,
+   "saldo_finale_usdt": 10021.89566051653,
+   "rendimento": 9.02189566051653,
+   "per_anno": {
+    "2024": 0.011482189066303716,
+    "2025": 2.1514273099615946,
+    "2026": 2.1440130707436795
+   },
+   "giorni_per_anno": {
+    "2024": 2,
+    "2025": 365,
+    "2026": 347
+   },
+   "sharpe_365": 2.1652728796643164,
+   "discesa_fine_giorno": -0.3506200297027736,
+   "quota_ordini_saltati": 0.0,
+   "ordini_voluti": 31548,
+   "ordini_saltati": 0,
+   "fuori_dai_pesi_media": 4.2106525043816594e-17,
+   "costo_medio_giorno_punti": 0.0904231906978755,
+   "spese_l_anno_punti": 33.004464604724554,
+   "fermato_al_giorno": null
+  },
+  "G1 T1_s|10000": {
+   "giorni": 714,
+   "saldo_finale_usdt": 100334.47789424832,
+   "rendimento": 9.033447789424832,
+   "per_anno": {
+    "2024": 0.011518888891177914,
+    "2025": 2.1543070616645403,
+    "2026": 2.1446493797052435
+   },
+   "giorni_per_anno": {
+    "2024": 2,
+    "2025": 365,
+    "2026": 347
+   },
+   "sharpe_365": 2.1660003895963538,
+   "discesa_fine_giorno": -0.3506191536197599,
+   "quota_ordini_saltati": 0.030526849679832626,
+   "ordini_voluti": 31546,
+   "ordini_saltati": 963,
+   "fuori_dai_pesi_media": 0.0018918167011024972,
+   "costo_medio_giorno_punti": 0.09034911462166928,
+   "spese_l_anno_punti": 32.97742683690929,
+   "fermato_al_giorno": null,
+   "rapporto_guadagno_con_minimi_su_senza": 1.0012804547229315
+  },
+  "G1 T1_s|1000": {
+   "giorni": 714,
+   "saldo_finale_usdt": 9765.89562584504,
+   "rendimento": 8.76589562584504,
+   "per_anno": {
+    "2024": 0.011821613632001071,
+    "2025": 2.0627301642882943,
+    "2026": 2.151369956547493
+   },
+   "giorni_per_anno": {
+    "2024": 2,
+    "2025": 365,
+    "2026": 347
+   },
+   "sharpe_365": 2.141588480501259,
+   "discesa_fine_giorno": -0.35075137888466446,
+   "quota_ordini_saltati": 0.2221517783554175,
+   "ordini_voluti": 31546,
+   "ordini_saltati": 7008,
+   "fuori_dai_pesi_media": 0.030103676457432657,
+   "costo_medio_giorno_punti": 0.08954538734951667,
+   "spese_l_anno_punti": 32.68406638257358,
+   "fermato_al_giorno": null,
+   "rapporto_guadagno_con_minimi_su_senza": 0.9716245848650358
+  },
+  "G1 T1_m|senza_minimi": {
+   "giorni": 714,
+   "saldo_finale_usdt": 5354.801247575405,
+   "rendimento": 4.354801247575405,
+   "per_anno": {
+    "2024": 0.011482189066303716,
+    "2025": 1.7897797251431489,
+    "2026": 0.8976460133769684
+   },
+   "giorni_per_anno": {
+    "2024": 2,
+    "2025": 365,
+    "2026": 347
+   },
+   "sharpe_365": 2.3843828049354268,
+   "discesa_fine_giorno": -0.2791910585668449,
+   "quota_ordini_saltati": 0.0,
+   "ordini_voluti": 41352,
+   "ordini_saltati": 0,
+   "fuori_dai_pesi_media": 4.8382142324556225e-17,
+   "costo_medio_giorno_punti": 0.041115289431240105,
+   "spese_l_anno_punti": 15.00708064240264,
+   "fermato_al_giorno": null
+  },
+  "G1 T1_m|10000": {
+   "giorni": 714,
+   "saldo_finale_usdt": 53410.05568503332,
+   "rendimento": 4.341005568503332,
+   "per_anno": {
+    "2024": 0.011518888891177914,
+    "2025": 1.7878595071693146,
+    "2026": 0.8939920413282882
+   },
+   "giorni_per_anno": {
+    "2024": 2,
+    "2025": 365,
+    "2026": 347
+   },
+   "sharpe_365": 2.3804264201355725,
+   "discesa_fine_giorno": -0.27939615306255505,
+   "quota_ordini_saltati": 0.05224485901044897,
+   "ordini_voluti": 41918,
+   "ordini_saltati": 2190,
+   "fuori_dai_pesi_media": 0.016258954079152007,
+   "costo_medio_giorno_punti": 0.0410352647469619,
+   "spese_l_anno_punti": 14.97787163264109,
+   "fermato_al_giorno": null,
+   "rapporto_guadagno_con_minimi_su_senza": 0.9968320760724148
+  },
+  "G1 T1_m|1000": {
+   "giorni": 714,
+   "saldo_finale_usdt": 5205.419054419733,
+   "rendimento": 4.205419054419733,
+   "per_anno": {
+    "2024": 0.011821613632001071,
+    "2025": 1.7312447152470916,
+    "2026": 0.8836106240272732
+   },
+   "giorni_per_anno": {
+    "2024": 2,
+    "2025": 365,
+    "2026": 347
+   },
+   "sharpe_365": 2.3359852663585645,
+   "discesa_fine_giorno": -0.2829256699896274,
+   "quota_ordini_saltati": 0.3127296149625459,
+   "ordini_voluti": 41918,
+   "ordini_saltati": 13109,
+   "fuori_dai_pesi_media": 0.054011125813520286,
+   "costo_medio_giorno_punti": 0.0397057692529449,
+   "spese_l_anno_punti": 14.492605777324888,
+   "fermato_al_giorno": null,
+   "rapporto_guadagno_con_minimi_su_senza": 0.9656971272250731
+  },
+  "F5|senza_minimi": {
+   "giorni": 714,
+   "saldo_finale_usdt": 4241.944933309728,
+   "rendimento": 3.2419449333097283,
+   "per_anno": {
+    "2024": 0.012736284280447485,
+    "2025": 0.945585152988234,
+    "2026": 1.1528730084364307
+   },
+   "giorni_per_anno": {
+    "2024": 2,
+    "2025": 365,
+    "2026": 347
+   },
+   "sharpe_365": 2.0038530958395477,
+   "discesa_fine_giorno": -0.29990743121216035,
+   "quota_ordini_saltati": 0.0,
+   "ordini_voluti": 6702,
+   "ordini_saltati": 0,
+   "fuori_dai_pesi_media": 3.764945191121232e-17,
+   "costo_medio_giorno_punti": 0.015116505125697437,
+   "spese_l_anno_punti": 5.517524370879564,
+   "fermato_al_giorno": null
+  },
+  "F5|10000": {
+   "giorni": 714,
+   "saldo_finale_usdt": 42352.39957608125,
+   "rendimento": 3.2352399576081243,
+   "per_anno": {
+    "2024": 0.012750756618342907,
+    "2025": 0.9426295468926629,
+    "2026": 1.1527096373076864
+   },
+   "giorni_per_anno": {
+    "2024": 2,
+    "2025": 365,
+    "2026": 347
+   },
+   "sharpe_365": 2.0018823213687655,
+   "discesa_fine_giorno": -0.2999716476393337,
+   "quota_ordini_saltati": 0.015965383467621604,
+   "ordini_voluti": 6702,
+   "ordini_saltati": 107,
+   "fuori_dai_pesi_media": 0.0018422587926343562,
+   "costo_medio_giorno_punti": 0.015106476684760435,
+   "spese_l_anno_punti": 5.513863989937558,
+   "fermato_al_giorno": null,
+   "rapporto_guadagno_con_minimi_su_senza": 0.9979318045680811
+  },
+  "F5|1000": {
+   "giorni": 714,
+   "saldo_finale_usdt": 4164.510426775171,
+   "rendimento": 3.1645104267751716,
+   "per_anno": {
+    "2024": 0.012934306080014224,
+    "2025": 0.9158598725143141,
+    "2026": 1.1459467072444762
+   },
+   "giorni_per_anno": {
+    "2024": 2,
+    "2025": 365,
+    "2026": 347
+   },
+   "sharpe_365": 1.9810123863838065,
+   "discesa_fine_giorno": -0.29609051965780153,
+   "quota_ordini_saltati": 0.1484631453297523,
+   "ordini_voluti": 6702,
+   "ordini_saltati": 995,
+   "fuori_dai_pesi_media": 0.03587380433944392,
+   "costo_medio_giorno_punti": 0.014808733578532322,
+   "spese_l_anno_punti": 5.405187756164297,
+   "fermato_al_giorno": null,
+   "rapporto_guadagno_con_minimi_su_senza": 0.9761147989470927
+  },
+  "F5 T1_s|senza_minimi": {
+   "giorni": 714,
+   "saldo_finale_usdt": 36237.874541791156,
+   "rendimento": 35.23787454179116,
+   "per_anno": {
+    "2024": 0.012736284280447485,
+    "2025": 3.9702810662804593,
+    "2026": 6.199219223069589
+   },
+   "giorni_per_anno": {
+    "2024": 2,
+    "2025": 365,
+    "2026": 347
+   },
+   "sharpe_365": 3.1229651088830703,
+   "discesa_fine_giorno": -0.2694251245210286,
+   "quota_ordini_saltati": 0.0,
+   "ordini_voluti": 5146,
+   "ordini_saltati": 0,
+   "fuori_dai_pesi_media": 5.73309101717433e-17,
+   "costo_medio_giorno_punti": 0.03071585825064492,
+   "spese_l_anno_punti": 11.211288261485395,
+   "fermato_al_giorno": null
+  },
+  "F5 T1_s|10000": {
+   "giorni": 714,
+   "saldo_finale_usdt": 362016.0038158198,
+   "rendimento": 35.20160038158198,
+   "per_anno": {
+    "2024": 0.012750756618342907,
+    "2025": 3.964565186005925,
+    "2026": 6.200190321862535
+   },
+   "giorni_per_anno": {
+    "2024": 2,
+    "2025": 365,
+    "2026": 347
+   },
+   "sharpe_365": 3.122386493210732,
+   "discesa_fine_giorno": -0.26945029328258885,
+   "quota_ordini_saltati": 0.004080839486980179,
+   "ordini_voluti": 5146,
+   "ordini_saltati": 21,
+   "fuori_dai_pesi_media": 0.0008926685544736606,
+   "costo_medio_giorno_punti": 0.030712490590613584,
+   "spese_l_anno_punti": 11.210059065573958,
+   "fermato_al_giorno": null,
+   "rapporto_guadagno_con_minimi_su_senza": 0.9989705917090387
+  },
+  "F5 T1_s|1000": {
+   "giorni": 714,
+   "saldo_finale_usdt": 36084.649206723974,
+   "rendimento": 35.084649206723974,
+   "per_anno": {
+    "2024": 0.012934306080014224,
+    "2025": 3.9505171647623545,
+    "2026": 6.195991421843061
+   },
+   "giorni_per_anno": {
+    "2024": 2,
+    "2025": 365,
+    "2026": 347
+   },
+   "sharpe_365": 3.1236143311719733,
+   "discesa_fine_giorno": -0.2691643815277027,
+   "quota_ordini_saltati": 0.03614457831325301,
+   "ordini_voluti": 5146,
+   "ordini_saltati": 186,
+   "fuori_dai_pesi_media": 0.01042140875288717,
+   "costo_medio_giorno_punti": 0.03066226923529917,
+   "spese_l_anno_punti": 11.191728270884198,
+   "fermato_al_giorno": null,
+   "rapporto_guadagno_con_minimi_su_senza": 0.9956516862308065
+  }
+ }
+}
