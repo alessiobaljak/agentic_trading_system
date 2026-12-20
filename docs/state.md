@@ -1,10 +1,10 @@
 # Stato sistema (snapshot)
-_Generato: 2026-12-20 08:24 UTC_
+_Generato: 2026-12-20 08:29 UTC_
 - macchina: non letta qui (lo stato lo fa GitHub): disco, memoria e orologio sono nella risposta «stato» della macchina
 
 ## Il bot (un solo processo: paper, demo e conto vero)
 - stato: **running** (🟢 online)
-- ultimo heartbeat: 2026-12-20 08:24 UTC
+- ultimo heartbeat: 2026-12-20 08:28 UTC
 - DRY_RUN: True
 
 ## Paper F5 (strategie nuove, eseguito dal bot)
@@ -40,7 +40,7 @@ _Generato: 2026-12-20 08:24 UTC_
 - pesi maggiori: HYPEUSDT -12.6%, ASTERUSDT -10.7%, AEROUSDT -10.7%, ETHFIUSDT -10.6%, RAYSOLUSDT -9.1%, SKYUSDT -8.4%, LITUSDT -8.1%, SOPHUSDT -8.0%, AVAXUSDT +7.9%, ZROUSDT -7.5%
 
 ## Paper N3 ed E4 (eventi, eseguito dal bot)
-- stato: **acceso** (2026-12-20 07:26 UTC)
+- stato: **acceso** (2026-12-20 08:26 UTC)
 - equity: **$10,834.81** su $10,000 (+8.35%) · aperte N3 0, E4 0 · chiuse 2, media +81.90% a operazione · E4 in attesa 0
 
 ## G1 sul conto demo di Binance (ordini veri, soldi finti)
@@ -106,7 +106,7 @@ Funding e spese veri, in % dell'equity del giorno (funding: + incassato; spese: 
 - non letto: manca la chiave del conto demo (BINANCE_DEMO_API_KEY nel .env; c'è solo sulla macchina)
 
 ## G1 oggi, moneta per moneta: paper e demo (sola lettura)
-Letto il 2026-12-20 08:24 UTC. In % del conto, paper/demo; + comprato, − venduto. Paper G1: `/paper_g1/posizioni` (l'ultimo ribilancio, ai prezzi di allora); demo: `positionRisk`, valore della posizione ai prezzi di adesso sull'equity del conto ridotto (1,081.84 USDT). La differenza mescola esecuzione e movimento dei prezzi dal ribilancio (problema 87): lo scarto di esecuzione allo stesso prezzo è il confronto del bot, nella sezione del demo.
+Letto il 2026-12-20 08:29 UTC. In % del conto, paper/demo; + comprato, − venduto. Paper G1: `/paper_g1/posizioni` (l'ultimo ribilancio, ai prezzi di allora); demo: `positionRisk`, valore della posizione ai prezzi di adesso sull'equity del conto ridotto (1,081.84 USDT). La differenza mescola esecuzione e movimento dei prezzi dal ribilancio (problema 87): lo scarto di esecuzione allo stesso prezzo è il confronto del bot, nella sezione del demo.
 - demo: non letto: manca la chiave del conto demo (c'è solo sulla macchina)
 - HYPEUSDT -12.40/— · ASTERUSDT -10.50/— · AEROUSDT -10.48/— · ETHFIUSDT -10.48/— · RAYSOLUSDT -9.00/— · SKYUSDT -8.27/—
 - LITUSDT -8.02/— · AVAXUSDT +7.98/— · SOPHUSDT -7.88/— · ADAUSDT +7.60/— · ZROUSDT -7.41/— · 1000SHIBUSDT +7.25/—
@@ -145,13 +145,13 @@ _Nessuna coppia ha passato in questo run._
 
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
-| pf_ex_top | 3 | 0.2% |
-| total_return | 1207 | 91.4% |
-| trades | 6 | 0.5% |
 | recovery | 64 | 4.8% |
 | regime | 22 | 1.7% |
-| holdout | 1 | 0.1% |
+| trades | 6 | 0.5% |
 | consistency | 17 | 1.3% |
+| holdout | 1 | 0.1% |
+| total_return | 1207 | 91.4% |
+| pf_ex_top | 3 | 0.2% |
 
 - quasi-passaggi (un solo criterio, di poco): **1** — sono i semi delle mutazioni del run successivo
 
@@ -159,13 +159,13 @@ _Nessuna coppia ha passato in questo run._
 
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
-| pf_ex_top | 242 | 0.7% |
-| holdout | 153 | 0.5% |
-| trades | 936 | 2.8% |
 | recovery | 2737 | 8.1% |
 | regime | 2815 | 8.3% |
-| total_return | 26463 | 78.0% |
+| trades | 936 | 2.8% |
 | consistency | 589 | 1.7% |
+| holdout | 153 | 0.5% |
+| total_return | 26463 | 78.0% |
+| pf_ex_top | 242 | 0.7% |
 
 - quasi-passaggi (un solo criterio, di poco): **40** — sono i semi delle mutazioni del run successivo
 
