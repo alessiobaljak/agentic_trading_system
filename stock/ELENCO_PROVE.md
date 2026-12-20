@@ -1,4 +1,4 @@
-# Le prove sulle azioni americane, in parole semplici (aggiornato al 17 dicembre 2026)
+# Le prove sulle azioni americane, in parole semplici (aggiornato al 20 dicembre 2026)
 
 Fonte: `REGISTRO.md` (ogni riga ha i numeri completi e il file dei risultati). «Borsa» = lo SPY, il fondo dell'indice S&P 500 tenuto e basta.
 Per passare, una strategia deve: guadagnare ogni anno, avere una probabilità di almeno 0,80 che non sia fortuna, e battere la borsa con
@@ -124,6 +124,16 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 105 | Borsa dopo un mese di petrolio sceso | no | B (sotto il caso) | non aperto |
 | 103 | Titoli di Stato quando la curva dei tassi è ripida | no | B (perde anche senza costi; 2022) | non aperto |
 | 100 | Dopo i conti, seguire il balzo se la prima mezz'ora lo conferma | no | A (lordo pari ai costi) | non aperto |
+| 107 | Seguire i cambi di giudizio degli analisti | — | F (ferma: dati a pagamento, il proprietario ha detto no) | — |
+| 108 | Fondi a leva (SSO, SPXL) sopra la media a 200 giorni, contanti sotto | no | D, E (la leva non aggiunge; 2018 e 2022 negativi) | peggio (0,26 contro 0,46) |
+| 109 | Vendere allo scoperto le azioni dopo un raggruppamento | no (bocciata dal revisore) | D, E (il conto della prova poteva andare sotto zero; con la chiusura forzata 0,48 contro 0,75 dello SPY) | non credibile (giorni impossibili; revisore: FAIL) |
+| 110 | Fuori dalla borsa quando il debito di margine dei clienti sale troppo | no | D, E (0,72 contro 0,73; 2018 e 2022 negativi) | non aperto |
+| 111 | «Stocks on the Move»: le azioni con la salita più regolare | no | B, E (la classifica non batte la scelta a caso; 2018 e 2022 negativi) | non aperto |
+| 112 | Il rimbalzo fra azioni solo quando il VIX è alto | no | B (al massimo 0,33 contro 0,73 dello SPY) | non aperto |
+| 113 | Volatilità di titoli di Stato, petrolio e oro come luce per lo SPY | no | D, E (0,87-0,92, t intorno a 3; 2018 e 2022 non positivi) | peggio (0,22 contro 0,46) |
+| 114 | Le azioni appena quotate alla fine del silenzio degli analisti | no | B (+1 punto base per evento contro 44 di costi; la data spostata fa uguale) | non aperto |
+| 115 | Titoli di Stato dopo le aste del Tesoro | no | B (perde ogni anno; anche senza costi −0,46) | non aperto |
+| 116 | Gli acquisti nascosti (DIX) e le opzioni (GEX) come luci per lo SPY | no (promossa) | D, E (t 2,53; 2018 e 2022 negativi) | meglio della borsa (0,79 contro 0,46) |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
@@ -229,7 +239,14 @@ compresi; controlli e placebo esclusi); le 77 e 79 non hanno serie. Le righe 63,
 | 85 | rendimenti_giornalieri_conto · V1 | 0,74 | +11,7% | -26,8% | 52,4% (1264 giorni) | +0,9 | +12,8 | -0,6 | +21,4 | +14,4 | +31,2 | -13,9 | +24,5 | +22,3 | ┃ | +6,4 | +12,0 (al 30/11) | 0,44 (borsa 0,59) |
 | 88 | rendimenti_giornalieri · V3 | 1,00 | +4,4% | -2,6% | 43,5% (432 giorni) | +4,1 | +1,5 | +5,1 | +5,1 | +4,2 | +0,5 | +6,0 | +5,6 | +7,6 | ┃ | +6,9 | +2,7 | 0,52 (borsa 0,46) |
 | 96 | rendimenti_giornalieri · V4 (C0) | 0,91 | +12,4% | -19,8% | 55,7% (1741 giorni) | +7,1 | +21,7 | +3,0 | +18,1 | +8,8 | +28,7 | -17,6 | +25,5 | +24,9 | ┃ | +12,4 | +8,8 | 0,55 (borsa 0,46) |
+| 109 | V3: numeri non credibili (il conto della prova non ha margine né chiusura forzata e può andare sotto zero; revisore: FAIL) | — | — | — | — | | | | | | | | | | ┃ | — | — | non credibile (revisore: FAIL) |
+| 116 | rendimenti_giornalieri · V5 (C0) | 0,79 | +14,1% | -31,8% | 55,2% (2264 giorni) | +12,9 | +22,2 | -1,6 | +28,3 | +30,9 | +20,8 | -27,8 | +28,1 | +27,8 | ┃ | +24,7 | +4,7 | 0,79 (borsa 0,46) |
 | SPY (borsa tenuta) | SPY · SPY_tenuto | 0,73 | +14,4% | -33,7% | 55,0% (2258 giorni) | +12,0 | +21,7 | -4,6 | +31,2 | +18,3 | +28,7 | -18,2 | +26,2 | +24,9 | ┃ | +17,7 | +4,2 | 0,46 |
+
+**Nota del 20 dicembre 2026 (righe 109 e 116).** La 116 è letta dalla sua serie salvata (`ricerca/prova_116/risultati/rendimenti_giornalieri.csv`,
+V5, tipo C0; Sharpe, annuo e discesa uguali a `risultati.json`); i suoi anni sono sul conto (oltre i contanti il 2022 fa −29,2%), e lo SPY sulle sue
+stesse barre di Alpaca fa 0,75, non 0,73. La 109 non ha numeri credibili: il revisore (`revisioni/2026-12-19-prova-109.md`) ha trovato che il conto
+della prova può andare sotto zero; con la chiusura forzata il 2016-2024 fa 0,48 (SPY 0,75).
 
 **Nota del 17 dicembre 2026 (correzioni e letture).**
 - **63, 64, 66, 67 corrette.** Le loro serie hanno già dentro gli interessi dei contanti (lo scrivono il `VERIFICA.md` e il `RISULTATI.md` di ciascuna:
@@ -295,7 +312,9 @@ quindi la loro percentuale non è verificata. La 76 si rifà ora con i tipi gius
 ## Promosse al paper (regola del 17 dicembre)
 
 Regola scritta in `STATO.md` prima di vedere il 2025-2026: Sharpe oltre i contanti più alto dello SPY sia nel 2016-2024 (SPY 0,73) sia nel
-2025-2026 (SPY sugli stessi giorni della prova), e rendimento sul conto positivo in entrambi i periodi. Con i tipi corretti passano **sei** (la 56 aggiunta il 17 dicembre, quando FRED è tornato; la 88 e la 96 la sera del 17 dicembre):
+2025-2026 (SPY sugli stessi giorni della prova), e rendimento sul conto positivo in entrambi i periodi. Con i tipi corretti passano **sette** (la 56 aggiunta il 17 dicembre, quando FRED è tornato; la 88 e la 96 la sera del 17 dicembre; la 116 il
+20 dicembre, revisione `revisioni/2026-12-20-prova-116.md`: PASS; con il prestito di Alpaca al 6,75% fa 0,763 contro 0,749 nel 2016-2024 e 0,768
+contro 0,463 nel 2025-2026, quindi la promozione regge):
 
 | # | Cosa | Sharpe 2016-24 (SPY 0,73) | Annuo 2016-24 | Sharpe 2025-26 (SPY) | 2025 | 2026 | Giorni con posizione (2016-24 / 2025-26) |
 |---|---|---|---|---|---|---|---|
@@ -305,6 +324,7 @@ Regola scritta in `STATO.md` prima di vedere il 2025-2026: Sharpe oltre i contan
 | 56 | SPY fuori per 4 settimane dopo un salto dell'incertezza dai giornali | 0,74 | +12,3% | 0,61 (0,46) | +18,5% | +7,9% | 1981 / 460 |
 | 88 | IEF (titoli di Stato a 7-10 anni) negli ultimi 3 giorni di borsa del mese, contanti il resto (tipo E) | 1,00 | +4,4% | 0,52 (0,46) | +6,9% | +2,7% | 432 / 69 |
 | 96 | SPY fuori quando la volatilità dello SPY supera la sua soglia (versione senza modello della prova sul cambio di regime, tipo C0) | 0,91 | +12,4% | 0,55 (0,46) | +12,4% | +8,8% | 1741 / 437 |
+| 116 | SPY al 125% se la gamma dei grandi operatori di opzioni (GEX) non è sotto il suo 20° percentile e gli acquisti nascosti (DIX) sono sopra il 50°, al 50% se la GEX è sotto il 20°, al 100% altrimenti (V5, quota dosata, tipo C0) | 0,79 (SPY sugli stessi giorni 0,75) | +14,1% | 0,79 (0,46) | +24,7% | +4,7% | 2264 / 488 |
 
 Da guardare prima di fidarsi (solo la 88 ha meno di 100 giorni con posizione nel 2025-2026):
 - **88**: non passa l'esame stretto per lo sconto (0,71); rende poco (+4,4% l'anno sul conto) e nel 2025-2026 ha solo 69 giorni in posizione: il risultato è fragile. Nel 2016-2024 era più debole dal 2021 (0,61).
@@ -313,9 +333,14 @@ Da guardare prima di fidarsi (solo la 88 ha meno di 100 giorni con posizione nel
 - **20**: passa solo con la lettura giusta C0; quella vecchia (E) gonfiava sia il 2016-2024 (1,13) sia il 2025-2026 (1,26).
 - **50**: sopra lo SPY di un soffio nel 2016-2024 (0,742 contro 0,734); il 2026 è +0,4%.
 - **56**: sopra lo SPY di un soffio nel 2016-2024 (0,74 contro 0,73), 2022 −17%; correlata 0,86-0,88 con le prove 34 e 36 (regola sul VIX).
+- **116**: (revisore, PASS) vantaggio sottile nel 2016-2024: +0,014 sullo SPY con il prestito vero di Alpaca, e viene tutto dal 2016-2019 (1,21
+  contro 1,03; nel 2020-2024 0,63 contro 0,64); nel 2022 −29,2% contro −19,8% dello SPY (oltre i contanti); i valori storici della GEX non sono
+  verificabili (SqueezeMetrics scrive che i file vecchi possono essere corretti dopo). Non passa l'esame stretto (t 2,53; 2018 e 2022 negativi).
 
 Le altre da segnalare, non promosse:
 - **28**: con il tipo vecchio sarebbe passata (0,92 e 0,99); con C0 fa 0,71 sul 2016-2024, sotto lo SPY.
+- **109**: 0,89 sul 2016-2024 e 0,84 nel 2025-2026, ma il conto della prova poteva andare sotto zero (giorni da −90,7% e +609%): revisore FAIL
+  (`revisioni/2026-12-19-prova-109.md`); con la chiusura forzata il 2016-2024 fa 0,48, sotto lo SPY (0,75).
 - **021->039**: 0,33 → **2,62** nel 2025-2026 (2025 +31,1%, 2026 +31,8%): salto sospetto, da far controllare al revisore. Non passa (2016-2024 sotto lo SPY).
 - **34** (la regola sul VIX del conto demo): 1,08 sul 2016-2024, 0,44 nel 2025-2026 contro 0,46: fuori per 0,02.
 - **35** (nel paper per richiesta del proprietario): 0,82 sul 2016-2024, -0,10 nel 2025-2026: non passa la regola.
