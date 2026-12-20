@@ -88,3 +88,15 @@
     guadagno del corto (0,24 contro 0,80 su Yahoo). Cercare: `adjustment=split` sulla gamba corta; confrontare con Yahoo o con «all».
 41. **Sensibilità calcolata su una variante diversa da quella scelta** (109): prestito al 40% e scarti misurati sulla V1, versione fissata V3 (che
     con la tenuta a 113 giorni fa 0,12 contro 0,89). Cercare: «accanto» calcolato solo per la variante 1; rifare per la versione del periodo chiuso.
+42. **Interesse del margine sotto il tasso dei contanti** (116): quota oltre 1 con il debito al 3% fisso (è il prestito delle azioni per i corti),
+    mentre i buoni del Tesoro a 3 mesi rendono 3,5-5,4% nel 2023-2026: il debito «rende». Alpaca: 6,75% l'anno (5,25% per i migliori), /360,
+    anche sul fine settimana. Cercare: `PRESTITO` applicato a `max(P - E, 0)`; rifare con il tasso di Alpaca (116: 0,791 → 0,763).
+43. **Chiusure non ufficiali nelle barre giornaliere di Alpaca** (116): 12/3/2020 255,24 contro 248,11 ufficiale; 202 giorni su 2.264 con il
+    rapporto Alpaca/Yahoo che salta oltre lo 0,05%. Innocuo per chi scambia all'apertura (è solo la valutazione); sbagliato come prezzo di un
+    ordine alla chiusura. Cercare: `Close` delle barre `1Day` usato come prezzo d'ordine; usare le barre da 15 minuti o Yahoo.
+44. **File di un fornitore che può riscrivere la storia** (116, SqueezeMetrics: «Upstream corrections can revise historical files»): un file
+    scaricato oggi non dice cosa si sapeva allora. Controllare i valori contro una cifra pubblicata allora (DIX: «Short is Long», marzo 2018,
+    5,3% contro 2,8%: ripetuta), cercare copie vecchie, e chiedere al paper di salvare una copia al giorno con l'intestazione «Last-Modified».
+45. **Vantaggio sullo SPY che dipende dall'ora dell'ordine** (116): apertura t+1, 15:45 di t+1, apertura t+2, 15:45 di t+2 danno 0,75 / 0,82 /
+    0,76 / 0,66 contro 0,75-0,76 dello SPY. Misurare sempre le ore vicine e quella che userà il demo (15:40-15:48, barre da 15 minuti), con lo
+    SPY sulla stessa ora (`repro_prova116.py`, `esecuzione_sviluppo`).
