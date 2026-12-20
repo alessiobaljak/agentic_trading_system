@@ -639,6 +639,12 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
   canale della macchina): gira il commit 0db259e del 18 alle 05:34, con le correzioni del conto vero del 16 dicembre (spento, `DRY_RUN`
   vero); la miscela F5 e G11 (sera del 18) non è caricata. Causa da chiedere al proprietario (forse lui, o un aggiornamento automatico
   del sistema che riavvia i servizi).
+* **20 dicembre 2026, 04:35 UTC, voce 8** (`ops/results/0852`, `0853`): 12 ordini, 11 a limite e 1 a mercato, 0 rifiutati; 4 monete non
+  disponibili sul demo (ELSA, EVAA, LIT, PIEVERSE: 19% del lato venduto del paper); 40 variazioni sotto il minimo (7,9% del conto); esposizione
+  lorda paper 300%, demo 285,2%; nessun errore nel registro. **Dal 9 novembre (42 giorni) demo +7,54%, paper +4,69%**. Equity: demo 1.070,26,
+  G1 nel paper 10.955,76, G11 11.529,99, F5 12.202,50. Il bot riavviato il 19 alle 18:40 e alle 20:48 UTC (ok del proprietario) ha ribilanciato
+  a mezzanotte come sempre: G1 alle 00:09:11, il demo alle 00:09:26; **G1T e G1TM (il filtro della tendenza) hanno comprato per la prima volta alle
+  00:09:32**, dalla decisione di G1, costo d'apertura 6,00 su 10.000 ciascuna, ordini limite 29 su 31 e 53 su 55. Voce 14: nessun «sì».
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,
