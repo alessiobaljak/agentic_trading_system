@@ -490,3 +490,8 @@ riavvia il bot quanto serve e poi monitoriamo tutto fino al 4 di gennaio dove de
 diverso dal primo, 1.000 USDT) esegue F5 con la tendenza e il tetto del 50% per moneta (`bot/portafoglio/demo_binance_2.py`, decisione di `data/paper_f5tb.json`);
 il tetto del 30% resta nel paper; il primo demo resta su G1; il bot si riavvia quando serve. **Fino al 4 gennaio 2027 si misura tutto** (paper, i due demo, F5 e G1
 a confronto); **il 4 gennaio il proprietario decide con quale strategia andare con i soldi veri**.
+
+## 20 dicembre 2026: tolta dal giro del mattino la copia dei trader di Hyperliquid
+Alla domanda «Tolgo la copia dei trader di Hyperliquid dal giro del mattino?»: «sì toglila». Il giro delle 06:13 UTC non lancia più
+`research.trader_copiati.conto_hyperliquid` (prove 175 e 176: no); la raccolta delle posizioni e delle liquidazioni di Hyperliquid resta nella raccolta
+(la mappa delle liquidazioni serve alla prova 220, dal 1° marzo 2027). Il riepilogo del lunedì ora mette i due demo e le versioni con la tendenza.

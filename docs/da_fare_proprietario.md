@@ -5,10 +5,6 @@ sessione la tiene aggiornata e la mette davanti al proprietario quando blocca il
 chiavi e identificativi si danno solo nel modulo sicuro dell'ambiente o si mettono solo sulla macchina, mai in chat.
 
 ## Scelte sulle strategie (19 dicembre)
-* **Il secondo conto demo e F5 con la tendenza e il tetto** (20 dicembre): codice approvato (736e897). Servono: (1) la conferma che il secondo conto demo è
-  un conto Binance diverso dal primo e quanti USDT ha; (2) il tetto, 50% (consigliato) o 30%; (3) l'ok al riavvio del bot prima di lunedì 21 alle 00:00 UTC.
-  Sblocca: la prima decisione lunedì all'01:05 svizzera di F5 con la tendenza e il tetto nel paper e sul secondo demo.
-* **La copia dei trader di Hyperliquid nel giro del mattino**: toglierla? (le prove 175 e 176 hanno detto no; la raccolta delle liquidazioni resta).
 * **Il riavvio del 18 dicembre alle 06:10 UTC**: il bot è stato riavviato senza una richiesta nel canale (commit `0db259e`), e con lui sono
   partite correzioni che aspettavano il suo ok. Serve sapere se l'ha fatto lui. Sblocca: il registro delle revisioni («in funzione» o
   «riavvio approvato»).
