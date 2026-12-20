@@ -325,3 +325,6 @@ print(annuo(mix, "2022-01-03"), (mix / mix.cummax() - 1).min())  # 0,856 e -0,38
 print(s("G1_A_senza_stop").corr(F5s))                       # 0,795
 ```
 Al 200% (`F5_F5_con_stop`): +55,1% l'anno dal 2022. Mese = (1 + annuo)^(1/12) − 1.
+
+## Idee nuove del 20 dicembre 2026 (08:17, scout; bozze in `research/programma7/bozze/idee_2026-12-20_giro0817.md`)
+Stime mie (USDT l'anno su 1.000 = guadagno se riesce × probabilità), in ordine: **284 MX** miscela di F5, G1 e G11 con la tendenza (circa 8; toglie la dipendenza dalle 5 settimane, nessun motore nuovo); **285 PA** funding × interesse aperto su volume, indipendente dalla tendenza (circa 6; 3 anni di dato); **286 SQ** filtro di tendenza separato sul lato venduto e comprato (circa 5); **287 VC** tendenza confermata dal volume (circa 5); **288 SD** divario del funding come interruttore (circa 4). Da provare per prima: 284.
