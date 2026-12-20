@@ -1620,6 +1620,9 @@ input[type='range'] {
   --serie-8: #0f8fa8; /* G1 con la tendenza */
   --serie-9: #7c9a1e; /* G1 con la tendenza a metà */
   --serie-10: #a3478f; /* F5 con la tendenza */
+  --serie-11: #980828; /* il secondo conto demo (F5 con la tendenza e il tetto): riservato, la scheda non c'è ancora */
+  --serie-12: #b848f8; /* F5 con la tendenza e il tetto (paper) */
+  --serie-13: #c26a00; /* F5 con la tendenza e il tetto al 50% (paper) */
   --su-testo: #006300;
   --giu-testo: #b3261e;
   --griglia: #e8ecf1;
@@ -1665,6 +1668,9 @@ input[type='range'] {
   --serie-8: #2bb0c9;
   --serie-9: #9dbd38;
   --serie-10: #cf73b9;
+  --serie-11: #a84858;
+  --serie-12: #8848b8;
+  --serie-13: #e08a2a;
   --su-testo: #0ca30c;
   --giu-testo: #e66767;
   --griglia: #2c2c2a;

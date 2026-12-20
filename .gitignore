@@ -94,6 +94,13 @@ data/paper_g1tm.json
 data/paper_g1tm.tmp
 data/paper_f5t.json
 data/paper_f5t.tmp
+data/paper_f5tc.json
+data/paper_f5tc.tmp
+data/paper_f5tb.json
+data/paper_f5tb.tmp
+# lo stato del secondo conto demo di Binance (bot/portafoglio/demo_binance_2.py, F5 con la tendenza e il tetto)
+data/demo_binance_2.json
+data/demo_binance_2.tmp
 # la decisione della miscela F5 e G11 del conto vero (bot/portafoglio/miscela.py; revisione del 18 dicembre 2026, C391)
 data/miscela_f5_g11.json
 data/miscela_f5_g11.json.tmp

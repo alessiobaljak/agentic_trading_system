@@ -1,0 +1,4 @@
+Il paper di F5TC (F5 con la tendenza dei 20 giorni e il tetto del 30% per moneta al lunedì, prova 282 variante C) eseguito dal bot e' acceso
+(bot/portafoglio/f5.py, PaperF5TC). Acceso il 20 dicembre 2026 su richiesta del proprietario («appena revisore termina se è ok mettila in paper / demo»),
+dopo la revisione PASS tecnico (audits/reports/2026-12-20-PROVA282.md): solo un confronto con F5, non comanda il conto vero. DRY_RUN vero, nessun ordine vero.
+Per spegnerlo (solo con l'ok del proprietario): cancellare questo file; il bot lo legge a ogni giro, non serve riavviarlo.

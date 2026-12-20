@@ -41,8 +41,9 @@ from bot.learning.trade_logger import TradeLogger
 from bot.orchestrator import Orchestrator
 from bot.portafoglio.eventi import PaperEventi
 from bot.portafoglio.demo_binance import DemoG1
+from bot.portafoglio.demo_binance_2 import DemoF5TC
 from bot.portafoglio.conto_vero import crea_conto_vero
-from bot.portafoglio.f5 import PaperF5, PaperF5T, PaperG1, PaperG11, PaperG1N, PaperG1T, PaperG1TM
+from bot.portafoglio.f5 import PaperF5, PaperF5T, PaperF5TB, PaperF5TC, PaperG1, PaperG11, PaperG1N, PaperG1T, PaperG1TM
 from bot.risk.circuit_breakers import CircuitBreakers
 from bot.risk import kill_switch
 from bot.risk.kill_switch import BotState
@@ -507,9 +508,20 @@ class TradingBot:
         # F5 con la tendenza dei 20 giorni (prova 278, revisione PASS tecnico): nel paper accanto a F5, parte dalla sua decisione del lunedi'
         self.paper_f5t = PaperF5T(self.fb)
         self.paper_f5t.fonte = self.paper_f5
+        # F5 con la tendenza e il tetto del 30% per moneta (prova 282, revisione PASS tecnico): nel paper accanto, dalla decisione di F5
+        self.paper_f5tc = PaperF5TC(self.fb)
+        self.paper_f5tc.fonte = self.paper_f5
+        # lo stesso con il tetto del 50% (prova 282, variante B), accanto, per confrontare i due tetti in avanti
+        self.paper_f5tb = PaperF5TB(self.fb)
+        self.paper_f5tb.fonte = self.paper_f5
         # G1 con ordini veri sul conto demo di Binance (Binance Demo Trading): interruttore ops/demo_binance_acceso, chiavi del
         # conto demo nel .env; parla solo con demo-fapi.binance.com
         self.demo_g1 = DemoG1(self.fb)
+        # F5 con la tendenza e il tetto (il paper F5TC qui sopra) con ordini veri sul SECONDO conto demo di Binance (richiesta del
+        # proprietario del 20 dicembre 2026): interruttore ops/demo_binance_2_acceso, chiavi BINANCE_DEMO2_API_KEY e
+        # BINANCE_DEMO2_API_SECRET nell'ambiente del bot; parla solo con demo-fapi.binance.com; ramo, file e comandi suoi
+        # (bot/portafoglio/demo_binance_2.py)
+        self.demo_f5tc = DemoF5TC(self.fb)
         # G1 sul conto vero di Binance (fase 2 del piano, docs/conto_vero.md): NASCE SPENTO. Ordini veri solo con l'interruttore
         # ops/conto_vero_acceso, DRY_RUN falso, il codice della versione approvata dal proprietario su Firebase (dalla dashboard)
         # e il capitale letto dal saldo USDT dei future, al massimo 1.000 USDT (3 dicembre 2026; prima 300); parla solo
@@ -2778,6 +2790,20 @@ class TradingBot:
                 self.paper_f5t.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[paper_f5t] errore: {exc}")
+            try:
+                self.paper_f5tc.tick(time.time())
+            except Exception as exc:  # noqa: BLE001
+                print(f"[paper_f5tc] errore: {exc}")
+            try:
+                self.paper_f5tb.tick(time.time())
+            except Exception as exc:  # noqa: BLE001
+                print(f"[paper_f5tb] errore: {exc}")
+            # il secondo conto demo esegue la decisione del paper F5TC: subito dopo il suo giro, come ogni conto dopo il paper di cui
+            # esegue la decisione (audit del 26 novembre 2026, ordini-7); un suo errore non ferma il giro
+            try:
+                self.demo_f5tc.tick(time.time())
+            except Exception as exc:  # noqa: BLE001
+                print(f"[demo_binance_2] errore: {exc}")
             try:
                 self.paper_g11.tick(time.time())
             except Exception as exc:  # noqa: BLE001

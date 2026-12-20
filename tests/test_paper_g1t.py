@@ -8,7 +8,7 @@ import pandas as pd
 import pytest
 
 from bot.portafoglio import f5
-from bot.portafoglio.f5 import PaperF5, PaperF5T, PaperG1, PaperG1T, PaperG1TM, filtro_tendenza, tendenza_20
+from bot.portafoglio.f5 import PaperF5, PaperF5T, PaperF5TB, PaperF5TC, PaperG1, PaperG1T, PaperG1TM, filtro_tendenza, tendenza_20, tetto_per_moneta
 from research.programma7 import duecentosettantacinquesima as p275
 
 
@@ -117,7 +117,7 @@ def test_il_bot_le_fa_girare_subito_dopo_g1_e_il_demo():
     assert i("self.paper_f5.tick(") < i("self.paper_f5t.tick(")
     assert "PaperG1T(self.fb)" in testo and "PaperG1TM(self.fb)" in testo
     import re
-    for nome, fonte in (("paper_g1t", "paper_g1"), ("paper_g1tm", "paper_g1"), ("paper_f5t", "paper_f5")):   # C410: la fonte giusta, non un prefisso
+    for nome, fonte in (("paper_g1t", "paper_g1"), ("paper_g1tm", "paper_g1"), ("paper_f5t", "paper_f5"), ("paper_f5tc", "paper_f5"), ("paper_f5tb", "paper_f5")):   # C410: la fonte giusta, non un prefisso
         assert re.search(rf"^\s*self\.{nome}\.fonte = self\.{fonte}\s*$", testo, re.M), nome
 
 
@@ -221,3 +221,43 @@ def test_f5t_ha_file_rami_e_interruttore_suoi():
     for attributo in ("RAMO", "ETICHETTA", "INTERRUTTORE_DI_SERIE", "FILE_DI_SERIE"):
         assert getattr(PaperF5T, attributo) != getattr(PaperF5, attributo)
     assert PaperF5T.MODO_TENDENZA == "s" and not (PaperF5T.MISURA_SCARTI or PaperF5T.PUBBLICA_FUNDING or PaperF5T.LETTURA_ORARIA)
+
+
+def test_il_tetto_e_quello_della_ricerca():
+    from research.programma7 import duecentottantaduesima as p282
+    rng = np.random.default_rng(282)
+    for _ in range(200):
+        S = 30
+        W = np.zeros((1, S))
+        nl, nc = rng.integers(5, 15), rng.integers(5, 15)
+        sc = rng.permutation(S)
+        w = rng.pareto(1.2, S) + 0.01
+        W[0, sc[:nl]] = w[sc[:nl]] / w[sc[:nl]].sum()
+        W[0, sc[nl:nl + nc]] = -w[sc[nl:nl + nc]] / w[sc[nl:nl + nc]].sum()
+        attesi, cont = p282.tetto(W, 0.30)
+        nuovi, contanti = tetto_per_moneta({f"M{j}": float(W[0, j]) for j in range(S) if W[0, j]}, 0.30, 1.5)
+        for j in range(S):
+            assert nuovi.get(f"M{j}", 0.0) == pytest.approx(float(attesi[0, j]), abs=1e-12)
+        assert contanti["comprato"] == pytest.approx(cont[0, 0], abs=1e-12) and contanti["venduto"] == pytest.approx(cont[0, 1], abs=1e-12)
+        assert max(abs(v) * 1.5 for v in nuovi.values()) <= 0.30 + 1e-9
+
+
+def test_f5tc_e_f5t_con_il_tetto_al_lunedi(tmp_path):
+    lunedi = 20_000 - ((20_000 + 3) % 7)
+    pesi = {"L0": 0.6} | {f"L{i}": 0.4 / 9 for i in range(1, 10)} | {f"C{i}": -0.1 for i in range(10)}
+    giornaliere = _giornaliere(lunedi, {s: s.startswith("L") for s in pesi})
+    fonte = _G1Finta((lunedi, dict(pesi), {s for s in pesi if s[0] == "L"}, {s for s in pesi if s[0] == "C"}, 100), giornaliere)
+    b = PaperF5TC(None, chiedi=_non_chiamare, file_stato=tmp_path / "f5tc.json", interruttore=tmp_path / "acceso")
+    b.fonte = fonte
+    nuovi, nl, nc, n_uni = b.pesi_del_lunedi(lunedi, {})
+    assert nuovi["L0"] * 1.5 == pytest.approx(0.30)                                 # 90% del capitale prima, 30% dopo il tetto
+    assert sum(w for w in nuovi.values() if w > 0) == pytest.approx(1.0)
+    assert b._filtro_tendenza["tetto"] == 0.30 and b._filtro_tendenza["contanti"]["comprato"] == pytest.approx(0.0)
+    for attributo in ("RAMO", "ETICHETTA", "INTERRUTTORE_DI_SERIE", "FILE_DI_SERIE"):
+        assert getattr(PaperF5TC, attributo) != getattr(PaperF5T, attributo)
+
+
+def test_f5tb_ha_il_tetto_al_50_e_file_suoi():
+    assert PaperF5TB.TETTO == 0.50 and PaperF5TC.TETTO == 0.30
+    for attributo in ("RAMO", "ETICHETTA", "INTERRUTTORE_DI_SERIE", "FILE_DI_SERIE"):
+        assert len({getattr(c, attributo) for c in (PaperF5T, PaperF5TC, PaperF5TB)}) == 3

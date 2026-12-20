@@ -977,3 +977,67 @@ class PaperF5T(_ConTendenza, PaperF5):
     INTERRUTTORE_DI_SERIE = RADICE / "ops" / "paper_f5t_acceso"
     FILE_DI_SERIE = RADICE / "data" / "paper_f5t.json"
     MODO_TENDENZA = "s"
+
+
+TETTO_F5TC = 0.30           # prova 282, variante C: nessuna moneta sopra il 30% del capitale al lunedì (dopo il 300%)
+
+
+def tetto_per_moneta(pesi: dict, c: float, esposizione: float) -> tuple:
+    """Il tetto della prova 282 (`duecentottantaduesima.tetto`): sul peso di capitale (peso × esposizione) nessuna moneta sopra ``c``; la parte sopra si
+    ridistribuisce sulle altre dello stesso lato in proporzione al loro peso, ripetendo; se non si può, resta in contanti. Restituisce (pesi nella scala di
+    partenza, contanti per lato in frazione del capitale)."""
+    out, contanti = dict(pesi), {"comprato": 0.0, "venduto": 0.0}
+    for nome, segno in (("comprato", 1.0), ("venduto", -1.0)):
+        lato = sorted(s for s, w in pesi.items() if w * segno > 0)
+        if not lato:
+            continue
+        x = np.array([abs(pesi[s]) * esposizione for s in lato])
+        tot = float(x.sum())
+        a_tetto = np.zeros(len(lato), bool)
+        for _ in range(len(lato) + 1):
+            sopra = (x > c + 1e-12) & ~a_tetto
+            if not sopra.any():
+                break
+            ecc = float((x[sopra] - c).sum())
+            x[sopra] = c
+            a_tetto |= sopra
+            libere = ~a_tetto
+            if not libere.any() or x[libere].sum() <= 0:
+                break
+            x[libere] += ecc * x[libere] / x[libere].sum()
+        for s, v in zip(lato, x):
+            out[s] = segno * float(v) / esposizione
+        contanti[nome] = float(tot - x.sum())
+    return out, contanti
+
+
+class PaperF5TC(PaperF5T):
+    """F5TC, F5 con la tendenza e il tetto del 30% per moneta al lunedì (prova 282, variante C; revisione PASS tecnico
+    `audits/reports/2026-12-20-PROVA282.md`). Nel paper accanto a F5 e F5T per decisione del proprietario del 20 dicembre 2026 («appena revisore termina se è
+    ok mettila in paper / demo»): solo un confronto, non comanda il conto vero. Stesse scelte e stesso filtro di F5T, poi il tetto; lo stop al minuto della prova
+    è quello dei conti veri e del demo, non del paper. Interruttore `ops/paper_f5tc_acceso`, stato in `data/paper_f5tc.json` e su RTDB in `/paper_f5tc`."""
+    RAMO, ETICHETTA = "/paper_f5tc", "paper_f5tc"
+    INTERRUTTORE_DI_SERIE = RADICE / "ops" / "paper_f5tc_acceso"
+    FILE_DI_SERIE = RADICE / "data" / "paper_f5tc.json"
+    TETTO = TETTO_F5TC
+
+    def pesi_del_lunedi(self, m: int, st: dict) -> tuple:
+        r = super().pesi_del_lunedi(m, st)
+        if r is None:
+            return None
+        pesi, lunghi, corti, n_uni = r
+        nuovi, contanti = tetto_per_moneta(pesi, self.TETTO, self.ESPOSIZIONE)
+        self._filtro_tendenza = dict(self._filtro_tendenza or {}) | {"tetto": self.TETTO, "contanti": contanti}
+        return nuovi, lunghi, corti, n_uni
+
+
+class PaperF5TB(PaperF5TC):
+    """F5TB, come F5TC ma con il tetto del 50% per moneta al lunedì (prova 282, variante B; revisione PASS tecnico `audits/reports/2026-12-20-PROVA282.md`; sul
+    periodo chiuso 2025-2026 +2.431%, 1 stop, discesa −37,2%, contro +1.801%, 4 stop e −55,7% del tetto al 30%). Nel paper accanto a F5TC dal 20 dicembre 2026
+    (il paper lo decide la sessione principale) per confrontare i due tetti in avanti. Interruttore `ops/paper_f5tb_acceso`, stato in `data/paper_f5tb.json` e su
+    RTDB in `/paper_f5tb`."""
+    RAMO, ETICHETTA = "/paper_f5tb", "paper_f5tb"
+    INTERRUTTORE_DI_SERIE = RADICE / "ops" / "paper_f5tb_acceso"
+    FILE_DI_SERIE = RADICE / "data" / "paper_f5tb.json"
+    TETTO = 0.50
+

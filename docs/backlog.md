@@ -1020,6 +1020,16 @@ scrivono con e senza le serie a incasso quasi fisso.
   prova sulle ore: riscaricare le 32 monete e rifare le barre dai minuti; e mettere `research/data` al riparo (una copia fuori dal
   contenitore, da decidere con il proprietario se costa).
 
+### P52. Il secondo conto demo e F5 con la tendenza e il tetto nel paper: i punti aperti della revisione del 20 dicembre 2026 (`reviews/reports/2026-12-20-secondo-demo.md`)
+Approvato al secondo giro (C414 Alto chiuso: con il conto non vuoto o con le chiavi di un altro conto il secondo demo non manda ordini). Condizioni fuori dal
+codice: `ops/demo_binance_2_acceso` entra nel repository solo con l'ok del proprietario al riavvio, e lui conferma che il secondo conto demo è un conto diverso
+dal primo. **C416 (Medio)**: il secondo demo non si vede da nessuna parte (non è nel monitor `scripts/monitor.py`, né nello «stato», né in dashboard; le regole di
+Firebase non hanno i suoi comandi): se le chiavi mancano non lo sa nessuno. Bassi: C415 il primo giro dopo un riavvio prima del lunedì dura circa 11,5 minuti;
+C417 due avvisi la domenica con testi su G1; C418 il blocco 418 non è condiviso fra i due demo; C419 test (mutazioni vive); C420 se alla prima accensione il conto
+è vuoto e poi G1 compra sullo stesso conto il secondo non se ne accorge; C421 con lo stato perso e Firebase muto al riavvio niente stop né pulsante finché
+Firebase non risponde; C422 da bloccato due letture ogni 30 secondi e il «chiudi tutto» vale solo a conto vuoto. Dal primo giro: la ripartenza dopo lo stop non
+è quella della prova (C352); gli stop di sabato e domenica nella prova ripartono una settimana dopo.
+
 ### P51. Vercel ha fermato le pubblicazioni della dashboard per 24 ore (19 dicembre 2026)
 Il commit 6814326 (le tre strategie nuove del paper nella dashboard) ha lo stato di Vercel «Deployment rate limited — retry in 24 hours» (20:56 UTC);
 l'ultima pubblicazione riuscita è b7f205a (20:13 UTC). Il piano gratuito ha un tetto di pubblicazioni al giorno, e il branch riceve decine di push al

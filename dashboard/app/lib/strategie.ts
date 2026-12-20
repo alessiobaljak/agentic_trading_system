@@ -5,7 +5,7 @@
  * che mi permetta in tempo reale di vedere come stanno andando le diverse strategie paper demo etc»).
  *
  * Chi scrive (la forma dei dati è la loro):
- *   - bot/portafoglio/f5.py      → /paper_g1, /paper_g1n, /paper_g11, /paper_f5, /paper_g1t, /paper_g1tm, /paper_f5t: `stato`, `giorni/{AAAA-MM-GG}` (il valore
+ *   - bot/portafoglio/f5.py      → /paper_g1, /paper_g1n, /paper_g11, /paper_f5, /paper_g1t, /paper_g1tm, /paper_f5t, /paper_f5tc, /paper_f5tb: `stato`, `giorni/{AAAA-MM-GG}` (il valore
  *                                  dell'ultima ora del giorno UTC), `ribilanciamenti/{AAAA-MM-GG}`;
  *   - bot/portafoglio/eventi.py  → /paper_eventi: `stato`, `giorni` (scritti dal 3 novembre: il primo giorno registrato non è il
  *                                  primo giorno della strategia);
@@ -96,6 +96,16 @@ export const STRATEGIE: DefStrategia[] = [
     ramo: 'paper_f5t', pagina: 'f5tendenza', breve: 'F5 tendenza', nome: 'F5 con la tendenza', tipo: 'paper', base: 'capitale', colore: 'var(--serie-10)',
     primoGiornoDallaBase: false, unita: '$',
     descrizione: 'Come F5, ma il lunedì compra una moneta solo se sta sopra la sua media dei 20 giorni e la vende solo se sta sotto (dal 21 dicembre 2026).',
+  },
+  {
+    ramo: 'paper_f5tc', pagina: 'f5tetto', breve: 'F5 tetto', nome: 'F5 con la tendenza e il tetto', tipo: 'paper', base: 'capitale',
+    colore: 'var(--serie-12)', primoGiornoDallaBase: false, unita: '$',
+    descrizione: 'Come F5 con la tendenza, ma il lunedì nessuna moneta pesa più del 30% del capitale: il resto va alle altre dello stesso lato (dal 21 dicembre 2026).',
+  },
+  {
+    ramo: 'paper_f5tb', pagina: 'f5tendenzatetto50', breve: 'F5 tetto 50%', nome: 'F5 con la tendenza e il tetto al 50%', tipo: 'paper', base: 'capitale',
+    colore: 'var(--serie-13)', primoGiornoDallaBase: false, unita: '$',
+    descrizione: 'Come F5 con la tendenza, con nessuna moneta sopra il 50% del conto il lunedì (dal 21 dicembre 2026).',
   },
   {
     ramo: 'paper_eventi', pagina: 'eventi', breve: 'Eventi', nome: 'Eventi', tipo: 'paper', base: 'capitale', colore: 'var(--serie-6)', primoGiornoDallaBase: false,
