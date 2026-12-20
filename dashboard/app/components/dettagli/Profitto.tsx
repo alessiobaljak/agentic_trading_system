@@ -19,7 +19,7 @@ const segno = (x: number, unita: '$' | 'USDT') => `${x >= 0 ? '+' : '−'}${sold
 function esposizione(ramo: string, giorno: string): number | null {
   const daG1 = '2026-12-08', daF5 = '2026-12-14';
   if (['demo_binance', 'paper_g1', 'paper_g1n', 'paper_g11', 'paper_g1t', 'paper_g1tm'].includes(ramo)) return giorno >= daG1 ? 3 : 2;
-  if (['paper_f5', 'conto_vero', 'paper_f5t', 'paper_f5tc', 'paper_f5tb'].includes(ramo)) return giorno >= daF5 ? 3 : 2;
+  if (['paper_f5', 'conto_vero', 'paper_f5t', 'paper_f5tc', 'paper_f5tb', 'demo_binance_2'].includes(ramo)) return giorno >= daF5 ? 3 : 2;
   return null;
 }
 

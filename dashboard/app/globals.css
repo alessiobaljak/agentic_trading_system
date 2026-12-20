@@ -1620,7 +1620,7 @@ input[type='range'] {
   --serie-8: #0f8fa8; /* G1 con la tendenza */
   --serie-9: #7c9a1e; /* G1 con la tendenza a metà */
   --serie-10: #a3478f; /* F5 con la tendenza */
-  --serie-11: #980828; /* il secondo conto demo (F5 con la tendenza e il tetto): riservato, la scheda non c'è ancora */
+  --serie-11: #980828; /* il secondo conto demo (F5 con la tendenza e il tetto al 50%) */
   --serie-12: #b848f8; /* F5 con la tendenza e il tetto (paper) */
   --serie-13: #c26a00; /* F5 con la tendenza e il tetto al 50% (paper) */
   --su-testo: #006300;
@@ -1842,7 +1842,7 @@ input[type='range'] {
 .cr-griglia-veri {
   display: grid;
   gap: 12px;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr)); /* i due conti demo e il conto vero (20 dicembre 2026) */
 }
 .cr-scheda {
   background: var(--bg-panel);

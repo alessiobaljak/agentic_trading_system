@@ -107,8 +107,9 @@ export function useDettaglio(def: DefStrategia): Dettaglio {
       }),
     ];
     if (def.tipo === 'demo') {
-      stop.push(onValue(ref(db, 'paper_g1/posizioni'), (x) => metti('pesi', x.val())));
-      stop.push(onValue(ref(db, 'demo_binance/confronto'), (x) => metti('confronto', x.val())));
+      // il demo esegue la decisione del suo paper (demo_binance: G1; demo_binance_2: F5 con la tendenza e il tetto al 50%)
+      stop.push(onValue(ref(db, `${def.segue ?? 'paper_g1'}/posizioni`), (x) => metti('pesi', x.val())));
+      stop.push(onValue(ref(db, `${ramo}/confronto`), (x) => metti('confronto', x.val())));
     } else if (ramo !== 'paper_eventi') {
       stop.push(onValue(ref(db, `${ramo}/posizioni`), (x) => metti('pesi', x.val())));
     } else {
@@ -116,7 +117,7 @@ export function useDettaglio(def: DefStrategia): Dettaglio {
       stop.push(onValue(query(ref(db, 'paper_eventi/chiuse'), orderByKey(), limitToLast(30)), (x) => metti('chiuse', lista(x.val()))));
     }
     return () => stop.forEach((f) => f());
-  }, [ramo, def.tipo]);
+  }, [ramo, def.tipo, def.segue]);
   return d;
 }
 

@@ -11,12 +11,15 @@ import { nomeMoneta, oraItaliana, pct, soldi, type Confronto, type Fermo, type S
  * sbaglio non deve chiudere tutto) e quello che fa ripartire il demo dopo uno stop. Scrivono `true` in
  * /commands/demo_binance_chiudi_tutto e /commands/demo_binance_riparti (più `_meta` con chi e quando); il bot li legge a ogni giro e li
  * rimette a false (bot/portafoglio/demo_binance.py, COMANDO_CHIUDI e COMANDO_RIPARTI). Gli allarmi del demo stanno nella riga di
- * stato in cima alla pagina.
+ * stato in cima alla pagina. Il secondo conto demo (20 dicembre 2026) mostra lo stop e le posizioni vere contro volute, senza i
+ * pulsanti: le regole di Firebase non hanno ancora i suoi comandi (/commands/demo_binance_2_*).
  */
-export default function ComandiDemo({ stato, fermo, confronto }: {
+export default function ComandiDemo({ stato, fermo, confronto, pulsanti = true }: {
   stato: StatoRamo | null;
   fermo: Fermo | null;
   confronto: Confronto | null;
+  /** falso per il secondo conto demo: solo lettura */
+  pulsanti?: boolean;
 }) {
   const [conferma, setConferma] = useState(false);
   const [invio, setInvio] = useState<string | null>(null);
@@ -50,7 +53,9 @@ export default function ComandiDemo({ stato, fermo, confronto }: {
             : <b>{dif.map((x) => `${nomeMoneta(x.simbolo)} ${pct(x.scarto, 1)}`).join(', ')}</b>}.
         </p>
       )}
-      {fermo ? (
+      {!pulsanti ? (fermo ? (
+        <p className="cr-riga"><b>Demo fermo</b> dal {oraItaliana(fermo.ora)}: {fermo.motivo} ({fermo.chiuse ?? 0} posizioni chiuse).</p>
+      ) : null) : fermo ? (
         <div className="cr-fermo">
           <p className="cr-riga" style={{ margin: 0 }}>
             <b>Demo fermo</b> dal {oraItaliana(fermo.ora)}: {fermo.motivo} ({fermo.chiuse ?? 0} posizioni chiuse).

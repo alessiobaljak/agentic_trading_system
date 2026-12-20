@@ -1024,7 +1024,10 @@ scrivono con e senza le serie a incasso quasi fisso.
 Approvato al secondo giro (C414 Alto chiuso: con il conto non vuoto o con le chiavi di un altro conto il secondo demo non manda ordini). Condizioni fuori dal
 codice: `ops/demo_binance_2_acceso` entra nel repository solo con l'ok del proprietario al riavvio, e lui conferma che il secondo conto demo è un conto diverso
 dal primo. **C416 (Medio)**: il secondo demo non si vede da nessuna parte (non è nel monitor `scripts/monitor.py`, né nello «stato», né in dashboard; le regole di
-Firebase non hanno i suoi comandi): se le chiavi mancano non lo sa nessuno. Bassi: C415 il primo giro dopo un riavvio prima del lunedì dura circa 11,5 minuti;
+Firebase non hanno i suoi comandi): se le chiavi mancano non lo sa nessuno. **20 dicembre, sera: in dashboard c'è** (la scheda fra gli ordini veri, la
+pagina Dettagli con i pesi di `/paper_f5tb`, gli allarmi e il fermo nella riga in cima; richiesta del proprietario «mettila nella dashboard
+immediatamente»); restano i pulsanti «chiudi tutto» e «riparti» (servono le regole di Firebase per `/commands/demo_binance_2_*`, da pubblicare
+a mano, e il revisore del percorso degli ordini) e il monitor. Bassi: C415 il primo giro dopo un riavvio prima del lunedì dura circa 11,5 minuti;
 C417 due avvisi la domenica con testi su G1; C418 il blocco 418 non è condiviso fra i due demo; C419 test (mutazioni vive); C420 se alla prima accensione il conto
 è vuoto e poi G1 compra sullo stesso conto il secondo non se ne accorge; C421 con lo stato perso e Firebase muto al riavvio niente stop né pulsante finché
 Firebase non risponde; C422 da bloccato due letture ogni 30 secondi e il «chiudi tutto» vale solo a conto vuoto. Dal primo giro: la ripartenza dopo lo stop non

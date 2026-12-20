@@ -72,7 +72,7 @@ function Ribilancio({ def, r }: { def: DefStrategia; r: RibilancioDettaglio }) {
   const limite = r.limite;
   return (
     <Pannello
-      titolo={def.ramo === 'paper_f5' ? 'Ultimo cambio (il lunedì)' : 'Ultimo ribilancio'}
+      titolo={['paper_f5', 'demo_binance_2'].includes(def.ramo) ? 'Ultimo cambio (il lunedì)' : 'Ultimo ribilancio'}
       destra={ora ? oraItaliana(ora) : giornoBreve(r.chiave.slice(0, 10))}
     >
       <div className="cr-riquadri">
@@ -265,7 +265,8 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
 
       {d.pesi && Object.keys(d.pesi).length > 0 && (
         <Pannello titolo={def.tipo === 'demo' ? 'Le monete volute' : 'Le monete'}
-          info={def.tipo === 'demo' ? 'Il demo segue la decisione di G1: questi sono i pesi di G1, in percentuale del capitale.'
+          info={def.tipo === 'demo'
+            ? `Il demo segue la decisione di ${defDi(def.segue ?? 'paper_g1').nome}: questi sono i suoi pesi, in percentuale del capitale.`
             : 'Il peso di ogni moneta, in percentuale del capitale.'}>
           <Pesi pesi={d.pesi} />
         </Pannello>
@@ -277,7 +278,7 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
 
       {eventi && <Eventi aperte={d.aperte} chiuse={d.chiuse} />}
 
-      {(def.tipo === 'demo' || def.ramo === 'paper_g1') && <ConfrontoGiorni />}
+      {(def.ramo === 'demo_binance' || def.ramo === 'paper_g1') && <ConfrontoGiorni />}
 
       <Paper6 />
     </>

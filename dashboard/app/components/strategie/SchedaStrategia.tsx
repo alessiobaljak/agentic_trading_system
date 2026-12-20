@@ -74,7 +74,8 @@ export default function SchedaStrategia({ def, dati, adesso, demo, contoVero }: 
   }
 
   const s = d.stato;
-  const comandi = def.tipo === 'demo' && demo ? <ComandiDemo stato={s} fermo={demo.fermo} confronto={demo.confronto} />
+  const comandi = def.tipo === 'demo' && demo
+    ? <ComandiDemo stato={s} fermo={demo.fermo} confronto={demo.confronto} pulsanti={def.ramo === 'demo_binance'} />
     : comandiVero;
   if (!s || s.equity == null) {
     return (
@@ -107,7 +108,7 @@ export default function SchedaStrategia({ def, dati, adesso, demo, contoVero }: 
           coda={def.tipo === 'demo' && (s.ordini_in_attesa ?? 0) > 0 ? ` · ${s.ordini_in_attesa} ordini limite in attesa` : null} />
       )}
       ultimoRibilancio={rib ? {
-        etichetta: def.ramo === 'paper_f5' ? 'Ultimo cambio (il lunedì)' : eventi ? 'Ultimo giro' : 'Ultimo ribilancio', testo: rib,
+        etichetta: ['paper_f5', 'demo_binance_2'].includes(def.ramo) ? 'Ultimo cambio (il lunedì)' : eventi ? 'Ultimo giro' : 'Ultimo ribilancio', testo: rib,
       } : null}
       partenza={def.unita === 'USDT'
         ? <>Partito con <b>{soldi(capitale, 'USDT', 0)}</b>{m.primoGiorno ? ` il ${giornoBreve(m.primoGiorno)}` : ''}</>

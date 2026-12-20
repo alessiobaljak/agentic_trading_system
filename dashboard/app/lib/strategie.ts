@@ -12,6 +12,8 @@
  *   - bot/portafoglio/demo_binance.py → /demo_binance: `stato`, `giorni` della fase in corso (a 1.000 USDT dall'8 novembre),
  *                                  `fasi/{nome}/giorni` le fasi di prima, `ribilanciamenti`, `allarme`, `allarmi/{tipo}`, `fermo`,
  *                                  `confronto`, `errore`;
+ *   - bot/portafoglio/demo_binance_2.py → /demo_binance_2: la stessa forma, il secondo conto demo con F5 con la tendenza e il tetto
+ *                                  al 50% (dal 21 dicembre 2026, 1.000 USDT; la decisione è quella di /paper_f5tb);
  *   - bot/portafoglio/conto_vero.py → /conto_vero: `stato` (spento: «spento: <motivo>», `acceso: false`), `allarmi`, `fermo`,
  *                                  `versione` (il commit in esecuzione, quello approvato letto, se coincidono);
  *   - bot/main.py                → /bot_status/heartbeat (secondi), a ogni giro del ciclo.
@@ -45,6 +47,8 @@ export interface DefStrategia {
   base: 'capitale' | 'capitale_iniziale';
   /** il colore della serie (token CSS, validato con lo strumento della skill dataviz: chiaro su #ffffff, scuro su #1a1a19) */
   colore: string;
+  /** solo i demo: il paper di cui il demo esegue la decisione (i pesi «voluti» della pagina Dettagli) */
+  segue?: string;
   /** vero se il primo giorno registrato parte dal capitale di partenza (solo il demo, fase in corso: `parti_da_zero`) */
   primoGiornoDallaBase: boolean;
   unita: '$' | 'USDT';
@@ -54,8 +58,13 @@ export interface DefStrategia {
 export const STRATEGIE: DefStrategia[] = [
   {
     ramo: 'demo_binance', pagina: 'g1demo', breve: 'G1 demo', nome: 'G1 sul conto demo', tipo: 'demo', base: 'capitale_iniziale', colore: 'var(--serie-2)',
-    primoGiornoDallaBase: true, unita: 'USDT',
+    primoGiornoDallaBase: true, unita: 'USDT', segue: 'paper_g1',
     descrizione: 'G1 con ordini veri sul conto demo di Binance: soldi finti, ordini e prezzi veri.',
+  },
+  {
+    ramo: 'demo_binance_2', pagina: 'f5demo', breve: 'F5 tetto 50% demo', nome: 'F5 con la tendenza e il tetto al 50% sul secondo conto demo',
+    tipo: 'demo', base: 'capitale_iniziale', colore: 'var(--serie-11)', primoGiornoDallaBase: true, unita: 'USDT', segue: 'paper_f5tb',
+    descrizione: 'F5 con la tendenza e il tetto al 50% con ordini veri sul secondo conto demo di Binance, come un conto da 1.000 USDT: soldi finti, ordini e prezzi veri. Compra la prima volta lunedì 21 dicembre 2026 alle 00:05 UTC e poi cambia le posizioni ogni lunedì.',
   },
   {
     ramo: 'conto_vero', pagina: 'contovero', breve: 'Conto vero', nome: 'F5 sul conto vero', tipo: 'vero', base: 'capitale_iniziale', colore: 'var(--serie-7)',
@@ -244,7 +253,10 @@ export const CONTO_VERO_VUOTO: DatiContoVero = {
 
 export interface DatiStrategie {
   rami: Record<string, DatiRamo>;
+  /** il primo demo (G1), come prima */
   demo: DatiDemo;
+  /** ogni demo per il suo ramo (demo_binance, demo_binance_2) */
+  demi: Record<string, DatiDemo>;
   contoVero: DatiContoVero;
   /** l'ultimo battito del ciclo del bot, in secondi */
   battito: number | null;
@@ -252,11 +264,14 @@ export interface DatiStrategie {
 }
 
 const VUOTO_RAMO: DatiRamo = { stato: null, giorni: null, ultimoRibilancio: null, arrivato: false };
+export const DEMO_VUOTO: DatiDemo = { fasi: null, allarme: null, allarmi: null, fermo: null, confronto: null, errore: null };
+/** i rami dei conti demo, nell'ordine delle schede */
+export const RAMI_DEMO = STRATEGIE.filter((s) => s.tipo === 'demo').map((s) => s.ramo);
 
 /** Legge in diretta tutto ciò che serve alla prima schermata (solo i rami che servono, non /bot_status intero). */
 export function useStrategie(): DatiStrategie {
   const [rami, setRami] = useState<Record<string, DatiRamo>>({});
-  const [demo, setDemo] = useState<DatiDemo>({ fasi: null, allarme: null, allarmi: null, fermo: null, confronto: null, errore: null });
+  const [demi, setDemi] = useState<Record<string, DatiDemo>>({});
   const [contoVero, setContoVero] = useState<DatiContoVero>(CONTO_VERO_VUOTO);
   const [battito, setBattito] = useState<number | null>(null);
   const [battitoArrivato, setBattitoArrivato] = useState(false);
@@ -276,13 +291,13 @@ export function useStrategie(): DatiStrategie {
         metti(s.ramo, 'ultimoRibilancio', chiave ? { chiave, ...v[chiave] } : null);
       }));
     }
-    const d = (campo: keyof DatiDemo) => (x: { val: () => unknown }) => setDemo((p) => ({ ...p, [campo]: x.val() as never }));
-    stop.push(onValue(ref(db, 'demo_binance/fasi'), d('fasi')));
-    stop.push(onValue(ref(db, 'demo_binance/allarme'), d('allarme')));
-    stop.push(onValue(ref(db, 'demo_binance/allarmi'), d('allarmi')));
-    stop.push(onValue(ref(db, 'demo_binance/fermo'), d('fermo')));
-    stop.push(onValue(ref(db, 'demo_binance/confronto'), d('confronto')));
-    stop.push(onValue(ref(db, 'demo_binance/errore'), d('errore')));
+    for (const ramo of RAMI_DEMO) {
+      const d = (campo: keyof DatiDemo) => (x: { val: () => unknown }) =>
+        setDemi((p) => ({ ...p, [ramo]: { ...(p[ramo] ?? DEMO_VUOTO), [campo]: x.val() as never } }));
+      for (const campo of ['fasi', 'allarme', 'allarmi', 'fermo', 'confronto', 'errore'] as const) {
+        stop.push(onValue(ref(db, `${ramo}/${campo}`), d(campo)));
+      }
+    }
     const v = (campo: keyof DatiContoVero) => (x: { val: () => unknown }) =>
       setContoVero((p) => ({ ...p, [campo]: x.val() as never }));
     stop.push(onValue(ref(db, 'conto_vero/allarmi'), v('allarmi')));
@@ -302,7 +317,7 @@ export function useStrategie(): DatiStrategie {
     return () => stop.forEach((f) => f());
   }, []);
 
-  return { rami, demo, contoVero, battito, battitoArrivato };
+  return { rami, demo: demi.demo_binance ?? DEMO_VUOTO, demi, contoVero, battito, battitoArrivato };
 }
 
 /** Quello che serve alla riga di stato in cima a tutte le pagine Crypto: il battito, l'ultimo aggiornamento delle strategie, gli
@@ -312,6 +327,8 @@ export interface StatoCrypto {
   battitoArrivato: boolean;
   aggiornato: number | null;
   demo: Pick<DatiDemo, 'allarme' | 'allarmi' | 'fermo'>;
+  /** il secondo conto demo (F5 con la tendenza e il tetto al 50%) */
+  demo2: Pick<DatiDemo, 'allarme' | 'allarmi' | 'fermo'>;
   contoVero: Pick<DatiContoVero, 'allarmi' | 'fermo'>;
 }
 
@@ -320,6 +337,7 @@ export function useStatoCrypto(): StatoCrypto {
   const [battitoArrivato, setBattitoArrivato] = useState(false);
   const [aggiornati, setAggiornati] = useState<Record<string, number>>({});
   const [demo, setDemo] = useState<StatoCrypto['demo']>({ allarme: null, allarmi: null, fermo: null });
+  const [demo2, setDemo2] = useState<StatoCrypto['demo2']>({ allarme: null, allarmi: null, fermo: null });
   const [contoVero, setContoVero] = useState<StatoCrypto['contoVero']>({ allarmi: null, fermo: null });
   useEffect(() => {
     const db = getRtdb();
@@ -335,12 +353,15 @@ export function useStatoCrypto(): StatoCrypto {
     stop.push(onValue(ref(db, 'demo_binance/allarme'), (x) => setDemo((p) => ({ ...p, allarme: x.val() }))));
     stop.push(onValue(ref(db, 'demo_binance/allarmi'), (x) => setDemo((p) => ({ ...p, allarmi: x.val() }))));
     stop.push(onValue(ref(db, 'demo_binance/fermo'), (x) => setDemo((p) => ({ ...p, fermo: x.val() }))));
+    stop.push(onValue(ref(db, 'demo_binance_2/allarme'), (x) => setDemo2((p) => ({ ...p, allarme: x.val() }))));
+    stop.push(onValue(ref(db, 'demo_binance_2/allarmi'), (x) => setDemo2((p) => ({ ...p, allarmi: x.val() }))));
+    stop.push(onValue(ref(db, 'demo_binance_2/fermo'), (x) => setDemo2((p) => ({ ...p, fermo: x.val() }))));
     stop.push(onValue(ref(db, 'conto_vero/allarmi'), (x) => setContoVero((p) => ({ ...p, allarmi: x.val() }))));
     stop.push(onValue(ref(db, 'conto_vero/fermo'), (x) => setContoVero((p) => ({ ...p, fermo: x.val() }))));
     return () => stop.forEach((f) => f());
   }, []);
   const valori = Object.values(aggiornati).filter((x) => x > 0);
-  return { battito, battitoArrivato, aggiornato: valori.length ? Math.max(...valori) : null, demo, contoVero };
+  return { battito, battitoArrivato, aggiornato: valori.length ? Math.max(...valori) : null, demo, demo2, contoVero };
 }
 
 /* ------------------------------------------------------------------ i conti di una strategia */
@@ -457,22 +478,32 @@ export function riassumi(righe: RigaConfronto[]): RiassuntoConfronto {
 
 /** Gli allarmi accesi del demo (e del conto vero), dal più recente. */
 export interface AllarmeVisibile {
-  dove: 'demo' | 'conto vero';
+  dove: 'demo' | 'secondo demo' | 'conto vero';
   tipo: string;
   ora: number | null;
   testo: string;
   monete: string[];
 }
 
-export function allarmiAccesi(demo: Pick<DatiDemo, 'allarme' | 'allarmi'>, contoVero: Pick<DatiContoVero, 'allarmi'>): AllarmeVisibile[] {
+export function allarmiAccesi(
+  demo: Pick<DatiDemo, 'allarme' | 'allarmi'>,
+  contoVero: Pick<DatiContoVero, 'allarmi'>,
+  demo2?: Pick<DatiDemo, 'allarme' | 'allarmi'>,
+): AllarmeVisibile[] {
   const out: AllarmeVisibile[] = [];
-  if (demo.allarme?.testo) {
-    out.push({ dove: 'demo', tipo: 'conto non vuoto da fermo', ora: demo.allarme.ora ?? null, testo: demo.allarme.testo,
-      monete: demo.allarme.posizioni ?? [] });
-  }
-  for (const [tipo, a] of Object.entries(demo.allarmi ?? {})) {
-    if (a?.testo) out.push({ dove: 'demo', tipo, ora: a.ora ?? null, testo: a.testo, monete: a.monete ?? [] });
-  }
+  const delDemo = (dove: 'demo' | 'secondo demo', x: Pick<DatiDemo, 'allarme' | 'allarmi'>) => {
+    if (x.allarme?.testo) {
+      out.push({ dove, tipo: 'conto non vuoto da fermo', ora: x.allarme.ora ?? null, testo: x.allarme.testo,
+        monete: x.allarme.posizioni ?? [] });
+    }
+    for (const [tipo, a] of Object.entries(x.allarmi ?? {})) {
+      // il secondo demo usa i tipi del primo (bot/portafoglio/demo_binance.py): «decisione_g1» è la decisione della sua strategia
+      const t = dove === 'secondo demo' && tipo === 'decisione_g1' ? 'decisione' : tipo;
+      if (a?.testo) out.push({ dove, tipo: t, ora: a.ora ?? null, testo: a.testo, monete: a.monete ?? [] });
+    }
+  };
+  delDemo('demo', demo);
+  if (demo2) delDemo('secondo demo', demo2);
   for (const [tipo, a] of Object.entries(contoVero.allarmi ?? {})) {
     if (a?.testo) out.push({ dove: 'conto vero', tipo, ora: a.ora ?? null, testo: a.testo, monete: a.monete ?? [] });
   }

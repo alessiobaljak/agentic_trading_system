@@ -1,7 +1,7 @@
 'use client';
 
 import { useMemo } from 'react';
-import { STRATEGIE, giornoUtc, useAdesso, useSerie, useStrategie } from '../../lib/strategie';
+import { DEMO_VUOTO, STRATEGIE, giornoUtc, useAdesso, useSerie, useStrategie } from '../../lib/strategie';
 import CurveA100, { type SerieCurva } from '../comuni/CurveA100';
 import ConfrontoBreve from './ConfrontoBreve';
 import SchedaStrategia from './SchedaStrategia';
@@ -31,7 +31,7 @@ export default function Strategie() {
       <div className="cr-griglia-veri">
         {veri.map((s) => (
           <SchedaStrategia key={s.ramo} def={s} dati={dati.rami[s.ramo]} adesso={adesso}
-            demo={s.tipo === 'demo' ? dati.demo : undefined} contoVero={s.tipo === 'vero' ? dati.contoVero : undefined} />
+            demo={s.tipo === 'demo' ? dati.demi[s.ramo] ?? DEMO_VUOTO : undefined} contoVero={s.tipo === 'vero' ? dati.contoVero : undefined} />
         ))}
       </div>
 
