@@ -1,0 +1,164 @@
+{
+ "R": {
+  "stop": [
+   {
+    "giorno": "2021-02-13",
+    "ora": 3,
+    "minuto": 0,
+    "valore_conto": 1.0503113488706355,
+    "conto_dopo": 1.0697768310226436
+   },
+   {
+    "giorno": "2023-12-31",
+    "ora": 20,
+    "minuto": 25,
+    "valore_conto": 11.486679703563068,
+    "conto_dopo": 11.438108073520901
+   }
+  ],
+  "caduta_peggiore_di_un_minuto": [
+   [
+    -0.028073854030627343,
+    "2021-05-19"
+   ],
+   [
+    -0.02521797322345365,
+    "2023-08-17"
+   ],
+   [
+    -0.023510712463552075,
+    "2021-02-05"
+   ]
+  ],
+  "lorda_massima_in_settimana": 7.180589865766581,
+  "settimane_lorda_oltre_3_5": 35,
+  "peso_massimo_settimana": 0.7269851856450492,
+  "settimane_peso_oltre_0_5": 7,
+  "settimane_peso_oltre_0_9": 0
+ },
+ "A": {
+  "stop": [
+   {
+    "giorno": "2021-02-13",
+    "ora": 3,
+    "minuto": 0,
+    "valore_conto": 0.974955579862203,
+    "conto_dopo": 0.9930270143984394
+   },
+   {
+    "giorno": "2021-09-02",
+    "ora": 20,
+    "minuto": 46,
+    "valore_conto": 3.092737477818143,
+    "conto_dopo": 3.0972069339253685
+   },
+   {
+    "giorno": "2024-05-29",
+    "ora": 17,
+    "minuto": 1,
+    "valore_conto": 34.1766294565126,
+    "conto_dopo": 34.11904823945672
+   }
+  ],
+  "caduta_peggiore_di_un_minuto": [
+   [
+    -0.03909333647239943,
+    "2021-05-19"
+   ],
+   [
+    -0.034478529326084306,
+    "2023-02-12"
+   ],
+   [
+    -0.031000223617746125,
+    "2022-06-07"
+   ]
+  ],
+  "lorda_massima_in_settimana": 7.180589865766581,
+  "settimane_lorda_oltre_3_5": 42,
+  "peso_massimo_settimana": 0.8559262417438083,
+  "settimane_peso_oltre_0_5": 21,
+  "settimane_peso_oltre_0_9": 0
+ },
+ "B": {
+  "stop": [
+   {
+    "giorno": "2021-02-13",
+    "ora": 3,
+    "minuto": 0,
+    "valore_conto": 0.974955579862203,
+    "conto_dopo": 0.9930270143984394
+   },
+   {
+    "giorno": "2021-09-02",
+    "ora": 20,
+    "minuto": 46,
+    "valore_conto": 3.092737477818143,
+    "conto_dopo": 3.0972069339253685
+   },
+   {
+    "giorno": "2024-05-29",
+    "ora": 16,
+    "minuto": 58,
+    "valore_conto": 33.74826877113691,
+    "conto_dopo": 33.69184023916688
+   }
+  ],
+  "caduta_peggiore_di_un_minuto": [
+   [
+    -0.03909333647239943,
+    "2021-05-19"
+   ],
+   [
+    -0.034478529326084306,
+    "2023-02-12"
+   ],
+   [
+    -0.031000223617746125,
+    "2022-06-07"
+   ]
+  ],
+  "lorda_massima_in_settimana": 7.180589865766581,
+  "settimane_lorda_oltre_3_5": 42,
+  "peso_massimo_settimana": 0.6782642706728803,
+  "settimane_peso_oltre_0_5": 21,
+  "settimane_peso_oltre_0_9": 0
+ },
+ "C": {
+  "stop": [
+   {
+    "giorno": "2021-02-13",
+    "ora": 3,
+    "minuto": 0,
+    "valore_conto": 0.86135928297757,
+    "conto_dopo": 0.877325273789601
+   },
+   {
+    "giorno": "2021-09-02",
+    "ora": 20,
+    "minuto": 46,
+    "valore_conto": 2.7637295363745022,
+    "conto_dopo": 2.767681911930052
+   }
+  ],
+  "caduta_peggiore_di_un_minuto": [
+   [
+    -0.045646373011998254,
+    "2021-05-19"
+   ],
+   [
+    -0.034478529326084306,
+    "2023-02-12"
+   ],
+   [
+    -0.031040871883854515,
+    "2022-06-07"
+   ]
+  ],
+  "lorda_massima_in_settimana": 7.180589865766581,
+  "settimane_lorda_oltre_3_5": 43,
+  "peso_massimo_settimana": 0.6334383245001259,
+  "settimane_peso_oltre_0_5": 3,
+  "settimane_peso_oltre_0_9": 0
+ }
+}

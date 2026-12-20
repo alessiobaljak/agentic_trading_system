@@ -1,0 +1,521 @@
+{
+ "definizione_climi": "mese solare di Bitcoin (chiusura su chiusura, composto) oltre +10% rialzo, sotto -10% ribasso, altrimenti laterale",
+ "R": {
+  "2021_2024": {
+   "composto": 27.29941069004786,
+   "sharpe": 2.122587685550344,
+   "sortino": 3.2554957309464467,
+   "volatilita_annua": 0.44121759649901104,
+   "discesa_fine_giorno": -0.43725286005524266,
+   "durata_discesa_piu_lunga_giorni": 362,
+   "giorni_fermi": 15,
+   "quota_log_5_giorni_migliori": 0.15500986560761024,
+   "composto_senza_5_giorni_migliori": 15.855342175109879,
+   "quota_log_3_mesi_migliori": 0.36941190386109124,
+   "mesi_migliori": [
+    [
+     "2021-03",
+     0.3122161402544854
+    ],
+    [
+     "2024-12",
+     0.38309133371412796
+    ],
+    [
+     "2021-04",
+     0.8942950086525476
+    ]
+   ],
+   "composto_senza_3_mesi_migliori": 7.231396873500973,
+   "climi": {
+    "rialzo": {
+     "mesi": 17,
+     "media_giorno_punti": 0.1129865533919013,
+     "composto": 0.5445331368799409
+    },
+    "laterale": {
+     "mesi": 21,
+     "media_giorno_punti": 0.38910688856508235,
+     "composto": 8.75284893706215
+    },
+    "ribasso": {
+     "mesi": 10,
+     "media_giorno_punti": 0.2250463385934418,
+     "composto": 0.8786620573286781
+    }
+   },
+   "giorni_positivi": 0.5467032967032966
+  },
+  "2022_2024": {
+   "composto": 4.491675129375472,
+   "sharpe": 1.7851118924593037,
+   "sortino": 2.6706757825250715,
+   "volatilita_annua": 0.3536033000363879,
+   "discesa_fine_giorno": -0.4372528600552429,
+   "durata_discesa_piu_lunga_giorni": 362,
+   "giorni_fermi": 7,
+   "quota_log_5_giorni_migliori": 0.20516800358350143,
+   "composto_senza_5_giorni_migliori": 2.8720510363992413,
+   "quota_log_3_mesi_migliori": 0.4623562898321522,
+   "mesi_migliori": [
+    [
+     "2023-05",
+     0.2525364856864658
+    ],
+    [
+     "2024-11",
+     0.2687204460849826
+    ],
+    [
+     "2024-12",
+     0.38309133371412796
+    ]
+   ],
+   "composto_senza_3_mesi_migliori": 1.4986052802322463,
+   "climi": {
+    "rialzo": {
+     "mesi": 12,
+     "media_giorno_punti": -0.0001108286026595224,
+     "composto": -0.07466581977141828
+    },
+    "laterale": {
+     "mesi": 16,
+     "media_giorno_punti": 0.2485349517379683,
+     "composto": 2.1043386641191955
+    },
+    "ribasso": {
+     "mesi": 8,
+     "media_giorno_punti": 0.28153483727116624,
+     "composto": 0.9117765897592871
+    }
+   },
+   "giorni_positivi": 0.5484460694698354
+  }
+ },
+ "A": {
+  "2021_2024": {
+   "composto": 88.6898042651596,
+   "sharpe": 2.324716721597026,
+   "sortino": 3.7848267297580653,
+   "volatilita_annua": 0.5499791119591468,
+   "discesa_fine_giorno": -0.34947087492283835,
+   "durata_discesa_piu_lunga_giorni": 216,
+   "giorni_fermi": 15,
+   "quota_log_5_giorni_migliori": 0.14771461325834756,
+   "composto_senza_5_giorni_migliori": 45.163038619366034,
+   "quota_log_3_mesi_migliori": 0.35210827821584323,
+   "mesi_migliori": [
+    [
+     "2023-05",
+     0.5095614367102017
+    ],
+    [
+     "2021-04",
+     0.7818246052868967
+    ],
+    [
+     "2021-03",
+     0.8107615237099091
+    ]
+   ],
+   "composto_senza_3_mesi_migliori": 17.414760458122565,
+   "climi": {
+    "rialzo": {
+     "mesi": 17,
+     "media_giorno_punti": 0.2624296761869785,
+     "composto": 2.1253195680607457
+    },
+    "laterale": {
+     "mesi": 21,
+     "media_giorno_punti": 0.4366610332005271,
+     "composto": 11.100575203331273
+    },
+    "ribasso": {
+     "mesi": 10,
+     "media_giorno_punti": 0.3200474925844295,
+     "composto": 1.3716064893000208
+    }
+   },
+   "giorni_positivi": 0.5377747252747253
+  },
+  "2022_2024": {
+   "composto": 23.610822564535024,
+   "sharpe": 2.4056143643689647,
+   "sortino": 4.130908712449873,
+   "volatilita_annua": 0.49469578797561364,
+   "discesa_fine_giorno": -0.34617069837981274,
+   "durata_discesa_piu_lunga_giorni": 213,
+   "giorni_fermi": 4,
+   "quota_log_5_giorni_migliori": 0.19951929832424634,
+   "composto_senza_5_giorni_migliori": 11.988817659922,
+   "quota_log_3_mesi_migliori": 0.36085588441493527,
+   "mesi_migliori": [
+    [
+     "2024-12",
+     0.44633271524284557
+    ],
+    [
+     "2024-02",
+     0.4550470846293535
+    ],
+    [
+     "2023-05",
+     0.5095614367102017
+    ]
+   ],
+   "composto_senza_3_mesi_migliori": 6.746937988193886,
+   "climi": {
+    "rialzo": {
+     "mesi": 12,
+     "media_giorno_punti": 0.1768140730951006,
+     "composto": 0.6983967316397861
+    },
+    "laterale": {
+     "mesi": 16,
+     "media_giorno_punti": 0.3804336723769551,
+     "composto": 4.404812277593007
+    },
+    "ribasso": {
+     "mesi": 8,
+     "media_giorno_punti": 0.44115032757031425,
+     "composto": 1.6810589888671688
+    }
+   },
+   "giorni_positivi": 0.5383912248628885
+  }
+ },
+ "B": {
+  "2021_2024": {
+   "composto": 87.2174860213216,
+   "sharpe": 2.320010869015645,
+   "sortino": 3.776910269917988,
+   "volatilita_annua": 0.549086517159483,
+   "discesa_fine_giorno": -0.34947087492283835,
+   "durata_discesa_piu_lunga_giorni": 216,
+   "giorni_fermi": 15,
+   "quota_log_5_giorni_migliori": 0.14826038644039305,
+   "composto_senza_5_giorni_migliori": 44.40524140364945,
+   "quota_log_3_mesi_migliori": 0.35324165691738996,
+   "mesi_migliori": [
+    [
+     "2023-05",
+     0.5084285658814989
+    ],
+    [
+     "2021-04",
+     0.7818246052868967
+    ],
+    [
+     "2021-03",
+     0.8107615237099091
+    ]
+   ],
+   "composto_senza_3_mesi_migliori": 17.12607278115815,
+   "climi": {
+    "rialzo": {
+     "mesi": 17,
+     "media_giorno_punti": 0.26634214229443454,
+     "composto": 2.1936286990255143
+    },
+    "laterale": {
+     "mesi": 21,
+     "media_giorno_punti": 0.4315238551502878,
+     "composto": 10.722483741652251
+    },
+    "ribasso": {
+     "mesi": 10,
+     "media_giorno_punti": 0.31799067664631275,
+     "composto": 1.3564086912420383
+    }
+   },
+   "giorni_positivi": 0.5398351648351648
+  },
+  "2022_2024": {
+   "composto": 23.206819418865273,
+   "sharpe": 2.3995060323996054,
+   "sortino": 4.121124236147869,
+   "volatilita_annua": 0.4933710106371409,
+   "discesa_fine_giorno": -0.34461159629685334,
+   "durata_discesa_piu_lunga_giorni": 213,
+   "giorni_fermi": 4,
+   "quota_log_5_giorni_migliori": 0.20055563636379292,
+   "composto_senza_5_giorni_migliori": 11.775597425009694,
+   "quota_log_3_mesi_migliori": 0.36118052563763103,
+   "mesi_migliori": [
+    [
+     "2024-12",
+     0.4463327152428458
+    ],
+    [
+     "2024-02",
+     0.4489666805010897
+    ],
+    [
+     "2023-05",
+     0.5084285658814989
+    ]
+   ],
+   "composto_senza_3_mesi_migliori": 6.6574888565743136,
+   "climi": {
+    "rialzo": {
+     "mesi": 12,
+     "media_giorno_punti": 0.1823558401568946,
+     "composto": 0.7355180570739395
+    },
+    "laterale": {
+     "mesi": 16,
+     "media_giorno_punti": 0.3737288606124159,
+     "composto": 4.235934902774221
+    },
+    "ribasso": {
+     "mesi": 8,
+     "media_giorno_punti": 0.43857087807415135,
+     "composto": 1.6638781482520932
+    }
+   },
+   "giorni_positivi": 0.5411334552102377
+  }
+ },
+ "C": {
+  "2021_2024": {
+   "composto": 85.00199298774623,
+   "sharpe": 2.293285321298712,
+   "sortino": 3.7478328165279637,
+   "volatilita_annua": 0.5537815445846683,
+   "discesa_fine_giorno": -0.3502356327065874,
+   "durata_discesa_piu_lunga_giorni": 222,
+   "giorni_fermi": 11,
+   "quota_log_5_giorni_migliori": 0.14836185811467845,
+   "composto_senza_5_giorni_migliori": 43.412092704373066,
+   "quota_log_3_mesi_migliori": 0.35839350059155434,
+   "mesi_migliori": [
+    [
+     "2023-05",
+     0.5281254592753855
+    ],
+    [
+     "2021-04",
+     0.7810065434237616
+    ],
+    [
+     "2021-03",
+     0.8133880624123071
+    ]
+   ],
+   "composto_senza_3_mesi_migliori": 16.425820525034815,
+   "climi": {
+    "rialzo": {
+     "mesi": 17,
+     "media_giorno_punti": 0.2818408215172645,
+     "composto": 2.4661645151215796
+    },
+    "laterale": {
+     "mesi": 21,
+     "media_giorno_punti": 0.4158285953613553,
+     "composto": 9.507465800338622
+    },
+    "ribasso": {
+     "mesi": 10,
+     "media_giorno_punti": 0.3191786649303703,
+     "composto": 1.3613554126648633
+    }
+   },
+   "giorni_positivi": 0.5384615384615384
+  },
+  "2022_2024": {
+   "composto": 25.49885404963625,
+   "sharpe": 2.4296436451806533,
+   "sortino": 4.251688361318019,
+   "volatilita_annua": 0.5011707465264745,
+   "discesa_fine_giorno": -0.32859496303154345,
+   "durata_discesa_piu_lunga_giorni": 219,
+   "giorni_fermi": 0,
+   "quota_log_5_giorni_migliori": 0.1996324057111706,
+   "composto_senza_5_giorni_migliori": 12.775419863851887,
+   "quota_log_3_mesi_migliori": 0.3512355101134318,
+   "mesi_migliori": [
+    [
+     "2024-02",
+     0.4304104458839033
+    ],
+    [
+     "2024-12",
+     0.446332715025066
+    ],
+    [
+     "2023-05",
+     0.5281254592753855
+    ]
+   ],
+   "composto_senza_3_mesi_migliori": 7.381836771240874,
+   "climi": {
+    "rialzo": {
+     "mesi": 12,
+     "media_giorno_punti": 0.208441069451075,
+     "composto": 0.9101640720454687
+    },
+    "laterale": {
+     "mesi": 16,
+     "media_giorno_punti": 0.3753847081674175,
+     "composto": 4.224303011236148
+    },
+    "ribasso": {
+     "mesi": 8,
+     "media_giorno_punti": 0.4378021098889352,
+     "composto": 1.6553884549555673
+    }
+   },
+   "giorni_positivi": 0.5411334552102377
+  }
+ },
+ "differenza_C_R_2022_2024": {
+  "media_punti": 1.157773375405845,
+  "settimane_diverse": 151,
+  "settimane_migliori": [
+   [
+    "2024-10-07",
+    0.13674631692345707
+   ],
+   [
+    "2023-09-04",
+    0.2371709021100793
+   ],
+   [
+    "2022-06-06",
+    0.3036690254350778
+   ],
+   [
+    "2023-08-28",
+    0.33792542405085557
+   ],
+   [
+    "2024-02-26",
+    0.3920761967925931
+   ]
+  ],
+  "settimane_peggiori": [
+   [
+    "2024-05-13",
+    -0.14724265909682566
+   ],
+   [
+    "2024-03-18",
+    -0.12322166379962496
+   ],
+   [
+    "2024-08-19",
+    -0.11020229141846127
+   ],
+   [
+    "2024-07-15",
+    -0.09751236441311117
+   ],
+   [
+    "2024-10-14",
+    -0.0953942347585296
+   ]
+  ],
+  "quota_log_5_migliori": 0.8183083191327376,
+  "somma_log": 1.57386816130746
+ },
+ "differenza_C_A_2022_2024": {
+  "media_punti": 0.06234656821632195,
+  "settimane_diverse": 80,
+  "settimane_migliori": [
+   [
+    "2022-09-05",
+    0.03245360975870559
+   ],
+   [
+    "2024-09-09",
+    0.03609687555438623
+   ],
+   [
+    "2024-10-07",
+    0.03947185495746086
+   ],
+   [
+    "2024-03-04",
+    0.06549165623988307
+   ],
+   [
+    "2023-08-28",
+    0.07072109307963514
+   ]
+  ],
+  "settimane_peggiori": [
+   [
+    "2024-07-01",
+    -0.07024310263894229
+   ],
+   [
+    "2024-06-03",
+    -0.033363696179109725
+   ],
+   [
+    "2024-04-22",
+    -0.028526678128674376
+   ],
+   [
+    "2024-01-22",
+    -0.026511408253618418
+   ],
+   [
+    "2024-07-29",
+    -0.02502663188923604
+   ]
+  ],
+  "quota_log_5_migliori": 2.8523667516140674,
+  "somma_log": 0.07391520080707142
+ },
+ "differenza_B_A_2022_2024": {
+  "media_punti": -0.011907912450874861,
+  "settimane_diverse": 24,
+  "settimane_migliori": [
+   [
+    "2024-01-29",
+    0.0013941215800619133
+   ],
+   [
+    "2023-05-15",
+    0.0018252113199226372
+   ],
+   [
+    "2024-09-09",
+    0.006398928121788217
+   ],
+   [
+    "2024-05-27",
+    0.006939483492220955
+   ],
+   [
+    "2024-10-07",
+    0.0199073553301663
+   ]
+  ],
+  "settimane_peggiori": [
+   [
+    "2024-07-01",
+    -0.030548756630560225
+   ],
+   [
+    "2024-02-05",
+    -0.00946736788820024
+   ],
+   [
+    "2024-01-22",
+    -0.006453547257594394
+   ],
+   [
+    "2024-04-22",
+    -0.0061871767641205055
+   ],
+   [
+    "2023-05-01",
+    -0.002483286709788146
+   ]
+  ],
+  "quota_log_5_migliori": -2.040879966002172,
+  "somma_log": -0.016551900206021004
+ }
+}

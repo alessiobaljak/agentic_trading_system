@@ -1,0 +1,64 @@
+{
+ "serie_282_gia_nel_mazzo": [
+  "282 A",
+  "282 B",
+  "282 C"
+ ],
+ "con_282_due_volte": {
+  "N": 245,
+  "in_v": 191,
+  "dev_v": 0.5654070619395228,
+  "F5T_B_282": {
+   "probabilita": 0.862066029985594,
+   "t": 3.8824223704561005,
+   "esito": "PROMETTENTE",
+   "gruppo": 332,
+   "probabilita_famiglia_in_v": 0.8368846174777527
+  },
+  "F5T_C_282": {
+   "probabilita": 0.8446180442020412,
+   "t": 3.8090322648622235,
+   "esito": "PROMETTENTE",
+   "gruppo": 332,
+   "probabilita_famiglia_in_v": 0.8170088679660666
+  }
+ },
+ "senza_doppioni": {
+  "N": 245,
+  "in_v": 191,
+  "dev_v": 0.5654070619395228,
+  "F5T_B_282": {
+   "probabilita": 0.862066029985594,
+   "t": 3.8824223704561005,
+   "esito": "PROMETTENTE",
+   "gruppo": 329,
+   "probabilita_famiglia_in_v": 0.8370701218193441
+  },
+  "F5T_C_282": {
+   "probabilita": 0.8446180442020412,
+   "t": 3.8090322648622235,
+   "esito": "PROMETTENTE",
+   "gruppo": 329,
+   "probabilita_famiglia_in_v": 0.8172115893569324
+  }
+ },
+ "giorni_riempiti": {
+  "N": 245,
+  "in_v": 191,
+  "dev_v": 0.5654070619395228,
+  "F5T_B_282": {
+   "probabilita": 0.8718594095066822,
+   "t": 3.9011167182273225,
+   "esito": "PROMETTENTE",
+   "gruppo": 329,
+   "probabilita_famiglia_in_v": 0.8478234801919436
+  },
+  "F5T_C_282": {
+   "probabilita": 0.8547099125703449,
+   "t": 3.8291795552813364,
+   "esito": "PROMETTENTE",
+   "gruppo": 329,
+   "probabilita_famiglia_in_v": 0.8282186443077741
+  }
+ }
+}

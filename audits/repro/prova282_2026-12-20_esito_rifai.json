@@ -1,0 +1,71 @@
+{
+ "codice_di_ritorno": 0,
+ "differenze": {
+  "A_composto_2021_2024": 0.0,
+  "A_composto_2022_2024": 0.0,
+  "A_sharpe_2022_2024": 0.0,
+  "A_discesa_al_minuto": 0.0,
+  "B_composto_2021_2024": 0.0,
+  "B_composto_2022_2024": 0.0,
+  "B_sharpe_2022_2024": 0.0,
+  "B_discesa_al_minuto": 0.0,
+  "C_composto_2021_2024": 0.0,
+  "C_composto_2022_2024": 0.0,
+  "C_sharpe_2022_2024": 0.0,
+  "C_discesa_al_minuto": 0.0,
+  "B_probabilita": [
+   0.862066029985594,
+   0.862066029985594
+  ],
+  "B_t": [
+   3.8824223704561005,
+   3.8824223704561005
+  ],
+  "B_gruppo_rifatto": 332,
+  "B_gruppo_prova": 329,
+  "B_282_due_volte": [
+   "282 A",
+   "282 B",
+   "282 C",
+   "F5T_A_282",
+   "F5T_B_282",
+   "F5T_C_282"
+  ],
+  "B_esito": [
+   "promettente",
+   "promettente"
+  ],
+  "C_probabilita": [
+   0.8446180442020412,
+   0.8446180442020412
+  ],
+  "C_t": [
+   3.8090322648622235,
+   3.8090322648622235
+  ],
+  "C_gruppo_rifatto": 332,
+  "C_gruppo_prova": 329,
+  "C_282_due_volte": [
+   "282 A",
+   "282 B",
+   "282 C",
+   "F5T_A_282",
+   "F5T_B_282",
+   "F5T_C_282"
+  ],
+  "C_esito": [
+   "promettente",
+   "promettente"
+  ],
+  "N": [
+   245,
+   245
+  ],
+  "giorni_F5T_A.csv.gz": 0.0,
+  "giorni_F5T_B.csv.gz": 0.0,
+  "giorni_F5T_C.csv.gz": 0.0,
+  "giorni_F5_R_minuto.csv.gz": 0.0,
+  "giorni_F5_R_ora.csv.gz": 0.0,
+  "giorni_F5T_A_ora.csv.gz": 0.0
+ }
+}

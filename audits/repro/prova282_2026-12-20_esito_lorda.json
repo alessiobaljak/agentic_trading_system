@@ -1,0 +1,30 @@
+{
+ "R": {
+  "settimane_in_mercato": 206,
+  "lorda_massima": 6.747707309966868,
+  "lorda_p99": 4.822294163667515,
+  "settimane_lorda_oltre_3_5": 34,
+  "netta_massima": 0.4034409331862194
+ },
+ "A": {
+  "settimane_in_mercato": 207,
+  "lorda_massima": 6.748679669289634,
+  "lorda_p99": 4.109197751980846,
+  "settimane_lorda_oltre_3_5": 41,
+  "netta_massima": 0.4034990699035588
+ },
+ "B": {
+  "settimane_in_mercato": 207,
+  "lorda_massima": 6.748679669289634,
+  "lorda_p99": 4.109197751980846,
+  "settimane_lorda_oltre_3_5": 41,
+  "netta_massima": 0.4034990699035588
+ },
+ "C": {
+  "settimane_in_mercato": 207,
+  "lorda_massima": 6.748739541994378,
+  "lorda_p99": 4.079347162063153,
+  "settimane_lorda_oltre_3_5": 42,
+  "netta_massima": 0.4035026496527633
+ }
+}
