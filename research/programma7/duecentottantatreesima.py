@@ -399,11 +399,42 @@ def chiuso() -> int:
     return 0
 
 
+def continuo() -> int:
+    """Richiesta del proprietario del 20 dicembre 2026 («dal 2021 ad oggi al 300% e con il capitale guadagnato che viene sempre reinvestito»): le 15 serie
+    in una corsa sola dal 4 gennaio 2021 all'ultimo giorno del periodo chiuso, conti che partono da 1.000 e da 10.000 USDT il 4 gennaio 2021 e crescono.
+    Stesso motore e stessi dati del `chiuso` (apertura 283); nessuno stop, come il resto della prova."""
+    from research.src import vault
+    vault._deve_essere_aperto(PROVA)                       # prima di ogni lettura
+    t0 = time.time()
+    cm = commit()
+    cx = contesto_chiuso()
+    giorni = cx["giorni"]
+    ultimo_data = str(pd.to_datetime(int(giorni[-1]) * 86400, unit="s").date())
+    dt = prepara_dati(cx)
+    out = corri_finestra(cx, dt, 0)
+    RIS.mkdir(parents=True, exist_ok=True)
+    salva_e_registra(out, giorni, "continuo", cm, f"corsa continua dal 2021-01-04 al {ultimo_data}, richiesta del proprietario del 20 dicembre 2026")
+    (RIS / "risultati_continuo.json").write_text(json.dumps({"commit": cm, "dal": str(pd.to_datetime(int(giorni[0]) * 86400, unit="s").date()), "al": ultimo_data,
+                                                            "serie": {f"{n}|{ch}": m for (n, ch), (m, _) in out.items()}}, indent=1, default=conv))
+    md = ["# Prova 283, dal 2021 a oggi in una corsa sola (richiesta del proprietario del 20 dicembre 2026)", "",
+          f"Dal 4 gennaio 2021 al {ultimo_data}, conti da 1.000 e da 10.000 USDT che crescono (il guadagno si reinveste), al 300%, con i minimi degli ordini di "
+          f"Binance; nessuno stop. Programma `research/programma7/duecentottantatreesima.py`, commit {cm}.", ""] + tabella(out, "Dal 2021 a oggi")
+    (QUI / "RISULTATI_DUECENTOTTANTATREESIMA_CONTINUO.md").write_text("\n".join(md) + "\n")
+    print(f"dal 2021 al {ultimo_data} ({len(giorni)} giorni) {time.time() - t0:.0f}s")
+    for n in NOMI:
+        a_, b, c = out[(n, "senza_minimi")][0], out[(n, "10000")][0], out[(n, "1000")][0]
+        print(f"{n:8s} senza minimi x{a_['rendimento'] + 1:9.1f} | 10.000 -> {b['saldo_finale_usdt']:14,.0f} | 1.000 -> {c['saldo_finale_usdt']:12,.0f} | "
+              f"discesa {c['discesa_fine_giorno']:.1%}")
+    return 0
+
+
 if __name__ == "__main__":
     modo = sys.argv[1] if len(sys.argv) > 1 else ""
     if modo == "sviluppo":
         sys.exit(sviluppo())
     if modo == "chiuso":
         sys.exit(chiuso())
-    print("uso: sviluppo | chiuso")
+    if modo == "continuo":
+        sys.exit(continuo())
+    print("uso: sviluppo | chiuso | continuo")
     sys.exit(2)

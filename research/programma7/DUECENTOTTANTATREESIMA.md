@@ -58,3 +58,8 @@ Si accettano le letture di `verifica_duecentottantatreesima.md`, con le risposte
    ordini sotto la quantità minima si saltano). Era l'intenzione delle regole («come il bot oggi»); la frase «anche le chiusure» era sbagliata.
 3. Sul 2025-2026 i conti partono vuoti il 30 dicembre 2024 con 1.000 e 10.000 USDT (i pesi continuano dal 2021).
 Sviluppo 2021-2024: con i minimi il guadagno è circa quello senza minimi (rapporto 0,99-1,02) a 1.000 e a 10.000 USDT; ordini saltati dal 5% al 23%.
+
+## Aggiunta su richiesta del proprietario (20 dicembre 2026, dopo i numeri del 2025-2026)
+«io ti ho chiesto questa simulazione con 1000 e 10000 dal 2021 ad oggi al 300% e con il capitale guadagnato che viene sempre reinvestito»: opzione
+`continuo` del programma, le stesse 15 serie in una corsa sola dal 4 gennaio 2021 al 13 dicembre 2026, conti da 1.000 e da 10.000 USDT che crescono, stesso
+motore (nessuno stop) e stessa apertura (283). Risultati in `RISULTATI_DUECENTOTTANTATREESIMA_CONTINUO.md`.
