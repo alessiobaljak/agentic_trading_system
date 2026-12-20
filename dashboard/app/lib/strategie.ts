@@ -151,7 +151,24 @@ export interface StatoRamo {
   limite_totali?: number;
   ordini_in_attesa?: number;
   conto_ridotto?: number | null;
+  /** il capitale con cui il demo lavorerà dalla prossima decisione (il file ops/<ramo>_capitale), finché non parte */
+  capitale_in_attesa?: number | null;
 }
+
+/** Il demo acceso che non ha ancora comprato con il suo capitale (il secondo demo prima del primo acquisto, 20 dicembre 2026): i numeri
+ *  dello stato sono quelli del conto intero (5.000 USDT finti), non del conto con cui lavorerà; si mostra il capitale in attesa. */
+export function capitaleNonAncoraPartito(def: DefStrategia, s: StatoRamo | null | undefined): number | null {
+  if (def.tipo !== 'demo' || !s || s.conto_ridotto != null) return null;
+  const c = Number(s.capitale_in_attesa ?? 0);
+  return c > 0 ? c : null;
+}
+
+/** Il testo della partenza di un demo non ancora partito (la decisione del primo acquisto: F5 il lunedì, G1 ogni notte). */
+export function testoInAttesa(def: DefStrategia, capitale: number): string {
+  const quando = def.ramo === 'demo_binance_2' ? 'lunedì alle 01:05 (ora svizzera), alla decisione di F5' : 'alle 01:05 (ora svizzera)';
+  return `Lavora come un conto da ${soldiInterni(capitale)} USDT: compra la prima volta ${quando}. Fino ad allora niente posizioni.`;
+}
+const soldiInterni = (x: number) => x.toLocaleString('it-IT', { maximumFractionDigits: 0 });
 
 export interface Ribilancio {
   chiave: string;

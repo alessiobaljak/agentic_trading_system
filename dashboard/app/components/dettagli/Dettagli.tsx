@@ -5,7 +5,7 @@ import {
   discesaMassima, ordiniLimite, profittoNelPeriodo, risultatiGiornalieri, type Periodo, speseEFunding, useDettaglio, type Operazione, type RibilancioDettaglio,
 } from '../../lib/dettagli';
 import {
-  STRATEGIE, defDi, giornoBreve, metriche, nomeMoneta, oraItaliana, pct, soldi, useAdesso,
+  STRATEGIE, capitaleNonAncoraPartito, defDi, giornoBreve, testoInAttesa, metriche, nomeMoneta, oraItaliana, pct, soldi, useAdesso,
   type Confronto, type DatiRamo, type DefStrategia, type StatoRamo,
 } from '../../lib/strategie';
 import Paper6 from '../Paper6';
@@ -193,6 +193,8 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
   const su = giorni.filter((g) => !g.inCorso && g.r > 0).length;
   const chiusi = giorni.filter((g) => !g.inCorso).length;
   const eventi = def.ramo === 'paper_eventi';
+  // il demo prima del primo acquisto: lo stato ha i numeri del conto intero, non quelli del conto con cui lavorerà
+  const inAttesa = capitaleNonAncoraPartito(def, s);
 
   return (
     <>
@@ -212,7 +214,9 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
           <Info etichetta={`che cos'è ${def.nome}`}>{def.descrizione}</Info>
           <span className={`cr-etichetta ${def.tipo}`}>{ETICHETTA[def.tipo]}</span>
         </div>
-        {!d.arrivato ? <p className="cr-sotto">Lettura…</p> : !s || s.equity == null ? (
+        {!d.arrivato ? <p className="cr-sotto">Lettura…</p> : inAttesa ? (
+          <p className="cr-sotto">{testoInAttesa(def, inAttesa)}</p>
+        ) : !s || s.equity == null ? (
           <p className="cr-sotto">{s?.stato ?? 'Spento o non ancora partito'}</p>
         ) : (
           <div className="cr-riquadri">
@@ -243,7 +247,7 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
         )}
       </section>
 
-      {profitto && ultimo && (
+      {!inAttesa && profitto && ultimo && (
         <Pannello titolo="Il profitto"
           destra={<><b className={classe(ultimo.p)}>{pct(ultimo.p)}</b> · {soldiConSegno(ultimo.guadagno, def.unita)}</>}
           info={profitto.dalCapitale
@@ -255,7 +259,7 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
         </Pannello>
       )}
 
-      {giorni.length > 0 && (
+      {!inAttesa && giorni.length > 0 && (
         <Pannello titolo="Giorno per giorno" destra={chiusi ? <>in guadagno <b>{su} su {chiusi}</b></> : null}
           info="Il risultato di ogni giorno UTC sul giorno prima, nel periodo scelto; il giorno in corso è più chiaro.">
           <SceltaPeriodo periodo={periodo} onPeriodo={setPeriodo} />
@@ -274,7 +278,7 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
 
       {d.ribilancio && <Ribilancio def={def} r={d.ribilancio} />}
 
-      {def.tipo === 'demo' && s && s.equity != null && <ContoDemo s={s} confronto={d.confronto} />}
+      {def.tipo === 'demo' && !inAttesa && s && s.equity != null && <ContoDemo s={s} confronto={d.confronto} />}
 
       {eventi && <Eventi aperte={d.aperte} chiuse={d.chiuse} />}
 

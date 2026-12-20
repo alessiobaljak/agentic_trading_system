@@ -1,7 +1,7 @@
 'use client';
 
 import {
-  durataFa, giornoBreve, metriche, oraItaliana, pct, soldi,
+  capitaleNonAncoraPartito, durataFa, giornoBreve, metriche, oraItaliana, pct, soldi, testoInAttesa,
   type DatiContoVero, type DatiDemo, type DatiRamo, type DefStrategia, type Ribilancio,
 } from '../../lib/strategie';
 import SchedaBase, { RigaPosizioni, SchedaSenzaNumeri, TestaScheda } from '../comuni/SchedaBase';
@@ -76,10 +76,20 @@ export default function SchedaStrategia({ def, dati, adesso, demo, contoVero }: 
   const s = d.stato;
   // i pulsanti solo per i due conti demo che il bot conosce, ognuno con i suoi comandi (un demo nuovo non ne ha finché non si aggiunge)
   const ramoDemo = def.ramo === 'demo_binance' || def.ramo === 'demo_binance_2' ? def.ramo : null;
+  // prima del primo acquisto i numeri dello stato sono del conto intero: niente stop né valori, solo il capitale con cui lavorerà
+  const inAttesa = capitaleNonAncoraPartito(def, s);
   const comandi = def.tipo === 'demo' && demo && ramoDemo
-    ? <ComandiDemo ramo={ramoDemo} stato={s} fermo={demo.fermo} confronto={demo.confronto}
+    ? <ComandiDemo ramo={ramoDemo} stato={inAttesa ? null : s} fermo={demo.fermo} confronto={demo.confronto}
       bloccato={ramoDemo === 'demo_binance_2' && !!demo.allarmi?.conto_non_vuoto?.testo} />
     : def.tipo === 'demo' ? null : comandiVero;
+  if (s && inAttesa) {
+    return (
+      <SchedaSenzaNumeri nome={def.nome} colore={def.colore} tipo={def.tipo} descrizione={def.descrizione}
+        testo={`${testoInAttesa(def, inAttesa)}${s.aggiornato ? ` Ultimo controllo ${durataFa(adesso, s.aggiornato)}.` : ''}`}>
+        {comandi}
+      </SchedaSenzaNumeri>
+    );
+  }
   if (!s || s.equity == null) {
     return (
       <SchedaSenzaNumeri nome={def.nome} colore={def.colore} tipo={def.tipo} descrizione={def.descrizione}
