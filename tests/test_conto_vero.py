@@ -21,6 +21,7 @@ import requests
 from bot.core.firebase_client import _InMemoryStore
 from bot.portafoglio import conto_vero as cv
 from bot.portafoglio import demo_binance as dm
+from bot.portafoglio import demo_binance_2 as dm2
 from bot.portafoglio import f5
 from tests.test_demo_binance import _Demo, _Risposta, _post
 
@@ -1985,10 +1986,11 @@ def test_le_regole_di_firebase_hanno_i_comandi_del_conto_vero_e_nessun_identific
     assert regole[".write"] is False and regole[".read"] == IO
     comandi = regole["commands"]
     for percorso in (cv.COMANDO_CHIUDI, cv.COMANDO_RIPARTI, cv.COMANDO_RIPARTI_CONFERMA, cv.COMANDO_VERSIONE,
-                     dm.COMANDO_CHIUDI, dm.COMANDO_RIPARTI):
+                     dm.COMANDO_CHIUDI, dm.COMANDO_RIPARTI, dm2.COMANDO_CHIUDI, dm2.COMANDO_RIPARTI):
         assert percorso.startswith("/commands/") and percorso.split("/")[-1] in comandi, percorso
         assert comandi[percorso.split("/")[-1]][".write"].startswith(IO), percorso
-    for nome in ("conto_vero_chiudi_tutto", "conto_vero_riparti", "demo_binance_chiudi_tutto", "demo_binance_riparti"):
+    for nome in ("conto_vero_chiudi_tutto", "conto_vero_riparti", "demo_binance_chiudi_tutto", "demo_binance_riparti",
+                 "demo_binance_2_chiudi_tutto", "demo_binance_2_riparti"):
         assert comandi[nome][".write"] == f"{IO} && newData.isBoolean()", nome
     # la conferma del «riparti»: il testo dell'ora del fermo, e solo con la richiesta già scritta (o per toglierla)
     conferma = comandi["conto_vero_riparti_conferma"][".write"]
@@ -2038,3 +2040,17 @@ def test_la_dashboard_scrive_gli_stessi_comandi_che_il_bot_legge():
     for ramo in ("conto_vero/versione", cv.COMANDO_VERSIONE.lstrip("/"), cv.COMANDO_RIPARTI.lstrip("/"),
                  cv.COMANDO_RIPARTI_CONFERMA.lstrip("/")):
         assert f"'{ramo}'" in letture, ramo
+
+
+def test_i_pulsanti_dei_due_conti_demo_scrivono_i_comandi_che_il_bot_legge():
+    """La scheda di ogni conto demo (dashboard/app/components/strategie/ComandiDemo.tsx) scrive i comandi del suo conto: il primo demo
+    quelli di `demo_binance.py`, il secondo quelli di `demo_binance_2.py` (20 dicembre 2026); nessuno scrive i comandi del conto vero."""
+    comandi = (RADICE / "dashboard" / "app" / "components" / "strategie" / "ComandiDemo.tsx").read_text(encoding="utf-8")
+    for percorso in (dm.COMANDO_CHIUDI, dm.COMANDO_RIPARTI, dm2.COMANDO_CHIUDI, dm2.COMANDO_RIPARTI):
+        assert f"'{percorso.lstrip('/')}'" in comandi, percorso
+    assert f"ramo === 'demo_binance_2' ? '{dm2.COMANDO_CHIUDI.lstrip('/')}' : '{dm.COMANDO_CHIUDI.lstrip('/')}'" in comandi
+    assert f"ramo === 'demo_binance_2' ? '{dm2.COMANDO_RIPARTI.lstrip('/')}' : '{dm.COMANDO_RIPARTI.lstrip('/')}'" in comandi
+    for percorso in (cv.COMANDO_CHIUDI, cv.COMANDO_RIPARTI, cv.COMANDO_RIPARTI_CONFERMA, cv.COMANDO_VERSIONE):
+        assert percorso.lstrip("/") not in comandi, percorso
+    scheda = (RADICE / "dashboard" / "app" / "components" / "strategie" / "SchedaStrategia.tsx").read_text(encoding="utf-8")
+    assert "def.ramo === 'demo_binance' || def.ramo === 'demo_binance_2' ? def.ramo : null" in scheda    # C431: nessun altro conto

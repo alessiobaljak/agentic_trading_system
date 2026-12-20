@@ -7,24 +7,24 @@ invocazione, insieme a `LIVE_PATH_MAP.md`. Massimo 40 righe.
 - `LIVE_PATH_MAP.md` — mappa e invarianti con file:riga (sezione 14: il conto vero, F5 dal 3 dic `448f213`, senza tetto `4ec7d7e`, minimo `07b6bff3`, ripartenza da sola `55526a4`, gennaio non committato del 15 dic; sezione 15: il trader AI, storia). Al limite delle 300 righe: si corregge in riga, non si aggiunge.
 - `REVIEW_LOG.md` — una riga per revisione, voci aperte e ultime 10; `ARCHIVE.md` le più vecchie chiuse; `reports/` un rapporto per revisione.
 
-## Stato (aggiornato al 20 dic 2026)
-- **Ultima revisione** (20 dic, «stato», secondo giro): `scripts/state_snapshot.py` 1f97a009, `test_stato_audit.py` ca554e20,
-  `test_stato_secondo_demo.py` 8352ec2c, non committati sopra `510f5ad`: **APPROVE** (C424 Alto e C425 Medio chiusi; C426 chiuso per le sezioni nuove;
-  C427 in parte, M4 e M5 vive). Primo giro REQUEST CHANGES. Rapporto `reports/2026-12-20-stato-secondo-demo.md`, sonde `stato_d2/sonde_stato.py`
-  S1-S5. Prima, il secondo demo (`reports/2026-12-20-secondo-demo.md`): APPROVE al secondo giro (C414 chiuso), terzo controllo al 50% APPROVE
-  (C423); aperti C416 Medio (la parte dello «stato» chiusa da questo commit), C415, C417-C422. Sonde `secondo_demo/` S1-S8, T1-T7.
+## Stato (aggiornato al 20 dic 2026, sera)
+- **Ultima revisione** (20 dic, pulsanti del secondo demo): `database.rules.json` 1a670c4d, `ComandiDemo.tsx` 2e7614a4, `RigaStato.tsx` 94be051c,
+  `SchedaStrategia.tsx` 7ceff90f, `test_conto_vero.py` 9fadbeba, non committati sopra `7a8536b`, `bot/` invariato: **APPROVE** (nessun Bloccante
+  né Alto; Medi C428 testo «riparte da solo» falso dopo uno stop sul pavimento, il caso senza massimi nuovi, e C429 niente «Tieni fermo»; Bassi
+  C430-C432). Rapporto `reports/2026-12-20-pulsanti-secondo-demo.md`, sonde `pulsanti_d2/sonde_pulsanti.py` P1-P5. Regole da pubblicare (Alessio).
+- Prima: lo «stato» committato come `337b092` (impronte approvate); il secondo demo gira (avvio su Firebase 12:32 UTC, 0863:74-77), conto vuoto
+  e diverso dal primo demo; aperti C416 (resta il monitor), C415, C417-C422. Sonde `secondo_demo/` S1-S8, T1-T7; `stato_d2/` S1-S5.
 - F5T committato come `7502f3f` (impronte approvate; test con C410 chiuso). G1T/G1TM `4c21f84`; miscela `15e8b18`; Bybit `dce72a7`.
-- **Macchina**: gira `7f90de5` dal riavvio del 19 dic 20:48 UTC (log 0851:118-128): dentro G1T, G1TM, F5T e la miscela (bot uguale a HEAD
-  `3155b1d`); prova a secco 3 min 50 s per paper senza stato (log 0851); conto vero spento.
+- **Macchina**: riavviata il 20 dic per il secondo demo (0860, 0862); prima `7f90de5` dal 19 dic 20:48 UTC; conto vero spento.
 - **Conto vero, per l'accensione**: Alto 54 (ii); Medi C371, C373, C365 (decisione), C352, C353, 70, 180, 181, C281, C283 (anche C375), C289, C311,
   C312 (in parte), 14 del primo avvio; Bassi C355-C359, C367-C370, C372, C374-C376, 78, 182, 217 (solo demo), 221, 271-273,
   275, C282, C284 (b), C290 (in parte), C291, C292 (in parte), C295-C297, C301, C302, C308, C313, C315-C317, C321, C323, C326-C329 (in parte), C404;
   decisioni 1-5 del rapporto del 16 dic; verifiche: «solo riduzione» sotto i 5 USDT sul demo, quota dei limiti eseguiti al 300%; revisione finale.
   Per accendere la miscela (non per gennaio): decisioni C352, C392, C394; Bassi C393, C395; revisione del commit di `STRATEGIA`.
 - **Numeri**: fino al 202 una serie (187 no); 203-275 sovrapposti fra trader AI e crypto (citare il rapporto); dal 276 la lettera
-  dell'area (C crypto). **I prossimi crypto da C428.**
-- Voci aperte: 10 (proposta mai applicata; primo avvio; correzioni 25-31; conto vero 12 nov; trader AI settima e diciannovesima, storia; canali per
-  area dell'11 dic per C346; Bybit del 18 dic fino al lancio; secondo demo del 20 dic fino alla prima riga d'avvio nel log; «stato» del 20 dic fino al commit).
+  dell'area (C crypto). **I prossimi crypto da C433.**
+- Voci aperte: 9 (proposta mai applicata; primo avvio; correzioni 25-31; conto vero 12 nov; trader AI settima e diciannovesima, storia; canali per
+  area dell'11 dic per C346; Bybit del 18 dic fino al lancio; pulsanti del secondo demo del 20 dic fino al commit).
 
 ## Promemoria
 - Prove a mano con il Binance finto di `tests/test_demo_binance.py` (`_Demo`; conto vero `_Vero`, `_conto`, `_Fb` con `vero`, `muto`,

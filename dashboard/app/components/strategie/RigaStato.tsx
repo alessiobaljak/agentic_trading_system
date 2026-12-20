@@ -27,7 +27,7 @@ export default function RigaStato() {
       chiave: 'demo2-fermo', titolo: 'Secondo demo fermo',
       dettaglio: <>dal {oraItaliana(demo2.fermo.ora)}: {demo2.fermo.motivo}
         {demo2.fermo.chiuse != null ? ` (${demo2.fermo.chiuse} posizioni chiuse)` : ''}.
-        {String(demo2.fermo.motivo ?? '').startsWith('stop sul conto') ? ' Riparte da solo il lunedì dopo.' : ' Per farlo ripartire serve il «riparti».'}</>,
+        {' '}Cosa succede e i pulsanti («Riparti», «Tieni fermo»): nella scheda del secondo demo, nella pagina Strategie.</>,
     });
   }
   if (contoVero.fermo) {
