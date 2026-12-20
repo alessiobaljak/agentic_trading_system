@@ -98,7 +98,7 @@ export const STRATEGIE: DefStrategia[] = [
     descrizione: 'Come F5, ma il lunedì compra una moneta solo se sta sopra la sua media dei 20 giorni e la vende solo se sta sotto (dal 21 dicembre 2026).',
   },
   {
-    ramo: 'paper_f5tc', pagina: 'f5tetto', breve: 'F5 tetto', nome: 'F5 con la tendenza e il tetto', tipo: 'paper', base: 'capitale',
+    ramo: 'paper_f5tc', pagina: 'f5tetto', breve: 'F5 tetto 30%', nome: 'F5 con la tendenza e il tetto al 30%', tipo: 'paper', base: 'capitale',
     colore: 'var(--serie-12)', primoGiornoDallaBase: false, unita: '$',
     descrizione: 'Come F5 con la tendenza, ma il lunedì nessuna moneta pesa più del 30% del capitale: il resto va alle altre dello stesso lato (dal 21 dicembre 2026).',
   },
