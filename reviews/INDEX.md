@@ -8,12 +8,11 @@ invocazione, insieme a `LIVE_PATH_MAP.md`. Massimo 40 righe.
 - `REVIEW_LOG.md` — una riga per revisione, voci aperte e ultime 10; `ARCHIVE.md` le più vecchie chiuse; `reports/` un rapporto per revisione.
 
 ## Stato (aggiornato al 20 dic 2026)
-- **Ultima revisione** (20 dic, secondo giro): F5TC e F5TB nel paper e il **secondo conto demo** (`bot/portafoglio/demo_binance_2.py` 8450a3c4,
-  test a086f4b7, `test_strategie_restano_accese.py` 1e034caf), non committati sopra `3155b1d` (diff senza `reviews/` be073046): **APPROVE** per il
-  commit senza `ops/demo_binance_2_acceso` e, dal codice, per il riavvio; C414 chiuso (conto non vuoto alla prima accensione → non tocca niente;
-  chiave di un altro conto rifiutata). Bassi nuovi C420 (limite che resta: serve la conferma di Alessio che i conti sono due), C421, C422; aperti
-  C416 Medio, C415, C417-C419. Primo giro REQUEST CHANGES (C414 Alto). Rapporto `reports/2026-12-20-secondo-demo.md`. Sonde `secondo_demo/sonde_d2.py`
-  S1-S8 e `sonde_d2_2.py` T1-T7, mutazioni `mutazioni.py`, `mutazioni2.py` su `copia/` (cp, non git; `rsync` non c'è). Terzo controllo: cambio al 50% e interruttore APPROVE (C423 Basso).
+- **Ultima revisione** (20 dic, «stato», secondo giro): `scripts/state_snapshot.py` 1f97a009, `test_stato_audit.py` ca554e20,
+  `test_stato_secondo_demo.py` 8352ec2c, non committati sopra `510f5ad`: **APPROVE** (C424 Alto e C425 Medio chiusi; C426 chiuso per le sezioni nuove;
+  C427 in parte, M4 e M5 vive). Primo giro REQUEST CHANGES. Rapporto `reports/2026-12-20-stato-secondo-demo.md`, sonde `stato_d2/sonde_stato.py`
+  S1-S5. Prima, il secondo demo (`reports/2026-12-20-secondo-demo.md`): APPROVE al secondo giro (C414 chiuso), terzo controllo al 50% APPROVE
+  (C423); aperti C416 Medio (la parte dello «stato» chiusa da questo commit), C415, C417-C422. Sonde `secondo_demo/` S1-S8, T1-T7.
 - F5T committato come `7502f3f` (impronte approvate; test con C410 chiuso). G1T/G1TM `4c21f84`; miscela `15e8b18`; Bybit `dce72a7`.
 - **Macchina**: gira `7f90de5` dal riavvio del 19 dic 20:48 UTC (log 0851:118-128): dentro G1T, G1TM, F5T e la miscela (bot uguale a HEAD
   `3155b1d`); prova a secco 3 min 50 s per paper senza stato (log 0851); conto vero spento.
@@ -23,9 +22,9 @@ invocazione, insieme a `LIVE_PATH_MAP.md`. Massimo 40 righe.
   decisioni 1-5 del rapporto del 16 dic; verifiche: «solo riduzione» sotto i 5 USDT sul demo, quota dei limiti eseguiti al 300%; revisione finale.
   Per accendere la miscela (non per gennaio): decisioni C352, C392, C394; Bassi C393, C395; revisione del commit di `STRATEGIA`.
 - **Numeri**: fino al 202 una serie (187 no); 203-275 sovrapposti fra trader AI e crypto (citare il rapporto); dal 276 la lettera
-  dell'area (C crypto). **I prossimi crypto da C424.**
-- Voci aperte: 9 (proposta mai applicata; primo avvio; correzioni 25-31; conto vero 12 nov; trader AI settima e diciannovesima, storia; canali per
-  area dell'11 dic per C346; Bybit del 18 dic fino al lancio; secondo demo del 20 dic fino all'interruttore e al riavvio con l'ok di Alessio).
+  dell'area (C crypto). **I prossimi crypto da C428.**
+- Voci aperte: 10 (proposta mai applicata; primo avvio; correzioni 25-31; conto vero 12 nov; trader AI settima e diciannovesima, storia; canali per
+  area dell'11 dic per C346; Bybit del 18 dic fino al lancio; secondo demo del 20 dic fino alla prima riga d'avvio nel log; «stato» del 20 dic fino al commit).
 
 ## Promemoria
 - Prove a mano con il Binance finto di `tests/test_demo_binance.py` (`_Demo`; conto vero `_Vero`, `_conto`, `_Fb` con `vero`, `muto`,

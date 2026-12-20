@@ -268,9 +268,14 @@ def test_la_risposta_tipica_sta_nei_20000_caratteri_dell_agente(monkeypatch):
     uscita = "[firebase] connesso (Firestore + RTDB)\n" + testo + "\n"     # quello che l'agente riceve (print, risposta 0778)
     assert len(uscita) < ops_agent.MAX_OUTPUT == 20_000
     assert ops_agent.truncate(uscita) == uscita                             # niente «caratteri omessi»
-    assert len(testo) <= ss.LIMITE_DELLA_RISPOSTA and "restano fuori" not in testo     # il ripiego non è scattato
-    # i dati finti sono almeno della dimensione di oggi, sezione per sezione
+    # dal 20 dicembre 2026 (le strategie con la tendenza e il secondo demo, revisione C424) la risposta tipica lascia fuori i dettagli del
+    # vecchio sistema, fermo dal 13 ottobre e intero in docs/state.md: resta nel limite con margine
+    assert len(testo) <= ss.LIMITE_DELLA_RISPOSTA - 1500 and "- le altre sezioni del vecchio sistema (" in testo
+    # i dati finti sono almeno della dimensione di oggi, sezione per sezione (quelle del vecchio sistema restano fuori)
     for inizio, minimo in DIMENSIONI_DI_OGGI.items():
+        if inizio.startswith(("## Ultima decisione", "## Ultimo run", "## Dove muoiono", "## Supervisore", "## Trade chiusi", "## Deriva", "## Calibrazione")):
+            assert inizio not in testo, inizio
+            continue
         assert len(_sezione(testo, inizio)) + 1 >= 0.95 * minimo, (inizio, len(_sezione(testo, inizio)), minimo)
     # le righe del demo che la risposta perdeva (audit: dal 18 e dal 25 novembre) ci sono, con le tabelle del funding
     for riga in ("Le 10 monete con il funding più grande nei 5 giorni chiusi", "- monete del paper G1 che il demo non ha avuto",
@@ -290,7 +295,7 @@ def test_il_vecchio_sistema_e_in_fondo(monkeypatch):
     i = titoli.index("## Vecchio sistema (fermo dal 13 ottobre)")
     assert "## Bot" not in titoli and not any(t.startswith("## GATE 1") for t in titoli)
     assert [t for t in titoli[:i] if t.startswith(("## Ultima decisione", "## Ultimo run", "## Trade chiusi", "## Calibrazione"))] == []
-    assert titoli[i - 1].startswith("## G1: il funding per regolamento") and titoli[-1] == "## Calibrazione della confidenza"
+    assert titoli[i - 1].startswith("## G1: il funding per regolamento") and titoli[-1] == "## Vecchio sistema (fermo dal 13 ottobre)"
     vecchio = _sezione(testo, "## Vecchio sistema")
     assert "- regime: high_uncertainty" in vecchio and "- equity: **$817.25**" in vecchio and "- GATE 1: 249 coppie" in vecchio
     # il battito e il DRY_RUN sono del processo che fa girare demo, paper e conto vero: in cima, non qui (revisione del 27 novembre, 203)
@@ -312,7 +317,10 @@ def test_le_tabelle_giornaliere_restano_di_14_giorni(monkeypatch):
 
 
 def test_oltre_il_limite_restano_fuori_prima_le_sezioni_del_vecchio_sistema(monkeypatch):
+    vero = ss.LIMITE_DELLA_RISPOSTA
+    monkeypatch.setattr(ss, "LIMITE_DELLA_RISPOSTA", 10 ** 9)            # lo stato intero, senza ripiego
     pieno, _, _ = _stato(monkeypatch)
+    assert len(pieno) > vero                                               # dal 20 dicembre 2026 l'intero passa il limite vero
     monkeypatch.setattr(ss, "LIMITE_DELLA_RISPOSTA", len(pieno) - 1)      # un carattere di troppo
     testo, _, _ = _stato(monkeypatch)
     assert len(testo) < len(pieno) - 3000
@@ -336,7 +344,7 @@ def test_il_battito_e_il_dry_run_del_bot_sono_in_cima(monkeypatch):
     i_f5, i_vecchio = testo.index("## Paper F5"), testo.index("## Vecchio sistema")
     for riga in tre:
         assert testo.index(riga) < i_f5 and riga not in testo[i_vecchio:]
-    assert len(testo) <= ss.LIMITE_DELLA_RISPOSTA and "restano fuori" not in testo
+    assert len(testo) <= ss.LIMITE_DELLA_RISPOSTA
 
 
 def test_un_bot_bloccato_o_un_dry_run_falso_si_vedono():

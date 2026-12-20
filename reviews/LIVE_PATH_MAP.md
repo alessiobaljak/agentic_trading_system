@@ -15,12 +15,12 @@ del conto vero, quarto giro, in funzione dal riavvio delle 19:02 UTC); righe di 
 
 Solo lettura, nessun ordine: i paper `bot/portafoglio/f5.py` (F5, G1, G11, G1N; dal 19 dic G1T e G1TM (`4c21f84`) e F5T (`7502f3f`), dal 20 dic F5TC e F5TB (non committati, tetto del 30% e del 50% `tetto_per_moneta` `f5.py:985-1011`, `:1014-1043`), classe comune `_ConTendenza` `:897-944`, file e rami loro, dalla decisione di G1 o di F5 in memoria `:594`, `:909-921`; **pesi × 1,5 dal 7 dic**, `ESPOSIZIONE` `:301`, `:490`) e `eventi.py` (dati pubblici da `fapi.binance.com`,
 `f5.py:47`, `:163-168`), `scripts/verify_keys.py` (legge il conto, `:33-38`), dal 12 nov (`3566bd4`) la fotografia
-dello stato (`scripts/state_snapshot.py:844-874` `SoloLettura`: solo GET su `userTrades`, `commissionRate`, `income`, `positionRisk` e
+dello stato (`scripts/state_snapshot.py:1271-1313` `SoloLettura`, numeri del 20 dic con il diff dello «stato»: solo GET su `userTrades`, `commissionRate`, `income`, `positionRisk` e
 `time` del conto demo, con la chiave del demo, con la richiesta «stato»; finestra vietata 23:50-01:45 UTC `:830`, stop al primo 429/418
 `:862-869`, soglia del peso usato 600 `:822`, tetto 1.000 per sezione `:821`; righe del 17 nov); dal 14 nov (`96c6094`) `positionRisk`
 (`:817-818`, `sezione_pesi_g1_oggi`) e un solo cliente per le sezioni (`:120-126`); dal 17 nov (`d5c6708`, APPROVE) una terza sezione,
 `sezione_funding_demo_paper` (`:1194-1289`), che rilegge `income` FUNDING_FEE dei 3 giorni con lo stesso cliente (`:232`). **27 nov (non committato)**: anche `GET fapi.binance.com/fapi/v1/markPriceKlines` pubblico, senza chiave,
-al massimo 12 per stato, fuori dalle 23:50-01:45, stop al primo 429/418 (`state_snapshot.py:1020-1051`). `bot/risk/portafoglio.py` è una simulazione.
+al massimo 12 per stato, fuori dalle 23:50-01:45, stop al primo 429/418 (`state_snapshot.py:1112`, `:1257-1270`). `bot/risk/portafoglio.py` è una simulazione.
 
 ## 2. Il giro del bot (un solo filo)
 
