@@ -97,6 +97,13 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
 * **18 dicembre, sera**: confronto per il conto vero (`allocazione/CONFRONTO_GENNAIO_RISULTATI.md`): il proprietario sceglie F5 per gennaio e fa preparare la miscela F5 e G11 (codice pronto e spento, approvato). Scout delle 20:17: prove 260 e 261 (i rapporti dei conti di Binance) no. Il pozzo delle idee sui dati che abbiamo è quasi vuoto: le prossime aspettano i dati di Bybit (idee 256 e 257).
 * **19 dicembre, 08:17**: con i dati di Bybit dieci prove (262-270 e la 264 sul periodo chiuso): **tutte no**; F5, G1, G11 e G1 neutra su Bybit rendono molto meno che su Binance (poche monete fino al 2022). Lo scout delle 08:17 non trova idee con un perché forte sui dati che abbiamo. **Leve 4 e 7 misurate sul demo** (`ops/results/0845`, 14-19 dicembre): commissione media 0,0241% del valore contro 0,0200% di un ordine sempre nel libro (79% già nel libro), cioè al massimo circa 6 USDT l'anno su 1.000 per gli ordini «solo nel libro» (e meno, se più ordini restano non eseguiti e vanno a mercato), circa 3 USDT l'anno per lo sconto in BNB: **non valgono un cambio del codice degli ordini adesso**. La leva più grande resta la 1 (il conto vero a gennaio).
 
+* **20 dicembre, 08:17**: la leva più forte di oggi è **F5 con la tendenza** (prove 275, 278, 282): dal 2021 al 2024 con lo stop al minuto ×86-90 contro
+  ×28 di F5; sul periodo chiuso 2025-2026 +3.414% contro +243% (circa +2.440% con lo stop al minuto, stima della revisione); i minimi di Binance non tolgono
+  quasi niente già da 1.000 USDT (prova 283). Nel paper G1T e G1TM dal 20 dicembre, F5T dal 21, F5 con la tendenza e il tetto del 30% (prova 282, PASS tecnico)
+  in preparazione per il paper e per il secondo conto demo (chiavi messe dal proprietario il 20 dicembre). **Proposta al proprietario**: se il secondo demo e il
+  paper confermano nelle prime settimane, valutare per il conto vero di gennaio F5 con la tendenza e il tetto al posto di F5 (allocatore e revisione del conto
+  vero prima, poi la sua decisione).
+
 ## La tabella, in ordine di guadagno atteso
 
 | # | Leva | Se riesce, l'anno (1.000 / 10.000) | Probabilità | Atteso l'anno (1.000 / 10.000) | Già provata? | Cosa serve | Tempo |
