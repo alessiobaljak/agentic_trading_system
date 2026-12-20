@@ -6,7 +6,7 @@ Regole: `GIUDICE_BALENE.md` (regole 10-13 e nota del 27 novembre 2026). **Nessun
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-11-30 | 0 / 24 / 24 | +0.00% | +27.25% | +27.25% | -27.25% | +0.00% | -3.55% | -3.55% | +0.00% | -17.74% | — | (a) in cassa: meno di 5 «costanti» |
 | 2026-12-07 | 4 / 130 / 126 | +0.00% | -4.07% | -4.28% | +4.07% | +0.00% | -1.84% | -2.12% | +0.00% | +0.32% | — | (a) in cassa: meno di 5 «costanti» |
-| 2026-12-14 | 4 / 130 / 126 | +0.00% | +5.98% | +6.01% | -5.98% | +0.00% | +0.84% | +0.68% | +0.00% | -0.47% | — | (a) in cassa: meno di 5 «costanti», nessun giudizio valido; in corso |
+| 2026-12-14 | 4 / 130 / 126 | +0.00% | +5.98% | +6.01% | -5.98% | +0.00% | +0.84% | +0.68% | +0.00% | +2.51% | — | (a) in cassa: meno di 5 «costanti», nessun giudizio valido; in corso |
 
 Le settimane complete, una riga per conto copiato (media, deviazione standard e t delle settimane; correlazione settimanale con il paniere):
 * **(a) i «costanti»**: 2 settimane complete, media +0.00% (dev. std +0.00%, t —); a netta zero +0.00%; correlazione con il paniere —.
