@@ -108,8 +108,13 @@ export default function ComandiDemo({ ramo, stato, fermo, confronto, bloccato = 
       ) : (
         <div className="cr-conferma" role="alertdialog" aria-label="conferma chiudi tutto">
           <p className="cr-riga" style={{ margin: 0 }}>
-            Confermi? Chiude <b>tutte le posizioni</b> del {conto === 'demo' ? 'conto demo' : 'secondo conto demo'} a mercato e lo
-            ferma finché non premi «Riparti».
+            {bloccato ? (
+              <>Confermi? Le posizioni che ci sono adesso <b>non si chiudono</b> (non sono del bot); quando il conto sarà vuoto il secondo
+              demo resta fermo finché non premi «Riparti», e il primo acquisto slitta.</>
+            ) : (
+              <>Confermi? Chiude <b>tutte le posizioni</b> del {conto === 'demo' ? 'conto demo' : 'secondo conto demo'} a mercato e lo
+              ferma finché non premi «Riparti».</>
+            )}
           </p>
           <div className="cr-pulsanti">
             <button className="btn" onClick={() => setConferma(false)}>Annulla</button>

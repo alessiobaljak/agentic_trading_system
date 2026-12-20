@@ -8,10 +8,9 @@ invocazione, insieme a `LIVE_PATH_MAP.md`. Massimo 40 righe.
 - `REVIEW_LOG.md` — una riga per revisione, voci aperte e ultime 10; `ARCHIVE.md` le più vecchie chiuse; `reports/` un rapporto per revisione.
 
 ## Stato (aggiornato al 20 dic 2026, sera)
-- **Ultima revisione** (20 dic, pulsanti del secondo demo): `database.rules.json` 1a670c4d, `ComandiDemo.tsx` 2e7614a4, `RigaStato.tsx` 94be051c,
-  `SchedaStrategia.tsx` 7ceff90f, `test_conto_vero.py` 9fadbeba, non committati sopra `7a8536b`, `bot/` invariato: **APPROVE** (nessun Bloccante
-  né Alto; Medi C428 testo «riparte da solo» falso dopo uno stop sul pavimento, il caso senza massimi nuovi, e C429 niente «Tieni fermo»; Bassi
-  C430-C432). Rapporto `reports/2026-12-20-pulsanti-secondo-demo.md`, sonde `pulsanti_d2/sonde_pulsanti.py` P1-P5. Regole da pubblicare (Alessio).
+- **Ultima revisione** (20 dic, pulsanti del secondo demo): APPROVE, poi committata come `736d670` con C428-C432 corretti; terzo controllo
+  APPROVE (testi veri, nessun percorso nuovo, bot e regole invariati; Bassi nuovi C433, C434). Rapporto `reports/2026-12-20-pulsanti-secondo-demo.md`
+  («Terzo controllo»), sonde `pulsanti_d2/sonde_pulsanti.py` P1-P5. Regole di Firebase da pubblicare (Alessio).
 - Prima: lo «stato» committato come `337b092` (impronte approvate); il secondo demo gira (avvio su Firebase 12:32 UTC, 0863:74-77), conto vuoto
   e diverso dal primo demo; aperti C416 (resta il monitor), C415, C417-C422. Sonde `secondo_demo/` S1-S8, T1-T7; `stato_d2/` S1-S5.
 - F5T committato come `7502f3f` (impronte approvate; test con C410 chiuso). G1T/G1TM `4c21f84`; miscela `15e8b18`; Bybit `dce72a7`.
@@ -22,9 +21,9 @@ invocazione, insieme a `LIVE_PATH_MAP.md`. Massimo 40 righe.
   decisioni 1-5 del rapporto del 16 dic; verifiche: «solo riduzione» sotto i 5 USDT sul demo, quota dei limiti eseguiti al 300%; revisione finale.
   Per accendere la miscela (non per gennaio): decisioni C352, C392, C394; Bassi C393, C395; revisione del commit di `STRATEGIA`.
 - **Numeri**: fino al 202 una serie (187 no); 203-275 sovrapposti fra trader AI e crypto (citare il rapporto); dal 276 la lettera
-  dell'area (C crypto). **I prossimi crypto da C433.**
-- Voci aperte: 9 (proposta mai applicata; primo avvio; correzioni 25-31; conto vero 12 nov; trader AI settima e diciannovesima, storia; canali per
-  area dell'11 dic per C346; Bybit del 18 dic fino al lancio; pulsanti del secondo demo del 20 dic fino al commit).
+  dell'area (C crypto). **I prossimi crypto da C435.**
+- Voci aperte: 8 (proposta mai applicata; primo avvio; correzioni 25-31; conto vero 12 nov; trader AI settima e diciannovesima, storia; canali per
+  area dell'11 dic per C346; Bybit del 18 dic fino al lancio).
 
 ## Promemoria
 - Prove a mano con il Binance finto di `tests/test_demo_binance.py` (`_Demo`; conto vero `_Vero`, `_conto`, `_Fb` con `vero`, `muto`,

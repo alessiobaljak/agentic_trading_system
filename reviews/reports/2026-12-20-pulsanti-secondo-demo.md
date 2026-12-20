@@ -163,3 +163,67 @@ demo e le regole nel repo hanno i suoi due comandi (non committati, regole da pu
    **primo** demo funzionano da allora, e i due nuovi non funzioneranno finché il proprietario non pubblica.
 2. Numerazione: il brief diceva di partire da C427, che però è già usato nella revisione dello «stato» di oggi. Ho usato C428-C432; i
    prossimi partono da C433. Va bene così?
+
+## Terzo controllo (20 dicembre 2026, sera): le correzioni nel commit `736d670`
+
+**Esito: APPROVE.** C428, C429, C431 e C432 sono chiusi; C430 è chiuso, ma resta un testo da sistemare (C434). Ci sono due Bassi nuovi
+(C433, C434), nessun Bloccante né Alto. Le correzioni non aprono percorsi nuovi e il bot non cambia.
+
+**Impronte nel commit**
+- Invariati rispetto alla revisione di sopra: `bot/portafoglio/demo_binance_2.py` 3ae882bf, `demo_binance.py` f01ba524,
+  `bot/risk/hard_limits.py` 841f04e6, `firebase/database.rules.json` 1a670c4d.
+- Cambiati: `ComandiDemo.tsx` 4c59c622, `SchedaStrategia.tsx` 472f10d8, `RigaStato.tsx` a97ffbea, `tests/test_conto_vero.py` 69b6b02c.
+- `git diff 7a8536b 736d670` tocca in `bot/`, `firebase/`, `ops/` e `tests/` solo le regole (già viste) e il test.
+
+**Nessun percorso nuovo**
+- La dashboard scrive ancora solo i quattro comandi: `ComandiDemo.tsx:32-33` sceglie il percorso, la riga 86 («Tieni fermo») scrive il
+  «chiudi tutto» del secondo demo.
+- «Tieni fermo» compare solo per `demo_binance_2`, perché `daSolo` lo richiede (`:56`).
+- `SchedaStrategia.tsx:78-82`: pulsanti solo per `demo_binance` e `demo_binance_2`. Un'altra scheda demo non ne ha (`null`), il conto
+  vero ha i suoi (C431 chiuso, test `test_conto_vero.py:2056`).
+
+**I testi dicono il vero?** (confrontati con il bot)
+- «Tieni fermo» (C429 chiuso). Da fermo il bot legge il «chiudi tutto», lo rimette a falso, non richiude e segna `fermo.pulsante`
+  (`demo_binance.py:1471-1480`, `demo_binance_2.py:253-260`). Da lì niente ripartenza da sola (`:281`); test
+  `test_il_pulsante_premuto_da_fermo_tiene_fermo[dashboard]`. Poi la scheda mostra «Non riparte da solo»: giusto. Se il pulsante arriva
+  nel minuto in cui il conto è appena ripartito, il bot chiude il conto vuoto e lo ferma: è comunque quello che il proprietario voleva.
+- «Riparte da solo dal giorno dopo (a conto vuoto e sopra il 65% del capitale) e compra alla prima decisione di F5 dopo il giorno dello
+  stop» (C428 chiuso). Le condizioni sono quelle di `_ripartenza_da_sola_dovuta` (`demo_binance_2.py:273-287`) e del controllo del
+  «riparti» (`demo_binance.py:1605`), compreso il caso del pulsante e del rifiuto (`ComandiDemo.tsx:56-57`, come il conto vero).
+- «Con «Riparti» esce subito dal fermo, ma compra lo stesso il lunedì dopo»: vero (prova P3).
+- «Non riparte da solo. [...] serve prima un capitale nuovo (chiedilo in chat), poi «Riparti»»: vero (prova P2; con il capitale nuovo
+  nel file, il «riparti» del proprietario passa, `demo_binance.py:1605`).
+- «Per farlo ripartire: «Riparti», a conto vuoto e sopra il 65% del capitale; compra alla prossima decisione del lunedì»: vero, anche dopo
+  il pulsante (il controllo del 65% vale sempre).
+- Da bloccato (C430 chiuso): «il bot non manda ordini, nemmeno «chiudi tutto», finché il conto non è vuoto» e «inviato; [...] il bot lo
+  esegue quando il conto è vuoto» sono veri (prova P1). La scheda legge `allarmi/conto_non_vuoto`, scritto dal bot come
+  `{ora, testo}` (`demo_binance.py:784`) e tolto quando il conto è vuoto.
+- `RigaStato.tsx` rimanda alla scheda: niente più frasi sbagliate. Il commento sul `_meta` ora dice il vero (C432 chiuso).
+
+**C433 — Basso — «sotto il 65%» è deciso con un valore vecchio** (`ComandiDemo.tsx:54-55`).
+- Da fermo il bot non riscrive lo stato. La scheda usa quindi il valore scritto allo stop, letto prima delle chiusure
+  (`demo_binance.py:1220`). Se la chiusura si è interrotta usa l'ultima valutazione dell'ora (`:2197`).
+- Il bot invece decide con il valore letto al momento del «riparti», dopo le chiusure (`:1605`), e con «minore o uguale» dove la scheda
+  usa «minore».
+- Caso concreto: uno stop di pochi decimi sopra il pavimento, che le commissioni e lo scarto delle chiusure portano sotto. La scheda dice
+  «riparte da solo» e il giorno dopo il bot rifiuta. Dopo il rifiuto la scheda passa a «Non riparte da solo. Per farlo ripartire:
+  «Riparti», a conto vuoto e sopra il 65%», senza dire che serve un capitale nuovo; l'allarme `riparti` però lo dice.
+- Tutti i testi scrivono la condizione («sopra il 65%»), quindi non dicono il falso: è solo poco preciso, in una finestra stretta.
+- Correzione, per il backlog: con `ripartenza_da_sola_rifiutata` dire sempre che serve un capitale nuovo. Oppure il bot scrive il valore
+  nel fermo a ogni controllo (modifica al bot, da rivedere).
+
+**C434 — Basso — da bloccato la conferma contraddice la nota** (`ComandiDemo.tsx:99-111`).
+- Dopo il primo clic sparisce la nota «il bot non manda ordini, nemmeno «chiudi tutto»». Compare la conferma di sempre: «Chiude tutte le
+  posizioni del secondo conto demo a mercato e lo ferma finché non premi «Riparti»».
+- Il bot non chiude quelle posizioni (non sono sue). Quando il conto è vuoto lo ferma soltanto.
+- Correzione: da bloccato, conferma con il testo «Il bot non chiude le posizioni che ci sono: quando il conto è vuoto lo ferma, poi serve
+  «Riparti»».
+
+**Test e controlli**
+- `python -m pytest tests/test_conto_vero.py tests/test_demo_binance_2.py tests/test_demo_binance.py -q`: **227 passed in 10,31 s**.
+- `cd dashboard && npx tsc --noEmit -p .`: **nessun errore** (uscita 0).
+- Le prove a mano P1-P5 valgono ancora: il bot non è cambiato.
+
+**Memoria**: il commit di questo controllo lo fa la sessione principale. Il revisore può usare Bash solo per `git diff`, `git log`, test
+e ricerche, quindi non committa.
+
