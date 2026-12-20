@@ -472,3 +472,7 @@ Alla domanda «Apro il periodo chiuso anche per il filtro su G11 e su F5?»: «A
 (`research/programma7/DUECENTOSETTANTOTTESIMA.md`): G11 con la sua scelta del 2021 (T1_s) e F5 con T1_s, che non era la scelta del 2021 (proposta della
 sessione dopo aver visto il 2022-2024); i numeri al proprietario prima di ogni decisione. Lo stesso giorno, prima: «metterle tutte e due nel paper accanto a
 G1, senza toccare niente di quello che gira adesso» (G1T e G1TM nel paper dalle 18:40 UTC, con il riavvio del bot).
+
+## 20 dicembre 2026: le strategie con 1.000 e con 10.000 USDT sul 2025-2026
+Sulle tabelle del 2025-2026 delle prove 275 e 278: «la tabella considera il 300%? fai due simulazioni con 1000 e con 10000». La simulazione con i minimi degli
+ordini di Binance si fa anche sul periodo chiuso, aperto per la prova 283 per sua richiesta (`research/programma7/DUECENTOTTANTATREESIMA.md`).
