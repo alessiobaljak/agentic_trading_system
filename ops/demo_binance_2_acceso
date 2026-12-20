@@ -1,0 +1,10 @@
+F5 con la tendenza e il tetto al 50% (F5TB: F5 con la tendenza dei 20 giorni e il tetto del 50% per moneta al lunedì, prova 282 variante B)
+con ordini veri sul SECONDO conto demo di Binance (bot/portafoglio/demo_binance_2.py, DemoF5TC): esegue la decisione del paper
+F5TB (data/paper_f5tb.json, il lunedì alle 00:05 UTC), con 1.000 USDT (ops/demo_binance_2_capitale).
+Acceso il 20 dicembre 2026 su richiesta del proprietario («Si usa F5 su demo con tetto al 50... la 30 lasciala in paper per ora .. sul
+demo secondo è diverso dal primo e lavora con 1000 ... dopo aver avviato il tutto riavvia il bot»), dopo la revisione PASS tecnico
+(audits/reports/2026-12-20-PROVA282.md) e quella del codice (reviews/reports/2026-12-20-secondo-demo.md); il secondo conto demo e le sue chiavi li ha creati lui.
+Parla solo con demo-fapi.binance.com (soldi finti). Lavora solo se nell'ambiente del bot ci sono BINANCE_DEMO2_API_KEY e
+BINANCE_DEMO2_API_SECRET (le chiavi del secondo conto demo; mai nel repository). Il primo demo (G1) e il conto vero non cambiano.
+Per spegnerlo (solo con l'ok del proprietario): prima «chiudi tutto» (un testo nuovo in ops/demo_binance_2_chiudi_tutto), poi
+cancellare questo file: senza il file il bot non guarda più questo conto, nemmeno lo stop.

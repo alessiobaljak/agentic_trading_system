@@ -411,3 +411,7 @@ Restano aperti dal primo giro: C416 Medio, C415, C417, C418, C419.
 ### Decisioni per Alessio e domande aperte
 
 Restano quelle del primo giro: 1-4 delle decisioni, 1-5 delle domande. Il conto diverso (domanda 1) resta necessario per C420.
+
+## Terzo controllo (20 dicembre 2026, cambio al tetto del 50%): **APPROVE** per il commit e il riavvio
+Il secondo giro è committato in HEAD con le impronte approvate (`demo_binance_2.py` 8450a3c4, test a086f4b7, 1e034caf). Il diff cambia solo `FILE_DECISIONE` (`data/paper_f5tb.json`, `:58`), `STRATEGIA` e il testo (3ae882bf), i test (bb615691, 2f33b237: secondo demo in `IN_CORSO`) e aggiunge `ops/demo_binance_2_acceso` (19a94b61); `main.py`, `f5.py`, demo, conto vero e limiti sono invariati, e `paper_f5tb` gira prima di `demo_f5tc`. Mirati 192 passed; suite 3359 passed in 243,51 s.
+Basso C423: in `demo_binance_2.py:5` e nella docstring di `_decisione` dei test c'è ancora «F5TC»; il nome della classe e dell'attributo (`DemoF5TC`, `demo_f5tc`) resta quello del 30%. Il conto diverso e l'ok del riavvio li riporta la sessione principale: questo controllo non li verifica.

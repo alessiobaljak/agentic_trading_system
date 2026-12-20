@@ -3,7 +3,8 @@
 Il proprietario, 20 dicembre 2026: «appena revisore termina se è ok mettila in paper / demo» (revisione PASS tecnico,
 `audits/reports/2026-12-20-PROVA282.md`), poi «ho aperto un secondo conto demo, dimmi dove mettere le KEY?». Il primo conto demo
 (`demo_binance.DemoG1`) resta su G1 ogni giorno; questo secondo conto esegue la decisione del paper `f5.PaperF5TC` (F5 con la tendenza
-dei 20 giorni e il tetto del 30% per moneta), che decide il lunedì alle 00:05 UTC e scrive `data/paper_f5tc.json`: i suoi pesi sono
+dei 20 giorni e il tetto del 50% per moneta, prova 282 variante B, `f5.PaperF5TB`; scelta del proprietario del 20 dicembre 2026: «Si usa F5 su demo
+con tetto al 50... la 30 lasciala in paper per ora»), che decide il lunedì alle 00:05 UTC e scrive `data/paper_f5tb.json`: i suoi pesi sono
 già filtrati, con il tetto e al 300% (ogni lato al massimo 150% del capitale), e qui si eseguono così come sono.
 
 * **Riusa il primo demo** (`DemoG1`, con le revisioni del percorso degli ordini): stessi ordini (limite al prezzo mark per un'ora, poi
@@ -54,7 +55,7 @@ FILE_STATO = RADICE / "data" / "demo_binance_2.json"
 FILE_CAPITALE = RADICE / "ops" / "demo_binance_2_capitale"
 FILE_CHIUDI = RADICE / "ops" / "demo_binance_2_chiudi_tutto"
 FILE_RIPARTI = RADICE / "ops" / "demo_binance_2_riparti"
-FILE_DECISIONE = RADICE / "data" / "paper_f5tc.json"     # scritto da `f5.PaperF5TC` il lunedì (un test lo confronta con il paper)
+FILE_DECISIONE = RADICE / "data" / "paper_f5tb.json"     # scritto da `f5.PaperF5TB` (tetto 50%) il lunedì (un test lo confronta con il paper)
 COMANDO_CHIUDI = "/commands/demo_binance_2_chiudi_tutto"
 COMANDO_RIPARTI = "/commands/demo_binance_2_riparti"
 CHIAVE_ENV, SEGRETO_ENV = "BINANCE_DEMO2_API_KEY", "BINANCE_DEMO2_API_SECRET"
@@ -75,7 +76,7 @@ class ClienteDemo2(demo.ClienteDemo):
 
 class DemoF5TC(demo.DemoG1):
     NOME = NOME
-    STRATEGIA = "F5 con la tendenza e il tetto"
+    STRATEGIA = "F5 con la tendenza e il tetto al 50%"
     HOST = demo.HOST_DEMO
     COMANDO_CHIUDI, COMANDO_RIPARTI = COMANDO_CHIUDI, COMANDO_RIPARTI
     INTERRUTTORE_DI_SERIE, FILE_CAPITALE_DI_SERIE = INTERRUTTORE, FILE_CAPITALE

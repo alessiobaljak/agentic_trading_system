@@ -13,7 +13,7 @@ invocazione, insieme a `LIVE_PATH_MAP.md`. Massimo 40 righe.
   commit senza `ops/demo_binance_2_acceso` e, dal codice, per il riavvio; C414 chiuso (conto non vuoto alla prima accensione → non tocca niente;
   chiave di un altro conto rifiutata). Bassi nuovi C420 (limite che resta: serve la conferma di Alessio che i conti sono due), C421, C422; aperti
   C416 Medio, C415, C417-C419. Primo giro REQUEST CHANGES (C414 Alto). Rapporto `reports/2026-12-20-secondo-demo.md`. Sonde `secondo_demo/sonde_d2.py`
-  S1-S8 e `sonde_d2_2.py` T1-T7, mutazioni `mutazioni.py`, `mutazioni2.py` su `copia/` (cp, non git; `rsync` non c'è). Cambio al 50%: solo `FILE_DECISIONE`.
+  S1-S8 e `sonde_d2_2.py` T1-T7, mutazioni `mutazioni.py`, `mutazioni2.py` su `copia/` (cp, non git; `rsync` non c'è). Terzo controllo: cambio al 50% e interruttore APPROVE (C423 Basso).
 - F5T committato come `7502f3f` (impronte approvate; test con C410 chiuso). G1T/G1TM `4c21f84`; miscela `15e8b18`; Bybit `dce72a7`.
 - **Macchina**: gira `7f90de5` dal riavvio del 19 dic 20:48 UTC (log 0851:118-128): dentro G1T, G1TM, F5T e la miscela (bot uguale a HEAD
   `3155b1d`); prova a secco 3 min 50 s per paper senza stato (log 0851); conto vero spento.
@@ -23,7 +23,7 @@ invocazione, insieme a `LIVE_PATH_MAP.md`. Massimo 40 righe.
   decisioni 1-5 del rapporto del 16 dic; verifiche: «solo riduzione» sotto i 5 USDT sul demo, quota dei limiti eseguiti al 300%; revisione finale.
   Per accendere la miscela (non per gennaio): decisioni C352, C392, C394; Bassi C393, C395; revisione del commit di `STRATEGIA`.
 - **Numeri**: fino al 202 una serie (187 no); 203-275 sovrapposti fra trader AI e crypto (citare il rapporto); dal 276 la lettera
-  dell'area (C crypto). **I prossimi crypto da C423.**
+  dell'area (C crypto). **I prossimi crypto da C424.**
 - Voci aperte: 9 (proposta mai applicata; primo avvio; correzioni 25-31; conto vero 12 nov; trader AI settima e diciannovesima, storia; canali per
   area dell'11 dic per C346; Bybit del 18 dic fino al lancio; secondo demo del 20 dic fino all'interruttore e al riavvio con l'ok di Alessio).
 

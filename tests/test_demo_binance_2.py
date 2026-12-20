@@ -39,7 +39,7 @@ def _giorno(g, ore=0.0, sec=360):
 
 def _decisione(tmp_path, lunedi, pesi=None):
     """Lo stato del paper F5TC con le chiavi che il conto legge (`ultimo_lunedi`, `pesi`), come lo scrive `PaperF5.ribilancia`."""
-    (tmp_path / "paper_f5tc.json").write_text(json.dumps({"ultimo_lunedi": lunedi, "pesi": pesi or PESI, "quantita": {},
+    (tmp_path / "paper_f5tb.json").write_text(json.dumps({"ultimo_lunedi": lunedi, "pesi": pesi or PESI, "quantita": {},
                                                           "lunghi": ["AUSDT"], "corti": ["BUSDT"]}))
 
 
@@ -52,7 +52,7 @@ def _demo2(tmp_path, finto=None, lunedi=M0, capitale=None):
     _decisione(tmp_path, lunedi)
     avvisi: list = []
     d = d2.DemoF5TC(fb, cliente=d2.ClienteDemo2("chiave", "segreto", http=finto), file_stato=tmp_path / "st.json",
-                    file_decisione=tmp_path / "paper_f5tc.json", interruttore=tmp_path / "acceso", file_chiudi=tmp_path / "chiudi",
+                    file_decisione=tmp_path / "paper_f5tb.json", interruttore=tmp_path / "acceso", file_chiudi=tmp_path / "chiudi",
                     file_riparti=tmp_path / "riparti", file_capitale=tmp_path / "capitale", avvisa=avvisi.append)
     d.avvisi = avvisi
     return d, fb, finto
@@ -142,14 +142,15 @@ def test_file_rami_interruttori_e_comandi_suoi():
     assert "data/demo_binance_2.json" in ignorati and "data/demo_binance_2.tmp" in ignorati
 
 
-def test_la_decisione_e_quella_del_paper_f5tc():
-    assert d2.FILE_DECISIONE == f5.PaperF5TC.FILE_DI_SERIE == d2.DemoF5TC(None).file_g1
-    assert d2.FILE_DECISIONE not in (dm.FILE_G1, cv.FILE_PAPER_F5, f5.PaperF5T.FILE_DI_SERIE, f5.PaperF5.FILE_DI_SERIE)
-    # i pesi del paper (tetto del 30% sul peso di capitale, poi al 300%) stanno nei limiti del demo
+def test_la_decisione_e_quella_del_paper_f5tb():
+    assert d2.FILE_DECISIONE == f5.PaperF5TB.FILE_DI_SERIE == d2.DemoF5TC(None).file_g1
+    assert d2.FILE_DECISIONE not in (dm.FILE_G1, cv.FILE_PAPER_F5, f5.PaperF5T.FILE_DI_SERIE, f5.PaperF5.FILE_DI_SERIE,
+                                     f5.PaperF5TC.FILE_DI_SERIE)
+    # i pesi del paper (tetto del 50% sul peso di capitale, poi al 300%) stanno nei limiti del demo
     grezzi = {"AUSDT": 0.6, "BUSDT": 0.3, "CUSDT": 0.1, "DUSDT": -0.5, "EUSDT": -0.5}
-    con_tetto, _ = f5.tetto_per_moneta(grezzi, f5.TETTO_F5TC, f5.PaperF5TC.ESPOSIZIONE)
-    pesi = {s: w * f5.PaperF5TC.ESPOSIZIONE for s, w in con_tetto.items()}
-    assert max(abs(w) for w in pesi.values()) <= 0.30 + 1e-9
+    con_tetto, _ = f5.tetto_per_moneta(grezzi, f5.PaperF5TB.TETTO, f5.PaperF5TB.ESPOSIZIONE)
+    pesi = {s: w * f5.PaperF5TB.ESPOSIZIONE for s, w in con_tetto.items()}
+    assert max(abs(w) for w in pesi.values()) <= 0.50 + 1e-9
     assert dm.pesi_fuori_dai_limiti(pesi, {}, somma_massima=d2.DemoF5TC.SOMMA_PESI_MASSIMA,
                                     peso_massimo=d2.DemoF5TC.PESO_MASSIMO_MONETA) is None
 
@@ -169,7 +170,7 @@ def test_giro_completo_con_il_cliente_finto(tmp_path, monkeypatch):
     rib = fb.get_rtdb("/demo_binance_2/ribilanciamenti/2026-12-21")
     assert rib["ordini"] == 2 and rib["entrate"] == 2
     avvio = fb.get_rtdb("/demo_binance_2/avvio")
-    assert avvio["strategia"] == "F5 con la tendenza e il tetto" and avvio["file_della_decisione"] == "paper_f5tc.json"
+    assert avvio["strategia"] == "F5 con la tendenza e il tetto al 50%" and avvio["file_della_decisione"] == "paper_f5tb.json"
     assert avvio["indirizzo"] == "demo-fapi.binance.com" and avvio["eventi_accesi"] is False and avvio["ripartenza_da_sola"] is True
     assert avvio["eta_massima_decisione_ore"] == 194 and avvio["somma_pesi_massima"] == 3.5
     assert fb.get_rtdb("/demo_binance_2/stato")["equity"] == 1000.0
@@ -199,7 +200,7 @@ def test_una_decisione_di_9_giorni_fa_non_si_esegue(tmp_path):
     d.tick(_giorno(M0 + 9, 12))                         # mercoledì della settimana dopo: il paper non ha deciso il lunedì
     assert _post(finto) == [] and not d.carica().get("ultimo_giorno")
     allarme = fb.get_rtdb("/demo_binance_2/allarmi/decisione_g1")
-    assert "F5 con la tendenza e il tetto" in allarme["testo"] and "oltre 194" in allarme["testo"]
+    assert "F5 con la tendenza e il tetto al 50%" in allarme["testo"] and "oltre 194" in allarme["testo"]
     assert any("Demo 2 di Binance" in a for a in d.avvisi)
     _decisione(tmp_path, M1)                            # il paper riparte: la decisione di lunedì 28 (2 giorni e mezzo fa) vale
     d.tick(_giorno(M0 + 9, 13))
@@ -449,7 +450,7 @@ def test_c414_la_chiave_di_un_altro_conto_si_rifiuta(tmp_path, monkeypatch, caps
     (tmp_path / "acceso").write_text("si")
     _decisione(tmp_path, M0)
     avvisi: list = []
-    d = d2.DemoF5TC(fb, file_stato=tmp_path / "st.json", file_decisione=tmp_path / "paper_f5tc.json",
+    d = d2.DemoF5TC(fb, file_stato=tmp_path / "st.json", file_decisione=tmp_path / "paper_f5tb.json",
                     interruttore=tmp_path / "acceso", avvisa=avvisi.append)
     d.tick(_giorno(M0))
     d.tick(_giorno(M0, 1))

@@ -3,6 +3,13 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## 20 dicembre 2026, 09:45 UTC: il progetto fino al 4 gennaio
+* **Decisione del proprietario**: misurare tutto fino al 4 gennaio 2027, poi lui decide con quale strategia andare con i soldi veri (`docs/decisioni_del_proprietario.md`).
+* In corso nel paper: G1, G11, G1 neutra, F5, eventi, **G1 con la tendenza** e **a metà** (dal 20 dicembre), **F5 con la tendenza** e con il **tetto al 30%** e
+  **al 50%** (dal 21 dicembre). Sui conti demo: il primo con G1, **il secondo con F5 con la tendenza e il tetto al 50%** (dal 21 dicembre, 1.000 USDT).
+* Ogni lunedì il riepilogo con il confronto; prima del 4 gennaio: l'allocatore e il revisore del conto vero sulle candidate (F5 contro F5 con la tendenza
+  e il tetto al 50%), e il secondo demo visibile nel monitor e in dashboard (backlog P52, C416).
+
 ## 19 dicembre 2026, 16:45 UTC
 * Progetto in corso fino al 31 dicembre: altre strategie o migliorare quelle attuali.
 * **I giorni in perdita di G1** (richiesta del proprietario): analisi del 2021 giorno per giorno consegnata (`research/programma7/analisi_2021/`,

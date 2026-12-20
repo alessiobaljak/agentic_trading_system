@@ -483,3 +483,10 @@ anche F5 con tendenza e tetto»: la simulazione dal 2021 a oggi si fa con le ser
 simulazione_con_stop.py`), e il periodo chiuso si apre per la prova 282 dopo la sua revisione. «Per la casistica quando il conto diventa troppo grande dovremmo
 valutare il capitale massimo per il quale questa strategia non muove il prezzo (ma lo facciamo dopo)»: in coda (idea 283). Lo stesso giorno, sulla versione con
 il tetto: «appena revisore termina se è ok mettila in paper / demo» (il demo: chiesto se un secondo conto o al posto di G1).
+
+## 20 dicembre 2026: il secondo conto demo con F5 con la tendenza e il tetto al 50%, e la decisione del 4 gennaio
+«Si usa F5 su demo con tetto al 50... la 30 lasciala in paper per ora .. sul demo secondo è diverso dal primo e lavora con 1000 ... dopo aver avviato il tutto
+riavvia il bot quanto serve e poi monitoriamo tutto fino al 4 di gennaio dove decideremo con quale andare live». Il secondo conto demo di Binance (un conto
+diverso dal primo, 1.000 USDT) esegue F5 con la tendenza e il tetto del 50% per moneta (`bot/portafoglio/demo_binance_2.py`, decisione di `data/paper_f5tb.json`);
+il tetto del 30% resta nel paper; il primo demo resta su G1; il bot si riavvia quando serve. **Fino al 4 gennaio 2027 si misura tutto** (paper, i due demo, F5 e G1
+a confronto); **il 4 gennaio il proprietario decide con quale strategia andare con i soldi veri**.
