@@ -7,6 +7,12 @@ Serie: R (F5 com'e'), A (F5T), B (F5T tetto 50%), C (F5T tetto 30%), tutte al 30
 Limiti dei file del mark: 450 giorni e 20.000 file in tutto (sviluppo e chiuso insieme); zip mai su disco, solo l'archivio compatto in `mark_1m/`; stop se lo spazio libero
 scende sotto 2 GB.
 
+Aggiunte del 20 dicembre 2026 (sezione «Dopo la revisione, prima di aprire il periodo chiuso», commit 37cc7ab):
+  1. i giorni del mark che mancano nei file giornalieri si prendono dai file mensili (`futures/um/monthly/markPriceKlines/<S>/1m`), solo le righe del giorno che serve,
+     nell'archivio compatto `mark_1m/` (`<S>-1m-<data>.mese.npz`, zip mai su disco); vale per sviluppo e chiuso;
+  2. accanto, solo da mostrare, la versione «stop come il bot» (`simula_bot`: il motore della 282 con tre ganci, senza toccarlo): funding nel valore, monete senza candele
+     orarie dalla chiusura del giorno prima, massimo del conto per eccesso (x1,003 e x1,01, come la revisione) anche nei giorni letti.
+
 Due opzioni:
   sviluppo  (python3 -m research.programma7.duecentottantaduesima_chiuso sviluppo)
       solo sviluppo (fino al 29 dicembre 2024): rifa' R, A, B, C con lo stop al minuto (archivio compatto gia' in mark_1m/) e controlla le serie di
@@ -18,11 +24,14 @@ Due opzioni:
 from __future__ import annotations
 
 import datetime as dt
+import inspect
+import io
 import json
 import math
 import shutil
 import sys
 import time
+import zipfile
 
 import numpy as np
 import pandas as pd
@@ -148,10 +157,81 @@ def prepara(cx):
 
 
 # ------------------------------------------------------------------------------------------------------------- il mark (stesse regole della 282, con l'ultimo giorno scelto)
+URL_MESE = "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/{s}/1m/{s}-1m-{m}.zip"
+
+
 class MarkLim(d282.Mark):
+    """Come `Mark` della 282 con l'ultimo giorno scelto e il riempimento dai file mensili: quando il file del giorno non esiste (404), si scarica il file mensile
+    e si tengono SOLO le righe di quel giorno (zip mai su disco, solo `<S>-1m-<data>.mese.npz`)."""
+
     def __init__(self, ultimo):
         super().__init__()
         self.ultimo = int(ultimo)
+        self.da_mese = set()                  # (simbolo, data) presi dal file mensile
+        self.mese_assente = set()             # (simbolo, mese) senza file mensile
+
+    def _scarica(self, simb, data):
+        fm = d282.MARK / f"{simb}-1m-{data}.mese.npz"
+        if fm.exists() and not (d282.MARK / f"{simb}-1m-{data}.npz").exists():
+            z = np.load(fm)
+            self.da_mese.add((simb, data))
+            return float(z["o0"]), z["c"]
+        r = super()._scarica(simb, data)
+        if r is not None:
+            return r
+        if not (d282.MARK / f"{simb}-1m-{data}.assente").exists():
+            return None                       # errore di rete: resta non letto, contato in errori_rete
+        return self._da_mese(simb, data)
+
+    def _da_mese(self, simb, data):
+        g = (dt.date.fromisoformat(data) - dt.date(1970, 1, 1)).days
+        if g > self.ultimo:
+            raise Fermati(f"guardia: giorno {g} oltre l'ultimo giorno ammesso {self.ultimo}")
+        m = data[:7]
+        fam = d282.MARK / f"{simb}-1m-{m}.mese.assente"
+        if fam.exists():
+            self.mese_assente.add((simb, m))
+            return None
+        if shutil.disk_usage(d282.MARK).free < 2 * 1024 ** 3:
+            raise Fermati("spazio libero sotto 2 GB")
+        import requests
+        r = None
+        for prova in range(4):
+            try:
+                r = requests.get(URL_MESE.format(s=simb, m=m), timeout=120)
+                if r.status_code in (200, 404):
+                    break
+            except Exception:
+                r = None
+            time.sleep(1.5 * (prova + 1))
+        if r is None or r.status_code != 200:
+            if r is not None and r.status_code == 404:
+                fam.write_text("404")
+                self.mese_assente.add((simb, m))
+            else:
+                self.errori_rete += 1
+            return None
+        try:
+            with zipfile.ZipFile(io.BytesIO(r.content)) as z:
+                with z.open(z.namelist()[0]) as fh:
+                    y = pd.read_csv(fh, header=None, usecols=[0, 1, 2, 3, 4])
+            y = y[pd.to_numeric(y[0], errors="coerce").notna()].astype(float)
+            tt = y[0].to_numpy(np.int64)
+            if len(tt) and tt.max() > 1e14:
+                tt = tt // 1000
+            sel = (tt // 86400000) == g              # solo le righe del giorno che serve
+            if not sel.any():
+                return None
+            mi = (tt[sel] // 60000) % 1440
+            o = pd.DataFrame({"o": y[1].to_numpy()[sel], "c": y[4].to_numpy()[sel]}, index=mi)
+            o = o[~o.index.duplicated()].reindex(np.arange(1440)).ffill().bfill()
+            if np.isfinite(o.to_numpy()).all() and o["o"].iloc[0] > 0:
+                np.savez_compressed(d282.MARK / f"{simb}-1m-{data}.mese.npz", o0=np.float64(o["o"].iloc[0]), c=o["c"].to_numpy())
+                self.da_mese.add((simb, data))
+                return float(o["o"].iloc[0]), o["c"].to_numpy()
+        except Exception:
+            self.errori_rete += 1
+        return None
 
     def leggi(self, simb, giorno):
         from research.programma6 import seconda as sc
@@ -195,6 +275,57 @@ def precarica(mark, file_tot, ultimo):
 
     with ThreadPoolExecutor(12) as ex_:
         list(ex_.map(_pre, sorted(file_tot)))
+
+
+# ------------------------------------------------------------------------------------------------------------- la versione «stop come il bot» (solo da mostrare)
+# Il motore della 282 (non toccato) con tre ganci messi sul suo testo, come ha fatto la revisione (audits/repro/prova282_2026-12-20.py, parte `bot`):
+#   fund  il valore del conto per lo stop contiene il funding gia' incassato (il saldo del margine del bot lo contiene);
+#   A     le monete senza candele orarie nella settimana partono dalla chiusura del giorno prima (nel motore: livello 1 fino al giorno letto);
+#   alza  il massimo del conto portato e' alzato per eccesso (x1,003 mediana dello scarto minuto/ora, x1,01 il 90 percentile): il bot lo aggiorna ogni minuto.
+_GB = {}
+ALZE = {"bot": 1.003, "bot_1pc": 1.01}
+
+
+def _costruisci_simula_bot():
+    src = inspect.getsource(d282.simula_m)
+    ganci = [("A = C[d * 24 - 1, q] if d > 0 else 1.0", "A = _GB['A'](k, d, q, j, C)"),
+             ("rm = np.maximum.accumulate(np.maximum(run_max, vm))", "rm = np.maximum.accumulate(np.maximum(run_max * _GB['alza'], vm))"),
+             ("vm = capS * Vm", "vm = capS * (Vm - P['fund'][k] * (d * 24 + (np.arange(1440) + 1) / 60) / H)"),
+             ("v = capS * V[t]", "v = capS * (V[t] - P['fund'][k] * (t + 1) / H)"),
+             ("def simula_m(P, modo, mark=None):", "def simula_bot(P, modo, mark=None):")]
+    for vecchio, nuovo in ganci:
+        assert src.count(vecchio) == 1, vecchio
+        src = src.replace(vecchio, nuovo)
+    ns = dict(vars(d282))
+    ns["_GB"] = _GB
+    exec(compile(src, "simula_bot", "exec"), ns)
+    return ns["simula_bot"]
+
+
+simula_bot = _costruisci_simula_bot()
+
+
+def livello_giorno_prima(pan, P):
+    """Gancio A: per una moneta senza candele orarie nella settimana (tutte le ore 1 fino all'ultima), il livello a fine del giorno prima e' close(giorno prima) / open(lunedi')."""
+    t0 = int(pan["t0"])
+    Cd, Od = pan["close"], pan["open"]
+
+    def A(k, d, q, j, C):
+        if d == 0:
+            return 1.0
+        if np.all(C[:-1, q] == 1.0):
+            i = int(P["day0"][k]) - t0
+            o0, x = Od[i, j], Cd[i + d - 1, j]
+            if np.isfinite(o0) and o0 > 0 and np.isfinite(x):
+                return float(x / o0)
+        return C[d * 24 - 1, q]
+    return A
+
+
+def corri_bot(P, mark, pan, alza):
+    _GB.clear()
+    _GB.update({"A": livello_giorno_prima(pan, P), "alza": alza})
+    return simula_bot(P, "minuto", mark)
 
 
 # ------------------------------------------------------------------------------------------------------------- misure dal giorno i0 con il capitale a 1
@@ -276,6 +407,9 @@ def sviluppo() -> int:
     print(f"[pronto] {time.time() - t0:.0f}s scaricati ora {mark.scaricati}", flush=True)
     tab = json.load(open(RIS_PROVA / "tabella.json"))["tabella"]
     run = {}
+    i21 = int(np.flatnonzero(pd.to_datetime(giorni_F * 86400, unit="s").year.to_numpy() == 2021)[-1])      # ultimo giorno del 2021
+    g22 = int(giorni_F[i21 + 1])
+    cambia21 = {}
     for n in NOMI:
         s = d282.simula_m(P[n], "minuto", mark)
         run[n] = s
@@ -283,20 +417,62 @@ def sviluppo() -> int:
         assert (rif["giorno"].to_numpy() == giorni_F).all()
         cf = rif["capitale_fine_giorno"].to_numpy()
         E = s["E"]
+        # (a) il 2022-2024 della versione con il riempimento deve ridare la prova (capitale riportato a 1 alla fine del 2021)
+        e22, c22 = E[i21 + 1:] / E[i21], cf[i21 + 1:] / cf[i21]
         rg = E / np.concatenate([[1.0], E[:-1]]) - 1
-        fermi_m = sorted(int(g) for g in giorni_F[rg == 0])
-        fermi_r = sorted(int(g) for g in giorni_F[rif["rendimento"].to_numpy() == 0])
-        stop_m = sorted((int(e["giorno"]), int(e["ora"]), e["minuto"]) for e in s["eventi"])
-        d = {"finale_mio": float(E[-1]), "finale_prova": float(cf[-1]), "differenza_finale": float(abs(E[-1] / cf[-1] - 1)),
-             "differenza_massima_giornaliera": float(np.abs(E / cf - 1).max()), "giorni_fermi_uguali": fermi_m == fermi_r, "stop_miei": stop_m}
+        rgp = rif["rendimento"].to_numpy()
+        fermi_m = sorted(int(g) for g in giorni_F[i21 + 1:][rg[i21 + 1:] == 0])
+        fermi_r = sorted(int(g) for g in giorni_F[i21 + 1:][rgp[i21 + 1:] == 0])
+        stop_m = sorted((int(e["giorno"]), int(e["ora"]), e["minuto"]) for e in s["eventi"] if e["giorno"] >= g22)
+        d = {"composto_2022_2024_mio": float(e22[-1] - 1), "composto_2022_2024_prova": float(c22[-1] - 1), "differenza_relativa_2022_2024": float(abs(e22[-1] / c22[-1] - 1)),
+             "differenza_massima_giornaliera_2022_2024": float(np.abs(e22 / c22 - 1).max()), "giorni_fermi_2022_2024_uguali": fermi_m == fermi_r,
+             "stop_2022_2024_miei": stop_m,
+             "capitale_fine_2021_mio": float(E[i21]), "capitale_fine_2021_prova": float(cf[i21]), "capitale_finale_2021_2024_mio": float(E[-1]), "capitale_finale_2021_2024_prova": float(cf[-1]),
+             "stop_2021_miei": sorted((int(e["giorno"]), int(e["ora"]), e["minuto"]) for e in s["eventi"] if e["giorno"] < g22)}
         if n in tab:
-            att = sorted((int(a), int(b), c) for a, b, c in tab[n]["stop"])
-            d["stop_attesi"] = att
-            d["stop_uguali"] = stop_m == att
-        ok = d["differenza_finale"] < 1e-3 and d["differenza_massima_giornaliera"] < 1e-3 and d["giorni_fermi_uguali"] and d.get("stop_uguali", True)
-        esito(f"{n}_minuto_contro_serie_della_282", ok, d)
-        print(f"[{n}] {time.time() - t0:.0f}s finale {E[-1]:.4f} (282: {cf[-1]:.4f}) diff {d['differenza_finale']:.1e} stop {len(stop_m)}", flush=True)
-    esito("nessun_file_nuovo_scaricato_dopo_la_precarica", True, {"giorni_letti": len(mark.giorni), "file_chiesti": len(mark.richiesti), "scaricati_in_questa_corsa": mark.scaricati})
+            att = sorted((int(x), int(y), z) for x, y, z in tab[n]["stop"] if int(x) >= g22)
+            d["stop_2022_2024_attesi"] = att
+            d["stop_2022_2024_uguali"] = stop_m == att
+            d["stop_2021_attesi"] = sorted((int(x), int(y), z) for x, y, z in tab[n]["stop"] if int(x) < g22)
+        ok = d["differenza_relativa_2022_2024"] < 1e-3 and d["differenza_massima_giornaliera_2022_2024"] < 1e-3 and d["giorni_fermi_2022_2024_uguali"] and d.get("stop_2022_2024_uguali", True)
+        esito(f"{n}_minuto_con_riempimento_2022_2024_uguale_alla_282", ok, d)
+        cambia21[n] = {"capitale_fine_2021_prova": d["capitale_fine_2021_prova"], "capitale_fine_2021_con_riempimento": d["capitale_fine_2021_mio"],
+                       "variazione_2021_pc": 100 * (d["capitale_fine_2021_mio"] / d["capitale_fine_2021_prova"] - 1),
+                       "composto_2021_prova_pc": 100 * (cf[i21] - 1), "composto_2021_con_riempimento_pc": 100 * (E[i21] - 1)}
+        print(f"[{n}] {time.time() - t0:.0f}s 2022-24 {d['composto_2022_2024_mio'] * 100:+.1f}% (282: {d['composto_2022_2024_prova'] * 100:+.1f}%) diff {d['differenza_relativa_2022_2024']:.1e}; 2021 x{E[i21]:.3f} (282: x{cf[i21]:.3f}) stop {len(s['eventi'])}", flush=True)
+    ris["cambia_il_2021"] = cambia21
+    ris["riempimento"] = {"file_dai_mensili": len(mark.da_mese), "mesi_assenti": len(mark.mese_assente), "assenti_giornalieri_404": mark.assenti, "errori_di_rete": mark.errori_rete}
+    esito("riempimento_eseguito_senza_errori_di_rete", mark.errori_rete == 0, dict(ris["riempimento"]))
+    # (b) la versione «come il bot» (revisione: C +2.334% con il massimo x1,003 e +2.348% con x1,01 sul 2022-2024; R +449/+458%, A +2.387/+2.405%)
+    attesi_bot = {"bot": {"C": 2334, "R": 449, "A": 2387}, "bot_1pc": {"C": 2348, "R": 458, "A": 2405}}
+    pannello = cx["pan"]
+    bot = {}
+    for nome_b, alza in ALZE.items():
+        bot[nome_b] = {}
+        for n in NOMI:
+            sb = corri_bot(P[n], mark, pannello, alza)
+            Eb = sb["E"]
+            c22b = float(Eb[-1] / Eb[i21] - 1)
+            rgb = Eb / np.concatenate([[1.0], Eb[:-1]]) - 1
+            bot[nome_b][n] = {"composto_2022_2024": c22b, "composto_2021": float(Eb[i21] - 1), "capitale_finale_2021_2024": float(Eb[-1]),
+                              "stop": sorted((int(e["giorno"]), str(dt.date(1970, 1, 1) + dt.timedelta(days=int(e["giorno"]))), int(e["ora"]), e["minuto"]) for e in sb["eventi"])}
+            pd.DataFrame({"giorno": giorni_F, "rendimento": rgb, "capitale_fine_giorno": Eb}).to_csv(RIS / f"sviluppo_giorni_{n}_{nome_b}.csv.gz", index=False)
+            r_ = misure(n, sb, P[n], giorni_F, i21 + 1)[0]               # prova del percorso delle misure sulla serie «come il bot»
+            bot[nome_b][n]["discesa_2022_2024"] = r_["discesa_al_minuto_dove_letto"]
+        atteso = attesi_bot[nome_b]
+        for n in ("C", "R", "A"):
+            got = bot[nome_b][n]["composto_2022_2024"] * 100
+            rel = abs(got / atteso[n] - 1)
+            bot[nome_b][n]["atteso_revisione_pc"] = atteso[n]
+            bot[nome_b][n]["differenza_relativa_alla_revisione"] = rel
+        okc = bot[nome_b]["C"]["differenza_relativa_alla_revisione"] <= 0.005
+        esito(f"C_come_il_bot_{nome_b}_vicino_alla_revisione", okc, {"composto_2022_2024_pc": bot[nome_b]["C"]["composto_2022_2024"] * 100, "atteso_pc": atteso["C"],
+                                                                      "differenza_relativa": bot[nome_b]["C"]["differenza_relativa_alla_revisione"], "stop_C": bot[nome_b]["C"]["stop"]})
+        print(f"[{nome_b}] 2022-24 R {bot[nome_b]['R']['composto_2022_2024'] * 100:+.0f}% A {bot[nome_b]['A']['composto_2022_2024'] * 100:+.0f}% B {bot[nome_b]['B']['composto_2022_2024'] * 100:+.0f}% "
+              f"C {bot[nome_b]['C']['composto_2022_2024'] * 100:+.0f}% (revisione C {atteso['C']:+d}%, stop C {len(bot[nome_b]['C']['stop'])}) {time.time() - t0:.0f}s", flush=True)
+    ris["come_il_bot"] = bot
+    esito("nessun_file_nuovo_scaricato_dopo_la_precarica", True, {"giorni_letti": len(mark.giorni), "file_chiesti": len(mark.richiesti), "scaricati_in_questa_corsa": mark.scaricati,
+                                                                   "limite_giorni": d282.MAX_GIORNI, "limite_file": d282.MAX_FILE})
     # a secco: tutto il calcolo del chiuso con inizio al 1 gennaio 2024 sulle serie dello sviluppo
     i0 = int(np.flatnonzero(giorni_F == (dt.date(2024, 1, 1) - dt.date(1970, 1, 1)).days)[0])
     secco = {}
@@ -370,6 +546,19 @@ def chiuso() -> int:
                                                                                           "peso_massimo_lunedi", "peso_massimo_settimana", "dal_2021_capitale_finale_per_1")},
                            "aperto una volta", note="periodo chiuso aperto una volta per la prova 282; nessuna decisione", seme=SEME, commit=cm)
             print(f"[{n}] {time.time() - t0:.0f}s composto {m['composto'] * 100:+.1f}% anni { {a: round(x * 100, 1) for a, x in m['per_anno'].items()} } stop {len(m['stop_nel_periodo'])}", flush=True)
+            for nome_b, alza in ALZE.items():          # accanto, solo da mostrare: lo stop come il bot
+                parm_b = {**parm, "stop_controllo": f"minuto, come il bot (funding nel valore, livello dal giorno prima, massimo x{alza})"}
+                sb = corri_bot(P[n], mark, cx["pan"], alza)
+                mb, rgb, E2b = misure(n, sb, P[n], giorni_F, i0)
+                mb["stop_orario_nel_periodo"] = None
+                mb["capitale_finale_da_1000"] = 1000 * mb["dal_2021_capitale_finale_per_1"]
+                mb["capitale_finale_da_10000"] = 10000 * mb["dal_2021_capitale_finale_per_1"]
+                out.setdefault("serie_" + nome_b, {})[n] = mb
+                pd.DataFrame({"giorno": giorni_F[i0:], "rendimento": rgb, "capitale_fine_giorno": E2b}).to_csv(RIS / FILE_CHIUSO[n].replace("_chiuso", f"_{nome_b}_chiuso"), index=False)
+                prove.registra(ID, f"{n}_{nome_b}_chiuso", parm_b, SCALA, nd, {k: mb[k] for k in ("composto", "per_anno", "sharpe_365", "discesa_al_minuto_dove_letto", "stop_nel_periodo",
+                                                                                                   "peso_massimo_lunedi", "peso_massimo_settimana", "dal_2021_capitale_finale_per_1")},
+                               "aperto una volta", note="periodo chiuso aperto una volta per la prova 282; versione stop come il bot, solo da mostrare; nessuna decisione", seme=SEME, commit=cm)
+                print(f"[{n} {nome_b}] composto {mb['composto'] * 100:+.1f}% anni { {a: round(x * 100, 1) for a, x in mb['per_anno'].items()} } stop {len(mb['stop_nel_periodo'])}", flush=True)
         except Fermati as e:
             prove.registra(ID, f"{n}_minuto_chiuso", parm, SCALA, 0, {"errore": str(e)}, "ERRORE", seme=SEME, commit=cm)
             print(f"FERMATO ({n}): {e}")
@@ -378,7 +567,7 @@ def chiuso() -> int:
             prove.registra(ID, f"{n}_minuto_chiuso", parm, SCALA, 0, {"errore": repr(e)}, "ERRORE", seme=SEME, commit=cm)
             raise
     out["minuti_letti"] = {"giorni_distinti": len(mark.giorni), "file_chiesti": len(mark.richiesti), "scaricati": mark.scaricati, "assenti_404": mark.assenti,
-                           "errori_di_rete": mark.errori_rete, "spazio_libero_gb": shutil.disk_usage(d282.MARK).free / 1024 ** 3}
+                           "file_dai_mensili": len(mark.da_mese), "mesi_assenti": len(mark.mese_assente), "errori_di_rete": mark.errori_rete, "spazio_libero_gb": shutil.disk_usage(d282.MARK).free / 1024 ** 3}
     (RIS / "risultati_chiuso.json").write_text(json.dumps(out, indent=1, default=d257.conv))
     md = ["# Prova 282, periodo chiuso (aperto una volta per richiesta del proprietario)", "",
           f"Dal 30 dicembre 2024 al {ultimo_data}: {nd} giorni, capitale riportato a 1 al 30 dicembre 2024. Programma `research/programma7/duecentottantaduesima_chiuso.py`, commit {cm}. "
@@ -394,7 +583,14 @@ def chiuso() -> int:
     for n in NOMI:
         m = out["serie"][n]
         md.append(f"| {et[n]} | {m['capitale_finale_da_1000']:,.0f} | {m['capitale_finale_da_10000']:,.0f} | {m['dal_2021_discesa_giornaliera'] * 100:.1f}% |")
-    md += ["", f"Giorni a rischio letti al minuto: {len(mark.giorni)} (limite {d282.MAX_GIORNI}); file {len(mark.richiesti)} (limite {d282.MAX_FILE}); scaricati {mark.scaricati}. "
+    for nome_b, tit in (("bot", "massimo del conto per eccesso x1,003"), ("bot_1pc", "massimo del conto per eccesso x1,01")):
+        md += ["", f"## Accanto, solo da mostrare: lo stop come il bot ({tit}; funding nel valore, monete senza candele orarie dalla chiusura del giorno prima)", "",
+               "| serie | composto 2025-2026 | 2025 | 2026 | Sharpe | discesa più grande (al minuto) | stop nel periodo | da 1.000 USDT dal 2021 | da 10.000 USDT dal 2021 |", "|---|---|---|---|---|---|---|---|---|"]
+        for n in NOMI:
+            m = out["serie_" + nome_b][n]
+            md.append(f"| {et[n]} | {m['composto'] * 100:+.1f}% | {m['per_anno'].get(2025, float('nan')) * 100:+.1f}% | {m['per_anno'].get(2026, float('nan')) * 100:+.1f}% | {m['sharpe_365']:.2f} | "
+                      f"{m['discesa_al_minuto_dove_letto'] * 100:.1f}% | {len(m['stop_nel_periodo'])} ({', '.join(x[1] for x in m['stop_nel_periodo']) or '-'}) | {m['capitale_finale_da_1000']:,.0f} | {m['capitale_finale_da_10000']:,.0f} |")
+    md += ["", f"Giorni a rischio letti al minuto: {len(mark.giorni)} (limite {d282.MAX_GIORNI}); file {len(mark.richiesti)} (limite {d282.MAX_FILE}); scaricati {mark.scaricati}; inoltre giorni presi dai file mensili {len(mark.da_mese)}. "
            "Le serie dei giorni sono in `risultati_duecentottantaduesima_chiuso/giorni_*_chiuso.csv.gz` (colonne giorno, rendimento, capitale_fine_giorno); i numeri interi in `risultati_chiuso.json`."]
     (QUI / "RISULTATI_DUECENTOTTANTADUESIMA_CHIUSO.md").write_text("\n".join(md) + "\n")
     print(f"FINITA {time.time() - t0:.0f}s giorni {len(mark.giorni)} file {len(mark.richiesti)} scaricati {mark.scaricati}")
