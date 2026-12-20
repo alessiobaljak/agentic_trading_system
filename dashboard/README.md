@@ -125,3 +125,6 @@ server-side. The hard caps here do not replace server-side enforcement.
 This dashboard matches the contract documented in the repo. See the project root `README.md`
 (section 4 — risk, and the Dashboard section) and `docs/firebase_schema.md` if present. Shared
 types live in `app/lib/types.ts`.
+
+* Dal 20 dicembre 2026 le schede del paper comprendono anche G1 con la tendenza (`/paper_g1t`), G1 con la tendenza a metà (`/paper_g1tm`) e F5 con la
+  tendenza (`/paper_f5t`), scritte da `bot/portafoglio/f5.py`.
