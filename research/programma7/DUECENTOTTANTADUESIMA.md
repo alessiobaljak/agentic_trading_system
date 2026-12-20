@@ -88,3 +88,13 @@ dicembre 2026 con il capitale riportato a 1; stessi limiti dei file del mark (45
 e 2026 separati, composto, Sharpe, discesa al minuto, stop, peso massimo di una moneta. Nessuna decisione: i numeri al proprietario. Il programma
 `duecentottantaduesima_chiuso.py` si controlla prima sullo sviluppo (deve ridare le quattro serie della prova) e legge il periodo chiuso solo dopo che
 l'apertura è scritta (`vault._deve_essere_aperto(282)`).
+
+## Dopo la revisione, prima di aprire il periodo chiuso (20 dicembre 2026)
+Revisione PASS tecnico per C e B (`audits/reports/2026-12-20-PROVA282.md`), con due problemi Medi sullo stop un po' più largo di quello del bot. Prima
+dell'apertura si decide così:
+1. **I file giornalieri del mark che mancano** su data.binance.vision si prendono dai file mensili dello stesso archivio (la revisione: identici dove ci
+   sono tutti e due, 153 confronti). È un completamento dei dati, non una regola nuova; vale sul chiuso e, accanto, sullo sviluppo.
+2. **Accanto**, solo da mostrare, la versione con **lo stop come il bot**: il massimo del conto stimato per eccesso anche nei giorni non letti al minuto, le
+   monete senza candele a 1 ora che partono dalla chiusura del giorno prima, il funding nel valore. Sullo sviluppo deve ridare i numeri della revisione per C
+   (+2.334/+2.348% sul 2022-2024).
+La versione della prova (codice com'è, con il punto 1) resta quella principale; le due si scrivono una accanto all'altra.
