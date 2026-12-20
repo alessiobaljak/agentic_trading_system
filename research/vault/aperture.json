@@ -42,5 +42,9 @@
  "278": {
   "aperto": "2026-12-19 19:25 UTC",
   "motivo": "decisione del proprietario del 19 dicembre 2026 («Apri G11 e F5»): G11 T1_s e F5 T1_s (non scelta del 2021); programma 37d82f4 controllato sullo sviluppo"
+ },
+ "283": {
+  "aperto": "2026-12-20 07:18 UTC",
+  "motivo": "richiesta del proprietario del 20 dicembre 2026 («fai due simulazioni con 1000 e con 10000» sulle tabelle del 2025-2026); programma bb8bfac controllato sullo sviluppo"
  }
 }
