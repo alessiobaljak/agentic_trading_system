@@ -1,0 +1,14 @@
+[pronto] 2s
+[pesi] 5s
+cancello zero {'R_prime100_senza_tetto_contro_278': 0.0, 'T_prime100_senza_tetto_contro_278': 0.0}
+[P100_F5T_tetto] 52s finale 85.009 stop 2 composto finestra +84.009 attive 208
+[A_F5] 54s finale 1.142 stop 4 composto finestra +0.142 attive 142
+[A_F5T] 55s finale 0.909 stop 6 composto finestra -0.091 attive 142
+[B_F5] 57s finale 1.061 stop 3 composto finestra +0.061 attive 142
+[B_F5T] 59s finale 0.799 stop 4 composto finestra -0.201 attive 142
+[C_F5] 63s finale 19.166 stop 2 composto finestra +18.166 attive 208
+[C_F5T] 67s finale 21.872 stop 4 composto finestra +20.872 attive 208
+[A_F5T_stress] 68s finale 0.890 stop 6 composto finestra -0.110 attive 142
+[B_F5T_stress] 70s finale 0.783 stop 4 composto finestra -0.217 attive 142
+[esame] 297s
+FINITA 297s

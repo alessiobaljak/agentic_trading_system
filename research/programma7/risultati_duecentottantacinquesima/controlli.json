@@ -1,0 +1,16 @@
+{
+ "R_prime100_senza_tetto_contro_278": {
+  "finale_mio": 29.21312334818011,
+  "finale_278": 29.21312334818011,
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 4.440892098500626e-16,
+  "regge": true
+ },
+ "T_prime100_senza_tetto_contro_278": {
+  "finale_mio": 91.56013283272684,
+  "finale_278": 91.56013283272684,
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 5.551115123125783e-16,
+  "regge": true
+ }
+}
