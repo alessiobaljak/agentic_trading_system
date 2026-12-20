@@ -24,7 +24,10 @@ USCITA = RADICE.parent / "dashboard" / "app" / "components" / "stock" / "strateg
 
 ANNI_TABELLA = [str(a) for a in range(2016, 2025)]
 CAPITALE = 10_000.0
-ULTIMA_PROVA = 106
+ULTIMA_PROVA = 116
+# Prove con il periodo chiuso calcolato ma bocciato dal revisore: i numeri non si mostrano (109: conto senza margine, poteva andare sotto
+# zero; stock/revisioni/2026-12-19-prova-109.md).
+NON_CREDIBILI = {109}
 
 # Dove sono i soldi oggi. Costanti scritte a mano, con la fonte: cambiano solo con una decisione del proprietario. Il 18 dicembre 2026 il
 # proprietario: «fai in modo che ognuno usi 10k al massimo e se serve 13, 88 e 96 rimettili nella demo» (la 13 resta solo nel paper).
@@ -39,7 +42,7 @@ DOVE_SONO_I_SOLDI = [
      "fonte": "stock/demo2/README.md e stock/STATO.md (17 dicembre 2026); cinque parti da 10.000 $ dal 18 dicembre 2026"},
     {"posto": "Paper a tavolino", "tipo": "paper",
      "cosa": "Solo calcoli, nessun soldo: si seguono giorno per giorno.",
-     "prove": [13, 35, 60, 61, 20, 50, 56, 88, 96], "capitale": None, "parti": None,
+     "prove": [13, 35, 60, 61, 20, 50, 56, 88, 96, 116], "capitale": None, "parti": None,
      "fonte": "stock/paper/README.md"},
 ]
 
@@ -57,6 +60,9 @@ PROMOSSE_SEMPLICI = {
          "Tiene i titoli di Stato a 7-10 anni (IEF) negli ultimi 3 giorni di borsa del mese; contanti il resto."),
     96: ("Fuori quando la borsa è agitata",
          "Tiene lo SPY, ma passa ai contanti quando la volatilità dello SPY supera la sua soglia."),
+    116: ("Gli acquisti nascosti e le opzioni (DIX e GEX)",
+          "Tiene lo SPY fra il 50% e il 125%: meno quando i grandi operatori di opzioni amplificano le mosse, di più quando gli acquisti "
+          "nascosti sono alti."),
 }
 # «Da sapere»: il primo avviso di ogni voce in «Da guardare prima di fidarsi» (ELENCO_PROVE.md), riscritto senza sigle. Per la 13 il primo
 # punto è una correzione del revisore, non un avviso: si prende quello sugli anni negativi.
@@ -67,6 +73,7 @@ DA_SAPERE = {
     56: "Batte la borsa di un soffio nel 2016-2024 (0,74 contro 0,73); nel 2022 −17%.",
     88: "Rende poco (+4,4% l'anno) e nel 2025-2026 è stata in posizione solo 69 giorni: risultato fragile.",
     96: "Nel 2022 −19,3%; fa quasi come la regola sul VIX e la 56: aggiunge poco.",
+    116: "Batte la borsa di poco nel 2016-2024 (0,79 contro 0,75) e solo grazie al 2016-2019; nel 2022 −27,8% contro −18,2% della borsa.",
 }
 
 
@@ -195,6 +202,9 @@ def leggi_chiusi() -> tuple[dict[int, dict], dict]:
                     "fine": (r.get("fine") or "").strip() or None,
                     "file": str(f.relative_to(RADICE.parent)),
                 }
+                if n in NON_CREDIBILI:               # numeri del periodo chiuso bocciati dal revisore: non si mostrano
+                    for k in ("sharpe", "annuo", "discesa", "giorni_guadagno", "anno_2025", "anno_2026"):
+                        chiusi[n][k] = None
                 if not spy:
                     spy = {
                         "sharpe": f_("spy_sharpe_oltre_contanti") if r.get("spy_sharpe_oltre_contanti") else f_("spy_sharpe"),

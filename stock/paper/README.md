@@ -1,4 +1,4 @@
-# Paper a tavolino delle prove 60, 61, 35, 20, 50, 56, 13, 88 e 96
+# Paper a tavolino delle prove 60, 61, 35, 20, 50, 56, 13, 88, 96 e 116
 
 Decisione del proprietario del 15 dicembre 2026: «60 e 61 paper». Qui si seguono in avanti, giorno per giorno, le due prove **solo con calcoli
 e file**: nessun ordine, nessun conto, niente di `stock/servizio/`. Decisione del 17 dicembre 2026: «la 35 mi raccomando in paper»: si aggiunge
@@ -6,10 +6,11 @@ la prova 35 nella versione fissata in `stock/ricerca/CHIUSO_TUTTE.md`, «A IBS |
 promozione di `stock/STATO.md` (sezione «Promosse al paper» di `stock/ELENCO_PROVE.md`), entrano la **20** e la **50**, con lo SPY tenuto accanto;
 poi, con la stessa regola, la **56** (versione V4 «DZ4 sopra 1 fuori»), dal 18/12/2026, e la **13** (la notte fra azioni, variante 1), dal
 18/12/2026, con tre serie di costo. Ancora con la stessa regola (17 dicembre), dal 18/12/2026: la **88** (variante 3, l'IEF negli ultimi 3
-giorni di borsa del mese) e la **96** (variante 4, SPY fuori quando la volatilità supera la soglia, senza modello).
+giorni di borsa del mese) e la **96** (variante 4, SPY fuori quando la volatilità supera la soglia, senza modello). Promossa il 20 dicembre
+2026: la **116** (versione V5 «quota dosata», il DIX e la GEX di SqueezeMetrics), dal 21/12/2026.
 
 ## Cosa segue
-Sedici linee, ognuna parte da 100:
+Diciassette linee, ognuna parte da 100:
 
 | Linea | Cosa | Base del rendimento |
 |---|---|---|
@@ -29,6 +30,7 @@ Sedici linee, ognuna parte da 100:
 | 13-notte+2pb | la stessa, con 2 punti base in più per lato | chiusura-apertura |
 | 88-IEF-fine-mese | prova 88, variante 3: IEF comprato alla chiusura di T−3 (3 giorni di borsa prima dell'ultimo del mese) e venduto alla chiusura di T0 (l'ultimo giorno di borsa del mese); contanti (DTB3) il resto del tempo | chiusura-chiusura, sul conto |
 | 96-volatilità | prova 96, variante 4: l'ultimo giorno di borsa del mese, dopo la chiusura, SPY al 100% se la volatilità a 21 giorni dello SPY è sotto l'80° percentile dei 1.000 giorni prima, contanti (DTB3) se è sopra (il cambio solo se due giorni di fila dicono lo stesso); ordine all'apertura del giorno dopo | notte con il peso vecchio, giorno con il nuovo, sul conto |
+| 116-DIX-GEX | prova 116, versione V5 «quota dosata»: SPY al 125% se la GEX non è sotto il suo 20° percentile e il DIX è sopra la sua mediana, al 50% se la GEX è sotto il 20° percentile, al 100% negli altri giorni (soglie dai 504 giorni di borsa prima); il dato del giorno t decide la quota dall'apertura di t+2; contanti (DTB3) sulla parte fuori, prestito 3% l'anno sulla parte oltre il 100% | notte con la quota vecchia, giorno con la nuova, sul conto |
 
 ## Da quando e con quali regole
 * Le quote di partenza si decidono alla **chiusura del 15/12/2026** e gli ordini vanno all'**apertura del 16/12/2026**, il primo giorno di
@@ -181,18 +183,57 @@ Sedici linee, ognuna parte da 100:
   entro 1e-10 (scarto massimo trovato 1e-16), le posizioni della 96 a `posizioni.csv`, i contanti a `contanti_giornalieri`. Poi, su dati finti:
   nessuna riga prima del 18/12, entrate a T−3 e uscite a T0, cambi della 96 solo all'apertura dopo una decisione, attesa del DTB3, idempotenza.
 
+## La prova 116 (dal 21/12/2026)
+* Versione fissata in `stock/ricerca/prova_116/chiuso_2025_2026.py` (V5); regole in `stock/ricerca/prova_116/REGOLE.md` (variante 5), revisione
+  `stock/revisioni/2026-12-20-prova-116.md`. Funzioni **importate senza modifiche** da `prova_116/prova.py`: `segnali` (D50, G20 con le soglie dai
+  504 valori **prima** del giorno t), `bersagli` (V5: 125% se non G20 e D50, 50% se G20, 100% altrimenti), `sul_calendario` (il segnale della riga
+  t del file vale dall'apertura della riga t+2, `LAG` = 2), `simula` (il conto: ogni apertura si riporta alla quota, scarto 0,02% per lato, tassa
+  SEC sulle vendite, contanti sulla parte fuori, prestito sulla parte oltre il 100%, margine e chiusura forzata). In `aggiorna.py` solo
+  `quote_116` (le quote dei giorni del calendario) e `linea_116` (il conto dalla partenza), che chiamano quelle funzioni.
+* **Partenza lunedì 21/12/2026, valore 100**: il conto parte dai contanti e compra all'apertura del 21/12 con la quota decisa dal **DIX del
+  17/12/2026** (t+2: 18/12 è t+1). La riga di partenza (valore 100, prima dell'apertura) e la prima riga di rendimento hanno la stessa data, il
+  21/12; nessuna riga prima (`_guardia_116`: una partenza prima del 21/12/2026 solo sui dati di sviluppo; `controlla_righe`). Il paper scrive
+  solo giorni chiusi: il 20/12 (domenica) lo stato dice «in attesa della prima chiusura» con la quota del 21/12 già decisa.
+* **Costo del prestito**: resta quello della prova, stesso codice: **3% l'anno** (`P116.PRESTITO`, su 252 giorni di borsa) sulla parte oltre il
+  100% quando la quota è 125%. **Alpaca chiede il 6,75% l'anno** (conti normali, su 360 giorni e anche sul fine settimana): la revisione lo segna
+  come Medio 1 (con il tasso di Alpaca lo Sharpe della V5 scende da 0,791 a 0,763 nel 2016-2024 e a 0,768 nel 2025-2026, sempre sopra lo SPY).
+  Il paper quindi sovrastima un poco i giorni al 125%: circa (6,75% − 3%) × 0,25 / 252 ≈ 0,004% per giorno di borsa (0,94 punti l'anno se
+  fosse sempre al 125%; un po' di più con il conto di Alpaca su 360 giorni di calendario).
+* **Dati**: il file DIX di SqueezeMetrics (`https://squeezemetrics.com/monitor/static/DIX.csv`, gratuito; la riga del giorno t esce verso le 17:59
+  di New York dello stesso giorno), tutto dal 2011, in memoria; se ha valori vuoti, date doppie o fuori ordine la 116 si ferma quel giro. Lo SPY
+  è quello della prova: **barre giornaliere aggiustate di Alpaca** (`data.alpaca.markets`, `adjustment=all`, feed sip, le chiavi le aggiunge il
+  proxy), non Yahoo, perché `REGOLE.md` («Prezzi: barre giornaliere di Alpaca aggiustate per i dividendi») non ne ammette altre; dal
+  1/12/2026, in memoria. La barra del giorno si conta solo dalle 16:31 di New York (Alpaca gratuito non dà gli ultimi 15 minuti). Fonti nella
+  tabella `FONTI` (`SPY_116` «Alpaca SPY», `DIX` «SqueezeMetrics DIX»): una giù ferma solo la 116.
+* **Il DTB3 solo quando serve** (lettura mia, dichiarata): con la quota al 50% metà del conto è in contanti e rende il DTB3 del giorno prima (stessa
+  formula di `contanti_giornalieri`, `contanti_88_96`); con la quota al 100% o al 125% i contanti sono zero e il tasso non entra nel conto (uguale
+  al bit). Per questo il DTB3 non è nella tabella `FONTI` della 116: senza FRED (403 dal 19/12/2026) la 116 scrive i giorni al 100% e al 125% e si
+  ferma al primo giorno al 50%, che aspetta FRED (lo stato lo dice); quando FRED torna il file continua uguale a un calcolo fatto tutto insieme.
+* **Il calendario delle righe**: la prova conta t+2 sulle righe del file DIX. Dopo l'ultima riga del file i giorni di borsa del calendario
+  pubblicato (`FESTIVI`) contano come righe ancora vuote, così un giorno chiuso la cui riga non è ancora uscita non sposta il conto; un giorno
+  la cui riga che decide non c'è ancora aspetta il giro dopo (succede solo se SqueezeMetrics è in ritardo di due giorni). Fino all'ultima riga
+  vale il file, come nella prova. Rischio dichiarato (REGOLE.md): SqueezeMetrics può rivedere i valori vecchi; una riga già scritta non cambia.
+* Confronto nello stato: lo SPY del paper dalla chiusura del 18/12 (come la 88 e la 96).
+* Controlli (`test_paper_116.py`): **parità** sui dati di sviluppo della prova (DIX salvato, SPY di Alpaca e DTB3 fino al 31/12/2024), partendo
+  dal 4/1/2016 come la prova: le 2.264 righe nette uguali a `prova_116/risultati/rendimenti_giornalieri.csv` (colonna `V5`) entro 1e-12 e le quote
+  a `posizioni.csv`; **coerenza col periodo chiuso**: con `quote_116` e il DIX scaricato dalla prova il 20/12/2026, le quote dei 488 giorni dal
+  2/1/2025 all'11/12/2026 sono quelle della colonna `quota` di `prova_116/risultati/chiuso_2025_2026_serie_completa.csv` (tutte uguali, solo
+  segnali, nessun rendimento; il periodo chiuso della 116 è aperto); poi, su dati finti: nessuna riga prima del 21/12, quota del giorno = riga del
+  DIX di due giorni di borsa prima, attesa del DIX e del DTB3, idempotenza, controllo del file DIX.
+
 ## Il periodo chiuso (`stock/VAULT.md`)
 Dal 1° gennaio 2025 i dati sono chiusi per il giudizio delle prove. Il paper legge i prezzi dal giugno 2025 **solo** per riempire le finestre
 dei segnali (fino a 252 + 63 giorni) e calcolare le quote dalla decisione del 15/12/2026 in avanti. È **vietato** calcolare, stampare o salvare
-un rendimento di strategia per una data prima del 16/12/2026 (prima del **18/12/2026** per la 35, il QQQ, la 20, la 50, la 56, la 13, la 88 e la 96):
+un rendimento di strategia per una data prima del 16/12/2026 (prima del **18/12/2026** per la 35, il QQQ, la 20, la 50, la 56, la 13, la 88 e la 96;
+prima del **21/12/2026** per la 116):
 * `_guardia` in `aggiorna.py`: il motore rifiuta una partenza prima del 16/12/2026 se i dati passano il 31/12/2024 (le partenze vecchie sono
   ammesse solo sui dati di sviluppo, per il test di parità);
 * `_guardia_35`: lo stesso per la 35 (decisione prima del 17/12/2026 solo sui dati di sviluppo); `_guardia_nuove`: lo stesso per la 20 e la 50;
   `_guardia_56`: lo stesso per la 56 (partenza prima del 18/12/2026 solo sui dati di sviluppo); `_guardia_13`: lo stesso per la 13;
-  `_guardia_88_96`: lo stesso per la 88 e la 96;
-* `controlla_righe`: prima di scrivere, errore se una riga ha una data prima del 16/12/2026 (18/12/2026 per le linee 35-IBS-QQQ, QQQ, 20-vigilia, 50-VIX9D, 56-incertezza, le tre 13-notte, 88-IEF-fine-mese e 96-volatilità);
+  `_guardia_88_96`: lo stesso per la 88 e la 96; `_guardia_116`: lo stesso per la 116 (partenza prima del 21/12/2026 solo sui dati di sviluppo);
+* `controlla_righe`: prima di scrivere, errore se una riga ha una data prima del 16/12/2026 (18/12/2026 per le linee 35-IBS-QQQ, QQQ, 20-vigilia, 50-VIX9D, 56-incertezza, le tre 13-notte, 88-IEF-fine-mese e 96-volatilità; 21/12/2026 per la 116-DIX-GEX);
 * i prezzi scaricati non si salvano su disco (per la 13 si salva solo l'elenco dei simboli dell'universo, `universo_13.csv`);
-* `test_paper_avanti.py`, `test_paper_35.py`, `test_paper_20_50.py`, `test_paper_56.py`, `test_paper_13.py` e `test_paper_88_96.py` lo controllano.
+* `test_paper_avanti.py`, `test_paper_35.py`, `test_paper_20_50.py`, `test_paper_56.py`, `test_paper_13.py`, `test_paper_88_96.py` e `test_paper_116.py` lo controllano.
 
 ## Come si lancia
 ```
