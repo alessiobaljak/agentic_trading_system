@@ -73,3 +73,23 @@ proprietario, con lo stesso codice.
 ## Da chiudere in modalità verifica (strategy-researcher, prima del calcolo)
 Come si prende il rango 101-150 senza guardare avanti (universo del mese prima); monete senza candele orarie nella settimana (come nella 282); minimi degli
 ordini di Binance sulle monete piccole (prova 283); se il lato ha meno di 5 monete nell'universo A in certe settimane (si scrive quante).
+
+## Chiuso prima del calcolo (sessione principale, 20 dicembre 2026, 20:30 UTC; verifica in `verifica_duecentottantacinquesima.md`)
+Le nove scelte proposte dalla verifica sono accettate tutte, prima di vedere qualunque rendimento (la verifica ha contato solo monete e ha fatto girare il
+cancello zero, che passa: capitale finale uguale a quello della 278 per F5 e F5T con le prime 100).
+1. **Gli universi A e B partono l'11 aprile 2022** (prima non ci sono 20 monete con 200 giorni di storia e 2 milioni di volume): A e B, e i loro riferimenti
+   F5 senza filtro, si misurano dall'11 aprile 2022 al 29 dicembre 2024 (142 settimane); il criterio «ogni anno positivo» vale per il 2022 (da aprile), il
+   2023 e il 2024. La C (1-150) resta sul periodo pieno 2021-2024.
+2. Il rango è quello di ogni lunedì sui 30 giorni prima (`terza.universo_lunedi`, `pannello_settimane(da=100, a=150|200)` e `da=0, a=150` per C), come nelle
+   prove 51, 278 e 282, non l'universo mensile di `seconda.universo`.
+3. Motore: pesi «s», poi il tetto del 30% per moneta, poi `duecentottantaduesima.periodi`, poi `simula_m` con lo stop orario; anche i riferimenti F5 senza
+   filtro prendono il tetto; il cancello zero resta senza tetto.
+4. Le monete senza candele orarie in una settimana si riempiono con il pannello come nella 282; si scrive la quota dei giorni-moneta riempiti.
+5. I minimi degli ordini non si applicano: si scrivono il peso minimo per moneta a 1.000 USDT e quante monete restano sotto 5 USDT; se una variante passa,
+   i minimi si provano come nella 283.
+6. Un lato con meno di 5 monete non si filtra (regola della 275); si scrive quante settimane, e quante hanno meno di 20 monete (portafoglio fermo).
+7. La prova di stress: costo = 0,05% + 3 volte lo scarto della moneta, solo per A e B.
+8. La quota nelle 5 settimane migliori si conta come nella 282 (logaritmo della differenza contro F5 senza filtro dello stesso universo, 2022-2024);
+   accanto la quota della serie da sola.
+9. I confronti: F5T delle prime 100 della 278 (senza tetto) e la stessa con il tetto; le miscele 80/20, 70/30 e 50/50 ribilanciate ogni lunedì senza
+   costo in più; F5T + 20% Bitcoin come nella 224; l'esame con `nuove` e `candidate` = le 3 serie F5T.
