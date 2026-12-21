@@ -1,0 +1,37 @@
+{
+ "contro_278_F5_T1_s": {
+  "finale_mio": 91.56013283272684,
+  "finale_278": 91.56013283272684,
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 2.220446049250313e-16,
+  "uguale_alla_simula_257": true,
+  "stop_miei": [
+   [
+    18671,
+    3
+   ],
+   [
+    18872,
+    21
+   ]
+  ],
+  "regge": true
+ },
+ "contro_282_C_ora": {
+  "finale_mio": 85.00913138212023,
+  "finale_282": 85.00913138212023,
+  "differenza_finale": 0.0,
+  "uguale_alla_simula_257": true,
+  "stop_miei": [
+   [
+    18671,
+    3
+   ],
+   [
+    18872,
+    21
+   ]
+  ],
+  "regge": true
+ }
+}

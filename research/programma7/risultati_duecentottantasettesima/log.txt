@@ -1,0 +1,9 @@
+[pronto] 2s
+[periodi] 48s
+cancello zero {"contro_278_F5_T1_s": [true, 0.0], "contro_282_C_ora": [true, 0.0]}
+[periodi scarto triplo] 51s
+[287_rif] 51s finale 85.009 stop 2 ribilanci 0
+[287_A_giovedi] 51s finale 79.477 stop 1 ribilanci 207
+[287_B_ogni_giorno] 51s finale 75.352 stop 1 ribilanci 1242
+[287_C_soglia] 52s finale 74.009 stop 2 ribilanci 1239
+FINITA 244s
