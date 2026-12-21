@@ -1,0 +1,76 @@
+{
+ "quadratura": {
+  "20": {
+   "sharpe_salvata": 0.9077860443941014,
+   "elenco": 0.91,
+   "scarto": -0.0022139556058986543,
+   "scarto_rifatta_annuo": -5.762433053324578e-05,
+   "max_giorno_rifatta": 0.0037509327506946508,
+   "mancanti_SSO": 0,
+   "mancanti_SPXL": 0,
+   "giorni": 2264,
+   "operazioni": 71
+  },
+  "50": {
+   "sharpe_salvata": 0.7417814718749678,
+   "elenco": 0.74,
+   "scarto": 0.0017814718749677994,
+   "scarto_rifatta_annuo": -0.002110441601089974,
+   "max_giorno_rifatta": 0.0002206000000000547,
+   "mancanti_SSO": 0,
+   "mancanti_SPXL": 0,
+   "giorni": 2264,
+   "operazioni": 154
+  },
+  "56": {
+   "sharpe_salvata": 0.7370573436990515,
+   "elenco": 0.74,
+   "scarto": -0.0029426563009484763,
+   "scarto_rifatta_annuo": -0.0013844325752128128,
+   "max_giorno_rifatta": 0.0002206000000000547,
+   "mancanti_SSO": 0,
+   "mancanti_SPXL": 0,
+   "giorni": 2260,
+   "operazioni": 49
+  },
+  "96": {
+   "sharpe_salvata": 0.9101114007932776,
+   "elenco": 0.91,
+   "scarto": 0.00011140079327753849,
+   "scarto_rifatta_annuo": 0.000830312387916976,
+   "max_giorno_rifatta": 0.0004000000000000739,
+   "mancanti_SSO": 0,
+   "mancanti_SPXL": 0,
+   "giorni": 2264,
+   "operazioni": 9
+  },
+  "116": {
+   "sharpe_salvata": 0.7906891920808959,
+   "elenco": 0.79,
+   "scarto": 0.0006891920808959062,
+   "scarto_rifatta_annuo": -8.43769498715119e-15,
+   "max_giorno_rifatta": 9.974659986866641e-17,
+   "mancanti_SSO": 0,
+   "mancanti_SPXL": 0,
+   "giorni": 2264,
+   "operazioni": 1
+  },
+  "34": {
+   "sharpe_salvata": 1.0788371577830684,
+   "elenco": 1.08,
+   "scarto": -0.0011628422169316366,
+   "scarto_rifatta_annuo": -0.00236280511580067,
+   "max_giorno_rifatta": 0.0002206000000000716,
+   "mancanti_SSO": 0,
+   "mancanti_SPXL": 0,
+   "giorni": 2264,
+   "operazioni": 84
+  }
+ },
+ "M": [
+  42,
+  372
+ ],
+ "massimo_nullo_mediana": -0.0042288821987409575,
+ "estrazioni_senza_candidata_nulla": 0
+}
