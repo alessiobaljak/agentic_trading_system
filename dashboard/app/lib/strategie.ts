@@ -49,7 +49,8 @@ export interface DefStrategia {
   colore: string;
   /** solo i demo: il paper di cui il demo esegue la decisione (i pesi «voluti» della pagina Dettagli) */
   segue?: string;
-  /** vero se il primo giorno registrato parte dal capitale di partenza (solo il demo, fase in corso: `parti_da_zero`) */
+  /** vero se il primo giorno registrato parte dal capitale di partenza (il demo, fase in corso: `parti_da_zero`; i paper nati dal 20
+   *  dicembre 2026 con la tendenza, partiti da 10.000 il primo giorno: senza, il loro primo giorno non si vedeva) */
   primoGiornoDallaBase: boolean;
   unita: '$' | 'USDT';
 }
@@ -78,12 +79,12 @@ export const STRATEGIE: DefStrategia[] = [
   },
   {
     ramo: 'paper_g1t', pagina: 'g1tendenza', breve: 'G1 tendenza', nome: 'G1 con la tendenza', tipo: 'paper', base: 'capitale', colore: 'var(--serie-8)',
-    primoGiornoDallaBase: false, unita: '$',
+    primoGiornoDallaBase: true, unita: '$',
     descrizione: 'Come G1, ma compra una moneta solo se sta sopra la sua media dei 20 giorni e la vende solo se sta sotto (dal 20 dicembre 2026).',
   },
   {
     ramo: 'paper_g1tm', pagina: 'g1tendenzameta', breve: 'G1 tendenza ½', nome: 'G1 con la tendenza a metà', tipo: 'paper', base: 'capitale',
-    colore: 'var(--serie-9)', primoGiornoDallaBase: false, unita: '$',
+    colore: 'var(--serie-9)', primoGiornoDallaBase: true, unita: '$',
     descrizione: 'Come G1, ma le monete contro la loro media dei 20 giorni tengono metà del peso (dal 20 dicembre 2026).',
   },
   {
@@ -103,17 +104,17 @@ export const STRATEGIE: DefStrategia[] = [
   },
   {
     ramo: 'paper_f5t', pagina: 'f5tendenza', breve: 'F5 tendenza', nome: 'F5 con la tendenza', tipo: 'paper', base: 'capitale', colore: 'var(--serie-10)',
-    primoGiornoDallaBase: false, unita: '$',
+    primoGiornoDallaBase: true, unita: '$',
     descrizione: 'Come F5, ma il lunedì compra una moneta solo se sta sopra la sua media dei 20 giorni e la vende solo se sta sotto (dal 21 dicembre 2026).',
   },
   {
     ramo: 'paper_f5tc', pagina: 'f5tetto', breve: 'F5 tetto 30%', nome: 'F5 con la tendenza e il tetto al 30%', tipo: 'paper', base: 'capitale',
-    colore: 'var(--serie-12)', primoGiornoDallaBase: false, unita: '$',
+    colore: 'var(--serie-12)', primoGiornoDallaBase: true, unita: '$',
     descrizione: 'Come F5 con la tendenza, ma il lunedì nessuna moneta pesa più del 30% del capitale: il resto va alle altre dello stesso lato (dal 21 dicembre 2026).',
   },
   {
     ramo: 'paper_f5tb', pagina: 'f5tendenzatetto50', breve: 'F5 tetto 50%', nome: 'F5 con la tendenza e il tetto al 50%', tipo: 'paper', base: 'capitale',
-    colore: 'var(--serie-13)', primoGiornoDallaBase: false, unita: '$',
+    colore: 'var(--serie-13)', primoGiornoDallaBase: true, unita: '$',
     descrizione: 'Come F5 con la tendenza, con nessuna moneta sopra il 50% del conto il lunedì (dal 21 dicembre 2026).',
   },
   {

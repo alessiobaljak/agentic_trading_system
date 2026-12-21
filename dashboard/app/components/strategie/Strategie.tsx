@@ -29,13 +29,13 @@ export default function Strategie() {
   return (
     <>
       <h2 className="cr-gruppo-titolo">Ordini veri <span>sul conto demo di Binance (soldi finti) e sul conto vero</span></h2>
+      <ProvaPulsanti />
       <div className="cr-griglia-veri">
         {veri.map((s) => (
           <SchedaStrategia key={s.ramo} def={s} dati={dati.rami[s.ramo]} adesso={adesso}
             demo={s.tipo === 'demo' ? dati.demi[s.ramo] ?? DEMO_VUOTO : undefined} contoVero={s.tipo === 'vero' ? dati.contoVero : undefined} />
         ))}
       </div>
-      <ProvaPulsanti />
 
       <h2 className="cr-gruppo-titolo">Paper <span>ordini simulati con i prezzi veri, 10.000 dollari virtuali ciascuna</span></h2>
       <div className="cr-griglia">

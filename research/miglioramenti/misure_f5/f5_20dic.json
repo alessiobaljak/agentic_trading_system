@@ -1,0 +1,403 @@
+{
+ "pannello_fino_al": "2026-12-19",
+ "somma_pesi": 3.1905272385299046,
+ "peso_coperto": 2.447325301590491,
+ "totale": -0.05531541445930122,
+ "lunghi": -0.04767199546742183,
+ "corti": -0.007643418991879383,
+ "ore": [
+  -0.004383638589095829,
+  -0.007535424040106591,
+  -0.0071364395796513465,
+  -0.001563032451288862,
+  -0.0010278139768080264,
+  0.00518299262657701,
+  -0.003191881835785073,
+  0.005403883360495132,
+  -0.0023859477226296825,
+  0.004991421175085296,
+  -0.003935406357201447,
+  -0.00893017645979188,
+  -0.005214101506555536,
+  0.002146703217021741,
+  -0.008699884418077437,
+  -0.004134431642698978,
+  -0.003135803392657452,
+  0.01824505694222861,
+  -0.007462829230648651,
+  -0.003267252398185288,
+  -0.008948003407125043,
+  -0.002361511713786247,
+  -0.004736548054758527,
+  0.004583011370497949
+ ],
+ "righe": [
+  {
+   "moneta": "HYPEUSDT",
+   "peso": -0.14385012810851242,
+   "rendimento": 0.009781530787029924,
+   "contributo": -0.0014070744568116128,
+   "minimo": -0.017504582744838904,
+   "massimo": 0.02142621029539926
+  },
+  {
+   "moneta": "LITUSDT",
+   "peso": -0.1201535414824859,
+   "rendimento": -0.04931464890114101,
+   "contributo": 0.0059253297124374745,
+   "minimo": -0.0738188222681676,
+   "massimo": 0.02228348265563973
+  },
+  {
+   "moneta": "FARTCOINUSDT",
+   "peso": -0.1068676222331568,
+   "rendimento": -0.0337768679631526,
+   "contributo": 0.0036096535657054083,
+   "minimo": -0.05366281620119906,
+   "massimo": 0.012282497441146178
+  },
+  {
+   "moneta": "SKYUSDT",
+   "peso": -0.10672832425539497,
+   "rendimento": -0.06251837540425886,
+   "contributo": 0.006672481442066249,
+   "minimo": -0.07478264521819489,
+   "massimo": 0.012705279516149304
+  },
+  {
+   "moneta": "ZROUSDT",
+   "peso": -0.10334227024808519,
+   "rendimento": -0.04778378976793096,
+   "contributo": 0.004938085315675209,
+   "minimo": -0.06665928621839678,
+   "massimo": 0.013381675269501514
+  },
+  {
+   "moneta": "USELESSUSDT",
+   "peso": -0.09959296783438837,
+   "rendimento": 0.13111750850562687,
+   "contributo": -0.01305838180712604,
+   "minimo": -0.02268167146471245,
+   "massimo": 0.19820291372241128
+  },
+  {
+   "moneta": "VVVUSDT",
+   "peso": -0.09690957997019845,
+   "rendimento": 0.09397404959255762,
+   "contributo": -0.009106985674113357,
+   "minimo": -0.0018186269366627927,
+   "massimo": 0.14139824432553438
+  },
+  {
+   "moneta": "ASTERUSDT",
+   "peso": -0.09252558077383805,
+   "rendimento": -0.03531520911613739,
+   "contributo": 0.003267560233620152,
+   "minimo": -0.04985387656867801,
+   "massimo": 0.041356614848105266
+  },
+  {
+   "moneta": "XMRUSDT",
+   "peso": -0.0815208877583816,
+   "rendimento": -0.005431645237470639,
+   "contributo": 0.00044279254174719193,
+   "minimo": -0.03308842823405933,
+   "massimo": 0.030989241668853307
+  },
+  {
+   "moneta": "WLDUSDT",
+   "peso": 0.08128564597493873,
+   "rendimento": -0.07183710821322353,
+   "contributo": -0.005839325746083451,
+   "minimo": -0.09681232364828796,
+   "massimo": 0.01170594066956454
+  },
+  {
+   "moneta": "ATOMUSDT",
+   "peso": 0.07966766247291883,
+   "rendimento": -0.04464376720008145,
+   "contributo": -0.0035566645768156536,
+   "minimo": -0.05412292324941381,
+   "massimo": 0.002344307410049984
+  },
+  {
+   "moneta": "XLMUSDT",
+   "peso": 0.07539821461824298,
+   "rendimento": -0.04017561298873418,
+   "contributo": -0.00302916949054405,
+   "minimo": -0.051524188204108645,
+   "massimo": 0.0023194168323392717
+  },
+  {
+   "moneta": "SANDUSDT",
+   "peso": 0.07502102271499203,
+   "rendimento": -0.044290429042904256,
+   "contributo": -0.003322713283284463,
+   "minimo": -0.06108910891089114,
+   "massimo": 0.005742574257425748
+  },
+  {
+   "moneta": "EIGENUSDT",
+   "peso": 0.07257853628823846,
+   "rendimento": -0.04875148632580251,
+   "contributo": -0.003538311519402818,
+   "minimo": -0.06658739595719376,
+   "massimo": 0.07728894173602852
+  },
+  {
+   "moneta": "1000BONKUSDT",
+   "peso": 0.07107796208652706,
+   "rendimento": -0.030701754385965008,
+   "contributo": -0.0021822181342354865,
+   "minimo": -0.051169590643274865,
+   "massimo": 0.011208576998050779
+  },
+  {
+   "moneta": "DOTUSDT",
+   "peso": 0.07073184374195012,
+   "rendimento": -0.022609688906806258,
+   "contributo": -0.0015992249828103231,
+   "minimo": -0.038651481556137846,
+   "massimo": 0.013891688503661959
+  },
+  {
+   "moneta": "1000PEPEUSDT",
+   "peso": 0.07026875657058884,
+   "rendimento": -0.027818093855829673,
+   "contributo": -0.0019547428654130886,
+   "minimo": -0.04402515723270439,
+   "massimo": 0.005321722302854548
+  },
+  {
+   "moneta": "PROMUSDT",
+   "peso": -0.0694583747942284,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  },
+  {
+   "moneta": "FETUSDT",
+   "peso": 0.0686428420629079,
+   "rendimento": -0.11043595465894773,
+   "contributo": -0.007580637793720607,
+   "minimo": -0.12416863689594981,
+   "massimo": 0.009865877101884912
+  },
+  {
+   "moneta": "INITUSDT",
+   "peso": -0.06849876733270782,
+   "rendimento": 0.17262189512419512,
+   "contributo": -0.011824387030643332,
+   "minimo": -0.04253909843606263,
+   "massimo": 0.22079116835326595
+  },
+  {
+   "moneta": "APTUSDT",
+   "peso": 0.06807693371070353,
+   "rendimento": -0.0386992743886051,
+   "contributo": -0.002634527937205396,
+   "minimo": -0.05858640150497174,
+   "massimo": 0.0026874496103197476
+  },
+  {
+   "moneta": "STXUSDT",
+   "peso": 0.06547218315493064,
+   "rendimento": -0.05429841897233201,
+   "contributo": -0.003555036031979682,
+   "minimo": -0.06600790513833987,
+   "massimo": 0.0
+  },
+  {
+   "moneta": "SEIUSDT",
+   "peso": 0.06489141106158575,
+   "rendimento": -0.02631662688941927,
+   "contributo": -0.0017077230532356864,
+   "minimo": -0.04385043754972162,
+   "massimo": 0.006459824980111328
+  },
+  {
+   "moneta": "BCHUSDT",
+   "peso": 0.06476804252585752,
+   "rendimento": -0.009289439374185138,
+   "contributo": -0.0006016588044285983,
+   "minimo": -0.026075619295958363,
+   "massimo": 0.02455454150369385
+  },
+  {
+   "moneta": "ONEUSDT",
+   "peso": 0.06161861672844107,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  },
+  {
+   "moneta": "1000LUNCUSDT",
+   "peso": 0.0600913447999408,
+   "rendimento": -0.000713568370421247,
+   "contributo": -4.287928298531503e-05,
+   "minimo": -0.023045615518790585,
+   "massimo": 0.05039906971827279
+  },
+  {
+   "moneta": "INJUSDT",
+   "peso": 0.05882324000282477,
+   "rendimento": -0.04841305232952664,
+   "contributo": -0.00284781259644906,
+   "minimo": -0.06968222269616298,
+   "massimo": 0.010198344223200317
+  },
+  {
+   "moneta": "TRUMPUSDT",
+   "peso": 0.05690302874403723,
+   "rendimento": -0.03351232451316555,
+   "contributo": -0.0019069527650521626,
+   "minimo": -0.05468072717862471,
+   "massimo": 0.000866921136054799
+  },
+  {
+   "moneta": "LABUSDT",
+   "peso": -0.05683989464271147,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  },
+  {
+   "moneta": "ARIAUSDT",
+   "peso": -0.05643252241325093,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  },
+  {
+   "moneta": "BERAUSDT",
+   "peso": 0.056124930143487975,
+   "rendimento": -0.0393079374715436,
+   "contributo": -0.0022061552446749778,
+   "minimo": -0.05979663074821684,
+   "massimo": 0.006981332523903427
+  },
+  {
+   "moneta": "JUPUSDT",
+   "peso": 0.05563039420790597,
+   "rendimento": -0.03501039912845405,
+   "contributo": -0.0019476423048920264,
+   "minimo": -0.054174507279389994,
+   "massimo": 0.008814499356244454
+  },
+  {
+   "moneta": "ERAUSDT",
+   "peso": 0.050956643897688204,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  },
+  {
+   "moneta": "ALGOUSDT",
+   "peso": 0.049248901256993466,
+   "rendimento": 0.016292888633314018,
+   "contributo": 0.0008024068634932733,
+   "minimo": -0.01475944029135523,
+   "massimo": 0.11347517730496448
+  },
+  {
+   "moneta": "ELSAUSDT",
+   "peso": -0.048869003095993985,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  },
+  {
+   "moneta": "SOPHUSDT",
+   "peso": -0.04761309072060725,
+   "rendimento": -0.0608552631578948,
+   "contributo": 0.0028975071655632733,
+   "minimo": -0.07894736842105277,
+   "massimo": 0.004934210526315708
+  },
+  {
+   "moneta": "JCTUSDT",
+   "peso": -0.0450836938171302,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  },
+  {
+   "moneta": "BARDUSDT",
+   "peso": 0.04439560433766463,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  },
+  {
+   "moneta": "AKEUSDT",
+   "peso": -0.041718926298694496,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  },
+  {
+   "moneta": "RIVERUSDT",
+   "peso": -0.04160439364701363,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  },
+  {
+   "moneta": "AGTUSDT",
+   "peso": -0.04154989039019624,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  },
+  {
+   "moneta": "IDOLUSDT",
+   "peso": -0.03817865733888689,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  },
+  {
+   "moneta": "ACEUSDT",
+   "peso": 0.035489630034892444,
+   "rendimento": -0.03313253012048201,
+   "contributo": -0.0011758612360958367,
+   "minimo": -0.03915662650602414,
+   "massimo": 0.001506024096385561
+  },
+  {
+   "moneta": "KAVAUSDT",
+   "peso": 0.032779985745791065,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  },
+  {
+   "moneta": "WLFIUSDT",
+   "peso": 0.031978869848092124,
+   "rendimento": -0.044640318453227135,
+   "contributo": -0.0014275469337931357,
+   "minimo": -0.05956781347739548,
+   "massimo": 0.005260164913278409
+  },
+  {
+   "moneta": "PIEVERSEUSDT",
+   "peso": -0.029083815758093864,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  },
+  {
+   "moneta": "BLURUSDT",
+   "peso": 0.02813423607160883,
+   "rendimento": 0.0017452006980802626,
+   "contributo": 4.909988843212663e-05,
+   "minimo": -0.03595113438045372,
+   "massimo": 0.029668411867364686
+  },
+  {
+   "moneta": "MMTUSDT",
+   "peso": 0.02621527419003051,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  },
+  {
+   "moneta": "BULLAUSDT",
+   "peso": -0.019517786993272418,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  },
+  {
+   "moneta": "STRKUSDT",
+   "peso": 0.01941690877856806,
+   "rendimento": 0.21287128712871284,
+   "contributo": 0.0041333023637545865,
+   "minimo": -0.012826282628262797,
+   "massimo": 0.24437443744374443
+  },
+  {
+   "moneta": "BLESSUSDT",
+   "peso": -0.017945905636242127,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  },
+  {
+   "moneta": "FIGHTUSDT",
+   "peso": -0.011154448370430203,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  },
+  {
+   "moneta": "EVAAUSDT",
+   "peso": -0.009798498843652224,
+   "errore": "500 Server Error: Internal Server Error for url: https://api.hyperliquid.xyz/inf"
+  }
+ ]
+}

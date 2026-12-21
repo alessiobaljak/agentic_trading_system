@@ -1911,6 +1911,9 @@ input[type='range'] {
 .cr-riga { margin: 0; font-size: 12.5px; line-height: 1.45; }
 .cr-comandi { display: grid; gap: 8px; padding-top: 10px; border-top: 1px solid var(--border-soft); }
 .cr-comandi > .btn { justify-self: start; }
+/* la prova dei pulsanti d'emergenza, in cima agli ordini veri (21 dicembre 2026: sotto le schede non si vedeva) */
+.cr-prova-pulsanti { display: grid; gap: 8px; justify-items: start; margin: 0 0 12px; padding: 12px 14px; border-radius: 12px;
+  border: 1px solid var(--border-soft); background: var(--bg-panel); }
 .cr-fermo, .cr-conferma { display: grid; gap: 8px; justify-items: start; }
 .cr-conferma { padding: 10px; border-radius: 10px; border: 1px solid var(--allarme-bordo); background: var(--allarme-sfondo); }
 .cr-pulsanti { display: flex; gap: 8px; flex-wrap: wrap; }

@@ -83,7 +83,7 @@ export default function ProvaPulsanti() {
   };
 
   return (
-    <div className="cr-comandi" style={{ marginTop: 12 }}>
+    <div className="cr-prova-pulsanti">
       <p className="cr-riga">
         <b>Prova dei pulsanti d&apos;emergenza:</b> controlla che Firebase accetti i pulsanti «Chiudi tutto» e «Riparti». Non chiude
         niente e non tocca i conti. Da rifare dopo ogni pubblicazione delle regole di Firebase.
