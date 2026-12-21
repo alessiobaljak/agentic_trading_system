@@ -15,3 +15,12 @@ al bot: gate2 del 21 dicembre) portati alla chiusura del 19 con il pannello, al 
   6 l'anno), deviazione di un giorno 2,3%: un giorno brutto ma nella norma di F5. F5 con la tendenza ne ha 48 (3,3%) con una deviazione di 2,9%:
   guadagna di più ma ha più giorni così.
 * Il 21 dicembre F5 ha anche pagato 71,78 dollari di spese al cambio del lunedì (0,6%; gate2 del 21 dicembre, problema A19, da spiegare).
+
+## L'andamento ora per ora (aggiunto il 21 dicembre, 08:15 UTC; `f5_19_20dic_ore.py`, grafico `f5_19_20dic_ore.png`)
+Valori veri di F5 nel paper (gli stati della macchina, ogni 1-4 ore), dalla mezzanotte di sabato 19 (ora svizzera): sabato sale fino a **+3,2%**
+alle 13:08, scende a +0,6% alle 18:06, risale a +2,3% alle 22:18; domenica +1,5% all'01:24, −0,4% alle 05:28, di nuovo **+1,4% alle 12:31**, poi
+scende quasi senza pause fino a **−2,7%** all'00:34 di lunedì. Dal massimo di sabato alla chiusura di domenica: 12.636,41 → 11.918,67 (−5,7%).
+La perdita di domenica è quasi tutta fra le 13:00 e mezzanotte (circa −4 punti). La stima moneta per moneta da Hyperliquid copre il 77% dei pesi
+e la mattina di domenica non torna con i valori veri (la stima −3,1 punti, il vero quasi fermo): le 19 monete piccole che Hyperliquid non ha (quasi
+tutte vendute) si sono mosse in senso opposto. Il conto esatto moneta per moneta si rifà con i prezzi di Binance quando l'archivio pubblica il 20
+dicembre.
