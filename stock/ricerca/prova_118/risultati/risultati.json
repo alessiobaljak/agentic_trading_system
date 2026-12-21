@@ -1,0 +1,1344 @@
+{
+ "base1_giorni": 2036,
+ "base2_giorni": 2036,
+ "base2_giorni_mancanti_per_parte": {
+  "13": 0,
+  "20": 0,
+  "50": 0,
+  "56": 0,
+  "88": 0,
+  "96": 0,
+  "116": 0
+ },
+ "base2_giorni_con_lorda_sopra_1": 55,
+ "base2_lorda_max": 1.0372459781991143,
+ "base2_lunga_max": 0.7632746099205099,
+ "base2_lunga_media": 0.5525319886611497,
+ "controllo_basi_ok": true,
+ "base_leva1": {
+  "base1": {
+   "giorni": 2036,
+   "sharpe": 1.1736816052794603,
+   "t_robusto": 3.515606905541792,
+   "prob_spy": 0.9035619530708444,
+   "sharpe_spy": 0.7271542449375447,
+   "anni_non_positivi_oltre_contanti": [
+    2019,
+    2023
+   ],
+   "anni_non_positivi_sul_conto": [],
+   "per_anno_conto": {
+    "2016": 0.012325525574411245,
+    "2017": 0.09300118893748355,
+    "2018": 0.03041394301875755,
+    "2019": 0.010927962742270259,
+    "2020": 0.2078054157651925,
+    "2021": 0.1794240157849163,
+    "2022": 0.12122751580098057,
+    "2023": 0.016625163608243287,
+    "2024": 0.1958736278388411
+   },
+   "annuo_conto": 0.1048551189878082,
+   "discesa_max": -0.09070125979568988,
+   "mille": 2238.100522405201,
+   "eq_min": 0.9961759249286403,
+   "spy_annuo": 0.1474592759594353,
+   "spy_discesa": -0.3371725559557691,
+   "passa_esame": false,
+   "motivi": [
+    "anni non positivi 2019,2023"
+   ],
+   "regola_proprietario": false,
+   "giorno_peggiore": -0.032089326888836624,
+   "giorno_migliore": 0.023240293057630926,
+   "chiusure_forzate_sotto_40": 0
+  },
+  "base2": {
+   "giorni": 2036,
+   "sharpe": 1.1002885926242139,
+   "t_robusto": 3.3614371746645935,
+   "prob_spy": 0.8674523843629488,
+   "sharpe_spy": 0.7271542449375447,
+   "anni_non_positivi_oltre_contanti": [
+    2022
+   ],
+   "anni_non_positivi_sul_conto": [
+    2022
+   ],
+   "per_anno_conto": {
+    "2016": 0.0049002353364446805,
+    "2017": 0.136170891760806,
+    "2018": 0.03794136857782271,
+    "2019": 0.13831503481048868,
+    "2020": 0.18475246522992372,
+    "2021": 0.17086230293866644,
+    "2022": -0.08237079393450952,
+    "2023": 0.16097015373425494,
+    "2024": 0.15576056350137035
+   },
+   "annuo_conto": 0.10883349117695973,
+   "discesa_max": -0.1228211407726888,
+   "mille": 2304.0478771716225,
+   "eq_min": 0.9940479247411375,
+   "spy_annuo": 0.1474592759594353,
+   "spy_discesa": -0.3371725559557691,
+   "passa_esame": false,
+   "motivi": [
+    "anni non positivi 2022"
+   ],
+   "regola_proprietario": false,
+   "giorno_peggiore": -0.03029204196232664,
+   "giorno_migliore": 0.02060825464733912,
+   "chiusure_forzate_sotto_40": 0
+  }
+ },
+ "controlli": {
+  "base1": {
+   "C_vera": {
+    "sharpe": 1.094277572147939,
+    "t_robusto": 3.4788980377022227,
+    "annuo_conto": 0.1490898009103998,
+    "discesa_max": -0.13257752770716236
+   },
+   "C_a_caso_seme118": {
+    "sharpe": 1.1846855313544846,
+    "t_robusto": 3.553272985500503,
+    "annuo_conto": 0.18355052838950914,
+    "discesa_max": -0.16151975275248187
+   },
+   "A_con_leva_media_di_C": {
+    "leva": 1.8484194459448111,
+    "sharpe": 1.1736816052794605,
+    "t_robusto": 3.5156069055417927,
+    "annuo_conto": 0.17625510718025916,
+    "discesa_max": -0.16390168020096185
+   }
+  },
+  "base2": {
+   "C_vera": {
+    "sharpe": 1.2287458396749782,
+    "t_robusto": 3.743491927159725,
+    "annuo_conto": 0.19380458750897378,
+    "discesa_max": -0.18781569362151962
+   },
+   "C_a_caso_seme118": {
+    "sharpe": 1.0772592575207782,
+    "t_robusto": 3.3085260267213323,
+    "annuo_conto": 0.18496574126278054,
+    "discesa_max": -0.2508173712556949
+   },
+   "A_con_leva_media_di_C": {
+    "leva": 1.8182627021854907,
+    "sharpe": 1.1369782793021768,
+    "t_robusto": 3.480165450338133,
+    "annuo_conto": 0.1864114886161985,
+    "discesa_max": -0.2225024424719505
+   }
+  },
+  "base1_A_costi_asta_x1_5": {
+   "sharpe": 1.1138759461256746,
+   "t_robusto": 3.3364670201028743,
+   "annuo_conto": 0.17934144259113816,
+   "discesa_max": -0.17789929218749745
+  },
+  "base1_anni": {
+   "oltre_contanti_somma": {
+    "2016": 0.1243128439567203,
+    "2017": 0.08052870822855165,
+    "2018": 0.011394027930895887,
+    "2019": -0.009403976061758279,
+    "2020": 0.1877628268192131,
+    "2021": 0.17148295349965445,
+    "2022": 0.09866654188122785,
+    "2023": -0.03272327132341745,
+    "2024": 0.13121166561889525
+   },
+   "sul_conto_composto": {
+    "2016": 0.012325525574411245,
+    "2017": 0.09300118893748355,
+    "2018": 0.03041394301875755,
+    "2019": 0.010927962742270259,
+    "2020": 0.2078054157651925,
+    "2021": 0.1794240157849163,
+    "2022": 0.12122751580098057,
+    "2023": 0.016625163608243287,
+    "2024": 0.1958736278388411
+   }
+  }
+ },
+ "senza13": {
+  "senza13_leva1": {
+   "giorni": 2036,
+   "sharpe": 0.9692690752599797,
+   "t_robusto": 2.953602282845157,
+   "prob_spy": 0.7654857782625579,
+   "sharpe_spy": 0.7271542449375447,
+   "anni_non_positivi_oltre_contanti": [
+    2022
+   ],
+   "anni_non_positivi_sul_conto": [
+    2022
+   ],
+   "per_anno_conto": {
+    "2016": 0.0036650895075598378,
+    "2017": 0.14343617572605272,
+    "2018": 0.03900538238552698,
+    "2019": 0.16046961010646132,
+    "2020": 0.17973756967954668,
+    "2021": 0.16812713262502843,
+    "2022": -0.11389652022285757,
+    "2023": 0.18577033312104296,
+    "2024": 0.1485389782691826
+   },
+   "annuo_conto": 0.10866510044249744,
+   "discesa_max": -0.15474439697842146,
+   "mille": 2301.2224303091016,
+   "eq_min": 0.99238822335226,
+   "spy_annuo": 0.1474592759594353,
+   "spy_discesa": -0.3371725559557691,
+   "passa_esame": false,
+   "motivi": [
+    "anni non positivi 2022",
+    "t robusto 2.95 sotto 3",
+    "probabilit\u00e0 contro lo SPY sotto 0,80"
+   ],
+   "regola_proprietario": false,
+   "giorno_peggiore": -0.03195098194640937,
+   "giorno_migliore": 0.023864676447607702,
+   "chiusure_forzate_sotto_40": 0
+  },
+  "senza13_A": {
+   "giorni": 2036,
+   "sharpe": 0.9323457167578156,
+   "t_robusto": 2.8525987006129325,
+   "prob_spy": 0.731209546037407,
+   "sharpe_spy": 0.7271542449375447,
+   "anni_non_positivi_oltre_contanti": [
+    2022
+   ],
+   "anni_non_positivi_sul_conto": [
+    2022
+   ],
+   "per_anno_conto": {
+    "2016": 0.0047088081899127054,
+    "2017": 0.26540991572082273,
+    "2018": 0.05198099513091159,
+    "2019": 0.30672518046538677,
+    "2020": 0.34289810236168594,
+    "2021": 0.3118914911814594,
+    "2022": -0.2405031601481291,
+    "2023": 0.3372001870368766,
+    "2024": 0.26621787748563586
+   },
+   "annuo_conto": 0.185688455633628,
+   "discesa_max": -0.3033706018795488,
+   "mille": 3959.4550151898975,
+   "eq_min": 0.9844191465360277,
+   "spy_annuo": 0.1474592759594353,
+   "spy_discesa": -0.3371725559557691,
+   "passa_esame": false,
+   "motivi": [
+    "anni non positivi 2022",
+    "t robusto 2.85 sotto 3",
+    "probabilit\u00e0 contro lo SPY sotto 0,80"
+   ],
+   "regola_proprietario": true,
+   "giorno_peggiore": -0.06391469820206452,
+   "giorno_migliore": 0.04760427810843392,
+   "chiusure_forzate_sotto_40": 0,
+   "leva_media": 1.9983007110705482,
+   "giorni_tagliati_alpaca": 43
+  },
+  "senza13_C": {
+   "giorni": 2036,
+   "sharpe": 1.0849261364165756,
+   "t_robusto": 3.313094568069905,
+   "prob_spy": 0.857626730489445,
+   "sharpe_spy": 0.7271542449375447,
+   "anni_non_positivi_oltre_contanti": [
+    2016,
+    2022
+   ],
+   "anni_non_positivi_sul_conto": [
+    2016,
+    2022
+   ],
+   "per_anno_conto": {
+    "2016": -0.0038071478847104823,
+    "2017": 0.26540991572082273,
+    "2018": 0.04000061317544512,
+    "2019": 0.2839803674867911,
+    "2020": 0.28442846758377605,
+    "2021": 0.23895567153334896,
+    "2022": -0.11505592716039337,
+    "2023": 0.2927598298864269,
+    "2024": 0.23614058440648455
+   },
+   "annuo_conto": 0.1792176615011729,
+   "discesa_max": -0.1892211491466781,
+   "mille": 3788.2083979147988,
+   "eq_min": 0.9923980648742657,
+   "spy_annuo": 0.1474592759594353,
+   "spy_discesa": -0.3371725559557691,
+   "passa_esame": false,
+   "motivi": [
+    "anni non positivi 2016,2022"
+   ],
+   "regola_proprietario": true,
+   "giorno_peggiore": -0.057865909306375744,
+   "giorno_migliore": 0.033018300849718865,
+   "chiusure_forzate_sotto_40": 0,
+   "leva_media": 1.7154037927539012,
+   "giorni_tagliati_alpaca": 15
+  }
+ },
+ "varianti": {
+  "base1_A": {
+   "giorni": 2036,
+   "sharpe": 1.1736816052794603,
+   "t_robusto": 3.515606905541792,
+   "prob_spy": 0.9035619530708444,
+   "sharpe_spy": 0.7271542449375447,
+   "anni_non_positivi_oltre_contanti": [
+    2019,
+    2023
+   ],
+   "anni_non_positivi_sul_conto": [
+    2023
+   ],
+   "per_anno_conto": {
+    "2016": 0.024178182480286026,
+    "2017": 0.1823147236757674,
+    "2018": 0.04011947243424108,
+    "2019": 0.0004195034414891108,
+    "2020": 0.4439954515310687,
+    "2021": 0.3712597217699367,
+    "2022": 0.22230117539914773,
+    "2023": -0.019807700211700863,
+    "2024": 0.3553395545298548
+   },
+   "annuo_conto": 0.1890594774644614,
+   "discesa_max": -0.17660659743834384,
+   "mille": 4051.325789907472,
+   "eq_min": 0.9922978394684399,
+   "spy_annuo": 0.1474592759594353,
+   "spy_discesa": -0.3371725559557691,
+   "passa_esame": false,
+   "motivi": [
+    "anni non positivi 2019,2023"
+   ],
+   "regola_proprietario": true,
+   "giorno_peggiore": -0.06417984425386372,
+   "giorno_migliore": 0.046478601988277725,
+   "chiusure_forzate_sotto_40": 0,
+   "leva_max": 2.0,
+   "leva_media": 2.0,
+   "giorni_a_leva_2": 2036,
+   "giorni_tagliati_alpaca": 0,
+   "debito_medio_annuo": 0.0,
+   "costo_medio_annuo_debito_e_cambi": 0.0,
+   "lettura_prima": {
+    "giorni": 2036,
+    "sharpe": 1.3306991034686781,
+    "t_robusto": 4.007030942544758,
+    "prob_spy": 0.9608791290585396,
+    "sharpe_spy": 0.7271542449375447,
+    "anni_non_positivi_oltre_contanti": [
+     2023
+    ],
+    "anni_non_positivi_sul_conto": [],
+    "per_anno_conto": {
+     "2016": 0.024666748489255097,
+     "2017": 0.19332386284757108,
+     "2018": 0.06035407957506256,
+     "2019": 0.02126271549633163,
+     "2020": 0.44919510374298977,
+     "2021": 0.37187952628358545,
+     "2022": 0.24713224532807843,
+     "2023": 0.030749526324558296,
+     "2024": 0.42431498753937036
+    },
+    "annuo_conto": 0.21490348445836616,
+    "discesa_max": -0.17657248058499897,
+    "mille": 4819.965017148051,
+    "eq_min": 0.9923357889705946,
+    "spy_annuo": 0.1474592759594353,
+    "spy_discesa": -0.3371725559557691,
+    "passa_esame": false,
+    "motivi": [
+     "anni non positivi 2023"
+    ],
+    "regola_proprietario": true,
+    "giorno_peggiore": -0.06417865377767325,
+    "giorno_migliore": 0.04648058611526185,
+    "chiusure_forzate_sotto_40": 0
+   },
+   "lettura_debito_prudente": {
+    "giorni": 2036,
+    "sharpe": 0.67439221347429,
+    "t_robusto": 2.019605275519283,
+    "prob_spy": 0.43810116021341217,
+    "sharpe_spy": 0.7271542449375447,
+    "anni_non_positivi_oltre_contanti": [
+     2018,
+     2019,
+     2023
+    ],
+    "anni_non_positivi_sul_conto": [
+     2018,
+     2019,
+     2023
+    ],
+    "per_anno_conto": {
+     "2016": 0.017867828328727686,
+     "2017": 0.10436443239756144,
+     "2018": -0.02905222551534692,
+     "2019": -0.0657536948980516,
+     "2020": 0.3483562597472005,
+     "2021": 0.2806869935171177,
+     "2022": 0.14171992552593005,
+     "2023": -0.08448185102927763,
+     "2024": 0.26505832443212407
+    },
+    "annuo_conto": 0.11027364345086399,
+    "discesa_max": -0.21809416471998144,
+    "mille": 2328.336789883042,
+    "eq_min": 0.9919243127842825,
+    "spy_annuo": 0.1474592759594353,
+    "spy_discesa": -0.3371725559557691,
+    "passa_esame": false,
+    "motivi": [
+     "anni non positivi 2018,2019,2023",
+     "t robusto 2.02 sotto 3",
+     "Sharpe non pi\u00f9 alto dello SPY",
+     "probabilit\u00e0 contro lo SPY sotto 0,80"
+    ],
+    "regola_proprietario": false,
+    "giorno_peggiore": -0.06436734425386371,
+    "giorno_migliore": 0.046291101988277725,
+    "chiusure_forzate_sotto_40": 0
+   }
+  },
+  "base1_B": {
+   "giorni": 2036,
+   "sharpe": 1.2139230516931006,
+   "t_robusto": 3.3446322505283934,
+   "prob_spy": 0.9058593851606693,
+   "sharpe_spy": 0.7271542449375447,
+   "anni_non_positivi_oltre_contanti": [
+    2019,
+    2023
+   ],
+   "anni_non_positivi_sul_conto": [
+    2023
+   ],
+   "per_anno_conto": {
+    "2016": 0.024178182480286026,
+    "2017": 0.1823147236757674,
+    "2018": 0.04011947243424108,
+    "2019": 0.0004195034414891108,
+    "2020": 0.4439954515310687,
+    "2021": 0.3827021239677062,
+    "2022": 0.12246706064307711,
+    "2023": -0.042406990553221946,
+    "2024": 0.29592450508592716
+   },
+   "annuo_conto": 0.16790259674859764,
+   "discesa_max": -0.13982948545590002,
+   "mille": 3504.311667011844,
+   "eq_min": 0.9922978394684399,
+   "spy_annuo": 0.1474592759594353,
+   "spy_discesa": -0.3371725559557691,
+   "passa_esame": false,
+   "motivi": [
+    "anni non positivi 2019,2023"
+   ],
+   "regola_proprietario": true,
+   "giorno_peggiore": -0.06417984425386372,
+   "giorno_migliore": 0.046478601988277725,
+   "chiusure_forzate_sotto_40": 0,
+   "leva_max": 2.0,
+   "leva_media": 1.6900785854616895,
+   "giorni_a_leva_2": 1405,
+   "giorni_tagliati_alpaca": 0,
+   "debito_medio_annuo": 0.0,
+   "costo_medio_annuo_debito_e_cambi": 9.901768172888017e-05,
+   "B_giorni_a_leva_1": 631,
+   "B_episodi": 2,
+   "lettura_prima": {
+    "giorni": 2036,
+    "sharpe": 1.3370333140598727,
+    "t_robusto": 3.7039933042832094,
+    "prob_spy": 0.9507865473756792,
+    "sharpe_spy": 0.7271542449375447,
+    "anni_non_positivi_oltre_contanti": [
+     2023
+    ],
+    "anni_non_positivi_sul_conto": [
+     2023
+    ],
+    "per_anno_conto": {
+     "2016": 0.024666748489255097,
+     "2017": 0.19332386284757108,
+     "2018": 0.06035407957506256,
+     "2019": 0.02126271549633163,
+     "2020": 0.44919510374298977,
+     "2021": 0.3828704985173583,
+     "2022": 0.12304744466128503,
+     "2023": -0.021470584496335432,
+     "2024": 0.34756029527511334
+    },
+    "annuo_conto": 0.18458145545171378,
+    "discesa_max": -0.139821185523904,
+    "mille": 3929.686659427614,
+    "eq_min": 0.9923357889705946,
+    "spy_annuo": 0.1474592759594353,
+    "spy_discesa": -0.3371725559557691,
+    "passa_esame": false,
+    "motivi": [
+     "anni non positivi 2023"
+    ],
+    "regola_proprietario": true,
+    "giorno_peggiore": -0.06417865377767325,
+    "giorno_migliore": 0.04648058611526185,
+    "chiusure_forzate_sotto_40": 0
+   },
+   "lettura_debito_prudente": {
+    "giorni": 2036,
+    "sharpe": 0.8053599104558083,
+    "t_robusto": 2.2397299448223387,
+    "prob_spy": 0.5851251098564767,
+    "sharpe_spy": 0.7271542449375447,
+    "anni_non_positivi_oltre_contanti": [
+     2018,
+     2019,
+     2023
+    ],
+    "anni_non_positivi_sul_conto": [
+     2018,
+     2019,
+     2023
+    ],
+    "per_anno_conto": {
+     "2016": 0.017867828328727686,
+     "2017": 0.10436443239756144,
+     "2018": -0.02905222551534692,
+     "2019": -0.0657536948980516,
+     "2020": 0.3483562597472005,
+     "2021": 0.3612563665517403,
+     "2022": 0.12183639222069576,
+     "2023": -0.07177958170370291,
+     "2024": 0.22692362674212285
+    },
+    "annuo_conto": 0.11393689717644562,
+    "discesa_max": -0.14209794363755968,
+    "mille": 2391.1334213828386,
+    "eq_min": 0.9919243127842825,
+    "spy_annuo": 0.1474592759594353,
+    "spy_discesa": -0.3371725559557691,
+    "passa_esame": false,
+    "motivi": [
+     "anni non positivi 2018,2019,2023",
+     "t robusto 2.24 sotto 3",
+     "probabilit\u00e0 contro lo SPY sotto 0,80"
+    ],
+    "regola_proprietario": false,
+    "giorno_peggiore": -0.06436734425386371,
+    "giorno_migliore": 0.046291101988277725,
+    "chiusure_forzate_sotto_40": 0
+   }
+  },
+  "base1_C": {
+   "giorni": 2036,
+   "sharpe": 1.094277572147939,
+   "t_robusto": 3.4788980377022227,
+   "prob_spy": 0.8723731707668048,
+   "sharpe_spy": 0.7271542449375447,
+   "anni_non_positivi_oltre_contanti": [
+    2019,
+    2023
+   ],
+   "anni_non_positivi_sul_conto": [
+    2023
+   ],
+   "per_anno_conto": {
+    "2016": 0.014149338242383624,
+    "2017": 0.1823147236757674,
+    "2018": 0.04011947243424108,
+    "2019": 0.0004195034414891108,
+    "2020": 0.357499746944691,
+    "2021": 0.17770275686410097,
+    "2022": 0.17359068129599708,
+    "2023": -0.026243957236279924,
+    "2024": 0.34827693048393926
+   },
+   "annuo_conto": 0.1490898009103998,
+   "discesa_max": -0.13257752770716236,
+   "mille": 3073.4188973008536,
+   "eq_min": 0.9961759249286403,
+   "spy_annuo": 0.1474592759594353,
+   "spy_discesa": -0.3371725559557691,
+   "passa_esame": false,
+   "motivi": [
+    "anni non positivi 2019,2023"
+   ],
+   "regola_proprietario": true,
+   "giorno_peggiore": -0.04923382954150363,
+   "giorno_migliore": 0.03550030039757985,
+   "chiusure_forzate_sotto_40": 0,
+   "leva_max": 2.0,
+   "leva_media": 1.8484194459448111,
+   "giorni_a_leva_2": 1505,
+   "giorni_tagliati_alpaca": 0,
+   "debito_medio_annuo": 0.0,
+   "costo_medio_annuo_debito_e_cambi": 0.0007503336698510341,
+   "C_tagliata_a_2": 1505,
+   "C_tagliata_a_0": 0,
+   "lettura_prima": {
+    "giorni": 2036,
+    "sharpe": 1.2665812125645255,
+    "t_robusto": 4.044034235292575,
+    "prob_spy": 0.9526059921856491,
+    "sharpe_spy": 0.7271542449375447,
+    "anni_non_positivi_oltre_contanti": [
+     2023
+    ],
+    "anni_non_positivi_sul_conto": [],
+    "per_anno_conto": {
+     "2016": 0.014229750127360719,
+     "2017": 0.19332386284757108,
+     "2018": 0.06035407957506256,
+     "2019": 0.02126271549633163,
+     "2020": 0.36203636187252175,
+     "2021": 0.1780232172638434,
+     "2022": 0.18723654676815848,
+     "2023": 0.02059670227714805,
+     "2024": 0.4116286837571286
+    },
+    "annuo_conto": 0.17168144785737427,
+    "discesa_max": -0.13201680253361492,
+    "mille": 3596.975695303538,
+    "eq_min": 0.9961759249286403,
+    "spy_annuo": 0.1474592759594353,
+    "spy_discesa": -0.3371725559557691,
+    "passa_esame": false,
+    "motivi": [
+     "anni non positivi 2023"
+    ],
+    "regola_proprietario": true,
+    "giorno_peggiore": -0.04921557557324966,
+    "giorno_migliore": 0.035676094048373505,
+    "chiusure_forzate_sotto_40": 0
+   },
+   "lettura_debito_prudente": {
+    "giorni": 2036,
+    "sharpe": 0.5768000998666362,
+    "t_robusto": 1.82146697227363,
+    "prob_spy": 0.31957373397177247,
+    "sharpe_spy": 0.7271542449375447,
+    "anni_non_positivi_oltre_contanti": [
+     2018,
+     2019,
+     2023
+    ],
+    "anni_non_positivi_sul_conto": [
+     2018,
+     2019,
+     2023
+    ],
+    "per_anno_conto": {
+     "2016": 0.01282114932581968,
+     "2017": 0.10436443239756144,
+     "2018": -0.02905222551534692,
+     "2019": -0.0657536948980516,
+     "2020": 0.2855305084537254,
+     "2021": 0.13420188180250459,
+     "2022": 0.11910178167098096,
+     "2023": -0.08577943995687443,
+     "2024": 0.2650612462661328
+    },
+    "annuo_conto": 0.08371981543703755,
+    "discesa_max": -0.15720848786738728,
+    "mille": 1914.7289623853237,
+    "eq_min": 0.9961759249286403,
+    "spy_annuo": 0.1474592759594353,
+    "spy_discesa": -0.3371725559557691,
+    "passa_esame": false,
+    "motivi": [
+     "anni non positivi 2018,2019,2023",
+     "t robusto 1.82 sotto 3",
+     "Sharpe non pi\u00f9 alto dello SPY",
+     "probabilit\u00e0 contro lo SPY sotto 0,80"
+    ],
+    "regola_proprietario": false,
+    "giorno_peggiore": -0.049421329541503634,
+    "giorno_migliore": 0.03531280039757985,
+    "chiusure_forzate_sotto_40": 0
+   }
+  },
+  "base1_D": {
+   "giorni": 2036,
+   "sharpe": 1.09146303604661,
+   "t_robusto": 3.507889027528706,
+   "prob_spy": 0.8730406479508692,
+   "sharpe_spy": 0.7271542449375447,
+   "anni_non_positivi_oltre_contanti": [
+    2019,
+    2023
+   ],
+   "anni_non_positivi_sul_conto": [
+    2023
+   ],
+   "per_anno_conto": {
+    "2016": 0.014149338242383624,
+    "2017": 0.1823147236757674,
+    "2018": 0.04011947243424108,
+    "2019": 0.0004195034414891108,
+    "2020": 0.357499746944691,
+    "2021": 0.1704418759266546,
+    "2022": 0.17359068129599708,
+    "2023": -0.026243957236279924,
+    "2024": 0.34827693048393926
+   },
+   "annuo_conto": 0.1482105630448911,
+   "discesa_max": -0.13257752770716225,
+   "mille": 3054.4703735293438,
+   "eq_min": 0.9961759249286403,
+   "spy_annuo": 0.1474592759594353,
+   "spy_discesa": -0.3371725559557691,
+   "passa_esame": false,
+   "motivi": [
+    "anni non positivi 2019,2023"
+   ],
+   "regola_proprietario": true,
+   "giorno_peggiore": -0.04923382954150363,
+   "giorno_migliore": 0.03550030039757985,
+   "chiusure_forzate_sotto_40": 0,
+   "leva_max": 2.0,
+   "leva_media": 1.845814374561218,
+   "giorni_a_leva_2": 1505,
+   "giorni_tagliati_alpaca": 0,
+   "debito_medio_annuo": 0.0,
+   "costo_medio_annuo_debito_e_cambi": 0.0007287667871689713,
+   "D_scatti": 3,
+   "D_giorni_in_presa": 63,
+   "D_scatti_per_anno": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 3,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0
+   },
+   "lettura_prima": {
+    "giorni": 2036,
+    "sharpe": 1.2644523594036956,
+    "t_robusto": 4.081779701483384,
+    "prob_spy": 0.9536836841025372,
+    "sharpe_spy": 0.7271542449375447,
+    "anni_non_positivi_oltre_contanti": [
+     2023
+    ],
+    "anni_non_positivi_sul_conto": [],
+    "per_anno_conto": {
+     "2016": 0.014229750127360719,
+     "2017": 0.19332386284757108,
+     "2018": 0.06035407957506256,
+     "2019": 0.02126271549633163,
+     "2020": 0.36203636187252175,
+     "2021": 0.17075318476442192,
+     "2022": 0.18723654676815848,
+     "2023": 0.02059670227714805,
+     "2024": 0.4116286837571286
+    },
+    "annuo_conto": 0.17078403557252342,
+    "discesa_max": -0.13201680253361425,
+    "mille": 3574.7773805154766,
+    "eq_min": 0.9961759249286403,
+    "spy_annuo": 0.1474592759594353,
+    "spy_discesa": -0.3371725559557691,
+    "passa_esame": false,
+    "motivi": [
+     "anni non positivi 2023"
+    ],
+    "regola_proprietario": true,
+    "giorno_peggiore": -0.04921557557324966,
+    "giorno_migliore": 0.035676094048373505,
+    "chiusure_forzate_sotto_40": 0
+   },
+   "lettura_debito_prudente": {
+    "giorni": 2036,
+    "sharpe": 0.5734236398649478,
+    "t_robusto": 1.8308694365082345,
+    "prob_spy": 0.31395856030124014,
+    "sharpe_spy": 0.7271542449375447,
+    "anni_non_positivi_oltre_contanti": [
+     2018,
+     2019,
+     2023
+    ],
+    "anni_non_positivi_sul_conto": [
+     2018,
+     2019,
+     2023
+    ],
+    "per_anno_conto": {
+     "2016": 0.01282114932581968,
+     "2017": 0.10436443239756144,
+     "2018": -0.02905222551534692,
+     "2019": -0.0657536948980516,
+     "2020": 0.2855305084537254,
+     "2021": 0.1287978191775332,
+     "2022": 0.11910178167098096,
+     "2023": -0.08577943995687443,
+     "2024": 0.2650612462661328
+    },
+    "annuo_conto": 0.08307937591980963,
+    "discesa_max": -0.153086594290211,
+    "mille": 1905.605969919349,
+    "eq_min": 0.9961759249286403,
+    "spy_annuo": 0.1474592759594353,
+    "spy_discesa": -0.3371725559557691,
+    "passa_esame": false,
+    "motivi": [
+     "anni non positivi 2018,2019,2023",
+     "t robusto 1.83 sotto 3",
+     "Sharpe non pi\u00f9 alto dello SPY",
+     "probabilit\u00e0 contro lo SPY sotto 0,80"
+    ],
+    "regola_proprietario": false,
+    "giorno_peggiore": -0.049421329541503634,
+    "giorno_migliore": 0.03531280039757985,
+    "chiusure_forzate_sotto_40": 0
+   }
+  },
+  "base2_A": {
+   "giorni": 2036,
+   "sharpe": 1.1129759860817157,
+   "t_robusto": 3.411023037214219,
+   "prob_spy": 0.8760304277650464,
+   "sharpe_spy": 0.7271542449375447,
+   "anni_non_positivi_oltre_contanti": [
+    2022
+   ],
+   "anni_non_positivi_sul_conto": [
+    2022
+   ],
+   "per_anno_conto": {
+    "2016": 0.00822653864207612,
+    "2017": 0.2648676072690146,
+    "2018": 0.057074333941079525,
+    "2019": 0.268944957998402,
+    "2020": 0.3709594502820299,
+    "2021": 0.33767670764220026,
+    "2022": -0.17777075938750442,
+    "2023": 0.29512606088269067,
+    "2024": 0.29164258519641617
+   },
+   "annuo_conto": 0.1983733454408696,
+   "discesa_max": -0.24570696279145565,
+   "mille": 4314.9383748803275,
+   "eq_min": 0.9879011462989411,
+   "spy_annuo": 0.1474592759594353,
+   "spy_discesa": -0.3371725559557691,
+   "passa_esame": false,
+   "motivi": [
+    "anni non positivi 2022"
+   ],
+   "regola_proprietario": true,
+   "giorno_peggiore": -0.06057812884328852,
+   "giorno_migliore": 0.041111508125785845,
+   "chiusure_forzate_sotto_40": 0,
+   "leva_max": 2.0,
+   "leva_media": 1.9985324301148684,
+   "giorni_a_leva_2": 1993,
+   "giorni_tagliati_alpaca": 43,
+   "debito_medio_annuo": 0.012976328765691561,
+   "costo_medio_annuo_debito_e_cambi": 0.013057322662964997,
+   "lettura_prima": {
+    "giorni": 2036,
+    "sharpe": 1.1572975351014012,
+    "t_robusto": 3.5483568398631817,
+    "prob_spy": 0.9010065611132291,
+    "sharpe_spy": 0.7271542449375447,
+    "anni_non_positivi_oltre_contanti": [
+     2022
+    ],
+    "anni_non_positivi_sul_conto": [
+     2022
+    ],
+    "per_anno_conto": {
+     "2016": 0.008361026550538497,
+     "2017": 0.26824203399750757,
+     "2018": 0.06470330117144663,
+     "2019": 0.2774451374111633,
+     "2020": 0.37258118302145893,
+     "2021": 0.337854446383699,
+     "2022": -0.17071027311358278,
+     "2023": 0.3139104438454354,
+     "2024": 0.3100637561769679
+    },
+    "annuo_conto": 0.20657269475325157,
+    "discesa_max": -0.2426622537996247,
+    "mille": 4559.3238571370875,
+    "eq_min": 0.987922018571305,
+    "spy_annuo": 0.1474592759594353,
+    "spy_discesa": -0.3371725559557691,
+    "passa_esame": false,
+    "motivi": [
+     "anni non positivi 2022"
+    ],
+    "regola_proprietario": true,
+    "giorno_peggiore": -0.06057529324593538,
+    "giorno_migliore": 0.04118358374555466,
+    "chiusure_forzate_sotto_40": 0
+   },
+   "lettura_debito_prudente": {
+    "giorni": 2036,
+    "sharpe": 0.7522204073718103,
+    "t_robusto": 2.3000246161761884,
+    "prob_spy": 0.530085558492735,
+    "sharpe_spy": 0.7271542449375447,
+    "anni_non_positivi_oltre_contanti": [
+     2018,
+     2022
+    ],
+    "anni_non_positivi_sul_conto": [
+     2018,
+     2022
+    ],
+    "per_anno_conto": {
+     "2016": 0.004030636638155727,
+     "2017": 0.20107995501609777,
+     "2018": -0.005354937695916995,
+     "2019": 0.1983329078551188,
+     "2020": 0.2944464541999323,
+     "2021": 0.27228152604429834,
+     "2022": -0.22723266348490678,
+     "2023": 0.23094264894396144,
+     "2024": 0.22384946242439896
+    },
+    "annuo_conto": 0.13367931106470898,
+    "discesa_max": -0.2842238899544033,
+    "mille": 2755.7917114488164,
+    "eq_min": 0.9875085225266537,
+    "spy_annuo": 0.1474592759594353,
+    "spy_discesa": -0.3371725559557691,
+    "passa_esame": false,
+    "motivi": [
+     "anni non positivi 2018,2022",
+     "t robusto 2.30 sotto 3",
+     "probabilit\u00e0 contro lo SPY sotto 0,80"
+    ],
+    "regola_proprietario": false,
+    "giorno_peggiore": -0.06076562884328852,
+    "giorno_migliore": 0.040965520051682865,
+    "chiusure_forzate_sotto_40": 0
+   }
+  },
+  "base2_B": {
+   "giorni": 2036,
+   "sharpe": 1.0540245336530922,
+   "t_robusto": 3.200184771359194,
+   "prob_spy": 0.8315793020906198,
+   "sharpe_spy": 0.7271542449375447,
+   "anni_non_positivi_oltre_contanti": [
+    2022
+   ],
+   "anni_non_positivi_sul_conto": [
+    2022
+   ],
+   "per_anno_conto": {
+    "2016": 0.00822653864207612,
+    "2017": 0.2648676072690146,
+    "2018": 0.05271627187679018,
+    "2019": 0.16518284142084383,
+    "2020": 0.14599246763968265,
+    "2021": 0.30311811088910856,
+    "2022": -0.12981028398094696,
+    "2023": 0.15874945136474206,
+    "2024": 0.29164258519641617
+   },
+   "annuo_conto": 0.1476491914898137,
+   "discesa_max": -0.1745372270178126,
+   "mille": 3042.4258250077896,
+   "eq_min": 0.9879011462989411,
+   "spy_annuo": 0.1474592759594353,
+   "spy_discesa": -0.3371725559557691,
+   "passa_esame": false,
+   "motivi": [
+    "anni non positivi 2022"
+   ],
+   "regola_proprietario": true,
+   "giorno_peggiore": -0.05174392888586087,
+   "giorno_migliore": 0.032023396286599864,
+   "chiusure_forzate_sotto_40": 0,
+   "leva_max": 2.0,
+   "leva_media": 1.5380492406632655,
+   "giorni_a_leva_2": 1075,
+   "giorni_tagliati_alpaca": 22,
+   "debito_medio_annuo": 0.008235466779741421,
+   "costo_medio_annuo_debito_e_cambi": 0.008476556709956952,
+   "B_giorni_a_leva_1": 939,
+   "B_episodi": 4,
+   "lettura_prima": {
+    "giorni": 2036,
+    "sharpe": 1.0800447548465864,
+    "t_robusto": 3.2756553244685453,
+    "prob_spy": 0.8496476694497241,
+    "sharpe_spy": 0.7271542449375447,
+    "anni_non_positivi_oltre_contanti": [
+     2022
+    ],
+    "anni_non_positivi_sul_conto": [
+     2022
+    ],
+    "per_anno_conto": {
+     "2016": 0.008361026550538497,
+     "2017": 0.26824203399750757,
+     "2018": 0.05904552700735888,
+     "2019": 0.16598728914045746,
+     "2020": 0.1467584040923675,
+     "2021": 0.30326310904300646,
+     "2022": -0.1297919191852147,
+     "2023": 0.15887993669124922,
+     "2024": 0.3100637561769679
+    },
+    "annuo_conto": 0.15114264474043448,
+    "discesa_max": -0.17449932854243988,
+    "mille": 3118.061396918301,
+    "eq_min": 0.987922018571305,
+    "spy_annuo": 0.1474592759594353,
+    "spy_discesa": -0.3371725559557691,
+    "passa_esame": false,
+    "motivi": [
+     "anni non positivi 2022"
+    ],
+    "regola_proprietario": true,
+    "giorno_peggiore": -0.05174258592263388,
+    "giorno_migliore": 0.03208238537777145,
+    "chiusure_forzate_sotto_40": 0
+   },
+   "lettura_debito_prudente": {
+    "giorni": 2036,
+    "sharpe": 0.8078955110067607,
+    "t_robusto": 2.4692107206291936,
+    "prob_spy": 0.5950764720242416,
+    "sharpe_spy": 0.7271542449375447,
+    "anni_non_positivi_oltre_contanti": [
+     2018,
+     2022
+    ],
+    "anni_non_positivi_sul_conto": [
+     2018,
+     2022
+    ],
+    "per_anno_conto": {
+     "2016": 0.004030636638155727,
+     "2017": 0.20107995501609777,
+     "2018": -0.0018168631376489497,
+     "2019": 0.15527671992960324,
+     "2020": 0.13263066565914317,
+     "2021": 0.24509771635425892,
+     "2022": -0.1322358883353253,
+     "2023": 0.1584625659252501,
+     "2024": 0.22384946242439896
+    },
+    "annuo_conto": 0.11518040181599787,
+    "discesa_max": -0.18226406543919138,
+    "mille": 2412.7847437162704,
+    "eq_min": 0.9875085225266537,
+    "spy_annuo": 0.1474592759594353,
+    "spy_discesa": -0.3371725559557691,
+    "passa_esame": false,
+    "motivi": [
+     "anni non positivi 2018,2022",
+     "t robusto 2.47 sotto 3",
+     "probabilit\u00e0 contro lo SPY sotto 0,80"
+    ],
+    "regola_proprietario": false,
+    "giorno_peggiore": -0.05184968723998623,
+    "giorno_migliore": 0.031917013288208354,
+    "chiusure_forzate_sotto_40": 0
+   }
+  },
+  "base2_C": {
+   "giorni": 2036,
+   "sharpe": 1.2287458396749782,
+   "t_robusto": 3.743491927159725,
+   "prob_spy": 0.9322954227704555,
+   "sharpe_spy": 0.7271542449375447,
+   "anni_non_positivi_oltre_contanti": [
+    2016,
+    2022
+   ],
+   "anni_non_positivi_sul_conto": [
+    2016,
+    2022
+   ],
+   "per_anno_conto": {
+    "2016": -0.0011654854885039256,
+    "2017": 0.2648676072690146,
+    "2018": 0.045424678072529145,
+    "2019": 0.2646097691522582,
+    "2020": 0.3323723984298419,
+    "2021": 0.2679988276130081,
+    "2022": -0.09261153331473071,
+    "2023": 0.2822294061253281,
+    "2024": 0.2743255836440992
+   },
+   "annuo_conto": 0.19380458750897378,
+   "discesa_max": -0.18781569362151962,
+   "mille": 4183.808140200777,
+   "eq_min": 0.994056372909088,
+   "spy_annuo": 0.1474592759594353,
+   "spy_discesa": -0.3371725559557691,
+   "passa_esame": false,
+   "motivi": [
+    "anni non positivi 2016,2022"
+   ],
+   "regola_proprietario": true,
+   "giorno_peggiore": -0.05174392888586087,
+   "giorno_migliore": 0.036677284733195155,
+   "chiusure_forzate_sotto_40": 0,
+   "leva_max": 2.0,
+   "leva_media": 1.8182627021854907,
+   "giorni_a_leva_2": 1146,
+   "giorni_tagliati_alpaca": 23,
+   "debito_medio_annuo": 0.010075376515467969,
+   "costo_medio_annuo_debito_e_cambi": 0.011270275170321073,
+   "C_tagliata_a_2": 1167,
+   "C_tagliata_a_0": 0,
+   "lettura_prima": {
+    "giorni": 2036,
+    "sharpe": 1.2725494227959018,
+    "t_robusto": 3.8752858635938754,
+    "prob_spy": 0.9475263708729558,
+    "sharpe_spy": 0.7271542449375447,
+    "anni_non_positivi_oltre_contanti": [
+     2016,
+     2022
+    ],
+    "anni_non_positivi_sul_conto": [
+     2016,
+     2022
+    ],
+    "per_anno_conto": {
+     "2016": -0.0011444973612987352,
+     "2017": 0.26824203399750757,
+     "2018": 0.05238772078558562,
+     "2019": 0.2728883045717734,
+     "2020": 0.33340239787604475,
+     "2021": 0.26813668639918475,
+     "2022": -0.08814371280864786,
+     "2023": 0.2991073125662995,
+     "2024": 0.2906327504751314
+    },
+    "annuo_conto": 0.2008341034248029,
+    "discesa_max": -0.18716745155610448,
+    "mille": 4387.046946476548,
+    "eq_min": 0.994056372909088,
+    "spy_annuo": 0.1474592759594353,
+    "spy_discesa": -0.3371725559557691,
+    "passa_esame": false,
+    "motivi": [
+     "anni non positivi 2016,2022"
+    ],
+    "regola_proprietario": true,
+    "giorno_peggiore": -0.05174258592263388,
+    "giorno_migliore": 0.036733721833923545,
+    "chiusure_forzate_sotto_40": 0
+   },
+   "lettura_debito_prudente": {
+    "giorni": 2036,
+    "sharpe": 0.8839123823713086,
+    "t_robusto": 2.700396933283515,
+    "prob_spy": 0.6812503132817009,
+    "sharpe_spy": 0.7271542449375447,
+    "anni_non_positivi_oltre_contanti": [
+     2016,
+     2018,
+     2022
+    ],
+    "anni_non_positivi_sul_conto": [
+     2016,
+     2018,
+     2022
+    ],
+    "per_anno_conto": {
+     "2016": -0.0017909290440404346,
+     "2017": 0.20107995501609777,
+     "2018": -0.011856679103408485,
+     "2019": 0.19602328488736642,
+     "2020": 0.2903535859566919,
+     "2021": 0.21378771519720918,
+     "2022": -0.12448220138383659,
+     "2023": 0.22351390694222717,
+     "2024": 0.2122007521872229
+    },
+    "annuo_conto": 0.13996681116127285,
+    "discesa_max": -0.20518635695320386,
+    "mille": 2881.7275255641994,
+    "eq_min": 0.994056372909088,
+    "spy_annuo": 0.1474592759594353,
+    "spy_discesa": -0.3371725559557691,
+    "passa_esame": false,
+    "motivi": [
+     "anni non positivi 2016,2018,2022",
+     "t robusto 2.70 sotto 3",
+     "probabilit\u00e0 contro lo SPY sotto 0,80"
+    ],
+    "regola_proprietario": false,
+    "giorno_peggiore": -0.05184968723998623,
+    "giorno_migliore": 0.03654713445059406,
+    "chiusure_forzate_sotto_40": 0
+   }
+  },
+  "base2_D": {
+   "giorni": 2036,
+   "sharpe": 1.2092326626197594,
+   "t_robusto": 3.683255554245614,
+   "prob_spy": 0.9242299042278296,
+   "sharpe_spy": 0.7271542449375447,
+   "anni_non_positivi_oltre_contanti": [
+    2016,
+    2022
+   ],
+   "anni_non_positivi_sul_conto": [
+    2016,
+    2022
+   ],
+   "per_anno_conto": {
+    "2016": -0.0011654854885039256,
+    "2017": 0.2648676072690146,
+    "2018": 0.045424678072529145,
+    "2019": 0.2646097691522582,
+    "2020": 0.3323723984298419,
+    "2021": 0.2679988276130081,
+    "2022": -0.09261153331473071,
+    "2023": 0.2822294061253281,
+    "2024": 0.23803566743132887
+   },
+   "annuo_conto": 0.1895432706889777,
+   "discesa_max": -0.18781569362151962,
+   "mille": 4064.6627280651896,
+   "eq_min": 0.994056372909088,
+   "spy_annuo": 0.1474592759594353,
+   "spy_discesa": -0.3371725559557691,
+   "passa_esame": false,
+   "motivi": [
+    "anni non positivi 2016,2022"
+   ],
+   "regola_proprietario": true,
+   "giorno_peggiore": -0.05174392888586087,
+   "giorno_migliore": 0.036677284733195155,
+   "chiusure_forzate_sotto_40": 0,
+   "leva_max": 2.0,
+   "leva_media": 1.8081132351572713,
+   "giorni_a_leva_2": 1126,
+   "giorni_tagliati_alpaca": 23,
+   "debito_medio_annuo": 0.009881670058218897,
+   "costo_medio_annuo_debito_e_cambi": 0.01110945817222769,
+   "D_scatti": 1,
+   "D_giorni_in_presa": 21,
+   "D_scatti_per_anno": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 1
+   },
+   "lettura_prima": {
+    "giorni": 2036,
+    "sharpe": 1.25221971423539,
+    "t_robusto": 3.814191726843609,
+    "prob_spy": 0.9406855853192153,
+    "sharpe_spy": 0.7271542449375447,
+    "anni_non_positivi_oltre_contanti": [
+     2016,
+     2022
+    ],
+    "anni_non_positivi_sul_conto": [
+     2016,
+     2022
+    ],
+    "per_anno_conto": {
+     "2016": -0.0011444973612987352,
+     "2017": 0.26824203399750757,
+     "2018": 0.05238772078558562,
+     "2019": 0.2728883045717734,
+     "2020": 0.33340239787604475,
+     "2021": 0.26813668639918475,
+     "2022": -0.08814371280864786,
+     "2023": 0.2991073125662995,
+     "2024": 0.25236196797111177
+    },
+    "annuo_conto": 0.19636848432013299,
+    "discesa_max": -0.18716745155610448,
+    "mille": 4256.9590345885845,
+    "eq_min": 0.994056372909088,
+    "spy_annuo": 0.1474592759594353,
+    "spy_discesa": -0.3371725559557691,
+    "passa_esame": false,
+    "motivi": [
+     "anni non positivi 2016,2022"
+    ],
+    "regola_proprietario": true,
+    "giorno_peggiore": -0.05174258592263388,
+    "giorno_migliore": 0.036733721833923545,
+    "chiusure_forzate_sotto_40": 0
+   },
+   "lettura_debito_prudente": {
+    "giorni": 2036,
+    "sharpe": 0.8658122951657995,
+    "t_robusto": 2.64341278903219,
+    "prob_spy": 0.6614476419047848,
+    "sharpe_spy": 0.7271542449375447,
+    "anni_non_positivi_oltre_contanti": [
+     2016,
+     2018,
+     2022
+    ],
+    "anni_non_positivi_sul_conto": [
+     2016,
+     2018,
+     2022
+    ],
+    "per_anno_conto": {
+     "2016": -0.0017909290440404346,
+     "2017": 0.20107995501609777,
+     "2018": -0.011856679103408485,
+     "2019": 0.19602328488736642,
+     "2020": 0.2903535859566919,
+     "2021": 0.21378771519720918,
+     "2022": -0.12448220138383659,
+     "2023": 0.22351390694222717,
+     "2024": 0.1823893092738773
+    },
+    "annuo_conto": 0.1364588872643009,
+    "discesa_max": -0.20518635695320386,
+    "mille": 2810.857700194792,
+    "eq_min": 0.994056372909088,
+    "spy_annuo": 0.1474592759594353,
+    "spy_discesa": -0.3371725559557691,
+    "passa_esame": false,
+    "motivi": [
+     "anni non positivi 2016,2018,2022",
+     "t robusto 2.64 sotto 3",
+     "probabilit\u00e0 contro lo SPY sotto 0,80"
+    ],
+    "regola_proprietario": false,
+    "giorno_peggiore": -0.05184968723998623,
+    "giorno_migliore": 0.03654713445059406,
+    "chiusure_forzate_sotto_40": 0
+   }
+  }
+ }
+}
