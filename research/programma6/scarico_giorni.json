@@ -9387,10 +9387,10 @@
 "ultimo": "LDOUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 69,
+"file": 70,
 "primo": "LDOUSDT-1d-2022-09.zip",
-"sha256": "1dc05bd50e6a311ff4c2ac6f340f68a8defeadae4e3928a93bbfc96ae6be8461",
-"ultimo": "LDOUSDT-1d-2026-12-18.zip"
+"sha256": "226f44843c84c537ee5f9d09d1bb8ca44cdcb17a795f257f0ab97b17fb75202a",
+"ultimo": "LDOUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -9487,10 +9487,10 @@
 "ultimo": "LINAUSDT-fundingRate-2025-06.zip"
 },
 "giorni": {
-"file": 87,
+"file": 88,
 "primo": "LINAUSDT-1d-2021-03.zip",
-"sha256": "7cfee65bf383a5b425cd986295bdb613ca60f897e7f76216cb1931f191b1daf3",
-"ultimo": "LINAUSDT-1d-2026-12-18.zip"
+"sha256": "c7b83fd09a21c091a08a45a343cd1b8f44e1a57d32cac74e33b7d40d6b26f2e1",
+"ultimo": "LINAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -9527,10 +9527,10 @@
 "ultimo": "LINKUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 101,
+"file": 102,
 "primo": "LINKUSDT-1d-2020-01.zip",
-"sha256": "5cc01702f2762c1c8d912b31b3180f40abb8329b4de727323e608fa259b25c02",
-"ultimo": "LINKUSDT-1d-2026-12-18.zip"
+"sha256": "c3b4a056bfd01951fb8d90270bdd3328cb4afc53c1edc5c4c11f98418ac7771b",
+"ultimo": "LINKUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -9627,10 +9627,10 @@
 "ultimo": "LOKAUSDT-fundingRate-2025-07.zip"
 },
 "giorni": {
-"file": 45,
+"file": 46,
 "primo": "LOKAUSDT-1d-2024-09.zip",
-"sha256": "051cbe1b8f30941a502775ec34272495c688790a4992a886cbcfd536d0a90304",
-"ultimo": "LOKAUSDT-1d-2026-12-18.zip"
+"sha256": "7fc9160b3f170ffce95b2c6d098b87116373f8156b35b49bb79e7989204708e8",
+"ultimo": "LOKAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -9707,10 +9707,10 @@
 "ultimo": "LRCUSDT-fundingRate-2026-03.zip"
 },
 "giorni": {
-"file": 92,
+"file": 93,
 "primo": "LRCUSDT-1d-2020-10.zip",
-"sha256": "0af3214e84bec2e98d9c8b38b6ee248661406ed7a374adfcdd55fee140237576",
-"ultimo": "LRCUSDT-1d-2026-12-18.zip"
+"sha256": "c65f8b28f2b6efef582bae9c83f3135c837fdd8154a1f65692ea7f84b035aeba",
+"ultimo": "LRCUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -9787,10 +9787,10 @@
 "ultimo": "LUMIAUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 42,
+"file": 43,
 "primo": "LUMIAUSDT-1d-2024-12.zip",
-"sha256": "30ff6f8d6c41a14dc22ca2dae380839aeaa876ec81f06fea1e7a81dad03b161f",
-"ultimo": "LUMIAUSDT-1d-2026-12-18.zip"
+"sha256": "a4bbbcdd95e3a6b458567e467c8dec6cbe8451670e26dfff23e8eb9d6ffa652b",
+"ultimo": "LUMIAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -9947,10 +9947,10 @@
 "ultimo": "MANTAUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 53,
+"file": 54,
 "primo": "MANTAUSDT-1d-2024-01.zip",
-"sha256": "9f1009b7343f91d9132a09b1ad337fc04f308067f206df608556adbe93d6d988",
-"ultimo": "MANTAUSDT-1d-2026-12-18.zip"
+"sha256": "f298f4b54998c01cd7ce0ea598762b317cf650dcb521fb3e6db4a857758013a9",
+"ultimo": "MANTAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -10027,10 +10027,10 @@
 "ultimo": "MASKUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 82,
+"file": 83,
 "primo": "MASKUSDT-1d-2021-08.zip",
-"sha256": "e9bbef571950ab1c7cd7be19989899d3c1c3482dc46cba79b1423ac3ca363b03",
-"ultimo": "MASKUSDT-1d-2026-12-18.zip"
+"sha256": "7db7185d59336710162aa53b2da6793346b443ecfaf4047552149d5aa3fafd5a",
+"ultimo": "MASKUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -10087,10 +10087,10 @@
 "ultimo": "MAVUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 60,
+"file": 61,
 "primo": "MAVUSDT-1d-2023-06.zip",
-"sha256": "66744e67f8899514d153bebaf3375ac9b81d70db4a5bde7f09bc86c1447f03cd",
-"ultimo": "MAVUSDT-1d-2026-12-18.zip"
+"sha256": "eeea41e7baad178dc8b549c66ab25a24e3a3df041096e2ca6ebfa7a7631e9d61",
+"ultimo": "MAVUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -10167,10 +10167,10 @@
 "ultimo": "MDBUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 21,
+"file": 22,
 "primo": "MDBUSDT-1d-2026-09.zip",
-"sha256": "22df48a4b39ede0b4aa6bac5306f12311a8c54f42ff1d2a57440d9524b53672d",
-"ultimo": "MDBUSDT-1d-2026-12-18.zip"
+"sha256": "4471433a634c84bf94428964206e66e82041781e1ebb904fb651800f45460019",
+"ultimo": "MDBUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -10247,10 +10247,10 @@
 "ultimo": "MELANIAUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 41,
+"file": 42,
 "primo": "MELANIAUSDT-1d-2025-01.zip",
-"sha256": "f54588294d16767cd5a427bbc419002fd5a3d10277f056a06bfae766da1ac4d0",
-"ultimo": "MELANIAUSDT-1d-2026-12-18.zip"
+"sha256": "833d919c59dca3f7aa8df62ff353cb700f993f1f861e144ed9edbe524ecbccca",
+"ultimo": "MELANIAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -10327,10 +10327,10 @@
 "ultimo": "MERLUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 37,
+"file": 38,
 "primo": "MERLUSDT-1d-2025-05.zip",
-"sha256": "0ec3c35942e89fd3cf95f0af7c27db559f0a73295fdfda82d0f11f9d0e11bab8",
-"ultimo": "MERLUSDT-1d-2026-12-18.zip"
+"sha256": "f813e4cdd5143feb2f9aa6f52f687f9fa16122d75337bfaa103b795c9e9d5395",
+"ultimo": "MERLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -10447,10 +10447,10 @@
 "ultimo": "MILKUSDT-fundingRate-2025-12.zip"
 },
 "giorni": {
-"file": 37,
+"file": 38,
 "primo": "MILKUSDT-1d-2025-05.zip",
-"sha256": "4c24701026a7ba463fb2f77e0e48f06dea8a611e9122865727667289ad93cd56",
-"ultimo": "MILKUSDT-1d-2026-12-18.zip"
+"sha256": "541dcea35ff244da3ce9d60f62a183f32d65bdcce8489a8d2b03d37ffd7111c9",
+"ultimo": "MILKUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -10507,10 +10507,10 @@
 "ultimo": "MIRAUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 33,
+"file": 34,
 "primo": "MIRAUSDT-1d-2025-09.zip",
-"sha256": "78b40d92dcdda3cf5e6c91330707d805e694196e11aa804b34456685077e3203",
-"ultimo": "MIRAUSDT-1d-2026-12-18.zip"
+"sha256": "e59efeaf9015a97856d75612506e78a09af0f8b22a0a6708d47fd1fc6d6d9ce6",
+"ultimo": "MIRAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -10627,10 +10627,10 @@
 "ultimo": "MONUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 32,
+"file": 33,
 "primo": "MONUSDT-1d-2025-10.zip",
-"sha256": "626119cca557c0c2a3aa42911e11e6be6313df4a7f6ffff5a1bdef6ce9457c37",
-"ultimo": "MONUSDT-1d-2026-12-18.zip"
+"sha256": "3f2c5528e05c7d28365eea65479ea24ddc814738978101abe374bc1f0ed7d515",
+"ultimo": "MONUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -10707,10 +10707,10 @@
 "ultimo": "MOVEUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 42,
+"file": 43,
 "primo": "MOVEUSDT-1d-2024-12.zip",
-"sha256": "1d9eddb3d920066ace8f834d9c95375f64ae4d44485f2280f0b6285c2d570c5d",
-"ultimo": "MOVEUSDT-1d-2026-12-18.zip"
+"sha256": "becf9c7587f8fe5da422df1eddadaa4158b1f17acc4be90dc01cb46b07dffffc",
+"ultimo": "MOVEUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -10767,10 +10767,10 @@
 "ultimo": "MRKUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 22,
+"file": 23,
 "primo": "MRKUSDT-1d-2026-08.zip",
-"sha256": "f7ad949fd937fca49ac2ab7b15718ebca32b5f138ee72b85d351f13b537ad55a",
-"ultimo": "MRKUSDT-1d-2026-12-18.zip"
+"sha256": "2871556a89c849477bc6847b0cee17debb679e4e2dc9c6130e37a65fe29084db",
+"ultimo": "MRKUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -10787,10 +10787,10 @@
 "ultimo": "MRNAUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 22,
+"file": 23,
 "primo": "MRNAUSDT-1d-2026-08.zip",
-"sha256": "3d76039b01809e8d238a8815cc1b4a31bc8b77282d6acfcb923c9b72b39d55b3",
-"ultimo": "MRNAUSDT-1d-2026-12-18.zip"
+"sha256": "26aea5e4fe44c49217e9280b90363787df7ba3349d0ebb0ca1fd0d12e7464980",
+"ultimo": "MRNAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -10827,10 +10827,10 @@
 "ultimo": "MSFTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 26,
+"file": 27,
 "primo": "MSFTUSDT-1d-2026-04.zip",
-"sha256": "829b00db3a44063223f777ecb3a266353b01622ada59d906adf8902981a575b0",
-"ultimo": "MSFTUSDT-1d-2026-12-18.zip"
+"sha256": "c8eac6d6ba6c8158e8d09b69766ee770b4febfffa8cb374e4da344d96d1b199a",
+"ultimo": "MSFTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -10907,10 +10907,10 @@
 "ultimo": "MUBARAKUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 39,
+"file": 40,
 "primo": "MUBARAKUSDT-1d-2025-03.zip",
-"sha256": "921f4747d8864b2a0d61b6ebb9108e6e56e3edafefcc6309e53475a0decb7e64",
-"ultimo": "MUBARAKUSDT-1d-2026-12-18.zip"
+"sha256": "70806dea97ef4cbeebcf27c29d2c3ce0c412543dc92d215574f968a81cc083d5",
+"ultimo": "MUBARAKUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -10967,10 +10967,10 @@
 "ultimo": "MUUUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "MUUUSDT-1d-2026-07.zip",
-"sha256": "b6956903e119af3ed149c10ef427a02cea04fbee24df5233df9b284ac1bac84b",
-"ultimo": "MUUUSDT-1d-2026-12-18.zip"
+"sha256": "b6041a757d6dbf63ce25f2e80d6f24457f9ab4361fec35c55bea921826e4e969",
+"ultimo": "MUUUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -10987,10 +10987,10 @@
 "ultimo": "MVLLUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 24,
+"file": 25,
 "primo": "MVLLUSDT-1d-2026-06.zip",
-"sha256": "20e71f7d91370a9cfe56aed0251534457319719298f54aa6d4b730051571461f",
-"ultimo": "MVLLUSDT-1d-2026-12-18.zip"
+"sha256": "45db52100ae921791130e460fc16421c6ef75cd927dacca9dde22dfb9d9b96ca",
+"ultimo": "MVLLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -11027,10 +11027,10 @@
 "ultimo": "MYXUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 36,
+"file": 37,
 "primo": "MYXUSDT-1d-2025-06.zip",
-"sha256": "692fafd4d91b6d171d08c3a802b2f8f73afd6a7eb2bbf5e5c740a4ca5c30bd8f",
-"ultimo": "MYXUSDT-1d-2026-12-18.zip"
+"sha256": "127ca1cb59b7f4bc135b01be7156ab2e46839ab3ef39cfef26f857ef555ef667",
+"ultimo": "MYXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -11107,10 +11107,10 @@
 "ultimo": "NBISUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 25,
+"file": 26,
 "primo": "NBISUSDT-1d-2026-05.zip",
-"sha256": "2252dea60f903369063d39cd3c269541065a25aa2f202ec1533caad9514abbe7",
-"ultimo": "NBISUSDT-1d-2026-12-18.zip"
+"sha256": "d8576759ed130c0a0a55a4480a8fc0d47b3ca9fda59c1ff3f3451efec8b60619",
+"ultimo": "NBISUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -11127,10 +11127,10 @@
 "ultimo": "NEARUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 92,
+"file": 93,
 "primo": "NEARUSDT-1d-2020-10.zip",
-"sha256": "bc0fd1e3319eb391e3a47d28d4c9baa768b25d76cbc5cc8505427a06f02aec8b",
-"ultimo": "NEARUSDT-1d-2026-12-18.zip"
+"sha256": "86612100e5903264ce42fa6315df504bca02a87b25ee8bba717b9ed6b831d469",
+"ultimo": "NEARUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -11147,10 +11147,10 @@
 "ultimo": "NEIROETHUSDT-fundingRate-2025-09.zip"
 },
 "giorni": {
-"file": 45,
+"file": 46,
 "primo": "NEIROETHUSDT-1d-2024-09.zip",
-"sha256": "74bafb8b8829af1eaea40153c589935562a83bb346b726b603d068e8b0b0a043",
-"ultimo": "NEIROETHUSDT-1d-2026-12-18.zip"
+"sha256": "19e510927e41310267661a6a483021d9d5feecf3fa5d3e566e3c410421fdc7aa",
+"ultimo": "NEIROETHUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -11247,10 +11247,10 @@
 "ultimo": "NFLXUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 24,
+"file": 25,
 "primo": "NFLXUSDT-1d-2026-06.zip",
-"sha256": "ecf9136972fc292ee764e0ec17dfc4f47343aeacaeae9ce7f26e43730dbce7cf",
-"ultimo": "NFLXUSDT-1d-2026-12-18.zip"
+"sha256": "c9799128ce76def26c481ef65be649c9a305399ccfabea1e1e3a31beed46ea1a",
+"ultimo": "NFLXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -11307,10 +11307,10 @@
 "ultimo": "NILUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 39,
+"file": 40,
 "primo": "NILUSDT-1d-2025-03.zip",
-"sha256": "390ed828025cae37335471187b83f8a9c22a8312077a9f21a5635684a0732d05",
-"ultimo": "NILUSDT-1d-2026-12-18.zip"
+"sha256": "97a655a62375010a468c17b7d038e545e502dd649601858ddc91a6a0f0c3eded",
+"ultimo": "NILUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -11327,10 +11327,10 @@
 "ultimo": "NIOUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 19,
+"file": 20,
 "primo": "NIOUSDT-1d-2026-11.zip",
-"sha256": "33b648a8bae04cb4af1e8eee9daf6fdfa051401c6fc6e339d09eeac836b3d4b4",
-"ultimo": "NIOUSDT-1d-2026-12-18.zip"
+"sha256": "bf4214ddf89ac92c4ed3db65d0efd977105027328cc62801b96d41cf61ff8d85",
+"ultimo": "NIOUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -11367,10 +11367,10 @@
 "ultimo": "NKNUSDT-fundingRate-2026-02.zip"
 },
 "giorni": {
-"file": 86,
+"file": 87,
 "primo": "NKNUSDT-1d-2021-04.zip",
-"sha256": "fa1d050d959f5a647eb4fa2c0bc4cc5f2adb9ec5d4c0b7cd84a36044b5ee8802",
-"ultimo": "NKNUSDT-1d-2026-12-18.zip"
+"sha256": "e9b0b56580560a0bc8a426274b10310ebc5c4ea815b021c4affa98d2a273b343",
+"ultimo": "NKNUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -11447,10 +11447,10 @@
 "ultimo": "NOTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 49,
+"file": 50,
 "primo": "NOTUSDT-1d-2024-05.zip",
-"sha256": "9199fc6331f9fb0a62a5b0d5ea3ec445d0a5c64645fa2267b48ce9b7f102d3ca",
-"ultimo": "NOTUSDT-1d-2026-12-18.zip"
+"sha256": "18dddae9b6d11568a7bbad8f77f4a4eb8063dcd6b59f944a6ab1a6ac1073ead2",
+"ultimo": "NOTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -11507,10 +11507,10 @@
 "ultimo": "NULSUSDT-fundingRate-2025-06.zip"
 },
 "giorni": {
-"file": 46,
+"file": 47,
 "primo": "NULSUSDT-1d-2024-08.zip",
-"sha256": "4747183c71056ed294d952e82e27f59dc152fe85373f663cc58d2533044ef120",
-"ultimo": "NULSUSDT-1d-2026-12-18.zip"
+"sha256": "1f3f89b9caad8831f501054cf429c8cf333360b40800fb238e1f3121e6214ee7",
+"ultimo": "NULSUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -11527,10 +11527,10 @@
 "ultimo": "NUUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 24,
+"file": 25,
 "primo": "NUUSDT-1d-2021-10.zip",
-"sha256": "754d87f57ed4a6c11110282249f4ee9f95ba5025db54ab86708014f407dfa87b",
-"ultimo": "NUUSDT-1d-2026-12-18.zip"
+"sha256": "2719c8ee9cde9ea46a8e94008f70588da95eaa293bd07b59b20233812c3c29eb",
+"ultimo": "NUUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -11567,10 +11567,10 @@
 "ultimo": "NVDLUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 21,
+"file": 22,
 "primo": "NVDLUSDT-1d-2026-09.zip",
-"sha256": "659899310647804e3cd6280ed3dae55ede04fa8ce5e3cdb16f16d0273df35830",
-"ultimo": "NVDLUSDT-1d-2026-12-18.zip"
+"sha256": "49362f23dc1b31c64a6293f47491c637175522e49be10c3216989410a69f378e",
+"ultimo": "NVDLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -11627,10 +11627,10 @@
 "ultimo": "OBOLUSDT-fundingRate-2025-12.zip"
 },
 "giorni": {
-"file": 37,
+"file": 38,
 "primo": "OBOLUSDT-1d-2025-05.zip",
-"sha256": "a20c7deef42a40c02827eadabad28fcaa9944a069d5e6fc1eda5a8c46cc831d4",
-"ultimo": "OBOLUSDT-1d-2026-12-18.zip"
+"sha256": "8f4f95d4134b5e18dbe3e2d903716d044a13421edcf7b1ba9f1b50bfb30489a7",
+"ultimo": "OBOLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -11687,10 +11687,10 @@
 "ultimo": "OGUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 37,
+"file": 38,
 "primo": "OGUSDT-1d-2025-05.zip",
-"sha256": "4919a269277cdf36260148ce3555b93bcf5aece7eb8877b0d8abe5188e5d0412",
-"ultimo": "OGUSDT-1d-2026-12-18.zip"
+"sha256": "a7b08ced1114fbe33a91f7e0fd520a301750ec980303b255d61508a4c0390bd2",
+"ultimo": "OGUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -11707,10 +11707,10 @@
 "ultimo": "OKLOUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 21,
+"file": 22,
 "primo": "OKLOUSDT-1d-2026-09.zip",
-"sha256": "b5b876564ef6257ed73abb3f4a3d14b0c28fc9e66d102e44630a6e54aaa8d0ed",
-"ultimo": "OKLOUSDT-1d-2026-12-18.zip"
+"sha256": "2205ab5144a71a8b2c8ddc2f5ebfdff075f1589009bab5ced87ef5ef63b12dac",
+"ultimo": "OKLOUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -11747,10 +11747,10 @@
 "ultimo": "OMGUSDT-fundingRate-2025-06.zip"
 },
 "giorni": {
-"file": 95,
+"file": 96,
 "primo": "OMGUSDT-1d-2020-07.zip",
-"sha256": "3e057b0f4199b84f3915063209a2f3669132afd3941c3fb71f07f27347e24c36",
-"ultimo": "OMGUSDT-1d-2026-12-18.zip"
+"sha256": "43d0541cb862f3abab97917953f1210df283698073366703f32fd3db907235e8",
+"ultimo": "OMGUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -11827,10 +11827,10 @@
 "ultimo": "ONDSUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 24,
+"file": 25,
 "primo": "ONDSUSDT-1d-2026-06.zip",
-"sha256": "353829f23eb509bce780d501ca23b1a6e34b246c16af14dfebf235c912d25870",
-"ultimo": "ONDSUSDT-1d-2026-12-18.zip"
+"sha256": "88c92bd59e7e62b4b88dac44c7fadccbc52d060c568255deefdaff88c6454f60",
+"ultimo": "ONDSUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -11887,10 +11887,10 @@
 "ultimo": "ONTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 100,
+"file": 101,
 "primo": "ONTUSDT-1d-2020-02.zip",
-"sha256": "6402e960f833a75576df8d12dc7ee7232ea8a91efccff089821d3a2013c3fee7",
-"ultimo": "ONTUSDT-1d-2026-12-18.zip"
+"sha256": "51e1818766761513b7e4989da8174b1ac3c6ea7187899740dd671a7cbdafcc21",
+"ultimo": "ONTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -11907,10 +11907,10 @@
 "ultimo": "ONUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 32,
+"file": 33,
 "primo": "ONUSDT-1d-2025-10.zip",
-"sha256": "49f875c18bbb990deb2c2d412bf180a5bc2a85a895bf8234d9b7f1a692e7e03a",
-"ultimo": "ONUSDT-1d-2026-12-18.zip"
+"sha256": "6548bd1c47d3b2a003ec3c2ae482632d478762c493723fe080aae67095725c91",
+"ultimo": "ONUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -11947,10 +11947,10 @@
 "ultimo": "OPENUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 33,
+"file": 34,
 "primo": "OPENUSDT-1d-2025-09.zip",
-"sha256": "66aa503f6217cde7f43a2a1cfac2691c2a0a77d262637962f84a55c5f815e057",
-"ultimo": "OPENUSDT-1d-2026-12-18.zip"
+"sha256": "627cedda1a6fd92e96d9312959b8aff89d85528d1a7a2620cb8cda6c3617586b",
+"ultimo": "OPENUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12027,10 +12027,10 @@
 "ultimo": "ORBSUSDT-fundingRate-2025-06.zip"
 },
 "giorni": {
-"file": 56,
+"file": 57,
 "primo": "ORBSUSDT-1d-2023-10.zip",
-"sha256": "9f0cf4d811d9fb4b9332dbfffdef97d685b678460a97f162f255b45d4dd1582d",
-"ultimo": "ORBSUSDT-1d-2026-12-18.zip"
+"sha256": "1b74d0924bf39a134ef4afeda3772fe044dfcae939be675b1c30c1f9e131234a",
+"ultimo": "ORBSUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -12087,10 +12087,10 @@
 "ultimo": "ORDERUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 33,
+"file": 34,
 "primo": "ORDERUSDT-1d-2025-09.zip",
-"sha256": "2d5ce41a8c4caeab5ea3a1b86070ef306fb5d9e040d414bea595b6c7a8675a7a",
-"ultimo": "ORDERUSDT-1d-2026-12-18.zip"
+"sha256": "d3d4192c83b98326f9bcd4d272ef42902273da099200c88536fa236223d99c7a",
+"ultimo": "ORDERUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12127,10 +12127,10 @@
 "ultimo": "OURAUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 21,
+"file": 22,
 "primo": "OURAUSDT-1d-2026-09.zip",
-"sha256": "923919cae0c2c7a65b2ee4a549e9a9ed884c76485531dfe42ec4245164fb1e9b",
-"ultimo": "OURAUSDT-1d-2026-12-18.zip"
+"sha256": "867e75f1bb153111a68165c7cb56eb0288bace753d6827a7fcfabce77e90869a",
+"ultimo": "OURAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12207,10 +12207,10 @@
 "ultimo": "PANWUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "PANWUSDT-1d-2026-07.zip",
-"sha256": "c997a0d05d665ccfcfd9becfcb8c3ce8511b0b4302868c26287f5ec37bbe7f8a",
-"ultimo": "PANWUSDT-1d-2026-12-18.zip"
+"sha256": "f5aa7a98a13e5fbc6e39e36de2c5cbdfc226603938cf35ae13ee940cfd040f10",
+"ultimo": "PANWUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12267,10 +12267,10 @@
 "ultimo": "PAXGUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 39,
+"file": 40,
 "primo": "PAXGUSDT-1d-2025-03.zip",
-"sha256": "22cac4f9adbf614630bfac36a70c13df2e4d5026f3f3ac7a27c38ce02916b940",
-"ultimo": "PAXGUSDT-1d-2026-12-18.zip"
+"sha256": "5dedef1990a2c896dd1a77eb2bbc0c79e66f5b4e8b96222f8e1e78ae46973332",
+"ultimo": "PAXGUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12287,10 +12287,10 @@
 "ultimo": "PAYPUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 27,
+"file": 28,
 "primo": "PAYPUSDT-1d-2026-03.zip",
-"sha256": "ba35c074b9ada27348675b0cad4fecd0f65b017685863ef3db7c5f39b9f14aef",
-"ultimo": "PAYPUSDT-1d-2026-12-18.zip"
+"sha256": "1b49fe0a17af127bba8166345c0aabc424c5ad773a0089e8a1affa5aa2c16e92",
+"ultimo": "PAYPUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12307,10 +12307,10 @@
 "ultimo": "PDDUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 22,
+"file": 23,
 "primo": "PDDUSDT-1d-2026-08.zip",
-"sha256": "ce10ed51c4a9db93b71bcee4bb324b27f70173e3dedd553fd26fd6a9f1b54ce8",
-"ultimo": "PDDUSDT-1d-2026-12-18.zip"
+"sha256": "72bf86754d6d2c8fc3eda85c7dd1b3536285e2d16f5f6ff08150ec461e72b179",
+"ultimo": "PDDUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12327,10 +12327,10 @@
 "ultimo": "PENDLEUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 59,
+"file": 60,
 "primo": "PENDLEUSDT-1d-2023-07.zip",
-"sha256": "1727d2f5d780ee68b49987390fbb69c7fdda599dd6847341e7ec3afcc9ef8f36",
-"ultimo": "PENDLEUSDT-1d-2026-12-18.zip"
+"sha256": "a8cb53f9b67bcbe643a9f4d623d2d6bf0fec212d2fdda46d9776cef89553c439",
+"ultimo": "PENDLEUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12387,10 +12387,10 @@
 "ultimo": "PEOPLEUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 78,
+"file": 79,
 "primo": "PEOPLEUSDT-1d-2021-12.zip",
-"sha256": "828640d9719a9c0c2de09e4976f9c919f1efa90e524f46c23a7e4363dfde495e",
-"ultimo": "PEOPLEUSDT-1d-2026-12-18.zip"
+"sha256": "192d244e57dddfa562169f4f2dfa77a1145c0a99790c82f6cbc72179b761b443",
+"ultimo": "PEOPLEUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12447,10 +12447,10 @@
 "ultimo": "PHAROSUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 25,
+"file": 26,
 "primo": "PHAROSUSDT-1d-2026-05.zip",
-"sha256": "56e5bdbf1fe527066139f582497be47296ca9a2a88697ffabde7542bc437c7a1",
-"ultimo": "PHAROSUSDT-1d-2026-12-18.zip"
+"sha256": "56a2af56a323bcef1450d1f4e9ecfc0fcba1629766ae446fef8901cea2f1ac4a",
+"ultimo": "PHAROSUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12467,10 +12467,10 @@
 "ultimo": "PHAUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 42,
+"file": 43,
 "primo": "PHAUSDT-1d-2024-12.zip",
-"sha256": "941dd65ae50e6b07e694310408411c56326bf81a0f21ca3e43277fff869e5d38",
-"ultimo": "PHAUSDT-1d-2026-12-18.zip"
+"sha256": "6a9d563fb4034a56b27ec075cd08abb724f982ee124b3b12b0812d3b281cde39",
+"ultimo": "PHAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12487,10 +12487,10 @@
 "ultimo": "PHBUSDT-fundingRate-2026-05.zip"
 },
 "giorni": {
-"file": 64,
+"file": 65,
 "primo": "PHBUSDT-1d-2023-02.zip",
-"sha256": "a542fa19eed1a8faaff91a9e729931993042464099ed5bd28b17e585cba3e674",
-"ultimo": "PHBUSDT-1d-2026-12-18.zip"
+"sha256": "983791eb3dc9dfdc97b8df9ab51d01191c1a26a4efdb7730aee0f96011972193",
+"ultimo": "PHBUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -12507,10 +12507,10 @@
 "ultimo": "PIEVERSEUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 31,
+"file": 32,
 "primo": "PIEVERSEUSDT-1d-2025-11.zip",
-"sha256": "87756a5c843399b456c3fd2301755d49f02a70939d20b87807a9f841a1ee5474",
-"ultimo": "PIEVERSEUSDT-1d-2026-12-18.zip"
+"sha256": "c4074019ea9cfc10851ea9042babf1f63d4b08b83d4d5e5e5ed1656eccd6940e",
+"ultimo": "PIEVERSEUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12567,10 +12567,10 @@
 "ultimo": "PLAYUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 35,
+"file": 36,
 "primo": "PLAYUSDT-1d-2025-07.zip",
-"sha256": "af5cdef7d1506e86a225c9ae6d7e0e648a95ed970b51f8cdeca6be6691d09b6d",
-"ultimo": "PLAYUSDT-1d-2026-12-18.zip"
+"sha256": "afaf3abbd6ce3d7c32e5a4da6ca1d60f65a0b619c180c54ec3a16aca989d150c",
+"ultimo": "PLAYUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12627,10 +12627,10 @@
 "ultimo": "PNUTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 43,
+"file": 44,
 "primo": "PNUTUSDT-1d-2024-11.zip",
-"sha256": "51678467325a8c7661c21798d43ef30ea4ad912975c14e01a6f1066012fd5932",
-"ultimo": "PNUTUSDT-1d-2026-12-18.zip"
+"sha256": "26573458b0e1fca158d52c47dca49997bdb53bda752f277d6c14285713aea389",
+"ultimo": "PNUTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12647,10 +12647,10 @@
 "ultimo": "POLUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 45,
+"file": 46,
 "primo": "POLUSDT-1d-2024-09.zip",
-"sha256": "2fe093d1f992a771bdd4982380508314ca63b41e7c220b0500cb77f93c655cf2",
-"ultimo": "POLUSDT-1d-2026-12-18.zip"
+"sha256": "c42e4d54dd5f2820d8accf67cb4f95360c835deb0aa62ef38adbb6799b5798aa",
+"ultimo": "POLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12667,10 +12667,10 @@
 "ultimo": "POLYXUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 56,
+"file": 57,
 "primo": "POLYXUSDT-1d-2023-10.zip",
-"sha256": "1959dc760331f068cb5de2c723d51919144540ce24b0ece3e3d214ff421b9f02",
-"ultimo": "POLYXUSDT-1d-2026-12-18.zip"
+"sha256": "5d423ae5cfda21b6e5922f2276ce49e355a381a630800def02a9e1a8f58d04fc",
+"ultimo": "POLYXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12687,10 +12687,10 @@
 "ultimo": "PONKEUSDT-fundingRate-2025-11.zip"
 },
 "giorni": {
-"file": 43,
+"file": 44,
 "primo": "PONKEUSDT-1d-2024-11.zip",
-"sha256": "4680d9e1ecf212323429cedc8985fce7fc8ff21bfa91fc8e68e1bda9f043230f",
-"ultimo": "PONKEUSDT-1d-2026-12-18.zip"
+"sha256": "5fcaa839809db68d042133afd579e8b950c315bd392a43d22fdbe0aebf4f6992",
+"ultimo": "PONKEUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -12747,10 +12747,10 @@
 "ultimo": "POPMARTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "POPMARTUSDT-1d-2026-07.zip",
-"sha256": "8426e75c702fdf517b23f08147dccecd4b2eec89b111450537851c4a13a97b6d",
-"ultimo": "POPMARTUSDT-1d-2026-12-18.zip"
+"sha256": "33934b893bdd8eb43c9137523bdc85425910652cdec25855b195a71a46621dd7",
+"ultimo": "POPMARTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12807,10 +12807,10 @@
 "ultimo": "POWERUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 30,
+"file": 31,
 "primo": "POWERUSDT-1d-2025-12.zip",
-"sha256": "4e8cb797be77496dd0c08f587293fd85499130d41eb35795d55f5bfe02d95200",
-"ultimo": "POWERUSDT-1d-2026-12-18.zip"
+"sha256": "902f4eb5806729bb560b4c9e621ccdb0a629b2a25b98841fb15f42904e55341a",
+"ultimo": "POWERUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12827,10 +12827,10 @@
 "ultimo": "POWRUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 56,
+"file": 57,
 "primo": "POWRUSDT-1d-2023-10.zip",
-"sha256": "07f213cf0c16499ac30f02b951aa7624cf684267967ea7dfe922e6e3445aa1a4",
-"ultimo": "POWRUSDT-1d-2026-12-18.zip"
+"sha256": "56f2e830980d81686a80d895d17bd911f6633022051ea5235b568ba73a217a22",
+"ultimo": "POWRUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12847,10 +12847,10 @@
 "ultimo": "PREDICTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 20,
+"file": 21,
 "primo": "PREDICTUSDT-1d-2026-10.zip",
-"sha256": "be2dec9b2c82eb25cb793d7beb315e454b47481b47615346d49d7ad0291e4c8a",
-"ultimo": "PREDICTUSDT-1d-2026-12-18.zip"
+"sha256": "19e11392da8d788e0aed1101e9b2abfc637558256e367c927c571cbd5fc6d1ff",
+"ultimo": "PREDICTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12867,10 +12867,10 @@
 "ultimo": "PRLUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 26,
+"file": 27,
 "primo": "PRLUSDT-1d-2026-04.zip",
-"sha256": "4c2f4f47fd8192ac608d5097a1f62b06ed141dd3a829573dfaaf1bfe7baedb32",
-"ultimo": "PRLUSDT-1d-2026-12-18.zip"
+"sha256": "3e9374ea8a465b5a63d352172ae4630ec8c9a7a4f27b1bc5b76e1cdcfcac1a14",
+"ultimo": "PRLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -12887,10 +12887,10 @@
 "ultimo": "PROMPTUSDT-fundingRate-2026-10.zip"
 },
 "giorni": {
-"file": 38,
+"file": 39,
 "primo": "PROMPTUSDT-1d-2025-04.zip",
-"sha256": "d3ba4d743612e0169ac992a220b62ce15486dfa00e2cf6a66edb25902d12e57f",
-"ultimo": "PROMPTUSDT-1d-2026-12-18.zip"
+"sha256": "461580bccad4ff38b693da03e96d5677a157020e2e0eca761c841cef86439f79",
+"ultimo": "PROMPTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 9,
@@ -12947,10 +12947,10 @@
 "ultimo": "PTBUSDT-fundingRate-2026-10.zip"
 },
 "giorni": {
-"file": 33,
+"file": 34,
 "primo": "PTBUSDT-1d-2025-09.zip",
-"sha256": "ecf275387917538d1cd6d490a534237775995bcacd6b63956582fda540cedc67",
-"ultimo": "PTBUSDT-1d-2026-12-18.zip"
+"sha256": "aef4537c62acb572d89ff188b5da12765022d5282877756d9fbe3f4368dfc390",
+"ultimo": "PTBUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 9,
@@ -13007,10 +13007,10 @@
 "ultimo": "PUMPUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 38,
+"file": 39,
 "primo": "PUMPUSDT-1d-2025-04.zip",
-"sha256": "3a966843de7eea6eaf0633cb359b0f383e1d11e3998f67e9b4183fab6387c3e1",
-"ultimo": "PUMPUSDT-1d-2026-12-18.zip"
+"sha256": "98f01075a657b3acacf34c8797bef9f6405ae57d640d7456f13164ef4f228a6c",
+"ultimo": "PUMPUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13027,10 +13027,10 @@
 "ultimo": "PUNDIXUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 38,
+"file": 39,
 "primo": "PUNDIXUSDT-1d-2025-04.zip",
-"sha256": "7e44224ed618f6a2293ccde28476c71a9fe344d8d7cb770f8dcf6408a1ecc856",
-"ultimo": "PUNDIXUSDT-1d-2026-12-18.zip"
+"sha256": "e026f7195209ec6062ff26b50c62030aa09e03b9ae7a91a8b36d018f814d50a8",
+"ultimo": "PUNDIXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13047,10 +13047,10 @@
 "ultimo": "PYPLUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "PYPLUSDT-1d-2026-07.zip",
-"sha256": "7b29f17095f6646fe80e4ad101c151583a1982f7ce413ca34c36ac42d7c7eefc",
-"ultimo": "PYPLUSDT-1d-2026-12-18.zip"
+"sha256": "91f164e694799460fdeaccd072147ea9fa46a54798fd03e085a1c7806be3267d",
+"ultimo": "PYPLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13067,10 +13067,10 @@
 "ultimo": "PYTHUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 55,
+"file": 56,
 "primo": "PYTHUSDT-1d-2023-11.zip",
-"sha256": "11d44c4d0c5a17315d11e74eaa422d24bcef700f234408dcdab46374539eaecd",
-"ultimo": "PYTHUSDT-1d-2026-12-18.zip"
+"sha256": "67f3735df15279246fd1950eb077dbbc0b9c46b16cf1391cfbcace7a6c916c06",
+"ultimo": "PYTHUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13127,10 +13127,10 @@
 "ultimo": "QNTXUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 25,
+"file": 26,
 "primo": "QNTXUSDT-1d-2026-05.zip",
-"sha256": "b42bd89f0fd1201f9b768d4bdbd65fb38e6ff6253a2d2e4d6b036add99a4464c",
-"ultimo": "QNTXUSDT-1d-2026-12-18.zip"
+"sha256": "f93be90ee4cd76db1ee8a2d956542d2f230262e5031b4682b8ecc10c3c7ccd77",
+"ultimo": "QNTXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13187,10 +13187,10 @@
 "ultimo": "QUICKUSDT-fundingRate-2025-11.zip"
 },
 "giorni": {
-"file": 45,
+"file": 46,
 "primo": "QUICKUSDT-1d-2024-09.zip",
-"sha256": "948f0564e317f15a5f8d7e531af012b01d13bef6fd5cb73afc3011427fff8baf",
-"ultimo": "QUICKUSDT-1d-2026-12-18.zip"
+"sha256": "4190d2d5ae732fc31dc68e1620d3528a1213c14b9533c6da1c2686ea00a79825",
+"ultimo": "QUICKUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -13207,10 +13207,10 @@
 "ultimo": "QUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 33,
+"file": 34,
 "primo": "QUSDT-1d-2025-09.zip",
-"sha256": "0229909c96834afe0194c597ff3f527a69910e0c322df1912c82d1c26efcf8fa",
-"ultimo": "QUSDT-1d-2026-12-18.zip"
+"sha256": "af84c3ef0cba016e972f7f234ff7df55bb502b9d71cb1d2b02a8610309acdce8",
+"ultimo": "QUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13227,10 +13227,10 @@
 "ultimo": "RADUSDT-fundingRate-2025-06.zip"
 },
 "giorni": {
-"file": 61,
+"file": 62,
 "primo": "RADUSDT-1d-2023-05.zip",
-"sha256": "706203315f22ef17afbbb63e8eab1939cbc94c96d4dc993fe8eb8c4b795ce9c1",
-"ultimo": "RADUSDT-1d-2026-12-18.zip"
+"sha256": "b635c22352be7ba402b538c7a3ff720216dfeeaa251554d9c5727beeebbb4d42",
+"ultimo": "RADUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -13247,10 +13247,10 @@
 "ultimo": "RAMUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 22,
+"file": 23,
 "primo": "RAMUSDT-1d-2026-08.zip",
-"sha256": "1ad66b90d339ce4b83454ad8c62675419b9f5118119c0b6ce2df676375513d9e",
-"ultimo": "RAMUSDT-1d-2026-12-18.zip"
+"sha256": "119d1e43910de03911e0a9357df7b3401cf01994c3795b80d9580a2f71715600",
+"ultimo": "RAMUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13267,10 +13267,10 @@
 "ultimo": "RAREUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 46,
+"file": 47,
 "primo": "RAREUSDT-1d-2024-08.zip",
-"sha256": "c6148badeebbfbd4a637a0747441cc671786b05e9b628dfc0f3b27fcef7e617e",
-"ultimo": "RAREUSDT-1d-2026-12-18.zip"
+"sha256": "12771f72ebce6b62d387cd5d6da7808c9106f5f46894d0d3d7e582ecd3b89043",
+"ultimo": "RAREUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13327,10 +13327,10 @@
 "ultimo": "RAYUSDT-fundingRate-2025-06.zip"
 },
 "giorni": {
-"file": 82,
+"file": 83,
 "primo": "RAYUSDT-1d-2021-08.zip",
-"sha256": "17160fc6dd5ba1902684a47607ebfb952d622d3a7eb0435b46ada85465033d67",
-"ultimo": "RAYUSDT-1d-2026-12-18.zip"
+"sha256": "c1c976ff454480fa29d366b6f238176f5a88d75d6646bdb2b5e8122129ac5cfc",
+"ultimo": "RAYUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -13347,10 +13347,10 @@
 "ultimo": "RDDTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 22,
+"file": 23,
 "primo": "RDDTUSDT-1d-2026-08.zip",
-"sha256": "922630a8a9216d04b502b4004b3005cac1d547cb5f3fcc94e31370dcaed107c3",
-"ultimo": "RDDTUSDT-1d-2026-12-18.zip"
+"sha256": "b44d99123b4fadac84598e8b3ff2f3f276d4c9dec33d3461ffe9ab81cb19ba1e",
+"ultimo": "RDDTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13367,10 +13367,10 @@
 "ultimo": "RDNTUSDT-fundingRate-2026-03.zip"
 },
 "giorni": {
-"file": 62,
+"file": 63,
 "primo": "RDNTUSDT-1d-2023-04.zip",
-"sha256": "aa92e23a881adc24d66e4f20fff159ff2d1e6b7369d088fb89b903d1024f60fa",
-"ultimo": "RDNTUSDT-1d-2026-12-18.zip"
+"sha256": "ac95ceeacca1f108ace5facb47ab99ff4dbd7c3e68d0820e239d3dd313c4c1cb",
+"ultimo": "RDNTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -13387,10 +13387,10 @@
 "ultimo": "RDWUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 20,
+"file": 21,
 "primo": "RDWUSDT-1d-2026-10.zip",
-"sha256": "1b256c8bf3f1e79a9970a940db78e18d9dc070018edbb63977f551b2c9b936b6",
-"ultimo": "RDWUSDT-1d-2026-12-18.zip"
+"sha256": "0e7f5764f479d5504e47c4ca67af34bb0fdef2061be2c03f97d6663c119806cb",
+"ultimo": "RDWUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13407,10 +13407,10 @@
 "ultimo": "RECALLUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 32,
+"file": 33,
 "primo": "RECALLUSDT-1d-2025-10.zip",
-"sha256": "b6f28c310796da19087fcc9ab21f6ebda02f191773835b945f96cf10b569453a",
-"ultimo": "RECALLUSDT-1d-2026-12-18.zip"
+"sha256": "cfa2ac8f139d917d8f21ba794401c3a7698fb392cbcdd49a17e3fe1af87aaaf3",
+"ultimo": "RECALLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13427,10 +13427,10 @@
 "ultimo": "REDUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 39,
+"file": 40,
 "primo": "REDUSDT-1d-2025-03.zip",
-"sha256": "905c0f409496704bb8fddefcc5b2c193a473508ed90eef9e0303f93ea1b2bf6c",
-"ultimo": "REDUSDT-1d-2026-12-18.zip"
+"sha256": "3d97c35ef53cf9a522e5421d7fb72b02d3627c2c5524d95face6f206babd9908",
+"ultimo": "REDUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13447,10 +13447,10 @@
 "ultimo": "REEFUSDT-fundingRate-2025-06.zip"
 },
 "giorni": {
-"file": 88,
+"file": 89,
 "primo": "REEFUSDT-1d-2021-02.zip",
-"sha256": "9f1e6405d71817fe5de661416f0018c11a554c4a0c7a8c4090507c270568b80a",
-"ultimo": "REEFUSDT-1d-2026-12-18.zip"
+"sha256": "a881e2647b3907146588ce11c6065c3195cb6ad93aedffecb0ceb42cf472cf9e",
+"ultimo": "REEFUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -13493,10 +13493,10 @@
 "ultimo": "RENDERUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "RENDERUSDT-1h-2026-12-01.zip",
-"sha256": "c841deae780f63f3708eafee1ff3323515633a2c8588f9a433c5c5ad7fab0f59",
-"ultimo": "RENDERUSDT-1h-2026-12-18.zip"
+"sha256": "a8fc5feaafbf5d5d0773acd780ac5dfc81f522100aac29bd1034e7637b618d23",
+"ultimo": "RENDERUSDT-1h-2026-12-19.zip"
 }
 },
 "RENUSDT": {
@@ -13507,10 +13507,10 @@
 "ultimo": "RENUSDT-fundingRate-2025-06.zip"
 },
 "giorni": {
-"file": 92,
+"file": 93,
 "primo": "RENUSDT-1d-2020-10.zip",
-"sha256": "bbc9e14e0b3926721aa06a0076f611f345223ea7cfdd3c46f998ad3bf33c6a7f",
-"ultimo": "RENUSDT-1d-2026-12-18.zip"
+"sha256": "30ce0057bec4461552a2aff5a946f838781c3e84375a771c3548493f680286d1",
+"ultimo": "RENUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -13547,10 +13547,10 @@
 "ultimo": "REUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 24,
+"file": 25,
 "primo": "REUSDT-1d-2026-06.zip",
-"sha256": "f7bfe9d59dce56b1836d66c58c10e2c1e247ffd2e7918dd2e65ad7d171e4061c",
-"ultimo": "REUSDT-1d-2026-12-18.zip"
+"sha256": "9d800714ec95b9c2474047e945abab047b7326c092105ce14af63837c4cd22bb",
+"ultimo": "REUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13567,10 +13567,10 @@
 "ultimo": "REZUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 50,
+"file": 51,
 "primo": "REZUSDT-1d-2024-04.zip",
-"sha256": "51334227d0069b7848a97967ad4fc986e4a39a91004444f2764b51bffd7bde9b",
-"ultimo": "REZUSDT-1d-2026-12-18.zip"
+"sha256": "a540a9c18fd98def392d6dc5b7c2919b57b26a1916a3aea728f54953e3f5aae0",
+"ultimo": "REZUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13587,10 +13587,10 @@
 "ultimo": "RIFUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 56,
+"file": 57,
 "primo": "RIFUSDT-1d-2023-10.zip",
-"sha256": "9e338e3856b5e87c3edfbb11c328089bf20e3d43b707e9ae56f4fb087393edaf",
-"ultimo": "RIFUSDT-1d-2026-12-18.zip"
+"sha256": "f13485f1836acb05f0761cf1417541ea841f2696636b067cb209aee7d10ad35e",
+"ultimo": "RIFUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13607,10 +13607,10 @@
 "ultimo": "RIVERUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 32,
+"file": 33,
 "primo": "RIVERUSDT-1d-2025-10.zip",
-"sha256": "da38d1bd6b3905fd10c26bd34aaffc8d9c2009624f87560445fd6617f7bf60b3",
-"ultimo": "RIVERUSDT-1d-2026-12-18.zip"
+"sha256": "8c6341156a36a1cb96965ea62a39fc009d6431d608f4f72d7246b1e417bc2829",
+"ultimo": "RIVERUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13627,10 +13627,10 @@
 "ultimo": "RIVNUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 24,
+"file": 25,
 "primo": "RIVNUSDT-1d-2026-06.zip",
-"sha256": "08decbbba69534102a168ffd81692979ef6088b6985d91ea2780429a4b81569e",
-"ultimo": "RIVNUSDT-1d-2026-12-18.zip"
+"sha256": "1dd717db1bf00fa848c4d5ec7ae1dbb9a7f6b3d2fa4edd762003d6b9c090028e",
+"ultimo": "RIVNUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13647,10 +13647,10 @@
 "ultimo": "RKLBUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 25,
+"file": 26,
 "primo": "RKLBUSDT-1d-2026-05.zip",
-"sha256": "97aaf071cf30170d9a51825d2d2e09dfaca484e1cafdd0da3987cfab48dd03e2",
-"ultimo": "RKLBUSDT-1d-2026-12-18.zip"
+"sha256": "a944348d9191668de0bccf7cb92cd27a2040ca1ee8f5e2d1b34656b5017643ae",
+"ultimo": "RKLBUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13747,10 +13747,10 @@
 "ultimo": "RONINUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 52,
+"file": 53,
 "primo": "RONINUSDT-1d-2024-02.zip",
-"sha256": "d5b5276322c76861926526cee845558e08806dcafbd2e135912251ecb4f38bb2",
-"ultimo": "RONINUSDT-1d-2026-12-18.zip"
+"sha256": "5713aced36082b4b46c682762f4cdfced0b04396ba0b5aadf2cbc52fabcc1f76",
+"ultimo": "RONINUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13767,10 +13767,10 @@
 "ultimo": "ROSEUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 78,
+"file": 79,
 "primo": "ROSEUSDT-1d-2021-12.zip",
-"sha256": "5fe43a4ce9d0d7556f771bbefcd4b62cfdf38a96575fa457162e62b52266509e",
-"ultimo": "ROSEUSDT-1d-2026-12-18.zip"
+"sha256": "046786e3b4cb096696cefed7d26a0c62dbbd4123da8978cbf34c5c428b85675d",
+"ultimo": "ROSEUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13787,10 +13787,10 @@
 "ultimo": "RPLUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 45,
+"file": 46,
 "primo": "RPLUSDT-1d-2024-09.zip",
-"sha256": "053a88bb6796b8ccac7d442052d4b8cbe595746d64808719260687bda5c3d757",
-"ultimo": "RPLUSDT-1d-2026-12-18.zip"
+"sha256": "7131bb236b4b249f7ea6d6dc68262f769815224465e5257cc96c0b408a0ed624",
+"ultimo": "RPLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13807,10 +13807,10 @@
 "ultimo": "RSRUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 92,
+"file": 93,
 "primo": "RSRUSDT-1d-2020-10.zip",
-"sha256": "b6c9c383cb6d8f1036a838d3e7d654e769a7f5928066bb3a27bd7ebbc40b84ac",
-"ultimo": "RSRUSDT-1d-2026-12-18.zip"
+"sha256": "3b7984f9b331c5c4c69720869d0b2c1e2f9f4622be4492cdeac1cff12de757c9",
+"ultimo": "RSRUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13827,10 +13827,10 @@
 "ultimo": "RUMUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 21,
+"file": 22,
 "primo": "RUMUSDT-1d-2026-09.zip",
-"sha256": "6e46fe3ef778ba4148d637c058bcaf98fd81987dbb9f19799d6e2ec285b1a21c",
-"ultimo": "RUMUSDT-1d-2026-12-18.zip"
+"sha256": "7eef4cd43a4ff6146e63d96bf2c92c065736e12c9739e023d1f1c09406ede685",
+"ultimo": "RUMUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13847,10 +13847,10 @@
 "ultimo": "RUNEUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 93,
+"file": 94,
 "primo": "RUNEUSDT-1d-2020-09.zip",
-"sha256": "de4cf609545b31e3898112d4272457cff37340e4084b6bf320760b20882c7890",
-"ultimo": "RUNEUSDT-1d-2026-12-18.zip"
+"sha256": "dbfd0501c7248c4b712991e48cfdd2c7d4844a8a5dd6aedffcc8553288c48122",
+"ultimo": "RUNEUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13887,10 +13887,10 @@
 "ultimo": "RVVUSDT-fundingRate-2026-02.zip"
 },
 "giorni": {
-"file": 32,
+"file": 33,
 "primo": "RVVUSDT-1d-2025-10.zip",
-"sha256": "710a17c9ee35be5bd52be8778df1b80af07bec51794c845c61dcc3d85e3f1d4b",
-"ultimo": "RVVUSDT-1d-2026-12-18.zip"
+"sha256": "ff5d59370b0932731893b2e2da588b0f8f5faa4c4ad7dd7587caa0adf700d6e4",
+"ultimo": "RVVUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -13907,10 +13907,10 @@
 "ultimo": "SAFEUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 44,
+"file": 45,
 "primo": "SAFEUSDT-1d-2024-10.zip",
-"sha256": "d68bc6ccaf33944d8413558f551dfad498fd0db40d6dedd66754d21fe32e376c",
-"ultimo": "SAFEUSDT-1d-2026-12-18.zip"
+"sha256": "9c97dc53e8253ebe7709e070219903506983295a7d91eca503f236ca30a166e5",
+"ultimo": "SAFEUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13947,10 +13947,10 @@
 "ultimo": "SAHARAUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 36,
+"file": 37,
 "primo": "SAHARAUSDT-1d-2025-06.zip",
-"sha256": "e7ad70119b90c4c039df84da0ae368ff45f8a97f7cf06f32c7e95af2d7dc55bf",
-"ultimo": "SAHARAUSDT-1d-2026-12-18.zip"
+"sha256": "a82d62cf4d5fcdf29245f8e79daa81a3b583983f6940cf75be07529c57485b01",
+"ultimo": "SAHARAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13967,10 +13967,10 @@
 "ultimo": "SAMSUNGEMUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 22,
+"file": 23,
 "primo": "SAMSUNGEMUSDT-1d-2026-08.zip",
-"sha256": "a0fa16174e2c48a2e25ad62387f50c4fea9a3a3a0cb028ee886e815e48b1478f",
-"ultimo": "SAMSUNGEMUSDT-1d-2026-12-18.zip"
+"sha256": "63b14c0334965efe3ea6bae7ec58c14f8547f38bc4be033f4b68196505d9a082",
+"ultimo": "SAMSUNGEMUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -13987,10 +13987,10 @@
 "ultimo": "SAMSUNGUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 24,
+"file": 25,
 "primo": "SAMSUNGUSDT-1d-2026-06.zip",
-"sha256": "dc394496dadfa53b4e40f0cbb1d77cfa4ffd58eb94519d71dd63f31b6684f9c1",
-"ultimo": "SAMSUNGUSDT-1d-2026-12-18.zip"
+"sha256": "630f26ba23f9c63324870a24da4deecf8bdebc804ae653e61c704456f4dcfb05",
+"ultimo": "SAMSUNGUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14007,10 +14007,10 @@
 "ultimo": "SANDUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 89,
+"file": 90,
 "primo": "SANDUSDT-1d-2021-01.zip",
-"sha256": "973bacf590f814ad182c3664f0c0cc28f7ab89abbfea87823980a6ca6e620c9f",
-"ultimo": "SANDUSDT-1d-2026-12-18.zip"
+"sha256": "328d49e6284b9342b8f1d3c90c5968b540fabeadbbb597640ad698d913b0e7db",
+"ultimo": "SANDUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14027,10 +14027,10 @@
 "ultimo": "SANTOSUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 44,
+"file": 45,
 "primo": "SANTOSUSDT-1d-2024-10.zip",
-"sha256": "811a10806dda685f9082aaeb3ddf86f58b4a310af5e18543d778e237f1d121ba",
-"ultimo": "SANTOSUSDT-1d-2026-12-18.zip"
+"sha256": "514950c26bfc1ff8e3f048685b14a17a9ea7fd401cd483f4a028eab3a5588656",
+"ultimo": "SANTOSUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14067,10 +14067,10 @@
 "ultimo": "SCRTUSDT-fundingRate-2026-08.zip"
 },
 "giorni": {
-"file": 43,
+"file": 44,
 "primo": "SCRTUSDT-1d-2024-11.zip",
-"sha256": "57832a7abb9d4a832742bfe31411f13a7626a165cb3e9027177f287036aca95f",
-"ultimo": "SCRTUSDT-1d-2026-12-18.zip"
+"sha256": "e6267c6af13659b9f7fb88e6056aa0205b56a0cc28e73b1b295280f84745b7a4",
+"ultimo": "SCRTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -14087,10 +14087,10 @@
 "ultimo": "SCRUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 44,
+"file": 45,
 "primo": "SCRUSDT-1d-2024-10.zip",
-"sha256": "7298ed46a989cb8520ee3f5e362cbb98607d5f6e1f0be4986ed84a234ce885f2",
-"ultimo": "SCRUSDT-1d-2026-12-18.zip"
+"sha256": "eeaa9e490c7401c6f1e2b145ef8a798ddabc0116eff5a1e7afd73245b894f2a6",
+"ultimo": "SCRUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14127,10 +14127,10 @@
 "ultimo": "SECZUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 21,
+"file": 22,
 "primo": "SECZUSDT-1d-2026-09.zip",
-"sha256": "04e2d22887fafbbefc4aa57fa3d5c652fe4cfbef45a2395704ed1f74ab9ff572",
-"ultimo": "SECZUSDT-1d-2026-12-18.zip"
+"sha256": "a59344b2de90986b31dacb731eae61442781391d3e2133aa28b34765cec0b4f8",
+"ultimo": "SECZUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14147,10 +14147,10 @@
 "ultimo": "SEIUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 58,
+"file": 59,
 "primo": "SEIUSDT-1d-2023-08.zip",
-"sha256": "f7efd36ae84a7957310fcd426e1ea5253d0b2c3e4a4d7877fa034b7e548ffbaf",
-"ultimo": "SEIUSDT-1d-2026-12-18.zip"
+"sha256": "8b79c0d23b3e007a21b20e3891d54d5e85bc5f2abe4fce86b61429a2a766524a",
+"ultimo": "SEIUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14167,10 +14167,10 @@
 "ultimo": "SENTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 31,
+"file": 32,
 "primo": "SENTUSDT-1d-2025-11.zip",
-"sha256": "f6ed5e531c43a482b4c52d472b49adbbb4d42c8face5fc370ac682ba7d292af4",
-"ultimo": "SENTUSDT-1d-2026-12-18.zip"
+"sha256": "0fc7403b84dbd761134d24c67898629c808d4adfc5635a77f2bca571d60e6533",
+"ultimo": "SENTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14187,10 +14187,10 @@
 "ultimo": "SFPUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 88,
+"file": 89,
 "primo": "SFPUSDT-1d-2021-02.zip",
-"sha256": "37d4dd19211e6769d3060364795a7243eb5b1307d1af16693a32be07339f65ac",
-"ultimo": "SFPUSDT-1d-2026-12-18.zip"
+"sha256": "22d17f4e93e24620cd7140975c5b2235f984f4d48db5ac66efe3b3239270346a",
+"ultimo": "SFPUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14207,10 +14207,10 @@
 "ultimo": "SHAZUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "SHAZUSDT-1d-2026-07.zip",
-"sha256": "4f9cb19e95d3b13c332d1c0d2bc2a1ee934a1bd77fab98b39ef7e2355afb82e0",
-"ultimo": "SHAZUSDT-1d-2026-12-18.zip"
+"sha256": "ddfa7ecafc5ad6edbbfe75e0c846e0f860af4731b4b5c9b5706fff1dcb6a8de3",
+"ultimo": "SHAZUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14227,10 +14227,10 @@
 "ultimo": "SHELLUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 40,
+"file": 41,
 "primo": "SHELLUSDT-1d-2025-02.zip",
-"sha256": "c2cdf315c14131899ba72c1a1ccc2da29919ccab0431e70b7e0a5f86fa7a6ac4",
-"ultimo": "SHELLUSDT-1d-2026-12-18.zip"
+"sha256": "9769f11b2d74f78e443ad73b2e6ed463f45b80be7c14dda5e34130403f8e8960",
+"ultimo": "SHELLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14267,16 +14267,16 @@
 "ultimo": "SIGNUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 38,
+"file": 39,
 "primo": "SIGNUSDT-1d-2025-04.zip",
-"sha256": "fd4d7b61f27b93bf2ec1d47bf394412a2c0f154347fffc102513827c2b0d52c7",
-"ultimo": "SIGNUSDT-1d-2026-12-18.zip"
+"sha256": "80e1b27b1023deb55c188509f8a23aeb149f0d13e9189f2ff00a9ed2bd61b12f",
+"ultimo": "SIGNUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "SIGNUSDT-1h-2026-12-01.zip",
-"sha256": "2ea6c0d1a814dce39245514486f0987b83e359095600db00e1224505c1209c2d",
-"ultimo": "SIGNUSDT-1h-2026-12-18.zip"
+"sha256": "0e21ec5cffcc0a17bafe67b68e20cf06bb33c6f6873eb8a49d9da8b70abb4716",
+"ultimo": "SIGNUSDT-1h-2026-12-19.zip"
 }
 },
 "SIRENUSDT": {
@@ -14287,10 +14287,10 @@
 "ultimo": "SIRENUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 39,
+"file": 40,
 "primo": "SIRENUSDT-1d-2025-03.zip",
-"sha256": "5b64827df45a9a274c44f5ee72babbc0d74b6254d433757530dc191dd8ca6e25",
-"ultimo": "SIRENUSDT-1d-2026-12-18.zip"
+"sha256": "20cf1ccf1fdc155c58e5104633b3a34d4f27be7e96e864df93282ef596539617",
+"ultimo": "SIRENUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14327,10 +14327,10 @@
 "ultimo": "SKDDUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 22,
+"file": 23,
 "primo": "SKDDUSDT-1d-2026-08.zip",
-"sha256": "eb8de4741419b84e5baaf07e3ffad272404179c667b162fa40ece4e1a494a81e",
-"ultimo": "SKDDUSDT-1d-2026-12-18.zip"
+"sha256": "5598aabd2d4a3de15e6edfce7f19a385f699c3c0d994501a267cc71226e8b312",
+"ultimo": "SKDDUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14347,10 +14347,10 @@
 "ultimo": "SKHYNIXUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 24,
+"file": 25,
 "primo": "SKHYNIXUSDT-1d-2026-06.zip",
-"sha256": "d1adba9d39a830e0684fa6be797dac4d3ce4b6ee9936025e70f17597a81cba03",
-"ultimo": "SKHYNIXUSDT-1d-2026-12-18.zip"
+"sha256": "f9ce62536ccb8a33ba0be76e8e1ad1b3f307e11a3c8741255fa891b0313bcf65",
+"ultimo": "SKHYNIXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14367,10 +14367,10 @@
 "ultimo": "SKHYUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "SKHYUSDT-1d-2026-07.zip",
-"sha256": "90d843124178b6f9934d7a151169fd29a412571545ae4fe628b0e0a5ce74415e",
-"ultimo": "SKHYUSDT-1d-2026-12-18.zip"
+"sha256": "98ecbb20436b9cb78994be6ed12ef4ffd25572cfcab59246923979f80b53ba86",
+"ultimo": "SKHYUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14387,10 +14387,10 @@
 "ultimo": "SKLUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 90,
+"file": 91,
 "primo": "SKLUSDT-1d-2020-12.zip",
-"sha256": "90a4f2e1c9d380a87bb7b51bf9a5f1b104c346f8cae95c32c5e2d93ff3ec5826",
-"ultimo": "SKLUSDT-1d-2026-12-18.zip"
+"sha256": "7d6a49256e82637c0cd5d7c336ef36da405e367decf04816bf675609972a0e7d",
+"ultimo": "SKLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14407,10 +14407,10 @@
 "ultimo": "SKRUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 29,
+"file": 30,
 "primo": "SKRUSDT-1d-2026-01.zip",
-"sha256": "95654d6a1f4aa4f4d61f8c5e8801032396c1178e75379fad3dbc886a5032262f",
-"ultimo": "SKRUSDT-1d-2026-12-18.zip"
+"sha256": "123cb57cadc2a452a20d555e636cfc07a30b89ef9e3a696039fe647121a13f95",
+"ultimo": "SKRUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14427,10 +14427,10 @@
 "ultimo": "SKUUUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 22,
+"file": 23,
 "primo": "SKUUUSDT-1d-2026-08.zip",
-"sha256": "3d725422f426b383f9ebb5809a51355212bb7663e33e8c0783def9b123057ec6",
-"ultimo": "SKUUUSDT-1d-2026-12-18.zip"
+"sha256": "d2dbf562a787b85dcb229a985ac5f49300c8b345d9df1b26e28c36065d491dd8",
+"ultimo": "SKUUUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14467,16 +14467,16 @@
 "ultimo": "SKYUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 33,
+"file": 34,
 "primo": "SKYUSDT-1d-2025-09.zip",
-"sha256": "3108f04e558bb7403d5117b81fc4f26eb5508abd1d546ab57e20fc865f2189f8",
-"ultimo": "SKYUSDT-1d-2026-12-18.zip"
+"sha256": "b46c8129bbe82d334a5ef6e54d0f7db4010317dc493e8edbf707a27de7585611",
+"ultimo": "SKYUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "SKYUSDT-1h-2026-12-01.zip",
-"sha256": "bfd053c65fcdddaa2e6c2c9d83d65a8ba35ca2f0c60257a6215dfea7ddc017b3",
-"ultimo": "SKYUSDT-1h-2026-12-18.zip"
+"sha256": "106a2f625c15c5d8ec30e168b0898b3a9cf84e48a14a1dabf9a3c597aa4a48d5",
+"ultimo": "SKYUSDT-1h-2026-12-19.zip"
 }
 },
 "SLERFUSDT": {
@@ -14487,10 +14487,10 @@
 "ultimo": "SLERFUSDT-fundingRate-2025-10.zip"
 },
 "giorni": {
-"file": 43,
+"file": 44,
 "primo": "SLERFUSDT-1d-2024-11.zip",
-"sha256": "4e9d4fa6ea4303c0cd7054eb62ac40428422c71787187ada3966362605af4460",
-"ultimo": "SLERFUSDT-1d-2026-12-18.zip"
+"sha256": "6613fd38bc3a7900f5ebd8a36cca38e5751bf33aec0013ab754ae2ab3951afb2",
+"ultimo": "SLERFUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -14527,10 +14527,10 @@
 "ultimo": "SLXUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 24,
+"file": 25,
 "primo": "SLXUSDT-1d-2026-06.zip",
-"sha256": "3aab55c1ea39a5b82286fba34efae0b24c7fbf743e10887d2973472bbe51ce34",
-"ultimo": "SLXUSDT-1d-2026-12-18.zip"
+"sha256": "5b07541d14d0b3eb56c3a903945679ff2873cccea8c588cd989447492bdf8864",
+"ultimo": "SLXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14547,10 +14547,10 @@
 "ultimo": "SMCIUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 24,
+"file": 25,
 "primo": "SMCIUSDT-1d-2026-06.zip",
-"sha256": "a257c20adfa0094cacf08ac2573907e8c8511bb0795f53efcb563f60e4cade63",
-"ultimo": "SMCIUSDT-1d-2026-12-18.zip"
+"sha256": "d6558db0bf682b0734bc9e868fdb057751a1eeb0b0176c818d41cf520b130c2c",
+"ultimo": "SMCIUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14567,10 +14567,10 @@
 "ultimo": "SMHUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "SMHUSDT-1d-2026-07.zip",
-"sha256": "8fb49dde04b502bef27ed208f55d8284ca6a02ce51c35dd6da08fc4a50031ada",
-"ultimo": "SMHUSDT-1d-2026-12-18.zip"
+"sha256": "3518cf94d4dae8130bbaebb40c67d9f5a09677482d48dd372f0f7939db41e7d6",
+"ultimo": "SMHUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14587,10 +14587,10 @@
 "ultimo": "SMRUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 20,
+"file": 21,
 "primo": "SMRUSDT-1d-2026-10.zip",
-"sha256": "265945ca651f3e96f6dffe386ca4bc35ee64871e1e2cd130ccc79ce3c953abca",
-"ultimo": "SMRUSDT-1d-2026-12-18.zip"
+"sha256": "0fb1ba7f1afbe168076f57db38ad75710213e5b797e6c294ca1bc36864e47503",
+"ultimo": "SMRUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14627,16 +14627,16 @@
 "ultimo": "SNOWUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "SNOWUSDT-1d-2026-07.zip",
-"sha256": "47ab043b78218e5bf7a58b354104050b74bbc95b56025459eb128321cda0ea95",
-"ultimo": "SNOWUSDT-1d-2026-12-18.zip"
+"sha256": "bc56bf276cf23566a7c73a3f1ca4cab82e20c9260ef721d10df2840dcd9fbfc9",
+"ultimo": "SNOWUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "SNOWUSDT-1h-2026-12-01.zip",
-"sha256": "bc85c14554acb7faf6d05e6893c063b57390b7b72581885429ecea2154a1a532",
-"ultimo": "SNOWUSDT-1h-2026-12-18.zip"
+"sha256": "4135e4752a931686b5f3ecd7f5befe0e0ca8f8785025c1698ecd07a69f3a2138",
+"ultimo": "SNOWUSDT-1h-2026-12-19.zip"
 }
 },
 "SNPSUSDT": {
@@ -14647,10 +14647,10 @@
 "ultimo": "SNPSUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 20,
+"file": 21,
 "primo": "SNPSUSDT-1d-2026-10.zip",
-"sha256": "ec4d8f56b8bd0c8733508598ab75af8f5bb20b3af2fe1354152594c60500aad3",
-"ultimo": "SNPSUSDT-1d-2026-12-18.zip"
+"sha256": "56b11a5328a90a477d1b32bc48a6396e1c29abbebadad683d05a604fa944e776",
+"ultimo": "SNPSUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14687,10 +14687,10 @@
 "ultimo": "SNXUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 94,
+"file": 95,
 "primo": "SNXUSDT-1d-2020-08.zip",
-"sha256": "e102254b106766858545a47864091ae3899355fd1d0084b2f388675464216ddf",
-"ultimo": "SNXUSDT-1d-2026-12-18.zip"
+"sha256": "6cb7e9384f6f766f4eb44348cd3165510cd4cf9fd286b35241580e5acf76c4d0",
+"ultimo": "SNXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14707,10 +14707,10 @@
 "ultimo": "SNXXUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "SNXXUSDT-1d-2026-07.zip",
-"sha256": "8ec4e4b33e6989ba92ecf12de850e975943fd3057b1dee4345af69942454ccdc",
-"ultimo": "SNXXUSDT-1d-2026-12-18.zip"
+"sha256": "5f78b246e490b55de5a500952d2f9b363d14874539e6b93866c9c715754a448c",
+"ultimo": "SNXXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14727,10 +14727,10 @@
 "ultimo": "SOFIUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "SOFIUSDT-1d-2026-07.zip",
-"sha256": "4c04312d49ef7f01943510961c79a6bbac9f914f02066247c35f20b9199d3874",
-"ultimo": "SOFIUSDT-1d-2026-12-18.zip"
+"sha256": "b5e69bd6104c7fba7dd00e54a7f34f9eac5553758ee83db07ef687b6d3c7bdbc",
+"ultimo": "SOFIUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14747,10 +14747,10 @@
 "ultimo": "SOLUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 93,
+"file": 94,
 "primo": "SOLUSDT-1d-2020-09.zip",
-"sha256": "91288d998b7ff5562107d9e1fe9ab12541b845d839647ce15b731ffc6014330b",
-"ultimo": "SOLUSDT-1d-2026-12-18.zip"
+"sha256": "04a942b6309660eb3b45088ba186274807b105281f2a39d95c9ddf09230166e7",
+"ultimo": "SOLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14787,16 +14787,16 @@
 "ultimo": "SOMIUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 34,
+"file": 35,
 "primo": "SOMIUSDT-1d-2025-08.zip",
-"sha256": "ad1018fec842da9105090cc30164202ab62a7ae232dcdfdc96cf218adfe19dc4",
-"ultimo": "SOMIUSDT-1d-2026-12-18.zip"
+"sha256": "3f2af537139c20bae9f28f69473f5d1e733e962ea981ed8085d4464e1d315bda",
+"ultimo": "SOMIUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "SOMIUSDT-1h-2026-12-01.zip",
-"sha256": "59593440a5ee75590914215be2698cd4ce9366eab92cf580ac38c38363dbca32",
-"ultimo": "SOMIUSDT-1h-2026-12-18.zip"
+"sha256": "7a328c4a7deac16cdd4164b3f9592aa01ef29a07ba5c2a914fcfb216aac569fa",
+"ultimo": "SOMIUSDT-1h-2026-12-19.zip"
 }
 },
 "SONICUSDT": {
@@ -14807,10 +14807,10 @@
 "ultimo": "SONICUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 41,
+"file": 42,
 "primo": "SONICUSDT-1d-2025-01.zip",
-"sha256": "26f4434f56749e1e325d59b2559b3a80c97dd58e9e78e1cf3875496cb98b433a",
-"ultimo": "SONICUSDT-1d-2026-12-18.zip"
+"sha256": "9554f6b2386c85eec158bf1f3f2b2132421ba9fe7f17b6d7d874f1aa4231d779",
+"ultimo": "SONICUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14847,10 +14847,10 @@
 "ultimo": "SOONUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 37,
+"file": 38,
 "primo": "SOONUSDT-1d-2025-05.zip",
-"sha256": "15325605a168d1f8247620880976de8e57a5ba3cc97e653d6cc322668e72ff6e",
-"ultimo": "SOONUSDT-1d-2026-12-18.zip"
+"sha256": "f42099f9eaf45f370575e3a666c270abebeee73d666d4caabc402cb77131f2e0",
+"ultimo": "SOONUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14867,10 +14867,10 @@
 "ultimo": "SOPHUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 37,
+"file": 38,
 "primo": "SOPHUSDT-1d-2025-05.zip",
-"sha256": "b1e84c7ac2ab2000013dcb2e5e13883ec7fcb50099b66cb9575017c8140a0a0b",
-"ultimo": "SOPHUSDT-1d-2026-12-18.zip"
+"sha256": "4f7297d32cd18fcf8227826f420752cd5d594d49a59daac95e4fd8f13a63e0c9",
+"ultimo": "SOPHUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14887,10 +14887,10 @@
 "ultimo": "SOXLUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 25,
+"file": 26,
 "primo": "SOXLUSDT-1d-2026-05.zip",
-"sha256": "4a07b4d6990ae59155de5b53d9e233fa142070d0b2f31dddd978aa0c42980f20",
-"ultimo": "SOXLUSDT-1d-2026-12-18.zip"
+"sha256": "18f9d22123885b57266089dcd3b12ec26ccbe51e61e284b3725445c4499f598d",
+"ultimo": "SOXLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14907,10 +14907,10 @@
 "ultimo": "SOXSUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "SOXSUSDT-1d-2026-07.zip",
-"sha256": "b9e0ef2b66fddf49c8c24e49503a364dabd3bff60e8872089fa1f4efdb7e9864",
-"ultimo": "SOXSUSDT-1d-2026-12-18.zip"
+"sha256": "5b3cb6c7bc4a1541114a03edadcbaaa59be10b6257341d6806b19f6484c5ade1",
+"ultimo": "SOXSUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14927,10 +14927,10 @@
 "ultimo": "SOXXUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 19,
+"file": 20,
 "primo": "SOXXUSDT-1d-2026-11.zip",
-"sha256": "7ebec51082c8bdd165bbc4ad4988b89b42bf24037c390c20e0bf0774fd4e5953",
-"ultimo": "SOXXUSDT-1d-2026-12-18.zip"
+"sha256": "258bce2abd84fa8226945560460e03d781b350bc6bdde4078f3a4199e0880bb0",
+"ultimo": "SOXXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14967,10 +14967,10 @@
 "ultimo": "SPCXUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 25,
+"file": 26,
 "primo": "SPCXUSDT-1d-2026-05.zip",
-"sha256": "5ad3c9739f65f9400c34417a16af05e0df66b61e903bdde5743716d8877e9a6e",
-"ultimo": "SPCXUSDT-1d-2026-12-18.zip"
+"sha256": "e6d34fefb6bd5978cc39cd800425c51fcd834230c0921a0f8177999e56ab33f2",
+"ultimo": "SPCXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -14987,10 +14987,10 @@
 "ultimo": "SPELLUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 69,
+"file": 70,
 "primo": "SPELLUSDT-1d-2022-09.zip",
-"sha256": "a875a2678d84355f7589d5f0ebfaa0cbf75f5a4555ff90fbffb5f390aff07101",
-"ultimo": "SPELLUSDT-1d-2026-12-18.zip"
+"sha256": "66604590c968638f193aaab550748fcc955069285dde8d3821de8935760f7916",
+"ultimo": "SPELLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15007,10 +15007,10 @@
 "ultimo": "SPKUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 36,
+"file": 37,
 "primo": "SPKUSDT-1d-2025-06.zip",
-"sha256": "f9fb3bb67b14a4dd0e0e20b0115168f86331554263f4935dcef7046ced47294d",
-"ultimo": "SPKUSDT-1d-2026-12-18.zip"
+"sha256": "f0230d59cb5eefc5a4788094366d26f71f046f2104eb1eaf01b421f0be603470",
+"ultimo": "SPKUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15027,10 +15027,10 @@
 "ultimo": "SPORTFUNUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 29,
+"file": 30,
 "primo": "SPORTFUNUSDT-1d-2026-01.zip",
-"sha256": "bb69dc2fef7702c556b5d6264ad95c3e3542c8389d6e3bf38bfb2498a65023ab",
-"ultimo": "SPORTFUNUSDT-1d-2026-12-18.zip"
+"sha256": "68525cbcc93851146ec6216b333f77284c1283a17908a85f2dbfae80f60c92aa",
+"ultimo": "SPORTFUNUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15047,10 +15047,10 @@
 "ultimo": "SPXUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 42,
+"file": 43,
 "primo": "SPXUSDT-1d-2024-12.zip",
-"sha256": "582ffbfe3cad4973689c8fc55391a7bd175e39935fc2638731f2d8813e39e9f0",
-"ultimo": "SPXUSDT-1d-2026-12-18.zip"
+"sha256": "96a50f6abe55675ebd5a7217ededfb46cc9ece0fbfe800ab9e972c4229b1652a",
+"ultimo": "SPXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15067,10 +15067,10 @@
 "ultimo": "SPYUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 26,
+"file": 27,
 "primo": "SPYUSDT-1d-2026-04.zip",
-"sha256": "da07cbd19a7f2ee5c8f4fc0e1fa989b89ec146fb4ca625d8b36001b47321d9d2",
-"ultimo": "SPYUSDT-1d-2026-12-18.zip"
+"sha256": "f5637c865493eda8da7bb987151d5353aba7261c9b51ef2b6446852bc36522f6",
+"ultimo": "SPYUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15087,10 +15087,10 @@
 "ultimo": "SQDUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 36,
+"file": 37,
 "primo": "SQDUSDT-1d-2025-06.zip",
-"sha256": "4f1836bd395903ad2239060ac18ca7143922297c0a73d6c7fa3869298e6f819b",
-"ultimo": "SQDUSDT-1d-2026-12-18.zip"
+"sha256": "b9078860af0272739cbed95de31bb8865bc5bd383ac737f7a6aa2a0fcc8cb86c",
+"ultimo": "SQDUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15147,10 +15147,10 @@
 "ultimo": "SSVUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 64,
+"file": 65,
 "primo": "SSVUSDT-1d-2023-02.zip",
-"sha256": "92849af768cfa5b68d7ae8d6ff155c7359a873be9e90cec93e110a7034fb40d2",
-"ultimo": "SSVUSDT-1d-2026-12-18.zip"
+"sha256": "0d790107ce4f3ea9a86783542f95f90987c0c2be4c468417060786fd96578693",
+"ultimo": "SSVUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15187,10 +15187,10 @@
 "ultimo": "STARUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 25,
+"file": 26,
 "primo": "STARUSDT-1d-2026-05.zip",
-"sha256": "e5a33c441a2cba18ed5b543640ae5b30e4cf2da1bd6ce2491441ba94fd2e2ddc",
-"ultimo": "STARUSDT-1d-2026-12-18.zip"
+"sha256": "d609027c907e26276ee620e8b57a1c093dc011acc129559e851fba8967952e5f",
+"ultimo": "STARUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15207,10 +15207,10 @@
 "ultimo": "STBLUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 33,
+"file": 34,
 "primo": "STBLUSDT-1d-2025-09.zip",
-"sha256": "c03479a8bd371cd2fb16981f7013574bee980c66b0c50c3f4cccc666483d5786",
-"ultimo": "STBLUSDT-1d-2026-12-18.zip"
+"sha256": "3831c90478a87abcdfadf62a7943d2ccf012fafe7a1a40787322ceb6ddf65854",
+"ultimo": "STBLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15227,10 +15227,10 @@
 "ultimo": "STEEMUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 55,
+"file": 56,
 "primo": "STEEMUSDT-1d-2023-11.zip",
-"sha256": "3554e089db6acea04212e9e09c77c83399d297679e63e7eba92ccd801b84539c",
-"ultimo": "STEEMUSDT-1d-2026-12-18.zip"
+"sha256": "e5f7a52b299250576f77edea99fff56de9d327f860b2c79bb4d42a4cba4abca0",
+"ultimo": "STEEMUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15247,10 +15247,10 @@
 "ultimo": "STGUSDT-fundingRate-2026-09.zip"
 },
 "giorni": {
-"file": 70,
+"file": 71,
 "primo": "STGUSDT-1d-2022-08.zip",
-"sha256": "a9f1d07ad3b2fb6e455846bc68b0082dfc12724f924c041b3fc1a2722afdb81f",
-"ultimo": "STGUSDT-1d-2026-12-18.zip"
+"sha256": "3ea37aeb9e2e20c632d7e9160cf3df81a9b766a41cda85f48125a61094b2444f",
+"ultimo": "STGUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -15267,10 +15267,10 @@
 "ultimo": "STMUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 20,
+"file": 21,
 "primo": "STMUSDT-1d-2026-10.zip",
-"sha256": "b20b1264d7f0ade07f5a2c6a226c0cf3600e2248d54d40c299c9c82d5fabc3aa",
-"ultimo": "STMUSDT-1d-2026-12-18.zip"
+"sha256": "aed987c0997d783a24d4a93b05cf4cf83406fa22c35a3f5f089cd80c4470eda4",
+"ultimo": "STMUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15287,10 +15287,10 @@
 "ultimo": "STMXUSDT-fundingRate-2025-06.zip"
 },
 "giorni": {
-"file": 87,
+"file": 88,
 "primo": "STMXUSDT-1d-2021-03.zip",
-"sha256": "313a3435bcef33292fdee64b5a3c4dfd3247c3b2b3935e2b9aad07a594394f91",
-"ultimo": "STMXUSDT-1d-2026-12-18.zip"
+"sha256": "9a4ea67769c1d1d352158ef75a7db823d6ab82d8d906b173f8349bc20dc24ef0",
+"ultimo": "STMXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -15327,16 +15327,16 @@
 "ultimo": "STOUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 38,
+"file": 39,
 "primo": "STOUSDT-1d-2025-04.zip",
-"sha256": "550c5ec63a94b1407bdb67fa04b11ba6060819162e89166bf935ae16ce10db30",
-"ultimo": "STOUSDT-1d-2026-12-18.zip"
+"sha256": "efdd2f0083e73f685f5271ca4e0193222af4d08af36ad6905abbbf063b263e5f",
+"ultimo": "STOUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "STOUSDT-1h-2026-12-01.zip",
-"sha256": "213b40314b8543630b3e2714f0bc39d7e29afee563aa4f7fe859ec2635c95e71",
-"ultimo": "STOUSDT-1h-2026-12-18.zip"
+"sha256": "e16d489df831fdbf376f9528502bf671af5b838ca28b645033d3564909158daa",
+"ultimo": "STOUSDT-1h-2026-12-19.zip"
 }
 },
 "STPTUSDT": {
@@ -15347,10 +15347,10 @@
 "ultimo": "STPTUSDT-fundingRate-2025-06.zip"
 },
 "giorni": {
-"file": 56,
+"file": 57,
 "primo": "STPTUSDT-1d-2023-10.zip",
-"sha256": "bd49daaeb5a9da073772f850688beb0d82542c61208d3574ccbbc9238d660034",
-"ultimo": "STPTUSDT-1d-2026-12-18.zip"
+"sha256": "e384f1f9f5943374fecb37de19f81a535208bc357c8fdaefda3b660f2bc03ece",
+"ultimo": "STPTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -15387,10 +15387,10 @@
 "ultimo": "STRCUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "STRCUSDT-1d-2026-07.zip",
-"sha256": "dbfc385e5252c91a3323c6226d554f568f0ceb188ebd02d5fe761f4c491d5847",
-"ultimo": "STRCUSDT-1d-2026-12-18.zip"
+"sha256": "cf6a3174695cd862bf48288aa50a93d5facf1ba74f6081c8dd439eaa590f9aca",
+"ultimo": "STRCUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15407,10 +15407,10 @@
 "ultimo": "STRKUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 52,
+"file": 53,
 "primo": "STRKUSDT-1d-2024-02.zip",
-"sha256": "945b3e25248352c868aa907aa83f709f21d309634188d56c3f3dec1e6e2d3e17",
-"ultimo": "STRKUSDT-1d-2026-12-18.zip"
+"sha256": "36e0e5cc995711ce17ebf933a24519958cad38901855bef37e6ddc1d73e7a2ae",
+"ultimo": "STRKUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15427,10 +15427,10 @@
 "ultimo": "STXUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 64,
+"file": 65,
 "primo": "STXUSDT-1d-2023-02.zip",
-"sha256": "c0d77e3b98ff3b2173de6a8e608c5c7bb209d7324dbb5ff86452225683c95bc6",
-"ultimo": "STXUSDT-1d-2026-12-18.zip"
+"sha256": "0abd474b8bc71805ddb73572df6119bd501c180d4296c2d10759099d2f15b380",
+"ultimo": "STXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15447,10 +15447,10 @@
 "ultimo": "STXXUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 24,
+"file": 25,
 "primo": "STXXUSDT-1d-2026-06.zip",
-"sha256": "81adc0944e2c4892c136d9dc3f2bbf18abfdb9c21c4bf78e5130de542bae017d",
-"ultimo": "STXXUSDT-1d-2026-12-18.zip"
+"sha256": "7c552370d868ad0903e53e231fa355f5f7432bfb6ce629e160c6d8fe7df08782",
+"ultimo": "STXXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15467,10 +15467,10 @@
 "ultimo": "SUIUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 61,
+"file": 62,
 "primo": "SUIUSDT-1d-2023-05.zip",
-"sha256": "d43d5caa66f9cd629ec19916508e0a029f46cf0f4330805794e849b67bc23e13",
-"ultimo": "SUIUSDT-1d-2026-12-18.zip"
+"sha256": "a6505dce9f0e873f9ffbe206a7e8e73aa3fc6c3c53e4185a9019f144eeb6c883",
+"ultimo": "SUIUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15507,16 +15507,16 @@
 "ultimo": "SUPERUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 55,
+"file": 56,
 "primo": "SUPERUSDT-1d-2023-11.zip",
-"sha256": "2468b0b3ea80f88ab08704cd7aff4d477c7eda953b75b991b8aeefdafad934ec",
-"ultimo": "SUPERUSDT-1d-2026-12-18.zip"
+"sha256": "ceddd74983341cb53b5e0ddac3823b4692b3e9e3bcf40e7e6268c313118105b4",
+"ultimo": "SUPERUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "SUPERUSDT-1h-2026-12-01.zip",
-"sha256": "c0d1124daf0368ab0fbd7e5dba7d34047ea6d0bce68a0ed6d629b46404baf19f",
-"ultimo": "SUPERUSDT-1h-2026-12-18.zip"
+"sha256": "ad939427c4f7691a577a1801d8153595182eaad359d7c92260ea2b2adb570600",
+"ultimo": "SUPERUSDT-1h-2026-12-19.zip"
 }
 },
 "SUSDT": {
@@ -15527,10 +15527,10 @@
 "ultimo": "SUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 41,
+"file": 42,
 "primo": "SUSDT-1d-2025-01.zip",
-"sha256": "61abdc52766463c3bb452095e560ca7d704c4009384ef457f13807a922e216a8",
-"ultimo": "SUSDT-1d-2026-12-18.zip"
+"sha256": "450f6ccebebadc5cbe3bb33d0e9620e9aa758d9cb2a09852adb68aaa6070253c",
+"ultimo": "SUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15567,10 +15567,10 @@
 "ultimo": "SWARMSUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 41,
+"file": 42,
 "primo": "SWARMSUSDT-1d-2025-01.zip",
-"sha256": "de37e251835ca6992182ae6d8ff6a78e681e680f56ad757237bf44586dd2cf9a",
-"ultimo": "SWARMSUSDT-1d-2026-12-18.zip"
+"sha256": "9be4f534432c42f46843632cfe6c9fce3ceb9e43e2213f6327960903a9fdaa53",
+"ultimo": "SWARMSUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15587,10 +15587,10 @@
 "ultimo": "SWELLUSDT-fundingRate-2025-11.zip"
 },
 "giorni": {
-"file": 43,
+"file": 44,
 "primo": "SWELLUSDT-1d-2024-11.zip",
-"sha256": "b119d2723ce1bfe2cdee40868375e1dee341c5e792a1aed0388412a0725a358c",
-"ultimo": "SWELLUSDT-1d-2026-12-18.zip"
+"sha256": "78fa7d05714e7a07ebba5939760fdd17f978b220e80f29c2849c903607a7aaea",
+"ultimo": "SWELLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -15627,10 +15627,10 @@
 "ultimo": "SXTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 37,
+"file": 38,
 "primo": "SXTUSDT-1d-2025-05.zip",
-"sha256": "0a87b11d89620d9a4edcbc04c5844a54c25f95e3787401873f6acce82d3afbc0",
-"ultimo": "SXTUSDT-1d-2026-12-18.zip"
+"sha256": "4607f3652927977185ef2a1373f51420ea6ac5311bb2b24b6e4aae6c169b6051",
+"ultimo": "SXTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15647,10 +15647,10 @@
 "ultimo": "SYNUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 46,
+"file": 47,
 "primo": "SYNUSDT-1d-2024-08.zip",
-"sha256": "65ff5d3ff27be36fadc13fbed425f22e014f4b219a63f720d66c900cd92be5d3",
-"ultimo": "SYNUSDT-1d-2026-12-18.zip"
+"sha256": "c82b2cbc4eabcb110a70bbc96a59ea5811ff0bbb5e17e8a954f9b10912fc4698",
+"ultimo": "SYNUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15667,10 +15667,10 @@
 "ultimo": "SYRUPUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 37,
+"file": 38,
 "primo": "SYRUPUSDT-1d-2025-05.zip",
-"sha256": "9762902c5fb0108c0d7b3809037d76bee9fda9d604f4c5dee5658cbdd0047494",
-"ultimo": "SYRUPUSDT-1d-2026-12-18.zip"
+"sha256": "71bd31eb1d4601c1a351518c4f7774d4718b5053a24d44a323b4961bfa43c251",
+"ultimo": "SYRUPUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15687,10 +15687,10 @@
 "ultimo": "SYSUSDT-fundingRate-2026-05.zip"
 },
 "giorni": {
-"file": 46,
+"file": 47,
 "primo": "SYSUSDT-1d-2024-08.zip",
-"sha256": "bea375c8971ba25dcff3c9c68969df6e179b2482b9c95bccd5479609393bdbf5",
-"ultimo": "SYSUSDT-1d-2026-12-18.zip"
+"sha256": "ce72496c4af446d77fce3d03076a005a26cf23a507c01ed549b2dc45aa9596a8",
+"ultimo": "SYSUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -15707,16 +15707,16 @@
 "ultimo": "TACUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 35,
+"file": 36,
 "primo": "TACUSDT-1d-2025-07.zip",
-"sha256": "6104441fedef5ebc947f622a5f6c0d1855b7f297197c3c5d9b0d6505939c9046",
-"ultimo": "TACUSDT-1d-2026-12-18.zip"
+"sha256": "c4e8ac3e34db48c01ddb3fb7a0d531f5f0d2bde72e64ae2f6f0a3f2c08ff32e0",
+"ultimo": "TACUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "TACUSDT-1h-2026-12-01.zip",
-"sha256": "15f435bca04c508307ea6ec092594c9be0ef7208cd7d36671b8432709b5f3531",
-"ultimo": "TACUSDT-1h-2026-12-18.zip"
+"sha256": "5f0eade04f41496668407f94e0fe5b021ef781b27fc2417828abb35ad13c2fc8",
+"ultimo": "TACUSDT-1h-2026-12-19.zip"
 }
 },
 "TAGUSDT": {
@@ -15727,10 +15727,10 @@
 "ultimo": "TAGUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 35,
+"file": 36,
 "primo": "TAGUSDT-1d-2025-07.zip",
-"sha256": "b20ffb1df92059144d8db251eb95ce1d5ff0a30f9895f799627573055843b6c2",
-"ultimo": "TAGUSDT-1d-2026-12-18.zip"
+"sha256": "a89b63dfaa472727d870e50e906a6bf2cdf05d43b669258f5ad614fd81fcc654",
+"ultimo": "TAGUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15767,16 +15767,16 @@
 "ultimo": "TAKEUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 33,
+"file": 34,
 "primo": "TAKEUSDT-1d-2025-09.zip",
-"sha256": "e0505aed1330d0b54dcf0d7289ab1679e1bdcbe1a4086ff12ef87221e9f4de88",
-"ultimo": "TAKEUSDT-1d-2026-12-18.zip"
+"sha256": "0748003516c776e0979196a2795592ab530a951dc60073bf95d7b500599d93c8",
+"ultimo": "TAKEUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "TAKEUSDT-1h-2026-12-01.zip",
-"sha256": "90abecec19e14dd3404ac0752f31abbb3d21f1216a43f4cd46d16c3f3cf1787c",
-"ultimo": "TAKEUSDT-1h-2026-12-18.zip"
+"sha256": "e2ce6ca161cbc1d8f92b64fae97fdcb7d81736fd596f99521b235679ab79ad0c",
+"ultimo": "TAKEUSDT-1h-2026-12-19.zip"
 }
 },
 "TANSSIUSDT": {
@@ -15787,10 +15787,10 @@
 "ultimo": "TANSSIUSDT-fundingRate-2026-01.zip"
 },
 "giorni": {
-"file": 35,
+"file": 36,
 "primo": "TANSSIUSDT-1d-2025-07.zip",
-"sha256": "d4c94a14cedef6cc73a960a5f6c35a3da14a366f9c3433a973760ec9af193030",
-"ultimo": "TANSSIUSDT-1d-2026-12-18.zip"
+"sha256": "6a2f0a2251adc20037fb515b83f55385e5d74bf54bca7383225c3ad96c1c60ca",
+"ultimo": "TANSSIUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -15807,10 +15807,10 @@
 "ultimo": "TAOUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 50,
+"file": 51,
 "primo": "TAOUSDT-1d-2024-04.zip",
-"sha256": "afac265a96283e524a4bae20682e2a37d71b22e2f25c6859015d89a532ff522b",
-"ultimo": "TAOUSDT-1d-2026-12-18.zip"
+"sha256": "0fe7ac73a3e663e7f1e1bf4336054e0662a697f458580b4132f4b3557afd000f",
+"ultimo": "TAOUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15827,10 +15827,10 @@
 "ultimo": "TAUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 35,
+"file": 36,
 "primo": "TAUSDT-1d-2025-07.zip",
-"sha256": "989cb4d640d73b2c454dcc7961154f6a8307639c940db7808e012b477690427e",
-"ultimo": "TAUSDT-1d-2026-12-18.zip"
+"sha256": "f64f187a406f9e165d54bf24b2cf515ddc15b941803939ab849ac3ab002a01a2",
+"ultimo": "TAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15847,10 +15847,10 @@
 "ultimo": "TBTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "TBTUSDT-1d-2026-07.zip",
-"sha256": "8b5fe5aa7f5d8539f469747a5e5fcc57d7d624195b6ad80583a370519e4200de",
-"ultimo": "TBTUSDT-1d-2026-12-18.zip"
+"sha256": "7c6b9c605e4d1b148bed7bf815d6ecf04f08d472d6d229e3c6e6160f82acbdef",
+"ultimo": "TBTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15867,10 +15867,10 @@
 "ultimo": "TEAMUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 21,
+"file": 22,
 "primo": "TEAMUSDT-1d-2026-09.zip",
-"sha256": "93db2b261e130ecd5f665585abb325763c005a305b32b4c4046eefe1353084c6",
-"ultimo": "TEAMUSDT-1d-2026-12-18.zip"
+"sha256": "fbd1d1876196fe3b844ae2413e9e8a80adfc3ace5f9ae8b919b82ed315befb42",
+"ultimo": "TEAMUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15887,10 +15887,10 @@
 "ultimo": "TEMUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 22,
+"file": 23,
 "primo": "TEMUSDT-1d-2026-08.zip",
-"sha256": "e05dae644b82ed7fc343bde2767baa973355a84fab981e3138660a4d4cce32db",
-"ultimo": "TEMUSDT-1d-2026-12-18.zip"
+"sha256": "603f601c6d4b37a1dd3cf798afc66d915b8bf4100e1a736a1dcf8aa83632209d",
+"ultimo": "TEMUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15907,16 +15907,16 @@
 "ultimo": "TENCENTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "TENCENTUSDT-1d-2026-07.zip",
-"sha256": "ccc4abc0e5462a31fc1dcc8b662057f2e5960c30db8dfc92fd4b317cf291b129",
-"ultimo": "TENCENTUSDT-1d-2026-12-18.zip"
+"sha256": "8b7638cb9df8be5d98be8b1382ead15aecb00bf6e9262671b0dc769df676445f",
+"ultimo": "TENCENTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "TENCENTUSDT-1h-2026-12-01.zip",
-"sha256": "b4cf68ef85a24c68ff801bf91e8ea91d4fa9af9e27e676697d2bc7061e30e1e9",
-"ultimo": "TENCENTUSDT-1h-2026-12-18.zip"
+"sha256": "b93ffea5776acafbb31c84a0d4f8cc247f6b1475bb252cbc8e5ec8c0a5bf6f5d",
+"ultimo": "TENCENTUSDT-1h-2026-12-19.zip"
 }
 },
 "TERUSDT": {
@@ -15927,10 +15927,10 @@
 "ultimo": "TERUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "TERUSDT-1d-2026-07.zip",
-"sha256": "07144c50082e282399c12a0d3e4e35f5bb0f68e3c801aa2b9e960fb23ec42ebc",
-"ultimo": "TERUSDT-1d-2026-12-18.zip"
+"sha256": "ccd7dc43a659c7ccbccbc393cda1658a8f61178147ca528d86bc31024dc59e2c",
+"ultimo": "TERUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -15967,16 +15967,16 @@
 "ultimo": "THEUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 43,
+"file": 44,
 "primo": "THEUSDT-1d-2024-11.zip",
-"sha256": "8d60a899458ed133a32f155a7466d91e3e658fe4143956446712ca510bebee2d",
-"ultimo": "THEUSDT-1d-2026-12-18.zip"
+"sha256": "e5ac7c85a7a659e524508ff2b74f2644e4f2febf2f0682679fc68024d177e433",
+"ultimo": "THEUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "THEUSDT-1h-2026-12-01.zip",
-"sha256": "194b5934de395dab1e38787e936816d8b8e02d86fa2e0097a515835b414dfb02",
-"ultimo": "THEUSDT-1h-2026-12-18.zip"
+"sha256": "9e18fa99737d5a6712ab06595d76e3a851fb96dd8c437bfa20ddde2ae1adf765",
+"ultimo": "THEUSDT-1h-2026-12-19.zip"
 }
 },
 "TIAUSDT": {
@@ -15987,10 +15987,10 @@
 "ultimo": "TIAUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 56,
+"file": 57,
 "primo": "TIAUSDT-1d-2023-10.zip",
-"sha256": "2b91bb97d6f3c0ed21bb73961a45adeaf94b756d9fd9e9d1926588dd1e3f434a",
-"ultimo": "TIAUSDT-1d-2026-12-18.zip"
+"sha256": "840b30d6dc06852ae97fab557a8c2f2ed56c049afea4a968757da7a6fc6299ec",
+"ultimo": "TIAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16007,10 +16007,10 @@
 "ultimo": "TLMUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 83,
+"file": 84,
 "primo": "TLMUSDT-1d-2021-07.zip",
-"sha256": "43375b0ef99c8ea6094d951da43a85211268d54a4e210dad0706e0e73879c656",
-"ultimo": "TLMUSDT-1d-2026-12-18.zip"
+"sha256": "f9a13795e94c87c83010175a7aa9890609e42d9d6b382d1ed726e892a4b6e696",
+"ultimo": "TLMUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16027,10 +16027,10 @@
 "ultimo": "TMFUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "TMFUSDT-1d-2026-07.zip",
-"sha256": "503787e774e5a874c4cc173f2c8166762af830defe6c1135153e573e0953663d",
-"ultimo": "TMFUSDT-1d-2026-12-18.zip"
+"sha256": "b0af9d7819c175df54117a04596a10d9a8ea3ecbdbf9c823bb0cbc98e2633129",
+"ultimo": "TMFUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16047,16 +16047,16 @@
 "ultimo": "TNSRUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 50,
+"file": 51,
 "primo": "TNSRUSDT-1d-2024-04.zip",
-"sha256": "da023931a5d725e376015ccb5805b038422904d502d7ab7fb434117f2459ebc4",
-"ultimo": "TNSRUSDT-1d-2026-12-18.zip"
+"sha256": "07dff8006408fa434e048386f320f6ee8b1491d2aeb9447049e15a641c484e41",
+"ultimo": "TNSRUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "TNSRUSDT-1h-2026-12-01.zip",
-"sha256": "25436068165e8c17cee2c19f8c3e54013c9119b23b5971abedd9955c4dbd4662",
-"ultimo": "TNSRUSDT-1h-2026-12-18.zip"
+"sha256": "a935147f0d5d2b4cdbd45bd797cb58d6d806cd06f7466d8d06e2209bb5c2a502",
+"ultimo": "TNSRUSDT-1h-2026-12-19.zip"
 }
 },
 "TOKENUSDT": {
@@ -16067,10 +16067,10 @@
 "ultimo": "TOKENUSDT-fundingRate-2025-12.zip"
 },
 "giorni": {
-"file": 55,
+"file": 56,
 "primo": "TOKENUSDT-1d-2023-11.zip",
-"sha256": "0e35c5765767dc536145798245a32e9213e3e8e4f9625f2dbbc25b24b6fe5bc3",
-"ultimo": "TOKENUSDT-1d-2026-12-18.zip"
+"sha256": "3c847ab8dbed7e0e2a8adf81ab32b69b2f8df44d85176759cbc6a34c2a9c6e5b",
+"ultimo": "TOKENUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -16107,10 +16107,10 @@
 "ultimo": "TONUSDT-fundingRate-2026-06.zip"
 },
 "giorni": {
-"file": 51,
+"file": 52,
 "primo": "TONUSDT-1d-2024-03.zip",
-"sha256": "8f0c9e781a45a8c39382f2049450e4ed80e9ca7141bc3b15914bf84def65f33e",
-"ultimo": "TONUSDT-1d-2026-12-18.zip"
+"sha256": "a8c2ea2eda6ba0118542b957bcc349df08352926da0939b04b9a3762ff1b5294",
+"ultimo": "TONUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -16127,10 +16127,10 @@
 "ultimo": "TOSHIUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 33,
+"file": 34,
 "primo": "TOSHIUSDT-1d-2025-09.zip",
-"sha256": "8d087b8638e0a150530eabc0058d8357e19bc8ed48d5859525b9b937230a060c",
-"ultimo": "TOSHIUSDT-1d-2026-12-18.zip"
+"sha256": "2d581afe8e1f5e4047b6ac0f0e59487e8d0175485ba1c53fe850ef2a9c17831b",
+"ultimo": "TOSHIUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16147,10 +16147,10 @@
 "ultimo": "TOWNSUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 34,
+"file": 35,
 "primo": "TOWNSUSDT-1d-2025-08.zip",
-"sha256": "8b11fe36b4a3a9d03a2344d606ba4ba22829192f21fe191948ce26371375e05d",
-"ultimo": "TOWNSUSDT-1d-2026-12-18.zip"
+"sha256": "4641077d243712e2c45ea23226d1c328a7a2adb6d17b5a3e65b5d45b5f95c1c0",
+"ultimo": "TOWNSUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16167,10 +16167,10 @@
 "ultimo": "TQQQUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 24,
+"file": 25,
 "primo": "TQQQUSDT-1d-2026-06.zip",
-"sha256": "41292036871a6869daac0e7779dda0d80704aabffce7d46bfc391a5703650112",
-"ultimo": "TQQQUSDT-1d-2026-12-18.zip"
+"sha256": "20f8f5e4c9c8776f7ec627ebc93c3cea44ab1f3d3d671634acebced6c371d1c8",
+"ultimo": "TQQQUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16187,10 +16187,10 @@
 "ultimo": "TRADOORUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 33,
+"file": 34,
 "primo": "TRADOORUSDT-1d-2025-09.zip",
-"sha256": "cdd15b519b5cd9985b1b9fe7e49d98017f53e91d1c10fbffc57075968fe103be",
-"ultimo": "TRADOORUSDT-1d-2026-12-18.zip"
+"sha256": "2020b68913f3c775e579d315070caad93e22aa4a0e1f9778dda165bf8b690766",
+"ultimo": "TRADOORUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16207,10 +16207,10 @@
 "ultimo": "TRBUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 93,
+"file": 94,
 "primo": "TRBUSDT-1d-2020-09.zip",
-"sha256": "20cccc6f1b3919a6176d95c45284264e3882760f114835a18d5fd9c4fa7a94a0",
-"ultimo": "TRBUSDT-1d-2026-12-18.zip"
+"sha256": "b07b66ce560e58ddbdb675887c31280174b3e6fb9f2e17a139f75f1c2013830a",
+"ultimo": "TRBUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16227,10 +16227,10 @@
 "ultimo": "TREEUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 35,
+"file": 36,
 "primo": "TREEUSDT-1d-2025-07.zip",
-"sha256": "31403e7584efcb4987186c30d5e9291992043437aedeb79f9c286c3a8363cd60",
-"ultimo": "TREEUSDT-1d-2026-12-18.zip"
+"sha256": "9537ae322c310ddab3354c6a919b9d16c3c85d3fa905a176d206d1845d2b2c71",
+"ultimo": "TREEUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16247,16 +16247,16 @@
 "ultimo": "TRIAUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 28,
+"file": 29,
 "primo": "TRIAUSDT-1d-2026-02.zip",
-"sha256": "c2b0542fe57a33466662f798bfaf37eb5b4b8f29ab09c0349884ae0ef7e0e0d2",
-"ultimo": "TRIAUSDT-1d-2026-12-18.zip"
+"sha256": "44417b0dc89ecaf815306223017fc5c74fcc677d6910f947063191550e0b3bd2",
+"ultimo": "TRIAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "TRIAUSDT-1h-2026-12-01.zip",
-"sha256": "67d5efb743caf9e612ad5a9b5877a27cf4b04b5706e8fb2b17b3fcbc750c9b68",
-"ultimo": "TRIAUSDT-1h-2026-12-18.zip"
+"sha256": "2b1c41abfe5d1c86a09455e28d4ebcd25a5c3867085e5093004ecc088e041920",
+"ultimo": "TRIAUSDT-1h-2026-12-19.zip"
 }
 },
 "TROYUSDT": {
@@ -16267,10 +16267,10 @@
 "ultimo": "TROYUSDT-fundingRate-2025-06.zip"
 },
 "giorni": {
-"file": 44,
+"file": 45,
 "primo": "TROYUSDT-1d-2024-10.zip",
-"sha256": "8013ebc62925cd40e227c69fa9021ae0b4e1d812baac44731ec35b9a0930b26c",
-"ultimo": "TROYUSDT-1d-2026-12-18.zip"
+"sha256": "88da884c7c340c1283d5f650552eec7420b694ba2eb43144b20453287ad00ef7",
+"ultimo": "TROYUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -16287,16 +16287,16 @@
 "ultimo": "TRUMPUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 41,
+"file": 42,
 "primo": "TRUMPUSDT-1d-2025-01.zip",
-"sha256": "501259bdf0196ad23c01ea75a8de7839d8e9480bb232a107b6d82cef12c34138",
-"ultimo": "TRUMPUSDT-1d-2026-12-18.zip"
+"sha256": "73fbc0e4a52bc6e99a8e2ac92dd02099669da417a257a0f09e4d79a58f3fcc9f",
+"ultimo": "TRUMPUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "TRUMPUSDT-1h-2026-12-01.zip",
-"sha256": "961fde71885b55f1c0da4018c76b946b5da2832080460e3f1474340bc279cabb",
-"ultimo": "TRUMPUSDT-1h-2026-12-18.zip"
+"sha256": "b9f16f38cab57eb6d583e1b7ce486dee153600f0b1a1b75caf8ea6a559210618",
+"ultimo": "TRUMPUSDT-1h-2026-12-19.zip"
 }
 },
 "TRUSTUSDT": {
@@ -16307,10 +16307,10 @@
 "ultimo": "TRUSTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 31,
+"file": 32,
 "primo": "TRUSTUSDT-1d-2025-11.zip",
-"sha256": "3781d40838dadc4f6bc48dbc8aa8ba6d337038b5e23c70662f7583e2b4652d64",
-"ultimo": "TRUSTUSDT-1d-2026-12-18.zip"
+"sha256": "f8f533e6be0d81a542c01b06fac0135f272af3edc34e3091bd19ca1e3f6a515b",
+"ultimo": "TRUSTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16327,10 +16327,10 @@
 "ultimo": "TRUTHUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 32,
+"file": 33,
 "primo": "TRUTHUSDT-1d-2025-10.zip",
-"sha256": "d419365c0cd563d09edb4111499d197298853a5df5f3ecac5eb7e00e0d68429f",
-"ultimo": "TRUTHUSDT-1d-2026-12-18.zip"
+"sha256": "14ecbeeccd468ece58d4c8e0f1fa7d0593bbeb433da371b0fc38ea1ef14390a1",
+"ultimo": "TRUTHUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16347,10 +16347,10 @@
 "ultimo": "TRUUSDT-fundingRate-2026-04.zip"
 },
 "giorni": {
-"file": 63,
+"file": 64,
 "primo": "TRUUSDT-1d-2023-03.zip",
-"sha256": "0f77d3f151a8439797b41938b2d70b944ac6c4ccdfd7ca9fcfad122f7a248048",
-"ultimo": "TRUUSDT-1d-2026-12-18.zip"
+"sha256": "6e2ad7e182050806de849a8effd886d0b72379f05caa05ddb1274f1df5c36d25",
+"ultimo": "TRUUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -16367,10 +16367,10 @@
 "ultimo": "TRXUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 101,
+"file": 102,
 "primo": "TRXUSDT-1d-2020-01.zip",
-"sha256": "c7254e2a4ec8ed2c01e15f838576b1dbe8400e778aa43ccd188916f651284e6d",
-"ultimo": "TRXUSDT-1d-2026-12-18.zip"
+"sha256": "ccca8216d4881a263f8621ceafd9331fc0633b4b4de9d758cf60e1d8e6e0a30d",
+"ultimo": "TRXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16387,16 +16387,16 @@
 "ultimo": "TSLAUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 29,
+"file": 30,
 "primo": "TSLAUSDT-1d-2026-01.zip",
-"sha256": "e80b262bd46f52d457f1c1b140af657be03ad4f4ef522fb0353b79a1f15e1e0e",
-"ultimo": "TSLAUSDT-1d-2026-12-18.zip"
+"sha256": "33c6a694746086f5e88aa45402ab0ba4bd58053120a0921a4f795f759153fc2d",
+"ultimo": "TSLAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "TSLAUSDT-1h-2026-12-01.zip",
-"sha256": "8f85afc5988277bdb054c0ebed020939487ddf52ac8c1573cffe2605f3e627ae",
-"ultimo": "TSLAUSDT-1h-2026-12-18.zip"
+"sha256": "0403297d553eda59e6f54080d18a3964a35928b61be2deebbc31f5c6c0579186",
+"ultimo": "TSLAUSDT-1h-2026-12-19.zip"
 }
 },
 "TSLLUSDT": {
@@ -16407,16 +16407,16 @@
 "ultimo": "TSLLUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 21,
+"file": 22,
 "primo": "TSLLUSDT-1d-2026-09.zip",
-"sha256": "e02aeb1e567e9ded3fbd1312a9de899aa8e2278950b6168cf6d198e15a2e2335",
-"ultimo": "TSLLUSDT-1d-2026-12-18.zip"
+"sha256": "8e45de764dd05d1d49a1f394c886938d78d31a9f6eed98b0e26468049d37b0b7",
+"ultimo": "TSLLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "TSLLUSDT-1h-2026-12-01.zip",
-"sha256": "52db26c13e0910ec57a98f9455290acc638e8583adf2fb431387b6129aed8ea4",
-"ultimo": "TSLLUSDT-1h-2026-12-18.zip"
+"sha256": "a32d09fdac10f3caa288d0042e0fa89cb2f57707b74ea8e7f1d9ead3074a5a3c",
+"ultimo": "TSLLUSDT-1h-2026-12-19.zip"
 }
 },
 "TSMUSDT": {
@@ -16427,16 +16427,16 @@
 "ultimo": "TSMUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 26,
+"file": 27,
 "primo": "TSMUSDT-1d-2026-04.zip",
-"sha256": "b19d1a2887a42920b151a01307ee61455cc6b5e759d7af19f5de55c35ad24905",
-"ultimo": "TSMUSDT-1d-2026-12-18.zip"
+"sha256": "26879841c6de1e2cc8dc08e5dc51f1c84abeef4cc382aeb611af5fbda9c8a94a",
+"ultimo": "TSMUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "TSMUSDT-1h-2026-12-01.zip",
-"sha256": "7b9ee3f2f4e514ba3787a60ff7e4b58ed3fef9899aab6558791507e552358e8c",
-"ultimo": "TSMUSDT-1h-2026-12-18.zip"
+"sha256": "6f219687a373e0c2abbc290199bb87536adeaf84e07c793274eb0ee5e7dea6ec",
+"ultimo": "TSMUSDT-1h-2026-12-19.zip"
 }
 },
 "TSTUSDT": {
@@ -16447,10 +16447,10 @@
 "ultimo": "TSTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 40,
+"file": 41,
 "primo": "TSTUSDT-1d-2025-02.zip",
-"sha256": "81f51bc63d24f30c426d3628a6fa0dd079ac042cbf6ad2eb508ccbdd2cd2f06e",
-"ultimo": "TSTUSDT-1d-2026-12-18.zip"
+"sha256": "58e11417cbcbc7180b46509aa7b0339beac46a41c47fcd46cd4c43df1882791e",
+"ultimo": "TSTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16467,10 +16467,10 @@
 "ultimo": "TTWOUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "TTWOUSDT-1d-2026-07.zip",
-"sha256": "03e081ac6d7bab75d52bae07aa339453d30e76753f303dc0b79a45492e4e073d",
-"ultimo": "TTWOUSDT-1d-2026-12-18.zip"
+"sha256": "a6fb225b4bd177125a55054ce00d2115b1be4a5d55e7dfbd507ced39ab84d663",
+"ultimo": "TTWOUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16487,10 +16487,10 @@
 "ultimo": "TURBOUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 49,
+"file": 50,
 "primo": "TURBOUSDT-1d-2024-05.zip",
-"sha256": "f417f23f9eda25c051fab1126512c658e58e86dcadc6936418bc003ae78e2d3c",
-"ultimo": "TURBOUSDT-1d-2026-12-18.zip"
+"sha256": "9f7b5acee422235ca6b9fa960196a1e12ecda04132eab16a4be65128ace0b175",
+"ultimo": "TURBOUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16507,10 +16507,10 @@
 "ultimo": "TURTLEUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 32,
+"file": 33,
 "primo": "TURTLEUSDT-1d-2025-10.zip",
-"sha256": "d4b93780475b285934c9a010c077b69abd6600cb80c88f2aa9d201c83d14aa10",
-"ultimo": "TURTLEUSDT-1d-2026-12-18.zip"
+"sha256": "149c65b0b5398ecd38a889920850dfe9328c7390a8c117335041f592a85a6f8d",
+"ultimo": "TURTLEUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16527,10 +16527,10 @@
 "ultimo": "TUTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 39,
+"file": 40,
 "primo": "TUTUSDT-1d-2025-03.zip",
-"sha256": "c79fecde9db4e217b09792e44cc3149f790427ff9a9279a6503536f9e8a01ad2",
-"ultimo": "TUTUSDT-1d-2026-12-18.zip"
+"sha256": "4273d143ba8fc25db636f0f965cf6e1e228875be824828f4fcc828428b67e838",
+"ultimo": "TUTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16547,16 +16547,16 @@
 "ultimo": "TWSTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 21,
+"file": 22,
 "primo": "TWSTUSDT-1d-2026-09.zip",
-"sha256": "57ba107e6b0930b58ef917f025cb257aab36bc76a9fc90855f8ba3de6a9bc886",
-"ultimo": "TWSTUSDT-1d-2026-12-18.zip"
+"sha256": "88d6a106266224260cf0324c881c58318f7c3cbfdc4ff918ba77638d4ec08194",
+"ultimo": "TWSTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "TWSTUSDT-1h-2026-12-01.zip",
-"sha256": "32850625fe343cc077ffd69ed23a99a7d44a23e73d39c8c1fa5a9c822a90e5e7",
-"ultimo": "TWSTUSDT-1h-2026-12-18.zip"
+"sha256": "407cd802eb0e58142040cbe8da4b6b609b6cc9cc26a6291b42a6fb8a649b0bd4",
+"ultimo": "TWSTUSDT-1h-2026-12-19.zip"
 }
 },
 "TWTUSDT": {
@@ -16567,16 +16567,16 @@
 "ultimo": "TWTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 55,
+"file": 56,
 "primo": "TWTUSDT-1d-2023-11.zip",
-"sha256": "b8d2d135e07164d1d207274eaae9aa4b35f05e55fd070b00f5a762dd5675e815",
-"ultimo": "TWTUSDT-1d-2026-12-18.zip"
+"sha256": "36f812b72fbf7251c99e882e31329b41e64c7defc0f24a9e798c8a28eb87b1e3",
+"ultimo": "TWTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "TWTUSDT-1h-2026-12-01.zip",
-"sha256": "88a2ec21e4fe7537b14e3d14f3d668258ab3f13230de40eea0c3fac69dcbfd11",
-"ultimo": "TWTUSDT-1h-2026-12-18.zip"
+"sha256": "c87602e94dc6bef2c3c353bf29f683ce5bace791d5c1c78d86ed00e0a595edea",
+"ultimo": "TWTUSDT-1h-2026-12-19.zip"
 }
 },
 "TXNUSDT": {
@@ -16607,16 +16607,16 @@
 "ultimo": "TZAUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "TZAUSDT-1d-2026-07.zip",
-"sha256": "0e99f318fc3278ee02f1b74ca79fa1bf98ef950fa78bdf6d663e52ffd07e5036",
-"ultimo": "TZAUSDT-1d-2026-12-18.zip"
+"sha256": "b58523282a0efac098fd5066b8b8b6fb2e9a6cdc82acecd35cd24fb586b886e8",
+"ultimo": "TZAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "TZAUSDT-1h-2026-12-01.zip",
-"sha256": "718bd795eb6bf8723b638b4124bcef1726f350e3545c204346f438b6cd12b948",
-"ultimo": "TZAUSDT-1h-2026-12-18.zip"
+"sha256": "6e6cfc2bb5eec63ba09884da31b9b6ba9e424ffb56464c57ef6eb178fffdc948",
+"ultimo": "TZAUSDT-1h-2026-12-19.zip"
 }
 },
 "UAIUSDT": {
@@ -16627,10 +16627,10 @@
 "ultimo": "UAIUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 31,
+"file": 32,
 "primo": "UAIUSDT-1d-2025-11.zip",
-"sha256": "f983abdbbcf48d8be5ad14262ef23ba8aefede54f51075d15c6c60ccf57762e9",
-"ultimo": "UAIUSDT-1d-2026-12-18.zip"
+"sha256": "c447616703fa12aa00950e1fec12482ac70b943e48740daed0b8ab3fbca82df5",
+"ultimo": "UAIUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16647,10 +16647,10 @@
 "ultimo": "UBERUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 25,
+"file": 26,
 "primo": "UBERUSDT-1d-2026-05.zip",
-"sha256": "64eec1793b2a9caad00ff939077d72347a4c96d3212003d9c27505c445c12eb3",
-"ultimo": "UBERUSDT-1d-2026-12-18.zip"
+"sha256": "d7dd26d78d928d281095cbb7e01a3f3c58145f7987a339d0126c86c63aa8b8f6",
+"ultimo": "UBERUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16667,10 +16667,10 @@
 "ultimo": "UBUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 33,
+"file": 34,
 "primo": "UBUSDT-1d-2025-09.zip",
-"sha256": "526fa1b90d22aa11a6cf3fdc4f48b1c3be54ae310423eb776d43262ee244abd6",
-"ultimo": "UBUSDT-1d-2026-12-18.zip"
+"sha256": "c03e57262f6e1ed94dd05b0eac637e80ca1ecfbe4cdb8ffe2c039ae7fb1a3d12",
+"ultimo": "UBUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16687,16 +16687,16 @@
 "ultimo": "UMAUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 61,
+"file": 62,
 "primo": "UMAUSDT-1d-2023-05.zip",
-"sha256": "f61541a727143778d39ff9097c39b253d1f07dbcfb499b97d7773bebd538f61e",
-"ultimo": "UMAUSDT-1d-2026-12-18.zip"
+"sha256": "d5c030445e3dfa742b9d2456bee860ea547a364f0fd40c116012060167ce6d46",
+"ultimo": "UMAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "UMAUSDT-1h-2026-12-01.zip",
-"sha256": "ce7bd0b23b6fb75e1b017f62e86b8278a744c23059858bfef60f8bfda0d4e8a8",
-"ultimo": "UMAUSDT-1h-2026-12-18.zip"
+"sha256": "1efc0697068ac4bde61036a3d1c5b39dbb88d4b22a83eea6b56f240868dc45f9",
+"ultimo": "UMAUSDT-1h-2026-12-19.zip"
 }
 },
 "UNFIUSDT": {
@@ -16707,10 +16707,10 @@
 "ultimo": "UNFIUSDT-fundingRate-2025-06.zip"
 },
 "giorni": {
-"file": 88,
+"file": 89,
 "primo": "UNFIUSDT-1d-2021-02.zip",
-"sha256": "2c27c8f8558a1ffe4f49470860af96dde64563e7ae24ab4b5a2552ea388be2cc",
-"ultimo": "UNFIUSDT-1d-2026-12-18.zip"
+"sha256": "92b5658d0fc3dd50c19f34ac969f135093bc8fd65d320933eac27bd28a462ef9",
+"ultimo": "UNFIUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -16727,10 +16727,10 @@
 "ultimo": "UNHUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 21,
+"file": 22,
 "primo": "UNHUSDT-1d-2026-09.zip",
-"sha256": "7da802279575718873b0e6acd319ef108793a18cc4a55f36f080cd79bd58eb46",
-"ultimo": "UNHUSDT-1d-2026-12-18.zip"
+"sha256": "71f8a428f7eb4b7030b88bbdefed736f95a6385be828369b744f30ad0950a4f7",
+"ultimo": "UNHUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16747,16 +16747,16 @@
 "ultimo": "UNITREEUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 22,
+"file": 23,
 "primo": "UNITREEUSDT-1d-2026-08.zip",
-"sha256": "3ca178e759d62660a74464f6c100d86b1b9cfe2f330050343a530cf24c6dc31f",
-"ultimo": "UNITREEUSDT-1d-2026-12-18.zip"
+"sha256": "ee521a48ceda508d6e6f127d645c43fb9162200543cc829073566551c8869fcd",
+"ultimo": "UNITREEUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "UNITREEUSDT-1h-2026-12-01.zip",
-"sha256": "213e4330e7fb01d70d672e6b1e6b8407aee43f9d0ef397de2db4524ae1d277b6",
-"ultimo": "UNITREEUSDT-1h-2026-12-18.zip"
+"sha256": "2d771709cb649d9220cf65a490aa84e45faf077905b2e138690362fba1e7aa6a",
+"ultimo": "UNITREEUSDT-1h-2026-12-19.zip"
 }
 },
 "UNIUSDT": {
@@ -16767,16 +16767,16 @@
 "ultimo": "UNIUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 93,
+"file": 94,
 "primo": "UNIUSDT-1d-2020-09.zip",
-"sha256": "f7ebb7e8d0ad4b2703f760b66808f988101544536776465ca88f6029f554a024",
-"ultimo": "UNIUSDT-1d-2026-12-18.zip"
+"sha256": "43b7a92c6b2e510acb06dac9df32e6e3278318c134b8e1f5df7c3519fdd1cb85",
+"ultimo": "UNIUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "UNIUSDT-1h-2026-12-01.zip",
-"sha256": "2621baf8a0b9b5d05d93d62be2d69d4821f7d7205996a1167dfb3086a60268b4",
-"ultimo": "UNIUSDT-1h-2026-12-18.zip"
+"sha256": "1c9954447751e6481f5b0c83230037e4360a78c97d90a16c563376f32142bc5c",
+"ultimo": "UNIUSDT-1h-2026-12-19.zip"
 }
 },
 "URNMUSDT": {
@@ -16787,10 +16787,10 @@
 "ultimo": "URNMUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 24,
+"file": 25,
 "primo": "URNMUSDT-1d-2026-06.zip",
-"sha256": "7f3beaa83827e986528e634bc5be025750606e51e6f56235e0bf2dca039385f6",
-"ultimo": "URNMUSDT-1d-2026-12-18.zip"
+"sha256": "89a7bf86f7e3082b6245620458dc46835fa83d04f7b40fc4999fdb09c0526be2",
+"ultimo": "URNMUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16807,10 +16807,10 @@
 "ultimo": "USARUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 25,
+"file": 26,
 "primo": "USARUSDT-1d-2026-05.zip",
-"sha256": "893e8cb3fe3c7ca683f58ef073e056e0ec984ed1b4237885618ebaf735d468ab",
-"ultimo": "USARUSDT-1d-2026-12-18.zip"
+"sha256": "76341f1eba2184886ced6d27d39cefd6a61abd40f05242a2378a1a8807219afc",
+"ultimo": "USARUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16827,10 +16827,10 @@
 "ultimo": "USDBRLUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 21,
+"file": 22,
 "primo": "USDBRLUSDT-1d-2026-09.zip",
-"sha256": "c5ff0bc3110492060febcf8cb80a3df360aa5d2523afb0827e84a3922d5e4d89",
-"ultimo": "USDBRLUSDT-1d-2026-12-18.zip"
+"sha256": "f483ccd77af474d80f20be8e84e00a9b8459d96daaef26a481ba137237d8c071",
+"ultimo": "USDBRLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16847,10 +16847,10 @@
 "ultimo": "USDEXUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 20,
+"file": 21,
 "primo": "USDEXUSDT-1d-2026-10.zip",
-"sha256": "e19b866a4e8e0e8b0b757b87dfaaadcd2131911d994a6ccc7c215c9130e00632",
-"ultimo": "USDEXUSDT-1d-2026-12-18.zip"
+"sha256": "a6bc710dc0de2f74ff713d300fc5b9b2c3f66a08b751180940baa63118d9a1f7",
+"ultimo": "USDEXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16867,16 +16867,16 @@
 "ultimo": "USELESSUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 34,
+"file": 35,
 "primo": "USELESSUSDT-1d-2025-08.zip",
-"sha256": "0d80f4ee01f84a0f01bb8297c3fb4d8328b68e4d33dc6b821782f55e836c738f",
-"ultimo": "USELESSUSDT-1d-2026-12-18.zip"
+"sha256": "ed6f6a8faf792129754e46a0409e3abd309310032514f291b73b725dd88d4a1d",
+"ultimo": "USELESSUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "USELESSUSDT-1h-2026-12-01.zip",
-"sha256": "1c67a6454e6de6cb096122288c223abf25acf053be1873167cda93b621610971",
-"ultimo": "USELESSUSDT-1h-2026-12-18.zip"
+"sha256": "7ed451493d00b2c7caf805d9de6ce6525b24142099389b0d017affa9dac90084",
+"ultimo": "USELESSUSDT-1h-2026-12-19.zip"
 }
 },
 "USTCUSDT": {
@@ -16887,16 +16887,16 @@
 "ultimo": "USTCUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 55,
+"file": 56,
 "primo": "USTCUSDT-1d-2023-11.zip",
-"sha256": "afbe8e28afad07d1c35673533abc78c895ee412477b66564f688f2d05616e0ee",
-"ultimo": "USTCUSDT-1d-2026-12-18.zip"
+"sha256": "d44bff5cc16defe6d251ebc126bbb4f2876a448bf5d1d5b80a3474e7d154c27f",
+"ultimo": "USTCUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "USTCUSDT-1h-2026-12-01.zip",
-"sha256": "7fb84a981ea1d78dc035182953765b3d4a7b43a81fc3ed6b0fefd7768cf7a8b8",
-"ultimo": "USTCUSDT-1h-2026-12-18.zip"
+"sha256": "e94c237929bdb4e8eafa7e85075ac6f9018a02f591016441ae549885d6a56065",
+"ultimo": "USTCUSDT-1h-2026-12-19.zip"
 }
 },
 "USUALUSDT": {
@@ -16927,16 +16927,16 @@
 "ultimo": "USUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 30,
+"file": 31,
 "primo": "USUSDT-1d-2025-12.zip",
-"sha256": "9a2e7e7279cd31c70c447362ce87792323b8882b80c2295ea0554c4ba5c31cf7",
-"ultimo": "USUSDT-1d-2026-12-18.zip"
+"sha256": "4104206d08620f3495fdc47370865355e41c98f09072eb247e4dee2e268ecd68",
+"ultimo": "USUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "USUSDT-1h-2026-12-01.zip",
-"sha256": "ecae2eb2fd4644ca861bbb9cae55a4b5f5b8d2e6a2fed65c16091da075fedd02",
-"ultimo": "USUSDT-1h-2026-12-18.zip"
+"sha256": "adf7a988f9722c394d9b9132e9474f298728fd54ad0a2f73508e75b74053f6c0",
+"ultimo": "USUSDT-1h-2026-12-19.zip"
 }
 },
 "UVXYUSDT": {
@@ -16947,10 +16947,10 @@
 "ultimo": "UVXYUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 24,
+"file": 25,
 "primo": "UVXYUSDT-1d-2026-06.zip",
-"sha256": "2d28203ab3ffc50986dc3843f03e9d1227708afe7e4d9a10394503bd6ab05c58",
-"ultimo": "UVXYUSDT-1d-2026-12-18.zip"
+"sha256": "894977bc09aaeaa90f038790c5f19d7d412cc2724a8279064056c4b35626c805",
+"ultimo": "UVXYUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -16967,10 +16967,10 @@
 "ultimo": "UXLINKUSDT-fundingRate-2025-09.zip"
 },
 "giorni": {
-"file": 45,
+"file": 46,
 "primo": "UXLINKUSDT-1d-2024-09.zip",
-"sha256": "44cdff96ceb892f8f5916b3831a16aa648e18e127f5eccb310e052a0dc0ec75e",
-"ultimo": "UXLINKUSDT-1d-2026-12-18.zip"
+"sha256": "ebacc7541e355207a7283b06a1f4d903365fac97edab568f0770953eebd3328b",
+"ultimo": "UXLINKUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -16987,10 +16987,10 @@
 "ultimo": "VANAUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 42,
+"file": 43,
 "primo": "VANAUSDT-1d-2024-12.zip",
-"sha256": "1bea1e5ca3cdb6aee9b96a057270383756191a16ebc3d2910e91c7db3cf419e2",
-"ultimo": "VANAUSDT-1d-2026-12-18.zip"
+"sha256": "c3b7626a0d22b228cb583869bfb95a76c0982012665fc9cda99c8e5ca1c30491",
+"ultimo": "VANAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17007,10 +17007,10 @@
 "ultimo": "VANRYUSDT-fundingRate-2026-08.zip"
 },
 "giorni": {
-"file": 51,
+"file": 52,
 "primo": "VANRYUSDT-1d-2024-03.zip",
-"sha256": "913e9fa3cde0cc62997eae4ba8a8f0b00e263857c5f1a9b15a1c8a3c58881e5f",
-"ultimo": "VANRYUSDT-1d-2026-12-18.zip"
+"sha256": "28bccb7493b09085b004823474bfbf3d431f945fce5c2d03cf783e6736a4709f",
+"ultimo": "VANRYUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -17027,10 +17027,10 @@
 "ultimo": "VELODROMEUSDT-fundingRate-2026-10.zip"
 },
 "giorni": {
-"file": 42,
+"file": 43,
 "primo": "VELODROMEUSDT-1d-2024-12.zip",
-"sha256": "55078787d2ebd8b80797554e522ce55c7bd8fd2c5aaf056c29249559b94ace97",
-"ultimo": "VELODROMEUSDT-1d-2026-12-18.zip"
+"sha256": "4e3915f116b15a0a81c878e2e832d19e1183f67d682647726e31edc8751f196b",
+"ultimo": "VELODROMEUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 9,
@@ -17047,10 +17047,10 @@
 "ultimo": "VELVETUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 35,
+"file": 36,
 "primo": "VELVETUSDT-1d-2025-07.zip",
-"sha256": "45e245e5078efd028386348a5dae78212c93d0861c82b8df61af88f78f6326a3",
-"ultimo": "VELVETUSDT-1d-2026-12-18.zip"
+"sha256": "639fa91b73dcdabdab4cab8babb97d8630d2ff0d2a7cd0a7ca7da9f965d3140f",
+"ultimo": "VELVETUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17067,16 +17067,16 @@
 "ultimo": "VETUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 100,
+"file": 101,
 "primo": "VETUSDT-1d-2020-02.zip",
-"sha256": "fa72831d56727c0ce395e900d0ebbc3f5717da45c9f41a82d6695bcee37896dc",
-"ultimo": "VETUSDT-1d-2026-12-18.zip"
+"sha256": "626315b7f78dd0f0be010c9533805638998a615a43edd6e52405f14d25b4fa0d",
+"ultimo": "VETUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "VETUSDT-1h-2026-12-01.zip",
-"sha256": "0b3d0e62d6ea2a6b7eab9a6cc56a1808db93fc12932cc65f650be8f10444b25e",
-"ultimo": "VETUSDT-1h-2026-12-18.zip"
+"sha256": "af9b8067a4443bcdd4d238e629696acf971dc7797b0b7e4aa4512385d8ea6098",
+"ultimo": "VETUSDT-1h-2026-12-19.zip"
 }
 },
 "VFYUSDT": {
@@ -17087,10 +17087,10 @@
 "ultimo": "VFYUSDT-fundingRate-2026-03.zip"
 },
 "giorni": {
-"file": 33,
+"file": 34,
 "primo": "VFYUSDT-1d-2025-09.zip",
-"sha256": "ef30bd71c8da8b52d2b5dc5b7bbab0f3ce6a44055651b5291b48a80b8c56ac3b",
-"ultimo": "VFYUSDT-1d-2026-12-18.zip"
+"sha256": "5876e16563d46b1a128474ea50f6ecf20d7f3dd6aab4d925e54f7718a55d26cc",
+"ultimo": "VFYUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -17127,10 +17127,10 @@
 "ultimo": "VIDTUSDT-fundingRate-2025-06.zip"
 },
 "giorni": {
-"file": 46,
+"file": 47,
 "primo": "VIDTUSDT-1d-2024-08.zip",
-"sha256": "ec8b8e660f052de11051ab3cde0f1a79fcff014c23131dc802217317d6831720",
-"ultimo": "VIDTUSDT-1d-2026-12-18.zip"
+"sha256": "f59ed80f18a6e012e6dab6a0463379f0d7da72a8acf3e29c60e44dbf00135e24",
+"ultimo": "VIDTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -17147,10 +17147,10 @@
 "ultimo": "VINEUSDT-fundingRate-2026-04.zip"
 },
 "giorni": {
-"file": 41,
+"file": 42,
 "primo": "VINEUSDT-1d-2025-01.zip",
-"sha256": "5ddd99a4cd1b77ecbb5434e4d52d16da86569466e36ec17a69ae4c614e199008",
-"ultimo": "VINEUSDT-1d-2026-12-18.zip"
+"sha256": "3a1e53d03c436fd15f8da65248fadb9bd267fa630379d738f74beaef3ab736e6",
+"ultimo": "VINEUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -17167,10 +17167,10 @@
 "ultimo": "VIRTUALUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 42,
+"file": 43,
 "primo": "VIRTUALUSDT-1d-2024-12.zip",
-"sha256": "791f30074510c38fb40ee056e4e43f631da687820a4c10012ed4a0fe236ca7be",
-"ultimo": "VIRTUALUSDT-1d-2026-12-18.zip"
+"sha256": "866677f22a443cdd658e58f08270c360e1bdf6860cd29434d0022d98ac02fad1",
+"ultimo": "VIRTUALUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17187,10 +17187,10 @@
 "ultimo": "VKTXUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 20,
+"file": 21,
 "primo": "VKTXUSDT-1d-2026-10.zip",
-"sha256": "5716327042413ad12297ee712d0217262a92f203b5d0e71254a3678b2646c47b",
-"ultimo": "VKTXUSDT-1d-2026-12-18.zip"
+"sha256": "567e2fe0c0e5ee36d99d9e70e0616a7a7775c0f304ea320fa9084f4e8e5315f1",
+"ultimo": "VKTXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17207,10 +17207,10 @@
 "ultimo": "VOXELUSDT-fundingRate-2025-12.zip"
 },
 "giorni": {
-"file": 46,
+"file": 47,
 "primo": "VOXELUSDT-1d-2024-08.zip",
-"sha256": "b80efff28141a78a0ae0102129c23411da4aa873e6b590f212d6f5eb5c9189fd",
-"ultimo": "VOXELUSDT-1d-2026-12-18.zip"
+"sha256": "f9db937032c8c47b85bc20781cdc04f16486d89c9b8ec02b6edda873a16e84b1",
+"ultimo": "VOXELUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -17227,10 +17227,10 @@
 "ultimo": "VRTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "VRTUSDT-1d-2026-07.zip",
-"sha256": "637b17ce9a5e7a20b901916d354185ff18a4e67a130c5f317c0fdab77bb7f481",
-"ultimo": "VRTUSDT-1d-2026-12-18.zip"
+"sha256": "3e76b9f9d0a9a1c3808c46d215c9ddc4d9cce1ed0734b471b7cd97d0a383ee79",
+"ultimo": "VRTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17247,10 +17247,10 @@
 "ultimo": "VSTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 22,
+"file": 23,
 "primo": "VSTUSDT-1d-2026-08.zip",
-"sha256": "6dc16ac282753d8ad763f9b7d74b1a5be39528026b202d0c658cace782254949",
-"ultimo": "VSTUSDT-1d-2026-12-18.zip"
+"sha256": "273337d7b928ad19230e89d20d9042c34979d3e2023b9395efef06de9febd283",
+"ultimo": "VSTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17267,16 +17267,16 @@
 "ultimo": "VTHOUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 41,
+"file": 42,
 "primo": "VTHOUSDT-1d-2025-01.zip",
-"sha256": "ac3bedf088421c60ea10cba48c4d079d8367d9a018e501c7ac0f2c71743a3aa4",
-"ultimo": "VTHOUSDT-1d-2026-12-18.zip"
+"sha256": "cd70dd5bed179a3c5cac5bed1d812a4f9a215ab230832005dae50714f2d0fc08",
+"ultimo": "VTHOUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "VTHOUSDT-1h-2026-12-01.zip",
-"sha256": "b86c67d40fd25755c3d83aa95d11fb6bd9c9cdc05d24cc465a55e89896f090e9",
-"ultimo": "VTHOUSDT-1h-2026-12-18.zip"
+"sha256": "135340b0fccdc6025cbcf6af527e53180f89d4d2b618276ae5638837cae7e0ae",
+"ultimo": "VTHOUSDT-1h-2026-12-19.zip"
 }
 },
 "VUSDT": {
@@ -17287,16 +17287,16 @@
 "ultimo": "VUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 25,
+"file": 26,
 "primo": "VUSDT-1d-2026-05.zip",
-"sha256": "89054c9c4d9c79103ed73f44068f38b7aca73728112ef4132a732ecd8ba5d15f",
-"ultimo": "VUSDT-1d-2026-12-18.zip"
+"sha256": "5728d0dab45e37a2c103671b188cbc4d59a3f5ea09ef6aa3b907d26e230b9d59",
+"ultimo": "VUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "VUSDT-1h-2026-12-01.zip",
-"sha256": "caa7b31073c39cb034dce2086cdbe7e25d16084e49c2fa5cf650813141910c8a",
-"ultimo": "VUSDT-1h-2026-12-18.zip"
+"sha256": "5bf691f89b18e97bfdaf597e3e24cb264b1b02c029fbe57b0113fe27ae69f229",
+"ultimo": "VUSDT-1h-2026-12-19.zip"
 }
 },
 "VVVUSDT": {
@@ -17327,16 +17327,16 @@
 "ultimo": "WALUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 39,
+"file": 40,
 "primo": "WALUSDT-1d-2025-03.zip",
-"sha256": "d286d3b75d0bcbfab357377aa56119253ac7fac32a02ea12966678976ba5294e",
-"ultimo": "WALUSDT-1d-2026-12-18.zip"
+"sha256": "20d08fda1d53ed591a04b037521a20492d9ea8ea041273ee9e92ad510a5eb6bd",
+"ultimo": "WALUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "WALUSDT-1h-2026-12-01.zip",
-"sha256": "66a6238bee9e6e75b39541cd89f5de985328d4a1003e476c0da1d0da304e500a",
-"ultimo": "WALUSDT-1h-2026-12-18.zip"
+"sha256": "c0fa4f18bc6fdf9ac6c2c08c10d4eca9a4942e3ba5bc16d4e173d0e776c9b625",
+"ultimo": "WALUSDT-1h-2026-12-19.zip"
 }
 },
 "WAVESUSDT": {
@@ -17347,10 +17347,10 @@
 "ultimo": "WAVESUSDT-fundingRate-2025-06.zip"
 },
 "giorni": {
-"file": 94,
+"file": 95,
 "primo": "WAVESUSDT-1d-2020-08.zip",
-"sha256": "dcd20d68c73644838807d2720399edde1f94b21edb510266fd1ed5a35a60cef6",
-"ultimo": "WAVESUSDT-1d-2026-12-18.zip"
+"sha256": "0589478adbc44cd1b6640ae0dfe16cd91d6e580268a82764d1b683914bc09aad",
+"ultimo": "WAVESUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -17367,10 +17367,10 @@
 "ultimo": "WAXPUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 56,
+"file": 57,
 "primo": "WAXPUSDT-1d-2023-10.zip",
-"sha256": "f68f44227453696c335bda4b8978c28adc2e3ddf3309205c99bc35df31658f1e",
-"ultimo": "WAXPUSDT-1d-2026-12-18.zip"
+"sha256": "cf0c955b6166d56cc5386588f47baba56ce08a13375a1680e1cacd7be8ef7b7e",
+"ultimo": "WAXPUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17387,16 +17387,16 @@
 "ultimo": "WCTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 38,
+"file": 39,
 "primo": "WCTUSDT-1d-2025-04.zip",
-"sha256": "53079672b23b41984b2c150b410b5bb43ae8391be6ce76cf4c2e7ef4b21d42b6",
-"ultimo": "WCTUSDT-1d-2026-12-18.zip"
+"sha256": "c3977cb27ce7467d5dd8a94f7b4528c9d7ca8976783f6ac1eb2672c024b1f744",
+"ultimo": "WCTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "WCTUSDT-1h-2026-12-01.zip",
-"sha256": "bc4ac1001a6f396a2183ccf3edff2934987a65f21ca2f84a8fff4a0a73ddcb96",
-"ultimo": "WCTUSDT-1h-2026-12-18.zip"
+"sha256": "86f812402e29b334c3be1f6fc0645e00ba762da9d204f51466b54f82645fb9e8",
+"ultimo": "WCTUSDT-1h-2026-12-19.zip"
 }
 },
 "WDCUSDT": {
@@ -17407,10 +17407,10 @@
 "ultimo": "WDCUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 25,
+"file": 26,
 "primo": "WDCUSDT-1d-2026-05.zip",
-"sha256": "496445c55e58c9579fb9fbe9790a4f50990e32f67f1bb36ee11cd70d0cfa228e",
-"ultimo": "WDCUSDT-1d-2026-12-18.zip"
+"sha256": "b5ea31c891502b16750d97b5308d60db630a65d78dac2b5144b5d312720e8699",
+"ultimo": "WDCUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17427,10 +17427,10 @@
 "ultimo": "WENUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "WENUSDT-1d-2026-07.zip",
-"sha256": "f151c4b790443a0427f8febbd6463ee4480d837851df1dc910880fc9ec0e2abd",
-"ultimo": "WENUSDT-1d-2026-12-18.zip"
+"sha256": "76a787f2bba7596edea8fb78f05bae457131fa0eabf6f0b431dc6fb1e90d0d89",
+"ultimo": "WENUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17447,16 +17447,16 @@
 "ultimo": "WETUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 30,
+"file": 31,
 "primo": "WETUSDT-1d-2025-12.zip",
-"sha256": "82a91d766d82fa321ddaa9e06ce85034695cc77e7e664884d7f9925e5c459801",
-"ultimo": "WETUSDT-1d-2026-12-18.zip"
+"sha256": "e670c9dd27e132d9b7a45ecc300fec9dbda0917f053bca9bf4a17ff88b3b372c",
+"ultimo": "WETUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "WETUSDT-1h-2026-12-01.zip",
-"sha256": "90ac76f58e7c64fa50d8f5f7d0130b880aab8faad1a69b2a6dd7168e99e9c985",
-"ultimo": "WETUSDT-1h-2026-12-18.zip"
+"sha256": "144ba306a6037b346c86f1a40b9d762a6158504154124783fe70a3f94ad57c0b",
+"ultimo": "WETUSDT-1h-2026-12-19.zip"
 }
 },
 "WIFUSDT": {
@@ -17487,10 +17487,10 @@
 "ultimo": "WLDUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 59,
+"file": 60,
 "primo": "WLDUSDT-1d-2023-07.zip",
-"sha256": "e894d2e8cf6c34984c589fd55b6f31c30f99de4aa7f6f9c380bacf7c05dc865e",
-"ultimo": "WLDUSDT-1d-2026-12-18.zip"
+"sha256": "4db2f332e3f5fb111d6bc36be08ffbfc42eccd25f1c178e9373939a670c72130",
+"ultimo": "WLDUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17507,10 +17507,10 @@
 "ultimo": "WLFIUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 34,
+"file": 35,
 "primo": "WLFIUSDT-1d-2025-08.zip",
-"sha256": "96ce8679ef0b1d7f1c67148099f74a883156b9b9f6d4e9d79b5fe707c2e3249f",
-"ultimo": "WLFIUSDT-1d-2026-12-18.zip"
+"sha256": "348792aeb94c5ef0019db505568d787a2e1447efb5b5d2aa8b28d4bc5659bdce",
+"ultimo": "WLFIUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17527,16 +17527,16 @@
 "ultimo": "WMTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 25,
+"file": 26,
 "primo": "WMTUSDT-1d-2026-05.zip",
-"sha256": "a33ac96b76131eec881eac54311243260db22cdb71831d13b268ea203addf628",
-"ultimo": "WMTUSDT-1d-2026-12-18.zip"
+"sha256": "f89912a0356aa26f65cf7947023d638eae0985b3d394a2e09b3333f9cddd049a",
+"ultimo": "WMTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "WMTUSDT-1h-2026-12-01.zip",
-"sha256": "208d38901d64ca4c732f7a7b5c55ef718aedec3270fa4ac1d579feb0d929f4ae",
-"ultimo": "WMTUSDT-1h-2026-12-18.zip"
+"sha256": "29024164fad2def2ab912dd2db8f320164cc418fe68ca47371347e5e7f08be0d",
+"ultimo": "WMTUSDT-1h-2026-12-19.zip"
 }
 },
 "WOOUSDT": {
@@ -17547,10 +17547,10 @@
 "ultimo": "WOOUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 74,
+"file": 75,
 "primo": "WOOUSDT-1d-2022-04.zip",
-"sha256": "88dd12b67d8fcc6aac2bd7e9265addd29ded4b21f444b17dc3c2b921bf9ed99f",
-"ultimo": "WOOUSDT-1d-2026-12-18.zip"
+"sha256": "56fdc915591443f563374469b774d17e8eba2192ef8ba3557bc6da36458b1421",
+"ultimo": "WOOUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17567,10 +17567,10 @@
 "ultimo": "WUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 50,
+"file": 51,
 "primo": "WUSDT-1d-2024-04.zip",
-"sha256": "17fef03ab72ae5a60450d8a202a2cfe2bb8c9e0d1b48734a15397c8eb7ac1292",
-"ultimo": "WUSDT-1d-2026-12-18.zip"
+"sha256": "d6a40f5e67a95690e1b1d5d29efb963cd94b096e698c974e57a059c6478e6a80",
+"ultimo": "WUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17587,16 +17587,16 @@
 "ultimo": "XAGUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 29,
+"file": 30,
 "primo": "XAGUSDT-1d-2026-01.zip",
-"sha256": "6fb516c773f00c29deee4f83c676db95c6b6f39a5e5d3e6ac5bc5a60d55520b3",
-"ultimo": "XAGUSDT-1d-2026-12-18.zip"
+"sha256": "a31067817893221847fc234fea268728c6788f7f38d45231364c46731d438d17",
+"ultimo": "XAGUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "XAGUSDT-1h-2026-12-01.zip",
-"sha256": "f3d9891c755275346aeac14ac97f2a48858c50dfc8972e82af1081e1b9d2527a",
-"ultimo": "XAGUSDT-1h-2026-12-18.zip"
+"sha256": "60901fc36d9277d897b91ab2ef8692e3a85ed5f8590c108b0842f18de2a9309b",
+"ultimo": "XAGUSDT-1h-2026-12-19.zip"
 }
 },
 "XAIUSDT": {
@@ -17627,16 +17627,16 @@
 "ultimo": "XANUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 33,
+"file": 34,
 "primo": "XANUSDT-1d-2025-09.zip",
-"sha256": "dbc166dfca6e5e1d17a99e89918441f4925484aa6e4ffbae14ec06f6e95f6441",
-"ultimo": "XANUSDT-1d-2026-12-18.zip"
+"sha256": "4984471955d21e9da333ca5653141a01a2a00a11b515f2f5ab8f4a19e0edcd6f",
+"ultimo": "XANUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "XANUSDT-1h-2026-12-01.zip",
-"sha256": "9ce02bf27491164b011f0764ca0d208b91366e9df9dc090796a0c987ae08eb20",
-"ultimo": "XANUSDT-1h-2026-12-18.zip"
+"sha256": "4cafff7148bfa97e6aad92844936832776b8e33247efc7c955192dae43f79fb2",
+"ultimo": "XANUSDT-1h-2026-12-19.zip"
 }
 },
 "XAUTUSDT": {
@@ -17647,10 +17647,10 @@
 "ultimo": "XAUTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 27,
+"file": 28,
 "primo": "XAUTUSDT-1d-2026-03.zip",
-"sha256": "94187eb53be4e52cd0f9c2e246a492c2f707d13403c47fd93890837c8f0c0bf3",
-"ultimo": "XAUTUSDT-1d-2026-12-18.zip"
+"sha256": "d6106a409aede744d25cdf8fcee14c2f9db2a6295d7e5a05bcaadf61c5ce18bd",
+"ultimo": "XAUTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17667,10 +17667,10 @@
 "ultimo": "XAUUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 30,
+"file": 31,
 "primo": "XAUUSDT-1d-2025-12.zip",
-"sha256": "a7cce8c56c8f5aad80de1b37c4f0a0372c42f4bc5ffe4d27bcd02687fb93dc09",
-"ultimo": "XAUUSDT-1d-2026-12-18.zip"
+"sha256": "419c55bfef15f50d1be76a04de38f859200760f9d420e993502c8b89e132c0ca",
+"ultimo": "XAUUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17687,16 +17687,16 @@
 "ultimo": "XBIUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "XBIUSDT-1d-2026-07.zip",
-"sha256": "6f58b412ba3c3a6806dea34cfbc6d2bce366a6d6d5ace30105f4f815d5de81e6",
-"ultimo": "XBIUSDT-1d-2026-12-18.zip"
+"sha256": "404d5f20e9570ba8913c3fe784ad8113ea34b4c8d892271fdb56afe55e986c72",
+"ultimo": "XBIUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "XBIUSDT-1h-2026-12-01.zip",
-"sha256": "f8d6c3679bfb79a359a7c6544f2060f62b788f028e9ba5f428acbe706fa85b1e",
-"ultimo": "XBIUSDT-1h-2026-12-18.zip"
+"sha256": "d147bc49f5505199a26533b088fde96032754ed7847612a79636dbd76fb25467",
+"ultimo": "XBIUSDT-1h-2026-12-19.zip"
 }
 },
 "XCNUSDT": {
@@ -17707,10 +17707,10 @@
 "ultimo": "XCNUSDT-fundingRate-2025-11.zip"
 },
 "giorni": {
-"file": 38,
+"file": 39,
 "primo": "XCNUSDT-1d-2025-04.zip",
-"sha256": "ad9a421ff0cd3d75e2c84dffb5c2277d428f789ff10eb25b0de7bdb71c1da38a",
-"ultimo": "XCNUSDT-1d-2026-12-18.zip"
+"sha256": "9603888d4231119b66a3d9627fa17efdf8118f39a105f11ebb07f8d8e8cc3a18",
+"ultimo": "XCNUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -17727,10 +17727,10 @@
 "ultimo": "XEMUSDT-fundingRate-2025-06.zip"
 },
 "giorni": {
-"file": 87,
+"file": 88,
 "primo": "XEMUSDT-1d-2021-03.zip",
-"sha256": "60ba51cc3c86ffb06ecc7cf66d98cf4d6aaced50b2eba2c14ff696693a1f85fe",
-"ultimo": "XEMUSDT-1d-2026-12-18.zip"
+"sha256": "4359f1eb57dfda2c34184b88875c2d95c926769b4b4847b446cc6fb6b9866416",
+"ultimo": "XEMUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -17747,16 +17747,16 @@
 "ultimo": "XIAOMIUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 19,
+"file": 20,
 "primo": "XIAOMIUSDT-1d-2026-11.zip",
-"sha256": "f4b119545fd53d7072d7ea3a48bb5c5e447519d8c14be10e2b78ac038a749834",
-"ultimo": "XIAOMIUSDT-1d-2026-12-18.zip"
+"sha256": "99697a45119567ae858dc15f010d3eee2b38ff26e6bc0aac75aeefe673b73ad1",
+"ultimo": "XIAOMIUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "XIAOMIUSDT-1h-2026-12-01.zip",
-"sha256": "d77ccfdf68ccf64268a98dfaf458eb31e53f0051f12b958cd1d5e0676a0cffcd",
-"ultimo": "XIAOMIUSDT-1h-2026-12-18.zip"
+"sha256": "46d828a577ce15d0f1bb2c5d0507c43e827129d1d5f5692fb60f8694c3469de7",
+"ultimo": "XIAOMIUSDT-1h-2026-12-19.zip"
 }
 },
 "XLEUSDT": {
@@ -17767,16 +17767,16 @@
 "ultimo": "XLEUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 24,
+"file": 25,
 "primo": "XLEUSDT-1d-2026-06.zip",
-"sha256": "0a6c5b5a6bed076937d872d5592d454208df9f860678d05b22da6ff801f38a2f",
-"ultimo": "XLEUSDT-1d-2026-12-18.zip"
+"sha256": "e91905364b6558465b7159418671f2e1c6e8e538188080c34c0aba8745fae8f9",
+"ultimo": "XLEUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "XLEUSDT-1h-2026-12-01.zip",
-"sha256": "ff2b91b82811bd26869ce75ed83b92ca109851305982db551d69d7a07b1f0b13",
-"ultimo": "XLEUSDT-1h-2026-12-18.zip"
+"sha256": "742abbd0b0d1b4a2b7e191a1747b5b385042068fabc40c8933af27bb1200a96b",
+"ultimo": "XLEUSDT-1h-2026-12-19.zip"
 }
 },
 "XLMUSDT": {
@@ -17793,10 +17793,10 @@
 "ultimo": "XLMUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "XLMUSDT-1h-2026-12-01.zip",
-"sha256": "5310c960ef623ef8faa174d071704c8ea86720c29431de16d366852addf41801",
-"ultimo": "XLMUSDT-1h-2026-12-18.zip"
+"sha256": "54613347db3985d1b0005cba33fec6d8a15c612ae61af8932d4bbec333655f30",
+"ultimo": "XLMUSDT-1h-2026-12-19.zip"
 }
 },
 "XMRUSDT": {
@@ -17807,16 +17807,16 @@
 "ultimo": "XMRUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 100,
+"file": 101,
 "primo": "XMRUSDT-1d-2020-02.zip",
-"sha256": "0413e7434a17b41c4414e95fa08232eedb5217da1e526765be424d472e5edcd6",
-"ultimo": "XMRUSDT-1d-2026-12-18.zip"
+"sha256": "b47f5abe56a8665ca24d40b1eb7f92ff7c2e7e34516074d79ce0f1d1b52a01d5",
+"ultimo": "XMRUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "XMRUSDT-1h-2026-12-01.zip",
-"sha256": "64fd5957ec450b5e6dadff95d72c7687bfd07ab2076ac4ca4604d7fd500dfe4a",
-"ultimo": "XMRUSDT-1h-2026-12-18.zip"
+"sha256": "a5750614d1b83b09b72a2ecd3adc4e7fd18872b7d47079982c725f91fb248741",
+"ultimo": "XMRUSDT-1h-2026-12-19.zip"
 }
 },
 "XNYUSDT": {
@@ -17827,10 +17827,10 @@
 "ultimo": "XNYUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 34,
+"file": 35,
 "primo": "XNYUSDT-1d-2025-08.zip",
-"sha256": "40a67cb6bce26437fa6febd0ca00002f10d25c5e8f1514739d540423957de851",
-"ultimo": "XNYUSDT-1d-2026-12-18.zip"
+"sha256": "51ef46466fed946d79575698da7a7e8a2b2b62bdaea0e661033fbcdddb58541d",
+"ultimo": "XNYUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17847,10 +17847,10 @@
 "ultimo": "XOMUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 21,
+"file": 22,
 "primo": "XOMUSDT-1d-2026-09.zip",
-"sha256": "724c341f82c2ec445c4a44244895596426fb90f50eca9c411fcc48431f77bc97",
-"ultimo": "XOMUSDT-1d-2026-12-18.zip"
+"sha256": "c5b8d631e8796530a6566b523af4b1ff36f6a485d61d86a546cdb06183d77f25",
+"ultimo": "XOMUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17867,10 +17867,10 @@
 "ultimo": "XPDUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 29,
+"file": 30,
 "primo": "XPDUSDT-1d-2026-01.zip",
-"sha256": "2cf655a0157de5817d8f8454f930bd05192c6ec8b718e0d1841e87ccc60bdedd",
-"ultimo": "XPDUSDT-1d-2026-12-18.zip"
+"sha256": "9d9b4a8e737ba48dfca995db104e7464a5c3055e1c82f65b1032370051189c76",
+"ultimo": "XPDUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17887,16 +17887,16 @@
 "ultimo": "XPINUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 33,
+"file": 34,
 "primo": "XPINUSDT-1d-2025-09.zip",
-"sha256": "7dbaf5bd5ad537b647b9484451206f269d97e430cc43b03a8ee7e19382ab438a",
-"ultimo": "XPINUSDT-1d-2026-12-18.zip"
+"sha256": "24a5facf1016d568b4481abca11ef04fe61fc9af648104d4ff12dfd406bc9be0",
+"ultimo": "XPINUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "XPINUSDT-1h-2026-12-01.zip",
-"sha256": "33cacb1737f82c2de95884d0ba0e669e7f2e2815c3c62bd3355390b7d86f3e8a",
-"ultimo": "XPINUSDT-1h-2026-12-18.zip"
+"sha256": "a300d094242ece572ad388e902122c0e89b89b3033d4f3e3ec955788fc3d300a",
+"ultimo": "XPINUSDT-1h-2026-12-19.zip"
 }
 },
 "XPLUSDT": {
@@ -17907,10 +17907,10 @@
 "ultimo": "XPLUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 34,
+"file": 35,
 "primo": "XPLUSDT-1d-2025-08.zip",
-"sha256": "4a3c8868e74030237a2e37f91642edb015605f894d2fb60fd16c9e35d2f0bceb",
-"ultimo": "XPLUSDT-1d-2026-12-18.zip"
+"sha256": "862669c1624bfbc6a5ba50319528643568818528d343ebbadd88e29474c59179",
+"ultimo": "XPLUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17927,10 +17927,10 @@
 "ultimo": "XPTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 29,
+"file": 30,
 "primo": "XPTUSDT-1d-2026-01.zip",
-"sha256": "0cf161329aa5b9c3166ded73c8c88f1b1d608bcd300a1af9b62e99ab0d657394",
-"ultimo": "XPTUSDT-1d-2026-12-18.zip"
+"sha256": "1dead88b668c0b30caeecf9b60a87e83b19fefb0d6694199b031a1ce3474a662",
+"ultimo": "XPTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -17953,10 +17953,10 @@
 "ultimo": "XRPUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "XRPUSDT-1h-2026-12-01.zip",
-"sha256": "61e190168f77349434328250ac57f5263abea45026e15a71e3491ad5d580fd29",
-"ultimo": "XRPUSDT-1h-2026-12-18.zip"
+"sha256": "416ecf5ef5e41c71c8aafb3901465b1c8f94e8d5539fa92ab3c5c8ed16855c36",
+"ultimo": "XRPUSDT-1h-2026-12-19.zip"
 }
 },
 "XTZUSDT": {
@@ -17967,16 +17967,16 @@
 "ultimo": "XTZUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 100,
+"file": 101,
 "primo": "XTZUSDT-1d-2020-02.zip",
-"sha256": "69e18af0be5fb562886dfd12fdc60d525aa8dd084312112d6842ab7a8eb18c45",
-"ultimo": "XTZUSDT-1d-2026-12-18.zip"
+"sha256": "859cc811905aacdb7244438a9f747b4057f4a2a6b973d18f00101025a8f65bf5",
+"ultimo": "XTZUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "XTZUSDT-1h-2026-12-01.zip",
-"sha256": "83d8b1c732372f6fac00abd61a9ac690c73557c67bc98386cd091f6be1c25ef5",
-"ultimo": "XTZUSDT-1h-2026-12-18.zip"
+"sha256": "e44c9492f87e757ccb17486b82d38dd9dd51182d144045155c68e1d2bc092b86",
+"ultimo": "XTZUSDT-1h-2026-12-19.zip"
 }
 },
 "XVGUSDT": {
@@ -17987,10 +17987,10 @@
 "ultimo": "XVGUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 59,
+"file": 60,
 "primo": "XVGUSDT-1d-2023-07.zip",
-"sha256": "3d38523e3bb6a33b45a24a2839d7e05f66a367a2166f507e1fc03b25e186ce3a",
-"ultimo": "XVGUSDT-1d-2026-12-18.zip"
+"sha256": "a5bf69dfceef68544e79b8b52205c22eaa430a9a09948374603fc784397440ae",
+"ultimo": "XVGUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -18007,10 +18007,10 @@
 "ultimo": "XVSUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 62,
+"file": 63,
 "primo": "XVSUSDT-1d-2023-04.zip",
-"sha256": "f89b653e466d69c6b48848ceb5a7139ae2a43e2054232ad99df00a4d86711ba1",
-"ultimo": "XVSUSDT-1d-2026-12-18.zip"
+"sha256": "333e3f1842c148d73b778b1cfc4128ff083b4914ca6d3135545c4ebe2846676d",
+"ultimo": "XVSUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -18027,10 +18027,10 @@
 "ultimo": "YALAUSDT-fundingRate-2026-02.zip"
 },
 "giorni": {
-"file": 34,
+"file": 35,
 "primo": "YALAUSDT-1d-2025-08.zip",
-"sha256": "0b6c5ec9a0fcd6c5fca01248ca0b540fecdc0a88ca0ecebc22c50839e85f8432",
-"ultimo": "YALAUSDT-1d-2026-12-18.zip"
+"sha256": "e6b04d8f453df1c821231af306376631f8c4d71fbb0b50190330388a18dea3a0",
+"ultimo": "YALAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -18047,16 +18047,16 @@
 "ultimo": "YBUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 32,
+"file": 33,
 "primo": "YBUSDT-1d-2025-10.zip",
-"sha256": "c88c4983ac1b664fef91c907574d6c933889f234c69a6c4d4db4a025f062e7cb",
-"ultimo": "YBUSDT-1d-2026-12-18.zip"
+"sha256": "a3d7f5eb40338090969a82060b1bd9f1f972a746a4fbe4d4641da58b0fc1dc53",
+"ultimo": "YBUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "YBUSDT-1h-2026-12-01.zip",
-"sha256": "9b4f39e83e4265e02927ffd28f50f4d67400367824ad57db1186bc0149894d69",
-"ultimo": "YBUSDT-1h-2026-12-18.zip"
+"sha256": "fbc91638f8fdb2a85626feaa4bcef370131a19d6abbb02ea9dcf65020cb9281f",
+"ultimo": "YBUSDT-1h-2026-12-19.zip"
 }
 },
 "YFIIUSDT": {
@@ -18087,10 +18087,10 @@
 "ultimo": "YFIUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 94,
+"file": 95,
 "primo": "YFIUSDT-1d-2020-08.zip",
-"sha256": "5986ef04612a79582a875ec9186bf3fa40429fa64a352937f4249e43d0d5a70e",
-"ultimo": "YFIUSDT-1d-2026-12-18.zip"
+"sha256": "2832bc1e3b2c6886d95215fe75f9f48c8c58f0ab5a1c266b3f4e57b80d4b6520",
+"ultimo": "YFIUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -18107,16 +18107,16 @@
 "ultimo": "YGGUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 58,
+"file": 59,
 "primo": "YGGUSDT-1d-2023-08.zip",
-"sha256": "e5fd97bcc031e46690d5e2190c8ca3fe83251fbf61dbca2b4693633e182ef90b",
-"ultimo": "YGGUSDT-1d-2026-12-18.zip"
+"sha256": "8ba913531c4bcd35d0d159459f8b0cc789fe21e89fba0e5d60a6a25854faf26f",
+"ultimo": "YGGUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "YGGUSDT-1h-2026-12-01.zip",
-"sha256": "b54e6567722cf0d8e41bb45e279ebdaa0cd12d68da93a78d56aa2d261add7e28",
-"ultimo": "YGGUSDT-1h-2026-12-18.zip"
+"sha256": "7122034643eab67f5651798610d66bfc0395620cedb24440c70d5b0d68298ea9",
+"ultimo": "YGGUSDT-1h-2026-12-19.zip"
 }
 },
 "ZAMAUSDT": {
@@ -18127,16 +18127,16 @@
 "ultimo": "ZAMAUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 29,
+"file": 30,
 "primo": "ZAMAUSDT-1d-2026-01.zip",
-"sha256": "62d2e0911c6ed80cbd46821ceb8d52faef086ccab03dd2f4c6ad0a9982ce6158",
-"ultimo": "ZAMAUSDT-1d-2026-12-18.zip"
+"sha256": "411ec7a95ad0d008791f081856ce78bff79af8fbf680a5046cf4b72c50177606",
+"ultimo": "ZAMAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "ZAMAUSDT-1h-2026-12-01.zip",
-"sha256": "aece965f45a1438c853ab4cbf5ccbbba8d69434b746f04aac792de30c7fd6b5d",
-"ultimo": "ZAMAUSDT-1h-2026-12-18.zip"
+"sha256": "f53517ebd409b96f40fe740700191dac061675a75899a4f99134a2c3814c5f32",
+"ultimo": "ZAMAUSDT-1h-2026-12-19.zip"
 }
 },
 "ZBTUSDT": {
@@ -18153,10 +18153,10 @@
 "ultimo": "ZBTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "ZBTUSDT-1h-2026-12-01.zip",
-"sha256": "7f5f39708322cde26e8df458f4c0d3e68b4268fff40b0adee67d260ebc796a52",
-"ultimo": "ZBTUSDT-1h-2026-12-18.zip"
+"sha256": "636e89e69b23616f568c029d42f3a1785123b586f3bae003c701bc230928f973",
+"ultimo": "ZBTUSDT-1h-2026-12-19.zip"
 }
 },
 "ZCSHUSDT": {
@@ -18167,16 +18167,16 @@
 "ultimo": "ZCSHUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 20,
+"file": 21,
 "primo": "ZCSHUSDT-1d-2026-10.zip",
-"sha256": "67d401cf0fd7e8d2e3dc70e36881a5c6a558a6173adb460575e4e2ef65e0a0f1",
-"ultimo": "ZCSHUSDT-1d-2026-12-18.zip"
+"sha256": "cb71b5afcfe6c04827bb5ddd7a7a0032c2e61f6559b2fb90f94a2e86262633ba",
+"ultimo": "ZCSHUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "ZCSHUSDT-1h-2026-12-01.zip",
-"sha256": "ddbbfad048611e315c502d604ed42168758c54baff6eec519c1e1c525e030924",
-"ultimo": "ZCSHUSDT-1h-2026-12-18.zip"
+"sha256": "46cda6a061b5816ec179989810e071564c24a197fac6149ac41babbc8a279232",
+"ultimo": "ZCSHUSDT-1h-2026-12-19.zip"
 }
 },
 "ZECUSDT": {
@@ -18187,16 +18187,16 @@
 "ultimo": "ZECUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 100,
+"file": 101,
 "primo": "ZECUSDT-1d-2020-02.zip",
-"sha256": "df14f16f7f85cc8f74427617c17b41b47b6f4dd1cdbceda13859f2a3ff6f0358",
-"ultimo": "ZECUSDT-1d-2026-12-18.zip"
+"sha256": "d90772373882849e09f9668de0d6c55ae99715b993c939dfdb451ef227845128",
+"ultimo": "ZECUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "ZECUSDT-1h-2026-12-01.zip",
-"sha256": "6d29244e704ce3f53200e5b0af8af6b8b8ec6fba277c0b0ced9fafe51f4748a9",
-"ultimo": "ZECUSDT-1h-2026-12-18.zip"
+"sha256": "45ec37ad54444d80a59c6e3e22d90b67854a188233f151f9ef39b539abe6e2cc",
+"ultimo": "ZECUSDT-1h-2026-12-19.zip"
 }
 },
 "ZENUSDT": {
@@ -18207,10 +18207,10 @@
 "ultimo": "ZENUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 91,
+"file": 92,
 "primo": "ZENUSDT-1d-2020-11.zip",
-"sha256": "a9bda87a04ca7fc8bbec3906005cef04f40bc255637024cad091dcf781ccd2bd",
-"ultimo": "ZENUSDT-1d-2026-12-18.zip"
+"sha256": "8584e22a6704768e3066e939179c307060c3350e4b37d3e48c332a4bfcd9e3c9",
+"ultimo": "ZENUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -18227,16 +18227,16 @@
 "ultimo": "ZEREBROUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 41,
+"file": 42,
 "primo": "ZEREBROUSDT-1d-2025-01.zip",
-"sha256": "6cc5bcff1eeb7ee92a95605d732122161db07d45ca757adaf0a58efdf33def0a",
-"ultimo": "ZEREBROUSDT-1d-2026-12-18.zip"
+"sha256": "e994bf3fcd929c209cf1a4009870d1edd4c7c442b9ec941f44de5cbd2fa6da39",
+"ultimo": "ZEREBROUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "ZEREBROUSDT-1h-2026-12-01.zip",
-"sha256": "d332bd464c219c1138ce62b6e14f3d53d651fa86ad2eb93aec4eabb2d7558de4",
-"ultimo": "ZEREBROUSDT-1h-2026-12-18.zip"
+"sha256": "e94b9afe8cc341ac5da69a85a8f4f7931683a3b31ead5b61b3a62bd49c44d2b3",
+"ultimo": "ZEREBROUSDT-1h-2026-12-19.zip"
 }
 },
 "ZESTUSDT": {
@@ -18247,16 +18247,16 @@
 "ultimo": "ZESTUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 24,
+"file": 25,
 "primo": "ZESTUSDT-1d-2026-06.zip",
-"sha256": "0b12d6791af4980b7f353e2fd87078b6b2ce6d3341cc3556464be6e19885184c",
-"ultimo": "ZESTUSDT-1d-2026-12-18.zip"
+"sha256": "e260946bbef9612bc2078a1231331c47cd7502bc0dc3fb150cb3b7792cf591c5",
+"ultimo": "ZESTUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "ZESTUSDT-1h-2026-12-01.zip",
-"sha256": "1eb0bb5c2d2de63ca993da64ec3d891104aaf15ee403986dfd60b20252ca9c90",
-"ultimo": "ZESTUSDT-1h-2026-12-18.zip"
+"sha256": "1bc75804f25aa09a57b9ed883c984dc9f07e8713fb6d55f896575b67341dea0c",
+"ultimo": "ZESTUSDT-1h-2026-12-19.zip"
 }
 },
 "ZETAUSDT": {
@@ -18267,10 +18267,10 @@
 "ultimo": "ZETAUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 52,
+"file": 53,
 "primo": "ZETAUSDT-1d-2024-02.zip",
-"sha256": "7ef63e237105b4c4f1f7ad8c544d3cf3d8d55cae9ad17f681f4d0e746c55967d",
-"ultimo": "ZETAUSDT-1d-2026-12-18.zip"
+"sha256": "c212c028a9a63685914d0545235ebdea5d37cf052a87e876821fa2c6bb8efac9",
+"ultimo": "ZETAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -18287,16 +18287,16 @@
 "ultimo": "ZHIPUUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 23,
+"file": 24,
 "primo": "ZHIPUUSDT-1d-2026-07.zip",
-"sha256": "48116339ac625c66f47befbeb25b240e57ea4660625bb58543a2368d78ceb029",
-"ultimo": "ZHIPUUSDT-1d-2026-12-18.zip"
+"sha256": "32388b4c61b660e9200217d29f84ff5b558e770b2a4266da69044b6324179e8d",
+"ultimo": "ZHIPUUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "ZHIPUUSDT-1h-2026-12-01.zip",
-"sha256": "f9586adb56b6c5bcefe914be4a65bc78e388e51277ff795d31d46ffab3fad45a",
-"ultimo": "ZHIPUUSDT-1h-2026-12-18.zip"
+"sha256": "aaa4f89d92d627d827e076be0f3860d3d4dee21f439dd34701787140431aa374",
+"ultimo": "ZHIPUUSDT-1h-2026-12-19.zip"
 }
 },
 "ZHONGJIUSDT": {
@@ -18307,16 +18307,16 @@
 "ultimo": "ZHONGJIUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 22,
+"file": 23,
 "primo": "ZHONGJIUSDT-1d-2026-08.zip",
-"sha256": "a0ef704db052acf09735ccc1616f7a44e5c75d38f669a7b3d9b2553d535e625c",
-"ultimo": "ZHONGJIUSDT-1d-2026-12-18.zip"
+"sha256": "a01f229b800577a29a6f45495a4e4896b872d5a1ddb306d29e1fa50316ef1e63",
+"ultimo": "ZHONGJIUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "ZHONGJIUSDT-1h-2026-12-01.zip",
-"sha256": "434205c61196b1035f79431604e75870e461cd7929574b32a0fed613801b952b",
-"ultimo": "ZHONGJIUSDT-1h-2026-12-18.zip"
+"sha256": "2cde969972ded7cc1f4be4a753d6daaf0c4e080db3ca96047964d5e680e833bf",
+"ultimo": "ZHONGJIUSDT-1h-2026-12-19.zip"
 }
 },
 "ZILUSDT": {
@@ -18333,10 +18333,10 @@
 "ultimo": "ZILUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "ZILUSDT-1h-2026-12-01.zip",
-"sha256": "493175d6388be53b40b6a848389a5c77485446ec5d54ab9c83613caa0cab4f5f",
-"ultimo": "ZILUSDT-1h-2026-12-18.zip"
+"sha256": "aacfb22debba9f3060a9948ffbdcb7cc55d05606926dcc12212398fecacf9d89",
+"ultimo": "ZILUSDT-1h-2026-12-19.zip"
 }
 },
 "ZKCUSDT": {
@@ -18347,16 +18347,16 @@
 "ultimo": "ZKCUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 33,
+"file": 34,
 "primo": "ZKCUSDT-1d-2025-09.zip",
-"sha256": "8e096efd0392a3a3b6f3a043d9b042f56ef6d6c40582b3e41f7b734c60b59d77",
-"ultimo": "ZKCUSDT-1d-2026-12-18.zip"
+"sha256": "fca2ebb03966ea9fbfd7940cd9120956eaa2860e54115c5108c129f87663517e",
+"ultimo": "ZKCUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "ZKCUSDT-1h-2026-12-01.zip",
-"sha256": "efc0472182c90a45a8c2b68671f6f5c5377ce983aa1f931701bc447d3c7ff0fd",
-"ultimo": "ZKCUSDT-1h-2026-12-18.zip"
+"sha256": "0b3fd7d08bd1878d676092beacf8696b6897b3b37699c31f18c7e1a4d8b7ba98",
+"ultimo": "ZKCUSDT-1h-2026-12-19.zip"
 }
 },
 "ZKJUSDT": {
@@ -18367,10 +18367,10 @@
 "ultimo": "ZKJUSDT-fundingRate-2026-04.zip"
 },
 "giorni": {
-"file": 37,
+"file": 38,
 "primo": "ZKJUSDT-1d-2025-05.zip",
-"sha256": "07f53b95682176600b01f288d567917a8d1f70efcf41378aa3564a02d4761d46",
-"ultimo": "ZKJUSDT-1d-2026-12-18.zip"
+"sha256": "cef04ee38a6bdde3743ef6ad41e5459c69366459fd85dccafbb301f13b30b4b9",
+"ultimo": "ZKJUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -18387,16 +18387,16 @@
 "ultimo": "ZKPUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 30,
+"file": 31,
 "primo": "ZKPUSDT-1d-2025-12.zip",
-"sha256": "c1d336280b735959d521cfe4d5e1446c7846178b9b0666674a712ee921ceca78",
-"ultimo": "ZKPUSDT-1d-2026-12-18.zip"
+"sha256": "1a1505bdccff6310f66e7dba29657ad4e0a7be37973202419fabda7a5a8c65f5",
+"ultimo": "ZKPUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "ZKPUSDT-1h-2026-12-01.zip",
-"sha256": "1513b53b90025e6eabe9b40a3f20413c66328a27f4c89989090964bd29e11cc0",
-"ultimo": "ZKPUSDT-1h-2026-12-18.zip"
+"sha256": "e8da2aac1fb8629e9eb6a8d4fa83f5585d8952429fb69c98301aadbad3a43e14",
+"ultimo": "ZKPUSDT-1h-2026-12-19.zip"
 }
 },
 "ZKUSDT": {
@@ -18407,10 +18407,10 @@
 "ultimo": "ZKUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 48,
+"file": 49,
 "primo": "ZKUSDT-1d-2024-06.zip",
-"sha256": "4c5e5c23750b3192d39ec2ebc5467a3971b25064de3456f48dabb391d97ab733",
-"ultimo": "ZKUSDT-1d-2026-12-18.zip"
+"sha256": "220e80f8bd4a4d0fcdec045c821a8477acc437673cd4e63a791e4c2554059108",
+"ultimo": "ZKUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 19,
@@ -18427,16 +18427,16 @@
 "ultimo": "ZMUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 24,
+"file": 25,
 "primo": "ZMUSDT-1d-2026-06.zip",
-"sha256": "1a410a7fdf1ad0f507d82805c12d22e39914588054d9cdc368de9d5c50e41341",
-"ultimo": "ZMUSDT-1d-2026-12-18.zip"
+"sha256": "5b7347c65ca47fba5780e4f3c27921f71e33c8a66314629cc26eb56a3e3e4294",
+"ultimo": "ZMUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "ZMUSDT-1h-2026-12-01.zip",
-"sha256": "d56e036f4237daaef211c48452db3a071f05497c95e212b75b510096c1c0f07c",
-"ultimo": "ZMUSDT-1h-2026-12-18.zip"
+"sha256": "2c8f0ebb928761c772b7bff693d17e831f2c4336448e74d1df9f4481f3576ebb",
+"ultimo": "ZMUSDT-1h-2026-12-19.zip"
 }
 },
 "ZORAUSDT": {
@@ -18447,16 +18447,16 @@
 "ultimo": "ZORAUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 35,
+"file": 36,
 "primo": "ZORAUSDT-1d-2025-07.zip",
-"sha256": "9630afbcafc891ba430120630d46e6ec563c60e4bcce0ff2a5ca6a5979cba124",
-"ultimo": "ZORAUSDT-1d-2026-12-18.zip"
+"sha256": "086b07db7147c8e1759f4431896678b5610d9dcc826ff73d72e19391abdf25d4",
+"ultimo": "ZORAUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "ZORAUSDT-1h-2026-12-01.zip",
-"sha256": "fc068e906a2ec0fd6cb49ae9272d2b9f3d3ea52f9a2289b29b869fd14d35dd6d",
-"ultimo": "ZORAUSDT-1h-2026-12-18.zip"
+"sha256": "1db99905fe02359a74182d0a8b4b508c084399d642e137e6b5ae724cd9d78819",
+"ultimo": "ZORAUSDT-1h-2026-12-19.zip"
 }
 },
 "ZRCUSDT": {
@@ -18467,10 +18467,10 @@
 "ultimo": "ZRCUSDT-fundingRate-2026-01.zip"
 },
 "giorni": {
-"file": 35,
+"file": 36,
 "primo": "ZRCUSDT-1d-2025-07.zip",
-"sha256": "7b28d36429e3e41d274e98b33379e2cec788d445a2a725922337209ce44951b8",
-"ultimo": "ZRCUSDT-1d-2026-12-18.zip"
+"sha256": "6341c4de022b02f6202fae08c91b5cbb58fe9c811147b3d7ec675a2aeecb6d98",
+"ultimo": "ZRCUSDT-1d-2026-12-19.zip"
 },
 "premio": {
 "file": 0,
@@ -18487,16 +18487,16 @@
 "ultimo": "ZROUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 48,
+"file": 49,
 "primo": "ZROUSDT-1d-2024-06.zip",
-"sha256": "0f1c6e021b0abc91c6af4b14e24ca3322ee1f4948c4819dd0423e5540c6f7880",
-"ultimo": "ZROUSDT-1d-2026-12-18.zip"
+"sha256": "91438b5bb63e6328ba7122c8dfa1a019ffaba4862db4c5dcf77e33be29948f31",
+"ultimo": "ZROUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "ZROUSDT-1h-2026-12-01.zip",
-"sha256": "2ebcb05bd765c4b0b92445c294bffddcb3e75547c048a3a818a61f8d27033d3b",
-"ultimo": "ZROUSDT-1h-2026-12-18.zip"
+"sha256": "35998a0e3d1e4f0fc83c665d3937b3f38c1026f22f8da837ff4b47090ccc849b",
+"ultimo": "ZROUSDT-1h-2026-12-19.zip"
 }
 },
 "ZRXUSDT": {
@@ -18507,16 +18507,16 @@
 "ultimo": "ZRXUSDT-fundingRate-2026-11.zip"
 },
 "giorni": {
-"file": 96,
+"file": 97,
 "primo": "ZRXUSDT-1d-2020-06.zip",
-"sha256": "8817253d14102823c6bc66791afc79bf85711197faa7eee870da946745c31033",
-"ultimo": "ZRXUSDT-1d-2026-12-18.zip"
+"sha256": "9cd716396cef198f154c034e71e16532427735d088514b26efb0eca9bfaf8cef",
+"ultimo": "ZRXUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "ZRXUSDT-1h-2026-12-01.zip",
-"sha256": "c9f5dff665093effb178ad4561098010b23a4146e87ac4758a4f23213eed69e8",
-"ultimo": "ZRXUSDT-1h-2026-12-18.zip"
+"sha256": "1695a7e02cb6b988567ec869020fd6625bfa129303dd110ccf74c361b57ea347",
+"ultimo": "ZRXUSDT-1h-2026-12-19.zip"
 }
 },
 "ZSUSDT": {
@@ -18533,318 +18533,22 @@
 "ultimo": "ZSUSDT-1d-2026-12-19.zip"
 },
 "premio": {
-"file": 18,
+"file": 19,
 "primo": "ZSUSDT-1h-2026-12-01.zip",
-"sha256": "a725b8b3efe392d4a11eaa7309daba801ffe5f1c2942fc0ad8914f21d71d7cef",
-"ultimo": "ZSUSDT-1h-2026-12-18.zip"
+"sha256": "d764efddc50cbbd9e5d37af97a47d58e1d37d596aebc1f2680f48cdf66c73825",
+"ultimo": "ZSUSDT-1h-2026-12-19.zip"
 }
 },
 "_esito": {
-"assenti_nell_archivio": 295,
+"assenti_nell_archivio": 0,
 "attive": 898,
 "errori": {},
 "giorno": "2026-12-19",
-"monete_senza": [
-"LDOUSDT",
-"LINAUSDT",
-"LINKUSDT",
-"LOKAUSDT",
-"LRCUSDT",
-"LUMIAUSDT",
-"MANTAUSDT",
-"MASKUSDT",
-"MAVUSDT",
-"MDBUSDT",
-"MELANIAUSDT",
-"MERLUSDT",
-"MILKUSDT",
-"MIRAUSDT",
-"MONUSDT",
-"MOVEUSDT",
-"MRKUSDT",
-"MRNAUSDT",
-"MSFTUSDT",
-"MUBARAKUSDT",
-"MUUUSDT",
-"MVLLUSDT",
-"MYXUSDT",
-"NBISUSDT",
-"NEARUSDT",
-"NEIROETHUSDT",
-"NFLXUSDT",
-"NILUSDT",
-"NIOUSDT",
-"NKNUSDT",
-"NOTUSDT",
-"NULSUSDT",
-"NUUSDT",
-"NVDLUSDT",
-"OBOLUSDT",
-"OGUSDT",
-"OKLOUSDT",
-"OMGUSDT",
-"ONDSUSDT",
-"ONTUSDT",
-"ONUSDT",
-"OPENUSDT",
-"ORBSUSDT",
-"ORDERUSDT",
-"OURAUSDT",
-"PANWUSDT",
-"PAXGUSDT",
-"PAYPUSDT",
-"PDDUSDT",
-"PENDLEUSDT",
-"PEOPLEUSDT",
-"PHAROSUSDT",
-"PHAUSDT",
-"PHBUSDT",
-"PIEVERSEUSDT",
-"PLAYUSDT",
-"PNUTUSDT",
-"POLUSDT",
-"POLYXUSDT",
-"PONKEUSDT",
-"POPMARTUSDT",
-"POWERUSDT",
-"POWRUSDT",
-"PREDICTUSDT",
-"PRLUSDT",
-"PROMPTUSDT",
-"PTBUSDT",
-"PUMPUSDT",
-"PUNDIXUSDT",
-"PYPLUSDT",
-"PYTHUSDT",
-"QNTXUSDT",
-"QUICKUSDT",
-"QUSDT",
-"RADUSDT",
-"RAMUSDT",
-"RAREUSDT",
-"RAYUSDT",
-"RDDTUSDT",
-"RDNTUSDT",
-"RDWUSDT",
-"RECALLUSDT",
-"REDUSDT",
-"REEFUSDT",
-"RENUSDT",
-"REUSDT",
-"REZUSDT",
-"RIFUSDT",
-"RIVERUSDT",
-"RIVNUSDT",
-"RKLBUSDT",
-"RONINUSDT",
-"ROSEUSDT",
-"RPLUSDT",
-"RSRUSDT",
-"RUMUSDT",
-"RUNEUSDT",
-"RVVUSDT",
-"SAFEUSDT",
-"SAHARAUSDT",
-"SAMSUNGEMUSDT",
-"SAMSUNGUSDT",
-"SANDUSDT",
-"SANTOSUSDT",
-"SCRTUSDT",
-"SCRUSDT",
-"SECZUSDT",
-"SEIUSDT",
-"SENTUSDT",
-"SFPUSDT",
-"SHAZUSDT",
-"SHELLUSDT",
-"SIGNUSDT",
-"SIRENUSDT",
-"SKDDUSDT",
-"SKHYNIXUSDT",
-"SKHYUSDT",
-"SKLUSDT",
-"SKRUSDT",
-"SKUUUSDT",
-"SKYUSDT",
-"SLERFUSDT",
-"SLXUSDT",
-"SMCIUSDT",
-"SMHUSDT",
-"SMRUSDT",
-"SNOWUSDT",
-"SNPSUSDT",
-"SNXUSDT",
-"SNXXUSDT",
-"SOFIUSDT",
-"SOLUSDT",
-"SOMIUSDT",
-"SONICUSDT",
-"SOONUSDT",
-"SOPHUSDT",
-"SOXLUSDT",
-"SOXSUSDT",
-"SOXXUSDT",
-"SPCXUSDT",
-"SPELLUSDT",
-"SPKUSDT",
-"SPORTFUNUSDT",
-"SPXUSDT",
-"SPYUSDT",
-"SQDUSDT",
-"SSVUSDT",
-"STARUSDT",
-"STBLUSDT",
-"STEEMUSDT",
-"STGUSDT",
-"STMUSDT",
-"STMXUSDT",
-"STOUSDT",
-"STPTUSDT",
-"STRCUSDT",
-"STRKUSDT",
-"STXUSDT",
-"STXXUSDT",
-"SUIUSDT",
-"SUPERUSDT",
-"SUSDT",
-"SWARMSUSDT",
-"SWELLUSDT",
-"SXTUSDT",
-"SYNUSDT",
-"SYRUPUSDT",
-"SYSUSDT",
-"TACUSDT",
-"TAGUSDT",
-"TAKEUSDT",
-"TANSSIUSDT",
-"TAOUSDT",
-"TAUSDT",
-"TBTUSDT",
-"TEAMUSDT",
-"TEMUSDT",
-"TENCENTUSDT",
-"TERUSDT",
-"THEUSDT",
-"TIAUSDT",
-"TLMUSDT",
-"TMFUSDT",
-"TNSRUSDT",
-"TOKENUSDT",
-"TONUSDT",
-"TOSHIUSDT",
-"TOWNSUSDT",
-"TQQQUSDT",
-"TRADOORUSDT",
-"TRBUSDT",
-"TREEUSDT",
-"TRIAUSDT",
-"TROYUSDT",
-"TRUMPUSDT",
-"TRUSTUSDT",
-"TRUTHUSDT",
-"TRUUSDT",
-"TRXUSDT",
-"TSLAUSDT",
-"TSLLUSDT",
-"TSMUSDT",
-"TSTUSDT",
-"TTWOUSDT",
-"TURBOUSDT",
-"TURTLEUSDT",
-"TUTUSDT",
-"TWSTUSDT",
-"TWTUSDT",
-"TZAUSDT",
-"UAIUSDT",
-"UBERUSDT",
-"UBUSDT",
-"UMAUSDT",
-"UNFIUSDT",
-"UNHUSDT",
-"UNITREEUSDT",
-"UNIUSDT",
-"URNMUSDT",
-"USARUSDT",
-"USDBRLUSDT",
-"USDEXUSDT",
-"USELESSUSDT",
-"USTCUSDT",
-"USUSDT",
-"UVXYUSDT",
-"UXLINKUSDT",
-"VANAUSDT",
-"VANRYUSDT",
-"VELODROMEUSDT",
-"VELVETUSDT",
-"VETUSDT",
-"VFYUSDT",
-"VIDTUSDT",
-"VINEUSDT",
-"VIRTUALUSDT",
-"VKTXUSDT",
-"VOXELUSDT",
-"VRTUSDT",
-"VSTUSDT",
-"VTHOUSDT",
-"VUSDT",
-"WALUSDT",
-"WAVESUSDT",
-"WAXPUSDT",
-"WCTUSDT",
-"WDCUSDT",
-"WENUSDT",
-"WETUSDT",
-"WLDUSDT",
-"WLFIUSDT",
-"WMTUSDT",
-"WOOUSDT",
-"WUSDT",
-"XAGUSDT",
-"XANUSDT",
-"XAUTUSDT",
-"XAUUSDT",
-"XBIUSDT",
-"XCNUSDT",
-"XEMUSDT",
-"XIAOMIUSDT",
-"XLEUSDT",
-"XMRUSDT",
-"XNYUSDT",
-"XOMUSDT",
-"XPDUSDT",
-"XPINUSDT",
-"XPLUSDT",
-"XPTUSDT",
-"XTZUSDT",
-"XVGUSDT",
-"XVSUSDT",
-"YALAUSDT",
-"YBUSDT",
-"YFIUSDT",
-"YGGUSDT",
-"ZAMAUSDT",
-"ZCSHUSDT",
-"ZECUSDT",
-"ZENUSDT",
-"ZEREBROUSDT",
-"ZESTUSDT",
-"ZETAUSDT",
-"ZHIPUUSDT",
-"ZHONGJIUSDT",
-"ZKCUSDT",
-"ZKJUSDT",
-"ZKPUSDT",
-"ZKUSDT",
-"ZMUSDT",
-"ZORAUSDT",
-"ZRCUSDT",
-"ZROUSDT",
-"ZRXUSDT"
-],
+"monete_senza": [],
 "non_scaricate": 0,
 "per_errore": 0,
-"quando": "2026-12-20T07:46:45Z",
+"quando": "2026-12-21T06:16:49Z",
 "saltate": 0,
-"senza_ultimo_giorno": 295
+"senza_ultimo_giorno": 0
 }
 }
