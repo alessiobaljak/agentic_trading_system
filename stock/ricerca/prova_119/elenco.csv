@@ -1,0 +1,99 @@
+prova,file,colonna,tipo,orizzonte,stato,n_candidate,fonte
+003,prova_003/risultati/rendimenti_variante_3.csv,netto,E,notte,risolta,1,CHIUSO_TUTTE.md
+004->039,prova_039/risultati/p4_misurato_variante3.csv,rendimento,E,notte,risolta,1,CHIUSO_TUTTE.md
+005,prova_005/risultati/rendimenti_variante_3.csv,netto,E,notte,risolta,1,CHIUSO_TUTTE.md
+006->039,prova_039/risultati/p6_misurato_W252.csv,mis,E,notte,risolta,1,CHIUSO_TUTTE.md
+007,prova_007/risultati/serie_v3_scritti.csv,rendimento_netto,E,notte,risolta,1,CHIUSO_TUTTE.md
+008,prova_008/risultati/rendimenti_3_ufficiale.csv,netto,E,giornata,risolta,1,CHIUSO_TUTTE.md
+010,prova_010/risultati/serie_yahoo_2.csv,netto,E,notte,risolta,1,CHIUSO_TUTTE.md
+011,prova_011/risultati/serie_variante_2.csv,rendimento_netto,E,notte,risolta,1,CHIUSO_TUTTE.md
+012,prova_012/risultati/serie_2.csv,meta,E,notte,risolta,1,CHIUSO_TUTTE.md
+013,prova_013/risultati/serie_1.csv,netto,E,notte,risolta,1,CHIUSO_TUTTE.md
+014,prova_014/risultati/serie_variante_2.csv,netto,E,giornata,risolta,1,CHIUSO_TUTTE.md
+015,prova_015/risultati/rendimenti_variante_2.csv,netto,E,notte,risolta,1,CHIUSO_TUTTE.md
+016,prova_016/risultati/serie_1.csv,netto,E,notte,risolta,1,CHIUSO_TUTTE.md
+017,prova_017/risultati/serie_v3_peso1_senza_leva.csv,0,C0,notte,risolta,1,CHIUSO_TUTTE.md
+018->039,prova_039/risultati/p18_misurato/serie_nette.csv.gz,2 tendenza K252 S21,E,notte,"da risolvere: Sharpe massimo 2016-2024 fra 3 colonne che iniziano con la chiave (regola di CHIUSO_TUTTE.md, programma chiuso_scegli_a.py)",3,CHIUSO_TUTTE.md
+019,prova_019/risultati/serie_nette.csv.gz,VWAP,E,giornata,"da risolvere: Sharpe massimo 2016-2024 fra 30 colonne che iniziano con la chiave (regola di CHIUSO_TUTTE.md, programma chiuso_scegli_a.py)",30,CHIUSO_TUTTE.md
+020,prova_020/risultati/serie_nette.csv.gz,CAL,C0,notte,"da risolvere: Sharpe massimo 2016-2024 fra 320 colonne che iniziano con la chiave (regola di CHIUSO_TUTTE.md, programma chiuso_scegli_a.py)",320,CHIUSO_TUTTE.md
+021->039,prova_039/risultati/p21_misurato/serie_nette.csv.gz,ASIMM,E,notte,"da risolvere: Sharpe massimo 2016-2024 fra 24 colonne che iniziano con la chiave (regola di CHIUSO_TUTTE.md, programma chiuso_scegli_a.py)",24,CHIUSO_TUTTE.md
+022,prova_022/risultati/serie_nette.csv.gz,RIACQUISTI,E,notte,"da risolvere: Sharpe massimo 2016-2024 fra 8 colonne che iniziano con la chiave (regola di CHIUSO_TUTTE.md, programma chiuso_scegli_a.py)",8,CHIUSO_TUTTE.md
+023,prova_023/risultati/serie_nette.csv.gz,RIACQUISTI_PULITI,E,notte,"da risolvere: Sharpe massimo 2016-2024 fra 3 colonne che iniziano con la chiave (regola di CHIUSO_TUTTE.md, programma chiuso_scegli_a.py)",3,CHIUSO_TUTTE.md
+026,prova_026/risultati/serie_nette.csv.gz,VENERDI,E,notte,"da risolvere: Sharpe massimo 2016-2024 fra 3 colonne che iniziano con la chiave (regola di CHIUSO_TUTTE.md, programma chiuso_scegli_a.py)",3,CHIUSO_TUTTE.md
+027,prova_027/risultati/serie_nette.csv.gz,SC_13D,E,notte,"da risolvere: Sharpe massimo 2016-2024 fra 3 colonne che iniziano con la chiave (regola di CHIUSO_TUTTE.md, programma chiuso_scegli_a.py)",3,CHIUSO_TUTTE.md
+028,prova_028/risultati/serie_nette.csv.gz,G miscele classi,C0,notte,"da risolvere: Sharpe massimo 2016-2024 fra 10 colonne che iniziano con la chiave (regola di CHIUSO_TUTTE.md, programma chiuso_scegli_a.py)",10,CHIUSO_TUTTE.md
+029,prova_029/risultati/serie_nette.csv.gz,b media dei segni,E,notte,"da risolvere: Sharpe massimo 2016-2024 fra 2 colonne che iniziano con la chiave (regola di CHIUSO_TUTTE.md, programma chiuso_scegli_a.py)",2,CHIUSO_TUTTE.md
+031->039,prova_039/risultati/p31_misurato/serie_nette.csv.gz,1 rimbalzo K3,E,notte,"da risolvere: Sharpe massimo 2016-2024 fra 3 colonne che iniziano con la chiave (regola di CHIUSO_TUTTE.md, programma chiuso_scegli_a.py)",3,CHIUSO_TUTTE.md
+032,prova_032/risultati/serie_nette.csv.gz,A acquisti,E,notte,"da risolvere: Sharpe massimo 2016-2024 fra 8 colonne che iniziano con la chiave (regola di CHIUSO_TUTTE.md, programma chiuso_scegli_a.py)",8,CHIUSO_TUTTE.md
+033,prova_033/risultati/serie_nette.csv.gz,B residuo,E,notte,"da risolvere: Sharpe massimo 2016-2024 fra 4 colonne che iniziano con la chiave (regola di CHIUSO_TUTTE.md, programma chiuso_scegli_a.py)",4,CHIUSO_TUTTE.md
+034,prova_034/risultati/serie_nette.csv.gz,B premio,C0,notte,"da risolvere: Sharpe massimo 2016-2024 fra 8 colonne che iniziano con la chiave (regola di CHIUSO_TUTTE.md, programma chiuso_scegli_a.py)",8,CHIUSO_TUTTE.md
+035,prova_035/risultati/serie_nette.csv.gz,A IBS,C0,notte,"da risolvere: Sharpe massimo 2016-2024 fra 12 colonne che iniziano con la chiave (regola di CHIUSO_TUTTE.md, programma chiuso_scegli_a.py)",12,CHIUSO_TUTTE.md
+036,prova_036/risultati/serie_nette.csv.gz,V2_maggioranza_9_su_17,C0,notte,risolta,1,CHIUSO_TUTTE.md
+037,prova_037/risultati/serie_nette.csv.gz,1_di_serie,E,giornata,risolta,1,CHIUSO_TUTTE.md
+038,prova_038/risultati/serie_nette.csv.gz,5_oversold_bounce,E,giornata,risolta,1,CHIUSO_TUTTE.md
+040,prova_040/risultati/serie_nette.csv.gz,X2_TLT,C0,notte,risolta,1,CHIUSO_TUTTE.md
+041,prova_041/risultati/serie_nette.csv.gz,V5_ordine_apertura_w36,C0,notte,risolta,1,CHIUSO_TUTTE.md
+042,prova_042/risultati/serie_nette.csv.gz,V1_media_M50,C0,notte,risolta,1,CHIUSO_TUTTE.md
+043,prova_043/risultati/serie_nette.csv.gz,V5_SOXL_SOXS_mensile,E,notte,risolta,1,CHIUSO_TUTTE.md
+045,prova_045/risultati/serie_nette.csv.gz,mensile,E,notte,"da risolvere: Sharpe massimo 2016-2024 fra 4 colonne che iniziano con la chiave (regola di CHIUSO_TUTTE.md, programma chiuso_scegli_a.py)",4,CHIUSO_TUTTE.md
+049,prova_049/risultati/rendimenti_giornalieri.csv,7,C0,notte,risolta,1,CHIUSO_TUTTE.md
+050,prova_050/risultati/serie_nette.csv.gz,B3_VIX9D_sopra_VIX_fuori,C0,notte,risolta,1,CHIUSO_TUTTE.md
+051,prova_051/risultati/serie_nette.csv.gz,12_C_H10_spy,E,notte,risolta,1,CHIUSO_TUTTE.md
+053,prova_053/risultati/rendimenti_giornalieri.csv,8,C0,notte,risolta,1,CHIUSO_TUTTE.md
+054,prova_054/risultati/rendimenti_giornalieri.csv,1,E,giornata,risolta,1,CHIUSO_TUTTE.md
+055,prova_055/risultati/rendimenti_giornalieri.csv,1,C0,notte,risolta,1,CHIUSO_TUTTE.md
+056,prova_056/risultati/rendimenti_giornalieri.csv,4,C0,notte,risolta,1,CHIUSO_TUTTE.md
+057,prova_057/risultati/rendimenti_giornalieri.csv,4,E,giornata,risolta,1,CHIUSO_TUTTE.md
+058,prova_058/risultati/rendimenti_giornalieri.csv,V1_SVXY_calma,C0,notte,risolta,1,CHIUSO_TUTTE.md
+059,prova_059/risultati/rendimenti_giornalieri.csv,2,E,notte,risolta,1,CHIUSO_TUTTE.md
+060,prova_060/risultati/rendimenti_giornalieri.csv,V2,C1,notte,risolta,1,CHIUSO_TUTTE.md
+061,prova_061/risultati/rendimenti_giornalieri.csv,V2_126_lunghe_e_corte_r4_gamba_netta,E,notte,risolta,1,CHIUSO_TUTTE.md
+062,prova_062/risultati/rendimenti_giornalieri.csv,V2,C1,notte,risolta,1,CHIUSO_TUTTE.md
+063,prova_063/risultati/serie_4.csv,netto,C1,notte,risolta,1,CHIUSO_TUTTE.md
+064,prova_064/risultati/rendimenti_giornalieri.csv,V3,C1,notte,risolta,1,CHIUSO_TUTTE.md
+065,prova_065/risultati/rendimenti_giornalieri.csv,V4_tendenza_fattori_6m_netto,C1,notte,risolta,1,CHIUSO_TUTTE.md
+066,prova_066/risultati/rendimenti_giornalieri.csv,V4,C1,notte,risolta,1,CHIUSO_TUTTE.md
+067,prova_067/risultati/rendimenti_giornalieri.csv,V2,C1,notte,risolta,1,CHIUSO_TUTTE.md
+068,prova_068/risultati/rendimenti_giornalieri_netti.csv,V4,E,giornata,risolta,1,CHIUSO_TUTTE.md
+069,prova_069/risultati/rendimenti_giornalieri_conto.csv,V1,C1,notte,risolta,1,CHIUSO_TUTTE.md
+071,prova_071/risultati/rendimenti_giornalieri_conto.csv,V2,C1,notte,risolta,1,CHIUSO_TUTTE.md
+073,prova_073/risultati/rendimenti_giornalieri.csv,V4_quattro_fondi_gamba_netta,E,notte,risolta,1,CHIUSO_TUTTE.md
+074,prova_074/risultati/rendimenti_giornalieri_conto.csv,V5,C1,notte,risolta,1,CHIUSO_TUTTE.md
+075,prova_075/risultati/rendimenti_giornalieri_conto.csv,V2,C1,notte,risolta,1,CHIUSO_TUTTE.md
+078,prova_078/risultati/rendimenti_giornalieri.csv,V4,C1,notte,"risolta (file della prova, non nell'universo)",1,CHIUSO_TUTTE.md
+080,prova_080/risultati/rendimenti_giornalieri.csv,V2_solo_lunghi,C1,notte,"risolta (file della prova, non nell'universo)",1,CHIUSO_TUTTE.md
+081,prova_081/risultati/rendimenti_giornalieri.csv,V5,C1,notte,"risolta (file della prova, non nell'universo)",1,CHIUSO_TUTTE.md
+082,prova_082/risultati/rendimenti_giornalieri_conto.csv,V4,C1,notte,"risolta (file della prova, non nell'universo)",1,CHIUSO_TUTTE.md
+083,prova_083/risultati/rendimenti_giornalieri_conto.csv,V3,C1,notte,"risolta (file della prova, non nell'universo)",1,CHIUSO_TUTTE.md
+084,prova_084/risultati/serie_giornaliere_passate_all_esame.csv,V5,C1,notte,"risolta (file della prova, non nell'universo)",1,CHIUSO_TUTTE.md
+085,prova_085/risultati/rendimenti_giornalieri_conto.csv,V1,C1,notte,"risolta (file della prova, non nell'universo)",1,CHIUSO_TUTTE.md
+086,prova_086/risultati/rendimenti_giornalieri.csv,V4,C1,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"SPY quote 1,0/0,5 fra prima e seconda metà del mese; V4 0,784"
+087,prova_087/risultati/rendimenti_giornalieri.csv,oltre_contanti_V1,E,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"lungo il quinto, corto SPY; V1 -0,12"
+088,prova_088/risultati/rendimenti_giornalieri.csv,V3_sul_conto,E,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"tipo E fissato in CHIUSO_TUTTE.md (nonostante il nome della colonna); V3 1,00"
+089,"RIFARE: prova_089/chiuso_2025_2026.py (carica_minuti QQQ, esegui, serie_netta, variante 2)",netto,E,giornata,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"fissata in CHIUSO_TUTTE.md: V2 (QQQ). La serie giornaliera di V2 NON è salvata (nota di prova_089/risultati/chiuso_2025_2026.csv): si rifà col codice della 089; deve tornare a 0,93 del 2016-2024 (controllo di quadratura); se non torna, la 089 è esclusa e si scrive"
+090,prova_090/risultati/rendimenti_giornalieri.csv,oltre_contanti_V3,E,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"V3 0,13"
+091,prova_091/risultati/rendimenti_giornalieri.csv,oltre_contanti_V1,E,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"fissata in CHIUSO_TUTTE.md: V1 0,76"
+092,prova_092/risultati/rendimenti_giornalieri.csv,oltre_contanti_V2,E,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"momento dosato, in pari; V2 0,44"
+093,prova_093/risultati/rendimenti_giornalieri.csv,oltre_contanti_V2,E,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"V2 -0,59 (migliore delle non di controllo)"
+094,prova_094/risultati/rendimenti_giornalieri.csv,oltre_contanti_V4,E,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"V4 0,02"
+095,prova_095/risultati/rendimenti_giornalieri.csv,V1_sul_conto,C1,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"V6 è il controllo a caso: si prende V1 0,603 (ha leva interna alla volatilità: da leggere in REGOLE.md della 95)"
+096,prova_096/risultati/rendimenti_giornalieri.csv,V4,C0,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,fissata in CHIUSO_TUTTE.md
+097,prova_097/risultati/rendimenti_giornalieri.csv,oltre_contanti_V5,E,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"V5 -8,97 (bocciata dai costi): inclusa per regola"
+098,prova_098/risultati/rendimenti_giornalieri.csv,oltre_contanti_V2,E,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"V2 0,66"
+099,prova_099/risultati/rendimenti_giornalieri.csv,oltre_contanti_V2,E,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"V2 0,66"
+100,prova_100/risultati/rendimenti_giornalieri.csv,oltre_contanti_V2,E,giornata,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"V2 -0,05 (bocciata dai costi)"
+101,prova_101/risultati/rendimenti_giornalieri.csv,V5,C0,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"EEM se il dollaro scende; V5 0,419 (V6 controllo escluso)"
+102,prova_102/risultati/rendimenti_giornalieri.csv,V5,C0,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"V5 0,63"
+103,prova_103/risultati/rendimenti_giornalieri.csv,V4,C0,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"V4 0,05"
+104,prova_104/risultati/rendimenti_giornalieri.csv,V2_sul_conto,C0,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"V2 0,57"
+105,prova_105/risultati/rendimenti_giornalieri.csv,V4,C0,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"V4 0,62"
+106,prova_106/risultati/rendimenti_giornalieri.csv,V2,C0,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"V2 0,707 (V6 controllo escluso); il file ha righe doppie di varianti.csv: si usa il file rendimenti_giornalieri.csv"
+108,prova_108/risultati/rendimenti_giornalieri.csv,V6,C0,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"fissata in CHIUSO_TUTTE.md: SPY sopra la media a 200 giorni, senza leva"
+110,prova_110/risultati/serie_giornaliere_2016_2024.csv.gz,V4,C0,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"fuori dalla borsa se il debito di margine sale oltre +40%; V4 0,72"
+111,prova_111/risultati/serie_V3.csv,rendimento_netto,C1,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"V3 0,73"
+112,prova_112/risultati/rendimenti_giornalieri.csv,oltre_contanti_V4,E,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"V4 0,33"
+113,prova_113/risultati/rendimenti_giornalieri.csv,V6,C0,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,fissata in CHIUSO_TUTTE.md
+114,prova_114/risultati/conto_V4.csv,rendimento_conto,C1,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"V4 0,03 (nuove quotate, lungo)"
+115,prova_115/risultati/serie_V5.csv,rendimento,C1,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"V5 0,09 (IEF dopo le aste)"
+116,prova_116/risultati/rendimenti_giornalieri.csv,V5,C0,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"fissata in CHIUSO_TUTTE.md; la serie ha già il prestito al 3% oltre il 100%: si toglie e si rimette al 6,75% come nella 118"
+117,prova_117/risultati/serie_V2.csv,netto,E,notte,"scelta il 21/12 (tipo e colonna da confermare sul file, vedi REGOLE.md passo 0)",1,"la 13 neutra per settore a 2 cifre (V2 1,218 nella lettura corretta); V6 1,427 è il controllo a settori mescolati: escluso"
