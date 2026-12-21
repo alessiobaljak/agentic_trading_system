@@ -1,0 +1,23 @@
+[coerenza G1] segno di D = segno di T1 su 0.9988 delle letture
+[coerenza F5] segno di D = segno di T1 su 0.9981 delle letture
+[pronto] 3s: w=1 ridà G1 e F5 esatti
+[controllo base G1] finale 17.0960 contro 17.0960 diff 0.0e+00 stop [(19738, 3)] -> True
+[controllo T1_s G1] differenza massima 7.11e-15 -> True
+[controllo base F5] finale 29.2131 contro 29.2131 diff 0.0e+00 stop [(18671, 3), (19734, 14)] -> True
+[controllo T1_s F5] differenza massima 1.42e-14 -> True
+[G1_w0_5] cancello 0 passa: comprati 0.615 venduti 0.643 corr 0.715
+[G1_w0_5] 89s finale 6.321
+[G1_w0_75] cancello 0 passa: comprati 0.833 venduti 0.846 corr 0.951
+[G1_w0_75] 106s finale 10.846
+[F5_w0_5] cancello 0 passa: comprati 0.633 venduti 0.622 corr 0.716
+[F5_w0_5] 110s finale 1.716
+[F5_w0_75] cancello 0 passa: comprati 0.847 venduti 0.825 corr 0.951
+[F5_w0_75] 113s finale 7.748
+SCELTA SUL 2021: G1 w0_75 ({'0.5': 1.8557550103349585, '0.75': 2.7885917663796596}; base +3.361); F5 w0_75 ({'0.5': 0.14015648393472047, '0.75': 1.4749452807007706}; base +4.153)
+G1 base: 22-24 +2.92 sh 1.46 perd -6.47 disc -0.459 | T1_s: 22-24 +9.54 sh 1.91
+  G1_w0_5 non scelta: 22-24 +1.21 sh 0.90 disc -0.542 base 00000 T1_s 0010
+  G1_w0_75 non promettente: 22-24 +1.86 sh 1.17 disc -0.514 base 00000 T1_s 0010
+F5 base: 22-24 +4.67 sh 1.83 perd -6.38 disc -0.430 | T1_s: 22-24 +24.41 sh 2.43
+  F5_w0_5 non scelta: 22-24 +0.51 sh 0.53 disc -0.591 base 00000 T1_s 0010
+  F5_w0_75 non promettente: 22-24 +2.13 sh 1.25 disc -0.430 base 00010 T1_s 0010
+FINITA 708s

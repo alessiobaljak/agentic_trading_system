@@ -1,0 +1,42 @@
+{
+ "G1_w0_5": {
+  "comprati": 0.6150866095842715,
+  "venduti": 0.643036326113583,
+  "correlazione_per_rango": 0.7149846173106851,
+  "monete_comprati_media": 27.166895604395606,
+  "monete_venduti_media": 25.37087912087912,
+  "monete_comprati_base": 25.17239010989011,
+  "monete_venduti_base": 26.59271978021978,
+  "passa": true
+ },
+ "G1_w0_75": {
+  "comprati": 0.8325558609738359,
+  "venduti": 0.8463914665142391,
+  "correlazione_per_rango": 0.9505533678275249,
+  "monete_comprati_media": 26.746565934065934,
+  "monete_venduti_media": 26.520604395604394,
+  "monete_comprati_base": 25.17239010989011,
+  "monete_venduti_base": 26.59271978021978,
+  "passa": true
+ },
+ "F5_w0_5": {
+  "comprati": 0.6328657128829038,
+  "venduti": 0.6216828200561848,
+  "correlazione_per_rango": 0.7155752508067358,
+  "monete_comprati_media": 25.22596153846154,
+  "monete_venduti_media": 24.389423076923077,
+  "monete_comprati_base": 24.629807692307693,
+  "monete_venduti_base": 24.58173076923077,
+  "passa": true
+ },
+ "F5_w0_75": {
+  "comprati": 0.84713630706202,
+  "venduti": 0.8254429782512174,
+  "correlazione_per_rango": 0.9509745567506063,
+  "monete_comprati_media": 25.466346153846153,
+  "monete_venduti_media": 25.04326923076923,
+  "monete_comprati_base": 24.629807692307693,
+  "monete_venduti_base": 24.58173076923077,
+  "passa": true
+ }
+}

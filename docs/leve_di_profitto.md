@@ -109,6 +109,8 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   sfidante per il 4 gennaio (`allocazione/reports/2026-12-21.md`). **Leva del giorno** (5, un'idea della coda, la più alta per guadagno atteso): **prova 286,
   funding e tendenza in un solo punteggio** (Asness, Moskowitz e Pedersen 2013; circa 10 USDT l'anno su 1.000, stima dello scout), regole committate,
   verifica in corso; lo scout cerca idee anche per ridurre le giornate che girano da positive a −4% (domenica 20 dicembre).
+  **Esito**: prova 286 **no** (F5 con il punteggio unico +675% contro +9.056% di F5 con il filtro sul 2021-2024); prova 287 (i pesi riportati a metà
+  settimana, idea dello scout delle 08:17) **no** (46 giorni sotto −4,5% contro 47, guadagno ×78 contro ×84). F5 con la tendenza resta la migliore.
 
 ## La tabella, in ordine di guadagno atteso
 

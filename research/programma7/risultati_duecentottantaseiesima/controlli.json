@@ -1,0 +1,40 @@
+{
+ "base_G1": {
+  "finale_mio": 17.095966626452935,
+  "finale_257": 17.095966626452935,
+  "differenza_finale": 0.0,
+  "stop_miei": [
+   [
+    19738,
+    3
+   ]
+  ],
+  "regge": true
+ },
+ "T1_s_G1": {
+  "differenza_massima": 7.105427357601002e-15,
+  "regge": true,
+  "finale": 62.96849428362048
+ },
+ "base_F5": {
+  "finale_mio": 29.21312334818011,
+  "finale_257": 29.21312334818011,
+  "differenza_finale": 0.0,
+  "stop_miei": [
+   [
+    18671,
+    3
+   ],
+   [
+    19734,
+    14
+   ]
+  ],
+  "regge": true
+ },
+ "T1_s_F5": {
+  "differenza_massima": 1.4210854715202004e-14,
+  "regge": true,
+  "finale": 91.56013283272684
+ }
+}
