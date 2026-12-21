@@ -144,6 +144,7 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 124 | Comprare o vendere allo scoperto la rottura dei primi 5 minuti sui titoli con un volume insolito («Stocks in Play») | no | B, A (perde già prima dei costi; con lo stop stretto il 97% delle operazioni finisce allo stop) | non aperto (perde in tutti gli anni) |
 | 125 | La leva che sale con i guadagni e scende con le perdite (assicurazione di portafoglio) | no | E, D (2018 e 2022 negativi; il controllo a blocchi mescolati non la distingue dal caso) | peggio della borsa (V2: 3,0% l'anno contro 10,8%) |
 | 126 | Seguire la direzione dei primi 5 minuti su QQQ, SPY o TQQQ, una volta al giorno | no | A, E (un piccolo vantaggio prima dei costi, che i costi si mangiano; perde in quasi tutti gli anni) | non aperto (perde in tutti gli anni) |
+| 127 | La rottura dei primi 5 minuti sui titoli con volume insolito, con lo stop controllato al minuto | no | A, E (un piccolo vantaggio prima dei costi, quattro volte più piccolo dei costi; perde in tutti gli anni) | non aperto (perde in tutti gli anni) |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

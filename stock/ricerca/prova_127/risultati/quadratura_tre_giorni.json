@@ -1,0 +1,1385 @@
+{
+ "2024-08-02": [
+  {
+   "titolo": "TEAM",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 150.08635792549308,
+   "uscita": 151.39476593851276,
+   "stop": true
+  },
+  {
+   "titolo": "COR",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 29,
+   "entrata": 238.69384952520087,
+   "uscita": 238.0235400730264,
+   "stop": true
+  },
+  {
+   "titolo": "IR",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 88.1797311906501,
+   "uscita": 87.39154491803278,
+   "stop": false
+  },
+  {
+   "titolo": "INTC",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 6,
+   "entrata": 20.605063155488324,
+   "uscita": 21.01489966555184,
+   "stop": true
+  },
+  {
+   "titolo": "DRI",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 77,
+   "entrata": 133.37346676406136,
+   "uscita": 133.7757092463699,
+   "stop": true
+  },
+  {
+   "titolo": "SNAP",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 9.560213294375457,
+   "uscita": 9.808967035495973,
+   "stop": true
+  },
+  {
+   "titolo": "NET",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 75.45275967859752,
+   "uscita": 77.09600975467289,
+   "stop": true
+  },
+  {
+   "titolo": "DASH",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 120,
+   "entrata": 113.49381738495252,
+   "uscita": 114.20485771823834,
+   "stop": true
+  },
+  {
+   "titolo": "DKNG",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 11,
+   "entrata": 32.84637545653762,
+   "uscita": 33.1166224324255,
+   "stop": true
+  },
+  {
+   "titolo": "BN",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 49,
+   "entrata": 30.18909569028488,
+   "uscita": 29.79757508196721,
+   "stop": false
+  },
+  {
+   "titolo": "FND",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 6,
+   "entrata": 90.11774726077428,
+   "uscita": 91.0432956270975,
+   "stop": true
+  },
+  {
+   "titolo": "RMD",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 10,
+   "entrata": 202.24296566837106,
+   "uscita": 203.84758734002077,
+   "stop": true
+  },
+  {
+   "titolo": "CCJ",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 38.31078159240322,
+   "uscita": 38.70493251263499,
+   "stop": true
+  },
+  {
+   "titolo": "C",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 58,
+   "entrata": 54.98345742654543,
+   "uscita": 55.27755065145147,
+   "stop": true
+  },
+  {
+   "titolo": "APO",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 6,
+   "entrata": 103.14441197954712,
+   "uscita": 104.1723587302498,
+   "stop": true
+  },
+  {
+   "titolo": "WEC",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 6,
+   "entrata": 84.75658728999271,
+   "uscita": 84.33514483329392,
+   "stop": true
+  },
+  {
+   "titolo": "D",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 51.52263550036523,
+   "uscita": 51.22307105216592,
+   "stop": true
+  },
+  {
+   "titolo": "MCHP",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 7,
+   "entrata": 71.88641051862673,
+   "uscita": 72.70421008034056,
+   "stop": true
+  },
+  {
+   "titolo": "AMZN",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 7,
+   "entrata": 165.14513657024804,
+   "uscita": 166.18920862913143,
+   "stop": true
+  },
+  {
+   "titolo": "TEAM",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 150.08635792549308,
+   "uscita": 151.39476593851276,
+   "stop": true
+  },
+  {
+   "titolo": "COR",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 29,
+   "entrata": 238.69384952520087,
+   "uscita": 238.07355299402505,
+   "stop": true
+  },
+  {
+   "titolo": "IR",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 88.1797311906501,
+   "uscita": 87.39154491803278,
+   "stop": false
+  },
+  {
+   "titolo": "INTC",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 6,
+   "entrata": 20.605063155488324,
+   "uscita": 20.900288022846386,
+   "stop": true
+  },
+  {
+   "titolo": "DRI",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 77,
+   "entrata": 133.37346676406136,
+   "uscita": 133.7757092463699,
+   "stop": true
+  },
+  {
+   "titolo": "SNAP",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 9.560213294375457,
+   "uscita": 9.808967035495973,
+   "stop": true
+  },
+  {
+   "titolo": "NET",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 75.45275967859752,
+   "uscita": 76.41994252146327,
+   "stop": true
+  },
+  {
+   "titolo": "DASH",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 120,
+   "entrata": 113.49381738495252,
+   "uscita": 114.20780591175944,
+   "stop": true
+  },
+  {
+   "titolo": "DKNG",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 11,
+   "entrata": 32.84637545653762,
+   "uscita": 33.1166224324255,
+   "stop": true
+  },
+  {
+   "titolo": "BN",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 49,
+   "entrata": 30.18909569028488,
+   "uscita": 29.79757508196721,
+   "stop": false
+  },
+  {
+   "titolo": "FND",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 6,
+   "entrata": 90.11774726077428,
+   "uscita": 91.0432956270975,
+   "stop": true
+  },
+  {
+   "titolo": "RMD",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 10,
+   "entrata": 202.24296566837106,
+   "uscita": 203.84758734002077,
+   "stop": true
+  },
+  {
+   "titolo": "CCJ",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 38.31078159240322,
+   "uscita": 38.70493251263499,
+   "stop": true
+  },
+  {
+   "titolo": "C",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 58,
+   "entrata": 54.98345742654543,
+   "uscita": 55.27755065145147,
+   "stop": true
+  },
+  {
+   "titolo": "APO",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 6,
+   "entrata": 103.14441197954712,
+   "uscita": 104.1723587302498,
+   "stop": true
+  },
+  {
+   "titolo": "WEC",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 6,
+   "entrata": 84.75658728999271,
+   "uscita": 84.42201175425215,
+   "stop": true
+  },
+  {
+   "titolo": "D",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 51.52263550036523,
+   "uscita": 51.22307105216592,
+   "stop": true
+  },
+  {
+   "titolo": "MCHP",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 7,
+   "entrata": 71.88641051862673,
+   "uscita": 72.70421008034056,
+   "stop": true
+  },
+  {
+   "titolo": "AMZN",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 7,
+   "entrata": 165.14513657024804,
+   "uscita": 166.18920862913143,
+   "stop": true
+  },
+  {
+   "titolo": "TEAM",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 150.08635792549308,
+   "uscita": 151.39476593851276,
+   "stop": true
+  },
+  {
+   "titolo": "COR",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 29,
+   "entrata": 238.69384952520087,
+   "uscita": 238.07355299402505,
+   "stop": true
+  },
+  {
+   "titolo": "IR",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 88.1797311906501,
+   "uscita": 88.6447274171714,
+   "stop": true
+  },
+  {
+   "titolo": "INTC",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 6,
+   "entrata": 20.605063155488324,
+   "uscita": 20.900288022846386,
+   "stop": true
+  },
+  {
+   "titolo": "DRI",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 77,
+   "entrata": 133.37346676406136,
+   "uscita": 133.7757092463699,
+   "stop": true
+  },
+  {
+   "titolo": "SNAP",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 9.560213294375457,
+   "uscita": 9.729734787317133,
+   "stop": true
+  },
+  {
+   "titolo": "NET",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 75.45275967859752,
+   "uscita": 76.41994252146327,
+   "stop": true
+  },
+  {
+   "titolo": "DASH",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 120,
+   "entrata": 113.49381738495252,
+   "uscita": 114.20780591175944,
+   "stop": true
+  },
+  {
+   "titolo": "DKNG",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 11,
+   "entrata": 32.84637545653762,
+   "uscita": 33.092085600595524,
+   "stop": true
+  },
+  {
+   "titolo": "BN",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 49,
+   "entrata": 30.18909569028488,
+   "uscita": 29.79757508196721,
+   "stop": false
+  },
+  {
+   "titolo": "FND",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 6,
+   "entrata": 90.11774726077428,
+   "uscita": 91.0432956270975,
+   "stop": true
+  },
+  {
+   "titolo": "RMD",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 10,
+   "entrata": 202.24296566837106,
+   "uscita": 204.1921262591493,
+   "stop": true
+  },
+  {
+   "titolo": "CCJ",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 38.31078159240322,
+   "uscita": 38.78147328380506,
+   "stop": true
+  },
+  {
+   "titolo": "C",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 58,
+   "entrata": 54.98345742654543,
+   "uscita": 55.20289228506113,
+   "stop": true
+  },
+  {
+   "titolo": "APO",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 6,
+   "entrata": 103.14441197954712,
+   "uscita": 103.9568161449412,
+   "stop": true
+  },
+  {
+   "titolo": "WEC",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 6,
+   "entrata": 84.75658728999271,
+   "uscita": 84.42201175425215,
+   "stop": true
+  },
+  {
+   "titolo": "D",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 51.52263550036523,
+   "uscita": 51.26935269890701,
+   "stop": true
+  },
+  {
+   "titolo": "MCHP",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 7,
+   "entrata": 71.88641051862673,
+   "uscita": 72.5288238892627,
+   "stop": true
+  },
+  {
+   "titolo": "AMZN",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 7,
+   "entrata": 165.14513657024804,
+   "uscita": 166.1495843854513,
+   "stop": true
+  }
+ ],
+ "2017-09-28": [
+  {
+   "titolo": "HAIN",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 8,
+   "entrata": 42.610833710858444,
+   "uscita": 40.57140479136205,
+   "stop": false
+  },
+  {
+   "titolo": "ABT",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 45.60807875499855,
+   "uscita": 45.82482010466637,
+   "stop": true
+  },
+  {
+   "titolo": "DLPH",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 288.39491814716064,
+   "uscita": 289.220845162446,
+   "stop": true
+  },
+  {
+   "titolo": "ACN",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 14,
+   "entrata": 116.57695656966743,
+   "uscita": 117.62691598245418,
+   "stop": false
+  },
+  {
+   "titolo": "ABBV",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 14,
+   "entrata": 60.54554909332174,
+   "uscita": 60.18068430009617,
+   "stop": true
+  },
+  {
+   "titolo": "AMAT",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 127,
+   "entrata": 45.28788662332545,
+   "uscita": 45.13912629008981,
+   "stop": true
+  },
+  {
+   "titolo": "JD",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 9,
+   "entrata": 33.961541075650125,
+   "uscita": 34.12267534837854,
+   "stop": true
+  },
+  {
+   "titolo": "STZ",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 6,
+   "entrata": 169.12454702401214,
+   "uscita": 169.52378948111323,
+   "stop": true
+  },
+  {
+   "titolo": "FANG",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 144,
+   "entrata": 72.94295355755628,
+   "uscita": 73.16637952321213,
+   "stop": true
+  },
+  {
+   "titolo": "CAG",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 6,
+   "entrata": 23.581635586686396,
+   "uscita": 23.46806181249416,
+   "stop": true
+  },
+  {
+   "titolo": "SCG",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 6,
+   "entrata": 48.39551664604884,
+   "uscita": 48.691882239674726,
+   "stop": true
+  },
+  {
+   "titolo": "FLR",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 12,
+   "entrata": 39.47371723132514,
+   "uscita": 39.558069995309104,
+   "stop": true
+  },
+  {
+   "titolo": "PE",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 146,
+   "entrata": 25.446610424749462,
+   "uscita": 25.57135137555949,
+   "stop": true
+  },
+  {
+   "titolo": "OMC",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 34,
+   "entrata": 53.52080567152842,
+   "uscita": 53.67325515649858,
+   "stop": true
+  },
+  {
+   "titolo": "XYZ",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 28.194085048544558,
+   "uscita": 28.303585491383995,
+   "stop": true
+  },
+  {
+   "titolo": "PEP",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 8,
+   "entrata": 83.63997094168636,
+   "uscita": 83.38499160671462,
+   "stop": true
+  },
+  {
+   "titolo": "RH",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 71.81588936098255,
+   "uscita": 70.85992050345932,
+   "stop": true
+  },
+  {
+   "titolo": "HAIN",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 8,
+   "entrata": 42.610833710858444,
+   "uscita": 40.57140479136205,
+   "stop": false
+  },
+  {
+   "titolo": "ABT",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 45.60807875499855,
+   "uscita": 45.75199625494929,
+   "stop": true
+  },
+  {
+   "titolo": "DLPH",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 288.39491814716064,
+   "uscita": 289.220845162446,
+   "stop": true
+  },
+  {
+   "titolo": "ACN",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 14,
+   "entrata": 116.57695656966743,
+   "uscita": 117.62691598245418,
+   "stop": false
+  },
+  {
+   "titolo": "ABBV",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 14,
+   "entrata": 60.54554909332174,
+   "uscita": 60.18068430009617,
+   "stop": true
+  },
+  {
+   "titolo": "AMAT",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 127,
+   "entrata": 45.28788662332545,
+   "uscita": 45.13912629008981,
+   "stop": true
+  },
+  {
+   "titolo": "JD",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 9,
+   "entrata": 33.961541075650125,
+   "uscita": 34.12267534837854,
+   "stop": true
+  },
+  {
+   "titolo": "STZ",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 6,
+   "entrata": 169.12454702401214,
+   "uscita": 169.52378948111323,
+   "stop": true
+  },
+  {
+   "titolo": "FANG",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 144,
+   "entrata": 72.94295355755628,
+   "uscita": 73.16637952321213,
+   "stop": true
+  },
+  {
+   "titolo": "CAG",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 6,
+   "entrata": 23.581635586686396,
+   "uscita": 23.46806181249416,
+   "stop": true
+  },
+  {
+   "titolo": "SCG",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 6,
+   "entrata": 48.39551664604884,
+   "uscita": 48.691882239674726,
+   "stop": true
+  },
+  {
+   "titolo": "FLR",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 12,
+   "entrata": 39.47371723132514,
+   "uscita": 39.558069995309104,
+   "stop": true
+  },
+  {
+   "titolo": "PE",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 146,
+   "entrata": 25.446610424749462,
+   "uscita": 25.57135137555949,
+   "stop": true
+  },
+  {
+   "titolo": "OMC",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 34,
+   "entrata": 53.52080567152842,
+   "uscita": 53.67325515649858,
+   "stop": true
+  },
+  {
+   "titolo": "XYZ",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 28.194085048544558,
+   "uscita": 28.303585491383995,
+   "stop": true
+  },
+  {
+   "titolo": "PEP",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 8,
+   "entrata": 83.63997094168636,
+   "uscita": 83.4650285714785,
+   "stop": true
+  },
+  {
+   "titolo": "RH",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 71.81588936098255,
+   "uscita": 71.17715995258389,
+   "stop": true
+  },
+  {
+   "titolo": "HAIN",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 8,
+   "entrata": 42.610833710858444,
+   "uscita": 43.33572483087508,
+   "stop": true
+  },
+  {
+   "titolo": "ABT",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 45.60807875499855,
+   "uscita": 45.75199625494929,
+   "stop": true
+  },
+  {
+   "titolo": "DLPH",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 288.39491814716064,
+   "uscita": 289.4916278414393,
+   "stop": true
+  },
+  {
+   "titolo": "ACN",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 14,
+   "entrata": 116.57695656966743,
+   "uscita": 116.29897186536655,
+   "stop": true
+  },
+  {
+   "titolo": "ABBV",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 14,
+   "entrata": 60.54554909332174,
+   "uscita": 60.117362404442424,
+   "stop": true
+  },
+  {
+   "titolo": "AMAT",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 127,
+   "entrata": 45.28788662332545,
+   "uscita": 45.13912629008981,
+   "stop": true
+  },
+  {
+   "titolo": "JD",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 9,
+   "entrata": 33.961541075650125,
+   "uscita": 34.12267534837854,
+   "stop": true
+  },
+  {
+   "titolo": "STZ",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 6,
+   "entrata": 169.12454702401214,
+   "uscita": 169.4589219910491,
+   "stop": true
+  },
+  {
+   "titolo": "FANG",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 144,
+   "entrata": 72.94295355755628,
+   "uscita": 73.16637952321213,
+   "stop": true
+  },
+  {
+   "titolo": "CAG",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 6,
+   "entrata": 23.581635586686396,
+   "uscita": 23.473304252319107,
+   "stop": true
+  },
+  {
+   "titolo": "SCG",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 6,
+   "entrata": 48.39551664604884,
+   "uscita": 48.85389518306435,
+   "stop": true
+  },
+  {
+   "titolo": "FLR",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 12,
+   "entrata": 39.47371723132514,
+   "uscita": 39.56810368058979,
+   "stop": true
+  },
+  {
+   "titolo": "PE",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 146,
+   "entrata": 25.446610424749462,
+   "uscita": 25.57135137555949,
+   "stop": true
+  },
+  {
+   "titolo": "OMC",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 34,
+   "entrata": 53.52080567152842,
+   "uscita": 53.683443457463106,
+   "stop": true
+  },
+  {
+   "titolo": "XYZ",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 28.194085048544558,
+   "uscita": 28.303585491383995,
+   "stop": true
+  },
+  {
+   "titolo": "PEP",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 8,
+   "entrata": 83.63997094168636,
+   "uscita": 83.4650285714785,
+   "stop": true
+  },
+  {
+   "titolo": "RH",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 71.81588936098255,
+   "uscita": 71.17715995258389,
+   "stop": true
+  }
+ ],
+ "2016-09-06": [
+  {
+   "titolo": "CNC",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 56,
+   "entrata": 31.91393226716839,
+   "uscita": 32.03999375585389,
+   "stop": true
+  },
+  {
+   "titolo": "GT",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 8,
+   "entrata": 28.58222953904045,
+   "uscita": 28.430533286859532,
+   "stop": true
+  },
+  {
+   "titolo": "EOG",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 66.4849689557855,
+   "uscita": 68.0772603951867,
+   "stop": false
+  },
+  {
+   "titolo": "BIDU",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 185.51846224254783,
+   "uscita": 184.91478545697404,
+   "stop": true
+  },
+  {
+   "titolo": "BABA",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 96.03756147169933,
+   "uscita": 95.79643701964058,
+   "stop": true
+  },
+  {
+   "titolo": "SINA",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 84.05478080903103,
+   "uscita": 83.71766331043206,
+   "stop": true
+  },
+  {
+   "titolo": "TCOM",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 47.04304609595484,
+   "uscita": 46.86314095500978,
+   "stop": true
+  },
+  {
+   "titolo": "LLY",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 6,
+   "entrata": 66.84537535277515,
+   "uscita": 66.73273576094802,
+   "stop": true
+  },
+  {
+   "titolo": "TSLA",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 6,
+   "entrata": 13.41362647196968,
+   "uscita": 13.352478046183712,
+   "stop": true
+  },
+  {
+   "titolo": "MSI",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 67.5561768579492,
+   "uscita": 67.4000148214021,
+   "stop": true
+  },
+  {
+   "titolo": "DHR",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 67.26584948259642,
+   "uscita": 67.00491266049566,
+   "stop": true
+  },
+  {
+   "titolo": "FIS",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 7,
+   "entrata": 64.87667920978363,
+   "uscita": 64.99505549560661,
+   "stop": true
+  },
+  {
+   "titolo": "ADP",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 71.62076011288805,
+   "uscita": 71.47991601343786,
+   "stop": true
+  },
+  {
+   "titolo": "LULU",
+   "lettura": "ottimista",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 67.54366509877705,
+   "uscita": 67.92674828046769,
+   "stop": true
+  },
+  {
+   "titolo": "BA",
+   "lettura": "ottimista",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 122.2541941060938,
+   "uscita": 121.99072001603152,
+   "stop": true
+  },
+  {
+   "titolo": "CNC",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 56,
+   "entrata": 31.91393226716839,
+   "uscita": 32.0403728909877,
+   "stop": true
+  },
+  {
+   "titolo": "GT",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 8,
+   "entrata": 28.58222953904045,
+   "uscita": 28.49547945500512,
+   "stop": true
+  },
+  {
+   "titolo": "EOG",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 66.4849689557855,
+   "uscita": 68.0772603951867,
+   "stop": false
+  },
+  {
+   "titolo": "BIDU",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 185.51846224254783,
+   "uscita": 184.91478545697404,
+   "stop": true
+  },
+  {
+   "titolo": "BABA",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 96.03756147169933,
+   "uscita": 95.79643701964058,
+   "stop": true
+  },
+  {
+   "titolo": "SINA",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 84.05478080903103,
+   "uscita": 83.71766331043206,
+   "stop": true
+  },
+  {
+   "titolo": "TCOM",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 47.04304609595484,
+   "uscita": 46.86314095500978,
+   "stop": true
+  },
+  {
+   "titolo": "LLY",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 6,
+   "entrata": 66.84537535277515,
+   "uscita": 66.73273576094802,
+   "stop": true
+  },
+  {
+   "titolo": "TSLA",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 6,
+   "entrata": 13.41362647196968,
+   "uscita": 13.352478046183712,
+   "stop": true
+  },
+  {
+   "titolo": "MSI",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 67.5561768579492,
+   "uscita": 67.4000148214021,
+   "stop": true
+  },
+  {
+   "titolo": "DHR",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 67.26584948259642,
+   "uscita": 67.11726578628041,
+   "stop": true
+  },
+  {
+   "titolo": "FIS",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 7,
+   "entrata": 64.87667920978363,
+   "uscita": 64.96588697979146,
+   "stop": true
+  },
+  {
+   "titolo": "ADP",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 71.62076011288805,
+   "uscita": 71.5063865154132,
+   "stop": true
+  },
+  {
+   "titolo": "LULU",
+   "lettura": "media",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 67.54366509877705,
+   "uscita": 67.92674828046769,
+   "stop": true
+  },
+  {
+   "titolo": "BA",
+   "lettura": "media",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 122.2541941060938,
+   "uscita": 121.99072001603152,
+   "stop": true
+  },
+  {
+   "titolo": "CNC",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 56,
+   "entrata": 31.91393226716839,
+   "uscita": 32.0403728909877,
+   "stop": true
+  },
+  {
+   "titolo": "GT",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 8,
+   "entrata": 28.58222953904045,
+   "uscita": 28.49547945500512,
+   "stop": true
+  },
+  {
+   "titolo": "EOG",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 66.4849689557855,
+   "uscita": 66.16039388290342,
+   "stop": true
+  },
+  {
+   "titolo": "BIDU",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 185.51846224254783,
+   "uscita": 184.69110198320269,
+   "stop": true
+  },
+  {
+   "titolo": "BABA",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 96.03756147169933,
+   "uscita": 95.77145437108538,
+   "stop": true
+  },
+  {
+   "titolo": "SINA",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 84.05478080903103,
+   "uscita": 83.71766331043206,
+   "stop": true
+  },
+  {
+   "titolo": "TCOM",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 47.04304609595484,
+   "uscita": 46.88841096664725,
+   "stop": true
+  },
+  {
+   "titolo": "LLY",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 6,
+   "entrata": 66.84537535277515,
+   "uscita": 66.682789094949,
+   "stop": true
+  },
+  {
+   "titolo": "TSLA",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 6,
+   "entrata": 13.41362647196968,
+   "uscita": 13.367514393781155,
+   "stop": true
+  },
+  {
+   "titolo": "MSI",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 67.5561768579492,
+   "uscita": 67.39669462213858,
+   "stop": true
+  },
+  {
+   "titolo": "DHR",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 67.26584948259642,
+   "uscita": 67.11726578628041,
+   "stop": true
+  },
+  {
+   "titolo": "FIS",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 7,
+   "entrata": 64.87667920978363,
+   "uscita": 64.96588697979146,
+   "stop": true
+  },
+  {
+   "titolo": "ADP",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 71.62076011288805,
+   "uscita": 71.5063865154132,
+   "stop": true
+  },
+  {
+   "titolo": "LULU",
+   "lettura": "prudente",
+   "direzione": -1.0,
+   "minuto_entrata": 5,
+   "entrata": 67.54366509877705,
+   "uscita": 67.87402020383593,
+   "stop": true
+  },
+  {
+   "titolo": "BA",
+   "lettura": "prudente",
+   "direzione": 1.0,
+   "minuto_entrata": 5,
+   "entrata": 122.2541941060938,
+   "uscita": 121.9209288798332,
+   "stop": true
+  }
+ ]
+}

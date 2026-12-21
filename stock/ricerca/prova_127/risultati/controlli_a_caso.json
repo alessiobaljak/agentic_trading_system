@@ -1,0 +1,28 @@
+{
+ "giorni": 250,
+ "V1_sul_campione": {
+  "annuo": -0.8263404286695173,
+  "sharpe": -13.552544734133125,
+  "discesa": -0.8306054340359237
+ },
+ "ctrl_b_a_caso_volume_sotto_1": {
+  "annuo_p95": -0.7643350919594848,
+  "sharpe_p95": -15.856623806579394,
+  "annuo_mediano": -0.7942965283248473,
+  "sharpe_mediano": -18.47471589631612,
+  "annuo_min": -0.8330849606809075,
+  "annuo_max": -0.7626951528792456,
+  "sharpe_max": -13.878726613766977,
+  "V1_batte_p95": false
+ },
+ "ctrl_c_a_caso_universo": {
+  "annuo_p95": -0.7822349756582171,
+  "sharpe_p95": -15.644629949155277,
+  "annuo_mediano": -0.8045809023376682,
+  "sharpe_mediano": -18.144753107978417,
+  "annuo_min": -0.8319277809202063,
+  "annuo_max": -0.7737513474866319,
+  "sharpe_max": -15.474163392806592,
+  "V1_batte_p95": false
+ }
+}

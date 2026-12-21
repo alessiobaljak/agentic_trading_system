@@ -1,0 +1,13 @@
+{
+ "operazioni": 35027,
+ "lordo_bp": 5.613262004247304,
+ "lordo_pesato_bp": 4.137236465834672,
+ "netto_bp": -29.617122326783235,
+ "quota_stop": 0.8964227595854627,
+ "quota_lunghe": 0.513004253861307,
+ "costo_bp": 35.230384331030535,
+ "segnali_prima_del_tetto": 35828,
+ "lordo_tutti_i_segnali_bp": 5.451989482285692,
+ "giorni_con_dati": 2226,
+ "titoli_giorno": 44393
+}
