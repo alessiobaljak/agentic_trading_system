@@ -104,6 +104,12 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   paper confermano nelle prime settimane, valutare per il conto vero di gennaio F5 con la tendenza e il tetto al posto di F5 (allocatore e revisione del conto
   vero prima, poi la sua decisione).
 
+* **21 dicembre, 08:17**: prova 285 (F5 con la tendenza fuori dalle prime 100 monete) **no**. Le tendenze nel paper e il secondo demo hanno comprato
+  stanotte (il secondo demo a 1.013 USDT alle 04:16); l'allocatore tiene F5 per il conto vero e mette F5 con la tendenza e il tetto al 50% come sola
+  sfidante per il 4 gennaio (`allocazione/reports/2026-12-21.md`). **Leva del giorno** (5, un'idea della coda, la più alta per guadagno atteso): **prova 286,
+  funding e tendenza in un solo punteggio** (Asness, Moskowitz e Pedersen 2013; circa 10 USDT l'anno su 1.000, stima dello scout), regole committate,
+  verifica in corso; lo scout cerca idee anche per ridurre le giornate che girano da positive a −4% (domenica 20 dicembre).
+
 ## La tabella, in ordine di guadagno atteso
 
 | # | Leva | Se riesce, l'anno (1.000 / 10.000) | Probabilità | Atteso l'anno (1.000 / 10.000) | Già provata? | Cosa serve | Tempo |
