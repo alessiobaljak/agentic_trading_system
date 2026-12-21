@@ -16,3 +16,4 @@ Regola dell'8 novembre: nessuna strategia del paper o del demo si spegne; si sce
 - `reports/2026-12-07.md`: giro sul 300% (TIENI; F5 al 300% non adatta al conto vero).
 - `reports/2026-12-14.md`: giro del 14 dic (TIENI; parità di F5 non verificata, A19/A24/A25; prove 212-222 tutte no).
 - `reports/2026-12-18.md`: confronto per il conto vero di gennaio (TIENI F5 al 300%; la metà e metà F5 + G11 prima sfidante, con le condizioni); misure in `reports/2026-12-18_misure.py` e `.json`.
+- `reports/2026-12-21.md`: giro per la decisione del 4 gennaio (TIENI F5 oggi; sfidante F5 con la tendenza e tetto 50%, condizioni, cosa manca).
