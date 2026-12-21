@@ -66,7 +66,7 @@ Tabella delle 3 varianti e del riferimento, i giorni di F5T sotto −4,5% con il
 scrittura del limite: il bot oggi non tiene un contratto di indice (se passa, serve un ordine nuovo nel percorso degli ordini: revisore e ok del proprietario). Registro varianti
 `research/trials/duecentottantottesima.csv`; nomi `288_A_10`, `288_B_25`, `288_C_beta`, `288_rif`.
 
-## Chiuso prima del calcolo (sessione principale, 21 dicembre 2026, 21:05 UTC; verifica in `verifica_duecentottantottesima.md`)
+## Chiuso prima del calcolo (sessione principale, 21 dicembre 2026, 20:30 UTC; verifica in `verifica_duecentottantottesima.md`)
 Le dieci scelte della verifica sono accettate tutte, prima di vedere qualunque rendimento, e le quattro domande si chiudono così:
 * l'ordine di preferenza «A prima di C prima di B» vuol dire A, poi C, poi B;
 * lo stop guarda il conto intero (F5 con la tendenza più la gamba), ora per ora; allo scatto si chiude anche la gamba, che resta ferma finché F5 è fermo (il bot non
