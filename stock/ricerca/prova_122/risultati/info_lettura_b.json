@@ -1,0 +1,42 @@
+{
+ "sharpe": -3.0563438764412396,
+ "t_robusto": -10.54011422024539,
+ "anni_non_positivi": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024
+ ],
+ "conto": {
+  "L1": {
+   "annuo": -0.1877525263968065,
+   "discesa": -0.8149650189919879,
+   "spy_annuo": 0.16453131003461863,
+   "spy_discesa": -0.2579224612579504,
+   "criterio": false,
+   "mai_sotto_zero": true
+  },
+  "L2": {
+   "annuo": -0.35803574105266733,
+   "discesa": -0.9724675724674757,
+   "spy_annuo": 0.314700444832793,
+   "spy_discesa": -0.4714769233361852,
+   "criterio": false,
+   "mai_sotto_zero": true
+  },
+  "L2_debito": {
+   "annuo": -0.40066006298972123,
+   "discesa": -0.9841157189822639,
+   "spy_annuo": 0.22760890459998606,
+   "spy_discesa": -0.48382363743075674,
+   "criterio": false,
+   "mai_sotto_zero": true
+  }
+ },
+ "costo_medio_giorno": 0.0013183153455939272
+}

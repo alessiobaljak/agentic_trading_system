@@ -1,0 +1,18 @@
+{
+ "posizioni_a_quote_intere_media": 91.73477406679764,
+ "p5": 85.0,
+ "quota_notti_sotto_80": 0.011787819253438114,
+ "completa_L2": {
+  "annuo": -0.7502944080380929,
+  "discesa": -0.9999863158720834,
+  "sharpe": -9.22324318731483
+ },
+ "ridotta": {
+  "annuo": -0.7296721472499623,
+  "discesa": -0.9999740355354451,
+  "sharpe": -9.19215493738982
+ },
+ "quota_annuo_ridotta_su_completa": NaN,
+ "contanti_pct_del_lordo": 0.13933311956846145,
+ "eseguibilita_passa": false
+}

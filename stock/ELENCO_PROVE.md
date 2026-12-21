@@ -1,4 +1,4 @@
-# Le prove sulle azioni americane, in parole semplici (aggiornato al 20 dicembre 2026)
+# Le prove sulle azioni americane, in parole semplici (aggiornato al 21 dicembre 2026)
 
 Fonte: `REGISTRO.md` (ogni riga ha i numeri completi e il file dei risultati). «Borsa» = lo SPY, il fondo dell'indice S&P 500 tenuto e basta.
 Per passare, una strategia deve: guadagnare ogni anno, avere una probabilità di almeno 0,80 che non sia fortuna, e battere la borsa con
@@ -134,6 +134,12 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 114 | Le azioni appena quotate alla fine del silenzio degli analisti | no | B (+1 punto base per evento contro 44 di costi; la data spostata fa uguale) | non aperto |
 | 115 | Titoli di Stato dopo le aste del Tesoro | no | B (perde ogni anno; anche senza costi −0,46) | non aperto |
 | 116 | Gli acquisti nascosti (DIX) e le opzioni (GEX) come luci per lo SPY | no (promossa) | D, E (t 2,53; 2018 e 2022 negativi) | meglio della borsa (0,79 contro 0,46) |
+| 117 | La notte fra azioni (13) dentro ogni settore | no | E, e rende meno (7,0% l'anno contro 10,5% della 13; solo il 2023 negativo) | non aperto |
+| 118 | La leva, lo stop e la presa di profitto sopra le promosse | no | E (anni non positivi); la leva fissa 2 è la migliore, stop e presa di profitto tolgono guadagno | già visto, non pulito (13 a leva 2: 41,8% contro 11,1%) |
+| 119 | Tutte le prove rilette con la leva | no | E, D (18 su 304 sopra lo SPY, ma contro la fortuna ne reggono 2) | già visto, non pulito (regge solo la 96 a leva 1,5: 12,3% contro 11,1%) |
+| 120 | Miscela a leva delle serie migliori | no | E (il 2022) e scelta sugli stessi anni | già visto, non pulito (solo i pesi uguali sopra lo SPY: 13,8% contro 11,1%) |
+| 121 | Stop per operazione e fondi a leva (SSO, SPXL) al posto dello SPY | no | E; gli stop tolgono rendimento | 34 con SSO: rende di più (13,6% contro 11,1%) ma Sharpe 0,44 contro 0,46 e discesa −32,7% contro −18,8% |
+| 122 | La notte fra azioni (13) con ordini normali al posto delle aste | no | A (lo scarto degli ordini normali, 0,13-0,58% a notte, è più grande del guadagno, circa 0,04%) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
