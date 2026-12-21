@@ -39,3 +39,19 @@ Il numero è 286 (la 282 della bozza è già usata). Dal 20-21 dicembre la strat
 G1T e F5T nel paper): oltre al confronto scritto sopra contro la strategia senza filtro, ogni variante si scrive anche contro T1_s con lo stesso motore,
 gli stessi costi e gli stessi anni (rendimento, Sharpe, discesa, anni positivi, esame). Il verdetto «promettente» resta quello dei cinque punti; il confronto
 con T1_s si scrive accanto e decide se vale la pena portarla dal revisore.
+
+## Chiuso prima del calcolo (sessione principale, 21 dicembre 2026, 09:05 UTC; verifica in `verifica_duecentottantaseiesima.md`)
+Le undici scelte della verifica sono accettate tutte, prima di vedere qualunque rendimento (la verifica ha contato solo quote di monete).
+1. I file si chiamano `duecentottantaseiesima.py`, `RISULTATI_DUECENTOTTANTASEIESIMA.md`, `risultati_duecentottantaseiesima/`, `research/trials/duecentottantaseiesima.csv`
+   (il nome «duecentottantaduesima» della bozza è della prova 282 e non si tocca).
+2. La volatilità a 30 giorni è `ottava.sigma_30` (dati fino al giorno prima, almeno 20 validi); D = (C[i−1] − media20) / media20 / sigma.
+3. Con D mancante il rango della tendenza vale 0,5 e la moneta resta nell'universo (con w = 1 ridà esattamente la base: è il controllo di partenza).
+4. Il rango del funding è `rank(pct=True)` del segnale con il segno della strategia.
+5. Il portafoglio dal punteggio P: `pesi_e(P, U, sig, None)` della 275 (entrata nel 20% estremo, uscita al 40%, pesi a volatilità inversa), 300%, stop e costi del motore.
+6. La regola dei 5 monete per lato non si applica (nessun filtro toglie monete); si scrive il numero medio di monete per lato.
+7. Cancello 0: quota = monete del lato di P che sono sullo stesso lato della base / monete del lato di P, media sui giorni (G1) o sui lunedì (F5); la variante si
+   ferma se un lato supera l'85%.
+8. La scelta di w sul 2021: il composto 2021 più alto per strategia; a parità entro 0,1 punti, w = 0,5. Si calcolano comunque tutte e 4 le varianti.
+9. I cinque punti come nella 278; la discesa oraria sul 2021-2024.
+10. L'esame: le 4 serie («286 G1_w0.5», ecc.) in una sola chiamata di `asticella.esame`; accanto, senza peso, la chiamata con le 2 serie per strategia.
+11. Il confronto con il filtro: `G1_T1_s` e `F5_T1_s` (la versione nel paper), ricalcolati con le funzioni importate e controllati contro i file salvati (1e-9).
