@@ -645,6 +645,12 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
   G1 nel paper 10.955,76, G11 11.529,99, F5 12.202,50. Il bot riavviato il 19 alle 18:40 e alle 20:48 UTC (ok del proprietario) ha ribilanciato
   a mezzanotte come sempre: G1 alle 00:09:11, il demo alle 00:09:26; **G1T e G1TM (il filtro della tendenza) hanno comprato per la prima volta alle
   00:09:32**, dalla decisione di G1, costo d'apertura 6,00 su 10.000 ciascuna, ordini limite 29 su 31 e 53 su 55. Voce 14: nessun «sì».
+* **21 dicembre 2026, 04:35 UTC, voce 8** (`ops/results/0864`, `0865`): G1 sul demo 42 ordini, 40 a limite e 2 a mercato, 0 rifiutati; 7 monete non
+  disponibili sul demo (BTW, ELSA, EVAA, FF, LIT, MMT, PIEVERSE); 17 variazioni sotto il minimo (5,7% del conto); nessun errore nel registro. Equity: demo
+  1.091,78, G1 nel paper 11.138,55, G11 11.883,69, F5 12.028,33. **Primo acquisto del secondo demo** (F5 con la tendenza e il tetto al 50%) alle 00:15:55 UTC,
+  dieci minuti dopo la decisione: conto ridotto da zero a 1.000 USDT (valore vero 5.000), 21 ordini limite, 0 rifiutati, 4 monete non disponibili sul
+  demo (EVAA, FF, MMT, PIEVERSE); alle 04:16 equity 1.013,32, 12 comprate e 9 vendute, nessun allarme. I tre paper di F5 con la tendenza hanno comprato
+  le stesse 25 monete (il tetto non tocca): alle 04:06 +1,46% / +1,47% / +1,52%. Voce 14: nessun «sì».
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,
