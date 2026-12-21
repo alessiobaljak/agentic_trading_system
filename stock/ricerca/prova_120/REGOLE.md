@@ -73,3 +73,6 @@ Resta chiuso (`stock/VAULT.md`) per la variante nuova (miscela): si apre una vol
 ## Cosa si consegna
 `RISULTATI.md` (al massimo 20 righe), `varianti.csv` (6 righe + 4 accanto), `prova.py` (legge solo file salvati, importa la contabilità della 118; scrive solo qui), `VERIFICA.md` (ambiguità chiuse prima: lunga per le serie senza `posizioni.csv`, lorda, giorni mancanti, tetto 25% quante volte scatta),
 serie giornaliere, `riportato_2025_2026.csv`, controllo a caso (due file), 1.000 € reinvestiti. **Dati che servono**: tutti già in casa. Nessun costo, nessuna registrazione. Famiglia **nuova «miscela a leva di serie già fatte»** (vicina 118 e 119).
+
+## Chiarimento del 21 dicembre, prima di ogni calcolo (domanda della verifica in `AMBIGUITA.md`)
+Periodo comune: lettura **B**. La miscela parte il 28/11/2016 (primo giorno della 13); una serie che non ha ancora dati (la 55 fino al 4/4/2017, la 62 fino al 14/1/2019) è fuori dalla miscela e il suo peso si ridistribuisce sulle presenti con la stessa regola di pesi e lo stesso tetto del 25%; entra al primo ribilancio mensile dopo che ha 126 giorni di storia (fino ad allora, se serve, il peso è la media degli altri come già scritto). Le tre varianti senza la 13 usano lo stesso periodo. Le altre letture minori in `AMBIGUITA.md` vanno bene.
