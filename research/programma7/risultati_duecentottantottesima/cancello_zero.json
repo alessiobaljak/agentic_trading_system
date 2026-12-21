@@ -1,0 +1,20 @@
+{
+ "contro_278_F5_T1_s": {
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 2.220446049250313e-16,
+  "uguale_alla_simula_257": true,
+  "regge": true
+ },
+ "contro_282_C_ora": {
+  "differenza_finale": 0.0,
+  "uguale_alla_simula_257": true,
+  "regge": true
+ },
+ "gamba_quota_zero_uguale_al_riferimento": {
+  "E_identica": true,
+  "Xh_identica": true,
+  "differenza_massima": 0.0,
+  "stop_uguali": true,
+  "regge": true
+ }
+}

@@ -1,0 +1,4 @@
+[pronto] 44s; primo giorno gamba 18800; righe funding 3869
+[cancelli] 44s
+[serie] 44s errori []
+FINITA 213s
