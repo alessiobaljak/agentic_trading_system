@@ -330,5 +330,9 @@
  "125": {
   "motivo": "regole della 125 (ae91471): variante con annuo piu' alto fra quelle che passano il criterio del proprietario nel 2016-2024 = V2 (16,4%; V5 15,4%, V6 16,1% passano ma sono sotto); stesso codice, nessun ritocco",
   "data": "2026-12-21T14:09:59.285895+00:00"
+ },
+ "123": {
+  "motivo": "richiesta della sessione principale del 21 dicembre 2026; versione fissata in prova_123/REGOLE.md (annuo piu alto fra quelle che passano il criterio nel 2016-2024): solo V6, UPRO 55% con tendenza SPY; stesso codice, una volta sola",
+  "data": "2026-12-21T14:13:53.667473+00:00"
  }
 }
