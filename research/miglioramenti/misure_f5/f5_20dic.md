@@ -24,3 +24,14 @@ La perdita di domenica è quasi tutta fra le 13:00 e mezzanotte (circa −4 punt
 e la mattina di domenica non torna con i valori veri (la stima −3,1 punti, il vero quasi fermo): le 19 monete piccole che Hyperliquid non ha (quasi
 tutte vendute) si sono mosse in senso opposto. Il conto esatto moneta per moneta si rifà con i prezzi di Binance quando l'archivio pubblica il 20
 dicembre.
+
+## Il conto esatto con i prezzi di Binance (21 dicembre, 17:00 UTC; `f5_20dic_binance.py`, grafico `f5_20dic_binance.png`)
+Tutte le 53 monete, candele orarie dell'archivio pubblico di Binance; le quantità di F5 non cambiano in settimana, quindi il valore ora per ora è esatto a
+meno del funding (non contato, 0,1-0,2 punti al giorno a favore di F5: la ricostruzione sta mezzo punto-un punto sotto i valori veri la domenica sera).
+* **Sabato 19**: +1,33% (le comprate +5,51 punti, le vendute −4,18).
+* **Domenica 20**: **−4,23%**: le comprate **−5,93 punti**, le vendute **+1,70**. Ore svizzere 01-13: −1,24; **13-01: −2,99**.
+* **Le peggiori della domenica** (peso al 300%, contributo in punti): USELESS (venduta −8,1%) −1,31; INIT (venduta −6,6%) −0,95; VVV (venduta −9,7%) −0,90;
+  FET (comprata 6,7%) −0,76; WLD (comprata 7,3%) −0,58; MMT (comprata 2,5%) −0,49; ATOM e EIGEN −0,36. **Le migliori**: AKE (venduta) +1,24, SKY +0,68,
+  LIT +0,60, ZRO +0,49 (vendute scese), STRK (comprata salita) +0,41.
+* La stima di stamattina con Hyperliquid (vendute −0,76) era sbagliata per le vendute: le 19 monete piccole che mancavano (AKE la più grande) sono scese e
+  hanno aiutato. Il motivo vero: **le comprate sono scese tutte insieme** (il mercato), e tre vendute sono salite tutto il fine settimana.
