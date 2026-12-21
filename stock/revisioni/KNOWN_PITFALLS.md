@@ -100,3 +100,7 @@
 45. **Vantaggio sullo SPY che dipende dall'ora dell'ordine** (116): apertura t+1, 15:45 di t+1, apertura t+2, 15:45 di t+2 danno 0,75 / 0,82 /
     0,76 / 0,66 contro 0,75-0,76 dello SPY. Misurare sempre le ore vicine e quella che userà il demo (15:40-15:48, barre da 15 minuti), con lo
     SPY sulla stessa ora (`repro_prova116.py`, `esecuzione_sviluppo`).
+46. **Parte «ferma» che tiene le quote con la leva** (secondo demo a leva 2, 21 dicembre): a leva 1 tenere le quote non supera mai il valore
+    della parte; a leva 2 (contanti −V) una discesa la porta a 2,25 (−10%), 2,67 (−20%), 6 (−40%), e con tutte le parti del simbolo ferme non
+    parte nemmeno la vendita che riporta a 2. Cercare: rami `if s in ferme: vol = quote` senza `min(..., LEVA × valore / prezzo)`; blocchi «tutte
+    ferme» che fermano anche le vendite; provare con prezzo −20% e la parte ferma.
