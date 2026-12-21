@@ -1,14 +1,14 @@
 {
- "aggiornato": "2026-12-21T14:56-05:00",
- "primo_giro": true,
- "messaggio": "Primo giro venerdì 18/12/2026 alle 15:40 di New York: per ora le cinque parti sono in contanti.",
- "ultimo_giro": null,
- "prossimo_giro": "2026-12-21",
+ "aggiornato": "2026-12-21T15:33-05:00",
+ "primo_giro": false,
+ "messaggio": null,
+ "ultimo_giro": "2026-12-21",
+ "prossimo_giro": "2026-12-22",
  "conto": {
-  "valore": null,
-  "parti": null,
+  "valore": 100000.0,
+  "parti": 50000.0,
   "partenza_parti": 50000.0,
-  "contanti_non_usati": null
+  "contanti_non_usati": 50000.0
  },
  "parti": [
   {
@@ -17,14 +17,14 @@
    "nome": "Le feste di borsa",
    "simbolo": "SPY",
    "partenza": 10000.0,
-   "valore": null,
-   "guadagno": null,
-   "guadagno_pct": null,
-   "quote": 0.0,
-   "dentro": false,
-   "voluta_dentro": null,
-   "prezzo": null,
-   "prezzo_del": null,
+   "valore": 10000.0,
+   "guadagno": 0.0,
+   "guadagno_pct": 0.0,
+   "quote": 13.6793,
+   "dentro": true,
+   "voluta_dentro": true,
+   "prezzo": 731.02,
+   "prezzo_del": "2026-12-21",
    "ferma": false,
    "prossima": {
     "regola": "Lo SPY dai 5 giorni di borsa prima di una festa ai 5 dopo.",
@@ -38,19 +38,19 @@
    "nome": "La paura a breve (VIX a 9 giorni)",
    "simbolo": "SPY",
    "partenza": 10000.0,
-   "valore": null,
-   "guadagno": null,
-   "guadagno_pct": null,
-   "quote": 0.0,
-   "dentro": false,
-   "voluta_dentro": null,
-   "prezzo": null,
-   "prezzo_del": null,
+   "valore": 10000.0,
+   "guadagno": 0.0,
+   "guadagno_pct": 0.0,
+   "quote": 13.6793,
+   "dentro": true,
+   "voluta_dentro": true,
+   "prezzo": 731.02,
+   "prezzo_del": "2026-12-21",
    "ferma": false,
    "prossima": {
     "regola": "Ogni giorno: SPY se ieri il VIX a 9 giorni non superava il VIX, fuori se lo superava.",
-    "testo": "Controlla ogni giorno alle 15:40; il prossimo giro è lunedì 21/12/2026.",
-    "data": "2026-12-21"
+    "testo": "Controlla ogni giorno alle 15:40; il prossimo giro è martedì 22/12/2026.",
+    "data": "2026-12-22"
    }
   },
   {
@@ -59,19 +59,19 @@
    "nome": "L'incertezza dai giornali",
    "simbolo": "SPY",
    "partenza": 10000.0,
-   "valore": null,
-   "guadagno": null,
-   "guadagno_pct": null,
-   "quote": 0.0,
-   "dentro": false,
-   "voluta_dentro": null,
-   "prezzo": null,
-   "prezzo_del": null,
+   "valore": 10000.0,
+   "guadagno": 0.0,
+   "guadagno_pct": 0.0,
+   "quote": 13.6793,
+   "dentro": true,
+   "voluta_dentro": true,
+   "prezzo": 731.02,
+   "prezzo_del": "2026-12-21",
    "ferma": false,
    "prossima": {
     "regola": "Una volta a settimana: fuori dallo SPY per una settimana se l'incertezza nei giornali è salita molto.",
-    "testo": "Prossima decisione: venerdì 18/12/2026 (in attesa del dato), con l'incertezza fino al 17/12/2026. Esegue alle 15:40 del primo giro in cui il dato è uscito, di solito il lunedì o il martedì dopo.",
-    "data": "2026-12-18"
+    "testo": "Prossima decisione: giovedì 24/12/2026, con l'incertezza fino al 23/12/2026. Esegue alle 15:40 del primo giro in cui il dato è uscito, di solito il lunedì o il martedì dopo.",
+    "data": "2026-12-24"
    }
   },
   {
@@ -80,12 +80,12 @@
    "nome": "Titoli di Stato a fine mese",
    "simbolo": "IEF",
    "partenza": 10000.0,
-   "valore": null,
-   "guadagno": null,
-   "guadagno_pct": null,
+   "valore": 10000.0,
+   "guadagno": 0.0,
+   "guadagno_pct": 0.0,
    "quote": 0.0,
    "dentro": false,
-   "voluta_dentro": null,
+   "voluta_dentro": false,
    "prezzo": null,
    "prezzo_del": null,
    "ferma": false,
@@ -101,23 +101,33 @@
    "nome": "Fuori quando la borsa è agitata",
    "simbolo": "SPY",
    "partenza": 10000.0,
-   "valore": null,
-   "guadagno": null,
-   "guadagno_pct": null,
+   "valore": 10000.0,
+   "guadagno": 0.0,
+   "guadagno_pct": 0.0,
    "quote": 0.0,
    "dentro": false,
-   "voluta_dentro": null,
+   "voluta_dentro": false,
    "prezzo": null,
    "prezzo_del": null,
    "ferma": false,
    "prossima": {
     "regola": "Decide l'ultimo giorno di borsa del mese: SPY se la borsa è calma, contanti se è agitata.",
-    "testo": "Decide alla chiusura del 18/12/2026; se cambia, esegue alle 15:40 del 21/12/2026.",
-    "data": "2026-12-21"
+    "testo": "Decide alla chiusura del 31/12/2026; se cambia, esegue alle 15:40 del 4/1/2027.",
+    "data": "2027-01-04"
    }
   }
  ],
- "ordini": [],
- "ha_stato_md": false,
+ "ordini": [
+  {
+   "data": "2026-12-21",
+   "ora_ny": "15:33",
+   "simbolo": "SPY",
+   "lato": "compra",
+   "quantita": 41.0379,
+   "prezzo": 731.02,
+   "stato": "eseguito"
+  }
+ ],
+ "ha_stato_md": true,
  "fonte": "stock/demo2/stato.json, giornale.csv e STATO_DEMO2.md (scritti dal giro delle 15:40 di New York, stock/demo2/esegui.py)"
 }
