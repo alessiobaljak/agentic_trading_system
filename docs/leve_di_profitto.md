@@ -337,3 +337,6 @@ Stime mie (USDT l'anno su 1.000 = guadagno se riesce × probabilità), in ordine
 
 ## Idee nuove del 20 dicembre 2026 (20:17, scout; rapporto `research/scout/idee_2026-12-20_giro2017.md`)
 * **F5 con la tendenza fuori dalle prime 100 monete** (idea 289 → prova 285, **no**: sulle 101-200 perde, sulle prime 150 resta sotto F5T delle prime 100): su universo allargato o come compagna su monete diverse, circa 8 USDT l'anno su 1.000 (probabilità 0,25 × circa 30 se riesce; stima dello scout). Rischio: spese e scarto più alti nelle monete piccole (prova di stress con lo scarto triplo nelle regole).
+
+## Idee nuove del 21 dicembre 2026 (08:17, scout; rapporto `research/scout/idee_2026-12-21_giro0817.md`)
+Stime dello scout (USDT l'anno su 1.000): **RW** i pesi di F5 con la tendenza riportati agli obiettivi a metà settimana, circa 5 (0,3 × circa 17; prova 287); **YG** nel lato venduto solo monete con abbastanza giorni di vita, circa 4 (0,2 × circa 20; verso incerto); **WK** metà esposizione nel fine settimana, circa 2; **ST** F5 con la tendenza a due scaglioni, circa 2.
