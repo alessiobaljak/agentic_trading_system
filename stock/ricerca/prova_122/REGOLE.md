@@ -77,3 +77,9 @@ Conto di partenza 40.000 $, leva 2 (lordo 80.000 $: 40.000 $ per lato). Per ogni
 `RISULTATI.md` (al massimo 20 righe), `varianti.csv`, `prova.py` (parte A, parte B e sezione eseguibile separate), `risultati/costi_minuto.csv`, serie
 giornaliere, `VERIFICA.md` con le ambiguità chiuse **prima** del calcolo; il 2025-2026 solo come informazione, scritto «non pulito». I controlli delle
 varianti 5 e 6 vanno scritti prima del verdetto.
+
+## Chiarimenti del 21 dicembre, prima di ogni calcolo (domande della verifica in `AMBIGUITA.md`)
+1. **Scarto misurato S_m**: vale la lettura (a), la più prudente: metà dell'ampiezza della barra di quel giorno, (massimo − minimo) / chiusura della barra / 2, senza sottrazioni; la frase sulla «mediana del mese precedente» è tolta. La lettura (b) (meno la mediana del mese prima, minimo zero) si riporta accanto solo come informazione, non entra nell'esame.
+2. **M2**: per lo scarto misurato si usa l'ampiezza unita delle due barre, (massimo − minimo delle due) / chiusura dell'ultima / 2.
+3. **Dati**: si scaricano anche le barre giornaliere grezze dei titoli e dei giorni tenuti (per dividendi e frazionamenti) e i titoli delle notti vicine che servono alla variante 6. Tutto gratuito, nella cartella della prova.
+4. Le altre scelte scritte in `AMBIGUITA.md` (rendimento semplice, esame sulla serie del conto, barre con volume maggiore di zero, mezze giornate saltate, 800 $ per posizione a quote intere) valgono come scritte.
