@@ -140,6 +140,7 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 120 | Miscela a leva delle serie migliori | no | E (il 2022) e scelta sugli stessi anni | già visto, non pulito (solo i pesi uguali sopra lo SPY: 13,8% contro 11,1%) |
 | 121 | Stop per operazione e fondi a leva (SSO, SPXL) al posto dello SPY | no | E; gli stop tolgono rendimento | 34 con SSO: rende di più (13,6% contro 11,1%) ma Sharpe 0,44 contro 0,46 e discesa −32,7% contro −18,8% |
 | 122 | La notte fra azioni (13) con ordini normali al posto delle aste | no | A (lo scarto degli ordini normali, 0,13-0,58% a notte, è più grande del guadagno, circa 0,04%) | non aperto |
+| 125 | La leva che sale con i guadagni e scende con le perdite (assicurazione di portafoglio) | no | E, D (2018 e 2022 negativi; il controllo a blocchi mescolati non la distingue dal caso) | peggio della borsa (V2: 3,0% l'anno contro 10,8%) |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
