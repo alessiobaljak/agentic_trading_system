@@ -1,0 +1,146 @@
+{
+ "scelti_il": "2026-12-21 00:20",
+ "conti_in_classifica": 48437,
+ "conti": [
+  {
+   "indirizzo": "0xdf6097a9e585e3d72556d19fa147562ffef5d3c7",
+   "conto": 4667330.923969,
+   "rendimento_mese": 14.9459108975,
+   "guadagno_mese": 3777634.236083,
+   "volume_mese": 277587778.27
+  },
+  {
+   "indirizzo": "0x78dd1a37d929803ba903688c0c9df8ea472eb389",
+   "conto": 1277983.229405,
+   "rendimento_mese": 14.9365352673,
+   "guadagno_mese": 373597.491089,
+   "volume_mese": 44851608.05
+  },
+  {
+   "indirizzo": "0x169ba96d963e77a87dbe58922ecdcdd0f0cf3315",
+   "conto": 3568707.422601,
+   "rendimento_mese": 3.5944490807,
+   "guadagno_mese": 633482.501505,
+   "volume_mese": 14190017.7
+  },
+  {
+   "indirizzo": "0x5732202b4d905c4b53b608415702a7b004d51801",
+   "conto": 3637381.220115,
+   "rendimento_mese": 2.1933912377,
+   "guadagno_mese": 4535477.064313,
+   "volume_mese": 25665872.16
+  },
+  {
+   "indirizzo": "0x1c9e242d85fc0e4376ad1ea56143b9fdf9f61017",
+   "conto": 4584926.527329,
+   "rendimento_mese": 2.1424222219,
+   "guadagno_mese": 440632.808611,
+   "volume_mese": 16199996.34
+  },
+  {
+   "indirizzo": "0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
+   "conto": 7701233.118958,
+   "rendimento_mese": 1.94347526,
+   "guadagno_mese": 4532679.841846,
+   "volume_mese": 49723353.83
+  },
+  {
+   "indirizzo": "0x007d76eec0ba411ce873a8819df50dd443d967a0",
+   "conto": 15256706.322552,
+   "rendimento_mese": 1.9404191625,
+   "guadagno_mese": 3614904.465864,
+   "volume_mese": 590677187.66
+  },
+  {
+   "indirizzo": "0x2beb240185b37c2f280d3e7d71cb9f3eeb2cfea0",
+   "conto": 1471312.121892,
+   "rendimento_mese": 1.7815684929,
+   "guadagno_mese": 942363.46718,
+   "volume_mese": 869342488.74
+  },
+  {
+   "indirizzo": "0xe657c2b5c2c985f40d1dda3bab6b10220cf3f300",
+   "conto": 12238323.98792,
+   "rendimento_mese": 1.7781846784,
+   "guadagno_mese": 7897177.910146,
+   "volume_mese": 246010736.16
+  },
+  {
+   "indirizzo": "0x3c363e96d22c056d748f199fb728fc80d70e461a",
+   "conto": 1668885.791186,
+   "rendimento_mese": 1.66910016,
+   "guadagno_mese": 1668964.742961,
+   "volume_mese": 78462279.96
+  },
+  {
+   "indirizzo": "0x8afacaa08de7189d84db9d87b9c21c2f1ac28113",
+   "conto": 2035822.466574,
+   "rendimento_mese": 1.6392996112,
+   "guadagno_mese": 1264472.954794,
+   "volume_mese": 194749458.59
+  },
+  {
+   "indirizzo": "0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0",
+   "conto": 3869539.452853,
+   "rendimento_mese": 1.5664905173,
+   "guadagno_mese": 2361823.204993,
+   "volume_mese": 18562655.29
+  },
+  {
+   "indirizzo": "0xfe40fa3decfc6dc555f4ad7736d0dd65ccbd4743",
+   "conto": 1964964.376719,
+   "rendimento_mese": 1.5657510398,
+   "guadagno_mese": 1199681.76038,
+   "volume_mese": 70711820.47
+  },
+  {
+   "indirizzo": "0xd7f2e49d9cfe629e4134b65a8c41b3f2e5cd299f",
+   "conto": 2233419.716032,
+   "rendimento_mese": 1.473003845,
+   "guadagno_mese": 1395819.207443,
+   "volume_mese": 227313520.56
+  },
+  {
+   "indirizzo": "0x7f60e5f637b0fe036d86306449dc476531e02cc5",
+   "conto": 1126974.976648,
+   "rendimento_mese": 1.4072550864,
+   "guadagno_mese": 2558525.260436,
+   "volume_mese": 26493717.91
+  },
+  {
+   "indirizzo": "0x2ec32326e420abe736a4ac74bdc95580219a8469",
+   "conto": 3019899.853943,
+   "rendimento_mese": 1.3840615671,
+   "guadagno_mese": 1753196.05079,
+   "volume_mese": 20791510.9
+  },
+  {
+   "indirizzo": "0x218a65e21eddeece7a9df38c6bbdd89f692b7da2",
+   "conto": 11874627.530937,
+   "rendimento_mese": 1.3518539145,
+   "guadagno_mese": 14930909.543871,
+   "volume_mese": 16567848.51
+  },
+  {
+   "indirizzo": "0xf220c9b7b4c0e5e785ebe4b40b17576ce24473e0",
+   "conto": 1380571.010729,
+   "rendimento_mese": 1.3100315307,
+   "guadagno_mese": 2065438.754273,
+   "volume_mese": 63981212.52
+  },
+  {
+   "indirizzo": "0xd9012a0c82242b04ee09e45e98b24903f982d975",
+   "conto": 4407678.175744,
+   "rendimento_mese": 1.2965526086,
+   "guadagno_mese": 976771.434436,
+   "volume_mese": 220369649.76
+  },
+  {
+   "indirizzo": "0x362ad6209a5e904a5569f69884375809c5781d9f",
+   "conto": 1499315.766817,
+   "rendimento_mese": 1.2635582343,
+   "guadagno_mese": 836944.574361,
+   "volume_mese": 78042757.3
+  }
+ ]
+}
