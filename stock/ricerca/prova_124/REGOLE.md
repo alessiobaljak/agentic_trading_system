@@ -42,3 +42,10 @@ L'ordine stop sul demo (riempie sul prezzo medio? slittamento oltre il livello);
 
 ## Consegna
 `RISULTATI.md` (al massimo 20 righe), `varianti.csv`, `prova.py`, `scarica.py`, `VERIFICA.md` (misura dello scarto alle 9:35 e 15:55, quadratura contro un calcolo a mano di 3 giorni), serie giornaliere.
+
+## Chiarimenti del 21 dicembre (sessione principale, prima di ogni calcolo; le domande sono in `AMBIGUITA.md`)
+1. **Scarto**: «9:35-9:36» è un minuto, quindi vale una barra sola (M1 della prova 122): mezza ampiezza della barra al minuto delle 9:35 (massimo meno minimo, diviso chiusura, diviso 2), mediana per anno e per fascia di scambi, senza sottrazioni (lettura (a) della 122); lo stesso per la barra delle 15:55. Le due barre unite (M2) si scrivono accanto, solo come informazione, fuori dall'esame. Il controllo (d) raddoppia lo scarto M1. Lo scarto delle 9:35 vale per ogni entrata e per le uscite con lo stop.
+2. **Tetto di leva**: le posizioni si riempiono in ordine di tempo; ogni posizione nuova prende al massimo lo spazio che resta sotto 4 × 40.000 $ (V5: 2 ×), a quote intere; l'esposizione di una posizione chiusa dallo stop non si libera nella giornata.
+3. **Rischio per titolo**: 1% del conto diviso il numero dei titoli della variante (20, o 50 nella V3): il rischio totale resta 1% in tutte le varianti.
+4. **Prezzo d'uscita delle 15:55**: l'ordine parte alle 15:55, quindi il prezzo è l'apertura della barra delle 15:55 (non la chiusura delle 16:00, che si avrebbe solo con l'asta), più lo scarto delle 15:55.
+5. Le scelte minori di `AMBIGUITA.md` (punti 5-12) valgono come proposte.
