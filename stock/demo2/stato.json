@@ -1,0 +1,65 @@
+{
+ "capitale_iniziale_conto": 100000.0,
+ "creato": "2026-12-21T15:33:06.868922-05:00",
+ "decisioni_56": {
+  "2026-12-18": {
+   "DZ4": -0.5546820611840375,
+   "dato_fino_al": "2026-12-17",
+   "peso": 1.0,
+   "preso_il": "2026-12-21"
+  }
+ },
+ "giri": {
+  "2026-12-21": {
+   "IEF": {
+    "id_ordine": "",
+    "stato": "nessun ordine: posizione gia' giusta"
+   },
+   "SPY": {
+    "id_ordine": "7d9b4189-d64c-4e1b-a746-00caf8f4773a",
+    "stato": "filled"
+   }
+  }
+ },
+ "impronta_conto": "f3ac2a26bb7af834",
+ "in_volo": {},
+ "parti": {
+  "20-vigilia": {
+   "capitale_iniziale": 10000.0,
+   "contanti": 0.15811399999984133,
+   "quote": 13.6793,
+   "simbolo": "SPY"
+  },
+  "50-VIX9D": {
+   "capitale_iniziale": 10000.0,
+   "contanti": 0.15811399999984133,
+   "quote": 13.6793,
+   "simbolo": "SPY"
+  },
+  "56-incertezza": {
+   "capitale_iniziale": 10000.0,
+   "contanti": 0.15811399999984133,
+   "quote": 13.6793,
+   "simbolo": "SPY"
+  },
+  "88-IEF-fine-mese": {
+   "capitale_iniziale": 10000.0,
+   "contanti": 10000.0,
+   "quote": 0.0,
+   "simbolo": "IEF"
+  },
+  "96-volatilità": {
+   "capitale_iniziale": 10000.0,
+   "contanti": 10000.0,
+   "quote": 0.0,
+   "simbolo": "SPY"
+  }
+ },
+ "pesi": {
+  "20-vigilia": 1.0,
+  "50-VIX9D": 1.0,
+  "56-incertezza": 1.0,
+  "88-IEF-fine-mese": 0.0,
+  "96-volatilità": 0.0
+ }
+}
