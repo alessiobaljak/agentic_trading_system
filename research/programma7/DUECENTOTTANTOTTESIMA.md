@@ -65,3 +65,14 @@ Il periodo chiuso (dal 1° gennaio 2025) non si tocca.
 Tabella delle 3 varianti e del riferimento, i giorni di F5T sotto −4,5% con il rendimento della gamba in quei giorni (elenco, 2022-2024), costo dell'assicurazione in punti l'anno,
 scrittura del limite: il bot oggi non tiene un contratto di indice (se passa, serve un ordine nuovo nel percorso degli ordini: revisore e ok del proprietario). Registro varianti
 `research/trials/duecentottantottesima.csv`; nomi `288_A_10`, `288_B_25`, `288_C_beta`, `288_rif`.
+
+## Chiuso prima del calcolo (sessione principale, 21 dicembre 2026, 21:05 UTC; verifica in `verifica_duecentottantottesima.md`)
+Le dieci scelte della verifica sono accettate tutte, prima di vedere qualunque rendimento, e le quattro domande si chiudono così:
+* l'ordine di preferenza «A prima di C prima di B» vuol dire A, poi C, poi B;
+* lo stop guarda il conto intero (F5 con la tendenza più la gamba), ora per ora; allo scatto si chiude anche la gamba, che resta ferma finché F5 è fermo (il bot non
+  ha ancora lo stop del conto con un contratto di indice: limite scritto);
+* «ogni anno positivo» vale anche per il 2021 così com'è (la gamba parte il 22 giugno, la C il 20 settembre);
+* le quote 10%, 25% e quella dal beta non si cercano di nuovo e nessuna variante si rifà con una quota più piccola (oggi il limite dell'1% del volume non è superato).
+**Nota sul periodo chiuso**: in verifica il primo conteggio ha letto per errore i file di BTCDOMUSDT già sul disco per il 2025-2026, stampando solo l'ultima data e il
+numero di righe, nessun prezzo né rendimento (verifica, punto «Dati»); i conteggi sono stati rifatti fino al 31 dicembre 2024. Il codice della prova taglia ogni serie
+al 31 dicembre 2024 (`vault.ore_sviluppo` e il taglio di `risultati_prima/giorni_G1.csv.gz` al giorno 20088).
