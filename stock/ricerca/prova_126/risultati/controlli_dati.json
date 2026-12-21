@@ -1,0 +1,45 @@
+{
+ "giorni_calendario": 2264,
+ "mezze_giornate_o_senza_dati_SPY": 18,
+ "QQQ": {
+  "giorni_senza_nessuna_barra": 0,
+  "senza_barra_9:30": 0,
+  "senza_barra_9:35": 2,
+  "senza_barra_9:45": 2,
+  "senza_barra_15:55": 0,
+  "senza_nessuna_barra_15:55-15:59": 0,
+  "barre_medie_al_giorno": 389.9487978628673,
+  "giorni_con_meno_di_200_barre": 0,
+  "salti_giornalieri_oltre_25%": [],
+  "ultimo_minuto_contro_chiusura_giornaliera_oltre_3%": 0,
+  "atr_mancante_o_nullo_nel_calendario": 15
+ },
+ "SPY": {
+  "giorni_senza_nessuna_barra": 0,
+  "senza_barra_9:30": 0,
+  "senza_barra_9:35": 2,
+  "senza_barra_9:45": 2,
+  "senza_barra_15:55": 0,
+  "senza_nessuna_barra_15:55-15:59": 0,
+  "barre_medie_al_giorno": 389.96705253784506,
+  "giorni_con_meno_di_200_barre": 0,
+  "salti_giornalieri_oltre_25%": [],
+  "ultimo_minuto_contro_chiusura_giornaliera_oltre_3%": 0,
+  "atr_mancante_o_nullo_nel_calendario": 15
+ },
+ "TQQQ": {
+  "giorni_senza_nessuna_barra": 0,
+  "senza_barra_9:30": 0,
+  "senza_barra_9:35": 2,
+  "senza_barra_9:45": 2,
+  "senza_barra_15:55": 0,
+  "senza_nessuna_barra_15:55-15:59": 0,
+  "barre_medie_al_giorno": 387.69902048085487,
+  "giorni_con_meno_di_200_barre": 0,
+  "salti_giornalieri_oltre_25%": [
+   "2020-03-16"
+  ],
+  "ultimo_minuto_contro_chiusura_giornaliera_oltre_3%": 0,
+  "atr_mancante_o_nullo_nel_calendario": 15
+ }
+}
