@@ -49,3 +49,25 @@ Una variante passa se, sul 2022-2024 e su 2021-2024: (1) il composto è almeno i
 del riferimento e la deviazione di un giorno e la discesa più grande non peggiorano; (3) ogni anno positivo; (4) con scarto triplo il composto resta almeno il 90% del
 riferimento; (5) Sharpe non più basso del riferimento. Le 3 varianti si contano nel conto delle famiglie (`asticella.esame`). Se passano più varianti vale la
 meno costosa (C prima di A prima di B). Esito possibile e da scrivere: «il ribilancio costa quanto risparmia».
+
+## Chiuso prima del calcolo (sessione principale, 21 dicembre 2026, 09:25 UTC; verifica in `verifica_duecentottantasettesima.md`)
+Le quindici scelte della verifica sono accettate tutte, prima di vedere qualunque rendimento (la verifica non ha calcolato nessuna variante).
+1. Il cancello zero è contro `giorni_F5_T1_s` della 278 (giorno per giorno) e contro il capitale finale di `C_ora` della tabella della 282, entro lo 0,1%
+   (la serie `giorni_F5T_C` della 282 ha lo stop al minuto e il motore orario non la ridà).
+2. Lo stop del conto è quello orario, come nella 278; il bot ha lo stop al minuto: limite scritto nel rapporto.
+3. Il ribilancio a metà settimana si fa alla chiusura dell'ora 23 del giorno prima: A il giovedì; B e C da martedì a domenica; il lunedì mai (c'è il cambio di F5).
+4. Se lo stop scatta, prima lo stop e nessun ribilancio.
+5. Il peso obiettivo è quello del lunedì (con il filtro e il tetto del 30%), in quota del valore del conto in quel momento.
+6. I costi solo sul volume scambiato, a mercato (0,05% più lo scarto); l'apertura del lunedì come nella 278.
+7. Il funding è lineare sui pesi del lunedì in tutte le serie (non misura il funding in più delle vendute salite: limite scritto).
+8. Una moneta senza una candela oraria vera nelle 24 ore prima: peso non toccato, costo zero; si contano le coppie moneta-giorno.
+9. Variante C: il peso di deriva alla chiusura dell'ora 23; «sopra 1,5 volte» vuol dire strettamente maggiore; le monete sopra tornano al peso obiettivo, le altre
+   non si toccano.
+10. I giorni sotto −4,5% (e sotto −3%): i giorni UTC del motore, compresi quelli fermi per lo stop, confronto stretto; la condizione 2 vuol dire al massimo 0,75 volte
+    i giorni del riferimento; con meno di 4 giorni nel riferimento il punto non è valutabile e conta come non passato.
+11. «Tenere il 95% del composto»: (1 + rendimento della variante) / (1 + rendimento del riferimento) ≥ 0,95; con lo scarto triplo ≥ 0,90, con anche il riferimento
+    a scarto triplo (si triplica solo lo scarto e si rifanno i periodi).
+12. Discesa e deviazione «non peggiorano» senza tolleranza; la discesa come `discesa_con_chiusure_orarie`; dal 2022 il massimo riparte dal 1° gennaio 2022, come nella 282.
+13. Peso massimo e giorni sopra 1,5 volte misurati alla chiusura dell'ora 23, prima del ribilancio del giorno dopo.
+14. Il t robusto settimanale come nella 278 (ufficiale), più un controllo giornaliero con 28 ritardi; `asticella.esame` accanto, come numero in più.
+15. I nomi: `287_A_giovedi`, `287_B_ogni_giorno`, `287_C_soglia`, `287_rif`; il registro delle varianti `research/trials/duecentottantasettesima.csv`.
