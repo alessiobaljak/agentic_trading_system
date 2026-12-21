@@ -1033,7 +1033,7 @@ proprietario pubblica `firebase/database.rules.json` dalla console (fino ad allo
 funziona già). Domanda aperta del revisore: le regole pubblicate sono ancora quelle del 12 novembre, senza i blocchi del primo demo? Resta il monitor.
 Terzo controllo (APPROVE): C434 corretto (il testo della conferma da bloccato); **C433 (Basso)**: la scheda decide «sotto il 65%» con il valore
 scritto allo stop, il bot con quello letto al «riparti» (e con «minore o uguale»): in una finestra stretta la scheda può dire «riparte da solo» e il
-bot rifiutare; i testi scrivono sempre la condizione, quindi non dicono il falso. Bassi: C415 il primo giro dopo un riavvio prima del lunedì dura circa 11,5 minuti;
+bot rifiutare; i testi scrivono sempre la condizione, quindi non dicono il falso. **21 dicembre: le regole pubblicate dal proprietario funzionano** («Prova i pulsanti»: G1 demo, secondo demo e «chiudi tutto» del conto vero accettati da Firebase); la domanda sulle regole del 12 novembre è chiusa. Bassi: C415 il primo giro dopo un riavvio prima del lunedì dura circa 11,5 minuti;
 C417 due avvisi la domenica con testi su G1; C418 il blocco 418 non è condiviso fra i due demo; C419 test (mutazioni vive); C420 se alla prima accensione il conto
 è vuoto e poi G1 compra sullo stesso conto il secondo non se ne accorge; C421 con lo stato perso e Firebase muto al riavvio niente stop né pulsante finché
 Firebase non risponde; C422 da bloccato due letture ogni 30 secondi e il «chiudi tutto» vale solo a conto vuoto. Dal primo giro: la ripartenza dopo lo stop non
