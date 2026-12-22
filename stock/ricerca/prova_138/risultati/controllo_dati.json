@@ -1,0 +1,34 @@
+{
+ "conteggi_universo": {
+  "pezzi": 4479,
+  "doppioni": 500,
+  "presenti_dall_inizio": 141,
+  "cambio_di_nome": 279,
+  "scissione": 7,
+  "fusione": 18,
+  "spac": 620,
+  "volume_primo_basso": 803,
+  "meno_di_20_sedute": 162,
+  "senza_serie_rettificata": 0,
+  "quotazioni": 1949
+ },
+ "quotazioni_uscite_prima_del_2024_12": 448,
+ "eventi_V1_per_anno": {
+  "2017": 63,
+  "2018": 69,
+  "2019": 62,
+  "2020": 51,
+  "2021": 167,
+  "2022": 62,
+  "2023": 10,
+  "2024": 28
+ },
+ "eventi_V1": 512,
+ "motivi_V1": {
+  "ok": 512,
+  "scambi_sotto_5_milioni": 860,
+  "prezzo_sotto_5": 449,
+  "oltre_la_fine": 86,
+  "senza_scambi": 42
+ }
+}
