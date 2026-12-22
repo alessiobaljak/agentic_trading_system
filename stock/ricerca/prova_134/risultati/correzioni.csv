@@ -1,0 +1,120 @@
+ent,simbolo,alias,data,resa_rettificata,resa_non_rettificata,resa_usata,regola,operazioni
+1.0,AA,AA,2016-11-01,-0.7331,-0.1992,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.33333
+23.0,AAN,AAN,2020-12-01,-0.9269,-0.7075,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.25
+291.0,AEHL,AEHL CCCL,2023-03-24,-0.7497,0.0011,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.25
+547.0,AIV,AIV,2020-11-03,0.513,-0.1606,-0.1606,"rettificato oltre 50%, non rettificato entro 25%",dividendo 8.2; dividendo 8.2
+547.0,AIV,AIV,2020-12-15,0.1615,-0.8751,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 9.295; scorporo 
+753.0,AMPE,AMPE,2016-01-05,-0.8085,-0.0423,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.2
+930.0,APTV,APTV,2017-12-05,-0.7163,-0.1489,-0.1489,"rettificato oltre 50%, non rettificato entro 25%",
+1041.0,ARNC,ARNC,2020-04-01,-0.8923,-0.5691,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.25
+1370.0,AWH,AWH VRML,2017-07-07,0.1278,0.0215,2.7095,rettificato diverso dal non rettificato senza operazione societaria,dividendo 5.0
+1371.0,AWI,AWI,2016-04-04,-0.5662,-0.1324,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.5
+1508.0,BBDC,BBDC TCAP,2018-08-06,-0.0071,-0.1507,0.1383,rettificato diverso dal non rettificato senza operazione societaria,dividendo 1.783612; dividendo 1.783612
+1520.0,BBIG,BBIG EDNT XSPL,2022-06-30,-0.1689,-0.2995,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+1674.0,BEP,BEP,2020-07-30,-0.8151,-0.2604,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.25
+1770.0,BHP,BHP,2022-06-02,0.0655,-0.0581,-0.0581,rettificato diverso dal non rettificato senza operazione societaria,
+1819.0,BIP,BIP,2020-03-31,-0.8994,-0.0944,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.111111
+1955.0,BLUE,BLUE,2021-11-05,-0.2027,-0.4784,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+1955.0,BLUE,BLUE,2021-11-08,-0.1857,-0.1857,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+2390.0,BVH,BBX BVH,2020-10-01,-0.2158,-0.2158,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+2518.0,CANG,CANG,2022-06-16,0.3898,-0.0309,0.2716,rettificato diverso dal non rettificato senza operazione societaria,dividendo 0.98
+2582.0,CBIO,CBIO GLYC,2017-02-13,-0.9325,0.0125,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.06666666666666667
+2582.0,CBIO,CBIO GLYC,2022-09-21,2.7605,-0.0114,-0.0114,"rettificato oltre 50%, non rettificato entro 25%",dividendo 1.43
+2582.0,CBIO,CBIO GLYC,2023-01-13,0.6939,0.0486,0.0486,"rettificato oltre 50%, non rettificato entro 25%",dividendo 0.24
+2582.0,CBIO,CBIO GLYC,2023-10-31,-0.9359,-0.0385,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.06666666666666667
+2971.0,CIG,CIG,2021-05-03,0.6476,-0.1245,-0.1245,"rettificato oltre 50%, non rettificato entro 25%",dividendo in azioni 1.11497; dividendo 1.114969; dividendo 0.04138; dividendo 0.053619
+3003.0,CIVI,BCEI CIVI,2017-05-01,-0.9911,-0.0028,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.008961537082840448
+3237.0,CNX,CNX,2017-11-29,-0.8956,-0.1646,0.0,distribuzione o separazione non rettificata (vista a mano): giorno a zero,frazionamento 0.125
+3642.0,CUZ,CUZ,2016-10-07,0.0736,-0.2422,-0.2422,rettificato diverso dal non rettificato senza operazione societaria,
+3737.0,CYH,CYH,2016-05-02,-0.7938,-0.1751,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.25
+3801.0,DB,DB,2017-03-21,-0.5354,-0.0707,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.5
+4214.0,DOC,DOC HCP PEAK,2016-11-01,-0.0232,-0.1104,-0.1104,rettificato diverso dal non rettificato senza operazione societaria,
+4544.0,EBIX,EBIX,2016-08-02,1.8658,-0.0445,-0.0445,"rettificato oltre 50%, non rettificato entro 25%",frazionamento 3.0
+4551.0,EBS,EBS,2016-08-01,-0.5362,-0.0725,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.5
+4723.0,EHC,EHC HLS,2022-07-01,0.0429,-0.1697,-0.1697,rettificato diverso dal non rettificato senza operazione societaria,
+4946.0,ENOV,CFX ENOV,2022-04-05,-0.3988,0.8036,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.3333333333333333; scorporo 
+5598.0,FF,FF,2024-03-25,0.5056,0.0291,0.0291,"rettificato oltre 50%, non rettificato entro 25%",dividendo 2.5
+5910.0,FNF,FNF,2017-10-02,-0.7778,-0.2752,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.30663
+5990.0,FPI,FPI,2024-12-23,0.0067,-0.0877,-0.0877,rettificato diverso dal non rettificato senza operazione societaria,
+6082.0,FSK,FSIC FSK,2020-06-16,0.2027,2.9762,-0.006,frazionamento noto non applicato (o applicato male),frazionamento 0.25; dividendo 0.6; dividendo 0.15
+6154.0,FTI,FTI,2021-02-16,0.1204,-0.2153,-0.2153,rettificato diverso dal non rettificato senza operazione societaria,
+6182.0,FTV,FTV,2020-10-09,0.0202,-0.1464,-0.1464,rettificato diverso dal non rettificato senza operazione societaria,
+6332.0,GB,FPAC GB ITGR,2016-03-14,-0.6975,-0.0915,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.333
+6601.0,GILT,GILT,2016-02-29,0.9892,-0.0052,-0.0052,"rettificato oltre 50%, non rettificato entro 25%",frazionamento 2.0
+7250.0,HEPS,HEPS,2023-03-30,2.8286,-0.0074,-0.0074,"rettificato oltre 50%, non rettificato entro 25%",dividendo 1.0
+7356.0,HK,HK,2016-09-09,-0.9707,-0.0056,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.02945083036616217
+7356.0,HK,HK,2016-09-12,34.785,34.785,0.0539,frazionamento noto non applicato (o applicato male),frazionamento 0.02945083036616217
+7482.0,HR,HR HTA,2022-07-21,0.2544,-0.1603,0.1699,rettificato diverso dal non rettificato senza operazione societaria,dividendo 4.82; fusione ; dividendo 4.82
+7626.0,HYACU,HYACU,2020-12-22,-0.666,0.002,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.33333
+7685.0,IAC,IAC PPLI,2020-07-01,-0.6701,-0.67,0.0,distribuzione o separazione non rettificata (vista a mano): giorno a zero,
+7882.0,IDT,IDT,2016-06-02,-0.7221,-0.1655,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.333
+7882.0,IDT,IDT,2018-03-27,-0.6621,-0.3242,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.5
+8476.0,IVR,IVR,2020-05-20,0.9808,-0.0946,-0.0946,"rettificato oltre 50%, non rettificato entro 25%",dividendo 1.45; dividendo 0.5
+9080.0,KOOL,KOOL THMO,2016-03-04,-0.9532,-0.0648,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.05
+9080.0,KOOL,KOOL THMO,2016-03-07,20.4729,20.4745,0.0737,frazionamento noto non applicato (o applicato male),frazionamento 0.05
+9197.0,LAC,LAC,2023-10-04,0.1685,-0.2761,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo ; fusione 
+9295.0,LDTC,LDTC PRSR,2023-12-26,-0.2721,-0.2721,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,unita ; dividendo in azioni 1.01; scorporo 
+9322.0,LENZ,GRPH LENZ,2024-03-22,0.0764,4.0943,-0.2722,frazionamento noto non applicato (o applicato male),frazionamento 0.14285714285714285; dividendo 1.03
+9392.0,LGND,LGND,2022-11-02,-0.1963,-0.1963,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+9651.0,LQ,LQ,2018-05-30,-0.4745,0.051,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.5
+9818.0,MAC,MAC,2020-04-21,0.3461,-0.0383,0.2652,rettificato diverso dal non rettificato senza operazione societaria,dividendo 1.4; dividendo 0.5
+10701.0,MYSZ,MYSZ,2019-11-20,-0.9302,0.0467,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.06666666666666667; frazionamento 0.06666666666666667
+11303.0,NVS,NVS,2019-04-09,-0.8243,-0.1214,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.2
+11556.0,OLOX,OLOX SGBX,2023-09-28,0.312,-0.375,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+11703.0,OSG,OSG,2016-12-01,-0.8741,-0.6223,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.3333
+12199.0,PIRS,PIRS PVLA,2024-12-13,-0.1569,-0.1569,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+12401.0,PPSI,PPSI,2019-10-08,0.2905,-0.0876,0.2051,rettificato diverso dal non rettificato senza operazione societaria,dividendo 1.37
+12891.0,QVCGB,QRTEB QVCB QVCGB,2024-12-02,1.9813,0.0391,0.0391,"rettificato oltre 50%, non rettificato entro 25%",dividendo 2.0
+13269.0,RNAC,RNAC SELB,2023-12-01,-0.2667,-0.2667,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+13449.0,RTX,RTX UTX,2020-04-03,-0.7097,-0.4195,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.5
+13589.0,SAN,SAN,2020-11-12,0.5861,-0.059,-0.059,"rettificato oltre 50%, non rettificato entro 25%",dividendo in azioni 1.04348; dividendo 0.09445; dividendo 1.0434782
+13870.0,SERV,SERV TMX,2018-10-01,-0.6715,-0.3431,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.5
+14064.0,SIR,SIR,2018-12-28,-0.783,-0.5681,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.502509
+14068.0,SITC,DDR SITC,2018-07-02,-0.9211,-0.2112,0.0,distribuzione o separazione non rettificata (vista a mano): giorno a zero,frazionamento 0.1
+14318.0,SNR,SNR,2018-11-15,-0.7561,-0.0243,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.25
+14324.0,SNT,BIGT MAGS SNT,2021-09-23,0.9,-0.2418,-0.2418,"rettificato oltre 50%, non rettificato entro 25%",dividendo 1.725; dividendo 1.725
+14513.0,SPWR,SPWR,2020-08-27,-0.189,-0.1891,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+14565.0,SRC,SRC,2018-06-01,-0.9128,-0.1279,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.1
+14815.0,SW,SW WRK,2016-05-16,-0.8449,-0.0688,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.1666
+14832.0,SWI,SWI,2021-07-30,-0.5083,-0.0166,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.5
+14832.0,SWI,SWI,2021-08-02,0.9639,0.9635,-0.0182,frazionamento noto non applicato (o applicato male),frazionamento 0.5
+14896.0,T,T,2022-04-11,0.0647,-0.1868,-0.1868,rettificato diverso dal non rettificato senza operazione societaria,
+15153.0,TGNA,TGNA,2017-06-01,-0.7845,-0.3534,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.33333
+15452.0,TRN,TRN,2018-11-01,-0.7348,-0.2042,0.0,distribuzione o separazione non rettificata (vista a mano): giorno a zero,frazionamento 0.333333
+15753.0,UHAL,UHAL,2022-11-10,-0.8987,-0.8987,0.0,distribuzione o separazione non rettificata (vista a mano): giorno a zero,
+16177.0,VJET,RMED VJET VTAK,2020-08-14,-0.8055,-0.0277,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.2
+16421.0,VYX,NCR VYX,2023-10-17,-0.4025,-0.4025,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+16617.0,WKEY,WKEY WQEY,2023-05-24,-0.1882,-0.1882,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+16965.0,XTIA,INPX SYRX XTIA,2018-09-04,-0.6627,0.0119,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.333333
+16965.0,XTIA,INPX SYRX XTIA,2023-03-15,1.5613,-0.3767,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo ; scorporo 
+17114.0,ZD,JCOM ZD,2021-10-08,-0.2012,-0.2012,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+17241.0,ZWS,RXN ZWS,2021-10-05,-0.4911,-0.4911,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+,BHVN,,2022-10-04,,,,serie tagliata (altra societa' o concambio non rettificato),
+,GRUB,,2021-06-15,,,,serie tagliata (altra societa' o concambio non rettificato),
+,INBX,,2024-05-31,,,,serie tagliata (altra societa' o concambio non rettificato),
+,SPRT,,2021-09-14,,,,serie tagliata (altra societa' o concambio non rettificato),
+943.0,AQB,,2017-01-09,,,,barra finta (meno di 1.000 $): tolta,
+943.0,AQB,,2017-01-10,,,,barra finta (meno di 1.000 $): tolta,
+6640.0,GLBL,,2024-09-17,,,,barra finta (meno di 1.000 $): tolta,
+6676.0,GLOW,,2024-06-21,,,,barra finta (meno di 1.000 $): tolta,
+8857.0,JXG,,2016-04-20,,,,barra finta (meno di 1.000 $): tolta,
+8857.0,JXG,,2016-05-12,,,,barra finta (meno di 1.000 $): tolta,
+17107.0,ZBZX,,2016-08-01,,,,barra finta (meno di 1.000 $): tolta,
+17107.0,ZBZX,,2017-11-28,,,,barra finta (meno di 1.000 $): tolta,
+17107.0,ZBZX,,2019-01-09,,,,barra finta (meno di 1.000 $): tolta,
+17107.0,ZBZX,,2019-06-18,,,,barra finta (meno di 1.000 $): tolta,
+1174.0,ATEST,,,,,,simbolo di collaudo della borsa: escluso,
+3562.0,CTEST,,,,,,simbolo di collaudo della borsa: escluso,
+10566.0,MTEST,,,,,,simbolo di collaudo della borsa: escluso,
+11178.0,NTEST,,,,,,simbolo di collaudo della borsa: escluso,
+12591.0,PTEST,,,,,,simbolo di collaudo della borsa: escluso,
+17101.0,ZAZZT,,,,,,simbolo di collaudo della borsa: escluso,
+17108.0,ZBZZT,,,,,,simbolo di collaudo della borsa: escluso,
+17113.0,ZCZZT,,,,,,simbolo di collaudo della borsa: escluso,
+17130.0,ZEXIT,,,,,,simbolo di collaudo della borsa: escluso,
+17146.0,ZIEXT,,,,,,simbolo di collaudo della borsa: escluso,
+17170.0,ZJZZT,,,,,,simbolo di collaudo della borsa: escluso,
+17215.0,ZTEST,,,,,,simbolo di collaudo della borsa: escluso,
+17237.0,ZVZZT,,,,,,simbolo di collaudo della borsa: escluso,
+17242.0,ZWZZT,,,,,,simbolo di collaudo della borsa: escluso,
+17246.0,ZXZZT,,,,,,simbolo di collaudo della borsa: escluso,

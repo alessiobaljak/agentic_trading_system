@@ -105,3 +105,8 @@
     della parte; a leva 2 (contanti −V) una discesa la porta a 2,25 (−10%), 2,67 (−20%), 6 (−40%), e con tutte le parti del simbolo ferme non
     parte nemmeno la vendita che riporta a 2. Cercare: rami `if s in ferme: vol = quote` senza `min(..., LEVA × valore / prezzo)`; blocchi «tutte
     ferme» che fermano anche le vendite; provare con prezzo −20% e la parte ferma.
+47. **Elenco dei titoli di Alpaca incompleto** (134, misura del 22 dicembre): `/v2/assets` (attivi e non attivi) non restituisce società uscite (TWTR, FRC,
+    SIVB, ATVI, MRO, PXD...) e nemmeno alcune ancora quotate (ROKU, AVB, EQR, QRVO: chieste una per una risultano «inactive», ma non sono in nessuno
+    dei due elenchi); ET è passato alla borsa del Texas (TXSE), fuori dal filtro `BORSE`. Delle 500 più scambiate ne mancano dal 13,6% (2016) al 3,9%
+    (2024). Tocca `dati_comuni.elenco_titoli`, `universo_mensile` e chi li usa (la 13 nel paper). Cercare: simboli presi da un elenco del broker
+    invece che dalle barre; rimedio della 134: chiedere le barre di tutti i simboli da 1 a 4 lettere e legare ogni simbolo alla società giusta.
