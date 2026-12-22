@@ -441,3 +441,21 @@ Stime nostre, non misure (guadagno atteso = punti l'anno sul conto sopra lo SPY 
 * **Curva dei futures sulla volatilità (corto VXX, lungo VIXM)**: stesso segnale di 34, 41 e 58. In coda.
 * **Offerte di riacquisto con precedenza ai piccoli lotti** (forum): l'elenco sta nei documenti SEC, bloccati.
 * Video (tre ricerche su youtube.com il 22 dicembre: SPAC, acquisti dei dirigenti, revisioni delle stime): nessuna regola completa di entrata e uscita, nessuna regola presa da lì (per esempio `youtube.com/watch?v=ltYQnEgPnq4`, SPAC; `youtube.com/watch?v=GcoTiTBrYMY`, «Following the Insiders»).
+
+## 22 dicembre 2026, metà giornata: giro dello scout (prove 134-139 con regole)
+Stime nostre, non misure (guadagno atteso = punti l'anno sul conto sopra lo SPY se riesce × probabilità). Cercato in registro, leve ed elenco per autore, titolo e parola (Wilcox, massimo, stop mobile, Savor, annunci, vendite fiscali, gennaio, oro di notte, blocco, FNSPID, Tetlock). Nessun rendimento né segnale guardato. Dati controllati: date dei comunicati da ALFRED rispondono; FNSPID risponde (date quasi sempre senza ora). Video (due ricerche su youtube.com: trend sui nuovi massimi, oro di notte; una sulle vendite fiscali): nessuna regola completa, nessuna regola presa da lì (per esempio `youtube.com/watch?v=kpEH5bD1h4Q`, `youtube.com/watch?v=AofDVmSjQjY`).
+
+| Prova | Idea (fonte) | Guadagno atteso (stima) | Regole |
+|---|---|---|---|
+| 134 | Tendenza azione per azione con stop che sale (Wilcox e Crittenden 2005; Zarattini, Pagani, Wilcox 2025); nei ribassi il conto si svuota da solo | circa 0,7 (5 punti, probabilità 0,14) | `ricerca/prova_134/REGOLE.md` |
+| 135 | Leva solo nei giorni di prezzi, lavoro e banca centrale (Savor e Wilson 2013) | circa 0,6 (3 punti, probabilità 0,20) | `ricerca/prova_135/REGOLE.md` |
+| 136 | Rimbalzo di gennaio dei venduti per le tasse, azioni piccole e fondi chiusi (Starks, Yong, Zheng 2006); la finestra 2026 parte il 24/12 | circa 0,4 (2,5 punti, probabilità 0,15) | `ricerca/prova_136/REGOLE.md` |
+| 137 | Oro di notte, anche sopra lo SPY (Blose e altri 2018); l'oro aiuta nei ribassi | circa 0,25 (2,5 punti, probabilità 0,10; i costi sono il punto debole) | `ricerca/prova_137/REGOLE.md` |
+| 138 | Corto alla fine del blocco a 180 giorni (Field e Hanka 2001) | circa 0,15 (2 punti, probabilità 0,08; prestito difficile) | `ricerca/prova_138/REGOLE.md` |
+| 139 | Notizie vecchie contro nuove (Tetlock 2011; Chan 2003), archivio FNSPID, con controllo dell'archivio come primo passo | circa 0,15 (4 punti, probabilità 0,04; niente periodo chiuso) | `ricerca/prova_139/REGOLE.md` |
+
+**Scartate o in coda (motivo)**
+* **Curva dei futures sulla volatilità**: nessun perché nuovo rispetto a 34, 41 e 58. In coda.
+* **SPY a leva dentro il fondo più oro fisso** (Asness 1996): vicina a 95 e 61, scommessa sull'oro già visto salire; resta solo come confronto V6 della 137.
+* **Reti e alberi sui prezzi** (Krauss e altri 2017): già 29 e 93 (negative anche senza costi).
+* **Settimana della scadenza delle opzioni**: già fra le famiglie della 20.
