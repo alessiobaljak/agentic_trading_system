@@ -163,9 +163,15 @@ def verifica_periodo_chiuso():
         assert pd.to_datetime(d["data"]).max() <= pd.Timestamp("2024-12-31"), f.name
     assert SERIE.index.max() <= pd.Timestamp("2024-12-31")
     r = pd.read_csv(RIS / "riepilogo.csv").set_index(["nome", "periodo"])
-    assert not r.loc[("V3", "2016-2024"), "criterio"]                # quindi il periodo chiuso non si apre
-    assert not (QUI / "dati_chiuso").exists()
-    assert "142" not in json.loads((QUI.parent / "aperture.json").read_text(encoding="utf-8"))
+    assert not r.loc[("V3", "2016-2024"), "criterio"]                # aperto solo come eccezione, per decisione del proprietario (22/12/2026)
+    aperture = json.loads((QUI.parent / "aperture.json").read_text(encoding="utf-8"))
+    assert "come eccezione" in aperture["142"]["motivo"]
+    # nel periodo chiuso solo V3, una volta sola, con i numeri del rapporto
+    righe = [x for x in csv.DictReader((QUI / "varianti.csv").open(encoding="utf-8")) if x["periodo"] == "2025-2026"]
+    assert [x["variante"] for x in righe] == ["V3"]
+    g = pd.read_csv(RIS / "chiuso_2025_2026_giornaliero.csv", index_col=0, parse_dates=True)
+    assert g.index.min() == pd.Timestamp("2025-01-02") and g.index.max() == pd.Timestamp("2026-12-11") and len(g) == 488
+    assert abs(P.annuo(g["V3"]) - float(righe[0]["annuo_conto"])) < 1e-4 and abs(P.discesa(g["V3"]) - float(righe[0]["discesa"])) < 1e-4
 
 
 def verifica_registro():

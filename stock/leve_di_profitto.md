@@ -459,3 +459,4 @@ Stime nostre, non misure (guadagno atteso = punti l'anno sul conto sopra lo SPY 
 * **SPY a leva dentro il fondo più oro fisso** (Asness 1996): vicina a 95 e 61, scommessa sull'oro già visto salire; resta solo come confronto V6 della 137.
 * **Reti e alberi sui prezzi** (Krauss e altri 2017): già 29 e 93 (negative anche senza costi).
 * **Settimana della scadenza delle opzioni**: già fra le famiglie della 20.
+* **Chiusa il 22 dicembre 2026: rotazione fra fondi a leva dei forum (142)**. 66,7% l'anno negli anni in cui è stata tarata, 10,1% contro 11,1% dello SPY nel 2025-2026 con discesa quasi doppia. Con la 121 e la 123 è la terza regola a leva che nel 2025-2026 non batte lo SPY a parità di rischio.

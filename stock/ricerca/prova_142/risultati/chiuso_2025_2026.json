@@ -1,0 +1,83 @@
+{
+ "misure": {
+  "giorni": 488,
+  "annuo": 0.1014120995165122,
+  "discesa": -0.34626638810939947,
+  "annuo_spy": 0.11144181151056731,
+  "discesa_spy": -0.18755248678891523,
+  "sharpe": 0.3419741371830923,
+  "t": 0.6239847452833646,
+  "p_fortuna": 0.7363747200090083,
+  "p_spy": 0.41120167944561287,
+  "sharpe_spy": 0.46338622513553285,
+  "anni_neg": "2026",
+  "esame": false,
+  "motivi": "anni non positivi 2026; t robusto 0.62 sotto 3; probabilita' 0.74 sotto 0,80",
+  "criterio": false,
+  "beta": 1.9452380825191034,
+  "giorni_spy_sotto_2": 13,
+  "media_quei_giorni": -0.04245886754341185,
+  "media_spy_quei_giorni": -0.032881285405156106,
+  "operazioni_anno": 63.0,
+  "costi_anno": 0.010139597870186659
+ },
+ "anni": {
+  "2025": 0.374600922504039,
+  "2026": -0.12287887061704239
+ },
+ "anni_spy": {
+  "2025": 0.17719048490085187,
+  "2026": 0.0423492897395763
+ },
+ "fondi": [
+  {
+   "fondo": "TQQQ",
+   "giorni": 417,
+   "somma_rendimenti_conto": 0.274264496401899,
+   "somma_spy": 0.1999516206351325
+  },
+  {
+   "fondo": "TECL",
+   "giorni": 13,
+   "somma_rendimenti_conto": 0.2313920885340336,
+   "somma_spy": 0.08025807388958628
+  },
+  {
+   "fondo": "SQQQ",
+   "giorni": 26,
+   "somma_rendimenti_conto": -0.07736839771770021,
+   "somma_spy": -0.00792812057293757
+  },
+  {
+   "fondo": "TLT",
+   "giorni": 14,
+   "somma_rendimenti_conto": -0.028987369999995627,
+   "somma_spy": -0.03641023302168933
+  },
+  {
+   "fondo": "UVXY",
+   "giorni": 18,
+   "somma_rendimenti_conto": -0.04712888250263958,
+   "somma_spy": -0.0011393761641154132
+  }
+ ],
+ "a_caso": {
+  "annuo": {
+   "vero": 0.09463053383056019,
+   "mediana_caso": 0.08944494681182635,
+   "percentile": 0.512
+  },
+  "discesa": {
+   "vero": -0.34626638810939947,
+   "mediana_caso": -0.39963631311977266,
+   "percentile": 0.844
+  },
+  "sharpe": {
+   "vero": 0.32719571956467935,
+   "mediana_caso": 0.3213489480342189,
+   "percentile": 0.51
+  }
+ },
+ "conto_da_10000": 12056.915135975994,
+ "spy_da_10000": 12270.436658245872
+}

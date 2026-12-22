@@ -338,5 +338,9 @@
  "136": {
   "motivo": "V1 passa il criterio del proprietario sullo sviluppo (+16,6% contro +14,4% dello SPY, discesa uguale -33,7%); l'esame non passa (t 2,62, 2022 negativo). Apertura chiesta dal brief della prova 136.",
   "data": "2026-12-22T13:04:50.869366+00:00"
+ },
+ "142": {
+  "motivo": "decisione del proprietario del 22 dicembre 2026 («Apri periodo chiuso 142»), come eccezione: V3 passa esame e revisione (PASS tecnico) ma non il criterio sulla discesa; versione V3 fissata in prova_142/REGOLE.md; lettura fissata in CHIUSO_TUTTE.md prima dell'apertura",
+  "data": "2026-12-22T21:05:42.641587+00:00"
  }
 }

@@ -4,7 +4,7 @@
 * **Esame (2016-2024): passano V1, V2, V3 (la versione fissata) e V5. Non passano V4 e V6** (2018 negativo).
 * **Criterio del proprietario: non passa nessuna variante.** Tutte rendono più dello SPY, ma tutte hanno una discesa peggiore (V3 -48,5%
   contro -33,7%; V6 -33,74% contro -33,72%, peggiore di 0,02 punti: la regola letta alla lettera dice no).
-* **Periodo chiuso non aperto**: la versione fissata (V3) non passa il criterio. Nessun dato dal 2025 scaricato.
+* **Periodo chiuso non aperto**: la versione fissata (V3) non passa il criterio. Nessun dato dal 2025 scaricato. **Aggiornamento del 22 dicembre, sera**: aperto dal proprietario come eccezione, non regge (`CHIUSO_2025_2026.md`).
 * 6 varianti più il controllo a caso (su V1 e V3). Registro: `varianti.csv`.
 * Non vuol dire «strategia valida»: la credibilità la giudica il revisore.
 
