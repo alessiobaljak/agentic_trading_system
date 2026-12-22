@@ -1,0 +1,1457 @@
+{
+ "1_rilancio_programma_max_scarto": {
+  "V1": 4.9993802396508524e-09,
+  "V2": 4.99938012862855e-09,
+  "V3": 4.991887020064367e-09,
+  "V4": 4.999380350673155e-09,
+  "V5": 4.9992776966767405e-09,
+  "V6": 4.998023278015781e-09
+ },
+ "2_segnali_diversi_dal_salvato_dal_2012": {
+  "base": 0,
+  "senza_uvxy": 0,
+  "senza_leva": 0
+ },
+ "2_conto_revisore_max_scarto_2016_2024": {
+  "V1": 4.9993802396508524e-09,
+  "V3": 4.991006521265495e-09,
+  "V4": 4.99938012862855e-09,
+  "V5": 4.9903103676272875e-09,
+  "V6": 4.998023278015781e-09
+ },
+ "2_esame": {
+  "V1": {
+   "annuo": 1.2634,
+   "discesa": -0.6381,
+   "sharpe_oltre_contanti": 1.507,
+   "t_robusto": 4.83,
+   "t_col_tetto": 4.52,
+   "rapporto": 1.144,
+   "prob_batte_spy": 0.995,
+   "sharpe_spy": 0.734,
+   "anni_non_positivi_somma": [],
+   "anni_non_positivi_composto": [
+    2018
+   ],
+   "anno_2018_composto_oltre_contanti": -0.0353,
+   "passa_esame": true,
+   "criterio": false
+  },
+  "V3": {
+   "annuo": 0.6673,
+   "discesa": -0.4847,
+   "sharpe_oltre_contanti": 1.467,
+   "t_robusto": 4.66,
+   "t_col_tetto": 4.4,
+   "rapporto": 1.123,
+   "prob_batte_spy": 0.99,
+   "sharpe_spy": 0.734,
+   "anni_non_positivi_somma": [],
+   "anni_non_positivi_composto": [
+    2018
+   ],
+   "anno_2018_composto_oltre_contanti": -0.0112,
+   "passa_esame": true,
+   "criterio": false
+  },
+  "V4": {
+   "annuo": 0.7837,
+   "discesa": -0.6564,
+   "sharpe_oltre_contanti": 1.212,
+   "t_robusto": 4.1,
+   "t_col_tetto": 3.63,
+   "rapporto": 1.274,
+   "prob_batte_spy": 0.946,
+   "sharpe_spy": 0.734,
+   "anni_non_positivi_somma": [
+    2018
+   ],
+   "anni_non_positivi_composto": [
+    2018
+   ],
+   "anno_2018_composto_oltre_contanti": -0.3166,
+   "passa_esame": false,
+   "criterio": false
+  },
+  "V5": {
+   "annuo": 0.3944,
+   "discesa": -0.4126,
+   "sharpe_oltre_contanti": 1.349,
+   "t_robusto": 4.34,
+   "t_col_tetto": 4.04,
+   "rapporto": 1.15,
+   "prob_batte_spy": 0.973,
+   "sharpe_spy": 0.734,
+   "anni_non_positivi_somma": [],
+   "anni_non_positivi_composto": [
+    2018
+   ],
+   "anno_2018_composto_oltre_contanti": -0.028,
+   "passa_esame": true,
+   "criterio": false
+  },
+  "V6": {
+   "annuo": 0.2493,
+   "discesa": -0.3374,
+   "sharpe_oltre_contanti": 1.052,
+   "t_robusto": 3.4,
+   "t_col_tetto": 3.15,
+   "rapporto": 1.165,
+   "prob_batte_spy": 0.841,
+   "sharpe_spy": 0.734,
+   "anni_non_positivi_somma": [
+    2018
+   ],
+   "anni_non_positivi_composto": [
+    2018
+   ],
+   "anno_2018_composto_oltre_contanti": -0.1209,
+   "passa_esame": false,
+   "criterio": false
+  }
+ },
+ "2_esame_fette_V3": {
+  "2016-2021": {
+   "annuo": 0.7606,
+   "discesa": -0.4847,
+   "sharpe_oltre_contanti": 1.643,
+   "t_robusto": 4.2,
+   "t_col_tetto": 4.02,
+   "rapporto": 1.088,
+   "prob_batte_spy": 0.964,
+   "sharpe_spy": 0.923,
+   "anni_non_positivi_somma": [],
+   "anni_non_positivi_composto": [
+    2018
+   ],
+   "anno_2018_composto_oltre_contanti": -0.0112,
+   "passa_esame": true,
+   "criterio": false
+  },
+  "2022-2024": {
+   "annuo": 0.4946,
+   "discesa": -0.3321,
+   "sharpe_oltre_contanti": 1.119,
+   "t_robusto": 2.13,
+   "t_col_tetto": 1.93,
+   "rapporto": 1.211,
+   "prob_batte_spy": 0.932,
+   "sharpe_spy": 0.344,
+   "anni_non_positivi_somma": [],
+   "anni_non_positivi_composto": [],
+   "anno_2018_composto_oltre_contanti": NaN,
+   "passa_esame": false,
+   "criterio": false
+  },
+  "2012-2015": {
+   "annuo": 0.4428,
+   "discesa": -0.2534,
+   "sharpe_oltre_contanti": 1.4,
+   "t_robusto": 2.97,
+   "t_col_tetto": 2.8,
+   "rapporto": 1.13,
+   "prob_batte_spy": 0.683,
+   "sharpe_spy": 1.174,
+   "anni_non_positivi_somma": [],
+   "anni_non_positivi_composto": [
+    2015
+   ],
+   "anno_2018_composto_oltre_contanti": NaN,
+   "passa_esame": false,
+   "criterio": false
+  }
+ },
+ "2_esame_fette_V1": {
+  "2016-2021": {
+   "annuo": 1.4542,
+   "discesa": -0.6381,
+   "sharpe_oltre_contanti": 1.67,
+   "t_robusto": 4.38,
+   "t_col_tetto": 4.09,
+   "rapporto": 1.148,
+   "prob_batte_spy": 0.978,
+   "sharpe_spy": 0.923,
+   "anni_non_positivi_somma": [],
+   "anni_non_positivi_composto": [
+    2018
+   ],
+   "anno_2018_composto_oltre_contanti": -0.0353,
+   "passa_esame": true,
+   "criterio": false
+  },
+  "2022-2024": {
+   "annuo": 0.9241,
+   "discesa": -0.5856,
+   "sharpe_oltre_contanti": 1.209,
+   "t_robusto": 2.23,
+   "t_col_tetto": 2.09,
+   "rapporto": 1.142,
+   "prob_batte_spy": 0.948,
+   "sharpe_spy": 0.344,
+   "anni_non_positivi_somma": [],
+   "anni_non_positivi_composto": [],
+   "anno_2018_composto_oltre_contanti": NaN,
+   "passa_esame": false,
+   "criterio": false
+  }
+ },
+ "2_spy": {
+  "annuo": 0.1441,
+  "discesa": -0.3372
+ },
+ "4_sensibilita": {
+  "n=8": {
+   "V3": {
+    "annuo": 0.6014,
+    "discesa": -0.4892,
+    "sharpe_oltre_contanti": 1.353,
+    "t_robusto": 4.14,
+    "prob_batte_spy": 0.97,
+    "anni_non_positivi_somma": [
+     2018
+    ],
+    "passa_esame": false,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.074,
+    "discesa": -0.6507,
+    "sharpe_oltre_contanti": 1.373,
+    "passa_esame": false
+   }
+  },
+  "n=9": {
+   "V3": {
+    "annuo": 0.6311,
+    "discesa": -0.4847,
+    "sharpe_oltre_contanti": 1.403,
+    "t_robusto": 4.42,
+    "prob_batte_spy": 0.982,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.164,
+    "discesa": -0.6381,
+    "sharpe_oltre_contanti": 1.438,
+    "passa_esame": true
+   }
+  },
+  "n=11": {
+   "V3": {
+    "annuo": 0.6189,
+    "discesa": -0.4996,
+    "sharpe_oltre_contanti": 1.425,
+    "t_robusto": 4.38,
+    "prob_batte_spy": 0.981,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.1285,
+    "discesa": -0.6805,
+    "sharpe_oltre_contanti": 1.45,
+    "passa_esame": true
+   }
+  },
+  "n=12": {
+   "V3": {
+    "annuo": 0.6309,
+    "discesa": -0.4996,
+    "sharpe_oltre_contanti": 1.447,
+    "t_robusto": 4.45,
+    "prob_batte_spy": 0.984,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.1611,
+    "discesa": -0.6805,
+    "sharpe_oltre_contanti": 1.473,
+    "passa_esame": true
+   }
+  },
+  "alto_t=63.2": {
+   "V3": {
+    "annuo": 0.4288,
+    "discesa": -0.4406,
+    "sharpe_oltre_contanti": 1.037,
+    "t_robusto": 3.45,
+    "prob_batte_spy": 0.844,
+    "anni_non_positivi_somma": [
+     2018
+    ],
+    "passa_esame": false,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 0.6309,
+    "discesa": -0.6155,
+    "sharpe_oltre_contanti": 0.992,
+    "passa_esame": false
+   }
+  },
+  "alto_t=71.10000000000001": {
+   "V3": {
+    "annuo": 0.578,
+    "discesa": -0.4869,
+    "sharpe_oltre_contanti": 1.299,
+    "t_robusto": 4.08,
+    "prob_batte_spy": 0.962,
+    "anni_non_positivi_somma": [
+     2018
+    ],
+    "passa_esame": false,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.0089,
+    "discesa": -0.643,
+    "sharpe_oltre_contanti": 1.3,
+    "passa_esame": true
+   }
+  },
+  "alto_t=86.9": {
+   "V3": {
+    "annuo": 0.536,
+    "discesa": -0.5077,
+    "sharpe_oltre_contanti": 1.288,
+    "t_robusto": 4.23,
+    "prob_batte_spy": 0.962,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 0.9504,
+    "discesa": -0.6685,
+    "sharpe_oltre_contanti": 1.332,
+    "passa_esame": true
+   }
+  },
+  "alto_t=94.8": {
+   "V3": {
+    "annuo": 0.536,
+    "discesa": -0.5077,
+    "sharpe_oltre_contanti": 1.288,
+    "t_robusto": 4.23,
+    "prob_batte_spy": 0.962,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 0.9504,
+    "discesa": -0.6685,
+    "sharpe_oltre_contanti": 1.332,
+    "passa_esame": true
+   }
+  },
+  "alto_s=64.0": {
+   "V3": {
+    "annuo": 0.4299,
+    "discesa": -0.4836,
+    "sharpe_oltre_contanti": 1.039,
+    "t_robusto": 3.38,
+    "prob_batte_spy": 0.84,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 0.6382,
+    "discesa": -0.6381,
+    "sharpe_oltre_contanti": 1.001,
+    "passa_esame": true
+   }
+  },
+  "alto_s=72.0": {
+   "V3": {
+    "annuo": 0.6238,
+    "discesa": -0.4847,
+    "sharpe_oltre_contanti": 1.395,
+    "t_robusto": 4.5,
+    "prob_batte_spy": 0.983,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.1531,
+    "discesa": -0.6381,
+    "sharpe_oltre_contanti": 1.421,
+    "passa_esame": true
+   }
+  },
+  "alto_s=88.0": {
+   "V3": {
+    "annuo": 0.668,
+    "discesa": -0.4847,
+    "sharpe_oltre_contanti": 1.474,
+    "t_robusto": 4.72,
+    "prob_batte_spy": 0.991,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.2705,
+    "discesa": -0.6381,
+    "sharpe_oltre_contanti": 1.518,
+    "passa_esame": true
+   }
+  },
+  "alto_s=96.0": {
+   "V3": {
+    "annuo": 0.668,
+    "discesa": -0.4847,
+    "sharpe_oltre_contanti": 1.474,
+    "t_robusto": 4.72,
+    "prob_batte_spy": 0.991,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.2705,
+    "discesa": -0.6381,
+    "sharpe_oltre_contanti": 1.518,
+    "passa_esame": true
+   }
+  },
+  "basso_t=24.8": {
+   "V3": {
+    "annuo": 0.6332,
+    "discesa": -0.4801,
+    "sharpe_oltre_contanti": 1.444,
+    "t_robusto": 4.37,
+    "prob_batte_spy": 0.983,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.1583,
+    "discesa": -0.6576,
+    "sharpe_oltre_contanti": 1.459,
+    "passa_esame": true
+   }
+  },
+  "basso_t=27.900000000000002": {
+   "V3": {
+    "annuo": 0.6248,
+    "discesa": -0.4738,
+    "sharpe_oltre_contanti": 1.425,
+    "t_robusto": 4.35,
+    "prob_batte_spy": 0.981,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.1398,
+    "discesa": -0.6473,
+    "sharpe_oltre_contanti": 1.444,
+    "passa_esame": true
+   }
+  },
+  "basso_t=34.1": {
+   "V3": {
+    "annuo": 0.6529,
+    "discesa": -0.4591,
+    "sharpe_oltre_contanti": 1.42,
+    "t_robusto": 4.6,
+    "prob_batte_spy": 0.987,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.2045,
+    "discesa": -0.5753,
+    "sharpe_oltre_contanti": 1.468,
+    "passa_esame": true
+   }
+  },
+  "basso_t=37.199999999999996": {
+   "V3": {
+    "annuo": 0.6445,
+    "discesa": -0.4038,
+    "sharpe_oltre_contanti": 1.385,
+    "t_robusto": 4.77,
+    "prob_batte_spy": 0.987,
+    "anni_non_positivi_somma": [
+     2022
+    ],
+    "passa_esame": false,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.1998,
+    "discesa": -0.5671,
+    "sharpe_oltre_contanti": 1.462,
+    "passa_esame": true
+   }
+  },
+  "basso_spy=24.0": {
+   "V3": {
+    "annuo": 0.6985,
+    "discesa": -0.4847,
+    "sharpe_oltre_contanti": 1.517,
+    "t_robusto": 4.88,
+    "prob_batte_spy": 0.994,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.3538,
+    "discesa": -0.6381,
+    "sharpe_oltre_contanti": 1.566,
+    "passa_esame": true
+   }
+  },
+  "basso_spy=27.0": {
+   "V3": {
+    "annuo": 0.6985,
+    "discesa": -0.4847,
+    "sharpe_oltre_contanti": 1.517,
+    "t_robusto": 4.88,
+    "prob_batte_spy": 0.994,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.3538,
+    "discesa": -0.6381,
+    "sharpe_oltre_contanti": 1.566,
+    "passa_esame": true
+   }
+  },
+  "basso_spy=33.0": {
+   "V3": {
+    "annuo": 0.6246,
+    "discesa": -0.4912,
+    "sharpe_oltre_contanti": 1.372,
+    "t_robusto": 4.46,
+    "prob_batte_spy": 0.981,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.1454,
+    "discesa": -0.6435,
+    "sharpe_oltre_contanti": 1.417,
+    "passa_esame": true
+   }
+  },
+  "basso_spy=36.0": {
+   "V3": {
+    "annuo": 0.5931,
+    "discesa": -0.467,
+    "sharpe_oltre_contanti": 1.321,
+    "t_robusto": 4.45,
+    "prob_batte_spy": 0.976,
+    "anni_non_positivi_somma": [
+     2022
+    ],
+    "passa_esame": false,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.0712,
+    "discesa": -0.6026,
+    "sharpe_oltre_contanti": 1.375,
+    "passa_esame": true
+   }
+  },
+  "lunga=160": {
+   "V3": {
+    "annuo": 0.5953,
+    "discesa": -0.4847,
+    "sharpe_oltre_contanti": 1.354,
+    "t_robusto": 4.12,
+    "prob_batte_spy": 0.97,
+    "anni_non_positivi_somma": [
+     2018
+    ],
+    "passa_esame": false,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.0658,
+    "discesa": -0.6563,
+    "sharpe_oltre_contanti": 1.371,
+    "passa_esame": false
+   }
+  },
+  "lunga=180": {
+   "V3": {
+    "annuo": 0.6392,
+    "discesa": -0.4847,
+    "sharpe_oltre_contanti": 1.422,
+    "t_robusto": 4.45,
+    "prob_batte_spy": 0.984,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.1789,
+    "discesa": -0.6381,
+    "sharpe_oltre_contanti": 1.45,
+    "passa_esame": true
+   }
+  },
+  "lunga=220": {
+   "V3": {
+    "annuo": 0.6301,
+    "discesa": -0.5277,
+    "sharpe_oltre_contanti": 1.4,
+    "t_robusto": 4.29,
+    "prob_batte_spy": 0.979,
+    "anni_non_positivi_somma": [
+     2018
+    ],
+    "passa_esame": false,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.15,
+    "discesa": -0.714,
+    "sharpe_oltre_contanti": 1.427,
+    "passa_esame": true
+   }
+  },
+  "lunga=240": {
+   "V3": {
+    "annuo": 0.5951,
+    "discesa": -0.5306,
+    "sharpe_oltre_contanti": 1.341,
+    "t_robusto": 4.12,
+    "prob_batte_spy": 0.968,
+    "anni_non_positivi_somma": [
+     2018
+    ],
+    "passa_esame": false,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.0585,
+    "discesa": -0.7192,
+    "sharpe_oltre_contanti": 1.36,
+    "passa_esame": false
+   }
+  },
+  "corta=16": {
+   "V3": {
+    "annuo": 0.6383,
+    "discesa": -0.4847,
+    "sharpe_oltre_contanti": 1.418,
+    "t_robusto": 4.48,
+    "prob_batte_spy": 0.984,
+    "anni_non_positivi_somma": [
+     2018
+    ],
+    "passa_esame": false,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.1637,
+    "discesa": -0.6542,
+    "sharpe_oltre_contanti": 1.444,
+    "passa_esame": true
+   }
+  },
+  "corta=18": {
+   "V3": {
+    "annuo": 0.6368,
+    "discesa": -0.4847,
+    "sharpe_oltre_contanti": 1.42,
+    "t_robusto": 4.44,
+    "prob_batte_spy": 0.984,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.172,
+    "discesa": -0.6381,
+    "sharpe_oltre_contanti": 1.449,
+    "passa_esame": true
+   }
+  },
+  "corta=22": {
+   "V3": {
+    "annuo": 0.6598,
+    "discesa": -0.4847,
+    "sharpe_oltre_contanti": 1.456,
+    "t_robusto": 4.63,
+    "prob_batte_spy": 0.989,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.2443,
+    "discesa": -0.6381,
+    "sharpe_oltre_contanti": 1.495,
+    "passa_esame": true
+   }
+  },
+  "corta=24": {
+   "V3": {
+    "annuo": 0.6257,
+    "discesa": -0.4847,
+    "sharpe_oltre_contanti": 1.402,
+    "t_robusto": 4.38,
+    "prob_batte_spy": 0.981,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V1": {
+    "annuo": 1.1552,
+    "discesa": -0.6381,
+    "sharpe_oltre_contanti": 1.436,
+    "passa_esame": true
+   }
+  },
+  "soglie_rsi_-8_punti": {
+   "V3": {
+    "annuo": 0.5397,
+    "discesa": -0.3809,
+    "sharpe_oltre_contanti": 1.285,
+    "t_robusto": 3.99,
+    "prob_batte_spy": 0.958,
+    "anni_non_positivi_somma": [
+     2022
+    ],
+    "passa_esame": false,
+    "criterio": false
+   }
+  },
+  "soglie_rsi_-4_punti": {
+   "V3": {
+    "annuo": 0.506,
+    "discesa": -0.4824,
+    "sharpe_oltre_contanti": 1.235,
+    "t_robusto": 3.78,
+    "prob_batte_spy": 0.935,
+    "anni_non_positivi_somma": [
+     2022
+    ],
+    "passa_esame": false,
+    "criterio": false
+   }
+  },
+  "soglie_rsi_+4_punti": {
+   "V3": {
+    "annuo": 0.5485,
+    "discesa": -0.4832,
+    "sharpe_oltre_contanti": 1.273,
+    "t_robusto": 4.22,
+    "prob_batte_spy": 0.962,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   }
+  },
+  "soglie_rsi_+8_punti": {
+   "V3": {
+    "annuo": 0.4261,
+    "discesa": -0.5522,
+    "sharpe_oltre_contanti": 1.054,
+    "t_robusto": 3.71,
+    "prob_batte_spy": 0.864,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   }
+  },
+  "finestre_tutte_x0.8": {
+   "V3": {
+    "annuo": 0.5232,
+    "discesa": -0.5276,
+    "sharpe_oltre_contanti": 1.222,
+    "t_robusto": 3.53,
+    "prob_batte_spy": 0.92,
+    "anni_non_positivi_somma": [
+     2018
+    ],
+    "passa_esame": false,
+    "criterio": false
+   }
+  },
+  "finestre_tutte_x0.9": {
+   "V3": {
+    "annuo": 0.5785,
+    "discesa": -0.4847,
+    "sharpe_oltre_contanti": 1.319,
+    "t_robusto": 4.03,
+    "prob_batte_spy": 0.963,
+    "anni_non_positivi_somma": [],
+    "passa_esame": true,
+    "criterio": false
+   }
+  },
+  "finestre_tutte_x1.1": {
+   "V3": {
+    "annuo": 0.579,
+    "discesa": -0.5424,
+    "sharpe_oltre_contanti": 1.349,
+    "t_robusto": 4.0,
+    "prob_batte_spy": 0.963,
+    "anni_non_positivi_somma": [
+     2018
+    ],
+    "passa_esame": false,
+    "criterio": false
+   }
+  },
+  "finestre_tutte_x1.2": {
+   "V3": {
+    "annuo": 0.5279,
+    "discesa": -0.5453,
+    "sharpe_oltre_contanti": 1.261,
+    "t_robusto": 3.68,
+    "prob_batte_spy": 0.934,
+    "anni_non_positivi_somma": [
+     2018,
+     2022
+    ],
+    "passa_esame": false,
+    "criterio": false
+   }
+  }
+ },
+ "5_ora_ordine": {
+  "V1_apertura_t+1": {
+   "annuo": 1.2634,
+   "discesa": -0.6381,
+   "sharpe_oltre_contanti": 1.507,
+   "t_robusto": 4.83,
+   "t_col_tetto": 4.52,
+   "rapporto": 1.144,
+   "prob_batte_spy": 0.995,
+   "sharpe_spy": 0.734,
+   "anni_non_positivi_somma": [],
+   "anni_non_positivi_composto": [
+    2018
+   ],
+   "anno_2018_composto_oltre_contanti": -0.0353,
+   "passa_esame": true,
+   "criterio": false
+  },
+  "V3_apertura_t+1": {
+   "annuo": 0.6673,
+   "discesa": -0.4847,
+   "sharpe_oltre_contanti": 1.467,
+   "t_robusto": 4.66,
+   "t_col_tetto": 4.4,
+   "rapporto": 1.123,
+   "prob_batte_spy": 0.99,
+   "sharpe_spy": 0.734,
+   "anni_non_positivi_somma": [],
+   "anni_non_positivi_composto": [
+    2018
+   ],
+   "anno_2018_composto_oltre_contanti": -0.0112,
+   "passa_esame": true,
+   "criterio": false
+  },
+  "V1_chiusura_t+1": {
+   "annuo": 0.6701,
+   "discesa": -0.7764,
+   "sharpe_oltre_contanti": 1.066,
+   "t_robusto": 3.19,
+   "t_col_tetto": 3.19,
+   "rapporto": 0.994,
+   "prob_batte_spy": 0.841,
+   "sharpe_spy": 0.734,
+   "anni_non_positivi_somma": [
+    2022
+   ],
+   "anni_non_positivi_composto": [
+    2018,
+    2022
+   ],
+   "anno_2018_composto_oltre_contanti": -0.176,
+   "passa_esame": false,
+   "criterio": false
+  },
+  "V3_chiusura_t+1": {
+   "annuo": 0.4434,
+   "discesa": -0.5526,
+   "sharpe_oltre_contanti": 1.104,
+   "t_robusto": 3.24,
+   "t_col_tetto": 3.24,
+   "rapporto": 0.961,
+   "prob_batte_spy": 0.86,
+   "sharpe_spy": 0.734,
+   "anni_non_positivi_somma": [
+    2018,
+    2022
+   ],
+   "anni_non_positivi_composto": [
+    2018,
+    2022
+   ],
+   "anno_2018_composto_oltre_contanti": -0.0793,
+   "passa_esame": false,
+   "criterio": false
+  },
+  "V1_apertura_t+2": {
+   "annuo": 1.0885,
+   "discesa": -0.7413,
+   "sharpe_oltre_contanti": 1.378,
+   "t_robusto": 4.4,
+   "t_col_tetto": 4.13,
+   "rapporto": 1.136,
+   "prob_batte_spy": 0.983,
+   "sharpe_spy": 0.734,
+   "anni_non_positivi_somma": [
+    2022
+   ],
+   "anni_non_positivi_composto": [
+    2022
+   ],
+   "anno_2018_composto_oltre_contanti": 0.4257,
+   "passa_esame": false,
+   "criterio": false
+  },
+  "V3_apertura_t+2": {
+   "annuo": 0.6077,
+   "discesa": -0.5161,
+   "sharpe_oltre_contanti": 1.374,
+   "t_robusto": 4.28,
+   "t_col_tetto": 4.12,
+   "rapporto": 1.078,
+   "prob_batte_spy": 0.977,
+   "sharpe_spy": 0.734,
+   "anni_non_positivi_somma": [
+    2022
+   ],
+   "anni_non_positivi_composto": [
+    2022
+   ],
+   "anno_2018_composto_oltre_contanti": 0.1879,
+   "passa_esame": false,
+   "criterio": false
+  },
+  "V1_15:45_t+1": {
+   "annuo": 0.75,
+   "discesa": -0.7281,
+   "sharpe_oltre_contanti": 1.136,
+   "t_robusto": 3.6,
+   "t_col_tetto": 3.4,
+   "rapporto": 1.117,
+   "prob_batte_spy": 0.902,
+   "sharpe_spy": 0.734,
+   "anni_non_positivi_somma": [
+    2022
+   ],
+   "anni_non_positivi_composto": [
+    2018,
+    2022
+   ],
+   "anno_2018_composto_oltre_contanti": -0.1006,
+   "passa_esame": false,
+   "criterio": false
+  },
+  "V3_15:45_t+1": {
+   "annuo": 0.4674,
+   "discesa": -0.5157,
+   "sharpe_oltre_contanti": 1.148,
+   "t_robusto": 3.53,
+   "t_col_tetto": 3.44,
+   "rapporto": 1.053,
+   "prob_batte_spy": 0.898,
+   "sharpe_spy": 0.734,
+   "anni_non_positivi_somma": [
+    2022
+   ],
+   "anni_non_positivi_composto": [
+    2018,
+    2022
+   ],
+   "anno_2018_composto_oltre_contanti": -0.0506,
+   "passa_esame": false,
+   "criterio": false
+  },
+  "giorni_2016_2024_senza_barra_15_30": {
+   "SPXL": 0,
+   "SPY": 0,
+   "SQQQ": 0,
+   "TECL": 2,
+   "TLT": 0,
+   "TQQQ": 0,
+   "UVXY": 0
+  },
+  "file_prova_1545_contro_revisore": {
+   "max_scarto": 0.0,
+   "giorni_diversi_oltre_1e-6": 0
+  }
+ },
+ "6_costi": {
+  "x2": {
+   "V1": {
+    "annuo": 1.2146,
+    "discesa": -0.6424,
+    "sharpe_oltre_contanti": 1.475,
+    "t_robusto": 4.73,
+    "t_col_tetto": 4.42,
+    "rapporto": 1.143,
+    "prob_batte_spy": 0.993,
+    "sharpe_spy": 0.734,
+    "anni_non_positivi_somma": [],
+    "anni_non_positivi_composto": [
+     2018
+    ],
+    "anno_2018_composto_oltre_contanti": -0.0601,
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V3": {
+    "annuo": 0.6484,
+    "discesa": -0.4876,
+    "sharpe_oltre_contanti": 1.437,
+    "t_robusto": 4.56,
+    "t_col_tetto": 4.31,
+    "rapporto": 1.121,
+    "prob_batte_spy": 0.987,
+    "sharpe_spy": 0.734,
+    "anni_non_positivi_somma": [],
+    "anni_non_positivi_composto": [
+     2018
+    ],
+    "anno_2018_composto_oltre_contanti": -0.0238,
+    "passa_esame": true,
+    "criterio": false
+   }
+  },
+  "x3": {
+   "V1": {
+    "annuo": 1.1668,
+    "discesa": -0.6467,
+    "sharpe_oltre_contanti": 1.443,
+    "t_robusto": 4.62,
+    "t_col_tetto": 4.32,
+    "rapporto": 1.142,
+    "prob_batte_spy": 0.99,
+    "sharpe_spy": 0.734,
+    "anni_non_positivi_somma": [],
+    "anni_non_positivi_composto": [
+     2018
+    ],
+    "anno_2018_composto_oltre_contanti": -0.0842,
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V3": {
+    "annuo": 0.6298,
+    "discesa": -0.4906,
+    "sharpe_oltre_contanti": 1.408,
+    "t_robusto": 4.47,
+    "t_col_tetto": 4.22,
+    "rapporto": 1.119,
+    "prob_batte_spy": 0.983,
+    "sharpe_spy": 0.734,
+    "anni_non_positivi_somma": [],
+    "anni_non_positivi_composto": [
+     2018
+    ],
+    "anno_2018_composto_oltre_contanti": -0.0362,
+    "passa_esame": true,
+    "criterio": false
+   }
+  },
+  "x5": {
+   "V1": {
+    "annuo": 1.0743,
+    "discesa": -0.6557,
+    "sharpe_oltre_contanti": 1.379,
+    "t_robusto": 4.41,
+    "t_col_tetto": 4.13,
+    "rapporto": 1.139,
+    "prob_batte_spy": 0.983,
+    "sharpe_spy": 0.734,
+    "anni_non_positivi_somma": [],
+    "anni_non_positivi_composto": [
+     2018
+    ],
+    "anno_2018_composto_oltre_contanti": -0.1306,
+    "passa_esame": true,
+    "criterio": false
+   },
+   "V3": {
+    "annuo": 0.5933,
+    "discesa": -0.4963,
+    "sharpe_oltre_contanti": 1.35,
+    "t_robusto": 4.27,
+    "t_col_tetto": 4.05,
+    "rapporto": 1.114,
+    "prob_batte_spy": 0.974,
+    "sharpe_spy": 0.734,
+    "anni_non_positivi_somma": [],
+    "anni_non_positivi_composto": [
+     2018
+    ],
+    "anno_2018_composto_oltre_contanti": -0.0605,
+    "passa_esame": true,
+    "criterio": false
+   }
+  },
+  "x10": {
+   "V1": {
+    "annuo": 0.8599,
+    "discesa": -0.6773,
+    "sharpe_oltre_contanti": 1.217,
+    "t_robusto": 3.88,
+    "t_col_tetto": 3.65,
+    "rapporto": 1.127,
+    "prob_batte_spy": 0.942,
+    "sharpe_spy": 0.734,
+    "anni_non_positivi_somma": [
+     2018
+    ],
+    "anni_non_positivi_composto": [
+     2018
+    ],
+    "anno_2018_composto_oltre_contanti": -0.2366,
+    "passa_esame": false,
+    "criterio": false
+   },
+   "V3": {
+    "annuo": 0.5064,
+    "discesa": -0.5101,
+    "sharpe_oltre_contanti": 1.205,
+    "t_robusto": 3.78,
+    "t_col_tetto": 3.61,
+    "rapporto": 1.097,
+    "prob_batte_spy": 0.93,
+    "sharpe_spy": 0.734,
+    "anni_non_positivi_somma": [
+     2018
+    ],
+    "anni_non_positivi_composto": [
+     2018,
+     2022
+    ],
+    "anno_2018_composto_oltre_contanti": -0.1179,
+    "passa_esame": false,
+    "criterio": false
+   }
+  },
+  "V3_pareggio_prob_0_80_costo_per_lato": 0.00847,
+  "V3_costi_anno_regole": 0.01142
+ },
+ "7_alpaca": {
+  "V1_rendimenti_alpaca": {
+   "annuo": 1.2805,
+   "discesa": -0.6383,
+   "sharpe_oltre_contanti": 1.519,
+   "t_robusto": 4.86,
+   "t_col_tetto": 4.55,
+   "rapporto": 1.139,
+   "prob_batte_spy": 0.995,
+   "sharpe_spy": 0.744,
+   "anni_non_positivi_somma": [],
+   "anni_non_positivi_composto": [
+    2018
+   ],
+   "anno_2018_composto_oltre_contanti": -0.0358,
+   "passa_esame": true,
+   "criterio": false
+  },
+  "V3_rendimenti_alpaca": {
+   "annuo": 0.6735,
+   "discesa": -0.4851,
+   "sharpe_oltre_contanti": 1.477,
+   "t_robusto": 4.69,
+   "t_col_tetto": 4.43,
+   "rapporto": 1.122,
+   "prob_batte_spy": 0.99,
+   "sharpe_spy": 0.744,
+   "anni_non_positivi_somma": [],
+   "anni_non_positivi_composto": [
+    2018
+   ],
+   "anno_2018_composto_oltre_contanti": -0.0132,
+   "passa_esame": true,
+   "criterio": false
+  },
+  "segnali_alpaca_diversi_dal_2017": 4,
+  "V3_segnali_e_rendimenti_alpaca": {
+   "annuo": 0.6781,
+   "discesa": -0.4781,
+   "sharpe_oltre_contanti": 1.481,
+   "t_robusto": 4.73,
+   "t_col_tetto": 4.44,
+   "rapporto": 1.137,
+   "prob_batte_spy": 0.99,
+   "sharpe_spy": 0.744,
+   "anni_non_positivi_somma": [],
+   "anni_non_positivi_composto": [
+    2018
+   ],
+   "anno_2018_composto_oltre_contanti": -0.0538,
+   "passa_esame": true,
+   "criterio": false
+  }
+ },
+ "8_concentrazione": {
+  "V3_quota_guadagno_5_giorni_migliori": 0.171,
+  "V3_5_giorni_migliori": {
+   "2020-06-11": 0.2413,
+   "2022-02-24": 0.1742,
+   "2020-03-24": 0.17,
+   "2017-05-17": 0.16,
+   "2020-03-02": 0.107
+  },
+  "V3_annuo_senza_5_giorni_migliori": 0.5294,
+  "V3_quota_guadagno_3_mesi_migliori": 0.182,
+  "V3_3_mesi_migliori": {
+   "2020-06": 0.3796,
+   "2018-01": 0.3003,
+   "2020-08": 0.2853
+  },
+  "V3_annuo_senza_3_mesi_migliori": 0.5363,
+  "SPY_annuo_stessi_giorni": 0.1441,
+  "V1_quota_guadagno_5_giorni_migliori": 0.198
+ },
+ "8_operazioni_V1": {
+  "numero": 196,
+  "per_anno": 21.8,
+  "vinte": 0.592,
+  "profit_factor": 2.83,
+  "media_per_operazione": 0.0495,
+  "costo_per_operazione_andata_ritorno": 0.00102,
+  "per_fondo": {
+   "SPXL": {
+    "operazioni": 4.0,
+    "vinte": 0.0,
+    "somma_log": -0.1995,
+    "media": -0.0483
+   },
+   "SQQQ": {
+    "operazioni": 35.0,
+    "vinte": 19.0,
+    "somma_log": 0.7663,
+    "media": 0.0286
+   },
+   "TECL": {
+    "operazioni": 31.0,
+    "vinte": 17.0,
+    "somma_log": 0.8164,
+    "media": 0.0334
+   },
+   "TLT": {
+    "operazioni": 21.0,
+    "vinte": 11.0,
+    "somma_log": -0.0737,
+    "media": -0.0034
+   },
+   "TQQQ": {
+    "operazioni": 65.0,
+    "vinte": 43.0,
+    "somma_log": 3.9512,
+    "media": 0.0846
+   },
+   "UVXY": {
+    "operazioni": 40.0,
+    "vinte": 26.0,
+    "somma_log": 2.1471,
+    "media": 0.0609
+   }
+  },
+  "uvxy_migliori_5": [
+   {
+    "fondo": "UVXY",
+    "entrata": "2020-06-08",
+    "giorni": 4,
+    "netto": 0.4549
+   },
+   {
+    "fondo": "UVXY",
+    "entrata": "2020-08-27",
+    "giorni": 6,
+    "netto": 0.3946
+   },
+   {
+    "fondo": "UVXY",
+    "entrata": "2018-01-18",
+    "giorni": 8,
+    "netto": 0.2541
+   },
+   {
+    "fondo": "UVXY",
+    "entrata": "2017-05-08",
+    "giorni": 8,
+    "netto": 0.2258
+   },
+   {
+    "fondo": "UVXY",
+    "entrata": "2020-01-21",
+    "giorni": 4,
+    "netto": 0.2215
+   }
+  ],
+  "uvxy_peggiori_3": [
+   {
+    "fondo": "UVXY",
+    "entrata": "2021-07-15",
+    "giorni": 1,
+    "netto": -0.048
+   },
+   {
+    "fondo": "UVXY",
+    "entrata": "2017-12-01",
+    "giorni": 1,
+    "netto": -0.06
+   },
+   {
+    "fondo": "UVXY",
+    "entrata": "2017-10-04",
+    "giorni": 4,
+    "netto": -0.0618
+   }
+  ],
+  "uvxy_somma_log_senza_le_2_migliori": 1.44,
+  "tecl_migliori_3": [
+   {
+    "fondo": "TECL",
+    "entrata": "2020-02-28",
+    "giorni": 2,
+    "netto": 0.3886
+   },
+   {
+    "fondo": "TECL",
+    "entrata": "2020-03-23",
+    "giorni": 2,
+    "netto": 0.3027
+   },
+   {
+    "fondo": "TECL",
+    "entrata": "2022-02-24",
+    "giorni": 1,
+    "netto": 0.2454
+   }
+  ]
+ },
+ "8_V3_due_migliori_uvxy_in_tqqq": {
+  "episodi": [
+   "2020-06-08",
+   "2020-08-27"
+  ],
+  "annuo": 0.5871,
+  "discesa": -0.4847,
+  "sharpe_oltre_contanti": 1.364,
+  "t_robusto": 4.46,
+  "prob_batte_spy": 0.978,
+  "anni_non_positivi_somma": [],
+  "passa_esame": true
+ },
+ "8_clima_V3_mensile": {
+  "rialzo": {
+   "mesi": 51,
+   "V3_media_mese": 0.1021,
+   "SPY_media_mese": 0.047,
+   "V3_mesi_positivi": 0.961
+  },
+  "laterale": {
+   "mesi": 34,
+   "V3_media_mese": 0.0398,
+   "SPY_media_mese": 0.0051,
+   "V3_mesi_positivi": 0.588
+  },
+  "ribasso": {
+   "mesi": 23,
+   "V3_media_mese": -0.0586,
+   "SPY_media_mese": -0.0543,
+   "V3_mesi_positivi": 0.217
+  }
+ },
+ "8_per_anno_V3_conto": {
+  "2016": 0.4747,
+  "2017": 0.6647,
+  "2018": 0.0081,
+  "2019": 1.0682,
+  "2020": 2.1728,
+  "2021": 0.8298,
+  "2022": 0.2488,
+  "2023": 0.7924,
+  "2024": 0.4846
+ },
+ "8_discesa_V3": {
+  "giorni_sotto_il_massimo_piu_lungo": 166,
+  "da": "2022-10-17",
+  "a": "2023-06-14",
+  "picco_della_discesa_max": "2020-02-20",
+  "fondo": "2020-03-23",
+  "recupero": "2020-06-11"
+ },
+ "8_discesa_V1": {
+  "giorni_sotto_il_massimo_piu_lungo": 295,
+  "da": "2018-08-30",
+  "a": "2019-10-31",
+  "picco_della_discesa_max": "2020-02-21",
+  "fondo": "2020-03-19",
+  "recupero": "2020-06-11"
+ },
+ "8_giorno_peggiore": {
+  "V1": [
+   "2020-03-16",
+   -0.3291
+  ],
+  "V3": [
+   "2020-03-16",
+   -0.2204
+  ]
+ },
+ "8_quote_giorni_V3_base": {
+  "TQQQ": 0.8379,
+  "SQQQ": 0.0543,
+  "UVXY": 0.0495,
+  "TLT": 0.0292,
+  "TECL": 0.0269,
+  "SPXL": 0.0022
+ },
+ "8_V1_senza_2020": {
+  "annuo": 0.9611,
+  "discesa": -0.5864,
+  "sharpe_oltre_contanti": 1.365,
+  "t_robusto": 4.19,
+  "prob_batte_spy": 0.959,
+  "sharpe_spy": 0.81,
+  "passa_esame": true
+ },
+ "8_V3_senza_2020": {
+  "annuo": 0.5385,
+  "discesa": -0.4081,
+  "sharpe_oltre_contanti": 1.36,
+  "t_robusto": 4.24,
+  "prob_batte_spy": 0.957,
+  "sharpe_spy": 0.81,
+  "passa_esame": true
+ },
+ "9_controllo_a_caso": {
+  "V1": {
+   "casi": 500,
+   "sharpe_mediana": 0.527,
+   "sharpe_p95": 0.911,
+   "discesa_mediana": -0.846
+  },
+  "V3": {
+   "casi": 500,
+   "sharpe_mediana": 0.597,
+   "sharpe_p95": 0.921,
+   "discesa_mediana": -0.601
+  }
+ }
+}

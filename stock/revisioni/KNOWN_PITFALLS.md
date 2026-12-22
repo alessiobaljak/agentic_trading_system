@@ -100,7 +100,10 @@
     5,3% contro 2,8%: ripetuta), cercare copie vecchie, e chiedere al paper di salvare una copia al giorno con l'intestazione «Last-Modified».
 45. **Vantaggio sullo SPY che dipende dall'ora dell'ordine** (116): apertura t+1, 15:45 di t+1, apertura t+2, 15:45 di t+2 danno 0,75 / 0,82 /
     0,76 / 0,66 contro 0,75-0,76 dello SPY. Misurare sempre le ore vicine e quella che userà il demo (15:40-15:48, barre da 15 minuti), con lo
-    SPY sulla stessa ora (`repro_prova116.py`, `esecuzione_sviluppo`).
+    SPY sulla stessa ora (`repro_prova116.py`, `esecuzione_sviluppo`). Tornato nella 142 (rotazione sui fondi a leva dopo gli eccessi dell'RSI):
+    V3 apertura t+1 1,47 (passa), 15:45 t+1 1,15, chiusura t+1 1,10, apertura t+2 1,37, tutte con il 2022 negativo; un solo scambio di un giorno
+    (TECL all'apertura del 24/2/2022, +24,5%) decide l'anno. Segnali di eccesso a un giorno: misurare sempre il ritardo di un giorno
+    (`repro_prova142.py`, sezione 5).
 46. **Parte «ferma» che tiene le quote con la leva** (secondo demo a leva 2, 21 dicembre): a leva 1 tenere le quote non supera mai il valore
     della parte; a leva 2 (contanti −V) una discesa la porta a 2,25 (−10%), 2,67 (−20%), 6 (−40%), e con tutte le parti del simbolo ferme non
     parte nemmeno la vendita che riporta a 2. Cercare: rami `if s in ferme: vol = quote` senza `min(..., LEVA × valore / prezzo)`; blocchi «tutte
@@ -115,3 +118,10 @@
     2,29 $ di Yahoo; SPY 18/3/2016); BTAL 2024 manca dall'elenco delle operazioni ma è nella rettifica dei prezzi; a marzo 2020 le chiusure
     differiscono da Yahoo fino a 2,7% su SPY, 2,0% su SSO e 13,2% su UPRO; DBMF ha barre senza scambi (46 nel 2019, 55 nel 2020). Cercare: fondi presi
     da Alpaca senza un confronto con Yahoo anno per anno su dividendi e chiusure.
+49. **Soglie di una strategia pubblica tarate sugli stessi anni dell'esame** (142, «TQQQ for the long term» dei forum): la pagina citata dalle regole
+    scrive «published after 2020 and tuned to the 2020 crash [...] treat everything up to the publication date as in-sample»; le prove dei forum non
+    si contano e la probabilità dell'esame sugli anni prima non vale. Cercare: regole con «forum», «Composer», «TradingView», «strategia pubblica»;
+    trovare la data di pubblicazione; giudicare sugli anni dopo (142: 2022-2024 Sharpe 1,12 contro 0,34, t 2,13) e sul periodo chiuso.
+50. **Anni contati sulla somma dei giorni con fondi a leva** (142; per le crypto è l'«esame-9» del 26 novembre): `esame.py:54-56` conta l'anno come
+    media × 252; con volatilità 39-68% la somma resta positiva quando il conto perde (V3 2018: conto +0,8%, composto oltre i contanti −1,1%; V1
+    −3,5%). Cercare: anni vicini a zero in prove con volatilità sopra il 30%; riportare accanto il composto oltre i contanti.
