@@ -1,0 +1,52 @@
+data,col,simbolo,salto,modulo,tipo,motivo
+2022-10-04,BHVN,BHVN,-0.9519,True,salto falso,"scorporo (acquisto di Pfizer): Yahoo +6,7% contro -95,2%"
+2017-12-05,DLPH,DLPH,-0.8353,False,salto falso,scorporo di Delphi Technologies registrato come raggruppamento: il simbolo passa a un'altra societa'
+2019-04-09,NVS,NVS,-0.8214,False,salto falso,"scorporo di Alcon: Yahoo -0,4% contro -82,1%"
+2016-11-01,AA,AA,-0.7435,True,salto falso,"scorporo di Arconic: Yahoo -3,9% contro -74,4%"
+2020-07-01,IAC,IAC,-0.6815,True,salto falso,scorporo di Match
+2020-07-01,PPLI,PPLI,-0.6815,False,salto falso,"scorporo di Match (stessa serie di IAC): Yahoo -2,7% contro -68,2%"
+2018-11-13,EQT,EQT,-0.5638,True,salto falso,"scorporo di Equitrans: Yahoo +0,2% contro -56,4%"
+2018-06-01,TNL,TNL,-0.5329,True,salto falso,"scorporo di Wyndham Hotels: Yahoo +3,5% contro -53,3%"
+2017-03-21,DB,DB,-0.5182,False,salto falso,"diritti di sottoscrizione registrati come raggruppamento 2->1: Yahoo +7,9% contro -51,8%"
+2017-02-14,BTI,BTI,-0.4989,False,salto falso,"cambio del rapporto del certificato estero (1:2): Yahoo -0,2% contro -49,9%"
+2016-04-08,UA,UA,-0.4734,False,salto falso,"dividendo in azioni di classe C: Yahoo +0,1% contro -47,3%"
+2018-11-27,TRI,TRI,-0.0869,True,salto falso,"rimborso di capitale con raggruppamento: Yahoo +0,6% contro -8,7%"
+2022-07-19,GSK,GSK,-0.2,True,salto falso,"scorporo di Haleon con raggruppamento: prezzo vero fermo (rapporto 1,000) contro -20,0%"
+2017-01-03,XRX,XRX,0.1358,True,salto falso,"scorporo di Conduent: salto rettificato a rovescio (+13,6%)"
+2016-04-18,OVV,OVV,-0.0734,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2016-05-03,OVV,OVV,-0.0554,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2016-05-11,AQB,AQB,-0.0775,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2016-05-13,AQB,AQB,-0.0514,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2016-06-24,OVV,OVV,-0.0864,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2016-06-28,OVV,OVV,0.0478,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2016-09-20,OVV,OVV,-0.0639,True,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2016-11-03,OVV,OVV,0.0452,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2016-11-30,OVV,OVV,0.0882,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2016-12-12,OVV,OVV,0.0427,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2018-11-01,DD,DD,0.0855,True,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2018-11-01,OVV,OVV,-0.1532,True,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2018-11-07,IAC,IAC,-0.0628,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2018-12-03,OVV,OVV,0.0431,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2018-12-07,OVV,OVV,0.0432,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2019-01-31,DD,DD,-0.0812,True,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2019-02-07,IAC,IAC,0.0566,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2019-02-28,OVV,OVV,0.0405,True,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2019-05-09,IAC,IAC,-0.0518,True,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2019-10-11,IAC,IAC,0.0594,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2019-11-06,IAC,IAC,-0.0838,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2019-11-07,IAC,IAC,0.0517,True,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2020-03-09,IAC,IAC,-0.0636,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2020-03-12,IAC,IAC,-0.0529,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2020-03-13,IAC,IAC,0.0487,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2020-03-16,IAC,IAC,-0.1305,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2020-03-18,IAC,IAC,-0.0612,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2020-03-24,IAC,IAC,0.0532,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2020-03-27,IAC,IAC,-0.0539,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2020-04-07,IAC,IAC,0.0454,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2021-01-04,XL,XL,-0.0607,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2021-01-07,XL,XL,0.0734,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2021-01-22,XL,XL,0.0563,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2021-01-29,XL,XL,0.0427,True,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2021-02-04,SPRU,SPRU,0.0836,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2021-02-23,SPRU,SPRU,-0.0642,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi
+2021-02-25,SPRU,SPRU,0.0663,False,doppione,stessa serie di prezzi sotto due simboli nello stesso giorno: resta quello con piu' scambi

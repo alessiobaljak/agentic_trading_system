@@ -1,0 +1,15 @@
+ok  10 posti per classifica, il posto senza prezzo resta vuoto
+ok  netto del comprato a mano
+ok  conto = SPY + 10% x operazioni
+ok  niente corti sotto 10 $
+ok  netto del venduto a mano
+ok  nessuna data dopo il 31/12/2024
+ok  al massimo 10 operazioni al giorno per variante
+ok  i salti falsi e i doppioni non sono fra le operazioni
+ok  nessuna operazione con un salto sotto -90%
+ok  segno del salto coerente col lato
+ok  V1, V4, V5 senza modulo; V3 con modulo
+ok  V1 rifatta: stessa serie
+ok  modulo ricontrollato su 400 eventi
+ok  25 operazioni rifatte da Alpaca (25 uguali)
+ok  registro: 6 varianti prima e 6 dopo la correzione
