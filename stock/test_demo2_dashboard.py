@@ -91,3 +91,8 @@ def test_la_13_a_tavolino(tmp_path):
                  "2026-12-21,13-notte,giorno,,,,0.02,102.0\n2026-12-21,13-notte+1pb,giorno,,,,0.01,101.0\n", encoding="utf-8")
     t = D.tavolino_13(f)
     assert t["valore"] == 10_200 and t["guadagno_pct"] == 2.0 and t["spy_pct"] == 1.0 and t["notti"] == 1 and t["dal"] == "2026-12-18"
+    assert [x["chiave"] for x in D.tavolino(f)] == ["13-notte"]              # senza righe la scheda a leva 2 non c'è
+    with f.open("a", encoding="utf-8") as h:
+        h.write("2026-12-18,13-notte-L2,partenza,,,,,100.0\n2026-12-21,13-notte-L2,giorno,,,,0.04,104.0\n")
+    a, b = D.tavolino(f)
+    assert (a["leva"], b["leva"]) == (1, 2) and b["valore"] == 10_400 and b["guadagno_pct"] == 4.0 and b["spy_pct"] == a["spy_pct"]

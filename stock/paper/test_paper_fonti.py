@@ -81,7 +81,7 @@ def test_due_fonti_giu_insieme(tmp_path, pieno):
     """Il caso del 19/12/2026 senza la riserva: FRED giu' per DFF, DTB3 e l'indice; restano 35, QQQ, SPY, SPY-apertura, 20, 50, 13 e 116
     (questa fino al primo giorno al 50%)."""
     out = A.aggiorna(_senza(_dati(), "DFF", "DTB3", "EPU"), tmp_path, _ora(ORA))
-    vive = {"35-IBS-QQQ", "QQQ", "SPY", "SPY-apertura", "20-vigilia", "50-VIX9D", *A.LINEE_13, N116}
+    vive = {"35-IBS-QQQ", "QQQ", "SPY", "SPY-apertura", "20-vigilia", "50-VIX9D", *A.LINEE_13, *A.LINEE_13_LEVA, N116}
     assert set(out["ferme"]) == set(A.LINEE) - vive
     _confronta(_csv(tmp_path), pieno, set(A.LINEE) - vive, True)
     assert len(out["stato"].splitlines()) <= 30

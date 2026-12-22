@@ -204,12 +204,18 @@ def _ordini(righe: list) -> list:
     return list(reversed(out))[:ULTIMI_ORDINI]
 
 
-def tavolino_13(file: Path = PAPER) -> dict | None:
-    """La 13 nel paper a tavolino (nessun ordine): valore riportato a 10.000 $ e SPY sugli stessi giorni. None se il file o le righe mancano."""
+def tavolino(file: Path = PAPER) -> list:
+    """Le linee della 13 nel paper a tavolino, una scheda ciascuna (22/12/2026: anche a leva 2, richiesta del proprietario)."""
+    leve = {A.LINEE_13[0]: 1, **{n: int(x) for n, x in A.LEVA_13.items()}}
+    return [x for x in (tavolino_13(file, n, l) for n, l in leve.items()) if x]
+
+
+def tavolino_13(file: Path = PAPER, linea: str = "13-notte", leva: int = 1) -> dict | None:
+    """Una linea della 13 nel paper a tavolino (nessun ordine): valore riportato a 10.000 $ e SPY sugli stessi giorni. None se il file o le righe mancano."""
     if not file.exists():
         return None
     p = pd.read_csv(file, dtype={"linea": str})
-    r = p[p["linea"] == "13-notte"]
+    r = p[p["linea"] == linea]
     dopo = r[r["tipo"] == "giorno"]
     if dopo.empty:
         return None
@@ -218,7 +224,7 @@ def tavolino_13(file: Path = PAPER) -> dict | None:
     if len(s) != len(dopo):
         return None                                        # confronto solo sugli stessi giorni
     v = float(dopo["valore"].iloc[-1]) / float(r["valore"].iloc[0])
-    return {"numero": 13, "nome": "La notte fra azioni", "partenza": E.CAPITALE_PARTE, "valore": round(E.CAPITALE_PARTE * v, 2),
+    return {"chiave": linea, "numero": 13, "nome": "La notte fra azioni", "leva": leva, "partenza": E.CAPITALE_PARTE, "valore": round(E.CAPITALE_PARTE * v, 2),
             "guadagno": round(E.CAPITALE_PARTE * (v - 1), 2), "guadagno_pct": round((v - 1) * 100, 2),
             "spy_pct": round((float((1 + s).prod()) - 1) * 100, 2), "dal": inizio, "al": fine, "notti": len(dopo)}
 
@@ -283,7 +289,7 @@ def costruisci(cartella: Path = CARTELLA_DEMO2, oggi: date | None = None) -> dic
         },
         "parti": parti,
         "ordini": _ordini(righe),
-        "tavolino": tavolino_13(),
+        "tavolino": tavolino(),
         "ha_stato_md": md.exists(),
         "fonte": "stock/demo2/stato.json, giornale.csv e STATO_DEMO2.md (scritti dal giro delle 15:40 di New York, stock/demo2/esegui.py)",
     }

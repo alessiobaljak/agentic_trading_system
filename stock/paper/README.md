@@ -28,6 +28,7 @@ Diciassette linee, ognuna parte da 100:
 | 13-notte | prova 13, variante 1: ogni sera 50 azioni lunghe e 50 corte in pari (0,5 + 0,5 del capitale) fra le 500 dell'universo, comprate e vendute all'asta di chiusura e chiuse all'asta d'apertura del giorno dopo; costi d'asta misurati nella prova | chiusura-apertura (la notte) |
 | 13-notte+1pb | la stessa, con 1 punto base in più per lato (ogni asta, ogni titolo) | chiusura-apertura |
 | 13-notte+2pb | la stessa, con 2 punti base in più per lato | chiusura-apertura |
+| 13-notte-L2 | la 13-notte a leva 2 (dal 22/12, richiesta del proprietario): lunghe 100% e corte 100% del conto, guadagni e costi per 2 (prova 118, gestione A) | chiusura-apertura |
 | 88-IEF-fine-mese | prova 88, variante 3: IEF comprato alla chiusura di T−3 (3 giorni di borsa prima dell'ultimo del mese) e venduto alla chiusura di T0 (l'ultimo giorno di borsa del mese); contanti (DTB3) il resto del tempo | chiusura-chiusura, sul conto |
 | 96-volatilità | prova 96, variante 4: l'ultimo giorno di borsa del mese, dopo la chiusura, SPY al 100% se la volatilità a 21 giorni dello SPY è sotto l'80° percentile dei 1.000 giorni prima, contanti (DTB3) se è sopra (il cambio solo se due giorni di fila dicono lo stesso); ordine all'apertura del giorno dopo | notte con il peso vecchio, giorno con il nuovo, sul conto |
 | 116-DIX-GEX | prova 116, versione V5 «quota dosata»: SPY al 125% se la GEX non è sotto il suo 20° percentile e il DIX è sopra la sua mediana, al 50% se la GEX è sotto il 20° percentile, al 100% negli altri giorni (soglie dai 504 giorni di borsa prima); il dato del giorno t decide la quota dall'apertura di t+2; contanti (DTB3) sulla parte fuori, prestito 3% l'anno sulla parte oltre il 100% | notte con la quota vecchia, giorno con la nuova, sul conto |
@@ -130,6 +131,10 @@ Diciassette linee, ognuna parte da 100:
   0,01 ciascuna; entrata all'**asta di chiusura di t**, uscita all'**asta d'apertura di t+1**. Prezzi d'asta = Open e Close della barra
   giornaliera. Costi della prova: per gruppo (le 100 più scambiate / le altre) e per asta, dalla parte A (`risultati/costi_asta.csv`), più la
   tassa SEC (0,00206% sulle vendite) e il prestito dei corti (3% l'anno sul peso corto 0,5, per giorno di calendario).
+* **13-notte-L2** (richiesta del proprietario del 22/12/2026, «aggiungi anche la 13 a leva 2, solo calcolata»): rendimento netto della 13-notte per 2, costi
+  compresi; nessun interesse sul debito, perché le lunghe non superano il conto; leva 2 è il massimo di Alpaca di notte. Parte dal 18/12/2026 come la
+  13-notte, per confrontarle dallo stesso giorno: le righe fino al 22/12 sono state calcolate il 22/12, già sapendo che la prima notte era in perdita. Come
+  la 13-notte non conta gli interessi sui contanti.
 * **Tre serie accanto**, perché il revisore ha indicato il costo come il punto debole: **13-notte** (costi misurati della prova), **13-notte+1pb**
   (+1 punto base per lato), **13-notte+2pb** (+2 punti base). Ogni punto base per lato pesa 0,02% a notte (100 titoli × 0,01 × 2 aste), circa
   5% l'anno. Il lordo è lo stesso per le tre.

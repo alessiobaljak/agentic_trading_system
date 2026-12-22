@@ -16,14 +16,14 @@ interface Parte {
   investito: number | null; prestito: number; uguale_a: number[]; ferma: boolean; prossima: Prossima;
 }
 interface Tavolino {
-  numero: number; nome: string; partenza: number; valore: number; guadagno: number; guadagno_pct: number; spy_pct: number; dal: string; al: string;
+  chiave: string; leva: number; numero: number; nome: string; partenza: number; valore: number; guadagno: number; guadagno_pct: number; spy_pct: number; dal: string; al: string;
   notti: number;
 }
 interface Ordine { data: string | null; ora_ny: string | null; simbolo: string | null; lato: string; quantita: number | null; prezzo: number | null; stato: string }
 export interface DatiDemo2 {
   aggiornato: string; primo_giro: boolean; messaggio: string | null; ultimo_giro: string | null; prossimo_giro: string;
   conto: { valore: number | null; parti: number | null; partenza_parti: number; contanti_non_usati: number | null };
-  parti: Parte[]; ordini: Ordine[]; tavolino: Tavolino | null; fonte: string;
+  parti: Parte[]; ordini: Ordine[]; tavolino: Tavolino[]; fonte: string;
 }
 
 /* ------------------------------------------------------------------ formati (virgola italiana) */
@@ -101,7 +101,7 @@ function SchedaTavolino({ t }: { t: Tavolino }) {
     <article className={s.parte}>
       <div className={s.testa}>
         <span className={s.numero}>{t.numero}</span>
-        <h3>{t.nome}</h3>
+        <h3>{t.nome}{t.leva > 1 ? `, a leva ${t.leva}` : ''}</h3>
         <span className={s.chip}>solo calcolata</span>
       </div>
       <div className={s.cifre}>
@@ -124,8 +124,11 @@ function SchedaTavolino({ t }: { t: Tavolino }) {
         </div>
       </div>
       <p className={s.regola}>
-        La regola: ogni sera compra 50 azioni e ne vende allo scoperto 50, e chiude tutto all&apos;apertura dopo. Senza leva. Compra e vende alle
-        aste di chiusura e di apertura, che il conto demo di Alpaca non esegue in modo affidabile: per questo qui è solo calcolata, senza ordini.
+        {t.leva > 1
+          ? `Le stesse azioni e gli stessi giorni della 13 senza leva, con importi, guadagni, perdite e costi per ${t.leva}: ogni 10.000 $ di conto, `
+            + `${dollari(5000 * t.leva)} comprati e ${dollari(5000 * t.leva)} venduti allo scoperto. È il massimo che Alpaca permette di notte.`
+          : 'La regola: ogni sera compra 50 azioni (5.000 $ in tutto) e ne vende allo scoperto 50 (altri 5.000 $), e chiude tutto all\'apertura '
+            + 'dopo. Senza leva.'}
       </p>
     </article>
   );
@@ -176,10 +179,14 @@ export default function SecondoDemo({ dati = datiVeri as unknown as DatiDemo2 }:
           </div>
         </section>
 
-        {dati.tavolino ? (
+        {dati.tavolino.length ? (
           <section className={s.sezione} aria-labelledby="t-tavolino">
             <h2 id="t-tavolino" className={s.titoloSezione}>Fuori dal conto demo</h2>
-            <div className={s.parti}><SchedaTavolino t={dati.tavolino} /></div>
+            <p className={s.nota}>
+              Solo calcolate, senza ordini: comprano e vendono alle aste di chiusura e di apertura, che il conto demo di Alpaca non esegue in modo
+              affidabile. Gli interessi sui contanti non sono contati.
+            </p>
+            <div className={s.parti}>{dati.tavolino.map((t) => <SchedaTavolino key={t.chiave} t={t} />)}</div>
           </section>
         ) : null}
 

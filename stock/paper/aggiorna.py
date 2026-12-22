@@ -32,6 +32,7 @@ della prova 6 variante 3 con W = 252), entrata all'asta di chiusura, uscita all'
 giornaliera di Alpaca); tre serie: costi della prova, +1 e +2 punti base per lato (13-notte+1pb, 13-notte+2pb). Prima decisione alla chiusura
 del 18/12/2026. Si importano senza modifiche P6.prepara, P13.serie_notte, tassi_da_costi, posizioni_di. Nessuna riga prima del
 18/12/2026 (`_guardia_13`, `controlla_righe`). L'universo di ogni mese si salva una volta sola in universo_13.csv (solo simboli).
+Dal 22 dicembre (richiesta del proprietario) anche 13-notte-L2: la 13-notte a leva 2 come la gestione A della prova 118 (netto x 2, costi compresi).
 
 Prove 88 e 96 (17 dicembre, stessa regola): 88-IEF-fine-mese (variante 3: IEF comprato alla chiusura di T-3 e venduto alla chiusura di T0,
 l'ultimo giorno di borsa del mese, dal calendario pubblicato; contanti DTB3 il resto) e 96-volatilità (variante 4: l'ultimo giorno di borsa del
@@ -128,6 +129,8 @@ URL_FRED_EPU = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USEPUINDXD&co
 V13 = {"13-notte": 0.0, "13-notte+1pb": 0.0001, "13-notte+2pb": 0.0002}   # prova 13 variante 1; costo in piu' per lato (ogni asta)
 INIZIO_13 = pd.Timestamp("2026-12-18")              # prima decisione e primo ordine (asta di chiusura); riga di partenza, valore 100
 LINEE_13 = list(V13)
+LEVA_13 = {"13-notte-L2": 2.0}                      # la 13-notte a leva fissa (prova 118, gestione A): lunghe 100% e corte 100% del conto, il massimo di
+LINEE_13_LEVA = list(LEVA_13)                       # Alpaca di notte; nessun interesse sul debito (le lunghe non superano il conto)
 DA_SCARICARE_13 = "2025-06-01"                      # solo per le finestre del segnale (252 giorni) e degli scambi (60)
 NOME_UNIVERSO_13 = "universo_13.csv"
 V88 = {"88-IEF-fine-mese": "V3"}                     # prova 88 variante 3 (IEF da T-3 a T0), stock/ricerca/prova_088/chiuso_2025_2026.py
@@ -143,14 +146,14 @@ LINEE_116 = list(V116)
 URL_DIX = "https://squeezemetrics.com/monitor/static/DIX.csv"
 DA_SCARICARE_116 = "2026-12-01"                     # SPY di Alpaca: servono solo i giorni dalla partenza (il segnale usa solo il DIX)
 RITARDO_ALPACA = timedelta(minutes=16)              # Alpaca gratuito non da' gli ultimi 15 minuti: la barra del giorno e' intera dalle 16:31
-LINEE = LINEE_60_61 + LINEE_35 + LINEE_20_50 + LINEE_56 + LINEE_13 + LINEE_88_96 + LINEE_116
+LINEE = LINEE_60_61 + LINEE_35 + LINEE_20_50 + LINEE_56 + LINEE_13 + LINEE_13_LEVA + LINEE_88_96 + LINEE_116
 URL_CBOE = "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/{s}_History.csv"
 SIMBOLI = ["SPY"] + list(P61.CLASSI)
 COLONNE = ["data", "linea", "tipo", "quota", "lordo", "costi", "rendimento_netto", "valore"]
 # Le fonti di ogni linea (le chiavi dei dati scaricati): una fonte non arrivata ferma solo queste linee (linee_ferme)
 FONTI = {**{n: ("SPY", "DFF", "DTB3") for n in V60}, **{n: tuple(SIMBOLI) + ("DFF",) for n in V61}, "SPY": ("SPY",), "SPY-apertura": ("SPY",),
          **{n: ("QQQ",) for n in LINEE_35}, **{n: ("SPY",) for n in V20}, **{n: ("SPY", "VIX9D", "VIX") for n in V50},
-         **{n: ("SPY", "EPU", "VIX_Y") for n in V56}, **{n: ("P13",) for n in V13}, **{n: ("IEF", "DTB3") for n in V88},
+         **{n: ("SPY", "EPU", "VIX_Y") for n in V56}, **{n: ("P13",) for n in LINEE_13 + LINEE_13_LEVA}, **{n: ("IEF", "DTB3") for n in V88},
          **{n: ("SPY_96", "DTB3") for n in V96}, **{n: ("SPY_116", "DIX") for n in V116}}   # la 116 e il DTB3: in testa al file e linea_116
 assert set(FONTI) == set(LINEE)
 NOMI_FONTI = {**{s: f"Yahoo {s}" for s in SIMBOLI + ["QQQ", "IEF"]}, "SPY_96": "Yahoo SPY dal 2022", "VIX_Y": "Yahoo ^VIX",
@@ -207,7 +210,7 @@ def _guardia_56(inizio: pd.Timestamp, ultima: pd.Timestamp) -> None:
 def controlla_righe(righe: list) -> None:
     for r in righe:
         prima = (INIZIO_35 if r["linea"] in LINEE_35 else INIZIO_NUOVE if r["linea"] in LINEE_20_50 else INIZIO_56 if r["linea"] in LINEE_56
-                 else INIZIO_13 if r["linea"] in LINEE_13 else DECISIONE_88_96 if r["linea"] in LINEE_88_96
+                 else INIZIO_13 if r["linea"] in LINEE_13 + LINEE_13_LEVA else DECISIONE_88_96 if r["linea"] in LINEE_88_96
                  else INIZIO_116 if r["linea"] in LINEE_116 else INIZIO)
         if pd.Timestamp(r["data"]) < prima:
             raise vault.PeriodoChiuso(f"riga {r['linea']} del {r['data']}: nessuna riga prima del {prima.date()} (stock/VAULT.md)")
@@ -1030,6 +1033,11 @@ def righe_13(m: dict, ferme: dict | None = None) -> tuple[list, dict]:
         righe.append({"data": INIZIO_13.date(), "linea": nome, "tipo": "partenza", "quota": q, "valore": 100.0})
         for d, r in df.iterrows():
             righe.append({"data": d.date(), "linea": nome, "tipo": "giorno", "quota": q, "lordo": r["lordo"], "costi": r["costi"], "netto": r["netto"]})
+    for nome, leva in LEVA_13.items():                    # stesse posizioni della 13-notte, importi, costi e tasse per la leva
+        ql = f"{q}|leva={leva:.0f}"
+        righe.append({"data": INIZIO_13.date(), "linea": nome, "tipo": "partenza", "quota": ql, "valore": 100.0})
+        for d, r in linee[LINEE_13[0]].iterrows():
+            righe.append({"data": d.date(), "linea": nome, "tipo": "giorno", "quota": ql, **{k: leva * r[k] for k in ("lordo", "costi", "netto")}})
     controlla_righe(righe)
     return righe, {LINEE_13[0]: {"stato": "ok", "d": cal[-1], "pos": pos, "n": n}}
 
@@ -1525,7 +1533,7 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
          f"Le 60 rendono da apertura ad apertura (confronto: SPY-apertura); le 61 da chiusura a chiusura (confronto: SPY); la 35 e' nel QQQ solo "
          "nei giorni del segnale, liquidita' (zero) negli altri (confronto: QQQ tenuto, comprato all'apertura del 18/12); la 20, la 50 e la 56 sono "
          "nello SPY o fuori (zero, contanti tolti), da chiusura a chiusura (confronto: SPY dalla chiusura del 17/12; per la 56 del 18/12); la 13 e' "
-         "lunga e corta in pari solo di notte (confronto: SPY dalla chiusura del 18/12, solo per riferimento); la 88 e la 96 sono sul conto con i "
+         "lunga e corta in pari solo di notte, e la L2 e' la stessa a leva 2 (confronto: SPY dalla chiusura del 18/12, solo per riferimento); la 88 e la 96 sono sul conto con i "
          "contanti DTB3 dentro quando fuori, come nella prova (confronto: SPY dalla chiusura del 18/12); la 116 e' sul conto come nella prova "
          "(contanti DTB3 sulla parte fuori, prestito 3% l'anno sulla parte oltre il 100%; confronto: SPY dalla chiusura del 18/12). "
          f"Ultimo giorno chiuso usato: {ultimo}. Righe nuove in questo giro: {n_nuove}. Periodo chiuso: nessuna riga prima del {INIZIO.date()} "
@@ -1556,8 +1564,8 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
             continue
         base = "SPY-apertura" if n.startswith("60") else ("QQQ" if n in LINEE_35 else "SPY")
         v, vb = float(r["valore"]), alla_data(base, r["data"])
-        if n in LINEE_20_50 + LINEE_56 + LINEE_13 + LINEE_88_96 + LINEE_116:   # stessa base: lo SPY dalla chiusura del 17/12 (56, 13, 88, 96, 116: del 18/12)
-            dal18 = n in LINEE_56 + LINEE_13 + LINEE_88_96 + LINEE_116
+        if n in LINEE_20_50 + LINEE_56 + LINEE_13 + LINEE_13_LEVA + LINEE_88_96 + LINEE_116:   # stessa base: lo SPY dalla chiusura del 17/12 (56, 13, 88, 96, 116: del 18/12)
+            dal18 = n in LINEE_56 + LINEE_13 + LINEE_13_LEVA + LINEE_88_96 + LINEE_116
             d0, d1 = str((INIZIO_56 if dal18 else DECISIONE_NUOVE).date()), r["data"]
             # solo testo dello stato: una riga di partenza (o un giorno non ancora nella linea SPY) confronta con l'ultimo SPY disponibile
             # fra d0 e d1; senza nessun giorno dopo la base il confronto e' 100 (stessa partenza)

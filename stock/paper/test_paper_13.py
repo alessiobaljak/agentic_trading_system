@@ -114,3 +114,16 @@ def test_idempotente(tmp_path):
     for n in NOMI:
         g = b[b["linea"] == n]
         assert np.isclose(g["valore"].iloc[-1], 100 * np.prod(1 + g["rendimento_netto"].fillna(0.0)), rtol=1e-6)
+
+
+def test_leva_2(tmp_path):
+    """22/12/2026, richiesta del proprietario: la 13-notte a leva 2 e' la stessa linea con lordo, costi e netto per 2, dalla stessa data."""
+    assert A.LEVA_13 == {"13-notte-L2": 2.0} and max(A.LEVA_13.values()) <= 2.0
+    A.aggiorna(_dati(), tmp_path, _ora("2027-01-29"))
+    f = pd.read_csv(tmp_path / A.NOME_CSV, parse_dates=["data"])
+    uno, due = (f[f["linea"] == n].reset_index(drop=True) for n in ("13-notte", "13-notte-L2"))
+    assert len(uno) == len(due) > 20 and (uno["data"] == due["data"]).all() and (uno["tipo"] == due["tipo"]).all()
+    assert due["data"].iloc[0] == A.INIZIO_13 and due["valore"].iloc[0] == 100
+    for k in ("lordo", "costi", "rendimento_netto"):
+        assert np.allclose(due[k].iloc[1:], 2 * uno[k].iloc[1:], atol=2e-8)
+    assert np.isclose(due["valore"].iloc[-1], 100 * np.prod(1 + 2 * uno["rendimento_netto"].fillna(0.0)), rtol=1e-5)
