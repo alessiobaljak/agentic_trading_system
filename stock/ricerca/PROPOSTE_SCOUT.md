@@ -89,3 +89,27 @@ Stime nostre, non misure (punti l'anno sopra lo SPY se riesce x probabilità). C
 
 **Non proposta**: notizie nuove contro vecchie con le notizie di Alpaca (seguito della 139): riprovato il 22 dicembre, risposta vuota per le date chieste fra 2015 e marzo 2025 (AAPL, TWTR, FRC, e senza simbolo 2015-2024); la prima notizia di AAPL è del 29 aprile 2026, fonte fiscal.ai e non Benzinga. Senza storia non si prova.
 **Da riaprire (già nel registro)**: www.sec.gov oggi risponde 200 (indici EDGAR, ricerca nel testo): le prove 25 e 48 e forse 70, 72, 77, 79 erano ferme per il sito bloccato o per i simboli.
+
+## 22 dicembre 2026, sera: giro dello scout (prove 144-150 con regole)
+Stime nostre, non misure (punti l'anno sopra lo SPY se riesce × probabilità). Cercate nel registro per autore, titolo e nome.
+
+| Prova | Idea (fonte) | Perché | Guadagno atteso (stima) | Dato |
+|---|---|---|---|---|
+| 144 | Accordi per contanti con i simboli di allora dai file «fails» della SEC, sopra SSO (seguito di 66, 70, 77; Mitchell e Pulvino 2001) | la copertura passa da 43,5% a 60,4% (misurata) | circa 0,9 (3 punti, 0,30) | pronto salvo barre rettificate |
+| 146 | Davanti al ribilanciamento dei fondi pensione, segnale a soglia (Harvey, Mazzoleni, Melone 2025) | flusso forzato, cambia lato, più grande nelle turbolenze; la 45 non ha il segnale a soglia | circa 0,8 (4 punti, 0,20) | pronto |
+| 145 | Ultima mezz'ora nei giorni di gamma negativa (Baltussen e altri 2021) | chi si copre per forza; scatta nei ribassi; niente interessi | circa 0,75 (3 punti, 0,25) | GEX già in casa; SPY al minuto |
+| 147 | Una quota prima del raggruppamento che arrotonda all'intero (forum, video) | solo per conti piccoli, zero legame con la borsa | circa 0,75 (2,5 punti su 40.000 $, 0,30) | **manca la conferma del broker**; non cresce col conto |
+| 148 | Attivisti nei fondi chiusi, 13D (Bradley e altri 2010) | lo sconto si dimezza per forza | circa 0,45 (3 punti, 0,15) | da scaricare (EDGAR, gratis) |
+| 149 | Biotecnologie sotto la cassa netta (Graham; Oppenheimer 1986) | vendite per mandato; liquidazioni e attivisti | circa 0,4 (6 punti, 0,07) | da scaricare (companyfacts, gratis) |
+| 150 | Servizi pubblici come spia del rischio (Bilello e Gayed 2014) | si ruota invece di uscire; 2016-2024 fuori campione | circa 0,15 (2 punti, 0,08) | pronto |
+
+**Fonte dei simboli (utile anche altrove)**: i file «Fails-to-Deliver» della SEC (240 file 2015-2024 in `ricerca/prova_144/dati/ftd`, `scarica.py`) danno simbolo, CUSIP e nome di allora. Possono riaprire 72 e 79 (copertura da misurare come primo passo) e controllare i simboli riusati (trappola 51). La 79 chiede anche i moduli 8-K 3.01, non ancora scaricati.
+
+**In coda senza regole (motivo)**
+* Uscire dalla borsa solo se la tendenza è negativa e la disoccupazione sale (blog Philosophical Economics, 2016): nel 2016-2024 c'è una sola recessione, troppo breve: non misurabile.
+* Titoli usciti dagli indici comprati per 1-3 anni (Arnott e altri 2023): vende per forza chi segue l'indice, ma scende più dello SPY; circa 0,3; da scrivere dopo la 144 (stessa fonte dei simboli).
+* Rotazione con «canarini» (Keller e Keuning 2018): vicina alla 28, sotto lo SPY nei suoi anni fuori campione a quanto ci aspettiamo; circa 0,1.
+* Fondi a leva su un solo titolo venduti in coppia: dati solo dal 2022 e prestito caro.
+* Comunicati letti da un modello linguistico: solo in avanti (dopo il suo addestramento).
+* Vendere in giornata le azioni minuscole salite molto (forum): non prestabili, non eseguibile.
+* I «fails» alti come segnale di vendita allo scoperto: proprio i titoli che non si possono prendere in prestito.
