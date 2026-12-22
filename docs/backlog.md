@@ -1047,6 +1047,10 @@ contro 50) e il buco di G1 contro la ricerca (gate2 A26), misurando alle stesse 
 **Misurato lo stesso giorno** (tutte le righe «ordini limite» dei registri in `ops/results/`): F5 6 lunedì, 114,04 dollari contro 65,77 a mercato, ma peggio in 2
 lunedì su 6 (14 e 21 dicembre) e meglio negli altri 4; G1 41 notti 72,94 contro 125,49; G11 41 notti 121,48 contro 176,14; G1 neutra 40 notti 91,12 contro 120,38. In tutto i
 limite hanno risparmiato circa 88 dollari su 128 giri, e perdono in 23. **Non si cambia**: sei lunedì sono pochi e la perdita viene da un giorno solo; si riguarda ogni lunedì.
+**Dal 2021 a oggi** (il proprietario, 22 dicembre; `research/miglioramenti/misure_f5/f5_limite_o_mercato.py`, 311 lunedì fino al 14 dicembre 2026, 19.469 ordini, al 300%):
+aspettando 30,0% del conto in tutto (5,0% l'anno), a mercato 44,3% (7,4%); aspettare conviene in 269 lunedì su 311 e in ogni anno (nel 2026 quasi pari: 6,0% contro 6,3%); il
+saldo finale comprando subito sarebbe il 13% più basso. **Più di metà della spesa (16,7 punti su 30) viene dal 2% degli ordini che non si eseguono**, che a mercato subito sarebbero
+costati 0,7: idea 296 (smettere di aspettare quando il prezzo scappa oltre una soglia).
 
 ### P51. Vercel ha fermato le pubblicazioni della dashboard per 24 ore (19 dicembre 2026)
 Il commit 6814326 (le tre strategie nuove del paper nella dashboard) ha lo stato di Vercel «Deployment rate limited — retry in 24 hours» (20:56 UTC);
