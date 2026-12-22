@@ -44,3 +44,9 @@ Se passa: revisore; poi, prima del bot, il codice degli ordini (paper e demo) co
 
 ## Consegna
 `research/programma7/duecentonovantesima.py`, `RISULTATI_DUECENTONOVANTESIMA.md`, `risultati_duecentonovantesima/`, `research/trials/duecentonovantesima.csv`.
+
+## Chiuso prima del calcolo (sessione principale, 22 dicembre 2026, 08:32 UTC; verifica in `verifica_duecentonovantesima.md`)
+Le undici scelte della verifica sono accettate tutte, prima di vedere qualunque spesa delle varianti. Le principali: tutti gli ordini a 1 minuto (nessun filtro), con il lunedì 30 dicembre 2024; nessuno stop;
+F5 con la tendenza e il tetto è la serie B della prova 282; eseguito se il prezzo va oltre p0 in senso stretto; soglia se la chiusura del minuto è contro di almeno la soglia (anche nel minuto che tocca
+entrambi); a mercato all'apertura del minuto dopo; file assente: a mercato a p0 per base e varianti, contato; la scelta sul 2021 è la spesa più bassa di F5; se il cancello del 5% non passa ci si ferma.
+I dati: `research/programma7/minuti_lunedi.py` (12.757 file da 1 minuto, scaricati dalla sessione principale), letti da `research/data/minuti_lunedi/minuti_2021-01-04_2024-12-30.npz`.
