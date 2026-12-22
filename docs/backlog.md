@@ -1056,6 +1056,12 @@ tanti cambi); negli altri giorni le differenze sono piccole e si compensano. Ipo
 **22 dicembre, chiuso**: prova 290 (smettere di aspettare) no; prova 292 no: su quattro anni i minuti non costano a F5, e a F5 con la tendenza e il tetto 0,6 punti l'anno al minuto 15 (saldo −3% in
 quattro anni). I 1,7 punti di G1 in tredici giorni sono quindi compatibili con il caso; si riguardano a ogni confronto settimanale, misurando da ribilancio a ribilancio.
 
+### P54. Il secondo demo non è una copia fedele del suo paper: mancano 4 monete su 25 (22 dicembre 2026)
+Sul conto demo di Binance non ci sono FF, PIEVERSE, MMT ed EVAA: insieme il 12% dei pesi di F5 con la tendenza questa settimana (FF e PIEVERSE da sole un quinto del lato venduto). Il 22 dicembre alle
+16:21 UTC il secondo demo è a −5,20%, il suo paper a −2,96%: 2,2 punti di differenza in un giorno e mezzo. Per il 4 gennaio si guarda il **paper** per il risultato e il demo solo per gli ordini;
+nel riepilogo del lunedì i due numeri vanno scritti con questa nota. Sul conto vero le monete ci sono se il contratto è nell'elenco di Binance (la ricerca usa quello): da controllare con la chiave
+di sola lettura prima dell'accensione (gate2 A24).
+
 ### P51. Vercel ha fermato le pubblicazioni della dashboard per 24 ore (19 dicembre 2026)
 Il commit 6814326 (le tre strategie nuove del paper nella dashboard) ha lo stato di Vercel «Deployment rate limited — retry in 24 hours» (20:56 UTC);
 l'ultima pubblicazione riuscita è b7f205a (20:13 UTC). Il piano gratuito ha un tetto di pubblicazioni al giorno, e il branch riceve decine di push al
