@@ -2,7 +2,19 @@
 
 Decisioni del proprietario del 17 e del 18 dicembre 2026: sul secondo conto demo di Alpaca girano le strategie promosse su ETF, ognuna con
 **10.000 $ al massimo** («ognuno usi 10k al massimo»). 20, 50, 56 e 96 tengono SPY o zero, 88 tiene IEF o zero. Il resto del conto resta in
-contanti e non si usa. **Nessun ordine è ancora partito**: il codice passa prima dal revisore del percorso degli ordini.
+contanti e non si usa.
+
+**Leva 2 (21/12/2026, il proprietario: «Prepara demo leva 2»; prova 118)**: ogni parte tiene il suo simbolo a **leva 2**, cioè quote =
+peso × 2 × valore della parte / prezzo. Il prestito è **virtuale**: una parte dentro il mercato ha i contanti sotto zero; il **debito del
+gruppo** (quanto i contanti delle cinque parti, sommati, sono sotto zero: le parti fuori prestano i loro contanti a quelle dentro, come in un
+conto vero che tiene solo queste parti) paga il **6,75% l'anno su 360 giorni** (`stock/README.md`), diviso fra le parti con i contanti sotto
+zero. Sul conto di Alpaca (100.000 $) i 50.000 $ che le parti non usano coprono l'esposizione (al massimo 2 × 50.000 $ più i guadagni), quindi
+Alpaca quasi mai presta davvero: gli interessi si tolgono a mano, a ogni giro, dai contanti delle parti. Con la leva fissa ogni giro rimette
+l'esposizione a 2 volte il valore della parte (piccoli ordini quasi ogni giorno, come la leva fissa delle prove).
+Numeri (serie della prova 118 per le cinque del demo, senza la 13 e la 116, tenute come qui: parti fisse mai ribilanciate, leva 2 ogni giorno,
+debito del gruppo al 6,75% anche sulla 88; calcolo del 21/12: `stock/ricerca/prova_118/demo_cinque_leva2.py`, risultati in `risultati/demo_cinque_leva2.csv`): 2016-2024 **16,9% l'anno contro 14,7% dello SPY, discesa
+−29,3% contro −33,7%**, 2016 e 2022 negativi (2022 −22,7%); 2025-2026 (solo riportato, periodo già aperto) 17,1% contro 11,1%, discesa
+−13,5% contro −18,8%. A leva 1: 10,2% e 10,8%. Non passa l'esame (anni negativi, probabilità contro lo SPY 0,69): è una scelta del proprietario.
 
 ## Cosa fa (`esegui.py`)
 A ogni giro, pensato per le **15:40 di New York** dei giorni di borsa:
@@ -11,8 +23,10 @@ A ogni giro, pensato per le **15:40 di New York** dei giorni di borsa:
    modifiche (`stock/paper/aggiorna.py`: `linea_20`, `futuri`, `_Periodo`, i dati `_yahoo`, `_cboe`, `_fred_epu`; `prova_050`: `su_calendario`,
    `segnale`; `prova_056`: `giorni_decisione`, `giorno_dati`, `serie_e5`, `v5_vix`, `segnali`, `eventi`; `prova_088`: `finestre`; `prova_096`:
    `segnale_soglia`, `PESO`, `posizioni`, con `_fine_mese_96` e `_soglia_96` del paper);
-3. quote volute di ogni parte = peso × valore della parte / prezzo (mai oltre il valore della parte: 10.000 $ più il suo guadagno); una
-   strategia ferma oggi (sotto, «Una fonte giù») tiene le sue quote. **Quote frazionarie** (decisione del proprietario del 18/12: «Frazioni di
+3. interessi del prestito virtuale dal giro prima (solo in un giro non bloccato: `interessi_fino_al` in `stato.json`); quote volute di ogni
+   parte = peso × 2 × valore della parte / prezzo (mai oltre 2 volte il valore della parte); una
+   strategia ferma oggi (sotto, «Una fonte giù») tiene le sue quote, ma mai oltre 2 volte il suo valore (revisione del 21/12, Alto 1: vende
+   solo l'eccesso, non compra mai). **Quote frazionarie** (decisione del proprietario del 18/12: «Frazioni di
    quota»; SPY e IEF hanno `fractionable: true` sul demo): ogni parte investe il 100% di quanto dice la regola, non più le sole quote intere
    (con le quote intere la 50 da sola ne comprava 13 su 13,91, il 93,5% della parte: revisione del 18/12, Basso 4, ora chiuso);
 4. manda **al massimo un ordine per simbolo** (SPY netto delle parti 20, 50, 56 e 96; IEF della 88), a mercato, `time_in_force: "day"` (mai
@@ -40,9 +54,10 @@ python3 -m pytest stock/demo2 -q        # test senza rete
   (`demo2-AAAA-MM-GG-SPY`, `...-IEF`) già usato; un ordine «in volo» non chiuso; il file **`stock/demo2/FERMO`** presente (interruttore
   manuale); una fonte che nessuna strategia dichiara. I controlli del conto, dell'orologio, delle posizioni e dell'interruttore restano per tutti.
 * **Una fonte giù ferma solo le strategie che la usano** (revisione del 18/12, Medio 2; prima fermava tutte e cinque e le uscite a calendario
-  slittavano di un giorno). Quel giorno la strategia ferma tiene le sue quote e non ordina (nel giornale: `50=1 ferma`); le altre vanno
+  slittavano di un giorno). Quel giorno la strategia ferma tiene le sue quote e non ordina (nel giornale: `50=1 ferma`), tranne la vendita
+  della parte oltre 2 volte il suo valore, che passa anche quando sono ferme tutte le strategie del simbolo; le altre vanno
   avanti con il loro ordine. Lo stesso per un calcolo fallito di una strategia e per la 50 senza il segnale del giorno prima. Se sono ferme
-  tutte le strategie di un simbolo (per esempio la 88 sull'IEF), su quel simbolo nessun ordine. L'attesa normale del dato FRED della 56 non
+  tutte le strategie di un simbolo (per esempio la 88 sull'IEF), su quel simbolo nessun ordine (tranne quella vendita). L'attesa normale del dato FRED della 56 non
   ferma nemmeno la 56 (tiene il peso di prima).
 
   | strategia | fonti (`FONTI` in `esegui.py`) |
@@ -58,8 +73,10 @@ python3 -m pytest stock/demo2 -q        # test senza rete
 * **Ordine in volo**: prima di mandarlo si salva su disco (`in_volo` in `stato.json`); al giro dopo si cerca con l'id del cliente e si chiude
   (parti e riga del giornale). Giornale, stato e `STATO_DEMO2.md` si scrivono con file temporaneo e rinomina, prima il giornale e poi lo stato.
 * Simboli in una lista chiusa (`SIMBOLI = ("SPY", "IEF")`): ogni altro simbolo è rifiutato prima di qualsiasi chiamata.
-* Niente corti, niente leva: quantità finale fra 0 e quanto si compra con il 99,5% del contante (i due simboli insieme); una vendita non
-  supera mai la posizione (la vendita di tutto usa la quantità esatta del conto); valore di un ordine ≤ 110% del conto.
+* Niente corti; leva al massimo 2 sul valore di ogni parte (`LEVA`, e `LEVA_MASSIMA` = 2 anche se qualcuno alzasse `LEVA`: di notte Alpaca
+  non dà di più); gli acquisti dei due simboli insieme al massimo il 99,5% del **potere d'acquisto della notte** di Alpaca
+  (`regt_buying_power`, 2 × patrimonio − posizioni), o del contante se Alpaca non lo dà; una vendita non supera mai la posizione (la vendita
+  di tutto usa la quantità esatta del conto); valore di un ordine ≤ 110% del conto.
 
 ## Dove gira
 Una routine nel cloud lancia **`stock/demo2/giro.sh`** ogni giorno di borsa verso le 15:40 di New York, in una copia nuova del repository:
@@ -71,10 +88,11 @@ da `/v2/clock`, quindi il giro delle 15:40 trova la borsa chiusa e salta; i camb
 
 ## Letture scelte (da confermare)
 * **Capitale** (18/12): al primo giro (non in `--prova`) ogni strategia riceve una parte fissa di **10.000 $** in contanti (`CAPITALE_PARTE`),
-  salvata in `stato.json`; il resto del conto non si usa. Poi ogni parte è un conto virtuale (contanti + quote frazionarie del suo simbolo) che
+  salvata in `stato.json`; il resto del conto non si usa (dal 21/12 copre la leva 2). Poi ogni parte è un conto virtuale (contanti, anche sotto zero a leva 2, + quote frazionarie del suo simbolo) che
   segue solo i suoi ordini: dopo ogni giro le quote volute delle parti di un simbolo si scalano perché la somma sia la posizione vera, e la
-  differenza si paga al prezzo eseguito. Una parte investe al massimo il suo valore (10.000 $ più il suo guadagno, meno le sue perdite). I
-  dividendi entrano nel conto vero ma non nelle parti.
+  differenza si paga al prezzo eseguito. Una parte investe al massimo 2 volte il suo valore (10.000 $ più il suo guadagno, meno le sue perdite e gli interessi). I
+  dividendi entrano nel conto vero ma non nelle parti (e i contanti delle parti non prendono interessi): a leva 2 una parte sempre nello SPY
+  misura circa 2,4 punti l'anno meno del modello (stima della revisione del 21/12, Medio 3); il conto intero li ha.
 * **Partenza**: come il paper, dal **18/12/2026** (prima di quel giorno tutte a zero): la 20 compra alle 15:40 del 18/12 (finestra di Natale,
   sotto); la 50 alla chiusura del 18/12 usa il segnale del 17/12; la 56 alla prima decisione (venerdì 18/12); la 88 alla prima finestra (entrata alla chiusura del 28/12, uscita alla chiusura del 31/12);
   la 96 alla prima decisione (chiusura del 18/12), eseguita il 21/12.

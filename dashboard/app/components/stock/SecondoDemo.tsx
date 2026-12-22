@@ -91,7 +91,8 @@ export default function SecondoDemo({ dati = datiVeri as unknown as DatiDemo2 }:
         <header>
           <h1 className={s.titolo}>Secondo conto demo</h1>
           <p className={s.sotto}>
-            Cinque strategie promosse, 10.000 $ ciascuna, con i soldi finti di Alpaca. Un giro al giorno alle 15:40 di New York.
+            Cinque strategie promosse, 10.000 $ ciascuna a leva 2 dal 22/12 (fino a 20.000 $ investiti, prestito finto al 6,75% l'anno già
+            tolto), con i soldi finti di Alpaca. Un giro al giorno alle 15:40 di New York.
           </p>
         </header>
 
