@@ -1,0 +1,46 @@
+OK  riferimento sviluppo uguale alla serie registrata della 13 (giorni 2036, scarto 0.0e+00)
+OK  riferimento chiuso uguale alla serie registrata della 13 (giorni 488, scarto 0.0e+00)
+OK  date dentro i periodi (2016-11-28 - 2026-12-11)
+OK  sviluppo: senza aggiunte l'universo e' quello di dati_comuni (53500 righe)
+OK  sviluppo: 500 titoli distinti ogni mese 
+OK  sviluppo: aggiungere non fa entrare titoli vecchi nuovi 
+OK  sviluppo: nessun fondo o collaudo tolto a mano nell'universo 
+OK  sviluppo: nessun doppione SQ/XYZ o CENN (coppie-mese con stesso simbolo vecchio e aggiunto: 6)
+OK  sviluppo: barre degli aggiunti nell'universo con controvalore non rettificato e prezzi sopra zero (volume rettificato arrotondato a zero su 83383 barre; barre a volume zero nei titoli vecchi: 31559)
+OK  sviluppo: V1 rifatta con una seconda scrittura (giorni 2036, scarto massimo 1.0e-16)
+OK  universo fino a giugno 2020 uguale con i mesi successivi tolti 
+OK  V1 fino al 30/6/2020 uguale con i dati tagliati (giorni 903, scarto 1.0e-16)
+OK  sviluppo: 12 notti di titoli aggiunti riscaricate (12/12)
+    HMNY~2696 2017-11-27 usata +0.0123 riscaricata +0.0123
+    ROKU~4772 2023-03-15 usata -0.0185 riscaricata -0.0185
+    CTRA~1513 2022-04-29 usata +0.0066 riscaricata +0.0066
+    ET~2029 2024-02-09 usata +0.0009 riscaricata +0.0009
+    ET~2029 2023-09-22 usata +0.0009 riscaricata +0.0009
+    MRO~3734 2022-10-13 usata -0.0181 riscaricata -0.0181
+    NFX~3893 2017-02-15 usata -0.0082 riscaricata -0.0082
+    RICE~4716 2017-01-27 usata -0.0263 riscaricata -0.0263
+    AYX~625 2019-04-18 usata -0.0044 riscaricata -0.0044
+    MON~3701 2017-05-12 usata +0.0018 riscaricata +0.0018
+    JNPR~3109 2018-10-26 usata -0.0140 riscaricata -0.0140
+    ET~2029 2023-09-25 usata +0.0009 riscaricata +0.0009
+OK  chiuso: senza aggiunte l'universo e' quello di dati_comuni (65500 righe)
+OK  chiuso: 500 titoli distinti ogni mese 
+OK  chiuso: aggiungere non fa entrare titoli vecchi nuovi 
+OK  chiuso: nessun fondo o collaudo tolto a mano nell'universo 
+OK  chiuso: nessun doppione SQ/XYZ o CENN (coppie-mese con stesso simbolo vecchio e aggiunto: 6)
+OK  chiuso: barre degli aggiunti nell'universo con controvalore non rettificato e prezzi sopra zero (volume rettificato arrotondato a zero su 35811 barre; barre a volume zero nei titoli vecchi: 34364)
+OK  chiuso: V1 rifatta con una seconda scrittura (giorni 488, scarto massimo 9.9e-17)
+OK  chiuso: 12 notti di titoli aggiunti riscaricate (12/12)
+    DFS~125 2025-04-22 usata +0.0184 riscaricata +0.0184
+    WBA~957 2025-01-29 usata -0.0009 riscaricata -0.0009
+    ROKU~837 2025-02-07 usata -0.0026 riscaricata -0.0026
+    ITCI~691 2025-02-20 usata +0.0006 riscaricata +0.0006
+    FL~152 2025-06-04 usata -0.0004 riscaricata -0.0004
+    CRNX~563 2026-08-20 usata +0.0002 riscaricata +0.0002
+    ROKU~837 2025-01-03 usata +0.0034 riscaricata +0.0034
+    ET~612 2025-06-24 usata -0.0032 riscaricata -0.0032
+    FL~152 2025-07-01 usata -0.0016 riscaricata -0.0016
+    ITCI~691 2025-03-14 usata -0.0006 riscaricata -0.0006
+    TEVA~916 2026-01-16 usata -0.0006 riscaricata -0.0006
+    WBA~957 2025-04-16 usata -0.0028 riscaricata -0.0028
+21 su 21

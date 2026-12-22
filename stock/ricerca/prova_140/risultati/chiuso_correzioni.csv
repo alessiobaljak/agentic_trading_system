@@ -1,0 +1,49 @@
+ent,simbolo,alias,data,resa_rettificata,resa_non_rettificata,resa_usata,regola,operazioni
+0.0,AA,AA,2016-11-01,-0.7331,-0.1992,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.33333
+28.0,ARNC,ARNC,2020-04-01,-0.8923,-0.5691,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.25
+41.0,BBIG,BBIG EDNT XSPL,2022-06-30,-0.1689,-0.2995,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+50.0,BLUE,BLUE,2021-11-05,-0.2027,-0.4784,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+50.0,BLUE,BLUE,2021-11-08,-0.1857,-0.1857,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+264.0,SERV,SERV TMX,2018-10-01,-0.6715,-0.3431,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.5
+283.0,SPWR,SPWR,2020-08-27,-0.189,-0.1891,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+284.0,SRC,SRC,2018-06-01,-0.9128,-0.1279,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.1
+305.0,TGNA,TGNA,2017-06-01,-0.7845,-0.3534,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.33333
+377.0,AEHL,AEHL,2023-03-24,-0.7497,0.0011,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.25
+382.0,AIIO,AIIO NWTN,2026-06-03,-0.8978,0.0217,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.1
+422.0,AXIA,AXIA EBR,2025-12-22,-0.225,-0.225,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+431.0,BHAT,BHAT,2026-03-06,-0.9813,-0.0645,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.02
+431.0,BHAT,BHAT,2026-03-09,48.4253,48.4253,-0.0115,frazionamento noto non applicato (o applicato male),frazionamento 0.02
+520.0,DVLT,DVLT WISA,2026-01-07,-0.175,-0.175,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+558.0,FULC,FULC SLTE,2026-12-10,11.0563,-0.0127,-0.0127,"rettificato oltre 50%, non rettificato entro 25%",dividendo 3.6082
+560.0,GB,GB,2016-03-14,-0.6975,-0.0915,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.333
+572.0,GNPX,GNPX,2025-10-20,-0.2284,-0.2284,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.02; scorporo 
+572.0,GNPX,GNPX,2025-10-21,-0.1786,40.0714,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.02; scorporo 
+617.0,JAGX,JAGX,2026-03-03,-0.2321,-0.2321,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+617.0,JAGX,JAGX,2026-10-16,-0.232,-0.232,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+617.0,JAGX,JAGX,2026-10-19,-0.2,-0.2,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo 
+713.0,HLSQ,HLSQ PHGE,2025-11-26,-0.1869,-0.1869,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.05263157894736842; scorporo 
+726.0,PRPH,PRPH,2025-12-23,-0.2918,-0.2918,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.1; scorporo 
+789.0,SMX,SMX,2026-11-10,1.0588,1.0588,-0.2647,frazionamento noto non applicato (o applicato male),frazionamento 0.35714285714285715
+796.0,SONN,SONN,2025-12-02,-0.5935,-0.5935,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,scorporo ; fusione 
+808.0,STKH,STKH,2026-07-28,1.6667,1.6667,-0.1111,frazionamento noto non applicato (o applicato male),frazionamento 0.3333333333333333
+816.0,SVRE,SVRE,2026-12-02,-0.6662,0.0013,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.3333333333333333
+817.0,SWI,SWI,2021-07-30,-0.5083,-0.0166,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.5
+817.0,SWI,SWI,2021-08-02,0.9639,0.9635,-0.0182,frazionamento noto non applicato (o applicato male),frazionamento 0.5
+863.0,VJET,VJET VTAK,2020-08-14,-0.8055,-0.0277,0.0,scorporo non o mal rettificato (Alpaca): giorno a zero,frazionamento 0.2
+,BHVN,,2022-10-04,,,,serie tagliata (altra societa' o concambio non rettificato),
+,GRUB,,2021-06-15,,,,serie tagliata (altra societa' o concambio non rettificato),
+,INBX,,2024-05-31,,,,serie tagliata (altra societa' o concambio non rettificato),
+,SPRT,,2021-09-14,,,,serie tagliata (altra societa' o concambio non rettificato),
+715.0,PINC,,2026-06-11,,,,barra finta (meno di 1.000 $): tolta,
+895.0,ZVV,,2016-04-07,,,,barra finta (meno di 1.000 $): tolta,
+895.0,ZVV,,2016-04-19,,,,barra finta (meno di 1.000 $): tolta,
+895.0,ZVV,,2017-06-06,,,,barra finta (meno di 1.000 $): tolta,
+414.0,ATEST,,,,,,simbolo di collaudo della borsa: escluso,
+667.0,MTEST,,,,,,simbolo di collaudo della borsa: escluso,
+684.0,NTEST,,,,,,simbolo di collaudo della borsa: escluso,
+730.0,PTEST,,,,,,simbolo di collaudo della borsa: escluso,
+888.0,ZAZZT,,,,,,simbolo di collaudo della borsa: escluso,
+891.0,ZJZZT,,,,,,simbolo di collaudo della borsa: escluso,
+896.0,ZVZZT,,,,,,simbolo di collaudo della borsa: escluso,
+908.0,NTEST,,,,,,simbolo di collaudo della borsa: escluso,
+909.0,PTEST,,,,,,simbolo di collaudo della borsa: escluso,

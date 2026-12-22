@@ -1,0 +1,10 @@
+{
+ "periodo": "chiuso",
+ "giorni_registrati": 488,
+ "giorni_rifatti": 488,
+ "scarto_massimo": 9.93129189996722e-17,
+ "giorni_oltre_1e-9": 0,
+ "saltati": 227,
+ "sharpe_registrato": 1.0359903233295975,
+ "sharpe_rifatto": 1.0359903233296057
+}

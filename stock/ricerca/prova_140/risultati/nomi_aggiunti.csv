@@ -1,0 +1,430 @@
+periodo,col,mesi,nome,alias
+sviluppo,EA~1824,107,Electronic Arts Inc. - Common Stock | Electronic Arts Inc.,EA
+sviluppo,DFS~1671,107,Discover Financial Services Common Stock | Discover Financial Services,DFS
+sviluppo,WBA~5949,106,"Walgreens Boots Alliance, Inc. - Common Stock | Walgreens Boots Alliance, Inc.",WBA
+sviluppo,PARA~4248,102,"CBS Corporation Class B Common Stock | Parabolic Technologies, Inc. Class A Common Stock | Parabolic Technologies, Inc. - Class A Common Stock | Paramount Global | ViacomCBS Inc. - Class B Common Stoc",CBS PARA VIAC
+sviluppo,MRO~3734,101,Marathon Oil Corporation Common Stock | Marathon Oil Corp,MRO
+sviluppo,PXD~4556,100,Pioneer Natural Resources Company Common Stock | Pioneer Natural Resources Co,PXD
+sviluppo,HES~2652,99,Hess Corporation Common Stock | Hess Corp,HES
+sviluppo,ATVI~541,94,"Activision Blizzard, Inc - Common Stock | Activision Blizzard, Inc.",ATVI
+sviluppo,SPLK~5194,93,Splunk Inc. - Common Stock,SPLK
+sviluppo,X~6087,92,United States Steel Corporation Common Stock | United States Steel Corp,X
+sviluppo,ROKU~4772,87,"Roku, Inc. - Class A Common Stock | Roku, Inc",ROKU
+sviluppo,CTRA~1513,84,"Alpha Metallurgical Resources, Inc. | Alpha Metallurgical Resources, Inc. Common Stock | Alta Mesa Resources, Inc. /de | Cabot Oil & Gas Corporation Common Stock | Cabot Oil & Gas Corp | Coterra Energ",AMR COG CTRA SRUN
+sviluppo,TWTR~5663,82,"Twitter, Inc. Common Stock | Twitter, Inc.",TWTR
+sviluppo,QRVO~4587,81,"Qorvo, Inc. - Common Stock | Qorvo, Inc.",QRVO
+sviluppo,VMW~5854,79,"Vmware, Inc. Common stock, Class A",VMW
+sviluppo,CTXS~1527,76,"Citrix Systems, Inc. - Common Stock | Citrix Systems Inc",CTXS
+sviluppo,K~3132,75,Kellanova Common Stock | Kellogg Co,K
+sviluppo,AVB~564,66,"AvalonBay Communities, Inc. Common Stock",AVB
+sviluppo,EXAS~2075,65,Exact Sciences Corporation - Common Stock | Exact Sciences Corp,EXAS
+sviluppo,SIVBQ~5048,63,SVB Financial Group - Common Stock | Svb Financial Group,SIVB SIVBQ
+sviluppo,HOLX~2707,62,"Hologic, Inc. - Common Stock | Hologic Inc",HOLX
+sviluppo,FRCB~2257,61,FIRST REPUBLIC BANK Common Stock | FIRST REP BK SAN FRANCISCO CALIF NEW COM,FRC FRCB
+sviluppo,DISCA~1692,60,"Discovery, Inc. - Series A Common Stock | Discovery Communications, Inc.",DISCA
+sviluppo,ANSS~364,54,Leverage Shares 1X Short Anthropic Daily ETF | Ansys Inc,ANSS
+sviluppo,JWN~3125,53,"Nordstrom, Inc. Common Stock | Nordstrom Inc",JWN
+sviluppo,FL~2194,51,"Foot Locker, Inc.",FL
+sviluppo,SGEN~4982,49,Seagen Inc.  - Common Stock | Seattle Genetics Inc /wa,SGEN
+sviluppo,STI~5272,48,"Nubia Brand International Corp. - Class A Common Stock | Solidion Technology, Inc. Common Stock | Solidion Technology, Inc. - Common Stock | Suntrust Banks Inc",NUBI STI
+sviluppo,ZEN~6201,47,"Zendesk, Inc. Common Stock",ZEN
+sviluppo,COUP~1398,46,Coupa Software Incorporated - Common Stock | Coupons.Com Inc,COUP
+sviluppo,DISH~1694,46,DISH Network Corporation - Class A Common Stock | Dish Network Corp,DISH
+sviluppo,GRUB~2547,43,Just Eat Takeaway.com N.V. American Depositary Shares | Just Eat Takeaway.com N.V. - American Depositary Shares | Grubhub Inc.,GRUB
+sviluppo,SWN~5345,43,Southwestern Energy Company Common Stock | Southwestern Energy Co,SWN
+sviluppo,CLR~1280,43,"Continental Resources, Inc. Common Stock | Continental Resources, Inc",CLR
+sviluppo,HZNP~2804,40,Horizon Therapeutics Public Limited Company - Ordinary Shares | Horizon Pharma Plc,HZNP
+sviluppo,CMA~1293,35,Comerica Incorporated Common Stock | Comerica Inc /new/,CMA
+sviluppo,BBBY~662,35,"Bed Bath & Beyond, Inc. Common Stock | Bed Bath & Beyond Inc",BBBY
+sviluppo,AET~136,35,Aetna Inc. Common Stock | Aetna Inc /pa/,AET
+sviluppo,NLSN~3927,34,Nielsen N.V. Ordinary Shares | Nielsen Holdings Plc,NLSN
+sviluppo,PX~4554,34,"P10, Inc. Class A Common Stock | Praxair Inc | Ridgepost Capital, Inc. | Ridgepost Capital, Inc. Class A Common Stock",PIOE PX RPC
+sviluppo,ET~2029,34,"Energy Transfer LP Common Units | Energy Transfer LP | Energy Transfer Equity, L.P. Energy Transfer Equity, L.P. Common Units representing Limited Partnership interests | Energy Transfer Equity, L.P.",ET ETE
+sviluppo,CZR~1603,32,"Caesars Entertainment, Inc. Common Stock | Caesars Entertainment, Inc. - Common Stock | Caesars Entertainment Corp",CZR
+sviluppo,WBD~5951,32,"Warner Bros. Discovery, Inc. - Series A Common Stock | Warner Bros. Discovery, Inc.",WBD WBDWV
+sviluppo,ABMD~35,31,"ABIOMED, Inc. - Common Stock | Abiomed Inc",ABMD
+sviluppo,TWX~5664,30,Time Warner Inc. New Common Stock | Time Warner Inc.,TWX
+sviluppo,MON~3701,30,Monument Circle Acquisition Corp. - Class A Common Stock | Monsanto Co /new/,MON
+sviluppo,JNPR~3109,30,"Juniper Networks, Inc. Common Stock | Juniper Networks Inc",JNPR
+sviluppo,COL~1370,29,"Rockwell Collins, Inc. Common Stock",COL
+sviluppo,NFX~3893,27,Corgi NFLX 2x Daily ETF | Newfield Exploration Co /de/,NFX
+sviluppo,S~4848,26,"SentinelOne, Inc. | SentinelOne, Inc. Class A Common Stock | Sprint Corp",S
+sviluppo,ARNC~454,24,Arconic Corporation Common Stock  | Arconic Inc.,ARNC
+sviluppo,AYX~625,24,"Alteryx, Inc. Class A Common Stock | Alteryx, Inc.",AYX
+sviluppo,SBNY~4885,24,SIGNATURE BK NEW YORK N Y | Signature Bank - Common Stock,SBNY
+sviluppo,BCR~692,24,"C.R. Bard, Inc. Common Stock",BCR
+sviluppo,HBI~2620,24,Hanesbrands Inc. Common Stock | Hanesbrands Inc.,HBI
+sviluppo,SPR~5204,23,"Spirit Aerosystems Holdings, Inc. Common Stock | Spirit Aerosystems Holdings, Inc.",SPR
+sviluppo,MNK~3674,22,Mallinckrodt plc Ordinary Shares | Mallinckrodt Plc | MALLINCKRODT PLC NEW Common Shares,MNK MNKTQ
+sviluppo,LVLT~3472,22,"Level 3 Communications, Inc. Common Stock | Level 3 Communications Inc",LVLT
+sviluppo,CBOE~1070,22,"Cboe Global Markets, Inc. | Cboe Global Markets, Inc. Common Stock",CBOE
+sviluppo,NKLA~3923,20,Nikola Corporation - Common Stock | Nikola Corp | VectoIQ Acquisition Corp. II - Class A Common Stock | Vectoiq Acquisition Corp.,NKLA VTIQ
+sviluppo,WFM~5983,20,Whole Foods Market Inc,WFM
+sviluppo,RAI~4613,19,Reynolds American Inc,RAI
+sviluppo,POT~4422,19,Potash Corporation of Saskatchewan Inc. Common Stock,POT
+sviluppo,ANDV~352,19,Andeavor Common Stock | Andeavor | Tesoro Corp /new/,ANDV TSO
+sviluppo,FTCH~2296,19,Farfetch Limited Class A Ordinary Shares,FTCH
+sviluppo,MJN~3639,18,Mead Johnson Nutrition Co,MJN
+sviluppo,BHI~759,18,Baker Hughes Inc,BHI
+sviluppo,KVUE~3248,18,Kenvue Inc. Common Stock | Kenvue Inc.,KVUE
+sviluppo,RAD~4611,17,Rite Aid Corporation Common Stock | Rite Aid Corp,RAD
+sviluppo,CTLT~1505,17,"Catalent, Inc. Common Stock | Catalent, Inc.",CTLT
+sviluppo,OAS~4086,17,Chord Energy Corporation Common Stock | Chord Energy Corporation - Common Stock | Chord Energy Corp | Oasis Petroleum Inc. - Common Stock | Oasis Petroleum Inc. | Oasis Petroleum Inc. Common Stock,CHRD OAS OASPQ
+sviluppo,LBRDK~3282,17,Liberty Broadband Corporation - Class C Common Stock,LBRDK
+sviluppo,ENDP~1934,16,Endo International plc - Ordinary Shares | Endo International Plc,ENDP
+sviluppo,IPG~2995,16,"Interpublic Group of Companies, Inc. (The) Common Stock | Interpublic Group of Companies, Inc.",IPG
+sviluppo,AABA~3,16,Altaba Inc. - Common Stock | Yahoo Inc,AABA YHOO
+sviluppo,WP~6043,16,"Vantiv, Inc. Class A Common Stock | Worldpay, Inc. Class A Common Stock | Worldpay, Inc.",VNTV WP
+sviluppo,SNI~5132,16,"Scripps Networks Interactive, Inc - Class A Common Stock | Scripps Networks Interactive, Inc.",SNI
+sviluppo,JCP~3090,16,"J.C. Penney Company, Inc. Holding Company Common Stock | J C Penney Co Inc",JCP
+sviluppo,LLTC~3376,15,,LLTC
+sviluppo,P~4230,15,"Everpure, Inc. | Everpure, Inc. Class A common stock | Pandora Media, Inc.",P
+sviluppo,PNRA~6297,15,,PNRA
+sviluppo,WFT~5985,14,Weatherford International plc (Ireland) | Weatherford International Plc,WFT
+sviluppo,SRCL~5231,14,"Stericycle, Inc. - Common Stock | Stericycle Inc",SRCL
+sviluppo,COHR~1366,14,Coherent Corp. | Coherent Corp. Common Stock,COHR
+sviluppo,CLVS~1287,14,"Clovis Oncology, Inc. - Common Stock | Clovis Oncology, Inc.",CLVS
+sviluppo,WW~6080,13,"Willis Towers Watson Public Limited Company Ordinary Shares | Willis Towers Watson Public Limited Company - Ordinary Shares | Weight Watchers International Inc | WW International, Inc. Common Stock | ",WTW WW
+sviluppo,STJ~5275,13,,STJ
+sviluppo,SAVE~4876,13,"Spirit Airlines, Inc. Common Stock | Spirit Airlines, Inc.",SAVE
+sviluppo,RICE~4716,13,Archaea Energy Inc. Class A Common Stock | Rice Acquisition Corp. Class A Common Stock | Rice Energy Inc.,LFG RICE
+sviluppo,SWAV~5333,13,"Shockwave Medical, Inc. - Common Stock | Shockwave Medical, Inc.",SWAV
+sviluppo,LNKD~6282,12,,LNKD
+sviluppo,UN~5721,12,Corgi UNH 2x Daily ETF,UN
+sviluppo,SKX~5063,12,"Skechers U.S.A., Inc. Common Stock | Skechers USA Inc",SKX
+sviluppo,CA~1000,12,Xtrackers California Municipal Bonds ETF,CA
+sviluppo,DWTI~6266,11,,DWTI
+sviluppo,MT~3762,11,ArcelorMittal | Arcelor Mittal NY Registry Shares NEW,MT
+sviluppo,SEE~4936,11,Sealed Air Corporation Common Stock | Sealed Air Corp/de,SEE
+sviluppo,MASI~3514,10,Masimo Corporation - Common Stock | Masimo Corp,MASI
+sviluppo,AVLR~581,10,"Avalara, Inc. Common Stock | Avalara Inc",AVLR
+sviluppo,MNDT~3671,10,"FireEye, Inc. - Common Stock | Fireeye, Inc. | Mandiant, Inc. Common Stock | Mandiant, Inc. - Common Stock | Mandiant, Inc.",FEYE MNDT
+sviluppo,UWTI~6314,10,,UWTI
+sviluppo,IRBT~3010,10,iRobot Corporation - Common Stock | Irobot Corp,IRBT
+sviluppo,EMC~1923,9,Global X Emerging Markets Great Consumer ETF | Emc Corp,EMC
+sviluppo,GXP~2600,9,Great Plains Energy Incorporated Common Stock,GXP
+sviluppo,WWAV~6081,9,Whitewave Foods Co,WWAV
+sviluppo,TYC~5672,9,Tyco International Plc,TYC
+sviluppo,CFLT~1176,9,"Confluent, Inc. - Class A Common Stock | Confluent, Inc.",CFLT
+sviluppo,HOT~2715,9,,HOT
+sviluppo,AA~1,9,Alcoa Corporation | Alcoa Corporation Common Stock  | Alcoa Inc.,AA
+sviluppo,CSC~1474,9,,CSC
+sviluppo,DAY~1621,9,"Ceridian HCM Holding Inc. Common Stock | Dayforce, Inc. Common Stock",CDAY DAY
+sviluppo,APLS~393,8,"Apellis Pharmaceuticals, Inc. - Common Stock | Apellis Pharmaceuticals, Inc.",APLS
+sviluppo,SRNEQ~5237,8,"SORRENTO THERAPEUTICS INC Common Stock | Sorrento Therapeutics, Inc. - Common Stock | Sorrento Therapeutics, Inc.",SRNE SRNEQ
+sviluppo,EGN~1887,8,Energen Corporation Common Stock | Energen Corp,EGN
+sviluppo,SCTY~4914,8,Solarcity Corp,SCTY
+sviluppo,BWLD~970,8,"Buffalo Wild Wings, Inc. - Common Stock | Buffalo Wild Wings Inc",BWLD
+sviluppo,MDVN~3574,8,"Medivation, Inc.",MDVN
+sviluppo,QIHU~6299,7,,QIHU
+sviluppo,HAR~2612,7,,HAR
+sviluppo,ICPT~2839,7,"Intercept Pharmaceuticals, Inc. - Common Stock | Intercept Pharmaceuticals Inc",ICPT
+sviluppo,CYBR~1589,7,CyberArk Software Ltd. - Ordinary Shares,CYBR
+sviluppo,JUNO~3122,7,"Juno Therapeutics, Inc. - Common Stock | Juno Therapeutics, Inc.",JUNO
+sviluppo,KITE~3174,7,"Kite Pharma, Inc.",KITE
+sviluppo,SLCA~5074,7,"U.S. Silica Holdings, Inc. Common Stock | U.S. Silica Holdings, Inc.",SLCA
+sviluppo,LK~3367,7,Luckin Coffee Inc. - American Depositary Shares,LK
+sviluppo,THS~5476,6,"Treehouse Foods, Inc. Common Stock | Treehouse Foods, Inc.",THS
+sviluppo,BXLT~984,6,Baxalta Inc,BXLT
+sviluppo,VXRT~5929,6,"Atea Pharmaceuticals, Inc. Common Stock | Atea Pharmaceuticals, Inc. - common stock | Atea Pharmaceuticals, Inc. | Biota Pharmaceuticals, Inc. | Vaxart, Inc Common Stock | Vaxart, Inc. - Common Stock ",AVIR BOTA VXRT
+sviluppo,LOGC~3403,6,"CONTEXTLOGIC HLDGS INC COM | ContextLogic Inc. - Class A Common Stock | Logicbio Therapeutics, Inc. | Wright Investors Service Holdings, Inc.",LOGC WISH
+sviluppo,NVTA~4051,6,Invitae Corporation Common Stock | Invitae Corp,NVTA
+sviluppo,BRCD~892,6,"Brocade Communications Systems, Inc. - Common Stock",BRCD
+sviluppo,ALR~269,6,AlerisLife Inc. - Common Shares | Alere Inc. | Five Star Senior Living Inc. - Common Shares | Five Star Quality Care Inc,ALR FVE
+sviluppo,SPLS~5195,6,PIMCO US Stocks PLUS Active Bond Exchange-Traded Fund | Staples Inc,SPLS
+sviluppo,LAZR~3277,6,"Gores Metropoulos, Inc. - Class A Common Stock | Tema Photonics & Optical ETF | Luminar Technologies, Inc./De",GMHI LAZR
+sviluppo,RIDEQ~4722,6,DiamondPeak Holdings Corp. - Class A Common Stock | Lordstown Motors Corp. - Class A Common Stock | Lordstown Motors Corp.,DPHC RIDE RIDEQ
+sviluppo,SPWR~5216,6,SunPower Inc. Common Stock | SunPower Inc. - Common Stock | Sunpower Corp,SPWR
+sviluppo,SAGE~4858,6,"Sage Therapeutics, Inc. - Common Stock | Sage Therapeutics, Inc.",SAGE
+sviluppo,SMAR~5093,6,Smartsheet Inc. Class A Common Stock | Smartsheet Inc,SMAR
+sviluppo,BIVV~790,6,Bioverativ Inc. - Common Stock  | Bioverativ Inc.,BIVV
+sviluppo,MSCC~3746,6,Microsemi Corporation - Common Stock | Microsemi Corp,MSCC
+sviluppo,PDCE~4293,6,"PDC Energy, Inc. - Common Stock | Pdc Energy, Inc.",PDCE
+sviluppo,DIDI~1687,6,DiDi Global Inc. American Depositary Shares (each four representing one Class A Ordinary Share),DIDI
+sviluppo,BLUE~831,6,"bluebird bio, Inc. - Common Stock | Bluebird Bio, Inc.",BLUE
+sviluppo,DRE~1755,6,Duke Realty Corporation Common Stock | Duke Realty Corp,DRE
+sviluppo,ARG~437,5,,ARG
+sviluppo,SNDK~5126,5,Sandisk Corporation Common Stock | Sandisk Corporation - Common Stock When-Issued | Sandisk Corp,SNDK
+sviluppo,NEWR~3882,5,"New Relic, Inc. Common Stock | New Relic, Inc.",NEWR
+sviluppo,AES~134,5,The AES Corporation Common Stock | Aes Corp,AES
+sviluppo,RETA~4685,5,"Reata Pharmaceuticals, Inc. - Class A Common Stock | Reata Pharmaceuticals Inc",RETA
+sviluppo,RSPP~4800,5,"RSP Permian, Inc. Common Stock | Rsp Permian, Inc.",RSPP
+sviluppo,AGU~180,5,Agrium Inc. Common Stock,AGU
+sviluppo,VAL~5775,5,Ensco Rowan plc Class A Ordinary Shares | Ensco Plc | Valaris Limited Common Shares | Valaris Ltd,ESV VAL
+sviluppo,IMGN~2902,5,"ImmunoGen, Inc. - Common Stock | Immunogen Inc",IMGN
+sviluppo,TWC~5654,5,,TWC
+sviluppo,CPN~1413,5,Calpine Corporation Common Stock | Calpine Corp,CPN
+sviluppo,BEAV~711,5,B/e Aerospace Inc,BEAV
+sviluppo,CBI~1064,5,Chicago Bridge & Iron Company N.V. Common Stock,CBI
+sviluppo,KRTX~3231,5,"Karuna Therapeutics, Inc. - Common Stock | Karuna Therapeutics, Inc.",KRTX
+sviluppo,CAA~1002,5,"CalAtlantic Group, Inc. Common Stock",CAA
+sviluppo,OCLR~4102,5,"Oclaro, Inc. - Common Stock | Oclaro, Inc.",OCLR
+sviluppo,CPE~1406,5,Callon Petroleum Company Common Stock | Callon Petroleum Co,CPE
+sviluppo,CAM~1025,4,AB California Intermediate Municipal ETF,CAM
+sviluppo,JAH~3068,4,Jarden Corp,JAH
+sviluppo,AKRX~228,4,"Akorn, Inc. - Common Stock | Akorn Inc",AKRX
+sviluppo,PRXL~6298,4,,PRXL
+sviluppo,ISEE~3025,4,"IVERIC bio, Inc. - Common Stock | Iveric Bio, Inc. | Ophthotech Corporation - Common Stock | Ophthotech Corp.",ISEE OPHT
+sviluppo,MRTX~3739,4,"Mirati Therapeutics, Inc. - Common Stock | Mirati Therapeutics, Inc.",MRTX
+sviluppo,GTLS~2580,4,"Chart Industries, Inc. Common Stock | Chart Industries Inc",GTLS
+sviluppo,LTHM~3453,4,Livent Corporation Common Stock | Livent Corp.,LTHM
+sviluppo,BKI~799,4,"Black Knight, Inc. Common Stock  | Black Knight, Inc.",BKI
+sviluppo,VALE.P~5779,4,VALE S.A.,VALE.P
+sviluppo,ARIA~442,4,Aria Opportunities ETF | ARIA Opportunities ETF | Ariad Pharmaceuticals Inc,ARIA
+sviluppo,IDEX~2846,4,"Ideanomics, Inc. - Common Stock | Ideanomics, Inc. | Seven Stars Cloud Group, Inc. - Common Stock | You On Demand Holdings, Inc.",IDEX SSC YOD
+sviluppo,CVC~1545,4,Cablevision Systems Corp /ny,CVC
+sviluppo,OSH~4200,4,"Oak Street Health, Inc. Common Stock | Oak Street Health, Inc.",OSH
+sviluppo,BBIG~667,4,"VINCO VENTURES INC Common Stock | Vinco Ventures, Inc. - Common Stock | Edison Nation, Inc. - Common Stock | Edison Nation, Inc. | Xspand Products Lab, Inc. - Common Stock | Xspand Products Lab, Inc.",BBIG EDNT XSPL
+sviluppo,AMSG~6253,4,,AMSG
+sviluppo,WNR~6031,4,"Western Refining, Inc.",WNR
+sviluppo,CPGX~1407,4,"Columbia Pipeline Group, Inc.",CPGX
+sviluppo,PACW~4237,3,PacWest Bancorp - Common Stock | Pacwest Bancorp,PACW
+sviluppo,WR~6050,3,Corgi U.S. War Machine ETF,WR
+sviluppo,NE~3858,3,Noble Corporation plc | Noble Corporation plc A Ordinary Shares | Noble Corp Plc,NE
+sviluppo,AUY~560,3,Yamana Gold Inc. Ordinary Shares (Canada),AUY
+sviluppo,STOR~5287,3,STORE Capital Corporation Common Stock | Store Capital Corp,STOR
+sviluppo,RXDX~4834,3,"Prometheus Biosciences, Inc. - Common Stock | Ignyta, Inc.",RXDX
+sviluppo,SYT~5367,3,"SYLA Technologies Co., Ltd. - American Depositary Shares",SYT
+sviluppo,CHNG~1206,3,Change Healthcare Inc. - Common Stock | Change Healthcare Inc.,CHNG
+sviluppo,EV~2040,3,Mast Global Battery Recycling & Production ETF | NEOS ETF Trust Mast Global Battery Recycling & Production ETF | Eaton Vance Corp,EV
+sviluppo,OA~4084,3,"Orbital ATK, Inc. Common Stock",OA
+sviluppo,GBT~2359,3,"Global Blood Therapeutics, Inc. - Common Stock | Global Blood Therapeutics, Inc.",GBT
+sviluppo,RAX~4623,3,"Rackspace Hosting, Inc.",RAX
+sviluppo,FTR~2307,3,Frontier Communications Corporation - Common Stock | Frontier Communications Corp,FTR
+sviluppo,KATE~6280,3,,KATE
+sviluppo,WPZ~6049,3,"Williams Partners, L.P. Common Units Representing Limited Partner Interests | Williams Partners L.P.",WPZ
+sviluppo,MTTR~3780,3,"Gores Holdings VI, Inc. - Class A Common Stock | Matterport, Inc. - Class A Common Stock | Matterport, Inc./De",GHVI MTTR
+sviluppo,TECH~5430,3,Bio-Techne Corp - Common Stock | Bio-Techne Corp,TECH
+sviluppo,WOOF~6036,3,"Petco Health and Wellness Company, Inc. Class A Common Stock | Petco Health and Wellness Company, Inc. - Class A Common Stock | Petco Health & Wellness Company, Inc.",WOOF
+sviluppo,CHX~1224,3,Apergy Corporation Common Stock  | Apergy Corp | ChampionX Corporation - Common Stock | Championx Corp,APY CHX
+sviluppo,ARRY~461,3,"Array Technologies, Inc. Common Stock | Array Technologies, Inc. - Common Stock | Array Biopharma Inc",ARRY
+sviluppo,PVTB~4549,3,,PVTB
+sviluppo,ANAC~348,3,"Arctos NorthStar Acquisition Corp. Class A Ordinary Shares | Anacor Pharmaceuticals, Inc.",ANAC
+sviluppo,I~2807,2,Intelsat S.A. Common Shares,I
+sviluppo,LNW~3397,2,"Light & Wonder, Inc.  - Common Stock | Light & Wonder, Inc. | Scientific Games Corp - Common Stock | Scientific Games Corp",LNW SGMS
+sviluppo,MMAT~3660,2,"Meta Materials Inc. - Common Stock | Meta Materials Inc. | Torchlight Energy Resources, Inc. - Common Stock | Torchlight Energy Resources Inc",MMAT TRCH
+sviluppo,IAA~2808,2,"IAA, Inc. Common Stock  | Iaa, Inc.",IAA
+sviluppo,JOY~3115,2,Joy Global Inc,JOY
+sviluppo,ITC~3040,2,Itc Holdings Corp.,ITC
+sviluppo,PAY~4256,2,"Paymentus Holdings, Inc. | Paymentus Holdings, Inc. Class A Common Stock",PAY
+sviluppo,IM~6275,2,,IM
+sviluppo,FTI~2304,2,TechnipFMC plc Ordinary Share | Fmc Technologies Inc,FTI
+sviluppo,WIRE~6003,2,Encore Wire Corporation - Common Stock | Encore Wire Corp,WIRE
+sviluppo,DEN~1658,2,Denbury Inc. Common Stock,DEN
+sviluppo,LSI~3443,2,"Life Storage, Inc. Common Stock | Life Storage, Inc. | CYBER HORNET Trust S&P 500 and Solana 75/25 Strategy ETF | CYBER HORNET S&P 500 and Solana 75/25 Strategy ETF | Sovran Self Storage Inc",LSI SSS
+sviluppo,ABCM~27,2,Abcam plc - American Depositary Shares,ABCM
+sviluppo,MMP~3664,2,"Magellan Midstream Partners L.P. Limited Partnership | Magellan Midstream Partners, L.P.",MMP
+sviluppo,MRIN~3728,2,Marin Software Incorporated - Common Stock | Marin Software Inc,MRIN
+sviluppo,RDFN~4646,2,Redfin Corporation - Common Stock | Redfin Corp,RDFN
+sviluppo,ITCI~3041,2,"Intra-Cellular Therapies Inc. - Common Stock | Intra-Cellular Therapies, Inc.",ITCI
+sviluppo,TEGP~5434,2,"Tallgrass Energy GP, LP Class A Shares Common Stock | Tallgrass Energy Gp, LP | The Generation Essentials Group | The Generation Essentials Group Class A Ordinary Shares | Tallgrass Energy, LP",TEGP TGE
+sviluppo,ZLTQ~6321,2,,ZLTQ
+sviluppo,ESPR~2019,2,"Esperion Therapeutics, Inc. - Common Stock | Esperion Therapeutics, Inc.",ESPR
+sviluppo,CAB~1005,2,Cabelas Inc,CAB
+sviluppo,AMED~304,2,Amedisys Inc - Common Stock | Amedisys Inc,AMED
+sviluppo,YY~6176,2,JOYY Inc. American Depositary Shares | JOYY Inc. - American Depositary Shares,JOYY YY
+sviluppo,MENT~3586,2,Mentor Graphics Corp,MENT
+sviluppo,TMH~5518,2,Toyota Motor Corporation ADRhedged | Team Health Holdings Inc.,TMH
+sviluppo,N~6288,2,,N
+sviluppo,ARMH~450,2,Arm Holdings PLC ADRhedged,ARMH
+sviluppo,RMO~4751,2,"RMG Acquisition Corp. Class A Common Stock | Romeo Power, Inc. Class A Common Stock",RMG RMO
+sviluppo,DWA~6265,2,,DWA
+sviluppo,CPHD~1408,2,Cepheid,CPHD
+sviluppo,CSRA~1488,2,Cohen & Steers Real Assets Active ETF | Csra Inc.,CSRA
+sviluppo,GMCR~2471,2,"Keurig Green Mountain, Inc.",GMCR
+sviluppo,FMI~2220,2,"Foundation Medicine, Inc. - Common Stock | Foundation Medicine, Inc.",FMI
+sviluppo,LHO~3338,2,LaSalle Hotel Properties Common Stock | Lasalle Hotel Properties,LHO
+sviluppo,NUVA~4023,2,"NuVasive, Inc. - Common Stock | Nuvasive Inc",NUVA
+sviluppo,VR~5867,2,Global X Metaverse ETF,VR
+sviluppo,FCE.A~2129,2,"Forest City Realty Trust, Inc. Common Stock",FCE.A
+sviluppo,SWC~6310,2,,SWC
+sviluppo,MULE~3788,2,"MuleSoft, Inc. Class A Common Stock | Mulesoft, Inc",MULE
+sviluppo,AVXS~595,2,"AveXis, Inc. - Common Stock | Avexis, Inc.",AVXS
+sviluppo,MDR~3567,2,"McDermott International, Inc. Common Stock | McDermott International Inc",MDR
+sviluppo,SIX~5049,2,Global X Magnificent Six ETF | Six Flags Entertainment Corp,SIX
+sviluppo,NATI~3825,2,National Instruments Corporation - Common Stock | National Instruments Corp /de/,NATI
+sviluppo,SUNE~5317,2,"SUNation Energy, Inc. Common Stock | SUNation Energy, Inc. - Common Stock | Sunedison, Inc.",SUNE
+sviluppo,BIOR~782,2,"Biora Therapeutics, Inc.  - Common Stock | Biora Therapeutics, Inc. | Progenity, Inc.",BIOR PROG
+sviluppo,CCXI~1131,2,"Churchill Capital Corp XI - Class A Ordinary Shares | Chemocentryx, Inc.",CCXI
+sviluppo,CEI~1151,2,"Camber Energy, Inc. Common Stock | Lucas Energy, Inc.",CEI LEI
+sviluppo,SOPA~5171,1,Society Pass Incorporated - Common Stock,SOPA
+sviluppo,Y~6147,1,Alleghany Corporation Common Stock | Alleghany Corp /de,Y
+sviluppo,SWCH~5335,1,"Switch, Inc. Class A Common Stock | Switch, Inc.",SWCH
+sviluppo,MKUL~3646,1,"AeroClean Technologies, Inc. - Common Stock | Molekule Group, Inc. - Common Stock",AERC MKUL
+sviluppo,REV~4687,1,"Revlon, Inc. New Common Stock | Revlon Inc /de/",REV
+sviluppo,VRPX~5881,1,"Virpax Pharmaceuticals, Inc. Common Stock | Virpax Pharmaceuticals, Inc. - Common Stock | Virpax Pharmaceuticals, Inc.",VRPX
+sviluppo,IRNT~3017,1,"T3 Defense Inc. Common Stock | T3 Defense Inc. - Common Stock | IronNet, Inc. Common Stock | Ironnet, Inc.",DFNS IRNT
+sviluppo,MCOM~3548,1,"GreenVision Acquisition Corp - Common Stock | Helbiz, Inc. - Class A Common Stock | Helbiz, Inc. | MICROMOBILITY.COM INC CL A PAR $0.00001 | micromobility.com Inc. - Class A Common Stock",GRNV HLBZ MCOM
+sviluppo,OGN~4115,1,Organon & Co. Common Stock  | Organon & Co.,OGN
+sviluppo,XELA~6100,1,"EXELA TECHNOLOGIES INC Common Stock | Exela Technologies, Inc. - Common Stock | Exela Technologies, Inc.",XELA
+sviluppo,NURO~4020,1,"NeuroMetrix, Inc. - Common Stock | Neurometrix, Inc.",NURO
+sviluppo,CARV~1045,1,"Carver Bancorp, Inc. - Common Stock | Carver Bancorp Inc",CARV
+sviluppo,AHPIQ~188,1,"Allied Healthcare Products, Inc. - Common Stock | ALLIED HEALTHCARE PRODS INC COM NEW",AHPI AHPIQ
+sviluppo,TBIO~5392,1,"Codex DNA, Inc. - Common Stock | Codex Dna, Inc. | TELESIS BIO INC Common Stock | Telesis Bio, Inc. - Common Stock | Transgenomic Inc",DNAY TBIO
+sviluppo,HOFV~2703,1,HALL OF FAME RESORT & ENTMT CO Common Stock | Hall of Fame Resort & Entertainment Company - Common Stock | Hall of Fame Resort & Entertainment Co,HOFV
+sviluppo,RHE~4710,1,"Adcare Health Systems, Inc | Regional Health Properties, Inc. Common Stock | Regional Health Properties, Inc",ADK RHE
+sviluppo,SJI~5053,1,"South Jersey Industries, Inc. Common Stock | South Jersey Industries Inc",SJI
+sviluppo,DYAX~6267,1,,DYAX
+sviluppo,TW~5652,1,Tradeweb Markets Inc. Class A Common Stock | Tradeweb Markets Inc. - Class A Common Stock | Tradeweb Markets Inc.,TW
+sviluppo,WSH~6318,1,,WSH
+sviluppo,CS~1472,1,Credit Suisse Group American Depositary Shares,CS
+sviluppo,NVRO~4047,1,Nevro Corp. Common Stock | Nevro Corp,NVRO
+sviluppo,LPNT~3421,1,"LifePoint Health, Inc. - Common Stock | Lifepoint Health, Inc.",LPNT
+sviluppo,LNCE~3392,1,"Snyder's-Lance, Inc. - Common Stock | Snyder'S-Lance, Inc.",LNCE
+sviluppo,RXDX~4833,1,"Prometheus Biosciences, Inc. - Common Stock | Ignyta, Inc.",RXDX
+sviluppo,DST~1779,1,"DST Systems, Inc. Common Stock | Dst Systems Inc",DST
+sviluppo,HMNY~2696,1,Helios and Matheson Analytics Inc. Common Stock | Helios and Matheson Analytics Inc - Common Stock,HMNY
+sviluppo,AUDA~549,1,"Audacy Common Stock | Audacy, Inc. | Entercom Communications Corp. Common Stock | Entercom Communications Corp",AUD AUDA ETM
+sviluppo,BGC~746,1,"BGC Group, Inc. Class A Common Stock | BGC Group, Inc. - Class A Common Stock | General Cable Corp /de/",BGC
+sviluppo,WBMD~6316,1,,WBMD
+sviluppo,MORE~3704,1,"ASYMmetric ETFs Trust ASYMmetric Smart Income ETF | Monogram Residential Trust, Inc.",MORE
+sviluppo,ABCO~28,1,The Advisory Board Company - Common Stock | Advisory Board Co,ABCO
+sviluppo,MFGP~3599,1,Micro Focus Intl PLC ADS each representing One Ord Sh,MFGP
+sviluppo,PLCE~4378,1,"Children's Place, Inc. (The) - Common Stock | Childrens Place, Inc.",PLCE
+sviluppo,TMHC~5519,1,Taylor Morrison Home Corporation Common Stock | Taylor Morrison Home Corp,TMHC
+sviluppo,SPTS~5214,1,"State Street SPDR Portfolio Short Term Treasury Index ETF | System1, Inc. Class A Common Stock | System1, Inc. | Trebia Acquisition Corp. Class A Ordinary Shares",SPTS SST TREB
+sviluppo,ALLK~259,1,Allakos Inc. - Common Stock | Allakos Inc.,ALLK
+sviluppo,SERV~4956,1,"Serve Robotics Inc. Common Stock | Serve Robotics Inc. - Common Stock | Servicemaster Global Holdings Inc | Terminix Global Holdings, Inc. Common Stock | Terminix Global Holdings Inc",SERV TMX
+sviluppo,CVET~1548,1,"Covetrus, Inc. - Common Stock | Covetrus, Inc.",CVET
+sviluppo,BPTH~885,1,"BIO-PATH HLDGS INC COM PAR $0.001 NEW | Bio-Path Holdings, Inc. - Common Stock | Bio-Path Holdings Inc",BPTH
+sviluppo,SODA~5154,1,SodaStream International Ltd. - Ordinary Shares,SODA
+sviluppo,NBEV~3834,1,"NewAge, Inc. - Common Stock | New Age Beverages Corp",NBEV
+sviluppo,AIMC~202,1,Altra Industrial Motion Corp. - Common Stock | Altra Industrial Motion Corp.,AIMC
+sviluppo,IGC~2871,1,"IGC Pharma, Inc. | IGC Pharma, Inc. Common Stock | Igc Pharma, Inc.",IGC
+sviluppo,PYX~4563,1,"Alliance One International, Inc. Common Stock | Alliance One International, Inc. | Pyxus International, Inc. Common Stock | Pyxus International, Inc.",AOI PYX
+sviluppo,RLYP~4742,1,Relypsa Inc,RLYP
+sviluppo,SRC~5229,1,"Spirit Realty Capital, Inc. Common Stock | Spirit Realty Capital, Inc.",SRC
+sviluppo,PTHN~4532,1,Patheon N.V.,PTHN
+sviluppo,DFT~1673,1,"Dupont Fabros Technology, Inc.",DFT
+sviluppo,TGNA~5463,1,TEGNA Inc,TGNA
+sviluppo,APFH~382,1,,APFH
+sviluppo,SWFT~5336,1,Swift Energy Co,SWFT
+sviluppo,STRP~5294,1,Straight Path Communications Inc. Class B Common Stock | Straight Path Communications Inc.,STRP
+sviluppo,OKS~4124,1,Oneok Partners LP,OKS
+sviluppo,CYNO~6264,1,,CYNO
+sviluppo,CNL~1333,1,Collective Mining Ltd. Common Shares | Collective Mining Ltd. - Common Stock,CNL
+sviluppo,HPY~2727,1,,HPY
+sviluppo,AERI~133,1,"Aerie Pharmaceuticals, Inc. - Common Stock | Aerie Pharmaceuticals Inc",AERI
+sviluppo,ENH~1937,1,Endurance Specialty Holdings Ltd,ENH
+sviluppo,ISIL~3026,1,Intersil Corp/de,ISIL
+sviluppo,DO~1729,1,"Diamond Offshore Drilling, Inc. Common Stock | Diamond Offshore Drilling Inc",DO
+sviluppo,FNFG~2230,1,First Niagara Financial Group Inc,FNFG
+sviluppo,PLCM~6295,1,,PLCM
+sviluppo,CST~1490,1,"Cst Brands, Inc.",CST
+sviluppo,FLTX~6271,1,,FLTX
+sviluppo,RAMP~4615,1,"Acxiom Holdings, Inc. - Common Stock | Acxiom Corp | LiveRamp Holdings, Inc. Common Stock | Liveramp Holdings, Inc.",ACXM RAMP
+sviluppo,DADA~1607,1,Dada Nexus Limited - American Depositary Shares,DADA
+sviluppo,EXPR~2087,1,"Express, Inc. Common Stock | Express, Inc.",EXPR
+sviluppo,SUNWQ~5319,1,"Solar3D, Inc. | Sunworks, Inc. - Common Stock | Sunworks, Inc. | SUNWORKS INC COM NEW",SLTD SUNW SUNWQ
+sviluppo,GRTS~2545,1,"Gritstone bio, Inc. - Common Stock | Gritstone Oncology, Inc.",GRTS
+sviluppo,SCKT~4900,1,"Socket Mobile, Inc. Common Stock | Socket Mobile, Inc. - Common Stock | Socket Mobile, Inc.",SCKT
+sviluppo,SOLO~5161,1,Electrameccanica Vehicles Corp. Ltd. - Common Stock | Electrameccanica Vehicles Corp.,SOLO
+sviluppo,ARVL~464,1,Arrival - Ordinary Shares | CIIG Merger Corp. - Class A Common Stock,ARVL CIIC
+sviluppo,SCPX~4910,1,"Heat Biologics, Inc. Common Stock | Heat Biologics, Inc. | NightHawk Biosciences, Inc. Common Stock | Scorpius Holdings, Inc. | Scorpius Holdings, Inc. Common Stock",HTBX NHWK SCPX
+sviluppo,GENE~2405,1,Genetic Technologies Ltd - American Depositary Shares,GENE
+sviluppo,CVAC~1543,1,CureVac N.V. - Ordinary Shares,CVAC
+sviluppo,SPI~5191,1,"SPI Energy Co., Ltd. - Ordinary Shares",SPI
+sviluppo,DRII~1758,1,"Diamond Resorts International, Inc.",DRII
+sviluppo,FEIC~2152,1,,FEIC
+sviluppo,DYN~1820,1,"Dyne Therapeutics, Inc. Common Stock | Dyne Therapeutics, Inc. - Common Stock | Dynegy Inc.",DYN
+sviluppo,GAS~2337,1,,GAS
+sviluppo,CPXX~1424,1,Celator Pharmaceuticals Inc,CPXX
+sviluppo,ODP~4107,1,The ODP Corporation - Common Stock | Office Depot Inc,ODP
+sviluppo,DWRE~1808,1,Demandware Inc,DWRE
+sviluppo,QLIK~6300,1,,QLIK
+sviluppo,AXLL~611,1,,AXLL
+sviluppo,VA~5773,1,Virgin America Inc.,VA
+sviluppo,TE~5427,1,T1 Energy Inc. | T1 Energy Inc. Common Stock | Teco Energy Inc,TE
+sviluppo,STR~5288,1,Falcon Minerals Corporation - Class A Common Stock | Falcon Minerals Corp | Osprey Acquisition Corp. III Class A Ordinary Shares | Osprey Acquisition Corp. III - Class A Ordinary Shares | Sitio Royalt,FLMN OSPR STR
+sviluppo,HNT~6274,1,,HNT
+sviluppo,IGZ~2873,1,IGZ (Listing Market NYSE Arca Network B F) Common Stock,IGZ
+sviluppo,ATML~6255,1,,ATML
+sviluppo,AHT~191,1,Ashford Hospitality Trust Inc Common Stock | Ashford Hospitality Trust Inc,AHT
+sviluppo,ORPH~4194,1,Orphazyme A/S - American Depositary Shares,ORPH
+sviluppo,CBX~1078,1,CBX (Listing Market NYSE Networks AE) Common Stock,CBX
+sviluppo,ZXYZ.A~6239,1,Nasdaq Symbology Test Common Stock,ZXYZ.A
+sviluppo,MARK~3512,1,"Remark Holdings Inc Common Stock | Remark Holdings, Inc. - Common Stock | Remark Media, Inc.",MARK
+sviluppo,ALPN~267,1,"Alpine Immune Sciences, Inc. - Common Stock | Alpine Immune Sciences, Inc. | Nivalis Therapeutics, Inc.",ALPN NVLS
+sviluppo,AIRC~208,1,Apartment Income REIT Corp. Common Stock | Apartment Income Reit Corp.,AIRC
+sviluppo,MORF~3706,1,"Morphic Holding, Inc. - Common Stock | Morphic Holding, Inc.",MORF
+sviluppo,ETRN~2037,1,Equitrans Midstream Corporation Common Stock  | Equitrans Midstream Corp,ETRN
+sviluppo,FYBR~2331,1,"Frontier Communications Parent, Inc. - Common Stock | Frontier Communications Parent, Inc.",FYBR
+sviluppo,LBPH~3280,1,"Longboard Pharmaceuticals, Inc. - Common Stock | Longboard Pharmaceuticals, Inc.",LBPH
+sviluppo,DICE~1686,1,"Tema Trading & Prediction Markets ETF | Dice Therapeutics, Inc.",DICE
+sviluppo,TWNK~5659,1,"Gores Holdings III, Inc. - Class A Common Stock | PAE Incorporated Class A Common Stock | PAE Incorporated - Class A Common Stock | Hostess Brands, Inc. - Class A Common Stock | Hostess Brands, Inc.",GRSH PAE TWNK
+sviluppo,CERE~1166,1,"ARYA Sciences Acquisition Corp II - Class A Ordinary Shares | Arya Sciences Acquisition Corp II | Cerevel Therapeutics Holdings, Inc. - Common Stock | Cerevel Therapeutics Holdings, Inc.",ARYB CERE
+sviluppo,AXNX~612,1,"Axonex AI Group Limited Class A Ordinary Shares | Axonex AI Group Limited - Class A Ordinary Shares | Axonics Modulation Technologies, Inc.",AXNX
+sviluppo,CBAY~1060,1,"CymaBay Therapeutics Inc. - Common Stock | Cymabay Therapeutics, Inc.",CBAY
+sviluppo,UNVR~5729,1,Univar Solutions Inc. Common Stock | Univar Inc.,UNVR
+sviluppo,BLU~830,1,BELLUS Health Inc. - Common Shares,BLU
+sviluppo,TRTN~5593,1,Triton International Limited Common Shares | Triton International Ltd,TRTN
+sviluppo,AQUA~419,1,Evoqua Water Technologies Corp. Common Stock | Evoqua Water Technologies Corp.,AQUA
+sviluppo,TBLT~5395,1,"TOUGHBUILT INDS INC Common Stock | ToughBuilt Industries, Inc. - Common Stock | Toughbuilt Industries, Inc",TBLT
+sviluppo,ONEM~4154,1,"1Life Healthcare, Inc. - Common Stock",ONEM
+sviluppo,AAWW~19,1,Atlas Air Worldwide Holdings - Common Stock | Atlas Air Worldwide Holdings Inc,AAWW
+sviluppo,SGFY~4983,1,"Signify Health, Inc. Class A Common Stock | Signify Health, Inc.",SGFY
+sviluppo,PCP~4285,1,Precision Castparts Corp,PCP
+sviluppo,BRCM~6257,1,,BRCM
+sviluppo,SUM~5313,1,"Summit Materials, Inc. Class A Common Stock | Summit Materials, Inc.",SUM
+chiuso,WBD~382,23,"Warner Bros. Discovery, Inc. - Series A Common Stock | Warner Bros. Discovery, Inc.",WBD WBDWV
+chiuso,ROKU~837,23,"Roku, Inc. - Class A Common Stock | Roku, Inc",ROKU
+chiuso,KVUE~203,23,Kenvue Inc. Common Stock | Kenvue Inc.,KVUE
+chiuso,EA~140,21,Electronic Arts Inc. - Common Stock | Electronic Arts Inc.,EA
+chiuso,CBOE~532,13,"Cboe Global Markets, Inc. | Cboe Global Markets, Inc. Common Stock",CBOE
+chiuso,ET~612,12,Energy Transfer LP Common Units | Energy Transfer LP,ET
+chiuso,CYBR~575,11,CyberArk Software Ltd. - Ordinary Shares,CYBR
+chiuso,HES~172,8,Hess Corporation Common Stock | Hess Corp,HES
+chiuso,DRAM~587,8,Roundhill Memory ETF | Dataram Corp,DRAM
+chiuso,X~969,7,United States Steel Corporation Common Stock | United States Steel Corp,X
+chiuso,TEVA~916,7,Teva Pharmaceutical Industries Limited | Teva Pharmaceutical Industries Limited Ordinary Shares | Teva Pharmaceutical Industries Ltd,TEVA
+chiuso,K~708,7,Kellanova Common Stock | Kellogg Co,K
+chiuso,CTRA~116,6,"Alpha Metallurgical Resources, Inc. | Alpha Metallurgical Resources, Inc. Common Stock | Alta Mesa Resources, Inc. /de | Cabot Oil & Gas Corporation Common Stock | Cabot Oil & Gas Corp | Coterra Energ",AMR COG CTRA SRUN
+chiuso,DFS~125,6,Discover Financial Services Common Stock | Discover Financial Services,DFS
+chiuso,WBA~957,5,"Walgreens Boots Alliance, Inc. - Common Stock | Walgreens Boots Alliance, Inc.",WBA
+chiuso,CFLT~542,5,"Confluent, Inc. - Class A Common Stock | Confluent, Inc.",CFLT
+chiuso,HOLX~175,5,"Hologic, Inc. - Common Stock | Hologic Inc",HOLX
+chiuso,ANSS~465,5,Leverage Shares 1X Short Anthropic Daily ETF | Ansys Inc,ANSS
+chiuso,SKX~316,4,"Skechers U.S.A., Inc. Common Stock | Skechers USA Inc",SKX
+chiuso,WBS~958,4,Webster Financial Corporation Common Stock | Webster Financial Corp,WBS
+chiuso,GTLS~168,4,"Chart Industries, Inc. Common Stock | Chart Industries Inc",GTLS
+chiuso,IPG~190,4,"Interpublic Group of Companies, Inc. (The) Common Stock | Interpublic Group of Companies, Inc.",IPG
+chiuso,ETH~613,4,Grayscale Ethereum Staking Mini ETF Shares | Ethan Allen Interiors Inc,ETH
+chiuso,CWAN~573,3,"Clearwater Analytics Holdings, Inc. Class A Common Stock | Clearwater Analytics Holdings, Inc.",CWAN
+chiuso,BLD~508,3,TopBuild Corp. Common Stock | Topbuild Corp,BLD
+chiuso,EXAS~148,3,Exact Sciences Corporation - Common Stock | Exact Sciences Corp,EXAS
+chiuso,AZEK~494,3,The AZEK Company Inc. Class A Common Stock | Azek Co Inc.,AZEK
+chiuso,CMA~99,3,Comerica Incorporated Common Stock | Comerica Inc /new/,CMA
+chiuso,SWTX~907,3,"SpringWorks Therapeutics, Inc. - common stock | Springworks Therapeutics, Inc.",SWTX
+chiuso,ITCI~691,3,"Intra-Cellular Therapies Inc. - Common Stock | Intra-Cellular Therapies, Inc.",ITCI
+chiuso,MASI~732,2,Masimo Corporation - Common Stock | Masimo Corp,MASI
+chiuso,BPMC~512,2,Blueprint Medicines Corporation - Common Stock | Blueprint Medicines Corp,BPMC
+chiuso,TERN~915,2,"Terns Pharmaceuticals, Inc. - Common Stock | Terns Pharmaceuticals, Inc.",TERN
+chiuso,TECH~914,2,Bio-Techne Corp - Common Stock | Bio-Techne Corp,TECH
+chiuso,CDTX~539,2,"Cidara Therapeutics, Inc. - Common Stock | Cidara Therapeutics, Inc.",CDTX
+chiuso,BECN~499,2,"Beacon Roofing Supply, Inc. - Common Stock | Beacon Roofing Supply Inc",BECN
+chiuso,QRVO~281,2,"Qorvo, Inc. - Common Stock | Qorvo, Inc.",QRVO
+chiuso,DAY~123,2,"Ceridian HCM Holding Inc. Common Stock | Dayforce, Inc. Common Stock",CDAY DAY
+chiuso,MRUS~748,2,Merus N.V. - Common Shares | Merus N.V.,MRUS
+chiuso,ZVV~1026,1,NYSE ARCA test stock,ZVV
+chiuso,JNPR~198,1,"Juniper Networks, Inc. Common Stock | Juniper Networks Inc",JNPR
+chiuso,SMAR~318,1,Smartsheet Inc. Class A Common Stock | Smartsheet Inc,SMAR
+chiuso,NARI~757,1,"Inari Medical, Inc. - Common Stock | Inari Medical, Inc.",NARI
+chiuso,SUM~1040,1,"Summit Materials, Inc. Class A Common Stock | Summit Materials, Inc.",SUM
+chiuso,GMS~646,1,GMS Inc. Common Stock | Gms Inc.,GMS
+chiuso,WNS~965,1,WNS (Holdings) Limited Ordinary Shares,WNS
+chiuso,MTSR~754,1,"Metsera, Inc. - Common Stock",MTSR
+chiuso,LNW~213,1,"Light & Wonder, Inc.  - Common Stock | Light & Wonder, Inc. | Scientific Games Corp - Common Stock | Scientific Games Corp",LNW SGMS
+chiuso,FL~152,1,"Foot Locker, Inc.",FL
+chiuso,ZZK~1043,1,,ZZK
+chiuso,COOP~556,1,Mr. Cooper Group Inc. - Common Stock | Mr. Cooper Group Inc.,COOP
+chiuso,VRNA~950,1,Verona Pharma plc - American Depositary Shares | Verona Pharma Plc,VRNA
+chiuso,ACLX~439,1,"Arcellx, Inc. - Common Stock | Arcellx, Inc.",ACLX
+chiuso,NGD~762,1,New Gold Inc.,NGD
+chiuso,AES~7,1,The AES Corporation Common Stock | Aes Corp,AES
+chiuso,FOLD~629,1,"Amicus Therapeutics, Inc. - Common Stock | Amicus Therapeutics Inc",FOLD
+chiuso,APGE~469,1,"Apogee Therapeutics, Inc. - Common Stock | Apogee Therapeutics, Inc.",APGE
+chiuso,SLNO~873,1,"Soleno Therapeutics, Inc. - Common Stock | Soleno Therapeutics Inc",SLNO
+chiuso,NUVL~769,1,"Nuvalent, Inc. - Class A Common Stock | Nuvalent, Inc.",NUVL
+chiuso,TMHC~925,1,Taylor Morrison Home Corporation Common Stock | Taylor Morrison Home Corp,TMHC
+chiuso,CRNX~563,1,"Crinetics Pharmaceuticals, Inc. - Common Stock | Crinetics Pharmaceuticals, Inc.",CRNX
+chiuso,SSPC~894,1,"Leverage Shares 2X Short SPCX Daily ETF | Spendsmart Networks, Inc.",SSPC

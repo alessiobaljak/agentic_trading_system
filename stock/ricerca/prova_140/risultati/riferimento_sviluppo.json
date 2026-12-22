@@ -1,0 +1,10 @@
+{
+ "periodo": "sviluppo",
+ "giorni_registrati": 2036,
+ "giorni_rifatti": 2036,
+ "scarto_massimo": 9.985502008591496e-17,
+ "giorni_oltre_1e-9": 0,
+ "saltati": 227,
+ "sharpe_registrato": 1.1736816052794603,
+ "sharpe_rifatto": 1.173681605279475
+}
