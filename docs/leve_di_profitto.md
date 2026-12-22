@@ -355,3 +355,6 @@ Stime dello scout (USDT l'anno su 1.000): **BD** F5 con la tendenza e la copertu
 
 ## Idee nuove del 22 dicembre 2026 (08:17, scout e sessione; rapporto `research/scout/idee_2026-12-22_giro0817.md`)
 Stime (USDT l'anno su 1.000): **MI** i minuti fra la mezzanotte e l'acquisto, circa 20-25 (prova 292: **no**, i minuti non costano); **FT** F5 sui perpetui su azioni, fondi e materie prime, circa 30 (0,15-0,20 × 200; prova 291, solo in avanti dal 28 dicembre, i dati ci sono solo dal 2026); **RT** tendenza relativa, circa 10 (prova 289: **no**); **SC** smettere di aspettare il prezzo, circa 3 (prova 290: **no**); **CR** i tagli della garanzia, circa 4; **EC** la catena e i suoi gettoni e **UW** gli avvisi di Upbit, circa 3.
+
+## Idea nuova del 22 dicembre 2026 (20:17, scout; rapporto `research/scout/idee_2026-12-22_giro2017.md`)
+**IL** spostare i soldi fra il lato comprato e quello venduto di F5 con il clima del mercato, a esposizione fissa: circa 15 USDT l'anno su 1.000 (0,12 × 100-200; prova 293).
