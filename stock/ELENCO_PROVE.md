@@ -146,6 +146,7 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 126 | Seguire la direzione dei primi 5 minuti su QQQ, SPY o TQQQ, una volta al giorno | no | A, E (un piccolo vantaggio prima dei costi, che i costi si mangiano; perde in quasi tutti gli anni) | non aperto (perde in tutti gli anni) |
 | 127 | La rottura dei primi 5 minuti sui titoli con volume insolito, con lo stop controllato al minuto | no | A, E (un piccolo vantaggio prima dei costi, quattro volte più piccolo dei costi; perde in tutti gli anni) | non aperto (perde in tutti gli anni) |
 | 130 | Comprare le azioni le cui stime degli analisti salgono | non provata | F (i dati prima del 2021 sono stati caricati dopo: non si sa cosa si vedeva quel giorno) | non aperto |
+| 132 | Segnali dalle opzioni di ogni azione | non provata | F (i dati prima del 2021 sono stati caricati dopo) | non aperto |
 | 133 | Gas e petrolio: il fondo che compra 12 scadenze contro quello che ne compra una | no | B, E (la regola sulla pendenza non aggiunge niente; 2018 e 2022 negativi) | non aperto (V2: 9,2% l'anno contro 14,6% nel 2016-2024) |
 
 
