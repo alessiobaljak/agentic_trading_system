@@ -22,6 +22,7 @@ from stock.demo2 import esegui as E
 A = E.A
 QUI = Path(__file__).resolve().parent
 CARTELLA_DEMO2 = QUI / "demo2"
+PAPER = QUI / "paper" / "paper_60_61.csv"
 USCITA = QUI.parent / "dashboard" / "app" / "components" / "stock" / "demo2.json"
 
 # nomi semplici, gli stessi della pagina Strategie (stock/strategie_dashboard.py, PROMOSSE_SEMPLICI)
@@ -203,6 +204,25 @@ def _ordini(righe: list) -> list:
     return list(reversed(out))[:ULTIMI_ORDINI]
 
 
+def tavolino_13(file: Path = PAPER) -> dict | None:
+    """La 13 nel paper a tavolino (nessun ordine): valore riportato a 10.000 $ e SPY sugli stessi giorni. None se il file o le righe mancano."""
+    if not file.exists():
+        return None
+    p = pd.read_csv(file, dtype={"linea": str})
+    r = p[p["linea"] == "13-notte"]
+    dopo = r[r["tipo"] == "giorno"]
+    if dopo.empty:
+        return None
+    inizio, fine = r["data"].iloc[0], dopo["data"].iloc[-1]
+    s = p[(p["linea"] == "SPY") & (p["data"] > inizio) & (p["data"] <= fine)]["rendimento_netto"]
+    if len(s) != len(dopo):
+        return None                                        # confronto solo sugli stessi giorni
+    v = float(dopo["valore"].iloc[-1]) / float(r["valore"].iloc[0])
+    return {"numero": 13, "nome": "La notte fra azioni", "partenza": E.CAPITALE_PARTE, "valore": round(E.CAPITALE_PARTE * v, 2),
+            "guadagno": round(E.CAPITALE_PARTE * (v - 1), 2), "guadagno_pct": round((v - 1) * 100, 2),
+            "spy_pct": round((float((1 + s).prod()) - 1) * 100, 2), "dal": inizio, "al": fine, "notti": len(dopo)}
+
+
 def costruisci(cartella: Path = CARTELLA_DEMO2, oggi: date | None = None) -> dict:
     oggi = oggi or datetime.now(A.NY).date()
     stato = E.leggi_stato(cartella / E.F_STATO.name)
@@ -235,9 +255,16 @@ def costruisci(cartella: Path = CARTELLA_DEMO2, oggi: date | None = None) -> dic
             "guadagno_pct": round((valore / partenza - 1) * 100, 2) if valore is not None and partenza else None,
             "quote": round(quote, 4), "dentro": quote > 1e-9, "voluta_dentro": bool(pesi.get(s)) if pesi else None,
             "prezzo": round(pr["prezzo"], 2) if pr and quote > 1e-9 else None, "prezzo_del": pr["data"] if pr and quote > 1e-9 else None,
+            "investito": round(quote * pr["prezzo"], 2) if pr and quote > 1e-9 else None,
+            "prestito": round(max(0.0, -float(p["contanti"])), 2) if p else 0.0,
             "ferma": s in ferme,
             "prossima": prossima_mossa(s, d0, stato.get("decisioni_56") or {}),
         })
+
+    # parti con la stessa identica posizione e lo stesso valore: la pagina lo dice, perché i numeri uguali non sembrino un errore
+    for x in parti:
+        x["uguale_a"] = [y["numero"] for y in parti if y is not x and x["dentro"] and y["dentro"] and y["simbolo"] == x["simbolo"]
+                         and y["quote"] == x["quote"] and y["valore"] == x["valore"]]
 
     valore_conto = next((_num(r.get("valore_conto")) for r in reversed(righe) if _num(r.get("valore_conto"))), None)
     somma = sum(x["valore"] for x in parti if x["valore"] is not None) if all(x["valore"] is not None for x in parti) else None
@@ -256,6 +283,7 @@ def costruisci(cartella: Path = CARTELLA_DEMO2, oggi: date | None = None) -> dic
         },
         "parti": parti,
         "ordini": _ordini(righe),
+        "tavolino": tavolino_13(),
         "ha_stato_md": md.exists(),
         "fonte": "stock/demo2/stato.json, giornale.csv e STATO_DEMO2.md (scritti dal giro delle 15:40 di New York, stock/demo2/esegui.py)",
     }

@@ -66,3 +66,28 @@ def test_dopo_l_uscita_della_20(tmp_path):
     assert d["data"] == "2027-01-08" and d["testo"].startswith("Compra lo SPY alle 15:40 dell'8/1/2027")
     d = D.prossima_mossa("96-volatilità", date(2026, 12, 22), {})
     assert d["data"] == "2027-01-04"                                 # decide il 31/12, il 1/1 è festa
+
+
+def test_prestito_e_parti_uguali(tmp_path):
+    """22/12/2026: a leva 2 la pagina dice quanto è investito e quanto è in prestito, e spiega le parti con gli stessi numeri."""
+    _giro_finto(tmp_path)
+    f = tmp_path / "stato.json"
+    stato = json.loads(f.read_text(encoding="utf-8"))
+    for s in ("20-vigilia", "50-VIX9D"):
+        stato["parti"][s].update(contanti=-9_968.0, quote=33.28)
+    f.write_text(json.dumps(stato), encoding="utf-8")
+    per = {p["numero"]: p for p in D.costruisci(tmp_path, oggi=date(2026, 12, 19))["parti"]}
+    assert per[20]["investito"] == round(33.28 * 600, 2) and per[20]["prestito"] == 9_968.0
+    assert per[20]["valore"] == round(per[20]["investito"] - per[20]["prestito"], 2)
+    assert per[20]["uguale_a"] == [50] and per[50]["uguale_a"] == [20]
+    assert per[88]["uguale_a"] == [] and per[88]["prestito"] == 0 and per[88]["investito"] is None
+
+
+def test_la_13_a_tavolino(tmp_path):
+    f = tmp_path / "paper.csv"
+    assert D.tavolino_13(f) is None
+    testa = "data,linea,tipo,quota,lordo,costi,rendimento_netto,valore\n"
+    f.write_text(testa + "2026-12-18,SPY,giorno,,,,0.05,105\n2026-12-18,13-notte,partenza,,,,,100.0\n2026-12-21,SPY,giorno,,,,0.01,106.05\n"
+                 "2026-12-21,13-notte,giorno,,,,0.02,102.0\n2026-12-21,13-notte+1pb,giorno,,,,0.01,101.0\n", encoding="utf-8")
+    t = D.tavolino_13(f)
+    assert t["valore"] == 10_200 and t["guadagno_pct"] == 2.0 and t["spy_pct"] == 1.0 and t["notti"] == 1 and t["dal"] == "2026-12-18"

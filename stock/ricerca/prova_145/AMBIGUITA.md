@@ -24,3 +24,12 @@
   segnale è diverso; la prova della riscrittura non c'è, e il limite era già scritto nelle regole, che lasciano il giudizio al revisore.
 * Lettura fissata adesso: se V1 passa esame e criterio sul 2016-2024, va dal revisore **con la domanda sul dato del 2016-2020 aperta**; se il
   vantaggio di V1 sullo SPY non c'è anche nel solo 2021-2024 (dove le copie confermano i valori), non è promettente comunque. Nessuna variante nuova.
+
+## Scelte di dettaglio aggiunte dal ricercatore (22 dicembre 2026, dopo lo scarico dei minuti e prima di ogni rendimento)
+| N | Punto | Scelta |
+|---|---|---|
+| 16 | Scelte 2 e 3 insieme (rettifica e asta ufficiale) | ROD = chiusura della barra 15:29 rettificata / chiusura giornaliera rettificata di Alpaca di t−1 − 1 (primo giorno: Yahoo). Ultima mezz'ora = chiusura Yahoo / apertura 15:30 **grezza** (stesse unità). Resto del giorno = rendimento totale Yahoo (AdjClose) diviso per l'ultima mezz'ora |
+| 17 | Tassa SEC | 0,00206% fisso su ogni vendita (anche quella in asta che riporta da 200% a 100%); tassa FINRA trascurata |
+| 18 | «Il vantaggio di V1 sullo SPY nel 2021-2024» (lettura della sessione principale) | Rendimento annuo composto sul conto sopra quello dello SPY; accanto si scrivono Sharpe oltre i contanti e discesa |
+| 19 | «Estrazioni di giorni a caso» | Per V1-V5, stesso numero di giorni per lato (V4: basso e alto separati), stessa regola sul segno di ROD |
+| 20 | «Giorni mancanti» | Seduta di borsa senza la barra 15:29 o 15:30 (mezze sedute: 12:29 e 12:30); in quel giorno quota 100% |

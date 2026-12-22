@@ -13,13 +13,17 @@ interface Prossima { regola: string; testo: string; data: string | null }
 interface Parte {
   chiave: string; numero: number; nome: string; simbolo: string; partenza: number; valore: number | null; guadagno: number | null;
   guadagno_pct: number | null; quote: number; dentro: boolean; voluta_dentro: boolean | null; prezzo: number | null; prezzo_del: string | null;
-  ferma: boolean; prossima: Prossima;
+  investito: number | null; prestito: number; uguale_a: number[]; ferma: boolean; prossima: Prossima;
+}
+interface Tavolino {
+  numero: number; nome: string; partenza: number; valore: number; guadagno: number; guadagno_pct: number; spy_pct: number; dal: string; al: string;
+  notti: number;
 }
 interface Ordine { data: string | null; ora_ny: string | null; simbolo: string | null; lato: string; quantita: number | null; prezzo: number | null; stato: string }
 export interface DatiDemo2 {
   aggiornato: string; primo_giro: boolean; messaggio: string | null; ultimo_giro: string | null; prossimo_giro: string;
   conto: { valore: number | null; parti: number | null; partenza_parti: number; contanti_non_usati: number | null };
-  parti: Parte[]; ordini: Ordine[]; fonte: string;
+  parti: Parte[]; ordini: Ordine[]; tavolino: Tavolino | null; fonte: string;
 }
 
 /* ------------------------------------------------------------------ formati (virgola italiana) */
@@ -67,7 +71,11 @@ function SchedaParte({ p }: { p: Parte }) {
         <div>
           <div className={s.etichetta}>Posizione</div>
           <div className={s.medio}>{p.dentro ? `${quote(p.quote)} ${p.simbolo}` : 'in contanti'}</div>
-          {p.dentro && ok(p.prezzo) ? <div className={s.piccolo}>a {cifre(p.prezzo, 2)} ${p.prezzo_del ? ` (${data(p.prezzo_del)})` : ''}</div> : null}
+          {p.dentro && ok(p.investito) ? <div className={s.piccolo}>valgono {dollari(p.investito)}</div> : null}
+          {p.dentro && p.prestito > 0 ? <div className={s.piccolo}>di cui {dollari(p.prestito)} in prestito</div> : null}
+          {p.dentro && ok(p.prezzo) ? (
+            <div className={s.piccolo}>prezzo {cifre(p.prezzo, 2)} ${p.prezzo_del ? ` del ${data(p.prezzo_del)}` : ''}</div>
+          ) : null}
         </div>
       </div>
 
@@ -76,7 +84,49 @@ function SchedaParte({ p }: { p: Parte }) {
         <p>{p.prossima.testo}</p>
       </div>
       {p.prossima.regola ? <p className={s.regola}>La regola: {p.prossima.regola[0].toLowerCase() + p.prossima.regola.slice(1)}</p> : null}
+      {p.uguale_a.length ? (
+        <p className={s.avviso}>
+          Stessi numeri {p.uguale_a.length > 1 ? 'delle' : 'della'} {p.uguale_a.join(' e ')}: finora hanno comprato lo stesso, negli stessi
+          giorni. Si separano quando una esce.
+        </p>
+      ) : null}
       {p.ferma ? <p className={s.avviso}>All&apos;ultimo giro era ferma (un dato non era arrivato): ha tenuto le sue quote.</p> : null}
+    </article>
+  );
+}
+
+/* ------------------------------------------------------------------ la 13, solo calcolata */
+function SchedaTavolino({ t }: { t: Tavolino }) {
+  return (
+    <article className={s.parte}>
+      <div className={s.testa}>
+        <span className={s.numero}>{t.numero}</span>
+        <h3>{t.nome}</h3>
+        <span className={s.chip}>solo calcolata</span>
+      </div>
+      <div className={s.cifre}>
+        <div>
+          <div className={s.etichetta}>Valore</div>
+          <div className={s.grande}>{dollari(t.valore)}</div>
+          <div className={s.piccolo}>partenza {dollari(t.partenza)}</div>
+        </div>
+        <div>
+          <div className={s.etichetta}>Guadagno</div>
+          <div className={`${s.medio} ${rosso(t.guadagno) ?? ''}`}>{conSegno(t.guadagno)} $</div>
+          <div className={`${s.piccolo} ${rosso(t.guadagno_pct) ?? ''}`}>{conSegno(t.guadagno_pct)}%</div>
+        </div>
+        <div>
+          <div className={s.etichetta}>SPY negli stessi giorni</div>
+          <div className={`${s.medio} ${rosso(t.spy_pct) ?? ''}`}>{conSegno(t.spy_pct)}%</div>
+          <div className={s.piccolo}>
+            dal {data(t.dal)} al {data(t.al)}, {t.notti} {t.notti === 1 ? 'notte' : 'notti'}
+          </div>
+        </div>
+      </div>
+      <p className={s.regola}>
+        La regola: ogni sera compra 50 azioni e ne vende allo scoperto 50, e chiude tutto all&apos;apertura dopo. Senza leva. Compra e vende alle
+        aste di chiusura e di apertura, che il conto demo di Alpaca non esegue in modo affidabile: per questo qui è solo calcolata, senza ordini.
+      </p>
     </article>
   );
 }
@@ -125,6 +175,13 @@ export default function SecondoDemo({ dati = datiVeri as unknown as DatiDemo2 }:
             {dati.parti.map((p) => <SchedaParte key={p.chiave} p={p} />)}
           </div>
         </section>
+
+        {dati.tavolino ? (
+          <section className={s.sezione} aria-labelledby="t-tavolino">
+            <h2 id="t-tavolino" className={s.titoloSezione}>Fuori dal conto demo</h2>
+            <div className={s.parti}><SchedaTavolino t={dati.tavolino} /></div>
+          </section>
+        ) : null}
 
         <section className={s.sezione} aria-labelledby="t-ordini">
           <h2 id="t-ordini" className={s.titoloSezione}>Ultimi ordini</h2>

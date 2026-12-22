@@ -1,6 +1,8 @@
 # Prova 145: controllo del dato GEX (22 dicembre 2026)
 
-## Esito: **non si può dimostrare che i valori 2016-2020 siano quelli del loro giorno. Prova fermata, nessun rendimento calcolato.**
+## Esito: **non si può dimostrare che i valori 2016-2020 siano quelli del loro giorno. Calcolo fatto lo stesso, con il limite dichiarato.**
+Prima fermata senza rendimenti; poi la sessione principale ha deciso di calcolare (`AMBIGUITA.md`, decisione sulla scelta 15, presa prima
+di ogni rendimento). Risultati in `RISULTATI.md`.
 
 ## Cosa regge
 * Confrontate 21 copie con il file della prova 116 (scaricato il 20/12/2026): 5 dell'archivio del web portoghese (arquivo.pt), 15 di
@@ -36,12 +38,10 @@
   quei depositi altrui: non ha ottenuto nulla; poi il controllo automatico ha bloccato un comando diretto sulle pagine di storia, e
   non ho riprovato.
 
-## Non fatto, perché la prova è fermata
-Minuti dello SPY non scaricati; `scarica.py`, `prova.py`, rendimenti e `RISULTATI.md` non scritti. Periodo chiuso non aperto (le copie
-del dato arrivano al 2026, ma nessun rendimento né confronto di strategia è stato calcolato). `REGOLE.md` risulta salvato e non modificato (`git status`); l'ora del salvataggio
-non è stata verificata con la storia di git (bloccata per l'area).
+## Minuti dello SPY (scaricati dopo la decisione)
+Alpaca, 2016-2024: 881.934 minuti in seduta (rettificati e grezzi), 2.264 sedute uguali a quelle di Yahoo, 18 mezze sedute.
+**Giorni senza la barra del segnale o dell'ordine: 0** (limite: meno di 20). Nessun giorno di borsa senza il valore di gamma del giorno prima.
 
-## Come sbloccarla (decide la sessione principale)
-1. Trovare una copia di DIX.csv precedente al 2020 (di chi la scaricava allora, o da un ambiente che raggiunge web.archive.org).
-2. Accettare il limite già scritto nelle regole (decide il revisore) ed eseguire le 6 varianti come sono, dichiarandolo.
-3. Provarla solo in avanti, salvando il file ogni sera.
+## Non fatto
+Periodo chiuso non aperto: le copie del dato arrivano al 2026, ma nessun rendimento né confronto di strategia dopo il 31/12/2024 è stato
+calcolato. `REGOLE.md` risulta salvato e non modificato; l'ora del salvataggio non è verificata con la storia di git (bloccata per l'area).

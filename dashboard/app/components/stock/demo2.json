@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T15:33-05:00",
+ "aggiornato": "2026-12-22T16:18-05:00",
  "primo_giro": false,
  "messaggio": null,
  "ultimo_giro": "2026-12-22",
@@ -25,12 +25,18 @@
    "voluta_dentro": true,
    "prezzo": 727.88,
    "prezzo_del": "2026-12-22",
+   "investito": 19914.09,
+   "prestito": 9957.05,
    "ferma": false,
    "prossima": {
     "regola": "Lo SPY dai 5 giorni di borsa prima di una festa ai 5 dopo.",
     "testo": "Tiene lo SPY fino al 4/1/2027: vende alle 15:40 di quel giorno. Poi di nuovo dall'8/1/2027 al 25/1/2027.",
     "data": "2027-01-04"
-   }
+   },
+   "uguale_a": [
+    50,
+    56
+   ]
   },
   {
    "chiave": "50-VIX9D",
@@ -46,12 +52,18 @@
    "voluta_dentro": true,
    "prezzo": 727.88,
    "prezzo_del": "2026-12-22",
+   "investito": 19914.09,
+   "prestito": 9957.05,
    "ferma": false,
    "prossima": {
     "regola": "Ogni giorno: SPY se ieri il VIX a 9 giorni non superava il VIX, fuori se lo superava.",
     "testo": "Controlla ogni giorno alle 15:40; il prossimo giro è mercoledì 23/12/2026.",
     "data": "2026-12-23"
-   }
+   },
+   "uguale_a": [
+    20,
+    56
+   ]
   },
   {
    "chiave": "56-incertezza",
@@ -67,12 +79,18 @@
    "voluta_dentro": true,
    "prezzo": 727.88,
    "prezzo_del": "2026-12-22",
+   "investito": 19914.09,
+   "prestito": 9957.05,
    "ferma": false,
    "prossima": {
     "regola": "Una volta a settimana: fuori dallo SPY per una settimana se l'incertezza nei giornali è salita molto.",
     "testo": "Prossima decisione: giovedì 24/12/2026, con l'incertezza fino al 23/12/2026. Esegue alle 15:40 del primo giro in cui il dato è uscito, di solito il lunedì o il martedì dopo.",
     "data": "2026-12-24"
-   }
+   },
+   "uguale_a": [
+    20,
+    50
+   ]
   },
   {
    "chiave": "88-IEF-fine-mese",
@@ -88,12 +106,15 @@
    "voluta_dentro": false,
    "prezzo": null,
    "prezzo_del": null,
+   "investito": null,
+   "prestito": 0.0,
    "ferma": false,
    "prossima": {
     "regola": "I titoli di Stato (IEF) negli ultimi 3 giorni di borsa del mese.",
     "testo": "Compra l'IEF alle 15:40 del 28/12/2026 e lo tiene fino al 31/12/2026. Poi dal 26/1/2027 al 29/1/2027.",
     "data": "2026-12-28"
-   }
+   },
+   "uguale_a": []
   },
   {
    "chiave": "96-volatilità",
@@ -109,12 +130,15 @@
    "voluta_dentro": false,
    "prezzo": null,
    "prezzo_del": null,
+   "investito": null,
+   "prestito": 0.0,
    "ferma": false,
    "prossima": {
     "regola": "Decide l'ultimo giorno di borsa del mese: SPY se la borsa è calma, contanti se è agitata.",
     "testo": "Decide alla chiusura del 31/12/2026; se cambia, esegue alle 15:40 del 4/1/2027.",
     "data": "2027-01-04"
-   }
+   },
+   "uguale_a": []
   }
  ],
  "ordini": [
@@ -137,6 +161,18 @@
    "stato": "eseguito"
   }
  ],
+ "tavolino": {
+  "numero": 13,
+  "nome": "La notte fra azioni",
+  "partenza": 10000.0,
+  "valore": 9964.06,
+  "guadagno": -35.94,
+  "guadagno_pct": -0.36,
+  "spy_pct": 0.56,
+  "dal": "2026-12-18",
+  "al": "2026-12-21",
+  "notti": 1
+ },
  "ha_stato_md": true,
  "fonte": "stock/demo2/stato.json, giornale.csv e STATO_DEMO2.md (scritti dal giro delle 15:40 di New York, stock/demo2/esegui.py)"
 }
