@@ -1,0 +1,13 @@
+{
+ "prezzi_1545_mancanti": {
+  "spy": 0,
+  "ief": 0
+ },
+ "w_medio_2016_2024": -0.1338034410323077,
+ "w_assoluto_medio": 0.26808465470681714,
+ "giorni_al_taglio": 0.0,
+ "giorni_w_positivo": 0.23233215547703182,
+ "segno_diverso_15_45_contro_chiusura": 0.020318021201413426,
+ "S_vol_annua": 0.0659545292117693,
+ "C_vol_annua": 0.14352310031264784
+}

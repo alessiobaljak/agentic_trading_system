@@ -159,6 +159,7 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 139 | Comprare o vendere dopo notizie nuove, non dopo notizie vecchie ripetute | non provata | F (l'archivio gratuito delle notizie ha date che non tornano: solo 41 risultati su 100 al giorno giusto, quasi niente ora, società uscite mancanti) | non aperto |
 | 141 | Metà conto in SSO (SPY a leva 2) e metà in un fondo che segue la tendenza (DBMF) | no | D, E (rende un punto più dello SPY ma scende di più; 2022 negativo; su 10-14 anni il vantaggio sparisce) | non aperto |
 | 143 | Aderire alle offerte di riacquisto che danno la precedenza a chi ha meno di 100 azioni | no | D, E (pochi casi, 21 in 9 anni, e due fanno quasi tutto il guadagno; accanto allo SPY scende di più) | non aperto |
+| 146 | Mettersi davanti al ribilanciamento dei fondi pensione | no | D, E (anni 2018 e 2022 negativi; il vantaggio sullo SPY viene tutto da marzo 2020) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
