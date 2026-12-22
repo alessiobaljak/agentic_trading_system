@@ -1,0 +1,50 @@
+{
+ "giorni": 488,
+ "annuo": 0.10898652519415264,
+ "discesa": -0.1875523021609482,
+ "annuo_spy": 0.11144181151056909,
+ "discesa_spy": -0.1875523021609482,
+ "sharpe": 0.44664352561174253,
+ "t": 0.780232331008935,
+ "p_fortuna": 0.7848714622459915,
+ "p_spy": 0.4882062623454548,
+ "sharpe_spy": 0.4633862196066144,
+ "anni_neg": "",
+ "esame": false,
+ "motivi": "t robusto 0.78 sotto 3; probabilita' 0.78 sotto 0,80",
+ "criterio": false,
+ "beta": 1.0048933871667265,
+ "anni": {
+  "2025": 0.13487326971567537,
+  "2026": 0.07659587139734225
+ },
+ "giorni_spy_sotto_2": 13,
+ "media_quei_giorni": -0.03288134339306407,
+ "media_spy_quei_giorni": -0.03288134339306408,
+ "finestra": {
+  "finestra": "dic2025",
+  "entrata": "2025-12-24",
+  "uscita": "2026-01-15",
+  "rend_titoli": -0.002414593075809268,
+  "comprati": 30,
+  "spariti": 0,
+  "rend_SPY": 0.0026941868226375565
+ },
+ "a_caso_mediana": 0.03753433236704351,
+ "a_caso_p95": 0.07638321338352189,
+ "percentile_V1": 0.025,
+ "universo_medio": 0.03966589465321113,
+ "margine": 0,
+ "conteggi": [
+  {
+   "finestra": "dic2025",
+   "con_filtri_al_sesto_ultimo": 1319,
+   "senza_chiusura_di_inizio_anno": 68,
+   "fondi_tolti_dopo": 10,
+   "doppioni": 0,
+   "buco_60": 1,
+   "rettifica_irrisolvibile": 0,
+   "ammissibili": 1240
+  }
+ ]
+}

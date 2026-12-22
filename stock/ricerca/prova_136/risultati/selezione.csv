@@ -1,0 +1,481 @@
+finestra,posto,simbolo,nome,perdita,prezzo,mediana_dollari,yahoo
+dic2016,1,ADPT,Adaptive Biotechnologies Corporation Common Stock,-0.8571,7.81,11263522,Yahoo: altro titolo o serie troppo corta
+dic2016,2,CEMP,"Cempra, Inc. - Common Stock",-0.7961,5.9,15806910,Yahoo non ha la serie
+dic2016,3,HK,Halcon Resources Corporation Common Stock,-0.7924,8.95,4729859,Yahoo non ha la serie
+dic2016,4,ITCI,Intra-Cellular Therapies Inc. - Common Stock,-0.7233,14.84,10756989,Yahoo non ha la serie
+dic2016,5,MCRB,"Seres Therapeutics, Inc. Common Stock",-0.7141,9.75,2974314,controllato
+dic2016,6,NLNK,NewLink Genetics Corporation - Common Stock,-0.7118,10.01,3195318,Yahoo non ha la serie
+dic2016,7,MDCA,MDC Partners Inc. - Class A Subordinate Voting Shares,-0.6965,6.35,5795908,Yahoo non ha la serie
+dic2016,8,STON,StoneMor Inc. Common Stock,-0.6843,8.52,3502777,Yahoo non ha la serie
+dic2016,9,IPXL,"Impax Laboratories, Inc. - Common Stock",-0.6794,13.55,19750783,Yahoo non ha la serie
+dic2016,10,INSY,"Insys Therapeutics, Inc. - Common Stock",-0.6763,9.08,7878163,Yahoo non ha la serie
+dic2016,11,VNET,"VNET Group, Inc. American Depositary Shares",-0.6633,6.99,5424689,controllato
+dic2016,12,OMED,"OncoMed Pharmaceuticals, Inc. - Common Stock",-0.6614,7.44,1443072,Yahoo non ha la serie
+dic2016,13,WAC,Walter Investment Management Corp. Common Stock,-0.6441,5.1,1643059,Yahoo non ha la serie
+dic2016,14,QURE,uniQure N.V. Ordinary Shares,-0.642,5.66,1406445,controllato
+dic2016,15,NVCR,NovoCure Limited Ordinary Shares,-0.6386,8.15,2757668,controllato
+dic2016,16,NK,"NantKwest, Inc. - Common Stock",-0.6298,5.83,1447073,Yahoo non ha la serie
+dic2016,17,ADRO,"Aduro Biotech, Inc. - Common Stock",-0.6242,10.05,3525292,Yahoo non ha la serie
+dic2016,18,PTCT,"PTC Therapeutics, Inc. Common Stock",-0.6199,11.73,11043344,controllato
+dic2016,19,DPLO,"DIPLOMAT PHARMACY, INC.",-0.6181,13.01,14926903,Yahoo non ha la serie
+dic2016,20,PTLA,"Portola Pharmaceuticals, Inc. Common Stock",-0.6092,18.73,14273215,Yahoo non ha la serie
+dic2016,21,HDP,"Hortonworks, Inc. - Common Stock",-0.6069,8.2,6274900,Yahoo non ha la serie
+dic2016,22,AAC,Ares Acquisition Corporation III,-0.6037,7.34,2305370,Yahoo non ha la serie
+dic2016,23,FGP,"Ferrellgas Partners, L.P. Common Stock",-0.5816,6.92,7830624,Yahoo non ha la serie
+dic2016,24,SYNT,"Syntel, Inc. - Common Stock",-0.5549,19.74,16048571,Yahoo non ha la serie
+dic2016,25,ALDW,"Alon USA Partners, LP Common Units representing Limited Partner Interests",-0.5517,9.72,1278419,Yahoo non ha la serie
+dic2016,26,CSIQ,Canadian Solar Inc. Common Shares (ON),-0.5508,12.57,17912346,controllato
+dic2016,27,SEDG,"SolarEdge Technologies, Inc. Common Stock",-0.5482,12.65,11743030,controllato
+dic2016,28,CPSI,"Computer Programs and Systems, Inc. - Common Stock",-0.5442,22.5,4741016,Yahoo non ha la serie
+dic2016,29,RUBI,Rubico Inc. Common Stock,-0.5256,7.6,3085408,Yahoo non ha la serie
+dic2016,30,KNDI,"Kandi Technologies Group, Inc. Ordinary Shares",-0.5229,5.1,1272098,controllato
+dic2017,1,SNCR,"Synchronoss Technologies, Inc. - Common Stock",-0.7632,9.22,10053142,Yahoo non ha la serie
+dic2017,2,MACK,"Merrimack Pharmaceuticals, Inc. - Common Stock",-0.7437,10.25,2129655,Yahoo non ha la serie
+dic2017,3,FOSL,"Fossil Group, Inc. Common Stock",-0.7062,7.75,14264735,controllato
+dic2017,4,FTD,"FTD Companies, Inc. - Common Stock",-0.7027,7.32,1908416,Yahoo non ha la serie
+dic2017,5,CATM,Cardtronics plc Class A Ordinary Shares (UK),-0.6686,18.43,10648067,Yahoo non ha la serie
+dic2017,6,OTIC,"Otonomy, Inc. - Common Stock",-0.6677,5.2,2686053,Yahoo non ha la serie
+dic2017,7,BW,"Babcock & Wilcox Enterprises, Inc.",-0.6619,5.69,6641029,controllato
+dic2017,8,CHRS,"Coherus Oncology, Inc. Common Stock",-0.6607,9.5,5984385,controllato
+dic2017,9,LBY,"Libbey, Inc. Common Stock",-0.6503,6.82,1332988,Yahoo non ha la serie
+dic2017,10,NSTG,"NanoString Technologies, Inc. - Common Stock",-0.6409,7.93,1812386,Yahoo non ha la serie
+dic2017,11,AFSI,"AmTrust Financial Services, Inc. - Common Stock",-0.6329,10.01,14771450,Yahoo non ha la serie
+dic2017,12,CECE,CECO Environmental Corp. - Common Stock,-0.6308,5.18,1200214,Yahoo non ha la serie
+dic2017,13,TISI,"Team, Inc.",-0.6176,14.55,6872605,controllato
+dic2017,14,MHLD,"Maiden Holdings, Ltd. - Common Stock",-0.6162,6.85,5355103,Yahoo non ha la serie
+dic2017,15,KEG,"Key Energy Services, Inc. Common Stock",-0.6056,12.7,1013252,Yahoo non ha la serie
+dic2017,16,VSTO,Vista Outdoor Inc. Common Stock,-0.6039,15.21,19866712,Yahoo non ha la serie
+dic2017,17,FRAN,Francesca's Holdings Corporation - Common Stock,-0.5924,7.37,6832159,Yahoo non ha la serie
+dic2017,18,AMAG,"AMAG Pharmaceuticals, Inc. Common Stock",-0.5832,14.15,11871458,Yahoo non ha la serie
+dic2017,19,DEPO,"Depomed, Inc. - Common Stock",-0.5737,8.67,8921873,Yahoo non ha la serie
+dic2017,20,PCMI,"PCM, Inc. - Common Stock",-0.5601,9.7,1290537,Yahoo non ha la serie
+dic2017,21,ESND,Essendant Inc. - Common Stock,-0.5583,9.32,2879726,Yahoo non ha la serie
+dic2017,22,CNSL,"Consolidated Communications Holdings, Inc. - Common Stock",-0.5517,12.32,12034048,Yahoo non ha la serie
+dic2017,23,ARDX,"Ardelyx, Inc. Common Stock",-0.5498,6.55,2358535,controllato
+dic2017,24,WAIR,WESCO Aircraft Holdings Inc.,-0.5475,6.9,3886650,Yahoo non ha la serie
+dic2017,25,FMSA,Fairmount Santrol Holdings Inc. Common Stock,-0.5472,5.33,19588897,Yahoo non ha la serie
+dic2017,26,XON,Intrexon Corporation Common Stock,-0.546,11.98,16999075,Yahoo non ha la serie
+dic2017,27,BGFV,Big 5 Sporting Goods Corporation - Common Stock,-0.5445,7.675,6240846,Yahoo non ha la serie
+dic2017,28,FRTA,"Forterra, Inc. Common Stock",-0.5423,10.06,4871046,Yahoo non ha la serie
+dic2017,29,FPRX,"Five Prime Therapeutics, Inc. Common Stock",-0.537,22.5,14220180,Yahoo non ha la serie
+dic2017,30,ACET,"Adicet Bio, Inc. Common Stock",-0.5297,10.285,3697920,Yahoo: altro titolo o serie troppo corta
+dic2018,1,MAXR,Maxar Technologies Inc.,-0.8247,11.19,10534368,Yahoo non ha la serie
+dic2018,2,NNBR,"NN, Inc. Common Stock",-0.794,5.84,6336850,controllato
+dic2018,3,YRD,Yiren Digital Ltd.,-0.7825,10.35,4460529,controllato
+dic2018,4,ADMS,"Adamas Pharmaceuticals, Inc. Common Stock",-0.7801,7.84,7270344,Yahoo non ha la serie
+dic2018,5,REVG,"REV Group, Inc. Common Stock",-0.7762,7.34,5541300,Yahoo non ha la serie
+dic2018,6,PRTA,Prothena Corporation plc Ordinary Shares,-0.7648,8.89,5534297,controllato
+dic2018,7,DOVA,"Dova Pharmaceuticals, Inc. Common Stock",-0.7542,6.8,3133538,Yahoo non ha la serie
+dic2018,8,CWH,"Camping World Holdings, Inc.",-0.7532,11.24,19630091,controllato
+dic2018,9,SUPV,Grupo Supervielle S.A.,-0.7485,7.61,6145765,controllato
+dic2018,10,IO,Ion Geophysical Corporation Common Stock,-0.7399,5.15,1220638,Yahoo non ha la serie
+dic2018,11,DBVT,DBV Technologies S.A. American Depositary Shares,-0.7368,6.7,2522055,controllato
+dic2018,12,DERM,Journey Medical Corporation Common Stock,-0.723,7.55,6028931,Yahoo: altro titolo o serie troppo corta
+dic2018,13,ACRS,"Aclaris Therapeutics, Inc. Common Stock",-0.7211,6.98,4743792,controllato
+dic2018,14,LJPC,La Jolla Pharmaceutical Company Common Stock (DE),-0.719,9.32,6939190,Yahoo non ha la serie
+dic2018,15,UCTT,"Ultra Clean Holdings, Inc. Common Stock",-0.6889,7.37,6861043,controllato
+dic2018,16,OMI,"Owens & Minor, Inc. Common Stock",-0.6882,6.04,12345377,Yahoo non ha la serie
+dic2018,17,BMA,Banco Macro S.A.,-0.6877,36.52,13360609,controllato
+dic2018,18,OPTN,"OptiNose, Inc. - Common Stock",-0.6848,6.01,2341046,Yahoo non ha la serie
+dic2018,19,XOMA,XOMA Royalty Corporation - Common Stock,-0.6843,11.34,1269529,Yahoo non ha la serie
+dic2018,20,CBB,Cincinnati Bell Inc.,-0.6832,6.7,5793818,Yahoo non ha la serie
+dic2018,21,CUTR,"Cutera, Inc. - Common Stock",-0.683,14.36,4125223,Yahoo non ha la serie
+dic2018,22,CENX,Century Aluminum Company Common Stock,-0.6768,6.91,18448254,controllato
+dic2018,23,LL,"LL Flooring Holdings, Inc. Common Stock",-0.6734,10.02,13839677,Yahoo non ha la serie
+dic2018,24,NCSM,"NCS Multistage Holdings, Inc. - Common Stock",-0.6734,5.18,1312701,Yahoo non ha la serie
+dic2018,25,KOP,"Koppers Holdings, Inc.",-0.6693,16.8,5878832,controllato
+dic2018,26,SUP,"Superior Industries International, Inc. Common Stock (DE)",-0.6587,5.12,3073490,Yahoo non ha la serie
+dic2018,27,SD,"SandRidge Energy, Inc.",-0.6566,7.25,3588258,controllato
+dic2018,28,TROX,TRONOX LIMITED CL A ORDINARY SHARES,-0.6547,7.23,18207409,controllato
+dic2018,29,RYB,"RYB Education, Inc. American depositary shares, each representing one Class A ordinary share",-0.6524,5.91,1378630,Yahoo non ha la serie
+dic2018,30,WLH,WILLIAM LYON HOMES,-0.6509,10.65,9505428,Yahoo non ha la serie
+dic2019,1,CTRA,Coterra Energy Inc. Common Stock,-0.8665,8.81,3621729,Yahoo non ha la serie
+dic2019,2,KLXE,"KLX Energy Services Holdings, Inc. Common Stock",-0.7464,6.2,2144032,controllato
+dic2019,3,ANAB,"AnaptysBio, Inc. Common Stock",-0.7389,16.64,10372791,controllato
+dic2019,4,TUP,Tupperware Brands Corporation Common Stock,-0.7386,8.48,13396022,Yahoo non ha la serie
+dic2019,5,HOME,At Home Group Inc.,-0.7178,5.37,13562070,Yahoo non ha la serie
+dic2019,6,BTU,Peabody Energy Corporation,-0.7095,9.05,14493680,controllato
+dic2019,7,GDOT,Green Dot Corporation,-0.7068,22.97,17713180,controllato
+dic2019,8,BPT,BP Prudhoe Bay Royalty Trust Common Stock,-0.6851,6.79,1623477,Yahoo non ha la serie
+dic2019,9,NINE,"Nine Energy Service, Inc.",-0.6643,7.71,1065655,Yahoo non ha la serie
+dic2019,10,SCOR,"comScore, Inc. Common Stock",-0.6581,5.08,3105076,controllato
+dic2019,11,DLTH,Duluth Holdings Inc. Class B Common Stock,-0.6174,9.78,3408878,controllato
+dic2019,12,WVE,"Wave Life Sciences, Inc. Common Stock",-0.6164,15.73,5991372,controllato
+dic2019,13,AUTL,Autolus Therapeutics plc American Depositary Share,-0.5935,13.56,1180559,controllato
+dic2019,14,EVH,"Evolent Health, Inc Class A Common Stock",-0.5909,8.06,10796384,controllato
+dic2019,15,BGG,Briggs & Stratton Corporation Common Stock,-0.5813,5.64,3795945,Yahoo non ha la serie
+dic2019,16,GTT,"GTT Communications, Inc. Common Stock",-0.5634,10.13,5400233,Yahoo non ha la serie
+dic2019,17,PBYI,Puma Biotechnology Inc Common Stock,-0.5618,9.5,13878745,controllato
+dic2019,18,EXTN,Exterran Corporation Common Stock,-0.5593,7.99,2082602,Yahoo non ha la serie
+dic2019,19,UBX,"Unity Biotechnology, Inc. - Common Stock",-0.5528,7.45,1446451,Yahoo non ha la serie
+dic2019,20,LTRPA,"Liberty TripAdvisor Holdings, Inc. Series A Common Stock",-0.5509,7.24,3721159,Yahoo non ha la serie
+dic2019,21,ATRA,"Atara Biotherapeutics, Inc. Common Stock",-0.5479,15.94,9054895,controllato
+dic2019,22,XERS,"Xeris Biopharma Holdings, Inc. Common Stock",-0.5457,7.95,1104048,controllato
+dic2019,23,CEIX,CONSOL Energy Inc. Common Stock ,-0.5442,14.75,4873810,Yahoo non ha la serie
+dic2019,24,KNSA,"Kiniksa Pharmaceuticals International, plc Class A Ordinary Shares",-0.5382,12.28,1263608,controllato
+dic2019,25,FOSL,"Fossil Group, Inc. Common Stock",-0.5331,7.75,12319870,controllato
+dic2019,26,APRN,"Blue Apron Holdings, Inc. - Class A Common Stock",-0.5303,7.61,1925748,Yahoo non ha la serie
+dic2019,27,BNFT,"Benefitfocus, Inc. - Common Stock",-0.5131,22.31,8158120,Yahoo non ha la serie
+dic2019,28,PYX,"Pyxus International, Inc. Common Stock",-0.513,6.16,2931421,Yahoo non ha la serie
+dic2019,29,TGS,Transportadora de Gas del Sur S.A. ADS,-0.512,7.11,3612071,controllato
+dic2019,30,RES,"RPC, Inc.",-0.5116,5.05,9992264,controllato
+dic2020,1,GLBS,Globus Maritime Limited Common Stock,-0.9368,6.29,1602106,Yahoo: altro titolo o serie troppo corta
+dic2020,2,HPR,HighPoint Resources Corporation,-0.8724,10.78,1535684,Yahoo non ha la serie
+dic2020,3,CORR,"CorEnergy Infrastructure Trust, Inc. Common Stock",-0.8284,7.6,2057493,Yahoo non ha la serie
+dic2020,4,NXTC,"NextCure, Inc. - Common Stock",-0.7985,11.22,3718277,Yahoo non ha la serie
+dic2020,5,TCDA,"Tricida, Inc. - Common Stock",-0.7981,7.51,5042207,Yahoo non ha la serie
+dic2020,6,WPG,Washington Prime Group Inc. Common Stock,-0.7592,7.39,2656261,Yahoo non ha la serie
+dic2020,7,STSA,"Satsuma Pharmaceuticals, Inc. - Common stock",-0.741,5.09,1462388,Yahoo non ha la serie
+dic2020,8,SALT,Scorpio Bulkers Inc. Common Stock,-0.728,17.08,2785774,Yahoo non ha la serie
+dic2020,9,TALO,"Talos Energy, Inc. Common Stock",-0.7254,8.24,5402751,controllato
+dic2020,10,CHFS,"CHF Solutions, Inc. - Common Stock",-0.7224,7.37,1398504,Yahoo non ha la serie
+dic2020,11,STNG,Scorpio Tankers Inc.,-0.7123,11.42,15791916,controllato
+dic2020,12,GEL,"Genesis Energy, L.P.",-0.6884,6.59,5152639,controllato
+dic2020,13,OIS,"OIL STATES INTERNATIONAL, INC.",-0.6841,5.18,3829257,controllato
+dic2020,14,ASMB,"Assembly Biosciences, Inc. Common Stock",-0.6809,6.35,5097784,controllato
+dic2020,15,ERJ,Embraer S.A. Common Stock,-0.671,6.59,13254190,Yahoo non ha la serie
+dic2020,16,CVI,"CVR ENERGY, INC.",-0.6322,14.94,8701996,controllato
+dic2020,17,PVAC,Penn Virginia Corporation - Common Stock,-0.6307,11.15,5155021,Yahoo non ha la serie
+dic2020,18,SRG,"Seritage Growth Properties Class A common shares of beneficial interest, par value $0.01",-0.6238,14.75,8148322,controllato
+dic2020,19,ZGNX,"Zogenix, Inc. Common Stock",-0.6204,19.87,19169367,Yahoo non ha la serie
+dic2020,20,MCS,The Marcus Corporation,-0.6117,12.5,8211154,controllato
+dic2020,21,CXW,"CoreCivic, Inc.",-0.6103,6.73,13181425,controllato
+dic2020,22,LPI,"Laredo Petroleum, Inc. Common Stock",-0.603,21.91,5334102,Yahoo non ha la serie
+dic2020,23,MFGP,Micro Focus Intl PLC ADS each representing One Ord Sh,-0.6019,5.88,4664337,Yahoo non ha la serie
+dic2020,24,DSSI,Diamond S Shipping Inc. Common Shares,-0.5985,6.77,1829462,Yahoo non ha la serie
+dic2020,25,NBR,Nabors Industries Ltd.,-0.5964,59.74,15146439,controllato
+dic2020,26,SSL,Sasol Limited,-0.5944,8.76,7664823,controllato
+dic2020,27,RCEL,"Avita Medical, Inc. Common Stock",-0.5944,18.17,1616040,controllato
+dic2020,28,NBLX,Noble Midstream Partners LP Common Units Representing Limited Partner Interests,-0.5936,10.81,3671693,Yahoo non ha la serie
+dic2020,29,SFL,SFL Corporation Ltd.,-0.5853,6.05,6994342,controllato
+dic2020,30,NOG,"Northern Oil and Gas, Inc.",-0.5812,9.34,5388414,controllato
+dic2021,1,OTRK,"Ontrak, Inc. - Common Stock",-0.8898,7.09,3332756,Yahoo non ha la serie
+dic2021,2,EAR,"Eargo, Inc. - Common Stock",-0.876,5.27,10066497,Yahoo non ha la serie
+dic2021,3,FREQ,"Frequency Therapeutics, Inc. - Common Stock",-0.8379,5.44,1068134,Yahoo non ha la serie
+dic2021,4,SBTX,"Silverback Therapeutics, Inc. - Common Stock",-0.8318,6.65,3211971,Yahoo non ha la serie
+dic2021,5,BDTX,"Black Diamond Therapeutics, Inc. Common Stock",-0.8267,5.59,1705708,controllato
+dic2021,6,IMVT,"Immunovant, Inc. Common Stock",-0.8246,7.96,4910246,controllato
+dic2021,7,DCPH,"Deciphera Pharmaceuticals, Inc. - Common Stock",-0.8156,10.46,15370076,Yahoo non ha la serie
+dic2021,8,ESPR,"Esperion Therapeutics, Inc. - Common Stock",-0.8058,5.38,10350171,Yahoo non ha la serie
+dic2021,9,STTK,"Shattuck Labs, Inc. Common Stock",-0.8024,8.9,3041107,controllato
+dic2021,10,PRLD,Prelude Therapeutics Incorporated Common Stock,-0.7965,13.73,5916158,controllato
+dic2021,11,NRXP,"NRX Pharmaceuticals, Inc. Common Stock",-0.7901,5.04,8822084,controllato
+dic2021,12,APVO,Aptevo Therapeutics Inc. Common Stock,-0.7883,7.87,1796765,controllato
+dic2021,13,OLMA,"Olema Oncology, Inc. Common Stock",-0.7831,9.91,9160608,controllato
+dic2021,14,BLI,"Berkeley Lights, Inc. - Common Stock",-0.7715,19.09,19298638,Yahoo non ha la serie
+dic2021,15,RFL,"Rafael Holdings, Inc. Class B Common Stock",-0.7679,5.23,3096718,controllato
+dic2021,16,MRSN,"Mersana Therapeutics, Inc. - Common Stock",-0.7632,6.28,5562737,Yahoo non ha la serie
+dic2021,17,PASG,"Passage Bio, Inc. - Common Stock",-0.7603,6.74,2788485,Yahoo non ha la serie
+dic2021,18,VLDR,"Velodyne Lidar, Inc. - Common Stock",-0.7572,5.32,18311238,Yahoo non ha la serie
+dic2021,19,GRCL,Gracell Biotechnologies Inc. - American Depositary Shares,-0.743,6.44,1296557,Yahoo non ha la serie
+dic2021,20,NKTX,"Nkarta, Inc. Common Stock",-0.739,15.56,5009512,controllato
+dic2021,21,VNET,"VNET Group, Inc. American Depositary Shares",-0.7299,9.15,17007610,controllato
+dic2021,22,GBIO,Generation Bio Co. - Common stock,-0.7274,8.2,4756461,Yahoo non ha la serie
+dic2021,23,ALXO,ALX Oncology Holdings Inc. Common Stock,-0.7122,23.26,12376884,controllato
+dic2021,24,GP,GreenPower Motor Company Inc. Common Shares,-0.7095,8.86,1431957,controllato
+dic2021,25,CLLS,Cellectis S.A. American Depositary Shares,-0.6902,8.55,1877292,controllato
+dic2021,26,CD,Chaince Digital Holdings Inc. Ordinary Shares,-0.6642,6.38,16186069,Yahoo: altro titolo o serie troppo corta
+dic2021,27,NLS,"Nautilus, Inc. Common Stock",-0.6636,6.26,7096246,Yahoo non ha la serie
+dic2021,28,ZYME,Zymeworks Inc. Common Stock,-0.6616,16.57,12278987,controllato
+dic2021,29,PRVB,"Provention Bio, Inc. - Common Stock",-0.6616,6.18,2885325,Yahoo non ha la serie
+dic2021,30,ALVR,"AlloVir, Inc. - Common Stock",-0.6545,13.7,3843578,Yahoo non ha la serie
+dic2022,1,KOD,Kodiak Sciences Inc Common Stock,-0.921,7.07,2280799,controllato
+dic2022,2,KRNT,Kornit Digital Ltd. Ordinary Shares,-0.8627,20.54,10197716,controllato
+dic2022,3,PACK,Ranpak Holdings Corp.,-0.8605,5.31,2038994,controllato
+dic2022,4,TREE,"LendingTree, Inc. Common Stock",-0.8465,19.38,7238933,controllato
+dic2022,5,RMBL,"RumbleOn, Inc. - Class B Common Stock",-0.8379,6.72,1378132,Yahoo non ha la serie
+dic2022,6,HIPO,Hippo Holdings Inc.,-0.8213,12.42,1884124,controllato
+dic2022,7,NSTG,"NanoString Technologies, Inc. - Common Stock",-0.8194,7.56,8583931,Yahoo non ha la serie
+dic2022,8,LAW,"CS Disco, Inc.",-0.8163,6.34,3160531,controllato
+dic2022,9,CVAC,CureVac N.V. - Ordinary Shares,-0.8148,6.53,2268942,Yahoo non ha la serie
+dic2022,10,CCCC,"C4 Therapeutics, Inc. Common Stock",-0.8008,6.62,3729432,controllato
+dic2022,11,EXFY,"Expensify, Inc. Class A Common Stock",-0.7883,8.55,3922507,controllato
+dic2022,12,PAY,"Paymentus Holdings, Inc.",-0.7834,7.37,1434041,controllato
+dic2022,13,AMPL,"Amplitude, Inc. Class A Common Stock",-0.7815,11.56,7158417,controllato
+dic2022,14,ASPN,"Aspen Aerogels, Inc.",-0.7775,11.28,5634588,controllato
+dic2022,15,BIGC,"BigCommerce Holdings, Inc. - Series 1 Common Stock",-0.7743,8.43,13633008,Yahoo non ha la serie
+dic2022,16,LUNG,Pulmonx Corporation Common Stock,-0.7727,8.07,4170764,controllato
+dic2022,17,CRNC,Cerence Inc. Common Stock,-0.7709,18.38,7961665,controllato
+dic2022,18,JYNT,The Joint Corp. Common Stock,-0.7703,14.96,1933909,controllato
+dic2022,19,EBS,"Emergent Biosolutions, Inc.",-0.7699,11.04,13875513,controllato
+dic2022,20,VERI,"Veritone, Inc. Common Stock",-0.7676,5.23,1759401,controllato
+dic2022,21,ZNTL,"Zentalis Pharmaceuticals, Inc. Common Stock",-0.7667,18.87,11872258,controllato
+dic2022,22,SEER,"Seer, Inc. Class A Common Stock",-0.7573,5.68,2151837,controllato
+dic2022,23,CDNA,"CareDx, Inc. Common Stock",-0.7496,11.67,16855064,controllato
+dic2022,24,ACMR,"ACM Research, Inc. Class A Common Stock",-0.7459,7.58,8341995,controllato
+dic2022,25,HCAT,"Health Catalyst, Inc Common Stock",-0.7421,10.4,6610799,controllato
+dic2022,26,MGTX,MeiraGTx Holdings plc Ordinary Shares,-0.7412,6.05,1064186,controllato
+dic2022,27,CLAR,Clarus Corporation Common Stock,-0.7407,7.17,6416678,controllato
+dic2022,28,PSFE,Paysafe Limited,-0.7364,12.81,4042016,controllato
+dic2022,29,OPRX,OptimizeRx Corporation Common Stock,-0.7325,16.83,3050940,controllato
+dic2022,30,GRPN,"Groupon, Inc. Common Stock",-0.7309,7.22,6849913,controllato
+dic2023,1,MULN,"Mullen Automotive, Inc. - Common Stock",-0.998,14.25,10045272,Yahoo non ha la serie
+dic2023,2,PIXY,"ShiftPixy, Inc. - Common Stock",-0.9865,6.17,1002102,Yahoo non ha la serie
+dic2023,3,CANO,"Cano Health, Inc. Class A Common Stock",-0.948,5.82,1109455,Yahoo non ha la serie
+dic2023,4,EGRX,EAGLE PHARMACEUTICALS INC Common Stock,-0.8286,5.01,1245966,controllato
+dic2023,5,ENTA,"Enanta Pharmaceuticals, Inc. Common Stock",-0.8057,8.89,2522387,controllato
+dic2023,6,NVCR,NovoCure Limited Ordinary Shares,-0.8035,13.35,18016884,controllato
+dic2023,7,SILK,"Silk Road Medical, Inc. - Common Stock",-0.7756,11.22,9222624,Yahoo non ha la serie
+dic2023,8,OM,"Outset Medical, Inc. Common Stock",-0.7703,5.72,6419922,controllato
+dic2023,9,QURE,uniQure N.V. Ordinary Shares,-0.7134,6.26,7492922,controllato
+dic2023,10,REPL,"Replimune Group, Inc. Common Stock",-0.7078,7.7,9905146,controllato
+dic2023,11,INGN,"Inogen, Inc Common Stock",-0.7026,5.91,1308785,controllato
+dic2023,12,CLFD,"Clearfield, Inc. Common Stock",-0.6835,28.92,6000639,controllato
+dic2023,13,IEP,"Icahn Enterprises, L.P. Common Stock",-0.6718,16.95,10989756,controllato
+dic2023,14,HMST,"HomeStreet, Inc. - Common Stock",-0.6658,9.31,1719522,Yahoo non ha la serie
+dic2023,15,TSE,Trinseo PLC Ordinary Shares ,-0.6633,7.91,3228639,Yahoo non ha la serie
+dic2023,16,GDS,GDS Holdings Limited ADS,-0.6398,8.55,7006517,controllato
+dic2023,17,AHCO,AdaptHealth Corp. Common Stock,-0.6303,7.15,9172633,controllato
+dic2023,18,ADTN,"ADTRAN Holdings, Inc. Common Stock",-0.6245,7.07,5707050,controllato
+dic2023,19,ESTA,Establishment Labs Holdings Inc. Common Shares,-0.6151,24.14,9702081,controllato
+dic2023,20,ACDC,ProFrac Holding Corp. Class A Common Stock,-0.6089,8.37,5184901,controllato
+dic2023,21,VIR,"Vir Biotechnology, Inc. Common Stock",-0.6031,9.89,9964275,controllato
+dic2023,22,ATXS,"Astria Therapeutics, Inc. - Common Stock",-0.5858,6.23,1084280,Yahoo non ha la serie
+dic2023,23,WISH,ContextLogic Inc. - Class A Common Stock,-0.5847,6.1,2915081,Yahoo non ha la serie
+dic2023,24,TVTX,"Travere Therapeutics, Inc. Common Stock",-0.5823,8.63,10319018,controllato
+dic2023,25,CPSI,"Computer Programs and Systems, Inc. - Common Stock",-0.5778,11.42,2403231,Yahoo non ha la serie
+dic2023,26,UNFI,United Natural Foods Inc,-0.5768,16.22,11588831,controllato
+dic2023,27,PETS,"PetMed Express, Inc. Common Stock",-0.5762,7.56,3249908,controllato
+dic2023,28,TIXT,TELUS International (Cda) Inc. Subordinate Voting Shares,-0.5731,8.47,1523551,Yahoo non ha la serie
+dic2023,29,MAXN,"Maxeon Solar Technologies, Ltd. - Ordinary Shares",-0.5649,6.64,11195179,Yahoo non ha la serie
+dic2023,30,CHGG,"CHEGG, INC.",-0.5604,11.17,19629018,controllato
+giu2016,1,MRTX,"Mirati Therapeutics, Inc. - Common Stock",-0.7778,6.46,3424877,Yahoo non ha la serie
+giu2016,2,PTCT,"PTC Therapeutics, Inc. Common Stock",-0.7732,7.0,8197797,controllato
+giu2016,3,CARA,"Cara Therapeutics, Inc. - Common Stock",-0.6962,5.07,3428899,Yahoo non ha la serie
+giu2016,4,NLNK,NewLink Genetics Corporation - Common Stock,-0.6764,11.24,7925913,Yahoo non ha la serie
+giu2016,5,CONN,"Conn's, Inc. - Common Stock",-0.6274,8.07,6212940,Yahoo non ha la serie
+giu2016,6,ADRO,"Aduro Biotech, Inc. - Common Stock",-0.5912,10.93,5089915,Yahoo non ha la serie
+giu2016,7,RXDX,"Prometheus Biosciences, Inc. - Common Stock",-0.5886,5.13,1798235,Yahoo non ha la serie
+giu2016,8,CLVS,"Clovis Oncology, Inc. - Common Stock",-0.5826,13.93,15416050,Yahoo non ha la serie
+giu2016,9,CFMS,"Conformis, Inc. - Common Stock",-0.5812,7.09,3150541,Yahoo non ha la serie
+giu2016,10,RVNC,"Revance Therapeutics, Inc. - Common Stock",-0.5806,13.99,4071396,Yahoo non ha la serie
+giu2016,11,NK,"NantKwest, Inc. - Common Stock",-0.5727,6.73,2519587,Yahoo non ha la serie
+giu2016,12,IMDZ,Immune Design Corp. - Common Stock,-0.5719,8.3,1070618,Yahoo non ha la serie
+giu2016,13,CVRR,"CVR Refining, LP Common Units Representing Limited Partner Interests",-0.5621,8.29,4601924,Yahoo non ha la serie
+giu2016,14,EGRX,EAGLE PHARMACEUTICALS INC Common Stock,-0.5427,39.4,15987792,controllato
+giu2016,15,ALDW,"Alon USA Partners, LP Common Units representing Limited Partner Interests",-0.5415,9.94,1597312,Yahoo non ha la serie
+giu2016,16,CVI,"CVR ENERGY, INC.",-0.5393,17.49,12921467,controllato
+giu2016,17,INSY,"Insys Therapeutics, Inc. - Common Stock",-0.534,13.07,8643184,Yahoo non ha la serie
+giu2016,18,ALJ,,-0.5321,6.84,10392000,Yahoo non ha la serie
+giu2016,19,NVCR,NovoCure Limited Ordinary Shares,-0.514,10.96,3813303,controllato
+giu2016,20,QURE,uniQure N.V. Ordinary Shares,-0.5104,7.74,2959432,controllato
+giu2016,21,PTLA,"Portola Pharmaceuticals, Inc. Common Stock",-0.4907,24.41,18333238,Yahoo non ha la serie
+giu2016,22,GOGO,Gogo Inc. Common Stock,-0.478,8.88,11896622,controllato
+giu2016,23,COLL,"Collegium Pharmaceutical, Inc. Common Stock",-0.4777,13.7,2473911,controllato
+giu2016,24,ZAGG,ZAGG Inc Common Stock (Delaware),-0.4769,5.43,3677433,Yahoo non ha la serie
+giu2016,25,RUN,Sunrun Inc. Common Stock,-0.4746,5.89,5360462,controllato
+giu2016,26,FGEN,"FibroGen, Inc - Common Stock",-0.4698,16.17,8197543,Yahoo non ha la serie
+giu2016,27,BRS,Bristow Group Inc. Common Stock,-0.4612,14.25,13095284,Yahoo non ha la serie
+giu2016,28,TOUR,Tuniu Corporation American Depositary Shares,-0.4581,8.47,3568093,controllato
+giu2016,29,AQXP,"Aquinox Pharmaceuticals, Inc. - Common Stock",-0.455,6.72,1099976,Yahoo non ha la serie
+giu2016,30,HDP,"Hortonworks, Inc. - Common Stock",-0.4511,11.45,5849613,Yahoo non ha la serie
+giu2017,1,BRS,Bristow Group Inc. Common Stock,-0.6635,7.1,8536739,Yahoo non ha la serie
+giu2017,2,FRTA,"Forterra, Inc. Common Stock",-0.6483,7.73,5358308,Yahoo non ha la serie
+giu2017,3,MTRX,Matrix Service Company Common Stock,-0.6457,8.15,2883968,controllato
+giu2017,4,ARDX,"Ardelyx, Inc. Common Stock",-0.6357,5.3,2112951,controllato
+giu2017,5,LBY,"Libbey, Inc. Common Stock",-0.6015,7.77,1731228,Yahoo non ha la serie
+giu2017,6,TLRD,"Tailored Brands, Inc. Common Stock",-0.5951,9.99,16932876,Yahoo non ha la serie
+giu2017,7,SNCR,"Synchronoss Technologies, Inc. - Common Stock",-0.5828,16.24,17041773,Yahoo non ha la serie
+giu2017,8,VSI,Vitamin Shoppe Inc.,-0.5646,10.45,5404227,Yahoo non ha la serie
+giu2017,9,CKH,Seacor Holdings Inc.,-0.5559,32.6,6348710,Yahoo non ha la serie
+giu2017,10,TIS,Orchids Paper Products Company Common Stock,-0.5407,12.18,2817949,Yahoo non ha la serie
+giu2017,11,SND,"Smart Sand, Inc. Common Stock",-0.5398,7.74,6749699,controllato
+giu2017,12,XBIT,XBiotech Inc. Common Stock,-0.499,5.2,1520560,controllato
+giu2017,13,ANW,Aegean Marine Petroleum Network Inc. Common Stock,-0.4953,5.35,5546930,Yahoo non ha la serie
+giu2017,14,NCMI,"National CineMedia, Inc. Common Stock",-0.4946,7.47,5859568,controllato
+giu2017,15,BBOX,Black Box Corporation - Common Stock,-0.4935,7.75,1181148,Yahoo non ha la serie
+giu2017,16,BOOT,"Boot Barn Holdings, Inc.",-0.4905,6.7,2153204,controllato
+giu2017,17,MPO,Midstates Petroleum Company Inc. Common Stock,-0.4724,11.08,1227840,Yahoo non ha la serie
+giu2017,18,GCO,Genesco Inc.,-0.4685,32.9,17018326,controllato
+giu2017,19,ZOES,"Zoe's Kitchen, Inc. Common Stock",-0.4655,12.55,6472953,Yahoo non ha la serie
+giu2017,20,DEPO,"Depomed, Inc. - Common Stock",-0.4572,11.04,17902917,Yahoo non ha la serie
+giu2017,21,ZUMZ,Zumiez Inc. Common Stock,-0.4545,12.0,7642235,controllato
+giu2017,22,HIBB,"Hibbett, Inc. - Common Stock",-0.4521,20.3,12921111,Yahoo non ha la serie
+giu2017,23,HLX,"Helix Energy Solutions Group, Inc. Common Stock",-0.4519,5.13,11589745,Yahoo non ha la serie
+giu2017,24,KEG,"Key Energy Services, Inc. Common Stock",-0.4506,17.69,2007981,Yahoo non ha la serie
+giu2017,25,CHRS,"Coherus Oncology, Inc. Common Stock",-0.4411,15.65,11164776,controllato
+giu2017,26,FRED,"Fred's, Inc. - Common Stock",-0.4396,10.25,10825327,Yahoo non ha la serie
+giu2017,27,SPWH,"Sportsman's Warehouse Holdings, Inc. Common Stock",-0.4371,5.37,3496634,controllato
+giu2017,28,CPG,Crescent Point Energy Corporation Ordinary Shares (Canada),-0.4368,7.66,10739725,Yahoo non ha la serie
+giu2017,29,NGL,NGL ENERGY PARTNERS LP,-0.4326,12.0,10475767,controllato
+giu2017,30,KODK,EASTMAN KODAK COMPANY,-0.4308,9.05,1845587,controllato
+giu2018,1,RIOT,"Riot Platforms, Inc. Common Stock",-0.7533,6.88,3181926,controllato
+giu2018,2,PTGX,"Protagonist Therapeutics, Inc. Common Stock",-0.6761,6.85,1538337,controllato
+giu2018,3,DERM,Journey Medical Corporation Common Stock,-0.6156,10.48,7404665,Yahoo: altro titolo o serie troppo corta
+giu2018,4,CIFS,China Internet Nationwide Financial Services Inc. - Ordinary Shares,-0.5999,17.14,3075272,Yahoo non ha la serie
+giu2018,5,PRTA,Prothena Corporation plc Ordinary Shares,-0.5854,15.67,13933547,controllato
+giu2018,6,MLNT,"Melinta Therapeutics, Inc. Common Stock",-0.571,7.1,1628749,Yahoo non ha la serie
+giu2018,7,HZN,Bright Horizon Energy Corporation,-0.57,6.2,2036683,Yahoo: altro titolo o serie troppo corta
+giu2018,8,GOGO,Gogo Inc. Common Stock,-0.5511,5.1,8368381,controllato
+giu2018,9,DM,"Desktop Metal, Inc.",-0.5456,13.95,8805781,Yahoo non ha la serie
+giu2018,10,BRFS,BRF S.A.,-0.5442,5.21,18084885,Yahoo non ha la serie
+giu2018,11,NYRT,"New York REIT, Inc. Common Stock",-0.5441,18.28,2139917,Yahoo non ha la serie
+giu2018,12,CYOU,Changyou.com Limited American Depository Share,-0.5432,16.85,5361296,Yahoo non ha la serie
+giu2018,13,MDXG,"MiMedx Group, Inc Common Stock",-0.5393,5.98,15659415,controllato
+giu2018,14,SUPV,Grupo Supervielle S.A.,-0.5373,14.0,14796036,controllato
+giu2018,15,YRD,Yiren Digital Ltd.,-0.525,22.6,14235145,controllato
+giu2018,16,SCPH,scPharmaceuticals Inc. - Common Stock,-0.521,5.83,1295913,Yahoo non ha la serie
+giu2018,17,REVG,"REV Group, Inc. Common Stock",-0.5136,15.95,9554148,Yahoo non ha la serie
+giu2018,18,TCP,TC Pipelines LP,-0.5077,26.52,11339360,Yahoo non ha la serie
+giu2018,19,BAS,"Basic Energy Services, Inc. Common Stock",-0.5026,12.21,7260191,Yahoo non ha la serie
+giu2018,20,CLW,Clearwater Paper Corporation,-0.4892,23.6,4897520,controllato
+giu2018,21,MDCA,MDC Partners Inc. - Class A Subordinate Voting Shares,-0.4877,5.2,2372224,Yahoo non ha la serie
+giu2018,22,UGP,Ultrapar Participacoes S.A.,-0.4832,12.18,11916392,controllato
+giu2018,23,TEDU,"Tarena International, Inc. - American Depositary Shares",-0.4765,7.8,1968007,Yahoo non ha la serie
+giu2018,24,SILC,Silicom Ltd Ordinary Shares,-0.4708,39.46,2904599,controllato
+giu2018,25,MFGP,Micro Focus Intl PLC ADS each representing One Ord Sh,-0.4673,17.92,16422375,Yahoo non ha la serie
+giu2018,26,LOMA,"Loma Negra Compania Industrial Argentina Sociedad Anonima American Depositary Shares (ADSs), each representing five ordinary shares",-0.4661,13.24,9307950,controllato
+giu2018,27,MGI,"Moneygram International, Inc. - Common Stock",-0.4658,7.11,2830262,Yahoo non ha la serie
+giu2018,28,NETE,"Net Element, Inc. - Common Stock",-0.4584,7.49,1550207,Yahoo non ha la serie
+giu2018,29,GSM,Ferroglobe PLC Ordinary Shares,-0.4455,9.1,7797239,controllato
+giu2018,30,ANIK,Anika Therapeutics Inc. Common Stock,-0.436,30.97,6396057,controllato
+giu2019,1,NVAX,"Novavax, Inc. Common Stock",-0.8571,5.63,4979833,controllato
+giu2019,2,SLDB,Solid Biosciences Inc. Common Stock,-0.8268,5.01,2558776,controllato
+giu2019,3,TUSK,"Mammoth Energy Services, Inc. Common Stock",-0.6479,6.76,4012753,controllato
+giu2019,4,KZR,"Kezar Life Sciences, Inc. - Common Stock",-0.6478,8.01,1223237,Yahoo non ha la serie
+giu2019,5,HOV,"Hovnanian Enterprises, Inc. Class A",-0.6195,7.23,1591235,controllato
+giu2019,6,PTE,"PolarityTE, Inc. - Common Stock",-0.6072,5.9,2615262,Yahoo non ha la serie
+giu2019,7,TEN,Tsakos Energy Navigation Ltd.,-0.6071,10.75,19632364,Yahoo: altro titolo o serie troppo corta
+giu2019,8,DPLO,"DIPLOMAT PHARMACY, INC.",-0.603,5.47,4198470,Yahoo non ha la serie
+giu2019,9,TLRD,"Tailored Brands, Inc. Common Stock",-0.599,5.55,15109898,Yahoo non ha la serie
+giu2019,10,NHTC,Natural Health Trends Corp. Common Stock,-0.5869,7.91,1539674,controllato
+giu2019,11,EVH,"Evolent Health, Inc Class A Common Stock",-0.5731,8.41,13143977,controllato
+giu2019,12,APRN,"Blue Apron Holdings, Inc. - Class A Common Stock",-0.5704,6.96,2394386,Yahoo non ha la serie
+giu2019,13,MR,Montage Resources Corporation Common Stock,-0.5699,6.58,2386413,Yahoo non ha la serie
+giu2019,14,AUTL,Autolus Therapeutics plc American Depositary Share,-0.5108,16.32,1827622,controllato
+giu2019,15,AMRX,"Amneal Pharmaceuticals, Inc. Class A Common Stock",-0.5106,6.9,9500904,controllato
+giu2019,16,CASA,"Casa Systems, Inc. - Common Stock",-0.5042,6.47,2331472,Yahoo non ha la serie
+giu2019,17,SIEN,"Sientra, Inc. - Common Stock",-0.5037,6.77,4218728,Yahoo non ha la serie
+giu2019,18,WTRH,Waitr Holdings Inc. - Common Stock,-0.4903,5.52,6411720,Yahoo non ha la serie
+giu2019,19,VNDA,Vanda Pharmaceuticals Inc. Common Stock,-0.4796,14.06,11247444,controllato
+giu2019,20,KNSA,"Kiniksa Pharmaceuticals International, plc Class A Ordinary Shares",-0.4788,13.86,1099060,controllato
+giu2019,21,SCOR,"comScore, Inc. Common Stock",-0.4785,7.75,3063435,controllato
+giu2019,22,PVAC,Penn Virginia Corporation - Common Stock,-0.4547,30.58,10283397,Yahoo non ha la serie
+giu2019,23,MYOV,Myovant Sciences Ltd. Common Shares,-0.4501,9.31,2066774,Yahoo non ha la serie
+giu2019,24,GHL,"Greenhill & Co., Inc. Common Stock",-0.444,13.95,4734833,Yahoo non ha la serie
+giu2019,25,UBX,"Unity Biotechnology, Inc. - Common Stock",-0.4436,9.27,1387751,Yahoo non ha la serie
+giu2019,26,DLTH,Duluth Holdings Inc. Class B Common Stock,-0.4397,14.32,5907562,controllato
+giu2019,27,ASMB,"Assembly Biosciences, Inc. Common Stock",-0.4306,13.12,3375402,controllato
+giu2019,28,HMHC,Houghton Mifflin Harcourt Company Common Stock,-0.4303,5.31,4758265,Yahoo non ha la serie
+giu2019,29,AMAG,"AMAG Pharmaceuticals, Inc. Common Stock",-0.4301,8.97,6951169,Yahoo non ha la serie
+giu2019,30,PRQR,ProQR Therapeutics N.V. Ordinary Shares,-0.4273,10.01,1805475,controllato
+giu2020,1,CORR,"CorEnergy Infrastructure Trust, Inc. Common Stock",-0.7627,10.51,3702217,Yahoo non ha la serie
+giu2020,2,SALT,Scorpio Bulkers Inc. Common Stock,-0.7169,17.78,3085789,Yahoo non ha la serie
+giu2020,3,LPI,"Laredo Petroleum, Inc. Common Stock",-0.7168,15.63,5135717,Yahoo non ha la serie
+giu2020,4,VVI,Viad Corp Common Stock,-0.7067,19.72,6506884,Yahoo non ha la serie
+giu2020,5,AZUL,"Azul S.A. American Depositary Shares, each representing two (2) Common Shares",-0.7008,13.04,19705223,Yahoo non ha la serie
+giu2020,6,NBR,Nabors Industries Ltd.,-0.6982,44.66,14844923,controllato
+giu2020,7,TDW,"Tidewater, Inc.",-0.691,5.83,2064407,controllato
+giu2020,8,OIS,"OIL STATES INTERNATIONAL, INC.",-0.689,5.1,5840156,controllato
+giu2020,9,SRG,"Seritage Growth Properties Class A common shares of beneficial interest, par value $0.01",-0.6881,12.23,14587803,controllato
+giu2020,10,VET,VERMILION ENERGY INC.,-0.6836,5.11,9087502,controllato
+giu2020,11,TISI,"Team, Inc.",-0.681,5.04,1955042,controllato
+giu2020,12,TALO,"Talos Energy, Inc. Common Stock",-0.6671,9.99,5223440,controllato
+giu2020,13,HUD,Hudson Ltd. Class A Common Shares,-0.6671,5.09,4063146,Yahoo non ha la serie
+giu2020,14,BHLB,"Berkshire Hills Bancorp, Inc. Common Stock",-0.6649,10.97,7520948,Yahoo non ha la serie
+giu2020,15,CLDT,CHATHAM LODGING TRUST,-0.6545,6.25,4868590,controllato
+giu2020,16,FNKO,"Funko, Inc. Class A Common Stock",-0.654,6.08,4382776,controllato
+giu2020,17,OSW,OneSpaWorld Holdings Limited Common Shares,-0.6512,5.85,4475834,controllato
+giu2020,18,RRGB,"Red Robin Gourmet Burgers, Inc. Common Stock",-0.6442,11.74,10996256,controllato
+giu2020,19,MTSC,MTS Systems Corporation Common Stock,-0.6427,17.095,5364942,Yahoo non ha la serie
+giu2020,20,CAL,Caleres Inc,-0.6423,8.45,8294774,controllato
+giu2020,21,TGI,"Triumph Group, Inc. Common Stock",-0.6391,9.07,11772936,Yahoo non ha la serie
+giu2020,22,FTSI,"FTS International, Inc. Common Stock",-0.6376,7.9,1408666,Yahoo non ha la serie
+giu2020,23,CUTR,"Cutera, Inc. - Common Stock",-0.6353,13.3,3716481,Yahoo non ha la serie
+giu2020,24,PVAC,Penn Virginia Corporation - Common Stock,-0.6237,11.36,9140322,Yahoo non ha la serie
+giu2020,25,NBLX,Noble Midstream Partners LP Common Units Representing Limited Partner Interests,-0.6222,10.05,6174141,Yahoo non ha la serie
+giu2020,26,ATRO,Astronics Corporation Common Stock,-0.6202,10.62,4206173,controllato
+giu2020,27,PRA,ProAssurance Corporation Common Stock,-0.6183,13.87,9238849,Yahoo non ha la serie
+giu2020,28,CEIX,CONSOL Energy Inc. Common Stock ,-0.6162,5.63,3514477,Yahoo non ha la serie
+giu2020,29,SSL,Sasol Limited,-0.6037,8.56,17446112,controllato
+giu2020,30,CPS,Cooper-Standard Automotive Inc.,-0.6018,13.49,3566323,controllato
+giu2021,1,GRAY,"Graybug Vision, Inc. - Common Stock",-0.819,5.09,3918294,Yahoo non ha la serie
+giu2021,2,WNW,Meiwu Technology Company Limited Ordinary Shares,-0.811,6.43,3929852,controllato
+giu2021,3,IMVT,"Immunovant, Inc. Common Stock",-0.7577,11.0,10030719,controllato
+giu2021,4,FREQ,"Frequency Therapeutics, Inc. - Common Stock",-0.6996,10.08,6469106,Yahoo non ha la serie
+giu2021,5,ATHA,"Athira Pharma, Inc. - Common Stock",-0.6436,10.61,4802698,Yahoo non ha la serie
+giu2021,6,PRAX,"Praxis Precision Medicines, Inc. Common Stock",-0.6428,19.33,7171993,controllato
+giu2021,7,EQOS,EQONEX LIMITED - Ordinary Shares,-0.6199,6.23,4438092,Yahoo non ha la serie
+giu2021,8,BDTX,"Black Diamond Therapeutics, Inc. Common Stock",-0.618,12.32,9382899,controllato
+giu2021,9,CRDF,"Cardiff Oncology, Inc. Common Stock",-0.582,7.37,4446509,controllato
+giu2021,10,TARA,"Protara Therapeutics, Inc. Common Stock",-0.5742,10.16,1071769,controllato
+giu2021,11,MTLS,Materialise NV American Depositary Shares,-0.5578,24.12,9954646,controllato
+giu2021,12,NKTX,"Nkarta, Inc. Common Stock",-0.5551,26.52,6008993,controllato
+giu2021,13,PRVB,"Provention Bio, Inc. - Common Stock",-0.5411,8.38,9216768,Yahoo non ha la serie
+giu2021,14,ONCR,ONCORUS INC Common Stock,-0.5332,15.45,1926588,Yahoo non ha la serie
+giu2021,15,SQZ,SQZ Biotechnologies Company Common Stock,-0.5171,13.52,2121284,Yahoo non ha la serie
+giu2021,16,PASG,"Passage Bio, Inc. - Common Stock",-0.5107,13.76,5166074,Yahoo non ha la serie
+giu2021,17,PRLD,Prelude Therapeutics Incorporated Common Stock,-0.5089,33.13,8188942,controllato
+giu2021,18,TPGY,TPG Pace Beneficial Finance Corp. Class A Ordinary Shares,-0.5019,12.08,12141982,Yahoo non ha la serie
+giu2021,19,LOTZ,"CarLotz, Inc. - Class A Common Stock",-0.4871,5.77,19403567,Yahoo non ha la serie
+giu2021,20,SYRS,SYROS PHARMACEUTICALS INC COM NEW,-0.4856,5.52,5825092,controllato
+giu2021,21,MRSN,"Mersana Therapeutics, Inc. - Common Stock",-0.4744,13.94,9141557,Yahoo non ha la serie
+giu2021,22,BCEL,ATRECA INC CL A COM,-0.4731,8.31,2606754,Yahoo non ha la serie
+giu2021,23,ALVR,"AlloVir, Inc. - Common Stock",-0.4699,21.02,6031710,Yahoo non ha la serie
+giu2021,24,OTRK,"Ontrak, Inc. - Common Stock",-0.4691,34.17,8570907,Yahoo non ha la serie
+giu2021,25,GRCL,Gracell Biotechnologies Inc. - American Depositary Shares,-0.4689,13.31,1302549,Yahoo non ha la serie
+giu2021,26,AZRE,Azure Power Global Limited Equity Shares,-0.4686,23.78,7250449,Yahoo non ha la serie
+giu2021,27,CLLS,Cellectis S.A. American Depositary Shares,-0.4638,14.8,3632953,controllato
+giu2021,28,ORIC,"Oric Pharmaceuticals, Inc. Common Stock",-0.4617,17.94,4340739,controllato
+giu2021,29,TVTX,"Travere Therapeutics, Inc. Common Stock",-0.4493,14.87,11417515,controllato
+giu2021,30,NRXP,"NRX Pharmaceuticals, Inc. Common Stock",-0.444,13.35,1302941,controllato
+giu2022,1,KOD,Kodiak Sciences Inc Common Stock,-0.8995,8.99,6797965,controllato
+giu2022,2,PACK,Ranpak Holdings Corp.,-0.8116,7.17,8836171,controllato
+giu2022,3,CCCC,"C4 Therapeutics, Inc. Common Stock",-0.805,6.48,7783964,controllato
+giu2022,4,JYNT,The Joint Corp. Common Stock,-0.7809,14.27,7886490,controllato
+giu2022,5,SRRK,Scholar Rock Holding Corporation Common Stock,-0.7476,6.23,3989885,controllato
+giu2022,6,IMAB,I-MAB - American Depositary Shares,-0.7445,11.99,14237223,Yahoo non ha la serie
+giu2022,7,INBX,"Inhibrx Biosciences, Inc. Common Stock",-0.7388,11.28,5624265,Yahoo: altro titolo o serie troppo corta
+giu2022,8,PTGX,"Protagonist Therapeutics, Inc. Common Stock",-0.7367,9.3,13235816,controllato
+giu2022,9,BCYC,Bicycle Therapeutics plc American Depositary Shares,-0.7321,15.94,9712856,controllato
+giu2022,10,CTRN,"Citi Trends, Inc. Common Stock",-0.73,24.02,16659620,controllato
+giu2022,11,PLBY,"Playboy, Inc. Common Stock",-0.7241,7.56,11259377,controllato
+giu2022,12,ACCD,"Accolade, Inc. - common stock",-0.7171,7.69,9153910,Yahoo non ha la serie
+giu2022,13,FLNC,"Fluence Energy, Inc. Class A Common Stock",-0.7147,9.95,13299396,controllato
+giu2022,14,SWIM,"Latham Group, Inc. Common Stock",-0.7146,7.19,8910516,controllato
+giu2022,15,ASPN,"Aspen Aerogels, Inc.",-0.7139,14.5,7418357,controllato
+giu2022,16,FULC,"Fulcrum Therapeutics, Inc. - Common Stock",-0.7132,5.11,6903276,Yahoo non ha la serie
+giu2022,17,BAND,Bandwidth Inc. Class A Common Stock,-0.7111,21.21,12266450,controllato
+giu2022,18,VERI,"Veritone, Inc. Common Stock",-0.7084,6.56,4315038,controllato
+giu2022,19,TIL,"Instil Bio, Inc. Common Stock",-0.7077,5.29,3173856,controllato
+giu2022,20,CRCT,"Cricut, Inc. Class A Common Stock",-0.7069,6.5,3031023,controllato
+giu2022,21,NOTV,"Inotiv, Inc. - Common Stock",-0.7033,11.99,3526385,Yahoo non ha la serie
+giu2022,22,ADPT,Adaptive Biotechnologies Corporation Common Stock,-0.699,8.7,14018953,controllato
+giu2022,23,KYMR,"Kymera Therapeutics, Inc. Common Stock",-0.697,19.6,14809717,controllato
+giu2022,24,BLI,"Berkeley Lights, Inc. - Common Stock",-0.6968,5.84,5167495,Yahoo non ha la serie
+giu2022,25,ARQQ,Arqit Quantum Inc. Ordinary Shares,-0.6923,6.31,1819347,controllato
+giu2022,26,AMPL,"Amplitude, Inc. Class A Common Stock",-0.6917,16.31,14469847,controllato
+giu2022,27,TASK,"TaskUs, Inc. Class A Common Stock",-0.6874,17.01,13220658,controllato
+giu2022,28,NSTG,"NanoString Technologies, Inc. - Common Stock",-0.6775,13.5,14709825,Yahoo non ha la serie
+giu2022,29,EGHT,8x8 Inc Common Stock,-0.6736,5.78,16697393,controllato
+giu2022,30,CDXS,"Codexis, Inc. Common Stock",-0.6733,10.43,10713722,controllato
+giu2023,1,HMST,"HomeStreet, Inc. - Common Stock",-0.7836,6.03,3587731,Yahoo non ha la serie
+giu2023,2,EVA,Enviva Inc. Common Stock,-0.7812,10.58,16253243,Yahoo non ha la serie
+giu2023,3,CUTR,"Cutera, Inc. - Common Stock",-0.655,14.74,13187917,Yahoo non ha la serie
+giu2023,4,UEIC,Universal Electronics Inc. Common Stock,-0.5681,9.14,1468558,controllato
+giu2023,5,BPT,BP Prudhoe Bay Royalty Trust Common Stock,-0.5434,5.16,1347591,Yahoo non ha la serie
+giu2023,6,EVER,"EverQuote, Inc. Class A Common Stock",-0.541,6.5,3283281,controllato
+giu2023,7,KALA,"KALA BIO, Inc. Common Stock",-0.5396,14.71,1385826,controllato
+giu2023,8,EGBN,"Eagle Bancorp, Inc. Common Stock",-0.5233,21.13,9337863,controllato
+giu2023,9,GDS,GDS Holdings Limited ADS,-0.5206,11.38,16807233,controllato
+giu2023,10,WISH,ContextLogic Inc. - Class A Common Stock,-0.5146,7.13,7081377,Yahoo non ha la serie
+giu2023,11,ENTA,"Enanta Pharmaceuticals, Inc. Common Stock",-0.5139,22.24,5873431,controllato
+giu2023,12,FATE,"Fate Therapeutics, Inc. Common Stock",-0.5074,5.01,12407981,controllato
+giu2023,13,AHCO,AdaptHealth Corp. Common Stock,-0.5072,9.53,13793955,controllato
+giu2023,14,CLFD,"Clearfield, Inc. Common Stock",-0.4982,45.85,12975200,controllato
+giu2023,15,FARO,"FARO Technologies, Inc. - Common Stock",-0.4939,14.96,4291549,Yahoo non ha la serie
+giu2023,16,PDSB,PDS Biotechnology Corporation Common Stock,-0.4868,5.45,2418265,controllato
+giu2023,17,MODV,ModivCare Inc. - Common Stock,-0.4867,47.21,7286684,Yahoo non ha la serie
+giu2023,18,BLNK,Blink Energy Co. Common Stock,-0.4831,5.66,13193362,controllato
+giu2023,19,TSE,Trinseo PLC Ordinary Shares ,-0.4781,12.26,6038184,Yahoo non ha la serie
+giu2023,20,QURE,uniQure N.V. Ordinary Shares,-0.4757,11.45,11165563,controllato
+giu2023,21,ALHC,"Alignment Healthcare, Inc. Common Stock",-0.4746,6.1,6729865,controllato
+giu2023,22,AUDC,AudioCodes Ltd. Common Stock,-0.4723,9.24,1765729,controllato
+giu2023,23,UNFI,United Natural Foods Inc,-0.472,20.24,11659052,controllato
+giu2023,24,HFWA,Heritage Financial Corporation Common Stock,-0.4702,16.1,4824610,controllato
+giu2023,25,HPK,"HighPeak Energy, Inc. Common Stock",-0.4696,12.29,4288470,controllato
+giu2023,26,ADTN,"ADTRAN Holdings, Inc. Common Stock",-0.4695,9.99,8420250,controllato
+giu2023,27,GCO,Genesco Inc.,-0.4672,23.93,6649576,controllato
+giu2023,28,HIBB,"Hibbett, Inc. - Common Stock",-0.4625,36.29,14043479,Yahoo non ha la serie
+giu2023,29,ACDC,ProFrac Holding Corp. Class A Common Stock,-0.4537,11.69,9976563,controllato
+giu2023,30,INDB,Independent Bank Corp. Common Stock,-0.4496,45.41,13297749,controllato

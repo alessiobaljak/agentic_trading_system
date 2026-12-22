@@ -74,7 +74,8 @@
     quote), commento «cls» rimasto, «fuori per 4 settimane» in `ELENCO_PROVE.md`. Cercare: descrizioni dell'uscita in README, docstring e schede.
 36. **Scorpori registrati come raggruppamenti** (109): l'elenco `reverse_split` di Alpaca contiene separazioni di società (AA, TGNA, CNX, DLPH,
     DDR, SRC, WRK...): al giorno D il prezzo grezzo cambia di ×0,5-1,5, non del rapporto (20 eventi su 329). Cercare: salto del grezzo a D diviso
-    il rapporto fuori da 0,5-2 (`repro_prova109.py:controlli_dati`).
+    il rapporto fuori da 0,5-2 (`repro_prova109.py:controlli_dati`). Altri casi nella 136 (22/12): LILA 21/6/2016 (−88% contro −2% vero),
+    BIP 31/3/2020 (−90% contro −9%), BEP 30/7/2020; e due società sullo stesso simbolo (ARNC 2020) (`ricerca/prova_136/risultati/errori_dati.csv`).
 37. **Conto senza margine che attraversa i rialzi improvvisi e va sotto zero** (109): quote fisse all'entrata, nessuna chiusura forzata; un corto
     arriva a 30 volte il conto (SDOT ×22,6), −90,7% e +609% in due giorni; con l'entrata un giorno dopo il conto scende a −28% e «risale». Cercare:
     `Eq +=` senza controllo di `Eq <= 0`; misurare corti/conto e giorni sotto il requisito di mantenimento (corti sotto 5 $: max 2,50 $ a quota,

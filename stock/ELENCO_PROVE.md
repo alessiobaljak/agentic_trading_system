@@ -152,6 +152,7 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 132 | Segnali dalle opzioni di ogni azione | non provata | F (i dati prima del 2021 sono stati caricati dopo) | non aperto |
 | 133 | Gas e petrolio: il fondo che compra 12 scadenze contro quello che ne compra una | no | B, E (la regola sulla pendenza non aggiunge niente; 2018 e 2022 negativi) | non aperto (V2: 9,2% l'anno contro 14,6% nel 2016-2024) |
 | 135 | Più SPY con leva solo nei giorni degli annunci (prezzi, lavoro, banca centrale) | no | D, E (rende come lo SPY con una discesa peggiore; il vantaggio di quei giorni è sceso dopo il 2015) | non aperto |
+| 136 | SPY più i titoli piccoli più crollati nell'anno, comprati a fine dicembre e venduti a gennaio | no | D, E (2022 negativo; il vantaggio poggia su poche finestre, quasi tutto su dicembre 2022) | peggio della borsa (10,9% l'anno contro 11,1%, discesa uguale) |
 | 137 | Tenere l'oro solo di notte | no | A (l'oro di notte guadagna, ma i costi di entrare e uscire ogni giorno se lo mangiano) | non aperto |
 
 

@@ -1,0 +1,858 @@
+finestra,simbolo,data,grezzo,rettificato,usato,tipo
+dic2016,AAC,2016-11-03,0.4909,0.4909,0.4909,movimento grande senza operazione in elenco: tenuto
+dic2016,ADPT,2016-11-02,0.3201,0.3201,0.3201,movimento grande senza operazione in elenco: tenuto
+dic2016,AKAO,2016-12-12,2.4819,2.4819,2.4819,movimento grande senza operazione in elenco: tenuto
+dic2016,ATRO,2016-10-06,0.821,0.9441,0.9441,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2016,BCRX,2016-02-08,0.2899,0.2899,0.2899,movimento grande senza operazione in elenco: tenuto
+dic2016,CEMP,2016-11-02,0.3914,0.3914,0.3914,movimento grande senza operazione in elenco: tenuto
+dic2016,CEMP,2016-12-29,0.4262,0.4262,0.4262,movimento grande senza operazione in elenco: tenuto
+dic2016,CFMS,2016-05-13,0.5064,0.5064,0.5064,movimento grande senza operazione in elenco: tenuto
+dic2016,CMD,2016-07-25,0.9876,2.9622,0.9876,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+dic2016,EBIX,2016-08-02,0.9555,2.8665,0.9555,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+dic2016,EBS,2016-08-01,0.9275,0.4638,0.9275,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+dic2016,EGL,2016-01-21,0.5216,0.5216,0.5216,movimento grande senza operazione in elenco: tenuto
+dic2016,FRED,2016-12-20,1.8124,1.8124,1.8124,movimento grande senza operazione in elenco: tenuto
+dic2016,HK,2016-09-09,0.9944,0.0293,0.9944,rettifica di Alpaca con data sbagliata: spostata al 2016-09-12
+dic2016,HK,2016-05-19,0.3104,0.3105,0.3104,movimento grande senza operazione in elenco: tenuto
+dic2016,HRI,2016-07-01,2.9855,0.199,2.9855,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+dic2016,HRI,2016-07-01,2.9855,2.9855,2.9855,movimento grande senza operazione in elenco: tenuto
+dic2016,HRI,2016-07-01,2.9855,0.9952,0.9952,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2016,IDT,2016-06-02,0.8345,0.2779,0.8345,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+dic2016,IDT,2016-06-02,0.8345,0.9997,0.9997,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2016,ITCI,2016-09-29,0.3641,0.3641,0.3641,movimento grande senza operazione in elenco: tenuto
+dic2016,ITEK,2017-01-03,0.2869,0.2869,0.2869,movimento grande senza operazione in elenco: tenuto
+dic2016,ITGR,2016-03-14,0.9085,0.3025,0.9085,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+dic2016,LILA,2016-06-21,0.9756,0.1217,0.9756,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+dic2016,LILAK,2016-06-21,0.9739,0.1215,0.9739,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+dic2016,MCRB,2016-07-29,0.3058,0.3058,0.3058,movimento grande senza operazione in elenco: tenuto
+dic2016,MDCA,2016-11-04,0.4048,0.4048,0.4048,movimento grande senza operazione in elenco: tenuto
+dic2016,MTW,2016-03-04,0.2385,0.2385,0.2385,movimento grande senza operazione in elenco: tenuto
+dic2016,MTW,2016-03-04,0.2385,1.0531,1.0531,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2016,NERV,2016-05-26,3.3333,3.3333,3.3333,movimento grande senza operazione in elenco: tenuto
+dic2016,PTCT,2016-02-23,0.3836,0.3836,0.3836,movimento grande senza operazione in elenco: tenuto
+dic2016,PTCT,2016-11-11,1.8833,1.8833,1.8833,movimento grande senza operazione in elenco: tenuto
+dic2016,SD,,,,,oltre 60 giorni senza scambi nell'anno: escluso
+dic2016,TRIB,2016-10-04,0.4973,0.4973,0.4973,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-06-10,6.7333,6.7333,6.7333,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-06-13,0.1323,0.1323,0.1323,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-07-11,3.0818,3.0818,3.0818,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-07-12,0.324,0.324,0.324,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-07-27,0.1828,0.1828,0.1828,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-07-28,290.2324,290.2324,290.2324,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-07-29,20.218,20.218,20.218,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-08-01,0.0009,0.0009,0.0009,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-08-09,12.025,12.025,12.025,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-08-10,0.0908,0.0908,0.0908,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-08-18,4.6718,4.6718,4.6718,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-08-19,18.6483,18.6483,18.6483,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-08-22,0.0057,0.0057,0.0057,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-08-25,8.9391,8.9391,8.9391,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-08-26,0.2178,0.2178,0.2178,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-08-29,0.5137,0.5137,0.5137,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-08-31,4.1986,4.1986,4.1986,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-09-01,0.2379,0.2379,0.2379,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-09-28,3.992,3.992,3.992,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-09-29,0.253,0.253,0.253,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-10-13,74.3081,74.3081,74.3081,movimento grande senza operazione in elenco: tenuto
+dic2016,ZVZZT,2016-10-17,0.0117,0.0117,0.0117,movimento grande senza operazione in elenco: tenuto
+dic2016,ZYNE,2016-03-14,2.4917,2.4917,2.4917,movimento grande senza operazione in elenco: tenuto
+dic2017,BCEI,2017-05-01,77.6238,77.6238,77.6238,movimento grande senza operazione in elenco: tenuto
+dic2017,BW,2017-08-10,0.2769,0.2769,0.2769,movimento grande senza operazione in elenco: tenuto
+dic2017,CGI,2017-05-02,0.45,0.45,0.45,movimento grande senza operazione in elenco: tenuto
+dic2017,CYRX,2017-03-28,0.5357,0.5357,0.5357,movimento grande senza operazione in elenco: tenuto
+dic2017,EFII,2017-08-04,0.5466,0.5466,0.5466,movimento grande senza operazione in elenco: tenuto
+dic2017,FRTA,2017-08-10,0.4244,0.4244,0.4244,movimento grande senza operazione in elenco: tenuto
+dic2017,GLYC,2017-05-18,1.987,1.987,1.987,movimento grande senza operazione in elenco: tenuto
+dic2017,INAP,2017-11-21,4.2096,4.2096,4.2096,movimento grande senza operazione in elenco: tenuto
+dic2017,LILA,2018-01-03,1.0125,0.7845,0.7845,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2017,LILA,2018-01-04,0.9785,1.2628,1.2628,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2017,MDGL,2017-12-06,1.8829,1.8829,1.8829,movimento grande senza operazione in elenco: tenuto
+dic2017,MLNT,2017-11-06,5.4409,1.0883,1.0883,frazionamento non in elenco: usata la rettifica di Alpaca
+dic2017,MRTX,2017-09-15,2.3579,2.3579,2.3579,movimento grande senza operazione in elenco: tenuto
+dic2017,MYOK,2017-08-07,1.8338,1.8338,1.8338,movimento grande senza operazione in elenco: tenuto
+dic2017,NC,2017-10-02,0.3805,0.3805,0.3805,movimento grande senza operazione in elenco: tenuto
+dic2017,NC,2017-10-02,0.3805,1.6656,1.6656,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2017,OTIC,2017-08-30,0.1719,0.1719,0.1719,movimento grande senza operazione in elenco: tenuto
+dic2017,OTIC,2017-11-09,1.8304,1.8304,1.8304,movimento grande senza operazione in elenco: tenuto
+dic2017,SE,,,,,oltre 60 giorni senza scambi nell'anno: escluso
+dic2017,SELB,2017-11-07,0.4598,0.4598,0.4598,movimento grande senza operazione in elenco: tenuto
+dic2017,SGY,2017-03-01,3.7424,3.7424,3.7424,movimento grande senza operazione in elenco: tenuto
+dic2017,SLGN,2017-05-30,0.5012,0.5012,0.5012,movimento grande senza operazione in elenco: tenuto
+dic2017,SLGN,2017-05-30,0.5012,1.0024,1.0024,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2017,SNCR,2017-04-27,0.5398,0.5398,0.5398,movimento grande senza operazione in elenco: tenuto
+dic2017,STRP,2017-04-10,2.5121,2.5121,2.5121,movimento grande senza operazione in elenco: tenuto
+dic2017,SVRA,2017-04-28,66.8702,0.9553,0.9553,frazionamento non in elenco: usata la rettifica di Alpaca
+dic2017,TGTX,2017-03-06,1.9065,1.9065,1.9065,movimento grande senza operazione in elenco: tenuto
+dic2017,WATT,2017-12-27,2.681,2.681,2.681,movimento grande senza operazione in elenco: tenuto
+dic2017,ZVZZT,2017-06-26,155.1896,155.1896,155.1896,movimento grande senza operazione in elenco: tenuto
+dic2017,ZVZZT,2017-06-27,0.0065,0.0065,0.0065,movimento grande senza operazione in elenco: tenuto
+dic2017,ZVZZT,2017-06-28,1.99,1.99,1.99,movimento grande senza operazione in elenco: tenuto
+dic2017,ZVZZT,2017-06-29,148.727,148.727,148.727,movimento grande senza operazione in elenco: tenuto
+dic2017,ZVZZT,2017-06-30,0.0303,0.0303,0.0303,movimento grande senza operazione in elenco: tenuto
+dic2017,ZVZZT,2017-07-03,0.2333,0.2333,0.2333,movimento grande senza operazione in elenco: tenuto
+dic2017,ZVZZT,2017-07-05,0.4771,0.4771,0.4771,movimento grande senza operazione in elenco: tenuto
+dic2017,ZVZZT,2017-09-12,0.0998,0.0998,0.0998,movimento grande senza operazione in elenco: tenuto
+dic2017,ZVZZT,2017-09-13,10.02,10.02,10.02,movimento grande senza operazione in elenco: tenuto
+dic2017,ZVZZT,2017-10-13,1.8962,1.8962,1.8962,movimento grande senza operazione in elenco: tenuto
+dic2017,ZVZZT,2017-10-16,0.5268,0.5268,0.5268,movimento grande senza operazione in elenco: tenuto
+dic2017,ZVZZT,2017-10-24,2.0998,2.0998,2.0998,movimento grande senza operazione in elenco: tenuto
+dic2017,ZVZZT,2017-10-25,0.4762,0.4762,0.4762,movimento grande senza operazione in elenco: tenuto
+dic2017,ZYNE,2017-08-07,0.4429,0.4429,0.4429,movimento grande senza operazione in elenco: tenuto
+dic2018,ATRO,2018-10-11,0.8522,1.0073,1.0073,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2018,BV,,,,,oltre 60 giorni senza scambi nell'anno: escluso
+dic2018,CBIO,2018-06-18,0.3608,0.3608,0.3608,movimento grande senza operazione in elenco: tenuto
+dic2018,COOP,2018-10-11,12.1679,1.014,1.014,frazionamento non in elenco: usata la rettifica di Alpaca
+dic2018,DBVT,2018-12-20,0.4071,0.4071,0.4071,movimento grande senza operazione in elenco: tenuto
+dic2018,DERM,2018-03-05,0.3414,0.3414,0.3414,movimento grande senza operazione in elenco: tenuto
+dic2018,EIGR,2018-01-16,0.5062,0.5062,0.5062,movimento grande senza operazione in elenco: tenuto
+dic2018,ESIO,2018-10-30,1.9109,1.9109,1.9109,movimento grande senza operazione in elenco: tenuto
+dic2018,GLMD,2018-06-12,2.5129,2.5129,2.5129,movimento grande senza operazione in elenco: tenuto
+dic2018,LILA,2018-01-03,1.0125,0.7845,0.7845,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2018,LILA,2018-01-04,0.9785,1.2628,1.2628,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2018,LJPC,2019-01-07,0.4981,0.4981,0.4981,movimento grande senza operazione in elenco: tenuto
+dic2018,LXFT,2019-01-07,1.8196,1.8196,1.8196,movimento grande senza operazione in elenco: tenuto
+dic2018,MFGP,2018-03-19,0.5345,0.5347,0.5345,movimento grande senza operazione in elenco: tenuto
+dic2018,PI,2018-02-02,0.5319,0.5319,0.5319,movimento grande senza operazione in elenco: tenuto
+dic2018,PRQR,2018-09-05,2.2075,2.2075,2.2075,movimento grande senza operazione in elenco: tenuto
+dic2018,PRTA,2018-04-23,0.3122,0.3122,0.3122,movimento grande senza operazione in elenco: tenuto
+dic2018,RCKT,2018-01-05,4.1118,1.028,1.028,frazionamento non in elenco: usata la rettifica di Alpaca
+dic2018,REPH,2018-05-24,0.4533,0.4533,0.4533,movimento grande senza operazione in elenco: tenuto
+dic2018,RYB,2018-11-15,0.4703,0.4703,0.4703,movimento grande senza operazione in elenco: tenuto
+dic2018,SDRL,2018-07-02,0.4744,0.4744,0.4744,movimento grande senza operazione in elenco: tenuto
+dic2018,SDRL,2018-07-03,181.3725,181.3725,181.3725,movimento grande senza operazione in elenco: tenuto
+dic2018,SIR,2018-12-28,0.4319,0.217,0.4319,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+dic2018,SIR,2018-12-28,0.4319,0.4319,0.4319,movimento grande senza operazione in elenco: tenuto
+dic2018,SITC,2018-07-02,0.7888,0.0789,0.7888,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+dic2018,SITC,2018-05-21,2.0467,1.0234,1.0234,frazionamento non in elenco: usata la rettifica di Alpaca
+dic2018,SNCR,,,,,oltre 60 giorni senza scambi nell'anno: escluso
+dic2019,ADVM,2019-09-12,0.4967,0.4967,0.4967,movimento grande senza operazione in elenco: tenuto
+dic2019,AGS,2019-08-08,0.4803,0.4803,0.4803,movimento grande senza operazione in elenco: tenuto
+dic2019,ANAB,2019-11-08,0.2815,0.2815,0.2815,movimento grande senza operazione in elenco: tenuto
+dic2019,BBAR,2019-08-12,0.4531,0.4531,0.4531,movimento grande senza operazione in elenco: tenuto
+dic2019,BMA,2019-08-12,0.4587,0.4587,0.4587,movimento grande senza operazione in elenco: tenuto
+dic2019,BOLD,2019-12-03,2.0598,2.0598,2.0598,movimento grande senza operazione in elenco: tenuto
+dic2019,CCXI,2019-11-26,3.8127,3.8127,3.8127,movimento grande senza operazione in elenco: tenuto
+dic2019,CGIX,2019-11-20,2.3125,2.3125,2.3125,movimento grande senza operazione in elenco: tenuto
+dic2019,CNST,2019-11-06,1.9025,1.9025,1.9025,movimento grande senza operazione in elenco: tenuto
+dic2019,CTRA,2019-11-14,0.5143,0.5143,0.5143,movimento grande senza operazione in elenco: tenuto
+dic2019,CYOU,2019-06-03,0.488,0.488,0.488,movimento grande senza operazione in elenco: tenuto
+dic2019,DCOM,2019-10-25,0.8591,1.0743,1.0743,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2019,DERM,2019-03-18,1.8436,1.8436,1.8436,movimento grande senza operazione in elenco: tenuto
+dic2019,FRAN,2019-09-10,2.0155,2.0155,2.0155,movimento grande senza operazione in elenco: tenuto
+dic2019,FTSV,2019-12-09,2.1073,2.1073,2.1073,movimento grande senza operazione in elenco: tenuto
+dic2019,GGAL,2019-08-12,0.4388,0.4388,0.4388,movimento grande senza operazione in elenco: tenuto
+dic2019,GLYC,2019-08-05,0.3067,0.3067,0.3067,movimento grande senza operazione in elenco: tenuto
+dic2019,GTT,2019-08-08,0.5366,0.5366,0.5366,movimento grande senza operazione in elenco: tenuto
+dic2019,HOME,2019-06-06,0.4283,0.4283,0.4283,movimento grande senza operazione in elenco: tenuto
+dic2019,HONE,2019-08-15,0.5274,0.5274,0.5274,movimento grande senza operazione in elenco: tenuto
+dic2019,IMGN,2019-03-01,0.5318,0.5318,0.5318,movimento grande senza operazione in elenco: tenuto
+dic2019,ISEE,2019-10-28,1.828,1.828,1.828,movimento grande senza operazione in elenco: tenuto
+dic2019,ITCI,2019-12-23,2.9349,2.9349,2.9349,movimento grande senza operazione in elenco: tenuto
+dic2019,LOMA,2019-08-12,0.4332,0.4332,0.4332,movimento grande senza operazione in elenco: tenuto
+dic2019,MGNX,2019-02-06,2.3042,2.3042,2.3042,movimento grande senza operazione in elenco: tenuto
+dic2019,MR,2019-03-01,13.6923,0.9128,0.9128,frazionamento non in elenco: usata la rettifica di Alpaca
+dic2019,MYOV,2019-11-19,2.132,2.132,2.132,movimento grande senza operazione in elenco: tenuto
+dic2019,PAM,2019-08-12,0.4556,0.4556,0.4556,movimento grande senza operazione in elenco: tenuto
+dic2019,PRVB,2019-06-10,3.1701,3.1701,3.1701,movimento grande senza operazione in elenco: tenuto
+dic2019,PTGX,2019-12-03,0.5299,0.5299,0.5299,movimento grande senza operazione in elenco: tenuto
+dic2019,RKDA,2019-08-09,2.2438,2.2438,2.2438,movimento grande senza operazione in elenco: tenuto
+dic2019,SCU,2019-01-04,10.219,1.0219,1.0219,frazionamento non in elenco: usata la rettifica di Alpaca
+dic2019,SES,2019-07-22,8.3909,8.3909,8.3909,movimento grande senza operazione in elenco: tenuto
+dic2019,SES,2019-10-11,2.9167,2.9167,2.9167,movimento grande senza operazione in elenco: tenuto
+dic2019,SES,2019-10-14,3.7143,3.7143,3.7143,movimento grande senza operazione in elenco: tenuto
+dic2019,SES,2019-10-15,0.4897,0.4897,0.4897,movimento grande senza operazione in elenco: tenuto
+dic2019,SES,2020-01-02,2.0,2.0,2.0,movimento grande senza operazione in elenco: tenuto
+dic2019,SPPI,2019-12-26,0.4,0.4,0.4,movimento grande senza operazione in elenco: tenuto
+dic2019,SSI,2020-01-13,0.4303,0.4303,0.4303,movimento grande senza operazione in elenco: tenuto
+dic2019,SSI,2020-01-29,0.3799,0.3799,0.3799,movimento grande senza operazione in elenco: tenuto
+dic2019,TGS,2019-08-12,0.545,0.545,0.545,movimento grande senza operazione in elenco: tenuto
+dic2019,WVE,2019-12-16,0.4465,0.4465,0.4465,movimento grande senza operazione in elenco: tenuto
+dic2019,WVE,2019-12-30,0.5054,0.5054,0.5054,movimento grande senza operazione in elenco: tenuto
+dic2019,ZVZZT,2019-11-12,0.5412,0.5412,0.5412,movimento grande senza operazione in elenco: tenuto
+dic2019,ZVZZT,2019-11-13,4.1933,4.1933,4.1933,movimento grande senza operazione in elenco: tenuto
+dic2019,ZVZZT,2019-11-14,26.5501,26.5501,26.5501,movimento grande senza operazione in elenco: tenuto
+dic2019,ZVZZT,2019-11-18,0.0065,0.0065,0.0065,movimento grande senza operazione in elenco: tenuto
+dic2020,ACRS,2021-01-19,3.2024,3.2024,3.2024,movimento grande senza operazione in elenco: tenuto
+dic2020,ADAP,2020-01-13,3.0,3.0,3.0,movimento grande senza operazione in elenco: tenuto
+dic2020,ADAP,2020-05-29,2.2778,2.2778,2.2778,movimento grande senza operazione in elenco: tenuto
+dic2020,ALT,2020-02-28,2.1023,2.1023,2.1023,movimento grande senza operazione in elenco: tenuto
+dic2020,ALTM,2020-11-05,3.0449,3.0449,3.0449,movimento grande senza operazione in elenco: tenuto
+dic2020,APDN,2020-03-18,2.2236,2.2236,2.2236,movimento grande senza operazione in elenco: tenuto
+dic2020,APDN,2021-01-08,2.0493,2.0493,2.0493,movimento grande senza operazione in elenco: tenuto
+dic2020,APRE,2020-12-28,0.2192,0.2192,0.2192,movimento grande senza operazione in elenco: tenuto
+dic2020,APRN,2020-03-18,2.5115,2.5115,2.5115,movimento grande senza operazione in elenco: tenuto
+dic2020,ARNC,,,,,titolo nuovo nell'anno sullo stesso simbolo (quando emesso): escluso
+dic2020,ARVN,2020-12-14,1.9506,1.9506,1.9506,movimento grande senza operazione in elenco: tenuto
+dic2020,ASMB,2020-11-06,0.3054,0.3054,0.3054,movimento grande senza operazione in elenco: tenuto
+dic2020,AYRO,2020-05-29,3.9203,3.9205,3.9203,movimento grande senza operazione in elenco: tenuto
+dic2020,AYTU,2020-03-10,5.8908,5.8908,5.8908,movimento grande senza operazione in elenco: tenuto
+dic2020,BCLI,2020-11-17,0.3367,0.3367,0.3367,movimento grande senza operazione in elenco: tenuto
+dic2020,BEP,2020-07-30,0.7396,0.1849,0.7396,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+dic2020,BIP,2020-03-31,0.9056,0.1006,0.9056,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+dic2020,CARV,2020-06-17,3.4813,3.4813,3.4813,movimento grande senza operazione in elenco: tenuto
+dic2020,CBAT,2020-09-25,1.8148,1.8148,1.8148,movimento grande senza operazione in elenco: tenuto
+dic2020,CBAT,2020-11-16,1.8374,1.8374,1.8374,movimento grande senza operazione in elenco: tenuto
+dic2020,CBAY,2020-05-12,2.2717,2.2717,2.2717,movimento grande senza operazione in elenco: tenuto
+dic2020,CEMI,2020-06-17,0.3917,0.3917,0.3917,movimento grande senza operazione in elenco: tenuto
+dic2020,CEQP,2020-03-09,0.5358,0.5358,0.5358,movimento grande senza operazione in elenco: tenuto
+dic2020,CHEF,2020-03-18,0.4694,0.4694,0.4694,movimento grande senza operazione in elenco: tenuto
+dic2020,CHX,,,,,titolo nuovo nell'anno sullo stesso simbolo (quando emesso): escluso
+dic2020,CLDX,2020-06-11,1.824,1.824,1.824,movimento grande senza operazione in elenco: tenuto
+dic2020,CNDT,2020-08-07,1.8274,1.8274,1.8274,movimento grande senza operazione in elenco: tenuto
+dic2020,CODX,2020-01-27,1.8245,1.8245,1.8245,movimento grande senza operazione in elenco: tenuto
+dic2020,CODX,2020-02-26,2.0626,2.0626,2.0626,movimento grande senza operazione in elenco: tenuto
+dic2020,CODX,2020-03-11,1.9144,1.9144,1.9144,movimento grande senza operazione in elenco: tenuto
+dic2020,COGT,2020-07-06,4.946,4.9466,4.946,movimento grande senza operazione in elenco: tenuto
+dic2020,CORR,2020-03-18,0.4602,0.4602,0.4602,movimento grande senza operazione in elenco: tenuto
+dic2020,CRC,,,,,oltre 60 giorni senza scambi nell'anno: escluso
+dic2020,CURO,2020-12-18,1.8874,1.8874,1.8874,movimento grande senza operazione in elenco: tenuto
+dic2020,CVM,2021-01-27,1.8316,1.8316,1.8316,movimento grande senza operazione in elenco: tenuto
+dic2020,CXW,2020-03-18,0.8841,0.7733,0.7733,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2020,CXW,2020-03-19,0.9541,1.0908,1.0908,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2020,DBI,2020-03-19,1.8517,1.8517,1.8517,movimento grande senza operazione in elenco: tenuto
+dic2020,DCP,2020-03-09,0.5221,0.5221,0.5221,movimento grande senza operazione in elenco: tenuto
+dic2020,DSS,2020-03-12,1.8031,1.803,1.8031,movimento grande senza operazione in elenco: tenuto
+dic2020,ECC,2020-03-18,0.5253,0.5253,0.5253,movimento grande senza operazione in elenco: tenuto
+dic2020,ENBL,2020-03-09,0.372,0.372,0.372,movimento grande senza operazione in elenco: tenuto
+dic2020,ENBL,2020-03-10,2.543,2.543,2.543,movimento grande senza operazione in elenco: tenuto
+dic2020,ESTA,2020-03-18,0.5185,0.5185,0.5185,movimento grande senza operazione in elenco: tenuto
+dic2020,EVRI,2020-03-16,0.3946,0.3946,0.3946,movimento grande senza operazione in elenco: tenuto
+dic2020,FBRX,2020-02-20,1.8545,1.8545,1.8545,movimento grande senza operazione in elenco: tenuto
+dic2020,FBRX,2020-02-21,2.1111,2.1111,2.1111,movimento grande senza operazione in elenco: tenuto
+dic2020,FOSL,2021-01-27,1.8704,1.8704,1.8704,movimento grande senza operazione in elenco: tenuto
+dic2020,FPRX,2020-11-11,3.3708,3.3708,3.3708,movimento grande senza operazione in elenco: tenuto
+dic2020,FRO,2020-03-13,1.1486,1.0424,1.0424,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2020,FRSX,2020-12-22,1.8352,1.8352,1.8352,movimento grande senza operazione in elenco: tenuto
+dic2020,FULC,2020-08-11,0.5199,0.5199,0.5199,movimento grande senza operazione in elenco: tenuto
+dic2020,GES,2020-03-19,2.2449,2.2449,2.2449,movimento grande senza operazione in elenco: tenuto
+dic2020,GNPX,2020-01-21,3.1944,3.1944,3.1944,movimento grande senza operazione in elenco: tenuto
+dic2020,GNPX,2020-03-17,2.1076,2.1076,2.1076,movimento grande senza operazione in elenco: tenuto
+dic2020,GPMT,2020-03-26,3.0267,3.0267,3.0267,movimento grande senza operazione in elenco: tenuto
+dic2020,GTEC,2020-03-31,2.1711,2.1711,2.1711,movimento grande senza operazione in elenco: tenuto
+dic2020,GTEC,2020-11-10,2.2051,2.2051,2.2051,movimento grande senza operazione in elenco: tenuto
+dic2020,HPR,2020-06-08,1.8794,1.8794,1.8794,movimento grande senza operazione in elenco: tenuto
+dic2020,HPR,2020-11-16,1.8564,1.8564,1.8564,movimento grande senza operazione in elenco: tenuto
+dic2020,HTBX,2020-03-02,2.4242,2.4242,2.4242,movimento grande senza operazione in elenco: tenuto
+dic2020,JAKK,2020-06-12,1.8081,1.8081,1.8081,movimento grande senza operazione in elenco: tenuto
+dic2020,LADR,2020-03-26,1.9245,1.9245,1.9245,movimento grande senza operazione in elenco: tenuto
+dic2020,LPI,2020-03-10,2.1085,2.108,2.1085,movimento grande senza operazione in elenco: tenuto
+dic2020,MESO,2020-04-24,2.3953,2.3953,2.3953,movimento grande senza operazione in elenco: tenuto
+dic2020,MGEN,2020-10-28,2.4235,2.4234,2.4235,movimento grande senza operazione in elenco: tenuto
+dic2020,MGNX,2020-05-06,3.3092,3.3092,3.3092,movimento grande senza operazione in elenco: tenuto
+dic2020,MNOV,2020-07-27,1.9504,1.9504,1.9504,movimento grande senza operazione in elenco: tenuto
+dic2020,MRC,2020-03-09,0.4862,0.4862,0.4862,movimento grande senza operazione in elenco: tenuto
+dic2020,MVIS,2020-02-26,0.4695,0.4695,0.4695,movimento grande senza operazione in elenco: tenuto
+dic2020,MVIS,2020-05-04,2.4758,2.476,2.4758,movimento grande senza operazione in elenco: tenuto
+dic2020,NBLX,2020-03-09,0.3769,0.3769,0.3769,movimento grande senza operazione in elenco: tenuto
+dic2020,NBR,2020-03-09,0.5342,0.5343,0.5342,movimento grande senza operazione in elenco: tenuto
+dic2020,NG,2020-03-17,1.825,1.825,1.825,movimento grande senza operazione in elenco: tenuto
+dic2020,NGVC,2020-03-16,0.8904,1.017,1.017,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2020,NGVC,2020-03-17,1.357,1.1882,1.1882,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2020,NK,2020-01-13,1.9101,1.9101,1.9101,movimento grande senza operazione in elenco: tenuto
+dic2020,NMRK,2020-03-18,0.5459,0.5459,0.5459,movimento grande senza operazione in elenco: tenuto
+dic2020,NS,2020-03-09,0.5297,0.5297,0.5297,movimento grande senza operazione in elenco: tenuto
+dic2020,NTCO,,,,,titolo nuovo nell'anno sullo stesso simbolo (quando emesso): escluso
+dic2020,NXTC,2020-07-13,0.4558,0.4558,0.4558,movimento grande senza operazione in elenco: tenuto
+dic2020,ODT,2020-08-24,0.5465,0.5465,0.5465,movimento grande senza operazione in elenco: tenuto
+dic2020,OII,2020-03-09,0.5214,0.5214,0.5214,movimento grande senza operazione in elenco: tenuto
+dic2020,OII,2020-03-10,1.0728,0.9501,0.9501,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2020,OIS,2020-03-09,0.5261,0.5261,0.5261,movimento grande senza operazione in elenco: tenuto
+dic2020,ORC,2020-03-18,0.5027,0.5027,0.5027,movimento grande senza operazione in elenco: tenuto
+dic2020,OXLC,2020-03-18,0.5149,0.515,0.5149,movimento grande senza operazione in elenco: tenuto
+dic2020,PBFX,2020-03-18,0.5159,0.5159,0.5159,movimento grande senza operazione in elenco: tenuto
+dic2020,PBI,2021-01-26,1.8101,1.8101,1.8101,movimento grande senza operazione in elenco: tenuto
+dic2020,PDCE,2020-03-09,0.5177,0.5177,0.5177,movimento grande senza operazione in elenco: tenuto
+dic2020,PECK,2020-09-24,2.3167,2.3167,2.3167,movimento grande senza operazione in elenco: tenuto
+dic2020,PGEN,2020-06-02,1.8333,1.8333,1.8333,movimento grande senza operazione in elenco: tenuto
+dic2020,PMT,2020-03-25,1.8059,1.8059,1.8059,movimento grande senza operazione in elenco: tenuto
+dic2020,POLA,2020-06-30,3.6204,3.6204,3.6204,movimento grande senza operazione in elenco: tenuto
+dic2020,POLA,2020-09-24,1.9219,1.9219,1.9219,movimento grande senza operazione in elenco: tenuto
+dic2020,PRTY,2020-03-12,0.5216,0.5216,0.5216,movimento grande senza operazione in elenco: tenuto
+dic2020,PRTY,2020-03-19,2.0,2.0,2.0,movimento grande senza operazione in elenco: tenuto
+dic2020,PRVL,2020-12-15,1.82,1.82,1.82,movimento grande senza operazione in elenco: tenuto
+dic2020,PTGX,2020-05-08,1.837,1.837,1.837,movimento grande senza operazione in elenco: tenuto
+dic2020,PVAC,2020-03-09,0.5106,0.5106,0.5106,movimento grande senza operazione in elenco: tenuto
+dic2020,PVAC,2020-03-18,0.5136,0.5136,0.5136,movimento grande senza operazione in elenco: tenuto
+dic2020,PVAC,2020-03-19,2.4602,2.4602,2.4602,movimento grande senza operazione in elenco: tenuto
+dic2020,RAPT,2020-11-16,0.5386,0.5386,0.5386,movimento grande senza operazione in elenco: tenuto
+dic2020,RCKT,2020-12-09,1.8339,1.8339,1.8339,movimento grande senza operazione in elenco: tenuto
+dic2020,RCUS,2020-04-16,1.8935,1.8935,1.8935,movimento grande senza operazione in elenco: tenuto
+dic2020,RMBL,2020-07-17,2.3937,2.3937,2.3937,movimento grande senza operazione in elenco: tenuto
+dic2020,SAVA,2020-05-15,0.2614,0.2614,0.2614,movimento grande senza operazione in elenco: tenuto
+dic2020,SAVA,2020-09-14,2.3343,2.3343,2.3343,movimento grande senza operazione in elenco: tenuto
+dic2020,SLCA,2020-03-09,0.4726,0.4726,0.4726,movimento grande senza operazione in elenco: tenuto
+dic2020,SM,2020-03-09,0.3874,0.3874,0.3874,movimento grande senza operazione in elenco: tenuto
+dic2020,SPI,2020-09-23,13.3652,13.3652,13.3652,movimento grande senza operazione in elenco: tenuto
+dic2020,SRRK,2020-10-27,2.188,2.188,2.188,movimento grande senza operazione in elenco: tenuto
+dic2020,SSL,2020-03-09,0.5396,0.5396,0.5396,movimento grande senza operazione in elenco: tenuto
+dic2020,STNG,2020-03-09,1.0244,0.9213,0.9213,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2020,STNG,2020-03-10,1.153,1.2819,1.2819,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2020,STSA,2020-09-10,0.2408,0.2408,0.2408,movimento grande senza operazione in elenco: tenuto
+dic2020,TCDA,2020-10-29,0.5284,0.5284,0.5284,movimento grande senza operazione in elenco: tenuto
+dic2020,TPC,2020-03-17,0.546,0.546,0.546,movimento grande senza operazione in elenco: tenuto
+dic2020,TPVG,2020-03-18,0.5451,0.5451,0.5451,movimento grande senza operazione in elenco: tenuto
+dic2020,TPVG,2020-03-19,2.7448,2.7448,2.7448,movimento grande senza operazione in elenco: tenuto
+dic2020,TVTY,2020-02-20,0.5451,0.5451,0.5451,movimento grande senza operazione in elenco: tenuto
+dic2020,UAVS,2020-04-15,3.1195,3.1195,3.1195,movimento grande senza operazione in elenco: tenuto
+dic2020,UAVS,2020-04-29,2.6018,2.6018,2.6018,movimento grande senza operazione in elenco: tenuto
+dic2020,UBX,2020-08-17,0.3339,0.3339,0.3339,movimento grande senza operazione in elenco: tenuto
+dic2020,UIS,2020-03-12,0.9239,0.8173,0.8173,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2020,UIS,2020-03-13,0.966,1.092,1.092,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2020,VIV,,,,,titolo nuovo nell'anno sullo stesso simbolo (quando emesso): escluso
+dic2020,VVNT,2020-03-16,0.5198,0.5198,0.5198,movimento grande senza operazione in elenco: tenuto
+dic2020,WES,2020-03-09,0.4521,0.4521,0.4521,movimento grande senza operazione in elenco: tenuto
+dic2020,WLL,2020-04-22,2.1882,2.1882,2.1882,movimento grande senza operazione in elenco: tenuto
+dic2020,WLL,2020-04-23,2.0072,2.0072,2.0072,movimento grande senza operazione in elenco: tenuto
+dic2020,WLL,2020-06-08,2.5217,2.5217,2.5217,movimento grande senza operazione in elenco: tenuto
+dic2020,WLL,2020-09-02,34.4219,34.4219,34.4219,movimento grande senza operazione in elenco: tenuto
+dic2020,XERS,2020-06-25,0.5122,0.5122,0.5122,movimento grande senza operazione in elenco: tenuto
+dic2021,ACRS,2021-01-19,3.2024,3.2024,3.2024,movimento grande senza operazione in elenco: tenuto
+dic2021,ACY,2021-03-30,0.5355,0.5355,0.5355,movimento grande senza operazione in elenco: tenuto
+dic2021,ACY,2021-04-01,2.7324,2.7324,2.7324,movimento grande senza operazione in elenco: tenuto
+dic2021,ALGS,2022-01-06,0.4326,0.4326,0.4326,movimento grande senza operazione in elenco: tenuto
+dic2021,AMTX,2021-01-25,2.0,2.0,2.0,movimento grande senza operazione in elenco: tenuto
+dic2021,ANVS,2021-05-21,2.2727,2.2727,2.2727,movimento grande senza operazione in elenco: tenuto
+dic2021,ANVS,2021-07-29,0.3975,0.3975,0.3975,movimento grande senza operazione in elenco: tenuto
+dic2021,APVO,2021-11-23,2.6281,2.6281,2.6281,movimento grande senza operazione in elenco: tenuto
+dic2021,AVEO,2021-03-10,1.8911,1.8911,1.8911,movimento grande senza operazione in elenco: tenuto
+dic2021,CARA,2021-04-29,0.5456,0.5456,0.5456,movimento grande senza operazione in elenco: tenuto
+dic2021,CARV,2021-07-08,2.069,2.069,2.069,movimento grande senza operazione in elenco: tenuto
+dic2021,CERE,2021-06-29,2.362,2.362,2.362,movimento grande senza operazione in elenco: tenuto
+dic2021,CSPR,2021-11-15,1.8845,1.8845,1.8845,movimento grande senza operazione in elenco: tenuto
+dic2021,CVI,2021-05-05,1.0621,0.8405,0.8405,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2021,CVI,2021-05-06,0.948,1.1978,1.1978,differenza con Yahoo oltre il 10%: usato Yahoo
+dic2021,CVM,2021-01-27,1.8316,1.8316,1.8316,movimento grande senza operazione in elenco: tenuto
+dic2021,CVM,2021-06-28,0.5459,0.5459,0.5459,movimento grande senza operazione in elenco: tenuto
+dic2021,DCPH,2021-11-05,0.245,0.245,0.245,movimento grande senza operazione in elenco: tenuto
+dic2021,DLPN,2021-03-23,3.3633,3.3633,3.3633,movimento grande senza operazione in elenco: tenuto
+dic2021,DOGZ,2022-01-06,0.381,0.381,0.381,movimento grande senza operazione in elenco: tenuto
+dic2021,EAR,2021-09-23,0.3166,0.3166,0.3166,movimento grande senza operazione in elenco: tenuto
+dic2021,EDSA,2021-09-20,2.0272,2.0272,2.0272,movimento grande senza operazione in elenco: tenuto
+dic2021,EH,2021-02-16,0.3731,0.3731,0.3731,movimento grande senza operazione in elenco: tenuto
+dic2021,FOSL,2021-01-27,1.8704,1.8704,1.8704,movimento grande senza operazione in elenco: tenuto
+dic2021,FREQ,2021-03-23,0.2202,0.2202,0.2202,movimento grande senza operazione in elenco: tenuto
+dic2021,FULC,2021-08-10,2.2533,2.2533,2.2533,movimento grande senza operazione in elenco: tenuto
+dic2021,GATO,2022-01-26,0.3111,0.3111,0.3111,movimento grande senza operazione in elenco: tenuto
+dic2021,GBIO,2021-12-14,0.4309,0.4309,0.4309,movimento grande senza operazione in elenco: tenuto
+dic2021,GRTS,2021-01-19,3.4851,3.4851,3.4851,movimento grande senza operazione in elenco: tenuto
+dic2021,GWH,2021-10-12,2.2841,2.2841,2.2841,movimento grande senza operazione in elenco: tenuto
+dic2021,HLBZ,2021-09-08,1.8402,1.8402,1.8402,movimento grande senza operazione in elenco: tenuto
+dic2021,HLBZ,2021-09-17,1.9656,1.9656,1.9656,movimento grande senza operazione in elenco: tenuto
+dic2021,HLBZ,2021-09-21,1.9659,1.9659,1.9659,movimento grande senza operazione in elenco: tenuto
+dic2021,JSPR,2021-10-13,2.0513,2.0513,2.0513,movimento grande senza operazione in elenco: tenuto
+dic2021,KALV,2021-02-09,2.1461,2.1461,2.1461,movimento grande senza operazione in elenco: tenuto
+dic2021,KOSS,2021-01-27,5.8,5.8,5.8,movimento grande senza operazione in elenco: tenuto
+dic2021,KOSS,2021-02-01,0.5469,0.5469,0.5469,movimento grande senza operazione in elenco: tenuto
+dic2021,KRYS,2021-11-29,2.2165,2.2165,2.2165,movimento grande senza operazione in elenco: tenuto
+dic2021,LMFA,2021-01-08,2.7702,2.7702,2.7702,movimento grande senza operazione in elenco: tenuto
+dic2021,MCRB,2021-07-22,0.3817,0.3817,0.3817,movimento grande senza operazione in elenco: tenuto
+dic2021,MDXG,2021-09-13,0.4044,0.4044,0.4044,movimento grande senza operazione in elenco: tenuto
+dic2021,MORF,2021-03-01,2.3465,2.3465,2.3465,movimento grande senza operazione in elenco: tenuto
+dic2021,NAUT,2021-02-08,2.0009,2.0009,2.0009,movimento grande senza operazione in elenco: tenuto
+dic2021,NEGG,2021-07-07,2.4842,2.4842,2.4842,movimento grande senza operazione in elenco: tenuto
+dic2021,NRXP,2021-05-20,1.8801,1.8801,1.8801,movimento grande senza operazione in elenco: tenuto
+dic2021,NURO,2021-07-20,3.0798,3.0798,3.0798,movimento grande senza operazione in elenco: tenuto
+dic2021,NURO,2021-07-21,2.0717,2.0717,2.0717,movimento grande senza operazione in elenco: tenuto
+dic2021,OLMA,2021-11-30,0.3998,0.3998,0.3998,movimento grande senza operazione in elenco: tenuto
+dic2021,OTRK,2021-03-01,0.5365,0.5365,0.5365,movimento grande senza operazione in elenco: tenuto
+dic2021,PBI,2021-01-26,1.8101,1.8101,1.8101,movimento grande senza operazione in elenco: tenuto
+dic2021,PETZ,2022-01-10,0.1814,0.1814,0.1814,movimento grande senza operazione in elenco: tenuto
+dic2021,PPSI,2021-11-08,3.2,3.2,3.2,movimento grande senza operazione in elenco: tenuto
+dic2021,PUK,2021-09-20,0.883,0.883,0.9147,scorporo di JXN: aggiunto 0.032 del prezzo di prima
+dic2021,QSI,2021-02-18,2.159,2.159,2.159,movimento grande senza operazione in elenco: tenuto
+dic2021,RAPT,2021-06-14,2.1551,2.1551,2.1551,movimento grande senza operazione in elenco: tenuto
+dic2021,RENN,2021-12-09,0.4664,0.4664,0.4664,movimento grande senza operazione in elenco: tenuto
+dic2021,RFL,2021-10-28,0.2681,0.2681,0.2681,movimento grande senza operazione in elenco: tenuto
+dic2021,RUBY,2021-03-15,1.8436,1.8436,1.8436,movimento grande senza operazione in elenco: tenuto
+dic2021,SLQT,2021-08-26,0.5498,0.5498,0.5498,movimento grande senza operazione in elenco: tenuto
+dic2021,STFC,2021-07-12,2.9096,2.9096,2.9096,movimento grande senza operazione in elenco: tenuto
+dic2021,SWI,2021-07-30,0.9834,0.4917,0.9834,rettifica di Alpaca con data sbagliata: spostata al 2021-08-02
+dic2021,TRHC,2021-11-05,0.4772,0.4772,0.4772,movimento grande senza operazione in elenco: tenuto
+dic2021,TROO,2021-07-09,3.7946,3.7946,3.7946,movimento grande senza operazione in elenco: tenuto
+dic2021,TROO,2021-07-12,2.0429,2.0429,2.0429,movimento grande senza operazione in elenco: tenuto
+dic2021,TROO,2021-07-13,0.4795,0.4795,0.4795,movimento grande senza operazione in elenco: tenuto
+dic2021,VGR,2021-12-30,0.6585,0.6585,1.0119,scorporo di DOUG: aggiunto 0.353 del prezzo di prima
+dic2021,XENE,2021-10-04,2.0192,2.0192,2.0192,movimento grande senza operazione in elenco: tenuto
+dic2021,ZEV,2021-08-10,1.8097,1.8097,1.8097,movimento grande senza operazione in elenco: tenuto
+dic2022,ACCD,2022-04-29,0.5027,0.5027,0.5027,movimento grande senza operazione in elenco: tenuto
+dic2022,ADEA,2022-10-03,0.5085,0.5085,0.5085,movimento grande senza operazione in elenco: tenuto
+dic2022,ALBO,2023-01-09,1.9216,1.9216,1.9216,movimento grande senza operazione in elenco: tenuto
+dic2022,AMPL,2022-02-17,0.411,0.411,0.411,movimento grande senza operazione in elenco: tenuto
+dic2022,AVDL,2022-05-26,0.3166,0.3166,0.3166,movimento grande senza operazione in elenco: tenuto
+dic2022,AVDL,2022-05-27,2.3364,2.3364,2.3364,movimento grande senza operazione in elenco: tenuto
+dic2022,BCAB,2022-08-10,1.831,1.831,1.831,movimento grande senza operazione in elenco: tenuto
+dic2022,BCAB,2023-01-10,0.5376,0.5376,0.5376,movimento grande senza operazione in elenco: tenuto
+dic2022,BHVN,,,,,titolo nuovo nell'anno sullo stesso simbolo (quando emesso): escluso
+dic2022,BRBR,,,,,titolo nuovo nell'anno sullo stesso simbolo (quando emesso): escluso
+dic2022,CCCC,2022-04-08,0.4943,0.4943,0.4943,movimento grande senza operazione in elenco: tenuto
+dic2022,CINC,2022-11-28,0.5319,0.5319,0.5319,movimento grande senza operazione in elenco: tenuto
+dic2022,CINC,2023-01-09,2.4397,2.4397,2.4397,movimento grande senza operazione in elenco: tenuto
+dic2022,DAWN,2022-06-13,2.2598,2.2598,2.2598,movimento grande senza operazione in elenco: tenuto
+dic2022,DRS,2022-11-23,0.9802,1.4226,0.9802,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+dic2022,FNKO,2022-11-04,0.4062,0.4062,0.4062,movimento grande senza operazione in elenco: tenuto
+dic2022,FTAI,2022-08-02,0.7831,0.7831,0.9026,scorporo di FIP: aggiunto 0.120 del prezzo di prima
+dic2022,GETY,2022-07-29,2.4905,2.4905,2.4905,movimento grande senza operazione in elenco: tenuto
+dic2022,IGMS,2022-03-29,1.9673,1.9673,1.9673,movimento grande senza operazione in elenco: tenuto
+dic2022,IMGO,2022-11-21,2.0454,2.0454,2.0454,movimento grande senza operazione in elenco: tenuto
+dic2022,KALV,2022-10-04,0.4108,0.4108,0.4108,movimento grande senza operazione in elenco: tenuto
+dic2022,KOD,2022-02-23,0.1954,0.1954,0.1954,movimento grande senza operazione in elenco: tenuto
+dic2022,LAW,2022-08-12,0.4637,0.4637,0.4637,movimento grande senza operazione in elenco: tenuto
+dic2022,LGND,2022-11-02,0.8037,0.8037,0.9433,scorporo di OABI: aggiunto 0.140 del prezzo di prima
+dic2022,LUNG,2022-11-04,0.3906,0.3906,0.3906,movimento grande senza operazione in elenco: tenuto
+dic2022,MAXR,2022-12-16,2.2481,2.2481,2.2481,movimento grande senza operazione in elenco: tenuto
+dic2022,MFGP,2022-08-26,1.9201,1.9201,1.9201,movimento grande senza operazione in elenco: tenuto
+dic2022,NGM,2022-10-17,0.2952,0.2952,0.2952,movimento grande senza operazione in elenco: tenuto
+dic2022,NINE,2022-03-07,1.9944,1.9944,1.9944,movimento grande senza operazione in elenco: tenuto
+dic2022,NKTX,2022-04-25,2.4093,2.4093,2.4093,movimento grande senza operazione in elenco: tenuto
+dic2022,NWG,,,,,titolo nuovo nell'anno sullo stesso simbolo (quando emesso): escluso
+dic2022,NWTN,2022-11-14,0.3699,0.3699,0.3699,movimento grande senza operazione in elenco: tenuto
+dic2022,ORMP,2023-01-12,0.2354,0.2354,0.2354,movimento grande senza operazione in elenco: tenuto
+dic2022,PLRX,2022-07-11,2.5901,2.5901,2.5901,movimento grande senza operazione in elenco: tenuto
+dic2022,PSTX,2022-08-03,1.856,1.856,1.856,movimento grande senza operazione in elenco: tenuto
+dic2022,PTGX,2022-04-26,0.5005,0.5005,0.5005,movimento grande senza operazione in elenco: tenuto
+dic2022,QTRX,2022-08-09,0.4524,0.4524,0.4524,movimento grande senza operazione in elenco: tenuto
+dic2022,SATX,2022-10-28,3.5452,3.5452,3.5452,movimento grande senza operazione in elenco: tenuto
+dic2022,SATX,2022-11-15,2.4073,2.4073,2.4073,movimento grande senza operazione in elenco: tenuto
+dic2022,SATX,2022-11-17,1.9635,1.9635,1.9635,movimento grande senza operazione in elenco: tenuto
+dic2022,SATX,2023-01-24,0.3167,0.3167,0.3167,movimento grande senza operazione in elenco: tenuto
+dic2022,SHC,2023-01-10,1.9965,1.9965,1.9965,movimento grande senza operazione in elenco: tenuto
+dic2022,SRG,2022-07-08,1.8026,1.8026,1.8026,movimento grande senza operazione in elenco: tenuto
+dic2022,SRTS,2022-11-04,0.4877,0.4877,0.4877,movimento grande senza operazione in elenco: tenuto
+dic2022,SYM,2022-06-08,2.2055,2.2055,2.2055,movimento grande senza operazione in elenco: tenuto
+dic2022,TWOU,2022-02-10,0.5214,0.5214,0.5214,movimento grande senza operazione in elenco: tenuto
+dic2022,USER,2022-10-27,1.9171,1.9171,1.9171,movimento grande senza operazione in elenco: tenuto
+dic2022,VERA,2023-01-04,0.353,0.353,0.353,movimento grande senza operazione in elenco: tenuto
+dic2022,VNET,2022-03-16,1.8325,1.8325,1.8325,movimento grande senza operazione in elenco: tenuto
+dic2022,XPER,,,,,titolo nuovo nell'anno sullo stesso simbolo (quando emesso): escluso
+dic2022,ZVZZT,2022-09-20,0.502,0.502,0.502,movimento grande senza operazione in elenco: tenuto
+dic2023,ACIC,2023-02-13,0.5366,0.5366,0.5366,movimento grande senza operazione in elenco: tenuto
+dic2023,ACIC,2023-04-18,0.5172,0.5172,0.5172,movimento grande senza operazione in elenco: tenuto
+dic2023,ALT,2023-03-21,0.4533,0.4533,0.4533,movimento grande senza operazione in elenco: tenuto
+dic2023,AMAM,2023-03-06,1.9502,1.9502,1.9502,movimento grande senza operazione in elenco: tenuto
+dic2023,AMAM,2024-01-08,2.0154,2.0154,2.0154,movimento grande senza operazione in elenco: tenuto
+dic2023,AUGX,2023-04-20,1.8889,1.8889,1.8889,movimento grande senza operazione in elenco: tenuto
+dic2023,BMEA,2023-03-28,1.9903,1.9903,1.9903,movimento grande senza operazione in elenco: tenuto
+dic2023,BVH,2023-11-06,2.0678,2.0678,2.0678,movimento grande senza operazione in elenco: tenuto
+dic2023,CANO,2023-08-11,0.27,0.27,0.27,movimento grande senza operazione in elenco: tenuto
+dic2023,CDLX,2023-04-04,1.8087,1.8087,1.8087,movimento grande senza operazione in elenco: tenuto
+dic2023,CDLX,2023-11-09,0.4555,0.4555,0.4555,movimento grande senza operazione in elenco: tenuto
+dic2023,CHGG,2023-05-02,0.5159,0.5159,0.5159,movimento grande senza operazione in elenco: tenuto
+dic2023,COGT,2023-12-11,0.4699,0.4699,0.4699,movimento grande senza operazione in elenco: tenuto
+dic2023,CR,,,,,titolo nuovo nell'anno sullo stesso simbolo (quando emesso): escluso
+dic2023,CRESY,2023-12-06,0.966,0.966,1.0015,scorporo di IRS: aggiunto 0.036 del prezzo di prima
+dic2023,CSTL,2023-06-05,0.513,0.513,0.513,movimento grande senza operazione in elenco: tenuto
+dic2023,CVRX,2023-02-21,0.4116,0.4116,0.4116,movimento grande senza operazione in elenco: tenuto
+dic2023,DBD,2023-03-17,0.413,0.413,0.413,movimento grande senza operazione in elenco: tenuto
+dic2023,DBD,2023-05-03,0.5393,0.5393,0.5393,movimento grande senza operazione in elenco: tenuto
+dic2023,DBD,2023-08-14,82.28,82.28,82.28,movimento grande senza operazione in elenco: tenuto
+dic2023,DWAC,2024-01-22,1.8836,1.8836,1.8836,movimento grande senza operazione in elenco: tenuto
+dic2023,ELVN,2023-02-24,3.7579,0.9395,0.9395,frazionamento non in elenco: usata la rettifica di Alpaca
+dic2023,EYPT,2023-12-04,2.7746,2.7746,2.7746,movimento grande senza operazione in elenco: tenuto
+dic2023,FULC,2023-02-24,0.4391,0.4391,0.4391,movimento grande senza operazione in elenco: tenuto
+dic2023,HA,2023-12-04,2.9259,2.9259,2.9259,movimento grande senza operazione in elenco: tenuto
+dic2023,KAMN,2024-01-19,2.0085,2.0085,2.0085,movimento grande senza operazione in elenco: tenuto
+dic2023,LAC,,,,,titolo nuovo nell'anno sullo stesso simbolo (quando emesso): escluso
+dic2023,MBI,2023-12-08,1.8184,1.8184,1.8184,movimento grande senza operazione in elenco: tenuto
+dic2023,MBI,2023-12-26,0.47,0.47,0.47,movimento grande senza operazione in elenco: tenuto
+dic2023,METC,2023-06-22,0.8452,0.8452,1.0753,scorporo di METCB: aggiunto 0.230 del prezzo di prima
+dic2023,MSGE,,,,,titolo nuovo nell'anno sullo stesso simbolo (quando emesso): escluso
+dic2023,NGMS,2023-05-15,2.116,2.116,2.116,movimento grande senza operazione in elenco: tenuto
+dic2023,NSSC,2023-08-21,0.5496,0.5496,0.5496,movimento grande senza operazione in elenco: tenuto
+dic2023,OM,2023-10-13,0.5007,0.5007,0.5007,movimento grande senza operazione in elenco: tenuto
+dic2023,ORTX,2023-10-05,1.9595,1.9595,1.9595,movimento grande senza operazione in elenco: tenuto
+dic2023,PIXY,2023-09-27,2.4138,2.4138,2.4138,movimento grande senza operazione in elenco: tenuto
+dic2023,PIXY,2023-10-02,1.8824,1.8824,1.8824,movimento grande senza operazione in elenco: tenuto
+dic2023,REPL,2023-12-05,0.5479,0.5479,0.5479,movimento grande senza operazione in elenco: tenuto
+dic2023,SAFE,,,,,titolo nuovo nell'anno sullo stesso simbolo (quando emesso): escluso
+dic2023,SAGE,2023-08-07,0.464,0.464,0.464,movimento grande senza operazione in elenco: tenuto
+dic2023,SAVA,2023-12-21,0.8966,0.8966,0.8966,scorporo di SAVAW senza prezzo: non corretto
+dic2023,SDA,2023-05-19,1.9024,1.9024,1.9024,movimento grande senza operazione in elenco: tenuto
+dic2023,SDA,2023-05-31,2.2088,2.2088,2.2088,movimento grande senza operazione in elenco: tenuto
+dic2023,SDA,2023-06-02,0.538,0.538,0.538,movimento grande senza operazione in elenco: tenuto
+dic2023,SDA,2023-06-05,0.5013,0.5013,0.5013,movimento grande senza operazione in elenco: tenuto
+dic2023,SHC,2023-01-10,1.9965,1.9965,1.9965,movimento grande senza operazione in elenco: tenuto
+dic2023,SILK,2023-10-11,0.5096,0.5096,0.5096,movimento grande senza operazione in elenco: tenuto
+dic2023,SLNO,2023-09-26,6.0497,6.0497,6.0497,movimento grande senza operazione in elenco: tenuto
+dic2023,SNEX,2023-11-27,0.6567,1.4774,,rettifica non risolvibile: titolo escluso
+dic2023,SPRY,2023-09-20,0.4421,0.4421,0.4421,movimento grande senza operazione in elenco: tenuto
+dic2023,TDS,2023-08-04,1.8785,1.8785,1.8785,movimento grande senza operazione in elenco: tenuto
+dic2023,TNGX,2023-08-09,2.0392,2.0392,2.0392,movimento grande senza operazione in elenco: tenuto
+dic2023,URGN,2023-07-27,1.9856,1.9856,1.9856,movimento grande senza operazione in elenco: tenuto
+dic2023,USM,2023-08-04,1.9291,1.9291,1.9291,movimento grande senza operazione in elenco: tenuto
+dic2023,VERA,2023-01-04,0.353,0.353,0.353,movimento grande senza operazione in elenco: tenuto
+dic2023,VTGN,2023-08-07,7.7679,7.7679,7.7679,movimento grande senza operazione in elenco: tenuto
+dic2023,WOR,2023-12-01,0.6354,0.6354,0.945,scorporo di WS: aggiunto 0.310 del prezzo di prima
+dic2023,ZVZZT,2023-03-01,2.9563,2.9563,2.9563,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-03-02,0.1258,0.1258,0.1258,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-05-02,0.3393,0.3393,0.3393,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-05-03,7.9454,7.9454,7.9454,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-05-04,0.1909,0.1909,0.1909,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-05-09,53.5745,53.5745,53.5745,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-05-10,0.0161,0.0161,0.0161,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-05-16,1.8474,1.8474,1.8474,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-05-17,1.9938,1.9938,1.9938,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-05-22,0.2298,0.2298,0.2298,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-05-25,3.73,3.73,3.73,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-05-26,0.2986,0.2986,0.2986,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-06-06,6.8338,6.8338,6.8338,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-06-07,0.1439,0.1439,0.1439,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-06-21,5.366,5.366,5.366,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-06-22,0.3173,0.3173,0.3173,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-06-29,0.167,0.167,0.167,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-07-03,2.1638,2.1638,2.1638,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-07-11,0.4487,0.4487,0.4487,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-07-12,2.0517,2.0517,2.0517,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-07-14,3.1143,3.1143,3.1143,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-07-17,0.2928,0.2928,0.2928,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-07-18,1.9836,1.9836,1.9836,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-07-19,0.3963,0.3963,0.3963,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-07-31,3.1902,3.1902,3.1902,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-08-01,0.4365,0.4365,0.4365,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-08-02,0.3783,0.3783,0.3783,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-08-03,5.7377,5.7377,5.7377,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-08-04,0.4076,0.4076,0.4076,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-08-07,2.3569,2.3569,2.3569,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-08-08,0.2791,0.2791,0.2791,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-08-09,3.1641,3.1641,3.1641,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-08-10,0.4054,0.4054,0.4054,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-08-11,0.5042,0.5042,0.5042,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-08-15,2.8802,2.8802,2.8802,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-08-17,4.7982,4.7982,4.7982,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-08-21,0.1356,0.1356,0.1356,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-08-25,0.5234,0.5234,0.5234,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-08-28,4.76,4.76,4.76,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-08-29,0.2661,0.2661,0.2661,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-09-11,0.4554,0.4554,0.4554,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-09-12,2.4399,2.4399,2.4399,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-09-13,11.4927,11.4927,11.4927,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-09-14,1.8202,1.8202,1.8202,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-09-15,0.0557,0.0557,0.0557,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-09-18,14.8302,14.8302,14.8302,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-09-19,0.1283,0.1283,0.1283,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-09-20,3.4181,3.4181,3.4181,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-09-21,0.0555,0.0555,0.0555,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-09-22,2.0007,2.0007,2.0007,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-09-27,1.9452,1.9452,1.9452,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-10-03,0.2087,0.2087,0.2087,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-10-04,0.5431,0.5431,0.5431,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-10-05,3.7356,3.7356,3.7356,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-10-06,0.3711,0.3711,0.3711,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-10-09,3.4747,3.4747,3.4747,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-10-11,4.4339,4.4339,4.4339,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-10-12,0.0295,0.0295,0.0295,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-10-13,7.6336,7.6336,7.6336,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-10-16,2.951,2.951,2.951,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-10-19,0.0437,0.0437,0.0437,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-10-24,0.4193,0.4193,0.4193,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-11-06,2.3206,2.3206,2.3206,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-11-07,0.3773,0.3773,0.3773,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-11-08,3644.4642,3644.4642,3644.4642,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-11-09,0.0005,0.0005,0.0005,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-11-10,0.2486,0.2486,0.2486,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-11-16,6.8843,6.8843,6.8843,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-11-17,0.4817,0.4817,0.4817,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-11-20,0.4216,0.4216,0.4216,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-11-22,0.4362,0.4362,0.4362,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-11-27,3.9412,3.9412,3.9412,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-11-28,0.4711,0.4711,0.4711,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-11-30,0.3387,0.3387,0.3387,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-12-11,0.4861,0.4861,0.4861,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-12-12,2.0567,2.0567,2.0567,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-12-13,0.4417,0.4417,0.4417,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-12-15,2.0603,2.0603,2.0603,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-12-18,0.3946,0.3946,0.3946,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-12-21,3.0734,3.0734,3.0734,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-12-22,0.4837,0.4837,0.4837,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-12-27,2.0606,2.0606,2.0606,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2023-12-28,0.4609,0.4609,0.4609,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2024-01-03,2.0947,2.0947,2.0947,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2024-01-04,0.3715,0.3715,0.3715,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2024-01-05,2.6122,2.6122,2.6122,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2024-01-08,3.6975,3.6975,3.6975,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2024-01-09,0.1693,0.1693,0.1693,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2024-01-10,7.0,7.0,7.0,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2024-01-11,0.1992,0.1992,0.1992,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2024-01-16,0.333,0.333,0.333,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2024-01-18,2.3137,2.3137,2.3137,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2024-01-24,0.2414,0.2414,0.2414,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2024-01-26,1.807,1.807,1.807,movimento grande senza operazione in elenco: tenuto
+dic2023,ZVZZT,2024-01-31,2.3297,2.3297,2.3297,movimento grande senza operazione in elenco: tenuto
+giu2016,CFMS,2016-05-13,0.5064,0.5064,0.5064,movimento grande senza operazione in elenco: tenuto
+giu2016,EGL,2016-01-21,0.5216,0.5216,0.5216,movimento grande senza operazione in elenco: tenuto
+giu2016,GB,2016-03-14,0.9085,0.3025,0.9085,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+giu2016,IDT,2016-06-02,0.8345,0.2779,0.8345,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+giu2016,IDT,2016-06-02,0.8345,0.9997,0.9997,differenza con Yahoo oltre il 10%: usato Yahoo
+giu2016,LILA,2016-06-21,0.9756,0.1217,0.9756,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+giu2016,LILAK,2016-06-21,0.9739,0.1215,0.9739,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+giu2016,LPCN,2016-06-29,0.4944,0.4944,0.4944,movimento grande senza operazione in elenco: tenuto
+giu2016,MCRB,2016-07-29,0.3058,0.3058,0.3058,movimento grande senza operazione in elenco: tenuto
+giu2016,MTW,2016-03-04,0.2385,0.2385,0.2385,movimento grande senza operazione in elenco: tenuto
+giu2016,MTW,2016-03-04,0.2385,1.0531,1.0531,differenza con Yahoo oltre il 10%: usato Yahoo
+giu2016,PTCT,2016-02-23,0.3836,0.3836,0.3836,movimento grande senza operazione in elenco: tenuto
+giu2016,RGLS,2016-06-28,0.507,0.507,0.507,movimento grande senza operazione in elenco: tenuto
+giu2016,SOR,2016-03-16,0.5287,0.5287,0.5287,movimento grande senza operazione in elenco: tenuto
+giu2016,ZFGN,2016-07-20,0.48,0.48,0.48,movimento grande senza operazione in elenco: tenuto
+giu2016,ZVZZT,2016-06-10,6.7333,6.7333,6.7333,movimento grande senza operazione in elenco: tenuto
+giu2016,ZVZZT,2016-06-13,0.1323,0.1323,0.1323,movimento grande senza operazione in elenco: tenuto
+giu2016,ZVZZT,2016-07-11,3.0818,3.0818,3.0818,movimento grande senza operazione in elenco: tenuto
+giu2016,ZVZZT,2016-07-12,0.324,0.324,0.324,movimento grande senza operazione in elenco: tenuto
+giu2016,ZVZZT,2016-07-27,0.1828,0.1828,0.1828,movimento grande senza operazione in elenco: tenuto
+giu2016,ZVZZT,2016-07-28,290.2324,290.2324,290.2324,movimento grande senza operazione in elenco: tenuto
+giu2016,ZVZZT,2016-07-29,20.218,20.218,20.218,movimento grande senza operazione in elenco: tenuto
+giu2016,ZYNE,2016-03-14,2.4917,2.4917,2.4917,movimento grande senza operazione in elenco: tenuto
+giu2017,BCEI,2017-05-01,77.6238,77.6238,77.6238,movimento grande senza operazione in elenco: tenuto
+giu2017,CRVS,2017-04-04,0.5002,0.5002,0.5002,movimento grande senza operazione in elenco: tenuto
+giu2017,SGY,2017-03-01,3.7424,3.7424,3.7424,movimento grande senza operazione in elenco: tenuto
+giu2017,SLGN,2017-05-30,0.5012,0.5012,0.5012,movimento grande senza operazione in elenco: tenuto
+giu2017,SLGN,2017-05-30,0.5012,1.0024,1.0024,differenza con Yahoo oltre il 10%: usato Yahoo
+giu2017,SNCR,2017-04-27,0.5398,0.5398,0.5398,movimento grande senza operazione in elenco: tenuto
+giu2017,TGTX,2017-03-06,1.9065,1.9065,1.9065,movimento grande senza operazione in elenco: tenuto
+giu2017,XBIT,2017-06-09,0.3397,0.3397,0.3397,movimento grande senza operazione in elenco: tenuto
+giu2018,AQXP,2018-06-27,0.1528,0.1528,0.1528,movimento grande senza operazione in elenco: tenuto
+giu2018,CBIO,2018-06-18,0.3608,0.3608,0.3608,movimento grande senza operazione in elenco: tenuto
+giu2018,DERM,2018-03-05,0.3414,0.3414,0.3414,movimento grande senza operazione in elenco: tenuto
+giu2018,EIGR,2018-01-16,0.5062,0.5062,0.5062,movimento grande senza operazione in elenco: tenuto
+giu2018,IDT,2018-03-27,0.6758,0.3379,0.6758,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+giu2018,IDT,2018-03-27,0.6758,0.7988,0.7988,differenza con Yahoo oltre il 10%: usato Yahoo
+giu2018,INNT,2018-02-01,8.8103,0.881,0.881,frazionamento non in elenco: usata la rettifica di Alpaca
+giu2018,INNT,2018-03-05,1.8249,1.8249,1.8249,movimento grande senza operazione in elenco: tenuto
+giu2018,INNT,2018-07-16,0.3409,0.3409,0.3409,movimento grande senza operazione in elenco: tenuto
+giu2018,LILA,2018-01-03,1.0125,0.7845,0.7845,differenza con Yahoo oltre il 10%: usato Yahoo
+giu2018,LILA,2018-01-04,0.9785,1.2628,1.2628,differenza con Yahoo oltre il 10%: usato Yahoo
+giu2018,MFGP,2018-03-19,0.5345,0.5347,0.5345,movimento grande senza operazione in elenco: tenuto
+giu2018,NYRT,2018-01-29,0.5061,0.5061,0.5061,movimento grande senza operazione in elenco: tenuto
+giu2018,PI,2018-02-02,0.5319,0.5319,0.5319,movimento grande senza operazione in elenco: tenuto
+giu2018,PRTA,2018-04-23,0.3122,0.3122,0.3122,movimento grande senza operazione in elenco: tenuto
+giu2018,PTGX,2018-03-26,0.4283,0.4283,0.4283,movimento grande senza operazione in elenco: tenuto
+giu2018,RCKT,2018-01-05,4.1118,1.028,1.028,frazionamento non in elenco: usata la rettifica di Alpaca
+giu2018,REPH,2018-05-24,0.4533,0.4533,0.4533,movimento grande senza operazione in elenco: tenuto
+giu2018,RKDA,2018-03-14,4.1123,4.1123,4.1123,movimento grande senza operazione in elenco: tenuto
+giu2018,VKTX,2018-05-31,2.0101,2.0101,2.0101,movimento grande senza operazione in elenco: tenuto
+giu2019,ACER,2019-06-25,0.2137,0.2137,0.2137,movimento grande senza operazione in elenco: tenuto
+giu2019,BPTH,2019-03-01,2.9692,2.9692,2.9692,movimento grande senza operazione in elenco: tenuto
+giu2019,BPTH,2019-03-06,2.6046,2.6046,2.6046,movimento grande senza operazione in elenco: tenuto
+giu2019,BPTH,2019-03-07,3.2329,3.2329,3.2329,movimento grande senza operazione in elenco: tenuto
+giu2019,BPTH,2019-03-08,0.5404,0.5404,0.5404,movimento grande senza operazione in elenco: tenuto
+giu2019,CBAY,2019-06-11,0.5455,0.5455,0.5455,movimento grande senza operazione in elenco: tenuto
+giu2019,CYOU,2019-06-03,0.488,0.488,0.488,movimento grande senza operazione in elenco: tenuto
+giu2019,DERM,2019-03-18,1.8436,1.8436,1.8436,movimento grande senza operazione in elenco: tenuto
+giu2019,DPLO,2019-02-22,0.4361,0.4361,0.4361,movimento grande senza operazione in elenco: tenuto
+giu2019,LJPC,2019-01-07,0.4981,0.4981,0.4981,movimento grande senza operazione in elenco: tenuto
+giu2019,LJPC,2019-06-06,1.9248,1.9248,1.9248,movimento grande senza operazione in elenco: tenuto
+giu2019,LXRX,2019-07-29,0.297,0.297,0.297,movimento grande senza operazione in elenco: tenuto
+giu2019,MGNX,2019-02-06,2.3042,2.3042,2.3042,movimento grande senza operazione in elenco: tenuto
+giu2019,MR,2019-03-01,13.6923,0.9128,0.9128,frazionamento non in elenco: usata la rettifica di Alpaca
+giu2019,NVAX,2019-02-28,0.331,0.331,0.331,movimento grande senza operazione in elenco: tenuto
+giu2019,SLDB,2019-02-07,0.3218,0.3218,0.3218,movimento grande senza operazione in elenco: tenuto
+giu2019,USAT,2019-02-07,0.4942,0.4942,0.4942,movimento grande senza operazione in elenco: tenuto
+giu2020,ADAP,2020-01-13,3.0,3.0,3.0,movimento grande senza operazione in elenco: tenuto
+giu2020,ADAP,2020-05-29,2.2778,2.2778,2.2778,movimento grande senza operazione in elenco: tenuto
+giu2020,AGTC,2020-01-09,2.2284,2.2284,2.2284,movimento grande senza operazione in elenco: tenuto
+giu2020,AHPI,2020-01-24,1.9333,1.9333,1.9333,movimento grande senza operazione in elenco: tenuto
+giu2020,AHPI,2020-02-27,4.2174,4.2174,4.2174,movimento grande senza operazione in elenco: tenuto
+giu2020,AJX,2020-03-18,0.4497,0.4497,0.4497,movimento grande senza operazione in elenco: tenuto
+giu2020,ALT,2020-02-28,2.1023,2.1023,2.1023,movimento grande senza operazione in elenco: tenuto
+giu2020,APDN,2020-03-18,2.2236,2.2236,2.2236,movimento grande senza operazione in elenco: tenuto
+giu2020,APRN,2020-03-18,2.5115,2.5115,2.5115,movimento grande senza operazione in elenco: tenuto
+giu2020,BEP,2020-07-30,0.7396,0.1849,0.7396,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+giu2020,BIP,2020-03-31,0.9056,0.1006,0.9056,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+giu2020,BLPH,2020-02-18,2.6837,2.6837,2.6837,movimento grande senza operazione in elenco: tenuto
+giu2020,BLPH,2020-03-20,5.3097,5.3097,5.3097,movimento grande senza operazione in elenco: tenuto
+giu2020,BLU,2020-07-06,0.2829,0.2829,0.2829,movimento grande senza operazione in elenco: tenuto
+giu2020,BMRA,2020-03-18,4.346,4.346,4.346,movimento grande senza operazione in elenco: tenuto
+giu2020,BMRA,2020-03-20,0.4469,0.4469,0.4469,movimento grande senza operazione in elenco: tenuto
+giu2020,CEQP,2020-03-09,0.5358,0.5358,0.5358,movimento grande senza operazione in elenco: tenuto
+giu2020,CORR,2020-03-18,0.4602,0.4602,0.4602,movimento grande senza operazione in elenco: tenuto
+giu2020,CXW,2020-03-18,0.8841,0.7733,0.7733,differenza con Yahoo oltre il 10%: usato Yahoo
+giu2020,CXW,2020-03-19,0.9541,1.0908,1.0908,differenza con Yahoo oltre il 10%: usato Yahoo
+giu2020,DBI,2020-03-19,1.8517,1.8517,1.8517,movimento grande senza operazione in elenco: tenuto
+giu2020,DCP,2020-03-09,0.5221,0.5221,0.5221,movimento grande senza operazione in elenco: tenuto
+giu2020,DSS,2020-03-12,1.8031,1.803,1.8031,movimento grande senza operazione in elenco: tenuto
+giu2020,ECC,2020-03-18,0.5253,0.5253,0.5253,movimento grande senza operazione in elenco: tenuto
+giu2020,ENBL,2020-03-09,0.372,0.372,0.372,movimento grande senza operazione in elenco: tenuto
+giu2020,ENBL,2020-03-10,2.543,2.543,2.543,movimento grande senza operazione in elenco: tenuto
+giu2020,ESTA,2020-03-18,0.5185,0.5185,0.5185,movimento grande senza operazione in elenco: tenuto
+giu2020,EVRI,2020-03-16,0.3946,0.3946,0.3946,movimento grande senza operazione in elenco: tenuto
+giu2020,FTSI,2020-02-13,2.269,2.269,2.269,movimento grande senza operazione in elenco: tenuto
+giu2020,FTSI,2020-04-09,1.9091,1.9091,1.9091,movimento grande senza operazione in elenco: tenuto
+giu2020,GES,2020-03-19,2.2449,2.2449,2.2449,movimento grande senza operazione in elenco: tenuto
+giu2020,GPMT,2020-03-26,3.0267,3.0267,3.0267,movimento grande senza operazione in elenco: tenuto
+giu2020,GRTS,2020-07-13,0.4969,0.4969,0.4969,movimento grande senza operazione in elenco: tenuto
+giu2020,LADR,2020-03-26,1.9245,1.9245,1.9245,movimento grande senza operazione in elenco: tenuto
+giu2020,LPI,2020-03-10,2.1085,2.108,2.1085,movimento grande senza operazione in elenco: tenuto
+giu2020,MESO,2020-04-24,2.3953,2.3953,2.3953,movimento grande senza operazione in elenco: tenuto
+giu2020,MGNX,2020-05-06,3.3092,3.3092,3.3092,movimento grande senza operazione in elenco: tenuto
+giu2020,MRC,2020-03-09,0.4862,0.4862,0.4862,movimento grande senza operazione in elenco: tenuto
+giu2020,NBLX,2020-03-09,0.3769,0.3769,0.3769,movimento grande senza operazione in elenco: tenuto
+giu2020,NBR,2020-03-09,0.5342,0.5343,0.5342,movimento grande senza operazione in elenco: tenuto
+giu2020,NGL,2020-03-09,0.5466,0.5466,0.5466,movimento grande senza operazione in elenco: tenuto
+giu2020,NGVC,2020-03-16,0.8904,1.017,1.017,differenza con Yahoo oltre il 10%: usato Yahoo
+giu2020,NGVC,2020-03-17,1.357,1.1882,1.1882,differenza con Yahoo oltre il 10%: usato Yahoo
+giu2020,NK,2020-01-13,1.9101,1.9101,1.9101,movimento grande senza operazione in elenco: tenuto
+giu2020,NNVC,2020-01-21,2.5298,2.5298,2.5298,movimento grande senza operazione in elenco: tenuto
+giu2020,NNVC,2020-01-22,0.4494,0.4494,0.4494,movimento grande senza operazione in elenco: tenuto
+giu2020,NNVC,2020-01-27,1.8698,1.8698,1.8698,movimento grande senza operazione in elenco: tenuto
+giu2020,NNVC,2020-01-28,0.5193,0.5193,0.5193,movimento grande senza operazione in elenco: tenuto
+giu2020,NS,2020-03-09,0.5297,0.5297,0.5297,movimento grande senza operazione in elenco: tenuto
+giu2020,NTCO,,,,,titolo nuovo nell'anno sullo stesso simbolo (quando emesso): escluso
+giu2020,NXTC,2020-07-13,0.4558,0.4558,0.4558,movimento grande senza operazione in elenco: tenuto
+giu2020,OBSV,2020-07-06,0.5276,0.5276,0.5276,movimento grande senza operazione in elenco: tenuto
+giu2020,OII,2020-03-09,0.5214,0.5214,0.5214,movimento grande senza operazione in elenco: tenuto
+giu2020,OII,2020-03-10,1.0728,0.9501,0.9501,differenza con Yahoo oltre il 10%: usato Yahoo
+giu2020,OIS,2020-03-09,0.5261,0.5261,0.5261,movimento grande senza operazione in elenco: tenuto
+giu2020,OMI,2020-07-21,1.8136,1.8136,1.8136,movimento grande senza operazione in elenco: tenuto
+giu2020,PBFX,2020-03-18,0.5159,0.5159,0.5159,movimento grande senza operazione in elenco: tenuto
+giu2020,PIXY,2020-01-08,2.3854,2.3854,2.3854,movimento grande senza operazione in elenco: tenuto
+giu2020,PIXY,2020-03-18,1.9013,1.9013,1.9013,movimento grande senza operazione in elenco: tenuto
+giu2020,PTGX,2020-05-08,1.837,1.837,1.837,movimento grande senza operazione in elenco: tenuto
+giu2020,PVAC,2020-03-09,0.5106,0.5106,0.5106,movimento grande senza operazione in elenco: tenuto
+giu2020,PVAC,2020-03-18,0.5136,0.5136,0.5136,movimento grande senza operazione in elenco: tenuto
+giu2020,PVAC,2020-03-19,2.4602,2.4602,2.4602,movimento grande senza operazione in elenco: tenuto
+giu2020,RCUS,2020-04-16,1.8935,1.8935,1.8935,movimento grande senza operazione in elenco: tenuto
+giu2020,RMBL,2020-07-17,2.3937,2.3937,2.3937,movimento grande senza operazione in elenco: tenuto
+giu2020,SSL,2020-03-09,0.5396,0.5396,0.5396,movimento grande senza operazione in elenco: tenuto
+giu2020,THMO,2020-03-24,2.1645,2.1645,2.1645,movimento grande senza operazione in elenco: tenuto
+giu2020,THMO,2020-03-25,0.54,0.54,0.54,movimento grande senza operazione in elenco: tenuto
+giu2020,TPC,2020-03-17,0.546,0.546,0.546,movimento grande senza operazione in elenco: tenuto
+giu2020,TPVG,2020-03-18,0.5451,0.5451,0.5451,movimento grande senza operazione in elenco: tenuto
+giu2020,TPVG,2020-03-19,2.7448,2.7448,2.7448,movimento grande senza operazione in elenco: tenuto
+giu2020,TVTY,2020-02-20,0.5451,0.5451,0.5451,movimento grande senza operazione in elenco: tenuto
+giu2020,UIS,2020-03-12,0.9239,0.8173,0.8173,differenza con Yahoo oltre il 10%: usato Yahoo
+giu2020,UIS,2020-03-13,0.966,1.092,1.092,differenza con Yahoo oltre il 10%: usato Yahoo
+giu2020,VVNT,2020-03-16,0.5198,0.5198,0.5198,movimento grande senza operazione in elenco: tenuto
+giu2020,WHG,2020-03-18,0.5341,0.5341,0.5341,movimento grande senza operazione in elenco: tenuto
+giu2020,XERS,2020-06-25,0.5122,0.5122,0.5122,movimento grande senza operazione in elenco: tenuto
+giu2020,ZYNE,2020-06-30,0.5153,0.5153,0.5153,movimento grande senza operazione in elenco: tenuto
+giu2021,ACRS,2021-01-19,3.2024,3.2024,3.2024,movimento grande senza operazione in elenco: tenuto
+giu2021,ACY,2021-03-30,0.5355,0.5355,0.5355,movimento grande senza operazione in elenco: tenuto
+giu2021,ACY,2021-04-01,2.7324,2.7324,2.7324,movimento grande senza operazione in elenco: tenuto
+giu2021,ANVS,2021-05-21,2.2727,2.2727,2.2727,movimento grande senza operazione in elenco: tenuto
+giu2021,ANVS,2021-07-29,0.3975,0.3975,0.3975,movimento grande senza operazione in elenco: tenuto
+giu2021,ARDX,2021-07-20,0.261,0.261,0.261,movimento grande senza operazione in elenco: tenuto
+giu2021,AUVI,2021-02-09,3.805,3.805,3.805,movimento grande senza operazione in elenco: tenuto
+giu2021,AVEO,2021-03-10,1.8911,1.8911,1.8911,movimento grande senza operazione in elenco: tenuto
+giu2021,CARA,2021-04-29,0.5456,0.5456,0.5456,movimento grande senza operazione in elenco: tenuto
+giu2021,CARV,2021-07-08,2.069,2.069,2.069,movimento grande senza operazione in elenco: tenuto
+giu2021,CBD,2021-03-08,0.227,0.227,0.227,movimento grande senza operazione in elenco: tenuto
+giu2021,CDXC,2021-02-25,1.924,1.924,1.924,movimento grande senza operazione in elenco: tenuto
+giu2021,CERE,2021-06-29,2.362,2.362,2.362,movimento grande senza operazione in elenco: tenuto
+giu2021,CHCI,2021-02-09,1.9858,1.9858,1.9858,movimento grande senza operazione in elenco: tenuto
+giu2021,CMMB,2021-02-10,2.853,2.853,2.853,movimento grande senza operazione in elenco: tenuto
+giu2021,CMMB,2021-04-08,2.1113,2.1113,2.1113,movimento grande senza operazione in elenco: tenuto
+giu2021,CPSH,2021-01-12,2.1375,2.1375,2.1375,movimento grande senza operazione in elenco: tenuto
+giu2021,CPSH,2021-02-03,2.3833,2.3833,2.3833,movimento grande senza operazione in elenco: tenuto
+giu2021,CVI,2021-05-05,1.0621,0.8405,0.8405,differenza con Yahoo oltre il 10%: usato Yahoo
+giu2021,CVI,2021-05-06,0.948,1.1978,1.1978,differenza con Yahoo oltre il 10%: usato Yahoo
+giu2021,CVM,2021-01-27,1.8316,1.8316,1.8316,movimento grande senza operazione in elenco: tenuto
+giu2021,CVM,2021-06-28,0.5459,0.5459,0.5459,movimento grande senza operazione in elenco: tenuto
+giu2021,DLPN,2021-03-23,3.3633,3.3633,3.3633,movimento grande senza operazione in elenco: tenuto
+giu2021,FINV,2021-03-11,1.9308,1.9308,1.9308,movimento grande senza operazione in elenco: tenuto
+giu2021,FOSL,2021-01-27,1.8704,1.8704,1.8704,movimento grande senza operazione in elenco: tenuto
+giu2021,FREQ,2021-03-23,0.2202,0.2202,0.2202,movimento grande senza operazione in elenco: tenuto
+giu2021,GBR,2021-01-28,10.5932,10.5932,10.5932,movimento grande senza operazione in elenco: tenuto
+giu2021,GBR,2021-01-29,0.4444,0.4444,0.4444,movimento grande senza operazione in elenco: tenuto
+giu2021,GRAY,2021-03-09,0.4881,0.4881,0.4881,movimento grande senza operazione in elenco: tenuto
+giu2021,GRTS,2021-01-19,3.4851,3.4851,3.4851,movimento grande senza operazione in elenco: tenuto
+giu2021,HMLP,2021-07-28,0.3525,0.3525,0.3525,movimento grande senza operazione in elenco: tenuto
+giu2021,IHT,2021-05-10,1.8257,1.8257,1.8257,movimento grande senza operazione in elenco: tenuto
+giu2021,INTZ,2021-07-20,0.5012,0.5012,0.5012,movimento grande senza operazione in elenco: tenuto
+giu2021,KALV,2021-02-09,2.1461,2.1461,2.1461,movimento grande senza operazione in elenco: tenuto
+giu2021,KOSS,2021-01-27,5.8,5.8,5.8,movimento grande senza operazione in elenco: tenuto
+giu2021,KOSS,2021-02-01,0.5469,0.5469,0.5469,movimento grande senza operazione in elenco: tenuto
+giu2021,LDL,2021-06-21,1.854,1.854,1.854,movimento grande senza operazione in elenco: tenuto
+giu2021,LEDS,2021-05-06,1.8582,1.8582,1.8582,movimento grande senza operazione in elenco: tenuto
+giu2021,MCRB,2021-07-22,0.3817,0.3817,0.3817,movimento grande senza operazione in elenco: tenuto
+giu2021,MORF,2021-03-01,2.3465,2.3465,2.3465,movimento grande senza operazione in elenco: tenuto
+giu2021,NAUT,2021-02-08,2.0009,2.0009,2.0009,movimento grande senza operazione in elenco: tenuto
+giu2021,NEGG,2021-07-07,2.4842,2.4842,2.4842,movimento grande senza operazione in elenco: tenuto
+giu2021,NMRD,2021-05-05,2.3532,2.3532,2.3532,movimento grande senza operazione in elenco: tenuto
+giu2021,NRXP,2021-05-20,1.8801,1.8801,1.8801,movimento grande senza operazione in elenco: tenuto
+giu2021,OTRK,2021-03-01,0.5365,0.5365,0.5365,movimento grande senza operazione in elenco: tenuto
+giu2021,PBI,2021-01-26,1.8101,1.8101,1.8101,movimento grande senza operazione in elenco: tenuto
+giu2021,PTRA,2021-01-12,2.0673,2.0673,2.0673,movimento grande senza operazione in elenco: tenuto
+giu2021,QSI,2021-02-18,2.159,2.159,2.159,movimento grande senza operazione in elenco: tenuto
+giu2021,RAPT,2021-06-14,2.1551,2.1551,2.1551,movimento grande senza operazione in elenco: tenuto
+giu2021,RHE,2021-05-03,2.0249,2.0249,2.0249,movimento grande senza operazione in elenco: tenuto
+giu2021,RHE,2021-05-05,1.9627,1.9627,1.9627,movimento grande senza operazione in elenco: tenuto
+giu2021,RMED,2021-06-07,1.8463,1.8463,1.8463,movimento grande senza operazione in elenco: tenuto
+giu2021,RSLS,2021-01-20,5.1429,5.1429,5.1429,movimento grande senza operazione in elenco: tenuto
+giu2021,RUBY,2021-03-15,1.8436,1.8436,1.8436,movimento grande senza operazione in elenco: tenuto
+giu2021,SCKT,2021-02-16,6.3827,6.3827,6.3827,movimento grande senza operazione in elenco: tenuto
+giu2021,SQBG,2021-07-02,1.8916,1.8916,1.8916,movimento grande senza operazione in elenco: tenuto
+giu2021,SWI,2021-07-30,0.9834,0.4917,0.9834,rettifica di Alpaca senza salto nel prezzo: usato il movimento non rettificato
+giu2021,UONE,2021-01-06,2.0205,2.0205,2.0205,movimento grande senza operazione in elenco: tenuto
+giu2021,VTNR,2021-05-27,2.2416,2.2416,2.2416,movimento grande senza operazione in elenco: tenuto
+giu2021,VTNR,2021-05-28,1.9574,1.9574,1.9574,movimento grande senza operazione in elenco: tenuto
+giu2021,WAFU,2021-03-26,2.6485,2.6485,2.6485,movimento grande senza operazione in elenco: tenuto
+giu2021,WKEY,2021-03-24,2.0078,2.0078,2.0078,movimento grande senza operazione in elenco: tenuto
+giu2021,WNW,2021-02-12,2.0233,2.0233,2.0233,movimento grande senza operazione in elenco: tenuto
+giu2022,ACCD,2022-04-29,0.5027,0.5027,0.5027,movimento grande senza operazione in elenco: tenuto
+giu2022,ALLG,2022-03-23,2.1413,2.1413,2.1413,movimento grande senza operazione in elenco: tenuto
+giu2022,AMPL,2022-02-17,0.411,0.411,0.411,movimento grande senza operazione in elenco: tenuto
+giu2022,ATRA,2022-07-13,0.4492,0.4492,0.4492,movimento grande senza operazione in elenco: tenuto
+giu2022,CCCC,2022-04-08,0.4943,0.4943,0.4943,movimento grande senza operazione in elenco: tenuto
+giu2022,DAWN,2022-06-13,2.2598,2.2598,2.2598,movimento grande senza operazione in elenco: tenuto
+giu2022,GTYH,2022-04-29,2.1519,2.1519,2.1519,movimento grande senza operazione in elenco: tenuto
+giu2022,ICVX,2022-03-25,0.3545,0.3545,0.3545,movimento grande senza operazione in elenco: tenuto
+giu2022,IGMS,2022-03-29,1.9673,1.9673,1.9673,movimento grande senza operazione in elenco: tenuto
+giu2022,INDO,2022-01-27,2.1036,2.1036,2.1036,movimento grande senza operazione in elenco: tenuto
+giu2022,INDO,2022-03-04,2.0183,2.0183,2.0183,movimento grande senza operazione in elenco: tenuto
+giu2022,INDO,2022-03-08,0.5041,0.5041,0.5041,movimento grande senza operazione in elenco: tenuto
+giu2022,ISPO,2022-02-17,7.4838,7.4838,7.4838,movimento grande senza operazione in elenco: tenuto
+giu2022,ISPO,2022-02-18,0.4965,0.4965,0.4965,movimento grande senza operazione in elenco: tenuto
+giu2022,KOD,2022-02-23,0.1954,0.1954,0.1954,movimento grande senza operazione in elenco: tenuto
+giu2022,LGVN,2022-03-31,2.0536,2.0536,2.0536,movimento grande senza operazione in elenco: tenuto
+giu2022,NKTX,2022-04-25,2.4093,2.4093,2.4093,movimento grande senza operazione in elenco: tenuto
+giu2022,PLRX,2022-07-11,2.5901,2.5901,2.5901,movimento grande senza operazione in elenco: tenuto
+giu2022,PTGX,2022-04-26,0.5005,0.5005,0.5005,movimento grande senza operazione in elenco: tenuto
+giu2022,REV,2022-06-10,0.4724,0.4724,0.4724,movimento grande senza operazione in elenco: tenuto
+giu2022,REV,2022-06-17,1.9128,1.9128,1.9128,movimento grande senza operazione in elenco: tenuto
+giu2022,SRG,2022-07-08,1.8026,1.8026,1.8026,movimento grande senza operazione in elenco: tenuto
+giu2022,SYM,2022-06-08,2.2055,2.2055,2.2055,movimento grande senza operazione in elenco: tenuto
+giu2022,TWOU,2022-02-10,0.5214,0.5214,0.5214,movimento grande senza operazione in elenco: tenuto
+giu2022,TXMD,2022-05-31,4.6402,4.6402,4.6402,movimento grande senza operazione in elenco: tenuto
+giu2022,USAK,2022-06-24,2.1262,2.1262,2.1262,movimento grande senza operazione in elenco: tenuto
+giu2022,VNET,2022-03-16,1.8325,1.8325,1.8325,movimento grande senza operazione in elenco: tenuto
+giu2023,AMAM,2023-03-06,1.9502,1.9502,1.9502,movimento grande senza operazione in elenco: tenuto
+giu2023,BTAI,2023-06-29,0.3616,0.3616,0.3616,movimento grande senza operazione in elenco: tenuto
+giu2023,CDLX,2023-04-04,1.8087,1.8087,1.8087,movimento grande senza operazione in elenco: tenuto
+giu2023,CLBR,2023-07-20,2.1454,2.1454,2.1454,movimento grande senza operazione in elenco: tenuto
+giu2023,CRDO,2023-02-15,0.532,0.532,0.532,movimento grande senza operazione in elenco: tenuto
+giu2023,CSTL,2023-06-05,0.513,0.513,0.513,movimento grande senza operazione in elenco: tenuto
+giu2023,CTIC,2023-05-10,1.8527,1.8527,1.8527,movimento grande senza operazione in elenco: tenuto
+giu2023,CVRX,2023-02-21,0.4116,0.4116,0.4116,movimento grande senza operazione in elenco: tenuto
+giu2023,CXAI,2023-03-15,0.4125,0.4125,0.4125,movimento grande senza operazione in elenco: tenuto
+giu2023,CXAI,2023-04-13,4.4562,4.4562,4.4562,movimento grande senza operazione in elenco: tenuto
+giu2023,CXAI,2023-04-14,1.9425,1.9425,1.9425,movimento grande senza operazione in elenco: tenuto
+giu2023,CXAI,2023-04-25,1.9873,1.9873,1.9873,movimento grande senza operazione in elenco: tenuto
+giu2023,ELVN,2023-02-24,3.7579,0.9395,0.9395,frazionamento non in elenco: usata la rettifica di Alpaca
+giu2023,EVA,2023-05-04,0.3283,0.3283,0.3283,movimento grande senza operazione in elenco: tenuto
+giu2023,FATE,2023-01-06,0.3855,0.3855,0.3855,movimento grande senza operazione in elenco: tenuto
+giu2023,FGEN,2023-06-26,0.1688,0.1688,0.1688,movimento grande senza operazione in elenco: tenuto
+giu2023,GFAI,2023-04-03,2.7147,2.7147,2.7147,movimento grande senza operazione in elenco: tenuto
+giu2023,GFAI,2023-04-12,1.8872,1.8872,1.8872,movimento grande senza operazione in elenco: tenuto
+giu2023,GFAI,2023-05-03,0.4354,0.4354,0.4354,movimento grande senza operazione in elenco: tenuto
+giu2023,GHL,2023-05-22,2.1622,2.1622,2.1622,movimento grande senza operazione in elenco: tenuto
+giu2023,GSIT,2023-05-12,3.1037,3.1037,3.1037,movimento grande senza operazione in elenco: tenuto
+giu2023,HKD,2023-01-05,2.995,2.995,2.995,movimento grande senza operazione in elenco: tenuto
+giu2023,KOD,2023-07-24,0.5412,0.5412,0.5412,movimento grande senza operazione in elenco: tenuto
+giu2023,LFCR,2023-03-17,0.3268,0.3268,0.3268,movimento grande senza operazione in elenco: tenuto
+giu2023,LFCR,2023-03-20,1.8563,1.8563,1.8563,movimento grande senza operazione in elenco: tenuto
+giu2023,LUNR,2023-02-16,3.5141,3.5141,3.5141,movimento grande senza operazione in elenco: tenuto
+giu2023,LUNR,2023-02-22,2.1639,2.1639,2.1639,movimento grande senza operazione in elenco: tenuto
+giu2023,LUNR,2023-02-23,0.2476,0.2476,0.2476,movimento grande senza operazione in elenco: tenuto
+giu2023,METC,2023-06-22,0.8452,0.8452,1.0753,scorporo di METCB: aggiunto 0.230 del prezzo di prima
+giu2023,MSGE,,,,,titolo nuovo nell'anno sullo stesso simbolo (quando emesso): escluso
+giu2023,NGMS,2023-05-15,2.116,2.116,2.116,movimento grande senza operazione in elenco: tenuto
+giu2023,SAFE,,,,,titolo nuovo nell'anno sullo stesso simbolo (quando emesso): escluso
+giu2023,SDA,2023-05-19,1.9024,1.9024,1.9024,movimento grande senza operazione in elenco: tenuto
+giu2023,SDA,2023-05-31,2.2088,2.2088,2.2088,movimento grande senza operazione in elenco: tenuto
+giu2023,SDA,2023-06-02,0.538,0.538,0.538,movimento grande senza operazione in elenco: tenuto
+giu2023,SDA,2023-06-05,0.5013,0.5013,0.5013,movimento grande senza operazione in elenco: tenuto
+giu2023,SHC,2023-01-10,1.9965,1.9965,1.9965,movimento grande senza operazione in elenco: tenuto
+giu2023,TOP,2023-04-27,2.9762,2.9762,2.9762,movimento grande senza operazione in elenco: tenuto
+giu2023,TOP,2023-04-28,5.4105,5.4105,5.4105,movimento grande senza operazione in elenco: tenuto
+giu2023,TOP,2023-05-01,0.4761,0.4761,0.4761,movimento grande senza operazione in elenco: tenuto
+giu2023,TOP,2023-05-04,0.2061,0.2061,0.2061,movimento grande senza operazione in elenco: tenuto
+giu2023,URGN,2023-07-27,1.9856,1.9856,1.9856,movimento grande senza operazione in elenco: tenuto
+giu2023,VERA,2023-01-04,0.353,0.353,0.353,movimento grande senza operazione in elenco: tenuto
