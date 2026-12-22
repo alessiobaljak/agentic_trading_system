@@ -42,3 +42,12 @@ Solo fino al 31 dicembre 2024 (`research/VAULT.md`, `vault.pannello_sviluppo`). 
 * Il confronto con T1_s (la versione nel paper e sul secondo demo) si scrive con gli stessi numeri dell'esame: rendimento, Sharpe, discesa, giorni sotto −4,5%, anni positivi, numero medio di
   monete per lato e peso massimo per moneta.
 * Le quattro varianti e i cinque punti restano quelli scritti sopra.
+
+## Chiuso prima del calcolo (sessione principale, 22 dicembre 2026, 08:29 UTC; verifica in `verifica_duecentottantanovesima.md`)
+Le scelte della verifica (punti 1-17 del rapporto) sono accettate tutte, prima di vedere qualunque rendimento. Le principali:
+1. Bitcoin si confronta con Ether, Ether con Bitcoin, le altre con Bitcoin; un segno zero o un dato mancante vale «d'accordo».
+2. L'indice è la media dei rendimenti chiusura su chiusura delle monete dell'universo del giorno (Bitcoin ed Ether compresi), concatenati; una moneta senza dato esce dalla media di quel giorno.
+3. Banda, regola dei 5 e F5 come nelle prove 275 e 278, con le funzioni importate; le due basi e la tendenza assoluta devono ridare le serie salvate entro lo 0,1%.
+4. Il cancello 0 si scrive e non ferma il calcolo (in verifica nessuna variante è sopra 0,90).
+5. La discesa sul 2021-2024 come nelle prove 275 e 278; l'esame con una chiamata sola e le 4 serie candidate.
+6. «Il 70% del vantaggio»: logaritmo del capitale variante su base nel 2022-2024 diviso quello della tendenza assoluta; da 0,70 in su è la moneta, sotto 0,30 è il clima, in mezzo è misto.
