@@ -1053,6 +1053,8 @@ saldo finale comprando subito sarebbe il 13% più basso. **Più di metà della s
 costati 0,7: idea 296 (smettere di aspettare quando il prezzo scappa oltre una soglia).
 **Gate2 A26 per G1, misurato alle stesse ore** (`settimana_g1_controllo.py`): dall'8 al 20 dicembre il bot sta 1,7 punti sotto la ricerca, quasi tutti l'8, il 9 e il 14 dicembre (i giorni con
 tanti cambi); negli altri giorni le differenze sono piccole e si compensano. Ipotesi: i 9-14 minuti fra la mezzanotte e l'acquisto → prova 292.
+**22 dicembre, chiuso**: prova 290 (smettere di aspettare) no; prova 292 no: su quattro anni i minuti non costano a F5, e a F5 con la tendenza e il tetto 0,6 punti l'anno al minuto 15 (saldo −3% in
+quattro anni). I 1,7 punti di G1 in tredici giorni sono quindi compatibili con il caso; si riguardano a ogni confronto settimanale, misurando da ribilancio a ribilancio.
 
 ### P51. Vercel ha fermato le pubblicazioni della dashboard per 24 ore (19 dicembre 2026)
 Il commit 6814326 (le tre strategie nuove del paper nella dashboard) ha lo stato di Vercel «Deployment rate limited — retry in 24 hours» (20:56 UTC);
