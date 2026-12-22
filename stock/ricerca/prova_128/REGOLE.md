@@ -40,3 +40,12 @@ Costi per lato: 0,05% se il controvalore mediano è almeno 10 milioni, 0,15% sot
 * Costi (`stock/README.md`): debito oltre il 100% del conto 6,75% l'anno su 360 giorni; corti: prestito 3% l'anno, dividendi pagati, nessun interesse sul ricavato; margine controllato ogni giorno con chiusura forzata (regole del 19 dicembre), il conto non va sotto zero; somma di lunghi e corti mai oltre 2 volte il conto alla decisione; niente corti di frazioni; tassa SEC 0,00206% sulle vendite.
 * Versione **fissata ora** per il periodo chiuso (2/1/2025-11/12/2026): **V3**. Si apre solo se la prova passa esame (o il criterio del proprietario, se il proprietario lo chiede) e revisione, con lo stesso codice.
 * Consegne: `scarica.py`, `prova.py`, `varianti.csv` (tutte, anche fallite), `risultati/rendimenti_giornalieri.csv`, `RISULTATI.md`, test sui conti. Serie controllate (buchi, frazionamenti, simboli riusati, società sparite) prima di entrare.
+
+## Chiarimenti del 22 dicembre 2026 (sessione principale, prima del calcolo; domande in `AMBIGUITA.md`)
+1. **Tetto di 30 posizioni: lettura B, tetto all'ingresso.** Chi entra resta per i suoi H giorni; i posti liberi di ogni giorno vanno ai segnali
+   nuovi del giorno, prima i depositi più recenti, a parità il valore più alto. Un segnale scartato non va in coda. Un evento nuovo su un titolo
+   già dentro allunga la tenuta di H giorni da quel deposito (senza occupare un altro posto).
+2. **Debito con la gamba corta (V3-V6): alla lettera.** Il 6,75% l'anno su 360 giorni si paga sui lunghi oltre il 100% del conto (qui il 40%),
+   senza compensarlo con il ricavato del corto. Accanto, solo come informazione (non entra nell'esame né nel criterio), la stessa variante con il
+   debito compensato dal ricavato del corto, per misurare quanto vale la scelta.
+3. **Letture minori** (sezione C di `AMBIGUITA.md`): valgono come proposte dal ricercatore.
