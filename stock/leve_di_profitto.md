@@ -462,3 +462,4 @@ Stime nostre, non misure (guadagno atteso = punti l'anno sul conto sopra lo SPY 
 * **Chiusa il 22 dicembre 2026: rotazione fra fondi a leva dei forum (142)**. 66,7% l'anno negli anni in cui è stata tarata, 10,1% contro 11,1% dello SPY nel 2025-2026 con discesa quasi doppia. Con la 121 e la 123 è la terza regola a leva che nel 2025-2026 non batte lo SPY a parità di rischio.
 * **Chiusa il 22 dicembre 2026: accordi di acquisto per contanti (66, 70, 77, 144)**. Con la copertura dei simboli finalmente sufficiente rendono 4,2% l'anno da soli, troppo poco per battere lo SPY anche accanto alla leva.
 * **Chiusa il 22 dicembre 2026: ultima mezz'ora con la gamma delle opzioni (145)**. Il vantaggio c'è solo negli anni in cui il dato non è dimostrato.
+* **Chiusa il 22 dicembre 2026: attivisti nei fondi chiusi (148)**. Il rendimento viene dalle azioni e obbligazioni dentro i fondi, non dall'attivista.

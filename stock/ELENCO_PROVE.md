@@ -164,6 +164,7 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 144 | Comprare le società già sotto offerta di acquisto per contanti, accanto allo SPY a leva 2 | no | D, E (gli accordi da soli rendono 4,2% l'anno; accanto alla leva non migliorano il guadagno per rischio; 2018 e 2022 negativi) | non aperto |
 | 145 | Seguire il giorno nell'ultima mezz'ora quando chi vende opzioni deve inseguire il prezzo | no | D, E (rende quasi come la borsa; negli anni in cui il dato è confermato, 2021-2024, rende meno) | non aperto |
 | 146 | Mettersi davanti al ribilanciamento dei fondi pensione | no | D, E (anni 2018 e 2022 negativi; il vantaggio sullo SPY viene tutto da marzo 2020) | non aperto |
+| 148 | Seguire gli investitori attivisti che entrano nei fondi chiusi | no | B, E (tolto il rischio di ciò che i fondi tengono, non resta guadagno; con la leva scende del 51%) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
