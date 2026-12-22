@@ -1,0 +1,16 @@
+{
+ "depositi_unita_corrette": 1059,
+ "depositi_unita_corrette_seconda_passata": 69,
+ "depositi_illeggibili_esclusi": 38,
+ "quota_verificata_del_valore_con_simbolo_nel_pannello": 0.9969250511226381,
+ "coppie_cusip_trimestre_con_candidato": 89840,
+ "legate": 90682,
+ "fallite": 959,
+ "titoli_legati": 3505,
+ "origine_cik": {
+  "interni": 3012,
+  "elenco_sec": 436,
+  "senza": 57
+ },
+ "cik_distinti": 3419
+}

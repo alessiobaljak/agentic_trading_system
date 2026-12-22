@@ -34,3 +34,37 @@ nome dei file. Ogni scelta qui sotto è presa guardando solo il testo, non un ri
 
 Esito delle letture: nessuna cambia in modo prevedibile il segno del risultato. Le tre che toccano molto il numero di mesi e quindi il «non si giudica»
 (punti 14, 17, 22) le ho chiuse nel modo più vicino al testo; le segnalo come domande. Procedo con lo scarico.
+
+# Parte B: il controllo dei dati (22 dicembre 2026, prima di ogni rendimento)
+
+## 1. Date dei depositi 13F: regge
+Ogni deposito dei «Data Sets» confrontato con l'indice ufficiale di EDGAR (`master.gz`, «Date Filed»), 2013q2-2024q4.
+* 258.975 depositi 13F-HR e rettifiche; 258.973 trovati nell'indice (2 no).
+* Data diversa: 95 (0,04%, sotto lo 0,1% fissato). In tutti i 95 l'indice è **prima** dei Data Sets (1 giorno nella maggior parte, fino a 40):
+  si usa la più tarda, cioè quella dei Data Sets (`risultati/date_diverse.csv`). Nessun deposito viene usato prima di quando è stato depositato.
+* 4 depositi datati entro la fine del trimestre; 92% degli originali depositati entro 46 giorni (mediana 41).
+* Nel segnale entra solo `FILING_DATE` <= fine trimestre + 46 giorni; l'ordine è al primo giorno di borsa **strettamente dopo** (controllato nel codice
+  e in `verifiche_prova048.py`).
+
+## 2. Simboli: regge, con buchi dichiarati
+* OpenFIGI: 28.208 CUSIP chiesti (tutti quelli dei gestori candidati), più la seconda richiesta di A13 (`dati/figi.csv`, `dati/figi2.csv`).
+* Prezzo implicito entro il 10% dalla chiusura non rettificata: **99,7%** del valore con un simbolo presente nel pannello (soglia fissata 95%);
+  959 coppie (CUSIP, trimestre) scartate (`risultati/simboli_falliti_primi200.csv`).
+* Quota mappata per trimestre (`mappa_quota.csv`): 84-99%. **Sotto l'85%: dicembre 2015 (84,5%) e marzo 2016 (83,6%)**, non tenuti.
+  Giugno 2016 è a 85,0%, sul filo.
+* Quota del valore legata a un titolo del pannello: 70-89% (il resto: fondi quotati, società fuori dal pannello, CUSIP vecchi senza simbolo).
+* Società uscite: ci sono nel pannello (per esempio Twitter, Activision, SVB). 57 dei 3.505 titoli legati restano senza CIK. In portafoglio 11 posizioni su
+  5.850 non hanno più il prezzo al ribilancio dopo (fermo all'ultima chiusura).
+
+## 3. Valore di borsa: il punto più debole
+Quota del valore dei gestori ammessi con un valore di borsa: **61-78%** (media 70%). Senza valore non si può essere «idea migliore».
+* Società con più classi (Visa, Berkshire, Shopify, Snowflake, DoorDash, Twilio, Workday): le azioni per classe non sono in `companyfacts`.
+* Società estere che depositano il 20-F e non il 10-K (Alibaba, TSM, Sea, JD, PDD, ASML, CNI): le regole chiedono 10-K/10-Q.
+* La regola dei valori impossibili della prova 31 scarta ancora 9.315 fatti: non esaminati uno per uno.
+
+## 4. Errori trovati nei dati (non corretti)
+* **Pannello della prova 134**: Fiserv manca dal 2016 al 2022. Il titolo 5666 (`FI FISV XPRO`) è Frank's International fino al 2021 e Fiserv nel
+  2023-2024 (prezzo mediano 5,7 $ nel 2019 contro circa 103 $ di Fiserv). Riguarda ogni prova che usa quel pannello.
+* OpenFIGI restituisce per Exxon solo simboli esteri più «XOM» senza borsa «US» (risolto con A13).
+* 13F: depositi con valori 1.000 o 100.000 volte il vero e CUSIP inventati da un foglio di calcolo (00507V109, 110, 111...): vedi A6, A14, A15.
+* SPY Alpaca contro Yahoo: +0,59% nel 2016 e +0,39% nel 2018 (dividendo mancante, trappola 48); si usa Yahoo.

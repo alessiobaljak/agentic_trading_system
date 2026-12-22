@@ -65,7 +65,7 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 45 | Ribilanciamento dei fondi bilanciati | no | C | peggio |
 | 46 | I 212 segnali degli studi pubblicati | no | B (358 su 567 negativi) | peggio |
 | 47 | Miscele dei segnali pubblicati | no | B | peggio |
-| 48 | I portafogli dei grandi gestori | — | F (sito bloccato) | — |
+| 48 | I portafogli dei grandi gestori | no | D (le idee migliori dei gestori meno lo SPY rendono fra −4,4% e +1,4% l'anno; da sole non battono lo SPY) | non aperto |
 | 49 | Posizioni dei grandi nei futures sulla borsa | no | C | meglio della borsa |
 | 50 | Indici delle strategie con le opzioni | no | C | meglio della borsa |
 | 51 | Vendite allo scoperto di ogni giorno | no | B | peggio |
@@ -181,7 +181,7 @@ Come leggere le colonne:
   giorni fa 0,46; dove i giorni sono altri è scritto accanto «(borsa …)». 46 e 47: il dato finisce a dicembre 2025 (12 mesi). 85: fino al 30/11/2026.
 
 «004->039» vuol dire la prova 4 rifatta nella 39 con i costi misurati. Le prove 1, 2, 46, 47 hanno salvato solo le misure riassunte (sono
-nel registro; in tabella c'è solo lo Sharpe del 2016-2024, scritto nel loro `CHIUSO_2025_2026.md`), le 9, 24, 25, 44, 48, 52, 70, 72, 77, 79 non hanno risultati (dati mancanti), la 30 è una misura dei costi. Le 76-85 sono
+nel registro; in tabella c'è solo lo Sharpe del 2016-2024, scritto nel loro `CHIUSO_2025_2026.md`), le 9, 24, 25, 44, 52, 70, 72, 77, 79 non hanno risultati (dati mancanti), la 30 è una misura dei costi. Le 76-85 sono
 state aggiunte il 17 dicembre 2026 con lo stesso calcolo, dalle serie salvate nella cartella `risultati/` di ciascuna (tutte sul conto, interessi
 compresi; controlli e placebo esclusi); le 77 e 79 non hanno serie. Le righe 63, 64, 66 e 67 sono state corrette lo stesso giorno (nota sotto la tabella).
 

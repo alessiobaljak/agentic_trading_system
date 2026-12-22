@@ -125,3 +125,7 @@
 50. **Anni contati sulla somma dei giorni con fondi a leva** (142; per le crypto è l'«esame-9» del 26 novembre): `esame.py:54-56` conta l'anno come
     media × 252; con volatilità 39-68% la somma resta positiva quando il conto perde (V3 2018: conto +0,8%, composto oltre i contanti −1,1%; V1
     −3,5%). Cercare: anni vicini a zero in prove con volatilità sopra il 30%; riportare accanto il composto oltre i contanti.
+51. **Simboli riusati nell'archivio dei prezzi della 134** (trovata nella 48): sotto FI il pannello ha Frank's International fino al 2021 e Fiserv
+    solo dal 2023 (prima FISV); Fiserv 2016-2022 manca. `prova_134/pulizia.py` tiene «la serie più lunga» fra simboli e date «asof» diverse:
+    con un simbolo riusato può tenere la società sbagliata. Cercare: simboli cambiati negli anni (FISV→FI, FB→META, ecc.) e serie che saltano
+    di prezzo il giorno del cambio; controllare le prove che leggono l'archivio della 134 (134, 139, 48).

@@ -1,56 +1,85 @@
-# Prova 48: risultati (14 dicembre 2026)
+# Prova 48: le «migliori idee» dei gestori dai 13F, risultati (22 dicembre 2026)
 
 ## Riepilogo
-**Prova NON eseguita: i 13F non si sono potuti scaricare.** Il sito `www.sec.gov` risponde 403 («Request Rate Threshold Exceeded», Akamai) a ogni richiesta
-dalle 07:01 alle 08:16 UTC del 14 dicembre 2026 (circa 20 tentativi a distanza di 4 minuti, intestazione `ricerca-azioni/1.0`; anche `robots.txt` e la
-cartella EDGAR). `data.sec.gov` invece risponde 200 e OpenFIGI risponde 200. Nessun rendimento calcolato, nessuna variante registrata (nessuna riga in
-`varianti.csv`: il file non esiste). Il codice è pronto e provato su dati inventati; le letture delle regole sono chiuse in `VERIFICA.md`.
+**Non promettente.** Comprare le idee migliori dei gestori concentrati e vendere lo SPY ha reso fra -4,4% e +1,4% l'anno sul conto, contro +14,5% dello
+SPY (2016-2024). Nessuna variante passa l'esame né il criterio del proprietario. Per la regola dei 105 mesi nessuna è nemmeno «giudicabile»
+(V1-V3: 101 mesi; V4-V6: 92), ma i numeri sono lontani dalla soglia. **Il periodo chiuso non è stato aperto** (la V1, fissata prima del calcolo,
+non passa il criterio).
+
+Storia: il 14 dicembre la prova si fermò perché la SEC rispondeva 403. Oggi lo scarico è riuscito.
 
 ## La prova come è scritta e scala di tempo
-Citata da `REGOLE.md` (commit 5727c66 dal brief; `git log` sulla storia è bloccato dall'area: non verificato da me). Scala di tempo: mesi (rendimento mensile di
-fine mese), 4 ribilanci l'anno, ordine alla chiusura dopo il 46° giorno dalla fine del trimestre, 2016-2024.
+`REGOLE.md`: «Un trimestre T diventa noto il 46° giorno dopo la fine»; «Ordine al prezzo d'asta di chiusura del primo giorno di borsa aperto dopo il
+46° giorno; tenuta fino alla stessa data del trimestre dopo»; sei varianti «tutte coperte con lo SPY venduto per lo stesso valore comprato; pesi
+uguali». Quattro ribilanci l'anno; esame sui rendimenti giornalieri; 2016-2024.
 
 ## Implementazione (file, commit)
-Tutto in `stock/ricerca/prova_048/`, **non committato** (come chiesto): `scarica.py` (SEC e OpenFIGI, riprende da dove era), `prova.py` (segnale, gestori
-bravi, 6 varianti, costi, controlli, esame), `p48_esame.py` (copia mensile dell'esame di `prova_046/p46_esame.py`), `test_prova048_conto.py` (6 test, passano),
-`VERIFICA.md`. Dati in `stock/ricerca/dati/p48_13f/` (solo `log_scarica.txt`).
+Tutto in `stock/ricerca/prova_048/`, non committato: `scarica.py`, `prova.py`, `p48_esame.py`, `verifiche_prova048.py` (7 verifiche, passano;
+sostituisce `test_prova048_conto.py`), `AMBIGUITA.md`, `VERIFICA.md`. Seme: nessun caso nel calcolo (0). Dati in `dati/` (365 MB, ignorati da git);
+si leggono anche il pannello di prezzi della prova 134, i fatti EDGAR della 31 e i costi della 30.
 
 ## Varianti provate
-0 di 6. Registro: `varianti.csv` (non creato).
+6, tutte e sole quelle delle regole. `varianti.csv` ha **12 righe**: le prime 6 sono del primo calcolo, con un errore mio sui valori di borsa
+(AMBIGUITA A17); le ultime 6 sono quelle buone.
 
-## Risultati
-Nessuno. Quota di valore mappato per trimestre: non misurata (serve il 13F).
+## Risultati (dopo la correzione)
+| Variante | Mesi | Conto, annuo | Discesa | Sharpe oltre i contanti (252) | t robusto | Probabilità | Costo medio annuo | Primo calcolo (errato) |
+|---|---|---|---|---|---|---|---|---|
+| V1 20 idee | 101 | -1,2% | -21,7% | -0,60 | -1,83 | 0,03 | 0,05% | -2,1% |
+| V2 50 idee | 101 | -1,0% | -13,6% | -0,88 | -3,04 | 0,00 | 0,05% | -1,7% |
+| V3 20 idee nuove | 101 | -1,3% | -20,6% | -0,48 | -1,54 | 0,06 | 0,12% | -1,0% |
+| V4 20 idee dei bravi | 92 | +0,9% | -23,4% | -0,10 | -0,31 | 0,38 | 0,07% | +1,1% |
+| V5 50 idee dei bravi | 92 | +1,4% | -18,6% | -0,07 | -0,19 | 0,42 | 0,08% | +1,1% |
+| V6 20 acquisti dei bravi | 92 | -4,4% | -42,7% | -0,59 | -1,70 | 0,04 | 0,17% | -4,4% |
 
-## Variante migliore e sua sensibilità
-Non applicabile.
+SPY negli stessi giorni: +14,5% l'anno (+14,6% per V4-V6), discesa -33,7%. Probabilità di battere lo SPY: al massimo 0,016. Ogni variante ha diversi
+anni non positivi. Margine mai sotto il minimo (conto almeno 1,5 volte il richiesto). Volatilità 3,5-10%, beta fra -0,01 e 0,07.
+
+**Criterio del proprietario (sviluppo)**: non passa nessuna (rendimento molto sotto lo SPY; la discesa è migliore, ma non basta).
+**Periodo chiuso**: non aperto; `aperture.json` non toccato.
+
+**Lettura delle regole del 14 dicembre** (mensile, sconto N = 6): non passa nessuna; stesso esito dell'esame ufficiale.
+
+Anni del conto (V1): 2016 -0,9%, 2017 +5,5%, 2018 +1,5%, 2019 -0,7%, 2020 -2,5%, 2021 -1,4%, 2022 -6,5%, 2023 -4,5%, 2024 +0,5%.
+
+## Conti accanto (non varianti)
+| Controllo | V1 | V2 | V3 | V4 | V5 | V6 |
+|---|---|---|---|---|---|---|
+| Costi doppi, annuo | -1,2% | -1,1% | -1,5% | +0,8% | +1,4% | -4,6% |
+| Ritardo di un trimestre, annuo | +1,1% | -0,8% | +1,9% | +1,9% | +3,2% | +5,3% |
+| Correlazione mensile con la prova 47 (M1, V-A) | -0,12 | -0,13 | -0,16 | -0,10 | 0,00 | -0,41 |
+
+* V1 **senza copertura**: +13,2% l'anno, discesa -31,2%, Sharpe 0,63, t 2,16: rende meno dello SPY (+14,5%).
+* Gestori ammessi per trimestre: 1.125-2.623. Quota mappata: 84-99% (`mappa_quota.csv`).
+* Il ritardo di un trimestre non peggiora: non c'è un segnale che «sparisce»; non c'è proprio un segnale.
+
+## Variante migliore e sensibilità
+V5 (+1,4% l'anno, Sharpe -0,07): sono rumore intorno a zero. La vicina V4 fa +0,9%, stesso segnale con 20 titoli. V4 e V5 guadagnano nel 2020 e
+2022 e perdono nel 2021 (-16% e -14%).
 
 ## Anomalie e possibili errori di motore o dati
-1. Blocco 403 della SEC su tutto `www.sec.gov` per oltre un'ora e un quarto, mentre la mattina il brief dice che 3 file erano stati provati con risposta 206/200. Può essere il traffico
-   delle altre istanze (prove 49 e 50) dallo stesso indirizzo di uscita, o un blocco più lungo del solito. Non l'ho aggirato (nessuna intestazione diversa).
-2. Il pannello e i file Alpaca cominciano il 4 gennaio 2016: niente prezzi 2015. Conseguenze nelle letture 14, 17 e 22 di `VERIFICA.md`: le varianti 4-6 (gestori bravi) possono
-   cominciare solo con l'ordine del 16 maggio 2017, quindi al massimo circa 92 mesi: sotto la soglia dei 105 mesi, cioè «non si giudica» per costruzione.
-3. OpenFIGI senza chiave accetta 10 lavori per chiamata (le regole dicono 25): serve circa il 2,5 volte il tempo previsto (stima: 15-25 mila CUSIP, 1,5-2 ore).
+1. **Pannello della prova 134: Fiserv manca dal 2016 al 2022** (fusa sotto il simbolo FI con Frank's International). Da controllare per la 134 e per
+   chi usa quel pannello. Qui pesa poco: la società resta fuori.
+2. Le regole dicono «prezzi ... già in `stock/ricerca/dati/` (come la prova 31)»: quel gruppo di 1.472 titoli guarda nel futuro se si scelgono «le
+   prime 1.000» (entrano solo quelli che prima o poi sono stati fra i primi 500). Ho usato il pannello della 134 (A1). La prova 31 e chi usa quel
+   gruppo hanno lo stesso limite, da loro dichiarato.
+3. Il valore di borsa copre solo il 61-78% del valore dei gestori (più classi e società estere, `VERIFICA.md`). Visa, Berkshire e Alibaba non
+   possono mai essere «idea migliore» per il peso in eccesso.
+4. Senza A14/A15 (depositi con valori assurdi), giugno 2020 (74%) e giugno 2021 (78%) risulterebbero non mappati, e i trimestri saltati sarebbero 4 (quote misurate prima di completare la mappa con A16).
+5. La chiusura delle barre giornaliere non è il prezzo d'asta ufficiale (trappola 43).
+6. Il conto non riceve interessi sul ricavato della vendita dello SPY: con i contanti a circa 1-2% di media il rendimento sul conto salirebbe di
+   quell'ordine, ma lo Sharpe oltre i contanti li sottrae comunque. L'esito non cambia.
+7. L'errore A17 l'ho trovato dopo aver visto i primi numeri: le righe vecchie restano.
 
 ## Varianti non previste che proporrei (non eseguite)
-* Per le varianti 4-6: scaricare i prezzi del 2015 con il caricatore ufficiale (solo per la storia dei gestori, non per il rendimento giudicato) e portare l'inizio a maggio 2016.
+Nessuna. Il lato comprato rende meno dello SPY e la copertura dà circa zero: non vedo un perché forte per insistere.
 
 ## Domande aperte
-1. Si aspetta che la SEC sblocchi `www.sec.gov` (riprovare più tardi: `python3 -I stock/ricerca/prova_048/scarica.py 13f`, poi `python3 -I stock/ricerca/prova_048/prova.py`...
-   vedi sotto) o c'è un altro percorso ufficiale per i file 13F?
-2. Le varianti 4-6 partono per costruzione nel maggio 2017 (91-92 mesi): si applica comunque la regola dei 105 mesi («non giudicata») o si estende la storia dei prezzi al 2015?
-3. Il file della SEC con i depositi di ottobre-novembre 2024 (serve per l'ordine del 18 novembre 2024) non è nell'elenco «2013q2-2024q3» delle regole: lo prendo comunque (VERIFICA punto 1)?
-
-## Per riprendere
-`python3 -I stock/ricerca/prova_048/scarica.py 13f` (scarica e riduce, 46 file); `python3 -m stock.ricerca.prova_048.prova cusip`; `python3 -I stock/ricerca/prova_048/scarica.py figi`;
-`python3 -m stock.ricerca.prova_048.prova esegui`. Il codice di `prova.py` non è stato provato su dati veri (solo i test sui conti piccoli): al primo giro vanno
-controllati i nomi delle colonne dei file SEC (SUBMISSION.TSV, COVERPAGE.TSV, INFOTABLE.TSV) e dei file del 2024.
+1. La riga 48 di `stock/REGISTRO.md` va aggiornata dalla sessione principale (non l'ho toccata).
+2. Fiserv nel pannello della 134: la prova 134 (e le altre che lo usano) va rivista?
+3. Le regole non fissavano una versione per il periodo chiuso: ho preso la V1 prima del calcolo (A10). Non ha avuto effetto, perché nessuna variante
+   passa il criterio.
 
 ## Letture delle regole che ho dovuto scegliere
-Le 25 di `VERIFICA.md` (in particolare: filtro delle azioni comuni per titolo della classe; correzione del valore per deposito; peso di borsa sul totale dei valori disponibili;
-due quote mappate, soglia 85% sulla quota con simbolo OpenFIGI; 10 lavori per chiamata di OpenFIGI; universo delle 1.000 con finestra più corta nei primi mesi del 2016).
-
-## Decisioni della sessione principale sulle domande aperte (14 dicembre 2026)
-
-1. Si aspetta lo sblocco di `www.sec.gov` e si rilancia con gli stessi quattro comandi. Nessun aggiramento del blocco.
-2. Le varianti 4-6 restano «non si giudica» se hanno meno di 105 mesi: le regole non cambiano dopo averle scritte.
-3. Sì al file SEC dei depositi di ottobre-novembre 2024: contiene solo dati depositati nel 2024 (dentro il periodo di sviluppo) e serve all'ordine del 18 novembre 2024 già previsto dalle regole. È una lettura che chiude un'ambiguità prima del calcolo, non una variante nuova. Resta escluso ogni file con depositi del 2025.
+Le 25 di `VERIFICA.md` (parte A) e le 17 di `AMBIGUITA.md` (A1-A17), che dove lo dicono le sostituiscono. A13-A16 sono state decise guardando la
+quota mappata (controllo dei dati), prima di ogni rendimento; A17 dopo i primi numeri.
