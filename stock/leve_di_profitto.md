@@ -420,3 +420,24 @@ Fonti del giro: studio (Zarattini e Aziz 2023, SSRN 4416622; Zarattini, Barbon e
 * **Volatilità del fine settimana (UVXY/SVXY per giorno)**: stesso segnale delle 34, 41, 58; probabilità 0,03.
 * **Dati bloccati o a pagamento**: nessuna idea di questo giro richiede una spesa; restano a pagamento l'elenco del Russell 2000, le opzioni per titolo e le notizie datate prima del 2025. **Nessuna idea nuova richiede un dato bloccato.**
 * **Giudizio del giro**: lo spazio dei segnali su SPY e sugli eventi è saturo (dodici prove di fila senza promozione, 108-125); le due idee nuove sono le sole a rendimento sopra lo SPY per costruzione (leva 4 dentro la giornata, lato corto) e sono le sole due strade intraday che il registro non ha ancora chiuso con le barre al minuto. Se la 126 ha il lordo sotto zero anche nella lettura ottimista, la 127 si ferma senza scaricare i controlli (scritto nelle regole).
+
+## 22 dicembre 2026, mattina: giro dello scout (prove 128-133 con regole)
+Stime nostre, non misure (guadagno atteso = punti l'anno sul conto sopra lo SPY se riesce × probabilità). Nessuna soglia di stima per scartare (regola del 7 dicembre: se il dato c'è, si prova). Cercato nel registro per autore, titolo e parola (insider, dirigenti, Seyhun, revisioni, AnalystRevision, SPAC, opzioni per titolo, UNG, USO). Nessun rendimento né segnale guardato: controllata solo la risposta dei dati.
+
+**Tre fonti di dati nuove e gratuite, provate da questa macchina**: OpenInsider (acquisti dei dirigenti dal 2003, solo http; la prova 24 era ferma sulla SEC); DoltHub `post-no-preference/earnings` (stime degli analisti settimanali dal fine 2017; la 107 era ferma sul dato a pagamento); DoltHub `post-no-preference/options` (opzioni per titolo dal 2019; il 19-20 dicembre risultavano «solo a pagamento»). Non rispondono: SEC (403), EIA (403), iborrowdesk (403).
+
+| Prova | Idea (fonte) | Perché | Guadagno atteso (stima) | Regole |
+|---|---|---|---|---|
+| 128 | Acquisti dei dirigenti, gamba sopra lo SPY o al suo posto (Lakonishok e Lee 2001; Cohen, Malloy e Pomorski 2012); prende il posto della 24 | dato mai usato; società piccole, dove il conto piccolo arriva | circa 0,9 (6 punti, probabilità 0,15) | `ricerca/prova_128/REGOLE.md` |
+| 129 | Più SPY quando tanti dirigenti comprano insieme (Seyhun 1988, 1992) | evento raro e grande, compra dove altri sono costretti a vendere; lettura sul 2008 | circa 0,5 (3 punti, probabilità 0,15) | `ricerca/prova_129/REGOLE.md` |
+| 130 | Revisioni delle stime degli analisti (Chan, Jegadeesh e Lakonishok 1996) | dato mai usato; reazione lenta; già nel blocco della 46 in altra forma | circa 0,4 (4 punti, probabilità 0,10) | `ricerca/prova_130/REGOLE.md` |
+| 131 | SPAC sotto il valore del deposito (Gahng, Ritter e Zhang 2023) | pavimento sul prezzo: la sola del giro che può essere positiva ogni anno, 2022 compreso; da sola difficilmente batte lo SPY | circa 0,4 (2-3 punti, probabilità 0,15) | `ricerca/prova_131/REGOLE.md` |
+| 132 | Opzioni di ogni azione (Xing, Zhang e Zhao 2010; Cremers e Weinbaum 2010) | dato mai usato; solo 2019-2024 | circa 0,35 (5 punti, probabilità 0,07) | `ricerca/prova_132/REGOLE.md` |
+| 133 | Fondo a 12 scadenze contro fondo a una scadenza, gas e petrolio (Erb e Harvey 2006; Mou 2011) | non dipende dalla borsa; la curva senza i futures; UNL sottile | circa 0,2 (2 punti, probabilità 0,10) | `ricerca/prova_133/REGOLE.md` |
+
+**Scartate o in coda (motivo)**
+* **Notizie datate (archivio FNSPID su Hugging Face, non provato)**: esiste forse la storia 2009-2023 delle notizie per titolo; prima va controllata copertura e data vera. In coda.
+* **Vendita allo scoperto delle piccole azioni esplose in un giorno** (forum): il prestito su Alpaca quasi non c'è (prove 021, 109); senza il dato storico di prestabilità (iborrowdesk 403) non si giudica.
+* **Curva dei futures sulla volatilità (corto VXX, lungo VIXM)**: stesso segnale di 34, 41 e 58. In coda.
+* **Offerte di riacquisto con precedenza ai piccoli lotti** (forum): l'elenco sta nei documenti SEC, bloccati.
+* Video (tre ricerche su youtube.com il 22 dicembre: SPAC, acquisti dei dirigenti, revisioni delle stime): nessuna regola completa di entrata e uscita, nessuna regola presa da lì (per esempio `youtube.com/watch?v=ltYQnEgPnq4`, SPAC; `youtube.com/watch?v=GcoTiTBrYMY`, «Following the Insiders»).
