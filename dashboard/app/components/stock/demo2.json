@@ -1,14 +1,14 @@
 {
- "aggiornato": "2026-12-22T14:56-05:00",
+ "aggiornato": "2026-12-22T15:33-05:00",
  "primo_giro": false,
  "messaggio": null,
- "ultimo_giro": "2026-12-21",
- "prossimo_giro": "2026-12-22",
+ "ultimo_giro": "2026-12-22",
+ "prossimo_giro": "2026-12-23",
  "conto": {
-  "valore": 100000.0,
-  "parti": 50000.0,
+  "valore": 99870.72,
+  "parti": 49871.15,
   "partenza_parti": 50000.0,
-  "contanti_non_usati": 50000.0
+  "contanti_non_usati": 49999.57
  },
  "parti": [
   {
@@ -17,14 +17,14 @@
    "nome": "Le feste di borsa",
    "simbolo": "SPY",
    "partenza": 10000.0,
-   "valore": 10000.0,
-   "guadagno": 0.0,
-   "guadagno_pct": 0.0,
-   "quote": 13.6793,
+   "valore": 9957.05,
+   "guadagno": -42.95,
+   "guadagno_pct": -0.43,
+   "quote": 27.359,
    "dentro": true,
    "voluta_dentro": true,
-   "prezzo": 731.02,
-   "prezzo_del": "2026-12-21",
+   "prezzo": 727.88,
+   "prezzo_del": "2026-12-22",
    "ferma": false,
    "prossima": {
     "regola": "Lo SPY dai 5 giorni di borsa prima di una festa ai 5 dopo.",
@@ -38,19 +38,19 @@
    "nome": "La paura a breve (VIX a 9 giorni)",
    "simbolo": "SPY",
    "partenza": 10000.0,
-   "valore": 10000.0,
-   "guadagno": 0.0,
-   "guadagno_pct": 0.0,
-   "quote": 13.6793,
+   "valore": 9957.05,
+   "guadagno": -42.95,
+   "guadagno_pct": -0.43,
+   "quote": 27.359,
    "dentro": true,
    "voluta_dentro": true,
-   "prezzo": 731.02,
-   "prezzo_del": "2026-12-21",
+   "prezzo": 727.88,
+   "prezzo_del": "2026-12-22",
    "ferma": false,
    "prossima": {
     "regola": "Ogni giorno: SPY se ieri il VIX a 9 giorni non superava il VIX, fuori se lo superava.",
-    "testo": "Controlla ogni giorno alle 15:40; il prossimo giro è martedì 22/12/2026.",
-    "data": "2026-12-22"
+    "testo": "Controlla ogni giorno alle 15:40; il prossimo giro è mercoledì 23/12/2026.",
+    "data": "2026-12-23"
    }
   },
   {
@@ -59,14 +59,14 @@
    "nome": "L'incertezza dai giornali",
    "simbolo": "SPY",
    "partenza": 10000.0,
-   "valore": 10000.0,
-   "guadagno": 0.0,
-   "guadagno_pct": 0.0,
-   "quote": 13.6793,
+   "valore": 9957.05,
+   "guadagno": -42.95,
+   "guadagno_pct": -0.43,
+   "quote": 27.359,
    "dentro": true,
    "voluta_dentro": true,
-   "prezzo": 731.02,
-   "prezzo_del": "2026-12-21",
+   "prezzo": 727.88,
+   "prezzo_del": "2026-12-22",
    "ferma": false,
    "prossima": {
     "regola": "Una volta a settimana: fuori dallo SPY per una settimana se l'incertezza nei giornali è salita molto.",
@@ -118,6 +118,15 @@
   }
  ],
  "ordini": [
+  {
+   "data": "2026-12-22",
+   "ora_ny": "15:32",
+   "simbolo": "SPY",
+   "lato": "compra",
+   "quantita": 41.0392,
+   "prezzo": 727.88,
+   "stato": "eseguito"
+  },
   {
    "data": "2026-12-21",
    "ora_ny": "15:33",
