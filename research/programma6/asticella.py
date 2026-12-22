@@ -589,6 +589,11 @@ def serie_programma7() -> dict:
         if f.exists():
             d = pd.read_csv(f, index_col=0)
             out[f"289 {v}"] = (1 + d["rendimento"]).groupby(_lunedi(d.index)).prod() - 1
+    for v in ("IL-A", "IL-B", "IL-C"):                                        # 293: i due lati di F5 inclinati con il clima del mercato
+        f = p7 / "risultati_duecentonovantatreesima" / f"giorni_{v}.csv.gz"    # (22 dicembre; sviluppo), settimane composte
+        if f.exists():
+            d = pd.read_csv(f, index_col=0)
+            out[f"293 {v}"] = (1 + d["rendimento"]).groupby(_lunedi(d.index)).prod() - 1
     # >>> libreria
     for v in ("A", "B", "C"):                                          # 222: l'illusione del prezzo basso (13 dicembre; sviluppo fino al
         f = p7 / "risultati_duecentoventiduesima" / f"settimane_{v}.csv.gz"  # 2024; i riferimenti non contano)

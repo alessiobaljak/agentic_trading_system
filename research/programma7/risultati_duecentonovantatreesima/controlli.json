@@ -1,0 +1,12 @@
+{
+ "F5": {
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 4.440892098500626e-16,
+  "regge": true
+ },
+ "F5T": {
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 2.220446049250313e-16,
+  "regge": true
+ }
+}
