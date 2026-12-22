@@ -1044,6 +1044,9 @@ Lunedì 21 dicembre 71,78 dollari contro 16,30 a mercato (0,46% del conto), il 1
 (`research/miglioramenti/misure_f5/controllo_codice_22dic.md`, gate2 A19). Per G1 e G1 neutra i limite convengono. Da misurare su tutti i lunedì prima di
 proporre F5 a mercato (tocca il percorso degli ordini: revisore e ok del proprietario). Da capire anche la moneta venduta in più di F5 nel bot il 21 dicembre (51
 contro 50) e il buco di G1 contro la ricerca (gate2 A26), misurando alle stesse ore.
+**Misurato lo stesso giorno** (tutte le righe «ordini limite» dei registri in `ops/results/`): F5 6 lunedì, 114,04 dollari contro 65,77 a mercato, ma peggio in 2
+lunedì su 6 (14 e 21 dicembre) e meglio negli altri 4; G1 41 notti 72,94 contro 125,49; G11 41 notti 121,48 contro 176,14; G1 neutra 40 notti 91,12 contro 120,38. In tutto i
+limite hanno risparmiato circa 88 dollari su 128 giri, e perdono in 23. **Non si cambia**: sei lunedì sono pochi e la perdita viene da un giorno solo; si riguarda ogni lunedì.
 
 ### P51. Vercel ha fermato le pubblicazioni della dashboard per 24 ore (19 dicembre 2026)
 Il commit 6814326 (le tre strategie nuove del paper nella dashboard) ha lo stato di Vercel «Deployment rate limited — retry in 24 hours» (20:56 UTC);

@@ -16,3 +16,4 @@ Controllo del 22 dicembre, 07:00 UTC, fra il codice di prima delle versioni con 
 5. **Trovato guardando** (problema A19 di gate2): lunedì 21 gli ordini limite di F5 sono costati 71,78 dollari contro 16,30 comprando tutto subito a mercato (9 su 65
    non eseguiti nell'ora); il 14 dicembre 29,76 contro 18,18. Dall'inizio 122,92 contro 96,62. La regola è la stessa di prima, non viene dalle versioni nuove.
 6. Il 21 dicembre la ricerca ha 50 monete per F5 e il bot 51 (una venduta in più nel bot): le comprate sono uguali, le vendute maggiori pesano il 4,5% in meno. Da capire quale.
+7. Il punto 5 misurato su tutti i giri nei registri: i limite di F5 vanno meglio in 4 lunedì su 6 e peggio il 14 e il 21 dicembre; su G1, G11 e G1 neutra (122 notti) risparmiano. Non si cambia (backlog P53).
