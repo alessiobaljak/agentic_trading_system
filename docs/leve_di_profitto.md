@@ -118,6 +118,9 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   1.000**, la più alta fra quelle aperte. Insieme: prova 290 (smettere di aspettare il prezzo quando scappa, circa 3) e prova 289 (tendenza relativa, circa 10).
   **Esito: tutte e tre no.** I minuti del bot non costano niente a F5 e 0,6 punti l'anno a F5 con la tendenza (nel rumore); aspettare il prezzo un'ora resta il modo più economico; il vantaggio della
   tendenza su F5 viene dal clima del mercato, non dalla singola moneta.
+  **Corretto la sera**: «viene dal clima» non vuol dire che F5 con la tendenza segue il mercato. Sul 2021-2024 (serie della prova 278) la correlazione settimanale con Bitcoin è −0,14, e il
+  guadagno medio per settimana è +5,5% quando Bitcoin perde più del 5% e +0,65% quando ne guadagna più del 5% (F5: +4,4% e +1,3%). Vuol dire solo che la tendenza va misurata sul prezzo della
+  moneta com'è: togliendo il movimento del mercato il filtro smette di funzionare.
 
 ## La tabella, in ordine di guadagno atteso
 
