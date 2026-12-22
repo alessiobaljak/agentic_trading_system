@@ -37,3 +37,12 @@ Solo fino al 31 dicembre 2024 (`research/VAULT.md`). La famiglia della tendenza 
 
 ## 7. Conto delle prove e consegna
 Famiglia nuova «spostare i due lati del funding con il clima», 3 varianti. `duecentonovantatreesima.py`, `RISULTATI_DUECENTONOVANTATREESIMA.md`, `risultati_duecentonovantatreesima/` (serie di ogni variante e dei controlli), `research/trials/duecentonovantatreesima.csv`. A schermo al massimo 20 righe. Prima del calcolo la verifica di strategy-researcher chiude le ambiguità.
+
+## Chiuso prima del calcolo (sessione principale, 22 dicembre 2026, 20:29 UTC; verifica in `verifica_duecentonovantatreesima.md`)
+Le sedici scelte della verifica sono accettate tutte, prima di vedere qualunque rendimento. Le principali:
+1. IL-A: tutte le monete dell'universo della settimana, senza 20 chiusure fuori dal conto, «sopra» in senso stretto. IL-B: l'indice della prova 289 con la media dei 20 giorni, domenica compresa; pari = 1/3.
+   IL-C: nC e nV sono le monete con peso dopo il filtro; se la regola dei 5 spegne il filtro contano tutte.
+2. Pesi: lato comprato × 2q, venduto × 2(1−q), poi × 1,5; le spese del cambio di q le conta il motore. Nessun taglio al 90% per moneta: si riporta quante volte succede.
+3. Inclinazione ferma: q = la media del 2022-2024, motore con lo stop. Settimane spostate: le 156 del 2022-2024 ruotate da 4 a 152, netto settimanale senza stop, con la variante vera ricalcolata allo stesso modo.
+4. I punti 1-5 dell'esame come nella prova 289; il motore si importa dalle prove 257 e 275.
+Cancello 0 passato in verifica: esposizione netta media 129 punti (IL-A), 100 (IL-B), 62 (IL-C), soglia 30.
