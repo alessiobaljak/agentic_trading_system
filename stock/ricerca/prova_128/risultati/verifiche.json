@@ -1,0 +1,74 @@
+{
+ "niente dopo il 31/12/2024": {
+  "ok": true,
+  "nota": "2024-12-31"
+ },
+ "periodo chiuso non aperto": {
+  "ok": true,
+  "nota": ""
+ },
+ "nessuna colonna di rendimenti futuri salvata": {
+  "ok": true,
+  "nota": "['X', 'Filing Date', 'Trade Date', 'Ticker', 'Company Name', 'Insider Name', 'Title', 'Trade Type', 'Price', 'Qty', 'Owned', 'ΔOwn', 'Value', 'url_sec']"
+ },
+ "ogni ingresso ha un evento depositato un giorno prima": {
+  "ok": true,
+  "nota": "0"
+ },
+ "mai più di 30 posizioni": {
+  "ok": true,
+  "nota": "30"
+ },
+ "chi entra resta almeno H giorni (salvo titoli spariti e fine periodo)": {
+  "ok": true,
+  "nota": "0"
+ },
+ "eventi fino al 30/6/2020 uguali anche senza i depositi successivi": {
+  "ok": true,
+  "nota": "22759 contro 22759"
+ },
+ "V3: posizioni fino al taglio non dipendono dagli eventi dopo": {
+  "ok": true,
+  "nota": ""
+ },
+ "V6: posizioni fino al taglio non dipendono dagli eventi dopo": {
+  "ok": true,
+  "nota": ""
+ },
+ "filtro dell'universo: senza i prezzi dopo il 28/6/2019 non cambia": {
+  "ok": true,
+  "nota": ""
+ },
+ "V1 senza costi rifatta a parte: scarto dell'annuo entro 0,5 punti": {
+  "ok": true,
+  "nota": "0.0763 contro 0.0763"
+ },
+ "debito V3 a posti pieni = 40% al 6,75%/360": {
+  "ok": true,
+  "nota": "7.499999999999998e-05"
+ },
+ "prestito V3 a posti pieni = 40% al 3%/360": {
+  "ok": true,
+  "nota": "3.3333333333333335e-05"
+ },
+ "la serie salvata di V3 si ricalcola uguale": {
+  "ok": true,
+  "nota": ""
+ },
+ "primo giorno: solo il costo di entrata": {
+  "ok": true,
+  "nota": "-0.0002"
+ },
+ "V3 senza titoli = SPY (IWM dei posti vuoti e corto si compensano)": {
+  "ok": true,
+  "nota": ""
+ },
+ "registro completo": {
+  "ok": true,
+  "nota": "25 righe"
+ },
+ "tre casi veri rifatti dai moduli e dai prezzi": {
+  "ok": true,
+  "nota": ""
+ }
+}

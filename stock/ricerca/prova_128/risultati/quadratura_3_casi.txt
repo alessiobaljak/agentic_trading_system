@@ -1,0 +1,26 @@
+## Caso normale: IRET (combacia)
+  deposito 2018-12-17 17:50:48  Kirchmann John (EVP, CFO)  $5.22 x +19,995 = +$104,465
+  deposito 2018-12-18 17:36:23  Hall Linda J. (Dir)  $5.15 x +4,000 = +$20,600
+  deposito 2018-12-20 16:35:56  Decker Mark Okey Jr (Pres, CEO, CIO)  $5.20 x +5,000 = +$25,984
+  deposito 2018-12-27 15:28:57  Schissel John A (Dir)  $4.91 x +2,500 = +$12,265
+  deposito 2018-12-27 15:31:33  Caira Jeffrey (Dir)  $4.97 x +2,193 = +$10,895
+  deposito 2019-01-03 18:04:05  Dance Michael T (Dir)  $47.32 x +1,000 = +$47,320
+  deposito 2019-01-03 18:06:02  Twinem Mary J (Dir)  $48.43 x +1,025 = +$49,641
+  persone 7, totale 271,170 $; ultima chiusura nota 50.82 $, mediana 20 giorni 4.4 milioni
+  ingresso alla chiusura del 2019-01-04 (rettificata 32.9700); eventi mentre è dentro 1, ultimo del 2019-01-03
+  uscita 2019-04-05 (attesa 2019-04-05; 63 giorni di borsa; sparito: False); rendimento a mano +0.1850, nel conto +0.1850
+
+## Caso allungata: BRG (combacia)
+  deposito 2021-02-26 17:18:19  Kamfar Ramin (COB, CEO)  $22.50 x +1,460 = +$32,850
+  deposito 2021-03-22 17:00:28  Vohs Christopher J. (CFO)  $22.50 x +5,000 = +$112,500
+  deposito 2021-03-22 17:01:11  Kamfar Ramin (COB, CEO)  $22.50 x +489 = +$11,003
+  persone 2, totale 156,353 $; ultima chiusura nota 11.08 $, mediana 20 giorni 3.8 milioni
+  ingresso alla chiusura del 2021-03-23 (rettificata 10.4100); eventi mentre è dentro 2, ultimo del 2021-03-23
+  uscita 2021-06-23 (attesa 2021-06-23; 64 giorni di borsa; sparito: False); rendimento a mano -0.0855, nel conto -0.0855
+
+## Caso titolo sparito: XL (combacia)
+  deposito 2016-05-02 17:15:17  Porrino Peter R (CFO)  $32.93 x +15,300 = +$503,753
+  deposito 2016-05-03 16:31:24  Hendrick Gregory (CEO, XL Reinsurance)  $32.43 x +8,000 = +$259,408
+  persone 2, totale 763,161 $; ultima chiusura nota 32.50 $, mediana 20 giorni 66.3 milioni
+  ingresso alla chiusura del 2016-05-04 (rettificata 30.7900); eventi mentre è dentro 2, ultimo del 2016-05-04
+  uscita 2016-07-22 (attesa 2016-07-22; 55 giorni di borsa; sparito: True); rendimento a mano +0.0188, nel conto +0.0188
