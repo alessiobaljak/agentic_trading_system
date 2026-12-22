@@ -110,3 +110,7 @@
     dei due elenchi); ET è passato alla borsa del Texas (TXSE), fuori dal filtro `BORSE`. Delle 500 più scambiate ne mancano dal 13,6% (2016) al 3,9%
     (2024). Tocca `dati_comuni.elenco_titoli`, `universo_mensile` e chi li usa (la 13 nel paper). Cercare: simboli presi da un elenco del broker
     invece che dalle barre; rimedio della 134: chiedere le barre di tutti i simboli da 1 a 4 lettere e legare ogni simbolo alla società giusta.
+48. **Dividendi e chiusure dei fondi su Alpaca** (141, controllo del 22 dicembre): ad Alpaca mancano distribuzioni (DBMF 27/12/2019: 0,036 $ contro
+    2,29 $ di Yahoo; SPY 18/3/2016); BTAL 2024 manca dall'elenco delle operazioni ma è nella rettifica dei prezzi; a marzo 2020 le chiusure
+    differiscono da Yahoo fino a 2,7% su SPY, 2,0% su SSO e 13,2% su UPRO; DBMF ha barre senza scambi (46 nel 2019, 55 nel 2020). Cercare: fondi presi
+    da Alpaca senza un confronto con Yahoo anno per anno su dividendi e chiusure.
