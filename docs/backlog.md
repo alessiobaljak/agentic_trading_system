@@ -1039,6 +1039,12 @@ C417 due avvisi la domenica con testi su G1; C418 il blocco 418 non è condiviso
 Firebase non risponde; C422 da bloccato due letture ogni 30 secondi e il «chiudi tutto» vale solo a conto vuoto. Dal primo giro: la ripartenza dopo lo stop non
 è quella della prova (C352); gli stop di sabato e domenica nella prova ripartono una settimana dopo.
 
+### P53. Gli ordini limite di F5 il lunedì costano più del mercato (22 dicembre 2026)
+Lunedì 21 dicembre 71,78 dollari contro 16,30 a mercato (0,46% del conto), il 14 dicembre 29,76 contro 18,18; dall'inizio 122,92 contro 96,62
+(`research/miglioramenti/misure_f5/controllo_codice_22dic.md`, gate2 A19). Per G1 e G1 neutra i limite convengono. Da misurare su tutti i lunedì prima di
+proporre F5 a mercato (tocca il percorso degli ordini: revisore e ok del proprietario). Da capire anche la moneta venduta in più di F5 nel bot il 21 dicembre (51
+contro 50) e il buco di G1 contro la ricerca (gate2 A26), misurando alle stesse ore.
+
 ### P51. Vercel ha fermato le pubblicazioni della dashboard per 24 ore (19 dicembre 2026)
 Il commit 6814326 (le tre strategie nuove del paper nella dashboard) ha lo stato di Vercel «Deployment rate limited — retry in 24 hours» (20:56 UTC);
 l'ultima pubblicazione riuscita è b7f205a (20:13 UTC). Il piano gratuito ha un tetto di pubblicazioni al giorno, e il branch riceve decine di push al
