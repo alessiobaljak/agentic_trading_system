@@ -1,19 +1,19 @@
 # Prova 255, la misura: monete che entrano nella lista di tendenza di CoinGecko
 
-Regole: `research/programma7/DUECENTOCINQUANTACINQUESIMA.md`. Script: `research/notizie/tendenza_coingecko_misura.py` (legge gli eventi da `tendenza_coingecko_lettura.py`). Generato il 2026-12-21 04:25 UTC. Seme 0.
+Regole: `research/programma7/DUECENTOCINQUANTACINQUESIMA.md`. Script: `research/notizie/tendenza_coingecko_misura.py` (legge gli eventi da `tendenza_coingecko_lettura.py`). Generato il 2026-12-22 04:25 UTC. Seme 0.
 
 **Giudizio: IN CORSO (0 casi con le 72 ore complete: il giudizio comincia da 30).**
 
-* Eventi validi (ora vera dal 18 dicembre 2026): 26; scartati dalla lettura (senza perpetuo, ambigui, esclusi): 8; abbinati 18.
-* Ammessi dopo il volume (almeno 5 milioni di USDT nelle 24 ore prima): 10; scartati (volume basso o perpetuo non attivo): 5; in attesa dei file del volume: 3; in attesa del commit: 0.
+* Eventi validi (ora vera dal 18 dicembre 2026): 34; scartati dalla lettura (senza perpetuo, ambigui, esclusi): 9; abbinati 25.
+* Ammessi dopo il volume (almeno 5 milioni di USDT nelle 24 ore prima): 13; scartati (volume basso o perpetuo non attivo): 5; in attesa dei file del volume: 7; in attesa del commit: 0.
 * Soglia del t (punto 9): 30 casi 2.76, 40 casi 2.57, 50 casi 2.41, 60 casi 2.28 (da 60 in su 2,28). Il verso serve con media netta a 72 ore almeno +1%, direzione giusta almeno 55% e t (il più basso fra t sui casi e t con i giorni insieme) sopra soglia.
 
 ## Per orizzonte e per verso (casi ammessi con l'orizzonte completo; netto = segno del verso, meno Bitcoin, meno spese, funding vero)
 
 | ore | verso | casi | media netta | t sui casi | giorni | t con i giorni insieme | direzione giusta | serve |
 |---|---|---|---|---|---|---|---|---|
-| 24 | su | 4 | +0.15% | 0.09 | 1 | n/d | 3/4 (+75%) | - |
-| 24 | giù | 4 | -0.43% | -0.26 | 1 | n/d | 1/4 (+25%) | - |
+| 24 | su | 8 | -3.99% | -0.98 | 2 | -0.96 | 4/8 (+50%) | - |
+| 24 | giù | 8 | +3.71% | 0.91 | 2 | 0.90 | 4/8 (+50%) | - |
 | 72 (principale) | su | 0 | n/d | n/d | 0 | n/d | n/d | no |
 | 72 (principale) | giù | 0 | n/d | n/d | 0 | n/d | n/d | no |
 | 168 | su | 0 | n/d | n/d | 0 | n/d | n/d | - |
@@ -52,18 +52,25 @@ Non calcolati in questa versione: la quota degli eventi nel lato venduto di G1 q
 | 12-18 08:25 | EGLD | EGLDUSDT | 2 | 270 | 166.8 mln | 12-18 10:00 | +2.31% | n/c | n/c | n/c | funding stimato |
 | 12-18 12:23 | FIL | FILUSDT | 14 | 104 | 128.5 mln | 12-18 14:00 | +2.88% | n/c | n/c | n/c | funding stimato |
 | 12-18 20:23 | GALA | GALAUSDT | 2 | 349 | 36.8 mln | 12-18 22:00 | -4.54% | n/c | n/c | n/c | funding stimato |
-| 12-19 04:23 | BLESS | BLESSUSDT | 10 | 769 | 254.1 mln | 12-19 06:00 | n/c | n/c | n/c | n/c |  |
+| 12-19 04:23 | BLESS | BLESSUSDT | 10 | 769 | 254.1 mln | 12-19 06:00 | -0.54% | n/c | n/c | n/c | funding stimato |
 | 12-19 04:23 | PHA | PHAUSDT | 14 | 679 | 1.7 mln | 12-19 06:00 | n/c | n/c | n/c | n/c | scartato: volume sotto 5 milioni o perpetuo non attivo |
 | 12-19 06:17 | LUNC | 1000LUNCUSDT | 15 | 141 | 2.2 mln | 12-19 08:00 | n/c | n/c | n/c | n/c | scartato: volume sotto 5 milioni o perpetuo non attivo |
-| 12-19 08:22 | SHIB | 1000SHIBUSDT | 13 | 42 | 20.1 mln | 12-19 10:00 | n/c | n/c | n/c | n/c |  |
-| 12-19 12:24 | MMT | MMTUSDT | 12 | 445 | 368.8 mln | 12-19 14:00 | n/c | n/c | n/c | n/c |  |
+| 12-19 08:22 | SHIB | 1000SHIBUSDT | 13 | 42 | 20.1 mln | 12-19 10:00 | -1.80% | n/c | n/c | n/c | funding stimato |
+| 12-19 12:24 | MMT | MMTUSDT | 12 | 445 | 368.8 mln | 12-19 14:00 | -31.89% | n/c | n/c | n/c | funding stimato |
 | 12-19 16:23 | RAY | RAYUSDT | 13 | 114 | 0.0 mln | 12-19 18:00 | n/c | n/c | n/c | n/c | scartato: volume sotto 5 milioni o perpetuo non attivo |
-| 12-19 16:23 | MORPHO | MORPHOUSDT | 14 | 58 | 19.2 mln | 12-19 18:00 | n/c | n/c | n/c | n/c |  |
+| 12-19 16:23 | MORPHO | MORPHOUSDT | 14 | 58 | 19.2 mln | 12-19 18:00 | +1.71% | n/c | n/c | n/c | funding stimato |
 | 12-20 00:22 | USELESS | USELESSUSDT | 9 | 210 | 74.3 mln | 12-20 02:00 | n/c | n/c | n/c | n/c |  |
 | 12-20 00:22 | JELLYJELLY | JELLYJELLYUSDT | 12 | 607 | 114.1 mln | 12-20 02:00 | n/c | n/c | n/c | n/c |  |
-| 12-20 04:23 | ATOM | ATOMUSDT | 8 | 91 | n/d | 12-20 06:00 | n/c | n/c | n/c | n/c | in attesa del file del volume |
-| 12-20 04:23 | VET | VETUSDT | 11 | 101 | n/d | 12-20 06:00 | n/c | n/c | n/c | n/c | in attesa del file del volume |
-| 12-20 06:17 | AKE | AKEUSDT | 13 | 929 | n/d | 12-20 08:00 | n/c | n/c | n/c | n/c | in attesa del file del volume |
+| 12-20 04:23 | ATOM | ATOMUSDT | 8 | 91 | 7.2 mln | 12-20 06:00 | n/c | n/c | n/c | n/c |  |
+| 12-20 04:23 | VET | VETUSDT | 11 | 101 | 27.0 mln | 12-20 06:00 | n/c | n/c | n/c | n/c |  |
+| 12-20 06:17 | AKE | AKEUSDT | 13 | 929 | 19.6 mln | 12-20 08:00 | n/c | n/c | n/c | n/c |  |
+| 12-21 12:22 | HOME | HOMEUSDT | 5 | 565 | n/d | 12-21 14:00 | n/c | n/c | n/c | n/c | in attesa del file del volume |
+| 12-21 12:22 | S | SUSDT | 12 | 214 | n/d | 12-21 14:00 | n/c | n/c | n/c | n/c | in attesa del file del volume |
+| 12-21 16:22 | APT | APTUSDT | 13 | 117 | n/d | 12-21 18:00 | n/c | n/c | n/c | n/c | in attesa del file del volume |
+| 12-22 00:23 | BTT | BTTUSDT | 3 | 104 | n/d | 12-22 02:00 | n/c | n/c | n/c | n/c | in attesa del file del volume |
+| 12-22 00:23 | TAC | TACUSDT | 13 | 604 | n/d | 12-22 02:00 | n/c | n/c | n/c | n/c | in attesa del file del volume |
+| 12-22 04:23 | HBAR | HBARUSDT | 7 | 38 | n/d | 12-22 06:00 | n/c | n/c | n/c | n/c | in attesa del file del volume |
+| 12-22 04:23 | XVG | XVGUSDT | 14 | 631 | n/d | 12-22 06:00 | n/c | n/c | n/c | n/c | in attesa del file del volume |
 
 ## Come ho letto le regole (scelte da controllare)
 

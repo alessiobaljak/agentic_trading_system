@@ -1,10 +1,10 @@
 # Prova 255, la lettura: prime entrate nella lista di tendenza di CoinGecko
 
-Generato il 2026-12-21 04:25 UTC da `research/notizie/tendenza_coingecko_lettura.py`. Regole: `research/programma7/DUECENTOCINQUANTACINQUESIMA.md`. Dato: `research/notizie/archivio/tendenze.csv`.
+Generato il 2026-12-22 04:25 UTC da `research/notizie/tendenza_coingecko_lettura.py`. Regole: `research/programma7/DUECENTOCINQUANTACINQUESIMA.md`. Dato: `research/notizie/archivio/tendenze.csv`.
 
-* Giri letti: 338, dal 2026-10-31 16:23 al 2026-12-21 04:21 UTC.
-* Prime entrate in tutto il dato (solo conteggio, nessun prezzo): 380. Con l'ora vera prima del 18 dicembre 2026: 354 (periodo non guardato: non si usano per nessun rendimento).
-* **Eventi validi dal 2026-12-18: 26** (abbinati a un perpetuo: 18, scartati: 8, di cui ambigui: 0).
+* Giri letti: 345, dal 2026-10-31 16:23 al 2026-12-22 04:20 UTC.
+* Prime entrate in tutto il dato (solo conteggio, nessun prezzo): 388. Con l'ora vera prima del 18 dicembre 2026: 354 (periodo non guardato: non si usano per nessun rendimento).
+* **Eventi validi dal 2026-12-18: 34** (abbinati a un perpetuo: 25, scartati: 9, di cui ambigui: 0).
 * Prime entrate non ancora nel commit (senza ora vera, non contate): 0.
 * Fonte dell'ora del commit: storia vera del repository (gh api).
 
@@ -15,10 +15,13 @@ Generato il 2026-12-21 04:25 UTC da `research/notizie/tendenza_coingecko_lettura
 | 2026-12-18 | 11 | 6 | 5 |
 | 2026-12-19 | 9 | 7 | 2 |
 | 2026-12-20 | 6 | 5 | 1 |
+| 2026-12-21 | 4 | 3 | 1 |
+| 2026-12-22 | 4 | 4 | 0 |
 
 ## Righe scritte in questo giro
 
-* 2026-12-20: 2 nuove
+* 2026-12-21: 4 nuove
+* 2026-12-22: 4 nuove
 
 ## Come ho letto le regole (scelte da controllare)
 

@@ -1,14 +1,14 @@
 {
  "regole": "research/programma7/DUECENTOCINQUANTACINQUESIMA.md",
  "seme": 0,
- "generato": "2026-12-21T04:25:41+00:00",
+ "generato": "2026-12-22T04:25:09+00:00",
  "fonte_ora_commit": "storia vera del repository (gh api)",
  "giudizio": "IN CORSO (0 casi con le 72 ore complete: il giudizio comincia da 30)",
- "eventi_validi_dal_18_dicembre": 26,
- "scartati_dalla_lettura": 8,
- "ammessi": 10,
+ "eventi_validi_dal_18_dicembre": 34,
+ "scartati_dalla_lettura": 9,
+ "ammessi": 13,
  "scartati_volume_o_non_attivi": 5,
- "in_attesa_dei_file_del_volume": 3,
+ "in_attesa_dei_file_del_volume": 7,
  "in_attesa_commit": 0,
  "soglie_t": {
   "30": 2.76,
@@ -19,28 +19,28 @@
  "per_orizzonte_ore": {
   "24": {
    "su": {
-    "n": 4,
-    "media": 0.0015034445749063825,
-    "dev": 0.03374064606738864,
-    "t": 0.08911771113710282,
-    "giuste": 3,
-    "quota_giuste": 0.75,
-    "giorni": 1,
-    "t_giorni": null,
-    "t_minimo": null,
-    "soglia_t": 3.8873769359850905
+    "n": 8,
+    "media": -0.03990133436735745,
+    "dev": 0.11528782072969665,
+    "t": -0.9789240157709946,
+    "giuste": 4,
+    "quota_giuste": 0.5,
+    "giorni": 2,
+    "t_giorni": -0.96368910513922,
+    "t_minimo": -0.9789240157709946,
+    "soglia_t": 3.5365867661052355
    },
    "giù": {
-    "n": 4,
-    "media": -0.004303444574906381,
-    "dev": 0.03374064606738864,
-    "t": -0.25508963677288865,
-    "giuste": 1,
-    "quota_giuste": 0.25,
-    "giorni": 1,
-    "t_giorni": null,
-    "t_minimo": null,
-    "soglia_t": 3.8873769359850905
+    "n": 8,
+    "media": 0.037101334367357436,
+    "dev": 0.11528782072969664,
+    "t": 0.9102298909348804,
+    "giuste": 4,
+    "quota_giuste": 0.5,
+    "giorni": 2,
+    "t_giorni": 0.896064061085624,
+    "t_minimo": 0.896064061085624,
+    "soglia_t": 3.5365867661052355
    }
   },
   "72": {
@@ -502,7 +502,23 @@
    "nota_volume": "ok",
    "ingresso": "2026-12-19T06:00:00+00:00",
    "misure": {
-    "24": null,
+    "24": {
+     "moneta": -0.016338213770718535,
+     "bitcoin": -0.012338344781416155,
+     "funding_moneta": 0.00014676125000000003,
+     "funding_bitcoin": 0.00015463500000000003,
+     "funding_stimato": true,
+     "su": {
+      "lordo": -0.00399986898930238,
+      "netto": -0.00539199523930238,
+      "netto_senza_funding_bitcoin": -0.00554663023930238
+     },
+     "giù": {
+      "lordo": 0.00399986898930238,
+      "netto": 0.0025919952393023797,
+      "netto_senza_funding_bitcoin": 0.0027466302393023795
+     }
+    },
     "72": null,
     "168": null
    },
@@ -552,7 +568,23 @@
    "nota_volume": "ok",
    "ingresso": "2026-12-19T10:00:00+00:00",
    "misure": {
-    "24": null,
+    "24": {
+     "moneta": -0.029501782349340533,
+     "bitcoin": -0.012978127910480142,
+     "funding_moneta": 0.0003,
+     "funding_bitcoin": 0.0002548025,
+     "funding_stimato": true,
+     "su": {
+      "lordo": -0.01652365443886039,
+      "netto": -0.01796885193886039,
+      "netto_senza_funding_bitcoin": -0.01822365443886039
+     },
+     "giù": {
+      "lordo": 0.01652365443886039,
+      "netto": 0.015168851938860391,
+      "netto_senza_funding_bitcoin": 0.015423654438860391
+     }
+    },
     "72": null,
     "168": null
    },
@@ -574,7 +606,23 @@
    "nota_volume": "ok",
    "ingresso": "2026-12-19T14:00:00+00:00",
    "misure": {
-    "24": null,
+    "24": {
+     "moneta": -0.3278336982090514,
+     "bitcoin": -0.004593702557773582,
+     "funding_moneta": -0.00546708625,
+     "funding_bitcoin": 0.0002548025,
+     "funding_stimato": true,
+     "su": {
+      "lordo": -0.3232399956512778,
+      "netto": -0.3189181069012778,
+      "netto_senza_funding_bitcoin": -0.31917290940127785
+     },
+     "giù": {
+      "lordo": 0.3232399956512778,
+      "netto": 0.3161181069012778,
+      "netto_senza_funding_bitcoin": 0.3163729094012778
+     }
+    },
     "72": null,
     "168": null
    },
@@ -610,7 +658,23 @@
    "nota_volume": "ok",
    "ingresso": "2026-12-19T18:00:00+00:00",
    "misure": {
-    "24": null,
+    "24": {
+     "moneta": 0.01590647478723195,
+     "bitcoin": -0.002718364803723561,
+     "funding_moneta": 0.00030000000000000003,
+     "funding_bitcoin": 0.00012966124999999997,
+     "funding_stimato": true,
+     "su": {
+      "lordo": 0.01862483959095551,
+      "netto": 0.017054500840955514,
+      "netto_senza_funding_bitcoin": 0.01692483959095551
+     },
+     "giù": {
+      "lordo": -0.01862483959095551,
+      "netto": -0.01985450084095551,
+      "netto_senza_funding_bitcoin": -0.019724839590955508
+     }
+    },
     "72": null,
     "168": null
    },
@@ -636,7 +700,7 @@
     "72": null,
     "168": null
    },
-   "rend_24h_prima": null,
+   "rend_24h_prima": 0.14494648829330647,
    "articoli": false
   },
   {
@@ -658,7 +722,7 @@
     "72": null,
     "168": null
    },
-   "rend_24h_prima": null,
+   "rend_24h_prima": -0.6483849746463838,
    "articoli": false
   },
   {
@@ -672,8 +736,16 @@
    "ora_vera": "2026-12-20T04:23:58+00:00",
    "simbolo": "ATOMUSDT",
    "motivo": "abbinata",
-   "volume_24h": null,
-   "nota_volume": "file delle candele del 2026-12-20 non disponibile (perpetuo non attivo o file non ancora uscito)"
+   "volume_24h": 7167897.68568,
+   "nota_volume": "ok",
+   "ingresso": "2026-12-20T06:00:00+00:00",
+   "misure": {
+    "24": null,
+    "72": null,
+    "168": null
+   },
+   "rend_24h_prima": -0.020283975659229236,
+   "articoli": false
   },
   {
    "posizione": 11,
@@ -686,8 +758,16 @@
    "ora_vera": "2026-12-20T04:23:58+00:00",
    "simbolo": "VETUSDT",
    "motivo": "abbinata",
-   "volume_24h": null,
-   "nota_volume": "file delle candele del 2026-12-20 non disponibile (perpetuo non attivo o file non ancora uscito)"
+   "volume_24h": 27046893.783995003,
+   "nota_volume": "ok",
+   "ingresso": "2026-12-20T06:00:00+00:00",
+   "misure": {
+    "24": null,
+    "72": null,
+    "168": null
+   },
+   "rend_24h_prima": 0.11979080153197064,
+   "articoli": false
   },
   {
    "posizione": 13,
@@ -700,8 +780,114 @@
    "ora_vera": "2026-12-20T06:17:13+00:00",
    "simbolo": "AKEUSDT",
    "motivo": "abbinata",
+   "volume_24h": 19579762.325590197,
+   "nota_volume": "ok",
+   "ingresso": "2026-12-20T08:00:00+00:00",
+   "misure": {
+    "24": null,
+    "72": null,
+    "168": null
+   },
+   "rend_24h_prima": -0.024311183144246296,
+   "articoli": false
+  },
+  {
+   "posizione": 5,
+   "id": "home",
+   "sigla": "HOME",
+   "nome": "HOME",
+   "rango": 565,
+   "ora_scritta": "2026-12-21T12:20:00+00:00",
+   "prima_apparizione": true,
+   "ora_vera": "2026-12-21T12:22:47+00:00",
+   "simbolo": "HOMEUSDT",
+   "motivo": "abbinata",
    "volume_24h": null,
-   "nota_volume": "file delle candele del 2026-12-20 non disponibile (perpetuo non attivo o file non ancora uscito)"
+   "nota_volume": "file delle candele del 2026-12-21 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 12,
+   "id": "sonic-3",
+   "sigla": "S",
+   "nome": "Sonic",
+   "rango": 214,
+   "ora_scritta": "2026-12-21T12:20:00+00:00",
+   "prima_apparizione": true,
+   "ora_vera": "2026-12-21T12:22:47+00:00",
+   "simbolo": "SUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-21 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 13,
+   "id": "aptos",
+   "sigla": "APT",
+   "nome": "Aptos",
+   "rango": 117,
+   "ora_scritta": "2026-12-21T16:20:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2026-12-21T16:22:54+00:00",
+   "simbolo": "APTUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-21 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 3,
+   "id": "bittorrent",
+   "sigla": "BTT",
+   "nome": "BitTorrent",
+   "rango": 104,
+   "ora_scritta": "2026-12-22T00:21:00+00:00",
+   "prima_apparizione": true,
+   "ora_vera": "2026-12-22T00:23:19+00:00",
+   "simbolo": "BTTUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-21 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 13,
+   "id": "tacit-token",
+   "sigla": "TAC",
+   "nome": "Tacit Token",
+   "rango": 604,
+   "ora_scritta": "2026-12-22T00:21:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2026-12-22T00:23:19+00:00",
+   "simbolo": "TACUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-21 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 7,
+   "id": "hedera-hashgraph",
+   "sigla": "HBAR",
+   "nome": "Hedera",
+   "rango": 38,
+   "ora_scritta": "2026-12-22T04:20:00+00:00",
+   "prima_apparizione": false,
+   "ora_vera": "2026-12-22T04:23:14+00:00",
+   "simbolo": "HBARUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-21 non disponibile (perpetuo non attivo o file non ancora uscito)"
+  },
+  {
+   "posizione": 14,
+   "id": "verge",
+   "sigla": "XVG",
+   "nome": "Verge",
+   "rango": 631,
+   "ora_scritta": "2026-12-22T04:20:00+00:00",
+   "prima_apparizione": true,
+   "ora_vera": "2026-12-22T04:23:14+00:00",
+   "simbolo": "XVGUSDT",
+   "motivo": "abbinata",
+   "volume_24h": null,
+   "nota_volume": "file delle candele del 2026-12-21 non disponibile (perpetuo non attivo o file non ancora uscito)"
   }
  ],
  "impronte_file_usati": {
@@ -722,18 +908,30 @@
   "PHAUSDT-1h-2026-12-19.zip": "5e82a31453b4d7b1ba49ed63898579cf05be080af2898e2b6cfb60bd42a04078",
   "1000LUNCUSDT-1h-2026-12-18.zip": "a678a4a797d855b84dd02ad13a7d79a4f525f074b82d713481dd5fac59055785",
   "1000LUNCUSDT-1h-2026-12-19.zip": "a1a12e38ee4e1ea4ab4377f7ff4a0ad1bbdc8249cfdc6703aa72ca52b2373f7c",
-  "1000SHIBUSDT-1h-2026-12-18.zip": "6645ca8d698b6266a67fe5859335495a0623074a5d4a266592d238dfd326dd8b",
-  "1000SHIBUSDT-1h-2026-12-19.zip": "04f23f6f040dc1959ebe0480c9d990bee9fbd6a139b2ae2cd1eb731df8d8f97c",
-  "MMTUSDT-1h-2026-12-18.zip": "ee0dc1655bff0947136e9395b2f6cc5833574bbfee64d3bf5513d2d18de0e4f3",
-  "MMTUSDT-1h-2026-12-19.zip": "9e429ba9278b965a6ac9206b696c3a566aca5f36c571b54336d43c032077a6b6",
+  "1000SHIBUSDT-1h-2026-12-18.zip": "7ef6b3ee16f3dc3aca2f4c7af96550cd5f4985e67b5cbff75e7d6536d5dcb4de",
+  "1000SHIBUSDT-1h-2026-12-19.zip": "380ac54f4cf1062f70cc6fcbd5ce73b58988fe47d35a80feaab6049898a1249c",
+  "MMTUSDT-1h-2026-12-18.zip": "7ddb129a547ac96e52b985ec62a4618f5c273de55d32c887478fe20960db97e1",
+  "MMTUSDT-1h-2026-12-19.zip": "ded4b498091f27cca75bd9a50af5109db95080238681afd512ed0f9a52e8718f",
   "RAYUSDT-1h-2026-12-18.zip": "4234d38075eb10c401a11fa4e08b7c38014ba92111f08c74c4340d460a791a5a",
   "RAYUSDT-1h-2026-12-19.zip": "f055fdc9ceebd1a8360000ef39ff57fcc1205fc71556c843b6e8a06e0d6ea3cf",
-  "MORPHOUSDT-1h-2026-12-18.zip": "be32d1d15ab086ebee4254bfb7cda981823615e21a5956e58973accb97f5ab99",
-  "MORPHOUSDT-1h-2026-12-19.zip": "fa26c2bafda0530d42bb6e3e9fef5a03304a9c1918b667f1f898caab505cc8da",
+  "MORPHOUSDT-1h-2026-12-18.zip": "b6ba183755b62203f313a548f7fd6badaa53c92d422ca14350f0d906bbb4ba7b",
+  "MORPHOUSDT-1h-2026-12-19.zip": "e81ee7eb13c55f8139041f14f54d9395f47d08c4adee7b3ad0793f10089614b1",
   "USELESSUSDT-1h-2026-12-19.zip": "76a86c72052ec3ebe2ff5867944ea8211f467d96626c55aaa1297232ed01e01e",
   "JELLYJELLYUSDT-1h-2026-12-19.zip": "3440466f61d186e210a9d9a1cd3e2dbfee4cb7d9ffbeae5f8f073f69ae64183a",
   "ATOMUSDT-1h-2026-12-19.zip": "ce29778c771227d3d9dcb3d7457484c0527a2eb91b73d2accaa996c7549d6eae",
+  "ATOMUSDT-1h-2026-12-20.zip": "3024b051783cfe6f99a935f9b0d01e3cd01c04ab73aea694f4d9f30cdb9c80ea",
   "VETUSDT-1h-2026-12-19.zip": "6379ff627d92457ea0072d394f5c8298903b80292169a14c525a110d445a5836",
-  "AKEUSDT-1h-2026-12-19.zip": "ec9a312cca6aacae7e4f28d52ced5afc6a524df258ddb7409b5b1bae1ac9a9c5"
+  "VETUSDT-1h-2026-12-20.zip": "54a35b841a708b976fef3017fdf78109eb0ee417b9cb116d81d758d474f42759",
+  "AKEUSDT-1h-2026-12-19.zip": "ec9a312cca6aacae7e4f28d52ced5afc6a524df258ddb7409b5b1bae1ac9a9c5",
+  "AKEUSDT-1h-2026-12-20.zip": "b5ef9d7c730017a68b7bb10debed54fb62dbcdedacde76916d5369e0323d2178",
+  "HOMEUSDT-1h-2026-12-20.zip": "18926b49ed9f15f5d53afe21cdc399c81d89e8301a4edd1799ac2b9c456e9101",
+  "SUSDT-1h-2026-12-20.zip": "046edbf67bbd39e116bca82304f1f4d105b7f9cf3d2fb2326304dedf0a386545",
+  "APTUSDT-1h-2026-12-20.zip": "e8f792ecf05b939915e759131894aa3436fdedc1564cc788221dbc01ebc1a094",
+  "1000SHIBUSDT-1h-2026-12-20.zip": "01416fa3aead95f2adcaa2fbf86dba1ff4b9e5424162e06d4c94a9a0c6906a19",
+  "BTCUSDT-1h-2026-12-18.zip": "5e989ecae0f440f8180cfb371e5cd8a2f486a9c2031cec839427c0877213ccc1",
+  "BTCUSDT-1h-2026-12-19.zip": "96a5debaa41481cc3efae3627db9556bd9ad528a5251330b9cc604bd63ad761c",
+  "BTCUSDT-1h-2026-12-20.zip": "a01d59a301789a35c3c8f8a106098e36648cbc7125a7b21902b418db81826e63",
+  "MMTUSDT-1h-2026-12-20.zip": "c0ac2a6234875c7e50e43bfa86a8d893694a4745878ee069442f610decf3b87f",
+  "MORPHOUSDT-1h-2026-12-20.zip": "9abb349bf412167e2ea948ab3fb1cc125c10dae608d9c8b5305f92f402c77eb7"
  }
 }
