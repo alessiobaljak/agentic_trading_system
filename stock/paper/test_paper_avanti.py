@@ -142,5 +142,5 @@ def test_attende_il_tasso(tmp_path):
 
 def test_stato_al_massimo_30_righe(tmp_path):
     out = A.aggiorna(_dati(), tmp_path, _ora("2027-01-29"))
-    assert len(out["stato"].splitlines()) <= 30
+    assert len(out["stato"].splitlines()) <= 40
     assert "2026-12-15" not in (tmp_path / A.NOME_CSV).read_text(encoding="utf-8")

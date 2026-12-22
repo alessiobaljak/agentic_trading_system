@@ -98,5 +98,8 @@ def test_giorno_del_cambio_vecchia_quota_fino_all_apertura():
 
 
 def test_dati_veri_nessuna_data_dopo_la_fine():
+    """Le date dello sviluppo sono sempre 169; quelle dopo il 2024 ci sono solo perché la 62 è stata aperta il 17 dicembre 2026."""
+    from stock.ricerca import vault
     d = p.date_liquidazione()
-    assert d[0] == pd.Timestamp("2017-12-29") and d[-1] <= pd.Timestamp("2024-12-31") and len(d) == 169
+    sviluppo = [x for x in d if x <= pd.Timestamp("2024-12-31")]
+    assert d[0] == pd.Timestamp("2017-12-29") and len(sviluppo) == 169 and (len(d) == 169 or vault.aperta(62))

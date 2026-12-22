@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T16:36-05:00",
+ "aggiornato": "2026-12-22T16:50-05:00",
  "primo_giro": false,
  "messaggio": null,
  "ultimo_giro": "2026-12-22",
@@ -8,7 +8,9 @@
   "valore": 99870.72,
   "parti": 49871.15,
   "partenza_parti": 50000.0,
-  "contanti_non_usati": 49999.57
+  "contanti": 40128.86,
+  "debito_parti": 9871.14,
+  "interessi_al_giorno": 1.85
  },
  "parti": [
   {

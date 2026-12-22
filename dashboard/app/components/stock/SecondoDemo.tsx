@@ -22,7 +22,7 @@ interface Tavolino {
 interface Ordine { data: string | null; ora_ny: string | null; simbolo: string | null; lato: string; quantita: number | null; prezzo: number | null; stato: string }
 export interface DatiDemo2 {
   aggiornato: string; primo_giro: boolean; messaggio: string | null; ultimo_giro: string | null; prossimo_giro: string;
-  conto: { valore: number | null; parti: number | null; partenza_parti: number; contanti_non_usati: number | null };
+  conto: { valore: number | null; parti: number | null; partenza_parti: number; contanti: number | null; debito_parti: number; interessi_al_giorno: number };
   parti: Parte[]; ordini: Ordine[]; tavolino: Tavolino[]; fonte: string;
 }
 
@@ -57,7 +57,7 @@ function SchedaParte({ p }: { p: Parte }) {
 
       <div className={s.cifre}>
         <div>
-          <div className={s.etichetta}>{ok(p.valore) ? 'Valore di oggi' : 'Partenza'}</div>
+          <div className={s.etichetta}>{ok(p.valore) ? 'Valore all\'ultimo giro' : 'Partenza'}</div>
           <div className={s.grande}>{dollari(ok(p.valore) ? p.valore : p.partenza)}</div>
           {ok(p.valore) ? <div className={s.piccolo}>partenza {dollari(p.partenza)}</div> : null}
         </div>
@@ -144,8 +144,9 @@ export default function SecondoDemo({ dati = datiVeri as unknown as DatiDemo2 }:
         <header>
           <h1 className={s.titolo}>Secondo conto demo</h1>
           <p className={s.sotto}>
-            Cinque strategie promosse, 10.000 $ ciascuna a leva 2 dal 22/12 (fino a 20.000 $ investiti, prestito finto al 6,75% l'anno già
-            tolto), con i soldi finti di Alpaca. Un giro al giorno alle 15:40 di New York.
+            Cinque strategie promosse, 10.000 $ ciascuna a leva 2 dal 22/12 (fino a 20.000 $ investiti, prestito finto al 6,75% l'anno), con i
+            soldi finti di Alpaca. Un giro al giorno alle 15:40 di New York.
+            {c.debito_parti > 0 ? ` L'interesse si paga solo sul debito delle parti messe insieme: ora ${dollari(c.debito_parti)}, cioè ${cifre(c.interessi_al_giorno, 2)} $ al giorno.` : ''}
           </p>
         </header>
 
@@ -162,8 +163,8 @@ export default function SecondoDemo({ dati = datiVeri as unknown as DatiDemo2 }:
           {ok(c.valore) ? (
             <div><div className={s.etichetta}>Conto intero</div><div className={s.medio}>{dollari(c.valore)}</div></div>
           ) : null}
-          {ok(c.contanti_non_usati) ? (
-            <div><div className={s.etichetta}>Contanti non usati</div><div className={s.medio}>{dollari(c.contanti_non_usati)}</div></div>
+          {ok(c.contanti) ? (
+            <div><div className={s.etichetta}>Contanti nel conto</div><div className={s.medio}>{dollari(c.contanti)}</div></div>
           ) : null}
           <div>
             <div className={s.etichetta}>{dati.ultimo_giro ? 'Ultimo giro' : 'Primo giro'}</div>

@@ -17,7 +17,7 @@ def test_nessun_dato_dopo_2024(P):
     assert P["calendario"].max() <= pd.Timestamp("2024-12-31")
     assert P["date"].max() <= pd.Timestamp("2024-12-31")
     with pytest.raises(vault.PeriodoChiuso):
-        vault.controlla_serie(pd.DatetimeIndex(["2025-01-02"]), prova=84)
+        vault.controlla_serie(pd.DatetimeIndex(["2025-01-02"]), prova=9999)        # un numero mai aperto (la 84 è stata aperta il 17 dicembre)
 
 
 def test_segnale_usa_solo_barre_fino_alla_374():

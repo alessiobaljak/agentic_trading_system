@@ -11,7 +11,7 @@ def test_prova_aperta_e_le_altre_no():
     d = pd.DataFrame({"x": [1.0]}, index=[pd.Timestamp("2025-06-02")])
     vault.controlla_serie(d, prova=40)
     try:
-        vault.controlla_serie(d, prova=41)
+        vault.controlla_serie(d, prova=9999)        # un numero mai aperto (la 41 è stata aperta il 17 dicembre)
         assert False
     except vault.PeriodoChiuso:
         pass

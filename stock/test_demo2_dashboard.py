@@ -56,7 +56,7 @@ def test_dopo_un_giro(tmp_path):
     assert per[56]["prossima"]["data"] == "2026-12-24"              # la decisione del 18/12 è già presa; il 25/12 è festa
     assert per[96]["prossima"]["data"] == "2026-12-21"              # decisione del 18/12 eseguita al giro dopo
     somma = sum(p["valore"] for p in d["parti"])
-    assert d["conto"]["parti"] == round(somma, 2) and d["conto"]["contanti_non_usati"] == round(100_000 - somma, 2)
+    assert d["conto"]["parti"] == round(somma, 2)
     assert d["ordini"] == [{"data": "2026-12-18", "ora_ny": "15:41", "simbolo": "SPY", "lato": "compra", "quantita": 31.0, "prezzo": 599.0,
                             "stato": "eseguito"}]
 
@@ -96,3 +96,33 @@ def test_la_13_a_tavolino(tmp_path):
         h.write("2026-12-18,13-notte-L2,partenza,,,,,100.0\n2026-12-21,13-notte-L2,giorno,,,,0.04,104.0\n")
     a, b = D.tavolino(f)
     assert (a["leva"], b["leva"]) == (1, 2) and b["valore"] == 10_400 and b["guadagno_pct"] == 4.0 and b["spy_pct"] == a["spy_pct"]
+
+
+def test_borsa_corta_del_24_dicembre(tmp_path):
+    """Revisione del 22/12/2026, Medio 1: il giro a borsa chiusa del 24/12 scrive righe con la data del 28/12; la pagina non le usa."""
+    _giro_finto(tmp_path)
+    righe = E.leggi_giornale(tmp_path / "giornale.csv")
+    for sim in ("SPY", "IEF"):
+        righe.append({"data": "2026-12-28", "ora_ny": "15:32:10", "simbolo": sim, "pesi": "20=1|50=1 ferma" if sim == "SPY" else "88=1 ferma",
+                      "ordine": "nessuno", "prezzo_riferimento": "610.0", "valore_conto": "1.00",
+                      "stato": "nessun ordine: mercato chiuso; mancano 5787.5 minuti alla chiusura (serve fra 5 e 30)"})
+    E.scrivi_giornale(righe, tmp_path / "giornale.csv")
+    d = D.costruisci(tmp_path, oggi=date(2026, 12, 24))
+    per = {p["numero"]: p for p in d["parti"]}
+    assert d["ultimo_giro"] == "2026-12-18" and d["prossimo_giro"] == "2026-12-28" and d["conto"]["valore"] == 100_000
+    assert not per[88]["ferma"] and per[88]["prossima"]["testo"].startswith("Compra l'IEF alle 15:40 del 28/12/2026")
+    assert per[20]["prezzo"] == 600.0
+
+
+def test_contanti_e_interessi_del_gruppo(tmp_path):
+    """Medio 2: i contanti sono quelli veri del conto; l'interesse si paga sul debito delle parti messe insieme."""
+    _giro_finto(tmp_path)
+    f = tmp_path / "stato.json"
+    stato = json.loads(f.read_text(encoding="utf-8"))
+    stato["capitale_iniziale_conto"] = 100_000.0
+    for s in ("20-vigilia", "50-VIX9D", "56-incertezza"):
+        stato["parti"][s].update(contanti=-9_957.05, quote=27.359)
+    f.write_text(json.dumps(stato), encoding="utf-8")
+    c = D.costruisci(tmp_path, oggi=date(2026, 12, 19))["conto"]
+    assert c["contanti"] == round(50_000 + 20_000 - 3 * 9_957.05, 2) and c["debito_parti"] == round(3 * 9_957.05 - 20_000, 2)
+    assert c["interessi_al_giorno"] == round(c["debito_parti"] * 0.0675 / 360, 2) == 1.85

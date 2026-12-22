@@ -38,6 +38,7 @@ GIORNI = ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato",
 STATI = {"filled": "eseguito", "partially_filled": "eseguito in parte", "canceled": "annullato", "expired": "scaduto",
          "rejected": "rifiutato", "done_for_day": "chiuso per oggi", "replaced": "sostituito", "new": "in attesa", "accepted": "in attesa"}
 ULTIMI_ORDINI = 12
+CHIUSURE_ANTICIPATE = {date(2026, 12, 24), date(2027, 11, 26)}   # borsa chiusa alle 13:00: il giro del pomeriggio salta (stock/demo2/README.md)
 
 
 def _d(x) -> date:
@@ -61,8 +62,17 @@ def it_giorno(d) -> str:
 
 
 def giorno_borsa(d: date) -> date:
-    """`d` se è un giorno di borsa, altrimenti il primo dopo (calendario pubblicato, A.FESTIVI)."""
-    return d if d.weekday() < 5 and d not in A.FESTIVI else A.prossimo_giorno(d)
+    """`d` se quel giorno il giro può ordinare, altrimenti il primo dopo (festivi in A.FESTIVI, sedute corte in CHIUSURE_ANTICIPATE)."""
+    while d.weekday() >= 5 or d in A.FESTIVI or d in CHIUSURE_ANTICIPATE:
+        d = A.prossimo_giorno(d)
+    return d
+
+
+def saltata(r: dict) -> bool:
+    """Riga di un giro a borsa chiusa o fuori orario: non ha ordini né prezzi di una seduta, e porta la data della seduta DOPO (revisione del
+    22/12/2026, Medio 1). La pagina non la usa."""
+    s = (r.get("stato") or "")
+    return s.startswith("nessun ordine") and ("mercato chiuso" in s or "minuti alla chiusura" in s)
 
 
 def _num(x) -> float | None:
@@ -220,9 +230,11 @@ def tavolino_13(file: Path = PAPER, linea: str = "13-notte", leva: int = 1) -> d
     if dopo.empty:
         return None
     inizio, fine = r["data"].iloc[0], dopo["data"].iloc[-1]
-    s = p[(p["linea"] == "SPY") & (p["data"] > inizio) & (p["data"] <= fine)]["rendimento_netto"]
-    if len(s) != len(dopo):
+    s = p[(p["linea"] == "SPY") & (p["data"] > inizio) & (p["data"] <= fine)].set_index("data")["rendimento_netto"]
+    comuni = [d for d in dopo["data"] if d in s.index]
+    if not comuni or comuni != list(dopo["data"])[:len(comuni)]:
         return None                                        # confronto solo sugli stessi giorni
+    dopo, s, fine = dopo.iloc[:len(comuni)], s.loc[comuni], comuni[-1]      # lo SPY è indietro: tutti e due fino all'ultimo giorno comune
     v = float(dopo["valore"].iloc[-1]) / float(r["valore"].iloc[0])
     return {"chiave": linea, "numero": 13, "nome": "La notte fra azioni", "leva": leva, "partenza": E.CAPITALE_PARTE, "valore": round(E.CAPITALE_PARTE * v, 2),
             "guadagno": round(E.CAPITALE_PARTE * (v - 1), 2), "guadagno_pct": round((v - 1) * 100, 2),
@@ -232,7 +244,7 @@ def tavolino_13(file: Path = PAPER, linea: str = "13-notte", leva: int = 1) -> d
 def costruisci(cartella: Path = CARTELLA_DEMO2, oggi: date | None = None) -> dict:
     oggi = oggi or datetime.now(A.NY).date()
     stato = E.leggi_stato(cartella / E.F_STATO.name)
-    righe = E.leggi_giornale(cartella / E.F_GIORNALE.name)
+    righe = [r for r in E.leggi_giornale(cartella / E.F_GIORNALE.name) if not saltata(r)]
     md = cartella / E.F_STATO_MD.name
     ultimo = _ultimo_giro(stato, righe)
     d0 = giorno_borsa(max(oggi, A.prossimo_giorno(ultimo) if ultimo else _d(E.PARTENZA)))
@@ -274,6 +286,12 @@ def costruisci(cartella: Path = CARTELLA_DEMO2, oggi: date | None = None) -> dic
 
     valore_conto = next((_num(r.get("valore_conto")) for r in reversed(righe) if _num(r.get("valore_conto"))), None)
     somma = sum(x["valore"] for x in parti if x["valore"] is not None) if all(x["valore"] is not None for x in parti) else None
+    # contanti veri del conto (senza i dividendi): quelli mai dati alle parti più quelli delle parti, senza gli interessi finti già tolti
+    contanti = None
+    if parti_stato and stato.get("capitale_iniziale_conto"):
+        contanti = float(stato["capitale_iniziale_conto"]) + sum(
+            float(p["contanti"]) + float(p.get("interessi_pagati", 0.0)) - float(p["capitale_iniziale"]) for p in parti_stato.values())
+    debito = E.interessi(parti_stato, 1)[1] if parti_stato else 0.0
     return {
         "aggiornato": datetime.now(A.NY).isoformat(timespec="minutes"),
         "primo_giro": primo,
@@ -285,7 +303,8 @@ def costruisci(cartella: Path = CARTELLA_DEMO2, oggi: date | None = None) -> dic
             "valore": round(valore_conto, 2) if valore_conto else None,
             "parti": round(somma, 2) if somma is not None else None,
             "partenza_parti": E.CAPITALE_PARTE * len(E.STRATEGIE),
-            "contanti_non_usati": round(valore_conto - somma, 2) if valore_conto and somma is not None else None,
+            "contanti": round(contanti, 2) if contanti is not None else None,
+            "debito_parti": round(debito, 2), "interessi_al_giorno": round(debito * E.TASSO_PRESTITO / E.GIORNI_TASSO, 2),
         },
         "parti": parti,
         "ordini": _ordini(righe),
@@ -301,6 +320,9 @@ def main() -> None:
     print(f"scritto {USCITA}: primo giro {dati['primo_giro']}, ultimo giro {dati['ultimo_giro']}, {len(dati['ordini'])} ordini")
     for p in dati["parti"]:
         print(f"  {p['numero']}: {p['prossima']['testo']}")
+    # la pagina Strategie si rifà nello stesso giro: dal 20 al 22/12/2026 era rimasta ferma alla prova 116 (controllo di qualità del 22/12)
+    from stock import strategie_dashboard
+    strategie_dashboard.main()
 
 
 if __name__ == "__main__":

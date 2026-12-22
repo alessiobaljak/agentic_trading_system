@@ -24,7 +24,6 @@ USCITA = RADICE.parent / "dashboard" / "app" / "components" / "stock" / "strateg
 
 ANNI_TABELLA = [str(a) for a in range(2016, 2025)]
 CAPITALE = 10_000.0
-ULTIMA_PROVA = 116
 # Prove con il periodo chiuso calcolato ma bocciato dal revisore: i numeri non si mostrano (109: conto senza margine, poteva andare sotto
 # zero; stock/revisioni/2026-12-19-prova-109.md).
 NON_CREDIBILI = {109}
@@ -289,7 +288,7 @@ def main() -> None:
     chiusi, spy_chiuso = leggi_chiusi()
 
     prove = []
-    for n in range(1, ULTIMA_PROVA + 1):
+    for n in range(1, max(elenco) + 1):
         e = elenco.get(n, {"nome": "(non nell'elenco)", "esito": "—", "perche": "", "lettere": []})
         prove.append(voce(n, e["nome"], e["esito"], e["perche"], e["lettere"], motivi, numeri.get(str(n)), chiusi.get(n),
                           e.get("parola_2025_26"), n in promosse))

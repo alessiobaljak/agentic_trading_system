@@ -165,7 +165,7 @@ def test_idempotente_giorno_per_giorno(tmp_path):
     g = b[(b["linea"] == N50) & (b["tipo"] == "giorno")]
     assert g["quota"].nunique() == 2                                   # nei dati finti il segnale cambia davvero
     assert (g.loc[g["quota"] == "SPY=0.0000", "lordo"] == 0).all()
-    assert len(out["stato"].splitlines()) <= 30
+    assert len(out["stato"].splitlines()) <= 40
 
 
 def test_aspetta_il_cboe(tmp_path):

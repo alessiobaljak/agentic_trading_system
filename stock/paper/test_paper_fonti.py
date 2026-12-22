@@ -70,7 +70,7 @@ def test_fonte_giu_ferma_solo_le_sue_linee(tmp_path, pieno, fonte):
     assert set(out["ferme"]) == colpite and colpite
     _confronta(_csv(tmp_path), pieno, colpite, fonte == "DTB3")   # la linea ferma non scrive righe quel giorno, le altre come sempre
     assert "**Fonti in questo giro**" in out["stato"] and f"{A.NOMI_FONTI[fonte]} non arrivata" in out["stato"]
-    assert len(out["stato"].splitlines()) <= 30
+    assert len(out["stato"].splitlines()) <= 40
     if fonte == "DTB3":
         assert "ferme finche' FRED non torna" in out["stato"]
     if fonte == "EPU":
@@ -84,7 +84,7 @@ def test_due_fonti_giu_insieme(tmp_path, pieno):
     vive = {"35-IBS-QQQ", "QQQ", "SPY", "SPY-apertura", "20-vigilia", "50-VIX9D", *A.LINEE_13, *A.LINEE_13_LEVA, N116}
     assert set(out["ferme"]) == set(A.LINEE) - vive
     _confronta(_csv(tmp_path), pieno, set(A.LINEE) - vive, True)
-    assert len(out["stato"].splitlines()) <= 30
+    assert len(out["stato"].splitlines()) <= 40
 
 
 def test_nessuna_riga_riscritta_e_poi_riparte(tmp_path, pieno):

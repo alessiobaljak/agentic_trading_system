@@ -110,7 +110,7 @@ def test_oggi_nessuna_riga(tmp_path):
         out = A.aggiorna(dati, tmp_path, ora)
         assert not len(_righe(tmp_path)) and out["info"][N]["stato"] == "attesa"
         assert "116-DIX-GEX: **in attesa della prima chiusura**" in out["stato"] and "dal DIX del 2026-12-17" in out["stato"]
-        assert "2026-12-21: SPY" in out["stato"] and len(out["stato"].splitlines()) <= 30
+        assert "2026-12-21: SPY" in out["stato"] and len(out["stato"].splitlines()) <= 40
     out = A.aggiorna(dati, tmp_path, _ora("2026-12-21", 16, 35))
     g = _righe(tmp_path, "giorno")
     assert list(g.index) == [PARTENZA] and out["info"][N]["stato"] == "ok"

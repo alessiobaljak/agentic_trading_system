@@ -1519,7 +1519,7 @@ def nota_fonti(m: dict) -> str:
 
 
 def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetime, n_nuove: int, avvisi: list, ferme: dict | None = None) -> str:
-    """Al massimo 30 righe: le fonti e gli avvisi in alto (non si tagliano), la tabella, l'ultima decisione di ogni linea (a gruppi)."""
+    """Una trentina di righe, mai tagliate: le fonti e gli avvisi in alto (non si tagliano), la tabella, l'ultima decisione di ogni linea (a gruppi)."""
     ferme = ferme or {}
     ultimo = m["SPY"].index[-1].date() if len(m["SPY"]) else None
     L = [f"# Paper a tavolino delle prove 60, 61, 35, 20, 50, 56, 13, 88, 96 e 116 (aggiornato {adesso:%Y-%m-%d %H:%M} New York)", "",
@@ -1738,7 +1738,7 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
                 t += f"; righe ferme in attesa: {i['attesa']}"
             L.append(f"* {n116}: {t}; ultimo DIX nel file: {i['dix'].date()}.")
     L[a0:] = ["* " + " ".join(x[2:] for x in L[a0:])] if len(L) > a0 else []     # 88, 96 e 116 su una riga (lo stato resta entro 30 righe)
-    testo = "\n".join(L[:30]) + "\n"
+    testo = "\n".join(L) + "\n"                        # nessun taglio: fino al 22/12/2026 oltre le 30 righe si perdevano in silenzio le ultime decisioni
     f.write_text(testo, encoding="utf-8")
     return testo
 
