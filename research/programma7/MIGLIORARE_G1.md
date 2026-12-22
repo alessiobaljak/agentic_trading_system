@@ -651,6 +651,10 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
   dieci minuti dopo la decisione: conto ridotto da zero a 1.000 USDT (valore vero 5.000), 21 ordini limite, 0 rifiutati, 4 monete non disponibili sul
   demo (EVAA, FF, MMT, PIEVERSE); alle 04:16 equity 1.013,32, 12 comprate e 9 vendute, nessun allarme. I tre paper di F5 con la tendenza hanno comprato
   le stesse 25 monete (il tetto non tocca): alle 04:06 +1,46% / +1,47% / +1,52%. Voce 14: nessun «sì».
+* **22 dicembre 2026, 04:35 UTC, voce 8** (`ops/results/0866`, `0867`): G1 sul demo 8 ordini, 7 a limite e 1 a mercato, 0 rifiutati; 6 monete non
+  disponibili sul demo (ELSA, EVAA, FF, LIT, MMT e altre); 46 variazioni sotto il minimo (9,6% del conto); nessun errore nel registro. Equity: demo 1.064,61,
+  G1 nel paper 10.939,51, G11 11.708,61, F5 11.726,52; il secondo demo 951,77 (−4,82% dal primo acquisto, nessun allarme); G1 con la tendenza 9.916,24,
+  a metà 9.863,28; le tre F5 con la tendenza circa 9.554 (−4,45%). Lunedì 21 è stata una giornata brutta per tutte (le monete piccole giù insieme). Voce 14: nessun «sì».
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,
