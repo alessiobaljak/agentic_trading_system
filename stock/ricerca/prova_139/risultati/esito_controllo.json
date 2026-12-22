@@ -1,0 +1,20 @@
+{
+ "anni_buoni": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023
+ ],
+ "popolazione_comunicati": 13442,
+ "scartati_senza_barre": 0,
+ "estratti": 100,
+ "prima_entro_un_giorno": 41,
+ "con_notizia_di_risultato": 72,
+ "prima_entro_un_giorno_fra_i_con_notizia": 0.5694444444444444,
+ "almeno_una_entro_un_giorno": 68,
+ "passa": false
+}
