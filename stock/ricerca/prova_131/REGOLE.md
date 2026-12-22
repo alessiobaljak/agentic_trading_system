@@ -32,3 +32,17 @@ I contanti; la stessa regola con il pavimento tolto (compra qualunque SPAC del f
 * Costi (`stock/README.md`): debito oltre il 100% del conto 6,75% l'anno su 360 giorni; corti: prestito 3% l'anno, dividendi pagati, nessun interesse sul ricavato; margine controllato ogni giorno con chiusura forzata (regole del 19 dicembre), il conto non va sotto zero; somma di lunghi e corti mai oltre 2 volte il conto alla decisione; niente corti di frazioni; tassa SEC 0,00206% sulle vendite.
 * Versione **fissata ora** per il periodo chiuso (2/1/2025-11/12/2026): **V2**. Si apre solo se la prova passa esame (o il criterio del proprietario, se il proprietario lo chiede) e revisione, con lo stesso codice.
 * Consegne: `scarica.py`, `prova.py`, `varianti.csv` (tutte, anche fallite), `risultati/rendimenti_giornalieri.csv`, `RISULTATI.md`, test sui conti. Serie controllate (buchi, frazionamenti, simboli riusati, società sparite) prima di entrare.
+
+## Chiarimenti del 22 dicembre 2026 (sessione principale, prima di ogni rendimento; domande in `AMBIGUITA.md`)
+1. **Controllo di copertura: elenco PRIMA del filtro del prezzo, anno del collocamento** (prima barra dell'unità), come conta Ritter. È un
+   controllo della fonte dei dati, non della strategia: il filtro del prezzo è una regola della strategia e non entra. Nota onesta: il ricercatore
+   ha mostrato tutte le letture insieme, quindi si sa che questa passa e altre no; la scelta resta questa perché è l'unica che confronta cose
+   uguali (collocamenti contati per anno di collocamento da tutte e due le parti). Il limite (manca il 25-30% delle società del 2019-2021) va in
+   «Cosa può sbagliare».
+2. **Titoli molto sotto il deposito (chiusura sotto 8 $ dopo il giorno 60): la regola resta com'è scritta.** Prima dei rendimenti si controllano a
+   mano 10 dei 111 titoli (seme 131): si escludono solo gli errori di dati provati (simbolo riusato, unità scambiata per azione, prezzo di
+   un'altra società), scritti uno per uno con il motivo; i titoli veri restano.
+3. **Giudizio dal 2019.** Alpaca registra i cambi di simbolo solo dal 2019 (2 nel 2017, 2 nel 2018, 53 nel 2019): nel 2016-2018 l'uscita
+   «10 giorni prima del cambio di simbolo» non si può calcolare, quindi quegli anni non entrano nell'esame né nel criterio (il dato non esiste
+   in forma usabile). Si scrive quanti anni restano e lo Sharpe che servirebbe per il t da 3.
+4. **Letture minori** della sezione delle ambiguità: valgono le proposte del ricercatore.
