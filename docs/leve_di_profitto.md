@@ -116,6 +116,8 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   dicembre G1 nel paper sta 1,7 punti sotto la ricerca, quasi tutti nei giorni con molti cambi; la prova 277 dice che un'ora di ritardo fa perdere molto alla tendenza (G1 con la
   tendenza ×36,2 → ×21,7 in quattro anni). Se il costo sta già nei primi minuti: 2-10 punti l'anno su F5 con la tendenza, probabilità 0,4 (stima della sessione): **circa 20-25 USDT l'anno su
   1.000**, la più alta fra quelle aperte. Insieme: prova 290 (smettere di aspettare il prezzo quando scappa, circa 3) e prova 289 (tendenza relativa, circa 10).
+  **Esito: tutte e tre no.** I minuti del bot non costano niente a F5 e 0,6 punti l'anno a F5 con la tendenza (nel rumore); aspettare il prezzo un'ora resta il modo più economico; il vantaggio della
+  tendenza su F5 viene dal clima del mercato, non dalla singola moneta.
 
 ## La tabella, in ordine di guadagno atteso
 
@@ -350,3 +352,6 @@ Stime dello scout (USDT l'anno su 1.000): **RW** i pesi di F5 con la tendenza ri
 
 ## Idee nuove del 21 dicembre 2026 (20:17, scout; rapporto `research/scout/idee_2026-12-21_giro2017.md`)
 Stime dello scout (USDT l'anno su 1.000): **BD** F5 con la tendenza e la copertura del contratto sulla dominanza del Bitcoin, circa 4 (0,3 × circa 13; riduce i giorni brutti più che alzare il rendimento; prova 288: **no**, nei giorni brutti di F5 la dominanza scende anche lei, la gamba non copre); **YG** (dalle 08:17) circa 4; **BT** la tendenza della dominanza come filtro dei lati, circa 2.
+
+## Idee nuove del 22 dicembre 2026 (08:17, scout e sessione; rapporto `research/scout/idee_2026-12-22_giro0817.md`)
+Stime (USDT l'anno su 1.000): **MI** i minuti fra la mezzanotte e l'acquisto, circa 20-25 (prova 292: **no**, i minuti non costano); **FT** F5 sui perpetui su azioni, fondi e materie prime, circa 30 (0,15-0,20 × 200; prova 291, solo in avanti dal 28 dicembre, i dati ci sono solo dal 2026); **RT** tendenza relativa, circa 10 (prova 289: **no**); **SC** smettere di aspettare il prezzo, circa 3 (prova 290: **no**); **CR** i tagli della garanzia, circa 4; **EC** la catena e i suoi gettoni e **UW** gli avvisi di Upbit, circa 3.

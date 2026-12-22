@@ -36,3 +36,12 @@ Se il costo c'è, stessa misura su G1, G11 e G1 con la tendenza (ogni notte, mol
 
 ## Consegna
 `research/programma7/duecentonovantaduesima.py`, `RISULTATI_DUECENTONOVANTADUESIMA.md`, `risultati_duecentonovantaduesima/`, `research/trials/duecentonovantaduesima.csv`.
+
+## Chiuso prima del calcolo (sessione principale, 22 dicembre 2026, 08:32 UTC)
+Le ambiguità già chiuse dalla verifica della prova 290 valgono anche qui (stessi ordini, stessi pesi, stessi file). In più:
+1. P_k è l'apertura della candela del minuto k; se il minuto manca, l'ultima chiusura prima; se manca il file, l'ordine non conta in nessun k (contato a parte).
+2. D è la variazione di peso del lunedì al 300% di ogni strategia, senza stop; si tolgono i lunedì in cui la serie salvata della strategia (257 per F5, 282 B per F5 con la tendenza e il tetto) è ferma per lo stop.
+3. L'anno = costo medio per lunedì × 52; il t è semplice sui lunedì, il robusto (4 ritardi) accanto.
+4. La regola di decisione guarda la differenza costo(15) − costo(2) per F5 con la tendenza e il tetto e costo(10) − costo(2) per F5; «positiva in almeno 3 anni su 4» sul 2021, 2022, 2023, 2024.
+5. Il fattore sul saldo finale è il prodotto di (1 − costo del lunedì) dal 2021 al 2024, al minuto 15 e al minuto 10.
+6. Accanto, senza peso: lo stesso conto con gli ordini a limite del bot messi al minuto k invece che alle 00:00 (limite a P_k per 60 minuti o fino al minuto 60, poi a mercato), solo per k = 0, 2, 10 e 15.

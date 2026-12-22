@@ -1,0 +1,14 @@
+[controlli] 94s G1_base=True(0.0e+00) G1_T1_s=True(0.0e+00) F5_base=True(0.0e+00) F5_T1_s=True(0.0e+00)
+[G1_RT-B] 105s
+[G1_RT-M] 117s
+[F5_RT-B] 119s
+[F5_RT-M] 122s
+G1_base  2224 +2.92 sh 1.46 disc -0.459 anni+ 4 g45 24 lati 25.2/26.6 peso 0.66
+G1_T1_s  2224 +9.54 sh 1.91 disc -0.362 anni+ 4 g45 44 lati 18.2/20.6 peso 0.88
+F5_base  2224 +4.67 sh 1.83 disc -0.430 anni+ 4 g45 25 lati 24.6/24.6 peso 0.66
+F5_T1_s  2224 +24.41 sh 2.43 disc -0.378 anni+ 4 g45 48 lati 17.9/19.2 peso 0.77
+G1_RT-B  2224 +15.61 sh 1.77 disc -0.415 anni+ 4 g45 55 lati 14.7/18.8 peso 0.80 punti 11010 q 1.4607390986039717 es 0.772
+G1_RT-M  2224 +2.99 sh 1.07 disc -0.650 anni+ 3 g45 81 lati 11.3/17.7 peso 0.76 punti 00000 q 0.01807344416986899 es 0.187
+F5_RT-B  2224 +5.45 sh 1.41 disc -0.470 anni+ 4 g45 75 lati 14.6/17.0 peso 0.72 punti 10000 q 0.08636620339827109 es 0.386
+F5_RT-M  2224 +2.15 sh 0.96 disc -0.564 anni+ 4 g45 93 lati 11.1/16.3 peso 0.68 punti 00000 q -0.39070971157645307 es 0.165
+FINITA 361s

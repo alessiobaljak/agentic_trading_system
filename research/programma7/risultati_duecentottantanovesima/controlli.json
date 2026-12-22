@@ -1,0 +1,66 @@
+{
+ "G1_base": {
+  "finale_mio": 17.095966626452935,
+  "finale_salvato": 17.095966626452935,
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 2.220446049250313e-16,
+  "stessi_giorni_fermi": true,
+  "stop": [
+   [
+    19738,
+    3
+   ]
+  ],
+  "regge": true
+ },
+ "G1_T1_s": {
+  "finale_mio": 62.96849428362048,
+  "finale_salvato": 62.96849428362048,
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 2.220446049250313e-16,
+  "stessi_giorni_fermi": true,
+  "stop": [
+   [
+    19738,
+    21
+   ]
+  ],
+  "regge": true
+ },
+ "F5_base": {
+  "finale_mio": 29.21312334818011,
+  "finale_salvato": 29.21312334818011,
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 4.440892098500626e-16,
+  "stessi_giorni_fermi": true,
+  "stop": [
+   [
+    18671,
+    3
+   ],
+   [
+    19734,
+    14
+   ]
+  ],
+  "regge": true
+ },
+ "F5_T1_s": {
+  "finale_mio": 91.56013283272684,
+  "finale_salvato": 91.56013283272684,
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 5.551115123125783e-16,
+  "stessi_giorni_fermi": true,
+  "stop": [
+   [
+    18671,
+    3
+   ],
+   [
+    18872,
+    21
+   ]
+  ],
+  "regge": true
+ }
+}
