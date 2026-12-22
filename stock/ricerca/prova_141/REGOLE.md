@@ -27,3 +27,13 @@ Controlli (solo informazione): V1 con la parte DBMF in contanti (quanto viene da
 * Accanto, sempre (fuori dall'esame): **criterio del proprietario** = rendimento annuo composto sul conto (interessi compresi) sopra lo SPY negli stessi giorni E discesa massima non peggiore. Si scrivono anche anni, beta, 2018, 2020, 2022, giorni con SPY sotto -2%, correlazione con le promosse (13, 20, 50, 56, 88, 96, 116).
 * Costi (`stock/README.md`): 0,02% per lato su SPY, QQQ, IWM e le 100 più scambiate, 0,05% sulle altre; tassa SEC sulle vendite; debito oltre il 100% del conto 6,75% l'anno su 360 giorni, **non ridotto dal ricavato dei corti** (accanto, solo informazione, la versione compensata); corti: prestito 3%, dividendi pagati, niente fondi quotati nei corti sulle società, margine ogni giorno con chiusura forzata, conto mai sotto zero; somma di lunghi e corti mai oltre 2 volte il conto.
 * Consegne: `scarica.py`, `prova.py`, `varianti.csv` (tutte, anche fallite), `risultati/rendimenti_giornalieri.csv`, `RISULTATI.md`, `VERIFICA.md` (controllo dei dati), test sui conti. Ambiguità in `AMBIGUITA.md`, chiuse **prima** del calcolo.
+
+## Chiarimento della sessione principale (22 dicembre 2026, dopo il controllo dei dati e prima di ogni conto di portafoglio)
+Il controllo dei dati ha trovato distribuzioni che mancano ad Alpaca (DBMF 27/12/2019, SPY 18/3/2016) e chiusure di marzo 2020 diverse da
+Yahoo (fino a 2,7% su SPY). Il ricercatore ha visto i rendimenti annui dei singoli fondi, non quelli dei portafogli. Si decide:
+1. **Fonte principale: Yahoo** (prezzi con i dividendi dentro), come per gli altri fondi dell'area. Alpaca serve solo da controllo.
+2. La soglia di 0,5 punti vale per **dividendi e frazionamenti** negli **anni giudicati (2020-2024)**. Non vale per le chiusure diverse.
+   Le chiusure diverse si scrivono come limite in `RISULTATI.md`. Accanto, solo come informazione, si riporta V1 calcolata sulle serie di
+   Alpaca.
+3. **DBMF dal suo inizio**, con la distribuzione del 2019 di Yahoo. Il giudizio parte dal 2020, il primo anno intero.
+4. **AQMIX e PQTIX su Yahoo soltanto**: vanno bene, perché sono controlli che non decidono.
