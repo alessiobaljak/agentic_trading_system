@@ -29,8 +29,9 @@ class SessioneFinta:
     """Un conto demo finto: orologio, conto, posizioni, ordini. Un ordine si esegue subito al prezzo dato."""
 
     def __init__(self, aperto=True, ora="15:40:00", pos=None, contante=100_000.0, valore=100_000.0, prezzi=None, aperti=(),
-                 conto="PA2SECONDO", ore=None, rompi_dopo_post=False, esegui=True, passati=(), giorno="2026-12-21"):
+                 conto="PA2SECONDO", ore=None, rompi_dopo_post=False, esegui=True, passati=(), giorno="2026-12-21", potere="regt"):
         self.aperto, self.ora, self.contante, self.valore, self.giorno = aperto, ora, contante, valore, giorno
+        self.potere = potere                                     # "regt": 2 x patrimonio - posizioni; None: campo assente; numero: quello
         self.pos = {k: Decimal(str(v)) for k, v in {"SPY": 0, "IEF": 0, **(pos or {})}.items()}     # quote frazionarie, esatte
         self.prezzi = {**PREZZI, **(prezzi or {})}
         self.aperti, self.conto, self.ore = list(aperti), conto, list(ore or [])
@@ -47,7 +48,12 @@ class SessioneFinta:
             return Risposta(200, {"is_open": self.aperto, "timestamp": f"{self.giorno}T{self.ora}-05:00",
                                   "next_close": f"{self.giorno}T16:00:00-05:00", "next_open": f"{self.giorno}T23:59:00-05:00"})
         if p == "/v2/account":
-            return Risposta(200, {"equity": str(self.valore), "cash": str(self.contante), "account_number": self.conto})
+            c = {"equity": str(self.valore), "cash": str(self.contante), "account_number": self.conto}
+            if self.potere == "regt":
+                c["regt_buying_power"] = str(2 * self.valore - sum(float(q) * self.prezzi[k] for k, q in self.pos.items()))
+            elif self.potere is not None:
+                c["regt_buying_power"] = str(self.potere)
+            return Risposta(200, c)
         if p == "/v2/positions":
             return Risposta(200, [{"symbol": s, "qty": str(q)} for s, q in self.pos.items() if q])
         if p == "/v2/orders":
@@ -94,6 +100,7 @@ def _post(s, simbolo=None):
     return [c for c in s.chiamate if c[0] == "POST" and (simbolo is None or c[2]["symbol"] == simbolo)]
 
 
+L = E.LEVA                                                       # 21/12: leva 2 sul valore di ogni parte
 PESI = {"20-vigilia": 1.0, "50-VIX9D": 1.0, "56-incertezza": 0.0, "88-IEF-fine-mese": 1.0, "96-volatilità": 0.0}
 
 
@@ -179,7 +186,7 @@ def test_prova_niente_ordine_niente_file(tmp_path, pesi):
     s = SessioneFinta()
     r = _giro(s, tmp_path, prova=True)
     assert not _post(s) and list(tmp_path.iterdir()) == []
-    assert r["piano"]["SPY"]["finale"] == 40 and r["piano"]["IEF"]["finale"] == 100   # 2 parti da 10.000 a 500; 1 parte da 10.000 a 100
+    assert L == 2 and r["piano"]["SPY"]["finale"] == 80 and r["piano"]["IEF"]["finale"] == 200   # leva 2: 2 parti da 10.000 a 500; 1 a 100
 
 
 # ------------------------------------------------------------------ gli ordini
@@ -190,8 +197,8 @@ def test_un_ordine_day_a_mercato_per_simbolo_e_idempotenza(tmp_path, pesi):
     spy, ief = _post(s, "SPY")[0][2], _post(s, "IEF")[0][2]
     for c in (spy, ief):
         assert c["type"] == "market" and c["time_in_force"] == "day" and c["side"] == "buy"
-    assert spy["qty"] == "40" and spy["client_order_id"] == "demo2-2026-12-21-SPY"
-    assert ief["qty"] == "100" and ief["client_order_id"] == "demo2-2026-12-21-IEF"
+    assert spy["qty"] == "80" and spy["client_order_id"] == "demo2-2026-12-21-SPY"
+    assert ief["qty"] == "200" and ief["client_order_id"] == "demo2-2026-12-21-IEF"
     assert all(x["stato"] == "filled" for x in r1["righe"])
     # rilanciato nello stesso giorno: nessun altro ordine
     r2 = _giro(s, tmp_path)
@@ -210,11 +217,12 @@ def test_ogni_parte_10000_e_il_resto_non_si_usa(tmp_path, pesi):
     st = _stato(tmp_path)
     assert all(v["capitale_iniziale"] == E.CAPITALE_PARTE == 10_000 for v in st["parti"].values()) and len(st["parti"]) == 5
     q = {k: v["quote"] for k, v in st["parti"].items()}
-    assert q["20-vigilia"] == pytest.approx(20) and q["50-VIX9D"] == pytest.approx(20) and q["88-IEF-fine-mese"] == pytest.approx(100)
+    assert q["20-vigilia"] == pytest.approx(40) and q["50-VIX9D"] == pytest.approx(40) and q["88-IEF-fine-mese"] == pytest.approx(200)
     assert q["56-incertezza"] == 0 and q["96-volatilità"] == 0
+    assert st["parti"]["20-vigilia"]["contanti"] == pytest.approx(-10_000)           # leva 2: il prestito virtuale e' nei contanti della parte
     tot = sum(v["contanti"] + v["quote"] * PREZZI[v["simbolo"]] for v in st["parti"].values())
     assert tot == pytest.approx(50_000) and tot <= 100_000                       # la somma delle parti non supera il conto
-    assert s.pos == {"SPY": 40, "IEF": 100} and s.contante == pytest.approx(100_000 - 40 * 500 - 100 * 100)
+    assert s.pos == {"SPY": 80, "IEF": 200} and s.contante == pytest.approx(100_000 - 80 * 500 - 200 * 100)
 
 
 def test_conto_troppo_piccolo_rifiutato(tmp_path, pesi):
@@ -229,7 +237,7 @@ def test_una_parte_non_supera_10000_piu_il_suo_guadagno():
     tutti = {s: 1.0 for s in E.STRATEGIE}
     pl = E.piano(parti, {**tutti, "x": 5.0}, PREZZI, {"SPY": 0, "IEF": 0}, 1e9, 100_000)     # anche con un peso fuori scala
     for s, x in E.STRATEGIE.items():
-        assert pl[x]["volute"][s] * PREZZI[x] <= E.CAPITALE_PARTE + 1e-9
+        assert pl[x]["volute"][s] * PREZZI[x] <= L * E.CAPITALE_PARTE + 1e-9
     E.ripartisci(parti, pl["SPY"]["volute"], pl["SPY"]["finale"], 500.0)
     E.ripartisci(parti, pl["IEF"]["volute"], pl["IEF"]["finale"], 100.0)
     nuovi = {"SPY": 600.0, "IEF": 110.0}                                      # SPY +20%, IEF +10%
@@ -237,17 +245,17 @@ def test_una_parte_non_supera_10000_piu_il_suo_guadagno():
     for s, x in E.STRATEGIE.items():
         p = parti[s]
         guadagno = E.valore_parte(p, nuovi[x]) - p["capitale_iniziale"]
-        assert pl2[x]["volute"][s] * nuovi[x] <= E.CAPITALE_PARTE + guadagno + 1e-6
+        assert pl2[x]["volute"][s] * nuovi[x] <= L * (E.CAPITALE_PARTE + guadagno) + 1e-6
     somma = sum(E.valore_parte(parti[s], nuovi[x]) for s, x in E.STRATEGIE.items())
-    assert somma <= 100_000 + sum(pl["SPY"]["volute"].values()) * 100 + 100 * 10   # il conto cresce con lo stesso guadagno
+    assert somma == pytest.approx(50_000 + sum(pl["SPY"]["volute"].values()) * 100 + pl["IEF"]["finale"] * 10)   # lo stesso guadagno del conto
 
 
 def test_somma_delle_parti_su_spy():
     parti = E.parti_iniziali(90_000)
     pesi = {"20-vigilia": 1.0, "50-VIX9D": 0.0, "56-incertezza": 1.0, "88-IEF-fine-mese": 0.0, "96-volatilità": 1.0}
     pl = E.piano(parti, pesi, {"SPY": 400.0, "IEF": 100.0}, {"SPY": 0, "IEF": 0}, 90_000, 90_000)
-    assert pl["SPY"]["volute"]["20-vigilia"] == pytest.approx(25.0) and pl["SPY"]["volute"]["50-VIX9D"] == 0
-    assert pl["SPY"]["somma"] == pytest.approx(75.0) and pl["SPY"]["finale"] == 75 and pl["IEF"]["finale"] == 0
+    assert pl["SPY"]["volute"]["20-vigilia"] == pytest.approx(50.0) and pl["SPY"]["volute"]["50-VIX9D"] == 0
+    assert pl["SPY"]["somma"] == pytest.approx(150.0) and pl["SPY"]["finale"] == 150 and pl["IEF"]["finale"] == 0
     assert "88-IEF-fine-mese" not in pl["SPY"]["volute"] and list(pl["IEF"]["volute"]) == ["88-IEF-fine-mese"]
 
 
@@ -389,10 +397,10 @@ def test_yahoo_indietro_ferma_88_e_96_non_la_20(tmp_path, monkeypatch):
     s = SessioneFinta()                                            # giro del 21/12: serve la chiusura del 18/12
     spy = _spy_finto("2026-12-18")                                 # ultima chiusura 17/12
     r = E.giro(cliente=E.Alpaca(s), dati={"SPY": spy, "errori": {}}, cartella=tmp_path, dormi=lambda x: None, stampa=lambda *a: None)
-    assert [c[2]["qty"] for c in _post(s, "SPY")] == ["20"]       # solo la parte della 20 (10.000 $ a 500); 50 e 56 senza dati: ferme
+    assert [c[2]["qty"] for c in _post(s, "SPY")] == ["40"]       # solo la parte della 20 (10.000 $ a leva 2, a 500); 50 e 56 ferme
     assert not _post(s, "IEF") and "indietro" in _riga(r, "IEF")["stato"] and "ferme" in _riga(r, "IEF")["stato"]
     st = _stato(tmp_path)
-    assert st["parti"]["20-vigilia"]["quote"] == pytest.approx(20) and st["parti"]["88-IEF-fine-mese"]["quote"] == 0
+    assert st["parti"]["20-vigilia"]["quote"] == pytest.approx(40) and st["parti"]["88-IEF-fine-mese"]["quote"] == 0
 
 
 def test_stato_vecchio_a_tre_parti_rifiutato(tmp_path, pesi):
@@ -437,12 +445,12 @@ def test_errore_dopo_invio_lascia_traccia_e_si_riconcilia(tmp_path, pesi):
     with pytest.raises(TimeoutError):
         _giro(s, tmp_path)
     st = _stato(tmp_path)
-    assert st["in_volo"]["SPY"]["id_cliente"] == "demo2-2026-12-21-SPY" and st["in_volo"]["SPY"]["quantita"] == "40"
+    assert st["in_volo"]["SPY"]["id_cliente"] == "demo2-2026-12-21-SPY" and st["in_volo"]["SPY"]["quantita"] == "80"
     s.rompi_dopo_post = False
     r = _giro(s, tmp_path)                                     # stesso giorno: riconcilia SPY, nessun secondo ordine SPY; l'IEF parte
     assert len(_post(s, "SPY")) == 1 and len(_post(s, "IEF")) == 1
     st = _stato(tmp_path)
-    assert st["in_volo"] == {} and st["parti"]["20-vigilia"]["quote"] == pytest.approx(20)
+    assert st["in_volo"] == {} and st["parti"]["20-vigilia"]["quote"] == pytest.approx(40)
     giornale = (tmp_path / "giornale.csv").read_text()
     assert "o1" in giornale and "chiuso al giro dopo" in giornale
     assert "gia' mandato" in _riga(r, "SPY")["stato"] and _riga(r, "IEF")["stato"] == "filled"
@@ -456,7 +464,7 @@ def test_ordine_non_chiuso_in_60_secondi(tmp_path, pesi):
     s.esegui_tutto()
     _giro(s, tmp_path)
     st = _stato(tmp_path)
-    assert st["in_volo"] == {} and st["parti"]["88-IEF-fine-mese"]["quote"] == pytest.approx(100)
+    assert st["in_volo"] == {} and st["parti"]["88-IEF-fine-mese"]["quote"] == pytest.approx(200)
     assert len(_post(s)) == 2
     assert len((tmp_path / "giornale.csv").read_text().strip().splitlines()) == 5   # le righe degli ordini aggiornate + quelle del giro
 
@@ -529,10 +537,10 @@ def test_fonte_giu_ferma_solo_chi_la_usa(tmp_path, monkeypatch):
     dati = {"SPY": _spy_finto("2026-12-18"), "EPU": pd.Series(dtype=float), "VIX_Y": pd.DataFrame(), "VIX": pd.Series(dtype=float),
             "errori": {"VIX9D": "Cboe giu'"}}
     r = E.giro(cliente=E.Alpaca(s), dati=dati, cartella=tmp_path, dormi=lambda x: None, stampa=lambda *a: None)
-    assert [c[2]["qty"] for c in _post(s, "SPY")] == ["20"] and [c[2]["qty"] for c in _post(s, "IEF")] == ["100"]   # 20 e 88 vanno
+    assert [c[2]["qty"] for c in _post(s, "SPY")] == ["40"] and [c[2]["qty"] for c in _post(s, "IEF")] == ["200"]   # 20 e 88 vanno
     assert not r["blocchi"] and any("50-VIX9D: FERMA" in n and "Cboe giu'" in n for n in r["note"])
     st = _stato(tmp_path)
-    assert st["parti"]["50-VIX9D"]["quote"] == 0 and st["parti"]["20-vigilia"]["quote"] == pytest.approx(20)
+    assert st["parti"]["50-VIX9D"]["quote"] == 0 and st["parti"]["20-vigilia"]["quote"] == pytest.approx(40)
     assert "50=0 ferma" in _riga(r, "SPY")["pesi"]
 
 
@@ -579,16 +587,17 @@ def test_ordina_rifiuta_quantita_non_valide(q):
     assert not _post(s)
 
 
-def test_quantita_frazionarie_e_idempotenza(tmp_path, pesi):
+def test_quantita_frazionarie_e_idempotenza(tmp_path, pesi, monkeypatch):
+    monkeypatch.setattr(E, "TASSO_PRESTITO", 0.0)                 # qui si provano gli arrotondamenti: senza interessi del prestito
     s = SessioneFinta(prezzi={"SPY": 718.89, "IEF": 95.37})
     _giro(s, tmp_path)
     spy, ief = _post(s, "SPY")[0][2], _post(s, "IEF")[0][2]
-    assert spy["qty"] == "27.8206" and ief["qty"] == "104.8547"          # 20.000 $ e 10.000 $ per difetto a 4 decimali
+    assert spy["qty"] == "55.6413" and ief["qty"] == "209.7095"          # leva 2: 40.000 $ e 20.000 $ per difetto a 4 decimali
     assert spy["type"] == "market" and spy["time_in_force"] == "day" and ief["time_in_force"] == "day"
-    assert float(spy["qty"]) * 718.89 <= 20_000 and float(ief["qty"]) * 95.37 <= 10_000
-    assert 20_000 - float(spy["qty"]) * 718.89 < 0.0001 * 718.89     # investe il 100% della regola meno il resto dell'arrotondamento
+    assert float(spy["qty"]) * 718.89 <= 40_000 and float(ief["qty"]) * 95.37 <= 20_000
+    assert 40_000 - float(spy["qty"]) * 718.89 < 0.0001 * 718.89     # investe il 100% della regola meno il resto dell'arrotondamento
     st = _stato(tmp_path)
-    assert st["parti"]["20-vigilia"]["quote"] + st["parti"]["50-VIX9D"]["quote"] == pytest.approx(27.8206)
+    assert st["parti"]["20-vigilia"]["quote"] + st["parti"]["50-VIX9D"]["quote"] == pytest.approx(55.6413)
     # giorno dopo, stessi pesi e prezzi: nessun ordine (differenza zero o sotto 1 $)
     s.giorno = "2026-12-22"
     r = _giro(s, tmp_path)
@@ -598,13 +607,13 @@ def test_quantita_frazionarie_e_idempotenza(tmp_path, pesi):
 def test_vendita_di_tutta_la_posizione_quantita_esatta(tmp_path, pesi, monkeypatch):
     s = SessioneFinta(prezzi={"SPY": 718.89, "IEF": 95.37})
     _giro(s, tmp_path)
-    s.pos["SPY"] = Decimal("27.820667978")                         # la posizione vera di Alpaca, con 9 decimali
+    s.pos["SPY"] = Decimal("55.641334978")                         # la posizione vera di Alpaca, con 9 decimali
     zero = {x: 0.0 for x in E.STRATEGIE}
     monkeypatch.setattr(E, "quote_strategie", lambda dati, g, adesso, stato: (dict(zero), [], {}, [], {}))
     s.giorno = "2026-12-22"
     _giro(s, tmp_path)
     vendite = [c[2] for c in _post(s) if c[2]["side"] == "sell"]
-    assert {v["symbol"]: v["qty"] for v in vendite} == {"SPY": "27.820667978", "IEF": "104.8547"}
+    assert {v["symbol"]: v["qty"] for v in vendite} == {"SPY": "55.641334978", "IEF": "209.7095"}
     assert s.pos == {"SPY": 0, "IEF": 0}
     st = _stato(tmp_path)
     assert all(abs(v["quote"]) < 1e-9 for v in st["parti"].values())
@@ -617,22 +626,131 @@ def test_niente_corti_con_le_frazioni():
     assert pl["SPY"]["qta"] == "0.000000007" and pl["IEF"]["qta"] == "3.123456789" and pl["SPY"]["finale"] == pl["IEF"]["finale"] == 0
     # vendita parziale: per difetto, la posizione resta sopra la somma voluta (mai sotto zero)
     parti["20-vigilia"].update(quote=0.0, contanti=10_000.0)
-    pesi = {**zero, "20-vigilia": 0.5}                              # vuole 10 quote a 500
+    pesi = {**zero, "20-vigilia": 0.5}                              # vuole 20 quote a 500 (mezzo peso, leva 2)
     pl = E.piano(parti, pesi, PREZZI, {"SPY": "25.123456789", "IEF": "0"}, 0, 50_000)
-    assert pl["SPY"]["lato"] == "sell" and pl["SPY"]["qta"] == "15.1234" and pl["SPY"]["finale"] >= pl["SPY"]["somma"] >= 0
+    assert pl["SPY"]["lato"] == "sell" and pl["SPY"]["qta"] == "5.1234" and pl["SPY"]["finale"] >= pl["SPY"]["somma"] >= 0
     with pytest.raises(E.Rifiuto):
         E.piano(parti, zero, PREZZI, {"SPY": "-1", "IEF": "0"}, 0, 50_000)
     with pytest.raises(E.Rifiuto, match="9 decimali"):
         E.piano(parti, zero, PREZZI, {"SPY": "1.0000000001", "IEF": "0"}, 0, 50_000)
 
 
-def test_posizione_frazionaria_non_rifiutata(tmp_path, pesi):
+def test_posizione_frazionaria_non_rifiutata(tmp_path, pesi, monkeypatch):
+    monkeypatch.setattr(E, "TASSO_PRESTITO", 0.0)                 # senza interessi: la vendita e' solo la parte in piu'
     s = SessioneFinta()
-    _giro(s, tmp_path)                                             # crea lo stato: SPY 40, IEF 100
-    s.pos["SPY"] = Decimal("40.5")
+    _giro(s, tmp_path)                                             # crea lo stato: SPY 80, IEF 200 (leva 2)
+    s.pos["SPY"] = Decimal("80.5")
     s.giorno = "2026-12-22"
-    r = _giro(s, tmp_path)                                         # nessun rifiuto; la parte in piu' (0,5) si vende per tornare a 40
-    assert _riga(r, "SPY")["posizione_prima"] == "40.5" and [c[2]["qty"] for c in _post(s, "SPY")][-1] == "0.5"
+    r = _giro(s, tmp_path)                                         # nessun rifiuto; la parte in piu' (0,5) si vende per tornare a 80
+    assert _riga(r, "SPY")["posizione_prima"] == "80.5" and [c[2]["qty"] for c in _post(s, "SPY")][-1] == "0.5"
+
+
+# ------------------------------------------------------------------ leva 2 (21/12, «Prepara demo leva 2») e prestito virtuale
+def test_leva_2_e_mai_oltre_2(monkeypatch):
+    assert E.LEVA == 2.0 and E.LEVA_MASSIMA == 2.0
+    parti = E.parti_iniziali(100_000)
+    pesi = {s: 0.0 for s in E.STRATEGIE}
+    pesi.update({"20-vigilia": 1.0, "50-VIX9D": 0.5, "88-IEF-fine-mese": 1.0})
+    pl = E.piano(parti, pesi, PREZZI, {"SPY": 0, "IEF": 0}, 1e9, 100_000)
+    assert pl["SPY"]["volute"]["20-vigilia"] == pytest.approx(40) and pl["SPY"]["volute"]["50-VIX9D"] == pytest.approx(20)
+    assert pl["IEF"]["volute"]["88-IEF-fine-mese"] == pytest.approx(200)
+    monkeypatch.setattr(E, "LEVA", 5.0)                           # anche se qualcuno alzasse LEVA, di notte mai oltre 2 (Alpaca)
+    pl = E.piano(parti, {**pesi, "20-vigilia": 3.0}, PREZZI, {"SPY": 0, "IEF": 0}, 1e9, 100_000)
+    assert pl["SPY"]["volute"]["20-vigilia"] == pytest.approx(40)
+
+
+def test_interessi_sul_debito_del_gruppo():
+    parti = E.parti_iniziali(100_000)
+    for k in ("20-vigilia", "50-VIX9D", "56-incertezza"):        # tre parti dentro a leva 2 (-10.000), due fuori (+10.000): debito 10.000
+        parti[k]["contanti"] = -10_000.0
+    q, debito = E.interessi(parti, 3)
+    assert debito == pytest.approx(10_000) and set(q) == {"20-vigilia", "50-VIX9D", "56-incertezza"}
+    assert sum(q.values()) == pytest.approx(10_000 * 0.0675 * 3 / 360) and q["20-vigilia"] == pytest.approx(q["50-VIX9D"])
+    parti["56-incertezza"]["contanti"] = 10_000.0               # i contanti delle parti fuori coprono: nessun debito, nessun interesse
+    assert E.interessi(parti, 3) == ({}, 0.0)
+    parti["56-incertezza"]["contanti"] = -10_000.0
+    assert E.interessi(parti, 0)[0] == {}
+
+
+def test_interessi_pagati_una_volta_al_giorno(tmp_path, pesi):
+    s = SessioneFinta()
+    _giro(s, tmp_path)                                             # lunedi' 21/12: compra a leva 2, segna la data
+    st = _stato(tmp_path)
+    assert st["interessi_fino_al"] == "2026-12-21" and all("interessi_pagati" not in v for v in st["parti"].values())
+    debito = -sum(v["contanti"] for v in st["parti"].values())
+    assert debito == pytest.approx(10_000)                        # 20, 50 e 88 a -10.000; 56 e 96 a +10.000
+    s.giorno = "2026-12-22"
+    s.aperto = False
+    _giro(s, tmp_path)                                             # giro bloccato: nessun interesse, data ferma
+    assert _stato(tmp_path)["interessi_fino_al"] == "2026-12-21"
+    _giro(s, tmp_path, prova=True)                                 # prova: niente scritto
+    assert _stato(tmp_path)["interessi_fino_al"] == "2026-12-21"
+    s.aperto = True
+    r = _giro(s, tmp_path)                                         # martedi': un giorno di interessi
+    st = _stato(tmp_path)
+    pagati = sum(v.get("interessi_pagati", 0.0) for v in st["parti"].values())
+    assert st["interessi_fino_al"] == "2026-12-22" and pagati == pytest.approx(10_000 * 0.0675 / 360)
+    assert any("prestito virtuale" in n for n in r["note"])
+    _giro(s, tmp_path)                                             # rilanciato lo stesso giorno: bloccato, niente di nuovo
+    assert sum(v.get("interessi_pagati", 0.0) for v in _stato(tmp_path)["parti"].values()) == pytest.approx(pagati)
+
+
+def _parti_dentro(prezzo=500.0):
+    """Parti dopo un giro a leva 2 con tutte dentro: ogni parte 10.000 $ di valore, 20.000 $ di SPY o IEF, contanti -10.000."""
+    parti = E.parti_iniziali(100_000)
+    for s, x in E.STRATEGIE.items():
+        parti[s].update(quote=20_000 / PREZZI[x], contanti=-10_000.0)
+    return parti
+
+
+def test_parte_ferma_vende_solo_oltre_la_leva_2():
+    parti = _parti_dentro()
+    tutti = {s: 1.0 for s in E.STRATEGIE}
+    giu = {"SPY": 400.0, "IEF": 100.0}                            # SPY -20%: la parte vale 8.000 - 10.000 + ... = 6.000, la leva salirebbe a 2,67
+    pos = {"SPY": str(4 * 40), "IEF": "200"}
+    pl = E.piano(parti, tutti, giu, pos, 1e9, 100_000, ferme={"56-incertezza": ["fonte giu'"]})
+    v56 = E.valore_parte(parti["56-incertezza"], 400.0)
+    assert v56 == pytest.approx(6_000) and pl["SPY"]["volute"]["56-incertezza"] == pytest.approx(2 * 6_000 / 400)
+    assert pl["SPY"]["tagliate"] == ["56-incertezza"] and pl["SPY"]["volute"]["56-incertezza"] * 400 <= 2 * v56 + 1e-6
+    su = {"SPY": 600.0, "IEF": 100.0}                             # SPY +20%: la parte ferma NON compra (tiene le sue 40 quote)
+    pl = E.piano(parti, tutti, su, pos, 1e9, 100_000, ferme={"56-incertezza": ["fonte giu'"]})
+    assert pl["SPY"]["volute"]["56-incertezza"] == pytest.approx(40) and pl["SPY"]["tagliate"] == []
+
+
+def test_tutte_ferme_passa_solo_la_vendita_oltre_la_leva_2(tmp_path, monkeypatch):
+    spy_parti = E.di("SPY")
+    ferme = {s: ["fonte giu'"] for s in spy_parti}
+    monkeypatch.setattr(E, "quote_strategie", lambda dati, g, adesso, stato: ({s: 1.0 for s in E.STRATEGIE}, [], {}, [], dict(ferme)))
+    s = SessioneFinta(pos={"SPY": 160, "IEF": 200}, prezzi={"SPY": 400.0})       # SPY -20% dopo un giro a leva 2
+    st = {"creato": "x", "capitale_iniziale_conto": 100_000.0, "parti": _parti_dentro(), "pesi": {}, "decisioni_56": {}, "giri": {},
+          "in_volo": {}, "impronta_conto": E.impronta_conto("PA2SECONDO"), "interessi_fino_al": "2026-12-21"}
+    (tmp_path / "stato.json").write_text(json.dumps(st))
+    (tmp_path / "giornale.csv").write_text(",".join(E.COLONNE) + "\n")
+    r = _giro(s, tmp_path)
+    vendite = [c[2] for c in _post(s, "SPY")]
+    assert len(vendite) == 1 and vendite[0]["side"] == "sell"
+    assert float(vendite[0]["qty"]) == pytest.approx(160 - 4 * 2 * 6_000 / 400, abs=1e-3)   # torna a 2 volte il valore di ogni parte
+    assert any("passa solo la vendita" in n for n in r["note"])
+    # stesso giorno ma con lo SPY risalito: nessun eccesso, quindi nessun ordine e il blocco «tutte ferme» resta
+    s2 = SessioneFinta(pos={"SPY": 160, "IEF": 200}, prezzi={"SPY": 600.0})
+    (tmp_path / "stato.json").write_text(json.dumps(st))
+    (tmp_path / "giornale.csv").write_text(",".join(E.COLONNE) + "\n")
+    r2 = _giro(s2, tmp_path)
+    assert not _post(s2, "SPY") and "ferme oggi" in _riga(r2, "SPY")["stato"]
+
+
+def test_potere_della_notte_limita_gli_acquisti(tmp_path, pesi):
+    s = SessioneFinta(potere=30_000)
+    r = _giro(s, tmp_path)
+    comprato = sum(float(c[2]["qty"]) * PREZZI[c[2]["symbol"]] for c in _post(s))
+    assert comprato <= 0.995 * 30_000 + 1e-6 and any("potere d'acquisto" in n for n in r["note"])
+
+
+def test_senza_potere_della_notte_si_usa_il_contante(tmp_path, pesi):
+    s = SessioneFinta(potere=None, contante=55_000, valore=100_000)
+    r = _giro(s, tmp_path)
+    comprato = sum(float(c[2]["qty"]) * PREZZI[c[2]["symbol"]] for c in _post(s))
+    assert comprato <= 0.995 * 55_000 + 1e-6 and any("non da' il potere" in n for n in r["note"])
 
 
 # ------------------------------------------------------------------ segreti

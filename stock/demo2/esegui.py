@@ -1,6 +1,9 @@
 """Secondo conto demo di Alpaca: le strategie promosse su ETF (decisioni del proprietario del 17 e del 18 dicembre 2026): 20-vigilia,
 50-VIX9D, 56-incertezza e 96-volatilità tengono SPY o zero, 88-IEF-fine-mese tiene IEF o zero. Ognuna ha una parte fissa di 10.000 $
-(18/12: «ognuno usi 10k al massimo»); il resto del conto resta in contanti e non si usa.
+(18/12: «ognuno usi 10k al massimo»); il resto del conto resta in contanti e non si usa. Dal 21/12 («Prepara demo leva 2», prova 118)
+ogni parte tiene il suo simbolo a LEVA 2: quote = peso x 2 x valore della parte / prezzo. Il prestito e' virtuale: le parti investite hanno i
+contanti sotto zero, e il debito del gruppo (quanto i contanti delle cinque parti insieme sono sotto zero) paga il 6,75% l'anno su 360 giorni,
+come nelle prove (`stock/README.md`); sul conto di Alpaca i 50.000 $ che le parti non usano coprono quasi sempre l'esposizione.
 
     python3 -m stock.demo2.esegui            # un giro (pensato per le 15:40 di New York dei giorni di borsa): al massimo un ordine per simbolo
     python3 -m stock.demo2.esegui --prova    # calcola tutto e stampa cosa farebbe: nessun ordine, nessun file scritto
@@ -44,9 +47,13 @@ HOST_PERMESSI = {"paper-api.alpaca.markets", "data.alpaca.markets"}
 HOST_VIETATO = "api.alpaca.markets"                     # soldi veri: rifiutato sempre
 SIMBOLI = ("SPY", "IEF")                                # lista chiusa: ogni altro simbolo e' rifiutato
 CAPITALE_PARTE = 10_000.0                               # parte fissa di ogni strategia al primo giro (USD); il resto del conto non si usa
+LEVA = 2.0                                              # 21/12, «Prepara demo leva 2»: esposizione = peso x LEVA x valore della parte
+LEVA_MASSIMA = 2.0                                      # Alpaca: di notte al massimo 2 volte (Reg T); mai di piu', qualunque cosa dica LEVA
+TASSO_PRESTITO = 0.0675                                 # prestito virtuale del gruppo, all'anno su 360 giorni di calendario (come le prove)
+GIORNI_TASSO = 360
 MINUTI_MIN, MINUTI_MAX = 5, 30                          # si ordina solo se mancano fra 5 e 30 minuti alla chiusura
 TETTO_ORDINE = 1.10                                     # valore di un ordine <= 110% del valore del conto
-MARGINE_CONTANTE = 0.995                                # si compra fino al 99,5% del contante (lo scarto di prezzo di un ordine a mercato)
+MARGINE_ACQUISTO = 0.995                                # si compra fino al 99,5% del potere d'acquisto della notte (scarto di un ordine a mercato)
 PASSO = Decimal("0.0001")                               # quote frazionarie (18/12: «Frazioni di quota»): acquisti e vendite parziali per difetto a 4 decimali
 QUANTITA = re.compile(r"[0-9]+(\.[0-9]{1,9})?")         # Alpaca: quantita' frazionaria come testo, al massimo 9 decimali
 MINIMO_ORDINE_USD = 1.0                                 # differenza sotto 1 $ (resti degli arrotondamenti): nessun ordine, tranne la vendita di tutto
@@ -71,6 +78,7 @@ NON_BLOCCANTI = {"IEF"}                                 # i prezzi dell'IEF di Y
 FONTI = {"20-vigilia": (), "50-VIX9D": ("VIX9D", "VIX"), "56-incertezza": ("EPU", "VIX_Y"), "88-IEF-fine-mese": ("SPY",),
          "96-volatilità": ("SPY",)}
 assert set(FONTI) == set(STRATEGIE)
+assert 1.0 <= LEVA <= LEVA_MASSIMA and 0.0 <= TASSO_PRESTITO < 0.5
 
 QUI = Path(__file__).parent
 F_STATO = QUI / "stato.json"
@@ -419,7 +427,8 @@ def quote_strategie(dati: dict, g: pd.Timestamp, adesso: datetime, stato: dict) 
             pesi[s] = float(prima.get(s, 0.0))
             ferme.setdefault(s, ["peso non calcolato"])
         if s in ferme:
-            note.append(f"{s}: FERMA oggi ({'; '.join(ferme[s])}): tiene le sue quote, nessun ordine per lei; le altre vanno avanti")
+            note.append(f"{s}: FERMA oggi ({'; '.join(ferme[s])}): tiene le sue quote (mai oltre {min(LEVA, LEVA_MASSIMA):g} volte "
+                        "il suo valore: l'eccesso si vende), nessun altro ordine per lei; le altre vanno avanti")
     return pesi, note, nuove56, errori, ferme
 
 
@@ -436,27 +445,67 @@ def valore_parte(p: dict, prezzo: float) -> float:
     return p["contanti"] + p["quote"] * prezzo
 
 
-def piano(parti: dict, pesi: dict, prezzi: dict, pos_prima: dict, contante: float, valore_conto: float, ferme=()) -> dict:
-    """Per simbolo: quote volute per parte (frazionarie, mai oltre il valore della parte; una strategia in `ferme` tiene le sue quote), la
+def interessi(parti: dict, giorni: int) -> tuple[dict, float]:
+    """Prestito virtuale (21/12, leva 2): il debito del gruppo e' quanto i contanti delle parti, sommati, sono sotto zero (le parti fuori dal
+    mercato prestano i loro contanti a quelle dentro, come in un conto vero che tiene solo queste parti e come nella prova 118). Paga
+    TASSO_PRESTITO all'anno su GIORNI_TASSO giorni di calendario, diviso fra le parti con i contanti sotto zero in proporzione. Ritorna
+    ({strategia: interesse in USD}, debito del gruppo). `giorni` <= 0: nessun interesse."""
+    neg = {s: -float(p["contanti"]) for s, p in parti.items() if float(p["contanti"]) < 0}
+    debito = max(0.0, -sum(float(p["contanti"]) for p in parti.values()))
+    if giorni <= 0 or debito <= 0 or not neg:
+        return {}, debito
+    tot = sum(neg.values())
+    quanto = debito * TASSO_PRESTITO * giorni / GIORNI_TASSO
+    return {s: quanto * v / tot for s, v in neg.items()}, debito
+
+
+def paga_interessi(stato: dict, g: pd.Timestamp) -> list:
+    """Interessi dal giorno dell'ultimo pagamento (`interessi_fino_al`) alla chiusura di `g`: sul debito tenuto da allora (contanti delle parti
+    prima degli ordini di oggi). La prima volta (stato senza la data) segna solo la data. Ritorna le note."""
+    ultimo = stato.get("interessi_fino_al")
+    stato["interessi_fino_al"] = str(g.date())
+    if not ultimo:
+        return [f"prestito virtuale: conto degli interessi dal {g.date()}"]
+    giorni = (g - pd.Timestamp(ultimo)).days
+    q, debito = interessi(stato["parti"], giorni)
+    for s, v in q.items():
+        stato["parti"][s]["contanti"] -= v
+        stato["parti"][s]["interessi_pagati"] = stato["parti"][s].get("interessi_pagati", 0.0) + v
+    if q:
+        return [f"prestito virtuale: {sum(q.values()):,.2f} $ di interessi per {giorni} giorni (debito del gruppo {debito:,.2f} $, "
+                f"{TASSO_PRESTITO:.2%} su {GIORNI_TASSO}): " + ", ".join(f"{s[:2]} {v:.2f}" for s, v in q.items())]
+    return []
+
+
+def piano(parti: dict, pesi: dict, prezzi: dict, pos_prima: dict, potere: float, valore_conto: float, ferme=()) -> dict:
+    """Per simbolo: quote volute per parte (frazionarie, mai oltre LEVA volte il valore della parte; una strategia in `ferme` tiene le sue quote, ma
+    mai oltre LEVA volte il suo valore: vende l'eccesso, mai compra; `tagliate` = le ferme tagliate dal tetto), la
     somma e l'ordine in quote frazionarie (18/12: «Frazioni di quota»): un acquisto o una vendita parziale per difetto a 4 decimali (mai oltre
     la somma voluta), con somma voluta zero la vendita di tutta la posizione con la quantita' esatta di /v2/positions (`pos_prima`: testo o
-    numero). Limiti: niente corti, niente leva (gli acquisti di tutti i simboli insieme al massimo il 99,5% del contante), valore di un ordine
+    numero). Limiti: niente corti; leva al massimo LEVA sul valore di ogni parte (21/12); gli acquisti di tutti i simboli insieme al massimo il
+    99,5% di `potere` (il potere d'acquisto della notte di Alpaca, o il contante se Alpaca non lo da'); valore di un ordine
     <= TETTO_ORDINE * conto; una differenza sotto MINIMO_ORDINE_USD non si ordina (tranne la vendita di tutto). `qta` = quantita' dell'ordine
     come testo ("" se nessun ordine), `diff` con il segno, `finale` = posizione dopo l'ordine."""
     if not (valore_conto > 0):
         raise Rifiuto("valore del conto non positivo")
-    resto = max(contante, 0.0) * MARGINE_CONTANTE
+    resto = max(potere, 0.0) * MARGINE_ACQUISTO
     out = {}
     for sim in SIMBOLI:
         prezzo = prezzi[sim]
         if not (prezzo > 0 and math.isfinite(prezzo)):
             raise Rifiuto(f"prezzo di {sim} non valido")
-        vol = {}
+        vol, tagliate = {}, []
         for s in di(sim):
+            tetto_parte = min(LEVA, LEVA_MASSIMA) * max(valore_parte(parti[s], prezzo), 0.0) / prezzo
             if s in ferme:
-                vol[s] = max(float(parti[s]["quote"]), 0.0)
+                # revisione del 21/12, Alto 1: una parte ferma tiene le sue quote ma mai oltre LEVA volte il suo valore (a leva 2 i suoi
+                # contanti sono sotto zero, e ogni discesa alzerebbe la sua leva): vende solo l'eccesso, non compra mai
+                tiene = max(float(parti[s]["quote"]), 0.0)
+                vol[s] = min(tiene, tetto_parte)
+                if vol[s] < tiene - 1e-9:
+                    tagliate.append(s)
             else:
-                vol[s] = min(max(pesi[s], 0.0), 1.0) * max(valore_parte(parti[s], prezzo), 0.0) / prezzo
+                vol[s] = min(max(pesi[s], 0.0), 1.0) * tetto_parte
         somma = sum(vol.values())
         voluta = per_difetto(somma)
         note = []
@@ -475,7 +524,7 @@ def piano(parti: dict, pesi: dict, prezzi: dict, pos_prima: dict, contante: floa
             diff = (voluta - pp).quantize(PASSO, rounding=ROUND_DOWN)
             massimo = per_difetto(resto / prezzo)
             if diff > massimo:
-                note.append(f"{sim}: limite del contante: {testo_quantita(diff)} -> {testo_quantita(massimo)}")
+                note.append(f"{sim}: limite del potere d'acquisto della notte: {testo_quantita(diff)} -> {testo_quantita(massimo)}")
                 diff = massimo
         else:
             diff = -((pp - voluta).quantize(PASSO, rounding=ROUND_DOWN))   # vendita parziale per difetto: resta >= la somma voluta
@@ -490,7 +539,9 @@ def piano(parti: dict, pesi: dict, prezzi: dict, pos_prima: dict, contante: floa
             diff = -pp
         finale = pp + diff
         resto -= max(float(diff), 0.0) * prezzo
-        out[sim] = {"volute": vol, "somma": somma, "voluta": float(voluta), "finale": float(finale), "diff": float(diff),
+        if tagliate:
+            note.append(f"{sim}: ferme oltre {min(LEVA, LEVA_MASSIMA):g} volte il loro valore: {', '.join(tagliate)} vendono l'eccesso")
+        out[sim] = {"volute": vol, "somma": somma, "voluta": float(voluta), "finale": float(finale), "diff": float(diff), "tagliate": tagliate,
                     "qta": testo_quantita(abs(diff)) if diff else "", "lato": "buy" if diff > 0 else "sell" if diff < 0 else "",
                     "note": note}
     return out
@@ -575,8 +626,9 @@ def scrivi_md(righe_giro: list, parti: dict, prezzi: dict, pesi: dict, note: lis
     testo = (f"# Secondo conto demo: stato del giro\n\nGiro del **{r0['data']}** alle {r0['ora_ny']} di New York "
              f"({r0['minuti_alla_chiusura']} minuti alla chiusura). Scritto da `python3 -m stock.demo2.esegui`.\n\n"
              f"| strategia | simbolo | peso | quote tenute | valore della parte | capitale iniziale |\n|---|---|---|---|---|---|\n{p}\n\n"
-             f"{o}\n* Valore del conto: {r0['valore_conto']} USD (le parti usano al massimo {CAPITALE_PARTE:,.0f} $ ciascuna più il loro "
-             f"guadagno; il resto resta in contanti).\n\nNote:\n" + "\n".join(f"* {n}" for n in note) + "\n")
+             f"{o}\n* Valore del conto: {r0['valore_conto']} USD (ogni parte parte da {CAPITALE_PARTE:,.0f} $ e tiene il suo simbolo a leva "
+             f"{LEVA:g}: fino a {LEVA:g} volte il suo valore; il prestito e' virtuale, al {TASSO_PRESTITO:.2%} l'anno, gia' tolto dai contanti "
+             f"delle parti; il resto del conto non si usa).\n\nNote:\n" + "\n".join(f"* {n}" for n in note) + "\n")
     tmp = f.with_suffix(".tmp")
     tmp.write_text(testo, encoding="utf-8")
     tmp.replace(f)
@@ -670,6 +722,13 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
     posizioni = cliente.leggi("/v2/positions")
     valore_conto, contante = float(conto["equity"]), float(conto["cash"])
     note, rifiuti, blocchi = [], [], []
+    try:
+        potere = float(conto["regt_buying_power"])                # di notte: 2 x patrimonio - posizioni (Reg T)
+        if not math.isfinite(potere):
+            raise ValueError(potere)
+    except (KeyError, TypeError, ValueError):
+        potere = contante
+        note.append("Alpaca non da' il potere d'acquisto della notte: acquisti fino al contante")
     altre = [p["symbol"] for p in posizioni if p.get("symbol") not in SIMBOLI]
     if altre:
         note.append(f"ATTENZIONE: il conto ha anche {altre}: non toccate")
@@ -745,9 +804,6 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
     prezzi, ore_prezzo = {}, {}
     for sim in SIMBOLI:
         prezzi[sim], ore_prezzo[sim] = cliente.ultimo_prezzo(sim)
-    pl = piano(parti, pesi, prezzi, pos_t, contante, valore_conto, ferme)
-    for sim in SIMBOLI:
-        note += pl[sim]["note"]
 
     # controlli prima di ordinare: per tutto il giro (conto, orologio, posizioni, interruttore, ordini aperti), poi per simbolo; una fonte giu'
     # ferma solo le sue strategie (piano: tengono le loro quote), non il giro
@@ -771,9 +827,21 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
             b.append(f"ordine {id_del_giorno(g, sim)} gia' mandato oggi")
         if sim in stato["in_volo"]:
             b.append(f"ordine in volo su {sim}")
-        if all(s in ferme for s in di(sim)):
-            b.append(f"tutte le strategie su {sim} ferme oggi (" + "; ".join(f"{s}: {', '.join(ferme[s])}" for s in di(sim)) + ")")
         per_sim[sim] = b
+
+    # interessi del prestito virtuale (21/12, leva 2): solo in un giro che non e' bloccato (o in prova, solo in memoria), prima del piano
+    if prova or not blocchi:
+        note += paga_interessi(stato, g)
+    pl = piano(parti, pesi, prezzi, pos_t, potere, valore_conto, ferme)
+    for sim in SIMBOLI:
+        note += pl[sim]["note"]
+        if all(s in ferme for s in di(sim)):
+            perche = "; ".join(f"{s}: {', '.join(ferme[s])}" for s in di(sim))
+            if pl[sim]["tagliate"] and pl[sim]["lato"] == "sell":
+                note.append(f"tutte le strategie su {sim} ferme oggi ({perche}): passa solo la vendita che riporta la leva a "
+                            f"{min(LEVA, LEVA_MASSIMA):g}")
+            else:
+                per_sim[sim].append(f"tutte le strategie su {sim} ferme oggi ({perche})")
 
     righe_giro = []
     for sim in SIMBOLI:
@@ -788,7 +856,7 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
 
     if prova:
         stampa(f"PROVA giro per la chiusura del {g.date()} (ora {adesso:%H:%M} New York, {minuti:.0f} minuti alla chiusura)")
-        stampa(f"conto {valore_conto:,.2f} USD, contante {contante:,.2f}, posizioni {pos_prima}, prezzi "
+        stampa(f"conto {valore_conto:,.2f} USD, contante {contante:,.2f}, potere d'acquisto della notte {potere:,.2f}, leva {LEVA:g}, posizioni {pos_prima}, prezzi "
                + ", ".join(f"{s} {prezzi[s]:.2f}" for s in SIMBOLI))
         for s, x in STRATEGIE.items():
             stampa(f"  {s} ({x}): peso {pesi[s]:.0f}, parte {valore_parte(parti[s], prezzi[x]):,.2f}, quote volute {pl[x]['volute'][s]:.4f}")
