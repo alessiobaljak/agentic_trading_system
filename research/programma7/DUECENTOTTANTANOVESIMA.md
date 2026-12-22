@@ -36,7 +36,7 @@ Solo fino al 31 dicembre 2024 (`research/VAULT.md`, `vault.pannello_sviluppo`). 
 ## Riga del registro proposta
 `RT: la tendenza relativa (moneta contro Bitcoin e contro il mercato a pesi uguali, media dei 20 giorni) come filtro delle scelte di G1 e F5, per capire se il vantaggio di T1_s è della moneta o del clima; 4 varianti; sviluppo fino al 31 dicembre 2024.`
 
-## Aggiunto prima di ogni calcolo (sessione principale, 22 dicembre 2026, 08:35 UTC)
+## Aggiunto prima di ogni calcolo (sessione principale, 22 dicembre 2026, 08:22 UTC)
 * **Un fatto nuovo in più nel perché**: lunedì 21 dicembre le monete piccole sono scese tutte insieme. Con la tendenza assoluta, in quei giorni quasi tutte le monete diventano «giù»: il
   lato comprato si svuota (G1 con la tendenza il 22 dicembre: 8 comprate e 16 vendute) e i pesi si concentrano. La tendenza relativa tiene i due lati pieni anche quando scende tutto.
 * Il confronto con T1_s (la versione nel paper e sul secondo demo) si scrive con gli stessi numeri dell'esame: rendimento, Sharpe, discesa, giorni sotto −4,5%, anni positivi, numero medio di

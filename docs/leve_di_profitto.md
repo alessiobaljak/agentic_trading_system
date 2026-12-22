@@ -112,6 +112,11 @@ proprietario in tre righe (`docs/SESSION_STATE.md`, 8 dicembre).
   **Esito**: prova 286 **no** (F5 con il punteggio unico +675% contro +9.056% di F5 con il filtro sul 2021-2024); prova 287 (i pesi riportati a metà
   settimana, idea dello scout delle 08:17) **no** (46 giorni sotto −4,5% contro 47, guadagno ×78 contro ×84). F5 con la tendenza resta la migliore.
 
+* **22 dicembre, 08:17**: **leva del giorno: comprare più vicino alla mezzanotte** (prova 292, idea 298). Il bot compra 9-15 minuti dopo le 00:00 perché scarica i dati dopo; dall'8 al 20
+  dicembre G1 nel paper sta 1,7 punti sotto la ricerca, quasi tutti nei giorni con molti cambi; la prova 277 dice che un'ora di ritardo fa perdere molto alla tendenza (G1 con la
+  tendenza ×36,2 → ×21,7 in quattro anni). Se il costo sta già nei primi minuti: 2-10 punti l'anno su F5 con la tendenza, probabilità 0,4 (stima della sessione): **circa 20-25 USDT l'anno su
+  1.000**, la più alta fra quelle aperte. Insieme: prova 290 (smettere di aspettare il prezzo quando scappa, circa 3) e prova 289 (tendenza relativa, circa 10).
+
 ## La tabella, in ordine di guadagno atteso
 
 | # | Leva | Se riesce, l'anno (1.000 / 10.000) | Probabilità | Atteso l'anno (1.000 / 10.000) | Già provata? | Cosa serve | Tempo |

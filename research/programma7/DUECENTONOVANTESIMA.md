@@ -1,6 +1,6 @@
 # Prova 290 — SC: smettere di aspettare il prezzo quando scappa (gli ordini del lunedì di F5)
 
-Regole della sessione principale, 22 dicembre 2026, 08:40 UTC, **scritte prima di ogni calcolo delle varianti**. Idea 296 (backlog P53; il proprietario, 22 dicembre: «stavamo parlando di spese
+Regole della sessione principale, 22 dicembre 2026, 08:22 UTC, **scritte prima di ogni calcolo delle varianti**. Idea 296 (backlog P53; il proprietario, 22 dicembre: «stavamo parlando di spese
 aspettando prezzo vs comprando subito»). Misura dell'esecuzione, non una strategia nuova.
 
 ## Cosa si sa già (visto)

@@ -1051,6 +1051,8 @@ limite hanno risparmiato circa 88 dollari su 128 giri, e perdono in 23. **Non si
 aspettando 30,0% del conto in tutto (5,0% l'anno), a mercato 44,3% (7,4%); aspettare conviene in 269 lunedì su 311 e in ogni anno (nel 2026 quasi pari: 6,0% contro 6,3%); il
 saldo finale comprando subito sarebbe il 13% più basso. **Più di metà della spesa (16,7 punti su 30) viene dal 2% degli ordini che non si eseguono**, che a mercato subito sarebbero
 costati 0,7: idea 296 (smettere di aspettare quando il prezzo scappa oltre una soglia).
+**Gate2 A26 per G1, misurato alle stesse ore** (`settimana_g1_controllo.py`): dall'8 al 20 dicembre il bot sta 1,7 punti sotto la ricerca, quasi tutti l'8, il 9 e il 14 dicembre (i giorni con
+tanti cambi); negli altri giorni le differenze sono piccole e si compensano. Ipotesi: i 9-14 minuti fra la mezzanotte e l'acquisto → prova 292.
 
 ### P51. Vercel ha fermato le pubblicazioni della dashboard per 24 ore (19 dicembre 2026)
 Il commit 6814326 (le tre strategie nuove del paper nella dashboard) ha lo stato di Vercel «Deployment rate limited — retry in 24 hours» (20:56 UTC);
