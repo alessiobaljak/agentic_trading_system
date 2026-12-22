@@ -148,6 +148,7 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 128 | Comprare le azioni dove i dirigenti comprano con i loro soldi | no | B, E (sotto lo SPY in ogni anno; non si distingue da titoli presi a caso) | non aperto (9,1% l'anno contro 14,5% nel 2016-2024) |
 | 129 | Più SPY quando tanti dirigenti comprano insieme (dopo i crolli) | no | D, E (sopra lo SPY solo grazie al 2020; pochi episodi; 2018 e 2022 negativi; nel 2006-2015 peggio dello SPY) | non aperto |
 | 130 | Comprare le azioni le cui stime degli analisti salgono | non provata | F (i dati prima del 2021 sono stati caricati dopo: non si sa cosa si vedeva quel giorno) | non aperto |
+| 131 | Comprare le società veicolo (SPAC) sotto il valore del loro deposito | no | C, D (perde poco nei crolli ma rende meno dello SPY; il risultato migliore viene da un solo titolo con un errore di dati) | non aperto (V2: 15,6% contro 17,1% nel 2019-2024) |
 | 132 | Segnali dalle opzioni di ogni azione | non provata | F (i dati prima del 2021 sono stati caricati dopo) | non aperto |
 | 133 | Gas e petrolio: il fondo che compra 12 scadenze contro quello che ne compra una | no | B, E (la regola sulla pendenza non aggiunge niente; 2018 e 2022 negativi) | non aperto (V2: 9,2% l'anno contro 14,6% nel 2016-2024) |
 
