@@ -1,0 +1,7 @@
+variante,regola,esito,giorni,note
+V1,percentile 20 (versione fissata),NON ESEGUITA,0,"dato GEX 2016-2020 non dimostrato (VERIFICA.md): nessun rendimento calcolato"
+V2,GEX < 0,NON ESEGUITA,0,come V1
+V3,percentile 40,NON ESEGUITA,0,come V1
+V4,V1 piu' contrario sopra il percentile 80,NON ESEGUITA,0,come V1
+V5,solo la scommessa e contanti,NON ESEGUITA,0,come V1
+V6,controllo su tutti i giorni (non usa la GEX),NON ESEGUITA,0,"non usa la GEX ma la prova e' fermata per intero come chiesto dall'incarico"

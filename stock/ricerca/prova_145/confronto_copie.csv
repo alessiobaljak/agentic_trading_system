@@ -1,0 +1,22 @@
+repo,path,md5,prima,ultima,comuni,gex_diversi_oltre_1e-6,gex_oltre_1%,gex_oltre_10%,segno_diverso,scarto_mediano,correlazione,rapporto_mediano,prezzo_oltre_0.1%,dix_oltre_0.005,giorni_solo_nella_copia,giorni_mancanti_nella_copia,segnale_V1_giorni,segnale_V1_diversi,segnale_V1_bassi_oggi
+arquivo.pt,20201203232000,f6b51f0d,2011-05-02,2020-12-03,2416,0,0,0,0,0.0,1.0,1.0,0,0,0,0,2164,0,419
+Dragonlogesh/Awesome-Trading-Algorithm,DIX.csv,f1eea84a,2011-05-02,2021-11-24,2662,0,0,0,0,0.0,1.0,1.0,0,0,0,0,2410,0,453
+HaggertyBU/NUProject3,DATA/Gex_Sp500.csv,25fbbb58,2011-05-02,2022-11-11,2905,0,0,0,0,0.0,1.0,1.0,0,0,0,0,2653,0,555
+HaggertyBU/NUProject3,DATA/DIX.csv,7843fb6b,2011-05-02,2022-11-11,2905,0,0,0,0,0.0,1.0,1.0,0,0,0,0,2653,0,555
+arquivo.pt,20230805060729,7733db3f,2011-05-02,2023-08-04,3086,0,0,0,0,0.0,1.0,1.0,0,0,0,0,2834,0,558
+hidevscommunity/gen-ai-apps,Dashboard-Trader/Operativa/processed/DIX.csv,6d381767,2011-05-02,2023-10-03,3127,0,0,0,0,0.0,0.9999999999999998,1.0,0,0,0,0,2875,0,565
+arquivo.pt,20231101085203,4db16490,2011-05-02,2023-10-31,3147,0,0,0,0,0.0,1.0,1.0,0,0,0,0,2895,0,573
+TheBlock98/Thesis,FeatureEngineering&DATA/DIX.csv,57441cbb,2011-05-02,2024-01-19,3201,0,0,0,0,0.0,1.0,1.0,0,0,0,0,2949,0,573
+Segoy1/springboot-trading,tensorflow-learning/data/DIX.csv,b88412c3,2011-05-02,2024-04-12,3259,328,328,327,328,0.0,0.9577522172982377,1.0,0,0,0,0,3007,190,574
+Segoy1/springboot-trading,tensorflow-learning/data/DIX - Copy.csv,a881742b,2011-05-02,2024-04-12,3259,0,0,0,0,0.0,0.9999999999999998,1.0,0,0,0,0,3007,0,574
+arquivo.pt,20240828202913,2ac0bf5b,2011-05-02,2024-08-27,3353,0,0,0,0,0.0,1.0,1.0,0,0,0,0,3101,0,586
+arquivo.pt,20251014220437,cd2f852f,2011-05-02,2025-10-14,3636,0,0,0,0,0.0,1.0,1.0,0,0,0,0,3188,0,592
+ManULoreN14/nq-unified,DIX.csv,d922f232,2011-05-02,2026-05-29,3792,0,0,0,0,0.0,1.0,1.0,0,0,0,0,3188,0,592
+ManULoreN14/nq-unified,DATOS_CSV/DIX.csv,b36eb526,2011-05-02,2026-06-12,3802,0,0,0,0,0.0,1.0,1.0,0,0,0,0,3188,0,592
+ralphite/alphatrade,data/dix_gex_history.csv,b60c7d10,2011-05-02,2026-07-23,3829,0,0,0,0,0.0,1.0,1.0,0,0,0,0,3188,0,592
+ahsub/ko-aggregator,data/raw_data/DIX_GEX_History.csv,abf5ac52,2011-05-02,2026-08-21,3850,0,0,0,0,0.0,1.0,1.0,0,0,0,0,3188,0,592
+fjin5144-netizen/wsb-attention-archiver,data/DIX.csv,fef572e8,2011-05-02,2026-09-04,3860,0,0,0,0,0.0,1.0,1.0,0,0,0,0,3188,0,592
+PravinderSamra/CTrader-Bots,Vanessa Algo Bots/research/data/squeezemetrics_dix_gex.csv,c90fed96,2011-05-02,2026-09-28,3875,0,0,0,0,0.0,1.0,1.0,0,0,0,0,3188,0,592
+mattmoniz/trading-journal,data/external/squeezemetrics_DIX.csv,9aaccff6,2011-05-02,2026-11-23,3915,0,0,0,0,0.0,1.0,1.0,0,0,0,0,3188,0,592
+caribbel/DIX,DIX.csv,242e840a,2011-05-02,2026-12-21,3933,0,0,0,0,0.0,1.0,1.0,0,0,1,0,3188,0,592
+fornitore,DIX.csv,242e840a,2011-05-02,2026-12-21,3933,0,0,0,0,0.0,1.0,1.0,0,0,1,0,3188,0,592
