@@ -77,3 +77,15 @@ Stima nostra, non misura. Cercato nel registro per autore, titolo e nome: nessun
 | 35 | Ritorno alla media con le regole dei libri: IBS e RSI a 2 giorni su SPY, QQQ, IWM; IBS fra azioni, **20 varianti** (Connors e Alvarez 2009; Pagonidis 2013; Nagel 2012; video sul ritorno alla media) | in giornata / 1-10 giorni | 3 | **già in casa** salvo IWM (1 chiamata Yahoo) | 3-6% se regge, probabilità 0,07: circa 0,3 |
 
 Regole in `prova_032/REGOLE.md` ... `prova_035/REGOLE.md` (con `griglia.py`). Non proposti: squeeze di volatilità (indicatore senza perché), opzioni (nessun dato storico gratuito), le fabbriche di ricerca automatica dei video (già 18-21). La colonna «Regole» del registro (con il codice del salvataggio) la scrive la sessione principale.
+
+## 22 dicembre 2026, pomeriggio: giro dello scout (prove 141-143 con regole)
+Stime nostre, non misure (punti l'anno sopra lo SPY se riesce x probabilità). Cercate nel registro per autore, titolo e nome.
+
+| Prova | Idea (fonte) | Guadagno atteso (stima) | Regole |
+|---|---|---|---|
+| 141 | Tendenza sui futures (DBMF) sopra lo SPY con SSO, senza debito (Hurst, Ooi, Pedersen 2017; return stacking) | circa 0,9 (3 punti, probabilità 0,30) | `ricerca/prova_141/REGOLE.md` |
+| 143 | Offerte di riacquisto con precedenza sotto 100 azioni (moduli SC TO-I) | circa 0,6 (2 punti, probabilità 0,30) | `ricerca/prova_143/REGOLE.md` |
+| 142 | «TQQQ for the long term» dei forum, con UVXY | circa 0,5 (10 punti, probabilità 0,05) | `ricerca/prova_142/REGOLE.md` |
+
+**Non proposta**: notizie nuove contro vecchie con le notizie di Alpaca (seguito della 139): riprovato il 22 dicembre, risposta vuota per le date chieste fra 2015 e marzo 2025 (AAPL, TWTR, FRC, e senza simbolo 2015-2024); la prima notizia di AAPL è del 29 aprile 2026, fonte fiscal.ai e non Benzinga. Senza storia non si prova.
+**Da riaprire (già nel registro)**: www.sec.gov oggi risponde 200 (indici EDGAR, ricerca nel testo): le prove 25 e 48 e forse 70, 72, 77, 79 erano ferme per il sito bloccato o per i simboli.
