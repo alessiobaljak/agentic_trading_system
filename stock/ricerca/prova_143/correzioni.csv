@@ -1,0 +1,22 @@
+id_finale,campo,valore,motivo
+17-004195,escludi,1,TPCA quotata su OTCQB (fuori borsa)
+18-009357,escludi,1,American Finance Trust non quotata alla data (quotata solo da luglio 2018)
+18-024010,escludi,1,American Finance Trust non quotata alla data
+18-000422,precedenza,no,il testo dice «without priority including odd lot»
+19-005070,escludi,1,Liberty Tax fuori borsa (OTC) nel 2019
+20-139425,escludi,1,New York City REIT classe B non quotata
+20-002682,escludi,1,Healthcare Trust non quotata
+24-129196,escludi,1,ATI fuori borsa (OTC Pink)
+23-009644,escludi,1,offerta su diritti (warrants) non su azioni
+19-007111,prezzo_min,19.0,Brookfield Property Partners: «US$19.00 ... US$21.00»
+19-007111,prezzo_max,21.0,idem
+19-007111,simbolo,BPY,il modulo scrive BPY.UN (Toronto) e BPY (Nasdaq)
+18-186130,escludi,1,Altaba 2018: scambio con azioni Alibaba; trattato fra gli scambi
+24-081582,simbolo,CDR.PRC,simbolo Alpaca delle privilegiate serie C
+24-112873,simbolo,CDR.PRC,simbolo Alpaca delle privilegiate serie C
+17-171310,simbolo,YHOO,il simbolo alla data del primo modulo era YHOO (AABA dopo)
+20-001754,simbolo,AT,Atlantic Power: AT alla borsa di New York (ATP è Toronto)
+22-143506,valuta,CAD,Imperial Oil: prezzi in dollari canadesi
+22-277567,valuta,CAD,Imperial Oil: prezzi in dollari canadesi
+23-000084,valuta,CAD,Imperial Oil: prezzi in dollari canadesi
+23-004728,valuta,CAD,illumin: prezzi in dollari canadesi
