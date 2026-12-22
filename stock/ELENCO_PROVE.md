@@ -160,6 +160,7 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 141 | Metà conto in SSO (SPY a leva 2) e metà in un fondo che segue la tendenza (DBMF) | no | D, E (rende un punto più dello SPY ma scende di più; 2022 negativo; su 10-14 anni il vantaggio sparisce) | non aperto |
 | 142 | Rotazione fra fondi a leva presa dai forum («TQQQ for the long term»), metà conto, con metà SPY | no | D (nel 2016-2024 passava l'esame, ma le soglie erano tarate su quegli anni; scende molto più della borsa) | peggio della borsa (10,1% l'anno contro 11,1%; discesa −34,6% contro −18,8%) |
 | 143 | Aderire alle offerte di riacquisto che danno la precedenza a chi ha meno di 100 azioni | no | D, E (pochi casi, 21 in 9 anni, e due fanno quasi tutto il guadagno; accanto allo SPY scende di più) | non aperto |
+| 144 | Comprare le società già sotto offerta di acquisto per contanti, accanto allo SPY a leva 2 | no | D, E (gli accordi da soli rendono 4,2% l'anno; accanto alla leva non migliorano il guadagno per rischio; 2018 e 2022 negativi) | non aperto |
 | 146 | Mettersi davanti al ribilanciamento dei fondi pensione | no | D, E (anni 2018 e 2022 negativi; il vantaggio sullo SPY viene tutto da marzo 2020) | non aperto |
 
 

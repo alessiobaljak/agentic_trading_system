@@ -129,3 +129,6 @@
     solo dal 2023 (prima FISV); Fiserv 2016-2022 manca. `prova_134/pulizia.py` tiene «la serie più lunga» fra simboli e date «asof» diverse:
     con un simbolo riusato può tenere la società sbagliata. Cercare: simboli cambiati negli anni (FISV→FI, FB→META, ecc.) e serie che saltano
     di prezzo il giorno del cambio; controllare le prove che leggono l'archivio della 134 (134, 139, 48).
+52. **Simbolo preso dal prefisso del documento SEC che è di un'altra società** (144): `prova_144/copertura.py` accetta il simbolo ricavato dal solo
+    nome del file (CWI letto come fondo SPDR, CPA come Copa Holdings, LPI come Laredo Petroleum, +435% falso). Cercare: eventi legati da una sola
+    fonte, rendimenti enormi, titoli che continuano a scambiare dopo la fusione. Correggere prima di riusare `copertura_eventi.csv`.
