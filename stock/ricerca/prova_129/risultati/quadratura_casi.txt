@@ -1,0 +1,30 @@
+== entrata al 150% dopo il crollo: V1, 2020-03-16 (giorno prima 2020-03-13)
+pesi alla chiusura prima: SPY 1.00000 SSO 0.00000 cassa 0.00000; 3 giorni di calendario; interessi 0.0000000
+dopo la notte: SPY 0.895515 SSO 0.000000 conto 0.895515
+decisione 2020-03-13: società che comprano 1391, rango 95.0, stato +1; obiettivo SPY 1.5 SSO 0.0; scambiato SPY +0.447757 SSO +0.000000, costo 0.0000896
+rendimento a mano -0.11198242; nel file -0.11198242; SPY -0.10942371
+== fine settimana con debito (3 giorni): V1, 2020-03-23 (giorno prima 2020-03-20)
+pesi alla chiusura prima: SPY 1.53763 SSO 0.00000 cassa -0.53763; 3 giorni di calendario; interessi -0.0003024
+dopo la notte: SPY 1.533528 SSO 0.000000 conto 0.995598
+decisione 2020-03-20: società che comprano 1568, rango 100.0, stato +1; obiettivo SPY 1.5 SSO 0.0; scambiato SPY -0.040131 SSO +0.000000, costo 0.0000089
+rendimento a mano -0.03870433; nel file -0.03870433; SPY -0.02556835
+== passaggio a SSO: V3, 2018-12-10 (giorno prima 2018-12-07)
+pesi alla chiusura prima: SPY 1.00000 SSO 0.00000 cassa 0.00000; 3 giorni di calendario; interessi 0.0000000
+dopo la notte: SPY 0.999241 SSO 0.000000 conto 0.999241
+decisione 2018-12-07: società che comprano 1249, rango 83.0, stato +1; obiettivo SPY 0.0 SSO 1.0; scambiato SPY -0.999241 SSO +0.999241, costo 0.0007201
+rendimento a mano 0.00327987; nel file 0.00327987; SPY 0.00189708
+== entrata al 200% la vigilia di Natale: V2, 2018-12-24 (giorno prima 2018-12-21)
+pesi alla chiusura prima: SPY 1.00000 SSO 0.00000 cassa 0.00000; 3 giorni di calendario; interessi 0.0000000
+dopo la notte: SPY 0.993104 SSO 0.000000 conto 0.993104
+decisione 2018-12-21: società che comprano 1403, rango 93.1, stato +1; obiettivo SPY 2.0 SSO 0.0; scambiato SPY +0.993104 SSO +0.000000, costo 0.0001986
+rendimento a mano -0.04614777; nel file -0.04614777; SPY -0.02642278
+== discesa al 50% con la cassa che rende: V6, 2016-08-01 (giorno prima 2016-07-29)
+pesi alla chiusura prima: SPY 1.00000 SSO 0.00000 cassa 0.00000; 3 giorni di calendario; interessi 0.0000000
+dopo la notte: SPY 1.000322 SSO 0.000000 conto 1.000322
+decisione 2016-07-29: società che comprano 1160, rango 16.3, stato -1; obiettivo SPY 0.5 SSO 0.0; scambiato SPY -0.500161 SSO +0.000000, costo 0.0001103
+rendimento a mano -0.00036361; nel file -0.00036361; SPY -0.00082899
+== ritorno al 100%: V1, 2020-07-20 (giorno prima 2020-07-17)
+pesi alla chiusura prima: SPY 1.49686 SSO 0.00000 cassa -0.49686; 3 giorni di calendario; interessi -0.0002795
+dopo la notte: SPY 1.495512 SSO 0.000000 conto 0.998371
+decisione 2020-07-17: società che comprano 1212, rango 76.4, stato +0; obiettivo SPY 1.0 SSO 0.0; scambiato SPY -0.497141 SSO +0.000000, costo 0.0001097
+rendimento a mano 0.00723772; nel file 0.00723772; SPY 0.00808140

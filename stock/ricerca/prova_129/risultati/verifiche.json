@@ -1,0 +1,70 @@
+{
+ "niente dopo il 31/12/2024": {
+  "ok": true,
+  "nota": "2024-12-31"
+ },
+ "periodo chiuso non aperto": {
+  "ok": true,
+  "nota": ""
+ },
+ "nessuna colonna di rendimenti futuri salvata": {
+  "ok": true,
+  "nota": "['Company Name', 'Filing Date', 'Insider Name', 'Owned', 'Price', 'Qty', 'Ticker', 'Title', 'Trade Date', 'Trade Type', 'Value', 'X', 'url_sec', 'ΔOwn']"
+ },
+ "completezza 20 giorni": {
+  "ok": true,
+  "nota": "20 di 20"
+ },
+ "copertura continua acquisti": {
+  "ok": true,
+  "nota": "buco più lungo 1 giorni di borsa, dal 2003-07-28"
+ },
+ "copertura continua vendite": {
+  "ok": true,
+  "nota": "buco più lungo 1 giorni di borsa, dal 2003-07-28"
+ },
+ "SPY: nessun buco né valore mancante": {
+  "ok": true,
+  "nota": "4656 giorni, salto massimo 0.145"
+ },
+ "SSO: nessun buco né valore mancante": {
+  "ok": true,
+  "nota": "4656 giorni, salto massimo 0.234"
+ },
+ "SSO coerente con due volte lo SPY (nessun frazionamento non rettificato)": {
+  "ok": true,
+  "nota": "scarto massimo 0.066 il 2008-10-13"
+ },
+ "N, vendite e rango rifatti a mano su 25 giorni": {
+  "ok": true,
+  "nota": "diversi 0"
+ },
+ "segnale uguale senza i depositi dopo il 2018-12-31": {
+  "ok": true,
+  "nota": ""
+ },
+ "segnale uguale senza i depositi dopo il 2020-03-13": {
+  "ok": true,
+  "nota": ""
+ },
+ "segnale uguale senza i depositi dopo il 2022-05-13": {
+  "ok": true,
+  "nota": ""
+ },
+ "l'ordine è sempre il giorno di borsa dopo la decisione": {
+  "ok": true,
+  "nota": "949 settimane"
+ },
+ "senza mai «di più» il conto è lo SPY": {
+  "ok": true,
+  "nota": "scarto massimo 2.2e-16"
+ },
+ "quadratura a mano di 6 casi": {
+  "ok": true,
+  "nota": "scarto massimo 8.3e-17"
+ },
+ "registro: tutte le varianti e i controlli, nessun errore": {
+  "ok": true,
+  "nota": "50 righe"
+ }
+}
