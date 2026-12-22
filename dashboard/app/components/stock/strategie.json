@@ -7903,10 +7903,19 @@
   },
   {
    "numero": 149,
-   "nome": "(non nell'elenco)",
-   "esito": "—",
-   "perche": "",
-   "motivi": [],
+   "nome": "Comprare le biotecnologie che in borsa valgono meno della loro cassa",
+   "esito": "no",
+   "perche": "D, E (rende più della borsa ma scende del 51%; nel 2022-2024, con più casi, rende meno)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -7929,7 +7938,7 @@
     "2025": null,
     "2026": null
    },
-   "parola_2025_26": null,
+   "parola_2025_26": "non aperto",
    "promossa": false,
    "chiuso": null,
    "capitale": {

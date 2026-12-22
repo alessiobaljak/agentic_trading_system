@@ -165,6 +165,7 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 145 | Seguire il giorno nell'ultima mezz'ora quando chi vende opzioni deve inseguire il prezzo | no | D, E (rende quasi come la borsa; negli anni in cui il dato è confermato, 2021-2024, rende meno) | non aperto |
 | 146 | Mettersi davanti al ribilanciamento dei fondi pensione | no | D, E (anni 2018 e 2022 negativi; il vantaggio sullo SPY viene tutto da marzo 2020) | non aperto |
 | 148 | Seguire gli investitori attivisti che entrano nei fondi chiusi | no | B, E (tolto il rischio di ciò che i fondi tengono, non resta guadagno; con la leva scende del 51%) | non aperto |
+| 149 | Comprare le biotecnologie che in borsa valgono meno della loro cassa | no | D, E (rende più della borsa ma scende del 51%; nel 2022-2024, con più casi, rende meno) | non aperto |
 | 150 | Uscire dallo SPY quando elettricità e gas vanno meglio della borsa | no | B, E (nei nostri anni il segnale ha funzionato al contrario) | non aperto |
 
 

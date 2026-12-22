@@ -132,3 +132,8 @@
 52. **Simbolo preso dal prefisso del documento SEC che è di un'altra società** (144): `prova_144/copertura.py` accetta il simbolo ricavato dal solo
     nome del file (CWI letto come fondo SPDR, CPA come Copa Holdings, LPI come Laredo Petroleum, +435% falso). Cercare: eventi legati da una sola
     fonte, rendimenti enormi, titoli che continuano a scambiare dopo la fusione. Correggere prima di riusare `copertura_eventi.csv`.
+53. **Raggruppamenti non applicati nelle barre di Alpaca quando la società ha cambiato simbolo** (149): chieste col simbolo vecchio non hanno il
+    raggruppamento registrato sotto il nuovo (AVRO→TECX 12 a 1, NLNK→LUMO 9 a 1, RPHM→OKUR 10 a 1, ABIO→ORKA 12 a 1); altri mancano del tutto; la rettifica
+    completa gonfia i dividendi straordinari (PharmAthene +159% contro +19%). Escono guadagni falsi enormi. Cercare: rendimenti di un giorno oltre ±50% vicini a
+    un rapporto intero, cambi di simbolo lo stesso giorno. La 13 è stata controllata il 22/12 (`repro_audit_13_raggruppamenti.py`): nessuna posizione con un
+    guadagno falso trovata; senza le notti oltre 50% fa 11,65% lordo contro 11,17% (2016-2024) e 21,07% contro 22,16% (2025-2026).

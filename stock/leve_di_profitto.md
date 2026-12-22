@@ -464,3 +464,4 @@ Stime nostre, non misure (guadagno atteso = punti l'anno sul conto sopra lo SPY 
 * **Chiusa il 22 dicembre 2026: ultima mezz'ora con la gamma delle opzioni (145)**. Il vantaggio c'è solo negli anni in cui il dato non è dimostrato.
 * **Chiusa il 22 dicembre 2026: attivisti nei fondi chiusi (148)**. Il rendimento viene dalle azioni e obbligazioni dentro i fondi, non dall'attivista.
 * **Chiusa il 22 dicembre 2026: elettricità e gas come spia (150)**. Segnale pubblicato nel 2014, al contrario nel 2016-2024.
+* **Chiusa il 22 dicembre 2026: biotecnologie sotto la cassa (149)**. Rende più dello SPY con una discesa del 51%, e meno dello SPY proprio negli anni con più casi.
