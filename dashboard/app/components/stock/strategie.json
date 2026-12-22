@@ -8044,6 +8044,54 @@
     "dal": null,
     "al": null
    }
+  },
+  {
+   "numero": 152,
+   "nome": "Vendere allo scoperto i crolli d'apertura con una notizia ufficiale, con ordini permessi dalla legge",
+   "esito": "no",
+   "perche": "D, E (rende più della borsa ma scende di più; il guadagno viene da pochi giorni e da come vengono eseguiti gli ordini)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
   }
  ]
 }

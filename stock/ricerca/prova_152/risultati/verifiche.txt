@@ -1,0 +1,16 @@
+ok  ultimo prezzo dalla barra 9:34, massimo solo 9:35-10:04
+ok  eseguiti solo A ed E; D senza ordine
+ok  netto del corto a mano, niente scarto in entrata
+ok  conto = SPY + 10% x operazioni
+ok  V4: SPY comprato solo per gli eseguiti
+ok  10 posti per V1 (il non eseguito tiene il posto), 20 al 5% per V5
+ok  nessuna data dopo il 31/12/2024
+ok  al massimo 10 ordini al giorno (V5: 20)
+ok  salti falsi e doppioni fuori
+ok  V2 e V3 con modulo, V6 senza, V4 stessi ordini di V1
+ok  il limite non cambia se si alterano le barre dalle 9:35
+ok  l'esecuzione non guarda i massimi prima delle 9:35
+ok  V1 rifatta: stessa serie
+ok  barre riscaricate uguali a quelle della 151 (confrontate 485712, uguali 100.0000%)
+ok  operazioni rifatte da Alpaca: 30 uguali su 31 (oltre 25%: 6; diverse: [('2023-03-09', 'SIVBQ')])
+ok  registro: le 6 varianti e gli accanto

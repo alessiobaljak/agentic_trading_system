@@ -1,0 +1,1 @@
+V3 della 151: giorni 2245 (salvati 2245), operazioni 3186 (salvate 3186), scarto massimo della serie 1.0e-16, annuo 0.208365 (salvato 0.208365), t 3.1889 (salvato 3.1889) -> IDENTICA

@@ -168,6 +168,7 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 149 | Comprare le biotecnologie che in borsa valgono meno della loro cassa | no | D, E (rende più della borsa ma scende del 51%; nel 2022-2024, con più casi, rende meno) | non aperto |
 | 150 | Uscire dallo SPY quando elettricità e gas vanno meglio della borsa | no | B, E (nei nostri anni il segnale ha funzionato al contrario) | non aperto |
 | 151 | Comprare i crolli d'apertura senza una notizia ufficiale (dal video del proprietario) | no | E, D (2018 e 2022 negativi, scende del 50%; dipende dal minuto d'entrata) | non aperto |
+| 152 | Vendere allo scoperto i crolli d'apertura con una notizia ufficiale, con ordini permessi dalla legge | no | D, E (rende più della borsa ma scende di più; il guadagno viene da pochi giorni e da come vengono eseguiti gli ordini) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
