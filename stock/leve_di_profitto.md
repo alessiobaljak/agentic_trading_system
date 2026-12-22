@@ -463,3 +463,4 @@ Stime nostre, non misure (guadagno atteso = punti l'anno sul conto sopra lo SPY 
 * **Chiusa il 22 dicembre 2026: accordi di acquisto per contanti (66, 70, 77, 144)**. Con la copertura dei simboli finalmente sufficiente rendono 4,2% l'anno da soli, troppo poco per battere lo SPY anche accanto alla leva.
 * **Chiusa il 22 dicembre 2026: ultima mezz'ora con la gamma delle opzioni (145)**. Il vantaggio c'è solo negli anni in cui il dato non è dimostrato.
 * **Chiusa il 22 dicembre 2026: attivisti nei fondi chiusi (148)**. Il rendimento viene dalle azioni e obbligazioni dentro i fondi, non dall'attivista.
+* **Chiusa il 22 dicembre 2026: elettricità e gas come spia (150)**. Segnale pubblicato nel 2014, al contrario nel 2016-2024.

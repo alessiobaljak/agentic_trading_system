@@ -1,0 +1,4 @@
+simbolo,giorni_alpaca,giorni_yahoo,solo_alpaca,solo_yahoo,chiusure_oltre_0_5pct,max_chiusura,aperture_oltre_0_5pct,max_apertura,apertura_media_alpaca_meno_yahoo,volume_zero,vuoti_yahoo,frazionamenti_alpaca,frazionamenti_yahoo
+XLU,2264,2264,0,0,5,0.020893457842844354,3,0.02044383389412119,9.514769453596464e-07,0,0,,
+SPY,2264,2264,0,0,7,0.02686357205613965,7,0.02792923758967991,-1.329379912856893e-05,0,0,,
+SSO,2264,2264,0,0,6,0.020114632175791014,5,0.021256294202653847,-5.283883671840568e-06,0,0,2020-08-18 2:1; 2022-01-13 2:1,2015-05-20 2; 2020-08-18 2; 2022-01-13 2
