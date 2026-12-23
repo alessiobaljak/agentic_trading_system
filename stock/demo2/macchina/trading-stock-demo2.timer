@@ -1,0 +1,13 @@
+# Ora di New York: 15:33 e 15:43 (chiusura alle 16:00); 12:33 e 12:43 per i giorni con chiusura alle 13:00. Al primo orario, se manca un dato, il
+# programma non ordina e lascia il giro al secondo. Fuori dalla finestra di 5-30 minuti dalla chiusura non ordina mai; un giro già fatto non si ripete.
+[Unit]
+Description=Azioni: il giro del secondo conto demo nei giorni di borsa
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 12:33,43:00 America/New_York
+OnCalendar=Mon..Fri *-*-* 15:33,43:00 America/New_York
+AccuracySec=5s
+Persistent=false
+
+[Install]
+WantedBy=timers.target

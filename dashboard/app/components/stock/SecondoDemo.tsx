@@ -1,13 +1,18 @@
 'use client';
 
+import { useEffect, useState } from 'react';
+import { onValue, ref } from 'firebase/database';
+import { firebaseReady, getRtdb } from '../../lib/firebase';
 import s from './SecondoDemo.module.css';
 import datiVeri from './demo2.json';
 
 /**
  * La pagina «Secondo demo» dell'area Azioni (18 dicembre 2026, «sì aggiungi la sezione del secondo demo»): le cinque parti da 10.000 $ del
  * secondo conto demo di Alpaca (prove 20, 50, 56, 88, 96), con valore, guadagno, posizione e prossima mossa, e sotto gli ultimi ordini. I dati
- * li scrive `stock/demo2_dashboard.py` in `demo2.json` dai file del giro (stock/demo2/): la pagina non legge Firebase né Alpaca. Un numero che
- * manca non si mostra.
+ * li scrive `stock/demo2_dashboard.py` in `demo2.json` dai file del giro (stock/demo2/). Quando il giro passa alla macchina
+ * (stock/demo2/macchina/, 23 dicembre 2026) gli stessi dati arrivano da Firebase `/azioni/demo2`: la pagina tiene quelli con il GIRO più recente,
+ * a pari giorno quelli della macchina (l'ora in cui un file è stato scritto non conta). La 13, che vive nel paper, resta sempre quella di
+ * `demo2.json`. Un giro mancato e l'allarme della macchina si vedono in cima. Un numero che manca non si mostra.
  */
 interface Prossima { regola: string; testo: string; data: string | null }
 interface Passato { periodo: string; annuo: number; spy_annuo: number; discesa: number; spy_discesa: number; rende_piu: boolean; discesa_non_peggiore: boolean }
@@ -25,7 +30,7 @@ export interface DatiDemo2 {
   aggiornato: string; primo_giro: boolean; messaggio: string | null; ultimo_giro: string | null; prossimo_giro: string;
   conto: { valore: number | null; parti: number | null; partenza_parti: number; contanti: number | null; debito_parti: number; interessi_al_giorno: number;
     spy: { pct: number; dal: string; al: string } | null; passato: Passato[]; leva: number };
-  parti: Parte[]; ordini: Ordine[]; tavolino: Tavolino[]; fonte: string;
+  parti: Parte[]; ordini: Ordine[]; tavolino: Tavolino[]; fonte: string; dove?: string;
 }
 
 /* ------------------------------------------------------------------ formati (virgola italiana) */
@@ -159,8 +164,45 @@ function SchedaTavolino({ t }: { t: Tavolino }) {
   );
 }
 
+/* ------------------------------------------------------------------ i dati della macchina */
+/** Firebase non salva gli elenchi vuoti né i valori nulli: qui tornano com'erano. */
+function dallaMacchina(v: Partial<DatiDemo2> | null, salvati: DatiDemo2): DatiDemo2 | null {
+  if (!v?.aggiornato || !v.conto || !v.parti?.length || (v.ultimo_giro ?? '') < (salvati.ultimo_giro ?? '')) return null;
+  return {
+    ...salvati, ...v, primo_giro: v.primo_giro ?? false, messaggio: v.messaggio ?? null, ultimo_giro: v.ultimo_giro ?? null,
+    conto: { ...v.conto, spy: v.conto.spy ?? null, passato: v.conto.passato ?? [] },
+    parti: v.parti.map((p) => ({ ...p, uguale_a: p.uguale_a ?? [], passato: p.passato ?? [] })),
+    ordini: v.ordini ?? [], tavolino: salvati.tavolino,
+  };
+}
+
+function usaDati(salvati: DatiDemo2): { dati: DatiDemo2; allarme: string | null } {
+  const [vivi, setVivi] = useState<DatiDemo2 | null>(null);
+  const [allarme, setAllarme] = useState<string | null>(null);
+  useEffect(() => {
+    if (!firebaseReady) return undefined;
+    const via = onValue(ref(getRtdb(), 'azioni/demo2'), (x) => setVivi(dallaMacchina(x.val() as Partial<DatiDemo2> | null, salvati)), () => setVivi(null));
+    const viaAllarme = onValue(ref(getRtdb(), 'azioni/allarmi/demo2'), (x) => setAllarme((x.val() as { testo?: string } | null)?.testo ?? null),
+      () => setAllarme(null));
+    return () => { via(); viaAllarme(); };
+  }, [salvati]);
+  return { dati: vivi ?? salvati, allarme };
+}
+
+/** Il giro atteso è passato? Dopo le 16:15 di New York del giorno del «prossimo giro» la pagina doveva già avere quello nuovo. */
+function giroSaltato(prossimo: string, ora: Date): boolean {
+  const ny = new Intl.DateTimeFormat('sv-SE', {
+    timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit',
+  }).format(ora);
+  return ny > `${prossimo} 16:15`;
+}
+
 /* ------------------------------------------------------------------ la pagina */
-export default function SecondoDemo({ dati = datiVeri as unknown as DatiDemo2 }: { dati?: DatiDemo2 }) {
+export default function SecondoDemo({ dati: salvati = datiVeri as unknown as DatiDemo2 }: { dati?: DatiDemo2 }) {
+  const { dati, allarme } = usaDati(salvati);
+  const [ora, setOra] = useState<Date | null>(null);                  // dopo il primo disegno: sul server l'ora sarebbe un'altra
+  useEffect(() => { setOra(new Date()); const t = setInterval(() => setOra(new Date()), 60_000); return () => clearInterval(t); }, []);
+  const saltato = ora !== null && dati.dove === 'macchina' && giroSaltato(dati.prossimo_giro, ora);   // la macchina scrive a ogni giro, la sessione no
   const c = dati.conto;
   const guadagnoParti = ok(c.parti) ? c.parti - c.partenza_parti : null;
   return (
@@ -175,6 +217,12 @@ export default function SecondoDemo({ dati = datiVeri as unknown as DatiDemo2 }:
           </p>
         </header>
 
+        {allarme ? <p className={s.allarme} role="status">{allarme}</p> : null}
+        {saltato ? (
+          <p className={s.allarme} role="status">
+            Il giro di {data(dati.prossimo_giro, true)} non risulta: i numeri qui sotto sono quelli di {data(dati.ultimo_giro, true) || 'prima'}.
+          </p>
+        ) : null}
         {dati.primo_giro && dati.messaggio ? <p className={s.attesa}>{dati.messaggio}</p> : null}
 
         <section className={s.riepilogo} aria-label="il conto">
@@ -248,7 +296,9 @@ export default function SecondoDemo({ dati = datiVeri as unknown as DatiDemo2 }:
           ) : <p className={s.nota}>Ancora nessun ordine: il primo parte al primo giro.</p>}
         </section>
 
-        <p className={s.fonte}>Fonte: {dati.fonte}; scritto il {data(dati.aggiornato)} da stock/demo2_dashboard.py.</p>
+        <p className={s.fonte}>
+          Fonte: {dati.fonte}; scritto il {data(dati.aggiornato)} da stock/demo2_dashboard.py{dati.dove === 'macchina' ? ', sulla macchina' : ''}.
+        </p>
       </div>
     </div>
   );

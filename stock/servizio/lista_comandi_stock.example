@@ -5,3 +5,9 @@ stato: systemctl status trading-stock.service trading-stock.timer --no-pager
 log: journalctl -u trading-stock -n 60 --no-pager
 ultimo-giro: cat /var/lib/trading-stock/ultimo_giro.json
 timer: systemctl list-timers trading-stock.timer --no-pager
+demo2-stato: systemctl status trading-stock-demo2.service trading-stock-demo2.timer --no-pager
+demo2-ultimo-giro: cat /var/lib/trading-stock-demo2/ultimo_giro.json
+demo2-ultimo-esito: cat /var/lib/trading-stock-demo2/ultimo_esito.json
+demo2-parti: cat /var/lib/trading-stock-demo2/stato.json
+demo2-giornale: cat /var/lib/trading-stock-demo2/giornale.csv
+demo2-versione: cat /opt/trading-stock-demo2/attuale/codice/VERSIONE

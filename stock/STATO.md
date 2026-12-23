@@ -3,8 +3,8 @@
 ## Progetto in corso (dal 23 dicembre 2026): il demo che batte lo SPY, controllato e sulla macchina
 Obiettivo del proprietario (21 dicembre): rendere più dello SPY degli stessi giorni, senza scendere di più.
 1. **Revisione di 20, 50, 56 e 96**: fatta il 23/12. 20, 50 e 96 hanno numeri veri ma nessun vantaggio dimostrato; la **56 è bocciata**. Aspetta il proprietario: toglierla o no.
-2. **Il secondo demo sulla macchina**, con un servizio suo: oggi parte dentro questa sessione (regola comune 6). Codice della sessione, revisione di
-   live-path-reviewer, installazione e ok del proprietario.
+2. **Il secondo demo sulla macchina** (`demo2/macchina/`): codice approvato da live-path-reviewer il 23/12 (`revisioni/2026-12-23-demo2-macchina.md`). Passaggio: dopo
+   il giro del 23/12 la sessione spegne il suo giro e salva `demo2/FERMO`; poi il proprietario installa (`demo2/macchina/INSTALLARE.md`), entro il giro del 28/12.
 3. **Ogni lunedì, dal 28/12**: gate2-reconciler (demo e paper contro la ricerca) e portfolio-allocator (quanto capitale a chi).
 4. Accanto, la ricerca: fonti di guadagno slegate dalla borsa da aggiungere sopra lo SPY, in giorni diversi dalla fine del mese.
 Difetti aperti: `backlog.md`. Regola del periodo chiuso: `VAULT.md`. Controllo completo: `revisioni/2026-12-23-controllo-intento.md`.

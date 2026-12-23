@@ -1,0 +1,37 @@
+# Prova dell'installazione: conto, quote, fonti e calcolo a secco, con le stesse chiavi e gli stessi limiti del giro vero. Nessun ordine, nessun file,
+# niente su Firebase.
+[Unit]
+Description=Azioni: prova a secco del secondo conto demo (nessun ordine)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=azioni-demo2
+Group=azioni-demo2
+StateDirectory=trading-stock-demo2
+StateDirectoryMode=0755
+WorkingDirectory=/opt/trading-stock-demo2/attuale/codice
+Environment=HOME=/var/lib/trading-stock-demo2
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PYTHONWARNINGS=ignore
+EnvironmentFile=/etc/trading-stock/servizio.conf
+LoadCredential=alpaca2.env:/etc/trading-stock/alpaca2.env
+ExecStart=/opt/trading-stock-demo2/attuale/venv/bin/python -m stock.demo2.macchina.avvia --prova
+TimeoutStartSec=570
+UMask=0022
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryMax=900M
+CPUQuota=60%
