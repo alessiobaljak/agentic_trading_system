@@ -147,4 +147,10 @@
 56. **Scorporo registrato come frazionamento** (154): su yfinance lo scorporo degli immobiliari da XLF (settembre 2016) compare fra i frazionamenti; applicato
     alle quote in circolazione crea un riscatto falso del 19%. Cercare: `splits` di yfinance usati sulle quote dei fondi; confrontare il salto con il NAV.
 57. **Discesa pari giudicata peggiore** (155): se nel crollo la strategia era SPY puro, `discesa >= discesa_spy` può dare «no» per 3e-16. Cercare: confronto senza
-    tolleranza; usare 1e-9. Controllate il 23/12 le prove con le discese in `varianti.csv`: nessun altro esito cambia.
+    tolleranza; usare 1e-9. Controllate il 23/12 le prove con le discese in `varianti.csv`: solo 129 e 136 avevano lo stesso «no», già corretto allora; nelle
+    120, 124, 126 e 127 la discesa non è nel registro.
+58. **Lettura che passa per caso** (155): criterio, discesa e «sopra il controllo» passano insieme nel 43% di 50.000 rimescolamenti delle quote, perché la quota media è sopra 1,
+    la discesa è pari per costruzione e il controllo sceglie male. Cercare: far passare i rimescolamenti dalla lettura intera, non solo dal rendimento
+    (`repro_prova155/`).
+59. **Soglia su una deviazione stimata con tutta la storia** (155): se la serie si è calmata (0,59 dal 2006 contro 0,24 negli ultimi 60 mesi) la soglia 0,5 vale oggi 1,2.
+    Cercare: confrontare la deviazione usata con quella degli ultimi 60 mesi e provare la soglia a ±10 e ±20%.
