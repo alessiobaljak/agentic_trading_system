@@ -57,3 +57,13 @@ rendimento nelle settimane con il Bitcoin oltre +5% e sotto -5%. Descrittivo, se
 ## 8. Consegna
 `duecentonovantottesima.py`, `RISULTATI_DUECENTONOVANTOTTESIMA.md`, `risultati_duecentonovantottesima/`, `research/trials/duecentonovantottesima.csv`. A schermo al massimo 20 righe.
 Prima del calcolo la verifica di strategy-researcher chiude le ambiguità (in particolare la convenzione oraria del funding).
+
+## Chiuso prima del calcolo (sessione principale, 23 dicembre 2026, 20:30 UTC; verifica in `verifica_duecentonovantottesima.md`)
+Tutte le scelte della verifica sono accettate prima di vedere qualunque rendimento. Le principali:
+1. Con almeno 70 monete il segnale parte il **18 giugno 2021**: la regola resta, il primo semestre del 2021 non ha eventi e si scrive.
+2. I contratti rilanciati si leggono solo dalle ore del contratto nuovo (taglio nel programma della prova); le 17 monete senza ore restano fuori.
+3. Funding: tutti i pagamenti dopo le 00:00 di d-1 fino alle 00:00 di d compresa, qualunque sia l'intervallo; soglia fissa -0,03%. Ogni posizione vale il 10% del conto alle 00:00.
+4. **Il motivo economico**: tutti i segnali senza il tetto delle 10 posizioni, da entrambe le parti, solo la moneta. Gli eventi con i venduti affollati stanno per metà nel 2022, quelli di controllo no: accanto
+   alla differenza semplice (che decide, con il suo intervallo) si calcola la differenza **anno per anno, mediata con i pesi degli eventi di SQ**; se questa è negativa o zero il motivo non passa.
+5. Giorni a caso: moneta nell'universo quella settimana; gli eventi senza candidati si escludono dalle due medie.
+Cancello 0 passato in verifica: 1.508 eventi (188, 794, 355, 171) in 639 giorni.
