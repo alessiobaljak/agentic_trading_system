@@ -1,0 +1,46 @@
+{
+ "2022": {
+  "monete_settimane": 5170,
+  "con_D": 5147,
+  "manca_domenica": 23,
+  "zero_o_negativo": 0,
+  "zero_o_negativo_date": [],
+  "D_quantili_001_50_999_max": [
+   0.02233918981582565,
+   0.20649943978256657,
+   1.0667020544360502,
+   1.7358448882888338
+  ]
+ },
+ "2023": {
+  "monete_settimane": 5200,
+  "con_D": 5196,
+  "manca_domenica": 4,
+  "zero_o_negativo": 0,
+  "zero_o_negativo_date": [],
+  "D_quantili_001_50_999_max": [
+   0.03165814419783334,
+   0.26570605585958307,
+   1.26365906783303,
+   2.150879967992127
+  ]
+ },
+ "2024": {
+  "monete_settimane": 5200,
+  "con_D": 5199,
+  "manca_domenica": 0,
+  "zero_o_negativo": 1,
+  "zero_o_negativo_date": [
+   [
+    "2024-07-14",
+    "NEARUSDT"
+   ]
+  ],
+  "D_quantili_001_50_999_max": [
+   0.03265692186848762,
+   0.3025361954501662,
+   1.6822777059597742,
+   2.6047196106083423
+  ]
+ }
+}
