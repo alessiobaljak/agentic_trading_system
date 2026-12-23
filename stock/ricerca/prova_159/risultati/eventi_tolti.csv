@@ -1,0 +1,91 @@
+versione,simbolo,P,rate,rapporto,motivo
+V1,APA,2020-05-22,0.025,0.1,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,HOG,2020-06-12,0.02,0.0533,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,HAL,2020-06-24,0.045,0.25,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,OXY,2020-07-15,0.01,0.0127,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,WFC,2020-09-01,0.1,0.1961,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,HAL,2020-09-23,0.045,0.25,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,OXY,2020-10-15,0.01,0.0127,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,APA,2020-11-23,0.025,0.1818,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,WFC,2020-12-01,0.1,0.1961,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,OXY,2021-01-15,0.01,0.025,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,PGR,2021-12-29,1.5,15.0,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,PCAR,2022-01-05,1.5,4.4116,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,CME,2022-01-14,3.25,3.6111,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,COP,2022-10-14,1.4,3.0435,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,PCAR,2023-01-05,2.8,8.2353,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,WY,2023-02-27,0.9,5.0,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,F,2023-03-01,0.8,6.4,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,AAP,2023-07-28,0.25,0.1667,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,AAP,2023-10-27,0.25,0.1667,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,VFC,2023-12-20,0.09,0.3,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,PCAR,2024-01-04,3.2,12.3077,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,VFC,2024-03-20,0.09,0.3,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,FANG,2024-11-21,0.9,0.3321,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V1,COR,2020-04-15,1.22,,simbolo riusato o dividendo di un'altra societa'
+V1,COR,2020-07-15,1.22,,simbolo riusato o dividendo di un'altra societa'
+V1,B,2021-03-10,0.16,,simbolo riusato o dividendo di un'altra societa'
+V1,LMT,2021-03-24,5.0,,simbolo riusato o dividendo di un'altra societa'
+V1,B,2021-09-10,0.16,,simbolo riusato o dividendo di un'altra societa'
+V1,B,2021-12-10,0.16,,simbolo riusato o dividendo di un'altra societa'
+V1,B,2022-06-10,0.16,,simbolo riusato o dividendo di un'altra societa'
+V1,B,2022-09-09,0.16,,simbolo riusato o dividendo di un'altra societa'
+V1,B,2022-12-09,0.16,,simbolo riusato o dividendo di un'altra societa'
+V1,B,2023-03-10,0.16,,simbolo riusato o dividendo di un'altra societa'
+V1,B,2023-09-08,0.16,,simbolo riusato o dividendo di un'altra societa'
+V1,B,2024-03-08,0.16,,simbolo riusato o dividendo di un'altra societa'
+V1,B,2024-06-10,0.16,,simbolo riusato o dividendo di un'altra societa'
+V1,B,2024-09-10,0.16,,simbolo riusato o dividendo di un'altra societa'
+V2,APA,2020-05-22,0.025,0.1,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,HOG,2020-06-12,0.02,0.0533,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,MGM,2020-06-15,0.0025,0.0192,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,HAL,2020-06-24,0.045,0.25,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,OXY,2020-07-15,0.01,0.0127,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,COF,2020-08-20,0.1,0.25,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,APA,2020-08-21,0.025,0.1,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,NBL,2020-08-24,0.02,0.1667,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,WFC,2020-09-01,0.1,0.1961,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,HAL,2020-09-23,0.045,0.25,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,OXY,2020-10-15,0.01,0.0127,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,APA,2020-11-23,0.025,0.1818,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,WFC,2020-12-01,0.1,0.1961,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,OXY,2021-01-15,0.01,0.025,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,PGR,2021-01-15,4.6,46.0,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,WFC,2021-03-01,0.1,0.3279,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,DVN,2021-06-30,0.34,3.0909,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,PGR,2021-12-29,1.5,15.0,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,PCAR,2022-01-05,1.5,4.4116,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,CME,2022-01-14,3.25,3.6111,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,COP,2022-10-14,1.4,3.0435,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,PCAR,2023-01-05,2.8,8.2353,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,WY,2023-02-27,0.9,5.0,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,F,2023-03-01,0.8,6.4,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,AAP,2023-07-28,0.25,0.1667,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,AAP,2023-10-27,0.25,0.1667,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,VFC,2023-12-20,0.09,0.3,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,PCAR,2024-01-04,3.2,12.3077,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,VFC,2024-03-20,0.09,0.3,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,FANG,2024-11-21,0.9,0.3321,dividendo fuori da 1/3-3 volte la mediana dei 4 prima
+V2,COR,2020-04-15,1.22,,simbolo riusato o dividendo di un'altra societa'
+V2,AMTD,2020-05-20,0.31,,simbolo riusato o dividendo di un'altra societa'
+V2,B,2020-06-10,0.16,,simbolo riusato o dividendo di un'altra societa'
+V2,COR,2020-07-15,1.22,,simbolo riusato o dividendo di un'altra societa'
+V2,AMTD,2020-08-21,0.31,,simbolo riusato o dividendo di un'altra societa'
+V2,B,2020-09-10,0.16,,simbolo riusato o dividendo di un'altra societa'
+V2,B,2020-12-10,0.16,,simbolo riusato o dividendo di un'altra societa'
+V2,B,2021-03-10,0.16,,simbolo riusato o dividendo di un'altra societa'
+V2,LMT,2021-03-24,5.0,,simbolo riusato o dividendo di un'altra societa'
+V2,B,2021-06-10,0.16,,simbolo riusato o dividendo di un'altra societa'
+V2,B,2021-09-10,0.16,,simbolo riusato o dividendo di un'altra societa'
+V2,B,2021-12-10,0.16,,simbolo riusato o dividendo di un'altra societa'
+V2,B,2022-03-10,0.16,,simbolo riusato o dividendo di un'altra societa'
+V2,B,2022-06-10,0.16,,simbolo riusato o dividendo di un'altra societa'
+V2,B,2022-09-09,0.16,,simbolo riusato o dividendo di un'altra societa'
+V2,B,2022-12-09,0.16,,simbolo riusato o dividendo di un'altra societa'
+V2,B,2023-03-10,0.16,,simbolo riusato o dividendo di un'altra societa'
+V2,B,2023-06-09,0.16,,simbolo riusato o dividendo di un'altra societa'
+V2,B,2023-09-08,0.16,,simbolo riusato o dividendo di un'altra societa'
+V2,B,2023-12-08,0.16,,simbolo riusato o dividendo di un'altra societa'
+V2,B,2024-03-08,0.16,,simbolo riusato o dividendo di un'altra societa'
+V2,B,2024-06-10,0.16,,simbolo riusato o dividendo di un'altra societa'
+V2,B,2024-09-10,0.16,,simbolo riusato o dividendo di un'altra societa'

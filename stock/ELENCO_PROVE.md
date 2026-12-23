@@ -2,7 +2,7 @@
 
 Fonte: `REGISTRO.md` (ogni riga ha i numeri completi e il file dei risultati). «Borsa» = lo SPY, il fondo dell'indice S&P 500 tenuto e basta.
 Per passare, una strategia deve: guadagnare ogni anno, avere una probabilità di almeno 0,80 che non sia fortuna, e battere la borsa con
-probabilità di almeno 0,80. Su 158 ci è riuscita solo la 142 nel 2016-2024, che poi non ha retto nel 2025-2026.
+probabilità di almeno 0,80. Su 159 ci è riuscita solo la 142 nel 2016-2024, che poi non ha retto nel 2025-2026.
 
 La colonna **2025-26** dice come è andata la versione fissata sugli anni chiusi, visti dopo (2 gennaio 2025 - 11 dicembre 2026): «meglio della
 borsa» se lo Sharpe oltre i contanti è più alto di quello dello SPY sugli stessi giorni. Con la regola del 17 dicembre (più alto dello SPY in
@@ -177,6 +177,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 156 | Fondi obbligazionari quotati comprati a sconto, coperti, sopra lo SPY | no | D, E (sotto la borsa in tutti gli anni: lo sconto rientra prima che si possa comprare) | non aperto |
 | 157 | Azioni che entrano negli S&P 400 e 600, comprate fino al giorno dell'ingresso, coperte, sopra lo SPY | no | D, E (ogni operazione perde in media lo 0,38%: l'effetto non c'è più dopo l'annuncio) | non aperto |
 | 158 | Fine mese in obbligazioni non di Stato, a debito sopra lo SPY | no | D, E (rende un po' più della borsa ma scende un po' di più; peggio della 153, che usa gli stessi giorni) | non aperto |
+| 159 | Azioni ad alto dividendo comprate il giorno prima del pagamento e vendute il giorno del pagamento | no | A, E (guadagnano 0,025% a operazione, le spese sono 0,14%) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

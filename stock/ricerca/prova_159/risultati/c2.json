@@ -1,0 +1,9 @@
+{
+ "estrazioni": 1000,
+ "passano_la_lettura": 1,
+ "passano_contro_c1_vero": 1,
+ "rendono_piu_dello_spy": 5,
+ "percentile_di_V1": 0.695,
+ "sopra_spy_mediana": -0.03906657480297859,
+ "sopra_spy_p95": -0.01608879558374597
+}

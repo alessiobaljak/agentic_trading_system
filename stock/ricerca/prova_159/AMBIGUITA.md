@@ -33,3 +33,13 @@
 ## Esame
 23. `esame` con i contanti (DTB3), Sharpe delle 5 versioni, `n_versioni=5`. Accanto n=13 (con le 3 della 15 e le 5 della 87; Sharpe: le tre della 15 come registrate, cioè non oltre i contanti, e V1-V4 della 87).
 24. «Guadagno medio per evento» = rendimento del titolo meno quello dello SPY nella finestra (lordo); netto = lordo meno due volte il costo del punto 11.
+
+## Letture aggiunte dopo la modifica delle regole (23 dicembre 2026), chiuse prima di qualunque rendimento
+25. Passo 0 nuovo: limite inferiore di Clopper-Pearson a una coda al 95% della quota di date giuste fra i documenti trovati (dopo la rilettura a mano) almeno 0,90, con almeno 60 documenti. Ricalcolato dal programma e controllato da `prova.py`.
+26. B, COR, AMTD: i loro dividendi escono del tutto (lista ed eventi). LMT: esce la riga del dividendo pagato il 24/3/2021 (anche dal rendimento di Lockheed).
+27. Filtro anomali: dividendo dell'evento (somma di quelli che lo formano) contro la mediana dei 4 dividendi regolari con stacco precedente dello stesso simbolo, tutti riportati con i frazionamenti (senza, ogni frazionamento 4 a 1 passerebbe per anomalia). Fuori se rapporto > 3 o < 1/3. Vale sugli eventi, non sulla lista.
+28. I pesi degli eventi restanti si calcolano dopo aver tolto gli eventi. Il minimo si conta sugli eventi V1 rimasti.
+29. Il costo di ogni scambio si toglie il giorno della chiusura in cui si fa (quello del 31/3/2020 va sul 1/4).
+30. V5: l'ultimo giorno (31/12/2024) il debito conta 2 giorni (la seduta dopo è il 2 gennaio, solo calendario).
+31. C2: i pesi e i costi si rifanno su ogni estrazione; il suo C1 parte dagli eventi spostati.
+32. C4: moduli S-3D e S-3DPOS del codice SEC della società con deposito in (P - 4 anni, P - 1 giorno].

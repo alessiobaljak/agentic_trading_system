@@ -102,6 +102,73 @@ def chiusure(cal) -> pd.DataFrame:
     return pannello("giornalieri_universo_500.csv.gz", cal)
 
 
+ESCLUSI_SIMBOLI = ("B", "COR", "AMTD")          # simboli riusati (REGOLE.md, modifica del 23 dicembre)
+
+
+def pulisci(div: pd.DataFrame) -> pd.DataFrame:
+    fuori = div.symbol.isin(ESCLUSI_SIMBOLI) | ((div.symbol == "LMT") & (div.process_date == "2021-03-24"))
+    return div[~fuori].reset_index(drop=True)
+
+
+def fattori(cal) -> pd.DataFrame:
+    raw = pannello("p20_raw_universo.csv.gz", cal)
+    spl = pannello("p20_split_universo.csv.gz", cal).reindex(columns=raw.columns)
+    return (spl / raw).ffill().bfill()
+
+
+def anomali(ev: pd.DataFrame, div: pd.DataFrame, cal, F: pd.DataFrame, con_frazionamenti: bool = True) -> pd.DataFrame:
+    """Per ogni evento: dividendo / mediana dei 4 dividendi regolari precedenti (NaN se sono meno di 4). Si sa gia' all'ordine."""
+    d = div.copy()
+    d["i"] = cal.searchsorted(d["process_date"])
+    d["i_ex"] = cal.searchsorted(d["ex_date"])
+    f = []
+    for s, e in zip(d.symbol, d.ex_date):
+        v = F[s].asof(e) if con_frazionamenti and s in F.columns else 1.0
+        if not np.isfinite(v):
+            v = F[s].iloc[0] if s in F.columns and np.isfinite(F[s].iloc[0]) else 1.0
+        f.append(v)
+    d["agg"] = d["rate"] * np.array(f)
+    per = {s: g.sort_values("ex_date") for s, g in d.groupby("symbol")}
+    rapporti, medie = [], []
+    for s, i in zip(ev.simbolo, ev.i):
+        g = per[s]
+        suoi = g[(g.i == i) & (g.i_ex <= i - 2)]
+        prima = g[g.ex_date < suoi.ex_date.min()].tail(4)
+        m = float(prima["agg"].median()) if len(prima) == 4 else np.nan
+        medie.append(m)
+        rapporti.append(float(suoi["agg"].sum()) / m if m > 0 else np.nan)
+    return ev.assign(mediana4=medie, rapporto=rapporti)
+
+
+def prepara_puliti(rifai: bool = False):
+    """Come prepara(), con le esclusioni della modifica del 23 dicembre. Restituisce anche gli eventi tolti. Copia in dati/preparato.pkl."""
+    copia = QUI / "dati" / "preparato.pkl"
+    if copia.exists() and not rifai:
+        return pd.read_pickle(copia)
+    s = spy(); cal = s.index
+    tutto, u = dividendi(), universo()
+    div = pulisci(tutto)
+    rend = rendimenti_da_dividendo(cal, div, u)
+    C = chiusure(cal)
+    F = fattori(cal)
+    ev, tolti = {}, []
+    for q in (5, 2):
+        scelti = lista(rend, q)
+        e = eventi(cal, div, scelti, C)
+        e = anomali(e[e.prezzo_prima].reset_index(drop=True), div, cal, F)
+        brutto = (e.rapporto > 3) | (e.rapporto < 1 / 3)
+        tolti.append(e[brutto].assign(versione="V1" if q == 5 else "V2", motivo="dividendo fuori da 1/3-3 volte la mediana dei 4 prima"))
+        ev[q] = e[~brutto].reset_index(drop=True)
+        # quelli tolti per nome, contati sulla lista calcolata con tutti i dividendi
+        rt = rendimenti_da_dividendo(cal, tutto, u)
+        o = eventi(cal, tutto, lista(rt, q), C)
+        o = o[o.prezzo_prima & (o.simbolo.isin(ESCLUSI_SIMBOLI) | ((o.simbolo == "LMT") & (o.process_date == "2021-03-24")))]
+        tolti.append(o.assign(versione="V1" if q == 5 else "V2", motivo="simbolo riusato o dividendo di un'altra societa'"))
+    out = (s, cal, div, u, rend, C, ev, pd.concat(tolti, ignore_index=True))
+    pd.to_pickle(out, copia)
+    return out
+
+
 def prepara():
     s = spy(); cal = s.index
     div, u = dividendi(), universo()
