@@ -72,8 +72,8 @@ Debito (solo V5) 6,75% l'anno sui contanti oltre il conto, contato dal regolamen
 * **Che cosa si è visto**: solo il controllo delle date. Su 250 eventi estratti, 77 documenti trovati (la soglia era 100): molte società non depositano alla SEC l'annuncio del dividendo. Nei 77 la data coincide 75 volte (97,4%, ogni anno almeno 92,9%).
   Nessun rendimento calcolato, né di V1 né dei controlli.
 * **Perché si cambia**: la soglia di 100 misurava quanti documenti esistono, non se le date sono vere. La domanda del passo 0 è la seconda.
-* **Regola nuova del passo 0**: il limite inferiore al 95% (a una coda, Clopper-Pearson) della quota di date giuste fra i documenti trovati deve essere almeno 0,90, con almeno 60 documenti. Qui: 75 su 77 → 0,921. Passato.
+* **Regola nuova del passo 0**: il limite inferiore al 95% (a una coda, Clopper-Pearson) della quota di date giuste fra i documenti trovati deve essere almeno 0,90, con almeno 60 documenti. Qui: 75 su 77 → 0,920. Passato.
   L'incertezza residua va scritta in cima ai risultati: circa il 3% delle date può essere sbagliato, e per 173 eventi estratti su 250 la data non è stata controllata.
-* **Dati sbagliati trovati, tolti prima del calcolo da ogni variante e controllo**: simboli riusati B, COR e AMTD (dividendi di una società e prezzi di un'altra) e il dividendo di LMT del 24/3/2021 (è quello speciale di Aerojet). In più si toglie ogni evento in cui il
-  prezzo grezzo del file dei prezzi il giorno prima dello stacco differisce oltre il 20% da quello che il dividendo e il rendimento della lista implicano per lo stesso titolo; gli eventi tolti si elencano con il motivo.
+* **Dati sbagliati trovati, tolti prima del calcolo da ogni variante e controllo**: simboli riusati B, COR e AMTD (dividendi di una società e prezzi di un'altra) e il dividendo di LMT del 24/3/2021 (è quello speciale di Aerojet). In più si toglie ogni evento il cui
+  dividendo è più di 3 volte, o meno di un terzo, la mediana dei 4 dividendi regolari precedenti dello stesso simbolo (simbolo riusato o dividendo speciale; si sa già all'ordine); con meno di 4 precedenti l'evento resta; gli eventi tolti si elencano con il motivo.
 * Tutto il resto (V1 fissata, varianti, costi, controlli C1-C4, lettura, minimo di eventi) resta com'era.
