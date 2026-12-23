@@ -1,0 +1,3 @@
+bilanci SEC: 36 confronti su 36 possibili; scarto massimo delle quote 0.00043; scarto massimo del patrimonio 0.00042; oltre 0,1% di quote: 0
+AR(1) fine mese (studio): costante -0.037, coefficiente 0.290, mesi 122, media netto -0.062, dev. 0.763
+AR(1) penultimo giorno (regole): costante -0.042, coefficiente 0.249, mesi 122, media netto -0.064, dev. 0.785

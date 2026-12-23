@@ -41,7 +41,7 @@ DOVE_SONO_I_SOLDI = [
      "fonte": "stock/demo2/README.md e stock/STATO.md (17 dicembre 2026); cinque parti da 10.000 $ dal 18 dicembre 2026"},
     {"posto": "Paper a tavolino", "tipo": "paper",
      "cosa": "Solo calcoli, nessun soldo: si seguono giorno per giorno.",
-     "prove": [13, 35, 60, 61, 20, 50, 56, 88, 96, 116], "capitale": None, "parti": None,
+     "prove": [13, 35, 60, 61, 20, 50, 56, 88, 96, 116, 153], "capitale": None, "parti": None,
      "fonte": "stock/paper/README.md"},
 ]
 
@@ -62,6 +62,8 @@ PROMOSSE_SEMPLICI = {
     116: ("Gli acquisti nascosti e le opzioni (DIX e GEX)",
           "Tiene lo SPY fra il 50% e il 125%: meno quando i grandi operatori di opzioni amplificano le mosse, di più quando gli acquisti "
           "nascosti sono alti."),
+    153: ("SPY più titoli di Stato a fine mese",
+          "Tiene sempre lo SPY intero; negli ultimi 3 giorni di borsa del mese aggiunge titoli di Stato a 7-10 anni (IEF) comprati a debito."),
 }
 # «Da sapere»: il primo avviso di ogni voce in «Da guardare prima di fidarsi» (ELENCO_PROVE.md), riscritto senza sigle. Per la 13 il primo
 # punto è una correzione del revisore, non un avviso: si prende quello sugli anni negativi.
@@ -72,6 +74,7 @@ DA_SAPERE = {
     56: "Batte la borsa di un soffio nel 2016-2024 (0,74 contro 0,73); nel 2022 −17%.",
     88: "Rende poco (+4,4% l'anno) e nel 2025-2026 è stata in posizione solo 69 giorni: risultato fragile.",
     96: "Nel 2022 −19,3%; fa quasi come la regola sul VIX e la 56: aggiunge poco.",
+    153: "Il guadagno in più è piccolo: circa 1,2 punti l'anno nel 2016-2024 con i costi veri, quasi zero nel 2025-2026. Usa quasi tutta la leva permessa.",
     116: "Batte la borsa di poco nel 2016-2024 (0,79 contro 0,75) e solo grazie al 2016-2019; nel 2022 −27,8% contro −18,2% della borsa.",
 }
 

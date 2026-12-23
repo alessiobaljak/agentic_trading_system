@@ -1,0 +1,9 @@
+dal 2016: V1 0.1528 SPY 0.1441
+  senza i 1 mesi col vantaggio più grande (2022-07): V1 0.1375 SPY 0.1342
+  senza i 2 mesi col vantaggio più grande (2022-07, 2020-08): V1 0.1260 SPY 0.1269
+  senza i 3 mesi col vantaggio più grande (2022-07, 2020-08, 2016-03): V1 0.1148 SPY 0.1199
+dal 2019: V1 0.1748 SPY 0.1712
+  senza i 1 mesi col vantaggio più grande (2022-07): V1 0.1517 SPY 0.1563
+  senza i 2 mesi col vantaggio più grande (2022-07, 2020-08): V1 0.1343 SPY 0.1454
+  senza i 3 mesi col vantaggio più grande (2022-07, 2020-08, 2020-05): V1 0.1231 SPY 0.1383
+dal 2021: V1 0.1208 SPY 0.1355

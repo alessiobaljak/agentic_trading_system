@@ -164,11 +164,15 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 144 | Comprare le società già sotto offerta di acquisto per contanti, accanto allo SPY a leva 2 | no | D, E (gli accordi da soli rendono 4,2% l'anno; accanto alla leva non migliorano il guadagno per rischio; 2018 e 2022 negativi) | non aperto |
 | 145 | Seguire il giorno nell'ultima mezz'ora quando chi vende opzioni deve inseguire il prezzo | no | D, E (rende quasi come la borsa; negli anni in cui il dato è confermato, 2021-2024, rende meno) | non aperto |
 | 146 | Mettersi davanti al ribilanciamento dei fondi pensione | no | D, E (anni 2018 e 2022 negativi; il vantaggio sullo SPY viene tutto da marzo 2020) | non aperto |
+| 147 | Una sola azione comprata prima di un raggruppamento che arrotonda all'intero | non provata | F (serve una risposta scritta di Alpaca; guadagno in pochi dollari) | — |
 | 148 | Seguire gli investitori attivisti che entrano nei fondi chiusi | no | B, E (tolto il rischio di ciò che i fondi tengono, non resta guadagno; con la leva scende del 51%) | non aperto |
 | 149 | Comprare le biotecnologie che in borsa valgono meno della loro cassa | no | D, E (rende più della borsa ma scende del 51%; nel 2022-2024, con più casi, rende meno) | non aperto |
 | 150 | Uscire dallo SPY quando elettricità e gas vanno meglio della borsa | no | B, E (nei nostri anni il segnale ha funzionato al contrario) | non aperto |
 | 151 | Comprare i crolli d'apertura senza una notizia ufficiale (dal video del proprietario) | no | E, D (2018 e 2022 negativi, scende del 50%; dipende dal minuto d'entrata) | non aperto |
 | 152 | Vendere allo scoperto i crolli d'apertura con una notizia ufficiale, con ordini permessi dalla legge | no | D, E (rende più della borsa ma scende di più; il guadagno viene da pochi giorni e da come vengono eseguiti gli ordini) | non aperto |
+| 153 | Titoli di Stato negli ultimi 3 giorni del mese, comprati a debito sopra uno SPY sempre intero | no (promossa) | D, E (2018 e 2022 negativi come la borsa; la parte aggiunta da sola è debole, t 1,96) | meglio della borsa di pochissimo (0,48 contro 0,46; 11,6% l'anno contro 11,1%) |
+| 154 | Contro chi insegue i fondi: lunghi i fondi più riscattati, corti i più comprati, sopra lo SPY | no | D, E (rende meno della borsa; l'effetto c'è ma le spese lo mangiano) | non aperto |
+| 155 | Meno o più SPY secondo le quote nate nei fondi a leva al rialzo e al ribasso | no | D, E (2018 e 2022 negativi; il vantaggio è piccolissimo e nel 2019-2024 non si distingue dal caso) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
@@ -276,6 +280,7 @@ compresi; controlli e placebo esclusi); le 77 e 79 non hanno serie. Le righe 63,
 | 96 | rendimenti_giornalieri · V4 (C0) | 0,91 | +12,4% | -19,8% | 55,7% (1741 giorni) | +7,1 | +21,7 | +3,0 | +18,1 | +8,8 | +28,7 | -17,6 | +25,5 | +24,9 | ┃ | +12,4 | +8,8 | 0,55 (borsa 0,46) |
 | 109 | V3: numeri non credibili (il conto della prova non ha margine né chiusura forzata e può andare sotto zero; revisore: FAIL) | — | — | — | — | | | | | | | | | | ┃ | — | — | non credibile (revisore: FAIL) |
 | 116 | rendimenti_giornalieri · V5 (C0) | 0,79 | +14,1% | -31,8% | 55,2% (2264 giorni) | +12,9 | +22,2 | -1,6 | +28,3 | +30,9 | +20,8 | -27,8 | +28,1 | +27,8 | ┃ | +24,7 | +4,7 | 0,79 (borsa 0,46) |
+| 153 | misure · V1 (C0) | 0,81 | +16,1% | -32,7% | 55,8% (2264 giorni) | +15,0 | +21,2 | -2,6 | +34,0 | +21,6 | +27,9 | -15,8 | +26,2 | +27,3 | ┃ | +20,3 | +2,8 | 0,48 |
 | SPY (borsa tenuta) | SPY · SPY_tenuto | 0,73 | +14,4% | -33,7% | 55,0% (2258 giorni) | +12,0 | +21,7 | -4,6 | +31,2 | +18,3 | +28,7 | -18,2 | +26,2 | +24,9 | ┃ | +17,7 | +4,2 | 0,46 |
 
 **Nota del 20 dicembre 2026 (righe 109 e 116).** La 116 è letta dalla sua serie salvata (`ricerca/prova_116/risultati/rendimenti_giornalieri.csv`,
@@ -347,7 +352,7 @@ quindi la loro percentuale non è verificata. La 76 si rifà ora con i tipi gius
 ## Promosse al paper (regola del 17 dicembre)
 
 Regola scritta in `STATO.md` prima di vedere il 2025-2026: Sharpe oltre i contanti più alto dello SPY sia nel 2016-2024 (SPY 0,73) sia nel
-2025-2026 (SPY sugli stessi giorni della prova), e rendimento sul conto positivo in entrambi i periodi. Con i tipi corretti passano **sette** (la 56 aggiunta il 17 dicembre, quando FRED è tornato; la 88 e la 96 la sera del 17 dicembre; la 116 il
+2025-2026 (SPY sugli stessi giorni della prova), e rendimento sul conto positivo in entrambi i periodi. Con i tipi corretti passavano **sette**, e il 23 dicembre si aggiunge l'ottava, la 153 (revisione PASS) (la 56 aggiunta il 17 dicembre, quando FRED è tornato; la 88 e la 96 la sera del 17 dicembre; la 116 il
 20 dicembre, revisione `revisioni/2026-12-20-prova-116.md`: PASS; con il prestito di Alpaca al 6,75% fa 0,763 contro 0,749 nel 2016-2024 e 0,768
 contro 0,463 nel 2025-2026, quindi la promozione regge):
 
@@ -360,6 +365,7 @@ contro 0,463 nel 2025-2026, quindi la promozione regge):
 | 88 | IEF (titoli di Stato a 7-10 anni) negli ultimi 3 giorni di borsa del mese, contanti il resto (tipo E) | 1,00 | +4,4% | 0,52 (0,46) | +6,9% | +2,7% | 432 / 69 |
 | 96 | SPY fuori quando la volatilità dello SPY supera la sua soglia (versione senza modello della prova sul cambio di regime, tipo C0) | 0,91 | +12,4% | 0,55 (0,46) | +12,4% | +8,8% | 1741 / 437 |
 | 116 | SPY al 125% se la gamma dei grandi operatori di opzioni (GEX) non è sotto il suo 20° percentile e gli acquisti nascosti (DIX) sono sopra il 50°, al 50% se la GEX è sotto il 20°, al 100% altrimenti (V5, quota dosata, tipo C0) | 0,79 (SPY sugli stessi giorni 0,75) | +14,1% | 0,79 (0,46) | +24,7% | +4,7% | 2264 / 488 |
+| 153 | SPY sempre, più titoli di Stato a 7-10 anni a debito negli ultimi 3 giorni del mese | 0,81 | +16,1% | 0,48 (0,46) | +20,3% | +2,8% | 2264 / 488 |
 
 Da guardare prima di fidarsi (solo la 88 ha meno di 100 giorni con posizione nel 2025-2026):
 - **88**: non passa l'esame stretto per lo sconto (0,71); rende poco (+4,4% l'anno sul conto) e nel 2025-2026 ha solo 69 giorni in posizione: il risultato è fragile. Nel 2016-2024 era più debole dal 2021 (0,61).

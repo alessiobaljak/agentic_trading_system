@@ -92,6 +92,7 @@ from stock.ricerca.prova_056 import prova as P56
 from stock.ricerca.prova_006 import prova as P6
 from stock.ricerca.prova_013 import prova as P13
 from stock.ricerca.prova_088 import prova as P88
+from stock.ricerca.prova_153 import chiuso_2025_2026 as P153   # solo conto_pratico (la versione consigliata dal revisore)
 from stock.ricerca import contanti as CT
 with warnings.catch_warnings():                      # prova_096 e prova_116 spengono gli avvisi all'import: qui solo per la durata dell'import
     from stock.ricerca.prova_096 import prova as P96
@@ -143,10 +144,12 @@ V116 = {"116-DIX-GEX": "V5"}                         # prova 116 variante 5 «qu
 INIZIO_116 = pd.Timestamp("2026-12-21")             # partenza (valore 100) e primo ordine, all'apertura, con la quota del DIX del 17/12
 DECISIONE_116 = pd.Timestamp("2026-12-17")          # la riga del DIX che decide la quota del primo giorno (ordine all'apertura di t+2)
 LINEE_116 = list(V116)
+LINEE_153 = ["153-SPY-IEF"]                          # prova 153: SPY sempre 100% piu' IEF 95% a debito negli ultimi 3 giorni di borsa del mese
+INIZIO_153 = pd.Timestamp("2026-12-23")             # partenza (valore 100) alla chiusura; prima finestra dalla chiusura del 28/12/2026
 URL_DIX = "https://squeezemetrics.com/monitor/static/DIX.csv"
 DA_SCARICARE_116 = "2026-12-01"                     # SPY di Alpaca: servono solo i giorni dalla partenza (il segnale usa solo il DIX)
 RITARDO_ALPACA = timedelta(minutes=16)              # Alpaca gratuito non da' gli ultimi 15 minuti: la barra del giorno e' intera dalle 16:31
-LINEE = LINEE_60_61 + LINEE_35 + LINEE_20_50 + LINEE_56 + LINEE_13 + LINEE_13_LEVA + LINEE_88_96 + LINEE_116
+LINEE = LINEE_60_61 + LINEE_35 + LINEE_20_50 + LINEE_56 + LINEE_13 + LINEE_13_LEVA + LINEE_88_96 + LINEE_116 + LINEE_153
 URL_CBOE = "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/{s}_History.csv"
 SIMBOLI = ["SPY"] + list(P61.CLASSI)
 COLONNE = ["data", "linea", "tipo", "quota", "lordo", "costi", "rendimento_netto", "valore"]
@@ -154,7 +157,7 @@ COLONNE = ["data", "linea", "tipo", "quota", "lordo", "costi", "rendimento_netto
 FONTI = {**{n: ("SPY", "DFF", "DTB3") for n in V60}, **{n: tuple(SIMBOLI) + ("DFF",) for n in V61}, "SPY": ("SPY",), "SPY-apertura": ("SPY",),
          **{n: ("QQQ",) for n in LINEE_35}, **{n: ("SPY",) for n in V20}, **{n: ("SPY", "VIX9D", "VIX") for n in V50},
          **{n: ("SPY", "EPU", "VIX_Y") for n in V56}, **{n: ("P13",) for n in LINEE_13 + LINEE_13_LEVA}, **{n: ("IEF", "DTB3") for n in V88},
-         **{n: ("SPY_96", "DTB3") for n in V96}, **{n: ("SPY_116", "DIX") for n in V116}}   # la 116 e il DTB3: in testa al file e linea_116
+         **{n: ("SPY_96", "DTB3") for n in V96}, **{n: ("SPY_116", "DIX") for n in V116}, **{n: ("SPY", "IEF") for n in LINEE_153}}   # la 116 e il DTB3: in testa al file e linea_116
 assert set(FONTI) == set(LINEE)
 NOMI_FONTI = {**{s: f"Yahoo {s}" for s in SIMBOLI + ["QQQ", "IEF"]}, "SPY_96": "Yahoo SPY dal 2022", "VIX_Y": "Yahoo ^VIX",
               "DFF": "FRED DFF", "DTB3": "FRED DTB3", "EPU": "FRED USEPUINDXD", "VIX9D": "Cboe VIX9D", "VIX": "Cboe VIX", "P13": "Alpaca",
@@ -211,7 +214,7 @@ def controlla_righe(righe: list) -> None:
     for r in righe:
         prima = (INIZIO_35 if r["linea"] in LINEE_35 else INIZIO_NUOVE if r["linea"] in LINEE_20_50 else INIZIO_56 if r["linea"] in LINEE_56
                  else INIZIO_13 if r["linea"] in LINEE_13 + LINEE_13_LEVA else DECISIONE_88_96 if r["linea"] in LINEE_88_96
-                 else INIZIO_116 if r["linea"] in LINEE_116 else INIZIO)
+                 else INIZIO_116 if r["linea"] in LINEE_116 else INIZIO_153 if r["linea"] in LINEE_153 else INIZIO)
         if pd.Timestamp(r["data"]) < prima:
             raise vault.PeriodoChiuso(f"riga {r['linea']} del {r['data']}: nessuna riga prima del {prima.date()} (stock/VAULT.md)")
 
@@ -1224,6 +1227,43 @@ def _soglia_96(r: np.ndarray, i: int) -> tuple[float, float]:
     return float(vol[i]), float(np.percentile(vol[i - 1000:i], 80))
 
 
+def linea_153(spy: pd.Series, ief: pd.Series, inizio: pd.Timestamp = INIZIO_153, fut: list = ()) -> tuple[pd.DataFrame, list]:
+    """Prova 153, versione pratica (P153.conto_pratico, importata): SPY al 100% del conto dalla chiusura di `inizio`; alla chiusura di T-3 si aggiunge
+    IEF al 95% a debito, alla chiusura di T0 si toglie; interessi 6,75%/360 contati dal regolamento. Finestre di P88 sul calendario pubblicato, come
+    linea_88. Ritorna (righe dal giorno dopo l'inizio, finestre [(entrata, uscita)])."""
+    comuni = spy.dropna().index.intersection(ief.dropna().index)
+    if inizio < INIZIO_153 and len(comuni) and comuni[-1] > vault.FINE_SVILUPPO:
+        raise vault.PeriodoChiuso(f"153: partenza {inizio.date()} prima del {INIZIO_153.date()} con dati fino al {comuni[-1].date()} (stock/VAULT.md)")
+    if inizio not in comuni:
+        return pd.DataFrame(), []
+    reali = comuni[comuni >= inizio]
+    cal = pd.DatetimeIndex(list(reali) + [d for d in fut if d > reali[-1]])
+    n, k = len(cal), len(reali)
+    fin = [(a, b) for a, b in P88.finestre("V3", cal) if b < n - 1 or chiude_mese(cal[-1])]
+    r = [s.reindex(comuni).pct_change(fill_method=None).reindex(cal).fillna(0.0).to_numpy(float) for s in (spy, ief)]
+    d = P153.conto_pratico(cal, *r, fin).iloc[:k - 1]
+    dentro = {i for a, b in fin for i in range(a + 1, b + 1)}               # giorni tenuti con IEF (come la quota della 88)
+    d["ief"] = [P153.PESO_PRATICO if i in dentro else 0.0 for i in range(1, k)]
+    return d, [(cal[a], cal[b]) for a, b in fin]
+
+
+def righe_153(m: dict, ferme: dict | None = None) -> tuple[list, dict]:
+    n = LINEE_153[0]
+    spy, ief = m.get("SPY_solo"), m.get("IEF")
+    if n in (ferme or {}) or spy is None or ief is None or not len(ief):
+        return [], {n: {"stato": "dati"}}
+    d, fin = linea_153(spy["AdjClose"].astype(float), ief["AdjClose"].astype(float), INIZIO_153, futuri(INIZIO_153))
+    if INIZIO_153 not in spy.index or INIZIO_153 not in ief.index:
+        return [], {n: {"stato": "attesa"}}
+    righe = [{"data": INIZIO_153.date(), "linea": n, "tipo": "partenza", "quota": "SPY=1.0000|IEF=0.0000", "valore": 100.0}]
+    for g, x in d.iterrows():
+        righe.append({"data": g.date(), "linea": n, "tipo": "giorno", "quota": f"SPY=1.0000|IEF={x['ief']:.4f}", "lordo": x["x"] + x["costi"] + x["interessi"],
+                      "costi": x["costi"] + x["interessi"], "netto": x["x"]})
+    ult = d.index[-1] if len(d) else INIZIO_153
+    controlla_righe(righe)
+    return righe, {n: {"stato": "ok", "ultimo": ult, "finestra": next(((a, b) for a, b in fin if b > ult), None)}}
+
+
 def righe_88_96(m: dict, ferme: dict | None = None) -> tuple[list, dict]:
     ferme = ferme or {}
     righe, info = [], {}
@@ -1564,14 +1604,14 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
             continue
         base = "SPY-apertura" if n.startswith("60") else ("QQQ" if n in LINEE_35 else "SPY")
         v, vb = float(r["valore"]), alla_data(base, r["data"])
-        if n in LINEE_20_50 + LINEE_56 + LINEE_13 + LINEE_13_LEVA + LINEE_88_96 + LINEE_116:   # stessa base: lo SPY dalla chiusura del 17/12 (56, 13, 88, 96, 116: del 18/12)
+        if n in LINEE_20_50 + LINEE_56 + LINEE_13 + LINEE_13_LEVA + LINEE_88_96 + LINEE_116 + LINEE_153:   # stessa base: lo SPY dalla chiusura del 17/12 (56, 13, 88, 96, 116: del 18/12)
             dal18 = n in LINEE_56 + LINEE_13 + LINEE_13_LEVA + LINEE_88_96 + LINEE_116
-            d0, d1 = str((INIZIO_56 if dal18 else DECISIONE_NUOVE).date()), r["data"]
+            d0, d1 = str((INIZIO_153 if n in LINEE_153 else INIZIO_56 if dal18 else DECISIONE_NUOVE).date()), r["data"]
             # solo testo dello stato: una riga di partenza (o un giorno non ancora nella linea SPY) confronta con l'ultimo SPY disponibile
             # fra d0 e d1; senza nessun giorno dopo la base il confronto e' 100 (stessa partenza)
             d1s = max((x for x in spy_val if d0 <= x <= d1), default=None)
             vb = 100 * spy_val[d1s] / spy_val[d0] if d0 in spy_val and d1s is not None else 100.0
-            base = "SPY dal 18/12" if dal18 else "SPY dal 17/12"
+            base = "SPY dal 23/12" if n in LINEE_153 else "SPY dal 18/12" if dal18 else "SPY dal 17/12"
         conf = "" if n in ("SPY", "SPY-apertura", "QQQ") else f"{base} {vb - 100:+.2f}%"
         diff = "" if n in ("SPY", "SPY-apertura", "QQQ") else f"{(v - vb):+.2f} punti"
         q = r["quota"].replace("|", " ")
@@ -1738,6 +1778,12 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
                 t += f"; righe ferme in attesa: {i['attesa']}"
             L.append(f"* {n116}: {t}; ultimo DIX nel file: {i['dix'].date()}.")
     L[a0:] = ["* " + " ".join(x[2:] for x in L[a0:])] if len(L) > a0 else []     # 88, 96 e 116 su una riga (lo stato resta entro 30 righe)
+    i = info.get(LINEE_153[0], {})
+    if i.get("stato") == "ok" and i["finestra"]:
+        a, b = i["finestra"]
+        L.append(f"* {LINEE_153[0]}: SPY sempre al 100%; IEF al 95% a debito dalla chiusura del {a.date()} alla chiusura del {b.date()} (interessi 6,75%/360 dal regolamento).")
+    elif i.get("stato") == "attesa":
+        L.append(f"* {LINEE_153[0]}: **in attesa** della chiusura del {INIZIO_153.date()} (partenza, valore 100).")
     testo = "\n".join(L) + "\n"                        # nessun taglio: fino al 22/12/2026 oltre le 30 righe si perdevano in silenzio le ultime decisioni
     f.write_text(testo, encoding="utf-8")
     return testo
@@ -1756,7 +1802,8 @@ def aggiorna(dati: dict | None = None, cartella: Path = QUI, adesso: datetime | 
     r13, i13 = righe_13(m, ferme)
     r8896, i8896 = righe_88_96(m, ferme)
     r116, i116 = righe_116(m, ferme)
-    righe, info = righe + r35 + r2050 + r56 + r13 + r8896 + r116, {**info, **i35, **i2050, **i56, **i13, **i8896, **i116}
+    r153, i153 = righe_153(m, ferme)
+    righe, info = righe + r35 + r2050 + r56 + r13 + r8896 + r116 + r153, {**info, **i35, **i2050, **i56, **i13, **i8896, **i116, **i153}
     righe = [r for r in righe if r["linea"] not in ferme]   # una linea ferma non scrive mai, nemmeno per sbaglio di un gruppo
     n, avvisi = scrivi_nuove(cartella / NOME_CSV, righe)
     righe_file = leggi(cartella / NOME_CSV)

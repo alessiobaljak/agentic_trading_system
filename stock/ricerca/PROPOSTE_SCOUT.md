@@ -113,3 +113,22 @@ Stime nostre, non misure (punti l'anno sopra lo SPY se riesce × probabilità). 
 * Comunicati letti da un modello linguistico: solo in avanti (dopo il suo addestramento).
 * Vendere in giornata le azioni minuscole salite molto (forum): non prestabili, non eseguibile.
 * I «fails» alti come segnale di vendita allo scoperto: proprio i titoli che non si possono prendere in prestito.
+
+## 23 dicembre 2026, mattina: giro dello scout (prove 154-155 con regole)
+Stime nostre, non misure (punti l'anno sopra lo SPY se riesce × probabilità). Cercate nel registro per autore, titolo e nome.
+
+| Prova | Idea (fonte) | Perché | Guadagno atteso (stima) | Dato |
+|---|---|---|---|---|
+| 154 | Contro i flussi dei fondi quotati: lunghi i più riscattati, corti i più comprati, sopra lo SPY (Brown, Davies, Ringgenberg 2021) | spinta di prezzo di chi non sa nulla, poi rientra; in pari, slegata dalla borsa; dato mai usato | circa 0,5 (2 punti, 0,25) | gratis, State Street, 57 fondi dal 2006 (provato) |
+| 155 | Più o meno SPY secondo le quote nate nei fondi a leva al rialzo e al ribasso (Davies 2022) | stessa spinta, ma di chi specula; dato mai usato; 2019-2024 fuori campione | circa 0,45 (3 punti, 0,15) | gratis, ProShares, dal 2006 (provato) |
+
+Regole in `ricerca/prova_154/REGOLE.md` e `ricerca/prova_155/REGOLE.md`.
+
+**In coda senza regole (motivo)**
+* Giorni di grandi pagamenti di dividendi, che vengono reinvestiti (Hartzmark e Solomon, «Predictable Price Pressure», 2021-2022): circa 0,25. **Manca** la data di pagamento prima del 2020 (Alpaca: assente 2016-2019, 80% nel 2020, completa dal 2021; il piano gratuito FMP non dà la storia); servirebbe un fornitore a pagamento (prezzo da controllare). Vicina alla 85-86.
+* Crolli d'apertura con notizia della SEC venduti e tenuti più giorni: circa 0,1; la 90 l'ha già misurato (−0,31% a 10 giorni senza costi) e costi più prestito ne mangiano più di metà.
+* Borse di notte: **il dato del passato non basta**. Alpaca (`feed=boats`) non ha barre il 4/9/2024 e le ha dal 1/10/2024: nello sviluppo ci sono circa tre mesi. Si può solo misurare in avanti (dal 2025 è periodo chiuso).
+* Rientro del prezzo dell'asta di chiusura nei giorni di ribilancio degli indici (Bogousslavsky e Muravyev 2023): circa 0,2; lo scarto si forma nell'asta, l'ordine va mandato entro le 15:50 e dopo costa come fuori seduta.
+* Titoli di Stato venduti nei primi giorni del mese (l'altro lato della 153): circa 0,2; prove esterne deboli.
+* Rimbalzo dopo le offerte di azioni e di obbligazioni convertibili (vendita forzata; Corwin 2003; Choi, Getmansky e Tookes 2009): circa 0,3; da scaricare e classificare i documenti SEC (gratis). Da scrivere dopo la 154 e la 155.
+* Insieme dei piccoli flussi già provati (88, 146 e altri): non ora; scegliere i pezzi dopo averne visto i risultati non è una prova pulita.

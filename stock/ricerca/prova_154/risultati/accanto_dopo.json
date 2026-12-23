@@ -1,0 +1,62 @@
+{
+ "V1 2016-2024": {
+  "debito_compensato": 0.10172574626471742,
+  "senza_spese": 0.12889328802668243,
+  "discesa_senza_spese": -0.3267395913016782
+ },
+ "V1 2017-2024": {
+  "debito_compensato": 0.10320248629171469,
+  "senza_spese": 0.13033961640919345,
+  "discesa_senza_spese": -0.3267395913016786
+ },
+ "V2 2016-2024": {
+  "debito_compensato": 0.12464216470797118,
+  "senza_spese": 0.15231461457712525,
+  "discesa_senza_spese": -0.3353491149067186
+ },
+ "V2 2017-2024": {
+  "debito_compensato": 0.12741812647956463,
+  "senza_spese": 0.15508203818301203,
+  "discesa_senza_spese": -0.3353491149067185
+ },
+ "V3 2016-2024": {
+  "debito_compensato": -0.036362682177957795,
+  "senza_spese": 0.012097594185368266,
+  "discesa_senza_spese": -0.3216216355060425
+ },
+ "V3 2017-2024": {
+  "debito_compensato": -0.03524293899749098,
+  "senza_spese": 0.013142201872217596,
+  "discesa_senza_spese": -0.3216216355060446
+ },
+ "V4 2016-2024": {
+  "debito_compensato": 0.13032404368729944,
+  "senza_spese": 0.13553214472718422,
+  "discesa_senza_spese": -0.3730411235366461
+ },
+ "V4 2017-2024": {
+  "debito_compensato": 0.12394665368949864,
+  "senza_spese": 0.1290763317751984,
+  "discesa_senza_spese": -0.3730411235366462
+ },
+ "V5 2016-2024": {
+  "debito_compensato": 0.04943725278195865,
+  "senza_spese": 0.10843685197707131,
+  "discesa_senza_spese": -0.3235983843167901
+ },
+ "V5 2017-2024": {
+  "debito_compensato": 0.05797445276022506,
+  "senza_spese": 0.11705101514415062,
+  "discesa_senza_spese": -0.3235983843167901
+ },
+ "V6 2016-2024": {
+  "debito_compensato": 0.07340153305347341,
+  "senza_spese": 0.09984233279446375,
+  "discesa_senza_spese": -0.38042619915532083
+ },
+ "V6 2017-2024": {
+  "debito_compensato": 0.06861339761754004,
+  "senza_spese": 0.09485785763813603,
+  "discesa_senza_spese": -0.3804261991553206
+ }
+}

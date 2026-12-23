@@ -137,3 +137,14 @@
     completa gonfia i dividendi straordinari (PharmAthene +159% contro +19%). Escono guadagni falsi enormi. Cercare: rendimenti di un giorno oltre ±50% vicini a
     un rapporto intero, cambi di simbolo lo stesso giorno. La 13 è stata controllata il 22/12 (`repro_audit_13_raggruppamenti.py`): nessuna posizione con un
     guadagno falso trovata; senza le notti oltre 50% fa 11,65% lordo contro 11,17% (2016-2024) e 21,07% contro 22,16% (2025-2026).
+54. **Interessi del margine contati dalla data dello scambio** (153): Alpaca li conta sul saldo a debito alla data di **regolamento** (T+1), su 360 giorni.
+    Per un debito di pochi giorni che si chiude a fine mese pesa: l'ultima seduta è un venerdì il 42% delle volte e il fine settimana dopo la vendita si
+    paga (56 giorni l'anno invece di 47; parte aggiunta 1,52 → 1,35). Cercare: `max(-K, 0) * tasso / 360 * giorni` con il saldo della sera prima;
+    rifare con il saldo di una seduta prima (`repro_prova153.py`, `regolamento=1`). Stesso schema in `demo2/esegui.py:462-470`.
+55. **Controllo spostato giudicato al netto di costi e debito** (153): con 11-12 punti base di spese a finestra non guadagna quasi nessun calendario (98% dei
+    3.000 a caso), quindi «il controllo non guadagna» passa da solo. Cercare: placebo con soglia zero sul netto; chiedere il rango fra calendari a
+    caso con le stesse spese (`repro_prova153.py`, `calendari_a_caso`).
+56. **Scorporo registrato come frazionamento** (154): su yfinance lo scorporo degli immobiliari da XLF (settembre 2016) compare fra i frazionamenti; applicato
+    alle quote in circolazione crea un riscatto falso del 19%. Cercare: `splits` di yfinance usati sulle quote dei fondi; confrontare il salto con il NAV.
+57. **Discesa pari giudicata peggiore** (155): se nel crollo la strategia era SPY puro, `discesa >= discesa_spy` può dare «no» per 3e-16. Cercare: confronto senza
+    tolleranza; usare 1e-9. Controllate il 23/12 le prove con le discese in `varianti.csv`: nessun altro esito cambia.

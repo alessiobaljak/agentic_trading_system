@@ -342,5 +342,9 @@
  "142": {
   "motivo": "decisione del proprietario del 22 dicembre 2026 («Apri periodo chiuso 142»), come eccezione: V3 passa esame e revisione (PASS tecnico) ma non il criterio sulla discesa; versione V3 fissata in prova_142/REGOLE.md; lettura fissata in CHIUSO_TUTTE.md prima dell'apertura",
   "data": "2026-12-22T21:05:42.641587+00:00"
+ },
+ "153": {
+  "motivo": "PASS del revisore del 23 dicembre 2026; V1 fissata in prova_153/REGOLE.md passa il criterio del proprietario e la lettura; lettura del periodo chiuso scritta prima in CHIUSO_TUTTE.md",
+  "data": "2026-12-23T06:55:31.311671+00:00"
  }
 }

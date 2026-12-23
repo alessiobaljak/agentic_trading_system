@@ -1,0 +1,65 @@
+{
+ "correlazioni_di_z": {
+  "2016-2024": {
+   "z": 1.0,
+   "vix": -0.011,
+   "d_vix": 0.263,
+   "rendimento_mese": -0.239,
+   "z_prezzo": 0.241,
+   "netto": 0.961
+  },
+  "2019-2024": {
+   "z": 1.0,
+   "vix": -0.031,
+   "d_vix": 0.217,
+   "rendimento_mese": -0.167,
+   "z_prezzo": 0.171,
+   "netto": 0.971
+  },
+  "2010-2015": {
+   "z": 1.0,
+   "vix": 0.01,
+   "d_vix": 0.329,
+   "rendimento_mese": -0.317,
+   "z_prezzo": 0.312,
+   "netto": 0.96
+  }
+ },
+ "permutazioni_V1": {
+  "2016-2024": {
+   "decisioni": 108,
+   "annuo": 0.15280856618461613,
+   "sharpe": 0.7593300928603552,
+   "discesa": -0.3371725171524712,
+   "percentile_annuo": 0.753,
+   "percentile_sharpe": 0.755,
+   "annuo_mediano": 0.14528253175132566,
+   "annuo_95": 0.1636687604793207
+  },
+  "2019-2024": {
+   "decisioni": 72,
+   "annuo": 0.1748057231496445,
+   "sharpe": 0.7672472699285879,
+   "discesa": -0.3371725171524712,
+   "percentile_annuo": 0.495,
+   "percentile_sharpe": 0.509,
+   "annuo_mediano": 0.17494572612736625,
+   "annuo_95": 0.2011512768279379
+  }
+ },
+ "lettura": {
+  "2016-2024": {
+   "criterio_V1": true,
+   "V1": 0.15280856618461613,
+   "V6": 0.12799291753867825,
+   "V1_sopra_V6": true
+  },
+  "2019-2024": {
+   "criterio_V1": true,
+   "V1": 0.17484493194181172,
+   "V6": 0.13680019907725582,
+   "V1_sopra_V6": true
+  }
+ },
+ "interessante": true
+}
