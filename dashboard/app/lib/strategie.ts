@@ -68,9 +68,9 @@ export const STRATEGIE: DefStrategia[] = [
     descrizione: 'F5 con la tendenza e il tetto al 50% con ordini veri sul secondo conto demo di Binance, come un conto da 1.000 USDT: soldi finti, ordini e prezzi veri. Compra la prima volta lunedì 21 dicembre 2026 alle 00:05 UTC e poi cambia le posizioni ogni lunedì.',
   },
   {
-    ramo: 'conto_vero', pagina: 'contovero', breve: 'Conto vero', nome: 'F5 sul conto vero', tipo: 'vero', base: 'capitale_iniziale', colore: 'var(--serie-7)',
+    ramo: 'conto_vero', pagina: 'contovero', breve: 'Conto vero', nome: 'Conto vero', tipo: 'vero', base: 'capitale_iniziale', colore: 'var(--serie-7)',
     primoGiornoDallaBase: true, unita: 'USDT',
-    descrizione: 'F5 (il motore di G1 deciso il lunedì) con soldi veri sul conto di Binance, con tutto il saldo dei future letto da Binance, senza tetto (dal 3 dicembre 2026 di nuovo F5; dal 28 novembre al 3 dicembre era G1).',
+    descrizione: 'La strategia scelta da te con soldi veri sul conto di Binance, con tutto il saldo dei future letto da Binance, senza tetto. Quale strategia è, lo dice il bot nella riga «Strategia» qui sotto.',
   },
   {
     ramo: 'paper_g1', pagina: 'g1', breve: 'G1', nome: 'G1', tipo: 'paper', base: 'capitale', colore: 'var(--serie-1)', primoGiornoDallaBase: false,
@@ -234,6 +234,8 @@ export interface VersioneContoVero {
   /** la data del commit, ISO */
   data?: string;
   titolo?: string;
+  /** la strategia che questo codice esegue sul conto vero (`STRATEGIA`): va mostrata prima di approvare (problema C441) */
+  strategia?: string;
   /** vero se i file caricati dal bot sono uguali a quel commit; altrimenti `motivo` dice perché */
   pulito?: boolean;
   motivo?: string;

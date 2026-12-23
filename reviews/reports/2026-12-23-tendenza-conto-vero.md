@@ -226,3 +226,35 @@ Niente. C440 si corregge in poche righe: conviene farlo nello stesso commit, ma 
 2. Sul conto demo mancano 4 monete su 25 della tendenza (FF, PIEVERSE, MMT, EVAA). Sul conto vero esistono, ma nessun conto le ha mai comprate con
    il bot: accettate dal conto di Alessio? Si vede solo con la sua chiave, in lettura (voce P54 del backlog).
 3. Il conto vero acceso userà F5 o la tendenza: nel frattempo il secondo demo resta sulla tendenza in tutti e due i casi?
+
+## Secondo giro (23 dicembre): le correzioni di C440, C441 e C444
+
+**APPROVE per il commit.** Le tre correzioni fanno quello che dicono e i pulsanti del conto vero funzionano come prima. Nessun Bloccante, Alto o
+Medio nuovo; un Basso (C446).
+
+**Oggetto.** Non committato sopra `10eae5f`; `git diff -- scripts dashboard/app tests` md5 `691944d9`. `monitor.py` 7343991a,
+`ComandiContoVero.tsx` 5206797a, `strategie.ts` 259b4e3b, `test_conto_vero.py` b1926dc9, `test_main_audit.py` 5dad0b89. Il primo gruppo è committato
+(`f55a6fd`) con le impronte approvate di `main.py` e `conto_vero.py`; `bot/` e `firebase/` non hanno altre modifiche.
+
+| Problema | Esito | Prova |
+|---|---|---|
+| C440 testo del fermo nel monitor | **chiuso** | i fermi scritti davvero dai due conti (sonde X1-X4): dopo lo stop «Riparte da solo [...] Per tenerlo fermo: «Tieni fermo»»; dopo il pulsante o la ripartenza rifiutata resta «Riparti». Il pulsante «Tieni fermo» esiste nelle due schede (`ComandiContoVero.tsx:195`, `ComandiDemo.tsx:86`). Sotto il 65% il messaggio dice la condizione e il giorno dopo arriva l'allarme «riparti non eseguito» (X5) |
+| C441 strategia nella dashboard | **chiuso** | riga «Strategia», nome nella conferma e nei tre testi; senza `versione.strategia` «Approva questa versione» è spento (`:68`). Il bot scrive già quel campo (`conto_vero.py:660`), quindi l'approvazione non resta bloccata |
+| C444 errore di un paper | **chiuso per il `try`** | tolto il `try` a ognuno dei tre paper, il test fallisce. Restano aperti i test della catena del lunedì |
+
+**I pulsanti del conto vero.** «Chiudi tutto», «Tieni fermo» e «Riparti» in due passi: stessi percorsi, stessi valori, stesse condizioni
+(`spento`, `codice`); nessuno dipende dalla strategia. Se il bot non la scrive, si ferma solo l'approvazione. Le regole di Firebase non cambiano.
+
+**Test.** 344 passed (conto vero, demo 2, monitor, stato, limiti); tipi della dashboard puliti (`tsc --noEmit`); sonde X1-X5 passate. Mutazioni 8 su 9
+prese; viva R7: legando «Chiudi tutto» alla strategia nessun test se ne accorge (il codice di oggi è giusto).
+
+### C446 — Basso — rifiniture della scheda del conto vero
+- `ComandiContoVero.tsx:159`: il pulsante «Sì, approva» non ha `disabled={!puoApprovare}`. Se la strategia sparisce (o i file risultano cambiati)
+  mentre la conferma è aperta, si approva lo stesso, con il nome vuoto. Quasi impossibile: il bot riscrive sempre tutto il nodo insieme.
+- `strategie.ts:73`: «nella riga «Strategia» qui sotto» non è vero nella pagina Dettagli (`Dettagli.tsx:214`), che non ha quella riga.
+- «(il lunedì a mezzanotte UTC)» resta scritto a mano (`:203`, `:214`): giusto per F5 e per la tendenza, sbagliato con la miscela (C392).
+- Un test che «Chiudi tutto» dipenda solo da `spento` (R7).
+
+**Invarianti modificati**: uno, più severo: dalla dashboard si approva una versione solo se il bot dice quale strategia esegue.
+**Restano aperti** per il commit dell'accensione: C442, C443, il resto di C444, C445, C446.
+**Decisioni e domande**: quelle di sopra, invariate.

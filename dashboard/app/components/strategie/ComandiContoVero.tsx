@@ -7,7 +7,7 @@ import { oraItaliana, pct, soldi, type DatiContoVero, type StatoRamo } from '../
 import { Info } from '../comuni/Info';
 
 /**
- * La scheda «F5 sul conto vero» (G1 dal 28 novembre al 3 dicembre 2026), la parte del proprietario (12 novembre 2026, «ok pulsante in dashboard»): la versione del codice
+ * La scheda del conto vero (la strategia la dice il bot), la parte del proprietario (12 novembre 2026, «ok pulsante in dashboard»): la versione del codice
  * in esecuzione, quella approvata, se coincidono, e tre comandi che fra gli utenti può scrivere solo lui, con il suo accesso a
  * Firebase (la chiave di amministratore di Firebase ignora le regole: nessun codice del repository scrive questi comandi, lo
  * controlla un test di tests/test_conto_vero.py; revisione del 12 novembre 2026, 54 parte ii) (le regole:
@@ -65,9 +65,14 @@ export default function ComandiContoVero({ stato, spento, dati }: {
   const lettaDalBot = (versione?.approvata ?? null) === (approvata?.commit ?? null);
   const coincidono = lettaDalBot ? versione?.coincidono === true : null;
   const dataCommit = versione?.data ? Date.parse(versione.data) / 1000 : null;
-  const puoApprovare = !!inEsecuzione && versione?.pulito !== false && !giaApprovata;
+  const puoApprovare = !!inEsecuzione && !!versione?.strategia && versione?.pulito !== false && !giaApprovata;
   // da spento il bot rilegge la versione ogni 10 minuti (bot/portafoglio/conto_vero.py, OGNI_CONTROLLO_CODICE_DA_SPENTO_S)
   const attesa = spento ? '10 minuti (il conto vero è spento)' : 'un minuto';
+
+  // la strategia la dice il bot (problema C441): dal 23 dicembre 2026 nel codice ce ne sono più di una pronte, e approvare un commit
+  // vuol dire approvare anche quella che esegue
+  const strategia = versione?.strategia ?? null;
+  const dellaStrategia = strategia ? `di ${strategia}` : 'della strategia';
 
   // ---- «riparti» in due passi ----
   const codice = codiceRiparti(fermo?.ora);
@@ -87,6 +92,10 @@ export default function ComandiContoVero({ stato, spento, dati }: {
           </Info>
         </div>
         <dl className="cr-versione-righe">
+          <div>
+            <dt>Strategia</dt>
+            <dd>{strategia ? <b>{strategia}</b> : dati.versioneArrivata ? 'il bot non l\'ha scritta' : 'lettura in corso…'}</dd>
+          </div>
           <div>
             <dt>In esecuzione</dt>
             <dd>
@@ -143,7 +152,7 @@ export default function ComandiContoVero({ stato, spento, dati }: {
               Confermi? Approvi per gli <b>ordini con soldi veri</b> il codice del commit{' '}
               <code className="cr-hash" title={inEsecuzione ?? ''}>{corto(inEsecuzione)}</code>
               {versione?.titolo ? <> «{versione.titolo}»</> : null}
-              {dataCommit ? ` (${oraItaliana(dataCommit)})` : ''}.
+              {dataCommit ? ` (${oraItaliana(dataCommit)})` : ''}. La strategia che manderà gli ordini è <b>{strategia}</b>.
             </p>
             <div className="cr-pulsanti">
               <button className="btn" onClick={() => setAperto(null)}>Annulla</button>
@@ -180,7 +189,7 @@ export default function ComandiContoVero({ stato, spento, dati }: {
               <>
                 <p className="cr-riga">
                   Dopo lo stop il conto vero <b>riparte da solo</b> dal giorno dopo (a conto vuoto e sopra il 65% del capitale) e
-                  compra alla prima decisione di F5 dopo il giorno dello stop (decisione del 12 dicembre 2026).
+                  compra alla prima decisione {dellaStrategia} dopo il giorno dello stop (decisione del 12 dicembre 2026).
                 </p>
                 <button className="btn" disabled={spento}
                   onClick={() => scrivi([['commands/conto_vero_chiudi_tutto', true]], 'Tieni fermo: il conto non riparte da solo')}>
@@ -191,7 +200,7 @@ export default function ComandiContoVero({ stato, spento, dati }: {
             {confermato ? (
               <p className="cr-riga cr-esito attesa">
                 <span aria-hidden="true">…</span> Riparti confermato: il bot lo esegue entro un minuto, se il conto è vuoto e sopra il
-                65% del capitale; poi riapre alla prossima decisione di F5 (il lunedì a mezzanotte UTC).
+                65% del capitale; poi riapre alla prossima decisione {dellaStrategia} (il lunedì a mezzanotte UTC).
               </p>
             ) : !richiesto ? (
               <button className="btn" disabled={spento || !codice}
@@ -202,7 +211,7 @@ export default function ComandiContoVero({ stato, spento, dati }: {
               <div className="cr-conferma" role="alertdialog" aria-label="conferma riparti del conto vero">
                 <p className="cr-riga" style={{ margin: 0 }}>
                   Passo 2 di 2. Confermi? Il conto vero fermo dal {oraItaliana(fermo.ora)} riparte e <b>riapre le posizioni con soldi
-                  veri</b> alla prossima decisione di F5 (il lunedì a mezzanotte UTC, verso le 00:10).
+                  veri</b> alla prossima decisione {dellaStrategia} (il lunedì a mezzanotte UTC, verso le 00:10).
                 </p>
                 <div className="cr-pulsanti">
                   <button className="btn" onClick={() => scrivi(

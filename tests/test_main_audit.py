@@ -326,6 +326,19 @@ def test_con_la_miscela_il_conto_vero_gira_anche_dopo_il_paper_di_g11(monkeypatc
     assert b.ordine == ["paper_f5", "paper_f5t", "paper_f5tc", "paper_f5tb", "conto_vero", "demo_f5tc", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_g11", "paper_g1n", "paper_eventi"]
 
 
+@pytest.mark.parametrize("rotto", ["paper_f5t", "paper_f5tc", "paper_f5tb"])
+def test_un_errore_di_un_paper_con_la_tendenza_non_ferma_il_conto_vero_ne_i_demo(monkeypatch, rotto):
+    """C444 (23 dicembre 2026): i tre paper girano prima del conto vero, quindi un loro errore non deve fermare il giro."""
+    class _Rotto:
+        def tick(self, now):
+            raise RuntimeError("guasto finto")
+
+    b = _bot_run(monkeypatch, fermo=True)
+    setattr(b, rotto, _Rotto())
+    TradingBot.run(b, max_iterations=1, sleep_s=0)
+    assert rotto not in b.ordine and len(b.ordine) == len(GIRI) - 1 and {"conto_vero", "demo_g1", "demo_f5tc"} <= set(b.ordine)
+
+
 def test_ogni_conto_legge_solo_la_decisione_del_paper_che_lo_precede():
     """Il conto vero esegue F5 (dal 3 dicembre 2026: il file che il paper di F5 scrive; niente eventi), il demo esegue G1 (il file
     del paper di G1): nessuno dei due legge un file di G11, di G1 neutra o degli eventi del giro in corso, né quello dell'altro."""
@@ -447,6 +460,27 @@ def test_monitor_guarda_anche_il_secondo_demo_senza_confonderlo_con_il_primo(mon
     fb.set_rtdb("/demo_binance/fermo", {"motivo": "pulsante", "ora": NOW, "chiuse": 0})
     _, tg = _monitor(monkeypatch, {}, fb=fb)
     assert len(tg.messaggi) == 1 and "Demo FERMO" in tg.messaggi[0]                 # il primo parte da solo
+
+
+def test_monitor_dice_come_tenere_fermo_un_conto_che_riparte_da_solo(monkeypatch):
+    """C440: dopo lo stop sul conto il secondo demo e il conto vero ripartono da soli; il messaggio del fermo lo dice. Con il pulsante, con
+    la ripartenza rifiutata e sul primo demo resta «Riparti»."""
+    from bot.portafoglio import conto_vero, demo_binance, demo_binance_2
+    soli = [c.NOME for c in (demo_binance.DemoG1, demo_binance_2.DemoF5TC, conto_vero.ContoVeroG1) if getattr(c, "RIPARTENZA_DA_SOLA", False)]
+    assert tuple(soli) == monitor.RIPARTONO_DA_SOLI
+    stop = {"motivo": "stop sul conto: -36.0% dal massimo", "ora": NOW, "chiuse": 5}
+
+    def testo(ramo, fermo):
+        _, tg = _monitor(monkeypatch, {"/bot_status/heartbeat": time.time() - 30, f"/{ramo}/fermo": fermo})
+        assert len(tg.messaggi) == 1
+        return tg.messaggi[0]
+
+    for ramo in monitor.RIPARTONO_DA_SOLI:
+        assert "Riparte da solo" in testo(ramo, stop) and "Tieni fermo" in testo(ramo, stop)
+        for altro in ({"motivo": "pulsante della dashboard"}, {"pulsante": NOW}, {"ripartenza_da_sola_rifiutata": NOW}):
+            t = testo(ramo, {**stop, **altro})
+            assert "Per farlo ripartire" in t and "Riparte da solo" not in t
+    assert "Per farlo ripartire" in testo("demo_binance", stop)
 
 
 def test_monitor_un_invio_non_riuscito_si_riprova(monkeypatch):

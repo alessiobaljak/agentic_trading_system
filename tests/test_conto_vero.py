@@ -2040,6 +2040,9 @@ def test_la_dashboard_scrive_gli_stessi_comandi_che_il_bot_legge():
     for ramo in ("conto_vero/versione", cv.COMANDO_VERSIONE.lstrip("/"), cv.COMANDO_RIPARTI.lstrip("/"),
                  cv.COMANDO_RIPARTI_CONFERMA.lstrip("/")):
         assert f"'{ramo}'" in letture, ramo
+    # C441 (23 dicembre 2026): la strategia la dice il bot, si vede prima di approvare e senza non si approva; nessun nome scritto a mano
+    assert "versione?.strategia" in comandi and "!!versione?.strategia && versione?.pulito" in comandi
+    assert "La strategia che manderà gli ordini è <b>{strategia}</b>" in comandi and "decisione di F5" not in comandi
 
 
 def test_i_pulsanti_dei_due_conti_demo_scrivono_i_comandi_che_il_bot_legge():

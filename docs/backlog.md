@@ -1072,6 +1072,8 @@ messaggio del monitor per i conti che ripartono da soli), C441 (la dashboard mos
 * **C445** (consigliato, tocca il percorso degli ordini): un `peso_massimo` per strategia, 50% per la tendenza (oggi 90% per tutte), con una piccola tolleranza;
 * **C442** (Basso): un riavvio il lunedì fra la decisione di F5 e quella dei filtri fa riscaricare tutto tre volte (circa 11 minuti) prima del conto vero;
 * **C443** (Basso, già presente anche con F5): una decisione mai eseguita della settimana prima può partire il lunedì prima di quella nuova, se il conto si sblocca proprio allora;
+* **C446** (Basso): il pulsante «Sì, approva» non ricontrolla la condizione a conferma aperta; «qui sotto» nella descrizione anche nella pagina Dettagli; «il lunedì» scritto a mano; un test che
+  «Chiudi tutto» non dipende dalla strategia;
 * i 9 test che controllano il nome e il file della strategia, e i documenti; con le chiavi del secondo demo mancanti nessun allarme (resto di C416).
 **La data**: il 4 gennaio 2027 è un lunedì; per comprare quel lunedì tutto va acceso entro domenica 3 gennaio sera, altrimenti il primo acquisto è l'11.
 

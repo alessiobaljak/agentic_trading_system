@@ -8,21 +8,21 @@ invocazione, insieme a `LIVE_PATH_MAP.md`. Massimo 40 righe.
 - `REVIEW_LOG.md` — una riga per revisione, voci aperte e ultime 10; `ARCHIVE.md` le più vecchie chiuse; `reports/` un rapporto per revisione.
 
 ## Stato (aggiornato al 23 dic 2026)
-- **Ultima revisione** (23 dic, F5 con la tendenza pronta e spenta sul conto vero, ordine dei giri, monitor sul secondo demo; non committata sopra
-  `f42e46d`): APPROVE; Medi C440 (testo del fermo nel monitor), C441 (dashboard senza la strategia da approvare); Bassi C442-C445. Rapporto
-  `reports/2026-12-23-tendenza-conto-vero.md`, sonde `tendenza_vero/` V1-V10, W1-W4. Prima: «Prova i pulsanti» `65cf906`, `570fe87` (C435-C439); `736d670`.
+- **Ultima revisione** (23 dic, F5 con la tendenza pronta e spenta sul conto vero, ordine dei giri, monitor sul secondo demo): APPROVE, committata `f55a6fd`;
+  secondo giro (non committato sopra `10eae5f`) APPROVE: C440, C441 chiusi, C444 in parte; Bassi C442, C443, C445, C446. Rapporto
+  `reports/2026-12-23-tendenza-conto-vero.md`, sonde `tendenza_vero/` V1-V10, W1-W4, X1-X5. Prima: «Prova i pulsanti» `65cf906`, `570fe87` (C435-C439); `736d670`.
 - Prima: lo «stato» committato come `337b092` (impronte approvate); il secondo demo gira (avvio su Firebase 12:32 UTC, 0863:74-77), conto vuoto
   e diverso dal primo demo; C416 chiuso (resto Basso: chiavi mancanti senza allarme); aperti C415, C417-C422. Sonde `secondo_demo/` S1-S8, T1-T7; `stato_d2/` S1-S5.
 - F5T committato come `7502f3f` (impronte approvate; test con C410 chiuso). G1T/G1TM `4c21f84`; miscela `15e8b18`; Bybit `dce72a7`.
 - **Macchina**: riavviata il 20 dic per il secondo demo (0860, 0862); prima `7f90de5` dal 19 dic 20:48 UTC; conto vero spento.
-- **Conto vero, per l'accensione**: Alto 54 (ii); Medi C440, C441, C371, C373, C365 (decisione), C352, C353, 70, 180, 181, C281, C283 (anche C375), C289, C311,
+- **Conto vero, per l'accensione**: Alto 54 (ii); Medi C371, C373, C365 (decisione), C352, C353, 70, 180, 181, C281, C283 (anche C375), C289, C311,
   C312 (in parte), 14 del primo avvio; Bassi C355-C359, C367-C370, C372, C374-C376, 78, 182, 217 (solo demo), 221, 271-273,
-  275, C443, C445, C282, C284 (b), C290 (in parte), C291, C292 (in parte), C295-C297, C301, C302, C308, C313, C315-C317, C321, C323, C326-C329 (in parte), C404;
+  275, C443, C445, C446, C282, C284 (b), C290 (in parte), C291, C292 (in parte), C295-C297, C301, C302, C308, C313, C315-C317, C321, C323, C326-C329 (in parte), C404;
   decisioni 1-5 del rapporto del 16 dic; verifiche: «solo riduzione» sotto i 5 USDT sul demo, quota dei limiti eseguiti al 300%; revisione finale.
   La tendenza: elenco nel rapporto del 23 dic, revisione del commit di `STRATEGIA`. La miscela (non per gennaio): decisioni C352, C392, C394; Bassi C393, C395; revisione del commit di `STRATEGIA`.
 - **Numeri**: fino al 202 una serie (187 no); 203-275 sovrapposti fra trader AI e crypto (citare il rapporto); dal 276 la lettera
-  dell'area (C crypto). **I prossimi crypto da C446.**
-- Voci aperte: 9 (tendenza sul conto vero fino al commit; proposta mai applicata; primo avvio; correzioni 25-31; conto vero 12 nov; trader AI settima e diciannovesima, storia; canali per
+  dell'area (C crypto). **I prossimi crypto da C447.**
+- Voci aperte: 9 (tendenza sul conto vero: secondo giro fino al commit; proposta mai applicata; primo avvio; correzioni 25-31; conto vero 12 nov; trader AI settima e diciannovesima, storia; canali per
   area dell'11 dic per C346; Bybit del 18 dic fino al lancio).
 
 ## Promemoria

@@ -48,6 +48,9 @@ HEARTBEAT_MAX_AGE = 900
 
 #: i conti di cui si guardano il fermo e gli allarmi: (ramo su RTDB, nome nel messaggio)
 CONTI = (("demo_binance", "demo"), ("demo_binance_2", "secondo demo"), ("conto_vero", "conto vero"))
+#: i conti che dopo lo stop sul conto ripartono da soli (`RIPARTENZA_DA_SOLA` nel bot, un test li confronta): il messaggio del fermo
+#: dice come tenerli fermi, non come farli ripartire (problema C440, 23 dicembre 2026; la stessa condizione della dashboard)
+RIPARTONO_DA_SOLI = ("demo_binance_2", "conto_vero")
 #: gli allarmi gia' mandati al telefono: {chiave: firma}
 NODO_AVVISATI = "/monitor/avvisati"
 #: problema 212: quando il bot ha mandato al telefono ogni allarme, l'ultima volta che il monitor l'ha visto: {chiave: ora}
@@ -103,11 +106,15 @@ def _nodi_accesi(fb) -> dict[str, tuple[str, str, dict]]:
         fermo = fb.get_rtdb(f"/{ramo}/fermo")
         if isinstance(fermo, dict) and fermo:
             chiuse = fermo.get("chiuse")
+            da_solo = (ramo in RIPARTONO_DA_SOLI and str(fermo.get("motivo") or "").startswith("stop sul conto")
+                       and not fermo.get("pulsante") and not fermo.get("ripartenza_da_sola_rifiutata"))
             out[f"{ramo}-fermo"] = (
                 str(fermo.get("ora")),
                 f"🛑 <b>{nome.capitalize()} FERMO</b> dal {_ora(fermo.get('ora'))}: {_testo(fermo.get('motivo'))}"
                 + (f" ({_testo(chiuse)} posizioni chiuse)" if chiuse is not None else "")
-                + ". Per farlo ripartire: «Riparti» nella sua scheda, nella pagina Strategie della dashboard.",
+                + (". Riparte da solo dal giorno dopo, se il conto è vuoto e sopra il 65% del capitale di partenza, e ricompra il lunedì "
+                   "dopo. Per tenerlo fermo: «Tieni fermo» nella sua scheda, nella pagina Strategie della dashboard." if da_solo else
+                   ". Per farlo ripartire: «Riparti» nella sua scheda, nella pagina Strategie della dashboard."),
                 fermo)
         allarme = fb.get_rtdb(f"/{ramo}/allarme")
         if isinstance(allarme, dict) and allarme.get("testo"):
