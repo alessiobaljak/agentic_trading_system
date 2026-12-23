@@ -1,12 +1,13 @@
-# Le prove sulle azioni americane, in parole semplici (aggiornato al 21 dicembre 2026)
+# Le prove sulle azioni americane, in parole semplici (aggiornato al 23 dicembre 2026)
 
 Fonte: `REGISTRO.md` (ogni riga ha i numeri completi e il file dei risultati). «Borsa» = lo SPY, il fondo dell'indice S&P 500 tenuto e basta.
 Per passare, una strategia deve: guadagnare ogni anno, avere una probabilità di almeno 0,80 che non sia fortuna, e battere la borsa con
-probabilità di almeno 0,80. Nessuna delle 85 ci è riuscita.
+probabilità di almeno 0,80. Su 158 ci è riuscita solo la 142 nel 2016-2024, che poi non ha retto nel 2025-2026.
 
 La colonna **2025-26** dice come è andata la versione fissata sugli anni chiusi, visti dopo (2 gennaio 2025 - 11 dicembre 2026): «meglio della
 borsa» se lo Sharpe oltre i contanti è più alto di quello dello SPY sugli stessi giorni. Con la regola del 17 dicembre (più alto dello SPY in
-entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50**: sezione «Promosse al paper» in fondo.
+entrambi i periodi e rendimento positivo) sono andate nel paper otto prove: sezione «Promosse al paper» in fondo. Dalla 159 conta l'obiettivo del
+proprietario del 21 dicembre: rendere più della borsa senza scendere di più, in tutti e due i periodi, con il sì del revisore (`VAULT.md`).
 
 **Perché non passano, in sei motivi:**
 - **A. Il guadagno c'è ma i costi se lo mangiano** (si compra e vende troppo spesso per pochi centesimi).

@@ -1,6 +1,15 @@
 # Lo stato dell'area azioni
 
-## Progetto in corso (dall'11 dicembre 2026): la macchina Hetzner
+## Progetto in corso (dal 23 dicembre 2026): il demo che batte lo SPY, controllato e sulla macchina
+Obiettivo del proprietario (21 dicembre): rendere più dello SPY degli stessi giorni, senza scendere di più.
+1. **Revisione di 20, 50, 56 e 96** (backtest-auditor, 23/12): girano sul demo a leva 2 e nessun indipendente le aveva giudicate.
+2. **Il secondo demo sulla macchina**, con un servizio suo: oggi parte dentro questa sessione (regola comune 6). Codice della sessione, revisione di
+   live-path-reviewer, installazione e ok del proprietario.
+3. **Ogni lunedì, dal 28/12**: gate2-reconciler (demo e paper contro la ricerca) e portfolio-allocator (quanto capitale a chi).
+4. Accanto, la ricerca: fonti di guadagno slegate dalla borsa da aggiungere sopra lo SPY, in giorni diversi dalla fine del mese.
+Difetti aperti: `backlog.md`. Regola del periodo chiuso: `VAULT.md`. Controllo completo: `revisioni/2026-12-23-controllo-intento.md`.
+
+## La macchina Hetzner (progetto dell'11 dicembre 2026, primo demo: fatto)
 Il demo delle azioni deve girare sulla macchina con un servizio suo, non con sessioni o routine.
 
 * **Fatto (11 dicembre)**: servizio versione 1, solo lettura (`servizio/`): legge il conto demo Alpaca ogni 5 minuti e scrive su Firebase
@@ -253,3 +262,4 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 * 23/12, prova 156 (fondi obbligazionari a sconto): non passa, 12,7% contro 14,4% dello SPY. Lo sconto rientra davvero ma quasi tutto entro la sera dopo, prima che si possa comprare. Chiusa.
 * 23/12, prova 158 (fine mese in obbligazioni non di Stato): la versione fissata non passa per la discesa (−34,0% contro −33,7%), 15,2% l'anno contro 14,4%. Due varianti passano ma non erano quella scelta prima e rendono meno della 153: nessuna promozione. Regola per le prove future: quando si chiede se una fonte è «solo titoli di Stato con un altro nome», le spese si dividono fra la parte spiegata e il resto (qui +0,09 invece di −0,69), e si scrivono tutte e due le letture. Gli studi citati nelle regole devono avere autori e titolo controllati, altrimenti si scrive «idea nostra».
 * 23/12, prova 157 (azioni che entrano negli S&P 400 e 600): non passa, 12,6% contro 14,7% dello SPY; ogni operazione perde in media lo 0,38%. Con la 67 e la 78 la famiglia dei cambi di indice è chiusa. Coda vuota: prossimo giro delle idee alle 14:43 di Zurigo; cercare fonti slegate che lavorano in giorni diversi dalla fine del mese (la 153 occupa quelli).
+* 23/12, controllo dell'intento chiesto dal proprietario (`revisioni/2026-12-23-controllo-intento.md`): sul passato il gruppo del secondo demo rispetta l'obiettivo (17,0% contro 14,4% e 17,1% contro 11,1%, discesa minore), le singole quasi mai. Trovati e corretti: lo sconto mancava dall'esame dalla 117 alla 158 (nessun esito cambia), regola del periodo chiuso, confronto con lo SPY nella pagina, testi falsi, documenti vecchi. Aperti: revisione di 20, 50, 56 e 96 (in corso), secondo demo sulla macchina, confronto del lunedì dal 28/12.

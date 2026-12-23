@@ -12,12 +12,17 @@ Area «stock», sessione «trading stock», ripartita da zero l'11 dicembre 2026
 | `REGISTRO.md` | tutte le prove, numerate da 1; non si tronca mai |
 | `VAULT.md` | la data del periodo chiuso |
 | `ricerca/` | le regole e il codice delle prove |
+| `demo2/` | il secondo conto demo: il codice degli ordini, lo stato e il giornale |
+| `paper/` | le strategie seguite a tavolino, solo calcoli |
+| `revisioni/` | i rapporti dei revisori, le trappole note, il codice che rifà i conti |
+| `backlog.md` | difetti e cose da fare, lista unica |
 | `servizio/` | il servizio che gira sulla macchina Hetzner con il conto demo Alpaca, e i passi per installarlo |
 
 ## Il conto: Alpaca, solo demo (paper)
 * Indirizzo del conto demo: `https://paper-api.alpaca.markets`. Il servizio rifiuta ogni altro indirizzo (il conto vero è
   `api.alpaca.markets`: vietato finché il proprietario non chiede i soldi veri).
-* Le chiavi del conto demo stanno **solo sulla macchina**, in un file di root (`/etc/trading-stock/alpaca.env`). Mai nel repository.
+* **Due conti demo.** Il primo (regola sul VIX) gira sulla macchina: chiavi in un file di root (`/etc/trading-stock/alpaca.env`). Il secondo (cinque
+  strategie a leva 2, `demo2/`) manda ordini da una routine della sessione: chiavi nei segreti dell'ambiente cloud. Mai chiavi nel repository.
 
 ## Gli orari (ora di New York; in Italia di solito +6 ore)
 | Fascia | Ora di New York | Fonte |
@@ -51,7 +56,7 @@ Area «stock», sessione «trading stock», ripartita da zero l'11 dicembre 2026
 ## I dati
 * **Alpaca, piano gratuito**: barre storiche delle azioni americane dal 2016 (tutte le borse, escluso l'ultimo quarto d'ora) e in tempo
   reale solo IEX (fonte: «About Market Data API», docs.alpaca.markets). Dal 12 dicembre 2026 la ricerca li legge con le chiavi di un
-  **secondo conto demo**, solo per i prezzi, salvate dal proprietario nei segreti dell'ambiente cloud (mai nel repository). Provato il
+  **secondo conto demo** (dal 21 dicembre anche per gli ordini di `demo2/`), salvate dal proprietario nei segreti dell'ambiente cloud (mai nel repository). Provato il
   12 dicembre: barre giornaliere e al minuto dal 2016, anche di società uscite dalla borsa (TWTR, FRC).
 * Per le prove giornaliere si possono usare anche i prezzi giornalieri pubblici (Yahoo, dal 1993 per SPY); per le prove nuove valgono
   solo i giorni fino al 31 dicembre 2024 (`VAULT.md`).

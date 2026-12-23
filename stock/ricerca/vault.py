@@ -44,10 +44,19 @@ def controlla_serie(oggetto, prova: int | None = None) -> None:
         raise PeriodoChiuso(f"la serie arriva a {date.max().date()}: il periodo chiuso comincia il 1° gennaio 2025 (stock/VAULT.md)")
 
 
-def segna_apertura(prova: int, motivo: str) -> None:
-    """Una volta sola per prova, dalla sessione principale, dopo esame e PASS del revisore."""
+PRIMA_CON_PROVA_DEL_REVISORE = 159        # dal 23 dicembre 2026 (stock/VAULT.md): prima si apriva anche senza
+
+
+def segna_apertura(prova: int, motivo: str, revisione: str | None = None, decisione: str | None = None) -> None:
+    """Una volta sola per prova, dalla sessione principale. Dalla 159 serve il rapporto del revisore (`revisione`: percorso del file, che deve
+    contenere PASS) oppure le parole del proprietario (`decisione`)."""
+    if prova >= PRIMA_CON_PROVA_DEL_REVISORE:
+        letto = Path(revisione).read_text(encoding="utf-8") if revisione and Path(revisione).exists() else ""
+        if "PASS" not in letto and not (decisione or "").strip():
+            raise PeriodoChiuso(f"la prova {prova} si apre solo con il PASS del revisore o con una decisione del proprietario (stock/VAULT.md)")
     dati = json.loads(APERTURE.read_text(encoding="utf-8")) if APERTURE.exists() else {}
     if str(prova) in dati:
         raise PeriodoChiuso(f"la prova {prova} è già stata aperta")
-    dati[str(prova)] = {"motivo": motivo, "data": pd.Timestamp.now(tz="UTC").isoformat()}
+    dati[str(prova)] = {"motivo": motivo, "data": pd.Timestamp.now(tz="UTC").isoformat(),
+                        **{k: v for k, v in (("revisione", revisione), ("decisione", decisione)) if v}}
     APERTURE.write_text(json.dumps(dati, indent=1, ensure_ascii=False), encoding="utf-8")

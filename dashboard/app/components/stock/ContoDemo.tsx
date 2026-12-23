@@ -93,7 +93,7 @@ export default function ContoDemo() {
     <div style={{ padding: '12px 16px', display: 'grid', gap: 16, maxWidth: 960 }}>
       {stato}
       <SchedaBase nome="Conto demo Alpaca" colore="var(--serie-1)" tipo="demo" unita={valuta} metriche={metriche} adesso={adesso}
-        descrizione="Il conto demo delle azioni americane. Oggi nessuna strategia manda ordini: si accende solo quella che passa esame e revisione, con il tuo ok."
+        descrizione="Il conto demo delle azioni americane. Ci gira una sola strategia, la regola sul VIX (accesa da te il 13 dicembre 2026), con una cassa partita da 10.000 $."
         partenza={giorni.length ? <>dal {giorni[0]} (giorni di New York)</> : null}
         righeExtra={(
           <>
@@ -113,7 +113,7 @@ export default function ContoDemo() {
               {v.giorno_segnale
                 ? <>Segnale con le chiusure del {v.giorno_segnale}: <b>{v.acceso ? 'acceso (comprati SPY)' : 'spento (fuori)'}</b> · VIX {v.vix?.toFixed(2)} · premio {v.premio?.toFixed(1)} · quote di SPY {v.quote_attuali ?? 0}</>
                 : <>Ultimo giro {v.giorno}: {v.nota ?? '—'}</>}
-              {v.ordine ? <><br />Ordine all&apos;asta di chiusura: {v.ordine.lato === 'buy' ? 'acquisto' : 'vendita'} di {v.ordine.quantita} quote ({v.ordine.stato})</> : null}
+              {v.ordine ? <><br />Ordine a mercato: {v.ordine.lato === 'buy' ? 'acquisto' : 'vendita'} di {v.ordine.quantita} quote ({v.ordine.stato})</> : null}
               <br /><small>Fonte: servizio sulla macchina{v.fonte_vix ? `, VIX da ${v.fonte_vix}` : ''}, {v.ora ? oraItaliana(v.ora) : '—'}</small>
             </p>
           );
