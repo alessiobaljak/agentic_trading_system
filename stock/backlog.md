@@ -28,7 +28,6 @@ Una riga per cosa, con il peso e dove è stata trovata. Quando si chiude, si tog
 |---|---|
 | Alto | **56 bocciata dal revisore** (23/12): decisione del proprietario se toglierla dal demo e dal paper; il suo 2025-2026 usa anch'esso valori corretti dopo |
 | Medio | strategie in corso mai passate dal revisore: 35, 60, 61 |
-| Medio | 96 divisa su più giorni del mese (oggi dipende dal giorno di decisione): prova nuova con regole scritte prima |
 | Medio | controllare le altre prove con serie FRED ricalcolate (trappola 61) e con lo SPY su giorni diversi (trappola 62) |
 | Medio | la 50 nel 2025-2026 fa 12,5% l'anno con un giorno di attesa e 3,6% senza |
 | Medio | da riaprire ora che il sito della SEC risponde: 25, 72, 79 |

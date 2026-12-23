@@ -150,3 +150,28 @@ Video (due ricerche su youtube.com: premio e sconto dei fondi quotati; fine mese
   dopo le offerte di azioni gli studi trovano rendimenti deboli (Loughran e Ritter 1995). Costa la classificazione di migliaia di documenti SEC e i simboli delle società uscite (i file «fails» aiutano): si fa dopo le 156-158.
 * Obbligazioni lunghe nei tre giorni della banca centrale (Hillenbrand, *Review of Financial Studies* 2025): la finestra raccoglie la direzione di lungo periodo dei tassi; nel 2022-2024 i tassi salivano. Circa 0,1; dato pronto.
 * Cambio di fine mese per le coperture dei grandi investitori (Melvin e Prins 2015): circa 0,15; cade negli stessi giorni della 153 e della 158; serve la barra al minuto delle 11 di New York.
+
+## 23 dicembre 2026, terzo giro: nessuna prova nuova con regole
+Nessun rendimento né segnale nuovo calcolato: controllata solo la presenza dei dati.
+
+### La 96 divisa su più giorni del mese: non vale una prova
+* **Il risultato è già stato visto**: il revisore l'ha calcolata (`revisioni/2026-12-23-prove-020-050-056-096.md`, Alto 1): 21 quote scaglionate, 2016-2024, Sharpe oltre i contanti 0,683, 9,9% l'anno, discesa −24,4%.
+  Lo SPY degli stessi giorni fa 0,73, 14,4% e −33,7%. Il criterio del proprietario (rendere di più) non passa: la risposta è nota prima di scrivere le regole.
+* Nemmeno le altre forme possono dire qualcosa di pulito: la decisione ogni giorno (0,84) è già vista; scegliere una leva o un numero di quote adesso sarebbe scegliere dopo il risultato; il 2025-2026 della 96 è già aperto.
+  Anche la versione di fine mese (la migliore di quelle viste) rende 12,4% contro 14,4%: la regola toglie rischio, non aggiunge rendimento.
+* Effetto sul secondo conto demo: niente si cambia senza l'ok del proprietario; il numero da aspettarsi dalla 96 è 0,65-0,70, non 0,91. Se un giorno si volesse misurare in avanti la forma scaglionata, la definizione
+  è quella del revisore (21 quote, una per ogni giorno di decisione da 0 a 20 prima di fine mese, stessa regola): è la sola misura pulita che resta, e non è una prova nuova.
+
+### Idee: una sola con un perché forte, ferma sul dato (in coda, non scartata)
+* **Il giorno in cui il dividendo viene pagato** (Berkman e Koch, «DRIPs and the Dividend Pay Date Effect», *Journal of Financial and Quantitative Analysis* 2017; Ogden 1994). Chi reinveste in automatico compra quel giorno
+  senza guardare il prezzo; nelle azioni ad alto dividendo il titolo sale e poi rientra. Regola possibile: comprare alla chiusura del giorno prima del pagamento le azioni ad alto dividendo fra le più scambiate, vendere alla chiusura
+  del giorno di pagamento, coperte con lo SPY, sopra uno SPY intero. Tutti i giorni dell'anno, slegata dalla borsa. Mai provata (la 15 usa il mese dello stacco, la 87 i cambi di dividendo).
+  Stima nostra: 2 punti l'anno con probabilità 0,15, circa 0,3; il dubbio principale è il costo (0,14% a operazione sul titolo) contro un effetto pubblicato di poche decine di punti base, forse calato.
+* **Il dato del 2016-2019 manca**: nel file Alpaca `p15_dividendi_alpaca.csv.gz` la data di pagamento è uguale allo stacco nel 2016-2018 (100%) e nel 2019 (95%); buona dal 2021 (nel 2020 quasi tutta). Alpha Vantage (provato con IBM): vuota fino al 2019.
+  `api.nasdaq.com` non risponde da questa macchina; `dividendhistory.org` dà una pagina senza tabella; `stockanalysis.com` mostra solo le ultime circa 20 righe. Con Alpaca si potrebbe fare 2020-2024 (come la 132, che parte dal 2019):
+  le regole non sono scritte perché la richiesta del giro è 2016-2024.
+* Stesso dato mancante per i giorni di grandi pagamenti di tutto il mercato (Hartzmark e Solomon, *American Economic Review* 2025), già in coda dal mattino.
+
+**Altro guardato e non scritto**: scadenza fissa dei fondi chiusi (mancano i valori dei fondi già liquidati); lista dei titoli con consegne mancate (il lato che conta è il corto, non prendibile in prestito); momento in giornata sui fondi di
+obbligazioni (pochi punti base contro 0,14% di costi). Video (due ricerche su youtube.com: strategia sul giorno di pagamento; strategie che guadagnano nei crolli): nessuna regola completa, nessuna presa
+(per esempio `youtube.com/watch?v=LV5vDK6PDFc`, `youtube.com/watch?v=pgDDmOFuKDI`).
