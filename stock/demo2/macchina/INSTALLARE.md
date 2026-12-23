@@ -9,7 +9,11 @@ lo stesso programma (`stock/demo2/esegui.py`, non cambiato), le stesse regole e 
    L'installatore si rifiuta di partire se quel file non c'è.
 
 ## Poi, il proprietario (5-10 minuti)
-Servono le due chiavi del **secondo** conto demo (Alpaca, *Paper Trading*, il conto con le cinque strategie). Dalla macchina:
+Servono le due chiavi del **secondo** conto demo: su Alpaca, *Paper Trading*, il conto da circa 100.000 $ con 82 quote di SPY (non quello da circa 30.000 $,
+che è della regola sul VIX e ha già le sue chiavi sulla macchina). La chiave segreta Alpaca la mostra solo quando la crea: se non è stata salvata si
+rigenera («Regenerate» nella scheda delle chiavi di quel conto; mai «Reset» del conto). Quelle vecchie smettono di funzionare, quindi le nuove vanno messe
+in due posti: qui sulla macchina e nell'ambiente cloud (Network secrets, le due voci `paper-api.alpaca.markets` e `data.alpaca.markets`, la stessa coppia).
+Dalla macchina:
 ```bash
 cd /root/agentic_trading_system && git pull
 sudo bash stock/demo2/macchina/installa_demo2.sh
