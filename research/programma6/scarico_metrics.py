@@ -81,6 +81,10 @@ def colonne_vecchie(pan: dict) -> list:
 def riassunto(grezzo: bytes) -> dict:
     with zipfile.ZipFile(io.BytesIO(grezzo)) as z:
         df = pd.read_csv(io.BytesIO(z.read(z.namelist()[0])))
+    # 23 dicembre 2026: dal 2024 l'archivio pubblica quasi tutti questi file con le righe NON in ordine di orario (spesso l'ultima riga
+    # e' quella delle 00:00): senza ordinare, ``oi_valore_fine`` era un valore di qualche ora prima, fino a 24 (mai dopo). Le medie non cambiano.
+    if "create_time" in df:
+        df = df.sort_values("create_time", kind="stable")
     df = df[[c for c in COLONNE if c in df.columns]].apply(pd.to_numeric, errors="coerce")
     out = {"oi_valore_fine": float(df["sum_open_interest_value"].dropna().iloc[-1]) if df["sum_open_interest_value"].notna().any() else np.nan}
     for c in COLONNE[1:]:
