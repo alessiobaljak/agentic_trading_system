@@ -37,7 +37,7 @@
 .riepilogo > div:first-child { grid-column: 1 / -1; }
 .riepilogo > div:last-child { grid-column: 1 / -1; }
 @container demo2 (min-width: 760px) {
-  .riepilogo { grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr)); align-items: start; }
+  .riepilogo { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); align-items: start; }
   .riepilogo > div:first-child, .riepilogo > div:last-child { grid-column: auto; }
 }
 
@@ -48,6 +48,7 @@
 
 .parte {
   background: var(--bg-panel); border: 1px solid var(--border-soft); border-radius: 16px; padding: 16px; display: grid; gap: 14px; min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
 }
 .testa { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: baseline; }
 .testa h3 { margin: 0; font-size: 16.5px; font-weight: 750; line-height: 1.3; }
@@ -65,6 +66,23 @@
 .mossa p { margin: 3px 0 0; font-size: 14px; line-height: 1.45; }
 .regola { margin: -4px 0 0; font-size: 13px; line-height: 1.45; color: var(--text-dim); }
 .avviso { margin: -4px 0 0; font-size: 13px; line-height: 1.45; color: var(--text-dim); font-style: italic; }
+
+/* ---------------------------------------------------------------- l'obiettivo contro lo SPY */
+.insieme {
+  background: var(--bg-panel); border: 1px solid var(--border-soft); border-radius: 16px; padding: 16px; display: grid; gap: 12px; max-width: 620px;
+  grid-template-columns: minmax(0, 1fr); min-width: 0;
+}
+.passato { width: 100%; min-width: 0; table-layout: fixed; border-collapse: collapse; margin-top: 4px; font-size: 13.5px; }
+.passato th, .passato td {
+  text-align: left; padding: 5px 8px 5px 0; font-weight: 500; vertical-align: top; border: 0; border-top: 1px solid var(--border-soft);
+  background: transparent; text-transform: none; letter-spacing: 0; position: static; white-space: normal;
+}
+.passato thead th { border-top: 0; font-size: 12px; color: var(--text-faint); padding-top: 0; }
+.passato tbody th { color: var(--text-dim); font-size: 13px; white-space: nowrap; }
+.passato small { display: block; font-size: 12px; color: var(--text-faint); }
+.passato b { font-weight: 750; white-space: nowrap; }
+.si { color: var(--su-testo); }
+.no { color: var(--giu-testo); }
 
 /* ---------------------------------------------------------------- gli ordini */
 .ordini {

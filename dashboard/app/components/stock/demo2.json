@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T05:55-05:00",
+ "aggiornato": "2026-12-23T07:08-05:00",
  "primo_giro": false,
  "messaggio": null,
  "ultimo_giro": "2026-12-22",
@@ -9,6 +9,32 @@
   "parti": 49871.15,
   "partenza_parti": 50000.0,
   "contanti": 40128.86,
+  "spy": {
+   "pct": -0.43,
+   "dal": "2026-12-21",
+   "al": "2026-12-22"
+  },
+  "passato": [
+   {
+    "periodo": "2016-2024",
+    "annuo": 17.0,
+    "spy_annuo": 14.4,
+    "discesa": -29.5,
+    "spy_discesa": -33.7,
+    "rende_piu": true,
+    "discesa_non_peggiore": true
+   },
+   {
+    "periodo": "2025-2026",
+    "annuo": 17.1,
+    "spy_annuo": 11.1,
+    "discesa": -13.5,
+    "spy_discesa": -18.8,
+    "rende_piu": true,
+    "discesa_non_peggiore": true
+   }
+  ],
+  "leva": 2.0,
   "debito_parti": 9871.14,
   "interessi_al_giorno": 1.85
  },
@@ -30,6 +56,26 @@
    "investito": 19914.09,
    "prestito": 9957.05,
    "ferma": false,
+   "passato": [
+    {
+     "periodo": "2016-2024",
+     "annuo": 16.8,
+     "spy_annuo": 14.4,
+     "discesa": -27.5,
+     "spy_discesa": -33.7,
+     "rende_piu": true,
+     "discesa_non_peggiore": true
+    },
+    {
+     "periodo": "2025-2026",
+     "annuo": 20.4,
+     "spy_annuo": 11.1,
+     "discesa": -19.0,
+     "spy_discesa": -18.8,
+     "rende_piu": true,
+     "discesa_non_peggiore": false
+    }
+   ],
    "prossima": {
     "regola": "Lo SPY dai 5 giorni di borsa prima di una festa ai 5 dopo.",
     "testo": "Tiene lo SPY fino al 4/1/2027: vende alle 15:40 di quel giorno. Poi di nuovo dall'8/1/2027 al 25/1/2027.",
@@ -57,6 +103,26 @@
    "investito": 19914.09,
    "prestito": 9957.05,
    "ferma": false,
+   "passato": [
+    {
+     "periodo": "2016-2024",
+     "annuo": 13.3,
+     "spy_annuo": 14.4,
+     "discesa": -34.2,
+     "spy_discesa": -33.7,
+     "rende_piu": false,
+     "discesa_non_peggiore": false
+    },
+    {
+     "periodo": "2025-2026",
+     "annuo": 17.8,
+     "spy_annuo": 11.1,
+     "discesa": -24.3,
+     "spy_discesa": -18.8,
+     "rende_piu": true,
+     "discesa_non_peggiore": false
+    }
+   ],
    "prossima": {
     "regola": "Ogni giorno: SPY se ieri il VIX a 9 giorni non superava il VIX, fuori se lo superava.",
     "testo": "Controlla ogni giorno alle 15:40; il prossimo giro è mercoledì 23/12/2026.",
@@ -84,6 +150,26 @@
    "investito": 19914.09,
    "prestito": 9957.05,
    "ferma": false,
+   "passato": [
+    {
+     "periodo": "2016-2024",
+     "annuo": 16.3,
+     "spy_annuo": 14.4,
+     "discesa": -47.9,
+     "spy_discesa": -33.7,
+     "rende_piu": true,
+     "discesa_non_peggiore": false
+    },
+    {
+     "periodo": "2025-2026",
+     "annuo": 17.5,
+     "spy_annuo": 11.1,
+     "discesa": -33.3,
+     "spy_discesa": -18.8,
+     "rende_piu": true,
+     "discesa_non_peggiore": false
+    }
+   ],
    "prossima": {
     "regola": "Una volta a settimana: fuori dallo SPY per una settimana se l'incertezza nei giornali è salita molto.",
     "testo": "Prossima decisione: giovedì 24/12/2026, con l'incertezza fino al 23/12/2026. Esegue alle 15:40 del primo giro in cui il dato è uscito, di solito il lunedì o il martedì dopo.",
@@ -111,6 +197,26 @@
    "investito": null,
    "prestito": 0.0,
    "ferma": false,
+   "passato": [
+    {
+     "periodo": "2016-2024",
+     "annuo": 5.4,
+     "spy_annuo": 14.4,
+     "discesa": -6.1,
+     "spy_discesa": -33.7,
+     "rende_piu": false,
+     "discesa_non_peggiore": true
+    },
+    {
+     "periodo": "2025-2026",
+     "annuo": 4.6,
+     "spy_annuo": 11.1,
+     "discesa": -5.1,
+     "spy_discesa": -18.8,
+     "rende_piu": false,
+     "discesa_non_peggiore": true
+    }
+   ],
    "prossima": {
     "regola": "I titoli di Stato (IEF) negli ultimi 3 giorni di borsa del mese.",
     "testo": "Compra l'IEF alle 15:40 del 28/12/2026 e lo tiene fino al 31/12/2026. Poi dal 26/1/2027 al 29/1/2027.",
@@ -135,6 +241,26 @@
    "investito": null,
    "prestito": 0.0,
    "ferma": false,
+   "passato": [
+    {
+     "periodo": "2016-2024",
+     "annuo": 18.0,
+     "spy_annuo": 14.4,
+     "discesa": -38.3,
+     "spy_discesa": -33.7,
+     "rende_piu": true,
+     "discesa_non_peggiore": false
+    },
+    {
+     "periodo": "2025-2026",
+     "annuo": 13.2,
+     "spy_annuo": 11.1,
+     "discesa": -23.1,
+     "spy_discesa": -18.8,
+     "rende_piu": true,
+     "discesa_non_peggiore": false
+    }
+   ],
    "prossima": {
     "regola": "Decide l'ultimo giorno di borsa del mese: SPY se la borsa è calma, contanti se è agitata.",
     "testo": "Decide alla chiusura del 31/12/2026; se cambia, esegue alle 15:40 del 4/1/2027.",

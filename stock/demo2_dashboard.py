@@ -11,6 +11,7 @@ Se i file mancano (prima del primo giro) scrive lo stato «primo giro».
 """
 from __future__ import annotations
 
+import csv
 import json
 from datetime import date, datetime
 from pathlib import Path
@@ -23,6 +24,7 @@ A = E.A
 QUI = Path(__file__).resolve().parent
 CARTELLA_DEMO2 = QUI / "demo2"
 PAPER = QUI / "paper" / "paper_60_61.csv"
+PASSATO = QUI / "ricerca" / "prova_118" / "risultati" / "singole_leva2.csv"      # ogni strategia alla leva del demo, contro lo SPY
 USCITA = QUI.parent / "dashboard" / "app" / "components" / "stock" / "demo2.json"
 
 # nomi semplici, gli stessi della pagina Strategie (stock/strategie_dashboard.py, PROMOSSE_SEMPLICI)
@@ -186,6 +188,37 @@ def _prezzi(righe: list) -> dict:
     return out
 
 
+def spy_stessi_giorni(righe: list) -> dict | None:
+    """Lo SPY tenuto dal primo prezzo del giornale all'ultimo, senza leva e senza dividendi (come le parti): il confronto dell'obiettivo del
+    proprietario del 21/12/2026 («fare meglio dello S&P 500»). None finché c'è un prezzo solo."""
+    p = []
+    for r in righe:
+        if r.get("simbolo") == "SPY":
+            entrata = _num(r.get("prezzo_eseguito")) or _num(r.get("prezzo_riferimento"))
+            if entrata:
+                p.append((r["data"], entrata))
+    fine = _prezzi(righe).get("SPY")
+    if not p or not fine or (len(p) == 1 and fine["prezzo"] == p[0][1]):
+        return None
+    return {"pct": round((fine["prezzo"] / p[0][1] - 1) * 100, 2), "dal": p[0][0], "al": fine["data"]}
+
+
+def passato(file: Path = PASSATO, leva: float = E.LEVA) -> dict:
+    """Per strategia (e per le cinque insieme, chiave «insieme») i due periodi del passato alla leva del demo, contro lo SPY."""
+    if not file.exists():
+        return {}
+    out: dict = {}
+    with file.open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            if float(r["leva"]) != float(leva):
+                continue
+            k = "insieme" if "+" in r["strategia"] else int(r["strategia"])
+            out.setdefault(k, []).append({
+                "periodo": r["periodo"], **{c: round(float(r[c]) * 100, 1) for c in ("annuo", "spy_annuo", "discesa", "spy_discesa")},
+                "rende_piu": r["rende_piu"] == "True", "discesa_non_peggiore": r["discesa_non_peggiore"] == "True"})
+    return out
+
+
 def _ferme(righe: list, ultimo: date | None) -> set:
     """Le strategie scritte «ferma» nella colonna pesi delle righe dell'ultimo giro (es. «20=1 ferma|50=0»)."""
     out = set()
@@ -253,6 +286,7 @@ def costruisci(cartella: Path = CARTELLA_DEMO2, oggi: date | None = None) -> dic
     parti_stato = stato.get("parti") or {}
     pesi = stato.get("pesi") or {}
     primo = not parti_stato
+    ieri = passato()
 
     parti = []
     for s, simbolo in E.STRATEGIE.items():
@@ -275,7 +309,7 @@ def costruisci(cartella: Path = CARTELLA_DEMO2, oggi: date | None = None) -> dic
             "prezzo": round(pr["prezzo"], 2) if pr and quote > 1e-9 else None, "prezzo_del": pr["data"] if pr and quote > 1e-9 else None,
             "investito": round(quote * pr["prezzo"], 2) if pr and quote > 1e-9 else None,
             "prestito": round(max(0.0, -float(p["contanti"])), 2) if p else 0.0,
-            "ferma": s in ferme,
+            "ferma": s in ferme, "passato": ieri.get(n, []),
             "prossima": prossima_mossa(s, d0, stato.get("decisioni_56") or {}),
         })
 
@@ -304,6 +338,7 @@ def costruisci(cartella: Path = CARTELLA_DEMO2, oggi: date | None = None) -> dic
             "parti": round(somma, 2) if somma is not None else None,
             "partenza_parti": E.CAPITALE_PARTE * len(E.STRATEGIE),
             "contanti": round(contanti, 2) if contanti is not None else None,
+            "spy": spy_stessi_giorni(righe) if parti_stato else None, "passato": ieri.get("insieme", []), "leva": E.LEVA,
             "debito_parti": round(debito, 2), "interessi_al_giorno": round(debito * E.TASSO_PRESTITO / E.GIORNI_TASSO, 2),
         },
         "parti": parti,
