@@ -1,0 +1,45 @@
+{
+ "pesi_identici_a_282B": true,
+ "differenza_massima_contro_motore_orario_282": 0.0,
+ "composto_mio": 86.23113956885389,
+ "composto_B_orario_salvato": 86.23113956885389,
+ "differenza_finale_contro_B_orario_salvato": 0.0,
+ "stop_miei": [
+  [
+   18671,
+   3
+  ],
+  [
+   18872,
+   21
+  ],
+  [
+   19872,
+   17
+  ]
+ ],
+ "stop_B_orario_salvato": [
+  [
+   18671,
+   3
+  ],
+  [
+   18872,
+   21
+  ],
+  [
+   19872,
+   17
+  ]
+ ],
+ "contro_serie_salvata_al_minuto": {
+  "finale_mio": 87.23113956885389,
+  "finale_salvato": 88.21748602131855,
+  "differenza_finale": -0.011180849703949836,
+  "differenza_massima_giornaliera": 0.011269510397423188,
+  "giorni_con_capitale_diverso": 1215
+ },
+ "sharpe_365": 2.313004515908087,
+ "commit": "1c4bb20",
+ "regge": true
+}

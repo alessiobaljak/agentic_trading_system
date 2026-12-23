@@ -8,6 +8,8 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
   le sette monete che mancano sul demo esistono sul Binance vero (backlog P54); il secondo demo nel monitor (C416).
 * **Approvata dal revisore** (`reviews/reports/2026-12-23-tendenza-conto-vero.md`; per l'accensione restano C440, C441, C445 e un'altra revisione): F5 con la tendenza e il tetto al 50% pronta e spenta nel conto vero (`conto_vero.STRATEGIA_TENDENZA`; `STRATEGIA` resta «F5») e l'ordine dei giri
   (le tre F5 con la tendenza, il conto vero e il secondo demo prima di G1). **Riavvio fatto il 23 dicembre alle 09:36 UTC** con l'ok del proprietario (`ops/results/0870`-`0872`): da lunedì 28 vale il nuovo ordine.
+* **Quanto è solida la candidata** (prove 296 e 297, 23 dicembre): la scelta di F5 regge con il solo 2021-2024 ma è un picco fra le vicine; la tendenza alza il guadagno in 29 regole vicine su 32 e lo
+  Sharpe in 20 (incerta), meglio nel 2022 e nel 2023, peggio nel 2021 e in parte nel 2024; nel 2025-2026 mai visto regge con forza (2,82 contro 1,74). Da portare al proprietario così, con aspettative più basse.
 * **La data**: il 4 gennaio 2027 è un lunedì. Per comprare quel lunedì tutto va acceso entro **domenica 3 gennaio sera**; acceso il 4 a mezzogiorno, il primo acquisto è l'11.
 * **Aspetta il proprietario**: le soglie di gate2 e la regola della sostituzione (28 giorni in avanti sarebbero il 18 gennaio: il 4 gennaio la tendenza ne avrà 14); quale strategia accendere.
 
