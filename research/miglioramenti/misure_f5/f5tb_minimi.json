@@ -1,0 +1,188 @@
+{
+ "F5, 2021-2024": {
+  "senza_minimi": {
+   "rendimento": 29.843953601128057,
+   "sharpe_365": 2.1417598842845025,
+   "discesa_fine_giorno": -0.39847163380183515
+  },
+  "1000": {
+   "rendimento": 29.47977534850834,
+   "sharpe_365": 2.1384291832368305,
+   "discesa_fine_giorno": -0.399545949857375,
+   "quota_ordini_saltati": 0.08662477558348294,
+   "fuori_dai_pesi_media": 0.0877672882783212,
+   "saldo_con_minimi_su_senza": 0.9881928802860604
+  },
+  "650": {
+   "rendimento": 29.82617887129388,
+   "sharpe_365": 2.144335444370159,
+   "discesa_fine_giorno": -0.3998268936363575,
+   "quota_ordini_saltati": 0.10442848593656492,
+   "fuori_dai_pesi_media": 0.09367871346169175,
+   "saldo_con_minimi_su_senza": 0.9994237207699105
+  },
+  "500": {
+   "rendimento": 30.240360518778132,
+   "sharpe_365": 2.153372543404093,
+   "discesa_fine_giorno": -0.3995549730945538,
+   "quota_ordini_saltati": 0.11669658886894076,
+   "fuori_dai_pesi_media": 0.09898433773976827,
+   "saldo_con_minimi_su_senza": 1.0128520138104338
+  }
+ },
+ "F5, 2022-2024": {
+  "senza_minimi": {
+   "rendimento": 4.739832261583379,
+   "sharpe_365": 1.828929063169647,
+   "discesa_fine_giorno": -0.3984716338018359
+  },
+  "1000": {
+   "rendimento": 4.917258721992372,
+   "sharpe_365": 1.8518140922792887,
+   "discesa_fine_giorno": -0.4019395802271145,
+   "quota_ordini_saltati": 0.18183513614323013,
+   "fuori_dai_pesi_media": 0.1251442980541304,
+   "saldo_con_minimi_su_senza": 1.0309114364885723
+  },
+  "650": {
+   "rendimento": 4.90816572684591,
+   "sharpe_365": 1.8464848700289354,
+   "discesa_fine_giorno": -0.4081041792292748,
+   "quota_ordini_saltati": 0.23602948036197408,
+   "fuori_dai_pesi_media": 0.1527358532186137,
+   "saldo_con_minimi_su_senza": 1.0293272446982789
+  },
+  "500": {
+   "rendimento": 4.8332385969579725,
+   "sharpe_365": 1.8320500985866375,
+   "discesa_fine_giorno": -0.41954716056214403,
+   "quota_ordini_saltati": 0.27551782048889717,
+   "fuori_dai_pesi_media": 0.17941916190621057,
+   "saldo_con_minimi_su_senza": 1.016273356279026
+  }
+ },
+ "F5 con la tendenza, 2021-2024": {
+  "senza_minimi": {
+   "rendimento": 102.14694864817744,
+   "sharpe_365": 2.352477385225161,
+   "discesa_fine_giorno": -0.346360898591063
+  },
+  "1000": {
+   "rendimento": 103.29182368679216,
+   "sharpe_365": 2.3600270002580714,
+   "discesa_fine_giorno": -0.3461539723353916,
+   "quota_ordini_saltati": 0.06243945398502862,
+   "fuori_dai_pesi_media": 0.06566531664181094,
+   "saldo_con_minimi_su_senza": 1.0110994561993274
+  },
+  "650": {
+   "rendimento": 104.54661507903006,
+   "sharpe_365": 2.3685249971877367,
+   "discesa_fine_giorno": -0.34601682199595574,
+   "quota_ordini_saltati": 0.06861018143385592,
+   "fuori_dai_pesi_media": 0.07034239074055318,
+   "saldo_con_minimi_su_senza": 1.0232645411454449
+  },
+  "500": {
+   "rendimento": 99.73658133109811,
+   "sharpe_365": 2.3492744348763264,
+   "discesa_fine_giorno": -0.34576210776709704,
+   "quota_ordini_saltati": 0.07531049061921959,
+   "fuori_dai_pesi_media": 0.07564707619070894,
+   "saldo_con_minimi_su_senza": 0.9766317147654962
+  }
+ },
+ "F5 con la tendenza, 2022-2024": {
+  "senza_minimi": {
+   "rendimento": 25.275368445482517,
+   "sharpe_365": 2.4306359356859044,
+   "discesa_fine_giorno": -0.3463608985910632
+  },
+  "1000": {
+   "rendimento": 25.799097525663075,
+   "sharpe_365": 2.4422868729781246,
+   "discesa_fine_giorno": -0.34545389957907024,
+   "quota_ordini_saltati": 0.10090740133377063,
+   "fuori_dai_pesi_media": 0.09374296325756944,
+   "saldo_con_minimi_su_senza": 1.0199323210735263
+  },
+  "650": {
+   "rendimento": 25.83651287639211,
+   "sharpe_365": 2.444566671976159,
+   "discesa_fine_giorno": -0.3454437245392401,
+   "quota_ordini_saltati": 0.11824546051192299,
+   "fuori_dai_pesi_media": 0.10495810957211815,
+   "saldo_con_minimi_su_senza": 1.021356291618665
+  },
+  "500": {
+   "rendimento": 26.441827877425165,
+   "sharpe_365": 2.4585933340991164,
+   "discesa_fine_giorno": -0.3449564933872812,
+   "quota_ordini_saltati": 0.13237063778580024,
+   "fuori_dai_pesi_media": 0.11486937417674956,
+   "saldo_con_minimi_su_senza": 1.0443936470144226
+  }
+ },
+ "F5 con la tendenza e il tetto al 50%, 2021-2024": {
+  "senza_minimi": {
+   "rendimento": 99.66248258892522,
+   "sharpe_365": 2.343442513334326,
+   "discesa_fine_giorno": -0.34974805382953
+  },
+  "1000": {
+   "rendimento": 100.84349266239734,
+   "sharpe_365": 2.351263798569149,
+   "discesa_fine_giorno": -0.3495429669739645,
+   "quota_ordini_saltati": 0.06235138705416116,
+   "fuori_dai_pesi_media": 0.06584339417237123,
+   "saldo_con_minimi_su_senza": 1.0117323757878594
+  },
+  "650": {
+   "rendimento": 101.99627598890957,
+   "sharpe_365": 2.359441465891718,
+   "discesa_fine_giorno": -0.34958340211075056,
+   "quota_ordini_saltati": 0.06834595737185133,
+   "fuori_dai_pesi_media": 0.07050129289230743,
+   "saldo_con_minimi_su_senza": 1.0231843417722455
+  },
+  "500": {
+   "rendimento": 97.2096806621584,
+   "sharpe_365": 2.33974692697808,
+   "discesa_fine_giorno": -0.3495628341089553,
+   "quota_ordini_saltati": 0.07522240817405092,
+   "fuori_dai_pesi_media": 0.07579072903760169,
+   "saldo_con_minimi_su_senza": 0.9756334051805249
+  }
+ },
+ "F5 con la tendenza e il tetto al 50%, 2022-2024": {
+  "senza_minimi": {
+   "rendimento": 24.642482432345908,
+   "sharpe_365": 2.4177474435736053,
+   "discesa_fine_giorno": -0.34974805382953045
+  },
+  "1000": {
+   "rendimento": 25.133407064963848,
+   "sharpe_365": 2.4288424650687284,
+   "discesa_fine_giorno": -0.34887313150309385,
+   "quota_ordini_saltati": 0.1005794249480704,
+   "fuori_dai_pesi_media": 0.09398551227283516,
+   "saldo_con_minimi_su_senza": 1.019144972953113
+  },
+  "650": {
+   "rendimento": 25.250180496449754,
+   "sharpe_365": 2.4330354073958236,
+   "discesa_fine_giorno": -0.34903114325696816,
+   "quota_ordini_saltati": 0.11868300153139356,
+   "fuori_dai_pesi_media": 0.10528718850941357,
+   "saldo_con_minimi_su_senza": 1.0236988780515761
+  },
+  "500": {
+   "rendimento": 25.81416230664756,
+   "sharpe_365": 2.4462389524003934,
+   "discesa_fine_giorno": -0.34838810577189117,
+   "quota_ordini_saltati": 0.1324800350071108,
+   "fuori_dai_pesi_media": 0.11488678348098276,
+   "saldo_con_minimi_su_senza": 1.045692919060897
+  }
+ }
+}

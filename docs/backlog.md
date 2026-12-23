@@ -1065,6 +1065,16 @@ nel riepilogo del lunedì i due numeri vanno scritti con questa nota. **Risposta
 tutte e sette (`data.binance.vision`). Pesano l'11,3% di F5 e il 12,5% di F5 con la tendenza. Resta una sola incertezza: un limite del singolo conto (paese, tipo di contratto), che si vede solo con la
 chiave del conto vero, in sola lettura, prima dell'accensione.
 
+### P55. Prima di accendere F5 con la tendenza sul conto vero (revisione del 23 dicembre 2026, `reviews/reports/2026-12-23-tendenza-conto-vero.md`)
+Pronta e spenta in `conto_vero.STRATEGIE`; si accende cambiando `STRATEGIA`, con un'altra revisione, l'approvazione del proprietario dalla dashboard e il riavvio. **Fatti il 23 dicembre**: C440 (il
+messaggio del monitor per i conti che ripartono da soli), C441 (la dashboard mostra la strategia prima di approvare), parte di C444; la misura dei minimi di Binance con la strategia esatta
+(`research/miglioramenti/misure_f5/f5tb_minimi.py`, 2021-2024: con 1.000 USDT il saldo finale è 1,01 volte quello senza minimi, con 650 dopo uno stop 1,02, con 500 0,98; ordini saltati 6-8%). **Restano**:
+* **C445** (consigliato, tocca il percorso degli ordini): un `peso_massimo` per strategia, 50% per la tendenza (oggi 90% per tutte), con una piccola tolleranza;
+* **C442** (Basso): un riavvio il lunedì fra la decisione di F5 e quella dei filtri fa riscaricare tutto tre volte (circa 11 minuti) prima del conto vero;
+* **C443** (Basso, già presente anche con F5): una decisione mai eseguita della settimana prima può partire il lunedì prima di quella nuova, se il conto si sblocca proprio allora;
+* i 9 test che controllano il nome e il file della strategia, e i documenti; con le chiavi del secondo demo mancanti nessun allarme (resto di C416).
+**La data**: il 4 gennaio 2027 è un lunedì; per comprare quel lunedì tutto va acceso entro domenica 3 gennaio sera, altrimenti il primo acquisto è l'11.
+
 ### P51. Vercel ha fermato le pubblicazioni della dashboard per 24 ore (19 dicembre 2026)
 Il commit 6814326 (le tre strategie nuove del paper nella dashboard) ha lo stato di Vercel «Deployment rate limited — retry in 24 hours» (20:56 UTC);
 l'ultima pubblicazione riuscita è b7f205a (20:13 UTC). Il piano gratuito ha un tetto di pubblicazioni al giorno, e il branch riceve decine di push al
