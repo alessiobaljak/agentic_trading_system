@@ -1,0 +1,22 @@
+{
+ "punti": {
+  "1_criterio": false,
+  "2_parte_aggiunta_2017_2020_positiva": false,
+  "3_parte_aggiunta_2021_2024_positiva": false,
+  "4_sopra_95_percentile": false,
+  "5_V6_non_guadagna": true
+ },
+ "interessante": false,
+ "p95_agg_tot": 0.08193676750628562,
+ "p50_agg_tot": -0.0842895063764321,
+ "agg_tot_V1": -0.14008292697175118,
+ "rango_V1": 0.29,
+ "rango_V6": 0.607,
+ "passa_criterio": 0.084,
+ "passa_criterio_e_due_meta": 0.039,
+ "lettura_intera_v6_spostata": 21,
+ "lettura_intera_v6_vera": 25,
+ "v6_spostata_non_guadagna": 0.758,
+ "eventi_medi": 347.493,
+ "persi_medi": 0.0
+}

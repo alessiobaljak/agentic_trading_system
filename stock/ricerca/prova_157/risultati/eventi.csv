@@ -1,0 +1,685 @@
+indice,E,A,fonte_A,n,iA,iE,entra,nome_entra,classe,da,sedute_prima,chiusura_A,volume20,vol_A1,vol_E1,diverso_da_oggi,nome_oggi_diverso,esito,motivo
+400,2017-03-20,2017-03-10,date=,6,550,556,COHR,"Coherent, Inc.",pura,,299,184.15,298505.9,1.27,23.7,True,False,tenuto,Market capitalization changes
+400,2017-03-20,2017-03-10,date=,6,550,556,FSLR,First Solar,migrazione_basso,500,299,32.4,3562748.9,0.94,11.63,False,False,tenuto,Market capitalization changes
+400,2017-03-20,2017-03-10,date=,6,550,556,FTR,Frontier Communications,migrazione_basso,500,299,2.67,39331579.35,,,False,False,chiusura sotto 5 $,Market capitalization changes
+400,2017-03-20,2017-03-10,date=,6,550,556,MASI,Masimo,pura,,299,95.37,1156409.75,0.76,10.47,False,False,tenuto,Market capitalization changes
+400,2017-03-20,2017-03-10,date=,6,550,556,TTWO,Take-Two Interactive,pura,,299,59.0,1900245.45,0.85,15.7,False,False,tenuto,Market capitalization changes
+400,2017-03-20,2017-03-10,date=,6,550,556,URBN,Urban Outfitters,migrazione_basso,500,299,25.17,3605709.0,1.58,9.04,False,False,tenuto,Market capitalization changes
+400,2017-04-03,2017-03-29,date=,3,563,566,WTFC,Wintrust Financial,pura,,312,68.15,480981.6,1.92,35.8,False,False,tenuto,Siemens Industry Inc. acquired Mentor Graphics.
+400,2017-04-05,2017-03-29,date=,5,563,568,DNB,Dun & Bradstreet,migrazione_basso,500,312,103.71,298144.95,1.55,42.82,False,False,tenuto,Gartner Inc. replaced The Dun & Bradstreet Corp. in the S&P 500.
+400,2017-04-05,2017-03-29,date=,5,563,568,INCR,INC Research,pura,,312,43.8,838901.3,3.47,18.67,True,True,tenuto,Gartner acquired CEB.
+400,2017-04-06,2017-04-03,date=,3,566,569,ACHC,Acadia Healthcare,pura,,315,42.86,1421990.3,3.76,15.97,False,False,tenuto,Komatsu Limited acquired Joy Global.
+400,2017-04-12,2017-04-06,date=,4,569,573,UBSI,United Bankshares,pura,,318,41.0,759866.45,1.42,35.63,False,False,tenuto,Danone SA acquired WhiteWave Foods.
+400,2017-04-19,2017-04-13,date=,3,574,577,SABR,Sabre Corp,pura,,323,21.08,2495894.9,6.4,25.23,False,False,tenuto,S&P 500 constituent Rockwell Collins Inc. (NYSE:COL) acquired B/E Aerospace.
+400,2017-05-16,2017-05-08,date=,6,590,596,VVV,Valvoline Inc,pura,,156,23.24,1103242.55,1.48,17.55,False,False,tenuto,S&P MidCap 400 constituent Ashland Global Holdings Inc. (NYSE:ASH) spun off its 
+400,2017-06-19,2017-06-12,date=,5,614,619,PNFP,Pinnacle Financial Partners,pura,,363,66.4,351120.8,1.34,34.89,False,False,tenuto,Everest Re Group Ltd replaced Mead Johnson Nutrition Co. in the S&P 500.
+400,2017-06-26,2017-06-20,date=,4,620,624,MDSO,Medidata Solutions,pura,,369,75.76,566687.15,1.72,32.41,False,False,tenuto,Canadian Imperial Bank of Commerce acquired PrivateBancorp.
+400,2017-06-29,2017-06-26,date=,3,624,627,BLKB,Blackbaud,pura,,373,89.25,287495.0,2.2,39.34,False,False,tenuto,Alimentation Couche-Tard acquired CST Brands.
+400,2017-07-19,2017-07-11,date=,6,634,640,JBGS,JBG Smith,pura,,0,,,,,False,False,senza barre fino ad A,S&P 500 constituent Vornado Realty Trust (NYSE:VNO) spun off JBG SMITH Propertie
+400,2017-08-08,2017-07-31,date=,6,648,654,AN,AutoNation,migrazione_basso,500,397,42.38,1276473.15,1.89,22.13,False,False,tenuto,Brighthouse Financial Inc. (NASD: BHF) replaced AutoNation in the S&P 500.
+400,2017-08-10,2017-08-07,date=,3,653,656,COR,CoreSite Realty,pura,,402,107.95,339092.05,1.56,27.2,True,True,tenuto,NeuStar was acquired by a private investment group led by Golden Gate Capital.
+400,2017-08-17,2017-08-10,date=,5,656,661,SBRA,Sabra Health Care REIT,pura,,405,21.92,2551462.0,1.47,11.74,False,False,tenuto,Sabra Health Care REIT acquired Care Capital Properties.
+400,2017-09-26,2017-09-20,date=,4,684,688,SAFM,Sanderson Farms,pura,,433,162.06,476233.65,1.08,12.83,False,False,tenuto,Bass Pro Shops acquired Cabela's.
+400,2017-12-06,2017-11-28,date=,6,732,738,DLPH,Delphi Technologies,pura,,0,,,,,False,False,senza barre fino ad A,"S&P 500 constituent Delphi Automotive plc (NYSE: DLPH), to be renamed Aptiv plc "
+400,2018-01-02,2017-12-20,date=,7,748,755,IBKR,Interactive Brokers,pura,,497,59.5,673750.3,1.22,29.19,False,False,tenuto,S&P 600 constituent Interactive Brokers Group Inc. replaced Home Shopping Networ
+400,2018-02-05,2018-01-29,date=,5,773,778,HCSG,Healthcare Services Group,pura,,522,55.59,543584.1,1.4,41.35,False,False,tenuto,Arby's Restaurant Group acquired Buffalo Wild Wings.
+400,2018-02-13,2018-02-06,date=,5,779,784,BYD,Boyd Gaming,pura,,528,38.02,1110543.25,1.6,19.57,False,False,tenuto,S&P 500 constituent Lennar acquired CalAtlantic.
+400,2018-03-07,2018-03-02,date=,3,796,799,ALE,ALLETE Inc.,pura,,545,68.58,382754.5,1.84,31.15,False,False,tenuto,IPG Photonics Corp. replaced Scripps Networks Interactive Inc. (NASD: SNI) in th
+400,2018-03-08,2018-03-02,date=,4,796,800,TREE,LendingTree,pura,,545,348.2,252181.05,1.08,10.53,False,False,tenuto,Sanofi acquired Bioverativ.
+400,2018-03-26,2018-03-21,date=,3,809,812,EVR,Evercore,pura,,558,93.55,520071.0,2.36,21.32,False,False,tenuto,S&P 500 constituent Campbell's (NYSE:CPB) acquired Snyder's-Lance.
+400,2018-04-04,2018-03-28,date=,4,814,818,LITE,Lumentum,pura,,563,62.2,2147485.05,1.25,9.52,False,False,tenuto,MSCI Inc. replaced CSRA Inc. (NYSE: CSRA) in the S&P 500.
+400,2018-04-19,2018-04-16,date=,3,826,829,FIVE,Five Below,pura,,575,76.39,1704218.85,0.94,10.32,False,False,tenuto,SS&C Technologies Holdings Inc. (NASD: SSNC) acquired DST Systems.
+400,2018-05-01,2018-04-26,date=,3,834,837,OAS,Oasis Petroleum,pura,,583,10.61,10531328.0,2.67,8.14,False,False,tenuto,Market capitalization changes
+400,2018-05-02,2018-04-24,date=,6,832,838,NVT,nVent Electric,pura,,0,,,,,False,False,senza barre fino ad A,S&P 500 constituent Pentair plc (NYSE: PNR) spun off nVent Electric.
+400,2018-05-10,2018-05-02,date=,6,838,844,APY,Apergy Corp.,pura,,0,,,,,False,False,senza barre fino ad A,S&P 500 constituent Dover Corp. (NYSE: DOV) spun off Apergy.
+400,2018-05-31,2018-05-25,date=,3,855,858,PRAH,PRA Health Sciences,pura,,604,81.11,405802.85,6.59,39.93,False,False,tenuto,ABIOMED Inc. replaced Wyndham Worldwide Corp. (NYSE:WYN) in the S&P 500.
+400,2018-05-31,2018-05-25,date=,3,855,858,WYND,Wyndham Destinations,pura,,0,,,,,False,False,senza barre fino ad A,S&P 500 constituent Microchip Technology Inc. (NASD:MCHP) acquired Microsemi.
+400,2018-07-11,2018-07-05,date=,4,882,886,VC,Visteon,pura,,631,128.68,361904.15,5.54,23.77,False,False,tenuto,AltaGas Ltd. (TSX:ALA) acquired WGL Holdings.
+400,2018-08-01,2018-07-26,date=,4,897,901,WWE,World Wrestling Entertainment,pura,,646,83.84,1196477.7,2.37,12.74,False,False,tenuto,S&P 500 constituent Welltower Inc. (NYSE:WELL) acquired Quality Care Properties.
+400,2018-08-20,2018-08-14,date=,4,910,914,ERI,Eldorado Resorts,pura,,659,43.8,688250.8,8.91,28.52,False,False,tenuto,Francisco Partners acquired VeriFone Systems.
+400,2018-08-22,2018-08-14,date=,6,910,916,ADNT,Adient,pura,,450,42.65,1406331.6,4.04,23.04,False,False,tenuto,S&P 500 constituent ProLogis Inc. acquired DCT Industrial Trust.
+400,2018-09-04,2018-08-28,date=,4,920,924,VAC,Marriott Vacations Worldwide,pura,,669,124.69,284323.75,2.47,41.85,False,False,tenuto,Marriott Vacations Worldwide acquired ILG.
+400,2018-09-17,2018-09-11,date=,4,929,933,HQY,HealthEquity,pura,,678,97.32,548568.9,2.45,38.26,False,False,tenuto,"WellCare Health Plans, Inc. replaced XL Group (NYSE: XL) in the S&P 500."
+400,2018-09-18,2018-09-07,date=,7,927,934,WTW,Weight Watchers,pura,,676,66.85,1906467.25,1.68,5.99,True,True,tenuto,S&P 500 constituent Boeing acquired KLX.
+400,2018-09-20,2018-09-13,date=,5,931,936,RLGY,Realogy,pura,,680,19.81,1536039.25,8.31,25.34,False,False,tenuto,Greystar Real Estate Partners acquired Education Realty Trust.
+400,2018-10-10,2018-10-04,date=,4,946,950,PENN,Penn National Gaming,pura,,695,32.83,1192498.5,4.84,23.59,False,False,tenuto,S&P MidCap 400 constituent SYNNEX Corporation acquired Convergys.
+400,2018-10-11,2018-10-04,date=,5,946,951,ASGN,ASGN Inc.,pura,,695,75.65,452422.4,2.07,36.13,False,False,tenuto,Fortinet replaced Envision Healthcare Corp. in the S&P 500.
+400,2018-11-06,2018-11-13,indirizzo,-5,974,969,NSP,Insperity,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (-5),Insperity will replace LifePointHealth Inc.
+400,2018-11-12,2018-11-07,indirizzo,3,970,973,MTZ,MasTec,pura,,719,48.96,1354009.45,4.86,17.98,False,False,tenuto,United Natural Foods will replace MiMedx Group Inc. (NASD: MDXG) in the S&P Smal
+400,2018-11-13,2018-10-30,date=,10,964,974,EQT,EQT Corporation,migrazione_basso,500,713,32.87,4639635.85,2.98,30.1,False,False,tenuto,EQT replaced Jack Henry & Associates in the S&P MidCap 400.
+400,2018-11-13,2018-10-30,date=,10,964,974,ETRN,Equitrans Midstream,pura,,0,,,,,False,False,senza barre fino ad A,Equitrans Midstream Corp. was added to the S&P MidCap 400.
+400,2018-11-13,2018-10-30,date=,10,964,974,LGND,Ligand Pharmaceuticals,pura,,713,173.09,806650.4,1.14,0.84,False,False,tenuto,Keysight replaced CA Inc. in the S&P 500.
+400,2018-12-03,2018-11-26,indirizzo,5,982,987,CACI,CACI International,pura,,731,177.16,184604.45,1.73,46.92,False,False,tenuto,CACI International Inc. replaced Lamb Weston Holdings in the S&P MidCap 400.
+400,2018-12-03,2018-11-26,indirizzo,5,982,987,PEB,Pebblebrook Hotel Trust,pura,,731,35.94,1522329.55,3.43,22.97,False,False,tenuto,Pebblebrook Hotel Trust is acquiring LaSalle Hotel Properties.
+400,2018-12-03,2018-11-26,indirizzo,5,982,987,SRCL,Stericycle,migrazione_basso,500,731,46.15,1588038.3,1.46,23.55,False,False,tenuto,Stericycle replaced Energen Corp. (NYSE:EGN) in the S&P MidCap 400.
+400,2018-12-10,2018-12-04,indirizzo,3,988,991,OLED,Universal Display,pura,,737,91.75,891649.05,4.67,18.29,False,False,tenuto,Nabors Industries Ltd. (NYSE: NBR) will replace Sonic Corp. (NASD: SONC) in the 
+400,2018-12-12,2018-12-06,indirizzo,4,989,993,YELP,Yelp,pura,,738,34.41,4342861.55,2.24,9.92,False,False,tenuto,Gulfport Energy Corp.(NASD:GPOR) will replace OclaroInc. (NASD: OCLR) in the S&P
+400,2019-01-18,2019-01-15,indirizzo,3,1015,1018,GDOT,Green Dot,pura,,764,83.09,486044.4,3.03,31.27,False,False,tenuto,TeleflexInc.(NYSE:TFX) will replace PG&E Corp.(NYSE:PCG) in the S&P 500.
+400,2019-02-04,2019-01-29,indirizzo,4,1024,1028,CZR,Caesars Entertainment,pura,,773,8.61,26033382.55,3.74,8.38,True,False,tenuto,Dril-Quip will replace Essendant Inc. (NASD:ESND) in the S&P SmallCap 600.
+400,2019-02-06,2019-01-31,indirizzo,4,1026,1030,BRX,Brixmor Property Group,pura,,775,17.13,2645362.3,6.21,33.82,False,False,tenuto,CenterPoint Energy Inc. (NYSE:CNP)is acquiring Vectren.
+400,2019-02-21,2019-02-14,indirizzo,4,1036,1040,AMED,Amedisys,pura,,785,138.73,315828.65,2.35,30.45,False,False,tenuto,Apollo Global Management (NYSE: APO) is acquiring Aspen Insurance Holdings.
+400,2019-02-27,2019-02-21,indirizzo,4,1040,1044,GT,Goodyear Tire & Rubber,migrazione_basso,500,789,19.17,5496278.85,0.9,20.16,False,False,tenuto,The Goodyear Tire & Rubber will replace Wabtec in the S&P MidCap 400.
+400,2019-03-18,2019-03-08,indirizzo,6,1051,1057,CFX,Colfax,pura,,800,26.17,1585770.85,3.71,20.6,False,False,tenuto,Colfax Corp. (NYSE:CFX) will replace and Big Lots Inc. (NYSE:BIG) in the S&P Mid
+400,2019-03-18,2019-03-08,indirizzo,6,1051,1057,NGVT,Ingevity,pura,,708,110.4,334823.4,0.71,41.96,False,False,tenuto,TransDigm Group Inc. (NYSE:TDG) is acquiring Esterline Technologies.
+400,2019-03-18,2019-03-08,indirizzo,6,1051,1057,XPO,"XPO, Inc.",pura,,800,46.2,4304165.8,2.08,8.2,False,False,tenuto,Diamond Offshore Drilling will replace Maiden Holding Ltd. (NASD:MHLD) in the S&
+400,2019-03-22,2019-03-18,indirizzo,4,1057,1061,FFIN,First Financial,pura,,806,61.58,351546.5,4.75,61.59,False,False,tenuto,Fifth Third Bancorp (NASD: FITB) is acquiring MB Financial.
+400,2019-04-01,2019-03-26,indirizzo,4,1063,1067,TREX,"Trex Company, Inc.",pura,,812,62.53,519376.15,5.13,41.51,False,False,tenuto,Renesas Electronics Corp. acquired Integrated Device Technology.
+400,2019-04-03,2019-03-26,indirizzo,6,1063,1069,BHF,Brighthouse Financial,migrazione_basso,500,426,35.99,2143967.75,1.42,19.7,False,False,tenuto,Pitney Bowes will replace Carbo Ceramics Inc. (NYSE:CRR) in the S&P SmallCap 600
+400,2019-04-11,2019-04-04,indirizzo,5,1070,1075,PSB,PS Business Parks,pura,,819,156.64,101579.65,5.38,64.66,False,False,tenuto,S&P MidCap 400 constituent Ensco plc (NYSE:ESV) is acquiring Rowan Companies.
+400,2019-04-11,2019-04-04,indirizzo,5,1070,1075,SMTC,Semtech,pura,,819,54.58,787925.05,2.67,31.35,False,False,tenuto,CommScope Holding Company Inc.(NASD:COMM) acquired ARRIS International.
+400,2019-05-07,2019-05-01,indirizzo,4,1088,1092,EGP,EastGroup Properties,pura,,837,115.0,216975.7,3.54,57.52,False,False,tenuto,Hellman & Friedman acquired Ultimate Software Group.
+400,2019-06-04,2019-05-30,indirizzo,3,1108,1111,FLR,Fluor,migrazione_basso,500,857,28.76,3821596.55,1.39,18.67,False,False,tenuto,Fluor has a market capitalization more representative of the mid-cap market spac
+400,2019-06-07,2019-06-03,indirizzo,4,1110,1114,MAT,Mattel,migrazione_basso,500,859,9.65,8151331.25,3.06,21.12,False,False,tenuto,Amcor Limited (ASX: AMC) is merging with Bemis.
+400,2019-07-01,2019-06-24,indirizzo,5,1125,1130,AAXN,Axon Enterprise,pura,,874,73.21,1036153.75,2.13,17.21,False,False,tenuto,MarketAxess Holdings Inc. (NASD:MKTX) will replace L3 Technologies Inc. (NYSE:LL
+400,2019-07-09,2019-07-01,indirizzo,5,1130,1135,SRC,Spirit Realty,pura,,879,42.35,1106142.35,4.33,26.51,False,False,tenuto,Market capitalization
+400,2019-08-01,2019-07-25,indirizzo,5,1147,1152,TTEK,Tetra Tech,pura,,896,85.05,369760.0,3.45,48.74,False,False,tenuto,Chemical Financial Corp. (NASD: CHFC) acquired TCF Financial Corporation and was
+400,2019-08-09,2019-08-01,indirizzo,6,1152,1158,FL,Foot Locker,migrazione_basso,500,901,39.34,2890467.65,1.56,14.65,False,False,tenuto,Market capitalization
+400,2019-08-09,2019-08-01,indirizzo,6,1152,1158,GRUB,Grubhub,pura,,901,66.57,2417804.55,3.77,16.27,True,True,tenuto,Market capitalization
+400,2019-09-18,2019-09-12,indirizzo,4,1181,1185,PK,Park Hotels & Resorts,pura,,677,25.34,2094678.2,3.84,36.11,False,False,tenuto,Market capitalization changes.
+400,2019-09-23,2019-09-06,indirizzo,11,1177,1188,AM,Antero Midstream,pura,,590,6.68,6430763.0,3.29,14.63,False,False,tenuto,Market capitalization changes
+400,2019-09-23,2019-09-06,indirizzo,11,1177,1188,ETSY,Etsy,pura,,926,47.98,2289661.35,2.56,15.7,False,False,tenuto,Market capitalization changes
+400,2019-09-23,2019-09-06,indirizzo,11,1177,1188,FCFS,FirstCash,pura,,759,99.22,156169.25,3.74,72.76,False,False,tenuto,Market capitalization changes
+400,2019-09-23,2019-09-06,indirizzo,11,1177,1188,KAR,KAR Auction Services,pura,,926,25.92,2184360.3,2.65,20.11,False,False,tenuto,Market capitalization changes
+400,2019-09-23,2019-09-06,indirizzo,11,1177,1188,OC,Owens Corning,pura,,926,55.88,1501720.9,3.92,19.23,False,False,tenuto,Market capitalization changes
+400,2019-09-23,2019-09-06,indirizzo,11,1177,1188,PEN,"Penumbra, Inc.",pura,,926,131.82,354671.8,4.32,27.25,False,False,tenuto,Market capitalization changes
+400,2019-09-23,2019-09-06,indirizzo,11,1177,1188,PPC,Pilgrim's Pride,pura,,926,31.29,889782.45,2.57,17.23,False,False,tenuto,Market capitalization changes
+400,2019-09-23,2019-09-06,indirizzo,11,1177,1188,RGEN,Repligen,pura,,926,93.03,535021.5,2.98,23.99,False,False,tenuto,Market capitalization changes
+400,2019-09-23,2019-09-06,indirizzo,11,1177,1188,SIGI,Selective Insurance Group Inc.,pura,,926,78.77,251761.35,3.35,60.7,False,False,tenuto,Market capitalization changes
+400,2019-09-26,2019-09-20,indirizzo,4,1187,1191,IIVI,II-VI,pura,,936,39.04,915048.35,3.94,31.46,False,False,tenuto,Market capitalization changes.
+400,2019-09-26,2019-09-20,indirizzo,4,1187,1191,JEF,Jefferies Financial Group,migrazione_basso,500,936,19.46,1734680.7,2.97,56.1,False,False,tenuto,Market capitalization changes.
+400,2019-10-03,2019-09-26,indirizzo,5,1191,1196,NKTR,Nektar Therapeutics,migrazione_basso,500,940,17.56,3210105.75,2.26,21.89,False,False,tenuto,Market capitalization change.
+400,2019-10-08,2019-10-02,indirizzo,4,1195,1199,MRCY,Mercury Systems,pura,,944,77.44,424754.65,4.62,51.8,False,False,tenuto,Merck KGaAis acquiring Versum Materialsin a deal expected to be completed on or 
+400,2019-10-18,2019-10-14,indirizzo,4,1203,1207,SEDG,SolarEdge,pura,,952,89.105,1104624.1,2.65,17.22,False,False,tenuto,NASCAR Holdings Inc. acquired International Speedway.
+400,2019-10-24,2019-10-24,indirizzo,0,1211,1211,FCN,FTI Consulting,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),Dassault Systèmes SA is acquiring Medidata Solutions in a transaction expected t
+400,2019-10-30,2019-10-30,indirizzo,0,1215,1215,BJ,BJ's Wholesale Club,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),Market capitalization changes.
+400,2019-10-30,2019-10-30,indirizzo,0,1215,1215,CDAY,Ceridian,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),Market capitalization changes.
+400,2019-11-27,2019-11-27,indirizzo,0,1235,1235,RLI,RLI Corp.,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),S&P SmallCap 600 constituent RLI Corp. (NYSE:RLI) replaced W.R. Berkley.
+400,2019-12-02,2019-12-02,indirizzo,0,1237,1237,CCMP,Cabot Microelectronics,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),S&P SmallCap 600 constituent Cabot Microelectronics Corp. (NASD: CCMP) replaced 
+400,2019-12-10,2019-12-10,indirizzo,0,1243,1243,CHH,Choice Hotels,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),Choice Hotels International Inc. (NYSE: CHH) replaced Plantronics Inc. (NYSE: PL
+400,2019-12-13,2019-12-13,indirizzo,0,1246,1246,AMG,Affiliated Managers Group,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),Market capitalization changes.
+400,2019-12-13,2019-12-13,indirizzo,0,1246,1246,ARWR,Arrowhead Pharmaceuticals,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),Market capitalization changes.
+400,2019-12-13,2019-12-13,indirizzo,0,1246,1246,LEA,Lear Corp,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),Market capitalization changes.
+400,2019-12-13,2019-12-13,indirizzo,0,1246,1246,LOPE,Grand Canyon Education,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),Market capitalization changes.
+400,2019-12-13,2019-12-13,indirizzo,0,1246,1246,MAC,Macerich Co.,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),Market capitalization changes.
+400,2019-12-13,2019-12-13,indirizzo,0,1246,1246,TRIP,TripAdvisor,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),Market capitalization changes.
+400,2019-12-17,2019-12-17,indirizzo,0,1248,1248,COLM,Columbia Sportswear,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),Columbia Sportswear Company (NASD: COLM) replaced Uniti Group Inc. (NASD: UNIT).
+600,2019-12-17,2019-12-10,date=,5,1243,1248,PLT,Plantronics,pura,,992,22.92,705672.15,2.83,18.54,False,False,tenuto,PLT replaced VSI as Vitamin Shoppe was acquired by Franchise Group.
+600,2019-12-23,2019-12-13,date=,6,1246,1252,OAS,Oasis Petroleum,pura,,995,2.68,11195179.6,,,False,False,chiusura sotto 5 $,OAS replaced UNIT which was no longer representative of the small-cap market spa
+600,2019-12-23,2019-12-13,date=,6,1246,1252,SWN,Southwestern Energy,pura,,995,1.99,22261186.25,,,False,False,chiusura sotto 5 $,SWN replaced FTR which was no longer representative of the small-cap market spac
+600,2019-12-23,2019-12-17,date=,4,1248,1252,UNIT,Uniti Group,pura,,997,7.59,2391619.05,4.44,24.93,False,False,tenuto,UNIT replaced CRZO as Carrizo Oil & Gas was acquired by Callon Petroleum Company
+400,2019-12-26,2019-12-26,indirizzo,0,1254,1254,RH,RH,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),S&P SmallCap 600 constituent RH (NYSE: RH) replaced Genesee & Wyoming Inc. (NYSE
+600,2020-01-02,2019-12-26,date=,4,1254,1258,FBM,Foundation Building Materials,pura,,724,18.91,364780.0,7.53,23.73,False,False,tenuto,FBM replaced RH which was no longer representative of the small-cap market space
+400,2020-01-21,2020-01-21,indirizzo,0,1270,1270,CIT,CIT Group,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),"CIT Group Inc. (NYSE:CIT) replaced Tanger Factory Outlet Centers, Inc. (NYSE:SKT"
+600,2020-01-27,2020-01-21,date=,4,1270,1274,SKT,Tanger Factory Outlet Centers,pura,,1019,15.93,4996364.85,1.42,6.62,False,False,tenuto,SKT replaced MDR which filed for Chapter 11 bankruptcy.
+400,2020-01-29,2020-01-29,indirizzo,0,1276,1276,DAR,Darling Ingredients,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),S&P SmallCap 600 constituent Darling Ingredients Inc. (NYSE: DAR) replaced Liber
+400,2020-01-31,2020-01-31,indirizzo,0,1278,1278,TMHC,Taylor Morrison,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),Taylor Morrison Home Corp. (NYSE: TMHC) replaced Green Dot Corp. (NYSE: GDOT).
+600,2020-02-04,2020-01-29,date=,4,1276,1280,RUN,Sunrun,pura,,1025,16.95,1653544.85,5.95,20.86,False,False,tenuto,RUN replaced DAR which was no longer representative of the small-cap market spac
+600,2020-02-06,2020-01-31,date=,4,1278,1282,GDOT,Green Dot Corporation,pura,,1027,30.08,1144402.6,4.27,14.31,False,False,tenuto,GDOT replaced WLH as William Lyon Homes was acquired by Taylor Morrison.
+400,2020-02-07,2020-02-07,indirizzo,0,1283,1283,GNRC,Generac Holdings,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),Generac Holdings Inc. (NYSE:GNRC) replaced Alexander & Baldwin Inc. (NYSE:ALEX).
+600,2020-02-13,2020-02-07,date=,4,1283,1287,ALEX,Alexander & Baldwin,pura,,1032,21.51,328460.6,5.98,69.34,False,False,tenuto,ALEX replaced DPLO as Diplomat Pharmacy was acquired by UnitedHealth Group.
+600,2020-02-13,2020-02-07,date=,4,1283,1287,CRMT,America's Car-Mart,pura,,1032,106.78,51269.8,,,False,False,volume medio sotto 100.000,CRMT replaced CRCM as Care.com was acquired by IAC.
+400,2020-02-27,2020-02-27,indirizzo,0,1296,1296,XEC,Cimarex Energy,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),Market capitalization change.
+400,2020-04-13,2020-04-13,indirizzo,0,1327,1327,LHCG,LHC Group,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),S&P SmallCap 600 constituent LHC Group Inc. (NASD: LHCG) replaced Cypress Semico
+600,2020-04-17,2020-04-13,date=,4,1327,1331,YETI,YETI Holdings,pura,,367,22.25,2099049.85,2.55,7.86,False,False,tenuto,YETI replaced LHCG which was no longer representative of the small-cap market sp
+400,2020-04-27,2020-04-27,indirizzo,0,1337,1337,ENPH,Enphase Energy,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),S&P 400 to S&P 600 moves
+400,2020-04-27,2020-04-27,indirizzo,0,1337,1337,PCTY,Paylocity Holding,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),S&P 400 to S&P 600 moves
+600,2020-05-01,2020-04-27,date=,4,1337,1341,CLB,Core Laboratories,pura,,1086,15.51,1691672.85,1.7,9.33,False,False,tenuto,CLB replaced AKRX which filed for Chapter 11 bankruptcy.
+600,2020-05-01,2020-04-27,date=,4,1337,1341,MDP,Meredith Corporation,pura,,1086,12.51,1623916.05,1.89,10.62,False,False,tenuto,MDP replaced DO which filed for Chapter 11 bankruptcy.
+400,2020-05-06,2020-05-06,indirizzo,0,1344,1344,STOR,Store Capital,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),STORE Capital Corp. (NYSE:STOR) replaced Domino's Pizza.
+600,2020-05-12,2020-05-06,date=,4,1344,1348,CPRI,Capri Holdings,migrazione_basso,500,1093,13.24,5071268.1,1.33,13.68,False,False,tenuto,CPRI replaced ACOR which was no longer representative of the small-cap market sp
+400,2020-05-18,2020-05-18,indirizzo,0,1352,1352,DOC,Physicians Realty Trust,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),Physicians Realty Trust replaced West Pharmaceutical Services.
+600,2020-05-22,2020-05-18,date=,4,1352,1356,HP,Helmerich & Payne,migrazione_basso,500,1101,19.26,4802412.85,1.08,14.19,False,False,tenuto,HP replaced JCP which filed for Chapter 11 bankruptcy.
+400,2020-05-26,2020-05-26,indirizzo,0,1357,1357,ESNT,Essent Group Ltd,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),Essent Group Ltd. (NYSE:ESNT) replaced Patterson-UTI Energy Inc. (NASD:PTEN).
+400,2020-05-27,2020-05-27,indirizzo,0,1358,1358,HPP,Hudson Pacific Properties,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),Hudson Pacific Properties Inc. (NYSE:HPP) replaced Diversified Healthcare Trust 
+600,2020-06-01,2020-05-26,date=,4,1357,1361,CHRS,Coherus Biosciences,pura,,1106,16.96,1316876.1,5.25,18.3,False,False,tenuto,CHRS replaced OPB as Opus Bank was acquired by Pacific Premier Bancorp.
+600,2020-06-01,2020-05-27,date=,3,1358,1361,DHC,Diversified Healthcare Trust,pura,,982,3.22,2343091.3,,,False,False,chiusura sotto 5 $,DHC replaced FG as FGL Holdings was acquired by Fidelity National Financial.
+600,2020-06-01,2020-05-27,date=,3,1358,1361,PLMR,Palomar Holdings,pura,,280,65.51,252651.35,6.23,26.18,False,False,tenuto,PLMR replaced LXU which was no longer representative of the small-cap market spa
+600,2020-06-01,2020-05-26,date=,4,1357,1361,PTEN,Patterson-UTI Energy,pura,,1106,3.885,7283744.8,,,False,False,chiusura sotto 5 $,PTEN replaced NE which was no longer representative of the small-cap market spac
+600,2020-06-01,2020-05-27,date=,3,1358,1361,SLP,Simulations Plus,pura,,1107,39.5,130732.5,11.86,41.81,False,False,tenuto,SLP replaced TIVO as TiVo Inc. was acquired by Xperi.
+400,2020-06-22,2020-06-12,indirizzo,6,1370,1376,ADS,Alliance Data Systems,migrazione_basso,500,1119,52.09,2235538.4,1.06,6.34,False,False,tenuto,Market capitalization changes
+400,2020-06-22,2020-06-12,indirizzo,6,1370,1376,GBCI,Glacier Bancorp,migrazione_alto,600,1119,39.3,586187.45,3.61,41.76,False,False,tenuto,Market capitalization changes
+400,2020-06-22,2020-06-12,indirizzo,6,1370,1376,HOG,Harley-Davidson,migrazione_basso,500,1119,25.08,6221104.3,1.33,9.35,False,False,tenuto,Market capitalization changes
+400,2020-06-22,2020-06-12,indirizzo,6,1370,1376,HXL,Hexcel,pura,,1119,42.65,1781899.1,2.23,11.75,False,False,tenuto,Market capitalization changes
+400,2020-06-22,2020-06-12,indirizzo,6,1370,1376,JWN,Nordstrom,migrazione_basso,500,1119,17.63,11801956.65,0.86,3.44,False,False,tenuto,Market capitalization changes
+400,2020-06-22,2020-06-12,indirizzo,6,1370,1376,MIDD,Middleby Corporation,pura,,1119,73.36,1680719.5,2.76,9.62,False,False,tenuto,Market capitalization changes
+400,2020-06-22,2020-06-12,indirizzo,6,1370,1376,QDEL,Quidel Corp,pura,,1119,171.8,1055278.95,2.94,10.5,False,False,tenuto,Market capitalization changes
+400,2020-06-22,2020-06-12,indirizzo,6,1370,1376,QLYS,Qualys Inc,migrazione_alto,600,1119,103.11,518323.3,1.95,19.62,False,False,tenuto,Market capitalization changes
+400,2020-06-22,2020-06-12,indirizzo,6,1370,1376,STRA,Strategic Education,migrazione_alto,600,1119,161.61,122501.4,3.84,46.91,False,False,tenuto,Market capitalization changes
+400,2020-06-22,2020-06-12,indirizzo,6,1370,1376,UNVR,Univar Solutions,pura,,1119,16.36,2582735.8,3.83,14.6,False,False,tenuto,Market capitalization changes
+600,2020-06-22,2020-06-12,date=,6,1370,1376,BBBY,Bed Bath & Beyond,migrazione_basso,400,1119,8.1,12362741.25,1.25,4.57,False,False,tenuto,BBBY replaced STRA which was no longer representative of the small-cap market sp
+600,2020-06-22,2020-06-12,date=,6,1370,1376,BSIG,BrightSphere Investment Group,pura,,1119,9.12,454992.05,9.47,44.29,False,False,tenuto,BSIG replaced TTI which was no longer representative of the small-cap market spa
+600,2020-06-22,2020-06-12,date=,6,1370,1376,CAKE,Cheesecake Factory,migrazione_basso,400,1119,24.23,4635273.7,1.05,3.79,False,False,tenuto,CAKE replaced CBL which was no longer representative of the small-cap market spa
+600,2020-06-22,2020-06-12,date=,6,1370,1376,DNOW,NOW Inc.,migrazione_basso,400,1119,8.41,1242861.35,3.27,26.69,False,False,tenuto,DNOW replaced TLRD which was no longer representative of the small-cap market sp
+600,2020-06-22,2020-06-12,date=,6,1370,1376,MDRX,Allscripts Healthcare Solutions,migrazione_basso,400,1119,6.08,2076885.25,3.35,27.67,False,True,tenuto,MDRX replaced GBCI which was no longer representative of the small-cap market sp
+600,2020-06-22,2020-06-12,date=,6,1370,1376,MTDR,Matador Resources,migrazione_basso,400,1119,9.57,5427690.7,1.27,6.76,False,False,tenuto,MTDR replaced QLYS which was no longer representative of the small-cap market sp
+600,2020-06-22,2020-06-12,date=,6,1370,1376,REZI,Resideo Technologies,migrazione_basso,400,408,9.5,1697895.6,2.7,21.96,False,False,tenuto,REZI replaced HPR which was no longer representative of the small-cap market spa
+400,2020-06-25,2020-06-22,date=,3,1376,1379,GO,Grocery Outlet,pura,,254,35.44,1427141.25,5.2,15.28,False,False,tenuto,Market capitalization change.
+600,2020-06-25,2020-06-22,date=,3,1376,1379,EAT,Brinker International,migrazione_basso,400,1125,22.83,3597632.75,1.39,4.65,False,False,tenuto,EAT replaced AXE as Anixter International was acquired by WESCO International.
+400,2020-06-30,2020-06-24,date=,4,1378,1382,BLD,TopBuild Corp.,migrazione_alto,600,1127,121.27,443841.65,3.13,27.21,False,False,tenuto,Apollo Global Management acquired Tech Data.
+600,2020-06-30,2020-06-24,date=,4,1378,1382,BDN,Brandywine Realty Trust,pura,,1127,9.86,2492699.2,5.65,28.27,False,False,tenuto,BDN replaced BGG which was no longer representative of the small-cap market spac
+600,2020-06-30,2020-06-24,date=,4,1378,1382,RPAI,Retail Properties of America Inc.,pura,,1127,6.41,2889255.65,6.57,30.23,False,False,tenuto,RPAI replaced BLD which was no longer representative of the small-cap market spa
+400,2020-07-24,2020-07-20,date=,4,1395,1399,EBS,Emergent BioSolutions,migrazione_alto,600,1144,102.06,698246.35,3.38,23.67,False,False,tenuto,S&P MidCap 400 constituent Eldorado Resorts (NASD:ERI) acquired Caesars Entertai
+600,2020-07-24,2020-07-20,date=,4,1395,1399,FHB,First Hawaiian Bank,pura,,996,15.53,1241479.2,6.31,34.78,False,False,tenuto,FHB replaced EBS which was no longer representative of the small-cap market spac
+400,2020-08-03,2020-07-28,date=,4,1401,1405,IAA,"IAA, Inc.",pura,,273,39.67,1149318.5,7.21,33.54,False,False,tenuto,Market capitalization change.
+400,2020-08-03,2020-07-28,date=,4,1401,1405,REXR,Rexford Industrial Realty,pura,,1150,43.21,1106741.5,4.19,30.51,False,False,tenuto,Market capitalization change.
+400,2020-08-03,2020-07-28,date=,4,1401,1405,RUN,Sunrun,migrazione_alto,600,1150,40.46,6387549.25,1.69,5.15,False,False,tenuto,S&P 500 constituent Franklin Resources acquired Legg Mason.
+600,2020-08-03,2020-07-28,date=,4,1401,1405,BANF,BancFirst,pura,,1150,39.08,94485.8,,,False,False,volume medio sotto 100.000,BANF replaced RUN which was no longer representative of the small-cap market spa
+600,2020-08-03,2020-07-28,date=,4,1401,1405,CRS,Carpenter Technology,migrazione_basso,400,1150,22.07,471336.0,4.56,34.94,False,False,tenuto,CRS replaced CDR which was no longer representative of the small-cap market spac
+600,2020-08-03,2020-07-28,date=,4,1401,1405,DLX,Deluxe Corporation,migrazione_basso,400,1150,20.73,469123.9,3.35,29.09,False,False,tenuto,DLX replaced EE as El Paso Electric was acquired.
+400,2020-08-17,2020-08-11,date=,4,1411,1415,BLDR,Builders FirstSource,pura,,1160,27.06,1245281.05,7.36,28.89,False,False,tenuto,Market capitalization change.
+600,2020-08-17,2020-08-11,date=,4,1411,1415,CXW,CoreCivic,migrazione_basso,400,1160,9.16,1334442.4,5.32,32.96,False,False,tenuto,CXW replaced VAL which was no longer representative of the small-cap market spac
+600,2020-08-17,2020-08-11,date=,4,1411,1415,FBK,FB Financial,pura,,982,28.61,179906.05,7.98,46.22,False,False,tenuto,FBK replaced FSB as Franklin Financial Network was acquired by FB Financial
+400,2020-09-01,2020-08-25,date=,5,1421,1426,LAD,Lithia Motors,migrazione_alto,600,1170,266.74,319621.9,2.97,25.8,False,False,tenuto,Francisco Partners and Elliott Management acquired LogMeIn.
+600,2020-09-01,2020-08-25,date=,5,1421,1426,BKU,BankUnited,pura,,1170,22.97,747465.85,10.31,51.78,False,False,tenuto,BKU replaced LAD which replaced LogMeIn in the S&P 400 after it was acquired by 
+600,2020-09-01,2020-08-25,date=,5,1421,1426,TRUP,Trupanion,pura,,1170,57.32,682526.15,5.27,20.05,False,False,tenuto,TRUP replaced REI which was no longer representative of the small-cap market spa
+400,2020-09-21,2020-09-04,date=,10,1429,1439,COTY,Coty,migrazione_basso,500,1178,3.87,10527906.7,,,False,False,chiusura sotto 5 $,Market capitalization change.
+400,2020-09-21,2020-09-04,date=,10,1429,1439,FOXF,Fox Factory,migrazione_alto,600,1178,88.28,337861.9,3.65,46.91,False,False,tenuto,Market capitalization change.
+400,2020-09-21,2020-09-04,date=,10,1429,1439,HRB,H&R Block,migrazione_basso,500,1178,15.15,2852268.3,2.57,28.44,False,False,tenuto,Market capitalization change.
+400,2020-09-21,2020-09-04,date=,10,1429,1439,JAZZ,Jazz Pharmaceuticals,pura,,1178,131.7,608586.65,3.51,23.66,False,False,tenuto,Market capitalization change.
+400,2020-09-21,2020-09-04,date=,10,1429,1439,KSS,Kohl's,migrazione_basso,500,1178,22.25,10943640.1,1.2,5.58,False,False,tenuto,Market capitalization change.
+400,2020-09-21,2020-09-04,date=,10,1429,1439,MEDP,Medpace,migrazione_alto,600,1025,120.18,288865.8,3.05,33.73,False,False,tenuto,Market capitalization change.
+400,2020-09-21,2020-09-04,date=,10,1429,1439,WING,Wingstop,migrazione_alto,600,1178,142.87,477898.45,2.76,22.91,False,False,tenuto,Market capitalization change.
+600,2020-09-21,2020-09-04,date=,10,1429,1439,ATI,Allegheny Technologies,migrazione_basso,400,1178,8.99,2160602.6,1.62,19.85,False,True,tenuto,MEDP was moved from the S&P 600 to the S&P 400 replacing ATI which was moved fro
+600,2020-09-21,2020-09-04,date=,10,1429,1439,CLI,Mack-Cali Realty Corp.,migrazione_basso,400,1178,13.23,761913.8,4.42,39.87,False,False,tenuto,FOXF was moved from the S&P 600 to the S&P 400 replacing CLI which was moved fro
+600,2020-09-21,2020-09-04,date=,10,1429,1439,COOP,Mr. Cooper Group,pura,,1178,18.36,914246.6,4.86,26.35,False,False,tenuto,COOP replaced EXPR which was no longer representative of the small-cap market sp
+600,2020-09-21,2020-09-04,date=,10,1429,1439,PBF,PBF Energy,migrazione_basso,400,1178,8.3,3956480.95,1.39,9.11,False,False,tenuto,WING was moved from the S&P 600 to the S&P 400 replacing PBF which was moved fro
+600,2020-09-21,2020-09-04,date=,10,1429,1439,RCM,R1 RCM,pura,,877,14.19,710429.15,7.05,57.15,False,False,tenuto,RCM replaced PEI which was no longer representative of the small-cap market spac
+600,2020-09-25,2020-09-21,date=,4,1439,1443,FLGT,Fulgent Genetics,pura,,1001,37.59,1234031.95,3.91,5.25,False,False,tenuto,FLGT replaced GTX which was no longer representative of the small-cap market spa
+600,2020-10-01,2020-09-25,date=,4,1443,1447,CPK,Chesapeake Utilities,pura,,1192,76.41,85674.55,,,False,False,volume medio sotto 100.000,CPK replaced MNTA after it was acquired by Johnson & Johnson.
+400,2020-10-05,2020-09-30,date=,3,1446,1449,SAIL,SailPoint Technologies,pura,,721,39.57,1355238.2,10.04,22.57,False,False,tenuto,Market capitalization change.
+600,2020-10-05,2020-09-30,date=,3,1446,1449,SBH,Sally Beauty Holdings,migrazione_basso,400,1195,8.69,1915951.55,5.11,28.65,False,False,tenuto,SBH moved down from the S&P 400 and replaced OAS which was no longer representat
+400,2020-10-07,2020-10-01,date=,4,1447,1451,NEOG,Neogen,migrazione_alto,600,1196,78.8,270341.05,10.52,88.32,False,False,tenuto,Market capitalization change.
+400,2020-10-07,2020-10-01,date=,4,1447,1451,SSD,Simpson Manufacturing,migrazione_alto,600,1196,97.37,285519.25,6.06,66.85,False,False,tenuto,S&P 500 constituent BorgWarner acquired Delphi Technologies.
+600,2020-10-07,2020-10-01,date=,4,1447,1451,AGO,Assured Guaranty,pura,,1196,21.94,1069082.35,4.79,28.34,False,False,tenuto,AGO replaced SSD which replaced Delphi Technologies in the S&P 400 after it was 
+600,2020-10-07,2020-10-01,date=,4,1447,1451,CFFN,Capitol Federal Savings Bank,pura,,1196,9.32,856661.7,12.15,65.17,False,False,tenuto,CFFN replaced NEOG which replaced Pool Corp. in the S&P 400 after it was moved t
+600,2020-10-07,2020-10-01,date=,4,1447,1451,RNST,Renasant Corp.,pura,,1196,23.01,374560.3,12.63,60.41,False,False,tenuto,RNST replaced NR which was no longer representative of the small-cap market spac
+400,2020-11-13,2020-11-05,date=,6,1472,1478,HALO,Halozyme,pura,,1221,32.92,2029898.2,4.16,18.85,False,False,tenuto,Market capitalization change.
+400,2020-11-13,2020-11-05,date=,6,1472,1478,MTG,MGIC Investment Corporation,pura,,1221,10.24,4815509.5,4.61,20.22,False,False,tenuto,Market capitalization change.
+600,2020-11-13,2020-11-05,date=,6,1472,1478,FBNC,First Bancorp,pura,,1221,24.42,138699.75,12.6,72.75,False,False,tenuto,FBNC replaced AMAG after it was acquired by Covis Group.
+600,2020-11-13,2020-11-05,date=,6,1472,1478,GEO,GEO Group,migrazione_basso,400,1221,8.16,3544166.8,3.03,12.96,False,False,tenuto,GEO moved down from the S&P 400 and replaced GPOR which was no longer representa
+600,2020-11-13,2020-11-05,date=,6,1472,1478,MD,Mednax,migrazione_basso,400,1221,14.04,938132.05,4.9,35.37,False,True,tenuto,MD moved down from the S&P 400 and replaced WPG which was no longer representati
+400,2020-12-01,2020-12-01,indirizzo (dopo date=),0,1489,1489,CNXC,Concentrix,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),S&P MidCap 400 constituent SYNNEX Corp. spun off Concentrix.
+600,2020-12-02,2020-12-01,indirizzo (dopo date=),1,1489,1490,AAN,"The Aaron's Company, Inc.",pura,,0,,,,,False,False,societa' nata da scorporo senza 20 sedute proprie prima di A (spin),"AAN was spun off from S&P 400 parent Aaron's Holding Company, Inc. () and moved "
+600,2020-12-02,2020-12-01,indirizzo (dopo date=),1,1489,1490,AMCX,AMC Networks,migrazione_basso,400,1238,32.36,1860575.3,0.56,7.78,False,False,tenuto,AMCX moved down from the S&P 400 and replaced RRD which was no longer representa
+400,2020-12-21,2020-12-11,date=,6,1497,1503,AIRC,Apartment Income REIT,pura,,0,,,,,False,False,senza barre fino ad A,Inspire Brands acquired Dunkin' Brands Group.
+400,2020-12-29,2020-12-21,date=,5,1503,1508,KNSL,Kinsale Capital Group,migrazione_alto,600,1109,249.11,158782.45,5.45,45.57,False,False,tenuto,S&P 500/100 constituent Simon Property Group acquired Taubman Centers.
+600,2020-12-29,2020-12-21,date=,5,1503,1508,SMPL,The Simply Good Foods Co.,pura,,1075,25.81,896581.25,7.59,40.58,False,False,tenuto,SMPL replaced KNSL which replaced Taubman Centers in the S&P 400 after it was ac
+400,2021-01-07,2020-12-30,date=,5,1509,1514,BRKS,Brooks Automation,migrazione_alto,600,1258,73.72,556531.55,5.3,48.94,False,False,tenuto,S&P 500 constituent Devon Energy acquired WPX Energy.
+400,2021-01-07,2020-12-30,date=,5,1509,1514,CPRI,Capri Holdings,migrazione_alto,600,1258,43.75,2490018.95,3.12,23.78,False,False,tenuto,Market capitalization change.
+600,2021-01-07,2020-12-30,date=,5,1509,1514,CELH,Celsius Holdings,pura,,908,44.42,950023.25,4.03,11.73,False,False,tenuto,CELH replaced CPRI which replaced Enphase Energy in the S&P 400 after it was mov
+600,2021-01-07,2020-12-30,date=,5,1509,1514,ELF,"e.l.f. Beauty, Inc.",pura,,1076,23.45,563843.4,8.38,29.47,False,False,tenuto,ELF replaced BRKS which replaced WPX Energy in the S&P 400 after it was acquired
+400,2021-01-21,2021-01-15,date=,3,1520,1523,YETI,Yeti Holdings,migrazione_alto,600,560,74.01,796192.9,5.27,34.5,False,False,tenuto,Trimble Inc. replaced Concho Resources in the S&P 500.
+600,2021-01-21,2021-01-15,date=,3,1520,1523,HTH,Hilltop Holdings Inc.,pura,,1269,28.43,529755.55,11.52,58.06,False,False,tenuto,HTH replaced YETI which replaced Trimble Inc. in the S&P 400 after it was moved 
+400,2021-01-29,2021-01-25,date=,4,1525,1529,STAA,STAAR Surgical,pura,,1274,89.77,508824.35,7.5,31.38,False,False,tenuto,Market capitalization change.
+600,2021-01-29,2021-01-25,date=,4,1525,1529,PBH,Prestige Consumer Healthcare,migrazione_basso,400,1274,39.27,353682.0,8.19,43.61,False,False,tenuto,FBM was acquired by American Securities LLC. PBH was moved from the S&P 400 to r
+600,2021-02-10,2021-02-02,date=,6,1531,1537,ISBC,"Investors Bancorp, Inc.",pura,,1280,11.73,2691597.3,7.08,32.28,False,False,tenuto,ISBC replaced BEAT after it was acquired by multinational comglomerate Koninklij
+400,2021-02-12,2021-02-08,date=,4,1535,1539,IRDM,Iridium Communications,migrazione_alto,600,1284,54.37,1228148.7,3.5,28.33,False,False,tenuto,Monolithic Power Systems replaced TechnipFMC in the S&P 500.
+600,2021-02-12,2021-02-08,date=,4,1535,1539,COLL,Collegium Pharmaceutical,pura,,1284,23.7,393165.7,9.73,37.14,False,False,tenuto,COLL replaced IRDM which replaced Monolithic Power Systems in the S&P 400 after 
+400,2021-02-16,2021-02-10,date=,3,1537,1540,AMKR,Amkor Technology,pura,,1286,18.81,1460871.85,8.76,29.09,False,False,tenuto,Market capitalization change.
+600,2021-02-16,2021-02-10,date=,3,1537,1540,HNI,HNI Corporation,migrazione_basso,400,1286,34.21,221491.65,6.04,56.3,False,False,tenuto,VRTU was acquired by Baring Private Equity Asia. HNI was moved from the S&P 400 
+400,2021-03-01,2021-02-23,date=,4,1545,1549,CLF,Cleveland-Cliffs,migrazione_alto,600,1294,16.83,19214716.45,1.88,11.0,False,False,tenuto,S&P 500/100 constituent Morgan Stanley acquired Eaton Vance.
+600,2021-03-01,2021-02-23,date=,4,1545,1549,WSFS,WSFS Financial,pura,,1294,46.72,249278.1,15.4,83.18,False,False,tenuto,WSFS replaced CLF which replaced Eaton Vance in the S&P 400 after it was acquire
+400,2021-03-22,2021-03-12,date=,6,1558,1564,FLS,Flowserve,migrazione_basso,500,1307,41.4,1444999.9,1.1,25.88,False,False,tenuto,Market capitalization change.
+400,2021-03-22,2021-03-12,date=,6,1558,1564,SLG,SL Green Realty,migrazione_basso,500,1307,77.76,1569916.1,0.72,13.29,False,False,tenuto,Market capitalization change.
+400,2021-03-22,2021-03-12,date=,6,1558,1564,VNT,Vontier,migrazione_basso,500,106,31.08,1959004.65,2.24,24.24,False,False,tenuto,Market capitalization change.
+400,2021-03-22,2021-03-12,date=,6,1558,1564,XRX,Xerox,migrazione_basso,500,1307,26.91,2527718.8,1.18,24.13,False,False,tenuto,Market capitalization change.
+600,2021-03-22,2021-03-12,date=,6,1558,1564,EPC,Edgewell Personal Care,migrazione_basso,400,1307,35.68,708270.25,2.79,23.96,False,False,tenuto,EPC moved down from the S&P 400 and replaced EXTN which was no longer representa
+600,2021-03-22,2021-03-17,date=,3,1561,1564,VCEL,Vericel,pura,,1310,46.78,699924.3,7.53,27.19,False,False,tenuto,VCEL replaced QEP after it was acquired by Diamondback Energy.
+400,2021-03-30,2021-03-24,date=,4,1566,1570,NBIX,Neurocrine Biosciences,pura,,1315,87.57,1037780.3,6.05,26.43,False,False,tenuto,Market capitalization change.
+600,2021-03-30,2021-03-24,date=,4,1566,1570,OI,O-I Glass,migrazione_basso,400,1315,11.94,1589170.7,6.37,33.36,False,False,tenuto,HMSY was acquired by Veritas Capital. OI was moved from the S&P 400 to replace i
+600,2021-04-08,2021-04-05,date=,3,1573,1576,CARA,Cara Therapeutics,pura,,1322,23.82,511309.1,19.48,32.98,False,False,tenuto,CARA replaced MTSC after it was acquired by Amphenol Corp.
+400,2021-04-12,2021-04-06,date=,4,1574,1578,NVST,Envista Holdings,pura,,390,40.91,1286042.6,13.22,48.59,False,False,tenuto,Market capitalization change.
+600,2021-04-12,2021-04-06,date=,4,1574,1578,IDCC,InterDigital,migrazione_basso,400,1323,66.13,246916.15,8.69,31.11,False,False,tenuto,CKH was acquired by American Industrial Partners. IDCC was moved from the S&P 40
+600,2021-04-15,2021-04-12,date=,3,1578,1581,RILY,B. Riley Financial,pura,,1327,60.97,274076.55,13.18,31.98,False,False,tenuto,RILY replaced MIK after it was acquired by Apollo Global Management.
+400,2021-04-20,2021-04-15,date=,3,1581,1584,LSCC,Lattice Semiconductor,pura,,1330,51.15,1269036.8,12.32,28.22,False,False,tenuto,PTC replaced Varian Medical Systems in the S&P 500.
+400,2021-04-20,2021-04-15,date=,3,1581,1584,PGNY,Progyny Inc.,pura,,370,50.32,731842.75,6.79,10.72,False,False,tenuto,Market capitalization change.
+600,2021-04-20,2021-04-15,date=,3,1581,1584,UFS,Domtar Corp.,migrazione_basso,400,1330,37.7,694850.4,7.31,28.54,False,False,tenuto,EGOV was acquired component Tyler Technologies. UFS was moved from the S&P 400 t
+400,2021-05-03,2021-04-27,date=,4,1589,1593,G,Genpact,pura,,1338,45.03,960896.6,17.72,62.54,False,False,tenuto,Market capitalization change.
+600,2021-05-03,2021-04-27,date=,4,1589,1593,GNW,Genworth Financial,migrazione_basso,400,1338,3.82,5610251.7,,,False,False,chiusura sotto 5 $,GLUU was acquired by Electronic Arts. GNW was moved from the S&P 400 to replace 
+600,2021-05-03,2021-04-27,date=,4,1589,1593,UTL,Unitil Corporation,pura,,1338,49.95,49655.7,,,False,False,volume medio sotto 100.000,UTL replaced WDR after it was acquired by Macquarie Group.
+400,2021-05-07,2021-05-03,date=,4,1593,1597,RCM,R1 RCM,migrazione_alto,600,1041,27.17,599716.05,12.25,49.11,False,False,tenuto,Veritas Capital acquired Perspecta.
+600,2021-05-07,2021-05-03,date=,4,1593,1597,TBBK,"The Bancorp, Inc.",pura,,1342,22.08,333854.15,17.08,56.86,False,False,tenuto,TBBK replaced RCM which replaced Perspecta Inc. in the S&P 400 after it was acqu
+400,2021-05-14,2021-05-10,date=,4,1598,1602,NSA,National Storage Affiliates Trust,migrazione_alto,600,1347,45.74,500593.3,5.9,42.86,False,False,tenuto,Charles River Laboratories replaced FLIR Systems in the S&P 500.
+600,2021-05-14,2021-05-10,date=,4,1598,1602,EFC,Ellington Financial,pura,,1347,17.87,540946.85,7.98,30.99,False,False,tenuto,EFC replaced NSA which replaced Charles River Laboratories in the S&P 400 after 
+400,2021-05-17,2021-05-10,date=,5,1598,1603,AZPN,Aspen Technology,pura,,1347,128.06,514318.85,9.83,46.71,False,False,tenuto,Market capitalization change.
+600,2021-05-17,2021-05-10,date=,5,1598,1603,AVNS,Avanos Medical,migrazione_basso,400,1347,39.31,262837.7,8.21,44.05,False,False,tenuto,AEGN was acquired by New Mountain Capital. AVNS was moved from the S&P 400 to re
+600,2021-05-27,2021-05-24,date=,3,1608,1611,JYNT,The Joint Corp.,pura,,1357,58.17,139752.3,16.09,37.04,False,False,tenuto,JYNT replaced CUB after it was acquired by Veritas Capital.
+400,2021-06-02,2021-05-26,date=,4,1610,1614,CROX,Crocs,migrazione_alto,600,1359,107.45,1425254.65,2.61,12.92,False,False,tenuto,S&P 500 constituent STERIS plc acquired Cantel Medical.
+600,2021-06-02,2021-05-26,date=,4,1610,1614,ORGO,Organogenesis Holdings Inc.,pura,,1091,16.63,858901.2,8.9,27.49,False,False,tenuto,ORGO replaced CROX which replaced Cantel Medical Corporation in the S&P 400 afte
+400,2021-06-04,2021-05-27,date=,5,1611,1616,HFC,HollyFrontier,migrazione_basso,500,1360,33.0,3595629.1,6.36,20.82,False,False,tenuto,Market capitalization change.
+600,2021-06-04,2021-05-27,date=,5,1611,1616,SVC,Service Properties Trust,migrazione_basso,400,1235,11.59,1386504.2,4.54,35.41,False,False,tenuto,SVC moved down from the S&P 400 and replaced LCI which was no longer representat
+400,2021-06-09,2021-06-03,date=,4,1615,1619,ENV,Envestnet,pura,,1364,71.56,547282.4,9.87,28.62,False,False,tenuto,S&P 500 constituent Huntington Bancshares acquired TCF Financial Corporation.
+400,2021-06-09,2021-06-03,date=,4,1615,1619,TRGP,Targa Resources,pura,,1364,41.2,2356497.25,8.86,30.01,False,False,tenuto,Stone Point Capital and Insight Partners acquired CoreLogic.
+600,2021-06-10,2021-06-07,date=,3,1617,1620,SLQT,"SelectQuote, Inc.",pura,,263,19.56,1941522.0,6.34,12.35,False,False,tenuto,SLQT replaced CTB after it was acquired by Goodyear Tire and Rubber Company.
+400,2021-06-15,2021-06-10,date=,3,1620,1623,ELY,Callaway Golf,migrazione_alto,600,1369,35.26,3398454.9,3.8,9.1,False,False,tenuto,Just Eat Takeaway.com NV acquired GrubHub.
+600,2021-06-15,2021-06-10,date=,3,1620,1623,AMEH,"Apollo Medical Holdings, Inc.",pura,,881,40.21,208601.4,9.41,27.59,False,False,tenuto,AMEH replaced ELY which replaced Grubhub in the S&P 400 after it was acquired by
+600,2021-06-22,2021-06-16,date=,4,1624,1628,TWO,Two Harbors Investment Corp.,pura,,910,7.5,4467144.4,6.26,30.92,False,False,tenuto,TWO replaced CATM after it was acquired by NCR Corporation.
+400,2021-07-02,2021-06-28,date=,4,1632,1636,DTM,DT Midstream,pura,,0,,,,,False,False,senza barre fino ad A,ICON plc acquired PRA Health Sciences.
+400,2021-07-07,2021-07-01,date=,3,1635,1638,CRNC,Cerence,pura,,453,108.57,607796.5,8.3,22.26,False,False,tenuto,Market capitalization change.
+600,2021-07-07,2021-07-01,date=,3,1635,1638,ATGE,Adtalem Global Education,migrazione_basso,400,1384,36.69,417099.05,6.63,43.1,False,False,tenuto,ATGE moved down from the S&P 400 and replaced BPFH which was acquired by SVB Fin
+600,2021-07-15,2021-07-12,date=,3,1641,1644,MSEX,Middlesex Water Company,pura,,1390,85.22,256460.5,15.53,47.62,False,False,tenuto,MSEX replaced LMNX after it was acquired by DiaSorin.
+400,2021-08-02,2021-07-27,date=,4,1652,1656,GXO,GXO Logistics,pura,,0,,,,,False,False,senza barre fino ad A,"Spun off from XPO, Inc."
+600,2021-08-03,2021-07-27,date=,5,1652,1657,STRA,"Strategic Education, Inc.",migrazione_basso,400,1401,72.27,161851.85,9.61,50.78,False,False,tenuto,STRA moved down from the S&P 400 and replaced BELFB which was no longer represen
+400,2021-08-04,2021-07-27,date=,6,1652,1658,GME,GameStop,migrazione_alto,600,1401,178.54,2556846.3,1.64,8.21,False,False,tenuto,S&P 500 constituent Kimco Realty acquired Weingarten Realty.
+400,2021-08-04,2021-07-27,date=,6,1652,1658,VSCO,Victoria's Secret,pura,,0,,,,,False,False,senza barre fino ad A,S&P 500 constituent L Brands spun off Victoria's Secret.
+600,2021-08-04,2021-07-27,date=,6,1652,1658,INT,World Fuel Services,migrazione_basso,400,1401,30.04,410295.0,4.91,55.15,False,True,tenuto,INT moved down from the S&P 400 and replaced SPOK which was no longer representa
+600,2021-08-04,2021-07-27,date=,6,1652,1658,LKFN,Lakeland Financial Corp.,pura,,1401,59.32,97549.1,,,False,False,volume medio sotto 100.000,LKFN replaced GME which replaced Weingarten Realty Investors in the S&P 400 afte
+400,2021-08-30,2021-08-24,date=,4,1672,1676,MIME,Mimecast,pura,,1421,62.65,734195.5,8.15,30.05,False,False,tenuto,Market capitalization change.
+400,2021-08-30,2021-08-24,date=,4,1672,1676,OPCH,Option Care Health,pura,,1421,24.15,2164611.5,8.47,36.7,False,False,tenuto,Market capitalization change.
+400,2021-08-30,2021-08-24,date=,4,1672,1676,SAIA,Saia,migrazione_alto,600,1421,254.14,309917.6,4.27,36.05,False,False,tenuto,Market capitalization change.
+600,2021-08-30,2021-08-24,date=,4,1672,1676,BLFS,BioLife Solutions,pura,,1421,46.49,190810.2,16.81,66.48,False,False,tenuto,BLFS replaced SAIA which replaced Bio-Techne in the S&P 400 after it was moved t
+600,2021-08-30,2021-08-24,date=,4,1672,1676,CNK,Cinemark Holdings,migrazione_basso,400,1421,16.1,3900672.55,3.02,9.14,False,False,tenuto,USCR was acquired by Vulcan Materials Company. CNK was moved from the S&P 400 to
+600,2021-08-30,2021-08-24,date=,4,1672,1676,TRMK,Trustmark Corp.,migrazione_basso,400,1421,30.61,209751.6,11.48,95.22,False,False,tenuto,SYKE was acquired by Sitel Group. TRMK was moved from the S&P 400 to replace it 
+400,2021-09-03,2021-08-30,date=,4,1676,1680,PFGC,Performance Food Group,pura,,1425,47.86,2062338.2,3.96,17.98,False,False,tenuto,Market capitalization change.
+600,2021-09-03,2021-08-30,date=,4,1676,1680,THS,TreeHouse Foods,migrazione_basso,400,1425,35.28,950227.7,4.01,20.01,False,False,tenuto,CORE was acquired by Performance Food Group. THS was moved from the S&P 400 to r
+400,2021-09-07,2021-08-30,date=,5,1676,1681,APPS,Digital Turbine,pura,,1425,51.24,3589322.95,5.23,7.05,False,False,tenuto,Market capitalization change.
+600,2021-09-07,2021-08-30,date=,5,1676,1681,LGND,Ligand Pharmaceuticals,migrazione_basso,400,1425,121.14,185334.3,6.14,34.22,False,False,tenuto,CBB was acquired by Macquarie Infrastructure and Real Assets. LGND was moved fro
+400,2021-09-20,2021-09-03,date=,10,1680,1690,NOV,NOV Inc.,migrazione_basso,500,1429,12.95,4181395.75,1.62,29.88,False,False,tenuto,Market capitalization change.
+400,2021-09-20,2021-09-03,date=,10,1680,1690,PRGO,Perrigo,migrazione_basso,500,1429,41.85,1661530.2,1.37,32.85,False,False,tenuto,Market capitalization change.
+400,2021-09-20,2021-09-03,date=,10,1680,1690,TNDM,Tandem Diabetes Care,pura,,983,114.28,490897.8,6.16,28.58,False,False,tenuto,Market capitalization change.
+400,2021-09-20,2021-09-03,date=,10,1680,1690,UNM,Unum,migrazione_basso,500,1429,26.41,1646608.8,1.98,40.75,False,False,tenuto,Market capitalization change.
+600,2021-09-20,2021-09-03,date=,10,1680,1690,HCSG,"Healthcare Services Group, Inc.",migrazione_basso,400,1429,26.52,494492.85,4.7,47.41,False,False,tenuto,HCSG moved down from the S&P 400 and replaced MSTR which was no longer represent
+600,2021-09-20,2021-09-03,date=,10,1680,1690,QURE,uniQure N.V.,pura,,1429,31.11,456012.15,5.78,29.34,False,False,tenuto,QURE replaced UIHC which was no longer representative of the small-cap market sp
+600,2021-09-20,2021-09-03,date=,10,1680,1690,WW,WW International,migrazione_basso,400,1429,22.71,1983844.25,2.75,12.45,False,False,tenuto,WW moved down from the S&P 400 and replaced TISI which was no longer representat
+600,2021-10-04,2021-09-29,date=,3,1697,1700,OPRX,OptimizeRx Corp.,pura,,824,74.96,248293.35,12.7,35.89,False,False,tenuto,OPRX replaced LDL after it was acquired by Clearlake Capital.
+600,2021-10-04,2021-09-28,date=,4,1696,1700,SLVM,Sylvamo,pura,,0,,,,,False,False,senza barre fino ad A,SLVM was spun off from S&P 500 constituent International Paper and moved down to
+400,2021-10-05,2021-09-30,date=,3,1698,1701,SPWR,SunPower,pura,,1447,22.68,2870855.45,5.09,11.06,True,False,tenuto,S&P 500 constituent Cabot Oil & Gas acquired Cimarex Energy.
+600,2021-10-11,2021-10-05,date=,4,1701,1705,CCSI,Consensus Cloud Solutions,pura,,4,,,,,False,False,meno di 20 sedute prima di A (spin),CCSI was spun off from S&P 400 constituent J2 Global and moved down to replace R
+400,2021-10-22,2021-10-18,date=,4,1710,1714,KRG,Kite Realty Group Trust,migrazione_alto,600,1459,22.02,671293.9,10.15,86.96,False,False,tenuto,Market capitalization change.
+600,2021-10-22,2021-10-18,date=,4,1710,1714,HRMY,Harmony Biosciences,pura,,294,38.03,372447.05,9.82,29.81,False,False,tenuto,HRMY replaced RPAI after it was acquired by Kite Realty Group Trust.
+600,2021-10-22,2021-10-18,date=,4,1710,1714,TREE,LendingTree,migrazione_basso,400,1459,152.12,306742.05,4.36,10.99,False,False,tenuto,TREE moved down from the S&P 400 and swapped places with KRG which moved up. TRE
+600,2021-10-29,2021-10-25,date=,4,1715,1719,CDMO,Avid Biosciences,pura,,1083,26.0,604850.25,10.45,35.2,False,False,tenuto,CDMO replaced CADE after it was acquired by BancorpSouth.
+400,2021-11-05,2021-11-01,date=,4,1720,1724,KD,Kyndryl,pura,,0,,,,,False,False,senza barre fino ad A,S&P 500 and 100 constituent IBM spun off Kyndryl Holdings.
+600,2021-11-05,2021-11-01,date=,4,1720,1724,NTCT,NetScout Systems,migrazione_basso,400,1469,28.28,355473.9,6.47,62.75,False,False,tenuto,NTCT moved down from the S&P 400 and replaced IVC which was no longer representa
+600,2021-11-09,2021-11-04,date=,3,1723,1726,LYLT,Loyalty Ventures,pura,,3,,,,,False,False,meno di 20 sedute prima di A,LYLT was spun off from Alliance Data and moved down to replace AAOI which was no
+600,2021-11-16,2021-11-09,date=,5,1726,1731,ONL,Orion Office REIT,pura,,0,,,,,False,False,senza barre fino ad A,ONL was spun off from Realty Income and moved down to replace DAKT which was no 
+600,2021-11-24,2021-11-17,date=,5,1732,1737,THRY,Thryv,pura,,286,37.0,266845.75,12.23,28.64,False,False,tenuto,THRY replaced ECHO after it was acquired by The Jordan Company.
+400,2021-11-30,2021-11-22,date=,5,1735,1740,SITM,SiTime,pura,,505,252.06,448459.8,3.54,13.15,False,False,tenuto,Market capitalization change.
+600,2021-11-30,2021-11-22,date=,5,1735,1740,EBS,Emergent BioSolutions,migrazione_basso,400,1484,39.87,1121187.1,3.82,19.35,False,False,tenuto,UFS was acquired by Paper Excellence. EBS was moved from the S&P 400 to replace 
+400,2021-12-02,2021-11-24,date=,5,1737,1742,BRKR,Bruker,pura,,1486,77.3,641207.25,8.11,43.18,False,False,tenuto,Market capitalization change.
+600,2021-12-02,2021-11-24,date=,5,1737,1742,CARS,Cars.com,pura,,1131,13.31,634457.6,8.99,36.06,False,False,tenuto,"CARS replaced DSPG after it was acquired by Synaptics, Inc."
+600,2021-12-02,2021-11-24,date=,5,1737,1742,KAR,KAR Auction Services,migrazione_basso,400,1486,14.95,2072317.6,2.85,17.93,False,False,tenuto,MDP was acquired in a two-step transaction by Gray Television and Dotdash. KAR w
+600,2021-12-02,2021-11-24,date=,5,1737,1742,NVEE,NV5 Global,pura,,1486,115.28,74991.3,,,False,False,volume medio sotto 100.000,NVEE replaced RAVN after it was acquired by CNH Industrial.
+400,2021-12-20,2021-12-13,date=,5,1749,1754,AA,Alcoa,pura,,1306,47.78,7258119.1,2.37,7.43,False,False,tenuto,S&P 500 constituent Baxter International acquired Hill-Rom.
+400,2021-12-20,2021-12-03,date=,11,1743,1754,HBI,Hanesbrands,migrazione_basso,500,1492,16.48,3797770.8,2.2,26.85,False,False,tenuto,Market capitalization change.
+400,2021-12-20,2021-12-03,date=,11,1743,1754,LEG,Leggett & Platt,migrazione_basso,500,1492,41.73,1072745.65,1.89,51.87,False,False,tenuto,Market capitalization change.
+400,2021-12-20,2021-12-03,date=,11,1743,1754,M,Macy's,migrazione_alto,600,1492,26.8,20239010.2,1.15,6.09,False,False,tenuto,Market capitalization change.
+400,2021-12-20,2021-12-03,date=,11,1743,1754,POWI,Power Integrations,migrazione_alto,600,1492,97.7,391718.2,3.37,51.21,False,False,tenuto,Market capitalization change.
+400,2021-12-20,2021-12-03,date=,11,1743,1754,VICR,Vicor,migrazione_alto,600,1492,137.2,186984.9,3.68,37.25,False,False,tenuto,Market capitalization change.
+400,2021-12-20,2021-12-03,date=,11,1743,1754,WU,Western Union,migrazione_basso,500,1492,17.24,7986859.45,1.51,16.72,False,False,tenuto,Market capitalization change.
+600,2021-12-20,2021-12-03,date=,11,1743,1754,NKTR,Nektar Therapeutics,migrazione_basso,400,1492,10.83,1880524.15,2.53,27.88,False,False,tenuto,NKTR moved down from the S&P 400 and swapped places with POWI which moved up.
+600,2021-12-20,2021-12-03,date=,11,1743,1754,TDS,Telephone and Data Systems,migrazione_basso,400,1492,18.12,731616.5,3.08,43.56,False,False,tenuto,TDS moved down from the S&P 400 and swapped places with VICR which moved up.
+600,2021-12-20,2021-12-03,date=,11,1743,1754,TR,Tootsie Roll Industries,migrazione_basso,400,1492,32.76,110950.15,5.82,53.53,False,False,tenuto,TR moved down from the S&P 400 and swapped places with M which moved up.
+400,2021-12-28,2021-12-21,date=,4,1755,1759,VOYA,Voya Financial,pura,,1504,63.25,2918932.95,4.17,14.22,False,False,tenuto,S&P 500/100 constituent American Tower acquired CoreSite Realty.
+600,2021-12-30,2021-12-28,date=,2,1759,1761,DOUG,Douglas Elliman,pura,,0,,,,,False,False,senza barre fino ad A (spin),DOUG was spun off from S&P 600 constituent Vector Group and replaced MTRX which 
+400,2022-01-04,2021-12-28,date=,5,1759,1764,CALX,Calix,pura,,1508,68.41,677625.15,7.28,24.11,False,False,tenuto,First Citizens BancShares acquired CIT Group.
+600,2022-01-05,2021-12-31,date=,3,1762,1765,ITOS,iTeos Therapeutics,pura,,364,46.56,426454.7,12.61,28.21,False,False,tenuto,ITOS replaced MGLN after it was acquired by S&P 500 constituent Centene Corporat
+400,2022-02-01,2022-01-26,date=,4,1779,1783,EEFT,Euronet Worldwide,pura,,1528,121.0,317843.65,11.3,45.61,False,False,tenuto,Market capitalization change.
+400,2022-02-01,2022-01-26,date=,4,1779,1783,WTS,Watts Water Technologies,migrazione_alto,600,1528,170.0,145755.35,7.02,52.61,False,False,tenuto,Webster Bank acquired Sterling Bancorp.
+600,2022-02-01,2022-01-26,date=,4,1779,1783,CMP,Compass Minerals,migrazione_basso,400,1528,51.39,316842.05,5.2,35.11,False,False,tenuto,GWB was acquired by First Interstate BancSystem. CMP was moved from the S&P 400 
+600,2022-02-01,2022-01-26,date=,4,1779,1783,TWNK,Hostess Brands,pura,,1520,19.22,1326097.15,9.75,46.33,False,False,tenuto,TWNK replaced WTS which replaced Sterling Bancorp in the S&P 400 after it was ac
+400,2022-02-03,2022-01-26,date=,6,1779,1785,GPS,Gap,migrazione_basso,500,1528,17.56,8642354.5,1.34,9.45,False,False,tenuto,Market capitalization change.
+600,2022-02-03,2022-01-26,date=,6,1779,1785,JACK,Jack in the Box,migrazione_basso,400,1528,89.69,332286.15,3.98,22.1,False,False,tenuto,JACK was moved from the S&P 400 to replace SPPI which was no longer representati
+400,2022-02-15,2022-02-10,date=,3,1790,1793,PDCE,PDC Energy,migrazione_alto,600,1539,60.53,1194799.0,6.03,28.99,False,False,tenuto,Market capitalization change.
+600,2022-02-15,2022-02-10,date=,3,1790,1793,XPEL,"XPEL, Inc.",pura,,648,57.94,196548.4,15.83,36.74,False,False,tenuto,XPEL replaced PDCE which replaced Nordson Corporation in the S&P 400 after it wa
+400,2022-02-18,2022-02-15,date=,3,1793,1796,ONB,Old National,migrazione_alto,600,1542,18.92,2308327.65,6.65,45.16,False,False,tenuto,Market capitalization change.
+600,2022-02-18,2022-02-15,date=,3,1793,1796,CRSR,Corsair Gaming,pura,,353,21.53,1540857.25,7.23,12.39,False,False,tenuto,CRSR replaced FMBI after it was acquired by Old National Bancorp.
+600,2022-02-18,2022-02-15,date=,3,1793,1796,UE,Urban Edge Properties,migrazione_basso,400,1542,17.49,783400.0,5.82,41.47,False,True,tenuto,UE moved down from the S&P 400 and swapped places with ONB which moved up. ONB a
+400,2022-03-02,2022-02-25,date=,3,1800,1803,RRC,Range Resources,migrazione_alto,600,1549,23.41,5654514.2,3.52,16.17,False,False,tenuto,Market capitalization change.
+600,2022-03-02,2022-02-25,date=,3,1800,1803,GDEN,Golden Entertainment,pura,,1549,51.48,338577.6,8.49,25.08,False,False,tenuto,GDEN replaced RRC which replaced Molina Healthcare in the S&P 400 after it was m
+600,2022-03-02,2022-02-23,date=,5,1798,1803,ZIMV,ZimVie,pura,,5,,,,,False,False,meno di 20 sedute prima di A,ZIMV was spun off from S&P 500 constituent Zimmer Biomet and replaced TRHC which
+400,2022-03-14,2022-03-04,date=,6,1805,1811,BRBR,BellRing Brands,pura,,600,25.85,576123.4,5.67,20.58,False,False,tenuto,Market capitalization change.
+600,2022-03-14,2022-03-04,date=,6,1805,1811,CRNC,Cerence,migrazione_basso,400,623,30.8,1437693.85,3.2,7.77,False,False,tenuto,CRNC was moved from the S&P 400 to replace CPS which was no longer representativ
+600,2022-03-16,2022-03-11,date=,3,1810,1813,ASO,Academy Sports + Outdoors,pura,,363,31.68,2521842.6,4.51,13.38,False,False,tenuto,"ASO replaced KRA after it was acquired by DL Chemical Co., Ltd."
+400,2022-03-30,2022-03-25,date=,3,1820,1823,GTLS,Chart Industries,migrazione_alto,600,1569,186.47,633039.8,5.02,19.26,False,False,tenuto,Global Infrastructure Partners acquired CyrusOne.
+600,2022-03-30,2022-03-25,date=,3,1820,1823,SONO,Sonos,pura,,919,26.46,2079268.75,9.25,24.04,False,False,tenuto,SONO replaced GTLS which replaced CyrusOne in the S&P 400 after it was acquired 
+400,2022-04-04,2022-03-29,date=,4,1822,1826,MTDR,Matador Resources,migrazione_alto,600,1571,55.51,1866615.65,3.39,17.47,False,False,tenuto,Market capitalization change.
+600,2022-04-04,2022-03-25,date=,6,1820,1826,EMBC,Embecta Corp.,pura,,4,,,,,False,False,meno di 20 sedute prima di A,"EMBC was spun off from S&P 500 constituent Becton, Dickinson and Company and rep"
+600,2022-04-04,2022-03-29,date=,4,1822,1826,VIR,Vir Biotechnology,pura,,621,22.58,1462445.45,6.62,22.03,False,False,tenuto,VIR replaced MTDR which replaced Camden Property Trust in the S&P 400 after it w
+400,2022-04-05,2022-03-30,date=,4,1823,1827,ESAB,ESAB,pura,,0,,,,,False,False,senza barre fino ad A,S&P MidCap 400 constituent Colfax Corp. spun off ESAB.
+600,2022-04-06,2022-03-30,date=,5,1823,1828,PRG,PROG Holdings,migrazione_basso,400,335,27.69,1105798.35,3.55,17.78,False,False,tenuto,PRG was moved from the S&P 400 to replace FRGI which was no longer representativ
+600,2022-04-07,2022-04-04,date=,3,1826,1829,RCUS,Arcus Biosciences,pura,,1022,34.89,835314.3,11.23,27.32,False,False,tenuto,RCUS replaced ISBC after it was acquired by Citizens Financial Group.
+600,2022-04-08,2022-04-05,date=,3,1827,1830,GOGO,"Gogo, Inc.",pura,,1576,19.19,1162449.5,10.41,19.68,False,False,tenuto,GOGO replaced FLOW after it was acquired by Lone Star Funds.
+600,2022-04-26,2022-04-21,date=,3,1838,1841,ATEN,A10 Networks,pura,,1587,13.2,621050.6,11.57,37.17,False,False,tenuto,"ATEN replaced FOE after it was acquired by Prince International Corp., a portfol"
+400,2022-05-03,2022-04-28,date=,3,1843,1846,NARI,Inari Medical,pura,,488,75.99,466431.4,5.56,22.29,False,False,tenuto,Market capitalization change.
+600,2022-05-03,2022-04-28,date=,3,1843,1846,TPH,Tri Pointe Homes,migrazione_basso,400,1592,20.17,1546844.25,4.54,21.86,False,False,tenuto,ECOL was acquired by Republic Services. TPH was moved from the S&P 400 to replac
+600,2022-05-17,2022-05-12,date=,3,1853,1856,DVAX,Dynavax Technologies,pura,,1602,7.925,2188539.3,6.99,19.62,False,False,tenuto,DVAX replaced EPAY after it was acquired by Thoma Bravo.
+400,2022-05-19,2022-05-12,date=,5,1853,1858,IRT,IRT Living,migrazione_alto,600,1602,22.44,3582223.1,2.28,17.65,False,True,tenuto,Permira Holdings Ltd. acquired Mimecast.
+600,2022-05-19,2022-05-12,date=,5,1853,1858,AOSL,Alpha and Omega Semiconductor,pura,,1602,33.2,525286.85,5.54,11.79,False,False,tenuto,AOSL replaced IRT which replaced Mimecast in the S&P 400 after it was acquired b
+600,2022-06-16,2022-06-13,date=,3,1874,1877,EYE,National Vision Holdings,pura,,1165,25.28,1337418.3,8.49,23.93,False,False,tenuto,EYE replaced REGI after it was acquired by Chevron Corporation.
+400,2022-06-21,2022-06-03,date=,11,1868,1879,IPGP,IPG Photonics,migrazione_basso,500,1617,101.7,754440.05,1.04,17.98,False,False,tenuto,Market capitalization change.
+400,2022-06-21,2022-06-03,date=,11,1868,1879,SHC,Sotera Health,pura,,386,21.51,513751.25,10.6,50.23,False,False,tenuto,Market capitalization change.
+400,2022-06-21,2022-06-03,date=,11,1868,1879,SWAV,Shockwave Medical,pura,,819,162.32,624911.25,3.35,18.07,False,False,tenuto,Market capitalization change.
+400,2022-06-21,2022-06-03,date=,11,1868,1879,UA,Under Armour,migrazione_basso,500,1617,10.08,8132947.2,1.0,11.25,False,False,tenuto,Market capitalization change.
+600,2022-06-21,2022-06-03,date=,11,1868,1879,IRWD,Ironwood Pharmaceuticals,pura,,1617,11.28,2836281.3,3.84,21.79,False,False,tenuto,IRWD replaced GHL which was no longer representative of the small-cap market spa
+600,2022-06-21,2022-06-03,date=,11,1868,1879,RAMP,LiveRamp,migrazione_basso,400,1617,26.16,939689.4,1.67,21.12,False,False,tenuto,RAMP was moved from the S&P 400 as it was more representative of the small cap m
+600,2022-06-21,2022-06-03,date=,11,1868,1879,TRN,Trinity Industries,migrazione_basso,400,1617,25.46,718689.5,2.3,27.0,False,False,tenuto,TRN was moved from the S&P 400 as it was more representative of the small cap ma
+600,2022-06-21,2022-06-03,date=,11,1868,1879,URBN,Urban Outfitters,migrazione_basso,400,1617,22.14,3128654.15,1.37,8.27,False,False,tenuto,URBN was moved from the S&P 400 as it was more representative of the small cap m
+600,2022-06-21,2022-06-03,date=,11,1868,1879,YELP,Yelp,migrazione_basso,400,1617,29.92,887108.95,1.85,21.1,False,False,tenuto,YELP was moved from the S&P 400 as it was more representative of the small cap m
+400,2022-06-29,2022-06-24,date=,3,1882,1885,POR,Portland General Electric,pura,,1631,47.0,943253.95,6.8,25.55,False,False,tenuto,Market capitalization change.
+600,2022-06-29,2022-06-24,date=,3,1882,1885,APPS,Digital Turbine,migrazione_basso,400,1631,17.34,5398949.6,1.5,7.49,False,False,tenuto,TVTY was acquired by Stone Point Capital LLC. APPS was moved from the S&P 400 to
+400,2022-07-05,2022-06-28,date=,4,1884,1888,OMCL,Omnicell,migrazione_alto,600,1633,120.11,461796.65,4.62,29.92,False,False,tenuto,S&P MidCap 400 constituent II-VI Inc. acquired Coherent.
+600,2022-07-05,2022-06-28,date=,4,1884,1888,EHAB,"Enhabit, Inc.",pura,,0,,,,,False,False,senza barre fino ad A,EHAB was spun off from S&P 400 constituent Encompass Health and replaced LYLT wh
+600,2022-07-05,2022-06-28,date=,4,1884,1888,LRN,"Stride, Inc.",pura,,1633,37.77,707607.2,7.91,24.89,False,False,tenuto,"LRN replaced OMCL which replaced Coherent, Inc. in the S&P 400 after it was acqu"
+600,2022-07-05,2022-06-28,date=,4,1884,1888,SNCY,Sun Country Airlines,pura,,324,17.01,884362.8,5.61,18.29,False,False,tenuto,"SNCY replaced NP after it was acquired by Schweitzer- Mauduit International, Inc"
+400,2022-07-06,2022-06-28,date=,5,1884,1889,SWN,Southwestern Energy,migrazione_alto,600,1633,7.37,55293675.3,1.45,8.74,False,False,tenuto,Brookfield Business Partners acquired CDK Global in a tender offer.
+600,2022-07-06,2022-06-28,date=,5,1884,1889,FTDR,"Frontdoor, Inc.",pura,,954,22.12,1845252.3,4.44,22.08,False,False,tenuto,FTDR replaced SWN which replaced CDK Global in the S&P 400 after it was acquired
+400,2022-07-07,2022-06-28,date=,6,1884,1890,ORA,Ormat Technologies,pura,,1633,72.29,701506.35,6.98,26.82,False,False,tenuto,Entegris acquired CMC Materials.
+400,2022-07-20,2022-07-13,date=,5,1894,1899,COKE,Coca-Cola Consolidated,migrazione_alto,600,1643,579.28,51237.6,,,False,False,volume medio sotto 100.000,Blackstone Inc. acquired PS Business Parks.
+600,2022-07-20,2022-07-13,date=,5,1894,1899,GRBK,Green Brick Partners,pura,,1643,21.71,573432.1,8.49,24.03,False,False,tenuto,GRBK replaced COKE which replaced PS Business Parks in the S&P 400 after it was 
+400,2022-07-21,2022-07-13,date=,6,1894,1900,HTA,Healthcare Trust of America,pura,,1643,28.55,5370792.15,3.96,20.33,False,False,tenuto,"Healthcare Trust of America acquired Healthcare Realty Trust. Post-merger, Healt"
+600,2022-07-21,2022-07-18,date=,3,1897,1900,SHO,Sunstone Hotel Investors,pura,,1646,10.01,3961545.85,7.93,23.48,False,False,tenuto,SHO replaced VG after it was acquired by Ericsson.
+400,2022-07-26,2022-07-21,date=,3,1900,1903,NOVT,Novanta,pura,,1649,136.91,164312.15,13.96,60.72,False,False,tenuto,Market capitalization change.
+600,2022-07-26,2022-07-21,date=,3,1900,1903,SIX,Six Flags,migrazione_basso,400,1649,23.11,2920718.2,2.04,9.1,False,False,tenuto,NTUS was acquired by Archimed. SIX was moved from the S&P 400 to replace it as i
+400,2022-07-27,2022-07-22,date=,3,1901,1904,MP,MP Materials,pura,,526,28.46,2941306.65,3.9,9.82,False,False,tenuto,Cargill and Continental Grain Co. acquired Sanderson Farms.
+600,2022-08-04,2022-08-01,indirizzo (dopo date=),3,1907,1910,AHCO,AdaptHealth,pura,,1054,22.3,758206.3,13.26,54.46,False,False,tenuto,AHCO replaced MTOR after it was acquired by Cummins.
+400,2022-08-10,2022-08-04,date=,4,1910,1914,CELH,Celsius Holdings,migrazione_alto,600,1309,108.41,1349445.25,4.07,13.26,False,False,tenuto,Blackstone Inc. acquired American Campus Communities.
+600,2022-08-10,2022-08-04,date=,4,1910,1914,CLFD,Clearfield,pura,,1659,103.21,292877.25,6.0,18.14,False,False,tenuto,CLFD replaced CELH which replaced American Campus Communities in the S&P 400 aft
+400,2022-08-17,2022-08-12,date=,3,1916,1919,MTSI,MACOM Technology Solutions,pura,,1665,61.41,499798.95,8.21,28.9,False,False,tenuto,Thoma Bravo acquired SailPoint Technologies Holdings.
+600,2022-09-01,2022-08-29,date=,3,1927,1930,AVID,Avid Technology,pura,,1676,24.13,337563.5,16.2,50.15,False,False,tenuto,AVID replaced POLY after it was acquired by HP Inc.
+600,2022-09-15,2022-09-12,date=,3,1936,1939,CPRX,Catalyst Pharmaceuticals,pura,,1685,15.15,3163472.75,6.3,12.2,False,False,tenuto,CPRX replaced MANT after it was acquired by The Carlyle Group.
+400,2022-09-19,2022-09-02,date=,10,1931,1941,DT,Dynatrace,pura,,780,36.75,1804000.85,6.22,28.2,False,False,tenuto,Market capitalization change.
+400,2022-09-19,2022-09-02,date=,10,1931,1941,NLY,Annaly Capital Management,pura,,1680,6.38,20786429.4,4.14,24.18,False,False,tenuto,Market capitalization change.
+400,2022-09-19,2022-09-02,date=,10,1931,1941,PENN,Penn Entertainment,migrazione_basso,500,1680,31.3,2770068.35,1.51,17.59,False,False,tenuto,Market capitalization change.
+400,2022-09-19,2022-09-02,date=,10,1931,1941,PVH,PVH Corp.,migrazione_basso,500,1680,54.58,1317451.15,2.03,19.47,False,False,tenuto,Market capitalization change.
+600,2022-09-19,2022-09-02,date=,10,1931,1941,AEO,American Eagle Outfitters,migrazione_basso,400,1680,11.15,5946764.3,1.58,9.46,False,False,tenuto,AEO was moved from the S&P 400 as it was more representative of the small cap ma
+600,2022-09-19,2022-09-02,date=,10,1931,1941,HPP,Hudson Pacific Properties,migrazione_basso,400,1680,13.1,1638621.95,3.42,27.13,False,False,tenuto,HPP was moved from the S&P 400 as it was more representative of the small cap ma
+600,2022-09-19,2022-09-02,date=,10,1931,1941,MCY,Mercury General,migrazione_basso,400,1680,32.92,708805.95,1.69,18.52,False,False,tenuto,MCY was moved from the S&P 400 as it was more representative of the small cap ma
+600,2022-09-19,2022-09-02,date=,10,1931,1941,MTX,Minerals Technology,migrazione_basso,400,1680,56.71,156051.4,4.28,67.68,False,False,tenuto,MTX was moved from the S&P 400 as it was more representative of the small cap ma
+600,2022-09-19,2022-09-02,date=,10,1931,1941,OUT,Outfront Media,pura,,1680,17.28,1950464.8,5.39,28.99,False,False,tenuto,OUT was moved from the S&P 400 as it was more representative of the small cap ma
+600,2022-09-28,2022-09-23,date=,3,1945,1948,LESL,Leslie's,pura,,479,13.45,1597919.15,10.1,40.93,False,False,tenuto,LESL replaced GCP after it was acquired by Compagnie de Saint-Gobain S.A.
+400,2022-10-03,2022-09-23,date=,6,1945,1951,EXLS,EXL Service,migrazione_alto,600,1694,167.94,245642.1,7.0,54.34,False,False,tenuto,Market capitalization change.
+400,2022-10-03,2022-09-27,date=,4,1947,1951,FYBR,Frontier Communications,pura,,354,22.22,1191146.45,7.94,50.26,False,False,tenuto,Market capitalization change.
+600,2022-10-03,2022-09-27,date=,4,1947,1951,HAIN,Hain Celestial Group,migrazione_basso,400,1696,16.17,1460854.4,4.17,20.5,False,False,tenuto,"HNGR was acquired by Patient Square Capital, LP. HAIN was moved from the S&P 400"
+600,2022-10-03,2022-09-23,date=,6,1945,1951,MCW,Mister Car Wash,pura,,315,8.63,2206007.85,4.03,17.57,False,False,tenuto,MCW replaced EXLS which replaced EQT Corp. in the S&P 400 after it was moved to 
+600,2022-10-03,2022-09-23,date=,6,1945,1951,STEL,Stellar Bancorp,pura,,1227,30.96,171415.5,8.74,71.52,True,False,tenuto,"ABTX was acquired by CBTX, Inc. and post merger the combined company changed its"
+600,2022-10-03,2022-09-23,date=,6,1945,1951,XPER,"Xperi, Inc.",pura,,0,,,,,False,False,societa' nata da scorporo senza 20 sedute proprie prima di A (spin),Xperi Holding Corporation spun off Xperi Incorporated. Post spin off both compan
+400,2022-10-12,2022-10-06,date=,4,1954,1958,LNTH,Lantheus Holdings,migrazione_alto,600,1703,74.7,993240.85,6.19,27.68,False,False,tenuto,Market capitalization change.
+600,2022-10-12,2022-10-06,date=,4,1954,1958,PAYO,Payoneer,pura,,497,7.06,3467714.35,7.73,23.31,False,False,tenuto,PAYO replaced LNTH which replaced Targa Resources in the S&P 400 after it was mo
+400,2022-10-18,2022-10-13,date=,3,1959,1962,WLK,Westlake,pura,,1708,90.5,936861.9,3.44,11.79,False,False,tenuto,Market capitalization change.
+600,2022-10-18,2022-10-13,date=,3,1959,1962,MLKN,MillerKnoll,migrazione_basso,400,1708,17.0,1357951.4,4.2,22.01,False,False,tenuto,"CVET was acquired by Clayton, Dubilier & Rice. MLKN was moved from the S&P 400 t"
+400,2022-10-20,2022-10-20,date=,0,1964,1964,AR,Antero Resources,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),S&P 500 constituent Berkshire Hathaway acquired Alleghany.
+400,2022-11-01,2022-10-27,date=,3,1969,1972,RXO,RXO,pura,,0,,,,,False,False,senza barre fino ad A,"S&P MidCap 400 constituent XPO, Inc. spun off RXO."
+600,2022-11-02,2022-10-27,date=,4,1969,1973,BFH,Bread Financial,migrazione_basso,400,1718,34.53,963709.45,3.36,15.96,False,False,tenuto,BFH was moved from the S&P 400 as it was more representative of the small cap ma
+400,2022-12-01,2022-11-28,date=,3,1990,1993,NXST,Nexstar Media Group,pura,,1739,174.63,544517.95,4.8,23.31,False,False,tenuto,Market capitalization change.
+400,2022-12-01,2022-11-28,date=,3,1990,1993,PBF,PBF Energy,migrazione_alto,600,1739,42.82,2404777.15,3.42,15.31,False,False,tenuto,Market capitalization change.
+600,2022-12-01,2022-11-28,date=,3,1990,1993,NUS,Nu Skin Enterprises,migrazione_basso,400,1739,40.0,944859.95,2.8,20.99,False,False,tenuto,NUS was moved from the S&P 400 as it was more representative of the small cap ma
+600,2022-12-01,2022-11-28,date=,3,1990,1993,SABR,Sabre Corporation,migrazione_basso,400,1739,5.43,6462550.2,4.04,18.57,False,False,tenuto,FBC was acquired by New York Community Bancorp. SABR was moved from the S&P 400 
+400,2022-12-19,2022-12-02,date=,11,1994,2005,ALGM,Allegro Microsystems,pura,,528,31.5,1087490.0,3.51,18.4,False,False,tenuto,Market capitalization change.
+400,2022-12-19,2022-12-02,date=,11,1994,2005,CUBE,CubeSmart,pura,,1743,41.82,1206381.85,5.53,33.53,False,False,tenuto,Market capitalization change.
+400,2022-12-19,2022-12-12,date=,5,2000,2005,FBIN,Fortune Brands Innovations,pura,,1749,61.91,1392497.1,1.95,20.64,False,False,tenuto,Market capitalization change.
+600,2022-12-19,2022-12-02,date=,11,1994,2005,AGTI,Agiliti,pura,,408,17.43,220173.25,11.72,47.41,False,False,tenuto,AGTI was moved from the S&P 400 as it was more representative of the small cap m
+600,2022-12-19,2022-12-02,date=,11,1994,2005,CWK,Cushman & Wakefield,pura,,1093,11.97,1534130.55,5.59,22.82,False,False,tenuto,CWK was moved from the S&P 400 as it was more representative of the small cap ma
+600,2022-12-19,2022-12-12,date=,5,2000,2005,MBC,MasterBrand,migrazione_basso,500,0,,,,,False,False,senza barre fino ad A,MBC was spun off from Fortune Brands Innovations and replaced CONN which was no 
+600,2022-12-19,2022-12-02,date=,11,1994,2005,NUVA,NuVasive,migrazione_basso,400,1743,39.97,921401.95,1.54,21.87,False,False,tenuto,NUVA was moved from the S&P 400 as it was more representative of the small cap m
+600,2022-12-19,2022-12-02,date=,11,1994,2005,SJW,SJW Group,pura,,1743,74.39,122820.35,8.19,48.33,False,False,tenuto,SJW was moved from the S&P 400 as it was more representative of the small cap ma
+600,2022-12-19,2022-12-02,date=,11,1994,2005,SMTC,Semtech,migrazione_basso,400,1743,29.36,1096181.65,1.97,21.76,False,False,tenuto,SMTC was moved from the S&P 400 as it was more representative of the small cap m
+400,2022-12-22,2022-12-19,date=,3,2005,2008,SMCI,Supermicro,pura,,1754,78.29,985898.6,3.8,12.83,False,False,tenuto,Market capitalization change.
+400,2023-01-05,2022-12-28,date=,5,2011,2016,VNO,Vornado Realty Trust,migrazione_basso,500,1760,20.89,3759015.85,1.68,22.83,False,False,tenuto,Market capitalization change.
+600,2023-01-05,2022-12-28,date=,5,2011,2016,RXO,RXO,migrazione_basso,400,40,16.32,1111283.05,3.98,25.6,False,False,tenuto,RXO was moved from the S&P 400 as it was more representative of the small cap ma
+600,2023-01-31,2023-01-25,date=,4,2029,2033,DV,DoubleVerify,pura,,445,25.44,794287.8,7.17,24.61,False,False,tenuto,DV replaced VIVO after it was acquired by SD Biosensor.
+600,2023-02-02,2023-01-26,date=,5,2030,2035,NOG,Northern Oil and Gas,pura,,1779,33.32,1224862.25,4.44,15.29,False,False,tenuto,NOG replaced SJI after it was acquired by Infrastructure Investments Fund.
+400,2023-02-06,2023-01-30,date=,5,2032,2037,ADC,Agree Realty,migrazione_alto,600,1781,74.15,612694.15,4.18,33.95,False,False,tenuto,Store Capital was acquired by GIC and Oak Street Capital.
+600,2023-02-06,2023-01-30,date=,5,2032,2037,CRK,Comstock Resources,pura,,1781,11.74,3620689.3,2.8,8.16,False,False,tenuto,CRK replaced ADC which replaced Store Capital in the S&P 400 after it was acquir
+400,2023-02-23,2023-02-16,date=,4,2045,2049,UFPI,UFP Industries,migrazione_alto,600,1794,94.27,262504.75,10.03,95.37,False,False,tenuto,S&P 500 constituent UnitedHealth Group acquired LHC Group.
+600,2023-02-23,2023-02-16,date=,4,2045,2049,OTTR,Otter Tail Corporation,pura,,1794,62.75,170991.25,10.02,88.87,False,False,tenuto,"OTTR replaced UFP which replaced LHC Group, Inc. in the S&P 400 after it was acq"
+400,2023-03-01,2023-02-23,date=,4,2049,2053,COLB,Columbia Banking System,migrazione_alto,600,1798,30.51,1127060.05,1.83,43.98,False,False,tenuto,Columbia Banking System acquired Umpqua Bank.
+600,2023-03-01,2023-03-01,date=,0,2053,2053,VRRM,Verra Mobility,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),VRRM replaced COLB which replaced Umpqua Holdings Corporation in the S&P 400. CO
+400,2023-03-20,2023-03-03,date=,11,2055,2066,ALV,Autoliv,pura,,1804,95.08,1030400.65,3.34,12.36,False,False,tenuto,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11,2055,2066,ARMK,Aramark,pura,,1804,37.52,2981703.9,3.43,16.7,False,False,tenuto,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11,2055,2066,AXTA,Axalta,pura,,1804,31.05,1583890.3,4.45,22.91,False,False,tenuto,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11,2055,2066,CHRD,Chord Energy,pura,,573,143.97,554307.0,3.63,27.45,False,False,tenuto,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11,2055,2066,HGV,Hilton Grand Vacations,pura,,1551,47.68,635551.35,5.54,20.85,False,False,tenuto,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11,2055,2066,HTZ,Hertz,pura,,330,18.77,3384318.1,3.17,15.19,False,False,tenuto,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11,2055,2066,SSB,South State Bank,pura,,1804,79.74,445074.8,7.18,34.18,False,False,tenuto,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11,2055,2066,STWD,Starwood Property Trust,pura,,1804,19.66,2137508.55,4.66,27.48,False,False,tenuto,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11,2055,2066,USFD,US Foods,pura,,1704,38.67,1568441.95,4.75,26.62,False,False,tenuto,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11,2055,2066,VAL,Valaris,pura,,1804,72.21,920510.6,3.67,12.41,False,False,tenuto,Market capitalization change.
+400,2023-03-20,2023-03-03,date=,11,2055,2066,WMS,Advanced Drainage Systems,pura,,1804,89.74,765908.75,3.47,16.26,False,False,tenuto,Market capitalization change.
+600,2023-03-20,2023-03-03,date=,11,2055,2066,AUB,Atlantic Union Bank,pura,,1804,37.21,266113.75,9.77,62.94,False,False,tenuto,AUB replaced FSB which was no longer representative of the small-cap market spac
+600,2023-03-20,2023-03-03,date=,11,2055,2066,CBRL,Cracker Barrel,migrazione_basso,400,1804,109.87,394449.35,2.47,23.75,False,False,tenuto,CBRL was moved from the S&P 400 as it was more representative of the small cap m
+600,2023-03-20,2023-03-03,date=,11,2055,2066,DY,Dycom Industries,migrazione_basso,400,1804,101.11,616739.8,1.64,12.74,False,False,tenuto,DY was moved from the S&P 400 as it was more representative of the small cap mar
+600,2023-03-20,2023-03-03,date=,11,2055,2066,HBI,Hanesbrands,migrazione_basso,400,1804,5.82,14660870.1,1.31,6.3,False,False,tenuto,HBI was moved from the S&P 400 as it was more representative of the small cap ma
+600,2023-03-20,2023-03-03,date=,11,2055,2066,JBGS,JBG Smith,migrazione_basso,400,1417,16.06,1387201.15,3.3,21.77,False,False,tenuto,JBGS was moved from the S&P 400 as it was more representative of the small cap m
+600,2023-03-20,2023-03-03,date=,11,2055,2066,KMT,Kennametal,migrazione_basso,400,1804,29.19,558392.8,2.96,34.13,False,False,tenuto,KMT was moved from the S&P 400 as it was more representative of the small cap ma
+600,2023-03-20,2023-03-03,date=,11,2055,2066,KW,Kennedy Wilson,pura,,1804,16.72,483783.9,12.98,57.48,False,False,tenuto,KW replaced WW which was no longer representative of the small-cap market space.
+600,2023-03-20,2023-03-03,date=,11,2055,2066,LUMN,Lumen Technologies,migrazione_basso,500,1804,3.17,41014115.15,,,False,False,chiusura sotto 5 $,LUMN was moved from the S&P 500 as it was more representative of the small cap m
+600,2023-03-20,2023-03-03,date=,11,2055,2066,NEX,NexTier Oilfield Solutions,pura,,1540,10.06,3527024.05,3.04,13.65,False,False,tenuto,NEX replaced MPAA which was no longer representative of the small-cap market spa
+600,2023-03-20,2023-03-03,date=,11,2055,2066,PEB,Pebblebrook Hotel Trust,migrazione_basso,400,1804,14.89,2157741.2,1.77,15.53,False,False,tenuto,PEB was moved from the S&P 400 as it was more representative of the small cap ma
+600,2023-03-20,2023-03-03,date=,11,2055,2066,RDN,Radian Group,pura,,1804,21.91,1270364.5,6.2,32.13,False,False,tenuto,RDN replaced UEIC which was no longer representative of the small-cap market spa
+600,2023-03-20,2023-03-03,date=,11,2055,2066,SLG,SL Green Realty,migrazione_basso,400,1804,34.27,1367032.5,1.81,14.23,False,False,tenuto,SLG was moved from the S&P 400 as it was more representative of the small cap ma
+600,2023-03-20,2023-03-03,date=,11,2055,2066,TNDM,Tandem Diabetes Care,migrazione_basso,400,1358,41.61,1152893.35,2.22,16.27,False,False,tenuto,TNDM was moved from the S&P 400 as it was more representative of the small cap m
+600,2023-03-20,2023-03-03,date=,11,2055,2066,VSAT,Viasat,migrazione_basso,400,1804,32.61,543641.2,4.49,50.97,False,False,tenuto,VSAT was moved from the S&P 400 as it was more representative of the small cap m
+600,2023-03-20,2023-03-03,date=,11,2055,2066,WAFD,"WaFd, Inc.",migrazione_basso,400,1804,34.45,435566.6,3.24,41.42,False,False,tenuto,WAFD was moved from the S&P 400 as it was more representative of the small cap m
+600,2023-03-21,2023-03-15,date=,4,2063,2067,CVI,CVR Energy,pura,,1812,28.31,878681.6,3.09,8.51,False,False,tenuto,CVI replaced AAWW after it was acquired by Apollo Global Management.
+400,2023-03-22,2023-03-15,date=,5,2063,2068,EXPO,Exponent,migrazione_alto,600,1812,103.41,189098.05,9.77,63.64,False,False,tenuto,Ritchie Bros. Auctioneers acquired IAA.
+600,2023-03-22,2023-03-15,date=,5,2063,2068,CERT,Certara,pura,,567,20.56,894632.0,6.69,39.07,False,False,tenuto,"CERT replaced EXPO which replaced IAA, Inc. in the S&P 400 after it was acquired"
+600,2023-04-03,2023-03-28,date=,4,2072,2076,NABL,N-able,pura,,426,12.15,252411.55,17.18,63.88,False,False,tenuto,"NABL replaced STAR after it was acquired by Safehold, Inc."
+400,2023-04-04,2023-03-29,date=,4,2073,2077,CR,Crane (new),pura,,0,,,,,False,False,societa' nata da scorporo senza 20 sedute proprie prima di A (spin),S&P MidCap 400 constituent Crane Holdings Co. (NYSE:CR) spun off new Crane. Foll
+600,2023-04-05,2023-03-29,date=,5,2073,2078,PACW,PacWest Bancorp,migrazione_basso,400,1822,9.86,31279390.4,0.62,1.62,False,False,tenuto,PACW was moved from the S&P 400 as it was more representative of the small cap m
+600,2023-05-01,2023-04-25,date=,4,2091,2095,CTKB,Cytek Biosciences,pura,,442,9.57,726802.4,5.64,39.3,False,False,tenuto,CTKB replaced CSII after it was acquired by Abbott Laboratories.
+400,2023-05-04,2023-05-01,date=,3,2095,2098,STAG,STAG Industrial,pura,,1844,33.65,1168965.85,8.16,33.77,False,False,tenuto,Market capitalization change.
+400,2023-06-01,2023-05-25,date=,4,2113,2117,KNF,Knife River Corporation,pura,,0,,,,,False,False,senza barre fino ad A,S&P MidCap 400 constituent MDU Resources Group Inc. (NYSE:MDU) spun off Knife Ri
+600,2023-06-01,2023-05-25,date=,4,2113,2117,BOH,Bank of Hawaii,migrazione_basso,400,1862,39.55,1441303.5,1.67,0.96,False,False,tenuto,BOH was moved from the S&P 400 as it was more representative of the small cap ma
+600,2023-06-14,2023-06-07,date=,5,2121,2126,EXPI,eXp World Holdings,pura,,1271,16.69,742030.0,7.42,25.26,False,False,tenuto,"EXPI replaced HSKA after it was acquired by Mars, Incorporated."
+600,2023-06-14,2023-06-07,date=,5,2121,2126,PRVA,Privia Health Group,pura,,531,25.28,1185763.25,5.17,17.79,False,False,tenuto,PRVA replaced RUTH after it was acquired by Darden Restaurants.
+400,2023-06-19,2023-06-02,date=,11,2118,2129,BERY,Berry Global,pura,,1867,59.94,819478.65,1.97,28.15,False,False,tenuto,Market capitalization change.
+400,2023-06-19,2023-06-02,date=,11,2118,2129,BWXT,BWX Technologies,pura,,1867,62.99,480559.55,3.19,34.57,False,False,tenuto,Market capitalization change.
+400,2023-06-19,2023-06-02,date=,11,2118,2129,CCK,Crown Holdings,pura,,1867,80.37,788034.35,2.27,30.41,False,False,tenuto,Market capitalization change.
+400,2023-06-19,2023-06-02,date=,11,2118,2129,DBX,Dropbox,pura,,1308,23.68,4547081.4,1.21,10.93,False,False,tenuto,Market capitalization change.
+400,2023-06-19,2023-06-02,date=,11,2118,2129,DOCS,Doximity,pura,,489,33.03,1725069.8,2.75,13.89,False,False,tenuto,Market capitalization change.
+400,2023-06-19,2023-06-02,date=,11,2118,2129,GPK,Graphic Packaging,pura,,1867,25.0,2273897.3,2.29,25.95,False,False,tenuto,Market capitalization change.
+400,2023-06-19,2023-06-02,date=,11,2118,2129,OVV,Ovintiv,pura,,1867,35.59,3229279.25,2.05,13.59,False,False,tenuto,Market capitalization change.
+400,2023-06-19,2023-06-02,date=,11,2118,2129,PLNT,Planet Fitness,pura,,1867,63.71,1180891.85,2.63,15.33,False,False,tenuto,Market capitalization change.
+400,2023-06-19,2023-06-02,date=,11,2118,2129,WCC,WESCO International,pura,,1867,146.14,739445.65,1.61,11.75,False,False,tenuto,Market capitalization change.
+400,2023-06-19,2023-06-02,date=,11,2118,2129,ZI,ZoomInfo,pura,,755,26.45,4915463.7,1.55,12.62,False,False,tenuto,Market capitalization change.
+600,2023-06-19,2023-06-02,date=,11,2118,2129,APAM,Artisan Partners Asset Management,pura,,1867,33.16,359893.75,4.06,38.38,False,False,tenuto,TREE was removed from the S&P 600 and replaced with APAM as it was no longer rep
+600,2023-06-19,2023-06-02,date=,11,2118,2129,CARG,CarGurus,pura,,1419,19.5,1443185.7,2.02,16.39,False,False,tenuto,INGN was removed from the S&P 600 and replaced with CARG as it was no longer rep
+600,2023-06-19,2023-06-02,date=,11,2118,2129,CRC,California Resources Corporation,pura,,1764,39.35,762298.5,2.72,25.77,False,False,tenuto,TG was removed from the S&P 600 and replaced with CRC as it was no longer repres
+600,2023-06-19,2023-06-02,date=,11,2118,2129,DAN,Dana Incorporated,migrazione_basso,400,1867,13.88,1118169.75,1.11,27.35,False,False,tenuto,DAN was moved from the S&P 400 as it was more representative of the small cap ma
+600,2023-06-19,2023-06-02,date=,11,2118,2129,DEI,Douglas Emmett,migrazione_basso,400,1867,11.92,3058958.0,0.82,12.27,False,False,tenuto,DEI was moved from the S&P 400 as it was more representative of the small cap ma
+600,2023-06-19,2023-06-02,date=,11,2118,2129,DISH,Dish Network,migrazione_basso,500,1867,7.3,16462329.7,1.27,5.63,False,False,tenuto,DISH was moved from the S&P 500 as it was more representative of the small cap m
+600,2023-06-19,2023-06-02,date=,11,2118,2129,FULT,Fulton Financial Corporation,migrazione_basso,400,1867,12.22,1501178.75,1.16,24.73,False,False,tenuto,FULT was moved from the S&P 400 as it was more representative of the small cap m
+600,2023-06-19,2023-06-02,date=,11,2118,2129,MAC,Macerich,migrazione_basso,400,1867,10.16,1824878.55,1.55,28.0,False,False,tenuto,MAC was moved from the S&P 400 as it was more representative of the small cap ma
+600,2023-06-19,2023-06-02,date=,11,2118,2129,MC,Moelis & Company,pura,,1867,39.78,475069.4,2.81,33.1,False,False,tenuto,DOUG was removed from the S&P 600 and replaced with MC as it was no longer repre
+600,2023-06-19,2023-06-02,date=,11,2118,2129,NAVI,Navient,migrazione_basso,400,1867,16.24,1093884.85,1.01,18.81,False,False,tenuto,NAVI was moved from the S&P 400 as it was more representative of the small cap m
+600,2023-06-19,2023-06-02,date=,11,2118,2129,NGVT,Ingevity Corp.,migrazione_basso,400,1775,51.81,430429.65,1.24,16.28,False,False,tenuto,NGVT was moved from the S&P 400 as it was more representative of the small cap m
+600,2023-06-19,2023-06-02,date=,11,2118,2129,PECO,Phillips Edison & Company,pura,,475,30.18,583036.05,4.52,48.91,False,False,tenuto,FARO was removed from the S&P 600 and replaced with PECO as it was no longer rep
+600,2023-06-19,2023-06-02,date=,11,2118,2129,SDGR,"Schrödinger, Inc.",pura,,837,35.65,1163918.8,2.19,13.94,False,True,tenuto,CARA was removed from the S&P 600 and replaced with SDGR as it was no longer rep
+600,2023-06-19,2023-06-02,date=,11,2118,2129,SITM,SiTime,migrazione_basso,400,888,101.92,404702.45,0.84,11.14,False,False,tenuto,SITM was moved from the S&P 400 as it was more representative of the small cap m
+600,2023-06-19,2023-06-02,date=,11,2118,2129,SPWR,SunPower,migrazione_basso,400,1867,10.89,5195341.45,0.98,4.58,True,False,tenuto,SPWR was moved from the S&P 400 as it was more representative of the small cap m
+600,2023-06-19,2023-06-02,date=,11,2118,2129,UFPT,UFP Technologies,pura,,1867,159.86,68572.45,,,False,False,volume medio sotto 100.000,BIG was removed from the S&P 600 and replaced with UFPT as it was no longer repr
+600,2023-06-19,2023-06-02,date=,11,2118,2129,VSXY,Victoria's Secret,pura,,462,20.14,2347834.35,2.24,13.48,False,False,tenuto,VSCO (now VSXY) moved from the S&P 400 as more representative of the small cap m
+600,2023-06-19,2023-06-02,date=,11,2118,2129,WLY,John Wiley & Sons,migrazione_basso,400,294,38.21,178401.7,2.26,49.0,False,False,tenuto,WLY was moved from the S&P 400 as it was more representative of the small cap ma
+600,2023-06-23,2023-06-20,date=,3,2129,2132,ABR,Arbor Realty Trust,pura,,1878,13.44,2892728.9,5.98,16.73,False,False,tenuto,ABR replaced ROCC after it was acquired by Baytex Energy.
+600,2023-07-03,2023-06-28,date=,3,2135,2138,FTRE,Fortrea,pura,,8,,,,,False,False,meno di 20 sedute prima di A,FTRE was spun off from Labcorp and replaced SENEA which was no longer representa
+600,2023-07-03,2023-06-28,date=,3,2135,2138,PHIN,PHINIA,pura,,0,,,,,False,False,senza barre fino ad A,PHIN was spun off from BorgWarner and replaced LOCO which was no longer represen
+400,2023-07-24,2023-07-19,date=,3,2149,2152,ELS,Equity Lifestyle Properties,pura,,1898,66.98,1151468.9,7.26,29.84,False,False,tenuto,S&P 500 constituent Extra Space Storage acquired Life Storage.
+600,2023-08-01,2023-07-27,date=,3,2155,2158,MSGS,Madison Square Garden Sports,pura,,1904,190.1,117686.2,12.86,41.7,False,False,tenuto,MSGS replaced AJRD after it was acquired by L3Harris.
+400,2023-08-04,2023-08-01,date=,3,2158,2161,PAG,Penske Automotive,pura,,1907,162.61,297939.1,4.87,14.5,False,False,tenuto,Apollo Global Management acquired Univar Solutions.
+400,2023-08-08,2023-08-01,date=,5,2158,2163,ERIE,Erie Indemnity,pura,,1907,220.37,97658.25,,,False,False,volume medio sotto 100.000,S&P 500 & 100 constituent Chevron Corp. acquired PDC Energy.
+400,2023-08-21,2023-08-16,date=,3,2169,2172,CHK,Chesapeake Energy,pura,,1918,82.58,1464251.3,6.57,15.34,False,False,tenuto,Market capitalization change.
+600,2023-08-21,2023-08-16,indirizzo (dopo date=),3,2169,2172,MRCY,Mercury Systems,migrazione_basso,400,1918,36.17,437236.85,11.12,45.2,False,False,tenuto,ARNC was acquired by Apollo Global Management. MRCY was moved from the S&P 400 t
+400,2023-08-22,2023-08-17,date=,3,2170,2173,DLB,Dolby,pura,,1919,76.82,388340.6,8.99,31.5,False,False,tenuto,Market capitalization change.
+600,2023-08-22,2023-08-17,date=,3,2170,2173,STAA,Staar Surgical,migrazione_basso,400,1919,41.63,783995.0,4.11,16.91,False,False,tenuto,UBA was acquired by Regency Centers. STAA was moved from the S&P 400 to replace 
+600,2023-08-25,2023-08-21,date=,4,2172,2176,AAP,Advance Auto Parts,migrazione_basso,500,1921,68.2,1821128.7,2.13,10.81,False,False,tenuto,AAP was moved from the S&P 500 as it was more representative of the small cap ma
+600,2023-09-01,2023-08-28,date=,4,2177,2181,GSHD,Goosehead Insurance,pura,,1343,59.58,120812.95,22.01,47.37,False,False,tenuto,GSHD replaced NUVA after it was acquired by Globus Medical.
+600,2023-09-01,2023-08-28,date=,4,2177,2181,JXN,Jackson Financial,pura,,488,34.63,808563.75,5.82,16.8,False,False,tenuto,JXN replaced NEX after it was acquired by Patterson-UTI.
+400,2023-09-18,2023-09-01,date=,10,2181,2191,ALLY,Ally Financial,pura,,1930,28.94,2991709.15,2.73,16.21,False,False,tenuto,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10,2181,2191,FNF,Fidelity National Financial,pura,,1930,41.95,1059074.05,4.32,33.77,False,False,tenuto,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10,2181,2191,GDDY,GoDaddy,pura,,1930,72.65,1362157.55,3.32,17.6,False,False,tenuto,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10,2181,2191,GLPI,Gaming and Leisure Properties,pura,,1930,47.42,1085054.3,5.48,42.85,False,False,tenuto,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10,2181,2191,MORN,"Morningstar, Inc.",pura,,1930,234.59,150262.55,3.75,27.84,False,False,tenuto,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10,2181,2191,MTN,Vail Resorts,pura,,1930,227.9,224494.6,5.42,28.15,False,False,tenuto,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10,2181,2191,PR,Permian Resources,pura,,1859,14.43,7952317.5,2.27,7.72,False,False,tenuto,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10,2181,2191,RBC,RBC Bearings,pura,,1930,233.8,120101.45,5.09,41.87,False,False,tenuto,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10,2181,2191,ST,Sensata Technologies,pura,,1930,38.0,1065906.9,3.76,23.3,False,False,tenuto,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10,2181,2191,VST,Vistra Corp,pura,,1590,31.79,4133567.85,2.5,13.63,False,False,tenuto,Market capitalization change.
+400,2023-09-18,2023-09-01,date=,10,2181,2191,WFRD,Weatherford International,pura,,568,90.11,571764.25,4.19,24.88,False,False,tenuto,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10,2181,2191,APLE,Apple Hospitality REIT,pura,,1930,15.03,1144333.35,7.18,41.7,False,False,tenuto,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10,2181,2191,BXMT,Blackstone Mortgage Trust,pura,,1930,22.16,1534342.7,5.0,24.48,False,False,tenuto,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10,2181,2191,CATY,Cathay Bank,migrazione_basso,400,1930,36.68,273770.0,4.6,60.55,False,False,tenuto,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10,2181,2191,ENR,Energizer,migrazione_basso,400,1930,34.4,548506.05,2.82,25.86,False,False,tenuto,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10,2181,2191,HASI,Hannon Armstrong,pura,,1930,23.07,1779704.85,3.73,15.81,False,True,tenuto,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10,2181,2191,HIW,Highwoods Properties,migrazione_basso,400,1930,24.09,880203.3,2.25,24.86,False,False,tenuto,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10,2181,2191,JBLU,JetBlue,migrazione_basso,400,1930,5.93,14641485.65,1.3,5.54,False,False,tenuto,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10,2181,2191,LBRT,Liberty Energy,pura,,1419,16.51,2010492.1,5.2,22.39,False,False,tenuto,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10,2181,2191,LNC,Lincoln National,migrazione_basso,500,1930,26.21,1729770.7,2.29,24.93,False,False,tenuto,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10,2181,2191,NWL,Newell Brands,migrazione_basso,500,1930,10.71,3987065.2,2.09,28.07,False,False,tenuto,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10,2181,2191,OMCL,Omnicell,migrazione_basso,400,1930,57.04,358739.8,2.73,26.32,False,False,tenuto,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10,2181,2191,PZZA,Papa John's,migrazione_basso,400,1930,77.15,630350.8,1.55,11.49,False,False,tenuto,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10,2181,2191,SXT,Sensient Technologies,migrazione_basso,400,1930,62.01,183434.9,3.7,51.0,False,False,tenuto,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10,2181,2191,TRIP,TripAdvisor,migrazione_basso,400,1930,15.6,1793305.4,2.38,14.36,False,False,tenuto,Market capitalization change.
+600,2023-09-18,2023-09-01,date=,10,2181,2191,XRX,Xerox,migrazione_basso,400,1930,16.48,1095602.95,3.12,20.85,False,False,tenuto,Market capitalization change.
+400,2023-09-29,2023-09-26,date=,3,2197,2200,CIVI,Civitas Resources,migrazione_alto,600,1946,80.63,1553676.4,3.77,17.52,False,False,tenuto,Elliott Investment Management acquired Syneos Health.
+600,2023-09-29,2023-09-26,date=,3,2197,2200,HAYW,Hayward Holdings,pura,,640,13.41,1786745.3,6.28,18.29,False,False,tenuto,HAYW replaced CIVI which replaced Syneos Health in the S&P 400.
+400,2023-10-02,2023-09-28,date=,2,2199,2201,VSTS,Vestis,pura,,0,,,,,False,False,senza barre fino ad A,S&P MidCap 400 constituent Aramark spun off Vestis.
+600,2023-10-03,2023-09-28,date=,3,2199,2202,DXC,DXC Technology,migrazione_basso,500,1634,20.47,2762179.5,1.14,24.36,False,False,tenuto,DXC was moved from the S&P 500 as it was more representative of the small cap ma
+600,2023-10-03,2023-09-28,date=,3,2199,2202,KLG,WK Kellogg Co,pura,,0,,,,,False,False,senza barre fino ad A,"KLG was spun off from S&P 500 constituent Kellogg's, renamed WK Kellogg, and rep"
+600,2023-10-03,2023-09-28,date=,3,2199,2202,KSS,Kohl's,migrazione_basso,400,1948,20.1,3701992.9,2.06,7.59,False,False,tenuto,KSS was moved from the S&P 400 as it was more representative of the small cap ma
+400,2023-10-12,2023-10-09,date=,3,2206,2209,H,Hyatt,pura,,1955,104.46,655035.05,5.85,15.14,False,False,tenuto,S&P 500 constituent Emerson Electric acquired National Instruments.
+400,2023-10-18,2023-10-13,date=,3,2210,2213,ONTO,Onto Innovation,migrazione_alto,600,1959,138.1,373727.45,6.36,27.74,False,False,tenuto,Market capitalization change.
+600,2023-10-18,2023-10-11,date=,5,2208,2213,NATL,NCR Atleos,pura,,1957,32.51,0.0,,,False,False,volume medio sotto 100.000,"NATL was spun off from S&P 400 constituent NCR Corporation, renamed NCR Atleos, "
+600,2023-10-18,2023-10-13,date=,3,2210,2213,OGN,Organon & Co.,migrazione_basso,500,596,17.32,3152428.5,2.02,23.29,False,False,tenuto,OGN was moved from the S&P 500 as it was more representative of the small cap ma
+400,2023-10-20,2023-10-17,date=,3,2212,2215,FND,Floor & Decor,pura,,1630,84.91,1579702.9,4.75,12.66,False,False,tenuto,Market capitalization change.
+600,2023-10-20,2023-10-17,date=,3,2212,2215,VICR,Vicor Corporation,migrazione_basso,400,1961,53.72,258192.8,3.79,19.05,False,False,tenuto,CIR was acquired by KKR & Co. Inc. VICR was moved from the S&P 400 to replace it
+400,2023-11-07,2023-11-02,date=,3,2224,2227,BURL,Burlington Stores,pura,,1973,126.26,1252014.6,3.69,11.36,False,False,tenuto,Market capitalization change.
+600,2023-11-07,2023-11-02,date=,3,2224,2227,ENV,Envestnet,migrazione_basso,400,1973,37.49,525756.9,4.26,20.27,False,False,tenuto,TWNK was acquired by The J.M. Smucker Company. ENV was moved from the S&P 400 to
+600,2023-11-10,2023-11-07,date=,3,2227,2230,AMR,Alpha Metallurgical Resources,pura,,1256,207.03,217733.1,5.44,14.56,False,False,tenuto,AMR replaced AVID after it was acquired by Symphony Technology Group.
+400,2023-11-13,2023-11-08,date=,3,2228,2231,CNM,Core & Main,pura,,579,31.08,1997655.9,6.11,14.36,False,False,tenuto,Market capitalization change.
+600,2023-11-13,2023-11-08,date=,3,2228,2231,ACIW,ACI Worldwide,migrazione_basso,400,1977,24.45,589240.1,6.52,43.69,False,False,tenuto,NXGN was acquired by Thoma Bravo. ACIW was moved from the S&P 400 to replace it 
+400,2023-11-30,2023-11-27,date=,3,2240,2243,CG,Carlyle Group,pura,,1989,32.82,2331220.45,5.58,17.39,False,False,tenuto,Market capitalization change.
+400,2023-11-30,2023-11-27,date=,3,2240,2243,WPC,W. P. Carey,pura,,1989,59.15,1230518.3,6.94,28.68,False,False,tenuto,Market capitalization change.
+600,2023-11-30,2023-11-27,date=,3,2240,2243,CWEN,"Clearway, Inc.",pura,,1308,22.87,787428.15,9.38,26.91,False,False,tenuto,"CWEN replaced VRTV after it was acquired by Clayton, Dubilier & Rice."
+600,2023-11-30,2023-11-27,date=,3,2240,2243,ICUI,ICU Medical,migrazione_basso,400,1989,84.39,348285.1,3.86,17.63,False,False,tenuto,PACW was acquired by Banc of California. ICUI was moved from the S&P 400 to repl
+600,2023-11-30,2023-11-27,date=,3,2240,2243,WOR,Worthington Industries,migrazione_basso,400,1989,67.53,151752.25,4.78,42.71,False,False,tenuto,"AVTA was acquired by Aretec Group, Inc. WOR was moved from the S&P 400 to replac"
+600,2023-12-04,2023-11-28,date=,4,2241,2245,WS,Worthington Steel,pura,,0,,,,,False,False,senza barre fino ad A (spin),"WS was spun off from Worthington Industries, and replaced SNBR which was no long"
+400,2023-12-18,2023-12-01,date=,11,2244,2255,EQH,Equitable Holdings,pura,,1401,31.26,2525894.35,4.2,24.76,False,False,tenuto,Market capitalization change.
+400,2023-12-18,2023-12-01,date=,11,2244,2255,FIX,Comfort Systems USA,migrazione_alto,600,1993,196.61,333250.2,1.87,22.87,False,False,tenuto,Market capitalization change.
+400,2023-12-18,2023-12-01,date=,11,2244,2255,HLI,Houlihan Lokey,pura,,1993,109.93,305162.85,3.9,26.48,False,False,tenuto,Market capitalization change.
+400,2023-12-18,2023-12-01,date=,11,2244,2255,RMBS,Rambus,migrazione_alto,600,1993,68.93,1171715.85,2.77,18.39,False,False,tenuto,Market capitalization change.
+600,2023-12-18,2023-12-01,date=,11,2244,2255,ALKS,Alkermes,pura,,1993,24.29,1984263.85,3.41,17.54,False,False,tenuto,ALKS replaced CYH as it was no longer representative of the small-cap market spa
+600,2023-12-18,2023-12-01,date=,11,2244,2255,ALSK,Alaska Air Group,pura,,1398,3.4,963524.35,,,False,False,ultima barra troppo vecchia,ALSK was moved from the S&P 500 as it was more representative of the small cap m
+600,2023-12-18,2023-12-01,date=,11,2244,2255,AWI,Armstrong World Industries,pura,,1993,86.71,288768.2,7.71,31.75,False,False,tenuto,AWI replaced IVR as it was no longer representative of the small-cap market spac
+600,2023-12-18,2023-12-01,date=,11,2244,2255,MODG,Topgolf Callaway Brands,migrazione_basso,400,1993,13.07,4336802.6,1.29,9.46,False,False,tenuto,MODG was moved from the S&P 400 as it was more representative of the small cap m
+600,2023-12-18,2023-12-01,date=,11,2244,2255,NHC,National Healthcare,pura,,1993,77.59,41040.35,,,False,False,volume medio sotto 100.000,NHC replaced CDMO as it was no longer representative of the small-cap market spa
+600,2023-12-18,2023-12-01,date=,11,2244,2255,PJT,PJT Partners,pura,,1993,89.97,189717.05,5.97,23.88,False,False,tenuto,PJT replaced JRVR as it was no longer representative of the small-cap market spa
+600,2023-12-18,2023-12-01,date=,11,2244,2255,SEDG,SolarEdge,migrazione_basso,500,1993,82.48,2947225.75,1.16,6.83,False,False,tenuto,SEDG was moved from the S&P 500 as it was more representative of the small cap m
+600,2023-12-18,2023-12-01,date=,11,2244,2255,SEE,Sealed Air,migrazione_basso,500,1993,34.06,2322702.5,1.41,16.95,False,False,tenuto,SEE was moved from the S&P 500 as it was more representative of the small cap ma
+600,2023-12-18,2023-12-01,date=,11,2244,2255,VSTS,Vestis,migrazione_basso,400,44,18.69,1650462.45,1.69,17.42,False,False,tenuto,VSTS was moved from the S&P 400 as it was more representative of the small cap m
+400,2024-01-02,2023-12-19,date=,8,2256,2264,ALTM,Arcadium Lithium,pura,,459,62.35,0.0,,,False,False,volume medio sotto 100.000,Market capitalization change.
+600,2024-01-02,2023-12-19,date=,8,2256,2264,RUSHA,Rush Enterprises,pura,,2005,43.93,315280.15,6.05,42.78,False,False,tenuto,RUSHA replaced RPT after it was acquired by Kimco Realty.
+600,2024-01-02,2023-12-27,date=,3,2261,2264,SATS,EchoStar,pura,,2010,15.08,1058028.7,2.8,17.7,False,True,tenuto,SATS replaced DISH after it acquired the company.
+600,2024-01-02,2023-12-19,date=,8,2256,2264,VYX,NCR Voyix,migrazione_basso,400,2005,16.25,1765535.65,2.38,17.1,False,False,tenuto,"LTHM was merged with Allkem. The combined company, renamed Arcadium Lithium, wil"
+400,2024-01-05,2024-01-02,date=,3,2264,2267,PSTG,Pure Storage,pura,,2013,34.82,3519596.55,4.62,16.06,False,False,tenuto,Market capitalization change.
+600,2024-01-05,2024-01-02,date=,3,2264,2267,PDCO,Patterson Companies,migrazione_basso,400,2013,28.69,951662.95,2.28,19.75,False,False,tenuto,CHS was acquired by Sycamore Partners. PDCO was moved from the S&P 400 to replac
+400,2024-01-23,2024-01-17,date=,4,2274,2278,ELF,e.l.f. Beauty,migrazione_alto,600,1841,163.1,1006221.75,2.56,11.86,False,False,tenuto,S&P 500 constituent Realty Income acquired Spirit Realty Capital.
+600,2024-01-23,2024-01-17,date=,4,2274,2278,BTU,Peabody Energy,pura,,2023,23.27,2542685.0,4.79,12.0,False,False,tenuto,"BTU replaced ELF, which replaced Spirit Realty Capital in the S&P 400 after it w"
+400,2024-03-01,2024-02-26,date=,4,2301,2305,AMH,American Homes 4 Rent,pura,,2050,35.58,2880677.9,4.85,19.24,False,False,tenuto,S&P 500 constituent Healthpeak Properties acquired Physicians Realty Trust.
+600,2024-03-04,2024-02-28,date=,3,2303,2306,CXM,Sprinklr,pura,,675,12.57,1389634.35,10.19,23.15,False,False,tenuto,CXM replaced MDRX after it was suspended from the Nasdaq Stock Market due to non
+400,2024-03-18,2024-03-01,date=,11,2305,2316,AIT,Applied Industrial Technologies,migrazione_alto,600,2054,192.37,202533.1,3.16,37.25,False,False,tenuto,Market capitalization change.
+400,2024-03-18,2024-03-01,date=,11,2305,2316,CYTK,Cytokinetics,migrazione_alto,600,2054,73.98,1842027.5,2.43,12.61,False,False,tenuto,Market capitalization change.
+400,2024-03-18,2024-03-01,date=,11,2305,2316,WHR,Whirlpool,migrazione_basso,500,2054,106.81,1055182.95,1.8,14.93,False,False,tenuto,Market capitalization change.
+400,2024-03-18,2024-03-01,date=,11,2305,2316,ZION,Zions Bancorporation,migrazione_basso,500,2054,38.77,2843111.3,1.6,14.18,False,False,tenuto,Market capitalization change.
+600,2024-03-18,2024-03-01,date=,11,2305,2316,AL,Air Lease Corporation,pura,,2054,39.9,843925.55,5.08,28.66,False,False,tenuto,AL replaced TBI as it was no longer representative of the small-cap market space
+600,2024-03-18,2024-03-01,date=,11,2305,2316,ARCH,Arch Resources,pura,,1863,169.0,392322.25,4.26,17.8,False,False,tenuto,ARCH replaced CCSI as it was no longer representative of the small-cap market sp
+600,2024-03-18,2024-03-01,date=,11,2305,2316,BGC,BGC Group,pura,,2054,7.1,3214037.8,9.05,27.5,False,False,tenuto,BGC replaced OIS as it was no longer representative of the small-cap market spac
+600,2024-03-18,2024-03-01,date=,11,2305,2316,BL,BlackLine Systems,pura,,1846,58.71,673537.9,6.29,21.29,False,False,tenuto,BL replaced APPS as it was no longer representative of the small-cap market spac
+600,2024-03-18,2024-03-01,date=,11,2305,2316,BOX,"Box, Inc.",pura,,2054,26.54,1344239.05,5.63,22.94,False,False,tenuto,BOX replaced FORR as it was no longer representative of the small-cap market spa
+600,2024-03-18,2024-03-01,date=,11,2305,2316,CALX,"Calix, Inc.",migrazione_basso,400,2054,36.41,645753.35,2.25,18.73,False,False,tenuto,CALX was moved from the S&P 400 as it was more representative of the small cap m
+600,2024-03-18,2024-03-01,date=,11,2305,2316,MGEE,MGE Energy,pura,,2054,63.19,161493.6,8.61,48.51,False,False,tenuto,MGEE replaced IRBT as it was no longer representative of the small-cap market sp
+600,2024-03-18,2024-03-01,date=,11,2305,2316,MGY,Magnolia Oil & Gas,pura,,1679,23.0,2821335.55,3.3,14.8,False,False,tenuto,MGY replaced CRMT as it was no longer representative of the small-cap market spa
+600,2024-03-18,2024-03-01,date=,11,2305,2316,MPW,Medical Properties Trust,migrazione_basso,400,2054,4.38,19990409.6,,,False,False,chiusura sotto 5 $,MPW was moved from the S&P 400 as it was more representative of the small cap ma
+400,2024-04-01,2024-03-25,date=,4,2321,2325,APPF,AppFolio,pura,,2070,226.49,202538.95,5.28,18.82,False,False,tenuto,Market capitalization change.
+400,2024-04-01,2024-03-26,date=,3,2322,2325,ROIV,Roivant Sciences,pura,,829,10.08,5292340.2,5.67,12.66,False,False,tenuto,Market capitalization change.
+600,2024-04-01,2024-03-25,date=,4,2321,2325,NARI,Inari Medical,migrazione_basso,400,966,42.39,1554066.05,2.33,9.16,False,False,tenuto,CPE was acquired by APA Corporation. NARI was moved from the S&P 400 to replace 
+600,2024-04-01,2024-03-26,date=,3,2322,2325,RUN,Sunrun,migrazione_basso,400,2071,11.28,13173177.05,2.03,4.15,False,False,tenuto,PGTI was acquired by MITER Brands. RUN was moved from the S&P 400 to replace it 
+400,2024-04-03,2024-03-27,date=,4,2323,2327,XRAY,Dentsply Sirona,migrazione_basso,500,2072,33.31,2507348.5,1.46,26.79,False,False,tenuto,Market capitalization change.
+600,2024-04-03,2024-03-27,date=,4,2323,2327,FOXF,Fox Factory,migrazione_basso,400,2072,50.19,559026.1,2.74,14.37,False,False,tenuto,FOXF was moved from the S&P 400 as it was more representative of the small cap m
+600,2024-04-03,2024-03-27,date=,4,2323,2327,VFC,VF Corporation,migrazione_basso,500,2072,15.09,9168661.1,1.4,11.55,False,False,tenuto,VFC was moved from the S&P 500 as it was more representative of the small cap ma
+400,2024-04-22,2024-04-17,date=,3,2337,2340,DUOL,Duolingo,pura,,685,194.66,453617.15,5.86,16.56,False,False,tenuto,Market capitalization change.
+600,2024-04-22,2024-04-17,date=,3,2337,2340,CABO,Cable One,migrazione_basso,400,2086,393.6,103068.7,3.8,12.54,False,False,tenuto,MDC was acquired by Sekisui House. CABO was moved from the S&P 400 to replace it
+600,2024-04-23,2024-04-18,date=,3,2338,2341,CNS,Cohen & Steers,pura,,2087,66.11,142488.8,14.94,46.13,False,False,tenuto,CNS replaced KAMN after it was acquired by Arcline Investment Management.
+400,2024-05-03,2024-05-03,date=,0,2349,2349,AAON,AAON,pura,,0,,,,,False,False,E-A fuori da 1-15 sedute (0),Market capitalization change.
+600,2024-05-06,2024-05-01,date=,3,2347,2350,IAC,IAC Inc.,pura,,2096,47.85,531340.85,9.43,27.89,False,False,tenuto,IAC replaced AEL after it was acquired by Brookfield Reinsurance.
+600,2024-05-07,2024-04-30,date=,5,2346,2351,DOCN,DigitalOcean,pura,,781,32.86,784448.1,5.14,16.35,False,False,tenuto,DOCN replaced AGTI after it was acquired by Thomas H. Lee Partners.
+600,2024-05-08,2024-05-03,date=,3,2349,2352,MARA,Marathon Digital,pura,,1638,17.52,41270602.05,2.23,2.28,False,True,tenuto,"MARA replaced AAON, which replaced Vistra Corp in the S&P 400 after it was moved"
+400,2024-06-03,2024-05-29,date=,3,2366,2369,SRPT,Sarepta Therapeutics,pura,,2115,116.25,1228658.35,4.28,16.61,False,False,tenuto,S&P 500 constituent Johnson & Johnson acquired Shockwave Medical.
+400,2024-06-24,2024-06-07,date=,10,2373,2383,ALTR,Altair Engineering,pura,,1660,85.46,300518.15,7.19,31.59,False,False,tenuto,Market capitalization change.
+400,2024-06-24,2024-06-07,date=,10,2373,2383,BMRN,BioMarin Pharmaceutical,pura,,2122,80.69,2342880.25,3.55,13.97,False,False,tenuto,Market capitalization change.
+400,2024-06-24,2024-06-07,date=,10,2373,2383,ILMN,"Illumina, Inc.",migrazione_basso,500,2122,113.7,2199693.15,2.2,20.95,False,False,tenuto,Market capitalization change.
+400,2024-06-24,2024-06-07,date=,10,2373,2383,NXT,Nextracker,pura,,334,55.65,4275116.3,1.76,5.51,False,True,tenuto,Market capitalization change.
+400,2024-06-24,2024-06-07,date=,10,2373,2383,RBA,RB Global,pura,,2122,72.69,774502.65,8.51,40.87,False,False,tenuto,Market capitalization change.
+400,2024-06-24,2024-06-07,date=,10,2373,2383,TPL,Texas Pacific Land Corporation,pura,,2122,582.07,61889.5,,,False,False,volume medio sotto 100.000,Market capitalization change.
+400,2024-06-24,2024-06-07,date=,10,2373,2383,WMG,Warner Music Group,pura,,1011,29.51,1848783.3,3.55,11.82,False,False,tenuto,Market capitalization change.
+600,2024-06-24,2024-06-07,date=,10,2373,2383,CMA,Comerica,migrazione_basso,500,2122,48.05,1513331.2,2.15,25.84,False,False,tenuto,CMA was moved from the S&P 500 as it was more representative of the small cap ma
+600,2024-06-24,2024-06-07,date=,10,2373,2383,GO,Grocery Outlet,migrazione_basso,400,1251,20.91,1999846.2,1.18,13.78,False,False,tenuto,GO was moved from the S&P 400 as it was more representative of the small cap mar
+600,2024-06-24,2024-06-07,date=,10,2373,2383,HTZ,Hertz,migrazione_basso,400,648,3.73,8212937.0,,,False,False,chiusura sotto 5 $,HTZ was moved from the S&P 400 as it was more representative of the small cap ma
+600,2024-06-24,2024-06-07,date=,10,2373,2383,IART,Integra Lifesciences,migrazione_basso,400,2122,30.8,1137300.85,2.07,14.73,False,False,tenuto,IART was moved from the S&P 400 as it was more representative of the small cap m
+600,2024-06-24,2024-06-07,date=,10,2373,2383,KRYS,Krystal Biotech,pura,,1690,164.42,199255.0,8.31,25.62,False,False,tenuto,KRYS replaced OSUR as it was no longer representative of the small-cap market sp
+600,2024-06-24,2024-06-07,date=,10,2373,2383,LEG,Leggett & Platt,migrazione_basso,400,2122,12.24,3554095.7,1.57,18.1,False,False,tenuto,LEG was moved from the S&P 400 as it was more representative of the small cap ma
+600,2024-06-24,2024-06-07,date=,10,2373,2383,PENN,Penn Entertainment,migrazione_basso,400,2122,17.16,6289332.3,1.23,7.18,False,False,tenuto,PENN was moved from the S&P 400 as it was more representative of the small cap m
+600,2024-06-24,2024-06-07,date=,10,2373,2383,RHI,Robert Half,migrazione_basso,500,2122,62.25,1864110.85,1.71,21.84,False,False,tenuto,RHI was moved from the S&P 500 as it was more representative of the small cap ma
+600,2024-06-24,2024-06-07,date=,10,2373,2383,STEP,StepStone Group,pura,,938,41.45,497499.15,5.2,25.96,False,False,tenuto,STEP replaced TTEC as it was no longer representative of the small-cap market sp
+600,2024-06-24,2024-06-07,date=,10,2373,2383,TDW,Tidewate,pura,,1725,93.48,663576.75,4.92,15.48,False,False,tenuto,TDW replaced CRNC as it was no longer representative of the small-cap market spa
+600,2024-06-24,2024-06-07,date=,10,2373,2383,VIRT,Virtu Financial,pura,,2122,22.01,1045411.95,5.55,18.39,False,False,tenuto,VIRT replaced MCS as it was no longer representative of the small-cap market spa
+600,2024-06-24,2024-06-07,date=,10,2373,2383,WERN,Werner Enterprises,migrazione_basso,400,2122,36.55,680211.15,1.5,19.26,False,False,tenuto,WERN was moved from the S&P 400 as it was more representative of the small cap m
+600,2024-06-24,2024-06-07,date=,10,2373,2383,WHD,Cactus,pura,,1593,46.82,420589.4,9.69,44.64,False,False,tenuto,WHD replaced MED as it was no longer representative of the small-cap market spac
+400,2024-06-28,2024-06-20,date=,6,2381,2387,RYAN,Ryan Specialty,pura,,733,55.36,631621.0,5.46,26.55,False,False,tenuto,Blackstone Inc. acquired Apartment Income REIT.
+600,2024-07-03,2024-06-27,date=,4,2386,2390,PTGX,Protagonist Therapeutics,pura,,1982,31.88,754691.45,8.21,23.53,False,False,tenuto,PTGX replaced WIRE after it was acquired by Prysmian Group.
+400,2024-07-22,2024-07-16,date=,4,2398,2402,ANF,Abercrombie & Fitch,migrazione_alto,600,2147,170.08,1368246.15,2.57,8.54,False,False,tenuto,S&P 500 constituent EQT Corporation acquired Equitrans Midstream.
+600,2024-07-22,2024-07-16,date=,4,2398,2402,GTES,Gates Corporation,pura,,1628,16.97,2589574.3,5.36,17.32,False,False,tenuto,"GTES replaced ANF, which replaced Equitrans Midstream in the S&P 400 after it wa"
+400,2024-07-26,2024-07-23,date=,3,2403,2406,AVTR,Avantor,pura,,1304,21.17,6410114.5,4.87,21.0,False,False,tenuto,Market capitalization change.
+600,2024-07-26,2024-07-23,date=,3,2403,2406,QDEL,QuidelOrtho,migrazione_basso,400,2152,36.94,1026046.6,2.39,10.84,False,False,tenuto,HIBB was acquired by JD Sports. QDEL was moved from the S&P 400 to replace it as
+600,2024-07-31,2024-07-23,date=,6,2403,2409,SNDR,Schneider National,pura,,1835,24.45,803968.6,3.94,11.77,False,False,tenuto,SNDR replaced SLCA after it was acquired by Apollo Global Management.
+600,2024-08-09,2024-08-06,date=,3,2413,2416,SWI,SolarWinds,pura,,2138,11.04,568750.0,8.44,28.28,False,False,tenuto,SWI replaced SPWR after it filed for Chapter 11 bankruptcy and is no longer elig
+400,2024-09-23,2024-09-06,date=,11,2435,2446,AAL,American Airlines Group,migrazione_basso,500,2184,10.8,26472001.8,1.77,6.6,False,False,tenuto,Market capitalization change.
+400,2024-09-23,2024-09-06,date=,11,2435,2446,BIO,Bio-Rad Laboratories,migrazione_basso,500,2184,329.75,204081.9,2.75,32.81,False,False,tenuto,Market capitalization change.
+400,2024-09-23,2024-09-06,date=,11,2435,2446,CNH,CNH Industrial,pura,,2184,10.07,6816949.0,5.4,22.98,False,False,tenuto,Market capitalization change.
+400,2024-09-23,2024-09-06,date=,11,2435,2446,FN,Fabrinet,migrazione_alto,600,2184,210.74,518741.25,2.23,17.12,False,False,tenuto,Market capitalization change.
+400,2024-09-23,2024-09-06,date=,11,2435,2446,HLNE,Hamilton Lane,pura,,1893,145.74,211997.85,5.67,27.32,False,False,tenuto,Market capitalization change.
+400,2024-09-23,2024-09-06,date=,11,2435,2446,PSN,Parsons Corporation,pura,,1343,91.89,587100.05,3.62,13.4,False,False,tenuto,Market capitalization change.
+400,2024-09-23,2024-09-06,date=,11,2435,2446,VNOM,Viper Energy,pura,,2184,45.6,801711.6,4.21,18.45,False,False,tenuto,Market capitalization change.
+400,2024-09-23,2024-09-06,date=,11,2435,2446,WAL,Western Alliance Bancorporation,pura,,2184,78.72,761852.9,5.47,23.04,False,False,tenuto,Market capitalization change.
+600,2024-09-23,2024-09-06,date=,11,2435,2446,ADMA,ADMA Biologics,pura,,2184,16.26,4021400.75,3.0,14.31,False,False,tenuto,ADMA replaced ZEUS as it was no longer representative of the small-cap market sp
+600,2024-09-23,2024-09-06,date=,11,2435,2446,ADNT,Adient,migrazione_basso,400,1975,21.12,1290131.45,1.89,22.07,False,False,tenuto,ADNT was moved from the S&P 400 as it was more representative of the small cap m
+600,2024-09-23,2024-09-06,date=,11,2435,2446,CSW,CSW Industrials,pura,,2184,285.0,114883.25,11.22,40.26,False,False,tenuto,CSW replaced AMCX as it was no longer representative of the small-cap market spa
+600,2024-09-23,2024-09-06,date=,11,2435,2446,ETSY,Etsy,migrazione_basso,500,2184,53.19,3156982.4,1.79,14.0,False,False,tenuto,ETSY was moved from the S&P 500 as it was more representative of the small cap m
+600,2024-09-23,2024-09-06,date=,11,2435,2446,HELE,Helen of Troy Limited,migrazione_basso,400,2184,54.82,543949.25,2.61,12.82,False,False,tenuto,HELE was moved from the S&P 400 as it was more representative of the small cap m
+600,2024-09-23,2024-09-06,date=,11,2435,2446,INSP,Inspire Medical Systems,pura,,1597,196.88,429468.9,3.74,14.56,False,False,tenuto,INSP replaced NUS as it was no longer representative of the small-cap market spa
+600,2024-09-23,2024-09-06,date=,11,2435,2446,MP,MP Materials,migrazione_basso,400,1060,13.91,2464352.55,1.6,11.47,False,False,tenuto,MP was moved from the S&P 400 as it was more representative of the small cap mar
+600,2024-09-23,2024-09-06,date=,11,2435,2446,PGNY,Progyny,migrazione_basso,400,1224,23.19,1525154.55,1.42,13.59,False,False,tenuto,PGNY was moved from the S&P 400 as it was more representative of the small cap m
+600,2024-09-23,2024-09-06,date=,11,2435,2446,PI,Impinj,pura,,2046,156.73,242027.95,4.36,19.04,False,False,tenuto,PI replaced RILY as it was no longer representative of the small-cap market spac
+600,2024-09-23,2024-09-06,date=,11,2435,2446,TGNA,Tegna Inc.,migrazione_basso,400,2184,13.49,2042862.7,2.5,22.21,False,False,tenuto,TGNA was moved from the S&P 400 as it was more representative of the small cap m
+600,2024-09-23,2024-09-06,date=,11,2435,2446,TGTX,TG Therapeutics,pura,,2184,22.03,3212191.55,2.35,12.47,False,False,tenuto,TGTX replaced DIN as it was no longer representative of the small-cap market spa
+600,2024-09-23,2024-09-06,date=,11,2435,2446,WOLF,Wolfspeed,migrazione_basso,400,2184,8.23,9692588.55,1.6,3.25,False,False,tenuto,WOLF was moved from the S&P 400 as it was more representative of the small cap m
+600,2024-09-23,2024-09-06,date=,11,2435,2446,YOU,Clear Secure,pura,,802,28.55,1790175.35,2.42,10.22,False,False,tenuto,YOU replaced VREX as it was no longer representative of the small-cap market spa
+600,2024-09-23,2024-09-06,date=,11,2435,2446,ZD,Ziff Davis,migrazione_basso,400,2184,46.41,448696.6,1.87,21.72,False,False,tenuto,ZD was moved from the S&P 400 as it was more representative of the small cap mar
+600,2024-09-23,2024-09-06,date=,11,2435,2446,ZWS,Zurn Elkay Water Solutions,pura,,2184,29.71,595408.7,10.84,45.91,False,False,tenuto,ZWS replaced CHCT as it was no longer representative of the small-cap market spa
+400,2024-10-01,2024-09-26,date=,3,2449,2452,ENSG,Ensign Group,migrazione_alto,600,2198,147.43,392328.1,4.05,31.59,False,False,tenuto,S&P MidCap 400 constituent Chesapeake Energy Corp. acquired Southwestern Energy.
+600,2024-10-01,2024-09-24,date=,5,2447,2452,BBWI,"Bath & Body Works, Inc.",migrazione_basso,500,791,30.07,6417946.65,0.65,8.81,False,False,tenuto,BBWI was moved from the S&P 500 as it was more representative of the small cap m
+600,2024-10-01,2024-09-26,date=,3,2449,2452,CURB,Curbline Properties,pura,,0,,,,,False,False,senza barre fino ad A,CURB was spun off from SITE Centers and replaced CCRN which was no longer repres
+600,2024-10-01,2024-09-26,date=,3,2449,2452,TMDX,TransMedics Group,pura,,1361,144.56,937956.95,2.97,8.26,False,False,tenuto,"TMDX replaced ENSG, which replaced Southwestern Energy in the S&P 400 after it w"
+600,2024-10-04,2024-10-01,date=,3,2452,2455,CRGY,Crescent Energy Company,pura,,707,11.17,2613936.0,4.79,16.32,False,False,tenuto,CRGY replaced PRFT after it was acquired by EQT AB.
+600,2024-10-09,2024-10-04,date=,3,2455,2458,HIMS,Hims & Hers Health,pura,,1274,17.66,7588966.95,4.32,8.16,False,False,tenuto,HIMS replaced VGR after it was acquired by JT Group.
+400,2024-10-11,2024-10-07,date=,4,2456,2460,DOCU,Docusign,pura,,1622,62.78,2491615.15,6.25,14.62,False,False,tenuto,Market capitalization change.
+600,2024-10-11,2024-10-07,date=,4,2456,2460,MDU,MDU Resources,migrazione_basso,400,2205,27.44,1399845.1,4.25,30.55,False,False,tenuto,CHUY was acquired by Darden Restaurants. MDU was moved from the S&P 400 to repla
+600,2024-11-04,2024-10-29,date=,4,2472,2476,ECG,Everus Construction Group,pura,,0,,,,,False,False,senza barre fino ad A,ECG was spun off from MDU Resources and replaced CLW which was no longer represe
+400,2024-11-06,2024-11-01,date=,3,2475,2478,CHWY,Chewy,pura,,1357,27.12,4337595.75,3.21,6.65,False,False,tenuto,"S&P 500 constituent Waste Management, Inc. acquired Stericycle."
+400,2024-11-20,2024-11-15,date=,3,2485,2488,FOUR,Shift4,pura,,1121,97.01,1373807.95,4.4,11.3,False,False,tenuto,"TowerBrook Capital Partners and Clayton, Dubilier & Rice acquired R1 RCM."
+400,2024-11-25,2024-11-19,date=,4,2487,2491,FLEX,Flex Ltd.,pura,,2236,37.33,2889697.3,5.51,23.24,False,False,tenuto,Market capitalization change.
+600,2024-11-25,2024-11-19,date=,4,2487,2491,AZTA,Azenta,migrazione_basso,400,2236,40.91,578929.15,3.79,19.55,False,False,tenuto,ENV was acquired by Bain Capital. AZTA was moved from the S&P 400 to replace it 
+600,2024-11-25,2024-11-20,date=,3,2488,2491,DFH,Dream Finders Homes,pura,,966,27.91,428109.75,5.65,16.2,False,False,tenuto,DFH replaced HAYN after it was acquired by Acerinox.
+400,2024-11-26,2024-11-21,date=,3,2489,2492,MLI,Mueller Industries,migrazione_alto,600,2238,91.7,742069.3,4.59,34.36,False,False,tenuto,Market capitalization change.
+600,2024-11-26,2024-11-21,date=,3,2489,2492,AESI,Atlas Energy Solutions,pura,,431,21.51,1004218.5,5.73,16.0,False,False,tenuto,"AESI replaced MLI, which replaced Texas Pacific Land Corporation in the S&P 400 "
+600,2024-11-27,2024-11-19,date=,6,2487,2493,CON,Concentra Group Holdings,pura,,83,20.27,373668.35,4.79,26.27,False,False,tenuto,CON replaced MYE as it was no longer representative of the small-cap market spac
+400,2024-12-23,2024-12-18,date=,3,2507,2510,BILL,BILL Holdings,pura,,1263,83.69,2200581.3,4.15,10.1,False,False,tenuto,Market capitalization change.
+400,2024-12-23,2024-12-06,date=,11,2499,2510,CMA,Comerica,migrazione_alto,600,2248,69.38,1579795.95,1.75,16.7,False,False,tenuto,Market capitalization change.
+400,2024-12-23,2024-12-06,date=,11,2499,2510,CRS,Carpenter Technology,migrazione_alto,600,2248,193.52,547942.7,3.1,20.39,False,False,tenuto,Market capitalization change.
+600,2024-12-23,2024-12-06,date=,11,2499,2510,AMTM,Amentum,migrazione_basso,500,49,23.17,1757166.4,1.85,26.76,False,False,tenuto,AMTM was moved from the S&P 500 as it was more representative of the small cap m
+600,2024-12-23,2024-12-06,date=,11,2499,2510,CRI,Carter's,migrazione_basso,400,2248,54.84,1087435.1,1.55,9.41,False,False,tenuto,CRI was moved from the S&P 400 as it was more representative of the small cap ma
+600,2024-12-23,2024-12-06,date=,11,2499,2510,QRVO,Qorvo,migrazione_basso,500,2248,68.33,2001478.65,1.28,16.44,False,False,tenuto,QRVO was moved from the S&P 500 as it was more representative of the small cap m
+600,2024-12-23,2024-12-06,date=,11,2499,2510,SKY,Champion Homes,pura,,2248,104.22,392386.15,7.03,28.92,False,False,tenuto,SKY replaced RGNX as it was no longer representative of the small-cap market spa
+600,2024-12-23,2024-12-06,date=,11,2499,2510,TRNO,Terreno Realty,pura,,2248,59.37,654754.55,5.82,31.02,False,False,tenuto,TRNO replaced HPP as it was no longer representative of the small-cap market spa
+600,2024-12-23,2024-12-06,date=,11,2499,2510,VSH,Vishay Intertechnology,migrazione_basso,400,2248,18.18,2481450.0,1.32,12.02,False,False,tenuto,VSH was moved from the S&P 400 as it was more representative of the small cap ma
+600,2024-12-30,2024-12-23,date=,4,2510,2514,INSW,International Seaways,pura,,2028,33.78,743503.05,2.75,9.69,False,False,tenuto,INSW replaced CNSL after it was acquired by British Columbia Investment Manageme

@@ -154,3 +154,6 @@
     (`repro_prova155/`).
 59. **Soglia su una deviazione stimata con tutta la storia** (155): se la serie si è calmata (0,59 dal 2006 contro 0,24 negli ultimi 60 mesi) la soglia 0,5 vale oggi 1,2.
     Cercare: confrontare la deviazione usata con quella degli ultimi 60 mesi e provare la soglia a ±10 e ±20%.
+60. **Data d'annuncio presa dal campo sbagliato** (157): nei riferimenti di Wikipedia `date=` può precedere di 11-15 giorni l'annuncio vero scritto nell'indirizzo (MRCY 2023, AHCO 2022):
+    ordini prima della notizia. Cercare: `prova_067/tabella.py` e `prova_078/tabella.py` (prendono `date=` per prima); usare la più tarda fra le due. La 67 e la 78 non
+    sono state rifatte: l'errore le aiuterebbe, e non passano lo stesso.

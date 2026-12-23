@@ -1,0 +1,42 @@
+candidati 684, tenuti 596
+
+scartati:
+  E-A fuori da 1-15 sedute (0): 30
+  senza barre fino ad A: 23
+  volume medio sotto 100.000: 13
+  chiusura sotto 5 $: 10
+  meno di 20 sedute prima di A: 4
+  societa' nata da scorporo senza 20 sedute proprie prima di A (spin): 3
+  senza barre fino ad A (spin): 2
+  E-A fuori da 1-15 sedute (-5): 1
+  meno di 20 sedute prima di A (spin): 1
+  ultima barra troppo vecchia: 1
+
+tenuti per indice, classe e anno:
+E                        2017  2018  2019  2020  2021  2022  2023  2024
+indice classe                                                          
+400    migrazione_alto      0     0     0    13    15    13     8     9
+       migrazione_basso     4     2     7     5    11     5     1     6
+       pura                15    26    29    12    21    21    45    23
+600    migrazione_basso     0     0     0    19    24    23    49    31
+       pura                 0     0     2    26    24    32    35    40
+
+n = E-A: {1: 1, 3: 128, 4: 133, 5: 61, 6: 56, 7: 2, 8: 2, 10: 73, 11: 140}
+volume a E-1 / mediana: quantili 10/50/90 [9.57, 22.92, 46.92]; sotto 2: 3
+volume ad A+1 / mediana: quantili 10/50/90 [1.42, 3.85, 9.32]; sotto 1,5: 67
+tenuti con barre diverse da quelle chieste oggi: 9: ['COHR', 'INCR', 'COR', 'WTW', 'CZR', 'GRUB', 'SPWR', 'STEL', 'SPWR']
+tenuti con nome di oggi diverso: 15
+con volume a E-1 sotto 2: [('LGND', '2018-11-13', '400', 0.84), ('PACW', '2023-04-05', '600', 1.62), ('BOH', '2023-06-01', '600', 0.96)]
+
+salti: 2
+('PACW', '2023-04-05', 'controllo', '2023-05-04', -0.506, 0.0, 3.17)
+('PACW', '2023-04-05', 'controllo', '2023-05-05', 0.817, -0.0, 5.76)
+
+pure con uscita da un altro indice a 2-15 giorni: 7
+('PLT', '600', '2019-12-17', [('400', '2019-12-10')])
+('UNIT', '600', '2019-12-23', [('400', '2019-12-17')])
+('SKT', '600', '2020-01-27', [('400', '2020-01-21')])
+('GDOT', '600', '2020-02-06', [('400', '2020-01-31')])
+('ALEX', '600', '2020-02-13', [('400', '2020-02-07')])
+('CLB', '600', '2020-05-01', [('400', '2020-04-27')])
+('MDP', '600', '2020-05-01', [('400', '2020-04-27')])

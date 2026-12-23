@@ -8304,10 +8304,19 @@
   },
   {
    "numero": 157,
-   "nome": "(non nell'elenco)",
-   "esito": "—",
-   "perche": "",
-   "motivi": [],
+   "nome": "Azioni che entrano negli S&P 400 e 600, comprate fino al giorno dell'ingresso, coperte, sopra lo SPY",
+   "esito": "no",
+   "perche": "D, E (ogni operazione perde in media lo 0,38%: l'effetto non c'è più dopo l'annuncio)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -8330,7 +8339,7 @@
     "2025": null,
     "2026": null
    },
-   "parola_2025_26": null,
+   "parola_2025_26": "non aperto",
    "promossa": false,
    "chiuso": null,
    "capitale": {
