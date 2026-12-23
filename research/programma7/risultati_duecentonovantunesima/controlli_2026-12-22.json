@@ -1,0 +1,843 @@
+{
+ "giorno": "2026-12-22",
+ "n_ammessi": 83,
+ "quota_zero_o_base": 0.10843373493975904,
+ "esclusi": {
+  "giovani": 14,
+  "volume basso": 159,
+  "domenica senza scambi": 0,
+  "volatilita' mancante": 0
+ },
+ "contratti": {
+  "AAOIUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "AAPLUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "AMDUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": true
+  },
+  "AMZNUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "ANTUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "ARMUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "ASMLUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "AVGOUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "AXTIUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "BABAUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "BEUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "BMNRUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "BZUSDT": {
+   "underlyingType": "COMMODITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 4,
+   "categoria": "energia",
+   "zero_o_base": false
+  },
+  "CBRSUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "CLUSDT": {
+   "underlyingType": "COMMODITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 4,
+   "categoria": "energia",
+   "zero_o_base": true
+  },
+  "COHRUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "COINUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "COPPERUSDT": {
+   "underlyingType": "COMMODITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 4,
+   "categoria": "metalli",
+   "zero_o_base": false
+  },
+  "CRCLUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "CRWVUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "CSOPSKHYNIX2LUSDT": {
+   "underlyingType": "HK_EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 4,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "CXMTUSDT": {
+   "underlyingType": "CN_EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 4,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "DELLUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": true
+  },
+  "DRAMUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "EWYUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "GIGADEVUSDT": {
+   "underlyingType": "HK_EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 4,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "GOOGLUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "HOODUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "INTCUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "INTWUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "IRENUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "KORUUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "KSTRUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "LITEUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "METAUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "MINIMAXUSDT": {
+   "underlyingType": "HK_EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 4,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "MRNAUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "MRVLUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "MSFTUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": true
+  },
+  "MSTRUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "MSTUUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "MUUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "MUUUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "MVLLUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "NATGASUSDT": {
+   "underlyingType": "COMMODITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 4,
+   "categoria": "energia",
+   "zero_o_base": true
+  },
+  "NBISUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "NFLXUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "NVDAUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "NVDLUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "ORCLUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "PANWUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "PLTRUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": true
+  },
+  "QCOMUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "QQQUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "RAMUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "RKLBUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "SAMSUNGUSDT": {
+   "underlyingType": "KR_EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 4,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "SKDDUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "SKHYNIXUSDT": {
+   "underlyingType": "KR_EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 4,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "SKHYUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "SKUUUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "SNDKUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "SNXXUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "SOXLUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "SOXSUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "SOXXUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "SPCXUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": true
+  },
+  "SPYUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "SQQQUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "STRCUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "TQQQUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "TSLAUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": true
+  },
+  "TSMUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "UNITREEUSDT": {
+   "underlyingType": "CN_EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 4,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "USARUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": true
+  },
+  "UVXYUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "WDCUSDT": {
+   "underlyingType": "EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 8,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "XAGUSDT": {
+   "underlyingType": "COMMODITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 4,
+   "categoria": "metalli",
+   "zero_o_base": false
+  },
+  "XAUUSDT": {
+   "underlyingType": "COMMODITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 4,
+   "categoria": "metalli",
+   "zero_o_base": false
+  },
+  "XPDUSDT": {
+   "underlyingType": "COMMODITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 4,
+   "categoria": "metalli",
+   "zero_o_base": false
+  },
+  "XPTUSDT": {
+   "underlyingType": "COMMODITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 4,
+   "categoria": "metalli",
+   "zero_o_base": false
+  },
+  "ZHIPUUSDT": {
+   "underlyingType": "HK_EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 4,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  },
+  "ZHONGJIUSDT": {
+   "underlyingType": "HK_EQUITY",
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "tasso_interesse": 0.0,
+   "intervallo_ore": 4,
+   "categoria": "azioni e fondi",
+   "zero_o_base": false
+  }
+ }
+}

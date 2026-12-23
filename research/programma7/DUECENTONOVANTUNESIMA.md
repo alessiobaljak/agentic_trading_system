@@ -48,3 +48,9 @@ Rendimento netto diviso in prezzo, funding e spese; Sharpe; discesa; settimane p
 ## Aggiunto prima della partenza (sessione principale, 22 dicembre 2026)
 Prima del 28 dicembre strategy-researcher la controlla in modalità verifica e scrive il programma della misura del lunedì. Solo a tavolino: nessun paper del bot e nessun demo finché il proprietario non
 dice di quale area sono questi contratti (crypto o azioni) e se il suo conto dalla Svizzera li può usare.
+
+## Chiuso prima della partenza (sessione principale, 23 dicembre 2026, 08:32 UTC; verifica in `verifica_duecentonovantunesima.md`)
+Le venti scelte della verifica sono accettate tutte. Le principali: domenica presente = volume sopra zero; vita da `onboardDate`; volume = mediana dei 30 giorni di calendario; esclusi società non quotate e
+indici di monete secondo i tipi di Binance, i fondi a leva restano; funding dei 7 giorni fino alle 00:00 di lunedì comprese; settimana da lunedì 15:00 a lunedì 15:00 UTC; una decisione tardiva vale
+ma si segna. Controlli di partenza passati con i dati del 21 dicembre: 83 contratti ammessi (75 azioni e fondi, 5 metalli, 3 energia), funding zero o di base 10,8% (soglia 60%).
+Ogni lunedì fra le 13:00 e le 15:00 UTC: `python3 -m research.programma7.duecentonovantunesima`, si guardano gli annunci di Binance sui frazionamenti, si committa subito la decisione.

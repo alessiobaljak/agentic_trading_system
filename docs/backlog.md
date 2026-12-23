@@ -1065,6 +1065,10 @@ nel riepilogo del lunedì i due numeri vanno scritti con questa nota. **Risposta
 tutte e sette (`data.binance.vision`). Pesano l'11,3% di F5 e il 12,5% di F5 con la tendenza. Resta una sola incertezza: un limite del singolo conto (paese, tipo di contratto), che si vede solo con la
 chiave del conto vero, in sola lettura, prima dell'accensione.
 
+### P57. L'esame taglia le serie al 5 ottobre 2026 (23 dicembre 2026)
+`research/programma6/asticella.py`, `periodo`: le settimane dopo il 5 ottobre 2026 non entrano nell'esame. Per le prove solo in avanti (la 291, dal 28 dicembre 2026) l'esame oggi non vedrebbe niente: va
+sistemato prima delle 26 settimane, con un parametro per le serie in avanti, senza cambiare il conto delle prove già giudicate.
+
 ### P56. L'interesse aperto «di fine giornata» era spesso quello di inizio giornata, dal 2024 (23 dicembre 2026)
 Trovato dalla verifica della prova 294. L'archivio di Binance pubblica i file delle posizioni con le righe in disordine (campione alla fonte: 1 file su 36 nel 2022-2023, 20 su 20 nel 2024), e
 `research/programma6/scarico_metrics.py` prendeva l'ultima riga: un valore vecchio fino a 24 ore, **mai del futuro**. Corretto, con un test; i riassunti si rifanno con `rifai_metrics`.
