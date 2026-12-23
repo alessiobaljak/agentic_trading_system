@@ -1068,8 +1068,8 @@ chiave del conto vero, in sola lettura, prima dell'accensione.
 ### P56. L'interesse aperto «di fine giornata» era spesso quello di inizio giornata, dal 2024 (23 dicembre 2026)
 Trovato dalla verifica della prova 294. L'archivio di Binance pubblica i file delle posizioni con le righe in disordine (campione alla fonte: 1 file su 36 nel 2022-2023, 20 su 20 nel 2024), e
 `research/programma6/scarico_metrics.py` prendeva l'ultima riga: un valore vecchio fino a 24 ore, **mai del futuro**. Corretto, con un test; i riassunti si rifanno con `rifai_metrics`.
-**Chi lo usa**: le prove 11, 14 (e le candidate del conto a tavolino che guardano l'interesse aperto), 218, 260 e il programma 9; la 185 e la 242 hanno un lettore loro. **Non** lo usa nessuna strategia del bot (G1, G1 neutra, G11, F5,
-le versioni con la tendenza: solo funding e prezzi). Da fare: rilanciare 14 e 218 sul dato corretto e vedere se i verdetti cambiano.
+**Chi lo usa**: il segnale K1 (prove di K1 del programma 6 e 7, con la sua riga nel conto a tavolino), le prove 11, 14 e 218, il programma 9; la 185 e la 242 hanno un lettore loro, la 260 usa solo i rapporti medi. **Non** lo usa nessuna strategia del bot (G1, G1 neutra, G11, F5,
+le versioni con la tendenza: solo funding e prezzi). Da fare: rilanciare K1, la 14 e la 218 sul dato corretto e vedere se i verdetti cambiano.
 
 ### P55. Prima di accendere F5 con la tendenza sul conto vero (revisione del 23 dicembre 2026, `reviews/reports/2026-12-23-tendenza-conto-vero.md`)
 Pronta e spenta in `conto_vero.STRATEGIE`; si accende cambiando `STRATEGIA`, con un'altra revisione, l'approvazione del proprietario dalla dashboard e il riavvio. **Fatti il 23 dicembre**: C440 (il
