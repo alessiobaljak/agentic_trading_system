@@ -1073,7 +1073,9 @@ sistemato prima delle 26 settimane, con un parametro per le serie in avanti, sen
 Trovato dalla verifica della prova 294. L'archivio di Binance pubblica i file delle posizioni con le righe in disordine (campione alla fonte: 1 file su 36 nel 2022-2023, 20 su 20 nel 2024), e
 `research/programma6/scarico_metrics.py` prendeva l'ultima riga: un valore vecchio fino a 24 ore, **mai del futuro**. Corretto, con un test; i riassunti si rifanno con `rifai_metrics`.
 **Chi lo usa**: il segnale K1 (prove di K1 del programma 6 e 7, con la sua riga nel conto a tavolino), le prove 11, 14 e 218, il programma 9; la 185 e la 242 hanno un lettore loro, la 260 usa solo i rapporti medi. **Non** lo usa nessuna strategia del bot (G1, G1 neutra, G11, F5,
-le versioni con la tendenza: solo funding e prezzi). Da fare: rilanciare K1, la 14 e la 218 sul dato corretto e vedere se i verdetti cambiano.
+le versioni con la tendenza: solo funding e prezzi). **Ricontrollo fatto il 23 dicembre** (`research/programma6/ricontrollo_oi.py`, solo fino al 2024): **nessun verdetto cambia**. Sharpe dal 2022, serie salvata allora → rifatta oggi: K1 0,71 → 0,67, K2 1,08 → 1,07, M7
+1,11 → 1,36, la miscela F5 + M7 + K2 1,72 → 1,83 (F5 da sola 1,77 → 1,67: non usa l'interesse aperto, quindi una parte delle differenze viene dal pannello corretto a novembre, non da questo errore).
+La 218 sul dato corretto: tutte e tre le varianti in perdita (−17%, −51% e −46%), resta no. I dati del 2025-2026 si rifanno per il conto a tavolino (K1, K2 e la miscela), che si aggiorna da solo la mattina dopo.
 
 ### P55. Prima di accendere F5 con la tendenza sul conto vero (revisione del 23 dicembre 2026, `reviews/reports/2026-12-23-tendenza-conto-vero.md`)
 Pronta e spenta in `conto_vero.STRATEGIE`; si accende cambiando `STRATEGIA`, con un'altra revisione, l'approvazione del proprietario dalla dashboard e il riavvio. **Fatti il 23 dicembre**: C440 (il
