@@ -361,3 +361,6 @@ Stime (USDT l'anno su 1.000): **MI** i minuti fra la mezzanotte e l'acquisto, ci
 
 ## Idea nuova del 22 dicembre 2026 (20:17, scout; rapporto `research/scout/idee_2026-12-22_giro2017.md`)
 **IL** spostare i soldi fra il lato comprato e quello venduto di F5 con il clima del mercato, a esposizione fissa: circa 15 USDT l'anno su 1.000 (0,12 × 100-200; prova 293: **no**, la migliore guadagna di più ma con il doppio dei giorni brutti).
+
+## Idee nuove del 23 dicembre 2026 (08:17, scout; rapporto `research/scout/idee_2026-12-23_giro0817.md`)
+Stime dello scout (USDT l'anno su 1.000), tutte per le settimane di forte rialzo: **GF** comprare nella giornata di forte rialzo, circa 10 (0,12 × 80; prova 295); **CF** fuori dalle vendite di F5 le monete con la febbre coreana, circa 5; **ZW** la spinta di ampiezza di Zweig, circa 3 (pochi casi). Dalla coda è partita anche **PA**, la pressione degli affollati, circa 6 (0,06 × 100; prova 294).
