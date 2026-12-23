@@ -1,0 +1,664 @@
+{
+ "lunedi_f3_b20-20_uguali": {
+  "rendimento_composto": 4.294048283794315,
+  "equity_finale": 5.294048283794315,
+  "sharpe_365": 0.9290954820719259,
+  "discesa_con_chiusure_orarie": -0.7569564060863523,
+  "discesa_fine_giorno": -0.686420245791656,
+  "per_anno_composto": {
+   "2021": 3.4466330029940906,
+   "2022": -0.20783337991706552,
+   "2023": -0.3068896691661658,
+   "2024": 1.1683915213518152
+  },
+  "giorni": 1456,
+  "giorni_fermi": 49,
+  "costo_medio_giorno_punti": 0.00023801699404938975,
+  "costo_annuo_punti": 0.08687620282802726,
+  "chiusure_soglia": 0,
+  "stop_scatti": 11,
+  "giorno_peggiore": -0.2768086246387599,
+  "monete_comprate_media": 18.004807692307693,
+  "monete_vendute_media": 16.6875,
+  "senza_candele": {
+   "coppie": 53,
+   "totale": 7216,
+   "quota_peso_senza_candele": 0.006953124999999124,
+   "ordini": [
+    11081,
+    10802,
+    95
+   ]
+  }
+ },
+ "lunedi_f3_b10-30_inv_vol": {
+  "rendimento_composto": -0.12514836739997492,
+  "equity_finale": 0.8748516326000251,
+  "sharpe_365": 0.33228779440762585,
+  "discesa_con_chiusure_orarie": -0.9071143540737349,
+  "discesa_fine_giorno": -0.9037005825816576,
+  "per_anno_composto": {
+   "2021": -0.1530113265825953,
+   "2022": -0.2799090609382444,
+   "2023": -0.5901103475893682,
+   "2024": 2.4994718388729518
+  },
+  "giorni": 1456,
+  "giorni_fermi": 61,
+  "costo_medio_giorno_punti": 0.00020127333770671792,
+  "costo_annuo_punti": 0.07346476826295203,
+  "chiusure_soglia": 0,
+  "stop_scatti": 13,
+  "giorno_peggiore": -0.3242894138816208,
+  "monete_comprate_media": 13.192307692307692,
+  "monete_vendute_media": 10.288461538461538,
+  "senza_candele": {
+   "coppie": 49,
+   "totale": 4884,
+   "quota_peso_senza_candele": 0.007755884717073784,
+   "ordini": [
+    6693,
+    6499,
+    82
+   ]
+  }
+ },
+ "lunedi_f3_b30-50_uguali": {
+  "rendimento_composto": 9.031717179533379,
+  "equity_finale": 10.031717179533379,
+  "sharpe_365": 1.5070039965698248,
+  "discesa_con_chiusure_orarie": -0.534355661333878,
+  "discesa_fine_giorno": -0.5297771338583718,
+  "per_anno_composto": {
+   "2021": 2.138209495940011,
+   "2022": 0.44176333405855095,
+   "2023": 0.2602449533217637,
+   "2024": 0.7593182343224238
+  },
+  "giorni": 1456,
+  "giorni_fermi": 13,
+  "costo_medio_giorno_punti": 0.00015206244254118453,
+  "costo_annuo_punti": 0.055502791527532354,
+  "chiusure_soglia": 0,
+  "stop_scatti": 3,
+  "giorno_peggiore": -0.17562597225516485,
+  "monete_comprate_media": 33.75480769230769,
+  "monete_vendute_media": 35.9375,
+  "senza_candele": {
+   "coppie": 78,
+   "totale": 14496,
+   "quota_peso_senza_candele": 0.005010496739450875,
+   "ordini": [
+    17442,
+    17020,
+    133
+   ]
+  }
+ },
+ "lunedi_f7_b20-40_inv_vol": {
+  "rendimento_composto": 28.21312334818011,
+  "equity_finale": 29.21312334818011,
+  "sharpe_365": 2.146434127101291,
+  "discesa_con_chiusure_orarie": -0.42966503990992044,
+  "discesa_fine_giorno": -0.4190832525419492,
+  "per_anno_composto": {
+   "2021": 4.153147268066119,
+   "2022": 0.5783592360630203,
+   "2023": 0.5027146931133077,
+   "2024": 1.3901384016866172
+  },
+  "giorni": 1456,
+  "giorni_fermi": 10,
+  "costo_medio_giorno_punti": 0.0001347931439583331,
+  "costo_annuo_punti": 0.04919949754479158,
+  "chiusure_soglia": 0,
+  "stop_scatti": 2,
+  "giorno_peggiore": -0.16201906199634197,
+  "monete_comprate_media": 24.629807692307693,
+  "monete_vendute_media": 24.58173076923077,
+  "senza_candele": {
+   "coppie": 77,
+   "totale": 10236,
+   "quota_peso_senza_candele": 0.0054060505632487835,
+   "ordini": [
+    12960,
+    12635,
+    125
+   ]
+  }
+ },
+ "lunedi_f7_b10-30_uguali": {
+  "rendimento_composto": 19.10986417922162,
+  "equity_finale": 20.10986417922162,
+  "sharpe_365": 1.502587491047301,
+  "discesa_con_chiusure_orarie": -0.5635502842885605,
+  "discesa_fine_giorno": -0.5533524787362304,
+  "per_anno_composto": {
+   "2021": 1.566652946965049,
+   "2022": 0.35682076566313303,
+   "2023": 0.9215291561152053,
+   "2024": 2.0051941043073036
+  },
+  "giorni": 1456,
+  "giorni_fermi": 31,
+  "costo_medio_giorno_punti": 0.0001396148004633154,
+  "costo_annuo_punti": 0.05095940216911012,
+  "chiusure_soglia": 0,
+  "stop_scatti": 7,
+  "giorno_peggiore": -0.29038026330979727,
+  "monete_comprate_media": 14.514423076923077,
+  "monete_vendute_media": 12.846153846153847,
+  "senza_candele": {
+   "coppie": 46,
+   "totale": 5691,
+   "quota_peso_senza_candele": 0.008359107032034234,
+   "ordini": [
+    7442,
+    7264,
+    75
+   ]
+  }
+ },
+ "lunedi_f14_b20-20_inv_vol": {
+  "rendimento_composto": 17.503169178384923,
+  "equity_finale": 18.503169178384923,
+  "sharpe_365": 1.6816741008573075,
+  "discesa_con_chiusure_orarie": -0.5406734775163629,
+  "discesa_fine_giorno": -0.5278297685491198,
+  "per_anno_composto": {
+   "2021": 2.8100730066359927,
+   "2022": 0.6295217847307053,
+   "2023": 0.2781154516047779,
+   "2024": 1.3317531179237974
+  },
+  "giorni": 1456,
+  "giorni_fermi": 17,
+  "costo_medio_giorno_punti": 0.00015666563132923206,
+  "costo_annuo_punti": 0.0571829554351697,
+  "chiusure_soglia": 0,
+  "stop_scatti": 3,
+  "giorno_peggiore": -0.23290794512722646,
+  "monete_comprate_media": 18.620192307692307,
+  "monete_vendute_media": 18.278846153846153,
+  "senza_candele": {
+   "coppie": 65,
+   "totale": 7675,
+   "quota_peso_senza_candele": 0.005973259225617494,
+   "ordini": [
+    10395,
+    10123,
+    106
+   ]
+  }
+ },
+ "lunedi_f14_b20-40_uguali": {
+  "rendimento_composto": 5.722307120351676,
+  "equity_finale": 6.722307120351676,
+  "sharpe_365": 1.2611036550275352,
+  "discesa_con_chiusure_orarie": -0.6666635234232041,
+  "discesa_fine_giorno": -0.6583172214455804,
+  "per_anno_composto": {
+   "2021": 1.649226855988795,
+   "2022": 0.18874291668780074,
+   "2023": 0.5868935365077033,
+   "2024": 0.3451275500876503
+  },
+  "giorni": 1456,
+  "giorni_fermi": 13,
+  "costo_medio_giorno_punti": 0.00011422813973739732,
+  "costo_annuo_punti": 0.04169327100415002,
+  "chiusure_soglia": 0,
+  "stop_scatti": 3,
+  "giorno_peggiore": -0.23072608462631095,
+  "monete_comprate_media": 25.129807692307693,
+  "monete_vendute_media": 25.620192307692307,
+  "senza_candele": {
+   "coppie": 71,
+   "totale": 10556,
+   "quota_peso_senza_candele": 0.006274733211489585,
+   "ordini": [
+    12635,
+    12316,
+    115
+   ]
+  }
+ },
+ "lunedi_f14_b30-50_inv_vol": {
+  "rendimento_composto": 4.118806417424514,
+  "equity_finale": 5.118806417424514,
+  "sharpe_365": 1.1928504753316633,
+  "discesa_con_chiusure_orarie": -0.4214915237744129,
+  "discesa_fine_giorno": -0.41153372391585785,
+  "per_anno_composto": {
+   "2021": 0.7861977909459212,
+   "2022": 0.22775345039288197,
+   "2023": 0.27163796682207053,
+   "2024": 0.835542770199174
+  },
+  "giorni": 1456,
+  "giorni_fermi": 8,
+  "costo_medio_giorno_punti": 9.678768683077226e-05,
+  "costo_annuo_punti": 0.03532750569323188,
+  "chiusure_soglia": 0,
+  "stop_scatti": 1,
+  "giorno_peggiore": -0.16264485144423468,
+  "monete_comprate_media": 35.42307692307692,
+  "monete_vendute_media": 36.45192307692308,
+  "senza_candele": {
+   "coppie": 88,
+   "totale": 14950,
+   "quota_peso_senza_candele": 0.004066629080232995,
+   "ordini": [
+    17156,
+    16738,
+    143
+   ]
+  }
+ },
+ "lunedi_f30_b20-20_uguali": {
+  "rendimento_composto": 3.463528102445121,
+  "equity_finale": 4.463528102445121,
+  "sharpe_365": 0.9612020390227428,
+  "discesa_con_chiusure_orarie": -0.7071214120909713,
+  "discesa_fine_giorno": -0.7021185518857052,
+  "per_anno_composto": {
+   "2021": 1.6965749443347304,
+   "2022": 0.12130704506863732,
+   "2023": 0.6713607003062385,
+   "2024": -0.11677563407231495
+  },
+  "giorni": 1456,
+  "giorni_fermi": 34,
+  "costo_medio_giorno_punti": 0.00013447426310383008,
+  "costo_annuo_punti": 0.04908310603289798,
+  "chiusure_soglia": 0,
+  "stop_scatti": 5,
+  "giorno_peggiore": -0.15159300123600994,
+  "monete_comprate_media": 18.629807692307693,
+  "monete_vendute_media": 18.379807692307693,
+  "senza_candele": {
+   "coppie": 60,
+   "totale": 7698,
+   "quota_peso_senza_candele": 0.00721153846153736,
+   "ordini": [
+    9609,
+    9361,
+    96
+   ]
+  }
+ },
+ "lunedi_f30_b10-30_inv_vol": {
+  "rendimento_composto": 6.697082436736486,
+  "equity_finale": 7.697082436736486,
+  "sharpe_365": 1.127600494939767,
+  "discesa_con_chiusure_orarie": -0.45658318792448616,
+  "discesa_fine_giorno": -0.4467178626667455,
+  "per_anno_composto": {
+   "2021": 0.7244905366620875,
+   "2022": 0.14540678907520888,
+   "2023": 1.1422398411627532,
+   "2024": 0.8190200141505124
+  },
+  "giorni": 1456,
+  "giorni_fermi": 16,
+  "costo_medio_giorno_punti": 0.0001271530785705232,
+  "costo_annuo_punti": 0.04641087367824097,
+  "chiusure_soglia": 0,
+  "stop_scatti": 4,
+  "giorno_peggiore": -0.2315875582803546,
+  "monete_comprate_media": 15.086538461538462,
+  "monete_vendute_media": 14.79326923076923,
+  "senza_candele": {
+   "coppie": 44,
+   "totale": 6215,
+   "quota_peso_senza_candele": 0.005020809130933225,
+   "ordini": [
+    7201,
+    7022,
+    71
+   ]
+  }
+ },
+ "lunedi_f30_b30-50_uguali": {
+  "rendimento_composto": 0.37875705088945666,
+  "equity_finale": 1.3787570508894567,
+  "sharpe_365": 0.42450234205963217,
+  "discesa_con_chiusure_orarie": -0.4939494157987704,
+  "discesa_fine_giorno": -0.48547650514669605,
+  "per_anno_composto": {
+   "2021": -0.0022220350807172773,
+   "2022": -0.35371738072501513,
+   "2023": 0.7306621542458838,
+   "2024": 0.23543262124537123
+  },
+  "giorni": 1456,
+  "giorni_fermi": 12,
+  "costo_medio_giorno_punti": 9.009913680645591e-05,
+  "costo_annuo_punti": 0.03288618493435641,
+  "chiusure_soglia": 0,
+  "stop_scatti": 3,
+  "giorno_peggiore": -0.4014300622406003,
+  "monete_comprate_media": 35.24519230769231,
+  "monete_vendute_media": 36.67307692307692,
+  "senza_candele": {
+   "coppie": 79,
+   "totale": 14959,
+   "quota_peso_senza_candele": 0.004917993577653192,
+   "ordini": [
+    16686,
+    16251,
+    138
+   ]
+  }
+ },
+ "giorno_f3_b20-40_inv_vol": {
+  "rendimento_composto": 21.988541582573365,
+  "equity_finale": 22.988541582573365,
+  "sharpe_365": 2.013227088477637,
+  "discesa_con_chiusure_orarie": -0.3840284432612324,
+  "discesa_fine_giorno": -0.3740041904947121,
+  "per_anno_composto": {
+   "2021": 3.9368042836469854,
+   "2022": 0.3643972588609481,
+   "2023": 0.18397740520571437,
+   "2024": 1.8825792568405513
+  },
+  "giorni": 1456,
+  "giorni_fermi": 2,
+  "costo_medio_giorno_punti": 0.0004088890010240198,
+  "costo_annuo_punti": 0.14924448537376722,
+  "chiusure_soglia": 0,
+  "stop_scatti": 1,
+  "giorno_peggiore": -0.12158063441450184,
+  "monete_comprate_media": 24.274725274725274,
+  "monete_vendute_media": 25.10096153846154,
+  "senza_candele": {
+   "monete_giorno_senza_candele": 506,
+   "su": 71891,
+   "ordini": [
+    79679,
+    77634,
+    575
+   ]
+  }
+ },
+ "giorno_f3_b10-30_uguali": {
+  "rendimento_composto": 5.663422564368964,
+  "equity_finale": 6.663422564368964,
+  "sharpe_365": 1.0126647074223436,
+  "discesa_con_chiusure_orarie": -0.7569463106969196,
+  "discesa_fine_giorno": -0.7519434828510247,
+  "per_anno_composto": {
+   "2021": 1.9770790091244845,
+   "2022": 0.2043741902367009,
+   "2023": -0.10470467879248535,
+   "2024": 1.0757700412292026
+  },
+  "giorni": 1456,
+  "giorni_fermi": 31,
+  "costo_medio_giorno_punti": 0.0004717608799441865,
+  "costo_annuo_punti": 0.17219272117962808,
+  "chiusure_soglia": 0,
+  "stop_scatti": 8,
+  "giorno_peggiore": -0.19878189150474768,
+  "monete_comprate_media": 14.151098901098901,
+  "monete_vendute_media": 12.475961538461538,
+  "senza_candele": {
+   "monete_giorno_senza_candele": 352,
+   "su": 38769,
+   "ordini": [
+    43260,
+    42031,
+    406
+   ]
+  }
+ },
+ "giorno_f7_b20-20_inv_vol": {
+  "rendimento_composto": 8.860808525550938,
+  "equity_finale": 9.860808525550938,
+  "sharpe_365": 1.379816894457672,
+  "discesa_con_chiusure_orarie": -0.6624698267743954,
+  "discesa_fine_giorno": -0.6341702633696722,
+  "per_anno_composto": {
+   "2021": 1.4281888005059473,
+   "2022": 0.47648038618163335,
+   "2023": 0.1143868089837703,
+   "2024": 1.468120898588861
+  },
+  "giorni": 1456,
+  "giorni_fermi": 23,
+  "costo_medio_giorno_punti": 0.00044013552790884476,
+  "costo_annuo_punti": 0.16064946768672833,
+  "chiusure_soglia": 0,
+  "stop_scatti": 5,
+  "giorno_peggiore": -0.17151238056810414,
+  "monete_comprate_media": 18.599587912087912,
+  "monete_vendute_media": 18.15247252747253,
+  "senza_candele": {
+   "monete_giorno_senza_candele": 487,
+   "su": 53511,
+   "ordini": [
+    60423,
+    58808,
+    561
+   ]
+  }
+ },
+ "giorno_f7_b20-40_uguali": {
+  "rendimento_composto": 14.725490061861958,
+  "equity_finale": 15.725490061861958,
+  "sharpe_365": 1.6632700518920562,
+  "discesa_con_chiusure_orarie": -0.5485464416127117,
+  "discesa_fine_giorno": -0.5413207634912471,
+  "per_anno_composto": {
+   "2021": 3.558680481320822,
+   "2022": 0.44536163150729347,
+   "2023": 0.28091357835561337,
+   "2024": 0.8632395054597204
+  },
+  "giorni": 1456,
+  "giorni_fermi": 4,
+  "costo_medio_giorno_punti": 0.0002580036012324504,
+  "costo_annuo_punti": 0.0941713144498444,
+  "chiusure_soglia": 0,
+  "stop_scatti": 1,
+  "giorno_peggiore": -0.13585512933909372,
+  "monete_comprate_media": 25.17239010989011,
+  "monete_vendute_media": 26.59271978021978,
+  "senza_candele": {
+   "monete_giorno_senza_candele": 620,
+   "su": 75370,
+   "ordini": [
+    79693,
+    77605,
+    691
+   ]
+  }
+ },
+ "giorno_f7_b30-50_inv_vol": {
+  "rendimento_composto": 11.676846910551289,
+  "equity_finale": 12.676846910551289,
+  "sharpe_365": 1.9362769160702211,
+  "discesa_con_chiusure_orarie": -0.32184525769230454,
+  "discesa_fine_giorno": -0.31801445886109925,
+  "per_anno_composto": {
+   "2021": 3.175079050181253,
+   "2022": 0.3165496722630059,
+   "2023": -0.08537506222260138,
+   "2024": 1.5215422831702465
+  },
+  "giorni": 1456,
+  "giorni_fermi": 0,
+  "costo_medio_giorno_punti": 0.00024452228485194184,
+  "costo_annuo_punti": 0.08925063397095877,
+  "chiusure_soglia": 0,
+  "stop_scatti": 0,
+  "giorno_peggiore": -0.09820057221410528,
+  "monete_comprate_media": 35.3853021978022,
+  "monete_vendute_media": 37.122252747252745,
+  "senza_candele": {
+   "monete_giorno_senza_candele": 762,
+   "su": 105571,
+   "ordini": [
+    110396,
+    107488,
+    832
+   ]
+  }
+ },
+ "giorno_f14_b20-20_uguali": {
+  "rendimento_composto": 11.282817025390264,
+  "equity_finale": 12.282817025390264,
+  "sharpe_365": 1.4193645593148552,
+  "discesa_con_chiusure_orarie": -0.5352896952484101,
+  "discesa_fine_giorno": -0.5308615905592964,
+  "per_anno_composto": {
+   "2021": 2.3567441802167584,
+   "2022": -0.0602969420193773,
+   "2023": 0.5216422929889488,
+   "2024": 1.5590367740426214
+  },
+  "giorni": 1456,
+  "giorni_fermi": 23,
+  "costo_medio_giorno_punti": 0.0003040124875831316,
+  "costo_annuo_punti": 0.11096455796784302,
+  "chiusure_soglia": 0,
+  "stop_scatti": 5,
+  "giorno_peggiore": -0.2177748891818052,
+  "monete_comprate_media": 18.628434065934066,
+  "monete_vendute_media": 18.310439560439562,
+  "senza_candele": {
+   "monete_giorno_senza_candele": 518,
+   "su": 53783,
+   "ordini": [
+    58349,
+    56720,
+    579
+   ]
+  }
+ },
+ "giorno_f14_b10-30_inv_vol": {
+  "rendimento_composto": 12.950230091153164,
+  "equity_finale": 13.950230091153164,
+  "sharpe_365": 1.4837941922773001,
+  "discesa_con_chiusure_orarie": -0.5113531696059399,
+  "discesa_fine_giorno": -0.49774880392927656,
+  "per_anno_composto": {
+   "2021": 1.2457064380254383,
+   "2022": 0.46587402241997755,
+   "2023": 0.4790742548158682,
+   "2024": 1.8651130352496796
+  },
+  "giorni": 1456,
+  "giorni_fermi": 7,
+  "costo_medio_giorno_punti": 0.00021727431879441545,
+  "costo_annuo_punti": 0.07930512635996163,
+  "chiusure_soglia": 0,
+  "stop_scatti": 2,
+  "giorno_peggiore": -0.18740877414084045,
+  "monete_comprate_media": 15.06043956043956,
+  "monete_vendute_media": 15.594780219780219,
+  "senza_candele": {
+   "monete_giorno_senza_candele": 423,
+   "su": 44634,
+   "ordini": [
+    46382,
+    45046,
+    460
+   ]
+  }
+ },
+ "giorno_f14_b30-50_uguali": {
+  "rendimento_composto": 5.334622023000849,
+  "equity_finale": 6.334622023000849,
+  "sharpe_365": 1.4257153774150844,
+  "discesa_con_chiusure_orarie": -0.4777777368892623,
+  "discesa_fine_giorno": -0.46197347725869,
+  "per_anno_composto": {
+   "2021": 1.359412080139415,
+   "2022": 0.009621787626372003,
+   "2023": 0.49229273726914236,
+   "2024": 0.7819855096968429
+  },
+  "giorni": 1456,
+  "giorni_fermi": 2,
+  "costo_medio_giorno_punti": 0.0001703326197591963,
+  "costo_annuo_punti": 0.06217140621210665,
+  "chiusure_soglia": 0,
+  "stop_scatti": 1,
+  "giorno_peggiore": -0.09604195034809804,
+  "monete_comprate_media": 35.660027472527474,
+  "monete_vendute_media": 36.89697802197802,
+  "senza_candele": {
+   "monete_giorno_senza_candele": 765,
+   "su": 105643,
+   "ordini": [
+    108656,
+    105737,
+    837
+   ]
+  }
+ },
+ "giorno_f30_b20-40_inv_vol": {
+  "rendimento_composto": 2.9809432695204605,
+  "equity_finale": 3.9809432695204605,
+  "sharpe_365": 1.0231169980491073,
+  "discesa_con_chiusure_orarie": -0.4816791562975017,
+  "discesa_fine_giorno": -0.46508475107182135,
+  "per_anno_composto": {
+   "2021": 0.717820563803609,
+   "2022": 0.1502931966354295,
+   "2023": 0.38873318986199235,
+   "2024": 0.45071073651163673
+  },
+  "giorni": 1456,
+  "giorni_fermi": 12,
+  "costo_medio_giorno_punti": 0.000161264772303841,
+  "costo_annuo_punti": 0.05886164189090196,
+  "chiusure_soglia": 0,
+  "stop_scatti": 2,
+  "giorno_peggiore": -0.13754833555107737,
+  "monete_comprate_media": 25.720467032967033,
+  "monete_vendute_media": 26.88598901098901,
+  "senza_candele": {
+   "monete_giorno_senza_candele": 567,
+   "su": 76595,
+   "ordini": [
+    78144,
+    76052,
+    615
+   ]
+  }
+ },
+ "giorno_f30_b10-30_uguali": {
+  "rendimento_composto": 5.179919485252428,
+  "equity_finale": 6.179919485252428,
+  "sharpe_365": 1.0698927009548762,
+  "discesa_con_chiusure_orarie": -0.6441392203654683,
+  "discesa_fine_giorno": -0.6361862659377073,
+  "per_anno_composto": {
+   "2021": 1.8600162685029127,
+   "2022": -0.06243883962532204,
+   "2023": 1.0499558141912848,
+   "2024": 0.12426892129111278
+  },
+  "giorni": 1456,
+  "giorni_fermi": 30,
+  "costo_medio_giorno_punti": 0.000167493212537174,
+  "costo_annuo_punti": 0.06113502257606851,
+  "chiusure_soglia": 0,
+  "stop_scatti": 5,
+  "giorno_peggiore": -0.13223430234193845,
+  "monete_comprate_media": 15.151098901098901,
+  "monete_vendute_media": 15.646291208791208,
+  "senza_candele": {
+   "monete_giorno_senza_candele": 417,
+   "su": 44841,
+   "ordini": [
+    45892,
+    44560,
+    449
+   ]
+  }
+ }
+}

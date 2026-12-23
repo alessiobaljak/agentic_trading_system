@@ -1,0 +1,162 @@
+{
+ "G1": {
+  "2021-2024": {
+   "totale": 16.300776713391784,
+   "annuo": 1.0414604799320846,
+   "sharpe": 1.8634287143485482,
+   "discesa": -0.45343396988617723
+  },
+  "2025-2026": {
+   "totale": 3.1755163779568356,
+   "annuo": 1.080660160270368,
+   "sharpe": 2.1721147251409723,
+   "discesa": -0.30047124076780674
+  },
+  "regge_nel_periodo_chiuso": true,
+  "periodo_chiuso_mai_visto_prima": false
+ },
+ "G1 neutra": {
+  "2021-2024": {
+   "totale": 18.96549680894741,
+   "annuo": 1.1160013604908143,
+   "sharpe": 2.0467314984717446,
+   "discesa": -0.3482547828125284
+  },
+  "2025-2026": {
+   "totale": 2.1454176588368896,
+   "annuo": 0.7994096200021097,
+   "sharpe": 1.876760906342862,
+   "discesa": -0.3216106877895094
+  },
+  "regge_nel_periodo_chiuso": true,
+  "periodo_chiuso_mai_visto_prima": false
+ },
+ "G11": {
+  "2021-2024": {
+   "totale": 30.52989347383611,
+   "annuo": 1.3724364672859637,
+   "sharpe": 2.2236772542944423,
+   "discesa": -0.4190310197675836
+  },
+  "2025-2026": {
+   "totale": 3.0882086065017402,
+   "annuo": 1.0582426663136082,
+   "sharpe": 2.0797836533867935,
+   "discesa": -0.29360901545114837
+  },
+  "regge_nel_periodo_chiuso": true,
+  "periodo_chiuso_mai_visto_prima": false
+ },
+ "F5": {
+  "2021-2024": {
+   "totale": 27.65892351324842,
+   "annuo": 1.316406177890523,
+   "sharpe": 2.128211236695838,
+   "discesa": -0.43725286005524266
+  },
+  "2025-2026": {
+   "totale": 2.365219056524579,
+   "annuo": 0.8628091189606566,
+   "sharpe": 1.7379622877016172,
+   "discesa": -0.4207339377560454
+  },
+  "regge_nel_periodo_chiuso": true,
+  "periodo_chiuso_mai_visto_prima": false
+ },
+ "Eventi": {
+  "2021-2024": {
+   "totale": 1.38086819379396,
+   "annuo": 0.24254759831468342,
+   "sharpe": 3.96264597010202,
+   "discesa": -0.1293593770600857
+  },
+  "2025-2026": {
+   "totale": 1.0972024456323717,
+   "annuo": 0.46179292771008473,
+   "sharpe": 3.7630616829912706,
+   "discesa": -0.2532329923602977
+  },
+  "regge_nel_periodo_chiuso": false,
+  "periodo_chiuso_mai_visto_prima": false
+ },
+ "G1 tendenza": {
+  "2021-2024": {
+   "totale": 62.72355679292693,
+   "annuo": 1.8293961658166746,
+   "sharpe": 2.2456787189593537,
+   "discesa": -0.35165963283852597
+  },
+  "2025-2026": {
+   "totale": 8.47648238334835,
+   "annuo": 2.167151504281735,
+   "sharpe": 2.1217565277601773,
+   "discesa": -0.35170824409246426
+  },
+  "regge_nel_periodo_chiuso": true,
+  "periodo_chiuso_mai_visto_prima": true
+ },
+ "G1 tendenza a metà": {
+  "2021-2024": {
+   "totale": 24.28617715510776,
+   "annuo": 1.2449252904065808,
+   "sharpe": 2.061217369210178,
+   "discesa": -0.4154375217727716
+  },
+  "2025-2026": {
+   "totale": 4.293259048834868,
+   "annuo": 1.3496856262291472,
+   "sharpe": 2.372684444219746,
+   "discesa": -0.27915431505668886
+  },
+  "regge_nel_periodo_chiuso": true,
+  "periodo_chiuso_mai_visto_prima": true
+ },
+ "F5 tendenza": {
+  "2021-2024": {
+   "totale": 89.8292143785657,
+   "annuo": 2.091917764953172,
+   "sharpe": 2.328826523294427,
+   "discesa": -0.34947087492283835
+  },
+  "2025-2026": {
+   "totale": 23.659013518651502,
+   "annuo": 4.171101326932133,
+   "sharpe": 2.848580205468888,
+   "discesa": -0.36868590744216057
+  },
+  "regge_nel_periodo_chiuso": true,
+  "periodo_chiuso_mai_visto_prima": true
+ },
+ "F5 tetto 30%": {
+  "2021-2024": {
+   "totale": 86.09455352331855,
+   "annuo": 2.059588649672059,
+   "sharpe": 2.297378862281784,
+   "discesa": -0.3502356327065874
+  },
+  "2025-2026": {
+   "totale": 17.76866370304298,
+   "annuo": 3.4958669080487654,
+   "sharpe": 2.3503249674475453,
+   "discesa": -0.5278819489803671
+  },
+  "regge_nel_periodo_chiuso": false,
+  "periodo_chiuso_mai_visto_prima": true
+ },
+ "F5 tetto 50%": {
+  "2021-2024": {
+   "totale": 88.33819195412518,
+   "annuo": 2.079132443180772,
+   "sharpe": 2.324133059929928,
+   "discesa": -0.34947087492283835
+  },
+  "2025-2026": {
+   "totale": 23.99158442271232,
+   "annuo": 4.206736947448126,
+   "sharpe": 2.818501523049327,
+   "discesa": -0.3762992984686887
+  },
+  "regge_nel_periodo_chiuso": true,
+  "periodo_chiuso_mai_visto_prima": true
+ }
+}
