@@ -1,0 +1,41 @@
+{
+ "commit": "d8273fc",
+ "F5": {
+  "pesi_identici_a_quelli_originali": true,
+  "finale_mio": 29.21312334818011,
+  "finale_salvato": 29.21312334818011,
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 4.440892098500626e-16,
+  "differenza_massima_rendimento": 4.926614671774132e-16,
+  "stessi_giorni_fermi": true,
+  "sharpe_365": 2.146434127101291,
+  "stop": [
+   [
+    18671,
+    3
+   ],
+   [
+    19734,
+    14
+   ]
+  ],
+  "regge": true
+ },
+ "G1": {
+  "pesi_identici_a_quelli_originali": true,
+  "finale_mio": 17.095966626452935,
+  "finale_salvato": 17.095966626452935,
+  "differenza_finale": 0.0,
+  "differenza_massima_giornaliera": 2.220446049250313e-16,
+  "differenza_massima_rendimento": 9.974659986866641e-17,
+  "stessi_giorni_fermi": true,
+  "sharpe_365": 1.8578301647459021,
+  "stop": [
+   [
+    19738,
+    3
+   ]
+  ],
+  "regge": true
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "lunedi": {
+  "usata": {
+   "regola": "lunedi_f7_b20-40_inv_vol",
+   "decisione": "lunedi",
+   "finestra": 7,
+   "banda": "20/40",
+   "pesi": "inv_vol",
+   "usata": true,
+   "sharpe": 2.146434127101291,
+   "composto": 28.21312334818011,
+   "discesa_orarie": -0.42966503990992044,
+   "discesa_fine_giorno": -0.4190832525419492,
+   "anno_2021": 4.153147268066119,
+   "anno_2022": 0.5783592360630203,
+   "anno_2023": 0.5027146931133077,
+   "anno_2024": 1.3901384016866172,
+   "ogni_anno_positivo": true,
+   "stop": 2,
+   "costo_annuo_punti": 0.04919949754479158,
+   "monete_comprate": 24.629807692307693,
+   "monete_vendute": 24.58173076923077,
+   "posizione_sharpe": 1.0,
+   "quota_dello_sharpe_della_prima": 1.0,
+   "posizione_criterio": 1.0
+  },
+  "prima_per_sharpe": {
+   "regola": "lunedi_f7_b20-40_inv_vol",
+   "decisione": "lunedi",
+   "finestra": 7,
+   "banda": "20/40",
+   "pesi": "inv_vol",
+   "usata": true,
+   "sharpe": 2.146434127101291,
+   "composto": 28.21312334818011,
+   "discesa_orarie": -0.42966503990992044,
+   "discesa_fine_giorno": -0.4190832525419492,
+   "anno_2021": 4.153147268066119,
+   "anno_2022": 0.5783592360630203,
+   "anno_2023": 0.5027146931133077,
+   "anno_2024": 1.3901384016866172,
+   "ogni_anno_positivo": true,
+   "stop": 2,
+   "costo_annuo_punti": 0.04919949754479158,
+   "monete_comprate": 24.629807692307693,
+   "monete_vendute": 24.58173076923077,
+   "posizione_sharpe": 1.0,
+   "quota_dello_sharpe_della_prima": 1.0,
+   "posizione_criterio": 1.0
+  },
+  "prima_con_ogni_anno_positivo": "lunedi_f7_b20-40_inv_vol",
+  "lettura": "regge",
+  "lettura_fra_le_sole_ogni_anno_positivo": "regge",
+  "sharpe_minimo": 0.33228779440762585,
+  "sharpe_mediana": 1.2130537321811992,
+  "sharpe_massimo": 2.146434127101291,
+  "con_ogni_anno_positivo": 22,
+  "con_composto_positivo": 30,
+  "medie_sharpe_per_voce": {
+   "finestra": {
+    "3": 0.9889800523621165,
+    "7": 1.6138224671240287,
+    "14": 1.3213404175415437,
+    "30": 0.9093720737258071
+   },
+   "banda": {
+    "10/30": 1.0857182663188887,
+    "20/20": 1.230963281716027,
+    "20/40": 1.3065048656026361,
+    "30/50": 1.210328597115944
+   },
+   "pesi": {
+    "inv_vol": 1.2870931359385815,
+    "uguali": 1.1296643694381663
+   }
+  }
+ },
+ "giorno": {
+  "usata": {
+   "regola": "giorno_f7_b20-40_inv_vol",
+   "decisione": "giorno",
+   "finestra": 7,
+   "banda": "20/40",
+   "pesi": "inv_vol",
+   "usata": true,
+   "sharpe": 1.8578301647459021,
+   "composto": 16.095966626452935,
+   "discesa_orarie": -0.4585929657657518,
+   "discesa_fine_giorno": -0.4534339698861791,
+   "anno_2021": 3.3612032646901406,
+   "anno_2022": 0.5025422757150417,
+   "anno_2023": 0.06925847488361914,
+   "anno_2024": 1.4399331720241304,
+   "ogni_anno_positivo": true,
+   "stop": 1,
+   "costo_annuo_punti": 0.09563353871608295,
+   "monete_comprate": 25.17239010989011,
+   "monete_vendute": 26.59271978021978,
+   "posizione_sharpe": 6.0,
+   "quota_dello_sharpe_della_prima": 0.8615031180551442,
+   "posizione_criterio": 4.0
+  },
+  "prima_per_sharpe": {
+   "regola": "giorno_f3_b30-50_inv_vol",
+   "decisione": "giorno",
+   "finestra": 3,
+   "banda": "30/50",
+   "pesi": "inv_vol",
+   "usata": false,
+   "sharpe": 2.156498480167989,
+   "composto": 15.71068920235308,
+   "discesa_orarie": -0.3606031735263997,
+   "discesa_fine_giorno": -0.3558181189994962,
+   "anno_2021": 5.315811856448214,
+   "anno_2022": 0.3362910556291798,
+   "anno_2023": 0.08961262485859156,
+   "anno_2024": 0.8171550680629027,
+   "ogni_anno_positivo": true,
+   "stop": 1,
+   "costo_annuo_punti": 0.1296980016026083,
+   "monete_comprate": 34.58585164835165,
+   "monete_vendute": 36.80631868131868,
+   "posizione_sharpe": 1.0,
+   "quota_dello_sharpe_della_prima": 1.0,
+   "posizione_criterio": 1.0
+  },
+  "prima_con_ogni_anno_positivo": "giorno_f3_b30-50_inv_vol",
+  "lettura": "incerta",
+  "lettura_fra_le_sole_ogni_anno_positivo": "incerta",
+  "sharpe_minimo": 0.748379096614141,
+  "sharpe_mediana": 1.4225399683649698,
+  "sharpe_massimo": 2.156498480167989,
+  "con_ogni_anno_positivo": 21,
+  "con_composto_positivo": 32,
+  "medie_sharpe_per_voce": {
+   "finestra": {
+    "3": 1.6530334837744078,
+    "7": 1.5592864453399622,
+    "14": 1.4969355428448161,
+    "30": 1.0903409953553407
+   },
+   "banda": {
+    "10/30": 1.1917278147591623,
+    "20/20": 1.4531303880196986,
+    "20/40": 1.512122654399735,
+    "30/50": 1.6426156101359313
+   },
+   "pesi": {
+    "inv_vol": 1.53810196302088,
+    "uguali": 1.3616962706363835
+   }
+  }
+ },
+ "confronti": {
+  "G11_300_giorni": {
+   "G11": {
+    "sharpe": 2.2217851841320013,
+    "composto": 30.34379417989494,
+    "n": 1456,
+    "per_anno": {
+     "2021": 6.955008640423383,
+     "2022": 0.855250795479267,
+     "2023": 0.07969322829313708,
+     "2024": 0.9670160660896867
+    }
+   },
+   "G1": {
+    "sharpe": 1.857830164745903,
+    "composto": 16.095966626453485,
+    "n": 1456,
+    "per_anno": {
+     "2021": 3.361203264690184,
+     "2022": 0.502542275715052,
+     "2023": 0.06925847488363068,
+     "2024": 1.4399331720241473
+    }
+   }
+  },
+  "G1N_100_settimane_senza_stop": {
+   "G1N": {
+    "sharpe": 1.9168754858696258,
+    "composto": 6.594471755166071,
+    "n": 208,
+    "per_anno": {
+     "2021": 2.2339501651282814,
+     "2022": 0.1475127636542506,
+     "2023": 0.09613324838978765,
+     "2024": 0.8669959336991053
+    }
+   },
+   "G1": {
+    "sharpe": 1.8353203022802305,
+    "composto": 6.355397243645244,
+    "n": 208,
+    "per_anno": {
+     "2021": 1.7807618067301374,
+     "2022": 0.3285233178918432,
+     "2023": 0.05024437052678321,
+     "2024": 0.8957575709075722
+    }
+   }
+  },
+  "G1N_300_giorni_solo_2022_2024": {
+   "G1N": {
+    "sharpe": 1.4398888996089472,
+    "composto": 2.541348121698224,
+    "n": 1094,
+    "per_anno": {
+     "2022": 0.2265435000157865,
+     "2023": 0.15178347928614744,
+     "2024": 1.5067719168392402
+    }
+   },
+   "G1": {
+    "sharpe": 1.4559505483247484,
+    "composto": 2.9200114254862712,
+    "n": 1094,
+    "per_anno": {
+     "2022": 0.502542275715055,
+     "2023": 0.06925847488363135,
+     "2024": 1.439933172024149
+    }
+   }
+  }
+ }
+}
