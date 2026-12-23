@@ -1,0 +1,26 @@
+# Prova 156: letture delle regole, chiuse il 23 dicembre 2026 PRIMA di qualunque rendimento
+
+Al momento della scrittura erano stati guardati solo date, buchi, scarto prezzo/valore e differenze fra fonti (`VERIFICA.md`).
+
+1. **Calendario**: le sedute sono quelle di SPY su Yahoo. «Sedute» e «settimane» si contano su queste.
+2. **Scarto**: `d = Close Yahoo / (valore della quota / prodotto dei rapporti di `splits` con data successiva) − 1`, stesso giorno. Nessun frazionamento dopo il 2024.
+3. **Mediana**: delle 60 `d` delle 60 sedute precedenti (t esclusa); se `d` manca in un giorno si contano i 60 valori validi precedenti. La coppia deve avere almeno 60 prezzi prima di t.
+4. **Soglia**: «−0,50 punti» = `s ≤ −0,0050` (tolleranza 1e-12).
+5. **Tempi**: segnale la sera di t, entrata alla chiusura di t+1. Uscita: primo giorno u ≥ t+1 con `s ≥ 0`, si chiude alla chiusura di u+1; in ogni caso alla chiusura della 20ª seduta dopo quella di entrata.
+6. **Posti**: la sera di t i posti liberi sono 5 meno le posizioni aperte che non si chiudono alla chiusura di t+1. Non può rientrare un fondo che ha una posizione aperta la sera di t (anche se si chiude a t+1). Candidati: tutti i fondi con `s` sotto la soglia quella sera (non serve che l'abbiano appena attraversata); si prendono i più bassi; a parità, ordine alfabetico. Chi resta fuori non va in coda.
+7. **Misura**: 10% del valore del conto alla chiusura di entrata, fondo comprato e coppia venduta per lo stesso importo, quote ferme fino all'uscita (nessun ribilancio). La stessa coppia usata da più fondi si somma.
+8. **SPY al 100%**: riportato al 100% del valore del conto alla chiusura dei soli giorni in cui c'è un'entrata o un'uscita (costo 0,02% sullo scambio, README dell'area); negli altri giorni scivola.
+9. **Costi**: fondo 0,05% per lato (accanto 0,02% e 0,10%); coppia e SPY 0,02%; tassa SEC 0,0000206 su ogni vendita (compresa la vendita allo scoperto); nessun'altra tassa (le regole nominano solo la SEC). Dividendi nei prezzi `Adj Close`.
+10. **Debito**: `max(0, lunghi − valore del conto)` (il ricavato dei corti non lo riduce), 6,75%/360 per giorni di calendario. Per T+1 la notte dalla chiusura t−1 a t paga sul saldo dopo gli scambi di t−2. Nessun interesse sui contanti positivi (l'esame toglie i contanti a strategia e SPY). Prestito 0,5%/360 sul valore dei corti (accanto 3%). Accanto, solo informazione: debito compensato dal ricavato (README dell'area).
+11. **Una sola simulazione** dal 2008 al 31/12/2024 per variante; i periodi 2016-2024 e 2009-2015 si ritagliano dai rendimenti giornalieri.
+12. **V2**: cambia solo la soglia di entrata. **V3**: niente coppia, 10 posti; SPY resta al 100%.
+13. **V4**: entrata di fondo e coppia all'apertura di t+1 (`Adj Open`), misura = 10% del valore del conto della chiusura precedente; uscite invariate (in chiusura). All'apertura contano come occupati anche i posti che si liberano la stessa sera (mai più di 5 aperti insieme).
+14. **V5**: l'ultima seduta della settimana w si comprano (coperti) i 4 fondi ammessi con `s` più basso di w−1, qualunque sia il valore, e si tengono fino alla chiusura dell'ultima seduta della settimana dopo; un fondo confermato paga solo la differenza di misura.
+15. **V6**: si compra il fondo (e si vende la coppia) quando `s ≥ +0,0050`, scegliendo i più ALTI; l'uscita è **specchiata** (`s ≤ 0`, o 20 sedute). La lettura alla lettera (uscita ancora con `s ≥ 0`, cioè quasi subito) si calcola accanto e si registra come «V6 lettera»; la lettura fissata usa la V6 specchiata. «Non guadagna» = il conto con V6 non rende più dello SPY (parte aggiunta annua composta ≤ 0, netta).
+16. **Porta**: eventi = entrate distinte di V1 (con il limite dei 5 posti) con data di entrata nel 2016-2024; «fuori dal 2020» = entrata non nell'anno 2020.
+17. **Criterio del proprietario**: rendimento annuo composto del conto sopra quello dello SPY (Adj Close, senza costi) E discesa massima non peggiore (tolleranza 1e-9).
+18. **Parte aggiunta**: rendimento annuo composto del conto meno quello dello SPY. «Anche togliendo marzo e aprile 2020»: stessa differenza dopo aver tolto quei giorni da entrambe le serie.
+19. **Rimescolamenti** (1.000, seme 156): per ogni fondo un numero di sedute a caso, le date di entrata di V1 (2016-2024) si spostano tutte di quel numero, in cerchio fra le sedute in cui il fondo è ammesso nel 2016-2024; stesse tenute (tagliate alla fine della finestra), stesso numero di eventi, **senza** il limite dei 5 posti (lo si riporta). Lo stesso spostamento si applica alle entrate di V6 del fondo. Il 95° percentile è quello della parte aggiunta 2016-2024 dei rimescolamenti.
+20. **«La lettura intera passa per caso»**: per ogni rimescolamento, criterio del proprietario, parte aggiunta positiva senza marzo e aprile 2020, parte aggiunta sopra il 95° percentile, V6 rimescolata che non guadagna. Si riporta anche la quota senza la condizione del percentile (che da sola la limita al 5%).
+21. **Scoperto a quote intere**: conto di partenza 10.000 $; le quote del corto sono `floor(importo / prezzo non rettificato del giorno)`; il fondo resta frazionabile.
+22. **Giorni con scambi zero su Yahoo** (TIPX, ICVT, SPAB, SPLB): tenuti come da regole; si conta quante entrate di V1 cadono in quei giorni.

@@ -1,0 +1,536 @@
+{
+ "V1 | costo fondo 0,02%": {
+  "annuo_conto": 0.13129444579556004,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.345749958553618,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.01284248089397333,
+  "aggiunta_senza_mar_apr_2020": -0.01268197014053829,
+  "criterio": false
+ },
+ "V1 | costo fondo 0,10%": {
+  "annuo_conto": 0.12020430546450744,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.34718089249776163,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.02393262122502593,
+  "aggiunta_senza_mar_apr_2020": -0.02351999047496811,
+  "criterio": false
+ },
+ "V1 | prestito 3%": {
+  "annuo_conto": 0.12401795709025865,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.34687689874558947,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.020118969599274727,
+  "aggiunta_senza_mar_apr_2020": -0.019706002957931235,
+  "criterio": false
+ },
+ "V1 | senza costi ne' debito ne' prestito": {
+  "annuo_conto": 0.14632285688502011,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.34324578808153894,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": 0.0021859301954867405,
+  "aggiunta_senza_mar_apr_2020": 0.0017210903541198252,
+  "criterio": false
+ },
+ "V1 | debito compensato dal ricavato": {
+  "annuo_conto": 0.13557732778893716,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.34465911479317557,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.00855959890059621,
+  "aggiunta_senza_mar_apr_2020": -0.008755558899711247,
+  "criterio": false
+ },
+ "V1 | scoperto a quote intere 10.000$": {
+  "annuo_conto": 0.12727092555291297,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.3466355782211318,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.0168660011366204,
+  "aggiunta_senza_mar_apr_2020": -0.016638758031781054,
+  "criterio": false
+ },
+ "V1 | debito dalla data di scambio": {
+  "annuo_conto": 0.1271604790097376,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.34625360027561014,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.01697644767979578,
+  "aggiunta_senza_mar_apr_2020": -0.01674426917646965,
+  "criterio": false
+ },
+ "V2 | costo fondo 0,02%": {
+  "annuo_conto": 0.14168692247116743,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.34835106396163906,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.002450004218365942,
+  "aggiunta_senza_mar_apr_2020": -0.0014220585611377512,
+  "criterio": false
+ },
+ "V2 | costo fondo 0,10%": {
+  "annuo_conto": 0.139985500879938,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.3488924686389955,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.004151425809595377,
+  "aggiunta_senza_mar_apr_2020": -0.0029213904958009795,
+  "criterio": false
+ },
+ "V2 | prestito 3%": {
+  "annuo_conto": 0.14048163784514212,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.34894276394175394,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.003655288844391258,
+  "aggiunta_senza_mar_apr_2020": -0.002416854436414484,
+  "criterio": false
+ },
+ "V2 | senza costi ne' debito ne' prestito": {
+  "annuo_conto": 0.14427140932064786,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.3469970992912985,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": 0.00013448263111448533,
+  "aggiunta_senza_mar_apr_2020": 0.0006664651944545685,
+  "criterio": false
+ },
+ "V2 | debito compensato dal ricavato": {
+  "annuo_conto": 0.14261956900056116,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.34756368571363716,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.0015173576889722096,
+  "aggiunta_senza_mar_apr_2020": -0.0007744863804917124,
+  "criterio": false
+ },
+ "V2 | scoperto a quote intere 10.000$": {
+  "annuo_conto": 0.1410466019042267,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.34933130073362895,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.003090324785306686,
+  "aggiunta_senza_mar_apr_2020": -0.001944650974159412,
+  "criterio": false
+ },
+ "V2 | debito dalla data di scambio": {
+  "annuo_conto": 0.14109065698928913,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.3486134706624189,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.003046269700244242,
+  "aggiunta_senza_mar_apr_2020": -0.0019403473546875105,
+  "criterio": false
+ },
+ "V3 | costo fondo 0,02%": {
+  "annuo_conto": 0.13548965798594104,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.4193061625391218,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.008647268703592337,
+  "aggiunta_senza_mar_apr_2020": -0.004583694525242432,
+  "criterio": false
+ },
+ "V3 | costo fondo 0,10%": {
+  "annuo_conto": 0.12325884342027948,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.42122075113875734,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.02087808326925389,
+  "aggiunta_senza_mar_apr_2020": -0.016275759219007258,
+  "criterio": false
+ },
+ "V3 | prestito 3%": {
+  "annuo_conto": 0.13088851281627578,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.42002468142040317,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.013248413873257592,
+  "aggiunta_senza_mar_apr_2020": -0.008981472369917753,
+  "criterio": false
+ },
+ "V3 | senza costi ne' debito ne' prestito": {
+  "annuo_conto": 0.148060094750887,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.41636008181182194,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": 0.003923168061353621,
+  "aggiunta_senza_mar_apr_2020": 0.007026343933808521,
+  "criterio": false
+ },
+ "V3 | debito compensato dal ricavato": {
+  "annuo_conto": 0.13088851281627578,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.42002468142040317,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.013248413873257592,
+  "aggiunta_senza_mar_apr_2020": -0.008981472369917753,
+  "criterio": false
+ },
+ "V3 | scoperto a quote intere 10.000$": {
+  "annuo_conto": 0.13088851281627578,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.42002468142040317,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.013248413873257592,
+  "aggiunta_senza_mar_apr_2020": -0.008981472369917753,
+  "criterio": false
+ },
+ "V3 | debito dalla data di scambio": {
+  "annuo_conto": 0.13093792755350453,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.42003495534455426,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.013198999136028844,
+  "aggiunta_senza_mar_apr_2020": -0.008966358015358278,
+  "criterio": false
+ },
+ "V4 | costo fondo 0,02%": {
+  "annuo_conto": 0.13233011473514744,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.34004366917350537,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.011806811954385932,
+  "aggiunta_senza_mar_apr_2020": -0.01210051207957874,
+  "criterio": false
+ },
+ "V4 | costo fondo 0,10%": {
+  "annuo_conto": 0.12147209139659276,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.3413287639986433,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.02266483529294061,
+  "aggiunta_senza_mar_apr_2020": -0.0227237049477107,
+  "criterio": false
+ },
+ "V4 | prestito 3%": {
+  "annuo_conto": 0.1252084604808512,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.3410335061520442,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.01892846620868216,
+  "aggiunta_senza_mar_apr_2020": -0.01899728265980638,
+  "criterio": false
+ },
+ "V4 | senza costi ne' debito ne' prestito": {
+  "annuo_conto": 0.1470312959895499,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.3378221163286468,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": 0.0028943693000165194,
+  "aggiunta_senza_mar_apr_2020": 0.002047517136004595,
+  "criterio": false
+ },
+ "V4 | debito compensato dal ricavato": {
+  "annuo_conto": 0.13649868618584282,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.33909105143091833,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.007638240503690552,
+  "aggiunta_senza_mar_apr_2020": -0.008236228062686868,
+  "criterio": false
+ },
+ "V4 | scoperto a quote intere 10.000$": {
+  "annuo_conto": 0.12834796509777413,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.34109501207745396,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.015788961591759243,
+  "aggiunta_senza_mar_apr_2020": -0.015948485203747254,
+  "criterio": false
+ },
+ "V4 | debito dalla data di scambio": {
+  "annuo_conto": 0.12827127458911636,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.34045894973219315,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.015865652100417016,
+  "aggiunta_senza_mar_apr_2020": -0.016093772418680485,
+  "criterio": false
+ },
+ "V5 | costo fondo 0,02%": {
+  "annuo_conto": 0.1043610939644215,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.34772801378124774,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.03977583272511187,
+  "aggiunta_senza_mar_apr_2020": -0.04113741887900524,
+  "criterio": false
+ },
+ "V5 | costo fondo 0,10%": {
+  "annuo_conto": 0.07940989723548864,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.3490218328507443,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.06472702945404474,
+  "aggiunta_senza_mar_apr_2020": -0.06628599482805586,
+  "criterio": false
+ },
+ "V5 | prestito 3%": {
+  "annuo_conto": 0.0838659205531136,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.3488563897057806,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.06027100613641978,
+  "aggiunta_senza_mar_apr_2020": -0.061741981532283274,
+  "criterio": false
+ },
+ "V5 | senza costi ne' debito ne' prestito": {
+  "annuo_conto": 0.1504947426873715,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.3451397531508521,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": 0.006357815997838134,
+  "aggiunta_senza_mar_apr_2020": 0.005194861181184063,
+  "criterio": false
+ },
+ "V5 | debito compensato dal ricavato": {
+  "annuo_conto": 0.12536552575324977,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.3464377729687642,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.0187714009362836,
+  "aggiunta_senza_mar_apr_2020": -0.020114885782358316,
+  "criterio": false
+ },
+ "V5 | scoperto a quote intere 10.000$": {
+  "annuo_conto": 0.09530123177759497,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.3496201970496048,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.0488356949119384,
+  "aggiunta_senza_mar_apr_2020": -0.05015094245789453,
+  "criterio": false
+ },
+ "V5 | debito dalla data di scambio": {
+  "annuo_conto": 0.09492761403173211,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.3481752101150908,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.04920931265780126,
+  "aggiunta_senza_mar_apr_2020": -0.05064773082015961,
+  "criterio": false
+ },
+ "V6 | costo fondo 0,02%": {
+  "annuo_conto": 0.12893575973932925,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.33943854409016017,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.015201166950204126,
+  "aggiunta_senza_mar_apr_2020": -0.014886491868034923,
+  "criterio": false
+ },
+ "V6 | costo fondo 0,10%": {
+  "annuo_conto": 0.11879278159958306,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.34025633919746257,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.02534414508995031,
+  "aggiunta_senza_mar_apr_2020": -0.024704835933710978,
+  "criterio": false
+ },
+ "V6 | prestito 3%": {
+  "annuo_conto": 0.12247052450382312,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.33981368545503854,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.021666402185710254,
+  "aggiunta_senza_mar_apr_2020": -0.021163021961161377,
+  "criterio": false
+ },
+ "V6 | senza costi ne' debito ne' prestito": {
+  "annuo_conto": 0.14228517736264323,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.33884790786789354,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.0018517493268901397,
+  "aggiunta_senza_mar_apr_2020": -0.0018855873945888835,
+  "criterio": false
+ },
+ "V6 | debito compensato dal ricavato": {
+  "annuo_conto": 0.13250379705613824,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.33959997935506236,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.011633129633395134,
+  "aggiunta_senza_mar_apr_2020": -0.011353958304087586,
+  "criterio": false
+ },
+ "V6 | scoperto a quote intere 10.000$": {
+  "annuo_conto": 0.12532371043192692,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.33996266350678395,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.018813216257606458,
+  "aggiunta_senza_mar_apr_2020": -0.018381076313552125,
+  "criterio": false
+ },
+ "V6 | debito dalla data di scambio": {
+  "annuo_conto": 0.12532018578977366,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.339784536665917,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.01881674089975971,
+  "aggiunta_senza_mar_apr_2020": -0.01835774793217948,
+  "criterio": false
+ },
+ "V6 lettera | costo fondo 0,02%": {
+  "annuo_conto": 0.12946327510441646,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.3366446289500692,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.01467365158511691,
+  "aggiunta_senza_mar_apr_2020": -0.013934433795219858,
+  "criterio": false
+ },
+ "V6 lettera | costo fondo 0,10%": {
+  "annuo_conto": 0.11430537196918689,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.33730361866028613,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.029831554720346487,
+  "aggiunta_senza_mar_apr_2020": -0.02828168647764695,
+  "criterio": false
+ },
+ "V6 lettera | prestito 3%": {
+  "annuo_conto": 0.12223799616362196,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.3369732213149018,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.02189893052591141,
+  "aggiunta_senza_mar_apr_2020": -0.020793276851286402,
+  "criterio": false
+ },
+ "V6 lettera | senza costi ne' debito ne' prestito": {
+  "annuo_conto": 0.14215162587262697,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.3361160491781505,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.001985300816906399,
+  "aggiunta_senza_mar_apr_2020": -0.0018835107472945367,
+  "criterio": false
+ },
+ "V6 lettera | debito compensato dal ricavato": {
+  "annuo_conto": 0.12810373646268136,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.33672741671975737,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.016033190226852012,
+  "aggiunta_senza_mar_apr_2020": -0.015170117022515583,
+  "criterio": false
+ },
+ "V6 lettera | scoperto a quote intere 10.000$": {
+  "annuo_conto": 0.12396737454886209,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.33703508659805015,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.020169552140671287,
+  "aggiunta_senza_mar_apr_2020": -0.019191020672508108,
+  "criterio": false
+ },
+ "V6 lettera | debito dalla data di scambio": {
+  "annuo_conto": 0.12399591576991864,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.33694519452855987,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.020141010919614732,
+  "aggiunta_senza_mar_apr_2020": -0.01911561550194607,
+  "criterio": false
+ },
+ "V1 | entrata un giorno dopo": {
+  "annuo_conto": 0.12846189725971158,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.3403675239645193,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -0.015675029429821796,
+  "aggiunta_senza_mar_apr_2020": -0.015908158882531387,
+  "criterio": false
+ },
+ "gruppo societarie e alto rendimento": {
+  "eventi": 140,
+  "annuo_meno_solo_spy": -0.005741785552853429,
+  "senza_mar_apr": -0.004944771745791998
+ },
+ "gruppo titoli di Stato e inflazione": {
+  "eventi": 24,
+  "annuo_meno_solo_spy": -0.0009091840771648929,
+  "senza_mar_apr": -0.000637085787677405
+ },
+ "gruppo estere": {
+  "eventi": 329,
+  "annuo_meno_solo_spy": -0.009817720130971042,
+  "senza_mar_apr": -0.009802435367573858
+ },
+ "gruppo comuni": {
+  "eventi": 45,
+  "annuo_meno_solo_spy": 0.00011674449949028443,
+  "senza_mar_apr": -0.0005684303426998216
+ },
+ "gruppo convertibili e privilegiate": {
+  "eventi": 15,
+  "annuo_meno_solo_spy": -0.0004894955459839867,
+  "senza_mar_apr": -0.0008706765287815887
+ },
+ "solo SPY nel motore": {
+  "annuo_conto": 0.14413692668953315,
+  "annuo_spy": 0.14413692668953337,
+  "discesa_conto": -0.3371727648126406,
+  "discesa_spy": -0.3371727648126408,
+  "parte_aggiunta": -2.220446049250313e-16,
+  "aggiunta_senza_mar_apr_2020": 0.0,
+  "criterio": false
+ },
+ "per evento": {
+  "tutti": [
+   553,
+   0.00037329939234585275,
+   -5.9842443682622815e-05,
+   0.49547920433996384
+  ],
+  "per_anno": {
+   "2016": [
+    86,
+    -0.00026300987516035253
+   ],
+   "2017": [
+    43,
+    -0.00023665736989100602
+   ],
+   "2018": [
+    53,
+    -0.0015179962209316655
+   ],
+   "2019": [
+    25,
+    0.0011016917498726064
+   ],
+   "2020": [
+    77,
+    0.001356148846794723
+   ],
+   "2021": [
+    39,
+    0.00043560895846165947
+   ],
+   "2022": [
+    106,
+    0.00050842557300454
+   ],
+   "2023": [
+    76,
+    0.0008123199176088208
+   ],
+   "2024": [
+    48,
+    0.0011479073133119425
+   ]
+  },
+  "senza mar-apr 2020": [
+   530,
+   0.00026834382845970843
+  ]
+ }
+}

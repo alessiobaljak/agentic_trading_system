@@ -1,0 +1,39 @@
+{
+ "eventi_V1_2016_2024": 553,
+ "fuori_dal_2020": 476,
+ "passa": true,
+ "per_anno": {
+  "2016": 86,
+  "2017": 43,
+  "2018": 53,
+  "2019": 25,
+  "2020": 77,
+  "2021": 39,
+  "2022": 106,
+  "2023": 76,
+  "2024": 48
+ },
+ "per_fondo": {
+  "WIP": 101,
+  "EBND": 83,
+  "IBND": 74,
+  "JNK": 49,
+  "BWX": 46,
+  "HYMB": 42,
+  "SPLB": 41,
+  "BWZ": 25,
+  "SJNK": 24,
+  "SRLN": 16,
+  "SPTL": 14,
+  "CWB": 12,
+  "TIPX": 7,
+  "FLRN": 5,
+  "SPMB": 4,
+  "PSK": 3,
+  "TFI": 3,
+  "SPIP": 3,
+  "SPIB": 1
+ },
+ "entrate_in_giorni_senza_scambi": 0,
+ "tenuta_media_sedute": 4.488245931283906
+}

@@ -1,0 +1,22 @@
+{
+ "lettura": {
+  "V1_passa_criterio": false,
+  "aggiunta_positiva": false,
+  "aggiunta_positiva_senza_mar_apr_2020": false,
+  "sopra_95_percentile": false,
+  "V6_non_guadagna": true
+ },
+ "interessante": false,
+ "caso": {
+  "vera_dal_2016": -0.017003533008042693,
+  "mediana": -0.019329736511933197,
+  "q05": -0.022468831900935043,
+  "q95": -0.016312641727530407,
+  "quota_sotto_il_vero": 0.902,
+  "quota_criterio": 0.0,
+  "quota_v6_non_guadagna": 1.0,
+  "quota_lettura_intera": 0.0,
+  "quota_lettura_senza_percentile": 0.0,
+  "massimo_aperte_mediano": 5.0
+ }
+}
