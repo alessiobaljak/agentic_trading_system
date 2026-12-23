@@ -41,3 +41,4 @@ Una riga per cosa, con il peso e dove è stata trovata. Quando si chiude, si tog
 | Basso | 118 e 120 hanno salvato serie del 2025-2026 senza registrarle (basi già aperte) |
 | Basso | dalla 13 in poi il codice di salvataggio delle regole c'è in 31 righe del registro su 146: dalla 159 si scrive sempre |
 | Basso | BATS e TXSE fuori dal filtro dei titoli della 13; 249 MB di file nel repository (in gran parte la 31) |
+| Medio | quanto capitale alla 88 nel secondo demo (per portfolio-allocator, lunedì 28/12): senza la 88 il gruppo fa 18,0%/−27,9% invece di 16,6%/−24,0% nel 2016-2024 e 18,8%/−18,7% invece di 16,7%/−15,2% nel 2025-2026 (`ricerca/prova_153/risultati/nel_demo.txt`). Rinviato: la discesa recente resterebbe sotto lo SPY per 0,1 punti e la 88 è l'unica con prove esterne solide. Ogni cambio lo decide il proprietario |
