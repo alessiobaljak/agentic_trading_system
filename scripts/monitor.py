@@ -12,6 +12,7 @@ sola finche' resta acceso (un fermo nuovo, con un'altra ora, vale come nuovo): q
 Un allarme che il bot ha gia' mandato al telefono da se' (il campo `telefono` nel nodo, scritto da bot/portafoglio/demo_binance.py
 dal 27 novembre 2026) non si rimanda: il monitor resta la rete di sicurezza per quelli che il bot non ha mandato (bot fermo o con il
 codice di prima). Bastano le chiavi di Firebase e di Telegram che il lavoro ha gia' (.github/workflows/monitoring.yml).
+Dal 23 dicembre 2026 anche il secondo conto demo (/demo_binance_2, F5 con la tendenza; problema C416).
 
 Revisione del 27 novembre 2026 (reviews/reports/2026-11-27-bot.md, problema 212): non si mandano nemmeno gli allarmi che il bot tiene
 fuori dal telefono di proposito (bot/portafoglio/demo_binance.py, salute-6):
@@ -46,7 +47,7 @@ from bot.execution.notifier import TelegramNotifier
 HEARTBEAT_MAX_AGE = 900
 
 #: i conti di cui si guardano il fermo e gli allarmi: (ramo su RTDB, nome nel messaggio)
-CONTI = (("demo_binance", "demo"), ("conto_vero", "conto vero"))
+CONTI = (("demo_binance", "demo"), ("demo_binance_2", "secondo demo"), ("conto_vero", "conto vero"))
 #: gli allarmi gia' mandati al telefono: {chiave: firma}
 NODO_AVVISATI = "/monitor/avvisati"
 #: problema 212: quando il bot ha mandato al telefono ogni allarme, l'ultima volta che il monitor l'ha visto: {chiave: ora}
@@ -222,7 +223,7 @@ def avvisa_allarmi(fb, notifier, now: float | None = None) -> int:
         fb.set_rtdb(NODO_TELEFONO_DEL_BOT, del_bot or None)
     if visti_429 != visti_prima:
         fb.set_rtdb(NODO_429_VISTI, visti_429 or None)
-    print(f"[monitor] allarmi accesi di demo e conto vero: {len(accesi)} ({mandati} mandati ora)")
+    print(f"[monitor] allarmi accesi dei due demo e del conto vero: {len(accesi)} ({mandati} mandati ora)")
     return mandati
 
 

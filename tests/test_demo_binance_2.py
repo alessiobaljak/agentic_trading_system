@@ -356,8 +356,8 @@ def test_nel_bot_un_errore_del_secondo_demo_non_ferma_il_giro(monkeypatch):
     b = _bot_run(monkeypatch, fermo=True)
     b.demo_f5tc = _Rotto()
     TradingBot.run(b, max_iterations=1, sleep_s=0)
-    assert b.ordine == ["paper_f5", "conto_vero", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_f5t", "paper_f5tc",
-                        "paper_f5tb", "paper_g11", "paper_g1n", "paper_eventi"]
+    assert b.ordine == ["paper_f5", "paper_f5t", "paper_f5tc", "paper_f5tb", "conto_vero", "paper_g1", "demo_g1", "paper_g1t",
+                        "paper_g1tm", "paper_g11", "paper_g1n", "paper_eventi"]
     testo = (RADICE / "bot" / "main.py").read_text(encoding="utf-8")
     assert "self.demo_f5tc = DemoF5TC(self.fb)" in testo
 

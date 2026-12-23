@@ -3,7 +3,8 @@
 
 * salute-3: con lo stato EMERGENCY il bot mandava un Telegram «EMERGENCY CLOSE, 0 posizioni» e tre scritture su Firebase a ogni
   giro (30-40 secondi); ora solo se chiude qualcosa o se l'emergenza e' nuova. `send` guarda la risposta di Telegram.
-* ordini-7 e salute-2 (punto 1): l'ordine dei giri e' paper F5, conto vero, paper G1, demo, paper G11, paper G1 neutra, eventi.
+* ordini-7 e salute-2 (punto 1): l'ordine dei giri e' paper F5 e le sue tre con la tendenza, conto vero, secondo demo, paper G1, demo, le due
+  G1 con la tendenza, paper G11, paper G1 neutra, eventi.
 * salute-4: con ops/gate_fermo e niente di aperto nel vecchio paper il vecchio sistema non gira piu'.
 * salute-6 (il monitor): soglia del battito 900 secondi; il fermo e gli allarmi di demo e conto vero al posto di /risk_state.
 """
@@ -301,13 +302,14 @@ def _bot_run(monkeypatch, fermo, posizioni: dict | None = None, valori: dict | N
 def test_l_ordine_dei_giri_ogni_conto_subito_dopo_il_suo_paper(monkeypatch):
     """ordini-7: ogni conto subito dopo il paper che esegue (il demo aspettava G11 e G1 neutra, 9-14 minuti a mezzanotte). Dal 28
     novembre al 3 dicembre 2026 il conto vero eseguiva G1 (dopo il paper di G1); dal 3 dicembre esegue di nuovo F5: subito dopo il
-    paper di F5, prima del paper di G1 e del demo (come dal 25 al 28 novembre)."""
+    paper di F5, prima del paper di G1 e del demo (come dal 25 al 28 novembre). Dal 23 dicembre le tre F5 con la tendenza girano fra F5 e
+    il conto vero (che può eseguire quella con il tetto al 50%, pronta e spenta) e il secondo demo subito dopo, prima di G1."""
     b = _bot_run(monkeypatch, fermo=True)
     TradingBot.run(b, max_iterations=1, sleep_s=0)
-    assert b.ordine == ["paper_f5", "conto_vero", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_f5t", "paper_f5tc", "paper_f5tb", "demo_f5tc", "paper_g11", "paper_g1n", "paper_eventi"]
+    assert b.ordine == ["paper_f5", "paper_f5t", "paper_f5tc", "paper_f5tb", "conto_vero", "demo_f5tc", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_g11", "paper_g1n", "paper_eventi"]
     b = _bot_run(monkeypatch, fermo=False)            # lo stesso ordine con il vecchio sistema acceso
     TradingBot.run(b, max_iterations=1, sleep_s=0)
-    assert b.ordine == ["paper_f5", "conto_vero", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_f5t", "paper_f5tc", "paper_f5tb", "demo_f5tc", "paper_g11", "paper_g1n", "paper_eventi"]
+    assert b.ordine == ["paper_f5", "paper_f5t", "paper_f5tc", "paper_f5tb", "conto_vero", "demo_f5tc", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_g11", "paper_g1n", "paper_eventi"]
 
 
 def test_con_la_miscela_il_conto_vero_gira_anche_dopo_il_paper_di_g11(monkeypatch):
@@ -317,11 +319,11 @@ def test_con_la_miscela_il_conto_vero_gira_anche_dopo_il_paper_di_g11(monkeypatc
     b = _bot_run(monkeypatch, fermo=True)
     b.conto_vero.STRATEGIA = "F5+G11"
     TradingBot.run(b, max_iterations=1, sleep_s=0)
-    assert b.ordine == ["paper_f5", "conto_vero", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_f5t", "paper_f5tc", "paper_f5tb", "demo_f5tc", "paper_g11", "conto_vero", "paper_g1n", "paper_eventi"]
+    assert b.ordine == ["paper_f5", "paper_f5t", "paper_f5tc", "paper_f5tb", "conto_vero", "demo_f5tc", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_g11", "conto_vero", "paper_g1n", "paper_eventi"]
     b = _bot_run(monkeypatch, fermo=True)
     b.conto_vero.STRATEGIA = "F5"
     TradingBot.run(b, max_iterations=1, sleep_s=0)
-    assert b.ordine == ["paper_f5", "conto_vero", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_f5t", "paper_f5tc", "paper_f5tb", "demo_f5tc", "paper_g11", "paper_g1n", "paper_eventi"]
+    assert b.ordine == ["paper_f5", "paper_f5t", "paper_f5tc", "paper_f5tb", "conto_vero", "demo_f5tc", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_g11", "paper_g1n", "paper_eventi"]
 
 
 def test_ogni_conto_legge_solo_la_decisione_del_paper_che_lo_precede():
@@ -428,6 +430,23 @@ def test_monitor_fermo_e_allarmi_una_volta_sola(monkeypatch):
     fb.set_rtdb("/demo_binance/fermo", {"motivo": "pulsante «chiudi tutto»", "ora": NOW - 10, "chiuse": 0})
     _, tg = _monitor(monkeypatch, {}, fb=fb)
     assert len(tg.messaggi) == 2
+
+
+def test_monitor_guarda_anche_il_secondo_demo_senza_confonderlo_con_il_primo(monkeypatch):
+    """C416 (23 dicembre 2026): il fermo e gli allarmi di /demo_binance_2 arrivano al telefono con il suo nome e le sue chiavi."""
+    from bot.portafoglio import demo_binance, demo_binance_2
+    assert [r for r, _ in monitor.CONTI] == [demo_binance.DemoG1.NOME, demo_binance_2.DemoF5TC.NOME, "conto_vero"]
+    valori = {"/bot_status/heartbeat": time.time() - 30,
+              "/demo_binance_2/fermo": {"motivo": "stop sul conto: -36.0% dal massimo", "ora": NOW - 60, "chiuse": 21},
+              "/demo_binance_2/allarmi/conto_non_vuoto": {"ora": NOW, "testo": "il conto non è vuoto"},
+              "/demo_binance_2/allarmi/limiti_binance": {"ora": NOW, "testo": "429", "codice": 429}}
+    fb, tg = _monitor(monkeypatch, valori)
+    assert len(tg.messaggi) == 2                                                   # il 429 di pochi minuti resta fuori, come per il primo
+    assert any("Secondo demo FERMO" in m for m in tg.messaggi) and any("Allarme del secondo demo" in m for m in tg.messaggi)
+    assert set(fb.get_rtdb(monitor.NODO_AVVISATI)) == {"demo_binance_2-fermo", "demo_binance_2-allarmi-conto_non_vuoto"}
+    fb.set_rtdb("/demo_binance/fermo", {"motivo": "pulsante", "ora": NOW, "chiuse": 0})
+    _, tg = _monitor(monkeypatch, {}, fb=fb)
+    assert len(tg.messaggi) == 1 and "Demo FERMO" in tg.messaggi[0]                 # il primo parte da solo
 
 
 def test_monitor_un_invio_non_riuscito_si_riprova(monkeypatch):

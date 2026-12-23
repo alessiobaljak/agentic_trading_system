@@ -2761,6 +2761,21 @@ class TradingBot:
                 self.paper_f5.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[paper_f5] errore: {exc}")
+            # F5 con la tendenza e con i due tetti subito dopo F5 (23 dicembre 2026; prima giravano dopo G1 e il demo, il lunedì 5 minuti
+            # più tardi): partono dalla sua decisione appena presa, senza scaricare niente, e il conto vero qui sotto può eseguire quella
+            # con il tetto al 50% (`conto_vero.STRATEGIA_TENDENZA`, pronta e spenta) allo stesso prezzo del paper
+            try:
+                self.paper_f5t.tick(time.time())
+            except Exception as exc:  # noqa: BLE001
+                print(f"[paper_f5t] errore: {exc}")
+            try:
+                self.paper_f5tc.tick(time.time())
+            except Exception as exc:  # noqa: BLE001
+                print(f"[paper_f5tc] errore: {exc}")
+            try:
+                self.paper_f5tb.tick(time.time())
+            except Exception as exc:  # noqa: BLE001
+                print(f"[paper_f5tb] errore: {exc}")
             try:
                 if self.conto_vero is None:
                     self.conto_vero = crea_conto_vero(self.fb)
@@ -2768,6 +2783,13 @@ class TradingBot:
                     self.conto_vero.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[conto_vero] errore: {exc}")
+            # il secondo conto demo esegue la decisione del paper con il tetto al 50% (F5TB): prima del paper di G1, che a mezzanotte
+            # scarica per 4-5 minuti, come ogni conto subito dopo il paper che esegue (audit del 26 novembre 2026, ordini-7); un suo
+            # errore non ferma il giro
+            try:
+                self.demo_f5tc.tick(time.time())
+            except Exception as exc:  # noqa: BLE001
+                print(f"[demo_binance_2] errore: {exc}")
             try:
                 self.paper_g1.tick(time.time())
             except Exception as exc:  # noqa: BLE001
@@ -2786,24 +2808,6 @@ class TradingBot:
                 self.paper_g1tm.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[paper_g1tm] errore: {exc}")
-            try:
-                self.paper_f5t.tick(time.time())
-            except Exception as exc:  # noqa: BLE001
-                print(f"[paper_f5t] errore: {exc}")
-            try:
-                self.paper_f5tc.tick(time.time())
-            except Exception as exc:  # noqa: BLE001
-                print(f"[paper_f5tc] errore: {exc}")
-            try:
-                self.paper_f5tb.tick(time.time())
-            except Exception as exc:  # noqa: BLE001
-                print(f"[paper_f5tb] errore: {exc}")
-            # il secondo conto demo esegue la decisione del paper F5TC: subito dopo il suo giro, come ogni conto dopo il paper di cui
-            # esegue la decisione (audit del 26 novembre 2026, ordini-7); un suo errore non ferma il giro
-            try:
-                self.demo_f5tc.tick(time.time())
-            except Exception as exc:  # noqa: BLE001
-                print(f"[demo_binance_2] errore: {exc}")
             try:
                 self.paper_g11.tick(time.time())
             except Exception as exc:  # noqa: BLE001

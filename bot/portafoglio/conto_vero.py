@@ -186,13 +186,20 @@ CAPITALE_MINIMO = 500.0                # USDT (revisione del 3 dicembre, C285 e 
 # da accendere solo con il suo sì): la seconda riga di ``STRATEGIE`` (`bot/portafoglio/miscela.py`, un file di decisione composto ogni
 # giorno da quelli del paper di F5 e di G11). Si sceglie solo cambiando ``STRATEGIA`` qui sotto, in un commit che passa dalla
 # revisione del codice degli ordini e che il proprietario approva dalla dashboard (la condizione (c) in cima).
+# 23 dicembre 2026: pronta e SPENTA anche F5 con la tendenza e il tetto al 50% per moneta (prova 282 B, la strategia del secondo demo),
+# perché il 4 gennaio il proprietario scelga fra le due senza aspettare il codice: decide il lunedì come F5, dal file del suo paper.
 FILE_PAPER_F5 = RADICE / "data" / "paper_f5.json"     # scritto da `f5.PaperF5` il lunedì
 FILE_PAPER_G11 = RADICE / "data" / "paper_g11.json"   # scritto da `f5.PaperG11` ogni giorno
+FILE_PAPER_F5TB = RADICE / "data" / "paper_f5tb.json"   # scritto da `f5.PaperF5TB` il lunedì, dalla decisione di F5
+STRATEGIA_TENDENZA = "F5 con la tendenza e il tetto al 50%"   # lo stesso nome del secondo demo (`demo_binance_2.STRATEGIA`)
 FILE_MISCELA = RADICE / "data" / "miscela_f5_g11.json"   # scritto da `miscela.aggiorna` nel giro del conto vero, solo con la miscela
 STRATEGIE = {
     # F5 decide il lunedì alle 00:05 UTC; oltre 8 giorni e 2 ore il paper si è fermato
     "F5": {"file": FILE_PAPER_F5, "eta_s": 8 * 86400 + 2 * 3600, "quando": "il lunedì a mezzanotte UTC, alle 00:05",
            "riparte_il_lunedi": False},
+    # la stessa settimana di F5: decide pochi secondi dopo, dallo stesso giro (`bot/main.py`: i paper con la tendenza prima del conto vero)
+    STRATEGIA_TENDENZA: {"file": FILE_PAPER_F5TB, "eta_s": 8 * 86400 + 2 * 3600, "quando": "il lunedì a mezzanotte UTC, alle 00:05",
+                         "riparte_il_lunedi": False},
     # la miscela decide ogni giorno (G11 ogni giorno, F5 il lunedì): oltre 26 ore la decisione è vecchia, come G1 sul demo; dopo lo stop
     # sul conto riparte il primo lunedì dopo il giorno dello stop, come F5 («va bene il lunedì dopo», 12 dicembre 2026)
     miscela.STRATEGIA: {"file": FILE_MISCELA, "eta_s": 26 * 3600,
