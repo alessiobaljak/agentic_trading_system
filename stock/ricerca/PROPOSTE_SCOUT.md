@@ -132,3 +132,21 @@ Regole in `ricerca/prova_154/REGOLE.md` e `ricerca/prova_155/REGOLE.md`.
 * Titoli di Stato venduti nei primi giorni del mese (l'altro lato della 153): circa 0,2; prove esterne deboli.
 * Rimbalzo dopo le offerte di azioni e di obbligazioni convertibili (vendita forzata; Corwin 2003; Choi, Getmansky e Tookes 2009): circa 0,3; da scaricare e classificare i documenti SEC (gratis). Da scrivere dopo la 154 e la 155.
 * Insieme dei piccoli flussi già provati (88, 146 e altri): non ora; scegliere i pezzi dopo averne visto i risultati non è una prova pulita.
+
+## 23 dicembre 2026, secondo giro: prove 156-158 con regole
+Stime nostre, non misure (punti l'anno sopra lo SPY se riesce × probabilità). Cercate nel registro per autore, titolo e nome. Nessun rendimento né segnale guardato.
+
+| Prova | Idea (fonte) | Perché | Guadagno atteso (stima) | Dato |
+|---|---|---|---|---|
+| 156 | Fondi obbligazionari quotati a sconto sul valore della quota, coperti con un fondo simile, sopra lo SPY (Fulkerson, Jordan, Riley 2014) | chi vende di fretta, spesso nei crolli, accetta un prezzo sotto il valore; mai provato | circa 0,4 (1,5 punti, 0,25) | gratis, State Street, 23 fondi (provato) |
+| 157 | Entrate negli S&P 400 e 600 comprate fino all'ingresso, coperte, sopra lo SPY (seguito di 67 e 78) | acquisto forzato dei fondi indicizzati; molti casi | circa 0,2 (2 punti, 0,10) | in casa (78): 400 2017-2024, 600 2020-2024 |
+| 158 | Fine mese in obbligazioni societarie, comunali, mutui, inflazione, privilegiati (seguito di 153) | stesso obbligo di acquisto in altri indici | circa 0,15 (0,75 punti oltre la 153, 0,20-0,25); stessa finestra, non si somma | gratis, Yahoo |
+
+**Trovato**: i file dello State Street usati dalla 154 danno anche il valore della quota di ogni giorno; non è corretto per i frazionamenti (JNK 36 poi 108 nel 2019).
+Video (due ricerche su youtube.com: premio e sconto dei fondi quotati; fine mese di TLT e LQD): nessuna regola completa, nessuna presa.
+
+**In coda senza regole (motivo; non scartate)**
+* Rimbalzo dopo le offerte di azioni e di convertibili: circa 0,1. Nelle convertibili il calo viene da chi vende allo scoperto per coprirsi e **resta** venduto fino a conversione o scadenza: non c'è una ragione forte per un rientro;
+  dopo le offerte di azioni gli studi trovano rendimenti deboli (Loughran e Ritter 1995). Costa la classificazione di migliaia di documenti SEC e i simboli delle società uscite (i file «fails» aiutano): si fa dopo le 156-158.
+* Obbligazioni lunghe nei tre giorni della banca centrale (Hillenbrand, *Review of Financial Studies* 2025): la finestra raccoglie la direzione di lungo periodo dei tassi; nel 2022-2024 i tassi salivano. Circa 0,1; dato pronto.
+* Cambio di fine mese per le coperture dei grandi investitori (Melvin e Prins 2015): circa 0,15; cade negli stessi giorni della 153 e della 158; serve la barra al minuto delle 11 di New York.
