@@ -1065,6 +1065,11 @@ nel riepilogo del lunedì i due numeri vanno scritti con questa nota. **Risposta
 tutte e sette (`data.binance.vision`). Pesano l'11,3% di F5 e il 12,5% di F5 con la tendenza. Resta una sola incertezza: un limite del singolo conto (paese, tipo di contratto), che si vede solo con la
 chiave del conto vero, in sola lettura, prima dell'accensione.
 
+### P59. Le candele a un'ora dei contratti rilanciati contengono anche quelle del contratto vecchio (23 dicembre 2026)
+Trovato dalla verifica della prova 298: `esecuzione.ore_di`, per la colonna nuova di un contratto rilanciato, restituisce anche le ore di prima del rilancio. Nella 298 riguarda una moneta sola (tagliata nel
+programma della prova). I rilanci nel pannello sono 5; le prove che leggono le ore solo nei giorni in cui la moneta è nell'universo non ne risentono. Da controllare con un test prima di correggere il lettore
+comune, perché lo usano molte prove.
+
 ### P58. Le strategie non sono confrontate proprio alla pari (domanda del proprietario del 23 dicembre 2026)
 Controllato sul codice e sulle serie della tabella «Mese per mese»: capitale sempre quello del giorno (prodotto dei giorni uguale al capitale scritto, scarto 1e-14) e, dopo uno stop, ripartenza con quello rimasto
 (tutti gli stop riletti). Restano queste differenze: (a) **lo stop** è controllato al minuto per la famiglia di F5, a ogni ora per G1, G1 con la tendenza e G11, a fine giornata per G1 neutra (mai scattato, ma la
