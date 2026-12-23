@@ -32,11 +32,11 @@ NON_CREDIBILI = {109}
 # proprietario: «fai in modo che ognuno usi 10k al massimo e se serve 13, 88 e 96 rimettili nella demo» (la 13 resta solo nel paper).
 DOVE_SONO_I_SOLDI = [
     {"posto": "Conto demo 1 (Alpaca)", "tipo": "demo",
-     "cosa": "La regola sul VIX con al massimo 10.000 $: nello SPY oppure fuori (il nuovo tetto è in installazione).",
+     "cosa": "La regola sul VIX, con una cassa partita da 10.000 $: nello SPY oppure fuori.",
      "prove": [34], "capitale": 10_000, "parti": 1,
      "fonte": "stock/STATO.md, «La regola sul VIX sul conto demo» (13 dicembre 2026); tetto di 10.000 $ del 18 dicembre 2026"},
     {"posto": "Conto demo 2 (Alpaca)", "tipo": "demo",
-     "cosa": "Cinque parti da 10.000 $, una per prova; il resto del conto resta in contanti.",
+     "cosa": "Cinque parti da 10.000 $, una per prova, a leva 2 dal 22 dicembre 2026; il resto del conto non si usa.",
      "prove": [20, 50, 56, 88, 96], "capitale": 50_000, "parti": 5,
      "fonte": "stock/demo2/README.md e stock/STATO.md (17 dicembre 2026); cinque parti da 10.000 $ dal 18 dicembre 2026"},
     {"posto": "Paper a tavolino", "tipo": "paper",

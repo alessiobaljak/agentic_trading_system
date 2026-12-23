@@ -18,3 +18,15 @@ solo i propri dati chiusi»):
 Il proprietario: «aprilo per tutte una alla volta e poi aggiorna la tabella». Le versioni da calcolare sono fissate prima in
 `ricerca/CHIUSO_TUTTE.md`. Da questo momento il 2025-2026 non è più un periodo mai visto per nessuna delle prove 1-85: un'idea nuova che
 somiglia a una di queste non ha più un periodo pulito; lo si scrive nel registro.
+
+## 23 dicembre 2026: la regola in uso per le prove nuove (dalla 159), una sola
+Dal 17 dicembre si apriva con la regola «promuovi in auto» (Sharpe sopra lo SPY) senza passare dal revisore: 86 aperture su 87 riguardano prove che
+non avevano passato l'esame, 11 delle 13 senza un sì esplicito del proprietario non avevano visto il revisore (`revisioni/2026-12-23-controllo-intento.md`).
+Il proprietario il 21 dicembre ha detto l'obiettivo: rendere più dello SPY. Quindi, in ordine:
+1. la versione fissata passa la lettura scritta prima, che contiene sempre il **criterio del proprietario**: rende più dello SPY degli stessi giorni con
+   una discesa peggiore non superiore;
+2. backtest-auditor scrive PASS (`vault.segna_apertura` lo controlla nel codice), oppure il proprietario chiede l'apertura con parole sue;
+3. si apre una volta, con la lettura scritta prima in `ricerca/CHIUSO_TUTTE.md`;
+4. va nel paper solo se anche nel 2025-2026 rende più dello SPY con una discesa non superiore. Lo Sharpe più alto da solo non basta più.
+L'esame intero (anni, t, probabilità con lo sconto) si riporta sempre accanto: dice quanto è probabile che sia fortuna. Le strategie già in paper e in demo
+restano dove sono: si spengono solo con l'ok del proprietario.

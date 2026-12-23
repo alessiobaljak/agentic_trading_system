@@ -79,7 +79,9 @@ python3 -m pytest stock/demo2 -q        # test senza rete
   di tutto usa la quantità esatta del conto); valore di un ordine ≤ 110% del conto.
 
 ## Dove gira
-Una routine nel cloud lancia **`stock/demo2/giro.sh`** ogni giorno di borsa verso le 15:40 di New York, in una copia nuova del repository:
+Dal 19/12 una routine lancia **`stock/demo2/giro.sh`** alle 15:32 di New York di ogni giorno di borsa **dentro la sessione «trading stock»** (la copia nuova del
+repository non funzionava: il 18/12 il giro non è partito). Limite noto: se la sessione è occupata o ferma, il giro salta; la regola comune 6 lo vuole
+sulla macchina (`stock/backlog.md`, Alto). Cosa fa:
 fetch e merge del branch `claude/brave-albattani-1b12fv`, il giro, poi commit e push (fino a 4 tentativi, mai forzati) dei **soli**
 `stato.json`, `giornale.csv` e `STATO_DEMO2.md`, con il trailer fisso della sessione «trading stock». Stato e giornale vivono quindi nel repository: un giro
 che non riesce a salvarli lo scrive a schermo. Per fermare gli ordini senza toccare il codice: committare un file `stock/demo2/FERMO`.

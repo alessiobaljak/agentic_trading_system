@@ -1,9 +1,13 @@
 """Esame della prova 1 sui giorni di borsa: stesso metodo di research/programma6/asticella.py (t robusto di Newey e West, giorni
 efficaci, probabilita' che non sia fortuna = Sharpe corretto di Bailey e Lopez de Prado), adattato a 252 giorni l'anno.
-Famiglie = 1 (decisione del brief): niente sconto per il numero delle prove, quindi la soglia dello Sharpe di confronto e' 0.
+Sconto per il numero di versioni provate: decisione del proprietario del 17 dicembre 2026 («Teniamo lo sconto»). Dal 23 dicembre 2026 (prova 159
+in poi) `esame` va chiamato con `sharpe_versioni=` e `n_versioni=`: senza, non sconta e lo scrive (`esame["sconto"]` = None, con un avviso).
+Le prove dalla 1 alla 158 lo chiamano senza: dalla 88 alla 116 lo sconto era calcolato a parte, dalla 117 alla 158 mancava (controllo dell'intento
+del 23 dicembre 2026, `stock/revisioni/2026-12-23-controllo-intento.md`).
 Ritardi: 20 giorni di borsa (= 4 settimane, come RITARDI), controllo a 65 giorni (= 13 settimane)."""
 from __future__ import annotations
 import math
+import warnings
 import numpy as np
 import pandas as pd
 from scipy import stats
@@ -56,10 +60,13 @@ def per_anno(x: pd.Series) -> tuple[dict, dict]:
     return ({int(a): float(s.mean() * GIORNI) for a, s in g}, {int(a): float((1 + s).prod() - 1) for a, s in g})
 
 
-def esame(x: pd.Series, confronto: pd.Series | None = None, contanti: pd.Series | None = None) -> dict:
+def esame(x: pd.Series, confronto: pd.Series | None = None, contanti: pd.Series | None = None, sharpe_versioni: list | None = None,
+          n_versioni: int | None = None) -> dict:
     """x = serie giornaliera netta della variante; confronto = SPY comprato e tenuto sugli stessi giorni.
     contanti = rendimento giornaliero dei contanti (`stock/ricerca/contanti.py`): se c'è, strategia e confronto si giudicano sul
-    rendimento OLTRE i contanti (decisione del proprietario del 15 dicembre 2026, obbligatoria dalla prova 69)."""
+    rendimento OLTRE i contanti (decisione del proprietario del 15 dicembre 2026, obbligatoria dalla prova 69).
+    sharpe_versioni = gli Sharpe annui (oltre i contanti) di tutte le versioni provate, questa compresa; n_versioni = quante ne sono state
+    provate in tutto, comprese le prove della stessa famiglia (se manca, quante ne sono elencate): lo sconto del proprietario."""
     x = x.dropna()
     if contanti is not None:
         c0 = contanti.reindex(x.index).fillna(0.0)
@@ -81,8 +88,20 @@ def esame(x: pd.Series, confronto: pd.Series | None = None, contanti: pd.Series 
     if not m["annuo_somma"] > 0: motivi.append("netto non positivo")
     if neg: motivi.append("anni non positivi " + ",".join(map(str, neg)))
     if iv["t_robusto"] < SOGLIA_T: motivi.append(f"t robusto {iv['t_robusto']:.2f} sotto 3")
-    if iv["probabilita"] < SOGLIA_PROBABILITA: motivi.append(f"probabilita' {iv['probabilita']:.2f} sotto 0,80")
-    out["esame"] = {"anni_non_positivi": neg, "motivi": motivi}
+    sconto = None
+    if sharpe_versioni is None:
+        warnings.warn("esame senza lo sconto per le versioni provate: dalla prova 159 passare sharpe_versioni e n_versioni", stacklevel=2)
+        if iv["probabilita"] < SOGLIA_PROBABILITA: motivi.append(f"probabilita' {iv['probabilita']:.2f} sotto 0,80")
+    else:
+        from stock.ricerca.prova_018 import conto as C       # qui dentro: conto non deve servire a chi non sconta
+        n = max(int(n_versioni or 0), len(sharpe_versioni))
+        if len(sharpe_versioni) < 2: raise ValueError("lo sconto chiede gli Sharpe di almeno due versioni")
+        dentro = [v for v in sharpe_versioni if abs(v * math.sqrt(len(x) / GIORNI)) <= SOGLIA_T]          # come conto.v_simmetrica
+        p = C.sharpe_corretto(m["sharpe"], min(iv["giorni_efficaci"], len(x)), m["asimmetria"], m["curtosi"],
+                              dentro if len(dentro) >= 2 else list(sharpe_versioni), n)
+        sconto = {"versioni": n, "probabilita": p, "probabilita_senza": iv["probabilita"]}
+        if p < SOGLIA_PROBABILITA: motivi.append(f"probabilita' con lo sconto per {n} versioni {p:.2f} sotto 0,80")
+    out["esame"] = {"anni_non_positivi": neg, "motivi": motivi, "sconto": sconto}
     if confronto is not None:
         c = confronto.reindex(x.index).dropna(); mc = misure(c)
         out["confronto_spy"] = {"misure": mc, "sharpe_piu_alto": bool(m["sharpe"] > mc["sharpe"]),
