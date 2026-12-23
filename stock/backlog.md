@@ -5,7 +5,6 @@ Una riga per cosa, con il peso e dove è stata trovata. Quando si chiude, si tog
 ## Codice degli ordini (un solo gruppo di correzioni, poi live-path-reviewer, poi l'ok del proprietario)
 | Peso | Dove | Cosa | Trovato in |
 |---|---|---|---|
-| Alto | `demo2/` | il giro parte dentro una sessione e non sulla macchina (regola comune 6). Codice pronto e approvato il 23/12 (`demo2/macchina/`): manca l'installazione del proprietario | controllo dell'intento, 23/12 |
 | Basso | `demo2/macchina/avvia.py`, `--prova` | con Yahoo o la Cboe fermi da molti giorni dice ancora «tutto a posto», con una nota: limitarla a un giorno di ritardo | `revisioni/2026-12-23-demo2-macchina.md` |
 | Medio | `servizio/strategia_vix.py`, blocco «ordine non partito» | se la rete cade dopo che Alpaca ha accettato l'ordine, la cassa torna com'era e la regola resta ferma fino a un intervento a mano | `revisioni/2026-12-18-tetto-10k.md`, Medio B1 |
 | Medio | `servizio/strategia_vix.py` | nessun allarme se l'ordine si esegue solo in parte; motivo di un ordine respinto non salvato | `revisioni/2026-12-16-ordine-day.md`, Medio 1; `2026-12-13-servizio-v2.md`, Medio 5 |
