@@ -126,3 +126,21 @@ def test_contanti_e_interessi_del_gruppo(tmp_path):
     c = D.costruisci(tmp_path, oggi=date(2026, 12, 19))["conto"]
     assert c["contanti"] == round(50_000 + 20_000 - 3 * 9_957.05, 2) and c["debito_parti"] == round(3 * 9_957.05 - 20_000, 2)
     assert c["interessi_al_giorno"] == round(c["debito_parti"] * 0.0675 / 360, 2) == 1.85
+
+
+def test_confronto_con_lo_spy(tmp_path):
+    _giro_finto(tmp_path, prezzo_spy=605.0)
+    d = D.costruisci(tmp_path, oggi=date(2026, 12, 19))
+    assert d["conto"]["spy"] == {"pct": round((605 / 599 - 1) * 100, 2), "dal": "2026-12-18", "al": "2026-12-18"}
+    vuota = tmp_path / "vuota"
+    vuota.mkdir()
+    assert D.costruisci(vuota, oggi=date(2026, 12, 18))["conto"]["spy"] is None
+
+
+def test_passato_alla_leva_del_demo():
+    p = D.passato()
+    assert set(p) == {20, 50, 56, 88, 96, "insieme"} and all([r["periodo"] for r in v] == ["2016-2024", "2025-2026"] for v in p.values())
+    assert p[20][0]["annuo"] == 16.8 and p[20][0]["spy_annuo"] == 14.4 and p[20][0]["rende_piu"] and p[20][0]["discesa_non_peggiore"]
+    assert not p[88][0]["rende_piu"] and not p[56][0]["discesa_non_peggiore"]
+    assert D.passato(leva=9) == {}
+
