@@ -1,10 +1,11 @@
 # Indice della memoria del revisore per le azioni (massimo 40 righe)
-Aggiornato: 2026-12-22. Leggere all'inizio di ogni revisione per l'area azioni questo file e `KNOWN_PITFALLS.md`; il resto solo se serve.
+Aggiornato: 2026-12-23. Leggere all'inizio di ogni revisione per l'area azioni questo file e `KNOWN_PITFALLS.md`; il resto solo se serve.
 La memoria delle crypto (`audits/`) si può leggere per imparare, non si aggiorna da qui.
 
 ## Stato delle revisioni
 | Oggetto | Data | Verdetto | Note |
 |---|---|---|---|
+| Prova 153, V1 fissata (SPY sempre + IEF 100% a debito da T−3 a T0, fine mese) e controllo V6, 2003-2024 | 2026-12-23 | PASS (tecnicamente credibile; esame non passato, criterio e lettura sì) | rifatta da zero (16,13% contro 14,42%, −32,7% contro −33,7%); nessun Bloccante né Alto; Medio 1 interessi dal regolamento (aggiunta 1,52 → 1,35), Medio 2 IEF al 95%; t dell'aggiunta 1,96 e 1,37; batte 2.999 calendari a caso su 3.000; `2026-12-23-prova-153.md` |
 | Controllo di qualità dell'area: sette promosse rifatte da zero, prezzi, conto demo, test, pagina e paper | 2026-12-22 | regge, con correzioni | della sessione principale più un agente indipendente sulla parte demo e paper; 3 Medi corretti, 2 Medi aperti (`2026-12-22-audit-qualita.md`) |
 | Prova 142, V3 fissata e V1 («TQQQ for the long term» dei forum: RSI a 10 giorni, fondi a leva, fondo sul VIX), 2016-2024 | 2026-12-22 | PASS (tecnicamente credibile; criterio non passato, periodo chiuso non aperto) | rifatta identica (5e-9); Alto 1 soglie tarate sugli stessi anni da chi le ha pubblicate; Medio 2 anni sulla somma (2018); Medio 3 solo all'apertura di t+1 (15:45 t+1: 1,15, 2022 negativo); `2026-12-22-prova-142.md` |
 | Secondo demo a leva 2 (`stock/demo2/esegui.py`, copia di lavoro): leva per parte, prestito virtuale 6,75%/360, potere d'acquisto della notte | 2026-12-21 | REQUEST CHANGES, poi APPROVE al ricontrollo (Alto 1 chiuso, Bassi R1-R3) | Alto 1: parte ferma tiene le quote oltre 2 volte (−20% → 2,67; tutte ferme: nessuna vendita), conto a 0,76 grazie ai 50.000 $ non usati; Medi 2 (numeri del README senza fonte), 3 (dividendi e contanti fuori dalle parti); Bassi 4-13; interessi mai doppi né persi, passaggio da leva 1 e ritorno sicuri; 75 passed; `2026-12-21-leva-2.md` |
@@ -29,11 +30,11 @@ La memoria delle crypto (`audits/`) si può leggere per imparare, non si aggiorn
 
 ## File
 * `AUDIT_LOG.md`: una riga per revisione (aperte e ultime 10). `ARCHIVE.md`: righe vecchie del registro, con riepilogo.
-* `KNOWN_PITFALLS.md`: errori trovati nelle prove e nell'esecuzione delle azioni (50), con file e schema da cercare.
+* `KNOWN_PITFALLS.md`: errori trovati nelle prove e nell'esecuzione delle azioni (55), con file e schema da cercare.
 * `AAAA-MM-GG-<oggetto>.md`: rapporti completi; `repro_<prova>.py` e `_esito.json`: riproduzioni indipendenti (`repro_prova040.py`, `repro_prova064.py --intrusi`,
   `repro_prova013_chiuso.py`, `repro_prova013_sopravvissuti.py`, `repro_prova021_chiuso.py`, `repro_prova021_prestito.py`, `repro_prova088.py`;
   dal 18/12 `repro_regole_20.py`, finestre della 20 con due partenze, e `repro_ritardi_56_96.py`, 56 e 96 eseguite come il demo, sul 2016-2024;
   dal 19/12 `repro_prova109.py` con margine e chiusura forzata per prove con corti, `repro_prova109_yahoo.py` seconda fonte, `repro_prova109_fondi.py`;
-  dal 21/12 scenari della leva 2 nel blocco note della sessione (non salvati qui; descritti nel rapporto); dal 20/12 `repro_prova116.py`: motore in quote e contanti con tasso del margine, esecuzione alle 15:45 con barre da 15 minuti, file di un fornitore contro i suoi scritti di allora; dal 22/12 `repro_prova142.py` (conto a prezzo d'ordine generico: apertura, 15:45, chiusura, ritardo di 1-2 giorni; sensibilità ±10/20%) e `repro_prova142_1545.csv`).
+  dal 21/12 scenari della leva 2 nel blocco note della sessione (non salvati qui; descritti nel rapporto); dal 20/12 `repro_prova116.py`: motore in quote e contanti con tasso del margine, esecuzione alle 15:45 con barre da 15 minuti, file di un fornitore contro i suoi scritti di allora; dal 22/12 `repro_prova142.py` (conto a prezzo d'ordine generico: apertura, 15:45, chiusura, ritardo di 1-2 giorni; sensibilità ±10/20%) e `repro_prova142_1545.csv`; dal 23/12 `repro_prova153.py`: conto a debito con regolamento, calendario di borsa previsto, calendari a caso, scarto vero dalle quotazioni).
 * `proposta_memoria_revisore_2026-12-12.diff`: righe che il revisore del 12 dicembre proponeva per `audits/` (non applicate lì).
 * Per una revisione di parità regole/paper/demo: leggere `2026-12-18-regole-paper-demo.md` (tabelle per strategia) prima di rifarla.
