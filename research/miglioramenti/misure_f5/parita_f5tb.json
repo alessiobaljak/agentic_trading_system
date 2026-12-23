@@ -1,0 +1,11 @@
+{
+ "lunedi": 208,
+ "scarto_massimo_tendenza": 1.1102230246251565e-16,
+ "scarto_massimo_tetto": 1.1102230246251565e-16,
+ "monete_diverse": 0,
+ "lunedi_con_il_filtro_applicato": 168,
+ "lunedi_con_una_moneta_al_tetto": 13,
+ "somma_dei_pesi_massima": 3.0000000000000013,
+ "somma_dei_pesi_minima": 2.999999999999999,
+ "passa": true
+}

@@ -1030,7 +1030,8 @@ immediatamente»); restano i pulsanti «chiudi tutto» e «riparti» (servono le
 a mano, e il revisore del percorso degli ordini) e il monitor. **20 dicembre, sera: i pulsanti ci sono** («Chiudi tutto», «Riparti» e, da fermo
 dopo lo stop, «Tieni fermo»; revisione `reviews/reports/2026-12-20-pulsanti-secondo-demo.md`, APPROVE, C428-C432 chiusi); funzionano quando il
 proprietario pubblica `firebase/database.rules.json` dalla console (fino ad allora «permesso negato»; il file `ops/demo_binance_2_chiudi_tutto`
-funziona già). Domanda aperta del revisore: le regole pubblicate sono ancora quelle del 12 novembre, senza i blocchi del primo demo? Resta il monitor.
+funziona già). Domanda aperta del revisore: le regole pubblicate sono ancora quelle del 12 novembre, senza i blocchi del primo demo? Il monitor: fatto il
+23 dicembre (`scripts/monitor.py`, C416: il fermo e gli allarmi del secondo demo arrivano al telefono anche con il bot fermo).
 Terzo controllo (APPROVE): C434 corretto (il testo della conferma da bloccato); **C433 (Basso)**: la scheda decide «sotto il 65%» con il valore
 scritto allo stop, il bot con quello letto al «riparti» (e con «minore o uguale»): in una finestra stretta la scheda può dire «riparte da solo» e il
 bot rifiutare; i testi scrivono sempre la condizione, quindi non dicono il falso. **21 dicembre: le regole pubblicate dal proprietario funzionano** («Prova i pulsanti»: G1 demo, secondo demo e «chiudi tutto» del conto vero accettati da Firebase); la domanda sulle regole del 12 novembre è chiusa. Bassi: C415 il primo giro dopo un riavvio prima del lunedì dura circa 11,5 minuti;
@@ -1059,8 +1060,10 @@ quattro anni). I 1,7 punti di G1 in tredici giorni sono quindi compatibili con i
 ### P54. Il secondo demo non è una copia fedele del suo paper: mancano 4 monete su 25 (22 dicembre 2026)
 Sul conto demo di Binance non ci sono FF, PIEVERSE, MMT ed EVAA: insieme il 12% dei pesi di F5 con la tendenza questa settimana (FF e PIEVERSE da sole un quinto del lato venduto). Il 22 dicembre alle
 16:21 UTC il secondo demo è a −5,20%, il suo paper a −2,96%: 2,2 punti di differenza in un giorno e mezzo. Per il 4 gennaio si guarda il **paper** per il risultato e il demo solo per gli ordini;
-nel riepilogo del lunedì i due numeri vanno scritti con questa nota. Sul conto vero le monete ci sono se il contratto è nell'elenco di Binance (la ricerca usa quello): da controllare con la chiave
-di sola lettura prima dell'accensione (gate2 A24).
+nel riepilogo del lunedì i due numeri vanno scritti con questa nota. **Risposta alla domanda A24 (23 dicembre)**: le sette monete che mancano sul demo (BTW, ELSA, EVAA, FF, LIT, MMT, PIEVERSE)
+**esistono sul Binance vero**: il paper sceglie solo fra i perpetui in scambio nell'elenco di `fapi.binance.com` (`f5.py`, righe 231-235), e i file giornalieri di Binance del 21 dicembre ci sono per
+tutte e sette (`data.binance.vision`). Pesano l'11,3% di F5 e il 12,5% di F5 con la tendenza. Resta una sola incertezza: un limite del singolo conto (paese, tipo di contratto), che si vede solo con la
+chiave del conto vero, in sola lettura, prima dell'accensione.
 
 ### P51. Vercel ha fermato le pubblicazioni della dashboard per 24 ore (19 dicembre 2026)
 Il commit 6814326 (le tre strategie nuove del paper nella dashboard) ha lo stato di Vercel «Deployment rate limited — retry in 24 hours» (20:56 UTC);
