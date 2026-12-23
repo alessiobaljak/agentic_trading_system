@@ -48,3 +48,12 @@ Descrittivo, senza verdetto: la stessa serie al 300%.
 ## 8. Periodo, conto delle prove, consegna
 Solo 2021-2024 (`research/VAULT.md`). Famiglia nuova «giornata di forte rialzo», 3 varianti. `duecentonovantacinquesima.py`, `RISULTATI_DUECENTONOVANTACINQUESIMA.md`,
 `risultati_duecentonovantacinquesima/`, `research/trials/duecentonovantacinquesima.csv`. A schermo al massimo 20 righe. Prima del calcolo la verifica di strategy-researcher chiude le ambiguità.
+
+## Chiuso prima del calcolo (sessione principale, 23 dicembre 2026, 08:29 UTC; verifica in `verifica_duecentonovantacinquesima.md`)
+Le venti scelte della verifica sono accettate tutte, prima di vedere qualunque rendimento. Le principali:
+1. **Giorni a caso**: un giorno dello stesso anno senza segnale **fino all'ora del segnale dell'evento** (non «in tutto il giorno», che guarda nel futuro e rende il controllo più facile). Decide questa
+   lettura; quella alla lettera si scrive accanto senza peso.
+2. Periodo dal 4 gennaio 2021 al 29 dicembre 2024. Paniere: 20 per volume medio fra le 100 di F5 della settimana; almeno 15 monete su 20 con le ore; segnale delle 23 ignorato.
+3. Funding: i regolamenti dopo l'entrata fino all'uscita compresa. In GF-C un segnale nuovo sposta l'uscita senza costi e l'evento è la posizione intera; in GF-A lo stesso giorno a caso per Bitcoin ed Ether.
+4. Compagne all'80% e 20% ogni lunedì, i criteri della 224 con 200 giri e seme 224, un verdetto per ogni base.
+Cancello 0 passato in verifica: 179 giorni di segnale (GF-A), 118 (GF-B e GF-C), soglia 40.
