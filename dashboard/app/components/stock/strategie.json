@@ -54,7 +54,7 @@
    "numero": 20,
    "nome": "Le feste di borsa",
    "cosa": "Tiene lo SPY dai 5 giorni di borsa prima di una festa ai 5 dopo; contanti il resto del tempo.",
-   "da_sapere": "Passa solo con la lettura giusta dei giorni fuori; quella vecchia gonfiava i numeri.",
+   "da_sapere": "I numeri sono veri, ma è la migliore di 556 versioni e prima del 2016 l'effetto non c'era: può essere fortuna.",
    "dove": [
     "demo 2",
     "paper"
@@ -74,7 +74,7 @@
    "numero": 56,
    "nome": "L'incertezza dai giornali",
    "cosa": "Ogni venerdì esce dallo SPY per una settimana se l'incertezza nei giornali è salita molto in 4 settimane.",
-   "da_sapere": "Batte la borsa di un soffio nel 2016-2024 (0,74 contro 0,73); nel 2022 −17%.",
+   "da_sapere": "Bocciata dal revisore il 23/12/2026: usava dati corretti dopo; con quelli di allora rende meno della borsa per lo stesso rischio.",
    "dove": [
     "demo 2",
     "paper"

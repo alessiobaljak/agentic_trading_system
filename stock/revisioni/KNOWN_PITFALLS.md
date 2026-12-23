@@ -157,3 +157,11 @@
 60. **Data d'annuncio presa dal campo sbagliato** (157): nei riferimenti di Wikipedia `date=` può precedere di 11-15 giorni l'annuncio vero scritto nell'indirizzo (MRCY 2023, AHCO 2022):
     ordini prima della notizia. Cercare: `prova_067/tabella.py` e `prova_078/tabella.py` (prendono `date=` per prima); usare la più tarda fra le due. La 67 e la 78 non
     sono state rifatte: l'errore le aiuterebbe, e non passano lo stesso.
+61. **Serie rivista dopo, usata come se fosse nota allora** (56): l'indice dei giornali di FRED cambia nei giorni dopo (l'ultimo valore in media del 25%): 24 decisioni diverse su 469,
+    il 6/3/2020 compreso. Cercare: `fredgraph.csv` su indici ricalcolati (EPU, NFCI, PIL); rifare con `alfredgraph.csv` e `vintage_date`.
+62. **SPY su giorni diversi dalla strategia** (56): promossa con 0,74 contro 0,73, ma la serie partiva l'8/1/2016 e lo SPY sugli stessi giorni fa 0,767. Cercare «SPY 0,73» accanto a
+    serie che non partono il 4/1/2016.
+63. **Fortuna del giorno di decisione** (96): decidendo 0-20 giorni prima di fine mese lo Sharpe va da 0,40 a 0,98 (quella scelta 0,91, media 0,64). Cercare: regole mensili o
+    settimanali provate in un giorno solo; provare tutti i giorni e le quote scaglionate.
+64. **Migliore di una famiglia contro il caso** (20, 50, 56): una regola a caso batte lo SPY il 16-30% delle volte, la migliore di una famiglia il 38-50%. Cercare: confronto con il caso
+    fatto sulla sola versione scelta; spostare insieme tutta la griglia e confrontare il massimo.

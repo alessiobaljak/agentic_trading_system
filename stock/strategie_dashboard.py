@@ -69,9 +69,9 @@ PROMOSSE_SEMPLICI = {
 # punto è una correzione del revisore, non un avviso: si prende quello sugli anni negativi.
 DA_SAPERE = {
     13: "Tolti gli interessi dei contanti, il 2019 e il 2023 sono negativi; i costi sono quelli misurati fino al 2024.",
-    20: "Passa solo con la lettura giusta dei giorni fuori; quella vecchia gonfiava i numeri.",
+    20: "I numeri sono veri, ma è la migliore di 556 versioni e prima del 2016 l'effetto non c'era: può essere fortuna.",
     50: "Batte la borsa di un soffio nel 2016-2024 (0,742 contro 0,734); il 2026 è solo +0,4%.",
-    56: "Batte la borsa di un soffio nel 2016-2024 (0,74 contro 0,73); nel 2022 −17%.",
+    56: "Bocciata dal revisore il 23/12/2026: usava dati corretti dopo; con quelli di allora rende meno della borsa per lo stesso rischio.",
     88: "Rende poco (+4,4% l'anno) e nel 2025-2026 è stata in posizione solo 69 giorni: risultato fragile.",
     96: "Nel 2022 −19,3%; fa quasi come la regola sul VIX e la 56: aggiunge poco.",
     153: "Il guadagno in più è piccolo: circa 1,2 punti l'anno nel 2016-2024 con i costi veri, quasi zero nel 2025-2026. Usa quasi tutta la leva permessa.",

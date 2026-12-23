@@ -373,11 +373,12 @@ contro 0,463 nel 2025-2026, quindi la promozione regge):
 
 Da guardare prima di fidarsi (solo la 88 ha meno di 100 giorni con posizione nel 2025-2026):
 - **88**: non passa l'esame stretto per lo sconto (0,71); rende poco (+4,4% l'anno sul conto) e nel 2025-2026 ha solo 69 giorni in posizione: il risultato è fragile. Nel 2016-2024 era più debole dal 2021 (0,61).
-- **96**: t 2,90 (soglia 3), 2022 −19,3%; simile alla regola sul VIX e alla 56 (tutte tolgono lo SPY quando la borsa è agitata): aggiunge poco come strategia separata.
+- **96**: (revisore, 23 dicembre: numeri veri, la più solida delle quattro, ma decidendo in un altro giorno del mese lo Sharpe medio è 0,64) t 2,90 (soglia 3), 2022 −19,3%; simile alla regola sul VIX e alla 56 (tutte tolgono lo SPY quando la borsa è agitata): aggiunge poco come strategia separata.
 - **13**: (corretto dal revisore) nel 2025-2026 non manca nessun giorno; i 227 giorni saltati sono del 2016. I costi sono quelli misurati sul 2016-2024; l'annuo sale da +10,5% a +23,5%. Gli anni del 2016-2024 oltre i contanti hanno il 2019 e il 2023 negativi.
-- **20**: passa solo con la lettura giusta C0; quella vecchia (E) gonfiava sia il 2016-2024 (1,13) sia il 2025-2026 (1,26).
-- **50**: sopra lo SPY di un soffio nel 2016-2024 (0,742 contro 0,734); il 2026 è +0,4%.
-- **56**: sopra lo SPY di un soffio nel 2016-2024 (0,74 contro 0,73), 2022 −17%; correlata 0,86-0,88 con le prove 34 e 36 (regola sul VIX).
+- **20**: (revisore, 23 dicembre: numeri veri, vantaggio non dimostrato: con lo sconto per 556 versioni 0,25 contro 0,80; nel 1993-2015 l'effetto non c'è) passa solo con la lettura giusta C0; quella vecchia (E) gonfiava sia il 2016-2024 (1,13) sia il 2025-2026 (1,26).
+- **50**: (revisore, 23 dicembre: numeri veri, pari allo SPY; a caso altrettanto 15-17 volte su 100) sopra lo SPY di un soffio nel 2016-2024 (0,742 contro 0,734); il 2026 è +0,4%.
+- **56**: **bocciata dal revisore il 23 dicembre** (`revisioni/2026-12-23-prove-020-050-056-096.md`): usava valori dell'indice corretti dopo (con quelli di allora 0,70-0,71), e lo SPY
+  sugli stessi giorni fa 0,767, non 0,73: la condizione della promozione non era vera. Resta in paper e in demo finché non decide il proprietario; 2022 −17%; correlata 0,86-0,88 con le prove 34 e 36 (regola sul VIX).
 - **116**: (revisore, PASS) vantaggio sottile nel 2016-2024: +0,014 sullo SPY con il prestito vero di Alpaca, e viene tutto dal 2016-2019 (1,21
   contro 1,03; nel 2020-2024 0,63 contro 0,64); nel 2022 −29,2% contro −19,8% dello SPY (oltre i contanti); i valori storici della GEX non sono
   verificabili (SqueezeMetrics scrive che i file vecchi possono essere corretti dopo). Non passa l'esame stretto (t 2,53; 2018 e 2022 negativi).
