@@ -1,0 +1,86 @@
+{
+ "V1": {
+  "agg": 0.007806755643539496,
+  "agg_prima": 0.009324160389451374,
+  "annuo": 0.15231109395357745,
+  "dd": -0.3401789057378797,
+  "criterio": false,
+  "netto": -0.006877762186653135,
+  "netto_alt": 0.0008770247747814853,
+  "netto_prima": 0.0011901281342495307,
+  "controllo": -0.018379375628915635
+ },
+ "soglia_95": -5.068678594129907e-05,
+ "riassunto": {
+  "a_caso": {
+   "calendari": 1000,
+   "lettura_intera": 3,
+   "lettura_senza_95": 3,
+   "criterio": 21,
+   "prima": 191,
+   "netto_ief": 26,
+   "sopra_95": 50,
+   "controllo": 942,
+   "quota_sotto_V1": {
+    "agg": 0.998,
+    "agg_prima": 0.969,
+    "annuo": 0.998,
+    "netto": 0.811,
+    "netto_alt": 0.823,
+    "netto_prima": 0.891,
+    "controllo": 0.161
+   },
+   "media": {
+    "agg": -0.012436609297514502,
+    "agg_prima": -0.008743429354385433,
+    "netto": -0.01230894051084333,
+    "controllo": -0.011250450332220342
+   },
+   "percentile_95": {
+    "agg": -5.068678594129907e-05,
+    "annuo": 0.1431024155933532,
+    "netto": -0.001505079775998371,
+    "agg_prima": 0.00728983684124398
+   }
+  },
+  "spostati": {
+   "calendari": 20,
+   "lettura_intera": 0,
+   "lettura_senza_95": 0,
+   "criterio": 1,
+   "prima": 4,
+   "netto_ief": 0,
+   "sopra_95": 4,
+   "controllo": 16,
+   "quota_sotto_V1": {
+    "agg": 1.0,
+    "agg_prima": 0.9,
+    "annuo": 1.0,
+    "netto": 0.7,
+    "netto_alt": 0.8,
+    "netto_prima": 0.9,
+    "controllo": 0.35
+   },
+   "media": {
+    "agg": -0.01219963958005387,
+    "agg_prima": -0.008933599172811264,
+    "netto": -0.011928053788230045,
+    "controllo": -0.011025456907503263
+   },
+   "percentile_95": {
+    "agg": 0.001330520116399609,
+    "annuo": 0.14485985324814787,
+    "netto": -0.003313009981130664,
+    "agg_prima": 0.010677721577321829
+   }
+  }
+ },
+ "lettura": {
+  "1_V1_passa_criterio": false,
+  "2_parte_aggiunta_positiva_2008_2015": true,
+  "3_netto_di_IEF_positivo": false,
+  "4_sopra_95_percentile_a_caso": true,
+  "5_V6_non_guadagna": true,
+  "interessante": false
+ }
+}

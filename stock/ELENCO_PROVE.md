@@ -174,6 +174,7 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 154 | Contro chi insegue i fondi: lunghi i fondi più riscattati, corti i più comprati, sopra lo SPY | no | D, E (rende meno della borsa; l'effetto c'è ma le spese lo mangiano) | non aperto |
 | 155 | Meno o più SPY secondo le quote nate nei fondi a leva al rialzo e al ribasso | no | D, E (2018 e 2022 negativi; il vantaggio è piccolissimo e nel 2019-2024 non si distingue dal caso) | non aperto |
 | 156 | Fondi obbligazionari quotati comprati a sconto, coperti, sopra lo SPY | no | D, E (sotto la borsa in tutti gli anni: lo sconto rientra prima che si possa comprare) | non aperto |
+| 158 | Fine mese in obbligazioni non di Stato, a debito sopra lo SPY | no | D, E (rende un po' più della borsa ma scende un po' di più; peggio della 153, che usa gli stessi giorni) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
