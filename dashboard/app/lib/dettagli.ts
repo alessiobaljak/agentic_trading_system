@@ -21,6 +21,7 @@
  */
 import { useEffect, useState } from 'react';
 import { limitToLast, onValue, orderByKey, query, ref } from 'firebase/database';
+import storicoMesi from '../data/storico_mesi.json';
 import { getRtdb } from './firebase';
 import {
   rendimentiGiornalieri, serieConOggi, spostaGiorno, type Confronto, type DatiRamo, type DefStrategia, type Giorni, type Periodo,
@@ -237,6 +238,66 @@ export function risultatiGiornalieri(def: DefStrategia, d: DatiRamo, oggi: strin
   const base = Number(d.stato?.[def.base] ?? 0);
   const r = rendimentiGiornalieri(serie, def.primoGiornoDallaBase && base > 0 ? base : null);
   return Object.keys(r).sort().slice(-n).map((g) => ({ giorno: g, r: r[g], valore: serie[g], inCorso: g === oggi }));
+}
+
+/* ------------------------------------------------------------------ mese per mese dal 2021 */
+export interface Mese {
+  /** il guadagno del mese, in frazione */
+  r: number;
+  /** vero se dentro ci sono giorni veri del bot (tutto o in parte) */
+  delBot: boolean;
+  /** vero se il mese non è intero: il primo (dal 4 gennaio 2021) e quello in corso */
+  parziale: boolean;
+}
+
+export interface MesePerMese {
+  anni: number[];
+  /** per «2026-12» */
+  mesi: Record<string, Mese>;
+  /** il guadagno composto di ogni anno */
+  perAnno: Record<number, number>;
+  /** il primo giorno vero del bot; null se il bot non ha ancora numeri */
+  primoVero: string | null;
+}
+
+interface Storico { dal: string; al: string; mesi: Record<string, number>; giorni: Record<string, number> }
+
+/**
+ * Il guadagno di ogni mese dal 2021 (il proprietario, 23 dicembre 2026: «per ogni strategia in paper o demo [...] una visualizzazione come
+ * l'immagine che mi hai creato»). Prima della partenza nel bot è un calcolo sul passato (`app/data/storico_mesi.json`, scritto da
+ * research/miglioramenti/misure_f5/mesi_dashboard.py: i mesi fino a settembre 2026 e i giorni dal 1° ottobre); dal primo giorno vero in poi
+ * contano solo i numeri del bot. Un conto demo usa il passato della strategia che segue.
+ */
+export function mesiDellaStrategia(def: DefStrategia, d: DatiRamo, oggi: string | null): MesePerMese | null {
+  const tutte = storicoMesi.strategie as unknown as Record<string, Storico | undefined>;
+  const passato = tutte[def.tipo === 'demo' ? def.segue ?? def.ramo : def.ramo];
+  const base = Number(d.stato?.[def.base] ?? 0);
+  const veri = rendimentiGiornalieri(serieConOggi(d), def.primoGiornoDallaBase && base > 0 ? base : null);
+  const giorniVeri = Object.keys(veri).sort();
+  const primoVero = giorniVeri[0] ?? null;
+  const fattore: Record<string, number> = {};
+  const delBot = new Set<string>();
+  for (const [m, r] of Object.entries(passato?.mesi ?? {})) if (!primoVero || m < primoVero.slice(0, 7)) fattore[m] = 1 + r;
+  for (const [g, r] of Object.entries(passato?.giorni ?? {})) {
+    if (primoVero && g >= primoVero) continue;
+    fattore[g.slice(0, 7)] = (fattore[g.slice(0, 7)] ?? 1) * (1 + r);
+  }
+  for (const g of giorniVeri) {
+    fattore[g.slice(0, 7)] = (fattore[g.slice(0, 7)] ?? 1) * (1 + veri[g]);
+    delBot.add(g.slice(0, 7));
+  }
+  const chiavi = Object.keys(fattore).sort();
+  if (!chiavi.length) return null;
+  const inCorso = (oggi ?? giorniVeri[giorniVeri.length - 1] ?? passato?.al ?? '').slice(0, 7);
+  const mesi: Record<string, Mese> = {};
+  const perAnno: Record<number, number> = {};
+  for (const m of chiavi) {
+    const primoGiorno = passato ? passato.dal : primoVero ?? '';
+    mesi[m] = { r: fattore[m] - 1, delBot: delBot.has(m), parziale: m === inCorso || (m === primoGiorno.slice(0, 7) && !primoGiorno.endsWith('-01')) };
+    const anno = Number(m.slice(0, 4));
+    perAnno[anno] = (1 + (perAnno[anno] ?? 0)) * fattore[m] - 1;
+  }
+  return { anni: Object.keys(perAnno).map(Number).sort((x, y) => x - y), mesi, perAnno, primoVero };
 }
 
 /* ------------------------------------------------------------------ G1 demo contro G1 paper dalla fase in corso */

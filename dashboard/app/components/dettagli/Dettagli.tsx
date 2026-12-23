@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import {
-  discesaMassima, ordiniLimite, profittoNelPeriodo, risultatiGiornalieri, type Periodo, speseEFunding, useDettaglio, type Operazione, type RibilancioDettaglio,
+  discesaMassima, mesiDellaStrategia, ordiniLimite, profittoNelPeriodo, risultatiGiornalieri, type Periodo, speseEFunding, useDettaglio, type Operazione, type RibilancioDettaglio,
 } from '../../lib/dettagli';
 import {
   STRATEGIE, capitaleNonAncoraPartito, defDi, giornoBreve, testoInAttesa, metriche, nomeMoneta, oraItaliana, pct, soldi, useAdesso,
@@ -12,6 +12,7 @@ import Paper6 from '../Paper6';
 import { Info } from '../comuni/Info';
 import Pesi from '../comuni/Pesi';
 import ConfrontoGiorni from './ConfrontoGiorni';
+import MesePerMese from './MesePerMese';
 import Profitto, { SceltaPeriodo } from './Profitto';
 import RisultatoGiorni from './RisultatoGiorni';
 
@@ -195,6 +196,7 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
   const eventi = def.ramo === 'paper_eventi';
   // il demo prima del primo acquisto: lo stato ha i numeri del conto intero, non quelli del conto con cui lavorerà
   const inAttesa = capitaleNonAncoraPartito(def, s);
+  const mesi = mesiDellaStrategia(def, inAttesa ? { ...dr, stato: null, giorni: null } : dr, m.giornoDiOggi);
 
   return (
     <>
@@ -256,6 +258,15 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
             : `Dalla chiusura del ${giornoBreve(profitto.dal)} (UTC).`}>
           <SceltaPeriodo periodo={periodo} onPeriodo={setPeriodo} />
           <Profitto def={def} dati={profitto} />
+        </Pannello>
+      )}
+
+      {d.arrivato && mesi && (
+        <Pannello titolo="Mese per mese" destra="guadagno in %, spese comprese"
+          info={eventi
+            ? 'Prima della partenza nel bot: gli eventi dal 2021 con il 5% del capitale ciascuno, il risultato diviso in parti uguali sui giorni in cui erano aperti. Poi i numeri veri del bot.'
+            : `Prima della partenza nel bot: la strategia rifatta sui prezzi di Binance, al 300%, con spese e funding e con lo stop a −35%${def.tipo === 'demo' ? '' : ' (lo stop il conto virtuale non ce l\'ha)'}. Poi i numeri veri del bot, che fino ai primi di dicembre 2026 lavorava al 200%.`}>
+          <MesePerMese dati={mesi} />
         </Pannello>
       )}
 

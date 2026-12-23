@@ -96,3 +96,10 @@ export async function set(r: DatabaseReference, valore: Valore): Promise<void> {
   console.info('[prova] scrittura finta', r.percorso, v);
   ascoltatori.forEach(({ r: a, cb }) => cb(istantanea(a)));
 }
+
+/** La transazione finta di «Prova i pulsanti» (components/strategie/ProvaPulsanti.tsx): legge, decide, scrive. */
+export async function runTransaction(r: DatabaseReference, f: (v: Valore) => Valore): Promise<{ committed: boolean; snapshot: DataSnapshot }> {
+  const nuovo = f(leggi(r.percorso));
+  if (nuovo !== undefined) await set(r, nuovo);
+  return { committed: nuovo !== undefined, snapshot: istantanea(r) };
+}
