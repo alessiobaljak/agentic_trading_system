@@ -1,0 +1,69 @@
+== SSO: 4666 righe 2006-06-19 - 2024-12-31; doppie 0; quote nulle/negative 0; NAV nulli 0
+  giorni di borsa mancanti 0: []; giorni in più 0: []
+  P(m) mancanti (da 9/2006): []
+  split 2015-05-20 x2.0: rapporto quote max/min 1.007/1.000; NAV 1.006/0.979
+  split 2020-08-18 x2.0: rapporto quote max/min 1.000/0.995; NAV 1.007/0.992
+  split 2022-01-13 x2.0: rapporto quote max/min 1.014/0.994; NAV 1.018/0.963
+  salti delle quote in un giorno oltre +35%/-30%: 7: 2013-03-01 x1.36, 2013-07-01 x0.69, 2013-11-01 x1.60, 2014-02-03 x0.67, 2014-03-04 x1.68
+  patrimonio/(quote x NAV): mediana 1.00000, fuori di oltre 0,5%: 0
+  NAV/chiusura Yahoo: mediana +0.00000, |scarto| 99,9% 0.0149, oltre 2%: 1: 2008-09-29 -0.040
+  serie piu' lunga di quote ferme 36 giorni; mesi con quote uguali a P(m) e P(m-1): 3
+== QLD: 4666 righe 2006-06-19 - 2024-12-31; doppie 0; quote nulle/negative 0; NAV nulli 0
+  giorni di borsa mancanti 0: []; giorni in più 0: []
+  P(m) mancanti (da 9/2006): []
+  split 2012-05-11 x2.0: rapporto quote max/min 1.026/1.000; NAV 1.000/0.981
+  split 2015-05-20 x2.0: rapporto quote max/min 1.000/0.979; NAV 1.011/0.976
+  split 2017-07-17 x2.0: rapporto quote max/min 1.002/0.995; NAV 1.024/1.000
+  split 2020-08-18 x2.0: rapporto quote max/min 1.003/0.996; NAV 1.028/0.986
+  split 2021-05-25 x2.0: rapporto quote max/min 1.007/0.992; NAV 1.039/0.988
+  salti delle quote in un giorno oltre +35%/-30%: 2: 
+  patrimonio/(quote x NAV): mediana 1.00000, fuori di oltre 0,5%: 0
+  NAV/chiusura Yahoo: mediana +0.00000, |scarto| 99,9% 0.0186, oltre 2%: 4: 2008-04-17 -0.020, 2008-07-17 +0.020, 2008-10-02 -0.021, 2008-10-08 +0.021
+  serie piu' lunga di quote ferme 31 giorni; mesi con quote uguali a P(m) e P(m-1): 11
+== DDM: 4666 righe 2006-06-19 - 2024-12-31; doppie 0; quote nulle/negative 0; NAV nulli 0
+  giorni di borsa mancanti 0: []; giorni in più 0: []
+  P(m) mancanti (da 9/2006): []
+  split 2015-05-20 x2.0: rapporto quote max/min 1.000/0.979; NAV 1.003/0.979
+  split 2018-05-24 x3.0: rapporto quote max/min 1.000/0.995; NAV 1.026/0.968
+  salti delle quote in un giorno oltre +35%/-30%: 6: 2018-08-27 x1.38, 2018-10-01 x1.63, 2018-10-03 x0.66
+  patrimonio/(quote x NAV): mediana 1.00000, fuori di oltre 0,5%: 0
+  NAV/chiusura Yahoo: mediana -0.00000, |scarto| 99,9% 0.0178, oltre 2%: 4: 2008-09-29 -0.038, 2008-10-10 -0.049, 2008-11-24 +0.031, 2020-03-16 -0.031
+  serie piu' lunga di quote ferme 48 giorni; mesi con quote uguali a P(m) e P(m-1): 27
+== SDS: 4651 righe 2006-07-11 - 2024-12-31; doppie 0; quote nulle/negative 0; NAV nulli 0
+  giorni di borsa mancanti 0: []; giorni in più 0: []
+  P(m) mancanti (da 9/2006): []
+  split 2012-10-05 x0.25: rapporto quote max/min 1.011/0.994; NAV 1.020/0.985
+  split 2017-07-17 x0.25: rapporto quote max/min 1.015/0.996; NAV 1.000/0.986
+  split 2022-01-13 x0.2: rapporto quote max/min 1.028/0.979; NAV 1.037/0.982
+  salti delle quote in un giorno oltre +35%/-30%: 5: 2022-06-10 x0.63
+  patrimonio/(quote x NAV): mediana 1.00000, fuori di oltre 0,5%: 6
+  NAV/chiusura Yahoo: mediana +0.00000, |scarto| 99,9% 0.0148, oltre 2%: 0: 
+  serie piu' lunga di quote ferme 14 giorni; mesi con quote uguali a P(m) e P(m-1): 0
+== QID: 4651 righe 2006-07-11 - 2024-12-31; doppie 0; quote nulle/negative 0; NAV nulli 0
+  giorni di borsa mancanti 0: []; giorni in più 0: []
+  P(m) mancanti (da 9/2006): []
+  split 2011-02-25 x0.2: rapporto quote max/min 1.038/0.963; NAV 1.058/0.971
+  split 2014-01-24 x0.25: rapporto quote max/min 1.000/0.950; NAV 1.040/0.985
+  split 2018-05-24 x0.25: rapporto quote max/min 1.014/0.976; NAV 1.010/0.983
+  split 2021-01-21 x0.25: rapporto quote max/min 1.050/0.977; NAV 1.015/0.954
+  split 2024-04-10 x0.2: rapporto quote max/min 1.178/0.892; NAV 1.034/0.968
+  salti delle quote in un giorno oltre +35%/-30%: 3: 2023-10-26 x1.39
+  patrimonio/(quote x NAV): mediana 1.00000, fuori di oltre 0,5%: 39
+  NAV/chiusura Yahoo: mediana +0.00000, |scarto| 99,9% 0.0172, oltre 2%: 2: 2008-04-17 +0.021, 2008-09-19 -0.021
+  serie piu' lunga di quote ferme 19 giorni; mesi con quote uguali a P(m) e P(m-1): 2
+== DXD: 4651 righe 2006-07-11 - 2024-12-31; doppie 0; quote nulle/negative 0; NAV nulli 0
+  giorni di borsa mancanti 0: []; giorni in più 0: []
+  P(m) mancanti (da 9/2006): []
+  split 2012-05-11 x0.25: rapporto quote max/min 1.026/0.949; NAV 1.019/0.996
+  split 2018-05-24 x0.25: rapporto quote max/min 1.012/0.955; NAV 1.032/0.974
+  split 2022-01-13 x0.2: rapporto quote max/min 1.062/0.922; NAV 1.030/0.990
+  salti delle quote in un giorno oltre +35%/-30%: 6: 2007-08-24 x1.35, 2007-11-09 x1.46, 2007-11-12 x0.61
+  patrimonio/(quote x NAV): mediana 1.00000, fuori di oltre 0,5%: 0
+  NAV/chiusura Yahoo: mediana +0.00000, |scarto| 99,9% 0.0138, oltre 2%: 3: 2008-09-29 +0.022, 2008-10-09 +0.020, 2008-10-10 +0.042
+  serie piu' lunga di quote ferme 38 giorni; mesi con quote uguali a P(m) e P(m-1): 11
+== Yahoo SPY: 2005-01-03 - 2024-12-31; mancanti 0; NaN 0
+  dividendi per anno: 2005:4 2006:4 2007:4 2008:4 2009:4 2010:4 2011:4 2012:4 2013:4 2014:4 2015:4 2016:4 2017:4 2018:4 2019:4 2020:4 2021:4 2022:4 2023:4 2024:4
+== Yahoo SSO: 2006-06-21 - 2024-12-31; mancanti 0; NaN 0
+  dividendi per anno: 2006:1 2007:4 2008:4 2009:4 2010:4 2011:4 2012:4 2013:4 2014:4 2015:3 2016:3 2017:4 2018:4 2019:3 2020:2 2021:4 2022:2 2023:1 2024:4
+== Yahoo VIX: 2005-01-03 - 2024-12-31; mancanti 0; NaN 0
+== nessuna riga dal 2025 in dati/: verificato

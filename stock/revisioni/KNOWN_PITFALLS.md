@@ -144,3 +144,7 @@
 55. **Controllo spostato giudicato al netto di costi e debito** (153): con 11-12 punti base di spese a finestra non guadagna quasi nessun calendario (98% dei
     3.000 a caso), quindi «il controllo non guadagna» passa da solo. Cercare: placebo con soglia zero sul netto; chiedere il rango fra calendari a
     caso con le stesse spese (`repro_prova153.py`, `calendari_a_caso`).
+56. **Scorporo registrato come frazionamento** (154): su yfinance lo scorporo degli immobiliari da XLF (settembre 2016) compare fra i frazionamenti; applicato
+    alle quote in circolazione crea un riscatto falso del 19%. Cercare: `splits` di yfinance usati sulle quote dei fondi; confrontare il salto con il NAV.
+57. **Discesa pari giudicata peggiore** (155): se nel crollo la strategia era SPY puro, `discesa >= discesa_spy` può dare «no» per 3e-16. Cercare: confronto senza
+    tolleranza; usare 1e-9. Controllate il 23/12 le prove con le discese in `varianti.csv`: nessun altro esito cambia.

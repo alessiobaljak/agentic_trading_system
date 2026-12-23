@@ -171,6 +171,8 @@ entrambi i periodi e rendimento positivo) vanno nel paper la **13, la 20 e la 50
 | 151 | Comprare i crolli d'apertura senza una notizia ufficiale (dal video del proprietario) | no | E, D (2018 e 2022 negativi, scende del 50%; dipende dal minuto d'entrata) | non aperto |
 | 152 | Vendere allo scoperto i crolli d'apertura con una notizia ufficiale, con ordini permessi dalla legge | no | D, E (rende più della borsa ma scende di più; il guadagno viene da pochi giorni e da come vengono eseguiti gli ordini) | non aperto |
 | 153 | Titoli di Stato negli ultimi 3 giorni del mese, comprati a debito sopra uno SPY sempre intero | no (promossa) | D, E (2018 e 2022 negativi come la borsa; la parte aggiunta da sola è debole, t 1,96) | meglio della borsa di pochissimo (0,48 contro 0,46; 11,6% l'anno contro 11,1%) |
+| 154 | Contro chi insegue i fondi: lunghi i fondi più riscattati, corti i più comprati, sopra lo SPY | no | D, E (rende meno della borsa; l'effetto c'è ma le spese lo mangiano) | non aperto |
+| 155 | Meno o più SPY secondo le quote nate nei fondi a leva al rialzo e al ribasso | no | D, E (2018 e 2022 negativi; il vantaggio è piccolissimo e nel 2019-2024 non si distingue dal caso) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
