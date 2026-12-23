@@ -1065,6 +1065,14 @@ nel riepilogo del lunedì i due numeri vanno scritti con questa nota. **Risposta
 tutte e sette (`data.binance.vision`). Pesano l'11,3% di F5 e il 12,5% di F5 con la tendenza. Resta una sola incertezza: un limite del singolo conto (paese, tipo di contratto), che si vede solo con la
 chiave del conto vero, in sola lettura, prima dell'accensione.
 
+### P58. Le strategie non sono confrontate proprio alla pari (domanda del proprietario del 23 dicembre 2026)
+Controllato sul codice e sulle serie della tabella «Mese per mese»: capitale sempre quello del giorno (prodotto dei giorni uguale al capitale scritto, scarto 1e-14) e, dopo uno stop, ripartenza con quello rimasto
+(tutti gli stop riletti). Restano queste differenze: (a) **lo stop** è controllato al minuto per la famiglia di F5, a ogni ora per G1, G1 con la tendenza e G11, a fine giornata per G1 neutra (mai scattato, ma la
+discesa di fine giornata arriva a −34,8%: guardato ogni ora scatterebbe), mai per gli eventi e per i conti virtuali del bot; per F5 passare dall'ora al minuto cambia il saldo del 2021-2024 di −3%, quindi
+poco; (b) **dopo uno stop** la prova riparte sempre, il bot no: non riparte da solo se il conto resta sotto il 65% del capitale di partenza (nel passato non è mai successo, ma succede se il −35% arriva
+subito dopo l'accensione); (c) **nel paper** il 300% vale dall'8 dicembre (F5 dal 14) e le partenze sono di giorni diversi: alla pari si confronta solo **dal 21 dicembre 2026**. Da fare per il 4 gennaio: il
+riepilogo di lunedì 28 con tutte le strategie dal 21 dicembre, stessa partenza e stesso 300%; G1 neutra con lo stop orario se serve alla scelta.
+
 ### P57. L'esame taglia le serie al 5 ottobre 2026 (23 dicembre 2026)
 `research/programma6/asticella.py`, `periodo`: le settimane dopo il 5 ottobre 2026 non entrano nell'esame. Per le prove solo in avanti (la 291, dal 28 dicembre 2026) l'esame oggi non vedrebbe niente: va
 sistemato prima delle 26 settimane, con un parametro per le serie in avanti, senza cambiare il conto delle prove già giudicate.
