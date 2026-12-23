@@ -1,0 +1,11 @@
+simbolo,P,esito_programma,esito_a_mano,motivo_e_frase_letta
+TFC,2020-12-01,non coincide,non trovato,"data letta da una tabella di riconciliazione di bilancio (Quarter Ended Dec. 31)"
+RF,2020-07-01,non coincide,non trovato,"definizione per azioni privilegiate: Dividend Payment Date means March 15, June 15, September 15 and December 15"
+ABBV,2021-11-15,non coincide,non trovato,"data del comunicato (October 29, 2021); il testo parla del dividendo pagabile in February 2022"
+WY,2022-03-18,non coincide,non trovato,"dividendo supplementare di un altro pagamento: paid on February 28, 2022"
+C,2022-05-27,non coincide,non trovato,"privilegiate a tasso variabile: payable quarterly on February 15, May 15, August 15 and November 15"
+NI,2023-11-20,non coincide,non trovato,"privilegiate: may also elect December 1, 2023 as a dividend payment date"
+OXY,2020-04-15,non coincide,non trovato,"distribuzione di diritti: payable on March 23, 2020 (the Record Date), non il dividendo del 15 aprile"
+WFC,2020-12-01,non coincide,non trovato,"privilegiate: Regular quarterly dividends will be paid separately on Dec. 15"
+LMT,2021-03-26,non coincide,non trovato,"la data letta (24 marzo) è il dividendo speciale di Aerojet Rocketdyne, non quello di Lockheed"
+LMT,2021-03-24,coincide,non coincide,"Aerojet Rocketdyne pays a pre-closing special dividend on March 24, 2021: Alpaca lo segna come dividendo regolare di LMT, che quel giorno non paga"

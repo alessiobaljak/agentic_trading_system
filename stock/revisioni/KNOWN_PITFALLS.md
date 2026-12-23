@@ -165,3 +165,6 @@
     settimanali provate in un giorno solo; provare tutti i giorni e le quote scaglionate.
 64. **Migliore di una famiglia contro il caso** (20, 50, 56): una regola a caso batte lo SPY il 16-30% delle volte, la migliore di una famiglia il 38-50%. Cercare: confronto con il caso
     fatto sulla sola versione scelta; spostare insieme tutta la griglia e confrontare il massimo.
+65. **Dividendi di una società sotto il simbolo di un'altra** (159): nel file comune dei dividendi (`dati/p15_dividendi_alpaca.csv.gz`) B (Barnes e Barrick), COR (CoreSite e Cencora) e AMTD sono simboli riusati; il
+    dividendo speciale di Aerojet (5 $, 24/3/2021) sta sotto LMT come regolare; fino a marzo 2020 la data di pagamento è spesso quella dello stacco. Cercare: prove che uniscono dividendi e prezzi per simbolo
+    (15, 87, 159); confrontare dividendo su prezzo con lo storico del titolo.

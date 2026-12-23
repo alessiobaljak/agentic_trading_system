@@ -1,0 +1,61 @@
+{
+ "a_mano": {
+  "estratti": 250,
+  "trovati": 77,
+  "coincidono": 75,
+  "quota": 0.974,
+  "coincidono_su_trovati_per_anno": {
+   "2020": [
+    14,
+    14
+   ],
+   "2021": [
+    13,
+    14
+   ],
+   "2022": [
+    15,
+    15
+   ],
+   "2023": [
+    15,
+    16
+   ],
+   "2024": [
+    18,
+    18
+   ]
+  },
+  "passa": false
+ },
+ "solo_programma": {
+  "estratti": 250,
+  "trovati": 86,
+  "coincidono": 76,
+  "quota": 0.8837,
+  "coincidono_su_trovati_per_anno": {
+   "2020": [
+    14,
+    18
+   ],
+   "2021": [
+    14,
+    16
+   ],
+   "2022": [
+    15,
+    17
+   ],
+   "2023": [
+    15,
+    17
+   ],
+   "2024": [
+    18,
+    18
+   ]
+  },
+  "passa": false
+ },
+ "passa": false
+}

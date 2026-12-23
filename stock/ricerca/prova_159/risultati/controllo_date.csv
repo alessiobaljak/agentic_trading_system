@@ -1,0 +1,251 @@
+simbolo,P,process_date,anno,giro,cik,documenti_cercati,documento,depositato,data_letta,esito_programma,esito
+HPE,2020-04-01,2020-04-01,2020,1,1645590,1,,,,non trovato,non trovato
+OMC,2020-04-08,2020-04-08,2020,2,29989,13,,,,non trovato,non trovato
+VTR,2020-04-14,2020-04-14,2020,2,740260,6,https://www.sec.gov/Archives/edgar/data/740260/000110465920040020/tm2013986-1_8k.htm,2020-03-30,2020-04-14,coincide,coincide
+COR,2020-04-15,2020-04-15,2020,1,1490892,2,,,,non trovato,non trovato
+HST,2020-04-15,2020-04-15,2020,2,1070750,4,https://www.sec.gov/Archives/edgar/data/1070750/000156459020005307/hst-ex991_7.htm,2020-02-19,2020-04-15,coincide,coincide
+OXY,2020-04-15,2020-04-15,2020,2,797468,7,https://www.sec.gov/Archives/edgar/data/797468/000114036120005683/nc10009891x1_ex4-1.htm,2020-03-13,2020-03-23,non coincide,non trovato
+OKE,2020-05-14,2020-05-14,2020,2,1039684,14,https://www.sec.gov/Archives/edgar/data/1039684/000103968420000028/a041620okedividendnr.htm,2020-04-17,2020-05-14,coincide,coincide
+SYF,2020-05-14,2020-05-14,2020,1,1601712,3,,,,non trovato,non trovato
+O,2020-05-15,2020-05-15,2020,1,726728,11,,,,non trovato,non trovato
+WELL,2020-05-28,2020-05-28,2020,2,766704,4,https://www.sec.gov/Archives/edgar/data/766704/000076670420000029/a1q20earningsrelease991.htm,2020-05-06,2020-05-28,coincide,coincide
+PCAR,2020-06-02,2020-06-02,2020,1,75362,2,https://www.sec.gov/Archives/edgar/data/75362/000156459020017578/pcar-ex991_6.htm,2020-04-21,2020-06-02,coincide,coincide
+SO,2020-06-08,2020-06-08,2020,1,92122,4,,,,non trovato,non trovato
+MPC,2020-06-10,2020-06-10,2020,1,1510295,5,,,,non trovato,non trovato
+HOG,2020-06-12,2020-06-12,2020,2,793952,7,https://www.sec.gov/Archives/edgar/data/793952/000079395220000049/a8kq12020exhibit991.htm,2020-04-28,2020-06-12,coincide,coincide
+HAL,2020-06-24,2020-06-24,2020,1,45012,1,,,,non trovato,non trovato
+HPE,2020-07-01,2020-07-01,2020,1,1645590,6,,,,non trovato,non trovato
+RF,2020-07-01,2020-07-01,2020,1,1281761,10,https://www.sec.gov/Archives/edgar/data/1281761/000119312520162091/d937005dex31.htm,2020-06-05,2020-06-15,non coincide,non trovato
+MO,2020-07-10,2020-07-10,2020,1,764180,13,,,,non trovato,non trovato
+COR,2020-07-15,2020-07-15,2020,1,1490892,7,,,,non trovato,non trovato
+SPG,2020-07-24,2020-07-24,2020,1,1063761,2,,,,non trovato,non trovato
+NTAP,2020-07-29,2020-07-29,2020,2,1002047,4,https://www.sec.gov/Archives/edgar/data/1002047/000156459020027022/ntap-ex991_6.htm,2020-05-27,2020-07-29,coincide,coincide
+SYF,2020-08-13,2020-08-13,2020,2,1601712,3,,,,non trovato,non trovato
+OKE,2020-08-14,2020-08-14,2020,1,1039684,13,https://www.sec.gov/Archives/edgar/data/1039684/000103968420000052/a072220okedividendnr.htm,2020-07-23,2020-08-14,coincide,coincide
+C,2020-08-28,2020-08-28,2020,2,831001,9,,,,non trovato,non trovato
+FE,2020-09-01,2020-09-01,2020,2,1031296,6,,,,non trovato,non trovato
+PSX,2020-09-01,2020-09-01,2020,1,1534701,6,,,,non trovato,non trovato
+WFC,2020-09-01,2020-09-01,2020,1,72971,47,,,,non trovato,non trovato
+VLO,2020-09-02,2020-09-02,2020,2,1035002,3,,,,non trovato,non trovato
+CNP,2020-09-10,2020-09-10,2020,2,1130310,8,,,,non trovato,non trovato
+EXC,2020-09-10,2020-09-10,2020,1,1109357,4,,,,non trovato,non trovato
+XOM,2020-09-10,2020-09-10,2020,1,34088,6,,,,non trovato,non trovato
+PRU,2020-09-17,2020-09-17,2020,1,1137774,7,,,,non trovato,non trovato
+EVRG,2020-09-21,2020-09-21,2020,2,1711269,4,https://www.sec.gov/Archives/edgar/data/1711269/000171126920000044/ex991evergy2q2020earni.htm,2020-08-05,2020-09-21,coincide,coincide
+AIG,2020-09-30,2020-09-30,2020,1,5272,4,https://www.sec.gov/Archives/edgar/data/5272/000110465920089692/tm2026340d1_ex99-3.htm,2020-08-03,2020-09-30,coincide,coincide
+HPQ,2020-10-07,2020-10-07,2020,2,47217,1,,,,non trovato,non trovato
+MO,2020-10-09,2020-10-09,2020,1,764180,2,https://www.sec.gov/Archives/edgar/data/764180/000076418020000070/exhibit991erq22020.htm,2020-07-28,2020-10-09,coincide,coincide
+NTAP,2020-10-28,2020-10-28,2020,1,1002047,1,https://www.sec.gov/Archives/edgar/data/1002047/000156459020041346/ntap-ex991_6.htm,2020-08-26,2020-10-28,coincide,coincide
+CVS,2020-11-02,2020-11-02,2020,1,64803,8,,,,non trovato,non trovato
+EIX,2020-11-02,2020-10-31,2020,2,827052,7,,,,non trovato,non trovato
+JPM,2020-11-02,2020-10-31,2020,2,19617,3,,,,non trovato,non trovato
+T,2020-11-02,2020-11-02,2020,1,732717,20,,,,non trovato,non trovato
+WELL,2020-11-19,2020-11-19,2020,1,766704,1,https://www.sec.gov/Archives/edgar/data/766704/000076670420000060/a3q20earningsrelease991.htm,2020-10-28,2020-11-19,coincide,coincide
+COP,2020-12-01,2020-12-01,2020,1,1163165,6,,,,non trovato,non trovato
+TFC,2020-12-01,2020-12-01,2020,1,92230,3,https://www.sec.gov/Archives/edgar/data/92230/000009223020000111/ex993-earningsdeck3q20.htm,2020-10-15,2020-12-31,non coincide,non trovato
+WFC,2020-12-01,2020-12-01,2020,2,72971,14,https://www.sec.gov/Archives/edgar/data/72971/000007297120000340/exhibit992pr_seriesv.htm,2020-11-05,2020-12-15,non coincide,non trovato
+VLO,2020-12-09,2020-12-09,2020,2,1035002,6,,,,non trovato,non trovato
+AEP,2020-12-10,2020-12-10,2020,1,4904,9,,,,non trovato,non trovato
+D,2020-12-21,2020-12-20,2020,1,715957,7,,,,non trovato,non trovato
+AIG,2020-12-28,2020-12-28,2020,1,5272,5,https://www.sec.gov/Archives/edgar/data/5272/000110465920121833/tm2035086d1_ex99-2.htm,2020-11-05,2020-12-28,coincide,coincide
+PEG,2020-12-31,2020-12-31,2020,2,788784,2,,,,non trovato,non trovato
+KMB,2021-01-05,2021-01-05,2021,1,55785,1,,,,non trovato,non trovato
+DLR,2021-01-15,2021-01-15,2021,2,1297996,5,,,,non trovato,non trovato
+OXY,2021-01-15,2021-01-15,2021,2,797468,7,,,,non trovato,non trovato
+VER,2021-01-15,2021-01-15,2021,2,1507385,8,https://www.sec.gov/Archives/edgar/data/1507385/000150738520000179/vereitex991pressreleas.htm,2020-11-05,2021-01-15,coincide,coincide
+CSCO,2021-01-20,2021-01-20,2021,2,858877,3,,,,non trovato,non trovato
+GIS,2021-02-01,2021-02-01,2021,1,40704,3,,,,non trovato,non trovato
+KMI,2021-02-16,2021-02-16,2021,1,1506307,2,https://www.sec.gov/Archives/edgar/data/1506307/000150630721000002/kmi2020q48-kex991.htm,2021-01-20,2021-02-16,coincide,coincide
+PAYX,2021-02-25,2021-02-25,2021,2,723531,1,,,,non trovato,non trovato
+COP,2021-03-01,2021-03-01,2021,1,1163165,5,https://www.sec.gov/Archives/edgar/data/1163165/000115752321000121/a52370729ex99_1.htm,2021-02-02,2021-03-01,coincide,coincide
+PFE,2021-03-05,2021-03-05,2021,1,78003,3,,,,non trovato,non trovato
+IBM,2021-03-10,2021-03-10,2021,1,51143,6,,,,non trovato,non trovato
+ED,2021-03-15,2021-03-15,2021,1,1047862,4,https://www.sec.gov/Archives/edgar/data/1047862/000104786221000028/pressrelease-exhibit99.htm,2021-01-21,2021-03-15,coincide,coincide
+MET,2021-03-15,2021-03-15,2021,1,1099219,9,,,,non trovato,non trovato
+LMT,2021-03-24,2021-03-24,2021,2,936468,8,https://www.sec.gov/Archives/edgar/data/936468/000093646821000009/ex991q42020.htm,2021-01-26,2021-03-24,coincide,non coincide
+LMT,2021-03-26,2021-03-26,2021,2,936468,8,https://www.sec.gov/Archives/edgar/data/936468/000093646821000009/ex991q42020.htm,2021-01-26,2021-03-24,non coincide,non trovato
+PEP,2021-03-31,2021-03-31,2021,2,77476,1,,,,non trovato,non trovato
+PPL,2021-04-01,2021-04-01,2021,1,922224,10,https://www.sec.gov/Archives/edgar/data/922224/000092222421000004/ppl-12312020exhibit991.htm,2021-02-18,2021-04-01,coincide,coincide
+MRK,2021-04-07,2021-04-07,2021,2,310158,1,,,,non trovato,non trovato
+PGR,2021-04-15,2021-04-15,2021,1,80661,6,,,,non trovato,non trovato
+SRE,2021-04-15,2021-04-15,2021,2,1032208,4,https://www.sec.gov/Archives/edgar/data/1032208/000103220821000004/ex99_1x20201231x10-k.htm,2021-02-25,2021-04-15,coincide,coincide
+KMI,2021-05-17,2021-05-17,2021,1,1506307,3,https://www.sec.gov/Archives/edgar/data/1506307/000150630721000030/kmi2021q18-kex991.htm,2021-04-21,2021-05-17,coincide,coincide
+PSX,2021-06-01,2021-06-01,2021,1,1534701,2,,,,non trovato,non trovato
+MPC,2021-06-10,2021-06-10,2021,1,1510295,5,,,,non trovato,non trovato
+LUMN,2021-06-11,2021-06-11,2021,2,18926,1,,,,non trovato,non trovato
+ED,2021-06-15,2021-06-15,2021,1,1047862,11,,,,non trovato,non trovato
+AVGO,2021-06-30,2021-06-30,2021,1,1730168,7,https://www.sec.gov/Archives/edgar/data/1730168/000173016821000110/avgo-05022021x8kxex99.htm,2021-06-03,2021-06-30,coincide,coincide
+CAH,2021-07-15,2021-07-15,2021,2,721371,3,https://www.sec.gov/Archives/edgar/data/721371/000072137121000038/a21q3_x033121xex991xnewsre.htm,2021-05-06,2021-07-15,coincide,coincide
+GIS,2021-08-02,2021-08-02,2021,1,40704,2,,,,non trovato,non trovato
+T,2021-08-02,2021-08-02,2021,1,732717,20,,,,non trovato,non trovato
+APO,2021-08-31,2021-08-31,2021,2,1411494,3,https://www.sec.gov/Archives/edgar/data/1411494/000141149421000029/erex9912q2021.htm,2021-08-04,2021-08-31,coincide,coincide
+TFC,2021-09-01,2021-09-01,2021,1,92230,7,,,,non trovato,non trovato
+PFE,2021-09-07,2021-09-07,2021,1,78003,4,,,,non trovato,non trovato
+LUMN,2021-09-10,2021-09-10,2021,2,18926,4,,,,non trovato,non trovato
+MET,2021-09-14,2021-09-14,2021,1,1099219,6,,,,non trovato,non trovato
+DUK,2021-09-16,2021-09-16,2021,1,1326160,7,,,,non trovato,non trovato
+NEM,2021-09-23,2021-09-23,2021,2,1164727,1,,,,non trovato,non trovato
+WMB,2021-09-27,2021-09-27,2021,1,107263,1,,,,non trovato,non trovato
+VTR,2021-10-14,2021-10-14,2021,2,740260,3,,,,non trovato,non trovato
+CAH,2021-10-15,2021-10-15,2021,1,721371,3,https://www.sec.gov/Archives/edgar/data/721371/000072137121000059/a21q4_x063021xex991xnewsre.htm,2021-08-05,2021-10-15,coincide,coincide
+PGR,2021-10-15,2021-10-15,2021,2,80661,3,,,,non trovato,non trovato
+SRE,2021-10-15,2021-10-15,2021,2,1032208,7,,,,non trovato,non trovato
+BMY,2021-11-01,2021-11-01,2021,2,14272,6,,,,non trovato,non trovato
+BX,2021-11-08,2021-11-08,2021,1,1393818,5,https://www.sec.gov/Archives/edgar/data/1393818/000119312521303506/d221821dex991.htm,2021-10-21,2021-11-08,coincide,coincide
+ABBV,2021-11-15,2021-11-15,2021,1,1551152,1,https://www.sec.gov/Archives/edgar/data/1551152/000155115221000028/abbv-20210930xexhibit991.htm,2021-10-29,2021-10-29,non coincide,non trovato
+AMGN,2021-12-08,2021-12-08,2021,2,318154,1,,,,non trovato,non trovato
+DOW,2021-12-10,2021-12-10,2021,1,1751788,2,,,,non trovato,non trovato
+KO,2021-12-15,2021-12-15,2021,1,21344,1,,,,non trovato,non trovato
+DUK,2021-12-16,2021-12-16,2021,1,1326160,9,,,,non trovato,non trovato
+PRU,2021-12-16,2021-12-16,2021,1,1137774,3,https://www.sec.gov/Archives/edgar/data/1137774/000119312521324530/d253299d8k.htm,2021-11-09,2021-12-16,coincide,coincide
+KHC,2021-12-17,2021-12-17,2021,1,1637459,4,,,,non trovato,non trovato
+KMB,2022-01-04,2022-01-04,2022,1,55785,4,,,,non trovato,non trovato
+PM,2022-01-10,2022-01-10,2022,1,1413329,7,https://www.sec.gov/Archives/edgar/data/1413329/000141332921000096/a2021-12x09_decemberxpress.htm,2021-12-10,2022-01-10,coincide,coincide
+OMC,2022-01-11,2022-01-11,2022,1,29989,7,,,,non trovato,non trovato
+VZ,2022-02-01,2022-02-01,2022,1,732712,1,,,,non trovato,non trovato
+CFG,2022-02-11,2022-02-11,2022,1,759944,4,https://www.sec.gov/Archives/edgar/data/759944/000075994422000003/a4q21earningsrelease.htm,2022-01-19,2022-02-11,coincide,coincide
+FE,2022-03-01,2022-03-01,2022,1,1031296,8,,,,non trovato,non trovato
+WEC,2022-03-01,2022-03-01,2022,2,783325,6,,,,non trovato,non trovato
+AMGN,2022-03-08,2022-03-08,2022,1,318154,6,,,,non trovato,non trovato
+KEY,2022-03-15,2022-03-15,2022,2,91576,4,,,,non trovato,non trovato
+WY,2022-03-18,2022-03-18,2022,1,106535,14,https://www.sec.gov/Archives/edgar/data/106535/000156459022008782/wy-ex991_15.htm,2022-03-04,2022-02-28,non coincide,non trovato
+VFC,2022-03-21,2022-03-21,2022,2,103379,1,https://www.sec.gov/Archives/edgar/data/103379/000115752322000111/a52570103ex99.htm,2022-01-28,2022-03-21,coincide,coincide
+CCI,2022-03-31,2022-03-31,2022,1,1051470,9,https://www.sec.gov/Archives/edgar/data/1051470/000105147022000012/exhibit991-pressreleasedat.htm,2022-02-08,2022-03-31,coincide,coincide
+RF,2022-04-01,2022-04-01,2022,1,1281761,5,,,,non trovato,non trovato
+MRK,2022-04-07,2022-04-07,2022,1,310158,2,,,,non trovato,non trovato
+BX,2022-05-09,2022-05-09,2022,1,1393818,1,https://www.sec.gov/Archives/edgar/data/1393818/000119312522112056/d286341dex991.htm,2022-04-21,2022-05-09,coincide,coincide
+CLX,2022-05-13,2022-05-13,2022,2,21076,11,,,,non trovato,non trovato
+ABBV,2022-05-16,2022-05-16,2022,1,1551152,0,,,,non trovato,non trovato
+C,2022-05-27,2022-05-27,2022,1,831001,24,https://www.sec.gov/Archives/edgar/data/831001/000083100122000059/c-20220510.htm,2022-05-10,2022-05-15,non coincide,non trovato
+APO,2022-05-31,2022-05-31,2022,2,1858681,6,https://www.sec.gov/Archives/edgar/data/1858681/000185868122000026/erex9911q2022.htm,2022-05-05,2022-05-31,coincide,coincide
+PCAR,2022-06-01,2022-06-01,2022,1,75362,1,,,,non trovato,non trovato
+WHR,2022-06-15,2022-06-15,2022,2,106640,4,,,,non trovato,non trovato
+CME,2022-06-27,2022-06-27,2022,1,1156375,3,,,,non trovato,non trovato
+DLR,2022-06-30,2022-06-30,2022,2,1297996,7,,,,non trovato,non trovato
+SPG,2022-06-30,2022-06-30,2022,1,1063761,2,https://www.sec.gov/Archives/edgar/data/1063761/000110465922057504/tm2212557d3_ex99-1.htm,2022-05-09,2022-06-30,coincide,coincide
+PPL,2022-07-01,2022-07-01,2022,1,922224,4,,,,non trovato,non trovato
+CSCO,2022-07-27,2022-07-27,2022,2,858877,1,,,,non trovato,non trovato
+PNC,2022-08-05,2022-08-05,2022,1,713676,5,https://www.sec.gov/Archives/edgar/data/713676/000071367622000066/q22022financialhighlightsa.htm,2022-07-15,2022-08-05,coincide,coincide
+EPD,2022-08-12,2022-08-12,2022,2,1061219,1,,,,non trovato,non trovato
+MS,2022-08-15,2022-08-15,2022,1,895421,5,https://www.sec.gov/Archives/edgar/data/895421/000115752322000850/a52777919ex99_1.htm,2022-07-14,2022-08-15,coincide,coincide
+NRG,2022-08-15,2022-08-15,2022,2,1013871,2,https://www.sec.gov/Archives/edgar/data/1013871/000101387122000020/nrgq22022ex991.htm,2022-08-04,2022-08-15,coincide,coincide
+HR,2022-08-30,2022-08-30,2022,2,1360604,28,https://www.sec.gov/Archives/edgar/data/1360604/000136060422000122/exhibit991secondquarter202.htm,2022-08-09,2022-08-30,coincide,coincide
+ETR,2022-09-01,2022-09-01,2022,1,65984,4,,,,non trovato,non trovato
+INTC,2022-09-01,2022-09-01,2022,2,50863,14,,,,non trovato,non trovato
+MMM,2022-09-12,2022-09-12,2022,1,66740,7,,,,non trovato,non trovato
+O,2022-09-15,2022-09-15,2022,1,726728,4,,,,non trovato,non trovato
+SWK,2022-09-20,2022-09-20,2022,1,93556,5,,,,non trovato,non trovato
+PEG,2022-09-30,2022-09-30,2022,2,788784,3,,,,non trovato,non trovato
+M,2022-10-03,2022-10-03,2022,2,794367,1,,,,non trovato,non trovato
+HPQ,2022-10-05,2022-10-05,2022,2,47217,4,,,,non trovato,non trovato
+NLY,2022-10-31,2022-10-31,2022,2,1043219,8,https://www.sec.gov/Archives/edgar/data/1043219/000119312522260281/d385902dex991.htm,2022-10-11,2022-10-31,coincide,coincide
+ALLY,2022-11-15,2022-11-15,2022,1,40729,3,,,,non trovato,non trovato
+MS,2022-11-15,2022-11-15,2022,1,895421,2,https://www.sec.gov/Archives/edgar/data/895421/000115752322001315/a52942453ex99_1.htm,2022-10-14,2022-11-15,coincide,coincide
+F,2022-12-01,2022-12-01,2022,2,37996,5,https://www.sec.gov/Archives/edgar/data/37996/000003799622000072/exhibit99tooctober262022.htm,2022-10-26,2022-12-01,coincide,coincide
+DOW,2022-12-09,2022-12-09,2022,1,1751788,4,,,,non trovato,non trovato
+EXC,2022-12-09,2022-12-09,2022,1,1109357,3,,,,non trovato,non trovato
+KEY,2022-12-15,2022-12-15,2022,2,91576,3,,,,non trovato,non trovato
+D,2022-12-20,2022-12-20,2022,1,715957,6,,,,non trovato,non trovato
+CME,2022-12-28,2022-12-28,2022,1,1156375,2,,,,non trovato,non trovato
+NEM,2022-12-29,2022-12-29,2022,2,1164727,1,https://www.sec.gov/Archives/edgar/data/1164727/000115752322001452/a52955822_ex991.htm,2022-11-01,2022-12-29,coincide,coincide
+EXR,2022-12-30,2022-12-30,2022,2,1289490,1,,,,non trovato,non trovato
+AAP,2023-01-03,2023-01-03,2023,2,1158449,1,https://www.sec.gov/Archives/edgar/data/1158449/000115844922000265/aap_exhibit991xq3x2022.htm,2022-11-15,2023-01-03,coincide,coincide
+HBAN,2023-01-03,2023-01-03,2023,1,49196,7,https://www.sec.gov/Archives/edgar/data/49196/000004919622000109/hban-2022x10x21xex991.htm,2022-10-21,2023-01-03,coincide,coincide
+CUBE,2023-01-17,2023-01-17,2023,2,1298675,3,,,,non trovato,non trovato
+FITB,2023-01-17,2023-01-17,2023,1,35527,9,,,,non trovato,non trovato
+PNC,2023-02-06,2023-02-05,2023,1,713676,8,https://www.sec.gov/Archives/edgar/data/713676/000071367623000005/q42022financialhighlightsa.htm,2023-01-18,2023-02-05,coincide,coincide
+VNO,2023-02-10,2023-02-10,2023,1,899689,0,,,,non trovato,non trovato
+ALLY,2023-02-15,2023-02-15,2023,2,40729,8,,,,non trovato,non trovato
+HAS,2023-02-15,2023-02-15,2023,2,46080,0,,,,non trovato,non trovato
+NRG,2023-02-15,2023-02-15,2023,2,1013871,6,,,,non trovato,non trovato
+WY,2023-02-27,2023-02-27,2023,2,106535,5,,,,non trovato,non trovato
+INTC,2023-03-01,2023-03-01,2023,1,50863,14,https://www.sec.gov/Archives/edgar/data/50863/000005086323000005/q422_earningsrelease.htm,2023-01-26,2023-03-01,coincide,coincide
+B,2023-03-10,2023-03-10,2023,1,9984,3,,,,non trovato,non trovato
+IBM,2023-03-10,2023-03-10,2023,1,51143,14,,,,non trovato,non trovato
+SWK,2023-03-21,2023-03-21,2023,2,93556,4,,,,non trovato,non trovato
+GILD,2023-03-30,2023-03-30,2023,1,882095,2,,,,non trovato,non trovato
+VICI,2023-04-06,2023-04-06,2023,1,1705696,11,,,,non trovato,non trovato
+ARE,2023-04-14,2023-04-14,2023,2,1035443,7,,,,non trovato,non trovato
+USB,2023-04-17,2023-04-17,2023,1,36104,4,,,,non trovato,non trovato
+ZION,2023-05-25,2023-05-25,2023,1,109380,2,,,,non trovato,non trovato
+WAL,2023-05-26,2023-05-26,2023,2,1212545,7,https://www.sec.gov/Archives/edgar/data/1212545/000121254523000122/wal-20230502.htm,2023-05-02,2023-05-26,coincide,coincide
+TROW,2023-06-29,2023-06-29,2023,1,1113169,2,,,,non trovato,non trovato
+MTB,2023-06-30,2023-06-30,2023,2,36270,3,,,,non trovato,non trovato
+M,2023-07-03,2023-07-03,2023,2,794367,1,https://www.sec.gov/Archives/edgar/data/794367/000162828023020415/m-20230601xexx991.htm,2023-06-01,2023-07-03,coincide,coincide
+BBY,2023-07-06,2023-07-06,2023,1,764478,2,https://www.sec.gov/Archives/edgar/data/764478/000076447823000019/bby-20230525xex99.htm,2023-05-25,2023-07-06,coincide,coincide
+VICI,2023-07-06,2023-07-06,2023,1,1705696,2,,,,non trovato,non trovato
+IFF,2023-07-11,2023-07-11,2023,2,51253,1,,,,non trovato,non trovato
+FITB,2023-07-17,2023-07-17,2023,1,35527,6,,,,non trovato,non trovato
+CFG,2023-08-16,2023-08-16,2023,1,759944,5,https://www.sec.gov/Archives/edgar/data/759944/000075994423000112/a2q23earningsrelease.htm,2023-07-19,2023-08-16,coincide,coincide
+ZION,2023-08-24,2023-08-24,2023,2,109380,3,,,,non trovato,non trovato
+F,2023-09-01,2023-09-01,2023,1,37996,3,https://www.sec.gov/Archives/edgar/data/37996/000003799623000047/exhibit99tojuly272023for.htm,2023-07-27,2023-09-01,coincide,coincide
+TROW,2023-09-28,2023-09-28,2023,1,1113169,4,,,,non trovato,non trovato
+BAC,2023-09-29,2023-09-29,2023,1,70858,7,,,,non trovato,non trovato
+DVN,2023-09-29,2023-09-29,2023,1,1090012,2,https://www.sec.gov/Archives/edgar/data/1090012/000119312523200559/d514590dex991.htm,2023-08-01,2023-09-29,coincide,coincide
+HBAN,2023-10-02,2023-10-02,2023,1,49196,9,https://www.sec.gov/Archives/edgar/data/49196/000004919623000076/hban-2023x07x20xex991.htm,2023-07-21,2023-10-02,coincide,coincide
+DTE,2023-10-16,2023-10-15,2023,1,936340,5,,,,non trovato,non trovato
+AAP,2023-10-27,2023-10-27,2023,2,1158449,4,https://www.sec.gov/Archives/edgar/data/1158449/000115844923000201/aap_exhibit991xq2x20231.htm,2023-08-23,2023-10-27,coincide,coincide
+VZ,2023-11-01,2023-11-01,2023,1,732712,3,,,,non trovato,non trovato
+CLX,2023-11-09,2023-11-09,2023,2,21076,4,,,,non trovato,non trovato
+NI,2023-11-20,2023-11-20,2023,1,1111711,7,https://www.sec.gov/Archives/edgar/data/1111711/000119312523235677/d485248dex991.htm,2023-09-15,2023-12-01,non coincide,non trovato
+FANG,2023-11-27,2023-11-27,2023,1,1539838,3,https://www.sec.gov/Archives/edgar/data/1539838/000153983823000129/diamondbackex991-11x6x23.htm,2023-11-06,2023-11-24,non coincide,non coincide
+CAG,2023-11-30,2023-11-30,2023,2,23217,4,,,,non trovato,non trovato
+UPS,2023-11-30,2023-11-30,2023,2,1090727,2,,,,non trovato,non trovato
+SJM,2023-12-01,2023-12-01,2023,1,91419,18,,,,non trovato,non trovato
+SO,2023-12-06,2023-12-06,2023,1,92122,6,,,,non trovato,non trovato
+TSN,2023-12-15,2023-12-15,2023,2,100493,2,https://www.sec.gov/Archives/edgar/data/100493/000010049323000104/tsn2023q4exh-991.htm,2023-11-13,2023-12-15,coincide,coincide
+EVRG,2023-12-20,2023-12-20,2023,1,1711269,8,https://www.sec.gov/Archives/edgar/data/1711269/000119312523271903/d570888dex991.htm,2023-11-07,2023-12-20,coincide,coincide
+WMB,2023-12-26,2023-12-26,2023,1,107263,1,,,,non trovato,non trovato
+CCI,2023-12-29,2023-12-29,2023,1,1051470,11,https://www.sec.gov/Archives/edgar/data/1051470/000105147023000157/exhibit991-pressreleasedat.htm,2023-10-18,2023-12-29,coincide,coincide
+ES,2023-12-29,2023-12-29,2023,2,72741,5,,,,non trovato,non trovato
+EXR,2023-12-29,2023-12-29,2023,2,1289490,4,,,,non trovato,non trovato
+ARE,2024-01-12,2024-01-12,2024,2,1035443,3,,,,non trovato,non trovato
+STT,2024-01-12,2024-01-12,2024,1,93751,6,,,,non trovato,non trovato
+EIX,2024-01-31,2024-01-31,2024,1,827052,11,,,,non trovato,non trovato
+BMY,2024-02-01,2024-02-01,2024,1,14272,6,,,,non trovato,non trovato
+AEP,2024-03-08,2024-03-08,2024,1,4904,9,,,,non trovato,non trovato
+FANG,2024-03-12,2024-03-12,2024,1,1539838,11,https://www.sec.gov/Archives/edgar/data/1539838/000153983824000013/diamondbackex991-2x20x24.htm,2024-02-20,2024-03-12,coincide,coincide
+VFC,2024-03-20,2024-03-20,2024,1,103379,2,https://www.sec.gov/Archives/edgar/data/103379/000115752324000175/a53892618_ex99.htm,2024-02-06,2024-03-20,coincide,coincide
+GILD,2024-03-28,2024-03-28,2024,1,882095,2,https://www.sec.gov/Archives/edgar/data/882095/000088209524000003/exhibit991earningspressrel.htm,2024-02-06,2024-03-28,coincide,coincide
+MTB,2024-04-01,2024-03-29,2024,2,36270,3,,,,non trovato,non trovato
+NTRS,2024-04-01,2024-04-01,2024,2,73124,3,,,,non trovato,non trovato
+KSS,2024-04-03,2024-04-03,2024,1,885639,6,https://www.sec.gov/Archives/edgar/data/885639/000119312524065373/d750352dex991.htm,2024-03-12,2024-04-03,coincide,coincide
+STT,2024-04-11,2024-04-11,2024,1,93751,10,,,,non trovato,non trovato
+KDP,2024-04-12,2024-04-12,2024,1,1418135,8,https://www.sec.gov/Archives/edgar/data/1418135/000141813524000005/exhibit991keurigdrpepperde.htm,2024-02-06,2024-04-12,coincide,coincide
+USB,2024-04-15,2024-04-15,2024,1,36104,2,,,,non trovato,non trovato
+XEL,2024-04-22,2024-04-22,2024,1,72903,3,,,,non trovato,non trovato
+DRI,2024-05-01,2024-05-01,2024,2,940944,2,https://www.sec.gov/Archives/edgar/data/940944/000094094424000011/exhibit991-q3fy24.htm,2024-03-21,2024-05-01,coincide,coincide
+CAG,2024-05-30,2024-05-30,2024,2,23217,5,,,,non trovato,non trovato
+JNJ,2024-06-04,2024-06-04,2024,2,200406,19,https://www.sec.gov/Archives/edgar/data/200406/000020040624000031/a2024q1exhibit993.htm,2024-04-16,2024-06-04,coincide,coincide
+CHRD,2024-06-05,2024-06-05,2024,2,1486159,3,https://www.sec.gov/Archives/edgar/data/1486159/000148615924000032/chrd-q12024earningsrelease.htm,2024-05-07,2024-06-05,coincide,coincide
+B,2024-06-10,2024-06-10,2024,1,9984,3,,,,non trovato,non trovato
+TSN,2024-06-14,2024-06-14,2024,2,100493,4,,,,non trovato,non trovato
+PSA,2024-06-27,2024-06-27,2024,1,1393311,6,,,,non trovato,non trovato
+BAX,2024-07-01,2024-07-01,2024,2,10456,1,,,,non trovato,non trovato
+PM,2024-07-08,2024-07-08,2024,1,1413329,9,https://www.sec.gov/Archives/edgar/data/1413329/000141332924000128/june2024dividend.htm,2024-06-07,2024-07-08,coincide,coincide
+AMT,2024-07-12,2024-07-12,2024,2,1053507,5,https://www.sec.gov/Archives/edgar/data/1053507/000105350724000095/exhibit9912024q2dividendan.htm,2024-05-24,2024-07-12,coincide,coincide
+PR,2024-08-27,2024-08-27,2024,2,1658566,9,https://www.sec.gov/Archives/edgar/data/1658566/000165856624000076/ex991prq22024earningsrelea.htm,2024-08-06,2024-08-27,coincide,coincide
+ETR,2024-09-03,2024-09-03,2024,1,65984,7,,,,non trovato,non trovato
+CVX,2024-09-10,2024-09-10,2024,1,93410,1,https://www.sec.gov/Archives/edgar/data/93410/000009341024000035/a06302024ex9918-k.htm,2024-08-02,2024-09-10,coincide,coincide
+XOM,2024-09-10,2024-09-10,2024,1,34088,2,https://www.sec.gov/Archives/edgar/data/34088/000003408824000048/f8k2q24991.htm,2024-08-02,2024-09-10,coincide,coincide
+MMM,2024-09-12,2024-09-12,2024,1,66740,2,,,,non trovato,non trovato
+KHC,2024-09-27,2024-09-27,2024,1,1637459,2,,,,non trovato,non trovato
+DVN,2024-09-30,2024-09-30,2024,1,1090012,9,https://www.sec.gov/Archives/edgar/data/1090012/000119312524194945/d816697dex991.htm,2024-08-06,2024-09-30,coincide,coincide
+ES,2024-09-30,2024-09-30,2024,1,72741,2,,,,non trovato,non trovato
+PSA,2024-09-30,2024-09-30,2024,1,1393311,1,,,,non trovato,non trovato
+BBY,2024-10-10,2024-10-10,2024,1,764478,1,https://www.sec.gov/Archives/edgar/data/764478/000076447824000031/bby-20240829xex99.htm,2024-08-29,2024-10-10,coincide,coincide
+CPT,2024-10-17,2024-10-17,2024,2,906345,3,,,,non trovato,non trovato
+INVH,2024-10-18,2024-10-18,2024,2,1687229,7,,,,non trovato,non trovato
+XEL,2024-10-21,2024-10-21,2024,1,72903,1,,,,non trovato,non trovato
+CVS,2024-11-01,2024-11-01,2024,1,64803,1,,,,non trovato,non trovato
+DRI,2024-11-01,2024-11-01,2024,2,940944,7,https://www.sec.gov/Archives/edgar/data/940944/000094094424000044/exhibit991-q1fy25.htm,2024-09-19,2024-11-01,coincide,coincide
+AGNC,2024-11-12,2024-11-12,2024,1,1423689,4,,,,non trovato,non trovato
+SIRI,2024-11-21,2024-11-21,2024,2,908937,3,,,,non trovato,non trovato
+WEC,2024-12-02,2024-12-02,2024,2,783325,4,,,,non trovato,non trovato
+UPS,2024-12-05,2024-12-05,2024,1,1090727,2,,,,non trovato,non trovato
+CVX,2024-12-10,2024-12-10,2024,1,93410,1,https://www.sec.gov/Archives/edgar/data/93410/000009341024000055/a09302024ex9918-k.htm,2024-11-01,2024-12-10,coincide,coincide
+JNJ,2024-12-10,2024-12-10,2024,2,200406,2,,,,non trovato,non trovato
+TGT,2024-12-10,2024-12-10,2024,2,27419,4,,,,non trovato,non trovato
+EL,2024-12-16,2024-12-16,2024,2,1001250,2,https://www.sec.gov/Archives/edgar/data/1001250/000100125024000174/fy2025q1exhibit991.htm,2024-10-31,2024-12-16,coincide,coincide
+HSY,2024-12-16,2024-12-16,2024,1,47111,1,,,,non trovato,non trovato
+PLD,2024-12-31,2024-12-31,2024,2,1045609,1,,,,non trovato,non trovato
