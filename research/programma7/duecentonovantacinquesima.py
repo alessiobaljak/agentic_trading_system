@@ -310,7 +310,7 @@ def main() -> int:
         pd.DataFrame({"giorno": r.index, "rendimento": r.to_numpy(), "capitale_fine_giorno": c["E"]}).to_csv(RIS / f"giorni_{v}.csv.gz", index=False)
         serie[f"295 {v}"] = w
         pd.DataFrame([{k: e[k] for k in ("chi", "g", "h", "dur", "monete", "scelte", "lordo", "spese", "funding", "netto")} |
-                      {"data": sc.data(e["g"]), "ora_entrata": e["h"] + 1} for e in lista]).to_csv(RIS / f"eventi_{v}.csv", index=False)
+                      {"data": sc.data(e["g"]), "ora_entrata": e["h"] + 1} for e in lista]).to_csv(RIS / f"elenco_eventi_{v}.csv", index=False)
         per_anno = {}
         for a in range(2021, 2025):
             x = [e for e in lista if anno(e["g"]) == a]
