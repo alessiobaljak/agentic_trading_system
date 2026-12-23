@@ -16,6 +16,14 @@ Una riga per cosa, con il peso e dove è stata trovata. Quando si chiude, si tog
 | Basso | `demo2/esegui.py`, `interessi` | contati dallo scambio e non dal regolamento | revisione della 153, trappola 54 |
 | Basso | `demo2/esegui.py` | quote divise male fra le parti se la vendita «tutte ferme» si esegue in parte; piccole vendite di pochi dollari ogni giorno; controllo del potere d'acquisto solo dal campo di Alpaca; `assert 1.0 <= LEVA` | `revisioni/2026-12-21-leva-2.md`, R1, R2, Bassi 5 e 6 |
 
+## Prezzi di Yahoo con i buchi (seconda fonte, 23/12/2026)
+| Peso | Cosa |
+|---|---|
+| Basso | paper: un buco mai riempito smette di essere un errore dopo 15 giorni di borsa, e una riga unirebbe due giorni; una chiusura della borsa fuori programma fermerebbe il paper per 15 giorni |
+| Basso | paper: fra le 16:15 e le 16:31 di New York la barra di Alpaca di oggi può non essere intera (il paper non gira a quell'ora) |
+| Basso | demo: il riempimento si vede solo in `journalctl`, non in dashboard |
+| Basso | soglia del controllo dei dividendi (1e-4) stretta per i fondi a prezzo basso: 13 buchi su 860 non riempiti per l'arrotondamento al centesimo; portarla a 5e-4. Se la IEX risponde con un errore non si riempie niente |
+
 ## Dashboard
 | Peso | Cosa |
 |---|---|

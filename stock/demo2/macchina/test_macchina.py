@@ -13,7 +13,7 @@ import pytest
 from stock.demo2 import esegui as E
 from stock.demo2.macchina import avvia as V
 from stock.demo2.macchina import pacchetto as P
-from stock.demo2.test_esegui import PESI, SessioneFinta, _post
+from stock.demo2.test_esegui import PESI, Risposta, SessioneFinta, _post
 
 QUI = Path(__file__).parent
 CHIAVE, SEGRETO = "PK" + "A1B2C3D4E5F6G7H8", "s" * 40
@@ -275,6 +275,37 @@ def test_due_giri_insieme_il_secondo_esce(macchina):
         fcntl.flock(f, fcntl.LOCK_EX)
         assert _lancia(macchina, s) == 0
     assert not s.chiamate and not macchina["scritti"]
+
+
+# ------------------------------------------------------------------ i buchi di Yahoo (23/12/2026)
+def _con_barre(s, spy, codice=200):
+    """L'Alpaca finto che risponde anche alle barre giornaliere, uguali a `spy`."""
+    vera = s.get
+
+    def get(url, params=None, **k):
+        if url.endswith("/bars"):
+            assert url.startswith(E.INDIRIZZO_DATI) and (params["feed"], params["adjustment"]) in (("sip", "raw"), ("sip", "all"), ("iex", "raw"))
+            x = spy[(spy.index >= params["start"]) & (spy.index <= params["end"])]
+            s.chiamate.append(("GET", url, params))
+            return Risposta(codice, {"bars": [{"t": f"{g.date()}T05:00:00Z", "o": r.Open, "h": r.High, "l": r.Low, "c": r.Close} for g, r in x.iterrows()]})
+        return vera(url, params=params, **k)
+    s.get = get
+    return s
+
+
+@pytest.mark.parametrize("codice, riempito", [(200, True), (500, False)])
+def test_buco_di_yahoo_riempito_con_alpaca(macchina, monkeypatch, codice, riempito, capsys):
+    import pandas as pd
+    giorni = pd.DatetimeIndex(E.A.pubblicati("2026-11-02", "2026-12-21"))
+    spy = pd.DataFrame({c: 500.0 for c in ("Open", "High", "Low", "Close", "AdjClose")}, index=giorni)
+    monkeypatch.setattr(E, "scarica_dati", lambda: {"SPY": spy.drop(giorni[-1]), "IEF": spy.copy(), "errori": {}})
+    visti = []
+    monkeypatch.setattr(E, "quote_strategie", lambda dati, g, adesso, st: (visti.append(dati["SPY"]), (dict(PESI), [], {}, [], {}))[1])
+    s = _con_barre(SessioneFinta(ora="15:43:00"), spy, codice)
+    assert _lancia(macchina, s) == 0 and len(_post(s)) == 2                       # la seconda fonte è un aiuto: se cade, il giro va avanti com'era
+    assert (giorni[-1] in visti[-1].index) == riempito
+    assert ("riempito con la chiusura di Alpaca" if riempito else "seconda fonte non riuscita") in capsys.readouterr().out
+    assert len([c for c in s.chiamate if c[1].endswith("/SPY/bars")]) == (3 if riempito else 1) and not [c for c in s.chiamate if c[1].endswith("/IEF/bars")]
 
 
 def test_chiavi_solo_del_demo_e_mai_a_schermo(macchina, capsys):

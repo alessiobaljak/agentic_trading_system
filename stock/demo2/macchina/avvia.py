@@ -130,10 +130,30 @@ def problemi_delle_righe(righe: list) -> list:
     return list(dict.fromkeys(out))
 
 
+def completa(dati: dict, cliente: E.Alpaca, adesso: datetime) -> dict:
+    """I buchi di Yahoo sullo SPY e sull'IEF riempiti con le barre giornaliere di Alpaca (stock/paper/aggiorna.py, riempi_buchi). Se la seconda fonte
+    non risponde o non coincide, il dato resta com'è: la strategia che lo usa si ferma da sola, come prima."""
+    def barre(s, da, a, feed, correzione):
+        url = E.controlla_url(f"{E.INDIRIZZO_DATI}/v2/stocks/{E.controlla_simbolo(s)}/bars")
+        par = {"timeframe": "1Day", "start": str(da), "end": str(a), "feed": feed, "adjustment": correzione}
+        return E.A.barre_da_json(cliente._risposta(cliente.http.get(url, params=par, timeout=15, allow_redirects=False), "barre giornaliere"))
+
+    note = []
+    for s in E.SIMBOLI:
+        if s in dati:
+            try:
+                dati[s], n = E.A.riempi_buchi(dati[s], lambda da, a, feed, corr, s=s: barre(s, da, a, feed, corr), adesso)
+                note += [f"{s}: {x}" for x in n]
+            except Exception as e:                            # noqa: BLE001 - la seconda fonte è un aiuto, non una condizione
+                note.append(f"{s}: seconda fonte non riuscita ({type(e).__name__})")
+    dati["note_buchi"] = note
+    return dati
+
+
 def un_giro(cliente: E.Alpaca, cartella: Path, giro=E.giro, stampa=print) -> dict:
     """{"esito", "giorno", "dettaglio", "in_orario"}. Esiti: fatto, gia_fatto, fuori_finestra e quelli di MALE. Un errore diverso esce com'è."""
     orologio = cliente.leggi("/v2/clock")
-    _, _, g, minuti = E._orario(orologio)
+    adesso, _, g, minuti = E._orario(orologio)
     giorno = str(g.date())
     in_orario = bool(orologio.get("is_open")) and E.MINUTI_MIN <= minuti <= E.MINUTI_MAX
 
@@ -150,7 +170,9 @@ def un_giro(cliente: E.Alpaca, cartella: Path, giro=E.giro, stampa=print) -> dic
         return esito("fuori_finestra", f"borsa {'aperta' if orologio.get('is_open') else 'chiusa'}, {minuti:.0f} minuti alla chiusura "
                                        f"(serve fra {E.MINUTI_MIN} e {E.MINUTI_MAX}); conto e quote tornano")
     try:
-        dati = E.scarica_dati()
+        dati = completa(E.scarica_dati(), cliente, adesso)
+        for n in dati["note_buchi"]:
+            stampa("dati: " + n)
         if minuti > RIPROVA_SE_OLTRE_MIN:
             p = giro(prova=True, cliente=cliente, dati=dati, cartella=cartella, stampa=lambda *x: None)
             manca = list(p["blocchi"]) + [x for b in p["per_simbolo"].values() for x in b] + problemi_ferme(p["righe"])
@@ -224,7 +246,9 @@ def prova_a_schermo(cliente: E.Alpaca, cartella: Path, giro, stampa) -> int:
     """Per l'installazione: conto giusto, quote che tornano, tutte le fonti raggiunte dalla macchina, calcolo a secco. Nessun ordine, nessun file."""
     stato = E.leggi_stato(cartella / E.F_STATO.name)
     male = controlla_conto(cliente, stato) if stato.get("parti") else ["manca lo stato delle parti (stato.json)"]
-    dati = E.scarica_dati()
+    dati = completa(E.scarica_dati(), cliente, E._orario(cliente.leggi("/v2/clock"))[0])
+    for n in dati["note_buchi"]:
+        stampa("dati: " + n)
     errori = dati.get("errori", {})
     male += [f"fonte {k} non raggiunta: {v}" for k, v in errori.items()]
     if (cartella / E.FERMO).exists():

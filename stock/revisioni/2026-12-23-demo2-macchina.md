@@ -363,3 +363,88 @@ coincidono con quelle scritte nel README, le vecchie non sono cambiate).
    15:43 di New York.
 2. Rilanciare la prova: deve finire con «PROVA, TUTTO A POSTO», con la nota «56: chiusa dal proprietario» e una vendita prevista di circa 27 SPY.
 3. Se l'installazione arriva dopo le 15:33 non succede niente di male: la 56 resta com'è oggi e si vende il 24 dicembre alle 12:33.
+
+---
+
+# Seconda fonte per i buchi di Yahoo (23 dicembre 2026, copia di lavoro sopra la versione f8e49e098)
+
+## Verdetto
+**APPROVE.** Nessun Bloccante, nessun Alto. Due Medi e sei Bassi. Il criterio 2 regge **tranne in un caso**: se è sbagliata proprio la barra del giorno
+mancante, nessuno se ne accorge (Medio 1). È improbabile e sono soldi finti, quindi non ferma il salvataggio; conviene chiuderlo prima
+dell'installazione, che serve per il 28 dicembre.
+
+## Cosa è stato eseguito
+* `esegui.py` è identico alla versione con la 56 chiusa. `python3 -B -m pytest stock/demo2 stock/servizio stock/paper stock/test_demo2_dashboard.py -q`: **253 passed**.
+* Sonde senza rete (`sonde6.py`, `sonde7.py`): SPY finto con dividendi trimestrali e con la 96 che entra ed esce, ogni giorno di borsa dal 22 dicembre 2026 al 29 ottobre 2027.
+* Yahoo vero alle 09:50 di New York, senza chiavi (`yahoo_vero.py`). Nessuna chiamata ad Alpaca: le chiusure di Alpaca le ho lette in `STATO_PAPER.md`.
+* L'installatore sulla macchina finta che aveva già stato e codice precedente.
+
+**Non eseguito**: le barre di Alpaca dalla macchina vera e il suo limite sui dati recenti.
+
+## I criteri
+1. **Pesi giusti con il buco riempito: OK.** 860 buchi provati (ieri, 2, 5 e 14 giorni prima): negli 839 riempiti i pesi delle quattro strategie sono quelli
+   senza buco. Gli altri 21 hanno un dividendo accanto: non si riempiono e i pesi sono quelli di oggi. Sui dati veri, le chiusure di Alpaca del 22 per
+   SPY (728,70) e QQQ (669,19) danno gli stessi rendimenti delle righe che il paper aveva scritto prima della modifica.
+2. **Dati sbagliati, parziali o lenti: OK, tranne il Medio 1.**
+
+| Seconda fonte | Esito |
+|---|---|
+| giorni vicini diversi dell'1%, giorno assente, elenco vuoto o nullo, solo il giorno del buco | non si riempie, 88 e 96 ferme come oggi |
+| chiusura nulla o zero, barra doppia, 302, 403, 500, tempo scaduto | idem |
+| dividendo staccato accanto al buco | non si riempie, pesi come oggi |
+| **sbagliata solo la barra del buco** | **si riempie: Medio 1** |
+
+3. **Giorni non chiusi: OK.** Nessuna richiesta il 24 dicembre fino alle 16:14, a Natale, a Capodanno, nel fine settimana, né per il giorno stesso alle 15:33.
+4. **Tempo: OK.** Con la 56 chiusa gli scarichi aspettano al massimo 240 secondi, più 60 di Alpaca: 300 contro un tempo massimo di 570. Una risposta che arriva a
+   goccia può superarli, come già con Yahoo: ci pensano il tempo massimo e l'allarme.
+5. **Chiavi: OK.** Con le chiavi partono solo le richieste a `data.alpaca.markets`, senza seguire rimandi; Yahoo, Cboe e il paper senza. Nelle note solo il tipo di errore.
+6. **Paper: OK con riserve** (Medio 2, Bassi 1-4). Un giorno normale riempito dà la riga giusta e nessun avviso il giorno dopo. Le righe scritte non cambiano mai.
+7. **Aggiornamento: OK.** L'installatore passa, stato e giornale intatti, codice nuovo in uso.
+
+Il giro del 28 dicembre con il 24 mancante su Yahoo: con le barre buone la 88 compra l'IEF alle 15:33; con Alpaca a 500 resta ferma, con l'allarme, come oggi.
+
+## Problemi
+### Medio 1. La barra del giorno mancante non viene controllata
+* Dove: `aggiorna.py`, `riempi_buchi`. Si confrontano i giorni vicini; del giorno che si usa si guarda solo che la chiusura sia sopra zero.
+* Effetto, provato su 1.184 buchi riempiti nei 14 giorni prima di una decisione della 96 (serie finte):
+
+| Errore nella sola barra del buco | Decisioni della 96 cambiate |
+|---|---|
+| nessuno | 0 |
+| +0,2% | 6 |
+| +2% | 93 |
+| +5% | 750 |
+| un decimo del prezzo | 970 |
+
+  Una decisione sbagliata della 96 dura fino a un mese, con esito «fatto» e nessun allarme. La 88 non ne soffre: usa solo le date.
+* Non è un rischio di tipo nuovo: anche una chiusura sbagliata di Yahoo oggi passa. Ma qui il controllo costa poco.
+* Correzione: non riempire se il salto sul giorno prima, o sul giorno dopo quando c'è, supera una soglia, per esempio 5 volte la volatilità degli ultimi 60
+  giorni. Meglio ancora anche un confronto con la stessa barra del circuito IEX. Test con +5% e un decimo.
+
+### Medio 2. Paper: il dividendo si perde se è staccato proprio nell'ultimo giorno mancante
+* Dove: `riempi_buchi`, fattore 1 quando dopo il buco non c'è ancora un giorno.
+* Se Yahoo non ha ancora corretto i giorni prima, la riga si scrive senza il dividendo e resta sbagliata: nella prova −0,305% invece di −0,005%, con l'avviso
+  il giorno dopo. Prima la linea aspettava. TLT e IEF staccano ogni mese, SPY e QQQ ogni trimestre.
+* Sul demo l'effetto è piccolo: 0,3% su un giorno della volatilità, pesi uguali nei due casi provati.
+* Correzione: chiedere ad Alpaca anche le barre corrette (`adjustment=all`) di quel giorno e del precedente. Se i due rendimenti differiscono, c'è un dividendo: non si riempie.
+
+### Bassi
+1. Paper: con l'ultimo giorno mancante e Alpaca che non risponde, `yahoo_intero` dà errore e si fermano tutte le linee di quel titolo. La sua descrizione dice il
+   contrario («si aspetta il giro dopo»). Nessuna riga persa, solo un ritardo.
+2. Paper: l'errore per un buco che non si riempie sparisce dopo 15 giorni di borsa, perché si guardano solo quelli. Dal sedicesimo la serie torna
+   buona senza il giorno, e una riga unisce due giorni.
+3. Paper: una chiusura della borsa fuori programma (lutto nazionale) ferma le linee per 15 giorni di borsa. Rimedio: aggiungere la data a `FESTIVI`.
+4. Paper lanciato fra le 16:15 e le 16:31: il giorno di oggi conta come chiuso, ma la barra di Alpaca è intera solo dalle 16:31 (`RITARDO_ALPACA`, già nel file). Usarlo anche qui.
+5. Un buco riempito si vede solo in `journalctl`: né nella pagina né in `ultimo_esito.json`.
+6. Il fattore dei dividendi su Yahoo ha un rumore fino a 8,3e-7 contro la soglia di 1e-6: margine stretto, 1e-5 basterebbe. La tabella delle fonti nel README non nomina la seconda fonte.
+
+## Invarianti
+* Nuovo: un giorno di borsa già chiuso che manca a Yahoo si può prendere da Alpaca; mai il giorno in corso.
+* Nessun cambio a ordini, limiti, finestra, controllo del conto e interruttore.
+
+## Domande aperte
+1. Le barre `sip` rispondono anche con le chiavi della macchina? Lo dice la prova di installazione, con la riga «dati: SPY: buco di Yahoo … riempito».
+   Se Yahoo nel frattempo ha riempito il buco, la prova non lo mostra.
+
+**Ricontrollo dei due Medi, 23 dicembre: APPROVE.** Medio 1 chiuso (con la IEX presente una barra sbagliata del 2% o più non si riempie mai, 0 decisioni della 96 cambiate su 1.232 buchi); Medio 2 chiuso (dividendo che Yahoo non ha ancora contato: non si riempie; se l'ha contato: si riempie giusto); sullo SPY 839 riempimenti su 860, gli stessi di prima; tempo massimo 330 secondi, 450 con due attese d'ordine, contro 570; `esegui.py` invariato, 255 test passati (`sonde8.py`).
+Bassi rimasti: se la richiesta IEX dà errore non si riempie niente, anche se la regola prevede il ripiego (che vale solo con la risposta vuota, e lì con volatilità alta un +5% può ancora passare); con le corrette arrotondate al centesimo la soglia di 1e-4 rifiuta per errore 6 buchi su 839 a prezzi da IEF e 7 a prezzi da UUP, con un dividendo staccato nei giorni dopo: 5e-4 basterebbe. La versione nuova non è ancora stata provata con le barre vere: rilanciare il paper prima dell'installazione.

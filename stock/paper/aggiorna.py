@@ -278,6 +278,116 @@ def _yahoo(s: str, da: str = DA_SCARICARE) -> pd.DataFrame:
     return d[~d.index.duplicated(keep="last")].sort_index()
 
 
+# ------------------------------------------------------------------ i buchi di Yahoo (23/12/2026: la chiusura del 22/12 mancava anche il giorno dopo)
+ULTIMI_BUCHI = 15                                        # si guardano gli ultimi 15 giorni di borsa chiusi
+SCARTO_FONTI = 0.002                                     # le due fonti devono coincidere entro lo 0,2% sui giorni vicini, altrimenti non si riempie
+SCARTO_CONFERMA = 0.005                                  # e nel giorno mancante la chiusura di tutte le borse e quella della sola IEX entro lo 0,5%
+SALTO_MASSIMO = 5.0                                      # se la conferma manca: niente salti oltre 5 volte la volatilità dei 60 giorni prima
+
+
+def buchi(d: pd.DataFrame, adesso: datetime) -> list:
+    """I giorni di borsa chiusi (calendario pubblicato, ultimi ULTIMI_BUCHI) senza chiusura in `d`: riga assente o vuota."""
+    oggi = pd.Timestamp(adesso.date())
+    attesi = pd.DatetimeIndex(pubblicati((oggi - pd.Timedelta(days=40)).date(), (oggi + pd.Timedelta(days=1)).date()))
+    attesi = attesi[giorni_chiusi(attesi, adesso)][-ULTIMI_BUCHI:]
+    ci_sono = d["Close"].astype(float).dropna().index
+    return [g for g in attesi if g not in ci_sono]
+
+
+def riempi_buchi(d: pd.DataFrame, barre, adesso: datetime) -> tuple[pd.DataFrame, list]:
+    """`d` di Yahoo con i buchi riempiti dalla seconda fonte. `barre(da, a, feed, correzione)` ritorna le barre giornaliere di Alpaca (Open, High, Low,
+    Close; indice = giorno) nelle date date, estremi compresi: feed «sip» (tutte le borse) o «iex», correzione «raw» o «all». Regole: sui giorni vicini
+    le due fonti coincidono entro SCARTO_FONTI; nel giorno mancante la chiusura è confermata dalla IEX entro SCARTO_CONFERMA o, se la IEX manca, non
+    salta oltre SALTO_MASSIMO; la chiusura corretta usa il fattore dei giorni accanto (1 se dopo il buco non c'è ancora un giorno: Yahoo corregge
+    all'indietro). Se un dividendo è staccato proprio lì (fattori diversi, o Alpaca lo conosce e Yahoo non ancora) il giorno non si riempie.
+    Ritorna (serie, note)."""
+    vuoti = buchi(d, adesso)
+    if not vuoti:
+        return d, []
+    da, a = (vuoti[0] - pd.Timedelta(days=8)).date(), vuoti[-1].date()
+    b, corrette, iex = barre(da, a, "sip", "raw"), barre(da, a, "sip", "all"), barre(da, a, "iex", "raw")
+    pieni = d.dropna(subset=["Close", "AdjClose"])
+    vicini = [g for g in b.index if g in pieni.index][-3:]
+    if not vicini:
+        return d, [f"buco di Yahoo del {', '.join(str(g.date()) for g in vuoti)}: nessun giorno vicino per confrontare la seconda fonte"]
+    peggio = max(abs(float(b["Close"][g]) / float(pieni["Close"][g]) - 1) for g in vicini)
+    if peggio > SCARTO_FONTI:
+        return d, [f"buco di Yahoo non riempito: la seconda fonte differisce dello {peggio:.2%} sui giorni vicini"]
+    fattore = pieni["AdjClose"].astype(float) / pieni["Close"].astype(float)
+    d, note = d.copy(), []
+    for g in vuoti:
+        if g not in b.index or not float(b["Close"][g]) > 0:
+            note.append(f"buco di Yahoo del {g.date()}: non c'è nemmeno nella seconda fonte")
+            continue
+        prima, dopo = fattore[fattore.index < g], fattore[fattore.index > g]
+        if len(dopo) and len(prima) and abs(float(prima.iloc[-1]) / float(dopo.iloc[0]) - 1) > 1e-6:
+            note.append(f"buco di Yahoo del {g.date()}: non riempito, un dividendo è staccato lì accanto")
+            continue
+        f = float(dopo.iloc[0]) if len(dopo) else 1.0
+        prec = [x for x in b.index if x < g and x in pieni.index and x in corrette.index]
+        if g not in corrette.index or not prec:
+            note.append(f"buco di Yahoo del {g.date()}: non riempito, manca il controllo dei dividendi")
+            continue
+        alpaca = (float(corrette["Close"][prec[-1]]) / float(b["Close"][prec[-1]])) / (float(corrette["Close"][g]) / float(b["Close"][g]))
+        if alpaca < float(fattore[prec[-1]]) / f - 1e-4:
+            note.append(f"buco di Yahoo del {g.date()}: non riempito, un dividendo staccato quel giorno che Yahoo non ha ancora contato")
+            continue
+        if g in iex.index and float(iex["Close"][g]) > 0:
+            scarto = abs(float(b["Close"][g]) / float(iex["Close"][g]) - 1)
+            if scarto > SCARTO_CONFERMA:
+                note.append(f"buco di Yahoo del {g.date()}: non riempito, le due chiusure di Alpaca differiscono dello {scarto:.2%}")
+                continue
+        else:
+            c = pieni["Close"].astype(float)[pieni.index < g]
+            if abs(float(b["Close"][g]) / float(c.iloc[-1]) - 1) > SALTO_MASSIMO * float(c.pct_change().tail(60).std()):
+                note.append(f"buco di Yahoo del {g.date()}: non riempito, salto troppo grande e nessuna conferma")
+                continue
+        for c in ("Open", "High", "Low", "Close"):
+            d.loc[g, c] = float(b[c][g])
+        d.loc[g, "AdjClose"] = float(b["Close"][g]) * f
+        note.append(f"buco di Yahoo del {g.date()} riempito con la chiusura di Alpaca {float(b['Close'][g]):.2f}")
+    return d.sort_index(), note
+
+
+def barre_da_json(j: dict) -> pd.DataFrame:
+    """Le barre giornaliere di Alpaca («bars» di /v2/stocks/SIMBOLO/bars) con il giorno di New York come indice."""
+    r = j.get("bars") or []
+    g = pd.DatetimeIndex([pd.Timestamp(x["t"]).tz_convert(NY).tz_localize(None).normalize() for x in r], name="Date")
+    return pd.DataFrame({n: [float(x[k]) for x in r] for n, k in (("Open", "o"), ("High", "h"), ("Low", "l"), ("Close", "c"))}, index=g)
+
+
+def _alpaca_giorni(s: str, da, a, feed: str, correzione: str) -> pd.DataFrame:
+    r = requests.get(f"https://data.alpaca.markets/v2/stocks/{s}/bars",
+                     params={"timeframe": "1Day", "start": str(da), "end": str(a), "feed": feed, "adjustment": correzione}, timeout=30)
+    r.raise_for_status()
+    return barre_da_json(r.json())
+
+
+def yahoo_intero(s: str, da: str = DA_SCARICARE, adesso: datetime | None = None, note: list | None = None) -> pd.DataFrame:
+    """`_yahoo` senza buchi, per il paper. Un buco seguito da un giorno buono che non si riesce a riempire è un errore: la fonte risulta mancante e
+    le sue linee aspettano, invece di unire due giorni in un rendimento solo. L'ultimo giorno mancante non è un errore: si aspetta il giro dopo."""
+    adesso = adesso or datetime.now(NY)
+    d, n = _yahoo(s, da), []
+    if s == "^VIX":
+        vuoti = buchi(d, adesso)
+        if vuoti:                                         # l'indice non ha barre di Alpaca: la sua chiusura ufficiale è quella del Cboe
+            v = _cboe("VIX").astype(float)
+            for g in vuoti:
+                if g in v.index and v[g] > 0:
+                    d.loc[g, ["Open", "High", "Low", "Close", "AdjClose"]] = float(v[g])
+                    n.append(f"buco di Yahoo del {g.date()} riempito con la chiusura del Cboe {float(v[g]):.2f}")
+            d = d.sort_index()
+    else:
+        d, n = riempi_buchi(d, lambda x, y, feed, corr: _alpaca_giorni(s, x, y, feed, corr), adesso)
+    if note is not None:
+        note += [f"{s}: {x}" for x in n]
+    ultimo = d["Close"].astype(float).dropna().index[-1]
+    dentro = [g for g in buchi(d, adesso) if g < ultimo]
+    if dentro:
+        raise ValueError(f"{s}: manca la chiusura del {', '.join(str(g.date()) for g in dentro)} e non si può riempire ({'; '.join(n)})")
+    return d
+
+
 def _fred(s: str) -> pd.Series:
     # senza l'agente «Mozilla/5.0»: con quello il proxy dell'ambiente chiude la connessione verso FRED (provato il 15/12/2026)
     for prova in range(3):
@@ -428,7 +538,7 @@ def dff_con_riserva(copie: list | None = None) -> tuple[pd.Series, str | None]:
 def scarica_tutto() -> dict:
     """Non salva niente su disco: i prezzi del periodo chiuso restano in memoria, solo per i segnali. Ogni fonte da sola: una che non
     risponde finisce in «errori» e ferma solo le linee che la usano (FONTI); il DFF, se FRED non risponde, dalla riserva (dff_con_riserva)."""
-    out, errori, riserve = {}, {}, {}
+    out, errori, riserve, riempiti = {}, {}, {}, []
 
     def prendi(k, f):
         try:
@@ -437,9 +547,11 @@ def scarica_tutto() -> dict:
             errori[k] = repr(e)[:200]
 
     for s in SIMBOLI + ["QQQ", "IEF"]:
-        prendi(s, lambda s=s: _yahoo(s))
-    prendi("SPY_96", lambda: _yahoo("SPY", DA_SCARICARE_96))
-    prendi("VIX_Y", lambda: _yahoo("^VIX", DA_SCARICARE_56))
+        prendi(s, lambda s=s: yahoo_intero(s, note=riempiti))
+    prendi("SPY_96", lambda: yahoo_intero("SPY", DA_SCARICARE_96))
+    prendi("VIX_Y", lambda: yahoo_intero("^VIX", DA_SCARICARE_56, note=riempiti))
+    if riempiti:
+        riserve["Yahoo"] = "; ".join(riempiti)
     try:
         out["DFF"], nota = dff_con_riserva()
         if nota:
@@ -1554,7 +1666,7 @@ def nota_fonti(m: dict) -> str:
         if chi:
             parti.append(f"{NOMI_FONTI[k]} non arrivata ({_breve(err)[:110]}): {'ferma' if len(chi) == 1 else 'ferme'} {', '.join(chi)}"
                          + (f" ({SENZA_RISERVA[k]})" if k in SENZA_RISERVA else ""))
-    parti += [f"{NOMI_FONTI[k]}: {t}" for k, t in m.get("riserve", {}).items()]
+    parti += [f"{NOMI_FONTI.get(k, k)}: {t}" for k, t in m.get("riserve", {}).items()]
     return "* **Fonti in questo giro**: " + "; ".join(parti) + "." if parti else ""
 
 
