@@ -22,3 +22,13 @@ Contro F5 sugli stessi lunedì (A e B) e contro la 282-B, F5 con la tendenza e i
 
 ## 6. Periodo e consegna
 Fino al 31 dicembre 2024 (`research/VAULT.md`). `research/programma7/duecentonovantaquattresima.py`, `RISULTATI_DUECENTONOVANTAQUATTRESIMA.md`, `risultati_duecentonovantaquattresima/` (serie giornaliere `giorni_PA-A.csv.gz`, `giorni_PA-B.csv.gz`, `giorni_PA-C.csv.gz`), `research/trials/duecentonovantaquattresima.csv`; 20 righe a schermo. Una famiglia nuova, 3 varianti.
+
+## Chiuso prima del calcolo (sessione principale, 23 dicembre 2026, 08:28 UTC; verifica in `verifica_duecentonovantaquattresima.md`)
+0. **Il dato**: la verifica ha trovato che «l'ultimo valore del giorno» dell'interesse aperto era l'ultima riga del file, non l'ora più tarda. Controllato alla fonte su 56 file: in ordine nel
+   2022-2023 (salvo 1), in disordine in tutti quelli del 2024 visti. Corretto (`scarico_metrics.riassunto`, con un test) e riassunti rifatti (`rifai_metrics`). **Il cancello 0 si rifà sul dato
+   corretto e vale quello**, qualunque numero dia; quello sul dato sbagliato (A 70,85%, B 72,15%, C 69,50%) non conta.
+1. Ogni variante si giudica da sola al cancello 0, come scritto nelle regole («si ferma la variante»): la quota è quella contro F5 per tutte e tre, la media dei lunedì, soglia 70%, e la correlazione
+   per rango 0,9. Se la A si ferma e la C no, la C si calcola. Una variante ferma si registra senza rendimenti.
+2. Le altre scelte della verifica sono accettate tutte: interesse aperto di fine domenica (mancante = moneta esclusa quella settimana), volume medio con almeno 5 giorni su 7, nessun taglio agli
+   estremi, funding col suo segno, banda 20-40% su S, liste vuote e conto nuovo il 3 gennaio 2022 per varianti e basi, stop orario per tutte, ultimo lunedì 23 dicembre 2024, il caso con D mescolato
+   (seme 294, 1.000 giri, senza spese e senza stop anche per la variante vera), le compagne a metà e metà ogni settimana contro F5 e contro 80% F5 e 20% Bitcoin.
