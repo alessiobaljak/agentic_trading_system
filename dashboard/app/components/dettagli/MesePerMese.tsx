@@ -1,0 +1,76 @@
+'use client';
+
+import type { MesePerMese as DatiMesi } from '../../lib/dettagli';
+import { giornoBreve } from '../../lib/strategie';
+
+/**
+ * Il guadagno di ogni mese dal 2021, i mesi in riga e gli anni in colonna (il proprietario, 23 dicembre 2026: «una visualizzazione come
+ * l'immagine che mi hai creato»): blu in guadagno, rosso in perdita, più forte più il numero è grande; il numero è sempre scritto, quindi il
+ * colore non è mai l'unico segno. La cornice dice quali mesi hanno giorni veri del bot: gli altri sono un calcolo sul passato.
+ */
+const MESI = ['Gen', 'Feb', 'Mar', 'Apr', 'Mag', 'Giu', 'Lug', 'Ago', 'Set', 'Ott', 'Nov', 'Dic'];
+// il colore pieno: da +50% in su e da −25% in giù (una perdita pesa più di un guadagno uguale)
+const PIENO_SU = 0.5;
+const PIENO_GIU = 0.25;
+
+const numero = (r: number, cifre: number) => {
+  const v = Math.abs(100 * r).toLocaleString('it-IT', { minimumFractionDigits: cifre, maximumFractionDigits: cifre });
+  return Number(v.replace(',', '.')) === 0 ? v : `${r > 0 ? '+' : '−'}${v}`;
+};
+
+export default function MesePerMese({ dati }: { dati: DatiMesi }) {
+  const { anni, mesi, perAnno, primoVero } = dati;
+  const chiave = (a: number, m: number) => `${a}-${String(m + 1).padStart(2, '0')}`;
+  const elenco = Object.entries(mesi);
+  const interi = elenco.filter(([, x]) => !x.parziale).map(([k, x]) => ({ k, r: x.r })).sort((a, b) => a.r - b.r);
+  const su = elenco.filter(([, x]) => x.r > 0).length;
+  const mediano = interi.length ? (interi[Math.floor((interi.length - 1) / 2)].r + interi[Math.ceil((interi.length - 1) / 2)].r) / 2 : null;
+  const nome = (k: string) => `${MESI[Number(k.slice(5)) - 1].toLowerCase()} ${k.slice(0, 4)}`;
+  return (
+    <>
+      <div className="cr-riquadri">
+        <div className="cr-riquadro"><span>Mesi in guadagno</span><b>{su} su {elenco.length}</b></div>
+        {mediano != null && <div className="cr-riquadro"><span>Il mese tipico</span><b>{numero(mediano, 1)}%</b></div>}
+        {interi.length > 0 && (
+          <>
+            <div className="cr-riquadro"><span>Il migliore, {nome(interi[interi.length - 1].k)}</span><b>{numero(interi[interi.length - 1].r, 1)}%</b></div>
+            <div className="cr-riquadro"><span>Il peggiore, {nome(interi[0].k)}</span><b>{numero(interi[0].r, 1)}%</b></div>
+          </>
+        )}
+      </div>
+      <table className="cr-mesi">
+        <thead>
+          <tr><th scope="col"><span className="cr-solo-lettore">Mese</span></th>{anni.map((a) => <th key={a} scope="col">{a}</th>)}</tr>
+        </thead>
+        <tbody>
+          {MESI.map((n, m) => (
+            <tr key={n}>
+              <th scope="row">{n}</th>
+              {anni.map((a) => {
+                const x = mesi[chiave(a, m)];
+                if (!x) return <td key={a} className="vuoto" />;
+                const forza = Math.round(100 * Math.min(1, Math.abs(x.r) / (x.r >= 0 ? PIENO_SU : PIENO_GIU)));
+                return (
+                  <td key={a} className={`${forza >= 85 ? 'forte' : ''}${x.delBot ? ' del-bot' : ''}`}
+                    style={{ background: `color-mix(in srgb, var(--mese-${x.r >= 0 ? 'su' : 'giu'}) ${forza}%, var(--mese-zero))` }}>
+                    {numero(x.r, 1)}{x.parziale ? '*' : ''}
+                  </td>
+                );
+              })}
+            </tr>
+          ))}
+        </tbody>
+        <tfoot>
+          <tr><th scope="row">Anno</th>{anni.map((a) => <td key={a}>{numero(perAnno[a], 0)}%</td>)}</tr>
+        </tfoot>
+      </table>
+      <p className="cr-sotto cr-mesi-nota">
+        {primoVero ? (
+          <><span className="cr-mesi-cornice" aria-hidden="true" /> Con la cornice: ci sono giorni veri del bot, dal {giornoBreve(primoVero)}. Gli altri mesi
+            sono un <b>calcolo sul passato</b>, non soldi guadagnati.</>
+        ) : <>Tutto <b>calcolo sul passato</b>: il bot non ha ancora numeri suoi.</>}{' '}
+        * Mese non intero.
+      </p>
+    </>
+  );
+}
