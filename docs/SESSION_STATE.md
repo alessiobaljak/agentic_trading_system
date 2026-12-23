@@ -6,8 +6,9 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
 ## 23 dicembre 2026, 06:30 UTC: la preparazione del 4 gennaio
 * **Fatto**: parità del filtro e del tetto fra bot e ricerca (`research/miglioramenti/misure_f5/parita_f5tb.py`: 208 lunedì del 2021-2024, scarto 1e-16, nessuna moneta diversa);
   le sette monete che mancano sul demo esistono sul Binance vero (backlog P54); il secondo demo nel monitor (C416).
-* **In revisione**: F5 con la tendenza e il tetto al 50% pronta e spenta nel conto vero (`conto_vero.STRATEGIA_TENDENZA`; `STRATEGIA` resta «F5») e l'ordine dei giri
+* **Approvata dal revisore** (`reviews/reports/2026-12-23-tendenza-conto-vero.md`; per l'accensione restano C440, C441, C445 e un'altra revisione): F5 con la tendenza e il tetto al 50% pronta e spenta nel conto vero (`conto_vero.STRATEGIA_TENDENZA`; `STRATEGIA` resta «F5») e l'ordine dei giri
   (le tre F5 con la tendenza, il conto vero e il secondo demo prima di G1). Serve un riavvio con l'ok del proprietario prima di lunedì 28.
+* **La data**: il 4 gennaio 2027 è un lunedì. Per comprare quel lunedì tutto va acceso entro **domenica 3 gennaio sera**; acceso il 4 a mezzogiorno, il primo acquisto è l'11.
 * **Aspetta il proprietario**: le soglie di gate2 e la regola della sostituzione (28 giorni in avanti sarebbero il 18 gennaio: il 4 gennaio la tendenza ne avrà 14); quale strategia accendere.
 
 ## 20 dicembre 2026, 09:45 UTC: il progetto fino al 4 gennaio

@@ -112,9 +112,10 @@ def test_il_bot_le_fa_girare_subito_dopo_g1_e_il_demo():
     from pathlib import Path
     testo = (Path(__file__).resolve().parents[1] / "bot" / "main.py").read_text(encoding="utf-8")
     i = testo.index
-    assert i("self.paper_g1.tick(") < i("self.demo_g1.tick(") < i("self.paper_g1t.tick(") < i("self.paper_g1tm.tick(") < i("self.paper_f5t.tick(") \
-        < i("self.paper_g11.tick(")
-    assert i("self.paper_f5.tick(") < i("self.paper_f5t.tick(")
+    assert i("self.paper_g1.tick(") < i("self.demo_g1.tick(") < i("self.paper_g1t.tick(") < i("self.paper_g1tm.tick(") < i("self.paper_g11.tick(")
+    # 23 dicembre 2026: le tre F5 con la tendenza subito dopo F5, poi il conto vero e il secondo demo che ne può eseguire una, prima di G1
+    assert i("self.paper_f5.tick(") < i("self.paper_f5t.tick(") < i("self.paper_f5tc.tick(") < i("self.paper_f5tb.tick(") \
+        < i("self.conto_vero.tick(") < i("self.demo_f5tc.tick(") < i("self.paper_g1.tick(")
     assert "PaperG1T(self.fb)" in testo and "PaperG1TM(self.fb)" in testo
     import re
     for nome, fonte in (("paper_g1t", "paper_g1"), ("paper_g1tm", "paper_g1"), ("paper_f5t", "paper_f5"), ("paper_f5tc", "paper_f5"), ("paper_f5tb", "paper_f5")):   # C410: la fonte giusta, non un prefisso
