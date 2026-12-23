@@ -175,3 +175,5 @@ Nessun rendimento né segnale nuovo calcolato: controllata solo la presenza dei 
 **Altro guardato e non scritto**: scadenza fissa dei fondi chiusi (mancano i valori dei fondi già liquidati); lista dei titoli con consegne mancate (il lato che conta è il corto, non prendibile in prestito); momento in giornata sui fondi di
 obbligazioni (pochi punti base contro 0,14% di costi). Video (due ricerche su youtube.com: strategia sul giorno di pagamento; strategie che guadagnano nei crolli): nessuna regola completa, nessuna presa
 (per esempio `youtube.com/watch?v=LV5vDK6PDFc`, `youtube.com/watch?v=pgDDmOFuKDI`).
+
+**Aggiornamento dello stesso giorno**: la sessione principale accetta il periodo corto per il giorno di pagamento del dividendo. Regole scritte in `ricerca/prova_159/REGOLE.md` (sviluppo aprile 2020 - 2024; prima il controllo delle date sui documenti SEC).
