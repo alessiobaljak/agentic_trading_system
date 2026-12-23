@@ -2,7 +2,7 @@
 
 ## Progetto in corso (dal 23 dicembre 2026): il demo che batte lo SPY, controllato e sulla macchina
 Obiettivo del proprietario (21 dicembre): rendere più dello SPY degli stessi giorni, senza scendere di più.
-1. **Revisione di 20, 50, 56 e 96**: fatta il 23/12. 20, 50 e 96 hanno numeri veri ma nessun vantaggio dimostrato; la **56 è bocciata**. Aspetta il proprietario: toglierla o no.
+1. **Revisione di 20, 50, 56 e 96**: fatta il 23/12. 20, 50 e 96 hanno numeri veri ma nessun vantaggio dimostrato; la **56 è bocciata** e il proprietario l'ha tolta dal demo («Togli la 56»).
 2. **Il secondo demo sulla macchina** (`demo2/macchina/`): codice approvato da live-path-reviewer il 23/12 (`revisioni/2026-12-23-demo2-macchina.md`). Passaggio: dopo
    il giro del 23/12 la sessione spegne il suo giro e salva `demo2/FERMO`; poi il proprietario installa (`demo2/macchina/INSTALLARE.md`), entro il giro del 28/12.
 3. **Ogni lunedì, dal 28/12**: gate2-reconciler (demo e paper contro la ricerca) e portfolio-allocator (quanto capitale a chi).
@@ -269,3 +269,4 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 * 23/12, 13:56 UTC, **passaggio del secondo demo alla macchina**, fatto prima del giro del giorno perché il proprietario era al terminale e aveva già rigenerato le chiavi del conto da 100.000 $ (quelle dell'ambiente cloud rispondono 401). Spento il lavoro automatico trig_01KbzrKgG71BuGae5aiBM5NA, salvato `demo2/FERMO`; stato consegnato: ultimo giro 22/12, nessun ordine in volo. Da fare: installazione e accensione del proprietario; chiavi nuove nelle due voci dell'ambiente cloud.
 * 23/12, 14:01 UTC, **secondo demo acceso sulla macchina dal proprietario** (versione 42a377d40, Python 3.12.3): prova a secco «tutto a posto» (conto giusto, quote uguali, tutte le fonti raggiunte, anche l'indice dell'incertezza), servizio di allarme e giro fuori orario partiti senza errori di systemd, timer acceso. Primo giro vero il 23/12 alle 15:33 di New York. Da vedere: l'avviso in dashboard (comparso e sparito?) e il primo giro.
 * 23/12, 14:03 UTC: l'avviso di prova è comparso e sparito in dashboard (visto dal proprietario): la macchina scrive su Firebase. Chiavi nuove nell'ambiente cloud: tutte e due le voci rispondono, conto giusto e quote uguali allo stato.
+* 23/12, «Togli la 56» (il proprietario): chiusa nel codice del secondo demo (`CHIUSE` in `demo2/esegui.py`), live-path-reviewer APPROVE (`revisioni/2026-12-23-demo2-macchina.md`, «Chiusura della 56»). Vale dopo che il proprietario rilancia `installa_demo2.sh`: al giro dopo la macchina vende circa 27,4 SPY. Nel paper resta come calcolo, segnata bocciata.

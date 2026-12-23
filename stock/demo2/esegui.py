@@ -66,6 +66,11 @@ TERMINALI = {"filled", "canceled", "expired", "rejected", "done_for_day", "repla
 
 STRATEGIE = {"20-vigilia": "SPY", "50-VIX9D": "SPY", "56-incertezza": "SPY", "88-IEF-fine-mese": "IEF", "96-volatilità": "SPY"}
 assert set(STRATEGIE.values()) <= set(SIMBOLI)
+# Strategie chiuse dal proprietario, con il giorno. Restano nello stato (la storia non si perde) ma valgono sempre zero: al primo giro vendono tutto e
+# poi non comprano più; non si scaricano i dati che servono solo a loro; quando sono vuote i loro contanti non entrano nel prestito del gruppo.
+# 56: «Togli la 56» (23/12/2026), dopo il FAIL di stock/revisioni/2026-12-23-prove-020-050-056-096.md.
+CHIUSE = {"56-incertezza": "2026-12-23"}
+assert set(CHIUSE) <= set(STRATEGIE)
 V20 = next(x for x in G20.griglia() if x["nome"] == A.V20["20-vigilia"])
 V50 = next(x for x in P50.VARIANTI if x["nome"] == A.V50["50-VIX9D"])
 V56 = A.V56["56-incertezza"]
@@ -93,6 +98,15 @@ COLONNE = ["data", "ora_ny", "minuti_alla_chiusura", "simbolo", "pesi", "quote_v
 def di(simbolo: str) -> list:
     """Le strategie che tengono `simbolo`."""
     return [s for s, x in STRATEGIE.items() if x == simbolo]
+
+
+def chiusa_e_vuota(s: str, parte: dict) -> bool:
+    return s in CHIUSE and abs(float(parte["quote"])) <= 1e-9
+
+
+def fonti_utili() -> set:
+    """Le fonti che servono ad almeno una strategia aperta, più quelle della sola misura (NON_BLOCCANTI)."""
+    return {k for s, f in FONTI.items() if s not in CHIUSE for k in f} | NON_BLOCCANTI
 
 
 def controlla_simbolo(simbolo: str) -> str:
@@ -187,6 +201,8 @@ def scarica_dati() -> dict:
     out, errori = {}, {}
     for k, f in (("SPY", lambda: A._yahoo("SPY", A.DA_SCARICARE_96)), ("IEF", lambda: A._yahoo("IEF")), ("VIX9D", lambda: A._cboe("VIX9D")),
                  ("VIX", lambda: A._cboe("VIX")), ("EPU", A._fred_epu), ("VIX_Y", lambda: A._yahoo("^VIX", A.DA_SCARICARE_56))):
+        if k not in fonti_utili():
+            continue                                 # serve solo a una strategia chiusa
         try:
             out[k] = f()
         except Exception as e:                       # noqa: BLE001 - si scrive e si va avanti
@@ -377,12 +393,17 @@ def quote_strategie(dati: dict, g: pd.Timestamp, adesso: datetime, stato: dict) 
         if not chi:
             errori.append(f"fonte {k} non arrivata: {v} (nessuna strategia la dichiara: fermo tutto il giro)")
         for s in chi:
-            ferme.setdefault(s, []).append(f"fonte {k} non arrivata: {v}")
+            if s not in CHIUSE:
+                ferme.setdefault(s, []).append(f"fonte {k} non arrivata: {v}")
     cal, n0 = calendario(dati, g, adesso)
     note += n0
     pesi, nuove56 = {}, {}
 
     def prova(nome, f, servono=()):
+        if nome in CHIUSE:                                    # chiusa dal proprietario: vale zero, senza guardare i suoi dati
+            pesi[nome] = 0.0
+            note.append(f"{nome[:2]}: chiusa dal proprietario il {CHIUSE[nome]}, peso 0")
+            return None
         if nome in ferme:
             pesi[nome] = None
             return None
@@ -449,7 +470,9 @@ def interessi(parti: dict, giorni: int) -> tuple[dict, float]:
     """Prestito virtuale (21/12, leva 2): il debito del gruppo e' quanto i contanti delle parti, sommati, sono sotto zero (le parti fuori dal
     mercato prestano i loro contanti a quelle dentro, come in un conto vero che tiene solo queste parti e come nella prova 118). Paga
     TASSO_PRESTITO all'anno su GIORNI_TASSO giorni di calendario, diviso fra le parti con i contanti sotto zero in proporzione. Ritorna
-    ({strategia: interesse in USD}, debito del gruppo). `giorni` <= 0: nessun interesse."""
+    ({strategia: interesse in USD}, debito del gruppo). `giorni` <= 0: nessun interesse. Una strategia chiusa e vuota non è più nel gruppo: i suoi
+    contanti fermi non coprono il debito delle altre (il gruppo misurato sul passato è quello delle strategie aperte)."""
+    parti = {s: p for s, p in parti.items() if not chiusa_e_vuota(s, p)}
     neg = {s: -float(p["contanti"]) for s, p in parti.items() if float(p["contanti"]) < 0}
     debito = max(0.0, -sum(float(p["contanti"]) for p in parti.values()))
     if giorni <= 0 or debito <= 0 or not neg:
@@ -619,7 +642,7 @@ def completa_chiusure(righe: list, dati: dict, adesso: datetime) -> None:
 
 def scrivi_md(righe_giro: list, parti: dict, prezzi: dict, pesi: dict, note: list, f: Path = F_STATO_MD) -> None:
     r0 = righe_giro[0]
-    p = "\n".join(f"| {s} | {x} | {pesi[s]:.0f} | {parti[s]['quote']:.4f} | {valore_parte(parti[s], prezzi[x]):,.2f} | "
+    p = "\n".join(f"| {s}{' (chiusa)' if s in CHIUSE else ''} | {x} | {pesi[s]:.0f} | {parti[s]['quote']:.4f} | {valore_parte(parti[s], prezzi[x]):,.2f} | "
                   f"{parti[s]['capitale_iniziale']:,.2f} |" for s, x in STRATEGIE.items())
     o = "\n".join(f"* **{r['simbolo']}**: voluta {r['quantita_voluta']}, prima {r['posizione_prima']}, ordine {r['ordine']} (stato: **{r['stato']}**), "
                   f"prezzo di riferimento {r['prezzo_riferimento']}, eseguito {r['prezzo_eseguito'] or '-'}." for r in righe_giro)
@@ -835,8 +858,9 @@ def giro(prova: bool = False, cliente: Alpaca | None = None, dati: dict | None =
     pl = piano(parti, pesi, prezzi, pos_t, potere, valore_conto, ferme)
     for sim in SIMBOLI:
         note += pl[sim]["note"]
-        if all(s in ferme for s in di(sim)):
-            perche = "; ".join(f"{s}: {', '.join(ferme[s])}" for s in di(sim))
+        vive = [s for s in di(sim) if not chiusa_e_vuota(s, parti[s])]
+        if vive and all(s in ferme for s in vive):
+            perche = "; ".join(f"{s}: {', '.join(ferme[s])}" for s in vive)
             if pl[sim]["tagliate"] and pl[sim]["lato"] == "sell":
                 note.append(f"tutte le strategie su {sim} ferme oggi ({perche}): passa solo la vendita che riporta la leva a "
                             f"{min(LEVA, LEVA_MASSIMA):g}")

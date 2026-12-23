@@ -76,7 +76,6 @@
    "cosa": "Ogni venerdì esce dallo SPY per una settimana se l'incertezza nei giornali è salita molto in 4 settimane.",
    "da_sapere": "Bocciata dal revisore il 23/12/2026: usava dati corretti dopo; con quelli di allora rende meno della borsa per lo stesso rischio.",
    "dove": [
-    "demo 2",
     "paper"
    ]
   },
@@ -137,21 +136,19 @@
   {
    "posto": "Conto demo 2 (Alpaca)",
    "tipo": "demo",
-   "cosa": "Cinque parti da 10.000 $, una per prova, a leva 2 dal 22 dicembre 2026; il resto del conto non si usa.",
+   "cosa": "Quattro parti da 10.000 $, una per prova, a leva 2 dal 22 dicembre 2026; la 56 è stata tolta il 23 dicembre. Il resto del conto non si usa.",
    "prove": [
     20,
     50,
-    56,
     88,
     96
    ],
-   "capitale": 50000,
-   "parti": 5,
-   "fonte": "stock/demo2/README.md e stock/STATO.md (17 dicembre 2026); cinque parti da 10.000 $ dal 18 dicembre 2026",
+   "capitale": 40000,
+   "parti": 4,
+   "fonte": "stock/demo2/README.md e stock/STATO.md (17, 18 e 23 dicembre 2026)",
    "nomi": {
     "20": "Le feste di borsa",
     "50": "La paura a breve (VIX a 9 giorni)",
-    "56": "L'incertezza dai giornali",
     "88": "Titoli di Stato a fine mese",
     "96": "Fuori quando la borsa è agitata"
    }

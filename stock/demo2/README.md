@@ -1,4 +1,10 @@
-# Secondo conto demo: 20-vigilia, 50-VIX9D, 56-incertezza, 88-IEF-fine-mese, 96-volatilità
+# Secondo conto demo: 20-vigilia, 50-VIX9D, 88-IEF-fine-mese, 96-volatilità (56-incertezza chiusa)
+
+> **23 dicembre 2026, «Togli la 56»** (il proprietario, dopo il FAIL di `stock/revisioni/2026-12-23-prove-020-050-056-096.md`): la 56 è in `CHIUSE`
+> (`esegui.py`). Vale sempre zero: al primo giro con il codice nuovo vende le sue quote, poi non compra più; i suoi dati (l'indice dei giornali, il VIX di
+> Yahoo) non si scaricano; la sua parte resta nello stato con i suoi contanti fermi, fuori dal totale della pagina e dal prestito del gruppo. Quello che segue
+> sulla 56 descrive com'era. Riaprirla: togliere la riga da `CHIUSE`, con live-path-reviewer e l'ok del proprietario. Sul passato, a leva 2, le quattro insieme:
+> 16,6% l'anno e −24,0% nel 2016-2024 (SPY 14,4% e −33,7%); 16,7% e −15,2% nel 2025-2026, non pulito (SPY 11,1% e −18,8%): `prova_118/risultati/singole_leva2.csv`.
 
 Decisioni del proprietario del 17 e del 18 dicembre 2026: sul secondo conto demo di Alpaca girano le strategie promosse su ETF, ognuna con
 **10.000 $ al massimo** («ognuno usi 10k al massimo»). 20, 50, 56 e 96 tengono SPY o zero, 88 tiene IEF o zero. Il resto del conto resta in
@@ -79,14 +85,10 @@ python3 -m pytest stock/demo2 -q        # test senza rete
   di tutto usa la quantità esatta del conto); valore di un ordine ≤ 110% del conto.
 
 ## Dove gira
-Dal 19/12 una routine lancia **`stock/demo2/giro.sh`** alle 15:32 di New York di ogni giorno di borsa **dentro la sessione «trading stock»** (la copia nuova del
-repository non funzionava: il 18/12 il giro non è partito). Limite noto: se la sessione è occupata o ferma, il giro salta; la regola comune 6 lo vuole
-sulla macchina (`stock/backlog.md`, Alto). Cosa fa:
-fetch e merge del branch `claude/brave-albattani-1b12fv`, il giro, poi commit e push (fino a 4 tentativi, mai forzati) dei **soli**
-`stato.json`, `giornale.csv` e `STATO_DEMO2.md`, con il trailer fisso della sessione «trading stock». Stato e giornale vivono quindi nel repository: un giro
-che non riesce a salvarli lo scrive a schermo. Per fermare gli ordini senza toccare il codice: committare un file `stock/demo2/FERMO`.
-**Chiusure anticipate** (24/12/2026, 26/11/2027: borsa chiusa alle 13:00): la finestra di 5-30 minuti si conta dall'orario di chiusura dato
-da `/v2/clock`, quindi il giro delle 15:40 trova la borsa chiusa e salta; i cambi di quei giorni slittano al giorno di borsa dopo.
+**Dal 23 dicembre 2026 sulla macchina** (`stock/demo2/macchina/`, guida in `INSTALLARE.md`): `trading-stock-demo2.timer`, 15:33 e 15:43 di New York nei giorni di
+borsa, 12:33 e 12:43 nei giorni corti. Stato, giornale e `STATO_DEMO2.md` vivono in `/var/lib/trading-stock-demo2/`; quelli in questa cartella sono fermi al giro
+del 22 dicembre, quello consegnato alla macchina. Il giro dentro la sessione (`giro.sh`) è spento e bloccato dal file `stock/demo2/FERMO`: non toglierlo.
+Per fermare gli ordini: `sudo touch /var/lib/trading-stock-demo2/FERMO`. Un cambio di questo codice arriva sulla macchina solo rilanciando l'installatore.
 
 ## Letture scelte (da confermare)
 * **Capitale** (18/12): al primo giro (non in `--prova`) ogni strategia riceve una parte fissa di **10.000 $** in contanti (`CAPITALE_PARTE`),

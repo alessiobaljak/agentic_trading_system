@@ -104,6 +104,20 @@ L = E.LEVA                                                       # 21/12: leva 2
 PESI = {"20-vigilia": 1.0, "50-VIX9D": 1.0, "56-incertezza": 0.0, "88-IEF-fine-mese": 1.0, "96-volatilità": 0.0}
 
 
+CHIUSE_VERE = dict(E.CHIUSE)
+
+
+@pytest.fixture(autouse=True)
+def nessuna_chiusa(monkeypatch):
+    """I test scritti prima del 23/12/2026 provano il programma con le cinque strategie aperte; quelli in fondo («chiusa») usano E.CHIUSE vero."""
+    monkeypatch.setattr(E, "CHIUSE", {})
+
+
+@pytest.fixture
+def con_la_56_chiusa(monkeypatch, nessuna_chiusa):
+    monkeypatch.setattr(E, "CHIUSE", CHIUSE_VERE)
+
+
 @pytest.fixture
 def pesi(monkeypatch):
     monkeypatch.setattr(E, "quote_strategie", lambda dati, g, adesso, stato: (dict(PESI), ["finto"], {}, list(dati.get("errori", {}).values()), {}))
@@ -780,3 +794,85 @@ def test_giro_sh_merge_e_trailer_fisso():
     assert "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" in t
     assert "Claude-Session: https://claude.ai/code/session_01RPSK4moBBmrFiANN18oZ7F" in t
     assert "git log" not in t
+
+
+# ------------------------------------------------------------------ una strategia chiusa dal proprietario (la 56, 23/12/2026)
+def _dati_buoni():
+    spy = _spy_finto("2026-12-18")
+    v = pd.Series(17.0, index=spy.index)
+    return {"SPY": spy, "VIX": v, "VIX9D": v - 1}
+
+
+def test_chiusa_solo_la_56():
+    assert CHIUSE_VERE == {"56-incertezza": "2026-12-23"}
+
+
+def test_chiusa_vale_zero_senza_i_suoi_dati(con_la_56_chiusa, monkeypatch):
+    def mai(*a):
+        raise AssertionError("la 56 non si calcola più")
+    monkeypatch.setattr(E, "quota_56", mai)
+    g, adesso = pd.Timestamp("2026-12-21"), datetime(2026, 12, 21, 15, 40, tzinfo=NY)
+    prima = {"pesi": {"56-incertezza": 1.0}, "decisioni_56": {"2026-12-18": {"peso": 1.0}}}
+    pesi, note, nuove, errori, ferme = E.quote_strategie({**_dati_buoni(), "errori": {"EPU": "403", "VIX_Y": "giu'"}}, g, adesso, prima)
+    assert pesi["56-incertezza"] == 0.0 and nuove == {} and errori == [] and "56-incertezza" not in ferme
+    assert any(n.startswith("56: chiusa dal proprietario") for n in note)
+
+
+def test_chiusa_i_suoi_dati_non_si_scaricano(con_la_56_chiusa, monkeypatch):
+    chiesti = []
+    monkeypatch.setattr(E.A, "_yahoo", lambda s, *a: chiesti.append(s))
+    monkeypatch.setattr(E.A, "_cboe", lambda s: chiesti.append(s))
+    monkeypatch.setattr(E.A, "_fred_epu", lambda: chiesti.append("EPU"))
+    d = E.scarica_dati()
+    assert sorted(chiesti) == ["IEF", "SPY", "VIX", "VIX9D"] and set(d) == {"SPY", "IEF", "VIX", "VIX9D", "errori"}
+
+
+def test_chiusa_vende_tutto_e_poi_sta_ferma(con_la_56_chiusa, tmp_path, monkeypatch):
+    """Lo stato vero del 22/12 (20, 50 e 56 con 27,359 quote): il giro dopo vende solo le quote della 56, quello dopo ancora non tocca niente di suo."""
+    parti = {s: {"simbolo": x, "capitale_iniziale": 10_000.0, "contanti": 10_000.0, "quote": 0.0} for s, x in E.STRATEGIE.items()}
+    for k in ("20-vigilia", "50-VIX9D", "56-incertezza"):
+        parti[k].update(contanti=-10_000.0, quote=40.0)
+    st = {"creato": "x", "capitale_iniziale_conto": 100_000.0, "parti": parti, "pesi": {k: 1.0 for k in ("20-vigilia", "50-VIX9D", "56-incertezza")},
+          "decisioni_56": {}, "giri": {"2026-12-18": {}}, "in_volo": {}, "impronta_conto": E.impronta_conto("PA2SECONDO"), "interessi_fino_al": "2026-12-18"}
+    E.scrivi_stato(st, tmp_path / "stato.json")
+    vere = {"20-vigilia": 1.0, "50-VIX9D": 1.0, "88-IEF-fine-mese": 0.0, "96-volatilità": 0.0}
+    monkeypatch.setattr(E, "quota_20", lambda cal, g: (1.0, "20"))
+    monkeypatch.setattr(E, "quota_50", lambda *a: (1.0, "50"))
+    monkeypatch.setattr(E, "quota_88", lambda cal, g: (0.0, "88"))
+    monkeypatch.setattr(E, "quota_96", lambda *a: (0.0, "96"))
+    monkeypatch.setattr(E, "controlla_fresco", lambda *a: None)
+    s = SessioneFinta(pos={"SPY": 120}, contante=40_000.0)
+    E.giro(cliente=E.Alpaca(s), dati={**_dati_buoni(), "errori": {}}, cartella=tmp_path, dormi=lambda x: None, stampa=lambda *a: None)
+    d = _stato(tmp_path)
+    ordini = _post(s)
+    assert len(ordini) == 1 and ordini[0][2]["side"] == "sell" and 40 <= float(ordini[0][2]["qty"]) <= 40.1        # 40 della 56, più gli interessi
+    assert d["parti"]["56-incertezza"]["quote"] == 0 and d["parti"]["56-incertezza"]["contanti"] == pytest.approx(10_000, abs=10)
+    assert sum(d["parti"][k]["quote"] for k in vere if E.STRATEGIE[k] == "SPY") == pytest.approx(float(s.pos["SPY"]), abs=1e-6)
+    fermi = d["parti"]["56-incertezza"]["contanti"]
+    s.giorno = "2026-12-22"
+    E.giro(cliente=E.Alpaca(s), dati={**_dati_buoni(), "errori": {}}, cartella=tmp_path, dormi=lambda x: None, stampa=lambda *a: None)
+    d = _stato(tmp_path)
+    assert d["parti"]["56-incertezza"]["quote"] == 0 and d["parti"]["56-incertezza"]["contanti"] == fermi
+    assert "(chiusa)" in (tmp_path / "STATO_DEMO2.md").read_text()
+
+
+def test_chiusa_e_vuota_fuori_dal_prestito(con_la_56_chiusa):
+    parti = {s: {"simbolo": x, "capitale_iniziale": 10_000.0, "contanti": 10_000.0, "quote": 0.0} for s, x in E.STRATEGIE.items()}
+    for k in ("20-vigilia", "50-VIX9D", "96-volatilità"):
+        parti[k].update(contanti=-10_000.0, quote=40.0)
+    q, debito = E.interessi(parti, 1)
+    assert debito == pytest.approx(20_000) and set(q) == {"20-vigilia", "50-VIX9D", "96-volatilità"}                # la 88 presta, la 56 no
+    parti["56-incertezza"].update(contanti=-10_000.0, quote=40.0)                                                    # finché ha quote è nel gruppo
+    assert E.interessi(parti, 1)[1] == pytest.approx(30_000)
+
+
+def test_chiusa_le_altre_tutte_ferme_si_dice_ancora(con_la_56_chiusa, tmp_path, monkeypatch):
+    """Con la 56 vuota, se 20, 50 e 96 sono ferme il simbolo resta bloccato come prima: la chiusa non conta fra le vive."""
+    st = {"creato": "x", "capitale_iniziale_conto": 100_000.0, "parti": E.parti_iniziali(100_000.0), "pesi": {}, "decisioni_56": {}, "giri": {},
+          "in_volo": {}, "impronta_conto": E.impronta_conto("PA2SECONDO")}
+    E.scrivi_stato(st, tmp_path / "stato.json")
+    ferme = {k: ["fonte giu'"] for k in ("20-vigilia", "50-VIX9D", "96-volatilità")}
+    monkeypatch.setattr(E, "quote_strategie", lambda dati, g, adesso, stato: ({k: 0.0 for k in E.STRATEGIE}, [], {}, [], ferme))
+    r = _giro(SessioneFinta(), tmp_path)
+    assert "tutte le strategie su SPY ferme oggi" in _riga(r, "SPY")["stato"]
+

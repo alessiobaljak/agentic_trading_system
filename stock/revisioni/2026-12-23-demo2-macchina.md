@@ -293,3 +293,73 @@ L'APPROVE vale per il codice. Il sì al passaggio e all'accensione resta del pro
 
 **Ultimo controllo, 23 dicembre: APPROVE.** Percorso degli ordini identico alla copia approvata (cambiano solo `ATTESE` e `prova_a_schermo` in `avvia.py`; installatore, servizi, librerie e gli altri file dell'elenco uguali); i tre Medi nuovi sono chiusi; 151 test e 34 scenari del revisore passati; fonte giù, calcolo rotto e `FERMO` danno «PROVA, PROBLEMI».
 Bassi rimasti: `--prova` dice «TUTTO A POSTO» anche con Yahoo o la Cboe fermi da 20 giorni (la nota andrebbe limitata a un giorno di borsa); in «Ripassare alla macchina» mancano la prova e la riaccensione del timer, che per ora ricorda solo l'installatore.
+
+---
+
+# Chiusura della 56 (23 dicembre 2026, copia di lavoro sopra la versione 42a377d40)
+
+## Verdetto
+**APPROVE** per il codice degli ordini. Nessun Bloccante, nessun Alto. Un Medio, nella pagina, da chiudere prima del salvataggio: basta un comando.
+Il «Togli la 56» del proprietario è riferito dalla sessione principale; da qui non si può controllare.
+
+## Cosa è stato eseguito
+* Il file di riferimento `esegui_prima.py` è identico, byte per byte, alla copia che avevo approvato. Dei file che vanno sulla macchina cambiano solo
+  `esegui.py`, `demo2_dashboard.py` e `singole_leva2.csv`; `avvia.py` ha solo il cambio già approvato all'ultimo controllo.
+* `python3 -B -m pytest stock/demo2 stock/servizio stock/test_demo2_dashboard.py -q`: **158 passed**.
+* Vecchio contro nuovo, caricati insieme (`sonde4.py`, `sonde5.py`): 600 giri con parti, prezzi, pesi e fonti estratti a sorte, e 504 calcoli dei pesi,
+  ogni giorno di borsa dal 21 dicembre al 12 marzo 2027 con ogni fonte mancante a turno. Dati finti.
+* Il giro della macchina con lo stato vero del 22 dicembre, i pesi della 20 e della 50 calcolati davvero e SPY a 727 $.
+* L'installatore rilanciato sulla macchina finta che aveva già stato, chiavi e codice approvato (`aggiorna_installato.py`). La pagina (`pagina3.mjs`).
+* Cartella: `/tmp/claude-0/s/783908924507/scratchpad/rev_macchina/`.
+
+**Non eseguito**: niente sulla macchina vera né sul conto; controllo dei tipi della dashboard; il ricalcolo dei numeri della prova 118 (le righe nuove del csv
+coincidono con quelle scritte nel README, le vecchie non sono cambiate).
+
+## I criteri
+1. **Vende solo la 56: OK.** Un ordine, «sell 27,4287 SPY»: 27,3590 della 56 e 0,0697 del solito ritocco della leva di 20 e 50. Dopo: 20 e 50 con 27,3242
+   quote, 56 a zero con 9.932,35 $ fermi, 88 e 96 uguali. Somma delle parti e posizione: 54,6484.
+2. **Mai un riacquisto: OK.** Peso zero prima di guardare fonti o stato (`esegui.py`, `prova` dentro `quote_strategie`). In tutti i casi provati la 56
+   resta a zero, anche se lo stato vecchio la voleva dentro.
+3. **Fonti: OK.** L'incertezza e il VIX di Yahoo non si scaricano più; si scaricano SPY, IEF, VIX9D e VIX. Per le altre quattro gli stessi fermi di prima, con gli stessi motivi.
+4. **Guasti: OK**, con il Basso 1.
+
+| Caso | Alle 15:43 | Giorno dopo |
+|---|---|---|
+| risposta persa | nessun secondo ordine, parti giuste | niente da fare |
+| eseguita in parte, finita dopo i 60 secondi | «gia_fatto», allarme | si chiude, parti giuste, nessun ordine |
+| eseguita in parte e annullata (10 su 27) | «gia_fatto», allarme | vende le 17,44 rimaste |
+| 50, 88 e 96 senza dati | la 56 vende lo stesso, le altre tengono | tutto come prima |
+| giro ripetuto | nessun ordine | nessun ordine |
+
+5. **Interessi: OK.** Al giro della vendita la 56 paga ancora la sua parte, 0,62 $ su 1,85. Poi è fuori: i suoi contanti non coprono più il debito delle altre.
+   È il cambio voluto e segue il gruppo di quattro della prova 118. Effetto: quando 20, 50 e 88 sono dentro insieme il debito è di circa 20.000 $ invece di circa 10.000 $.
+6. **Aggiornamento sulla macchina: OK.** L'installatore passa con lo stato già presente, sia prima sia dopo il giro di oggi; stato, giornale e chiavi
+   intatti; il controllo dei pesi e della pagina riesce. Le parti restano cinque nello stato, quindi il formato e il controllo «somma = posizione» valgono come prima.
+7. **Pagina: Medio 1** qui sotto. Con la macchina ancora sul codice vecchio dice «cinque» e la 56 è come prima; con quello nuovo «cinque» fino alla vendita, poi «quattro».
+8. **Le altre quattro: OK.** 504 calcoli su 504 con gli stessi pesi. Nei 600 giri a sorte gli ordini e le parti sono identici, tranne 71 casi: tutti
+   con la 56 già vuota, dove cambiano solo gli interessi (al massimo 1,16 $ di valore su una parte). In 2 casi cambia soltanto la frase «tutte ferme», senza ordini in nessuna delle due versioni.
+
+## Problemi
+### Medio 1. La pagina dice «Undefined strategie» con i dati salvati di oggi
+* Dove: `SecondoDemo.tsx`, `const parole`, e `demo2.json`. Il file salvato non ha il campo nuovo `quante`; il ripiego c'è solo per i dati della macchina.
+* Effetto: a ogni apertura, finché non arriva Firebase, e per sempre se Firebase non risponde: «Undefined strategie», «Le undefined parti».
+* In più `strategie.json` dice ancora «Cinque parti» e 50.000 $.
+* Correzione: prima di salvare, `python3 -m stock.demo2_dashboard`, che rifà tutti e due i file. Meglio anche il ripiego
+  `c.quante ?? dati.parti.length` per i dati salvati.
+
+### Bassi
+1. Se la vendita si esegue in parte e si annulla, le quote non vendute finiscono a 20 e 50 per una notte (36,04 quote ciascuna, leva 2,6), e la 56 risulta già
+   vuota. Il giorno dopo si vende l'eccesso. Vale per ogni uscita ed era già così nella versione approvata (`ripartisci`; è nel backlog). C'è l'allarme.
+2. Dopo la vendita il totale della pagina perde la 56 e la sua perdita (circa 68 $ nella prova). La pagina non lo dice: aggiungere «la 56, chiusa, è fuori dal totale».
+3. Testi con «cinque parti» in `INSTALLARE.md:51` e in testa a `esegui.py`.
+
+## Invarianti modificati
+* Nuovo: una strategia in `CHIUSE` ha peso zero, sempre.
+* Cambiato: il prestito del gruppo conta solo le strategie aperte, più una chiusa finché ha quote.
+* Nessun cambio a ordini, limiti, finestra, identificativi, interruttore e controllo del conto.
+
+## Passi di oggi
+1. Rifare i due file della pagina, salvare, poi sulla macchina `git pull` e l'installatore. Non chiede le chiavi. Evitare i minuti dei giri: 12:33 e 12:43, 15:33 e
+   15:43 di New York.
+2. Rilanciare la prova: deve finire con «PROVA, TUTTO A POSTO», con la nota «56: chiusa dal proprietario» e una vendita prevista di circa 27 SPY.
+3. Se l'installazione arriva dopo le 15:33 non succede niente di male: la 56 resta com'è oggi e si vende il 24 dicembre alle 12:33.

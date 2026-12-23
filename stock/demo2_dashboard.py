@@ -139,8 +139,12 @@ def _finestra(fin: list, d0: date, simbolo: str) -> tuple[str, str | None]:
     return "Nessuna finestra nel calendario pubblicato.", None
 
 
-def prossima_mossa(strategia: str, d0: date, decise_56: dict) -> dict:
+def prossima_mossa(strategia: str, d0: date, decise_56: dict, dentro: bool = False) -> dict:
     """`d0`: il primo giorno di borsa con un giro ancora da fare. Ritorna {"regola", "testo", "data"}."""
+    if strategia in E.CHIUSE:
+        quando = it(E.CHIUSE[strategia])
+        return {"regola": "", "testo": f"Chiusa da te il {quando}: " + (f"vende tutto al prossimo giro, {it_giorno(d0)}." if dentro else
+                                                                         "non compra più, i suoi soldi restano fermi."), "data": str(d0) if dentro else None}
     if strategia == "20-vigilia":
         t, d = _finestra(_finestre_20(d0), d0, "lo SPY")
         return {"regola": "Lo SPY dai 5 giorni di borsa prima di una festa ai 5 dopo.", "testo": t, "data": d}
@@ -203,8 +207,8 @@ def spy_stessi_giorni(righe: list) -> dict | None:
     return {"pct": round((fine["prezzo"] / p[0][1] - 1) * 100, 2), "dal": p[0][0], "al": fine["data"]}
 
 
-def passato(file: Path = PASSATO, leva: float = E.LEVA) -> dict:
-    """Per strategia (e per le cinque insieme, chiave «insieme») i due periodi del passato alla leva del demo, contro lo SPY."""
+def passato(file: Path = PASSATO, leva: float = E.LEVA, gruppo: tuple = tuple(n for s, (n, _) in NOMI.items() if s not in E.CHIUSE)) -> dict:
+    """Per strategia (e per `gruppo`, le strategie aperte insieme, chiave «insieme») i due periodi del passato alla leva del demo, contro lo SPY."""
     if not file.exists():
         return {}
     out: dict = {}
@@ -212,6 +216,8 @@ def passato(file: Path = PASSATO, leva: float = E.LEVA) -> dict:
         for r in csv.DictReader(f):
             if float(r["leva"]) != float(leva):
                 continue
+            if "+" in r["strategia"] and r["strategia"] != "+".join(map(str, sorted(gruppo))):
+                continue                                       # un altro gruppo (per esempio con una strategia poi chiusa)
             k = "insieme" if "+" in r["strategia"] else int(r["strategia"])
             out.setdefault(k, []).append({
                 "periodo": r["periodo"], **{c: round(float(r[c]) * 100, 1) for c in ("annuo", "spy_annuo", "discesa", "spy_discesa")},
@@ -309,8 +315,8 @@ def costruisci(cartella: Path = CARTELLA_DEMO2, oggi: date | None = None) -> dic
             "prezzo": round(pr["prezzo"], 2) if pr and quote > 1e-9 else None, "prezzo_del": pr["data"] if pr and quote > 1e-9 else None,
             "investito": round(quote * pr["prezzo"], 2) if pr and quote > 1e-9 else None,
             "prestito": round(max(0.0, -float(p["contanti"])), 2) if p else 0.0,
-            "ferma": s in ferme, "passato": ieri.get(n, []),
-            "prossima": prossima_mossa(s, d0, stato.get("decisioni_56") or {}),
+            "ferma": s in ferme, "passato": ieri.get(n, []), "chiusa": E.CHIUSE.get(s),
+            "prossima": prossima_mossa(s, d0, stato.get("decisioni_56") or {}, quote > 1e-9),
         })
 
     # parti con la stessa identica posizione e lo stesso valore: la pagina lo dice, perché i numeri uguali non sembrino un errore
@@ -319,7 +325,9 @@ def costruisci(cartella: Path = CARTELLA_DEMO2, oggi: date | None = None) -> dic
                          and y["quote"] == x["quote"] and y["valore"] == x["valore"]]
 
     valore_conto = next((_num(r.get("valore_conto")) for r in reversed(righe) if _num(r.get("valore_conto"))), None)
-    somma = sum(x["valore"] for x in parti if x["valore"] is not None) if all(x["valore"] is not None for x in parti) else None
+    # il totale: le strategie aperte, più una chiusa finché ha ancora quote (poi i suoi soldi sono fermi e il suo risultato resta nella sua scheda)
+    conta = [x for x in parti if x["dentro"] or not x["chiusa"]]
+    somma = sum(x["valore"] for x in conta) if all(x["valore"] is not None for x in conta) else None
     # contanti veri del conto (senza i dividendi): quelli mai dati alle parti più quelli delle parti, senza gli interessi finti già tolti
     contanti = None
     if parti_stato and stato.get("capitale_iniziale_conto"):
@@ -329,14 +337,14 @@ def costruisci(cartella: Path = CARTELLA_DEMO2, oggi: date | None = None) -> dic
     return {
         "aggiornato": datetime.now(A.NY).isoformat(timespec="minutes"),
         "primo_giro": primo,
-        "messaggio": (f"Primo giro {it_giorno(_d(E.PARTENZA))} alle 15:40 di New York: per ora le cinque parti sono in contanti."
+        "messaggio": (f"Primo giro {it_giorno(_d(E.PARTENZA))} alle 15:40 di New York: per ora le parti sono in contanti."
                       if primo else None),
         "ultimo_giro": str(ultimo) if ultimo else None,
         "prossimo_giro": str(d0),
         "conto": {
             "valore": round(valore_conto, 2) if valore_conto else None,
             "parti": round(somma, 2) if somma is not None else None,
-            "partenza_parti": E.CAPITALE_PARTE * len(E.STRATEGIE),
+            "partenza_parti": sum(x["partenza"] for x in conta), "quante": len(conta),
             "contanti": round(contanti, 2) if contanti is not None else None,
             "spy": spy_stessi_giorni(righe) if parti_stato else None, "passato": ieri.get("insieme", []), "leva": E.LEVA,
             "debito_parti": round(debito, 2), "interessi_al_giorno": round(debito * E.TASSO_PRESTITO / E.GIORNI_TASSO, 2),

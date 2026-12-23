@@ -19,7 +19,7 @@ interface Passato { periodo: string; annuo: number; spy_annuo: number; discesa: 
 interface Parte {
   chiave: string; numero: number; nome: string; simbolo: string; partenza: number; valore: number | null; guadagno: number | null;
   guadagno_pct: number | null; quote: number; dentro: boolean; voluta_dentro: boolean | null; prezzo: number | null; prezzo_del: string | null;
-  investito: number | null; prestito: number; uguale_a: number[]; ferma: boolean; passato: Passato[]; prossima: Prossima;
+  investito: number | null; prestito: number; uguale_a: number[]; ferma: boolean; passato: Passato[]; chiusa?: string | null; prossima: Prossima;
 }
 interface Tavolino {
   chiave: string; leva: number; numero: number; nome: string; partenza: number; valore: number; guadagno: number; guadagno_pct: number; spy_pct: number; dal: string; al: string;
@@ -28,7 +28,7 @@ interface Tavolino {
 interface Ordine { data: string | null; ora_ny: string | null; simbolo: string | null; lato: string; quantita: number | null; prezzo: number | null; stato: string }
 export interface DatiDemo2 {
   aggiornato: string; primo_giro: boolean; messaggio: string | null; ultimo_giro: string | null; prossimo_giro: string;
-  conto: { valore: number | null; parti: number | null; partenza_parti: number; contanti: number | null; debito_parti: number; interessi_al_giorno: number;
+  conto: { valore: number | null; parti: number | null; partenza_parti: number; quante: number; contanti: number | null; debito_parti: number; interessi_al_giorno: number;
     spy: { pct: number; dal: string; al: string } | null; passato: Passato[]; leva: number };
   parti: Parte[]; ordini: Ordine[]; tavolino: Tavolino[]; fonte: string; dove?: string;
 }
@@ -81,7 +81,7 @@ function SchedaParte({ p, leva }: { p: Parte; leva: number }) {
       <div className={s.testa}>
         <span className={s.numero}>{p.numero}</span>
         <h3>{p.nome}</h3>
-        <span className={`${s.chip} ${p.dentro ? s.chipDentro : ''}`}>{p.dentro ? `dentro · ${p.simbolo}` : 'fuori'}</span>
+        <span className={`${s.chip} ${p.dentro ? s.chipDentro : ''}`}>{p.dentro ? `dentro · ${p.simbolo}` : p.chiusa ? 'chiusa' : 'fuori'}</span>
       </div>
 
       <div className={s.cifre}>
@@ -112,7 +112,7 @@ function SchedaParte({ p, leva }: { p: Parte; leva: number }) {
         <div className={s.etichetta}>Prossima mossa</div>
         <p>{p.prossima.testo}</p>
       </div>
-      <Obiettivo righe={p.passato} leva={leva} />
+      {p.chiusa ? null : <Obiettivo righe={p.passato} leva={leva} />}
       {p.prossima.regola ? <p className={s.regola}>La regola: {p.prossima.regola[0].toLowerCase() + p.prossima.regola.slice(1)}</p> : null}
       {p.uguale_a.length ? (
         <p className={s.avviso}>
@@ -170,7 +170,7 @@ function dallaMacchina(v: Partial<DatiDemo2> | null, salvati: DatiDemo2): DatiDe
   if (!v?.aggiornato || !v.conto || !v.parti?.length || (v.ultimo_giro ?? '') < (salvati.ultimo_giro ?? '')) return null;
   return {
     ...salvati, ...v, primo_giro: v.primo_giro ?? false, messaggio: v.messaggio ?? null, ultimo_giro: v.ultimo_giro ?? null,
-    conto: { ...v.conto, spy: v.conto.spy ?? null, passato: v.conto.passato ?? [] },
+    conto: { ...v.conto, quante: v.conto.quante ?? v.parti.length, spy: v.conto.spy ?? null, passato: v.conto.passato ?? [] },   // «quante» manca nel codice prima del 23/12
     parti: v.parti.map((p) => ({ ...p, uguale_a: p.uguale_a ?? [], passato: p.passato ?? [] })),
     ordini: v.ordini ?? [], tavolino: salvati.tavolino,
   };
@@ -204,6 +204,8 @@ export default function SecondoDemo({ dati: salvati = datiVeri as unknown as Dat
   useEffect(() => { setOra(new Date()); const t = setInterval(() => setOra(new Date()), 60_000); return () => clearInterval(t); }, []);
   const saltato = ora !== null && dati.dove === 'macchina' && giroSaltato(dati.prossimo_giro, ora);   // la macchina scrive a ogni giro, la sessione no
   const c = dati.conto;
+  const quante = c.quante ?? dati.parti.length;
+  const parole = ({ 3: 'tre', 4: 'quattro', 5: 'cinque' } as Record<number, string>)[quante] ?? String(quante);
   const guadagnoParti = ok(c.parti) ? c.parti - c.partenza_parti : null;
   return (
     <div className={s.guscio}>
@@ -211,7 +213,7 @@ export default function SecondoDemo({ dati: salvati = datiVeri as unknown as Dat
         <header>
           <h1 className={s.titolo}>Secondo conto demo</h1>
           <p className={s.sotto}>
-            Cinque strategie promosse, 10.000 $ ciascuna a leva 2 dal 22/12 (fino a 20.000 $ investiti, prestito finto al 6,75% l'anno), con i
+            {parole[0].toUpperCase() + parole.slice(1)} strategie, 10.000 $ ciascuna a leva 2 dal 22/12 (fino a 20.000 $ investiti, prestito finto al 6,75% l'anno), con i
             soldi finti di Alpaca. Un giro al giorno alle 15:40 di New York.
             {c.debito_parti > 0 ? ` L'interesse si paga solo sul debito delle parti messe insieme: ora ${dollari(c.debito_parti)}, cioè ${cifre(c.interessi_al_giorno, 2)} $ al giorno.` : ''}
           </p>
@@ -227,17 +229,17 @@ export default function SecondoDemo({ dati: salvati = datiVeri as unknown as Dat
 
         <section className={s.riepilogo} aria-label="il conto">
           <div>
-            <div className={s.etichetta}>Le cinque parti</div>
+            <div className={s.etichetta}>Le {parole} parti</div>
             <div className={s.grande}>{dollari(ok(c.parti) ? c.parti : c.partenza_parti)}</div>
             <div className={`${s.piccolo} ${rosso(guadagnoParti) ?? ''}`}>
-              {ok(guadagnoParti) ? `${conSegno(guadagnoParti)} $ su ${dollari(c.partenza_parti)}` : `partenza 5 × 10.000 $`}
+              {ok(guadagnoParti) ? `${conSegno(guadagnoParti)} $ su ${dollari(c.partenza_parti)}` : `partenza ${quante} × 10.000 $`}
             </div>
           </div>
           {c.spy && ok(c.parti) ? (
             <div>
               <div className={s.etichetta}>SPY negli stessi giorni</div>
               <div className={`${s.medio} ${rosso(c.spy.pct) ?? ''}`}>{conSegno(c.spy.pct)}%</div>
-              <div className={s.piccolo}>le cinque parti {conSegno((c.parti / c.partenza_parti - 1) * 100)}%, dal {data(c.spy.dal)}</div>
+              <div className={s.piccolo}>le {parole} parti {conSegno((c.parti / c.partenza_parti - 1) * 100)}%, dal {data(c.spy.dal)}</div>
             </div>
           ) : null}
           {ok(c.valore) ? (
@@ -254,11 +256,11 @@ export default function SecondoDemo({ dati: salvati = datiVeri as unknown as Dat
         </section>
 
         <section className={s.sezione} aria-labelledby="t-parti">
-          <h2 id="t-parti" className={s.titoloSezione}>Le cinque parti</h2>
+          <h2 id="t-parti" className={s.titoloSezione}>Le parti</h2>
           <div className={s.insieme}>
             <p className={s.nota}>
-              L&apos;obiettivo: rendere più dello SPY senza scendere di più. In verde dove il passato lo rispetta. Qui sotto le cinque insieme, poi
-              ognuna da sola.
+              L&apos;obiettivo: rendere più dello SPY senza scendere di più. In verde dove il passato lo rispetta. Qui sotto le strategie aperte
+              insieme, poi ognuna da sola. Una strategia chiusa, quando ha venduto tutto, esce dal totale: il suo risultato resta nella sua scheda.
             </p>
             <Obiettivo righe={c.passato} leva={c.leva} />
           </div>

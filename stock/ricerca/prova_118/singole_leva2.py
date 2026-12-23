@@ -10,6 +10,7 @@ from stock.ricerca.prova_118 import prova as P
 
 TOLL = 1e-9
 CINQUE = [20, 50, 56, 88, 96]
+SENZA_56 = [20, 50, 88, 96]                    # dal 23/12/2026: la 56 e' stata tolta dal proprietario dopo il FAIL del revisore
 
 
 def main():
@@ -23,7 +24,7 @@ def main():
         lunga = dict(lunga); lunga[88] = lorda[88].copy()           # come il demo: anche la 88 paga il debito
         idx = spy.dropna().index.intersection(cal); idx = idx[idx >= inizio]
         s = P.conto_misure(spy.reindex(idx))
-        for nomi in [[k] for k in CINQUE] + [CINQUE]:
+        for nomi in [[k] for k in CINQUE] + [CINQUE, SENZA_56]:
             for leva in (1.0, 2.0):
                 D.NOMI = nomi
                 v = P.valuta(D.come_il_demo(conto, lunga, lorda, cassa, inside, leva, idx), c, spy); a = v["per_anno_conto"]

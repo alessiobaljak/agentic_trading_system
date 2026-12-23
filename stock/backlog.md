@@ -25,7 +25,7 @@ Una riga per cosa, con il peso e dove è stata trovata. Quando si chiude, si tog
 ## Ricerca
 | Peso | Cosa |
 |---|---|
-| Alto | **56 bocciata dal revisore** (23/12): decisione del proprietario se toglierla dal demo e dal paper; il suo 2025-2026 usa anch'esso valori corretti dopo |
+| Medio | la 56 resta nel paper come calcolo, bocciata: il suo 2025-2026 usa anch'esso valori corretti dopo |
 | Medio | strategie in corso mai passate dal revisore: 35, 60, 61 |
 | Medio | controllare le altre prove con serie FRED ricalcolate (trappola 61) e con lo SPY su giorni diversi (trappola 62) |
 | Medio | la 50 nel 2025-2026 fa 12,5% l'anno con un giorno di attesa e 3,6% senza |

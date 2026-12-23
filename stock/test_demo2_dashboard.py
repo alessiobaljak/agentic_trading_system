@@ -38,7 +38,7 @@ def test_prima_del_primo_giro(tmp_path):
     assert "dall'8/1/2027 al 25/1/2027" in per[20]["prossima"]["testo"]
     assert per[88]["prossima"]["data"] == "2026-12-28" and "31/12/2026" in per[88]["prossima"]["testo"]
     assert per[96]["prossima"]["data"] == "2026-12-21"
-    assert per[56]["prossima"]["data"] == "2026-12-18"
+    assert per[56]["chiusa"] == "2026-12-23" and "Chiusa da te il 23/12/2026" in per[56]["prossima"]["testo"] and per[20]["chiusa"] is None
     assert per[50]["prossima"]["data"] == "2026-12-18"
     assert "—" not in json.dumps(d, ensure_ascii=False)
 
@@ -53,10 +53,10 @@ def test_dopo_un_giro(tmp_path):
     assert not per[56]["dentro"] and per[56]["valore"] == 10_000 and per[56]["guadagno"] == 0
     assert per[96]["ferma"] and not per[20]["ferma"]
     assert per[20]["prossima"]["testo"].startswith("Tiene lo SPY fino al 4/1/2027")
-    assert per[56]["prossima"]["data"] == "2026-12-24"              # la decisione del 18/12 è già presa; il 25/12 è festa
+    assert per[56]["prossima"]["data"] is None and "non compra più" in per[56]["prossima"]["testo"]
     assert per[96]["prossima"]["data"] == "2026-12-21"              # decisione del 18/12 eseguita al giro dopo
-    somma = sum(p["valore"] for p in d["parti"])
-    assert d["conto"]["parti"] == round(somma, 2)
+    somma = sum(p["valore"] for p in d["parti"] if p["numero"] != 56)       # la 56 è chiusa e vuota: fuori dal totale
+    assert d["conto"]["parti"] == round(somma, 2) and d["conto"]["quante"] == 4 and d["conto"]["partenza_parti"] == 40_000
     assert d["ordini"] == [{"data": "2026-12-18", "ora_ny": "15:41", "simbolo": "SPY", "lato": "compra", "quantita": 31.0, "prezzo": 599.0,
                             "stato": "eseguito"}]
 
@@ -143,4 +143,12 @@ def test_passato_alla_leva_del_demo():
     assert p[20][0]["annuo"] == 16.8 and p[20][0]["spy_annuo"] == 14.4 and p[20][0]["rende_piu"] and p[20][0]["discesa_non_peggiore"]
     assert not p[88][0]["rende_piu"] and not p[56][0]["discesa_non_peggiore"]
     assert D.passato(leva=9) == {}
+    assert p["insieme"][0]["annuo"] == 16.6 and D.passato(gruppo=(20, 50, 56, 88, 96))["insieme"][0]["annuo"] == 17.0
+
+
+def test_la_56_conta_finche_ha_quote():
+    d = D.costruisci(D.CARTELLA_DEMO2, oggi=date(2026, 12, 23))
+    per = {p["numero"]: p for p in d["parti"]}
+    if per[56]["dentro"]:                                                      # lo stato salvato è quello consegnato alla macchina il 23/12
+        assert d["conto"]["quante"] == 5 and "vende tutto al prossimo giro" in per[56]["prossima"]["testo"]
 
