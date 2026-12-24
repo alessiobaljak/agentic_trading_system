@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T02:44-05:00",
+ "aggiornato": "2026-12-24T05:46-05:00",
  "primo_giro": false,
  "messaggio": null,
  "ultimo_giro": "2026-12-22",
@@ -302,13 +302,13 @@
    "nome": "La notte fra azioni",
    "leva": 1,
    "partenza": 10000.0,
-   "valore": 9765.05,
-   "guadagno": -234.95,
-   "guadagno_pct": -2.35,
-   "spy_pct": 0.18,
+   "valore": 9705.38,
+   "guadagno": -294.62,
+   "guadagno_pct": -2.95,
+   "spy_pct": 0.97,
    "dal": "2026-12-18",
-   "al": "2026-12-22",
-   "notti": 2
+   "al": "2026-12-23",
+   "notti": 3
   },
   {
    "chiave": "13-notte-L2",
@@ -316,13 +316,13 @@
    "nome": "La notte fra azioni",
    "leva": 2,
    "partenza": 10000.0,
-   "valore": 9531.54,
-   "guadagno": -468.46,
-   "guadagno_pct": -4.68,
-   "spy_pct": 0.18,
+   "valore": 9415.05,
+   "guadagno": -584.95,
+   "guadagno_pct": -5.85,
+   "spy_pct": 0.97,
    "dal": "2026-12-18",
-   "al": "2026-12-22",
-   "notti": 2
+   "al": "2026-12-23",
+   "notti": 3
   }
  ],
  "ha_stato_md": true,
