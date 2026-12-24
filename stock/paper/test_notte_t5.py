@@ -32,3 +32,12 @@ def test_fattore_non_usa_la_chiusura_di_oggi(monkeypatch):
     ch = pd.DataFrame({"X": [20., 20., 5., 5.05]}, index=cal); ap = pd.DataFrame({"X": [20., 20., 10.2, 5.]}, index=cal); monkeypatch.setattr(aste, "leggi", lambda c: {"ap": ap, "ch": ch})
     A = aste.pannelli({"Open": C, "Close": C}, (), grezze=raw); assert np.isclose(A["k"]["X"].iloc[2], 2.0) and A["k"]["X"].iloc[3] == 1.0 and np.isclose(A["notte"]["X"].iloc[2], 10.2 * 2 / 20 - 1)
     ch2 = ch.copy(); ch2.iloc[3] = 9.0; monkeypatch.setattr(aste, "leggi", lambda c: {"ap": ap, "ch": ch2}); B = aste.pannelli({"Open": C, "Close": C}, (), grezze=raw); assert np.allclose(A["notte"], B["notte"], equal_nan=True)
+
+
+def test_linea_principale_e_scarto_di_un_punto_base():
+    r = N.righe(_finte(.02, .01, "176-notte")).set_index("linea").netto; assert np.isclose(r["176-notte"], .015) and np.isclose(r["176-notte-1pb"], .0148) and set(r.index) == {"176-notte", "176-notte-1pb"}
+
+
+def test_un_titolo_vietato_non_va_mai_allo_scoperto():
+    g = pd.Timestamp("2026-12-24"); Z = pd.DataFrame({"g": g, "sim": [f"S{i}" for i in range(100)], "T": np.arange(100.0), "giu": 0.0}); Z.loc[Z.sim == "S0", "giu"] = -1.0
+    f = N.Q.posizioni(Z, Z["T"], 25); c = set(f.sim[f.lato < 0]); assert "S0" not in c and len(c) == 25 and "S25" in c

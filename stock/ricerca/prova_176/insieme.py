@@ -34,8 +34,9 @@ def anni(L):
     if C is not None: B = pd.concat([B, C[C.g > B.g.max()]], ignore_index=True)
     y = B.g.dt.year
     for a in L:
-        gt = np.sort(B.g[y < a].unique()); r = (y < a) & (B.g <= gt[-6]) & B.y.notna(); t = (B.y[r] - B.nspy[r]).clip(-.05, .05).to_numpy("float32"); X = B.loc[r, T.F].to_numpy("float32"); te = B[y == a]; p = np.zeros(len(te))
-        for s in range(1, 6): p += HistGradientBoostingRegressor(max_iter=200, learning_rate=.03, max_leaf_nodes=15, min_samples_leaf=2000, l2_regularization=1.0, early_stopping=False, max_features=.5, random_state=s).fit(X, t).predict(te[T.F].to_numpy("float32")) / 5
+        gt = np.sort(B.g[y < a].unique()); r = (y < a) & (B.g <= gt[-6]) & B.y.notna(); t = (B.y[r] - B.nspy[r]).clip(-.05, .05).to_numpy("float32"); X = B.loc[r, T.F].to_numpy("float32"); te = B[y == a]
+        import joblib
+        L5 = [HistGradientBoostingRegressor(max_iter=200, learning_rate=.03, max_leaf_nodes=15, min_samples_leaf=2000, l2_regularization=1.0, early_stopping=False, max_features=.5, random_state=s).fit(X, t) for s in range(1, 6)]; joblib.dump(L5, DATI / "p176" / f"v2_{a}.joblib", compress=3); p = sum(m.predict(te[T.F].to_numpy("float32")) for m in L5) / 5
         te[["g", "sim", "y", "nspy", "giorni", "giu", "gr"]].assign(V2=p).to_parquet(DATI / f"p176_v2b_{a}.parquet"); print(a, len(X), flush=True)
 
 

@@ -1,9 +1,10 @@
-"""Paper a tavolino della notte fra azioni con il modello T5 (prove 175 e 176, stock/ricerca/prova_175/REGOLE.md). Solo calcoli, nessun ordine.
+"""Paper a tavolino della notte fra azioni con il modello ad alberi (prove 175 e 176, stock/ricerca/prova_176/RISULTATI_V2.md). Solo calcoli, nessun ordine.
 
 Ogni sera di borsa: decisione con i prezzi fino alle 15:45 di New York (12:45 nelle sedute corte), 25 titoli comprati e 25 venduti allo scoperto all'asta di chiusura, tutto chiuso
 all'asta d'apertura della seduta dopo. Prezzi: aste ufficiali di Alpaca. Fattore di dividendi e frazionamenti: chiusura aggiustata / non aggiustata.
-Linee: 175-T5 (i 500 titoli piu' scambiati), 176-T5-medie (dal 501 al 1.500), 175-176-meta (meta' e meta'); rendimenti oltre gli interessi a leva 1. Accanto il beta: la notte dello SPY.
-Modello: modelli/t5_<anno>.joblib, allenato sui 500 titoli dal 2016 alla fine dell'anno prima; per l'anno nuovo va rifatto (prova_176.modelli), mai dentro l'anno.
+Linee: **176-notte** (la principale: modello V2 su tutti i 1.500, 25 per lato) e 176-notte-1pb (la stessa con 0,01% di scarto per lato); di controllo 175-T5 (i 500 piu' scambiati), 176-T5-medie (dal 501 al 1.500), 175-176-meta. Rendimenti oltre gli interessi a leva 1; accanto la notte dello SPY.
+Corti: solo titoli facili da prendere in prestito quel giorno (elenco di Alpaca, salvato in non_prestabili.csv), mai sotto -7% dalla chiusura di ieri.
+Modelli: modelli/v2_<anno>.joblib e t5_<anno>.joblib, allenati dal 2016 alla fine dell'anno prima; per l'anno nuovo vanno rifatti (prova_176.insieme anni <anno>, prova_176.prova modelli <anno>), mai dentro l'anno.
 Uso: python3 -m stock.paper.notte_t5            (aggiunge solo le notti concluse, dopo INIZIO)
      python3 -m stock.paper.notte_t5 controllo 2026-12-08     (confronto con la ricerca su una notte gia' vista: non scrive niente)
 File: notte_t5.csv (una riga per notte e linea), notte_t5_titoli.csv (titoli e lati di ogni notte). Dati scaricati in ricerca/dati/paper_t5/ (fuori da git, si rifanno da soli)."""
@@ -24,7 +25,7 @@ from stock.ricerca.prova_175 import prova as T
 QUI = Path(__file__).parent; CART = Q.DATI / "paper_t5"; NY = ZoneInfo("America/New_York")
 INIZIO = pd.Timestamp("2026-12-24")                      # prima chiusura decisa: niente rendimenti prima (stock/VAULT.md)
 N, SEDUTE, SEDUTE_P1 = 25, 285, 32
-F_NOTTI, F_TITOLI, F_UNI = QUI / "notte_t5.csv", QUI / "notte_t5_titoli.csv", QUI / "universo_1500.csv"
+F_NOTTI, F_TITOLI, F_UNI, F_PRE = QUI / "notte_t5.csv", QUI / "notte_t5_titoli.csv", QUI / "universo_1500.csv", QUI / "non_prestabili.csv"
 GRUPPI = {"175-T5": "grandi", "176-T5-medie": "medie"}
 
 
@@ -94,6 +95,18 @@ def media(d, a, b, minimo):
     x = d[(d.m >= a) & (d.m <= b)]; x = x.assign(pv=x.vw.astype(float) * x.v).groupby("sim").agg(pv=("pv", "sum"), v=("v", "sum"), n=("v", "size")); x = x[x.n >= minimo]; return x.pv / x.v
 
 
+def non_prestabili(giorno, simboli, salva=True) -> set:
+    """Titoli che oggi Alpaca non da' in prestito facile. Se l'elenco non risponde vale l'ultimo salvato."""
+    try:
+        import requests
+        r = requests.get("https://paper-api.alpaca.markets/v2/assets", params=dict(status="active", asset_class="us_equity"), timeout=60); r.raise_for_status(); no = {x["symbol"] for x in r.json() if not x.get("easy_to_borrow")} & set(simboli)
+        if salva: pd.DataFrame({"giorno": f"{giorno:%Y-%m-%d}", "simbolo": sorted(no)}).to_csv(F_PRE, mode="a", header=not F_PRE.exists(), index=False)
+        return no
+    except Exception as e:                                # noqa: BLE001 - si va avanti con l'ultimo elenco e lo si dice
+        if not F_PRE.exists(): raise
+        d = pd.read_csv(F_PRE, dtype=str, keep_default_na=False); print("elenco dei prestabili non disponibile, uso quello del", d.giorno.max(), type(e).__name__); return set(d.simbolo[d.giorno == d.giorno.max()])
+
+
 def calendario(fine):
     j = chiedi("v2/stocks/bars", dict(symbols="SPY", timeframe="1Day", start="2025-06-01", end=fine, limit=10000, adjustment="all", feed="sip"))["bars"]["SPY"]; d = pd.DataFrame([(x["t"][:10], x["o"], x["c"]) for x in j], columns=["g", "Open", "Close"]); d["g"] = pd.to_datetime(d["g"]); return d.set_index("g")
 
@@ -101,11 +114,11 @@ def calendario(fine):
 CORTE = {pd.Timestamp(x) for x in ("2025-07-03", "2025-11-28", "2025-12-24", "2026-11-27", "2026-12-24", "2027-07-02", "2027-11-26", "2027-12-23")}   # chiusura alle 13:00
 
 
-def decidi(notti, adesso, modello=None):
+def decidi(notti, adesso, salva=True):
     """Titoli e rendimenti delle notti richieste (date della chiusura; la seduta dopo dev'essere gia' aperta)."""
     fine = _limite(adesso); spy = calendario(fine); cal = spy.index; ultime = [g for g in notti if g in cal and g != cal[-1]]
     if not ultime: return None
-    da = cal[max(0, cal.get_loc(min(ultime)) - SEDUTE)]; K = cal[(cal >= da)]; mesi = sorted({g.to_period("M").to_timestamp() for g in K[-(len(K[K >= min(ultime)]) + SEDUTE_P1):]}); U = {m: universo(m) for m in mesi}; out = []
+    da = cal[max(0, cal.get_loc(min(ultime)) - SEDUTE)]; K = cal[(cal >= da)]; mesi = sorted({g.to_period("M").to_timestamp() for g in K[-(len(K[K >= min(ultime)]) + SEDUTE_P1):]}); U = {m: universo(m, salva) for m in mesi}; out, tutti = [], []; no = non_prestabili(max(ultime), set(pd.concat(U.values()).simbolo), salva); dopo = dict(zip(cal[:-1], cal[1:]))
     for linea, gruppo in GRUPPI.items():
         u = pd.concat([x.iloc[:500] if gruppo == "grandi" else x.iloc[500:] for x in U.values()], ignore_index=True); S = sorted(set(u.simbolo)); D = giornaliere(S, da.strftime("%Y-%m-%d"), fine)
         P = {c: D["all"].pivot(index="ora", columns="simbolo", values=c).reindex(K) for c in ("Open", "Close", "Volume")}; G = D["raw"].pivot(index="ora", columns="simbolo", values="Close").reindex(index=K, columns=P["Close"].columns)
@@ -123,10 +136,13 @@ def decidi(notti, adesso, modello=None):
         Z["giu"] = pr(P1 / (A["ch"].shift(1) / A["k"]) - 1); Z["giu_r"] = posto(Z.giu); Z["prezzo"] = posto(Z.P1); q = {15: {}, 30: {}}
         for g in ultime: w = finestra(g, sorted(u.simbolo[u.mese == g.to_period("M").to_timestamp()]), "15:13", "15:29", g in CORTE); q[15][g], q[30][g] = media(w, 28, 29, 1), media(w, 13, 14, 1)
         for k in (15, 30): Z[f"q{k}"] = posto(pd.Series(-(Z.P1.to_numpy() / pr(pd.DataFrame(q[k]).T.reindex(columns=P["Close"].columns)) - 1), index=Z.index)).fillna(0)
-        Z["T5"] = 0.0
-        for a in Z.g.dt.year.unique(): L = modello or joblib.load(QUI / "modelli" / f"t5_{a}.joblib"); r = Z.g.dt.year == a; Z.loc[r, "T5"] = sum(m.predict(Z.loc[r, T.F].astype("float32")) for m in L) / 5
-        f = Q.posizioni(Z, Z.T5, N); f["linea"] = linea; f["r"] = f.lato * f.y.fillna(0) - Q.SEC - np.where(f.lato < 0, Q.PRESTITO / 360 * f.giorni, 0); f["dopo"] = f.g.map(dict(zip(cal[:-1], cal[1:]))); out.append(f)
-    return pd.concat(out, ignore_index=True)
+        Z["T5"] = Z["V2"] = 0.0
+        for a in Z.g.dt.year.unique():
+            r = Z.g.dt.year == a
+            for c, nome in (("T5", "t5"), ("V2", "v2")): L = joblib.load(QUI / "modelli" / f"{nome}_{a}.joblib"); Z.loc[r, c] = sum(m.predict(Z.loc[r, T.F].to_numpy("float32") if c == "V2" else Z.loc[r, T.F].astype("float32")) for m in L) / 5
+        Z.loc[Z.sim.isin(no), "giu"] = -1.0; tutti.append(Z.assign(gruppo=gruppo)); out.append(Q.posizioni(Z, Z.T5, N).assign(linea=linea, previsione=lambda x: x.T5))
+    W = pd.concat(tutti, ignore_index=True); out.append(Q.posizioni(W, W.V2, N).assign(linea="176-notte", previsione=lambda x: x.V2)); f = pd.concat(out, ignore_index=True)
+    f["r"] = f.lato * f.y.fillna(0) - Q.SEC - np.where(f.lato < 0, Q.PRESTITO / 360 * f.giorni, 0); f["dopo"] = f.g.map(dopo); return f
 
 
 def righe(f):
@@ -134,7 +150,8 @@ def righe(f):
     for g, x in f.groupby("g"):
         v = {}
         for l, y in x.groupby("linea"): v[l] = .5 * (y.r[y.lato > 0].mean() + y.r[y.lato < 0].mean()); R.append(dict(chiusura=g.date(), apertura=x.dopo.iloc[0].date(), linea=l, netto=v[l], lunghi=y.r[y.lato > 0].mean(), corti=y.r[y.lato < 0].mean(), titoli=len(y), senza_prezzo=int(y.y.isna().sum()), notte_spy=x.nspy.iloc[0]))
-        if len(v) == 2: R.append(dict(chiusura=g.date(), apertura=x.dopo.iloc[0].date(), linea="175-176-meta", netto=sum(v.values()) / 2, titoli=len(x), notte_spy=x.nspy.iloc[0]))
+        if {"175-T5", "176-T5-medie"} <= set(v): R.append(dict(chiusura=g.date(), apertura=x.dopo.iloc[0].date(), linea="175-176-meta", netto=(v["175-T5"] + v["176-T5-medie"]) / 2, titoli=100, notte_spy=x.nspy.iloc[0]))
+        if "176-notte" in v: R.append(dict(chiusura=g.date(), apertura=x.dopo.iloc[0].date(), linea="176-notte-1pb", netto=v["176-notte"] - 2e-4, titoli=50, notte_spy=x.nspy.iloc[0]))
     return pd.DataFrame(R)
 
 
@@ -142,18 +159,22 @@ def main(adesso=None):
     adesso = adesso or datetime.now(NY); fatte = set(pd.to_datetime(pd.read_csv(F_NOTTI).chiusura)) if F_NOTTI.exists() else set(); cal = calendario(_limite(adesso)).index; da_fare = [g for g in cal[:-1] if g >= INIZIO and g not in fatte]
     if cal[-1].date() == adesso.date() and (adesso.hour, adesso.minute) < (10, 5): da_fare = [g for g in da_fare if g != cal[-2]]          # l'asta d'apertura di oggi non e' ancora nei dati gratuiti
     if not da_fare: print("notte T5: nessuna notte nuova"); return
-    f = decidi(da_fare, adesso); r = righe(f); r.to_csv(F_NOTTI, mode="a", header=not F_NOTTI.exists(), index=False, float_format="%.8f"); f[["g", "linea", "sim", "lato", "T5", "P1", "ch", "y"]].to_csv(F_TITOLI, mode="a", header=not F_TITOLI.exists(), index=False, float_format="%.6f")
+    f = decidi(da_fare, adesso); r = righe(f); r.to_csv(F_NOTTI, mode="a", header=not F_NOTTI.exists(), index=False, float_format="%.8f"); f[["g", "linea", "sim", "lato", "previsione", "P1", "ch", "y"]].to_csv(F_TITOLI, mode="a", header=not F_TITOLI.exists(), index=False, float_format="%.6f")
     print(r.to_string())
 
 
 def controllo(g):
-    g = pd.Timestamp(g); f = decidi([g], datetime.now(NY)); print(righe(f).round(5).to_string())
+    g = pd.Timestamp(g); f = decidi([g], datetime.now(NY), salva=False); print(righe(f).round(5).to_string())
     for l, file in (("175-T5", "p175_chiuso_%d.parquet"), ("176-T5-medie", "p176_chiuso_%d.parquet")):
         p = Q.DATI / (file % g.year)
         if not p.exists(): print(l, "ricerca non disponibile"); continue
         Z = pd.read_parquet(p); Z = Z[Z.g == g]
         if "giu" not in Z: Z = Z.merge(pd.read_parquet(Q.DATI / "p172_chiuso.parquet"), on=["g", "sim"])
         a = Q.posizioni(Z, Z.T5, N).set_index("sim").lato; b = f[f.linea == l].set_index("sim").lato; print(l, "titoli uguali", int((a.reindex(b.index) == b).sum()), "su", len(b))
+    p = Q.DATI / f"p176_v2b_{g.year}.parquet"
+    if p.exists():
+        from stock.ricerca.prova_176.insieme import vietati
+        Z = pd.read_parquet(p); Z = Z[Z.g == g].copy(); Z.loc[Z.sim.isin(vietati()), "giu"] = -1.0; a = Q.posizioni(Z, Z.V2, N).set_index("sim").lato; b = f[f.linea == "176-notte"].set_index("sim").lato; print("176-notte titoli uguali", int((a.reindex(b.index) == b).sum()), "su", len(b))
 
 
 if __name__ == "__main__": controllo(sys.argv[2]) if len(sys.argv) > 2 else main()
