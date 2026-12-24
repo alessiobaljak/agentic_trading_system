@@ -65,6 +65,10 @@ CHIAVI_DEGLI_ALTRI = ("BINANCE_DEMO_API_KEY", "BINANCE_API_KEY")
 NESSUN_FILE = Path(os.devnull)                           # niente eventi: al primo demo si passa questo al posto dei loro file
 # F5 decide il lunedì alle 00:05 UTC: oltre 8 giorni e 2 ore il paper si è fermato (lo stesso valore del conto vero con F5)
 ETA_MASSIMA_DECISIONE_S = 8 * 86400 + 2 * 3600
+DECIDE_IL_LUNEDI = True                                  # C443: una decisione mai eseguita non passa alla settimana dopo
+# C445 (24 dicembre 2026): il paper non mette più del 50% su una moneta; oltre (con un punto di margine) è un errore del suo tetto, e il
+# controllo indipendente dei pesi rifiuta la decisione. Lo stesso numero della riga del conto vero (`conto_vero.STRATEGIE`)
+PESO_MASSIMO_MONETA = 0.51
 RIPARTENZA_DA_SOLA = True                                # dopo lo stop sul conto, il lunedì dopo (come il conto vero)
 
 
@@ -81,7 +85,8 @@ class DemoF5TC(demo.DemoG1):
     COMANDO_CHIUDI, COMANDO_RIPARTI = COMANDO_CHIUDI, COMANDO_RIPARTI
     INTERRUTTORE_DI_SERIE, FILE_CAPITALE_DI_SERIE = INTERRUTTORE, FILE_CAPITALE
     FILE_COMANDI_DI_SERIE = (FILE_CHIUDI, FILE_RIPARTI)
-    ETA_MASSIMA_DECISIONE_S = ETA_MASSIMA_DECISIONE_S
+    ETA_MASSIMA_DECISIONE_S, DECIDE_IL_LUNEDI = ETA_MASSIMA_DECISIONE_S, DECIDE_IL_LUNEDI
+    PESO_MASSIMO_MONETA = PESO_MASSIMO_MONETA
     RIPARTENZA_DA_SOLA = RIPARTENZA_DA_SOLA
     MANCA_CHIAVE = f"manca la chiave del secondo conto demo ({CHIAVE_ENV} e {SEGRETO_ENV} nel .env)"
     CHIAVE_ILLEGGIBILE = "chiave del secondo conto demo non leggibile"

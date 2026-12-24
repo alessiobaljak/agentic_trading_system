@@ -156,7 +156,7 @@ export default function ComandiContoVero({ stato, spento, dati }: {
             </p>
             <div className="cr-pulsanti">
               <button className="btn" onClick={() => setAperto(null)}>Annulla</button>
-              <button className="btn btn-primary" onClick={() => scrivi(
+              <button className="btn btn-primary" disabled={!puoApprovare} onClick={() => scrivi(
                 [['commands/conto_vero_versione_approvata', { commit: inEsecuzione, ora: serverTimestamp() }]],
                 `Versione ${corto(inEsecuzione)} approvata: il bot la legge entro ${attesa}`,
               )}>
@@ -200,7 +200,7 @@ export default function ComandiContoVero({ stato, spento, dati }: {
             {confermato ? (
               <p className="cr-riga cr-esito attesa">
                 <span aria-hidden="true">…</span> Riparti confermato: il bot lo esegue entro un minuto, se il conto è vuoto e sopra il
-                65% del capitale; poi riapre alla prossima decisione {dellaStrategia} (il lunedì a mezzanotte UTC).
+                65% del capitale; poi riapre alla prossima decisione {dellaStrategia} (a mezzanotte UTC del giorno in cui decide).
               </p>
             ) : !richiesto ? (
               <button className="btn" disabled={spento || !codice}
@@ -211,7 +211,7 @@ export default function ComandiContoVero({ stato, spento, dati }: {
               <div className="cr-conferma" role="alertdialog" aria-label="conferma riparti del conto vero">
                 <p className="cr-riga" style={{ margin: 0 }}>
                   Passo 2 di 2. Confermi? Il conto vero fermo dal {oraItaliana(fermo.ora)} riparte e <b>riapre le posizioni con soldi
-                  veri</b> alla prossima decisione {dellaStrategia} (il lunedì a mezzanotte UTC, verso le 00:10).
+                  veri</b> alla prossima decisione {dellaStrategia} (a mezzanotte UTC del giorno in cui decide, verso le 00:10).
                 </p>
                 <div className="cr-pulsanti">
                   <button className="btn" onClick={() => scrivi(

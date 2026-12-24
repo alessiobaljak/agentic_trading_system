@@ -72,7 +72,7 @@ export const STRATEGIE: DefStrategia[] = [
   {
     ramo: 'conto_vero', pagina: 'contovero', breve: 'Conto vero', nome: 'Conto vero', tipo: 'vero', base: 'capitale_iniziale', colore: 'var(--serie-7)',
     primoGiornoDallaBase: true, unita: 'USDT',
-    descrizione: 'La strategia scelta da te con soldi veri sul conto di Binance, con tutto il saldo dei future letto da Binance, senza tetto. Quale strategia è, lo dice il bot nella riga «Strategia» qui sotto.',
+    descrizione: 'La strategia scelta da te con soldi veri sul conto di Binance, con tutto il saldo dei future letto da Binance, senza tetto. Quale strategia è, lo dice il bot nella scheda del conto vero, riga «Strategia».',
   },
   {
     ramo: 'paper_g1', pagina: 'g1', breve: 'G1', nome: 'G1', tipo: 'paper', base: 'capitale', colore: 'var(--serie-1)', primoGiornoDallaBase: false,

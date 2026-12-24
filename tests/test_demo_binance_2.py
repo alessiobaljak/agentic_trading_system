@@ -129,8 +129,9 @@ def test_file_rami_interruttori_e_comandi_suoi():
     assert d.acceso() is False and d.capitale_voluto() is None
     # i limiti del primo demo, la settimana di F5 del conto vero
     assert (d.STOP_CONTO, d.PAVIMENTO_RIPARTI, d.SOMMA_PESI_MASSIMA, d.PESO_MASSIMO_MONETA, d.CAPITALE_MASSIMO, d.LEVA) == (
-        g.STOP_CONTO, g.PAVIMENTO_RIPARTI, g.SOMMA_PESI_MASSIMA, g.PESO_MASSIMO_MONETA, g.CAPITALE_MASSIMO, g.LEVA) == (
-        0.35, 0.65, 3.5, 0.90, 10_000.0, 5)
+        g.STOP_CONTO, g.PAVIMENTO_RIPARTI, g.SOMMA_PESI_MASSIMA, 0.51, g.CAPITALE_MASSIMO, g.LEVA) == (
+        0.35, 0.65, 3.5, 0.51, 10_000.0, 5) and g.PESO_MASSIMO_MONETA == 0.90            # C445: il tetto al 50% del suo paper
+    assert d.DECIDE_IL_LUNEDI is True and g.DECIDE_IL_LUNEDI is False                      # C443
     assert d.ETA_MASSIMA_DECISIONE_S == cv.STRATEGIE["F5"]["eta_s"] == 8 * 86400 + 2 * 3600
     # il primo demo non cambia
     assert (dm.DemoG1.NOME, dm.DemoG1.STRATEGIA, dm.DemoG1.ETA_MASSIMA_DECISIONE_S) == ("demo_binance", "G1", 26 * 3600)
@@ -206,6 +207,26 @@ def test_una_decisione_di_9_giorni_fa_non_si_esegue(tmp_path):
     d.tick(_giorno(M0 + 9, 13))
     assert d.carica()["ultimo_giorno"] == M1 and len(_limiti(finto)) == 2
     assert fb.get_rtdb("/demo_binance_2/allarmi/decisione_g1") is None
+
+
+def test_c443_una_decisione_mai_eseguita_non_passa_al_lunedi_dopo(tmp_path):
+    """C443 (24 dicembre 2026), prova V7 del revisore: il conto si sblocca il lunedì alle 00:03, prima che il paper decida. La decisione
+    di sette giorni prima non si esegue (sarebbero due ribilanci in un'ora); quella nuova sì. La domenica alle 23:59 si esegue ancora."""
+    d, fb, finto = _demo2(tmp_path)
+    d.tick(M1 * 86400.0 + 200)                          # lunedì 28 alle 00:03: nel file la decisione del 21, mai eseguita
+    assert _post(finto) == [] and not d.carica().get("ultimo_giorno")
+    allarme = fb.get_rtdb("/demo_binance_2/allarmi/decisione_g1")
+    assert "non è mai stata eseguita" in allarme["testo"] and "2026-12-21" in allarme["testo"]
+    _decisione(tmp_path, M1)
+    d.tick(_giorno(M1))
+    assert d.carica()["ultimo_giorno"] == M1 and len(_limiti(finto)) == 2
+    assert fb.get_rtdb("/demo_binance_2/allarmi/decisione_g1") is None
+
+
+def test_c443_la_domenica_sera_la_decisione_della_settimana_si_esegue(tmp_path):
+    d, fb, finto = _demo2(tmp_path)
+    d.tick(M1 * 86400.0 - 60)                           # domenica 27 alle 23:59: «la settimana non si salta mai»
+    assert d.carica()["ultimo_giorno"] == M0 and len(_limiti(finto)) == 2
 
 
 def test_la_decisione_vale_la_settimana_e_il_lunedi_dopo_si_ribilancia(tmp_path):

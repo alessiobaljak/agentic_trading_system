@@ -2043,6 +2043,16 @@ def test_la_dashboard_scrive_gli_stessi_comandi_che_il_bot_legge():
     # C441 (23 dicembre 2026): la strategia la dice il bot, si vede prima di approvare e senza non si approva; nessun nome scritto a mano
     assert "versione?.strategia" in comandi and "!!versione?.strategia && versione?.pulito" in comandi
     assert "La strategia che manderà gli ordini è <b>{strategia}</b>" in comandi and "decisione di F5" not in comandi
+    # C446 (24 dicembre 2026): anche il «sì» della conferma si spegne se intanto non si può più approvare; il giorno della decisione non è
+    # scritto a mano; «Chiudi tutto» e «Tieni fermo» dipendono solo da `spento`, mai dalla strategia o dalla versione
+    assert 'className="btn btn-primary" disabled={!puoApprovare}' in comandi and "il lunedì a mezzanotte" not in comandi
+    chiudi = [m.start() for m in re.finditer(re.escape(f"'{cv.COMANDO_CHIUDI.lstrip('/')}'"), comandi)]
+    assert len(chiudi) == 2
+    for i in chiudi:                                   # il pulsante che scrive il comando: dall'ultimo «<button» fino a qui
+        pulsante = comandi[comandi.rindex("<button", 0, i):i]
+        assert "disabled={spento}" in pulsante, pulsante
+    apre = comandi[comandi.rindex("<button", 0, comandi.index("setAperto('chiudi')")):]
+    assert apre.startswith('<button className="btn btn-danger" disabled={spento} ')
 
 
 def test_i_pulsanti_dei_due_conti_demo_scrivono_i_comandi_che_il_bot_legge():
