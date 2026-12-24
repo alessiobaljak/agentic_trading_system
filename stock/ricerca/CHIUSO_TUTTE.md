@@ -139,3 +139,7 @@ se la famiglia merita altro lavoro, non a promuovere.
 Versione fissata prima di aprire: segnale **A** (posto di «oggi» più posto della notte a 252 sedute), 25 titoli per lato, niente vendite allo scoperto sotto −7%, decisione alle 15:45, aste ufficiali. Sviluppo (28/11/2016-31/12/2024): 19,5% l'anno oltre gli interessi a leva 1, Sharpe 2,48, t 7,0, giorni buoni 57,6%,
 mesi 69,4%, discesa −6,7%, ogni anno in guadagno (2019 +0,4%). Lettura scritta nelle regole: in guadagno in tutti e due gli anni, t almeno 1,5, giorni buoni almeno 52,6%; a leva 2 più dello SPY degli stessi giorni con discesa non superiore. **Non del tutto pulito**: la 13 (metà del segnale) è già stata vista nel 2025-2026
 (23,5% l'anno); «oggi» mai.
+
+## Prova 175 (24 dicembre 2026, segnale semplice più alberi): aperta dalla sessione con le parole del proprietario del 24/12
+Versione fissata prima: **A+T5**, 25 per lato. Sviluppo 2018-2024: 22,7% l'anno oltre gli interessi, Sharpe 2,63, t 6,9, giorni buoni 57,9%, mesi 72,6%, discesa −6,9%, ogni anno in guadagno (minimo 2019 +4,3%). Lettura: come la 172 (tutti e due gli anni in guadagno, t almeno 1,5, giorni buoni almeno 52,9%). **Non pulito per intero**: il segnale A
+è già stato letto oggi con la 172 (metà del punteggio) e ha dato 0,47 di Sharpe; il modello no.

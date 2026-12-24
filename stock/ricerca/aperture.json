@@ -361,5 +361,10 @@
   "motivo": "versione A|25 al rialzo e al ribasso, senza corti sotto -7%, scelta con la regola scritta (B15, B30 e C non battono A di 0,7 di t)",
   "data": "2026-12-24T06:58:38.180935+00:00",
   "decisione": "«se devi aprire il vault 2025 e 2026 fallo da solo» (il proprietario, 24 dicembre 2026)"
+ },
+ "175": {
+  "motivo": "V0 A+T5, 25 per lato, senza corti sotto -7%, fissata nelle regole prima del calcolo; sviluppo t 6,9 e ogni anno in guadagno",
+  "data": "2026-12-24T07:03:16.585422+00:00",
+  "decisione": "«se devi aprire il vault 2025 e 2026 fallo da solo» (il proprietario, 24 dicembre 2026)"
  }
 }
