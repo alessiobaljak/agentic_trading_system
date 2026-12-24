@@ -1,0 +1,11 @@
+,0
+posizioni,88050
+notti,1761
+con barre utili (non escluse),83454
+quota con scambi fuori orario %,81.66609880749574
+primo giorno boats,2024-09-13
+simboli senza file giornalieri,1046
+escluse: prezzo lontano o senza barra delle 15:55,374
+escluse: senza barre,3843
+escluse: stacco,379
+controllo dati: scarto mediano fra ultima barra e mossa all'apertura %,0.49947171261164325

@@ -199,6 +199,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 179 | Lunedì comprare le azioni calme e vendere le agitate, venerdì al contrario, solo di giorno | no | E (−1,4% l'anno da sola, 3 anni buoni su 8) | non aperto |
 | 180 | Uno SPY intero e sopra la notte fra azioni | no (la notte da sola fa meglio) | misura su periodi già visti | rende di più (26,8% contro 11,9%) ma scende di più (−20,6% contro −18,8%) |
 | 181 | Il modello della notte, ma tenendo le azioni 5 giorni | no | E (−2,6% l'anno, 2 anni buoni su 7) | non aperto |
+| 182 | Lo stop di notte sulla strategia di notte | no | E (toglie più di un terzo del guadagno, discesa uguale) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
