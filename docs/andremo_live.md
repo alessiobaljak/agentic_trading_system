@@ -1695,3 +1695,4 @@ risalgono.
 * 23 dicembre, giro delle 16:17: raccolta e controlli in avanti fatti, niente di nuovo; test, monitor e stato guardati. Risposta al proprietario: nessuna strategia promossa per sbaglio sui demo; nel paper quattro non avevano superato tutto (G1 tendenza, a metà, G11, eventi).
 * 23 dicembre, giro delle 20:17: raccolta e controlli in avanti fatti; test di GitHub verdi (7fa7daa); monitor e stato lanciati. Scout: idea 308 → prova 298 (comprare la moneta che sale forte contro chi è venduto e sta pagando), regole committate (c5ee243), verifica in corso; idea 309 in coda.
 * 23 dicembre sera: **prova 298 no** (la moneta che sale forte contro chi è venduto): +0,42% netto a evento da sola, ma solo +0,07% togliendo il Bitcoin. **Capito oggi**: dentro la giornata continua il rialzo del mercato, non la chiusura forzata di chi è venduto sulla singola moneta.
+* 24 dicembre, giro delle 00:17: raccolta e controlli in avanti fatti, test, monitor e stato guardati.
