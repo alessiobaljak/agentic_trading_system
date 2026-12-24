@@ -4,6 +4,10 @@ Una lista sola, corta, con quello che sblocca ogni passo (4 dicembre 2026, punto
 sessione la tiene aggiornata e la mette davanti al proprietario quando blocca il lavoro e nel riepilogo del lunedì. Mai segreti qui:
 chiavi e identificativi si danno solo nel modulo sicuro dell'ambiente o si mettono solo sulla macchina, mai in chat.
 
+## La dashboard che si blocca per troppe pubblicazioni (24 dicembre)
+* **Un ok e un passo su Vercel** (2 minuti): oggi ogni salvataggio, anche della ricerca, conta come una pubblicazione, e superato il tetto del giorno Vercel si ferma per 24 ore. Proposta: un ramo a parte, `dashboard`, che si
+  aggiorna da solo soltanto quando cambia la dashboard. Dopo il suo ok la sessione lo prepara; lui cambia un campo su Vercel (Settings → Git → Production Branch). Sblocca: niente più blocchi (backlog P51).
+
 ## Scelte sulle strategie (19 dicembre)
 * **Il riavvio del 18 dicembre alle 06:10 UTC**: il bot è stato riavviato senza una richiesta nel canale (commit `0db259e`), e con lui sono
   partite correzioni che aspettavano il suo ok. Serve sapere se l'ha fatto lui. Sblocca: il registro delle revisioni («in funzione» o

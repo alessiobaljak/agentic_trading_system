@@ -1118,6 +1118,10 @@ dicembre dopo le 21:00 UTC controllare che una pubblicazione nuova parta (un pus
 valutare come ridurre i push che arrivano a Vercel (per esempio pubblicare solo da un branch della dashboard, o meno merge con le risposte della macchina).
 **20 dicembre, 06:55 UTC**: pubblicata (e3a42ed); il blocco era già finito. I commit che non toccano `dashboard/` sono «Canceled by Ignored Build Step»
 (contano comunque fra le pubblicazioni del giorno? da capire se il blocco torna).
+**24 dicembre, 08:15 UTC: il blocco è tornato** («Deployment rate limited — retry in 24 hours» dalle 08:15; ultima pubblicazione riuscita 3c99f7d alle 06:05). Ogni spinta conta, anche quelle che non toccano `dashboard/`: in
+24 ore circa 110 salvataggi sul ramo, solo 23 con `dashboard/`. **Proposta (serve l'ok del proprietario, tocca la regola «un solo branch» e un passo suo su Vercel)**: un ramo `dashboard` che GitHub aggiorna da solo soltanto
+quando cambia `dashboard/`; su Vercel, Settings → Git → Production Branch = `dashboard`; in `dashboard/vercel.json` le pubblicazioni spente sul ramo di lavoro (`git.deploymentEnabled`). Le pubblicazioni scendono a circa 20 al giorno.
+Dopo: leggere i giorni del paper delle azioni direttamente dal repository, senza una pubblicazione al giorno.
 
 ### P50. G1 con la tendenza nel paper: i punti aperti della revisione del 19 dicembre 2026 (`reviews/reports/2026-12-19-paper-g1-tendenza.md`)
 Approvato in due giri (C401 giro lungo, C402 confronto non alla pari e C407 chiusi: G1T e G1TM partono dalla decisione di G1, circa +35 secondi a
