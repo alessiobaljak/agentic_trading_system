@@ -7,7 +7,7 @@ import type { Giorni } from '../comuni';
 
 /**
  * I dati delle azioni su Firebase (`/azioni`), scritti dal servizio sulla macchina (stock/servizio/servizio_azioni.py) ogni 5 minuti: li
- * usano la riga di stato in cima a ogni pagina (Stato.tsx) e la pagina «Conto demo» (ContoDemo.tsx).
+ * usano la riga di stato in cima a ogni pagina (Stato.tsx) e le pagine «Strategie» e «Dettagli» (elenco.ts).
  */
 export interface Posizione { simbolo?: string; quantita?: number | null; lato?: string; valore?: number | null; prezzo_medio?: number | null; guadagno?: number | null }
 export interface OrdineDemo { simbolo?: string; lato?: string; tipo?: string; quantita?: number | null; eseguita?: number | null; prezzo_medio?: number | null; stato?: string; creato?: string; strategia?: string | null }
@@ -21,6 +21,8 @@ export interface StatoVix {
   giorno?: string; ora?: number; nota?: string; giorno_segnale?: string; vix?: number; premio?: number; acceso?: boolean;
   fonte_vix?: string; valore_conto?: number; prezzo_riferimento?: number; quote_attuali?: number;
   ordine?: { lato?: string; quantita?: number; stato?: string } | null;
+  /** la cassa da 10.000 $ della regola: soldi con cui è entrata, quote e prezzo medio */
+  cassa?: { cassa?: number; iniziale?: number; nata?: string; fase?: string; quote?: number; prezzo_medio?: number | null; valore?: number } | null;
 }
 export interface Azioni {
   battito?: number; soglia_battito_s?: number; demo?: Demo; demo_giorni?: Giorni;
@@ -38,10 +40,3 @@ export function useAzioni(): { dati: Azioni | null; arrivato: boolean } {
   }, []);
   return { dati, arrivato };
 }
-
-/** Il colore di ogni prova, fisso (segue la prova, non l'ordine in pagina); gli stessi token delle strategie crypto. */
-const COLORI: Record<number, string> = {
-  34: 'var(--serie-1)', 20: 'var(--serie-2)', 50: 'var(--serie-3)', 56: 'var(--serie-4)', 88: 'var(--serie-5)', 96: 'var(--serie-6)',
-  13: 'var(--serie-7)', 116: 'var(--serie-8)', 153: 'var(--serie-9)', 35: 'var(--serie-10)', 60: 'var(--serie-11)', 61: 'var(--serie-12)',
-};
-export const coloreDi = (numero: number) => COLORI[numero] ?? 'var(--text-faint)';

@@ -42,6 +42,7 @@ export default function Profitto({ def, dati }: { def: DefStrategia; dati: DatiP
   if (righe.length < 2) {
     return <p className="cr-sotto">Un solo giorno registrato: la curva si disegna da domani.</p>;
   }
+  const conEsposizione = righe.some((r) => esposizione(def.ramo, r.giorno) != null);   // niente colonna vuota per gli eventi e le azioni
   return (
     <>
       <div className="cr-grafico" style={{ height: 220 }}>
@@ -83,7 +84,8 @@ export default function Profitto({ def, dati }: { def: DefStrategia; dati: DatiP
         <div className="cr-scorre">
           <table className="cr-tabella">
             <thead>
-              <tr><th>Giorno</th><th>Del giorno</th><th>In soldi, del giorno</th><th>Le posizioni, del giorno (stima)</th>
+              <tr><th>Giorno</th><th>Del giorno</th><th>In soldi, del giorno</th>
+                {conEsposizione && <th>Le posizioni, del giorno (stima)</th>}
                 <th>{dati.dalCapitale ? 'Dalla partenza' : "Dall'inizio del periodo"}</th><th>Valore</th></tr>
             </thead>
             <tbody>
@@ -96,8 +98,8 @@ export default function Profitto({ def, dati }: { def: DefStrategia; dati: DatiP
                   <td>{giornoBreve(r.giorno)}{r.partenza ? (dati.dalCapitale ? ' (partenza)' : ' (inizio del periodo)') : r.inCorso ? ' (oggi)' : ''}</td>
                   <td>{prima && prima.valore ? pct(r.valore / prima.valore - 1) : '—'}</td>
                   <td>{prima ? segno(r.valore - prima.valore, def.unita) : '—'}</td>
-                  <td>{prima && prima.valore && esposizione(def.ramo, r.giorno)
-                    ? pct((r.valore / prima.valore - 1) / (esposizione(def.ramo, r.giorno) as number)) : '—'}</td>
+                  {conEsposizione && <td>{prima && prima.valore && esposizione(def.ramo, r.giorno)
+                    ? pct((r.valore / prima.valore - 1) / (esposizione(def.ramo, r.giorno) as number)) : '—'}</td>}
                   <td>{pct(r.p)} ({segno(r.guadagno, def.unita)})</td>
                   <td>{soldi(r.valore, def.unita)}</td>
                 </tr>

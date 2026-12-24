@@ -1,5 +1,6 @@
 'use client';
 
+import type { ReactNode } from 'react';
 import type { MesePerMese as DatiMesi } from '../../lib/dettagli';
 import { giornoBreve } from '../../lib/strategie';
 
@@ -29,7 +30,15 @@ function dollari(a: number): string {
     : Math.round(a).toLocaleString('it-IT', { useGrouping: 'always' } as unknown as Intl.NumberFormatOptions);
 }
 
-export default function MesePerMese({ dati }: { dati: DatiMesi }) {
+export default function MesePerMese({ dati, pieno = [PIENO_SU, PIENO_GIU], chi = 'bot', avviso }: {
+  dati: DatiMesi;
+  /** da quale guadagno e da quale perdita il colore è pieno (le azioni si muovono meno delle crypto) */
+  pieno?: [number, number];
+  /** chi fa i giorni veri: «giorni veri del bot», «giorni veri del demo» */
+  chi?: string;
+  /** la frase sulle cifre grandi, che vale solo per le crypto */
+  avviso?: ReactNode;
+}) {
   const { anni, mesi, perAnno, primoVero } = dati;
   // il portafoglio a fine mese partendo da 10.000; in fondo quello a fine anno
   const saldo: Record<string, number> = {};
@@ -69,7 +78,7 @@ export default function MesePerMese({ dati }: { dati: DatiMesi }) {
               {anni.map((a) => {
                 const x = mesi[chiave(a, m)];
                 if (!x) return <td key={a} className="vuoto" />;
-                const forza = Math.round(100 * Math.min(1, Math.abs(x.r) / (x.r >= 0 ? PIENO_SU : PIENO_GIU)));
+                const forza = Math.round(100 * Math.min(1, Math.abs(x.r) / (x.r >= 0 ? pieno[0] : pieno[1])));
                 return (
                   <td key={a} className={`${forza >= 85 ? 'forte' : ''}${x.delBot ? ' del-bot' : ''}`}
                     style={{ background: `color-mix(in srgb, var(--mese-${x.r >= 0 ? 'su' : 'giu'}) ${forza}%, var(--mese-zero))` }}>
@@ -91,14 +100,14 @@ export default function MesePerMese({ dati }: { dati: DatiMesi }) {
       </table>
       <p className="cr-sotto cr-mesi-nota">
         {primoVero ? (
-          <><span className="cr-mesi-cornice" aria-hidden="true" /> Con la cornice: ci sono giorni veri del bot, dal {giornoBreve(primoVero)}. Gli altri mesi
+          <><span className="cr-mesi-cornice" aria-hidden="true" /> Con la cornice: ci sono giorni veri del {chi}, dal {giornoBreve(primoVero)}. Gli altri mesi
             sono un <b>calcolo sul passato</b>, non soldi guadagnati.</>
-        ) : <>Tutto <b>calcolo sul passato</b>: il bot non ha ancora numeri suoi.</>}{' '}
+        ) : <>Tutto <b>calcolo sul passato</b>: il {chi} non ha ancora numeri suoi.</>}{' '}
         * Mese non intero.
       </p>
       <p className="cr-sotto cr-mesi-nota">
-        Sotto ogni percentuale c&apos;è il <b>valore del portafoglio a fine mese</b> in dollari, partendo da 10.000 a gennaio 2021. Le cifre molto
-        grandi non sono realistiche: con tanti soldi i tuoi stessi ordini muoverebbero il prezzo.
+        Sotto ogni percentuale c&apos;è il <b>valore del portafoglio a fine mese</b> in dollari, partendo da 10.000 a gennaio 2021.{' '}
+        {avviso ?? 'Le cifre molto grandi non sono realistiche: con tanti soldi i tuoi stessi ordini muoverebbero il prezzo.'}
       </p>
     </>
   );

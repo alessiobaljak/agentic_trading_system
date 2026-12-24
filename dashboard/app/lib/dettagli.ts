@@ -24,7 +24,7 @@ import { limitToLast, onValue, orderByKey, query, ref } from 'firebase/database'
 import storicoMesi from '../data/storico_mesi.json';
 import { getRtdb } from './firebase';
 import {
-  rendimentiGiornalieri, serieConOggi, spostaGiorno, type Confronto, type DatiRamo, type DefStrategia, type Giorni, type Periodo,
+  rendimentiGiornalieri, serieConOggi, ferialePrima, spostaGiorno, type Confronto, type DatiRamo, type DefStrategia, type Giorni, type Periodo,
   type StatoRamo,
 } from './strategie';
 
@@ -215,7 +215,7 @@ export function profittoNelPeriodo(def: DefStrategia, d: DatiRamo, oggi: string 
   const dalCapitale = !(base > 0);
   if (dalCapitale) {
     if (capitale > 0) {
-      dal = spostaGiorno(date[0], -1);
+      dal = def.borsa ? ferialePrima(date[0]) : spostaGiorno(date[0], -1);
       base = capitale;
     } else {
       dal = date[0];
@@ -236,7 +236,7 @@ export function profittoNelPeriodo(def: DefStrategia, d: DatiRamo, oggi: string 
 export function risultatiGiornalieri(def: DefStrategia, d: DatiRamo, oggi: string | null, n = 30): GiornoRisultato[] {
   const serie = serieConOggi(d);
   const base = Number(d.stato?.[def.base] ?? 0);
-  const r = rendimentiGiornalieri(serie, def.primoGiornoDallaBase && base > 0 ? base : null);
+  const r = rendimentiGiornalieri(serie, def.primoGiornoDallaBase && base > 0 ? base : null, def.borsa);
   return Object.keys(r).sort().slice(-n).map((g) => ({ giorno: g, r: r[g], valore: serie[g], inCorso: g === oggi }));
 }
 
@@ -260,19 +260,20 @@ export interface MesePerMese {
   primoVero: string | null;
 }
 
-interface Storico { dal: string; al: string; mesi: Record<string, number>; giorni: Record<string, number> }
+export interface Storico { dal: string; al: string; mesi: Record<string, number>; giorni: Record<string, number> }
 
 /**
  * Il guadagno di ogni mese dal 2021 (il proprietario, 23 dicembre 2026: «per ogni strategia in paper o demo [...] una visualizzazione come
  * l'immagine che mi hai creato»). Prima della partenza nel bot è un calcolo sul passato (`app/data/storico_mesi.json`, scritto da
  * research/miglioramenti/misure_f5/mesi_dashboard.py: i mesi fino a settembre 2026 e i giorni dal 1° ottobre); dal primo giorno vero in poi
- * contano solo i numeri del bot. Un conto demo usa il passato della strategia che segue.
+ * contano solo i numeri del bot. Un conto demo usa il passato della strategia che segue. Le azioni passano il loro passato in `tutte`
+ * (`app/data/azioni_mesi.json`).
  */
-export function mesiDellaStrategia(def: DefStrategia, d: DatiRamo, oggi: string | null): MesePerMese | null {
-  const tutte = storicoMesi.strategie as unknown as Record<string, Storico | undefined>;
+export function mesiDellaStrategia(def: DefStrategia, d: DatiRamo, oggi: string | null,
+  tutte = storicoMesi.strategie as unknown as Record<string, Storico | undefined>): MesePerMese | null {
   const passato = tutte[def.tipo === 'demo' ? def.segue ?? def.ramo : def.ramo];
   const base = Number(d.stato?.[def.base] ?? 0);
-  const veri = rendimentiGiornalieri(serieConOggi(d), def.primoGiornoDallaBase && base > 0 ? base : null);
+  const veri = rendimentiGiornalieri(serieConOggi(d), def.primoGiornoDallaBase && base > 0 ? base : null, def.borsa);
   const giorniVeri = Object.keys(veri).sort();
   const primoVero = giorniVeri[0] ?? null;
   const fattore: Record<string, number> = {};

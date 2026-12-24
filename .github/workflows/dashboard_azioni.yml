@@ -1,0 +1,39 @@
+name: dashboard-azioni
+
+# I numeri giorno per giorno delle azioni per la dashboard (24 dicembre 2026, «stock deve essere speculare a crypto»): a ogni cambio del
+# paper delle azioni o del giornale del secondo demo si riscrive dashboard/app/data/azioni_giorni.json, e la Plancia si aggiorna da sola.
+# Nessun segreto, nessuna rete: legge e scrive solo file del repository (dashboard/strumenti/azioni_dati.py, solo libreria standard).
+on:
+  push:
+    branches: ["claude/brave-albattani-1b12fv"]
+    paths: ["stock/paper/paper_60_61.csv", "stock/demo2/giornale.csv", "dashboard/strumenti/azioni_dati.py"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dashboard-azioni
+  cancel-in-progress: false
+
+jobs:
+  dati:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/brave-albattani-1b12fv
+      - run: python3 dashboard/strumenti/azioni_dati.py
+      - name: Salva se è cambiato
+        run: |
+          git config user.name "Claude"
+          git config user.email "noreply@anthropic.com"
+          git add dashboard/app/data/azioni_giorni.json
+          if git diff --cached --quiet; then echo "nessun cambiamento"; exit 0; fi
+          git commit -m "dashboard: i giorni nuovi delle azioni (automatico)"
+          for i in 1 2 3 4; do
+            git pull --rebase origin claude/brave-albattani-1b12fv && git push origin HEAD:claude/brave-albattani-1b12fv && exit 0
+            sleep $((i * 5))
+          done
+          exit 1

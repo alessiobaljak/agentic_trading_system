@@ -50,16 +50,17 @@ function creaAzioni(adesso: number, oggi0: number, normale: () => number): Alber
   return {
     battito: adesso - 300,
     soglia_battito_s: 6 * 3600,
-    // il conto demo di Alpaca come lo scrive stock/servizio/servizio_azioni.py (pagina «Conto demo», components/stock/ContoDemo.tsx)
+    // il primo conto demo di Alpaca (circa 30.000 $) come lo scrive stock/servizio/servizio_azioni.py; la regola sul VIX ne usa 10.000
     demo: {
-      fonte: 'Alpaca, conto demo', aggiornato: adesso - 200, valuta: 'USD', valore: ultimo(a), contanti: 812.4, mercato_aperto: false,
+      fonte: 'Alpaca, conto demo', aggiornato: adesso - 200, valuta: 'USD', valore: 30_180.4, contanti: 20_812.4, mercato_aperto: false,
       prossima_apertura: new Date((adesso + 40_000) * 1000).toISOString(), prossima_chiusura: new Date((adesso + 64_000) * 1000).toISOString(),
-      posizioni: { SPY: { simbolo: 'SPY', quantita: 13.71, lato: 'long', valore: 9979.2, prezzo_medio: 721.3, guadagno: 90.1 } },
-      ordini_oggi: { uno: { simbolo: 'SPY', lato: 'buy', tipo: 'market', quantita: 13.71, eseguita: 13.71, prezzo_medio: 721.3, stato: 'filled', creato: new Date((adesso - 9000) * 1000).toISOString() } },
+      posizioni: { SPY: { simbolo: 'SPY', quantita: 13, lato: 'long', valore: 9_523.8, prezzo_medio: 721.3, guadagno: 146.9 } },
+      ordini_oggi: { uno: { simbolo: 'SPY', lato: 'buy', tipo: 'market', quantita: 13, eseguita: 13, prezzo_medio: 721.3, stato: 'filled', creato: new Date((adesso - 9000) * 1000).toISOString() } },
     },
-    demo_giorni: a,
+    demo_giorni: Object.fromEntries(borsa.slice(-6).map((g, i) => [g, 30_033.5 + [0, 60, -45, 110, 82, 146.9][i]])),
     strategie: {
-      vix_premio: { giorno: borsa[borsa.length - 1], ora: adesso - 9000, giorno_segnale: borsa[borsa.length - 2], vix: 16.42, premio: 3.1, acceso: true, fonte_vix: 'CBOE', quote_attuali: 13.71 },
+      vix_premio: { giorno: borsa[borsa.length - 1], ora: adesso - 9000, giorno_segnale: borsa[borsa.length - 2], vix: 16.42, premio: 3.1, acceso: true, fonte_vix: 'CBOE', quote_attuali: 13,
+        cassa: { cassa: 10_000, iniziale: 10_000, nata: borsa[borsa.length - 6], fase: 'normale', quote: 13, prezzo_medio: 721.3, valore: 10_146.9 } },
       momentum_ch: {
         nome: 'Momentum svizzero', descrizione: 'Compra le azioni dello SMI salite di più negli ultimi 6 mesi; cambia ogni mese.',
         tipo: 'demo', ordine: 1, valuta: 'CHF', capitale: 10_000, valore: ultimo(a), rendimento: ultimo(a) / 10_000 - 1,

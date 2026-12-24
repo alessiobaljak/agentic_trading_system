@@ -35,6 +35,13 @@ export function spostaGiorno(g: string, n: number): string {
   return new Date(t).toISOString().slice(0, 10);
 }
 
+/** Il giorno di settimana prima (le azioni: sabato e domenica la borsa è chiusa; le feste non contano). */
+export function ferialePrima(g: string): string {
+  let x = spostaGiorno(g, -1);
+  while ([0, 6].includes(new Date(`${x}T12:00:00Z`).getUTCDay())) x = spostaGiorno(x, -1);
+  return x;
+}
+
 const MESI = ['gen', 'feb', 'mar', 'apr', 'mag', 'giu', 'lug', 'ago', 'set', 'ott', 'nov', 'dic'];
 /** '2026-11-10' → '10 nov' */
 export function giornoBreve(g: string | null | undefined): string {
@@ -204,8 +211,9 @@ export function curveA100(serie: Record<string, Giorni>, accese: string[], dal?:
   return { base, righe, senzaDati };
 }
 
-/** I rendimenti di ogni giorno di una serie, solo fra due giorni di calendario consecutivi (più il primo dalla base, se data). */
-export function rendimentiGiornalieri(g: Giorni, basePrimoGiorno: number | null): Record<string, number> {
+/** I rendimenti di ogni giorno di una serie, solo fra due giorni di calendario consecutivi (più il primo dalla base, se data). Con `borsa`
+ *  (le azioni) ogni valore si confronta con quello registrato prima, qualunque sia: fra venerdì e lunedì la borsa è chiusa. */
+export function rendimentiGiornalieri(g: Giorni, basePrimoGiorno: number | null, borsa = false): Record<string, number> {
   const date = Object.keys(g).sort();
   const out: Record<string, number> = {};
   date.forEach((k, i) => {
@@ -215,7 +223,7 @@ export function rendimentiGiornalieri(g: Giorni, basePrimoGiorno: number | null)
       return;
     }
     const p = date[i - 1];
-    if (p === spostaGiorno(k, -1) && Number(g[p]) > 0) out[k] = v / Number(g[p]) - 1;
+    if ((borsa || p === spostaGiorno(k, -1)) && Number(g[p]) > 0) out[k] = v / Number(g[p]) - 1;
   });
   return out;
 }
