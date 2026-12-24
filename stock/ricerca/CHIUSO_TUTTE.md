@@ -143,3 +143,7 @@ mesi 69,4%, discesa −6,7%, ogni anno in guadagno (2019 +0,4%). Lettura scritta
 ## Prova 175 (24 dicembre 2026, segnale semplice più alberi): aperta dalla sessione con le parole del proprietario del 24/12
 Versione fissata prima: **A+T5**, 25 per lato. Sviluppo 2018-2024: 22,7% l'anno oltre gli interessi, Sharpe 2,63, t 6,9, giorni buoni 57,9%, mesi 72,6%, discesa −6,9%, ogni anno in guadagno (minimo 2019 +4,3%). Lettura: come la 172 (tutti e due gli anni in guadagno, t almeno 1,5, giorni buoni almeno 52,9%). **Non pulito per intero**: il segnale A
 è già stato letto oggi con la 172 (metà del punteggio) e ha dato 0,47 di Sharpe; il modello no.
+
+## Prova 176 (24 dicembre 2026, il modello T5 su titoli mai guardati, dal 501 al 1.500): aperta dalla sessione con le parole del proprietario del 24/12
+Versione fissata prima: **T5 della 175, senza riaddestrarlo**, 25 per lato. Sviluppo 2018-2024 letto prima di aprire: 18,6% l'anno oltre gli interessi, Sharpe 2,31, t 6,1, 7 anni su 7 in guadagno (minimo 2019 +3,7%): la parte di sviluppo del controllo è passata (t almeno 3, almeno 6 anni su 7). **Lettura nel 2025-2026**: in guadagno in tutti e
+due gli anni con t almeno 1. Pulito: questi titoli non sono mai stati guardati nel 2025-2026 da nessuna prova con questi segnali.
