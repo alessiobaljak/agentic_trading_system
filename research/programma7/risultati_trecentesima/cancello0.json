@@ -1,0 +1,91 @@
+{
+ "monete_usate_2021_2024": 259,
+ "senza_coppia_a_pronti": [
+  "1000RATSUSDT",
+  "ETHWUSDT",
+  "KASUSDT",
+  "LUNA2USDT",
+  "MYROUSDT",
+  "ORBSUSDT",
+  "TOKENUSDT",
+  "ZETAUSDT"
+ ],
+ "con_coppia_senza_file": [
+  "BIGTIMEUSDT",
+  "ONDOUSDT"
+ ],
+ "universo_F5": {
+  "min": 27,
+  "mediana": 100.0,
+  "max": 100,
+  "senza_coppia_media": 0.7067307692307693
+ },
+ "con_segnale": {
+  "min": 27,
+  "mediana": 99.0,
+  "max": 100,
+  "prima_settimana": 27,
+  "settimane_sotto_20": 0,
+  "settimane_sotto_60": 15,
+  "media_per_anno": {
+   "2021": 71.6923076923077,
+   "2022": 99.21153846153847,
+   "2023": 99.11538461538461,
+   "2024": 95.28846153846153
+  },
+  "min_per_anno": {
+   "2021": 27,
+   "2022": 70,
+   "2023": 98,
+   "2024": 90
+  },
+  "monete_universo_con_coppia_senza_segnale_medie": 0.7451923076923077
+ },
+ "con_segnale_25_nelle_ultime_30": {
+  "min": 27,
+  "mediana": 99.0,
+  "differenza_media": 0.0
+ },
+ "cancello_60_90": {
+  "settimane_dal_luglio_2021": 182,
+  "lettura_A_monete_presenti_in_90_su_100_settimane": 33,
+  "lettura_B_quota_settimane_con_almeno_60_monete": 1.0
+ },
+ "stesso_lato_F5": {
+  "quota_delle_monete_di_FP_media": 0.31620482339347694,
+  "massimo": 0.575,
+  "quota_delle_monete_di_F5_media": 0.22928301746835522
+ },
+ "rango_con_F5": [
+  0.11151077789552495,
+  -0.47191697191697196,
+  0.42551678293247347,
+  208
+ ],
+ "rango_con_quota_perpetuo": [
+  0.2723159703452111,
+  -0.27419354838709686,
+  0.5722140762463342,
+  208
+ ],
+ "rango_con_rendimento_7": [
+  0.19901204664540995,
+  -0.1910720858089279,
+  0.6438294010889293,
+  208
+ ],
+ "rango_con_flusso_perpetuo_stessa_formula": [
+  0.27017878768580617,
+  -0.25000000000000006,
+  0.5563265306122448,
+  208
+ ],
+ "stesso_lato_col_controllo_perpetuo": 0.31236967913250585,
+ "monete_senza_flusso_perpetuo": 53,
+ "monete_per_lato": {
+  "min": 5,
+  "media": 17.889423076923077
+ },
+ "pareggi_di_S": 0,
+ "nomi_scostati_oltre_5_per_cento": {}
+}
