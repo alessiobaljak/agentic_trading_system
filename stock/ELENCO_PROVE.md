@@ -178,6 +178,23 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 157 | Azioni che entrano negli S&P 400 e 600, comprate fino al giorno dell'ingresso, coperte, sopra lo SPY | no | D, E (ogni operazione perde in media lo 0,38%: l'effetto non c'è più dopo l'annuncio) | non aperto |
 | 158 | Fine mese in obbligazioni non di Stato, a debito sopra lo SPY | no | D, E (rende un po' più della borsa ma scende un po' di più; peggio della 153, che usa gli stessi giorni) | non aperto |
 | 159 | Azioni ad alto dividendo comprate il giorno prima del pagamento e vendute il giorno del pagamento | no | A, E (guadagnano 0,025% a operazione, le spese sono 0,14%) | non aperto |
+| 160 | Vendere opzioni sullo SPY che scadono in giornata | no | B (fino a 92 giorni buoni su 100, ma perde: 6 versioni su 216 in guadagno nel 2025-2026) | peggio |
+| 161 | Vendere la sera opzioni sullo SPY che scadono domani | no | B (le versioni che rendevano nel 2024 erano solo la borsa che saliva) | peggio |
+| 162 | La notte e il giorno fra azioni con un modello che impara | no | E (il modello si fermava troppo presto; rifatto nelle prove 174 e 175) | non aperto |
+| 163 | Interessi più una piccola quota di rischio | — | serve alle altre (quanti giorni buoni per ogni punto di guadagno) | — |
+| 164 | Presa di profitto e stop in giornata su SPY e QQQ | no | A, B (con la presa a 0,1% si vincono 80 giorni su 100 e si perde lo stesso) | non aperto |
+| 166 | Un modello che impara dentro la giornata su 22 fondi | — | regole scritte, dati in scarico | — |
+| 167 | La notte fra 1.500 azioni invece di 500 | no | D (10,2% l'anno, mesi buoni 72 su 100 contro i 75 chiesti) | non aperto |
+| 168 | Comprare all'asta d'apertura con ordini limite sotto il prezzo di prima | no | A (il rimbalzo era rumore del primo scambio) | non aperto |
+| 169 | Comprare e vendere all'asta di chiusura con ordini limite, uscita la mattina dopo | no | D, E (14,6% l'anno ma irregolare) | non aperto |
+| 170 | La notte fra azioni con ordini limite scelti da un modello | no | superata dalla 175 (gli ordini limite non aggiungono) | non aperto |
+| 171 | La notte fra azioni decisa alle 15:58 con ordini a mercato | no | A (lo scarto mangia metà del guadagno) | non aperto |
+| 172 | La notte fra azioni: chi è salito oggi più chi sale sempre di notte | no | D (dal 2025 il pezzo «oggi» vale zero) | peggio della borsa per rischio (7,0% l'anno) |
+| 173 | Il giorno fra azioni, al contrario del salto d'apertura | no | D, E (rende un terzo della notte per unità di rischio) | non aperto |
+| 174 | Il modello ad alberi sulla notte, primo giro | no | serve alla 175 | non aperto |
+| 175 | Segnale semplice più modello ad alberi sulla notte, 500 titoli grandi | no | la versione fissata non passa (t 1,18); il modello da solo sì, ma scelto dopo | meglio della borsa (13,8% e, il modello da solo, 20,2% l'anno) |
+| 176 | Lo stesso modello, senza cambiarlo, su 1.000 titoli mai guardati | **controllo passato** | 18,6% l'anno 2018-2024, tutti gli anni in guadagno | meglio della borsa (20,4% l'anno contro 11,3%) |
+| 177 | Il giorno fra azioni con il modello ad alberi | no | E (2022 e 2023 negativi) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
