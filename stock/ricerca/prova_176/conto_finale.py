@@ -8,6 +8,8 @@ RIS = Path(__file__).with_name("risultati"); TAV = {"sviluppo": Q.DATI / "p176d"
 
 def prudente(Z):
     """Peggiore fra asta e barra per il lato che il modello sceglie: la V2 alta compra, la bassa vende."""
+    Z.loc[(Z.sim == "LK") | Z.sim.str.startswith("LK~"), "y"] = Z.y.where(Z.g != "2020-04-06", -.43)          # sospesa e riaperta a 2,52 $ (revisore, Basso 2)
+    Z["ch"] = Z.ch.where((Z.ch / Z.P1 - 1).abs() <= .15, Z.P1)                                                # grandezza della posizione mai su un'asta sbagliata (Basso 3)
     w = (Z.y - Z.yb).abs() > .05; su = Z.V2 > Z.groupby("g").V2.transform("median"); return Z.assign(y=Z.y.where(~w, np.where(su, np.minimum(Z.y, Z.yb), np.maximum(Z.y, Z.yb))))
 
 

@@ -19,8 +19,10 @@ titoli scesi oltre il 7%. Rendimenti oltre gli interessi, leva 1, aste ufficiali
 | Leva 2 | 81,7% | −15,2% | 59,8% | −17,7% |
 | SPY tenuto | 13,5% | −33,8% | 11,3% | −18,8% |
 
+[Tabella di prima, senza le società uscite dalla borsa: quella buona è il conto finale in fondo.]
+
 **Definizione di «vincente» scritta all'inizio della giornata**: sviluppo passato (60,3% di giorni, 78,6% di mesi, ogni anno in guadagno); 2025-2026: due anni su due in guadagno e sopra gli interessi, **ma i giorni buoni sono 54,5% contro i 55,3% chiesti: un punto su cinque manca di 0,8 punti**. Criterio del proprietario (più dello SPY con discesa non peggiore): passato nei due
-periodi, anche a leva 2 con 10.000 $.
+periodi a leva 1 e 1,5; **a leva 2 no** (con 0,01% di scarto per lato il 2025-2026 scende del 19,7%, lo SPY del 18,8%) [corretto dopo la revisione dei conti finali].
 **Prezzi in diretta gratuiti** (`iex.py`): con la sola borsa IEX alle 15:45 (99% e 98% dei titoli, scarto mediano 1-1,7 punti base) il modello della 175-176 rende uguale: 18,4% contro 18,7% nel 2025-2026. Non serve un abbonamento.
 **Da non dimenticare**: nessun ordine d'asta vero è mai stato fatto; 0,065% di scarto per lato azzera tutto; il 2020 pesa molto; il 2025-2026 è stato letto anche con le versioni sorelle. Attesa per il futuro ben sotto questi numeri (vedi revisione).
 
@@ -48,10 +50,15 @@ Aggiunte 873 società uscite dalla borsa o rinominate (circa 185 al mese, 15% de
 
 | | 2018-2024 | discesa | 10/1/2025 - 11/12/2026 | discesa |
 |---|---|---|---|---|
-| Leva 1 | 36,6% (30,6%) | −8,3% (−8,6%) | 25,9% (20,4%) | −7,0% (−7,6%) |
-| Leva 1,5 | 58,6% (48,0%) | −12,3% (−12,7%) | 40,8% (31,5%) | −13,7% (−14,5%) |
-| Leva 2 | 84,1% (67,8%) | −15,5% (−16,1%) | 52,5% (39,2%) | −18,5% (−19,7%) |
+| Leva 1 | 36,4% (30,4%) | −8,3% (−8,6%) | 25,9% (20,5%) | −7,0% (−7,7%) |
+| Leva 1,5 | 58,2% (47,7%) | −12,3% (−12,7%) | 40,8% (31,5%) | −13,7% (−14,6%) |
+| Leva 2 | 83,5% (67,2%) | −15,5% (−16,1%) | 52,5% (39,1%) | −18,5% (−19,7%) |
 | SPY tenuto | 13,5% | −33,8% | 11,9% | −18,8% |
 
-Anno per anno, leva 1 con 0,01% di scarto per lato, contro lo SPY: 2018 0,6 / −5,6; 2019 10,0 / 32,3; 2020 101,3 / 15,7; 2021 56,4 / 31,2; 2022 19,7 / −19,0; 2023 22,5 / 26,0; 2024 26,5 / 25,3; 2025 28,1 / 19,1; 2026 11,5 / 4,0: sempre in guadagno, sopra lo SPY 7 anni su 9.
+Anno per anno, leva 1 con 0,01% di scarto per lato, contro lo SPY: 2018 0,6 / −5,6; 2019 10,3 / 32,3; 2020 98,5 / 15,7; 2021 56,3 / 31,2; 2022 19,8 / −19,0; 2023 22,4 / 26,0; 2024 26,5 / 25,3; 2025 28,1 / 19,1; 2026 11,5 / 4,0: sempre in guadagno, sopra lo SPY 7 anni su 9.
 Con 0,02% per lato il 2018 va in perdita (−3,7%) e il 2025-2026 scende a 15,2%.
+
+**Revisione dei conti finali** (`stock/revisioni/2026-12-24-prova-176-v2-conti-finali.md`): **PASS**, nessun Bloccante. Conti rifatti uguali giorno per giorno; elenco e punteggi rifatti senza sguardo nel futuro. Corretti subito due difetti piccoli (Luckin Coffee sospesa, −43%, contata a zero; la grandezza della posizione PDCE
+calcolata sull'asta sbagliata): il 2018-2024 passa da 36,6% a 36,4%. **La definizione di «vincente» scritta stamattina manca nei due periodi per la sola quota di giorni buoni**: 1.048 giorni su 1.761 (ne servivano 1.057) e 54,9% contro 55,3%. Tutto il resto della definizione è passato. Non si ritocca la definizione dopo aver visto i numeri.
+**Tasse di vendita arrotondate al centesimo** (domanda 1 del revisore): la documentazione attuale di Alpaca (docs.alpaca.markets, «Regulatory Fees», letta il 24/12/2026 dal motore di ricerca) dice che si sommano e si arrotondano una volta a fine giornata, non per ordine: al massimo 1 centesimo al giorno, trascurabile. Pagine d'aiuto più vecchie dicono per ordine:
+da confermare con gli ordini di prova.
