@@ -23,3 +23,12 @@ titoli scesi oltre il 7%. Rendimenti oltre gli interessi, leva 1, aste ufficiali
 periodi, anche a leva 2 con 10.000 $.
 **Prezzi in diretta gratuiti** (`iex.py`): con la sola borsa IEX alle 15:45 (99% e 98% dei titoli, scarto mediano 1-1,7 punti base) il modello della 175-176 rende uguale: 18,4% contro 18,7% nel 2025-2026. Non serve un abbonamento.
 **Da non dimenticare**: nessun ordine d'asta vero è mai stato fatto; 0,065% di scarto per lato azzera tutto; il 2020 pesa molto; il 2025-2026 è stato letto anche con le versioni sorelle. Attesa per il futuro ben sotto questi numeri (vedi revisione).
+
+## Dopo la revisione (`stock/revisioni/2026-12-24-prova-176-v2.md`: PASS sui numeri; la lettura non passa per 4 notti in guadagno su 487)
+* **Società mancanti** (`completo.py`): aggiunte 241 società uscite dalla borsa o rinominate che l'elenco non dava (circa 54 al giorno in più), il 2025-2026 passa da 28,0% a **27,4%** l'anno (t 2,59, stessi mesi buoni): il risultato non dipende da loro. [Stesso periodo dal 10/1/2025; il 2018-2024 non è rifatto.]
+* **Prezzi in diretta gratuiti** (`iex_v2.py`): decidendo con la sola IEX 27,4% contro 29,5%, titoli uguali al 95%.
+* **Mercato**: beta con la notte dello SPY 0,13 e 0,51; tolto il mercato 31,4% e 24,6% l'anno (t 8,5 e 2,5).
+* **Uscite mancate**: se il 10% delle uscite manca l'asta e si esce dopo, 25,5% e 22,7%; con in più 0,01% di scarto per lato 21,0% e 18,2%.
+* **Attesa onesta del revisore a leva 1**: 15-20% l'anno prima dello scarto, 10-15% con 0,01% per lato.
+* **Decisione della sessione (24/12)**: nel paper dal 24 dicembre, senza ritocchi, con la lettura in avanti scritta prima (`stock/paper/LETTURA_NOTTE.md`). Demo e leva: decide il proprietario.
+

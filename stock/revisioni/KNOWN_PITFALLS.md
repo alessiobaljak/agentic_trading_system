@@ -168,3 +168,9 @@
 65. **Dividendi di una società sotto il simbolo di un'altra** (159): nel file comune dei dividendi (`dati/p15_dividendi_alpaca.csv.gz`) B (Barnes e Barrick), COR (CoreSite e Cencora) e AMTD sono simboli riusati; il
     dividendo speciale di Aerojet (5 $, 24/3/2021) sta sotto LMT come regolare; fino a marzo 2020 la data di pagamento è spesso quella dello stacco. Cercare: prove che uniscono dividendi e prezzi per simbolo
     (15, 87, 159); confrontare dividendo su prezzo con lo storico del titolo.
+66. **Fattore di aggiustamento di oggi calcolato con la chiusura di oggi** (172, 175; `aste.py` prima del 24/12): il rapporto fra barra e asta di chiusura entra in dati usati alle 15:45. Si vede solo rifacendo i dati con un fattore preso da un'altra fonte (chiusura aggiustata / non aggiustata).
+67. **Il prezzo d'apertura delle barre non è l'asta** (6, 12, 13, 117, 122, 140): è il primo scambio di qualunque borsa, a volte di una azione. Chi ordina all'asta prende il prezzo ufficiale (`scarica_aste.py`): la 13 perde un settimo del guadagno; il rimbalzo della 168 spariva.
+68. **Versione di riserva letta nel periodo chiuso dopo la bocciatura di quella fissata** (175): va chiamata «scelta dopo» e confermata su dati diversi (come la 176: altri titoli).
+69. **Un effetto fatto quasi tutto nel 2020-2021** (172, «oggi»): prima di aprire il periodo chiuso si rifà il conto senza quegli anni.
+70. **Modello ad alberi che si ferma da solo** (162, 170): con più di 10.000 righe `HistGradientBoostingRegressor` accende il fermo anticipato e qui si fermava a 10-12 alberi su 200. Scrivere sempre `early_stopping=False` o il numero di alberi usati.
+71. **Quota di giorni in guadagno alta e conto in perdita** (160, 161, 164): opzioni vendute e prese di profitto strette danno l'80-92% di giorni buoni e perdono. La quota di giorni si legge solo insieme al guadagno medio.

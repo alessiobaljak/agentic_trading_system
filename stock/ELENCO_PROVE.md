@@ -193,7 +193,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 173 | Il giorno fra azioni, al contrario del salto d'apertura | no | D, E (rende un terzo della notte per unità di rischio) | non aperto |
 | 174 | Il modello ad alberi sulla notte, primo giro | no | serve alla 175 | non aperto |
 | 175 | Segnale semplice più modello ad alberi sulla notte, 500 titoli grandi | no | la versione fissata non passa (t 1,18); il modello da solo sì, ma scelto dopo | meglio della borsa (13,8% e, il modello da solo, 20,2% l'anno) |
-| 176 | Lo stesso modello, senza cambiarlo, su 1.000 titoli mai guardati | **controllo passato** | 18,6% l'anno 2018-2024, tutti gli anni in guadagno | meglio della borsa (20,4% l'anno contro 11,3%) |
+| 176 | La notte fra azioni scelta da un modello: prima su 1.000 titoli mai guardati, poi su tutti i 1.500 (V2) | no (promossa) | controllo passato (18,6% l'anno, 7 anni su 7); la V2 manca di 4 notti la quota di giorni buoni | meglio della borsa (29,8% l'anno oltre gli interessi contro 11,3%) |
 | 177 | Il giorno fra azioni con il modello ad alberi | no | E (2022 e 2023 negativi) | non aperto |
 
 
@@ -388,8 +388,10 @@ contro 0,463 nel 2025-2026, quindi la promozione regge):
 | 96 | SPY fuori quando la volatilità dello SPY supera la sua soglia (versione senza modello della prova sul cambio di regime, tipo C0) | 0,91 | +12,4% | 0,55 (0,46) | +12,4% | +8,8% | 1741 / 437 |
 | 116 | SPY al 125% se la gamma dei grandi operatori di opzioni (GEX) non è sotto il suo 20° percentile e gli acquisti nascosti (DIX) sono sopra il 50°, al 50% se la GEX è sotto il 20°, al 100% altrimenti (V5, quota dosata, tipo C0) | 0,79 (SPY sugli stessi giorni 0,75) | +14,1% | 0,79 (0,46) | +24,7% | +4,7% | 2264 / 488 |
 | 153 | SPY sempre, più titoli di Stato a 7-10 anni a debito negli ultimi 3 giorni del mese | 0,81 | +16,1% | 0,48 (0,46) | +20,3% | +2,8% | 2264 / 488 |
+| 176 | La notte fra 1.500 azioni scelta da un modello, 25 comprate e 25 vendute, tutto alle aste (versione V2, promossa il 24 dicembre) | 3,32 (2018-2024) | +32,8% oltre gli interessi | 2,02 (0,46) | +33,1% | +24,6% | 1760 / 481 |
 
 Da guardare prima di fidarsi (solo la 88 ha meno di 100 giorni con posizione nel 2025-2026):
+- **176**: (revisore, 24 dicembre, PASS sui numeri) manca di 4 notti la quota di giorni in guadagno chiesta; nessun ordine d'asta vero è mai stato fatto e 0,06% di scarto per lato azzera il guadagno; attesa onesta 10-15% l'anno a leva 1; il 2025-2026 è stato letto 25 volte dalla famiglia, contano solo le notti dal 24/12/2026 (`paper/LETTURA_NOTTE.md`).
 - **88**: non passa l'esame stretto per lo sconto (0,71); rende poco (+4,4% l'anno sul conto) e nel 2025-2026 ha solo 69 giorni in posizione: il risultato è fragile. Nel 2016-2024 era più debole dal 2021 (0,61).
 - **96**: (revisore, 23 dicembre: numeri veri, la più solida delle quattro, ma decidendo in un altro giorno del mese lo Sharpe medio è 0,64) t 2,90 (soglia 3), 2022 −19,3%; simile alla regola sul VIX e alla 56 (tutte tolgono lo SPY quando la borsa è agitata): aggiunge poco come strategia separata.
 - **13**: (corretto dal revisore) nel 2025-2026 non manca nessun giorno; i 227 giorni saltati sono del 2016. I costi sono quelli misurati sul 2016-2024; l'annuo sale da +10,5% a +23,5%. Gli anni del 2016-2024 oltre i contanti hanno il 2019 e il 2023 negativi.

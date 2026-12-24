@@ -64,10 +64,13 @@ PROMOSSE_SEMPLICI = {
           "nascosti sono alti."),
     153: ("SPY più titoli di Stato a fine mese",
           "Tiene sempre lo SPY intero; negli ultimi 3 giorni di borsa del mese aggiunge titoli di Stato a 7-10 anni (IEF) comprati a debito."),
+    176: ("La notte fra azioni con il modello",
+          "Ogni sera un modello sceglie 25 azioni da comprare e 25 da vendere allo scoperto fra le 1.500 più scambiate, all'asta di chiusura; tutto chiuso all'asta d'apertura."),
 }
 # «Da sapere»: il primo avviso di ogni voce in «Da guardare prima di fidarsi» (ELENCO_PROVE.md), riscritto senza sigle. Per la 13 il primo
 # punto è una correzione del revisore, non un avviso: si prende quello sugli anni negativi.
 DA_SAPERE = {
+    176: "Numeri veri per il revisore, ma nessun ordine d'asta è mai stato provato dal vero: uno scarto di 0,06% per lato azzera il guadagno. Attesa onesta 10-15% l'anno senza leva.",
     13: "Tolti gli interessi dei contanti, il 2019 e il 2023 sono negativi; i costi sono quelli misurati fino al 2024.",
     20: "I numeri sono veri, ma è la migliore di 556 versioni e prima del 2016 l'effetto non c'era: può essere fortuna.",
     50: "Batte la borsa di un soffio nel 2016-2024 (0,742 contro 0,734); il 2026 è solo +0,4%.",

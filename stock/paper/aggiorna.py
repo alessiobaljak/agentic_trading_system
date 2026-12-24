@@ -1950,4 +1950,9 @@ if __name__ == "__main__":
     print(out["stato"][:2500])
     if out["avvisi"]:
         print("avvisi:", len(out["avvisi"]))
+    try:                                                  # la notte fra azioni con il modello (prova 176): file suoi, un errore qui non tocca le altre linee
+        from stock.paper import notte_t5
+        notte_t5.main()
+    except Exception as e:                                # noqa: BLE001
+        print("notte con il modello NON aggiornata:", type(e).__name__, str(e)[:300])
     sys.exit(0)
