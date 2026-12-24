@@ -183,7 +183,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 162 | La notte e il giorno fra azioni con un modello che impara | no | E (il modello si fermava troppo presto; rifatto nelle prove 174 e 175) | non aperto |
 | 163 | Interessi più una piccola quota di rischio | — | serve alle altre (quanti giorni buoni per ogni punto di guadagno) | — |
 | 164 | Presa di profitto e stop in giornata su SPY e QQQ | no | A, B (con la presa a 0,1% si vincono 80 giorni su 100 e si perde lo stesso) | non aperto |
-| 166 | Un modello che impara dentro la giornata su 22 fondi | — | regole scritte, dati in scarico | — |
+| 166 | Un modello che impara dentro la giornata su 22 fondi | no | E (tutte le versioni perdono) | non aperto |
 | 167 | La notte fra 1.500 azioni invece di 500 | no | D (10,2% l'anno, mesi buoni 72 su 100 contro i 75 chiesti) | non aperto |
 | 168 | Comprare all'asta d'apertura con ordini limite sotto il prezzo di prima | no | A (il rimbalzo era rumore del primo scambio) | non aperto |
 | 169 | Comprare e vendere all'asta di chiusura con ordini limite, uscita la mattina dopo | no | D, E (14,6% l'anno ma irregolare) | non aperto |
@@ -197,6 +197,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 177 | Il giorno fra azioni con il modello ad alberi | no | E (2022 e 2023 negativi) | non aperto |
 | 178 | I pesi della notte: meglio uguali per tutti o dosati sul rischio? | no (restano uguali) | E (le varianti rendono meno) | non aperto |
 | 179 | Lunedì comprare le azioni calme e vendere le agitate, venerdì al contrario, solo di giorno | no | E (−1,4% l'anno da sola, 3 anni buoni su 8) | non aperto |
+| 180 | Uno SPY intero e sopra la notte fra azioni | no (la notte da sola fa meglio) | misura su periodi già visti | rende di più (26,8% contro 11,9%) ma scende di più (−20,6% contro −18,8%) |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

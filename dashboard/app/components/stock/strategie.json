@@ -8712,9 +8712,14 @@
   {
    "numero": 166,
    "nome": "Un modello che impara dentro la giornata su 22 fondi",
-   "esito": "—",
-   "perche": "regole scritte, dati in scarico",
-   "motivi": [],
+   "esito": "no",
+   "perche": "E (tutte le versioni perdono)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -8737,7 +8742,7 @@
     "2025": null,
     "2026": null
    },
-   "parola_2025_26": null,
+   "parola_2025_26": "non aperto",
    "promossa": false,
    "chiuso": null,
    "capitale": {
@@ -9298,6 +9303,45 @@
     "2026": null
    },
    "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 180,
+   "nome": "Uno SPY intero e sopra la notte fra azioni",
+   "esito": "no (la notte da sola fa meglio)",
+   "perche": "misura su periodi già visti",
+   "motivi": [],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "rende di più (26,8% contro 11,9%) ma scende di più (−20,6% contro −18,8%)",
    "promossa": false,
    "chiuso": null,
    "capitale": {
