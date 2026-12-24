@@ -488,4 +488,4 @@ Soglie per scrivere le regole: guadagno lordo a operazione almeno 3 volte le spe
 
 ## 24 dicembre 2026, giro delle 14:43
 * **180, SPY intero più la notte (176)**: misura, non passa: nel 2025-2026 scende del 20,6% contro il 18,8% dello SPY. La notte da sola a leva 1,5 rende di più e scende meno: lo SPY accanto non serve.
-* **181, il modello della notte su 5 giorni**: lo scout lo stima sotto le soglie (gli studi sulle azioni grandi, al netto, trovano poco: Avramov e altri 2023, Blitz e altri 2023), ma i dati ci sono e si calcola (7 dicembre: nessuna idea scartata con una stima). Le revisioni degli analisti, che aiuterebbero, non sono gratis.
+* **181, il modello della notte su 5 giorni**: lo scout lo stima sotto le soglie (gli studi sulle azioni grandi, al netto, trovano poco: Avramov e altri 2023, Blitz e altri 2023), ma i dati ci sono e si calcola (7 dicembre: nessuna idea scartata con una stima). Le revisioni degli analisti, che aiuterebbero, non sono gratis. **Esito: non passa** (lordo 0,06% l'anno, netto −2,6%): il guadagno del modello sta solo fra la chiusura e l'apertura dopo.
