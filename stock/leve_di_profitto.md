@@ -481,7 +481,7 @@ Stime nostre, non misure (guadagno atteso = punti l'anno sul conto sopra lo SPY 
 
 ## 24 dicembre 2026, giro delle 11:43: idee dello scout (prova 179 con regole; le altre scartate)
 Soglie per scrivere le regole: guadagno lordo a operazione almeno 3 volte le spese, punti l'anno per probabilità sopra 0,3 (stime, non misure).
-* **179, lunedì e venerdì fra azioni agitate e calme, di giorno** (Birru 2018, dati 1963-2013): stima 5 punti l'anno sopra lo SPY, probabilità 0,15 (0,75). Usa i dati della 176, non il suo capitale di notte.
+* **179, lunedì e venerdì fra azioni agitate e calme, di giorno** (Birru 2018, dati 1963-2013): stima 5 punti l'anno sopra lo SPY, probabilità 0,15 (0,75). Usa i dati della 176, non il suo capitale di notte. **Esito: non passa** (−1,4% l'anno, lordo già negativo: l'effetto dello studio non c'è più dopo il 2013).
 * **Scartate**: stesso mese dell'anno su paesi, materie prime e settori (già nella 28 e nella 46); titoli esteri quotati in America contro il prezzo di casa (rimbalzo breve, lordo stimato sotto 3 volte le spese); appalti pubblici e spese di pressione politica (pochi decimi, o solo al rialzo);
   curva dei futures sulla volatilità (stesso segnale di 34, 41, 58); fondi e obbligazioni a scadenza sotto il rimborso (rendono meno del debito al 6,75%); coppie di fondi a leva su una sola azione e fondi ad alte cedole da opzioni (dati solo dal 2022, prestito passato non disponibile gratis);
   vigilia di festa (stessa famiglia della 179, pochi giorni). Video: due ricerche, nessuna regola completa.
