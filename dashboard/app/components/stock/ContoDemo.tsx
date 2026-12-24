@@ -1,50 +1,19 @@
 'use client';
 
-import { useEffect, useState } from 'react';
-import { onValue, ref } from 'firebase/database';
-import { firebaseReady, getRtdb } from '../../lib/firebase';
 import {
-  RigaStatoBase, SchedaBase, durataFa, giornoNelFuso, metricheDaSerie, oraItaliana, soldi, useAdesso,
+  Delta, Pannello, Riquadro, giornoBreve, giornoNelFuso, metricheDaSerie, oraItaliana, soldi, useAdesso,
 } from '../comuni';
-import type { AvvisoStato, Giorni } from '../comuni';
+import { coloreDi, useAzioni } from './dati';
 
 /**
- * La pagina principale delle azioni (12 dicembre 2026): il conto demo di Alpaca come lo legge il servizio sulla macchina
- * (stock/servizio/servizio_azioni.py) ogni 5 minuti, da Firebase `/azioni`. I giorni sono quelli della borsa di New York.
+ * La pagina principale delle azioni (12 dicembre 2026; stesso aspetto delle pagine crypto dal 24 dicembre): il conto demo di Alpaca come lo
+ * legge il servizio sulla macchina ogni 5 minuti (dati.ts). I giorni sono quelli della borsa di New York.
  */
-interface Posizione { simbolo?: string; quantita?: number | null; lato?: string; valore?: number | null; prezzo_medio?: number | null; guadagno?: number | null }
-interface Ordine { simbolo?: string; lato?: string; tipo?: string; quantita?: number | null; eseguita?: number | null; prezzo_medio?: number | null; stato?: string; creato?: string; strategia?: string | null }
-interface Demo {
-  fonte?: string; aggiornato?: number; valuta?: string; stato_conto?: string; valore?: number | null; contanti?: number | null;
-  valore_ieri?: number | null; bloccato?: boolean; mercato_aperto?: boolean; prossima_apertura?: string; prossima_chiusura?: string;
-  posizioni?: Record<string, Posizione>; ordini_oggi?: Record<string, Ordine>;
-}
-interface Azioni {
-  battito?: number; soglia_battito_s?: number; demo?: Demo; demo_giorni?: Giorni;
-  allarmi?: Record<string, { ora?: number; testo?: string } | null>;
-  strategie?: { vix_premio?: StatoVix };
-}
-
-/** Lo stato della regola sul VIX scritto dal servizio (stock/servizio/strategia_vix.py), un giro al giorno verso le 15:40 di New York. */
-interface StatoVix {
-  giorno?: string; ora?: number; nota?: string; giorno_segnale?: string; vix?: number; premio?: number; acceso?: boolean;
-  fonte_vix?: string; valore_conto?: number; prezzo_riferimento?: number; quote_attuali?: number;
-  ordine?: { lato?: string; quantita?: number; stato?: string } | null;
-}
-
 const FUSO = 'America/New_York';
-const ATTESA = 'Lettura…';
-
-function useAzioni(): { dati: Azioni | null; arrivato: boolean } {
-  const [dati, setDati] = useState<Azioni | null>(null);
-  const [arrivato, setArrivato] = useState(false);
-  useEffect(() => {
-    if (!firebaseReady) return undefined;
-    return onValue(ref(getRtdb(), 'azioni'), (s) => { setDati((s.val() as Azioni) ?? null); setArrivato(true); },
-      () => setArrivato(true));
-  }, []);
-  return { dati, arrivato };
-}
+const virgola = (x: number | undefined, cifre: number) => (x == null ? '—' : x.toFixed(cifre).replace('.', ','));
+const quanti = (x: number | null | undefined) => (x == null ? '—' : x.toLocaleString('it-IT', { maximumFractionDigits: 4 }));
+const STATO: Record<string, string> = { filled: 'eseguito', new: 'in attesa', accepted: 'in attesa', partially_filled: 'in parte', canceled: 'annullato', expired: 'scaduto', rejected: 'rifiutato' };
+const segno = (x: number | null | undefined) => (x == null || Math.abs(x) < 0.005 ? undefined : x > 0 ? 'cr-su' : 'cr-giu');
 
 function oraNY(iso?: string): string {
   if (!iso) return '—';
@@ -56,103 +25,93 @@ export default function ContoDemo() {
   const { dati, arrivato } = useAzioni();
   const adesso = useAdesso();
   const demo = dati?.demo;
-  const valuta = demo?.valuta ?? 'USD';
+  const valuta = !demo?.valuta || demo.valuta === 'USD' ? '$' : demo.valuta;
+  const descrizione = 'Il conto demo delle azioni americane su Alpaca: soldi finti, ordini veri. Ci gira una sola strategia, la regola sul VIX (accesa da te il 13 dicembre 2026), con una cassa partita da 10.000 $.';
+  const etichetta = <span className="cr-etichetta demo" style={{ borderColor: coloreDi(34) }}>ordini veri · soldi finti</span>;
 
-  const avvisi: AvvisoStato[] = Object.entries(dati?.allarmi ?? {})
-    .filter(([, a]) => a && a.testo)
-    .map(([k, a]) => ({ chiave: k, titolo: 'Servizio delle azioni', dettaglio: `${a!.testo} (${a!.ora ? durataFa(adesso, a!.ora) : '—'})` }));
-  if (demo?.bloccato) avvisi.push({ chiave: 'bloccato', titolo: 'Conto demo bloccato', dettaglio: 'Alpaca dice che il conto non può operare' });
-
-  const stato = (
-    <RigaStatoBase battito={dati?.battito ?? null} arrivato={arrivato} adesso={adesso} sogliaS={dati?.soglia_battito_s ?? 1800}
-      nomeVivo="Servizio vivo" nomeFermo="Servizio fermo?" aggiornato={demo?.aggiornato ?? null} aggiornatoNome="conto letto"
-      avvisi={avvisi} nessunAvviso="Nessun allarme" />
-  );
-
-  if (!arrivato) return <div style={{ padding: 16 }}>{ATTESA}</div>;
-  if (!demo) {
+  if (!arrivato || !demo) {
     return (
-      <div style={{ padding: 16 }}>
-        {stato}
-        <p>Nessun dato del conto demo ancora su Firebase: il servizio sulla macchina lo scrive ogni 5 minuti.</p>
-      </div>
+      <Pannello titolo="Conto demo Alpaca" colore={coloreDi(34)} info={descrizione} etichetta={etichetta}>
+        <p className="cr-nota">{arrivato ? 'Nessun dato del conto demo ancora su Firebase: il servizio sulla macchina lo scrive ogni 5 minuti.' : 'Lettura…'}</p>
+      </Pannello>
     );
   }
 
   const serie = dati?.demo_giorni ?? {};
   const giorni = Object.keys(serie).sort();
   const base = giorni.length ? serie[giorni[0]] : demo.valore ?? null;
-  const metriche = metricheDaSerie({
+  const m = metricheDaSerie({
     serie, valore: demo.valore ?? null, base, aggiornato: demo.aggiornato ?? null,
     giornoDiOggi: demo.aggiornato ? giornoNelFuso(demo.aggiornato, FUSO) : null, primoGiornoDallaBase: false, adesso,
   });
   const posizioni = Object.values(demo.posizioni ?? {});
   const ordini = Object.values(demo.ordini_oggi ?? {}).sort((a, b) => String(b.creato).localeCompare(String(a.creato)));
+  const v = dati?.strategie?.vix_premio;
 
   return (
-    <div style={{ padding: '12px 16px', display: 'grid', gap: 16, maxWidth: 960 }}>
-      {stato}
-      <SchedaBase nome="Conto demo Alpaca" colore="var(--serie-1)" tipo="demo" unita={valuta} metriche={metriche} adesso={adesso}
-        descrizione="Il conto demo delle azioni americane. Ci gira una sola strategia, la regola sul VIX (accesa da te il 13 dicembre 2026), con una cassa partita da 10.000 $."
-        partenza={giorni.length ? <>dal {giorni[0]} (giorni di New York)</> : null}
-        righeExtra={(
-          <>
-            <span>Contanti: {soldi(demo.contanti ?? null, valuta)}</span>
-            <span>Borsa {demo.mercato_aperto ? 'aperta' : 'chiusa'} · prossima apertura {oraNY(demo.prossima_apertura)} · prossima chiusura {oraNY(demo.prossima_chiusura)} (ora italiana)</span>
-            <span>Fonte: {demo.fonte ?? 'Alpaca, conto demo'}</span>
-          </>
-        )} />
+    <>
+      <Pannello titolo="Conto demo Alpaca" colore={coloreDi(34)} info={descrizione} etichetta={etichetta}>
+        <div className="cr-riquadri">
+          <Riquadro nome="Valore" valore={soldi(m.valore, valuta)} />
+          <Riquadro nome="Oggi" valore={<Delta x={m.oggi} />} />
+          <Riquadro nome={m.setteEtichetta} valore={<Delta x={m.sette} />} />
+          <Riquadro nome="Dall'inizio" valore={<Delta x={m.dallInizio} />} sotto={giorni.length ? `dal ${giornoBreve(giorni[0])} (New York)` : null} />
+          <Riquadro nome="Giorni in guadagno" valore={m.giorniTot ? `${m.giorniSu} su ${m.giorniTot}` : '—'} />
+          <Riquadro nome="Contanti" valore={soldi(demo.contanti ?? null, valuta)} />
+          <Riquadro nome="Borsa" valore={demo.mercato_aperto ? 'aperta' : 'chiusa'}
+            sotto={demo.mercato_aperto ? `chiude ${oraNY(demo.prossima_chiusura)}` : `apre ${oraNY(demo.prossima_apertura)}`} />
+        </div>
+      </Pannello>
 
-      <section aria-label="regola sul VIX">
-        <h3 style={{ margin: '0 0 8px' }}>Regola sul VIX (prova 34)</h3>
-        {(() => {
-          const v = dati?.strategie?.vix_premio;
-          if (!v) return <p style={{ margin: 0 }}>Nessun giro ancora: la regola decide ogni giorno di borsa verso le 15:40 di New York (21:40 in Italia).</p>;
-          return (
-            <p style={{ margin: 0, lineHeight: 1.6 }}>
-              {v.giorno_segnale
-                ? <>Segnale con le chiusure del {v.giorno_segnale}: <b>{v.acceso ? 'acceso (comprati SPY)' : 'spento (fuori)'}</b> · VIX {v.vix?.toFixed(2)} · premio {v.premio?.toFixed(1)} · quote di SPY {v.quote_attuali ?? 0}</>
-                : <>Ultimo giro {v.giorno}: {v.nota ?? '—'}</>}
-              {v.ordine ? <><br />Ordine a mercato: {v.ordine.lato === 'buy' ? 'acquisto' : 'vendita'} di {v.ordine.quantita} quote ({v.ordine.stato})</> : null}
-              <br /><small>Fonte: servizio sulla macchina{v.fonte_vix ? `, VIX da ${v.fonte_vix}` : ''}, {v.ora ? oraItaliana(v.ora) : '—'}</small>
-            </p>
-          );
-        })()}
-      </section>
+      <Pannello titolo="Regola sul VIX (prova 34)" destra={v?.ora ? oraItaliana(v.ora) : null}
+        info="Decide ogni giorno di borsa verso le 15:40 di New York (21:40 in Italia): nello SPY oppure fuori.">
+        {!v ? <p className="cr-nota">Nessun giro ancora: la regola decide ogni giorno di borsa verso le 15:40 di New York (21:40 in Italia).</p> : v.giorno_segnale ? (
+          <div className="cr-riquadri">
+            <Riquadro nome="Segnale" valore={v.acceso ? 'acceso' : 'spento'} sotto={`${v.acceso ? 'comprati SPY' : 'fuori'}, chiusure del ${giornoBreve(v.giorno_segnale)}`} />
+            <Riquadro nome="VIX" valore={virgola(v.vix, 2)} sotto={v.fonte_vix ? `da ${v.fonte_vix}` : null} />
+            <Riquadro nome="Premio" valore={virgola(v.premio, 1)} />
+            <Riquadro nome="Quote di SPY" valore={quanti(v.quote_attuali ?? 0)} />
+            {v.ordine && <Riquadro nome="Ordine a mercato" valore={`${v.ordine.lato === 'buy' ? 'compra' : 'vendi'} ${quanti(v.ordine.quantita)}`} sotto={STATO[v.ordine.stato ?? ''] ?? v.ordine.stato} />}
+          </div>
+        ) : <p className="cr-nota">Ultimo giro {v.giorno}: {v.nota ?? '—'}</p>}
+      </Pannello>
 
-      <section aria-label="posizioni">
-        <h3 style={{ margin: '0 0 8px' }}>Posizioni ({posizioni.length})</h3>
-        {posizioni.length === 0 ? <p style={{ margin: 0 }}>Nessuna posizione aperta.</p> : (
-          <table className="cr-tabella">
-            <thead><tr><th>Azione</th><th>Lato</th><th>Quantità</th><th>Valore</th><th>Guadagno</th></tr></thead>
-            <tbody>
-              {posizioni.map((p) => (
-                <tr key={p.simbolo}>
-                  <td>{p.simbolo}</td><td>{p.lato === 'short' ? 'venduta' : 'comprata'}</td><td>{p.quantita ?? '—'}</td>
-                  <td>{soldi(p.valore ?? null, valuta)}</td><td>{soldi(p.guadagno ?? null, valuta)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+      <Pannello titolo="Posizioni" destra={<b>{posizioni.length}</b>}>
+        {posizioni.length === 0 ? <p className="cr-nota">Nessuna posizione aperta.</p> : (
+          <div className="cr-scorre">
+            <table className="cr-tabella">
+              <thead><tr><th>Azione</th><th>Lato</th><th>Quantità</th><th>Valore</th><th>Guadagno</th></tr></thead>
+              <tbody>
+                {posizioni.map((p) => (
+                  <tr key={p.simbolo}>
+                    <td>{p.simbolo}</td><td>{p.lato === 'short' ? 'venduta' : 'comprata'}</td><td>{quanti(p.quantita)}</td>
+                    <td>{soldi(p.valore ?? null, valuta)}</td><td className={segno(p.guadagno)}>{soldi(p.guadagno ?? null, valuta)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         )}
-      </section>
+      </Pannello>
 
-      <section aria-label="ordini del giorno">
-        <h3 style={{ margin: '0 0 8px' }}>Ordini di oggi ({ordini.length})</h3>
-        {ordini.length === 0 ? <p style={{ margin: 0 }}>Nessun ordine oggi.</p> : (
-          <table className="cr-tabella">
-            <thead><tr><th>Ora</th><th>Azione</th><th>Lato</th><th>Quantità</th><th>Prezzo</th><th>Stato</th></tr></thead>
-            <tbody>
-              {ordini.map((o, i) => (
-                <tr key={`${o.creato}-${i}`}>
-                  <td>{oraNY(o.creato)}</td><td>{o.simbolo}</td><td>{o.lato === 'sell' ? 'vendita' : 'acquisto'}</td>
-                  <td>{o.eseguita ?? 0} di {o.quantita ?? '—'}</td><td>{soldi(o.prezzo_medio ?? null, valuta)}</td><td>{o.stato}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+      <Pannello titolo="Ordini di oggi" destra={<b>{ordini.length}</b>}>
+        {ordini.length === 0 ? <p className="cr-nota">Nessun ordine oggi.</p> : (
+          <div className="cr-scorre">
+            <table className="cr-tabella">
+              <thead><tr><th>Ora</th><th>Azione</th><th>Lato</th><th>Quantità</th><th>Prezzo</th><th>Stato</th></tr></thead>
+              <tbody>
+                {ordini.map((o, i) => (
+                  <tr key={`${o.creato}-${i}`}>
+                    <td>{oraNY(o.creato)}</td><td>{o.simbolo}</td><td>{o.lato === 'sell' ? 'vendita' : 'acquisto'}</td>
+                    <td>{quanti(o.eseguita ?? 0)} di {quanti(o.quantita)}</td><td>{soldi(o.prezzo_medio ?? null, valuta)}</td><td>{STATO[o.stato ?? ''] ?? o.stato}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         )}
-      </section>
-    </div>
+      </Pannello>
+      <p className="cr-nota">Fonte: {demo.fonte ?? 'Alpaca, conto demo'}. Le ore sono italiane.</p>
+    </>
   );
 }
