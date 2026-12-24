@@ -1,0 +1,3 @@
+# Prova 166: un modello con tutti gli indicatori, dentro la giornata, su 22 fondi. Non passa, famiglia chiusa (24/12/2026)
+2018-2024, 12 decisioni al giorno, 32 dati d'ingresso (medie, RSI, MACD, bande di Bollinger, prezzo medio pesato, volumi, SPY, titoli di Stato, oro...), spese mezzo centesimo più 0,2 punti base per lato. **Tutte e 12 le versioni perdono in quasi tutti gli anni.** V0 (media dei modelli, 30 minuti, solo previsioni forti): −56% l'anno; la meno peggio (fino a sera) −2,7%.
+**Cosa abbiamo capito**: gli indicatori insieme indovinano quasi niente: guadagno prima delle spese fra 0 e 0,6 centesimi di punto per lato, contro circa 1 di spesa, sui fondi più economici che esistono. Periodo chiuso non aperto. Tabella in `risultati/varianti_sviluppo.csv`.
