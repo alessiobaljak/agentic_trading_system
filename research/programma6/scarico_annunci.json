@@ -7,24 +7,24 @@
   "ultimo": 1797942606706
  },
  "notizie": {
-  "annunci": 4574,
-  "totale_dichiarato": 4574,
-  "sha256": "f2ddd183a5f5583948bd3269827c4aebbdc5da10d2248559fab51f94877f097c",
+  "annunci": 4578,
+  "totale_dichiarato": 4578,
+  "sha256": "670a13d1c4d01111c4b9249fe596973e0376c7dcba456bf406490ff896f5835b",
   "primo": 1498975392000,
-  "ultimo": 1798005611298
+  "ultimo": 1798084808297
  },
  "rimozioni": {
-  "annunci": 457,
-  "totale_dichiarato": 457,
-  "sha256": "246cacd60654d6004f7e1715b34e68d94b328c01e806c61e91a96f395e371239",
+  "annunci": 458,
+  "totale_dichiarato": 458,
+  "sha256": "309fc96f3710edc729c2cba1347d2af7d2bfc5e4af0397a33f147f51e89b57f1",
   "primo": 1645069676026,
-  "ultimo": 1797925203229
+  "ultimo": 1798015502223
  },
  "manutenzione": {
-  "annunci": 632,
-  "totale_dichiarato": 632,
-  "sha256": "c5964961823b67c8569bc2b32c82d70d7bff53efe987412644dce4804b82af9f",
+  "annunci": 633,
+  "totale_dichiarato": 633,
+  "sha256": "8de98a88fcb4183088247e095fa40028f235dc4be3a285b1b320ea3e00ce8751",
   "primo": 1644922528718,
-  "ultimo": 1797588010586
+  "ultimo": 1798074002083
  }
 }
