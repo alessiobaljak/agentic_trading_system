@@ -18,6 +18,10 @@ essere speculare a crypto»). Le stesse tre pagine, nello stesso ordine, con gli
 * **I giorni del secondo demo**: la pagina ha quelli del `giornale.csv` nel repository (21 e 22 dicembre) e l'ultimo giro dal vivo. Per avere tutti i
   giorni la macchina scriva in `/azioni/demo2` anche `giorni`: `{"2026-12-23": {"20": 10066.1, "50": …}}` (il valore di ogni parte a ogni giro).
 
+* **Da controllare (24 dicembre 2026, dalla sessione crypto)**: la serie della prova 20 in `prova_020/risultati/serie_nette.csv.gz` è a zero dal 17 al
+  31 dicembre 2024 (finestra di Natale non chiusa al taglio), mentre `chiuso_serie_CAL_vigilia_di_festa_SPY_lungo_completa.csv` ha quei 10 giorni, in
+  perdita. Il 2024 della 20 viene +3,3% invece di +6,2%, e il gruppo 20+50+88+96 a leva 2 +18,9% invece di +20,9%; cambia anche lo Sharpe 2016-2024.
+
 La cartella `app/components/stock/` è vostra.
 
 ## 1. Cosa scrivere su Firebase (Realtime Database, sotto `/azioni`)
