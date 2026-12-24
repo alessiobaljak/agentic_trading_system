@@ -12,3 +12,6 @@ proprietario ha cambiato il 17 dicembre, e rimanda tre volte a `stock/METODO.md`
   stessi giorni con una discesa non peggiore, nel 2016-2024 e nel 2025-2026; si provano anche leva, stop e alternative.
 * **22 dicembre (azioni)**: «Accendi leva 2»: le cinque strategie del secondo demo girano a leva 2.
 * Nelle voci del 7, 8 e 11 dicembre (azioni) sostituire `stock/METODO.md` con `stock/VAULT.md` (periodo chiuso) e `stock/ricerca/prova_001/esame.py` (esame).
+
+* **24 dicembre (azioni)**: «se devi aprire il vault 2025 e 2026 fallo da solo [...] trovare una strategia che sia in profitto ogni giorno anche di poco [...] con quale capitale iniziale leva stop loss take profit»: la sessione apre da sola il 2025-2026 per versioni fissate prima; il conto demo di Alpaca parte da 100.000 $ ma ogni strategia lavora con 10.000 $
+  (`stock/PROGRAMMA_OGNI_GIORNO.md`).

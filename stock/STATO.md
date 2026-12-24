@@ -1,10 +1,11 @@
 # Lo stato dell'area azioni
 
-## Compito in corso (24 dicembre 2026, inizio 05:45 UTC): «una strategia in profitto ogni giorno», almeno 5 ore, nessuna risposta prima
-Parole del proprietario e definizione di «vincente»: `PROGRAMMA_OGNI_GIORNO.md`. Fatto fin qui (06:55 UTC): 160, 161 (opzioni a zero e un giorno: perdono, chiuse anche sul 2025-2026), 162 (modello che impara: non passa), 163 (interessi più poco rischio: la riga regolarità-guadagno),
-164 (stop e prese di profitto: tolgono guadagno). **Scoperta**: Alpaca dà i prezzi ufficiali delle aste (`ricerca/scarica_aste.py`, `ricerca/aste.py`); la 13 regge anche così (Sharpe circa 1,0-1,3). **Pista forte: 171-172**, la notte fra azioni decisa alle 15:45 e tutta
-alle aste (posto di «oggi» + posto della notte a un anno, 25 al rialzo e 25 al ribasso): sviluppo 19,5% l'anno oltre gli interessi a leva 1, Sharpe 2,5, ogni anno in guadagno; con 10.000 $ veri, azioni intere, leva 2: 34,5% l'anno, discesa −13,8% (`ricerca/prova_172/`).
-**Prossimi passi**: finire B e C della 172 (barre 15:13-15:29 in scarico), scegliere come scritto nelle regole, aprire una volta il 2025-2026 (dati già scaricati: `aste500c`, `ore1545c`), poi 173 (il giorno), 167 (1.500 titoli), 165 (miscela), revisore, paper. Scarichi in fila: `scratchpad/catena.sh`.
+## Compito del 24 dicembre 2026: «una strategia in profitto ogni giorno» (05:45 UTC, almeno 5 ore)
+Parole del proprietario e definizione di «vincente»: `PROGRAMMA_OGNI_GIORNO.md`. **Trovata: la notte fra azioni con il modello, prova 176 versione V2** (`ricerca/prova_176/RISULTATI_V2.md`; revisioni `revisioni/2026-12-24-prova-175.md`, `-176.md`, `-176-v2.md`). Ogni sera 25 azioni comprate e 25 vendute allo scoperto fra le 1.500 più scambiate, asta di chiusura → asta
+d'apertura. Oltre gli interessi, leva 1: 32,8% l'anno nel 2018-2024, 29,8% nel 2025-2026 (33,1 e 24,6), discesa −8,4% e −10,8%; con 10.000 $ e azioni intere 35,7% e 28,3% contro 13,5% e 11,3% dello SPY. **Non è «ogni giorno»**: 60 e 54 giorni su 100, 79 e 83 mesi su 100; manca di 4 notti la soglia scritta. Attesa onesta 10-15% l'anno.
+* **Nel paper dal 24/12** (`paper/notte_t5.py`, agganciato a `paper.aggiorna`; lettura in avanti `paper/LETTURA_NOTTE.md`): prima notte 24 → 28 dicembre. Riaddestrare a inizio gennaio (`prova_176.insieme anni 2027` e `prova_176.prova modelli 2027`, poi copiare i file in `paper/modelli/`): i dati del 2026 vanno prima riscaricati fino al 31/12.
+* **Prossimo passo, del proprietario**: ordini d'asta di prova (riga 13 di `da_fare_proprietario.md`).
+* Fatte oggi 18 prove, 160-178 (registro ed elenco aggiornati). La 13 regge anche con i prezzi ufficiali delle aste (8,2% e 19,1% l'anno con 50 per lato).
 
 ## Progetto in corso (dal 23 dicembre 2026): il demo che batte lo SPY, controllato e sulla macchina
 Obiettivo del proprietario (21 dicembre): rendere più dello SPY degli stessi giorni, senza scendere di più.
