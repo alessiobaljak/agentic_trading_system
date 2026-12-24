@@ -62,3 +62,15 @@ Con 0,02% per lato il 2018 va in perdita (−3,7%) e il 2025-2026 scende a 15,2%
 calcolata sull'asta sbagliata): il 2018-2024 passa da 36,6% a 36,4%. **La definizione di «vincente» scritta stamattina manca nei due periodi per la sola quota di giorni buoni**: 1.048 giorni su 1.761 (ne servivano 1.057) e 54,9% contro 55,3%. Tutto il resto della definizione è passato. Non si ritocca la definizione dopo aver visto i numeri.
 **Tasse di vendita arrotondate al centesimo** (domanda 1 del revisore): la documentazione attuale di Alpaca (docs.alpaca.markets, «Regulatory Fees», letta il 24/12/2026 dal motore di ricerca) dice che si sommano e si arrotondano una volta a fine giornata, non per ordine: al massimo 1 centesimo al giorno, trascurabile. Pagine d'aiuto più vecchie dicono per ordine:
 da confermare con gli ordini di prova.
+
+**Più giorni buoni in cambio di meno guadagno** (`regolarita.py`: quota fissa del conto nella strategia, resto a interesse, 0,01% di scarto per lato, azioni non intere; non è una scelta, è la misura dello scambio)
+
+| Quota del conto | 2018-2024: anno, giorni, mesi buoni, discesa | 2025-2026 |
+|---|---|---|
+| 5% | 3,8%, 75%, 95%, −0,4% | 5,4%, 70%, 96%, −0,2% |
+| 20% | 8,0%, 62%, 89%, −1,8% | 8,6%, 58%, 92%, −1,9% |
+| 50% | 16,9%, 59%, 80%, −4,6% | 15,1%, 55%, 83%, −5,6% |
+| 100% | 33,2%, 58%, 79%, −9,0% | 26,3%, 55%, 79%, −11,6% |
+| Solo interessi | 2,4% | 4,3% |
+
+Con 10.000 $ e azioni intere le quote piccole non si possono fare (200 $ per titolo a conto pieno): servono 50.000 $ o più.
