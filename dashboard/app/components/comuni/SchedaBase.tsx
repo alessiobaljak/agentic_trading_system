@@ -61,6 +61,10 @@ export interface PropsSchedaBase {
   unita: string;
   metriche: Metriche;
   adesso: number;
+  /** il nome del primo riquadro quando non è il giorno in corso (le azioni: «Il 22 dic», l'ultimo giorno di borsa) */
+  etichettaOggi?: string;
+  /** al posto di «aggiornato 3 min fa», per i conti che si fanno una volta al giorno («calcolata fino al 22 dic») */
+  aggiornatoTesto?: ReactNode;
   /** il testo dello stato, mostrato solo se non è «acceso» */
   stato?: string | null;
   /** la riga delle posizioni (per esempio `<RigaPosizioni comprate={24} vendute={23} />`) */
@@ -76,7 +80,7 @@ export interface PropsSchedaBase {
 
 export default function SchedaBase(p: PropsSchedaBase) {
   const m = p.metriche;
-  const vecchio = m.aggiornato != null && p.adesso - m.aggiornato > VECCHIO_S;
+  const vecchio = p.aggiornatoTesto == null && m.aggiornato != null && p.adesso - m.aggiornato > VECCHIO_S;
   return (
     <article className="cr-scheda" data-tipo={p.tipo} style={{ '--colore-scheda': p.colore } as CSSProperties}>
       <TestaScheda nome={p.nome} colore={p.colore} tipo={p.tipo} etichetta={p.etichetta} descrizione={p.descrizione} />
@@ -90,7 +94,7 @@ export default function SchedaBase(p: PropsSchedaBase) {
 
       <dl className="cr-numeri">
         <div>
-          <dt>Oggi</dt>
+          <dt>{p.etichettaOggi ?? 'Oggi'}</dt>
           <dd><Delta x={m.oggi} /></dd>
         </div>
         <div>
@@ -111,7 +115,7 @@ export default function SchedaBase(p: PropsSchedaBase) {
           {p.partenza}
           {p.partenza ? ' · ' : null}
           <span className={vecchio ? 'cr-vecchio' : undefined}>
-            {vecchio ? 'dato vecchio: ' : ''}aggiornato {m.aggiornato ? durataFa(p.adesso, m.aggiornato) : '—'}
+            {p.aggiornatoTesto ?? <>{vecchio ? 'dato vecchio: ' : ''}aggiornato {m.aggiornato ? durataFa(p.adesso, m.aggiornato) : '—'}</>}
           </span>
         </span>
         {p.righeExtra}

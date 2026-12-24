@@ -3,12 +3,26 @@
 La dashboard si chiama **Plancia**. In alto ci sono le aree (**Crypto**, **Azioni**; la lista è in `app/components/aree.ts`). Toccando
 un'area si apre la sua prima pagina, e a sinistra c'è il menu delle sue pagine; sul telefono il menu è il pulsante ☰.
 
-L'area Azioni oggi ha una pagina sola, un segnaposto: `app/components/stock/Azioni.tsx` (indirizzo `#azioni/strategie`). Legge
-`/azioni` da Firebase con la forma qui sotto e la mostra con i mattoni comuni. Senza dati scrive una riga sola: «La scheda delle azioni
-la riempie la sessione “trading stock”: nessun dato ancora su Firebase».
+**L'area Azioni è speculare all'area Crypto** (il proprietario, 24 dicembre 2026: «crypto ha dettagli e strategie mentre stock no [...] stock deve
+essere speculare a crypto»). Le stesse tre pagine, nello stesso ordine, con gli stessi pannelli (test `tests/test_dashboard_azioni.py`):
 
-La cartella `app/components/stock/` è vostra: cambiate `Azioni.tsx` come volete e aggiungete lì i vostri componenti e le vostre
-pagine (sezione 2).
+| Pagina | File in `app/components/stock/` | Cosa c'è |
+|---|---|---|
+| Strategie (`#azioni/strategie`) | `Strategie.tsx` | ordini veri (i due demo, il conto vero che non c'è), paper, curve a 100, secondo demo contro la borsa |
+| Dettagli (`#azioni/dettagli/<demo1, demo2, 20…>`) | `Dettagli.tsx`, `ContoDemo.tsx`, `SecondoDemo.tsx` | una strategia alla volta: numeri, profitto, mese per mese, giorno per giorno, posizioni, ultimo cambio, conto |
+| Archivio (`#azioni/archivio/<prove, promosse>`) | `Archivio.tsx` | tutte le prove e le promosse (`strategie.json`) |
+
+* **Una strategia nuova** nel paper o nel demo: una riga in `STRATEGIE_AZIONI` (`elenco.ts`) e la sua linea in `dashboard/strumenti/azioni_dati.py`
+  (`LINEE`, e `serie_passate` per il passato mese per mese; poi `python3 dashboard/strumenti/azioni_dati.py --mesi`).
+* **I giorni del paper** li riscrive da solo GitHub (`.github/workflows/dashboard_azioni.yml`) a ogni cambio di `stock/paper/paper_60_61.csv`.
+* **I giorni del secondo demo**: la pagina ha quelli del `giornale.csv` nel repository (21 e 22 dicembre) e l'ultimo giro dal vivo. Per avere tutti i
+  giorni la macchina scriva in `/azioni/demo2` anche `giorni`: `{"2026-12-23": {"20": 10066.1, "50": …}}` (il valore di ogni parte a ogni giro).
+
+* **Da controllare (24 dicembre 2026, dalla sessione crypto)**: la serie della prova 20 in `prova_020/risultati/serie_nette.csv.gz` è a zero dal 17 al
+  31 dicembre 2024 (finestra di Natale non chiusa al taglio), mentre `chiuso_serie_CAL_vigilia_di_festa_SPY_lungo_completa.csv` ha quei 10 giorni, in
+  perdita. Il 2024 della 20 viene +3,3% invece di +6,2%, e il gruppo 20+50+88+96 a leva 2 +18,9% invece di +20,9%; cambia anche lo Sharpe 2016-2024.
+
+La cartella `app/components/stock/` è vostra.
 
 ## 1. Cosa scrivere su Firebase (Realtime Database, sotto `/azioni`)
 
@@ -68,7 +82,7 @@ Le pagine dell'area le dichiarate voi, in `app/components/stock/area.tsx` (`AREA
   è il modo giusto per una scelta dentro la pagina, come i pulsanti delle strategie in Crypto → Dettagli.
 
 **Testata facoltativa.** `Testata` è un componente mostrato in cima a tutte le pagine dell'area. Crypto la usa per «bot vivo» e gli
-allarmi del demo. Per le azioni si potrebbe spostare lì la `RigaStatoBase` che oggi sta dentro `Azioni.tsx`.
+allarmi del demo. Le azioni la usano per il servizio vivo e gli allarmi dei demo (`stock/Stato.tsx`).
 
 Un'area nuova in futuro (per esempio «Forex»): una cartella sua con il suo `area.tsx` e una riga in `app/components/aree.ts`.
 
@@ -103,7 +117,7 @@ Importateli da un punto solo, `app/components/comuni` (`index.ts` li elenca). No
 I colori sono `var(--serie-1)` … `var(--serie-7)`, validati in chiaro e in scuro. Usateli nell'ordine fisso di `ordine`, mai a rotazione.
 Per un grafico nuovo seguite la skill `dataviz`: una sola scala, leggenda, valori al tocco.
 
-`app/components/stock/Azioni.tsx` mostra come si usano tutti questi mattoni insieme.
+`app/components/stock/Strategie.tsx` e `Dettagli.tsx` mostrano come si usano tutti questi mattoni insieme.
 
 ## 4. Provarla in locale, senza Firebase
 

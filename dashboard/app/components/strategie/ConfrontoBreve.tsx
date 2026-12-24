@@ -13,8 +13,9 @@ import { Suggerimento } from '../comuni/Suggerimento';
 const DEMO = defDi('demo_binance');
 const PAPER = defDi('paper_g1');
 
-function Curva({ c, chiave, colore, nome, dominio }: {
-  c: ConfrontoFase; chiave: 'demo' | 'paper'; colore: string; nome: string; dominio: [number, number];
+/** La piccola curva di una voce del confronto (anche per le azioni: il secondo demo contro la borsa). */
+export function Curva({ c, chiave, colore, nome, dominio }: {
+  c: Pick<ConfrontoFase, 'curva' | 'partenza'>; chiave: 'demo' | 'paper'; colore: string; nome: string; dominio: [number, number];
 }) {
   const ultimo = c.curva.reduce((i, r, k) => (r[chiave] != null ? k : i), -1);
   return (

@@ -53,6 +53,8 @@ export interface DefStrategia {
    *  dicembre 2026 con la tendenza, partiti da 10.000 il primo giorno: senza, il loro primo giorno non si vedeva) */
   primoGiornoDallaBase: boolean;
   unita: '$' | 'USDT';
+  /** solo le azioni: i giorni sono quelli di borsa (niente sabato, domenica e feste) */
+  borsa?: boolean;
 }
 
 /** L'ordine dei colori è quello della tavolozza validata (slot 1-6), assegnato alla strategia una volta per tutte. */
