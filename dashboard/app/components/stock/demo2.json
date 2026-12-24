@@ -1,9 +1,9 @@
 {
- "aggiornato": "2026-12-23T14:55-05:00",
+ "aggiornato": "2026-12-24T02:44-05:00",
  "primo_giro": false,
  "messaggio": null,
  "ultimo_giro": "2026-12-22",
- "prossimo_giro": "2026-12-23",
+ "prossimo_giro": "2026-12-28",
  "conto": {
   "valore": 99870.72,
   "parti": 49871.15,
@@ -128,8 +128,8 @@
    "chiusa": null,
    "prossima": {
     "regola": "Ogni giorno: SPY se ieri il VIX a 9 giorni non superava il VIX, fuori se lo superava.",
-    "testo": "Controlla ogni giorno alle 15:40; il prossimo giro è mercoledì 23/12/2026.",
-    "data": "2026-12-23"
+    "testo": "Controlla ogni giorno alle 15:40; il prossimo giro è lunedì 28/12/2026.",
+    "data": "2026-12-28"
    },
    "uguale_a": [
     20,
@@ -176,8 +176,8 @@
    "chiusa": "2026-12-23",
    "prossima": {
     "regola": "",
-    "testo": "Chiusa da te il 23/12/2026: vende tutto al prossimo giro, mercoledì 23/12/2026.",
-    "data": "2026-12-23"
+    "testo": "Chiusa da te il 23/12/2026: vende tutto al prossimo giro, lunedì 28/12/2026.",
+    "data": "2026-12-28"
    },
    "uguale_a": [
     20,

@@ -71,13 +71,21 @@ def dati(et="sviluppo"):
     Z.to_parquet(DATI / f"p176_{et}.parquet"); print(Z.shape, Z.g.min().date(), Z.g.max().date(), "titoli al giorno", round(len(Z) / Z.g.nunique()))
 
 
-def anno(a, et="sviluppo"):
+def modelli(a):
+    """I 5 modelli della 175 per l'anno a, allenati sui 500 grandi fino all'anno prima, salvati."""
+    import joblib
     from sklearn.ensemble import HistGradientBoostingRegressor
     B = pd.read_parquet(DATI / "p175_sviluppo.parquet", columns=["g", "sim", "y", "nspy"] + T.F)
     if a > 2025: C = pd.read_parquet(DATI / "p175_chiuso.parquet", columns=["g", "sim", "y", "nspy"] + T.F); B = pd.concat([B, C[C.g > B.g.max()]], ignore_index=True)
-    y = B.g.dt.year; gt = np.sort(B.g[y < a].unique()); tr = B[(y < a) & (B.g <= gt[-6]) & B.y.notna()]; t = (tr.y - tr.nspy).clip(-.05, .05); te = pd.read_parquet(DATI / f"p176_{et}.parquet"); te = te[te.g.dt.year == a]; p = np.zeros(len(te))
-    for s in range(1, 6): p += HistGradientBoostingRegressor(max_iter=200, learning_rate=.03, max_leaf_nodes=15, min_samples_leaf=2000, l2_regularization=1.0, early_stopping=False, max_features=.5, random_state=s).fit(tr[T.F], t).predict(te[T.F]) / 5
-    te[["g", "sim", "y", "yb", "nspy", "giorni", "giu", "P1", "ch", "usd_ch", "usd_ap", "notte252", "oggi"]].assign(T5=p).to_parquet(DATI / f"p176_{et}_{a}.parquet"); print(a, len(tr), len(te), flush=True)
+    y = B.g.dt.year; gt = np.sort(B.g[y < a].unique()); tr = B[(y < a) & (B.g <= gt[-6]) & B.y.notna()]; t = (tr.y - tr.nspy).clip(-.05, .05)
+    L = [HistGradientBoostingRegressor(max_iter=200, learning_rate=.03, max_leaf_nodes=15, min_samples_leaf=2000, l2_regularization=1.0, early_stopping=False, max_features=.5, random_state=s).fit(tr[T.F], t) for s in range(1, 6)]
+    (DATI / "p176").mkdir(exist_ok=True); joblib.dump(L, DATI / "p176" / f"m_{a}.joblib", compress=3); print(a, len(tr), flush=True)
+
+
+def anno(a, et="sviluppo"):
+    import joblib
+    L = joblib.load(DATI / "p176" / f"m_{a}.joblib"); te = pd.read_parquet(DATI / f"p176_{et}.parquet"); te = te[te.g.dt.year == a]; p = sum(m.predict(te[T.F]) for m in L) / 5
+    te[["g", "sim", "y", "yb", "nspy", "giorni", "giu", "P1", "ch", "usd_ch", "usd_ap", "notte252", "oggi"]].assign(T5=p).to_parquet(DATI / f"p176_{et}_{a}.parquet"); print(a, len(te), flush=True)
 
 
 def conto(et="sviluppo"):
@@ -91,5 +99,6 @@ def conto(et="sviluppo"):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    if a[0] == "anno": anno(int(a[1]), *(a[2:]))
+    if a[0] == "anno": [anno(int(y), a[2]) for y in a[1].split(",")]
+    elif a[0] == "modelli": [modelli(int(y)) for y in a[1].split(",")]
     else: {"dati": dati, "conto": conto, "giorni_c": giorni_c}[a[0]](*a[1:])

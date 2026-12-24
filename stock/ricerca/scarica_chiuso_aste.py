@@ -51,7 +51,7 @@ if __name__ == "__main__":
         per = lambda n: {m: set(x["simbolo"]) for m, x in (lambda v: v.assign(m=pd.to_datetime(v["mese"]).dt.to_period("M")))(dc.universo_mensile(n)).groupby("m")}
         V, W = per(1500), per(500); U = {m: sorted(V[m] - W.get(m, set())) for m in V}
         G = pd.read_csv(D / "SPY.csv", index_col=0, parse_dates=True).index if dev else pd.DatetimeIndex(sorted(pd.Timestamp(f.stem) for f in (D / "ore1545c").glob("*.parquet")))
-        L = [(g, U[g.to_period("M")], *((("12:13", "12:29") if str(g.date()) in cor else ("15:13", "15:29")) if q else (("12:40", "12:44") if str(g.date()) in cor else ("15:40", "15:44"))), c / f"{g:%Y-%m-%d}.parquet") for g in G if g.to_period("M") in U and (g <= pd.Timestamp("2024-12-31")) == dev and g >= pd.Timestamp("2016-02-01")]
+        L = [(g, U[g.to_period("M")], *((("12:13", "12:29") if str(g.date()) in cor else ("15:13", "15:29")) if q else (("12:40", "12:44") if str(g.date()) in cor else ("15:40", "15:44"))), c / f"{g:%Y-%m-%d}.parquet") for g in G if g.to_period("M") in U and (g <= pd.Timestamp("2024-12-31")) == dev and g >= pd.Timestamp("2018-01-02" if q else "2016-02-01")]
         with ThreadPoolExecutor(6) as ex:
             for n, _ in enumerate(ex.map(finestra, L)):
                 if n % 100 == 0: print(n, len(L), round(time.time() - t0), flush=True)

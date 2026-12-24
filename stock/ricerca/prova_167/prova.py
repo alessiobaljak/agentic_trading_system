@@ -473,16 +473,27 @@ def notti():
                                              "notte_barre": float(B["nt"][i + 1][j])})
                     r[v] = segno * 0.5 / n * r["notte"]
     righe = []
-    for (g, s), r in sorted(trovate.items()):
+    fc = RIS / "operazioni_cache.json"
+    cache = json.loads(fc.read_text()) if fc.exists() else {}
+    print("casi da controllare:", len(trovate), "| già in memoria:", len(cache), flush=True)
+    for k_, (g, s) in enumerate(sorted(trovate)):
+        r = trovate[(g, s)]
         cp = mat["Close"].at[r["prima"], s] if r["prima"] in mat["Close"].index and s in mat["Close"] else np.nan
         op = mat["Open"].at[g, s] if g in mat["Open"].index and s in mat["Open"] else np.nan
         r["chiusura_grezza_prima"], r["apertura_grezza"] = cp, op
         r["notte_grezza"] = op / cp - 1
-        r["operazioni_alpaca"] = operazioni(s, g)
+        chiave = f"{g.date()} {s}"
+        if chiave not in cache:
+            cache[chiave] = operazioni(s, g)
+            if len(cache) % 25 == 0:
+                fc.write_text(json.dumps(cache))
+                print(k_, flush=True)
+        r["operazioni_alpaca"] = cache[chiave]
         rap = 1 + r["notte"]
         rr = rap if rap > 1 else 1 / rap
         r["vicino_a_rapporto_intero"] = bool(round(rr) >= 2 and abs(rr / round(rr) - 1) < 0.04)
         righe.append(r)
+    fc.write_text(json.dumps(cache))
     d = pd.DataFrame(righe)
     d.to_csv(RIS / "notti_oltre_40.csv", index=False)
     # peso sul risultato

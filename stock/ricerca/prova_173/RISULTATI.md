@@ -1,0 +1,3 @@
+# Prova 173: il giorno fra azioni alle aste, al contrario del salto. Debole (24/12/2026)
+2016-2024, aste ufficiali, solo i titoli con scambi prima dell'apertura (in media 173 su 500). V0 (salto e notte a 63 sedute, 25 per lato): 10,0% l'anno, Sharpe 0,78, t 2,23, un anno negativo (2022 −2,6%), discesa −19%, 51,3% di giorni buoni; con 0,01% di scarto per lato 4,9%, con 0,02% zero. La migliore è G3 (con la notte a 252): 12,9%, t 2,77.
+**Periodo chiuso non aperto**: la regola lo legava all'apertura della 172, già letta e non passata. **Cosa abbiamo capito**: il giorno va davvero al contrario della notte, ma oscilla tre volte tanto: rende per unità di rischio un terzo della notte.
