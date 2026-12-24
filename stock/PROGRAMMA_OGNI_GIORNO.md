@@ -27,3 +27,5 @@ Se niente passa si dice, senza abbassare la soglia dopo i numeri.
 | 163 | Interessi più una piccola quota di rischio: quanti giorni buoni per ogni punto di guadagno in più | serie già salvate |
 | 164 | Presa di profitto e stop in giornata su SPY e QQQ, con segnali semplici: quanto costa alzare i giorni buoni | minuti 2016-2024 |
 | 165 | La miscela di tutto ciò che resta in piedi, con pesi decisi solo sul passato | serie delle prove |
+| 166 | Un modello che impara dentro la giornata sui fondi più scambiati, con tutti gli indicatori insieme | barre da 5 minuti, 22 fondi, 2016-2024 |
+| 167 | La notte fra 1.500 azioni invece di 500, con il capitale vero e le azioni intere | giornalieri e aste, 2016-2024 |
