@@ -367,3 +367,6 @@ Stime dello scout (USDT l'anno su 1.000), tutte per le settimane di forte rialzo
 
 ## Idee nuove del 23 dicembre 2026 (20:17, scout; rapporto `research/scout/idee_2026-12-23_giro2017.md`)
 Stime dello scout (USDT l'anno su 1.000): **SQ** comprare la moneta che sale forte contro chi è venduto e sta pagando, circa 15 (0,10 × 150; prova 298: **no**, contro il Bitcoin il guadagno sparisce); lo specchio della prova 112 (rialzo in un'ora con posizioni chiuse), circa 5 (0,07 × 70; prova 299: **no**, dopo la salita il prezzo non va da nessuna parte).
+
+## Idee nuove del 24 dicembre 2026 (08:17, scout; rapporto `research/scout/idee_2026-12-24_giro0817.md`)
+Stime dello scout (USDT l'anno su 1.000): **FP** il flusso degli ordini a pronti fra le monete, chi compra davvero e senza leva, circa **35** (0,12 × 300; prova 300, in corso); **F5 che non vende le monete molto comprate a pronti**, circa 8 (solo se la 300 regge); la febbre coreana, circa 5 (il dato c'è); le visite a Wikipedia per Bitcoin ed Ether, circa 3.
