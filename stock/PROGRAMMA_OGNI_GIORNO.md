@@ -34,3 +34,4 @@ Se niente passa si dice, senza abbassare la soglia dopo i numeri.
 
 **24/12, 06:10 UTC, scoperta che tocca il lavoro vecchio**: Alpaca dà i prezzi ufficiali delle aste. La 13 (e 6, 12, 117, 140) usava come apertura il primo scambio della giornata, non l'asta: va ricalcolata (aggiunta alle regole della 162).
 | 170 | La notte fra azioni con ordini limite d'asta scelti da un modello (unisce 13 e 169) | aste ufficiali, prezzi 15:40-15:44 |
+| 171 | La notte fra azioni decisa alle 15:58: rimbalzo di fine seduta, oggi, e la 13, sommati | minuti 15:50-15:59 e aste ufficiali |
