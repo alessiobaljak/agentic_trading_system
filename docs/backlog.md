@@ -1102,6 +1102,12 @@ messaggio del monitor per i conti che ripartono da soli), C441 (la dashboard mos
 * i 9 test che controllano il nome e il file della strategia, e i documenti; con le chiavi del secondo demo mancanti nessun allarme (resto di C416).
 **La data**: il 4 gennaio 2027 è un lunedì; per comprare quel lunedì tutto va acceso entro domenica 3 gennaio sera, altrimenti il primo acquisto è l'11.
 
+### P60. Le candele orarie di 17 monete mancavano fino al 24 dicembre 2026
+La verifica della prova 299 ha scaricato 272 file orari che mancavano (17 monete, 2021-2024). Prima le ore di 77 monete-settimana di F5 (0,54% del peso) non c'erano e lo stop di conto le leggeva dalle giornaliere.
+Con i file completi il conto di F5 cambia dello 0,08% alla fine e fino a 5 punti in un giorno (`programma7/RISULTATI_TRECENTESIMA.md`): nessun verdetto dipende da questo, ma i confronti «identico alla base salvata» delle
+prove nuove falliscono. Da fare: rifare una volta sola le serie base salvate (`base_F5` della 257, `confronto_T1s_F5` della 289) e i mesi della dashboard, e controllare che nessun verdetto cambi. Rinviato a dopo il 4 gennaio:
+non cambia la scelta.
+
 ### P51. Vercel ha fermato le pubblicazioni della dashboard per 24 ore (19 dicembre 2026)
 Il commit 6814326 (le tre strategie nuove del paper nella dashboard) ha lo stato di Vercel «Deployment rate limited — retry in 24 hours» (20:56 UTC);
 l'ultima pubblicazione riuscita è b7f205a (20:13 UTC). Il piano gratuito ha un tetto di pubblicazioni al giorno, e il branch riceve decine di push al
