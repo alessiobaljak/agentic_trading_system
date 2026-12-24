@@ -8,6 +8,7 @@
  *   CurveA100       — le curve di più strategie messe a 100 alla stessa data, con la scelta della partenza e la leggenda;
  *   RigaStatoBase   — vivo / ultimo segnale / ultimo aggiornamento e gli avvisi in rosso;
  *   Pesi            — comprate e vendute con i pesi, barre orizzontali;
+ *   Pannello, Riquadro — il pannello bianco con il titolo e i riquadri grigi dei numeri (pagine di dettaglio);
  *   Info, Suggerimento, Colonna — la «i» che si apre al tocco, il riquadro dei grafici al tocco, la colonna arrotondata.
  *
  * E i conti (lib/conti.ts): metricheDaSerie, curveA100, pct, punti, soldi, giornoBreve, giornoNelFuso, oraItaliana, durataFa,
@@ -21,6 +22,7 @@ export { default as RigaStatoBase } from './RigaStato';
 export type { AvvisoStato } from './RigaStato';
 export { default as Pesi } from './Pesi';
 export { Info } from './Info';
+export { Pannello, Riquadro } from './Pannello';
 export { Suggerimento } from './Suggerimento';
 export type { VoceSuggerimento } from './Suggerimento';
 export { Colonna } from './Colonna';
