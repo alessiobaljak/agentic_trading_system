@@ -262,7 +262,7 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
       )}
 
       {d.arrivato && mesi && (
-        <Pannello titolo="Mese per mese" destra="guadagno in %, spese comprese"
+        <Pannello titolo="Mese per mese" destra="guadagno in % e portafoglio da 10.000"
           info={eventi
             ? 'Prima della partenza nel bot: gli eventi dal 2021 con il 5% del capitale ciascuno, il risultato diviso in parti uguali sui giorni in cui erano aperti. Poi i numeri veri del bot.'
             : `Prima della partenza nel bot: la strategia rifatta sui prezzi di Binance, al 300%, con spese e funding e con lo stop a −35%${def.tipo === 'demo' ? '' : ' (lo stop il conto virtuale non ce l\'ha)'}. Poi i numeri veri del bot, che fino ai primi di dicembre 2026 lavorava al 200%.`}>

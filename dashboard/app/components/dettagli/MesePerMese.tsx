@@ -7,6 +7,9 @@ import { giornoBreve } from '../../lib/strategie';
  * Il guadagno di ogni mese dal 2021, i mesi in riga e gli anni in colonna (il proprietario, 23 dicembre 2026: «una visualizzazione come
  * l'immagine che mi hai creato»): blu in guadagno, rosso in perdita, più forte più il numero è grande; il numero è sempre scritto, quindi il
  * colore non è mai l'unico segno. La cornice dice quali mesi hanno giorni veri del bot: gli altri sono un calcolo sul passato.
+ * Sotto ogni percentuale il valore del portafoglio a fine mese (il proprietario, 24 dicembre 2026: «parti da 10k e poi riporti a fine mese il
+ * valore del portafoglio»): da 10.000 a gennaio 2021, reinvestendo tutto. Sempre 10.000 per tutte le strategie, anche per i demo che
+ * lavorano con 1.000.
  */
 const MESI = ['Gen', 'Feb', 'Mar', 'Apr', 'Mag', 'Giu', 'Lug', 'Ago', 'Set', 'Ott', 'Nov', 'Dic'];
 // il colore pieno: da +50% in su e da −25% in giù (una perdita pesa più di un guadagno uguale)
@@ -18,8 +21,25 @@ const numero = (r: number, cifre: number) => {
   return Number(v.replace(',', '.')) === 0 ? v : `${r > 0 ? '+' : '−'}${v}`;
 };
 
+const PARTENZA = 10_000;
+
+/** I dollari in poco spazio: «88.217», «1,25 mln», «248 mln». */
+function dollari(a: number): string {
+  return a >= 999_500 ? `${(a / 1e6).toLocaleString('it-IT', { maximumFractionDigits: a < 9_995_000 ? 2 : a < 99_950_000 ? 1 : 0 })} mln`
+    : Math.round(a).toLocaleString('it-IT', { useGrouping: 'always' } as unknown as Intl.NumberFormatOptions);
+}
+
 export default function MesePerMese({ dati }: { dati: DatiMesi }) {
   const { anni, mesi, perAnno, primoVero } = dati;
+  // il portafoglio a fine mese partendo da 10.000; in fondo quello a fine anno
+  const saldo: Record<string, number> = {};
+  const saldoAnno: Record<number, number> = {};
+  let conto = PARTENZA;
+  for (const k of Object.keys(mesi).sort()) {
+    conto *= 1 + mesi[k].r;
+    saldo[k] = conto;
+    saldoAnno[Number(k.slice(0, 4))] = conto;
+  }
   const chiave = (a: number, m: number) => `${a}-${String(m + 1).padStart(2, '0')}`;
   const elenco = Object.entries(mesi);
   const interi = elenco.filter(([, x]) => !x.parziale).map(([k, x]) => ({ k, r: x.r })).sort((a, b) => a.r - b.r);
@@ -54,6 +74,7 @@ export default function MesePerMese({ dati }: { dati: DatiMesi }) {
                   <td key={a} className={`${forza >= 85 ? 'forte' : ''}${x.delBot ? ' del-bot' : ''}`}
                     style={{ background: `color-mix(in srgb, var(--mese-${x.r >= 0 ? 'su' : 'giu'}) ${forza}%, var(--mese-zero))` }}>
                     {numero(x.r, 1)}{x.parziale ? '*' : ''}
+                    <span className="cr-mesi-soldi">{dollari(saldo[chiave(a, m)])}</span>
                   </td>
                 );
               })}
@@ -61,7 +82,11 @@ export default function MesePerMese({ dati }: { dati: DatiMesi }) {
           ))}
         </tbody>
         <tfoot>
-          <tr><th scope="row">Anno</th>{anni.map((a) => <td key={a}>{numero(perAnno[a], 0)}%</td>)}</tr>
+          <tr><th scope="row">Anno</th>{anni.map((a) => (
+            <td key={a}>{numero(perAnno[a], 0)}%
+              <span className="cr-mesi-soldi">{dollari(saldoAnno[a])}</span>
+            </td>
+          ))}</tr>
         </tfoot>
       </table>
       <p className="cr-sotto cr-mesi-nota">
@@ -70,6 +95,10 @@ export default function MesePerMese({ dati }: { dati: DatiMesi }) {
             sono un <b>calcolo sul passato</b>, non soldi guadagnati.</>
         ) : <>Tutto <b>calcolo sul passato</b>: il bot non ha ancora numeri suoi.</>}{' '}
         * Mese non intero.
+      </p>
+      <p className="cr-sotto cr-mesi-nota">
+        Sotto ogni percentuale c&apos;è il <b>valore del portafoglio a fine mese</b> in dollari, partendo da 10.000 a gennaio 2021. Le cifre molto
+        grandi non sono realistiche: con tanti soldi i tuoi stessi ordini muoverebbero il prezzo.
       </p>
     </>
   );
