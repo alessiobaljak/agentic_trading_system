@@ -1,0 +1,19 @@
+# Prova 172: la notte fra azioni tutta alle aste, da mettere sul conto (regole scritte prima del calcolo, 24/12/2026, 06:42 UTC)
+
+**Da dove nasce (dichiarato)**: nella 171 la versione decisa alle 15:45 ed eseguita solo con ordini d'asta (E3: posto di «oggi» più posto della notte media a 252 sedute) è risultata la migliore sullo sviluppo intero: 50 titoli per lato, 13,3% l'anno oltre gli interessi a leva 1,
+Sharpe 2,16, t 6,1, ogni anno 2016-2024 in guadagno, discesa −6,3%, 56% di giorni e 69% di mesi buoni; 25 per lato 18,7%, Sharpe 2,25; 10 per lato 28,3%, Sharpe 2,24. **Tutto questo è già visto**: il giudizio vero lo dà il 2025-2026, mai guardato per «oggi».
+**Cosa si prova qui**: (a) se il movimento degli ultimi 15, 30, 60 minuti prima delle 15:45, al contrario, aggiunge qualcosa (è il pezzo di «rimbalzo di fine seduta» che si può conoscere in tempo); (b) la forma che entra in un conto vero.
+**Dati**: come la 170, più barre da 15 minuti 13:30-15:44 (`dati/quarti/`). Mossa k = P1 / prezzo di chiusura della barra che finisce k minuti prima delle 15:45 − 1.
+**Decisione alle 15:45**, ordini d'asta di chiusura mandati entro le 15:50, uscita con ordini d'asta d'apertura il giorno dopo (mandati prima delle 9:28). Prezzi: aste ufficiali. Tassa SEC, prestito 3% l'anno sul venduto, nessuno scarto; letture con 0,01% 0,02% e 0,05% per lato.
+**Segnali**: A = oggi + notte252; B15, B30, B60 = A + posto di −(mossa k); C = A + B15 con «oggi» misurato solo fino a 60 minuti prima delle 15:45. **Titoli per lato**: 10, 25, 50. **Versioni**: 5 × 3 = 15.
+**Scelta della versione da portare al periodo chiuso** (scritta ora): segnale A, salvo che una delle altre quattro abbia, con 25 titoli per lato, un t più alto di almeno 0,7 e più anni o uguali in guadagno; titoli per lato 25 (conto da 10.000 $ a leva 2: parti da 400 $). Se passa A resta A.
+**Il conto**: azioni intere, titoli con prezzo entro la parte, 10.000 / 25.000 / 50.000 / 100.000 $, leva 1 e 2, interessi sui contanti: a fine giornata il lato al rialzo occupa metà conto a leva 1 e tutto a leva 2, quindi interessi su metà conto a leva 1 e zero a leva 2 (corretto prima del calcolo: la prima stesura contava di più). Forme: L+C (al rialzo e al ribasso), L−SPY (al rialzo e SPY al ribasso), solo L.
+**Correzione dei dati, uguale per tutti**: notti con il fattore di aggiustamento rotto (scorpori e simboli riusati: rendimento oltre ±40% in cui l'asta d'apertura non torna con la barra non aggiustata del giorno dopo) elencate una per una e riportate con e senza.
+**Lettura nel 2025-2026** (una volta, versione scelta, forma L+C a leva 1): passa se rende più degli interessi in tutti e due gli anni, t almeno 1,5 (due anni soli), giorni buoni al massimo 5 punti sotto lo sviluppo; a leva 2 deve rendere più dello SPY degli stessi giorni con discesa non superiore (criterio del
+proprietario). Poi backtest-auditor, sviluppo e chiuso insieme, prima di chiamarla vincente e prima del paper.
+
+**Modifica prima del calcolo (24/12, 06:45 UTC)**: le barre da 15 minuti si scaricano troppo piano (pagine piccole). Si usano le barre al minuto 15:13-15:29: mosse a 15 e 30 minuti (prezzo medio delle barre 15:28-15:29 e 15:13-15:14 contro P1). B60 cade; C usa «oggi» misurato fino alle 15:14. Versioni: 4 × 3 = 12. I segnali con A sono già stati
+calcolati (tabella in `risultati/varianti_sviluppo.csv`), B e C no.
+
+**Seconda modifica, sullo sviluppo e prima di aprire il 2025-2026 (24/12, 06:50 UTC)**: niente vendite allo scoperto sui titoli scesi oltre il 7% dalla chiusura di ieri alle 15:45. Motivo di esecuzione, non di guadagno: sotto −10% la regola americana limita le vendite allo scoperto (il 2% delle vendite del segnale A), e il margine a −7% copre chi scende ancora
+prima della chiusura. Effetto misurato sullo sviluppo: 19,5% l'anno contro 19,2%, Sharpe 2,48 contro 2,29. La versione senza il divieto resta accanto.
