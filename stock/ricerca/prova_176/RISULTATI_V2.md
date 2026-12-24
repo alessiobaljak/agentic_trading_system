@@ -25,10 +25,33 @@ periodi, anche a leva 2 con 10.000 $.
 **Da non dimenticare**: nessun ordine d'asta vero è mai stato fatto; 0,065% di scarto per lato azzera tutto; il 2020 pesa molto; il 2025-2026 è stato letto anche con le versioni sorelle. Attesa per il futuro ben sotto questi numeri (vedi revisione).
 
 ## Dopo la revisione (`stock/revisioni/2026-12-24-prova-176-v2.md`: PASS sui numeri; la lettura non passa per 4 notti in guadagno su 487)
-* **Società mancanti** (`completo.py`): aggiunte 241 società uscite dalla borsa o rinominate che l'elenco non dava (circa 54 al giorno in più), il 2025-2026 passa da 28,0% a **27,4%** l'anno (t 2,59, stessi mesi buoni): il risultato non dipende da loro. [Stesso periodo dal 10/1/2025; il 2018-2024 non è rifatto.]
+* **Società mancanti** (`completo.py`): aggiunte 241 società uscite dalla borsa o rinominate che l'elenco non dava (circa 54 al giorno in più), il 2025-2026 passa da 28,0% a **27,4%** l'anno (t 2,59, stessi mesi buoni): il risultato non dipende da loro. [Stesso periodo dal 10/1/2025; il 2018-2024 è rifatto qui sotto.]
 * **Prezzi in diretta gratuiti** (`iex_v2.py`): decidendo con la sola IEX 27,4% contro 29,5%, titoli uguali al 95%.
 * **Mercato**: beta con la notte dello SPY 0,13 e 0,51; tolto il mercato 31,4% e 24,6% l'anno (t 8,5 e 2,5).
 * **Uscite mancate**: se il 10% delle uscite manca l'asta e si esce dopo, 25,5% e 22,7%; con in più 0,01% di scarto per lato 21,0% e 18,2%.
 * **Attesa onesta del revisore a leva 1**: 15-20% l'anno prima dello scarto, 10-15% con 0,01% per lato.
 * **Decisione della sessione (24/12)**: nel paper dal 24 dicembre, senza ritocchi, con la lettura in avanti scritta prima (`stock/paper/LETTURA_NOTTE.md`). Demo e leva: decide il proprietario.
 
+## Elenchi completi anche nel 2018-2024 e conto finale (24/12/2026, `completo_sviluppo.py`, `completo_conto.py`, `conto_finale.py`)
+Aggiunte 873 società uscite dalla borsa o rinominate (circa 185 al mese, 15% delle posizioni), stessi modelli già salvati, nessuna scelta nuova.
+
+| Leva 1, oltre gli interessi, 2018-2024 | anno | Sharpe | giorni | mesi | discesa |
+|---|---|---|---|---|---|
+| Elenco di prima | 32,8% | 3,32 | 60,3% | 78,6% | −8,4% |
+| Elenco completo | 33,7% (6,5 / 14,9 / 85,0 / 53,8 / 23,5 / 23,5 / 28,5) | 3,29 | **59,5%** | 81,0% | −8,7% |
+| Completo, prezzo peggiore fra asta e barra dove distano oltre il 5% (42 posizioni su 88.050) | 33,2% | 3,25 | 59,4% | 81,0% | −8,7% |
+
+* **Un prezzo d'asta sbagliato trovato** (PDCE, 13/3/2020: asta 18,00 $, barra 9,50 $): regalava 2 punti al 2020. Per questo il conto finale usa sempre il prezzo peggiore per noi quando asta e barra distano oltre il 5%.
+* Con l'elenco completo anche i **giorni buoni del 2018-2024 scendono appena sotto il 60% chiesto** (59,4-59,5%).
+
+**Conto finale: 10.000 $, azioni intere, interessi compresi, composto, elenchi completi, prezzo peggiore** (fra parentesi con 0,01% di scarto per lato, il caso che consideriamo normale)
+
+| | 2018-2024 | discesa | 10/1/2025 - 11/12/2026 | discesa |
+|---|---|---|---|---|
+| Leva 1 | 36,6% (30,6%) | −8,3% (−8,6%) | 25,9% (20,4%) | −7,0% (−7,6%) |
+| Leva 1,5 | 58,6% (48,0%) | −12,3% (−12,7%) | 40,8% (31,5%) | −13,7% (−14,5%) |
+| Leva 2 | 84,1% (67,8%) | −15,5% (−16,1%) | 52,5% (39,2%) | −18,5% (−19,7%) |
+| SPY tenuto | 13,5% | −33,8% | 11,9% | −18,8% |
+
+Anno per anno, leva 1 con 0,01% di scarto per lato, contro lo SPY: 2018 0,6 / −5,6; 2019 10,0 / 32,3; 2020 101,3 / 15,7; 2021 56,4 / 31,2; 2022 19,7 / −19,0; 2023 22,5 / 26,0; 2024 26,5 / 25,3; 2025 28,1 / 19,1; 2026 11,5 / 4,0: sempre in guadagno, sopra lo SPY 7 anni su 9.
+Con 0,02% per lato il 2018 va in perdita (−3,7%) e il 2025-2026 scende a 15,2%.

@@ -195,6 +195,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 175 | Segnale semplice più modello ad alberi sulla notte, 500 titoli grandi | no | la versione fissata non passa (t 1,18); il modello da solo sì, ma scelto dopo | meglio della borsa (13,8% e, il modello da solo, 20,2% l'anno) |
 | 176 | La notte fra azioni scelta da un modello: prima su 1.000 titoli mai guardati, poi su tutti i 1.500 (V2) | no (promossa) | controllo passato (18,6% l'anno, 7 anni su 7); la V2 manca di 4 notti la quota di giorni buoni | meglio della borsa (29,8% l'anno oltre gli interessi contro 11,3%) |
 | 177 | Il giorno fra azioni con il modello ad alberi | no | E (2022 e 2023 negativi) | non aperto |
+| 178 | I pesi della notte: meglio uguali per tutti o dosati sul rischio? | no (restano uguali) | E (le varianti rendono meno) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

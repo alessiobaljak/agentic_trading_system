@@ -174,3 +174,4 @@
 69. **Un effetto fatto quasi tutto nel 2020-2021** (172, «oggi»): prima di aprire il periodo chiuso si rifà il conto senza quegli anni.
 70. **Modello ad alberi che si ferma da solo** (162, 170): con più di 10.000 righe `HistGradientBoostingRegressor` accende il fermo anticipato e qui si fermava a 10-12 alberi su 200. Scrivere sempre `early_stopping=False` o il numero di alberi usati.
 71. **Quota di giorni in guadagno alta e conto in perdita** (160, 161, 164): opzioni vendute e prese di profitto strette danno l'80-92% di giorni buoni e perdono. La quota di giorni si legge solo insieme al guadagno medio.
+72. **Un prezzo d'asta sbagliato che regala una notte** (176, PDCE 13/3/2020: asta 18,00 $, barra 9,50 $). Nei conti finali, dove asta e barra distano oltre il 5%, si usa il prezzo peggiore per noi e si dice quante posizioni sono.

@@ -77,10 +77,10 @@ def conto():
             el = ins & (G >= 5) & (P["Close"].notna().cumsum() >= 60) & P["Close"].notna(); Z, _ = M0.pannello(P, spy, el, P1, A); Z = Z[Z.g >= "2025-01-10"].reset_index(drop=True); mi = pd.MultiIndex.from_frame(Z[["g", "sim"]]); pr = lambda D: D.stack().reindex(mi).to_numpy(); p = lambda v: v.groupby(Z.g).rank(pct=True) - .5
             Z["giu"] = pr(P1 / (A["ch"].shift(1) / A["k"]) - 1); Z["giu_r"] = p(Z.giu); Z["prezzo"] = p(Z.P1)
             for k in (15, 30): Z[f"q{k}"] = p(pd.Series(-(Z.P1.to_numpy() / pr(q[k]) - 1), index=Z.index)).fillna(0)
-            T_.append(Z)
+            Z["yb"] = pr(A["notte_barre"].shift(-1)); T_.append(Z)
         Z = pd.concat(T_, ignore_index=True); Z["V2"] = 0.0
         for a in (2025, 2026): r = Z.g.dt.year == a; L = joblib.load(DATI / "p176" / f"v2_{a}.joblib"); Z.loc[r, "V2"] = sum(m.predict(Z.loc[r, T.F].to_numpy("float32")) for m in L) / 5
-        Z.loc[Z.sim.isin(I.vietati()), "giu"] = -1.0; f = Q.posizioni(Z, Z.V2, 25); s = Q.rend(f, 25); S[nome] = s; nu = set(b.simbolo) - set(u0.simbolo); h = f[f.sim.isin(nu)]; R[nome] = {**Q.riga(s), **{str(a): round(100 * v, 1) for a, v in s.groupby(s.index.year).sum().items()}, "titoli_giorno": len(Z) / Z.g.nunique(), "quota_nuovi": len(h) / len(f), "senza_prezzo_dopo": int(f.y.isna().sum())}
+        Z.loc[Z.sim.isin(I.vietati()), "giu"] = -1.0; Z[["g", "sim", "y", "yb", "nspy", "giorni", "giu", "V2", "ch", "P1"]].to_parquet(C / f"tavola_{nome.split()[1]}.parquet"); f = Q.posizioni(Z, Z.V2, 25); s = Q.rend(f, 25); S[nome] = s; nu = set(b.simbolo) - set(u0.simbolo); h = f[f.sim.isin(nu)]; R[nome] = {**Q.riga(s), **{str(a): round(100 * v, 1) for a, v in s.groupby(s.index.year).sum().items()}, "titoli_giorno": len(Z) / Z.g.nunique(), "quota_nuovi": len(h) / len(f), "senza_prezzo_dopo": int(f.y.isna().sum())}
         if len(h): h = h.assign(r=h.lato * h.y.fillna(0)); print("posizioni nuove", len(h), "pb per lato", (1e4 * h.groupby("lato").r.mean()).round(1).to_dict()); print(h.reindex(h.r.abs().sort_values(ascending=False).index)[["g", "sim", "lato", "y"]].head(12).to_string())
         z = f[f.y.isna()]; print(nome, "in mano senza prezzo il giorno dopo:", z[["g", "sim", "lato"]].head(10).to_string() if len(z) else "nessuno")
     pd.set_option("display.width", 240, "display.max_columns", 30); R = pd.DataFrame(R).T; R.to_csv(RIS / "completo_chiuso.csv"); pd.DataFrame(S).to_csv(RIS / "serie_completo_chiuso.csv"); print(R.drop(columns=["senza10"]).round(2).to_string())
