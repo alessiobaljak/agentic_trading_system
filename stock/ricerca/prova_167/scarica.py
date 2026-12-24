@@ -1,5 +1,5 @@
 """Prova 167: scarico dei dati (solo lettura da data.alpaca.markets, niente dopo il 2024). Riprende da dove era.
-    python3 -m stock.ricerca.prova_167.scarica giornalieri | minuti | quote"""
+    python3 -m stock.ricerca.prova_167.scarica giornalieri | quote"""
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -60,44 +60,6 @@ def giornalieri():
     print("finito giornalieri")
 
 
-def nuovi_per_mese():
-    u15, u5 = dc.universo_mensile(1500), dc.universo_mensile(500)
-    a = {m: set(x["simbolo"]) for m, x in u15.groupby("mese")}
-    b = {m: set(x["simbolo"]) for m, x in u5.groupby("mese")}
-    return {m: sorted(a[m] - b.get(m, set())) for m in a}
-
-
-def giorno_minuti(args):
-    g, simboli = args
-    for tipo in ("ap", "ch", "g"):
-        f = D / f"min_{tipo}_{g.date()}.csv.gz"
-        if f.exists():
-            continue
-        off = pd.Timestamp(f"{g.date()} 12:00", tz=dc.NEW_YORK).strftime("%z")
-        off = off[:3] + ":" + off[3:]
-        righe = []
-        for i in range(0, len(simboli), 100):
-            blocco = simboli[i:i + 100]
-            if tipo == "g":
-                righe += _riprova(s13._chiedi, blocco, "1Day", f"{g.date()}T00:00:00{off}", f"{g.date()}T23:59:00{off}")
-            else:
-                a, b = s13.FINESTRE[tipo]
-                righe += _riprova(s13._chiedi, blocco, "1Min", f"{g.date()}T{a}:00{off}", f"{g.date()}T{b}:00{off}")
-        salva(pd.DataFrame(righe, columns=COL), f)
-
-
-def minuti():
-    gm = nuovi_per_mese()
-    lavori = [(g, gm.get(g.to_period("M").to_timestamp(), [])) for g in s13.giorni_campionati()]
-    lavori = [(g, s) for g, s in lavori if s]
-    print("giorni con universo", len(lavori), flush=True)
-    with ThreadPoolExecutor(max_workers=2) as ex:
-        for k, _ in enumerate(ex.map(giorno_minuti, lavori)):
-            if k % 20 == 0:
-                print(k, "/", len(lavori), flush=True)
-    print("finito minuti")
-
-
 def quote_di(args):
     g, s, nome, inizio, fine, ordine = args
     par = {"symbols": s, "start": inizio, "end": fine, "limit": 100, "feed": "sip", "sort": ordine}
@@ -131,11 +93,11 @@ def quote():
         off = off[:3] + ":" + off[3:]
         lavori.append((r.giorno, r.simbolo, "ch", f"{r.giorno}T15:59:00{off}", f"{r.giorno}T16:00:00{off}", "desc"))
         lavori.append((r.giorno, r.simbolo, "ap", f"{r.giorno}T09:31:00{off}", f"{r.giorno}T09:36:00{off}", "asc"))
-    with ThreadPoolExecutor(max_workers=3) as ex:
+    with ThreadPoolExecutor(max_workers=2) as ex:
         out = [x for x in ex.map(quote_di, lavori) if x]
     pd.DataFrame(out, columns=["giorno", "simbolo", "asta", "mezzo_scarto", "n", "stato"]).to_csv(q / "quote.csv", index=False)
     print("finito quote", len(out), "di", len(lavori))
 
 
 if __name__ == "__main__":
-    {"giornalieri": giornalieri, "minuti": minuti, "quote": quote}[sys.argv[1]]()
+    {"giornalieri": giornalieri, "quote": quote}[sys.argv[1]]()

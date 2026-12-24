@@ -22,3 +22,7 @@ Il controllo del salvataggio delle regole con la storia di git è bloccato per q
     lettura (non è una versione), la stessa cosa con 100 $ per nome e numero di azioni intero arrotondato per difetto (le aste non accettano frazioni).
 12. **Sedute corte**: elenco delle chiusure alle 13:00 di NYSE 2016-2024, controllato sui volumi di SPY; lì barre 12:40-12:44.
 13. **Perdita peggiore in giorni di recupero**: peggior giorno diviso il guadagno medio di tutti i giorni (oltre interessi).
+14. **Aggiunta sulle aste** (letta prima di qualsiasi risultato): la seconda lettura, che decide, lascia **invariate posizioni, dati d'ingresso e allenamento** (fatti
+    sulle barre) e cambia solo i rendimenti (asta aggiustata col rapporto chiusura aggiustata/non aggiustata delle barre dello stesso giorno) e le spese di scambio
+    (niente C_posizioni; tassa e prestito restano; le letture +0,02% e +0,05% per lato si sommano). Rifare l'allenamento sui rendimenti d'asta sarebbe una versione
+    nuova: non eseguita. Lo Sharpe delle 9 versioni per lo sconto è quello della stessa lettura.

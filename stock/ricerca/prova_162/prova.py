@@ -1,5 +1,5 @@
 """Prova 162: notte e giorno fra azioni con un modello che impara (regole: REGOLE.md, letture: AMBIGUITA.md).
-python3 -m stock.ricerca.prova_162.prova [modelli|esame|futuro|tutto]   (prezzi prima: python3 -m stock.ricerca.prova_162.scarica)"""
+python3 -m stock.ricerca.prova_162.prova [modelli|esame [barre aste]|futuro|tutto]   (prezzi prima: python3 -m stock.ricerca.prova_162.scarica)"""
 import datetime
 import json
 import math
@@ -58,6 +58,38 @@ def carica_dati():
     for k in ("O", "C", "V", "rawC", "rawV", "praw", "P"):
         controlla_serie(taglia(d[k]), prova=162)
     return d, spy, notte13, elig13, scambi
+
+
+def carica_aste(d):
+    """Prezzi ufficiali delle aste portati sulla scala aggiustata (AGGIUNTA_ASTE.md); dove mancano resta la barra giornaliera."""
+    a = pd.concat([pd.read_parquet(f) for f in sorted((dc.DATI / "aste500").glob("*.parquet"))])
+    a = a[a["g"] <= "2024-12-31"].drop_duplicates(["sim", "g"])
+    fattore = d["C"] / d["rawC"].where(d["rawC"] > 0)
+    fuori, info = dict(d), {}
+    for chiave, col_a, barra in (("O", "ap", "O"), ("C", "ch", "C")):
+        t = a.pivot(index="g", columns="sim", values=col_a).reindex(index=d["cal"], columns=d["col"]).astype(float)
+        x = t.where(t > 0) * fattore
+        manca = x.isna() & d[barra].notna()
+        diff = (x / d[barra] - 1).where(d["ins"]).stack().abs()
+        info[col_a] = {"casi": int(len(diff)), "mediana_assoluta_contro_barra": float(diff.median()), "oltre_0.5pct": float((diff > 0.005).mean()),
+                       "oltre_5pct": int((diff > 0.05).sum()), "oltre_30pct": int((diff > 0.3).sum()),
+                       "quota_universo_senza_asta": float((manca & d["ins"]).sum().sum() / (d["ins"] & d[barra].notna()).sum().sum())}
+        fuori[chiave] = x.where(x.notna(), d[barra])
+        fuori["manca_" + chiave] = manca
+    return fuori, info
+
+
+def barre_usate(score, gamba, d):
+    """Quanti prezzi d'entrata o d'uscita delle posizioni vengono dalla barra perché l'asta manca."""
+    mo, mc = d["manca_O"].to_numpy(), d["manca_C"].to_numpy()
+    n = tot = 0
+    for i in range(len(d["cal"]) - (1 if gamba == "NOTTE" else 0)):
+        sel = scegli(score[i])
+        if sel is None:
+            continue
+        nomi = np.concatenate(sel)
+        n += int(mc[i][nomi].sum() + (mo[i + 1] if gamba == "NOTTE" else mo[i])[nomi].sum()); tot += 2 * len(nomi)
+    return {"prezzi_dalla_barra": n, "prezzi_in_tutto": tot, "quota": n / tot}
 
 
 def idonei(d):
@@ -278,16 +310,22 @@ def passo_modelli():
     json.dump(info, open(RIS / "allenamenti.json", "w"), indent=1)
 
 
-def passo_esame():
+def passo_esame(lettura="barre"):
     d, spy, notte13, elig13, scambi = carica_dati()
     el = idonei(d)
     tassi = p13.tassi_da_costi()["1 C_posizioni"]
     spy_cc = (spy["Close"] / spy["Close"].shift(1) - 1).dropna()
     pos = {g: dict(np.load(CACHE / f"pos_{g}.npz")) for g in GAMBE}
     prezzo = {"NOTTE": d["praw"].to_numpy(), "GIORNO": d["rawC"].shift(1).to_numpy()}
+    zero = {"top100": (0.0, 0.0), "altre": (0.0, 0.0)}
+    sg = notte13.rolling(252, min_periods=math.ceil(0.9 * 252)).mean().where(elig13).to_numpy()   # la 13: stesse posizioni
+    dp, tp, info_aste = (d, tassi, None)
+    if lettura == "aste":
+        dp, info_aste = carica_aste(d)
+        tp = zero                     # l'asta è il prezzo vero: niente C_posizioni
 
     def versione(mod, quale, extra=0.0, quote=False, diario=None):
-        s = {g: serie_gamba(g, pos[g][mod], d, scambi, tassi, extra, prezzo[g] if quote else None, diario)
+        s = {g: serie_gamba(g, pos[g][mod], dp, scambi, tp, extra, prezzo[g] if quote else None, diario)
              for g in (GAMBE if quale == "TUTTI" else (quale,))}
         return unisci(s["NOTTE"], s["GIORNO"]) if quale == "TUTTI" else s[quale]
 
@@ -296,26 +334,31 @@ def passo_esame():
     serie = {f"{m}_{q}": versione(m, q, diario=diario if m == "M" and q != "TUTTI" else None) for m, q in nomi}
     # la 13 di riferimento, con il suo codice
     r13, _ = p13.serie_notte(tassi, notte13, elig13, scambi)
+    # controllo: le stesse posizioni rifatte qui, a spese di scambio zero, devono dare la serie «tasse» della 13
+    mio = serie_gamba("NOTTE", sg, d, scambi, zero)
+    identita13 = float((mio.reindex(r13["tasse"].index) - r13["tasse"]).abs().max())
+    s13 = serie_gamba("NOTTE", sg, dp, scambi, zero) if lettura == "aste" else r13["netto"]
     vecchia = pd.read_csv(p13.RIS / "serie_1.csv", index_col="giorno", parse_dates=True)["netto"]
     scarto13 = {"giorni_salvati": len(vecchia), "giorni_rifatti": len(r13["netto"]),
                 "differenza_massima": float((r13["netto"].reindex(vecchia.index) - vecchia).abs().max())}
-    comuni = r13["netto"].index
+    comuni = s13.index
     for x in serie.values():
         comuni = comuni.intersection(x.index)
     serie = {k: v.reindex(comuni) for k, v in serie.items()}
-    serie["13"] = r13["netto"].reindex(comuni)
+    serie["13"] = s13.reindex(comuni)
     cc = contanti_giornalieri(d["cal"])
     tab = pd.DataFrame(serie)
     tab["contanti"] = cc.reindex(comuni); tab["SPY"] = spy_cc.reindex(comuni)
     controlla_serie(tab, prova=162)
-    tab.to_csv(RIS / "serie.csv", index_label="giorno")
+    nome_serie = "serie.csv" if lettura == "barre" else "serie_aste.csv"
+    tab.to_csv(RIS / nome_serie, index_label="giorno")
     sh = [sharpe(serie[f"{m}_{q}"]) for m, q in nomi]
     ris = {}
     for nome in [f"{m}_{q}" for m, q in nomi] + ["13"]:
         try:
             if nome == "13":
                 def fx(e):                                    # la 13: lordo 1,0 per notte, due lati
-                    return (r13["netto"] - 2 * e).reindex(comuni)
+                    return (s13 - 2 * e).reindex(comuni)
             else:
                 m, q = nome.split("_")
 
@@ -330,12 +373,12 @@ def passo_esame():
                 letture.append(("quote intere (lettura)", r["quote_intere"]))
             ris[nome] = r
             for lab, rr in letture:
-                registra(nome if nome != "13" else "13 riferimento", lab, rr["giorni_n"], round(rr["sharpe"], 3), round(rr["annuo"], 4),
+                registra(nome if nome != "13" else "13 riferimento", f"{lettura}: {lab}", rr["giorni_n"], round(rr["sharpe"], 3), round(rr["annuo"], 4),
                          "passa esame" if rr["passa_esame_e_confronto"] else "non passa: " + "; ".join(rr["motivi"]),
-                         "V0" if nome == "M_NOTTE" else "")
+                         ("V0 " if nome == "M_NOTTE" else "") + ("lettura che decide" if lettura == "aste" else "prima lettura"))
         except Exception as ex:
             traceback.print_exc()
-            registra(nome, "-", 0, "", "", "FALLITA: " + repr(ex))
+            registra(nome, lettura, 0, "", "", "FALLITA: " + repr(ex))
     # anomalie
     el13 = elig13.reindex(comuni)
     manca = (el13 & d["P"].reindex(comuni).isna()).sum().sum() / el13.sum().sum()
@@ -349,17 +392,22 @@ def passo_esame():
                                        "oltre_30pct": int((rapp.abs() > 0.3).sum()), "casi": int(len(rapp))},
             "chiusura_aggiustata_su_grezza": {"mediana": float(adj.median()), "oltre_5_volte": int(((adj > 5) | (adj < 0.2)).sum())},
             "M_posizioni_oltre_30pct": diar.groupby("gamba")[["contributo_estremi", "n_estremi", "n_senza_prezzo"]].sum().to_dict("index"),
-            "riproduzione_13": scarto13,
+            "riproduzione_13": scarto13, "identita_posizioni_13": identita13,
             "correlazione_con_13": {k: float(v.corr(serie["13"])) for k, v in serie.items()},
             "M_NOTTE_media_annua": float(serie["M_NOTTE"].mean() * 252),
             "M_NOTTE_media_annua_senza_10_giorni_migliori": float(serie["M_NOTTE"].drop(serie["M_NOTTE"].nlargest(10).index).mean() * 252)}
-    json.dump({"versioni": ris, "anomalie": anom, "tassi": tassi}, open(RIS / "risultati.json", "w"), indent=1, default=str)
+    if lettura == "aste":
+        anom["aste"] = info_aste
+        anom["barra_al_posto_dell_asta"] = {f"{m}_{g}": barre_usate(pos[g][m], g, dp) for m in ("L", "A", "M") for g in GAMBE}
+        anom["barra_al_posto_dell_asta"]["13"] = barre_usate(sg, "NOTTE", dp)
+    json.dump({"versioni": ris, "anomalie": anom, "tassi": tp},
+              open(RIS / ("risultati.json" if lettura == "barre" else "risultati_aste.json"), "w"), indent=1, default=str)
     for n, r in ris.items():
         q = r["quote"]
         print(f"{n:9s} ann {r['annuo']*100:6.1f} Sh {r['sharpe']:5.2f} t {r['t_robusto']:5.2f} disc {r['discesa']*100:6.1f} "
               f"g/s/m {q['giorni']*100:.1f}/{q['settimane']*100:.0f}/{q['mesi']*100:.0f} peg {r['giorno_peggiore']*100:.1f} neg {r['anni_non_positivi']} "
               f"zero {r['scarto_che_azzera_per_lato']*1e4:.2f}pb p9 {r['prob_sconto9']:.2f}")
-    print("riproduzione 13", scarto13, "| senza 15:40", round(float(manca), 4))
+    print(lettura, "| riproduzione 13", scarto13, "identità", identita13, "| senza 15:40", round(float(manca), 4))
 
 
 # ------------------------------------------------------------------ prova di non guardare il futuro
@@ -391,6 +439,7 @@ if __name__ == "__main__":
     if cosa in ("modelli", "tutto"):
         passo_modelli()
     if cosa in ("esame", "tutto"):
-        passo_esame()
+        for lettura in (sys.argv[2:] or ["barre", "aste"]):
+            passo_esame(lettura)
     if cosa in ("futuro", "tutto"):
         passo_futuro()

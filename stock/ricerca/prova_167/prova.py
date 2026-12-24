@@ -1,4 +1,5 @@
-"""Prova 167: la notte fra 1.500 azioni (regole: REGOLE.md, letture: AMBIGUITA.md). Dati prima: scarica.py.
+"""Prova 167: la notte fra 1.500 azioni (regole: REGOLE.md e ../prova_162/AGGIUNTA_ASTE.md, letture: AMBIGUITA.md).
+Dati prima: scarica.py giornalieri, stock.ricerca.scarica_aste (cartelle aste500 e aste1500).
     python3 -m stock.ricerca.prova_167.prova a|b|c|notti"""
 import datetime
 import json
@@ -27,7 +28,6 @@ SEME = 167
 W = 252
 SEC, PRESTITO = p6.SEC, p6.PRESTITO
 SPY_COSTO = 0.0001
-EXTRA = {"C_posizioni": 0.0, "+0,02%": 0.0002, "+0,05%": 0.0005}
 # nome: (N al rialzo, N al ribasso o 0 = SPY, insieme)
 VERSIONI = {"V1": (50, 50, "1500"), "V2": (100, 100, "1500"), "V3": (150, 150, "1500"), "V4": (100, 100, "501-1500"),
             "V5": (50, 0, "1500"), "V6": (50, 0, "500"), "13": (50, 50, "500")}
@@ -108,143 +108,121 @@ def scegli(B, i, nome, n_l, n_c):
     return lunghi, corti
 
 
-# ------------------------------------------------------------------ parte A
-def leggi_min(g, tipo):
-    d = pd.read_csv(D / f"min_{tipo}_{g.date()}.csv.gz", dtype={"simbolo": str}, keep_default_na=False, na_values={"PrezzoMedio": [""]})
-    if tipo == "g" or d.empty:
-        return d
-    d["hm"] = pd.to_datetime(d["ora"], utc=True).dt.tz_convert(dc.NEW_YORK).dt.strftime("%H:%M")
-    d["PrezzoMedio"] = d["PrezzoMedio"].fillna(d["Close"])
-    return d[d["Volume"] > 0]
+# ------------------------------------------------------------------ aste ufficiali
+def aste(cal, colonne):
+    """Matrici dei prezzi d'asta (non aggiustati): apertura e chiusura, dalle cartelle aste500 e aste1500."""
+    files = sorted((dc.DATI / "aste500").glob("*.parquet")) + sorted((dc.DATI / "aste1500").glob("*.parquet"))
+    d = pd.concat((pd.read_parquet(f, columns=["sim", "g", "ap", "ch"]) for f in files), ignore_index=True)
+    d["g"] = pd.to_datetime(d["g"]).dt.tz_localize(None).dt.normalize()
+    d = d[(d["g"] <= "2024-12-31") & d["sim"].isin(set(colonne))].drop_duplicates(["g", "sim"])
+    for c in ("ap", "ch"):
+        d[c] = pd.to_numeric(d[c], errors="coerce")
+    return {c: d.pivot(index="g", columns="sim", values=c).reindex(index=cal, columns=colonne).to_numpy(float) for c in ("ap", "ch")}
 
 
-def casi_gruppo(T):
-    B = T["1500"]
-    cal, col = B["cal"], B["col"]
-    pos_g = {g: i for i, g in enumerate(cal)}
-    righe, cache = [], {}
-
-    def pos(i):
-        if i not in cache:
-            v4 = scegli(B, i, "501-1500", 100, 100)
-            v2 = scegli(B, i, "1500", 100, 100)
-            cache[i] = [(set(p[0]), set(p[1])) if p else (set(), set()) for p in (v4, v2)]
-        return cache[i]
-
-    for g in s13.giorni_campionati():
-        k = pos_g.get(g)
-        if k is None or not (D / f"min_g_{g.date()}.csv.gz").exists():
-            continue
-        dg = leggi_min(g, "g").set_index("simbolo")
-        ap, ch = leggi_min(g, "ap"), leggi_min(g, "ch")
-        for asta, i in (("ap", k - 1), ("ch", k)):
-            if i < 0:
-                continue
-            mn = ap if asta == "ap" else ch
-            ref = p13.riferimenti(mn, p13.AP_PRIMA if asta == "ap" else p13.CH_PRIMA, p13.AP_DOPO if asta == "ap" else p13.CH_DOPO) if len(mn) else None
-            hm, cc = ("09:30", "Open") if asta == "ap" else ("16:00", "Close")
-            chk = mn[mn["hm"] == hm].set_index("simbolo")[cc] if len(mn) else pd.Series(dtype=float)
-            (l4, c4), (l2, c2) = pos(i)
-            segno = 1 if asta == "ch" else -1
-            for j in np.flatnonzero(B["el"]["501-1500"][i]):
-                s = col[j]
-                caso = {"giorno": g, "asta": asta, "simbolo": s, "lato_v4": segno if j in l4 else -segno if j in c4 else 0,
-                        "lato_v2": segno if j in l2 else -segno if j in c2 else 0, "A": np.nan, "A_min": np.nan,
-                        "prima": np.nan, "dopo": np.nan, "n_prima": 0, "n_dopo": 0}
-                if s in dg.index:
-                    r = dg.loc[s]
-                    A = r["Open"] if asta == "ap" else r["Close"]
-                    if A > 0 and r["Open"] > 0 and r["Close"] > 0:
-                        caso["A"] = float(A)
-                        if s in chk.index:
-                            caso["A_min"] = float(chk.loc[s])
-                        if ref is not None:
-                            for nome in ("prima", "dopo"):
-                                t = ref[nome]
-                                if s in t.index:
-                                    caso["n_" + nome] = int(t.loc[s, "n"]); caso[nome] = float(t.loc[s, "pv"] / t.loc[s, "v"])
-                righe.append(caso)
-    c = pd.DataFrame(righe)
-    c["mese"] = c["giorno"].dt.to_period("M")
-    return c
+def notte_asta(cal, colonne, adj_o, adj_c, raw_c):
+    """Notte fra asta di chiusura e asta d'apertura, aggiustata; gamba senza asta = barra."""
+    A = aste(cal, colonne)
+    f = np.where((raw_c > 0) & (adj_c > 0), adj_c / np.where(raw_c > 0, raw_c, 1.0), np.nan)
+    ap, ch = A["ap"] * f, A["ch"] * f
+    manca_ap, manca_ch = ~(ap > 0), ~(ch > 0)
+    ap = np.where(manca_ap, adj_o, ap)
+    ch = np.where(manca_ch, adj_c, ch)
+    nt = np.full(ap.shape, np.nan)
+    nt[1:] = np.where(ap[1:] > 0, ap[1:], np.nan) / ch[:-1] - 1
+    ma = np.zeros(ap.shape, bool); mc = np.zeros(ap.shape, bool)
+    ma[1:], mc[1:] = manca_ap[1:], manca_ch[:-1]          # per la notte che finisce in quella riga
+    return nt, ma, mc, A
 
 
+def aggiungi_aste(T):
+    mat = leggi_pezzi("all", ["Open", "Close"])
+    raw = leggi_pezzi("raw", ["Close"])["Close"]
+    cal = T["cal"]
+    for nome in ("1500", "500"):
+        B = T[nome]
+        o, c, r = (m.reindex(index=cal, columns=B["col"]).to_numpy(float) for m in (mat["Open"], mat["Close"], raw))
+        B["nt_asta"], B["manca_ap"], B["manca_ch"], A = notte_asta(cal, B["col"], np.where(o > 0, o, np.nan), c, r)
+        B["asta_ap"], B["asta_ch"], B["bar_o"], B["bar_c"] = A["ap"], A["ch"], o, c
+        B["raw_c"] = np.where(A["ch"] > 0, A["ch"], r)
+        B["f"] = c / r
+    spy, spyr = spy_barre("all"), spy_barre("raw")
+    col = pd.Index(["SPY"])
+    nt, ma, mc, A = notte_asta(cal, col, spy[["Open"]].reindex(cal).to_numpy(float), spy[["Close"]].reindex(cal).to_numpy(float),
+                               spyr[["Close"]].reindex(cal).to_numpy(float))
+    T["spy_notte_asta"] = nt[:, 0]
+    T["spy_raw_c"] = np.where(A["ch"][:, 0] > 0, A["ch"][:, 0], spyr["Close"].reindex(cal).to_numpy(float))
+    T["spy_asta_mancante"] = int((ma | mc).sum())
+    return T
+
+
+# ------------------------------------------------------------------ parte A (sostituita dalle aste): barra contro asta, e scarto
 def parte_a():
-    T = dati()
-    c = casi_gruppo(T)
-    c.to_csv(RIS / "casi_asta_501_1500.csv.gz", index=False)
-    rep = {"casi": int(len(c)), "giorni": int(c["giorno"].nunique()), "controllo_A": {}}
-    chk = c.dropna(subset=["A", "A_min"])
-    for a in ("ap", "ch"):
-        x = chk[chk["asta"] == a]
-        q = float((np.abs(x["A"] / x["A_min"] - 1) <= 1e-4).mean())
-        rep["controllo_A"][a] = {"casi": int(len(x)), "quota_entro_0.01pct": q}
-        if q < 0.90:
-            c.loc[c["asta"] == a, "A"] = c.loc[c["asta"] == a, "A_min"]
-    righe = []
-    for asta in ("ap", "ch"):
-        x = c[c["asta"] == asta]
-        due = x["A"].notna() & (x["n_prima"] >= 2) & (x["n_dopo"] >= 2)
-        modo = "due"
-        if due.mean() < 0.5:
-            modo = "dopo" if asta == "ap" else "prima"
-            tenuti = x["A"].notna() & (x["n_" + modo] >= 2)
-        else:
-            tenuti = due
-        t = x[tenuti].copy()
-        t["R"] = (t["prima"] + t["dopo"]) / 2 if modo == "due" else t[modo]
-        t["scarto"] = np.log(t["A"] / t["R"])
-        t = t[np.isfinite(t["scarto"])]
-        t["assoluto"] = t["scarto"].abs() / 2
-        anno = t["giorno"].dt.year
-        for per, (a0, a1) in p13.PERIODI.items():
-            tp = t[(anno >= a0) & (anno <= a1)]
-            elenco = [("C_assoluto", tp, "assoluto")]
-            for nome, lato in (("V4", "lato_v4"), ("V2", "lato_v2")):
-                z = tp[tp[lato] != 0].copy()
-                z["costo_pos"] = z[lato] * z["scarto"]
-                elenco.append((f"C_posizioni_{nome}", z, "costo_pos"))
-            for stat, d, val in elenco:
-                lo, hi = p13.intervallo(d, val, np.random.default_rng(p13.SEME))
-                righe.append({"gruppo": "501-1500", "asta": asta, "statistica": stat, "periodo": per, "valore": p13.statistica_titoli(d, val),
-                              "ic_basso": lo, "ic_alto": hi, "n_titoli": int(d["simbolo"].nunique()), "n_casi": int(len(d)),
-                              "media_semplice_casi": float(d[val].mean()), "quota_tenuta": float(tenuti.mean()), "modo": modo})
+    T = aggiungi_aste(dati())
+    cal = T["cal"]
+    righe, casi_q = [], []
+    camp = set(s13.giorni_campionati())
+    for v, gruppi in (("V2", ("501-1500",)), ("V4", ("501-1500",)), ("13", ("top100", "altre"))):
+        n_l, n_c, nome = VERSIONI[v]
+        B = insieme(T, nome)
+        racc = {}
+        for i in range(len(cal) - 1):
+            p = scegli(B, i, nome, n_l, n_c)
+            if p is None:
+                continue
+            for J, lato in ((p[0], 1), (p[1], -1)):
+                g = B["gruppo"][i][J]
+                for asta, k, barra, segno in (("chiusura", i, B["bar_c"], 1), ("apertura", i + 1, B["bar_o"], -1)):
+                    x = segno * lato * np.log(B["asta_" + ("ch" if asta == "chiusura" else "ap")][k][J] * B["f"][k][J] / barra[k][J])
+                    for nome_g in gruppi:
+                        m = (g == G.index(nome_g)) & np.isfinite(x)
+                        racc.setdefault((nome_g, asta), []).append(pd.DataFrame({"j": J[m], "x": x[m], "anno": cal[k].year}))
+                        racc.setdefault((nome_g, asta, "tot"), []).append((int((g == G.index(nome_g)).sum()), int(m.sum())))
+                if cal[i] in camp:
+                    for j in J:
+                        nome_g = G[B["gruppo"][i][j]]
+                        if nome_g in gruppi:
+                            casi_q.append((cal[i].date(), B["col"][j], nome_g))
+        for nome_g in gruppi:
+            for asta in ("chiusura", "apertura"):
+                d = pd.concat(racc[(nome_g, asta)])
+                tot = np.array(racc[(nome_g, asta, "tot")]).sum(axis=0)
+                righe.append({"posizioni": v, "gruppo": nome_g, "asta": asta, "casi": len(d), "quota_con_asta": float(tot[1] / tot[0]),
+                              "media": float(d["x"].mean()), "mediana_sui_titoli": float(d.groupby("j")["x"].mean().median()),
+                              "media_assoluta": float(d["x"].abs().mean()), "media_senza_1pct_estremi": float(d["x"].clip(*d["x"].quantile([0.01, 0.99])).mean()),
+                              **{f"media_{a}": float(d.loc[d["anno"].between(*r), "x"].mean()) for a, r in
+                                 (("2016-18", (2016, 2018)), ("2019-21", (2019, 2021)), ("2022-24", (2022, 2024)))}})
     out = pd.DataFrame(righe)
-    out.to_csv(RIS / "costi_asta_501_1500.csv", index=False)
-    # campione per le quote
+    out.to_csv(RIS / "barra_contro_asta.csv", index=False)
+    q = pd.DataFrame(casi_q, columns=["giorno", "simbolo", "gruppo"]).drop_duplicates(["giorno", "simbolo"]).reset_index(drop=True)
     rng = np.random.default_rng(SEME)
-    nuovi = c[(c["lato_v4"] != 0) | (c["lato_v2"] != 0)][["giorno", "simbolo"]].drop_duplicates()
-    old = pd.read_csv(p13.RIS / "casi_asta.csv.gz", usecols=["giorno", "simbolo", "gruppo", "lato"], dtype={"simbolo": str},
-                      keep_default_na=False, parse_dates=["giorno"])
-    old = old[old["lato"] != 0].drop_duplicates(["giorno", "simbolo"])
-    a = nuovi.iloc[rng.choice(len(nuovi), min(1500, len(nuovi)), replace=False)].assign(gruppo="501-1500")
-    b = old.iloc[rng.choice(len(old), min(750, len(old)), replace=False)][["giorno", "simbolo", "gruppo"]]
-    q = pd.concat([a, b])
-    q["giorno"] = pd.to_datetime(q["giorno"]).dt.date
-    q.to_csv(RIS / "campione_quote.csv", index=False)
-    json.dump(rep, open(RIS / "parte_a_controlli.json", "w"), indent=1)
-    print(json.dumps(rep))
-    print(out[out["periodo"] == "tutti"].round(6).to_string())
+    a, b = q[q["gruppo"] == "501-1500"], q[q["gruppo"] != "501-1500"]
+    pd.concat([a.iloc[rng.choice(len(a), 600, replace=False)], b.iloc[rng.choice(len(b), 300, replace=False)]]).to_csv(RIS / "campione_quote.csv", index=False)
+    print(out.round(6).to_string(index=False))
+    print("notti SPY senza asta", T["spy_asta_mancante"])
 
 
-def tassi():
-    """{gruppo: (chiusura, apertura)}: top100 e altre dalla 13; 501-1500 il più alto fra V4 e V2 (negativo = 0)."""
+def tassi_barre():
+    """Confronto con le barre: C_posizioni della 13; per 501-1500 i valori di «altre»."""
     t = dict(p13.tassi_da_costi()["1 C_posizioni"])
-    d = pd.read_csv(RIS / "costi_asta_501_1500.csv")
-    d = d[(d["periodo"] == "tutti") & d["statistica"].str.startswith("C_posizioni")]
-    t["501-1500"] = tuple(max(0.0, float(d[d["asta"] == a]["valore"].max())) for a in ("ch", "ap"))
+    t["501-1500"] = t["altre"]
     return t
 
 
+ZERO = {g: (0.0, 0.0) for g in G}
+LETTURE = {"asta": ("asta", 0.0), "asta +0,02%": ("asta", 0.0002), "asta +0,05%": ("asta", 0.0005), "barre C_posizioni": ("barre", 0.0)}
+
+
 # ------------------------------------------------------------------ parte B
-def serie(T, nome_v, tt, el_override=None, azzera=None):
+def serie(T, nome_v, tt, el_override=None, azzera=None, modo="asta"):
     """Per giorno i+1: lordo, netto (C_posizioni), tasse (solo tassa e prestito). Tutti «oltre gli interessi»."""
     n_l, n_c, nome = VERSIONI[nome_v]
     B = insieme(T, nome)
     if el_override is not None:
         B = dict(B, el=dict(B["el"], **{nome: el_override}))
     cal = B["cal"]
-    nt = np.nan_to_num(B["nt"])
+    nt = np.nan_to_num(B["nt_asta" if modo == "asta" else "nt"])
+    spy_n = T["spy_notte_asta" if modo == "asta" else "spy_notte"]
     if azzera is not None:
         nt = np.where(azzera, 0.0, nt)
     cg = np.array([sum(tt[g]) for g in G])
@@ -263,7 +241,7 @@ def serie(T, nome_v, tt, el_override=None, azzera=None):
             lordo -= 0.5 / n_c * nt[i + 1][C].sum()
             costo += 0.5 / n_c * cg[B["gruppo"][i][C]].sum()
         else:
-            lordo -= 0.5 * T["spy_notte"][i + 1]
+            lordo -= 0.5 * spy_n[i + 1]
             costo += 0.5 * 2 * SPY_COSTO
         fisso = SEC * 1.0 + PRESTITO * gg * 0.5
         out[i + 1] = lordo, lordo - costo - fisso, lordo - fisso
@@ -315,71 +293,91 @@ def registra(variante, parametri, giorni, sh, annuo, esito, note=""):
 
 
 def parte_b():
-    T = dati()
-    tt = tassi()
-    S = {v: serie(T, v, tt) for v in VERSIONI}
-    # la 13 di riferimento contro la serie salvata
+    T = aggiungi_aste(dati())
+    tt = {"asta": ZERO, "barre": tassi_barre()}
+    SS = {m: {v: serie(T, v, tt[m], modo=m) for v in VERSIONI} for m in ("asta", "barre")}
+    # la 13 di riferimento (barre) contro la serie salvata
     rif = pd.read_csv(p13.RIS / "serie_1.csv", index_col=0, parse_dates=True)
-    com = rif.index.intersection(S["13"].index)
-    ripro = {"giorni_salvati": len(rif), "giorni_ricalcolati": len(S["13"]), "comuni": len(com),
-             "differenza_max_netto": float((S["13"].loc[com, "netto"] - rif.loc[com, "netto"]).abs().max()),
-             "differenza_max_lordo": float((S["13"].loc[com, "lordo"] - rif.loc[com, "lordo"]).abs().max())}
-    idx = S["13"].index
-    for s in S.values():
-        idx = idx.intersection(s.index)
-    S = {v: s.loc[idx] for v, s in S.items()}
+    s13b = SS["barre"]["13"]
+    com = rif.index.intersection(s13b.index)
+    ripro = {"giorni_salvati": len(rif), "giorni_ricalcolati": len(s13b), "comuni": len(com),
+             "differenza_max_netto": float((s13b.loc[com, "netto"] - rif.loc[com, "netto"]).abs().max()),
+             "differenza_max_lordo": float((s13b.loc[com, "lordo"] - rif.loc[com, "lordo"]).abs().max())}
+    idx = SS["asta"]["13"].index
+    for S in SS.values():
+        for s in S.values():
+            idx = idx.intersection(s.index)
+    SS = {m: {v: s.loc[idx] for v, s in S.items()} for m, S in SS.items()}
     cc = contanti_giornalieri(T["cal"]).reindex(idx)
     spy_cc = T["spy_cc"]
-    ris = {"riproduzione_13": ripro, "tassi": tt, "primo": str(idx[0].date()), "ultimo": str(idx[-1].date()), "versioni": {}}
-    for lettura, e in EXTRA.items():
+    ris = {"riproduzione_13": ripro, "tassi_barre": tt["barre"], "primo": str(idx[0].date()), "ultimo": str(idx[-1].date()), "versioni": {}}
+    # quante gambe senza asta fra le posizioni
+    manca = {}
+    for v, (n_l, n_c, nome) in VERSIONI.items():
+        B = insieme(T, nome)
+        a = c = n = 0
+        for i in range(len(B["cal"]) - 1):
+            p = scegli(B, i, nome, n_l, n_c)
+            if p is None or B["cal"][i + 1] not in idx:
+                continue
+            J = np.concatenate(p)
+            a += int(B["manca_ap"][i + 1][J].sum()); c += int(B["manca_ch"][i + 1][J].sum()); n += len(J)
+        manca[v] = {"posizioni_notte": n, "senza_asta_apertura": a / n, "senza_asta_chiusura": c / n}
+    ris["aste_mancanti"] = manca
+    for lettura, (m, e) in LETTURE.items():
+        S = SS[m]
         xx = {v: s["netto"] - 2 * e for v, s in S.items()}
         for x in xx.values():
             controlla_serie(x, prova=167)
         shv = [sharpe(xx[v]) for v in NOMI6]
+        spy_n = pd.Series(T["spy_notte_asta" if m == "asta" else "spy_notte"], index=T["cal"])
         for v in VERSIONI:
             try:
                 r = riassunto(xx[v], cc, spy_cc, shv)
                 r["scarto_totale_per_lato_che_azzera"] = float(S[v]["tasse"].mean() / 2.0)
-                reg = p6.regressione(xx[v], spy_cc)
-                r["beta_spy"], r["beta_spy_notte"] = reg["beta"], p6.regressione(xx[v], pd.Series(T["spy_notte"], index=T["cal"]))["beta"]
+                r["beta_spy"], r["beta_spy_notte"] = p6.regressione(xx[v], spy_cc)["beta"], p6.regressione(xx[v], spy_n)["beta"]
                 if v in ("V5", "V6"):
                     senza = xx[v] + 0.5 * PRESTITO * pd.Series((idx - T["cal"][T["cal"].get_indexer(idx) - 1]).days, index=idx)
                     r["senza_prestito_su_spy"] = {"annuo": misure(senza)["annuo_composto"], "sharpe": sharpe(senza)}
                 ris["versioni"].setdefault(v, {})[lettura] = r
-                registra(v, json.dumps({"n": VERSIONI[v], "lettura": lettura, "tassi": tt}), r["giorni_n"], round(r["sharpe"], 3),
+                registra(v, json.dumps({"n": VERSIONI[v], "lettura": lettura, "tassi": tt[m]}), r["giorni_n"], round(r["sharpe"], 3),
                          round(r["annuo_oltre_interessi"], 4), "VINCENTE SVILUPPO" if r["vincente_sviluppo"] else "NO",
                          ("riferimento; " if v == "13" else "") + "; ".join(r["motivi_esame"]))
             except Exception as ex:
                 traceback.print_exc()
                 registra(v, lettura, 0, "", "", "FALLITA: " + repr(ex))
+    S = SS["asta"]
     # controllo (non versione): 5 $ sul prezzo non aggiustato
     B = T["1500"]
     raw = leggi_pezzi("raw", ["Close"])["Close"].reindex(index=T["cal"], columns=B["col"]).to_numpy()
     el = B["el"]["1500"] & (np.nan_to_num(raw) >= 5)
-    x = serie(T, "V2", tt, el_override=el)["netto"].reindex(idx)
+    x = serie(T, "V2", ZERO, el_override=el)["netto"].reindex(idx)
     ris["controllo_5_dollari_grezzi_V2"] = {"annuo": misure(x)["annuo_composto"], "sharpe": sharpe(x),
                                             "quota_idonei_tolti": float(1 - el.sum() / B["el"]["1500"].sum())}
     registra("controllo V2 5$ grezzi", "non è una versione", len(x), round(sharpe(x), 3), round(misure(x)["annuo_composto"], 4), "CONTROLLO")
-    tab = pd.DataFrame({v: S[v]["netto"] for v in VERSIONI})
-    tab["contanti"] = cc
-    tab["SPY"] = spy_cc.reindex(idx)
-    tab.to_csv(RIS / "serie.csv", index_label="giorno")
+    for m, f in (("asta", "serie.csv"), ("barre", "serie_barre.csv")):
+        tab = pd.DataFrame({v: SS[m][v]["netto"] for v in VERSIONI})
+        tab["contanti"] = cc
+        tab["SPY"] = spy_cc.reindex(idx)
+        tab.to_csv(RIS / f, index_label="giorno")
     pd.DataFrame({v: S[v]["lordo"] for v in VERSIONI}).to_csv(RIS / "serie_lorde.csv", index_label="giorno")
     json.dump(ris, open(RIS / "risultati.json", "w"), indent=1, default=str)
-    print(json.dumps(ripro), ris["primo"], ris["ultimo"], tt)
-    for lettura in EXTRA:
+    print(json.dumps(ripro), ris["primo"], ris["ultimo"])
+    print(json.dumps(manca))
+    for lettura in LETTURE:
         for v in VERSIONI:
             r = ris["versioni"][v][lettura]
-            print(f"{lettura[:5]} {v:3} ann {r['annuo_oltre_interessi']*100:6.2f} Sh {r['sharpe']:5.2f} t {r['t_robusto']:5.2f} dd {r['discesa']*100:6.1f} "
-                  f"g/s/m {r['giorni']*100:.1f}/{r['settimane']*100:.1f}/{r['mesi']*100:.1f} peg {r['peggior_giorno']*100:.2f} anni- {r['anni_non_positivi_oltre_interessi']} "
-                  f"conto- {r['anni_conto_non_positivi']} pr {r['prob_con_sconto']:.2f}")
+            print(f"{lettura[:11]:11} {v:3} ann {r['annuo_oltre_interessi']*100:6.2f} Sh {r['sharpe']:5.2f} t {r['t_robusto']:5.2f} dd {r['discesa']*100:6.1f} "
+                  f"g/s/m {r['giorni']*100:.1f}/{r['settimane']*100:.1f}/{r['mesi']*100:.1f} peg {r['peggior_giorno']*100:.2f} a- {r['anni_non_positivi_oltre_interessi']} "
+                  f"c- {r['anni_conto_non_positivi']} pr {r['prob_con_sconto']:.2f} be {r['scarto_in_piu_che_azzera']*1e4:.2f}")
 
 
 # ------------------------------------------------------------------ parte C: azioni intere
-def serie_intera(T, v, tt, raw, spy_raw, capitale, extra):
+def serie_intera(T, v, tt, raw, spy_raw, capitale, extra, modo="asta"):
     n_l, n_c, nome = VERSIONI[v]
     B = insieme(T, nome)
-    cal, nt = B["cal"], np.nan_to_num(B["nt"])
+    cal, nt = B["cal"], np.nan_to_num(B["nt_asta" if modo == "asta" else "nt"])
+    spy_n = T["spy_notte_asta" if modo == "asta" else "spy_notte"]
     cg = np.array([sum(tt[g]) for g in G]) + 2 * extra
     out, investito, saltati = [], [], []
     giorni = []
@@ -403,25 +401,23 @@ def serie_intera(T, v, tt, raw, spy_raw, capitale, extra):
         if not n_c:
             q = math.floor(tot[0] * capitale / spy_raw[i])
             tot[1] = q * spy_raw[i] / capitale
-            netto -= tot[1] * T["spy_notte"][i + 1] + tot[1] * 2 * (SPY_COSTO + extra)
+            netto -= tot[1] * spy_n[i + 1] + tot[1] * 2 * (SPY_COSTO + extra)
         netto -= SEC * (tot[0] + tot[1]) + PRESTITO * gg * tot[1]
         out.append(netto); investito.append((tot[0], tot[1])); saltati.append(persi / (n_l + n_c)); giorni.append(cal[i + 1])
     return pd.Series(out, index=giorni), np.array(investito), np.array(saltati)
 
 
 def parte_c():
-    T = dati()
-    tt = tassi()
-    mat = leggi_pezzi("raw", ["Close"])["Close"]
-    raws = {n: mat.reindex(index=T["cal"], columns=insieme(T, n)["col"]).to_numpy() for n in ("1500", "500")}
-    spy_raw = spy_barre("raw")["Close"].reindex(T["cal"]).to_numpy()
+    T = aggiungi_aste(dati())
+    tt = {"asta": ZERO, "barre": tassi_barre()}
     idx = pd.read_csv(RIS / "serie.csv", index_col=0, parse_dates=True).index
     cc = contanti_giornalieri(T["cal"]).reindex(idx)
     righe = []
     for v in ("V2", "V5", "13"):
         for cap in (10_000, 25_000, 50_000, 100_000):
-            for lettura, e in EXTRA.items():
-                x, inv, salt = serie_intera(T, v, tt, raws[VERSIONI[v][2]], spy_raw, cap, e)
+            for lettura, (modo, e) in LETTURE.items():
+                B = insieme(T, VERSIONI[v][2])
+                x, inv, salt = serie_intera(T, v, tt[modo], B["raw_c"], T["spy_raw_c"], cap, e, modo)
                 x, k = x.reindex(idx), x.index.get_indexer(idx)
                 conto = x + cc
                 m = misure(x)
@@ -434,7 +430,7 @@ def parte_c():
                 registra(f"C {v} {cap}", "azioni intere, " + lettura, len(x), round(m["sharpe"], 3), round(m["annuo_composto"], 4), "PARTE C")
     out = pd.DataFrame(righe)
     out.to_csv(RIS / "capitale.csv", index=False)
-    print(out[out["lettura"] == "C_posizioni"].drop(columns=["lettura"]).round(4).to_string(index=False))
+    print(out[out["lettura"] == "asta"].drop(columns=["lettura"]).round(4).to_string(index=False))
 
 
 # ------------------------------------------------------------------ notti oltre ±40%
@@ -457,8 +453,7 @@ def operazioni(simboli, giorno):
 
 
 def notti():
-    T = dati()
-    tt = tassi()
+    T = aggiungi_aste(dati())
     idx = pd.read_csv(RIS / "serie.csv", index_col=0, parse_dates=True).index
     mat = leggi_pezzi("raw", ["Open", "Close"])
     trovate = {}
@@ -472,9 +467,10 @@ def notti():
             if p is None:
                 continue
             for J, n, segno in ((p[0], n_l, 1), (p[1], n_c, -1)):
-                for j in J[np.abs(np.nan_to_num(B["nt"][i + 1][J])) > 0.4] if n else []:
+                for j in J[np.abs(np.nan_to_num(B["nt_asta"][i + 1][J])) > 0.4] if n else []:
                     k = (cal[i + 1], col[j])
-                    r = trovate.setdefault(k, {"giorno": cal[i + 1], "simbolo": col[j], "notte": float(B["nt"][i + 1][j]), "prima": cal[i]})
+                    r = trovate.setdefault(k, {"giorno": cal[i + 1], "simbolo": col[j], "notte": float(B["nt_asta"][i + 1][j]), "prima": cal[i],
+                                             "notte_barre": float(B["nt"][i + 1][j])})
                     r[v] = segno * 0.5 / n * r["notte"]
     righe = []
     for (g, s), r in sorted(trovate.items()):
@@ -493,11 +489,11 @@ def notti():
     masc = {}
     for nome in ("1500", "500"):
         B = insieme(T, nome)
-        masc[nome] = np.abs(np.nan_to_num(B["nt"])) > 0.4
+        masc[nome] = np.abs(np.nan_to_num(B["nt_asta"])) > 0.4
     pes = {}
     for v, (_, _, nome) in VERSIONI.items():
-        x = serie(T, v, tt)["netto"].reindex(idx)
-        z = serie(T, v, tt, azzera=masc["500" if nome == "500" else "1500"])["netto"].reindex(idx)
+        x = serie(T, v, ZERO)["netto"].reindex(idx)
+        z = serie(T, v, ZERO, azzera=masc["500" if nome == "500" else "1500"])["netto"].reindex(idx)
         pes[v] = {"casi": int(d[v].notna().sum()) if v in d else 0, "somma_contributi_annua": float((x - z).mean() * 252),
                   "annuo": misure(x)["annuo_composto"], "annuo_senza": misure(z)["annuo_composto"], "sharpe": sharpe(x), "sharpe_senza": sharpe(z)}
     # sopravvivenza, prestabili, fondi sfuggiti

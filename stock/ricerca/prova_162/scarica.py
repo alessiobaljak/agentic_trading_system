@@ -1,6 +1,7 @@
 """Prova 162: prezzo medio 15:40-15:44 (raw, sip) e chiusure giornaliere raw. Solo letture, niente dopo il 2024. Riprende da dove era.
 python3 -m stock.ricerca.prova_162.scarica"""
 import json
+import random
 import time
 from concurrent.futures import ThreadPoolExecutor
 
@@ -31,7 +32,7 @@ def chiedi(simboli, intervallo, inizio, fine):
                 raise
             time.sleep(5); continue
         if r.status_code == 429:
-            time.sleep(4); continue
+            time.sleep(1.0 + random.random()); continue
         if r.status_code >= 500 and tentativi < 8:
             tentativi += 1; time.sleep(5); continue
         if r.status_code == 400 and not pagina:

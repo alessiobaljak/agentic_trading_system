@@ -30,3 +30,14 @@ Il controllo del salvataggio delle regole con la storia di git è bloccato per q
     societarie di Alpaca, e si riporta ogni versione anche con quelle notti messe a zero. Nessuna notte si toglie dal risultato principale.
 12. **Controllo, non versione**: il «5 $» sul prezzo aggiustato usa frazionamenti futuri (trappola 4); si riporta accanto V2 con il 5 $ sul prezzo non
     aggiustato di t. Non entra nell'esame.
+
+## Aggiunta delle 06:10 (`stock/ricerca/prova_162/AGGIUNTA_ASTE.md`), letture scritte sempre PRIMA di ogni risultato
+13. **Lettura che decide**: notte = (asta d'apertura di t+1 × f(t+1)) / (asta di chiusura di t × f(t)) − 1, con f = chiusura aggiustata / non aggiustata
+    della barra giornaliera dello stesso giorno (barre dei 1.500 scaricate oggi, tutte e due); nessun C_posizioni. Segnale, idoneità e gruppi restano
+    sulle barre, come scritto nelle regole. Gamba senza prezzo d'asta: si usa la barra e si conta. SPY (V5, V6) anche lui d'asta, con il suo 0,01% per
+    lato tenuto. «+0,02%» e «+0,05%» per lato sopra costo zero. Parte C con le quote calcolate sulla chiusura d'asta non aggiustata.
+14. **Confronto con le barre (come la 13 di prima)**: C_posizioni della 13 per «top100» e «altre»; per «501-1500» non viene più misurato (parte A
+    sostituita, barre al minuto non scaricate: le poche già prese non si usano), quindi si usano i valori di «altre».
+15. **Parte A (sostituita)**: «costo misurato» = quanto la barra è migliore dell'asta sulle posizioni, per lato: lato × ln(asta/barra) in entrata e
+    −lato × ln(asta/barra) in uscita, per gruppo e per asta, tutti i giorni (V2 e V4 per 501-1500; la 13 per top100 e altre). Non entra nelle nette d'asta.
+    Il punto 3 non si usa più. Scarto domanda-offerta: campione ridotto a 600 casi del gruppo 501-1500 e 300 degli altri (limite di richieste diviso fra quattro lavori).

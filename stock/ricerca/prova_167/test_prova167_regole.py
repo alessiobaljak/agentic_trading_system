@@ -15,9 +15,9 @@ def finto(giorni=400, titoli=320):
     cal = pd.bdate_range("2018-01-01", periods=giorni)
     nt = rng.normal(0, 0.01, (giorni, titoli))
     notte = pd.DataFrame(nt, index=cal)
-    B = {"cal": cal, "col": notte.columns, "nt": nt, "sg": P.segnale(notte).to_numpy(), "gruppo": np.full(nt.shape, 2, np.int8),
+    B = {"cal": cal, "col": notte.columns, "nt": nt, "nt_asta": nt, "sg": P.segnale(notte).to_numpy(), "gruppo": np.full(nt.shape, 2, np.int8),
          "el": {"1500": np.ones(nt.shape, bool), "501-1500": np.ones(nt.shape, bool)}}
-    return {"1500": B, "500": {**B, "el": {"500": np.ones(nt.shape, bool)}}, "cal": cal, "spy_notte": np.full(giorni, 0.001)}, notte
+    return {"1500": B, "500": {**B, "el": {"500": np.ones(nt.shape, bool)}}, "cal": cal, "spy_notte": np.full(giorni, 0.001), "spy_notte_asta": np.full(giorni, 0.001)}, notte
 
 
 TT = {"top100": (0.0, 0.0), "altre": (0.0, 0.0), "501-1500": (0.0001, 0.0002)}
@@ -65,7 +65,7 @@ def test_azioni_intere():
 
 
 def test_niente_dopo_il_2024_e_riproduzione_13():
-    f = RIS / "serie.csv"
+    f = RIS / "serie_barre.csv"
     if not f.exists():
         pytest.skip("serie non ancora calcolate")
     s = pd.read_csv(f, index_col=0, parse_dates=True)

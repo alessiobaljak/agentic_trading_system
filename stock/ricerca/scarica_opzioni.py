@@ -3,7 +3,7 @@ Uso: python3 -m stock.ricerca.scarica_opzioni SPY 2024-02-01 2024-12-31
 A: tutte le barre del giorno di scadenza (9:30-16:15). B: seduta precedente, 15:30-16:15. Put da -4,5% a +1,5% del prezzo di riferimento, call al contrario.
 Prezzo di riferimento: apertura non aggiustata (A), chiusura non aggiustata (B). Un file per giorno in dati/opzioni/<SIMBOLO>/, fuori da git.
 """
-import sys, time
+import random, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import numpy as np, pandas as pd, requests
@@ -14,14 +14,16 @@ NY = "America/New_York"
 
 
 def chiedi(percorso, par):
-    for k in range(60):
+    for k in range(900):
         try:
             r = requests.get(BASE + percorso, params=par, timeout=60)
         except requests.RequestException:
             time.sleep(min(2 + 2 * k, 20)); continue
         if r.status_code == 200:
             return r.json()
-        if r.status_code == 429 or r.status_code >= 500:
+        if r.status_code == 429:                       # limite di 200 richieste al minuto, diviso fra i lavori in corso
+            time.sleep(0.6 + random.random()); continue
+        if r.status_code >= 500:
             time.sleep(min(3 + 2 * k, 20)); continue
         raise RuntimeError(f"{r.status_code} {r.text[:200]}")
     raise RuntimeError("troppi tentativi")
