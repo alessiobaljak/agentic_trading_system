@@ -356,5 +356,10 @@
   "motivo": "V0 IC|k1.0|ali10|10:00 e V1 PS|k0|ali5|15:50, fissate sullo sviluppo; una delle due positiva come da regole",
   "data": "2026-12-24T05:52:28.126261+00:00",
   "decisione": "«se devi aprire il vault 2025 e 2026 fallo da solo» (il proprietario, 24 dicembre 2026)"
+ },
+ "172": {
+  "motivo": "versione A|25 al rialzo e al ribasso, senza corti sotto -7%, scelta con la regola scritta (B15, B30 e C non battono A di 0,7 di t)",
+  "data": "2026-12-24T06:58:38.180935+00:00",
+  "decisione": "«se devi aprire il vault 2025 e 2026 fallo da solo» (il proprietario, 24 dicembre 2026)"
  }
 }

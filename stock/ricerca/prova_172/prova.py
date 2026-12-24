@@ -23,7 +23,7 @@ def dati(et):
     R = []
     for f in sorted(glob.glob(str(DATI / "ore1545c" / "*.parquet"))):
         d = pd.read_parquet(f); d["pv"] = d.vw.astype(float) * d.v; x = d.groupby("sim").agg(pv=("pv", "sum"), v=("v", "sum"), n=("v", "size")); x = x[x.n >= 2]; R.append((x.pv / x.v).rename(pd.Timestamp(Path(f).stem)))
-    return P, spy, elig, scambi, A, pd.DataFrame(R)
+    return P, spy, elig, scambi, A, pd.concat([leggi1545(), pd.DataFrame(R)]).sort_index()
 
 
 def quarti(et):
