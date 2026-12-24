@@ -479,3 +479,9 @@ Stime nostre, non misure (guadagno atteso = punti l'anno sul conto sopra lo SPY 
   delle aste, che Alpaca dà gratis (`ricerca/scarica_aste.py`); (4) un effetto scoperto va confermato su altri titoli, non solo su altri anni; (5) regolarità e guadagno stanno su una riga sola: con un quinto del conto 60-65 giorni buoni su 100 e 9 mesi su 10, 10% l'anno; con tutto il conto 55-61 giorni, 30-40% l'anno (`ricerca/prova_163/RISULTATI.md`, parte D).
 * **Chiuse il 24 dicembre 2026**: opzioni sullo SPY a zero e un giorno (160, 161), stop e prese in giornata (164), indicatori in giornata (166), ordini limite all'apertura (168), giorno fra azioni (173, 177), pesi diversi dai pesi uguali (178).
 
+## 24 dicembre 2026, giro delle 11:43: idee dello scout (prova 179 con regole; le altre scartate)
+Soglie per scrivere le regole: guadagno lordo a operazione almeno 3 volte le spese, punti l'anno per probabilità sopra 0,3 (stime, non misure).
+* **179, lunedì e venerdì fra azioni agitate e calme, di giorno** (Birru 2018, dati 1963-2013): stima 5 punti l'anno sopra lo SPY, probabilità 0,15 (0,75). Usa i dati della 176, non il suo capitale di notte.
+* **Scartate**: stesso mese dell'anno su paesi, materie prime e settori (già nella 28 e nella 46); titoli esteri quotati in America contro il prezzo di casa (rimbalzo breve, lordo stimato sotto 3 volte le spese); appalti pubblici e spese di pressione politica (pochi decimi, o solo al rialzo);
+  curva dei futures sulla volatilità (stesso segnale di 34, 41, 58); fondi e obbligazioni a scadenza sotto il rimborso (rendono meno del debito al 6,75%); coppie di fondi a leva su una sola azione e fondi ad alte cedole da opzioni (dati solo dal 2022, prestito passato non disponibile gratis);
+  vigilia di festa (stessa famiglia della 179, pochi giorni). Video: due ricerche, nessuna regola completa.
