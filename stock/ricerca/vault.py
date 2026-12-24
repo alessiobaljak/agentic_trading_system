@@ -8,6 +8,7 @@ Uso nelle prove:
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 import pandas as pd
@@ -47,12 +48,18 @@ def controlla_serie(oggetto, prova: int | None = None) -> None:
 PRIMA_CON_PROVA_DEL_REVISORE = 159        # dal 23 dicembre 2026 (stock/VAULT.md): prima si apriva anche senza
 
 
+def revisione_passata(testo: str) -> bool:
+    """Vero solo se una riga di verdetto dice PASS e nessuna riga di verdetto dice FAIL o INCONCLUSIVE (revisione della 183: prima bastava la parola ovunque nel file)."""
+    righe = [r for r in testo.splitlines() if re.search(r"\bverdetto\b", r, re.I) and re.search(r"\b(PASS|FAIL|INCONCLUSIVE)\b", r)]
+    return bool(righe) and all(re.search(r"\bPASS\b", r) and not re.search(r"\b(FAIL|INCONCLUSIVE)\b", r) for r in righe)
+
+
 def segna_apertura(prova: int, motivo: str, revisione: str | None = None, decisione: str | None = None) -> None:
-    """Una volta sola per prova, dalla sessione principale. Dalla 159 serve il rapporto del revisore (`revisione`: percorso del file, che deve
-    contenere PASS) oppure le parole del proprietario (`decisione`)."""
+    """Una volta sola per prova, dalla sessione principale. Dalla 159 serve il rapporto del revisore (`revisione`: percorso del file, con
+    il verdetto PASS) oppure le parole del proprietario (`decisione`)."""
     if prova >= PRIMA_CON_PROVA_DEL_REVISORE:
         letto = Path(revisione).read_text(encoding="utf-8") if revisione and Path(revisione).exists() else ""
-        if "PASS" not in letto and not (decisione or "").strip():
+        if not revisione_passata(letto) and not (decisione or "").strip():
             raise PeriodoChiuso(f"la prova {prova} si apre solo con il PASS del revisore o con una decisione del proprietario (stock/VAULT.md)")
     dati = json.loads(APERTURE.read_text(encoding="utf-8")) if APERTURE.exists() else {}
     if str(prova) in dati:

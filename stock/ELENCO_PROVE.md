@@ -200,6 +200,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 180 | Uno SPY intero e sopra la notte fra azioni | no (la notte da sola fa meglio) | misura su periodi già visti | rende di più (26,8% contro 11,9%) ma scende di più (−20,6% contro −18,8%) |
 | 181 | Il modello della notte, ma tenendo le azioni 5 giorni | no | E (−2,6% l'anno, 2 anni buoni su 7) | non aperto |
 | 182 | Lo stop di notte sulla strategia di notte | no | E (toglie più di un terzo del guadagno, discesa uguale) | non aperto |
+| 183 | Incassare di notte al 3% di guadagno con un ordine limite | no | E, revisore (contando solo gli scambi veri di borsa toglie 8 punti l'anno; 4-5 giorni buoni in più su 100) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

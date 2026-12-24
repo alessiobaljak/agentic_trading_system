@@ -1,4 +1,6 @@
 # Prova 183: presa di profitto di notte con ordine limite (176 V2)
+**Dopo la revisione (`stock/revisioni/2026-12-24-prova-183.md`): FAIL, il 2025-2026 non si apre.** 1.237 uscite su 11.475 erano accreditate su scambi fuori borsa (codice `D`, registrati alle 8:00 con prezzi vecchi): con i soli scambi di borsa 22,0% l'anno contro 30,4% senza presa, giorni buoni 62,5 contro 58,0, discesa −7,1% contro −8,6%. I numeri qui sotto sono quelli di prima.
+
 ## Esito 2018-2024, scritto il 24/12/2026 (calcolo delle 20:55:45 UTC), prima di qualunque apertura: PASSA tutte le voci
 **Il 2025-2026 non è stato scaricato né aperto**: manca la registrazione dell'apertura (sotto). La soglia 3% era stata scelta dopo aver visto la 182: il 2018-2024 non conferma niente da solo.
 
