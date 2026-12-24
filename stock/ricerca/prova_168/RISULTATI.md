@@ -1,0 +1,3 @@
+# Prova 168: ordini limite di acquisto all'asta d'apertura. Non passa (24/12/2026)
+2016-2024 senza i 225 giorni del pilota (2.020 giorni circa), aste ufficiali. **V0 (0,5% sotto, 40 ordini da 1.000 $, uscita 9:31-9:35)**: +1,6 punti base a operazione, 2,7% l'anno, t 0,83, 5 anni su 9 negativi; con l'uscita 5 punti base peggiore perde 6,2% l'anno. Periodo chiuso non aperto.
+**Cosa abbiamo capito**: il rimbalzo di 20-38 punti base del pilota era quasi tutto rumore del primo scambio, non dell'asta vera: con il prezzo ufficiale ne resta un decimo. Solo gli scarti oltre l'1% rendono (10,9 punti base, t 3,5) ma sono 2,5 al giorno: 6,7% l'anno su 10.000 $, 2 anni negativi. Le aperture tenute fino alla chiusura perdono. Tabelle in `risultati/`.

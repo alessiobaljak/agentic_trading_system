@@ -44,14 +44,14 @@ if __name__ == "__main__":
             for n, _ in enumerate(ex.map(finestra, L)):
                 if n % 100 == 0: print(n, len(L), round(time.time() - t0), flush=True)
         print("fatto", round(time.time() - t0))
-    elif sys.argv[1] in ("p1_1500", "p1_1500c"):       # prova 176: 15:40-15:44 dei titoli dal 501 al 1.500
+    elif sys.argv[1] in ("p1_1500", "p1_1500c", "q_1500", "q_1500c"):       # prova 176: 15:40-15:44 (e 15:13-15:29) dei titoli dal 501 al 1.500
         from stock.ricerca.prova_162.scarica import CORTE as C0
-        dev = sys.argv[1] == "p1_1500"; c = D / ("ore1545_1500" if dev else "ore1545_1500c"); c.mkdir(parents=True, exist_ok=True); t0 = time.time(); cor = set(C0) | CORTE
+        dev = not sys.argv[1].endswith("c"); q = sys.argv[1][0] == "q"; c = D / (("quarti_1500" if q else "ore1545_1500") + ("" if dev else "c")); c.mkdir(parents=True, exist_ok=True); t0 = time.time(); cor = set(C0) | CORTE
         if not dev: cg.attiva()
         per = lambda n: {m: set(x["simbolo"]) for m, x in (lambda v: v.assign(m=pd.to_datetime(v["mese"]).dt.to_period("M")))(dc.universo_mensile(n)).groupby("m")}
         V, W = per(1500), per(500); U = {m: sorted(V[m] - W.get(m, set())) for m in V}
         G = pd.read_csv(D / "SPY.csv", index_col=0, parse_dates=True).index if dev else pd.DatetimeIndex(sorted(pd.Timestamp(f.stem) for f in (D / "ore1545c").glob("*.parquet")))
-        L = [(g, U[g.to_period("M")], *(("12:40", "12:44") if str(g.date()) in cor else ("15:40", "15:44")), c / f"{g:%Y-%m-%d}.parquet") for g in G if g.to_period("M") in U and (g <= pd.Timestamp("2024-12-31")) == dev and g >= pd.Timestamp("2016-02-01")]
+        L = [(g, U[g.to_period("M")], *((("12:13", "12:29") if str(g.date()) in cor else ("15:13", "15:29")) if q else (("12:40", "12:44") if str(g.date()) in cor else ("15:40", "15:44"))), c / f"{g:%Y-%m-%d}.parquet") for g in G if g.to_period("M") in U and (g <= pd.Timestamp("2024-12-31")) == dev and g >= pd.Timestamp("2016-02-01")]
         with ThreadPoolExecutor(6) as ex:
             for n, _ in enumerate(ex.map(finestra, L)):
                 if n % 100 == 0: print(n, len(L), round(time.time() - t0), flush=True)
