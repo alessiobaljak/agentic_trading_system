@@ -59,7 +59,10 @@ def finestre(cart, coppie):
 def dati(et="sviluppo"):
     from stock.ricerca.prova_006 import prova as p6
     u = gruppo(et); P, spy = barre(et, u); _, elig, scambi = p6.prepara(P, u); c = "" if et == "sviluppo" else "c"
-    A = aste.pannelli(P, ("aste1500", "aste500") if et == "sviluppo" else ("aste1500", "aste500", "aste500c", "aste1500c")); print(A["conteggi"], flush=True); ix = dict(index=elig.index, columns=elig.columns)
+    G = aste.leggi_grezze(("grezze1500",) if et == "sviluppo" else ("grezze1500", "grezze1500c")).reindex(index=elig.index, columns=elig.columns); storia = P["Close"].notna().cumsum(); ins = pd.DataFrame(False, index=elig.index, columns=elig.columns); me = elig.index.to_period("M").to_timestamp()
+    for m, x in u.groupby("mese"): ins.loc[me == pd.Timestamp(m), [c0 for c0 in x.simbolo if c0 in ins.columns]] = True
+    elig = ins & (G >= 5) & (storia >= 60) & P["Close"].notna()                     # come la 13, ma prezzo minimo sul prezzo non aggiustato
+    A = aste.pannelli(P, ("aste1500", "aste500") if et == "sviluppo" else ("aste1500", "aste500", "aste500c", "aste1500c"), grezze=G); print(A["conteggi"], flush=True); ix = dict(index=elig.index, columns=elig.columns)
     P1 = finestre("ore1545_1500" + c, {"P1": (40, 44, 2)})["P1"].reindex(**ix); Z, _ = M0.pannello(P, spy, elig, P1, A); q = finestre("quarti_1500" + c, {15: (28, 29, 1), 30: (13, 14, 1)}); mi = pd.MultiIndex.from_frame(Z[["g", "sim"]]); pr = lambda D: D.stack().reindex(mi).to_numpy()
     Z["giu"] = pr(P1 / (A["ch"].shift(1) / A["k"]) - 1); p = lambda s: s.groupby(Z.g).rank(pct=True) - .5; Z["giu_r"] = p(Z.giu); Z["prezzo"] = p(Z.P1)
     for k in (15, 30): Z[f"q{k}"] = p(pd.Series(-(Z.P1.to_numpy() / pr(q[k].reindex(**ix)) - 1), index=Z.index)).fillna(0)

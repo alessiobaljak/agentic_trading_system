@@ -1,0 +1,114 @@
+{
+ "peso": {
+  "V1": {
+   "casi": 103,
+   "somma_contributi_annua": 0.04715804179714061,
+   "annuo": 0.12796286419144565,
+   "annuo_senza": 0.07652533915984572,
+   "sharpe": 1.6066570556902688,
+   "sharpe_senza": 1.082203076488607
+  },
+  "V2": {
+   "casi": 138,
+   "somma_contributi_annua": 0.02889272104980139,
+   "annuo": 0.10227920319029504,
+   "annuo_senza": 0.07107725922222108,
+   "sharpe": 1.6317787913297355,
+   "sharpe_senza": 1.2134554243847522
+  },
+  "V3": {
+   "casi": 156,
+   "somma_contributi_annua": 0.01875234764606633,
+   "annuo": 0.0831861794802391,
+   "annuo_senza": 0.06316748692266771,
+   "sharpe": 1.5618557752273259,
+   "sharpe_senza": 1.2451060961852327
+  },
+  "V4": {
+   "casi": 129,
+   "somma_contributi_annua": 0.02499294806656046,
+   "annuo": 0.08652539616271215,
+   "annuo_senza": 0.05986809801890436,
+   "sharpe": 1.7178482361328582,
+   "sharpe_senza": 1.288780320128369
+  },
+  "V5": {
+   "casi": 86,
+   "somma_contributi_annua": 0.04981388095347996,
+   "annuo": 0.07060719175983521,
+   "annuo_senza": 0.018977583305468393,
+   "sharpe": 0.9829891494146903,
+   "sharpe_senza": 0.3159611655842442
+  },
+  "V6": {
+   "casi": 16,
+   "somma_contributi_annua": 0.004952438528339951,
+   "annuo": 0.018884602466303635,
+   "annuo_senza": 0.013902176635902874,
+   "sharpe": 0.3506422575770242,
+   "sharpe_senza": 0.2695879486885876
+  },
+  "13": {
+   "casi": 27,
+   "somma_contributi_annua": 0.006071936612278155,
+   "annuo": 0.0717585006371646,
+   "annuo_senza": 0.0653896460077188,
+   "sharpe": 1.035155113448561,
+   "sharpe_senza": 0.9701215202796792
+  }
+ },
+ "altro": {
+  "quota_idonei_oggi_inattivi_per_anno": {
+   "2016": 0.13853496518135006,
+   "2017": 0.14051372393630124,
+   "2018": 0.14246867030134974,
+   "2019": 0.11231127594368737,
+   "2020": 0.07815482644605973,
+   "2021": 0.044217622867929615,
+   "2022": 0.014756297110974008,
+   "2023": 0.004123921152769856,
+   "2024": 0.00390809979621481
+  },
+  "corti_non_facili_da_prendere_oggi_V2": 0.12453339882121817,
+  "corti_non_facili_da_prendere_oggi_V4": 0.1411542239685658,
+  "corti_non_facili_da_prendere_oggi_13": 0.05725933202357558,
+  "nomi_sospetti_nell_universo": {
+   "quanti": 33,
+   "esempi": {
+    "AAC": "Ares Acquisition Corporation III",
+    "ALF": "Centurion Acquisition Corp. Class A Ordinary Shares",
+    "APTS": "Preferred Apartment Communities, Inc.",
+    "ATHN": "Athena Technology Acquisition Corp.",
+    "BAK": "Braskem S.A. American Depositary Shares (Each representing Two Class A  Preferred Shares)",
+    "BID": "Tribeca Strategic Acquisition Corp. Class A Ordinary Shares",
+    "BPY": "Brookfield Property Partners L.P. Limited Partnership Units",
+    "CCIV.U": "Churchill Capital Corp IV Units, each consisting of one share of Class A common stock and one-fifth",
+    "CHAD": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+    "CIB": "Grupo Cibest S.A. American Depositary Shares (each representing four (4) Preferred Shares)",
+    "CLBR": "Colombier Acquisition Corp. III",
+    "DCUE": "Dominion Energy, Inc. 2019 Series A Corporate Units",
+    "DJTWW": "Trump Media & Technology Group Corp. Warrants",
+    "GMLP": "Golar LNG Partners LP Common Units Representing Limited Partnership",
+    "HCAC": "Hall Chadwick Acquisition Corp Class A Ordinary Shares",
+    "HYAC": "Haymaker Acquisition Corp V",
+    "ISLE": "Isleworth Healthcare Acquisition Corporation Common stock",
+    "KTWO": "K2 Capital Acquisition Corporation Class A Ordinary Share",
+    "MNR": "Mach Natural Resources LP Common Units representing Limited Partner Interests",
+    "MUDS": "Mudrick Capital Acquisition Corporation II Class A Common Stock",
+    "NBLX": "Noble Midstream Partners LP Common Units Representing Limited Partner Interests",
+    "NFLX": "Netflix, Inc. Common Stock",
+    "PAA": "Plains All American Pipeline, L.P. Common Units representing Limited Partner Interests",
+    "PAGP": "Plains GP Holdings, L.P. Class A Units representing Limited Partner Interests",
+    "PBY": "Prospect Capital Corporaton 6.25% Notes due 2028",
+    "PFBC": "Preferred Bank Common Stock",
+    "RBAC": "RedBall Acquisition Corp.",
+    "RTLR": "Rattler Midstream LP Common Units",
+    "SATS": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+    "SONN": "The Southern Company 2026 Series A Corporate Units",
+    "SRNGU": "Soaring Eagle Acquisition Corp. Unit",
+    "TACO": "Berto Acquisition Corp. Ordinary Shares",
+    "WTRU": "Essential Utilities, Inc.6.00% Tangible Equity Units"
+   }
+  }
+ }
+}

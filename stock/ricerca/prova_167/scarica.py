@@ -64,14 +64,14 @@ def giornalieri():
 def quote_di(args):
     g, s, nome, inizio, fine, ordine = args
     par = {"symbols": s, "start": inizio, "end": fine, "limit": 100, "feed": "sip", "sort": ordine}
-    for t in range(8):
+    for t in range(600):
         try:
             r = requests.get("https://data.alpaca.markets/v2/stocks/quotes", params=par, timeout=60)
         except requests.RequestException:
-            time.sleep(3 + 2 * t)
+            time.sleep(3)
             continue
         if r.status_code == 429:
-            time.sleep(4 + 2 * t)
+            time.sleep(0.6 + np.random.random())
             continue
         break
     else:
@@ -94,8 +94,13 @@ def quote():
         off = off[:3] + ":" + off[3:]
         lavori.append((r.giorno, r.simbolo, "ch", f"{r.giorno}T15:59:00{off}", f"{r.giorno}T16:00:00{off}", "desc"))
         lavori.append((r.giorno, r.simbolo, "ap", f"{r.giorno}T09:31:00{off}", f"{r.giorno}T09:36:00{off}", "asc"))
-    with ThreadPoolExecutor(max_workers=2) as ex:
-        out = [x for x in ex.map(quote_di, lavori) if x]
+    out = []
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        for k, x in enumerate(ex.map(quote_di, lavori)):
+            if x:
+                out.append(x)
+            if k % 200 == 0:
+                print(k, "/", len(lavori), flush=True)
     pd.DataFrame(out, columns=["giorno", "simbolo", "asta", "mezzo_scarto", "n", "stato"]).to_csv(q / "quote.csv", index=False)
     print("finito quote", len(out), "di", len(lavori))
 

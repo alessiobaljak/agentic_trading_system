@@ -1,6 +1,6 @@
 """Prova 167: la notte fra 1.500 azioni (regole: REGOLE.md e ../prova_162/AGGIUNTA_ASTE.md, letture: AMBIGUITA.md).
 Dati prima: scarica.py giornalieri, stock.ricerca.scarica_aste (cartelle aste500 e aste1500).
-    python3 -m stock.ricerca.prova_167.prova a|b|c|notti"""
+    python3 -m stock.ricerca.prova_167.prova a|b|c|notti|v|n2"""
 import datetime
 import json
 import math
@@ -437,11 +437,11 @@ def parte_c():
 def operazioni(simboli, giorno):
     par = {"symbols": simboli, "start": str((giorno - pd.Timedelta(days=5)).date()),
            "end": str(min(giorno + pd.Timedelta(days=5), pd.Timestamp("2024-12-31")).date()), "limit": 1000}
-    for t in range(8):
+    for t in range(600):
         r = requests.get("https://data.alpaca.markets/v1/corporate-actions", params=par, timeout=60)
         if r.status_code != 429:
             break
-        time.sleep(4 + 2 * t)
+        time.sleep(0.6 + np.random.random())
     r.raise_for_status()
     out = []
     for tipo, lista in (r.json().get("corporate_actions") or {}).items():
@@ -532,6 +532,61 @@ def notti():
     print(json.dumps({k: v for k, v in altro.items() if k != "nomi_sospetti_nell_universo"}), len(sosp))
 
 
+def verifiche():
+    """Segnale, idoneità e posizioni ricalcolati con i dati troncati a una data: identici."""
+    spy = spy_barre()
+    P = {c: m.reindex(spy.index).sort_index(axis=1) for c, m in leggi_pezzi("all", ["Open", "Close", "Volume"]).items()}
+    u = dc.universo_mensile(1500)
+    nt, el, sc = p6.prepara(P, u)
+    sg = segnale(nt)
+    out = {}
+    for d in ("2017-06-15", "2020-03-16", "2022-10-31", "2024-06-28"):
+        D_ = pd.Timestamp(d)
+        nt2, el2, sc2 = p6.prepara({c: m.loc[:D_] for c, m in P.items()}, u[u["mese"] <= D_])
+        sg2 = segnale(nt2)
+        a, b = sg.loc[D_].to_numpy(), sg2.loc[D_].to_numpy()
+        out[d] = {"segnale_identico": bool(np.array_equal(a, b, equal_nan=True)), "idonei_identici": bool((el.loc[D_] == el2.loc[D_]).all()),
+                  "titoli_col_segnale": int(np.isfinite(a).sum())}
+    json.dump(out, open(RIS / "verifiche_troncamento.json", "w"), indent=1)
+    print(json.dumps(out))
+
+
+# casi letti uno per uno: errori di dati riconosciuti (gli altri: prezzo non aggiustato coerente e, quasi sempre, volume di almeno 3 volte)
+ERRORI = {("2017-11-29", "CNX"): "scorporo registrato come raggruppamento 1 a 8: il prezzo vero scende del 14%, quello aggiustato dell'89%",
+          ("2022-10-04", "BHVN"): "due società sotto lo stesso simbolo (acquisto Pfizer in contanti e scorporo): la perdita del 95% è falsa"}
+
+
+def controllo_notti():
+    d = pd.read_csv(RIS / "notti_oltre_40.csv", parse_dates=["giorno", "prima"], keep_default_na=False, na_values=[""])
+    r = leggi_pezzi("raw", ["Close", "Volume"])
+    righe = []
+    for x in d.itertuples():
+        v = r["Volume"][x.simbolo]
+        rv = float(v.at[x.giorno] / v[:x.prima].dropna().tail(20).median())
+        k = (str(x.giorno.date()), x.simbolo)
+        righe.append((float(r["Close"].at[x.giorno, x.simbolo]), rv, "ERRORE: " + ERRORI[k] if k in ERRORI else
+                      "vero per quanto si vede (prezzo non aggiustato coerente)" + ("" if rv >= 3 else ", volume poco sopra il normale")))
+    d["chiusura_grezza_giorno"], d["volume_su_mediana20"], d["giudizio"] = zip(*righe)
+    d.to_csv(RIS / "notti_oltre_40.csv", index=False)
+    T = aggiungi_aste(dati())
+    idx = pd.read_csv(RIS / "serie.csv", index_col=0, parse_dates=True).index
+    out = {}
+    for v, (_, _, nome) in VERSIONI.items():
+        B = insieme(T, nome)
+        m = np.zeros(B["nt_asta"].shape, bool)
+        for g, s_ in ERRORI:
+            if s_ in B["col"]:
+                m[B["cal"].get_loc(pd.Timestamp(g)), B["col"].get_loc(s_)] = True
+        x = serie(T, v, ZERO)["netto"].reindex(idx)
+        z = serie(T, v, ZERO, azzera=m)["netto"].reindex(idx)
+        out[v] = {"annuo": misure(x)["annuo_composto"], "annuo_senza_errori": misure(z)["annuo_composto"], "sharpe": sharpe(x),
+                  "sharpe_senza_errori": sharpe(z), "giorni_cambiati": int((np.abs(x - z) > 1e-12).sum()), "anni_senza_errori":
+                  {int(a.year): float(q) for a, q in composto(z, "YE").items()}, "mesi_in_guadagno_senza_errori": float((composto(z + contanti_giornalieri(idx), "ME") > 0).mean())}
+    json.dump(out, open(RIS / "notti_errori.json", "w"), indent=1)
+    for v, q in out.items():
+        print(v, {k: round(z, 4) if isinstance(z, float) else z for k, z in q.items() if k != "anni_senza_errori"})
+
+
 if __name__ == "__main__":
     RIS.mkdir(exist_ok=True)
-    {"a": parte_a, "b": parte_b, "c": parte_c, "notti": notti}[sys.argv[1]]()
+    {"a": parte_a, "b": parte_b, "c": parte_c, "notti": notti, "v": verifiche, "n2": controllo_notti}[sys.argv[1]]()
