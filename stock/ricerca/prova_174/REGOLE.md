@@ -1,0 +1,4 @@
+# Prova 174: il modello della 162 senza il fermo anticipato, sulla notte alle aste (regole scritte prima del calcolo, 24/12/2026, 06:52 UTC)
+**Perché**: nella 162 il modello ad alberi si fermava da solo a 10-12 alberi su 200 (impostazione di serie della libreria). Qui si rifà con `early_stopping=False`, con i dati d'ingresso della 170 (senza d) e le aste ufficiali anche nell'allenamento; tutto il resto come la 172: decisione alle 15:45, 25 titoli per lato, niente corti sotto −7%.
+**Versioni**: T = alberi; L = ridge; M = media dei posti di T e L; A+M = segnale A della 172 più due volte il posto di M (stesso peso ai due). Quattro versioni, 2018-2024, allenamento sugli anni prima. **Confronto**: A della 172 sugli stessi giorni.
+**Regola di scelta**: il modello entra nella versione finale solo se A+M batte A di almeno 0,7 di t e in almeno 5 anni su 7; altrimenti resta il segnale semplice, che si spiega e si controlla meglio.
