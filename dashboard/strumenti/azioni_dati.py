@@ -25,7 +25,7 @@ R = STOCK / "ricerca"
 DATI = RADICE / "dashboard" / "app" / "data"
 CAPITALE = 10_000.0
 LINEE = ["13-notte", "13-notte-L2", "20-vigilia", "35-IBS-QQQ", "50-VIX9D", "56-incertezza", "60-V1", "60-V5", "61-V1", "61-V2",
-         "88-IEF-fine-mese", "96-volatilità", "116-DIX-GEX", "153-SPY-IEF"]
+         "88-IEF-fine-mese", "96-volatilità", "116-DIX-GEX", "153-SPY-IEF", "176-notte"]
 DAL = "2021-01-01"          # come le crypto
 MESE_A_GIORNI = "2026-12"   # da qui in poi si salvano i giorni, perché il mese si completa con i giorni veri
 
@@ -133,6 +133,8 @@ def serie_passate() -> dict[str, dict[str, float]]:
         "153-SPY-IEF": unisci(leggi("prova_153/risultati/rendimenti_giornalieri.csv", "V1_sul_conto"), leggi("prova_153/risultati/chiuso_2025_2026_P.csv", "x")),
         "demo1": unisci(leggi("prova_034/risultati/serie_nette.csv.gz", "B premio|R=10|positivo|lungo_o_fuori"), leggi(f"prova_034/{ch}", "netto")),
     }
+    v2 = "V2 tutti 25, corti possibili"         # la notte con il modello: il guadagno di una notte sta sul giorno della chiusura in cui si compra; oltre gli interessi, come la 13
+    fuori["176-notte"] = {**leggi("prova_176/risultati/serie_v2_sviluppo.csv", v2), **leggi("prova_176/risultati/serie_v2_chiuso.csv", v2)}
     for v in ("V1", "V5"):
         fuori[f"60-{v}"] = unisci(leggi("prova_060/risultati/rendimenti_giornalieri.csv", v), leggi(f"prova_060/risultati/chiuso_{v}.csv", "netto"))
     for v, col in (("V1", "V1_252_lunghe_e_corte_r4_insieme"), ("V2", "V2_126_lunghe_e_corte_r4_insieme")):
@@ -192,7 +194,12 @@ def scrivi(nome: str, d: dict) -> None:
 
 def main() -> None:
     with open(STOCK / "paper" / "paper_60_61.csv", encoding="utf-8") as h:
-        p = paper(list(csv.DictReader(h)))
+        righe = list(csv.DictReader(h))
+    notte = STOCK / "paper" / "paper_176.csv"        # la notte con il modello ha un file suo, nella stessa forma (stock/paper/notte_t5.py)
+    if notte.exists():
+        with open(notte, encoding="utf-8") as h:
+            righe += list(csv.DictReader(h))
+    p = paper(righe)
     with open(STOCK / "demo2" / "giornale.csv", encoding="utf-8") as h:
         d2 = demo2(list(csv.DictReader(h)))
     scrivi("azioni_giorni.json", {"fonte": "stock/paper/paper_60_61.csv e stock/demo2/giornale.csv", **p, "demo2": d2})

@@ -1623,6 +1623,7 @@ input[type='range'] {
   --serie-11: #980828; /* il secondo conto demo (F5 con la tendenza e il tetto al 50%) */
   --serie-12: #b848f8; /* F5 con la tendenza e il tetto (paper) */
   --serie-13: #c26a00; /* F5 con la tendenza e il tetto al 50% (paper) */
+  --serie-14: #0f6e6a; /* la notte fra azioni con il modello (paper azioni, 176) */
   --su-testo: #006300;
   --giu-testo: #b3261e;
   --griglia: #e8ecf1;
@@ -1671,6 +1672,7 @@ input[type='range'] {
   --serie-11: #a84858;
   --serie-12: #8848b8;
   --serie-13: #e08a2a;
+  --serie-14: #3fa7a0;
   --su-testo: #0ca30c;
   --giu-testo: #e66767;
   --griglia: #2c2c2a;

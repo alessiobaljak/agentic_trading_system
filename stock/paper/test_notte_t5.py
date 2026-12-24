@@ -41,3 +41,7 @@ def test_linea_principale_e_scarto_di_un_punto_base():
 def test_un_titolo_vietato_non_va_mai_allo_scoperto():
     g = pd.Timestamp("2026-12-24"); Z = pd.DataFrame({"g": g, "sim": [f"S{i}" for i in range(100)], "T": np.arange(100.0), "giu": 0.0}); Z.loc[Z.sim == "S0", "giu"] = -1.0
     f = N.Q.posizioni(Z, Z["T"], 25); c = set(f.sim[f.lato < 0]); assert "S0" not in c and len(c) == 25 and "S25" in c
+
+
+def test_file_per_la_pagina():
+    r = N.righe(_finte(.02, .01, "176-notte")); p = N.pagina(r); assert list(p.tipo) == ["partenza", "giorno"] and p.data.iloc[1] == "2026-12-28" and abs(float(p.valore.iloc[1]) - 101.5) < 1e-6 and list(N.pagina(pd.DataFrame(columns=["linea", "chiusura"])).tipo) == ["partenza"]

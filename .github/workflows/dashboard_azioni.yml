@@ -6,7 +6,7 @@ name: dashboard-azioni
 on:
   push:
     branches: ["claude/brave-albattani-1b12fv"]
-    paths: ["stock/paper/paper_60_61.csv", "stock/demo2/giornale.csv", "dashboard/strumenti/azioni_dati.py"]
+    paths: ["stock/paper/paper_60_61.csv", "stock/paper/paper_176.csv", "stock/demo2/giornale.csv", "dashboard/strumenti/azioni_dati.py"]
   workflow_dispatch: {}
 
 permissions:

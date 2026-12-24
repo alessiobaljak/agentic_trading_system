@@ -63,6 +63,7 @@ export const STRATEGIE_AZIONI: DefAzioni[] = [
   paper('96', '96-volatilita', 96, 'Borsa agitata', 'Fuori quando la borsa è agitata', 10, 'Tiene lo SPY, ma passa ai contanti quando i suoi movimenti superano una soglia. Decide ogni fine mese.'),
   paper('116', '116-DIX-GEX', 116, 'Acquisti nascosti', 'Gli acquisti nascosti e le opzioni', 12, 'Tiene lo SPY fra il 50% e il 125%: meno quando i grandi operatori di opzioni amplificano le mosse, di più quando gli acquisti nascosti sono alti.'),
   paper('153', '153-SPY-IEF', 153, 'SPY + fine mese', 'SPY più titoli di Stato a fine mese', 13, 'Tiene sempre lo SPY intero; negli ultimi 3 giorni di borsa del mese aggiunge titoli di Stato a 7-10 anni comprati a debito.'),
+  paper('176', '176-notte', 176, 'Notte, modello', 'La notte fra azioni con il modello', 14, 'Ogni sera un modello sceglie fra le 1.500 azioni più scambiate le 25 da comprare e le 25 da vendere allo scoperto all\'asta di chiusura; tutto chiuso all\'asta d\'apertura del giorno dopo.'),
 ];
 
 export const defAzioni = (pagina: string | undefined) => STRATEGIE_AZIONI.find((s) => s.pagina === pagina);

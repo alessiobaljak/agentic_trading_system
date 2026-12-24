@@ -25,6 +25,7 @@ from stock.ricerca.prova_175 import prova as T
 QUI = Path(__file__).parent; CART = Q.DATI / "paper_t5"; NY = ZoneInfo("America/New_York")
 INIZIO = pd.Timestamp("2026-12-24")                      # prima chiusura decisa: niente rendimenti prima (stock/VAULT.md)
 N, SEDUTE, SEDUTE_P1 = 25, 285, 32
+F_PAGINA = QUI / "paper_176.csv"                       # la linea principale nella forma di paper_60_61.csv, per la dashboard (dashboard/strumenti/azioni_dati.py)
 F_NOTTI, F_TITOLI, F_UNI, F_PRE = QUI / "notte_t5.csv", QUI / "notte_t5_titoli.csv", QUI / "universo_1500.csv", QUI / "non_prestabili.csv"
 GRUPPI = {"175-T5": "grandi", "176-T5-medie": "medie"}
 
@@ -155,12 +156,20 @@ def righe(f):
     return pd.DataFrame(R)
 
 
+def pagina(notti: pd.DataFrame) -> pd.DataFrame:
+    """La linea 176-notte come le altre linee del paper: una partenza e un giorno per notte (data = giorno dell'uscita), valore da 100."""
+    x = notti[notti.linea == "176-notte"].sort_values("chiusura"); q = "lunghi=25|corti=25"; v = 100.0; R = [dict(data=f"{INIZIO:%Y-%m-%d}", linea="176-notte", tipo="partenza", quota=q, lordo="", costi="", rendimento_netto="", valore="100.000000")]
+    for r in x.itertuples(): v *= 1 + r.netto; R.append(dict(data=str(r.apertura)[:10], linea="176-notte", tipo="giorno", quota=q, lordo=f"{r.netto:.8f}", costi="0.00000000", rendimento_netto=f"{r.netto:.8f}", valore=f"{v:.6f}"))
+    return pd.DataFrame(R)
+
+
 def main(adesso=None):
     adesso = adesso or datetime.now(NY); fatte = set(pd.to_datetime(pd.read_csv(F_NOTTI).chiusura)) if F_NOTTI.exists() else set(); cal = calendario(_limite(adesso)).index; da_fare = [g for g in cal[:-1] if g >= INIZIO and g not in fatte]
     if cal[-1].date() == adesso.date() and (adesso.hour, adesso.minute) < (10, 5): da_fare = [g for g in da_fare if g != cal[-2]]          # l'asta d'apertura di oggi non e' ancora nei dati gratuiti
+    if not F_PAGINA.exists(): pagina(pd.DataFrame(columns=["linea", "chiusura"])).to_csv(F_PAGINA, index=False)
     if not da_fare: print("notte T5: nessuna notte nuova"); return
     f = decidi(da_fare, adesso); r = righe(f); r.to_csv(F_NOTTI, mode="a", header=not F_NOTTI.exists(), index=False, float_format="%.8f"); f[["g", "linea", "sim", "lato", "previsione", "P1", "ch", "y"]].to_csv(F_TITOLI, mode="a", header=not F_TITOLI.exists(), index=False, float_format="%.6f")
-    print(r.to_string())
+    pagina(pd.read_csv(F_NOTTI)).to_csv(F_PAGINA, index=False); print(r.to_string())
 
 
 def controllo(g):

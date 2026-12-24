@@ -237,6 +237,17 @@
    "spese": 0.0,
    "borsa": null,
    "cambi": []
+  },
+  "176-notte": {
+   "partenza": "2026-12-24",
+   "giorni": {},
+   "posizioni": {
+    "lunghi": 25.0,
+    "corti": 25.0
+   },
+   "spese": 0.0,
+   "borsa": null,
+   "cambi": []
   }
  },
  "borsa": {
