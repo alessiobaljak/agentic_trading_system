@@ -485,3 +485,7 @@ Soglie per scrivere le regole: guadagno lordo a operazione almeno 3 volte le spe
 * **Scartate**: stesso mese dell'anno su paesi, materie prime e settori (già nella 28 e nella 46); titoli esteri quotati in America contro il prezzo di casa (rimbalzo breve, lordo stimato sotto 3 volte le spese); appalti pubblici e spese di pressione politica (pochi decimi, o solo al rialzo);
   curva dei futures sulla volatilità (stesso segnale di 34, 41, 58); fondi e obbligazioni a scadenza sotto il rimborso (rendono meno del debito al 6,75%); coppie di fondi a leva su una sola azione e fondi ad alte cedole da opzioni (dati solo dal 2022, prestito passato non disponibile gratis);
   vigilia di festa (stessa famiglia della 179, pochi giorni). Video: due ricerche, nessuna regola completa.
+
+## 24 dicembre 2026, giro delle 14:43
+* **180, SPY intero più la notte (176)**: misura, non passa: nel 2025-2026 scende del 20,6% contro il 18,8% dello SPY. La notte da sola a leva 1,5 rende di più e scende meno: lo SPY accanto non serve.
+* **181, il modello della notte su 5 giorni**: lo scout lo stima sotto le soglie (gli studi sulle azioni grandi, al netto, trovano poco: Avramov e altri 2023, Blitz e altri 2023), ma i dati ci sono e si calcola (7 dicembre: nessuna idea scartata con una stima). Le revisioni degli analisti, che aiuterebbero, non sono gratis.
