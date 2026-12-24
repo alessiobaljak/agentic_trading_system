@@ -14,15 +14,15 @@ NY = "America/New_York"
 
 
 def chiedi(percorso, par):
-    for k in range(8):
+    for k in range(60):
         try:
             r = requests.get(BASE + percorso, params=par, timeout=60)
         except requests.RequestException:
-            time.sleep(2 + 2 * k); continue
+            time.sleep(min(2 + 2 * k, 20)); continue
         if r.status_code == 200:
             return r.json()
         if r.status_code == 429 or r.status_code >= 500:
-            time.sleep(3 + 3 * k); continue
+            time.sleep(min(3 + 2 * k, 20)); continue
         raise RuntimeError(f"{r.status_code} {r.text[:200]}")
     raise RuntimeError("troppi tentativi")
 

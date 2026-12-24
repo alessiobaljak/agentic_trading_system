@@ -1,0 +1,6 @@
+# Aggiunta alle regole delle prove 162 e 167, scritta prima di vedere qualsiasi risultato (24/12/2026, 06:10 UTC)
+**Scoperta**: Alpaca dà i **prezzi ufficiali delle aste** (`/v2/stocks/auctions`, dal 2016). Il prezzo d'apertura delle barre giornaliere, usato dalla 13 in poi, è invece il primo scambio di qualunque borsa, a volte di una sola azione
+(AAPL 5/3/2024: barra 170,81 $, una azione; asta Nasdaq 170,79 $, 1,7 milioni di azioni). Gli ordini d'asta prendono il prezzo ufficiale: quindi il modo giusto di calcolare la notte è chiusura d'asta → apertura d'asta.
+**Seconda lettura obbligata, che decide**: rifare V0 e la 13 di riferimento (e le altre versioni) con i rendimenti fra prezzi d'asta ufficiali (non aggiustati, corretti con il rapporto aggiustato / non aggiustato delle barre giornaliere dello stesso giorno),
+senza C_posizioni (l'asta è il prezzo vero), con tassa e prestito. Titolo senza prezzo d'asta quel giorno: si usa la barra e si conta quante volte. La lettura con le barre resta accanto, per confronto con la 13 di prima.
+**Dati**: `stock/ricerca/dati/aste500/*.parquet` (colonne sim, g, ap, ap_n, ap_x, ch, ch_n, ch_x: prezzo, azioni e borsa dello scambio d'asta più grande), scaricati da `stock/ricerca/scarica_aste.py`; per la 167 stessa cosa per i titoli 501-1500 (`scarica_aste` con il suo elenco, cartella `aste1500`).
