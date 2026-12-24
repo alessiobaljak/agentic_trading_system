@@ -48,3 +48,12 @@ Descrittivo, senza verdetto: uscite dopo 1 ora e dopo 24 ore. Non diventano vari
 ## 7. Consegna
 `duecentonovantanovesima.py`, `RISULTATI_DUECENTONOVANTANOVESIMA.md`, `risultati_duecentonovantanovesima/` (elenchi degli eventi come `elenco_eventi_*`), `research/trials/duecentonovantanovesima.csv`. A schermo al
 massimo 20 righe. Prima del calcolo la verifica di strategy-researcher chiude le ambiguità.
+
+## Chiuso prima del calcolo (sessione principale, 24 dicembre 2026, 07:30 UTC; verifica in `verifica_duecentonovantanovesima.md`)
+Le 19 scelte della verifica sono accettate prima di vedere qualunque rendimento. Le tre domande aperte:
+1. La serie dell'esame comprende dicembre 2021 (160 settimane, dal 6 dicembre 2021 al 29 dicembre 2024); positivi devono essere gli anni interi 2022, 2023 e 2024.
+2. Anche la compagna deve passare i due controlli che decidono (come nella 298).
+3. Nel periodo chiuso, se si arrivasse ad aprirlo, vale la regola di base di `research/VAULT.md`.
+
+Scritto prima perché conta nella lettura: metà delle operazioni sta nel 2022 (173 su 344), un anno di discesa; la differenza dal gruppo di controllo si pesa anno per anno.
+Cancello 0 passato in verifica: 344 operazioni in 152 giorni (2022: 173, 2023: 75, 2024: 90).
