@@ -147,3 +147,8 @@ Versione fissata prima: **A+T5**, 25 per lato. Sviluppo 2018-2024: 22,7% l'anno 
 ## Prova 176 (24 dicembre 2026, il modello T5 su titoli mai guardati, dal 501 al 1.500): aperta dalla sessione con le parole del proprietario del 24/12
 Versione fissata prima: **T5 della 175, senza riaddestrarlo**, 25 per lato. Sviluppo 2018-2024 letto prima di aprire: 18,6% l'anno oltre gli interessi, Sharpe 2,31, t 6,1, 7 anni su 7 in guadagno (minimo 2019 +3,7%): la parte di sviluppo del controllo è passata (t almeno 3, almeno 6 anni su 7). **Lettura nel 2025-2026**: in guadagno in tutti e
 due gli anni con t almeno 1. Pulito: questi titoli non sono mai stati guardati nel 2025-2026 da nessuna prova con questi segnali.
+
+## Prova 176, versione V2 (24 dicembre 2026, 08:46 UTC): lettura scritta prima di calcolarla sul 2025-2026
+V2 era dichiarata nelle regole della 176 prima di ogni calcolo («T5 riaddestrato sui 1.500 insieme e applicato a tutti i 1.500, 25 per lato»). Sullo sviluppo (2018-2023, il 2024 ancora in calcolo) fa 38,3% l'anno oltre gli interessi, Sharpe 3,80, 62,5% di giorni e 88,9% di mesi in guadagno, tutti gli anni sopra il 14%.
+**Lettura**: definizione di «vincente» in `stock/PROGRAMMA_OGNI_GIORNO.md`: sviluppo con almeno 60% di giorni e 75% di mesi in guadagno e ogni anno positivo; 2025-2026 tutti e due gli anni in guadagno, sopra gli interessi, giorni buoni al massimo 5 punti sotto lo sviluppo; poi il revisore. **Non pulito del tutto**: sul 2025-2026 si sono già letti
+i due gruppi di titoli con il modello allenato solo sui grandi (tutti e due in guadagno); questa miscela e questo addestramento no. Nessuna altra versione si leggerà.
