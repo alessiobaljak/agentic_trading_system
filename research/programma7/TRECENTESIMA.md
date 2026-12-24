@@ -53,3 +53,12 @@ Si riportano: per anno e per lato, monete per lato, giro e spese, funding, corre
 ## 8. Consegna
 `trecentesima.py`, `RISULTATI_TRECENTESIMA.md`, `risultati_trecentesima/`, `research/trials/trecentesima.csv`. A schermo al massimo 20 righe.
 Prima del calcolo la verifica di strategy-researcher chiude le ambiguità.
+
+## Chiuso prima del calcolo (sessione principale, 24 dicembre 2026, 09:00 UTC; verifica in `verifica_trecentesima.md`)
+Tutte le scelte della verifica sono accettate prima di vedere qualunque rendimento. Le due domande aperte:
+1. **«Almeno 60 monete in almeno il 90% delle settimane»** conta le **settimane** con almeno 60 monete: l'universo cambia ogni lunedì, quindi il senso è avere abbastanza monete per fare i quinti. Così il cancello
+   passa (tutte le settimane dal luglio 2021). Da dichiarare: la lettura si è chiusa dopo aver visto i due conteggi (con l'altra, moneta per moneta, sarebbero 33 e la prova finirebbe «inconcludente»); nessun rendimento era visto.
+2. **Spese a mercato** (0,05% per lato) per le due varianti e per il controllo, come scritto nelle regole; la base F5 resta con le sue spese.
+
+Scritto prima perché conta nella lettura: il segnale somiglia poco a quello di F5 (+0,11 per rango, 32% delle monete sullo stesso lato) e poco al flusso del perpetuo (+0,27), quindi è davvero un dato diverso.
+Se il motivo economico o il controllo sul residuo non passano, il verdetto è no per tutta la prova, compagne comprese.

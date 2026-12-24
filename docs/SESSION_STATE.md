@@ -3,6 +3,12 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## 24 dicembre 2026, 09:20 UTC: il codice per il 4 gennaio è pronto
+* **Fatto e approvato dal revisore** (`reviews/reports/2026-12-24-controlli-conto-vero.md`): i controlli che mancavano sul conto vero (limite per moneta della strategia, decisione della settimana finita, conferma in
+  dashboard, test del lunedì). Si caricano al prossimo riavvio, che serve comunque prima dell'accensione. Niente in funzione è cambiato.
+* **Resta, dopo la scelta del proprietario**: con F5 solo riavvio, approvazione e interruttori; con la tendenza anche un commit piccolo e la sua revisione (backlog P55). Tutto entro domenica 3 gennaio sera.
+* Ricerca del 24 dicembre: prove 299 e 300 no. In coda: 304, 305, 312; backlog P60 (rifare le serie base con le candele complete, dopo il 4 gennaio).
+
 ## 23 dicembre 2026, 06:30 UTC: la preparazione del 4 gennaio
 * **Fatto**: parità del filtro e del tetto fra bot e ricerca (`research/miglioramenti/misure_f5/parita_f5tb.py`: 208 lunedì del 2021-2024, scarto 1e-16, nessuna moneta diversa);
   le sette monete che mancano sul demo esistono sul Binance vero (backlog P54); il secondo demo nel monitor (C416).

@@ -94,6 +94,8 @@ from urllib.parse import quote, urlencode, urlparse
 
 import requests
 
+from bot.portafoglio.miscela import lunedi_di
+
 RADICE = Path(__file__).resolve().parents[2]
 DEMO = "https://demo-fapi.binance.com"
 HOST_DEMO = "demo-fapi.binance.com"
@@ -670,6 +672,7 @@ class DemoG1:
     LEVA, STOP_CONTO, PAVIMENTO_RIPARTI, CAPITALE_MASSIMO = LEVA, STOP_CONTO, PAVIMENTO_RIPARTI, CAPITALE_MASSIMO
     SOMMA_PESI_MASSIMA, PESO_MASSIMO_MONETA = SOMMA_PESI_MASSIMA, PESO_MASSIMO_MONETA
     ETA_MASSIMA_DECISIONE_S = ETA_MASSIMA_DECISIONE_S
+    DECIDE_IL_LUNEDI = False                   # vero per le strategie del lunedì (C443, `_settimana_persa`); G1 decide ogni giorno
     MANCA_CHIAVE = "manca la chiave del conto demo (BINANCE_DEMO_API_KEY nel .env)"
     CHIAVE_VALORE_VERO = "valore_vero_del_conto_demo"
     CHIAVE_ILLEGGIBILE = "chiave del conto demo non leggibile"
@@ -1430,6 +1433,12 @@ class DemoG1:
                                 "prezzi": {s: float(f"{prezzi[s]:.10g}") for s in monete if s in prezzi},
                                 "ordini_in_corso": len((st.get("ordini") or {}).get("lista") or [])})
 
+    def _settimana_persa(self, st: dict, now: float, giorno: int) -> bool:
+        """C443 (24 dicembre 2026), solo per le strategie del lunedì: la decisione non è mai stata eseguita e la sua settimana è finita
+        (un blocco cominciato prima di questo lunedì e finito adesso, prima della decisione nuova delle 00:05). Non si esegue: si
+        aspetta quella nuova, invece di due ribilanci in un'ora. Dentro la sua settimana si esegue sempre, in qualunque giorno."""
+        return bool(self.DECIDE_IL_LUNEDI and giorno and giorno > int(st.get("ultimo_giorno") or 0) and giorno < lunedi_di(now // 86400))
+
     def _decisione_da_non_eseguire(self, st: dict, now: float, giorno: int, fuori: Optional[str]) -> bool:
         """Problemi 10, 12, 42 e 45: la decisione di G1 non si esegue (niente ordini nuovi, nemmeno quelli degli eventi) se è più
         vecchia di ``ETA_MASSIMA_DECISIONE_S`` (il paper di G1 si è fermato: il demo terrebbe le stesse posizioni senza limite), se ha
@@ -1443,6 +1452,9 @@ class DemoG1:
             vecchia = (f"la decisione di {self.STRATEGIA} è del {time.strftime('%Y-%m-%d', time.gmtime(giorno * 86400))}, "
                        f"{(now - giorno * 86400) / 3600:.0f} ore fa (oltre {self.ETA_MASSIMA_DECISIONE_S // 3600}): niente ordini nuovi "
                        f"finché il paper di {self.STRATEGIA} non decide di nuovo")
+        elif self._settimana_persa(st, now, giorno):
+            vecchia = (f"la decisione di {self.STRATEGIA} del {time.strftime('%Y-%m-%d', time.gmtime(giorno * 86400))} non è mai stata eseguita "
+                       f"e la sua settimana è finita: niente ordini nuovi, si aspetta la decisione di questa settimana")
         else:
             vecchia = None
         self._allarme(st, now, "decisione_g1", vecchia)

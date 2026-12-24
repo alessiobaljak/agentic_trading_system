@@ -1093,14 +1093,22 @@ La 218 sul dato corretto: tutte e tre le varianti in perdita (−17%, −51% e �
 ### P55. Prima di accendere F5 con la tendenza sul conto vero (revisione del 23 dicembre 2026, `reviews/reports/2026-12-23-tendenza-conto-vero.md`)
 Pronta e spenta in `conto_vero.STRATEGIE`; si accende cambiando `STRATEGIA`, con un'altra revisione, l'approvazione del proprietario dalla dashboard e il riavvio. **Fatti il 23 dicembre**: C440 (il
 messaggio del monitor per i conti che ripartono da soli), C441 (la dashboard mostra la strategia prima di approvare), parte di C444; la misura dei minimi di Binance con la strategia esatta
-(`research/miglioramenti/misure_f5/f5tb_minimi.py`, 2021-2024: con 1.000 USDT il saldo finale è 1,01 volte quello senza minimi, con 650 dopo uno stop 1,02, con 500 0,98; ordini saltati 6-8%). **Restano**:
-* **C445** (consigliato, tocca il percorso degli ordini): un `peso_massimo` per strategia, 50% per la tendenza (oggi 90% per tutte), con una piccola tolleranza;
-* **C442** (Basso): un riavvio il lunedì fra la decisione di F5 e quella dei filtri fa riscaricare tutto tre volte (circa 11 minuti) prima del conto vero;
-* **C443** (Basso, già presente anche con F5): una decisione mai eseguita della settimana prima può partire il lunedì prima di quella nuova, se il conto si sblocca proprio allora;
-* **C446** (Basso): il pulsante «Sì, approva» non ricontrolla la condizione a conferma aperta; «qui sotto» nella descrizione anche nella pagina Dettagli; «il lunedì» scritto a mano; un test che
-  «Chiudi tutto» non dipende dalla strategia;
-* i 9 test che controllano il nome e il file della strategia, e i documenti; con le chiavi del secondo demo mancanti nessun allarme (resto di C416).
+(`research/miglioramenti/misure_f5/f5tb_minimi.py`, 2021-2024: con 1.000 USDT il saldo finale è 1,01 volte quello senza minimi, con 650 dopo uno stop 1,02, con 500 0,98; ordini saltati 6-8%). **Fatti il 24 dicembre** (revisione APPROVE,
+`reviews/reports/2026-12-24-controlli-conto-vero.md`; si caricano al prossimo riavvio approvato): C445 (limite per moneta 51% per la tendenza e il secondo demo, 90% per F5), C443 (una decisione mai eseguita non passa
+alla settimana dopo), C446 (la conferma in dashboard ricontrolla), i test della catena del lunedì (C444). **Restano**:
+* **C442** (Basso, lasciato apposta): un riavvio il lunedì fra la decisione di F5 e quella dei filtri fa riscaricare tutto tre volte prima del conto vero: basta non riavviare il lunedì fra le 00:00 e le 01:15 UTC;
+* **C447** (Basso): «non è mai stata eseguita» è falso dopo una moneta in margine separato o uno stato perso, meglio «non risulta eseguita»; due test (fase nuova con la settimana finita, «Chiudi tutto» senza strategia);
+* **C448** (Basso, c'era già): sbloccando la domenica alle 23:57 parte la decisione che sta per scadere e quella nuova slitta alle 00:57; viene da «la settimana non si salta mai», proposta del revisore: lasciare così;
+* solo se si sceglie la tendenza: il commit di `STRATEGIA` con 11 test (nome, file e limite), `docs/conto_vero.md` (dice 90% per tutte) e la testata di `conto_vero.py`, poi una revisione. Con F5 `STRATEGIA` non cambia.
+  In tutti e due i casi: riavvio, approvazione della versione dalla dashboard, interruttori;
+* con le chiavi del secondo demo mancanti nessun allarme (resto di C416).
 **La data**: il 4 gennaio 2027 è un lunedì; per comprare quel lunedì tutto va acceso entro domenica 3 gennaio sera, altrimenti il primo acquisto è l'11.
+
+### P60. Le candele orarie di 17 monete mancavano fino al 24 dicembre 2026
+La verifica della prova 299 ha scaricato 272 file orari che mancavano (17 monete, 2021-2024). Prima le ore di 77 monete-settimana di F5 (0,54% del peso) non c'erano e lo stop di conto le leggeva dalle giornaliere.
+Con i file completi il conto di F5 cambia dello 0,08% alla fine e fino a 5 punti in un giorno (`programma7/RISULTATI_TRECENTESIMA.md`): nessun verdetto dipende da questo, ma i confronti «identico alla base salvata» delle
+prove nuove falliscono. Da fare: rifare una volta sola le serie base salvate (`base_F5` della 257, `confronto_T1s_F5` della 289) e i mesi della dashboard, e controllare che nessun verdetto cambi. Rinviato a dopo il 4 gennaio:
+non cambia la scelta.
 
 ### P51. Vercel ha fermato le pubblicazioni della dashboard per 24 ore (19 dicembre 2026)
 Il commit 6814326 (le tre strategie nuove del paper nella dashboard) ha lo stato di Vercel «Deployment rate limited — retry in 24 hours» (20:56 UTC);
@@ -1110,6 +1118,10 @@ dicembre dopo le 21:00 UTC controllare che una pubblicazione nuova parta (un pus
 valutare come ridurre i push che arrivano a Vercel (per esempio pubblicare solo da un branch della dashboard, o meno merge con le risposte della macchina).
 **20 dicembre, 06:55 UTC**: pubblicata (e3a42ed); il blocco era già finito. I commit che non toccano `dashboard/` sono «Canceled by Ignored Build Step»
 (contano comunque fra le pubblicazioni del giorno? da capire se il blocco torna).
+**24 dicembre, 08:15 UTC: il blocco è tornato** («Deployment rate limited — retry in 24 hours» dalle 08:15; ultima pubblicazione riuscita 3c99f7d alle 06:05). Ogni spinta conta, anche quelle che non toccano `dashboard/`: in
+24 ore circa 110 salvataggi sul ramo, solo 23 con `dashboard/`. **Proposta (serve l'ok del proprietario, tocca la regola «un solo branch» e un passo suo su Vercel)**: un ramo `dashboard` che GitHub aggiorna da solo soltanto
+quando cambia `dashboard/`; su Vercel, Settings → Git → Production Branch = `dashboard`; in `dashboard/vercel.json` le pubblicazioni spente sul ramo di lavoro (`git.deploymentEnabled`). Le pubblicazioni scendono a circa 20 al giorno.
+Dopo: leggere i giorni del paper delle azioni direttamente dal repository, senza una pubblicazione al giorno.
 
 ### P50. G1 con la tendenza nel paper: i punti aperti della revisione del 19 dicembre 2026 (`reviews/reports/2026-12-19-paper-g1-tendenza.md`)
 Approvato in due giri (C401 giro lungo, C402 confronto non alla pari e C407 chiusi: G1T e G1TM partono dalla decisione di G1, circa +35 secondi a

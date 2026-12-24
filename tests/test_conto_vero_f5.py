@@ -185,6 +185,32 @@ def test_p5_blocco_sopra_il_lunedi_la_decisione_si_esegue_appena_finisce(tmp_pat
     assert len(_limiti(finto)) > n + 2
 
 
+def test_c443_blocco_finito_il_lunedi_dopo_prima_della_decisione_nuova(tmp_path, monkeypatch, capsys):
+    """C443 (24 dicembre 2026): bloccato per tutta la settimana, sbloccato il lunedì dopo alle 00:03: la decisione della settimana finita
+    non si esegue, quella nuova sì, e una volta sola."""
+    codice = [None]
+    d, fb, finto = _conto_f5(tmp_path, monkeypatch, codice=lambda: codice[0])
+    d.tick(_giorno(M0 + 2, 12))
+    _f5(tmp_path, M1)
+    d.tick(_giorno(M1))
+    n = len(_limiti(finto))
+    codice[0] = "nessuna versione approvata dal proprietario"
+    d.tick(_giorno(M2 - 1, 12))
+    _f5(tmp_path, M2, {"AUSDT": 0.4, "BUSDT": -0.4})
+    for g in range(M2, M3):
+        d.tick(_giorno(g))
+    codice[0] = None
+    capsys.readouterr()
+    d.tick(M3 * 86400.0 + 200)                          # lunedì 14 dicembre alle 00:03: nel file ancora la decisione del 7
+    assert len(_limiti(finto)) == n and d.carica()["ultimo_giorno"] == M1
+    assert "la settimana della decisione di F5 non eseguita è finita" in capsys.readouterr().out
+    assert "non è mai stata eseguita" in fb.get_rtdb("/conto_vero/allarmi/decisione_g1")["testo"]
+    _f5(tmp_path, M3, {"AUSDT": 0.3, "BUSDT": -0.3})
+    d.tick(_giorno(M3))
+    assert len(_limiti(finto)) == n + 2 and d.carica()["ultimo_giorno"] == M3
+    assert fb.get_rtdb("/conto_vero/allarmi/decisione_g1") is None
+
+
 # ---- P6: di serie il conto vero legge F5 (di nuovo dal 3 dicembre 2026), il demo G1; il log d'avvio dice la strategia ----
 def test_p6_file_di_serie(tmp_path, monkeypatch):
     assert _ORIGINALE(T._Fb(), verifica_codice=lambda: None).file_g1 == cv.FILE_STRATEGIA == FILE_F5

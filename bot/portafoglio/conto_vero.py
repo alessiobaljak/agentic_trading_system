@@ -171,8 +171,6 @@ RIPARTENZA_DA_SOLA = True              # il proprietario, 12 dicembre 2026 («va
                                        # Se il controllo del «riparti» lo rifiuta (sotto il pavimento) non riprova: serve il proprietario
 SOMMA_PESI_MASSIMA = 3.0               # i due lati da 1,5 ciascuno: 300% dal 7 dicembre 2026 (il proprietario: «cambiare tutte le strategie
                                        # attuali a 300%»); prima 2,0 («non oltre il 200%»); niente eventi qui
-PESO_MASSIMO_MONETA = 0.90             # al 300% i limiti salgono di 1,5 volte (prima 0,60; al 200% il peso più alto di G1 sul passato è il
-                                       # 47,8%, BLZ, 5 febbraio 2024; al 300% F5 arriva al 66% il lunedì, prova 174)
 CAPITALE_MINIMO = 500.0                # USDT (revisione del 3 dicembre, C285 e C304; proposta della sessione nella lista del proprietario):
                                        # sotto, F5 regge male (a 280-300 USDT i minimi di Binance rifiutano più di metà delle variazioni,
                                        # `audits/reports/2026-11-27-F5_CONTO_VERO.md`). Mai un blocco delle chiusure: la prima accensione
@@ -193,24 +191,30 @@ FILE_PAPER_G11 = RADICE / "data" / "paper_g11.json"   # scritto da `f5.PaperG11`
 FILE_PAPER_F5TB = RADICE / "data" / "paper_f5tb.json"   # scritto da `f5.PaperF5TB` il lunedì, dalla decisione di F5
 STRATEGIA_TENDENZA = "F5 con la tendenza e il tetto al 50%"   # lo stesso nome del secondo demo (`demo_binance_2.STRATEGIA`)
 FILE_MISCELA = RADICE / "data" / "miscela_f5_g11.json"   # scritto da `miscela.aggiorna` nel giro del conto vero, solo con la miscela
+# ``peso_massimo``: il limite per moneta del controllo indipendente dei pesi (frazione del capitale). 90% per F5: al 300% i limiti salgono di
+# 1,5 volte (prima 60%; al 200% il peso più alto di G1 sul passato è il 47,8%, BLZ, 5 febbraio 2024; al 300% F5 arriva al 66% il lunedì, prova
+# 174). 51% per la tendenza (C445, 24 dicembre 2026): il suo paper non supera mai il 50%, un punto di margine; oltre è un errore del tetto.
+# ``decide_il_lunedi`` (C443): una decisione mai eseguita non passa alla settimana dopo (`demo_binance.DemoG1._settimana_persa`)
 STRATEGIE = {
     # F5 decide il lunedì alle 00:05 UTC; oltre 8 giorni e 2 ore il paper si è fermato
     "F5": {"file": FILE_PAPER_F5, "eta_s": 8 * 86400 + 2 * 3600, "quando": "il lunedì a mezzanotte UTC, alle 00:05",
-           "riparte_il_lunedi": False},
+           "riparte_il_lunedi": False, "decide_il_lunedi": True, "peso_massimo": 0.90},
     # la stessa settimana di F5: decide pochi secondi dopo, dallo stesso giro (`bot/main.py`: i paper con la tendenza prima del conto vero)
     STRATEGIA_TENDENZA: {"file": FILE_PAPER_F5TB, "eta_s": 8 * 86400 + 2 * 3600, "quando": "il lunedì a mezzanotte UTC, alle 00:05",
-                         "riparte_il_lunedi": False},
+                         "riparte_il_lunedi": False, "decide_il_lunedi": True, "peso_massimo": 0.51},
     # la miscela decide ogni giorno (G11 ogni giorno, F5 il lunedì): oltre 26 ore la decisione è vecchia, come G1 sul demo; dopo lo stop
     # sul conto riparte il primo lunedì dopo il giorno dello stop, come F5 («va bene il lunedì dopo», 12 dicembre 2026)
     miscela.STRATEGIA: {"file": FILE_MISCELA, "eta_s": 26 * 3600,
                         "quando": "ogni giorno alle 00:05 UTC (metà G11 del giorno, metà F5 del lunedì)",
-                        "riparte_il_lunedi": True},
+                        "riparte_il_lunedi": True, "decide_il_lunedi": False, "peso_massimo": 0.90},
 }
 STRATEGIA = "F5"
 FILE_STRATEGIA = STRATEGIE[STRATEGIA]["file"]
 ETA_MASSIMA_DECISIONE_S = STRATEGIE[STRATEGIA]["eta_s"]
 QUANDO_DECIDE = STRATEGIE[STRATEGIA]["quando"]   # nel log dell'accensione
 RIPARTE_IL_LUNEDI = STRATEGIE[STRATEGIA]["riparte_il_lunedi"]
+DECIDE_IL_LUNEDI = STRATEGIE[STRATEGIA]["decide_il_lunedi"]
+PESO_MASSIMO_MONETA = STRATEGIE[STRATEGIA]["peso_massimo"]
 # problema 64: «saldo vero sotto il valore del bot» (un prelievo) ferma gli ordini nuovi solo oltre lo 0,5% del valore (almeno 1 USDT)
 # e in 3 letture di fila a un minuto l'una dall'altra. Con 280 USDT la tolleranza è 1,40: un giro di funding di G1 (40 monete, 560
 # USDT lordi, 0,01%) muove 0,06 USDT, le commissioni di un ribilancio intero (circa 150 USDT a 0,05%) 0,08; un utile o una perdita
@@ -421,7 +425,7 @@ class ContoVeroG1(demo.DemoG1):
     SOMMA_PESI_MASSIMA, PESO_MASSIMO_MONETA = SOMMA_PESI_MASSIMA, PESO_MASSIMO_MONETA
     STRATEGIA = STRATEGIA                       # F5 (dal 3 dicembre 2026, decisione del proprietario; G1 dal 28 novembre al 3 dicembre)
     ETA_MASSIMA_DECISIONE_S, QUANDO_DECIDE = ETA_MASSIMA_DECISIONE_S, QUANDO_DECIDE
-    RIPARTE_IL_LUNEDI = RIPARTE_IL_LUNEDI
+    RIPARTE_IL_LUNEDI, DECIDE_IL_LUNEDI = RIPARTE_IL_LUNEDI, DECIDE_IL_LUNEDI
     VALORE_MASSIMO_PER_ORDINI = VALORE_MASSIMO_PER_ORDINI
     CAPITALE_MINIMO = CAPITALE_MINIMO
     TOLLERANZA_SALDO, TOLLERANZA_SALDO_MINIMA, LETTURE_SALDO_SOTTO = TOLLERANZA_SALDO, TOLLERANZA_SALDO_MINIMA, LETTURE_SALDO_SOTTO
@@ -1641,7 +1645,7 @@ class ContoVeroG1(demo.DemoG1):
         else:
             st.pop("spento_vuoto", None)
             motivo = self.motivo_niente_ordini(c, st, now)
-            if motivo and self._solo_della_fase and self._fase_nuova_adesso(st):
+            if motivo and self._solo_della_fase and self._fase_nuova_adesso(st, now):
                 # 28 novembre 2026: il prelievo o il valore oltre il massimo non fermano la fase nuova, che a questa decisione chiude
                 # tutto, rilegge il saldo di Binance e riparte da zero (`parti_da_zero`); ogni altro motivo la ferma
                 print(f"[{self.NOME}] fase nuova alla decisione di {self.STRATEGIA} ({motivo}): si chiude tutto, si rilegge il saldo "
@@ -1674,7 +1678,9 @@ class ContoVeroG1(demo.DemoG1):
                 dopo = time.strftime("%Y-%m-%d", time.gmtime(ultimo * 86400))
                 print(f"[{self.NOME}] blocco finito: " + (
                     f"esegue adesso la decisione di {self.STRATEGIA} del {time.strftime('%Y-%m-%d', time.gmtime(giorno * 86400))}"
-                    if giorno > ultimo else f"la decisione di {self.STRATEGIA} del {dopo} era già eseguita; ordini dalla prossima"))
+                    if giorno > ultimo and not self._settimana_persa(st, now, giorno) else
+                    f"la decisione di {self.STRATEGIA} del {dopo} era già eseguita; ordini dalla prossima" if giorno <= ultimo else
+                    f"la settimana della decisione di {self.STRATEGIA} non eseguita è finita; ordini dalla prossima"))
             else:
                 # la prima accensione: si compra solo alla prima decisione della strategia dopo, mai a metà settimana (7 novembre)
                 st["ultimo_giorno"] = max(int(st.get("ultimo_giorno") or 0), giorno)
@@ -1685,9 +1691,10 @@ class ContoVeroG1(demo.DemoG1):
             self._scrivi("acceso_dal", {"ora": now, "compra_alla_decisione_di_g1_dopo_il": dopo})
         return True
 
-    def _fase_nuova_adesso(self, st: dict) -> bool:
+    def _fase_nuova_adesso(self, st: dict, now: float) -> bool:
         """Vero se a questo giro parte la fase nuova chiesta (``capitale_in_attesa``): una decisione della strategia nuova nel file,
-        nessun ribilancio in corso e nessun blocco per un motivo che la fase nuova non toglie."""
+        nessun ribilancio in corso e nessun blocco per un motivo che la fase nuova non toglie. Con una decisione della settimana
+        finita (C443) non parte: aspetta quella nuova."""
         if not st.get("capitale_in_attesa") or st.get("ordini") or st.get("blocco_duro"):
             return False
         # revisione del 3 dicembre, C307: con l'ultima lettura dei redditi in errore la fase nuova del prelievo aspetta (il prelevato si
@@ -1702,7 +1709,7 @@ class ContoVeroG1(demo.DemoG1):
             compra_dal = int(st.get("compra_dal") or 0)       # C387: la miscela dopo lo stop aspetta il lunedì anche qui
         except (TypeError, ValueError):
             compra_dal = 0
-        return giorno > int(st.get("ultimo_giorno") or 0) and giorno >= compra_dal
+        return giorno > int(st.get("ultimo_giorno") or 0) and giorno >= compra_dal and not self._settimana_persa(st, now, giorno)
 
     def _vuoto_da_spento(self, c: ClienteVero, st: dict, now: float) -> None:
         """Senza interruttore o con `DRY_RUN` vero, ogni minuto: se Binance dice il conto vuoto (niente posizioni, niente ordini
