@@ -1,0 +1,7 @@
+# Prova 175: segnale semplice più modello ad alberi, notte alle aste (regole scritte prima del calcolo, 24/12/2026, 07:00 UTC)
+**Da dove nasce (dichiarato)**: nella 174 gli alberi da soli (T) hanno fatto sullo sviluppo 24,3% l'anno oltre gli interessi, Sharpe 2,57, 79% di mesi buoni, tutti gli anni fra +6,8% e +63%, meglio del segnale semplice A negli anni calmi (2019, 2022, 2023, 2024); la regola di scelta della 174 (A+M) non è passata, quindi la 172 resta con A. Qui si prova
+la forma che dovrebbe reggere meglio fuori campione: la media di più modelli e del segnale semplice.
+**Modello T5**: media di 5 `HistGradientBoostingRegressor` (max_iter=200, learning_rate=0.03, max_leaf_nodes=15, min_samples_leaf=2000, l2_regularization=1.0, early_stopping=False, max_features=0.5, random_state=1…5). **Dati d'ingresso**: quelli della 170 senza d (tutti noti alle 15:45), più posto della variazione dalla chiusura di ieri a P1,
+posto delle mosse a 15 e 30 minuti (172), posto del prezzo. Bersaglio: notte d'asta meno notte dello SPY, tagliata a ±5%. Ogni anno Y dal 2018 impara sul 2016…Y−1, ultimi 5 giorni esclusi.
+**Versioni**: T5 e A+T5 (posto di T5 per due più A), 25 e 50 titoli per lato: 4. Niente corti sotto −7%. **V0 fissata: A+T5, 25.** Conto con azioni intere come la 172.
+**Periodo chiuso**: una volta, per V0, con il modello allenato sul 2016-2024 (e per il 2026 sul 2016-2025, come nello sviluppo), se V0 ha t almeno 5 e ogni anno in guadagno. Lettura: come la 172.
