@@ -72,6 +72,19 @@ allarmi del demo. Per le azioni si potrebbe spostare lì la `RigaStatoBase` che 
 
 Un'area nuova in futuro (per esempio «Forex»): una cartella sua con il suo `area.tsx` e una riga in `app/components/aree.ts`.
 
+## 2 bis. Lo stesso aspetto delle crypto (il proprietario, 24 dicembre 2026)
+
+«Fai in modo che crypto e azioni abbiano lo stesso design style e look and feel». Le pagine delle azioni usano gli stessi pezzi di quelle crypto,
+senza stili propri per ciò che c'è già:
+
+* **la riga di stato** (`RigaStatoBase`) in cima a ogni pagina, come `Testata` dell'area; **un'icona** per ogni voce del menu;
+* i gruppi con `cr-gruppo-titolo` (titolo piccolo in maiuscolo e una riga di spiegazione), niente titoli grandi di pagina;
+* **una strategia** = `cr-scheda` (segno del colore, nome, etichetta a destra, valore grande con «dall'inizio», tre riquadri `cr-numeri`, righe corte);
+* **un conto o un argomento** = `Pannello` con i `Riquadro` dei numeri; le spiegazioni lunghe stanno nella «i»;
+* pulsanti di scelta `cr-sottoschede`, tabelle `cr-tabella`, etichette `cr-etichetta` (`si` = verde), note `cr-nota`;
+* verde e rosso solo con `cr-su` e `cr-giu`; il colore di una strategia è un token `--serie-N` e segue la strategia, non l'ordine;
+* soldi con `soldi()` («$9.957,05»), date con `giornoBreve()` («22 dic»).
+
 ## 3. I mattoni comuni
 
 Importateli da un punto solo, `app/components/comuni` (`index.ts` li elenca). Non leggono Firebase: i dati arrivano come proprietà.

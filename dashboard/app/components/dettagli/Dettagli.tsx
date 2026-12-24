@@ -10,6 +10,7 @@ import {
 } from '../../lib/strategie';
 import Paper6 from '../Paper6';
 import { Info } from '../comuni/Info';
+import { Pannello, Riquadro } from '../comuni/Pannello';
 import Pesi from '../comuni/Pesi';
 import ConfrontoGiorni from './ConfrontoGiorni';
 import MesePerMese from './MesePerMese';
@@ -32,30 +33,6 @@ function soldiConSegno(x: number | null, unita: '$' | 'USDT'): string {
   if (x == null || !Number.isFinite(x)) return '—';
   const n = soldi(Math.abs(x), unita);
   return Math.abs(x) < 0.005 ? n : `${x > 0 ? '+' : '−'}${n}`;
-}
-
-function Riquadro({ nome, valore, cls, info }: { nome: string; valore: React.ReactNode; cls?: string; info?: React.ReactNode }) {
-  return (
-    <div className="cr-riquadro">
-      <span>{nome}{info && <Info etichetta={`che cos'è: ${nome}`}>{info}</Info>}</span>
-      <b className={cls}>{valore}</b>
-    </div>
-  );
-}
-
-function Pannello({ titolo, info, destra, children }: {
-  titolo: string; info?: React.ReactNode; destra?: React.ReactNode; children: React.ReactNode;
-}) {
-  return (
-    <section className="cr-pannello">
-      <div className="cr-pannello-testa">
-        <h2>{titolo}</h2>
-        {info && <Info etichetta={`che cos'è: ${titolo}`}>{info}</Info>}
-        {destra && <span className="cr-pannello-destra">{destra}</span>}
-      </div>
-      {children}
-    </section>
-  );
 }
 
 function Monete({ nomi }: { nomi: string[] }) {

@@ -79,7 +79,8 @@ export function punti(x: number | null | undefined, cifre = 2): string {
 /** Un importo: '$10.765,51' con il dollaro, '993,53 USDT' o '1.250,00 CHF' con le altre valute. */
 export function soldi(x: number | null | undefined, unita: string, cifre = 2): string {
   if (x == null || !Number.isFinite(x)) return '—';
-  const n = x.toLocaleString('it-IT', { minimumFractionDigits: cifre, maximumFractionDigits: cifre });
+  // «1.000», non «1000»: l'italiano di serie mette il punto solo da 10.000
+  const n = x.toLocaleString('it-IT', { minimumFractionDigits: cifre, maximumFractionDigits: cifre, useGrouping: 'always' } as unknown as Intl.NumberFormatOptions);
   return unita === '$' ? `$${n}` : `${n} ${unita}`;
 }
 

@@ -1862,7 +1862,7 @@ input[type='range'] {
   gap: 8px;
   flex-wrap: wrap;
 }
-.cr-scheda-testa h3 { margin: 0; font-size: 15px; font-weight: 700; }
+.cr-scheda-testa h3 { margin: 0; font-size: 15px; font-weight: 700; max-width: calc(100% - 22px); }
 .cr-chiave { width: 14px; height: 3px; border-radius: 2px; flex-shrink: 0; }
 .cr-etichetta {
   margin-left: auto;
@@ -2177,6 +2177,7 @@ input[type='range'] {
 .cr-riquadro > span { font-size: 11.5px; color: var(--text-dim); line-height: 1.25; }
 .cr-riquadro > b { font-size: 18px; font-weight: 750; letter-spacing: -0.01em; white-space: nowrap; }
 .cr-riquadro > b small { font-size: 11px; font-weight: 600; color: var(--text-dim); }
+.cr-riquadro-sotto { font-size: 11px; line-height: 1.3; color: var(--text-dim); }
 .cr-etichetta-riga {
   display: flex;
   align-items: center;
@@ -2408,3 +2409,21 @@ input[type='range'] {
   .cr-mesi tbody td { padding: 6px 0; }
   .cr-mesi-soldi { font-size: 9.5px; letter-spacing: -0.2px; }
 }
+
+/* ==========================================================================
+   Mattoni aggiunti per le azioni con lo stesso aspetto delle crypto (24 dicembre 2026, components/stock/)
+   ========================================================================== */
+.cr-numero-prova { color: var(--text-faint); font-weight: 700; font-variant-numeric: tabular-nums; margin-right: 5px; }
+.cr-etichetta.si { border-color: color-mix(in srgb, var(--su-testo) 45%, transparent); color: var(--su-testo); }
+.cr-griglia-larga { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.cr-numeri dd small, .cr-tabella td small { display: block; font-size: 11px; font-weight: 500; color: var(--text-dim); }
+.cr-nota { margin: 0; font-size: 12.5px; line-height: 1.45; color: var(--text-dim); }
+.cr-nota b { color: var(--text); font-weight: 650; }
+.cr-mossa { display: grid; gap: 2px; padding: 8px 10px; border-radius: 9px; background: var(--bg-elev); font-size: 12.5px; line-height: 1.45; }
+.cr-mossa > span { font-size: 11px; color: var(--text-dim); }
+.cr-scheda > * { min-width: 0; }
+.cr-pannello > .cr-tabella { max-width: none; }
+.cr-etichette { display: flex; gap: 5px; flex-wrap: wrap; }
+.cr-etichette .cr-etichetta { margin-left: 0; }
+.cr-comandi-lista { display: flex; gap: 8px 20px; flex-wrap: wrap; align-items: center; margin-bottom: 10px; }
+.cr-comandi-lista .cr-partenze { margin: 0; }

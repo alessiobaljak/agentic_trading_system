@@ -50,7 +50,16 @@ function creaAzioni(adesso: number, oggi0: number, normale: () => number): Alber
   return {
     battito: adesso - 300,
     soglia_battito_s: 6 * 3600,
+    // il conto demo di Alpaca come lo scrive stock/servizio/servizio_azioni.py (pagina «Conto demo», components/stock/ContoDemo.tsx)
+    demo: {
+      fonte: 'Alpaca, conto demo', aggiornato: adesso - 200, valuta: 'USD', valore: ultimo(a), contanti: 812.4, mercato_aperto: false,
+      prossima_apertura: new Date((adesso + 40_000) * 1000).toISOString(), prossima_chiusura: new Date((adesso + 64_000) * 1000).toISOString(),
+      posizioni: { SPY: { simbolo: 'SPY', quantita: 13.71, lato: 'long', valore: 9979.2, prezzo_medio: 721.3, guadagno: 90.1 } },
+      ordini_oggi: { uno: { simbolo: 'SPY', lato: 'buy', tipo: 'market', quantita: 13.71, eseguita: 13.71, prezzo_medio: 721.3, stato: 'filled', creato: new Date((adesso - 9000) * 1000).toISOString() } },
+    },
+    demo_giorni: a,
     strategie: {
+      vix_premio: { giorno: borsa[borsa.length - 1], ora: adesso - 9000, giorno_segnale: borsa[borsa.length - 2], vix: 16.42, premio: 3.1, acceso: true, fonte_vix: 'CBOE', quote_attuali: 13.71 },
       momentum_ch: {
         nome: 'Momentum svizzero', descrizione: 'Compra le azioni dello SMI salite di più negli ultimi 6 mesi; cambia ogni mese.',
         tipo: 'demo', ordine: 1, valuta: 'CHF', capitale: 10_000, valore: ultimo(a), rendimento: ultimo(a) / 10_000 - 1,
