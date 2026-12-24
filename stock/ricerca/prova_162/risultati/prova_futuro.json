@@ -1,0 +1,146 @@
+[
+ {
+  "data": "2018-06-15",
+  "gamba": "NOTTE",
+  "modello": "L",
+  "stessi_titoli": true,
+  "differenza_massima": 0.0,
+  "titoli": 494
+ },
+ {
+  "data": "2018-06-15",
+  "gamba": "NOTTE",
+  "modello": "A",
+  "stessi_titoli": true,
+  "differenza_massima": 0.0,
+  "titoli": 494
+ },
+ {
+  "data": "2018-06-15",
+  "gamba": "NOTTE",
+  "modello": "M",
+  "stessi_titoli": true,
+  "differenza_massima": 0.0,
+  "titoli": 494
+ },
+ {
+  "data": "2018-06-15",
+  "gamba": "GIORNO",
+  "modello": "L",
+  "stessi_titoli": true,
+  "differenza_massima": 0.0,
+  "titoli": 497
+ },
+ {
+  "data": "2018-06-15",
+  "gamba": "GIORNO",
+  "modello": "A",
+  "stessi_titoli": true,
+  "differenza_massima": 0.0,
+  "titoli": 497
+ },
+ {
+  "data": "2018-06-15",
+  "gamba": "GIORNO",
+  "modello": "M",
+  "stessi_titoli": true,
+  "differenza_massima": 0.0,
+  "titoli": 497
+ },
+ {
+  "data": "2021-03-17",
+  "gamba": "NOTTE",
+  "modello": "L",
+  "stessi_titoli": true,
+  "differenza_massima": 0.0,
+  "titoli": 495
+ },
+ {
+  "data": "2021-03-17",
+  "gamba": "NOTTE",
+  "modello": "A",
+  "stessi_titoli": true,
+  "differenza_massima": 0.0,
+  "titoli": 495
+ },
+ {
+  "data": "2021-03-17",
+  "gamba": "NOTTE",
+  "modello": "M",
+  "stessi_titoli": true,
+  "differenza_massima": 0.0,
+  "titoli": 495
+ },
+ {
+  "data": "2021-03-17",
+  "gamba": "GIORNO",
+  "modello": "L",
+  "stessi_titoli": true,
+  "differenza_massima": 0.0,
+  "titoli": 496
+ },
+ {
+  "data": "2021-03-17",
+  "gamba": "GIORNO",
+  "modello": "A",
+  "stessi_titoli": true,
+  "differenza_massima": 0.0,
+  "titoli": 496
+ },
+ {
+  "data": "2021-03-17",
+  "gamba": "GIORNO",
+  "modello": "M",
+  "stessi_titoli": true,
+  "differenza_massima": 0.0,
+  "titoli": 496
+ },
+ {
+  "data": "2024-08-05",
+  "gamba": "NOTTE",
+  "modello": "L",
+  "stessi_titoli": true,
+  "differenza_massima": 0.0,
+  "titoli": 499
+ },
+ {
+  "data": "2024-08-05",
+  "gamba": "NOTTE",
+  "modello": "A",
+  "stessi_titoli": true,
+  "differenza_massima": 0.0,
+  "titoli": 499
+ },
+ {
+  "data": "2024-08-05",
+  "gamba": "NOTTE",
+  "modello": "M",
+  "stessi_titoli": true,
+  "differenza_massima": 0.0,
+  "titoli": 499
+ },
+ {
+  "data": "2024-08-05",
+  "gamba": "GIORNO",
+  "modello": "L",
+  "stessi_titoli": true,
+  "differenza_massima": 0.0,
+  "titoli": 499
+ },
+ {
+  "data": "2024-08-05",
+  "gamba": "GIORNO",
+  "modello": "A",
+  "stessi_titoli": true,
+  "differenza_massima": 0.0,
+  "titoli": 499
+ },
+ {
+  "data": "2024-08-05",
+  "gamba": "GIORNO",
+  "modello": "M",
+  "stessi_titoli": true,
+  "differenza_massima": 0.0,
+  "titoli": 499
+ }
+]

@@ -1,5 +1,11 @@
 # Lo stato dell'area azioni
 
+## Compito in corso (24 dicembre 2026, inizio 05:45 UTC): «una strategia in profitto ogni giorno», almeno 5 ore, nessuna risposta prima
+Parole del proprietario e definizione di «vincente»: `PROGRAMMA_OGNI_GIORNO.md`. Fatto fin qui (06:55 UTC): 160, 161 (opzioni a zero e un giorno: perdono, chiuse anche sul 2025-2026), 162 (modello che impara: non passa), 163 (interessi più poco rischio: la riga regolarità-guadagno),
+164 (stop e prese di profitto: tolgono guadagno). **Scoperta**: Alpaca dà i prezzi ufficiali delle aste (`ricerca/scarica_aste.py`, `ricerca/aste.py`); la 13 regge anche così (Sharpe circa 1,0-1,3). **Pista forte: 171-172**, la notte fra azioni decisa alle 15:45 e tutta
+alle aste (posto di «oggi» + posto della notte a un anno, 25 al rialzo e 25 al ribasso): sviluppo 19,5% l'anno oltre gli interessi a leva 1, Sharpe 2,5, ogni anno in guadagno; con 10.000 $ veri, azioni intere, leva 2: 34,5% l'anno, discesa −13,8% (`ricerca/prova_172/`).
+**Prossimi passi**: finire B e C della 172 (barre 15:13-15:29 in scarico), scegliere come scritto nelle regole, aprire una volta il 2025-2026 (dati già scaricati: `aste500c`, `ore1545c`), poi 173 (il giorno), 167 (1.500 titoli), 165 (miscela), revisore, paper. Scarichi in fila: `scratchpad/catena.sh`.
+
 ## Progetto in corso (dal 23 dicembre 2026): il demo che batte lo SPY, controllato e sulla macchina
 Obiettivo del proprietario (21 dicembre): rendere più dello SPY degli stessi giorni, senza scendere di più.
 1. **Revisione di 20, 50, 56 e 96**: fatta il 23/12. 20, 50 e 96 hanno numeri veri ma nessun vantaggio dimostrato; la **56 è bocciata** e il proprietario l'ha tolta dal demo («Togli la 56»).

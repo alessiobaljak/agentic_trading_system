@@ -44,13 +44,13 @@ if __name__ == "__main__":
             for n, _ in enumerate(ex.map(finestra, L)):
                 if n % 100 == 0: print(n, len(L), round(time.time() - t0), flush=True)
         print("fatto", round(time.time() - t0))
-    elif sys.argv[1] in ("quarti", "quartic"):         # prova 172: barre da 15 minuti 13:30-15:44 (10:30-12:44 nelle sedute corte), sviluppo o 2025-2026
+    elif sys.argv[1] in ("quarti", "quartic"):         # prova 172: barre al minuto 15:13-15:29 (12:13-12:29 nelle sedute corte), sviluppo o 2025-2026
         from stock.ricerca.prova_162.scarica import CORTE as C0
         dev = sys.argv[1] == "quarti"; c = D / ("quarti" if dev else "quartic"); c.mkdir(parents=True, exist_ok=True); t0 = time.time(); cor = set(C0) | CORTE
         if dev: u = dc.universo_mensile(500); u["m"] = pd.to_datetime(u["mese"]).dt.to_period("M"); U = {m: sorted(x["simbolo"]) for m, x in u.groupby("m")}
         G = pd.read_csv(D / "SPY.csv", index_col=0, parse_dates=True).index if dev else pd.DatetimeIndex(sorted(pd.Timestamp(f.stem) for f in (D / "ore1545c").glob("*.parquet")))
         G = [g for g in G if g.to_period("M") in U and (g <= pd.Timestamp("2024-12-31")) == dev and g >= pd.Timestamp("2016-02-01")]
-        L = [(g, U[g.to_period("M")], *(("10:30", "12:44") if str(g.date()) in cor else ("13:30", "15:44")), c / f"{g:%Y-%m-%d}.parquet", "15Min") for g in G]
+        L = [(g, U[g.to_period("M")], *(("12:13", "12:29") if str(g.date()) in cor else ("15:13", "15:29")), c / f"{g:%Y-%m-%d}.parquet") for g in G]
         with ThreadPoolExecutor(6) as ex:
             for n, _ in enumerate(ex.map(finestra, L)):
                 if n % 100 == 0: print(n, len(L), round(time.time() - t0), flush=True)
