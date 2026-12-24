@@ -18,11 +18,11 @@ def universo():
 
 
 def finestra(a):
-    g, S, h1, h2, dest = a
+    g, S, h1, h2, dest = a[:5]; tf = a[5] if len(a) > 5 else "1Min"
     if dest.exists(): return
     da, fi = (pd.Timestamp(f"{g:%Y-%m-%d} {h}", tz=NY).tz_convert("UTC").strftime("%Y-%m-%dT%H:%M:%SZ") for h in (h1, h2)); base = pd.Timestamp(da); m0 = int(h1[:2]) * 60 + int(h1[3:]); R, tok = [], None
     while True:
-        p = dict(symbols=",".join(S), timeframe="1Min", start=da, end=fi, limit=10000, adjustment="raw", feed="sip")
+        p = dict(symbols=",".join(S), timeframe=tf, start=da, end=fi, limit=10000, adjustment="raw", feed="sip")
         if tok: p["page_token"] = tok
         j = chiedi("v2/stocks/bars", p)
         for s, L in (j.get("bars") or {}).items(): R += [(s, int((pd.Timestamp(x["t"]) - base).total_seconds() // 60) + m0, x["vw"], x["v"], x["o"], x["l"], x["h"]) for x in L]
@@ -35,10 +35,30 @@ if __name__ == "__main__":
     u = universo(); u["m"] = pd.to_datetime(u["mese"]).dt.to_period("M"); U = {m: sorted(x["simbolo"]) for m, x in u.groupby("m")}; print({str(k): len(v) for k, v in list(U.items())[-3:]})
     if sys.argv[1] == "aste":
         f = D / "univ_chiuso.txt"; f.write_text("\n".join(sorted(set(u["simbolo"])))); scarica_aste.main(str(f), "2024-12-20", FIN, "aste500c")
+    elif sys.argv[1] == "sviluppo1559":              # sviluppo, prova 171: 15:50-15:59 (12:50-12:59 nelle sedute corte)
+        from stock.ricerca.prova_162.scarica import CORTE as C0
+        u = dc.universo_mensile(500); u["m"] = pd.to_datetime(u["mese"]).dt.to_period("M"); U = {m: sorted(x["simbolo"]) for m, x in u.groupby("m")}; c = D / "ore1559"; c.mkdir(parents=True, exist_ok=True); t0 = time.time()
+        G = [g for g in pd.read_csv(D / "SPY.csv", index_col=0, parse_dates=True).index if pd.Timestamp("2016-02-01") <= g <= pd.Timestamp("2024-12-31") and g.to_period("M") in U]
+        L = [(g, U[g.to_period("M")], *(("12:50", "12:59") if str(g.date()) in C0 else ("15:50", "15:59")), c / f"{g:%Y-%m-%d}.parquet") for g in G]
+        with ThreadPoolExecutor(6) as ex:
+            for n, _ in enumerate(ex.map(finestra, L)):
+                if n % 100 == 0: print(n, len(L), round(time.time() - t0), flush=True)
+        print("fatto", round(time.time() - t0))
+    elif sys.argv[1] in ("quarti", "quartic"):         # prova 172: barre da 15 minuti 13:30-15:44 (10:30-12:44 nelle sedute corte), sviluppo o 2025-2026
+        from stock.ricerca.prova_162.scarica import CORTE as C0
+        dev = sys.argv[1] == "quarti"; c = D / ("quarti" if dev else "quartic"); c.mkdir(parents=True, exist_ok=True); t0 = time.time(); cor = set(C0) | CORTE
+        if dev: u = dc.universo_mensile(500); u["m"] = pd.to_datetime(u["mese"]).dt.to_period("M"); U = {m: sorted(x["simbolo"]) for m, x in u.groupby("m")}
+        G = pd.read_csv(D / "SPY.csv", index_col=0, parse_dates=True).index if dev else pd.DatetimeIndex(sorted(pd.Timestamp(f.stem) for f in (D / "ore1545c").glob("*.parquet")))
+        G = [g for g in G if g.to_period("M") in U and (g <= pd.Timestamp("2024-12-31")) == dev and g >= pd.Timestamp("2016-02-01")]
+        L = [(g, U[g.to_period("M")], *(("10:30", "12:44") if str(g.date()) in cor else ("13:30", "15:44")), c / f"{g:%Y-%m-%d}.parquet", "15Min") for g in G]
+        with ThreadPoolExecutor(6) as ex:
+            for n, _ in enumerate(ex.map(finestra, L)):
+                if n % 100 == 0: print(n, len(L), round(time.time() - t0), flush=True)
+        print("fatto", round(time.time() - t0))
     else:
         from stock.ricerca.scarica_opzioni import barre_azione
-        G = barre_azione("SPY", "2025-01-01", FIN + "T23:59:00Z", "1Day")["t"].dt.tz_localize(None).dt.normalize(); c = D / ("ore1545c" if sys.argv[1] == "1545" else "p168"); c.mkdir(parents=True, exist_ok=True); t0 = time.time()
-        L = [(g, U[g.to_period("M")], *((("12:40", "12:44") if str(g.date()) in CORTE else ("15:40", "15:44")) if sys.argv[1] == "1545" else ("09:20", "09:35")), c / f"{g:%Y-%m-%d}.parquet") for g in G if g.to_period("M") in U]
+        G = barre_azione("SPY", "2025-01-01", FIN + "T23:59:00Z", "1Day")["t"].dt.tz_localize(None).dt.normalize(); c = D / {"1545": "ore1545c", "1559": "ore1559", "finestra": "p168"}[sys.argv[1]]; c.mkdir(parents=True, exist_ok=True); t0 = time.time()
+        L = [(g, U[g.to_period("M")], *{"1545": ("12:40", "12:44") if str(g.date()) in CORTE else ("15:40", "15:44"), "1559": ("12:50", "12:59") if str(g.date()) in CORTE else ("15:50", "15:59"), "finestra": ("09:20", "09:35")}[sys.argv[1]], c / f"{g:%Y-%m-%d}.parquet") for g in G if g.to_period("M") in U]
         with ThreadPoolExecutor(5) as ex:
             for n, _ in enumerate(ex.map(finestra, L)):
                 if n % 100 == 0: print(n, len(L), round(time.time() - t0), flush=True)

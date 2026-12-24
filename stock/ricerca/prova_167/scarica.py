@@ -23,13 +23,14 @@ def salva(d, f):
 
 
 def _riprova(fun, *a):
-    for t in range(6):
+    """La fonte è divisa fra più lavori: se rifiuta troppo a lungo si aspetta e si richiede."""
+    for t in range(40):
         try:
             return fun(*a)
-        except requests.RequestException:
-            if t == 5:
+        except (requests.RequestException, RuntimeError):
+            if t == 39:
                 raise
-            time.sleep(5 + 5 * t)
+            time.sleep(min(5 + 3 * t, 30))
 
 
 def _barre(simboli, adj):
