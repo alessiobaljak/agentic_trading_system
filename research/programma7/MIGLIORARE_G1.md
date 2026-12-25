@@ -661,6 +661,9 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
 * **24 dicembre 2026, 04:35 UTC, voce 8** (`ops/results/0873`, `0874`): G1 sul demo 23 ordini, 21 a limite e 2 a mercato, 0 rifiutati; le stesse 7 monete non disponibili sul demo; 30
   variazioni sotto il minimo (6,9% del conto); nessun errore nel registro, primo ribilancio dopo il riavvio del 23 dicembre. Equity: demo 1.061,10, G1 nel paper 10.904,72, G11 11.642,57,
   F5 11.771,36; secondo demo 973,57 (−2,64%); G1 con la tendenza 10.270,29, le tre F5 con la tendenza circa 9.769. Voce 14: due «sì», ASTER (voto per bruciare monete) e VVV (Hayes compra).
+* **25 dicembre 2026, 04:35 UTC, voce 8** (`ops/results/0875`, `0876`): G1 sul demo 15 ordini, tutti a limite, 0 rifiutati; 7 monete non disponibili sul demo; 38 variazioni sotto il minimo (9,0% del conto);
+  scarto fra posizioni vere e volute 9,4%, nessuna moneta oltre il 2%; nessun errore nel registro. Valore: demo 1.066,34, G1 nel paper 10.864,46, G11 11.639,65, F5 11.667,70; secondo demo 948,95 (−5,11%);
+  G1 con la tendenza 10.293,69, le tre F5 con la tendenza circa 9.513 (−4,9%). Voce 14: un «sì», VVV (l'acquisto di Hayes).
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,
