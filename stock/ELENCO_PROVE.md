@@ -203,6 +203,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 183 | Incassare di notte al 3% di guadagno con un ordine limite | no | E, revisore (contando solo gli scambi veri di borsa toglie 8 punti l'anno; 4-5 giorni buoni in più su 100) | non aperto |
 | 184 | La strategia di notte con in più le notizie ufficiali delle società | no | E (33,6% contro 30,4% l'anno e discesa minore, ma la differenza può essere caso: t 1,45 contro 2 chiesto) | non aperto |
 | 185 | Più SPY nei giorni in cui molte società pagano i dividendi insieme | no | E (19,0% contro 17,0% l'anno dal 2020, ma l'effetto sparisce: −11 punti nel 2024) | non aperto |
+| 186 | Titoli di Stato legati all'inflazione quando la rivalutazione è già nota | no | E (−0,56% l'anno, 3 anni buoni su 9) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

@@ -1,0 +1,138 @@
+{
+ "VTIP": {
+  "giorni": 2264,
+  "senza_asta": 0,
+  "lontane_oltre_5": 0,
+  "decisioni_senza_asta": 0,
+  "barre_mancanti": 0,
+  "alpaca_meno_yahoo_punti": {
+   "2016": 0.02,
+   "2017": -0.01,
+   "2018": -0.0,
+   "2019": -0.0,
+   "2020": 0.0,
+   "2021": 0.01,
+   "2022": -0.01,
+   "2023": -0.01,
+   "2024": -0.0
+  },
+  "y_mancanti": 0
+ },
+ "VGSH": {
+  "giorni": 2264,
+  "senza_asta": 3,
+  "lontane_oltre_5": 0,
+  "decisioni_senza_asta": 0,
+  "barre_mancanti": 0,
+  "alpaca_meno_yahoo_punti": {
+   "2016": -0.08,
+   "2017": -0.01,
+   "2018": 0.02,
+   "2019": -0.01,
+   "2020": -0.01,
+   "2021": -0.0,
+   "2022": 0.0,
+   "2023": 0.01,
+   "2024": -0.01
+  },
+  "y_mancanti": 0
+ },
+ "STIP": {
+  "giorni": 2264,
+  "senza_asta": 702,
+  "lontane_oltre_5": 0,
+  "usata_la_barra": 702,
+  "decisioni_con_la_barra": 31,
+  "decisioni_senza_asta": 31,
+  "barre_mancanti": 0,
+  "alpaca_meno_yahoo_punti": {
+   "2016": -0.38,
+   "2017": 0.0,
+   "2018": -0.01,
+   "2019": -0.0,
+   "2020": 0.0,
+   "2021": 0.01,
+   "2022": -0.0,
+   "2023": -0.0,
+   "2024": -0.0
+  },
+  "y_mancanti": 0
+ },
+ "SHY": {
+  "giorni": 2264,
+  "senza_asta": 1,
+  "lontane_oltre_5": 0,
+  "decisioni_senza_asta": 0,
+  "barre_mancanti": 0,
+  "alpaca_meno_yahoo_punti": {
+   "2016": -0.07,
+   "2017": 0.0,
+   "2018": 0.0,
+   "2019": 0.0,
+   "2020": 0.0,
+   "2021": -0.0,
+   "2022": -0.0,
+   "2023": 0.0,
+   "2024": 0.0
+  },
+  "y_mancanti": 0
+ },
+ "TIP": {
+  "giorni": 2264,
+  "senza_asta": 1,
+  "lontane_oltre_5": 0,
+  "decisioni_senza_asta": 0,
+  "barre_mancanti": 0,
+  "alpaca_meno_yahoo_punti": {
+   "2016": -0.4,
+   "2017": -0.01,
+   "2018": -0.0,
+   "2019": 0.01,
+   "2020": -0.0,
+   "2021": -0.0,
+   "2022": 0.01,
+   "2023": -0.0,
+   "2024": 0.0
+  },
+  "y_mancanti": 0
+ },
+ "IEF": {
+  "giorni": 2264,
+  "senza_asta": 1,
+  "lontane_oltre_5": 0,
+  "decisioni_senza_asta": 0,
+  "barre_mancanti": 0,
+  "alpaca_meno_yahoo_punti": {
+   "2016": -0.13,
+   "2017": 0.0,
+   "2018": -0.0,
+   "2019": 0.0,
+   "2020": -0.01,
+   "2021": 0.01,
+   "2022": -0.0,
+   "2023": -0.01,
+   "2024": -0.01
+  },
+  "y_mancanti": 0
+ },
+ "SPY": {
+  "giorni": 2264,
+  "senza_asta": 0,
+  "lontane_oltre_5": 0,
+  "decisioni_senza_asta": 0,
+  "barre_mancanti": 0,
+  "alpaca_meno_yahoo_punti": {
+   "2016": -0.58,
+   "2017": 0.04,
+   "2018": -0.39,
+   "2019": -0.09,
+   "2020": 0.12,
+   "2021": -0.13,
+   "2022": 0.0,
+   "2023": -0.0,
+   "2024": -0.0
+  },
+  "y_mancanti": 0
+ },
+ "ferma": []
+}
