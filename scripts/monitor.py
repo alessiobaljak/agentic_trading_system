@@ -93,6 +93,9 @@ class MemoriaSuFile:
             self.dati.pop(nodo, None)
         else:
             self.dati[nodo] = valore
+        return self.salva()
+
+    def salva(self) -> bool:
         self.percorso.parent.mkdir(parents=True, exist_ok=True)
         self.percorso.write_text(json.dumps(self.dati, ensure_ascii=False, sort_keys=True), encoding="utf-8")
         return True
@@ -292,7 +295,12 @@ def main() -> None:
 
     # il fermo e gli allarmi del demo e del conto vero (al posto della perdita del giorno del vecchio /risk_state)
     percorso = os.environ.get("MONITOR_MEMORIA", "").strip()
-    avvisa_allarmi(fb, notifier, memoria=MemoriaSuFile(percorso) if percorso else None)
+    memoria = MemoriaSuFile(percorso) if percorso else None
+    if memoria is not None:
+        print(f"[monitor] memoria degli avvisi: {'riletta dal giro di prima' if memoria.percorso.exists() else 'vuota'}")
+    avvisa_allarmi(fb, notifier, memoria=memoria)
+    if memoria is not None:
+        memoria.salva()                                # sempre, anche senza cambi: il giro dopo la ritrova nella cache
 
 
 if __name__ == "__main__":
