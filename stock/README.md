@@ -53,6 +53,10 @@ Area «stock», sessione «trading stock», ripartita da zero l'11 dicembre 2026
 | Debito con una gamba corta (dal 22 dicembre 2026, per le prove nuove) | il ricavato dei corti NON riduce il debito: il 6,75% si paga sui lunghi oltre il 100% del conto; accanto, solo come informazione (fuori dall'esame e dal criterio), la stessa variante con il debito compensato dal ricavato | sessione principale, prove 128 e 133 (vale circa 2-3 punti l'anno); lettura prudente [da ricontrollare su Alpaca: come conta gli interessi del margine con i corti aperti] |
 | Corti sulle società (prove a eventi) | si escludono i fondi quotati (a leva, inversi, chiusi), scritto nelle regole prima del calcolo; si tiene il segno di prestabilità del giorno, quando c'è | revisore della prova 109: un quarto degli eventi erano fondi; su Alpaca solo circa 1 candidato su 10 è prestabile |
 
+## La probabilità di battere il confronto (dal 25 dicembre 2026, per le prove nuove)
+«Probabilità di battere lo SPY (o la versione base), con lo sconto, almeno 0,80» vuol dire **due numeri, tutti e due almeno 0,80**: lo Sharpe della strategia sopra quello del
+confronto, e la serie differenza con lo sconto per le versioni provate. È la lettura già usata nelle prove 184 e 70 bis; le regole nuove la scrivono per esteso.
+
 ## I dati
 * **Alpaca, piano gratuito**: barre storiche delle azioni americane dal 2016 (tutte le borse, escluso l'ultimo quarto d'ora) e in tempo
   reale solo IEX (fonte: «About Market Data API», docs.alpaca.markets). Dal 12 dicembre 2026 la ricerca li legge con le chiavi di un

@@ -4041,13 +4041,13 @@
   },
   {
    "numero": 70,
-   "nome": "Tutte le società comprate in contanti",
-   "esito": "—",
-   "perche": "F (simboli solo per il 41%)",
+   "nome": "Società comprate in contanti da un'altra, accanto allo SPY",
+   "esito": "no",
+   "perche": "E (12,5% contro 14,4% l'anno; ogni accordo rende meno di quanto costa il debito)",
    "motivi": [
     {
-     "lettera": "F",
-     "frase": "Non misurabile"
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
     }
    ],
    "con_numeri": false,
@@ -4072,7 +4072,7 @@
     "2025": null,
     "2026": null
    },
-   "parola_2025_26": null,
+   "parola_2025_26": "non aperto",
    "promossa": false,
    "chiuso": null,
    "capitale": {

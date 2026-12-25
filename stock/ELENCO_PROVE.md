@@ -88,7 +88,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 67 | Entrate e uscite dall'S&P 500 | no | D (vantaggio piccolo solo sulle uscite) | meglio della borsa |
 | 68 | Ultima mezz'ora nei giorni di grandi movimenti | no | D (troppo raro) | peggio |
 | 69 | Il post Instagram: vendere assicurazioni su TQQQ e SOXL | no | E (−37% a marzo 2020, −24% nel 2022) | peggio |
-| 70 | Tutte le società comprate in contanti | — | F (simboli solo per il 41%) | — |
+| 70 | Società comprate in contanti da un'altra, accanto allo SPY | no | E (12,5% contro 14,4% l'anno; ogni accordo rende meno di quanto costa il debito) | non aperto |
 | 71 | Fondi chiusi comprati a sconto | no | A (la protezione costa troppo) | meglio della borsa |
 | 72 | Società appena staccate da una più grande, al posto di parte dello SPY | no | E (14,0% contro 14,6% l'anno e discesa peggiore; 4 anni buoni su 9) | non aperto |
 | 73 | La 61 su 20 investimenti | no | B (il caso fa meglio) | peggio |
