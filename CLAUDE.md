@@ -118,6 +118,8 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
 * **16 dicembre**: «va bene che il revisore deve fare challenge, ma non è che ha l'obbligo di smontare tutto», poi «sì fai i tre cambi al
   revisore»: il revisore dice se un risultato è vero o falso (non «dimostra che è falso»), scrive «cosa regge» con lo stesso spazio dei
   problemi, e spiegare da dove viene un guadagno non è un difetto; la checklist resta intera (`.claude/agents/backtest-auditor.md`).
+* **25 dicembre**: «per gennaio aspettiamo possiamo partire anche dopo preferisco avere più dati da confrontare»: cade la data del 4 gennaio
+  2027; il conto vero resta spento finché lo dice lui, nessuna strategia è scelta; paper e demo avanti, il confronto ogni lunedì.
 
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e
