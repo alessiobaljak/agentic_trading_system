@@ -495,3 +495,8 @@ a confronto); **il 4 gennaio il proprietario decide con quale strategia andare c
 Alla domanda «Tolgo la copia dei trader di Hyperliquid dal giro del mattino?»: «sì toglila». Il giro delle 06:13 UTC non lancia più
 `research.trader_copiati.conto_hyperliquid` (prove 175 e 176: no); la raccolta delle posizioni e delle liquidazioni di Hyperliquid resta nella raccolta
 (la mappa delle liquidazioni serve alla prova 220, dal 1° marzo 2027). Il riepilogo del lunedì ora mette i due demo e le versioni con la tendenza.
+
+## 25 dicembre 2026: il conto vero può partire anche dopo gennaio, prima più dati
+«Riavvia ... per gennaio aspettiamo possiamo partire anche dopo preferisco avere più dati da confrontare». Dopo i primi cinque giorni di F5 con la tendenza e il tetto al 50% (−6,5% nel paper, 4 giorni su 5 in perdita; F5 −2,3% negli stessi
+giorni). Cade la data del 4 gennaio 2027: **il conto vero resta spento, senza una data**, e nessuna strategia è scelta. Il paper e i due demo vanno avanti; ogni lunedì il confronto. Come il 1° novembre, nessuna attesa fissa scelta dalla sessione:
+quando partire lo dice lui. Il bot riavviato alle 18:36 UTC con il suo ok (`ops/results/0880`).

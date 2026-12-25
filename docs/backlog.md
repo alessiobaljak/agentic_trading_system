@@ -1112,6 +1112,12 @@ Con F5 il codice è pronto: resta la revisione finale del commit da approvare. N
 * **Prove da fare dopo il riavvio**: la guardia con un fermo vero del bot; la chiave di GitHub «rifiutata per permesso» (`connectivity.yml` a mano); sul demo «solo riduzione» sotto i 5 USDT e quota degli ordini limite eseguiti al 300%.
 * Voci chiuse: 14 del primo avvio, 180, 181, C281, C283, C311, C312, C352, C353, C371, C372, C373, C449, C450, C452, C454, C455, C458-C460. Aperto Alto 54 (ii) e C456 finché il proprietario non fa i passi 2 e 3 della sua lista.
 
+### P62. Il bot si riavvia da solo verso le 06:10 UTC (trovato il 25 dicembre 2026)
+Il 25 dicembre il servizio è ripartito due volte alle 06:08 (`ops/results/0878`, commit caricato `4aa030746`) senza una richiesta nel canale, come il 18 dicembre alle 06:10 (`0846`): la domanda aperta al proprietario su quel riavvio
+ha quasi di sicuro questa risposta. Causa probabile, non provata: gli aggiornamenti automatici di sicurezza del sistema (di solito fra le 06:00 e le 07:00), che riavviano i servizi delle librerie aggiornate. Oggi non fa danni (posizioni e stato
+restano), ma carica l'ultimo codice del branch senza l'ok del proprietario, e sul conto vero fermerebbe gli ordini nuovi finché la versione non è riapprovata. **Prima dell'accensione**: confermare la causa sulla macchina ed escludere
+`trading-bot` dai riavvii automatici (un comando del proprietario), oppure caricare all'avvio solo la versione approvata.
+
 ### P60. Le candele orarie di 17 monete mancavano fino al 24 dicembre 2026
 La verifica della prova 299 ha scaricato 272 file orari che mancavano (17 monete, 2021-2024). Prima le ore di 77 monete-settimana di F5 (0,54% del peso) non c'erano e lo stop di conto le leggeva dalle giornaliere.
 Con i file completi il conto di F5 cambia dello 0,08% alla fine e fino a 5 punti in un giorno (`programma7/RISULTATI_TRECENTESIMA.md`): nessun verdetto dipende da questo, ma i confronti «identico alla base salvata» delle

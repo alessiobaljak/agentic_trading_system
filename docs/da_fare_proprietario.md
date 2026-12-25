@@ -3,12 +3,12 @@
 Una lista sola, corta, con quello che sblocca ogni passo. La sessione la tiene aggiornata e la mette davanti al proprietario quando blocca il lavoro e nel
 riepilogo del lunedì. Riscritta il 25 dicembre 2026. Mai segreti qui: chiavi e indirizzi si mettono solo sulla macchina o nei posti indicati, mai in chat.
 
-## Per comprare lunedì 4 gennaio: tutto entro domenica 3 gennaio sera
-Acceso dopo la mezzanotte (UTC), il primo acquisto è lunedì 11.
+## Per accendere il conto vero: quando lo decide lui (25 dicembre: «possiamo partire anche dopo preferisco avere più dati»)
+Nessuna data. Il bot compra il lunedì: per partire un lunedì tutto dev'essere acceso entro la domenica sera. I passi 2, 3, 4 e 5 si possono fare anche prima, con calma.
 
 | # | Cosa | Dove | Tempo | Sblocca |
 |---|---|---|---|---|
-| 1 | **Scegliere la strategia**: F5, oppure F5 con la tendenza e il tetto al 50% (serve un giorno in più alla sessione: dirlo entro venerdì 1 gennaio) | chat | — | il codice finale e l'ultima revisione |
+| 1 | **Scegliere la strategia**: F5, oppure F5 con la tendenza e il tetto al 50% (serve un giorno in più alla sessione) | chat | — | il codice finale e l'ultima revisione |
 | 2 | **Chiave di sola lettura per GitHub**: console.cloud.google.com, progetto di Firebase, «IAM e amministrazione» → «Account di servizio» → «Crea», nome `github-sola-lettura`, ruoli «Firebase Realtime Database Viewer» e «Cloud Datastore Viewer»; «Chiavi» → «Aggiungi chiave» → JSON. Su GitHub: Settings → Secrets and variables → Actions → `FIREBASE_SERVICE_ACCOUNT` → «Update», incollare tutto il file. Poi cancellare il file | Google Cloud e GitHub | 5 minuti | nessun lavoro di GitHub può approvare da sé la versione del conto vero |
 | 3 | **Avviso se la macchina si spegne**: iscrizione gratuita a healthchecks.io, un controllo nuovo («Period» 1 minuto, «Grace» 10 minuti), notifiche sul telefono; copiare l'indirizzo del controllo nel file delle chiavi della macchina, riga `SEGNALE_DI_VITA_URL=` | healthchecks.io e macchina | 5 minuti | con la macchina spenta nessuno protegge le posizioni: lo si sa in 10 minuti invece che in ore |
 | 4 | **Chiave del conto vero**: togliere il permesso di prelievo e limitarla all'indirizzo della macchina (Hetzner, il server, «Networking», «Public IP») | Binance, «Gestione API» | 5 minuti | un furto della chiave non porta via i soldi |
@@ -33,7 +33,8 @@ Il testo intero è in `docs/conto_vero.md`, punto 4.
 ## Altre cose
 * **La dashboard che si blocca per troppe pubblicazioni** (24 dicembre): un ramo a parte `dashboard`, aggiornato da solo quando cambia la dashboard. Serve il suo ok, poi un campo su Vercel
   (Settings → Git → Production Branch). Backlog P51.
-* **Il riavvio del 18 dicembre alle 06:10 UTC**: l'ha fatto lui? Serve al registro delle revisioni.
+* **Il bot che si riavvia da solo** (18 dicembre 06:10 e 25 dicembre 06:08 UTC): probabilmente gli aggiornamenti automatici della macchina. Prima dei soldi veri serve un suo comando sulla macchina per
+  escludere il bot; la sessione lo prepara (backlog P62).
 * **Due iscrizioni gratuite** (15 dicembre): Coinalyze ed Etherscan, per le prove 225, 226 e 227 già scritte. Le chiavi solo nel modulo sicuro.
 * **Canale della macchina per le azioni** (11 dicembre): la cartella `/etc/trading-ops`, l'utente `azioni`, chiavi leggibili solo da root.
 * Nessuna spesa (4 dicembre): niente servizi a pagamento.

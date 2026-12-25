@@ -3,6 +3,11 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## 25 dicembre 2026, 18:40 UTC: niente data per il conto vero, più dati
+* **Decisione del proprietario**: il 4 gennaio non è più la data; il conto vero resta spento finché lo dice lui. Il progetto in corso: **raccogliere e confrontare** F5, F5 con la tendenza (senza tetto, 30%, 50%), G1, G11 e i due demo; ogni
+  lunedì il riepilogo con lo stesso giorno di partenza (21 dicembre), detto chiaro anche quando le settimane sono poche.
+* Bot riavviato alle 18:36 UTC (`ops/results/0880`-`0882`). Da fare senza fretta: P62 (il bot si riavvia da solo), P60 (serie base con le candele complete), C461 e C457 nel backlog P61.
+
 ## 25 dicembre 2026, 09:15 UTC: chiusi i punti aperti del conto vero
 * **Tre gruppi approvati dal revisore** (`reviews/reports/2026-12-25-conto-vero-medi.md`): stato perso e copia storta, ribilancio a metà, movimenti illeggibili, ripartenza da 500 USDT, stop anche durante la mezzanotte lunga,
   segnale di vita e guardia sulla macchina, GitHub che legge soltanto Firebase. Il bot li carica al prossimo riavvio (serve l'ok del proprietario; mai il lunedì fra le 00:00 e le 01:15 UTC).
