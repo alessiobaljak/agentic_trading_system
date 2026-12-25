@@ -3,7 +3,7 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
-## 25 dicembre 2026, 10:00 UTC: chiusi i punti aperti del conto vero
+## 25 dicembre 2026, 09:15 UTC: chiusi i punti aperti del conto vero
 * **Tre gruppi approvati dal revisore** (`reviews/reports/2026-12-25-conto-vero-medi.md`): stato perso e copia storta, ribilancio a metà, movimenti illeggibili, ripartenza da 500 USDT, stop anche durante la mezzanotte lunga,
   segnale di vita e guardia sulla macchina, GitHub che legge soltanto Firebase. Il bot li carica al prossimo riavvio (serve l'ok del proprietario; mai il lunedì fra le 00:00 e le 01:15 UTC).
 * **Prossimi passi**: la lista corta del proprietario è `docs/da_fare_proprietario.md` (riscritta oggi); dopo il riavvio le prove di P61 nel backlog; con F5 poi basta la revisione finale, con la tendenza anche il commit di P55.
