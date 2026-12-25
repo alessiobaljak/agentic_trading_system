@@ -38,6 +38,7 @@ Una riga per cosa, con il peso e dove è stata trovata. Quando si chiude, si tog
 | Medio | controllare le altre prove con serie FRED ricalcolate (trappola 61) e con lo SPY su giorni diversi (trappola 62) |
 | Medio | la 50 nel 2025-2026 fa 12,5% l'anno con un giorno di attesa e 3,6% senza |
 | Medio | da riaprire ora che il sito della SEC risponde: 25 (testi dei bilanci, 15-20 GB da leggere al volo) e 79 (avvisi di cancellazione: 12.945 depositi con voce 3.01 dal 2016 in `dati/depositi_sec/`, simbolo per il 93%; il corto però su questi titoli quasi sempre non si può fare). 70 e 72 riaperte il 25/12 |
+| Basso | 72 bis: il controllo sul modulo 25-NSE scarta società vere quando tolgono dalla borsa solo un'obbligazione (Otis, Carrier, Fortive, Yum China); correggerlo prima di riusarlo. Non rifatta: con differenza zero e t zero non cambierebbe la decisione |
 | Basso | 118 e 120 hanno salvato serie del 2025-2026 senza registrarle (basi già aperte) |
 | Basso | dalla 13 in poi il codice di salvataggio delle regole c'è in 31 righe del registro su 146: dalla 159 si scrive sempre |
 | Basso | BATS e TXSE fuori dal filtro dei titoli della 13; 249 MB di file nel repository (in gran parte la 31) |

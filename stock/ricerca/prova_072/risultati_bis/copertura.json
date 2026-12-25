@@ -1,0 +1,37 @@
+{
+ "societa_con_10_12B": 225,
+ "nate": 176,
+ "nate_valide": 108,
+ "quota": 0.6136363636363636,
+ "valide_2016_2023": 108,
+ "scorpori_2016_2023": 101,
+ "scorpori_2024": 0,
+ "per_anno": {
+  "2016": 18,
+  "2017": 10,
+  "2018": 15,
+  "2019": 12,
+  "2020": 7,
+  "2021": 12,
+  "2022": 13,
+  "2023": 14
+ },
+ "motivi_scarto": {
+  "nessun modulo 3/4/5 con simbolo": 57,
+  "barre dal primo giorno dei dati": 30,
+  "nessuna barra Alpaca": 12,
+  "giorno 1 lontano dal 10-12B (simbolo di altri o nascita non vista)": 11,
+  "barre oltre 30 giorni dopo il 25-NSE": 6,
+  "modulo del simbolo oltre 30 giorni dopo il giorno 1": 1
+ },
+ "motivi_scarto_nate": {
+  "barre dal primo giorno dei dati": 30,
+  "giorno 1 lontano dal 10-12B (simbolo di altri o nascita non vista)": 11,
+  "nessun modulo 3/4/5 con simbolo": 10,
+  "nessuna barra Alpaca": 10,
+  "barre oltre 30 giorni dopo il 25-NSE": 6,
+  "modulo del simbolo oltre 30 giorni dopo il giorno 1": 1
+ },
+ "con_S1_prima": 7,
+ "passa": true
+}

@@ -90,7 +90,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 69 | Il post Instagram: vendere assicurazioni su TQQQ e SOXL | no | E (−37% a marzo 2020, −24% nel 2022) | peggio |
 | 70 | Tutte le società comprate in contanti | — | F (simboli solo per il 41%) | — |
 | 71 | Fondi chiusi comprati a sconto | no | A (la protezione costa troppo) | meglio della borsa |
-| 72 | Tutte le società separate dalla madre | — | F (simboli) | — |
+| 72 | Società appena staccate da una più grande, al posto di parte dello SPY | no | E (14,0% contro 14,6% l'anno e discesa peggiore; 4 anni buoni su 9) | non aperto |
 | 73 | La 61 su 20 investimenti | no | B (il caso fa meglio) | peggio |
 | 74 | Valore contro crescita coi tassi | no | B | meglio della borsa |
 | 75 | Borsa secondo i tassi della banca centrale | no | C | meglio della borsa |

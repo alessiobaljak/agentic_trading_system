@@ -4141,13 +4141,13 @@
   },
   {
    "numero": 72,
-   "nome": "Tutte le società separate dalla madre",
-   "esito": "—",
-   "perche": "F (simboli)",
+   "nome": "Società appena staccate da una più grande, al posto di parte dello SPY",
+   "esito": "no",
+   "perche": "E (14,0% contro 14,6% l'anno e discesa peggiore; 4 anni buoni su 9)",
    "motivi": [
     {
-     "lettera": "F",
-     "frase": "Non misurabile"
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
     }
    ],
    "con_numeri": false,
@@ -4172,7 +4172,7 @@
     "2025": null,
     "2026": null
    },
-   "parola_2025_26": null,
+   "parola_2025_26": "non aperto",
    "promossa": false,
    "chiuso": null,
    "capitale": {
