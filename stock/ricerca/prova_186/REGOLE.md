@@ -48,3 +48,6 @@ Non si apre per questa misura.
 ## Stima e tempo
 Guadagno atteso: +0,6 punti l'anno sul conto sopra lo SPY se regge, probabilità 0,15 (circa 0,1). Stima, non misura: è la più piccola delle idee, ma slegata dalla borsa e costa poco provarla.
 Cosa può farla fallire: la rivalutazione nota è già nel prezzo; il rumore da petrolio supera il guadagno; marzo 2020 (indicizzati giù con la borsa). Tempo: circa 30 minuti.
+
+## Cambio del 25/12/2026, prima di ogni rendimento
+STIP non ha l'asta di chiusura ufficiale in 702 giorni su 2.264 (31 giorni di decisione su 107): la prova si era fermata sul controllo dei dati, senza calcolare nessun rendimento. STIP serve solo alla condizione 4. Nei giorni senza asta, **solo per STIP**, si usa la chiusura della barra giornaliera non aggiustata, con lo stesso rapporto di aggiustamento. Tutto il resto non cambia. Nei risultati si scrive in quanti giorni è successo.
