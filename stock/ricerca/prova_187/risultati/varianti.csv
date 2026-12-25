@@ -1,0 +1,5 @@
+ora_utc,prova,variante,parametri,impronta,scala,commit,seme,giorni,annuo,sharpe_oltre_contanti,discesa,esito,note
+2026-12-25T15:22:41+00:00,187,V0,176 V2 + 4 colonne dei gemelli; 25+25; 2018-2024,8f0de1917da3,notte,non letto (storia di git bloccata); codice d2b4576eee,,,,,,non eseguita,"fermata dai controlli 1, 2 e 3 prima di ogni rendimento"
+2026-12-25T15:22:41+00:00,187,V1,100 titoli; rendimento gemelli 21 sedute,9bef04b59aa8,mensile,non letto (storia di git bloccata); codice d2b4576eee,,,,,,non eseguita,"fermata dai controlli 1, 2 e 3 prima di ogni rendimento"
+2026-12-25T15:22:41+00:00,187,V2,100 titoli; rendimento gemelli da 252 a 21 sedute,27f1824668cf,mensile,non letto (storia di git bloccata); codice d2b4576eee,,,,,,non eseguita,"fermata dai controlli 1, 2 e 3 prima di ogni rendimento"
+2026-12-25T15:22:41+00:00,187,V3,100 titoli; V1 meno rendimento del titolo,b19d9becdb65,mensile,non letto (storia di git bloccata); codice d2b4576eee,,,,,,non eseguita,"fermata dai controlli 1, 2 e 3 prima di ogni rendimento"

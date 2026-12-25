@@ -1,0 +1,21 @@
+societa,stato,settore,gemelli,primi5,sensata_a_mano
+AAPL,,35.0,0,,no
+MSFT,,73.0,7,"FFIV F5, INC. [35, 0.24] | IBM INTERNATIONAL BUSINESS MACHINES CORP [35, 0.24] | VG VONAGE HOLDINGS CORP [48, 0.22] | NSIT INSIGHT ENTERPRISES INC [59, 0.22] | EQIX EQUINIX INC [67, 0.22]",sì
+AMZN,,59.0,0,,no
+GOOGL,non in universo o senza legame,,0,,no
+FB,non in universo o senza legame,,0,,no
+TSLA,,37.0,0,,no
+NVDA,,36.0,5,"ADBE ADOBE INC. [73, 0.23] | MSFT MICROSOFT CORP [73, 0.21] | ORCL ORACLE CORP [73, 0.21] | CDNS CADENCE DESIGN SYSTEMS INC [73, 0.20] | SNPS SYNOPSYS INC [73, 0.20]",sì
+NFLX,,78.0,0,,no
+JPM,,60.0,22,"GS GOLDMAN SACHS GROUP INC [62, 0.40] | RJF RAYMOND JAMES FINANCIAL INC [62, 0.34] | AXP AMERICAN EXPRESS CO [61, 0.30] | SF STIFEL FINANCIAL CORP [62, 0.27] | AMP AMERIPRISE FINANCIAL INC [62, 0.27]",sì
+V,,73.0,32,"COF CAPITAL ONE FINANCIAL CORP [60, 0.30] | EVH Evolent Health, Inc. [87, 0.26] | BAC BANK OF AMERICA CORP /DE/ [60, 0.26] | TRV TRAVELERS COMPANIES, INC. [63, 0.25] | APO Apollo Asset Management, Inc. [62, 0.25]",no
+UNH,,63.0,16,"CVS CVS HEALTH Corp [59, 0.35] | DVA DAVITA INC. [80, 0.26] | HCA HCA Healthcare, Inc. [80, 0.25] | ADUS Addus HomeCare Corp [80, 0.24] | LH LABCORP HOLDINGS INC. [80, 0.24]",sì
+PFE,,28.0,11,"CVS CVS HEALTH Corp [59, 0.24] | CI Cigna Group [63, 0.24] | BSX BOSTON SCIENTIFIC CORP [38, 0.22] | PODD INSULET CORP [38, 0.22] | CG Carlyle Group Inc. [62, 0.22]",sì (al limite)
+XOM,,29.0,0,,no
+WMT,,53.0,47,"NUS NU SKIN ENTERPRISES, INC. [51, 0.29] | AIZ ASSURANT, INC. [63, 0.28] | EVH Evolent Health, Inc. [87, 0.27] | NTAP NetApp, Inc. [35, 0.27] | DHR DANAHER CORP /DE/ [38, 0.27]",no
+HD,,52.0,0,,no
+KO,,20.0,46,"CLX CLOROX CO /DE/ [28, 0.30] | DHR DANAHER CORP /DE/ [38, 0.29] | NTAP NetApp, Inc. [35, 0.26] | MCRN Milacron Holdings Corp. [35, 0.26] | SAIL Sailpoint Technologies Holdings, Inc. [73, 0.26]",no
+DIS,,79.0,0,,no
+BA,,37.0,0,,no
+CAT,,35.0,0,,no
+DAL,,45.0,0,,no
