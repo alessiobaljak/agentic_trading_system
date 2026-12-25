@@ -1,0 +1,51 @@
+i,cik,acc,utc,documento,n_salvato,n_rifatto,giusta,motivo
+0,1212545,0001212545-17-000112,2017-02-28 21:21:03,https://www.sec.gov/Archives/edgar/data/1212545/000121254517000112/wal1231201610-k.htm,6436,6436,True,
+1,1872789,0001872789-24-000037,2024-12-11 21:52:35,https://www.sec.gov/Archives/edgar/data/1872789/000187278924000037/embc-20240930.htm,16948,16948,True,
+2,24545,0000024545-18-000009,2018-02-14 16:48:50,https://www.sec.gov/Archives/edgar/data/24545/000002454518000009/tap2017123110-k.htm,13909,13909,False,"l'inizio è un rimando alla voce 1A: il pezzo comprende altre voci del bilancio (la vera intestazione sta più avanti, dentro il pezzo)"
+3,16040,0000950170-24-129210,2024-11-20 20:56:00,https://www.sec.gov/Archives/edgar/data/16040/000095017024129210/cbt-20240930.htm,5815,5815,True,
+4,1022408,0001140361-23-026454,2023-05-24 22:07:26,https://www.sec.gov/Archives/edgar/data/1022408/000114036123026454/brhc20053157_10k.htm,7278,7278,True,
+5,1333835,0001564590-22-007157,2022-02-25 21:07:06,https://www.sec.gov/Archives/edgar/data/1333835/000156459022007157/casa-10k_20211231.htm,16635,16635,True,
+6,1463101,0001463101-23-000025,2023-02-11 01:05:59,https://www.sec.gov/Archives/edgar/data/1463101/000146310123000025/enph-20221231.htm,17561,17561,True,
+7,68505,0000068505-24-000008,2024-02-15 12:04:17,https://www.sec.gov/Archives/edgar/data/68505/000006850524000008/msi-20231231.htm,15126,15126,False,"l'inizio è un rimando alla voce 1A: il pezzo comprende altre voci del bilancio (la vera intestazione sta più avanti, dentro il pezzo)"
+8,1786352,0001786352-23-000054,2023-08-29 20:05:26,https://www.sec.gov/Archives/edgar/data/1786352/000178635223000054/bill-20230630.htm,21826,21826,True,
+9,1057352,0001057352-24-000013,2024-02-21 23:04:05,https://www.sec.gov/Archives/edgar/data/1057352/000105735224000013/csgp-20231231.htm,15873,15873,False,"l'inizio è un rimando alla voce 1A: il pezzo comprende altre voci del bilancio (la vera intestazione sta più avanti, dentro il pezzo)"
+10,56701,0000056701-21-000024,2021-08-19 22:06:02,https://www.sec.gov/Archives/edgar/data/56701/000005670121000024/koss-20210630x10k.htm,3805,3805,True,
+11,1141391,0001141391-15-000011,2015-02-13 15:23:56,https://www.sec.gov/Archives/edgar/data/1141391/000114139115000011/ma12312014-10xk.htm,13915,13915,False,"l'inizio è un rimando alla voce 1A: il pezzo comprende altre voci del bilancio (la vera intestazione sta più avanti, dentro il pezzo)"
+12,1561894,0001561894-21-000022,2021-02-22 12:21:32,https://www.sec.gov/Archives/edgar/data/1561894/000156189421000022/hasi-20201231.htm,24884,24884,False,"l'inizio è un rimando alla voce 1A: il pezzo comprende altre voci del bilancio (la vera intestazione sta più avanti, dentro il pezzo)"
+13,1370637,0001370637-19-000028,2019-02-28 15:33:48,https://www.sec.gov/Archives/edgar/data/1370637/000137063719000028/etsy1231201810k.htm,13595,13595,True,
+14,749251,0000749251-18-000004,2018-02-22 21:07:49,https://www.sec.gov/Archives/edgar/data/749251/000074925118000004/it-12312017x10k.htm,5465,5465,True,
+15,1423824,0001564590-18-003221,2018-02-26 21:04:40,https://www.sec.gov/Archives/edgar/data/1423824/000156459018003221/aldr-10k_20171231.htm,27747,27747,False,"l'inizio è un rimando alla voce 1A: il pezzo comprende altre voci del bilancio (la vera intestazione sta più avanti, dentro il pezzo)"
+16,840489,0000840489-16-000076,2016-02-17 22:21:21,https://www.sec.gov/Archives/edgar/data/840489/000084048916000076/fcfs1231201510-k.htm,9618,9618,True,
+17,38984,0001564590-16-014762,2016-03-15 01:37:35,https://www.sec.gov/Archives/edgar/data/38984/000156459016014762/rely-10k_20151231.htm,9519,9519,True,
+18,203527,0001628280-18-014588,2018-11-26 22:24:06,https://www.sec.gov/Archives/edgar/data/203527/000162828018014588/varian10-k2018.htm,13560,13560,True,
+19,827876,0001663577-20-000499,2020-12-17 22:22:47,https://www.sec.gov/Archives/edgar/data/827876/000166357720000499/clsk10k.htm,5463,5463,True,
+20,1372612,0000950170-23-007573,2023-03-13 20:13:35,https://www.sec.gov/Archives/edgar/data/1372612/000095017023007573/box-20230131.htm,16545,16545,True,
+21,825542,0001546380-23-000037,2023-11-22 21:26:44,https://www.sec.gov/Archives/edgar/data/825542/000154638023000037/smg-20230930.htm,11805,11805,False,"l'inizio è un rimando alla voce 1A: il pezzo comprende altre voci del bilancio (la vera intestazione sta più avanti, dentro il pezzo)"
+22,1652130,0001564590-21-009011,2021-02-25 23:10:26,https://www.sec.gov/Archives/edgar/data/1652130/000156459021009011/ntla-10k_20201231.htm,27286,27286,True,
+23,1425205,0001144204-19-010702,2019-02-28 01:30:42,https://www.sec.gov/Archives/edgar/data/1425205/000114420419010702/tv513795_10k.htm,27317,27317,True,
+24,1739936,0000950170-22-001217,2022-02-14 21:22:44,https://www.sec.gov/Archives/edgar/data/1739936/000095017022001217/mntv-20211231.htm,20998,20998,True,
+25,1709401,0001558370-22-002057,2022-02-25 13:30:01,https://www.sec.gov/Archives/edgar/data/1709401/000155837022002057/ruby-20211231x10k.htm,36873,36873,True,
+26,109198,0001193125-17-099642,2017-03-28 19:26:41,https://www.sec.gov/Archives/edgar/data/109198/000119312517099642/d269088d10k.htm,6006,6006,True,
+27,1551182,0001551182-17-000014,2017-02-22 21:03:51,https://www.sec.gov/Archives/edgar/data/1551182/000155118217000014/etn12312016form10-k.htm,1156,1156,True,
+28,1441816,0001441816-19-000067,2019-04-01 13:30:02,https://www.sec.gov/Archives/edgar/data/1441816/000144181619000067/mdb-013119x10k.htm,16586,16586,True,
+29,1621443,0001558370-17-002155,2017-03-27 21:10:08,https://www.sec.gov/Archives/edgar/data/1621443/000155837017002155/zyne-20161231x10k.htm,17197,17197,True,
+30,784977,0000784977-17-000006,2017-02-16 23:32:21,https://www.sec.gov/Archives/edgar/data/784977/000078497717000006/por201610k.htm,3147,3147,True,
+31,1466085,0001564590-22-006764,2022-02-24 22:11:11,https://www.sec.gov/Archives/edgar/data/1466085/000156459022006764/irt-10k_20211231.htm,20137,20137,False,"l'inizio è un rimando alla voce 1A: il pezzo comprende altre voci del bilancio (la vera intestazione sta più avanti, dentro il pezzo)"
+32,1048286,0001628280-16-011346,2016-02-18 17:08:18,https://www.sec.gov/Archives/edgar/data/1048286/000162828016011346/mar-q42015x10k.htm,6456,6456,True,
+33,764065,0000764065-16-000183,2016-02-24 20:03:30,https://www.sec.gov/Archives/edgar/data/764065/000076406516000183/clf-2015123110xk.htm,7876,7876,True,
+34,1575793,0001564590-19-005041,2019-02-27 23:57:40,https://www.sec.gov/Archives/edgar/data/1575793/000156459019005041/watt-10k_20181231.htm,6354,6354,True,
+35,1419600,0001564590-17-004006,2017-03-10 21:58:22,https://www.sec.gov/Archives/edgar/data/1419600/000156459017004006/flxn-10k_20161231.htm,28561,28561,False,"l'inizio è un rimando alla voce 1A: il pezzo comprende altre voci del bilancio (la vera intestazione sta più avanti, dentro il pezzo)"
+36,1286681,0001193125-17-060262,2017-02-28 12:35:48,https://www.sec.gov/Archives/edgar/data/1286681/000119312517060262/d350071d10k.htm,4799,4799,True,
+37,1338065,0001338065-19-000006,2019-02-25 21:26:01,https://www.sec.gov/Archives/edgar/data/1338065/000133806519000006/dcp-20181231x10k.htm,17529,17529,True,
+38,1604028,0001193125-16-711072,2016-09-15 21:02:55,https://www.sec.gov/Archives/edgar/data/1604028/000119312516711072/d202327d10k.htm,20134,20134,False,"l'inizio è un rimando alla voce 1A: il pezzo comprende altre voci del bilancio (la vera intestazione sta più avanti, dentro il pezzo)"
+39,1472787,0000950170-23-002816,2023-02-14 23:45:45,https://www.sec.gov/Archives/edgar/data/1472787/000095017023002816/faf-20221231.htm,5957,5957,True,
+40,817366,0001628280-15-001124,2015-02-27 18:37:51,https://www.sec.gov/Archives/edgar/data/817366/000162828015001124/woof-2014x12x31x10k.htm,4256,4256,True,
+41,912242,0000912242-20-000004,2020-02-25 18:13:31,https://www.sec.gov/Archives/edgar/data/912242/000091224220000004/mac-20191231.htm,8231,8231,False,"l'inizio è un rimando alla voce 1A: il pezzo comprende altre voci del bilancio (la vera intestazione sta più avanti, dentro il pezzo)"
+42,807707,0001564590-20-029359,2020-06-15 20:16:07,https://www.sec.gov/Archives/edgar/data/807707/000156459020029359/voxx-10k_20200229.htm,9229,9229,False,"l'inizio è un rimando alla voce 1A: il pezzo comprende altre voci del bilancio (la vera intestazione sta più avanti, dentro il pezzo)"
+43,1488039,0001437749-21-007756,2021-03-31 13:05:47,https://www.sec.gov/Archives/edgar/data/1488039/000143774921007756/atos20201231_10k.htm,20934,20934,False,"l'inizio è un rimando alla voce 1A: il pezzo comprende altre voci del bilancio (la vera intestazione sta più avanti, dentro il pezzo)"
+44,217346,0000217346-21-000019,2021-02-19 11:02:20,https://www.sec.gov/Archives/edgar/data/217346/000021734621000019/txt-20210102.htm,7306,7306,False,"l'inizio è un rimando alla voce 1A: il pezzo comprende altre voci del bilancio (la vera intestazione sta più avanti, dentro il pezzo)"
+45,109380,0000109380-16-000345,2016-02-29 21:51:10,https://www.sec.gov/Archives/edgar/data/109380/000010938016000345/zion-20151231x10k.htm,4541,4541,True,
+46,1303313,0001303313-22-000006,2022-02-24 21:37:57,https://www.sec.gov/Archives/edgar/data/1303313/000130331322000006/lhcg-20211231.htm,20909,20909,False,"l'inizio è un rimando alla voce 1A: il pezzo comprende altre voci del bilancio (la vera intestazione sta più avanti, dentro il pezzo)"
+47,1559053,0001559053-17-000005,2017-02-24 22:35:34,https://www.sec.gov/Archives/edgar/data/1559053/000155905317000005/prta201610-k.htm,14276,14276,True,
+48,108312,0000108312-18-000023,2018-11-10 00:46:27,https://www.sec.gov/Archives/edgar/data/108312/000010831218000023/wwd-20180930x10k.htm,9423,9423,True,
+49,84839,0001552781-15-000273,2015-02-25 15:18:52,https://www.sec.gov/Archives/edgar/data/84839/000155278115000273/e00088-rol_10k.htm,0,0,False,voce non trovata ma presente nel documento (scritta «item 1.a.»)
