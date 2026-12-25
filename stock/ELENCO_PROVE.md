@@ -204,7 +204,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 184 | La strategia di notte con in più le notizie ufficiali delle società | no | E (33,6% contro 30,4% l'anno e discesa minore, ma la differenza può essere caso: t 1,45 contro 2 chiesto) | non aperto |
 | 185 | Più SPY nei giorni in cui molte società pagano i dividendi insieme | no | E (19,0% contro 17,0% l'anno dal 2020, ma l'effetto sparisce: −11 punti nel 2024) | non aperto |
 | 186 | Titoli di Stato legati all'inflazione quando la rivalutazione è già nota | no | E (−0,56% l'anno, 3 anni buoni su 9) | non aperto |
-| 187 | La strategia di notte con in più il movimento delle società che descrivono la stessa attività | — | F (due titoli su tre restano senza società simili; si rifà come 187 bis) | — |
+| 187 | La strategia di notte con in più il movimento delle società che descrivono la stessa attività (rifatta come 187 bis) | no | E (25,4% contro 30,4% della strategia di notte senza aggiunte) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

@@ -9618,13 +9618,13 @@
   },
   {
    "numero": 187,
-   "nome": "La strategia di notte con in più il movimento delle società che descrivono la stessa attività",
-   "esito": "—",
-   "perche": "F (due titoli su tre restano senza società simili; si rifà come 187 bis)",
+   "nome": "La strategia di notte con in più il movimento delle società che descrivono la stessa attività (rifatta come 187 bis)",
+   "esito": "no",
+   "perche": "E (25,4% contro 30,4% della strategia di notte senza aggiunte)",
    "motivi": [
     {
-     "lettera": "F",
-     "frase": "Non misurabile"
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
     }
    ],
    "con_numeri": false,
@@ -9649,7 +9649,7 @@
     "2025": null,
     "2026": null
    },
-   "parola_2025_26": null,
+   "parola_2025_26": "non aperto",
    "promossa": false,
    "chiuso": null,
    "capitale": {

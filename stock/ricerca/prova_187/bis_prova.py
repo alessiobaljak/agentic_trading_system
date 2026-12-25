@@ -289,7 +289,7 @@ def lettura():
         for v in X:
             x, b, s = X[v], Bs[v], Sp[v]; c = contanti_giornalieri(x.index)
             ed = E.esame(d[v], sharpe_versioni=shd, n_versioni=4); eb = E.esame(x, confronto=b, contanti=c, sharpe_versioni=sh, n_versioni=4); es = E.esame(x, confronto=s, contanti=c, sharpe_versioni=sh, n_versioni=4)
-            df = P.differenze(x, b); ds = P.differenze(x, s)
+            df = P.differenze(x, b); ds = P.differenze(x.reindex(s.index), s)        # lo SPY della notte ha un giorno in meno (come nella 184)
             r = dict(conto=conto if v == "V0" else "mensile", versione=v, annuo=P.annuo(x), discesa=P.discesa(x), annuo_spy=P.annuo(s), discesa_spy=P.discesa(s), annuo_base=P.annuo(b), discesa_base=P.discesa(b),
                      punti_su_spy=ds["punti_composto"], anni_sopra_spy=ds["anni_sopra"], punti_su_base=df["punti_composto"], punti_su_base_media=df["punti_media"], anni_sopra_base=df["anni_sopra"], anni=x.index.year.nunique(),
                      senza2020_composto=df["senza2020_composto"], senza2020_media=df["senza2020_media"], anni_positivi=sum(z > 0 for z in per_anno(x).values()),
