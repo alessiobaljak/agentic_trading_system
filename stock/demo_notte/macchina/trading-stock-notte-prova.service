@@ -1,0 +1,39 @@
+# La prova a mano della notte fra azioni: calcolo intero sull'ultima seduta, nessun ordine, niente su Firebase (per questo non ha un allarme).
+[Unit]
+Description=Azioni: prova della notte fra azioni (nessun ordine)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=azioni-demo2
+Group=azioni-demo2
+StateDirectory=trading-stock-notte
+StateDirectoryMode=0755
+WorkingDirectory=/opt/trading-stock-notte/attuale/codice
+Environment=HOME=/var/lib/trading-stock-notte
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PYTHONWARNINGS=ignore
+Environment=OMP_NUM_THREADS=2
+Environment=OPENBLAS_NUM_THREADS=2
+EnvironmentFile=/etc/trading-stock/servizio.conf
+LoadCredential=alpaca2.env:/etc/trading-stock/alpaca2.env
+LoadCredential=azioni-service-account.json:/etc/trading-stock/azioni-service-account.json
+ExecStart=/opt/trading-stock-notte/attuale/venv/bin/python -m stock.demo_notte.avvia prova
+TimeoutStartSec=1500
+UMask=0022
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryMax=3000M
+CPUQuota=150%

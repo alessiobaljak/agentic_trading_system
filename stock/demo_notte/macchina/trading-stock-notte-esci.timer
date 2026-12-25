@@ -1,0 +1,16 @@
+# 10:30 di New York: prima lo scarto fra denaro e lettera è troppo largo (misura del 25/12/2026 in stock/STATO.md). Gli altri orari servono solo se è rimasto
+# qualcosa in mano. Nelle sedute corte alle 15:20 la borsa è chiusa e il programma esce subito.
+[Unit]
+Description=Azioni: notte fra azioni, esci
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 10:30:00 America/New_York
+OnCalendar=Mon..Fri *-*-* 10:50:00 America/New_York
+OnCalendar=Mon..Fri *-*-* 12:10:00 America/New_York
+OnCalendar=Mon..Fri *-*-* 15:20:00 America/New_York
+AccuracySec=1s
+Persistent=false
+Unit=trading-stock-notte@esci.service
+
+[Install]
+WantedBy=timers.target

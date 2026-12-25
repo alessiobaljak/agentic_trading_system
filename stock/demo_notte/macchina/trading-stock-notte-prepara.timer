@@ -1,0 +1,13 @@
+# 11:30 di New York; alle 14:00 riprova solo se alle 11:30 non è riuscita. Nessun ordine.
+[Unit]
+Description=Azioni: notte fra azioni, prepara
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 11:30:00 America/New_York
+OnCalendar=Mon..Fri *-*-* 14:00:00 America/New_York
+AccuracySec=1s
+Persistent=false
+Unit=trading-stock-notte@prepara.service
+
+[Install]
+WantedBy=timers.target

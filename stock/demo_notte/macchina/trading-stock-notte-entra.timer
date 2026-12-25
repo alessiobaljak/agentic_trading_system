@@ -1,0 +1,13 @@
+# 15:45 di New York (chiusura alle 16:00); 12:45 vale solo nelle sedute corte: negli altri giorni il programma esce subito.
+[Unit]
+Description=Azioni: notte fra azioni, entra
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 12:45:00 America/New_York
+OnCalendar=Mon..Fri *-*-* 15:45:00 America/New_York
+AccuracySec=1s
+Persistent=false
+Unit=trading-stock-notte@entra.service
+
+[Install]
+WantedBy=timers.target

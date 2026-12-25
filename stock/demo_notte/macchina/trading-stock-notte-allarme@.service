@@ -1,0 +1,31 @@
+# Parte da sola quando un compito della notte cade senza aver scritto il suo allarme. Usa solo la chiave di Firebase, non quelle di Alpaca.
+[Unit]
+Description=Azioni: allarme della notte fra azioni (%i)
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=azioni-demo2
+Group=azioni-demo2
+WorkingDirectory=/opt/trading-stock-notte/attuale/codice
+Environment=HOME=/tmp
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PYTHONWARNINGS=ignore
+EnvironmentFile=/etc/trading-stock/servizio.conf
+LoadCredential=azioni-service-account.json:/etc/trading-stock/azioni-service-account.json
+ExecStart=/opt/trading-stock-notte/attuale/venv/bin/python -m stock.demo_notte.avvia allarme "il compito %i è caduto sulla macchina: guardare journalctl -u trading-stock-notte@%i"
+TimeoutStartSec=90
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryMax=800M
