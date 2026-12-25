@@ -55,46 +55,39 @@ La sessione non può: niente accesso a Binance, a Firebase e alla macchina.
    della macchina (console di Hetzner, il server, «Networking», «Public IP»). Nel conto dei future: future USDⓈ-M attivi, una
    posizione per moneta (modalità unidirezionale), margine solo in USDT (niente «multi-assets»), niente «portfolio margin», niente BNB
    per le commissioni, nessuna posizione aperta: il conto dei future serve solo al bot.
-4. **Le decisioni sì o no** (tutte quelle chieste dal revisore; fra parentesi cosa fa oggi il codice):
-   a. spento con posizioni aperte, il bot manda solo ordini di chiusura anche con `DRY_RUN` vero (sì nel codice; è un'eccezione alla
-      regola «in paper nessun ordine al conto vero» e serve il suo sì);
-   b. i limiti: capitale al massimo 300 USDT (il saldo letto da Binance; sopra, il bot lavora con 300 e lo scrive), valore massimo
-      600 prima di fermare gli ordini nuovi, posizioni al massimo il 200% del conto (dal 7 dicembre 2026 il 300%, decisione del
-      proprietario), 60% per moneta (dal 7 dicembre il 90%), leva 5, stop a −35% dal massimo con
-      il pavimento al 65% del capitale, decisione di G1 non più vecchia di 26 ore (G1 di nuovo dal 28 novembre 2026);
-   c. un prelievo ferma gli ordini nuovi e alla decisione di G1 dopo il bot chiude tutto, rilegge il saldo e riparte da zero con quello
-      (dal 28 novembre 2026; prima restava fermo finché non si scriveva un capitale nuovo, e nemmeno quello lo sbloccava). Un versamento
-      (dal 3 dicembre 2026) alla decisione dopo si aggiunge al capitale, al capitale di partenza e al massimo dello stop, senza
-      chiudere niente; con il file del capitale non conta. Dopo uno stop e «riparti» il capitale non
-      si rilegge: il pavimento del 65% resta sul capitale di partenza (sotto serve un numero nuovo nel file, cioè la sua richiesta);
-   d. ogni commit che tocca un file caricato dal bot ferma gli ordini nuovi finché la versione non è riapprovata, e un ribilancio in
-      corso resta a metà; l'alternativa è tenere il codice dei soldi veri separato dalle varianti del paper (non fatto);
-   e. se lo stato si perde dopo un'accensione, il bot chiude tutto a mercato e aspetta un «riparti» (costa le spese di chiusura);
-   f. quando G1 non decide (decisione vecchia, pesi vuoti o fuori dai limiti, codice bloccato) il conto tiene le posizioni di ieri
-      senza limite di tempo, protette solo dallo stop: va bene, o dopo un certo numero di giorni si chiude? Il conto vero dipende
-      anche dal paper di G1 acceso;
-   g. prima della prima accensione, lo stop chiude le posizioni che trova nel conto (oggi no; il revisore raccomanda sì, problema 70);
-   h. «riparti» dopo uno stop: dal 12 novembre solo dalla dashboard, in due passi (la richiesta, poi la conferma con l'ora del fermo,
-      che vale una volta sola); il file del repo non fa più ripartire niente. Vale la stessa riserva del punto 2 sulla chiave di
-      amministratore;
-   i. niente stop per singola moneta su Binance: proteggono lo stop sul conto e il pulsante; se Binance blocca l'indirizzo della
-      macchina, per tutto il blocco il bot non protegge e resta solo la liquidazione;
-   j. «almeno 10 monete per lato» (revisione con le skill) e gli avvisi sul telefono: non applicati al conto vero;
-   k. le scelte della fase 1 già in funzione sul demo e mai confermate una per una: stop anche al 65% del capitale, «riparti» solo a
-      conto vuoto con la riapertura alla mezzanotte, una moneta oltre il 60% fa saltare la decisione del giorno, il blocco di Binance
-      rispettato per intero;
-   l. dal 28 novembre 2026 (demo e conto vero): la **chiusura intera** sotto il valore minimo di Binance parte con «solo riduzione»
-      (prima restava aperta: audit di F5 del 27 novembre, TUT −13,8% del conto in una settimana); le **riduzioni** sotto il minimo si
-      saltano come le aperture (problema 269: con G1 a 250 USDT le sole chiusure danno 1,94 di Sharpe e +57,1% l'anno, anche le riduzioni
-      1,92 e +51,8%, saltare tutto 1,91; `audits/reports/2026-11-28-G1_CONTO_VERO_250.md`); che Binance accetti la chiusura
-      sotto i 5 USDT lo dice solo il testo del suo errore -4164: da vedere sul demo alla prima mezzanotte dopo il riavvio
-      (`/demo_binance/ribilanciamenti/{giorno}/rifiutati`). L'inversione su una moneta che si può solo ridurre manda solo la chiusura.
-      Gli avvisi al telefono: il segno «telefono» solo a invio riuscito, il 429 che dura oltre 30 minuti una volta, il fermo sempre.
-   Chiusa: lo Sharpe corretto 0,86 di G1 (il proprietario ha approvato la soglia di 0,80 il 9 novembre, contata per famiglie l'11).
+4. **Le decisioni sì o no** (riscritte il 25 dicembre 2026 per il conto di oggi: F5 al 300%, saldo intero; la lista di prima, per G1 a 280
+   USDT, è nella storia di git. Ogni riga dice cosa fa il codice; «deciso» ha la data del proprietario, «proposta» aspetta il suo sì):
+   a. **spento con posizioni aperte**, il bot manda solo ordini di chiusura, anche con `DRY_RUN` vero. Proposta: sì (è un'eccezione alla regola
+      «in paper nessun ordine al conto vero»);
+   b. **i limiti**: capitale il saldo USDT dei future, senza tetto (deciso il 3 dicembre; 10 milioni è solo un limite tecnico), minimo 500 USDT
+      (confermato il 13 dicembre); posizioni fino al 300% del conto (deciso il 7 e il 12 dicembre); una moneta fino al 90% con F5, 51% con F5 con la tendenza;
+      leva 5; stop a −35% dal massimo, con il pavimento al 65% del capitale di partenza; una decisione di F5 vale la sua settimana;
+   c. **prelievo**: vale subito, non chiude niente, e lo stop scende della stessa cifra (deciso il 13 dicembre). Se porta il conto sotto i 500 USDT,
+      il lunedì dopo il bot chiude tutto e resta vuoto finché non si versa. **Versamento**: entra il lunedì dopo, lo stop sale della stessa cifra
+      (deciso il 13 dicembre). Con i movimenti di Binance illeggibili la decisione del lunedì aspetta al massimo sei ore, poi il bot chiude,
+      rilegge il saldo e riparte da lì (25 dicembre);
+   d. **ogni commit che tocca un file caricato dal bot** ferma gli ordini nuovi finché la versione non è riapprovata; un ribilancio in corso resta
+      a metà e la decisione della settimana si esegue appena il blocco finisce. Proposta: dal giorno dell'accensione niente commit sul codice
+      del bot fra la domenica sera e il lunedì mattina;
+   e. **stato perso**: si riprende dalla copia su Firebase, senza chiudere niente (deciso il 13 dicembre); un ribilancio rimasto a metà si rifà
+      dalla decisione della strategia (proposta, nel codice dal 25 dicembre); se la copia dà errore per tre minuti, chiude tutto e aspetta «riparti»;
+   f. **F5 non decide** (file vecchio, pesi vuoti o fuori dai limiti, codice non approvato): il conto tiene le posizioni della settimana prima,
+      protette dallo stop, senza limite di tempo. Proposta: sì. Il conto vero dipende dal paper di F5 acceso;
+   g. **prima della prima accensione** il conto dei future deve essere vuoto: se non lo è il bot non compra e lo stop non tocca quelle posizioni.
+      Proposta: va bene così (il revisore preferirebbe che lo stop le chiudesse, problema 70);
+   h. **dopo lo stop sul conto** riparte da solo e compra il lunedì dopo (deciso il 12 dicembre), a conto vuoto e sopra il pavimento del 65%; sotto
+      il pavimento serve lui. «Tieni fermo» nella dashboard lo impedisce. Dopo il pulsante «Chiudi tutto» serve il suo «Riparti» in due passi;
+   i. **niente stop per singola moneta**: proteggono lo stop sul conto e il pulsante; se Binance blocca l'indirizzo della macchina, in quel tempo
+      resta solo la liquidazione. Proposta: sì;
+   j. **ordini**: limite per un'ora, poi a mercato; una chiusura intera sotto il minimo di Binance parte con «solo riduzione», le altre variazioni
+      sotto il minimo si saltano. Proposta: sì;
+   k. **una moneta oltre il suo limite** ferma tutta la decisione della settimana (posizioni come prima e allarme). Proposta: sì.
+   Da sapere, non da decidere: sopra i 1.000 USDT nessuno ha misurato quanto i nostri ordini muovono il prezzo delle monete piccole.
 5. **FATTO il 16 novembre 2026, 07:36 UTC** (ok del proprietario «ok riavvio», richiesta 0747, versione 884b9b1a; conto vero spento,
    `DRY_RUN` vero; paper e demo ripartiti, `ops/results/0753-16nov-stato-un-ora-dopo-riavvio.md`). **Il riavvio che carica la fase 2** sulla macchina (il bot gira ancora il codice della fase 1; il conto vero resta spento): con il
    suo ok, in un'ora tranquilla. Finché non c'è, un riavvio per un guasto caricherebbe comunque l'ultimo codice del branch.
-6. **Alla fine, l'accensione**: la richiesta esplicita, i 280 USDT nel portafoglio dei future, l'ok al riavvio.
+6. **Alla fine, l'accensione**: la richiesta esplicita, i soldi (USDT) nel portafoglio dei future, l'ok al riavvio; tutto entro la domenica sera per
+   comprare il lunedì.
 
 ## Diario
 * 8 novembre 2026: piano scritto; fase 1 iniziata.

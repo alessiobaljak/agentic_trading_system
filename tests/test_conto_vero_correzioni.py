@@ -313,7 +313,10 @@ def test_c366_gli_ordini_e_gli_obiettivi_di_una_copia_non_mandano_ordini(tmp_pat
     n, m = len(_post(finto)), len(finto.chiamate)
     d2.tick(T.DOPO + 3800)
     st2 = d2.carica()
-    assert "ordini" not in st2 and _post(finto)[n:] == []
+    # dal 25 dicembre (C373) la decisione a metà si rifà dal file della strategia: gli obiettivi sono i suoi, non quelli della copia, e
+    # qui le posizioni ci sono già: nessun ordine
+    assert _post(finto)[n:] == [] and not (st2.get("ordini") or {}).get("lista")
+    assert abs(st2["obiettivi"]["AUSDT"]) < 5 and abs(st2["obiettivi"]["BUSDT"]) < 5
     annulli = [q["symbol"] for mm, p, q in finto.chiamate[m:] if mm == "DELETE" and p == "/fapi/v1/allOpenOrders"]
     assert annulli == ["BUSDT"] and finto.ordini[999].get("chiuso")
     assert st2["ripreso_dalla_copia"]["ordini_tolti"] == {"dalla_copia": True, "annullati": ["BUSDT"]}
