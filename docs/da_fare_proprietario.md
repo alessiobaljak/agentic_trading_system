@@ -33,7 +33,8 @@ Il testo intero è in `docs/conto_vero.md`, punto 4.
 ## Altre cose
 * **La dashboard che si blocca per troppe pubblicazioni** (24 dicembre): un ramo a parte `dashboard`, aggiornato da solo quando cambia la dashboard. Serve il suo ok, poi un campo su Vercel
   (Settings → Git → Production Branch). Backlog P51.
-* **Il riavvio del 18 dicembre alle 06:10 UTC**: l'ha fatto lui? Serve al registro delle revisioni.
+* **Il bot che si riavvia da solo** (18 dicembre 06:10 e 25 dicembre 06:08 UTC): probabilmente gli aggiornamenti automatici della macchina. Prima dei soldi veri serve un suo comando sulla macchina per
+  escludere il bot; la sessione lo prepara (backlog P62).
 * **Due iscrizioni gratuite** (15 dicembre): Coinalyze ed Etherscan, per le prove 225, 226 e 227 già scritte. Le chiavi solo nel modulo sicuro.
 * **Canale della macchina per le azioni** (11 dicembre): la cartella `/etc/trading-ops`, l'utente `azioni`, chiavi leggibili solo da root.
 * Nessuna spesa (4 dicembre): niente servizi a pagamento.
