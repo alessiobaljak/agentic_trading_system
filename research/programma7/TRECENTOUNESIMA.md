@@ -1,6 +1,6 @@
 # Prova 301 (CF): fuori dal lato venduto di F5 le monete con la febbre coreana
 
-Regole della sessione principale del 25 dicembre 2026, ore 06:30 UTC, **scritte prima di ogni calcolo**. Idea 304 (strategy-scout, 23 dicembre).
+Regole della sessione principale del 25 dicembre 2026 (salvate alle 06:15 UTC), **scritte prima di ogni calcolo**. Idea 304 (strategy-scout, 23 dicembre).
 
 **Da dichiarare**
 * La prova 114 dice il contrario di quello che questa regola spera: le monete che in Corea **costano** di più rispetto a Binance dopo fanno un po' peggio (Sharpe 0,31 vendendole). Qui si guarda il **volume** in won, mai usato,
@@ -45,3 +45,8 @@ Si riportano: per anno, monete e settimane tolte, peso medio tolto, guadagno del
 
 ## 7. Consegna
 `trecentounesima.py`, `RISULTATI_TRECENTOUNESIMA.md`, `risultati_trecentounesima/`, `research/trials/trecentounesima.csv`. A schermo al massimo 20 righe. Prima del calcolo la verifica di strategy-researcher chiude le ambiguità.
+
+## Chiusa al cancello 0 (sessione principale, 25 dicembre 2026; verifica in `verifica_trecentounesima.md`)
+**Inconcludente**: 63 monete-settimana tolte (ne servivano 60) in 47 settimane (40), ma nel 2024 le settimane sono **7** e ne servivano 8 (2021: 19, 2022: 9, 2023: 12). «Almeno 8 in ogni anno» si legge con le settimane, il nome che la
+precede nella regola: l'altra lettura (monete-settimana) sarebbe passata di zero, e si sarebbe scelta dopo aver visto i numeri. Nessun rendimento è stato calcolato, nessuna variante conta nel registro.
+Capito: con questa definizione la febbre coreana tocca il lato venduto di F5 una volta ogni tre o quattro settimane, con una moneta sola e il 7% del peso: anche se il motivo fosse vero, F5 cambierebbe pochissimo.
