@@ -121,6 +121,11 @@ def main() -> int:
     for _, r in tab.iterrows():
         print(f"{r['data_lunedi']} {r['fase']:5s} B {r['netto_B']:+.2%} F5 {r['netto_F5']:+.2%} diff {r['differenza_B_meno_F5']:+.2%} copertura {r['copertura_oi_peso_F5']:.1%}")
     print("dal 21 dicembre:", riga_conta if riga_conta else "nessuna settimana finita")
+    try:                                          # l'altra misura del lunedi' (idea 320), a parte: un suo errore non tocca questa
+        from research.miglioramenti.misure_f5 import ombra_fatti_gravi
+        ombra_fatti_gravi.main()
+    except Exception as exc:  # noqa: BLE001
+        print(f"[ombra_fatti_gravi] non riuscita: {type(exc).__name__}: {exc}")
     return 0
 
 
