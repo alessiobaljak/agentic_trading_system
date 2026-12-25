@@ -1,0 +1,10 @@
+ora_utc,prova,variante,parametri,impronta,scala,commit,seme,giorni,annuo,discesa,anni_positivi,t_robusto,sharpe_oltre,prob_battere_spy,prob_differenza_con_sconto,annuo_spese15,annuo_spese0,esito,note
+2026-12-25T22:28:39+00:00,188,V0,"bersaglio H1, cuscinetto 100, 25+25, leva 1",c8402f4ddb78,1 giorno,f578fdbb,1-5,1760,-9.0939,-51.2549,2,-1.5011,-0.5438,0.0005,0.0042,-15.1219,4.0980,non passa,condizioni 000000
+2026-12-25T22:28:39+00:00,188,V1,"bersaglio H3, cuscinetto 100, 25+25, leva 1",cd20349607d2,1 giorno,f578fdbb,1-5,1760,-3.4814,-44.0974,3,-0.5946,-0.2213,0.0105,0.0222,-6.7857,3.5256,solo riportata,condizioni 000000
+2026-12-25T22:28:39+00:00,188,V2,"bersaglio H5, cuscinetto 100, 25+25, leva 1",17c011a6ff0c,1 giorno,f578fdbb,1-5,1760,-2.5495,-38.8436,3,-0.5054,-0.1770,0.0100,0.0275,-5.3146,3.1993,solo riportata,condizioni 000000
+2026-12-25T22:28:39+00:00,188,V3,"bersaglio H1, cuscinetto 25, 25+25, leva 1",73d1e8793cb7,1 giorno,f578fdbb,1-5,1760,-9.9233,-53.9731,1,-1.6744,-0.6001,0.0003,0.0033,-18.0819,9.2561,solo riportata,condizioni 000000
+2026-12-25T22:30:09+00:00,188,V0 semi 6-10,controllo di fragilita',,,f578fdbb,6-10,1760,-9.1796,-52.3148,,,,,,,,solo riportata,
+2026-12-25T22:30:09+00:00,188,V0 semi 11-15,controllo di fragilita',,,f578fdbb,11-15,1760,-6.1024,-46.6977,,,,,,,,solo riportata,
+2026-12-25T22:30:09+00:00,188,V0 semi 16-20,controllo di fragilita',,,f578fdbb,16-20,1760,-6.9542,-44.9358,,,,,,,,solo riportata,
+2026-12-25T22:30:09+00:00,188,V0 semi 21-25,controllo di fragilita',,,f578fdbb,21-25,1760,-9.1528,-50.6498,,,,,,,,solo riportata,
+2026-12-25T22:30:09+00:00,188,V0 semi 26-30,controllo di fragilita',,,f578fdbb,26-30,1760,-7.8215,-46.5803,,,,,,,,solo riportata,
