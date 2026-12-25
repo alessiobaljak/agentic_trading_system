@@ -119,6 +119,18 @@ parità con la ricerca e nella protezione del 300%, non in un segnale migliore.
   nessuna attesa fissa (decisione del 1° novembre): i numeri vanno al proprietario nel riepilogo del lunedì; si torna a parlare del paper
   solo se B resta sopra F5. Script: `research/miglioramenti/misure_f5/folla_avanti.py`; uscite `folla_avanti.md` e `folla_avanti.csv`.
 
+* **F5 senza le monete segnate contro nei fatti gravi, a tavolino** (idea 320; regole della sessione principale del 25 dicembre 2026, scritte prima del primo lunedì che conta, il **28 dicembre**). Spunto, dichiarato: INIT,
+  segnata «giù» il 17 dicembre, comprata da F5 il 21 e scesa del 32% in cinque giorni; è un caso visto a cose fatte e **non conta**.
+  - **Perché**: il funding basso, che fa comprare F5, a volte viene da chi vende per una notizia grave i cui effetti durano giorni. Contro: i fatti gravi in avanti finora non mostrano niente (35 casi, +0,60%, t 0,22), e nel 2021-2024 le
+    comprate con un attacco, un monitoraggio o una rimozione nei 28 giorni prima sono solo 28 su 5.123 (idea 319), quindi sul passato non si può provare.
+  - **Casi**: ogni lunedì, le comprate di F5 (pesi della ricerca, `paper.json`) segnate «giù» e le vendute segnate «su» in almeno un foglio di `research/notizie/fatti_gravi/` dei 7 giorni prima (dal lunedì prima alla domenica); con due letture
+    diverse vale l'ultima. Una moneta conta una volta a settimana.
+  - **Misura**: il prezzo della moneta dall'apertura del lunedì alla chiusura della domenica (tolta da Binance prima: l'ultimo prezzo), meno la media semplice delle altre monete dello stesso lato non segnate contro. Il vantaggio è quanto era meglio non
+    averla (segno girato per le comprate). Solo prezzi: niente funding né spese.
+  - **Giudizio**: a 40 casi serve un vantaggio medio di almeno +1% a caso, t almeno 2 e almeno il 55% dei casi dalla parte giusta; dai 15 casi si può passare prima con la soglia più alta dei fatti gravi (`soglia_t_anticipata`); a 80 casi senza esito la
+    misura si ferma. Se serve, diventa una prova con regole nuove e il revisore: non cambia F5, né il paper, né i demo.
+  - Script: `research/miglioramenti/misure_f5/ombra_fatti_gravi.py` (lo chiama anche `folla_avanti.py` il lunedì); uscite `ombra_fatti_gravi.md` e `ombra_fatti_gravi_pesi.json`.
+
 ## Domande aperte che non sono mie
 
 * A25: lista completa dei pesi del paper F5 e script di parità di F5 (gate2, domanda 2); A19: prezzi di esecuzione per ordine (gate2,
