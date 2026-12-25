@@ -55,3 +55,11 @@ Regole: `REGOLE_BIS.md`. Risultato di `git status -sb`: albero pulito, quindi il
 
 ## Nota del 25/12/2026, secondo giro (testi di `dati/bilanci2`)
 Controllo 2: 50 su 50. Controllo 1: V0 sotto la soglia nel 2016 (68,8%) secondo il punto 19, che non cambio dopo aver visto il numero. Conto non eseguito; nessun rendimento visto. Esito in `RISULTATI_BIS.md`.
+
+## Terzo giro (25/12/2026): letture nuove per il «Completamento dei dati e risposte», scritte PRIMA di coperture e rendimenti sui dati completi
+30. Prima decisione: l'universo resta quello delle tavole scritte nelle regole, che cominciano ad aprile 2016 (500) e gennaio 2017 (501-1.500). Con i 10-K del 2014 il segnale sarebbe pronto da gennaio 2016, ma senza tavola non c'è universo: prima decisione **29 aprile 2016** (V0, V1, V2), **31 gennaio 2017** (V3). Non costruisco un universo diverso per gennaio-marzo 2016.
+31. Depositi comuni: ogni documento vale per tutte le società che in `depositi.parquet` hanno lo stesso codice di deposito con modulo 10-K; la coppia si cerca per società. Ogni documento conta una volta sola nell'idf; nella soglia del 20° percentile conta una volta sola ogni coppia distinta (documento nuovo, documento precedente).
+32. Rimescolati (integra il punto 27): si permutano i valori fra le righe società-documento con somiglianza dello stesso mese; la soglia usa, per ogni coppia distinta, il primo valore assegnato.
+33. 10 documenti del 2014: a caso (seme 2014) fra tutti i documenti del 2014 ordinati per codice; criteri del punto 21.
+34. Il conto (scritto in `bis_prova.py` prima di eseguirlo): ribilancio alla chiusura di ogni decisione, poi i valori seguono i prezzi; il rendimento del giorno comprende le spese del ribilancio fatto a quella chiusura; le spese dell'acquisto iniziale pesano sul primo giorno. SPY con 0,01% sull'acquisto iniziale sul primo giorno.
+35. Misura a pesi uguali «dopo»: ogni gamba paga scarto e tassa sui propri cambi di peso (0,02% sulle 100 più scambiate, 0,05% sulle altre); il prestito 3% sulla gamba dei cambiatori. Il t robusto è calcolato sulle differenze giornaliere (20 ritardi). Un mese senza cambiatori: gamba ferma a zero e differenza zero.

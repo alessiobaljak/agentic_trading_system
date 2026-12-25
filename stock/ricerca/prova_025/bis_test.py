@@ -39,3 +39,19 @@ def test_seconda_estrazione_salta_il_rimando():
     pagina = "<p>for details see item 1a. risk factors " + "altro " * 300 + "</p><p>item 1a. risk factors</p><p>" + "rischio " * 300 + "</p><p>item 1b. unresolved staff comments</p>"
     p = EV.voce(EV.testo_a_righe(pagina), "R")
     assert p.startswith("rischio") and "altro" not in p
+
+
+def test_conto_spese_e_prezzi():
+    from stock.ricerca.prova_025 import bis_prova as B
+    P = np.array([[10.0, 10.0], [11.0, 10.0], [11.0, 10.0]]); w = [np.array([0.5, 0.5]), np.array([1.0, 0.0])]; t = [np.array([0.001, 0.001])] * 2
+    r, spese, giro = B.conto(P, np.array([0, 1]), w, t, sec=0.0)
+    primo = (1 - 0.001) * 1.05                                                    # acquisto, poi il primo titolo +10%
+    scambio = 2 * (1 - 0.001) * 0.5                                               # alla seconda decisione: si sposta la metà del secondo titolo
+    assert abs(r[0] - (primo - scambio * 0.001 - 1)) < 1e-12 and abs(r[1]) < 1e-12
+
+
+def test_rimescola_resta_nel_mese():
+    from stock.ricerca.prova_025 import bis_prova as B
+    s = pd.DataFrame({"utc": pd.to_datetime(["2016-01-05 20:00"] * 3 + ["2016-02-05 20:00"] * 2), "cos": [0.1, 0.2, np.nan, 0.3, 0.4]})
+    v = B.rimescola(s, 1)
+    assert sorted(v[:2]) == [0.1, 0.2] and np.isnan(v[2]) and sorted(v[3:]) == [0.3, 0.4]

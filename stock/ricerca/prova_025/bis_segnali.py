@@ -38,13 +38,33 @@ def jaccard(ka, kb, df, N):
     return comuni / tutte if tutte else np.nan
 
 
+def leggi_documenti(p):
+    """Documenti 2014 (bilanci2_2014) e 2015-2024 (bilanci2), una volta ciascuno."""
+    F = sorted(glob.glob(str(DATI / "bilanci2_2014" / "pezzo_*.parquet"))) + sorted(glob.glob(str(DATI / "bilanci2" / "pezzo_*.parquet")))
+    d = pd.concat([x[x.parte == p] for x in (pd.read_parquet(f) for f in F)], ignore_index=True)
+    return d.drop_duplicates("acc").sort_values(["utc", "acc"], kind="stable").reset_index(drop=True)
+
+
+def firmatari(d):
+    """Una riga per società firmataria e documento (depositi comuni). `doc` = posizione del documento."""
+    dep = pd.read_parquet(DATI / "depositi_sec" / "depositi.parquet", columns=["cik", "acc", "form"])
+    dep = dep[(dep.form == "10-K") & dep.acc.isin(set(d.acc))][["cik", "acc"]]
+    base = d[["cik", "acc"]]
+    r = pd.concat([base, dep], ignore_index=True).drop_duplicates(["cik", "acc"])
+    pos = pd.Series(np.arange(len(d)), index=d.acc.to_numpy())
+    r["doc"] = r.acc.map(pos).astype(int)
+    return r.sort_values(["doc", "cik"]).reset_index(drop=True)
+
+
 def parte_somiglianze(p):
-    d = pd.concat([x[x.parte == p] for x in (pd.read_parquet(f) for f in sorted(glob.glob(str(DATI / "bilanci2" / "pezzo_*.parquet"))))], ignore_index=True)
-    d = d.sort_values(["utc", "acc"], kind="stable").reset_index(drop=True)
+    d = leggi_documenti(p)
     parole = [np.frombuffer(b, "uint32") for b in d.parole]; conti = [np.frombuffer(b, "uint32").astype("float64") for b in d.conti]
     voc = np.unique(np.concatenate(parole)); idx = [np.searchsorted(voc, k).astype("int32") for k in parole]
-    cik = d.cik.to_numpy(); t = d.utc.to_numpy().astype("datetime64[ns]"); prec = coppie(cik, t); pieno = d.n.to_numpy() > 0
-    df = np.zeros(len(voc), "int32"); N = 0; dentro = 0; fuori = 0; cos = np.full(len(d), np.nan); jac = np.full(len(d), np.nan)
+    t = d.utc.to_numpy().astype("datetime64[ns]"); pieno = d.n.to_numpy() > 0
+    f = firmatari(d); doc = f.doc.to_numpy(); q = coppie(f.cik.to_numpy(), t[doc]); prec = np.where(q >= 0, doc[np.maximum(q, 0)], -1)
+    di = {}
+    for r, i in enumerate(doc): di.setdefault(int(i), []).append(r)
+    df = np.zeros(len(voc), "int32"); N = 0; dentro = 0; fuori = 0; cos = np.full(len(f), np.nan); jac = np.full(len(f), np.nan)
     for i in range(len(d)):
         while dentro < len(d) and t[dentro] < t[i]:
             if pieno[dentro]: df[idx[dentro]] += 1; N += 1
@@ -52,12 +72,15 @@ def parte_somiglianze(p):
         while fuori < dentro and t[fuori] < t[i] - 365 * GIORNO:
             if pieno[fuori]: df[idx[fuori]] -= 1; N -= 1
             fuori += 1
-        j = prec[i]
-        if j < 0 or not pieno[i] or not pieno[j] or N < 1: continue
-        cos[i] = coseno(idx[i], conti[i], idx[j], conti[j], df, N)
-        if p == "T": jac[i] = jaccard(idx[i], idx[j], df, N)
-    out = d[["cik", "acc", "utc", "n"]].copy(); out["coppia"] = (prec >= 0) & pieno & np.where(prec >= 0, pieno[prec], False); out["cos"] = cos; out["jac"] = jac
-    print(p, "documenti", len(d), "vocaboli", len(voc), "coppie", int(out.coppia.sum()), flush=True); return out
+        fatti = {}
+        for r in di.get(i, []):
+            j = int(prec[r])
+            if j < 0 or not pieno[i] or not pieno[j] or N < 1: continue
+            if j not in fatti: fatti[j] = (coseno(idx[i], conti[i], idx[j], conti[j], df, N), jaccard(idx[i], idx[j], df, N) if p == "T" else np.nan)
+            cos[r], jac[r] = fatti[j]
+    out = f[["cik", "acc"]].copy(); out["utc"] = d.utc.to_numpy()[doc]; out["n"] = d.n.to_numpy()[doc]; out["prec"] = prec
+    out["coppia"] = (prec >= 0) & pieno[doc] & np.where(prec >= 0, pieno[np.maximum(prec, 0)], False); out["cos"] = cos; out["jac"] = jac
+    print(p, "documenti", len(d), "righe società-documento", len(out), "coppie", int(out.coppia.sum()), flush=True); return out
 
 
 def somiglianze():
@@ -67,11 +90,14 @@ def somiglianze():
 
 # ------------------------------------------------------------------ cambiatori
 def cambiatori(s, val):
-    """val = somiglianze (NaN senza coppia), s ordinata per ora. Cambiatore se sotto il 20° percentile delle coppie dei 365 giorni prima (almeno 100)."""
+    """val = somiglianze (NaN senza coppia), s ordinata per ora. Cambiatore se sotto il 20° percentile delle coppie dei 365 giorni prima
+    (almeno 100; ogni coppia distinta di documenti conta una volta, anche se vale per più società)."""
     t = s.utc.to_numpy().astype("datetime64[ns]"); v = np.asarray(val, float); out = np.zeros(len(s), bool); poche = 0
+    primo = ~s.duplicated(["acc", "prec"]).to_numpy() if "prec" in s.columns else np.ones(len(s), bool)
+    base = np.where(primo, v, np.nan)
     for i in np.flatnonzero(~np.isnan(v)):
         a, b = np.searchsorted(t, t[i] - 365 * GIORNO, "left"), np.searchsorted(t, t[i], "left")
-        w = v[a:b]; w = w[~np.isnan(w)]
+        w = base[a:b]; w = w[~np.isnan(w)]
         if len(w) < 100: poche += 1; continue
         out[i] = v[i] < np.quantile(w, 0.2)
     return out, poche
@@ -126,7 +152,7 @@ def controlli():
         if (p, mis) not in C: C[(p, mis)] = cambiatori(S[p], S[p][mis])
     cal = calendario()
     # voce dei rischi trovata, per anno
-    voce = S["R"].groupby(S["R"].utc.dt.year).apply(lambda x: float((x.n > 0).mean()), include_groups=False)
+    voce = S["R"].drop_duplicates("acc").pipe(lambda z: z.groupby(z.utc.dt.year).n.apply(lambda x: float((x > 0).mean())))
     cop, quote, settori, righe = [], [], [], {}
     sic = pd.read_csv(DATI / "p184" / "settori.csv", dtype=str, keep_default_na=False); sic = {int(c): v.zfill(4)[:2] for c, v in zip(sic.cik, sic.sic) if v}
     def divisione(x):
@@ -158,10 +184,10 @@ def controlli():
             righe[f"{v}_mesi_un_settore_oltre_meta"] = f"{int((per_mese > 0.5).sum())} su {len(per_mese)}"
             righe[f"{v}_sic2_massimo"] = {k: round(float(q), 3) for k, q in (due.value_counts().head(3) / len(c)).items()}
             righe[f"{v}_documenti_con_meno_di_100_coppie"] = C[(p, mis)][1]
-    cop = pd.DataFrame(cop); cop.to_csv(RIS / "controllo_copertura.csv", index=False); pd.DataFrame(quote).to_csv(RIS / "controllo_cambiatori_mese.csv", index=False)
-    pd.DataFrame(settori).to_csv(RIS / "controllo_cambiatori_settore.csv", index=False)
-    voce.rename("quota_con_voce").to_csv(RIS / "controllo_voce_rischi.csv")
-    pd.Series(righe, dtype=object).to_json(RIS / "controllo_universo.json", indent=1, force_ascii=False)
+    cop = pd.DataFrame(cop); cop.to_csv(RIS / "controllo_copertura_completi.csv", index=False); pd.DataFrame(quote).to_csv(RIS / "controllo_cambiatori_mese_completi.csv", index=False)
+    pd.DataFrame(settori).to_csv(RIS / "controllo_cambiatori_settore_completi.csv", index=False)
+    voce.rename("quota_con_voce").to_csv(RIS / "controllo_voce_rischi_completi.csv")
+    pd.Series(righe, dtype=object).to_json(RIS / "controllo_universo_completi.json", indent=1, force_ascii=False)
     print(cop.pivot(index="anno", columns="versione", values="peso_con_coppia").round(3).to_string()); print(righe)
 
 

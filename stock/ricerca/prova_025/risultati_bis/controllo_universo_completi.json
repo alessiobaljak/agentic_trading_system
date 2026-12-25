@@ -1,0 +1,44 @@
+{
+ "500":{
+  "righe":51365,
+  "con_societa":0.8842986469,
+  "senza_peso":0,
+  "prima":"2016-04-29",
+  "ultima":"2024-11-29"
+ },
+ "V0_mesi_un_settore_oltre_meta":"61 su 104",
+ "V0_sic2_massimo":{
+  "28":0.128,
+  "73":0.111,
+  "38":0.109
+ },
+ "V0_documenti_con_meno_di_100_coppie":104,
+ "V1_mesi_un_settore_oltre_meta":"66 su 104",
+ "V1_sic2_massimo":{
+  "73":0.155,
+  "28":0.144,
+  "38":0.089
+ },
+ "V1_documenti_con_meno_di_100_coppie":106,
+ "V2_mesi_un_settore_oltre_meta":"1 su 104",
+ "V2_sic2_massimo":{
+  "73":0.122,
+  "28":0.11,
+  "36":0.09
+ },
+ "V2_documenti_con_meno_di_100_coppie":106,
+ "1500":{
+  "righe":91484,
+  "con_societa":0.8070919505,
+  "senza_peso":0,
+  "prima":"2017-01-31",
+  "ultima":"2024-11-29"
+ },
+ "V3_mesi_un_settore_oltre_meta":"72 su 95",
+ "V3_sic2_massimo":{
+  "28":0.132,
+  "73":0.104,
+  "36":0.091
+ },
+ "V3_documenti_con_meno_di_100_coppie":104
+}

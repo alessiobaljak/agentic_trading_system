@@ -1,0 +1,45 @@
+### 0 cik 1048477 2014-02-26 parole 10294 acc 0001193125-14-070025
+INIZIO: an investment in our securities involves a high degree of risk. we operate in a dynamic and rapidly changing industry that involves numerous risks and uncertainties. the risks and uncertainties descri
+FINE: these provisions to prevent changes in the management and control of our company. also, under applicable delaware law, our board of directors may adopt additional anti-takeover measures in the future.
+
+### 1 cik 709283 2014-06-06 parole 7988 acc 0001206774-14-001897
+INIZIO: you should carefully consider the risks described below, together with all of the other information included in this annual report on form 10-k. the risks and uncertainties described below are not the
+FINE: ain contracts with third parties, if we are unable to secure appropriate waivers or amendments to any such contracts. the occurrence of any of the foregoing events could adversely affect our business.
+
+### 2 cik 1039065 2014-08-27 parole 10344 acc 0001047469-14-007228
+INIZIO: set forth below and elsewhere in this report and in other documents we file with the securities and exchange commission are descriptions of the risks and uncertainties that could cause our actual resu
+FINE: lict-free minerals, and we may be unable to obtain conflict-free minerals at competitive prices, which could increase our costs and adversely affect our manufacturing operations and our profitability.
+
+### 3 cik 763901 2014-02-28 parole 10986 acc 0001193125-14-077711
+INIZIO: popular, like other financial institutions, faces a number of risks inherent to our business, financial condition, liquidity, results of operations and capital position. these risks could cause our ac
+FINE: our business, financial condition or results of operations.
+for further information of other risks faced by popular please refer to the management's discussion & analysis section of the annual report.
+
+### 4 cik 1090061 2014-01-24 parole 3736 acc 0001090061-14-000006
+INIZIO: this annual report includes descriptions of our current business, operations, assets and other matters affecting the company as well as “forward-looking statements” as defined by federal securities la
+FINE: nd intentional acts of vandalism. despite any precautions we may take, such problems could result in, among other consequences, interruptions in our business, which could adversely affect our results.
+
+### 5 cik 1362988 2014-02-26 parole 11757 acc 0001362988-14-000003
+INIZIO: risks related to our business
+risks related to our operations
+volatile financial market conditions may adversely impact our liquidity, our access to capital and our cost of capital or our ability to p
+FINE: could cause individuals to perceive investment in our shares to be relatively less attractive than investment in the shares of other corporations, which could adversely affect the value of our shares.
+
+### 6 cik 1400891 2014-02-20 parole 6253 acc 0001400891-14-000004
+INIZIO: risks related to our business
+our results have been in the past, and could be in the future, adversely affected by economic uncertainty or deteriorations in economic conditions
+we derive revenues from
+FINE: f forward-looking statements is illustrative and is not intended to be exhaustive. accordingly, all forward-looking statements should be evaluated with the understanding of their inherent uncertainty.
+
+### 7 cik 1552275 2014-03-14 parole 7971 acc 0001552275-14-000019
+INIZIO: risks related to our business
+suss is our largest customer, and we are dependent on suss for a significant majority of our revenues. therefore, we are indirectly subject to the business risks of suss.
+FINE:  of those particular risks, please see the section of the final prospectus filed with the u.s. securities exchange commission in connection with our ipo on september 21, 2012 captioned "risk factors".
+
+### 8 cik 55785 2014-02-14 parole 3221 acc 0000055785-14-000015
+INIZIO: our business faces many risks and uncertainties that we cannot control. any of the risks discussed below, as well as factors described in other places in this form 10-k, or in our other filings with t
+FINE:  stock who receives shares of the new health care company would generally be treated as receiving a taxable distribution of property in an amount equal to the fair market value of the shares received.
+
+### 9 cik 47518 2014-11-19 parole 3103 acc 0001214659-14-007878
+INIZIO: our business involves risks. the following information about these risks should be considered carefully together with the other information contained herein. the risks described below are not the only
+FINE: verse consequences. any significant breakdown, intrusion, interruption, corruption, or destruction of these systems, as well as any data breaches, could have a material adverse effect on our business.

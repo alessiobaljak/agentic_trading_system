@@ -65,3 +65,5 @@ confronto, e la serie differenza con lo sconto per le versioni provate. È la le
 * Per le prove giornaliere si possono usare anche i prezzi giornalieri pubblici (Yahoo, dal 1993 per SPY); per le prove nuove valgono
   solo i giorni fino al 31 dicembre 2024 (`VAULT.md`).
 * Ogni serie si controlla prima di entrare in una prova (buchi, fusi, feste, frazionamenti, dividendi, società sparite).
+* **Dal 25 dicembre 2026, per le prove nuove con azioni singole**: le barre corrette di Alpaca passano da `correggi()` di `ricerca/rettifiche.py`
+  (80 giorni fra il 2016 e il 2026 in cui Alpaca corregge uno scorporo nel verso sbagliato e inventa un crollo o un balzo).

@@ -37,6 +37,16 @@ def campione():
     r = pd.DataFrame(out); print("uguali al salvato", int((r.n_salvato == r.n_rifatto).sum()), "su", len(r), "non trovate", int((r.n_rifatto == 0).sum()))
 
 
+def campione2014():
+    """10 documenti del 2014 a caso (seme 2014), dal testo salvato."""
+    x = pd.concat([pd.read_parquet(f) for f in sorted(glob.glob(str(DATI / "bilanci_testi_2014" / "testi_*.parquet")))]).drop_duplicates("acc").set_index("acc")
+    random.seed(2014); scelti = random.sample(sorted(x.index), 10); T = []
+    for i, a in enumerate(scelti):
+        r = x.loc[a]; p = V.voce(r.testo, "R"); k, c = S.conta(p)
+        T.append(f"### {i} cik {r.cik} {str(r.utc)[:10]} parole {int(c.sum())} acc {a}\n" + (f"INIZIO: {p[:200]}\nFINE: {p[-200:]}\n" if p else "VOCE NON TROVATA\n"))
+    (RIS / "controllo2_2014_testi.txt").write_text("\n".join(T), encoding="utf-8"); print("documenti 2014", len(x), "\n".join(T))
+
+
 def ore():
     d = documenti(); d = d[d.parte == "T"].sort_values("acc"); random.seed(25); R = []
     for i in random.sample(range(len(d)), 20):
@@ -48,4 +58,4 @@ def ore():
     print("file di errore:", glob.glob(str(DATI / "bilanci2" / "errori_*.csv")))
 
 
-if __name__ == "__main__": {"campione": campione, "ore": ore}[sys.argv[1]]()
+if __name__ == "__main__": {"campione": campione, "campione2014": campione2014, "ore": ore}[sys.argv[1]]()
