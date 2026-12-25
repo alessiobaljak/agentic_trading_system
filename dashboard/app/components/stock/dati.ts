@@ -24,10 +24,20 @@ export interface StatoVix {
   /** la cassa da 10.000 $ della regola: soldi con cui è entrata, quote e prezzo medio */
   cassa?: { cassa?: number; iniziale?: number; nata?: string; fase?: string; quote?: number; prezzo_medio?: number | null; valore?: number } | null;
 }
+/** La notte fra azioni (176) con ordini veri sul secondo conto demo: la scrive la macchina a ogni compito (stock/demo_notte/avvia.py). */
+export interface NotteDemo {
+  aggiornato: string; capitale: number; valore: number; partenza: string; giorni?: Giorni;
+  in_mano?: { dal: string; comprati: number; venduti: number } | null;
+  notti?: { chiusura: string; uscita: string; netto: number; pct: number; titoli: number; lordo?: number | null; aste?: number | null; costo_pb?: number | null }[];
+  quante?: number; buone?: number;
+  /** gli stessi titoli e le stesse notti ai prezzi ufficiali delle aste, contro quello che il demo ha davvero ottenuto (dollari, senza spese) */
+  totale_aste?: number | null; totale_stesse_notti?: number | null;
+}
 export interface Azioni {
   battito?: number; soglia_battito_s?: number; demo?: Demo; demo_giorni?: Giorni;
   allarmi?: Record<string, { ora?: number; testo?: string } | null>;
   strategie?: { vix_premio?: StatoVix };
+  demo_notte?: NotteDemo;
 }
 
 export function useAzioni(): { dati: Azioni | null; arrivato: boolean } {

@@ -49,6 +49,11 @@ export const STRATEGIE_AZIONI: DefAzioni[] = [
     breve: 'Secondo demo', nome: 'Più strategie a leva 2 sul secondo conto demo',
     descrizione: 'Le strategie 20, 50, 88 e 96 insieme (la 56 è stata tolta il 23 dicembre 2026), 10.000 $ ciascuna a leva 2 (fino a 20.000 $ investiti, prestito finto al 6,75% l\'anno). Ordini veri sul secondo conto demo di Alpaca, un giro al giorno alle 15:33 di New York: soldi finti, prezzi veri.',
   },
+  {
+    ...base, ramo: 'azioni_demo176', pagina: 'demo176', linea: '176-notte', numero: 176, tipo: 'demo', colore: 'var(--serie-14)', nelGrafico: false,
+    breve: '176 demo', nome: '176 · La notte fra azioni sul conto demo',
+    descrizione: 'La notte fra azioni con il modello, con ordini veri sul secondo conto demo di Alpaca: una parte da 10.000 $ finti, 25 azioni comprate e 25 vendute allo scoperto poco prima della chiusura, chiuse poco dopo l\'apertura. Il conto demo non esegue gli ordini d\'asta: qui si paga lo scarto fra chi compra e chi vende, che la strategia con le aste vere non paga.',
+  },
   paper('13', '13-notte', 13, 'Notte', 'La notte fra azioni', 1, 'Ogni sera 50 azioni comprate e 50 vendute in pari all\'asta di chiusura, chiuse all\'apertura del giorno dopo.'),
   paper('13x2', '13-notte-L2', 13, 'Notte ×2', 'La notte fra azioni, a leva 2', 1, 'Come la 13, con guadagni, perdite e costi per 2.', false),
   paper('20', '20-vigilia', 20, 'Feste', 'Le feste di borsa', 3, 'Tiene lo SPY dai 5 giorni di borsa prima di una festa ai 5 dopo; contanti il resto del tempo.'),
@@ -139,6 +144,12 @@ function primoDemo(def: DefAzioni, a: Azioni | null, arrivato: boolean, adesso: 
     { arrivato, aggiornato: quando, inCorso: !!demo.mercato_aperto });
 }
 
+/** La notte fra azioni sul secondo demo: il valore della sua parte dopo ogni notte. */
+function notteDemo(def: DefAzioni, a: Azioni | null, arrivato: boolean, adesso: number): DatiAzioni {
+  const n = a?.demo_notte;
+  return componi(def, n?.giorni ?? {}, null, n?.capitale ?? 10_000, adesso, { arrivato });
+}
+
 /** Il secondo demo: la somma delle parti ancora aperte, a ogni giro. */
 function secondoDemo(def: DefAzioni, d: DatiDemo2, adesso: number): DatiAzioni {
   const giorni: Giorni = {};
@@ -160,6 +171,7 @@ export function useStrategieAzioni(adesso: number): TutteLeAzioni {
   const demo2 = useSecondoDemo();
   const di = useMemo(() => Object.fromEntries(STRATEGIE_AZIONI.map((def) => {
     if (def.pagina === 'demo1') return [def.ramo, primoDemo(def, dati, arrivato, adesso)];
+    if (def.pagina === 'demo176') return [def.ramo, notteDemo(def, dati, arrivato, adesso)];
     if (def.pagina === 'demo2') return [def.ramo, secondoDemo(def, demo2, adesso)];
     const l = FILE.linee[def.linea];
     return [def.ramo, componi(def, l?.giorni ?? {}, null, 10_000, adesso, { arrivato: true, linea: l })];

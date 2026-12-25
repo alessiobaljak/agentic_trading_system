@@ -23,7 +23,7 @@ function Scheda({ def, d, tutte, adesso }: { def: DefAzioni; d: DatiAzioni; tutt
   if (!d.dr.stato) {
     return (
       <SchedaSenzaNumeri nome={def.nome} colore={def.colore} tipo={def.tipo} descrizione={def.descrizione}
-        testo={!d.dr.arrivato ? 'Lettura in corso…' : def.tipo === 'demo' ? 'Nessun dato ancora dal servizio sulla macchina.'
+        testo={!d.dr.arrivato ? 'Lettura in corso…' : def.pagina === 'demo176' ? 'Parte dopo l\'installazione sulla macchina: qui compare la prima notte finita.' : def.tipo === 'demo' ? 'Nessun dato ancora dal servizio sulla macchina.'
           : 'In attesa del primo giorno di calcolo.'} />
     );
   }
@@ -33,19 +33,23 @@ function Scheda({ def, d, tutte, adesso }: { def: DefAzioni; d: DatiAzioni; tutt
   const aperte = tutte.demo2.parti.filter((p) => !p.chiusa || p.dentro);
   const demo1 = def.pagina === 'demo1';
   const demo2 = def.pagina === 'demo2';
+  const notte = def.pagina === 'demo176' ? tutte.azioni?.demo_notte : undefined;
   return (
     <SchedaBase
       nome={def.nome} colore={def.colore} tipo={def.tipo} descrizione={def.descrizione} linkDettagli={`#azioni/dettagli/${def.pagina}`}
       unita="$" metriche={d.metriche} adesso={adesso} etichettaOggi={d.etichettaOggi}
-      aggiornatoTesto={demo1 ? undefined : demo2 ? `ultimo giro ${giornoBreve(d.ultimo)}` : `calcolata fino al ${giornoBreve(d.ultimo)}`}
+      aggiornatoTesto={demo1 ? undefined : demo2 ? `ultimo giro ${giornoBreve(d.ultimo)}` : notte ? `ultima notte ${giornoBreve(d.ultimo)}` : `calcolata fino al ${giornoBreve(d.ultimo)}`}
       posizioni={demo1 ? <span><b>{v?.quote_attuali ? `${v.quote_attuali.toLocaleString('it-IT')} quote di SPY` : 'In contanti'}</b></span>
         : demo2 ? <span><b>{aperte.filter((p) => p.dentro).length} strategie su {aperte.length} investite</b></span>
+        : notte ? <span><b>{notte.in_mano ? `${notte.in_mano.comprati} azioni comprate e ${notte.in_mano.venduti} vendute` : 'In contanti'}</b></span>
           : <span><b>{inParole(d.linea?.posizioni ?? {}).replace(/^./, (x) => x.toUpperCase())}</b></span>}
       ultimoRibilancio={demo1 ? (v?.ora ? { etichetta: 'Ultima decisione', testo: `${oraItaliana(v.ora)}${v.giorno_segnale ? ` (${v.acceso ? 'dentro' : 'fuori'})` : ''}` } : null)
         : demo2 ? { etichetta: 'Prossimo giro', testo: giornoBreve(tutte.demo2.prossimo_giro.slice(0, 10)) }
           : cambio ? { etichetta: 'Ultimo cambio', testo: `${giornoBreve(cambio.giorno)} (${inParole(cambio.dopo)})` } : null}
       partenza={<>Partita con <b>{soldi(capitale, '$', 0)}</b>{def.tipo === 'paper' ? ' virtuali' : ''}{d.linea ? ` il ${giornoBreve(d.linea.partenza)}` : ''}</>}
       righeExtra={<>
+        {notte && <span>Notti in guadagno: {notte.buone ?? 0} su {notte.quante ?? 0}</span>}
+        {notte?.totale_aste != null && <span>Alle aste vere, stesse notti: {soldi(notte.totale_aste, '$')} invece di {soldi(notte.totale_stesse_notti, '$')}</span>}
         {demo2 && aperte.map((p) => (
           <span key={p.chiave}>{p.numero} · {p.nome}: <span className={cls(p.guadagno_pct)} style={{ fontWeight: 650 }}>{p.guadagno_pct == null ? '—' : pct(p.guadagno_pct / 100)}</span> {p.dentro ? `(${p.simbolo})` : '(fuori)'}</span>
         ))}

@@ -10,7 +10,7 @@ export default function StatoAzioni() {
   const avvisi: AvvisoStato[] = Object.entries(dati?.allarmi ?? {})
     .filter(([, a]) => a && a.testo)
     .map(([k, a]) => ({
-      chiave: k, titolo: k === 'demo2' ? 'Secondo demo' : 'Servizio delle azioni',
+      chiave: k, titolo: k === 'demo2' ? 'Secondo demo' : k === 'demo_notte' ? 'Notte fra azioni' : 'Servizio delle azioni',
       dettaglio: `${a!.testo}${a!.ora ? ` (${durataFa(adesso, a!.ora)})` : ''}`,
     }));
   if (dati?.demo?.bloccato) avvisi.push({ chiave: 'bloccato', titolo: 'Conto demo bloccato', dettaglio: 'Alpaca dice che il conto non può operare' });

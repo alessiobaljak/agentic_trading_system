@@ -9,6 +9,7 @@ import Profitto, { SceltaPeriodo } from '../dettagli/Profitto';
 import RisultatoGiorni from '../dettagli/RisultatoGiorni';
 import { PassatoInNumeri } from './Archivio';
 import ContoDemo from './ContoDemo';
+import type { NotteDemo } from './dati';
 import { AvvisoGiro, ContoSecondoDemo, StrategieDentro } from './SecondoDemo';
 import { PASSATO, STRATEGIE_AZIONI, defAzioni, inParole, useStrategieAzioni, type LineaPaper } from './elenco';
 
@@ -23,6 +24,7 @@ const ALTRA_VERSIONE = ['60', '60x2', '61', '61veloce', '13x2'];
 
 const PASSATO_INFO: Record<string, string> = {
   demo1: 'Prima della partenza sul demo: la regola rifatta sui prezzi veri dello SPY, spese comprese, fino all\'11 dicembre 2026.',
+  demo176: 'Prima della partenza: la strategia rifatta sui prezzi veri delle aste, fino all\'11 dicembre 2026. Il demo compra e vende a mercato: è normale che renda meno.',
   demo2: 'Prima della partenza: le quattro strategie insieme rifatte sui prezzi veri, a leva 2, con le spese e il prestito al 6,75% l\'anno, fino all\'11 dicembre 2026.',
 };
 
@@ -49,6 +51,21 @@ function UltimoCambio({ l }: { l: LineaPaper }) {
           <Riquadro nome="Cambi dalla partenza" valore={l.cambi.length} />
         </div>
       )}
+    </Pannello>
+  );
+}
+
+function NottiDemo({ dati }: { dati: NotteDemo }) {
+  const ultime = [...(dati.notti ?? [])].reverse().slice(0, 10);
+  return (
+    <Pannello titolo="Le ultime notti" destra={<>in guadagno <b>{dati.buone ?? 0} su {dati.quante ?? 0}</b></>}
+      info="«Alle aste»: gli stessi titoli e le stesse quantità ai prezzi ufficiali delle aste di chiusura e di apertura. La differenza è quello che costano gli ordini a mercato del conto demo. Senza le spese.">
+      <div className="cr-riquadri">
+        {ultime.map((n) => (
+          <Riquadro key={n.chiusura} nome={`Uscita ${giornoBreve(n.uscita)}`} valore={pct(n.pct / 100)} cls={classe(n.pct / 100)}
+            info={`${n.titoli} titoli. In dollari ${soldi(n.lordo, '$')}${n.aste == null ? '' : `, alle aste ${soldi(n.aste, '$')}`}.`} />
+        ))}
+      </div>
     </Pannello>
   );
 }
@@ -139,6 +156,7 @@ export default function Dettagli({ pagina, onPagina }: { pagina: string | undefi
       )}
       {l && <UltimoCambio l={l} />}
 
+      {def.pagina === 'demo176' && tutte.azioni?.demo_notte?.notti?.length ? <NottiDemo dati={tutte.azioni.demo_notte} /> : null}
       {demo2 && <StrategieDentro dati={tutte.demo2} />}
       {demo1 && <ContoDemo dati={tutte.azioni} />}
       {demo2 && <ContoSecondoDemo dati={tutte.demo2} />}
