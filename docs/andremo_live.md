@@ -1709,3 +1709,4 @@ risalgono.
 * 24 dicembre, 12:17: giro a posto (52 articoli da 19 fonti su 25), nessun allarme sui conti demo, test verdi; nessun annuncio nuovo di chiusura.
 * 24 dicembre, 16:17: giro a posto (62 articoli da 21 fonti su 25), nessun allarme sui conti demo, test verdi; nessun annuncio nuovo di chiusura.
 * 24 dicembre, 20:17: giro a posto (40 articoli da 21 fonti su 25), nessun allarme sui conti demo, test verdi; scout: 4 idee (313-316), stime basse, nessuna prova oggi.
+* 25 dicembre, 00:17: giro a posto (13 articoli nuovi da 21 fonti su 25), nessun allarme sui conti demo; nessun annuncio nuovo di chiusura.
