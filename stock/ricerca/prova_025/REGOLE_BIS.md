@@ -63,3 +63,13 @@ Una volta sola, dopo il PASS scritto di backtest-auditor, per la V0 con lo stess
 ## Stima e tempo (stime, non misure)
 Guadagno sopra la base: +0,7 punti l'anno. Probabilità di passare tutta la lettura: **0,07**. La cesta pesata per scambi può staccarsi dallo SPY di diversi punti in un anno per ragioni che col testo non c'entrano.
 Tempo: scarico già in corso; controlli 20 minuti, somiglianze 20, conto 20, rimescolati 20 (circa un'ora e mezza).
+
+## Completamento dei dati e risposte (25/12/2026, dopo i controlli e prima di ogni rendimento)
+Scritto dalla sessione principale. Il controllo 1 si è fermato: nel 2016 la coppia dei rischi copre il 68,8% del peso (chiesto 70%). Nessun rendimento è stato calcolato né visto. **Le soglie, il segnale, la cesta, le 4 versioni e l'esame non cambiano.** Cambiano solo i dati di partenza, che erano incompleti:
+* si aggiungono i 10-K depositati nel **2014** (2.110 documenti, stessa estrazione, in `dati/bilanci2_2014` e `dati/bilanci_testi_2014`): senza di loro chi aveva depositato nel 2014 non aveva il documento precedente fino al 2016 inoltrato (10,4% del peso nel 2016);
+* un deposito comune a più società vale per **tutte** le società che lo hanno firmato (elenco in `dati/depositi_sec/depositi.parquet`), non per una sola.
+Risposte alle domande dell'esecutore:
+1. Vale la lettura severa: almeno il 70% del peso con una coppia **di voci dei rischi**, in ogni anno.
+2. Il 2016 conta come un anno intero nella soglia. Con i 10-K del 2014 la prima decisione utile si sposta indietro: è l'ultima seduta di gennaio 2016, o il primo mese dopo in cui le regole scritte permettono il segnale; si riporta quale.
+3. Se la V0 supera il controllo si calcola tutto come scritto. Se non lo supera, la V0 è chiusa come non misurabile e si calcolano solo V1 e V2, come misura: non possono sostituirla né andare dal revisore.
+I controlli 1 e 4 si rifanno sui dati completi. Il controllo 2 si completa con 10 documenti del 2014 a caso (seme 2014), almeno 9 giusti.

@@ -1,0 +1,15 @@
+# Prova 187 bis: punti a più letture e scelta fatta (scritti il 25/12/2026, prima di ogni calcolo della 187 bis; nessun rendimento né segnale mai guardato)
+
+Vale `AMBIGUITA.md` per tutto ciò che `REGOLE_BIS.md` non cambia. Numeri 1-30 di quel file; qui quelli nuovi o cambiati.
+
+1. Testi: `dati/bilanci2` (parole) e `dati/bilanci_testi` (solo per il controllo 2). Filtro del 25% sulle voci 1 di `bilanci2` (punto 4 invariato).
+2. Gemelli: le 20 società col coseno più alto fra quelle dell'universo del mese che hanno un testo (la società stessa esclusa), a pari merito il numero più basso. Ogni società con testo ne ha 20, anche con somiglianze basse. Sostituisce i punti 5, 6, 7.
+3. «Meno di 5 gemelli hanno il dato quel giorno»: V0, serve il movimento di oggi di almeno 5 gemelli **e** il rendimento a 21 sedute di almeno 5; se manca uno dei due, tutte e quattro le colonne sono 0. «Avere il dato» = avere una riga nella tavola quel giorno (movimento) o le due chiusure (rendimento). Mensili: almeno 5 gemelli col rendimento sulla finestra della versione.
+4. Quarta colonna: media dei 20 coseni della lista (anche dei gemelli senza dato quel giorno); 0 se manca il segnale.
+5. Controllo 1: «segnale» = la società ha testo e il punto 3 vale quel giorno (per le righe delle tavole). Le soglie restano sulle due tavole di ogni anno (punto 22); l'universo mensile si riporta e non ferma, come fissato nel punto 22.
+6. Controllo 2: 50 documenti fra tutti i 25.246 (in ordine di `acc`, `sample(50, random_state=1872)`); la voce si rifà dal testo salvato con `estrai_voci.voce(testo, "B")`. Voce non trovata = non giusto (punto 23). «Giusto»: le prime 200 lettere sono l'inizio della descrizione dell'attività (subito dopo il titolo della voce 1) e le ultime 200 la sua fine, non tagliata a metà del discorso e senza i rischi o le proprietà.
+7. Controllo 3: AAPL MSFT AMZN INTC NKE TSLA NVDA NFLX JPM V UNH PFE XOM WMT HD KO DIS BA CAT DAL; primi 5 dei 20, lista a fine dicembre 2019; sensata con almeno 3 legami riconoscibili di attività.
+8. Controllo 4: fra le coppie (società, gemello) con tutti e due i codici, quota con lo stesso codice a due cifre, contro la stessa quota fra tutte le coppie; almeno 3 volte sia in partenza sia in completo.
+9. Correlazione col settore (punto 21): contro la media del rendimento (o movimento di oggi) delle altre società dello stesso codice nell'universo del mese del giorno. V0: si riporta per `gem_oggi` e per il rendimento a 21 sedute. V3: contro la media del settore, e anche contro il segnale della base di settore.
+10. Misura accanto di V0 (settore): «gemelli» = tutte le altre società dello stesso codice a due cifre nella lista del mese (senza tetto, anche senza testo); stesse formule; quarta colonna = media dei coseni di testo fra la società e quelle del settore che hanno testo (0 se la società non ha testo). Stessi 5 semi, stesso conto. Non è una versione: fuori dall'esame, dallo sconto e dal registro come versione (si registra come misura).
+11. Rimescolati: sulle quattro colonne di V0 (punto 30 invariato).

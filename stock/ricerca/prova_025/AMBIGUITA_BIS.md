@@ -52,3 +52,6 @@ Regole: `REGOLE_BIS.md`. Risultato di `git status -sb`: albero pulito, quindi il
   controllo 3 superato (20 ore uguali su 20; non dipende dall'estrazione). Controlli 1 e 4 non eseguiti; coperture di peso e cambiatori non visti.
 * I testi nuovi sono in `dati/bilanci2` (testo ripulito in `dati/bilanci_testi`, estrazione `ricerca/estrai_voci.py`). Il controllo 2 si ripete sugli stessi 50 documenti (seme 25),
   letti dal testo salvato, con gli stessi criteri del punto 21. Somiglianze calcolate sui testi vecchi: cancellate.
+
+## Nota del 25/12/2026, secondo giro (testi di `dati/bilanci2`)
+Controllo 2: 50 su 50. Controllo 1: V0 sotto la soglia nel 2016 (68,8%) secondo il punto 19, che non cambio dopo aver visto il numero. Conto non eseguito; nessun rendimento visto. Esito in `RISULTATI_BIS.md`.
