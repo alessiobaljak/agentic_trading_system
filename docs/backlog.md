@@ -1104,6 +1104,14 @@ alla settimana dopo), C446 (la conferma in dashboard ricontrolla), i test della 
 * con le chiavi del secondo demo mancanti nessun allarme (resto di C416).
 **La data**: il 4 gennaio 2027 è un lunedì; per comprare quel lunedì tutto va acceso entro domenica 3 gennaio sera, altrimenti il primo acquisto è l'11.
 
+### P61. Conto vero: quello che resta dopo le tre revisioni del 25 dicembre 2026 (`reviews/reports/2026-12-25-conto-vero-medi.md`)
+Con F5 il codice è pronto: resta la revisione finale del commit da approvare. Non fatti, con il motivo:
+* **C461** (Medio, solo se si accende il riavvio da solo): la guardia deve scrivere lo stato prima di riavviare, riavviare solo un servizio attivo, e l'interruttore deve stare in `/etc/trading-ops/`. Oggi è spento.
+* **C457** (Basso): un ordine tolto dal libro da Binance durante un blocco non conta come «non finito» (meglio confrontare posizioni e obiettivi); dopo uno stop con ripartenza il riconto può riportare il massimo di
+  prima (verso prudente). **C462** (Basso): mentre l'agente esegue una richiesta lunga la guardia non gira, l'avviso può tardare fino a 25 minuti.
+* **Prove da fare dopo il riavvio**: la guardia con un fermo vero del bot; la chiave di GitHub «rifiutata per permesso» (`connectivity.yml` a mano); sul demo «solo riduzione» sotto i 5 USDT e quota degli ordini limite eseguiti al 300%.
+* Voci chiuse: 14 del primo avvio, 180, 181, C281, C283, C311, C312, C352, C353, C371, C372, C373, C449, C450, C452, C454, C455, C458-C460. Aperto Alto 54 (ii) e C456 finché il proprietario non fa i passi 2 e 3 della sua lista.
+
 ### P60. Le candele orarie di 17 monete mancavano fino al 24 dicembre 2026
 La verifica della prova 299 ha scaricato 272 file orari che mancavano (17 monete, 2021-2024). Prima le ore di 77 monete-settimana di F5 (0,54% del peso) non c'erano e lo stop di conto le leggeva dalle giornaliere.
 Con i file completi il conto di F5 cambia dello 0,08% alla fine e fino a 5 punti in un giorno (`programma7/RISULTATI_TRECENTESIMA.md`): nessun verdetto dipende da questo, ma i confronti «identico alla base salvata» delle

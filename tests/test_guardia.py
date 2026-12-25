@@ -159,3 +159,8 @@ def test_la_guardia_rotta_non_ferma_l_agente(monkeypatch, capsys):
 def test_stato_illeggibile_vale_vuoto(tmp_path):
     (tmp_path / "s.json").write_text("{")
     assert len(_controlla(tmp_path, T0, eta=700)[0]) == 1 and "fermo" in json.loads((tmp_path / "s.json").read_text())
+
+
+def test_c463_l_indirizzo_del_servizio_non_esce_dalle_risposte():
+    assert "abc-123" not in ops_agent.redact("SEGNALE_DI_VITA_URL=https://servizio.invalid/abc-123\naltro")
+    assert "servizio non raggiunto" in ops_agent.redact("[segnale_di_vita] servizio non raggiunto (Timeout)")

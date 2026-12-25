@@ -66,8 +66,9 @@ TIMEOUT_S = float(os.getenv("OPS_TIMEOUT_S", "900"))
 # anche se il commit viene poi rimosso.
 # I nomi che dicono «qui c'e' un segreto». `private_key` (e quindi `private_key_id`) dal
 # 27 novembre 2026: sono i nomi del file di servizio di Firebase (audit del 26 novembre,
-# problema salute-5).
-_NOMI_SEGRETI = r"api[_-]?key|secret|token|password|passwd|credential|private[_-]?key"
+# problema salute-5). `segnale_di_vita` dal 25 dicembre 2026: l'indirizzo del servizio
+# che avvisa se il bot si ferma e' un segreto (revisione del conto vero, C463).
+_NOMI_SEGRETI = r"api[_-]?key|secret|token|password|passwd|credential|private[_-]?key|segnale_di_vita"
 SECRET_RE = re.compile(
     r"(?i)("
     # NOME=valore e NOME: valore. La ricerca parte solo dall'inizio di una parola (il

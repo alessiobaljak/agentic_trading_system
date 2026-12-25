@@ -84,8 +84,8 @@ La sessione non può: niente accesso a Binance, a Firebase e alla macchina.
       almeno 500 USDT (confermato il 13 dicembre); sotto, serve lui. «Tieni fermo» nella dashboard lo impedisce. Dopo il pulsante «Chiudi tutto» serve il suo «Riparti» in due passi;
    i. **niente stop per singola moneta, e la protezione vive nel bot**: proteggono lo stop sul conto e il pulsante, finché il bot gira. Se la
       macchina si spegne o il bot si blocca resta solo la liquidazione: un messaggio al telefono entro dieci minuti (dal 25 dicembre la guardia
-      sulla macchina; per la macchina spenta serve il servizio esterno, passo del proprietario). Il riavvio da solo dopo venti minuti di blocco è
-      pronto e spento (proposta: accenderlo); se Binance blocca l'indirizzo della macchina, in quel tempo
+      sulla macchina; per la macchina spenta serve il servizio esterno, passo del proprietario). Il riavvio da solo dopo venti minuti di blocco c'è
+      ma è spento, e non si accende prima di altre correzioni (C461); se Binance blocca l'indirizzo della macchina, in quel tempo
       resta solo la liquidazione. Proposta: sì;
    j. **ordini**: limite per un'ora, poi a mercato; una chiusura intera sotto il minimo di Binance parte con «solo riduzione», le altre variazioni
       sotto il minimo si saltano. Proposta: sì;
