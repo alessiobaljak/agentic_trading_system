@@ -11,6 +11,8 @@ import numpy as np, pandas as pd
 DATI = Path(__file__).parent / "dati"; ELENCO = Path(__file__).with_name("rettifiche_sbagliate.csv")
 MOSSA, FATTORE = 0.2, 0.1                                                                       # logaritmi: mossa corretta oltre il 20%, correzione oltre il 10%
 A_MANO = [("BHVN", "2022-10-04", "comprata in contanti a 148,50 $; dal giorno dopo il simbolo è di un'altra società"),
+          ("OPLN", "2019-06-28", "KAR Auction Services: scorporo di IAA, non corretto (-60%)"), ("KAR", "2019-06-28", "lo stesso titolo con il simbolo di allora"),
+          ("PPLI", "2020-07-01", "IAC: separazione di Match, non corretta con il simbolo di oggi (con IAC è corretta)"),
           ("UHAL", "2022-11-10", "nove azioni UHAL.B per ogni UHAL, non corrette")]
 
 

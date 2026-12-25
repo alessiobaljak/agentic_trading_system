@@ -1590,13 +1590,13 @@
   },
   {
    "numero": 25,
-   "nome": "Cambi nel testo dei bilanci",
-   "esito": "—",
-   "perche": "F (dati troppo grandi)",
+   "nome": "500 titoli grandi senza chi riscrive di più il bilancio annuale (rifatta come 25 bis)",
+   "esito": "no",
+   "perche": "E (15,1% contro 14,7% dello SPY, ma scende di più e fa peggio della stessa cesta senza esclusioni)",
    "motivi": [
     {
-     "lettera": "F",
-     "frase": "Non misurabile"
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
     }
    ],
    "con_numeri": false,
@@ -1621,7 +1621,7 @@
     "2025": null,
     "2026": null
    },
-   "parola_2025_26": null,
+   "parola_2025_26": "non aperto",
    "promossa": false,
    "chiuso": null,
    "capitale": {

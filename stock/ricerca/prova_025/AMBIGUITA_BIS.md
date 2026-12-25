@@ -63,3 +63,6 @@ Controllo 2: 50 su 50. Controllo 1: V0 sotto la soglia nel 2016 (68,8%) secondo 
 33. 10 documenti del 2014: a caso (seme 2014) fra tutti i documenti del 2014 ordinati per codice; criteri del punto 21.
 34. Il conto (scritto in `bis_prova.py` prima di eseguirlo): ribilancio alla chiusura di ogni decisione, poi i valori seguono i prezzi; il rendimento del giorno comprende le spese del ribilancio fatto a quella chiusura; le spese dell'acquisto iniziale pesano sul primo giorno. SPY con 0,01% sull'acquisto iniziale sul primo giorno.
 35. Misura a pesi uguali «dopo»: ogni gamba paga scarto e tassa sui propri cambi di peso (0,02% sulle 100 più scambiate, 0,05% sulle altre); il prestito 3% sulla gamba dei cambiatori. Il t robusto è calcolato sulle differenze giornaliere (20 ritardi). Un mese senza cambiatori: gamba ferma a zero e differenza zero.
+
+## Correzione dei dati (25/12/2026, dopo il primo conto; non è una lettura delle regole né una variante)
+Indicata dalla sessione principale: asta oltre il 20% dalla barra sostituita con la barra rettificata, poi `rettifiche.correggi(P, mercato=SPY)` sulla tavola finale dei prezzi. Pesi (chiusure grezze), segnale, regole ed esame invariati. Numeri di prima in `risultati_bis/prima_della_correzione/`.

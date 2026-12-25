@@ -3,9 +3,26 @@
 ## Riepilogo
 * Sui dati completati i controlli passano e il conto è stato eseguito. **La V0 (fissata) non passa nessuna delle tre condizioni** e i rimescolati dicono che la sua differenza con la base non si distingue dal caso.
 * Secondo l'esame scritto prima: **non promettente**. La credibilità non è giudicata qui.
-* V0: 15,1% l'anno contro 15,7% della base e 14,7% dello SPY (maggio 2016 - dicembre 2024); discesa -35,8% contro -36,5% e -33,8%.
-* Nei prezzi ci sono probabili errori (scorpori non rettificati, un'asta sbagliata): segnalati sotto, non corretti.
+* V0: 15,1% l'anno contro 15,8% della base e 14,7% dello SPY (maggio 2016 - dicembre 2024); discesa -35,8% contro -36,4% e -33,8%.
+* Numeri con i **prezzi corretti** (scorpori rettificati al contrario e aste sbagliate); quelli di prima sono accanto, qui sotto. L'esito non cambia.
 * Il primo giro si era fermato al controllo 1 (in fondo, conservato).
+
+## Prezzi corretti e prezzi di prima
+| Misura | V0 | V1 | V2 | V3 |
+|---|---|---|---|---|
+| Annuo % | 15,13 (prima 15,05) | 16,40 (prima 16,31) | 14,73 (prima 14,64) | 8,68 (prima 8,60) |
+| Base % | 15,79 (prima 15,71) | 15,79 (prima 15,71) | 15,79 (prima 15,71) | 8,69 (prima 8,60) |
+| Discesa % | -35,83 (prima -35,84) | -35,92 (prima -35,93) | -35,19 (prima -35,20) | -43,25 (prima -43,25) |
+| Contro SPY, punti | 0,42 (prima 0,35) | 1,69 (prima 1,60) | 0,03 (prima -0,06) | -5,87 (prima -5,95) |
+| Contro base, punti | -0,66 (prima -0,66) | 0,61 (prima 0,59) | -1,06 (prima -1,07) | -0,01 (prima -0,00) |
+| t robusto | 2,17 (prima 2,16) | 2,32 (prima 2,31) | 2,15 (prima 2,14) | 1,10 (prima 1,09) |
+| Battere SPY, Sharpe | 0,40 (prima 0,40) | 0,46 (prima 0,46) | 0,40 (prima 0,39) | 0,18 (prima 0,17) |
+| Battere SPY, differenza | 0,28 (prima 0,27) | 0,47 (prima 0,45) | 0,22 (prima 0,21) | 0,01 (prima 0,01) |
+| Battere base, Sharpe | 0,47 (prima 0,47) | 0,53 (prima 0,53) | 0,46 (prima 0,46) | 0,50 (prima 0,50) |
+| Battere base, differenza | 0,003 (prima 0,003) | 0,569 (prima 0,559) | 0,001 (prima 0,001) | 0,053 (prima 0,057) |
+
+Rimescolati: passano 0 su 20 (prima 0); differenza vera -0,66 (prima -0,66); 95° percentile 0,22 (prima 0,20); uguali o sopra la vera 9 (prima 9).
+Giorni dell'elenco delle correzioni che toccano titoli in cesta (primi 500): **V0 7, base 8**; valevano **0,066 e 0,068 punti l'anno** (peso alla decisione × differenza del rendimento del giorno; `risultati_bis/giorni_corretti_in_cesta.csv`). I risultati di prima sono in `risultati_bis/prima_della_correzione/`.
 
 ## La prova come è scritta, e scala di tempo
 Segnale, versioni e controlli sono citati nel primo esito, in fondo. Cesta, esame e completamento:
@@ -67,7 +84,7 @@ Controllo 2: 50 su 50 (2015-2024) e **10 su 10** (2014, seme 2014). Controllo 3:
 In V0, V1 e V3 l'industria manifatturiera fa oltre la metà dei cambiatori.
 
 ## Varianti provate
-4 (V0-V3), nessuna aggiunta; registro `varianti_bis.csv` (le 4 righe «non calcolata» del primo giro restano).
+4 (V0-V3), nessuna aggiunta; registro `varianti_bis.csv` (restano le righe di prima: 4 «non calcolata» e 4 con i prezzi non corretti; le 4 nuove hanno la nota «prezzi corretti»).
 
 ## Risultati
 ### Condizioni della V0
@@ -75,16 +92,16 @@ In V0, V1 e V3 l'industria manifatturiera fa oltre la metà dei cambiatori.
 |---|---|---|
 | 1. Più dello SPY con discesa non peggiore | 15,1 contro 14,7; discesa -35,8 contro -33,8 | **non passa** (la discesa) |
 | 2. Più della base, positiva in 6 anni su 9, t almeno 2 | -0,66 punti l'anno; 4 anni su 9; t -1,23 | **non passa** |
-| 3. Probabilità almeno 0,80, due numeri contro SPY e due contro base | SPY 0,40 e 0,27; base 0,47 e 0,003 | **non passa** |
+| 3. Probabilità almeno 0,80, due numeri contro SPY e due contro base | SPY 0,40 e 0,28; base 0,47 e 0,003 | **non passa** |
 
 ### Rimescolati (20, semi 2500-2519)
 | Misura sui 20 rimescolati | Valore |
 |---|---|
 | Volte che passano le condizioni 1-3 (al massimo 1) | 0 |
 | Differenza vera V0 − base, punti l'anno | -0,66 |
-| 95° percentile delle rimescolate | 0,20 |
-| Media delle rimescolate | -0,66 |
-| Minima / massima | -1,83 / 0,62 |
+| 95° percentile delle rimescolate | 0,22 |
+| Media delle rimescolate | -0,65 |
+| Minima / massima | -1,83 / 0,63 |
 | Rimescolate uguali o sopra la vera | 9 su 20 |
 | La prova vale | no |
 
@@ -92,26 +109,26 @@ In V0, V1 e V3 l'industria manifatturiera fa oltre la metà dei cambiatori.
 | Misura | V0 | V1 | V2 | V3 |
 |---|---|---|---|---|
 | Dal | 2016-05-02 | 2016-05-02 | 2016-05-02 | 2017-02-01 |
-| Rendimento annuo % | 15,1 | 16,3 | 14,6 | 8,6 |
-| Base annuo % | 15,7 | 15,7 | 15,7 | 8,6 |
+| Rendimento annuo % | 15,1 | 16,4 | 14,7 | 8,7 |
+| Base annuo % | 15,8 | 15,8 | 15,8 | 8,7 |
 | SPY stessi giorni annuo % | 14,7 | 14,7 | 14,7 | 14,6 |
-| Discesa peggiore % (conto / base / SPY) | -35,8 / -36,5 / -33,8 | -35,9 / -36,5 / -33,8 | -35,2 / -36,5 / -33,8 | -43,3 / -43,2 / -33,8 |
-| Contro SPY, punti l'anno | 0,35 | 1,60 | -0,06 | -5,95 |
-| Contro base, punti l'anno | -0,66 | 0,59 | -1,07 | -0,00 |
+| Discesa peggiore % (conto / base / SPY) | -35,8 / -36,4 / -33,8 | -35,9 / -36,4 / -33,8 | -35,2 / -36,4 / -33,8 | -43,3 / -43,2 / -33,8 |
+| Contro SPY, punti l'anno | 0,42 | 1,69 | 0,03 | -5,87 |
+| Contro base, punti l'anno | -0,66 | 0,61 | -1,06 | -0,01 |
 | Anni positivi | 7 su 9 | 7 su 9 | 7 su 9 | 6 su 8 |
 | Anni sopra la base / sopra SPY | 4 / 4 su 9 | 6 / 5 su 9 | 5 / 5 su 9 | 3 / 0 su 8 |
-| t robusto (oltre i contanti) | 2,16 | 2,31 | 2,14 | 1,09 |
-| t robusto della differenza con la base / con SPY | -1,23 / 0,48 | 1,71 / 1,05 | -1,59 / 0,30 | -0,10 / -1,35 |
-| Probabilità di battere SPY: Sharpe sopra / serie differenza | 0,40 / 0,27 | 0,46 / 0,45 | 0,39 / 0,21 | 0,17 / 0,01 |
-| Probabilità di battere la base: Sharpe sopra / serie differenza | 0,47 / 0,003 | 0,53 / 0,559 | 0,46 / 0,001 | 0,50 / 0,057 |
+| t robusto (oltre i contanti) | 2,17 | 2,32 | 2,15 | 1,10 |
+| t robusto della differenza con la base / con SPY | -1,23 / 0,52 | 1,75 / 1,09 | -1,57 / 0,34 | -0,13 / -1,33 |
+| Probabilità di battere SPY: Sharpe sopra / serie differenza | 0,40 / 0,28 | 0,46 / 0,47 | 0,40 / 0,22 | 0,18 / 0,01 |
+| Probabilità di battere la base: Sharpe sopra / serie differenza | 0,47 / 0,003 | 0,53 / 0,569 | 0,46 / 0,001 | 0,50 / 0,053 |
 | Spese annue % (conto / base) | 0,066 / 0,059 | 0,065 / 0,059 | 0,067 / 0,059 | 0,219 / 0,211 |
 | Scambiato a ogni ribilancio % (conto / base) | 13,1 / 11,5 | 12,9 / 11,5 | 13,3 / 11,5 | 35,1 / 33,7 |
-| Scarto zero: annuo % / contro base / contro SPY | 15,1 / -0,65 / 0,42 | 16,4 / 0,60 / 1,68 | 14,7 / -1,06 / 0,01 | 8,8 / 0,01 / -5,72 |
+| Scarto zero: annuo % / contro base / contro SPY | 15,2 / -0,65 / 0,50 | 16,5 / 0,61 / 1,77 | 14,8 / -1,05 / 0,10 | 8,9 / 0,00 / -5,64 |
 | Peso delle uscite, medio / massimo % | 0,035 / 0,35 | 0,040 / 0,48 | 0,046 / 0,47 | 0,111 / 0,76 |
 | Esame intero contro SPY | no | no | no | no |
-| Motivi | anni non positivi 2018,2022; t robusto 2.16 sotto 3 | anni non positivi 2018,2022; t robusto 2.31 sotto 3 | anni non positivi 2018,2022; t robusto 2.14 sotto 3 | anni non positivi 2018,2022; t robusto 1.09 sotto 3; probabilita' con lo sconto per 4 versioni 0.73 sotto 0,80 |
+| Motivi | anni non positivi 2018,2022; t robusto 2.17 sotto 3 | anni non positivi 2018,2022; t robusto 2.32 sotto 3 | anni non positivi 2018,2022; t robusto 2.15 sotto 3 | anni non positivi 2018,2022; t robusto 1.10 sotto 3; probabilita' con lo sconto per 4 versioni 0.74 sotto 0,80 |
 
-La «probabilità con sconto» dell'esame intero (Sharpe sopra zero, non sopra lo SPY) è 0,93, 0,95, 0,93, 0,73.
+La «probabilità con sconto» dell'esame intero (Sharpe sopra zero, non sopra lo SPY) è 0,93, 0,95, 0,93, 0,74.
 
 ### Anni
 
@@ -119,13 +136,13 @@ La «probabilità con sconto» dell'esame intero (Sharpe sopra zero, non sopra l
 
 | Anno | Conto % | Base % | SPY % | Conto − base | Conto − SPY |
 |---|---|---|---|---|---|
-| 2016 | 9,1 | 9,7 | 10,1 | -0,67 | -1,01 |
-| 2017 | 23,5 | 22,9 | 21,7 | 0,57 | 1,77 |
-| 2018 | -6,2 | -7,1 | -5,0 | 0,86 | -1,28 |
-| 2019 | 33,3 | 33,4 | 31,1 | -0,09 | 2,21 |
-| 2020 | 41,7 | 37,5 | 18,5 | 4,21 | 23,25 |
+| 2016 | 9,2 | 9,9 | 10,1 | -0,64 | -0,87 |
+| 2017 | 23,6 | 23,1 | 21,7 | 0,46 | 1,82 |
+| 2018 | -6,2 | -7,0 | -5,0 | 0,87 | -1,21 |
+| 2019 | 33,5 | 33,5 | 31,1 | -0,07 | 2,32 |
+| 2020 | 42,0 | 37,8 | 18,5 | 4,26 | 23,57 |
 | 2021 | 18,0 | 20,5 | 28,6 | -2,55 | -10,64 |
-| 2022 | -29,4 | -29,6 | -18,2 | 0,27 | -11,18 |
+| 2022 | -29,3 | -29,6 | -18,2 | 0,27 | -11,17 |
 | 2023 | 38,8 | 43,2 | 26,2 | -4,36 | 12,65 |
 | 2024 | 22,0 | 26,7 | 24,9 | -4,75 | -2,91 |
 
@@ -133,13 +150,13 @@ La «probabilità con sconto» dell'esame intero (Sharpe sopra zero, non sopra l
 
 | Anno | Conto % | Base % | SPY % | Conto − base | Conto − SPY |
 |---|---|---|---|---|---|
-| 2016 | 9,6 | 9,7 | 10,1 | -0,11 | -0,46 |
-| 2017 | 23,4 | 22,9 | 21,7 | 0,45 | 1,65 |
-| 2018 | -7,2 | -7,1 | -5,0 | -0,11 | -2,25 |
-| 2019 | 33,7 | 33,4 | 31,1 | 0,22 | 2,52 |
-| 2020 | 38,8 | 37,5 | 18,5 | 1,35 | 20,39 |
+| 2016 | 9,8 | 9,9 | 10,1 | -0,08 | -0,30 |
+| 2017 | 23,6 | 23,1 | 21,7 | 0,47 | 1,82 |
+| 2018 | -7,2 | -7,0 | -5,0 | -0,10 | -2,19 |
+| 2019 | 33,8 | 33,5 | 31,1 | 0,23 | 2,62 |
+| 2020 | 39,2 | 37,8 | 18,5 | 1,40 | 20,71 |
 | 2021 | 21,5 | 20,5 | 28,6 | 1,00 | -7,08 |
-| 2022 | -28,4 | -29,6 | -18,2 | 1,20 | -10,24 |
+| 2022 | -28,4 | -29,6 | -18,2 | 1,20 | -10,23 |
 | 2023 | 43,1 | 43,2 | 26,2 | -0,11 | 16,89 |
 | 2024 | 27,6 | 26,7 | 24,9 | 0,90 | 2,74 |
 
@@ -147,13 +164,13 @@ La «probabilità con sconto» dell'esame intero (Sharpe sopra zero, non sopra l
 
 | Anno | Conto % | Base % | SPY % | Conto − base | Conto − SPY |
 |---|---|---|---|---|---|
-| 2016 | 9,7 | 9,7 | 10,1 | 0,02 | -0,33 |
-| 2017 | 24,7 | 22,9 | 21,7 | 1,74 | 2,94 |
-| 2018 | -6,9 | -7,1 | -5,0 | 0,21 | -1,93 |
-| 2019 | 33,2 | 33,4 | 31,1 | -0,21 | 2,08 |
-| 2020 | 29,7 | 37,5 | 18,5 | -7,80 | 11,24 |
+| 2016 | 9,9 | 9,9 | 10,1 | 0,04 | -0,18 |
+| 2017 | 24,9 | 23,1 | 21,7 | 1,77 | 3,13 |
+| 2018 | -6,8 | -7,0 | -5,0 | 0,22 | -1,86 |
+| 2019 | 33,3 | 33,5 | 31,1 | -0,20 | 2,19 |
+| 2020 | 30,0 | 37,8 | 18,5 | -7,76 | 11,56 |
 | 2021 | 18,4 | 20,5 | 28,6 | -2,14 | -10,23 |
-| 2022 | -29,1 | -29,6 | -18,2 | 0,57 | -10,88 |
+| 2022 | -29,0 | -29,6 | -18,2 | 0,57 | -10,87 |
 | 2023 | 39,2 | 43,2 | 26,2 | -4,01 | 13,00 |
 | 2024 | 26,9 | 26,7 | 24,9 | 0,14 | 1,99 |
 
@@ -161,56 +178,57 @@ La «probabilità con sconto» dell'esame intero (Sharpe sopra zero, non sopra l
 
 | Anno | Conto % | Base % | SPY % | Conto − base | Conto − SPY |
 |---|---|---|---|---|---|
-| 2017 | 16,0 | 16,3 | 19,6 | -0,32 | -3,60 |
-| 2018 | -11,6 | -12,4 | -5,0 | 0,73 | -6,66 |
+| 2017 | 16,4 | 16,7 | 19,6 | -0,28 | -3,22 |
+| 2018 | -11,6 | -12,2 | -5,0 | 0,64 | -6,65 |
 | 2019 | 29,2 | 30,4 | 31,1 | -1,18 | -1,95 |
-| 2020 | 15,3 | 15,3 | 18,5 | -0,04 | -3,20 |
+| 2020 | 15,2 | 15,2 | 18,5 | -0,05 | -3,26 |
 | 2021 | 17,5 | 16,8 | 28,6 | 0,75 | -11,09 |
-| 2022 | -19,1 | -19,4 | -18,2 | 0,28 | -0,96 |
+| 2022 | -18,9 | -19,2 | -18,2 | 0,30 | -0,73 |
 | 2023 | 20,4 | 20,7 | 26,2 | -0,33 | -5,82 |
 | 2024 | 10,0 | 10,3 | 24,9 | -0,34 | -14,91 |
 
 ### Misura a pesi uguali (non si sceglie niente)
 | Segnale | Spese | Non cambiatori − cambiatori, punti l'anno | t robusto | Mesi positivi % | Cambiatori da soli % l'anno | contro universo pari | contro SPY | Discesa cambiatori % |
 |---|---|---|---|---|---|---|---|---|
-| V0 | prima | 1,44 | 0,91 | 51,0 | 10,4 | -1,36 | -4,31 | -36,7 |
-| V0 | dopo | -1,97 | -1,25 | 39,4 | 10,2 | -1,36 | -4,31 | -36,7 |
-| V1 | prima | 0,83 | 0,44 | 49,0 | 10,7 | -1,09 | -4,04 | -40,1 |
-| V1 | dopo | -2,60 | -1,38 | 40,4 | 10,4 | -1,09 | -4,04 | -40,1 |
-| V2 | prima | -1,28 | -0,56 | 49,0 | 12,2 | 0,46 | -2,48 | -39,1 |
-| V2 | dopo | -4,71 | -2,05 | 41,3 | 12,0 | 0,46 | -2,48 | -39,1 |
-| V3 | prima | 2,41 | 1,52 | 58,9 | 6,7 | -2,47 | -7,82 | -42,7 |
-| V3 | dopo | -1,12 | -0,71 | 49,5 | 6,5 | -2,47 | -7,82 | -42,7 |
+| V0 | prima | 1,46 | 0,92 | 50,0 | 10,5 | -1,38 | -4,19 | -36,7 |
+| V0 | dopo | -1,96 | -1,24 | 38,5 | 10,3 | -1,38 | -4,19 | -36,7 |
+| V1 | prima | 0,97 | 0,52 | 50,0 | 10,7 | -1,23 | -4,04 | -40,1 |
+| V1 | dopo | -2,46 | -1,31 | 40,4 | 10,4 | -1,23 | -4,04 | -40,1 |
+| V2 | prima | -1,14 | -0,50 | 50,0 | 12,2 | 0,33 | -2,48 | -39,1 |
+| V2 | dopo | -4,56 | -1,99 | 41,3 | 12,0 | 0,33 | -2,48 | -39,1 |
+| V3 | prima | 2,40 | 1,52 | 57,9 | 6,8 | -2,47 | -7,75 | -42,7 |
+| V3 | dopo | -1,13 | -0,72 | 49,5 | 6,5 | -2,47 | -7,75 | -42,7 |
 
 | Anno (somma dei mesi, prima / dopo) | V0 | V1 | V2 | V3 |
 |---|---|---|---|---|
-| 2016 | -5,4 / -7,5 | 1,5 / -0,7 | -3,2 / -5,2 | — / — |
-| 2017 | 0,7 / -2,8 | -3,7 / -7,2 | 3,0 / -0,5 | 0,0 / -3,3 |
-| 2018 | 1,5 / -1,8 | -6,7 / -10,0 | -4,0 / -7,3 | 9,5 / 5,9 |
-| 2019 | -1,8 / -5,2 | -1,2 / -4,2 | 4,6 / 1,4 | -3,5 / -6,7 |
-| 2020 | 12,9 / 8,7 | 5,9 / 2,1 | -8,8 / -11,4 | 6,5 / 1,8 |
+| 2016 | -5,0 / -7,1 | 2,0 / -0,3 | -2,7 / -4,8 | — / — |
+| 2017 | -0,1 / -3,6 | -3,4 / -6,9 | 3,3 / -0,2 | 0,2 / -3,1 |
+| 2018 | 1,6 / -1,7 | -6,6 / -9,9 | -3,9 / -7,2 | 9,0 / 5,5 |
+| 2019 | -1,6 / -5,1 | -1,0 / -4,0 | 4,8 / 1,5 | -3,5 / -6,7 |
+| 2020 | 13,1 / 8,8 | 6,1 / 2,2 | -8,6 / -11,2 | 6,4 / 1,8 |
 | 2021 | -6,0 / -9,2 | 1,3 / -2,5 | -7,9 / -11,6 | 8,0 / 4,3 |
-| 2022 | 3,8 / 0,6 | 12,2 / 8,4 | 8,8 / 5,2 | 0,1 / -3,1 |
+| 2022 | 3,9 / 0,7 | 12,2 / 8,5 | 8,8 / 5,2 | 0,3 / -2,9 |
 | 2023 | 0,0 / -3,7 | -5,4 / -8,7 | -9,6 / -12,2 | -1,2 / -4,5 |
 | 2024 | 7,2 / 3,8 | 3,4 / -0,0 | 4,2 / 1,0 | -0,0 / -3,5 |
 
 «Dopo» = scarto e tassa sulle due gambe e prestito 3% sui cambiatori.
 
 ## Variante migliore e sensibilità
-Fra le quattro la V1 (testo intero, coseno) è la sola sopra la base (0,59 punti l'anno, t 1,71, 6 anni su 9); non passa comunque (discesa peggiore dello SPY, probabilità 0,46 e 0,45) e non può sostituire la V0. Le vicine non la confermano: stessa parte con Jaccard (V2) -1,07; rischi (V0) -0,66; altri titoli (V3) -0,00.
+Fra le quattro la V1 (testo intero, coseno) è la sola sopra la base (0,61 punti l'anno, t 1,75, 6 anni su 9); non passa comunque (discesa peggiore dello SPY, probabilità 0,46 e 0,47) e non può sostituire la V0. Le vicine non la confermano: stessa parte con Jaccard (V2) -1,06; rischi (V0) -0,66; altri titoli (V3) -0,01.
 
-## Anomalie e possibili errori di motore o dati (segnalati, non corretti né aggirati)
-1. **Scorpori e cambi di società non rettificati** nelle barre Alpaca «all»: in un giorno RTX 3/4/2020 −71%, FNF 2/10/2017 −78%, CNX 29/11/2017 −90%, DLPH 5/12/2017 −82%, BHVN 4/10/2022 −95% (simbolo passato a una società nuova). Non ho verificato uno per uno con una seconda fonte. Toccano conto e base insieme; contro lo SPY pesano in negativo.
-2. **Asta di chiusura sbagliata**: SABR 20/3/2020 asta 0,50 $ contro barra 3,31 $ (poi +630% il giorno dopo). Tocca la V3 nel giorno del suo minimo del 2020. Aste lontane oltre il 20% dalla barra su titoli in cesta: 3 nei 500, 7 nei 501-1.500; oltre il 5%: 1758 giorni-titolo su 5598654.
-3. Peso sommato (peso di base × rendimento) dei 112 giorni-titolo oltre il 60% (errori e movimenti veri insieme): −0,3 punti in tutto sui 500, +2,4 sui 501-1.500 (quasi tutto rimbalzi che si annullano) (`risultati_bis/rendimenti_estremi.csv`). Le distanze della V0 dalle soglie sono molto più grandi (stima, non ricalcolata senza gli errori).
-4. Senza asta: 2,3% dei giorni-titolo (usata la barra).
-5. Il legame simbolo-società lascia scoperta una parte del peso (Meta, seconde classi, stranieri): restano nella cesta come non cambiatori.
+## Anomalie e possibili errori di motore o dati
+1. **Scorpori rettificati al contrario** nelle barre Alpaca (confermati dalla sessione principale su RTX, FNF, DLPH, CNX): corretti con `ricerca/rettifiche.py` (`correggi`, mercato = SPY), 39 giorni nella tavola dei prezzi.
+2. **Aste oltre il 20% dalla barra** (fra cui SABR 20/3/2020): sostituite con la barra rettificata, 33 giorni-titolo dal 2016 su tutti i titoli.
+3. **Sospetti della stessa famiglia, non corretti**: fra i 87 giorni oltre il 40% dei titoli in cesta nei primi 500, **OPLN 28/6/2019 (−59,7%, grezzo uguale)** e **PPLI 1/7/2020 (−67,0%, grezzo uguale)** sembrano scorpori non rettificati affatto (KAR che scorpora IAA; IAC che separa Match: lo dico per conoscenza mia, non verificato con una seconda fonte). Pesano circa 0,1% di cesta l'uno. Gli scorpori non rettificati che muovono meno del 40% non compaiono in questo elenco. Elenco intero: `risultati_bis/rendimenti_oltre_40.csv`.
+4. La correzione rende quel giorno uguale al mercato: il valore vero delle azioni ricevute non c'è nei dati.
+5. Senza asta: 2,3% dei giorni-titolo (usata la barra).
+6. Il legame simbolo-società lascia scoperta una parte del peso (Meta, seconde classi, stranieri): restano nella cesta come non cambiatori.
 
 ## Varianti non previste che proporrei
 Nessuna.
 
 ## Domande aperte
-1. Gli scorpori non rettificati nelle barre Alpaca toccano anche le altre prove delle azioni che usano la stessa rettifica? Da controllare da chi possiede i caricatori.
+1. OPLN 28/6/2019 e PPLI 1/7/2020 vanno aggiunti all'elenco comune delle correzioni (e cercati altri scorpori non rettificati affatto)? Lo decide chi possiede `rettifiche.py`.
 
 ## Letture delle regole
 `AMBIGUITA_BIS.md`, punti 1-35, ciascuno scritto prima dei numeri a cui si applica.
@@ -340,4 +358,3 @@ Nessuna.
 
 ### Letture delle regole
 Tutte in `AMBIGUITA_BIS.md` (29 punti, scritti prima di coperture e rendimenti).
-

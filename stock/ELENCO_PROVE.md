@@ -43,7 +43,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 22 | Dati dei bilanci (utili, qualità, riacquisti) | no | B | peggio |
 | 23 | Riacquisti di azioni proprie, dati puliti | no | D | peggio |
 | 24 | Acquisti dei dirigenti | — | F (dati bloccati) | — |
-| 25 | Cambi nel testo dei bilanci | — | F (dati troppo grandi) | — |
+| 25 | 500 titoli grandi senza chi riscrive di più il bilancio annuale (rifatta come 25 bis) | no | E (15,1% contro 14,7% dello SPY, ma scende di più e fa peggio della stessa cesta senza esclusioni) | non aperto |
 | 26 | Ora e giorno dei comunicati degli utili | no | B | peggio |
 | 27 | Allarmi nei documenti delle società | no | B | non misurabile |
 | 28 | 102 strategie fra paesi, obbligazioni e oro | no | E | meglio della borsa |

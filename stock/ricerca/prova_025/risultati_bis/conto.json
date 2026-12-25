@@ -2,14 +2,15 @@
  "giorni_titolo": 5598654,
  "senza_asta": 127858,
  "asta_lontana_oltre_5pc": 1758,
+ "aste_oltre_20pc_sostituite_dal_2016_04": 33,
  "rimescolati_passano": 0,
  "rimescolati_c1": 0,
  "rimescolati_c2": 0,
  "rimescolati_c3": 0,
- "differenza_vera": -0.006591932474500517,
- "percentile95_rimescolati": 0.0020094063450689344,
- "rimescolati_media": -0.0065738927930211076,
+ "differenza_vera": -0.006604988476633489,
+ "percentile95_rimescolati": 0.002162275818499496,
+ "rimescolati_media": -0.006482606655664502,
  "rimescolati_sopra_la_vera": 9,
  "prova_vale": false,
- "rendimenti_giornalieri_oltre_60pc": 112
+ "rendimenti_oltre_40pc_500": 87
 }

@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 import numpy as np, pandas as pd
 from stock.ricerca import dati_comuni as dc, vault
+from stock.ricerca.rettifiche import correggi
 from stock.ricerca.contanti import contanti_giornalieri
 from stock.ricerca.prova_001 import esame as E
 from stock.ricerca.prova_025 import bis_segnali as S
@@ -15,7 +16,7 @@ SEMI = range(2500, 2520)
 
 
 # ------------------------------------------------------------------ prezzi
-def prezzi():
+def prezzi(correzione=True):
     """Chiusura d'asta x (rettificata / non rettificata) della stessa barra; senza asta la chiusura rettificata; poi ultimo prezzo noto."""
     cal = S.calendario(); U = sorted(set().union(*(pd.read_parquet(DATI / f"{f}.parquet", columns=["sim"]).sim.unique() for f in S.TAVOLE.values())))
     def m(agg):
@@ -26,8 +27,13 @@ def prezzi():
     assert a.g.max() <= vault.FINE_SVILUPPO and cal.max() <= vault.FINE_SVILUPPO
     CH = a[a.ch > 0].pivot(index="g", columns="sim", values="ch").reindex(index=cal, columns=U).astype("float64")
     P = (CH * A / R).where(CH.notna(), A).where(A.notna())
+    fuori = ((CH / R - 1).abs() > 0.2) & A.notna()
+    if correzione:                                                                  # correzione comune dei dati (25/12/2026), non una variante
+        P = P.where(~fuori, A)                                                      # asta oltre il 20% dalla barra: vale la barra rettificata
+        P = correggi(P, mercato=spy_serie(cal).pct_change(fill_method=None))
     ok = A.notna() & (cal >= "2016-04-29")[:, None]; lontane = ((CH / R - 1).abs() > 0.05) & ok
-    info = {"giorni_titolo": int(ok.sum().sum()), "senza_asta": int((ok & CH.isna()).sum().sum()), "asta_lontana_oltre_5pc": int(lontane.sum().sum())}
+    info = {"giorni_titolo": int(ok.sum().sum()), "senza_asta": int((ok & CH.isna()).sum().sum()), "asta_lontana_oltre_5pc": int(lontane.sum().sum()),
+            "aste_oltre_20pc_sostituite_dal_2016_04": int((fuori & ok).sum().sum()) if correzione else 0}
     return cal, P, info
 
 
@@ -207,7 +213,7 @@ def main():
         for y, a, b, c in zip(per_anno(x[v]).index, per_anno(x[v]), per_anno(base[v]), per_anno(spy_v[v])): A.append(dict(versione=v, anno=y, conto=a, base=b, spy=c, contro_base=a - b, contro_spy=a - c))
     pd.DataFrame(A).to_csv(RIS / "anni.csv", index=False)
     for v, r in ris.items():
-        registra(v, r, r["giorni"], ("passa le condizioni 1-3" if r["passa"] else "non passa") if v == "V0" else "riportata (non sostituisce la V0)", f"c1={r['c1']} c2={r['c2']} c3={r['c3']}")
+        registra(v, r, r["giorni"], ("passa le condizioni 1-3" if r["passa"] else "non passa") if v == "V0" else "riportata (non sostituisce la V0)", f"prezzi corretti; c1={r['c1']} c2={r['c2']} c3={r['c3']}")
     # misura a pesi uguali
     M, Ma, Mm = [], [], []
     for v, (p, m, u) in S.VERSIONI.items():
@@ -234,16 +240,17 @@ def main():
     info.update(rimescolati_passano=int(L.passa.sum()), rimescolati_c1=int(L.c1.sum()), rimescolati_c2=int(L.c2.sum()), rimescolati_c3=int(L.c3.sum()), differenza_vera=ris["V0"]["differenza_base"],
                 percentile95_rimescolati=p95, rimescolati_media=float(L.differenza_base.mean()), rimescolati_sopra_la_vera=int((L.differenza_base >= ris["V0"]["differenza_base"]).sum()),
                 prova_vale=bool(L.passa.sum() <= 1 and ris["V0"]["differenza_base"] > p95))
-    # controllo dei prezzi: rendimenti estremi dei titoli in cesta
-    R = P[U["500"].sims + [s for s in U["1500"].sims if s not in set(U["500"].sims)]].ffill(); E_ = []
-    for u, o in U.items():
-        for k, ix in enumerate(o.righe):
-            a, b = o.dec[k], o.dec[k + 1] if k + 1 < len(o.dec) else len(cal) - 1
-            m = R[o.Z.sim.iloc[ix].tolist()].iloc[a:b + 1].pct_change(fill_method=None)
-            for c in m.columns[(m.abs() > 0.6).any()]:
-                for g, q in m[c][m[c].abs() > 0.6].items(): E_.append(dict(universo=u, sim=c, g=str(g.date()), rendimento=float(q), peso_base=float(B[u][0][k][o.sims.index(c)])))
-    E_ = pd.DataFrame(E_).drop_duplicates(["universo", "sim", "g"]); E_.to_csv(RIS / "rendimenti_estremi.csv", index=False)
-    info["rendimenti_giornalieri_oltre_60pc"] = len(E_)
+    # controllo dei prezzi: giorni oltre il 40% fra i titoli in cesta nei primi 500, con la mossa grezza accanto
+    o = U["500"]; R = P[o.sims].ffill(); m = R.pct_change(fill_method=None)
+    raw = pd.concat([pd.read_parquet(f) for f in sorted(glob.glob(str(D / "barre" / "raw_*.parquet")))]).drop_duplicates(["g", "sim"]).pivot(index="g", columns="sim", values="c").reindex(index=cal, columns=o.sims)
+    rg = raw / raw.ffill().shift(1) - 1; E_ = []
+    for k, ix in enumerate(o.righe):
+        a, b = o.dec[k], o.dec[k + 1] if k + 1 < len(o.dec) else len(cal) - 1
+        x = m[o.Z.sim.iloc[ix].tolist()].iloc[a + 1:b + 1]
+        for c in x.columns[(x.abs() > 0.4).any()]:
+            for g, q in x[c][x[c].abs() > 0.4].items(): E_.append(dict(sim=c, g=str(g.date()), rendimento_usato=float(q), mossa_grezza=float(rg.at[g, c]), peso_base=float(B["500"][0][k][o.sims.index(c)])))
+    E_ = pd.DataFrame(E_).drop_duplicates(["sim", "g"]).sort_values(["g", "sim"]); E_.to_csv(RIS / "rendimenti_oltre_40.csv", index=False)
+    info["rendimenti_oltre_40pc_500"] = len(E_)
     (RIS / "conto.json").write_text(json.dumps(info, indent=1, ensure_ascii=False), encoding="utf-8")
     t = pd.DataFrame(ris.values()).set_index("versione")[["annuo", "discesa", "differenza_spy", "differenza_base", "anni_positivi", "t_robusto", "prob_sharpe_spy", "prob_differenza_spy", "prob_sharpe_base", "prob_differenza_base", "c1", "c2", "c3"]]
     print(t.T.to_string()); print(info)
