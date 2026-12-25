@@ -382,16 +382,19 @@ def test_c451_binance_che_non_risponde_dopo_la_ripresa_non_chiude_niente(tmp_pat
     """Sonda W1: dieci giri di rete giù non contano come giri storti."""
     import requests
     d2, _, finto = _copia_cambiata(tmp_path, monkeypatch, lambda s: None)
-    vero, giu = finto.__class__.__call__, [True]
+    vero, giu, letture = finto.__class__.__call__, [True], [0]
 
     def chiamata(self, metodo, url, headers=None, timeout=None):
-        if giu[0] and "/fapi/v2/account" in url:
-            raise requests.ConnectionError("rete giù")
+        if "/fapi/v2/account" in url:
+            letture[0] += 1
+            if giu[0] and letture[0] > 1:                       # la prima, quella della ripresa, riesce
+                raise requests.ConnectionError("rete giù")
         return vero(self, metodo, url, headers, timeout)
     monkeypatch.setattr(finto.__class__, "__call__", chiamata)
     t = F._giorno(F.M1 + 2, 10)
     for k in range(10):
         d2.tick(t + 61 * k)
+    assert d2.carica()["ripreso_dalla_copia"]["da_provare"] and not d2.carica().get("fermo")
     giu[0] = False
     d2.tick(t + 61 * 11)
     assert not d2.carica().get("fermo") and finto.posizioni["AUSDT"] > 0 > finto.posizioni["BUSDT"]
@@ -407,7 +410,7 @@ def test_c451_senza_un_ribilancio_a_meta_la_decisione_non_si_rifa(tmp_path, monk
 
 # ---- C454: una copia con l'ora del controllo nel futuro ----
 def test_c454_lo_stop_si_controlla_subito_dopo_la_ripresa(tmp_path, monkeypatch):
-    d2, _, finto = _copia_cambiata(tmp_path, monkeypatch, lambda s: s.update(ultimo_controllo_stop=9e9))
+    d2, _, finto = _copia_cambiata(tmp_path, monkeypatch, lambda s: s.update(ultimo_controllo_stop=9e9, ultima_valutazione=F._giorno(F.M1 + 2, 10) - 60))
     finto.equity, finto.non_realizzato = "600", -400.0
     d2.tick(F._giorno(F.M1 + 2, 10))
     assert d2.carica()["fermo"]["motivo"].startswith("stop sul conto") and finto.posizioni == VUOTO
@@ -432,3 +435,29 @@ def test_dopo_lo_stop_si_riparte_da_500_in_su(tmp_path, monkeypatch, resta, ripa
     assert bool(st.get("fermo")) is not riparte
     if not riparte:
         assert "sotto il minimo di 500" in fb.get_rtdb("/conto_vero/allarmi/riparti")["testo"] and st["fermo"]["ripartenza_da_sola_rifiutata"]
+
+
+# ---- C455: il riconto dello stop non ferma mai pulsante e stop ----
+def test_c455_un_periodo_storto_non_ferma_lo_stop(tmp_path, monkeypatch):
+    d, _, finto = F._acceso_al_primo_lunedi(tmp_path, monkeypatch, equity="1000", minimo=False)
+    st = d.carica()
+    st["stop_da_ricontare"] = {"massimo": 1000.0}
+    d.salva(st)
+    finto.equity, finto.non_realizzato = "600", -400.0
+    d.tick(F._giorno(F.M1 + 2, 10))
+    assert d.carica()["fermo"]["motivo"].startswith("stop sul conto") and finto.posizioni == VUOTO
+
+
+# ---- C459: le pagine piene dei redditi ----
+@pytest.mark.parametrize("righe,letture", [(2500, 1), (12000, 2)])
+def test_c459_pagine_piene_dei_redditi_tutte_contate_una_volta(tmp_path, monkeypatch, righe, letture):
+    """Più di 1.000 righe per pagina, e più di dieci pagine: il resto alla lettura dopo, senza saltare niente."""
+    d, _, finto = F._acceso_al_primo_lunedi(tmp_path, monkeypatch, equity="1000", minimo=False)
+    t = F._giorno(F.M1 + 2, 10)
+    d.tick(t)
+    finto.entrate += [F._riga_t("FUNDING_FEE", 0.01, t + 10 + 3 * k) for k in range(righe)]
+    finto.equity = f"{1000 + righe / 100:.2f}"
+    for k in range(letture):
+        assert (d.carica()["redditi"]["somma"] < righe / 100 - 1e-6)
+        d.tick(t + 3 * righe + 200 + 61 * k)
+    assert d.carica()["redditi"]["somma"] == pytest.approx(righe / 100)

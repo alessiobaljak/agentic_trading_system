@@ -91,23 +91,35 @@ def test_il_paper6_va_nel_file_della_dashboard_solo_se_cambia(tmp_path):
     assert "firebase_client" not in (RADICE / "scripts" / "pubblica_paper6.py").read_text(encoding="utf-8")
 
 
+class PermissionDenied(Exception):
+    """Come google.api_core.exceptions.PermissionDenied: conta il nome."""
+
+
 class _Chiave:
+    """Una chiave finta: ``None`` = la scrittura riesce, altrimenti l'errore che dà."""
+
     def __init__(self, rtdb, firestore):
         self.rtdb, self.firestore = rtdb, firestore
+        self._db = self
 
-    def set_rtdb(self, nodo, valore):
-        return self.rtdb
+    def reference(self, nodo):
+        return self
+
+    def set(self, valore):
+        if self.rtdb is not None:
+            raise self.rtdb
 
     def set_doc(self, *a):
-        if not self.firestore:
-            raise PermissionError("403")
+        if self.firestore is not None:
+            raise self.firestore
 
 
-@pytest.mark.parametrize("rtdb,firestore,va_bene", [(False, False, True), (True, False, False), (False, True, False)])
+NO = PermissionDenied("403")
+
+
+@pytest.mark.parametrize("rtdb,firestore,va_bene", [(NO, NO, True), (None, NO, False), (NO, None, False), (ConnectionError("rete"), NO, False)])
 def test_il_controllo_dei_collegamenti_pretende_la_sola_lettura(monkeypatch, rtdb, firestore, va_bene):
-    monkeypatch.setattr(type(cc.settings), "FIREBASE_RTDB_URL", "https://prova.invalid", raising=False)
-    try:
-        cc.settings.FIREBASE_RTDB_URL = "https://prova.invalid"
-    except Exception:  # noqa: BLE001
-        pass
+    """C460: solo un rifiuto per permesso prova la sola lettura; la rete caduta no."""
+    import types
+    monkeypatch.setattr(cc, "settings", types.SimpleNamespace(FIREBASE_RTDB_URL="https://prova.invalid"))
     assert cc._solo_lettura(_Chiave(rtdb, firestore)) is va_bene

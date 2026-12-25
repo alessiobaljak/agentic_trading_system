@@ -1149,7 +1149,12 @@ class ContoVeroG1(demo.DemoG1):
                 self._allarme(st, now, "redditi", f"i redditi del conto non si leggono da {r['errori']} letture: il valore del "
                                                   f"bot non conta le entrate e le uscite più recenti ({testo_errore}){attesa}")
             return
-        self._riconta_lo_stop(c, st, now)
+        try:
+            self._riconta_lo_stop(c, st, now)
+        except demo.LimiteBinance:
+            raise
+        except Exception as exc:  # noqa: BLE001  (C455: gira prima del pulsante e dello stop, non li deve mai fermare)
+            print(f"[{self.NOME}] lo stop non si riconta ({type(exc).__name__}: {demo.senza_firma(exc)[:120]}): resta quello di adesso")
 
     def _riconta_lo_stop(self, c: ClienteVero, st: dict, now: float) -> None:
         """C450 (25 dicembre 2026): una fase nuova partita con i redditi illeggibili ha fatto scendere lo stop di tutto quello che mancava nel
@@ -1514,6 +1519,7 @@ class ContoVeroG1(demo.DemoG1):
             if da_ricontare:                           # C450: il periodo dei movimenti mai letti finisce qui
                 st["stop_da_ricontare"] = {**da_ricontare, "fino_ms": inizio}
                 sceso = float(da_ricontare["massimo"]) - float(st["massimo"])
+                self._allarme(st, now, "stop_sceso", None)       # C457: ogni discesa nuova è un avviso nuovo, anche al telefono
                 self._allarme(st, now, "stop_sceso", (
                     f"il massimo da cui si misura lo stop è sceso di {sceso:,.2f} USDT (da {float(da_ricontare['massimo']):,.2f} a "
                     f"{float(st['massimo']):,.2f}) senza poter leggere i movimenti di Binance: se non hai prelevato {sceso:,.2f} USDT è una "

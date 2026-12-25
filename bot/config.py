@@ -196,6 +196,8 @@ class Settings:
     # ---- Telegram ----
     TELEGRAM_BOT_TOKEN: str = os.getenv("TELEGRAM_BOT_TOKEN", "")
     TELEGRAM_CHAT_ID: str = os.getenv("TELEGRAM_CHAT_ID", "")
+    # il servizio esterno che avvisa se il bot smette di dare segni di vita (bot/core/segnale_di_vita.py); vuoto = niente
+    SEGNALE_DI_VITA_URL: str = os.getenv("SEGNALE_DI_VITA_URL", "")
 
     # ---- Fallback parametri regolabili (i valori reali vengono da Firebase) ----
     # Questi sono usati solo se `user_risk_settings` non è raggiungibile.

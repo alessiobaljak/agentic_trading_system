@@ -30,22 +30,32 @@ def _line(name: str, status: str, detail: str = "") -> None:
         _FALLITI.append(name)
 
 
+def _di_permesso(exc: BaseException) -> bool:
+    """Vero se l'errore dice «non hai il permesso», e non rete caduta, quota finita o altro (C460)."""
+    nomi = {c.__name__ for c in type(exc).__mro__}
+    return bool(nomi & {"PermissionDenied", "PermissionDeniedError", "Unauthenticated", "UnauthenticatedError", "Forbidden", "Unauthorized"})
+
+
 def _solo_lettura(fb) -> bool:
     """Vero se la chiave di GitHub NON puo' scrivere (il proprietario, 13 dicembre 2026: i lavori di GitHub possono solo leggere Firebase;
     chi scrive potrebbe approvare da se' la versione del conto vero, problema 54). Si prova a scrivere in `_healthcheck`: deve
-    essere rifiutato su Realtime Database e su Firestore."""
-    scritti = []
-    if settings.FIREBASE_RTDB_URL and fb.set_rtdb("/_healthcheck/github_ci", {"ok": True}):
-        scritti.append("RTDB")
-    try:
-        fb.set_doc("_healthcheck", "github_ci", {"ok": True, "src": "github_actions"})
-        scritti.append("Firestore")
-    except Exception:  # noqa: BLE001
-        pass
-    _line("Firebase, sola lettura", FAIL if scritti else OK,
+    essere rifiutato per permesso su Realtime Database e su Firestore; un altro errore non prova niente."""
+    prove = {"Firestore": lambda: fb.set_doc("_healthcheck", "github_ci", {"ok": True, "src": "github_actions"})}
+    if settings.FIREBASE_RTDB_URL:
+        prove["RTDB"] = lambda: fb._db.reference("/_healthcheck/github_ci").set({"ok": True})   # set_rtdb nasconde l'errore
+    scritti, dubbi = [], []
+    for nome, scrivi in sorted(prove.items()):
+        try:
+            scrivi()
+            scritti.append(nome)
+        except Exception as exc:  # noqa: BLE001
+            if not _di_permesso(exc):
+                dubbi.append(f"{nome}: {type(exc).__name__}")
+    _line("Firebase, sola lettura", FAIL if scritti or dubbi else OK,
           f"la chiave puo' ancora scrivere su {' e '.join(scritti)}: e' quella piena, va cambiata" if scritti else
-          "scritture rifiutate, come deve essere")
-    return not scritti
+          f"non provato, un altro errore ({', '.join(dubbi)}): rilanciare" if dubbi else
+          "scritture rifiutate per permesso, come deve essere")
+    return not (scritti or dubbi)
 
 
 def check_firebase() -> bool:

@@ -713,7 +713,24 @@ def elabora(area: str, req_dir: str, res_dir: str, lista: str, nomi: list) -> No
         _scrivi(os.path.join(res_dir, f"{os.path.splitext(name)[0]}.md"), body)
 
 
+def _riavvia_il_bot() -> bool:
+    """La voce `riavvia-bot` della lista bianca di questa macchina (mai un comando scritto nel repository); falso se non c'e' o fallisce."""
+    lista, _ = carica_lista(ALLOWLIST)
+    cmd, _ = resolve("riavvia-bot", lista or {})
+    return bool(cmd) and run(cmd, timeout=60).get("code") == 0
+
+
+def guardia() -> None:
+    """La guardia del bot a ogni minuto (`scripts/guardia.py`): il bot appeso e il disco quasi pieno al telefono. Non ferma mai l'agente."""
+    try:
+        from scripts import guardia as g
+        g.controlla(riavvia_bot=_riavvia_il_bot)
+    except Exception as exc:  # noqa: BLE001
+        print(f"[ops] guardia non riuscita ({type(exc).__name__}): vado avanti")
+
+
 def main() -> int:
+    guardia()          # prima di git: un repository bloccato non deve spegnere la guardia
     # 1) prendi le richieste nuove. Senza questo l'agente lavorerebbe su una copia
     # vecchia del repo e non vedrebbe mai nulla.
     # PRIMA di tutto: si e' su un ramo? Un HEAD staccato fa fallire il pull, ma il

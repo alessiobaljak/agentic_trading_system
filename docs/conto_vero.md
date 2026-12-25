@@ -67,7 +67,8 @@ La sessione non può: niente accesso a Binance, a Firebase e alla macchina.
       (deciso il 13 dicembre). Se il saldo è sceso e i movimenti di Binance non si leggono, la decisione del lunedì aspetta al massimo sei ore, poi
       il bot chiude, rilegge il saldo e riparte da lì, con un avviso al telefono che dice di quanto è sceso lo stop; appena i movimenti si leggono
       rifà il conto: un prelievo resta un prelievo, una perdita torna nello stop (25 dicembre; proposta: sì). Un prelievo con il conto già
-      vicino allo stop può farlo scattare (proposta: va bene); prelevare tutto chiude tutto (proposta: sì);
+      vicino allo stop può farlo scattare (proposta: va bene); prelevare tutto: con zero USDT rimasti il bot non chiude
+      niente e resta solo lo stop, con qualche USDT rimasto chiude tutto il lunedì dopo; per uscire si preme prima «Chiudi tutto»;
    d. **ogni commit che tocca un file caricato dal bot** ferma gli ordini nuovi finché la versione non è riapprovata; la decisione della settimana, anche
       un ribilancio rimasto a metà, si finisce appena il blocco si toglie (dal 25 dicembre). Spento e riacceso a metà settimana compra subito
       (proposta: sì). Proposta: dal giorno dell'accensione niente commit sul codice
@@ -81,7 +82,10 @@ La sessione non può: niente accesso a Binance, a Firebase e alla macchina.
       Proposta: va bene così (il revisore preferirebbe che lo stop le chiudesse, problema 70);
    h. **dopo lo stop sul conto** riparte da solo e compra il lunedì dopo (deciso il 12 dicembre), a conto vuoto, sopra il pavimento del 65% e con
       almeno 500 USDT (confermato il 13 dicembre); sotto, serve lui. «Tieni fermo» nella dashboard lo impedisce. Dopo il pulsante «Chiudi tutto» serve il suo «Riparti» in due passi;
-   i. **niente stop per singola moneta**: proteggono lo stop sul conto e il pulsante; se Binance blocca l'indirizzo della macchina, in quel tempo
+   i. **niente stop per singola moneta, e la protezione vive nel bot**: proteggono lo stop sul conto e il pulsante, finché il bot gira. Se la
+      macchina si spegne o il bot si blocca resta solo la liquidazione: un messaggio al telefono entro dieci minuti (dal 25 dicembre la guardia
+      sulla macchina; per la macchina spenta serve il servizio esterno, passo del proprietario). Il riavvio da solo dopo venti minuti di blocco è
+      pronto e spento (proposta: accenderlo); se Binance blocca l'indirizzo della macchina, in quel tempo
       resta solo la liquidazione. Proposta: sì;
    j. **ordini**: limite per un'ora, poi a mercato; una chiusura intera sotto il minimo di Binance parte con «solo riduzione», le altre variazioni
       sotto il minimo si saltano. Proposta: sì;

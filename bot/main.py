@@ -42,6 +42,7 @@ from bot.orchestrator import Orchestrator
 from bot.portafoglio.eventi import PaperEventi
 from bot.portafoglio.demo_binance import DemoG1
 from bot.portafoglio.demo_binance_2 import DemoF5TC
+from bot.core.segnale_di_vita import SegnaleDiVita
 from bot.portafoglio.conto_vero import crea_conto_vero
 from bot.portafoglio.f5 import PaperF5, PaperF5T, PaperF5TB, PaperF5TC, PaperG1, PaperG11, PaperG1N, PaperG1T, PaperG1TM
 from bot.risk.circuit_breakers import CircuitBreakers
@@ -528,6 +529,8 @@ class TradingBot:
         # con fapi.binance.com. Creato senza poter fermare il bot (problema 71): se la creazione fallisce, demo e paper partono lo
         # stesso e si riprova a ogni giro
         self.conto_vero = crea_conto_vero(self.fb)
+        # il segnale di vita per la guardia della macchina e per il servizio esterno (25 dicembre 2026, C456)
+        self.segnale_di_vita = SegnaleDiVita(settings.SEGNALE_DI_VITA_URL)
         # e il paper di N3 ed E4 (le strategie a eventi): interruttore suo, ops/paper_eventi_acceso
         self.paper_eventi = PaperEventi(self.fb)
         # stream dei trade in tempo reale: da' al paper la SEQUENZA dei prezzi, non
@@ -2629,6 +2632,25 @@ class TradingBot:
                 print(f"[firebase] contatore letture non stampato: {exc}")
 
     # ------------------------------------------------------------------ #
+    def _fra_un_giro_e_l_altro(self, conto_vero: bool = True) -> None:
+        """Fra il giro di un paper (o di un conto) e l'altro, dal 25 dicembre 2026. A mezzanotte ogni paper che ribilancia scarica per 4-5
+        minuti e il giro intero ne dura circa 14: senza questo il conto vero restava tutto quel tempo senza stop e senza pulsante (punto 14
+        del primo avvio) e il segnale di vita taceva. Il conto vero rigira solo se dal suo ultimo giro è passato almeno un minuto (nei
+        giri normali mai). Non solleva mai."""
+        try:
+            now = time.time()
+            segnale = getattr(self, "segnale_di_vita", None)
+            if segnale is not None:
+                segnale.batti(now)
+            ultimo = getattr(self, "_conto_vero_girato", None)
+            if conto_vero and self.conto_vero is not None and ultimo is not None and now - ultimo >= 60:
+                try:
+                    self.conto_vero.tick(now)
+                finally:
+                    self._conto_vero_girato = time.time()
+        except Exception as exc:  # noqa: BLE001
+            print(f"[main] errore fra un giro e l'altro: {exc}")
+
     def run(self, max_iterations: int | None = None, sleep_s: float = 30.0) -> None:
         # il riconciliatore confronta il vecchio esecutore con Binance: con il ramo reale bloccato (executor.py, _init_binance) non c'e'
         # niente da confrontare anche con DRY_RUN falso (revisione dell'8 novembre 2026, problema 63)
@@ -2747,6 +2769,7 @@ class TradingBot:
                 # ha lanciato un'eccezione o lo scan ha bloccato a lungo: indica
                 # "il loop è vivo", non "il ciclo è andato a buon fine".
                 self.fb.set_rtdb("/bot_status/heartbeat", time.time())
+                self._fra_un_giro_e_l_altro(conto_vero=False)
             # il paper di F5 fuori dal ciclo di trading: un suo errore non lo tocca, e lo STOP del vecchio paper non lo
             # ferma (ha l'interruttore suo)
             # L'ORDINE DEI GIRI (audit del 26 novembre 2026, ordini-7 e salute-2): ogni conto subito dopo il paper di cui esegue
@@ -2761,6 +2784,7 @@ class TradingBot:
                 self.paper_f5.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[paper_f5] errore: {exc}")
+            self._fra_un_giro_e_l_altro(conto_vero=False)       # il conto vero gira subito dopo le F5 con la tendenza
             # F5 con la tendenza e con i due tetti subito dopo F5 (23 dicembre 2026; prima giravano dopo G1 e il demo, il lunedì 5 minuti
             # più tardi): partono dalla sua decisione appena presa, senza scaricare niente, e il conto vero qui sotto può eseguire quella
             # con il tetto al 50% (`conto_vero.STRATEGIA_TENDENZA`, pronta e spenta) allo stesso prezzo del paper
@@ -2783,6 +2807,7 @@ class TradingBot:
                     self.conto_vero.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[conto_vero] errore: {exc}")
+            self._conto_vero_girato = time.time()
             # il secondo conto demo esegue la decisione del paper con il tetto al 50% (F5TB): prima del paper di G1, che a mezzanotte
             # scarica per 4-5 minuti, come ogni conto subito dopo il paper che esegue (audit del 26 novembre 2026, ordini-7); un suo
             # errore non ferma il giro
@@ -2790,28 +2815,34 @@ class TradingBot:
                 self.demo_f5tc.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[demo_binance_2] errore: {exc}")
+            self._fra_un_giro_e_l_altro()
             try:
                 self.paper_g1.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[paper_g1] errore: {exc}")
+            self._fra_un_giro_e_l_altro()
             try:
                 self.demo_g1.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[demo_binance] errore: {exc}")
+            self._fra_un_giro_e_l_altro()
             # G1T e G1TM subito dopo G1 e il demo: partono dalla decisione di G1 appena presa (nessuno scaricamento, pochi secondi),
             # cosi' comprano quasi alla stessa ora di G1 (revisione del 19 dicembre 2026, C401 e C402)
             try:
                 self.paper_g1t.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[paper_g1t] errore: {exc}")
+            self._fra_un_giro_e_l_altro()
             try:
                 self.paper_g1tm.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[paper_g1tm] errore: {exc}")
+            self._fra_un_giro_e_l_altro()
             try:
                 self.paper_g11.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[paper_g11] errore: {exc}")
+            self._fra_un_giro_e_l_altro()
             # la miscela F5 e G11 del conto vero (bot/portafoglio/miscela.py, spenta finché `conto_vero.STRATEGIA` è «F5»): decide con
             # il file di G11 del giorno, quindi il conto vero gira una seconda volta subito dopo il paper di G11, come ogni conto dopo il
             # paper di cui esegue la decisione (audit del 26 novembre 2026, ordini-7; revisione del 18 dicembre, C389). Con F5 niente.
@@ -2824,10 +2855,12 @@ class TradingBot:
                 self.paper_g1n.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[paper_g1n] errore: {exc}")
+            self._fra_un_giro_e_l_altro()
             try:
                 self.paper_eventi.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[paper_eventi] errore: {exc}")
+            self._fra_un_giro_e_l_altro()
             it += 1
             if max_iterations is not None and it >= max_iterations:
                 break

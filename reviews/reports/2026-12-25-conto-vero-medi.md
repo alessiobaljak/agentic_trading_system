@@ -315,3 +315,107 @@ all'indirizzo; impostazioni dei future; soldi in USDT entro la domenica sera; «
 ## Domande aperte (seconda passata)
 1. «Il pavimento scende del prelevato» confermato dalla sessione e non da Alessio: resta aperta dal 15 dicembre; basta metterla con la lettera c.
 2. Il bot sulla macchina ha un avviso per lo spazio su disco prima che sia pieno? Aperta dal 16 dicembre.
+
+---
+
+# Terza passata (25 dicembre 2026)
+
+## Riepilogo e verdetto
+**APPROVE per il commit** e, dal codice, per il riavvio (con l'ok di Alessio; conto vero spento). Nessun problema Bloccante o Alto. Un **Medio che vale
+solo se si accende il riavvio da solo** (C461: da correggere prima di accenderlo; oggi è spento). Bassi C462, C463.
+
+Secondo gruppo committato come `a315f0c` (`conto_vero.py` f384125e in HEAD, l'approvata). Impronte di questa passata, sopra `a315f0c`:
+`git diff -- .gitignore bot docs scripts tests` md5 **cc3d36dfd667a5d3e831f3aad9e659a7**; `git diff -- bot` md5 **15f4675cf776c2ddba86d50a5cab48f4**.
+
+| File | md5 | File | md5 |
+|---|---|---|---|
+| `bot/main.py` | 46f59a56 | `scripts/ops_agent.py` | a699e16b |
+| `bot/config.py` | 8eeb7d5e | `scripts/connectivity_check.py` | 93d5548e |
+| `bot/core/segnale_di_vita.py` | 123d84d7 | `tests/test_guardia.py` | b10977f1 |
+| `bot/portafoglio/conto_vero.py` | 87103879 | `tests/test_conto_vero_medi_dicembre.py` | a9ef98af |
+| `scripts/guardia.py` | a7ab7597 | `tests/test_github_sola_lettura.py` | d8cde13d |
+| `docs/conto_vero.md` | 0811e3ee | `tests/test_paper_g1t.py` | 568ed44c |
+
+Invariati `hard_limits.py`, `demo_binance.py`, `demo_binance_2.py`, `f5.py`, `miscela.py`, `firebase/`. In `config.py` solo l'indirizzo nuovo. Suite: **3.453
+superati**, nessun fallito (803, 920, 766, 964).
+
+### Le voci
+| Voce | Esito | Prova |
+|---|---|---|
+| C456 avviso se il bot è fermo | **codice fatto**; si chiude con il riavvio (la guardia parte dal primo segnale) e il servizio esterno di Alessio | sotto |
+| 14 del primo avvio | **chiuso**: il buco più lungo passa da circa 14 minuti (24 il lunedì) a quello di un paper solo, 4-5 minuti | G5 e il test nuovo |
+| C455 | **chiuso** | N2: pulsante e stop chiudono in tutti i casi |
+| C457 | N7 chiuso (tre discese, tre messaggi); N6 e N1 nel backlog, va bene | N7 |
+| C458, C460 | **chiusi** | piano riletto; i nomi degli errori di permesso sono quelli delle due librerie (qui non installate: provati solo con errori finti) |
+| C459 | **chiuso** per i casi che contano | mutazioni H7-H10 ora prese |
+
+## Le quattro domande
+**1. La guardia subito in funzione.** Non può bloccare l'agente: ogni errore si prende, il messaggio ha un tempo massimo di 8 secondi, git e le richieste vanno
+avanti. Non fa danni: legge un file e lo spazio su disco, scrive solo `data/guardia.json`. Finché il bot non riparte con il codice nuovo il segnale non c'è
+e tace. Sul disco ci sono 60 GB liberi: nessun messaggio oggi. Messaggi a ripetizione in due casi soli: se non riesce a scrivere il suo stato (G1: 120 in un'ora) e se il
+bot si ferma e riparte di continuo (G2: 130 in un giorno, tutti veri). Vedi C462.
+
+**2. L'interruttore del riavvio.** «Lo accende solo il proprietario» è una regola, non un blocco: `ops/guardia_riavvia_acceso` non è ignorato da git, quindi chi spinge sul
+branch lo può creare. **Non è peggio** di una richiesta `riavvia-bot`, che riavvia subito, né di cambiare `scripts/guardia.py`, che la macchina esegue da sola. Una
+differenza: la richiesta vale una volta, il file resta. Meglio metterlo in `/etc/trading-ops/`, dove git non arriva (già usato per le aree).
+
+**3. I giri in più del conto vero.** G5: tre settimane simulate con i giri in più a mezzanotte, ordini **identici** per F5, F5 con la tendenza e miscela. Il conto vero non gira
+fra F5 e la tendenza (`main.py:2787`). Richieste in più: una ventina a notte. I paper chiedono i dati con una pausa fra una moneta e l'altra e non vicino al limite;
+il conto vero gira fra un paper e l'altro, mai insieme.
+
+**4. L'indirizzo del servizio.** Non finisce nel log (solo il tipo dell'errore, provato con un errore che lo contiene), né su Firebase, né nei risultati
+dell'agente con le voci di oggi. Un buco possibile: l'oscuramento dei risultati non riconosce quel nome (provato: `SEGNALE_DI_VITA_URL=...` passa in chiaro). Vedi C463.
+
+## Problemi
+
+### C461 — Medio, solo se si accende il riavvio da solo — tre guasti da togliere prima (`scripts/guardia.py:84-94`, `:36-45`)
+- **Riavvii senza fine** (G1): «una volta per episodio» è scritto solo nel file di stato. Se il file non si scrive (disco pieno o di sola lettura) il bot si
+  riavvia **ogni minuto** (60 in un'ora) e non arriva mai a un giro intero: niente stop e niente pulsante, proprio nel guasto che doveva curare.
+- **Bot fermato apposta** (G3): il comando di riavvio fa partire anche un servizio fermato a mano. Alessio ferma il bot e dopo venti minuti riparte da solo.
+- **Telefono giù** (G4): il segno «riavviato» si toglie solo se arriva il messaggio «tornato vivo»; al secondo blocco non riavvia più.
+- Correzione: scrivere lo stato **prima** di riavviare e non riavviare se non si scrive; riavviare solo se il servizio risulta attivo e la
+  manutenzione è spenta; togliere «riavviato» quando il segnale torna, anche senza messaggio. Test: G1, G3, G4. Fino ad allora, nel piano (lettera i) non
+  proporre di accenderlo.
+
+### C462 — Basso — la guardia: ripetizioni e ritardo
+- Con lo stato non scrivibile i messaggi si ripetono ogni minuto: tenere una copia dell'ultimo invio in memoria della macchina (`/run`).
+- L'agente fa una cosa alla volta: mentre esegue una richiesta (fino a 15 minuti) la guardia non gira. «Entro dieci minuti» diventa fino a circa 25. Dirlo nel piano
+  o dare alla guardia un orologio suo.
+
+### C463 — Basso — rifiniture
+- Aggiungere `segnale_di_vita` ai nomi oscurati di `ops_agent.py:70`. Chi conoscesse l'indirizzo potrebbe tenere verde il controllo con il bot fermo.
+- Interruttore del riavvio fuori dal repository (domanda 2).
+- Mutazioni: 10 su 14 prese. Vive: H6 (l'avviso rimandato di N7 non ha un test), H5 (il limite di Binance nel riconto), H12 (la guardia prima di git), H2
+  (il conto vero fra F5 e la tendenza: non cambia gli ordini).
+
+## Checklist (cosa cambia rispetto alle prime due passate)
+- **A**: limiti fissi invariati. **B**: nessun ordine diverso (G5). **C**: stop e pulsante anche durante gli scarichi di mezzanotte; bot appeso segnalato. **D**: il conto vero
+  resta spento; la guardia non ha chiavi di Binance. **E**: C463; il controllo della chiave di GitHub ora pretende un rifiuto per permesso. **F**: sopra.
+
+## Invarianti modificati (terza passata)
+- **Frequenza di stop e pulsante sul conto vero**: a mezzanotte ogni 4-5 minuti al massimo (prima 14, il lunedì 24); negli altri giri come prima.
+- **Nuovo**: segnale di vita a ogni giro e guardia dell'agente (avviso dopo dieci minuti di silenzio, disco sotto 2 GB). Riavvio da solo: spento.
+
+## Elenco finale: cosa resta prima dell'accensione
+**Codice**
+1. Niente di obbligatorio con F5 e il riavvio da solo spento, oltre alla **revisione finale** del commit che lui approverà.
+2. Solo se accende il riavvio da solo: C461. Solo se sceglie F5 con la tendenza: il commit di `STRATEGIA` e la sua revisione.
+
+**Decisioni di Alessio** (sì o no, `docs/conto_vero.md` punto 4)
+1. F5 o F5 con la tendenza.
+2. Lettera c: prelievo con i movimenti illeggibili; prelievo vicino allo stop (C365); prelevare tutto (C375); il pavimento che scende del prelevato.
+3. Lettere a, d (riacceso a metà settimana compra subito; niente commit fra domenica sera e lunedì mattina), f, g (70), i, j, k.
+4. Quanto capitale oltre i 1.000 USDT senza una misura (C289).
+
+**Suoi passi**
+1. Ok al riavvio (carica questo codice e fa partire la guardia).
+2. Chiave di sola lettura per GitHub (2b): chiude il 54 (ii).
+3. Servizio esterno di avviso: registrarsi e mettere l'indirizzo nel file delle chiavi della macchina: chiude C456.
+4. Chiave di Binance senza prelievo e legata all'indirizzo della macchina; impostazioni dei future; soldi in USDT entro la domenica sera.
+5. «Approva questa versione» e «accendi il conto vero».
+
+**Prove della sessione, dopo i suoi passi**: la guardia con un fermo vero del bot (deve arrivare il messaggio, e quello del servizio esterno); il controllo della chiave di
+GitHub («rifiutate per permesso»); «solo riduzione» sotto i 5 USDT e quota degli ordini limite eseguiti, sul demo.
+
+## Domande aperte (terza passata)
+Nessuna nuova. Quella sul disco è chiusa dalla guardia; quella sul pavimento è nella decisione 2.

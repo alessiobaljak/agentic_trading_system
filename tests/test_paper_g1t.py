@@ -111,7 +111,7 @@ def test_g1t_filtra_i_pesi_di_g1_senza_toccare_la_banda(monkeypatch, tmp_path):
 def test_il_bot_le_fa_girare_subito_dopo_g1_e_il_demo():
     from pathlib import Path
     testo = (Path(__file__).resolve().parents[1] / "bot" / "main.py").read_text(encoding="utf-8")
-    i = testo.index
+    i = testo[testo.index("    def run(self"):].index          # il giro (il conto vero rigira anche fra un paper lungo e l'altro)
     assert i("self.paper_g1.tick(") < i("self.demo_g1.tick(") < i("self.paper_g1t.tick(") < i("self.paper_g1tm.tick(") < i("self.paper_g11.tick(")
     # 23 dicembre 2026: le tre F5 con la tendenza subito dopo F5, poi il conto vero e il secondo demo che ne può eseguire una, prima di G1
     assert i("self.paper_f5.tick(") < i("self.paper_f5t.tick(") < i("self.paper_f5tc.tick(") < i("self.paper_f5tb.tick(") \

@@ -84,6 +84,9 @@ research/.sessione
 research/autopsia/varianti.jsonl
 
 # lo stato del paper di F5 sulla macchina (bot/portafoglio/f5.py)
+# il segnale di vita del bot e lo stato della guardia sulla macchina (scripts/guardia.py)
+data/battito_bot
+data/guardia.json
 data/paper_f5.json
 data/paper_f5.tmp
 data/paper_eventi.json
