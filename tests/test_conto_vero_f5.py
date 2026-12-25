@@ -142,6 +142,8 @@ def test_p4_blocco_tolto_a_meta_settimana_si_aspetta_il_lunedi(tmp_path, monkeyp
     _f5(tmp_path, M1)
     d.tick(_giorno(M1))
     n = len(_limiti(finto))
+    for o in finto.ordini.values():                    # tutti eseguiti (a metà: C449, tests/test_conto_vero_medi_dicembre.py)
+        o["eseguito"] = True
     codice[0] = "nessuna versione approvata dal proprietario"
     d.tick(_giorno(M1 + 1, 10))
     codice[0] = None
@@ -194,6 +196,8 @@ def test_c443_blocco_finito_il_lunedi_dopo_prima_della_decisione_nuova(tmp_path,
     _f5(tmp_path, M1)
     d.tick(_giorno(M1))
     n = len(_limiti(finto))
+    for o in finto.ordini.values():
+        o["eseguito"] = True
     codice[0] = "nessuna versione approvata dal proprietario"
     d.tick(_giorno(M2 - 1, 12))
     _f5(tmp_path, M2, {"AUSDT": 0.4, "BUSDT": -0.4})

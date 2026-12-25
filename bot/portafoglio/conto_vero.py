@@ -155,6 +155,7 @@ PAGINE_REDDITI_MAX = 10                # 1.000 righe per pagina: al massimo 10 p
 # anche con la stessa ora di altre già viste), e i doppioni si tolgono con il tipo e l'identificativo della riga (tranId)
 RITARDO_REDDITI_S = 60
 SOVRAPPOSIZIONE_REDDITI_S = 900
+FINESTRA_REDDITI_S = 6 * 86400         # la finestra di una richiesta dei redditi: sotto i 7 giorni, oltre i quali Binance può rifiutarla
 ERRORI_REDDITI_PRIMA_DELL_ALLARME = 3  # letture dei redditi fallite di fila prima dell'allarme «redditi»
 
 # ---- i limiti del conto vero: ognuno ha il suo test di guardia in tests/test_conto_vero.py ----
@@ -926,7 +927,7 @@ class ContoVeroG1(demo.DemoG1):
     def _controlla_la_copia(st: dict) -> None:
         """C363: le parti e i numeri della copia su Firebase che il giro usa subito dopo la ripresa; una copia malformata solleva
         ``ValueError`` (o ``TypeError``, ``KeyError``) e vale il fermo dello stato perso."""
-        for k in ("conto_ridotto", "redditi", "fermo", "allarmi", "obiettivi", "ordini"):
+        for k in ("conto_ridotto", "redditi", "fermo", "allarmi", "obiettivi", "ordini", "stop_da_ricontare"):
             if st.get(k) is not None and not isinstance(st[k], dict):
                 raise ValueError(f"copia malformata: «{k}» non è un oggetto")
         cr = st.get("conto_ridotto")
@@ -1002,6 +1003,7 @@ class ContoVeroG1(demo.DemoG1):
             # ordini aperti su Binance si annullano (non finiscono eseguiti all'insaputa del bot); gli obiettivi restano solo per il
             # confronto di ogni ora (il conto vero non ha eventi: nessun ordine parte da loro) e il ribilancio vero li rifà
             ordini = ripreso.pop("ordini", None)
+            ripreso.pop("ultimo_controllo_stop", None)       # C454: lo stop si controlla in questo giro, qualunque ora dica la copia
             aperti = sorted({o["symbol"] for o in c.chiedi("GET", "/fapi/v1/openOrders", firmata=True) or []})
             for s in aperti:
                 c.chiedi("DELETE", "/fapi/v1/allOpenOrders", {"symbol": s}, firmata=True)
@@ -1114,33 +1116,24 @@ class ContoVeroG1(demo.DemoG1):
             return
         self._redditi_letti = now
         try:
-            visti, inizio, cambiati = r.setdefault("visti", {}), da, False
-            for _ in range(PAGINE_REDDITI_MAX):
-                righe = c.chiedi("GET", "/fapi/v1/income", {"startTime": inizio, "endTime": fine, "limit": 1000},
-                                 firmata=True) or []
-                for x in righe:
-                    tipo, valuta, v = x.get("incomeType") or "?", x.get("asset") or "USDT", float(x.get("income") or 0)
-                    ms = int(x.get("time") or 0)
-                    chiave = (f"{tipo}:{x['tranId']}" if x.get("tranId") is not None
-                              else f"{tipo}:{ms}:{x.get('symbol')}:{x.get('income')}")
-                    if chiave in visti or ms <= int(r["inizio_ms"]):   # già contata, o della fase di prima
-                        continue
-                    visti[chiave] = ms
-                    if tipo in REDDITI_DEL_CONTO and valuta == "USDT":
-                        r["somma"] = round(float(r.get("somma") or 0.0) + v, 8)
-                    else:
-                        nc = r.setdefault("non_contati", {})
-                        nc[f"{tipo} {valuta}"] = round(float(nc.get(f"{tipo} {valuta}") or 0.0) + v, 8)
-                        cambiati = True
-                if len(righe) < 1000:
-                    break
-                ultima = max(int(x.get("time") or 0) for x in righe)
-                if ultima <= inizio:
-                    break
-                inizio = ultima                        # la stessa ora si rilegge: i doppioni li toglie `visti`
+            visti, cambiati = r.setdefault("visti", {}), False
+            righe, fine = self._righe_dei_redditi(c, da, fine)
+            for x in righe:
+                tipo, valuta, v = x.get("incomeType") or "?", x.get("asset") or "USDT", float(x.get("income") or 0)
+                ms, chiave = int(x.get("time") or 0), self._chiave_del_reddito(x)
+                if chiave in visti or ms <= int(r["inizio_ms"]):   # già contata, o della fase di prima
+                    continue
+                visti[chiave] = ms
+                if tipo in REDDITI_DEL_CONTO and valuta == "USDT":
+                    r["somma"] = round(float(r.get("somma") or 0.0) + v, 8)
+                else:
+                    nc = r.setdefault("non_contati", {})
+                    nc[f"{tipo} {valuta}"] = round(float(nc.get(f"{tipo} {valuta}") or 0.0) + v, 8)
+                    cambiati = True
             r["letto_fino_ms"] = fine
             r["visti"] = {k: ms for k, ms in visti.items() if ms >= fine - SOVRAPPOSIZIONE_REDDITI_S * 1000}
             r["errori"] = 0
+            (st.get("fase_nuova") or {}).pop("aspetta_i_redditi_dal", None)      # C452: l'attesa è di errori di fila
             self._redditi = float(r["somma"])
             self._allarme(st, now, "redditi", None)
             if cambiati:
@@ -1155,6 +1148,73 @@ class ContoVeroG1(demo.DemoG1):
                           if (st.get("fase_nuova") or {}).get("perche") == "prelievo" else "")
                 self._allarme(st, now, "redditi", f"i redditi del conto non si leggono da {r['errori']} letture: il valore del "
                                                   f"bot non conta le entrate e le uscite più recenti ({testo_errore}){attesa}")
+            return
+        self._riconta_lo_stop(c, st, now)
+
+    def _riconta_lo_stop(self, c: ClienteVero, st: dict, now: float) -> None:
+        """C450 (25 dicembre 2026): una fase nuova partita con i redditi illeggibili ha fatto scendere lo stop di tutto quello che mancava nel
+        saldo (`_prelevato`), anche se era una perdita. Alla prima lettura buona si leggono i movimenti di quel periodo
+        (``st['stop_da_ricontare']``) e il massimo dello stop e il capitale di partenza tornano quelli di prima più i versamenti e meno i
+        prelievi veri; se la perdita era oltre il limite, lo stop scatta in questo stesso giro. Un errore: si riprova al giro dopo."""
+        p, cr = st.get("stop_da_ricontare"), st.get("conto_ridotto")
+        if not p or not cr:
+            return
+        visti, netto = set(p.get("visti") or []), float(p["gia_letti"])
+        inizio_fase, fino = int(p["inizio_ms"]), int(p["fino_ms"])
+        inizio = max(inizio_fase, int(p["da_ms"]) - SOVRAPPOSIZIONE_REDDITI_S * 1000)
+        try:
+            righe, arrivato = self._righe_dei_redditi(c, inizio, fino)
+        except (RuntimeError, requests.RequestException) as exc:
+            print(f"[{self.NOME}] movimenti del periodo non letto non riletti, si riprova: {demo.senza_firma(exc)[:150]}")
+            return
+        for x in righe:
+            chiave, ms = self._chiave_del_reddito(x), int(x.get("time") or 0)
+            if chiave in visti or ms <= inizio_fase or ms > fino:
+                continue
+            visti.add(chiave)
+            if (x.get("incomeType") or "?") not in REDDITI_DEL_CONTO and (x.get("asset") or "USDT") == "USDT":
+                netto += float(x.get("income") or 0)
+        if arrivato < fino:                            # periodo lungo: si continua da qui al giro dopo
+            p.update(da_ms=arrivato, visti=sorted(visti), gia_letti=round(netto, 8))
+            return
+        spostati = netto + float(cr.get("movimenti_aggiunti") or 0.0)       # i movimenti di allora e quelli già contati dopo
+        massimo, iniziale = float(p["massimo"]) + spostati, float(p["capitale_iniziale"]) + spostati
+        prima = float(st.get("massimo") or 0.0)
+        if massimo > prima:
+            self._fissa_massimo(st, massimo, now)
+        if iniziale > float(st.get("capitale_iniziale") or 0.0):
+            st["capitale_iniziale"] = round(iniziale, 8)
+        st.pop("stop_da_ricontare", None)
+        self._allarme(st, now, "stop_sceso", None)
+        print(f"[{self.NOME}] movimenti del periodo non letto: {netto:+,.2f} USDT fra versamenti e prelievi; massimo dello stop "
+              f"{prima:,.2f} → {float(st['massimo']):,.2f}, capitale di partenza {float(st['capitale_iniziale']):,.2f}")
+
+    @staticmethod
+    def _righe_dei_redditi(c: ClienteVero, da: int, fino: int) -> tuple:
+        """Le righe di `/fapi/v1/income` fra ``da`` e ``fino`` (millisecondi) e fin dove si è arrivati, con al massimo
+        ``PAGINE_REDDITI_MAX`` richieste (il resto alla lettura dopo). Le richieste coprono al massimo ``FINESTRA_REDDITI_S`` ciascuna:
+        dopo una macchina ferma a lungo una finestra troppo larga sarebbe rifiutata a ogni lettura. La stessa ora si rilegge fra una
+        pagina e l'altra: i doppioni li toglie chi conta."""
+        tutte, inizio = [], int(da)
+        for _ in range(PAGINE_REDDITI_MAX):
+            fine = min(int(fino), inizio + FINESTRA_REDDITI_S * 1000)
+            righe = c.chiedi("GET", "/fapi/v1/income", {"startTime": inizio, "endTime": fine, "limit": 1000}, firmata=True) or []
+            tutte += righe
+            ultima = max((int(x.get("time") or 0) for x in righe), default=0)
+            if len(righe) >= 1000 and ultima > inizio:
+                inizio = ultima
+            elif fine >= int(fino):
+                return tutte, int(fino)
+            else:
+                inizio = fine
+        return tutte, inizio
+
+    @staticmethod
+    def _chiave_del_reddito(x: dict) -> str:
+        """Il nome di una riga di `/fapi/v1/income`, per contarla una volta sola: tipo e tranId (o tipo, ora, moneta e importo)."""
+        tipo = x.get("incomeType") or "?"
+        return (f"{tipo}:{x['tranId']}" if x.get("tranId") is not None
+                else f"{tipo}:{int(x.get('time') or 0)}:{x.get('symbol')}:{x.get('income')}")
 
     def _livello_di_stop(self, st: dict) -> float:
         """Problema 69: prima della prima accensione il conto non ha posizioni del bot; lo stop non chiude quelle del proprietario (il
@@ -1377,6 +1437,13 @@ class ContoVeroG1(demo.DemoG1):
                 st["capitale_in_attesa"] = tetto
         else:
             esito = super()._riparti_ammesso(c, st, now)
+        saldo = self._saldo_usdt
+        if esito is True and saldo is not None and saldo < self.CAPITALE_MINIMO:
+            # il proprietario, 13 dicembre 2026: si riparte «sopra il 65% del capitale e da 500 USDT in su» (C352, C311). Conta il saldo vero
+            # di Binance (a conto vuoto), così un versamento basta; poi serve il suo «riparti»
+            self._allarme(st, now, "riparti", f"«riparti» non eseguito: nel conto ci sono {saldo:,.2f} USDT, sotto il minimo di "
+                                              f"{self.CAPITALE_MINIMO:,.0f}; il conto resta fermo e vuoto: versa e poi «Riparti» in due passi")
+            esito = False
         if self._riparti_da_solo:
             self._esito_da_solo = esito
         return esito
@@ -1427,6 +1494,7 @@ class ContoVeroG1(demo.DemoG1):
             self._conto(c)                             # il saldo di adesso, per il prelevato misurato alla decisione (C298)
             vecchi = {"massimo": float(st["massimo"]), "massimo_dal": st.get("massimo_dal"),
                       "capitale_iniziale": float(st.get("capitale_iniziale") or 0.0), "prelevato": self._prelevato(st, prima, now)}
+            vecchi["da_ricontare"] = self._periodo_da_ricontare(st, prima, vecchi, now)
         st = super().parti_da_zero(c, st, now)
         cr = st.get("conto_ridotto")
         if cr is not None and cr is not prima:
@@ -1442,8 +1510,30 @@ class ContoVeroG1(demo.DemoG1):
             st["redditi"] = {"fase": cr["dal"], "inizio_ms": inizio, "letto_fino_ms": inizio, "somma": 0.0, "visti": {},
                              "non_contati": {}}
             self._capitale_cr, self._redditi = float(cr["capitale"]), 0.0
+            da_ricontare = (vecchi or {}).get("da_ricontare")
+            if da_ricontare:                           # C450: il periodo dei movimenti mai letti finisce qui
+                st["stop_da_ricontare"] = {**da_ricontare, "fino_ms": inizio}
+                sceso = float(da_ricontare["massimo"]) - float(st["massimo"])
+                self._allarme(st, now, "stop_sceso", (
+                    f"il massimo da cui si misura lo stop è sceso di {sceso:,.2f} USDT (da {float(da_ricontare['massimo']):,.2f} a "
+                    f"{float(st['massimo']):,.2f}) senza poter leggere i movimenti di Binance: se non hai prelevato {sceso:,.2f} USDT è una "
+                    f"perdita; appena i movimenti si leggono il bot rifà il conto da solo"))
+            elif st.pop("stop_da_ricontare", None):
+                self._allarme(st, now, "stop_sceso", None)
             self.salva(st)
         return st
+
+    def _periodo_da_ricontare(self, st: dict, cr: dict, vecchi: dict, now: float) -> Optional[dict]:
+        """C450: il periodo dei redditi mai letti della fase che finisce, da rifare quando si leggono (`_riconta_lo_stop`): quello già aperto
+        da una fase di prima continua, con il suo massimo; altrimenti uno nuovo se il prelevato è stato misurato dal solo saldo."""
+        if st.get("stop_da_ricontare"):
+            return {k: v for k, v in st["stop_da_ricontare"].items() if k != "fino_ms"}
+        r = st.get("redditi") or {}
+        if not (int(r.get("errori") or 0) > 0 and vecchi["prelevato"] > 0):
+            return None
+        return {"massimo": vecchi["massimo"], "capitale_iniziale": vecchi["capitale_iniziale"], "inizio_ms": int(r["inizio_ms"]),
+                "da_ms": int(r["letto_fino_ms"]), "visti": sorted(r.get("visti") or {}),
+                "gia_letti": round(self._movimenti_da_aggiungere(r, cr), 8)}
 
     def _aggiungi_versamento(self, c: ClienteVero, st: dict, now: float) -> dict:
         """3 dicembre 2026 (il proprietario: «il conto vero userà sempre il valore presente su Binance future per USDT»; revisione del
@@ -1810,16 +1900,29 @@ class ContoVeroG1(demo.DemoG1):
 
     def _ordini_scaduti_senza_mercato(self, c: ClienteVero, st: dict, now: float) -> None:
         """Problema 56: con un blocco gli ordini limite di un ribilancio in corso non si annullano subito: vivono la loro ora, come
-        in G1; dopo, quelli non eseguiti si annullano e il resto a mercato non parte (sarebbe un ordine nuovo)."""
+        in G1; dopo, quelli non eseguiti si annullano e il resto a mercato non parte (sarebbe un ordine nuovo): parte finito il blocco,
+        con la stessa decisione (C449)."""
         ordini = st["ordini"]
-        simboli = sorted({o.get("simbolo") for o in ordini.get("lista") or [] if o.get("simbolo")})
+        lista = ordini.get("lista") or []
+        simboli = sorted({o.get("simbolo") for o in lista if o.get("simbolo")})
+        aperti = {o["symbol"] for o in c.chiedi("GET", "/fapi/v1/openOrders", firmata=True) or []}
+        a_meta = [o["simbolo"] for o in lista if o.get("simbolo") and not o.get("mercato_fatto") and (
+            o["simbolo"] in aperti or o.get("rifiutato_per_margine") or (o.get("controllato") and not o.get("a_limite")))]
         for s in simboli:
             c.chiedi("DELETE", "/fapi/v1/allOpenOrders", {"symbol": s}, firmata=True)
         self._scrivi(f"ribilanciamenti/{ordini.get('chiave') or 'in_corso'}/scaduti_senza_mercato",
                      {"ora": now, "monete": simboli, "motivo": st.get("blocco")})
         st.pop("ordini")
         self._allarme(st, now, "ordini", None)
-        print(f"[{self.NOME}] ordini limite scaduti annullati, niente resto a mercato ({len(simboli)} monete): {st.get('blocco')}")
+        fatta = int(st.get("ultimo_giorno") or 0)
+        rifa = bool(a_meta and fatta and self._giorno_g1(now) == fatta)
+        if rifa:
+            # C449 (25 dicembre 2026; il proprietario, 13 dicembre: «la settimana non si salta mai»): un ribilancio fermato a metà non
+            # resta con una gamba sola fino alla decisione dopo: finito il blocco la decisione si rifà, solo la differenza dalle
+            # posizioni vere. Con tutti gli ordini eseguiti non c'è niente da finire e la decisione resta fatta
+            st["ultimo_giorno"] = fatta - 1
+        print(f"[{self.NOME}] ordini limite scaduti annullati, niente resto a mercato ({len(simboli)} monete, {len(a_meta)} non finite): "
+              f"{st.get('blocco')}" + (f"; la decisione di {self.STRATEGIA} si finisce appena il blocco si toglie" if rifa else ""))
 
     # ---- gli ordini: solo con il capitale fissato, solo con i filtri veri ----
     def ribilancia(self, c: ClienteVero, st: dict, pesi: dict, giorno: int, now: float, solo: Optional[set] = None) -> dict:

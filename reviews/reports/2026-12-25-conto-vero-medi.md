@@ -190,3 +190,128 @@ di 1.000 USDT» (3 dicembre) e «280 USDT» (fase 4 della tabella).
 ## Domande aperte
 1. La domanda del 15 dicembre resta: «il pavimento scende del prelevato» l'ha confermato la sessione principale, non Alessio; va chiesto con la decisione 3?
 2. Il codice della chiave in sola lettura (`8dc8e10`) tocca `scripts/monitor.py` e i lavori di GitHub: la sessione vuole una revisione per il 54 (ii)?
+
+---
+
+# Seconda passata (25 dicembre 2026)
+
+## Riepilogo e verdetto
+**APPROVE per il commit** e, dal codice, per il riavvio (con l'ok di Alessio; conto vero spento). Nessun problema Bloccante o Alto **nella modifica**. Un
+problema **Alto per l'accensione** trovato guardando i lavori di GitHub, che c'era già: **C456**, il controllo che avvisa se il bot è fermo gira ogni
+molte ore, non ogni 15 minuti. Bassi C455, C457-C460.
+
+Primo gruppo committato come `36b2bf5` con le impronte approvate (`conto_vero.py` 9df15c4d in HEAD). Impronte di questa passata, sopra `36b2bf5`:
+
+| File | md5 |
+|---|---|
+| `bot/portafoglio/conto_vero.py` | f384125e |
+| `docs/conto_vero.md` | d470f27d |
+| `tests/test_conto_vero.py` | 2835625d |
+| `tests/test_conto_vero_f5.py` | e1b404fe |
+| `tests/test_conto_vero_medi_dicembre.py` | c3b58401 |
+
+`git diff -- bot docs tests` md5 **9183ba17012b9897f159da1f2bb88938**; `git diff -- bot tests` md5 **1e01869957398581bc929c0249c160e6**. Invariati `hard_limits.py`,
+`main.py`, `config.py`, `demo_binance.py`, `demo_binance_2.py`, `f5.py`, `miscela.py`, `firebase/`. Suite: **3.436 superati** in quattro parti (1.015, 771, 856, 794).
+
+### Le voci
+| Voce | Esito | Prova |
+|---|---|---|
+| C449 blocco dentro l'ora | **chiuso** | K1, K6, P1 (apertura rifiutata per margine), P2 (resto a mercato interrotto), N9 (versione che va e viene per 24 ore: 15 ordini, niente doppioni), N10 (spento e riacceso); resto N6 in C457 |
+| C450 perdita scambiata per prelievo | **chiuso** | Y1, Y11 (lo stop ora scatta), N3, N8 (80 giorni, 12 fasi: 920 atteso e ottenuto), N11 (stato perso nel mezzo), P3, P4 (movimenti già letti, versamento più perdita) |
+| C451 test | **chiuso in parte** | V9 e V10 ora presi; V5 e V5b ancora vivi (C459) |
+| C452 attesa di errori di fila | **chiuso** | W2: 1.000, prima 800 |
+| C453 piano | **chiuso**, salvo una frase (C458) | lettere c, d, e, h rilette sul codice |
+| C454 ora del controllo nella copia | **chiuso**; il resto accettato | ma il suo test non lo prova (C459) |
+| C352, C311 «da 500 in su» | **chiusi** | N5: con 480 resta fermo, anche con il «Riparti»; versati 1.000 e «Riparti», compra il lunedì dopo |
+| C367, 180 | **chiusi come decisi** il 13 dicembre (punti 9 e 7 di `docs/da_fare_proprietario.md`) | |
+| C283 | **chiuso**: resta solo C375 (prelievo di tutto) | |
+| C365, riaccensione a metà settimana | proposte scritte nel piano, aspettano il suo sì | |
+
+### La lettura nuova dei redditi (`_righe_dei_redditi` `:1193-1212`, `_aggiorna_redditi` `:1117-1152`)
+Regge, ed è più sicura di prima: prima raccoglie tutte le righe, poi conta. Se una richiesta fallisce non conta niente e rilegge tutto alla volta
+dopo (R2: tre letture fallite alla seconda richiesta, somma ferma; poi 20 esatti). Prova R1: 60 storie a caso, da 50 a 9.000 righe, da un'ora a 70 giorni, con
+righe alla stessa ora, il 15% di richieste fallite e giri a distanze a caso: somma e movimenti **sempre uguali al vero** (scarto sotto un miliardesimo).
+Dopo 90 giorni fermi bastano due letture (10 e 6 richieste). Nei giri normali una richiesta sola, come prima; cinque settimane di ordini identiche a prima per F5,
+secondo demo e G1.
+
+## Problemi
+
+### C456 — Alto (c'era già, fuori dalla modifica; per l'accensione, non ferma il commit) — chi avvisa che il bot è fermo gira ogni molte ore
+- Dove: `.github/workflows/monitoring.yml:6-7` («ogni 15 minuti») e `scripts/monitor.py` (bot spento, e la rete di sicurezza degli avvisi).
+- Misurato sui giri veri: gli ultimi 100 giri partiti da soli vanno dal 20 novembre al 25 dicembre; fra uno e l'altro passano **7,1 ore di mediana e fino a
+  26,5 ore**. GitHub salta quasi tutti i giri programmati. Contando anche quelli lanciati a mano o dalle sessioni (60 su 100 dal 16 dicembre): mediana 2,3
+  ore, massimo 4,1.
+- Guasto concreto: con i soldi veri lo stop sul conto e il pulsante vivono solo dentro il bot. La macchina si spegne, o il processo resta appeso (il
+  servizio si riavvia da solo se il processo muore, non se si blocca): posizioni fino al 300% del conto senza nessuna protezione, e l'unico
+  avviso arriva dopo ore. Un ribasso del mercato in quel tempo porta alla liquidazione, non allo stop del 35%.
+- Correzione suggerita: (a) un servizio esterno gratuito che si aspetta un segnale dal bot ogni minuto e avvisa al telefono dopo dieci minuti di
+  silenzio (serve la registrazione di Alessio, cinque minuti; poche righe di codice nel giro del bot); (b) un controllo di vita del servizio sulla macchina,
+  che riavvia il processo se il battito si ferma; (c) scriverlo nella lettera i del piano, che parla solo del blocco di Binance.
+
+### C455 — Basso (introdotto; una riga, da fare prima dell'accensione) — un periodo storto nella copia può di nuovo bloccare pulsante e stop
+`conto_vero.py:1154-1190`: `_riconta_lo_stop` gira prima delle protezioni e lascia salire ogni errore che non sia di Binance. Sonda N2: copia con
+`stop_da_ricontare` senza un campo, redditi illeggibili nel primo giro (così la copia passa l'esame) e poi leggibili: errore a ogni giro, **pulsante e stop mai
+eseguiti**. Servono una copia falsa o di un'altra versione e i redditi rotti proprio alla ripresa: improbabile. Correzione: in
+`_riconta_lo_stop` prendere ogni errore salvo `LimiteBinance`, scriverlo nel log e andare avanti; il riconto non deve mai fermare le protezioni.
+
+### C457 — Basso — tre angoli di C449 e C450
+- N6: un ordine tolto dal libro da Binance (non dal bot) durante un blocco non conta come «non finito»: la gamba manca fino al lunedì. Più sicuro
+  confrontare posizioni e obiettivi invece dello stato degli ordini.
+- N7: con più fasi alla cieca di fila, al telefono va solo il primo avviso («sceso di 100»), poi il testo su Firebase cambia (300) senza messaggio.
+- N1: se fra la fase alla cieca e il ritorno dei redditi c'è stato uno stop con ripartenza, il massimo torna quello di prima dello stop invece di
+  restare quello della ripartenza. Conta solo se il conto era salito sopra il capitale di partenza; è il verso prudente.
+
+### C458 — Basso — il piano, lettera c: «prelevare tutto chiude tutto» non è quello che fa il codice
+Sonda N4: con saldo zero e posizioni in utile il bot **non chiude niente**, né subito né il lunedì (il saldo a zero è un blocco), e lo stop scatta solo
+quando dell'utile resta poco; con 3 USDT rimasti chiude il lunedì dopo. Scrivere cosa fa oggi, o farlo davvero (C375: chiude tutto e aspetta «Riparti»). Raro:
+Binance lascia togliere tutto il saldo solo con utili grandi.
+
+### C459 — Basso — test che non provano quello che dicono
+Mutazioni nuove: 10 su 25 prese. Le vive che contano: X19 (tolta la correzione di C454 il suo test passa lo stesso, perché al primo giro lo stop lo guarda anche la
+valutazione dell'ora: serve `ultima_valutazione` recente nella copia); X2 e X3 (pagine piene e recupero oltre le dieci richieste: nessun test, qui R1 e R3);
+X14 e X5 (movimenti già letti e doppioni nel riconto, P3); X15 (margine e resto interrotto, P1 e P2); X26 (il riconto che fallisce); V5b (la rete giù
+**dopo** una ripresa riuscita: nel test nuovo la ripresa stessa non riesce, quindi il ramo non gira; sonda W1). Il codice è giusto su tutte.
+
+### C460 — Basso — i lavori di GitHub
+- `scripts/connectivity_check.py:33-48`: ogni errore di scrittura vale «rifiutata, come deve essere», anche una rete caduta o la quota finita. È la prova con cui si
+  chiuderà il 54: deve guardare che l'errore sia di permesso.
+- La memoria del monitor: vedi sotto. `learning.yml` resta lanciabile a mano: con la chiave nuova fallirà, bene così.
+- Il controllo dei collegamenti oggi è rosso (`8dc8e10`): giusto, la chiave è ancora quella piena.
+
+## I lavori di GitHub (`8dc8e10`, `4694ee5`) e il 54 (ii)
+- **La parte della sessione è fatta**: nessun lavoro a orario scrive più su Firebase; il monitor legge e basta; il paper del programma 6 va in un file; le
+  chiavi di Binance non sono in nessun lavoro. I due ruoli indicati ad Alessio sono quelli giusti (lettura di Realtime Database e di Firestore).
+- **Il 54 (ii) si chiude quando**: Alessio cambia la chiave (punto 2b) e il controllo mostra che le scritture sono rifiutate per permesso.
+  Resta, già accettato da lui il 13 dicembre («niente copia separata»), che sulla macchina c'è la chiave piena e lì gira il codice del branch. Consiglio:
+  dopo il cambio, rifare anche la chiave della macchina, perché quella vecchia è passata da GitHub.
+- **Un allarme acceso può non arrivare per colpa della memoria nuova?** Quasi mai, e **mai per un fermo o uno stop** (la memoria segna l'ora del fermo:
+  M1, due fermi due messaggi). Memoria persa, vuota o rotta: si rimanda, non si perde. Un caso solo, per gli altri allarmi: si spegne, proprio in quel giro GitHub non
+  riesce a salvare la memoria, poi lo stesso allarme si riaccende e il bot non è riuscito a mandarlo da sé (M1: un messaggio su due). Servono tre guasti
+  insieme. I giri veri dopo il cambio salvano e rileggono la memoria. Il rischio grande è un altro: quanto di rado gira (C456).
+
+## Invarianti modificati (seconda passata)
+- **Riferimento dello stop dopo una fase alla cieca**: provvisorio; alla prima lettura buona torna quello di prima, più i versamenti e meno i prelievi veri.
+- **Ribilancio fermato da un blocco**: si finisce appena il blocco si toglie, dentro la settimana (superato il 56, «resta a metà»).
+- **Lettura dei redditi**: tutto o niente, finestre di sei giorni, al massimo dieci richieste per giro, il resto dopo (prima oltre dieci pagine le righe si perdevano).
+- **«Riparti» e ripartenza da sola**: solo con almeno 500 USDT di saldo vero, oltre al pavimento del 65%.
+- Un effetto da sapere (N3): redditi illeggibili per oltre sei ore di un lunedì con una perdita realizzata, il conto chiude e riapre lo stesso giorno
+  (circa lo 0,4% di spese) invece di aspettare una settimana.
+- Limiti fissi, leva, stop 35%, pavimento 65%, pesi, strategia F5: **invariati**.
+
+## Cosa resta davvero prima dell'accensione
+**Codice**: C456 (segnale di vita verso un servizio esterno); **14 del primo avvio** (Medio), misurato oggi: ogni notte fra le 00:05 e le 00:19 un solo giro
+scarica i dati dei paper e in quei 14 minuti stop e pulsante non girano (`ops/results/0876-25dic-log-ribilancio.md`); il rimedio piccolo è richiamare
+`conto_vero.tick` fra un paper e l'altro in `main.py:2794-2830` (un solo buco di circa 4 minuti), quello intero un filo suo; C455; C458 con C375; il commit di
+`STRATEGIA` se sceglie la tendenza; la revisione finale. Gli altri Bassi non servono per accendere.
+
+**Decisioni di Alessio** (sì o no, nel piano al punto 4): a, d, f, g (70), i, j, k; prelievo vicino allo stop (C365); riaccensione a metà settimana; prelievo di
+tutto (C375); quanto capitale oltre i 1.000 USDT senza una misura (C289); F5 o F5 con la tendenza.
+
+**Suoi passi**: chiave di sola lettura per GitHub (2b, chiude il 54 ii); registrazione al servizio di avviso (C456); chiave di Binance senza prelievo e legata
+all'indirizzo; impostazioni dei future; soldi in USDT entro la domenica sera; «Approva questa versione»; «accendi il conto vero»; ok al riavvio.
+
+**Verifiche**: «solo riduzione» sotto i 5 USDT sul demo; quota degli ordini limite eseguiti al 300%.
+
+## Domande aperte (seconda passata)
+1. «Il pavimento scende del prelevato» confermato dalla sessione e non da Alessio: resta aperta dal 15 dicembre; basta metterla con la lettera c.
+2. Il bot sulla macchina ha un avviso per lo spazio su disco prima che sia pieno? Aperta dal 16 dicembre.

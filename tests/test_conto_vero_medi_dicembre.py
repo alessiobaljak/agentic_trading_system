@@ -195,3 +195,240 @@ def test_c353_l_avvio_dice_che_dopo_lo_stop_riparte_da_solo(tmp_path, monkeypatc
     assert testo.startswith("riparte da solo dal giorno dopo") and "Tieni fermo" in testo
     monkeypatch.setattr(cv.ContoVeroG1, "RIPARTENZA_DA_SOLA", False)
     assert "resta fermo" in d._ambiente(F._giorno(F.M1 + 2, 10))["dopo_lo_stop_sul_conto"]
+
+
+# ==== secondo gruppo del 25 dicembre: C449-C454 e «da 500 USDT in su» (reviews/reports/2026-12-25-conto-vero-medi.md) ====
+# ---- C449: un blocco dentro l'ora del ribilancio ----
+def _lunedi_con_ordini(tmp_path, monkeypatch, codice=None):
+    """Il lunedì alle 00:06 gli ordini di F5 sono piazzati: quello di AUSDT si esegue, quello di BUSDT resta sul libro."""
+    from tests.test_demo_binance import _attese
+    _attese(monkeypatch)
+    finto = T._Vero()
+    finto.equity, finto.posizioni_vive = "1000", True
+    d, fb, finto = T._conto(tmp_path, monkeypatch, finto, capitale=None, **({"codice": codice} if codice else {}))
+    F._f5(tmp_path, F.M0)
+    d.tick(F._giorno(F.M0 + 2, 12))
+    F._f5(tmp_path, F.M1)
+    d.tick(F._giorno(F.M1))
+    assert d.carica()["ordini"]["lista"] and finto.posizioni["AUSDT"] > 0 and finto.posizioni["BUSDT"] == 0
+    return d, fb, finto, d.carica()["obiettivi"]
+
+
+def _come_voluto(finto, obiettivi):
+    for s in ("AUSDT", "BUSDT"):
+        assert finto.posizioni[s] == pytest.approx(obiettivi[s], rel=0.01), s
+
+
+def test_c449_versione_non_approvata_nell_ora_il_ribilancio_si_finisce_dopo(tmp_path, monkeypatch):
+    """Sonda K1: blocco dalle 00:10 alle 02:00 del lunedì. Prima la gamba di BUSDT mancava per una settimana."""
+    codice = [None]
+    d, _, finto, obiettivi = _lunedi_con_ordini(tmp_path, monkeypatch, codice=lambda: codice[0])
+    t = F._giorno(F.M1)
+    codice[0] = "nessuna versione approvata dal proprietario"
+    d.tick(t + 300)
+    d.tick(t + 3700)
+    st = d.carica()
+    assert "ordini" not in st and st["ultimo_giorno"] == F.M1 - 1 and finto.posizioni["BUSDT"] == 0      # bloccato: niente a mercato
+    codice[0] = None
+    d.tick(t + 7200)
+    d.tick(t + 7200 + 3700)
+    _come_voluto(finto, obiettivi)
+    n = len(_post(finto))
+    for g in range(F.M1 + 1, F.M2):                      # una volta sola in tutta la settimana
+        d.tick(F._giorno(g))
+    assert len(_post(finto)) == n and d.carica()["ultimo_giorno"] == F.M1
+
+
+def test_c449_redditi_illeggibili_nell_ora_con_una_perdita_realizzata(tmp_path, monkeypatch):
+    """Sonda K6: i redditi non si leggono fra le 00:05 e le 03:00 e il ribilancio realizza −3%: il saldo sembra un prelievo e il resto a
+    mercato non parte. Quando i redditi tornano, il ribilancio si finisce senza chiudere niente."""
+    d, _, finto, obiettivi = _lunedi_con_ordini(tmp_path, monkeypatch)
+    t = F._giorno(F.M1)
+    finto.redditi_rotti, finto.equity = True, "970"
+    finto.entrate.append(F._riga_t("REALIZED_PNL", -30.0, t + 60))
+    for k in range(3, 70):
+        d.tick(t + 60 * k)
+    st = d.carica()
+    assert st["fase_nuova"]["perche"] == "prelievo" and "ordini" not in st and st["ultimo_giorno"] == F.M1 - 1
+    finto.redditi_rotti = False
+    d.tick(t + 3 * 3600)
+    d.tick(t + 3 * 3600 + 60)
+    d.tick(t + 4 * 3600 + 300)
+    st = d.carica()
+    assert "fase_nuova" not in st and st["conto_ridotto"]["capitale"] == 1000.0 and st["ultimo_giorno"] == F.M1
+    assert finto.posizioni["AUSDT"] > 0 > finto.posizioni["BUSDT"]
+    assert finto.posizioni["BUSDT"] == pytest.approx(obiettivi["BUSDT"], rel=0.05)
+
+
+def test_c449_ordini_tutti_eseguiti_la_decisione_resta_fatta(tmp_path, monkeypatch):
+    codice = [None]
+    d, _, finto, _ = _lunedi_con_ordini(tmp_path, monkeypatch, codice=lambda: codice[0])
+    for o in finto.ordini.values():
+        o["eseguito"] = True
+    codice[0] = "nessuna versione approvata dal proprietario"
+    d.tick(F._giorno(F.M1) + 3700)
+    assert d.carica()["ultimo_giorno"] == F.M1
+
+
+# ---- C450: lo stop sceso senza leggere i movimenti si riconta ----
+def _fase_alla_cieca(tmp_path, monkeypatch, movimenti, saldo):
+    """Con i redditi illeggibili dal mercoledì il saldo scende da 1.000 a ``saldo`` per i ``movimenti`` (tipo, importo); il lunedì dopo, passate
+    sei ore, la fase nuova parte misurando dal saldo."""
+    d, fb, finto = F._acceso_al_primo_lunedi(tmp_path, monkeypatch, equity="1000", minimo=False)
+    t = F._giorno(F.M1 + 2, 10)
+    d.tick(t)
+    finto.redditi_rotti, finto.equity = True, saldo
+    finto.entrate += [F._riga_t(tipo, v, t + 600 + k) for k, (tipo, v) in enumerate(movimenti)]
+    for k in range(20, 24):
+        d.tick(t + 60 * k)
+    F._f5(tmp_path, F.M2)
+    d.tick(F._giorno(F.M2))
+    d.tick(F._giorno(F.M2) + 6 * 3600 + 60)
+    st = d.carica()
+    assert st["ultimo_giorno"] == F.M2 and st["massimo"] == pytest.approx(float(saldo)) and st["stop_da_ricontare"]["massimo"] == 1000.0
+    return d, fb, finto, F._giorno(F.M2) + 6 * 3600 + 60
+
+
+def test_c450_una_perdita_scambiata_per_prelievo_torna_nello_stop(tmp_path, monkeypatch):
+    """Sonda Y1 (−20%): lo stop scende da 650 a 520 con un avviso; quando i movimenti si leggono torna a 650."""
+    d, fb, finto, t = _fase_alla_cieca(tmp_path, monkeypatch, [("REALIZED_PNL", -200.0)], "800")
+    assert "sceso di 200.00 USDT" in fb.get_rtdb("/conto_vero/allarmi/stop_sceso")["testo"]
+    finto.redditi_rotti = False
+    d.tick(t + 120)
+    st = d.carica()
+    assert st["massimo"] == pytest.approx(1000.0) and st["capitale_iniziale"] == pytest.approx(1000.0)
+    assert "stop_da_ricontare" not in st and fb.get_rtdb("/conto_vero/allarmi/stop_sceso") is None and not st.get("fermo")
+
+
+def test_c450_una_perdita_oltre_il_limite_fa_scattare_lo_stop_appena_si_legge(tmp_path, monkeypatch):
+    """Sonda Y11: da 1.000 a 600 per perdite mai lette. Appena si leggono lo stop scatta e il conto si chiude."""
+    d, _, finto, t = _fase_alla_cieca(tmp_path, monkeypatch, [("REALIZED_PNL", -400.0)], "600")
+    finto.redditi_rotti = False
+    d.tick(t + 120)
+    st = d.carica()
+    assert st["fermo"]["motivo"].startswith("stop sul conto") and finto.posizioni == VUOTO
+
+
+def test_c450_un_prelievo_vero_resta_un_prelievo(tmp_path, monkeypatch):
+    d, fb, finto, t = _fase_alla_cieca(tmp_path, monkeypatch, [("TRANSFER", -400.0)], "600")
+    finto.redditi_rotti = False
+    d.tick(t + 120)
+    st = d.carica()
+    assert st["massimo"] == pytest.approx(600.0) and not st.get("fermo") and "stop_da_ricontare" not in st
+    assert fb.get_rtdb("/conto_vero/allarmi/stop_sceso") is None
+
+
+def test_c450_prelievo_e_perdita_insieme(tmp_path, monkeypatch):
+    """300 prelevati e 100 persi: il massimo giusto è 1.000 − 300 = 700."""
+    d, _, finto, t = _fase_alla_cieca(tmp_path, monkeypatch, [("TRANSFER", -300.0), ("REALIZED_PNL", -100.0)], "600")
+    finto.redditi_rotti = False
+    d.tick(t + 120)
+    st = d.carica()
+    assert st["massimo"] == pytest.approx(700.0) and st["capitale_iniziale"] == pytest.approx(700.0) and not st.get("fermo")
+
+
+def test_c450_due_settimane_alla_cieca_vale_il_massimo_della_prima(tmp_path, monkeypatch):
+    """Sonda Y2: una perdita a settimana, tutte non lette: alla fine conta il massimo di prima della prima."""
+    d, _, finto, t = _fase_alla_cieca(tmp_path, monkeypatch, [("REALIZED_PNL", -100.0)], "900")
+    finto.equity = "800"
+    finto.entrate.append(F._riga_t("REALIZED_PNL", -100.0, t + 86400))
+    for k in range(4):
+        d.tick(t + 2 * 86400 + 60 * k)
+    F._f5(tmp_path, F.M3)
+    d.tick(F._giorno(F.M3))
+    d.tick(F._giorno(F.M3) + 6 * 3600 + 60)
+    st = d.carica()
+    assert st["massimo"] == pytest.approx(800.0) and st["stop_da_ricontare"]["massimo"] == 1000.0
+    finto.redditi_rotti = False
+    d.tick(F._giorno(F.M3) + 6 * 3600 + 180)
+    assert d.carica()["massimo"] == pytest.approx(1000.0)
+
+
+def test_redditi_dopo_una_macchina_ferma_a_lungo_finestre_sotto_i_sette_giorni(tmp_path, monkeypatch):
+    """Venti giorni fermi: una finestra sola sarebbe rifiutata a ogni lettura; ora le righe si leggono tutte, una volta sola."""
+    d, _, finto = F._acceso_al_primo_lunedi(tmp_path, monkeypatch, equity="1000", minimo=False)
+    t = F._giorno(F.M1 + 2, 10)
+    d.tick(t)
+    finto.entrate += [F._riga_t("FUNDING_FEE", 1.0, t + 86400 * k + 5000) for k in range(20)]
+    finto.equity = "1020"
+    n = len(finto.chiamate)
+    d.tick(t + 86400 * 20)
+    finestre = [int(q["endTime"]) - int(q["startTime"]) for _, p, q in finto.chiamate[n:] if p == "/fapi/v1/income" and "incomeType" not in q]
+    assert len(finestre) >= 4 and max(finestre) < 7 * 86400 * 1000
+    assert d.carica()["redditi"]["somma"] == pytest.approx(20.0)
+
+
+# ---- C452: l'attesa è di errori di fila ----
+def test_c452_l_attesa_dei_redditi_riparte_quando_si_leggono(tmp_path, monkeypatch):
+    d, _, finto = F._acceso_al_primo_lunedi(tmp_path, monkeypatch, equity="1000", minimo=False)
+    st = d.carica()
+    st["fase_nuova"], st["capitale_in_attesa"], st["prelievo"] = {"perche": "prelievo", "aspetta_i_redditi_dal": 1.0}, 1e7, {"visto": 1.0}
+    d._redditi_letti = 0.0
+    d._aggiorna_redditi(d._cliente, st, F._giorno(F.M1 + 2, 10))
+    assert st["redditi"]["errori"] == 0 and "aspetta_i_redditi_dal" not in st["fase_nuova"]
+
+
+# ---- C451: i rami senza test ----
+def test_c451_una_copia_che_rompe_il_capitale_vale_il_fermo(tmp_path, monkeypatch):
+    """Sonda W4: ``conto_ridotto.dal`` è un testo: passa il controllo della copia e rompe `conto_ridotto` a ogni giro."""
+    d2, _, finto = _copia_cambiata(tmp_path, monkeypatch, lambda s: (s["conto_ridotto"].update(dal="ieri"), s["redditi"].update(fase="x")))
+    t = F._giorno(F.M1 + 2, 10)
+    for k in range(3):
+        d2.tick(t + 61 * k)
+    assert d2.carica()["fermo"]["motivo"].startswith("stato del conto vero perso") and finto.posizioni == VUOTO
+
+
+def test_c451_binance_che_non_risponde_dopo_la_ripresa_non_chiude_niente(tmp_path, monkeypatch):
+    """Sonda W1: dieci giri di rete giù non contano come giri storti."""
+    import requests
+    d2, _, finto = _copia_cambiata(tmp_path, monkeypatch, lambda s: None)
+    vero, giu = finto.__class__.__call__, [True]
+
+    def chiamata(self, metodo, url, headers=None, timeout=None):
+        if giu[0] and "/fapi/v2/account" in url:
+            raise requests.ConnectionError("rete giù")
+        return vero(self, metodo, url, headers, timeout)
+    monkeypatch.setattr(finto.__class__, "__call__", chiamata)
+    t = F._giorno(F.M1 + 2, 10)
+    for k in range(10):
+        d2.tick(t + 61 * k)
+    giu[0] = False
+    d2.tick(t + 61 * 11)
+    assert not d2.carica().get("fermo") and finto.posizioni["AUSDT"] > 0 > finto.posizioni["BUSDT"]
+
+
+def test_c451_senza_un_ribilancio_a_meta_la_decisione_non_si_rifa(tmp_path, monkeypatch):
+    d2, _, finto = _copia_cambiata(tmp_path, monkeypatch, lambda s: None)
+    n = len(_post(finto))
+    d2.tick(F._giorno(F.M1 + 2, 10))
+    st = d2.carica()
+    assert "decisione_da_rifare" not in st["ripreso_dalla_copia"] and st["ultimo_giorno"] == F.M1 and len(_post(finto)) == n
+
+
+# ---- C454: una copia con l'ora del controllo nel futuro ----
+def test_c454_lo_stop_si_controlla_subito_dopo_la_ripresa(tmp_path, monkeypatch):
+    d2, _, finto = _copia_cambiata(tmp_path, monkeypatch, lambda s: s.update(ultimo_controllo_stop=9e9))
+    finto.equity, finto.non_realizzato = "600", -400.0
+    d2.tick(F._giorno(F.M1 + 2, 10))
+    assert d2.carica()["fermo"]["motivo"].startswith("stop sul conto") and finto.posizioni == VUOTO
+
+
+# ---- il proprietario, 13 dicembre 2026: dopo lo stop si riparte «da 500 USDT in su» ----
+@pytest.mark.parametrize("resta,riparte", [("480", False), ("520", True)])
+def test_dopo_lo_stop_si_riparte_da_500_in_su(tmp_path, monkeypatch, resta, riparte):
+    """Conto partito con 720 (pavimento 468), salito e poi fermato dallo stop: con 480 resta fermo e vuoto, con 520 riparte."""
+    d, fb, finto = F._acceso_al_primo_lunedi(tmp_path, monkeypatch, equity="720")
+    finto.equity, finto.non_realizzato = "820", 100.0
+    d.tick(F._giorno(F.M1 + 1, 10))
+    finto.equity, finto.non_realizzato = resta, float(resta) - 720.0
+    d.tick(F._giorno(F.M1 + 2, 10))
+    assert d.carica()["fermo"]["motivo"].startswith("stop sul conto") and finto.posizioni == VUOTO
+    finto.non_realizzato = 0.0
+    finto.entrate.append(F._riga_t("REALIZED_PNL", float(resta) - 720.0, F._giorno(F.M1 + 2, 10) + 5))
+    for k in range(1, 4):
+        d.tick(F._giorno(F.M1 + 2, 10) + 120 * k)
+    d.tick(F._giorno(F.M1 + 3, 1))
+    st = d.carica()
+    assert bool(st.get("fermo")) is not riparte
+    if not riparte:
+        assert "sotto il minimo di 500" in fb.get_rtdb("/conto_vero/allarmi/riparti")["testo"] and st["fermo"]["ripartenza_da_sola_rifiutata"]

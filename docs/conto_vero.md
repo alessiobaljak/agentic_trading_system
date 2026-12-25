@@ -64,19 +64,23 @@ La sessione non può: niente accesso a Binance, a Firebase e alla macchina.
       leva 5; stop a −35% dal massimo, con il pavimento al 65% del capitale di partenza; una decisione di F5 vale la sua settimana;
    c. **prelievo**: vale subito, non chiude niente, e lo stop scende della stessa cifra (deciso il 13 dicembre). Se porta il conto sotto i 500 USDT,
       il lunedì dopo il bot chiude tutto e resta vuoto finché non si versa. **Versamento**: entra il lunedì dopo, lo stop sale della stessa cifra
-      (deciso il 13 dicembre). Con i movimenti di Binance illeggibili la decisione del lunedì aspetta al massimo sei ore, poi il bot chiude,
-      rilegge il saldo e riparte da lì (25 dicembre);
-   d. **ogni commit che tocca un file caricato dal bot** ferma gli ordini nuovi finché la versione non è riapprovata; un ribilancio in corso resta
-      a metà e la decisione della settimana si esegue appena il blocco finisce. Proposta: dal giorno dell'accensione niente commit sul codice
+      (deciso il 13 dicembre). Se il saldo è sceso e i movimenti di Binance non si leggono, la decisione del lunedì aspetta al massimo sei ore, poi
+      il bot chiude, rilegge il saldo e riparte da lì, con un avviso al telefono che dice di quanto è sceso lo stop; appena i movimenti si leggono
+      rifà il conto: un prelievo resta un prelievo, una perdita torna nello stop (25 dicembre; proposta: sì). Un prelievo con il conto già
+      vicino allo stop può farlo scattare (proposta: va bene); prelevare tutto chiude tutto (proposta: sì);
+   d. **ogni commit che tocca un file caricato dal bot** ferma gli ordini nuovi finché la versione non è riapprovata; la decisione della settimana, anche
+      un ribilancio rimasto a metà, si finisce appena il blocco si toglie (dal 25 dicembre). Spento e riacceso a metà settimana compra subito
+      (proposta: sì). Proposta: dal giorno dell'accensione niente commit sul codice
       del bot fra la domenica sera e il lunedì mattina;
    e. **stato perso**: si riprende dalla copia su Firebase, senza chiudere niente (deciso il 13 dicembre); un ribilancio rimasto a metà si rifà
-      dalla decisione della strategia (proposta, nel codice dal 25 dicembre); se la copia dà errore per tre minuti, chiude tutto e aspetta «riparti»;
+      dalla decisione della strategia (proposta, nel codice dal 25 dicembre); se la copia dà errore per tre minuti, chiude tutto e aspetta «riparti»; con il file
+      e la copia persi tutti e due, lo stop riparte dal saldo di Binance (deciso il 13 dicembre);
    f. **F5 non decide** (file vecchio, pesi vuoti o fuori dai limiti, codice non approvato): il conto tiene le posizioni della settimana prima,
       protette dallo stop, senza limite di tempo. Proposta: sì. Il conto vero dipende dal paper di F5 acceso;
    g. **prima della prima accensione** il conto dei future deve essere vuoto: se non lo è il bot non compra e lo stop non tocca quelle posizioni.
       Proposta: va bene così (il revisore preferirebbe che lo stop le chiudesse, problema 70);
-   h. **dopo lo stop sul conto** riparte da solo e compra il lunedì dopo (deciso il 12 dicembre), a conto vuoto e sopra il pavimento del 65%; sotto
-      il pavimento serve lui. «Tieni fermo» nella dashboard lo impedisce. Dopo il pulsante «Chiudi tutto» serve il suo «Riparti» in due passi;
+   h. **dopo lo stop sul conto** riparte da solo e compra il lunedì dopo (deciso il 12 dicembre), a conto vuoto, sopra il pavimento del 65% e con
+      almeno 500 USDT (confermato il 13 dicembre); sotto, serve lui. «Tieni fermo» nella dashboard lo impedisce. Dopo il pulsante «Chiudi tutto» serve il suo «Riparti» in due passi;
    i. **niente stop per singola moneta**: proteggono lo stop sul conto e il pulsante; se Binance blocca l'indirizzo della macchina, in quel tempo
       resta solo la liquidazione. Proposta: sì;
    j. **ordini**: limite per un'ora, poi a mercato; una chiusura intera sotto il minimo di Binance parte con «solo riduzione», le altre variazioni

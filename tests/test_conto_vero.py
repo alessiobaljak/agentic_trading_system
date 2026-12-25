@@ -376,6 +376,8 @@ def test_dopo_un_blocco_la_decisione_non_eseguita_si_esegue_appena_finisce(tmp_p
     d, fb, finto = _conto(tmp_path, monkeypatch, codice=lambda: codice[0])
     _fino_alla_decisione_dopo(d, tmp_path)
     assert len(_limite(finto)) == 2
+    for o in finto.ordini.values():                    # tutti eseguiti: non c'è niente da finire (a metà: C449, qui sotto nel suo file)
+        o["eseguito"] = True
     codice[0] = "nessuna versione approvata dal proprietario"
     d.tick(DOPO + 7200)
     codice[0] = None
