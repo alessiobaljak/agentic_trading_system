@@ -493,3 +493,8 @@ Soglie per scrivere le regole: guadagno lordo a operazione almeno 3 volte le spe
 ## 24 dicembre 2026, sera: domanda del proprietario sullo stop di notte
 * **182, stop di notte sulla 176**: dal 6/12/2026 si scambia di notte e fuori orario si può uscire da anni, ma lo stop peggiora: 17,9% l'anno contro 30,4%, stessa discesa. Quando scatta si esce in media a −6,5%, aspettando l'apertura sarebbe −5,2%: di notte le cadute in parte rientrano.
 * **183, presa di profitto al 3% con ordine limite**: nella 182 lasciava uguale il guadagno e alzava i giorni buoni da 58 a 62 su 100. **Esito: bocciata dal revisore**: molte uscite erano su scambi fuori borsa arrivati in ritardo; con i soli scambi di borsa 22,0% l'anno contro 30,4%, 4-5 giorni buoni in più su 100. Il 2025-2026 resta chiuso.
+
+## 25 dicembre 2026, giro delle 7:43: quali dati mancano al modello della notte
+* **184, la 176 con le notizie della SEC note alle 15:30** (risultati attesi stanotte, comunicati di oggi, emissioni di azioni), settore e titoli gemelli, vendite allo scoperto del giorno prima: stima dello scout +3 punti l'anno, probabilità 0,30. Fonti: Frazzini e Lamont 2007, Boudoukh e altri 2019; contro: Lou, Polk e Skouras.
+* **Dati che non si trovano gratis**: squilibri annunciati dell'asta di chiusura, storia del prestito difficile, calendario dei risultati e opzioni per titolo salvati al loro giorno prima di aprile 2021.
+* **Rinviate**: futures e borse estere (uguali per tutti i titoli: servirebbe la sensibilità di ciascuno); scadenze delle opzioni (senza opzioni per titolo non distinguono); entrate e uscite dagli indici (famiglia chiusa: 67, 78, 157).
