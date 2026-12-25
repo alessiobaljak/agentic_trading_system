@@ -1,3 +1,5 @@
+> **Superato il 25/12/2026**: il proprietario non vuole un terzo conto; e sul demo di Alpaca gli ordini d'asta si eseguono al prezzo del momento, non all'asta (Alpaca, forum 13906 e 19155). Il codice è in `stock/demo_notte/`.
+
 # Terzo demo: la notte con il modello, con ordini d'asta veri (progetto del 24/12/2026, NON costruito: aspetta il sì del proprietario)
 
 **A cosa serve**: misurare l'unica cosa che i calcoli non dicono: quanti ordini d'asta si eseguono, per intero e a che prezzo. Non serve a guadagnare. Limite noto: la documentazione di Alpaca dice che il conto demo esegue contro il prezzo del momento e non nomina le aste: la prova dice se ordini, orari, vendite allo scoperto e uscite funzionano; lo scarto

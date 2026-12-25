@@ -23,7 +23,7 @@ function Scheda({ def, d, tutte, adesso }: { def: DefAzioni; d: DatiAzioni; tutt
   if (!d.dr.stato) {
     return (
       <SchedaSenzaNumeri nome={def.nome} colore={def.colore} tipo={def.tipo} descrizione={def.descrizione}
-        testo={!d.dr.arrivato ? 'Lettura in corso…' : def.pagina === 'demo176' ? 'Parte dopo l\'installazione sulla macchina: qui compare la prima notte finita.' : def.tipo === 'demo' ? 'Nessun dato ancora dal servizio sulla macchina.'
+        testo={!d.dr.arrivato ? 'Lettura in corso…' : def.pagina === 'demo176' ? 'Non accesa: sul conto demo gli ordini costano più di quanto guadagna una notte. Si decide insieme.' : def.tipo === 'demo' ? 'Nessun dato ancora dal servizio sulla macchina.'
           : 'In attesa del primo giorno di calcolo.'} />
     );
   }
