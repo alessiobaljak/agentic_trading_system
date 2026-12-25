@@ -1065,7 +1065,8 @@ def test_lo_snapshot_pubblica_solo_se_il_controllo_del_bot_e_vecchio(monkeypatch
 
 def test_il_workflow_e_la_lista_bianca_chiamano_il_ripiego():
     yml = open(".github/workflows/snapshot.yml", encoding="utf-8").read()
-    assert "python -m scripts.state_snapshot --publish-controllo" in yml
+    # dal 25 dicembre 2026 da GitHub si può solo leggere Firebase: niente ripiego del controllo orario
+    assert "run: python -m scripts.state_snapshot\n" in yml and "state_snapshot --publish-controllo" not in yml
     assert "git add docs/state.md" in yml                          # il commit resta com'era
     txt = open("ops/allowlist.example", encoding="utf-8").read()
     assert "controllo:    .venv/bin/python -m scripts.controllo" in txt

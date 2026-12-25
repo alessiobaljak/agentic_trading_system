@@ -31,12 +31,19 @@ Revisione del 27 novembre 2026, secondo giro (reviews/reports/2026-11-27-bot-bis
 * problema 220: il limite di uno all'ora si conta per tipo di avviso del bot, come fa il bot (`_tipo_dell_avviso`: il nodo
   `limiti_binance` ha due tipi, il blocco 418 e il 429 che dura), e non vale per il fermo: un fermo nuovo senza `telefono` parte
   sempre (anche il bot lo manda sempre, `SEMPRE_AL_TELEFONO`).
+
+Dal 25 dicembre 2026 (il proprietario, 13 dicembre: i lavori di GitHub possono solo leggere Firebase; problema 54): la memoria degli
+avvisi gia' mandati (/monitor/...) non sta piu' su Firebase ma in un file (`MONITOR_MEMORIA`, tenuto fra un giro e l'altro dalla cache di
+GitHub Actions). Memoria persa o illeggibile: gli allarmi accesi in quel momento si rimandano una volta, mai il contrario.
 """
 from __future__ import annotations
 
 import html
+import json
+import os
 import time
 from datetime import datetime
+from pathlib import Path
 
 from bot.core.firebase_client import get_firebase
 from bot.execution.notifier import TelegramNotifier
@@ -64,6 +71,31 @@ MEMORIA_TELEFONO_S = 2 * 86400
 LIMITE_429_S = 1800
 #: problema 219: la prima volta che il monitor ha visto acceso ogni 429 (per i nodi senza `dal`): {chiave: ora}
 NODO_429_VISTI = "/monitor/limiti_429_visti"
+
+
+class MemoriaSuFile:
+    """La memoria del monitor in un file JSON, con le stesse due funzioni del client di Firebase (`get_rtdb`, `set_rtdb`). Un file che
+    manca o non si legge vale come memoria vuota."""
+
+    def __init__(self, percorso) -> None:
+        self.percorso = Path(percorso)
+        try:
+            dati = json.loads(self.percorso.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            dati = {}
+        self.dati = dati if isinstance(dati, dict) else {}
+
+    def get_rtdb(self, nodo: str):
+        return self.dati.get(nodo)
+
+    def set_rtdb(self, nodo: str, valore) -> bool:
+        if valore is None:
+            self.dati.pop(nodo, None)
+        else:
+            self.dati[nodo] = valore
+        self.percorso.parent.mkdir(parents=True, exist_ok=True)
+        self.percorso.write_text(json.dumps(self.dati, ensure_ascii=False, sort_keys=True), encoding="utf-8")
+        return True
 
 
 def _ora(ts) -> str:
@@ -183,22 +215,24 @@ def _tenuto_fuori_dal_bot(chiave: str, nodo: dict, telefono_del_bot: dict, now: 
     return None
 
 
-def avvisa_allarmi(fb, notifier, now: float | None = None) -> int:
+def avvisa_allarmi(fb, notifier, now: float | None = None, memoria=None) -> int:
     """Manda al telefono gli allarmi nuovi, una volta per allarme finche' resta acceso, e aggiorna /monitor/avvisati (un
     allarme spento ne esce: se si riaccende, si manda di nuovo). Un allarme gia' mandato dal bot (`telefono`) si segna senza
     rimandarlo. Uno che il bot tiene fuori di proposito (`_tenuto_fuori_dal_bot`) non si manda: il 429 resta fuori dagli
     avvisati (se lo stesso nodo diventa un 418 senza `telefono`, si giudica di nuovo), quello del limite di uno all'ora si segna
     come gli altri mandati dal bot. Un invio
-    che non riesce non si segna: si riprova al giro dopo. Torna quanti messaggi ha mandato."""
+    che non riesce non si segna: si riprova al giro dopo. Torna quanti messaggi ha mandato. ``memoria``: dove stanno gli avvisi gia'
+    mandati (`MemoriaSuFile`; senza, Firebase come prima del 25 dicembre 2026)."""
     now = time.time() if now is None else now
+    memoria = fb if memoria is None else memoria
     accesi = _nodi_accesi(fb)
-    prima = fb.get_rtdb(NODO_AVVISATI)
+    prima = memoria.get_rtdb(NODO_AVVISATI)
     prima = dict(prima) if isinstance(prima, dict) else {}
-    del_bot_prima = fb.get_rtdb(NODO_TELEFONO_DEL_BOT)
+    del_bot_prima = memoria.get_rtdb(NODO_TELEFONO_DEL_BOT)
     del_bot_prima = dict(del_bot_prima) if isinstance(del_bot_prima, dict) else {}
     del_bot = {k: v for k, v in del_bot_prima.items()
                if _numero(v) is not None and now - float(v) <= MEMORIA_TELEFONO_S}
-    visti_prima = fb.get_rtdb(NODO_429_VISTI)
+    visti_prima = memoria.get_rtdb(NODO_429_VISTI)
     visti_prima = dict(visti_prima) if isinstance(visti_prima, dict) else {}
     visti_429 = {k: (visti_prima[k] if _numero(visti_prima.get(k)) is not None else now)        # problema 219
                  for k, (_, _, nodo) in accesi.items() if _e_un_429(k, nodo)}
@@ -225,11 +259,11 @@ def avvisa_allarmi(fb, notifier, now: float | None = None) -> int:
         else:
             print(f"[monitor] allarme non mandato, si riprova al giro dopo: {chiave}")
     if dopo != prima:
-        fb.set_rtdb(NODO_AVVISATI, dopo or None)
+        memoria.set_rtdb(NODO_AVVISATI, dopo or None)
     if del_bot != del_bot_prima:
-        fb.set_rtdb(NODO_TELEFONO_DEL_BOT, del_bot or None)
+        memoria.set_rtdb(NODO_TELEFONO_DEL_BOT, del_bot or None)
     if visti_429 != visti_prima:
-        fb.set_rtdb(NODO_429_VISTI, visti_429 or None)
+        memoria.set_rtdb(NODO_429_VISTI, visti_429 or None)
     print(f"[monitor] allarmi accesi dei due demo e del conto vero: {len(accesi)} ({mandati} mandati ora)")
     return mandati
 
@@ -257,7 +291,8 @@ def main() -> None:
         print(f"[monitor] bot ONLINE (heartbeat {int(now - float(heartbeat))}s fa)")
 
     # il fermo e gli allarmi del demo e del conto vero (al posto della perdita del giorno del vecchio /risk_state)
-    avvisa_allarmi(fb, notifier)
+    percorso = os.environ.get("MONITOR_MEMORIA", "").strip()
+    avvisa_allarmi(fb, notifier, memoria=MemoriaSuFile(percorso) if percorso else None)
 
 
 if __name__ == "__main__":

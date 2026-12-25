@@ -7,6 +7,14 @@ on:
     - cron: "*/15 * * * *"
   workflow_dispatch: {}
 
+permissions:
+  contents: read
+
+# un giro alla volta: la memoria degli avvisi passa da un giro all'altro con la cache
+concurrency:
+  group: bot-monitoring
+  cancel-in-progress: false
+
 jobs:
   monitor:
     runs-on: ubuntu-latest
@@ -19,10 +27,23 @@ jobs:
           cache: pip
       - name: Install deps
         run: pip install -r requirements.txt
+      # gli avvisi già mandati al telefono (scripts/monitor.py, MemoriaSuFile): dal 25 dicembre 2026 non più su Firebase, che da qui si
+      # può solo leggere
+      - uses: actions/cache/restore@v4
+        with:
+          path: .monitor/memoria.json
+          key: monitor-memoria-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: monitor-memoria-
       - name: Heartbeat check
         env:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           FIREBASE_RTDB_URL: ${{ secrets.FIREBASE_RTDB_URL }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MONITOR_MEMORIA: .monitor/memoria.json
         run: python -m scripts.monitor
+      - uses: actions/cache/save@v4
+        if: always() && hashFiles('.monitor/memoria.json') != ''
+        with:
+          path: .monitor/memoria.json
+          key: monitor-memoria-${{ github.run_id }}-${{ github.run_attempt }}

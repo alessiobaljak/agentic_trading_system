@@ -30,8 +30,26 @@ def _line(name: str, status: str, detail: str = "") -> None:
         _FALLITI.append(name)
 
 
+def _solo_lettura(fb) -> bool:
+    """Vero se la chiave di GitHub NON puo' scrivere (il proprietario, 13 dicembre 2026: i lavori di GitHub possono solo leggere Firebase;
+    chi scrive potrebbe approvare da se' la versione del conto vero, problema 54). Si prova a scrivere in `_healthcheck`: deve
+    essere rifiutato su Realtime Database e su Firestore."""
+    scritti = []
+    if settings.FIREBASE_RTDB_URL and fb.set_rtdb("/_healthcheck/github_ci", {"ok": True}):
+        scritti.append("RTDB")
+    try:
+        fb.set_doc("_healthcheck", "github_ci", {"ok": True, "src": "github_actions"})
+        scritti.append("Firestore")
+    except Exception:  # noqa: BLE001
+        pass
+    _line("Firebase, sola lettura", FAIL if scritti else OK,
+          f"la chiave puo' ancora scrivere su {' e '.join(scritti)}: e' quella piena, va cambiata" if scritti else
+          "scritture rifiutate, come deve essere")
+    return not scritti
+
+
 def check_firebase() -> bool:
-    """Ritorna True se Firebase è raggiungibile in lettura/scrittura."""
+    """Ritorna True se Firebase si legge e non si puo' scrivere (dal 25 dicembre 2026; prima lettura e scrittura)."""
     if not settings.FIREBASE_SERVICE_ACCOUNT:
         _line("Firebase", FAIL, "secret FIREBASE_SERVICE_ACCOUNT NON impostato")
         return False
@@ -48,23 +66,15 @@ def check_firebase() -> bool:
         if not fb.is_live:
             _line("Firebase", FAIL, "init non riuscito (credenziali/permessi)")
             return False
-        fb.set_doc("_healthcheck", "github_ci", {"ok": True, "src": "github_actions"})
-        got = fb.get_doc("_healthcheck", "github_ci")
-        ok = bool(got and got.get("ok"))
-        rtdb_ok = True
-        rtdb_detail = "Firestore R/W"
+        fb.get_doc("dashboard", "controllo")            # Firestore: solleva se la lettura non e' ammessa
+        dettaglio, letto = "Firestore letto", True
         if settings.FIREBASE_RTDB_URL:
-            try:
-                fb.set_rtdb("/_healthcheck/github_ci", {"ok": True})
-                rtdb_ok = bool((fb.get_rtdb("/_healthcheck/github_ci") or {}).get("ok"))
-                rtdb_detail += " + RTDB R/W"
-            except Exception as exc:  # noqa: BLE001
-                rtdb_ok = False
-                rtdb_detail += f" (RTDB FAIL: {str(exc)[:60]})"
+            letto = isinstance(fb.get_rtdb("/bot_status"), dict)
+            dettaglio += " + RTDB letto" if letto else " (RTDB: /bot_status non letto)"
         else:
-            rtdb_detail += " (RTDB_URL assente — impostalo per lo stato live)"
-        _line("Firebase", OK if (ok and rtdb_ok) else FAIL, rtdb_detail)
-        return ok and rtdb_ok
+            dettaglio += " (RTDB_URL assente — impostalo per lo stato live)"
+        _line("Firebase, lettura", OK if letto else FAIL, dettaglio)
+        return _solo_lettura(fb) and letto
     except Exception as exc:  # noqa: BLE001
         _line("Firebase", FAIL, str(exc)[:140])
         return False

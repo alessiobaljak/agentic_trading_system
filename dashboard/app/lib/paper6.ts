@@ -5,9 +5,11 @@
  *
  * Le candidate del programma 6 (research/programma6/paper/) si calcolano ogni mattina fuori dalla macchina, dai dati
  * pubblici di Binance del giorno prima; `scripts/pubblica_paper6.py`, lanciato da GitHub Actions, scrive il documento
- * in RTDB `/paper6` e in Firestore `dashboard/paper6`. Niente soldi veri, niente ordini: e' una misura.
+ * in `app/data/paper6.json` (fino al 25 dicembre 2026 su Firebase, che da GitHub adesso si puo' solo leggere). Niente
+ * soldi veri, niente ordini: e' una misura.
  */
-import { creaDocumentoVivo, useDocumentoVivo } from './controllo';
+import { useEffect, useState } from 'react';
+import paper6 from '../data/paper6.json';
 
 export interface CandidataPaper6 {
   nome?: string | null;
@@ -57,8 +59,14 @@ export interface EventoN3 {
   fermata?: boolean | null;
 }
 
-const storePaper6 = creaDocumentoVivo<DocPaper6>('/paper6', 'dashboard', 'paper6');
+const DOC = paper6 as unknown as DocPaper6;
 
 export function usePaper6(): { doc: DocPaper6 | null; caricamento: boolean; etaS: number | null } {
-  return useDocumentoVivo<DocPaper6>(storePaper6);
+  // l'eta' si calcola nel browser, dopo il primo disegno (il server ha un'altra ora)
+  const [etaS, setEtaS] = useState<number | null>(null);
+  useEffect(() => {
+    const t = DOC.meta?.generato_at;
+    setEtaS(t ? Math.max(0, Date.now() / 1000 - t) : null);
+  }, []);
+  return { doc: DOC, caricamento: false, etaS };
 }

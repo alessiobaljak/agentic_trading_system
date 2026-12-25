@@ -1,10 +1,11 @@
 """Pubblica il paper del programma 6 sulla dashboard (20 ott 2026).
 
 Il paper delle candidate del programma 6 (`research/programma6/paper/`) si calcola fuori dalla macchina, ogni mattina,
-dai dati pubblici di Binance, e finisce nel repository (`paper.json`). La dashboard legge solo Firebase: questo script
-prende `paper.json` e lo scrive in RTDB `/paper6` e in Firestore `dashboard/paper6`, gia' ridotto a quello che il
-pannello mostra. Lo lancia GitHub Actions (`.github/workflows/snapshot.yml`), che ha gia' le credenziali di Firebase:
-sulla macchina non serve installare niente. Non tocca il bot, le posizioni, i trade o il saldo del paper del bot.
+dai dati pubblici di Binance, e finisce nel repository (`paper.json`). Questo script lo riduce a quello che il pannello
+mostra e lo scrive in `dashboard/app/data/paper6.json`, che la dashboard legge da se'. Lo lancia GitHub Actions
+(`.github/workflows/snapshot.yml`). Fino al 25 dicembre 2026 lo scriveva su Firebase: da allora i lavori di GitHub
+possono solo leggere Firebase (decisione del proprietario del 13 dicembre). Non tocca il bot, le posizioni, i trade o
+il saldo del paper del bot, e non usa nessuna chiave.
 
 Uso: python -m scripts.pubblica_paper6 [percorso di paper.json]
 """
@@ -17,6 +18,7 @@ from pathlib import Path
 
 RADICE = Path(__file__).resolve().parents[1]
 FONTE = RADICE / "research" / "programma6" / "paper" / "paper.json"
+USCITA = RADICE / "dashboard" / "app" / "data" / "paper6.json"
 
 DESCRIZIONI = {
     "F3": "funding fra monete, pesi secondo la volatilità",
@@ -95,6 +97,20 @@ def documento(paper: dict, adesso: float | None = None) -> dict:
     }
 
 
+def scrivi(doc: dict, uscita: Path = USCITA) -> bool:
+    """Scrive il documento solo se i numeri sono cambiati (l'ora da sola non conta): vero se ha scritto."""
+    def senza_ora(d: dict) -> dict:
+        return {**d, "meta": {k: v for k, v in (d.get("meta") or {}).items() if k != "generato_at"}}
+    nuovo = json.loads(json.dumps(doc, ensure_ascii=False))
+    try:
+        if senza_ora(json.loads(uscita.read_text(encoding="utf-8"))) == senza_ora(nuovo):
+            return False
+    except (OSError, ValueError, AttributeError):
+        pass
+    uscita.write_text(json.dumps(nuovo, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return True
+
+
 def main(argv=None) -> int:
     argv = list(sys.argv[1:] if argv is None else argv)
     fonte = Path(argv[0]) if argv else FONTE
@@ -102,11 +118,8 @@ def main(argv=None) -> int:
         print(f"[paper6] {fonte} non c'e': niente da pubblicare")
         return 0
     doc = documento(json.loads(fonte.read_text(encoding="utf-8")))
-    from bot.core.firebase_client import get_firebase
-    fb = get_firebase()
-    fb.set_rtdb("/paper6", doc)
-    fb.set_doc("dashboard", "paper6", doc)
-    print(f"[paper6] pubblicato: dati fino al {doc['dati_fino_al']}, {len(doc['candidate'])} candidate")
+    scritto = scrivi(doc)
+    print(f"[paper6] {'scritto' if scritto else 'gia uguale'}: dati fino al {doc['dati_fino_al']}, {len(doc['candidate'])} candidate")
     return 0
 
 

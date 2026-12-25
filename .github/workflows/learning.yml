@@ -3,10 +3,11 @@ name: nightly-learning-loop
 # Learning Loop notturno (il cuore adattivo). Ogni notte alle 02:00 UTC legge i
 # trade da Firebase, calcola le metriche segmentate, aggiorna il memory_report e
 # i pesi dinamici per strategia × regime, e (la domenica) genera l'insight RAG.
+#
+# FERMO dal 25 dicembre 2026: è del vecchio sistema (fermo dal 13 ottobre) e scrive su Firebase, che da GitHub si può solo leggere
+# (decisione del proprietario del 13 dicembre, problema 54). Resta solo a mano.
 on:
-  schedule:
-    - cron: "0 2 * * *"      # 02:00 UTC ogni giorno
-  workflow_dispatch: {}       # esecuzione manuale on-demand
+  workflow_dispatch: {}
 
 jobs:
   learn:
