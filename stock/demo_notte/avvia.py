@@ -15,7 +15,7 @@ import os
 import sys
 import time
 import traceback
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pandas as pd
@@ -116,7 +116,7 @@ def ancora_in_mano(stato: dict, adesso: datetime) -> str | None:
     a, oggi = stato.get("aperta"), adesso.date()
     if not a:
         return None
-    tardi = adesso.hour * 60 + adesso.minute >= ORA_IN_MANO and len(E.giorni_borsa(oggi, oggi)) > 0
+    tardi = adesso.hour * 60 + adesso.minute >= ORA_IN_MANO and len(E.giorni_borsa(oggi, oggi + timedelta(days=1))) > 0
     dovuta = oggi if tardi else E.giorno_prima(pd.Timestamp(oggi)).date()
     return a["giorno"] if a["giorno"] < str(dovuta) else None
 
