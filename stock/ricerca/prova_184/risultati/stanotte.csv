@@ -1,0 +1,21 @@
+conto,versione,lato,stanotte,quota_posizioni,pb_lordi,perdita_quota
+completo,V2,comprati,0,98.453,23.492,
+completo,V2,comprati,1,1.547,29.394,
+completo,V2,venduti,0,98.128,4.676,
+completo,V2,venduti,1,1.872,-5.719,
+completo,V2,10 notti peggiori,1,0.600,,2.205
+completo,V0,comprati,0,84.750,26.829,
+completo,V0,comprati,1,15.250,22.055,
+completo,V0,venduti,0,98.935,4.251,
+completo,V0,venduti,1,1.065,16.000,
+completo,V0,10 notti peggiori,1,4.000,,3.963
+partenza,V2,comprati,0,98.458,24.195,
+partenza,V2,comprati,1,1.542,32.854,
+partenza,V2,venduti,0,98.208,3.436,
+partenza,V2,venduti,1,1.792,-3.073,
+partenza,V2,10 notti peggiori,1,1.800,,4.014
+partenza,V0,comprati,0,83.773,28.124,
+partenza,V0,comprati,1,16.227,27.912,
+partenza,V0,venduti,0,98.960,3.406,
+partenza,V0,venduti,1,1.040,11.060,
+partenza,V0,10 notti peggiori,1,4.200,,4.169

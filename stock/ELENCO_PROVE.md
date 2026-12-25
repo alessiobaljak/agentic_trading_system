@@ -201,6 +201,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 181 | Il modello della notte, ma tenendo le azioni 5 giorni | no | E (−2,6% l'anno, 2 anni buoni su 7) | non aperto |
 | 182 | Lo stop di notte sulla strategia di notte | no | E (toglie più di un terzo del guadagno, discesa uguale) | non aperto |
 | 183 | Incassare di notte al 3% di guadagno con un ordine limite | no | E, revisore (contando solo gli scambi veri di borsa toglie 8 punti l'anno; 4-5 giorni buoni in più su 100) | non aperto |
+| 184 | La strategia di notte con in più le notizie ufficiali delle società | no | E (33,6% contro 30,4% l'anno e discesa minore, ma la differenza può essere caso: t 1,45 contro 2 chiesto) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
