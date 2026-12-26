@@ -536,3 +536,8 @@ Soglie per scrivere le regole: guadagno lordo a operazione almeno 3 volte le spe
 * **In coda**: amministratori che comprano fuori dalla loro abitudine (+2, 0,07; la 128 sullo stesso dato è andata molto male); corto sui titoli con molte consegne mancate (manca il prestito); interesse allo scoperto per titolo (storia gratis da verificare); segnali dalle opzioni (132, dati buoni solo dal 2021).
 * Video: due ricerche, nessuna regola completa.
 
+## 26 dicembre 2026, giro delle 14:43: la notte con le spese vere
+* **197, 10 titoli per lato invece di 25**: la commissione è una quota fissa del capitale girato, quindi conta il guadagno per posizione. Dopo le spese 37,7% l'anno nel 2018-2024 e 23,7% nel 2025-2026 (SPY 13,5% e 11,9%), discesa −12,4% e −16,2%. Sul filo della sua lettura e su periodi già visti: solo misura in avanti (`paper/LETTURA_NOTTE.md`). Punto debole: i titoli venduti più difficili da prestare.
+* **198, il piano gratuito**: entrare alle 15:58 costa solo 0,03%; uscire alle quotazioni del mattino 0,35% e fa perdere tutto. Se invece gli ordini in coda si eseguono al prezzo ufficiale d'apertura bastano 10.000 $ e nessuna commissione. Lo può dire solo Alpaca.
+* Scout non chiamato: due giri già fatti oggi, e la leva più grande era qui.
+

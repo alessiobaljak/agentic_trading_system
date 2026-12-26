@@ -4,7 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import numpy as np, pandas as pd
 from stock.ricerca.prova_172 import prova as Q
-from stock.ricerca.prova_176.conto_finale import TAV, prudente
+from stock.ricerca.prova_176.conto_finale import TAV, pulita
 from stock.ricerca.prova_197 import prova as P
 from stock.ricerca.scarica_opzioni import chiedi
 QUI = Path(__file__).parent; RIS = QUI / "risultati"; D = Q.DATI / "p198"; NY = "America/New_York"
@@ -13,7 +13,7 @@ QUI = Path(__file__).parent; RIS = QUI / "risultati"; D = Q.DATI / "p198"; NY = 
 def campione():
     F = []
     for et, fi in TAV.items():
-        Z = prudente(pd.read_parquet(fi)); g = np.sort(Z.g.unique())
+        Z = pulita(pd.read_parquet(fi)); g = np.sort(Z.g.unique())
         for v in ("V0", "V1"): F.append(P.scegli(Z[Z.P1 * 1.01 <= 1500], *P.VERS[v])[["g", "sim", "lato"]].assign(v=v, et=et))
     F = pd.concat(F); F["dopo"] = F.g.map(dict(zip(sorted(F.g.unique())[:-1], sorted(F.g.unique())[1:]))); F = F[F.dopo.notna() & ~F.sim.str.contains("~")]; rng = np.random.default_rng(198); notti = []
     for a, x in F.groupby(F.g.dt.year): notti += list(rng.choice(np.sort(x.g.unique()), 10, replace=False))
@@ -70,7 +70,7 @@ def conto_():
     a = 100 * x[x.v == "V0"].groupby(x.g.dt.year)[V].mean(); print("V0 per anno, media %"); print(a.round(3).to_string()); pd.concat(T).to_csv(RIS / "costi.csv"); a.to_csv(RIS / "costi_per_anno.csv"); x.drop(columns=[c for c in x if c.endswith("_n")]).to_csv(RIS / "righe.csv.gz", index=False); R = {}
     spy = pd.concat([pd.read_parquet(Q.DATI / f"p172_{e}.parquet", columns=["g", "spy_cc"]) for e in TAV]).drop_duplicates("g").set_index("g").spy_cc
     for et, fi in TAV.items():
-        Z = prudente(pd.read_parquet(fi)); w = spy.reindex(np.sort(Z.g.unique())).dropna(); Z = Z[Z.g.isin(w.index)]; R[et, "SPY"] = {"annuo": P.ann(w), "discesa": P.dis(w)}
+        Z = pulita(pd.read_parquet(fi)); w = spy.reindex(np.sort(Z.g.unique())).dropna(); Z = Z[Z.g.isin(w.index)]; R[et, "SPY"] = {"annuo": P.ann(w), "discesa": P.dis(w)}
         for v in ("V0", "V1"):
             n, nt = P.VERS[v]
             for k in ("prezzo ufficiale", "nove", "asta", "minuto"):

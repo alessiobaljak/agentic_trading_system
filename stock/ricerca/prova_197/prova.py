@@ -6,7 +6,7 @@ from stock.ricerca.contanti import contanti_giornalieri
 from stock.ricerca.prova_001 import esame as E
 from stock.ricerca.prova_018 import conto as C
 from stock.ricerca.prova_172 import prova as Q
-from stock.ricerca.prova_176.conto_finale import TAV, prudente
+from stock.ricerca.prova_176.conto_finale import TAV, pulita
 from stock.ricerca.prova_176.conto_vero import riga
 from stock.ricerca.prova_194.prova import ann, dis
 RIS = Path(__file__).with_name("risultati"); AZIONE, K = .0043, 3e4
@@ -45,7 +45,7 @@ def main():
     pd.set_option("display.width", 250, "display.max_columns", 40); S, W, F, T, Zs = {}, {}, {}, {}, {}
     spy = pd.concat([pd.read_parquet(Q.DATI / f"p172_{e}.parquet", columns=["g", "spy_cc"]) for e in TAV]).drop_duplicates("g").set_index("g").spy_cc
     for et, fi in TAV.items():
-        Z = prudente(pd.read_parquet(fi)); W[et] = spy.reindex(np.sort(Z.g.unique())).dropna(); Z = Z[Z.g.isin(W[et].index)]; Zs[et] = Z
+        Z = pulita(pd.read_parquet(fi)); W[et] = spy.reindex(np.sort(Z.g.unique())).dropna(); Z = Z[Z.g.isin(W[et].index)]; Zs[et] = Z
         S[et, "176 (25)"], _ = serie(Z, 25)
         for v, (n, nt) in VERS.items(): S[et, v], F[et, v] = serie(Z, n, nt)
         for e in (2e-4, 3e-4): S[et, f"V0, scarto {1e4*e:g} pb"], _ = serie(Z, 10, entra=e, esce=e)

@@ -3,7 +3,7 @@ from pathlib import Path
 import numpy as np, pandas as pd
 from stock.ricerca.contanti import contanti_giornalieri
 from stock.ricerca.prova_172 import prova as Q
-from stock.ricerca.prova_176.conto_finale import TAV, prudente
+from stock.ricerca.prova_176.conto_finale import TAV, pulita
 from stock.ricerca.prova_176.conto_vero import conto, riga
 RIS = Path(__file__).with_name("risultati"); N, EXTRA, AZIONE = 25, 1e-4, .0043
 
@@ -21,7 +21,7 @@ def main():
     pd.set_option("display.width", 240, "display.max_columns", 30); R = {}
     spy = pd.concat([pd.read_parquet(Q.DATI / f"p172_{e}.parquet", columns=["g", "spy_cc"]) for e in TAV]).drop_duplicates("g").set_index("g").spy_cc
     for et, fi in TAV.items():
-        Z = prudente(pd.read_parquet(fi)); w = spy.reindex(np.sort(Z.g.unique())).dropna(); R[(et, "SPY")] = riga(w)
+        Z = pulita(pd.read_parquet(fi)); w = spy.reindex(np.sort(Z.g.unique())).dropna(); R[(et, "SPY")] = riga(w)
         for K in (3e4, 5e4, 1e5):
             for L in (1, 1.5):
                 a, _, _ = con_commissione(Z, K, L, 0.0); b, _ = conto(Z, K, L, N, EXTRA); assert np.allclose(a, b), "senza commissione deve rifare conto()"

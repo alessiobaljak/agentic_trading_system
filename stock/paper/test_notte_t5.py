@@ -56,3 +56,15 @@ def test_dieci_per_lato_uguale_alla_ricerca():
 
 def test_spese_anche_sulle_linee_di_misura():
     f = pd.concat([_finte(.02, .01, "176-notte"), _finte(.03, .01, "197-dieci")]); r = N.righe(f).set_index("linea").netto; assert np.isclose(r["197-dieci-spese"], .02 - 2e-4 - 2 * .0043 / 43) and "197-dieci-netta-spese" not in r
+
+
+def test_foto_dei_prestabili(monkeypatch, tmp_path):
+    from datetime import datetime
+    import requests
+    monkeypatch.setattr(N, "F_SERA", tmp_path / "sera.csv"); monkeypatch.setattr(N, "F_UNI", tmp_path / "uni.csv"); pd.DataFrame({"mese": ["2026-12-01"] * 3, "simbolo": ["AAA", "BBB", "NA"]}).to_csv(tmp_path / "uni.csv", index=False)
+    class R:
+        raise_for_status = lambda s: None
+        json = lambda s: [dict(symbol="AAA", easy_to_borrow=True, shortable=True), dict(symbol="BBB", easy_to_borrow=False, shortable=True)]
+    monkeypatch.setattr(requests, "get", lambda *a, **k: R()); lun = datetime(2026, 12, 28, 14, 45)
+    assert N.fotografa(lun) == 2 and N.fotografa(lun) == 2 and N.della_sera(pd.Timestamp("2026-12-28")) == {"BBB", "NA"} and N.della_sera(pd.Timestamp("2026-12-29")) is None
+    assert N.fotografa(datetime(2026, 12, 26, 14, 45)) == 0 and N.fotografa(datetime(2026, 12, 28, 9, 0)) == 0          # sabato e mattina: niente

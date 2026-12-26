@@ -25,4 +25,5 @@ V1: passa 1 e 4, non le altre (t 1,04; 0,97 e 0,49). V3: passa 1, 2 e 4 (t 0,54;
 * Togliere la commissione dal punteggio la dimezza (da 2.918 a 1.399 $ l'anno), ma i titoli cari hanno anche notti meno ricche: quasi tutto il risparmio se ne va in guadagno lordo più piccolo. Resta soprattutto una discesa più piccola.
 * La parte buona della notte sta nei titoli da pochi dollari: fuori da lì (V2) non batte lo SPY.
 * Con 0,02% di scarto invece di 0,01% la V0 scende a 14,9% e 8,1%: un errore di esecuzione di un centesimo ogni cento dollari decide tutto. Prima di soldi veri serve la misura di ordini d'asta veri.
+* **Corretto la sera del 26/12** (stessi due errori): V0 20,0% e 13,6%, V1 21,7% e 15,3%, V2 12,2% e 11,6%, V3 30,3% e 18,7%, 176 19,1% e 12,5%; senza il 2020 e il 2021 la V0 fa 10,0% e la 176 5,1% contro 9,9%. Le condizioni passate e mancate restano le stesse; `risultati/` ha i numeri corretti.
 * La 176 resta com'è nel paper. Se un giorno si aprisse un conto con le aste, questa scelta (V0) sarebbe da rileggere sulle notti in avanti; oggi non ha il diritto di entrare.

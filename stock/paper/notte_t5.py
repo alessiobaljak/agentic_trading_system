@@ -27,6 +27,7 @@ INIZIO = pd.Timestamp("2026-12-24")                      # prima chiusura decisa
 N, SEDUTE, SEDUTE_P1 = 25, 285, 32
 F_PAGINA = QUI / "paper_176.csv"                       # la linea principale nella forma di paper_60_61.csv, per la dashboard (dashboard/strumenti/azioni_dati.py)
 F_NOTTI, F_TITOLI, F_UNI, F_PRE = QUI / "notte_t5.csv", QUI / "notte_t5_titoli.csv", QUI / "universo_1500.csv", QUI / "non_prestabili.csv"
+F_SERA = QUI / "non_prestabili_sera.csv"
 GRUPPI = {"175-T5": "grandi", "176-T5-medie": "medie"}
 
 
@@ -108,6 +109,20 @@ def non_prestabili(giorno, simboli, salva=True) -> set:
         d = pd.read_csv(F_PRE, dtype=str, keep_default_na=False); print("elenco dei prestabili non disponibile, uso quello del", d.giorno.max(), type(e).__name__); return set(d.simbolo[d.giorno == d.giorno.max()])
 
 
+def fotografa(adesso) -> int:
+    """L'elenco dei titoli non prestabili nel pomeriggio stesso della decisione (revisore, prova 197, Alto 1): i venduti in cima alla classifica sono spesso i piu' difficili. Fuori dalle ore 12-16 di New York di un giorno feriale non fa niente; nello stesso giorno vale l'ultima foto."""
+    if adesso.weekday() > 4 or not 12 <= adesso.hour < 16 or not F_UNI.exists(): return 0
+    import requests
+    u = pd.read_csv(F_UNI, dtype={"simbolo": str}, keep_default_na=False); S = set(u.simbolo[u.mese == u.mese.max()]); r = requests.get("https://paper-api.alpaca.markets/v2/assets", params=dict(status="active", asset_class="us_equity"), timeout=60); r.raise_for_status(); si = {x["symbol"] for x in r.json() if x.get("easy_to_borrow") and x.get("shortable")}
+    oggi = f"{adesso:%Y-%m-%d}"; d = pd.DataFrame({"giorno": oggi, "ora": f"{adesso:%H:%M}", "simbolo": sorted(S - si)}); v = pd.read_csv(F_SERA, dtype=str, keep_default_na=False) if F_SERA.exists() else d.iloc[:0]; pd.concat([v[v.giorno != oggi], d]).to_csv(F_SERA, index=False); return len(d)
+
+
+def della_sera(g):
+    """I non prestabili della foto del giorno g, o None se quel giorno non c'e' la foto."""
+    if not F_SERA.exists(): return None
+    d = pd.read_csv(F_SERA, dtype=str, keep_default_na=False); d = d[d.giorno == f"{g:%Y-%m-%d}"]; return set(d.simbolo) if len(d) else None
+
+
 def calendario(fine):
     j = chiedi("v2/stocks/bars", dict(symbols="SPY", timeframe="1Day", start="2025-06-01", end=fine, limit=10000, adjustment="all", feed="sip"))["bars"]["SPY"]; d = pd.DataFrame([(x["t"][:10], x["o"], x["c"]) for x in j], columns=["g", "Open", "Close"]); d["g"] = pd.to_datetime(d["g"]); return d.set_index("g")
 
@@ -141,7 +156,7 @@ def decidi(notti, adesso, salva=True, tavola=None):
         for a in Z.g.dt.year.unique():
             r = Z.g.dt.year == a
             for c, nome in (("T5", "t5"), ("V2", "v2")): L = joblib.load(QUI / "modelli" / f"{nome}_{a}.joblib"); Z.loc[r, c] = sum(m.predict(Z.loc[r, T.F].to_numpy("float32") if c == "V2" else Z.loc[r, T.F].astype("float32")) for m in L) / len(L)
-        Z.loc[Z.sim.isin(no), "giu"] = -1.0; tutti.append(Z.assign(gruppo=gruppo)); out.append(Q.posizioni(Z, Z.T5, N).assign(linea=linea, previsione=lambda x: x.T5))
+        sera = {g: della_sera(g) for g in ultime}; Z.loc[[k in (no if sera[g] is None else sera[g]) for g, k in zip(Z.g, Z.sim)], "giu"] = -1.0; tutti.append(Z.assign(gruppo=gruppo)); out.append(Q.posizioni(Z, Z.T5, N).assign(linea=linea, previsione=lambda x: x.T5))
     W = pd.concat(tutti, ignore_index=True)
     if tavola is not None: tavola.append(W)
     out.append(Q.posizioni(W, W.V2, N).assign(linea="176-notte", previsione=lambda x: x.V2)); out += [dieci(W, netta).assign(linea=l, previsione=lambda x: x.V2) for l, netta in DIECI.items()]; f = pd.concat(out, ignore_index=True)
@@ -182,7 +197,10 @@ def pagina(notti: pd.DataFrame) -> pd.DataFrame:
 
 
 def main(adesso=None):
-    adesso = adesso or datetime.now(NY); fatte = set(pd.to_datetime(pd.read_csv(F_NOTTI).chiusura)) if F_NOTTI.exists() else set(); cal = calendario(_limite(adesso)).index; da_fare = [g for g in cal[:-1] if g >= INIZIO and g not in fatte]
+    adesso = adesso or datetime.now(NY)
+    try: n = fotografa(adesso); print("non prestabili salvati:", n) if n else None
+    except Exception as e: print("foto dei prestabili non riuscita:", type(e).__name__)          # noqa: BLE001 - e' una misura: non ferma il paper
+    fatte = set(pd.to_datetime(pd.read_csv(F_NOTTI).chiusura)) if F_NOTTI.exists() else set(); cal = calendario(_limite(adesso)).index; da_fare = [g for g in cal[:-1] if g >= INIZIO and g not in fatte]
     if cal[-1].date() == adesso.date() and (adesso.hour, adesso.minute) < (10, 5): da_fare = [g for g in da_fare if g != cal[-2]]          # l'asta d'apertura di oggi non e' ancora nei dati gratuiti
     if not F_PAGINA.exists(): pagina(pd.DataFrame(columns=["linea", "chiusura"])).to_csv(F_PAGINA, index=False)
     if not da_fare: print("notte T5: nessuna notte nuova"); return

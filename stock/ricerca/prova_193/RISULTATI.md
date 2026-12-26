@@ -20,3 +20,4 @@ https://alpaca.markets/elite (deposito 30.000 $, 0,0040 $ per azione più le tas
 * L'altro listino di Alpaca (0,0025 $ più le spese di borsa) non è stato contato: il costo della borsa per le aste non è nella pagina.
 * Periodi già visti: misura, non conferma. Controllo nel codice: senza commissione la serie è identica a quella di `prova_176/conto_vero.py`.
 Numeri: `risultati/tabella.csv`; codice: `misura.py`.
+* **Corretto la sera del 26/12** (errori trovati dal revisore della 197: BHVN 3/10/2022 e società con due simboli): con commissione 19,1% e 12,4% invece di 19,3% e 12,4%; senza il 2020 e il 2021 5,1% invece di 5,4%. La conclusione non cambia; `risultati/tabella.csv` ha i numeri corretti.

@@ -6,6 +6,8 @@ Una riga per cosa, con il peso e dove è stata trovata. Quando si chiude, si tog
 | Peso | Dove | Cosa | Trovato in |
 |---|---|---|---|
 | Basso | `demo2/macchina/avvia.py`, `--prova` | con Yahoo o la Cboe fermi da molti giorni dice ancora «tutto a posto», con una nota: limitarla a un giorno di ritardo | `revisioni/2026-12-23-demo2-macchina.md` |
+| Medio | **venduti difficili da prestare** (revisore della 197): il paper salva dal 28/12 i non prestabili del pomeriggio, ma non il costo del prestito, che Alpaca non pubblica gratis. Senza costo vero il 3% resta un'ipotesi; con il 24-29% il vantaggio del 2025-2026 sparisce |
+| Basso | `prova_176/completo.py` tiene due simboli per 34 società (FI/FISV, BK/BNY): tolti a valle in `conto_finale.pulita()`; le prove 176, 180, 189 e 192 usano ancora `prudente()` (differenza sotto 0,3 punti l'anno) |
 | Medio | `servizio/strategia_vix.py`, blocco «ordine non partito» | se la rete cade dopo che Alpaca ha accettato l'ordine, la cassa torna com'era e la regola resta ferma fino a un intervento a mano | `revisioni/2026-12-18-tetto-10k.md`, Medio B1 |
 | Medio | `servizio/strategia_vix.py` | nessun allarme se l'ordine si esegue solo in parte; motivo di un ordine respinto non salvato | `revisioni/2026-12-16-ordine-day.md`, Medio 1; `2026-12-13-servizio-v2.md`, Medio 5 |
 | Medio | `demo2/esegui.py`, righe del giornale | a borsa chiusa le righe portano la data della seduta dopo | controllo di qualità del 22/12 |

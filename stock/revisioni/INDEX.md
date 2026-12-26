@@ -1,10 +1,11 @@
 # Indice della memoria del revisore per le azioni (massimo 40 righe)
-Aggiornato: 2026-12-23. Leggere all'inizio di ogni revisione per l'area azioni questo file e `KNOWN_PITFALLS.md`; il resto solo se serve.
+Aggiornato: 2026-12-26. Leggere all'inizio di ogni revisione per l'area azioni questo file e `KNOWN_PITFALLS.md`; il resto solo se serve.
 La memoria delle crypto (`audits/`) si può leggere per imparare, non si aggiorna da qui.
 
 ## Stato delle revisioni
 | Oggetto | Data | Verdetto | Note |
 |---|---|---|---|
+| Prova 197, V0 fissata e V1 (notte con 10 titoli per lato, commissione vera), 2018-2024 e 2025-2026 | 2026-12-26 | PASS sui numeri (non «da promuovere») | rifatta identica (1e-16); corretti BHVN 3/10/2022 e 34 società con due simboli; Alto 1: nel 2025-2026 il vantaggio dipende dai venduti difficili da prestare; Alto 2: aste mai provate; condizione 5 sul filo; `2026-12-26-prova-197.md` |
 | Prove 20, 50, 56, 96 (secondo demo), 2016-2024 | 2026-12-23 | 20, 50, 96 PASS sui numeri; **56 FAIL** | 56: indice dei giornali rivisto dopo (0,737 → 0,70-0,71) e SPY sugli stessi giorni 0,767; 96 dipende dal giorno del mese (media 0,64 su 21 giorni); 20 con lo sconto 0,25; 50 pari allo SPY; le quattro valgono circa due scommesse; `2026-12-23-prove-020-050-056-096.md`, codice in `repro_prove_020_050_056_096/` |
 | Prova 155, V1 fissata (più o meno SPY secondo le quote nate nei fondi a leva), 2016-2024 e 2019-2024 | 2026-12-23 | PASS sui numeri (esame non passato; lettura vera alla lettera ma senza forza) | rifatta da zero (15,29% / 17,50% contro 14,42% / 17,13%); nessun Bloccante; Alto 1 la lettura passa nel 43% dei rimescolamenti; Alto 2 vive solo alla soglia 0,50 (0,45 −1,03 e 0,55 −0,36 nel 2019-2024); correzione della discesa pari giusta; consiglio di non aprire il periodo chiuso; `2026-12-23-prova-155.md`, codice in `repro_prova155/` |
 | Prova 153, V1 fissata (SPY sempre + IEF 100% a debito da T−3 a T0, fine mese) e controllo V6, 2003-2024 | 2026-12-23 | PASS (tecnicamente credibile; esame non passato, criterio e lettura sì) | rifatta da zero (16,13% contro 14,42%, −32,7% contro −33,7%); nessun Bloccante né Alto; Medio 1 interessi dal regolamento (aggiunta 1,52 → 1,35), Medio 2 IEF al 95%; t dell'aggiunta 1,96 e 1,37; batte 2.999 calendari a caso su 3.000; `2026-12-23-prova-153.md` |
@@ -26,9 +27,6 @@ La memoria delle crypto (`audits/`) si può leggere per imparare, non si aggiorn
 | Servizio: fonte del VIX (cdn-api.cboe.com, Yahoo con agente da browser) | 2026-12-15 | APPROVE | Medio 1: Cboe 200 senza ieri non prova Yahoo; Bassi 2-3; 23 passed; `2026-12-15-fonte-vix.md` |
 | Prova 40 (premio della varianza + IEF/TLT/GLD nel resto) | 2026-12-13 | PASS tecnico del «non promettente» | 2022 negativo in tutte; Alto condizionato: nessun filtro sul 2022 senza contarlo; `2026-12-13-prova-040.md` |
 | Servizio v2 (ordini demo, regola VIX) | 2026-12-13 | APPROVE al ricontrollo (prima REQUEST CHANGES) | interruttore `/var/lib/trading-stock/FERMA`, ordini solo ai cambi di stato; `2026-12-13-servizio-v2.md` |
-| Prova 34 (VIX sullo SPY), B premio R=10 positivo, lungo o fuori | 2026-12-13 | PASS tecnico; «non candidata» giusto | Alti condizionati: regola degli anni; R=10 picco (vicini 0,66-0,87) |
-| Prova 17 (prima della Fed), variante 3 | 2026-12-12 | PASS tecnico del «no» | esame «batte lo SPY» corretto il 12 dicembre |
-| Servizio v1 | 2026-12-11 | vedi rapporto | `2026-12-11-servizio-v1.md` |
 
 ## File
 * `AUDIT_LOG.md`: una riga per revisione (aperte e ultime 10). `ARCHIVE.md`: righe vecchie del registro, con riepilogo.

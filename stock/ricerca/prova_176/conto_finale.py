@@ -13,6 +13,12 @@ def prudente(Z):
     w = (Z.y - Z.yb).abs() > .05; su = Z.V2 > Z.groupby("g").V2.transform("median"); return Z.assign(y=Z.y.where(~w, np.where(su, np.minimum(Z.y, Z.yb), np.maximum(Z.y, Z.yb))))
 
 
+
+def pulita(Z):
+    """prudente() con le due correzioni del revisore del 26/12/2026 (prova 197): BHVN comprata in contanti il 3/10/2022 (il simbolo e' passato alla societa' nuova: la notte vale circa zero, non -95%) e la stessa societa' tenuta con due simboli (FI/FISV, BK/BNY...). Le prove fino alla 192 usano prudente()."""
+    Z = prudente(Z); Z.loc[(Z.sim == "BHVN") & (Z.g == "2022-10-03"), ["y", "yb"]] = 0.0; return Z[~(Z.duplicated(["g", "P1", "ch"], keep="first") & Z.ch.notna())]
+
+
 if __name__ == "__main__":
     pd.set_option("display.width", 240, "display.max_columns", 30); R, S = {}, {}
     spy = pd.concat([pd.read_parquet(Q.DATI / f"p172_{e}.parquet", columns=["g", "spy_cc"]) for e in TAV]).drop_duplicates("g").set_index("g").spy_cc
