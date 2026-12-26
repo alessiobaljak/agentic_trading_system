@@ -126,6 +126,11 @@ def main() -> int:
         ombra_fatti_gravi.main()
     except Exception as exc:  # noqa: BLE001
         print(f"[ombra_fatti_gravi] non riuscita: {type(exc).__name__}: {exc}")
+    try:                                          # e F5 con la tendenza su un lato o su due (prova 302, 26 dicembre)
+        from research.miglioramenti.misure_f5 import f5_lati_avanti
+        f5_lati_avanti.main()
+    except Exception as exc:  # noqa: BLE001
+        print(f"[f5_lati_avanti] non riuscita: {type(exc).__name__}: {exc}")
     return 0
 
 

@@ -35,6 +35,8 @@ tenuta) resta un'alternativa accettata dal proprietario, non la risposta.
   più per le prove nuove), i numeri senza le serie a incasso quasi fisso (157, 159, 161), il controllo con 13 ritardi e gli anni sul
   conto composto: vanno nel risultato di ogni prova accanto al verdetto. Si riportano sempre quante operazioni al giorno, la durata
   media, la quota vinte, vincita e perdita medie, i costi.
+* **Prove che scompongono o ritoccano una strategia già scelta** (dal 26 dicembre 2026, revisione della prova 302): accanto ai punti dell'esame si scrive la differenza dall'originale in logaritmo **con il suo errore** (blocchi di 4 settimane) e quanto
+  ne fa la settimana più grande; sotto un errore si dice «pari», anche se il composto è più alto. Le soglie dell'esame non cambiano.
 * Ogni strategia promettente passa da un **revisore separato** prima di andare nel paper.
 
 ## 4. La coda delle idee (in quest'ordine; i dettagli si fissano nel file di ogni prova, prima del calcolo)

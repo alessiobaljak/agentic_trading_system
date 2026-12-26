@@ -1112,6 +1112,13 @@ Con F5 il codice è pronto: resta la revisione finale del commit da approvare. N
 * **Prove da fare dopo il riavvio**: la guardia con un fermo vero del bot; la chiave di GitHub «rifiutata per permesso» (`connectivity.yml` a mano); sul demo «solo riduzione» sotto i 5 USDT e quota degli ordini limite eseguiti al 300%.
 * Voci chiuse: 14 del primo avvio, 180, 181, C281, C283, C311, C312, C352, C353, C371, C372, C373, C449, C450, C452, C454, C455, C458-C460. Aperto Alto 54 (ii) e C456 finché il proprietario non fa i passi 2 e 3 della sua lista.
 
+### P63. Dalla revisione della prova 302 (26 dicembre 2026)
+* **Le prove che scompongono o ritoccano una strategia già scelta** chiedono un composto più alto dell'originale, ma non quanto è grande l'errore della differenza: la 302 passava quel punto per una settimana sola. Dalla prossima, le regole scrivono la
+  differenza in logaritmo con il suo errore, e sotto un errore si dice «pari» (scritto in `research/programma7/METODO.md`). Le soglie dell'esame non cambiano.
+* **I rapporti del revisore dividono i risultati del periodo chiuso** per lato, moneta e clima (per esempio quello della 278), e li legge anche chi scrive idee nuove: da mettere in un file a parte, che lo scout e i ricercatori non leggono.
+* **Se si volesse la tendenza solo sulle comprate nel paper del bot**: manca la scelta del lato in `_ConTendenza`, una classe del paper con interruttore e stato, il giro in `bot/main.py`, la dashboard e i test. Non fatto: contro il filtro sui due lati
+  nessun numero ragionevole di settimane direbbe quale è meglio (circa 4.700 per un t di 2); si misura a tavolino.
+
 ### P62. Il bot si riavvia da solo verso le 06:10 UTC (trovato il 25 dicembre 2026)
 Il 25 dicembre il servizio è ripartito due volte alle 06:08 (`ops/results/0878`, commit caricato `4aa030746`) senza una richiesta nel canale, come il 18 dicembre alle 06:10 (`0846`): la domanda aperta al proprietario su quel riavvio
 ha quasi di sicuro questa risposta. Causa probabile, non provata: gli aggiornamenti automatici di sicurezza del sistema (di solito fra le 06:00 e le 07:00), che riavviano i servizi delle librerie aggiornate. Oggi non fa danni (posizioni e stato

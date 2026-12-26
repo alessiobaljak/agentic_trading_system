@@ -1,0 +1,193 @@
+{
+ "serie_salvate_lette": 302,
+ "per_cartella": {
+  "duecentocinquantasettesima": 15,
+  "duecentosettantacinquesima": 13,
+  "duecentosettantaseiesima": 26,
+  "duecentosettantasettesima": 79,
+  "duecentosettantottesima": 26,
+  "duecentottantunesima": 2,
+  "duecentottantaduesima": 6,
+  "duecentottantaquattresima": 6,
+  "duecentottantacinquesima": 9,
+  "duecentottantanovesima": 8,
+  "duecentonovantatreesima": 5,
+  "duecentonovantaseiesima": 64,
+  "duecentonovantasettesima": 37,
+  "trecentoduesima": 6
+ },
+ "varianti_nel_registro": {
+  "duecentocinquantasettesima": [
+   15,
+   46
+  ],
+  "duecentosettantacinquesima": [
+   12,
+   14
+  ],
+  "duecentosettantaseiesima": [
+   26,
+   31
+  ],
+  "duecentosettantasettesima": [
+   79,
+   138
+  ],
+  "duecentosettantottesima": [
+   26,
+   30
+  ],
+  "duecentottantunesima": [
+   4,
+   9
+  ],
+  "duecentottantaduesima": [
+   5,
+   33
+  ],
+  "duecentottantaquattresima": [
+   4,
+   6
+  ],
+  "duecentottantacinquesima": [
+   8,
+   14
+  ],
+  "duecentottantanovesima": [
+   8,
+   16
+  ],
+  "duecentonovantatreesima": [
+   6,
+   29
+  ],
+  "duecentonovantaseiesima": [
+   0,
+   66
+  ],
+  "duecentonovantasettesima": [
+   0,
+   38
+  ],
+  "trecentoduesima": [
+   3,
+   10
+  ],
+  "duecentoquattresima": [
+   2,
+   3
+  ],
+  "duecentoseiesima": [
+   2,
+   3
+  ]
+ },
+ "sharpe_settimanale_primi_12": [
+  [
+   "duecentottantaquattres|giorni_C",
+   2.3806604124849042
+  ],
+  [
+   "duecentottantaquattres|giorni_D",
+   2.377910762600062
+  ],
+  [
+   "duecentottantaquattres|giorni_B",
+   2.3044442480235006
+  ],
+  [
+   "trecentoduesima|giorni_SQ-C",
+   2.2918843806933116
+  ],
+  [
+   "duecentottantaquattres|giorni_A",
+   2.2658943054662637
+  ],
+  [
+   "duecentosettantasettes|giorni_T1_s_H16",
+   2.2525138897569352
+  ],
+  [
+   "duecentosettantasettes|giorni_T1_s_T3",
+   2.2479957163841098
+  ],
+  [
+   "duecentosettantasettes|giorni_T1_s_H17",
+   2.2312002770695782
+  ],
+  [
+   "duecentosettantasettes|giorni_T1_s_H15",
+   2.2149724056959914
+  ],
+  [
+   "duecentosettantasettes|giorni_T1_s_H14",
+   2.2032713510881905
+  ],
+  [
+   "duecentonovantasettesi|serie_parte_1|lunedi_f7_b20-40_inv_vol_T15",
+   2.202278816995954
+  ],
+  [
+   "duecentonovantasettesi|serie_parte_2|lunedi_f7_b20-40_inv_vol_T25",
+   2.1991767754709173
+  ]
+ ],
+ "posizione_SQ-C": 4,
+ "correlazione_mediana_con_SQ-C": 0.6410996302535104,
+ "serie_distinte": 281,
+ "contro_F5_tutta_la_famiglia": {
+  "serie": 281,
+  "t_SQ-C": 1.966192286438698,
+  "p_da_sola": 0.0284,
+  "p_con_il_massimo_della_famiglia": 0.5834,
+  "t_piu_alto": 1.966192286438698,
+  "di": "trecentoduesima|giorni_SQ-C",
+  "p_del_piu_alto": 0.5834,
+  "t_massimo_atteso_per_caso": 2.0900113579253405,
+  "t_massimo_95": 3.262215819329174
+ },
+ "contro_F5_solo_varianti_di_F5": {
+  "serie": 105,
+  "t_SQ-C": 1.966192286438698,
+  "p_da_sola": 0.0284,
+  "p_con_il_massimo_della_famiglia": 0.5038,
+  "t_piu_alto": 1.966192286438698,
+  "di": "trecentoduesima|giorni_SQ-C",
+  "p_del_piu_alto": 0.5038,
+  "t_massimo_atteso_per_caso": 1.97178873683775,
+  "t_massimo_95": 3.1218968524308197
+ },
+ "contro_F5_tre_varianti_302": {
+  "serie": 3,
+  "t_SQ-C": 1.966192286438698,
+  "p_da_sola": 0.0284,
+  "p_con_il_massimo_della_famiglia": 0.0852,
+  "t_piu_alto": 1.966192286438698,
+  "di": "trecentoduesima|giorni_SQ-C",
+  "p_del_piu_alto": 0.0852,
+  "t_massimo_atteso_per_caso": 0.6190365566922047,
+  "t_massimo_95": 2.2698751755491755
+ },
+ "contro_F5TB_tre_varianti_302": {
+  "serie": 3,
+  "t_SQ-C": 0.41278086546426984,
+  "p_da_sola": 0.3534,
+  "p_con_il_massimo_della_famiglia": 0.5932,
+  "t_piu_alto": 0.41278086546426984,
+  "di": "trecentoduesima|giorni_SQ-C",
+  "p_del_piu_alto": 0.5932,
+  "t_massimo_atteso_per_caso": 0.6203289104291272,
+  "t_massimo_95": 1.9225990710451726
+ },
+ "contro_F5TB_varianti_di_F5": {
+  "serie": 105,
+  "t_SQ-C": 0.41278086546426984,
+  "p_da_sola": 0.3534,
+  "p_con_il_massimo_della_famiglia": 0.9988,
+  "t_piu_alto": 1.1475180545090597,
+  "di": "duecentosettantottesim|giorni_F5_T1_s",
+  "p_del_piu_alto": 0.9102,
+  "t_massimo_atteso_per_caso": 1.887318710874116,
+  "t_massimo_95": 3.0056809438098617
+ }
+}

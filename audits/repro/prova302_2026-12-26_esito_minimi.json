@@ -1,0 +1,26 @@
+{
+ "F5_1000": {
+  "ordini": 12683,
+  "sotto_il_minimo": 0.19561617913742804,
+  "valore_sotto": 0.013798739787026015,
+  "posizioni_sotto": 9.769441187964049e-05
+ },
+ "F5TB_1000": {
+  "ordini": 10827,
+  "sotto_il_minimo": 0.08340260459961209,
+  "valore_sotto": 0.0031167006407056357,
+  "posizioni_sotto": 0.0
+ },
+ "SQ-V_1000": {
+  "ordini": 11780,
+  "sotto_il_minimo": 0.15916808149405773,
+  "valore_sotto": 0.008335144513771474,
+  "posizioni_sotto": 0.0
+ },
+ "SQ-C_1000": {
+  "ordini": 11753,
+  "sotto_il_minimo": 0.1283927507870331,
+  "valore_sotto": 0.006308999443376953,
+  "posizioni_sotto": 0.00011310937676733401
+ }
+}
