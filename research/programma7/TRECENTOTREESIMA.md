@@ -35,3 +35,12 @@ Per anno; funding incassato e pagato per lato; spese; giri; giorno peggiore e gi
 
 ## 7. Consegna
 `trecentotreesima.py`, `RISULTATI_TRECENTOTREESIMA.md`, `risultati_trecentotreesima/`, `research/trials/trecentotreesima.csv`. A schermo al massimo 20 righe. Prima del calcolo la verifica di strategy-researcher chiude le ambiguità.
+
+## Chiuso prima del calcolo (26 dicembre 2026; verifica in `verifica_trecentotreesima.md`, nessun rendimento guardato)
+* **VG-A**: la regola di F5 rifatta dentro le 50, banda compresa, con memoria propria; classifica = mediana degli scambi dei 30 giorni fino a domenica, letta il lunedì; sotto 5 vendute vale il lato venduto di F5 (succede 3 volte).
+* **VG-B**: quando F5 compra il Bitcoin (60 settimane) i pesi si sommano e l'esposizione scende da sola (in media 293%, al minimo 238%): non si riporta al 300%. Funding e spese della gamba in Bitcoin come nel motore.
+* **Differenza**: in logaritmo, blocchi fissi di 4 settimane a coppie, 1.000 giri, seme 303. Entro un errore «pari», sotto «peggio».
+* **La perdita più grande di una sola moneta**: la peggiore moneta-settimana venduta (prezzo più funding, in % del conto, fermata all'ora dello stop); per VG-B con e senza il Bitcoin. Stop invariato, nessun tetto. F5 deve coincidere con quella della prova 302, altrimenti ci si ferma.
+* **Cancello 0 passato**: 3.496 vendite cambiate in 191 settimane (38, 52, 52, 49 per anno); parità esatta.
+* **Da sapere prima del risultato**: VG-A ha 13 vendute in mediana contro 26 e la più grande sale dal 9,5% al 17,7% del conto: meno monete piccole, ma più concentrazione. Con 1.000 USDT molte variazioni piccole del Bitcoin starebbero sotto il minimo di 100 USDT di
+  Binance (97 su 117): il motore non lo simula, il risultato lo deve dire.
