@@ -46,3 +46,13 @@ def test_un_titolo_vietato_non_va_mai_allo_scoperto():
 
 def test_file_per_la_pagina():
     r = N.righe(_finte(.02, .01, "176-notte")); p = N.pagina(r); assert list(p.tipo) == ["partenza", "giorno"] and p.data.iloc[1] == "2026-12-28" and abs(float(p.valore.iloc[1]) - 101.5) < 1e-6 and list(N.pagina(pd.DataFrame(columns=["linea", "chiusura"])).tipo) == ["partenza"]
+
+
+def test_dieci_per_lato_uguale_alla_ricerca():
+    from stock.ricerca.prova_197 import prova as P
+    r = np.random.default_rng(5); W = pd.DataFrame({"g": pd.Timestamp("2026-12-24"), "sim": [f"S{i}" for i in range(300)], "V2": r.normal(0, .001, 300), "P1": r.uniform(5, 400, 300), "giu": r.uniform(-.1, .1, 300)})
+    for l, netta in N.DIECI.items(): a, b = N.dieci(W, netta), P.scegli(W, 10, netta); assert dict(zip(a.sim, a.lato)) == dict(zip(b.sim, b.lato)) and len(a) == 20
+
+
+def test_spese_anche_sulle_linee_di_misura():
+    f = pd.concat([_finte(.02, .01, "176-notte"), _finte(.03, .01, "197-dieci")]); r = N.righe(f).set_index("linea").netto; assert np.isclose(r["197-dieci-spese"], .02 - 2e-4 - 2 * .0043 / 43) and "197-dieci-netta-spese" not in r

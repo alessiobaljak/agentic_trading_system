@@ -144,11 +144,19 @@ def decidi(notti, adesso, salva=True, tavola=None):
         Z.loc[Z.sim.isin(no), "giu"] = -1.0; tutti.append(Z.assign(gruppo=gruppo)); out.append(Q.posizioni(Z, Z.T5, N).assign(linea=linea, previsione=lambda x: x.T5))
     W = pd.concat(tutti, ignore_index=True)
     if tavola is not None: tavola.append(W)
-    out.append(Q.posizioni(W, W.V2, N).assign(linea="176-notte", previsione=lambda x: x.V2)); f = pd.concat(out, ignore_index=True)
+    out.append(Q.posizioni(W, W.V2, N).assign(linea="176-notte", previsione=lambda x: x.V2)); out += [dieci(W, netta).assign(linea=l, previsione=lambda x: x.V2) for l, netta in DIECI.items()]; f = pd.concat(out, ignore_index=True)
     f["r"] = f.lato * f.y.fillna(0) - Q.SEC - np.where(f.lato < 0, Q.PRESTITO / 360 * f.giorni, 0); f["dopo"] = f.g.map(dopo); return f
 
 
 COMMISSIONE = .0043        # dollari per azione per lato: 0,0040 di commissione piu' le piccole tasse per azione
+DIECI = {"197-dieci": False, "197-dieci-netta": True}      # solo misura in avanti (LETTURA_NOTTE.md): 10 per lato invece di 25; «netta» toglie la commissione dal punteggio. Uguale a prova_197/prova.py (test)
+
+
+def dieci(W, netta, n=10, fetta=1500):
+    z = W[(W.P1 * 1.01 <= fetta) & W.V2.notna()]
+    if not netta: return Q.posizioni(z, z.V2, n)
+    z = z[z.groupby("g").V2.transform("size") >= 2 * n + 20]; c = 2 * COMMISSIONE / z.P1; k = (z.V2 - c).groupby(z.g).rank(ascending=False, method="first"); v = (z.V2 + c).where(~(z.giu < Q.SSR)).groupby(z.g).rank(ascending=True, method="first")
+    z = z.assign(lato=np.where(k <= n, 1, np.where(v <= n, -1, 0))); return z[z.lato != 0].copy()
 
 
 def righe(f):
@@ -159,8 +167,10 @@ def righe(f):
         if {"175-T5", "176-T5-medie"} <= set(v): R.append(dict(chiusura=g.date(), apertura=x.dopo.iloc[0].date(), linea="175-176-meta", netto=(v["175-T5"] + v["176-T5-medie"]) / 2, titoli=100, notte_spy=x.nspy.iloc[0]))
         if "176-notte" in v:
             R.append(dict(chiusura=g.date(), apertura=x.dopo.iloc[0].date(), linea="176-notte-1pb", netto=v["176-notte"] - 2e-4, titoli=50, notte_spy=x.nspy.iloc[0]))
-            y = x[x.linea == "176-notte"]; c = 2 * COMMISSIONE / y.P1; com = .5 * (c[y.lato > 0].mean() + c[y.lato < 0].mean())                                             # le spese vere del piano di Alpaca con le aste (prova 193)
-            R.append(dict(chiusura=g.date(), apertura=x.dopo.iloc[0].date(), linea="176-notte-spese", netto=v["176-notte"] - 2e-4 - com, titoli=50, notte_spy=x.nspy.iloc[0]))
+        for l in ("176-notte", *DIECI):                               # le spese vere del piano di Alpaca con le aste (prova 193)
+            if l not in v: continue
+            y = x[x.linea == l]; c = 2 * COMMISSIONE / y.P1; com = .5 * (c[y.lato > 0].mean() + c[y.lato < 0].mean())
+            R.append(dict(chiusura=g.date(), apertura=x.dopo.iloc[0].date(), linea=l + "-spese", netto=v[l] - 2e-4 - com, titoli=len(y), notte_spy=x.nspy.iloc[0]))
     return pd.DataFrame(R)
 
 

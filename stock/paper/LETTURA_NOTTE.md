@@ -16,6 +16,13 @@ Atteso onesto (revisore): 15-20% l'anno a leva 1 prima dello scarto, 10-15% con 
 Il solo piano di Alpaca che usa le aste chiede 30.000 $ di deposito e 0,0040 $ per azione (https://alpaca.markets/elite). La misura 193 dice che così l'attesa scende: 19,3% l'anno nel 2018-2024 e 12,4% nel 2025-2026 (SPY 13,5% e 11,9%), 5,4% contro 9,9% senza il 2020 e il 2021. Dalla prima notte il paper scrive quindi anche la linea `176-notte-spese`: 0,01% di scarto e 0,0043 $ per azione per lato.
 **Le soglie qui sopra restano com'erano; una proposta con soldi veri guarda però solo `176-notte-spese`**, che deve rendere più dello SPY degli stessi giorni.
 
+## Due linee di sola misura: 10 titoli per lato (scritto il 26/12/2026, prima della prima notte)
+La prova 197 (`ricerca/prova_197/RISULTATI.md`) dice che con 10 titoli per lato invece di 25 il guadagno dopo le spese vere quasi raddoppia (37,9% e 23,2% l'anno contro 19,3% e 12,5%). La versione fissata però **non ha passato** la sua lettura (0,7988 contro 0,80) e i due periodi erano già visti: servono notti nuove. Dalla chiusura del 24 dicembre il paper calcola quindi anche:
+* `197-dieci`: i primi 10 e gli ultimi 10 dello stesso punteggio della 176;
+* `197-dieci-netta`: lo stesso, togliendo la commissione dal punteggio prima di scegliere.
+Contano le righe con `-spese` (0,01% di scarto e 0,0043 $ per azione per lato). **Non sono strategie promosse**: niente ordini, niente pagina, nessun posto nel demo.
+**Lettura, fissata adesso.** Dopo 60 notti si guarda e basta. Dopo 120 notti (circa fine giugno 2027) una linea si propone al revisore se, sulle righe con le spese: rende più dello SPY degli stessi giorni con discesa non superiore **e** più di `176-notte-spese`. Se lo fanno tutte e due si propone `197-dieci-netta` solo se batte anche `197-dieci`, altrimenti `197-dieci`. Se nessuna lo fa, le due linee si chiudono. Nessun ritocco nel frattempo.
+
 ## Misura di contorno sulle notti 11-23 dicembre 2026 (scritta prima del calcolo, 25/12/2026)
 La 13, sorella semplice della 176, ha perso in tutte e quattro le notti di paper dal 21 al 24 dicembre (−3,4%), e dal 6 dicembre le borse scambiano anche di notte. Per sapere se anche la 176 soffre, si calcolano con il codice del paper, senza ritocchi, le notti dopo l'ultimo giorno usato nella ricerca e prima dell'inizio del paper (chiusure dall'11 al 23 dicembre).
 **Non contano** nelle soglie delle 60 e 120 notti e non cambiano niente nella strategia, qualunque sia l'esito: sono 9 notti, troppo poche per decidere. Si scrivono qui e basta.
