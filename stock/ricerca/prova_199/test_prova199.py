@@ -25,3 +25,9 @@ def test_asta_in_ritardo_e_centesimo():
 def test_conto_a_mano():
     f = pd.DataFrame({"g": pd.Timestamp("2024-03-04"), "sim": ["A", "B"], "lato": [1, -1], "P1": [50.0, 100.0], "ch": [50.0, 100.0], "y": [.01, .01], "giorni": 1.0}); x = P.pl(f, np.array([1.0, 1.02]))
     assert np.isclose(x[0], 9 * 50 * (.01 - P.Q.SEC - 3e-4)) and np.isclose(x[1], 4 * 100 * (-(1.01 * 1.02 - 1) - P.Q.SEC - P.Q.PRESTITO / 360 - 3e-4))
+
+
+def test_bis_ordine_gia_eseguibile_prende_il_denaro():
+    b = _barre([(570, 102, 99, 101, 100), (571, 101, 100, 100.5, 100.5), (630, 98, 97, 98, 98)]); assert P.uscita(b, 100.0, ASTA, 1, 0.0, 630, 5e-4, .001, arrivo=.003) == (101 * .997, 571, True)          # denaro 100,70 sopra il limite 100
+    assert P.uscita(b, 100.0, ASTA, 1, 0.0, 630, 5e-4, .001, arrivo=.02) == (100.0, 571, True)                                                                                                             # denaro sotto: resta in attesa a 100
+    p, m, ok = P.uscita(b, 100.0, ASTA, -1, 0.0, 630, 5e-4, .001, arrivo=.003); assert not ok and m == 630                                                                                                  # chi ricompra: lettera 101,3 sopra il limite, aspetta

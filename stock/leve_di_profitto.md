@@ -541,3 +541,8 @@ Soglie per scrivere le regole: guadagno lordo a operazione almeno 3 volte le spe
 * **198, il piano gratuito**: entrare alle 15:58 costa solo 0,03%; uscire alle quotazioni del mattino 0,35% e fa perdere tutto. Se invece gli ordini in coda si eseguono al prezzo ufficiale d'apertura bastano 10.000 $ e nessuna commissione. Lo può dire solo Alpaca.
 * Scout non chiamato: due giri già fatti oggi, e la leva più grande era qui.
 
+## 26 dicembre 2026, giro delle 20:43: uscire senza aste
+* **199 e 199 bis, uscita del mattino con ordine limite al prezzo d'apertura: non passano** (−11,9% e −23,1% l'anno). Il guadagno della notte sta nel prezzo dell'asta d'apertura e in un'ora se ne va più di metà (0,12% su 0,197%). Con questa sono chiuse tutte le uscite diverse dall'asta: a mercato (122, 198), con limite (199 bis), a sera (188), di notte (182, 183).
+* **Idea che ne nasce, da valutare con regole scritte prima**: se dopo l'asta il prezzo va nel verso opposto alla notte, il guadagno di chi entra all'asta d'apertura nel verso contrario è piccolo (0,12% in un'ora) e costa due esecuzioni: con le spese misurate (0,10% alle 10:30 più la commissione) non resta niente. Non si prova da sola (vicine: 173, 177).
+* Scout non chiamato: due giri già fatti oggi.
+
