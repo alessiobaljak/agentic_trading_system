@@ -6,6 +6,8 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
 ## 25 dicembre 2026, 18:40 UTC: niente data per il conto vero, più dati
 * **Decisione del proprietario**: il 4 gennaio non è più la data; il conto vero resta spento finché lo dice lui. Il progetto in corso: **raccogliere e confrontare** F5, F5 con la tendenza (senza tetto, 30%, 50%), G1, G11 e i due demo; ogni
   lunedì il riepilogo con lo stesso giorno di partenza (21 dicembre), detto chiaro anche quando le settimane sono poche.
+* **Il lunedì** (e quando serve): `python3 -m research.miglioramenti.confronto.confronto_giorni` (tutte le strategie dal 21 dicembre, giorni di rialzo e di ribasso separati, `CONFRONTO.md`), poi `folla_avanti` che lancia anche le due misure
+  a tavolino nuove (F5 senza le monete segnate contro; F5 con la tendenza su un lato o su due, prova 302).
 * Bot riavviato alle 18:36 UTC (`ops/results/0880`-`0882`). Da fare senza fretta: P62 (il bot si riavvia da solo), P60 (serie base con le candele complete), C461 e C457 nel backlog P61.
 
 ## 25 dicembre 2026, 09:15 UTC: chiusi i punti aperti del conto vero
