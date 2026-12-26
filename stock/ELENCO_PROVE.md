@@ -213,6 +213,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 193 | Misura: la strategia di notte con le spese vere delle aste | no | misura su periodi già visti (19,3% l'anno contro 13,5% dello SPY; senza il 2020 e il 2021 5,4% contro 9,9%) | 12,4% contro 11,9% dello SPY |
 | 194 | La strategia di notte che sceglie i titoli togliendo prima la commissione | no | E (20,2% contro 19,3% l'anno: la differenza può essere caso) | già visto (13,0% contro 12,5%) |
 | 195 | Comprare prima dei conti le società che in quel trimestre guadagnano di solito di più, al posto di parte dello SPY | no | E (17,1% contro 14,6% l'anno, ma discesa peggiore e tutto il di più viene dal 2024) | non aperto |
+| 196 | Un modello che sceglie 100 titoli per il mese dopo con prezzi, bilanci, amministratori e vendite allo scoperto insieme | no | E (10,6% contro 14,5% l'anno; peggio di una scelta a caso) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
