@@ -1,0 +1,256 @@
+{
+ "N": 251,
+ "serie": 762,
+ "soli": 48,
+ "dev_v": 0.5704291688207512,
+ "candidate": {
+  "SQ-C_302": {
+   "sharpe": 2.2918843806932965,
+   "t": 4.003310640578434,
+   "settimane_efficaci": 159,
+   "in_vigore": 0.8925526616911964,
+   "regola_di_prima": 0.7467892993940637,
+   "famiglia_in_v": 0.8725743115497737,
+   "famiglia": {
+    "membri": 363,
+    "sharpe": 2.1427189106931395
+   },
+   "N_famiglie_piu_varianti_della_famiglia": 0.8293589293222647,
+   "N_tutte_le_serie": 0.8067410601779356,
+   "N_e_V_da_tutte_le_serie": 0.5803401282484892,
+   "anni": {
+    "2021": 1.9294553268199328,
+    "2022": 0.9281229934383423,
+    "2023": 1.246479897385917,
+    "2024": 1.332016229089722
+   },
+   "esito": "PROMETTENTE"
+  },
+  "SQ-V_302": {
+   "sharpe": 1.95285866212448,
+   "t": 3.259749456030215,
+   "settimane_efficaci": 145,
+   "in_vigore": 0.7075474572093596,
+   "regola_di_prima": 0.4809799029234441,
+   "famiglia_in_v": 0.6758090678084452,
+   "famiglia": {
+    "membri": 363,
+    "sharpe": 2.1427189106931395
+   },
+   "N_famiglie_piu_varianti_della_famiglia": 0.6140535731876184,
+   "N_tutte_le_serie": 0.5846444645687611,
+   "N_e_V_da_tutte_le_serie": 0.35372418391569416,
+   "anni": {
+    "2021": 1.5491526227892776,
+    "2022": 0.5562896800713754,
+    "2023": 0.4434898047330127,
+    "2024": 1.0903902687200318
+   },
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.71 sotto 0,80"
+  },
+  "SQ-F_302": {
+   "sharpe": 2.1365029922810788,
+   "t": 3.5249910396281714,
+   "settimane_efficaci": 142,
+   "in_vigore": 0.8035913401024873,
+   "regola_di_prima": 0.6251734868751404,
+   "famiglia_in_v": 0.7774185952957949,
+   "famiglia": {
+    "membri": 363,
+    "sharpe": 2.1427189106931395
+   },
+   "N_famiglie_piu_varianti_della_famiglia": 0.7243902338425119,
+   "N_tutte_le_serie": 0.698173675667106,
+   "N_e_V_da_tutte_le_serie": 0.47007000388369835,
+   "anni": {
+    "2021": 1.9002962832919488,
+    "2022": 0.5146976106790656,
+    "2023": 0.3956922422033883,
+    "2024": 1.3755012484128968
+   },
+   "esito": "PROMETTENTE"
+  },
+  "F5TB_302a": {
+   "sharpe": 2.164306609834662,
+   "t": 3.8699573582085067,
+   "settimane_efficaci": 166,
+   "in_vigore": 0.8508591083148868,
+   "regola_di_prima": 0.6554859933201864,
+   "famiglia_in_v": 0.8251042804622959,
+   "famiglia": {
+    "membri": 363,
+    "sharpe": 2.1427189106931395
+   },
+   "N_famiglie_piu_varianti_della_famiglia": 0.7707848701126282,
+   "N_tutte_le_serie": 0.7430404511200432,
+   "N_e_V_da_tutte_le_serie": 0.486571540925178,
+   "anni": {
+    "2021": 1.573840985170832,
+    "2022": 0.987841323944742,
+    "2023": 1.2123227950700088,
+    "2024": 1.4246935895814794
+   },
+   "esito": "PROMETTENTE"
+  },
+  "F5_302a": {
+   "sharpe": 2.039745727454822,
+   "t": 3.362668080447827,
+   "settimane_efficaci": 141,
+   "in_vigore": 0.7439301102725836,
+   "regola_di_prima": 0.5472510444242551,
+   "famiglia_in_v": 0.7155318919009017,
+   "famiglia": {
+    "membri": 363,
+    "sharpe": 2.1427189106931395
+   },
+   "N_famiglie_piu_varianti_della_famiglia": 0.6596409654239188,
+   "N_tutte_le_serie": 0.6327056022467619,
+   "N_e_V_da_tutte_le_serie": 0.41224954281082293,
+   "anni": {
+    "2021": 1.875258436521708,
+    "2022": 0.49669019577688966,
+    "2023": 0.47764762575908065,
+    "2024": 0.9897375029963478
+   },
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.74 sotto 0,80"
+  },
+  "SQ-C_mercato_302a": {
+   "sharpe": 2.2280007199156575,
+   "t": 3.892078930716194,
+   "settimane_efficaci": 159,
+   "in_vigore": 0.869033826685564,
+   "regola_di_prima": 0.7017002467316565,
+   "famiglia_in_v": 0.8462099648033584,
+   "famiglia": {
+    "membri": 363,
+    "sharpe": 2.1427189106931395
+   },
+   "N_famiglie_piu_varianti_della_famiglia": 0.7976895413554812,
+   "N_tutte_le_serie": 0.7726958241678767,
+   "N_e_V_da_tutte_le_serie": 0.5338298981355692,
+   "anni": {
+    "2021": 1.8937786324967507,
+    "2022": 0.8883385670077153,
+    "2023": 1.2022043794451733,
+    "2024": 1.2946440919958624
+   },
+   "esito": "PROMETTENTE"
+  },
+  "SQ-C_misto_302a": {
+   "sharpe": 2.2805642927267997,
+   "t": 3.980778413985736,
+   "settimane_efficaci": 158,
+   "in_vigore": 0.8878484632095845,
+   "regola_di_prima": 0.739030670612622,
+   "famiglia_in_v": 0.867347430301009,
+   "famiglia": {
+    "membri": 363,
+    "sharpe": 2.1427189106931395
+   },
+   "N_famiglie_piu_varianti_della_famiglia": 0.8231847090416122,
+   "N_tutte_le_serie": 0.8001558557724038,
+   "N_e_V_da_tutte_le_serie": 0.5719195337770447,
+   "anni": {
+    "2021": 1.9311597711707496,
+    "2022": 0.9174737764506921,
+    "2023": 1.234620739569045,
+    "2024": 1.3220096653596818
+   },
+   "esito": "PROMETTENTE"
+  },
+  "SQ-C_mercato_005_302a": {
+   "sharpe": 2.0707188773244054,
+   "t": 3.6126333095798944,
+   "settimane_efficaci": 158,
+   "in_vigore": 0.7965352664169217,
+   "regola_di_prima": 0.5782629552100403,
+   "famiglia_in_v": 0.766724901697273,
+   "famiglia": {
+    "membri": 363,
+    "sharpe": 2.1427189106931395
+   },
+   "N_famiglie_piu_varianti_della_famiglia": 0.7060119364869506,
+   "N_tutte_le_serie": 0.6759474038379235,
+   "N_e_V_da_tutte_le_serie": 0.4190253410578838,
+   "anni": {
+    "2021": 1.8250267913776617,
+    "2022": 0.8166228817182767,
+    "2023": 1.1284289797398253,
+    "2024": 1.1462129255293547
+   },
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.80 sotto 0,80"
+  },
+  "SQ-C_mercato_ore1_302a": {
+   "sharpe": 2.188583027376168,
+   "t": 3.863486155726903,
+   "settimane_efficaci": 162,
+   "in_vigore": 0.8524713466579321,
+   "regola_di_prima": 0.6704205951089081,
+   "famiglia_in_v": 0.8278671749777538,
+   "famiglia": {
+    "membri": 363,
+    "sharpe": 2.1427189106931395
+   },
+   "N_famiglie_piu_varianti_della_famiglia": 0.7761411632177793,
+   "N_tutte_le_serie": 0.7497657949861994,
+   "N_e_V_da_tutte_le_serie": 0.5048730310058074,
+   "anni": {
+    "2021": 1.8291505467458355,
+    "2022": 0.8026843311433033,
+    "2023": 1.2054073979296382,
+    "2024": 1.3171053436682711
+   },
+   "esito": "PROMETTENTE"
+  },
+  "SQ-C_senza_stop_302a": {
+   "sharpe": 2.3237483251878266,
+   "t": 4.02808936634666,
+   "settimane_efficaci": 156,
+   "in_vigore": 0.9086984128180963,
+   "regola_di_prima": 0.775760274759701,
+   "famiglia_in_v": 0.8903827495267219,
+   "famiglia": {
+    "membri": 363,
+    "sharpe": 2.1427189106931395
+   },
+   "N_famiglie_piu_varianti_della_famiglia": 0.8500599895231481,
+   "N_tutte_le_serie": 0.8286326697485582,
+   "N_e_V_da_tutte_le_serie": 0.6057791991879892,
+   "anni": {
+    "2021": 1.9420093441467352,
+    "2022": 0.9282473012394855,
+    "2023": 1.246605380381447,
+    "2024": 1.3321298738140128
+   },
+   "esito": "PROMETTENTE"
+  },
+  "SQ-C_sabato_302a": {
+   "sharpe": 1.7531252882152852,
+   "t": 3.0407547639869588,
+   "settimane_efficaci": 156,
+   "in_vigore": 0.5952695456299111,
+   "regola_di_prima": 0.32029767822747135,
+   "famiglia_in_v": 0.5563809030799244,
+   "famiglia": {
+    "membri": 363,
+    "sharpe": 2.1427189106931395
+   },
+   "N_famiglie_piu_varianti_della_famiglia": 0.48362233464652066,
+   "N_tutte_le_serie": 0.45032105590691984,
+   "N_e_V_da_tutte_le_serie": 0.21966233208549707,
+   "anni": {
+    "2021": 2.000010114837928,
+    "2022": 0.21347011195804017,
+    "2023": 1.3642891442461296,
+    "2024": 0.78681825950803
+   },
+   "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.60 sotto 0,80"
+  }
+ },
+ "famiglia_membri": {
+  "quanti": 363,
+  "sharpe_media": 1.8054333638745343,
+  "sharpe_dev": 0.320705995300282,
+  "membri_da_275_in_poi": 205
+ }
+}

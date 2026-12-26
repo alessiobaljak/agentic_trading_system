@@ -1,0 +1,41 @@
+{
+ "scarti": {
+  "2021-12-20": {
+   "SQ-C": 0.0,
+   "universo_uguale": true
+  },
+  "2023-04-24": {
+   "SQ-C": 0.0,
+   "universo_uguale": true
+  },
+  "2023-06-19": {
+   "SQ-C": 0.0,
+   "universo_uguale": true
+  },
+  "2023-09-11": {
+   "SQ-C": 0.0,
+   "universo_uguale": true
+  },
+  "2024-01-29": {
+   "SQ-C": 0.0,
+   "universo_uguale": true
+  },
+  "2024-04-29": {
+   "SQ-C": 0.0,
+   "universo_uguale": true
+  },
+  "2024-07-08": {
+   "SQ-C": 0.0,
+   "universo_uguale": true
+  },
+  "2024-08-26": {
+   "SQ-C": 0.0,
+   "universo_uguale": true
+  }
+ },
+ "F5_ha_posizioni_prima_del_4_gennaio_2021": 19,
+ "bot_contro_auditor_SQ-C": {
+  "scarto_massimo": 1.1102230246251565e-16,
+  "lunedi_diversi": 0
+ }
+}
