@@ -1726,3 +1726,4 @@ risalgono.
 * 26 dicembre, 09:00 UTC: **prova 303 no**. Cosa abbiamo capito del lato venduto di F5: preso da solo in 4 anni **perde** (−40% in somma), ma è l'assicurazione: nelle settimane con il Bitcoin sotto −5% rende in media +22,9%, in quelle sopra +5% costa −18,0%. Renderlo più tranquillo (metà Bitcoin) migliora i rialzi di 0,6 punti a settimana e peggiora i ribassi di 3,1; con sole monete grandi il conto si concentra e la discesa passa da −43% a −63%.
 * 26 dicembre, 12:17: giro a posto (23 articoli nuovi da 20 fonti su 25), nessun allarme sui conti demo.
 * 26 dicembre, 16:17: giro a posto (21 articoli nuovi da 19 fonti su 25), nessun allarme sui conti demo.
+* 26 dicembre, 20:17: giro a posto (17 articoli nuovi da 20 fonti su 25), nessun allarme sui conti demo. Scout: idea 324, parte la prova 304 (comprare i crolli dentro un rialzo, accanto a F5).
