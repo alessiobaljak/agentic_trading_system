@@ -122,7 +122,7 @@
    "numero": 176,
    "nome": "La notte fra azioni con il modello",
    "cosa": "Ogni sera un modello sceglie 25 azioni da comprare e 25 da vendere allo scoperto fra le 1.500 più scambiate, all'asta di chiusura; tutto chiuso all'asta d'apertura.",
-   "da_sapere": "Numeri veri per il revisore, ma nessun ordine d'asta è mai stato provato dal vero: uno scarto di 0,06% per lato azzera il guadagno. Attesa onesta 10-15% l'anno senza leva.",
+   "da_sapere": "Vale solo con le aste di borsa, che in Alpaca chiedono 30.000 $ e 0,4 centesimi per azione: con queste spese il 2025-2026 fa 12,4% l'anno contro 11,9% dello SPY, e senza il 2020 e il 2021 rende meno dello SPY.",
    "dove": []
   }
  ],
@@ -9750,10 +9750,15 @@
   },
   {
    "numero": 190,
-   "nome": "(non nell'elenco)",
-   "esito": "—",
-   "perche": "",
-   "motivi": [],
+   "nome": "Comprare dopo che un grande socio ha venduto un blocco di azioni (rifatta come 190 bis)",
+   "esito": "no",
+   "perche": "E (13,1% contro 14,5% l'anno; dopo la vendita il titolo non recupera)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -9776,7 +9781,7 @@
     "2025": null,
     "2026": null
    },
-   "parola_2025_26": null,
+   "parola_2025_26": "non aperto",
    "promossa": false,
    "chiuso": null,
    "capitale": {
@@ -9821,6 +9826,133 @@
     "2026": null
    },
    "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 192,
+   "nome": "La strategia di notte solo quando la borsa è agitata, lo SPY quando è calma",
+   "esito": "no",
+   "perche": "E (28,4% contro 30,4% della strategia di notte da sola, e nel 2025-2026 7,5% contro 20,5%)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "già visto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 193,
+   "nome": "Misura: la strategia di notte con le spese vere delle aste",
+   "esito": "no",
+   "perche": "misura su periodi già visti (19,3% l'anno contro 13,5% dello SPY; senza il 2020 e il 2021 5,4% contro 9,9%)",
+   "motivi": [],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "12,4% contro 11,9% dello SPY",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 194,
+   "nome": "La strategia di notte che sceglie i titoli togliendo prima la commissione",
+   "esito": "no",
+   "perche": "E (20,2% contro 19,3% l'anno: la differenza può essere caso)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "già visto (13,0% contro 12,5%)",
    "promossa": false,
    "chiuso": null,
    "capitale": {

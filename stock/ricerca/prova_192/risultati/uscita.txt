@@ -1,0 +1,78 @@
+controllo 1: True [('sviluppo', 'n1', np.float64(30.41), np.float64(-8.64)), ('sviluppo', 'n15', np.float64(47.7), np.float64(-12.71)), ('chiuso', 'n1', np.float64(20.5), np.float64(-7.65)), ('chiuso', 'n15', np.float64(31.61), np.float64(-14.55))]
+date VIX diverse dalla seduta prima: 0 []
+controllo 2: giorni rifatti a mano ['2018-01-31', '2018-05-24', '2018-10-04', '2018-11-01', '2019-02-19', '2019-10-18', '2020-05-18', '2020-06-26', '2021-06-18', '2022-02-02', '2022-11-07', '2023-04-04', '2023-05-11', '2023-09-05', '2023-10-10', '2023-10-30', '2024-05-29', '2025-01-16', '2025-04-25', '2026-08-03'] differenze 0 []
+controllo 3: quota agitati 2018-2024 {'V0': 64.7, 'V1': 53.7, 'V2': 56.4, 'V3': 64.7} | senza riscaldamento {'V1': np.float64(46.0), 'V2': np.float64(48.4)} | nulle []
+   anni fuori 20-80 (lettura severa): {'V0': [2020, 2021, 2022], 'V1': [2018, 2021], 'V2': [2018, 2023], 'V3': [2020, 2021, 2022]}
+g    2018  2019  2020  2021   2022  2023  2024  2025  2026
+V0   41.0  37.0  90.0  98.0  100.0  56.0  31.0  59.0  61.0
+V1  100.0  25.0  41.0  81.0   33.0  59.0  37.0  45.0  37.0
+V2  100.0  50.0  74.0  28.0   77.0   9.0  56.0  52.0  72.0
+V3   41.0  37.0  90.0  98.0  100.0  56.0  31.0  59.0  61.0
+ periodo          serie  annuo  discesa  sharpe  peggiore giorno_peggiore  giorni  cambi  quota_agitati  notti_ordini_anno
+sviluppo             V0  28.41   -14.66    2.38     -4.87      2020-11-06    1761   98.0          64.74             163.13
+sviluppo             V1  23.22   -19.95    1.39    -10.80      2020-03-13    1761  669.0          53.72             135.37
+sviluppo             V2  21.88   -14.11    1.74     -4.87      2020-11-06    1761   65.0          56.39             142.10
+sviluppo             V3  46.56   -16.07    2.58     -7.72      2020-11-06    1761   98.0          64.74             252.00
+sviluppo   notte leva 1  30.41    -8.64    2.89     -4.87      2020-11-06    1761    NaN            NaN             252.00
+sviluppo notte leva 1,5  47.70   -12.71    2.80     -7.72      2020-11-06    1761    NaN            NaN             252.00
+sviluppo            SPY  13.52   -33.79    0.76    -10.78      2020-03-13    1761    NaN            NaN                NaN
+  chiuso             V0   7.48   -10.09    0.65     -2.97      2026-09-11     482   72.0          59.96             151.10
+  chiuso             V1   8.62   -16.96    0.55     -5.86      2025-04-03     482  210.0          40.87             103.00
+  chiuso             V2  19.10    -6.43    1.49     -2.70      2025-10-09     482    7.0          61.83             155.80
+  chiuso             V3  20.22   -16.21    1.04     -5.43      2026-09-11     482   72.0          59.96             252.00
+  chiuso   notte leva 1  20.50    -7.65    1.57     -2.95      2026-09-11     482    NaN            NaN             252.00
+  chiuso notte leva 1,5  31.61   -14.55    1.51     -5.41      2026-09-11     482    NaN            NaN             252.00
+  chiuso            SPY  11.85   -18.75    0.72     -5.86      2025-04-03     482    NaN            NaN                NaN
+         serie  2018  2019  2020  2021  2022  2023  2024  2025  2026
+            V0  -5.9  13.1  94.1  55.4  19.8  32.4  12.7  20.3  -4.6
+            V1   0.6  39.0  22.1  55.3  -2.4  21.5  36.8  13.4   3.3
+            V2   0.6  16.1  79.7  33.6  -4.6  19.6  24.5  28.2   9.0
+            V3  -7.0  20.0 177.9  92.7  29.0  41.0  32.9  40.0   1.6
+  notte leva 1   0.6  10.3  98.5  56.3  19.8  22.4  26.5  28.1  11.5
+notte leva 1,5   0.8  15.8 182.0  93.4  29.0  31.2  41.7  44.0  17.4
+           SPY  -5.6  32.3  15.7  31.2 -19.0  26.0  25.3  19.1   4.0
+versione                      V0         V1         V2         V3
+annuo                  28.406102  23.218292  21.882044  46.555201
+annuo_spy              13.516369  13.516369  13.516369  13.516369
+discesa               -14.657086 -19.948028 -14.108391 -16.069056
+discesa_spy           -33.793888 -33.793888 -33.793888 -33.793888
+annuo_notte            30.407185  30.407185  30.407185  47.699988
+in_piu                 -2.001083  -7.188893  -8.525141  -1.144787
+sharpe_oltre            2.158945    1.24183    1.54089   2.426973
+sharpe_notte             2.63382    2.63382    2.63382   2.634919
+p_sharpe                0.021663        0.0   0.000099   0.066502
+p_sharpe_senza_sconto   0.180193   0.000049   0.007344   0.344788
+p_differenza            0.130435   0.066967   0.012572   0.200053
+t_differenza            -0.50596  -0.842501  -1.590218  -0.238651
+anni_meglio                    2          2          1          2
+in_piu_senza_2019      -2.949912 -13.330425 -11.218315  -2.293886
+finte_battute                805        744        445        641
+finte_mediana          23.784793  20.015904  22.581516  44.987365
+finte_95               31.713088  27.452073  31.334202  51.612297
+finte_min                 8.2518   6.929175   8.773048  30.719916
+finte_max              37.238151  33.589819  37.119678  57.721519
+annuo_2526              7.476667   8.620129   19.09552  20.218425
+annuo_notte_2526        20.49858   20.49858   20.49858   31.61049
+discesa_2526          -10.093164 -16.964662  -6.434037 -16.210864
+discesa_spy_2526      -18.754263 -18.754263 -18.754263 -18.754263
+c1                          True       True       True       True
+c2                         False      False      False      False
+c3                         False      False      False      False
+c4                         False      False      False      False
+c5                         False      False      False      False
+c6                         False      False      False      False
+tutte                      False      False      False      False
+                 per  periodo gruppo  taglio_basso  taglio_alto  giorni  notte_pct  notte_oscill_pct  spy_pct
+VIX del giorno prima sviluppo  basso           NaN      15.7333     587     0.0646            0.3434   0.0473
+VIX del giorno prima sviluppo  medio       15.7333      21.1567     586     0.0396            0.4986   0.0056
+VIX del giorno prima sviluppo   alto       21.1567          NaN     587     0.2172            0.8107   0.1203
+VIX del giorno prima   chiuso  basso           NaN      15.7333      98     0.0569            0.6545  -0.0079
+VIX del giorno prima   chiuso  medio       15.7333      21.1567     291     0.0866            0.8122   0.0575
+VIX del giorno prima   chiuso   alto       21.1567          NaN      93     0.0683            0.8116   0.0907
+   distanza prevista sviluppo  basso           NaN       0.0019     587     0.1185            0.5900   0.1308
+   distanza prevista sviluppo  medio        0.0019       0.0023     586     0.0773            0.5343   0.0190
+   distanza prevista sviluppo   alto        0.0023          NaN     587     0.1257            0.6382   0.0235
+   distanza prevista   chiuso  basso           NaN       0.0019     183    -0.0228            0.7383  -0.0165
+   distanza prevista   chiuso  medio        0.0019       0.0023     204     0.1255            0.7321   0.0406
+   distanza prevista   chiuso   alto        0.0023          NaN      95     0.1654            0.9367   0.2014
+31/12/2024: V0 agitata True rendimento V0 -0.021% notte -0.001% spy -0.245%

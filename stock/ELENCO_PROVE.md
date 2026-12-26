@@ -207,7 +207,11 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 187 | La strategia di notte con in più il movimento delle società che descrivono la stessa attività (rifatta come 187 bis) | no | E (25,4% contro 30,4% della strategia di notte senza aggiunte) | non aperto |
 | 188 | La strategia di notte rifatta per comprare e vendere solo poco prima della chiusura, tenendo le azioni un giorno intero | no | E (−9,1% l'anno contro 13,6% dello SPY: il guadagno della notte si perde di giorno e nelle spese) | non aperto |
 | 189 | Misura: quanto dipende dal caso la strategia di notte (50 modelli con altri sorteggi, dati tolti a gruppi) | no | E (misura: 29,6% l'anno, fra 29,0% e 30,6%; il 60% del guadagno viene dal 2020 e dal 2021) | non aperto |
+| 190 | Comprare dopo che un grande socio ha venduto un blocco di azioni (rifatta come 190 bis) | no | E (13,1% contro 14,5% l'anno; dopo la vendita il titolo non recupera) | non aperto |
 | 191 | Farmaceutici comprati prima della data di decisione dell'agenzia dei farmaci (rifatta come 191 bis) | no | E (fermata ai controlli dei dati, nessun rendimento calcolato: le date lette dai documenti non erano abbastanza pulite) | non aperto |
+| 192 | La strategia di notte solo quando la borsa è agitata, lo SPY quando è calma | no | E (28,4% contro 30,4% della strategia di notte da sola, e nel 2025-2026 7,5% contro 20,5%) | già visto |
+| 193 | Misura: la strategia di notte con le spese vere delle aste | no | misura su periodi già visti (19,3% l'anno contro 13,5% dello SPY; senza il 2020 e il 2021 5,4% contro 9,9%) | 12,4% contro 11,9% dello SPY |
+| 194 | La strategia di notte che sceglie i titoli togliendo prima la commissione | no | E (20,2% contro 19,3% l'anno: la differenza può essere caso) | già visto (13,0% contro 12,5%) |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

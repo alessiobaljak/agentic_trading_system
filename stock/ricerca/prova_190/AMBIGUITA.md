@@ -61,3 +61,12 @@ Nessun punto cambia il senso della prova. Dove c'erano due letture si è presa l
     tabella, società che vende insieme ai soci, riga del prezzo); poi è stato fermato e solo dopo si sono estratti i campioni del controllo 1.
 28. Le corse in `diagnosi.py` (seconda frase al plurale, caso generoso) sono solo conteggi per vedere se la mancata copertura regge: non cambiano
     le scelte dei punti 1-26.
+
+## Prova 190 bis (`REGOLE_BIS.md`): scelte scritte prima di calcolare qualunque rendimento
+29. Simbolo riusato: la «chiusura grezza dell'ultima seduta prima dell'accettazione» è quella già usata per l'universo (ultima seduta prima del
+    giorno di accettazione, punto 11). Limiti compresi (0,85 e 1,15 restano). Lo scarto si applica agli eventi già raggruppati e nell'universo.
+30. Copertura dell'85%: vale la misura scritta nelle regole bis (85,2%, prima dello scarto). Gli eventi scartati per il punto 2 escono dal conto
+    e non si contano fra quelli «senza prezzo»; se si contassero lì la quota scenderebbe sotto l'85%: si riporta il numero.
+31. Errore del guadagno per operazione: errore standard della media con le operazioni dello stesso giorno di entrata raggruppate; t = media /
+    errore. Il «t robusto almeno 2» della lettura è questo.
+32. Capitale usato: media giornaliera delle posizioni aperte per 5%.

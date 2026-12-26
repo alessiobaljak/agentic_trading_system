@@ -522,3 +522,11 @@ Soglie per scrivere le regole: guadagno lordo a operazione almeno 3 volte le spe
 * **In coda, storia corta o dato da verificare**: ultima ora dei titoli con grandi fondi a leva su una sola azione (fondi quasi solo dal 2022); riapertura dopo una sospensione per crollo (storia delle sospensioni); corto sulle società fuse con una società veicolo (prestito quasi mai disponibile, dato storico assente).
 * Video: due ricerche, nessuna regola completa.
 * **189 (misura)**: quanto dipende dal caso la 176 V2; serve prima di decidere un conto con le aste e per il riaddestramento di gennaio. **Esito**: il sorteggio conta poco (29,0-30,6% l'anno), gli anni contano molto (senza 2020 e 2021 15,9% contro 9,9% dello SPY; sotto lo SPY nel 2019 e nel 2023). **Idea che ne nasce**: la notte rende quando la borsa si agita; sapere prima quanto vale stanotte (e tenere SPY nelle notti povere) è la leva da misurare, con regole scritte prima; la 180 ha già provato la forma «notte sopra lo SPY».
+
+## 26 dicembre 2026, tarda mattina: quattro esiti e le spese vere della notte
+* **190 bis, dopo il collocamento di un grande socio: non passa.** Il titolo non recupera: −0,32% ± 0,29% in 10 sedute rispetto allo SPY, prima delle spese. Famiglia chiusa.
+* **192, notte solo quando la borsa è agitata: non passa.** Anche nelle giornate calme (VIX sotto 15,7) la notte rende più dello SPY, prima della commissione (0,065% contro 0,047% a notte): spegnerla toglie guadagno. Nel 2025-2026 il legame con l'agitazione non c'è più. Non si provano altri interruttori su questo dato.
+* **193, le spese vere: il risultato più importante del giorno.** Con 0,4 centesimi per azione la strategia della notte scende da 31,5% a 19,3% l'anno (2018-2024) e da 22,9% a 12,4% (2025-2026); senza il 2020 e il 2021 rende meno dello SPY.
+* **194, scelta al netto della commissione: non passa.** La commissione si dimezza ma il guadagno lordo scende quasi di altrettanto; migliora solo la discesa.
+* **Cosa cambia per la ricerca**: ogni prova che compra e vende spesso conta da subito la commissione **per azione** quando usa le aste, oltre allo scarto in percentuale. Il guadagno cercato deve stare in titoli cari o in posizioni tenute più di una notte.
+

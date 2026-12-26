@@ -148,13 +148,19 @@ def decidi(notti, adesso, salva=True, tavola=None):
     f["r"] = f.lato * f.y.fillna(0) - Q.SEC - np.where(f.lato < 0, Q.PRESTITO / 360 * f.giorni, 0); f["dopo"] = f.g.map(dopo); return f
 
 
+COMMISSIONE = .0043        # dollari per azione per lato: 0,0040 di commissione piu' le piccole tasse per azione
+
+
 def righe(f):
     R = []
     for g, x in f.groupby("g"):
         v = {}
         for l, y in x.groupby("linea"): v[l] = .5 * (y.r[y.lato > 0].mean() + y.r[y.lato < 0].mean()); R.append(dict(chiusura=g.date(), apertura=x.dopo.iloc[0].date(), linea=l, netto=v[l], lunghi=y.r[y.lato > 0].mean(), corti=y.r[y.lato < 0].mean(), titoli=len(y), senza_prezzo=int(y.y.isna().sum()), notte_spy=x.nspy.iloc[0]))
         if {"175-T5", "176-T5-medie"} <= set(v): R.append(dict(chiusura=g.date(), apertura=x.dopo.iloc[0].date(), linea="175-176-meta", netto=(v["175-T5"] + v["176-T5-medie"]) / 2, titoli=100, notte_spy=x.nspy.iloc[0]))
-        if "176-notte" in v: R.append(dict(chiusura=g.date(), apertura=x.dopo.iloc[0].date(), linea="176-notte-1pb", netto=v["176-notte"] - 2e-4, titoli=50, notte_spy=x.nspy.iloc[0]))
+        if "176-notte" in v:
+            R.append(dict(chiusura=g.date(), apertura=x.dopo.iloc[0].date(), linea="176-notte-1pb", netto=v["176-notte"] - 2e-4, titoli=50, notte_spy=x.nspy.iloc[0]))
+            y = x[x.linea == "176-notte"]; c = 2 * COMMISSIONE / y.P1; com = .5 * (c[y.lato > 0].mean() + c[y.lato < 0].mean())                                             # le spese vere del piano di Alpaca con le aste (prova 193)
+            R.append(dict(chiusura=g.date(), apertura=x.dopo.iloc[0].date(), linea="176-notte-spese", netto=v["176-notte"] - 2e-4 - com, titoli=50, notte_spy=x.nspy.iloc[0]))
     return pd.DataFrame(R)
 
 

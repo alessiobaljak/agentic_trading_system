@@ -33,7 +33,7 @@ Nessuna famiglia da sola regge la strategia: senza la più importante resta il 2
 nel 2024: la strategia batte lo SPY soprattutto quando la borsa si agita o scende. (I giorni dello SPY sono contati da una chiusura alla successiva, come le notti: i suoi anni sono spostati di una seduta.)
 
 ## Lettura fissata
-1. **Numero da usare per il 2018-2024: 29,6% (fra 29,0% e 30,6%)**, con la discesa −8,0%. Per un anno normale, senza un 2020 o un 2021, circa 16%.
+1. **Numero da usare per il 2018-2024: 29,6% (fra 29,0% e 30,6%)**, con la discesa −8,0%. Per un anno normale, senza un 2020 o un 2021, circa 16%. (Senza commissioni: con quelle vere delle aste circa 5%, misura 193.)
 2. Nessun gruppo sotto lo SPY: **non è fragile** rispetto al sorteggio.
 3. Gennaio: larghezza dei gruppi 1,6 punti (soglia 5) e 50 insieme +0,5 punti (soglia 1): **si resta con 5 semi**.
 4. Il 2025-2026 non è stato riguardato.

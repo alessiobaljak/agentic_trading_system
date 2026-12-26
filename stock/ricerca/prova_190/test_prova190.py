@@ -47,3 +47,16 @@ def test_conto_senza_debito_venti_posti_e_spese():
     assert aperti.max() == 20 and {o["col"] for o in oper} == set(range(5, 25))
     assert -0.01 < float(np.prod(1 + r) - 1) < 0
     assert all(o["x"] == 12 for o in oper) and aperti[12] == 0
+
+
+def test_scarto_dei_simboli_riusati():
+    from stock.ricerca.prova_190 import prova as P
+    ev = pd.DataFrame({"stato": ["ok"] * 5 + ["senza simbolo"], "prezzo": [8.5, 11.5, 8.4, 11.6, "", 10], "chiusura_prima": [10.0] * 6})
+    nuovo, via = P.scarto(ev)
+    assert list(nuovo.stato) == ["ok", "ok", "simbolo riusato", "simbolo riusato", "simbolo riusato", "senza simbolo"] and len(via) == 3
+
+
+def test_errore_per_giorno():
+    from stock.ricerca.prova_190 import prova as P
+    r = P.per_giorno(pd.DataFrame({"e": [1, 1, 2, 3], "x": [0.02, 0.02, -0.01, 0.01]}), "x")
+    assert r["giorni"] == 3 and abs(r["media"] - 0.01) < 1e-12 and r["errore"] > 0

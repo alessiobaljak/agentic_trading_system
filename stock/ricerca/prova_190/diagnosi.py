@@ -64,5 +64,26 @@ def margine():
     t = pd.DataFrame(R).T; t.to_csv(S.Path(__file__).parent / "risultati" / "margine_conteggi.csv"); print(t.to_string()); print("scartati nel caso generoso", len(extra))
 
 
+def simboli():
+    """Solo controllo (non filtra niente): «ultimo prezzo» scritto in copertina contro la chiusura grezza di Alpaca di quel giorno."""
+    import re
+    from stock.ricerca.prova_190.prova import leggi_eventi, scarto
+    ev, _ = scarto(leggi_eventi()); ok = ev[ev.stato == "ok"]; R = []
+    mesi = C.MESI
+    for r in ok.itertuples():
+        c = C.piatto(C.pulisci(C.leggi(r.acc))[:C.COPERTINA])
+        m = re.search(rf"(?i)(?:last (?:reported )?(?:closing )?(?:sales?|trading)? ?price|closing (?:sales? )?price)[^$]{{0,200}}?\b((?:{mesi}) \d{{1,2}}, ?\d{{4}})[^$]{{0,120}}?\$ ?(\d[\d,]*\.\d+)", c)
+        if m: g, p = m.group(1), m.group(2)
+        else:
+            m = re.search(rf"(?i)\bon ((?:{mesi}) \d{{1,2}}, ?\d{{4}}),? (?:the )?(?:last|closing)[^$]{{0,200}}?\$ ?(\d[\d,]*\.\d+)", c)
+            if not m: continue
+            g, p = m.group(1), m.group(2)
+        raw = V.leggi(r.simbolo, "raw"); g = pd.Timestamp(re.sub(r",\s*", ", ", g).title()); p = float(p.replace(",", ""))
+        if g in raw.index: R.append(dict(nome=r.nome[:40], simbolo=r.simbolo, entrata=r.entrata, giorno=str(g.date()), in_copertina=p, alpaca=float(raw.Close[g]), rapporto=round(p / float(raw.Close[g]), 4), acc=r.acc))
+    t = pd.DataFrame(R); t.to_csv(S.Path(__file__).parent / "risultati" / "controllo_simboli.csv", index=False)
+    x = t[(t.rapporto - 1).abs() > 0.02]
+    print("eventi", len(ok), "con prezzo in copertina letto", len(t), "diversi oltre il 2%", len(x)); print(x.drop(columns="acc").to_string(index=False))
+
+
 if __name__ == "__main__":
-    {"plurale": plurale, "margine": margine}[sys.argv[1]]()
+    {"plurale": plurale, "margine": margine, "simboli": simboli}[sys.argv[1]]()

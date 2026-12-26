@@ -6,7 +6,7 @@ from stock.ricerca import aste
 
 def _finte(r_lungo, r_corto, linea="175-T5"):
     g = pd.Timestamp("2026-12-24"); d = pd.Timestamp("2026-12-28")
-    return pd.DataFrame([dict(g=g, dopo=d, linea=linea, sim=f"A{i}", lato=l, r=r, y=l * r, nspy=0.001) for l, r in ((1, r_lungo), (-1, r_corto)) for i in range(25)])
+    return pd.DataFrame([dict(g=g, dopo=d, linea=linea, sim=f"A{i}", lato=l, r=r, y=l * r, nspy=0.001, P1=43.0) for l, r in ((1, r_lungo), (-1, r_corto)) for i in range(25)])
 
 
 def test_riga_meta_del_conto_per_lato_e_unione():
@@ -35,7 +35,8 @@ def test_fattore_non_usa_la_chiusura_di_oggi(monkeypatch):
 
 
 def test_linea_principale_e_scarto_di_un_punto_base():
-    r = N.righe(_finte(.02, .01, "176-notte")).set_index("linea").netto; assert np.isclose(r["176-notte"], .015) and np.isclose(r["176-notte-1pb"], .0148) and set(r.index) == {"176-notte", "176-notte-1pb"}
+    r = N.righe(_finte(.02, .01, "176-notte")).set_index("linea").netto; assert np.isclose(r["176-notte"], .015) and np.isclose(r["176-notte-1pb"], .0148) and set(r.index) == {"176-notte", "176-notte-1pb", "176-notte-spese"}
+    assert np.isclose(r["176-notte-spese"], .0148 - 2 * .0043 / 43)          # commissione per azione, andata e ritorno, su titoli da 43 $
 
 
 def test_un_titolo_vietato_non_va_mai_allo_scoperto():

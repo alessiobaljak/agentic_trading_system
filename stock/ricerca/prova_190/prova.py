@@ -1,6 +1,7 @@
 """Prova 190 (REGOLE.md, AMBIGUITA.md): le 4 versioni, l'esame, la lettura 1-5 e i 20 rimescolati. Solo fino al 31/12/2024.
-Uso: python3 -m stock.ricerca.prova_190.prova"""
-import csv, glob, hashlib, json, re, traceback
+Dal 26/12/2026 è la 190 bis (REGOLE_BIS.md): niente minimo di eventi e scarto dei simboli riusati.
+Uso: python3 -m stock.ricerca.prova_190.prova scarto | corri"""
+import csv, glob, hashlib, json, re, sys, traceback
 from datetime import datetime, timezone
 from multiprocessing import Pool
 from pathlib import Path
@@ -43,6 +44,30 @@ def dati(ev):
     prima = pd.DataFrame(CR).shift(1).to_numpy()
     univ = (prima >= V.MIN_PREZZO) & (mediana >= V.MIN_SCAMBI)
     return cal, S.to_numpy(float), P, B, mediana, univ, col
+
+
+BASSO, ALTO = 0.85, 1.15
+
+
+def scarto(ev):
+    """REGOLE_BIS punto 2: via gli eventi con prezzo di vendita / chiusura grezza precedente fuori da 0,85-1,15 o illeggibile."""
+    ok = ev.stato == "ok"
+    r = pd.to_numeric(ev.prezzo, errors="coerce") / ev.chiusura_prima
+    fuori = ok & ~((r >= BASSO) & (r <= ALTO))
+    ev = ev.assign(vendita_su_chiusura=r.round(4))
+    ev.loc[fuori, "stato"] = "simbolo riusato"
+    return ev, ev[fuori]
+
+
+def leggi_eventi():
+    return pd.read_csv(D / "eventi.csv", keep_default_na=False, na_values={"rapporto": [""], "mediana": [""], "chiusura_prima": [""]}, dtype={"simbolo": str})
+
+
+def per_giorno(t, c):
+    """Media per operazione ed errore standard raggruppando le operazioni dello stesso giorno di entrata."""
+    x = t[c] - t[c].mean(); g = x.groupby(t.e).sum(); G, n = len(g), len(t)
+    es = float(np.sqrt(G / (G - 1) * (g ** 2).sum()) / n)
+    return dict(media=float(t[c].mean()), errore=es, t=float(t[c].mean() / es), giorni=G)
 
 
 def lista(ev, col):
@@ -120,12 +145,12 @@ def rimescola(L, k, B, mediana, univ):
 def registra(v, mis, esito, note):
     f = QUI / "varianti.csv"; nuovo = not f.exists()
     codice = hashlib.sha1(b"".join((QUI / n).read_bytes() for n in ("scarica.py", "classifica.py", "eventi.py", "conto.py", "prova.py"))).hexdigest()[:10]
-    regole = hashlib.sha1((QUI / "REGOLE.md").read_bytes()).hexdigest()[:10]
-    par = {**VERSIONI.get(v, {}), "peso": K.PESO, "posti": K.POSTI, "spese_titoli": K.C_TITOLI, "spese_spy": K.C_SPY}
+    regole = hashlib.sha1((QUI / "REGOLE.md").read_bytes() + (QUI / "REGOLE_BIS.md").read_bytes()).hexdigest()[:10]
+    par = {**VERSIONI.get(v, {}), "peso": K.PESO, "posti": K.POSTI, "spese_titoli": K.C_TITOLI, "spese_spy": K.C_SPY, "vendita_su_chiusura": [BASSO, ALTO]}
     with f.open("a", newline="", encoding="utf-8") as g:
         w = csv.writer(g)
         if nuovo: w.writerow(["ora_utc", "prova", "variante", "parametri", "impronta_parametri", "scala_di_tempo", "impronta_regole", "impronta_codice", "seme", "giorni", "operazioni", "misure", "esito", "note"])
-        w.writerow([datetime.now(timezone.utc).isoformat(timespec="seconds"), 190, v, json.dumps(par), hashlib.sha1(json.dumps(par, sort_keys=True).encode()).hexdigest()[:10], "1 giorno (eventi)",
+        w.writerow([datetime.now(timezone.utc).isoformat(timespec="seconds"), "190bis", v, json.dumps(par), hashlib.sha1(json.dumps(par, sort_keys=True).encode()).hexdigest()[:10], "1 giorno (eventi)",
                     regole, codice, SEME if v.startswith("rimescolati") else "nessuno", mis.get("giorni", ""), mis.get("operazioni", ""),
                     json.dumps({k: (round(float(x), 5) if isinstance(x, (float, np.floating)) else x) for k, x in mis.items()}), esito, note])
 
@@ -133,7 +158,7 @@ def registra(v, mis, esito, note):
 def corri():
     RIS.mkdir(exist_ok=True)
     try:
-        ev = pd.read_csv(D / "eventi.csv", keep_default_na=False, na_values={"rapporto": [""], "mediana": [""]}, dtype={"simbolo": str})
+        ev, _ = scarto(leggi_eventi())
         cal, S, P, B, mediana, univ, col = dati(ev)
         assert cal.max() <= vault.FINE_SVILUPPO
         spy_r = pd.Series(S, index=cal).pct_change().fillna(0.0); cont = contanti_giornalieri(cal)
@@ -151,7 +176,8 @@ def corri():
         t = K.operazioni(o, P, S); t["entrata"] = [str(cal[i].date()) for i in t.e]; t["uscita"] = [str(cal[i].date()) for i in t.x]
         t.drop(columns=["col", "e", "x"]).to_csv(RIS / f"operazioni_{v}.csv", index=False)
         def riga(g): return dict(n=len(g), **{f"{c}_{k}": float(f(g[c])) for c in ("prima", "dopo", "dopo_con_spy") for k, f in (("media", np.mean), ("mediana", np.median), ("vinte", lambda z: (z > 0).mean()))})
-        extra[v] = dict(tutte=riga(t), per_anno={int(a_): riga(g) for a_, g in t.groupby("anno")})
+        extra[v] = dict(tutte=riga(t), per_anno={int(a_): riga(g) for a_, g in t.groupby("anno")}, con_errore={c: per_giorno(t, c) for c in ("prima", "dopo", "dopo_con_spy")},
+                        capitale_medio=float(a.mean() * K.PESO), capitale_max=float(a.max() * K.PESO), giorni_senza_posizioni=float((a == 0).mean()))
     anni = pd.DataFrame({v: x.groupby(x.index.year).apply(comp) for v, (x, _, _) in sims.items()} | {"SPY": spy_r.groupby(spy_r.index.year).apply(comp)})
     disc = pd.DataFrame({v: x.groupby(x.index.year).apply(discesa) for v, (x, _, _) in sims.items()} | {"SPY": spy_r.groupby(spy_r.index.year).apply(discesa)})
     anni.to_csv(RIS / "anni.csv"); disc.to_csv(RIS / "discesa_per_anno.csv")
@@ -169,5 +195,15 @@ def corri():
     print("rimescolati che passano", int(R.passa.sum()), "su", len(R), "| annuo medio", round(R.annuo.mean(), 4))
 
 
+def conta_scarto():
+    RIS.mkdir(exist_ok=True)
+    ev = leggi_eventi(); n = int((ev.stato == "ok").sum()); nuovo, via = scarto(ev)
+    via[["nome", "simbolo", "entrata", "prezzo", "chiusura_prima", "vendita_su_chiusura", "acc"]].to_csv(RIS / "scartati_simbolo_riusato.csv", index=False)
+    resto = int((nuovo.stato == "ok").sum()); senza = int(ev.stato.isin(["senza simbolo", "senza prezzi", "senza barra di entrata"]).sum())
+    print("eventi nell'universo", n, "scartati", len(via), "restano", resto, "| copertura prima", round(n / (n + senza), 4), "se gli scartati fossero senza prezzo", round(resto / (n + senza), 4))
+    print("per anno", nuovo[nuovo.stato == "ok"].entrata.str[:4].value_counts().sort_index().to_dict())
+    print(via[["simbolo", "entrata", "prezzo", "chiusura_prima", "vendita_su_chiusura"]].to_string(index=False))
+
+
 if __name__ == "__main__":
-    corri()
+    {"scarto": conta_scarto, "corri": corri}[sys.argv[1]]()

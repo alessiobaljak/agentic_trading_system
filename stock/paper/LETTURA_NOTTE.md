@@ -12,6 +12,10 @@ Il 2025-2026 è stato letto 25 volte da questa famiglia: non può più confermar
 Atteso onesto (revisore): 15-20% l'anno a leva 1 prima dello scarto, 10-15% con 0,01% di scarto per lato. In 60 notti il caso può dare da −10% a +18% anche se la strategia è buona: un mese storto non vuol dire niente.
 **Quello che il paper non può dire**: se gli ordini d'asta si eseguono davvero al prezzo ufficiale. Il conto demo di Alpaca, secondo la sua documentazione, esegue contro il prezzo del momento e non simula l'asta.
 
+## Le spese vere (aggiunto il 26/12/2026, prima della prima notte)
+Il solo piano di Alpaca che usa le aste chiede 30.000 $ di deposito e 0,0040 $ per azione (https://alpaca.markets/elite). La misura 193 dice che così l'attesa scende: 19,3% l'anno nel 2018-2024 e 12,4% nel 2025-2026 (SPY 13,5% e 11,9%), 5,4% contro 9,9% senza il 2020 e il 2021. Dalla prima notte il paper scrive quindi anche la linea `176-notte-spese`: 0,01% di scarto e 0,0043 $ per azione per lato.
+**Le soglie qui sopra restano com'erano; una proposta con soldi veri guarda però solo `176-notte-spese`**, che deve rendere più dello SPY degli stessi giorni.
+
 ## Misura di contorno sulle notti 11-23 dicembre 2026 (scritta prima del calcolo, 25/12/2026)
 La 13, sorella semplice della 176, ha perso in tutte e quattro le notti di paper dal 21 al 24 dicembre (−3,4%), e dal 6 dicembre le borse scambiano anche di notte. Per sapere se anche la 176 soffre, si calcolano con il codice del paper, senza ritocchi, le notti dopo l'ultimo giorno usato nella ricerca e prima dell'inizio del paper (chiusure dall'11 al 23 dicembre).
 **Non contano** nelle soglie delle 60 e 120 notti e non cambiano niente nella strategia, qualunque sia l'esito: sono 9 notti, troppo poche per decidere. Si scrivono qui e basta.
