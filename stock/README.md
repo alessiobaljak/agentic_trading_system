@@ -67,3 +67,5 @@ confronto, e la serie differenza con lo sconto per le versioni provate. È la le
 * Ogni serie si controlla prima di entrare in una prova (buchi, fusi, feste, frazionamenti, dividendi, società sparite).
 * **Dal 25 dicembre 2026, per le prove nuove con azioni singole**: le barre corrette di Alpaca passano da `correggi()` di `ricerca/rettifiche.py`
   (80 giorni fra il 2016 e il 2026 in cui Alpaca corregge uno scorporo nel verso sbagliato e inventa un crollo o un balzo).
+* **Dal 26 dicembre 2026, per le prove nuove con bilanci, moduli o eventi di società**: la società di una serie di prezzi si prende da `ricerca/legame.py` (`attacca()`), mai
+  dal simbolo; i numeri dei bilanci al loro giorno sono in `ricerca/dati/conti/` (`ricerca/scarica_conti.py`). Chi usa le aste conta anche 0,0043 $ per azione per lato (misura 193).
