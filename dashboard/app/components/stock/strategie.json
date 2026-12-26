@@ -9706,10 +9706,15 @@
   },
   {
    "numero": 189,
-   "nome": "(non nell'elenco)",
-   "esito": "—",
-   "perche": "",
-   "motivi": [],
+   "nome": "Misura: quanto dipende dal caso la strategia di notte (50 modelli con altri sorteggi, dati tolti a gruppi)",
+   "esito": "no",
+   "perche": "E (misura: 29,6% l'anno, fra 29,0% e 30,6%; il 60% del guadagno viene dal 2020 e dal 2021)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -9732,7 +9737,7 @@
     "2025": null,
     "2026": null
    },
-   "parola_2025_26": null,
+   "parola_2025_26": "non aperto",
    "promossa": false,
    "chiuso": null,
    "capitale": {

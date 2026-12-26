@@ -206,6 +206,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 186 | Titoli di Stato legati all'inflazione quando la rivalutazione è già nota | no | E (−0,56% l'anno, 3 anni buoni su 9) | non aperto |
 | 187 | La strategia di notte con in più il movimento delle società che descrivono la stessa attività (rifatta come 187 bis) | no | E (25,4% contro 30,4% della strategia di notte senza aggiunte) | non aperto |
 | 188 | La strategia di notte rifatta per comprare e vendere solo poco prima della chiusura, tenendo le azioni un giorno intero | no | E (−9,1% l'anno contro 13,6% dello SPY: il guadagno della notte si perde di giorno e nelle spese) | non aperto |
+| 189 | Misura: quanto dipende dal caso la strategia di notte (50 modelli con altri sorteggi, dati tolti a gruppi) | no | E (misura: 29,6% l'anno, fra 29,0% e 30,6%; il 60% del guadagno viene dal 2020 e dal 2021) | non aperto |
 | 191 | Farmaceutici comprati prima della data di decisione dell'agenzia dei farmaci (rifatta come 191 bis) | no | E (fermata ai controlli dei dati, nessun rendimento calcolato: le date lette dai documenti non erano abbastanza pulite) | non aperto |
 
 
