@@ -38,3 +38,12 @@ l'anno; giorni sotto −4,5%; le 10 settimane che fanno più differenza fra SQ-V
 
 ## 7. Consegna
 `trecentoduesima.py`, `RISULTATI_TRECENTODUESIMA.md`, `risultati_trecentoduesima/`, `research/trials/trecentoduesima.csv`. A schermo al massimo 20 righe. Prima del calcolo la verifica di strategy-researcher chiude le ambiguità.
+
+## Chiuso prima del calcolo (26 dicembre 2026; verifica in `verifica_trecentoduesima.md`, nessun rendimento guardato)
+* **SQ-F**: la salita forte **sostituisce** il criterio della media dei 20 giorni; conta solo il punteggio, almeno +1 = rendimento dei 20 giorni diviso (volatilità dei 30 giorni × radice di 20).
+* **F5** nell'esame è quella che gira nel paper, **senza tetto**. La scomposizione del punto 4 si fa contro F5 con il solo tetto (serie di servizio, non una variante), con accanto il numero contro F5 senza tetto.
+* **Filtro a un lato solo**: dal calcolo sui due lati si prende solo il lato filtrato; il minimo di 5 monete vale lato per lato; il peso tolto si ridistribuisce dentro lo stesso lato; il tetto del 50% si applica dopo, a tutti e due i lati.
+* **Giri del conto**: somma di |peso nuovo − peso lasciato correre con il prezzo| al 300% dopo il tetto, nelle settimane in mercato, più chiusura e riapertura degli stop, divisa per 4 anni.
+* **Almeno il 90% del suo composto**: 0,9 volte il rendimento composto di F5TB (non il capitale finale).
+* **Le 5 settimane migliori**: come nella prova 284 (la serie da sola, sui logaritmi, 208 settimane). Sharpe sui giorni, 365 l'anno. Stop orario per tutte le serie. Settimana del Bitcoin: lunedì-domenica.
+* **Cancello 0 passato da tutte**: lunedì diversi da F5TB 135 (V), 122 (C), 180 (F); SQ-F toglie 656 monete-settimana in 114 settimane. Parità dei pesi: scarto massimo 8e-17.
