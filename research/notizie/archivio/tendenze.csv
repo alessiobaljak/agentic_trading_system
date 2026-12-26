@@ -5579,3 +5579,18 @@ ora,posizione,id,sigla,nome,rango_capitalizzazione
 2026-12-25 20:20,13,algorand,ALGO,Algorand,66
 2026-12-25 20:20,14,catizen,CATI,Catizen,423
 2026-12-25 20:20,15,uniswap,UNI,Uniswap,28
+2026-12-26 00:20,1,bitcoin,BTC,Bitcoin,1
+2026-12-26 00:20,2,monero,XMR,Monero,14
+2026-12-26 00:20,3,near,NEAR,NEAR Protocol,26
+2026-12-26 00:20,4,solana,SOL,Solana,7
+2026-12-26 00:20,5,ondo-finance,ONDO,Ondo,72
+2026-12-26 00:20,6,algorand,ALGO,Algorand,66
+2026-12-26 00:20,7,chainlink,LINK,Chainlink,16
+2026-12-26 00:20,8,starknet,STRK,Starknet,98
+2026-12-26 00:20,9,genlayer,GEN,GenLayer,761
+2026-12-26 00:20,10,venice-token,VVV,Venice Token,49
+2026-12-26 00:20,11,sui,SUI,Sui,33
+2026-12-26 00:20,12,ripple,XRP,XRP,6
+2026-12-26 00:20,13,pons,PONS,Pons,241
+2026-12-26 00:20,14,backpack,BP,Backpack,157
+2026-12-26 00:20,15,ethereum,ETH,Ethereum,2
