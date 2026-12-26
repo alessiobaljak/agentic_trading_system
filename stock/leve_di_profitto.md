@@ -530,3 +530,9 @@ Soglie per scrivere le regole: guadagno lordo a operazione almeno 3 volte le spe
 * **194, scelta al netto della commissione: non passa.** La commissione si dimezza ma il guadagno lordo scende quasi di altrettanto; migliora solo la discesa.
 * **Cosa cambia per la ricerca**: ogni prova che compra e vende spesso conta da subito la commissione **per azione** quando usa le aste, oltre allo scarto in percentuale. Il guadagno cercato deve stare in titoli cari o in posizioni tenute più di una notte.
 
+## 26 dicembre 2026, giro delle 11:43: scout (posizioni tenute più di una notte)
+* **195, prima dei conti nel trimestre forte**: comprare circa 10 sedute chi in quel trimestre guadagna di solito di più, al posto di una parte dello SPY (Chang, Hartzmark, Solomon e Soltes 2017, https://papers.ssrn.com/abstract=2460166). Stima +3 punti l'anno, probabilità 0,12. In calcolo.
+* **196, un modello ad alberi a un mese con tutti i dati insieme** (prezzi, conti, amministratori, vendite allo scoperto; Gu, Kelly e Xiu 2020, https://doi.org/10.1093/rfs/hhaa009; contro: Blitz e altri 2023, dopo il 2004 il netto a un mese è vicino a zero). Stima +3 punti, probabilità 0,08. In calcolo; giudizio solo 2020-2024.
+* **In coda**: amministratori che comprano fuori dalla loro abitudine (+2, 0,07; la 128 sullo stesso dato è andata molto male); corto sui titoli con molte consegne mancate (manca il prestito); interesse allo scoperto per titolo (storia gratis da verificare); segnali dalle opzioni (132, dati buoni solo dal 2021).
+* Video: due ricerche, nessuna regola completa.
+
