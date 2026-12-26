@@ -115,8 +115,8 @@ def calendario(fine):
 CORTE = {pd.Timestamp(x) for x in ("2025-07-03", "2025-11-28", "2025-12-24", "2026-11-27", "2026-12-24", "2027-07-02", "2027-11-26", "2027-12-23")}   # chiusura alle 13:00
 
 
-def decidi(notti, adesso, salva=True):
-    """Titoli e rendimenti delle notti richieste (date della chiusura; la seduta dopo dev'essere gia' aperta)."""
+def decidi(notti, adesso, salva=True, tavola=None):
+    """Titoli e rendimenti delle notti richieste (date della chiusura; la seduta dopo dev'essere gia' aperta). `tavola`: elenco dove mettere anche tutte le righe con i dati d'ingresso (serve a riaddestra.py)."""
     fine = _limite(adesso); spy = calendario(fine); cal = spy.index; ultime = [g for g in notti if g in cal and g != cal[-1]]
     if not ultime: return None
     da = cal[max(0, cal.get_loc(min(ultime)) - SEDUTE)]; K = cal[(cal >= da)]; mesi = sorted({g.to_period("M").to_timestamp() for g in K[-(len(K[K >= min(ultime)]) + SEDUTE_P1):]}); U = {m: universo(m, salva) for m in mesi}; out, tutti = [], []; no = non_prestabili(max(ultime), set(pd.concat(U.values()).simbolo), salva); dopo = dict(zip(cal[:-1], cal[1:]))
@@ -140,9 +140,11 @@ def decidi(notti, adesso, salva=True):
         Z["T5"] = Z["V2"] = 0.0
         for a in Z.g.dt.year.unique():
             r = Z.g.dt.year == a
-            for c, nome in (("T5", "t5"), ("V2", "v2")): L = joblib.load(QUI / "modelli" / f"{nome}_{a}.joblib"); Z.loc[r, c] = sum(m.predict(Z.loc[r, T.F].to_numpy("float32") if c == "V2" else Z.loc[r, T.F].astype("float32")) for m in L) / 5
+            for c, nome in (("T5", "t5"), ("V2", "v2")): L = joblib.load(QUI / "modelli" / f"{nome}_{a}.joblib"); Z.loc[r, c] = sum(m.predict(Z.loc[r, T.F].to_numpy("float32") if c == "V2" else Z.loc[r, T.F].astype("float32")) for m in L) / len(L)
         Z.loc[Z.sim.isin(no), "giu"] = -1.0; tutti.append(Z.assign(gruppo=gruppo)); out.append(Q.posizioni(Z, Z.T5, N).assign(linea=linea, previsione=lambda x: x.T5))
-    W = pd.concat(tutti, ignore_index=True); out.append(Q.posizioni(W, W.V2, N).assign(linea="176-notte", previsione=lambda x: x.V2)); f = pd.concat(out, ignore_index=True)
+    W = pd.concat(tutti, ignore_index=True)
+    if tavola is not None: tavola.append(W)
+    out.append(Q.posizioni(W, W.V2, N).assign(linea="176-notte", previsione=lambda x: x.V2)); f = pd.concat(out, ignore_index=True)
     f["r"] = f.lato * f.y.fillna(0) - Q.SEC - np.where(f.lato < 0, Q.PRESTITO / 360 * f.giorni, 0); f["dopo"] = f.g.map(dopo); return f
 
 
