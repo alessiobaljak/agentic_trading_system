@@ -12,6 +12,7 @@ stock/demo_notte/macchina/controllo.py
 stock/paper/__init__.py
 stock/paper/aggiorna.py
 stock/paper/modelli/v2_2026.joblib
+stock/paper/modelli/v2_2027.joblib
 stock/paper/notte_t5.py
 stock/ricerca/__init__.py
 stock/ricerca/aste.py
