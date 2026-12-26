@@ -52,3 +52,12 @@ Senza verdetto e da non adottare: la stessa serie senza il filtro del rialzo.
 
 ## 9. Consegna
 `trecentoquattresima.py`, `RISULTATI_TRECENTOQUATTRESIMA.md`, `risultati_trecentoquattresima/`, `research/trials/trecentoquattresima.csv`. A schermo al massimo 20 righe. Prima del calcolo la verifica di strategy-researcher chiude le ambiguità.
+
+## Chiuso prima del calcolo (26 dicembre 2026; verifica in `verifica_trecentoquattresima.md`, nessun rendimento guardato)
+* **Cancello 0**: CM-A e CM-B passano, 77 eventi in 75 giorni (21, 2, 25, 27 per anno; il 78° contato dallo scout è del 2 gennaio 2021, prima del periodo). **CM-C non passa** (31 giorni, ne servono 40): **inconcludente**, nessun rendimento
+  calcolato nemmeno come descrizione; l'esame si fa con le sole serie di A e B, la riga di C resta nel registro delle varianti.
+* **Tempi**: nuovo segnale da t+12; prima il filtro del rialzo, poi la pausa. Il rialzo si legge sul giorno prima di quello in cui si apre la candela t; il paniere delle 20 nel giorno di t. Uscita alla chiusura di t+12. Settimana e anno sono
+  quelli dell'uscita; segnali dal 4 gennaio 2021, uscite entro il 29 dicembre 2024.
+* **Costi e funding** come nella prova 295. Scarto largo: 0,15% di scarto più 0,05% di commissione a lato.
+* **Ore a caso**: nessun segnale da t'-12 a t' comprese, stesse monete e pesi dell'evento, seme 304.
+* **Compagna**: solo i criteri (a)-(e); Bitcoin al 20% calcolato come nella 295; la funzione delle settimane mescolate è una copia di quella della 295 con seme 304 e senza il limite di correlazione. Esame: `asticella.esame` com'è, la famiglia la decide la correlazione.
