@@ -1,0 +1,5 @@
+,1,2,3,4,5,6,esame intero,7
+V0,False,-49.7 contro 9.9: False,0 su 7: False,0.000 e 0.000: False,False,False,"['netto non positivo', 'anni non positivi 2018,2019,2020,2021,2022,2023,2024', 't robusto -8.74 sotto 3', ""probabilita' con lo sconto per 12 versioni 0.00 sotto 0,80""]","passano 0 su 200; 95° centile -60.2, mediana -62.8: True"
+V1,False,-51.5 contro 9.9: False,0 su 7: False,0.000 e 0.000: False,False,False,"['netto non positivo', 'anni non positivi 2018,2019,2020,2021,2022,2023,2024', 't robusto -8.59 sotto 3', ""probabilita' con lo sconto per 12 versioni 0.00 sotto 0,80""]",
+V2,False,-54.0 contro 9.9: False,0 su 7: False,0.000 e 0.000: False,False,False,"['netto non positivo', 'anni non positivi 2018,2019,2020,2021,2022,2023,2024', 't robusto -10.08 sotto 3', ""probabilita' con lo sconto per 12 versioni 0.00 sotto 0,80""]",
+V3,False,-44.4 contro 9.9: False,0 su 7: False,0.000 e 0.000: False,False,False,"['netto non positivo', 'anni non positivi 2018,2019,2020,2021,2022,2023,2024', 't robusto -7.32 sotto 3', ""probabilita' con lo sconto per 12 versioni 0.00 sotto 0,80""]",
