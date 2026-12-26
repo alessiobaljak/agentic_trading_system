@@ -1,0 +1,22 @@
+{
+ "parita": {
+  "VG-A_con_100_contro_F5": 0.0,
+  "VG-B_con_quota_0_contro_F5": 0.0
+ },
+ "cancello0": {
+  "monete_settimana_cambiate": 3496,
+  "settimane": 191,
+  "settimane_per_anno": {
+   "2021": 38,
+   "2022": 52,
+   "2023": 52,
+   "2024": 49
+  },
+  "passa": true,
+  "ripiego": [
+   "2024-01-22",
+   "2024-01-29",
+   "2024-02-05"
+  ]
+ }
+}

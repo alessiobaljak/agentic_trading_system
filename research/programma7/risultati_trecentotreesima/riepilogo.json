@@ -1,0 +1,1025 @@
+{
+ "commit": "5bbb72b",
+ "misure": {
+  "F5": {
+   "rendimento_composto": 28.188759928237037,
+   "equity_finale": 29.188759928237037,
+   "sharpe_365": 2.1404863586417373,
+   "discesa_con_chiusure_orarie": -0.4295893191275929,
+   "discesa_fine_giorno": -0.4190165245319928,
+   "per_anno_composto": {
+    "2021": 4.153785376236459,
+    "2022": 0.5785888167722526,
+    "2023": 0.5029674280392025,
+    "2024": 1.3871006175646667
+   },
+   "giorni": 1456,
+   "giorni_fermi": 10,
+   "costo_medio_giorno_punti": 0.000135273535067184,
+   "costo_annuo_punti": 0.04937484029952215,
+   "chiusure_soglia": 0,
+   "stop_scatti": 2,
+   "giorno_peggiore": -0.16201906199634197,
+   "monete_comprate_media": 24.629807692307693,
+   "monete_vendute_media": 24.58173076923077,
+   "senza_candele": {
+    "coppie": 0,
+    "totale": 10236,
+    "quota_peso_senza_candele": 0.0,
+    "ordini": [
+     12960,
+     12728,
+     25
+    ]
+   },
+   "giri_anno": 109.6337248390061,
+   "giorni_sotto_-4,5%": 25,
+   "settimane_ferme": 1,
+   "stop": [
+    [
+     "2021-02-13",
+     3
+    ],
+    [
+     "2024-01-12",
+     14
+    ]
+   ],
+   "funding_4_anni_senza_stop": {
+    "comprato": {
+     "incassato": 0.6873543467520014,
+     "pagato": 0.6842099563273762
+    },
+    "venduto": {
+     "incassato": 1.2922022639226094,
+     "pagato": 0.07260770069504754
+    }
+   },
+   "peggiore_moneta_venduta": {
+    "perdita": -0.2625834822447896,
+    "moneta": "IOTAUSDT",
+    "lunedi": "2021-02-08",
+    "peso_del_conto": -0.1787854669358739,
+    "prezzo": 1.5228208340791123,
+    "funding": 0.0541137476190476,
+    "stop_nella_settimana": true
+   }
+  },
+  "VG-A": {
+   "rendimento_composto": 16.144192899693408,
+   "equity_finale": 17.144192899693408,
+   "sharpe_365": 1.638704264459602,
+   "discesa_con_chiusure_orarie": -0.6316065846224921,
+   "discesa_fine_giorno": -0.6205287079885242,
+   "per_anno_composto": {
+    "2021": 3.880248969412391,
+    "2022": 0.45647870785995903,
+    "2023": 0.2093040499598926,
+    "2024": 0.9945063288925353
+   },
+   "giorni": 1456,
+   "giorni_fermi": 23,
+   "costo_medio_giorno_punti": 0.0001277765342775857,
+   "costo_annuo_punti": 0.046638435011318785,
+   "chiusure_soglia": 0,
+   "stop_scatti": 3,
+   "giorno_peggiore": -0.21786596578667183,
+   "monete_comprate_media": 24.629807692307693,
+   "monete_vendute_media": 13.283653846153847,
+   "senza_candele": {
+    "coppie": 0,
+    "totale": 7886,
+    "quota_peso_senza_candele": 0.0,
+    "ordini": [
+     10073,
+     9911,
+     19
+    ]
+   },
+   "giri_anno": 110.28794839523923,
+   "giorni_sotto_-4,5%": 55,
+   "settimane_ferme": 3,
+   "stop": [
+    [
+     "2021-02-13",
+     3
+    ],
+    [
+     "2023-12-31",
+     18
+    ],
+    [
+     "2024-03-02",
+     0
+    ]
+   ],
+   "funding_4_anni_senza_stop": {
+    "comprato": {
+     "incassato": 0.6873543467520014,
+     "pagato": 0.6842099563273762
+    },
+    "venduto": {
+     "incassato": 1.2769659538990954,
+     "pagato": 0.06922079363634868
+    }
+   },
+   "peggiore_moneta_venduta": {
+    "perdita": -0.30346135473562197,
+    "moneta": "1000SHIBUSDT",
+    "lunedi": "2024-02-26",
+    "peso_del_conto": -0.27982790494383236,
+    "prezzo": 1.0937822763891756,
+    "funding": 0.009325189107142848,
+    "stop_nella_settimana": true
+   }
+  },
+  "VG-B": {
+   "rendimento_composto": 13.065047183648112,
+   "equity_finale": 14.065047183648112,
+   "sharpe_365": 1.6632271355937018,
+   "discesa_con_chiusure_orarie": -0.44570110070289026,
+   "discesa_fine_giorno": -0.437827808892848,
+   "per_anno_composto": {
+    "2021": 7.568384145065378,
+    "2022": 0.06109801620934663,
+    "2023": 0.13004412455342074,
+    "2024": 0.3689618968002084
+   },
+   "giorni": 1456,
+   "giorni_fermi": 8,
+   "costo_medio_giorno_punti": 9.105835664364193e-05,
+   "costo_annuo_punti": 0.033236300174929304,
+   "chiusure_soglia": 0,
+   "stop_scatti": 1,
+   "giorno_peggiore": -0.14906720216964997,
+   "monete_comprate_media": 24.341346153846153,
+   "monete_vendute_media": 25.442307692307693,
+   "senza_candele": {
+    "coppie": 0,
+    "totale": 10355,
+    "quota_peso_senza_candele": 0.0,
+    "ordini": [
+     13051,
+     12811,
+     25
+    ]
+   },
+   "giri_anno": 80.09072909874892,
+   "giorni_sotto_-4,5%": 29,
+   "settimane_ferme": 1,
+   "stop": [
+    [
+     "2024-04-13",
+     13
+    ]
+   ],
+   "funding_4_anni_senza_stop": {
+    "comprato": {
+     "incassato": 0.687306834215545,
+     "pagato": 0.6438590338970942
+    },
+    "venduto": {
+     "incassato": 1.017565444531019,
+     "pagato": 0.04487119781106741
+    }
+   },
+   "peggiore_moneta_venduta": {
+    "perdita": -0.20175861673677092,
+    "moneta": "BTCUSDT",
+    "lunedi": "2023-03-13",
+    "peso_del_conto": -0.75,
+    "prezzo": 0.2715157689823611,
+    "funding": 0.0025042799999999144,
+    "stop_nella_settimana": false
+   },
+   "peggiore_moneta_venduta_senza_BTC": {
+    "perdita": -0.10689018402786253,
+    "moneta": "XRPUSDT",
+    "lunedi": "2021-01-25",
+    "peso_del_conto": -0.13424415641580062,
+    "prezzo": 0.8105147864184007,
+    "funding": 0.01427763999999998,
+    "stop_nella_settimana": false
+   }
+  }
+ },
+ "punti": {
+  "VG-A": {
+   "p1_composto_e_3_anni": false,
+   "p2_sharpe": false,
+   "p3_discesa": false,
+   "p4_anni_positivi": true,
+   "p5_differenza": false,
+   "p6_esame": false,
+   "anni_in_cui_batte_F5": 0,
+   "passa": false,
+   "differenza": {
+    "D": -0.5321241913636784,
+    "errore": 0.53942190377028,
+    "lettura": "pari",
+    "quota_ricampionamenti_zero_o_meno": 0.839,
+    "settimana_piu_grande": "2024-02-26",
+    "valore_settimana_piu_grande": -0.34178655045790923,
+    "D_senza_la_settimana_piu_grande": -0.19033764090576916
+   },
+   "esame": {
+    "misure": {
+     "sharpe": 1.573309285152164,
+     "settimane": 208.0,
+     "asimmetria": -0.9002200447023373,
+     "curtosi": 10.53948962218642,
+     "annuo": 16.144192899693408
+    },
+    "serie": "VG-A_303",
+    "gruppo": [
+     "6 F2",
+     "8 F3",
+     "12 K1",
+     "15 F3+M1",
+     "19 P1",
+     "19 P2",
+     "24 F5",
+     "25 F5+M7",
+     "28 K2",
+     "28 F5+M7+K2",
+     "42 F6",
+     "45 I1",
+     "48 R1",
+     "55 C3",
+     "56 F9",
+     "57 G1",
+     "61 F5T",
+     "61 G1T",
+     "63 G6",
+     "63 G1+G6",
+     "69 G11",
+     "86 F5N",
+     "88 G1N",
+     "89 F5C",
+     "92 G1 clima",
+     "92 F5 clima",
+     "93 G1-S",
+     "94 G1N-S",
+     "124 G1M",
+     "142 G1S",
+     "148 B",
+     "152 V1",
+     "152 V2",
+     "152 V3",
+     "155 A",
+     "155 B",
+     "156 A",
+     "156 B",
+     "158 A",
+     "158 B",
+     "160 A",
+     "160 B",
+     "168 A",
+     "168 B",
+     "169 A",
+     "169 B",
+     "174 A",
+     "174 B",
+     "188 A",
+     "188 B",
+     "223 A",
+     "228 A",
+     "228 B",
+     "228 C",
+     "230 C",
+     "229 A",
+     "229 B",
+     "229 C",
+     "185 A",
+     "185 B",
+     "238 A",
+     "238 B",
+     "238 C",
+     "237 A",
+     "237 B",
+     "245 A",
+     "245 B",
+     "245 C",
+     "253 F5_A",
+     "253 F5_B",
+     "253 G1_A",
+     "253 G1_B",
+     "257 G1_A",
+     "257 G1_B",
+     "257 G1_C",
+     "257 G1_D",
+     "257 G11_A",
+     "257 G11_B",
+     "257 G11_C",
+     "257 G11_D",
+     "257 F5_A",
+     "257 F5_B",
+     "257 F5_C",
+     "257 F5_D",
+     "258 G1_stop_e_presa",
+     "258 G1_picco",
+     "258 G11_stop_e_presa",
+     "258 G11_picco",
+     "258 F5_stop_e_presa",
+     "258 F5_picco",
+     "258 G1N_stop_e_presa",
+     "258 G1N_picco",
+     "259 G1_A",
+     "259 G1_B",
+     "259 G11_A",
+     "259 G11_B",
+     "262 G11_A",
+     "262 G11_B",
+     "262 F5_A",
+     "262 F5_B",
+     "265 A",
+     "271 A_K030",
+     "271 A_K060",
+     "271 B_K030",
+     "271 B_K060",
+     "272 TS",
+     "273 A",
+     "275 T1_e",
+     "275 T1_s",
+     "275 T1_m",
+     "275 T2_e",
+     "275 T2_s",
+     "275 T2_m",
+     "275 T3_e",
+     "275 T3_s",
+     "275 T3_m",
+     "275 T4_e",
+     "275 T4_s",
+     "275 T4_m",
+     "274 S1_0_c",
+     "274 S1_1_c",
+     "274 S1_2_c",
+     "274 S1_3_c",
+     "274 S2_0_c",
+     "274 S2_3_c",
+     "274 S2_6_c",
+     "274 S3_0_c",
+     "274 S3_10_c",
+     "274 S3_5_c",
+     "274 S4_100_c",
+     "274 S4_20_c",
+     "274 S4_50_c",
+     "274 S5_50_c",
+     "274 S5_60_c",
+     "274 S5_70_c",
+     "274 S6_0_c",
+     "274 S6_m2_c",
+     "274 S7_c",
+     "276 H0",
+     "276 H1",
+     "276 H2",
+     "276 H3",
+     "276 H4",
+     "276 H5",
+     "276 H6",
+     "276 H7",
+     "276 H8",
+     "276 H9",
+     "276 H10",
+     "276 H11",
+     "276 H12",
+     "276 H13",
+     "276 H14",
+     "276 H15",
+     "276 H16",
+     "276 H17",
+     "276 H18",
+     "276 H19",
+     "276 H20",
+     "276 H21",
+     "276 H22",
+     "276 H23",
+     "276 T3",
+     "276 T6",
+     "278 F5_T1_e",
+     "278 F5_T1_m",
+     "278 F5_T1_s",
+     "278 F5_T2_e",
+     "278 F5_T2_m",
+     "278 F5_T2_s",
+     "278 F5_T3_e",
+     "278 F5_T3_m",
+     "278 F5_T3_s",
+     "278 F5_T4_e",
+     "278 F5_T4_m",
+     "278 F5_T4_s",
+     "278 G11_T1_e",
+     "278 G11_T1_m",
+     "278 G11_T1_s",
+     "278 G11_T2_e",
+     "278 G11_T2_m",
+     "278 G11_T2_s",
+     "278 G11_T3_e",
+     "278 G11_T3_m",
+     "278 G11_T3_s",
+     "278 G11_T4_e",
+     "278 G11_T4_m",
+     "278 G11_T4_s",
+     "279 G11_H0",
+     "279 G11_H1",
+     "279 G11_H2",
+     "279 G11_H3",
+     "279 G11_H4",
+     "279 G11_H5",
+     "279 G11_H6",
+     "279 G11_H7",
+     "279 G11_H8",
+     "279 G11_H9",
+     "279 G11_H10",
+     "279 G11_H11",
+     "279 G11_H12",
+     "279 G11_H13",
+     "279 G11_H14",
+     "279 G11_H15",
+     "279 G11_H16",
+     "279 G11_H17",
+     "279 G11_H18",
+     "279 G11_H19",
+     "279 G11_H20",
+     "279 G11_H21",
+     "279 G11_H22",
+     "279 G11_H23",
+     "279 G11_T3",
+     "279 G11_T6",
+     "279 F5_H0",
+     "279 F5_H1",
+     "279 F5_H2",
+     "279 F5_H3",
+     "279 F5_H4",
+     "279 F5_H5",
+     "279 F5_H6",
+     "279 F5_H7",
+     "279 F5_H8",
+     "279 F5_H9",
+     "279 F5_H10",
+     "279 F5_H11",
+     "279 F5_H12",
+     "279 F5_H13",
+     "279 F5_H14",
+     "279 F5_H15",
+     "279 F5_H16",
+     "279 F5_H17",
+     "279 F5_H18",
+     "279 F5_H19",
+     "279 F5_H20",
+     "279 F5_H21",
+     "279 F5_H22",
+     "279 F5_H23",
+     "277 T1_s_H0",
+     "277 T1_s_H1",
+     "277 T1_s_H2",
+     "277 T1_s_H3",
+     "277 T1_s_H4",
+     "277 T1_s_H5",
+     "277 T1_s_H6",
+     "277 T1_s_H7",
+     "277 T1_s_H8",
+     "277 T1_s_H9",
+     "277 T1_s_H10",
+     "277 T1_s_H11",
+     "277 T1_s_H12",
+     "277 T1_s_H13",
+     "277 T1_s_H14",
+     "277 T1_s_H15",
+     "277 T1_s_H16",
+     "277 T1_s_H17",
+     "277 T1_s_H18",
+     "277 T1_s_H19",
+     "277 T1_s_H20",
+     "277 T1_s_H21",
+     "277 T1_s_H22",
+     "277 T1_s_H23",
+     "277 T1_s_T3",
+     "277 T1_s_T6",
+     "277 T1_m_H0",
+     "277 T1_m_H1",
+     "277 T1_m_H2",
+     "277 T1_m_H3",
+     "277 T1_m_H4",
+     "277 T1_m_H5",
+     "277 T1_m_H6",
+     "277 T1_m_H7",
+     "277 T1_m_H8",
+     "277 T1_m_H9",
+     "277 T1_m_H10",
+     "277 T1_m_H11",
+     "277 T1_m_H12",
+     "277 T1_m_H13",
+     "277 T1_m_H14",
+     "277 T1_m_H15",
+     "277 T1_m_H16",
+     "277 T1_m_H17",
+     "277 T1_m_H18",
+     "277 T1_m_H19",
+     "277 T1_m_H20",
+     "277 T1_m_H21",
+     "277 T1_m_H22",
+     "277 T1_m_H23",
+     "277 T1_m_T3",
+     "277 T1_m_T6",
+     "280 F5_MV_g",
+     "280 F5_MV_m",
+     "280 G1_MV_g",
+     "280 G1_MV_m",
+     "282 A",
+     "282 B",
+     "282 C",
+     "284 A",
+     "284 B",
+     "284 C",
+     "284 D",
+     "285 C",
+     "287 A",
+     "287 B",
+     "287 C",
+     "286 G1_w0_5",
+     "286 G1_w0_75",
+     "286 F5_w0_5",
+     "286 F5_w0_75",
+     "288 A",
+     "288 B",
+     "288 C",
+     "289 G1_RT-B",
+     "289 G1_RT-M",
+     "289 F5_RT-B",
+     "289 F5_RT-M",
+     "294 PA-C",
+     "302 SQ-V",
+     "302 SQ-C",
+     "302 SQ-F",
+     "216 A",
+     "216 B",
+     "213 A",
+     "213 B",
+     "212 A",
+     "212 B",
+     "209 A",
+     "209 B",
+     "205 A",
+     "205 B",
+     "204 A",
+     "204 B",
+     "187 A",
+     "187 B",
+     "186 A",
+     "186 B",
+     "183 A",
+     "183 B",
+     "179 G1_A",
+     "179 G1_B",
+     "179 G1_C",
+     "179 F5_A",
+     "179 F5_B",
+     "179 F5_C",
+     "178 G1_A",
+     "178 G1_B",
+     "178 F5_A",
+     "178 F5_B",
+     "173 A",
+     "173 B",
+     "172 A",
+     "172 B",
+     "VG-A_303"
+    ],
+    "in_vigore": {
+     "probabilita": 0.4729042217121867,
+     "t": 2.659512500422654,
+     "settimane_efficaci": 149,
+     "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+     "rapporto": 0.7143579283340894,
+     "ritardi": 4,
+     "t_semplice": 3.146618570304328,
+     "v": "simmetrica, senza le serie bocciate dal revisore",
+     "per_anno": {
+      "2021": 3.880248969412391,
+      "2022": 0.45647870785995903,
+      "2023": 0.2093040499598926,
+      "2024": 0.9945063288925353
+     },
+     "ogni_anno_positivo": true,
+     "esito": "NON PROMETTENTE: t robusto 2.66 sotto 3; probabilita' che non sia fortuna 0.47 sotto 0,80"
+    },
+    "non_ufficiali": {
+     "regola_fino_al_27_novembre": {
+      "probabilita": 0.24086516153475485,
+      "t": 3.146618570304328,
+      "settimane": 208.0,
+      "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.24 sotto 0,80",
+      "passerebbe": false
+     },
+     "a_senza_incasso_fisso": {
+      "probabilita": 0.4733315202968769,
+      "t": 2.659512500422654,
+      "passerebbe": false
+     },
+     "controllo_13_ritardi": {
+      "ritardi": 13,
+      "rapporto": 0.6864066361667422,
+      "settimane_efficaci": 143,
+      "t": 2.6069628248887486,
+      "probabilita": 0.4734583148128234,
+      "passerebbe": false
+     },
+     "per_anno_composto": {
+      "2021": 4.03445385905656,
+      "2022": 0.41343742467618494,
+      "2023": 0.20796033719940143,
+      "2024": 0.9945063288925344
+     },
+     "ogni_anno_positivo_composto": true
+    }
+   }
+  },
+  "VG-B": {
+   "p1_composto_e_3_anni": false,
+   "p2_sharpe": false,
+   "p3_discesa": true,
+   "p4_anni_positivi": true,
+   "p5_differenza": false,
+   "p6_esame": false,
+   "anni_in_cui_batte_F5": 1,
+   "passa": false,
+   "differenza": {
+    "D": -0.7300909045822066,
+    "errore": 0.8499118952909919,
+    "lettura": "pari",
+    "quota_ricampionamenti_zero_o_meno": 0.822,
+    "settimana_piu_grande": "2021-02-08",
+    "valore_settimana_piu_grande": 0.3843379802800749,
+    "D_senza_la_settimana_piu_grande": -1.1144288848622814
+   },
+   "esame": {
+    "misure": {
+     "sharpe": 1.5633791756043502,
+     "settimane": 208.0,
+     "asimmetria": 0.765312059097584,
+     "curtosi": 5.787007088042504,
+     "annuo": 13.065047183648112
+    },
+    "serie": "VG-B_303",
+    "gruppo": [
+     "86 F5 120/80",
+     "88 G1 120/80",
+     "274 S1_0_a",
+     "274 S1_0_b",
+     "274 S1_1_a",
+     "274 S1_1_b",
+     "274 S1_2_a",
+     "274 S1_2_b",
+     "274 S1_3_a",
+     "274 S1_3_b",
+     "274 S2_0_a",
+     "274 S2_0_b",
+     "274 S2_3_a",
+     "274 S2_3_b",
+     "274 S2_6_a",
+     "274 S2_6_b",
+     "274 S3_0_a",
+     "274 S3_0_b",
+     "274 S3_10_a",
+     "274 S3_10_b",
+     "274 S3_5_a",
+     "274 S3_5_b",
+     "274 S4_100_a",
+     "274 S4_20_a",
+     "274 S4_20_b",
+     "274 S4_50_a",
+     "274 S4_50_b",
+     "274 S5_50_a",
+     "274 S5_50_b",
+     "274 S5_60_a",
+     "274 S5_60_b",
+     "274 S5_70_a",
+     "274 S5_70_b",
+     "274 S6_0_a",
+     "274 S6_0_b",
+     "274 S6_m2_a",
+     "274 S6_m2_b",
+     "274 S7_a",
+     "274 S7_b",
+     "VG-B_303"
+    ],
+    "in_vigore": {
+     "probabilita": 0.4630229703096637,
+     "t": 2.4570656476703783,
+     "settimane_efficaci": 128,
+     "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+     "rapporto": 0.6175112629523124,
+     "ritardi": 4,
+     "t_semplice": 3.1267583512087005,
+     "v": "simmetrica, senza le serie bocciate dal revisore",
+     "per_anno": {
+      "2021": 7.568384145065378,
+      "2022": 0.06109801620934663,
+      "2023": 0.13004412455342074,
+      "2024": 0.3689618968002084
+     },
+     "ogni_anno_positivo": true,
+     "esito": "NON PROMETTENTE: t robusto 2.46 sotto 3; probabilita' che non sia fortuna 0.46 sotto 0,80"
+    },
+    "non_ufficiali": {
+     "regola_fino_al_27_novembre": {
+      "probabilita": 0.19096469992732445,
+      "t": 3.1267583512087005,
+      "settimane": 208.0,
+      "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.19 sotto 0,80",
+      "passerebbe": false
+     },
+     "a_senza_incasso_fisso": {
+      "probabilita": 0.46350214338022866,
+      "t": 2.4570656476703783,
+      "passerebbe": false
+     },
+     "controllo_13_ritardi": {
+      "ritardi": 13,
+      "rapporto": 0.4445361327848908,
+      "settimane_efficaci": 92,
+      "t": 2.084720571847404,
+      "probabilita": 0.46868679948413394,
+      "passerebbe": false
+     },
+     "per_anno_composto": {
+      "2021": 7.815363006029967,
+      "2022": 0.032667613637469284,
+      "2023": 0.12862346517629186,
+      "2024": 0.36896189680021085
+     },
+     "ogni_anno_positivo_composto": true
+    }
+   }
+  }
+ },
+ "per_classe_btc": {
+  "F5": {
+   "BTC oltre +5%": {
+    "settimane": 52,
+    "media": 0.013285198187701713,
+    "mediana": 0.013121089065445957,
+    "quota_in_guadagno": 0.6346153846153846,
+    "lato_comprato_media_senza_stop": 0.1935383561491187,
+    "lato_venduto_media_senza_stop": -0.18029167489719838
+   },
+   "BTC da 0 a +5%": {
+    "settimane": 55,
+    "media": 0.014686241826707594,
+    "mediana": 0.012204593688339038,
+    "quota_in_guadagno": 0.5454545454545454,
+    "lato_comprato_media_senza_stop": 0.06638717154191358,
+    "lato_venduto_media_senza_stop": -0.051904472603244635
+   },
+   "BTC da -5% a 0": {
+    "settimane": 61,
+    "media": 0.009825236045618515,
+    "mediana": 0.00647835420826115,
+    "quota_in_guadagno": 0.5573770491803278,
+    "lato_comprato_media_senza_stop": -0.03322402740922068,
+    "lato_venduto_media_senza_stop": 0.043624630920575655
+   },
+   "BTC sotto -5%": {
+    "settimane": 40,
+    "media": 0.043535518901047246,
+    "mediana": 0.03532492822976241,
+    "quota_in_guadagno": 0.8,
+    "lato_comprato_media_senza_stop": -0.18572425836399253,
+    "lato_venduto_media_senza_stop": 0.22920089625360535
+   },
+   "somma_4_anni_lati_senza_stop": {
+    "comprato": 4.259652948037257,
+    "venduto": -0.40077475153344133
+   }
+  },
+  "VG-A": {
+   "BTC oltre +5%": {
+    "settimane": 52,
+    "media": 0.00770330362339574,
+    "mediana": 0.02081881247944828,
+    "quota_in_guadagno": 0.6346153846153846,
+    "lato_comprato_media_senza_stop": 0.1935362325331998,
+    "lato_venduto_media_senza_stop": -0.18931217203830802
+   },
+   "BTC da 0 a +5%": {
+    "settimane": 55,
+    "media": 0.020332582808511416,
+    "mediana": 0.015002173102994565,
+    "quota_in_guadagno": 0.5818181818181818,
+    "lato_comprato_media_senza_stop": 0.06639069164255107,
+    "lato_venduto_media_senza_stop": -0.04745755698267529
+   },
+   "BTC da -5% a 0": {
+    "settimane": 61,
+    "media": 0.010556617214647653,
+    "mediana": 0.017178277650578666,
+    "quota_in_guadagno": 0.6065573770491803,
+    "lato_comprato_media_senza_stop": -0.03321881546086256,
+    "lato_venduto_media_senza_stop": 0.045610100639139964
+   },
+   "BTC sotto -5%": {
+    "settimane": 40,
+    "media": 0.03414170630749375,
+    "mediana": 0.016492228397068986,
+    "quota_in_guadagno": 0.625,
+    "lato_comprato_media_senza_stop": -0.1857274833842265,
+    "lato_venduto_media_senza_stop": 0.2198066506159372
+   },
+   "somma_4_anni_lati_senza_stop": {
+    "comprato": 4.259925053585023,
+    "venduto": -0.8799164164141343
+   }
+  },
+  "VG-B": {
+   "BTC oltre +5%": {
+    "settimane": 52,
+    "media": 0.019633357913435165,
+    "mediana": 0.018206714374392807,
+    "quota_in_guadagno": 0.6153846153846154,
+    "lato_comprato_media_senza_stop": 0.18869512253232207,
+    "lato_venduto_media_senza_stop": -0.16914854485625058
+   },
+   "BTC da 0 a +5%": {
+    "settimane": 55,
+    "media": 0.02582334294067812,
+    "mediana": 0.005577208835627179,
+    "quota_in_guadagno": 0.5454545454545454,
+    "lato_comprato_media_senza_stop": 0.06577585870647108,
+    "lato_venduto_media_senza_stop": -0.04012823255830656
+   },
+   "BTC da -5% a 0": {
+    "settimane": 61,
+    "media": 0.0035655235269735435,
+    "mediana": -0.002087792024177082,
+    "quota_in_guadagno": 0.45901639344262296,
+    "lato_comprato_media_senza_stop": -0.03231714979232258,
+    "lato_venduto_media_senza_stop": 0.03596702439937772
+   },
+   "BTC sotto -5%": {
+    "settimane": 40,
+    "media": 0.012155118259531689,
+    "mediana": 0.0033283842316734757,
+    "quota_in_guadagno": 0.525,
+    "lato_comprato_media_senza_stop": -0.18060847863602938,
+    "lato_venduto_media_senza_stop": 0.19258847092585338
+   },
+   "somma_4_anni_lati_senza_stop": {
+    "comprato": 4.2341333177638045,
+    "venduto": -1.1052497978357134
+   }
+  }
+ },
+ "dieci_settimane": {
+  "VG-A": [
+   {
+    "lunedi": "2024-02-26",
+    "btc": 0.2204891731656013,
+    "VG-A": -0.4460011874976516,
+    "F5": -0.2202689178954772,
+    "differenza": -0.2257322696021744
+   },
+   {
+    "lunedi": "2023-12-25",
+    "btc": -0.016145683168869263,
+    "VG-A": -0.13341276091383503,
+    "F5": 0.00672768771601806,
+    "differenza": -0.1401404486298531
+   },
+   {
+    "lunedi": "2021-08-16",
+    "btc": 0.048233396488364784,
+    "VG-A": 0.07965840694067383,
+    "F5": -0.05756668683828858,
+    "differenza": 0.13722509377896241
+   },
+   {
+    "lunedi": "2021-12-20",
+    "btc": 0.08779084031785797,
+    "VG-A": -0.22217545127624116,
+    "F5": -0.09062876687414789,
+    "differenza": -0.13154668440209327
+   },
+   {
+    "lunedi": "2021-08-30",
+    "btc": 0.061566024024385796,
+    "VG-A": 0.18187106689132726,
+    "F5": 0.09528613068749237,
+    "differenza": 0.0865849362038349
+   },
+   {
+    "lunedi": "2022-10-24",
+    "btc": 0.053929838553009604,
+    "VG-A": -0.1687033679817418,
+    "F5": -0.0844348051797057,
+    "differenza": -0.0842685628020361
+   },
+   {
+    "lunedi": "2024-09-02",
+    "btc": -0.04240580707234884,
+    "VG-A": -0.020103700412913983,
+    "F5": -0.10385189703190845,
+    "differenza": 0.08374819661899446
+   },
+   {
+    "lunedi": "2023-09-04",
+    "btc": -0.005149814537344507,
+    "VG-A": 0.05500693928873224,
+    "F5": -0.027721531339739203,
+    "differenza": 0.08272847062847144
+   },
+   {
+    "lunedi": "2022-06-13",
+    "btc": -0.2258787036932473,
+    "VG-A": -0.0003584148542358223,
+    "F5": -0.0816638369885353,
+    "differenza": 0.08130542213429948
+   },
+   {
+    "lunedi": "2022-11-21",
+    "btc": 0.00920560202056214,
+    "VG-A": 0.06298305301755747,
+    "F5": -0.011031232426982562,
+    "differenza": 0.07401428544454003
+   }
+  ],
+  "VG-B": [
+   {
+    "lunedi": "2021-02-08",
+    "btc": 0.25241085797302626,
+    "VG-B": 0.06605966430788768,
+    "F5": -0.27411863444228035,
+    "differenza": 0.34017829875016803
+   },
+   {
+    "lunedi": "2023-06-05",
+    "btc": -0.04399610366609601,
+    "VG-B": -0.03973739424958611,
+    "F5": 0.11741364863874426,
+    "differenza": -0.15715104288833037
+   },
+   {
+    "lunedi": "2021-05-17",
+    "btc": -0.2535630533146323,
+    "VG-B": -0.16946741942030108,
+    "F5": -0.012571064682379562,
+    "differenza": -0.15689635473792152
+   },
+   {
+    "lunedi": "2024-04-08",
+    "btc": -0.05401750508558603,
+    "VG-B": -0.03184173976735871,
+    "F5": 0.12413610756749738,
+    "differenza": -0.1559778473348561
+   },
+   {
+    "lunedi": "2022-06-13",
+    "btc": -0.2258787036932473,
+    "VG-B": 0.06421657604224329,
+    "F5": -0.0816638369885353,
+    "differenza": 0.1458804130307786
+   },
+   {
+    "lunedi": "2024-12-09",
+    "btc": 0.032217359469012045,
+    "VG-B": 0.004297462278776143,
+    "F5": 0.14211841763018462,
+    "differenza": -0.13782095535140848
+   },
+   {
+    "lunedi": "2021-08-09",
+    "btc": 0.07349802033492951,
+    "VG-B": 0.059046997603843465,
+    "F5": -0.07543204439161111,
+    "differenza": 0.13447904199545457
+   },
+   {
+    "lunedi": "2022-05-09",
+    "btc": -0.07956605675230191,
+    "VG-B": -0.15892447495472162,
+    "F5": -0.02471307155725455,
+    "differenza": -0.13421140339746707
+   },
+   {
+    "lunedi": "2024-12-16",
+    "btc": -0.08909683564600959,
+    "VG-B": -0.059688536444005846,
+    "F5": 0.07361604596833415,
+    "differenza": -0.13330458241234
+   },
+   {
+    "lunedi": "2021-06-07",
+    "btc": 0.08915635593942328,
+    "VG-B": -0.21526238461008507,
+    "F5": -0.09249847632474395,
+    "differenza": -0.12276390828534112
+   }
+  ]
+ },
+ "esame_conto": {
+  "serie": 753,
+  "famiglie": 251,
+  "in_v": 196
+ },
+ "secondi": 313
+}
