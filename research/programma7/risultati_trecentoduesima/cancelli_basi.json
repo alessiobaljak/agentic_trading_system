@@ -1,0 +1,15 @@
+{
+ "F5_contro_base_F5_278": 0.052483781450772926,
+ "F5TB_composto_contro_282B_orario": 0.00045284915941268267,
+ "F5TB_contro_serie_297_rendimenti": 0.03480533272506623,
+ "senza_i_file_nuovi_F5_contro_base_F5_278": 4.440892098500626e-16,
+ "senza_i_file_nuovi_F5TB_contro_serie_297": 9.974659986866641e-17,
+ "F5_differenza_finale_con_i_file_di_oggi": 0.0008339888772828097,
+ "file_orari_nuovi": {
+  "file_tolti": 837,
+  "monete": 16
+ },
+ "monete_settimana_senza_candele_oggi_F5": 0,
+ "monete_settimana_senza_candele_prima_F5": 77,
+ "regge": true
+}

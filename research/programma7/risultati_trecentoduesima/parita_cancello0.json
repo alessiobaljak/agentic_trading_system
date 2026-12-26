@@ -1,0 +1,30 @@
+{
+ "parita": {
+  "SQ-V": 8.326672684688674e-17,
+  "SQ-C": 8.326672684688674e-17,
+  "SQ-F": 8.326672684688674e-17,
+  "F5TB": 8.326672684688674e-17,
+  "F5tetto": 0.0,
+  "V+C-F5_contro_due_lati_prima_del_tetto": 5.551115123125783e-17
+ },
+ "cancello0": {
+  "SQ-V": {
+   "lunedi_diversi_da_F5TB": 135,
+   "monete_settimana_tolte": 1121,
+   "settimane_con_tolte": 122,
+   "passa": true
+  },
+  "SQ-C": {
+   "lunedi_diversi_da_F5TB": 122,
+   "monete_settimana_tolte": 1395,
+   "settimane_con_tolte": 135,
+   "passa": true
+  },
+  "SQ-F": {
+   "lunedi_diversi_da_F5TB": 180,
+   "monete_settimana_tolte": 656,
+   "settimane_con_tolte": 114,
+   "passa": true
+  }
+ }
+}
