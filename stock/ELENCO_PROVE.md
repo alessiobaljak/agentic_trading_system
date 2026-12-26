@@ -216,6 +216,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 196 | Un modello che sceglie 100 titoli per il mese dopo con prezzi, bilanci, amministratori e vendite allo scoperto insieme | no | E (10,6% contro 14,5% l'anno; peggio di una scelta a caso) | non aperto |
 | 197 | La strategia di notte con 10 titoli per lato invece di 25, con le spese vere delle aste | no (solo misura in avanti) | sul filo dell'esame (37,7% l'anno contro 13,5% dello SPY, discesa −12,4%); periodi già visti | già visto: 23,7% contro 11,9% dello SPY |
 | 198 | Misura: la strategia di notte sul piano gratuito di Alpaca, con le quotazioni vere | no | misura (al prezzo ufficiale d'apertura guadagna, alle quotazioni del mattino perde) | già visto |
+| 199 | La strategia di notte senza aste, uscendo al mattino con un ordine a prezzo fissato (rifatta come 199 bis) | no | E (−11,9% l'anno: gli ordini che non si eseguono perdono più di quanto la notte guadagna) | già visto (−23,1%) |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

@@ -10128,6 +10128,50 @@
     "dal": null,
     "al": null
    }
+  },
+  {
+   "numero": 199,
+   "nome": "La strategia di notte senza aste, uscendo al mattino con un ordine a prezzo fissato (rifatta come 199 bis)",
+   "esito": "no",
+   "perche": "E (−11,9% l'anno: gli ordini che non si eseguono perdono più di quanto la notte guadagna)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "già visto (−23,1%)",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
   }
  ]
 }
