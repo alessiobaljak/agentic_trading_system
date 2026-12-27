@@ -90,7 +90,8 @@ La sessione non può: niente accesso a Binance, a Firebase e alla macchina.
    j. **ordini**: limite per un'ora, poi a mercato; una chiusura intera sotto il minimo di Binance parte con «solo riduzione», le altre variazioni
       sotto il minimo si saltano. Proposta: sì;
    k. **una moneta oltre il suo limite** ferma tutta la decisione della settimana (posizioni come prima e allarme). Proposta: sì.
-   Da sapere, non da decidere: sopra i 1.000 USDT nessuno ha misurato quanto i nostri ordini muovono il prezzo delle monete piccole.
+   Da sapere, non da decidere: quanto i nostri ordini muovono il prezzo è stimato, non misurato con ordini veri (27 dicembre, `research/miglioramenti/misure_f5/capitale_massimo.md`): circa 5 punti l'anno in meno a 100.000 USDT, 7 a 250.000,
+   15 a un milione; oltre 250.000 l'ora di mezzanotte non basta più per tutti gli ordini.
 5. **FATTO il 16 novembre 2026, 07:36 UTC** (ok del proprietario «ok riavvio», richiesta 0747, versione 884b9b1a; conto vero spento,
    `DRY_RUN` vero; paper e demo ripartiti, `ops/results/0753-16nov-stato-un-ora-dopo-riavvio.md`). **Il riavvio che carica la fase 2** sulla macchina (il bot gira ancora il codice della fase 1; il conto vero resta spento): con il
    suo ok, in un'ora tranquilla. Finché non c'è, un riavvio per un guasto caricherebbe comunque l'ultimo codice del branch.

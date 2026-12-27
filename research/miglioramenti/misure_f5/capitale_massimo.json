@@ -1,0 +1,708 @@
+{
+ "2024": {
+  "F5": {
+   "lunedi": 52,
+   "ordini_a_settimana": 63.51923076923077,
+   "scambi_mediani_milioni": 79.51681968071934,
+   "scambi_5_per_cento_milioni": 20.806423200483238,
+   "capitali": {
+    "1000": {
+     "costo_anno_Y1": 0.3796737504676585,
+     "costo_anno_Y05": 0.18983687523382925,
+     "ordine_mediano": 25.338932247329318,
+     "ordine_massimo": 620.5086305851613,
+     "quota_dell_ora_mediana": 5.555702017217663e-06,
+     "quota_dell_ora_95": 6.790818969558456e-05,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.008680554818718725
+    },
+    "10000": {
+     "costo_anno_Y1": 1.2006338192562203,
+     "costo_anno_Y05": 0.6003169096281101,
+     "ordine_mediano": 253.3893224732932,
+     "ordine_massimo": 6205.086305851613,
+     "quota_dell_ora_mediana": 5.555702017217663e-05,
+     "quota_dell_ora_95": 0.0006790818969558455,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.027450324581101197
+    },
+    "25000": {
+     "costo_anno_Y1": 1.8983687523382926,
+     "costo_anno_Y05": 0.9491843761691463,
+     "ordine_mediano": 633.4733061832329,
+     "ordine_massimo": 15512.715764629034,
+     "quota_dell_ora_mediana": 0.00013889255043044157,
+     "quota_dell_ora_95": 0.0016977047423896137,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.043402774093593624
+    },
+    "50000": {
+     "costo_anno_Y1": 2.6846988359421045,
+     "costo_anno_Y05": 1.3423494179710522,
+     "ordine_mediano": 1266.9466123664658,
+     "ordine_massimo": 31025.43152925807,
+     "quota_dell_ora_mediana": 0.00027778510086088313,
+     "quota_dell_ora_95": 0.0033954094847792275,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.06138079176777572
+    },
+    "100000": {
+     "costo_anno_Y1": 3.796737504676585,
+     "costo_anno_Y05": 1.8983687523382926,
+     "ordine_mediano": 2533.8932247329317,
+     "ordine_massimo": 62050.86305851614,
+     "quota_dell_ora_mediana": 0.0005555702017217663,
+     "quota_dell_ora_95": 0.006790818969558455,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.08680554818718725
+    },
+    "150000": {
+     "costo_anno_Y1": 4.650034786872747,
+     "costo_anno_Y05": 2.3250173934363736,
+     "ordine_mediano": 3800.8398370993978,
+     "ordine_massimo": 93076.2945877742,
+     "quota_dell_ora_mediana": 0.0008333553025826495,
+     "quota_dell_ora_95": 0.010186228454337682,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0003027550711474417,
+     "valore_oltre_10_per_cento_dell_ora": 0.0053733006212969585,
+     "chiudere_tutto": 0.10631464995059303
+    },
+    "250000": {
+     "costo_anno_Y1": 6.003169096281101,
+     "costo_anno_Y05": 3.0015845481405505,
+     "ordine_mediano": 6334.733061832329,
+     "ordine_massimo": 155127.15764629035,
+     "quota_dell_ora_mediana": 0.001388925504304416,
+     "quota_dell_ora_95": 0.016977047423896136,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0006055101422948834,
+     "valore_oltre_10_per_cento_dell_ora": 0.009757418587204903,
+     "chiudere_tutto": 0.13725162290550602
+    },
+    "500000": {
+     "costo_anno_Y1": 8.48976315317977,
+     "costo_anno_Y05": 4.244881576589885,
+     "ordine_mediano": 12669.466123664659,
+     "ordine_massimo": 310254.3152925807,
+     "quota_dell_ora_mediana": 0.002777851008608832,
+     "quota_dell_ora_95": 0.03395409484779227,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0027247956403269754,
+     "valore_oltre_10_per_cento_dell_ora": 0.022437921490455873,
+     "chiudere_tutto": 0.19410310657068433
+    },
+    "1000000": {
+     "costo_anno_Y1": 12.006338192562202,
+     "costo_anno_Y05": 6.003169096281101,
+     "ordine_mediano": 25338.932247329318,
+     "ordine_massimo": 620508.6305851614,
+     "quota_dell_ora_mediana": 0.005555702017217664,
+     "quota_dell_ora_95": 0.06790818969558454,
+     "ordini_oltre_10_per_cento_dell_ora": 0.01907356948228883,
+     "valore_oltre_10_per_cento_dell_ora": 0.07573672185010336,
+     "chiudere_tutto": 0.27450324581101204
+    }
+   },
+   "monete_piu_strette_a_100000": {
+    "BLZUSDT": 0.08,
+    "XMRUSDT": 0.03,
+    "SSVUSDT": 0.03,
+    "UNFIUSDT": 0.03,
+    "NEOUSDT": 0.02,
+    "XEMUSDT": 0.02,
+    "THETAUSDT": 0.02,
+    "FXSUSDT": 0.02
+   }
+  },
+  "due lati": {
+   "lunedi": 52,
+   "ordini_a_settimana": 52.75,
+   "scambi_mediani_milioni": 77.7390219085,
+   "scambi_5_per_cento_milioni": 20.560164093864135,
+   "capitali": {
+    "1000": {
+     "costo_anno_Y1": 0.7308274775396214,
+     "costo_anno_Y05": 0.3654137387698107,
+     "ordine_mediano": 53.25880417431639,
+     "ordine_massimo": 573.6510065290665,
+     "quota_dell_ora_mediana": 1.4026862229283535e-05,
+     "quota_dell_ora_95": 0.00010075916685333113,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.010368087401360379
+    },
+    "10000": {
+     "costo_anno_Y1": 2.311079405660753,
+     "costo_anno_Y05": 1.1555397028303764,
+     "ordine_mediano": 532.5880417431639,
+     "ordine_massimo": 5736.510065290665,
+     "quota_dell_ora_mediana": 0.00014026862229283535,
+     "quota_dell_ora_95": 0.0010075916685333113,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.03278677116799515
+    },
+    "25000": {
+     "costo_anno_Y1": 3.6541373876981065,
+     "costo_anno_Y05": 1.8270686938490532,
+     "ordine_mediano": 1331.4701043579096,
+     "ordine_massimo": 14341.275163226663,
+     "quota_dell_ora_mediana": 0.0003506715557320884,
+     "quota_dell_ora_95": 0.002518979171333278,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.0518404370068019
+    },
+    "50000": {
+     "costo_anno_Y1": 5.167730652457256,
+     "costo_anno_Y05": 2.583865326228628,
+     "ordine_mediano": 2662.940208715819,
+     "ordine_massimo": 28682.550326453325,
+     "quota_dell_ora_mediana": 0.0007013431114641768,
+     "quota_dell_ora_95": 0.005037958342666556,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.07331344909436734
+    },
+    "100000": {
+     "costo_anno_Y1": 7.308274775396213,
+     "costo_anno_Y05": 3.6541373876981065,
+     "ordine_mediano": 5325.880417431638,
+     "ordine_massimo": 57365.10065290665,
+     "quota_dell_ora_mediana": 0.0014026862229283535,
+     "quota_dell_ora_95": 0.010075916685333112,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.1036808740136038
+    },
+    "150000": {
+     "costo_anno_Y1": 8.95077204988703,
+     "costo_anno_Y05": 4.475386024943515,
+     "ordine_mediano": 7988.820626147458,
+     "ordine_massimo": 86047.65097935998,
+     "quota_dell_ora_mediana": 0.0021040293343925305,
+     "quota_dell_ora_95": 0.015113875027999669,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0007291286912139992,
+     "valore_oltre_10_per_cento_dell_ora": 0.005295693294976908,
+     "chiudere_tutto": 0.12698261870955874
+    },
+    "250000": {
+     "costo_anno_Y1": 11.555397028303762,
+     "costo_anno_Y05": 5.777698514151881,
+     "ordine_mediano": 13314.701043579096,
+     "ordine_massimo": 143412.75163226662,
+     "quota_dell_ora_mediana": 0.003506715557320884,
+     "quota_dell_ora_95": 0.02518979171333278,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0018228217280349982,
+     "valore_oltre_10_per_cento_dell_ora": 0.011561887484732573,
+     "chiudere_tutto": 0.16393385583997577
+    },
+    "500000": {
+     "costo_anno_Y1": 16.34179919603294,
+     "costo_anno_Y05": 8.17089959801647,
+     "ordine_mediano": 26629.402087158192,
+     "ordine_massimo": 286825.50326453324,
+     "quota_dell_ora_mediana": 0.007013431114641768,
+     "quota_dell_ora_95": 0.05037958342666556,
+     "ordini_oltre_10_per_cento_dell_ora": 0.012395187750637988,
+     "valore_oltre_10_per_cento_dell_ora": 0.05704719869452261,
+     "chiudere_tutto": 0.23183748226100953
+    },
+    "1000000": {
+     "costo_anno_Y1": 23.110794056607524,
+     "costo_anno_Y05": 11.555397028303762,
+     "ordine_mediano": 53258.804174316385,
+     "ordine_massimo": 573651.0065290665,
+     "quota_dell_ora_mediana": 0.014026862229283536,
+     "quota_dell_ora_95": 0.10075916685333113,
+     "ordini_oltre_10_per_cento_dell_ora": 0.05140357273058695,
+     "valore_oltre_10_per_cento_dell_ora": 0.14834332086701008,
+     "chiudere_tutto": 0.32786771167995155
+    }
+   },
+   "monete_piu_strette_a_100000": {
+    "XMRUSDT": 0.08,
+    "BLZUSDT": 0.06,
+    "COTIUSDT": 0.05,
+    "NEOUSDT": 0.04,
+    "MKRUSDT": 0.04,
+    "SSVUSDT": 0.04,
+    "UMAUSDT": 0.03,
+    "UNFIUSDT": 0.03
+   }
+  },
+  "comprate": {
+   "lunedi": 52,
+   "ordini_a_settimana": 58.63461538461539,
+   "scambi_mediani_milioni": 80.579934844704,
+   "scambi_5_per_cento_milioni": 20.961803752304718,
+   "capitali": {
+    "1000": {
+     "costo_anno_Y1": 0.5743587103381478,
+     "costo_anno_Y05": 0.2871793551690739,
+     "ordine_mediano": 42.50259130441738,
+     "ordine_massimo": 576.0111897633099,
+     "quota_dell_ora_mediana": 9.085008339121096e-06,
+     "quota_dell_ora_95": 8.301379139017224e-05,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.009531546645907638
+    },
+    "10000": {
+     "costo_anno_Y1": 1.8162817186254459,
+     "costo_anno_Y05": 0.9081408593127229,
+     "ordine_mediano": 425.0259130441738,
+     "ordine_massimo": 5760.111897633099,
+     "quota_dell_ora_mediana": 9.085008339121097e-05,
+     "quota_dell_ora_95": 0.0008301379139017223,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.03014139702520657
+    },
+    "25000": {
+     "costo_anno_Y1": 2.8717935516907387,
+     "costo_anno_Y05": 1.4358967758453693,
+     "ordine_mediano": 1062.5647826104346,
+     "ordine_massimo": 14400.279744082747,
+     "quota_dell_ora_mediana": 0.00022712520847802744,
+     "quota_dell_ora_95": 0.002075344784754306,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.04765773322953819
+    },
+    "50000": {
+     "costo_anno_Y1": 4.061329389136642,
+     "costo_anno_Y05": 2.030664694568321,
+     "ordine_mediano": 2125.129565220869,
+     "ordine_massimo": 28800.559488165494,
+     "quota_dell_ora_mediana": 0.00045425041695605487,
+     "quota_dell_ora_95": 0.004150689569508612,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.06739821268517182
+    },
+    "100000": {
+     "costo_anno_Y1": 5.743587103381477,
+     "costo_anno_Y05": 2.8717935516907387,
+     "ordine_mediano": 4250.259130441738,
+     "ordine_massimo": 57601.11897633099,
+     "quota_dell_ora_mediana": 0.0009085008339121097,
+     "quota_dell_ora_95": 0.008301379139017224,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.09531546645907638
+    },
+    "150000": {
+     "costo_anno_Y1": 7.034428848257337,
+     "costo_anno_Y05": 3.5172144241286687,
+     "ordine_mediano": 6375.388695662607,
+     "ordine_massimo": 86401.67846449648,
+     "quota_dell_ora_mediana": 0.0013627512508681645,
+     "quota_dell_ora_95": 0.012452068708525835,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0006559527714004591,
+     "valore_oltre_10_per_cento_dell_ora": 0.0068233117214293116,
+     "chiudere_tutto": 0.11673712871005083
+    },
+    "250000": {
+     "costo_anno_Y1": 9.08140859312723,
+     "costo_anno_Y05": 4.540704296563615,
+     "ordine_mediano": 10625.647826104345,
+     "ordine_massimo": 144002.79744082747,
+     "quota_dell_ora_mediana": 0.0022712520847802745,
+     "quota_dell_ora_95": 0.020753447847543058,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0013119055428009183,
+     "valore_oltre_10_per_cento_dell_ora": 0.011895043553383007,
+     "chiudere_tutto": 0.15070698512603287
+    },
+    "500000": {
+     "costo_anno_Y1": 12.843051197852095,
+     "costo_anno_Y05": 6.421525598926047,
+     "ordine_mediano": 21251.29565220869,
+     "ordine_massimo": 288005.59488165495,
+     "quota_dell_ora_mediana": 0.004542504169560549,
+     "quota_dell_ora_95": 0.041506895695086116,
+     "ordini_oltre_10_per_cento_dell_ora": 0.006887504099704822,
+     "valore_oltre_10_per_cento_dell_ora": 0.04468343383298258,
+     "chiudere_tutto": 0.213131862309596
+    },
+    "1000000": {
+     "costo_anno_Y1": 18.16281718625446,
+     "costo_anno_Y05": 9.08140859312723,
+     "ordine_mediano": 42502.59130441738,
+     "ordine_massimo": 576011.1897633099,
+     "quota_dell_ora_mediana": 0.009085008339121098,
+     "quota_dell_ora_95": 0.08301379139017223,
+     "ordini_oltre_10_per_cento_dell_ora": 0.034109544112823874,
+     "valore_oltre_10_per_cento_dell_ora": 0.12976180351167976,
+     "chiudere_tutto": 0.30141397025206573
+    }
+   },
+   "monete_piu_strette_a_100000": {
+    "XMRUSDT": 0.09,
+    "BLZUSDT": 0.06,
+    "COTIUSDT": 0.05,
+    "SSVUSDT": 0.04,
+    "UMAUSDT": 0.03,
+    "UNFIUSDT": 0.03,
+    "XEMUSDT": 0.03,
+    "NEOUSDT": 0.03
+   }
+  }
+ },
+ "dal 26 ottobre 2026": {
+  "F5": {
+   "lunedi": 8,
+   "ordini_a_settimana": 62.875,
+   "scambi_mediani_milioni": 37.62735472950215,
+   "scambi_5_per_cento_milioni": 10.618483266586669,
+   "capitali": {
+    "1000": {
+     "costo_anno_Y1": 0.46241926423324725,
+     "costo_anno_Y05": 0.23120963211662363,
+     "ordine_mediano": 17.966581500336844,
+     "ordine_massimo": 269.9886293985332,
+     "quota_dell_ora_mediana": 9.741241248972905e-06,
+     "quota_dell_ora_95": 0.00011770939097468888,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.01568172426438609
+    },
+    "10000": {
+     "costo_anno_Y1": 1.4622981089162967,
+     "costo_anno_Y05": 0.7311490544581484,
+     "ordine_mediano": 179.66581500336844,
+     "ordine_massimo": 2699.886293985332,
+     "quota_dell_ora_mediana": 9.741241248972905e-05,
+     "quota_dell_ora_95": 0.001177093909746889,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.04958996631418854
+    },
+    "25000": {
+     "costo_anno_Y1": 2.312096321166236,
+     "costo_anno_Y05": 1.156048160583118,
+     "ordine_mediano": 449.1645375084211,
+     "ordine_massimo": 6749.71573496333,
+     "quota_dell_ora_mediana": 0.00024353103122432267,
+     "quota_dell_ora_95": 0.002942734774367223,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.07840862132193045
+    },
+    "50000": {
+     "costo_anno_Y1": 3.26979797490623,
+     "costo_anno_Y05": 1.634898987453115,
+     "ordine_mediano": 898.3290750168422,
+     "ordine_massimo": 13499.43146992666,
+     "quota_dell_ora_mediana": 0.00048706206244864534,
+     "quota_dell_ora_95": 0.005885469548734446,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.11088653568045029
+    },
+    "100000": {
+     "costo_anno_Y1": 4.624192642332472,
+     "costo_anno_Y05": 2.312096321166236,
+     "ordine_mediano": 1796.6581500336845,
+     "ordine_massimo": 26998.86293985332,
+     "quota_dell_ora_mediana": 0.0009741241248972907,
+     "quota_dell_ora_95": 0.011770939097468892,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.1568172426438609
+    },
+    "150000": {
+     "costo_anno_Y1": 5.663456223023417,
+     "costo_anno_Y05": 2.8317281115117083,
+     "ordine_mediano": 2694.9872250505264,
+     "ordine_massimo": 40498.29440977998,
+     "quota_dell_ora_mediana": 0.001461186187345936,
+     "quota_dell_ora_95": 0.017656408646203336,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.192061113673839
+    },
+    "250000": {
+     "costo_anno_Y1": 7.311490544581481,
+     "costo_anno_Y05": 3.6557452722907406,
+     "ordine_mediano": 4491.645375084211,
+     "ordine_massimo": 67497.1573496333,
+     "quota_dell_ora_mediana": 0.0024353103122432265,
+     "quota_dell_ora_95": 0.029427347743672224,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.24794983157094272
+    },
+    "500000": {
+     "costo_anno_Y1": 10.340009089309783,
+     "costo_anno_Y05": 5.1700045446548915,
+     "ordine_mediano": 8983.290750168422,
+     "ordine_massimo": 134994.3146992666,
+     "quota_dell_ora_mediana": 0.004870620624486453,
+     "quota_dell_ora_95": 0.05885469548734445,
+     "ordini_oltre_10_per_cento_dell_ora": 0.007952286282306162,
+     "valore_oltre_10_per_cento_dell_ora": 0.026097709015690664,
+     "chiudere_tutto": 0.35065401459575185
+    },
+    "1000000": {
+     "costo_anno_Y1": 14.622981089162963,
+     "costo_anno_Y05": 7.311490544581481,
+     "ordine_mediano": 17966.581500336844,
+     "ordine_massimo": 269988.6293985332,
+     "quota_dell_ora_mediana": 0.009741241248972906,
+     "quota_dell_ora_95": 0.1177093909746889,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0636182902584493,
+     "valore_oltre_10_per_cento_dell_ora": 0.17669777822712762,
+     "chiudere_tutto": 0.49589966314188544
+    }
+   },
+   "monete_piu_strette_a_100000": {
+    "MEGAUSDT": 0.03,
+    "BEAMXUSDT": 0.03,
+    "MAGMAUSDT": 0.02,
+    "JTOUSDT": 0.02,
+    "POLUSDT": 0.02,
+    "ALGOUSDT": 0.02,
+    "GRASSUSDT": 0.02,
+    "APRUSDT": 0.02
+   }
+  },
+  "due lati": {
+   "lunedi": 8,
+   "ordini_a_settimana": 57.625,
+   "scambi_mediani_milioni": 36.58600415994068,
+   "scambi_5_per_cento_milioni": 10.530468885468764,
+   "capitali": {
+    "1000": {
+     "costo_anno_Y1": 0.6270255649435171,
+     "costo_anno_Y05": 0.31351278247175857,
+     "ordine_mediano": 23.435895762716644,
+     "ordine_massimo": 399.58400591052146,
+     "quota_dell_ora_mediana": 1.2941945931852369e-05,
+     "quota_dell_ora_95": 0.00015039449754468165,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.015935910513938986
+    },
+    "10000": {
+     "costo_anno_Y1": 1.9828289363753417,
+     "costo_anno_Y05": 0.9914144681876709,
+     "ordine_mediano": 234.35895762716646,
+     "ordine_massimo": 3995.8400591052146,
+     "quota_dell_ora_mediana": 0.00012941945931852367,
+     "quota_dell_ora_95": 0.0015039449754468165,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.05039377381267165
+    },
+    "25000": {
+     "costo_anno_Y1": 3.1351278247175856,
+     "costo_anno_Y05": 1.5675639123587928,
+     "ordine_mediano": 585.8973940679161,
+     "ordine_massimo": 9989.600147763036,
+     "quota_dell_ora_mediana": 0.0003235486482963092,
+     "quota_dell_ora_95": 0.0037598624386170412,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.07967955256969492
+    },
+    "50000": {
+     "costo_anno_Y1": 4.433740289488869,
+     "costo_anno_Y05": 2.2168701447444343,
+     "ordine_mediano": 1171.7947881358323,
+     "ordine_massimo": 19979.200295526072,
+     "quota_dell_ora_mediana": 0.0006470972965926184,
+     "quota_dell_ora_95": 0.0075197248772340824,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.11268390388788255
+    },
+    "100000": {
+     "costo_anno_Y1": 6.270255649435171,
+     "costo_anno_Y05": 3.1351278247175856,
+     "ordine_mediano": 2343.5895762716646,
+     "ordine_massimo": 39958.400591052145,
+     "quota_dell_ora_mediana": 0.0012941945931852369,
+     "quota_dell_ora_95": 0.015039449754468165,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.15935910513938983
+    },
+    "150000": {
+     "costo_anno_Y1": 7.679463448959864,
+     "costo_anno_Y05": 3.839731724479932,
+     "ordine_mediano": 3515.384364407497,
+     "ordine_massimo": 59937.60088657822,
+     "quota_dell_ora_mediana": 0.0019412918897778553,
+     "quota_dell_ora_95": 0.02255917463170225,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.19517424672902073
+    },
+    "250000": {
+     "costo_anno_Y1": 9.914144681876708,
+     "costo_anno_Y05": 4.957072340938354,
+     "ordine_mediano": 5858.973940679161,
+     "ordine_massimo": 99896.00147763036,
+     "quota_dell_ora_mediana": 0.003235486482963092,
+     "quota_dell_ora_95": 0.03759862438617042,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.25196886906335825
+    },
+    "500000": {
+     "costo_anno_Y1": 14.020717868439132,
+     "costo_anno_Y05": 7.010358934219566,
+     "ordine_mediano": 11717.947881358323,
+     "ordine_massimo": 199792.00295526072,
+     "quota_dell_ora_mediana": 0.006470972965926184,
+     "quota_dell_ora_95": 0.07519724877234084,
+     "ordini_oltre_10_per_cento_dell_ora": 0.02386117136659436,
+     "valore_oltre_10_per_cento_dell_ora": 0.08044994512489893,
+     "chiudere_tutto": 0.35633779192521176
+    },
+    "1000000": {
+     "costo_anno_Y1": 19.828289363753417,
+     "costo_anno_Y05": 9.914144681876708,
+     "ordine_mediano": 23435.895762716646,
+     "ordine_massimo": 399584.00591052143,
+     "quota_dell_ora_mediana": 0.012941945931852368,
+     "quota_dell_ora_95": 0.15039449754468168,
+     "ordini_oltre_10_per_cento_dell_ora": 0.08026030368763558,
+     "valore_oltre_10_per_cento_dell_ora": 0.22996665855832965,
+     "chiudere_tutto": 0.5039377381267165
+    }
+   },
+   "monete_piu_strette_a_100000": {
+    "MEGAUSDT": 0.04,
+    "BEAMXUSDT": 0.03,
+    "MAGMAUSDT": 0.02,
+    "GRASSUSDT": 0.02,
+    "MORPHOUSDT": 0.02,
+    "APRUSDT": 0.02,
+    "XLMUSDT": 0.02,
+    "ZENUSDT": 0.02
+   }
+  },
+  "comprate": {
+   "lunedi": 8,
+   "ordini_a_settimana": 62.125,
+   "scambi_mediani_milioni": 37.69758430445766,
+   "scambi_5_per_cento_milioni": 10.691189646720002,
+   "capitali": {
+    "1000": {
+     "costo_anno_Y1": 0.5580361591223515,
+     "costo_anno_Y05": 0.27901807956117575,
+     "ordine_mediano": 20.136451270947727,
+     "ordine_massimo": 397.7209809821204,
+     "quota_dell_ora_mediana": 1.0594066306841557e-05,
+     "quota_dell_ora_95": 0.00012237715212508871,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.01568172426438609
+    },
+    "10000": {
+     "costo_anno_Y1": 1.7646652795587794,
+     "costo_anno_Y05": 0.8823326397793897,
+     "ordine_mediano": 201.36451270947728,
+     "ordine_massimo": 3977.209809821204,
+     "quota_dell_ora_mediana": 0.00010594066306841555,
+     "quota_dell_ora_95": 0.0012237715212508873,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.04958996631418854
+    },
+    "25000": {
+     "costo_anno_Y1": 2.7901807956117577,
+     "costo_anno_Y05": 1.3950903978058788,
+     "ordine_mediano": 503.41128177369325,
+     "ordine_massimo": 9943.02452455301,
+     "quota_dell_ora_mediana": 0.0002648516576710389,
+     "quota_dell_ora_95": 0.003059428803127218,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.07840862132193045
+    },
+    "50000": {
+     "costo_anno_Y1": 3.9459115226271004,
+     "costo_anno_Y05": 1.9729557613135502,
+     "ordine_mediano": 1006.8225635473865,
+     "ordine_massimo": 19886.04904910602,
+     "quota_dell_ora_mediana": 0.0005297033153420778,
+     "quota_dell_ora_95": 0.006118857606254436,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.11088653568045029
+    },
+    "100000": {
+     "costo_anno_Y1": 5.580361591223515,
+     "costo_anno_Y05": 2.7901807956117577,
+     "ordine_mediano": 2013.645127094773,
+     "ordine_massimo": 39772.09809821204,
+     "quota_dell_ora_mediana": 0.0010594066306841557,
+     "quota_dell_ora_95": 0.012237715212508871,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.1568172426438609
+    },
+    "150000": {
+     "costo_anno_Y1": 6.834519239361608,
+     "costo_anno_Y05": 3.417259619680804,
+     "ordine_mediano": 3020.4676906421596,
+     "ordine_massimo": 59658.14714731806,
+     "quota_dell_ora_mediana": 0.0015891099460262335,
+     "quota_dell_ora_95": 0.018356572818763305,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.192061113673839
+    },
+    "250000": {
+     "costo_anno_Y1": 8.823326397793895,
+     "costo_anno_Y05": 4.411663198896948,
+     "ordine_mediano": 5034.112817736932,
+     "ordine_massimo": 99430.2452455301,
+     "quota_dell_ora_mediana": 0.002648516576710389,
+     "quota_dell_ora_95": 0.030594288031272177,
+     "ordini_oltre_10_per_cento_dell_ora": 0.0,
+     "valore_oltre_10_per_cento_dell_ora": 0.0,
+     "chiudere_tutto": 0.24794983157094272
+    },
+    "500000": {
+     "costo_anno_Y1": 12.478067857004671,
+     "costo_anno_Y05": 6.2390339285023355,
+     "ordine_mediano": 10068.225635473864,
+     "ordine_massimo": 198860.4904910602,
+     "quota_dell_ora_mediana": 0.005297033153420778,
+     "quota_dell_ora_95": 0.06118857606254435,
+     "ordini_oltre_10_per_cento_dell_ora": 0.012072434607645875,
+     "valore_oltre_10_per_cento_dell_ora": 0.05222679635360086,
+     "chiudere_tutto": 0.35065401459575185
+    },
+    "1000000": {
+     "costo_anno_Y1": 17.64665279558779,
+     "costo_anno_Y05": 8.823326397793895,
+     "ordine_mediano": 20136.451270947728,
+     "ordine_massimo": 397720.9809821204,
+     "quota_dell_ora_mediana": 0.010594066306841557,
+     "quota_dell_ora_95": 0.1223771521250887,
+     "ordini_oltre_10_per_cento_dell_ora": 0.07243460764587525,
+     "valore_oltre_10_per_cento_dell_ora": 0.2151995658149708,
+     "chiudere_tutto": 0.49589966314188544
+    }
+   },
+   "monete_piu_strette_a_100000": {
+    "MEGAUSDT": 0.03,
+    "BEAMXUSDT": 0.03,
+    "XLMUSDT": 0.02,
+    "STXUSDT": 0.02,
+    "MAGMAUSDT": 0.02,
+    "SANDUSDT": 0.02,
+    "JTOUSDT": 0.02,
+    "POLUSDT": 0.02
+   }
+  }
+ }
+}
