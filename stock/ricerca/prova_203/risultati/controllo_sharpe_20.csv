@@ -1,0 +1,21 @@
+prova,colonna,tipo,scritto,dopo_il_tipo,altro_tipo,esito,intera_dopo_il_tipo,intera_altro_tipo
+18,7 volume insolito 5g | H1,oltre,-1.9799859606840704,-1.98,-2.23,torna,,
+19,ORB|R=30|filtro=volume|uscita=stop_estremo_obiettivo2|direz=con_salto|verso=con,oltre,-0.5716294463726006,-0.572,-1.595,torna,,
+19,SALTO|forma=classifica|entrata=5|uscita=fine|verso=con,oltre,-0.7067337914544278,-0.707,-0.875,torna,,
+19,SCARTO|forma=singolo|L=60|soglia=0.5|tenuta=30|verso=contro,oltre,-2.1641726947700723,-2.164,-3.229,torna,,
+20,SALTO|soglia=0.1|condizione=nessuna|verso=con|tenuta=5|copertura=pura,sul conto,-0.1518,-0.267,-0.152,torna solo con l'altro tipo,,
+20,SALTO|soglia=0.1|condizione=nessuna|verso=con|tenuta=5|copertura=spy,oltre,-0.2326,-0.233,-0.38,torna,,
+20,SPLIT|entrata=-5|tenuta=21|segno=corto|copertura=pura,sul conto,-0.1955,-1.132,-0.196,torna solo con l'altro tipo,,
+20,CAL|calendario=scadenza trimestrale (le quattro streghe)|entrata=1|uscita=5|strumento=IWM|segno=corto,oltre,-0.2266,-0.227,-0.517,torna,,
+20,CAL|calendario=scadenza trimestrale (le quattro streghe)|entrata=1|uscita=5|strumento=IWM-SPY|segno=corto,oltre,0.0103,0.01,-1.451,torna,,
+27,VOCE_3_01|tenuta=63|lato=corto|contro=spy,oltre,-0.29484156711487514,-0.295,-0.661,torna,,
+31,3 notte meno giorno K5|tenuta=1,oltre,-0.8182318606677136,-0.818,-1.031,torna,,
+35,A IBS|SPY|soglia=0.2|uscita=t+1,sul conto,0.2731761979032957,-0.192,0.088,torna sul periodo intero con l'altro tipo,0.136,0.273
+50,B2_SKEW_z_sopra_1_fuori,sul conto,0.5432003350842995,0.495,0.614,torna sul periodo intero con l'altro tipo,0.472,0.543
+88,V1_sul_conto,sul conto,0.7365,0.736,1.387,torna,,
+98,oltre_contanti_V1,oltre,0.6212,0.621,0.193,torna,,
+106,V5,sul conto,0.3708,0.371,0.525,torna,,
+110,V2,sul conto,0.3877,0.388,0.534,torna,,
+128,V3,sul conto,0.453,0.453,0.557,torna,,
+146,V4,sul conto,0.664,0.664,0.768,torna,,
+155,V4,sul conto,0.774,0.774,0.88,torna,,
