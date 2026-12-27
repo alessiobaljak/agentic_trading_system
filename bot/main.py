@@ -43,9 +43,10 @@ from bot.portafoglio.eventi import PaperEventi
 from bot.portafoglio.demo_binance import DemoG1
 from bot.portafoglio.demo_binance_2 import DemoF5TC
 from bot.portafoglio.paper_come_demo import crea_conti_paper
+from bot.portafoglio.paper_rete import crea_reti
 from bot.core.segnale_di_vita import SegnaleDiVita
 from bot.portafoglio.conto_vero import crea_conto_vero
-from bot.portafoglio.f5 import PaperF5, PaperF5T, PaperF5TB, PaperF5TC, PaperG1, PaperG11, PaperG1N, PaperG1T, PaperG1TM
+from bot.portafoglio.f5 import PaperF5, PaperF5T, PaperF5TB, PaperF5TC, PaperF5TL, PaperG1, PaperG11, PaperG1N, PaperG1T, PaperG1TM
 from bot.risk.circuit_breakers import CircuitBreakers
 from bot.risk import kill_switch
 from bot.risk.kill_switch import BotState
@@ -516,6 +517,9 @@ class TradingBot:
         # lo stesso con il tetto del 50% (prova 282, variante B), accanto, per confrontare i due tetti in avanti
         self.paper_f5tb = PaperF5TB(self.fb)
         self.paper_f5tb.fonte = self.paper_f5
+        # e con la tendenza solo sulle monete comprate (prova 302, revisione PASS tecnico)
+        self.paper_f5tl = PaperF5TL(self.fb)
+        self.paper_f5tl.fonte = self.paper_f5
         # G1 con ordini veri sul conto demo di Binance (Binance Demo Trading): interruttore ops/demo_binance_acceso, chiavi del
         # conto demo nel .env; parla solo con demo-fapi.binance.com
         self.demo_g1 = DemoG1(self.fb)
@@ -527,6 +531,9 @@ class TradingBot:
         # un conto paper da 1.000 USDT per ogni strategia, con lo stesso codice dei due demo contro una borsa finta (il proprietario, 27 dicembre
         # 2026: «basta terzi conti demo»): nessuna chiave e nessun ordine fuori dalla macchina; interruttore ops/paper_come_demo_acceso
         self.conti_paper = crea_conti_paper(self.fb)
+        # gli ordini d'acquisto in attesa molto sotto il prezzo (prova 305, revisione PASS tecnico): due conti paper con la borsa finta e i
+        # prezzi pubblici del mercato vero; nessuna chiave e nessun ordine fuori dalla macchina; interruttore ops/paper_rete_acceso
+        self.reti = crea_reti(self.fb)
         # G1 sul conto vero di Binance (fase 2 del piano, docs/conto_vero.md): NASCE SPENTO. Ordini veri solo con l'interruttore
         # ops/conto_vero_acceso, DRY_RUN falso, il codice della versione approvata dal proprietario su Firebase (dalla dashboard)
         # e il capitale letto dal saldo USDT dei future, al massimo 1.000 USDT (3 dicembre 2026; prima 300); parla solo
@@ -2829,6 +2836,11 @@ class TradingBot:
             except Exception as exc:  # noqa: BLE001
                 print(f"[demo_binance_2] errore: {exc}")
             self._conti_come_demo("f5", "f5t", "f5tc", "f5tb")
+            try:
+                self.paper_f5tl.tick(time.time())
+            except Exception as exc:  # noqa: BLE001
+                print(f"[paper_f5tl] errore: {exc}")
+            self._conti_come_demo("f5tl")
             self._fra_un_giro_e_l_altro()
             try:
                 self.paper_g1.tick(time.time())
@@ -2840,6 +2852,11 @@ class TradingBot:
             except Exception as exc:  # noqa: BLE001
                 print(f"[demo_binance] errore: {exc}")
             self._conti_come_demo("g1")
+            try:
+                if getattr(self, "reti", None) is not None:
+                    self.reti.tick(time.time(), self.paper_f5, self.paper_g1)
+            except Exception as exc:  # noqa: BLE001
+                print(f"[paper_rete] errore: {exc}")
             self._fra_un_giro_e_l_altro()
             # G1T e G1TM subito dopo G1 e il demo: partono dalla decisione di G1 appena presa (nessuno scaricamento, pochi secondi),
             # cosi' comprano quasi alla stessa ora di G1 (revisione del 19 dicembre 2026, C401 e C402)

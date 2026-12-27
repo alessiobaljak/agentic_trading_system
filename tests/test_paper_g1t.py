@@ -8,7 +8,7 @@ import pandas as pd
 import pytest
 
 from bot.portafoglio import f5
-from bot.portafoglio.f5 import PaperF5, PaperF5T, PaperF5TB, PaperF5TC, PaperG1, PaperG1T, PaperG1TM, filtro_tendenza, tendenza_20, tetto_per_moneta
+from bot.portafoglio.f5 import PaperF5, PaperF5T, PaperF5TB, PaperF5TC, PaperF5TL, PaperG1, PaperG1T, PaperG1TM, filtro_tendenza, tendenza_20, tetto_per_moneta
 from research.programma7 import duecentosettantacinquesima as p275
 
 
@@ -262,3 +262,27 @@ def test_f5tb_ha_il_tetto_al_50_e_file_suoi():
     assert PaperF5TB.TETTO == 0.50 and PaperF5TC.TETTO == 0.30
     for attributo in ("RAMO", "ETICHETTA", "INTERRUTTORE_DI_SERIE", "FILE_DI_SERIE"):
         assert len({getattr(c, attributo) for c in (PaperF5T, PaperF5TC, PaperF5TB)}) == 3
+
+
+def test_f5tl_filtra_solo_le_comprate_come_la_prova_302(tmp_path):
+    """La variante SQ-C (prova 302): lato comprato del filtro, lato venduto di F5, poi il tetto del 50%; stesse formule della ricerca."""
+    from research.programma7 import duecentottantaduesima as p282
+    rng = np.random.default_rng(302)
+    lunedi = 20_000 - ((20_000 + 3) % 7)
+    for prova in range(20):
+        su = {f"L{i}": bool(rng.integers(0, 2)) for i in range(12)} | {f"C{i}": bool(rng.integers(0, 2)) for i in range(12)}
+        w = rng.uniform(0.2, 1.0, 24)
+        pesi = {f"L{i}": float(w[i] / w[:12].sum()) for i in range(12)} | {f"C{i}": -float(w[12 + i] / w[12:].sum()) for i in range(12)}
+        giornaliere = _giornaliere(lunedi, su)
+        fonte = _G1Finta((lunedi, dict(pesi), {s for s in pesi if s[0] == "L"}, {s for s in pesi if s[0] == "C"}, 100), giornaliere)
+        b = PaperF5TL(None, chiedi=_non_chiamare, file_stato=tmp_path / "f5tl.json", interruttore=tmp_path / "acceso")
+        b.fonte = fonte
+        nuovi, *_ = b.pesi_del_lunedi(lunedi, {})
+        nomi = sorted(pesi)
+        chiusure = {s: {d: v[1] for d, v in giornaliere[s].items()} for s in nomi}
+        W = np.array([[pesi[s] for s in nomi]])
+        sig = np.array([[f5.sigma_30(chiusure[s], lunedi) for s in nomi]])
+        T1 = np.array([[tendenza_20(chiusure[s], lunedi) for s in nomi]], dtype=np.int8)
+        WT = p275.pesi_sm(W, sig, T1, "s")[0]
+        attesi, _ = p282.tetto(np.where(W > 0, WT, W), 0.50)
+        assert [nuovi.get(s, 0.0) for s in nomi] == pytest.approx(list(attesi[0]), abs=1e-12), prova

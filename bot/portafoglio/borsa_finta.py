@@ -77,6 +77,8 @@ class ErroreDiBinance(RuntimeError):
 class MercatoDemo:
     """I dati pubblici del mercato demo, solo in lettura, con una memoria breve condivisa fra i conti finti."""
 
+    NOME = "mercato demo"
+
     def __init__(self, http: Callable = _senza_chiave, orologio: Callable[[], float] = time.time) -> None:
         self._cliente = demo.ClienteDemo("", "", http=http)       # solo `demo-fapi` (`demo_binance._url`), con le attese per 429 e 418
         self._cliente.NOME = "borsa_finta"
@@ -96,7 +98,7 @@ class MercatoDemo:
             if v is not None and 0 <= ora - v[0] < vale_s:
                 return v[1]
             if self._guasto is not None and ora < self._guasto[0]:
-                raise requests.ConnectionError(f"mercato demo non leggibile, si riprova dopo la pausa: {self._guasto[1]}")
+                raise requests.ConnectionError(f"{self.NOME} non leggibile, si riprova dopo la pausa: {self._guasto[1]}")
             try:
                 r = self._cliente.chiedi("GET", percorso, parametri)
             # un guasto esce come errore di rete, non come rifiuto (RuntimeError): il ribilancio si interrompe e si riprova, come sul demo
@@ -122,7 +124,7 @@ class MercatoDemo:
 
     def _si_ferma(self, ora: float, testo: str, attesa_s: float = 0.0) -> requests.ConnectionError:
         self._guasto = (ora + max(PAUSA_DOPO_UN_GUASTO_S, attesa_s), testo[:150])
-        return requests.ConnectionError(f"mercato demo non leggibile: {self._guasto[1]}")
+        return requests.ConnectionError(f"{self.NOME} non leggibile: {self._guasto[1]}")
 
     def regole(self) -> dict:
         return self._leggi("/fapi/v1/exchangeInfo", vale_s=600)
@@ -167,6 +169,8 @@ class MercatoDemo:
 
 class ClienteFinto(ClienteDemo2):
     """Il conto finto: stessa `chiedi` del cliente del demo, risposte calcolate qui, conto in un file suo."""
+
+    ORDINI_TENUTI_S = ORDINI_CHIUSI_TENUTI_S       # per quanto si ricordano gli ordini chiusi
 
     def __init__(self, nome: str, file_conto: Path, mercato: MercatoDemo, saldo: float = SALDO_INIZIALE, file_gemello: Optional[Path] = None) -> None:
         super().__init__("", "", http=self._niente_rete)
@@ -264,7 +268,7 @@ class ClienteFinto(ClienteDemo2):
         self._reddito(c, "COMMISSION", -abs(dq) * prezzo * commissione, s, ora)
         c["scambiato"] = c.get("scambiato", 0.0) + abs(dq) * prezzo
         if nuovo:
-            c["posizioni"][s] = {"q": nuovo, "p": p}
+            c["posizioni"][s] = {"q": nuovo, "p": p, "dal": v["dal"] if q * nuovo > 0 and v.get("dal") else int(ora)}
         else:
             c["posizioni"].pop(s, None)
 
@@ -406,7 +410,7 @@ class ClienteFinto(ClienteDemo2):
         if limite is None or (b is not None and (b[2] <= limite if dq > 0 else b[0] >= limite)):
             o.update({"stato": "FILLED", "prezzo": self._a_mercato(c, s, dq, ora, tetto=limite), "chiuso": ora, "subito": True})
         c["ordini"][str(o["id"])] = o
-        for k in [k for k, x in c["ordini"].items() if x["stato"] != "NEW" and ora - (x["chiuso"] or x["messo"]) > ORDINI_CHIUSI_TENUTI_S]:
+        for k in [k for k, x in c["ordini"].items() if x["stato"] != "NEW" and ora - (x["chiuso"] or x["messo"]) > 1000 * self.ORDINI_TENUTI_S]:
             del c["ordini"][k]
         return self._mostra(o)
 

@@ -101,6 +101,8 @@ data/paper_f5tc.json
 data/paper_f5tc.tmp
 data/paper_f5tb.json
 data/paper_f5tb.tmp
+data/paper_f5tl.json
+data/paper_f5tl.tmp
 # lo stato del secondo conto demo di Binance (bot/portafoglio/demo_binance_2.py, F5 con la tendenza e il tetto)
 data/demo_binance_2.json
 data/demo_binance_2.tmp

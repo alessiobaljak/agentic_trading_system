@@ -39,6 +39,7 @@ STRATEGIE = {
     "f5t": ("F5 con la tendenza", "paper_f5t.json", True, 1.60),            # senza tetto: una moneta può arrivare a tutto il lato (150%)
     "f5tc": ("F5 con la tendenza e il tetto al 30%", "paper_f5tc.json", True, 0.51),
     "f5tb": ("F5 con la tendenza e il tetto al 50%", "paper_f5tb.json", True, 0.51),
+    "f5tl": ("F5 con la tendenza solo sulle comprate", "paper_f5tl.json", True, 0.51),
     "g1": ("G1", "paper_g1.json", False, 0.90),
     "g1t": ("G1 con la tendenza", "paper_g1t.json", False, 1.60),
     "g1tm": ("G1 con la tendenza a metà", "paper_g1tm.json", False, 0.90),
@@ -89,8 +90,8 @@ class PaperComeDemo(DemoF5TC):
         return self._riparti_da_solo
 
     def _decisione_da_non_eseguire(self, st: dict, now: float, giorno: int, fuori: Optional[str]) -> bool:
-        if not st.get("acceso_dal") and 0 < giorno < PRIMA_DECISIONE:
-            return True                                  # si aspetta la decisione di lunedì 28 dicembre
+        if not st.get("acceso_dal") and giorno < PRIMA_DECISIONE:
+            return True                                  # si aspetta la prima decisione (da lunedì 28 dicembre), senza allarmi
         return super()._decisione_da_non_eseguire(st, now, giorno, fuori)
 
 

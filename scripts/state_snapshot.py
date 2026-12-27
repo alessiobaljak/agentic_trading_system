@@ -719,7 +719,8 @@ def sezione_paper_eventi(fb) -> list:
 
 
 PAPER_TENDENZA = (("/paper_g1t", "G1 con la tendenza"), ("/paper_g1tm", "G1 con la tendenza a metà"), ("/paper_f5t", "F5 con la tendenza"),
-                  ("/paper_f5tc", "F5 con la tendenza e il tetto al 30%"), ("/paper_f5tb", "F5 con la tendenza e il tetto al 50%"))
+                  ("/paper_f5tc", "F5 con la tendenza e il tetto al 30%"), ("/paper_f5tb", "F5 con la tendenza e il tetto al 50%"),
+                  ("/paper_f5tl", "F5 con la tendenza solo sulle comprate"))
 
 
 def _numero_o_none(v):
@@ -799,6 +800,8 @@ def sezione_paper_come_demo(fb, http=None) -> list:
     out = ["## Conti paper come il demo (1.000 USDT, stesso codice dei demo, nessun ordine vero)"]
     try:
         from bot.portafoglio.paper_come_demo import RAMO, STRATEGIE
+        from bot.portafoglio.paper_rete import RETI
+        STRATEGIE = {**STRATEGIE, **RETI}
     except ImportError:
         RAMO, STRATEGIE = "", {}
     for n, (nome, *_) in STRATEGIE.items():
@@ -811,6 +814,10 @@ def sezione_paper_come_demo(fb, http=None) -> list:
             continue
         out.append(f"- {nome}: {st.get('stato')}, equity {float(st['equity']):,.2f} ({float(st.get('rendimento') or 0):+.2%}), {st.get('long', 0)} long e "
                    f"{st.get('short', 0)} short, ordini limite eseguiti {st.get('limite_eseguiti', 0)} su {st.get('limite_totali', 0)}, aggiornato {_ts(st.get('aggiornato'))}")
+        if n.startswith("oa") and st.get("ultima_ora"):
+            u = st["ultima_ora"]
+            out.append(f"  - ultima ora: {u.get('ordini')} ordini su {u.get('universo')} monete, messi {u.get('secondi_dopo_l_ora')} secondi dopo l'ora, sotto il minimo "
+                       f"{len(u.get('sotto_il_minimo') or [])}, rifiutati {len(u.get('rifiutati') or [])}; minimo del conto {st.get('minimo')}, operazioni chiuse {st.get('operazioni_chiuse')}")
         if err.get("ora") and time.time() - float(err["ora"]) < 86400:
             out.append(f"  - errore del {_ts(err['ora'])}: {str(err.get('testo'))[:160]}")
     return out + ["- mercato demo, letture pubbliche: " + "; ".join(righe_mercato_demo(http)), ""]

@@ -867,18 +867,19 @@ def tendenza_20(chiusure: dict, m: int) -> int:
     return int(np.sign(c[-1] - float(np.mean(c))))
 
 
-def filtro_tendenza(pesi: dict, sigma: dict, tend: dict, modo: str) -> tuple:
+def filtro_tendenza(pesi: dict, sigma: dict, tend: dict, modo: str, lati: tuple = ("comprato", "venduto")) -> tuple:
     """I pesi di G1 (un lato da 1 per parte, senza il 300%) con il filtro della prova 275 nei modi «s» e «m» (`pesi_sm` della ricerca): la
     banda resta quella di G1; nel lato comprato le monete con la tendenza giu' e nel venduto quelle con la tendenza su escono (s) o tengono
     meta' del coefficiente (m); poi inverso della volatilita' e somma 1 per lato. Se un lato ha meno di 5 monete d'accordo con la tendenza,
-    quel lato resta com'e'. Restituisce (pesi nuovi, riassunto)."""
+    quel lato resta com'e'. ``lati``: su quali lati vale (di serie tutti e due; solo «comprato» per la variante della prova 302).
+    Restituisce (pesi nuovi, riassunto)."""
     out = dict(pesi)
     info = {}
     for nome, segno in (("comprato", 1.0), ("venduto", -1.0)):
         lato = sorted(s for s, w in pesi.items() if w * segno > 0)
         contro = [s for s in lato if tend.get(s, 0) * segno < 0]
         accordo = [s for s in lato if s not in contro]
-        applica = len(accordo) >= MIN_LATO_TENDENZA and len(contro) > 0
+        applica = nome in lati and len(accordo) >= MIN_LATO_TENDENZA and len(contro) > 0
         info[nome] = {"monete": len(lato), "contro": len(contro), "applicato": bool(applica)}
         if not applica:
             continue
@@ -899,6 +900,7 @@ class _ConTendenza:
     Si mette davanti alla classe della strategia (`class PaperG1T(_ConTendenza, PaperG1)`), cosi' `super()` e' la strategia."""
     MISURA_SCARTI = PUBBLICA_FUNDING = LETTURA_ORARIA = False
     MODO_TENDENZA = "s"
+    LATI_TENDENZA = ("comprato", "venduto")
 
     #: il paper di partenza (lo collega il bot: G1 per G1T e G1TM, F5 per F5T): si parte dalla sua decisione del periodo e dai dati che
     #: ha appena letto, cosi' non si riscarica tutto (circa 4 minuti) e si compra subito dopo (revisione del 19 dicembre 2026, C401 e
@@ -939,7 +941,7 @@ class _ConTendenza:
         chiusure = {s: {d_: v[1] for d_, v in gg.items()} for s, gg in giornaliere.items() if s in pesi}
         sigma = {s: sigma_30(chiusure.get(s, {}), m) for s in pesi}
         tend = {s: tendenza_20(chiusure.get(s, {}), m) for s in pesi}
-        nuovi, info = filtro_tendenza(pesi, sigma, tend, self.MODO_TENDENZA)
+        nuovi, info = filtro_tendenza(pesi, sigma, tend, self.MODO_TENDENZA, self.LATI_TENDENZA)
         self._filtro_tendenza = info | {"dati": self._filtro_fonte}
         return nuovi, set(lunghi), set(corti), n_uni
 
@@ -1041,3 +1043,13 @@ class PaperF5TB(PaperF5TC):
     FILE_DI_SERIE = RADICE / "data" / "paper_f5tb.json"
     TETTO = 0.50
 
+
+class PaperF5TL(PaperF5TB):
+    """F5TL, come F5TB (tetto del 50%) ma con la tendenza solo sulle monete comprate; le vendute restano quelle di F5 (prova 302, variante SQ-C; revisione
+    PASS tecnico `audits/reports/2026-12-26-PROVA_302.md`; 2021-2024 +11.060% contro +2.819% di F5 e +8.619% di F5TB, pari a F5TB entro l'errore). Nel paper dal
+    primo lunedi' dopo l'accensione per decisione della sessione principale del 27 dicembre 2026: solo un confronto, non comanda nessun conto. Interruttore
+    `ops/paper_f5tl_acceso`, stato in `data/paper_f5tl.json` e su RTDB in `/paper_f5tl`."""
+    RAMO, ETICHETTA = "/paper_f5tl", "paper_f5tl"
+    INTERRUTTORE_DI_SERIE = RADICE / "ops" / "paper_f5tl_acceso"
+    FILE_DI_SERIE = RADICE / "data" / "paper_f5tl.json"
+    LATI_TENDENZA = ("comprato",)

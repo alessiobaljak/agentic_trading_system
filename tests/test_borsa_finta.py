@@ -289,7 +289,7 @@ def _giri(p, m, minuti, *nomi):
 
 
 def test_ogni_strategia_del_paper_ha_il_suo_conto_con_il_file_giusto():
-    veri = {"f5": f5.PaperF5, "f5t": f5.PaperF5T, "f5tc": f5.PaperF5TC, "f5tb": f5.PaperF5TB, "g1": f5.PaperG1, "g1t": f5.PaperG1T, "g1tm": f5.PaperG1TM,
+    veri = {"f5": f5.PaperF5, "f5t": f5.PaperF5T, "f5tc": f5.PaperF5TC, "f5tb": f5.PaperF5TB, "f5tl": f5.PaperF5TL, "g1": f5.PaperG1, "g1t": f5.PaperG1T, "g1tm": f5.PaperG1TM,
             "g11": f5.PaperG11, "g1n": f5.PaperG1N}
     assert set(veri) == set(pc.STRATEGIE)
     for n, k in veri.items():
@@ -464,7 +464,7 @@ def test_il_bot_fa_girare_ogni_conto_subito_dopo_la_sua_decisione():
     posti = {n: t.index(f'"{n}"', t.index("self._conti_come_demo(")) for n in pc.STRATEGIE}
     for n in pc.STRATEGIE:
         assert posti[n] > t.index(f"self.paper_{n}.tick(")
-    assert t.count("self._conti_come_demo(") == 6
+    assert t.count("self._conti_come_demo(") == 7
     assert posti["f5tb"] > t.index("self.demo_f5tc.tick(") > t.index("self.conto_vero.tick(") and posti["g1"] > t.index("self.demo_g1.tick(")
 
 

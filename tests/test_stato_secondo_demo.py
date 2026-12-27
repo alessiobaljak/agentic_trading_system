@@ -44,7 +44,7 @@ def test_lo_stato_ha_le_sezioni_nuove():
     import inspect
     sorgente = inspect.getsource(s.build)
     assert "sezione_paper_tendenza(fb)" in sorgente and "sezione_secondo_demo(fb)" in sorgente
-    assert {r for r, _ in s.PAPER_TENDENZA} == {"/paper_g1t", "/paper_g1tm", "/paper_f5t", "/paper_f5tc", "/paper_f5tb"}
+    assert {r for r, _ in s.PAPER_TENDENZA} == {"/paper_g1t", "/paper_g1tm", "/paper_f5t", "/paper_f5tc", "/paper_f5tb", "/paper_f5tl"}
 
 
 def test_i_conti_paper_come_il_demo_e_le_letture_pubbliche_del_mercato_demo():

@@ -243,7 +243,7 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
         </Pannello>
       )}
 
-      {d.arrivato && mesi && (
+      {d.arrivato && mesi && !def.senzaPassato && (
         <Pannello titolo="Mese per mese" destra="guadagno in % e portafoglio da 10.000"
           info={eventi
             ? 'Prima della partenza nel bot: gli eventi dal 2021 con il 5% del capitale ciascuno, il risultato diviso in parti uguali sui giorni in cui erano aperti. Poi i numeri veri del bot.'
@@ -271,7 +271,7 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
 
       {d.ribilancio && <Ribilancio def={def} r={d.ribilancio} />}
 
-      {def.tipo === 'demo' && !inAttesa && s && s.equity != null && <ContoDemo s={s} confronto={d.confronto} finto={def.finto} />}
+      {def.tipo === 'demo' && !def.rete && !inAttesa && s && s.equity != null && <ContoDemo s={s} confronto={d.confronto} finto={def.finto} />}
 
       {eventi && <Eventi aperte={d.aperte} chiuse={d.chiuse} />}
 

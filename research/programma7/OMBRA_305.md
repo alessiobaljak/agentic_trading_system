@@ -24,5 +24,6 @@ paper che si comporta come il demo (borsa finta, 27 dicembre 2026: il proprietar
 
 ## Da sapere
 * Il limite in basso del filtro dei prezzi di Binance vale solo per le vendite (documentazione ufficiale dei future, «Common Definition»: acquisti fino a prezzo mark × limite in alto, vendite da prezzo mark × limite in basso): il punto 3 della revisione è chiuso sulla carta, da vedere sul demo.
-* L'ordine minimo sul Bitcoin è più grande (100 USDT): con un conto da 1.000 l'ordine del 2% sul Bitcoin non si può mettere. Si conta quanto pesa.
+* Con un conto da 1.000 USDT l'ordine del 2% (20 USDT) resta sotto il minimo di Binance per sei monete: Bitcoin, Ethereum, Bitcoin Cash, Litecoin, Ethereum Classic e Chainlink (minimo 50 o 20 USDT; revisione del 27 dicembre): nel 2021-2024 facevano circa il 5% del guadagno.
+* Oltre a quest'ombra a tavolino (minuti dell'archivio, 10.000 USDT) la strategia ha due conti paper nel bot (`bot/portafoglio/paper_rete.py`, 1.000 USDT, borsa finta con i prezzi del mercato vero).
 * Accanto a F5 all'80/20 servono almeno 1.250 USDT (ordini da 5 USDT). Lo stop del conto a −35% taglia questa strategia nei crolli che poi recupera (B da +677% a +258% sul 2021-2024): se si usa, lo stop va deciso a parte.

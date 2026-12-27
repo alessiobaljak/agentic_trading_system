@@ -1624,6 +1624,9 @@ input[type='range'] {
   --serie-12: #b848f8; /* F5 con la tendenza e il tetto (paper) */
   --serie-13: #c26a00; /* F5 con la tendenza e il tetto al 50% (paper) */
   --serie-14: #0f6e6a; /* la notte fra azioni con il modello (paper azioni, 176) */
+  --serie-15: #1a1ad0; /* F5 con la tendenza solo sulle comprate */
+  --serie-16: #600090; /* ordini sotto il prezzo, 4 ore */
+  --serie-17: #e0109c; /* ordini sotto il prezzo, 24 ore */
   --su-testo: #006300;
   --giu-testo: #b3261e;
   --griglia: #e8ecf1;
@@ -1673,6 +1676,9 @@ input[type='range'] {
   --serie-12: #8848b8;
   --serie-13: #e08a2a;
   --serie-14: #3fa7a0;
+  --serie-15: #5555ff;
+  --serie-16: #c07bff;
+  --serie-17: #ff3fc0;
   --su-testo: #0ca30c;
   --giu-testo: #e66767;
   --griglia: #2c2c2a;

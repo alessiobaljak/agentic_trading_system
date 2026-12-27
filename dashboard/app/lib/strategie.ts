@@ -52,6 +52,10 @@ export interface DefStrategia {
   colore: string;
   /** un conto paper come il demo: forma e regole del demo, ma nessun ordine vero (niente pulsanti, etichetta «ordini simulati») */
   finto?: boolean;
+  /** gli ordini d'acquisto in attesa sotto il prezzo (bot/portafoglio/paper_rete.py): niente ribilanciamenti né pesi, solo acquisti nei crolli */
+  rete?: boolean;
+  /** nata dopo la chiusura del 2025-2026: niente «mese per mese» dal 2021 (il periodo chiuso non si apre) */
+  senzaPassato?: boolean;
   /** un paper di prima (10.000 dollari, spese stimate): resta, in fondo, dopo i conti come il demo */
   vecchio?: boolean;
   /** solo i demo: il paper di cui il demo esegue la decisione (i pesi «voluti» della pagina Dettagli) */
@@ -127,6 +131,21 @@ const DI_PARTENZA: DefStrategia[] = [
     descrizione: 'Come F5 con la tendenza, con nessuna moneta sopra il 50% del conto il lunedì (dal 21 dicembre 2026).',
   },
   {
+    ramo: 'paper_f5tl', pagina: 'f5tendenzacomprate', breve: 'F5 tendenza comprate', nome: 'F5 con la tendenza solo sulle comprate', tipo: 'paper',
+    base: 'capitale', colore: 'var(--serie-15)', primoGiornoDallaBase: true, unita: '$', senzaPassato: true,
+    descrizione: 'Come F5 con la tendenza e il tetto al 50%, ma la tendenza sceglie solo le monete da comprare; le vendute sono quelle di F5.',
+  },
+  {
+    ramo: 'paper_come_demo/oab', pagina: 'ordinisotto4', breve: 'Ordini sotto 4 ore', nome: 'Ordini sotto il prezzo, 4 ore', tipo: 'demo', finto: true, rete: true,
+    base: 'capitale_iniziale', colore: 'var(--serie-16)', primoGiornoDallaBase: true, unita: 'USDT', senzaPassato: true,
+    descrizione: 'Tiene ordini d\'acquisto molto sotto il prezzo su 100 monete: compra solo nei crolli improvvisi, da chi vende per forza, e rivende dopo 4 ore. Sta quasi sempre ferma.',
+  },
+  {
+    ramo: 'paper_come_demo/oac', pagina: 'ordinisotto24', breve: 'Ordini sotto 24 ore', nome: 'Ordini sotto il prezzo, 24 ore', tipo: 'demo', finto: true, rete: true,
+    base: 'capitale_iniziale', colore: 'var(--serie-17)', primoGiornoDallaBase: true, unita: 'USDT', senzaPassato: true,
+    descrizione: 'Come quella da 4 ore, ma con ordini un po\' meno lontani dal prezzo (compra più spesso) e rivende dopo 24 ore.',
+  },
+  {
     ramo: 'paper_eventi', pagina: 'eventi', breve: 'Eventi', nome: 'Eventi', tipo: 'paper', base: 'capitale', colore: 'var(--serie-6)', primoGiornoDallaBase: false,
     unita: '$',
     descrizione: 'Monete appena quotate e funding al tetto: vende la moneta e compra Bitcoin per lo stesso valore, per qualche giorno.',
@@ -134,15 +153,15 @@ const DI_PARTENZA: DefStrategia[] = [
 ];
 
 /** i paper con il loro conto come il demo: gli stessi nomi di `STRATEGIE` in bot/portafoglio/paper_come_demo.py */
-const COME_DEMO = ['f5', 'f5t', 'f5tc', 'f5tb', 'g1', 'g1t', 'g1tm', 'g11', 'g1n'];
+const COME_DEMO = ['f5', 'f5t', 'f5tc', 'f5tb', 'f5tl', 'g1', 'g1t', 'g1tm', 'g11', 'g1n'];
 const conCopia = DI_PARTENZA.filter((s) => COME_DEMO.includes(s.ramo.replace('paper_', '')));
 export const STRATEGIE: DefStrategia[] = [
-  ...DI_PARTENZA.filter((s) => s.tipo !== 'paper'),
+  ...DI_PARTENZA.filter((s) => s.tipo !== 'paper' && !s.finto),
   ...conCopia.map((s): DefStrategia => ({
     ...s, ramo: s.ramo.replace('paper_', 'paper_come_demo/'), tipo: 'demo', finto: true, segue: s.ramo, base: 'capitale_iniziale', unita: 'USDT',
     primoGiornoDallaBase: true, descrizione: s.descrizione.replace(/ \(dal \d+ dicembre 2026\)/, ''),
   })),
-  ...DI_PARTENZA.filter((s) => s.tipo === 'paper' && !conCopia.includes(s)),
+  ...DI_PARTENZA.filter((s) => (s.tipo === 'paper' || s.finto) && !conCopia.includes(s)),
   ...conCopia.map((s): DefStrategia => ({ ...s, vecchio: true, pagina: `${s.pagina}-prima`, nome: `${s.nome}, paper di prima` })),
 ];
 

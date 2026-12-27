@@ -107,7 +107,9 @@ export function useDettaglio(def: DefStrategia): Dettaglio {
         metti('ribilancio', chiave ? { chiave, ...v[chiave] } : null);
       }),
     ];
-    if (def.tipo === 'demo') {
+    if (def.rete) {
+      // gli ordini in attesa sotto il prezzo: nessun peso voluto e nessun confronto
+    } else if (def.tipo === 'demo') {
       // il demo esegue la decisione del suo paper (demo_binance: G1; demo_binance_2: F5 con la tendenza e il tetto al 50%)
       stop.push(onValue(ref(db, `${def.segue ?? 'paper_g1'}/posizioni`), (x) => metti('pesi', x.val())));
       stop.push(onValue(ref(db, `${ramo}/confronto`), (x) => metti('confronto', x.val())));
@@ -118,7 +120,7 @@ export function useDettaglio(def: DefStrategia): Dettaglio {
       stop.push(onValue(query(ref(db, 'paper_eventi/chiuse'), orderByKey(), limitToLast(30)), (x) => metti('chiuse', lista(x.val()))));
     }
     return () => stop.forEach((f) => f());
-  }, [ramo, def.tipo, def.segue]);
+  }, [ramo, def.tipo, def.segue, def.rete]);
   return d;
 }
 

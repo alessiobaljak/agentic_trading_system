@@ -23,7 +23,7 @@ from bot.main import TradingBot
 from scripts import monitor
 
 NOW = 1_795_737_600.0          # 27 novembre 2026, 00:00 UTC
-GIRI = ("paper_f5", "paper_g1", "paper_g11", "paper_g1n", "demo_g1", "conto_vero", "paper_eventi", "paper_g1t", "paper_g1tm", "paper_f5t", "paper_f5tc", "paper_f5tb", "demo_f5tc")
+GIRI = ("paper_f5", "paper_g1", "paper_g11", "paper_g1n", "demo_g1", "conto_vero", "paper_eventi", "paper_g1t", "paper_g1tm", "paper_f5t", "paper_f5tc", "paper_f5tb", "demo_f5tc", "paper_f5tl")
 #: lo stato di oggi del vecchio sistema (audit, salute-3): EMERGENCY scritta, il pulsante gia' consumato
 EMERGENZA_SCRITTA = {"/commands/bot_state": "emergency", "/commands/kill_switch": False}
 
@@ -306,10 +306,10 @@ def test_l_ordine_dei_giri_ogni_conto_subito_dopo_il_suo_paper(monkeypatch):
     il conto vero (che può eseguire quella con il tetto al 50%, pronta e spenta) e il secondo demo subito dopo, prima di G1."""
     b = _bot_run(monkeypatch, fermo=True)
     TradingBot.run(b, max_iterations=1, sleep_s=0)
-    assert b.ordine == ["paper_f5", "paper_f5t", "paper_f5tc", "paper_f5tb", "conto_vero", "demo_f5tc", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_g11", "paper_g1n", "paper_eventi"]
+    assert b.ordine == ["paper_f5", "paper_f5t", "paper_f5tc", "paper_f5tb", "conto_vero", "demo_f5tc", "paper_f5tl", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_g11", "paper_g1n", "paper_eventi"]
     b = _bot_run(monkeypatch, fermo=False)            # lo stesso ordine con il vecchio sistema acceso
     TradingBot.run(b, max_iterations=1, sleep_s=0)
-    assert b.ordine == ["paper_f5", "paper_f5t", "paper_f5tc", "paper_f5tb", "conto_vero", "demo_f5tc", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_g11", "paper_g1n", "paper_eventi"]
+    assert b.ordine == ["paper_f5", "paper_f5t", "paper_f5tc", "paper_f5tb", "conto_vero", "demo_f5tc", "paper_f5tl", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_g11", "paper_g1n", "paper_eventi"]
 
 
 def test_con_la_miscela_il_conto_vero_gira_anche_dopo_il_paper_di_g11(monkeypatch):
@@ -319,14 +319,14 @@ def test_con_la_miscela_il_conto_vero_gira_anche_dopo_il_paper_di_g11(monkeypatc
     b = _bot_run(monkeypatch, fermo=True)
     b.conto_vero.STRATEGIA = "F5+G11"
     TradingBot.run(b, max_iterations=1, sleep_s=0)
-    assert b.ordine == ["paper_f5", "paper_f5t", "paper_f5tc", "paper_f5tb", "conto_vero", "demo_f5tc", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_g11", "conto_vero", "paper_g1n", "paper_eventi"]
+    assert b.ordine == ["paper_f5", "paper_f5t", "paper_f5tc", "paper_f5tb", "conto_vero", "demo_f5tc", "paper_f5tl", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_g11", "conto_vero", "paper_g1n", "paper_eventi"]
     b = _bot_run(monkeypatch, fermo=True)
     b.conto_vero.STRATEGIA = "F5"
     TradingBot.run(b, max_iterations=1, sleep_s=0)
-    assert b.ordine == ["paper_f5", "paper_f5t", "paper_f5tc", "paper_f5tb", "conto_vero", "demo_f5tc", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_g11", "paper_g1n", "paper_eventi"]
+    assert b.ordine == ["paper_f5", "paper_f5t", "paper_f5tc", "paper_f5tb", "conto_vero", "demo_f5tc", "paper_f5tl", "paper_g1", "demo_g1", "paper_g1t", "paper_g1tm", "paper_g11", "paper_g1n", "paper_eventi"]
 
 
-@pytest.mark.parametrize("rotto", ["paper_f5t", "paper_f5tc", "paper_f5tb"])
+@pytest.mark.parametrize("rotto", ["paper_f5t", "paper_f5tc", "paper_f5tb", "paper_f5tl"])
 def test_un_errore_di_un_paper_con_la_tendenza_non_ferma_il_conto_vero_ne_i_demo(monkeypatch, rotto):
     """C444 (23 dicembre 2026): i tre paper girano prima del conto vero, quindi un loro errore non deve fermare il giro."""
     class _Rotto:

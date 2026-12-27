@@ -18,9 +18,9 @@ def _strategie() -> dict:
     elenco = elenco[:elenco.index("\n];")]
     out = {}
     for voce in re.split(r"\n  \{\n", elenco)[1:]:
-        ramo, tipo = re.search(r"ramo: '(\w+)'", voce)[1], re.search(r"tipo: '(\w+)'", voce)[1]
+        ramo, tipo = re.search(r"ramo: '([\w/]+)'", voce)[1], re.search(r"tipo: '(\w+)'", voce)[1]
         segue = re.search(r"segue: '(\w+)'", voce)
-        if tipo != "vero":
+        if tipo != "vero" and "senzaPassato: true" not in voce:      # le nuove dal 27 dicembre: il 2025-2026 è chiuso, niente passato fino a oggi
             out[ramo] = segue[1] if tipo == "demo" and segue else ramo
     return out
 
@@ -47,4 +47,6 @@ def test_i_conti_come_il_demo_della_dashboard_sono_quelli_del_bot():
     testo = (RADICE / "dashboard" / "app" / "lib" / "strategie.ts").read_text(encoding="utf-8")
     nomi = re.findall(r"'(\w+)'", re.search(r"const COME_DEMO = \[([^\]]+)\]", testo)[1])
     assert sorted(nomi) == sorted(STRATEGIE) and f"'{RAMO}/'" in testo
-    assert {f"paper_{n}" for n in nomi} <= set(_strategie())
+    assert {f"paper_{n}" for n in nomi} - {"paper_f5tl"} <= set(_strategie())
+    from bot.portafoglio.paper_rete import RETI
+    assert all(f"ramo: 'paper_come_demo/{n}'" in testo for n in RETI)

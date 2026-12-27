@@ -9,7 +9,7 @@ from pathlib import Path
 from bot.portafoglio.demo_binance import INTERRUTTORE as DEMO
 from bot.portafoglio.demo_binance_2 import INTERRUTTORE as DEMO2
 from bot.portafoglio.eventi import INTERRUTTORE as EVENTI
-from bot.portafoglio.f5 import PaperF5, PaperF5T, PaperF5TB, PaperF5TC, PaperG1, PaperG11, PaperG1N, PaperG1T, PaperG1TM
+from bot.portafoglio.f5 import PaperF5, PaperF5T, PaperF5TB, PaperF5TC, PaperF5TL, PaperG1, PaperG11, PaperG1N, PaperG1T, PaperG1TM
 
 RADICE = Path(__file__).resolve().parents[1]
 
@@ -26,6 +26,7 @@ IN_CORSO = {
     "F5 con la tendenza (paper)": ("paper_f5t_acceso", "paper_f5t"),
     "F5 con la tendenza e il tetto (paper)": ("paper_f5tc_acceso", "paper_f5tc"),
     "F5 con la tendenza e il tetto al 50% (paper)": ("paper_f5tb_acceso", "paper_f5tb"),
+    "F5 con la tendenza solo sulle comprate (paper)": ("paper_f5tl_acceso", "paper_f5tl"),
     # acceso il 20 dicembre 2026 con l'ok del proprietario al riavvio («Si usa F5 su demo con tetto al 50 [...] sul demo secondo è diverso dal
     # primo e lavora con 1000 [...] riavvia il bot»)
     "F5 con la tendenza e il tetto al 50% sul secondo conto demo di Binance": ("demo_binance_2_acceso", "demo_f5tc"),
@@ -41,7 +42,8 @@ def test_ogni_strategia_legge_il_suo_interruttore():
     letti = {p.name for p in (DEMO, EVENTI, PaperF5.INTERRUTTORE_DI_SERIE, PaperG1.INTERRUTTORE_DI_SERIE,
                               PaperG11.INTERRUTTORE_DI_SERIE, PaperG1N.INTERRUTTORE_DI_SERIE,
                               PaperG1T.INTERRUTTORE_DI_SERIE, PaperG1TM.INTERRUTTORE_DI_SERIE,
-                              PaperF5T.INTERRUTTORE_DI_SERIE, PaperF5TC.INTERRUTTORE_DI_SERIE, PaperF5TB.INTERRUTTORE_DI_SERIE, DEMO2)}
+                              PaperF5T.INTERRUTTORE_DI_SERIE, PaperF5TC.INTERRUTTORE_DI_SERIE, PaperF5TB.INTERRUTTORE_DI_SERIE,
+                              PaperF5TL.INTERRUTTORE_DI_SERIE, DEMO2)}
     assert letti == {file for file, _ in IN_CORSO.values()}
 
 
