@@ -1,0 +1,248 @@
+{
+ "B": {
+  "passaggio_0.1%": {
+   "sharpe_miscela": 2.317502821273739,
+   "guadagno": 0.2770444772356324,
+   "discesa": [
+    -0.40463678281398563,
+    -0.26111872400067304,
+    -0.25209395006713686
+   ],
+   "percentile_e": 0.399,
+   "criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "tutti": false
+  },
+  "passaggio_0.5%": {
+   "sharpe_miscela": 2.2802381760404806,
+   "guadagno": 0.23977983200237407,
+   "discesa": [
+    -0.40463678281398563,
+    -0.26111872400067304,
+    -0.25797966602219613
+   ],
+   "percentile_e": 0.4458,
+   "criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "tutti": false
+  },
+  "passaggio_1.0%": {
+   "sharpe_miscela": 2.237408668743871,
+   "guadagno": 0.19695032470576423,
+   "discesa": [
+    -0.40463678281398563,
+    -0.26111872400067304,
+    -0.26813457921812933
+   ],
+   "percentile_e": 0.4306,
+   "criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": false,
+    "e": false
+   },
+   "tutti": false
+  },
+  "passaggio_2.0%": {
+   "sharpe_miscela": 2.178935929193703,
+   "guadagno": 0.13847758515559638,
+   "discesa": [
+    -0.40463678281398563,
+    -0.26111872400067304,
+    -0.2815598515889234
+   ],
+   "percentile_e": 0.3176,
+   "criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": false,
+    "d_discesa": false,
+    "e": false
+   },
+   "tutti": false
+  },
+  "perse_30%_delle_ore_affollate": {
+   "guadagno_5_50_95": [
+    0.1694124502066278,
+    0.20504626466383047,
+    0.2403612131719274
+   ],
+   "passa_tutti": 0.02,
+   "passa_d": 0.18,
+   "passa_e": 0.02
+  },
+  "perse_50%_delle_ore_affollate": {
+   "guadagno_5_50_95": [
+    0.11462682470075876,
+    0.15971237540951622,
+    0.2114561449116169
+   ],
+   "passa_tutti": 0.0,
+   "passa_d": 0.01,
+   "passa_e": 0.05
+  },
+  "senza_2021": {
+   "F5": 1.7074683596735885,
+   "F5_btc": 1.863480828474989,
+   "miscela": 2.040293525422657
+  },
+  "senza_2022": {
+   "F5": 2.1636061710561343,
+   "F5_btc": 2.5334915022544773,
+   "miscela": 2.490707252380183
+  },
+  "senza_2023": {
+   "F5": 2.2425144303814446,
+   "F5_btc": 2.2871811184634945,
+   "miscela": 2.487473072509554
+  },
+  "senza_2024": {
+   "F5": 2.0166005662026074,
+   "F5_btc": 2.080409091231074,
+   "miscela": 2.238556930224485
+  },
+  "variante_senza_il_suo_guadagno_medio": {
+   "miscela": 2.0216635228338187,
+   "solo_contanti": 2.0404583440381066,
+   "beta_su_bitcoin": -0.01016091454948749
+  }
+ },
+ "C": {
+  "passaggio_0.1%": {
+   "sharpe_miscela": 2.425439035929692,
+   "guadagno": 0.38498069189158546,
+   "discesa": [
+    -0.40463678281398563,
+    -0.26111872400067304,
+    -0.21238932203075966
+   ],
+   "percentile_e": 0.9896,
+   "criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "tutti": true
+  },
+  "passaggio_0.5%": {
+   "sharpe_miscela": 2.317419435418097,
+   "guadagno": 0.27696109137999025,
+   "discesa": [
+    -0.40463678281398563,
+    -0.26111872400067304,
+    -0.2225831900473073
+   ],
+   "percentile_e": 0.985,
+   "criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "tutti": true
+  },
+  "passaggio_1.0%": {
+   "sharpe_miscela": 2.208553502213988,
+   "guadagno": 0.1680951581758814,
+   "discesa": [
+    -0.40463678281398563,
+    -0.26111872400067304,
+    -0.23150594800188362
+   ],
+   "percentile_e": 0.981,
+   "criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "tutti": true
+  },
+  "passaggio_2.0%": {
+   "sharpe_miscela": 2.0891601884877105,
+   "guadagno": 0.048701844449603904,
+   "discesa": [
+    -0.40463678281398563,
+    -0.26111872400067304,
+    -0.24195215711840412
+   ],
+   "percentile_e": 0.9608,
+   "criteri": {
+    "a": false,
+    "b": true,
+    "c": true,
+    "d_sharpe": false,
+    "d_discesa": true,
+    "e": true
+   },
+   "tutti": false
+  },
+  "perse_30%_delle_ore_affollate": {
+   "guadagno_5_50_95": [
+    0.20471161051657388,
+    0.2971828000415646,
+    0.43706050495854565
+   ],
+   "passa_tutti": 0.88,
+   "passa_d": 0.98,
+   "passa_e": 0.89
+  },
+  "perse_50%_delle_ore_affollate": {
+   "guadagno_5_50_95": [
+    0.12976274371393431,
+    0.26045115545268316,
+    0.349611995504267
+   ],
+   "passa_tutti": 0.57,
+   "passa_d": 0.76,
+   "passa_e": 0.67
+  },
+  "senza_2021": {
+   "F5": 1.7074683596735885,
+   "F5_btc": 1.863480828474989,
+   "miscela": 2.162786700898972
+  },
+  "senza_2022": {
+   "F5": 2.1636061710561343,
+   "F5_btc": 2.5334915022544773,
+   "miscela": 2.728234502928511
+  },
+  "senza_2023": {
+   "F5": 2.2425144303814446,
+   "F5_btc": 2.2871811184634945,
+   "miscela": 2.4769748500274047
+  },
+  "senza_2024": {
+   "F5": 2.0166005662026074,
+   "F5_btc": 2.080409091231074,
+   "miscela": 2.3349923184328976
+  },
+  "variante_senza_il_suo_guadagno_medio": {
+   "miscela": 2.0576846948590797,
+   "solo_contanti": 2.0404583440381066,
+   "beta_su_bitcoin": 0.2817527765537015
+  }
+ }
+}

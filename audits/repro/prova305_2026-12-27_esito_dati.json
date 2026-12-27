@@ -1,0 +1,24 @@
+{
+ "ore_moneta_universo": 3242064,
+ "ore_senza_candela": 4153,
+ "ore_senza_livello": 4108,
+ "minimo_oltre_apertura_o_chiusura": 0,
+ "movimenti_orari_oltre_40": 75,
+ "salto_chiusura_apertura_p999": 0.003472222222222099,
+ "funding": {
+  "regolamenti": 832033,
+  "minuti_dall_ora_max": 0.0007833342533558607,
+  "distanza_fra_regolamenti_ore": {
+   "8": 677104,
+   "4": 154390,
+   "2": 277,
+   "6": 3
+  }
+ },
+ "regolamenti_attraversati_B": 2984,
+ "operazioni_di_24_ore_senza_funding_B": 0,
+ "uscite_senza_candela_B": 0,
+ "regolamenti_attraversati_C": 37081,
+ "operazioni_di_24_ore_senza_funding_C": 37,
+ "uscite_senza_candela_C": 27
+}

@@ -1,0 +1,140 @@
+{
+ "B": {
+  "1000 fissi": {
+   "ordine_medio_USDT": 20.0,
+   "eseguiti_ammessi": 0.9157524322086524,
+   "valore_arrotondato_su_voluto_ammessi": 0.9762428589286085,
+   "rifatto_solo_con_gli_ammessi": {
+    "composto": 5.8645368359389405,
+    "sharpe": 2.409792199141914,
+    "discesa_oraria": -0.27205634748514695
+   }
+  },
+  "200 fissi (20% di 1000)": {
+   "ordine_medio_USDT": 4.0,
+   "eseguiti_ammessi": 0.0,
+   "valore_arrotondato_su_voluto_ammessi": null
+  },
+  "250 fissi": {
+   "ordine_medio_USDT": 5.0,
+   "eseguiti_ammessi": 0.20575450217346306,
+   "valore_arrotondato_su_voluto_ammessi": 1.0,
+   "rifatto_solo_con_gli_ammessi": {
+    "composto": 0.4174399238859976,
+    "sharpe": 1.7984801987676848,
+    "discesa_oraria": -0.084564349793948
+   }
+  },
+  "1000 composti": {
+   "ordine_medio_USDT": 64.81941369542005,
+   "eseguiti_ammessi": 0.9855102463258124,
+   "valore_arrotondato_su_voluto_ammessi": 0.9895426273374063,
+   "rifatto_solo_con_gli_ammessi": {
+    "composto": 6.95194184063022,
+    "sharpe": 2.4216402952838347,
+    "discesa_oraria": -0.3057328858258017
+   }
+  },
+  "200 composti": {
+   "ordine_medio_USDT": 12.963882739084013,
+   "eseguiti_ammessi": 0.8784930656178845,
+   "valore_arrotondato_su_voluto_ammessi": 0.9722277228175925,
+   "rifatto_solo_con_gli_ammessi": {
+    "composto": 4.426207591781589,
+    "sharpe": 2.1730280762919647,
+    "discesa_oraria": -0.22281580236049758
+   }
+  },
+  "distanza_del_livello": {
+   "quantili_1_10_50_90_99": [
+    0.03369525419252454,
+    0.05308782614179147,
+    0.08799371916479132,
+    0.13644708910056047,
+    0.20424862762992205
+   ]
+  },
+  "distanza_degli_eseguiti": {
+   "quantili_1_10_50_90_99": [
+    0.030399833692408906,
+    0.04619911127597476,
+    0.07541009220450301,
+    0.11955052429004676,
+    0.16941117585771168
+   ]
+  },
+  "ordini_al_giorno": 2223.870879120879,
+  "eseguiti_su_ordini": 0.0014919906261851613,
+  "impegno_sul_conto_max": 2.2716936895329343,
+  "ore_con_acquisti_oltre_il_conto": 200
+ },
+ "C": {
+  "1000 fissi": {
+   "ordine_medio_USDT": 20.0,
+   "eseguiti_ammessi": 0.9126844694307801,
+   "valore_arrotondato_su_voluto_ammessi": 0.9749357994491967,
+   "rifatto_solo_con_gli_ammessi": {
+    "composto": 6.3342957345793245,
+    "sharpe": 1.2981063441468386,
+    "discesa_oraria": -0.64929759172854
+   }
+  },
+  "200 fissi (20% di 1000)": {
+   "ordine_medio_USDT": 4.0,
+   "eseguiti_ammessi": 0.0,
+   "valore_arrotondato_su_voluto_ammessi": null
+  },
+  "250 fissi": {
+   "ordine_medio_USDT": 5.0,
+   "eseguiti_ammessi": 0.2030042164441321,
+   "valore_arrotondato_su_voluto_ammessi": 1.0,
+   "rifatto_solo_con_gli_ammessi": {
+    "composto": 0.37356098056508635,
+    "sharpe": 0.6878364398484418,
+    "discesa_oraria": -0.23802777717492496
+   }
+  },
+  "1000 composti": {
+   "ordine_medio_USDT": 65.80373341797377,
+   "eseguiti_ammessi": 0.9866479269149684,
+   "valore_arrotondato_su_voluto_ammessi": 0.9872167834529123,
+   "rifatto_solo_con_gli_ammessi": {
+    "composto": 7.262490905973127,
+    "sharpe": 1.3065196702158248,
+    "discesa_oraria": -0.6760929716346263
+   }
+  },
+  "200 composti": {
+   "ordine_medio_USDT": 13.160746683594754,
+   "eseguiti_ammessi": 0.8641953619114546,
+   "valore_arrotondato_su_voluto_ammessi": 0.9745267707942906,
+   "rifatto_solo_con_gli_ammessi": {
+    "composto": 2.817731059427132,
+    "sharpe": 0.9535164780623026,
+    "discesa_oraria": -0.6561128612539441
+   }
+  },
+  "distanza_del_livello": {
+   "quantili_1_10_50_90_99": [
+    0.02119468192548109,
+    0.03351846178635198,
+    0.055942072914962726,
+    0.08760983483810436,
+    0.13306632549575587
+   ]
+  },
+  "distanza_degli_eseguiti": {
+   "quantili_1_10_50_90_99": [
+    0.01915610423053322,
+    0.029941719859505268,
+    0.04853430275607462,
+    0.07720361378695516,
+    0.11793910873449225
+   ]
+  },
+  "ordini_al_giorno": 2223.870879120879,
+  "eseguiti_su_ordini": 0.00351579823814777,
+  "impegno_sul_conto_max": 4.11691129255644,
+  "ore_con_acquisti_oltre_il_conto": 2180
+ }
+}

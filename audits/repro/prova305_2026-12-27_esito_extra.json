@@ -1,0 +1,220 @@
+{
+ "B": {
+  "minuto": {
+   "uscita_esatta": {
+    "t": 4.527275679271026,
+    "probabilita": 0.9187430865446955,
+    "sharpe": 2.3836870828004817,
+    "anni_negativi": [],
+    "composto": 6.769420857134547
+   },
+   "uscita_dell_ora_1min": {
+    "t": 4.481736544177791,
+    "probabilita": 0.9456051197681374,
+    "sharpe": 2.447437409214498,
+    "anni_negativi": [],
+    "composto": 7.370629516853388
+   },
+   "ritardo_1_taker": {
+    "t": 4.4995770259089465,
+    "probabilita": 0.9151503857131404,
+    "sharpe": 2.371492225451711,
+    "anni_negativi": [],
+    "composto": 6.686475553195883
+   },
+   "ritardo_5_taker": {
+    "t": 4.366941477044896,
+    "probabilita": 0.9136395986873951,
+    "sharpe": 2.2789587974490715,
+    "anni_negativi": [],
+    "composto": 7.749993941446988
+   },
+   "ritardo_10_taker": {
+    "t": 3.9290434802742307,
+    "probabilita": 0.8732563006325589,
+    "sharpe": 2.213607697303363,
+    "anni_negativi": [],
+    "composto": 6.9873908029694185
+   },
+   "ritardo_1_solo_libro": {
+    "t": 4.506747533437706,
+    "probabilita": 0.9162487905159347,
+    "sharpe": 2.3757515274021,
+    "anni_negativi": [],
+    "composto": 6.7191511760298805
+   },
+   "ritardo_5_solo_libro": {
+    "t": 4.378348089286916,
+    "probabilita": 0.8816579736498744,
+    "sharpe": 2.3807726011071852,
+    "anni_negativi": [],
+    "composto": 5.344442461475395
+   },
+   "ritardo_10_solo_libro": {
+    "t": 4.022015544912468,
+    "probabilita": 0.8041968245868057,
+    "sharpe": 2.1641340391617434,
+    "anni_negativi": [],
+    "composto": 4.068370444589579
+   }
+  },
+  "passaggio_0.1%": {
+   "t": 4.51154880127921,
+   "probabilita": 0.948737064439122,
+   "sharpe": 2.4615253587721,
+   "anni_negativi": []
+  },
+  "passaggio_0.5%": {
+   "t": 4.106017088123378,
+   "probabilita": 0.8831323975558275,
+   "sharpe": 2.2355146876803182,
+   "anni_negativi": []
+  },
+  "passaggio_1.0%": {
+   "t": 3.5766618004903377,
+   "probabilita": 0.735764324727022,
+   "sharpe": 1.9458314020142746,
+   "anni_negativi": []
+  },
+  "passaggio_2.0%": {
+   "t": 2.8916201502631553,
+   "probabilita": 0.43025406848571573,
+   "sharpe": 1.5467306673485637,
+   "anni_negativi": []
+  },
+  "se_il_filtro_di_prezzo_valesse_per_gli_acquisti": {
+   "eseguiti_ammessi": 0.7526392051335127,
+   "netta": 0.017875846492562797,
+   "netta_degli_esclusi": 0.03866215890319688,
+   "composto": 2.5084621708574772,
+   "discesa_oraria": -0.20362215655137206,
+   "t": 3.88601591286983,
+   "probabilita": 0.7390113291848945,
+   "sharpe": 2.0310335233906494,
+   "anni_negativi": []
+  },
+  "ordini_oltre_il_filtro": 0.35693690711053516
+ },
+ "C": {
+  "minuto": {
+   "uscita_esatta": {
+    "t": 2.3553669318091077,
+    "probabilita": 0.26335510841911675,
+    "sharpe": 1.2471019501359948,
+    "anni_negativi": [
+     2022
+    ],
+    "composto": 6.361043349413578
+   },
+   "uscita_dell_ora_1min": {
+    "t": 2.421559465599981,
+    "probabilita": 0.28822925374163305,
+    "sharpe": 1.2887059368552924,
+    "anni_negativi": [
+     2022
+    ],
+    "composto": 7.200789814335662
+   },
+   "ritardo_1_taker": {
+    "t": 2.331905825490416,
+    "probabilita": 0.2575944581661975,
+    "sharpe": 1.236855061047614,
+    "anni_negativi": [
+     2022
+    ],
+    "composto": 6.200701114182068
+   },
+   "ritardo_5_taker": {
+    "t": 2.5067739531908604,
+    "probabilita": 0.31705538576977654,
+    "sharpe": 1.3368976857880401,
+    "anni_negativi": [
+     2022
+    ],
+    "composto": 7.827560941152456
+   },
+   "ritardo_10_taker": {
+    "t": 2.548303721828149,
+    "probabilita": 0.3489394943972554,
+    "sharpe": 1.3878910228586747,
+    "anni_negativi": [
+     2022
+    ],
+    "composto": 9.192968888144804
+   },
+   "ritardo_1_solo_libro": {
+    "t": 2.3403683791267573,
+    "probabilita": 0.2604079430738919,
+    "sharpe": 1.2418101385888738,
+    "anni_negativi": [
+     2022
+    ],
+    "composto": 6.268832658108098
+   },
+   "ritardo_5_solo_libro": {
+    "t": 2.3392568173442845,
+    "probabilita": 0.2597605417710228,
+    "sharpe": 1.2397581367550268,
+    "anni_negativi": [
+     2022
+    ],
+    "composto": 6.211427355661705
+   },
+   "ritardo_10_solo_libro": {
+    "t": 2.237039169117256,
+    "probabilita": 0.24115046108845573,
+    "sharpe": 1.2007014684892574,
+    "anni_negativi": [
+     2022
+    ],
+    "composto": 5.550883856141206
+   }
+  },
+  "passaggio_0.1%": {
+   "t": 2.4444366266498894,
+   "probabilita": 0.29397373672315014,
+   "sharpe": 1.2985487567616405,
+   "anni_negativi": [
+    2022
+   ]
+  },
+  "passaggio_0.5%": {
+   "t": 1.8899605276352356,
+   "probabilita": 0.14637532055962038,
+   "sharpe": 0.9944704694378638,
+   "anni_negativi": [
+    2022
+   ]
+  },
+  "passaggio_1.0%": {
+   "t": 1.191502530324953,
+   "probabilita": 0.04324307156904211,
+   "sharpe": 0.6318274373290019,
+   "anni_negativi": [
+    2022
+   ]
+  },
+  "passaggio_2.0%": {
+   "t": 0.35105796933630173,
+   "probabilita": 0.004284309000477005,
+   "sharpe": 0.18672864812859577,
+   "anni_negativi": [
+    2022
+   ]
+  },
+  "se_il_filtro_di_prezzo_valesse_per_gli_acquisti": {
+   "eseguiti_ammessi": 0.9272663387210119,
+   "netta": 0.010669809269963158,
+   "netta_degli_esclusi": 0.037943655480583045,
+   "composto": 4.272300864651331,
+   "discesa_oraria": -0.6392229964746321,
+   "t": 2.1226926982699466,
+   "probabilita": 0.19769234730549973,
+   "sharpe": 1.1221640662690315,
+   "anni_negativi": [
+    2022
+   ]
+  },
+  "ordini_oltre_il_filtro": 0.10670620601391742
+ }
+}

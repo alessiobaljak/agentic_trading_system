@@ -1,0 +1,1740 @@
+{
+ "B": {
+  "k=6.4": {
+   "n": 7510,
+   "netta": 0.011935619749270215,
+   "composto": 4.408631752188764,
+   "discesa_oraria": -0.3791543107229908,
+   "per_anno": {
+    "2021": 0.9615333005635536,
+    "2022": -0.006149874210104489,
+    "2023": 0.6356410735485329,
+    "2024": 0.6962225131401234
+   },
+   "t": 3.5376115744019616,
+   "probabilita": 0.6698439729697301,
+   "sharpe": 1.9048339212839112,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.23927075643010687,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "k=7.2": {
+   "n": 5893,
+   "netta": 0.017232544384189655,
+   "composto": 5.965552896483043,
+   "discesa_oraria": -0.35104134196410086,
+   "per_anno": {
+    "2021": 0.9770977900611857,
+    "2022": 0.06557793421887892,
+    "2023": 0.6753480678929966,
+    "2024": 0.9735002064751783
+   },
+   "t": 4.1700049713447385,
+   "probabilita": 0.8661416186590754,
+   "sharpe": 2.2669906289548374,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.2604605378467153,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "k=8.0": {
+   "n": 4831,
+   "netta": 0.023017565252800378,
+   "composto": 7.475913361434921,
+   "discesa_oraria": -0.332393514150201,
+   "per_anno": {
+    "2021": 1.0519943339635933,
+    "2022": 0.13029173921912496,
+    "2023": 0.645638467518109,
+    "2024": 1.2206768612584522
+   },
+   "t": 4.51154880127921,
+   "probabilita": 0.948737064439122,
+   "sharpe": 2.4615253587721,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.2770444772356324,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "k=8.8": {
+   "n": 4037,
+   "netta": 0.028501926495102373,
+   "composto": 8.149215621335696,
+   "discesa_oraria": -0.2938488127651363,
+   "per_anno": {
+    "2021": 1.062857614865417,
+    "2022": 0.17792713554464945,
+    "2023": 0.5856908511351868,
+    "2024": 1.3745300124665487
+   },
+   "t": 4.622856331480917,
+   "probabilita": 0.9775467181680588,
+   "sharpe": 2.47143202442072,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.2812918313463775,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "k=9.6": {
+   "n": 3423,
+   "netta": 0.03533535469831423,
+   "composto": 9.221110301655145,
+   "discesa_oraria": -0.25956113581314566,
+   "per_anno": {
+    "2021": 1.1294978160144127,
+    "2022": 0.22153446508059815,
+    "2023": 0.5427867762975203,
+    "2024": 1.5468844589702373
+   },
+   "t": 4.771731269304287,
+   "probabilita": 0.9926877448916019,
+   "sharpe": 2.434345384620374,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.28838310599823247,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "k=10.0": {
+   "n": 3176,
+   "netta": 0.03839054161370683,
+   "composto": 9.34811255424492,
+   "discesa_oraria": -0.22391564317968016,
+   "per_anno": {
+    "2021": 1.1440102652889697,
+    "2022": 0.22094985129333145,
+    "2023": 0.5351884548642145,
+    "2024": 1.5749853433740109
+   },
+   "t": 4.744273098760927,
+   "probabilita": 0.9932111915754941,
+   "sharpe": 2.3721564603064533,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.2859437111529499,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "k=12.0": {
+   "n": 2253,
+   "netta": 0.05771564763200862,
+   "composto": 10.632202866799604,
+   "discesa_oraria": -0.15628250331567595,
+   "per_anno": {
+    "2021": 1.3246900776017925,
+    "2022": 0.30527468245200207,
+    "2023": 0.41368625203084686,
+    "2024": 1.7117019715783965
+   },
+   "t": 4.561301168318998,
+   "probabilita": 0.9889405917019941,
+   "sharpe": 2.17457314800712,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.2937938946420626,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "H=1": {
+   "n": 4948,
+   "netta": 0.017512923183189144,
+   "composto": 3.688190468054102,
+   "discesa_oraria": -0.3328692726056819,
+   "per_anno": {
+    "2021": 0.6747536391592113,
+    "2022": 0.29822048283229097,
+    "2023": 0.37443432259681386,
+    "2024": 0.5688516127283745
+   },
+   "t": 3.4241565174206556,
+   "probabilita": 0.5988582980757788,
+   "sharpe": 1.7751576450951196,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.22260571195550982,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": false,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "H=2": {
+   "n": 4856,
+   "netta": 0.01776116538331533,
+   "composto": 4.165102576199191,
+   "discesa_oraria": -0.332393514150201,
+   "per_anno": {
+    "2021": 0.6287289391220534,
+    "2022": 0.24216939738014176,
+    "2023": 0.3916825353186548,
+    "2024": 0.8344637534675095
+   },
+   "t": 3.8463854430679913,
+   "probabilita": 0.7318335009293995,
+   "sharpe": 1.989780454591916,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.21747782413905936,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": false,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "H=3": {
+   "n": 4842,
+   "netta": 0.021479177997219635,
+   "composto": 6.368386197173595,
+   "discesa_oraria": -0.332393514150201,
+   "per_anno": {
+    "2021": 0.6623026396117644,
+    "2022": 0.2121212677334372,
+    "2023": 0.5988683061954392,
+    "2024": 1.2871967262232418
+   },
+   "t": 4.670406317527729,
+   "probabilita": 0.9180295105077468,
+   "sharpe": 2.393666650113811,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.2606049277159186,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "H=5": {
+   "n": 4758,
+   "netta": 0.01973994529852279,
+   "composto": 5.041295015698168,
+   "discesa_oraria": -0.332393514150201,
+   "per_anno": {
+    "2021": 1.0001670841203278,
+    "2022": 0.055596101640909446,
+    "2023": 0.6173101602342572,
+    "2024": 0.7691826662374819
+   },
+   "t": 3.6899088805979923,
+   "probabilita": 0.795539607305231,
+   "sharpe": 2.1208431149509255,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.25456757116911,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "H=6": {
+   "n": 4742,
+   "netta": 0.021548681409178327,
+   "composto": 6.053725829945742,
+   "discesa_oraria": -0.332393514150201,
+   "per_anno": {
+    "2021": 0.9902632704276366,
+    "2022": 0.06553902185176508,
+    "2023": 0.7922065810179053,
+    "2024": 0.8558831133044198
+   },
+   "t": 4.059102889622031,
+   "probabilita": 0.8756835592887546,
+   "sharpe": 2.252282153700534,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.26425290512291033,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "H=8": {
+   "n": 4720,
+   "netta": 0.02004245608957964,
+   "composto": 4.637556219486071,
+   "discesa_oraria": -0.39905099114782827,
+   "per_anno": {
+    "2021": 0.8256059910288955,
+    "2022": -0.1667232425768862,
+    "2023": 0.7891335661539371,
+    "2024": 1.0713419539767064
+   },
+   "t": 3.016722024817234,
+   "probabilita": 0.509016422564781,
+   "sharpe": 1.6461650007320534,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.24208179044304767,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "H=12": {
+   "n": 4698,
+   "netta": 0.025383274108649278,
+   "composto": 7.823830105193734,
+   "discesa_oraria": -0.37976314949206014,
+   "per_anno": {
+    "2021": 0.8826811475989635,
+    "2022": -0.13304388208490958,
+    "2023": 0.8116187073739747,
+    "2024": 1.9841211546692814
+   },
+   "t": 3.1374669331175036,
+   "probabilita": 0.6154378405988314,
+   "sharpe": 1.783325590156698,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.2802110734863019,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "H=24": {
+   "n": 4639,
+   "netta": 0.03234376582161436,
+   "composto": 12.99515243731629,
+   "discesa_oraria": -0.5315596103374425,
+   "per_anno": {
+    "2021": 2.0477869959029484,
+    "2022": -0.2583060065833388,
+    "2023": 1.1156607899232402,
+    "2024": 1.9263227414893347
+   },
+   "t": 3.285698088878358,
+   "probabilita": 0.6894674482926975,
+   "sharpe": 1.9432001929145661,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.3515714237184082,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "finestra=576": {
+   "n": 4833,
+   "netta": 0.02129192611636217,
+   "composto": 6.203376942451042,
+   "discesa_oraria": -0.34277344045860236,
+   "per_anno": {
+    "2021": 0.9645811035985743,
+    "2022": 0.17261725658553062,
+    "2023": 0.5085355786843824,
+    "2024": 1.0727853972896115
+   },
+   "t": 4.206941374082383,
+   "probabilita": 0.903489581989769,
+   "sharpe": 2.338557115817828,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.26431816046632983,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "finestra=648": {
+   "n": 4856,
+   "netta": 0.022162304769966792,
+   "composto": 6.895948260016883,
+   "discesa_oraria": -0.3376222189209539,
+   "per_anno": {
+    "2021": 0.9934494643490956,
+    "2022": 0.1706062655971028,
+    "2023": 0.5848445846362671,
+    "2024": 1.135017990547924
+   },
+   "t": 4.389660892388263,
+   "probabilita": 0.9313985404931571,
+   "sharpe": 2.3993401424473824,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.27147707104118357,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "finestra=792": {
+   "n": 4816,
+   "netta": 0.023495416332556564,
+   "composto": 7.811151458896633,
+   "discesa_oraria": -0.32165241282498913,
+   "per_anno": {
+    "2021": 1.0933646597219329,
+    "2022": 0.09940184155284215,
+    "2023": 0.7127087330233106,
+    "2024": 1.2353617031517423
+   },
+   "t": 4.542882041676358,
+   "probabilita": 0.9597501863427939,
+   "sharpe": 2.48689432429562,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.2815645236616753,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "finestra=864": {
+   "n": 4790,
+   "netta": 0.023667192295262804,
+   "composto": 7.85056813839056,
+   "discesa_oraria": -0.32499331230873374,
+   "per_anno": {
+    "2021": 1.115782350816668,
+    "2022": 0.09492281128383118,
+    "2023": 0.7342753174652072,
+    "2024": 1.202919427083732
+   },
+   "t": 4.522419428991539,
+   "probabilita": 0.9571794834217291,
+   "sharpe": 2.492465504511564,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.2805681203228536,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "quota=0.005": {
+   "n": 4831,
+   "netta": 0.023017565252800378,
+   "composto": 0.7338984863922857,
+   "discesa_oraria": -0.08662298409922797,
+   "per_anno": {
+    "2021": 0.2006174791157782,
+    "2022": 0.032139597749685,
+    "2023": 0.1384567373979455,
+    "2024": 0.22903438723305003
+   },
+   "t": 4.502010507835136,
+   "probabilita": 0.9415528786074459,
+   "sharpe": 2.449504678570197,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.07194497447096149,
+   "compagna_criteri": {
+    "a": false,
+    "b": true,
+    "c": true,
+    "d_sharpe": false,
+    "d_discesa": false,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "quota=0.01": {
+   "n": 4831,
+   "netta": 0.023017565252800378,
+   "composto": 1.9736521616412923,
+   "discesa_oraria": -0.1708175408608371,
+   "per_anno": {
+    "2021": 0.43842135340496524,
+    "2022": 0.06459029059997867,
+    "2023": 0.2916321863457969,
+    "2024": 0.5034281754404153
+   },
+   "t": 4.505358397843715,
+   "probabilita": 0.9436785509861005,
+   "sharpe": 2.4536264924019004,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.14221595289380318,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": false,
+    "d_discesa": false,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "quota=0.016": {
+   "n": 4831,
+   "netta": 0.023017565252800378,
+   "composto": 4.602219856876357,
+   "discesa_oraria": -0.2688138612089882,
+   "per_anno": {
+    "2021": 0.7818859103415738,
+    "2022": 0.1038953576019579,
+    "2023": 0.4961207841912165,
+    "2024": 0.9036438125258297
+   },
+   "t": 4.5091532579941935,
+   "probabilita": 0.9467527397286764,
+   "sharpe": 2.4584211360076416,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.22408372555651956,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": false,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "quota=0.018": {
+   "n": 4831,
+   "netta": 0.023017565252800378,
+   "composto": 5.896412466644682,
+   "discesa_oraria": -0.3007742410811366,
+   "per_anno": {
+    "2021": 0.9124807857702326,
+    "2022": 0.11707577531079516,
+    "2023": 0.5695275249607752,
+    "2024": 1.0567171876242973
+   },
+   "t": 4.510364435761864,
+   "probabilita": 0.9477514240873394,
+   "sharpe": 2.4599824866515414,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.2507322647596335,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "quota=0.022": {
+   "n": 4831,
+   "netta": 0.023017565252800378,
+   "composto": 9.400577701538932,
+   "discesa_oraria": -0.36367826960908256,
+   "per_anno": {
+    "2021": 1.2009917090211268,
+    "2022": 0.14354089296747308,
+    "2023": 0.7244990046207882,
+    "2024": 1.3962074203602728
+   },
+   "t": 4.51270640106209,
+   "probabilita": 0.9497096538014345,
+   "sharpe": 2.4630497258127106,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.3030114619863009,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "quota=0.024": {
+   "n": 4831,
+   "netta": 0.023017565252800378,
+   "composto": 11.742161525669768,
+   "discesa_oraria": -0.39463492802437616,
+   "per_anno": {
+    "2021": 1.3600709844590386,
+    "2022": 0.1568208367729751,
+    "2023": 0.8061513985991517,
+    "2024": 1.584031397132149
+   },
+   "t": 4.513837282401194,
+   "probabilita": 0.9501824060689359,
+   "sharpe": 2.464555562144243,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.32862478894390446,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "quota=0.03": {
+   "n": 4831,
+   "netta": 0.023017565252800378,
+   "composto": 22.21409554860873,
+   "discesa_oraria": -0.48559810842537887,
+   "per_anno": {
+    "2021": 1.904311620004358,
+    "2022": 0.19682076335313536,
+    "2023": 1.068227331715478,
+    "2024": 2.229097564858913
+   },
+   "t": 4.517070100094552,
+   "probabilita": 0.9529969993710856,
+   "sharpe": 2.4689616445130644,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.40326579657642325,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "tetto=0.4": {
+   "n": 4831,
+   "netta": 0.023017565252800378,
+   "composto": 1.5387302770831215,
+   "discesa_oraria": -0.12100871978369387,
+   "per_anno": {
+    "2021": 0.47126860793074465,
+    "2022": 0.06267579582790539,
+    "2023": 0.3351259549655887,
+    "2024": 0.21619038658002565
+   },
+   "t": 4.757262638384548,
+   "probabilita": 0.9909335648105568,
+   "sharpe": 2.7476629071833583,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.1170025070632783,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": false,
+    "d_discesa": false,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "tetto=1.0": {
+   "n": 4831,
+   "netta": 0.023017565252800378,
+   "composto": 3.520007108695628,
+   "discesa_oraria": -0.28969305335319095,
+   "per_anno": {
+    "2021": 0.71716133388332,
+    "2022": 0.0759476113774229,
+    "2023": 0.5662013886906521,
+    "2024": 0.5620296981928019
+   },
+   "t": 4.513270359021658,
+   "probabilita": 0.9664476310206044,
+   "sharpe": 2.504736977577324,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.19454422475881827,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": false,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "tetto=1.5": {
+   "n": 4831,
+   "netta": 0.023017565252800378,
+   "composto": 5.870869406342524,
+   "discesa_oraria": -0.332393514150201,
+   "per_anno": {
+    "2021": 0.9640454626838837,
+    "2022": 0.107315986352708,
+    "2023": 0.6290902424711338,
+    "2024": 0.9392930690950401
+   },
+   "t": 4.552448702128198,
+   "probabilita": 0.9642706949344942,
+   "sharpe": 2.507939290221196,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.2511619231150375,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": false,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "scarto_uscita=0.0015": {
+   "n": 4831,
+   "netta": 0.021683714016564482,
+   "composto": 6.472853524868061,
+   "discesa_oraria": -0.332393514150201,
+   "per_anno": {
+    "2021": 1.0078426923770483,
+    "2022": 0.1056702405051182,
+    "2023": 0.5694976547341921,
+    "2024": 1.1447194670994922
+   },
+   "t": 4.3151587236876745,
+   "probabilita": 0.91682251012408,
+   "sharpe": 2.355727915263738,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.26180510300960025,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "scarto_uscita=0.005": {
+   "n": 4831,
+   "netta": 0.018100898902703645,
+   "composto": 4.322254123425497,
+   "discesa_oraria": -0.332393514150201,
+   "per_anno": {
+    "2021": 0.893663981857602,
+    "2022": 0.042038400028624245,
+    "2023": 0.3812826597465737,
+    "2024": 0.9526589892046773
+   },
+   "t": 3.7427917347700723,
+   "probabilita": 0.7707753376726394,
+   "sharpe": 2.043110597752537,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.2206096695605173,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": false,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "scarto_uscita=0.01": {
+   "n": 4831,
+   "netta": 0.01298259159718816,
+   "composto": 2.268506729018737,
+   "discesa_oraria": -0.332393514150201,
+   "per_anno": {
+    "2021": 0.7409931504984237,
+    "2022": -0.042932840987962795,
+    "2023": 0.14965399436926252,
+    "2024": 0.706250353304632
+   },
+   "t": 2.814473542827167,
+   "probabilita": 0.4299612308418046,
+   "sharpe": 1.528848847984703,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.1611343386304136,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": false,
+    "e": false
+   },
+   "compagna_tutti": false
+  }
+ },
+ "C": {
+  "k=3.5": {
+   "n": 23846,
+   "netta": 0.0064223874964911805,
+   "composto": 5.6681544159058665,
+   "discesa_oraria": -0.8411784945911744,
+   "per_anno": {
+    "2021": 1.637692608408356,
+    "2022": -0.7289396788855136,
+    "2023": 2.2139162319000767,
+    "2024": 1.9018901240978248
+   },
+   "t": 2.0307952747479376,
+   "probabilita": 0.12749534062508555,
+   "sharpe": 1.0265187164149834,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.3951072887532163,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "k=4.0": {
+   "n": 18171,
+   "netta": 0.008953212852162452,
+   "composto": 8.477728030949196,
+   "discesa_oraria": -0.7466062935979825,
+   "per_anno": {
+    "2021": 1.8548677242599227,
+    "2022": -0.5763181961688395,
+    "2023": 2.572965302162291,
+    "2024": 1.1930555898043629
+   },
+   "t": 2.3585322917850293,
+   "probabilita": 0.1988193207217402,
+   "sharpe": 1.1827945830966005,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.42495357661433086,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "k=4.5": {
+   "n": 14154,
+   "netta": 0.010595391749558505,
+   "composto": 7.211901661568598,
+   "discesa_oraria": -0.7111532630730435,
+   "per_anno": {
+    "2021": 1.9725867708436602,
+    "2022": -0.5284647357744444,
+    "2023": 2.362234442695175,
+    "2024": 0.7424768991049551
+   },
+   "t": 2.3814042841348892,
+   "probabilita": 0.23220048068381144,
+   "sharpe": 1.2138967861867496,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.4009644028624173,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "k=5.0": {
+   "n": 11384,
+   "netta": 0.012653535962021597,
+   "composto": 7.378568334443923,
+   "discesa_oraria": -0.6877680628735148,
+   "per_anno": {
+    "2021": 1.7015329559477386,
+    "2022": -0.4667108049061448,
+    "2023": 2.2842722279302663,
+    "2024": 0.7707514810704044
+   },
+   "t": 2.4444366266498894,
+   "probabilita": 0.29397373672315014,
+   "sharpe": 1.2985487567616405,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.38498069189158546,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "k=5.5": {
+   "n": 9427,
+   "netta": 0.014548630280793314,
+   "composto": 7.51358325392331,
+   "discesa_oraria": -0.6825434657651901,
+   "per_anno": {
+    "2021": 1.568142312240373,
+    "2022": -0.4341980182001516,
+    "2023": 2.0883950814105887,
+    "2024": 0.897125163852817
+   },
+   "t": 2.5163728936745837,
+   "probabilita": 0.3447723336734894,
+   "sharpe": 1.3731708254486674,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.36747837712053943,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "k=6.0": {
+   "n": 7898,
+   "netta": 0.01659690428314537,
+   "composto": 7.39616596797797,
+   "discesa_oraria": -0.6414953137776105,
+   "per_anno": {
+    "2021": 1.6031454586025204,
+    "2022": -0.3981211601700042,
+    "2023": 1.6695214921593005,
+    "2024": 1.0074284812352405
+   },
+   "t": 2.6504842258654793,
+   "probabilita": 0.40078214585335364,
+   "sharpe": 1.465968451233141,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.34091957136829265,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "k=7.0": {
+   "n": 5893,
+   "netta": 0.02351059444476397,
+   "composto": 9.656303497321785,
+   "discesa_oraria": -0.5893077516132016,
+   "per_anno": {
+    "2021": 2.0120874167793215,
+    "2022": -0.362846916262616,
+    "2023": 1.302970612686083,
+    "2024": 1.4110533688764941
+   },
+   "t": 2.906099851633497,
+   "probabilita": 0.5478804629193339,
+   "sharpe": 1.7144454903762327,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.3388458180919889,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "k=8.0": {
+   "n": 4639,
+   "netta": 0.03234376582161436,
+   "composto": 12.99515243731629,
+   "discesa_oraria": -0.5315596103374425,
+   "per_anno": {
+    "2021": 2.0477869959029484,
+    "2022": -0.2583060065833388,
+    "2023": 1.1156607899232402,
+    "2024": 1.9263227414893347
+   },
+   "t": 3.285698088878358,
+   "probabilita": 0.6894674482926975,
+   "sharpe": 1.9432001929145661,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.3515714237184082,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": false
+   },
+   "compagna_tutti": false
+  },
+  "H=12": {
+   "n": 12159,
+   "netta": 0.008403511232652336,
+   "composto": 4.208849090251729,
+   "discesa_oraria": -0.652719950946298,
+   "per_anno": {
+    "2021": 1.1629084563299235,
+    "2022": -0.4658417541233373,
+    "2023": 1.3085994494969442,
+    "2024": 0.9529229625940179
+   },
+   "t": 2.1602371951319936,
+   "probabilita": 0.27172863512256407,
+   "sharpe": 1.2352861965999802,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.28681291473929793,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "H=19": {
+   "n": 11623,
+   "netta": 0.009085185879789284,
+   "composto": 3.879208572300924,
+   "discesa_oraria": -0.6255925801204845,
+   "per_anno": {
+    "2021": 1.2254350036573358,
+    "2022": -0.4559066575985846,
+    "2023": 1.7154572042025755,
+    "2024": 0.4839459884163917
+   },
+   "t": 1.9896487141846948,
+   "probabilita": 0.18519031782718404,
+   "sharpe": 1.098518018425277,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.29846601571170384,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "H=22": {
+   "n": 11443,
+   "netta": 0.009608548250622871,
+   "composto": 3.4751769148588654,
+   "discesa_oraria": -0.7229648850598164,
+   "per_anno": {
+    "2021": 1.0791590989038427,
+    "2022": -0.5582929918510651,
+    "2023": 1.9517287103867793,
+    "2024": 0.650865745170141
+   },
+   "t": 1.8935126176397108,
+   "probabilita": 0.15004514174692124,
+   "sharpe": 1.0111902003373938,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.303797576135326,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "H=26": {
+   "n": 11185,
+   "netta": 0.013478696629601957,
+   "composto": 7.912646822983557,
+   "discesa_oraria": -0.6972835114925262,
+   "per_anno": {
+    "2021": 2.292447812432757,
+    "2022": -0.48815238534781824,
+    "2023": 1.89655368674671,
+    "2024": 0.8258518309295757
+   },
+   "t": 2.392614619140301,
+   "probabilita": 0.3012235784968142,
+   "sharpe": 1.3054593789863616,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.3904068985410647,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "H=29": {
+   "n": 10891,
+   "netta": 0.011662066706535168,
+   "composto": 4.651320206541757,
+   "discesa_oraria": -0.72646067136928,
+   "per_anno": {
+    "2021": 1.6305222217059359,
+    "2022": -0.5913996481161412,
+    "2023": 3.0762620102050207,
+    "2024": 0.28987347707282085
+   },
+   "t": 2.0250713670060363,
+   "probabilita": 0.17611061909404935,
+   "sharpe": 1.062670006678127,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.3338429422480682,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "H=36": {
+   "n": 10558,
+   "netta": 0.01301327674022985,
+   "composto": 6.161593679927113,
+   "discesa_oraria": -0.7560920981154964,
+   "per_anno": {
+    "2021": 1.659899749155735,
+    "2022": -0.5572875824230884,
+    "2023": 2.8013233116559895,
+    "2024": 0.5998817933792637
+   },
+   "t": 2.0513797899679145,
+   "probabilita": 0.21669112252656875,
+   "sharpe": 1.142829469372267,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.3878115151995938,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "H=48": {
+   "n": 9997,
+   "netta": 0.014606547790254618,
+   "composto": 7.091932582579448,
+   "discesa_oraria": -0.718693823727677,
+   "per_anno": {
+    "2021": 1.0264287957754585,
+    "2022": -0.4270140619197559,
+    "2023": 2.069100791667748,
+    "2024": 1.2707315413080402
+   },
+   "t": 2.147673628591097,
+   "probabilita": 0.20143859394009606,
+   "sharpe": 1.154251963176296,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.39326292055255774,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "finestra=576": {
+   "n": 11612,
+   "netta": 0.01113106049705619,
+   "composto": 5.528240663128614,
+   "discesa_oraria": -0.6926853831160267,
+   "per_anno": {
+    "2021": 1.499263301250715,
+    "2022": -0.4608184414334059,
+    "2023": 2.1939495099825947,
+    "2024": 0.5167746716935788
+   },
+   "t": 2.251631843764161,
+   "probabilita": 0.22466689164652626,
+   "sharpe": 1.176178092817683,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.3634871215223874,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "finestra=648": {
+   "n": 11506,
+   "netta": 0.01175685116550326,
+   "composto": 6.101567701563598,
+   "discesa_oraria": -0.6950175224222007,
+   "per_anno": {
+    "2021": 1.6494219616856927,
+    "2022": -0.47984292686033814,
+    "2023": 2.106266381084091,
+    "2024": 0.6589370053409531
+   },
+   "t": 2.322273558033476,
+   "probabilita": 0.24675568521181968,
+   "sharpe": 1.2169200801274183,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.3668100252024762,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "finestra=792": {
+   "n": 11393,
+   "netta": 0.013284893895175471,
+   "composto": 8.664151080409393,
+   "discesa_oraria": -0.6877198515146943,
+   "per_anno": {
+    "2021": 1.8587356720462713,
+    "2022": -0.4719884271954382,
+    "2023": 2.4330713419274956,
+    "2024": 0.8649338846158359
+   },
+   "t": 2.542448619206426,
+   "probabilita": 0.3267069240922143,
+   "sharpe": 1.3571121955342207,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.3970762179990932,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "finestra=864": {
+   "n": 11320,
+   "netta": 0.01316589707034486,
+   "composto": 8.263101834992817,
+   "discesa_oraria": -0.6880440604432247,
+   "per_anno": {
+    "2021": 1.8216737225321222,
+    "2022": -0.48951282838464727,
+    "2023": 2.5034092608853626,
+    "2024": 0.8355826256063317
+   },
+   "t": 2.5259558570250733,
+   "probabilita": 0.3145098053933907,
+   "sharpe": 1.3392142868426926,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.39084929210891417,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "quota=0.005": {
+   "n": 11384,
+   "netta": 0.012653535962021597,
+   "composto": 0.9709278187275521,
+   "discesa_oraria": -0.19448916856203835,
+   "per_anno": {
+    "2021": 0.30824800461753155,
+    "2022": -0.06477640195136491,
+    "2023": 0.3669374207792686,
+    "2024": 0.1784646210379366
+   },
+   "t": 2.6587469256078395,
+   "probabilita": 0.36349247148137553,
+   "sharpe": 1.4204267500307022,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.1146509636994324,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": false,
+    "d_discesa": false,
+    "e": true
+   },
+   "compagna_tutti": false
+  },
+  "quota=0.01": {
+   "n": 11384,
+   "netta": 0.012653535962021597,
+   "composto": 2.554944457831844,
+   "discesa_oraria": -0.3766166387062544,
+   "per_anno": {
+    "2021": 0.6879994703662122,
+    "2022": -0.16866268456848654,
+    "2023": 0.8494331121013057,
+    "2024": 0.36976041120522574
+   },
+   "t": 2.5846557945564426,
+   "probabilita": 0.33827086432093345,
+   "sharpe": 1.3780025856236582,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.21884649353738483,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "quota=0.016": {
+   "n": 11384,
+   "netta": 0.012653535962021597,
+   "composto": 5.308445389476023,
+   "discesa_oraria": -0.5730719099290771,
+   "per_anno": {
+    "2021": 1.25214651865311,
+    "2022": -0.3365556604773061,
+    "2023": 1.6228605059746037,
+    "2024": 0.6097039876802366
+   },
+   "t": 2.499182595069362,
+   "probabilita": 0.31059628839930176,
+   "sharpe": 1.3294398548036668,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.3261773354201085,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "quota=0.018": {
+   "n": 11384,
+   "netta": 0.012653535962021597,
+   "composto": 6.35203524635518,
+   "discesa_oraria": -0.6321858498326343,
+   "per_anno": {
+    "2021": 1.4691362733461175,
+    "2022": -0.40034167065594095,
+    "2023": 1.937348771865567,
+    "2024": 0.6904531302599577
+   },
+   "t": 2.4715795377889713,
+   "probabilita": 0.3021342858278215,
+   "sharpe": 1.3138436118787158,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.356948613765685,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "quota=0.022": {
+   "n": 11384,
+   "netta": 0.012653535962021597,
+   "composto": 8.308935478639599,
+   "discesa_oraria": -0.739633389487721,
+   "per_anno": {
+    "2021": 1.9498365969014246,
+    "2022": -0.5347358387283654,
+    "2023": 2.6662911711250867,
+    "2024": 0.8500160968068937
+   },
+   "t": 2.4177613973305294,
+   "probabilita": 0.28558349775830594,
+   "sharpe": 1.2835574949730681,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.4101583288629005,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "quota=0.024": {
+   "n": 11384,
+   "netta": 0.012653535962021597,
+   "composto": 9.041198051689173,
+   "discesa_oraria": -0.7876123992586338,
+   "per_anno": {
+    "2021": 2.21449202913843,
+    "2022": -0.6034159529417922,
+    "2023": 3.086197285360549,
+    "2024": 0.9276075056376725
+   },
+   "t": 2.391560087966779,
+   "probabilita": 0.2779899123740939,
+   "sharpe": 1.268871309961629,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.4323879767119543,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "quota=0.03": {
+   "n": 11384,
+   "netta": 0.012653535962021597,
+   "composto": 8.744209992193962,
+   "discesa_oraria": -0.9067822281780731,
+   "per_anno": {
+    "2021": 3.109950977294023,
+    "2022": -0.8025534739275716,
+    "2023": 4.603000537303794,
+    "2024": 1.143087147470883
+   },
+   "t": 2.3158445112847557,
+   "probabilita": 0.2568524573964276,
+   "sharpe": 1.226648530017162,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.48082209937754117,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "tetto=0.4": {
+   "n": 11384,
+   "netta": 0.012653535962021597,
+   "composto": 2.2031722617718352,
+   "discesa_oraria": -0.15983104138737303,
+   "per_anno": {
+    "2021": 0.6142445623848485,
+    "2022": 0.054332453570182127,
+    "2023": 0.5176523996543527,
+    "2024": 0.2401124714774896
+   },
+   "t": 3.462961377891968,
+   "probabilita": 0.595007356374202,
+   "sharpe": 1.750624113961829,
+   "anni_negativi": [],
+   "compagna_guadagno": 0.18866234591305941,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": false,
+    "e": true
+   },
+   "compagna_tutti": false
+  },
+  "tetto=1.0": {
+   "n": 11384,
+   "netta": 0.012653535962021597,
+   "composto": 6.067014482565215,
+   "discesa_oraria": -0.39529379558385513,
+   "per_anno": {
+    "2021": 1.3477992611602527,
+    "2022": -0.1642304810619939,
+    "2023": 1.602251586195592,
+    "2024": 0.38400994139612754
+   },
+   "t": 2.9899408341601763,
+   "probabilita": 0.44834671903671885,
+   "sharpe": 1.5587700182518813,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.324127771718711,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "tetto=1.5": {
+   "n": 11384,
+   "netta": 0.012653535962021597,
+   "composto": 7.879015069716358,
+   "discesa_oraria": -0.5540459142414469,
+   "per_anno": {
+    "2021": 1.4651994759534346,
+    "2022": -0.2923479153190325,
+    "2023": 2.2577328026086096,
+    "2024": 0.5623469182758554
+   },
+   "t": 2.747825665879218,
+   "probabilita": 0.3742093985175432,
+   "sharpe": 1.44080592756887,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.37687310979302335,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "scarto_uscita=0.0015": {
+   "n": 11384,
+   "netta": 0.01133272774616372,
+   "composto": 5.2009804074318255,
+   "discesa_oraria": -0.698205646455517,
+   "per_anno": {
+    "2021": 1.5831471872965635,
+    "2022": -0.5033790059602201,
+    "2023": 1.9356302724068395,
+    "2024": 0.6465873471962784
+   },
+   "t": 2.1967211606489836,
+   "probabilita": 0.21615707833453424,
+   "sharpe": 1.1576259716853656,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.34627212398021356,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "scarto_uscita=0.005": {
+   "n": 11384,
+   "netta": 0.007785565068809351,
+   "composto": 1.7557991643866258,
+   "discesa_oraria": -0.7333897049273916,
+   "per_anno": {
+    "2021": 1.2896512799326225,
+    "2022": -0.5901341116419583,
+    "2023": 1.16928871213694,
+    "2024": 0.35368959096342145
+   },
+   "t": 1.505713929649863,
+   "probabilita": 0.06716610436609505,
+   "sharpe": 0.7766583853027167,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.24190372816006267,
+   "compagna_criteri": {
+    "a": true,
+    "b": true,
+    "c": true,
+    "d_sharpe": true,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": true
+  },
+  "scarto_uscita=0.01": {
+   "n": 11384,
+   "netta": 0.002718189815445965,
+   "composto": -0.14087395941504133,
+   "discesa_oraria": -0.8078631301482069,
+   "per_anno": {
+    "2021": 0.9256726609695201,
+    "2022": -0.6890282514756255,
+    "2023": 0.4044040989011817,
+    "2024": 0.021554154410734938
+   },
+   "t": 0.4640152466192688,
+   "probabilita": 0.0035178380871605714,
+   "sharpe": 0.23240417000663025,
+   "anni_negativi": [
+    2022
+   ],
+   "compagna_guadagno": 0.09192295828304697,
+   "compagna_criteri": {
+    "a": false,
+    "b": true,
+    "c": true,
+    "d_sharpe": false,
+    "d_discesa": true,
+    "e": true
+   },
+   "compagna_tutti": false
+  }
+ }
+}

@@ -1,7 +1,7 @@
 # Errori ricorrenti di questo repo (catalogo dell'auditor)
 
 Ogni voce: cosa succede, dove è stato trovato, come cercarlo. La lista cresce e non si accorcia; oltre le 300 righe si
-raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 26 dicembre 2026 (prova 302: aggiunte a 14, 16, 57, 58, 72; nuove 81, 82; tolte alcune righe vuote fra le voci, nessun errore tolto).
+raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 27 dicembre 2026 (prova 305: aggiunte a 45, 57, 72; nuove 83-85; prova 302: aggiunte a 14, 16, 57, 58, 72; nuove 81, 82; tolte alcune righe vuote fra le voci, nessun errore tolto).
 
 ## Dati
 
@@ -48,7 +48,8 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 26 dicembre
     stessi stop). Cercare: `rapporti_orari(...)[1]["coppie"]` e il terzo numero di `spese_a_limite` diversi da zero; dirlo accanto a ogni rifacimento.
     282: nei giorni letti al minuto queste monete valgono solo il movimento del giorno (`A = 1`, scarto di fine giorno fino al 75%, BTTUSDT); col livello dalla chiusura del giorno prima C prende uno stop in più (+2.550% → +2.340%).
     **Chiusa per F5 il 24 dicembre** (P60: 252 file del 2021-2024 su 16 monete di F5; 77 monete-settimana → 0): finale di F5 −0,08%, fino a 5 punti in un giorno; le basi salvate prima non tornano identiche.
-    Controllo giusto: identità leggendo solo i file con data di prima (`... prima`).
+    Controllo giusto: identità leggendo solo i file con data di prima (`... prima`). 305: i minuti in casa partono dal giugno 2025; per il 2021-2024 file giornalieri pubblici
+    in cartella temporanea (`prova305_scarica_2026-12-27.py`, 22.187 file in 8 minuti).
 76. **File dei metrics dell'archivio non in ordine di tempo** (prova 185, 16 dic 2026): nel 2024 l'86% dei file giornalieri dei lunedì non è in ordine
     e nel 45% la prima riga non è delle 00:00 (mediana 01:00, fino alle 22:20); nel 2021-2023 tutti in ordine. `centottantacinquesima._un_giorno` (`:83`)
     prende `iloc[0]` come «valore delle 00:00»: sguardo nel futuro su 1/7 della media del lunedì (là non gonfia: senza il lunedì B +252,2% contro +246,8%).
@@ -110,6 +111,13 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 26 dicembre
     lascia il pronti scoperto. Cercare: strategie con due gambe su portafogli diversi; misura `audits/repro/prova161_2026-11-15.py limiti_bot`. Da misurare anche la quota del guadagno dal tasso di
     base del funding (0,01% ogni 8 ore, fissato dalla borsa): 161 il 29-30%, senza il 2022 diventa negativo (`... tasso_base`). 211 A: 27-31%, senza il 2022 −0,34%, dal 2022 +2,6%
     (`prova211_2026-12-13.py tasso_base`).
+83. **Ordini limite fermi giudicati con le candele orarie** (305, 27 dic 2026): il minimo orario ritrova tutti gli eseguiti, ma l'uscita «alla chiusura di t+H» dura fino a un'ora in più ed è generosa (OA-B +748% → +677%, 2021
+    +105% → +87%). Rifare al minuto: uscita H ore dopo l'esecuzione, ordine in ritardo di 1/5/10 minuti con le due ipotesi (a mercato se è già sotto, rifiutato), prezzo un minuto dopo (se è già tornato sopra il livello
+    il guadagno sta in una coda di un istante), passaggi 0,5/1/2%, ore affollate perse intere (`prova305_2026-12-27.py minuto riempie`).
+84. **Discesa «ufficiale» alle chiusure orarie e stop del conto non modellato in una strategia nuova** (305): OA-B −33,2% alle chiusure, −50,4% al minuto (19 maggio 2021); con lo stop −35% del conto vero +748% → +258%, OA-C +738% → +155%
+    (8 stop). Cercare regole «nessuno stop» per strategie destinate a un conto con lo stop; rifare con tutte le posizioni aperte minuto per minuto (`... discesa stop`). Anche «F5 intera + variante intera»: a leva 5 il margine non basta.
+85. **Filtro dei prezzi di Binance per ordini lontani** (305): `PERCENT_PRICE` ha un limite in basso fra 0,60 e 0,97 del mark (0,85 su 392 monete, `www.binance.com/fapi/v1/exchangeInfo`); per quanto si sa vale solo per le vendite, da
+    verificare con un ordine sul demo. Se valesse per gli acquisti: 36% degli ordini a 8 scarti rifiutati, probabilità 0,95 → 0,74 (`... extra`). `filtri_conto_vero.json` non lo contiene. Cercare ordini limite oltre il 5% dal prezzo.
 65. **Conto «per unità di nozionale» ricomposto ogni settimana = ritocco del margine non scritto e non costato** (prova 211, 13 dic 2026): con due gambe (pronti e perpetuo venduto, capitale 1,5 ×
     nozionale) `rs - rp + funding` diviso il capitale e composto presuppone di spostare ogni lunedì il guadagno del pronti nel conto dei future e rifare quantità e pesi (giro a pronti circa 3 volte il
     capitale l'anno), mentre le regole dicono «posizione tenuta»: tenuta davvero è liquidata l'8 febbraio 2021; con il ritocco costato 10,1% → 9,6%. Cercare: prove coperte o a leva con serie
@@ -122,7 +130,7 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 26 dicembre
     sotto il minimo»; con i filtri veri a 280 USDT 1,40-1,57 (81-84% del suo Sharpe; G1 nella 148 il 96%), 2026 fra −5% e +1% l'anno, discesa −32/−33%; a 1.000 USDT
     regge. Le variazioni saltate (61% contro 90%) non dicono l'effetto. Cercare decisioni sotto i 1.000 USDT senza una prova a capitale dichiarato. 204: la parte
     piccola di una miscela (20% di 1.000, esposizione 26%) ha il 67% degli ordini e il 79% delle posizioni sotto i minimi (a 3.000 27% e 37%; `prova204_... minimi`);
-    207 A (200 USDT) 56% e 20%. 239: un conto solo da 1.000 con F5 e G11 salta l'1,1% del valore (F5 da sola a 500 il 4,4%): misurare la miscela sul conto unico.
+    207 A (200 USDT) 56% e 20%. 305: 20% di 1.000 USDT in ordini dal 2% = 4 USDT, **0%** ammessi (serve almeno 1.250; `prova305_... extra3`). 239: un conto solo da 1.000 con F5 e G11 salta l'1,1% del valore (F5 da sola a 500 il 4,4%): misurare la miscela sul conto unico.
 53. **Il capitale del conto vero simulato in un modo solo** (G1 a 250 USDT): oltre 600 USDT il conto vero non manda ordini (`conto_vero.py:127,811`) fino a
     un capitale nuovo, che chiude e riapre (`demo_binance.parti_da_zero`): riduzione senza chiusura 1,75, come il bot 1,91, fisso 250 1,86, composto 1,95,
     fissi 200-400 fra 1,56 e 1,88. Dare sempre fissa, tetto come il bot e composta; sotto 0,15 è rumore (`g1_conto_vero_250_2026-11-28.py conto rumore`).
@@ -186,7 +194,8 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 26 dicembre
 72. **Scelta fra molte candidate con criteri che passa anche la versione banale** (224 per G1, 15 dic 2026): G1 + 20% Bitcoin con lo stesso interruttore della 207 A (quota della 205 B) passa tutti e
     cinque i criteri (1,961; 207 A 1,992); l'8% di 200 scelte a caso con la stessa banda e lo stesso interruttore passa tutto. Il criterio delle **settimane della compagna mescolate** misura solo la
     correlazione con la base: con correlazione negativa passa (224), con una compagna correlata positivamente manca per costruzione (239: 0,74 → −0,006 mescolata, il «caso» guadagna +0,83 di sola
-    diversificazione; manca anche F5 spostata di 26 settimane). Al suo posto il ricampionamento a blocchi accoppiato del guadagno (239: ≤ 0 nel 25-30%). Cercare scelte di compagne o miscele; rifarle
+    diversificazione; manca anche F5 spostata di 26 settimane). 305: boccia OA-B (correlazione 0,02, 40° percentile) che nel ricampionamento non va mai sotto F5; con 200 mescolamenti il
+    percentile è impreciso (OA-C «di poco», con 50.000 99,2°). Al suo posto il ricampionamento a blocchi accoppiato del guadagno (239: ≤ 0 nel 25-30%). Cercare scelte di compagne o miscele; rifarle
     con la banale con lo stesso filtro e con scelte a caso (`prova207a_2026-12-15.py banale caso_scelta`; `prova239_2026-12-17.py caso`). Esempio che la passa (278 F5 T1_s): togliendo a caso lo stesso
     numero di monete per lato, 40 estrazioni, chiuso in mediana +131% (massimo +567%) contro +3.414%; filtro rovesciato +144% (`prova278_2026-12-19.py caso`). 302: **un lato per volta** (comprato 0
     estrazioni su 400 sopra il vero, venduto 54-67%: `prova302_... caso`); unendo due libri sommare i lati, mai `where(C > 0, C, altro)`, che rimette le monete tolte.
