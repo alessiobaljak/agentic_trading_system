@@ -1,14 +1,14 @@
 # La misura della voce 14 di G1
 
-Regole: `VOCE14_REGOLE.md`, punti 6-9. Script: `research/programma7/misure_g1/voce14_misura.py`. Generato il 2026-12-26T04:24:41+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (impronte dei file in `misura.json`).
+Regole: `VOCE14_REGOLE.md`, punti 6-9. Script: `research/programma7/misure_g1/voce14_misura.py`. Generato il 2026-12-27T04:24:36+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (impronte dei file in `misura.json`).
 
-**Esito: IN CORSO.** Mattine lette 33; mattine con almeno un «sì» e misura completa 13; «sì» con la misura completa 15. Media delle differenze (sì meno le altre) -0.81 punti, t -1.25, soglia del t di oggi 2.23 (f = 0.75; da 10 mattine con un «sì» e 10 «sì»). Prima di 20 mattine e 20 «sì» non si dice mai «non serve».
+**Esito: IN CORSO.** Mattine lette 34; mattine con almeno un «sì» e misura completa 14; «sì» con la misura completa 17. Media delle differenze (sì meno le altre) -0.62 punti, t -0.97, soglia del t di oggi 2.13 (f = 0.85; da 10 mattine con un «sì» e 10 «sì»). Prima di 20 mattine e 20 «sì» non si dice mai «non serve».
 
-«Sì» salite più del 10%: 0 su 15. Fiammate sopra il 10% fra le «no» delle stesse mattine (mancate): 27. Effetto sul conto di G1 delle monete «sì» (somma peso × rendimento, in punti del conto; negativo = perdita per G1): +1.17 punti.
+«Sì» salite più del 10%: 0 su 17. Fiammate sopra il 10% fra le «no» delle stesse mattine (mancate): 28. Effetto sul conto di G1 delle monete «sì» (somma peso × rendimento, in punti del conto; negativo = perdita per G1): +0.72 punti.
 
-Secondo orizzonte, solo descrittivo (24 ore dalla stessa ora): media delle differenze 0.54 punti su 13 mattine.
+Secondo orizzonte, solo descrittivo (24 ore dalla stessa ora): media delle differenze 0.60 punti su 14 mattine.
 
-Mattine con un «sì» scritto ma non misurabili (orizzonte non finito): 2026-12-24, 2026-12-25, 2026-12-26.
+Mattine con un «sì» scritto ma non misurabili (orizzonte non finito): 2026-12-25, 2026-12-26.
 
 ## Ogni mattina con almeno un «sì»
 
@@ -29,7 +29,7 @@ Rendimenti dalla partenza (prima ora intera dopo il commit) all'apertura delle 0
 | 2026-12-13 | HYPE (-12.76%, +0.75%) | +0.75% | -1.23% | +1.99 | 0 | - | -0.10 | +0.76 |
 | 2026-12-16 | HYPE (-14.42%, -0.13%) | -0.13% | +0.47% | -0.61 | 0 | AGT | +0.02 | +2.17 |
 | 2026-12-17 | ZRO (-8.33%, -1.10%) | -1.10% | +3.09% | -4.19 | 0 | SKY, INIT, AKE, RIVER | +0.09 | -3.76 |
-| 2026-12-24 | n/c | | | | | | | |
+| 2026-12-24 | ASTER (-10.69%, +1.19%); VVV (-8.09%, +4.08%) | +2.64% | +0.70% | +1.94 | 0 | LIT | -0.46 | +1.40 |
 | 2026-12-25 | n/c | | | | | | | |
 | 2026-12-26 | n/c | | | | | | | |
 
