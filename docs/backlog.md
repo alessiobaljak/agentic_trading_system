@@ -1395,3 +1395,10 @@ Oggi non si vede (`research/miglioramenti/misure_f5/affollamento.md`, ogni luned
 ### P65 — Il caricatore orario legge le ore di prima del rilancio (27 dicembre 2026, verifica della prova 305)
 
 Per BNXUSDT `esecuzione.ore_di` restituisce anche 7.221 ore di prima del rilancio (la colonna vecchia `_prima_del_` è tagliata giusta, quella nuova no). Nella 305 l'effetto è zero e il codice della prova le toglie. **Da fare** insieme a P60 (serie base da rifare): tagliare la colonna nuova dal giorno del rilancio, con un test, e contare quali prove orarie ne sono toccate.
+
+### P66 — Prova 305, gli ordini veri sul demo (27 dicembre 2026)
+
+La strategia degli ordini d'acquisto in attesa sotto il prezzo ha PASS tecnico (`audits/reports/2026-12-27-PROVA_305.md`) e gira in ombra dal 28 dicembre (`research/programma7/OMBRA_305.md`). **Non fatto**: codice nel bot che tenga fino a 100 ordini limite rinnovati ogni ora. Serve a misurare quello che l'ombra
+non vede: ordini a −10% e −20% accettati, secondi per rinnovarli, rifiuti nelle ore di crollo, margine tenuto, prezzo d'uscita. **Condizioni**: un conto demo a parte (sullo stesso conto un acquisto ridurrebbe le vendite di F5), revisione del percorso degli ordini, ok del proprietario per il riavvio. **Da decidere prima
+dei soldi veri**: lo stop (al −35% la strategia fa +258% invece di +677% nel 2021-2024 e si ferma due volte), il capitale (80/20 con F5 da 1.250 USDT in su), il criterio delle settimane mescolate (OA-B non lo passa accanto a F5), e che con F5 con la tendenza come base nessuna variante passa. Le idee del programma 5
+non stanno nel mazzo dell'esame: contandole la probabilità di OA-B scende da 0,95 a 0,92 (due esplorazioni) o 0,80 (tutte le celle).

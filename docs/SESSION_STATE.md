@@ -3,6 +3,12 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## 27 dicembre 2026, 10:00 UTC: una strategia nuova passa la revisione (prova 305)
+* **Ordini d'acquisto in attesa molto sotto il prezzo**: PASS tecnico da sola (8 scarti, 4 ore) e accanto a F5 (5 scarti, 24 ore, 80/20). **In ombra dal 28 dicembre**: ogni mattina `python3 -m research.programma7.ombra_305` (circa tre giorni di ritardo), numeri in `research/programma7/OMBRA_305_NUMERI.md`, nel riepilogo
+  del lunedì. Passo dopo: ordini veri su un conto demo a parte (backlog P66), solo con l'ok del proprietario.
+* Domanda del proprietario «e se altri fanno la stessa cosa?»: `misure_f5/affollamento.md`, gira il lunedì dentro `folla_avanti` con un allarme. Capitale massimo: `misure_f5/capitale_massimo.md`.
+* Il progetto in corso non cambia: raccogliere e confrontare F5, le versioni con la tendenza, G1, G11 e i due demo (sotto).
+
 ## 25 dicembre 2026, 18:40 UTC: niente data per il conto vero, più dati
 * **Decisione del proprietario**: il 4 gennaio non è più la data; il conto vero resta spento finché lo dice lui. Il progetto in corso: **raccogliere e confrontare** F5, F5 con la tendenza (senza tetto, 30%, 50%), G1, G11 e i due demo; ogni
   lunedì il riepilogo con lo stesso giorno di partenza (21 dicembre), detto chiaro anche quando le settimane sono poche.
