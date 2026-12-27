@@ -45,3 +45,19 @@ def test_lo_stato_ha_le_sezioni_nuove():
     sorgente = inspect.getsource(s.build)
     assert "sezione_paper_tendenza(fb)" in sorgente and "sezione_secondo_demo(fb)" in sorgente
     assert {r for r, _ in s.PAPER_TENDENZA} == {"/paper_g1t", "/paper_g1tm", "/paper_f5t", "/paper_f5tc", "/paper_f5tb"}
+
+
+def test_i_conti_paper_come_il_demo_e_le_letture_pubbliche_del_mercato_demo():
+    from types import SimpleNamespace
+    visti = []
+
+    def http(url, params=None, timeout=None):
+        visti.append(url)
+        assert url.startswith("https://demo-fapi.binance.com/fapi/v1/") and "signature" not in (params or {})
+        d = {"symbols": [1, 2]} if "exchangeInfo" in url else [{"fundingTime": 1}, {"fundingTime": 2}]
+        return SimpleNamespace(status_code=200, json=lambda: d)
+    fb = _Fb({"/paper_come_demo/g1/stato": {"stato": "acceso", "equity": 1003.2, "rendimento": 0.0032, "long": 3, "short": 2, "aggiornato": 1_800_000_000}})
+    t = "\n".join(s.sezione_paper_come_demo(fb, http))
+    assert len(visti) == 5 and "regole: 2 voci" in t and "in 2 ore diverse" in t
+    t = "\n".join(s.sezione_paper_come_demo(fb, lambda *a, **k: SimpleNamespace(status_code=451, json=lambda: {})))
+    assert "regole: NON LETTO (HTTP 451)" in t and "prezzi mark" not in t

@@ -112,6 +112,10 @@ def build() -> str:
     lines += sezione_paper_eventi(fb)
     lines += sezione_demo_binance(fb)
     lines += sezione_secondo_demo(fb)
+    try:
+        lines += sezione_paper_come_demo(fb)
+    except Exception as exc:  # noqa: BLE001
+        lines += [f"## Conti paper come il demo: non letti ({type(exc).__name__})", ""]
     lines += sezione_demo_contro_paper(fb)
     lines += sezione_conto_vero(fb)
     # un solo cliente di sola lettura del demo per le due sezioni che leggono Binance (revisione del 14 novembre 2026, problema 84): il
@@ -762,6 +766,54 @@ def sezione_secondo_demo(fb) -> list:
     accesi = sorted(k for k, v in allarmi.items() if v)
     righe.append(f"- allarmi accesi: {', '.join(accesi) if accesi else 'nessuno'}")
     return righe + [""]
+
+
+def righe_mercato_demo(http=None, now: float | None = None) -> list:
+    """Le letture pubbliche di demo-fapi che servono ai conti paper come il demo (27 dicembre 2026): quante voci e in quanto tempo. Senza
+    chiave, solo lettura. Dai computer di GitHub Binance risponde 451 (posizione vietata): conta la risposta della macchina."""
+    import requests
+    chiedi, ms = http or requests.get, int((now or time.time()) * 1000)
+    prove = (("regole", "exchangeInfo", {}, "symbols"), ("prezzi mark", "premiumIndex", {}, None), ("miglior prezzo", "ticker/bookTicker", {}, None),
+             ("candele a 1 minuto di BTCUSDT, 30 minuti", "klines", {"symbol": "BTCUSDT", "interval": "1m", "startTime": ms - 1800_000, "endTime": ms}, None),
+             ("funding delle ultime 9 ore, tutte le monete", "fundingRate", {"startTime": ms - 9 * 3600_000, "endTime": ms, "limit": 1000}, None))
+    out = []
+    for nome, percorso, parametri, chiave in prove:
+        t = time.time()
+        try:
+            r = chiedi(f"https://demo-fapi.binance.com/fapi/v1/{percorso}", params=parametri, timeout=8)
+            d = r.json() if r.status_code == 200 else None
+            d = d.get(chiave) if chiave and isinstance(d, dict) else d
+            if not isinstance(d, list):
+                out.append(f"{nome}: NON LETTO (HTTP {r.status_code})")
+                break
+            ore = f" in {len({x.get('fundingTime') for x in d})} ore diverse" if percorso == "fundingRate" else ""
+            out.append(f"{nome}: {len(d)} voci{ore}, {time.time() - t:.1f} s")
+        except Exception as exc:  # noqa: BLE001
+            out.append(f"{nome}: NON LETTO ({type(exc).__name__})")
+            break
+    return out
+
+
+def sezione_paper_come_demo(fb, http=None) -> list:
+    """I conti paper da 1.000 USDT con lo stesso codice dei demo (`bot/portafoglio/paper_come_demo.py`, 27 dicembre 2026), e se il mercato demo si legge."""
+    out = ["## Conti paper come il demo (1.000 USDT, stesso codice dei demo, nessun ordine vero)"]
+    try:
+        from bot.portafoglio.paper_come_demo import RAMO, STRATEGIE
+    except ImportError:
+        RAMO, STRATEGIE = "", {}
+    for n, (nome, *_) in STRATEGIE.items():
+        st, err = fb.get_rtdb(f"/{RAMO}/{n}/stato") or {}, fb.get_rtdb(f"/{RAMO}/{n}/errore") or {}
+        if not st:
+            out.append(f"- {nome}: non ancora partito")
+            continue
+        if st.get("equity") is None:
+            out.append(f"- {nome}: {str(st.get('stato'))[:120]}")
+            continue
+        out.append(f"- {nome}: {st.get('stato')}, equity {float(st['equity']):,.2f} ({float(st.get('rendimento') or 0):+.2%}), {st.get('long', 0)} long e "
+                   f"{st.get('short', 0)} short, ordini limite eseguiti {st.get('limite_eseguiti', 0)} su {st.get('limite_totali', 0)}, aggiornato {_ts(st.get('aggiornato'))}")
+        if err.get("ora") and time.time() - float(err["ora"]) < 86400:
+            out.append(f"  - errore del {_ts(err['ora'])}: {str(err.get('testo'))[:160]}")
+    return out + ["- mercato demo, letture pubbliche: " + "; ".join(righe_mercato_demo(http)), ""]
 
 
 def sezione_demo_binance(fb) -> list:
