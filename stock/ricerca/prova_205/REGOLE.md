@@ -5,7 +5,7 @@
 ## Conto
 Serie nette giornaliere già salvate delle tre strategie nel 2025-2026 (`prova_118/riportato.py` dice quali file). Nei giorni dentro:
 * **debito**: 2 × rendimento netto − 6,75% l'anno sui giorni di calendario;
-* **SSO**: rendimento di SSO (Alpaca, con le distribuzioni), con 0,02% per lato all'entrata e all'uscita e la tassa SEC in vendita.
+* **SSO**: rendimento di SSO (Yahoo, con le distribuzioni; file già scaricato per l'apertura registrata della 121), con 0,02% per lato all'entrata e all'uscita e la tassa SEC in vendita.
 Fuori: zero in tutti e due. Si riporta anche il costo implicito di SSO (2 × SPY − SSO) in percentuale l'anno, il tasso dei buoni a 3 mesi, e quanto costerebbe oggi.
 
 ## Lettura

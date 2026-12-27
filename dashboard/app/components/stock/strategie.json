@@ -10387,6 +10387,45 @@
     "dal": null,
     "al": null
    }
+  },
+  {
+   "numero": 205,
+   "nome": "Misura: nel demo la leva col debito o con un fondo già a leva (SSO)",
+   "esito": "no",
+   "perche": "misura (il fondo a leva costa meno: da 2 a 3,6 punti l'anno in più nel 2016-2024)",
+   "motivi": [],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "già visto (da 0,7 a 1 punto in più)",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
   }
  ]
 }

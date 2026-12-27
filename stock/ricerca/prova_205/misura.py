@@ -1,14 +1,14 @@
 """Misura 205 (REGOLE.md): leva 2 col debito o con SSO sulle strategie del demo. Uso: python3 -m stock.ricerca.prova_205.misura"""
 from pathlib import Path
 import numpy as np, pandas as pd
-from stock.ricerca import dati_comuni as dc
 from stock.ricerca.prova_194.prova import ann, dis
 QUI = Path(__file__).parent; RIC = QUI.parent; RIS = QUI / "risultati"; SEC = 2.06e-5
 CHIUSE = {"20": ("prova_020/risultati/chiuso_serie_CAL_vigilia_di_festa_SPY_lungo_completa.csv", "netto"), "50": ("prova_050/risultati/chiuso_2025_2026_giornaliero.csv", "netto"), "96": ("prova_096/risultati/chiuso_2025_2026_giornaliero.csv", "netto")}
 
 
-def chiusure(s, da, a):
-    d = dc.barre_alpaca(s, "1Day", da, a); d.index = pd.DatetimeIndex(d.index).tz_localize(None).normalize(); return d.Close.astype(float).pct_change()
+def chiusure(f):
+    """File gia' in casa, scaricati per aperture registrate (SPY: tutte; SSO: prova 121): qui non si apre niente di nuovo."""
+    d = pd.read_csv(f, index_col=0, parse_dates=True); d.index = pd.DatetimeIndex(pd.to_datetime(d.index)).tz_localize(None).normalize(); return d.AdjClose.astype(float).pct_change()
 
 
 def due(b, spy, sso):
@@ -18,7 +18,7 @@ def due(b, spy, sso):
 
 
 def main():
-    x = pd.read_csv(RIC / "prova_121/risultati/serie_giornaliere.csv.gz", parse_dates=["Date"]).set_index("Date"); sp, ss = chiusure("SPY", "2024-12-20", "2026-12-24"), chiusure("SSO", "2024-12-20", "2026-12-24"); R = {}
+    x = pd.read_csv(RIC / "prova_121/risultati/serie_giornaliere.csv.gz", parse_dates=["Date"]).set_index("Date"); sp, ss = chiusure(RIC / "dati/chiuso_yahoo_SPY.csv"), chiusure(RIC / "prova_121/dati_chiuso/yahoo_SSO_2026-12-11.csv"); R = {}
     riga = lambda s: {"annuo": ann(s), "discesa": dis(s)}
     for k, (f, col) in CHIUSE.items():
         R["2016-2024", k, "debito"], R["2016-2024", k, "SSO"] = riga(x[f"{k}_leva2"].fillna(0)), riga(x[f"{k}_V5"].fillna(0))

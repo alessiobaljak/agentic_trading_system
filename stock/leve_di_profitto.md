@@ -566,3 +566,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 ## 27 dicembre 2026, prova 203: scegliere le strategie solo dal passato
 * **Non passa** (2,9% contro 17,1% l'anno, 2019-2024). Le classifiche non sono rumore puro: chi era in alto resta in alto più del caso (legame sui posti fra passato e anno dopo 0,62, 0,48, 0,61, 0,12, 0,62, 0,63), e le 10 scelte ogni gennaio hanno battuto tutte le 200 miscele a caso. Ma sono strategie che rischiano poco: per farle rendere quanto lo SPY servirebbe una leva molto sopra 2, e il debito al 6,75% ne mangia il guadagno.
 * **Lezione che chiude una strada**: con un debito al 6,75% «tante fonti piccole messe insieme» non può battere lo SPY, qualunque sia la scelta. Restano due direzioni: fonti con un guadagno grande sul capitale che usano (la notte alle aste) o una leva che costi meno (futures piccoli sull'indice, fondi con la leva dentro), che oggi Alpaca non offre per i futures.
+
+## 27 dicembre 2026, giro delle 14:43: una leva che costa meno
+* **205 (misura)**: nelle tre parti del demo che comprano lo SPY a leva 2, il fondo SSO al posto del debito al 6,75% rende 2,1-3,6 punti l'anno in più nel 2016-2024 e 0,7-1,0 nel 2025-2026, con discesa minore. Da proporre con la prossima modifica del demo.
+* Scout non chiamato: due giri già fatti oggi, il secondo senza idee.

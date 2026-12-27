@@ -222,6 +222,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 202 | Misura: la strategia di notte con le spese di un altro intermediario (Interactive Brokers) | no | misura (regge solo con circa 50.000 $ o più) | già visto |
 | 203 | Ogni gennaio le strategie andate meglio fino a quel giorno, messe insieme | no | E (2,9% contro 17,1% l'anno nel 2019-2024: rischiano poco e rendono poco, e alzarle con il debito costa troppo) | non aperto |
 | 204 | Titoli di Stato oppure oro sopra lo SPY, scelti da come si muovono con la borsa | no | E (9,6% contro 10,6% l'anno nel 2006-2024: il costo del debito mangia il guadagno) | non aperto |
+| 205 | Misura: nel demo la leva col debito o con un fondo già a leva (SSO) | no | misura (il fondo a leva costa meno: da 2 a 3,6 punti l'anno in più nel 2016-2024) | già visto (da 0,7 a 1 punto in più) |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
