@@ -61,3 +61,11 @@ Con 1.000 USDT ogni ordine vale 50 USDT da sola e 10 USDT all'80/20 (i minimi di
 
 ## 10. Consegna
 `trecentoseiesima.py`, `RISULTATI_TRECENTOSEIESIMA.md`, `risultati_trecentoseiesima/`, `research/trials/trecentoseiesima.csv`. A schermo al massimo 20 righe. Prima del calcolo la verifica di strategy-researcher chiude le ambiguità. Il codice scaricato e i file stanno in cartelle separate.
+
+## Chiuso prima del calcolo (27 dicembre 2026; verifica in `verifica_trecentoseiesima.md`, nessun rendimento guardato)
+* **Cancello 0 passato**, minuti presenti al 100%: AS-A 10.013 scatti in 1.288 giorni (508 saltati a conto pieno), AS-B 2.341 in 801 (70), AS-C 8.088 in 1.259 (744); almeno 164 giorni in ogni anno.
+* **Ore a caso, corretto**: uscita alla chiusura dell'ora t'+H-1, cioè **H ore esatte**, come l'operazione vera (il testo di sopra ne dava una in più).
+* **Contro Bitcoin, corretto**: il rendimento di BTCUSDT si misura **sugli stessi minuti** dell'operazione (chiusura del minuto dello scatto → chiusura del minuto d'uscita), non sulle ore t e t+H; si scaricano i minuti di BTCUSDT per i giorni che servono.
+* Ordine solo se c'è la chiusura dell'ora prima; tolto Bitcoin restano 99 monete; se manca il minuto 1 vale il primo minuto che c'è. Moneta libera dall'ora t+H+1; il posto fra i 40 resta occupato fino al minuto d'uscita compreso.
+* Funding pagato nelle ore da t+1 a t+H; conto valutato come nella 305; uscita senza minuto: l'ultima chiusura disponibile (1 caso).
+* Stop del conto: chiude a quella chiusura oraria con i costi a mercato, riparte il lunedì dopo e il massimo riparte da lì. Compagna: i cinque criteri, 10.000 giri, seme 306, stesse date della base F5.
