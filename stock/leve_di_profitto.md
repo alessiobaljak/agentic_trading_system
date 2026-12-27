@@ -552,3 +552,13 @@ Soglie per scrivere le regole: guadagno lordo a operazione almeno 3 volte le spe
 * **In coda**: Bitcoin col fondo a pronti contro il fondo a scadenze (storia corta, resa sotto il 10% che serve); vendite di dicembre sui privilegiati (8 casi soli); fondi chiusi dopo un aumento di capitale (nessuna prova di recupero, date da estrarre); titoli nella lista delle consegne mancate prima del riacquisto obbligatorio (perché debole). Scartata perché già fatta: gennaio dei fondi chiusi comunali (versione 5 della 136).
 * **202 (misura)**: su Interactive Brokers la notte con 10 titoli per lato regge solo da circa 50.000 $ (`ricerca/prova_202/RISULTATI.md`).
 
+
+## 27 dicembre 2026, secondo giro dello scout: nessuna regola nuova (204 non scritta)
+Cercato fra fondi quotati grandi con pochi ordini e protezioni a basso costo: nessuna idea arriva a una probabilità di passare di 0,10 (stime, non misure; nessun rendimento calcolato).
+In ordine, se si riapre:
+1. Fondo che vende volatilità (SVXY) al posto di parte dello SPY a pari rischio, già in coda: +2 punti, 0,08 (Dew-Becker e Giglio 2025: il premio è quasi sparito).
+2. Titoli di Stato oppure oro sopra lo SPY, scelti dal segno del legame recente fra azioni e obbligazioni: +1,5 punti, 0,06; il debito al 6,75% mangia quasi tutto (https://www.imf.org/en/blogs/articles/2026/02/18/stock-bond-diversification-offers-less-protection-from-market-selloffs).
+3. Ribilancio annuale di gennaio degli indici di materie prime, fondi su una sola materia: meno di 1 punto, 0,04; lo studio trovato non vede effetto sui prezzi (Yan, Irwin e Sanders 2016, https://farmdoc.illinois.edu/assets/meetings/nccc134/conf_2016/pdf/Yan_Irwin_Sanders_NCCC-134_2016.pdf; visto solo il riassunto).
+4. Ribilanciamento di fine mese fra SPY e TLT: già fatto (45, 146), non si ripropone.
+5. Protezioni con opzioni (put, collare) e fondi di tendenza: già dentro 50, 61, 73, 141; la nota di Goldman Sachs di gennaio 2026 dice che una protezione senza guadagno proprio aggiunge poco (https://am.gs.com/en-us/institutions/insights/article/2026/finding-true-value-tail-risk-hedging).
+Video: due ricerche su youtube.com, nessuna regola completa.
