@@ -220,6 +220,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 200 | Azioni privilegiate da 25 $ comprate a fine mese dal fondo che deve vendere | no | E (fermata ai conteggi, nessun rendimento calcolato: solo 26 ordini eseguiti in otto anni) | non aperto |
 | 201 | Azioni privilegiate cadute mentre la loro società sta ferma, sopra uno SPY intero | no | E (6,4% contro 14,7% l'anno: il rimbalzo è quasi zero e comprarle costa molto) | non aperto |
 | 202 | Misura: la strategia di notte con le spese di un altro intermediario (Interactive Brokers) | no | misura (regge solo con circa 50.000 $ o più) | già visto |
+| 204 | Titoli di Stato oppure oro sopra lo SPY, scelti da come si muovono con la borsa | no | E (9,6% contro 10,6% l'anno nel 2006-2024: il costo del debito mangia il guadagno) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

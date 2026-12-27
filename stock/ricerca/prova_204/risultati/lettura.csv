@@ -1,0 +1,5 @@
+,1,2,3,4,esame intero,5
+V0,False,False,9.0,0.33 e 0.11,"['anni non positivi 2008,2015,2018,2022', 't robusto 2.52 sotto 3']","meta' fissi 10.1; scorrimento: V0 9.64, 95° centile 10.18, mediana 9.04"
+V1,False,False,10.0,0.41 e 0.21,"['anni non positivi 2008,2018,2022', 't robusto 2.72 sotto 3']",
+V2,False,False,6.0,0.38 e 0.05,"['anni non positivi 2008,2015,2018,2022', 't robusto 2.52 sotto 3']",
+V3,False,False,9.0,0.24 e 0.12,"['anni non positivi 2008,2015,2018,2022', 't robusto 2.12 sotto 3']",

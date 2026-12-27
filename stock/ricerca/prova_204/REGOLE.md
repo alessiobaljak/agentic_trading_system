@@ -26,3 +26,5 @@ Pesi riportati al valore scritto ogni fine mese. Costo 0,02% per lato sul cambia
 V1-V3 si riportano e non sostituiscono la V0. Accanto, senza peso: debito ai contanti più 2,5 punti.
 
 Periodo chiuso: IEF, TLT e GLD del 2025-2026 sono già stati visti da altre prove della famiglia; si apre solo dopo il PASS del revisore. Stima: +1 punto l'anno, probabilità **0,06**.
+
+Precisazione prima del calcolo: gli scorrimenti possibili di almeno 12 mesi sono circa 200 in tutto; si usano tutti, una volta sola, invece di 1.000 a caso con doppioni.
