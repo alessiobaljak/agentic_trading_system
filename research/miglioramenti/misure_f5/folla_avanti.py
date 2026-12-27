@@ -131,6 +131,11 @@ def main() -> int:
         f5_lati_avanti.main()
     except Exception as exc:  # noqa: BLE001
         print(f"[f5_lati_avanti] non riuscita: {type(exc).__name__}: {exc}")
+    try:                                          # e se qualcun altro fa la stessa cosa di F5 (idea 325, 27 dicembre)
+        from research.miglioramenti.misure_f5 import affollamento
+        affollamento.main()
+    except Exception as exc:  # noqa: BLE001
+        print(f"[affollamento] non riuscita: {type(exc).__name__}: {exc}")
     return 0
 
 
