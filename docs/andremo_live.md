@@ -1739,3 +1739,4 @@ risalgono.
 * 27 dicembre, 12:17: giro a posto (26 articoli nuovi da 19 fonti su 25), nessun allarme sui conti demo.
 * 27 dicembre, 16:17: giro a posto (31 articoli nuovi da 20 fonti su 25), nessun allarme sui conti demo.
 * 27 dicembre, 17:25 UTC: bot riavviato con l'ok del proprietario («Sì riavvia»), commit 6d9b2baf1 (`ops/results/0888`-`0890`): nove conti paper come il demo accesi, vuoti, in attesa della decisione di stanotte; due demo e paper di prima a posto; conto vero spento.
+* 27 dicembre, 20:17: giro a posto, nessun allarme sui conti demo; i nove conti paper nuovi accesi e vuoti. Scout: idee 329-331, parte la prova 306 (ordini d'acquisto a scatto nelle impennate). In revisione il codice per dare un conto paper a F5 con la tendenza solo sulle comprate e agli ordini sotto il prezzo.
