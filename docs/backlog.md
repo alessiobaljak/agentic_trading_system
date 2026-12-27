@@ -1391,3 +1391,7 @@ Atteso stimato dallo scout circa 1 USDT l'anno su 1.000 per ciascuna (ordini di 
 ### P64 — Se una folla fa la stessa cosa di F5 (27 dicembre 2026, domanda del proprietario)
 
 Oggi non si vede (`research/miglioramenti/misure_f5/affollamento.md`, ogni lunedì, allarme sopra 200.000 USDT e tre volte l'errore). **Se scatta l'allarme**: spostare o spalmare l'ora del ribilancio (prova 276 su G1: le 24 ore rendono uguale entro il rumore; per F5 e per le versioni con la tendenza da provare, la 277 dice che il filtro va eseguito subito dopo la decisione). **Non misurato**: chi segue la stessa logica in altri giorni e ore o con ordini limite (la misura sugli scambi lo vede solo sopra circa 200.000-500.000 USDT), e la chiusura di tutti insieme in un crollo (in un giorno normale 0,5 punti con un milione).
+
+### P65 — Il caricatore orario legge le ore di prima del rilancio (27 dicembre 2026, verifica della prova 305)
+
+Per BNXUSDT `esecuzione.ore_di` restituisce anche 7.221 ore di prima del rilancio (la colonna vecchia `_prima_del_` è tagliata giusta, quella nuova no). Nella 305 l'effetto è zero e il codice della prova le toglie. **Da fare** insieme a P60 (serie base da rifare): tagliare la colonna nuova dal giorno del rilancio, con un test, e contare quali prove orarie ne sono toccate.

@@ -59,3 +59,11 @@ Il bot non ha questo modo di operare (ordini limite rinnovati ogni ora, margine 
 
 ## 10. Consegna
 `trecentocinquesima.py`, `RISULTATI_TRECENTOCINQUESIMA.md`, `risultati_trecentocinquesima/`, `research/trials/trecentocinquesima.csv`. A schermo al massimo 20 righe. Prima del calcolo la verifica di strategy-researcher chiude le ambiguità.
+
+## Chiuso prima del calcolo (27 dicembre 2026; verifica in `verifica_trecentocinquesima.md`, 18 chiusure tutte accettate, nessun rendimento guardato)
+* **Cancello 0 passato** da tutte (eseguiti / giorni): OA-A 13.299 / 801, OA-B 4.831 / 325, OA-C 11.384 / 766; almeno 53 giorni in ogni anno.
+* **Conto**: il 2% si calcola sul valore alla chiusura di t-1; nessun limite di esposizione (dagli eseguiti: massimo 200%, mai più di 100 posizioni; OA-C sopra il 100% in 2.193 ore su 34.944). Discesa ufficiale alle chiusure orarie; accanto una pessimistica sui minimi.
+* **Uscite**: a t+H; se manca la candela, l'ultima chiusura. Ordine solo se t+H sta entro il 29 dicembre 2024. Funding dall'inizio di t+1 fino all'uscita comprese. Scarto largo: 0,15% al posto di quello normale. Nessun filtro sulle candele.
+* **Ore a caso**: uscita a t'+H, lo stesso orologio della variante; le ore con eseguiti non si escludono (lettura letterale).
+* **F5 con la variante sopra** (solo descrittivo): discesa giornaliera, la serie base di F5 non è oraria. **Parità con I-016**: sugli eseguiti comuni, lordo orario a chiusura di t+4 contro lordo al minuto, solo descrittivo.
+* **Compagna**: i soli cinque criteri (a)-(e), senza limite di correlazione. BNXUSDT: si tolgono le ore di prima del rilancio, che il caricatore orario legge ancora (nessun effetto sugli eseguiti).
