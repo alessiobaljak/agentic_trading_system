@@ -500,3 +500,9 @@ Alla domanda «Tolgo la copia dei trader di Hyperliquid dal giro del mattino?»:
 «Riavvia ... per gennaio aspettiamo possiamo partire anche dopo preferisco avere più dati da confrontare». Dopo i primi cinque giorni di F5 con la tendenza e il tetto al 50% (−6,5% nel paper, 4 giorni su 5 in perdita; F5 −2,3% negli stessi
 giorni). Cade la data del 4 gennaio 2027: **il conto vero resta spento, senza una data**, e nessuna strategia è scelta. Il paper e i due demo vanno avanti; ogni lunedì il confronto. Come il 1° novembre, nessuna attesa fissa scelta dalla sessione:
 quando partire lo dice lui. Il bot riavviato alle 18:36 UTC con il suo ok (`ops/results/0880`).
+
+## 27 dicembre 2026: niente conti demo nuovi, il paper si comporta come il demo
+«No, basta terzi conti demo, cioè voglio che però fai una cosa, non mi continui a far aprire conti demo. Ora, sai benissimo come un conto demo funziona, rilogico e tutto, fai in modo che i conti paper siano esattamente replicanti quelli del demo, così ogni
+volta non devo aprire un conto demo.» In risposta alla proposta di un terzo conto demo per la prova 305. Da oggi: **nessuna sessione chiede più un conto demo**; ogni strategia ha un conto paper da 1.000 USDT che esegue lo stesso codice dei due demo contro una borsa finta con i prezzi,
+i minimi, le spese e il funding del demo (`bot/portafoglio/borsa_finta.py`, `paper_come_demo.py`), tutti dalla decisione di lunedì 28 dicembre. I paper di prima restano accesi (prendono le decisioni) e in dashboard stanno in fondo. I due demo veri restano: G1 e F5 con la tendenza
+(tetto 50%) girano in tutti e due i posti, e la differenza dice quanto la copia è fedele.

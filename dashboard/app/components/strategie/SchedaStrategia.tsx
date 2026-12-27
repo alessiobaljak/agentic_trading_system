@@ -1,7 +1,7 @@
 'use client';
 
 import {
-  capitaleNonAncoraPartito, durataFa, giornoBreve, metriche, oraItaliana, pct, soldi, testoInAttesa,
+  capitaleNonAncoraPartito, decideIlLunedi, durataFa, giornoBreve, metriche, oraItaliana, pct, soldi, testoInAttesa,
   type DatiContoVero, type DatiDemo, type DatiRamo, type DefStrategia, type Ribilancio,
 } from '../../lib/strategie';
 import SchedaBase, { RigaPosizioni, SchedaSenzaNumeri, TestaScheda } from '../comuni/SchedaBase';
@@ -74,6 +74,9 @@ export default function SchedaStrategia({ def, dati, adesso, demo, contoVero }: 
   }
 
   const s = d.stato;
+  // un conto paper come il demo ha la forma del demo, ma si presenta come paper: ordini simulati, nessun pulsante
+  const tipo = def.finto ? 'paper' : def.tipo;
+  const etichetta = def.finto ? 'simulato, come sul demo' : undefined;
   // i pulsanti solo per i due conti demo che il bot conosce, ognuno con i suoi comandi (un demo nuovo non ne ha finché non si aggiunge)
   const ramoDemo = def.ramo === 'demo_binance' || def.ramo === 'demo_binance_2' ? def.ramo : null;
   // prima del primo acquisto i numeri dello stato sono del conto intero: niente stop né valori, solo il capitale con cui lavorerà
@@ -84,7 +87,7 @@ export default function SchedaStrategia({ def, dati, adesso, demo, contoVero }: 
     : def.tipo === 'demo' ? null : comandiVero;
   if (s && inAttesa) {
     return (
-      <SchedaSenzaNumeri nome={def.nome} colore={def.colore} tipo={def.tipo} descrizione={def.descrizione}
+      <SchedaSenzaNumeri nome={def.nome} colore={def.colore} tipo={tipo} etichetta={etichetta} descrizione={def.descrizione}
         testo={`${testoInAttesa(def, inAttesa)}${s.aggiornato ? ` Ultimo controllo ${durataFa(adesso, s.aggiornato)}.` : ''}`}>
         {comandi}
       </SchedaSenzaNumeri>
@@ -92,7 +95,7 @@ export default function SchedaStrategia({ def, dati, adesso, demo, contoVero }: 
   }
   if (!s || s.equity == null) {
     return (
-      <SchedaSenzaNumeri nome={def.nome} colore={def.colore} tipo={def.tipo} descrizione={def.descrizione}
+      <SchedaSenzaNumeri nome={def.nome} colore={def.colore} tipo={tipo} etichetta={etichetta} descrizione={def.descrizione}
         testo={!d.arrivato ? 'Lettura in corso…' : s?.stato ? `${s.stato}${s.aggiornato ? ` (${durataFa(adesso, s.aggiornato)})` : ''}.`
           : 'Spento o non ancora partito.'}>
         {comandi}
@@ -109,7 +112,7 @@ export default function SchedaStrategia({ def, dati, adesso, demo, contoVero }: 
 
   return (
     <SchedaBase
-      nome={def.nome} colore={def.colore} tipo={def.tipo} descrizione={def.descrizione} linkDettagli={link}
+      nome={def.nome} colore={def.colore} tipo={tipo} etichetta={etichetta} descrizione={def.descrizione} linkDettagli={link}
       unita={def.unita} metriche={m} adesso={adesso} stato={s.stato}
       posizioni={eventi ? (
         <span>
@@ -121,7 +124,7 @@ export default function SchedaStrategia({ def, dati, adesso, demo, contoVero }: 
           coda={def.tipo === 'demo' && (s.ordini_in_attesa ?? 0) > 0 ? ` · ${s.ordini_in_attesa} ordini limite in attesa` : null} />
       )}
       ultimoRibilancio={rib ? {
-        etichetta: ['paper_f5', 'demo_binance_2'].includes(def.ramo) ? 'Ultimo cambio (il lunedì)' : eventi ? 'Ultimo giro' : 'Ultimo ribilancio', testo: rib,
+        etichetta: decideIlLunedi(def) ? 'Ultimo cambio (il lunedì)' : eventi ? 'Ultimo giro' : 'Ultimo ribilancio', testo: rib,
       } : null}
       partenza={def.unita === 'USDT'
         ? <>Partito con <b>{soldi(capitale, 'USDT', 0)}</b>{m.primoGiorno ? ` il ${giornoBreve(m.primoGiorno)}` : ''}</>

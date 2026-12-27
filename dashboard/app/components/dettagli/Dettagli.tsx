@@ -5,7 +5,7 @@ import {
   discesaMassima, mesiDellaStrategia, ordiniLimite, profittoNelPeriodo, risultatiGiornalieri, type Periodo, speseEFunding, useDettaglio, type Operazione, type RibilancioDettaglio,
 } from '../../lib/dettagli';
 import {
-  STRATEGIE, capitaleNonAncoraPartito, defDi, giornoBreve, testoInAttesa, metriche, nomeMoneta, oraItaliana, pct, soldi, useAdesso,
+  STRATEGIE, capitaleNonAncoraPartito, decideIlLunedi, defDi, giornoBreve, testoInAttesa, metriche, nomeMoneta, oraItaliana, pct, soldi, useAdesso,
   type Confronto, type DatiRamo, type DefStrategia, type StatoRamo,
 } from '../../lib/strategie';
 import Paper6 from '../Paper6';
@@ -50,7 +50,7 @@ function Ribilancio({ def, r }: { def: DefStrategia; r: RibilancioDettaglio }) {
   const limite = r.limite;
   return (
     <Pannello
-      titolo={['paper_f5', 'demo_binance_2'].includes(def.ramo) ? 'Ultimo cambio (il lunedì)' : 'Ultimo ribilancio'}
+      titolo={decideIlLunedi(def) ? 'Ultimo cambio (il lunedì)' : 'Ultimo ribilancio'}
       destra={ora ? oraItaliana(ora) : giornoBreve(r.chiave.slice(0, 10))}
     >
       <div className="cr-riquadri">
@@ -78,10 +78,10 @@ function Ribilancio({ def, r }: { def: DefStrategia; r: RibilancioDettaglio }) {
   );
 }
 
-function ContoDemo({ s, confronto }: { s: StatoRamo; confronto: Confronto | null }) {
+function ContoDemo({ s, confronto, finto }: { s: StatoRamo; confronto: Confronto | null; finto?: boolean }) {
   const dif = (confronto?.differenze ?? []) as { simbolo: string; scarto: number; voluto?: number; vero?: number }[];
   return (
-    <Pannello titolo="Il conto demo" info="Lo stop chiude tutto sotto il più alto fra −35% dal massimo e il 65% del capitale di partenza.">
+    <Pannello titolo={finto ? 'Il conto' : 'Il conto demo'} info="Lo stop chiude tutto sotto il più alto fra −35% dal massimo e il 65% del capitale di partenza.">
       <div className="cr-riquadri">
         <Riquadro nome="Stop sotto" valore={soldi(s.stop_a, 'USDT')} />
         <Riquadro nome="Dal massimo" valore={pct(s.dal_massimo)} cls={classe(s.dal_massimo)} />
@@ -173,25 +173,30 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
   const eventi = def.ramo === 'paper_eventi';
   // il demo prima del primo acquisto: lo stato ha i numeri del conto intero, non quelli del conto con cui lavorerà
   const inAttesa = capitaleNonAncoraPartito(def, s);
+  const pulsante = (x: DefStrategia) => (
+    <button key={x.ramo} role="tab" aria-selected={x.ramo === def.ramo} onClick={() => onRamo(x.ramo)}>
+      <span className="cr-chiave" style={{ background: x.colore }} aria-hidden="true" />
+      {x.breve}
+    </button>
+  );
   const mesi = mesiDellaStrategia(def, inAttesa ? { ...dr, stato: null, giorni: null } : dr, m.giornoDiOggi);
 
   return (
     <>
       <nav className="cr-scelta" role="tablist" aria-label="strategia">
-        {SCELTE.map((x) => (
-          <button key={x.ramo} role="tab" aria-selected={x.ramo === def.ramo} onClick={() => onRamo(x.ramo)}>
-            <span className="cr-chiave" style={{ background: x.colore }} aria-hidden="true" />
-            {x.breve}
-          </button>
-        ))}
+        {SCELTE.filter((x) => !x.vecchio).map(pulsante)}
       </nav>
+      <details className="cr-prima" open={def.vecchio}>
+        <summary className="cr-sotto">Paper di prima (10.000 dollari, spese stimate)</summary>
+        <div className="cr-scelta" role="tablist" aria-label="paper di prima">{SCELTE.filter((x) => x.vecchio).map(pulsante)}</div>
+      </details>
 
       <section className="cr-pannello">
         <div className="cr-pannello-testa">
           <span className="cr-chiave" style={{ background: def.colore }} aria-hidden="true" />
           <h2>{def.nome}</h2>
           <Info etichetta={`che cos'è ${def.nome}`}>{def.descrizione}</Info>
-          <span className={`cr-etichetta ${def.tipo}`}>{ETICHETTA[def.tipo]}</span>
+          <span className={`cr-etichetta ${def.finto ? 'paper' : def.tipo}`}>{def.finto ? 'simulato, come sul demo' : ETICHETTA[def.tipo]}</span>
         </div>
         {!d.arrivato ? <p className="cr-sotto">Lettura…</p> : inAttesa ? (
           <p className="cr-sotto">{testoInAttesa(def, inAttesa)}</p>
@@ -208,7 +213,7 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
             <Riquadro nome="Discesa massima" valore={pct(dd)} cls={classe(dd)}
               info="La caduta più grande da un massimo, sui valori di fine giorno." />
             {spese != null && <Riquadro nome="Spese pagate" valore={soldi(spese, def.unita)}
-              info={def.tipo === 'demo' ? 'Commissioni vere del conto demo, dalla partenza della fase.' : 'Commissioni simulate, dall\'inizio.'} />}
+              info={def.finto ? 'Le commissioni del conto demo di Binance: 0,02% per gli ordini in attesa, 0,04% a mercato.' : def.tipo === 'demo' ? 'Commissioni vere del conto demo, dalla partenza della fase.' : 'Commissioni simulate, dall\'inizio.'} />}
             {funding != null && <Riquadro nome="Funding incassato" valore={soldiConSegno(funding, def.unita)} cls={classe(funding)}
               info="Positivo: incassato; negativo: pagato." />}
             {ol && <Riquadro nome="Ordini limite eseguiti" valore={`${ol.eseguiti} su ${ol.totali}`}
@@ -258,7 +263,7 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
       {d.pesi && Object.keys(d.pesi).length > 0 && (
         <Pannello titolo={def.tipo === 'demo' ? 'Le monete volute' : 'Le monete'}
           info={def.tipo === 'demo'
-            ? `Il demo segue la decisione di ${defDi(def.segue ?? 'paper_g1').nome}: questi sono i suoi pesi, in percentuale del capitale.`
+            ? `${def.finto ? 'Il conto' : 'Il demo'} segue la decisione di ${defDi(def.segue ?? 'paper_g1').nome}: questi sono i suoi pesi, in percentuale del capitale.`
             : 'Il peso di ogni moneta, in percentuale del capitale.'}>
           <Pesi pesi={d.pesi} />
         </Pannello>
@@ -266,7 +271,7 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
 
       {d.ribilancio && <Ribilancio def={def} r={d.ribilancio} />}
 
-      {def.tipo === 'demo' && !inAttesa && s && s.equity != null && <ContoDemo s={s} confronto={d.confronto} />}
+      {def.tipo === 'demo' && !inAttesa && s && s.equity != null && <ContoDemo s={s} confronto={d.confronto} finto={def.finto} />}
 
       {eventi && <Eventi aperte={d.aperte} chiuse={d.chiuse} />}
 

@@ -2141,6 +2141,8 @@ input[type='range'] {
 /* la scheda Dettagli */
 .cr-vai { font-size: 12.5px; font-weight: 650; color: var(--accent); white-space: nowrap; justify-self: start; padding: 2px 0; }
 .cr-scelta { display: flex; gap: 6px; flex-wrap: wrap; }
+.cr-prima > summary { cursor: pointer; }
+.cr-prima[open] > summary { margin-bottom: 10px; }
 .cr-scelta button {
   display: inline-flex;
   align-items: center;

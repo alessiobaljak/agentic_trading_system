@@ -1396,9 +1396,18 @@ Oggi non si vede (`research/miglioramenti/misure_f5/affollamento.md`, ogni luned
 
 Per BNXUSDT `esecuzione.ore_di` restituisce anche 7.221 ore di prima del rilancio (la colonna vecchia `_prima_del_` è tagliata giusta, quella nuova no). Nella 305 l'effetto è zero e il codice della prova le toglie. **Da fare** insieme a P60 (serie base da rifare): tagliare la colonna nuova dal giorno del rilancio, con un test, e contare quali prove orarie ne sono toccate.
 
-### P66 — Prova 305, gli ordini veri sul demo (27 dicembre 2026)
+### P66 — Prova 305 nel paper come il demo (27 dicembre 2026)
+
+**Deciso dal proprietario lo stesso giorno: niente terzo conto demo.** La strategia va nel paper con la borsa finta (`bot/portafoglio/borsa_finta.py`), che ha già ordini limite, rifiuti, margine e minimi del demo; resta da scrivere il conto che tiene gli ordini rinnovati ogni ora. Quello che la borsa finta non può
+misurare (rifiuti e ritardi veri nelle ore di crollo) resta un dubbio da dichiarare prima dei soldi veri. Sotto, il testo di prima.
 
 La strategia degli ordini d'acquisto in attesa sotto il prezzo ha PASS tecnico (`audits/reports/2026-12-27-PROVA_305.md`) e gira in ombra dal 28 dicembre (`research/programma7/OMBRA_305.md`). **Non fatto**: codice nel bot che tenga fino a 100 ordini limite rinnovati ogni ora. Serve a misurare quello che l'ombra
 non vede: ordini a −10% e −20% accettati, secondi per rinnovarli, rifiuti nelle ore di crollo, margine tenuto, prezzo d'uscita. **Condizioni**: un conto demo a parte (sullo stesso conto un acquisto ridurrebbe le vendite di F5), revisione del percorso degli ordini, ok del proprietario per il riavvio. **Da decidere prima
 dei soldi veri**: lo stop (al −35% la strategia fa +258% invece di +677% nel 2021-2024 e si ferma due volte), il capitale (80/20 con F5 da 1.250 USDT in su), il criterio delle settimane mescolate (OA-B non lo passa accanto a F5), e che con F5 con la tendenza come base nessuna variante passa. Le idee del programma 5
 non stanno nel mazzo dell'esame: contandole la probabilità di OA-B scende da 0,95 a 0,92 (due esplorazioni) o 0,80 (tutte le celle).
+
+### P67 — Quanto è fedele la copia del demo (27 dicembre 2026, scritto prima di vedere i numeri)
+
+I conti paper come il demo (`bot/portafoglio/paper_come_demo.py`) partono con la decisione di lunedì 28 dicembre 2026. G1 e F5 con la tendenza (tetto 50%) girano anche sui due demo veri. **La copia si dice fedele** se, dai giorni chiusi dopo il 28 (il primo giorno la copia compra da zero e il demo no), con almeno 10 giorni: la
+differenza media con segno fra copia e demo sta entro 0,15 punti al giorno e quella tipica senza segno entro 0,5 punti. Fuori da lì si cerca il perché (funding A21, ordini, monete mancanti) e lo si dice al proprietario. Il numero va nel riepilogo del lunedì.
+**Aperto dalla revisione** (`reviews/reports/2026-12-27-paper-come-demo.md`): i tassi pubblici di `demo-fapi` sono quelli che il conto demo paga davvero? (voce A21); libro sottile degli ordini a mercato (C475); prima dei soldi veri, il ritardo che nove conti possono dare ai demo con una rete lenta (al massimo circa 90 secondi, C468).

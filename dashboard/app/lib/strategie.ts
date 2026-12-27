@@ -14,6 +14,9 @@
  *                                  `confronto`, `errore`;
  *   - bot/portafoglio/demo_binance_2.py → /demo_binance_2: la stessa forma, il secondo conto demo con F5 con la tendenza e il tetto
  *                                  al 50% (dal 21 dicembre 2026, 1.000 USDT; la decisione è quella di /paper_f5tb);
+ *   - bot/portafoglio/paper_come_demo.py → /paper_come_demo/{nome}: la stessa forma dei demo, un conto da 1.000 USDT per ogni strategia
+ *                                  del paper con lo stesso codice dei demo e una borsa finta (dal 28 dicembre 2026; il proprietario: «i
+ *                                  conti paper siano esattamente replicanti quelli del demo»); la decisione è quella di /paper_{nome};
  *   - bot/portafoglio/conto_vero.py → /conto_vero: `stato` (spento: «spento: <motivo>», `acceso: false`), `allarmi`, `fermo`,
  *                                  `versione` (il commit in esecuzione, quello approvato letto, se coincidono);
  *   - bot/main.py                → /bot_status/heartbeat (secondi), a ogni giro del ciclo.
@@ -47,6 +50,10 @@ export interface DefStrategia {
   base: 'capitale' | 'capitale_iniziale';
   /** il colore della serie (token CSS, validato con lo strumento della skill dataviz: chiaro su #ffffff, scuro su #1a1a19) */
   colore: string;
+  /** un conto paper come il demo: forma e regole del demo, ma nessun ordine vero (niente pulsanti, etichetta «ordini simulati») */
+  finto?: boolean;
+  /** un paper di prima (10.000 dollari, spese stimate): resta, in fondo, dopo i conti come il demo */
+  vecchio?: boolean;
   /** solo i demo: il paper di cui il demo esegue la decisione (i pesi «voluti» della pagina Dettagli) */
   segue?: string;
   /** vero se il primo giorno registrato parte dal capitale di partenza (il demo, fase in corso: `parti_da_zero`; i paper nati dal 20
@@ -58,7 +65,7 @@ export interface DefStrategia {
 }
 
 /** L'ordine dei colori è quello della tavolozza validata (slot 1-6), assegnato alla strategia una volta per tutte. */
-export const STRATEGIE: DefStrategia[] = [
+const DI_PARTENZA: DefStrategia[] = [
   {
     ramo: 'demo_binance', pagina: 'g1demo', breve: 'G1 demo', nome: 'G1 sul conto demo', tipo: 'demo', base: 'capitale_iniziale', colore: 'var(--serie-2)',
     primoGiornoDallaBase: true, unita: 'USDT', segue: 'paper_g1',
@@ -126,6 +133,22 @@ export const STRATEGIE: DefStrategia[] = [
   },
 ];
 
+/** i paper con il loro conto come il demo: gli stessi nomi di `STRATEGIE` in bot/portafoglio/paper_come_demo.py */
+const COME_DEMO = ['f5', 'f5t', 'f5tc', 'f5tb', 'g1', 'g1t', 'g1tm', 'g11', 'g1n'];
+const conCopia = DI_PARTENZA.filter((s) => COME_DEMO.includes(s.ramo.replace('paper_', '')));
+export const STRATEGIE: DefStrategia[] = [
+  ...DI_PARTENZA.filter((s) => s.tipo !== 'paper'),
+  ...conCopia.map((s): DefStrategia => ({
+    ...s, ramo: s.ramo.replace('paper_', 'paper_come_demo/'), tipo: 'demo', finto: true, segue: s.ramo, base: 'capitale_iniziale', unita: 'USDT',
+    primoGiornoDallaBase: true, descrizione: s.descrizione.replace(/ \(dal \d+ dicembre 2026\)/, ''),
+  })),
+  ...DI_PARTENZA.filter((s) => s.tipo === 'paper' && !conCopia.includes(s)),
+  ...conCopia.map((s): DefStrategia => ({ ...s, vecchio: true, pagina: `${s.pagina}-prima`, nome: `${s.nome}, paper di prima` })),
+];
+
+/** F5 e le sue versioni cambiano le posizioni solo il lunedì; G1 e le sue ogni giorno. */
+export const decideIlLunedi = (def: DefStrategia) => /(^|[_/])f5/.test(def.ramo) || def.ramo === 'demo_binance_2';
+
 export const defDi = (ramo: string) => STRATEGIE.find((s) => s.ramo === ramo)!;
 
 /* ------------------------------------------------------------------ forme dei dati */
@@ -168,7 +191,7 @@ export function capitaleNonAncoraPartito(def: DefStrategia, s: StatoRamo | null 
 
 /** Il testo della partenza di un demo non ancora partito (la decisione del primo acquisto: F5 il lunedì, G1 ogni notte). */
 export function testoInAttesa(def: DefStrategia, capitale: number): string {
-  const quando = def.ramo === 'demo_binance_2' ? 'lunedì alle 01:05 (ora svizzera), alla decisione di F5' : 'alle 01:05 (ora svizzera)';
+  const quando = decideIlLunedi(def) ? 'lunedì alle 01:05 (ora svizzera), alla decisione di F5' : 'alle 01:05 (ora svizzera)';
   return `Lavora come un conto da ${soldiInterni(capitale)} USDT: compra la prima volta ${quando}. Fino ad allora niente posizioni.`;
 }
 const soldiInterni = (x: number) => x.toLocaleString('it-IT', { maximumFractionDigits: 0 });

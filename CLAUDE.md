@@ -121,6 +121,11 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
 * **25 dicembre**: «per gennaio aspettiamo possiamo partire anche dopo preferisco avere più dati da confrontare»: cade la data del 4 gennaio
   2027; il conto vero resta spento finché lo dice lui, nessuna strategia è scelta; paper e demo avanti, il confronto ogni lunedì.
 
+* **27 dicembre**: «basta terzi conti demo [...] fai in modo che i conti paper siano esattamente replicanti quelli del demo, così ogni volta
+  non devo aprire un conto demo»: **non si chiedono più conti demo nuovi**. Ogni strategia ha un conto paper da 1.000 USDT con lo stesso
+  codice dei due demo contro una borsa finta con i prezzi del demo (`bot/portafoglio/paper_come_demo.py`, `borsa_finta.py`); una strategia
+  nuova entra lì. I due demo che ci sono restano, e misurano quanto la copia è fedele.
+
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e
 `docs/audit_backtesting.md` per l'ultima revisione del motore di backtest.

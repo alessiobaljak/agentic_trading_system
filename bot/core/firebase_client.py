@@ -657,6 +657,9 @@ class FirebaseClient:
         sapere se la scrittura e' durevole (il WAL dei trade chiusi lo usa): senza,
         "scritto" e "perso al prossimo riavvio" sarebbero indistinguibili.
         """
+        if not isinstance(path, str) or not path.strip("/ "):      # C464: un percorso vuoto e' la radice del database, mai una scrittura voluta
+            print(f"[firebase] scrittura rifiutata: percorso vuoto ({path!r})")
+            return False
         # lo specchio si aggiorna SEMPRE: e' quello che regge le letture quando il
         # database e' muto, e resta allineato quando non lo e'.
         self._memory.set_rtdb(path, data)

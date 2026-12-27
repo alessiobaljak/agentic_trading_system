@@ -5,7 +5,7 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
 
 ## 27 dicembre 2026, 10:00 UTC: una strategia nuova passa la revisione (prova 305)
 * **Ordini d'acquisto in attesa molto sotto il prezzo**: PASS tecnico da sola (8 scarti, 4 ore) e accanto a F5 (5 scarti, 24 ore, 80/20). **In ombra dal 28 dicembre**: ogni mattina `python3 -m research.programma7.ombra_305` (circa tre giorni di ritardo), numeri in `research/programma7/OMBRA_305_NUMERI.md`, nel riepilogo
-  del lunedì. Passo dopo: ordini veri su un conto demo a parte (backlog P66), solo con l'ok del proprietario.
+  del lunedì. Passo dopo: la strategia nel paper come il demo (backlog P66); niente terzo conto demo (decisione del proprietario, 27 dicembre).
 * Domanda del proprietario «e se altri fanno la stessa cosa?»: `misure_f5/affollamento.md`, gira il lunedì dentro `folla_avanti` con un allarme. Capitale massimo: `misure_f5/capitale_massimo.md`.
 * Il progetto in corso non cambia: raccogliere e confrontare F5, le versioni con la tendenza, G1, G11 e i due demo (sotto).
 

@@ -14,7 +14,7 @@ STORICO = json.loads((RADICE / "dashboard" / "app" / "data" / "storico_mesi.json
 def _strategie() -> dict:
     """{ramo: ramo del passato} delle strategie di `lib/strategie.ts` che non sono il conto vero (un demo usa quello che segue)."""
     testo = (RADICE / "dashboard" / "app" / "lib" / "strategie.ts").read_text(encoding="utf-8")
-    elenco = testo[testo.index("export const STRATEGIE"):]
+    elenco = testo[testo.index("const DI_PARTENZA"):]
     elenco = elenco[:elenco.index("\n];")]
     out = {}
     for voce in re.split(r"\n  \{\n", elenco)[1:]:
@@ -40,3 +40,11 @@ def test_il_passato_non_ha_buchi_e_i_numeri_sono_possibili():
         assert giorni[0].isoformat() == primo and giorni[-1].isoformat() == s["al"], ramo
         assert all(b - a == timedelta(days=1) for a, b in zip(giorni, giorni[1:])), ramo
         assert all(-1 < x < 5 for x in [*s["mesi"].values(), *s["giorni"].values()]), ramo
+
+
+def test_i_conti_come_il_demo_della_dashboard_sono_quelli_del_bot():
+    from bot.portafoglio.paper_come_demo import RAMO, STRATEGIE
+    testo = (RADICE / "dashboard" / "app" / "lib" / "strategie.ts").read_text(encoding="utf-8")
+    nomi = re.findall(r"'(\w+)'", re.search(r"const COME_DEMO = \[([^\]]+)\]", testo)[1])
+    assert sorted(nomi) == sorted(STRATEGIE) and f"'{RAMO}/'" in testo
+    assert {f"paper_{n}" for n in nomi} <= set(_strategie())

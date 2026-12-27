@@ -19,8 +19,8 @@ Un conto a tavolino per variante, 10.000 USDT di carta dal lunedì 28 dicembre 2
 2. Quanti eseguiti resterebbero con un passaggio di 0,5% e di 1%.
 3. Le ore con più di 20 eseguiti insieme: sul passato sono circa 16 l'anno e fanno quasi tutto il guadagno. **Senza un crollo l'ombra non dice quasi niente**: non è una conferma e non è una smentita.
 
-Nessuna attesa fissa e nessun verdetto automatico: i numeri vanno nel riepilogo del lunedì. L'ombra non misura ciò che solo ordini veri possono dire (ordini accettati a −10% e −20%, secondi per rinnovarne 100, rifiuti nelle ore di crollo, margine tenuto dagli ordini): il passo dopo, con codice nuovo nel bot, la
-revisione del percorso degli ordini e l'ok del proprietario.
+Nessuna attesa fissa e nessun verdetto automatico: i numeri vanno nel riepilogo del lunedì. L'ombra non misura ciò che solo ordini veri possono dire (ordini accettati a −10% e −20%, secondi per rinnovarne 100, rifiuti nelle ore di crollo, margine tenuto dagli ordini): il passo dopo è il conto
+paper che si comporta come il demo (borsa finta, 27 dicembre 2026: il proprietario non vuole altri conti demo).
 
 ## Da sapere
 * Il limite in basso del filtro dei prezzi di Binance vale solo per le vendite (documentazione ufficiale dei future, «Common Definition»: acquisti fino a prezzo mark × limite in alto, vendite da prezzo mark × limite in basso): il punto 3 della revisione è chiuso sulla carta, da vedere sul demo.

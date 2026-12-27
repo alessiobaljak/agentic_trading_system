@@ -42,6 +42,7 @@ from bot.orchestrator import Orchestrator
 from bot.portafoglio.eventi import PaperEventi
 from bot.portafoglio.demo_binance import DemoG1
 from bot.portafoglio.demo_binance_2 import DemoF5TC
+from bot.portafoglio.paper_come_demo import crea_conti_paper
 from bot.core.segnale_di_vita import SegnaleDiVita
 from bot.portafoglio.conto_vero import crea_conto_vero
 from bot.portafoglio.f5 import PaperF5, PaperF5T, PaperF5TB, PaperF5TC, PaperG1, PaperG11, PaperG1N, PaperG1T, PaperG1TM
@@ -523,6 +524,9 @@ class TradingBot:
         # BINANCE_DEMO2_API_SECRET nell'ambiente del bot; parla solo con demo-fapi.binance.com; ramo, file e comandi suoi
         # (bot/portafoglio/demo_binance_2.py)
         self.demo_f5tc = DemoF5TC(self.fb)
+        # un conto paper da 1.000 USDT per ogni strategia, con lo stesso codice dei due demo contro una borsa finta (il proprietario, 27 dicembre
+        # 2026: «basta terzi conti demo»): nessuna chiave e nessun ordine fuori dalla macchina; interruttore ops/paper_come_demo_acceso
+        self.conti_paper = crea_conti_paper(self.fb)
         # G1 sul conto vero di Binance (fase 2 del piano, docs/conto_vero.md): NASCE SPENTO. Ordini veri solo con l'interruttore
         # ops/conto_vero_acceso, DRY_RUN falso, il codice della versione approvata dal proprietario su Firebase (dalla dashboard)
         # e il capitale letto dal saldo USDT dei future, al massimo 1.000 USDT (3 dicembre 2026; prima 300); parla solo
@@ -2632,6 +2636,15 @@ class TradingBot:
                 print(f"[firebase] contatore letture non stampato: {exc}")
 
     # ------------------------------------------------------------------ #
+    def _conti_come_demo(self, *nomi: str) -> None:
+        """I conti paper di queste strategie, subito dopo la loro decisione (come i demo). Non solleva mai."""
+        try:
+            conti = getattr(self, "conti_paper", None)
+            if conti is not None:
+                conti.tick(time.time(), *nomi)
+        except Exception as exc:  # noqa: BLE001
+            print(f"[main] conti paper come il demo: {exc}")
+
     def _fra_un_giro_e_l_altro(self, conto_vero: bool = True) -> None:
         """Fra il giro di un paper (o di un conto) e l'altro, dal 25 dicembre 2026. A mezzanotte ogni paper che ribilancia scarica per 4-5
         minuti e il giro intero ne dura circa 14: senza questo il conto vero restava tutto quel tempo senza stop e senza pulsante (punto 14
@@ -2815,6 +2828,7 @@ class TradingBot:
                 self.demo_f5tc.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[demo_binance_2] errore: {exc}")
+            self._conti_come_demo("f5", "f5t", "f5tc", "f5tb")
             self._fra_un_giro_e_l_altro()
             try:
                 self.paper_g1.tick(time.time())
@@ -2825,6 +2839,7 @@ class TradingBot:
                 self.demo_g1.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[demo_binance] errore: {exc}")
+            self._conti_come_demo("g1")
             self._fra_un_giro_e_l_altro()
             # G1T e G1TM subito dopo G1 e il demo: partono dalla decisione di G1 appena presa (nessuno scaricamento, pochi secondi),
             # cosi' comprano quasi alla stessa ora di G1 (revisione del 19 dicembre 2026, C401 e C402)
@@ -2832,16 +2847,19 @@ class TradingBot:
                 self.paper_g1t.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[paper_g1t] errore: {exc}")
+            self._conti_come_demo("g1t")
             self._fra_un_giro_e_l_altro()
             try:
                 self.paper_g1tm.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[paper_g1tm] errore: {exc}")
+            self._conti_come_demo("g1tm")
             self._fra_un_giro_e_l_altro()
             try:
                 self.paper_g11.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[paper_g11] errore: {exc}")
+            self._conti_come_demo("g11")
             self._fra_un_giro_e_l_altro()
             # la miscela F5 e G11 del conto vero (bot/portafoglio/miscela.py, spenta finché `conto_vero.STRATEGIA` è «F5»): decide con
             # il file di G11 del giorno, quindi il conto vero gira una seconda volta subito dopo il paper di G11, come ogni conto dopo il
@@ -2855,6 +2873,7 @@ class TradingBot:
                 self.paper_g1n.tick(time.time())
             except Exception as exc:  # noqa: BLE001
                 print(f"[paper_g1n] errore: {exc}")
+            self._conti_come_demo("g1n")
             self._fra_un_giro_e_l_altro()
             try:
                 self.paper_eventi.tick(time.time())
