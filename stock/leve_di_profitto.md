@@ -546,3 +546,9 @@ Soglie per scrivere le regole: guadagno lordo a operazione almeno 3 volte le spe
 * **Idea che ne nasce, da valutare con regole scritte prima**: se dopo l'asta il prezzo va nel verso opposto alla notte, il guadagno di chi entra all'asta d'apertura nel verso contrario è piccolo (0,12% in un'ora) e costa due esecuzioni: con le spese misurate (0,10% alle 10:30 più la commissione) non resta niente. Non si prova da sola (vicine: 173, 177).
 * Scout non chiamato: due giri già fatti oggi.
 
+## 27 dicembre 2026, giro delle 7:43: scout (privilegiati e obbligazioni da 25 $, famiglia nuova)
+* **200, comprare a fine mese da chi è costretto a vendere**: ordini limite in asta l'ultima seduta del mese sui privilegiati meno scambiati, quando il fondo che li replica (PFF) vende a ogni prezzo. Stima +1 punto l'anno, probabilità 0,15; fonti: solo note di operatori. In calcolo.
+* **201, privilegiato caduto mentre la sua società sta ferma**: si compra il giorno dopo, 10 sedute, sopra uno SPY intero. Stima +2 punti, probabilità 0,12 (Da, Liu e Schaumburg 2014, sulle azioni). In calcolo.
+* **In coda**: Bitcoin col fondo a pronti contro il fondo a scadenze (storia corta, resa sotto il 10% che serve); vendite di dicembre sui privilegiati (8 casi soli); fondi chiusi dopo un aumento di capitale (nessuna prova di recupero, date da estrarre); titoli nella lista delle consegne mancate prima del riacquisto obbligatorio (perché debole). Scartata perché già fatta: gennaio dei fondi chiusi comunali (versione 5 della 136).
+* **202 (misura)**: su Interactive Brokers la notte con 10 titoli per lato regge solo da circa 50.000 $ (`ricerca/prova_202/RISULTATI.md`).
+
