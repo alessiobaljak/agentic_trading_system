@@ -71,6 +71,9 @@ ragioni economiche (chi paga per una posizione affollata, flussi forzati, eventi
 1. Leggi `research/INDEX.md`, il riepilogo del registro (`python3 -m research.src.registro --riepilogo`) e `research/idee/LOG.md`.
    Prima di proporre un'idea cercala nel registro **per autore, per titolo dello studio e per nome della regola** (non solo per la parola
    del segnale): l'11 dicembre la prova 184 ha ripetuto la 2A, registrata come «Tendenza pubblicata (Zarattini e altri 2025)».
+   Cercala anche **per meccanismo** nelle idee vecchie: la sezione 3 del registro («bruciate») e le schede in `research/programma5/idee/*/scheda.md` e
+   `research/programma5/STATO.md` (`grep -il`): il 27 dicembre 2026 la prova 305 era una parente stretta di I-016, J-009 e J-010 e lo scout non
+   l'aveva visto. Se c'è una parente, scrivi i suoi numeri nel file delle regole e di' qual è la domanda nuova.
 2. Proponi **tutte le idee con un perché forte** che trovi nel giro, non una o due (decisione del proprietario del 22 novembre: «non
    una o due alla volta»; le idee si provano da sole, il proprietario si aspetta solo per spese e registrazioni a servizi esterni).
    Il motivo per non gonfiare la coda resta uno solo: ogni **famiglia** nuova di prove alza N, cioè l'asticella delle prove nuove
