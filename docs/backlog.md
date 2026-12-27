@@ -1387,3 +1387,7 @@ Atteso stimato dallo scout circa 1 USDT l'anno su 1.000 per ciascuna (ordini di 
   caricatore, e quali prove a ore li hanno sommati senza accorgersene (la 171 li ha trattati come barre che non esistono). Nella stessa
   prova 79.308 barre da 4 ore e 13.200 da 1 giorno hanno il massimo uguale al minimo (prezzo fermo dopo la chiusura del contratto: FTT,
   WAVES, OCEAN): non tolte perché le regole non lo dicevano.
+
+### P64 — Se una folla fa la stessa cosa di F5 (27 dicembre 2026, domanda del proprietario)
+
+Oggi non si vede (`research/miglioramenti/misure_f5/affollamento.md`, ogni lunedì, allarme sopra 200.000 USDT e tre volte l'errore). **Se scatta l'allarme**: spostare o spalmare l'ora del ribilancio (prova 276 su G1: le 24 ore rendono uguale entro il rumore; per F5 e per le versioni con la tendenza da provare, la 277 dice che il filtro va eseguito subito dopo la decisione). **Non misurato**: chi segue la stessa logica in altri giorni e ore o con ordini limite (la misura sugli scambi lo vede solo sopra circa 200.000-500.000 USDT), e la chiusura di tutti insieme in un crollo (in un giorno normale 0,5 punti con un milione).
