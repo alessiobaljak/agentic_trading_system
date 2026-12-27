@@ -1,0 +1,1670 @@
+{
+ "commit": "46c73c4",
+ "seme": 306,
+ "dati": {
+  "ore_confrontate": 11955,
+  "massimo_diverso_oltre_0,1%": 0,
+  "chiusura_diversa_oltre_0,1%": 0,
+  "file": 17216,
+  "file_assenti": 0
+ },
+ "varianti": {
+  "AS-A": {
+   "operazioni": 9505,
+   "giorni": 1288,
+   "media_lorda": -0.001998322078355096,
+   "media_netta": -0.0032258251916064363,
+   "mediana_netta": -0.010447731614135635,
+   "quota_in_guadagno": 0.3891635981062599,
+   "media_spese": 0.00139353122787691,
+   "media_funding": -0.00016602811462557097,
+   "sopra_L_media": 0.0028850325940221813,
+   "sopra_L_mediana": 0.0,
+   "composto": -0.844189007450555,
+   "discesa_oraria": -0.9098575031782693,
+   "sharpe_52": -0.9802651100948196,
+   "per_anno_composto": {
+    "2021": 0.17845049743567287,
+    "2022": -0.6809638477958442,
+    "2023": -0.5169116067273545,
+    "2024": -0.14213243474353643
+   },
+   "anni_negativi": 3,
+   "discesa_oraria_per_anno": {
+    "2021": -0.20819759911063473,
+    "2022": -0.6797609740760688,
+    "2023": -0.5639438791339874,
+    "2024": -0.30250928654063325
+   },
+   "discesa_settimanale": -0.90300899849344,
+   "scatti": 10013,
+   "saltate_a_conto_pieno": 508,
+   "giorni_con_scatto": 1288,
+   "per_anno": {
+    "2021": {
+     "operazioni": 1675,
+     "giorni": 292,
+     "media_lorda": 0.004125125140887223,
+     "media_netta": 0.0028824902589968567,
+     "mediana_netta": -0.009777087981387123,
+     "quota_in_guadagno": 0.4208955223880597,
+     "media_spese": 0.0013988096242226044,
+     "media_funding": -0.00015617474233223843,
+     "sopra_L_media": 0.003621518895735605,
+     "sopra_L_mediana": 0.0,
+     "scatti": 1699,
+     "saltate": 24,
+     "giorni_con_scatto": 292,
+     "composto": 0.17845049743567287,
+     "discesa_oraria": -0.20819759911063473
+    },
+    "2022": {
+     "operazioni": 2545,
+     "giorni": 330,
+     "media_lorda": -0.006542653087171107,
+     "media_netta": -0.0075554840208956284,
+     "mediana_netta": -0.013389819879994278,
+     "quota_in_guadagno": 0.36856581532416505,
+     "media_spese": 0.0013898008181391422,
+     "media_funding": -0.00037696988441462286,
+     "sopra_L_media": 0.002982187690855607,
+     "sopra_L_mediana": 0.0,
+     "scatti": 2747,
+     "saltate": 202,
+     "giorni_con_scatto": 330,
+     "composto": -0.6809638477958442,
+     "discesa_oraria": -0.6797609740760688
+    },
+    "2023": {
+     "operazioni": 3064,
+     "giorni": 350,
+     "media_lorda": -0.0033191375009014486,
+     "media_netta": -0.0045724024796473875,
+     "mediana_netta": -0.010508305157560894,
+     "quota_in_guadagno": 0.3606396866840731,
+     "media_spese": 0.001391860906060677,
+     "media_funding": -0.00013859592731473803,
+     "sopra_L_media": 0.0026083265804625415,
+     "sopra_L_mediana": 0.0,
+     "scatti": 3213,
+     "saltate": 149,
+     "giorni_con_scatto": 350,
+     "composto": -0.5169116067273545,
+     "discesa_oraria": -0.5639438791339874
+    },
+    "2024": {
+     "operazioni": 2221,
+     "giorni": 316,
+     "media_lorda": 0.00041299119489474046,
+     "media_netta": -0.0010135486714182534,
+     "mediana_netta": -0.0070508064415884175,
+     "quota_in_guadagno": 0.4281855020261144,
+     "media_spese": 0.0013961293570748032,
+     "media_funding": 3.0410509238189982e-05,
+     "sopra_L_media": 0.0026000046555870997,
+     "sopra_L_mediana": 0.0,
+     "scatti": 2354,
+     "saltate": 133,
+     "giorni_con_scatto": 316,
+     "composto": -0.14213243474353643,
+     "discesa_oraria": -0.30250928654063325
+    }
+   },
+   "cancello_0": {
+    "giorni": 1288,
+    "giorni_per_anno": {
+     "2021": 292,
+     "2022": 330,
+     "2023": 350,
+     "2024": 316
+    },
+    "copertura_minuti": 1.0,
+    "passa": true
+   },
+   "ore_scartate": {
+    "ore_candidate": 11955,
+    "occupata": 1883,
+    "apertura_gia_sopra": 42,
+    "senza_tocco": 17,
+    "senza_minuti_no": 0,
+    "uscita_senza_minuto": 1
+   },
+   "esposizione": {
+    "massima": 2.5500000000000003,
+    "media": 0.0680016597985348,
+    "media_quando_dentro": 0.1368807603686636,
+    "quota_tempo_dentro": 0.4967948717948718,
+    "valore_sul_conto_massimo": 2.8446227505128303
+   },
+   "minuto": {
+    "discesa_minuto": -0.9134657071844565,
+    "discesa_sui_minimi_dei_minuti": -0.9136052054659412,
+    "ora_della_peggiore": "2024-08-05 13:00:00",
+    "minimo_conto_su_valore_posizioni": 0.26368890080674035
+   },
+   "cinque_giorni_migliori": [
+    {
+     "data": "2022-06-07",
+     "somma_netta": 8.479356280255319,
+     "operazioni": 7
+    },
+    {
+     "data": "2021-05-19",
+     "somma_netta": 8.038109956894525,
+     "operazioni": 41
+    },
+    {
+     "data": "2023-07-13",
+     "somma_netta": 2.251571616467435,
+     "operazioni": 34
+    },
+    {
+     "data": "2022-11-10",
+     "somma_netta": 1.5699543251128916,
+     "operazioni": 76
+    },
+    {
+     "data": "2024-05-20",
+     "somma_netta": 1.5442740617490804,
+     "operazioni": 44
+    }
+   ],
+   "cinque_giorni_peggiori": [
+    {
+     "data": "2022-11-08",
+     "somma_netta": -6.871461463927708,
+     "operazioni": 51
+    },
+    {
+     "data": "2022-05-11",
+     "somma_netta": -2.4273938889228996,
+     "operazioni": 78
+    },
+    {
+     "data": "2022-05-09",
+     "somma_netta": -1.7988687172667306,
+     "operazioni": 18
+    },
+    {
+     "data": "2023-10-16",
+     "somma_netta": -1.592666473416667,
+     "operazioni": 53
+    },
+    {
+     "data": "2022-09-21",
+     "somma_netta": -1.5531228759079878,
+     "operazioni": 20
+    }
+   ],
+   "senza_5_giorni_migliori": {
+    "operazioni": 9303,
+    "giorni": 1283,
+    "media_lorda": -0.004377564285786409,
+    "media_netta": -0.005648149487982202,
+    "mediana_netta": -0.011197058823529376,
+    "quota_in_guadagno": 0.3798774588842309,
+    "media_spese": 0.0013919601103748052,
+    "media_funding": -0.00012137490817901324,
+    "sopra_L_media": 0.00281701182780845,
+    "sopra_L_mediana": 0.0,
+    "composto": -0.93963066466196,
+    "discesa_oraria": -0.9510089444934224,
+    "sharpe_52": -2.2693044047509363,
+    "per_anno_composto": {
+     "2021": -0.15987785772307372,
+     "2022": -0.7922753329112571,
+     "2023": -0.56571051723885,
+     "2024": -0.20346185296084118
+    },
+    "anni_negativi": 4,
+    "passa": false
+   },
+   "ore_a_caso": {
+    "vero": -0.0032258251916064363,
+    "media_caso": -0.001145424189060606,
+    "p95": -0.00024293778690055736,
+    "percentile_del_vero": 0.0,
+    "passa": false
+   },
+   "contro_btc": {
+    "media_differenza": -0.004014605526415209,
+    "mediana_differenza": -0.010749570248568666,
+    "media_btc": 0.000788780334808773,
+    "per_anno": {
+     "2021": -0.0018337072390742924,
+     "2022": -0.005245402602241232,
+     "2023": -0.005280120833557751,
+     "2024": -0.0025031634607844398
+    },
+    "minuti_btc_mancanti": 0,
+    "passa": false
+   },
+   "scarto_largo": {
+    "operazioni": 9505,
+    "giorni": 1288,
+    "media_lorda": -0.001998322078355096,
+    "media_netta": -0.008825299836455284,
+    "mediana_netta": -0.01602334958274806,
+    "quota_in_guadagno": 0.343713834823777,
+    "media_spese": 0.006993005872725757,
+    "media_funding": -0.00016602811462557097,
+    "sopra_L_media": 0.0028850325940221813,
+    "sopra_L_mediana": 0.0,
+    "composto": -0.9891101188696172,
+    "discesa_oraria": -0.9919667872100261,
+    "sharpe_52": -2.486141544445524,
+    "per_anno_composto": {
+     "2021": -0.2613872046617567,
+     "2022": -0.8440697462385923,
+     "2023": -0.7948321582659862,
+     "2024": -0.5391425242395333
+    },
+    "anni_negativi": 4,
+    "passa": false
+   },
+   "scarto_0_50": {
+    "operazioni": 9505,
+    "giorni": 1288,
+    "media_lorda": -0.001998322078355096,
+    "media_netta": -0.012821303192298574,
+    "mediana_netta": -0.020005337519623214,
+    "quota_in_guadagno": 0.31394003156233563,
+    "media_spese": 0.010989009228569047,
+    "media_funding": -0.00016602811462557097,
+    "sopra_L_media": 0.0028850325940221813,
+    "sopra_L_mediana": 0.0,
+    "composto": -0.9983763547586251,
+    "discesa_oraria": -0.9986373121138759,
+    "sharpe_52": -3.398592249084473,
+    "per_anno_composto": {
+     "2021": -0.47106039389820653,
+     "2022": -0.9065797685303765,
+     "2023": -0.8887970485894956,
+     "2024": -0.704520195068773
+    },
+    "anni_negativi": 4
+   },
+   "stop": {
+    "composto": -0.8412504955298605,
+    "discesa_oraria": -0.9081574639375344,
+    "sharpe_52": -0.9659576364126563,
+    "per_anno_composto": {
+     "2021": 0.17845049743567287,
+     "2022": -0.6800587484685088,
+     "2023": -0.5091932274258285,
+     "2024": -0.14213243474354909
+    },
+    "anni_negativi": 3,
+    "stop": [
+     "2022-02-23 17:00:00",
+     "2022-11-02 18:00:00",
+     "2022-11-09 19:00:00",
+     "2023-05-29 03:00:00",
+     "2023-11-13 17:00:00"
+    ],
+    "passa": false
+   },
+   "dal_minuto_5": {
+    "operazioni": 9389,
+    "giorni": 1283,
+    "media_lorda": -0.0016278560166146966,
+    "media_netta": -0.00285434944897941,
+    "mediana_netta": -0.010424969871315434,
+    "quota_in_guadagno": 0.38949834913196296,
+    "media_spese": 0.0013937884388009942,
+    "media_funding": -0.00016729500643628196,
+    "sopra_L_media": 0.0026761687327274512,
+    "sopra_L_mediana": 0.0,
+    "composto": -0.8097169562905085,
+    "discesa_oraria": -0.8884660094734805,
+    "sharpe_52": -0.9118731406260826,
+    "per_anno_composto": {
+     "2021": 0.18049288704494582,
+     "2022": -0.618939024610061,
+     "2023": -0.5150319202625495,
+     "2024": -0.12777388482495156
+    },
+    "anni_negativi": 3
+   },
+   "con_bitcoin": {
+    "operazioni": 9620,
+    "giorni": 1288,
+    "media_lorda": -0.0019998063996325964,
+    "media_netta": -0.0032281087505460783,
+    "mediana_netta": -0.010310874017387953,
+    "quota_in_guadagno": 0.388981288981289,
+    "media_spese": 0.001390951302276007,
+    "media_funding": -0.00016264895136252505,
+    "sopra_L_media": 0.0028663991858381434,
+    "sopra_L_mediana": 0.0,
+    "composto": -0.8472019766421779,
+    "discesa_oraria": -0.9116226615386692,
+    "sharpe_52": -0.9920204676606199,
+    "per_anno_composto": {
+     "2021": 0.17567924244357536,
+     "2022": -0.6834860397466974,
+     "2023": -0.5173273156103126,
+     "2024": -0.14928656006898267
+    },
+    "anni_negativi": 3,
+    "operazioni_su_bitcoin": 127
+   },
+   "compagne": {
+    "F5": {
+     "base": {
+      "sharpe": 2.0404583440381066,
+      "discesa": -0.40463678281398563,
+      "composto": 28.2131233481811,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 4.156962784620308,
+       "2022": 0.5720350861968502,
+       "2023": 0.5076436771980033,
+       "2024": 1.3901384016866385
+      }
+     },
+     "base_piu_btc": {
+      "sharpe": 2.200300413391119,
+      "discesa": -0.26111872400067304,
+      "composto": 19.39408287149268,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 3.1506579489285986,
+       "2022": 0.20091292156874396,
+       "2023": 0.7010562964602138,
+       "2024": 1.405232314545246
+      }
+     },
+     "miscela": {
+      "sharpe": 1.8057603639302442,
+      "discesa": -0.33884277270059404,
+      "composto": 10.69270671844337,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 3.026668695780776,
+       "2022": 0.19079749599680018,
+       "2023": 0.22520053140531138,
+       "2024": 0.9903253248672805
+      }
+     },
+     "miscela_70_30": {
+      "sharpe": 1.6023509204163648,
+      "discesa": -0.30470852030940354,
+      "composto": 6.220516700947594,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 2.525451062790102,
+       "2022": 0.028986090560344513,
+       "2023": 0.10042152598250031,
+       "2024": 0.8087769076907618
+      }
+     },
+     "guadagno_sharpe": -0.23469798010786236,
+     "p95_caso": -0.20219386596535938,
+     "percentile_del_guadagno": 66.25,
+     "a_sharpe_piu_0_10": false,
+     "b_discesa": true,
+     "c_anni_negativi": true,
+     "d_meglio_base_piu_btc": false,
+     "e_contro_il_caso": false,
+     "passa": false
+    },
+    "F5T": {
+     "base": {
+      "sharpe": 2.1863363417272828,
+      "discesa": -0.33710040565870425,
+      "composto": 90.56013283272944,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 2.6059218870280563,
+       "2022": 1.4039544546374358,
+       "2023": 1.9182281872009947,
+       "2024": 2.6194669568709052
+      }
+     },
+     "base_piu_btc": {
+      "sharpe": 2.321161936431477,
+      "discesa": -0.2178394100749147,
+      "composto": 51.824065930422165,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 2.151549944650332,
+       "2022": 0.7085955830124087,
+       "2023": 1.9093970131086144,
+       "2024": 2.371827623786058
+      }
+     },
+     "miscela": {
+      "sharpe": 1.973925255491856,
+      "discesa": -0.2827956436127399,
+      "composto": 29.04197314951225,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 2.064796067004412,
+       "2022": 0.6650572726496158,
+       "2023": 1.0992451603482527,
+       "2024": 1.8043649784452072
+      }
+     },
+     "miscela_70_30": {
+      "sharpe": 1.8020844397982387,
+      "discesa": -0.3124613077997077,
+      "composto": 15.711888685910079,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 1.7923685032644885,
+       "2022": 0.3772618400076655,
+       "2023": 0.7709828786776065,
+       "2024": 1.4537026184501958
+      }
+     },
+     "guadagno_sharpe": -0.2124110862354267,
+     "p95_caso": -0.15134157188039277,
+     "percentile_del_guadagno": 13.170000000000002,
+     "a_sharpe_piu_0_10": false,
+     "b_discesa": true,
+     "c_anni_negativi": true,
+     "d_meglio_base_piu_btc": false,
+     "e_contro_il_caso": false,
+     "passa": false
+    }
+   },
+   "settimane_btc": {
+    "sopra_+5%": {
+     "settimane": 52,
+     "variante": -0.005758900243233474,
+     "F5": 0.013284286480685506,
+     "miscela": 0.00947564913590171,
+     "Bitcoin": 0.11572862082791885
+    },
+    "sotto_-5%": {
+     "settimane": 40,
+     "variante": -0.00482692450775532,
+     "F5": 0.0435264711407272,
+     "miscela": 0.033855792011030686,
+     "Bitcoin": -0.10849307691252226
+    }
+   },
+   "correlazioni": {
+    "F5": -0.028278746038180334,
+    "F5T": 0.07665896448419537,
+    "Bitcoin": -0.03502348748635083,
+    "305 OA-B": 0.08220286114365158,
+    "305 OA-C": 0.20884667760734543
+   },
+   "esame": {
+    "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2022,2023,2024; t robusto -1.85 sotto 3; probabilita' che non sia fortuna 0.00 sotto 0,80",
+    "probabilita": 2.563722372314809e-05,
+    "t": -1.8484096151650844,
+    "settimane_efficaci": 185,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "per_anno": {
+     "2021": 0.239214220586862,
+     "2022": -0.9513578549114743,
+     "2023": -0.6974546254162677,
+     "2024": -0.1399232097474541
+    },
+    "ogni_anno_positivo": false,
+    "famiglia": [
+     "299 CQ-C",
+     "306 AS-A",
+     "306 AS-B",
+     "306 AS-C"
+    ],
+    "misure": {
+     "sharpe": -0.9802651100948196,
+     "settimane": 208.0,
+     "asimmetria": 2.319465599952739,
+     "curtosi": 35.501245522638044,
+     "annuo": -0.3873803673720835
+    },
+    "non_ufficiali": {
+     "regola_fino_al_27_novembre": {
+      "probabilita": 3.085056453008259e-07,
+      "t": -1.9605302201896393,
+      "settimane": 208.0,
+      "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2022,2023,2024; t -1.96 sotto 3; probabilita' che non sia fortuna 0.00 sotto 0,80",
+      "passerebbe": false
+     },
+     "a_senza_incasso_fisso": {
+      "probabilita": 2.5760432256612276e-05,
+      "t": -1.8484096151650844,
+      "passerebbe": false
+     },
+     "controllo_13_ritardi": {
+      "ritardi": 13,
+      "rapporto": 0.7755485199153594,
+      "settimane_efficaci": 161,
+      "t": -1.7265454993002725,
+      "probabilita": 7.955488852913692e-05,
+      "passerebbe": false
+     },
+     "per_anno_composto": {
+      "2021": 0.17845049743567287,
+      "2022": -0.6809638477958442,
+      "2023": -0.5169116067273545,
+      "2024": -0.14213243474353643
+     },
+     "ogni_anno_positivo_composto": false
+    }
+   },
+   "esito": "non passa",
+   "punti": {
+    "controlli": {
+     "1_ore_a_caso": false,
+     "2_contro_bitcoin": false,
+     "3_scarto_largo": false,
+     "4_stop": false,
+     "5_senza_5_giorni": false
+    },
+    "da_sola": false,
+    "compagna_F5": false
+   }
+  },
+  "AS-B": {
+   "operazioni": 2271,
+   "giorni": 801,
+   "media_lorda": -0.004866351637493226,
+   "media_netta": -0.005851846621126527,
+   "mediana_netta": -0.018517030371876016,
+   "quota_in_guadagno": 0.3623954205195949,
+   "media_spese": 0.0013916869613396666,
+   "media_funding": -0.0004061919777063685,
+   "sopra_L_media": 0.004889794671507945,
+   "sopra_L_mediana": 0.0,
+   "composto": -0.5314439058913489,
+   "discesa_oraria": -0.6122688089470341,
+   "sharpe_52": -0.7468339920858046,
+   "per_anno_composto": {
+    "2021": 0.028409480628553085,
+    "2022": -0.3438656363937339,
+    "2023": -0.250465205610358,
+    "2024": -0.07357356823681804
+   },
+   "anni_negativi": 3,
+   "discesa_oraria_per_anno": {
+    "2021": -0.10913429201600122,
+    "2022": -0.43008899490488073,
+    "2023": -0.28570648691708345,
+    "2024": -0.08949065250152966
+   },
+   "discesa_settimanale": -0.5947521493605761,
+   "scatti": 2341,
+   "saltate_a_conto_pieno": 70,
+   "giorni_con_scatto": 801,
+   "per_anno": {
+    "2021": {
+     "operazioni": 367,
+     "giorni": 164,
+     "media_lorda": 0.0033615376757436285,
+     "media_netta": 0.002448099341686045,
+     "mediana_netta": -0.017323729002923956,
+     "quota_in_guadagno": 0.4032697547683924,
+     "media_spese": 0.0013995922278518572,
+     "media_funding": -0.0004861538937942772,
+     "sopra_L_media": 0.005516265097456499,
+     "sopra_L_mediana": 0.0,
+     "scatti": 367,
+     "saltate": 0,
+     "giorni_con_scatto": 164,
+     "composto": 0.028409480628553085,
+     "discesa_oraria": -0.10913429201600122
+    },
+    "2022": {
+     "operazioni": 629,
+     "giorni": 202,
+     "media_lorda": -0.0106381506510992,
+     "media_netta": -0.011224796469920102,
+     "mediana_netta": -0.028372241231115085,
+     "quota_in_guadagno": 0.3068362480127186,
+     "media_spese": 0.0013866573875844783,
+     "media_funding": -0.0008000115687635802,
+     "sopra_L_media": 0.005888328136214977,
+     "sopra_L_mediana": 0.0,
+     "scatti": 683,
+     "saltate": 54,
+     "giorni_con_scatto": 202,
+     "composto": -0.3438656363937339,
+     "discesa_oraria": -0.43008899490488073
+    },
+    "2023": {
+     "operazioni": 824,
+     "giorni": 268,
+     "media_lorda": -0.005812000428661222,
+     "media_netta": -0.0069222043405764355,
+     "mediana_netta": -0.014465318104057802,
+     "quota_in_guadagno": 0.3737864077669903,
+     "media_spese": 0.001389378798120885,
+     "media_funding": -0.0002791748862056737,
+     "sopra_L_media": 0.004276531741714314,
+     "sopra_L_mediana": 0.0,
+     "scatti": 840,
+     "saltate": 16,
+     "giorni_con_scatto": 268,
+     "composto": -0.250465205610358,
+     "discesa_oraria": -0.28570648691708345
+    },
+    "2024": {
+     "operazioni": 451,
+     "giorni": 167,
+     "media_lorda": -0.0017842212483077265,
+     "media_netta": -0.0031567689107813634,
+     "mediana_netta": -0.012680232455772667,
+     "quota_in_guadagno": 0.3858093126385809,
+     "media_spese": 0.0013964858428791688,
+     "media_funding": -2.3938180405534617e-05,
+     "sopra_L_media": 0.004107835599503756,
+     "sopra_L_mediana": 0.0,
+     "scatti": 451,
+     "saltate": 0,
+     "giorni_con_scatto": 167,
+     "composto": -0.07357356823681804,
+     "discesa_oraria": -0.08949065250152966
+    }
+   },
+   "cancello_0": {
+    "giorni": 801,
+    "giorni_per_anno": {
+     "2021": 164,
+     "2022": 202,
+     "2023": 268,
+     "2024": 167
+    },
+    "copertura_minuti": 1.0,
+    "passa": true
+   },
+   "ore_scartate": {
+    "ore_candidate": 2644,
+    "occupata": 282,
+    "apertura_gia_sopra": 15,
+    "senza_tocco": 6,
+    "senza_minuti_no": 0,
+    "uscita_senza_minuto": 0
+   },
+   "esposizione": {
+    "massima": 2.0,
+    "media": 0.016247424450549452,
+    "media_quando_dentro": 0.08302866335185728,
+    "quota_tempo_dentro": 0.1956845238095238,
+    "valore_sul_conto_massimo": 2.045976500562109
+   },
+   "minuto": {
+    "discesa_minuto": -0.6555308069748473,
+    "discesa_sui_minimi_dei_minuti": -0.6560491908741497,
+    "ora_della_peggiore": "2024-08-05 11:00:00",
+    "minimo_conto_su_valore_posizioni": 0.48087883131064785
+   },
+   "cinque_giorni_migliori": [
+    {
+     "data": "2022-06-07",
+     "somma_netta": 6.371453909929619,
+     "operazioni": 5
+    },
+    {
+     "data": "2021-05-19",
+     "somma_netta": 3.4734321816275378,
+     "operazioni": 26
+    },
+    {
+     "data": "2023-07-13",
+     "somma_netta": 1.3182458459715631,
+     "operazioni": 6
+    },
+    {
+     "data": "2024-08-05",
+     "somma_netta": 0.71452263127414,
+     "operazioni": 21
+    },
+    {
+     "data": "2021-10-13",
+     "somma_netta": 0.610950945145409,
+     "operazioni": 2
+    }
+   ],
+   "cinque_giorni_peggiori": [
+    {
+     "data": "2022-11-08",
+     "somma_netta": -3.484429205356297,
+     "operazioni": 20
+    },
+    {
+     "data": "2022-05-12",
+     "somma_netta": -0.7926965412373903,
+     "operazioni": 8
+    },
+    {
+     "data": "2024-11-11",
+     "somma_netta": -0.6356185542116216,
+     "operazioni": 12
+    },
+    {
+     "data": "2023-01-09",
+     "somma_netta": -0.5971748227971261,
+     "operazioni": 19
+    },
+    {
+     "data": "2022-07-18",
+     "somma_netta": -0.543954443729974,
+     "operazioni": 5
+    }
+   ],
+   "senza_5_giorni_migliori": {
+    "operazioni": 2211,
+    "giorni": 796,
+    "media_lorda": -0.010612690184578626,
+    "media_netta": -0.01165904531457558,
+    "mediana_netta": -0.020361432536756745,
+    "quota_in_guadagno": 0.35006784260515605,
+    "media_spese": 0.0013878146246164547,
+    "media_funding": -0.00034145949461950097,
+    "sopra_L_media": 0.004644688731134831,
+    "sopra_L_mediana": 0.0,
+    "composto": -0.733681021880836,
+    "discesa_oraria": -0.7376209928587817,
+    "sharpe_52": -2.411521343388357,
+    "per_anno_composto": {
+     "2021": -0.1498991634136938,
+     "2022": -0.5023844520689822,
+     "2023": -0.2967887301462675,
+     "2024": -0.10473437684574372
+    },
+    "anni_negativi": 4,
+    "passa": false
+   },
+   "ore_a_caso": {
+    "vero": -0.005851846621126527,
+    "media_caso": -0.001114656247729055,
+    "p95": 0.00023150748375405536,
+    "percentile_del_vero": 0.0,
+    "passa": false
+   },
+   "contro_btc": {
+    "media_differenza": -0.007188090892164593,
+    "mediana_differenza": -0.01924690771557441,
+    "media_btc": 0.0013362442710380664,
+    "per_anno": {
+     "2021": -0.005834422727020435,
+     "2022": -0.008384071502282804,
+     "2023": -0.00801867422808607,
+     "2024": -0.005104108062994425
+    },
+    "minuti_btc_mancanti": 0,
+    "passa": false
+   },
+   "scarto_largo": {
+    "operazioni": 2271,
+    "giorni": 801,
+    "media_lorda": -0.004866351637493226,
+    "media_netta": -0.011443127429055634,
+    "mediana_netta": -0.02406906911395422,
+    "quota_in_guadagno": 0.3232056362835755,
+    "media_spese": 0.006982967769268773,
+    "media_funding": -0.0004061919777063685,
+    "sopra_L_media": 0.004889794671507945,
+    "sopra_L_mediana": 0.0,
+    "composto": -0.7515489034519641,
+    "discesa_oraria": -0.7664572382168886,
+    "sharpe_52": -1.4235629837769468,
+    "per_anno_composto": {
+     "2021": -0.07130641382224856,
+     "2022": -0.4499985311652964,
+     "2023": -0.404428204034467,
+     "2024": -0.18328506150375634
+    },
+    "anni_negativi": 4,
+    "passa": false
+   },
+   "scarto_0_50": {
+    "operazioni": 2271,
+    "giorni": 801,
+    "media_lorda": -0.004866351637493226,
+    "media_netta": -0.015433394725780645,
+    "mediana_netta": -0.028034811072581503,
+    "quota_in_guadagno": 0.29722589167767505,
+    "media_spese": 0.010973235065993786,
+    "media_funding": -0.0004061919777063685,
+    "sopra_L_media": 0.004889794671507945,
+    "sopra_L_mediana": 0.0,
+    "composto": -0.8420967799432615,
+    "discesa_oraria": -0.8481670231884697,
+    "sharpe_52": -1.873429955531689,
+    "per_anno_composto": {
+     "2021": -0.13657386015001005,
+     "2022": -0.5151435420876376,
+     "2023": -0.49464970552262466,
+     "2024": -0.25361984051759445
+    },
+    "anni_negativi": 4
+   },
+   "stop": {
+    "composto": -0.5134151351488685,
+    "discesa_oraria": -0.597349961788508,
+    "sharpe_52": -0.7431233276385049,
+    "per_anno_composto": {
+     "2021": 0.028409480628553085,
+     "2022": -0.31169077591143945,
+     "2023": -0.2504652056103587,
+     "2024": -0.0828990639229551
+    },
+    "anni_negativi": 3,
+    "stop": [
+     "2022-11-08 19:00:00",
+     "2024-02-29 00:00:00"
+    ],
+    "passa": false
+   },
+   "dal_minuto_5": {
+    "operazioni": 2224,
+    "giorni": 792,
+    "media_lorda": -0.00474264547956498,
+    "media_netta": -0.005719503736417577,
+    "mediana_netta": -0.01825627312217039,
+    "quota_in_guadagno": 0.3642086330935252,
+    "media_spese": 0.0013918488293304205,
+    "media_funding": -0.000414990572477826,
+    "sopra_L_media": 0.004410703231178093,
+    "sopra_L_mediana": 0.0,
+    "composto": -0.5166017436270924,
+    "discesa_oraria": -0.5839894063376382,
+    "sharpe_52": -0.7257639442428098,
+    "per_anno_composto": {
+     "2021": -0.015931967439869354,
+     "2022": -0.31554515693393914,
+     "2023": -0.24111836733781145,
+     "2024": -0.05428318026037127
+    },
+    "anni_negativi": 4
+   },
+   "con_bitcoin": {
+    "operazioni": 2299,
+    "giorni": 806,
+    "media_lorda": -0.004868360060463069,
+    "media_netta": -0.0058580004895326465,
+    "mediana_netta": -0.018243846441459866,
+    "quota_in_guadagno": 0.3627664201826881,
+    "media_spese": 0.0013892271039360558,
+    "media_funding": -0.0003995866748664788,
+    "sopra_L_media": 0.004869753262668056,
+    "sopra_L_mediana": 0.0,
+    "composto": -0.5361952641686173,
+    "discesa_oraria": -0.6148778808281864,
+    "sharpe_52": -0.752577021227198,
+    "per_anno_composto": {
+     "2021": 0.025378758913253696,
+     "2022": -0.3510293176408378,
+     "2023": -0.2491638718989666,
+     "2024": -0.07171651720163974
+    },
+    "anni_negativi": 3,
+    "operazioni_su_bitcoin": 29
+   },
+   "compagne": {
+    "F5": {
+     "base": {
+      "sharpe": 2.0404583440381066,
+      "discesa": -0.40463678281398563,
+      "composto": 28.2131233481811,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 4.156962784620308,
+       "2022": 0.5720350861968502,
+       "2023": 0.5076436771980033,
+       "2024": 1.3901384016866385
+      }
+     },
+     "base_piu_btc": {
+      "sharpe": 2.200300413391119,
+      "discesa": -0.26111872400067304,
+      "composto": 19.39408287149268,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 3.1506579489285986,
+       "2022": 0.20091292156874396,
+       "2023": 0.7010562964602138,
+       "2024": 1.405232314545246
+      }
+     },
+     "miscela": {
+      "sharpe": 1.9524059070171482,
+      "discesa": -0.33833179247394196,
+      "composto": 13.044898443257743,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 2.8934563286691573,
+       "2022": 0.34541411100363106,
+       "2023": 0.328743928789927,
+       "2024": 1.0178367339569765
+      }
+     },
+     "miscela_70_30": {
+      "sharpe": 1.873621042785914,
+      "discesa": -0.3037912116837198,
+      "composto": 8.569704855751281,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 2.357006621497035,
+       "2022": 0.24036034161247066,
+       "2023": 0.24432657292033078,
+       "2024": 0.8469881035044522
+      }
+     },
+     "guadagno_sharpe": -0.08805243702095833,
+     "p95_caso": -0.07574261375098189,
+     "percentile_del_guadagno": 81.75,
+     "a_sharpe_piu_0_10": false,
+     "b_discesa": true,
+     "c_anni_negativi": true,
+     "d_meglio_base_piu_btc": false,
+     "e_contro_il_caso": false,
+     "passa": false
+    },
+    "F5T": {
+     "base": {
+      "sharpe": 2.1863363417272828,
+      "discesa": -0.33710040565870425,
+      "composto": 90.56013283272944,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 2.6059218870280563,
+       "2022": 1.4039544546374358,
+       "2023": 1.9182281872009947,
+       "2024": 2.6194669568709052
+      }
+     },
+     "base_piu_btc": {
+      "sharpe": 2.321161936431477,
+      "discesa": -0.2178394100749147,
+      "composto": 51.824065930422165,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 2.151549944650332,
+       "2022": 0.7085955830124087,
+       "2023": 1.9093970131086144,
+       "2024": 2.371827623786058
+      }
+     },
+     "miscela": {
+      "sharpe": 2.0908651940573058,
+      "discesa": -0.27632831771557875,
+      "composto": 35.125917602377726,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 1.9530111620512436,
+       "2022": 0.8884911652236376,
+       "2023": 1.2773565061185632,
+       "2024": 1.8445123191891568
+      }
+     },
+     "miscela_70_30": {
+      "sharpe": 2.014225951896273,
+      "discesa": -0.2444111188613679,
+      "composto": 21.18223873358941,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 1.6470774532274355,
+       "2022": 0.6684173422464801,
+       "2023": 1.003391857321703,
+       "2024": 1.5070796192797773
+      }
+     },
+     "guadagno_sharpe": -0.095471147669977,
+     "p95_caso": -0.056618890463794,
+     "percentile_del_guadagno": 9.790000000000001,
+     "a_sharpe_piu_0_10": false,
+     "b_discesa": true,
+     "c_anni_negativi": true,
+     "d_meglio_base_piu_btc": false,
+     "e_contro_il_caso": false,
+     "passa": false
+    }
+   },
+   "settimane_btc": {
+    "sopra_+5%": {
+     "settimane": 52,
+     "variante": -0.003075773366820902,
+     "F5": 0.013284286480685506,
+     "miscela": 0.010012274511184225,
+     "Bitcoin": 0.11572862082791885
+    },
+    "sotto_-5%": {
+     "settimane": 40,
+     "variante": -0.0011658521081155892,
+     "F5": 0.0435264711407272,
+     "miscela": 0.03458800649095864,
+     "Bitcoin": -0.10849307691252226
+    }
+   },
+   "correlazioni": {
+    "F5": -0.05908563098926995,
+    "F5T": 0.09120456378664707,
+    "Bitcoin": -0.0034130272869127946,
+    "305 OA-B": 0.011744573400560598,
+    "305 OA-C": 0.14016711750363436
+   },
+   "esame": {
+    "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2022,2023,2024; t robusto -1.59 sotto 3; probabilita' che non sia fortuna 0.00 sotto 0,80",
+    "probabilita": 2.183154215411054e-05,
+    "t": -1.5875352386654245,
+    "settimane_efficaci": 235,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "per_anno": {
+     "2021": 0.042405281834967945,
+     "2022": -0.3499100674614355,
+     "2023": -0.28183951867642054,
+     "2024": -0.07369854233558604
+    },
+    "ogni_anno_positivo": false,
+    "famiglia": [
+     "299 CQ-C",
+     "306 AS-A",
+     "306 AS-B",
+     "306 AS-C"
+    ],
+    "misure": {
+     "sharpe": -0.7468339920858046,
+     "settimane": 208.0,
+     "asimmetria": 3.553132717444581,
+     "curtosi": 60.33630773528144,
+     "annuo": -0.16576071165961853
+    },
+    "non_ufficiali": {
+     "regola_fino_al_27_novembre": {
+      "probabilita": 3.053783837551673e-06,
+      "t": -1.4936679841716092,
+      "settimane": 208.0,
+      "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2022,2023,2024; t -1.49 sotto 3; probabilita' che non sia fortuna 0.00 sotto 0,80",
+      "passerebbe": false
+     },
+     "a_senza_incasso_fisso": {
+      "probabilita": 2.1948817059658915e-05,
+      "t": -1.5875352386654245,
+      "passerebbe": false
+     },
+     "controllo_13_ritardi": {
+      "ritardi": 13,
+      "rapporto": 1.1470100508291599,
+      "settimane_efficaci": 239,
+      "t": -1.5996968293029514,
+      "probabilita": 1.878193817910572e-05,
+      "passerebbe": false
+     },
+     "per_anno_composto": {
+      "2021": 0.028409480628553085,
+      "2022": -0.3438656363937339,
+      "2023": -0.250465205610358,
+      "2024": -0.07357356823681804
+     },
+     "ogni_anno_positivo_composto": false
+    }
+   },
+   "esito": "non passa",
+   "punti": {
+    "controlli": {
+     "1_ore_a_caso": false,
+     "2_contro_bitcoin": false,
+     "3_scarto_largo": false,
+     "4_stop": false,
+     "5_senza_5_giorni": false
+    },
+    "da_sola": false,
+    "compagna_F5": false
+   }
+  },
+  "AS-C": {
+   "operazioni": 7344,
+   "giorni": 1259,
+   "media_lorda": 0.0010815749522558814,
+   "media_netta": -2.447377290786968e-05,
+   "mediana_netta": -0.01278719354387484,
+   "quota_in_guadagno": 0.4170751633986928,
+   "media_spese": 0.0013957464650394627,
+   "media_funding": -0.0002896977398757114,
+   "sopra_L_media": 0.0028794247176560385,
+   "sopra_L_mediana": 0.0,
+   "composto": -0.5379910845990584,
+   "discesa_oraria": -0.9188576285653328,
+   "sharpe_52": -0.10573632696277396,
+   "per_anno_composto": {
+    "2021": 1.0548542196015838,
+    "2022": -0.817729356689922,
+    "2023": -0.31274780859372076,
+    "2024": 0.794884387614663
+   },
+   "anni_negativi": 2,
+   "discesa_oraria_per_anno": {
+    "2021": -0.3808836352480143,
+    "2022": -0.8396105276122812,
+    "2023": -0.5276863426521872,
+    "2024": -0.3560697654865985
+   },
+   "discesa_settimanale": -0.9113161704626818,
+   "scatti": 8088,
+   "saltate_a_conto_pieno": 744,
+   "giorni_con_scatto": 1259,
+   "per_anno": {
+    "2021": {
+     "operazioni": 1314,
+     "giorni": 280,
+     "media_lorda": 0.015482660627631067,
+     "media_netta": 0.013563596700325918,
+     "mediana_netta": -0.011050576027464334,
+     "quota_in_guadagno": 0.4444444444444444,
+     "media_spese": 0.001406488223023267,
+     "media_funding": 0.0005125757042818848,
+     "sopra_L_media": 0.003900332158385391,
+     "sopra_L_mediana": 0.0,
+     "scatti": 1347,
+     "saltate": 33,
+     "giorni_con_scatto": 280,
+     "composto": 1.0548542196015838,
+     "discesa_oraria": -0.3808836352480143
+    },
+    "2022": {
+     "operazioni": 1912,
+     "giorni": 326,
+     "media_lorda": -0.013145268045299556,
+     "media_netta": -0.013460070149711428,
+     "mediana_netta": -0.020046416999762933,
+     "quota_in_guadagno": 0.3807531380753138,
+     "media_spese": 0.0013859062341025372,
+     "media_funding": -0.0010711041296906686,
+     "sopra_L_media": 0.0026229658580850606,
+     "sopra_L_mediana": 0.0,
+     "scatti": 2260,
+     "saltate": 348,
+     "giorni_con_scatto": 326,
+     "composto": -0.817729356689922,
+     "discesa_oraria": -0.8396105276122812
+    },
+    "2023": {
+     "operazioni": 2354,
+     "giorni": 343,
+     "media_lorda": -0.0016442064073489064,
+     "media_netta": -0.0024851785145511298,
+     "mediana_netta": -0.013050695833057173,
+     "quota_in_guadagno": 0.3954970263381478,
+     "media_spese": 0.0013928641571909243,
+     "media_funding": -0.0005518920499887021,
+     "sopra_L_media": 0.002644825932865181,
+     "sopra_L_mediana": 0.0,
+     "scatti": 2566,
+     "saltate": 212,
+     "giorni_con_scatto": 343,
+     "composto": -0.31274780859372076,
+     "discesa_oraria": -0.5276863426521872
+    },
+    "2024": {
+     "operazioni": 1764,
+     "giorni": 310,
+     "media_lorda": 0.009412179574927468,
+     "media_netta": 0.007700375791971631,
+     "mediana_netta": -0.005874294900358548,
+     "quota_in_guadagno": 0.46485260770975056,
+     "media_spese": 0.0014022571250372755,
+     "media_funding": 0.00030954665791856116,
+     "sopra_L_media": 0.002709993029322149,
+     "sopra_L_mediana": 0.0,
+     "scatti": 1915,
+     "saltate": 151,
+     "giorni_con_scatto": 310,
+     "composto": 0.794884387614663,
+     "discesa_oraria": -0.3560697654865985
+    }
+   },
+   "cancello_0": {
+    "giorni": 1259,
+    "giorni_per_anno": {
+     "2021": 280,
+     "2022": 326,
+     "2023": 343,
+     "2024": 310
+    },
+    "copertura_minuti": 1.0,
+    "passa": true
+   },
+   "ore_scartate": {
+    "ore_candidate": 11955,
+    "occupata": 3812,
+    "apertura_gia_sopra": 40,
+    "senza_tocco": 15,
+    "senza_minuti_no": 0,
+    "uscita_senza_minuto": 10
+   },
+   "esposizione": {
+    "massima": 2.15,
+    "media": 0.26270604395604397,
+    "media_quando_dentro": 0.30039267015706805,
+    "quota_tempo_dentro": 0.8745421245421245,
+    "valore_sul_conto_massimo": 3.428052125052225
+   },
+   "minuto": {
+    "discesa_minuto": -0.9237978984654214,
+    "discesa_sui_minimi_dei_minuti": -0.926452310920529,
+    "ora_della_peggiore": "2023-11-09 16:00:00",
+    "minimo_conto_su_valore_posizioni": 0.236333822480788
+   },
+   "cinque_giorni_migliori": [
+    {
+     "data": "2021-05-19",
+     "somma_netta": 9.024900059310545,
+     "operazioni": 39
+    },
+    {
+     "data": "2022-05-12",
+     "somma_netta": 4.671507754448708,
+     "operazioni": 40
+    },
+    {
+     "data": "2022-07-27",
+     "somma_netta": 4.12120078927554,
+     "operazioni": 40
+    },
+    {
+     "data": "2024-08-05",
+     "somma_netta": 4.078671660579629,
+     "operazioni": 40
+    },
+    {
+     "data": "2023-07-13",
+     "somma_netta": 2.8739694423974576,
+     "operazioni": 32
+    }
+   ],
+   "cinque_giorni_peggiori": [
+    {
+     "data": "2022-11-08",
+     "somma_netta": -9.41285250547694,
+     "operazioni": 37
+    },
+    {
+     "data": "2022-05-11",
+     "somma_netta": -7.420557952247447,
+     "operazioni": 38
+    },
+    {
+     "data": "2022-06-12",
+     "somma_netta": -3.06911027327805,
+     "operazioni": 18
+    },
+    {
+     "data": "2021-12-03",
+     "somma_netta": -2.187871540123653,
+     "operazioni": 10
+    },
+    {
+     "data": "2022-11-07",
+     "somma_netta": -1.5146764853568986,
+     "operazioni": 15
+    }
+   ],
+   "senza_5_giorni_migliori": {
+    "operazioni": 7153,
+    "giorni": 1254,
+    "media_lorda": -0.002350145231183469,
+    "media_netta": -0.0034880448894515975,
+    "mediana_netta": -0.014700823328055557,
+    "quota_in_guadagno": 0.4023486648958479,
+    "media_spese": 0.001393446953896155,
+    "media_funding": -0.0002555472956280265,
+    "sopra_L_media": 0.002802530696041158,
+    "sopra_L_mediana": 0.0,
+    "composto": -0.8401713308841188,
+    "discesa_oraria": -0.9512599649180437,
+    "sharpe_52": -0.6712947552160523,
+    "per_anno_composto": {
+     "2021": 0.42672222986967356,
+     "2022": -0.8750771253199212,
+     "2023": -0.3987637615355941,
+     "2024": 0.49151675542182516
+    },
+    "anni_negativi": 2,
+    "passa": false
+   },
+   "ore_a_caso": {
+    "vero": -2.447377290786968e-05,
+    "media_caso": 0.00031000567323229903,
+    "p95": 0.0025036320279704064,
+    "percentile_del_vero": 42.1,
+    "passa": false
+   },
+   "contro_btc": {
+    "media_differenza": -0.003269237755660856,
+    "mediana_differenza": -0.01551228641897335,
+    "media_btc": 0.0032447639827529852,
+    "per_anno": {
+     "2021": 0.004833847003305183,
+     "2022": -0.008843453134043333,
+     "2023": -0.0061714291070121925,
+     "2024": 0.0006095631917693982
+    },
+    "minuti_btc_mancanti": 0,
+    "passa": false
+   },
+   "scarto_largo": {
+    "operazioni": 7344,
+    "giorni": 1259,
+    "media_lorda": 0.0010815749522558814,
+    "media_netta": -0.005632512820201303,
+    "mediana_netta": -0.018354764069569478,
+    "quota_in_guadagno": 0.38657407407407407,
+    "media_spese": 0.007003785512332896,
+    "media_funding": -0.0002896977398757114,
+    "sopra_L_media": 0.0028794247176560385,
+    "sopra_L_mediana": 0.0,
+    "composto": -0.9407428880604358,
+    "discesa_oraria": -0.9847810788701054,
+    "sharpe_52": -1.1186489606280354,
+    "per_anno_composto": {
+     "2021": 0.4254730000462632,
+     "2022": -0.8937958977028582,
+     "2023": -0.6436504347248708,
+     "2024": 0.0984086888750264
+    },
+    "anni_negativi": 2,
+    "passa": false
+   },
+   "scarto_0_50": {
+    "operazioni": 7344,
+    "giorni": 1259,
+    "media_lorda": 0.0010815749522558814,
+    "media_netta": -0.009634675970105814,
+    "mediana_netta": -0.022331600159351365,
+    "quota_in_guadagno": 0.36451525054466233,
+    "media_spese": 0.011005948662237405,
+    "media_funding": -0.0002896977398757114,
+    "sopra_L_media": 0.0028794247176560385,
+    "sopra_L_mediana": 0.0,
+    "composto": -0.9863821741526418,
+    "discesa_oraria": -0.9955917230402463,
+    "sharpe_52": -1.8364345336256631,
+    "per_anno_composto": {
+     "2021": 0.09732574494481594,
+     "2022": -0.9278732989274588,
+     "2023": -0.7773451763491863,
+     "2024": -0.22724107404944627
+    },
+    "anni_negativi": 3
+   },
+   "stop": {
+    "composto": -0.7889984498197442,
+    "discesa_oraria": -0.9325456614657766,
+    "sharpe_52": -0.660250523733714,
+    "per_anno_composto": {
+     "2021": 0.15189571061111007,
+     "2022": -0.7813049727355198,
+     "2023": -0.3574072909760172,
+     "2024": 0.3034602248138394
+    },
+    "anni_negativi": 2,
+    "stop": [
+     "2021-05-20 00:00:00",
+     "2022-01-22 05:00:00",
+     "2022-05-11 12:00:00",
+     "2022-06-13 08:00:00",
+     "2022-10-31 13:00:00",
+     "2022-11-08 19:00:00",
+     "2023-06-10 18:00:00",
+     "2023-10-19 01:00:00",
+     "2024-08-05 12:00:00"
+    ],
+    "passa": false
+   },
+   "dal_minuto_5": {
+    "operazioni": 7262,
+    "giorni": 1255,
+    "media_lorda": 0.0012874513508534416,
+    "media_netta": 0.00018645489069605645,
+    "mediana_netta": -0.012607138408416754,
+    "quota_in_guadagno": 0.4179289451941614,
+    "media_spese": 0.0013959122213017617,
+    "media_funding": -0.00029491576114437667,
+    "sopra_L_media": 0.0027086636340470076,
+    "sopra_L_mediana": 0.0,
+    "composto": -0.49442462836817347,
+    "discesa_oraria": -0.9162212310404636,
+    "sharpe_52": -0.06420474609495604,
+    "per_anno_composto": {
+     "2021": 1.134293853604174,
+     "2022": -0.8082215784341304,
+     "2023": -0.34078277968683324,
+     "2024": 0.8737144782068231
+    },
+    "anni_negativi": 2
+   },
+   "con_bitcoin": {
+    "operazioni": 7436,
+    "giorni": 1259,
+    "media_lorda": 0.0011397675158412125,
+    "media_netta": 2.5922349241966577e-05,
+    "mediana_netta": -0.012607138408416754,
+    "quota_in_guadagno": 0.4175632060247445,
+    "media_spese": 0.0013929651741753436,
+    "media_funding": -0.000279120007576098,
+    "sopra_L_media": 0.00286169141038297,
+    "sopra_L_mediana": 0.0,
+    "composto": -0.5270577812295422,
+    "discesa_oraria": -0.9171199849569273,
+    "sharpe_52": -0.09481751445765525,
+    "per_anno_composto": {
+     "2021": 1.04164810297062,
+     "2022": -0.816631107119793,
+     "2023": -0.2979215470489427,
+     "2024": 0.7993509915387385
+    },
+    "anni_negativi": 2,
+    "operazioni_su_bitcoin": 107
+   },
+   "compagne": {
+    "F5": {
+     "base": {
+      "sharpe": 2.0404583440381066,
+      "discesa": -0.40463678281398563,
+      "composto": 28.2131233481811,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 4.156962784620308,
+       "2022": 0.5720350861968502,
+       "2023": 0.5076436771980033,
+       "2024": 1.3901384016866385
+      }
+     },
+     "base_piu_btc": {
+      "sharpe": 2.200300413391119,
+      "discesa": -0.26111872400067304,
+      "composto": 19.39408287149268,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 3.1506579489285986,
+       "2022": 0.20091292156874396,
+       "2023": 0.7010562964602138,
+       "2024": 1.405232314545246
+      }
+     },
+     "miscela": {
+      "sharpe": 1.961015577845482,
+      "discesa": -0.2852650877847839,
+      "composto": 14.195113278539788,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 3.5190355459027645,
+       "2022": 0.08384821045570812,
+       "2023": 0.32015628728812473,
+       "2024": 1.34998111051349
+      }
+     },
+     "miscela_70_30": {
+      "sharpe": 1.833681803498864,
+      "discesa": -0.30462184480221366,
+      "composto": 9.611356251114428,
+      "anni_negativi": 1,
+      "per_anno": {
+       "2021": 3.1867885729190366,
+       "2022": -0.10829265943151833,
+       "2023": 0.2297679186842858,
+       "2024": 1.3112363749097287
+      }
+     },
+     "guadagno_sharpe": -0.07944276619262447,
+     "p95_caso": -0.04072163983518037,
+     "percentile_del_guadagno": 70.50999999999999,
+     "a_sharpe_piu_0_10": false,
+     "b_discesa": true,
+     "c_anni_negativi": true,
+     "d_meglio_base_piu_btc": false,
+     "e_contro_il_caso": false,
+     "passa": false
+    },
+    "F5T": {
+     "base": {
+      "sharpe": 2.1863363417272828,
+      "discesa": -0.33710040565870425,
+      "composto": 90.56013283272944,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 2.6059218870280563,
+       "2022": 1.4039544546374358,
+       "2023": 1.9182281872009947,
+       "2024": 2.6194669568709052
+      }
+     },
+     "base_piu_btc": {
+      "sharpe": 2.321161936431477,
+      "discesa": -0.2178394100749147,
+      "composto": 51.824065930422165,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 2.151549944650332,
+       "2022": 0.7085955830124087,
+       "2023": 1.9093970131086144,
+       "2024": 2.371827623786058
+      }
+     },
+     "miscela": {
+      "sharpe": 2.127154330955817,
+      "discesa": -0.2821479743169325,
+      "composto": 38.26141331990206,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 2.4450119660431566,
+       "2022": 0.5378366166627635,
+       "2023": 1.2666292491389384,
+       "2024": 2.2695238386687393
+      }
+     },
+     "miscela_70_30": {
+      "sharpe": 2.0343598362329236,
+      "discesa": -0.25375847719939026,
+      "composto": 23.752449790901338,
+      "anni_negativi": 0,
+      "per_anno": {
+       "2021": 2.322979463347807,
+       "2022": 0.21656359904157596,
+       "2023": 0.984735436495759,
+       "2024": 2.084985231815985
+      }
+     },
+     "guadagno_sharpe": -0.05918201077146579,
+     "p95_caso": -0.01791275807321432,
+     "percentile_del_guadagno": 63.7,
+     "a_sharpe_piu_0_10": false,
+     "b_discesa": true,
+     "c_anni_negativi": true,
+     "d_meglio_base_piu_btc": false,
+     "e_contro_il_caso": false,
+     "passa": false
+    }
+   },
+   "settimane_btc": {
+    "sopra_+5%": {
+     "settimane": 52,
+     "variante": 0.022940731966620945,
+     "F5": 0.013284286480685506,
+     "miscela": 0.015215575577872596,
+     "Bitcoin": 0.11572862082791885
+    },
+    "sotto_-5%": {
+     "settimane": 40,
+     "variante": -0.0264651827000994,
+     "F5": 0.0435264711407272,
+     "miscela": 0.02952814037256188,
+     "Bitcoin": -0.10849307691252226
+    }
+   },
+   "correlazioni": {
+    "F5": -0.03787851789978669,
+    "F5T": -0.02364254866256686,
+    "Bitcoin": 0.2978462379674473,
+    "305 OA-B": 0.19358435213729033,
+    "305 OA-C": 0.4028396528341672
+   },
+   "esame": {
+    "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2022,2023; t robusto -0.20 sotto 3; probabilita' che non sia fortuna 0.00 sotto 0,80",
+    "probabilita": 0.00041978419630541456,
+    "t": -0.20241600909550195,
+    "settimane_efficaci": 191,
+    "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+    "per_anno": {
+     "2021": 0.840553894742467,
+     "2022": -1.4278296427315789,
+     "2023": -0.3162124185346309,
+     "2024": 0.6883938655741634
+    },
+    "ogni_anno_positivo": false,
+    "famiglia": [
+     "299 CQ-C",
+     "306 AS-A",
+     "306 AS-B",
+     "306 AS-C"
+    ],
+    "misure": {
+     "sharpe": -0.10573632696277396,
+     "settimane": 208.0,
+     "asimmetria": -0.6113632720670436,
+     "curtosi": 15.963201582684455,
+     "annuo": -0.05377357523739484
+    },
+    "non_ufficiali": {
+     "regola_fino_al_27_novembre": {
+      "probabilita": 7.541720024708901e-06,
+      "t": -0.21147265392554793,
+      "settimane": 208.0,
+      "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2022,2023; t -0.21 sotto 3; probabilita' che non sia fortuna 0.00 sotto 0,80",
+      "passerebbe": false
+     },
+     "a_senza_incasso_fisso": {
+      "probabilita": 0.00042189045074825883,
+      "t": -0.20241600909550195,
+      "passerebbe": false
+     },
+     "controllo_13_ritardi": {
+      "ritardi": 13,
+      "rapporto": 0.6711733751838432,
+      "settimane_efficaci": 140,
+      "t": -0.17324933474656667,
+      "probabilita": 0.002143209578935348,
+      "passerebbe": false
+     },
+     "per_anno_composto": {
+      "2021": 1.0548542196015838,
+      "2022": -0.817729356689922,
+      "2023": -0.31274780859372076,
+      "2024": 0.794884387614663
+     },
+     "ogni_anno_positivo_composto": false
+    }
+   },
+   "esito": "non passa",
+   "punti": {
+    "controlli": {
+     "1_ore_a_caso": false,
+     "2_contro_bitcoin": false,
+     "3_scarto_largo": false,
+     "4_stop": false,
+     "5_senza_5_giorni": false
+    },
+    "da_sola": false,
+    "compagna_F5": false
+   }
+  }
+ }
+}
