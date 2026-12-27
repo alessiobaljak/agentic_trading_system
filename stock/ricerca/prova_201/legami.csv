@@ -1,0 +1,718 @@
+sim,ordinaria,modo,nome
+TXCP.PRB,TXCP,radice,"Texas Capital Bancshares, Inc. Depositary Shares Each Representing a 1/40th Interest in a Share of 5.75% Fixed-Rate Non-Cumulative Perpetual Preferred Stock, Series B"
+WFC.PRA,WFC,radice,"Wells Fargo & Company Depositary Shares, each representing a 1/1, 000th interest in a share of Non-Cumulative Perpetual Class A Preferred Stock, Series AA"
+EFC.PRC,EFC,radice,Ellington Financial Inc. 8.625% Series C Fixed-Rate Reset Cumulative Redeemable Preferred Stock
+BWBBP,BWB,nome,"Bridgewater Bancshares, Inc. Depositary Shares, Each Representing a 1/100th Interest in a Share of 5.875% Non-Cumulative Perpetual Preferred Stock, Series A"
+EFC.PRB,EFC,radice,Ellington Financial Inc. 6.250% Series B Fixed-Rate Reset Cumulative Redeemable Preferred Stock
+BW.PRA,BW,radice,"Babcock & Wilcox Enterprises, Inc. 7.75% Series A Cumulative Perpetual Preferred Stock"
+AMH.PRH,AMH,radice,American Homes 4 Rent Series H cumulative redeemable perpetual Preferred Shares of Beneficial Interest
+AMH.PRG,AMH,radice,American Homes 4 Rent Series G cumulative redeemable perpetual preferred shares of beneficial interest
+WAL.PRA,WAL,radice,"Western Alliance Bancorporation Depositary Shares, Each Representing a 1/ 400th Interest in a Share of 4.250% Fixed-Rate Non-Cumulative Perpetual Preferred Stock, Series A"
+VOYA.PRB,VOYA,radice,"Voya Financial, Inc. Depositary Shares, each representing a 1/40th interest in a share of 5.35% Fixed-Rate Reset Non-Cumulative Preferred Stock, Series B"
+VNO.PRO,VNO,radice,"Vornado Realty Trust 4.45% Series O Cumulative Redeemable Preferred Shares, Liquidation Preference $25.00 Per Share"
+VNO.PRN,VNO,radice,"Vornado Realty Trust 5.25% Series N Cumulative Redeemable Preferred Shares of Beneficial Interest, liquidation preference $25.00 per share"
+VNO.PRM,VNO,radice,"Vornado Realty Trust 5.25% Series M Cumulative Redeemable Preferred Shares of Beneficial Interest, liquidation preference $25.00 per share, no par value per share"
+VNO.PRL,VNO,radice,"VORNADO REALTY TRUST 5.40% Series L Cumulative Redeemable Preferred Shares of Beneficial Interest, liquidation preference $25.00 per share"
+VLYPP,VLY,nome,"Valley National Bancorp 6.25% Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series A"
+VLYPO,VLY,nome,"Valley National Bancorp 5.50% Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series B"
+VLYPN,VLY,nome,"Valley National Bancorp 8.250% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series C"
+IVR.PRC,IVR,radice,"Invesco Mortgage Capital Inc. 7.5% Fixed-to-Floating Series C Cumulative Redeemable Preferred Stock, Liquation Preference $25.00 per Share"
+BUSEP,BUSE,nome,"First Busey Corporation Depositary Shares, Each Representing a 1/40thInterest in a Share of 8.25% Fixed-Rate Series B Non-Cumulative Perpetual Preferred Stock, $0.001 par value"
+AXS.PRE,AXS,radice,"AXIS Capital Holdings Limited Depositary Shares, each representing 1/100th interest in a share of the Issuers 5.50% Series E Preferred Shares"
+UZF,AD,nome,"Array Digital Infrastructure, Inc. 5.500% Senior Notes due 2070"
+UZE,AD,nome,"Array Digital Infrastructure, Inc. 5.500% Senior Notes due 2070"
+UZD,AD,nome,"Array Digital Infrastructure, Inc. 6.250% Senior Notes due 2069"
+USB.PRS,USB,radice,"U.S. Bancorp Depositary Shares, each representing a 1/1, 000th interest in a share of Series O Non- Cumulative Perpetual Preferred Stock"
+USB.PRR,USB,radice,"U.S. Bancorp Depositary Shares, Each Representing a 1/1, 000th Interest in a Share of Series M Non- Cumulative Perpetual Preferred Stock"
+USB.PRQ,USB,radice,"U.S. Bancorp Depositary Shares, Each Representing a 1/1, 000th Interest in a Share of Series L Non- Cumulative Perpetual Preferred Stock"
+USB.PRP,USB,radice,"U.S. Bancorp Depositary Shares each representing a 1/1,000th interest in a share of Series K Non-Cumulative Perpetual Preferred Stock"
+USB.PRA,USB,radice,U.S. Bancorp Depositary Shares (each representing a 1/100th interest in a share of Series A Non-Cumulative Preferred Stock)
+UNMA,UNM,nome,Unum Group 6.250% Junior Subordinated Notes due 2058
+UMH.PRD,UMH,radice,"UMH Properties, Inc. 6.375% Series D Cumulative Redeemable Preferred Stock, Liquidation Preference $25 per share"
+UMBFO,UMBF,nome,"UMB Financial Corporation Depositary Shares Each Representing a 1/400th Interest in a Share of 7.750% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series B"
+ECCV,ECC,nome,Eagle Point Credit Company 5.375% Notes due 2029
+ECCU,ECC,nome,Eagle Point Credit Company 7.75% Notes due 2030
+ECCC,ECC,nome,Eagle Point Credit Company 6.50% Series C Term Preferred Shares due 2031
+ECC.PRD,ECC,radice,Eagle Point Credit Company 6.75% Series D Preferred Shares
+TRTX.PRC,TRTX,radice,"TPG RE Finance Trust, Inc. 6.25% Series C Cumulative Redeemable Preferred Stock"
+TRTN.PRG,,radice,Triton International Limited 7.500% Series G Cumulative Redeemable Perpetual Preference Shares
+TRTN.PRF,,radice,Triton International Limited 7.625% Series F Cumulative Redeemable Perpetual Preference Shares
+TRTN.PRE,,radice,Triton International Limited 5.75% Series E Cumulative Redeemable Perpetual Preference Shares
+TRTN.PRD,,radice,Triton International Limited 6.875% Series D Cumulative Redeemable Perpetual Preference Shares
+TRTN.PRC,,radice,Triton International Limited 7.375% Series C Cumulative Redeemable Perpetual Preference Shares
+TRTN.PRB,,radice,Triton International Limited 8.00% Series B Cumulative Redeemable Perpetual Preference Shares
+TRTN.PRA,,radice,Triton International Limited 8.50% Series A Cumulative Redeemable Perpetual Preference Shares
+TRNZ,TRIN,nome,Trinity Capital Inc. 7.875% Notes due 2029
+TRNI,TRIN,nome,Trinity Capital Inc. 7.875% Notes Due 2029
+TPTS,,nome,"Terra Property Trust, Inc. 7.00% Senior Secured Notes due 2029"
+TPGXL,,nome,"TPG Operating Group II, L.P. 6.950% Fixed-Rate Junior Subordinated Notes due 2064"
+TMUSZ,TMUS,nome,"T-Mobile US, Inc. 5.500% Senior Notes due March 2070"
+TMUSL,TMUS,nome,"T-Mobile US, Inc. 6.250% Senior Notes due 2069"
+TMUSI,TMUS,nome,"T-Mobile US, Inc. 5.500% Senior Notes due June 2070"
+ADC.PRA,ADC,radice,"Agree Realty Corporation Depositary Shares, each representing 1/1,000th of a 4.250% Series A Cumulative Redeemable Preferred Stock"
+TFIN.PR,TFIN,radice,"Triumph Financial, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 7.125% Series C Fixed-Rate Non-Cumulative Perpetual Preferred Stock"
+TFC.PRR,TFC,radice,"Truist Financial Corporation Depositary Shares, each representing 1/1,000th interest in a share of Series R Non-Cumulative Perpetual Preferred Stock"
+TFC.PRO,TFC,radice,"Truist Financial Corporation Depositary Shares, Each Representing a 1/1,000th Interest in a Share of Series O Non-Cumulative Perpetual Preferred Stock"
+TFC.PRI,TFC,radice,"Truist Financial Corporation Depositary Shares, each representing 1/4,000th interest in a share of Series I Non-Cumulative Perpetual Preferred Stock"
+TEN.PRF,TEN,radice,"Tsakos Energy Navigation Limited Series F Fixed-to-Floating Rate Cumulative Redeemable Perpetual Preferred Shares, par value $1.00"
+TEN.PRE,TEN,radice,"Tsakos Energy Navigation Limited Series E Fixed-to-Floating Rate Cumulative Redeemable Perpetual Preferred Shares, par value $1.00"
+TDS.PRV,TDS,radice,"Telephone and Data Systems, Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a 6.000% Series VV Cumulative Redeemable Perpetual Preferred Stock"
+TDS.PRU,TDS,radice,"Telephone and Data Systems, Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a 6.625% Series UU Cumulative Redeemable Perpetual Preferred Stock"
+TCPA,,nome,TransCanada PipeLines Limited 6.250% Junior Subordinated Notes due 2085
+TBB,T,nome,AT&T Inc. 5.350 Percent Global Notes due 2066
+T.PRC,T,radice,"AT&T Inc. Depositary Shares, each representing a 1/1,000th interest in a share of 4.750% Perpetual Preferred Stock, Series C"
+T.PRA,T,radice,"AT&T Inc. Depositary Shares, each representing a 1/1,000th interest in a share of 5.000% Perpetual Preferred Stock, Series A"
+SYF.PRA,SYF,radice,"Synchrony Financial Depositary Shares, each Representing a 1/40th Interest in a Share of 5.625% Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series A"
+STRRP,STRR,nome,"Star Equity Holdings, Inc. 10% Series A Cumulative Perpetual Preferred Stock"
+STRK,MSTR,nome,Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock
+STRC,,nome,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock
+DX.PRD,DX,radice,"Dynex Capital, Inc. 9.375% Series D Fixed-Rate Cumulative Redeemable Preferred Stock"
+DX.PRC,DX,radice,"Dynex Capital, Inc. 6.900% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock"
+SRJN,SR,nome,Spire Inc. 6.375% Junior Subordinated Notes due 2086
+SRG.PRA,SRG,radice,Seritage Growth Properties 7.00% Series A Cumulative Redeemable Preferred Shares of Beneficial Interest
+SREA,SRE,nome,Sempra 5.750% Junior Subordinated Notes due 2079
+SQFTP,SQFT,nome,"Presidio Property Trust, Inc. 9.375% Series D Cumulative Redeemable Perpetual Preferred Stock, $0.01 par value per share"
+SPME,SPMC,nome,"Sound Point Meridian Capital, Inc. 7.875% Series B Preferred Shares due 2030"
+SOJE,SO,nome,"The Southern Company Series 2020C 4.20% Junior Subordinated Notes due October 15, 2060"
+SOJD,SO,nome,"The Southern Company Series 2020A 4.95% Junior Subordinated Notes due January 30, 2080"
+SOJC,SO,nome,"The Southern Company Series 2017B 5.25% Junior Subordinated Notes due December 1, 2077"
+SNUS.PRH,,radice,"Santander Holdings USA, Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a Share of Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series H"
+ADAMZ,ADAM,nome,"Adamas Trust, Inc. 7.000% Series G Cumulative Redeemable Preferred Stock, $0.01 par value per share"
+ADAMO,ADAM,nome,"Adamas Trust, Inc. 9.250% Senior Notes Due 2031"
+SLNHP,SLNH,nome,"Soluna Holdings, Inc 9.0% Series A Cumulative Perpetual Preferred Stock"
+SLMBP,SLM,nome,"SLM Corporation Floating Rate Non-Cumulative Preferred Stock, Series B"
+SLG.PRI,SLG,radice,SL GREEN REALTY CORP 6.50% Series I Cumulative Redeemable Preferred Stock
+INN.PRF,INN,radice,"Summit Hotel Properties, Inc. 5.875% Series F Cumulative Redeemable Preferred Stock"
+INN.PRE,INN,radice,"Summit Hotel Properties, Inc. 6.250% Series E Cumulative Redeemable Preferred Stock"
+ADAMN,ADAM,nome,"Adamas Trust, Inc. 8.00% Series D Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock"
+DUKB,DUK,nome,Duke Energy Corporation 5.625% Junior Subordinated Debentures due 2078
+DUK.PRA,DUK,radice,"Duke Energy Corporation Depositary Shares, each representing a 1/1,000th interest in a share of 5.75% Series A Cumulative Redeemable Perpetual Preferred Stock"
+ADAMM,ADAM,nome,"Adamas Trust, Inc. 7.875% Series E Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock"
+DTW,,nome,DTE Energy Company 2017 Series E 5.25% Junior Subordinated Debentures due 2077
+ADAML,ADAM,nome,"Adamas Trust, Inc. 6.875% Series F Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock, $0.01 par value per share"
+ALTG.PRA,ALTG,radice,Alta Equipment Group Inc. Depositary Shares (each representing 1/1000th in a share of 10% Series A Cumulative Perpetual Preferred Stock)
+SIGIP,SIGI,nome,"Selective Insurance Group, Inc. Depositary Shares, each representing a 1/1,000th interest in a share of 4.60% Non-Cumulative Preferred Stock, Series B"
+DTK,,nome,DTE Energy Company 2025 Series H 6.25% Junior Subordinated Debentures due 2085
+ADAMK,ADAM,nome,"Adamas Trust, Inc. 9.600% Senior Notes Due 2031"
+DTG,,nome,DTE Energy Company 2021 Series E 4.375% Junior Subordinated Debentures
+ADAMI,ADAM,nome,"Adamas Trust, Inc. 9.125% Senior Notes Due 2029"
+SHO.PRI,SHO,radice,"Sunstone Hotel Investors, Inc. 5.70% Series I Cumulative Redeemable Preferred Stock"
+SHO.PRH,SHO,radice,"Sunstone Hotel Investors, Inc. 6.125% Series H Cumulative Redeemable Preferred Stock"
+ADAMH,ADAM,nome,"Adamas Trust, Inc. 9.875% Senior Notes Due 2030"
+CHAD,,nome,DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock
+SFB,SF,nome,Stifel Financial Corp.5.20 percent Senior Notes due 2047
+SF.PRD,SF,radice,"Stifel Financial Corp. Depositary Shares, Each Representing 1/1,000th Interest in a Share of 4.50% Non- Cumulative Preferred Stock, Series D"
+INBKZ,INBK,nome,First Internet Bancorp 6.0% Fixed-to-Floating Rate Subordinated Notes Due 2029
+SF.PRC,SF,radice,"Stifel Financial Corp. Depositary Shares, Each Representing 1/1, 000th Interest in a Share of 6.125% Non Cumulative Preferred Stock, Series C"
+SF.PRB,SF,radice,"Stifel Financial Corp. Depositary Shares, Each Representing 1/1,000th Interest in a Share of 6.25% Non-Cumulative Preferred Stock, Series B"
+SEAL.PRB,,radice,Seapeak LLC 8.50% Series B Fixed-to-Floating Rate Cumulative Redeemable Perpetual Preferred Units
+SEAL.PRA,,radice,Seapeak LLC 9.00% Series A Cumulative Redeemable Perpetual Preferred Units
+DTB,,nome,DTE Energy Company 2020 Series G 4.375% Junior Subordinated Debentures due 2080
+IMPPP,IMPP,nome,Imperial Petroleum Inc. 8.75% Series A Cumulative Redeemable Perpetual Preferred Shares
+ADAMG,ADAM,nome,"Adamas Trust, Inc. 9.125% Senior Notes Due 2030"
+SCHW.PRJ,SCHW,radice,"The Charles Schwab Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of 4.450% Non-Cumulative Perpetual Preferred Stock, Series J"
+SCHW.PRD,SCHW,radice,"Charles Schwab Corporation Depositary Shares each representing 1/40th interest in a share of 5.95% Non-Cumulative Perpetual Preferred Stock, Series D"
+DSX.PRB,DSX,radice,"DIANA SHIPPING INC 8.875% Series B Cumulative Redeemable Perpetual Preferred Shares, $0.01 par value"
+SCE.PRN,,radice,SCE Trust VIII 6.95% Trust Preference Securities
+SCE.PRM,,radice,SCE Trust VII 7.50% Trust Preference Securities
+SCE.PRL,,radice,SCE TRUST VI 5.00% Trust Preference Securities
+SCE.PRG,,radice,SCE TRUST II 5.10% Trust Preference Securities
+SCCG,SACH,nome,Sachem Capital Corp. 8.00% Notes due 2027
+SCCF,SACH,nome,Sachem Capital Corp. 7.125% Notes due 2027
+SCCE,SACH,nome,Sachem Capital Corp. 6.00% Notes due 2027
+SCCD,SACH,nome,Sachem Capital Corp. 6.00% Notes due 2026
+SAZ,SAR,nome,Saratoga Investment Corp. 8.50% Notes due 2028
+SAY,SAR,nome,Saratoga Investment Corp. 8.125% Notes due 2027
+SAX,SAR,nome,Saratoga Investment Corp. 8.00% Notes due 2031
+SAV,SAR,nome,Saratoga Investment Corp. 7.50% Notes due 2031
+SATS,ASST,nome,"Strive, Inc. 15% Series A Perpetual SATS Preferred Stock"
+SATA,,nome,"Strive, Inc. Variable Rate Series A Perpetual Preferred Stock"
+SAJ,SAR,nome,Saratoga Investment Corp. 8.00% Notes due 2027
+IIPR.PRB,IIPR,radice,"Innovative Industrial Properties, Inc. 9.25% Series B Cumulative Redeemable Preferred Stock"
+IIPR.PRA,IIPR,radice,"Innovative Industrial Properties, Inc.9.00 Percent Series A Cumulative Redeemable Preferred Stock"
+RZC,RGA,nome,"Reinsurance Group of America, Incorporated 7.125% Fixed-Rate Reset Subordinated Debentures due 2052"
+ABXL,ABX,nome,"Abacus Global Management, Inc. 9.875% Fixed Rate Senior Notes due 2028"
+RWTS,RWT,nome,"Redwood Trust, Inc. 9.75% Senior Notes Due 2031"
+RWTQ,RWT,nome,"Redwood Trust, Inc. 9.500% Senior Notes Due 2030"
+RWTP,RWT,nome,"Redwood Trust, Inc. 9.125% Senior Notes Due 2030"
+RWTO,RWT,nome,"Redwood Trust, Inc. 9.00% Senior Notes Due 2029"
+RWTN,RWT,nome,"Redwood Trust, Inc. 9.125% Senior Notes Due 2029"
+RWT.PRA,RWT,radice,"Redwood Trust, Inc. 10.00% Series A Fixed-Rate Reset Cumulative Redeemable Preferred Stock"
+RWAYM,RWAY,nome,Runway Growth Finance Corp. 7.75% Notes Due 2031
+RWAYL,RWAY,nome,Runway Growth Finance Corp. 7.50% Notes due 2027
+RWAYI,RWAY,nome,Runway Growth Finance Corp. 7.25% Notes due 2031
+RPT.PRC,RPT,radice,Rithm Property Trust Inc. 9.875% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock
+ICR.PRA,,radice,"InPoint Commercial Real Estate Income, Inc. 6.75% Series A Cumulative Redeemable Preferred Stock"
+RNR.PRG,RNR,radice,"RenaissanceRe Holdings Ltd. Depositary Shares, each representing a 1/1, 000th interest in a share of 4.20% Series G Preference Shares"
+RNR.PRF,RNR,radice,"RenaissanceRe Holdings Ltd. Depositary Shares, each Representing a 1/1,000th Interest in a 5.750% Series F Preference Share"
+RITM.PRF,RITM,radice,Rithm Capital Corp. 8.750% Series F Fixed-Rate Reset Cumulative Redeemable Preferred Stock
+RITM.PRE,RITM,radice,Rithm Capital Corp. 8.75% Series E Fixed-Rate Cumulative Redeemable Preferred Stock
+RITM.PRD,RITM,radice,Rithm Capital Corp. 7.00% Fixed-Rate Reset Series D Cumulative Redeemable Preferred Stock
+RITM.PRC,RITM,radice,Rithm Capital Corp. 6.375% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock
+RITM.PRB,RITM,radice,Rithm Capital Corp. 7.125% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock
+RITM.PRA,RITM,radice,Rithm Capital Corp.7.50% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock
+RILYZ,RILY,nome,"BRC Group Holdings, Inc. 5.25% Senior Notes due 2028"
+RILYT,RILY,nome,"BRC Group Holdings, Inc. 6.00% Senior Notes Due 2028"
+RILYP,RILY,nome,"BRC Group Holdings, Inc. Depositary Shares, each representing a 1/1000th fractional interest in a share of Series A Cumulative Perpetual Preferred Stock"
+RILYL,RILY,nome,"BRC Group Holdings, Inc. Depositary Shares each representing 1/1000th in a share of 7.375% Series B Cumulative Perpetual Preferred Stock, par value $0.0001"
+RILYG,RILY,nome,"BRC Group Holdings, Inc. 5.00% Senior Notes due 2026"
+DLR.PRL,DLR,radice,"Digital Realty Trust, Inc. 5.200% Series L Cumulative Redeemable Preferred Stock"
+RF.PRF,RF,radice,"Regions Financial Corporation Depositary Shares Each Representing a 1/40th Interest in a Share of Non-Cumulative Perpetual Preferred Stock, Series F"
+RF.PRE,RF,radice,"Regions Financial Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of 4.45% Non-Cumulative Perpetual Preferred Stock, Series E"
+DLR.PRK,DLR,radice,"Digital Realty Trust, Inc. 5.850% Series K Cumulative Redeemable Preferred Stock, par value $0.01 per share"
+RF.PRC,RF,radice,"Regions Financial Corporation Depositary Shares, each Representing a 1/40th Interest in a Share of 5.700% Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series C"
+DLR.PRJ,DLR,radice,"Digital Realty Trust, Inc. 5.250% Series J Cumulative Redeemable Preferred Stock"
+ET.PRI,,radice,Energy Transfer LP 9.250% Series I Fixed Rate Perpetual Preferred Units
+REXR.PRC,REXR,radice,"Rexford Industrial Realty, Inc. 5.625% Series C Cumulative Redeemable Preferred Stock, par value $0.01 per share"
+REXR.PRB,REXR,radice,"Rexford Industrial Realty, Inc. 5.875% Series B Cumulative Redeemable Preferred Stock"
+DLNG.PRA,DLNG,radice,"Dynagas LNG Partners LP 9.00% Series A Cumulative Redeemable Preferred Units, liquidation preference $25.00 per Unit"
+ALL.PRJ,ALL,radice,"The Allstate Corporation Depositary Shares each representing a 1/1,000th interest in a share of Fixed Rate Noncumulative Perpetual Preferred Stock, Series J"
+REGCP,REG,nome,Regency Centers Corporation 6.25% Series A Cumulative Redeemable Preferred Stock
+REGCO,REG,nome,Regency Centers Corporation 5.875% Series B Cumulative Redeemable Preferred Stock
+ALL.PRB,ALL,radice,The Allstate Corporation 5.100%  Fixed-To-Floating Rate Subordinated Debentures due 2053
+RCD,RC,nome,Ready Capital Corporation 9.00% Senior Notes due 2029
+RC.PRE,RC,radice,Ready Capital Corporation 6.50% Series E Cumulative Redeemable Preferred Stock
+HWCPZ,HWC,nome,Hancock Whitney Corporation 6.25% Subordinated Notes due 2060
+AUB.PRA,AUB,radice,"Atlantic Union Bankshares Corporation Depositary Shares, Each Representing a 1/400th Interest in a Share of 6.875% Perpetual Non-Cumulative Preferred Stock, Series A"
+DHCNL,DHC,nome,Diversified Healthcare Trust 6.25% Senior Notes Due 2046
+DHCNI,DHC,nome,Diversified Healthcare Trust 5.625% Senior Notes due 2042
+HTFC,HRZN,nome,Horizon Technology Finance Corporation 6.25% Notes due 2027
+ABR.PRF,ABR,radice,"Arbor Realty Trust, Inc. 6.25% Series F Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock, Liquidation Preference $25.00 per share"
+ABR.PRD,ABR,radice,"Arbor Realty Trust, Inc. 6.375% Series D Cumulative Redeemable Preferred Stock, Liquidation Preference $25.00 per Share"
+HPP.PRC,HPP,radice,"Hudson Pacific Properties, Inc. 4.750% Series C Cumulative Redeemable Preferred Stock"
+BPYPP,,nome,Brookfield Property Partners L.P. 6.50% Class A Cumulative Redeemable Perpetual Preferred Units
+BPYPO,,nome,"Brookfield Property Partners L.P. 6.375% Class A Cumulative Redeemable Perpetual Preferred Units, Series 2"
+BPYPN,,nome,"Brookfield Property Partners L.P. 5.750% Class A Cumulative Redeemable Perpetual Preferred Units, Series 3"
+BPYPM,,nome,"Brookfield Property Partners L.P. 6.25% Class A Cumulative Redeemable Preferred Units, Series 1"
+BPOPM,,nome,"Popular, Inc. Popular Capital Trust II - 6.125% Cumulative Monthly Income Trust Preferred Securities"
+PSEC.PRA,PSEC,radice,Prospect Capital Corporation 5.35% Series A Fixed Rate Cumulative Perpetual Preferred Stock
+PSA.PRU,PSA,radice,"Public Storage 6.000% Cumulative Preferred Shares of Beneficial Interest, Series U"
+PSA.PRT,PSA,radice,"Public Storage 6.000% Cumulative Preferred Shares of Beneficial Interest, Series T"
+PSA.PRS,PSA,radice,"Public Storage Depositary Shares Each Representing 1/1,000 of a 4.100% Cumulative Preferred Share of Beneficial Interest, Series S"
+PSA.PRR,PSA,radice,"Public Storage Depositary Shares Each Representing 1/1,000 of a 4.00% Cumulative Preferred Share of Beneficial Interest, Series R"
+PSA.PRQ,PSA,radice,"Public Storage Depositary Shares Each Representing 1/1,000 of a 3.950% Cumulative Preferred Share of Beneficial Interest, Series Q"
+PSA.PRP,PSA,radice,"Public Storage Depositary Shares Each Representing 1/1,000 of a 4.000% Cumulative Preferred Share of Beneficial Interest, Series P"
+PSA.PRO,PSA,radice,"Public Storage Depositary Shares Each Representing 1/1,000 of a 3.900% Cumulative Preferred Share of Beneficial Interest, Series O"
+ATLCZ,ATLC,nome,Atlanticus Holdings Corporation 9.25% Senior Notes due 2029
+PSA.PRN,PSA,radice,"Public Storage Depositary Shares Each Representing 1/1,000 of a 3.875% Cumulative Preferred Share of Beneficial Interest, Series N"
+PSA.PRM,PSA,radice,"Public Storage Depositary Shares Each Representing 1/1,000 of a 4.125% Cumulative Preferred Share of Beneficial Interest, Series M"
+PSA.PRL,PSA,radice,"Public Storage Depositary Shares Each Representing 1/1,000 of a 4.625% Cumulative Preferred Share of Beneficial Interest, Series L, par value $0.01 per share"
+PSA.PRK,PSA,radice,"Public Storage Depositary Shares Each Representing 1/1,000 of a 4.75% Cumulative Preferred Share of Beneficial Interest, Series K"
+PSA.PRJ,PSA,radice,"Public Storage Depositary Shares Each Representing 1/1,000 of a 4.700% Cumulative Preferred Share of Beneficial Interest, Series J"
+PSA.PRI,PSA,radice,"Public Storage Depositary Shares Each Representing 1/1,000 of a 4.875% Cumulative Preferred Share of Beneficial Interest, Series I, par value $0.01 per share"
+PSA.PRH,PSA,radice,"Public Storage Depositary Shares Each Representing 1/1,000 of a 5.60% Cumulative Preferred Share of Beneficial Interest, Series H"
+PSA.PRG,PSA,radice,"Public Storage Depositary Shares, Each Representing 1/1,000 of a 5.05% Cumulative Preferred Share of Beneficial Interest, Series G"
+ATLCP,ATLC,nome,"Atlanticus Holdings Corporation 7.625% Series B Cumulative Perpetual Preferred Stock, no par value per share"
+PSA.PRF,PSA,radice,"Public Storage Depositary Shares Each Representing 1/1,000 of a 5.15% Cumulative Preferred Share of Beneficial Interest, Series F, par value $0.01 per share"
+PRS,PRU,nome,"Prudential Financial, Inc. 5.625% Junior Subordinated Notes due 2058"
+HIG.PRG,HIG,radice,"The Hartford Insurance Group, Inc. Depositary Shares each representing a 1/1,000th interest in a share of 6.000% Non-Cumulative Preferred Stock, Series G, $0.01 par value"
+ATHS,ATH,nome,Athene Holding Ltd. 7.250% Fixed-Rate Reset Junior Subordinated Debentures due 2064
+PRHIZ,PRHI,nome,"Presurance Holdings, Inc. 9.75% Senior Unsecured Notes due 2028"
+PRH,PRU,nome,"Prudential Financial, Inc. 5.950% Junior Subordinated Notes due 2062"
+ATH.PRE,ATH,radice,"Athene Holding Ltd. Depositary Shares, Each Representing a 1/1,000th Interest in a 7.750% Fixed-Rate Reset Perpetual Non-Cumulative Preference Share, Series E"
+BOH.PRB,BOH,radice,"Bank of Hawaii Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.000% Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series B"
+BOH.PRA,BOH,radice,"Bank of Hawaii Corporation Depositary Shares Each Representing a 1/40th Interest in a Share of 4.375% Fixed Rate Non- Cumulative Perpetual Preferred Stock, Series A"
+ATH.PRD,ATH,radice,"Athene Holding Ltd. Depositary Shares, Each Representing a 1/1,000th Interest in a 4.875% Fixed-Rate Perpetual Non-Cumulative Preference Share, Series D"
+ATH.PRB,ATH,radice,"Athene Holding Ltd. Depositary Shares, Each Representing a 1/1,000th Interest in a 5.625% Fixed Rate Perpetual Non- Cumulative Preference Share, Series B, par value $1.00 per share"
+ATH.PRA,ATH,radice,"Athene Holding Ltd. Depositary Shares, Each Representing a 1/1,000th Interest in a 6.35% Fixed-to-Floating Rate Perpetual Non-Cumulative Preference Share, Series A"
+BNY.PRK,BNY,radice,"The Bank of New York Mellon Corporation Depositary Shares, each representing a 1/4,000th interest in a share of Series K Noncumulative Perpetual Preferred Stock"
+POWWP,POWW,nome,Outdoor Holding Company 8.75% Series A Cumulative Redeemable Perpetual Preferred Stock
+DCOM.PR,DCOM,radice,"Dime Commercial Bancshares, Inc. Preferred Stock, Series A"
+PNFP.PRC,PNFP,radice,"Pinnacle Financial Partners, Inc. Depositary shares, each representing 1/40th interest in a share of 6.75% Fixed-Rate Non-Cumulative Perpetual Preferred Stock, Series C"
+PNFP.PRB,PNFP,radice,"Pinnacle Financial Partners, Inc. Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series B"
+PNFP.PRA,PNFP,radice,"Pinnacle Financial Partners, Inc. Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series A"
+HCXY,HTGC,nome,"Hercules Capital, Inc. 6.25% Notes due 2033"
+PMTW,PMT,nome,PennyMac Mortgage Investment Trust 9.00% Senior Notes due 2030
+BNJ,,nome,Brookfield Finance I (UK) plc 4.50% Perpetual Subordinated Notes
+PMTV,PMT,nome,PennyMac Mortgage Investment Trust 9.00% Senior Notes due 2030
+PMTU,PMT,nome,PennyMac Mortgage Investment Trust 8.50% Senior Notes due 2028
+BNH,,nome,"Brookfield Finance Inc. 4.625% Subordinated Notes due October 16, 2080"
+PMT.PRC,PMT,radice,PennyMac Mortgage Investment Trust 6.75% Series C Cumulative Redeemable Preferred Shares of Beneficial Interest
+PMT.PRB,PMT,radice,PennyMac Mortgage Investment Trust 8.00% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Shares of Beneficial Interest
+PMT.PRA,PMT,radice,PennyMac Mortgage Investment Trust 8.125% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Shares of Beneficial Interest
+DCBG,DCOM,nome,"Dime Commercial Bancshares, Inc. 9.000% Junior Subordinated Notes"
+ACR.PRD,ACR,radice,ACRES Commercial Realty Corp. 7.875% Series D Cumulative Redeemable Preferred Stock
+HBANZ,HBAN,nome,"Huntington Bancshares Incorporated Depositary Shares, Each Representing a 1/1000th Interest in a Share of 5.50% Series L Non-Cumulative Perpetual Preferred Stock"
+HBANP,HBAN,nome,Huntington Bancshares Incorporated Depositary Shares 4.500% Series H Non-Cumulative Perpetual Preferred Stock
+HBANM,HBAN,nome,Huntington Bancshares Incorporated Depositary Shares each representing a 1/1000th interest in a share of Huntington Series I Preferred Stock
+HBANL,HBAN,nome,"Huntington Bancshares Incorporated Depositary Shares, Each Representing a 1/40th Interest in a Share of 6.875% Series J Non-Cumulative Perpetual Preferred Stock"
+ACR.PRC,ACR,radice,"ACRES Commercial Realty Corp. 8.625% Fixed-to-Floating Series C Cumulative Redeemable Preferred Stock, par value $0.001 per share"
+PINE.PRA,PINE,radice,"Alpine Income Property Trust, Inc. 8.00% Series A Cumulative Redeemable Preferred Stock"
+PFXNZ,PFX,nome,PhenixFIN Corporation 5.25% Notes due 2028
+AIZN,AIZ,nome,"Assurant, Inc. 5.25% Subordinated Notes due 2061"
+PFLA,,nome,PennantPark Floating Rate Capital Ltd. 7.375% Notes Due 2031
+BMNP,BMNR,nome,"BitMine Immersion Technologies, Inc. 9.5% Series A Perpetual Preferred Stock"
+PFH,PRU,nome,"Prudential Financial, Inc. 4.125% Junior Subordinated Notes due 2060"
+BML.PRL,,radice,"Bank of America Depositary Shares(Each representing 1/1200th interest in a share of Bank of America Corporation Floating Rate Non-Comulative Preferred Stock, Series5)"
+BML.PRJ,,radice,"Bank of America Depositary Shares(Each representing 1/1200th interest in a share of Bank of America Corporation Floating Rate Non-Cumulative Preferred Stock, Series4)"
+BML.PRH,,radice,"Bank Of America Corporation Depositary Shares(Each representing a 1/1200th interest in a share of Bank of America Corporation Floating Rate Non-Cumulative Preferred Stock Series,2)"
+PFBC,,nome,Preferred Bank Common Stock
+BML.PRG,,radice,"Bank Of America Corporation Depositary Shares(Each representing a 1/1200th interest in a share of Bank of America Corporation Floating Rate Non-Cumulative Preferred Stock Series,1)"
+PEB.PRH,PEB,radice,Pebblebrook Hotel Trust 5.700% Series H Cumulative Redeemable Preferred Shares of Beneficial Interest
+PEB.PRG,PEB,radice,Pebblebrook Hotel Trust 6.375% Series G Cumulative Redeemable Preferred Shares of Beneficial Interest
+PEB.PRF,PEB,radice,Pebblebrook Hotel Trust 6.3% Series F Cumulative Redeemable Preferred Shares of Beneficial Interest
+PEB.PRE,PEB,radice,Pebblebrook Hotel Trust 6.375% Series E Cumulative Redeemable Preferred Shares of Beneficial Interest
+PDPA,PDCC,nome,Pearl Diver Credit Company Inc. 8.00% Series A Preferred Stock Due 2029
+PBI.PRB,PBI,radice,"PITNEY BOWES INC .6.70% Notes Due 2043,"
+AIRTP,,nome,"Air T, Inc. Air T Funding Alpha Income Trust Preferred Securities"
+OZKAP,OZK,nome,Bank OZK 4.625% Series A Non-Cumulative Perpetual Preferred Stock
+GRBK.PRA,GRBK,radice,"Green Brick Partners, Inc. Depositary Shares (each representing a 1/1000th fractional interest in a share of 5.75% Series A Cumulative Perpetual Preferred Stock)"
+OXSQH,OXSQ,nome,Oxford Square Capital Corp. 7.75% Notes due 2030
+OXSQG,OXSQ,nome,Oxford Square Capital Corp. 5.50% Notes due 2028
+OXLCO,OXLC,nome,"Oxford Lane Capital Corp. Preferred Stock Shares, 6.00% Series 2029"
+OXLCN,OXLC,nome,Oxford Lane Capital Corp. 7.125% Series 2029 Term Preferred Stock
+OXLCM,OXLC,nome,"Oxford Lane Capital Corp. Preferred Stock Shares, 8.25% Series 2031"
+OXLCL,OXLC,nome,Oxford Lane Capital Corp. 6.75% Notes due 2031
+OXLCI,OXLC,nome,Oxford Lane Capital Corp. 8.75% Notes due 2030
+OXLCG,OXLC,nome,Oxford Lane Capital Corp. 7.95% Notes due 2032
+GPJA,,nome,"Georgia Power Company Series 2017A 5.00 Percent Junior Subordinated Notes due October 1, 2077"
+CUBB,CUBI,nome,"Customers Bancorp, Inc. 5.375% Subordinated Notes Due 2034"
+ASBA,ASB,nome,Associated Banc-Corp 6.625% Fixed-Rate Reset Subordinated Notes due 2033
+ASB.PRF,ASB,radice,"Associated Banc-Corp Depositary Shares, each representing a 1/40th interest in a share of Associated Banc-Corp 5. 625% Non-Cumulative Perpetual Preferred Stock, Series F"
+ASB.PRE,ASB,radice,"Associated Banc-Corp Depositary Shares, each representing a 1/40th interest in a share of 5.875% Non-Cumulative Perpetual Preferred Stock, Series E"
+CTO.PRA,CTO,radice,"CTO Realty Growth, Inc. 6.375% Series A Cumulative Redeemable Preferred Stock"
+GOODO,,nome,"Gladstone Commercial Corporation 6.00% Series G Cumulative Redeemable Preferred Stock, par value $0.001 per share"
+GOODN,,nome,Gladstone Commercial Corporation 6.625% Series E Cumulative Redeemable Preferred Stock
+CTHH,CTZ,nome,Qwest Corporation 6.750% Senior Notes due 2052
+CTGG,CTZ,nome,Qwest Corporation 6.500% Senior Notes due 2051
+GNT.PRA,GNT,radice,"GAMCO Natural Resources, Gold & Income Trust 5.2 Percent Series A Cumulative Preferred Shares (Liquidation Preference $25.00 per share)"
+CTA.PRB,,radice,"EIDP, Inc. Preferred Stock $4.50 Series"
+CTA.PRA,,radice,"EIDP, Inc. Preferred Stock $3.50 Series"
+GNL.PRE,GNL,radice,"Global Net Lease, Inc. 7.375% Series E Cumulative Redeemable Perpetual Preferred Stock"
+GNL.PRD,GNL,radice,"Global Net Lease, Inc. 7.50% Series D Cumulative Redeemable Perpetual Preferred Stock"
+GNL.PRB,GNL,radice,"Global Net Lease, Inc. 6.875% Series B Cumulative Redeemable Perpetual Preferred Stock"
+GNL.PRA,GNL,radice,"Global Net Lease, Inc. 7.25% Series A Cumulative Redeemable Preferred Stock, $0.01 par value per share"
+ONBPP,ONB,nome,"Old National Bancorp Depositary Shares, Each Representing a 1/40th Interest in a Share of Series A Preferred Stock"
+ONBPO,ONB,nome,"Old National Bancorp Depositary Shares, Each Representing a 1/40th Interest in a Share of Series C Preferred Stock"
+OFSSO,OFS,nome,OFS Capital Corporation 7.50% Notes due 2028
+OFSSH,OFS,nome,OFS Capital Corporation 4.95% Notes due 2028
+GLOP.PRC,,radice,GasLog Partners LP 8.500% Series C Cumulative Redeemable Perpetual Fixed to Floating Rate Preference Units
+GLOP.PRB,,radice,GasLog Partners LP 8.200% Series B Cumulative Redeemable Perpetual Fixed to Floating Rate Preference Units
+GLOP.PRA,,radice,GasLog Partners LP 8.625% Series A Cumulative Redeemable Perpetual Fixed to Floating Rate Preference Units
+ARR.PRC,ARR,radice,"ARMOUR Residential REIT, Inc. 7.00% Series C Cumulative Redeemable Preferred Stock"
+OCCIN,OCCI,nome,"OFS Credit Company, Inc. 5.25% Series E Term Preferred Stock Due 2026"
+OCCIM,OCCI,nome,"OFS Credit Company, Inc. 7.875% Series F Term Preferred Stock"
+GL.PRD,GL,radice,Globe Life Inc. 4.25% Junior Subordinated Debentures due 2061
+OAK.PRB,OAK,radice,"Brookfield Oaktree Holdings, LLC 6.550% Series B Preferred Units"
+OAK.PRA,OAK,radice,"Brookfield Oaktree Holdings, LLC 6.625% Series A Preferred units"
+BIPJ,,nome,Brookfield Infrastructure Finance ULC 7.250% Subordinated Notes due 2084
+BIPI,,nome,BIP Bermuda Holdings I Limited 5.125% Perpetual Subordinated Notes
+BIPH,,nome,Brookfield Infrastructure Finance ULC 5.000% Subordinated Notes due 2081
+BIPF.PRB,,radice,"Brookfield Infrastructure Partners L.P. 5.000% Class A Preferred Limited Partnership Units, Series 14"
+BIPF.PRA,,radice,"Brookfield Infrastructure Partners L.P. 5.125% Class A Preferred Limited Partnership Units, Series 13"
+NXDT.PRA,NXDT,radice,NexPoint Diversified Real Estate Trust 5.50% Series A Cumulative Preferred Shares ($25.00 liquidation preference per share)
+NTRSO,NTRS,nome,"Northern Trust Corporation Depositary Shares Each Representing a 1/1,000th Interest in a Share of Series E Non-Cumulative Perpetual Preferred Stock"
+GEGGL,GEG,nome,"Great Elm Group, Inc. 7.25% Notes due 2027"
+CRBD,CRBG,nome,"Corebridge Financial, Inc. 6.375% Junior Subordinated Notes due 2064"
+GECCI,GECC,nome,Great Elm Capital Corp. 8.50% NOTES DUE 2029
+GECCH,GECC,nome,Great Elm Capital Corp. 8.125% Notes Due 2029
+GECCG,GECC,nome,Great Elm Capital Corp. 7.75% Notes Due 2030
+NSLRL,NSLR,nome,Neostellar Capital Corp. 6.00% Notes due 2026
+NRUC,,nome,National Rural Utilities Cooperative Finance Corporation 5.500% Subordinated Notes due 2064 (Subordinated Deferrable Interest Notes)
+NREF.PRA,NREF,radice,"NexPoint Real Estate Finance, Inc. 8.50% Series A Cumulative Redeemable Preferred Stock"
+BHR.PRD,BHR,radice,"Braemar Hotels & Resorts Inc. 8.25% Series D Cumulative Preferred Stock, par value $0.01 per share"
+AHRT.PRA,AHRT,radice,"AH Realty Trust, Inc. 6.75% Series A Cumulative Redeemable Perpetual Preferred Stock"
+BHFAP,BHF,nome,"Brighthouse Financial, Inc. Depositary Shares 6.6% Non-Cumulative Preferred Stock, Series A"
+BHFAO,BHF,nome,"Brighthouse Financial, Inc. Depositary Shares 6.75% Non-Cumulative Preferred Stock, Series B"
+BHFAN,BHF,nome,"Brighthouse Financial, Inc. Depositary shares, each representing a 1/1,000th interest in a share of 5.375% Non-Cumulative Preferred Stock, Series C"
+NLY.PRJ,NLY,radice,"Annaly Capital Management, Inc. 8.875% Series J Fixed-Rate Cumulative Redeemable Preferred Stock"
+NLY.PRG,NLY,radice,"Annaly Capital Management, Inc. 6.50% Series G Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock"
+NLY.PRF,NLY,radice,"Annaly Capital Management, Inc. 6.95% Series F Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock"
+AHL.PRF,AHL,radice,"Aspen Insurance Holdings Limited Depositary Shares, each representing a 1/1,000th Interest in a 7.00% Perpetual Non-Cumulative Preference Share"
+BHFAM,BHF,nome,"Brighthouse Financial, Inc. Depositary shares each representing a 1/1,000th Interest in a Share of 4.625% Non-Cumulative Preferred Stock, Series D"
+BHFAL,BHF,nome,"Brighthouse Financial, Inc. 6.25% Junior Subordinated Debentures due 2058"
+AHL.PRE,AHL,radice,"Aspen Insurance Holdings Limited Depositary Shares, each representing a 1/1000th interest in a share of 5.625% Perpetual Non-Cumulative Preference Shares"
+AHL.PRD,AHL,radice,Aspen Insurance Holdings Limited 5.625% Perpetual Non-Cumulative Preference Shares
+GAINZ,,nome,Gladstone Investment Corporation 4.875% Notes due 2028
+GAINI,,nome,Gladstone Investment Corporation 7.875% Notes due 2030
+GAING,,nome,Gladstone Investment Corporation 7.125% Notes due 2031
+NGL.PRC,NGL,radice,NGL Energy Partners LP 9.625% Class C Fixed-to-Floating Rate Cumulative Redeemable Perpetual Preferred Units representing limited partner interests
+NGL.PRB,NGL,radice,NGL Energy Partners LP 9.00% Class B Fixed-to-Floating Rate Cumulative Redeemable Perpetual Preferred Units representing limited partnership interests
+NEWTP,NEWT,nome,"NewtekOne, Inc. Depositary Shares, Non-Cumulative Perpetual Preferred Stock, Series B"
+NEWTO,NEWT,nome,"NewtekOne, Inc. 8.50% Fixed Rate Senior Notes due 2031"
+NEWTI,NEWT,nome,"NewtekOne, Inc. 8.00% Fixed Rate Senior Notes due 2028"
+NEWTH,NEWT,nome,"NewtekOne, Inc. 8.625% Fixed Rate Senior Notes due 2029"
+NEWTG,NEWT,nome,"NewtekOne, Inc. 8.50% Fixed Rate Senior Notes due 2029"
+AQNB,AQN,nome,"Algonquin Power & Utilities Corp. 6.20% Fixed-to-Floating Subordinated Notes Series 2019-A due July 1, 2079"
+NEE.PRW,NEE,radice,"NextEra Energy Capital Holdings, Inc. Series Z Junior Subordinated Debentures due April 15, 2086"
+NEE.PRU,NEE,radice,"NextEra Energy Capital Holdings, Inc. Series U Junior Subordinated Debentures due June 1, 2085"
+NEE.PRN,NEE,radice,"NextEra Energy Capital Holdings, Inc. Series N Junior Subordinated Debentures due March 1, 2079"
+FULTP,FULT,nome,"Fulton Financial Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series A"
+AGNCZ,AGNC,nome,"AGNC Investment Corp. Depositary Shares Each Representing a 1/1,000th Interest in a Share of 8.75% Series H Fixed-Rate Cumulative Redeemable Preferred Stock"
+AGNCP,AGNC,nome,"AGNC Investment Corp. Depositary Shares Each Representing a 1/1,000th Interest in a Share of 6.125% Series F Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock"
+AGNCO,AGNC,nome,"AGNC Investment Corp. Depositary Shares, each representing a 1/1,000th interest in a share of 6.50% Series E Fixed-to-Floating Cumulative Redeemable Preferred Stock"
+AGNCM,AGNC,nome,AGNC Investment Corp. Depositary Shares rep 6.875% Series D Fixed-to-Floating Cumulative Redeemable Preferred Stock
+AGNCL,AGNC,nome,"AGNC Investment Corp. Depositary Shares Each Representing a 1/1,000th Interest in a Share of 7.75% Series G Fixed-Rate Reset Cumulative Redeemable Preferred Stock"
+AGM.PRI,AGM,radice,"Federal Agricultural Mortgage Corporation 6.875% Non-Cumulative Preferred Stock, Series I"
+AGM.PRH,AGM,radice,"Federal Agricultural Mortgage Corporation 6.500% Non-Cumulative Preferred Stock, Series H"
+AGM.PRG,AGM,radice,"Federal Agricultural Mortgage Corporation 4.875% Non-Cumulative Preferred Stock, Series G"
+AGM.PRF,AGM,radice,"Federal Agricultural Mortgage Corporation 5.250% Non-Cumulative Preferred Stock, Series F"
+AGM.PRE,AGM,radice,"Federal Agricultural Mortgage Corporation 5.750% Non-Cumulative Preferred Stock, Series E"
+AGM.PRD,AGM,radice,"Federal Agricultural Mortgage Corporation 5.700% Non-Cumulative Preferred Stock, Series D"
+BFS.PRE,BFS,radice,"Saul Centers, Inc. Depositary Shares, each representing 1/100th of a share of 6.000% Series E Cumulative Redeemable Preferred Stock"
+FTAIM,FTAI,nome,FTAI Aviation Ltd. 9.500% Fixed-Rate Reset Series D Cumulative Perpetual Redeemable Preferred Shares
+BFS.PRD,BFS,radice,"Saul Centers, Inc. Depositary Shares, each representing 1/100th of a share of 6.125% Series D Cumulative Redeemable Preferred Stock"
+COF.PRK,COF,radice,"Capital One Financial Corporation Depositary Shares, Each Representing a 1/40th Ownership Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series K"
+COF.PRJ,COF,radice,"Capital One Financial Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non- Cumulative Perpetual Preferred Stock, Series J"
+COF.PRI,COF,radice,"Capital One Financial Corporation Depositary shares each representing a 1/40th interest in a share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series I"
+CODI.PRC,CODI,radice,Compass Diversified Holdings 7.875% Series C Cumulative Preferred Shares
+CODI.PRB,CODI,radice,Compass Diversified Holdings 7.875% Series B Fixed-to-Floating Rate Cumulative Preferred Shares representing beneficial interests in Compass Diversified Holdings
+CODI.PRA,CODI,radice,Compass Diversified Holdings 7.250% Series A Preferred Shares representing beneficial interest in Compass Diversified Holdings
+BFH.PRC,BFH,radice,"Bread Financial Holdings, Inc. Depositary Shares, each representing a 1/40th interest in a share of 9.375% Fixed Rate Reset Non-Cumulative Perpetual Preferred Stock, Series C"
+BFH.PRB,BFH,radice,"Bread Financial Holdings, Inc. Depositary Shares, each representing a 1/40th interest in a share of 8.875% Fixed Rate Reset Non-Cumulative Perpetual Preferred Stock, Series B"
+BFH.PRA,BFH,radice,"Bread Financial Holdings, Inc. Depositary Shares, each representing a 1/40th interest in a share of 8.625% Non-Cumulative Perpetual Preferred Stock, Series A"
+FRT.PRC,FRT,radice,"Federal Realty Investment Trust Depositary Shares, each representing a 1/1000th interest in a 5.000 percent Series C Cumulative Redeemable Preferred Share"
+APOS,APO,nome,"Apollo Global Management, Inc. 7.625% Fixed-Rate Resettable Junior Subordinated Notes due 2053"
+CNOBP,CNOB,nome,"ConnectOne Bancorp, Inc. Depositary Shares, each representing a 1/40th interest in a share of 5.25% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series A"
+CNO.PRA,CNO,radice,"CNO Financial Group, Inc. 5.125% Subordinated Debentures due 2060"
+MTB.PRL,MTB,radice,"M&T Bank Corporation Depositary Shares each representing a 1/400th ownership interest in a share of Perpetual 6.625% Non-Cumulative Preferred Stock, Series L"
+MTB.PRK,MTB,radice,"M&T Bank Corporation Depositary Shares each representing a 1/400th interest in a share of Perpetual 6.350% Non-Cumulative Preferred Stock, Series K"
+MTB.PRJ,MTB,radice,"M&T Bank Corporation Depositary Shares each representing a 1/400th ownership interest in a share of Perpetual 7.500% Non-Cumulative Preferred Stock, Series J"
+MTB.PRH,MTB,radice,"M&T Bank Corporation Perpetual Fixed-to-Floating Rate Non- Cumulative Preferred Stock, Series H"
+BEPJ,,nome,Brookfield BRP Holdings (Canada) Inc. 7.250% Perpetual Subordinated Notes
+BEPI,,nome,Brookfield BRP Holdings (Canada) Inc. 4.875% Perpetual Subordinated Notes
+CMRE.PRC,CMRE,radice,"COSTAMARE INC. 8.50% Series C Cumulative Redeemable Perpetual Preferred Stock, $0.0001 par value"
+WHLRD,WHLR,nome,"Wheeler Real Estate Investment Trust, Inc. Series D Cumulative Preferred Stock"
+AGNCN,AGNC,nome,"AGNC Investment Corp. Depositary Shares Each Representing a 1/1,000th Interest in a Share of 7.00% Series C Fixed-To-Floating Rate Cumulative Redeemable Preferred Stock"
+CMSD,CMS,nome,CMS Energy Corporation 5.875% Junior Subordinated Notes due 2079
+CMSC,CMS,nome,CMS Energy Corporation 5.875% Junior Subordinated Notes due 2078
+CMSA,CMS,nome,CMS Energy Corporation 5.625% Junior Subordinated Notes due 2078
+CMS.PRC,CMS,radice,"CMS Energy Corporation Depositary Shares, each representing a 1/1, 000th interest in a share of 4.200% Cumulative Redeemable Perpetual Preferred Stock, Series C"
+CMS.PRB,CMS,radice,Consumers Energy Company $4.50 Cumulative Preferred
+CMRE.PRD,CMRE,radice,"Costamare Inc.  8.75% Series D Cumulative Redeemable Perpetual Preferred Stock, $0.0001 par"
+CMRE.PRB,CMRE,radice,Costamare Inc. 7.625% Series B Cumulative Redeemable Perpetual Preferred Stock
+MSBIP,MSBI,nome,"Midland States Bancorp, Inc. Depositary Shares Each Representing a 1/40th Interest in a Share of 7.750% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series A"
+MS.PRQ,MS,radice,"Morgan Stanley Depositary Shares, each representing 1/1,000th of a share of 6.625% Non-Cumulative Preferred Stock, Series Q"
+MS.PRP,MS,radice,"Morgan Stanley Depositary Shares, each representing 1/1,000th of a share of 6.500% Non-Cumulative Preferred Stock, Series P"
+MS.PRO,MS,radice,"Morgan Stanley Depositary Shares, each representing 1/1,000th of a share of 4.250% Non-Cumulative Preferred Stock, Series O"
+MS.PRL,MS,radice,"Morgan Stanley Depositary Shares, each representing 1/1,000th of a share of 4.875% Non-Cumulative Preferred Stock, Series L"
+MS.PRK,MS,radice,"Morgan Stanley Depositary Shares, each representing 1/1,000th of a share of Fixed-to-Floating Rate Non-Cumulative Preferred Stock, Series K"
+MS.PRI,MS,radice,"MORGAN STANLEY Depositary Shares, each representing 1/1,000th of a share of Fixed-to-Floating Rate Non-Cumulative Preferred Stock, Series I"
+MS.PRA,MS,radice,Morgan Stanley Floating Rate non-cumulative Preferred Series A
+CFG.PRE,CFG,radice,"Citizens Financial Group, Inc.Depositary Shares Each Representing 1/40th Interest in a Share of 5.000% Fixed-Rate Non-Cumulative Perpetual Preferred Stock, Series E"
+COF.PRN,COF,radice,"Capital One Financial Corporation Depositary Shares, Each Representing a 1/40th Ownership Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series N"
+FITB.PRM,FITB,radice,"Fifth Third Bancorp Depositary Shares Representing a 1/40th Ownership Interest in a Share of 6.875% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series M"
+KEY.PRJ,KEY,radice,"KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series F"
+KIM.PRL,KIM,radice,"Kimco Realty Corporation Class L Depositary Shares, each of which represents a one-one thousandth fractional interest in a share of 5.125% Class L Cumulative Redeemable Preferred Stock, liquidation preference $25,000.00 per share"
+STRF,MSTR,nome,Strategy Inc 10.00% Series A Perpetual Strife Preferred Stock
+SYF.PRB,SYF,radice,"Synchrony Financial Depositary Shares Each Representing a 1/40th Interest in a Share of 8.250% Fixed Rate Reset Non-Cumulative Perpetual Preferred Stock, Series B"
+COF.PRL,COF,radice,"Capital One Financial Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non- Cumulative Perpetual Preferred Stock, Series L"
+GS.PRD,GS,radice,"Goldman Sachs Group, Inc. (Each representing 1/1000th Interest in a Share of Floating Rate Non-cumulative Preferred Stock Series D, $1.01 par value"
+MLCIL,MLCI,nome,Mount Logan Capital Inc. 8.00% Notes Due 2031
+FLG.PRA,FLG,radice,"Flagstar Bank, National Association Depositary shares, each representing a 1/40th interest in a share of Fixed-to-Floating Rate Series A Noncumulative Perpetual Preferred Stock"
+SOJF,SO,nome,"The Southern Company Series 2025A 6.50% Junior Subordinated Notes due March 15, 2085"
+MITT.PRC,MITT,radice,"TPG Mortgage Investment Trust, Inc. 8.00% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock, $0.01 par value per share"
+MITT.PRB,MITT,radice,"TPG Mortgage Investment Trust, Inc. 8.00% Series B Cumulative Redeemable Preferred Stock"
+STRD,MSTR,nome,Strategy Inc 10.00% Series A Perpetual Stride Preferred Stock
+STT.PRG,STT,radice,"State Street Corporation Depositary shares, each representing a 1/4,000th ownership interest in a share of Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series G"
+MITT.PRA,MITT,radice,"TPG Mortgage Investment Trust, Inc. 8.25% Series A Cumulative Redeemable Preferred Stock"
+CLDT.PRA,CLDT,radice,Chatham Lodging Trust 6.625% Series A Cumulative Redeemable Preferred Shares of Beneficial Interest
+MITP,MITT,nome,"TPG Mortgage Investment Trust, Inc. 9.500% Senior Notes due 2029"
+MITN,MITT,nome,"TPG Mortgage Investment Trust, Inc. 9.500% Senior Notes due 2029"
+SPMA,SPMC,nome,"Sound Point Meridian Capital, Inc. 8.00% Series A Preferred Shares Due 2029"
+FITB.PRK,FITB,radice,"Fifth Third Bancorp Depositary Shares Representing a 1/1000th Ownership Interest in a Share of 4.95% Non-Cumulative Perpetual Preferred Stock, Series K"
+FITB.PRI,FITB,radice,"Fifth Third Bancorp Depositary Shares Representing a 1/1000th Ownership Interest in a Share of 6.625% Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series I"
+FITB.PRA,FITB,radice,"Fifth Third Bancorp Depositary Shares Representing a 1/40th Ownership Interest in a Share of 6.00% Non-Cumulative Perpetual Class B Preferred Stock, Series A"
+BEPH,,nome,Brookfield BRP Holdings (Canada) Inc. 4.625% Perpetual Subordinated Notes
+BEP.PRA,BEP,radice,"Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17"
+MGRE,AMG,nome,"Affiliated Managers Group, Inc. 6.750% Junior Subordinated Notes due 2064"
+MGRD,AMG,nome,"Affiliated Managers Group, Inc. 4.200% Junior Subordinated Notes due 2061"
+MGRB,AMG,nome,"Affiliated Managers Group, Inc. 4.750% Junior Subordinated Notes due 2060"
+CIMP,CIM,nome,Chimera Investment Corporation 8.875% Senior Notes due 2030
+MGR,AMG,nome,"Affiliated Managers Group, Inc. 5.875% Junior Subordinated Notes due 2059"
+CIMO,CIM,nome,Chimera Investment Corporation 9.250% Senior Notes due 2029
+CIMN,CIM,nome,Chimera Investment Corporation 9.000% Senior Notes due 2029
+CIM.PRD,CIM,radice,Chimera Investment Corporation 8.00% Series D Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock
+CIM.PRC,CIM,radice,Chimera Investment Corporation 7.75% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock
+CIM.PRA,CIM,radice,Chimera Investment Corporation 8.00% Series A Cumulative Redeemable Preferred Stock
+FHN.PRH,FHN,radice,"First Horizon Corporation Depositary Shares each representing a 1/4,000th interest in a share of Non-Cumulative Perpetual Preferred Stock, Series H"
+MFICL,MFIC,nome,MidCap Financial Investment Corporation 8.00% Notes due 2028
+FHN.PRF,FHN,radice,"First Horizon Corporation Depositary Shares, each representing 1/4000th Interest in a Share of Non-Cumulative Perpetual Preferred Stock, Series F"
+FHN.PRE,FHN,radice,"First Horizon Corporation Depositary Shares, Each Representing a 1/ 4000th Interest in a Share of Non-cumulative Perpetual Series E Preferred Stock"
+MFAO,MFA,nome,"MFA Financial, Inc. 9.000% Senior Notes due 2029"
+MFA.PRC,MFA,radice,"MFA Financial, Inc. 6.50% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock"
+MFA.PRB,MFA,radice,"MFA Financial, Inc. 7.50% Series B Cumulative Redeemable Preferred Stock"
+FGSN,FG,nome,"F&G Annuities & Life, Inc. 7.300% Junior Subordinated Notes due 2065"
+CICC,CION,nome,CION Investment Corporation 7.50% Notes due 2031
+CICB,CION,nome,CION Investment Corporation 7.50% Notes due 2029
+FGN,FG,nome,"F&G Annuities & Life, Inc. 7.950% Senior Notes due 2053"
+METCZ,METC,nome,"Ramaco Resources, Inc. 8.375% Senior Notes due 2029"
+METCI,METC,nome,"Ramaco Resources, Inc. 8.250% Senior Notes due 2030"
+MET.PRF,MET,radice,"MetLife, Inc. Depositary Shares, each representing a 1/1,000th interest in a share of 4.75% Non-Cumulative Preferred Stock, Series F"
+MET.PRE,MET,radice,"MetLife, Inc. Depositary Shares, each representing a 1/1,000th interest in a share of 5.625% Non-Cumulative Preferred Stock, Series E"
+CHTRP,CHTR,nome,"Charter Communications, Inc. Series A Cumulative Redeemable Preferred Stock"
+FGCPP,FGC,nome,FG Communities Holdings Inc. 8.00% Cumulative Preferred Stock
+FGBIP,FGBI,nome,"First Guaranty Bancshares, Inc. 6.75% Series A Fixed-Rate Non-Cumulative Perpetual Preferred Stock"
+CHSCP,,nome,CHS Inc. 8%  Cumulative Redeemable Preferred Stock
+CHSCO,,nome,CHS Inc. Class B Cumulative Redeemable Preferred Stock
+CHSCN,,nome,CHS Inc Preferred Class B Series 2 Reset Rate
+AFGE,AFG,nome,"American Financial Group, Inc. 4.500% Subordinated Debentures due 2060"
+CHSCM,,nome,"CHS Inc Class B Reset Rate Cumulative Redeemable Preferred Stock, Series 3"
+CHSCL,,nome,"CHS Inc Class B Cumulative Redeemable Preferred Stock, Series 4"
+AFGD,AFG,nome,"American Financial Group, Inc. 5.625% Subordinated Debentures due 2060"
+AFGC,AFG,nome,"American Financial Group, Inc. 5.125% Subordinated Debentures due 2059"
+AFGB,AFG,nome,"American Financial Group, Inc. 5.875% Subordinated Debentures due 2059"
+CHMI.PRB,CHMI,radice,Cherry Hill Mortgage Investment Corporation 8.250% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock
+CHMI.PRA,CHMI,radice,Cherry Hill Mortgage Investment Corporation 8.20% Series A Cumulative Redeemable Preferred Stock
+NMFCZ,NMFC,nome,New Mountain Finance Corporation 8.250% Notes due 2028
+MBNKO,,nome,"Medallion Bank Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series G, par value $1.00 per share"
+MBINN,MBIN,nome,Merchants Bancorp Depositary Shares Preferred Series C
+MBINM,MBIN,nome,"Merchants Bancorp Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.25% Fixed-Rate Reset Series D Non-Cumulative Perpetual Preferred Stock"
+MBINL,MBIN,nome,"Merchants Bancorp Depositary Shares, Each Representing a 1/40thInterest in a Share of 7.25% Fixed Rate Series E Non-CumulativePerpetual Preferred Stock, without par value"
+JSM,NAVI,nome,"Navient LLC 6% Senior Notes due December 15, 2043"
+FCNCO,FCNCA,nome,"First Citizens BancShares, Inc. 5.625% Non-Cumulative Perpetual Preferred Stock, Series C"
+FCNCN,FCNCA,nome,"First Citizens BancShares, Inc. Depositary Shares, each representing a 1/40th interest in a share of 6.625% Non-Cumulative Perpetual Preferred Stock, Series E"
+KKRS,,nome,KKR Group Finance Co. IX LLC 4.625% Subordinated Notes due 2061
+KKRT,KKR,nome,KKR & Co. Inc. 6.875% Subordinated Notes due 2065
+CGABL,CG,nome,The Carlyle Group Inc. 4.625% Subordinated Notes due 2061
+CFTR.PRA,,radice,"Cantor Fitzgerald Income Trust, Inc. 9.50% Series A Cumulative Redeemable Preferred Stock"
+FBRT.PRE,FBRT,radice,"Franklin BSP Realty Trust, Inc. 7.50% Series E Cumulative Redeemable Preferred Stock"
+AOMN,AOMR,nome,"Angel Oak Mortgage REIT, Inc. 9.500% Senior Notes due 2029"
+AOMD,AOMR,nome,"Angel Oak Mortgage REIT, Inc. 9.750% Senior Notes due 2030"
+CIM.PRB,CIM,radice,Chimera Investment Corporation 8.00% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock
+FBIOP,FBIO,nome,"Fortress Biotech, Inc. 9.375% Series A Cumulative Redeemable Perpetual Preferred Stock"
+CFG.PRI,CFG,radice,"Citizens Financial Group, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 6.500% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series I"
+CFG.PRH,CFG,radice,"Citizens Financial Group, Inc. Depositary Shares Each Representing a 1/40th Interest in a Share of 7.375% Fixed-Rate Non-Cumulative Perpetual Preferred Stock, Series H"
+F.PRD,F,radice,"Ford Motor Company 6.500% Notes due August 15, 2062"
+F.PRC,F,radice,"Ford Motor Company 6.000% Notes due December 1, 2059"
+F.PRB,F,radice,"Ford Motor Company 6.20% Notes due June 1, 2059"
+LOB.PRB,LOB,radice,"Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.750% Fixed Rate Series B Non-Cumulative Perpetual Preferred Stock"
+LOB.PRA,LOB,radice,"Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.375% Fixed Rate Series A Non-Cumulative Perpetual Preferred Stock"
+LNC.PRD,LNC,radice,"Lincoln National Corporation Depositary Shares Each Representing a 1/1,000th Interest in a Share of 9.000% Non-Cumulative Preferred Stock, Series D"
+LILAP,LILA,nome,Liberty Latin America Ltd. 9.0% Fixed Rate Cumulative Perpetual Redeemable Series A Preference Shares
+BC.PRC,BC,radice,Brunswick Corporation 6.375% Notes due 2049
+TY.PR,TY,radice,Tri-Continental Corporation $2.50 Cumulative Preferred
+CDR.PRC,CDR,radice,"Cedar Realty Trust, Inc. 6.50% Series C Cumulative Redeemable Preferred Stock"
+CDR.PRB,CDR,radice,"CEDAR REALTY TRUST, INC. 7.25% Series B Cumulative Redeemable Preferred Stock"
+LFT.PRA,LFT,radice,"Lument Finance Trust, Inc. 7.875% Series A Cumulative Redeemable Preferred Stock"
+LFMDP,LFMD,nome,"LifeMD, Inc. 8.875% Series A Cumulative Perpetual Preferred Stock"
+CCZ,CMCSA,nome,"Comcast Holdings Corp. 2.0% Exchangeable Subordinated Debentures due October 15, 2029 (ZONES)"
+CCNEP,CCNE,nome,"CNB Financial Corporation Depositary Shares, each representing a 1/40th ownership interest in a share of 7.125% Series A Fixed-Rate Non-Cumulative Perpetual Preferred Stock"
+ANG.PRD,,radice,"American National Group Inc. Depositary Shares, each representing a 1/1000th interest in a share of 7.375% Fixed-Rate Non-Cumulative Preferred Stock, Series D"
+LANDP,LAND,nome,Gladstone Land Corporation 6.00% Series C Cumulative Redeemable Preferred Stock
+LANDO,LAND,nome,Gladstone Land Corporation 6.00% Series B Cumulative Redeemable Preferred Stock
+ETI.PR,,radice,"Entergy Texas, Inc. 5.375% Series A Preferred Stock"
+KREF.PRA,KREF,radice,KKR Real Estate Finance Trust Inc. 6.50% Series A Cumulative Redeemable Preferred Stock
+KMPB,KMPR,nome,Kemper Corporation 5.875% Fixed-Rate Reset Junior Subordinated Debentures due 2062
+EQH.PRC,EQH,radice,"Equitable Holdings, Inc. Depositary Shares, each representing a 1/1, 000th interest in a share of Fixed Rate Noncumulative Perpetual Preferred Stock, Series C"
+EQH.PRA,EQH,radice,"Equitable Holdings, Inc. Depositary Shares, each representing a 1/1000th interest in a share of Fixed Rate Noncumulative Perpetual Preferred Stock, Series A"
+AEFC,,nome,Aegon Funding Company LLC 5.10% Subordinated Notes due 2049
+KIM.PRM,KIM,radice,"Kimco Realty Corporation Class M Depositary Shares, each of which represents a one-one thousandth fractional interest in a share of 5.25% Class M Cumulative Redeemable Preferred Stock"
+EPR.PRG,EPR,radice,EPR Properties 5.750% Series G Cumulative Redeemable Preferred Shares
+KEY.PRL,KEY,radice,"KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series H"
+KEY.PRK,KEY,radice,"KeyCorp Depositary Shares, each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series G"
+KEY.PRI,KEY,radice,"KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed-to-Floating Rate Perpetual Non-Cumulative Preferred Stock, Series E"
+BANFP,,nome,BancFirst Corporation - BFC Capital Trust II Cumulative Trust Preferred Securities
+BANC.PRF,BANC,radice,"Banc of California, Inc. Depositary Shares, each representing a 1/40th interest in a share of 7.75% non- cumulative perpetual preferred stock, Series F"
+JXN.PRA,JXN,radice,"Jackson Financial Inc. Depositary Shares, each representing a 1/1,000th interest in a share of Fixed-Rate Reset Noncumulative Perpetual Preferred Stock, Series A"
+JPM.PRM,JPM,radice,"JPMorgan Chase & Co. Depositary Shares, each representing a 1/400th interest in a share of 4.20% Non-Cumulative Preferred Stock, Series MM"
+JPM.PRL,JPM,radice,"JPMorgan Chase & Co. Depositary Shares, each representing a 1/400th interest in a share of 4.625% Non-Cumulative Preferred Stock, Series LL"
+JPM.PRK,JPM,radice,"JPMorgan Chase & Co. Depositary Shares, each representing a 1/400th interest in a share of 4.55% Non-Cumulative Preferred Stock, Series JJ"
+JPM.PRJ,JPM,radice,"JPMorgan Chase & Co. Depositary Shares, each representing a 1/400th interest in a share of JPMorgan Chase & Co. 4.75% Non-Cumulative Preferred Stock, Series GG"
+JPM.PRD,JPM,radice,"JPMorgan Chase & Co. Depositary Shares, each representing a 1/400th interest in a share of 5.75% Non-Cumulative Preferred Stock, Series DD"
+JPM.PRC,JPM,radice,"JPMorgan Chase & Co. Depositary Shares, each representing a 1/400th interest in a share of 6.00% Non-Cumulative Preferred Stock, Series EE"
+C.PRR,C,radice,"Citigroup Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a Share of 6.250% Noncumulative Preferred Stock, Series II"
+C.PRN,C,radice,Citigroup Capital XIII 7.875% Fixed Rate/Floating Rate Trust Preferred Securities
+ELLA,EARN,nome,Ellington Credit Company 8.50% Notes due 2031
+BAC.PRS,BAC,radice,"Bank of America Corporation Depositary shares, each representing 1/1,000th interest in a share of 4.750% Non-Cumulative Preferred Stock, Series SS"
+BAC.PRQ,BAC,radice,"Bank of America Corporation Depositary shares, each representing 1/1,000th interest in a share of 4.250% Non-Cumulative Preferred Stock, Series QQ"
+BAC.PRP,BAC,radice,"Bank of America Corporation Depositary Shares, each representing a 1/1,000th interest in a share of 4.125% Non- Cumulative Preferred Stock, Series PP"
+BAC.PRO,BAC,radice,"Bank of America Corporation Depositary shares, each representing 1/1,000th interest in a share of 4.375% Non-Cumulative Preferred Stock, Series NN"
+BAC.PRN,BAC,radice,"Bank of America Corporation Depositary shares, each representing 1/1,000th interest in a share of 5.000% Non-Cumulative Preferred Stock, Series LL"
+BAC.PRM,BAC,radice,"Bank of America Corporation Depositary Shares, each representing a 1/1,000th interest in a share of 5.375% Non-Cumulative Preferred Stock, Series KK"
+ACGLO,ACGL,nome,"Arch Capital Group Ltd. Depositary Shares Each Representing 1/1,000th Interest in a Share of 5.45% Non-Cumulative Preferred Shares, Series F"
+BAC.PRK,BAC,radice,"Bank of America Corporation Depositary Shares, each representing a 1/1,000th interest in a share of 5.875% Non- Cumulative Preferred Stock, Series HH"
+ABR.PRE,ABR,radice,"Arbor Realty Trust, Inc. 6.25% Series E Cumulative Redeemable Preferred Stock"
+BAC.PRE,BAC,radice,"Bank of America Corporation Depositary Shares (representing 1/1,000th of a share of Floating Rate Non-Cumalative Preferred Stock, Series E)"
+ZIONP,ZION,nome,"Zions Bancorporation, N.A. Depositary Shares (Each representing 1/40th Interest in a Share of Series A Floating-Rate Non-Cumulative Perpetual Preferred Stock)"
+BAC.PRB,BAC,radice,"Bank of America Corporation Depositary Shares, each representing a 1/1,000th interest in a share of 6.000% Non-Cumulative Preferred Stock, Series GG"
+XRN.PRB,XRN,radice,"Chiron Real Estate Inc. 8.00% Series B Cumulative Redeemable Preferred Stock, $0.001 par value per share"
+XRN.PRA,XRN,radice,Chiron Real Estate Inc. Series A Cumulative Redeemable Preferred Stock
+ACGLN,ACGL,nome,"Arch Capital Group Ltd. Depositary Shares, each Representing a 1/1,000th Interest in a 4.550% Non-Cumulative Preferred Share, Series G"
+XELLL,XEL,nome,"Xcel Energy Inc. 6.25% Junior Subordinated Notes, Series due 2085"
+WVVIP,WVVI,nome,"Willamette Valley Vineyards, Inc. Series A Redeemable Preferred Stock"
+WTFCN,WTFC,nome,"Wintrust Financial Corporation Depositary Shares, Each Representing a 1/1,000th Interest in a Share of 7.875% Fixed-Rate Reset Non-Cumulative Perpetual Preferred StocK"
+WSBCO,WSBC,nome,"WesBanco, Inc. Depositary Shares each representing 1/40th interest in a share of 7.375% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series B"
+EFSCP,EFSC,nome,"Enterprise Financial Services Corporation Depositary Shares Each Representing a 1/40th Interest in a Share of 5% Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series A"
+WRB.PRH,WRB,radice,W.R. Berkley Corporation 4.125% Subordinated Debentures due 2061
+WRB.PRG,WRB,radice,W.R. Berkley Corporation 4.25% Subordinated Debentures due 2060
+WRB.PRF,WRB,radice,W.R. Berkley Corporation 5.10% Subordinated Debentures due 2059
+WRB.PRE,WRB,radice,W.R. Berkley Corporation 5.70% Subordinated Debentures due 2058
+WHLRP,,nome,"Wheeler Real Estate Investment Trust, Inc. Class B Preferred Stock"
+WHFCL,WHF,nome,"WhiteHorse Finance, Inc. 7.875% Notes due 2028"
+EFC.PRD,EFC,radice,Ellington Financial Inc. 7.00% Series D Cumulative Perpetual Redeemable Preferred Stock
+WFC.PRZ,WFC,radice,"Wells Fargo & Company Depositary Shares, each representing a 1/1,000th interest in a share of Non-Cumulative Perpetual Class A Preferred Stock, Series Z"
+WFC.PRD,WFC,radice,"Wells Fargo & Company Depositary Shares, each representing a 1/1, 000th interest in a share of Non-Cumulative Perpetual Class A Preferred Stock, Series DD"
+WFC.PRC,WFC,radice,"Wells Fargo & Company Depositary Shares, each representing a 1/1, 000th interest in a share of Non-Cumulative Perpetual Class A Preferred Stock, Series CC"
+67092M406,NTRB,nome,NUTRIBAND INC - PREFERRED SHS
+CIT.PRB,CIT,radice,"CIT Group Inc. 5.625 % Non-Cumulative Perpetual Preferred Stock, Series B"
+WRB.PRB,WRB,radice,W.R. BERKLEY CORPORATION 5.625% Subordinated Debentures due 2053
+BSA,,nome,BrightSphere Investment Group Inc. 5.125% Notes due 2031
+BKEPP,BKEP,nome,Blueknight Energy Partners L.P. Series A Preferred Units
+RNR.PRCCL,RNR,radice,RenaissanceRe Holdings Ltd. 6.08% Series C Preference Shares Called for Redemption
+TCBIP,TXCP,nome,"Texas Capital Bancshares, Inc. Non Cumulative Preferred Perpetual Stock Series A"
+WHFBZ,WHF,nome,"WhiteHorse Finance, Inc. 6.50% Notes due 2025"
+CAI.PRB,CAI,radice,"CAI International, Inc. 8.50% Series B Fixed-to-Floating Rate Cumulative Redeemable Perpetual Prefer"
+KKR.PRB,KKR,radice,KKR & Co. Inc. 6.50% Series B Preferred Unit
+ALIN.PRE,,radice,Altera Infrastructure L.P. 8.875% Series E Fixed-to-Floating Rate Cumulative Redeemable Perpetual Pr
+AGO.PRE,AGO,radice,Assured Guaranty Municipal Holdings Inc. 6.25% Notes due 2102
+AMH.PRE,AMH,radice,American Homes 4 Rent 6.35% Series E Cumulative Redeemable Perpetual Preferred Shares of Beneficial
+BPOPN,BPOP,nome,"Popular, Inc. 6.70% Cumulative Monthly Income Trust Preferred Securities"
+AIW,,nome,"Arlington Asset Investment Corp. 6.625% Notes due 2023,"
+MARKP,,nome,"Remark Holdings, Inc. 9.5% Series ACumulative Redeemable Perpetual Preferred Stock"
+NEE.PRI,NEE,radice,"NEXTERA ENERGY CAPITAL HOLDINGS, INC. Series I Junior Subordinated Debentures due November 15, 2072"
+PJH,PRU,nome,"PRUDENTIAL FINANCIAL, INC. 5.75% Junior Subordinated Notes due 2052"
+RC.PRD,RC,radice,Ready Capital Corporation 7.625% Series D Cumulative Redeemable Preferred Stock
+OPINI,OPI,nome,Office Properties Income Trust 5.875% Senior Notes due 2046
+OCCIP,OCCI,nome,"OFS Credit Company, Inc. 6.875% Series A Term Preferred Stock"
+SOJA,SO,nome,"The Southern Company  Series 2015A 6.25% Junior Subordinated Notes due October 15, 2075"
+CSWCL,CSWC,nome,Capital Southwest Corporation 5.95% Notes due 2022
+PSA.PRX,PSA,radice,"PUBLIC STORAGE Depositary Shares Each Representing 1/1,000 of a 5.20% Cumulative Preferred Share of"
+UMH.PRC,UMH,radice,"UMH Properties, Inc. 6.75% Series C Cumulative Redeemable Preferred Stock, Liquidation Preference $2"
+AFGH,AFG,nome,"American Financial Group, Inc. 6.000% Subordinated Debentures due 2055"
+UZC,,nome,United States Cellular Corporation 7.25% Senior Notes due 2064
+PRE.PRG,PRE,radice,"PartnerRe Ltd.  6.50% Series G Cumulative Redeemable Preferred Shares, $1.00 par value"
+GSLD,GSL,nome,"Global Ship Lease, Inc. 8.00% Senior Notes due 2024"
+JMPNL,JMP,nome,JMP Group LLC 7.25% Senior Notes due 2027
+ACGLP,ACGL,nome,Arch Capital Group Ltd. Depositary Shares Representing Interest in 5.25% Non-Cumulative Preferred Series E Shrs
+GAINL,,nome,Gladstone Investment Corporation 8.00% Notes due 2028
+ABR.PRA,ABR,radice,"Arbor Realty Trust, Inc 8.250% Series A Cumulative Redeemable Preferred Stock"
+MVCD,MVC,nome,"MVC Capital, Inc. 6.25% Senior Notes due 2022"
+ABR.PRC,ABR,radice,"Arbor Realty Trust, Inc. 8.50% Series C Cumulative Redeemable Preferred Stock, Liquidation Preferenc"
+REXR.PRA,REXR,radice,"Rexford Industrial Realty, Inc 5.875% Series A Cumulative Redeemable Preferred Stock"
+INBKL,INBK,nome,First Internet Bancorp 6.0% Fixed-to-Floating Rate Subordinated Notes due 2026
+LMRKN,LMRK,nome,Landmark Infrastructure Partners LP 7% Series C Fltg/Fxd Perpetual Conv Preferred Stock
+SAF,SAR,nome,Saratoga Investment Corp. 6.25% Notes due 2025
+TDJ,TDS,nome,"TELEPHONE AND DATA SYSTEMS, INC. 7% Senior Notes due 2060,"
+GECCL,GECC,nome,Great Elm Capital Corp. 6.50% Notes due 2022
+IBKCN,IBKC,nome,"IBERIABANK Corporation Depositary Shares 6.10% Fixed-to-Floating Non-Cumulative Perpetual Preferred Stock, Series D"
+RC.PRB,RC,radice,Ready Capital Corporation 8.625% Series B Cumulative Preferred Stock
+92556PCAL,,nome,Via Renewables Inc 8.75% Preferred Series A Partial Call Contra (underlying symbol VIASP; DTC CA ID 149846045)
+GOODM,,nome,Gladstone Commercial Corporation Series D Cumulative Redeemable Preferred Stock
+WRB.PRC,WRB,radice,W.R. Berkley Corporation 5.900% Subordinated Debentures due 2056
+FCRW,,nome,"First Eagle Alternative Capital BDC, Inc. 6.125% Notes due 2023"
+JE.PRA,,radice,Just Energy Group Inc. 8.50% Series A Fixed-to-Floating Rate Cumulative Redeemable Perpetual Preferr
+LMRKO,LMRK,nome,Landmark Infrastructure Partners LP Perpetual Preferred Units Series B 7.90%
+ISG.CL,,nome,ING Groep N.V. 6.125% ING Perpetual Debt Securities Called
+PNNTG,,nome,PennantPark Investment Corporation 5.50% Notes Due 2024
+IVR.PRA,IVR,radice,"INVESCO MORTGAGE CAPITAL INC. 7.75% Series A Cumulative Redeemable Preferred Stock,"
+STAG.PRC,STAG,radice,"Stag Industrial, Inc. 6.875% Series C Cumulative Redeemable Preferred Stock"
+GFNSZ,,nome,General Finance Corporation 7.875% Senior Notes due 2025
+DLR.PRC,DLR,radice,"Digital Realty Trust, Inc.  6.625 Percent Series C Cumulative Redeemable Perpetual Preferred Stock"
+APTS,,nome,"Preferred Apartment Communities, Inc."
+GAINM,,nome,Gladstone Investment Corporation 6.25% Series D Cumulative Term Preferred Stock
+KCAPL,,nome,"KCAP Financial, Inc. 6.125% Notes due 2022"
+OFG.PRD,OFG,radice,"OFG BANCORP 7.125% Non-Cumulative Perpetual Preferred Stock, Series D"
+KKR.PRA,KKR,radice,KKR & Co. Inc. 6.75% Series A Preferred Units
+PSA.PRVCL,PSA,radice,"PUBLIC STORAGE Depositary Shares Each Representing 1/1,000 of a 5.375% Cumulative Preferred Share of"
+GLADL,GLAD,nome,Gladstone Capital Corporation 5.375% Notes due 2024
+ATCO.PRE,,radice,Atlas Corp. 8.25% Series E Cumulative Redeemable Perpetual Preferred Shares
+TWO.PRE,,radice,Two Harbors Investment Corp. 7.50% Series E Cumulative Redeemable Preferred Stock
+ALIN.PRB,,radice,"Altera Infrastructure L.P. 8.50% Series B Cumulative Redeemable Preferred Units, representing limite"
+JMPNZ,JMP,nome,JMP Group LLC 6.875% Senior Notes due 2029
+INN.PRD,INN,radice,"Summit Hotel Properties, Inc. 6.45% Series D Cumulative Redeemable Preferred Stock"
+PRE.PRI,PRE,radice,"PartnerRe Ltd.  5.875% Series I Non-Cumulative Redeemable Preferred Shares, $1.00 par value"
+DTQ,,nome,DTE ENERGY COMPANY 2012 Series C 5.25% Junior Subordinated Debentures due 2062
+RILYH,,nome,"B. Riley Financial, Inc. 7.375% Senior Notes due 2023"
+TCO.PRJ,TCO,radice,"TAUBMAN CENTERS, INC. 6.500% Series J Cumulative Redeemable Preferred Stock"
+INSW.PRA,INSW,radice,"International Seaways, Inc. 8.50% Senior Notes due June 30, 2023"
+PSA.PRE,PSA,radice,Public Storage Depositary Shares Each Representing 1/1000 of a 4.90% Cumulative Preferred Share of B
+SHO.PRF,SHO,radice,"Sunstone Hotel Investors, Inc.  6.450% Series F Cumulative Redeemable Preferred Stock"
+AXO,AX,nome,"Axos Financial, Inc. 6.25% Subordinated Notes Due 2026"
+SBLKZ,SBLK,nome,Star Bulk Carriers Corp. 8.30% Senior Notes due 2022
+DX.PRB,DX,radice,"Dynex Capital, Inc. 7.625% Series B Cumulative Redeemable Preferred Stock"
+VER.PRF,VER,radice,"VEREIT, Inc. 6.70% Series F Cumulative Redeemable Preferred Stock"
+VNO.PRK,VNO,radice,VORNADO REALTY TRUST 5.70% Series K Cumulative Redeemable Preferred Shares of Beneficial Interest
+AGO.PRF,AGO,radice,Assured Guaranty Municipal Holdings Inc. 5.60% Notes due 2103
+PPX,,nome,"PPL CAPITAL FUNDING, INC. 2013 Series B Junior Subordinated Notes due 2073"
+PSA.PRC,PSA,radice,Public Storage  Depositary Shares Each Representing 1/1000 of a 5.125% Cumulative Preferred Share of
+EBAYL,EBAY,nome,eBay Inc. 6.0% Notes Due 2056
+CUBI.PRD,CUBI,radice,"Customers Bancorp, Inc. Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series D"
+MRCCL,,nome,Monroe Capital Corporation 5.75% Notes due 2023
+FDUSL,FDUS,nome,Fidus Investment Corporation 5.875% Notes due 2023
+ABR.PRB,ABR,radice,"Arbor Realty Trust, Inc. 7.75% Series B Preferred"
+JCAP.PRB,JCAP,radice,"Jernigan Capital, Inc. 7.00% Series B Cumulative Redeemable Perpetual Preferred Stock"
+FDUSG,FDUS,nome,Fidus Investment Corporation 5.375% Notes Due 2024
+CBSHP,CBSH,nome,"Commerce Bancshares, Inc. Depositary Shares, each representing a 1/1000th interest of 6.00% Series B Non-Cumulative Perpetual Preferred Stock"
+RCP,RC,nome,Ready Capital Corporation 6.50% Senior Notes due 2021
+NMFCL,NMFC,nome,New Mountain Finance Corporation 5.75% Notes due 2023
+MNR.PRC,MNR,radice,Monmouth Real Estate Investment Corporation 6.125% Series C Cumulative Redeemable Preferred Stock
+THGA,THG,nome,"THE HANOVER INSURANCE GROUP, INC. 6.35% Subordinated Debentures due 2053"
+WRB.PRD,WRB,radice,W.R. Berkley Corporation5.75% Subordinated Debentures due 2056
+HCXZ,HTGC,nome,"Hercules Capital, Inc. 5.25% Notes due 2025"
+SAK,SAR,nome,Saratoga Investment Corp. 7.25% Notes due 2025
+GLIBP,,nome,"GCI Liberty, Inc. Series A Cumulative Redeemable Preferred Stock (DE)"
+PRE.PRH,PRE,radice,"PartnerRe Ltd. 7.25% Series H Cumulative Redeemable Preferred Shares, $1.00 par value"
+NGHCP,NGHC,nome,"National General Holdings Corp Preferred Stock, Series A"
+NLY.PRD,NLY,radice,"Annaly Capital Management, Inc. 7.50% Series D Cumulative Redeemable Preferred Stock"
+09175M705,GPUS,nome,"Hyperscale Data, Inc. 10% Series E Cumulative Redeemable Perpetual Preferred Stock (underlying symbol GPUS; DTC CA ID 147082078)"
+ECCB,ECC,nome,Eagle Point Credit Company Inc. 7.75% Series B Term Preferred Stock due 2026
+DTY,,nome,DTE Energy Company 2016 Series F 6.00% Junior Subordinated Debentures due 2076
+NYMTO,,nome,"New York Mortgage Trust, Inc. 7.875% Series C Cumulative Redeemable Preferred Stock"
+KSU.PR,KSU,radice,Kansas City Southern Non-Cumulative Preferred Stock
+SAN.PRB,SAN,radice,"Banco Santander, S.A. Floating Rate Non-cumulative Series 6 Guaranteed Preferred Securities"
+CPTAL,,nome,Capitala Finance Corp. 6% Notes Due 2022
+FDUSZ,FDUS,nome,Fidus Investment Corporation 6% Notes due 2024
+FPI.PRB,FPI,radice,Farmland Partners Inc. Series B Participating Preferred Stock
+TWO.PRD,,radice,Two Harbors Investment Corp. 7.75% Series D Cumulative Redeemable Preferred Stock
+AMH.PRD,AMH,radice,American Homes 4 Rent 6.5% Series D Cumulative Redeemable Perpetual Preferred Shares of beneficial i
+GFNCP,,nome,General Finance Corporation Cumulative Redeemable Perpetual Preferred Series C
+NGLS.PRA,,radice,Targa Resources Partners LP 9.00% Series A Fixed-to-Floating Rate Cumulative Redeemable Perpetual Pr
+NYMTP,,nome,"New York Mortgage Trust, Inc. 7.75% Series B Cumulative Redeemable Preferred Stock"
+UZA,,nome,United States Cellular Corp. 6.95% Senior Notes due 2060
+ATCO.PRG,,radice,Atlas Corp. 8.20% Cumulative Redeemable Perpetual Preferred Shares - Series G
+WTREP,,nome,Watford Holdings Ltd. 8.5% Cumulative Redeemable Preference Shares
+LVOPP,LVO,nome,"LiveOne, Inc. 9.0% Series A Cumulative Perpetual Preferred Stock"
+PSA.PRB,PSA,radice,"Public Storage Depositary Shares Each Representing 1/1,000 of a 5.40% Cumulative Preferred Share of"
+BPYUP,BPYU,nome,Brookfield Property REIT Inc. 6.375% Series A Preferred Stock
+GMTA,GATX,nome,GATX Corporation 5.625% Senior Notes 5/30/2066
+TDA,TDS,nome,"TELEPHONE AND DATA SYSTEMS, INC. 5.875% Senior Notes due 2061"
+HCAPZ,HCAP,nome,Harvest Capital Credit Corporation 6.125% Notes due 2022
+PBB,PSEC,nome,Prospect Capital Corporation 6.25% Notes due 2024
+OFSSG,OFS,nome,OFS Capital Corporation 6.25% Notes Due 2023
+TPVY,TPVG,nome,TriplePoint Venture Growth BDC Corp. 5.75% Notes due 2022
+MFINL,MFIN,nome,Medallion Financial Corp. 9.000% Notes due 2021
+DBRG.PRG,,radice,"DigitalBridge Group, Inc. 7.50% Series G Cumulative Redeemable Perpetual Preferred Stock"
+OFSSL,OFS,nome,OFS Capital Corporation 6.375% Notes due 2025
+ALIN.PRA,,radice,"Altera Infrastructure L.P. 7.25% Series A Cumulative Redeemable Preferred Units, representing limite"
+DXB.CL,,nome,Deutsche Bank Contingent Capital Trust II 6.55% Trust Preferred Securities Called
+LMRKP,LMRK,nome,Landmark Infrastructure Partners LP 8.00% Series A Cumulative Redeemable Perpetual Preferred Units
+OFSSZ,OFS,nome,OFS Capital Corporation 6.50% Notes due 2025
+DRUA,,nome,"Dominion Energy, Inc 2016 Series A 5.25% Enhanced Junior Subordinated Notes due 2076"
+OFSSI,OFS,nome,OFS Capital Corporation 5.95% Notes due 2026
+HWCPL,HWC,nome,Hancock Whitney Corporation 5.95% Subordinated Notes due 2045
+HTFA,HRZN,nome,Horizon Technology Finance Corporation 6.25 Percent Notes due 2022
+UMH.PRB,UMH,radice,"UMH Properties, Inc. 8.0% Series B Cumulative Redeemable Preferred Stock"
+SOJB,SO,nome,"The Southern Company Series 2016A 5.25% Junior Subordinated Notes due October 1, 2076"
+PSA.PRW,PSA,radice,"Public Storage Depositary Shares, Each Representing 1/1,000 of a 5.20% Cumulative Preferred Share of"
+GBLL,GBLI,nome,"Global Indemnity Group, LLC 7.875% Subordinated Notes due 2047"
+GBLIZ,GBLI,nome,Global Indemnity Limited 7.75% Subordinated Note Due 2045
+PIY,,nome,ML Depositor PreferredPlus 8.375% Citizens Commun Cert. CZN-1
+UZB,,nome,United States Cellular Corporation 7.25% Senior Notes due 2063
+AEB,,nome,AEGON N.V. 5.29964% Floating Rate Perpetual Capital Securities
+TCBIL,TXCP,nome,"Texas Capital Bancshares, Inc. 6.50% Subordinated Notes due 2042"
+CUBI.PRC,CUBI,radice,"Customers Bancorp, Inc. Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series C"
+QTS.PRA,QTS,radice,"QTS Realty Trust, Inc. 7.125% Series A Cumulative Redeemable Perpetual Preferred Stock"
+PBY,,nome,Prospect Capital Corporaton 6.25% Notes due 2028
+CAI.PRA,CAI,radice,"CAI International, Inc. 8.50% Series A Fixed-to-Floating Rate Cumulative Redeemable Perpetual Prefer"
+CMO.PRE,CMO,radice,Capstead Mortgage Corporation 7.50% Series E Cumulative Redeemable Preferred Stock
+ECCY,ECC,nome,Eagle Point Credit Company Inc. 6.75% Notes due 2027
+PBC,PSEC,nome,Prospect Capital Corporation 6.875% Notes due 2029
+BOKFL,BOKF,nome,BOK Financial Corporation 5.375% Subordinated Notes due 2056
+ALLY.PRA,ALLY,radice,"GMAC Capital Trust I  8.125% Fixed Rate/Floating Rate Trust Preferred Securities, Series 2"
+TNP.PRC,,radice,Tsakos Energy Navigation Limited 8.875% Series C Preferred Cumulative Redeemable Perpetual Preferred
+GLADD,GLAD,nome,Gladstone Capital Corporation 6.125% Notes due 2023
+DLR.PRG,DLR,radice,"DIGITAL REALTY TRUST, INC. 5.875% Series G Cumulative Redeemable Preferred Stock, $0.01 par value"
+NEE.PRK,NEE,radice,"NextEra Energy Capital Holdings, Inc. Series K Junior Subordinated Debentures due June 1, 2076"
+PEB.PRD,PEB,radice,Pebblebrook Hotel Trust 6.375% Series D Cumulative Redeemable Preferred Shares of Beneficial Interes
+PRE.PRF,PRE,radice,PartnerRe Ltd. 5.875% Series F Non-Cumulative Preferred Shares
+ARES.PRA,ARES,radice,Ares Management Corporation 7.00% Series A Preferred Stock
+NGHCZ,NGHC,nome,National General Holdings Corp 7.625% Subordinated Notes due 2055
+FCRZ,,nome,"First Eagle Alternative Capital BDC, Inc. 6.75% Notes due 2022"
+RILYI,,nome,"B. Riley Financial, Inc. 6.875% Senior Notes due 2023"
+MCX,,nome,Medley Capital Corporation 6.50% Notes due 2021
+GFNSL,,nome,General Finance Corporation Senior Notes due 2021
+DTJ,,nome,DTE Energy Company 2016 Series B 5.375% Junior Subordinated Debentures due 2076
+HBANN,HBAN,nome,Huntington Bancshares Incorporated Depositary Shares each representing a 1/40th interest in a share of 5.875% Series C Non-Cumulative Perpetual Preferred Stock
+CMFNL,,nome,CM Finance Inc 6.125% Notes due 2023
+COWNZ,,nome,Cowen Inc. 7.35% Senior Notes Due 2027

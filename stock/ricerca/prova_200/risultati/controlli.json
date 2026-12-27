@@ -1,0 +1,123 @@
+{
+ "titoli_in_tavola": 616,
+ "titoli_mai_ammessi_a_fine_mese": 576,
+ "spinta_dal_2020": {
+  "coppie_con_due_aste": 8346,
+  "mediana_ultima": 18221.0,
+  "mediana_decima": 200.0,
+  "rapporto": 91.105,
+  "coppie_tutte": 18557,
+  "asta_ultima_quota": 0.8445330603006952,
+  "asta_decima_quota": 0.4741606940777065,
+  "mediana_con_zeri": [
+   7952.0,
+   0.0
+  ],
+  "ordinati": 1200,
+  "ordinati_con_asta": [
+   431,
+   262
+  ],
+  "ordinati_mediana_con_zeri": [
+   0.0,
+   0.0
+  ],
+  "ordinati_due_aste": [
+   160,
+   533.0,
+   7.5
+  ]
+ },
+ "spinta_2017_2019": {
+  "coppie_con_due_aste": 2665,
+  "mediana_ultima": 5685.0,
+  "mediana_decima": 151.0,
+  "rapporto": 37.64900662251656,
+  "coppie_tutte": 6461,
+  "asta_ultima_quota": 0.6706392199349945,
+  "asta_decima_quota": 0.4698963008822164,
+  "mediana_con_zeri": [
+   517.0,
+   0.0
+  ],
+  "ordinati": 720,
+  "ordinati_con_asta": [
+   82,
+   50
+  ],
+  "ordinati_mediana_con_zeri": [
+   0.0,
+   0.0
+  ],
+  "ordinati_due_aste": [
+   7,
+   103.0,
+   100.0
+  ]
+ },
+ "per_anno": {
+  "2017": {
+   "ammessi_medi": 130.91666666666666,
+   "ordini": 240,
+   "con_asta": 17,
+   "eseguiti": 0
+  },
+  "2018": {
+   "ammessi_medi": 179.08333333333334,
+   "ordini": 240,
+   "con_asta": 25,
+   "eseguiti": 1
+  },
+  "2019": {
+   "ammessi_medi": 228.41666666666666,
+   "ordini": 240,
+   "con_asta": 40,
+   "eseguiti": 1
+  },
+  "2020": {
+   "ammessi_medi": 295.8333333333333,
+   "ordini": 240,
+   "con_asta": 53,
+   "eseguiti": 4
+  },
+  "2021": {
+   "ammessi_medi": 292.3333333333333,
+   "ordini": 240,
+   "con_asta": 66,
+   "eseguiti": 2
+  },
+  "2022": {
+   "ammessi_medi": 300.8333333333333,
+   "ordini": 240,
+   "con_asta": 99,
+   "eseguiti": 5
+  },
+  "2023": {
+   "ammessi_medi": 310.6666666666667,
+   "ordini": 240,
+   "con_asta": 119,
+   "eseguiti": 4
+  },
+  "2024": {
+   "ammessi_medi": 346.75,
+   "ordini": 240,
+   "con_asta": 94,
+   "eseguiti": 9
+  }
+ },
+ "eseguiti_V0": 26,
+ "cedole_nel_giorno_ordine": 104,
+ "serie_con_ordini": 208,
+ "salti": 190,
+ "salti_2020": 171,
+ "salti_fuori_2020_che_rientrano": 8,
+ "data_massima": "2024-12-31",
+ "cedole": {
+  "totale": 11914,
+  "da_alpaca": 11424,
+  "solo_yahoo": 490,
+  "titoli_senza": 10
+ },
+ "cedole_attese_stima": 11725,
+ "cedole_mancanti_stima": 508
+}

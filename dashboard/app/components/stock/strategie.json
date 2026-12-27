@@ -10175,10 +10175,15 @@
   },
   {
    "numero": 200,
-   "nome": "(non nell'elenco)",
-   "esito": "—",
-   "perche": "",
-   "motivi": [],
+   "nome": "Azioni privilegiate da 25 $ comprate a fine mese dal fondo che deve vendere",
+   "esito": "no",
+   "perche": "E (fermata ai conteggi, nessun rendimento calcolato: solo 26 ordini eseguiti in otto anni)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -10201,7 +10206,7 @@
     "2025": null,
     "2026": null
    },
-   "parola_2025_26": null,
+   "parola_2025_26": "non aperto",
    "promossa": false,
    "chiuso": null,
    "capitale": {
@@ -10214,10 +10219,15 @@
   },
   {
    "numero": 201,
-   "nome": "(non nell'elenco)",
-   "esito": "—",
-   "perche": "",
-   "motivi": [],
+   "nome": "Azioni privilegiate cadute mentre la loro società sta ferma, sopra uno SPY intero",
+   "esito": "no",
+   "perche": "E (6,4% contro 14,7% l'anno: il rimbalzo è quasi zero e comprarle costa molto)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -10240,7 +10250,7 @@
     "2025": null,
     "2026": null
    },
-   "parola_2025_26": null,
+   "parola_2025_26": "non aperto",
    "promossa": false,
    "chiuso": null,
    "capitale": {

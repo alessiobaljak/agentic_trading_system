@@ -217,6 +217,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 197 | La strategia di notte con 10 titoli per lato invece di 25, con le spese vere delle aste | no (solo misura in avanti) | sul filo dell'esame (37,7% l'anno contro 13,5% dello SPY, discesa −12,4%); periodi già visti | già visto: 23,7% contro 11,9% dello SPY |
 | 198 | Misura: la strategia di notte sul piano gratuito di Alpaca, con le quotazioni vere | no | misura (al prezzo ufficiale d'apertura guadagna, alle quotazioni del mattino perde) | già visto |
 | 199 | La strategia di notte senza aste, uscendo al mattino con un ordine a prezzo fissato (rifatta come 199 bis) | no | E (−11,9% l'anno: gli ordini che non si eseguono perdono più di quanto la notte guadagna) | già visto (−23,1%) |
+| 200 | Azioni privilegiate da 25 $ comprate a fine mese dal fondo che deve vendere | no | E (fermata ai conteggi, nessun rendimento calcolato: solo 26 ordini eseguiti in otto anni) | non aperto |
+| 201 | Azioni privilegiate cadute mentre la loro società sta ferma, sopra uno SPY intero | no | E (6,4% contro 14,7% l'anno: il rimbalzo è quasi zero e comprarle costa molto) | non aperto |
 | 202 | Misura: la strategia di notte con le spese di un altro intermediario (Interactive Brokers) | no | misura (regge solo con circa 50.000 $ o più) | già visto |
 
 
