@@ -1728,3 +1728,4 @@ risalgono.
 * 26 dicembre, 16:17: giro a posto (21 articoli nuovi da 19 fonti su 25), nessun allarme sui conti demo.
 * 26 dicembre, 20:17: giro a posto (17 articoli nuovi da 20 fonti su 25), nessun allarme sui conti demo. Scout: idea 324, parte la prova 304 (comprare i crolli dentro un rialzo, accanto a F5).
 * 26 dicembre, sera: **prova 304 no**. Cosa abbiamo capito: comprare le 20 monete più scambiate dopo un crollo del Bitcoin dentro un rialzo rende davvero (+1,5% netto in 12 ore, 69% delle volte, meglio di 1.000 ore a caso), ma capita circa 20 volte l'anno e metà del guadagno viene da 5 giorni. Accanto a F5, per i rialzi, un 20% di Bitcoin tenuto fermo resta meglio di tutte le compagne provate finora.
+* 27 dicembre, 00:17: giro a posto (6 articoli nuovi da 20 fonti su 25), nessun allarme sui conti demo.
