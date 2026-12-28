@@ -1,4 +1,6 @@
-# Due domande da mandare (27 dicembre 2026)
+# Due domande: NON si mandano (28 dicembre 2026)
+**Il proprietario, 28 dicembre: «fai tu questi calcoli o queste prove senza e-mail».** Nessuna mail da scrivere, né lui né noi. La risposta di Alpaca c'è già nella sua documentazione, sezione «Order Handling Standards» di https://docs.alpaca.markets/us/docs/orders-at-alpaca : gli ordini a mercato arrivati prima delle 9:28 sono protetti al prezzo ufficiale d'apertura della borsa principale, anche se passano dagli intermediari («Any market orders received before 9:28 will be filled at the Nasdaq Official Opening Price»). Il testo qui sotto resta solo come memoria.
+
 Servono a sapere se la strategia della notte può esistere con un conto vero e piccolo. Nessuna impegna a niente: né aprire conti, né versare soldi. Le mandi tu dal sito di ciascuno (assistenza o chat); qui c'è il testo da copiare.
 
 ## 1. Alpaca
