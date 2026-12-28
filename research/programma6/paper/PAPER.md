@@ -1,6 +1,6 @@
 # Programma 6 — il paper delle candidate
 
-Regole in `REGOLE.md` (scritte il 19 ottobre 2026, prima dei dati nuovi). Dati fino al **2026-12-25**.
+Regole in `REGOLE.md` (scritte il 19 ottobre 2026, prima dei dati nuovi). Dati fino al **2026-12-26**.
 Periodo P: giorni dal 20 ottobre 2026 (A1), settimane dal 26 ottobre 2026 (F2, C1). Nessuna attesa fissa (decisione del proprietario del 1° novembre 2026, `REGOLE.md` sezione 17): i numeri sono informazione ogni settimana, non c'è un verdetto a data fissa.
 
 | Candidata | Periodi nel periodo P | Rendimento totale | Sharpe da quando è partita |
@@ -20,11 +20,11 @@ Periodo P: giorni dal 20 ottobre 2026 (A1), settimane dal 26 ottobre 2026 (F2, C
 | M7 + M8 a rischio uguale (informazione) | 8 | -19.80% | -4.18 |
 | F5 + M7 + K2 a rischio uguale (informazione) | 8 | -0.30% | -0.02 |
 | EWIL (informazione, dal 2 novembre) | 7 | -34.12% | -4.68 |
-| HLI (informazione, dal 2 novembre) | 53 | +0.39% | 0.23 |
-| G1 sulle stesse monete di HLI (informazione, dal 2 novembre) | 53 | +16.26% | 3.48 |
-| DXI (informazione, dal 2 novembre) | 53 | +14.48% | 3.34 |
-| G1 sulle stesse monete di DXI (informazione, dal 2 novembre) | 53 | +18.77% | 3.88 |
-| A1 | 67 | -1.94% | -3.32 |
+| HLI (informazione, dal 2 novembre) | 54 | +0.63% | 0.31 |
+| G1 sulle stesse monete di HLI (informazione, dal 2 novembre) | 54 | +14.93% | 3.18 |
+| DXI (informazione, dal 2 novembre) | 54 | +14.22% | 3.25 |
+| G1 sulle stesse monete di DXI (informazione, dal 2 novembre) | 54 | +17.56% | 3.61 |
+| A1 | 68 | -2.04% | -3.46 |
 
 ## Le posizioni di adesso
 
@@ -34,7 +34,7 @@ Periodo P: giorni dal 20 ottobre 2026 (A1), settimane dal 26 ottobre 2026 (F2, C
 * **M1**, ultima settimana calcolata (dal 2026-12-14; quella in corso si calcola a settimana chiusa): long 1000BONKUSDT 4.0%, 1000SHIBUSDT 5.0%, AAVEUSDT 4.0%, ADAUSDT 5.1%, ATOMUSDT 4.9%, AVAXUSDT 5.1%, BNBUSDT 4.9%, BTCUSDT 4.9%, CRVUSDT 4.5%, DOGEUSDT 4.5%, ETHUSDT 5.3%, HBARUSDT 3.8%, LINKUSDT 5.5%, OPUSDT 4.8%, RENDERUSDT 4.3%, SOLUSDT 4.6%, TIAUSDT 3.8%, TRXUSDT 11.1%, XLMUSDT 4.8%, XRPUSDT 5.1%; short AGTUSDT -3.9%, AKEUSDT -3.9%, ALGOUSDT -8.0%, BARDUSDT -7.1%, BLESSUSDT -2.5%, BLURUSDT -5.9%, BULLAUSDT -2.2%, EVAAUSDT -1.1%, ICNTUSDT -4.2%, IDOLUSDT -4.0%, INITUSDT -3.9%, KAVAUSDT -5.0%, MONUSDT -9.2%, PORTALUSDT -1.4%, PROMUSDT -8.2%, RIVERUSDT -3.5%, SKYUSDT -9.7%, STRKUSDT -3.1%, VVVUSDT -7.9%, WLFIUSDT -5.3%.
 * **F2**, settimana dal 2026-12-21: long 1000LUNCUSDT, ACEUSDT, ALGOUSDT, ATOMUSDT, ATUSDT, BARDUSDT, BCHUSDT, BIGTIMEUSDT, BTWUSDT, CKBUSDT, DOTUSDT, INITUSDT, INJUSDT, MMTUSDT, ONDOUSDT, STRKUSDT, SUIUSDT, TRUMPUSDT, WLDUSDT, WLFIUSDT; short AGTUSDT, AKEUSDT, ARIAUSDT, ASTERUSDT, BULLAUSDT, ELSAUSDT, FFUSDT, FIGHTUSDT, ICNTUSDT, IDOLUSDT, JCTUSDT, LABUSDT, LDOUSDT, PIEVERSEUSDT, POWERUSDT, PROMUSDT, RIVERUSDT, SKYAIUSDT, SKYUSDT, VVVUSDT.
 * **C1**, ultima settimana calcolata (dal 2026-12-14): long 1000BONKUSDT, 1000PEPEUSDT, ACEUSDT, AGTUSDT, AKEUSDT, ELSAUSDT, ERAUSDT, HUMAUSDT, IDOLUSDT, JCTUSDT, ONEUSDT, PROMUSDT, PUMPUSDT, PYTHUSDT, RAYSOLUSDT, SANDUSDT, SOPHUSDT, SUIUSDT, USELESSUSDT, WLDUSDT; short ALGOUSDT, BARDUSDT, BNBUSDT, BTCUSDT, CRVUSDT, EIGENUSDT, ETCUSDT, FARTCOINUSDT, FETUSDT, FILUSDT, LINKUSDT, LTCUSDT, MONUSDT, PORTALUSDT, RIVERUSDT, SOLUSDT, STRKUSDT, TIAUSDT, WLFIUSDT, XPLUSDT.
-* **A1**, pesi decisi alla chiusura del 2026-12-25 (frazione del capitale): HYPEUSDT 0.8%, BNBUSDT 0.7%, XRPUSDT 0.7%, ETHUSDT 0.7%, LINKUSDT 0.6%, WLDUSDT 0.5%, BTCUSDT 0.5%, 1000PEPEUSDT 0.4%, PUMPUSDT 0.4%, SOLUSDT 0.4%, DOGEUSDT 0.4%, ENAUSDT 0.4%, AAVEUSDT 0.3%, UNIUSDT 0.3%, ZECUSDT 0.2%, ADAUSDT 0.2%, SUIUSDT 0.2%, AKEUSDT 0.0%, EVAAUSDT 0.0%.
+* **A1**, pesi decisi alla chiusura del 2026-12-26 (frazione del capitale): HYPEUSDT 0.8%, BNBUSDT 0.7%, XRPUSDT 0.7%, ETHUSDT 0.7%, WLDUSDT 0.5%, BTCUSDT 0.5%, PUMPUSDT 0.5%, SOLUSDT 0.4%, LINKUSDT 0.4%, ENAUSDT 0.4%, AAVEUSDT 0.3%, 1000PEPEUSDT 0.3%, UNIUSDT 0.3%, DOGEUSDT 0.2%, ZECUSDT 0.2%.
 
 **E4** (a eventi, dal 21 ottobre; si vedono quando esce il file mensile del funding): 1 eventi, media a 7 giorni +58.10%.
 
