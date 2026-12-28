@@ -1,10 +1,10 @@
 {
  "meta": {
   "versione_schema": 1,
-  "generato_at": 1798353789.5637248,
+  "generato_at": 1798440366.2428854,
   "fonte": "research/programma6/paper/paper.json"
  },
- "dati_fino_al": "2026-12-25",
+ "dati_fino_al": "2026-12-26",
  "funding_stimato_dal": null,
  "inizio_misura": {
   "giorni": "2026-10-20",
@@ -195,61 +195,61 @@
   {
    "nome": "HLI (informazione, dal 2 novembre)",
    "descrizione": "",
-   "periodi": 53,
+   "periodi": 54,
    "unita": "giorni",
-   "totale": 0.0038702437282136515,
-   "sharpe": 0.23006629479150484,
+   "totale": 0.0062965674369726,
+   "sharpe": 0.30874203288629787,
    "ultimo": {
-    "data": "2026-12-24",
-    "netto": 0.007794
+    "data": "2026-12-25",
+    "netto": 0.002417
    }
   },
   {
    "nome": "G1 sulle stesse monete di HLI (informazione, dal 2 novembre)",
    "descrizione": "",
-   "periodi": 53,
+   "periodi": 54,
    "unita": "giorni",
-   "totale": 0.1625563706043025,
-   "sharpe": 3.48228104461321,
+   "totale": 0.1492571904485287,
+   "sharpe": 3.1769366294686545,
    "ultimo": {
-    "data": "2026-12-24",
-    "netto": -0.016609
+    "data": "2026-12-25",
+    "netto": -0.01144
    }
   },
   {
    "nome": "DXI (informazione, dal 2 novembre)",
    "descrizione": "",
-   "periodi": 53,
+   "periodi": 54,
    "unita": "giorni",
-   "totale": 0.14483892075678773,
-   "sharpe": 3.3414680340451204,
+   "totale": 0.14219091256343108,
+   "sharpe": 3.253554750024077,
    "ultimo": {
-    "data": "2026-12-24",
-    "netto": -0.009438
+    "data": "2026-12-25",
+    "netto": -0.002313
    }
   },
   {
    "nome": "G1 sulle stesse monete di DXI (informazione, dal 2 novembre)",
    "descrizione": "",
-   "periodi": 53,
+   "periodi": 54,
    "unita": "giorni",
-   "totale": 0.18771317500653617,
-   "sharpe": 3.882967224764866,
+   "totale": 0.17558833327650047,
+   "sharpe": 3.6061064758630583,
    "ultimo": {
-    "data": "2026-12-24",
-    "netto": -0.020057
+    "data": "2026-12-25",
+    "netto": -0.010209
    }
   },
   {
    "nome": "A1",
    "descrizione": "tendenza pubblicata (9 canali di Donchian)",
-   "periodi": 67,
+   "periodi": 68,
    "unita": "giorni",
-   "totale": -0.01942172563068456,
-   "sharpe": -3.3248855899239356,
+   "totale": -0.0203752267640549,
+   "sharpe": -3.4609045914637417,
    "ultimo": {
-    "data": "2026-12-25",
-    "netto": 0.000212
+    "data": "2026-12-26",
+    "netto": -0.000972
    }
   }
  ],
@@ -1072,8 +1072,8 @@
  "settimana_in_corso": {
   "F5": {
    "lunedi": "2026-12-21",
-   "fino_al": "2026-12-25",
-   "netto_senza_costi": -0.006172206035342029
+   "fino_al": "2026-12-26",
+   "netto_senza_costi": -0.023378762084400907
   }
  },
  "passato": {
