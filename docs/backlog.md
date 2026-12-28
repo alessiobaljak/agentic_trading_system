@@ -1396,6 +1396,7 @@ Oggi non si vede (`research/miglioramenti/misure_f5/affollamento.md`, ogni luned
 
 Per BNXUSDT `esecuzione.ore_di` restituisce anche 7.221 ore di prima del rilancio (la colonna vecchia `_prima_del_` è tagliata giusta, quella nuova no). Nella 305 l'effetto è zero e il codice della prova le toglie. **Da fare** insieme a P60 (serie base da rifare): tagliare la colonna nuova dal giorno del rilancio, con un test, e contare quali prove orarie ne sono toccate.
 **Un altro buco, trovato dalla prova 306 (27 dicembre)**: le candele orarie mancano il 26-27 febbraio e l'1-2 aprile 2022 (3.744 ore-moneta), mentre i minuti nell'archivio di Binance ci sono. Nella 306 non cambia l'esito; nella 305 il revisore ha rifatto tutti gli eseguiti al minuto, ma in quelle ore gli ordini non nascono. Da colmare con i minuti nello stesso giro di P60.
+**Funding dei primi mesi (28 dicembre, prova 308)**: in casa mancano i regolamenti dei primi mesi di ICPUSDT, della vecchia BNXUSDT e della vecchia TLMUSDT, che l'interfaccia di Binance ha ancora. Nella 308 non cambiano l'esito (scaricati a parte). Da colmare nello stesso giro di P60.
 
 ### P66 — Prova 305 nel paper come il demo (27 dicembre 2026)
 
