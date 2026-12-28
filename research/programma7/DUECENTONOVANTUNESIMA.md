@@ -54,3 +54,9 @@ Le venti scelte della verifica sono accettate tutte. Le principali: domenica pre
 indici di monete secondo i tipi di Binance, i fondi a leva restano; funding dei 7 giorni fino alle 00:00 di lunedì comprese; settimana da lunedì 15:00 a lunedì 15:00 UTC; una decisione tardiva vale
 ma si segna. Controlli di partenza passati con i dati del 21 dicembre: 83 contratti ammessi (75 azioni e fondi, 5 metalli, 3 energia), funding zero o di base 10,8% (soglia 60%).
 Ogni lunedì fra le 13:00 e le 15:00 UTC: `python3 -m research.programma7.duecentonovantunesima`, si guardano gli annunci di Binance sui frazionamenti, si committa subito la decisione.
+
+## Corretto prima della partenza (sessione principale, 28 dicembre 2026, 13:50 UTC; nessun rendimento visto, prima entrata alle 15:00)
+**I dividendi non entrano nel segnale.** Su questi contratti Binance paga i dividendi come un funding in più (avvisi «Special Dividend Funding Amount» del 14-26 dicembre 2026): il 21 dicembre alle 01:00 QQQ ha avuto −0,1745% e Broadcom −0,1855%, quasi
+tutta la loro somma dei 7 giorni, e la prima decisione li metteva fra i comprati (26% e 13% del conto) per quello. Il perché della prova è il premio pagato dalla folla, non il dividendo. Regola: con due pagamenti nella stessa ora, il più grande in valore assoluto è
+il dividendo e resta fuori dal segnale. **Il rendimento della settimana conta invece tutti i pagamenti**, dividendi compresi, perché il prezzo scende dello stesso valore. La decisione calcolata alle 13:43 con la regola di prima è in
+`risultati_duecentonovantunesima/decisione_prima_della_correzione_2026-12-28.json` (e nella storia di git): non si usa. Da sapere: i fondi a leva non ricevono il dividendo dal funding, il loro prezzo può scendere allo stacco (avviso del 26 dicembre).

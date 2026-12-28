@@ -1,0 +1,1161 @@
+{
+ "ammessi": {
+  "AAOIUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00089164,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.05474035419438206,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 19735895.4057,
+   "zero_o_base": false
+  },
+  "AAPLUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 4.01e-06,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.00983954473126692,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 59581399.45200001,
+   "zero_o_base": false
+  },
+  "AMDUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.0,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.046730788275991704,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 105580070.82195,
+   "zero_o_base": true
+  },
+  "AMZNUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00028189,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.013159679961550227,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 25156153.5223,
+   "zero_o_base": false
+  },
+  "ANTUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.00332088,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.05231161946997108,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 994247079.4203,
+   "zero_o_base": false
+  },
+  "ARMUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00012857,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.04674085344403084,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 13653785.60585,
+   "zero_o_base": false
+  },
+  "AVGOUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.00125375,
+   "intervallo_ore": 8,
+   "pagamenti": 23,
+   "sigma": 0.03351170575983313,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 40483192.14955,
+   "zero_o_base": false
+  },
+  "AXTIUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.0,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.06779862908127154,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 17359301.32015,
+   "zero_o_base": true
+  },
+  "BABAUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00101046,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.015871041877302983,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 6534083.551,
+   "zero_o_base": false
+  },
+  "BEUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.0,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.0647612757061897,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 26176320.94315,
+   "zero_o_base": true
+  },
+  "BMNRUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00016812,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.049216077104017895,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 28440763.656549998,
+   "zero_o_base": false
+  },
+  "BZUSDT": {
+   "categoria": "energia",
+   "funding7": 0.00017749,
+   "intervallo_ore": 4,
+   "pagamenti": 42,
+   "sigma": 0.020122295818140703,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "COMMODITY",
+   "volume_mediano": 289574040.86755,
+   "zero_o_base": false
+  },
+  "CBRSUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.0,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.07361275875755542,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 32637589.60465,
+   "zero_o_base": true
+  },
+  "CLUSDT": {
+   "categoria": "energia",
+   "funding7": 0.0,
+   "intervallo_ore": 4,
+   "pagamenti": 42,
+   "sigma": 0.0202886905853808,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "COMMODITY",
+   "volume_mediano": 251972194.6234,
+   "zero_o_base": true
+  },
+  "COHRUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.0,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.05333219841363921,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 21436234.079549998,
+   "zero_o_base": true
+  },
+  "COINUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00013902,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.046714359876901125,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 47637373.328099996,
+   "zero_o_base": false
+  },
+  "COPPERUSDT": {
+   "categoria": "metalli",
+   "funding7": -0.00047731,
+   "intervallo_ore": 4,
+   "pagamenti": 42,
+   "sigma": 0.01238369359876042,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "COMMODITY",
+   "volume_mediano": 11348138.47945,
+   "zero_o_base": false
+  },
+  "CRCLUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00098149,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.03883056682336904,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 105816072.56975001,
+   "zero_o_base": false
+  },
+  "CRWVUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 1.087e-05,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.06198130418884012,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 50024568.6995,
+   "zero_o_base": false
+  },
+  "CSOPSKHYNIX2LUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.00251113,
+   "intervallo_ore": 4,
+   "pagamenti": 42,
+   "sigma": 0.09452841141209233,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "HK_EQUITY",
+   "volume_mediano": 14710972.22618,
+   "zero_o_base": false
+  },
+  "CXMTUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 4.663e-05,
+   "intervallo_ore": 4,
+   "pagamenti": 42,
+   "sigma": 0.027286015866190103,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "CN_EQUITY",
+   "volume_mediano": 9154818.412115,
+   "zero_o_base": false
+  },
+  "DELLUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 7.156e-05,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.04885505905019851,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 13616496.2278,
+   "zero_o_base": false
+  },
+  "DRAMUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.0007044,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.042121899776051554,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 79877687.48115,
+   "zero_o_base": false
+  },
+  "EWYUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00191108,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.04169459659749321,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 118158356.5201,
+   "zero_o_base": false
+  },
+  "GOOGLUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.0013646,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.020287256186441446,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 159362894.28045,
+   "zero_o_base": false
+  },
+  "HOODUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00029784,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.0375541760784651,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 27928309.1768,
+   "zero_o_base": false
+  },
+  "INTCUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.0004238,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.037726089133439555,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 119376504.7966,
+   "zero_o_base": false
+  },
+  "INTWUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -4.082e-05,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.0745971178101377,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 16110095.853330001,
+   "zero_o_base": false
+  },
+  "IRENUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00051579,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.06082648307261106,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 18800950.29995,
+   "zero_o_base": false
+  },
+  "KORUUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.00569853,
+   "intervallo_ore": 1,
+   "pagamenti": 49,
+   "sigma": 0.09114956804938534,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 479546668.341255,
+   "zero_o_base": false
+  },
+  "KSTRUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00029093,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.019823133903574656,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 6009904.79495,
+   "zero_o_base": false
+  },
+  "LITEUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 9.002e-05,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.04643470870922824,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 34068691.1109,
+   "zero_o_base": false
+  },
+  "METAUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 3.127e-05,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.021037368860271622,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 55445265.0855,
+   "zero_o_base": false
+  },
+  "MINIMAXUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.00027985,
+   "intervallo_ore": 4,
+   "pagamenti": 42,
+   "sigma": 0.09819523219444651,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "HK_EQUITY",
+   "volume_mediano": 67633944.2083,
+   "zero_o_base": false
+  },
+  "MRNAUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.0,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.03143786801450769,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 6139401.4506,
+   "zero_o_base": true
+  },
+  "MRVLUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 3.918e-05,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.04295128019314543,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 65996230.01505,
+   "zero_o_base": false
+  },
+  "MSFTUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.0,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.01846113643322592,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 24004875.79935,
+   "zero_o_base": true
+  },
+  "MSTRUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.0001012,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.05991416657602549,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 216455095.15420002,
+   "zero_o_base": false
+  },
+  "MSTUUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.0006862,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.1209476501497176,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 18328632.604415,
+   "zero_o_base": false
+  },
+  "MUUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00040709,
+   "intervallo_ore": 8,
+   "pagamenti": 24,
+   "sigma": 0.04688300600718707,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 675013193.2063,
+   "zero_o_base": false
+  },
+  "MUUUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.0,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.09286757488533912,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 90118708.39425,
+   "zero_o_base": true
+  },
+  "MVLLUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.0011358,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.08552663691179058,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 24631811.617585,
+   "zero_o_base": false
+  },
+  "NATGASUSDT": {
+   "categoria": "energia",
+   "funding7": 0.0,
+   "intervallo_ore": 4,
+   "pagamenti": 42,
+   "sigma": 0.021983880584709424,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "COMMODITY",
+   "volume_mediano": 52533490.07455,
+   "zero_o_base": true
+  },
+  "NBISUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00065846,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.06487711015238735,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 94471362.69785,
+   "zero_o_base": false
+  },
+  "NVDAUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00023099,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.04162748882564481,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 1175131238.13945,
+   "zero_o_base": false
+  },
+  "NVDLUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.00047126,
+   "intervallo_ore": 1,
+   "pagamenti": 49,
+   "sigma": 0.08183926588191905,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 12098383.958945,
+   "zero_o_base": false
+  },
+  "ORCLUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 8.982e-05,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.03378239775688704,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 34658092.85349999,
+   "zero_o_base": false
+  },
+  "PANWUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.00151546,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.037415644892622474,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 6118635.170050001,
+   "zero_o_base": false
+  },
+  "PLTRUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.0,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.024249431316351388,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 24045357.9546,
+   "zero_o_base": true
+  },
+  "QCOMUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00082614,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.030001487570613567,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 7991000.35685,
+   "zero_o_base": false
+  },
+  "QQQUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.00156089,
+   "intervallo_ore": 8,
+   "pagamenti": 23,
+   "sigma": 0.01642373600026993,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 353011881.48465,
+   "zero_o_base": false
+  },
+  "RAMUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.00012779,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.08496352891499125,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 5589289.866175,
+   "zero_o_base": false
+  },
+  "RKLBUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.0,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.03770044447598358,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 14062068.084649999,
+   "zero_o_base": true
+  },
+  "SAMSUNGUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00232669,
+   "intervallo_ore": 4,
+   "pagamenti": 42,
+   "sigma": 0.03729092015453879,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "KR_EQUITY",
+   "volume_mediano": 125281147.2437,
+   "zero_o_base": false
+  },
+  "SKDDUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.01478036,
+   "intervallo_ore": 1,
+   "pagamenti": 49,
+   "sigma": 0.09376131454347321,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 11691167.99534,
+   "zero_o_base": false
+  },
+  "SKHYNIXUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00190612,
+   "intervallo_ore": 4,
+   "pagamenti": 42,
+   "sigma": 0.04872038707301927,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "KR_EQUITY",
+   "volume_mediano": 815578490.6815,
+   "zero_o_base": false
+  },
+  "SKHYUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.0,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.04620335084137678,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 242304665.3198,
+   "zero_o_base": true
+  },
+  "SKUUUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.00289357,
+   "intervallo_ore": 1,
+   "pagamenti": 49,
+   "sigma": 0.09249898612781153,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 7948860.519,
+   "zero_o_base": false
+  },
+  "SNDKUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00087918,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.06747709216415315,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 1199742074.7103,
+   "zero_o_base": false
+  },
+  "SNXXUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00026522,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 1.227890535398734,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 208774231.02908498,
+   "zero_o_base": false
+  },
+  "SOXLUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.00038371,
+   "intervallo_ore": 1,
+   "pagamenti": 49,
+   "sigma": 0.10867844781274057,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 3467510915.1063,
+   "zero_o_base": false
+  },
+  "SOXSUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.0016177,
+   "intervallo_ore": 1,
+   "pagamenti": 49,
+   "sigma": 0.11230238235030687,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 776612135.39465,
+   "zero_o_base": false
+  },
+  "SOXXUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 6.336e-05,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.0365755332350453,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 5611839.1961,
+   "zero_o_base": false
+  },
+  "SPCXUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.0,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.02336347336891811,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 254853571.47904998,
+   "zero_o_base": true
+  },
+  "SPYUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 6.677e-05,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.01157682049498649,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 115942939.4515,
+   "zero_o_base": false
+  },
+  "SQQQUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.01815045,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.05053950404650481,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 72560821.06735,
+   "zero_o_base": false
+  },
+  "TQQQUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.00237293,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.04895714642840578,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 160516984.5889,
+   "zero_o_base": false
+  },
+  "TSLAUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.0,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.027827942326081708,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 92336856.45825,
+   "zero_o_base": true
+  },
+  "TSMUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.000382,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.029458364858311634,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 24968151.71435,
+   "zero_o_base": false
+  },
+  "UNITREEUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00053482,
+   "intervallo_ore": 4,
+   "pagamenti": 42,
+   "sigma": 0.0339614477880415,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "CN_EQUITY",
+   "volume_mediano": 20370908.886249997,
+   "zero_o_base": false
+  },
+  "USARUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00025872,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.0735040388083188,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 5776580.52472,
+   "zero_o_base": false
+  },
+  "UVXYUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00039613,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.07475767307180148,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 11363415.62305,
+   "zero_o_base": false
+  },
+  "WDCUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.0,
+   "intervallo_ore": 8,
+   "pagamenti": 21,
+   "sigma": 0.04494632550965625,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "EQUITY",
+   "volume_mediano": 16526104.02115,
+   "zero_o_base": true
+  },
+  "XAGUSDT": {
+   "categoria": "metalli",
+   "funding7": 0.0009288,
+   "intervallo_ore": 4,
+   "pagamenti": 42,
+   "sigma": 0.025103844249080014,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "COMMODITY",
+   "volume_mediano": 613553284.27719,
+   "zero_o_base": false
+  },
+  "XAUUSDT": {
+   "categoria": "metalli",
+   "funding7": 0.00091244,
+   "intervallo_ore": 4,
+   "pagamenti": 42,
+   "sigma": 0.013026904904102216,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "COMMODITY",
+   "volume_mediano": 1797106720.9822502,
+   "zero_o_base": false
+  },
+  "XPDUSDT": {
+   "categoria": "metalli",
+   "funding7": 0.00193349,
+   "intervallo_ore": 4,
+   "pagamenti": 42,
+   "sigma": 0.021674428436023126,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "COMMODITY",
+   "volume_mediano": 13954059.203809999,
+   "zero_o_base": false
+  },
+  "XPTUSDT": {
+   "categoria": "metalli",
+   "funding7": -0.00012913,
+   "intervallo_ore": 4,
+   "pagamenti": 42,
+   "sigma": 0.018536070127064194,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "COMMODITY",
+   "volume_mediano": 15768365.452885,
+   "zero_o_base": false
+  },
+  "ZHIPUUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": -0.00151256,
+   "intervallo_ore": 4,
+   "pagamenti": 42,
+   "sigma": 0.06060052765100348,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "HK_EQUITY",
+   "volume_mediano": 48713255.68755,
+   "zero_o_base": false
+  },
+  "ZHONGJIUSDT": {
+   "categoria": "azioni e fondi",
+   "funding7": 0.00189015,
+   "intervallo_ore": 4,
+   "pagamenti": 42,
+   "sigma": 0.0502278130246416,
+   "tasso_interesse": 0.0,
+   "underlyingSubType": [
+    "TradFi"
+   ],
+   "underlyingType": "HK_EQUITY",
+   "volume_mediano": 25535301.61375,
+   "zero_o_base": false
+  }
+ },
+ "borsa_usa_chiusa": false,
+ "commit": "c9ff16d",
+ "contanti": {
+  "comprato": 0.0,
+  "venduto": 0.0
+ },
+ "esclusi": {
+  "domenica senza scambi": 0,
+  "giovani": 12,
+  "volatilita' mancante": 0,
+  "volume basso": 165
+ },
+ "in_contanti": false,
+ "in_ritardo": false,
+ "lunedi": "2026-12-28",
+ "n_ammessi": 79,
+ "pesi": {
+  "AAOIUSDT": -0.0550687847071052,
+  "ANTUSDT": 0.08269603008688116,
+  "AVGOUSDT": 0.129088124865529,
+  "BABAUSDT": -0.1899361619246997,
+  "COPPERUSDT": 0.3,
+  "CRCLUSDT": -0.07763174804100285,
+  "CSOPSKHYNIX2LUSDT": 0.04576363013997311,
+  "DRAMUSDT": -0.07156573649213697,
+  "EWYUSDT": -0.07229917125765759,
+  "GOOGLUSDT": -0.1485900681796376,
+  "KORUUSDT": 0.047460052199461616,
+  "MSTUUSDT": 0.03576723691801554,
+  "MVLLUSDT": 0.05058030356137897,
+  "NBISUSDT": -0.04646453537835612,
+  "NVDLUSDT": 0.05285926273854752,
+  "PANWUSDT": 0.11561910184889504,
+  "QCOMUSDT": -0.10047784373444851,
+  "QQQUSDT": 0.2633970283929983,
+  "SAMSUNGUSDT": -0.08083696426445533,
+  "SKDDUSDT": 0.046138039751740446,
+  "SKHYNIXUSDT": -0.06187316975546962,
+  "SKUUUSDT": 0.046767682962543584,
+  "SNDKUSDT": -0.04467419509702195,
+  "SOXSUSDT": 0.038520672198103074,
+  "SQQQUSDT": 0.08559568082824072,
+  "TQQQUSDT": 0.08836224276078739,
+  "XAGUSDT": -0.12008060399082429,
+  "XAUUSDT": -0.23140452794522492,
+  "XPDUSDT": -0.13908024328387844,
+  "ZHIPUUSDT": 0.07138491074690458,
+  "ZHONGJIUSDT": -0.060016245948080846
+ },
+ "quota_zero_o_base": 0.20253164556962025,
+ "salvata_utc": "2026-12-28 13:42:01"
+}
