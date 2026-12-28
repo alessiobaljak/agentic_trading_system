@@ -123,7 +123,8 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
 
 * **27 dicembre**: «basta terzi conti demo [...] fai in modo che i conti paper siano esattamente replicanti quelli del demo, così ogni volta
   non devo aprire un conto demo»: **non si chiedono più conti demo nuovi**. Ogni strategia ha un conto paper da 1.000 USDT con lo stesso
-  codice dei due demo contro una borsa finta con i prezzi del demo (`bot/portafoglio/paper_come_demo.py`, `borsa_finta.py`); una strategia
+  codice dei due demo contro una borsa finta, dal 28 dicembre («Riavvia il bot ed accendi») con prezzi, monete e funding del mercato vero, più due
+  gemelli sui dati del demo per controllo (`bot/portafoglio/paper_come_demo.py`, `borsa_finta.py`); una strategia
   nuova entra lì. I due demo che ci sono restano, e misurano quanto la copia è fedele.
 
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con

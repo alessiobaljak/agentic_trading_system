@@ -4,7 +4,7 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
 (`docs/andremo_live.md`) e nei piani.
 
 ## 28 dicembre 2026, 07:20 UTC: il primo lunedì di confronto
-* **Aspetta il proprietario** (una risposta sola): passare i conti paper come il demo ai dati del mercato vero, con due gemelli sui dati del demo (backlog P69), e un riavvio che accende anche le tre strategie nuove già approvate (`reviews/reports/2026-12-27-paper-rete.md`).
+* **Fatto, con il sì del proprietario («Riavvia il bot ed accendi»), riavvio alle 08:07 UTC** (`ops/results/0895`-`0897`): dieci strategie nel paper sui dati del mercato vero (`/paper_mercato/<nome>`, 0 ordini rifiutati, nessuna moneta mancante), i due conti con gli ordini sotto il prezzo, F5 con la tendenza solo sulle comprate, e due gemelli sui dati del demo (G1, F5 con la tendenza e il tetto al 50%) per la fedeltà (P67). **Un riavvio nuovo vuole un ok nuovo.** Il confronto giusto parte da qui: le dieci sono partite insieme la mattina del 28 dicembre.
 * Settimana 21-27 dicembre: F5 −5,0%, F5 con la tendenza e il tetto al 50% −5,0%, G1 −3,6%; demo 1 −2,3%, demo 2 −3,5% (`research/miglioramenti/confronto/CONFRONTO.md`). Riconciliazione `gate2/reports/2026-12-28.md`, allocazione `allocazione/reports/2026-12-28.md`: F5 resta in testa, nessuna azione.
 * **Da fare**: `folla_avanti` e `ombra_fatti_gravi` martedì 29, quando l'archivio ha la domenica 27 (il secondo salva i pesi del lunedì, da fare entro la settimana); prova 291 (decisione alle 13:41 UTC); fedeltà dei conti paper come il demo dai giorni chiusi dopo il 28.
 
