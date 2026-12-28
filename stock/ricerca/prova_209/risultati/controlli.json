@@ -1,0 +1,23 @@
+{
+ "controllo_1": {
+  "campione": 25,
+  "primi": 21,
+  "soglia": 22,
+  "passa": false
+ },
+ "controllo_2": {
+  "operazioni_V0": 83,
+  "anni_con_posizione": 9,
+  "passa": true
+ },
+ "controllo_3": {
+  "passa": true
+ },
+ "ora_dei_depositi": {
+  "trovati": 83,
+  "su": 83,
+  "dopo_le_16": 52,
+  "data_diversa_da_file_date": 6,
+  "entrata_non_dopo_il_giorno_di_accettazione": 0
+ }
+}

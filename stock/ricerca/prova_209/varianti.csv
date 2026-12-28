@@ -1,0 +1,5 @@
+ora_utc,prova,variante,parametri,impronta_parametri,scala_di_tempo,impronta_regole,impronta_codice,seme,giorni,operazioni,misure,esito,note
+2026-12-28T11:25:20+00:00,209,V0,"{""entrata"": ""seduta dopo il deposito"", ""uscita"": ""252 sedute""}",fcf98032a2,1 giorno (eventi),e39fe8bee5,aa93063c9c,nessuno,,,{},FERMATA prima dei rendimenti,"controllo 1: 21 primi annunci su 25, ne servono 22"
+2026-12-28T11:25:20+00:00,209,V1,"{""entrata"": ""seduta dopo il deposito"", ""uscita"": ""63 sedute""}",709455b9cc,1 giorno (eventi),e39fe8bee5,aa93063c9c,nessuno,,,{},FERMATA prima dei rendimenti,"controllo 1: 21 primi annunci su 25, ne servono 22"
+2026-12-28T11:25:20+00:00,209,V2,"{""entrata"": ""seduta dopo il deposito"", ""uscita"": ""giorno del frazionamento""}",12c7bd27a4,1 giorno (eventi),e39fe8bee5,aa93063c9c,nessuno,,,{},FERMATA prima dei rendimenti,"controllo 1: 21 primi annunci su 25, ne servono 22"
+2026-12-28T11:25:20+00:00,209,V3,"{""entrata"": ""giorno del frazionamento"", ""uscita"": ""252 sedute""}",7b5d609459,1 giorno (eventi),e39fe8bee5,aa93063c9c,nessuno,,,{},FERMATA prima dei rendimenti,"controllo 1: 21 primi annunci su 25, ne servono 22"

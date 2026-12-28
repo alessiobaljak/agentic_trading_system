@@ -52,3 +52,12 @@ Una volta sola, per la V0, stesso codice, solo dopo il PASS scritto di backtest-
 
 ## Stima (non misura) e cosa la farebbe fallire
 +2 punti l'anno sopra lo SPY se la deriva c'è ancora; probabilità di passare **0,08**. Fallisce se: l'effetto è sparito dopo il 2000 come dice lo studio del 2017; è solo tendenza (condizione 6, la più probabile); il guadagno viene da pochi nomi (NVIDIA, Tesla, condizione 5); il 2022, quando i frazionati del 2021 sono crollati, rompe la discesa (condizione 1).
+
+## Aggiunta del 28/12/2026, dopo il primo controllo e prima di ogni rendimento
+Il controllo 1 si è fermato a 21 primi annunci su 25 (ne servivano 22): la società a volte annuncia prima in una **proposta ai soci**, o in un 8-K che non dice il rapporto. La lettura del controllo resta la più severa («primo annuncio pubblico»): non si cambia il controllo, si corregge la ricerca dell'annuncio.
+1. **Documenti cercati**: 8-K e allegati, più PRE 14A, DEF 14A e DEFA14A, stessa ricerca e stessi 200 giorni prima del frazionamento; parole «stock split» oppure «forward split» oppure «split of».
+2. **Annuncio** = il primo documento in cui, entro 300 caratteri dalle parole del frazionamento, c'è **o** il rapporto uguale al fattore visto nei prezzi, **o** una frase che dice che lo si vuole fare (approved, declared, announced, intends, plans, proposal, proposed, request, seek). Non vale se nelle stesse 300 lettere c'è una formula da contratto (in the event of, any stock split, adjusted for, equitably adjust, similar transaction, recapitalization) e manca il rapporto; non vale se il testo parla di un raggruppamento (reverse).
+3. Un documento depositato il giorno del frazionamento o dopo non è un annuncio: l'evento si scarta e si conta.
+4. **Controllo 1 rifatto su 25 eventi nuovi** (seme 2092, presi fra quelli non letti la prima volta; se sono meno di 25 si completa con i vecchi), stessa soglia: almeno 22. In più i 4 casi sbagliati della prima volta (SSNC, MCHP, DXCM, GME) devono risultare giusti in almeno 3 casi su 4.
+5. Se fallisce ancora, la 209 si chiude come «non misurabile» e non si riapre.
+Tutto il resto (versioni, conto, spese, sei condizioni) non cambia.
