@@ -68,3 +68,10 @@ def test_foto_dei_prestabili(monkeypatch, tmp_path):
     monkeypatch.setattr(requests, "get", lambda *a, **k: R()); lun = datetime(2026, 12, 28, 14, 45)
     assert N.fotografa(lun) == 2 and N.fotografa(lun) == 2 and N.della_sera(pd.Timestamp("2026-12-28")) == {"BBB", "NA"} and N.della_sera(pd.Timestamp("2026-12-29")) is None
     assert N.fotografa(datetime(2026, 12, 26, 14, 45)) == 0 and N.fotografa(datetime(2026, 12, 28, 9, 0)) == 0          # sabato e mattina: niente
+
+
+def test_linea_senza_commissioni_entra_alle_quotazioni():
+    f = pd.DataFrame([dict(g=pd.Timestamp("2026-12-28"), dopo=pd.Timestamp("2026-12-29"), linea="197-dieci", sim=f"A{i}", lato=l, y=.01, ch=100.0, r=l * .01 - 1e-5, nspy=.001) for i, l in enumerate((1, -1))])
+    r, d = N.gratis(f, lambda s, g: (99.9, 100.1)); r = r.iloc[0]; assert np.isclose(r.lunghi, 101 / 100.1 - 1 - 1e-5) and np.isclose(r.corti, -(101 / 99.9 - 1) - 1e-5) and r.senza_prezzo == 0          # chi compra paga la lettera, chi vende prende il denaro
+    r, d = N.gratis(f, lambda s, g: (np.nan, np.nan)); assert r.senza_prezzo.iloc[0] == 2 and np.isclose(d.entrata.tolist(), [100.03, 99.97]).all()
+    assert N.gratis(f.assign(linea="176-notte"))[0].empty

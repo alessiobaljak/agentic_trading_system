@@ -20,6 +20,9 @@ Per anno l'uscita dopo l'asta costa fra 0,30% (2020) e 0,42% (2019): non è un p
 | la stessa con metà del costo | 0,6% | −44,2% | −11,4% | −29,8% |
 | V0, uscita un minuto dopo, metà del costo | 9,4% | −33,2% | −3,8% | −21,3% |
 
+## Aggiunta del 28/12/2026: cosa dice la regola scritta di Alpaca
+Letta per intero la documentazione degli ordini (https://docs.alpaca.markets/us/docs/orders-at-alpaca, sezione «Order Handling Standards at Alpaca Securities LLC»): «Market and limit order orders are protected on the primary exchange opening print. We do not necessarily route retail orders to the exchange, but will route orders to market makers who will route orders on your behalf to the primary market opening auction. [...] Any market orders received before 9:28 will be filled at the Nasdaq Official Opening Price.» È la regola generale dell'intermediario, non un esempio: **il caso giusto è, con buona probabilità, «prezzo ufficiale»** (prima riga in grassetto della tabella). Resta contro il messaggio del personale sul forum (6/3/2024), più vecchio e informale. La prova definitiva è solo un ordine vero.
+
 ## Lettura fissata: il piano gratuito **non è una strada** se l'uscita avviene alle quotazioni
 Neanche dimezzando i costi. Resta solo il caso «prezzo ufficiale», che le pagine di Alpaca dicono in un punto (esempio Nasdaq nella documentazione) e negano in un altro (personale nel forum, 6/3/2024). **Una risposta scritta dell'assistenza decide fra +47% e −36%.**
 

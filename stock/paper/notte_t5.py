@@ -27,7 +27,7 @@ INIZIO = pd.Timestamp("2026-12-24")                      # prima chiusura decisa
 N, SEDUTE, SEDUTE_P1 = 25, 285, 32
 F_PAGINA = QUI / "paper_176.csv"                       # la linea principale nella forma di paper_60_61.csv, per la dashboard (dashboard/strumenti/azioni_dati.py)
 F_NOTTI, F_TITOLI, F_UNI, F_PRE = QUI / "notte_t5.csv", QUI / "notte_t5_titoli.csv", QUI / "universo_1500.csv", QUI / "non_prestabili.csv"
-F_SERA = QUI / "non_prestabili_sera.csv"
+F_SERA, F_GRATIS = QUI / "non_prestabili_sera.csv", QUI / "notte_gratis.csv"
 GRUPPI = {"175-T5": "grandi", "176-T5-medie": "medie"}
 
 
@@ -189,6 +189,24 @@ def righe(f):
     return pd.DataFrame(R)
 
 
+def lettera_denaro(sim, g):
+    """Prima quotazione valida dalle 15:58 di New York (12:58 nelle sedute corte): denaro e lettera di tutta la borsa."""
+    t = pd.Timestamp(f"{g:%Y-%m-%d} {'12:58' if g in CORTE else '15:58'}", tz=NY).tz_convert("UTC")
+    for x in chiedi(f"v2/stocks/{sim}/quotes", dict(start=t.isoformat(), end=(t + pd.Timedelta(30, "s")).isoformat(), limit=50, feed="sip")).get("quotes") or []:
+        if x["bp"] > 0 and x["ap"] > x["bp"] and x["ap"] / x["bp"] - 1 < .2: return x["bp"], x["ap"]
+    return np.nan, np.nan
+
+
+def gratis(f, prezzi=lettera_denaro):
+    """La linea 197-dieci come si farebbe sul conto senza commissioni: entrata a mercato alle 15:58 (lettera per chi compra, denaro per chi vende), uscita al prezzo ufficiale d'apertura con un ordine mandato la sera (regola scritta di Alpaca, misura 198). Senza quotazione: asta peggiorata dello 0,03%."""
+    x = f[f.linea == "197-dieci"].copy(); R = []
+    if x.empty: return pd.DataFrame(), pd.DataFrame()
+    q = [prezzi(s, g) for s, g in zip(x.sim, x.g)]; x["denaro"], x["lettera"] = [a for a, _ in q], [b for _, b in q]; e = np.where(x.lato > 0, x.lettera, x.denaro); x["entrata"] = np.where(np.isfinite(e), e, x.ch * (1 + 3e-4 * x.lato)); x["senza"] = ~np.isfinite(e)
+    x["r"] = x.r - x.lato * x.y.fillna(0) + x.lato * ((1 + x.y.fillna(0)) * x.ch / x.entrata - 1)
+    for g, y in x.groupby("g"): R.append(dict(chiusura=g.date(), apertura=y.dopo.iloc[0].date(), linea="197-dieci-gratis", netto=.5 * (y.r[y.lato > 0].mean() + y.r[y.lato < 0].mean()), lunghi=y.r[y.lato > 0].mean(), corti=y.r[y.lato < 0].mean(), titoli=len(y), senza_prezzo=int(y.senza.sum()), notte_spy=y.nspy.iloc[0]))
+    return pd.DataFrame(R), x[["g", "sim", "lato", "ch", "denaro", "lettera", "entrata", "y", "r"]]
+
+
 def pagina(notti: pd.DataFrame) -> pd.DataFrame:
     """La linea 176-notte come le altre linee del paper: una partenza e un giorno per notte (data = giorno dell'uscita), valore da 100."""
     x = notti[notti.linea == "176-notte"].sort_values("chiusura"); q = "lunghi=25|corti=25"; v = 100.0; R = [dict(data=f"{INIZIO:%Y-%m-%d}", linea="176-notte", tipo="partenza", quota=q, lordo="", costi="", rendimento_netto="", valore="100.000000")]
@@ -204,12 +222,14 @@ def main(adesso=None):
     if cal[-1].date() == adesso.date() and (adesso.hour, adesso.minute) < (10, 5): da_fare = [g for g in da_fare if g != cal[-2]]          # l'asta d'apertura di oggi non e' ancora nei dati gratuiti
     if not F_PAGINA.exists(): pagina(pd.DataFrame(columns=["linea", "chiusura"])).to_csv(F_PAGINA, index=False)
     if not da_fare: print("notte T5: nessuna notte nuova"); return
-    f = decidi(da_fare, adesso); r = righe(f); r.to_csv(F_NOTTI, mode="a", header=not F_NOTTI.exists(), index=False, float_format="%.8f"); f[["g", "linea", "sim", "lato", "previsione", "P1", "ch", "y"]].to_csv(F_TITOLI, mode="a", header=not F_TITOLI.exists(), index=False, float_format="%.6f")
+    f = decidi(da_fare, adesso); r = righe(f); gr, dett = gratis(f); r = pd.concat([r, gr], ignore_index=True); dett.to_csv(F_GRATIS, mode="a", header=not F_GRATIS.exists(), index=False, float_format="%.6f")
+    r.to_csv(F_NOTTI, mode="a", header=not F_NOTTI.exists(), index=False, float_format="%.8f"); f[["g", "linea", "sim", "lato", "previsione", "P1", "ch", "y"]].to_csv(F_TITOLI, mode="a", header=not F_TITOLI.exists(), index=False, float_format="%.6f")
     pagina(pd.read_csv(F_NOTTI)).to_csv(F_PAGINA, index=False); print(r.to_string())
 
 
 def controllo(g):
     g = pd.Timestamp(g); f = decidi([g], datetime.now(NY), salva=False); print(righe(f).round(5).to_string())
+    gr, dett = gratis(f); print(gr.round(5).to_string()); print(dett.round(4).head(6).to_string())
     for l, file in (("175-T5", "p175_chiuso_%d.parquet"), ("176-T5-medie", "p176_chiuso_%d.parquet")):
         p = Q.DATI / (file % g.year)
         if not p.exists(): print(l, "ricerca non disponibile"); continue
