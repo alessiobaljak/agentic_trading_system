@@ -47,3 +47,12 @@ un'ora a caso della stessa moneta fra il 3° e il 31° giorno, stesse uscita e p
 Operazioni, lordo e netto a operazione, per anno, vinte, protezioni scattate, peggiore operazione, senza le 10 migliori e le 10
 peggiori, confronto con le ore a caso, conto composto e discesa, correlazione settimanale con F5 e rendimento nelle settimane di rialzo
 delle monete piccole (atteso: **non** è una compagna per i rialzi), nozionale a 1.000 USDT.
+
+## Chiuso prima del calcolo (28 dicembre 2026; verifica in `verifica_trecentoottesima.md`, nessun rendimento guardato)
+Le quattordici scelte proposte dalla verifica sono accettate, con una precisazione al punto 3. Le principali:
+* **Cancello**: A almeno 200 operazioni e 15 per anno; B almeno 400 e 40 per anno; minuti presenti per almeno il 95% degli eseguiti. Altrimenti «inconcludente». Eseguiti contati: A 391 (113 / 28 / 103 / 147), B 1.057 (287 / 84 / 266 / 420), minuti al 100%.
+* **Ore a caso**: 200 estrazioni per operazione (seme 308, stessa moneta, giorno di vita dal 3° al 31°, ora 0-23), vendita all'apertura con la stessa spesa d'entrata (0,02%), stesse uscita, protezione e funding; la media vera deve stare sopra il 95° percentile delle 200 medie.
+* **Ordine** attivo dal minuto 00:01; se apre già sopra è eseguito al livello; massimo del minuto ≥ livello × 1,0002. **Protezione** se il prezzo tocca 1,30 volte la vendita, anche nel minuto dell'esecuzione. **Uscita** all'apertura del minuto d'esecuzione + 4.320.
+* **Funding che manca** (11 casi di A, 15 di B): si cerca su Binance fino al 2024; se non c'è vale zero, e **la variante deve reggere anche senza quei casi** (chi vende monete nuove spesso paga: lo zero sarebbe generoso).
+* Il filtro di prezzo storico di Binance non si può sapere: una vendita sopra il prezzo è accettata con le regole di oggi; se la prova passa si controlla sul demo.
+* Settimane dal 4 gennaio 2021 al 29 dicembre 2024, ordini fino al 26 dicembre 2024. F5 solo descrittivo.
