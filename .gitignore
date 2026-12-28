@@ -108,6 +108,7 @@ data/demo_binance_2.json
 data/demo_binance_2.tmp
 # i conti paper che si comportano come il demo (bot/portafoglio/paper_come_demo.py)
 data/paper_come_demo/
+data/paper_mercato/
 # la decisione della miscela F5 e G11 del conto vero (bot/portafoglio/miscela.py; revisione del 18 dicembre 2026, C391)
 data/miscela_f5_g11.json
 data/miscela_f5_g11.json.tmp

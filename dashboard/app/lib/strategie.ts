@@ -14,7 +14,7 @@
  *                                  `confronto`, `errore`;
  *   - bot/portafoglio/demo_binance_2.py → /demo_binance_2: la stessa forma, il secondo conto demo con F5 con la tendenza e il tetto
  *                                  al 50% (dal 21 dicembre 2026, 1.000 USDT; la decisione è quella di /paper_f5tb);
- *   - bot/portafoglio/paper_come_demo.py → /paper_come_demo/{nome}: la stessa forma dei demo, un conto da 1.000 USDT per ogni strategia
+ *   - bot/portafoglio/paper_come_demo.py → /paper_mercato/{nome}: la stessa forma dei demo, un conto da 1.000 USDT per ogni strategia, prezzi veri
  *                                  del paper con lo stesso codice dei demo e una borsa finta (dal 28 dicembre 2026; il proprietario: «i
  *                                  conti paper siano esattamente replicanti quelli del demo»); la decisione è quella di /paper_{nome};
  *   - bot/portafoglio/conto_vero.py → /conto_vero: `stato` (spento: «spento: <motivo>», `acceso: false`), `allarmi`, `fermo`,
@@ -152,13 +152,14 @@ const DI_PARTENZA: DefStrategia[] = [
   },
 ];
 
-/** i paper con il loro conto come il demo: gli stessi nomi di `STRATEGIE` in bot/portafoglio/paper_come_demo.py */
+/** i paper con il loro conto come il demo, sui dati del mercato vero (28 dicembre 2026): gli stessi nomi di `STRATEGIE` in
+ *  bot/portafoglio/paper_come_demo.py; i due gemelli sui dati del demo (/paper_come_demo/g1 e f5tb) servono solo al controllo e non si mostrano */
 const COME_DEMO = ['f5', 'f5t', 'f5tc', 'f5tb', 'f5tl', 'g1', 'g1t', 'g1tm', 'g11', 'g1n'];
 const conCopia = DI_PARTENZA.filter((s) => COME_DEMO.includes(s.ramo.replace('paper_', '')));
 export const STRATEGIE: DefStrategia[] = [
   ...DI_PARTENZA.filter((s) => s.tipo !== 'paper' && !s.finto),
   ...conCopia.map((s): DefStrategia => ({
-    ...s, ramo: s.ramo.replace('paper_', 'paper_come_demo/'), tipo: 'demo', finto: true, segue: s.ramo, base: 'capitale_iniziale', unita: 'USDT',
+    ...s, ramo: s.ramo.replace('paper_', 'paper_mercato/'), tipo: 'demo', finto: true, segue: s.ramo, base: 'capitale_iniziale', unita: 'USDT',
     primoGiornoDallaBase: true, descrizione: s.descrizione.replace(/ \(dal \d+ dicembre 2026\)/, ''),
   })),
   ...DI_PARTENZA.filter((s) => (s.tipo === 'paper' || s.finto) && !conCopia.includes(s)),

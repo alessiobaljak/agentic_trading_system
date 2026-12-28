@@ -196,7 +196,7 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
           <span className="cr-chiave" style={{ background: def.colore }} aria-hidden="true" />
           <h2>{def.nome}</h2>
           <Info etichetta={`che cos'è ${def.nome}`}>{def.descrizione}</Info>
-          <span className={`cr-etichetta ${def.finto ? 'paper' : def.tipo}`}>{def.finto ? 'simulato, come sul demo' : ETICHETTA[def.tipo]}</span>
+          <span className={`cr-etichetta ${def.finto ? 'paper' : def.tipo}`}>{def.finto ? 'simulato, prezzi veri' : ETICHETTA[def.tipo]}</span>
         </div>
         {!d.arrivato ? <p className="cr-sotto">Lettura…</p> : inAttesa ? (
           <p className="cr-sotto">{testoInAttesa(def, inAttesa)}</p>
@@ -213,7 +213,7 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
             <Riquadro nome="Discesa massima" valore={pct(dd)} cls={classe(dd)}
               info="La caduta più grande da un massimo, sui valori di fine giorno." />
             {spese != null && <Riquadro nome="Spese pagate" valore={soldi(spese, def.unita)}
-              info={def.finto ? 'Le commissioni del conto demo di Binance: 0,02% per gli ordini in attesa, 0,04% a mercato.' : def.tipo === 'demo' ? 'Commissioni vere del conto demo, dalla partenza della fase.' : 'Commissioni simulate, dall\'inizio.'} />}
+              info={def.finto ? 'Le commissioni di Binance: 0,02% per gli ordini in attesa, 0,05% a mercato.' : def.tipo === 'demo' ? 'Commissioni vere del conto demo, dalla partenza della fase.' : 'Commissioni simulate, dall\'inizio.'} />}
             {funding != null && <Riquadro nome="Funding incassato" valore={soldiConSegno(funding, def.unita)} cls={classe(funding)}
               info="Positivo: incassato; negativo: pagato." />}
             {ol && <Riquadro nome="Ordini limite eseguiti" valore={`${ol.eseguiti} su ${ol.totali}`}

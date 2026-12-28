@@ -419,6 +419,68 @@ def test_spento_non_fa_niente_e_un_errore_non_ferma_gli_altri(tmp_path, monkeypa
     assert m.chiamate.count("/fapi/v1/exchangeInfo") == 1 and m.chiamate.count("/fapi/v1/premiumIndex") == 1     # una lettura per tutti
 
 
+class MercatoReale(Mercato):
+    """Lo stesso mercato, letto da fapi: prezzi suoi, e una moneta che sul demo non c'è."""
+
+    def __call__(self, metodo, url, headers=None, timeout=None):
+        assert urlparse(url).hostname == "fapi.binance.com" and not (headers or {}).get("X-MBX-APIKEY")
+        return super().__call__(metodo, url.replace("https://fapi.", "https://demo-fapi."), headers, timeout)
+
+
+def test_i_due_gruppi_mercato_vero_e_gemelli_sul_demo(tmp_path, capsys):
+    """Il proprietario, 28 dicembre 2026: tutte le strategie sui dati del mercato vero, G1 e F5 con la tendenza anche sui dati del demo."""
+    from bot.portafoglio.paper_rete import MercatoVero
+    demo_, vero = Mercato(), MercatoReale()
+    vero.mark.update({"AUSDT": 110.0, "CUSDT": 20.0})
+    demo_.tassi = [(M0 * 86400_000 + 8 * 3600_000, "AUSDT", 0.002, 100.0)]
+    vero.tassi = [(M0 * 86400_000 + 8 * 3600_000, "AUSDT", 0.001, 110.0)]
+    fb = _FirebaseVero()
+    for f in ("acceso_v", "acceso_d"):
+        (tmp_path / f).write_text("si")
+    (tmp_path / "capitale").write_text("1000")
+    for _, f, _, _ in pc.STRATEGIE.values():
+        (tmp_path / f).write_text(json.dumps({"ultimo_lunedi": M0, "pesi": {"AUSDT": 0.30, "BUSDT": -0.30, "CUSDT": 0.20}}))
+    posti = {"decisioni": tmp_path, "file_capitale": tmp_path / "capitale", "ops": tmp_path}
+    v = pc.ContiPaper(fb, MercatoVero(http=vero, orologio=lambda: vero.ora), pc.RAMO_MERCATO, cartella=tmp_path / "v", interruttore=tmp_path / "acceso_v", **posti)
+    d = pc.ContiPaper(fb, bf.MercatoDemo(http=demo_, orologio=lambda: demo_.ora), pc.RAMO, pc.GEMELLI, cartella=tmp_path / "d", interruttore=tmp_path / "acceso_d", **posti)
+    assert set(v.conti) == set(pc.STRATEGIE) and set(d.conti) == {"g1", "f5tb"}
+    vero.ora = demo_.ora = T0 + 9 * 3600                         # acceso in pieno lunedì: comprano tutti subito la decisione di oggi
+    vero.tassi, demo_.tassi = [[(t + 8 * 3600_000, s, r, p) for t, s, r, p in x] for x in (vero.tassi, demo_.tassi)]
+    for _ in range(62 + 7 * 60):
+        v.tick(vero.ora, "g1", "f5", "f5tl")
+        d.tick(demo_.ora, "g1", "f5", "f5tl")                    # f5 e f5tl non hanno un gemello: nessun errore
+        vero.ora += 60
+        demo_.ora += 60
+    cv, cd = v.conti["g1"]._cliente, d.conti["g1"]._cliente
+    pv, pd = _conto(cv)[2], _conto(cd)[2]
+    assert set(pv) == {"AUSDT", "BUSDT", "CUSDT"} and set(pd) == {"AUSDT", "BUSDT"} and pv["AUSDT"] == pytest.approx(300 / 110, abs=0.001) and pd["AUSDT"] == 3.0
+    assert _conto(v.conti["f5"]._cliente)[2] == pv == _conto(v.conti["f5tl"]._cliente)[2] and not (tmp_path / "d" / "f5.json").exists()
+    fondo = lambda c: sum(x for k, x in c._carica()["redditi"].items() if k.endswith("FUNDING_FEE"))  # noqa: E731
+    assert fondo(cv) == pytest.approx(-pv["AUSDT"] * 110 * 0.001) and fondo(cd) == pytest.approx(-3.0 * 100 * 0.002)
+    assert cv.mercato.TAKER == 0.0005 and cd.mercato.TAKER == 0.0004
+    assert fb.get_rtdb("/paper_mercato/g1/stato")["equity"] != fb.get_rtdb("/paper_come_demo/g1/stato")["equity"]
+    assert fb.get_rtdb("/paper_mercato/g1/avvio")["indirizzo"].endswith("di fapi.binance.com") and "errore" not in capsys.readouterr().out
+
+
+def test_i_gruppi_nascono_con_i_posti_giusti_e_il_mercato_giusto(monkeypatch, capsys):
+    from bot.portafoglio.paper_rete import MercatoVero
+    m = pc.crea_mercato_vero()
+    a, b = pc.crea_conti_paper(_InMemoryStore(), m)
+    assert (a.gruppo, b.gruppo) == ("paper_mercato", "paper_come_demo") and a.mercato is m and type(b.mercato) is bf.MercatoDemo
+    for g in (a, b):
+        for n, c in g.conti.items():
+            assert c.interruttore == pc.RADICE / "ops" / f"{g.gruppo}_acceso" and c._capitali[1] == pc.RADICE / "ops" / f"{g.gruppo}_capitale"
+            assert c._cliente.file_conto == pc.RADICE / "data" / g.gruppo / f"{n}_borsa.json" and c.NOME == f"{g.gruppo}/{n}"
+            assert not c.acceso() and c._cliente.chiave == ""      # nei test l'interruttore vero non vale
+    with pytest.raises(ValueError):
+        pc.ContiPaper(_InMemoryStore(), bf.MercatoDemo(), pc.RAMO_MERCATO)
+    with pytest.raises(ValueError):
+        pc.ContiPaper(_InMemoryStore(), m, pc.RAMO)
+    monkeypatch.setattr(pc, "MercatoDemo", lambda: (_ for _ in ()).throw(RuntimeError("guasto")))
+    assert [g.gruppo for g in pc.crea_conti_paper(_InMemoryStore(), m)] == ["paper_mercato"] and "non creati" in capsys.readouterr().out
+    assert isinstance(pc.crea_conti_paper(_InMemoryStore())[0].mercato, MercatoVero)
+
+
 def test_partono_tutti_dalla_decisione_di_lunedi_28(tmp_path):
     m = Mercato()
     m.ora = T0 - 7 * 3600                                      # domenica pomeriggio: il file ha ancora la decisione di prima

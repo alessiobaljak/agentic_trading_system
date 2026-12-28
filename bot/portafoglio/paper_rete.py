@@ -71,6 +71,7 @@ class MercatoVero(MercatoDemo):
     """Come `MercatoDemo`, sul mercato vero; in più le candele di molte monete insieme."""
 
     NOME = "mercato vero"
+    MAKER, TAKER = 0.0002, 0.0005              # le commissioni del conto vero di Binance (il demo a mercato ne prende 0,0004)
 
     def __init__(self, http: Optional[Callable] = None, orologio: Callable[[], float] = time.time) -> None:
         super().__init__(**({"http": http} if http else {}), orologio=orologio)
@@ -415,9 +416,9 @@ class Reti:
             c.tick(now, uni)
 
 
-def crea_reti(fb) -> Optional[Reti]:
+def crea_reti(fb, mercato: Optional[MercatoVero] = None) -> Optional[Reti]:
     try:
-        return Reti(fb)
+        return Reti(fb, mercato)
     except Exception as exc:  # noqa: BLE001  (il paper non ferma mai il bot)
         print(f"[paper_rete] conti non creati: {type(exc).__name__}: {str(exc)[:200]}")
         return None

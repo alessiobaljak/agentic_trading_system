@@ -9,8 +9,9 @@ stop, ripartenze.
 * **Nessun ordine esce dalla macchina.** `ClienteFinto.chiedi` non chiama mai la rete: i prezzi li legge `MercatoDemo`, che sa fare solo
   richieste pubbliche in lettura (`PERCORSI_PUBBLICI`) a `demo-fapi.binance.com`, senza chiave e senza firma. Un percorso non previsto è un
   errore, mai una richiesta.
-* **I prezzi sono quelli del demo** (non del mercato vero): regole delle monete, prezzo mark, miglior compratore e venditore, candele a 1
-  minuto e funding di `demo-fapi`. Una lettura sola serve tutti i conti finti (memoria di pochi secondi).
+* **I prezzi**: con `MercatoDemo` sono quelli del demo (regole delle monete, prezzo mark, miglior compratore e venditore, candele a 1 minuto e
+  funding di `demo-fapi`), con `paper_rete.MercatoVero` quelli del mercato vero (`fapi`, sempre solo letture pubbliche senza chiave; a mercato
+  0,05%). Una lettura sola serve tutti i conti finti (memoria di pochi secondi).
 * **Ordine limite**: se attraversa il libro si esegue subito al miglior prezzo e paga da ordine a mercato (0,04%, la commissione vera del
   demo: `gate2/reports/2026-11-12-G1-funding-commissioni.md`); altrimenti aspetta. In attesa si esegue al suo prezzo (0,02%) quando il
   miglior prezzo lo raggiunge a una lettura, o quando una candela a 1 minuto intera dopo l'arrivo lo **supera** (toccarlo non basta: la coda
@@ -78,6 +79,7 @@ class MercatoDemo:
     """I dati pubblici del mercato demo, solo in lettura, con una memoria breve condivisa fra i conti finti."""
 
     NOME = "mercato demo"
+    MAKER, TAKER = MAKER, TAKER                                    # le commissioni di questo mercato
 
     def __init__(self, http: Callable = _senza_chiave, orologio: Callable[[], float] = time.time) -> None:
         self._cliente = demo.ClienteDemo("", "", http=http)       # solo `demo-fapi` (`demo_binance._url`), con le attese per 429 e 418
@@ -396,7 +398,7 @@ class ClienteFinto(ClienteDemo2):
         if tetto is not None:
             peggio = min(peggio, tetto) if dq > 0 else max(peggio, tetto)
         medio = prezzo * (1 - oltre) + peggio * oltre
-        self._esegui(c, s, dq, medio, TAKER, ora)
+        self._esegui(c, s, dq, medio, self.mercato.TAKER, ora)
         return medio
 
     def _ordine(self, c: dict, p: dict) -> dict:
@@ -430,7 +432,7 @@ class ClienteFinto(ClienteDemo2):
                 o.update({"stato": "EXPIRED", "chiuso": ora})
                 return
             o["dq"] = dq = math.copysign(min(abs(dq), abs(attuale)), dq)
-        self._esegui(c, o["s"], dq, o["limite"], MAKER, ora)
+        self._esegui(c, o["s"], dq, o["limite"], self.mercato.MAKER, ora)
         o.update({"stato": "FILLED", "prezzo": o["limite"], "chiuso": ora})
 
     def _guarda_i_limiti(self, c: dict, ora: int) -> None:

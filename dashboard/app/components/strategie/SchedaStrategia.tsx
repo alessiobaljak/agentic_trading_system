@@ -76,7 +76,7 @@ export default function SchedaStrategia({ def, dati, adesso, demo, contoVero }: 
   const s = d.stato;
   // un conto paper come il demo ha la forma del demo, ma si presenta come paper: ordini simulati, nessun pulsante
   const tipo = def.finto ? 'paper' : def.tipo;
-  const etichetta = def.finto ? 'simulato, come sul demo' : undefined;
+  const etichetta = def.finto ? 'simulato, prezzi veri' : undefined;
   // i pulsanti solo per i due conti demo che il bot conosce, ognuno con i suoi comandi (un demo nuovo non ne ha finché non si aggiunge)
   const ramoDemo = def.ramo === 'demo_binance' || def.ramo === 'demo_binance_2' ? def.ramo : null;
   // prima del primo acquisto i numeri dello stato sono del conto intero: niente stop né valori, solo il capitale con cui lavorerà

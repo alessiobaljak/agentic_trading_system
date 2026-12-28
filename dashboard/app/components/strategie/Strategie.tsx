@@ -40,7 +40,7 @@ export default function Strategie() {
         ))}
       </div>
 
-      <h2 className="cr-gruppo-titolo">Paper <span>simulate con le stesse regole del conto demo, 1.000 USDT ciascuna, dal 28 dicembre</span></h2>
+      <h2 className="cr-gruppo-titolo">Paper <span>simulate con i prezzi veri di Binance e le regole d&apos;ordine del conto demo, 1.000 USDT ciascuna, dal 28 dicembre</span></h2>
       <div className="cr-griglia">
         {paper.map((s) => (
           <SchedaStrategia key={s.ramo} def={s} dati={dati.rami[s.ramo]} adesso={adesso} demo={s.finto ? dati.demi[s.ramo] ?? DEMO_VUOTO : undefined} />

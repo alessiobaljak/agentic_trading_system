@@ -796,16 +796,18 @@ def righe_mercato_demo(http=None, now: float | None = None) -> list:
 
 
 def sezione_paper_come_demo(fb, http=None) -> list:
-    """I conti paper da 1.000 USDT con lo stesso codice dei demo (`bot/portafoglio/paper_come_demo.py`, 27 dicembre 2026), e se il mercato demo si legge."""
-    out = ["## Conti paper come il demo (1.000 USDT, stesso codice dei demo, nessun ordine vero)"]
+    """I conti paper da 1.000 USDT con lo stesso codice dei demo (`bot/portafoglio/paper_come_demo.py`): quelli sui dati del mercato vero (dal 28
+    dicembre 2026), gli ordini sotto il prezzo, i due gemelli sui dati del demo; e se il mercato demo si legge."""
+    out = ["## Conti paper come il demo, con i dati del mercato vero (1.000 USDT, stesso codice dei demo, nessun ordine vero)"]
     try:
-        from bot.portafoglio.paper_come_demo import RAMO, STRATEGIE
+        from bot.portafoglio.paper_come_demo import GEMELLI, RAMO, RAMO_MERCATO, STRATEGIE
         from bot.portafoglio.paper_rete import RETI
-        STRATEGIE = {**STRATEGIE, **RETI}
+        conti = ([(RAMO_MERCATO, n, STRATEGIE[n][0]) for n in STRATEGIE] + [(RAMO, n, RETI[n][0]) for n in RETI]
+                 + [(RAMO, n, f"Gemello sui dati del demo, {STRATEGIE[n][0]}") for n in GEMELLI])
     except ImportError:
-        RAMO, STRATEGIE = "", {}
-    for n, (nome, *_) in STRATEGIE.items():
-        st, err = fb.get_rtdb(f"/{RAMO}/{n}/stato") or {}, fb.get_rtdb(f"/{RAMO}/{n}/errore") or {}
+        conti = []
+    for ramo, n, nome in conti:
+        st, err = fb.get_rtdb(f"/{ramo}/{n}/stato") or {}, fb.get_rtdb(f"/{ramo}/{n}/errore") or {}
         if not st:
             out.append(f"- {nome}: non ancora partito")
             continue

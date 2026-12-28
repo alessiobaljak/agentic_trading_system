@@ -43,10 +43,10 @@ def test_il_passato_non_ha_buchi_e_i_numeri_sono_possibili():
 
 
 def test_i_conti_come_il_demo_della_dashboard_sono_quelli_del_bot():
-    from bot.portafoglio.paper_come_demo import RAMO, STRATEGIE
+    from bot.portafoglio.paper_come_demo import RAMO_MERCATO, STRATEGIE
     testo = (RADICE / "dashboard" / "app" / "lib" / "strategie.ts").read_text(encoding="utf-8")
     nomi = re.findall(r"'(\w+)'", re.search(r"const COME_DEMO = \[([^\]]+)\]", testo)[1])
-    assert sorted(nomi) == sorted(STRATEGIE) and f"'{RAMO}/'" in testo
+    assert sorted(nomi) == sorted(STRATEGIE) and f"'{RAMO_MERCATO}/'" in testo
     assert {f"paper_{n}" for n in nomi} - {"paper_f5tl"} <= set(_strategie())
     from bot.portafoglio.paper_rete import RETI
     assert all(f"ramo: 'paper_come_demo/{n}'" in testo for n in RETI)

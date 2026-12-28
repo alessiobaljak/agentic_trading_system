@@ -124,7 +124,7 @@ def test_compra_nel_crollo_e_vende_dopo_quattro_ore(tmp_path):
     assert _tenute(b) == set() and st["fatte"] == 1 and _tenute(c) == {"M03USDT", "M04USDT"}
     op = st["operazioni"][0]
     assert op["moneta"] == "M03USDT" and op["comprata"] == dal / 1000 and op["fuori"] == 100.0 and op["lordo"] == pytest.approx(100 / p - 1, abs=1e-6)
-    assert b.borsa._carica()["saldo"] == pytest.approx(1000 + q * (100 - p) - q * p * 0.0002 - q * 100 * 0.0004)
+    assert b.borsa._carica()["saldo"] == pytest.approx(1000 + q * (100 - p) - q * p * 0.0002 - q * 100 * 0.0005)
     assert fb.get_rtdb("/paper_come_demo/oab/operazioni") == st["operazioni"]
     assert "M03USDT" not in _ordini(b)                               # di nuovo libera dall'ora piena dopo l'uscita
     m.ora = (ORA0 + 5) * 3600.0 + 20
@@ -380,7 +380,7 @@ def test_solo_letture_pubbliche_e_spento_non_fa_niente(tmp_path):
 
 def test_il_bot_la_fa_girare_con_le_monete_di_f5_e_g1():
     t = (pr.RADICE / "bot" / "main.py").read_text(encoding="utf-8")
-    assert "self.reti = crea_reti(self.fb)" in t and "self.reti.tick(time.time(), self.paper_f5, self.paper_g1)" in t
+    assert "self.reti = crea_reti(self.fb, mercato_vero)" in t and "crea_conti_paper(self.fb, mercato_vero)" in t and "self.reti.tick(time.time(), self.paper_f5, self.paper_g1, self.paper_f5tl)" in t
     assert (pr.RADICE / "ops" / "paper_rete_acceso").is_file()
 
 
