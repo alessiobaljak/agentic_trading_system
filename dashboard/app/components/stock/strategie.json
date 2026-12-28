@@ -7833,13 +7833,13 @@
   },
   {
    "numero": 147,
-   "nome": "Una sola azione comprata prima di un raggruppamento che arrotonda all'intero",
-   "esito": "non provata",
-   "perche": "F (serve una risposta scritta di Alpaca; guadagno in pochi dollari)",
+   "nome": "Tenere un'azione sola prima di un raggruppamento che arrotonda all'azione intera",
+   "esito": "no",
+   "perche": "E (al massimo 51-91 $ l'anno su 10.000 $, e nessun intermediario conferma di dare l'azione intera)",
    "motivi": [
     {
-     "lettera": "F",
-     "frase": "Non misurabile"
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
     }
    ],
    "con_numeri": false,
@@ -7864,7 +7864,7 @@
     "2025": null,
     "2026": null
    },
-   "parola_2025_26": null,
+   "parola_2025_26": "non aperto",
    "promossa": false,
    "chiuso": null,
    "capitale": {
