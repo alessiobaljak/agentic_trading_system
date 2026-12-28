@@ -1,0 +1,6 @@
+simbolo,giorno_8k,ingresso,prezzo,mediana_milioni,quota_sedute,a_mano,programma,uguale
+CBL,2021-11-02,2021-12-02,31.0,2.9,1.0,ok,ok,True
+LEU,2017-02-15,2017-03-17,6.0,0.29,1.0,controvalore sotto 1 milione,controvalore sotto 1 milione,True
+GTX,2021-04-30,2021-06-01,8.36,2.52,1.0,ok,ok,True
+CORZ,2024-01-23,2024-02-22,3.235,8.02,1.0,prezzo sotto 5,prezzo sotto 5,True
+AMPY,2019-08-06,2019-09-05,5.78,2.04,1.0,ok,ok,True
