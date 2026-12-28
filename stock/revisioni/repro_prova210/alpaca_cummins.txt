@@ -1,0 +1,6 @@
+Copiato il 28/12/2026 da https://docs.alpaca.markets/us/docs/voluntary-corporate-actions (esempio di scambio pubblicato da Alpaca):
+2024-03-12  CMI -> 231992017 (titolo segnaposto)  quantita' 99    «Voluntary Tender Election for Cummins, Inc. (CMI)»
+2024-03-20  231992017 -> ATMU                      quantita' 1190  «Voluntary Tender Payment for Cummins, Inc. (CMI)»
+99 x 12,0298 = 1.190,95: accettate tutte e 99, la frazione in contanti. Scadenza 13/3/2024: consegna alla quinta seduta (il giorno in cui la V0 vende).
+«The cost is $100 per client per voluntary corporate action». «Alpaca can reject a customer's decision to act if there is no cash in the account».
+«Once we receive the allocation from DTC (which is normally a week or two after the client's election is submitted)».

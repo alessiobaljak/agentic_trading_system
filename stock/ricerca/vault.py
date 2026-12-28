@@ -54,6 +54,16 @@ def revisione_passata(testo: str) -> bool:
     return bool(righe) and all(re.search(r"\bPASS\b", r) and not re.search(r"\b(FAIL|INCONCLUSIVE)\b", r) for r in righe)
 
 
+REGISTRO = Path(__file__).parents[1] / "REGISTRO.md"
+PRIMA_CON_LETTURA = 210                   # dal 28 dicembre 2026: serve anche che la prova abbia passato la sua lettura
+
+
+def lettura_fallita(prova: int) -> bool:
+    """Vero se la riga della prova nel registro dice «non passa» (revisione della 210: il PASS del revisore dice che i numeri sono veri, non che la prova ha passato la sua lettura)."""
+    righe = [r for r in REGISTRO.read_text(encoding="utf-8").splitlines() if r.startswith(f"| {prova} |")] if REGISTRO.exists() else []
+    return any(re.search(r"\bnon passa\b", r, re.I) for r in righe)
+
+
 def segna_apertura(prova: int, motivo: str, revisione: str | None = None, decisione: str | None = None) -> None:
     """Una volta sola per prova, dalla sessione principale. Dalla 159 serve il rapporto del revisore (`revisione`: percorso del file, con
     il verdetto PASS) oppure le parole del proprietario (`decisione`)."""
@@ -61,6 +71,8 @@ def segna_apertura(prova: int, motivo: str, revisione: str | None = None, decisi
         letto = Path(revisione).read_text(encoding="utf-8") if revisione and Path(revisione).exists() else ""
         if not revisione_passata(letto) and not (decisione or "").strip():
             raise PeriodoChiuso(f"la prova {prova} si apre solo con il PASS del revisore o con una decisione del proprietario (stock/VAULT.md)")
+        if prova >= PRIMA_CON_LETTURA and lettura_fallita(prova) and not (decisione or "").strip():
+            raise PeriodoChiuso(f"la prova {prova} non passa la sua lettura (stock/REGISTRO.md): il PASS del revisore vale solo sui numeri")
     dati = json.loads(APERTURE.read_text(encoding="utf-8")) if APERTURE.exists() else {}
     if str(prova) in dati:
         raise PeriodoChiuso(f"la prova {prova} è già stata aperta")

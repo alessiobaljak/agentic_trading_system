@@ -30,3 +30,5 @@ Il proprietario il 21 dicembre ha detto l'obiettivo: rendere più dello SPY. Qui
 4. va nel paper solo se anche nel 2025-2026 rende più dello SPY con una discesa non superiore. Lo Sharpe più alto da solo non basta più.
 L'esame intero (anni, t, probabilità con lo sconto) si riporta sempre accanto: dice quanto è probabile che sia fortuna. Le strategie già in paper e in demo
 restano dove sono: si spengono solo con l'ok del proprietario.
+
+**28 dicembre 2026**: dalla prova 210 il codice (`ricerca/vault.py`) rifiuta l'apertura anche con il PASS del revisore se nel registro la prova «non passa» la sua lettura; serve la decisione del proprietario.

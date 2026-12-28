@@ -30,3 +30,12 @@ def test_dalla_159_serve_il_revisore_o_il_proprietario(tmp_path, monkeypatch):
     assert vault.aperta(159) and vault.aperta(160)
     with pytest.raises(vault.PeriodoChiuso):
         vault.segna_apertura(159, "di nuovo", revisione=str(rapporto))
+
+
+def test_il_pass_sui_numeri_non_apre_una_prova_che_non_passa(tmp_path, monkeypatch):
+    from stock.ricerca import vault as V
+    r = tmp_path / "rev.md"; r.write_text("## Verdetto: PASS sui numeri\n"); g = tmp_path / "REGISTRO.md"; g.write_text("| 210 | data | **non passa, 4 condizioni su 7** |\n| 212 | data | passa |\n")
+    monkeypatch.setattr(V, "REGISTRO", g); monkeypatch.setattr(V, "APERTURE", tmp_path / "aperture.json")
+    try: V.segna_apertura(210, "prova", revisione=str(r)); assert False
+    except V.PeriodoChiuso as e: assert "lettura" in str(e)
+    V.segna_apertura(212, "prova", revisione=str(r)); assert V.aperta(212) and not V.aperta(210)

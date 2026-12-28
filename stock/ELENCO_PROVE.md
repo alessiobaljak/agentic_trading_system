@@ -228,7 +228,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 208 | La notte con i soli 10 titoli comprati, senza vendite allo scoperto | no | misura (batte lo SPY anche così, ma solo se si vende al prezzo ufficiale d'apertura) | già visto |
 | 209 | Comprare dopo l'annuncio di un frazionamento delle azioni e tenere un anno | no | E (15,5% contro 14,6% l'anno, ma con una discesa più grande; il guadagno viene da pochi titoli) | non aperto |
 | 210 | Scambiare le azioni di una grande società con quelle di una controllata, con lo sconto del 7% e la precedenza sotto 100 azioni | no | D (23,6% contro 14,4% l'anno, ma con una discesa più grande per un solo caso, marzo 2020; pochi casi, 17) | non aperto |
-| 211 | Misura: gli stessi scambi insieme alle strategie del secondo demo invece che allo SPY | no | misura (24,4% contro 14,4% l'anno con discesa simile; metà del vantaggio viene da due casi) | non aperto |
+| 211 | Misura: gli stessi scambi insieme alle strategie del secondo demo invece che allo SPY | no | misura (24,4% contro 14,4% l'anno; la discesa è più piccola solo se si vende il giorno stesso della consegna; due casi fanno due terzi del vantaggio) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

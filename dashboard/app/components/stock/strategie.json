@@ -10646,7 +10646,7 @@
    "numero": 211,
    "nome": "Misura: gli stessi scambi insieme alle strategie del secondo demo invece che allo SPY",
    "esito": "no",
-   "perche": "misura (24,4% contro 14,4% l'anno con discesa simile; metà del vantaggio viene da due casi)",
+   "perche": "misura (24,4% contro 14,4% l'anno; la discesa è più piccola solo se si vende il giorno stesso della consegna; due casi fanno due terzi del vantaggio)",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
