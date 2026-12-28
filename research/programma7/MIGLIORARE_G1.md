@@ -670,6 +670,9 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
 * **27 dicembre 2026, 04:35 UTC, voce 8** (`ops/results/0885`, `0886`): G1 sul demo 6 ordini, tutti a limite, 0 rifiutati; le stesse 7 monete non disponibili sul demo; 48 variazioni sotto il minimo (9,3% del conto);
   scarto fra posizioni vere e volute 9,3%, nessuna moneta oltre il 2%; nessun errore nel registro. Valore: demo 1.068,57, G1 nel paper 10.733,69, G11 11.344,89, F5 11.507,40; secondo demo 987,95 (−1,20%);
   G1 con la tendenza 9.925,21, le tre F5 con la tendenza circa 9.597 (−4,0%). Voce 14: nessun «sì».
+* **28 dicembre 2026, 04:35 UTC, voce 8** (`ops/results/0893`, `0894`): G1 sul demo 27 ordini, 26 a limite e 1 a mercato, 0 rifiutati; 31 variazioni sotto il minimo (5,7% del conto); scarto fra posizioni vere e volute 5,9%,
+  nessuna moneta oltre il 2%; nessun errore nel registro. Valore: demo 1.040,82, G1 nel paper 10.607,18, G11 11.081,68, F5 11.328,05; secondo demo 969,38 (−3,06%, 26 ordini al ribilancio del lunedì). **Primo giorno dei conti paper come il demo**:
+  50 ordini per G1, 45 eseguiti a limite; 992,84 alle 04:17. Voce 14: nessun «sì».
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,
