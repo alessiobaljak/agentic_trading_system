@@ -75,3 +75,9 @@ def test_linea_senza_commissioni_entra_alle_quotazioni():
     r, d = N.gratis(f, lambda s, g: (99.9, 100.1)); r = r.iloc[0]; assert np.isclose(r.lunghi, 101 / 100.1 - 1 - 1e-5) and np.isclose(r.corti, -(101 / 99.9 - 1) - 1e-5) and r.senza_prezzo == 0          # chi compra paga la lettera, chi vende prende il denaro
     r, d = N.gratis(f, lambda s, g: (np.nan, np.nan)); assert r.senza_prezzo.iloc[0] == 2 and np.isclose(d.entrata.tolist(), [100.03, 99.97]).all()
     assert N.gratis(f.assign(linea="176-notte"))[0].empty
+
+
+def test_linea_dei_soli_comprati_e_meta_del_conto():
+    f = pd.DataFrame([dict(g=pd.Timestamp("2026-12-28"), dopo=pd.Timestamp("2026-12-29"), linea="197-dieci", sim=f"A{i}", lato=l, y=.01, ch=100.0, r=l * .01 - 1e-5, nspy=.001) for i, l in enumerate((1, -1))])
+    r, _ = N.gratis(f, lambda s, g: (99.9, 100.1)); r = r.set_index("linea"); a, b = r.loc["197-dieci-gratis"], r.loc["208-soli-comprati"]
+    assert len(r) == 2 and np.isclose(b.netto, .5 * a.lunghi) and b.lunghi == a.lunghi and b.titoli == 1 and pd.isna(b.corti)

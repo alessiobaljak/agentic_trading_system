@@ -203,7 +203,9 @@ def gratis(f, prezzi=lettera_denaro):
     if x.empty: return pd.DataFrame(), pd.DataFrame()
     q = [prezzi(s, g) for s, g in zip(x.sim, x.g)]; x["denaro"], x["lettera"] = [a for a, _ in q], [b for _, b in q]; e = np.where(x.lato > 0, x.lettera, x.denaro); x["entrata"] = np.where(np.isfinite(e), e, x.ch * (1 + 3e-4 * x.lato)); x["senza"] = ~np.isfinite(e)
     x["r"] = x.r - x.lato * x.y.fillna(0) + x.lato * ((1 + x.y.fillna(0)) * x.ch / x.entrata - 1)
-    for g, y in x.groupby("g"): R.append(dict(chiusura=g.date(), apertura=y.dopo.iloc[0].date(), linea="197-dieci-gratis", netto=.5 * (y.r[y.lato > 0].mean() + y.r[y.lato < 0].mean()), lunghi=y.r[y.lato > 0].mean(), corti=y.r[y.lato < 0].mean(), titoli=len(y), senza_prezzo=int(y.senza.sum()), notte_spy=y.nspy.iloc[0]))
+    for g, y in x.groupby("g"):
+        R.append(dict(chiusura=g.date(), apertura=y.dopo.iloc[0].date(), linea="197-dieci-gratis", netto=.5 * (y.r[y.lato > 0].mean() + y.r[y.lato < 0].mean()), lunghi=y.r[y.lato > 0].mean(), corti=y.r[y.lato < 0].mean(), titoli=len(y), senza_prezzo=int(y.senza.sum()), notte_spy=y.nspy.iloc[0]))
+        l = y[y.lato > 0]; R.append(dict(chiusura=g.date(), apertura=y.dopo.iloc[0].date(), linea="208-soli-comprati", netto=.5 * l.r.mean(), lunghi=l.r.mean(), titoli=len(l), senza_prezzo=int(l.senza.sum()), notte_spy=y.nspy.iloc[0]))          # meta' del conto, senza vendite allo scoperto (misura 208)
     return pd.DataFrame(R), x[["g", "sim", "lato", "ch", "denaro", "lettera", "entrata", "y", "r"]]
 
 
