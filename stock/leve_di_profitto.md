@@ -570,3 +570,8 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 ## 27 dicembre 2026, giro delle 14:43: una leva che costa meno
 * **205 (misura)**: nelle tre parti del demo che comprano lo SPY a leva 2, il fondo SSO al posto del debito al 6,75% rende 2,1-3,6 punti l'anno in più nel 2016-2024 e 0,7-1,0 nel 2025-2026, con discesa minore. Da proporre con la prossima modifica del demo.
 * Scout non chiamato: due giri già fatti oggi, il secondo senza idee.
+
+## 28 dicembre 2026, giro delle 7:43: scout (eventi societari rari e grossi)
+* **206, le azioni buttate fuori dagli indici S&P tenute un anno**: i fondi che copiano l'indice vendono per obbligo. 410 eventi 2016-2024. Stima +1,5 punti, probabilità 0,08 (Arnott e Henslee 2024, https://www.advisorperspectives.com/commentaries/2024/08/13/nixed-upside-getting-dumped ; contro, dagli stessi autori: negli ultimi dieci anni non hanno battuto l'S&P 500). In calcolo.
+* **207, le società appena uscite dal fallimento**: le azioni nuove vanno ai creditori, che vendono in fretta. 106 uscite, 40-70 operabili. Stima +2 punti, probabilità 0,07 (Eberhart, Altman e Aggarwal 1999; contro: Jiang, Wang e Yang, sparito dopo il 2010). In calcolo.
+* **In coda**: annuncio di frazionamento (serve la data dell'annuncio); attivisti sulle società piccole; avvio o taglio del dividendo (vicina a 87 e 46); cambio dell'amministratore delegato (va letto il testo). Cambio del revisore, conti in ritardo e svalutazioni: già nella 27.
