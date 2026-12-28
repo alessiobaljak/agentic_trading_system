@@ -1,4 +1,7 @@
-# Misura 205: nel demo la leva col debito o con un fondo già a leva (27/12/2026). **Il fondo a leva SSO è meglio, di poco**
+# Misura 205: nel demo la leva col debito o con un fondo già a leva (27/12/2026). **CORRETTA il 28/12: nel demo il fondo SSO NON conviene**
+
+**L'errore (trovato da portfolio-allocator, verificato il 28/12).** La misura confrontava una strategia alla volta. Nel demo però le parti stanno in un conto solo: i contanti di quelle ferme coprono il debito di quelle dentro, e il 6,75% si paga solo sul netto. Nel 2025-2026 il debito medio è appena il 13% del conto, mentre con SSO la leva si pagherebbe sempre tutta. Sul gruppo (20, 50, 96 e la 88 ferma) nel 2025-2026: **15,4% l'anno col debito, 13,3% con SSO**; nel conto dell'allocatore 16,7% contro 14,8%, e nel 2016-2024 16,6% contro 16,7% (`revisioni/2026-12-28-capitale.md`). La proposta di cambiare è ritirata. I numeri qui sotto valgono solo per una strategia tenuta da sola.
+
 
 | Guadagno l'anno / discesa, leva 2 | 2016-2024 debito al 6,75% | 2016-2024 SSO | 2025-2026 debito | 2025-2026 SSO |
 |---|---|---|---|---|

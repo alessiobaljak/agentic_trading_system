@@ -568,7 +568,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * **Lezione che chiude una strada**: con un debito al 6,75% «tante fonti piccole messe insieme» non può battere lo SPY, qualunque sia la scelta. Restano due direzioni: fonti con un guadagno grande sul capitale che usano (la notte alle aste) o una leva che costi meno (futures piccoli sull'indice, fondi con la leva dentro), che oggi Alpaca non offre per i futures.
 
 ## 27 dicembre 2026, giro delle 14:43: una leva che costa meno
-* **205 (misura)**: nelle tre parti del demo che comprano lo SPY a leva 2, il fondo SSO al posto del debito al 6,75% rende 2,1-3,6 punti l'anno in più nel 2016-2024 e 0,7-1,0 nel 2025-2026, con discesa minore. Da proporre con la prossima modifica del demo.
+* **205 (misura)**: nelle tre parti del demo che comprano lo SPY a leva 2, il fondo SSO al posto del debito al 6,75% rende 2,1-3,6 punti l'anno in più nel 2016-2024 e 0,7-1,0 nel 2025-2026, con discesa minore. **Corretta il 28/12**: vale per una strategia da sola; nel demo il debito si compensa fra le parti e SSO rende meno (13,3% contro 15,4% nel 2025-2026). Proposta ritirata.
 * Scout non chiamato: due giri già fatti oggi, il secondo senza idee.
 
 ## 28 dicembre 2026, giro delle 7:43: scout (eventi societari rari e grossi)
