@@ -1,0 +1,391 @@
+{
+ "versioni": {
+  "V0": {
+   "annuo": 0.15481728605196765,
+   "annuo_confronto": 0.14576582632900092,
+   "discesa": -0.4194498355839642,
+   "discesa_confronto": -0.33793888166449937,
+   "anni_sopra": 5,
+   "anni": 9,
+   "prob_sharpe_con_sconto": 0.35258026410560084,
+   "prob_differenza_con_sconto": 0.5505842027011969,
+   "prob_sharpe_senza_sconto": 0.39434672878475396,
+   "annuo_alte": 0.15350568083485117,
+   "discesa_alte": -0.42047075263809075,
+   "sharpe_oltre_contanti": 0.6653504591247846,
+   "sharpe_confronto": 0.7498343438560524,
+   "t_robusto": 2.1218979518493395,
+   "t_differenza": 0.4880339592055276,
+   "beta": 1.1367679813942995,
+   "aperti_medi": 9.044525215810996,
+   "aperti_max": 18,
+   "peso_max": 0.12462924800404887,
+   "operazioni": 88,
+   "giorni": 2201,
+   "spariti": 1,
+   "aperte_alla_fine": 17,
+   "esame_intero_passa": false,
+   "motivi_esame": "anni non positivi 2022; t robusto 2.12 sotto 3",
+   "c1": false,
+   "c2": false,
+   "c3": false,
+   "c4": false,
+   "c5": false,
+   "c6": false,
+   "passa": false
+  },
+  "V1": {
+   "annuo": 0.13594703320102175,
+   "annuo_confronto": 0.14576582632900092,
+   "discesa": -0.3300615423680824,
+   "discesa_confronto": -0.33793888166449937,
+   "anni_sopra": 4,
+   "anni": 9,
+   "prob_sharpe_con_sconto": 0.3247072418113299,
+   "prob_differenza_con_sconto": 0.27926074767429915,
+   "prob_sharpe_senza_sconto": 0.36647085553980074,
+   "annuo_alte": 0.13479629034647855,
+   "discesa_alte": -0.3307912393097624,
+   "sharpe_oltre_contanti": 0.6451243693488684,
+   "sharpe_confronto": 0.7498343438560524,
+   "t_robusto": 2.1241418945917547,
+   "t_differenza": -0.22587188164769345,
+   "beta": 1.063148214581928,
+   "aperti_medi": 2.4711494775102225,
+   "aperti_max": 8,
+   "peso_max": 0.12484085692112089,
+   "operazioni": 89,
+   "giorni": 2201,
+   "spariti": 0,
+   "aperte_alla_fine": 5,
+   "esame_intero_passa": false,
+   "motivi_esame": "anni non positivi 2018,2022; t robusto 2.12 sotto 3",
+   "c1": false,
+   "c2": false,
+   "c3": false,
+   "c4": false
+  },
+  "V2": {
+   "annuo": 0.14954532150838307,
+   "annuo_confronto": 0.14576582632900092,
+   "discesa": -0.3207705420421523,
+   "discesa_confronto": -0.33793888166449937,
+   "anni_sopra": 5,
+   "anni": 9,
+   "prob_sharpe_con_sconto": 0.42310985134581364,
+   "prob_differenza_con_sconto": 0.4939655397973464,
+   "prob_sharpe_senza_sconto": 0.4664500689213762,
+   "annuo_alte": 0.14835191022235428,
+   "discesa_alte": -0.3208709602073997,
+   "sharpe_oltre_contanti": 0.7231459464813135,
+   "sharpe_confronto": 0.7498343438560524,
+   "t_robusto": 2.308014963256334,
+   "t_differenza": 0.29901963696399975,
+   "beta": 1.04567532734661,
+   "aperti_medi": 1.6297137664697865,
+   "aperti_max": 8,
+   "peso_max": 0.12442768045901313,
+   "operazioni": 89,
+   "giorni": 2201,
+   "spariti": 0,
+   "aperte_alla_fine": 0,
+   "esame_intero_passa": false,
+   "motivi_esame": "anni non positivi 2018,2022; t robusto 2.31 sotto 3",
+   "c1": true,
+   "c2": false,
+   "c3": false,
+   "c4": true
+  },
+  "V3": {
+   "annuo": 0.15622864426035976,
+   "annuo_confronto": 0.14576582632900092,
+   "discesa": -0.3953769748682544,
+   "discesa_confronto": -0.33793888166449937,
+   "anni_sopra": 5,
+   "anni": 9,
+   "prob_sharpe_con_sconto": 0.367636042875175,
+   "prob_differenza_con_sconto": 0.5655655447722538,
+   "prob_sharpe_senza_sconto": 0.41025913097272143,
+   "annuo_alte": 0.1547613356826405,
+   "discesa_alte": -0.39634442628992816,
+   "sharpe_oltre_contanti": 0.678885517059718,
+   "sharpe_confronto": 0.7498343438560524,
+   "t_robusto": 2.186497902300612,
+   "t_differenza": 0.5409189689614945,
+   "beta": 1.1253824774345467,
+   "aperti_medi": 8.758746024534302,
+   "aperti_max": 19,
+   "peso_max": 0.12496988019282314,
+   "operazioni": 88,
+   "giorni": 2201,
+   "spariti": 1,
+   "aperte_alla_fine": 19,
+   "esame_intero_passa": false,
+   "motivi_esame": "anni non positivi 2022; t robusto 2.19 sotto 3",
+   "c1": false,
+   "c2": false,
+   "c3": false,
+   "c4": false
+  }
+ },
+ "accanto": {
+  "mtum": {
+   "annuo": 0.16390188366705605,
+   "annuo_confronto": 0.1396903705101733,
+   "discesa": -0.41836903817491733,
+   "discesa_confronto": -0.3406731676627871,
+   "anni_sopra": 6,
+   "anni": 9,
+   "prob_sharpe_con_sconto": 0.49898072540658717,
+   "prob_differenza_con_sconto": 0.6015760837373836,
+   "prob_sharpe_senza_sconto": 0.5606074217673745,
+   "annuo_alte": 0.16251324920757448,
+   "discesa_alte": -0.41938431657672914,
+   "sharpe_oltre_contanti": 0.6962493016123398,
+   "sharpe_confronto": 0.6489951366293044,
+   "t_robusto": 2.254399652398037,
+   "t_differenza": 0.656326206619979,
+   "beta": 0.952997351534473,
+   "aperti_medi": 9.044525215810996,
+   "aperti_max": 18,
+   "peso_max": 0.12496900274671661,
+   "operazioni": 88,
+   "giorni": 2201,
+   "spariti": 1,
+   "aperte_alla_fine": 17,
+   "esame_intero_passa": false,
+   "motivi_esame": "anni non positivi 2022; t robusto 2.25 sotto 3",
+   "c1": false,
+   "c2": false,
+   "c3": false,
+   "c4": false
+  },
+  "senza_i_10_piu_grandi": {
+   "annuo": 0.13552474908504353,
+   "discesa": -0.36184060301729504,
+   "in_piu": -0.010241077243957397,
+   "tolti": [
+    "NVDA",
+    "TSLA",
+    "AAPL",
+    "AMZN",
+    "GOOGL",
+    "GOOG",
+    "AVGO",
+    "MSTR",
+    "WMT",
+    "PANW"
+   ]
+  },
+  "senza_i_3_migliori": {
+   "titoli": {
+    "TREX": 1.2310709906467603,
+    "MSTR": 1.01814326163241,
+    "CPRT": 0.8747727511019645
+   },
+   "annuo": 0.12716705783744975,
+   "in_piu": -0.018598768491551176
+  },
+  "rimescolati": {
+   "giri": 200,
+   "media": 0.13434733770317148,
+   "mediana": 0.13177692943681807,
+   "p95": 0.1824972766060638,
+   "sotto_la_V0": 0.785,
+   "operazioni_medie": 82.87,
+   "eventi_senza_storia": 4,
+   "eventi_senza_candidati": 2,
+   "candidati_mediani": 35.0
+  },
+  "operazioni": {
+   "V0": {
+    "media": 0.014555210677554463,
+    "mediana": 0.0014243141400236414,
+    "vinte": 0.5,
+    "errore": 0.03515942912809589,
+    "t": 0.41397744612193943,
+    "n": 88,
+    "per_anno": {
+     "2016": {
+      "n": 9,
+      "media": -0.010657748265647063
+     },
+     "2017": {
+      "n": 9,
+      "media": 5.237718110236619e-05
+     },
+     "2018": {
+      "n": 10,
+      "media": 0.030569486169926087
+     },
+     "2019": {
+      "n": 2,
+      "media": 0.1427149849091638
+     },
+     "2020": {
+      "n": 10,
+      "media": 0.19764089842220536
+     },
+     "2021": {
+      "n": 12,
+      "media": -0.008040141845752894
+     },
+     "2022": {
+      "n": 11,
+      "media": -0.10028259801969881
+     },
+     "2023": {
+      "n": 8,
+      "media": -0.1577396411413748
+     },
+     "2024": {
+      "n": 17,
+      "media": 0.0747223807731043
+     }
+    }
+   },
+   "V1": {
+    "media": -0.006033400922403704,
+    "mediana": -0.009255826468201223,
+    "vinte": 0.4606741573033708,
+    "errore": 0.016750410103833612,
+    "t": -0.3601942212162829,
+    "n": 89,
+    "per_anno": {
+     "2016": {
+      "n": 9,
+      "media": -0.029439256332697887
+     },
+     "2017": {
+      "n": 9,
+      "media": -0.04195485003285068
+     },
+     "2018": {
+      "n": 10,
+      "media": 0.005493904607377564
+     },
+     "2019": {
+      "n": 2,
+      "media": -0.017381945437133783
+     },
+     "2020": {
+      "n": 10,
+      "media": 0.0683057970648954
+     },
+     "2021": {
+      "n": 12,
+      "media": 0.05549176023785066
+     },
+     "2022": {
+      "n": 11,
+      "media": -0.08710569235973056
+     },
+     "2023": {
+      "n": 9,
+      "media": -0.06036681182239975
+     },
+     "2024": {
+      "n": 17,
+      "media": 0.013994349932468913
+     }
+    }
+   },
+   "V2": {
+    "media": 0.00543929425024335,
+    "mediana": -0.008063716322423198,
+    "vinte": 0.47191011235955055,
+    "errore": 0.015050885593026104,
+    "t": 0.3613936347216453,
+    "n": 89,
+    "per_anno": {
+     "2016": {
+      "n": 9,
+      "media": -0.01406105866925305
+     },
+     "2017": {
+      "n": 9,
+      "media": 0.013973716404108457
+     },
+     "2018": {
+      "n": 10,
+      "media": 0.026147412271629544
+     },
+     "2019": {
+      "n": 2,
+      "media": -0.03363560368871166
+     },
+     "2020": {
+      "n": 10,
+      "media": 0.13068572305131076
+     },
+     "2021": {
+      "n": 12,
+      "media": 7.742229688856295e-06
+     },
+     "2022": {
+      "n": 11,
+      "media": -0.058426569424179946
+     },
+     "2023": {
+      "n": 9,
+      "media": -0.056053281123569235
+     },
+     "2024": {
+      "n": 17,
+      "media": 0.007700118225165645
+     }
+    }
+   },
+   "V3": {
+    "media": 0.006470562278036395,
+    "mediana": -0.020047812473672377,
+    "vinte": 0.45454545454545453,
+    "errore": 0.03135228538425944,
+    "t": 0.20638247575039526,
+    "n": 88,
+    "per_anno": {
+     "2016": {
+      "n": 9,
+      "media": 0.016095557556322637
+     },
+     "2017": {
+      "n": 9,
+      "media": -0.011240350013414243
+     },
+     "2018": {
+      "n": 10,
+      "media": 0.00032764688996059774
+     },
+     "2019": {
+      "n": 2,
+      "media": 0.10780521435630563
+     },
+     "2020": {
+      "n": 10,
+      "media": 0.016495716022855877
+     },
+     "2021": {
+      "n": 12,
+      "media": -0.0024324184711987753
+     },
+     "2022": {
+      "n": 11,
+      "media": -0.028691150731097907
+     },
+     "2023": {
+      "n": 8,
+      "media": -0.07989182817827294
+     },
+     "2024": {
+      "n": 17,
+      "media": 0.06622322705075867
+     }
+    }
+   }
+  },
+  "titoli_in_tavola": 3729,
+  "candidati_possibili": 3728
+ },
+ "dal": "2016-04-05",
+ "al": "2024-12-31"
+}

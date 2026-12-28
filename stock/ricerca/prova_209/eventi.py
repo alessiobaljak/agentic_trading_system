@@ -1,5 +1,6 @@
 """Prova 209 (REGOLE.md, AMBIGUITA.md): frazionamenti nei prezzi, società, data dell'annuncio nei depositi SEC. Nessun rendimento. Solo fino al 31/12/2024.
-Uso: python3 -m stock.ricerca.prova_209.eventi frazionamenti | annunci"""
+Uso: python3 -m stock.ricerca.prova_209.eventi frazionamenti | annunci
+La ricerca degli annunci è quella dell'aggiunta alle regole (seconda passata); la prima passata è in risultati/annunci.csv."""
 import glob, gzip, html, json, re, sys, time
 from multiprocessing import Pool
 from pathlib import Path
@@ -98,7 +99,7 @@ _ultimo = [0.0]
 
 
 def get(url, **kw):
-    for k in range(5):
+    for k in range(9):
         attesa = _ultimo[0] + 0.55 - time.time()
         if attesa > 0: time.sleep(attesa)
         _ultimo[0] = time.time()
@@ -139,57 +140,84 @@ def cerca_rapporto(t, f):
     return None
 
 
-def ricerca(cik, fino):
-    R, da = [], 0
-    while True:
-        r = get("https://efts.sec.gov/LATEST/search-index", params={"q": '"stock split"', "forms": "8-K", "ciks": f"{cik:010d}", "dateRange": "custom",
-                                                                     "startdt": str((fino - pd.Timedelta(days=200)).date()), "enddt": str(fino.date()), "from": da})
-        j = r.json()["hits"]; R += j["hits"]; da += len(j["hits"])
-        if not j["hits"] or da >= j["total"]["value"]: break
-    out = [dict(data=h["_source"]["file_date"], adsh=h["_source"]["adsh"], file=h["_id"].split(":", 1)[1], tipo=h["_source"].get("file_type", ""),
-                seq=h["_source"].get("sequence", 0), nomi=" | ".join(h["_source"].get("display_names", []))) for h in R]
+FRASI = ['"stock split"', '"forward split"', '"split of"']
+MODULI = "8-K,PRE 14A,DEF 14A,DEFA14A"
+ANCORE = re.compile(r"stock[\s-]+split|forward[\s-]+split|\bsplit of\b", re.I)
+INTENZIONE = re.compile(r"\b(approved|declared|announced|intends|plans|proposal|proposed|request|seek)\b", re.I)
+CONTRATTO = re.compile(r"in the event of|any stock split|adjusted for|equitably adjust|similar transaction|recapitalization", re.I)
+
+
+def cerca_annuncio(t, f):
+    """(come, pezzo di testo) del primo passo valido (REGOLE, aggiunta punto 2; AMBIGUITA 18-20), altrimenti None."""
+    s = schema(f)
+    for a in ANCORE.finditer(t):
+        i, j = max(a.start() - 300, 0), a.end() + 300; w = t[i:j]
+        if re.search(r"\breverse\b", w, re.I): continue
+        m = s.search(w)
+        if m: return m.group(0), t[max(i - 100, 0):j + 100]
+        v = INTENZIONE.search(w)
+        if v and not CONTRATTO.search(w): return "intenzione: " + v.group(0).lower(), t[max(i - 100, 0):j + 100]
+    return None
+
+
+def ricerca(cik, da_giorno, a_giorno, moduli=MODULI):
+    H = {}
+    for q in FRASI:
+        da = 0
+        while True:
+            par = {"q": q, "ciks": f"{cik:010d}", "dateRange": "custom", "startdt": str(da_giorno.date()), "enddt": str(a_giorno.date()), "from": da}
+            if moduli: par["forms"] = moduli
+            j = get("https://efts.sec.gov/LATEST/search-index", params=par).json()["hits"]
+            for h in j["hits"]: H[h["_id"]] = h
+            da += len(j["hits"])
+            if not j["hits"] or da >= j["total"]["value"] or da >= 500: break
+    out = [dict(data=h["_source"]["file_date"], adsh=h["_source"]["adsh"], file=h["_id"].split(":", 1)[1], tipo=h["_source"].get("file_type", ""), modulo=h["_source"].get("form", ""),
+                seq=h["_source"].get("sequence", 0), nomi=" | ".join(h["_source"].get("display_names", []))) for h in H.values()]
     return sorted(out, key=lambda x: (x["data"], x["adsh"], int(x["seq"] or 0)))
 
 
+def scarica_doc(cik, h):
+    if not re.search(r"\.(htm|html|txt)$", h["file"], re.I): return None
+    x = get(f"https://www.sec.gov/Archives/edgar/data/{cik}/{h['adsh'].replace('-', '')}/{h['file']}")
+    return None if x is None else pulisci(x.text)
+
+
 def uno(r):
-    cik = int(r.cik); doc = ricerca(cik, r.giorno); letti = 0
+    cik = int(r.cik); doc = ricerca(cik, r.giorno - pd.Timedelta(days=200), r.giorno); letti = 0
     out = dict(sim=r.sim, giorno=str(r.giorno.date()), fattore=r.fattore, cik=cik, trovati=len(doc), letti=0, stato="nessun documento")
     for h in doc:
-        if not re.search(r"\.(htm|html|txt)$", h["file"], re.I): continue
-        x = get(f"https://www.sec.gov/Archives/edgar/data/{cik}/{h['adsh'].replace('-', '')}/{h['file']}")
-        if x is None: continue
-        letti += 1; out["letti"] = letti; out["stato"] = "senza rapporto"
-        v = cerca_rapporto(pulisci(x.text), r.fattore)
+        t = scarica_doc(cik, h)
+        if t is None: continue
+        letti += 1; out["letti"] = letti; out["stato"] = "senza annuncio"
+        v = cerca_annuncio(t, r.fattore)
         if v is None: continue
         if r.fonte_cik != "legame" and parola(r.nome) not in flat(h["nomi"]): out["stato"] = "nome non coincide"; return out
-        out.update(stato="ok", data=h["data"], adsh=h["adsh"], file=h["file"], tipo=h["tipo"], depositante=h["nomi"], rapporto_testo=v[0], brano=v[1]); return out
+        out.update(stato="ok" if pd.Timestamp(h["data"]) < r.giorno else "giorno del frazionamento", data=h["data"], adsh=h["adsh"], file=h["file"], tipo=h["tipo"], modulo=h["modulo"],
+                   depositante=h["nomi"], rapporto_testo=v[0], brano=v[1])
+        return out
     return out
 
 
 def annunci():
     e = pd.read_csv(RIS / "frazionamenti.csv", parse_dates=["giorno", "prima"])
-    cal = calendario()
-    f = D / "annunci.jsonl"; fatti = {}
+    D.mkdir(parents=True, exist_ok=True); f = D / "annunci2.jsonl"; fatti = {}
     if f.exists():
         for x in f.read_text().splitlines(): y = json.loads(x); fatti[(y["sim"], y["giorno"])] = y
-    # si cercano i candidati che possono passare il filtro: grezzo >= 20 e controvalore >= 20 milioni in almeno una seduta dei 200 giorni prima
-    cand = []
-    for r in e[e.cik.notna() & ~e.fondo].itertuples():
-        g = leggi(r.sim, "raw"); g = g[:r.prima]
-        m = (g.Close * g.Volume).rolling(63).median(); ok = (g.Close >= 20) & (m >= 2e7)
-        if ok[ok.index >= r.giorno - pd.Timedelta(days=201)].any(): cand.append(r)
-    print("candidati", len(cand), "già fatti", sum((r.sim, str(r.giorno.date())) in fatti for r in cand), flush=True)
+    prima = pd.read_csv(RIS / "annunci.csv")                      # gli stessi candidati della prima ricerca
+    chiavi = set(zip(prima.sim, prima.giorno))
+    cand = [r for r in e[e.cik.notna() & ~e.fondo].itertuples() if (r.sim, str(r.giorno.date())) in chiavi]
+    print("candidati", len(cand), "già fatti", len(fatti), flush=True)
     t0 = time.time()
     for r in cand:
         k = (r.sim, str(r.giorno.date()))
         if k in fatti: continue
-        if time.time() - t0 > 540: print("pausa", flush=True); break
+        if time.time() - t0 > 520: print("pausa", flush=True); break
         o = uno(r)
         with f.open("a") as g: g.write(json.dumps(o) + "\n")
         fatti[k] = o
     A = pd.DataFrame([fatti[(r.sim, str(r.giorno.date()))] for r in cand if (r.sim, str(r.giorno.date())) in fatti])
-    A.to_csv(RIS / "annunci.csv", index=False)
-    print("fatti", len(A), "di", len(cand), A.stato.value_counts().to_dict(), "| letti", int(A.letti.sum()))
+    A.to_csv(RIS / "annunci2.csv", index=False)
+    print("fatti", len(A), "di", len(cand), A.stato.value_counts().to_dict(), "| letti", int(A.letti.sum()), "| moduli", A[A.stato == "ok"].modulo.value_counts().to_dict())
 
 
 if __name__ == "__main__": {"frazionamenti": frazionamenti, "annunci": annunci}[sys.argv[1]]()

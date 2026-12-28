@@ -11,7 +11,7 @@ def filtro(grezzo, volume, i):
 
 
 def costruisci():
-    cal = V.calendario(); A = pd.read_csv(V.RIS / "annunci.csv"); A = A[A.stato == "ok"].copy()
+    cal = V.calendario(); A = pd.read_csv(V.RIS / "annunci2.csv"); A = A[A.stato == "ok"].copy()
     e = pd.read_csv(V.RIS / "frazionamenti.csv")[["sim", "giorno", "nome", "fonte_cik"]]
     A = A.merge(e, on=["sim", "giorno"]); R = []
     for r in A.sort_values(["data", "sim"]).itertuples():
@@ -27,7 +27,7 @@ def costruisci():
         if not (o["prezzo"] >= 20 and o["mediana"] >= 2e7): o["stato"] = "non operabile"
         elif not (a.Close.iat[ent] > 0): o["stato"] = "senza barra all'entrata"
         R.append(o)
-    o = pd.DataFrame(R); o.to_csv(V.RIS / "eventi_operabili.csv", index=False)
+    o = pd.DataFrame(R); o.to_csv(V.RIS / "eventi_operabili2.csv", index=False)
     ok = o[o.stato == "ok"]
     print(o.stato.value_counts().to_dict()); print("operabili per anno di entrata", ok.entrata.str[:4].value_counts().sort_index().to_dict(), "| entrata non prima del frazionamento", int((ok.sedute_al_frazionamento <= 0).sum()))
     gg = (pd.to_datetime(ok.frazionamento) - pd.to_datetime(ok.deposito)).dt.days

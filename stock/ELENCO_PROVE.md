@@ -226,6 +226,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 206 | Comprare le azioni uscite dagli indici S&P e tenerle un anno | no | E (12,1% contro 14,7% l'anno, con una discesa quasi doppia) | non aperto |
 | 207 | Comprare le società appena uscite dal fallimento | no | E (troppo pochi casi: 20 in nove anni, nessun rendimento calcolato) | non aperto |
 | 208 | La notte con i soli 10 titoli comprati, senza vendite allo scoperto | no | misura (batte lo SPY anche così, ma solo se si vende al prezzo ufficiale d'apertura) | già visto |
+| 209 | Comprare dopo l'annuncio di un frazionamento delle azioni e tenere un anno | no | E (15,5% contro 14,6% l'anno, ma con una discesa più grande; il guadagno viene da pochi titoli) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
