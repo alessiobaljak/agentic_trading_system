@@ -210,6 +210,14 @@ def universo(lunedi: dt.date, contratti: dict, fonte) -> tuple:
     return out, esclusi
 
 
+def senza_dividendi(f: pd.DataFrame) -> pd.DataFrame:
+    """I pagamenti che contano per il segnale (correzione del 28 dicembre 2026, prima della partenza). Binance paga i dividendi come un funding in
+    piu', nella stessa ora di uno normale: con due pagamenti nella stessa ora il piu' grande in valore assoluto e' il dividendo e non entra."""
+    ora = f["ts"] // 3_600_000
+    grande = f["tasso"].abs().groupby(ora).transform("idxmax")
+    return f[~(ora.duplicated(keep=False) & (f.index == grande))]
+
+
 def segnale_funding(lunedi: dt.date, ammessi: dict, contratti: dict, fonte) -> None:
     """Aggiunge a ogni ammesso la somma dei pagamenti in (lunedi' - 7 giorni 00:00, lunedi' 00:00]."""
     da, a = ms(lunedi - dt.timedelta(days=7)), ms(lunedi)
@@ -218,10 +226,12 @@ def segnale_funding(lunedi: dt.date, ammessi: dict, contratti: dict, fonte) -> N
         f = f[(f["ts"] >= da + 60_000) & (f["ts"] <= a + 60_000)]                # i pagamenti hanno qualche ms di ritardo
         if not len(f) or f["ts"].max() < a - 60_000:
             raise Ferma(f"funding di {s}: manca il pagamento di {lunedi} 00:00 UTC")
+        tutti, f = f, senza_dividendi(f.reset_index(drop=True))
+        dividendo = round(float(tutti["tasso"].sum() - f["tasso"].sum()), 12)
         t = contratti[s]
         base = None if t["interestRate"] is None else t["interestRate"]
         somma = round(float(f["tasso"].sum()), 12)
-        m.update({"funding7": somma, "pagamenti": int(len(f)), "underlyingType": t["underlyingType"],
+        m.update({"funding7": somma, "dividendi7": dividendo, "pagamenti": int(len(f)), "underlyingType": t["underlyingType"],
                   "underlyingSubType": t["underlyingSubType"], "tasso_interesse": t["interestRate"],
                   "intervallo_ore": t["intervallo"], "categoria": categoria(s, t),
                   "zero_o_base": bool(somma == 0 or (base is not None and somma == round(base * len(f), 12)))})

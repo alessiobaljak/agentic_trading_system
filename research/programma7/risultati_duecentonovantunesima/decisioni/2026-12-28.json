@@ -2,6 +2,7 @@
  "ammessi": {
   "AAOIUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00089164,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -16,6 +17,7 @@
   },
   "AAPLUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 4.01e-06,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -30,6 +32,7 @@
   },
   "AMDUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.0,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -44,6 +47,7 @@
   },
   "AMZNUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00028189,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -58,6 +62,7 @@
   },
   "ANTUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": -0.00332088,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -72,6 +77,7 @@
   },
   "ARMUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00012857,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -86,9 +92,10 @@
   },
   "AVGOUSDT": {
    "categoria": "azioni e fondi",
-   "funding7": -0.00125375,
+   "dividendi7": -0.00185484,
+   "funding7": 0.00060109,
    "intervallo_ore": 8,
-   "pagamenti": 23,
+   "pagamenti": 22,
    "sigma": 0.03351170575983313,
    "tasso_interesse": 0.0,
    "underlyingSubType": [
@@ -100,6 +107,7 @@
   },
   "AXTIUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.0,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -114,6 +122,7 @@
   },
   "BABAUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00101046,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -128,6 +137,7 @@
   },
   "BEUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.0,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -142,6 +152,7 @@
   },
   "BMNRUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00016812,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -156,6 +167,7 @@
   },
   "BZUSDT": {
    "categoria": "energia",
+   "dividendi7": 0.0,
    "funding7": 0.00017749,
    "intervallo_ore": 4,
    "pagamenti": 42,
@@ -170,6 +182,7 @@
   },
   "CBRSUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.0,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -184,6 +197,7 @@
   },
   "CLUSDT": {
    "categoria": "energia",
+   "dividendi7": 0.0,
    "funding7": 0.0,
    "intervallo_ore": 4,
    "pagamenti": 42,
@@ -198,6 +212,7 @@
   },
   "COHRUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.0,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -212,6 +227,7 @@
   },
   "COINUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00013902,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -226,6 +242,7 @@
   },
   "COPPERUSDT": {
    "categoria": "metalli",
+   "dividendi7": 0.0,
    "funding7": -0.00047731,
    "intervallo_ore": 4,
    "pagamenti": 42,
@@ -240,6 +257,7 @@
   },
   "CRCLUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00098149,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -254,6 +272,7 @@
   },
   "CRWVUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 1.087e-05,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -268,6 +287,7 @@
   },
   "CSOPSKHYNIX2LUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": -0.00251113,
    "intervallo_ore": 4,
    "pagamenti": 42,
@@ -282,6 +302,7 @@
   },
   "CXMTUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 4.663e-05,
    "intervallo_ore": 4,
    "pagamenti": 42,
@@ -296,6 +317,7 @@
   },
   "DELLUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 7.156e-05,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -310,6 +332,7 @@
   },
   "DRAMUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.0007044,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -324,6 +347,7 @@
   },
   "EWYUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00191108,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -338,6 +362,7 @@
   },
   "GOOGLUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.0013646,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -352,6 +377,7 @@
   },
   "HOODUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00029784,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -366,6 +392,7 @@
   },
   "INTCUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.0004238,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -380,6 +407,7 @@
   },
   "INTWUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": -4.082e-05,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -394,6 +422,7 @@
   },
   "IRENUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00051579,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -408,6 +437,7 @@
   },
   "KORUUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": -0.00569853,
    "intervallo_ore": 1,
    "pagamenti": 49,
@@ -422,6 +452,7 @@
   },
   "KSTRUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00029093,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -436,6 +467,7 @@
   },
   "LITEUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 9.002e-05,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -450,6 +482,7 @@
   },
   "METAUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 3.127e-05,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -464,6 +497,7 @@
   },
   "MINIMAXUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": -0.00027985,
    "intervallo_ore": 4,
    "pagamenti": 42,
@@ -478,6 +512,7 @@
   },
   "MRNAUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.0,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -492,6 +527,7 @@
   },
   "MRVLUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 3.918e-05,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -506,6 +542,7 @@
   },
   "MSFTUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.0,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -520,6 +557,7 @@
   },
   "MSTRUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": -0.0001012,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -534,6 +572,7 @@
   },
   "MSTUUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": -0.0006862,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -548,6 +587,7 @@
   },
   "MUUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00040709,
    "intervallo_ore": 8,
    "pagamenti": 24,
@@ -562,6 +602,7 @@
   },
   "MUUUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.0,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -576,6 +617,7 @@
   },
   "MVLLUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": -0.0011358,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -590,6 +632,7 @@
   },
   "NATGASUSDT": {
    "categoria": "energia",
+   "dividendi7": 0.0,
    "funding7": 0.0,
    "intervallo_ore": 4,
    "pagamenti": 42,
@@ -604,6 +647,7 @@
   },
   "NBISUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00065846,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -618,6 +662,7 @@
   },
   "NVDAUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00023099,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -632,6 +677,7 @@
   },
   "NVDLUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": -0.00047126,
    "intervallo_ore": 1,
    "pagamenti": 49,
@@ -646,6 +692,7 @@
   },
   "ORCLUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 8.982e-05,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -660,6 +707,7 @@
   },
   "PANWUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": -0.00151546,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -674,6 +722,7 @@
   },
   "PLTRUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.0,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -688,6 +737,7 @@
   },
   "QCOMUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00082614,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -702,9 +752,10 @@
   },
   "QQQUSDT": {
    "categoria": "azioni e fondi",
-   "funding7": -0.00156089,
+   "dividendi7": -0.0017452,
+   "funding7": 0.00018431,
    "intervallo_ore": 8,
-   "pagamenti": 23,
+   "pagamenti": 22,
    "sigma": 0.01642373600026993,
    "tasso_interesse": 0.0,
    "underlyingSubType": [
@@ -716,6 +767,7 @@
   },
   "RAMUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": -0.00012779,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -730,6 +782,7 @@
   },
   "RKLBUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.0,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -744,6 +797,7 @@
   },
   "SAMSUNGUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00232669,
    "intervallo_ore": 4,
    "pagamenti": 42,
@@ -758,6 +812,7 @@
   },
   "SKDDUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": -0.01478036,
    "intervallo_ore": 1,
    "pagamenti": 49,
@@ -772,6 +827,7 @@
   },
   "SKHYNIXUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00190612,
    "intervallo_ore": 4,
    "pagamenti": 42,
@@ -786,6 +842,7 @@
   },
   "SKHYUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.0,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -800,6 +857,7 @@
   },
   "SKUUUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": -0.00289357,
    "intervallo_ore": 1,
    "pagamenti": 49,
@@ -814,6 +872,7 @@
   },
   "SNDKUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00087918,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -828,6 +887,7 @@
   },
   "SNXXUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00026522,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -842,6 +902,7 @@
   },
   "SOXLUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": -0.00038371,
    "intervallo_ore": 1,
    "pagamenti": 49,
@@ -856,6 +917,7 @@
   },
   "SOXSUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": -0.0016177,
    "intervallo_ore": 1,
    "pagamenti": 49,
@@ -870,6 +932,7 @@
   },
   "SOXXUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 6.336e-05,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -884,6 +947,7 @@
   },
   "SPCXUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.0,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -898,6 +962,7 @@
   },
   "SPYUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 6.677e-05,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -912,6 +977,7 @@
   },
   "SQQQUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": -0.01815045,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -926,6 +992,7 @@
   },
   "TQQQUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": -0.00237293,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -940,6 +1007,7 @@
   },
   "TSLAUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.0,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -954,6 +1022,7 @@
   },
   "TSMUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.000382,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -968,6 +1037,7 @@
   },
   "UNITREEUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00053482,
    "intervallo_ore": 4,
    "pagamenti": 42,
@@ -982,6 +1052,7 @@
   },
   "USARUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00025872,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -996,6 +1067,7 @@
   },
   "UVXYUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00039613,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -1010,6 +1082,7 @@
   },
   "WDCUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.0,
    "intervallo_ore": 8,
    "pagamenti": 21,
@@ -1024,6 +1097,7 @@
   },
   "XAGUSDT": {
    "categoria": "metalli",
+   "dividendi7": 0.0,
    "funding7": 0.0009288,
    "intervallo_ore": 4,
    "pagamenti": 42,
@@ -1038,6 +1112,7 @@
   },
   "XAUUSDT": {
    "categoria": "metalli",
+   "dividendi7": 0.0,
    "funding7": 0.00091244,
    "intervallo_ore": 4,
    "pagamenti": 42,
@@ -1052,6 +1127,7 @@
   },
   "XPDUSDT": {
    "categoria": "metalli",
+   "dividendi7": 0.0,
    "funding7": 0.00193349,
    "intervallo_ore": 4,
    "pagamenti": 42,
@@ -1066,6 +1142,7 @@
   },
   "XPTUSDT": {
    "categoria": "metalli",
+   "dividendi7": 0.0,
    "funding7": -0.00012913,
    "intervallo_ore": 4,
    "pagamenti": 42,
@@ -1080,6 +1157,7 @@
   },
   "ZHIPUUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": -0.00151256,
    "intervallo_ore": 4,
    "pagamenti": 42,
@@ -1094,6 +1172,7 @@
   },
   "ZHONGJIUSDT": {
    "categoria": "azioni e fondi",
+   "dividendi7": 0.0,
    "funding7": 0.00189015,
    "intervallo_ore": 4,
    "pagamenti": 42,
@@ -1108,7 +1187,7 @@
   }
  },
  "borsa_usa_chiusa": false,
- "commit": "c9ff16d",
+ "commit": "7c7e800",
  "contanti": {
   "comprato": 0.0,
   "venduto": 0.0
@@ -1125,37 +1204,37 @@
  "n_ammessi": 79,
  "pesi": {
   "AAOIUSDT": -0.0550687847071052,
-  "ANTUSDT": 0.08269603008688116,
-  "AVGOUSDT": 0.129088124865529,
+  "ANTUSDT": 0.11132830345784653,
   "BABAUSDT": -0.1899361619246997,
   "COPPERUSDT": 0.3,
   "CRCLUSDT": -0.07763174804100285,
-  "CSOPSKHYNIX2LUSDT": 0.04576363013997311,
+  "CSOPSKHYNIX2LUSDT": 0.06160860803357732,
   "DRAMUSDT": -0.07156573649213697,
   "EWYUSDT": -0.07229917125765759,
   "GOOGLUSDT": -0.1485900681796376,
-  "KORUUSDT": 0.047460052199461616,
-  "MSTUUSDT": 0.03576723691801554,
-  "MVLLUSDT": 0.05058030356137897,
+  "KORUUSDT": 0.06389239105959323,
+  "MINIMAXUSDT": 0.05930801034404702,
+  "MSTUUSDT": 0.04815111198535288,
+  "MVLLUSDT": 0.06809298315717448,
   "NBISUSDT": -0.04646453537835612,
-  "NVDLUSDT": 0.05285926273854752,
-  "PANWUSDT": 0.11561910184889504,
+  "NVDLUSDT": 0.07116099813416082,
+  "PANWUSDT": 0.15565050030375527,
   "QCOMUSDT": -0.10047784373444851,
-  "QQQUSDT": 0.2633970283929983,
   "SAMSUNGUSDT": -0.08083696426445533,
-  "SKDDUSDT": 0.046138039751740446,
+  "SKDDUSDT": 0.06211265141791604,
   "SKHYNIXUSDT": -0.06187316975546962,
-  "SKUUUSDT": 0.046767682962543584,
+  "SKUUUSDT": 0.06296029924779153,
   "SNDKUSDT": -0.04467419509702195,
-  "SOXSUSDT": 0.038520672198103074,
-  "SQQQUSDT": 0.08559568082824072,
-  "TQQQUSDT": 0.08836224276078739,
+  "SOXLUSDT": 0.05358710916408215,
+  "SOXSUSDT": 0.051857883375600704,
+  "SQQQUSDT": 0.11523191524328164,
+  "TQQQUSDT": 0.11895635819462885,
   "XAGUSDT": -0.12008060399082429,
   "XAUUSDT": -0.23140452794522492,
   "XPDUSDT": -0.13908024328387844,
-  "ZHIPUUSDT": 0.07138491074690458,
+  "ZHIPUUSDT": 0.0961008768811916,
   "ZHONGJIUSDT": -0.060016245948080846
  },
  "quota_zero_o_base": 0.20253164556962025,
- "salvata_utc": "2026-12-28 13:42:01"
+ "salvata_utc": "2026-12-28 13:45:22"
 }

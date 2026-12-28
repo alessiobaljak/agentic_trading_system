@@ -110,3 +110,14 @@ def test_risultati_solo_con_una_settimana_chiusa(tmp_path):
     ft.risultati(Finta(), dopo, **kw)
     assert rap.exists() and len((trials / "duecentonovantunesima.csv").read_text().splitlines()) == 2
     assert json.loads((tmp_path / "dati_settimane" / "2026-12-28.json").read_text())["chiusi"] == []
+
+
+def test_i_dividendi_restano_fuori_dal_segnale():
+    """28 dicembre 2026: Binance paga il dividendo come un secondo funding nella stessa ora di uno normale."""
+    import pandas as pd
+
+    from research.programma7 import duecentonovantunesima as d
+    f = pd.DataFrame({"ts": [0, 3_600_000, 3_600_005, 28_800_000], "tasso": [0.0, -0.0017, 0.0001, 0.0002]})
+    assert d.senza_dividendi(f)["tasso"].tolist() == [0.0, 0.0001, 0.0002]
+    solo = pd.DataFrame({"ts": [0, 28_800_000], "tasso": [-0.01, 0.0]})          # un pagamento grande ma da solo e' premio vero: resta
+    assert len(d.senza_dividendi(solo)) == 2
