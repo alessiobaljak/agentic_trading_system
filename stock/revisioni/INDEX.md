@@ -1,5 +1,5 @@
 # Indice della memoria del revisore per le azioni (massimo 40 righe)
-Aggiornato: 2026-12-26. Leggere all'inizio di ogni revisione per l'area azioni questo file e `KNOWN_PITFALLS.md`; il resto solo se serve.
+Aggiornato: 2026-12-26. Leggere all'inizio di ogni revisione per l'area azioni questo file e `KNOWN_PITFALLS.md`; il resto solo se serve. **Confronto settimanale conto finto/tavolino/ricerca** (primo: 28/12, INCONCLUSIVE, conto ricostruito al centesimo): `2026-12-28-confronto-settimanale.md`, codice in `confronto_20261228/`.
 La memoria delle crypto (`audits/`) si può leggere per imparare, non si aggiorna da qui.
 
 ## Stato delle revisioni
