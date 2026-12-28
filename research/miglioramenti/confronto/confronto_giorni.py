@@ -4,6 +4,8 @@ Il proprietario, 25 dicembre 2026: «preferisco avere più dati da confrontare»
 primo giorno con tutte le strategie accese. I valori vengono da `docs/state.md` salvato poco dopo la mezzanotte (la storia di git): si tengono in `equity.csv`, che si allunga e non si riscrive,
 così una copia corta della storia non perde i giorni vecchi. Il mercato è la media semplice delle 100 monete più scambiate, da mezzanotte a mezzanotte UTC (candele di Gate.io, perché da
 qui Binance non risponde), con il Bitcoin accanto. Solo numeri da guardare: nessuna scelta, nessuna soglia.
+Dal 28 dicembre 2026, in una tabella a parte (`equity_mercato.csv`), i conti paper da 1.000 USDT sui dati del mercato vero (`bot/portafoglio/paper_come_demo.py`): partiti
+insieme la mattina del 28, sono il confronto alla pari fra le strategie; il loro primo giorno va dalle 08:10 UTC alla mezzanotte.
 Uso: python3 -m research.miglioramenti.confronto.confronto_giorni"""
 from __future__ import annotations
 
@@ -22,6 +24,8 @@ QUI = Path(__file__).resolve().parent
 RADICE = QUI.parents[2]
 EQUITY, MERCATO, USCITA = QUI / "equity.csv", QUI / "mercato.csv", QUI / "CONFRONTO.md"
 PRIMO = pd.Timestamp("2026-12-21")
+EQUITY_MERCATO, PRIMO_MERCATO = QUI / "equity_mercato.csv", pd.Timestamp("2026-12-28")
+SEZIONE_MERCATO = "## Conti paper come il demo, con i dati del mercato vero"
 FINESTRA_S = 3 * 3600                          # lo stato più vicino alla mezzanotte, entro tre ore dopo
 SEZIONI = [("F5", "## Paper F5 "), ("G1", "## Paper G1 "), ("G11", "## Paper G11 "), ("G1 neutra", "## Paper G1N "), ("Eventi", "## Paper N3 ed E4"),
            ("Demo 1 (G1)", "## G1 sul conto demo"), ("Demo 2 (F5 tendenza, tetto 50%)", "## F5 con la tendenza e il tetto al 50% sul secondo conto demo")]
@@ -48,21 +52,35 @@ def leggi_stato(testo: str) -> dict:
     return out
 
 
-def aggiorna_equity() -> pd.DataFrame:
-    prima = pd.read_csv(EQUITY, index_col=0, parse_dates=True) if EQUITY.exists() else pd.DataFrame()
-    log = subprocess.run(["git", "log", f"--since={PRIMO:%Y-%m-%d} 00:00 +0000", "--format=%h %ct", "--", "docs/state.md"], capture_output=True, text=True, cwd=RADICE).stdout.split("\n")
+def leggi_mercato(testo: str) -> dict:
+    """I conti paper sui dati del mercato vero (e i due gemelli sul demo) da un `docs/state.md`: {nome: valore}."""
+    out, dentro = {}, False
+    for r in testo.split("\n"):
+        if r.startswith("## "):
+            dentro = r.startswith(SEZIONE_MERCATO)
+        m = re.match(r"- (.+?): .*?equity ([\d,]+\.\d+) \(", r) if dentro else None
+        if m:
+            out[m[1]] = float(m[2].replace(",", ""))
+    return out
+
+
+def aggiorna_equity(file: Path = None, primo: pd.Timestamp = PRIMO, leggi=leggi_stato, colonne: list = None) -> pd.DataFrame:
+    file = file or EQUITY
+    prima = pd.read_csv(file, index_col=0, parse_dates=True) if file.exists() else pd.DataFrame()
+    log = subprocess.run(["git", "log", f"--since={primo:%Y-%m-%d} 00:00 +0000", "--format=%h %ct", "--", "docs/state.md"], capture_output=True, text=True, cwd=RADICE).stdout.split("\n")
     commit = sorted((int(t), h) for h, t in (x.split() for x in log if x))
     nuove = {}
-    for g in pd.date_range(PRIMO, pd.Timestamp.now("UTC").tz_localize(None).normalize()):
+    for g in pd.date_range(primo, pd.Timestamp.now("UTC").tz_localize(None).normalize()):
         if g in prima.index:
             continue
         a = int(g.timestamp())
         c = next((h for t, h in commit if a + 600 <= t <= a + FINESTRA_S), None)      # dopo le 00:10: i paper del lunedì sono partiti
         if c:
-            nuove[g] = leggi_stato(subprocess.run(["git", "show", f"{c}:docs/state.md"], capture_output=True, text=True, cwd=RADICE).stdout)
+            nuove[g] = leggi(subprocess.run(["git", "show", f"{c}:docs/state.md"], capture_output=True, text=True, cwd=RADICE).stdout)
     tab = pd.concat([prima, pd.DataFrame.from_dict(nuove, orient="index")]).sort_index()
-    tab = tab[[c for c in ORDINE if c in tab]]
-    tab.to_csv(EQUITY, float_format="%.2f", index_label="mezzanotte")
+    tab = tab[[c for c in ORDINE if c in tab]] if colonne is None else tab
+    if len(tab):
+        tab.to_csv(file, float_format="%.2f", index_label="mezzanotte")
     return tab
 
 
@@ -95,6 +113,12 @@ def aggiorna_mercato() -> pd.DataFrame:
     return tab
 
 
+def aggiorna_mercato_vero() -> pd.DataFrame:
+    """I conti nuovi: le mezzanotti dal 29 dicembre, con davanti la partenza (1.000 USDT ciascuno, la mattina del 28)."""
+    t = aggiorna_equity(EQUITY_MERCATO, PRIMO_MERCATO + pd.Timedelta(days=1), leggi_mercato, [])
+    return pd.concat([pd.DataFrame(1000.0, index=[PRIMO_MERCATO], columns=t.columns), t]) if len(t) else t
+
+
 def tabelle(eq: pd.DataFrame, me: pd.DataFrame) -> tuple:
     """(rendimenti per giorno, riassunto). Il giorno g va dalla sua mezzanotte alla successiva; servono tutti e due i valori."""
     r = (eq.shift(-1) / eq - 1)[(eq.index.to_series().shift(-1) - eq.index.to_series()) == pd.Timedelta(days=1)]
@@ -119,6 +143,15 @@ def main() -> int:
     L += [f"| {k} | {p(x['totale'])} | {int(x['giorni in guadagno'])} su {len(r)} | {p(x['mercato che sale'])} | {p(x['mercato che scende'])} | {p(x['giorno peggiore'])} | {p(x['giorno migliore'])} |" for k, x in s.iterrows()]
     L += ["", "## Giorno per giorno", "", "| giorno | Bitcoin | media 100 | in salita | " + " | ".join(r.columns) + " |", "|---" * (4 + len(r.columns)) + "|"]
     L += [f"| {g:%d/%m} | {p(m.loc[g, 'Bitcoin'])} | {p(m.loc[g, 'media'])} | {int(m.loc[g, 'in_salita'])} su {int(m.loc[g, 'monete'])} | " + " | ".join(p(v) for v in x) + " |" for g, x in r.iterrows()]
+    nuovi = aggiorna_mercato_vero()
+    if len(nuovi) > 1:
+        r2, s2, su2 = tabelle(nuovi, me)
+        m2 = me.loc[r2.index]
+        L += ["", "## I conti paper sui dati del mercato vero (1.000 USDT, partiti insieme la mattina del 28 dicembre)", "",
+              f"{len(r2)} giorni, dal {r2.index[0]:%d/%m} (dalle 08:10 UTC) al {r2.index[-1]:%d/%m}: il mercato è salito in {su2} e sceso in {len(r2) - su2}. Bitcoin {p(comp(m2['Bitcoin']))}, "
+              f"media di 100 monete {p(comp(m2['media']))}. I «gemelli» usano i dati del demo e sono partiti la notte prima: servono solo a misurare la copia.", "",
+              "| strategia | totale | giorni in guadagno | ultimo giorno | giorno peggiore | giorno migliore |", "|---|---|---|---|---|---|"]
+        L += [f"| {k} | {p(x['totale'])} | {int(x['giorni in guadagno'])} su {len(r2)} | {p(r2[k].iloc[-1])} | {p(x['giorno peggiore'])} | {p(x['giorno migliore'])} |" for k, x in s2.iterrows()]
     USCITA.write_text("\n".join(L) + "\n")
     print("\n".join(L[2:]))
     return 0
