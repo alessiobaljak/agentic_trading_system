@@ -6,7 +6,7 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
 ## 28 dicembre 2026, 07:20 UTC: il primo lunedì di confronto
 * **Aspetta il proprietario** (una risposta sola): passare i conti paper come il demo ai dati del mercato vero, con due gemelli sui dati del demo (backlog P69), e un riavvio che accende anche le tre strategie nuove già approvate (`reviews/reports/2026-12-27-paper-rete.md`).
 * Settimana 21-27 dicembre: F5 −5,0%, F5 con la tendenza e il tetto al 50% −5,0%, G1 −3,6%; demo 1 −2,3%, demo 2 −3,5% (`research/miglioramenti/confronto/CONFRONTO.md`). Riconciliazione `gate2/reports/2026-12-28.md`, allocazione `allocazione/reports/2026-12-28.md`: F5 resta in testa, nessuna azione.
-* **Da fare**: `folla_avanti` quando l'archivio ha la domenica 27; prova 291 (decisione alle 13:41 UTC); fedeltà dei conti paper come il demo dai giorni chiusi dopo il 28.
+* **Da fare**: `folla_avanti` e `ombra_fatti_gravi` martedì 29, quando l'archivio ha la domenica 27 (il secondo salva i pesi del lunedì, da fare entro la settimana); prova 291 (decisione alle 13:41 UTC); fedeltà dei conti paper come il demo dai giorni chiusi dopo il 28.
 
 ## 27 dicembre 2026, 10:00 UTC: una strategia nuova passa la revisione (prova 305)
 * **Ordini d'acquisto in attesa molto sotto il prezzo**: PASS tecnico da sola (8 scarti, 4 ore) e accanto a F5 (5 scarti, 24 ore, 80/20). **In ombra dal 28 dicembre**: ogni mattina `python3 -m research.programma7.ombra_305` (circa tre giorni di ritardo), numeri in `research/programma7/OMBRA_305_NUMERI.md`, nel riepilogo
