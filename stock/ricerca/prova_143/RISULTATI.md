@@ -134,3 +134,6 @@ V5 aggiunge circa 4.5 punti l'anno.
 
 ## Letture delle regole che ho scelto
 Tutte in `AMBIGUITA.md` (punti 1-20).
+
+## Correzione del 28/12/2026 (trovata dalla prova 210)
+`scambi.csv` ha tre valori sbagliati: il rapporto finale di CBS 2017 è 5,6796 (5,7466 era il tetto) e lo sconto di Lockheed 2016 ed Ecolab 2020 è 10%, non 7%. I conti qui sopra non sono stati rifatti: CBS pesa circa l'1% di quella offerta, gli sconti scritti servono solo al filtro d'ingresso (già superato). La prova resta «non passa». La 210 usa i valori giusti.

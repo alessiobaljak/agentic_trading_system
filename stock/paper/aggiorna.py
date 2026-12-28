@@ -1955,4 +1955,9 @@ if __name__ == "__main__":
         notte_t5.main()
     except Exception as e:                                # noqa: BLE001
         print("notte con il modello NON aggiornata:", type(e).__name__, str(e)[:300])
+    try:                                                  # la sentinella delle offerte con la precedenza sotto 100 azioni (prova 210): se non risponde il paper va avanti
+        from stock.paper import offerte
+        offerte.main()
+    except Exception as e:                                # noqa: BLE001
+        print("offerte: non lette in questo giro:", type(e).__name__)
     sys.exit(0)
