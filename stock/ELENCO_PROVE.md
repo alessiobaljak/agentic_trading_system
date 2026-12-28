@@ -223,6 +223,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 203 | Ogni gennaio le strategie andate meglio fino a quel giorno, messe insieme | no | E (2,9% contro 17,1% l'anno nel 2019-2024: rischiano poco e rendono poco, e alzarle con il debito costa troppo) | non aperto |
 | 204 | Titoli di Stato oppure oro sopra lo SPY, scelti da come si muovono con la borsa | no | E (9,6% contro 10,6% l'anno nel 2006-2024: il costo del debito mangia il guadagno) | non aperto |
 | 205 | Misura: nel demo la leva col debito o con un fondo già a leva (SSO) | no | misura (il fondo a leva costa meno: da 2 a 3,6 punti l'anno in più nel 2016-2024) | già visto (da 0,7 a 1 punto in più) |
+| 206 | Comprare le azioni uscite dagli indici S&P e tenerle un anno | no | E (12,1% contro 14,7% l'anno, con una discesa quasi doppia) | non aperto |
+| 207 | Comprare le società appena uscite dal fallimento | no | E (troppo pochi casi: 20 in nove anni, nessun rendimento calcolato) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

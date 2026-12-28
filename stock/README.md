@@ -69,3 +69,5 @@ confronto, e la serie differenza con lo sconto per le versioni provate. È la le
   (80 giorni fra il 2016 e il 2026 in cui Alpaca corregge uno scorporo nel verso sbagliato e inventa un crollo o un balzo).
 * **Dal 26 dicembre 2026, per le prove nuove con bilanci, moduli o eventi di società**: la società di una serie di prezzi si prende da `ricerca/legame.py` (`attacca()`), mai
   dal simbolo; i numeri dei bilanci al loro giorno sono in `ricerca/dati/conti/` (`ricerca/scarica_conti.py`). Chi usa le aste conta anche 0,0043 $ per azione per lato (misura 193).
+* **Dal 28 dicembre 2026**: le barre giornaliere di Alpaca **a volume zero** si buttano prima di ogni conto: ripetono l'ultimo prezzo di titoli sospesi o usciti dalla borsa, a volte per mesi,
+  e poi riprendono con un'altra società (83.383 barre su 9 milioni nei file della 176). Per un titolo che non c'è più si indica sempre la data (`asof`).

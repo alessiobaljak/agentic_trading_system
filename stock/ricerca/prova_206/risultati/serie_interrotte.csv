@@ -1,0 +1,36 @@
+E,simbolo,nome,indice,ultima_barra,sedute_dopo_E,vuoto_poi_riprende,ultimo_prezzo
+2018-03-19,AVP,Avon Products,400,2020-01-03,452,False,5.6
+2018-03-19,DF,Dean Foods,400,2019-11-11,416,False,0.8
+2019-09-23,MDR,McDermott International,400,2020-01-17,81,False,0.7
+2019-09-23,MIK,The Michaels Companies,400,2021-04-14,392,False,21.97
+2019-09-23,MNK,Mallinckrodt,400,2020-10-09,265,True,0.75
+2019-09-23,QEP,QEP Resources,400,2021-03-16,372,False,4.08
+2019-09-23,VAL,Valaris Limited,400,2020-08-14,226,True,0.33
+2020-06-22,TLRD,Tailored Brands,600,2020-07-31,28,False,0.3
+2020-06-30,BGG,Briggs & Stratton,600,2020-07-17,12,False,0.78
+2020-09-21,CLI,Mack-Cali Realty,400,2021-12-09,308,False,18.35
+2021-03-22,EXTN,Exterran Corporation,600,2022-10-12,394,False,4.58
+2021-04-20,UFS,Domtar,400,2021-11-29,155,False,55.49
+2021-06-04,LCI,"Lannett Company, Inc.",600,2023-04-19,471,False,0.69
+2021-11-05,IVC,Invacare Corporation,600,2023-01-31,309,False,0.66
+2022-03-02,TRHC,Tabula Rasa HealthCare,600,2023-11-02,421,False,10.5
+2022-04-06,FRGI,Fiesta Restaurant Group,600,2023-10-27,392,False,8.49
+2022-06-21,GHL,Greenhill & Co.,600,2023-11-30,364,False,14.99
+2022-07-05,LYLT,Loyalty Ventures,600,2023-03-20,178,False,0.22
+2022-07-26,SIX,Six Flags,400,2024-07-01,485,False,32.0
+2022-12-19,NUVA,NuVasive,400,2023-08-31,175,False,39.75
+2022-12-19,CONN,Conn's,600,2024-08-05,407,False,0.1
+2022-12-19,DBD,Diebold Nixdorf,600,2023-05-26,109,True,0.25
+2022-12-19,LL,LL Flooring,600,2024-08-09,411,False,0.84
+2022-12-19,TUP,Tupperware Brands,600,2024-09-16,436,False,0.51
+2023-03-20,BBBY,Bed Bath & Beyond,600,2023-05-02,30,False,0.08
+2023-03-20,HT,Hersha Hospitality Trust,600,2023-11-27,174,False,9.99
+2023-04-05,PACW,PacWest Bancorp,400,2023-11-30,165,False,7.54
+2023-06-19,BIG,Big Lots,600,2024-09-06,306,False,0.5
+2023-06-19,EGRX,"Eagle Pharmaceuticals, Inc.",600,2024-10-02,324,False,2.14
+2023-06-20,DISH,Dish Network,500,2023-12-29,134,False,5.77
+2023-09-18,AAN,"Aaron's, Inc.",600,2024-10-03,263,False,10.09
+2023-09-18,CPSI,Computer Programs and Systems,600,2024-03-01,114,False,9.19
+2023-10-03,EBIX,Ebix,600,2023-12-27,59,False,1.16
+2023-10-03,HA,Hawaiian Holdings,600,2024-09-17,240,False,18.0
+2023-11-07,ENV,Envestnet,400,2024-11-22,263,False,63.14

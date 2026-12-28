@@ -5,6 +5,8 @@ Una riga per cosa, con il peso e dove è stata trovata. Quando si chiude, si tog
 ## Codice degli ordini (un solo gruppo di correzioni, poi live-path-reviewer, poi l'ok del proprietario)
 | Peso | Dove | Cosa | Trovato in |
 |---|---|---|---|
+| Basso | barre a volume zero di Alpaca nelle prove a eventi già fatte (190 bis, 195, 196 e vicine): non passate, non si rifanno; la notte fra azioni è controllata (0-4 posizioni toccate) |
+| Basso | `ricerca/rettifiche_sbagliate.csv`: manca lo scorporo di LGND (OABI, novembre 2022: crollo finto del 14%) e FF è resa neutra alla data sbagliata (trovati dalla 206). Correggere e controllare che la 13 e la 176 non cambino |
 | Basso | `demo2/macchina/avvia.py`, `--prova` | con Yahoo o la Cboe fermi da molti giorni dice ancora «tutto a posto», con una nota: limitarla a un giorno di ritardo | `revisioni/2026-12-23-demo2-macchina.md` |
 | Medio | **venduti difficili da prestare** (revisore della 197): il paper salva dal 28/12 i non prestabili del pomeriggio, ma non il costo del prestito, che Alpaca non pubblica gratis. Senza costo vero il 3% resta un'ipotesi; con il 24-29% il vantaggio del 2025-2026 sparisce |
 | Basso | `prova_176/completo.py` tiene due simboli per 34 società (FI/FISV, BK/BNY): tolti a valle in `conto_finale.pulita()`; le prove 176, 180, 189 e 192 usano ancora `prudente()` (differenza sotto 0,3 punti l'anno) |
