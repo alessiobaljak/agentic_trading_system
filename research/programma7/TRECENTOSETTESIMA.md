@@ -42,3 +42,11 @@ famiglie, t robusto e settimane efficaci), ogni anno positivo (2023 dal 28 giugn
 
 ## Consegna
 `programma7/trecentosettesima.py`, `RISULTATI_TRECENTOSETTESIMA.md`, `risultati_trecentosettesima/`, varianti in `trials/` con `prove.registra`.
+
+## Chiuso prima del calcolo (28 dicembre 2026; verifica in `verifica_trecentosettesima.md`, nessun rendimento guardato)
+* **Cancello 0 passato**: dopo i fondi A 159 operazioni (37 nel 2023, 122 nel 2024), B 103 (21 e 82); prima dei fondi A 395, B 271.
+* **Segnale** con la chiusura della candela delle 14:00 di New York, **entrata** all'apertura delle 15:00: l'ordine parte dopo aver visto il prezzo.
+* Il riferimento è l'ultima **seduta intera** alle 16:00 (dopo feste, fine settimana e mezze giornate).
+* Confronto con prima dei fondi: media lorda per operazione, per ogni variante. Se è negativa la variante cade comunque sul netto.
+* La taglia dei fondi non si misura in questa prova («non misurata», fuori dal verdetto).
+* Serie giornaliera dal 28 giugno 2023 al 31 dicembre 2024 con zero nei giorni senza operazioni; settimane composte lunedì-domenica fino al 29 dicembre 2024; A e B insieme nel conto delle prove; F5 = la serie base della prova 24, stesse settimane.
