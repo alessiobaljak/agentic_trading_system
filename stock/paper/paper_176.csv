@@ -1,2 +1,3 @@
 data,linea,tipo,quota,lordo,costi,rendimento_netto,valore
 2026-12-24,176-notte,partenza,lunghi=25|corti=25,,,,100.000000
+2026-12-28,176-notte,giorno,lunghi=25|corti=25,0.00840367,0.00000000,0.00840367,100.840367
