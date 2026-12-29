@@ -14,6 +14,7 @@ stock/paper/aggiorna.py
 stock/paper/modelli/v2_2026.joblib
 stock/paper/modelli/v2_2027.joblib
 stock/paper/notte_t5.py
+stock/paper/ordine.py
 stock/ricerca/__init__.py
 stock/ricerca/aste.py
 stock/ricerca/chiuso_g1.py

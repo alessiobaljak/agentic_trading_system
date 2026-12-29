@@ -7,6 +7,7 @@ stock/demo2/macchina/controllo.py
 stock/demo2_dashboard.py
 stock/paper/__init__.py
 stock/paper/aggiorna.py
+stock/paper/ordine.py
 stock/ricerca/__init__.py
 stock/ricerca/chiuso_g1.py
 stock/ricerca/contanti.py

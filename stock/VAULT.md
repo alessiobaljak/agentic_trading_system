@@ -7,6 +7,9 @@
 3. solo se passa vede per la prima volta il **2025-2026**, con lo stesso codice e il criterio scritto prima;
 4. solo se passa anche quello va nel **paper**. L'ordine non si salta, nemmeno per una «misura»: nel dubbio si chiede al proprietario.
 
+«Passa» vuol dire **tutte e due** le cose: la lettura scritta prima (criterio del proprietario più le due probabilità) e l'esame della sezione 4, punto 4 (probabilità 0,80, ogni anno positivo, t robusto da 3). Se passa la prima e non il
+secondo, il 2025-2026 **non si apre**: si chiede al proprietario. (Dal 23 al 29 dicembre l'esame si riportava solo accanto: più morbido della regola comune. Nessuna prova dalla 212 è stata aperta così.)
+
 Controlli nel codice: `ricerca/vault.py` (l'apertura), `paper/ordine.py` (il paper rifiuta una linea nuova senza il 2025-2026 passato), `test_regola_di_pietra.py`, `tests/test_prove_indipendenti.py` (le regole dalla 212).
 
 **Com'era fino al 29 dicembre 2026, detto onestamente**: gli incarichi della sessione allo scout e ai ricercatori contenevano lezioni e risultati di altre prove (l'ultimo il 28 dicembre, prove 206-209); la 210 è nata
