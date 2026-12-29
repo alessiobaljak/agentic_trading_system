@@ -83,7 +83,7 @@ def segna_apertura(prova: int, motivo: str, revisione: str | None = None, decisi
         if prova >= PRIMA_CON_LETTURA and lettura_fallita(prova) and not (decisione or "").strip():
             raise PeriodoChiuso(f"la prova {prova} non passa la sua lettura (stock/REGISTRO.md): il PASS del revisore vale solo sui numeri")
         if prova >= PRIMA_CON_ESAME and not esame_passato(prova) and not (decisione or "").strip():
-            raise PeriodoChiuso(f"nel registro la prova {prova} non ha «esame intero: passa» (REGOLE_COMUNI.md, sezione 4): si chiede al proprietario")
+            raise PeriodoChiuso(f"nel registro la prova {prova} non ha «esame intero: passa» (REGOLE_COMUNI.md, sezione 4): ogni anno in guadagno per forza, t robusto da 3, probabilità 0,80")
     dati = json.loads(APERTURE.read_text(encoding="utf-8")) if APERTURE.exists() else {}
     if str(prova) in dati:
         raise PeriodoChiuso(f"la prova {prova} è già stata aperta")

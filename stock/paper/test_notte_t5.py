@@ -48,16 +48,6 @@ def test_file_per_la_pagina():
     r = N.righe(_finte(.02, .01, "176-notte")); p = N.pagina(r); assert list(p.tipo) == ["partenza", "giorno"] and p.data.iloc[1] == "2026-12-28" and abs(float(p.valore.iloc[1]) - 101.5) < 1e-6 and list(N.pagina(pd.DataFrame(columns=["linea", "chiusura"])).tipo) == ["partenza"]
 
 
-def test_dieci_per_lato_uguale_alla_ricerca():
-    from stock.ricerca.prova_197 import prova as P
-    r = np.random.default_rng(5); W = pd.DataFrame({"g": pd.Timestamp("2026-12-24"), "sim": [f"S{i}" for i in range(300)], "V2": r.normal(0, .001, 300), "P1": r.uniform(5, 400, 300), "giu": r.uniform(-.1, .1, 300)})
-    for l, netta in N.DIECI.items(): a, b = N.dieci(W, netta), P.scegli(W, 10, netta); assert dict(zip(a.sim, a.lato)) == dict(zip(b.sim, b.lato)) and len(a) == 20
-
-
-def test_spese_anche_sulle_linee_di_misura():
-    f = pd.concat([_finte(.02, .01, "176-notte"), _finte(.03, .01, "197-dieci")]); r = N.righe(f).set_index("linea").netto; assert np.isclose(r["197-dieci-spese"], .02 - 2e-4 - 2 * .0043 / 43) and "197-dieci-netta-spese" not in r
-
-
 def test_foto_dei_prestabili(monkeypatch, tmp_path):
     from datetime import datetime
     import requests
@@ -70,14 +60,9 @@ def test_foto_dei_prestabili(monkeypatch, tmp_path):
     assert N.fotografa(datetime(2026, 12, 26, 14, 45)) == 0 and N.fotografa(datetime(2026, 12, 28, 9, 0)) == 0          # sabato e mattina: niente
 
 
-def test_linea_senza_commissioni_entra_alle_quotazioni():
-    f = pd.DataFrame([dict(g=pd.Timestamp("2026-12-28"), dopo=pd.Timestamp("2026-12-29"), linea="197-dieci", sim=f"A{i}", lato=l, y=.01, ch=100.0, r=l * .01 - 1e-5, nspy=.001) for i, l in enumerate((1, -1))])
-    r, d = N.gratis(f, lambda s, g: (99.9, 100.1)); r = r.iloc[0]; assert np.isclose(r.lunghi, 101 / 100.1 - 1 - 1e-5) and np.isclose(r.corti, -(101 / 99.9 - 1) - 1e-5) and r.senza_prezzo == 0          # chi compra paga la lettera, chi vende prende il denaro
-    r, d = N.gratis(f, lambda s, g: (np.nan, np.nan)); assert r.senza_prezzo.iloc[0] == 2 and np.isclose(d.entrata.tolist(), [100.03, 99.97]).all()
-    assert N.gratis(f.assign(linea="176-notte"))[0].empty
-
-
-def test_linea_dei_soli_comprati_e_meta_del_conto():
-    f = pd.DataFrame([dict(g=pd.Timestamp("2026-12-28"), dopo=pd.Timestamp("2026-12-29"), linea="197-dieci", sim=f"A{i}", lato=l, y=.01, ch=100.0, r=l * .01 - 1e-5, nspy=.001) for i, l in enumerate((1, -1))])
-    r, _ = N.gratis(f, lambda s, g: (99.9, 100.1)); r = r.set_index("linea"); a, b = r.loc["197-dieci-gratis"], r.loc["208-soli-comprati"]
-    assert len(r) == 2 and np.isclose(b.netto, .5 * a.lunghi) and b.lunghi == a.lunghi and b.titoli == 1 and pd.isna(b.corti)
+def test_le_linee_tolte_non_tornano():
+    """197 e 208: tolte dal proprietario il 29/12/2026 (stock/VAULT.md)."""
+    import pytest
+    r = N.righe(pd.concat([_finte(.02, .01, "176-notte"), _finte(.02, .01), _finte(.0, .0, "176-T5-medie")])); assert set(r.linea) == {"176-notte", "176-notte-1pb", "176-notte-spese", "175-T5", "176-T5-medie", "175-176-meta"}
+    for l in ("197-dieci", "197-dieci-gratis", "208-soli-comprati"):
+        with pytest.raises(N.ordine.FuoriOrdine): N.ordine.controlla([l])

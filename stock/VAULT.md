@@ -7,14 +7,15 @@
 3. solo se passa vede per la prima volta il **2025-2026**, con lo stesso codice e il criterio scritto prima;
 4. solo se passa anche quello va nel **paper**. L'ordine non si salta, nemmeno per una «misura»: nel dubbio si chiede al proprietario.
 
-«Passa» vuol dire **tutte e due** le cose: la lettura scritta prima (criterio del proprietario più le due probabilità) e l'esame della sezione 4, punto 4 (probabilità 0,80, ogni anno positivo, t robusto da 3). Se passa la prima e non il
-secondo, il 2025-2026 **non si apre**: si chiede al proprietario. (Dal 23 al 29 dicembre l'esame si riportava solo accanto: più morbido della regola comune. Nessuna prova dalla 212 è stata aperta così.)
+«Passa» vuol dire **tutte e due** le cose: la lettura scritta prima (criterio del proprietario più le due probabilità) e l'esame della sezione 4, punto 4 (probabilità 0,80, ogni anno positivo, t robusto da 3). **Ogni anno in
+guadagno per forza** (il proprietario, 29 dicembre 2026: «ogni anno in guadagno per forza»): ogni anno del 2016-2024 rende più degli interessi sui contanti (il guadagno si misura al netto degli interessi,
+sua decisione del 15 dicembre). Basta un anno in perdita e la prova è bocciata: il 2025-2026 **non si apre** e non si chiedono eccezioni. (Dal 23 al 29 dicembre l'esame si riportava solo accanto: più morbido della regola comune. Nessuna prova dalla 212 è stata aperta così.)
 
 Controlli nel codice: `ricerca/vault.py` (l'apertura), `paper/ordine.py` (il paper rifiuta una linea nuova senza il 2025-2026 passato), `test_regola_di_pietra.py`, `tests/test_prove_indipendenti.py` (le regole dalla 212).
 
 **Com'era fino al 29 dicembre 2026, detto onestamente**: gli incarichi della sessione allo scout e ai ricercatori contenevano lezioni e risultati di altre prove (l'ultimo il 28 dicembre, prove 206-209); la 210 è nata
 guardando i risultati della 143; sul 2025-2026 il 17 dicembre si è aperto per tutte le prove fino alla 85, anche bocciate; dal 26 al 28 dicembre sono entrate nel paper, come «misure», le linee 197 e 208, che non avevano
-fatto questo percorso. Le strategie già nel paper restano finché il proprietario non decide.
+fatto questo percorso: il proprietario le ha fatte togliere il 29 dicembre («Si rimuovile»). Le altre strategie già nel paper restano finché il proprietario non decide.
 
 Come per le crypto (`research/VAULT.md`) e come ha deciso il proprietario per le azioni l'11 dicembre 2026 («ogni nuova idea deve vedere
 solo i propri dati chiusi»):
@@ -44,7 +45,7 @@ Il proprietario il 21 dicembre ha detto l'obiettivo: rendere più dello SPY. Qui
 2. backtest-auditor scrive PASS (`vault.segna_apertura` lo controlla nel codice), oppure il proprietario chiede l'apertura con parole sue;
 3. si apre una volta, con la lettura scritta prima in `ricerca/CHIUSO_TUTTE.md`;
 4. va nel paper solo se anche nel 2025-2026 rende più dello SPY con una discesa non superiore. Lo Sharpe più alto da solo non basta più.
-L'esame intero (anni, t, probabilità con lo sconto) si riporta sempre accanto: dice quanto è probabile che sia fortuna. Le strategie già in paper e in demo
+L'esame intero (anni, t, probabilità con lo sconto) si riportava accanto; **dal 29 dicembre è obbligatorio** (sopra, la regola di pietra). Le strategie già in paper e in demo
 restano dove sono: si spengono solo con l'ok del proprietario.
 
 **28 dicembre 2026**: dalla prova 210 il codice (`ricerca/vault.py`) rifiuta l'apertura anche con il PASS del revisore se nel registro la prova «non passa» la sua lettura; serve la decisione del proprietario.

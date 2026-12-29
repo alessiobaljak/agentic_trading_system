@@ -3,6 +3,7 @@
 Ogni sera di borsa: decisione con i prezzi fino alle 15:45 di New York (12:45 nelle sedute corte), 25 titoli comprati e 25 venduti allo scoperto all'asta di chiusura, tutto chiuso
 all'asta d'apertura della seduta dopo. Prezzi: aste ufficiali di Alpaca. Fattore di dividendi e frazionamenti: chiusura aggiustata / non aggiustata.
 Linee: **176-notte** (la principale: modello V2 su tutti i 1.500, 25 per lato) e 176-notte-1pb (la stessa con 0,01% di scarto per lato); di controllo 175-T5 (i 500 piu' scambiati), 176-T5-medie (dal 501 al 1.500), 175-176-meta. Rendimenti oltre gli interessi a leva 1; accanto la notte dello SPY.
+Le linee 197 (10 per lato) e 208 (soli comprati) sono state tolte dal proprietario il 29/12/2026: non avevano seguito la regola di pietra (stock/VAULT.md); le loro due notti restano in notte_t5.csv e notte_gratis.csv.
 Corti: solo titoli facili da prendere in prestito quel giorno (elenco di Alpaca, salvato in non_prestabili.csv), mai sotto -7% dalla chiusura di ieri.
 Modelli: modelli/v2_<anno>.joblib e t5_<anno>.joblib, allenati dal 2016 alla fine dell'anno prima; per l'anno nuovo vanno rifatti (prova_176.insieme anni <anno>, prova_176.prova modelli <anno>), mai dentro l'anno.
 Uso: python3 -m stock.paper.notte_t5            (aggiunge solo le notti concluse, dopo INIZIO)
@@ -28,7 +29,7 @@ INIZIO = pd.Timestamp("2026-12-24")                      # prima chiusura decisa
 N, SEDUTE, SEDUTE_P1 = 25, 285, 32
 F_PAGINA = QUI / "paper_176.csv"                       # la linea principale nella forma di paper_60_61.csv, per la dashboard (dashboard/strumenti/azioni_dati.py)
 F_NOTTI, F_TITOLI, F_UNI, F_PRE = QUI / "notte_t5.csv", QUI / "notte_t5_titoli.csv", QUI / "universo_1500.csv", QUI / "non_prestabili.csv"
-F_SERA, F_GRATIS = QUI / "non_prestabili_sera.csv", QUI / "notte_gratis.csv"
+F_SERA = QUI / "non_prestabili_sera.csv"
 GRUPPI = {"175-T5": "grandi", "176-T5-medie": "medie"}
 
 
@@ -160,21 +161,11 @@ def decidi(notti, adesso, salva=True, tavola=None):
         sera = {g: della_sera(g) for g in ultime}; Z.loc[[k in (no if sera[g] is None else sera[g]) for g, k in zip(Z.g, Z.sim)], "giu"] = -1.0; tutti.append(Z.assign(gruppo=gruppo)); out.append(Q.posizioni(Z, Z.T5, N).assign(linea=linea, previsione=lambda x: x.T5))
     W = pd.concat(tutti, ignore_index=True)
     if tavola is not None: tavola.append(W)
-    out.append(Q.posizioni(W, W.V2, N).assign(linea="176-notte", previsione=lambda x: x.V2)); out += [dieci(W, netta).assign(linea=l, previsione=lambda x: x.V2) for l, netta in DIECI.items()]; f = pd.concat(out, ignore_index=True)
+    out.append(Q.posizioni(W, W.V2, N).assign(linea="176-notte", previsione=lambda x: x.V2)); f = pd.concat(out, ignore_index=True)
     f["r"] = f.lato * f.y.fillna(0) - Q.SEC - np.where(f.lato < 0, Q.PRESTITO / 360 * f.giorni, 0); f["dopo"] = f.g.map(dopo); return f
 
 
 COMMISSIONE = .0043        # dollari per azione per lato: 0,0040 di commissione piu' le piccole tasse per azione
-DIECI = {"197-dieci": False, "197-dieci-netta": True}      # solo misura in avanti (LETTURA_NOTTE.md): 10 per lato invece di 25; «netta» toglie la commissione dal punteggio. Uguale a prova_197/prova.py (test)
-
-
-def dieci(W, netta, n=10, fetta=1500):
-    z = W[(W.P1 * 1.01 <= fetta) & W.V2.notna()]
-    if not netta: return Q.posizioni(z, z.V2, n)
-    z = z[z.groupby("g").V2.transform("size") >= 2 * n + 20]; c = 2 * COMMISSIONE / z.P1; k = (z.V2 - c).groupby(z.g).rank(ascending=False, method="first"); v = (z.V2 + c).where(~(z.giu < Q.SSR)).groupby(z.g).rank(ascending=True, method="first")
-    z = z.assign(lato=np.where(k <= n, 1, np.where(v <= n, -1, 0))); return z[z.lato != 0].copy()
-
-
 def righe(f):
     R = []
     for g, x in f.groupby("g"):
@@ -183,31 +174,9 @@ def righe(f):
         if {"175-T5", "176-T5-medie"} <= set(v): R.append(dict(chiusura=g.date(), apertura=x.dopo.iloc[0].date(), linea="175-176-meta", netto=(v["175-T5"] + v["176-T5-medie"]) / 2, titoli=100, notte_spy=x.nspy.iloc[0]))
         if "176-notte" in v:
             R.append(dict(chiusura=g.date(), apertura=x.dopo.iloc[0].date(), linea="176-notte-1pb", netto=v["176-notte"] - 2e-4, titoli=50, notte_spy=x.nspy.iloc[0]))
-        for l in ("176-notte", *DIECI):                               # le spese vere del piano di Alpaca con le aste (prova 193)
-            if l not in v: continue
-            y = x[x.linea == l]; c = 2 * COMMISSIONE / y.P1; com = .5 * (c[y.lato > 0].mean() + c[y.lato < 0].mean())
-            R.append(dict(chiusura=g.date(), apertura=x.dopo.iloc[0].date(), linea=l + "-spese", netto=v[l] - 2e-4 - com, titoli=len(y), notte_spy=x.nspy.iloc[0]))
+            y = x[x.linea == "176-notte"]; c = 2 * COMMISSIONE / y.P1; com = .5 * (c[y.lato > 0].mean() + c[y.lato < 0].mean())          # le spese vere del piano di Alpaca con le aste (prova 193)
+            R.append(dict(chiusura=g.date(), apertura=x.dopo.iloc[0].date(), linea="176-notte-spese", netto=v["176-notte"] - 2e-4 - com, titoli=len(y), notte_spy=x.nspy.iloc[0]))
     return pd.DataFrame(R)
-
-
-def lettera_denaro(sim, g):
-    """Prima quotazione valida dalle 15:58 di New York (12:58 nelle sedute corte): denaro e lettera di tutta la borsa."""
-    t = pd.Timestamp(f"{g:%Y-%m-%d} {'12:58' if g in CORTE else '15:58'}", tz=NY).tz_convert("UTC")
-    for x in chiedi(f"v2/stocks/{sim}/quotes", dict(start=t.isoformat(), end=(t + pd.Timedelta(30, "s")).isoformat(), limit=50, feed="sip")).get("quotes") or []:
-        if x["bp"] > 0 and x["ap"] > x["bp"] and x["ap"] / x["bp"] - 1 < .2: return x["bp"], x["ap"]
-    return np.nan, np.nan
-
-
-def gratis(f, prezzi=lettera_denaro):
-    """La linea 197-dieci come si farebbe sul conto senza commissioni: entrata a mercato alle 15:58 (lettera per chi compra, denaro per chi vende), uscita al prezzo ufficiale d'apertura con un ordine mandato la sera (regola scritta di Alpaca, misura 198). Senza quotazione: asta peggiorata dello 0,03%."""
-    x = f[f.linea == "197-dieci"].copy(); R = []
-    if x.empty: return pd.DataFrame(), pd.DataFrame()
-    q = [prezzi(s, g) for s, g in zip(x.sim, x.g)]; x["denaro"], x["lettera"] = [a for a, _ in q], [b for _, b in q]; e = np.where(x.lato > 0, x.lettera, x.denaro); x["entrata"] = np.where(np.isfinite(e), e, x.ch * (1 + 3e-4 * x.lato)); x["senza"] = ~np.isfinite(e)
-    x["r"] = x.r - x.lato * x.y.fillna(0) + x.lato * ((1 + x.y.fillna(0)) * x.ch / x.entrata - 1)
-    for g, y in x.groupby("g"):
-        R.append(dict(chiusura=g.date(), apertura=y.dopo.iloc[0].date(), linea="197-dieci-gratis", netto=.5 * (y.r[y.lato > 0].mean() + y.r[y.lato < 0].mean()), lunghi=y.r[y.lato > 0].mean(), corti=y.r[y.lato < 0].mean(), titoli=len(y), senza_prezzo=int(y.senza.sum()), notte_spy=y.nspy.iloc[0]))
-        l = y[y.lato > 0]; R.append(dict(chiusura=g.date(), apertura=y.dopo.iloc[0].date(), linea="208-soli-comprati", netto=.5 * l.r.mean(), lunghi=l.r.mean(), titoli=len(l), senza_prezzo=int(l.senza.sum()), notte_spy=y.nspy.iloc[0]))          # meta' del conto, senza vendite allo scoperto (misura 208)
-    return pd.DataFrame(R), x[["g", "sim", "lato", "ch", "denaro", "lettera", "entrata", "y", "r"]]
 
 
 def pagina(notti: pd.DataFrame) -> pd.DataFrame:
@@ -225,14 +194,13 @@ def main(adesso=None):
     if cal[-1].date() == adesso.date() and (adesso.hour, adesso.minute) < (10, 5): da_fare = [g for g in da_fare if g != cal[-2]]          # l'asta d'apertura di oggi non e' ancora nei dati gratuiti
     if not F_PAGINA.exists(): pagina(pd.DataFrame(columns=["linea", "chiusura"])).to_csv(F_PAGINA, index=False)
     if not da_fare: print("notte T5: nessuna notte nuova"); return
-    f = decidi(da_fare, adesso); r = righe(f); gr, dett = gratis(f); r = pd.concat([r, gr], ignore_index=True); ordine.controlla(r.linea); dett.to_csv(F_GRATIS, mode="a", header=not F_GRATIS.exists(), index=False, float_format="%.6f")
+    f = decidi(da_fare, adesso); r = righe(f); ordine.controlla(r.linea)
     r.to_csv(F_NOTTI, mode="a", header=not F_NOTTI.exists(), index=False, float_format="%.8f"); f[["g", "linea", "sim", "lato", "previsione", "P1", "ch", "y"]].to_csv(F_TITOLI, mode="a", header=not F_TITOLI.exists(), index=False, float_format="%.6f")
     pagina(pd.read_csv(F_NOTTI)).to_csv(F_PAGINA, index=False); print(r.to_string())
 
 
 def controllo(g):
     g = pd.Timestamp(g); f = decidi([g], datetime.now(NY), salva=False); print(righe(f).round(5).to_string())
-    gr, dett = gratis(f); print(gr.round(5).to_string()); print(dett.round(4).head(6).to_string())
     for l, file in (("175-T5", "p175_chiuso_%d.parquet"), ("176-T5-medie", "p176_chiuso_%d.parquet")):
         p = Q.DATI / (file % g.year)
         if not p.exists(): print(l, "ricerca non disponibile"); continue
