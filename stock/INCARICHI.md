@@ -14,8 +14,8 @@ sessione principale quei risultati li ha visti: per questo gli incarichi sono sc
 > I dati di mercato si usano solo fino al 31/12/2024 e solo per contare i casi: nessun rendimento calcolato. Controlla con una richiesta piccola che i dati siano gratuiti e raggiungibili (Alpaca storico, SEC,
 > Yahoo, FRED o altra fonte pubblica).
 > Le regole dicono: perché dovrebbe funzionare e la fonte; dato e disponibilità; universo; segnale con l'ora in cui è noto; entrata, uscita, quote, spese (`stock/README.md`); le versioni, poche, con una fissata;
-> la lettura scritta prima, con il criterio del proprietario, l'esame di `stock/ricerca/prova_001/esame.py` (`contanti=`, `sharpe_versioni=`, `n_versioni=` = **solo le versioni di questa prova**) e quante volte
-> la lettura passa con il segnale rimescolato; cosa deve succedere nel 2025-2026 per passare; cosa la farebbe fallire.
+> la lettura scritta prima: criterio del proprietario, le due probabilità di battere lo SPY almeno 0,80 (`stock/README.md`; `stock/ricerca/prova_001/esame.py` con `contanti=`, `sharpe_versioni=`,
+> `n_versioni=` = **solo le versioni di questa prova**) e il segnale rimescolato (il criterio passa al massimo in 5 giri su 100); l'esame intero, con gli anni e il t, si riporta accanto; cosa deve succedere nel 2025-2026 per passare; cosa la farebbe fallire.
 > Vincoli: scrivi solo in `stock/ricerca/prova_[NNN]/`, percorsi assoluti; per la SEC lo User-Agent generico già usato nel codice, al massimo 2 richieste al secondo; nessuna registrazione, nessuna mail, nessun
 > ordine, nessuna scrittura verso Alpaca, nessuna credenziale letta o stampata, nessun salvataggio in git, nessuna lettura della storia di git.
 > Rapporto: al massimo 20 righe.
