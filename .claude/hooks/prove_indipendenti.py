@@ -18,7 +18,13 @@ _VIETATI = [
     r"ELENCO_PROVE", r"stock/revisioni", r"stock/STATO", r"stock/backlog", r"stock/(paper|demo\w*)/", r"PROPOSTE_SCOUT", r"CHIUSO_TUTTE", r"CONTROLLO_ESAME", r"PROPOSTA_ANNI",
     r"prova_\d+/(?!REGOLE\.md|[\w/]*\.py\b)",
 ]
-_LARGHE = re.compile(r"\b(grep|rg|find|git\s+(log|show|grep))\b")          # una ricerca larga nel repository mostra i risultati di tutti
+_LARGHE = re.compile(r"\b(rg|find|git\s+(log|show|grep))\b|\bgrep\b")       # una ricerca larga nel repository mostra i risultati di tutti
+_UN_FILE_DI_CODICE = re.compile(r"\bgrep\b(?![^|;&]*\s-\w*[rR])[^|;&]*\.py\s*($|[|;&])")   # lecita: grep in un file .py, senza -r
+
+
+def _larga(comando: str) -> bool:
+    return any(_LARGHE.search(p) and not _UN_FILE_DI_CODICE.search(p) for p in re.split(r"&&|\|\||;|\n", comando)
+               if _LARGHE.search(p.split("|")[0]))
 
 
 def motivo(dati: dict) -> str:
@@ -26,7 +32,7 @@ def motivo(dati: dict) -> str:
         return ""
     strumento, x = str(dati.get("tool_name") or ""), dict(dati.get("tool_input") or {})
     if strumento == "Bash":
-        testi, larga = [str(x.get("command") or "")], bool(_LARGHE.search(str(x.get("command") or "")))
+        testi, larga = [str(x.get("command") or "")], _larga(str(x.get("command") or ""))
     elif strumento in ("Read", "Grep", "Glob"):
         testi = [str(x.get(k) or "") for k in ("file_path", "path", "glob")] + ([str(x.get("pattern") or "")] if strumento == "Glob" else [])
         larga = strumento == "Grep" and not re.search(r"\.(py|json|md|html|txt|csv)$", str(x.get("path") or ""))
