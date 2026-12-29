@@ -4,6 +4,8 @@ Scritto il 23 ottobre 2026, prima di qualunque calcolo. Il proprietario: «io vo
 tenere una settimana (non te l'ho mai chiesto, anche se lo posso accettare come alternativa se è profittevole) [...] ti ho chiesto
 di fare trading tutti i giorni».
 
+**Chi scrive o calcola una prova nuova legge solo la sezione 3** (regola di pietra, 29 dicembre 2026): le sezioni 2 e 4 contengono risultati di prove vecchie e restano come storia.
+
 ## 1. Cosa si cerca
 
 Strategie che **ogni giorno** aprono e chiudono posizioni, con regole d'entrata e d'uscita (stop, obiettivo, tempo massimo o cambio

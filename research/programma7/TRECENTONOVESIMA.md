@@ -67,3 +67,13 @@ ricambio, costi, funding e i conteggi), righe in `research/trials/` per tutte e 
 
 ## Il periodo chiuso (criterio scritto prima)
 Solo se una variante passa l'esame e la revisione sul 2021-2024: stesso codice sul 2025-2026, una volta sola. Passa con netto positivo, Sharpe almeno la metà di quello dello sviluppo e discesa non oltre 1,5 volte. Solo allora il paper.
+
+## Chiuso prima del calcolo (29 dicembre 2026; verifica in `verifica_trecentonovesima.md`, nessun rendimento guardato)
+Le scelte proposte dalla verifica sono accettate. Le domande:
+* **A, un lato vuoto in un gruppo**: l'intero gruppo va in contanti, così A resta neutra.
+* **Cancello**: almeno 26 settimane l'anno con 5 monete sul lato richiesto. Dai conteggi A (0 / 1 / 1 / 9) e B (0 / 4 / 4 / 9) **non sono giudicabili**: si calcolano e si riportano, senza verdetto. Si giudica solo **C** (52 / 50 / 41 / 52).
+* **Buchi del pannello** (26-28 febbraio e 1-2 aprile 2022, backlog P60 e P65): si calcola con il pannello com'è; in quei giorni non nascono scosse; si dichiara.
+* **«Più di 5 monete»**: alla lettera (l'archivio taglia l'elenco a 5 voci, quindi quasi non scarta nulla); si dichiara.
+* Il 34% dell'universo non è mai citato: l'abbinamento è possibile lo stesso; si dichiara.
+* **Riserva sulle etichette**: l'archivio è stato riscritto fra dicembre 2024 e febbraio 2025, quindi non si può dimostrare che le etichette delle monete siano quelle di allora. Se C passa, il revisore lo controlla prima di ogni altro passo.
+* Ultimo ingresso il 23 dicembre 2024; primi gruppi a un quarto; quattro gruppi compensati, costi sul netto; tetto del 10% senza ridistribuire, Bitcoin esente.
