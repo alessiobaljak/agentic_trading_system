@@ -50,5 +50,13 @@
  "282": {
   "aperto": "2026-12-20 08:27 UTC",
   "motivo": "richiesta del proprietario del 20 dicembre 2026 («aggiungi alla simulazione anche F5 con tendenza e tetto»), dopo la revisione PASS tecnico; programma b79ca1e controllato sullo sviluppo"
+ },
+ "302": {
+  "aperto": "2026-12-29 06:09 UTC",
+  "motivo": "Il proprietario, 29 dicembre 2026, alla domanda «Calcolo anche il 2025 e il 2026 per le tre strategie nuove?»: «Si ma ordini sotto manca tutto 2025 e 2026 come è possibile ?». SQ-C (F5 con la tendenza solo sulle comprate, nel paper dal 28 dicembre), PASS tecnico in audits/reports/2026-12-26-PROVA_302.md; il revisore ricorda che la famiglia ha già visto quel periodo (278, 282)."
+ },
+ "305": {
+  "aperto": "2026-12-29 06:09 UTC",
+  "motivo": "Il proprietario, 29 dicembre 2026, alla domanda «Calcolo anche il 2025 e il 2026 per le tre strategie nuove?»: «Si ma ordini sotto manca tutto 2025 e 2026 come è possibile ?». OA-B e OA-C (ordini d'acquisto sotto il prezzo, nel paper dal 28 dicembre), PASS tecnico in audits/reports/2026-12-27-PROVA_305.md; eccezione alle regole della prova, che non lo aprivano perché I-016 e J-010 del programma 5 avevano già visto quel periodo."
  }
 }

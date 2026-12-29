@@ -67,3 +67,9 @@ Il bot non ha questo modo di operare (ordini limite rinnovati ogni ora, margine 
 * **Ore a caso**: uscita a t'+H, lo stesso orologio della variante; le ore con eseguiti non si escludono (lettura letterale).
 * **F5 con la variante sopra** (solo descrittivo): discesa giornaliera, la serie base di F5 non è oraria. **Parità con I-016**: sugli eseguiti comuni, lordo orario a chiusura di t+4 contro lordo al minuto, solo descrittivo.
 * **Compagna**: i soli cinque criteri (a)-(e), senza limite di correlazione. BNXUSDT: si tolgono le ore di prima del rilancio, che il caricatore orario legge ancora (nessun effetto sugli eseguiti).
+
+## Il periodo chiuso, per richiesta del proprietario (sessione principale, 29 dicembre 2026, prima di ogni calcolo)
+Il proprietario vuole vedere in dashboard anche il 2025 e il 2026 (apertura in `research/vault/aperture.json`). Le regole qui sopra non lo aprivano: è una sua eccezione, come per la prova 205.
+* **Stesso codice della prova, senza cambiarlo**, su OA-B e OA-C (esecuzione, 2% a ordine, spese e funding della prova, un conto intero ciascuna), dal 30 dicembre 2024 al 27 dicembre 2026 (il giorno prima della partenza nel bot), con il capitale che riparte da 1. I dati che mancano si scaricano con i caricatori di sempre.
+* **Criterio** (quello di base di `research/VAULT.md`, regola 3): netto positivo, Sharpe almeno la metà di quello dello sviluppo, discesa non oltre 1,5 volte. Vale come informazione per il proprietario, **non come conferma nuova**: periodi già visti da parenti. Nessun ritocco dopo i numeri: qualunque sia l'esito la strategia resta nel paper come è (si spegne solo con il suo ok).
+* Uscite: file che cominciano con `vault_` in `risultati_trecentocinquesima/`, con i giorni (per la tabella dei mesi) e il confronto con F5 negli stessi giorni; i risultati in coda a `RISULTATI_TRECENTOCINQUESIMA.md`.

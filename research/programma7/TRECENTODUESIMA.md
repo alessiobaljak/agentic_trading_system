@@ -47,3 +47,9 @@ l'anno; giorni sotto −4,5%; le 10 settimane che fanno più differenza fra SQ-V
 * **Almeno il 90% del suo composto**: 0,9 volte il rendimento composto di F5TB (non il capitale finale).
 * **Le 5 settimane migliori**: come nella prova 284 (la serie da sola, sui logaritmi, 208 settimane). Sharpe sui giorni, 365 l'anno. Stop orario per tutte le serie. Settimana del Bitcoin: lunedì-domenica.
 * **Cancello 0 passato da tutte**: lunedì diversi da F5TB 135 (V), 122 (C), 180 (F); SQ-F toglie 656 monete-settimana in 114 settimane. Parità dei pesi: scarto massimo 8e-17.
+
+## Il periodo chiuso, per richiesta del proprietario (sessione principale, 29 dicembre 2026, prima di ogni calcolo)
+Il proprietario vuole vedere in dashboard anche il 2025 e il 2026 (apertura in `research/vault/aperture.json`). È la regola 4: esame e revisione passati. Il revisore ha scritto che questa apertura non vale come prova nuova.
+* **Stesso codice della prova, senza cambiarlo**, su SQ-C, F5TB e F5 (motore, 300%, stop e spese della prova), dal 30 dicembre 2024 al 27 dicembre 2026 (il giorno prima della partenza nel bot), con il capitale che riparte da 1. I dati che mancano si scaricano con i caricatori di sempre.
+* **Criterio** (quello di base di `research/VAULT.md`, regola 3): netto positivo, Sharpe almeno la metà di quello dello sviluppo, discesa non oltre 1,5 volte. Vale come informazione per il proprietario, **non come conferma nuova**: periodi già visti da parenti. Nessun ritocco dopo i numeri: qualunque sia l'esito la strategia resta nel paper come è (si spegne solo con il suo ok).
+* Uscite: file che cominciano con `vault_` in `risultati_trecentoduesima/`, con i giorni (per la tabella dei mesi) e il confronto con F5 negli stessi giorni; i risultati in coda a `RISULTATI_TRECENTODUESIMA.md`.
