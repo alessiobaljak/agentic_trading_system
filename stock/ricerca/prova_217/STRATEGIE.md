@@ -21,3 +21,4 @@ Da sapere, uguale per tutte:
 * I contanti sono dentro la serie solo dove è scritto; altrove il conto fermo vale zero. `stock/ricerca/contanti.py` dà gli interessi giornalieri. Prestito e spese: `stock/README.md`.
 * La data di una riga è il giorno del rendimento, salvo la 176 (giorno della chiusura d'entrata) e la 13 (da controllare nel codice prima di unire le serie).
 * **Queste 12 sono nel paper perché sul 2016-2024 e, quasi tutte, sul 2025-2026 si erano già viste**: chi le mette insieme parte avvantaggiato, e il 2025-2026 non è un periodo mai visto. La conferma vera è solo in avanti.
+* **Correzione del 29/12/2026, dopo il primo calcolo**: le serie della 13 e della 176 **non** contengono la commissione di 0,0043 $ per azione per lato che `stock/README.md` chiede a chi usa le aste. La scheda non lo diceva: errore della sessione principale. Vanno rigenerate.
