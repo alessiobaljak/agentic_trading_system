@@ -61,9 +61,9 @@ dell'11 dicembre 2026. Le regole proprie di un mercato (dati, spese, orari, cont
 Gli anni sono quelli delle crypto; ogni area usa i suoi due periodi. Chi scrive un'idea non legge i risultati delle altre: controlla solo che non sia un doppione, con `python3 -m research.src.registro --doppioni <parola>` (nomi delle prove
 crypto e azioni, senza risultati). **Vale allo stesso modo per le azioni** (il proprietario, 29 dicembre 2026: «valga anche per la sessione delle stock»): il blocco nel codice ferma strategy-scout anche su
 `stock/`, e chi dirige la sessione non mette negli incarichi i risultati o le lezioni delle altre prove.
-**Per la sessione delle azioni, da fare al prossimo avvio** (la sessione delle crypto non scrive in `stock/`): 1) incarichi a strategy-scout e strategy-researcher senza risultati né lezioni di altre prove
-(niente `STATO.md` o `ELENCO_PROVE.md` allo scout); 2) una riga in `stock/README.md` e `stock/VAULT.md` che rimandi a questa regola (per le azioni: prima 2016-2024, solo se passa 2025-2026, poi il paper);
-3) controllare le prove già scritte e non ancora calcolate: se citano risultati di altre o del 2025-2026, dirlo al proprietario. `tests/test_prove_indipendenti.py` guarda le regole dalla prova 212.
+La sessione delle azioni l'ha applicata il 29 dicembre stesso (commit 72bed49: `stock/INCARICHI.md`, `stock/VAULT.md`, `stock/test_regola_di_pietra.py`).
+**Il disco delle sessioni** (segnalato dalle azioni, chiuso il 29 dicembre 2026): l'avvio `.claude/hooks/session-start.sh` installa solo pacchetti già pronti e toglie da solo i propri file temporanei; non serve più
+cancellare `/tmp/pip-*` a mano dopo aver preso questa versione. Controllo: `tests/test_avvio_sessione.py`.
 
 1. **Le idee vengono da ogni fonte**: studi, libri, forum di trader, video, dati mai usati, fatti visti nei giorni, idee del proprietario, idee
    inventate; da manuale e fuori dagli schemi. Si mettono **in ordine di guadagno atteso** (guadagno se riesce × probabilità). Nessuna idea si
