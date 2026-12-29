@@ -84,23 +84,20 @@ Il perché sta nell'idea stessa (chi paga, chi è costretto a scambiare, quale d
    qual è la domanda diversa, senza i suoi numeri. `research/idee/LOG.md` si usa solo per aggiungere la tua riga in fondo.
 2. Proponi **tutte le idee con un perché forte** che trovi nel giro, non una o due (decisione del proprietario del 22 novembre: «non
    una o due alla volta»; le idee si provano da sole, il proprietario si aspetta solo per spese e registrazioni a servizi esterni).
-   Il motivo per non gonfiare la coda resta uno solo: ogni **famiglia** nuova di prove alza N, cioè l'asticella delle prove nuove
-   (`research/programma6/asticella.py`). Non vale più «abbassa G1»: dal 23 novembre le strategie in corso si giudicano una volta
-   sola, quando vengono scelte, e le prove nuove non le toccano. Un'idea senza un perché forte resta fuori lo stesso.
+   Un'idea senza un perché forte resta fuori: le prove nuove non rendono più difficile l'esame delle altre, ma prendono tempo.
 3. Per ogni idea scrivi le regole come le prove recenti (esempio: `research/programma7/OTTANTASETTESIMA.md`): dati, universo,
    segnale, esecuzione all'apertura dopo il segnale, costi confermati dal proprietario (0,05% a mercato, 0,02% con ordine limite,
-   scarto 0,01% su BTC, ETH e SOL e 0,02% sulle altre, funding vero), periodo, quante varianti e perché, l'esame (Sharpe corretto da
-   0,80, ogni anno positivo, t da 3; dal 27 novembre, decisione del proprietario, t robusto, settimane efficaci e V simmetrica senza le
-   bocciate: `research/programma6/ASTICELLA.md`, sezione 7; verdetto con `asticella.esame(nuove, candidate)["candidate"][nome]["in_vigore"]`
-   di `research/programma6/asticella.py`, che scrive accanto, non ufficiale, la regola fino al 27 novembre), cosa si consegna.
+   scarto 0,01% su BTC, ETH e SOL e 0,02% sulle altre, funding vero), periodo, quante varianti (al massimo tre) e perché, l'esame in vigore (sotto), cosa si consegna.
 4. Non guardi risultati dell'idea prima di scrivere le regole: niente medie, niente grafici del segnale.
 
 ## Regole dei token
 Quelle di `CLAUDE.md`. Alla sessione principale al massimo 20 righe: le idee, il perché forte con la fonte, il file delle regole
 scritto, i dati che servono e se mancano.
 
-## Lo Sharpe corretto (11 novembre 2026)
-Lo Sharpe corretto si calcola contando le **famiglie di prove simili** (gruppi per correlazione, `research/programma6/asticella.py`, `gruppi` con `TAGLIO`), non le prove una per una: decisione del proprietario dell'11 novembre 2026 («famiglie»). Esempio di calcolo: `audits/repro/prova28_2026-11-11.py`, voce 11.
+## L'esame: il voto minimo resta lo stesso (29 dicembre 2026)
+Decisione del proprietario («voto minimo resta lo stesso»): **le altre prove non contano più**. Il verdetto è `asticella.esame(nuove, candidate)["candidate"][nome]["in_vigore"]` di `research/programma6/asticella.py`: netto positivo,
+ogni anno positivo, t robusto da 3, probabilità che non sia fortuna da 0,80 calcolata solo sulla serie della strategia (`research/programma6/ASTICELLA.md`, sezione 8). La regola di prima, che contava le famiglie di prove, si scrive
+accanto come numero non ufficiale. Al massimo tre varianti per prova, scritte prima e riportate tutte.
 
 ## Il periodo chiuso (decisione del proprietario dell'11 dicembre 2026)
 Le prove dalla 184 in poi si calcolano e si giudicano solo fino al 31 dicembre 2024 (periodo di sviluppo); dal 1° gennaio 2025 è il periodo

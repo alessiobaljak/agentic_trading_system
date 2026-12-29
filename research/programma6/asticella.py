@@ -993,9 +993,20 @@ def _senza(gr: list, serie: dict, via) -> list:
     return out
 
 
-REGOLA_IN_VIGORE = ("27 novembre 2026 (decisione del proprietario): N = famiglie del mazzo di oggi; V simmetrica (fuori le famiglie con il "
-                    "t sotto -3 e sopra +3) senza le serie bocciate dal revisore; t robusto di Newey e West con 4 settimane di ritardo e "
-                    "probabilita' sulle settimane efficaci; netto positivo, ogni anno positivo, t da 3, probabilita' da 0,80")
+REGOLA_IN_VIGORE = ("29 dicembre 2026 (decisione del proprietario: «voto minimo resta lo stesso»): ogni strategia si giudica solo sulla sua serie, senza "
+                    "contare le altre prove; netto positivo, ogni anno positivo, t robusto da 3 (Newey e West, 4 settimane di ritardo), probabilita' che "
+                    "non sia fortuna da 0,80 sulle settimane efficaci")
+
+
+def probabilita_da_sola(sr_annuo: float, n: int, asim: float, curt: float, periodi: int = 52) -> float:
+    """La probabilita' che lo Sharpe vero sia sopra zero, guardando **solo la serie della strategia** (Bailey e Lopez de Prado 2012; e' lo Sharpe
+    corretto di `terza` con la soglia della fortuna a zero). Dal 29 dicembre 2026 il voto minimo non dipende da quante altre prove sono state fatte."""
+    from scipy import stats
+    sr = sr_annuo / math.sqrt(periodi)
+    den = math.sqrt(max(1e-12, 1 - asim * sr + (curt - 1) / 4 * sr * sr))
+    return float(stats.norm.cdf(sr * math.sqrt(n - 1) / den))
+
+
 SETTIMANE_EFFICACI = f"efficaci (Newey e West, {RITARDI} settimane di ritardo)"
 SETTIMANE_SEMPLICI = ("semplici: la candidata non ha una serie nel mazzo, quindi niente t robusto (t e probabilita' sulle settimane "
                       "semplici)")
@@ -1009,9 +1020,13 @@ def _robusto(x, settimane: float, sharpe_: float, ritardi: int) -> dict:
 
 
 def esame(nuove: dict | None = None, candidate=None, taglio: float = TAGLIO, base: tuple | None = None) -> dict:
-    """**L'esame in vigore** in una funzione sola, con accanto i numeri NON ufficiali (ASTICELLA.md, sezioni 6 e 7).
+    """**L'esame in vigore** in una funzione sola, con accanto i numeri NON ufficiali (ASTICELLA.md, sezioni 6, 7 e 8).
 
-    In vigore dal 27 novembre 2026 (decisione del proprietario, `docs/decisioni_del_proprietario.md`; prima le decisioni del 9, 11 e 23
+    **In vigore dal 29 dicembre 2026** (il proprietario: «voto minimo resta lo stesso»; regola di pietra, `research/VAULT.md`): «PROMETTENTE» se il
+    netto e' positivo, ogni anno solare e' positivo, il t robusto e' da 3 e la `probabilita_da_sola` e' da 0,80. **Le altre prove non contano**: il
+    mazzo serve solo ai numeri accanto. La regola di prima sta in ``regola_fino_al_29_dicembre``, non ufficiale; il resto di questo testo la descrive.
+
+    In vigore dal 27 novembre al 29 dicembre 2026 (decisione del proprietario, `docs/decisioni_del_proprietario.md`; prima le decisioni del 9, 11 e 23
     novembre): «PROMETTENTE» se il netto e' positivo, ogni anno solare e' positivo (`per_anno`), il **t robusto** di Newey e West
     (``RITARDI`` settimane: Sharpe per la radice di settimane efficaci/52) e' da 3 e la **probabilita' che non sia fortuna**
     (`terza.sharpe_corretto` sulle **settimane efficaci**, N = famiglie del mazzo di oggi, V **simmetrica**: senza le famiglie con il
@@ -1088,11 +1103,14 @@ def esame(nuove: dict | None = None, candidate=None, taglio: float = TAGLIO, bas
         else:
             rob = {"ritardi": None, "rapporto": 1.0, "settimane_efficaci": w, "t": t_semplice}
             w_uso, t_uso, quale_t, usate = w, t_semplice, "t", SETTIMANE_SEMPLICI
-        p = te.sharpe_corretto(sh, w_uso, asim, curt, sr_v, 52, n_prove=N)
+        p = probabilita_da_sola(sh, w_uso, asim, curt)
+        p_nov = te.sharpe_corretto(sh, w_uso, asim, curt, sr_v, 52, n_prove=N)
         p_prima = te.sharpe_corretto(sh, w, asim, curt, sr_v_prima, 52, n_prove=N)
         p_a = te.sharpe_corretto(sh, w_uso, asim, curt, sr_v_a, 52, n_prove=N_a)
         esito_prima = verdetto(annuo, anni, t_semplice, p_prima)
-        c = {"regola_fino_al_27_novembre": {"probabilita": p_prima, "t": t_semplice, "settimane": w, "esito": esito_prima,
+        esito_nov = verdetto(annuo, anni, t_uso, p_nov, quale_t)
+        c = {"regola_fino_al_29_dicembre": {"probabilita": p_nov, "t": t_uso, "settimane": w_uso, "esito": esito_nov, "passerebbe": esito_nov == "PROMETTENTE"},
+             "regola_fino_al_27_novembre": {"probabilita": p_prima, "t": t_semplice, "settimane": w, "esito": esito_prima,
                                             "passerebbe": esito_prima == "PROMETTENTE"},
              "a_senza_incasso_fisso": {"probabilita": p_a, "t": t_uso,
                                        "passerebbe": bool(resto and t_uso >= SOGLIA_T and p_a >= SOGLIA_PROBABILITA)},
@@ -1110,7 +1128,7 @@ def esame(nuove: dict | None = None, candidate=None, taglio: float = TAGLIO, bas
             "gruppo": next((g["membri"] for g in gr if chi in g["membri"]), [chi]),
             "in_vigore": {"probabilita": p, "t": t_uso, "settimane_efficaci": w_uso, "settimane_usate": usate,
                           "rapporto": rob["rapporto"], "ritardi": rob["ritardi"], "t_semplice": t_semplice,
-                          "v": "simmetrica, senza le serie bocciate dal revisore", "per_anno": anni, "ogni_anno_positivo": ogni_anno,
+                          "altre_prove": "non contano (29 dicembre 2026)", "per_anno": anni, "ogni_anno_positivo": ogni_anno,
                           "esito": verdetto(annuo, anni, t_uso, p, quale_t)},
             "non_ufficiali": c}
     return out

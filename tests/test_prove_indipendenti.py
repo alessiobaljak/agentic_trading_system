@@ -15,6 +15,7 @@ from research.src import registro
 
 RADICE = Path(__file__).resolve().parents[1]
 DALLA_PROVA = 309                       # le prove scritte dopo la regola; fino alla 308 è storia (research/VAULT.md)
+DALLA_PROVA_AZIONI = 212                # lo stesso per le azioni: fino alla 211 è storia
 GANCIO = RADICE / ".claude" / "hooks" / "prove_indipendenti.py"
 
 
@@ -66,6 +67,19 @@ def test_le_regole_delle_prove_nuove_non_citano_i_risultati_delle_altre():
     assert not colpe, colpe
 
 
+def test_le_regole_delle_prove_nuove_delle_azioni_non_citano_i_risultati_delle_altre():
+    colpe = {}
+    for f in (RADICE / "stock" / "ricerca").glob("prova_*/REGOLE.md"):
+        if int(f.parent.name.split("_")[1]) >= DALLA_PROVA_AZIONI and _colpe(f.read_text(encoding="utf-8")):
+            colpe[f.parent.name] = _colpe(f.read_text(encoding="utf-8"))
+    assert not colpe, colpe
+
+
+def test_i_doppioni_delle_azioni_sono_solo_nomi():
+    righe = registro.doppioni_azioni("a")
+    assert len(righe) > 150 and not [r for r in righe if re.search(r"\bpassa(no)?\b|\d\s*%|Sharpe \d", r)]
+
+
 def test_i_doppioni_si_vedono_senza_risultati():
     dati = registro.leggi()
     righe = registro.doppioni(dati, "a")
@@ -78,7 +92,8 @@ def test_i_doppioni_si_vedono_senza_risultati():
     ("Read", {"file_path": "/x/research/programma7/RISULTATI_TRECENTOSEIESIMA.md"}), ("Read", {"file_path": "/x/docs/leve_di_profitto.md"}),
     ("Bash", {"command": "python3 -m research.src.registro --riepilogo"}), ("Bash", {"command": "cat research/vault/aperture.json"}),
     ("Bash", {"command": "grep -rn funding research"}), ("Grep", {"pattern": "funding", "path": "/x/research"}), ("Grep", {"pattern": "funding"}),
-    ("Bash", {"command": "head research/programma7/risultati_trecentocinquesima/giorni_OA-B.csv.gz"})])
+    ("Bash", {"command": "head research/programma7/risultati_trecentocinquesima/giorni_OA-B.csv.gz"}), ("Read", {"file_path": "/x/stock/ELENCO_PROVE.md"}),
+    ("Read", {"file_path": "/x/stock/ricerca/prova_209/RISULTATI.md"}), ("Bash", {"command": "cat stock/ricerca/prova_142/uscite/anni.json"}), ("Read", {"file_path": "/x/stock/revisioni/INDEX.md"})])
 def test_chi_scrive_le_idee_non_puo_leggere_i_risultati(strumento, ingresso):
     m = _gancio()
     assert m.motivo({"agent_type": "strategy-scout", "tool_name": strumento, "tool_input": ingresso})
@@ -88,7 +103,8 @@ def test_chi_scrive_le_idee_non_puo_leggere_i_risultati(strumento, ingresso):
 
 @pytest.mark.parametrize("strumento,ingresso", [
     ("Bash", {"command": "python3 -m research.src.registro --doppioni fiammate"}), ("Read", {"file_path": "/x/research/VAULT.md"}),
-    ("Bash", {"command": "python3 conta_casi.py"}), ("Read", {"file_path": "/x/research/programma7/OTTANTASETTESIMA.md"})])
+    ("Bash", {"command": "python3 conta_casi.py"}), ("Read", {"file_path": "/x/stock/VAULT.md"}), ("Read", {"file_path": "/x/stock/ricerca/prova_209/prova.py"}),
+    ("Read", {"file_path": "/x/research/programma7/OTTANTASETTESIMA.md"})])
 def test_chi_scrive_le_idee_puo_fare_il_suo_lavoro(strumento, ingresso):
     assert not _gancio().motivo({"agent_type": "strategy-scout", "tool_name": strumento, "tool_input": ingresso})
 
@@ -98,3 +114,20 @@ def test_il_gancio_esce_con_il_blocco():
     r = subprocess.run([sys.executable, str(GANCIO)], input=json.dumps(dati), capture_output=True, text=True)
     assert r.returncode == 2 and "regola di pietra" in r.stderr
     assert subprocess.run([sys.executable, str(GANCIO)], input="{rotto", capture_output=True, text=True).returncode == 0
+
+
+def test_il_voto_minimo_non_conta_le_altre_prove():
+    """Il proprietario, 29 dicembre 2026: «voto minimo resta lo stesso». La stessa serie prende lo stesso voto con un mazzo piccolo o grande."""
+    import numpy as np
+    import pandas as pd
+
+    from research.programma6 import asticella as a
+    g = np.random.default_rng(1)
+    lunedi = [18631 + 7 * k for k in range(208)]
+    x = pd.Series(0.012 + 0.03 * g.standard_normal(208), index=lunedi)
+    altre = {f"{k} X": pd.Series(0.03 * g.standard_normal(208), index=lunedi) for k in range(1, 40)}
+    voti = []
+    for n in (3, 39):
+        r = a.esame(None, ["900 A"], base=({**dict(list(altre.items())[:n]), "900 A": x}, []))["candidate"]["900 A"]
+        voti.append((r["in_vigore"]["probabilita"], r["in_vigore"]["t"], r["in_vigore"]["esito"], r["non_ufficiali"]["regola_fino_al_29_dicembre"]["probabilita"]))
+    assert voti[0][:3] == voti[1][:3] and voti[0][3] > voti[1][3] and "29 dicembre 2026" in a.REGOLA_IN_VIGORE

@@ -58,7 +58,9 @@ dell'11 dicembre 2026. Le regole proprie di un mercato (dati, spese, orari, cont
 3. solo se passa vede per la prima volta il **2025-2026**, con lo stesso codice e il criterio scritto prima;
 4. solo se passa anche quello va nel **paper**. L'ordine non si salta, nemmeno se il revisore o le regole della prova dicono che aprire è inutile: in quel caso si chiede al proprietario.
 
-Gli anni sono quelli delle crypto; ogni area usa i suoi due periodi. Chi scrive un'idea non legge i risultati delle altre: controlla solo che non sia un doppione.
+Gli anni sono quelli delle crypto; ogni area usa i suoi due periodi. Chi scrive un'idea non legge i risultati delle altre: controlla solo che non sia un doppione, con `python3 -m research.src.registro --doppioni <parola>` (nomi delle prove
+crypto e azioni, senza risultati). **Vale allo stesso modo per le azioni** (il proprietario, 29 dicembre 2026: «valga anche per la sessione delle stock»): il blocco nel codice ferma strategy-scout anche su
+`stock/`, e chi dirige la sessione non mette negli incarichi i risultati o le lezioni delle altre prove.
 
 1. **Le idee vengono da ogni fonte**: studi, libri, forum di trader, video, dati mai usati, fatti visti nei giorni, idee del proprietario, idee
    inventate; da manuale e fuori dagli schemi. Si mettono **in ordine di guadagno atteso** (guadagno se riesce × probabilità). Nessuna idea si
@@ -68,7 +70,7 @@ Gli anni sono quelli delle crypto; ogni area usa i suoi due periodi. Chi scrive 
    `research/VAULT.md`). Le prove si calcolano e si giudicano solo sul periodo di sviluppo; il periodo chiuso si apre una volta sola per la
    prova che ha passato esame e revisione, con lo stesso codice, prima del paper. Per le altre prove resta chiuso. Un controllo nel codice
    impedisce di salvare serie del periodo chiuso.
-4. **L'esame**: probabilità che non sia fortuna (lo Sharpe corretto, contando le famiglie di prove simili) da 0,80, ogni anno positivo, t
+4. **L'esame**: il voto minimo resta lo stesso per tutte, **senza contare le altre prove** (azioni dall'11 dicembre, crypto dal 29 dicembre 2026): probabilità che non sia fortuna da 0,80, ogni anno positivo, t
    robusto da 3; costi veri del mercato; ogni variante registrata, anche fallita; i registri non si troncano mai.
 5. **Il giudizio** lo dà backtest-auditor (passa, non passa, non si sa); chi scrive una strategia non la giudica, chi la giudica non la
    modifica. Poi paper, demo con l'ok del proprietario, confronto settimanale, scelta del capitale, soldi veri con l'ok del proprietario.

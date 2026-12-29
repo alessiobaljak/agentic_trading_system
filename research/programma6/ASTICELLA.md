@@ -198,3 +198,14 @@ con settimane che si alternano guadagnerebbe fino a circa il 40% sul t); V scart
 rientrerebbe la 113 N3G, circa −0,011 su ogni candidata). Togliere da V anche la
 55 C3 non sposta niente: sta nella famiglia di G1, già fuori. Restano aperte anche le idee del programma 5 fuori dal mazzo e la regola
 sugli anni parziali (sezione 6).
+
+## 8. L'esame in vigore dal 29 dicembre 2026: il voto minimo resta lo stesso, decisione del proprietario
+
+Le parole del proprietario (29 dicembre 2026, testo intero in `docs/decisioni_del_proprietario.md`): «Si voto minimo resta lo stesso», alla domanda «Tolgo dall'esame delle crypto il conto delle altre prove?». Segue la regola
+di pietra dello stesso giorno (`research/VAULT.md`): ogni strategia è indipendente. Per le azioni era già così dall'11 dicembre.
+
+**L'esame** (`asticella.esame`, parte `in_vigore`): una prova è «PROMETTENTE» se il netto è positivo, **ogni anno solare è positivo**, il **t robusto** (Newey e West, 4 settimane di ritardo) è almeno **3** e la **probabilità che
+non sia fortuna** è almeno **0,80**, calcolata solo sulla serie della strategia (`probabilita_da_sola`: lo Sharpe vero sopra zero, sulle settimane efficaci). Non entrano più né il numero delle prove (N) né la dispersione delle altre (V).
+
+**Detto onestamente**: senza il conto, il t da 3 è di gran lunga la condizione più severa (da solo vale una probabilità di circa 0,999), e lo 0,80 non ferma quasi più nessuno. Passerà qualche idea fortunata in più: la fermano ogni
+anno positivo, la revisione e il 2025-2026 visto una volta sola. Per questo le varianti restano poche e scritte prima (al massimo tre per prova) e si riportano tutte. La regola di prima resta accanto, non ufficiale (`regola_fino_al_29_dicembre`).

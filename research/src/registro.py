@@ -37,6 +37,7 @@ from pathlib import Path
 
 REGISTRO = Path(__file__).resolve().parents[1] / "REGISTRO.md"
 RADICE_P5 = Path(__file__).resolve().parents[1] / "programma5"
+REGISTRO_AZIONI = Path(__file__).resolve().parents[2] / "stock" / "REGISTRO.md"
 _RIGA = re.compile(r"^\|\s*(\d+)\s*\|(.*)$")
 _CONTO = re.compile(r"Totale nel conto:.*?=\s*\*\*(\d+)\*\*")
 
@@ -167,6 +168,18 @@ def senza_numeri(testo: str) -> str:
     return re.sub(r"\s*(→|->|:)?\s*\*{0,2}\s*(prova \d+: )?\b(non passa|passa|bocciata|promettente|no)\b.*$", "", t).strip()
 
 
+def doppioni_azioni(parola: str) -> list:
+    """Le prove delle azioni con quella parola: numero, idea, tipo e famiglia di `stock/REGISTRO.md`, mai lo stato e l'esito."""
+    if not REGISTRO_AZIONI.exists():
+        return []
+    out = []
+    for r in REGISTRO_AZIONI.read_text(encoding="utf-8").splitlines():
+        c = [x.strip() for x in r.strip().strip("|").split("|")]
+        if len(c) >= 5 and c[0].isdigit() and parola in " ".join(c[2:5]).lower():
+            out.append(f"azioni {c[0]}: {_corto(senza_numeri(c[2]), 150)} ({_corto(senza_numeri(c[3]), 40)}; {_corto(senza_numeri(c[4]), 50)})")
+    return out
+
+
 def doppioni(dati: dict, parola: str) -> list:
     """Per chi scrive un'idea nuova: i nomi delle prove, delle idee e delle schede del programma 5 con quella parola, **senza risultati**."""
     w = parola.lower()
@@ -176,6 +189,7 @@ def doppioni(dati: dict, parola: str) -> list:
         testo = f.read_text(encoding="utf-8")
         if w in testo.lower():
             out.append(f"scheda {f.parent.name}: {_corto(senza_numeri(testo.splitlines()[0].lstrip('# ')), 130)}")
+    out += doppioni_azioni(w)
     return out or ["nessun doppione con questa parola: prova anche autore, titolo dello studio e meccanismo"]
 
 
@@ -188,7 +202,7 @@ def main(argv=None):
     a = p.parse_args(argv)
     dati = leggi(REGISTRO)     # il percorso letto qui (non il default della funzione): i test lo cambiano
     if a.doppioni:
-        print("\n".join(doppioni(dati, a.doppioni)[:60]))
+        print("\n".join(doppioni(dati, a.doppioni)[:80]))
         return
     if a.prova is not None:
         c = dati["prove"].get(a.prova)

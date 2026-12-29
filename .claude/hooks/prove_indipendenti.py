@@ -14,6 +14,9 @@ _VIETATI = [
     r"RISULTATI_", r"risultati_", r"vault_", r"aperture\.json", r"\baudits\b", r"\bgate2\b", r"\ballocazione\b", r"research/trials", r"REGISTRO\.md", r"research/INDEX",
     r"--(prova|riepilogo|cerca)\b", r"storico_mesi", r"MISURA", r"andremo_live", r"leve_di_profitto", r"state\.md", r"SESSION_STATE", r"CONFRONTO", r"ops/results",
     r"scout/idee_", r"programma5/(STATO|avanti|idee)", r"MIGLIORARE_", r"misure_(f5|g1)", r"paper/PAPER", r"paper\.json",
+    # le azioni (il proprietario, 29 dicembre 2026: «valga anche per la sessione delle stock»)
+    r"ELENCO_PROVE", r"stock/revisioni", r"stock/STATO", r"stock/backlog", r"stock/(paper|demo\w*)/", r"PROPOSTE_SCOUT", r"CHIUSO_TUTTE", r"CONTROLLO_ESAME", r"PROPOSTA_ANNI",
+    r"prova_\d+/(?!REGOLE\.md|[\w/]*\.py\b)",
 ]
 _LARGHE = re.compile(r"\b(grep|rg|find|git\s+(log|show|grep))\b")          # una ricerca larga nel repository mostra i risultati di tutti
 

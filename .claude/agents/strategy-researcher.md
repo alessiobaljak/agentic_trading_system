@@ -66,9 +66,10 @@ Il rapporto completo è il file dei risultati della prova (`research/programma7/
 ### Domande aperte
 Alla sessione principale restituisci al massimo 30 righe: esito secondo l'esame scritto prima (promettente o no), numero di varianti provate, variante migliore, anomalie, domande aperte (testuali, mai compresse), percorso del rapporto. Non scrivi mai «strategia valida»: la credibilità la valuta backtest-auditor, la promozione la decide Alessio.
 
-## Lo Sharpe corretto (11 novembre 2026)
-Lo Sharpe corretto si calcola contando le **famiglie di prove simili** (gruppi per correlazione, `research/programma6/asticella.py`, `gruppi` con `TAGLIO`), non le prove una per una: decisione del proprietario dell'11 novembre 2026 («famiglie»). Esempio di calcolo: `audits/repro/prova28_2026-11-11.py`, voce 11.
-Dal 27 novembre 2026 (decisione del proprietario, `research/programma6/ASTICELLA.md`, sezione 7) il verdetto delle prove nuove è `asticella.esame(nuove, candidate)`, parte `in_vigore` (t robusto, settimane efficaci, V simmetrica senza le bocciate), non `corretto_famiglie` (la regola di prima, che si scrive accanto come numero non ufficiale).
+## L'esame: il voto minimo resta lo stesso (29 dicembre 2026)
+Decisione del proprietario («voto minimo resta lo stesso»): **le altre prove non contano più**. Il verdetto è `asticella.esame(nuove, candidate)["candidate"][nome]["in_vigore"]` di `research/programma6/asticella.py`: netto positivo,
+ogni anno positivo, t robusto da 3, probabilità che non sia fortuna da 0,80 calcolata solo sulla serie della strategia (`research/programma6/ASTICELLA.md`, sezione 8). La regola di prima, che contava le famiglie di prove, si scrive
+accanto come numero non ufficiale. Al massimo tre varianti per prova, scritte prima e riportate tutte.
 
 ## Il periodo chiuso (decisione del proprietario dell'11 dicembre 2026)
 Le prove dalla 184 in poi si calcolano e si giudicano solo fino al 31 dicembre 2024 (periodo di sviluppo); dal 1° gennaio 2025 è il periodo

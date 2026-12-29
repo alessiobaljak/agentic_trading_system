@@ -55,3 +55,5 @@ valgono tutte e tre:
 ## 6. Verdetto
 TIENI se nessuna sfidante supera il punto 2; PROPONI CAMBIO altrimenti, con numeri e fonte. Senza approvazione: SOLO MISURE.
 Ogni lunedì dopo gate2-reconciler; non si cambia per un lunedì buono.
+
+**29 dicembre 2026 (decisione del proprietario, «voto minimo resta lo stesso»)**: lo Sharpe corretto da 0,80 si calcola senza contare le altre prove (`research/programma6/ASTICELLA.md`, sezione 8).
