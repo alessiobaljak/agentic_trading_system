@@ -1,9 +1,9 @@
 {
- "aggiornato": "2026-12-28T14:55-05:00",
+ "aggiornato": "2026-12-29T01:48-05:00",
  "primo_giro": false,
  "messaggio": null,
  "ultimo_giro": "2026-12-22",
- "prossimo_giro": "2026-12-28",
+ "prossimo_giro": "2026-12-29",
  "conto": {
   "valore": 99870.72,
   "parti": 49871.15,
@@ -128,8 +128,8 @@
    "chiusa": null,
    "prossima": {
     "regola": "Ogni giorno: SPY se ieri il VIX a 9 giorni non superava il VIX, fuori se lo superava.",
-    "testo": "Controlla ogni giorno alle 15:40; il prossimo giro è lunedì 28/12/2026.",
-    "data": "2026-12-28"
+    "testo": "Controlla ogni giorno alle 15:40; il prossimo giro è martedì 29/12/2026.",
+    "data": "2026-12-29"
    },
    "uguale_a": [
     20,
@@ -176,8 +176,8 @@
    "chiusa": "2026-12-23",
    "prossima": {
     "regola": "",
-    "testo": "Chiusa da te il 23/12/2026: vende tutto al prossimo giro, lunedì 28/12/2026.",
-    "data": "2026-12-28"
+    "testo": "Chiusa da te il 23/12/2026: vende tutto al prossimo giro, martedì 29/12/2026.",
+    "data": "2026-12-29"
    },
    "uguale_a": [
     20,
@@ -224,8 +224,8 @@
    "chiusa": null,
    "prossima": {
     "regola": "I titoli di Stato (IEF) negli ultimi 3 giorni di borsa del mese.",
-    "testo": "Compra l'IEF alle 15:40 del 28/12/2026 e lo tiene fino al 31/12/2026. Poi dal 26/1/2027 al 29/1/2027.",
-    "data": "2026-12-28"
+    "testo": "Tiene l'IEF fino al 31/12/2026: vende alle 15:40 di quel giorno. Poi di nuovo dal 26/1/2027 al 29/1/2027.",
+    "data": "2026-12-31"
    },
    "uguale_a": []
   },
@@ -302,13 +302,13 @@
    "nome": "La notte fra azioni",
    "leva": 1,
    "partenza": 10000.0,
-   "valore": 9658.85,
-   "guadagno": -341.15,
-   "guadagno_pct": -3.41,
-   "spy_pct": 1.77,
+   "valore": 9634.08,
+   "guadagno": -365.92,
+   "guadagno_pct": -3.66,
+   "spy_pct": 1.54,
    "dal": "2026-12-18",
-   "al": "2026-12-24",
-   "notti": 4
+   "al": "2026-12-28",
+   "notti": 5
   },
   {
    "chiave": "13-notte-L2",
@@ -316,13 +316,13 @@
    "nome": "La notte fra azioni",
    "leva": 2,
    "partenza": 10000.0,
-   "valore": 9324.78,
-   "guadagno": -675.22,
-   "guadagno_pct": -6.75,
-   "spy_pct": 1.77,
+   "valore": 9276.94,
+   "guadagno": -723.06,
+   "guadagno_pct": -7.23,
+   "spy_pct": 1.54,
    "dal": "2026-12-18",
-   "al": "2026-12-24",
-   "notti": 4
+   "al": "2026-12-28",
+   "notti": 5
   }
  ],
  "ha_stato_md": true,
