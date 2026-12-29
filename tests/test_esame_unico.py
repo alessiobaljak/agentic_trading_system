@@ -150,8 +150,13 @@ def test_esame_su_un_mazzo_finto_come_a_mano(monkeypatch):
     assert iv["settimane_efficaci"] == m["w_eff"] < 300                                           # settimane legate: meno di 300
     assert iv["settimane_usate"] == ast.SETTIMANE_EFFICACI and iv["ritardi"] == 4
     assert iv["t"] == pytest.approx(m["t"], abs=1e-12)
-    assert iv["probabilita"] == pytest.approx(m["p"], abs=1e-12)
-    assert iv["esito"] == ast.verdetto(m["misure"]["annuo"], iv["per_anno"], m["t"], m["p"], "t robusto")
+    # dal 29 dicembre 2026 il voto minimo non conta le altre prove; il conto del 27 novembre resta accanto con gli stessi numeri
+    sola = ast.probabilita_da_sola(m["misure"]["sharpe"], m["w_eff"], m["misure"]["asimmetria"], m["misure"]["curtosi"])
+    assert iv["probabilita"] == pytest.approx(sola, abs=1e-12) and iv["probabilita"] > m["p"]
+    assert iv["esito"] == ast.verdetto(m["misure"]["annuo"], iv["per_anno"], m["t"], sola, "t robusto")
+    nov = c["non_ufficiali"]["regola_fino_al_29_dicembre"]
+    assert nov["probabilita"] == pytest.approx(m["p"], abs=1e-12) and nov["passerebbe"] == (nov["esito"] == "PROMETTENTE")
+    assert nov["esito"] == ast.verdetto(m["misure"]["annuo"], iv["per_anno"], m["t"], m["p"], "t robusto")
     assert R["in_vigore"]["bocciate"] == ["157 A", "157 B"]
     assert not any("157 A" in g for g in R["in_vigore"]["fuori_da_v_vincenti"])
     assert any("161 A" in g for g in R["in_vigore"]["fuori_da_v_vincenti"])                        # t sopra +3: fuori da V
@@ -181,7 +186,9 @@ def test_esame_di_una_candidata_senza_serie_usa_le_settimane_semplici():
     assert iv["settimane_efficaci"] == 200 and iv["t"] == pytest.approx(2.4 * math.sqrt(200 / 52), abs=1e-12)
     gr = ast.gruppi(serie, ast.TAGLIO)
     V, N = _v_simmetrica(gr, serie, soli), len(ast.per_v(gr, soli, False))
-    assert iv["probabilita"] == pytest.approx(te.sharpe_corretto(2.4, 200, 0.0, 3.0, V, 52, n_prove=N), abs=1e-12)   # la V in vigore
+    assert iv["probabilita"] == pytest.approx(ast.probabilita_da_sola(2.4, 200, 0.0, 3.0), abs=1e-12)
+    nov = c["non_ufficiali"]["regola_fino_al_29_dicembre"]
+    assert nov["probabilita"] == pytest.approx(te.sharpe_corretto(2.4, 200, 0.0, 3.0, V, 52, n_prove=N), abs=1e-12)   # la V del 27 novembre
     assert "t robusto" not in iv["esito"] and c["non_ufficiali"]["controllo_13_ritardi"] is None
 
 
@@ -245,14 +252,15 @@ def test_g1_alla_prova_57_0_945_con_la_regola_di_allora_0_931_con_quella_nuova()
     assert prima["famiglie"] == 65 and prima["in_v"] == 58 and prima["deviazione_v"] == pytest.approx(0.5667, abs=1e-4)
     assert c["non_ufficiali"]["regola_fino_al_27_novembre"]["probabilita"] == pytest.approx(0.9451, abs=1e-4)
     assert c["non_ufficiali"]["regola_fino_al_27_novembre"]["esito"] == "PROMETTENTE"
-    # la regola nuova sullo stesso mazzo: 0,931, sempre promettente
+    # la regola del 27 novembre sullo stesso mazzo: 0,931, sempre promettente (accanto dal 29 dicembre)
     assert R["in_vigore"]["famiglie"] == 65 and R["in_vigore"]["in_v"] == 57
     assert R["in_vigore"]["deviazione_v"] == pytest.approx(0.5184, abs=1e-4)
     assert c["in_vigore"]["settimane_efficaci"] == 186 and c["in_vigore"]["t"] == pytest.approx(3.75, abs=0.01)   # audit esame-2
-    assert c["in_vigore"]["probabilita"] == pytest.approx(0.9313, abs=1e-4)
-    assert c["in_vigore"]["esito"] == "PROMETTENTE"
+    nov = c["non_ufficiali"]["regola_fino_al_29_dicembre"]
+    assert nov["probabilita"] == pytest.approx(0.9313, abs=1e-4) and nov["esito"] == "PROMETTENTE"
+    assert c["in_vigore"]["probabilita"] > 0.999 and c["in_vigore"]["esito"] == "PROMETTENTE"
     assert R["non_ufficiali"]["a_senza_incasso_fisso"]["tolte"] == []             # alla 57 non c'erano le prove a incasso fisso
-    assert c["non_ufficiali"]["a_senza_incasso_fisso"]["probabilita"] == pytest.approx(c["in_vigore"]["probabilita"], abs=1e-12)
+    assert c["non_ufficiali"]["a_senza_incasso_fisso"]["probabilita"] == pytest.approx(nov["probabilita"], abs=1e-12)
     assert c["non_ufficiali"]["controllo_13_ritardi"]["settimane_efficaci"] == 147
     assert c["non_ufficiali"]["controllo_13_ritardi"]["probabilita"] == pytest.approx(0.9065, abs=1e-4)
 
@@ -282,18 +290,20 @@ def test_mazzo_fino_alla_169_regola_nuova_e_regola_di_prima_accanto():
         assert c["probabilita"] == pytest.approx(atteso, abs=2e-4), nome
         assert c["t"] > 4.5 and c["esito"].startswith("NON PROMETTENTE: probabilita' che non sia fortuna"), nome
         assert not c["passerebbe"]
-    # la regola in vigore dal 27 novembre: V simmetrica senza 157 (149 famiglie in V), t robusto, settimane efficaci
+    # la regola dal 27 novembre al 29 dicembre, accanto: V simmetrica senza 157 (149 famiglie in V), t robusto, settimane efficaci
     assert R["in_vigore"]["in_v"] == 149 and R["in_vigore"]["deviazione_v"] == pytest.approx(0.5798, abs=1e-4)
     assert R["in_vigore"]["bocciate"] == ["157 A", "157 B"]
     attesi = {"57 G1": (0.7646, 3.720, 186), "168 A": (0.8419, 3.905, 178), "168 B": (0.8524, 3.956, 178),
               "169 A": (0.7821, 3.829, 193), "169 B": (0.8506, 4.115, 199)}
     for nome, (p, t, w) in attesi.items():
         iv = R["candidate"][nome]["in_vigore"]
-        assert iv["probabilita"] == pytest.approx(p, abs=2e-4), nome
+        nov = R["candidate"][nome]["non_ufficiali"]["regola_fino_al_29_dicembre"]
+        assert nov["probabilita"] == pytest.approx(p, abs=2e-4), nome
         assert iv["t"] == pytest.approx(t, abs=2e-3) and iv["settimane_efficaci"] == w, nome
         assert iv["ogni_anno_positivo"] and iv["settimane_usate"] == ast.SETTIMANE_EFFICACI
-        assert iv["esito"] == ("PROMETTENTE" if p >= 0.80 else "NON PROMETTENTE: probabilita' che non sia fortuna "
-                               f"{iv['probabilita']:.2f} sotto 0,80"), nome
+        assert nov["esito"] == ("PROMETTENTE" if p >= 0.80 else "NON PROMETTENTE: probabilita' che non sia fortuna "
+                                f"{nov['probabilita']:.2f} sotto 0,80"), nome
+        assert iv["esito"] == "PROMETTENTE" and iv["probabilita"] > 0.999, nome       # il voto minimo di oggi: le altre prove non contano
     # accanto: (a) senza 157, 159 e 161 e il controllo con 13 ritardi (168 B)
     u = R["candidate"]["168 B"]["non_ufficiali"]
     assert R["non_ufficiali"]["a_senza_incasso_fisso"]["famiglie"] == 198
