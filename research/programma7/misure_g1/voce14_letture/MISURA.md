@@ -1,14 +1,12 @@
 # La misura della voce 14 di G1
 
-Regole: `VOCE14_REGOLE.md`, punti 6-9. Script: `research/programma7/misure_g1/voce14_misura.py`. Generato il 2026-12-28T04:25:38+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (impronte dei file in `misura.json`).
+Regole: `VOCE14_REGOLE.md`, punti 6-9. Script: `research/programma7/misure_g1/voce14_misura.py`. Generato il 2026-12-29T04:25:40+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (impronte dei file in `misura.json`).
 
-**Esito: IN CORSO.** Mattine lette 35; mattine con almeno un «sì» e misura completa 15; «sì» con la misura completa 18. Media delle differenze (sì meno le altre) -0.85 punti, t -1.33, soglia del t di oggi 2.09 (f = 0.90; da 10 mattine con un «sì» e 10 «sì»). Prima di 20 mattine e 20 «sì» non si dice mai «non serve».
+**Esito: IN CORSO.** Mattine lette 36; mattine con almeno un «sì» e misura completa 16; «sì» con la misura completa 19. Media delle differenze (sì meno le altre) -0.69 punti, t -1.13, soglia del t di oggi 2.04 (f = 0.95; da 10 mattine con un «sì» e 10 «sì»). Prima di 20 mattine e 20 «sì» non si dice mai «non serve».
 
-«Sì» salite più del 10%: 0 su 18. Fiammate sopra il 10% fra le «no» delle stesse mattine (mancate): 30. Effetto sul conto di G1 delle monete «sì» (somma peso × rendimento, in punti del conto; negativo = perdita per G1): +0.88 punti.
+«Sì» salite più del 10%: 0 su 19. Fiammate sopra il 10% fra le «no» delle stesse mattine (mancate): 31. Effetto sul conto di G1 delle monete «sì» (somma peso × rendimento, in punti del conto; negativo = perdita per G1): +0.72 punti.
 
-Secondo orizzonte, solo descrittivo (24 ore dalla stessa ora): media delle differenze 0.38 punti su 15 mattine.
-
-Mattine con un «sì» scritto ma non misurabili (orizzonte non finito): 2026-12-26.
+Secondo orizzonte, solo descrittivo (24 ore dalla stessa ora): media delle differenze 0.34 punti su 16 mattine.
 
 ## Ogni mattina con almeno un «sì»
 
@@ -31,7 +29,7 @@ Rendimenti dalla partenza (prima ora intera dopo il commit) all'apertura delle 0
 | 2026-12-17 | ZRO (-8.33%, -1.10%) | -1.10% | +3.09% | -4.19 | 0 | SKY, INIT, AKE, RIVER | +0.09 | -3.76 |
 | 2026-12-24 | ASTER (-10.69%, +1.19%); VVV (-8.09%, +4.08%) | +2.64% | +0.70% | +1.94 | 0 | LIT | -0.46 | +1.40 |
 | 2026-12-25 | VVV (-7.63%, -2.16%) | -2.16% | +1.91% | -4.07 | 0 | IDOL, EVAA | +0.16 | -2.68 |
-| 2026-12-26 | n/c | | | | | | | |
+| 2026-12-26 | VVV (-8.72%, +1.83%) | +1.83% | +0.20% | +1.63 | 0 | SKYAI | -0.16 | -0.27 |
 
 ## Come ho letto le regole (scelte da controllare)
 

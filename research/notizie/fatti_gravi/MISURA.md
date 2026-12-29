@@ -1,28 +1,28 @@
 # La misura dei fatti gravi (idea 158)
 
-Regole: `research/notizie/FATTI_GRAVI.md`, punti 6-8. Script: `research/notizie/fatti_gravi_misura.py`. Generato il 2026-12-28T04:25:37+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (file giornalieri, impronte in `misura.json`).
+Regole: `research/notizie/FATTI_GRAVI.md`, punti 6-8. Script: `research/notizie/fatti_gravi_misura.py`. Generato il 2026-12-29T04:25:39+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (file giornalieri, impronte in `misura.json`).
 
-**Esito: NON SERVE.** Casi segnati 58, contati (senza i ripetuti nei 7 giorni) 54, con i 7 giorni completi 42. Media netta a 7 giorni +0.75%, t sui casi 0.31, t con i giorni insieme 0.97 (23 giorni), direzione giusta 24/42 (+57%), soglia del t di oggi 2.00 (da 15 casi; a 40 casi 2). Prima dei 40 casi non si dice mai «non serve».
+**Esito: NON SERVE.** Casi segnati 59, contati (senza i ripetuti nei 7 giorni) 55, con i 7 giorni completi 44. Media netta a 7 giorni +1.12%, t sui casi 0.48, t con i giorni insieme 1.09 (24 giorni), direzione giusta 26/44 (+59%), soglia del t di oggi 2.00 (da 15 casi; a 40 casi 2). Prima dei 40 casi non si dice mai «non serve».
 
 ## Per orizzonte (casi contati, rendimento netto: segno girato per «giù», meno il Bitcoin, spese tolte)
 
 | orizzonte | casi | media netta | t sui casi | giorni | t con i giorni insieme | direzione giusta |
 |---|---|---|---|---|---|---|
 | 1 giorni | 53 | -0.43% | -0.32 | 28 | -0.44 | 24/53 (+45%) |
-| 3 giorni | 49 | +1.87% | 0.93 | 26 | 0.74 | 28/49 (+57%) |
-| 7 giorni | 42 | +0.75% | 0.31 | 23 | 0.97 | 24/42 (+57%) |
+| 3 giorni | 50 | +1.17% | 0.56 | 27 | 0.24 | 28/50 (+56%) |
+| 7 giorni | 44 | +1.12% | 0.48 | 24 | 1.09 | 26/44 (+59%) |
 
 ## A 7 giorni, per gruppo
 
 | gruppo | casi | media netta | t | direzione giusta |
 |---|---|---|---|---|
 | forza 2 | 5 | +3.28% | 0.27 | 3/5 (+60%) |
-| forza 1 | 37 | +0.41% | 0.18 | 21/37 (+57%) |
+| forza 1 | 39 | +0.85% | 0.38 | 23/39 (+59%) |
 | notizia di meno di 6 ore | 3 | -3.57% | -0.82 | 2/3 (+67%) |
-| notizia di più di 12 ore | 24 | +2.25% | 0.61 | 16/24 (+67%) |
+| notizia di più di 12 ore | 25 | +2.45% | 0.69 | 17/25 (+68%) |
 | solo su | 24 | -4.62% | -2.21 | 10/24 (+42%) |
-| solo giù | 18 | +7.91% | 1.77 | 14/18 (+78%) |
-| senza VVV del 26 novembre | 41 | +1.10% | 0.45 | 24/41 (+59%) |
+| solo giù | 20 | +8.02% | 2.00 | 16/20 (+80%) |
+| senza VVV del 26 novembre | 43 | +1.47% | 0.62 | 26/43 (+60%) |
 | solo i casi aggiunti da una correzione | 4 | -8.44% | -0.96 | 2/4 (+50%) |
 
 ## Ogni caso
@@ -77,18 +77,19 @@ Rendimenti netti. «Partenza» = prima ora intera dopo il commit. «n/c» = oriz
 | 2026-12-19 | CCUSDT | su | 1 | 13.3 | 12-19 05:00 | 7e47c6f | -1.12% | +6.62% | +9.19% |  |
 | 2026-12-19 | GALAUSDT | giù | 2 | 9.1 | 12-19 05:00 | 7e47c6f | -2.48% | +9.89% | +13.71% |  |
 | 2026-12-19 | INJUSDT | su | 1 | 7 | 12-19 05:00 | 7e47c6f | +0.43% | +1.65% | -2.08% |  |
-| 2026-12-20 | EVAAUSDT | giù | 1 | 6.6 | 12-20 05:00 | 4d377d5 | +5.47% | +10.61% | n/c |  |
-| 2026-12-20 | XTZUSDT | giù | 1 | 20.2 | 12-20 05:00 | 4d377d5 | -3.93% | +4.40% | n/c |  |
+| 2026-12-20 | EVAAUSDT | giù | 1 | 6.6 | 12-20 05:00 | 4d377d5 | +5.47% | +10.61% | +10.68% |  |
+| 2026-12-20 | XTZUSDT | giù | 1 | 20.2 | 12-20 05:00 | 4d377d5 | -3.93% | +4.40% | +7.27% |  |
 | 2026-12-21 | METISUSDT | giù | 1 | 17.8 | 12-21 05:00 | 58a74ed | +2.39% | -1.12% | n/c |  |
 | 2026-12-21 | ONDOUSDT | giù | 1 | 6.6 | 12-21 05:00 | 58a74ed | +17.95% | +16.32% | n/c |  |
 | 2026-12-21 | TACUSDT | giù | 1 | 0.8 | 12-21 05:00 | 58a74ed | +4.48% | +16.97% | n/c |  |
 | 2026-12-22 | BTWUSDT | giù | 1 | 18 | 12-22 05:00 | 1af6b94 | +25.37% | +47.17% | n/c |  |
 | 2026-12-22 | XVSUSDT | giù | 1 | 18.6 | 12-22 05:00 | 1af6b94 | -0.69% | -1.98% | n/c |  |
-| 2026-12-24 | DIAUSDT | su | 1 | 20.4 | 12-24 05:00 | 8a735f5 | -23.04% | n/c | n/c |  |
+| 2026-12-24 | DIAUSDT | su | 1 | 20.4 | 12-24 05:00 | 8a735f5 | -23.04% | -32.93% | n/c |  |
 | 2026-12-25 | INITUSDT | giù | 1 | 19.6 | 12-25 05:00 | 6515cb5 | -12.52% | n/c | n/c |  |
 | 2026-12-25 | MANTRAUSDT | giù | 1 | 22.7 | 12-25 05:00 | 6515cb5 | -0.03% | n/c | n/c |  |
 | 2026-12-25 | RVNUSDT | giù | 1 | 22.7 | 12-25 05:00 | 6515cb5 | -3.03% | n/c | n/c |  |
 | 2026-12-27 | MANTAUSDT | giù | 1 | 21.1 | 12-27 05:00 | 8478ab5 | n/c | n/c | n/c |  |
+| 2026-12-29 | 1000XECUSDT | giù | 1 | 16.1 | 12-29 05:00 | 579f4d0 | n/c | n/c | n/c |  |
 
 ## Come ho letto le regole (scelte da controllare)
 
