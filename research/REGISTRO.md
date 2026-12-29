@@ -924,3 +924,11 @@ Trovate ma già fatte o varianti (non si rifanno): il funding molto negativo sul
 340. **La rottura dell'escursione di ieri, in giornata** (strategy-scout, 29 dicembre, giro delle 20:17; Larry Williams 1999) → **prova 310: no** (regole `programma7/TRECENTODECIMA.md`).
 341. **La rottura dell'area di rumore in giornata su Bitcoin ed Ether** (stesso giro; Zarattini e altri 2024): in coda.
 342. **Il premio del Tether sul dollaro come segnale per il Bitcoin** (stesso giro): in coda, dato da scaricare, perché ambiguo.
+343. **Ordine in attesa agganciato al prezzo a pronti: si riempie solo se il contratto si stacca** (strategy-scout, 29 dicembre sera; richiesta del proprietario «cercane altre così») → **prova 311**.
+344. **Ordine in attesa dove scatta la liquidazione dei compratori a leva appena entrati** (stessa ricerca; interesse aperto) → **prova 312**.
+345. **Ordine in attesa sulla moneta che si stacca dalle sue simili** (stessa ricerca): in coda, servono i minuti.
+346. **Ordini profondi sulle monete appena quotate** (stessa ricerca): in coda, dati presenti (560 cadute del 10% in un'ora nel 2021-2024).
+347. **L'ora in cui Binance abbassa la leva massima di una moneta** (stessa ricerca): in coda, casi non contati.
+348. **L'ora prima di un funding estremo** (stessa ricerca): in coda.
+349. **Gli sblocchi di gettoni con ordini in attesa** (stessa ricerca): in coda, pochi casi.
+350. **I contratti in chiusura** (stessa ricerca): non si prova da sola, solo 23 casi nel 2021-2024 (è il dato che manca, non una stima).
