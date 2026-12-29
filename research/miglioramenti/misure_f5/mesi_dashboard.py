@@ -131,21 +131,28 @@ def dal_14_dicembre() -> dict:
     return out
 
 
-SOLO_SVILUPPO = {   # le strategie nuove dal 27 dicembre 2026: il passato si ferma al 29 dicembre 2024, il 2025-2026 è chiuso (research/VAULT.md)
-    "paper_f5tl": ("risultati_trecentoduesima/giorni_SQ-C", "rendimento"),
-    "paper_come_demo/oab": ("risultati_trecentocinquesima/giorni_OA-B", "netto"),
-    "paper_come_demo/oac": ("risultati_trecentocinquesima/giorni_OA-C", "netto"),
+NUOVE = {   # le strategie nuove dal 27 dicembre 2026: lo sviluppo e, quando c'è, il periodo chiuso aperto il 29 dicembre (research/vault/aperture.json)
+    "paper_f5tl": ("risultati_trecentoduesima", "SQ-C", "rendimento"),
+    "paper_come_demo/oab": ("risultati_trecentocinquesima", "OA-B", "netto"),
+    "paper_come_demo/oac": ("risultati_trecentocinquesima", "OA-C", "netto"),
 }
+FINE_CHIUSO = 20814                                        # 27 dicembre 2026, il giorno prima della partenza nel bot
 
 
 def aggiungi_nuove(out: dict) -> None:
-    """I mesi del 2021-2024 delle strategie nuove (il proprietario, 29 dicembre 2026: «non hanno grafico mese per mese»)."""
-    for k, (nome, colonna) in SOLO_SVILUPPO.items():
-        r = pd.read_csv(P7 / f"{nome}.csv.gz", index_col=0)[colonna].astype(float)
-        assert r.index.is_unique and (np.diff(r.index) == 1).all() and r.notna().all() and r.index[0] == 18631 and r.index[-1] == 20086, k
+    """I mesi delle strategie nuove (il proprietario, 29 dicembre 2026: «non hanno grafico mese per mese», poi «manca tutto 2025 e 2026»)."""
+    for k, (cartella, nome, colonna) in NUOVE.items():
+        r = pd.read_csv(P7 / cartella / f"giorni_{nome}.csv.gz", index_col=0)[colonna].astype(float)
+        chiuso = P7 / cartella / f"vault_giorni_{nome}.csv.gz"
+        if chiuso.exists():
+            r = pd.concat([r, pd.read_csv(chiuso, index_col=0)[colonna].astype(float)])
+        fine = FINE_CHIUSO if chiuso.exists() else 20086
+        assert r.index.is_unique and (np.diff(r.index) == 1).all() and r.notna().all() and r.index[0] == 18631 and r.index[-1] == fine, k
         d = pd.to_datetime(r.index.to_numpy() * 86400, unit="s")
+        gg = pd.Series(r.to_numpy(), index=d.strftime("%Y-%m-%d"))
         out["strategie"][k] = {"dal": d[0].strftime("%Y-%m-%d"), "al": d[-1].strftime("%Y-%m-%d"),
-                               "mesi": {m: round(float(v), 6) for m, v in ((1 + r).groupby(d.strftime("%Y-%m")).prod() - 1).items()}, "giorni": {}}
+                               "mesi": {m: round(float(v), 6) for m, v in ((1 + r).groupby(d.strftime("%Y-%m")).prod() - 1).items() if m < GIORNI_DAL[:7]},
+                               "giorni": {g: round(float(v), 6) for g, v in gg[gg.index >= GIORNI_DAL].items()}}
         print(f"{k:20s} al {out['strategie'][k]['al']} " + " ".join(f"{a}:{100 * v:+.0f}%" for a, v in ((1 + r).groupby(d.year).prod() - 1).items()))
 
 

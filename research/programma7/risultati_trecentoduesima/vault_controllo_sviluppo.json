@@ -1,0 +1,31 @@
+{
+ "commit": "b756697",
+ "F5": {
+  "composto": 28.188759928237037,
+  "composto_salvato": 28.188759928237037,
+  "scarto_massimo_giorno_dal_salvato": 9.952975943416931e-17,
+  "scarto_dalla_funzione_originale": 0.0,
+  "sharpe_365": 2.1404863586417373,
+  "discesa_oraria": -0.4295893191275929,
+  "regge": true
+ },
+ "F5TB": {
+  "composto": 86.19163702062552,
+  "composto_salvato": 86.19163702062552,
+  "scarto_massimo_giorno_dal_salvato": 9.974659986866641e-17,
+  "scarto_dalla_funzione_originale": 0.0,
+  "sharpe_365": 2.2996916575981676,
+  "discesa_oraria": -0.37768341448601206,
+  "regge": true
+ },
+ "SQ-C": {
+  "composto": 110.59961291842727,
+  "composto_salvato": 110.59961291842727,
+  "scarto_massimo_giorno_dal_salvato": 9.985502008591496e-17,
+  "scarto_dalla_funzione_originale": 0.0,
+  "sharpe_365": 2.495128299074586,
+  "discesa_oraria": -0.3753451122924739,
+  "regge": true
+ },
+ "regge": true
+}

@@ -132,7 +132,7 @@ const DI_PARTENZA: DefStrategia[] = [
   },
   {
     ramo: 'paper_f5tl', pagina: 'f5tendenzacomprate', breve: 'F5 tendenza comprate', nome: 'F5 con la tendenza solo sulle comprate', tipo: 'paper',
-    base: 'capitale', colore: 'var(--serie-15)', primoGiornoDallaBase: true, unita: '$', senzaPassato: true,
+    base: 'capitale', colore: 'var(--serie-15)', primoGiornoDallaBase: true, unita: '$',
     descrizione: 'Come F5 con la tendenza e il tetto al 50%, ma la tendenza sceglie solo le monete da comprare; le vendute sono quelle di F5.',
   },
   {

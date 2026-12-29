@@ -145,3 +145,65 @@ Nessuna.
 
 ### Letture delle regole scelte
 Le 17 di `verifica_trecentoduesima.md`, accettate. In più, nel calcolo: giri alla chiusura da stop = somma dei pesi di inizio settimana; la settimana di riapertura vale l'intera somma dei pesi; il controllo sulle basi salvate cambiato come detto sopra.
+
+## Il periodo chiuso, 30 dicembre 2024 - 27 dicembre 2026 (calcolato il 29 dicembre 2026)
+
+Regole: ultima sezione di `TRECENTODUESIMA.md` (f1f3fb5, criterio corretto in b756697 prima dei numeri). Programma `trecentoduesima_chiuso.py`: stesso codice della prova (296, 275, 278, 282 e 302), motore dal 4 gennaio 2021, serie lette dal 30 dicembre 2024 con il capitale riportato a 1; 728 giorni, 104 settimane, 300%, stop sulle chiusure orarie.
+Prima del calcolo lo stesso programma ha rifatto lo sviluppo: composto identico (SQ-C +11060%, F5TB +8619%, F5 +2819%; scarto giornaliero massimo 1e-16). Nella corsa continua il 2021-2024 resta identico al file dello sviluppo. Parità dei pesi con le funzioni del bot passata su tutte le settimane.
+
+| serie | composto 2025-2026 | 2025 | 2026 | Sharpe | Sharpe dello sviluppo | discesa (orarie) | discesa dello sviluppo | stop nel periodo |
+|---|---|---|---|---|---|---|---|---|
+| SQ-C | +1474,4% | +254,8% | +338,1% | 2,58 | 2,50 | -31,0% | -37,5% | nessuno |
+| F5TB | +3802,7% | +390,4% | +685,6% | 3,09 | 2,30 | -34,6% | -37,8% | nessuno |
+| F5 | +219,8% | +94,4% | +62,4% | 1,61 | 2,14 | -45,9% | -43,0% | 2026-08-06 |
+
+Il composto comprende il 30 e 31 dicembre 2024 (+1,3% per tutte e tre), che non stanno né nel 2025 né nel 2026.
+
+### Verdetto di SQ-C, riga per riga
+* Netto positivo: +1474,4%. **Passa.**
+* Sharpe almeno la metà di quello dello sviluppo: 2,58 contro un minimo di 1,25. **Passa.**
+* Discesa non oltre 1,5 volte: -31,0% contro un limite di -56,3%. **Passa.**
+* **Esito: passa il criterio di base**, quindi secondo le regole resta nel paper. Parenti della strategia avevano già visto quel periodo (278, 282): passare vale meno che per un'idea nuova.
+
+### I mesi
+
+| mese | SQ-C | F5TB | F5 |
+|---|---|---|---|
+| 2025-01 | +13,5% | +18,1% | +9,9% |
+| 2025-02 | +13,4% | +17,1% | +5,5% |
+| 2025-03 | +5,0% | +5,5% | +8,7% |
+| 2025-04 | +9,3% | +15,8% | -5,7% |
+| 2025-05 | -8,6% | -12,2% | -8,6% |
+| 2025-06 | +8,7% | +8,8% | +9,0% |
+| 2025-07 | +4,7% | +15,5% | +0,6% |
+| 2025-08 | +18,3% | +18,1% | +12,8% |
+| 2025-09 | +7,3% | +4,0% | +12,5% |
+| 2025-10 | +34,5% | +49,2% | +20,1% |
+| 2025-11 | +17,7% | +23,8% | +8,1% |
+| 2025-12 | +14,8% | +16,1% | -0,9% |
+| 2026-01 | -0,3% | +2,2% | +4,1% |
+| 2026-02 | +13,6% | +12,2% | +5,0% |
+| 2026-03 | +9,3% | +14,7% | +1,1% |
+| 2026-04 | +23,9% | +37,6% | -8,1% |
+| 2026-05 | +30,5% | +58,4% | +18,1% |
+| 2026-06 | +17,0% | +22,2% | -13,3% |
+| 2026-07 | -1,0% | +14,4% | -5,4% |
+| 2026-08 | -7,8% | -19,1% | -22,4% |
+| 2026-09 | +46,4% | +80,6% | +51,2% |
+| 2026-10 | -3,9% | -13,1% | +8,4% |
+| 2026-11 | +23,8% | +24,7% | +23,8% |
+| 2026-12 | +17,7% | +24,0% | +5,0% |
+
+### Cosa non torna o va saputo
+* Nello sviluppo SQ-C aveva un composto più alto di F5TB (+11060% contro +8619%); nel periodo chiuso è il contrario (+1474% contro +3803%) e anche lo Sharpe è più basso (2,58 contro 3,09). Il vantaggio della scomposizione non si ripete. Resta sopra F5.
+* Lo stop è controllato sulle chiusure orarie (come nella prova), non al minuto sul prezzo mark come nella 282: là F5TB scattò il 2 settembre 2026, qui no. SQ-C non è stata controllata al minuto, quindi non si sa se il bot si sarebbe fermato.
+* Confronto con la 282 sui 714 giorni comuni: con i file di oggi quasi ogni giorno differisce, ma le settimane sono uguali entro 0,2 punti (tranne quella dello stop di F5TB). La causa: allora mancavano candele orarie di molte monete (453 monete-settimana all'inizio di questo lavoro) e il valore restava fermo fino a domenica. Rileggendo i soli file di allora, F5 differisce in 1 giorno (6 agosto 2026, stop all'ora contro al minuto) e F5TB in 12, i 5 grandi dal 2 al 6 settembre 2026 per lo stop (`vault_confronto282.json`). Composto sui giorni comuni: F5 +241,0% contro +240,8%; F5TB +3478% contro +2431%.
+* Dati: pannello fino al 27 dicembre 2026 (aggiornamento del mattino), nessun funding stimato negli ultimi giorni; candele orarie mancanti scaricate con `scarico_ore` (`vault_scarico_ore.json`); nel calcolo nessuna monete-settimana senza candele. 31 ordini senza le candele dell'ora (contati a mercato dal motore, come sempre).
+
+### File
+`risultati_trecentoduesima/vault_giorni_{SQ-C,F5TB,F5}.csv.gz`, `vault_risultati.json`, `vault_controllo_sviluppo.json`, `vault_confronto282.json`, `vault_ore_mancanti.json`, `vault_scarico_ore.json`. Registro: `research/trials/trecentoduesima.csv` (nessuna variante nuova).
+
+### Letture delle regole scelte per il periodo chiuso
+1. Il motore parte dal 4 gennaio 2021, come nella 282: lo stato dello stop (massimo del conto) viene dal passato; il capitale mostrato riparte da 1 il 30 dicembre 2024.
+2. Due funzioni della prova hanno scritto dentro il numero 208 delle settimane di sviluppo (`periodi_F5` della 257 e `parita_e_cancello` della 302): ripetute dal loro testo cambiando solo quel numero, con controllo di identità sullo sviluppo.
+3. Discesa del criterio: quella sulle chiusure orarie. Sharpe sui giorni, 365 l'anno.

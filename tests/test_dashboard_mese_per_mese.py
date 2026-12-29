@@ -8,7 +8,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 RADICE = Path(__file__).resolve().parents[1]
-SOLO_SVILUPPO = {"paper_f5tl", "paper_come_demo/oab", "paper_come_demo/oac"}
+SOLO_SVILUPPO = {"paper_come_demo/oab", "paper_come_demo/oac"}
 STORICO = json.loads((RADICE / "dashboard" / "app" / "data" / "storico_mesi.json").read_text(encoding="utf-8"))
 
 
