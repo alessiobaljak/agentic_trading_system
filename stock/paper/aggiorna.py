@@ -82,6 +82,7 @@ import pandas as pd
 import requests
 
 from stock.ricerca import dati_comuni as dc, vault
+from stock.paper import ordine
 from stock.ricerca.prova_060 import prova as P60
 from stock.ricerca.prova_061 import prova as P61
 from stock.ricerca.prova_035 import prova as P35
@@ -211,6 +212,7 @@ def _guardia_56(inizio: pd.Timestamp, ultima: pd.Timestamp) -> None:
 
 
 def controlla_righe(righe: list) -> None:
+    ordine.controlla(r["linea"] for r in righe)          # la regola di pietra: una linea nuova solo dopo il 2025-2026 passato (stock/VAULT.md)
     for r in righe:
         prima = (INIZIO_35 if r["linea"] in LINEE_35 else INIZIO_NUOVE if r["linea"] in LINEE_20_50 else INIZIO_56 if r["linea"] in LINEE_56
                  else INIZIO_13 if r["linea"] in LINEE_13 + LINEE_13_LEVA else DECISIONE_88_96 if r["linea"] in LINEE_88_96

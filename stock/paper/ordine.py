@@ -1,0 +1,30 @@
+"""La regola di pietra nel paper (il proprietario, 29 dicembre 2026; `stock/VAULT.md`): una linea nuova entra solo se la sua prova ha passato il 2016-2024, poi il 2025-2026.
+Le linee di prima della regola sono elencate qui una per una e restano finche' il proprietario non decide. Una linea nuova si aggiunge in PROVA con il numero della sua prova (dalla 212)."""
+import json, re
+from pathlib import Path
+
+STOCK = Path(__file__).resolve().parents[1]
+PRIMA = {"60-V1", "60-V5", "61-V1", "61-V2", "35-IBS-QQQ", "20-vigilia", "50-VIX9D", "56-incertezza", "13-notte", "13-notte+1pb", "13-notte+2pb", "13-notte-L2", "88-IEF-fine-mese", "96-volatilità", "116-DIX-GEX", "153-SPY-IEF",
+         "175-T5", "176-T5-medie", "175-176-meta", "176-notte", "176-notte-1pb", "176-notte-spese"}
+MISURE = {"197-dieci", "197-dieci-spese", "197-dieci-netta", "197-dieci-netta-spese", "197-dieci-gratis", "208-soli-comprati"}          # entrate dal 26 al 28 dicembre senza il percorso: decide il proprietario
+CONFRONTI = {"SPY", "SPY-apertura", "QQQ"}
+PROVA: dict[str, int] = {}                                # linea nuova -> numero della prova
+
+
+class FuoriOrdine(Exception):
+    """Una linea vuole entrare nel paper senza aver passato il 2016-2024 e poi il 2025-2026."""
+
+
+def passata(prova: int, registro: Path | None = None, aperture: Path | None = None) -> bool:
+    """Vero se il 2025-2026 della prova e' stato aperto e la sua riga nel registro dice «passa il 2025-2026»."""
+    a, g = aperture or STOCK / "ricerca" / "aperture.json", registro or STOCK / "REGISTRO.md"
+    if not a.exists() or str(prova) not in json.loads(a.read_text(encoding="utf-8")): return False
+    riga = " ".join(r for r in g.read_text(encoding="utf-8").splitlines() if r.startswith(f"| {prova} |"))
+    return bool(re.search(r"(?<!non )passa il 2025-2026", riga, re.I)) and not re.search(r"non passa il 2025-2026", riga, re.I)
+
+
+def controlla(linee, prova=None, **k) -> None:
+    prova = PROVA if prova is None else prova
+    for l in sorted(set(linee) - PRIMA - MISURE - CONFRONTI):
+        if l not in prova: raise FuoriOrdine(f"la linea {l} non ha una prova in stock/paper/ordine.py (regola di pietra, stock/VAULT.md)")
+        if not passata(prova[l], **k): raise FuoriOrdine(f"la linea {l} (prova {prova[l]}) non ha passato il 2025-2026: prima quello, poi il paper (stock/VAULT.md)")

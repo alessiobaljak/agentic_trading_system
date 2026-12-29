@@ -1,5 +1,18 @@
 # Il periodo chiuso delle azioni (fissato l'11 dicembre 2026)
 
+## La regola di pietra (29 dicembre 2026, vince su tutto quello che segue)
+**OGNI STRATEGIA È INDIPENDENTE** (testo intero: `REGOLE_COMUNI.md`, sezione 4; il proprietario, 29 dicembre 2026: «voglio che questo sia scritto nella pietra»). Per le azioni:
+1. una strategia nuova si scrive e si prova **senza vedere né gli anni né i risultati delle altre** (incarichi fissi in `INCARICHI.md`, doppioni solo per nome);
+2. vede per la prima volta il **2016-2024**: calcolo, esame, revisione;
+3. solo se passa vede per la prima volta il **2025-2026**, con lo stesso codice e il criterio scritto prima;
+4. solo se passa anche quello va nel **paper**. L'ordine non si salta, nemmeno per una «misura»: nel dubbio si chiede al proprietario.
+
+Controlli nel codice: `ricerca/vault.py` (l'apertura), `paper/ordine.py` (il paper rifiuta una linea nuova senza il 2025-2026 passato), `test_regola_di_pietra.py`, `tests/test_prove_indipendenti.py` (le regole dalla 212).
+
+**Com'era fino al 29 dicembre 2026, detto onestamente**: gli incarichi della sessione allo scout e ai ricercatori contenevano lezioni e risultati di altre prove (l'ultimo il 28 dicembre, prove 206-209); la 210 è nata
+guardando i risultati della 143; sul 2025-2026 il 17 dicembre si è aperto per tutte le prove fino alla 85, anche bocciate; dal 26 al 28 dicembre sono entrate nel paper, come «misure», le linee 197 e 208, che non avevano
+fatto questo percorso. Le strategie già nel paper restano finché il proprietario non decide.
+
 Come per le crypto (`research/VAULT.md`) e come ha deciso il proprietario per le azioni l'11 dicembre 2026 («ogni nuova idea deve vedere
 solo i propri dati chiusi»):
 
