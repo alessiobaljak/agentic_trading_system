@@ -77,3 +77,5 @@ prove (`REGOLE_COMUNI.md`, sezione 4).
   dal simbolo; i numeri dei bilanci al loro giorno sono in `ricerca/dati/conti/` (`ricerca/scarica_conti.py`). Chi usa le aste conta anche 0,0043 $ per azione per lato (misura 193).
 * **Dal 28 dicembre 2026**: le barre giornaliere di Alpaca **a volume zero** si buttano prima di ogni conto: ripetono l'ultimo prezzo di titoli sospesi o usciti dalla borsa, a volte per mesi,
   e poi riprendono con un'altra società (83.383 barre su 9 milioni nei file della 176). Per un titolo che non c'è più si indica sempre la data (`asof`).
+* **Dal 29 dicembre 2026**: l'elenco dei titoli (`ricerca/dati/titoli_alpaca.csv`) **non ha molte società uscite dalla borsa** (per esempio TWTR, SIVB, ATVI): da solo non fa mai da universo, nemmeno per i
+  titoli presi a caso. Si parte da `simboli_noti()` di `ricerca/simboli.py` e si tengono i simboli che hanno barre in quei giorni.

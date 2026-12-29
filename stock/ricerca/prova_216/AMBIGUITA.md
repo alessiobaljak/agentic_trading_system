@@ -14,3 +14,15 @@
 11. **Rimescolato**: il titolo a caso ha, alla seduta prima dell'entrata, prezzo fra 0,5 e 2 volte e scambio medio in dollari (20 sedute) fra 0,5 e 2 volte quello vero; stessa somma in dollari, stessi giorni di entrata e uscita (comprese le 10 sedute a zero), uscita alla chiusura di mercato; rendimento dai prezzi corretti. I titoli a caso si prendono dalle barre giornaliere già scaricate nell'area. Seme 216.
 12. **Posizioni aperte** al 31/12/2024: valutate al mercato.
 13. **Controllo di git** sul file di regole: non eseguito (l'incarico vieta di leggere la storia di git).
+
+## Aggiunte il 2026-12-29 12:30:16 UTC, dopo la lettura dei documenti e prima di ogni prezzo
+14. **Scarico.** Scaricati 6.834 documenti: tutti gli SC 13E3 con «reverse stock split», tutti quelli con «odd lot» e «reverse/forward», e quelli con una frase di soglia («holders of fewer than», «own less than», «cashed out», «cash out» e simili: `scarica.py`). «fractional» e «cash» da soli non sono stati scaricati per intero (decine di migliaia). Controllo dei casi sfuggiti: sei frasi in più, 772 documenti di 575 società mai viste, nessun caso nuovo.
+15. **Prima del 2016.** Un caso il cui primo documento è del 2015 è fuori (Kansas City Life, China Housing).
+16. **Soglia che cambia dopo il segnale** (solo Parker). Si entra con la soglia nota quel giorno (8-K, 100). Quando la società deposita un intervallo (PRER14A del 21/10/2019, da 5 a 100), alla chiusura della seduta dopo si vende l'eccesso sopra il minimo meno 1 (4 azioni). La lettura opposta (segnale solo sul DEF 14A, con 4 azioni) si riporta accanto come informazione.
+17. **Prezzo «almeno»** (media futura, «il maggiore fra X e la media», «valore equo»): non è fisso, fuori.
+18. **Efficacia**: se la società scrive un'ora dopo la chiusura, la seduta dopo; se scrive solo il giorno, quel giorno.
+19. **Titolo che smette di trattare prima dell'efficacia** (tolto dal listino): si tiene, valutato all'ultima chiusura disponibile, fino al pagamento.
+
+## Dopo i primi rendimenti (2026-12-29 12:38:00 UTC): solo una correzione di programma
+20. Il primo avvio si è fermato nel segnale rimescolato: DYSL non è nell'elenco dei titoli di Alpaca. Prezzo e scambio del titolo vero si prendono ora dalle sue barre. Nessuna regola cambiata.
+21. **Da sapere:** nessuno dei sette casi è nell'elenco di Alpaca usato per i titoli a caso, quindi a quell'universo mancano società uscite dalla borsa (effetto dei sopravvissuti sul punto 3).

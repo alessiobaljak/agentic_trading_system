@@ -1,0 +1,95 @@
+cik,nome,incluso,simbolo,accettazione_utc,documento,prezzo,soglia,efficacia,nota,motivo
+30831,Dynasil,si,DYSL,2019-05-02T12:30:28Z,8-K 0001144204-19-023127,1.15,8000.0,2019-08-08,Nasdaq; efficace il 7/8/2019 alle 17:01; intermediari trattati come gli intestatari,
+76321,Parker Drilling,si,PKD,2019-09-10T20:48:32Z,8-K 0000076321-19-000066,30.0,100.0,2020-03-19,"NYSE; dal 21/10/2019 intervallo 5-100 (PRER14A), finale 50; via dal NYSE il 29/1/2020",
+1002135,Westell,si,WSTL,2020-07-10T20:09:10Z,8-K 0001002135-20-000029,1.48,1000.0,2020-10-02,Nasdaq; efficace il 1/10/2020 alle 17:01,
+768710,Reliv,si,RELV,2020-10-19T13:55:14Z,8-K 0001437749-20-021257,3.75,2000.0,2020-12-22,Nasdaq; titolo sospeso dal 22/12/2020,
+86115,Safeguard Scientifics,si,SFE,2023-10-05T21:00:29Z,8-K 0001104659-23-107243,1.65,50.0,2024-01-12,"Nasdaq; intervallo 50-100, finale 100",
+1604738,Ashford Inc.,si,AINC,2024-04-02T10:23:23Z,8-K 0001604738-24-000027,5.0,10000.0,2024-07-29,NYSE American,
+806517,Psychemedics,si,PMD,2024-08-12T20:24:25Z,8-K 8.01 (allegato 99.1),2.35,4000.0,2024-12-04,"Nasdaq; intervallo 4000-6000, finale 5000; efficace il 3/12/2024 alle 17:01",
+18172,A. M. Castle,no,,,,,,,,fuori listino (OTCQX)
+19149,Champion Industries,no,,,,,,,,fuori listino (Pink)
+29002,DIODES INC /DEL/  (DIOD) ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+54473,Kansas City Life,no,,,,,,,,"primo documento e uscita dal Nasdaq nel 2015, prima del periodo"
+64463,Mechanical Technology,no,,,,,,,,fuori listino
+78003,PFIZER INC  (PFE) ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+95047,Deer Valley,no,,,,,,,,fuori listino
+96793,SunLink,no,,,,,,,,"riacquisto volontario in borsa, non un raggruppamento con pagamento obbligatorio"
+101594,US ENERGY CORP  (USEG) ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+312257,INNOVATIVE FOOD HOLDINGS INC  (IVFH) ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+314227,"TOMI Environmental Solutions, Inc.  (TOMZ) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+317788,"Digital Turbine, Inc.  (APPS) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+357301,TRUSTCO BANK CORP N Y  (TRST) ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+703329,First Farmers & Merchants,no,,,,,,,,non quotata
+718332,Rave,no,,,,,,,,"prezzo «valore equo» alla data di efficacia, non fisso"
+748592,NTN BUZZTIME INC  (ERNA) ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+749038,CCUR,no,,,,,,,,fuori listino (OTCQB)
+810509,"NAVIDEA BIOPHARMACEUTICALS, INC.  (NAVB) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+819050,"Brickell Biotech, Inc.  (FRTX) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+826253,AURA SYSTEMS INC  (AUSI) ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+872912,"DELCATH SYSTEMS, INC.  (DCTH) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+878802,Quadrant 4,no,,,,,,,,fuori listino
+879703,Paybox,no,,,,,,,,fuori listino
+886835,Superior Energy,no,,,,,,,,non quotata
+887151,Capstone,no,,,,,,,,fuori listino
+899866,ALEXION PHARMACEUTICALS INC ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+910612,CBL & ASSOCIATES PROPERTIES INC  (CBL) ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+911650,Speed Commerce,no,,,,,,,,fuori listino (Pink)
+914712,Steel Connect,no,,,,,,,,"prezzo «valore equo» alla data di efficacia, non fisso"
+919130,Onstream,no,,,,,,,,fuori listino
+928054,FLOTEK INDUSTRIES INC/CN/  (FTK) ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+931799,GlyEco,no,,,,,,,,prezzo = media di mercato futura
+936468,LOCKHEED MARTIN CORP  (LMT) ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+949852,Thanksgiving Coffee,no,,,,,,,,non quotata
+949858,"ACHIEVE LIFE SCIENCES, INC.  (ACHV) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1011452,Medical Information Technology,no,,,,,,,,non quotata
+1014111,IMATION CORP  (GLAE) ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1017655,PAID,no,,,,,,,,fuori listino (OTCQB)
+1039828,"AMERICAN EQUITY INVESTMENT LIFE HOLDING CO  (ANG-PA, ANG-PB) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1043961,"Precipio, Inc.  (PRPO) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1056087,MCCLATCHY CO ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1063104,Proteo,no,,,,,,,,fuori listino
+1065860,Lime Energy,no,,,,,,,,"fuori dal Nasdaq dal 31/8/2016, primo documento dopo"
+1083243,NZCH,no,,,,,,,,fuori listino
+1100778,Rokk3r,no,,,,,,,,fuori listino
+1108827,"QEP RESOURCES, INC. ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1133818,BIO-PATH HOLDINGS INC  (BPTH) ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1135657,Eco-Stim,no,,,,,,,,fuori listino (Pink)
+1172136,US GEOTHERMAL INC ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1173204,Cinedigm Corp.  (CNVS) ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1208261,IMMUNE PHARMACEUTICALS INC ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1229146,Surrey Bancorp,no,,,,,,,,"fuori listino, pagamento a scelta"
+1245791,GI Dynamics,no,,,,,,,,non quotata negli Stati Uniti
+1293818,OPGEN INC  (OPGN) ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1303330,China Housing & Land,no,,,,,,,,"primo documento con prezzo nel 2015, prima del periodo"
+1309082,"CAMBER ENERGY, INC.  (CEIN) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1322439,Eagle Bulk,no,,,,,,,,"il prezzo è un esempio ipotetico, non un prezzo fissato"
+1327603,Vestin Realty II,no,,,,,,,,"il prezzo è il più alto fra medie di mercato, anche future"
+1334740,Utilicraft,no,,,,,,,,fuori listino
+1339005,FEMASYS INC  (FEMY) ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1359555,Pendrell,no,,,,,,,,"prezzo = il maggiore fra 6,55 $ e la media dei 20 giorni prima dell'efficacia (media futura)"
+1365916,"AMYRIS, INC. ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1374328,FitLife,no,,,,,,,,fuori listino
+1378590,"Bridgeline Digital, Inc.  (BLIN) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1392380,"Gevo, Inc.  (GEVO) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1410428,"XWELL, Inc.  (XWEL) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1437491,"BitNile Metaverse, Inc.  (ROII) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1441693,MARRONE BIO INNOVATIONS INC ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1453687,"Cartesian Therapeutics, Inc.  (RNAC) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1460702,"Qualigen Therapeutics, Inc.  (QLGN) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1463361,"Unity Biotechnology, Inc.  (UBX) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1466538,"COWEN GROUP, INC. ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1468780,Powin,no,,,,,,,,fuori listino
+1527383,BankGuam,no,,,,,,,,fuori listino
+1527541,"Wheeler Real Estate Investment Trust, Inc.  (WHLR, WHLRD, WHLRL, WHLRP) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1565228,"xG TECHNOLOGY, INC.  (VISL) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1573683,Fantex,no,,,,,,,,titoli non quotati in una borsa principale
+1583771,"ContraVir Pharmaceuticals, Inc.  (HEPA, CTRVP) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1592058,Party City Holdco Inc. ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1627811,Mr. Amazing Loans,no,,,,,,,,non quotata
+1685311,Bagger Dave's,no,,,,,,,,fuori listino
+1708493,"Harpoon Therapeutics, Inc. ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1716621,"Catheter Precision, Inc.  (VTAK) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1725526,HighPoint Resources Corp ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1811623,"PaxMedica, Inc.  (PXMD) ",no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1822250,ContextLogic Inc.  (LOGC) ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"
+1839824,FAST Acquisition Corp. II ,no,,,,,,,,"la cifra trovata nel testo non è un pagamento in contanti a prezzo fisso per le frazioni (opzioni, chiusure, note; raggruppamento ordinario)"

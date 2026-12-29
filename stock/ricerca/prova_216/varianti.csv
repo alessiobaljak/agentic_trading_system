@@ -1,0 +1,8 @@
+ora_utc,prova,variante,parametri,impronta,scala,commit,seme,operazioni,giorni,rendimento,rendimento_spy,discesa,discesa_spy,sharpe_oltre_contanti,esito,note
+2026-12-29T12:36:50+00:00,216,V1,"{""conto"": 10000, ""premio"": 0.03, ""spesa_evento"": 0.0}",f0f49a80f90f,giornaliera,non letto,216,7,2263,2.475949,2.367471,-0.331943,-0.337939,0.7733,non passa,versione delle regole
+2026-12-29T12:36:50+00:00,216,V2,"{""conto"": 10000, ""premio"": 0.08, ""spesa_evento"": 0.0}",bb25b05ecdcb,giornaliera,non letto,216,4,2263,2.49751,2.367471,-0.331943,-0.337939,0.7738,accanto,versione delle regole
+2026-12-29T12:36:50+00:00,216,V1_spesa_38,"{""conto"": 10000, ""premio"": 0.03, ""spesa_evento"": 38.0}",f64a83e44904,giornaliera,non letto,216,7,2263,2.385516,2.367471,-0.334416,-0.337939,0.7569,informazione,solo informazione
+2026-12-29T12:36:50+00:00,216,V1_conto_100mila,"{""conto"": 100000, ""premio"": 0.03, ""spesa_evento"": 0.0}",3bb7017121f6,giornaliera,non letto,216,7,2263,2.387623,2.367471,-0.337341,-0.337939,0.7553,informazione,solo informazione
+2026-12-29T12:36:50+00:00,216,V1_parker_solo_DEF14A,"{""conto"": 10000, ""premio"": 0.03, ""spesa_evento"": 0.0}",f0f49a80f90f,giornaliera,non letto,216,7,2263,2.501977,2.367471,-0.331943,-0.337939,0.7785,informazione,solo informazione
+2026-12-29T12:36:50+00:00,216,V1_rimescolato_100,"{""conto"": 10000, ""giri"": 100, ""premio"": 0.03}",876705edbe01,giornaliera,non letto,216,7,2263,2.475949,2.367471,-0.331943,-0.337939,0.7733,punto 1 passa in 29 giri su 100,controllo della lettura
+2026-12-29T12:38:00+00:00,216,V1_primo_avvio,{},,giornaliera,non letto,216,,,,,,,,interrotta da un errore,KeyError nel segnale rimescolato (DYSL non nell elenco dei titoli): nessun esito scritto
