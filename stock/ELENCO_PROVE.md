@@ -235,7 +235,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 215 | Tenere qualche giorno prima e dopo i conti trimestrali i titoli che di solito attirano più scambi in quei giorni | no | E (17,7% contro 14,7% l'anno, ma con una discesa più grande; il guadagno viene da due anni e da dieci titoli) | non aperto |
 | 216 | Comprare piccole società che lasciano la borsa e pagano in contanti, a prezzo fisso, chi ha poche azioni | no | E (14,8% contro 14,4% l'anno: solo 7 casi in nove anni, quasi tutto il vantaggio da uno) | non aperto |
 | 217 | Usare insieme le 12 strategie del paper, accendendo ogni mese quelle andate bene nell'ultimo anno | no | E (14,2% contro 14,6% l'anno; la discesa è molto più piccola, ma tenerle sempre tutte fa lo stesso) | non aperto |
-| 218 | Usare insieme le 12 strategie del paper, scegliendole secondo il clima del mercato (in salita o in discesa, calmo o agitato) | in corso | in calcolo | non aperto |
+| 218 | Usare insieme le 12 strategie del paper, scegliendole secondo il clima del mercato (in salita o in discesa, calmo o agitato) | no | E (14,8% contro 14,7% l'anno con metà discesa, ma due anni in perdita, 2018 e 2022, e un vantaggio che viene da tre anni) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

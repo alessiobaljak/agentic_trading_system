@@ -1,0 +1,497 @@
+{
+ "periodo": [
+  "2016-05-03",
+  "2024-12-31"
+ ],
+ "giorni": 2181,
+ "prima_decisione": "2016-04-29",
+ "versioni": {
+  "A": {
+   "c1": true,
+   "c2": true,
+   "c3a": true,
+   "c3b": false,
+   "c4": false,
+   "p3a": 0.814426007409319,
+   "p3b": 0.2616628271837812,
+   "esame": "esame intero: no (t robusto 2.93 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",
+   "anni_in_perdita": [
+    2018,
+    2022
+   ],
+   "t_robusto": 2.926429562537994,
+   "prob_sconto_esame": 0.9926009374633821,
+   "per_anno_oltre": {
+    "2016": 0.03771532192411042,
+    "2017": 0.18229998456719643,
+    "2018": -0.11676773775898663,
+    "2019": 0.10713275488038465,
+    "2020": 0.5949656086936166,
+    "2021": 0.3144414059461036,
+    "2022": -0.11243269267411182,
+    "2023": 0.09720013241763792,
+    "2024": 0.13481104846781933
+   },
+   "annuo": 0.1484399110055321,
+   "discesa": -0.1832916465754777,
+   "sharpe": 1.077164107287526
+  },
+  "B": {
+   "c1": true,
+   "c2": true,
+   "c3a": true,
+   "c3b": false,
+   "c4": false,
+   "p3a": 0.8736723086144493,
+   "p3b": 0.32263878361150744,
+   "esame": "esame intero: no (2 anni in perdita (2018, 2022), al massimo 1)",
+   "anni_in_perdita": [
+    2018,
+    2022
+   ],
+   "t_robusto": 3.2684339491331618,
+   "prob_sconto_esame": 0.9970924751631471,
+   "per_anno_oltre": {
+    "2016": 0.04794113196007821,
+    "2017": 0.18290173002743404,
+    "2018": -0.03528510444702526,
+    "2019": 0.08759077819571792,
+    "2020": 0.6030653361181839,
+    "2021": 0.32069538496406347,
+    "2022": -0.08853363885121968,
+    "2023": 0.02494768439766637,
+    "2024": 0.17230344136529263
+   },
+   "annuo": 0.15930778358293973,
+   "discesa": -0.1704880051638742,
+   "sharpe": 1.1518580444736453
+  },
+  "C": {
+   "c1": false,
+   "c2": false,
+   "c3a": true,
+   "c3b": false,
+   "c4": false,
+   "p3a": 0.8785631161571446,
+   "p3b": 0.11827054522118402,
+   "esame": "esame intero: no (2 anni in perdita (2018, 2022), al massimo 1)",
+   "anni_in_perdita": [
+    2018,
+    2022
+   ],
+   "t_robusto": 3.2212644890601907,
+   "prob_sconto_esame": 0.9964866577992673,
+   "per_anno_oltre": {
+    "2016": 0.04225974997569004,
+    "2017": 0.16654587227646744,
+    "2018": -0.06639538173121917,
+    "2019": 0.10361626730603479,
+    "2020": 0.30171047152053787,
+    "2021": 0.22485349205941008,
+    "2022": -0.0479108443048305,
+    "2023": 0.07475641737324112,
+    "2024": 0.09429538021901762
+   },
+   "annuo": 0.11995539132126143,
+   "discesa": -0.11856469605760589,
+   "sharpe": 1.1840968814379618
+  },
+  "D": {
+   "c1": false,
+   "c2": false,
+   "c3a": false,
+   "c3b": false,
+   "c4": false,
+   "p3a": 0.6107871200458836,
+   "p3b": 0.07346406561419087,
+   "esame": "esame intero: no (t robusto 2.44 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",
+   "anni_in_perdita": [
+    2018,
+    2022
+   ],
+   "t_robusto": 2.4353162206030237,
+   "prob_sconto_esame": 0.9728964937538493,
+   "per_anno_oltre": {
+    "2016": 0.015713727269806688,
+    "2017": 0.184610301117478,
+    "2018": -0.07990398722009062,
+    "2019": 0.18266880592744994,
+    "2020": 0.24353879251573285,
+    "2021": 0.2816981402715377,
+    "2022": -0.15979302113577387,
+    "2023": 0.15590640364370922,
+    "2024": 0.14548206713402823
+   },
+   "annuo": 0.12479264572840187,
+   "discesa": -0.1948463615524164,
+   "sharpe": 0.8408202070100483
+  }
+ },
+ "sharpe_versioni": [
+  1.077164107287526,
+  1.1518580444736453,
+  1.1840968814379618,
+  0.8408202070100483
+ ],
+ "sharpe_differenze": [
+  -0.05030945524783262,
+  0.010877483354890702,
+  -0.2392373635414884,
+  -0.32911501161243645
+ ],
+ "c5": true,
+ "rimescolate": {
+  "N_decisioni": 453,
+  "giri_con_1_2_3_tutte_vere": 0,
+  "giri_sharpe_sopra_A": 4,
+  "giri_annuo_sopra_A": 6,
+  "sharpe_mediano": 0.6292640340836311,
+  "annuo_mediano": 0.09903431593318057,
+  "discesa_mediana": -0.2464928727848098,
+  "giri_c1": 6,
+  "giri_c2": 3,
+  "giri_c3a": 6,
+  "giri_c3b": 0,
+  "giri_c4": 0
+ },
+ "spy": {
+  "annuo": 0.1466903953180474,
+  "discesa": -0.337172555955769,
+  "sharpe": 0.7417741870662613
+ },
+ "uguali": {
+  "W_m": {
+   "annuo": 0.12968326974823996,
+   "discesa": -0.19077507911633607,
+   "sharpe": 0.8937132778886215
+  },
+  "M_m": {
+   "annuo": 0.1303948192850546,
+   "discesa": -0.18992287926453788,
+   "sharpe": 0.9014773825888429
+  },
+  "W_m1": {
+   "annuo": 0.11195753138591003,
+   "discesa": -0.1141687557584462,
+   "sharpe": 1.0884031777412266
+  }
+ },
+ "usi": {
+  "A": {
+   "decisioni": 453,
+   "cambi_di_clima_l_anno": 8.896836313617607,
+   "accensioni_e_spegnimenti_l_anno": 83.65337001375515,
+   "decisioni_senza_strategie": 0,
+   "capitale_scambiato_l_anno_con_leva": 31.435028682252906,
+   "spese_punti_l_anno": 1.5717514341126455,
+   "debito_punti_l_anno": 3.1211088480093787,
+   "interessi_punti_l_anno": 0.0,
+   "contanti_medi": -0.45481818873541197,
+   "m_medio": 1.4547023092752482,
+   "m_max": 1.9000000000000001,
+   "m_min": 1.0046807059845702,
+   "decisioni_tetto_ha_ridotto_m": 374,
+   "giorni_taglio": 0,
+   "leva_max_apertura": 1.946757879061562,
+   "leva_max_chiusura": 1.9535859178777595,
+   "conto_a_zero": false,
+   "clima_totali_del_conto": {
+    "C1": {
+     "giorni": 1226,
+     "somma_rendimenti_punti": 54.20551876356774,
+     "strategie_accese_medie": 5.0,
+     "m_medio": 1.14632123584707
+    },
+    "C2": {
+     "giorni": 595,
+     "somma_rendimenti_punti": 48.63905200222642,
+     "strategie_accese_medie": 5.91869918699187,
+     "m_medio": 1.8225059427697934
+    },
+    "C3": {
+     "giorni": 10,
+     "somma_rendimenti_punti": 0.6874894045426516,
+     "strategie_accese_medie": 4.0,
+     "m_medio": 1.9
+    },
+    "C4": {
+     "giorni": 350,
+     "somma_rendimenti_punti": 22.107930818188926,
+     "strategie_accese_medie": 3.0,
+     "m_medio": 1.9000000000000001
+    }
+   }
+  },
+  "B": {
+   "decisioni": 104,
+   "cambi_di_clima_l_anno": 3.1196698762035764,
+   "accensioni_e_spegnimenti_l_anno": 28.88583218707015,
+   "decisioni_senza_strategie": 0,
+   "capitale_scambiato_l_anno_con_leva": 11.380482179739285,
+   "spese_punti_l_anno": 0.5690241089869642,
+   "debito_punti_l_anno": 3.0005812325410246,
+   "interessi_punti_l_anno": 0.0,
+   "contanti_medi": -0.4364064207050159,
+   "m_medio": 1.4398708005721628,
+   "m_max": 1.9000000000000001,
+   "m_min": 1.0046807059845702,
+   "decisioni_tetto_ha_ridotto_m": 87,
+   "giorni_taglio": 0,
+   "leva_max_apertura": 1.9904188453177845,
+   "leva_max_chiusura": 1.9904188453177845,
+   "conto_a_zero": false,
+   "clima_totali_del_conto": {
+    "C1": {
+     "giorni": 1284,
+     "somma_rendimenti_punti": 51.857856862411055,
+     "strategie_accese_medie": 5.0,
+     "m_medio": 1.1444477498310062
+    },
+    "C2": {
+     "giorni": 521,
+     "somma_rendimenti_punti": 61.45828214503308,
+     "strategie_accese_medie": 5.92,
+     "m_medio": 1.8294100207925432
+    },
+    "C3": {
+     "giorni": 0,
+     "somma_rendimenti_punti": 0.0,
+     "strategie_accese_medie": null,
+     "m_medio": null
+    },
+    "C4": {
+     "giorni": 376,
+     "somma_rendimenti_punti": 20.55106105158445,
+     "strategie_accese_medie": 3.0,
+     "m_medio": 1.8999999999999997
+    }
+   }
+  },
+  "C": {
+   "decisioni": 453,
+   "cambi_di_clima_l_anno": 8.896836313617607,
+   "accensioni_e_spegnimenti_l_anno": 83.65337001375515,
+   "decisioni_senza_strategie": 0,
+   "capitale_scambiato_l_anno_con_leva": 21.758983915451285,
+   "spese_punti_l_anno": 1.0879491957725642,
+   "debito_punti_l_anno": 0.001413522900447757,
+   "interessi_punti_l_anno": 0.0,
+   "contanti_medi": -0.0002079043522696185,
+   "m_medio": 1.0,
+   "m_max": 1.0,
+   "m_min": 1.0,
+   "decisioni_tetto_ha_ridotto_m": 0,
+   "giorni_taglio": 0,
+   "leva_max_apertura": 1.6588083165319631,
+   "leva_max_chiusura": 1.6596861969914987,
+   "conto_a_zero": false,
+   "clima_totali_del_conto": {
+    "C1": {
+     "giorni": 1226,
+     "somma_rendimenti_punti": 52.39868693577401,
+     "strategie_accese_medie": 5.0,
+     "m_medio": 1.0
+    },
+    "C2": {
+     "giorni": 595,
+     "somma_rendimenti_punti": 31.90140098756562,
+     "strategie_accese_medie": 5.91869918699187,
+     "m_medio": 1.0
+    },
+    "C3": {
+     "giorni": 10,
+     "somma_rendimenti_punti": 0.49572398549920793,
+     "strategie_accese_medie": 4.0,
+     "m_medio": 1.0
+    },
+    "C4": {
+     "giorni": 350,
+     "somma_rendimenti_punti": 16.14224559463341,
+     "strategie_accese_medie": 3.0,
+     "m_medio": 1.0
+    }
+   }
+  },
+  "D": {
+   "decisioni": 453,
+   "cambi_di_clima_l_anno": 8.896836313617607,
+   "accensioni_e_spegnimenti_l_anno": 30.61898211829436,
+   "decisioni_senza_strategie": 0,
+   "capitale_scambiato_l_anno_con_leva": 11.878172565164999,
+   "spese_punti_l_anno": 0.59390862825825,
+   "debito_punti_l_anno": 3.4886780373129698,
+   "interessi_punti_l_anno": 0.0,
+   "contanti_medi": -0.5087167001390955,
+   "m_medio": 1.5089527795755553,
+   "m_max": 1.6888888888888889,
+   "m_min": 1.2090751604130638,
+   "decisioni_tetto_ha_ridotto_m": 349,
+   "giorni_taglio": 0,
+   "leva_max_apertura": 1.9285842031503289,
+   "leva_max_chiusura": 1.9359104835847234,
+   "conto_a_zero": false,
+   "clima_totali_del_conto": {
+    "C1": {
+     "giorni": 1226,
+     "somma_rendimenti_punti": 53.46725408303953,
+     "strategie_accese_medie": 8.690196078431372,
+     "m_medio": 1.5067375199997202
+    },
+    "C2": {
+     "giorni": 595,
+     "somma_rendimenti_punti": 39.6880288221897,
+     "strategie_accese_medie": 11.308943089430894,
+     "m_medio": 1.498372811868555
+    },
+    "C3": {
+     "giorni": 10,
+     "somma_rendimenti_punti": 0.8899390246287053,
+     "strategie_accese_medie": 6.0,
+     "m_medio": 1.6285714285714283
+    },
+    "C4": {
+     "giorni": 350,
+     "somma_rendimenti_punti": 14.547199373263398,
+     "strategie_accese_medie": 11.10958904109589,
+     "m_medio": 1.5312403127509975
+    }
+   }
+  },
+  "uguali_W_m": {
+   "decisioni": 453,
+   "cambi_di_clima_l_anno": 8.896836313617607,
+   "accensioni_e_spegnimenti_l_anno": 0.2310866574965612,
+   "decisioni_senza_strategie": 0,
+   "capitale_scambiato_l_anno_con_leva": 1.1478546399861806,
+   "spese_punti_l_anno": 0.05739273199930903,
+   "debito_punti_l_anno": 3.321103933573524,
+   "interessi_punti_l_anno": 0.0,
+   "contanti_medi": -0.48449440879984706,
+   "m_medio": 1.4848026817481568,
+   "m_max": 1.4950819672131148,
+   "m_min": 1.4339622641509433,
+   "decisioni_tetto_ha_ridotto_m": 442,
+   "giorni_taglio": 0,
+   "leva_max_apertura": 1.9293951659981037,
+   "leva_max_chiusura": 1.9304633491240781,
+   "conto_a_zero": false,
+   "clima_totali_del_conto": {
+    "C1": {
+     "giorni": 1226,
+     "somma_rendimenti_punti": 49.43036268561987,
+     "strategie_accese_medie": 11.470588235294118,
+     "m_medio": 1.478891576911286
+    },
+    "C2": {
+     "giorni": 595,
+     "somma_rendimenti_punti": 41.462155288686056,
+     "strategie_accese_medie": 11.91869918699187,
+     "m_medio": 1.4907895542971825
+    },
+    "C3": {
+     "giorni": 10,
+     "somma_rendimenti_punti": 2.0391753795049206,
+     "strategie_accese_medie": 12.0,
+     "m_medio": 1.4950819672131148
+    },
+    "C4": {
+     "giorni": 350,
+     "somma_rendimenti_punti": 19.094266629122824,
+     "strategie_accese_medie": 12.0,
+     "m_medio": 1.4950819672131146
+    }
+   }
+  },
+  "uguali_M_m": {
+   "decisioni": 104,
+   "cambi_di_clima_l_anno": 3.1196698762035764,
+   "accensioni_e_spegnimenti_l_anno": 0.2310866574965612,
+   "decisioni_senza_strategie": 0,
+   "capitale_scambiato_l_anno_con_leva": 0.7092431898422408,
+   "spese_punti_l_anno": 0.035462159492112046,
+   "debito_punti_l_anno": 3.3136544737602773,
+   "interessi_punti_l_anno": 0.0,
+   "contanti_medi": -0.483321308666357,
+   "m_medio": 1.4842816626453812,
+   "m_max": 1.4950819672131148,
+   "m_min": 1.4339622641509433,
+   "decisioni_tetto_ha_ridotto_m": 101,
+   "giorni_taglio": 0,
+   "leva_max_apertura": 1.9568982208001302,
+   "leva_max_chiusura": 1.9568982208001302,
+   "conto_a_zero": false,
+   "clima_totali_del_conto": {
+    "C1": {
+     "giorni": 1284,
+     "somma_rendimenti_punti": 41.531283839071364,
+     "strategie_accese_medie": 11.459016393442623,
+     "m_medio": 1.4781432125388494
+    },
+    "C2": {
+     "giorni": 521,
+     "somma_rendimenti_punti": 44.272268523273,
+     "strategie_accese_medie": 11.92,
+     "m_medio": 1.4914832616165514
+    },
+    "C3": {
+     "giorni": 0,
+     "somma_rendimenti_punti": 0.0,
+     "strategie_accese_medie": null,
+     "m_medio": null
+    },
+    "C4": {
+     "giorni": 376,
+     "somma_rendimenti_punti": 26.724643793574753,
+     "strategie_accese_medie": 12.0,
+     "m_medio": 1.4950819672131148
+    }
+   }
+  },
+  "uguali_W_m1": {
+   "decisioni": 453,
+   "cambi_di_clima_l_anno": 8.896836313617607,
+   "accensioni_e_spegnimenti_l_anno": 0.2310866574965612,
+   "decisioni_senza_strategie": 0,
+   "capitale_scambiato_l_anno_con_leva": 0.7826579778395969,
+   "spese_punti_l_anno": 0.03913289889197984,
+   "debito_punti_l_anno": 5.1403474867761686e-05,
+   "interessi_punti_l_anno": 0.0,
+   "contanti_medi": -7.575332316522593e-06,
+   "m_medio": 1.0,
+   "m_max": 1.0,
+   "m_min": 1.0,
+   "decisioni_tetto_ha_ridotto_m": 0,
+   "giorni_taglio": 0,
+   "leva_max_apertura": 1.3308996281886507,
+   "leva_max_chiusura": 1.3312635418317742,
+   "conto_a_zero": false,
+   "clima_totali_del_conto": {
+    "C1": {
+     "giorni": 1226,
+     "somma_rendimenti_punti": 44.28150408958731,
+     "strategie_accese_medie": 11.470588235294118,
+     "m_medio": 1.0
+    },
+    "C2": {
+     "giorni": 595,
+     "somma_rendimenti_punti": 33.0862671299478,
+     "strategie_accese_medie": 11.91869918699187,
+     "m_medio": 1.0
+    },
+    "C3": {
+     "giorni": 10,
+     "somma_rendimenti_punti": 1.4589061476257603,
+     "strategie_accese_medie": 12.0,
+     "m_medio": 1.0
+    },
+    "C4": {
+     "giorni": 350,
+     "somma_rendimenti_punti": 15.948838863219772,
+     "strategie_accese_medie": 12.0,
+     "m_medio": 1.0
+    }
+   }
+  }
+ },
+ "A_passa": false
+}

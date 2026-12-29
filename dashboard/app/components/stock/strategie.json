@@ -10948,9 +10948,14 @@
   {
    "numero": 218,
    "nome": "Usare insieme le 12 strategie del paper, scegliendole secondo il clima del mercato (in salita o in discesa, calmo o agitato)",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "E (14,8% contro 14,7% l'anno con metà discesa, ma due anni in perdita, 2018 e 2022, e un vantaggio che viene da tre anni)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
