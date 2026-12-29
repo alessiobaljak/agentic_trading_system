@@ -43,7 +43,22 @@ else
 fi
 
 echo "[session-start] Installazione dipendenze Python..."
-python -m pip install --quiet --upgrade pip || echo "[session-start] upgrade pip saltato (non bloccante)"
+# Il disco (29 dicembre 2026, segnalato dalla sessione delle azioni): con Python 3.13 pip costruiva numpy, pandas e aiohttp dai
+# sorgenti, veniva interrotto a meta' e lasciava ogni volta circa 300 MB in /tmp/pip-*: 1.627 cartelle, 22 GB, disco pieno.
+# Ora solo pacchetti gia' pronti (dove mancano pip si ferma in pochi secondi) e una cartella temporanea nostra, tolta alla fine
+# e, se l'avvio e' stato ucciso, all'avvio dopo. Prova: tests/test_avvio_sessione.py
+export PIP_ONLY_BINARY=":all:"
+BASE_TMP="${TMPDIR:-/tmp}"
+for AVANZO in "$BASE_TMP"/avvio-sessione-pip.*; do
+  [ -d "$AVANZO" ] || continue
+  kill -0 "${AVANZO##*.}" 2>/dev/null || rm -rf -- "$AVANZO"
+done
+TMP_PIP="$BASE_TMP/avvio-sessione-pip.$$"
+mkdir -p "$TMP_PIP"
+trap 'rm -rf -- "$TMP_PIP"' EXIT
+installa() { local py="$1"; shift; TMPDIR="$TMP_PIP" "$py" -m pip install --quiet "$@"; }
+
+installa python --upgrade pip || echo "[session-start] upgrade pip saltato (non bloccante)"
 # Prima, da sole, le dipendenze della ricerca (research/): le sessioni di campagna
 # non possono installare pacchetti (il guardiano vieta pip in campagna), quindi
 # devono arrivare qui anche se un pacchetto del bot non si installa. Il 10 ott
@@ -61,16 +76,16 @@ for PY in python python3; do
   ESEGUIBILE="$("$PY" -c 'import sys; print(sys.executable)' 2>/dev/null || echo "$PY")"
   case " $VISTI " in *" $ESEGUIBILE "*) continue ;; esac
   VISTI="$VISTI $ESEGUIBILE"
-  "$PY" -m pip install --quiet $RICERCA 2>/dev/null \
-    || "$PY" -m pip install --quiet numpy scipy pyyaml pytest \
+  installa "$PY" $RICERCA 2>/dev/null \
+    || installa "$PY" numpy scipy pyyaml pytest \
     || echo "[session-start] ATTENZIONE: dipendenze della ricerca non installate per $ESEGUIBILE"
   "$PY" -c "import numpy, scipy, yaml, pytest, sys; print('[session-start] ricerca pronta per', sys.executable, sys.version.split()[0], 'numpy', numpy.__version__, 'scipy', scipy.__version__)" \
     || echo "[session-start] ATTENZIONE: manca una dipendenza della ricerca per $ESEGUIBILE (numpy, scipy, pyyaml o pytest)"
   # programma 6 (research/programma6/): il motore dei backtest a indicatori usa numba, la terza prova scikit-learn; non bloccante.
   # Dal 27 novembre con le versioni fisse di requirements-ricerca.txt, le stesse dei test di GitHub.
-  "$PY" -m pip install --quiet -r requirements-ricerca.txt 2>/dev/null || echo "[session-start] numba o scikit-learn non installati per $ESEGUIBILE (servono solo al programma 6)"
+  installa "$PY" -r requirements-ricerca.txt 2>/dev/null || echo "[session-start] numba o scikit-learn non installati per $ESEGUIBILE (servono solo al programma 6)"
 done
-python -m pip install --quiet -r requirements.txt \
+installa python -r requirements.txt \
   || echo "[session-start] ATTENZIONE: alcune dipendenze del bot non installate (non bloccante per la ricerca)"
 
 echo "[session-start] Installazione dipendenze Node (dashboard)..."
