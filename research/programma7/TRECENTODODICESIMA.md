@@ -65,3 +65,18 @@ Passa con netto positivo, Sharpe almeno la metà dello sviluppo, discesa non olt
 
 ## Cosa si consegna
 `trecentododicesima.py`, `RISULTATI_TRECENTODODICESIMA.md` (per variante e anno: netto, lordo, spese, funding, t, probabilità, entrate, stop, perdite peggiori, controlli), due varianti in `research/trials/`.
+
+## Chiuso prima del calcolo (29 dicembre 2026, dopo `verifica_trecentododicesima.md`; solo conteggi visti, nessun rendimento)
+1. **Candele**: caricatore della prova (stesse fonti di quello ufficiale, più `p312ore` e il volume, tagliato al rilancio), dichiarato nel rapporto; quello ufficiale non si tocca.
+2. **Buco del 26 febbraio e 1 aprile 2022**: non si colma. In quelle ore niente riempimenti né stop, all'ora dopo vale l'apertura (stop compreso, se è già peggio); senza la chiusura dell'ora 23 niente segnale il giorno dopo. Si conta.
+3. **Monete quotate da meno di 30 giorni**: restano, con la media del volume sui giorni che hanno. Il loro netto si riporta a parte (l'interesse aperto di una moneta appena nata sale per forza), senza cambiare il verdetto.
+4. **Segnale**: interesse aperto di un'ora = ultima riga con orario prima della sua fine, righe riordinate; inizio e fine = ora 23 di due giorni prima e ora 23 di ieri, tutte e due obbligatorie; ore mancanti in mezzo = valore precedente; pesi = le sole variazioni positive delle 24, sul prezzo tipico della loro ora; nessuna pulizia dei salti (il netto dei segnali con un'ora oltre +50% si riporta a parte); chi manca non si sostituisce; stablecoin fuori: USDC, BUSD, TUSD, FDUSD, USDP, DAI, EUR, GBP.
+5. **Sostituzione**: l'ordine nuovo tiene il posto del vecchio e riparte da 72 ore; se il prezzo è già al nuovo `P` o sotto, il vecchio si toglie e non se ne mette un altro.
+6. **Ritiro**: controllo a ogni ora di vita con il valore di quell'ora, effetto dall'ora dopo; un riempimento nella stessa ora vale; dato mancante = nessun ritiro.
+7. **Posti, uscita, stop**: alle 00:00 prima uscite e scadenze, poi segnali. Uscita all'apertura dell'ora d'entrata + 24 (se manca, la prima successiva; altrimenti l'ultima chiusura). Stop se il minimo è al livello o sotto. Funding dei regolamenti dalla fine dell'ora d'entrata all'uscita compresa; dove mancano, zero, contati.
+8. **Quota**: 5% del valore del conto alle 00:00 del giorno in cui l'ordine nasce o si sostituisce, posizioni all'ultima chiusura. Conto ai minimi = cassa più posizioni al minimo dell'ora (chi esce, al suo prezzo d'uscita). Serie giornaliera alla chiusura dell'ora 23. Un conto per ogni variante e per ogni controllo.
+9. **Controllo 1**: `E` pesato sul volume in monete; 20 posti scelti per salita di prezzo, conto suo; serve comunque l'interesse aperto (cali compresi); confronto del netto medio per entrata in percentuale della posizione, tre anni insieme e per anno, contro la variante con e senza ritiro. Solo il controllo perde segnali per il tetto: si riporta anche il controllo **senza tetto** (tutte le entrate, solo netto medio per entrata), così il confronto è alla pari.
+10. **Controllo 3**: interesse aperto a fine dell'ora d'entrata + 2 contro la fine dell'ora d'entrata − 1, calo di almeno 5%.
+11. **Settimane**: 156, dal 3 gennaio 2022 al 29 dicembre 2024; 1-2 gennaio 2022 e 30-31 dicembre 2024 fuori dalla serie dell'esame, riportati a parte.
+12. **Esame**: si salva e si stampa solo la parte `in_vigore` della candidata; i numeri che leggono serie di altre prove non si guardano.
+13. **Ora del dato**: vale l'ultimo dato delle 23:55. Si riporta anche il netto con l'ultimo dato alle 23:50, come misura della fragilità, senza cambiare il verdetto.
