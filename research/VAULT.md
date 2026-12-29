@@ -24,6 +24,9 @@ demo». Supera la decisione del 7 novembre «nessun vault per data».
    `ore_aperte`); i risultati vanno in file che cominciano con `vault_`. Passa → paper (lo decide la sessione principale) → demo (il
    proprietario). Non passa → bocciata; un ritocco è una prova nuova, e il periodo chiuso già visto per quella idea non vale più: si giudica
    solo in avanti.
+   **Nessuna eccezione all'ordine (29 dicembre 2026)**: sviluppo → esame e revisione → periodo chiuso → paper. Se le regole della prova o il revisore dicono di non aprire,
+   la strategia **non entra nel paper**: si chiede al proprietario. Il 28 dicembre la sessione ha messo nel paper le prove 302 e 305 senza questo passo, e il proprietario l'ha
+   chiamato «errore gravissimo di processo»: da allora lo controlla `tests/test_paper_dopo_il_periodo_chiuso.py`.
 5. **L'apertura vale per una prova sola.** Le altre prove continuano a non vedere il periodo chiuso, e i suoi risultati di una prova non si
    usano per scrivere le regole di altre (strategy-scout e strategy-researcher non leggono i file `vault_` e `aperture.json` per le idee).
 6. Un'idea che ha dati solo dal 2025 (per esempio le notizie o le posizioni di Hyperliquid raccolte dal 30 ottobre 2026) non ha periodo di

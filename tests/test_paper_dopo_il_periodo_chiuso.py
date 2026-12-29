@@ -1,0 +1,28 @@
+"""L'ordine che non si salta (il proprietario, 29 dicembre 2026: «errore gravissimo di processo»): 2021-2024, esame e revisione, poi il 2025-2026, e
+solo dopo il paper (`research/VAULT.md`, regola 4). Il 28 dicembre le prove 302 e 305 erano entrate nel paper senza l'apertura."""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+RADICE = Path(__file__).resolve().parents[1]
+# la prova di ogni strategia del paper; None = nate prima del periodo chiuso (11 dicembre 2026) e già misurate anche sul 2025-2026
+PROVA = {"f5": None, "g1": None, "g11": None, "g1n": None, "eventi": None, "g1t": 275, "g1tm": 275, "f5t": 278, "f5tc": 282, "f5tb": 282,
+         "f5tl": 302, "oab": 305, "oac": 305}
+
+
+def _nel_paper() -> set:
+    from bot.portafoglio.paper_come_demo import STRATEGIE
+    from bot.portafoglio.paper_rete import RETI
+    interruttori = {f.name[len("paper_"):-len("_acceso")] for f in (RADICE / "ops").glob("paper_*_acceso")} - {"mercato", "come_demo", "rete"}
+    return set(STRATEGIE) | set(RETI) | interruttori
+
+
+def test_ogni_strategia_nel_paper_ha_la_sua_prova_scritta_qui():
+    assert _nel_paper() == set(PROVA), "una strategia nuova: scrivi la sua prova, dopo aver aperto il 2025-2026"
+
+
+def test_nessuna_strategia_nel_paper_senza_il_2025_2026():
+    aperture = json.loads((RADICE / "research" / "vault" / "aperture.json").read_text(encoding="utf-8"))
+    senza = {n: p for n, p in PROVA.items() if p is not None and str(p) not in aperture}
+    assert not senza, f"prima si apre il periodo chiuso, poi il paper: {senza}"

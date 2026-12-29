@@ -128,6 +128,8 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
   nuova entra lì. I due demo che ci sono restano, e misurano quanto la copia è fedele.
 * **29 dicembre**: «dovrei vedere mesi [...] lasciando anche gli importi di partenza originali»: in dashboard **un conto solo per strategia**, con lo storico
   e gli importi di sempre; dal 28 dicembre prosegue con le regole del demo e i prezzi veri. Un cambio non nasconde e non azzera mai lo storico.
+  Lo stesso giorno, **l'ordine non si salta mai**: 2021-2024 → esame e revisione → 2025-2026 → paper («errore gravissimo di processo»: il 28 dicembre le prove
+  302 e 305 erano entrate nel paper senza il 2025-2026; controllo in `tests/test_paper_dopo_il_periodo_chiuso.py`, regola in `research/VAULT.md`).
 
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e
