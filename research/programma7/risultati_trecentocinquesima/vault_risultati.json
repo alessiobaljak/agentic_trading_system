@@ -1,0 +1,961 @@
+{
+ "commit": "c2a1242",
+ "periodo": [
+  "2024-12-30",
+  "2026-12-27"
+ ],
+ "controllo_sviluppo": {
+  "OA-B": {
+   "eseguiti": 4831,
+   "eseguiti_prova": 4831,
+   "stesso_elenco": true,
+   "composto": 7.475913361434774,
+   "composto_prova": 7.475913361434774
+  },
+  "OA-C": {
+   "eseguiti": 11384,
+   "eseguiti_prova": 11384,
+   "stesso_elenco": true,
+   "composto": 7.378568334443621,
+   "composto_prova": 7.378568334443621
+  }
+ },
+ "copertura": {
+  "pannello_fino_a": "2026-12-27",
+  "monete": 386,
+  "ore_moneta_in_universo": 1747200,
+  "senza_minimo": 110,
+  "senza_minimo_con_chiusura_precedente": 1,
+  "moneta_giorni_con_buchi": 160,
+  "ore_mancanti_sui_giorni_con_prezzo": 1802,
+  "buchi_per_moneta": {
+   "4USDT": 11,
+   "AERGOUSDT": 11,
+   "AEROUSDT": 14,
+   "AGTUSDT": 10,
+   "AI16ZUSDT": 13,
+   "AINUSDT": 10,
+   "AIOTUSDT": 12,
+   "AIOUSDT": 11,
+   "AIXBTUSDT": 18,
+   "AKEUSDT": 12,
+   "ALCHUSDT": 11,
+   "ALLOUSDT": 14,
+   "ANIMEUSDT": 17,
+   "APRUSDT": 10,
+   "ARCUSDT": 13,
+   "ARIAUSDT": 11,
+   "ASTERUSDT": 12,
+   "ATHUSDT": 15,
+   "ATUSDT": 11,
+   "AVAUSDT": 13,
+   "AWEUSDT": 8,
+   "BANANAS31USDT": 9,
+   "BANKUSDT": 18,
+   "BARDUSDT": 11,
+   "BASUSDT": 13,
+   "BEATUSDT": 12,
+   "BERAUSDT": 15,
+   "BIOUSDT": 12,
+   "BIRBUSDT": 5,
+   "BLESSUSDT": 9,
+   "BMTUSDT": 13,
+   "BROCCOLI714USDT": 9,
+   "BRUSDT": 12,
+   "BTRUSDT": 10,
+   "BTWUSDT": 14,
+   "BULLAUSDT": 9,
+   "CHIPUSDT": 7,
+   "CLOUSDT": 11,
+   "COOKIEUSDT": 11,
+   "CUSDT": 9,
+   "CYSUSDT": 11,
+   "DEGOUSDT": 13,
+   "DEXEUSDT": 11,
+   "DOLOUSDT": 3,
+   "DOODUSDT": 13,
+   "DUSDT": 10,
+   "EDENUSDT": 11,
+   "ELSAUSDT": 7,
+   "EOSUSDT": 14,
+   "EPICUSDT": 8,
+   "ERAUSDT": 15,
+   "ESPORTSUSDT": 10,
+   "ESPUSDT": 8,
+   "EULUSDT": 14,
+   "EVAAUSDT": 10,
+   "FARTCOINUSDT": 18,
+   "FFUSDT": 13,
+   "FHEUSDT": 15,
+   "FIGHTUSDT": 12,
+   "FLOCKUSDT": 6,
+   "FOLKSUSDT": 12,
+   "FORMUSDT": 8,
+   "GIGGLEUSDT": 9,
+   "GPSUSDT": 17,
+   "GRIFFAINUSDT": 13,
+   "GUAUSDT": 10,
+   "GUNUSDT": 13,
+   "GWEIUSDT": 5,
+   "HEIUSDT": 9,
+   "HEMIUSDT": 4,
+   "HOMEUSDT": 11,
+   "HUMAUSDT": 13,
+   "HUSDT": 9,
+   "HYPEUSDT": 10,
+   "ICNTUSDT": 13,
+   "IDOLUSDT": 9,
+   "INITUSDT": 6,
+   "IPUSDT": 17,
+   "IRYSUSDT": 16,
+   "JCTUSDT": 10,
+   "JELLYJELLYUSDT": 16,
+   "KAIAUSDT": 14,
+   "KAITOUSDT": 13,
+   "KERNELUSDT": 12,
+   "KITEUSDT": 10,
+   "LABUSDT": 14,
+   "LAUSDT": 9,
+   "LIGHTUSDT": 11,
+   "LITUSDT": 17,
+   "LYNUSDT": 7,
+   "MAGMAUSDT": 13,
+   "MEGAUSDT": 12,
+   "MERLUSDT": 8,
+   "METUSDT": 12,
+   "MMTUSDT": 12,
+   "MONUSDT": 7,
+   "MOVEUSDT": 14,
+   "MUBARAKUSDT": 13,
+   "MUSDT": 9,
+   "MYXUSDT": 12,
+   "NAORISUSDT": 12,
+   "NIGHTUSDT": 11,
+   "NILUSDT": 13,
+   "NOMUSDT": 8,
+   "ONUSDT": 8,
+   "OPENUSDT": 13,
+   "ORCAUSDT": 15,
+   "PARTIUSDT": 13,
+   "PENGUUSDT": 16,
+   "PHAUSDT": 11,
+   "PIEVERSEUSDT": 11,
+   "PIPPINUSDT": 10,
+   "PLAYUSDT": 9,
+   "PLUMEUSDT": 13,
+   "POWERUSDT": 9,
+   "PROMUSDT": 12,
+   "PTBUSDT": 12,
+   "PUMPUSDT": 7,
+   "QUSDT": 7,
+   "RAVEUSDT": 15,
+   "RAYSOLUSDT": 12,
+   "REDUSDT": 16,
+   "RESOLVUSDT": 13,
+   "RIVERUSDT": 14,
+   "SAHARAUSDT": 12,
+   "SENTUSDT": 12,
+   "SIGNUSDT": 11,
+   "SIRENUSDT": 9,
+   "SKYAIUSDT": 9,
+   "SKYUSDT": 7,
+   "SOONUSDT": 8,
+   "SOPHUSDT": 13,
+   "SPKUSDT": 9,
+   "SPXUSDT": 12,
+   "SQDUSDT": 12,
+   "STOUSDT": 14,
+   "SUSDT": 10,
+   "SWARMSUSDT": 12,
+   "SYRUPUSDT": 8,
+   "TACUSDT": 10,
+   "TRADOORUSDT": 12,
+   "TRUMPUSDT": 13,
+   "TSTUSDT": 13,
+   "TUTUSDT": 9,
+   "UAIUSDT": 11,
+   "UBUSDT": 10,
+   "USELESSUSDT": 12,
+   "USUALUSDT": 13,
+   "USUSDT": 10,
+   "VELVETUSDT": 9,
+   "VINEUSDT": 10,
+   "VIRTUALUSDT": 12,
+   "VTHOUSDT": 9,
+   "VVVUSDT": 8,
+   "WALUSDT": 15,
+   "WLFIUSDT": 8,
+   "XPLUSDT": 9,
+   "ZAMAUSDT": 9,
+   "ZBTUSDT": 11,
+   "ZEREBROUSDT": 14
+  },
+  "giorni_con_buchi_per_moneta": {
+   "4USDT": [
+    "2025-10-08"
+   ],
+   "AERGOUSDT": [
+    "2025-04-16"
+   ],
+   "AEROUSDT": [
+    "2024-12-04"
+   ],
+   "AGTUSDT": [
+    "2025-05-20"
+   ],
+   "AI16ZUSDT": [
+    "2025-01-02"
+   ],
+   "AINUSDT": [
+    "2025-07-10"
+   ],
+   "AIOTUSDT": [
+    "2025-04-30"
+   ],
+   "AIOUSDT": [
+    "2025-08-13"
+   ],
+   "AIXBTUSDT": [
+    "2024-12-20"
+   ],
+   "AKEUSDT": [
+    "2025-09-26"
+   ],
+   "ALCHUSDT": [
+    "2025-01-07"
+   ],
+   "ALLOUSDT": [
+    "2025-11-11"
+   ],
+   "ANIMEUSDT": [
+    "2025-01-23"
+   ],
+   "APRUSDT": [
+    "2025-10-23"
+   ],
+   "ARCUSDT": [
+    "2025-01-17"
+   ],
+   "ARIAUSDT": [
+    "2025-09-03"
+   ],
+   "ASTERUSDT": [
+    "2025-09-19"
+   ],
+   "ATHUSDT": [
+    "2025-04-02"
+   ],
+   "ATUSDT": [
+    "2025-10-29"
+   ],
+   "AVAUSDT": [
+    "2024-12-13"
+   ],
+   "AWEUSDT": [
+    "2025-05-21"
+   ],
+   "BANANAS31USDT": [
+    "2025-03-22"
+   ],
+   "BANKUSDT": [
+    "2025-04-18"
+   ],
+   "BARDUSDT": [
+    "2025-09-18"
+   ],
+   "BASUSDT": [
+    "2025-08-26"
+   ],
+   "BEATUSDT": [
+    "2025-11-12"
+   ],
+   "BERAUSDT": [
+    "2025-02-06"
+   ],
+   "BIOUSDT": [
+    "2025-01-03"
+   ],
+   "BIRBUSDT": [
+    "2026-01-29"
+   ],
+   "BLESSUSDT": [
+    "2025-09-23"
+   ],
+   "BMTUSDT": [
+    "2025-03-17"
+   ],
+   "BROCCOLI714USDT": [
+    "2025-03-21"
+   ],
+   "BRUSDT": [
+    "2025-03-21"
+   ],
+   "BTRUSDT": [
+    "2025-08-27"
+   ],
+   "BTWUSDT": [
+    "2026-06-04"
+   ],
+   "BULLAUSDT": [
+    "2025-07-04"
+   ],
+   "CHIPUSDT": [
+    "2026-04-16"
+   ],
+   "CLOUSDT": [
+    "2025-10-14"
+   ],
+   "COOKIEUSDT": [
+    "2025-01-07"
+   ],
+   "CUSDT": [
+    "2025-07-15"
+   ],
+   "CYSUSDT": [
+    "2025-12-12"
+   ],
+   "DEGOUSDT": [
+    "2024-12-13"
+   ],
+   "DEXEUSDT": [
+    "2024-12-24"
+   ],
+   "DOLOUSDT": [
+    "2025-05-01"
+   ],
+   "DOODUSDT": [
+    "2025-05-09"
+   ],
+   "DUSDT": [
+    "2025-01-09"
+   ],
+   "EDENUSDT": [
+    "2025-09-30"
+   ],
+   "ELSAUSDT": [
+    "2026-01-22"
+   ],
+   "EOSUSDT": [
+    "2025-05-21"
+   ],
+   "EPICUSDT": [
+    "2025-03-13"
+   ],
+   "ERAUSDT": [
+    "2025-07-17"
+   ],
+   "ESPORTSUSDT": [
+    "2025-07-29"
+   ],
+   "ESPUSDT": [
+    "2026-02-10"
+   ],
+   "EULUSDT": [
+    "2025-10-13"
+   ],
+   "EVAAUSDT": [
+    "2025-10-03"
+   ],
+   "FARTCOINUSDT": [
+    "2024-12-20"
+   ],
+   "FFUSDT": [
+    "2025-09-29"
+   ],
+   "FHEUSDT": [
+    "2025-04-12"
+   ],
+   "FIGHTUSDT": [
+    "2026-01-23"
+   ],
+   "FLOCKUSDT": [
+    "2025-09-09"
+   ],
+   "FOLKSUSDT": [
+    "2025-11-06"
+   ],
+   "FORMUSDT": [
+    "2025-03-19"
+   ],
+   "GIGGLEUSDT": [
+    "2025-10-09"
+   ],
+   "GPSUSDT": [
+    "2025-02-17"
+   ],
+   "GRIFFAINUSDT": [
+    "2025-01-02"
+   ],
+   "GUAUSDT": [
+    "2025-12-21"
+   ],
+   "GUNUSDT": [
+    "2025-03-31"
+   ],
+   "GWEIUSDT": [
+    "2026-01-29"
+   ],
+   "HEIUSDT": [
+    "2025-02-13"
+   ],
+   "HEMIUSDT": [
+    "2025-08-29"
+   ],
+   "HOMEUSDT": [
+    "2025-06-10"
+   ],
+   "HUMAUSDT": [
+    "2025-05-26"
+   ],
+   "HUSDT": [
+    "2025-06-25"
+   ],
+   "HYPEUSDT": [
+    "2025-05-30"
+   ],
+   "ICNTUSDT": [
+    "2025-07-03"
+   ],
+   "IDOLUSDT": [
+    "2025-07-04"
+   ],
+   "INITUSDT": [
+    "2025-04-16"
+   ],
+   "IPUSDT": [
+    "2025-02-13"
+   ],
+   "IRYSUSDT": [
+    "2025-11-26"
+   ],
+   "JCTUSDT": [
+    "2025-11-10"
+   ],
+   "JELLYJELLYUSDT": [
+    "2025-03-26"
+   ],
+   "KAIAUSDT": [
+    "2024-12-04"
+   ],
+   "KAITOUSDT": [
+    "2025-02-20"
+   ],
+   "KERNELUSDT": [
+    "2025-04-14"
+   ],
+   "KITEUSDT": [
+    "2025-10-29"
+   ],
+   "LABUSDT": [
+    "2025-10-17"
+   ],
+   "LAUSDT": [
+    "2025-06-05"
+   ],
+   "LIGHTUSDT": [
+    "2025-09-27"
+   ],
+   "LITUSDT": [
+    "2025-12-23"
+   ],
+   "LYNUSDT": [
+    "2025-10-06"
+   ],
+   "MAGMAUSDT": [
+    "2025-12-31"
+   ],
+   "MEGAUSDT": [
+    "2026-01-30"
+   ],
+   "MERLUSDT": [
+    "2025-05-29"
+   ],
+   "METUSDT": [
+    "2025-10-11"
+   ],
+   "MMTUSDT": [
+    "2025-11-04"
+   ],
+   "MONUSDT": [
+    "2025-10-10"
+   ],
+   "MOVEUSDT": [
+    "2024-12-09"
+   ],
+   "MUBARAKUSDT": [
+    "2025-03-17"
+   ],
+   "MUSDT": [
+    "2025-07-07"
+   ],
+   "MYXUSDT": [
+    "2025-06-18"
+   ],
+   "NAORISUSDT": [
+    "2025-07-31"
+   ],
+   "NIGHTUSDT": [
+    "2025-12-10"
+   ],
+   "NILUSDT": [
+    "2025-03-24"
+   ],
+   "NOMUSDT": [
+    "2025-10-01"
+   ],
+   "ONUSDT": [
+    "2025-10-24"
+   ],
+   "OPENUSDT": [
+    "2025-09-08"
+   ],
+   "ORCAUSDT": [
+    "2024-12-06"
+   ],
+   "PARTIUSDT": [
+    "2025-03-25"
+   ],
+   "PENGUUSDT": [
+    "2024-12-17"
+   ],
+   "PHAUSDT": [
+    "2024-12-30"
+   ],
+   "PIEVERSEUSDT": [
+    "2025-11-14"
+   ],
+   "PIPPINUSDT": [
+    "2025-01-24"
+   ],
+   "PLAYUSDT": [
+    "2025-07-31"
+   ],
+   "PLUMEUSDT": [
+    "2025-03-21"
+   ],
+   "POWERUSDT": [
+    "2025-12-06"
+   ],
+   "PROMUSDT": [
+    "2025-01-15"
+   ],
+   "PTBUSDT": [
+    "2025-09-03"
+   ],
+   "PUMPUSDT": [
+    "2025-07-10"
+   ],
+   "QUSDT": [
+    "2025-09-02"
+   ],
+   "RAVEUSDT": [
+    "2025-12-14"
+   ],
+   "RAYSOLUSDT": [
+    "2024-12-10"
+   ],
+   "REDUSDT": [
+    "2025-03-06"
+   ],
+   "RESOLVUSDT": [
+    "2025-06-10"
+   ],
+   "RIVERUSDT": [
+    "2025-10-17"
+   ],
+   "SAHARAUSDT": [
+    "2025-06-26"
+   ],
+   "SENTUSDT": [
+    "2025-11-14"
+   ],
+   "SIGNUSDT": [
+    "2025-04-28"
+   ],
+   "SIRENUSDT": [
+    "2025-03-22"
+   ],
+   "SKYAIUSDT": [
+    "2025-05-13"
+   ],
+   "SKYUSDT": [
+    "2025-09-09"
+   ],
+   "SOONUSDT": [
+    "2025-05-23"
+   ],
+   "SOPHUSDT": [
+    "2025-05-28"
+   ],
+   "SPKUSDT": [
+    "2025-06-17"
+   ],
+   "SPXUSDT": [
+    "2024-12-10"
+   ],
+   "SQDUSDT": [
+    "2025-06-11"
+   ],
+   "STOUSDT": [
+    "2025-04-12"
+   ],
+   "SUSDT": [
+    "2025-01-16"
+   ],
+   "SWARMSUSDT": [
+    "2025-01-07"
+   ],
+   "SYRUPUSDT": [
+    "2025-05-07"
+   ],
+   "TACUSDT": [
+    "2025-07-15"
+   ],
+   "TRADOORUSDT": [
+    "2025-09-19"
+   ],
+   "TRUMPUSDT": [
+    "2025-01-18"
+   ],
+   "TSTUSDT": [
+    "2025-02-09"
+   ],
+   "TUTUSDT": [
+    "2025-03-20"
+   ],
+   "UAIUSDT": [
+    "2025-11-06"
+   ],
+   "UBUSDT": [
+    "2025-09-12"
+   ],
+   "USELESSUSDT": [
+    "2025-08-15"
+   ],
+   "USUALUSDT": [
+    "2024-12-18"
+   ],
+   "USUSDT": [
+    "2025-12-12"
+   ],
+   "VELVETUSDT": [
+    "2025-07-15"
+   ],
+   "VINEUSDT": [
+    "2025-01-24"
+   ],
+   "VIRTUALUSDT": [
+    "2024-12-10"
+   ],
+   "VTHOUSDT": [
+    "2025-01-22"
+   ],
+   "VVVUSDT": [
+    "2025-01-29"
+   ],
+   "WALUSDT": [
+    "2025-03-27"
+   ],
+   "WLFIUSDT": [
+    "2025-08-23"
+   ],
+   "XPLUSDT": [
+    "2025-08-22"
+   ],
+   "ZAMAUSDT": [
+    "2026-01-09"
+   ],
+   "ZBTUSDT": [
+    "2025-10-17"
+   ],
+   "ZEREBROUSDT": [
+    "2025-01-02"
+   ]
+  },
+  "moneta_giorni_senza_funding": 0,
+  "senza_funding_per_moneta": {},
+  "monete_vive_alla_fine": 100,
+  "monete_vive_alla_fine_senza_funding_alle_00_del_28": 0
+ },
+ "F5": "risultati_duecentottantaduesima_chiuso/giorni_F5_R_chiuso.csv.gz",
+ "varianti": {
+  "OA-B": {
+   "eseguiti": 1370,
+   "ore": 417,
+   "giorni": 277,
+   "media_lorda": 0.0015312564712008311,
+   "media_netta": 0.0014107220097212385,
+   "mediana_netta": 0.011231062426837137,
+   "quota_in_guadagno": 0.5824817518248175,
+   "somma_netta": 1.9326891533180968,
+   "media_spese": 0.000896814427235718,
+   "media_funding": -0.0007762799657561248,
+   "composto": -0.031349308014065436,
+   "per_anno": {
+    "2025": {
+     "eseguiti": 523,
+     "ore": 105,
+     "giorni": 86,
+     "media_lorda": -0.021679237700822758,
+     "media_netta": -0.02205548706330295,
+     "mediana_netta": 0.009672242237996165,
+     "quota_in_guadagno": 0.5946462715105163,
+     "somma_netta": -11.535019734107442,
+     "media_spese": 0.0008803937898882244,
+     "media_funding": -0.0005041444274080262,
+     "composto": -0.24909777714735037
+    },
+    "2026": {
+     "eseguiti": 847,
+     "ore": 312,
+     "giorni": 191,
+     "media_lorda": 0.01586312005085648,
+     "media_netta": 0.015900482747845977,
+     "mediana_netta": 0.011625195511935221,
+     "quota_in_guadagno": 0.5749704840613932,
+     "somma_netta": 13.467708887425541,
+     "media_spese": 0.0009069537345943239,
+     "media_funding": -0.0009443164315838175,
+     "composto": 0.2899824537821549
+    }
+   },
+   "mesi": {
+    "2024-12": 0.0,
+    "2025-01": 0.0011537329727770995,
+    "2025-02": -0.021866721678465706,
+    "2025-03": -0.00476016076067709,
+    "2025-04": -0.01496545996555132,
+    "2025-05": 0.010638880131381256,
+    "2025-06": -0.0017409465450483053,
+    "2025-07": 0.00042186344771333317,
+    "2025-08": 0.014284452100380873,
+    "2025-09": 0.05028057803201724,
+    "2025-10": -0.2897732770345154,
+    "2025-11": 0.026066664053348676,
+    "2025-12": -0.0017363696612131552,
+    "2026-01": 0.07294199510320909,
+    "2026-02": 0.13093056870517605,
+    "2026-03": 0.004524575679730303,
+    "2026-04": -0.038327194562444156,
+    "2026-05": -0.00022385710887484755,
+    "2026-06": 0.013930138701444772,
+    "2026-07": 0.006538520001262205,
+    "2026-08": 0.031976555108800264,
+    "2026-09": 0.0954959057401894,
+    "2026-10": -0.015929510446390238,
+    "2026-11": 2.680651669306755e-06,
+    "2026-12": -0.03052960605344912
+   },
+   "sharpe_52": 0.07994222479636101,
+   "discesa_oraria": -0.37917195674001736,
+   "discesa_pessimistica": -1.2591464267416543,
+   "discesa_settimanale": -0.29088303692091066,
+   "esposizione_max": 2.0,
+   "esposizione_media": 0.007841117216117216,
+   "ore_con_piu_di_20": {
+    "eseguiti": 722,
+    "ore": 12,
+    "giorni": 12,
+    "media_lorda": 0.0031294414332317558,
+    "media_netta": 0.0024685121618557592,
+    "mediana_netta": 0.010111746285591992,
+    "quota_in_guadagno": 0.5858725761772853,
+    "somma_netta": 1.7822657808598583,
+    "media_spese": 0.0008992721470462349,
+    "media_funding": -0.00023834287567023769
+   },
+   "altre_ore": {
+    "eseguiti": 648,
+    "ore": 405,
+    "giorni": 273,
+    "media_lorda": -0.0002494372673583164,
+    "media_netta": 0.00023213483404049416,
+    "mediana_netta": 0.012286579394513069,
+    "quota_in_guadagno": 0.5787037037037037,
+    "somma_netta": 0.15042337245824022,
+    "media_spese": 0.000894076041891284,
+    "media_funding": -0.0013756481432900915
+   },
+   "criterio": {
+    "netto": -0.031349308014065436,
+    "netto_positivo": false,
+    "sharpe": 0.07994222479636101,
+    "sharpe_sviluppo": 2.461525358772093,
+    "sharpe_minimo": 1.2307626793860464,
+    "sharpe_ok": false,
+    "discesa_oraria": -0.37917195674001736,
+    "discesa_sviluppo": -0.33239351415020113,
+    "discesa_limite": -0.4985902712253017,
+    "discesa_ok": true,
+    "discesa_settimanale": -0.29088303692091066,
+    "discesa_settimanale_limite": -0.2509087867699648,
+    "discesa_settimanale_ok": false,
+    "passa": false
+   },
+   "confronto_F5": {
+    "giorni": [
+     "2024-12-30",
+     "2026-12-13"
+    ],
+    "settimane": 102,
+    "F5": {
+     "composto": 2.407970455730392,
+     "discesa_giornaliera": -0.4207339377560454,
+     "discesa_settimanale": -0.3925876416220798,
+     "sharpe_52": 1.7341370654914254
+    },
+    "variante": {
+     "composto": -0.045539166451031066,
+     "discesa_giornaliera": -0.3053918372785027,
+     "discesa_settimanale": -0.29088303692091066,
+     "sharpe_52": 0.0508919883297763
+    },
+    "miscela_80_20_settimanale": {
+     "composto": 1.7552947813596087,
+     "discesa_settimanale": -0.31827632160276753,
+     "sharpe_52": 1.735282764077987
+    },
+    "correlazione_settimanale": -0.051847180347585196
+   }
+  },
+  "OA-C": {
+   "eseguiti": 4599,
+   "ore": 1242,
+   "giorni": 551,
+   "media_lorda": 0.007973607060632323,
+   "media_netta": 0.008108411974242086,
+   "mediana_netta": 0.009805447886049874,
+   "quota_in_guadagno": 0.5727332028701891,
+   "somma_netta": 37.29058666953935,
+   "media_spese": 0.0009011704116696174,
+   "media_funding": -0.0010359753252793824,
+   "composto": 0.738135897198477,
+   "per_anno": {
+    "2025": {
+     "eseguiti": 1956,
+     "ore": 408,
+     "giorni": 231,
+     "media_lorda": 0.0027342775725068057,
+     "media_netta": 0.002503548310357752,
+     "mediana_netta": 0.007605628856948824,
+     "quota_in_guadagno": 0.5552147239263804,
+     "somma_netta": 4.896940495059763,
+     "media_spese": 0.0008971221869545699,
+     "media_funding": -0.0006663929248055152,
+     "composto": -0.055124118534510824
+    },
+    "2026": {
+     "eseguiti": 2643,
+     "ore": 834,
+     "giorni": 320,
+     "media_lorda": 0.011851067703376746,
+     "media_netta": 0.012256392801543546,
+     "mediana_netta": 0.011045009318170394,
+     "quota_in_guadagno": 0.5856980703745743,
+     "somma_netta": 32.39364617447959,
+     "media_spese": 0.0009041663736607763,
+     "media_funding": -0.0013094914718275793,
+     "composto": 0.8395388550956011
+    }
+   },
+   "mesi": {
+    "2024-12": 0.0,
+    "2025-01": 0.030883734382502137,
+    "2025-02": 0.20805306993215322,
+    "2025-03": 0.1298714103496994,
+    "2025-04": 0.1336910740274051,
+    "2025-05": -0.0705539258268858,
+    "2025-06": 0.04959510890881713,
+    "2025-07": 0.003767507088137778,
+    "2025-08": -0.06153047171014936,
+    "2025-09": 0.047864094755272646,
+    "2025-10": -0.37859863094443247,
+    "2025-11": -0.04371824779484801,
+    "2025-12": 0.035125429204448944,
+    "2026-01": 0.03130161835215017,
+    "2026-02": 0.09567611185202685,
+    "2026-03": 0.0093426045545415,
+    "2026-04": -0.04371742800779288,
+    "2026-05": 0.08589188111294122,
+    "2026-06": -0.03965015984716502,
+    "2026-07": -0.051222355192597435,
+    "2026-08": 0.1724977337621707,
+    "2026-09": 0.12137780031251122,
+    "2026-10": 0.10145771587891783,
+    "2026-11": 0.3335262284637608,
+    "2026-12": -0.11732185970686393
+   },
+   "sharpe_52": 0.9350880465089572,
+   "discesa_oraria": -0.5674175399272593,
+   "discesa_pessimistica": -1.2686458098828557,
+   "discesa_settimanale": -0.47166199226603134,
+   "esposizione_max": 2.04,
+   "esposizione_media": 0.13161057692307693,
+   "ore_con_piu_di_20": {
+    "eseguiti": 2753,
+    "ore": 59,
+    "giorni": 58,
+    "media_lorda": 0.011091781955548255,
+    "media_netta": 0.01046327705809658,
+    "mediana_netta": 0.01242243482797531,
+    "quota_in_guadagno": 0.599346167816927,
+    "somma_netta": 28.80540174093988,
+    "media_spese": 0.0009039159027429218,
+    "media_funding": -0.0002754110052912449
+   },
+   "altre_ore": {
+    "eseguiti": 1846,
+    "ore": 1183,
+    "giorni": 542,
+    "media_lorda": 0.0033233711528839116,
+    "media_netta": 0.00459652488006472,
+    "mediana_netta": 0.0047871150457726875,
+    "quota_in_guadagno": 0.5330444203683641,
+    "somma_netta": 8.485184928599473,
+    "media_spese": 0.0008970759712986495,
+    "media_funding": -0.0021702296984794597
+   },
+   "criterio": {
+    "netto": 0.738135897198477,
+    "netto_positivo": true,
+    "sharpe": 0.9350880465089572,
+    "sharpe_sviluppo": 1.2985487567616225,
+    "sharpe_minimo": 0.6492743783808113,
+    "sharpe_ok": true,
+    "discesa_oraria": -0.5674175399272593,
+    "discesa_sviluppo": -0.6877680628735148,
+    "discesa_limite": -1.0316520943102723,
+    "discesa_ok": true,
+    "discesa_settimanale": -0.47166199226603134,
+    "discesa_settimanale_limite": -0.8221435261227845,
+    "discesa_settimanale_ok": true,
+    "passa": true
+   },
+   "confronto_F5": {
+    "giorni": [
+     "2024-12-30",
+     "2026-12-13"
+    ],
+    "settimane": 102,
+    "F5": {
+     "composto": 2.407970455730392,
+     "discesa_giornaliera": -0.4207339377560454,
+     "discesa_settimanale": -0.3925876416220798,
+     "sharpe_52": 1.7341370654914254
+    },
+    "variante": {
+     "composto": 0.736470499702162,
+     "discesa_giornaliera": -0.5014600125269738,
+     "discesa_settimanale": -0.47166199226603134,
+     "sharpe_52": 0.9430183249046761
+    },
+    "miscela_80_20_settimanale": {
+     "composto": 2.143993557728593,
+     "discesa_settimanale": -0.3286259058448546,
+     "sharpe_52": 1.882861769386821
+    },
+    "correlazione_settimanale": 0.0545553861735978
+   }
+  }
+ }
+}

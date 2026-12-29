@@ -148,3 +148,59 @@ Le 18 chiusure di `verifica_trecentocinquesima.md` con le risposte della session
 * F5 più variante: somma dei rendimenti giornalieri, Sharpe sulle settimane;
 * acquisto a mercato alla chiusura: il regolamento all'istante dell'acquisto non si paga (come nelle ore a caso);
 * settimane con il Bitcoin: apertura del lunedì contro apertura del lunedì dopo, come nella 304.
+
+## Il periodo aperto: 30 dicembre 2024 - 27 dicembre 2026 (calcolato il 29 dicembre 2026, una volta sola)
+
+Apertura in `research/vault/aperture.json` (richiesta del proprietario); regole e criterio nella sezione «Il periodo chiuso» delle regole (commit b756697, criterio corretto prima dei numeri: l'esito **decide** se la strategia resta nel paper). Parenti della strategia avevano già visto il periodo: passare vale meno che per un'idea nuova. Nessun ritocco dopo i numeri.
+
+### Verdetto, riga per riga
+| criterio | OA-B | OA-C |
+|---|---|---|
+| netto positivo | **no** (−3,1%) | sì (+73,8%) |
+| Sharpe almeno la metà dello sviluppo | **no** (0,08; serviva 1,23, sviluppo 2,46) | sì (0,94; serviva 0,65, sviluppo 1,30) |
+| discesa oraria non oltre 1,5 volte | sì (−37,9%; limite −49,9%) | sì (−56,7%; limite −103,2%, che non si può superare) |
+| discesa settimanale (accanto, non decide) | no (−29,1%; limite −25,1%) | sì (−47,2%; limite −82,2%) |
+| **esito** | **non passa** | **passa** (con l'avvertenza sotto) |
+
+### Numeri
+| | OA-B | OA-C |
+|---|---|---|
+| eseguiti / ore / giorni con acquisti | 1.370 / 417 / 277 | 4.599 / 1.242 / 551 |
+| media netta / mediana / in guadagno | +0,14% / +1,12% / 58% | +0,81% / +0,98% / 57% |
+| funding medio pagato a operazione | −0,078% | −0,104% |
+| composto 2025 (con 30-31 dic 2024) / 2026 | −24,9% / +29,0% | −5,5% / +84,0% |
+| media netta 2025 / 2026 | −2,21% / +1,59% | +0,25% / +1,23% |
+| discesa oraria / pessimistica sui minimi | −37,9% / **−126%** | −56,7% / **−127%** |
+| ore con più di 20 eseguiti / altre (media netta) | +0,25% (12 ore) / +0,02% | +1,05% (59 ore) / +0,46% |
+
+Composto per mese (%):
+| | gen | feb | mar | apr | mag | giu | lug | ago | set | ott | nov | dic |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OA-B 2025 | +0,1 | −2,2 | −0,5 | −1,5 | +1,1 | −0,2 | 0,0 | +1,4 | +5,0 | −29,0 | +2,6 | −0,2 |
+| OA-B 2026 | +7,3 | +13,1 | +0,5 | −3,8 | 0,0 | +1,4 | +0,7 | +3,2 | +9,6 | −1,6 | 0,0 | −3,1 |
+| OA-C 2025 | +3,1 | +20,8 | +13,0 | +13,4 | −7,1 | +5,0 | +0,4 | −6,2 | +4,8 | −37,9 | −4,4 | +3,5 |
+| OA-C 2026 | +3,1 | +9,6 | +0,9 | −4,4 | +8,6 | −4,0 | −5,1 | +17,3 | +12,1 | +10,1 | +33,4 | −11,7 |
+
+(30-31 dicembre 2024: nessun acquisto, 0%.)
+
+### Con F5 negli stessi giorni (30 dicembre 2024 - 13 dicembre 2026, 102 settimane: la serie di F5 finisce lì)
+F5 = `risultati_duecentottantaduesima_chiuso/giorni_F5_R_chiuso.csv.gz` (F5 con lo stop del conto vero; in sviluppo differisce poco dalla base usata sopra).
+| | composto | discesa settimanale | Sharpe | correlazione con F5 |
+|---|---|---|---|---|
+| F5 | +241% | −39,3% | 1,73 | |
+| 80% F5 + 20% OA-B | +176% | −31,8% | 1,74 | −0,05 |
+| 80% F5 + 20% OA-C | +214% | −32,9% | 1,88 | +0,05 |
+
+### Cose che non tornano
+1. **10 ottobre 2025, ore 21**: 100 posizioni aperte (200% del conto) e, in media, −63% (OA-B) e −66% (OA-C) dal prezzo d'acquisto al minimo dell'ora. Con tutti i minimi insieme **il conto va sotto zero** (perdita 126% e 132% del valore di quel momento). Alle chiusure orarie il conto perde molto meno e l'esame guarda le chiusure: per questo OA-C passa. Su un conto vero a margine unico sarebbe stata probabilmente una liquidazione. Non ho controllato il prezzo di riferimento di Binance (mark), che decide la liquidazione, né se i minimi sono caduti nello stesso minuto. La liquidazione non è nella simulazione.
+2. Il 10 ottobre da solo pesa −14,8 (OA-B) e −20,2 (OA-C) in somma dei netti per operazione: è quasi tutto l'ottobre 2025.
+3. Alcune monete perdono quasi tutta la posizione in poche ore o in un giorno (BULLA −102%, di cui 12% di funding, OM −91%, TRADOOR −89%).
+4. Il limite di discesa per OA-C (−103%) non poteva mai essere superato.
+
+### Controlli e dati
+* Prima del calcolo lo stesso programma ha rifatto lo sviluppo: 4.831 e 11.384 eseguiti identici, composto identico.
+* Conto del periodo aperto rifatto con un secondo programma dall'elenco e dalle candele: composto e discesa uguali. File giornalieri: 728 giorni senza buchi. `tests/test_vault.py` passato.
+* Ore scaricate dall'archivio di Binance (file a 1 ora) in `research/data/p7_305_chiuso/`, solo per questa prova; pannello fino al 27 dicembre 2026 (aggiornamento del mattino).
+* Ore ancora mancanti: 1.802 su 160 giorni-moneta di monete con scambi; dentro l'universo 110 ore senza minimo su 1.747.200, una sola in cui sarebbe potuto nascere un ordine. Funding: nessun giorno mancante (l'archivio non ha dicembre 2026: presi dall'interfaccia pubblica di Binance).
+* Programma: `research/programma7/trecentocinquesima_chiuso.py` (usa le funzioni della prova, cambia solo date e fonti). Differenza dichiarata dallo sviluppo: il funding comprende anche l'interfaccia pubblica, perché l'archivio mensile non arriva a oggi.
+* Registro: righe `vault_OA-B` e `vault_OA-C` in `research/trials/trecentocinquesima.csv`.
