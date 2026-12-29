@@ -17,7 +17,7 @@ def test_gli_incarichi_fissi_non_portano_risultati_di_altre_prove():
 
 
 def test_le_linee_del_paper_sono_tutte_conosciute():
-    linee = {r["linea"] for f in ("paper_60_61.csv", "notte_t5.csv") for r in csv.DictReader(open(S / "paper" / f, encoding="utf-8"))}; O.controlla(linee)
+    linee = {r["linea"] for f in ("paper_60_61.csv", "notte_t5.csv") for r in csv.DictReader(open(S / "paper" / f, encoding="utf-8"))}; O.controlla(linee - O.TOLTE)          # le tolte restano solo nello storico
 
 
 def test_una_linea_nuova_entra_solo_dopo_il_2025_2026(tmp_path):

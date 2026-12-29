@@ -15,7 +15,7 @@ sessione principale quei risultati li ha visti: per questo gli incarichi sono sc
 > Yahoo, FRED o altra fonte pubblica).
 > Le regole dicono: perché dovrebbe funzionare e la fonte; dato e disponibilità; universo; segnale con l'ora in cui è noto; entrata, uscita, quote, spese (`stock/README.md`); le versioni, poche, con una fissata;
 > la lettura scritta prima: criterio del proprietario, le due probabilità di battere lo SPY almeno 0,80 (`stock/README.md`; `stock/ricerca/prova_001/esame.py` con `contanti=`, `sharpe_versioni=`,
-> `n_versioni=` = **solo le versioni di questa prova**) e il segnale rimescolato (il criterio passa al massimo in 5 giri su 100); l'esame intero, con gli anni e il t, si riporta accanto; cosa deve succedere nel 2025-2026 per passare; cosa la farebbe fallire.
+> `n_versioni=` = **solo le versioni di questa prova**) e il segnale rimescolato (il criterio passa al massimo in 5 giri su 100); **l'esame intero, obbligatorio come il resto: ogni anno del 2016-2024 in guadagno oltre gli interessi sui contanti, t robusto da 3, probabilità da 0,80** (il proprietario: «ogni anno in guadagno per forza»); cosa deve succedere nel 2025-2026 per passare; cosa la farebbe fallire.
 > Vincoli: scrivi solo in `stock/ricerca/prova_[NNN]/`, percorsi assoluti; per la SEC lo User-Agent generico già usato nel codice, al massimo 2 richieste al secondo; nessuna registrazione, nessuna mail, nessun
 > ordine, nessuna scrittura verso Alpaca, nessuna credenziale letta o stampata, nessun salvataggio in git, nessuna lettura della storia di git.
 > Rapporto: al massimo 20 righe.
@@ -28,7 +28,7 @@ sessione principale quei risultati li ha visti: per questo gli incarichi sono sc
 > Solo dati fino al 31/12/2024. Scrivi solo in `stock/ricerca/prova_[NNN]/` e, per i dati, in `stock/ricerca/dati/p[NNN]/` (al massimo [MB] MB, i file di passaggio si cancellano). Solo le versioni scritte, tutte registrate in `varianti.csv`.
 > Vincoli: percorsi assoluti; SEC al massimo 2 richieste al secondo con lo User-Agent generico del codice; nessun ordine, nessuna scrittura verso Alpaca, nessuna credenziale letta o stampata, nessun salvataggio in
 > git, nessuna lettura della storia di git; script brevi, al massimo 20 righe a schermo.
-> Rapporto: al massimo 25 righe, con ogni condizione della lettura e il suo numero, la tabella delle versioni contro lo SPY, i problemi Bloccanti e Alti testuali e cosa non è verificato.
+> Rapporto: al massimo 25 righe, con ogni condizione della lettura e il suo numero, l'esame intero («esame intero: passa» oppure «esame intero: no» con gli anni in perdita), la tabella delle versioni contro lo SPY, i problemi Bloccanti e Alti testuali e cosa non è verificato.
 
 ## Revisore (backtest-auditor)
 Riceve solo i percorsi della prova e le domande tecniche, mai motivazioni né giudizi. Segna come **Bloccante** una prova scritta guardando i risultati di altre o il 2025-2026.

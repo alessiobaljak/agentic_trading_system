@@ -16,6 +16,10 @@ Atteso onesto (revisore): 15-20% l'anno a leva 1 prima dello scarto, 10-15% con 
 Il solo piano di Alpaca che usa le aste chiede 30.000 $ di deposito e 0,0040 $ per azione (https://alpaca.markets/elite). La misura 193 dice che così l'attesa scende: 19,3% l'anno nel 2018-2024 e 12,4% nel 2025-2026 (SPY 13,5% e 11,9%), 5,4% contro 9,9% senza il 2020 e il 2021. Dalla prima notte il paper scrive quindi anche la linea `176-notte-spese`: 0,01% di scarto e 0,0043 $ per azione per lato.
 **Le soglie qui sopra restano com'erano; una proposta con soldi veri guarda però solo `176-notte-spese`**, che deve rendere più dello SPY degli stessi giorni.
 
+## Tolte il 29/12/2026 dal proprietario: le linee 197 e 208
+«Si rimuovile»: erano entrate nel paper come misure senza seguire la regola di pietra (`../VAULT.md`). Dal 29/12 il programma non le calcola più; le loro due notti (24 → 28 e 28 → 29 dicembre) restano in `notte_t5.csv` e
+`notte_gratis.csv`. Le tre sezioni qui sotto che ne parlano sono storia e non valgono più; resta la foto dei titoli non prestabili, che serve alla `176-notte`.
+
 ## Due linee di sola misura: 10 titoli per lato (scritto il 26/12/2026, prima della prima notte)
 La prova 197 (`ricerca/prova_197/RISULTATI.md`) dice che con 10 titoli per lato invece di 25 il guadagno dopo le spese vere quasi raddoppia (37,7% e 23,7% l'anno contro 19,1% e 12,5%). La versione fissata però sta **sul filo** della sua lettura (0,8007 contro 0,80, meno contando tutte le versioni viste) e i due periodi erano già visti: servono notti nuove. Dalla chiusura del 24 dicembre il paper calcola quindi anche:
 * `197-dieci`: i primi 10 e gli ultimi 10 dello stesso punteggio della 176;
