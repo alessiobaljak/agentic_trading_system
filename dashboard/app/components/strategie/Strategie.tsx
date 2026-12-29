@@ -20,7 +20,8 @@ export default function Strategie() {
   const serie = useSerie(dati.rami);
   const veri = STRATEGIE.filter((s) => s.tipo !== 'paper' && !s.finto);
   // un conto solo per strategia, con lo storico e gli importi di sempre (29 dicembre 2026: `DAL_28` in lib/strategie.ts)
-  const paper = STRATEGIE.filter((s) => s.tipo === 'paper' || s.finto);
+  const paper = STRATEGIE.filter((s) => (s.tipo === 'paper' || s.finto) && !s.tolta);
+  const tolte = STRATEGIE.filter((s) => s.tolta);
   const aggiornatoPaper = dati.rami.paper_g1?.stato?.aggiornato;
   const curve = useMemo<SerieCurva[]>(
     () => STRATEGIE.filter((s) => s.tipo !== 'vero' && !s.finto).map((s) => ({ chiave: s.ramo, nome: s.nome, colore: s.colore, giorni: serie[s.ramo] ?? {} })),
@@ -48,6 +49,15 @@ export default function Strategie() {
       <CurveA100 curve={curve} oggi={aggiornatoPaper ? giornoUtc(aggiornatoPaper) : giornoUtc(adesso)} periodi />
 
       <ConfrontoBreve paper={dati.rami.paper_g1} demo={dati.rami.demo_binance} />
+
+      {tolte.length > 0 && (
+        <>
+          <h2 className="cr-gruppo-titolo">Tolte dal paper <span>non girano più; lo storico resta</span></h2>
+          <div className="cr-griglia">
+            {tolte.map((s) => <SchedaStrategia key={s.ramo} def={s} dati={dati.rami[s.ramo]} adesso={adesso} />)}
+          </div>
+        </>
+      )}
 
       <p className="cr-piede-pagina">
         «Oggi»: il giorno UTC in corso contro la chiusura di ieri · «Giorni in guadagno»: i giorni chiusi sopra il giorno prima

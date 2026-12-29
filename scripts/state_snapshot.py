@@ -801,11 +801,12 @@ def sezione_paper_come_demo(fb, http=None) -> list:
     out = ["## Conti paper come il demo, con i dati del mercato vero (1.000 USDT, stesso codice dei demo, nessun ordine vero)"]
     try:
         from bot.portafoglio.paper_come_demo import GEMELLI, RAMO, RAMO_MERCATO, STRATEGIE
-        from bot.portafoglio.paper_rete import RETI
+        from bot.portafoglio.paper_rete import INTERRUTTORE, RETI
+        tolte = set() if INTERRUTTORE.exists() else set(RETI)
         conti = ([(RAMO_MERCATO, n, STRATEGIE[n][0]) for n in STRATEGIE] + [(RAMO, n, RETI[n][0]) for n in RETI]
                  + [(RAMO, n, f"Gemello sui dati del demo, {STRATEGIE[n][0]}") for n in GEMELLI])
     except ImportError:
-        conti = []
+        conti, tolte = [], set()
     for ramo, n, nome in conti:
         st, err = fb.get_rtdb(f"/{ramo}/{n}/stato") or {}, fb.get_rtdb(f"/{ramo}/{n}/errore") or {}
         if not st:
@@ -813,6 +814,9 @@ def sezione_paper_come_demo(fb, http=None) -> list:
             continue
         if st.get("equity") is None:
             out.append(f"- {nome}: {str(st.get('stato'))[:120]}")
+            continue
+        if n in tolte:
+            out.append(f"- {nome}: tolta dal paper; valore finale {float(st['equity']):,.2f} USDT, {st.get('long', 0)} monete rimaste in mano, fermo dal {_ts(st.get('aggiornato'))}")
             continue
         out.append(f"- {nome}: {st.get('stato')}, equity {float(st['equity']):,.2f} ({float(st.get('rendimento') or 0):+.2%}), {st.get('long', 0)} long e "
                    f"{st.get('short', 0)} short, ordini limite eseguiti {st.get('limite_eseguiti', 0)} su {st.get('limite_totali', 0)}, aggiornato {_ts(st.get('aggiornato'))}")

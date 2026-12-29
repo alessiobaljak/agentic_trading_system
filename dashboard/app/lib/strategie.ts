@@ -54,6 +54,8 @@ export interface DefStrategia {
   finto?: boolean;
   /** gli ordini d'acquisto in attesa sotto il prezzo (bot/portafoglio/paper_rete.py): niente ribilanciamenti né pesi, solo acquisti nei crolli */
   rete?: boolean;
+  /** tolta dal paper: resta con il suo storico, ferma, in fondo alla pagina (il proprietario, 29 dicembre 2026) */
+  tolta?: { il: string; perche: string };
   /** nata dopo la chiusura del 2025-2026: niente «mese per mese» dal 2021 (il periodo chiuso non si apre) */
   senzaPassato?: boolean;
   /** il conto con cui il paper prosegue dal 28 dicembre 2026, e quanto valeva il paper in quel momento (`unisciStato`, `unisciGiorni`) */
@@ -137,11 +139,13 @@ const DI_PARTENZA: DefStrategia[] = [
   },
   {
     ramo: 'paper_come_demo/oab', pagina: 'ordinisotto4', breve: 'Ordini sotto 4 ore', nome: 'Ordini sotto il prezzo, 4 ore', tipo: 'demo', finto: true, rete: true,
+    tolta: { il: '2026-12-29', perche: 'sul 2025-2026 ha perso il 3,1%' },
     base: 'capitale_iniziale', colore: 'var(--serie-16)', primoGiornoDallaBase: true, unita: 'USDT',
     descrizione: 'Tiene ordini d\'acquisto molto sotto il prezzo su 100 monete: compra solo nei crolli improvvisi, da chi vende per forza, e rivende dopo 4 ore. Sta quasi sempre ferma.',
   },
   {
     ramo: 'paper_come_demo/oac', pagina: 'ordinisotto24', breve: 'Ordini sotto 24 ore', nome: 'Ordini sotto il prezzo, 24 ore', tipo: 'demo', finto: true, rete: true,
+    tolta: { il: '2026-12-29', perche: 'nel crollo del 10 ottobre 2025 il conto finiva sotto zero' },
     base: 'capitale_iniziale', colore: 'var(--serie-17)', primoGiornoDallaBase: true, unita: 'USDT',
     descrizione: 'Come quella da 4 ore, ma con ordini un po\' meno lontani dal prezzo (compra più spesso) e rivende dopo 24 ore.',
   },
