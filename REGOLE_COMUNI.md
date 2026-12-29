@@ -52,6 +52,14 @@ dell'11 dicembre 2026. Le regole proprie di un mercato (dati, spese, orari, cont
 * **Non si dichiara fatto ciò che non è verificato**: test non girati, passi saltati, numeri stimati si dicono.
 
 ## 4. Il metodo delle prove (uguale per ogni mercato)
+**OGNI STRATEGIA È INDIPENDENTE** (il proprietario, 29 dicembre 2026: «voglio che questo sia scritto nella pietra»; prima richiesta l'11 dicembre 2026):
+1. una strategia nuova si scrive e si prova **senza vedere né gli anni né i risultati delle altre**;
+2. vede per la prima volta il **2021-2024**: calcolo, esame, revisione;
+3. solo se passa vede per la prima volta il **2025-2026**, con lo stesso codice e il criterio scritto prima;
+4. solo se passa anche quello va nel **paper**. L'ordine non si salta, nemmeno se il revisore o le regole della prova dicono che aprire è inutile: in quel caso si chiede al proprietario.
+
+Gli anni sono quelli delle crypto; ogni area usa i suoi due periodi. Chi scrive un'idea non legge i risultati delle altre: controlla solo che non sia un doppione.
+
 1. **Le idee vengono da ogni fonte**: studi, libri, forum di trader, video, dati mai usati, fatti visti nei giorni, idee del proprietario, idee
    inventate; da manuale e fuori dagli schemi. Si mettono **in ordine di guadagno atteso** (guadagno se riesce × probabilità). Nessuna idea si
    scarta senza dati; resta senza prova solo se il dato non esiste (scritto quale e quanto costa).

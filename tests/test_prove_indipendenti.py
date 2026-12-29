@@ -1,0 +1,100 @@
+"""La regola di pietra (il proprietario, 29 dicembre 2026: «le nuove strategie non possono assolutamente vedere gli anni ed i risultati delle altre
+strategie [...] mettilo ovunque tu non possa mai dimenticare»). Testo: `research/VAULT.md`."""
+from __future__ import annotations
+
+import importlib.util
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+import pytest
+
+from research.src import registro
+
+RADICE = Path(__file__).resolve().parents[1]
+DALLA_PROVA = 309                       # le prove scritte dopo la regola; fino alla 308 è storia (research/VAULT.md)
+GANCIO = RADICE / ".claude" / "hooks" / "prove_indipendenti.py"
+
+
+def _gancio():
+    spec = importlib.util.spec_from_file_location("prove_indipendenti", GANCIO)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+@pytest.mark.parametrize("file", ["CLAUDE.md", "REGOLE_COMUNI.md", "research/VAULT.md", "research/programma7/METODO.md", ".claude/agents/strategy-scout.md",
+                                  ".claude/agents/backtest-auditor.md"])
+def test_la_regola_sta_scritta_ovunque_con_i_quattro_passi(file):
+    t = (RADICE / file).read_text(encoding="utf-8")
+    assert "**OGNI STRATEGIA È INDIPENDENTE**" in t and t.count("vede per la prima volta il **2021-2024**") == 1
+    assert "solo se passa vede per la prima volta il **2025-2026**" in t and "solo se passa anche quello va nel **paper**" in t
+
+
+def test_la_regola_si_rilegge_a_ogni_avvio_e_il_blocco_e_acceso():
+    assert "LA REGOLA DI PIETRA" in (RADICE / ".claude" / "hooks" / "session-start.sh").read_text(encoding="utf-8")
+    ganci = json.loads((RADICE / ".claude" / "settings.json").read_text(encoding="utf-8"))["hooks"]["PreToolUse"]
+    assert any("prove_indipendenti.py" in h["command"] and {"Bash", "Read", "Grep", "Glob"} <= set(g["matcher"].split("|")) for g in ganci for h in g["hooks"])
+    assert "regola di pietra" in (RADICE / ".claude" / "agents" / "strategy-researcher.md").read_text(encoding="utf-8")
+
+
+def _colpe(testo: str) -> list:
+    """Le frasi che portano nelle regole di una prova i risultati di un'altra, o rendimenti del periodo chiuso."""
+    testa = re.split(r"\n## (?:Chiuso prima|Il periodo chiuso)", testo)[0]
+    numero = r"[+−-]\s?\d+(?:[.,]\d+)?\s*(?:%|punti)"
+    return [m[0].strip()[:160] for p in (rf"[^\n]*\b[Pp]rov[ae] \d+[^.\n]{{0,200}}{numero}", rf"[^\n]*\b202[56]\b[^.\n]{{0,120}}{numero}", rf"[^\n]*{numero}[^.\n]{{0,80}}\b202[56]\b")
+            for m in re.finditer(p, testa)]
+
+
+def test_le_colpe_si_riconoscono():
+    assert _colpe("* Parenti: prova 104 (rincorrere le fiammate, −1,74% a operazione)") and _colpe("nel 2025 +12% e poi giù")
+    assert not _colpe("* Parente: prova 104 (rincorrere le fiammate): qui la domanda è un'altra. Costi 0,05% per lato, uscita a +30%.")
+    assert not _colpe("regole\n## Il periodo chiuso\nprova 309 nel 2025 +12%")
+
+
+def test_le_regole_delle_prove_nuove_non_citano_i_risultati_delle_altre():
+    colpe = {}
+    for n, celle in registro.leggi()["prove"].items():
+        m = re.search(r"programma(\d+)/([A-Z_]+)\.md", celle[0])
+        f = RADICE / "research" / f"programma{m[1]}" / f"{m[2]}.md" if m else None
+        if n >= DALLA_PROVA and f and f.exists():
+            c = _colpe(f.read_text(encoding="utf-8"))
+            if c:
+                colpe[n] = c
+    assert not colpe, colpe
+
+
+def test_i_doppioni_si_vedono_senza_risultati():
+    dati = registro.leggi()
+    righe = registro.doppioni(dati, "a")
+    assert len(righe) > 300 and not [r for r in righe if re.search(r"\d\s*%|Sharpe \d|\bt [\d−+-]", r)]
+    assert any(r.startswith("prova 305:") for r in registro.doppioni(dati, "sotto il prezzo"))
+    assert registro.senza_numeri("Rete a 6 scarti (+2,58% a operazione, p 0,18), Sharpe 2,43 → prova 305: no") == "Rete a 6 scarti , Sharpe …"
+
+
+@pytest.mark.parametrize("strumento,ingresso", [
+    ("Read", {"file_path": "/x/research/programma7/RISULTATI_TRECENTOSEIESIMA.md"}), ("Read", {"file_path": "/x/docs/leve_di_profitto.md"}),
+    ("Bash", {"command": "python3 -m research.src.registro --riepilogo"}), ("Bash", {"command": "cat research/vault/aperture.json"}),
+    ("Bash", {"command": "grep -rn funding research"}), ("Grep", {"pattern": "funding", "path": "/x/research"}), ("Grep", {"pattern": "funding"}),
+    ("Bash", {"command": "head research/programma7/risultati_trecentocinquesima/giorni_OA-B.csv.gz"})])
+def test_chi_scrive_le_idee_non_puo_leggere_i_risultati(strumento, ingresso):
+    m = _gancio()
+    assert m.motivo({"agent_type": "strategy-scout", "tool_name": strumento, "tool_input": ingresso})
+    assert not m.motivo({"agent_type": "backtest-auditor", "tool_name": strumento, "tool_input": ingresso})
+    assert not m.motivo({"tool_name": strumento, "tool_input": ingresso})                   # la sessione principale
+
+
+@pytest.mark.parametrize("strumento,ingresso", [
+    ("Bash", {"command": "python3 -m research.src.registro --doppioni fiammate"}), ("Read", {"file_path": "/x/research/VAULT.md"}),
+    ("Bash", {"command": "python3 conta_casi.py"}), ("Read", {"file_path": "/x/research/programma7/OTTANTASETTESIMA.md"})])
+def test_chi_scrive_le_idee_puo_fare_il_suo_lavoro(strumento, ingresso):
+    assert not _gancio().motivo({"agent_type": "strategy-scout", "tool_name": strumento, "tool_input": ingresso})
+
+
+def test_il_gancio_esce_con_il_blocco():
+    dati = {"agent_type": "strategy-scout", "tool_name": "Read", "tool_input": {"file_path": "audits/INDEX.md"}}
+    r = subprocess.run([sys.executable, str(GANCIO)], input=json.dumps(dati), capture_output=True, text=True)
+    assert r.returncode == 2 and "regola di pietra" in r.stderr
+    assert subprocess.run([sys.executable, str(GANCIO)], input="{rotto", capture_output=True, text=True).returncode == 0

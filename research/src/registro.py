@@ -36,6 +36,7 @@ from collections import Counter
 from pathlib import Path
 
 REGISTRO = Path(__file__).resolve().parents[1] / "REGISTRO.md"
+RADICE_P5 = Path(__file__).resolve().parents[1] / "programma5"
 _RIGA = re.compile(r"^\|\s*(\d+)\s*\|(.*)$")
 _CONTO = re.compile(r"Totale nel conto:.*?=\s*\*\*(\d+)\*\*")
 
@@ -158,13 +159,37 @@ def riepilogo(dati: dict, ultime: int = 5, massimo: int = 20) -> list:
     return righe[:massimo]
 
 
+def senza_numeri(testo: str) -> str:
+    """Il nome di un'idea senza risultati: via percentuali, rapporti e statistiche (regola di pietra, `research/VAULT.md`)."""
+    t = re.sub(r"\([^()]*%[^()]*\)", "", testo)
+    t = re.sub(r"[+−-]?\d[\d.,]*\s*(%|punti)", "…", t)
+    t = re.sub(r"\b(Sharpe|t robusto|t|p|probabilità|percentile)\s+(di\s+)?[+−-]?\d[\d.,]*", r"\1 …", t)
+    return re.sub(r"\s*(→|->|:)?\s*\*{0,2}\s*(prova \d+: )?\b(non passa|passa|bocciata|promettente|no)\b.*$", "", t).strip()
+
+
+def doppioni(dati: dict, parola: str) -> list:
+    """Per chi scrive un'idea nuova: i nomi delle prove, delle idee e delle schede del programma 5 con quella parola, **senza risultati**."""
+    w = parola.lower()
+    out = [f"prova {n}: {_corto(senza_numeri(c[0]), 170)}" for n, c in sorted(dati["prove"].items()) if w in c[0].lower()]
+    out += [f"idea {v['n']}: {_corto(senza_numeri(v['titolo']), 130)}" for v in dati["idee"] if w in v["testo"].lower()]
+    for f in sorted((RADICE_P5 / "idee").glob("*/scheda.md")):
+        testo = f.read_text(encoding="utf-8")
+        if w in testo.lower():
+            out.append(f"scheda {f.parent.name}: {_corto(senza_numeri(testo.splitlines()[0].lstrip('# ')), 130)}")
+    return out or ["nessun doppione con questa parola: prova anche autore, titolo dello studio e meccanismo"]
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--riepilogo", action="store_true")
     p.add_argument("--prova", type=int)
     p.add_argument("--cerca")
+    p.add_argument("--doppioni", help="solo nomi, senza risultati: l'unica ricerca permessa a chi scrive un'idea nuova")
     a = p.parse_args(argv)
     dati = leggi(REGISTRO)     # il percorso letto qui (non il default della funzione): i test lo cambiano
+    if a.doppioni:
+        print("\n".join(doppioni(dati, a.doppioni)[:60]))
+        return
     if a.prova is not None:
         c = dati["prove"].get(a.prova)
         print(f"| {a.prova} | " + " | ".join(c) + " |" if c else f"prova {a.prova} non trovata")

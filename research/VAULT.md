@@ -4,6 +4,24 @@ Decisione del proprietario, 11 dicembre 2026: «devi fare in modo che ogni idea 
 anche il periodo che apriamo deve rimanere vincolato per ogni idea che passa al backtest e poi quando apriamo il vault prima del paper o
 demo». Supera la decisione del 7 novembre «nessun vault per data».
 
+## La regola di pietra (29 dicembre 2026)
+**OGNI STRATEGIA È INDIPENDENTE** (il proprietario, 29 dicembre 2026: «voglio che questo sia scritto nella pietra»; prima richiesta l'11 dicembre 2026):
+1. una strategia nuova si scrive e si prova **senza vedere né gli anni né i risultati delle altre**;
+2. vede per la prima volta il **2021-2024**: calcolo, esame, revisione;
+3. solo se passa vede per la prima volta il **2025-2026**, con lo stesso codice e il criterio scritto prima;
+4. solo se passa anche quello va nel **paper**. L'ordine non si salta, nemmeno se il revisore o le regole della prova dicono che aprire è inutile: in quel caso si chiede al proprietario.
+
+**Com'era fino al 29 dicembre 2026** (verifica della sessione, prove 184-308): i calcoli erano a posto (tutti fermi al 31 dicembre 2024, tranne la regola delle compagne voluta dal proprietario e le
+aperture scritte); **le idee no**. A strategy-scout era chiesto di leggere il registro con i risultati e di scrivere i numeri delle parenti nelle regole: 9 file di regole li citano (198, 199, 227, 249,
+298, 304, 305, 306, 308) e almeno la 199, la 285, la 302 e la 305 riportano anche risultati del 2025-2026. Dalla prova 309 non succede più:
+* **chi scrive l'idea** (strategy-scout) vede solo studi, libri, forum, video, i dati di mercato 2021-2024 per contare i casi, e i **nomi** delle idee già provate (`--doppioni`);
+* **la sessione principale**, che i risultati li ha visti, non suggerisce idee né lezioni: passa solo le idee del proprietario, com'erano;
+* **le regole** nominano le parenti senza numeri; niente rendimenti di altre prove, niente rendimenti del 2025-2026;
+* **chi calcola** (strategy-researcher) riusa il codice delle altre prove, mai i risultati, tranne la base F5 o G1 quando le regole provano una compagna (15 dicembre 2026);
+* **chi giudica** (backtest-auditor) segna come Bloccante una prova che non rispetta questi punti.
+
+Una cosa non si può cancellare: sappiamo già com'è andato il mercato nel 2025-2026. Per questo resta la conferma in avanti, nel paper, sui giorni che nessuno ha visto.
+
 ## I due periodi
 * **Periodo di sviluppo**: dall'inizio dei dati al **31 dicembre 2024** compreso. Qui si scrivono, si calcolano e si giudicano le prove.
 * **Periodo chiuso**: dal **1° gennaio 2025** all'ultimo giorno dei dati. Nessuna prova lo vede finché non ha passato l'esame e la

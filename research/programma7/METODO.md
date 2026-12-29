@@ -20,6 +20,14 @@ tenuta) resta un'alternativa accettata dal proprietario, non la risposta.
 
 ## 3. Come si lavora (le regole del programma 6 restano)
 
+**OGNI STRATEGIA È INDIPENDENTE** (il proprietario, 29 dicembre 2026: «voglio che questo sia scritto nella pietra»; prima richiesta l'11 dicembre 2026):
+1. una strategia nuova si scrive e si prova **senza vedere né gli anni né i risultati delle altre**;
+2. vede per la prima volta il **2021-2024**: calcolo, esame, revisione;
+3. solo se passa vede per la prima volta il **2025-2026**, con lo stesso codice e il criterio scritto prima;
+4. solo se passa anche quello va nel **paper**. L'ordine non si salta, nemmeno se il revisore o le regole della prova dicono che aprire è inutile: in quel caso si chiede al proprietario.
+
+(Testo intero: `research/VAULT.md`. La sezione 2 qui sopra è storia: chi scrive un'idea nuova non la usa.)
+
 * Regole scritte prima del calcolo (un file per prova, la riga nel registro), una prova per volta, nel conto unico delle prove.
 * Le idee partono dai vantaggi che reggono (la direzione dal funding, gli eventi) e usano gli indicatori per **scegliere il
   momento** dell'entrata e dell'uscita dentro la giornata; le entrate e gli obiettivi a **ordine limite** dove si può.

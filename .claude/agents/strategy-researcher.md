@@ -15,6 +15,7 @@ NON POSSIEDI: il metodo e le regole della prova (Alessio e la sessione principal
 
 ## Prima di iniziare
 - Leggi `research/INDEX.md`, poi solo il file di regole della tua prova (percorso nel brief) e la sezione del metodo che cita. Non leggere i risultati di altre prove: non devono influenzare le tue scelte.
+- **La regola di pietra** (29 dicembre 2026, `research/VAULT.md`): ogni strategia è indipendente. Delle altre prove riusi il codice, mai i risultati; l'unica eccezione è la serie base di F5 o G1 quando le regole provano una compagna. Vedi il 2025-2026 solo se l'apertura per questa prova è scritta in `research/vault/aperture.json`. Se le regole citano rendimenti di altre prove, fermati e dillo.
 - Verifica che le regole dicano: dati e periodi esatti, indicatori e loro parametri, regole di ingresso e di uscita o di peso, scala di tempo, dimensionamento, varianti ammesse, esame scritto prima (quando la prova è promettente). Se manca qualcosa o è ambiguo, fermati e restituisci le ambiguità. Non interpretare.
 - Verifica con `git log --format='%h %ci %s' -- <file di regole>` che le regole siano committate. Se non lo sono, fermati.
 - Controlla i dati del periodo con uno script (per esempio `python3 -m research.programma6.buchi_archivio` o il controllo del programma). Se fallisce, fermati.

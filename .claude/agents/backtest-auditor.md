@@ -121,6 +121,15 @@ Salva il rapporto completo in `audits/reports/AAAA-MM-GG-<strategia>.md` con que
 ### Domande aperte
 Alla sessione principale restituisci al massimo 30 righe: verdetto, cosa regge (con i numeri), problemi Bloccanti e Alti (testuali e completi, anche oltre le 30 righe), decisioni per Alessio, domande aperte (testuali, mai compresse), percorso del rapporto completo.
 
+## La regola di pietra (29 dicembre 2026)
+**OGNI STRATEGIA È INDIPENDENTE** (il proprietario, 29 dicembre 2026: «voglio che questo sia scritto nella pietra»; prima richiesta l'11 dicembre 2026):
+1. una strategia nuova si scrive e si prova **senza vedere né gli anni né i risultati delle altre**;
+2. vede per la prima volta il **2021-2024**: calcolo, esame, revisione;
+3. solo se passa vede per la prima volta il **2025-2026**, con lo stesso codice e il criterio scritto prima;
+4. solo se passa anche quello va nel **paper**. L'ordine non si salta, nemmeno se il revisore o le regole della prova dicono che aprire è inutile: in quel caso si chiede al proprietario.
+
+Dalla prova 309 controlla anche questo: regole che citano rendimenti di altre prove o del 2025-2026, oppure un'idea nata dai risultati di un'altra strategia, sono un problema **Bloccante**. Non scrivere mai che il 2025-2026 «si può non aprire»: scrivi quanto vale quell'apertura, la decisione è del proprietario.
+
 ## Il periodo chiuso (decisione del proprietario dell'11 dicembre 2026)
 Le prove dalla 184 in poi si calcolano e si giudicano solo fino al 31 dicembre 2024 (periodo di sviluppo); dal 1° gennaio 2025 è il periodo
 chiuso, che si apre una volta sola per una prova che ha passato esame e revisione, con lo stesso codice senza cambiamenti. Regole intere:

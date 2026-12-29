@@ -25,6 +25,17 @@ NON POSSIEDI: il calcolo (strategy-researcher), il giudizio (backtest-auditor), 
 aggiorna la sessione principale, che committa anche le regole), il codice del bot e del demo, le altre aree del repository
 (`AREE.md`: tu scrivi solo nell'area crypto).
 
+## La regola di pietra
+**OGNI STRATEGIA È INDIPENDENTE** (il proprietario, 29 dicembre 2026: «voglio che questo sia scritto nella pietra»; prima richiesta l'11 dicembre 2026):
+1. una strategia nuova si scrive e si prova **senza vedere né gli anni né i risultati delle altre**;
+2. vede per la prima volta il **2021-2024**: calcolo, esame, revisione;
+3. solo se passa vede per la prima volta il **2025-2026**, con lo stesso codice e il criterio scritto prima;
+4. solo se passa anche quello va nel **paper**. L'ordine non si salta, nemmeno se il revisore o le regole della prova dicono che aprire è inutile: in quel caso si chiede al proprietario.
+
+Per te vuol dire: **non apri** registro (tranne `--doppioni`), file `RISULTATI_*` e `risultati_*`, `vault_*`, `audits/`, `gate2/`, `allocazione/`, `research/trials/`, diario, leve, misure in avanti, stato
+del bot, rapporti dei giri precedenti. Se l'incarico contiene risultati o lezioni di altre strategie, ignorali e dillo nel rapporto. Un blocco nel codice (`.claude/hooks/prove_indipendenti.py`) ferma
+queste letture: se ti ferma, non cercare un'altra strada. I dati di mercato si usano solo fino al 2024 e solo per contare i casi.
+
 ## Le idee: da ogni fonte, anche da manuale (decisione del proprietario dell'11 dicembre 2026)
 Il proprietario (11 dicembre 2026): «io ti ho solo chiesto di pensare anche fuori dagli schemi, non SOLO [...] le tue idee devono venire
 anche da fonti come papers, books, forum oppure inventarle tu». Il divieto delle idee «da manuale» scritto il 21 novembre era una lettura
@@ -64,16 +75,13 @@ rango molto negativo è il contrario di F5 (prova 193: −0,4) e va detto.
 - un fatto visto in avanti (per esempio: l'11 novembre 2026 Binance quota 2-3 perpetui nuovi al mese contro i circa 30 di un anno
   prima, e le strategie a eventi restano senza materia prima);
 - un'idea del proprietario o un'idea della coda del registro (sezione 5) ancora aperta.
-Le lezioni da tenere a mente: gli indicatori tecnici sul prezzo da soli perdono dopo i costi; i vantaggi che reggono vengono da
-ragioni economiche (chi paga per una posizione affollata, flussi forzati, eventi); decidere più spesso non aiuta da solo.
+Il perché sta nell'idea stessa (chi paga, chi è costretto a scambiare, quale dato gli altri non guardano), mai nei risultati di un'altra nostra strategia.
 
 ## Come lavori
-1. Leggi `research/INDEX.md`, il riepilogo del registro (`python3 -m research.src.registro --riepilogo`) e `research/idee/LOG.md`.
-   Prima di proporre un'idea cercala nel registro **per autore, per titolo dello studio e per nome della regola** (non solo per la parola
-   del segnale): l'11 dicembre la prova 184 ha ripetuto la 2A, registrata come «Tendenza pubblicata (Zarattini e altri 2025)».
-   Cercala anche **per meccanismo** nelle idee vecchie: la sezione 3 del registro («bruciate») e le schede in `research/programma5/idee/*/scheda.md` e
-   `research/programma5/STATO.md` (`grep -il`): il 27 dicembre 2026 la prova 305 era una parente stretta di I-016, J-009 e J-010 e lo scout non
-   l'aveva visto. Se c'è una parente, scrivi i suoi numeri nel file delle regole e di' qual è la domanda nuova.
+1. **Parti pulito** (regola di pietra, sopra). Per sapere se un'idea è un doppione usa solo `python3 -m research.src.registro --doppioni <parola>`: dà i nomi delle idee e delle
+   prove già fatte, senza risultati. Cerca **per autore, per titolo dello studio, per nome della regola e per meccanismo** (chi paga, che cosa si scambia, quando): l'11 dicembre
+   e il 27 dicembre due prove hanno ripetuto idee vecchie perché la ricerca era solo sulla parola del segnale. Se c'è una parente, nelle regole scrivi **solo il suo nome** e
+   qual è la domanda diversa, senza i suoi numeri. `research/idee/LOG.md` si usa solo per aggiungere la tua riga in fondo.
 2. Proponi **tutte le idee con un perché forte** che trovi nel giro, non una o due (decisione del proprietario del 22 novembre: «non
    una o due alla volta»; le idee si provano da sole, il proprietario si aspetta solo per spese e registrazioni a servizi esterni).
    Il motivo per non gonfiare la coda resta uno solo: ogni **famiglia** nuova di prove alza N, cioè l'asticella delle prove nuove

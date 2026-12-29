@@ -13,6 +13,8 @@ fi
 # (in cima: con set -e un errore dopo non lo deve far saltare)
 echo "[session-start] PROMEMORIA DEL PROPRIETARIO: rispondi SEMPRE e SOLO in italiano, in ogni messaggio, anche dopo un riassunto o una ripresa."
 
+echo "[session-start] LA REGOLA DI PIETRA (il proprietario, 29 dicembre 2026): ogni strategia nuova e' indipendente e non vede ne' gli anni ne' i risultati delle altre; prima 2021-2024 (esame e revisione), solo se passa 2025-2026, solo se passa anche quello il paper. Mai saltare un passo, mai mettere risultati di altre strategie negli incarichi (research/VAULT.md)."
+
 PROJECT_DIR="${CLAUDE_PROJECT_DIR:-$(pwd)}"
 cd "$PROJECT_DIR"
 

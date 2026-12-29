@@ -2,6 +2,18 @@
 
 **RISPONDI SEMPRE IN ITALIANO al proprietario**, in ogni messaggio, anche dopo il riassunto di una conversazione lunga, anche quando i file, i log o gli strumenti sono in inglese, **anche nei giri che partono dalle routine automatiche** (è lì che il 24 ott 2026 sono uscite sette risposte in inglese: il promemoria entrava solo con i messaggi del proprietario). Il proprietario lo ha chiesto più volte («risolvi una volta per tutte»). Tre protezioni: il promemoria a ogni messaggio e a ogni avvio (`.claude/settings.json`, `.claude/hooks/session-start.sh`), il promemoria in cima ai prompt delle due routine, e il **controllo meccanico di chiusura** (`.claude/hooks/controllo_lingua.py`): una risposta che sembra in inglese viene bloccata e va riscritta in italiano.
 
+## La regola di pietra
+**OGNI STRATEGIA È INDIPENDENTE** (il proprietario, 29 dicembre 2026: «voglio che questo sia scritto nella pietra»; prima richiesta l'11 dicembre 2026):
+1. una strategia nuova si scrive e si prova **senza vedere né gli anni né i risultati delle altre**;
+2. vede per la prima volta il **2021-2024**: calcolo, esame, revisione;
+3. solo se passa vede per la prima volta il **2025-2026**, con lo stesso codice e il criterio scritto prima;
+4. solo se passa anche quello va nel **paper**. L'ordine non si salta, nemmeno se il revisore o le regole della prova dicono che aprire è inutile: in quel caso si chiede al proprietario.
+
+Cosa vuol dire ogni giorno: strategy-scout controlla i doppioni solo con `python3 -m research.src.registro --doppioni <parola>` (nomi, senza numeri) e non apre risultati, revisioni,
+diario, leve o misure; la sessione principale **non mette mai i risultati di altre strategie, né lezioni tratte da loro, negli incarichi** a chi scrive o calcola una prova; le regole di una
+prova nominano le parenti senza i loro numeri; backtest-auditor ferma una prova scritta guardando le altre. Testo intero `research/VAULT.md`; controlli nel codice:
+`tests/test_prove_indipendenti.py`, `tests/test_paper_dopo_il_periodo_chiuso.py`, `.claude/hooks/prove_indipendenti.py`.
+
 **Le regole comuni a tutte le aree** (crypto, azioni, intelligenza artificiale e le prossime) sono in **`REGOLE_COMUNI.md`**: valgono per
 ogni sessione; le cambia solo la sessione custode su richiesta del proprietario (11 dicembre 2026). Sotto, le regole di questa area (crypto).
 
