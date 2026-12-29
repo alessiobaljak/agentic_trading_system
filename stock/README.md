@@ -79,3 +79,5 @@ prove (`REGOLE_COMUNI.md`, sezione 4).
   e poi riprendono con un'altra società (83.383 barre su 9 milioni nei file della 176). Per un titolo che non c'è più si indica sempre la data (`asof`).
 * **Dal 29 dicembre 2026**: l'elenco dei titoli (`ricerca/dati/titoli_alpaca.csv`) **non ha molte società uscite dalla borsa** (per esempio TWTR, SIVB, ATVI): da solo non fa mai da universo, nemmeno per i
   titoli presi a caso. Si parte da `simboli_noti()` di `ricerca/simboli.py` e si tengono i simboli che hanno barre in quei giorni.
+* **Dal 29 dicembre 2026**: le serie giornaliere salvate dalle prove 13 e 176 sono **senza** la commissione di 0,0043 $ per azione per lato. Chi le riusa prende quelle con la commissione in `ricerca/dati/p217/` (si rifanno con
+  `ricerca/prova_217/commissione.py`).

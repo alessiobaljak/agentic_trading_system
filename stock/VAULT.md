@@ -7,9 +7,9 @@
 3. solo se passa vede per la prima volta il **2025-2026**, con lo stesso codice e il criterio scritto prima;
 4. solo se passa anche quello va nel **paper**. L'ordine non si salta, nemmeno per una «misura»: nel dubbio si chiede al proprietario.
 
-«Passa» vuol dire **tutte e due** le cose: la lettura scritta prima (criterio del proprietario più le due probabilità) e l'esame della sezione 4, punto 4 (probabilità 0,80, ogni anno positivo, t robusto da 3). **Ogni anno in
-guadagno per forza** (il proprietario, 29 dicembre 2026: «ogni anno in guadagno per forza»): ogni anno del 2016-2024 rende più degli interessi sui contanti (il guadagno si misura al netto degli interessi,
-sua decisione del 15 dicembre). Basta un anno in perdita e la prova è bocciata: il 2025-2026 **non si apre** e non si chiedono eccezioni. (Dal 23 al 29 dicembre l'esame si riportava solo accanto: più morbido della regola comune. Nessuna prova dalla 212 è stata aperta così.)
+«Passa» vuol dire **tutte e due** le cose: la lettura scritta prima (criterio del proprietario più le due probabilità) e l'esame della sezione 4, punto 4 (probabilità 0,80, gli anni in guadagno, t robusto da 3). **Al massimo un anno in
+perdita** (il proprietario, 29 dicembre 2026 sera: «1 anno in perdita lo possiamo accettare»; supera l'«ogni anno in guadagno per forza» di poco prima): sul 2016-2024, contando il guadagno oltre gli interessi sui contanti
+(sua decisione del 15 dicembre), un solo anno può essere in perdita. Con due la prova è bocciata: il 2025-2026 **non si apre** e non si chiedono eccezioni. Lo dice `ricerca/giudizio.py`.
 
 Controlli nel codice: `ricerca/vault.py` (l'apertura), `paper/ordine.py` (il paper rifiuta una linea nuova senza il 2025-2026 passato), `test_regola_di_pietra.py`, `tests/test_prove_indipendenti.py` (le regole dalla 212).
 

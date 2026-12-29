@@ -10900,6 +10900,50 @@
     "dal": null,
     "al": null
    }
+  },
+  {
+   "numero": 217,
+   "nome": "Usare insieme le 12 strategie del paper, accendendo ogni mese quelle andate bene nell'ultimo anno",
+   "esito": "no",
+   "perche": "E (14,2% contro 14,6% l'anno; la discesa è molto più piccola, ma tenerle sempre tutte fa lo stesso)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
   }
  ]
 }
