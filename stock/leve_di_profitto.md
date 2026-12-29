@@ -594,3 +594,6 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 
 ## 29 dicembre 2026, giro delle 7:43: prime prove con la regola di pietra (212, 213, 214)
 * Scritte dallo scout senza vedere risultati di altre. **Nessuna passa il 2016-2024**, il 2025-2026 non è stato aperto: fondi chiusi dopo l'offerta di diritti (212), stesso mese del calendario (213), società vicine di sede (214). Numeri in `REGISTRO.md`. Questo file non si passa mai allo scout.
+
+## 29 dicembre 2026, giro delle 11:43 (215, 216)
+* 215 (titoli che stanno per pubblicare i conti) **non passa il 2016-2024**, il 2025-2026 non è stato aperto. Numeri in `REGISTRO.md`. Questo file non si passa mai allo scout.

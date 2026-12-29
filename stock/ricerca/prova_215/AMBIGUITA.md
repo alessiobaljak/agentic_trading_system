@@ -1,0 +1,23 @@
+# Prova 215: ambiguita' chiuse prima di ogni rendimento
+
+Scritte il 2026-12-29 11:04:33 UTC, prima di calcolare un solo rendimento.
+
+1. Societa' «americana»: deve aver depositato alla SEC un 10-K, 10-Q o 8-K nei 400 giorni prima del primo del mese (chi deposita solo 20-F, 40-F, 6-K resta fuori). Si guarda solo la data dei depositi, niente sede legale di oggi. Le serie senza societa' riconosciuta da legame.attacca() non entrano (non si sa chi siano).
+2. Fondi quotati: esclusi per nome nell'elenco titoli di Alpaca (stessa lista di dati_comuni.universo_mensile), senza togliere chi ha «Common Stock» nel nome e non ha Fund/ETF/ETN; piu' i fondi fiduciari di materie prime e monete digitali per nome.
+3. Scambio mediano: chiusura grezza x volume grezzo, mediana delle 63 sedute prima del primo del mese; servono almeno 40 sedute con barra. Nessun filtro di prezzo.
+4. Un solo titolo per societa': per numero SEC (CIK) quello con la mediana piu' alta quel mese.
+5. 8-K: solo il modulo 8-K (non 8-K/A) con voce 2.02. acceptanceDateTime della SEC e' in UTC (Apple: 16:30 di New York), si converte. Accettato dalle 16:00 in poi: la seduta che reagisce e' quella dopo.
+6. «Primo 8-K di ogni finestra di 45 giorni»: si tiene un annuncio se sono passati almeno 45 giorni di calendario dall'ultimo tenuto.
+7. E = prima seduta >= giorno dell'annuncio + 364 giorni di calendario; entrata 5 sedute prima di E, uscita 3 sedute dopo. «E meno 45» = 45 giorni di calendario, dalle 00:00 di quel giorno fino alle 15:45 di New York dell'entrata; vale ogni 8-K 2.02, non solo il primo.
+8. Volume agli annunci: 3 sedute = D-1, D, D+1; 60 sedute prima = D-61..D-2. Volume corretto per i frazionamenti (barre «all»). Un annuncio conta se ha le 3 sedute e almeno 50 delle 60, e se D+1 e' prima del giorno di entrata. Ultimi 8 annunci validi, almeno 3.
+9. «Terzo piu' alto»: soglia = quantile 2/3 della misura fra tutte le 500 del mese che quel giorno la hanno; entra chi e' >= soglia.
+10. Quote: percentuale del valore del conto alla chiusura di entrata. Prima si incassano le uscite della stessa asta, poi le entrate. SPY: un solo ordine netto al giorno. Se SPY non basta, il resto si divide in parti uguali fra le entrate del giorno.
+11. Prezzo delle aste = chiusura ufficiale della barra giornaliera. Senza barra il giorno di entrata l'evento si salta; senza barra il giorno di uscita si esce all'ultimo prezzo disponibile (contati entrambi).
+12. SPY di confronto: comprato e tenuto, dividendi compresi, senza spese. Si parte con 100.000 $ tutti in SPY alla chiusura del 30 dicembre 2016; il primo rendimento e' del 3 gennaio 2017. Posizioni aperte al 31/12/2024: valutate a quella chiusura.
+13. Le spese per azione e le tasse valgono anche sugli ordini di SPY. Variante informativa: 0,02% per lato su SPY e prime 100 per scambio del mese, 0,05% sulle altre, oltre alle spese.
+14. «Due probabilita'» (README): probabilita_di_battere_lo_spy di esame() e la probabilita' con lo sconto per 2 versioni della serie differenza (strategia meno SPY), con gli Sharpe delle differenze di V1 e V2.
+15. Segnale rimescolato: applicato a V1. Ogni evento scelto -> un titolo a caso delle 500 del mese, con barra quel giorno, senza un annuncio atteso la cui finestra E-5..E+3 contiene il giorno di entrata, diverso dagli altri pescati quel giorno; stessi giorni di entrata e uscita, stessa regola di quota. Seme 215000. «Il punto 1 passa» = rende piu' dello SPY e discesa non superiore.
+16. Prezzi: barre Alpaca gia' in casa; l'elenco dei simboli candidati e' l'elenco completo di Alpaca (attivi e non) piu' i simboli in casa, vagliato con barre mensili; le barre giornaliere mancanti si scaricano in dati/p215. Candidati: i primi 900 per scambio in dollari di ogni mese, esclusi i fondi. Barre a volume zero buttate, rettifiche.correggi() applicata.
+17. V2 «tutti i titoli attesi»: tutti gli eventi attesi e non saltati delle 500, anche senza 3 annunci con il volume. «Non atteso» per il rimescolato: nessuna finestra E-5..E+3 che copre il giorno di entrata, anche se l'evento e' poi saltato. (aggiunta alle 11:45:45 UTC, prima di ogni rendimento)
+
+Controlli dei dati, 2026-12-29 12:08:08 UTC, prima di ogni rendimento: 2.264 sedute; 500 societa' in tutti i 96 mesi; Apple 37 8-K 2.02 grezzi 2016-2024 (come scritto nelle regole; 36 annunci dopo la finestra di 45 giorni, perche' il 2 gennaio 2019 e il 29 gennaio 2019 stanno nella stessa finestra); 3,9 annunci per societa' l'anno. Limite trovato: legame.attacca() non riconosce alcune societa' grandi (per esempio EQR, AET, CBS/VIAC, SIVB, MON): restano fuori, circa lo 0,6% dei mesi-societa'. Non si aggira.

@@ -232,6 +232,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 212 | Comprare i fondi chiusi il giorno dopo la scadenza della loro offerta di quote nuove a sconto | no | E (13,8% contro 14,5% l'anno, con una discesa più grande; date a caso fanno uguale) | non aperto |
 | 213 | Ogni mese i settori, o le azioni, che negli anni prima sono andati meglio in quello stesso mese | no | E (8,1% contro 14,4% l'anno, con una discesa più grande; il caso fa meglio) | non aperto |
 | 214 | Seguire le società con la sede nella stessa zona, di settori diversi, che si sono mosse prima | no | E (10,9% contro 15,1% l'anno) | non aperto |
+| 215 | Tenere qualche giorno prima e dopo i conti trimestrali i titoli che di solito attirano più scambi in quei giorni | no | E (17,7% contro 14,7% l'anno, ma con una discesa più grande; il guadagno viene da due anni e da dieci titoli) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
