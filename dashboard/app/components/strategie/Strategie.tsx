@@ -19,14 +19,12 @@ export default function Strategie() {
   const adesso = useAdesso();
   const serie = useSerie(dati.rami);
   const veri = STRATEGIE.filter((s) => s.tipo !== 'paper' && !s.finto);
-  // dal 28 dicembre 2026 i paper sono conti da 1.000 USDT con lo stesso codice dei demo; quelli di prima restano in fondo, chiusi
-  const paper = STRATEGIE.filter((s) => s.finto || (s.tipo === 'paper' && !s.vecchio));
-  const vecchi = STRATEGIE.filter((s) => s.vecchio);
-  const partiti = STRATEGIE.some((s) => s.finto && dati.rami[s.ramo]?.stato?.conto_ridotto != null);
+  // un conto solo per strategia, con lo storico e gli importi di sempre (29 dicembre 2026: `DAL_28` in lib/strategie.ts)
+  const paper = STRATEGIE.filter((s) => s.tipo === 'paper' || s.finto);
   const aggiornatoPaper = dati.rami.paper_g1?.stato?.aggiornato;
   const curve = useMemo<SerieCurva[]>(
-    () => STRATEGIE.filter((s) => s.tipo !== 'vero' && !(partiti ? s.vecchio : s.finto)).map((s) => ({ chiave: s.ramo, nome: s.nome, colore: s.colore, giorni: serie[s.ramo] ?? {} })),
-    [serie, partiti],
+    () => STRATEGIE.filter((s) => s.tipo !== 'vero' && !s.finto).map((s) => ({ chiave: s.ramo, nome: s.nome, colore: s.colore, giorni: serie[s.ramo] ?? {} })),
+    [serie],
   );
 
   return (
@@ -40,21 +38,12 @@ export default function Strategie() {
         ))}
       </div>
 
-      <h2 className="cr-gruppo-titolo">Paper <span>simulate con i prezzi veri di Binance e le regole d&apos;ordine del conto demo, 1.000 USDT ciascuna, dal 28 dicembre</span></h2>
+      <h2 className="cr-gruppo-titolo">Paper <span>simulate dal bot, con tutto lo storico; dal 28 dicembre con le regole d&apos;ordine del demo e i prezzi veri</span></h2>
       <div className="cr-griglia">
         {paper.map((s) => (
           <SchedaStrategia key={s.ramo} def={s} dati={dati.rami[s.ramo]} adesso={adesso} demo={s.finto ? dati.demi[s.ramo] ?? DEMO_VUOTO : undefined} />
         ))}
       </div>
-
-      <details className="cr-prima" open={dati.battitoArrivato && !partiti}>
-        <summary className="cr-gruppo-titolo">Paper di prima <span>10.000 dollari virtuali ciascuna, spese stimate</span></summary>
-        <div className="cr-griglia">
-          {vecchi.map((s) => (
-            <SchedaStrategia key={s.ramo} def={s} dati={dati.rami[s.ramo]} adesso={adesso} />
-          ))}
-        </div>
-      </details>
 
       <CurveA100 curve={curve} oggi={aggiornatoPaper ? giornoUtc(aggiornatoPaper) : giornoUtc(adesso)} periodi />
 

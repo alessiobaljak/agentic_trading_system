@@ -126,6 +126,8 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
   codice dei due demo contro una borsa finta, dal 28 dicembre («Riavvia il bot ed accendi») con prezzi, monete e funding del mercato vero, più due
   gemelli sui dati del demo per controllo (`bot/portafoglio/paper_come_demo.py`, `borsa_finta.py`); una strategia
   nuova entra lì. I due demo che ci sono restano, e misurano quanto la copia è fedele.
+* **29 dicembre**: «dovrei vedere mesi [...] lasciando anche gli importi di partenza originali»: in dashboard **un conto solo per strategia**, con lo storico
+  e gli importi di sempre; dal 28 dicembre prosegue con le regole del demo e i prezzi veri. Un cambio non nasconde e non azzera mai lo storico.
 
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e

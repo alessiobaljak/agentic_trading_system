@@ -30,7 +30,7 @@ function dollari(a: number): string {
     : Math.round(a).toLocaleString('it-IT', { useGrouping: 'always' } as unknown as Intl.NumberFormatOptions);
 }
 
-export default function MesePerMese({ dati, pieno = [PIENO_SU, PIENO_GIU], chi = 'bot', avviso }: {
+export default function MesePerMese({ dati, pieno = [PIENO_SU, PIENO_GIU], chi = 'bot', avviso, nota }: {
   dati: DatiMesi;
   /** da quale guadagno e da quale perdita il colore è pieno (le azioni si muovono meno delle crypto) */
   pieno?: [number, number];
@@ -38,6 +38,8 @@ export default function MesePerMese({ dati, pieno = [PIENO_SU, PIENO_GIU], chi =
   chi?: string;
   /** la frase sulle cifre grandi, che vale solo per le crypto */
   avviso?: ReactNode;
+  /** una frase in più, in fondo: per esempio perché mancano dei mesi */
+  nota?: ReactNode;
 }) {
   const { anni, mesi, perAnno, primoVero } = dati;
   // il portafoglio a fine mese partendo da 10.000; in fondo quello a fine anno
@@ -109,6 +111,7 @@ export default function MesePerMese({ dati, pieno = [PIENO_SU, PIENO_GIU], chi =
         Sotto ogni percentuale c&apos;è il <b>valore del portafoglio a fine mese</b> in dollari, partendo da 10.000 a gennaio 2021.{' '}
         {avviso ?? 'Le cifre molto grandi non sono realistiche: con tanti soldi i tuoi stessi ordini muoverebbero il prezzo.'}
       </p>
+      {nota && <p className="cr-sotto cr-mesi-nota">{nota}</p>}
     </>
   );
 }

@@ -289,6 +289,15 @@ export function creaDati(scenario: string | null): Albero {
         scarto_totale: 0.04, monete: 47 },
       errore: null,
     },
+    // il seguito dei paper dal 28 dicembre 2026 (un conto solo per strategia) e gli ordini in attesa sotto il prezzo
+    paper_mercato: Object.fromEntries((['f5', 'g1', 'g11', 'g1n'] as const).map((n, i) => [n, {
+      stato: { stato: 'acceso', equity: 1023.11 + i, capitale_iniziale: 1_000, conto_ridotto: 1_000, long: 31, short: 25, limite_eseguiti: 54, limite_totali: 56, aggiornato: adesso - 600 },
+      giorni: { '2026-12-28': 1008.1, [g(0)]: 1023.11 + i },
+    }])),
+    paper_come_demo: Object.fromEntries((['oab', 'oac'] as const).map((n) => [n, {
+      stato: { stato: 'acceso', equity: 1_000, capitale_iniziale: 1_000, conto_ridotto: 1_000, rendimento: 0, long: 0, short: 0, ordini_in_attesa: 94, operazioni_chiuse: 0, aggiornato: adesso - 900 },
+      giorni: { '2026-12-28': 1_000, [g(0)]: 1_000 },
+    }])),
     conto_vero: contoVero.ramo,
     azioni: scenario === 'azioni_vuote' ? null : creaAzioni(adesso, oggi0, normale),
     commands: contoVero.comandi,

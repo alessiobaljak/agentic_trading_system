@@ -14,7 +14,7 @@
  *                                  `confronto`, `errore`;
  *   - bot/portafoglio/demo_binance_2.py → /demo_binance_2: la stessa forma, il secondo conto demo con F5 con la tendenza e il tetto
  *                                  al 50% (dal 21 dicembre 2026, 1.000 USDT; la decisione è quella di /paper_f5tb);
- *   - bot/portafoglio/paper_come_demo.py → /paper_mercato/{nome}: la stessa forma dei demo, un conto da 1.000 USDT per ogni strategia, prezzi veri
+ *   - bot/portafoglio/paper_come_demo.py → /paper_mercato/{nome}: la stessa forma dei demo, prezzi veri; il seguito di ogni paper dal 28 dicembre
  *                                  del paper con lo stesso codice dei demo e una borsa finta (dal 28 dicembre 2026; il proprietario: «i
  *                                  conti paper siano esattamente replicanti quelli del demo»); la decisione è quella di /paper_{nome};
  *   - bot/portafoglio/conto_vero.py → /conto_vero: `stato` (spento: «spento: <motivo>», `acceso: false`), `allarmi`, `fermo`,
@@ -56,8 +56,8 @@ export interface DefStrategia {
   rete?: boolean;
   /** nata dopo la chiusura del 2025-2026: niente «mese per mese» dal 2021 (il periodo chiuso non si apre) */
   senzaPassato?: boolean;
-  /** un paper di prima (10.000 dollari, spese stimate): resta, in fondo, dopo i conti come il demo */
-  vecchio?: boolean;
+  /** il conto con cui il paper prosegue dal 28 dicembre 2026, e quanto valeva il paper in quel momento (`unisciStato`, `unisciGiorni`) */
+  dal28?: { ramo: string; valore: number };
   /** solo i demo: il paper di cui il demo esegue la decisione (i pesi «voluti» della pagina Dettagli) */
   segue?: string;
   /** vero se il primo giorno registrato parte dal capitale di partenza (il demo, fase in corso: `parti_da_zero`; i paper nati dal 20
@@ -152,19 +152,43 @@ const DI_PARTENZA: DefStrategia[] = [
   },
 ];
 
-/** i paper con il loro conto come il demo, sui dati del mercato vero (28 dicembre 2026): gli stessi nomi di `STRATEGIE` in
- *  bot/portafoglio/paper_come_demo.py; i due gemelli sui dati del demo (/paper_come_demo/g1 e f5tb) servono solo al controllo e non si mostrano */
-const COME_DEMO = ['f5', 'f5t', 'f5tc', 'f5tb', 'f5tl', 'g1', 'g1t', 'g1tm', 'g11', 'g1n'];
-const conCopia = DI_PARTENZA.filter((s) => COME_DEMO.includes(s.ramo.replace('paper_', '')));
-export const STRATEGIE: DefStrategia[] = [
-  ...DI_PARTENZA.filter((s) => s.tipo !== 'paper' && !s.finto),
-  ...conCopia.map((s): DefStrategia => ({
-    ...s, ramo: s.ramo.replace('paper_', 'paper_mercato/'), tipo: 'demo', finto: true, segue: s.ramo, base: 'capitale_iniziale', unita: 'USDT',
-    primoGiornoDallaBase: true, descrizione: s.descrizione.replace(/ \(dal \d+ dicembre 2026\)/, ''),
-  })),
-  ...DI_PARTENZA.filter((s) => (s.tipo === 'paper' || s.finto) && !conCopia.includes(s)),
-  ...conCopia.map((s): DefStrategia => ({ ...s, vecchio: true, pagina: `${s.pagina}-prima`, nome: `${s.nome}, paper di prima` })),
-];
+/**
+ * Un conto solo per strategia (il proprietario, 29 dicembre 2026: «non puoi modificare i conti di sempre, quelli originali, e adattarli [...] lasciando
+ * anche gli importi di partenza originali tipo 10k»). Ogni paper tiene il suo storico e i suoi importi; dalla mattina del 28 dicembre 2026 il valore
+ * prosegue con il conto che ha le regole d'ordine del demo e i prezzi veri (bot/portafoglio/paper_come_demo.py, /paper_mercato/{nome}, 1.000 USDT):
+ * stesso guadagno in percentuale, riportato all'importo che la strategia aveva quando è partito (docs/state.md del 28 dicembre, 08:21 UTC).
+ * Le decisioni restano del paper. I due gemelli sui dati del demo (/paper_come_demo/g1 e f5tb) servono solo al controllo e non si mostrano.
+ */
+export const DAL_28 = '2026-12-28';
+const CONTO_DAL_28 = 1_000;
+const VALORE_AL_28: Record<string, number> = {
+  f5: 11288.08, f5t: 9498.76, f5tc: 9510.05, f5tb: 9534.6, f5tl: 10000, g1: 10525.25, g1t: 9889.34, g1tm: 9570.54, g11: 10959.54, g1n: 10486.66,
+};
+export const STRATEGIE: DefStrategia[] = DI_PARTENZA.map((s) => {
+  const nome = s.ramo.replace('paper_', '');
+  return s.tipo === 'paper' && VALORE_AL_28[nome] ? {
+    ...s, dal28: { ramo: `paper_mercato/${nome}`, valore: VALORE_AL_28[nome] },
+    descrizione: `${s.descrizione} Dal 28 dicembre 2026 compra e vende con le regole d'ordine del demo e i prezzi veri di Binance.`,
+  } : s;
+});
+
+/** Lo stato del conto unico: importi e storico del paper, valore e posizioni del conto dal 28 dicembre. */
+export function unisciStato<S extends StatoRamo>(def: DefStrategia, paper: S | null, dopo: StatoRamo | null | undefined): S | null {
+  if (!def.dal28 || !paper || dopo?.equity == null) return paper;
+  return {
+    ...paper, stato: dopo.stato ?? paper.stato, equity: Number(dopo.equity) * (def.dal28.valore / CONTO_DAL_28), long: dopo.long, short: dopo.short, aggiornato: dopo.aggiornato,
+  };
+}
+
+/** I valori di fine giorno del conto unico: quelli del paper fino al 27 dicembre, poi quelli del conto nuovo alla stessa scala. */
+export function unisciGiorni(def: DefStrategia, paper: Giorni | null, dopo: Giorni | null | undefined): Giorni | null {
+  if (!def.dal28 || !paper || !dopo) return paper;
+  const k = def.dal28.valore / CONTO_DAL_28;
+  return {
+    ...Object.fromEntries(Object.entries(paper).filter(([g]) => g < DAL_28)),
+    ...Object.fromEntries(Object.entries(dopo).filter(([g]) => g >= DAL_28).map(([g, v]) => [g, Number(v) * k])),
+  };
+}
 
 /** F5 e le sue versioni cambiano le posizioni solo il lunedì; G1 e le sue ogni giorno. */
 export const decideIlLunedi = (def: DefStrategia) => /(^|[_/])f5/.test(def.ramo) || def.ramo === 'demo_binance_2';
@@ -355,6 +379,11 @@ export function useStrategie(): DatiStrategie {
         const chiave = Object.keys(v).sort().pop();
         metti(s.ramo, 'ultimoRibilancio', chiave ? { chiave, ...v[chiave] } : null);
       }));
+      if (s.dal28) {
+        const dopo = s.dal28.ramo;
+        stop.push(onValue(ref(db, `${dopo}/stato`), (x) => metti(dopo, 'stato', x.val())));
+        stop.push(onValue(ref(db, `${dopo}/giorni`), (x) => metti(dopo, 'giorni', x.val())));
+      }
     }
     for (const ramo of RAMI_DEMO) {
       const d = (campo: keyof DatiDemo) => (x: { val: () => unknown }) =>
@@ -382,7 +411,16 @@ export function useStrategie(): DatiStrategie {
     return () => stop.forEach((f) => f());
   }, []);
 
-  return { rami, demo: demi.demo_binance ?? DEMO_VUOTO, demi, contoVero, battito, battitoArrivato };
+  const uniti = useMemo(() => {
+    const out = { ...rami };
+    for (const s of STRATEGIE) {
+      const paper = rami[s.ramo];
+      const dopo = s.dal28 && rami[s.dal28.ramo];
+      if (paper && dopo) out[s.ramo] = { ...paper, stato: unisciStato(s, paper.stato, dopo.stato), giorni: unisciGiorni(s, paper.giorni, dopo.giorni) };
+    }
+    return out;
+  }, [rami]);
+  return { rami: uniti, demo: demi.demo_binance ?? DEMO_VUOTO, demi, contoVero, battito, battitoArrivato };
 }
 
 /** Quello che serve alla riga di stato in cima a tutte le pagine Crypto: il battito, l'ultimo aggiornamento delle strategie, gli

@@ -184,12 +184,8 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
   return (
     <>
       <nav className="cr-scelta" role="tablist" aria-label="strategia">
-        {SCELTE.filter((x) => !x.vecchio).map(pulsante)}
+        {SCELTE.map(pulsante)}
       </nav>
-      <details className="cr-prima" open={def.vecchio}>
-        <summary className="cr-sotto">Paper di prima (10.000 dollari, spese stimate)</summary>
-        <div className="cr-scelta" role="tablist" aria-label="paper di prima">{SCELTE.filter((x) => x.vecchio).map(pulsante)}</div>
-      </details>
 
       <section className="cr-pannello">
         <div className="cr-pannello-testa">
@@ -227,6 +223,9 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
             ) : (
               <Riquadro nome="Comprate · vendute" valore={`${s.long ?? 0} · ${s.short ?? 0}`} />
             )}
+            {def.rete && <Riquadro nome="Ordini in attesa" valore={s.ordini_in_attesa ?? 0}
+              info="Ordini d'acquisto già pronti molto sotto il prezzo, rifatti ogni ora. Diventano acquisti solo se la moneta crolla fino a lì." />}
+            {def.rete && <Riquadro nome="Operazioni chiuse" valore={s.operazioni_chiuse ?? 0} />}
           </div>
         )}
       </section>
@@ -243,12 +242,13 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
         </Pannello>
       )}
 
-      {d.arrivato && mesi && !def.senzaPassato && (
+      {d.arrivato && mesi && (
         <Pannello titolo="Mese per mese" destra="guadagno in % e portafoglio da 10.000"
           info={eventi
             ? 'Prima della partenza nel bot: gli eventi dal 2021 con il 5% del capitale ciascuno, il risultato diviso in parti uguali sui giorni in cui erano aperti. Poi i numeri veri del bot.'
+            : def.rete ? 'La strategia rifatta sui prezzi di Binance dal 2021 al 2024, con ogni ordine del 2% del conto, spese e funding. Poi i numeri veri del bot, dal 28 dicembre 2026.'
             : `Prima della partenza nel bot: la strategia rifatta sui prezzi di Binance, al 300%, con spese e funding e con lo stop a −35%${def.tipo === 'demo' ? '' : ' (lo stop il conto virtuale non ce l\'ha)'}. Poi i numeri veri del bot, che fino ai primi di dicembre 2026 lavorava al 200%.`}>
-          <MesePerMese dati={mesi} />
+          <MesePerMese dati={mesi} nota={def.senzaPassato ? 'Il 2025 e il 2026 fino al 27 dicembre mancano apposta: questa strategia è nuova e quei mesi non sono ancora stati calcolati.' : undefined} />
         </Pannello>
       )}
 

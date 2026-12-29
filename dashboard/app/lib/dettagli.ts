@@ -19,12 +19,12 @@
  *   - Il funding del paper: `stato.funding_totale` è quello PAGATO (f5.py, `_funding_regolati`: q × mark × tasso, tolto dal valore);
  *     incassato = −funding_totale.
  */
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { limitToLast, onValue, orderByKey, query, ref } from 'firebase/database';
 import storicoMesi from '../data/storico_mesi.json';
 import { getRtdb } from './firebase';
 import {
-  rendimentiGiornalieri, serieConOggi, ferialePrima, spostaGiorno, type Confronto, type DatiRamo, type DefStrategia, type Giorni, type Periodo,
+  rendimentiGiornalieri, serieConOggi, ferialePrima, spostaGiorno, unisciGiorni, unisciStato, type Confronto, type DatiRamo, type DefStrategia, type Giorni, type Periodo,
   type StatoRamo,
 } from './strategie';
 
@@ -33,6 +33,8 @@ export interface StatoDettaglio extends StatoRamo {
   funding_totale?: number;
   limite_variazioni?: number;
   limite_eseguite?: number;
+  /** solo gli ordini in attesa sotto il prezzo (paper_rete.py) */
+  operazioni_chiuse?: number;
 }
 
 export interface RibilancioDettaglio {
@@ -89,9 +91,13 @@ const VUOTO: Dettaglio = {
 /** I dati della strategia scelta, letti in diretta; si riparte da zero quando cambia la strategia. */
 export function useDettaglio(def: DefStrategia): Dettaglio {
   const [d, setD] = useState<Dettaglio>(VUOTO);
+  // il seguito del paper dal 28 dicembre 2026 (un conto solo per strategia: `unisciStato` e `unisciGiorni` in strategie.ts)
+  const [dopo, setDopo] = useState<{ stato: StatoRamo | null; giorni: Giorni | null }>({ stato: null, giorni: null });
   const ramo = def.ramo;
+  const ramoDopo = def.dal28?.ramo;
   useEffect(() => {
     setD(VUOTO);
+    setDopo({ stato: null, giorni: null });
     const db = getRtdb();
     const metti = (campo: keyof Dettaglio, valore: unknown) =>
       setD((p) => ({ ...p, [campo]: valore, ...(campo === 'stato' ? { arrivato: true } : {}) }));
@@ -107,6 +113,10 @@ export function useDettaglio(def: DefStrategia): Dettaglio {
         metti('ribilancio', chiave ? { chiave, ...v[chiave] } : null);
       }),
     ];
+    if (ramoDopo) {
+      stop.push(onValue(ref(db, `${ramoDopo}/stato`), (x) => setDopo((p) => ({ ...p, stato: x.val() }))));
+      stop.push(onValue(ref(db, `${ramoDopo}/giorni`), (x) => setDopo((p) => ({ ...p, giorni: x.val() }))));
+    }
     if (def.rete) {
       // gli ordini in attesa sotto il prezzo: nessun peso voluto e nessun confronto
     } else if (def.tipo === 'demo') {
@@ -120,8 +130,8 @@ export function useDettaglio(def: DefStrategia): Dettaglio {
       stop.push(onValue(query(ref(db, 'paper_eventi/chiuse'), orderByKey(), limitToLast(30)), (x) => metti('chiuse', lista(x.val()))));
     }
     return () => stop.forEach((f) => f());
-  }, [ramo, def.tipo, def.segue, def.rete]);
-  return d;
+  }, [ramo, ramoDopo, def.tipo, def.segue, def.rete]);
+  return useMemo(() => (def.dal28 ? { ...d, stato: unisciStato(def, d.stato, dopo.stato), giorni: unisciGiorni(def, d.giorni, dopo.giorni) } : d), [def, d, dopo]);
 }
 
 /** La discesa più grande dal massimo, sui valori di fine giorno (e su quello di adesso); il massimo parte dal capitale se la serie

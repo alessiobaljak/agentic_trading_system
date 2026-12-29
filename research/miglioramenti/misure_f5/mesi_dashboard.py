@@ -8,11 +8,12 @@ Solo da mostrare, nessuna scelta e nessuna prova nuova: sono serie già calcolat
 * G1 neutra: i giorni della prova 229 (al 200% senza stop) per 1,5, con lo stop a -35% guardato a fine giornata;
 * eventi: gli eventi delle prove 32 (N3 su Binance) e 26 (E4), 5% del capitale l'uno, al massimo 20 insieme, spalmati sui loro giorni (come `conto_unico.py`).
 Le serie finiscono il 13 dicembre 2026; il 14-20 dicembre, per le strategie che nel bot sono partite dopo, si rifà qui con le funzioni del bot.
-Uso: python3 -m research.miglioramenti.misure_f5.mesi_dashboard"""
+Uso: python3 -m research.miglioramenti.misure_f5.mesi_dashboard   (con ``--nuove`` aggiunge solo le strategie nuove, 2021-2024)"""
 from __future__ import annotations
 
 import json
 import subprocess
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -130,6 +131,31 @@ def dal_14_dicembre() -> dict:
     return out
 
 
+SOLO_SVILUPPO = {   # le strategie nuove dal 27 dicembre 2026: il passato si ferma al 29 dicembre 2024, il 2025-2026 è chiuso (research/VAULT.md)
+    "paper_f5tl": ("risultati_trecentoduesima/giorni_SQ-C", "rendimento"),
+    "paper_come_demo/oab": ("risultati_trecentocinquesima/giorni_OA-B", "netto"),
+    "paper_come_demo/oac": ("risultati_trecentocinquesima/giorni_OA-C", "netto"),
+}
+
+
+def aggiungi_nuove(out: dict) -> None:
+    """I mesi del 2021-2024 delle strategie nuove (il proprietario, 29 dicembre 2026: «non hanno grafico mese per mese»)."""
+    for k, (nome, colonna) in SOLO_SVILUPPO.items():
+        r = pd.read_csv(P7 / f"{nome}.csv.gz", index_col=0)[colonna].astype(float)
+        assert r.index.is_unique and (np.diff(r.index) == 1).all() and r.notna().all() and r.index[0] == 18631 and r.index[-1] == 20086, k
+        d = pd.to_datetime(r.index.to_numpy() * 86400, unit="s")
+        out["strategie"][k] = {"dal": d[0].strftime("%Y-%m-%d"), "al": d[-1].strftime("%Y-%m-%d"),
+                               "mesi": {m: round(float(v), 6) for m, v in ((1 + r).groupby(d.strftime("%Y-%m")).prod() - 1).items()}, "giorni": {}}
+        print(f"{k:20s} al {out['strategie'][k]['al']} " + " ".join(f"{a}:{100 * v:+.0f}%" for a, v in ((1 + r).groupby(d.year).prod() - 1).items()))
+
+
+def solo_nuove() -> int:
+    out = json.loads(USCITA.read_text(encoding="utf-8"))
+    aggiungi_nuove(out)
+    USCITA.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n")
+    return 0
+
+
 def main() -> int:
     extra = dal_14_dicembre()
     serie = {k: pd.concat([leggi(a), leggi(b)] + ([extra[k]] if k in extra else [])) for k, (a, b) in SERIE.items()}
@@ -145,6 +171,7 @@ def main() -> int:
                                "giorni": {g: round(float(v), 6) for g, v in gg[gg.index >= GIORNI_DAL].items()}}
         anni = (1 + r).groupby(d.year).prod() - 1
         print(f"{k:13s} al {out['strategie'][k]['al']} " + " ".join(f"{a}:{100 * v:+.0f}%" for a, v in anni.items()) + (f"  14-20 dic {100 * ((1 + extra[k]).prod() - 1):+.1f}%" if k in extra else ""))
+    aggiungi_nuove(out)
     USCITA.parent.mkdir(parents=True, exist_ok=True)
     USCITA.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n")
     print(USCITA.name, round(USCITA.stat().st_size / 1024), "KB")
@@ -152,4 +179,4 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    raise SystemExit(solo_nuove() if "--nuove" in sys.argv else main())
