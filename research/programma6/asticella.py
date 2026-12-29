@@ -655,6 +655,10 @@ def serie_programma7() -> dict:
         f = p7 / "risultati_trecentodecima" / f"settimane_{v}.csv.gz"
         if f.exists():
             out[f"310 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B", "C"):                                                  # 311: agganciato al prezzo a pronti (29 dicembre; sviluppo)
+        f = p7 / "risultati_trecentoundicesima" / f"settimane_{v}.csv.gz"
+        if f.exists():
+            out[f"311 {v}"] = pd.read_csv(f, index_col=0)["netto"]
     for v in ("A", "B"):                                                       # 312: dove scattano le liquidazioni (29 dicembre; 2022-2024)
         f = p7 / "risultati_trecentododicesima" / f"settimane_{v}.csv.gz"
         if f.exists():

@@ -1,0 +1,126 @@
+{
+ "A": {
+  "uscite_cambiate": 10451,
+  "guadagno_medio": 0.0018466748805543187,
+  "netto_entrata_prima": -0.0021827185467407917,
+  "netto_entrata": -0.001461238203687589,
+  "finale": 0.4346753578942461,
+  "minimo_conto": 0.40009964863191466,
+  "anno_composto": {
+   "2021": -0.2022500260981308,
+   "2022": -0.06578564645791896,
+   "2023": -0.33939643620409954,
+   "2024": -0.11710151049694417
+  },
+  "esame": {
+   "probabilita": 0.0001586972566845694,
+   "t": -2.6217213973371463,
+   "settimane_efficaci": 240,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 1.1536284929526526,
+   "ritardi": 4,
+   "t_semplice": -2.4409200324405065,
+   "altre_prove": "non contano (29 dicembre 2026)",
+   "per_anno": {
+    "2021": -0.22200054681379286,
+    "2022": -0.06121880501680044,
+    "2023": -0.3826121464918356,
+    "2024": -0.11623973163747447
+   },
+   "ogni_anno_positivo": false,
+   "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2021,2022,2023,2024; t robusto -2.62 sotto 3; probabilita' che non sia fortuna 0.00 sotto 0,80"
+  }
+ },
+ "B": {
+  "uscite_cambiate": 1985,
+  "guadagno_medio": 0.003107822034259598,
+  "netto_entrata_prima": -0.002688213076037622,
+  "netto_entrata": -0.0018670994412705118,
+  "finale": 0.7266195658210138,
+  "minimo_conto": 0.601718443809483,
+  "anno_composto": {
+   "2021": -0.08607450238573644,
+   "2022": 0.0013804998888231612,
+   "2023": -0.23276359486776466,
+   "2024": 0.03482750229783704
+  },
+  "esame": {
+   "probabilita": 0.08974558931688553,
+   "t": -1.124729908981824,
+   "settimane_efficaci": 218,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 1.047682613406231,
+   "ritardi": 4,
+   "t_semplice": -1.0988372560770006,
+   "altre_prove": "non contano (29 dicembre 2026)",
+   "per_anno": {
+    "2021": -0.08851421671791826,
+    "2022": 0.0020970456592626086,
+    "2023": -0.24109833672465497,
+    "2024": 0.04224218861100337
+   },
+   "ogni_anno_positivo": false,
+   "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2021,2023; t robusto -1.12 sotto 3; probabilita' che non sia fortuna 0.09 sotto 0,80"
+  }
+ },
+ "C": {
+  "uscite_cambiate": 12092,
+  "guadagno_medio": 0.002436441317316941,
+  "netto_entrata_prima": -0.002935692675690357,
+  "netto_entrata": -0.0016930654704519893,
+  "finale": 0.44565500928242313,
+  "minimo_conto": 0.44306272760749654,
+  "anno_composto": {
+   "2021": -0.35669910386221493,
+   "2022": -0.05367622495439217,
+   "2023": -0.1376486638640868,
+   "2024": -0.15109196503848032
+  },
+  "esame": {
+   "probabilita": 5.277284537908369e-08,
+   "t": -4.468925554196877,
+   "settimane_efficaci": 112,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 0.5407845436614156,
+   "ritardi": 4,
+   "t_semplice": -6.077024465901473,
+   "altre_prove": "non contano (29 dicembre 2026)",
+   "per_anno": {
+    "2021": -0.43467319287047135,
+    "2022": -0.053299950877883195,
+    "2023": -0.1468222651391422,
+    "2024": -0.15930526881580032
+   },
+   "ogni_anno_positivo": false,
+   "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2021,2022,2023,2024; t robusto -4.47 sotto 3; probabilita' che non sia fortuna 0.00 sotto 0,80"
+  }
+ },
+ "KA": {
+  "uscite_cambiate": 460,
+  "guadagno_medio": 0.004780431695250288,
+  "netto_entrata_prima": 0.0002179930904927572,
+  "netto_entrata": 0.00030355390835257304,
+  "finale": 0.9710249978610872,
+  "minimo_conto": 0.8557304629879254,
+  "anno_composto": {
+   "2021": 0.15199647213394063,
+   "2022": 0.004822176165837133,
+   "2023": 0.09021384742570326,
+   "2024": -0.2305536282552907
+  }
+ },
+ "KB": {
+  "uscite_cambiate": 56,
+  "guadagno_medio": 0.008906372385551843,
+  "netto_entrata_prima": 0.004972952411173417,
+  "netto_entrata": 0.005046798554731441,
+  "finale": 1.8048461992624814,
+  "minimo_conto": 0.9996153346729181,
+  "anno_composto": {
+   "2021": 0.23008568989402844,
+   "2022": 0.1278990075464681,
+   "2023": 0.2264127314309361,
+   "2024": 0.06071318724443553
+  }
+ }
+}

@@ -81,3 +81,8 @@ Ordine spostato senza ritardo né rifiuti; candele a 1 minuto senza il libro (no
 11. **Conto ai prezzi peggiori**: minimo del minuto per gli acquisti, massimo per le vendite; chi esce in quel minuto, al suo prezzo d'uscita. Serie giornaliera alla chiusura delle 23:59. Un conto per ogni variante e per ogni controllo.
 12. **Universo**: media del volume sui 30 giorni tutti presenti nella colonna del pannello (una moneta rinata riparte da zero); `USTCUSDT` resta. Le monete con lo scarto mediano oltre il 20% (79 moneta-giorni) non si tolgono, ma il loro contributo al netto si riporta a parte.
 13. **Concentrazione**: in A quasi metà delle entrate cade in ore con più di 20 monete. Non cambia le regole; il netto con e senza queste ore è già nel controllo 3 e va riportato anno per anno.
+
+## Misura di lettura, decisa dopo il risultato (29 dicembre 2026, 23:42 UTC; scritta prima di calcolarla)
+Il risultato è già stato visto: A, B e C in perdita in tutti e quattro gli anni. Il punto 5 (obiettivo già superato eseguito al livello, peggio di quanto succede davvero) l'ha scelto la sessione principale e tocca il 39%, il 26% e il 51% delle uscite: prima di chiudere si misura quanto pesa. Stesse operazioni e stessi minuti d'uscita; cambia solo il prezzo di quelle uscite, che diventa l'apertura del minuto, con spese a mercato e scarto.
+* Se A, B e C restano sotto l'esame in vigore, il **no** è confermato e non dipende da quella scelta.
+* Se una lo passasse, non è un verdetto: la prova resta sospesa e si chiede al revisore come giudicarla.

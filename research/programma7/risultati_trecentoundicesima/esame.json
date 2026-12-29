@@ -1,0 +1,2396 @@
+{
+ "conteggi_minuti": {
+  "univ": 206745120,
+  "senza_contratto": 26725,
+  "senza_indice": 781,
+  "fermo": 85935,
+  "senza_mediana": 29040,
+  "giornalieri": 1047
+ },
+ "file_con_impronta": 12397,
+ "file_senza_controllo": 0,
+ "rifiutate_lordo": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "Aq": 0,
+  "Bq": 0,
+  "Cq": 0,
+  "KA": 0,
+  "KB": 0
+ },
+ "A": {
+  "conto": {
+   "finale": 0.295101997463352,
+   "minimo_conto": 0.28100030857929525,
+   "peggiore_ora": -0.14145578933677638,
+   "peggiore_giorno_chiusura": -0.13708147268643855,
+   "peggiore_giorno_minimo": -0.14145578933677638,
+   "discesa_ai_minimi": -0.7200641641110727,
+   "discesa_a_chiusura": -0.7092353652719845,
+   "posizioni_insieme_max": 95
+  },
+  "per_anno": {
+   "tutto": {
+    "entrate": 26750,
+    "netto_entrata": -0.002182718546740792,
+    "lordo_entrata": -0.0015821339008986269,
+    "spese_entrata": 0.0006027560303427269,
+    "funding_entrata": 2.1713845005614856e-06,
+    "conto_netto": -1.1677544225063237,
+    "conto_lordo": -0.8464416369807656,
+    "conto_spese": 0.32247447623335884,
+    "conto_funding": 0.0011616907078003948,
+    "vinte": 0.5752897196261683,
+    "durata_media_min": 1.6933084112149532,
+    "uscite": {
+     "obiettivo": 15825,
+     "obiettivo a mercato": 10451,
+     "stop": 374,
+     "tempo": 100,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10092679179091903,
+    "centesimo_peggiore": -0.10082990999999994,
+    "insieme_oltre20": {
+     "entrate": 12755,
+     "netto_entrata": -0.005937956400148222,
+     "netto_entrata_altre": 0.0012397936947891664,
+     "conto_netto": -1.5147726776778114,
+     "conto_netto_altre": 0.3470182551714877
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.002182718546740792,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -1.1677544225063237
+    },
+    "senza_funding": {
+     "entrate": 208,
+     "netto_entrata": 3.686667539011481e-05,
+     "netto_entrata_altre": -0.0022001126288070725,
+     "conto_netto": 0.0001533653696228778,
+     "conto_netto_altre": -1.1679077878759465
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.002182718546740792,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -1.1677544225063237
+    },
+    "indice_mosso_medio": -0.020663791470825574,
+    "indice_mosso_mediano": -0.018037566187830867,
+    "errore_netto_entrata": 0.0005758182633877887
+   },
+   "2021": {
+    "entrate": 8038,
+    "netto_entrata": -0.002312660516349772,
+    "lordo_entrata": -0.0016853641444973496,
+    "spese_entrata": 0.0006274457969851854,
+    "funding_entrata": 1.4942513276198177e-07,
+    "conto_netto": -0.3717833046083894,
+    "conto_lordo": -0.2709391398693939,
+    "conto_spese": 0.10086818632333841,
+    "conto_funding": 2.4021584342816186e-05,
+    "vinte": 0.5355809902960935,
+    "durata_media_min": 1.3696193082856432,
+    "uscite": {
+     "obiettivo": 4358,
+     "obiettivo a mercato": 3598,
+     "stop": 71,
+     "tempo": 11,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10082991000000016,
+    "centesimo_peggiore": -0.07069276360260279,
+    "insieme_oltre20": {
+     "entrate": 3097,
+     "netto_entrata": -0.006787071944369843,
+     "netto_entrata_altre": 0.000491883542055037,
+     "conto_netto": -0.4203912362342681,
+     "conto_netto_altre": 0.04860793162587875
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.002312660516349772,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.3717833046083894
+    },
+    "senza_funding": {
+     "entrate": 115,
+     "netto_entrata": -0.0003957880712640615,
+     "netto_entrata_altre": -0.0023404833525462704,
+     "conto_netto": -0.00091031256390734,
+     "conto_netto_altre": -0.370872992044482
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.002312660516349772,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.3717833046083894
+    },
+    "indice_mosso_medio": -0.021068077953316815,
+    "indice_mosso_mediano": -0.018803021105353257
+   },
+   "2022": {
+    "entrate": 5730,
+    "netto_entrata": -0.0011838241263673523,
+    "lordo_entrata": -0.0006079398260718337,
+    "spese_entrata": 0.0005775258076532644,
+    "funding_entrata": 1.6415073577461096e-06,
+    "conto_netto": -0.13566624488169862,
+    "conto_lordo": -0.06966990406783216,
+    "conto_spese": 0.06618445755706412,
+    "conto_funding": 0.00018811674319770414,
+    "vinte": 0.5823734729493891,
+    "durata_media_min": 2.0479930191972078,
+    "uscite": {
+     "obiettivo": 3686,
+     "obiettivo a mercato": 1986,
+     "stop": 25,
+     "tempo": 33,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10082991000000016,
+    "centesimo_peggiore": -0.054364099926128714,
+    "insieme_oltre20": {
+     "entrate": 2514,
+     "netto_entrata": -0.004164952037116535,
+     "netto_entrata_altre": 0.0011465725053563553,
+     "conto_netto": -0.20941378842621935,
+     "conto_netto_altre": 0.07374754354452079
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0011838241263673523,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.13566624488169862
+    },
+    "senza_funding": {
+     "entrate": 88,
+     "netto_entrata": 0.0007043688679050947,
+     "netto_entrata_altre": -0.0012132748501348066,
+     "conto_netto": 0.0012396892075129664,
+     "conto_netto_altre": -0.13690593408921156
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0011838241263673523,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.13566624488169862
+    },
+    "indice_mosso_medio": -0.020249591296275415,
+    "indice_mosso_mediano": -0.01805140321916282
+   },
+   "2023": {
+    "entrate": 7087,
+    "netto_entrata": -0.0032628807863031043,
+    "lordo_entrata": -0.0026771031316297827,
+    "spese_entrata": 0.0005892433714352303,
+    "funding_entrata": 3.465716761909071e-06,
+    "conto_netto": -0.4624807226506019,
+    "conto_lordo": -0.37945259787720537,
+    "conto_spese": 0.08351935546722955,
+    "conto_funding": 0.0004912306938329918,
+    "vinte": 0.6020883307464371,
+    "durata_media_min": 2.007901792013546,
+    "uscite": {
+     "obiettivo": 4373,
+     "obiettivo a mercato": 2456,
+     "stop": 215,
+     "tempo": 43,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10092679179091903,
+    "centesimo_peggiore": -0.10082990999999994,
+    "insieme_oltre20": {
+     "entrate": 4098,
+     "netto_entrata": -0.007870236834980763,
+     "netto_entrata_altre": 0.0030539292128541544,
+     "conto_netto": -0.6450446109950233,
+     "conto_netto_altre": 0.18256388834442133
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0032628807863031043,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.4624807226506019
+    },
+    "senza_funding": {
+     "entrate": 5,
+     "netto_entrata": -0.0017601127398274804,
+     "netto_entrata_altre": -0.0032639417634610225,
+     "conto_netto": -0.000176011273982748,
+     "conto_netto_altre": -0.4623047113766192
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0032628807863031043,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.4624807226506019
+    },
+    "indice_mosso_medio": -0.02074834586105694,
+    "indice_mosso_mediano": -0.016988169566087397
+   },
+   "2024": {
+    "entrate": 5895,
+    "netto_entrata": -0.0016778977978425258,
+    "lordo_entrata": -0.0010719253194769636,
+    "spese_entrata": 0.0006098598548407696,
+    "funding_entrata": 3.88737647520681e-06,
+    "conto_netto": -0.19782415036563378,
+    "conto_lordo": -0.126379995166334,
+    "conto_spese": 0.07190247688572673,
+    "conto_funding": 0.0004583216864268828,
+    "vinte": 0.5903307888040712,
+    "durata_media_min": 1.411704834605598,
+    "uscite": {
+     "obiettivo": 3408,
+     "obiettivo a mercato": 2411,
+     "stop": 63,
+     "tempo": 13,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10082991000000016,
+    "centesimo_peggiore": -0.10082990999999983,
+    "insieme_oltre20": {
+     "entrate": 3046,
+     "netto_entrata": -0.003938329645802701,
+     "netto_entrata_altre": 0.0007388362874107899,
+     "conto_netto": -0.23992304202230058,
+     "conto_netto_altre": 0.04209889165666681
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0016778977978425258,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.19782415036563378
+    },
+    "senza_funding": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0016778977978425258,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.19782415036563378
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0016778977978425258,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.19782415036563378
+    },
+    "indice_mosso_medio": -0.020413490417447833,
+    "indice_mosso_mediano": -0.01771417764609462
+   }
+  },
+  "anno_composto": {
+   "2021": -0.3160134616286632,
+   "2022": -0.1302777831388251,
+   "2023": -0.3909705013999698,
+   "2024": -0.18547259250264458
+  },
+  "settimane": {
+   "settimane": 208,
+   "annuo": -0.2909962209830136,
+   "volatilita": 0.16224341995131047,
+   "sharpe": -1.793577952624162,
+   "discesa_max": -0.7079344837929302,
+   "asimmetria": -3.4206063295864264,
+   "curtosi": 16.4882241261617
+  },
+  "esame": {
+   "probabilita": 8.533599290298192e-10,
+   "t": -3.764663989637254,
+   "settimane_efficaci": 229,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 1.1014174044461364,
+   "ritardi": 4,
+   "t_semplice": -3.587155905248324,
+   "altre_prove": "non contano (29 dicembre 2026)",
+   "per_anno": {
+    "2021": -0.37252729201009305,
+    "2022": -0.132831280275424,
+    "2023": -0.46270632926582755,
+    "2024": -0.19591998238070973
+   },
+   "ogni_anno_positivo": false,
+   "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2021,2022,2023,2024; t robusto -3.76 sotto 3; probabilita' che non sia fortuna 0.00 sotto 0,80"
+  }
+ },
+ "B": {
+  "conto": {
+   "finale": 0.6418683712518743,
+   "minimo_conto": 0.5496633059947954,
+   "peggiore_ora": -0.14777810893047227,
+   "peggiore_giorno_chiusura": -0.1377052867946834,
+   "peggiore_giorno_minimo": -0.1478239211730663,
+   "discesa_ai_minimi": -0.45888417358697686,
+   "discesa_a_chiusura": -0.43751213555779744,
+   "posizioni_insieme_max": 95
+  },
+  "per_anno": {
+   "tutto": {
+    "entrate": 7513,
+    "netto_entrata": -0.002688213076037622,
+    "lordo_entrata": -0.0021522843278957314,
+    "spese_entrata": 0.0005615759951988342,
+    "funding_entrata": 2.564724705694424e-05,
+    "conto_netto": -0.40393089680541305,
+    "conto_lordo": -0.3234022431096127,
+    "conto_spese": 0.08438240903857683,
+    "conto_funding": 0.0038537553427764417,
+    "vinte": 0.6064155463862638,
+    "durata_media_min": 2.812857713296952,
+    "uscite": {
+     "obiettivo": 5042,
+     "obiettivo a mercato": 1985,
+     "stop": 388,
+     "tempo": 98,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10082991000000016,
+    "centesimo_peggiore": -0.10082991000000005,
+    "insieme_oltre20": {
+     "entrate": 4473,
+     "netto_entrata": -0.007868010880228456,
+     "netto_entrata_altre": 0.004933245995720799,
+     "conto_netto": -0.7038722533452377,
+     "conto_netto_altre": 0.2999413565398246
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.002688213076037622,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.40393089680541305
+    },
+    "senza_funding": {
+     "entrate": 52,
+     "netto_entrata": -0.0029986526046188,
+     "netto_entrata_altre": -0.002686049444421723,
+     "conto_netto": -0.0031185987088035534,
+     "conto_netto_altre": -0.4008122980966095
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.002688213076037622,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.40393089680541305
+    },
+    "indice_mosso_medio": -0.03838413419003105,
+    "indice_mosso_mediano": -0.03493228207583354,
+    "errore_netto_entrata": 0.0016382480771518699
+   },
+   "2021": {
+    "entrate": 2084,
+    "netto_entrata": -0.00281782903195075,
+    "lordo_entrata": -0.0022981216245373695,
+    "spese_entrata": 0.0005376734091344977,
+    "funding_entrata": 1.7966001721116285e-05,
+    "conto_netto": -0.11744711405170727,
+    "conto_lordo": -0.09578570931071756,
+    "conto_spese": 0.02241022769272586,
+    "conto_funding": 0.000748822951736127,
+    "vinte": 0.5810940499040307,
+    "durata_media_min": 2.2370441458733206,
+    "uscite": {
+     "obiettivo": 1499,
+     "obiettivo a mercato": 481,
+     "stop": 88,
+     "tempo": 16,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10082991000000005,
+    "centesimo_peggiore": -0.10082991000000005,
+    "insieme_oltre20": {
+     "entrate": 1193,
+     "netto_entrata": -0.007052159859579644,
+     "netto_entrata_altre": 0.0028517070818104974,
+     "conto_netto": -0.16826453424957033,
+     "conto_netto_altre": 0.050817420197863075
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.00281782903195075,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.11744711405170727
+    },
+    "senza_funding": {
+     "entrate": 31,
+     "netto_entrata": -0.002861409560859714,
+     "netto_entrata_altre": -0.002817170972332543,
+     "conto_netto": -0.001774073927733023,
+     "conto_netto_altre": -0.11567304012397422
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.00281782903195075,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.11744711405170727
+    },
+    "indice_mosso_medio": -0.038934216545420244,
+    "indice_mosso_mediano": -0.03572743997187433
+   },
+   "2022": {
+    "entrate": 1194,
+    "netto_entrata": -0.000668546677510584,
+    "lordo_entrata": -0.00013922585507695475,
+    "spese_entrata": 0.0005420868520192864,
+    "funding_entrata": 1.2766029585657139e-05,
+    "conto_netto": -0.01596489465895273,
+    "conto_lordo": -0.003324713419237676,
+    "conto_spese": 0.012945034026220558,
+    "conto_funding": 0.00030485278650549245,
+    "vinte": 0.585427135678392,
+    "durata_media_min": 4.169179229480737,
+    "uscite": {
+     "obiettivo": 851,
+     "obiettivo a mercato": 291,
+     "stop": 27,
+     "tempo": 25,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10082991000000005,
+    "centesimo_peggiore": -0.10082990999999994,
+    "insieme_oltre20": {
+     "entrate": 431,
+     "netto_entrata": -0.006580461055693279,
+     "netto_entrata_altre": 0.002670948862458933,
+     "conto_netto": -0.05672357430007606,
+     "conto_netto_altre": 0.04075867964112333
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.000668546677510584,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.01596489465895273
+    },
+    "senza_funding": {
+     "entrate": 18,
+     "netto_entrata": -0.006224231857892223,
+     "netto_entrata_altre": -0.0005835106798516809,
+     "conto_netto": -0.0022407234688412003,
+     "conto_netto_altre": -0.013724171190111536
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.000668546677510584,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.01596489465895273
+    },
+    "indice_mosso_medio": -0.038405227953815284,
+    "indice_mosso_mediano": -0.03674165945116298
+   },
+   "2023": {
+    "entrate": 2131,
+    "netto_entrata": -0.006293302226420343,
+    "lordo_entrata": -0.005784347472354958,
+    "spese_entrata": 0.0005639897022356181,
+    "funding_entrata": 5.5034948170232035e-05,
+    "conto_netto": -0.26822054089003505,
+    "conto_lordo": -0.2465288892717683,
+    "conto_spese": 0.024037241109282043,
+    "conto_funding": 0.0023455894910152895,
+    "vinte": 0.5950258094791178,
+    "durata_media_min": 3.4411074612857813,
+    "uscite": {
+     "obiettivo": 1410,
+     "obiettivo a mercato": 507,
+     "stop": 172,
+     "tempo": 42,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10082991000000005,
+    "centesimo_peggiore": -0.10082991000000005,
+    "insieme_oltre20": {
+     "entrate": 1343,
+     "netto_entrata": -0.01489443831865326,
+     "netto_entrata_altre": 0.008365740631281185,
+     "conto_netto": -0.4000646132390265,
+     "conto_netto_altre": 0.13184407234899148
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.006293302226420343,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.26822054089003505
+    },
+    "senza_funding": {
+     "entrate": 3,
+     "netto_entrata": 0.01493664479617784,
+     "netto_entrata_altre": -0.006323231663012352,
+     "conto_netto": 0.0008961986877706705,
+     "conto_netto_altre": -0.26911673957780574
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.006293302226420343,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.26822054089003505
+    },
+    "indice_mosso_medio": -0.04018363599068783,
+    "indice_mosso_mediano": -0.03519019275933832
+   },
+   "2024": {
+    "entrate": 2104,
+    "netto_entrata": -5.4618517222386114e-05,
+    "lordo_entrata": 0.000528447454660429,
+    "spese_entrata": 0.0005938665924512444,
+    "funding_entrata": 1.080062056842996e-05,
+    "conto_netto": -0.0022983472047180264,
+    "conto_lordo": 0.022237068892110856,
+    "conto_spese": 0.024989906210348363,
+    "conto_funding": 0.0004544901135195327,
+    "vinte": 0.6549429657794676,
+    "durata_media_min": 1.9771863117870723,
+    "uscite": {
+     "obiettivo": 1282,
+     "obiettivo a mercato": 706,
+     "stop": 101,
+     "tempo": 15,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10082991000000016,
+    "centesimo_peggiore": -0.10082991000000005,
+    "insieme_oltre20": {
+     "entrate": 1506,
+     "netto_entrata": -0.002616850317283027,
+     "netto_entrata_altre": 0.006398092337110932,
+     "conto_netto": -0.07881953155656476,
+     "conto_netto_altre": 0.07652118435184677
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -5.4618517222386114e-05,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.0022983472047180264
+    },
+    "senza_funding": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -5.4618517222386114e-05,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.0022983472047180264
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -5.4618517222386114e-05,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.0022983472047180264
+    },
+    "indice_mosso_medio": -0.03600471597720355,
+    "indice_mosso_mediano": -0.03295026798491585
+   }
+  },
+  "anno_composto": {
+   "2021": -0.11419851961809502,
+   "2022": -0.01650744996566489,
+   "2023": -0.254922532104473,
+   "2024": -0.01113485431592054
+  },
+  "settimane": {
+   "settimane": 208,
+   "annuo": -0.10190108548365608,
+   "volatilita": 0.1314980725825317,
+   "sharpe": -0.7749245557930152,
+   "discesa_max": -0.43520437869710416,
+   "asimmetria": -4.429831689108205,
+   "curtosi": 27.30033529603005
+  },
+  "esame": {
+   "probabilita": 0.02119414721658491,
+   "t": -1.5746849112288648,
+   "settimane_efficaci": 215,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 1.0323061026196638,
+   "ritardi": 4,
+   "t_semplice": -1.5498491115860304,
+   "altre_prove": "non contano (29 dicembre 2026)",
+   "per_anno": {
+    "2021": -0.11900221993911775,
+    "2022": -0.0159284742786997,
+    "2023": -0.26982235970844504,
+    "2024": -0.002851288008361763
+   },
+   "ogni_anno_positivo": false,
+   "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2021,2022,2023,2024; t robusto -1.57 sotto 3; probabilita' che non sia fortuna 0.02 sotto 0,80"
+  }
+ },
+ "C": {
+  "conto": {
+   "finale": 0.24692079296601435,
+   "minimo_conto": 0.24596415206691724,
+   "peggiore_ora": -0.03692121898077638,
+   "peggiore_giorno_chiusura": -0.03823602981910457,
+   "peggiore_giorno_minimo": -0.039796728790059355,
+   "discesa_ai_minimi": -0.7540358479330828,
+   "discesa_a_chiusura": -0.7530792070339857,
+   "posizioni_insieme_max": 84
+  },
+  "per_anno": {
+   "tutto": {
+    "entrate": 23709,
+    "netto_entrata": -0.002935692675690357,
+    "lordo_entrata": -0.0022771046838309227,
+    "spese_entrata": 0.0006594866853468817,
+    "funding_entrata": 8.986934874478269e-07,
+    "conto_netto": -1.3920467529588536,
+    "conto_lordo": -1.0797574989789471,
+    "conto_spese": 0.3127153964577844,
+    "conto_funding": 0.0004261424778780106,
+    "vinte": 0.4772449280863807,
+    "durata_media_min": 1.2331182251465689,
+    "uscite": {
+     "obiettivo": 11437,
+     "obiettivo a mercato": 12092,
+     "stop": 175,
+     "tempo": 5,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.14856601199941444,
+    "centesimo_peggiore": -0.06328032367179193,
+    "insieme_oltre20": {
+     "entrate": 5079,
+     "netto_entrata": -0.005316775165593289,
+     "netto_entrata_altre": -0.0022865505411644852,
+     "conto_netto": -0.5400780213209663,
+     "conto_netto_altre": -0.8519687316378872
+    },
+    "scarto_oltre20": {
+     "entrate": 1,
+     "netto_entrata": -0.1009701100000002,
+     "netto_entrata_altre": -0.002931557598192284,
+     "conto_netto": -0.002019402200000004,
+     "conto_netto_altre": -1.3900273507588536
+    },
+    "senza_funding": {
+     "entrate": 171,
+     "netto_entrata": -0.002895919535118299,
+     "netto_entrata_altre": -0.0029359816215242356,
+     "conto_netto": -0.009904044810104581,
+     "conto_netto_altre": -1.382142708148749
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.002935692675690357,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -1.3920467529588536
+    },
+    "indice_mosso_medio": -0.022234856281562094,
+    "indice_mosso_mediano": -0.01968904839416674,
+    "errore_netto_entrata": 0.00022802706130010456
+   },
+   "2021": {
+    "entrate": 9059,
+    "netto_entrata": -0.0036816982700386366,
+    "lordo_entrata": -0.003027109645155406,
+    "spese_entrata": 0.0006565094404521251,
+    "funding_entrata": 1.920815568894026e-06,
+    "conto_netto": -0.6670500925656002,
+    "conto_lordo": -0.5484517255092565,
+    "conto_spese": 0.11894638042111602,
+    "conto_funding": 0.0003480133647722197,
+    "vinte": 0.4326084556794348,
+    "durata_media_min": 1.313941936196048,
+    "uscite": {
+     "obiettivo": 4433,
+     "obiettivo a mercato": 4564,
+     "stop": 59,
+     "tempo": 3,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.1009701100000002,
+    "centesimo_peggiore": -0.06055110509849195,
+    "insieme_oltre20": {
+     "entrate": 1483,
+     "netto_entrata": -0.005217136052374248,
+     "netto_entrata_altre": -0.0033811367294890446,
+     "conto_netto": -0.15474025531342017,
+     "conto_netto_altre": -0.51230983725218
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0036816982700386366,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.6670500925656002
+    },
+    "senza_funding": {
+     "entrate": 86,
+     "netto_entrata": -0.004522443690326596,
+     "netto_entrata_altre": -0.00367364030657661,
+     "conto_netto": -0.007778603147361744,
+     "conto_netto_altre": -0.6592714894182385
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0036816982700386366,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.6670500925656002
+    },
+    "indice_mosso_medio": -0.023225077239957623,
+    "indice_mosso_mediano": -0.02041044582459839
+   },
+   "2022": {
+    "entrate": 5187,
+    "netto_entrata": -0.002306511721525207,
+    "lordo_entrata": -0.0015773375172681335,
+    "spese_entrata": 0.0007291803733582976,
+    "funding_entrata": 6.169101224195739e-09,
+    "conto_netto": -0.23927752599102498,
+    "conto_lordo": -0.1636329940413962,
+    "conto_spese": 0.07564517193218978,
+    "conto_funding": 6.399825609980653e-07,
+    "vinte": 0.50472334682861,
+    "durata_media_min": 1.1789088104877579,
+    "uscite": {
+     "obiettivo": 1770,
+     "obiettivo a mercato": 3377,
+     "stop": 39,
+     "tempo": 1,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.14856601199941444,
+    "centesimo_peggiore": -0.0636452033078374,
+    "insieme_oltre20": {
+     "entrate": 1303,
+     "netto_entrata": -0.0034406282756504676,
+     "netto_entrata_altre": -0.001926039561374534,
+     "conto_netto": -0.0896627728634512,
+     "conto_netto_altre": -0.14961475312757377
+    },
+    "scarto_oltre20": {
+     "entrate": 1,
+     "netto_entrata": -0.1009701100000002,
+     "netto_entrata_altre": -0.002287486731498505,
+     "conto_netto": -0.002019402200000004,
+     "conto_netto_altre": -0.23725812379102496
+    },
+    "senza_funding": {
+     "entrate": 81,
+     "netto_entrata": -0.0015683428356158924,
+     "netto_entrata_altre": -0.0023182218037341093,
+     "conto_netto": -0.0025407153936977457,
+     "conto_netto_altre": -0.23673681059732726
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.002306511721525207,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.23927752599102498
+    },
+    "indice_mosso_medio": -0.021410556762899435,
+    "indice_mosso_mediano": -0.01920920330286502
+   },
+   "2023": {
+    "entrate": 4221,
+    "netto_entrata": -0.0028746051501793344,
+    "lordo_entrata": -0.00222560619655885,
+    "spese_entrata": 0.0006492133946255383,
+    "funding_entrata": 2.1444100505532922e-07,
+    "conto_netto": -0.2426741667781394,
+    "conto_lordo": -0.18788567511349819,
+    "conto_spese": 0.054806594774287946,
+    "conto_funding": 1.8103109646770897e-05,
+    "vinte": 0.5228618810708363,
+    "durata_media_min": 1.19924188580905,
+    "uscite": {
+     "obiettivo": 2124,
+     "obiettivo a mercato": 2049,
+     "stop": 47,
+     "tempo": 1,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.1009701100000002,
+    "centesimo_peggiore": -0.10097010999999997,
+    "insieme_oltre20": {
+     "entrate": 935,
+     "netto_entrata": -0.007865279799796124,
+     "netto_entrata_altre": -0.0014545562160978682,
+     "conto_netto": -0.14708073225618754,
+     "conto_netto_altre": -0.0955934345219519
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0028746051501793344,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.2426741667781394
+    },
+    "senza_funding": {
+     "entrate": 4,
+     "netto_entrata": 0.00519092163693634,
+     "netto_entrata_altre": -0.0028822556380020668,
+     "conto_netto": 0.00041527373095490714,
+     "conto_netto_altre": -0.2430894405090943
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0028746051501793344,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.2426741667781394
+    },
+    "indice_mosso_medio": -0.021877993375425776,
+    "indice_mosso_mediano": -0.018888018506380666
+   },
+   "2024": {
+    "entrate": 5242,
+    "netto_entrata": -0.0023182465435338507,
+    "lordo_entrata": -0.0017148712735100746,
+    "spese_entrata": 0.0006039417143284112,
+    "funding_entrata": 5.664443046358446e-07,
+    "conto_netto": -0.2430449676240889,
+    "conto_lordo": -0.17978710431479625,
+    "conto_spese": 0.06331724933019064,
+    "conto_funding": 5.9386020898021944e-05,
+    "vinte": 0.4904616558565433,
+    "durata_media_min": 1.1743609309423884,
+    "uscite": {
+     "obiettivo": 3110,
+     "obiettivo a mercato": 2102,
+     "stop": 30,
+     "tempo": 0,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.1009701100000002,
+    "centesimo_peggiore": -0.0520229054278711,
+    "insieme_oltre20": {
+     "entrate": 1358,
+     "netto_entrata": -0.00547106998850911,
+     "netto_entrata_altre": -0.0012158947829065585,
+     "conto_netto": -0.14859426088790742,
+     "conto_netto_altre": -0.09445070673618147
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0023182465435338507,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.2430449676240889
+    },
+    "senza_funding": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0023182465435338507,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.2430449676240889
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0023182465435338507,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.2430449676240889
+    },
+    "indice_mosso_medio": -0.021626605283469668,
+    "indice_mosso_mediano": -0.019537722511708933
+   }
+  },
+  "anno_composto": {
+   "2021": -0.48797673493139826,
+   "2022": -0.21375661327962314,
+   "2023": -0.216764994712639,
+   "2024": -0.21689702554112966
+  },
+  "settimane": {
+   "settimane": 208,
+   "annuo": -0.3443922396280159,
+   "volatilita": 0.07276482874212586,
+   "sharpe": -4.732949222604798,
+   "discesa_max": -0.7462360502644056,
+   "asimmetria": -3.3368527983011,
+   "curtosi": 20.8774102043394
+  },
+  "esame": {
+   "probabilita": 1.318044608300413e-12,
+   "t": -6.865024730940684,
+   "settimane_efficaci": 109,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 0.5259694631685596,
+   "ritardi": 4,
+   "t_semplice": -9.465898445209596,
+   "altre_prove": "non contano (29 dicembre 2026)",
+   "per_anno": {
+    "2021": -0.6589934623256373,
+    "2022": -0.23694827396839047,
+    "2023": -0.24245666639117844,
+    "2024": -0.23917055582685745
+   },
+   "ogni_anno_positivo": false,
+   "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2021,2022,2023,2024; t robusto -6.87 sotto 3; probabilita' che non sia fortuna 0.00 sotto 0,80"
+  }
+ },
+ "Aq": {
+  "conto": {
+   "finale": 0.13232367785611263,
+   "minimo_conto": 0.12889328649526238,
+   "peggiore_ora": -0.15411889059354034,
+   "peggiore_giorno_chiusura": -0.13932340130847798,
+   "peggiore_giorno_minimo": -0.15411889059354034,
+   "discesa_ai_minimi": -0.8712585052111335,
+   "discesa_a_chiusura": -0.8690617978040626,
+   "posizioni_insieme_max": 96
+  },
+  "per_anno": {
+   "tutto": {
+    "entrate": 24465,
+    "netto_entrata": -0.003997521740938061,
+    "lordo_entrata": -0.0033882581230329427,
+    "spese_entrata": 0.0006119726756114571,
+    "funding_entrata": 2.709057706339126e-06,
+    "conto_netto": -1.9559873878409932,
+    "conto_lordo": -1.6578746996000189,
+    "conto_spese": 0.29943823017668597,
+    "conto_funding": 0.0013255419357117344,
+    "vinte": 0.5066830165542612,
+    "durata_media_min": 1.8975679542203148,
+    "uscite": {
+     "obiettivo": 13983,
+     "obiettivo a mercato": 9921,
+     "stop": 437,
+     "tempo": 124,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10092679179091903,
+    "centesimo_peggiore": -0.10082990999999994,
+    "insieme_oltre20": {
+     "entrate": 11906,
+     "netto_entrata": -0.008102182041644927,
+     "netto_entrata_altre": -0.00010628155141533121,
+     "conto_netto": -1.9292915877564902,
+     "conto_netto_altre": -0.026695800084502903
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.003997521740938061,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -1.9559873878409932
+    },
+    "senza_funding": {
+     "entrate": 187,
+     "netto_entrata": -0.0023026941266373617,
+     "netto_entrata_altre": -0.0040105760602343055,
+     "conto_netto": -0.008612076033623734,
+     "conto_netto_altre": -1.9473753118073693
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.003997521740938061,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -1.9559873878409932
+    },
+    "indice_mosso_medio": -0.022205527491950875,
+    "indice_mosso_mediano": -0.01922834140496743,
+    "errore_netto_entrata": 0.0006709193507572183
+   },
+   "2021": {
+    "entrate": 7256,
+    "netto_entrata": -0.004141242517691049,
+    "lordo_entrata": -0.0035098679843259123,
+    "spese_entrata": 0.0006315920230659867,
+    "funding_entrata": 2.1748970084988347e-07,
+    "conto_netto": -0.600977114167325,
+    "conto_lordo": -0.5093520418853764,
+    "conto_spese": 0.09165663438733597,
+    "conto_funding": 3.156210538733507e-05,
+    "vinte": 0.4564498346196251,
+    "durata_media_min": 1.5150220507166483,
+    "uscite": {
+     "obiettivo": 3862,
+     "obiettivo a mercato": 3294,
+     "stop": 85,
+     "tempo": 15,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10082991000000016,
+    "centesimo_peggiore": -0.10082990999999983,
+    "insieme_oltre20": {
+     "entrate": 2864,
+     "netto_entrata": -0.009222663954843393,
+     "netto_entrata_altre": -0.0008276744402765874,
+     "conto_netto": -0.5282741913334296,
+     "conto_netto_altre": -0.07270292283389543
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.004141242517691049,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.600977114167325
+    },
+    "senza_funding": {
+     "entrate": 102,
+     "netto_entrata": -0.0029454231763410173,
+     "netto_entrata_altre": -0.00415829222034938,
+     "conto_netto": -0.006008663279735677,
+     "conto_netto_altre": -0.5949684508875892
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.004141242517691049,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.600977114167325
+    },
+    "indice_mosso_medio": -0.022699677449699786,
+    "indice_mosso_mediano": -0.020009073294083468
+   },
+   "2022": {
+    "entrate": 5185,
+    "netto_entrata": -0.0027410435869604922,
+    "lordo_entrata": -0.002153886702429447,
+    "spese_entrata": 0.0005893690941447212,
+    "funding_entrata": 2.212209613676398e-06,
+    "conto_netto": -0.2842462199678031,
+    "conto_lordo": -0.22335805104193363,
+    "conto_spese": 0.06111757506280758,
+    "conto_funding": 0.00022940613693824246,
+    "vinte": 0.5105110896817744,
+    "durata_media_min": 2.3556412729026035,
+    "uscite": {
+     "obiettivo": 3206,
+     "obiettivo a mercato": 1911,
+     "stop": 28,
+     "tempo": 40,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10082991000000016,
+    "centesimo_peggiore": -0.058786489677188324,
+    "insieme_oltre20": {
+     "entrate": 2272,
+     "netto_entrata": -0.005889267484805876,
+     "netto_entrata_altre": -0.0002855802516001389,
+     "conto_netto": -0.26760831450957895,
+     "conto_netto_altre": -0.016637905458224085
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0027410435869604922,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.2842462199678031
+    },
+    "senza_funding": {
+     "entrate": 80,
+     "netto_entrata": -0.0015171259249408182,
+     "netto_entrata_altre": -0.002760223491556295,
+     "conto_netto": -0.002427401479905309,
+     "conto_netto_altre": -0.28181881848789775
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0027410435869604922,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.2842462199678031
+    },
+    "indice_mosso_medio": -0.02166983421969014,
+    "indice_mosso_mediano": -0.01919196124033362
+   },
+   "2023": {
+    "entrate": 6537,
+    "netto_entrata": -0.005296598902442501,
+    "lordo_entrata": -0.004703203051630368,
+    "spese_entrata": 0.0005981669972312071,
+    "funding_entrata": 4.7711464190734774e-06,
+    "conto_netto": -0.6924773405053327,
+    "conto_lordo": -0.6148967669701544,
+    "conto_spese": 0.07820435321800802,
+    "conto_funding": 0.0006237796828296665,
+    "vinte": 0.5445923206363775,
+    "durata_media_min": 2.2525623374636683,
+    "uscite": {
+     "obiettivo": 3905,
+     "obiettivo a mercato": 2337,
+     "stop": 243,
+     "tempo": 52,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10092679179091903,
+    "centesimo_peggiore": -0.10082991000000005,
+    "insieme_oltre20": {
+     "entrate": 3852,
+     "netto_entrata": -0.010221264076417524,
+     "netto_entrata_altre": 0.0017685073359752965,
+     "conto_netto": -0.787446184447206,
+     "conto_netto_altre": 0.09496884394187341
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.005296598902442501,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.6924773405053327
+    },
+    "senza_funding": {
+     "entrate": 5,
+     "netto_entrata": -0.0017601127398274804,
+     "netto_entrata_altre": -0.005299305949413273,
+     "conto_netto": -0.00017601127398274806,
+     "conto_netto_altre": -0.6923013292313499
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.005296598902442501,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.6924773405053327
+    },
+    "indice_mosso_medio": -0.02237721291642738,
+    "indice_mosso_mediano": -0.018293997488249114
+   },
+   "2024": {
+    "entrate": 5487,
+    "netto_entrata": -0.0034471178531121954,
+    "lordo_entrata": -0.0028272994323177932,
+    "spese_entrata": 0.0006238351331195041,
+    "funding_entrata": 4.016712325100149e-06,
+    "conto_netto": -0.3782867132005325,
+    "conto_lordo": -0.3102678397025546,
+    "conto_spese": 0.06845966750853438,
+    "conto_funding": 0.0004407940105564904,
+    "vinte": 0.5243302351011482,
+    "durata_media_min": 1.5476581009659194,
+    "uscite": {
+     "obiettivo": 3010,
+     "obiettivo a mercato": 2379,
+     "stop": 81,
+     "tempo": 17,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10082991000000016,
+    "centesimo_peggiore": -0.10082990999999994,
+    "insieme_oltre20": {
+     "entrate": 2918,
+     "netto_entrata": -0.005928082547400199,
+     "netto_entrata_altre": -0.0006291128013673956,
+     "conto_netto": -0.3459628974662756,
+     "conto_netto_altre": -0.03232381573425679
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0034471178531121954,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.3782867132005325
+    },
+    "senza_funding": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0034471178531121954,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.3782867132005325
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0034471178531121954,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.3782867132005325
+    },
+    "indice_mosso_medio": -0.0218537341446651,
+    "indice_mosso_mediano": -0.01891342263191187
+   }
+  },
+  "anno_composto": {
+   "2021": -0.4578778057603772,
+   "2022": -0.2508414391640177,
+   "2023": -0.5196523074695745,
+   "2024": -0.32171701870659264
+  },
+  "settimane": {
+   "settimane": 208,
+   "annuo": -0.48593771416015297,
+   "volatilita": 0.18122600788478627,
+   "sharpe": -2.681390600785545,
+   "discesa_max": -0.8674073253112853,
+   "asimmetria": -3.3756386706531623,
+   "curtosi": 15.572891603382978
+  }
+ },
+ "Bq": {
+  "conto": {
+   "finale": 0.5338339059721796,
+   "minimo_conto": 0.4680571150705159,
+   "peggiore_ora": -0.14961157651962986,
+   "peggiore_giorno_chiusura": -0.13952896019900884,
+   "peggiore_giorno_minimo": -0.14965729020190432,
+   "discesa_ai_minimi": -0.5368824863763446,
+   "discesa_a_chiusura": -0.5185963786062622,
+   "posizioni_insieme_max": 95
+  },
+  "per_anno": {
+   "tutto": {
+    "entrate": 7194,
+    "netto_entrata": -0.004072223452780489,
+    "lordo_entrata": -0.003535202913087987,
+    "spese_entrata": 0.0005659031814853477,
+    "funding_entrata": 2.8882641792845955e-05,
+    "conto_netto": -0.5859115103860567,
+    "conto_lordo": -0.5086449951350995,
+    "conto_spese": 0.08142214975211182,
+    "conto_funding": 0.004155634501154676,
+    "vinte": 0.5809007506255213,
+    "durata_media_min": 2.9403669724770642,
+    "uscite": {
+     "obiettivo": 4757,
+     "obiettivo a mercato": 1927,
+     "stop": 404,
+     "tempo": 106,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.1009287325304194,
+    "centesimo_peggiore": -0.10082991000000005,
+    "insieme_oltre20": {
+     "entrate": 4333,
+     "netto_entrata": -0.009361373396299631,
+     "netto_entrata_altre": 0.003938222791633508,
+     "conto_netto": -0.811256618523326,
+     "conto_netto_altre": 0.22534510813726932
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.004072223452780489,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.5859115103860567
+    },
+    "senza_funding": {
+     "entrate": 49,
+     "netto_entrata": -0.002625248790772318,
+     "netto_entrata_altre": -0.004082146721981104,
+     "conto_netto": -0.0025727438149568717,
+     "conto_netto_altre": -0.5833387665710998
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.004072223452780489,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.5859115103860567
+    },
+    "indice_mosso_medio": -0.03940739618286019,
+    "indice_mosso_mediano": -0.035813128814837614,
+    "errore_netto_entrata": 0.0017154029553367693
+   },
+   "2021": {
+    "entrate": 1993,
+    "netto_entrata": -0.004444558122234274,
+    "lordo_entrata": -0.003924336275587874,
+    "spese_entrata": 0.0005390432259263322,
+    "funding_entrata": 1.8821379279930188e-05,
+    "conto_netto": -0.1771600867522582,
+    "conto_lordo": -0.15642404394493264,
+    "conto_spese": 0.021486262985423606,
+    "conto_funding": 0.0007502201780980172,
+    "vinte": 0.5539387857501255,
+    "durata_media_min": 2.2965378825890617,
+    "uscite": {
+     "obiettivo": 1425,
+     "obiettivo a mercato": 456,
+     "stop": 97,
+     "tempo": 15,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10082991000000005,
+    "centesimo_peggiore": -0.10082991000000005,
+    "insieme_oltre20": {
+     "entrate": 1153,
+     "netto_entrata": -0.009048570979780068,
+     "netto_entrata_altre": 0.001874997621516084,
+     "conto_netto": -0.20866004679372838,
+     "conto_netto_altre": 0.031499960041470224
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.004444558122234274,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.1771600867522582
+    },
+    "senza_funding": {
+     "entrate": 29,
+     "netto_entrata": -0.0021928792358033235,
+     "netto_entrata_altre": -0.004477805926565485,
+     "conto_netto": -0.0012718699567659275,
+     "conto_netto_altre": -0.17588821679549224
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.004444558122234274,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.1771600867522582
+    },
+    "indice_mosso_medio": -0.040038123424580095,
+    "indice_mosso_mediano": -0.036638667410036074
+   },
+   "2022": {
+    "entrate": 1119,
+    "netto_entrata": -0.0020426063841849623,
+    "lordo_entrata": -0.0015143870396696524,
+    "spese_entrata": 0.0005494674026157469,
+    "funding_entrata": 2.1248058100436382e-05,
+    "conto_netto": -0.045713530878059454,
+    "conto_lordo": -0.033891981947806814,
+    "conto_spese": 0.012297080470540416,
+    "conto_funding": 0.0004755315402877662,
+    "vinte": 0.5549597855227882,
+    "durata_media_min": 4.461126005361931,
+    "uscite": {
+     "obiettivo": 780,
+     "obiettivo a mercato": 284,
+     "stop": 28,
+     "tempo": 27,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10082991000000005,
+    "centesimo_peggiore": -0.10082990999999994,
+    "insieme_oltre20": {
+     "entrate": 415,
+     "netto_entrata": -0.00792727402817637,
+     "netto_entrata_altre": 0.0014263383207247455,
+     "conto_netto": -0.06579637443386387,
+     "conto_netto_altre": 0.020082843555804412
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0020426063841849623,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.045713530878059454
+    },
+    "senza_funding": {
+     "entrate": 17,
+     "netto_entrata": -0.00646197807635769,
+     "netto_entrata_altre": -0.0019744309588066167,
+     "conto_netto": -0.002197072545961614,
+     "conto_netto_altre": -0.04351645833209785
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0020426063841849623,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.045713530878059454
+    },
+    "indice_mosso_medio": -0.039529047912065,
+    "indice_mosso_mediano": -0.0374351222304361
+   },
+   "2023": {
+    "entrate": 2040,
+    "netto_entrata": -0.008010211189656792,
+    "lordo_entrata": -0.007502105229622847,
+    "spese_entrata": 0.0005687773489861328,
+    "funding_entrata": 6.0671388952190194e-05,
+    "conto_netto": -0.3268166165379971,
+    "conto_lordo": -0.3060858933686122,
+    "conto_spese": 0.023206115838634217,
+    "conto_funding": 0.00247539266924936,
+    "vinte": 0.5647058823529412,
+    "durata_media_min": 3.617156862745098,
+    "uscite": {
+     "obiettivo": 1327,
+     "obiettivo a mercato": 490,
+     "stop": 177,
+     "tempo": 46,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.1009287325304194,
+    "centesimo_peggiore": -0.10082991000000005,
+    "insieme_oltre20": {
+     "entrate": 1302,
+     "netto_entrata": -0.016463205649243407,
+     "netto_entrata_altre": 0.006902795295955369,
+     "conto_netto": -0.4287018751062983,
+     "conto_netto_altre": 0.10188525856830126
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.008010211189656792,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.3268166165379971
+    },
+    "senza_funding": {
+     "entrate": 3,
+     "netto_entrata": 0.01493664479617784,
+     "netto_entrata_altre": -0.008044006264746386,
+     "conto_netto": 0.0008961986877706706,
+     "conto_netto_altre": -0.3277128152257678
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.008010211189656792,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.3268166165379971
+    },
+    "indice_mosso_medio": -0.0414936997880433,
+    "indice_mosso_mediano": -0.03625976130654318
+   },
+   "2024": {
+    "entrate": 2042,
+    "netto_entrata": -0.000886906861355092,
+    "lordo_entrata": -0.00029978148564514833,
+    "spese_entrata": 0.0005982539289303033,
+    "funding_entrata": 1.1128553220360743e-05,
+    "conto_netto": -0.03622127621774193,
+    "conto_lordo": -0.012243075873747816,
+    "conto_spese": 0.024432690457513583,
+    "conto_funding": 0.0004544901135195327,
+    "vinte": 0.6376101860920667,
+    "durata_media_min": 2.0592556317335946,
+    "uscite": {
+     "obiettivo": 1225,
+     "obiettivo a mercato": 697,
+     "stop": 102,
+     "tempo": 18,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10082991000000016,
+    "centesimo_peggiore": -0.10082991000000005,
+    "insieme_oltre20": {
+     "entrate": 1463,
+     "netto_entrata": -0.0036944060898645025,
+     "netto_entrata_altre": 0.00620699878857456,
+     "conto_netto": -0.10809832218943533,
+     "conto_netto_altre": 0.07187704597169342
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.000886906861355092,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.03622127621774193
+    },
+    "senza_funding": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.000886906861355092,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.03622127621774193
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.000886906861355092,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.03622127621774193
+    },
+    "indice_mosso_medio": -0.03664087951669882,
+    "indice_mosso_mediano": -0.03364204138429261
+   }
+  },
+  "anno_composto": {
+   "2021": -0.1663263639454392,
+   "2022": -0.04538080802718014,
+   "2023": -0.2981596160875667,
+   "2024": -0.0442560198479931
+  },
+  "settimane": {
+   "settimane": 208,
+   "annuo": -0.1472503755635092,
+   "volatilita": 0.13614572650010348,
+   "sharpe": -1.0815644335586052,
+   "discesa_max": -0.5169460216903556,
+   "asimmetria": -4.421739537591029,
+   "curtosi": 26.45659568812539
+  }
+ },
+ "Cq": {
+  "conto": {
+   "finale": 0.14385547000258495,
+   "minimo_conto": 0.1436270665695805,
+   "peggiore_ora": -0.048821097366345434,
+   "peggiore_giorno_chiusura": -0.049632464881490757,
+   "peggiore_giorno_minimo": -0.05214305272576325,
+   "discesa_ai_minimi": -0.8563729334304195,
+   "discesa_a_chiusura": -0.8561445299974151,
+   "posizioni_insieme_max": 83
+  },
+  "per_anno": {
+   "tutto": {
+    "entrate": 21353,
+    "netto_entrata": -0.004518658492233724,
+    "lordo_entrata": -0.003845570935351072,
+    "spese_entrata": 0.00067397725464349,
+    "funding_entrata": 8.896977608372347e-07,
+    "conto_netto": -1.9297382956933347,
+    "conto_lordo": -1.642289523651029,
+    "conto_spese": 0.2878287263680488,
+    "conto_funding": 0.00037995432574314947,
+    "vinte": 0.4005994473844425,
+    "durata_media_min": 1.3286189294244368,
+    "uscite": {
+     "obiettivo": 9714,
+     "obiettivo a mercato": 11449,
+     "stop": 183,
+     "tempo": 7,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.14856601199941444,
+    "centesimo_peggiore": -0.07241376141300068,
+    "insieme_oltre20": {
+     "entrate": 4635,
+     "netto_entrata": -0.007057604743715602,
+     "netto_entrata_altre": -0.003814745591431087,
+     "conto_netto": -0.6542399597424364,
+     "conto_netto_altre": -1.2754983359508982
+    },
+    "scarto_oltre20": {
+     "entrate": 1,
+     "netto_entrata": -0.1009701100000002,
+     "netto_entrata_altre": -0.004514141283002375,
+     "conto_netto": -0.002019402200000004,
+     "conto_netto_altre": -1.9277188934933347
+    },
+    "senza_funding": {
+     "entrate": 158,
+     "netto_entrata": -0.004173298338402262,
+     "netto_entrata_altre": -0.0045212330100117566,
+     "conto_netto": -0.013187622749351147,
+     "conto_netto_altre": -1.9165506729439836
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.004518658492233724,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -1.9297382956933347
+    },
+    "indice_mosso_medio": -0.023816157497276308,
+    "indice_mosso_mediano": -0.020958784603272607,
+    "errore_netto_entrata": 0.0002619342858942277
+   },
+   "2021": {
+    "entrate": 8118,
+    "netto_entrata": -0.005423854184477121,
+    "lordo_entrata": -0.004752940106672071,
+    "spese_entrata": 0.0006728940450327805,
+    "funding_entrata": 1.979967227731215e-06,
+    "conto_netto": -0.8806169653917052,
+    "conto_lordo": -0.7716873557192775,
+    "conto_spese": 0.10925107715152224,
+    "conto_funding": 0.0003214674790944401,
+    "vinte": 0.3478689332347869,
+    "durata_media_min": 1.4438285291943829,
+    "uscite": {
+     "obiettivo": 3720,
+     "obiettivo a mercato": 4332,
+     "stop": 61,
+     "tempo": 5,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.1009701100000002,
+    "centesimo_peggiore": -0.06826343178261383,
+    "insieme_oltre20": {
+     "entrate": 1331,
+     "netto_entrata": -0.007283151861039007,
+     "netto_entrata_altre": -0.005059226925378273,
+     "conto_netto": -0.1938775025408584,
+     "conto_netto_altre": -0.686739462850847
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.005423854184477121,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.8806169653917052
+    },
+    "senza_funding": {
+     "entrate": 79,
+     "netto_entrata": -0.006606198887530783,
+     "netto_entrata_altre": -0.005412235173214371,
+     "conto_netto": -0.010437794242298636,
+     "conto_netto_altre": -0.8701791711494067
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.005423854184477121,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.8806169653917052
+    },
+    "indice_mosso_medio": -0.024995948109599847,
+    "indice_mosso_mediano": -0.021885299058166385
+   },
+   "2022": {
+    "entrate": 4666,
+    "netto_entrata": -0.003744544885879794,
+    "lordo_entrata": -0.0030066516824393337,
+    "spese_entrata": 0.0007378786698297308,
+    "funding_entrata": -1.4533610729167472e-08,
+    "conto_netto": -0.3494409287503023,
+    "conto_lordo": -0.2805807350052386,
+    "conto_spese": 0.06885883746851047,
+    "conto_funding": -1.356276553245908e-06,
+    "vinte": 0.4372053150450064,
+    "durata_media_min": 1.223746249464209,
+    "uscite": {
+     "obiettivo": 1519,
+     "obiettivo a mercato": 3103,
+     "stop": 43,
+     "tempo": 1,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.14856601199941444,
+    "centesimo_peggiore": -0.08059838498219597,
+    "insieme_oltre20": {
+     "entrate": 1150,
+     "netto_entrata": -0.005021841410950708,
+     "netto_entrata_altre": -0.0033267715628332766,
+     "conto_netto": -0.11550235245186628,
+     "conto_netto_altre": -0.233938576298436
+    },
+    "scarto_oltre20": {
+     "entrate": 1,
+     "netto_entrata": -0.1009701100000002,
+     "netto_entrata_altre": -0.0037237033928221044,
+     "conto_netto": -0.002019402200000004,
+     "conto_netto_altre": -0.34742152655030234
+    },
+    "senza_funding": {
+     "entrate": 75,
+     "netto_entrata": -0.0021100681586716115,
+     "netto_entrata_altre": -0.003771246204664505,
+     "conto_netto": -0.0031651022380074175,
+     "conto_netto_altre": -0.34627582651229494
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.003744544885879794,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.3494409287503023
+    },
+    "indice_mosso_medio": -0.022815529183220645,
+    "indice_mosso_mediano": -0.020233688156090168
+   },
+   "2023": {
+    "entrate": 3840,
+    "netto_entrata": -0.004349306766837411,
+    "lordo_entrata": -0.0036812071053007583,
+    "spese_entrata": 0.0006680823688122552,
+    "funding_entrata": -1.729272439809249e-08,
+    "conto_netto": -0.33402675969311324,
+    "conto_lordo": -0.2827167056870983,
+    "conto_spese": 0.051308725924781196,
+    "conto_funding": -1.3280812337735004e-06,
+    "vinte": 0.45677083333333335,
+    "durata_media_min": 1.2872395833333334,
+    "uscite": {
+     "obiettivo": 1792,
+     "obiettivo a mercato": 1999,
+     "stop": 48,
+     "tempo": 1,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.1009701100000002,
+    "centesimo_peggiore": -0.10097010999999997,
+    "insieme_oltre20": {
+     "entrate": 865,
+     "netto_entrata": -0.00963856168564536,
+     "netto_entrata_altre": -0.002811422563553756,
+     "conto_netto": -0.16674711716166477,
+     "conto_netto_altre": -0.16727964253144847
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.004349306766837411,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.33402675969311324
+    },
+    "senza_funding": {
+     "entrate": 4,
+     "netto_entrata": 0.00519092163693634,
+     "netto_entrata_altre": -0.004359254867362722,
+     "conto_netto": 0.00041527373095490714,
+     "conto_netto_altre": -0.33444203342406814
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.004349306766837411,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.33402675969311324
+    },
+    "indice_mosso_medio": -0.02333548089013319,
+    "indice_mosso_mediano": -0.020148415170378353
+   },
+   "2024": {
+    "entrate": 4729,
+    "netto_entrata": -0.003866077837367454,
+    "lordo_entrata": -0.003249151271298526,
+    "spese_entrata": 0.0006175733328741267,
+    "funding_entrata": 6.467668051990775e-07,
+    "conto_netto": -0.3656536418582138,
+    "conto_lordo": -0.3073047272394146,
+    "conto_spese": 0.058410085823234904,
+    "conto_funding": 6.117120443572876e-05,
+    "vinte": 0.4093888771410446,
+    "durata_media_min": 1.2679213364347641,
+    "uscite": {
+     "obiettivo": 2683,
+     "obiettivo a mercato": 2015,
+     "stop": 31,
+     "tempo": 0,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.1009701100000002,
+    "centesimo_peggiore": -0.05705465817427218,
+    "insieme_oltre20": {
+     "entrate": 1289,
+     "netto_entrata": -0.006908959952988637,
+     "netto_entrata_altre": -0.002725881602764052,
+     "conto_netto": -0.17811298758804708,
+     "conto_netto_altre": -0.18754065427016678
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.003866077837367454,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.3656536418582138
+    },
+    "senza_funding": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.003866077837367454,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.3656536418582138
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.003866077837367454,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.3656536418582138
+    },
+    "indice_mosso_medio": -0.02316849196417645,
+    "indice_mosso_mediano": -0.020851655652485812
+   }
+  },
+  "anno_composto": {
+   "2021": -0.5869761676817054,
+   "2022": -0.2960939610956014,
+   "2023": -0.2853744293235392,
+   "2024": -0.3075984600631755
+  },
+  "settimane": {
+   "settimane": 208,
+   "annuo": -0.4767494567044176,
+   "volatilita": 0.0862648512018852,
+   "sharpe": -5.526578323176877,
+   "discesa_max": -0.8509189801321201,
+   "asimmetria": -3.4570277597481867,
+   "curtosi": 21.458050314795003
+  }
+ },
+ "KA": {
+  "conto": {
+   "finale": 0.9293442524963395,
+   "minimo_conto": 0.8196876214025567,
+   "peggiore_ora": -0.18715760912079393,
+   "peggiore_giorno_chiusura": -0.17964708989841482,
+   "peggiore_giorno_minimo": -0.1842214605246454,
+   "discesa_ai_minimi": -0.41511090480621193,
+   "discesa_a_chiusura": -0.3693246402683841,
+   "posizioni_insieme_max": 99
+  },
+  "per_anno": {
+   "tutto": {
+    "entrate": 25701,
+    "netto_entrata": 0.00021799309049275704,
+    "lordo_entrata": 0.0008629595085763208,
+    "spese_entrata": 0.0006404656814035956,
+    "funding_entrata": -4.500736679966375e-06,
+    "conto_netto": 0.1120528083750875,
+    "conto_lordo": 0.4435784465984006,
+    "conto_spese": 0.32921216955507615,
+    "conto_funding": -0.0023134686682363165,
+    "vinte": 0.6751877358857632,
+    "durata_media_min": 32.92856309093031,
+    "uscite": {
+     "obiettivo": 13062,
+     "obiettivo a mercato": 460,
+     "stop": 1532,
+     "tempo": 10647,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10283679210462776,
+    "centesimo_peggiore": -0.10082991000000005,
+    "insieme_oltre20": {
+     "entrate": 11862,
+     "netto_entrata": -0.004318942613425914,
+     "netto_entrata_altre": 0.004106795122423046,
+     "conto_netto": -1.0246259456091635,
+     "conto_netto_altre": 1.1366787539842511
+    },
+    "scarto_oltre20": {
+     "entrate": 1,
+     "netto_entrata": -0.10082990999999994,
+     "netto_entrata_altre": 0.0002219249155157333,
+     "conto_netto": -0.0020165981999999984,
+     "conto_netto_altre": 0.11406940657508755
+    },
+    "senza_funding": {
+     "entrate": 193,
+     "netto_entrata": 0.004854171352258408,
+     "netto_entrata_altre": 0.00018291458945305302,
+     "conto_netto": 0.018737101419717454,
+     "conto_netto_altre": 0.09331570695537007
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": 0.00021799309049275704,
+     "conto_netto": 0.0,
+     "conto_netto_altre": 0.1120528083750875
+    },
+    "indice_mosso_medio": -0.020371976196997082,
+    "indice_mosso_mediano": -0.01172118879735451,
+    "errore_netto_entrata": 0.0010994926200617863
+   },
+   "2021": {
+    "entrate": 8236,
+    "netto_entrata": 0.0010352988841626429,
+    "lordo_entrata": 0.0016697870484992546,
+    "spese_entrata": 0.0006056837549815876,
+    "funding_entrata": -2.880440935502101e-05,
+    "conto_netto": 0.17053443219927078,
+    "conto_lordo": 0.2750473226287973,
+    "conto_spese": 0.09976822812056714,
+    "conto_funding": -0.004744662308959062,
+    "vinte": 0.7021612433220009,
+    "durata_media_min": 29.761170471102478,
+    "uscite": {
+     "obiettivo": 4758,
+     "obiettivo a mercato": 97,
+     "stop": 539,
+     "tempo": 2842,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10283679210462776,
+    "centesimo_peggiore": -0.10082991000000005,
+    "insieme_oltre20": {
+     "entrate": 2919,
+     "netto_entrata": -0.006453970293502977,
+     "netto_entrata_altre": 0.0051468611804962785,
+     "conto_netto": -0.3767827857347036,
+     "conto_netto_altre": 0.5473172179339744
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": 0.0010352988841626429,
+     "conto_netto": 0.0,
+     "conto_netto_altre": 0.17053443219927078
+    },
+    "senza_funding": {
+     "entrate": 111,
+     "netto_entrata": 0.005093528271200131,
+     "netto_entrata_altre": 0.0009798572273058853,
+     "conto_netto": 0.011307632762064288,
+     "conto_netto_altre": 0.15922679943720652
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": 0.0010352988841626429,
+     "conto_netto": 0.0,
+     "conto_netto_altre": 0.17053443219927078
+    },
+    "indice_mosso_medio": -0.02020324670982727,
+    "indice_mosso_mediano": -0.010620834884764285
+   },
+   "2022": {
+    "entrate": 5028,
+    "netto_entrata": 0.00014551668257373773,
+    "lordo_entrata": 0.0007980177134252638,
+    "spese_entrata": 0.0006704249000198353,
+    "funding_entrata": 1.7923869168310934e-05,
+    "conto_netto": 0.01463315759961506,
+    "conto_lordo": 0.08024866126204457,
+    "conto_spese": 0.06741792794599465,
+    "conto_funding": 0.0018024242835653478,
+    "vinte": 0.6282816229116945,
+    "durata_media_min": 37.83611774065235,
+    "uscite": {
+     "obiettivo": 2254,
+     "obiettivo a mercato": 99,
+     "stop": 141,
+     "tempo": 2534,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10082991000000005,
+    "centesimo_peggiore": -0.10082990999999994,
+    "insieme_oltre20": {
+     "entrate": 2150,
+     "netto_entrata": -0.003638591716423308,
+     "netto_entrata_altre": 0.002972421845132336,
+     "conto_netto": -0.1564594438062022,
+     "conto_netto_altre": 0.17109260140581728
+    },
+    "scarto_oltre20": {
+     "entrate": 1,
+     "netto_entrata": -0.10082990999999994,
+     "netto_entrata_altre": 0.0001656033001752042,
+     "conto_netto": -0.0020165981999999984,
+     "conto_netto_altre": 0.01664975579961507
+    },
+    "senza_funding": {
+     "entrate": 77,
+     "netto_entrata": 0.0044215989990555975,
+     "netto_entrata_altre": 7.901328157008155e-05,
+     "conto_netto": 0.006809262458545621,
+     "conto_netto_altre": 0.007823895141069542
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": 0.00014551668257373773,
+     "conto_netto": 0.0,
+     "conto_netto_altre": 0.01463315759961506
+    },
+    "indice_mosso_medio": -0.02272942807895561,
+    "indice_mosso_mediano": -0.01477528994581856
+   },
+   "2023": {
+    "entrate": 6662,
+    "netto_entrata": 0.0010149787888551179,
+    "lordo_entrata": 0.0016794129184698069,
+    "spese_entrata": 0.0006741453101628034,
+    "funding_entrata": 9.711180548117424e-06,
+    "conto_netto": 0.13523577382705615,
+    "conto_lordo": 0.22376497725691707,
+    "conto_spese": 0.08982312112609195,
+    "conto_funding": 0.0012939176962311657,
+    "vinte": 0.688081657160012,
+    "durata_media_min": 35.501651155809064,
+    "uscite": {
+     "obiettivo": 2954,
+     "obiettivo a mercato": 192,
+     "stop": 383,
+     "tempo": 3133,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10107204420325307,
+    "centesimo_peggiore": -0.10082991000000005,
+    "insieme_oltre20": {
+     "entrate": 3871,
+     "netto_entrata": -0.0024891947042102675,
+     "netto_entrata_altre": 0.005875120527176905,
+     "conto_netto": -0.19271345399995876,
+     "conto_netto_altre": 0.32794922782701486
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": 0.0010149787888551179,
+     "conto_netto": 0.0,
+     "conto_netto_altre": 0.13523577382705615
+    },
+    "senza_funding": {
+     "entrate": 5,
+     "netto_entrata": 0.006202061991075462,
+     "netto_entrata_altre": 0.0010110828273092109,
+     "conto_netto": 0.0006202061991075463,
+     "conto_netto_altre": 0.13461556762794846
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": 0.0010149787888551179,
+     "conto_netto": 0.0,
+     "conto_netto_altre": 0.13523577382705615
+    },
+    "indice_mosso_medio": -0.018368676703846107,
+    "indice_mosso_mediano": -0.01104151236073908
+   },
+   "2024": {
+    "entrate": 5775,
+    "netto_entrata": -0.0018039009112628109,
+    "lordo_entrata": -0.001173008783977128,
+    "spese_entrata": 0.0006251332672071208,
+    "funding_entrata": -5.758860078560762e-06,
+    "conto_netto": -0.20835055525085444,
+    "conto_lordo": -0.13548251454935822,
+    "conto_spese": 0.07220289236242244,
+    "conto_funding": -0.0006651483390737679,
+    "vinte": 0.6626839826839827,
+    "durata_media_min": 30.204675324675325,
+    "uscite": {
+     "obiettivo": 3096,
+     "obiettivo a mercato": 72,
+     "stop": 469,
+     "tempo": 2138,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10145171650850199,
+    "centesimo_peggiore": -0.10082991000000005,
+    "insieme_oltre20": {
+     "entrate": 2922,
+     "netto_entrata": -0.005110716325604025,
+     "netto_entrata_altre": 0.0015828900598921227,
+     "conto_netto": -0.29867026206829905,
+     "conto_netto_altre": 0.09031970681744458
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0018039009112628109,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.20835055525085444
+    },
+    "senza_funding": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0018039009112628109,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.20835055525085444
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": -0.0018039009112628109,
+     "conto_netto": 0.0,
+     "conto_netto_altre": -0.20835055525085444
+    },
+    "indice_mosso_medio": -0.020871087749761576,
+    "indice_mosso_mediano": -0.011357853002512686
+   }
+  },
+  "anno_composto": {
+   "2021": 0.12939395153929834,
+   "2022": -0.0050077743825346355,
+   "2023": 0.08109362802115805,
+   "2024": -0.23502337499959414
+  },
+  "settimane": {
+   "settimane": 208,
+   "annuo": 0.02129239565832164,
+   "volatilita": 0.2855877398470856,
+   "sharpe": 0.07455640662208533,
+   "discesa_max": -0.36031429075934085,
+   "asimmetria": -2.3344246795324635,
+   "curtosi": 9.499255503775125
+  }
+ },
+ "KB": {
+  "conto": {
+   "finale": 1.7869976058917605,
+   "minimo_conto": 0.9991964031815174,
+   "peggiore_ora": -0.191014359517357,
+   "peggiore_giorno_chiusura": -0.1876942956927221,
+   "peggiore_giorno_minimo": -0.191014359517357,
+   "discesa_ai_minimi": -0.2276681510499523,
+   "discesa_a_chiusura": -0.19167275160691188,
+   "posizioni_insieme_max": 95
+  },
+  "per_anno": {
+   "tutto": {
+    "entrate": 6754,
+    "netto_entrata": 0.004972952411173415,
+    "lordo_entrata": 0.005638198477652483,
+    "spese_entrata": 0.000668978089301854,
+    "funding_entrata": 3.7320228227898243e-06,
+    "conto_netto": 0.6717464117013057,
+    "conto_lordo": 0.7616078503612975,
+    "conto_spese": 0.09036556030289442,
+    "conto_funding": 0.0005041216429024493,
+    "vinte": 0.721942552561445,
+    "durata_media_min": 30.232899022801302,
+    "uscite": {
+     "obiettivo": 3037,
+     "obiettivo a mercato": 56,
+     "stop": 1077,
+     "tempo": 2584,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10120747856643665,
+    "centesimo_peggiore": -0.10082991000000005,
+    "insieme_oltre20": {
+     "entrate": 4146,
+     "netto_entrata": 0.0004860221652569006,
+     "netto_entrata_altre": 0.012105932779106647,
+     "conto_netto": 0.04030095794310278,
+     "conto_netto_altre": 0.6314454537582028
+    },
+    "scarto_oltre20": {
+     "entrate": 1,
+     "netto_entrata": -0.10082990999999994,
+     "netto_entrata_altre": 0.00498861994595961,
+     "conto_netto": -0.002016598199999999,
+     "conto_netto_altre": 0.6737630099013057
+    },
+    "senza_funding": {
+     "entrate": 47,
+     "netto_entrata": 0.011004294996331343,
+     "netto_entrata_altre": 0.004930687150773471,
+     "conto_netto": 0.010344037296551468,
+     "conto_netto_altre": 0.6614023744047541
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": 0.004972952411173415,
+     "conto_netto": 0.0,
+     "conto_netto_altre": 0.6717464117013057
+    },
+    "indice_mosso_medio": -0.032740050399615625,
+    "indice_mosso_mediano": -0.021963824974900015,
+    "errore_netto_entrata": 0.0030202861291561997
+   },
+   "2021": {
+    "entrate": 1925,
+    "netto_entrata": 0.005884217172434361,
+    "lordo_entrata": 0.006500663621585348,
+    "spese_entrata": 0.0005936664186647513,
+    "funding_entrata": -2.2780030486230692e-05,
+    "conto_netto": 0.22654236113872314,
+    "conto_lordo": 0.2502755494310359,
+    "conto_spese": 0.02285615711859292,
+    "conto_funding": -0.0008770311737198816,
+    "vinte": 0.7350649350649351,
+    "durata_media_min": 21.116883116883116,
+    "uscite": {
+     "obiettivo": 1147,
+     "obiettivo a mercato": 19,
+     "stop": 374,
+     "tempo": 385,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10107463446829235,
+    "centesimo_peggiore": -0.10082991000000005,
+    "insieme_oltre20": {
+     "entrate": 1089,
+     "netto_entrata": -0.001347421764243657,
+     "netto_entrata_altre": 0.01530437841889652,
+     "conto_netto": -0.02934684602522672,
+     "conto_netto_altre": 0.25588920716394986
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": 0.005884217172434361,
+     "conto_netto": 0.0,
+     "conto_netto_altre": 0.22654236113872314
+    },
+    "senza_funding": {
+     "entrate": 31,
+     "netto_entrata": 0.012080504710086478,
+     "netto_entrata_altre": 0.005782799583380921,
+     "conto_netto": 0.0074899129202536194,
+     "conto_netto_altre": 0.21905244821846956
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": 0.005884217172434361,
+     "conto_netto": 0.0,
+     "conto_netto_altre": 0.22654236113872314
+    },
+    "indice_mosso_medio": -0.03259126170721533,
+    "indice_mosso_mediano": -0.01857994436636279
+   },
+   "2022": {
+    "entrate": 948,
+    "netto_entrata": 0.006319719964496264,
+    "lordo_entrata": 0.007006366985412111,
+    "spese_entrata": 0.0007208973508848097,
+    "funding_entrata": 3.4250329968962946e-05,
+    "conto_netto": 0.11982189052684919,
+    "conto_lordo": 0.13284071804341363,
+    "conto_spese": 0.013668213772775991,
+    "conto_funding": 0.0006493862562115373,
+    "vinte": 0.7046413502109705,
+    "durata_media_min": 38.93354430379747,
+    "uscite": {
+     "obiettivo": 331,
+     "obiettivo a mercato": 8,
+     "stop": 90,
+     "tempo": 519,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10082991000000016,
+    "centesimo_peggiore": -0.10082991000000005,
+    "insieme_oltre20": {
+     "entrate": 348,
+     "netto_entrata": 0.00434069932807561,
+     "netto_entrata_altre": 0.007467551933620245,
+     "conto_netto": 0.03021126732340625,
+     "conto_netto_altre": 0.08961062320344293
+    },
+    "scarto_oltre20": {
+     "entrate": 1,
+     "netto_entrata": -0.10082990999999994,
+     "netto_entrata_altre": 0.006432866353054338,
+     "conto_netto": -0.002016598199999999,
+     "conto_netto_altre": 0.12183848872684919
+    },
+    "senza_funding": {
+     "entrate": 14,
+     "netto_entrata": 0.0075874972844934664,
+     "netto_entrata_altre": 0.006300716878329282,
+     "conto_netto": 0.0021244992396581715,
+     "conto_netto_altre": 0.11769739128719102
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": 0.006319719964496264,
+     "conto_netto": 0.0,
+     "conto_netto_altre": 0.11982189052684919
+    },
+    "indice_mosso_medio": -0.03657603433250695,
+    "indice_mosso_mediano": -0.02748988756094156
+   },
+   "2023": {
+    "entrate": 1862,
+    "netto_entrata": 0.006133540246510057,
+    "lordo_entrata": 0.006839803594219431,
+    "spese_entrata": 0.0007346249989166343,
+    "funding_entrata": 2.8361651207265888e-05,
+    "conto_netto": 0.22841303878003466,
+    "conto_lordo": 0.25471428584873157,
+    "conto_spese": 0.027357434959655463,
+    "conto_funding": 0.0010561878909585817,
+    "vinte": 0.7459720730397422,
+    "durata_media_min": 37.725563909774436,
+    "uscite": {
+     "obiettivo": 606,
+     "obiettivo a mercato": 17,
+     "stop": 250,
+     "tempo": 989,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10092919954111348,
+    "centesimo_peggiore": -0.10082991000000005,
+    "insieme_oltre20": {
+     "entrate": 1232,
+     "netto_entrata": 0.002308978789161221,
+     "netto_entrata_altre": 0.013612682651992229,
+     "conto_netto": 0.05689323736493258,
+     "conto_netto_altre": 0.17151980141510206
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": 0.006133540246510057,
+     "conto_netto": 0.0,
+     "conto_netto_altre": 0.22841303878003466
+    },
+    "senza_funding": {
+     "entrate": 2,
+     "netto_entrata": 0.018240628415991913,
+     "netto_entrata_altre": 0.00612052187213427,
+     "conto_netto": 0.0007296251366396765,
+     "conto_netto_altre": 0.22768341364339495
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": 0.006133540246510057,
+     "conto_netto": 0.0,
+     "conto_netto_altre": 0.22841303878003466
+    },
+    "indice_mosso_medio": -0.031016768750078246,
+    "indice_mosso_mediano": -0.021605521525816185
+   },
+   "2024": {
+    "entrate": 2019,
+    "netto_entrata": 0.002401414592761228,
+    "lordo_entrata": 0.003065311962310954,
+    "spese_entrata": 0.0006558631612647364,
+    "funding_entrata": -8.034208284987319e-06,
+    "conto_netto": 0.09696912125569855,
+    "conto_lordo": 0.12377729703811644,
+    "conto_spese": 0.026483754451870054,
+    "conto_funding": -0.00032442133054778796,
+    "vinte": 0.6953937592867756,
+    "durata_media_min": 27.92917285785042,
+    "uscite": {
+     "obiettivo": 953,
+     "obiettivo a mercato": 12,
+     "stop": 363,
+     "tempo": 691,
+     "ultimo prezzo": 0
+    },
+    "peggiore": -0.10120747856643665,
+    "centesimo_peggiore": -0.10082991000000005,
+    "insieme_oltre20": {
+     "entrate": 1477,
+     "netto_entrata": -0.000590951276912985,
+     "netto_entrata_altre": 0.010555887636135422,
+     "conto_netto": -0.017456700720009405,
+     "conto_netto_altre": 0.11442582197570797
+    },
+    "scarto_oltre20": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": 0.002401414592761228,
+     "conto_netto": 0.0,
+     "conto_netto_altre": 0.09696912125569855
+    },
+    "senza_funding": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": 0.002401414592761228,
+     "conto_netto": 0.0,
+     "conto_netto_altre": 0.09696912125569855
+    },
+    "uscita_in_ritardo": {
+     "entrate": 0,
+     "netto_entrata": null,
+     "netto_entrata_altre": 0.002401414592761228,
+     "conto_netto": 0.0,
+     "conto_netto_altre": 0.09696912125569855
+    },
+    "indice_mosso_medio": -0.03267004341394362,
+    "indice_mosso_mediano": -0.022586566494549376
+   }
+  },
+  "anno_composto": {
+   "2021": 0.22266627796988492,
+   "2022": 0.125802214305617,
+   "2023": 0.22588549010823877,
+   "2024": 0.059019686093003454
+  },
+  "settimane": {
+   "settimane": 208,
+   "annuo": 0.16569070130399866,
+   "volatilita": 0.1999392053619377,
+   "sharpe": 0.8287054107475265,
+   "discesa_max": -0.1686283031449025,
+   "asimmetria": -2.6665421884559133,
+   "curtosi": 15.439676829121005
+  }
+ }
+}
