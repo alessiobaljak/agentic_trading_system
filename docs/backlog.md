@@ -1424,6 +1424,8 @@ Il demo di Binance non è un buon metro per scegliere: sulle stesse monete ha pa
 **Senza fretta, dalla stessa riconciliazione**: pubblicare nello stato le esecuzioni e le commissioni del secondo demo (i costi degli ordini limite di F5 non si vedono, P53) e la lista completa dei pesi di F5 e delle versioni con la tendenza.
 **Fatto il 28 dicembre** (`reviews/reports/2026-12-28-paper-mercato-vero.md`, APPROVE): `/paper_mercato/<nome>` per tutte le strategie, gemelli `/paper_come_demo/g1` e `f5tb`. **Prima dei soldi veri** (C493 con C482, voce P68): un tetto di tempo unico per giro su tutti i conti finti, perché con i due mercati lenti un giro può durare 5-8 minuti e intanto i demo non guardano lo stop. Senza fretta (C496): il testo «non disponibili sul demo» nel log del gruppo vero; i sette conti di ieri su Firebase restano «acceso» con numeri fermi.
 
-### P70 — Gli ordini sotto il prezzo: bocciati sul 2025-2026 (29 dicembre 2026, aspetta l'ok del proprietario per toglierli dal paper)
+### P70 — Gli ordini sotto il prezzo: bocciati sul 2025-2026 (29 dicembre 2026, FATTO: tolti dal paper la sera stessa con il sì del proprietario)
+
+**Resta, senza fretta**: spegnere un conto con la borsa finta lo congela con le posizioni aperte (OA-C: quattro monete, 994,37 USDT); per le prossime strategie serve un «vendi tutto e spegni», da scrivere insieme al primo cambio del bot che chiede comunque un riavvio.
 
 Prova 305, periodo chiuso: OA-B −3,1%, non passa; OA-C +73,8% ma con il conto sotto zero ai minimi delle 21 UTC del 10 ottobre 2025 (100 posizioni aperte, 200% del conto). Spegnerli: togliere `ops/paper_rete_acceso` (si legge a ogni giro, nessun riavvio); i file e lo storico restano. L'ombra a tavolino `ombra_305` si ferma con loro. Un ritocco (meno posizioni insieme, protezione sul conto) sarebbe una prova nuova: quel periodo ormai l'ha visto, si giudicherebbe solo in avanti.

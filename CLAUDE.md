@@ -144,6 +144,8 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
   302 e 305 erano entrate nel paper senza il 2025-2026; controllo in `tests/test_paper_dopo_il_periodo_chiuso.py`, regola in `research/VAULT.md`).
   Poi: «voto minimo resta lo stesso»: l'esame **non conta più le altre prove** (né il numero né le famiglie; supera l'11, il 23 e il 27 novembre): ogni anno positivo, t robusto
   da 3, probabilità da 0,80 sulla sola serie della strategia (`research/programma6/ASTICELLA.md`, sezione 8). La regola di pietra vale anche per le azioni.
+  La sera: «se ordini sotto non hanno passato toglile ma questa idea [...] mi piaceva, cercane altre così»: i due conti con gli ordini sotto il prezzo (prova 305) sono tolti dal
+  paper e restano in dashboard con lo storico; lo scout cerca altre idee con ordini in attesa.
 
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e

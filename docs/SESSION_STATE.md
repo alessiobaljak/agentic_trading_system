@@ -4,7 +4,7 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
 (`docs/andremo_live.md`) e nei piani.
 
 ## 29 dicembre 2026, 07:25 UTC: la regola di pietra, e due strategie da togliere
-* **Aspetta il proprietario** (una risposta): togliere dal paper i due conti con gli ordini sotto il prezzo (backlog P70: −3,1% e conto sotto zero il 10 ottobre 2025). Con il sì: via `ops/paper_rete_acceso`, niente riavvio; aggiornare `tests/test_strategie_restano_accese.py`, `test_paper_rete.py`, `test_paper_dopo_il_periodo_chiuso.py` e la dashboard (restano visibili come spente, con lo storico).
+* **Fatto la sera**: i due conti con gli ordini sotto il prezzo tolti dal paper con il sì del proprietario (P70). Gli piace l'idea: lo scout cerca altre strategie con ordini in attesa (idee dalla 343, prove 311 e 312, `research/scout/idee_2026-12-29_ordini_in_attesa.md`).
 * **Decisioni di oggi**: un conto solo per strategia in dashboard con lo storico di sempre; ogni strategia nuova è indipendente e l'ordine non si salta (2021-2024 → 2025-2026 → paper); l'esame non conta più le altre prove. Testi in `CLAUDE.md`, `research/VAULT.md`, `ASTICELLA.md` sezione 8.
 * F5 con la tendenza solo sulle comprate (prova 302) ha passato il 2025-2026 e resta.
 
