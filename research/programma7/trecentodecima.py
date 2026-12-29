@@ -32,7 +32,7 @@ N_MONETE, GIORNI_VOLUME, FRAZIONE, TOLLERANZA, FILTRO = 20, 30, 0.5, 1e-9, 5
 SCARTO_SEVERO = 0.0010
 FUORI = {x + "USDT" for x in STABILI} | {"USTUSDT", "BTCDOMUSDT", "DEFIUSDT"}
 PESI = {"A": 1 / 20, "B": 1 / 20, "C": 1 / 2}
-CONTEGGI = {"A": (2972, 2695, 2955, 2959), "B": (1598, 1228, 1517, 1499), "C": (171, 135, 162, 171)}
+CONTEGGI = {"A": (2972, 2695, 2958, 2960), "B": (1598, 1228, 1518, 1499), "C": (171, 135, 162, 171)}
 MINIMI = {"A": 2000, "B": 900, "C": 100}
 PRIMO, ULTIMO = sc.giorno(2021, 1, 1), sc.giorno(2024, 12, 31)
 LUNEDI = np.arange(sc.giorno(2021, 1, 4), sc.giorno(2024, 12, 23) + 1, 7)        # 208 settimane
@@ -196,7 +196,7 @@ def main() -> None:
     if "cancello" in sys.argv[1:]:
         return
     registro = prove.CARTELLA / f"{ID}.csv"
-    if registro.exists() and (~pd.read_csv(registro)["esito"].str.startswith("NON ESEGUITA")).any():
+    if registro.exists() and (~pd.read_csv(registro)["esito"].str.match("NON ESEGUITA|ERRORE")).any():
         raise SystemExit("la prova e' gia' registrata: non si riscrive")
     par = {v: {"variante": v, "monete": "BTC, ETH" if v == "C" else "prime 20 per volume medio a 30 giorni",
                "peso": PESI[v], "frazione_escursione": FRAZIONE, "filtro_media_5": v != "A",
@@ -223,7 +223,7 @@ def main() -> None:
         for v in "ABC":
             x = e["candidate"][f"310 {v}"]                       # solo le voci della prova 310
             ris[v]["esame"] = x["in_vigore"]
-            ris[v]["regola_di_prima_non_ufficiale"] = x["regola_fino_al_29_dicembre"]
+            ris[v]["regola_di_prima_non_ufficiale"] = x["non_ufficiali"]["regola_fino_al_29_dicembre"]
     except Exception as errore:
         for v in "ABC":
             prove.registra(ID, v, par[v], "giornaliera", 0, {}, "ERRORE", repr(errore)[:200])
