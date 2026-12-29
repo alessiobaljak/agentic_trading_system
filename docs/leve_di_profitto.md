@@ -391,3 +391,4 @@ Stime dello scout (USDT l'anno su 1.000), tutte basse: l'intervallo del funding 
 **28 dicembre, sera, esito**: prova 308 **no**: vendere le fiammate delle monete appena quotate finisce in pari (+0,06% e −0,12% a operazione): tante piccole vincite, poche perdite grandi.
 **29 dicembre, 08:17** (primo giro con la regola di pietra: chi cerca idee non vede i risultati delle altre): **leva del giorno, prova 309**, i compagni di notizia (circa 20 = 0,10 × 200, stima dello scout). In coda 338 (circa 12) e 339 (circa 6).
 **29 dicembre, esito della leva del giorno**: prova 309 **no**: vendere le monete citate insieme a quella appena salita perde il 7% l'anno (2021 −65%).
+**29 dicembre, 20:17**: nessuna idea forte; si prova la **310**, la rottura dell'escursione di ieri in giornata, perché guadagna nei rialzi (circa 15 = 0,05 × 300). In coda 341 (circa 8) e 342 (circa 5).

@@ -1765,3 +1765,4 @@ risalgono.
 * 29 dicembre, mattina: **prova 309 no**. Cosa abbiamo capito: dopo l'impennata di una moneta le compagne di notizia non tornano giù in modo utile (vendute −16% l'anno, di cui il 2021 da solo −83%); i crolli isolati sono troppo rari (circa 70 l'anno) per comprare le compagne.
 * 29 dicembre, 12:17: giro a posto (68 articoli da 21 fonti su 25), nessun allarme, test verdi. Conti paper sul mercato vero da +0,6% (G11) a +5,9% (G1 con la tendenza); demo 1 1.061,70, demo 2 997,78. «Ordini sotto il prezzo, 24 ore» ha due monete in mano (+0,5%).
 * 29 dicembre, 16:17: giro a posto (92 articoli da 20 fonti su 25), nessun allarme, test verdi. Conti paper sul mercato vero da +0,1% (G11) a +6,6% (G1 con la tendenza); demo 1 1.056,50, demo 2 986,91.
+* 29 dicembre, 20:17: giro in corso (89 articoli nuovi da 20 fonti su 25). Scout: idee 340-342, parte la prova 310 (la rottura dell'escursione di ieri).

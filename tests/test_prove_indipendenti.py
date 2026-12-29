@@ -92,7 +92,7 @@ def test_i_doppioni_si_vedono_senza_risultati():
     ("Read", {"file_path": "/x/research/programma7/RISULTATI_TRECENTOSEIESIMA.md"}), ("Read", {"file_path": "/x/docs/leve_di_profitto.md"}),
     ("Bash", {"command": "python3 -m research.src.registro --riepilogo"}), ("Bash", {"command": "cat research/vault/aperture.json"}),
     ("Bash", {"command": "grep -rn funding research"}), ("Bash", {"command": "ls; grep -n funding research/programma7/TRECENTOCINQUESIMA.md"}), ("Grep", {"pattern": "funding", "path": "/x/research"}), ("Grep", {"pattern": "funding"}),
-    ("Bash", {"command": "head research/programma7/risultati_trecentocinquesima/giorni_OA-B.csv.gz"}), ("Read", {"file_path": "/x/stock/ELENCO_PROVE.md"}),
+    ("Bash", {"command": "head research/programma7/risultati_trecentocinquesima/giorni_OA-B.csv.gz"}), ("Read", {"file_path": "/x/stock/ELENCO_PROVE.md"}), ("Bash", {"command": "tail -5 research/idee/LOG.md"}),
     ("Read", {"file_path": "/x/stock/ricerca/prova_209/RISULTATI.md"}), ("Bash", {"command": "cat stock/ricerca/prova_142/uscite/anni.json"}), ("Read", {"file_path": "/x/stock/revisioni/INDEX.md"})])
 def test_chi_scrive_le_idee_non_puo_leggere_i_risultati(strumento, ingresso):
     m = _gancio()
