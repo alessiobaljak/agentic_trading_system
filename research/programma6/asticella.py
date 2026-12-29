@@ -647,6 +647,10 @@ def serie_programma7() -> dict:
         f = p7 / "risultati_trecentoottesima" / f"settimane_{v}.csv.gz"        # quotate (28 dicembre; sviluppo)
         if f.exists():
             out[f"308 {v}"] = pd.read_csv(f, index_col=0)["netto"]
+    for v in ("A", "B", "C"):                                                  # 309: i compagni di notizia (29 dicembre; sviluppo)
+        f = p7 / "risultati_trecentonovesima" / f"settimane_{v}.csv.gz"
+        if f.exists():
+            out[f"309 {v}"] = pd.read_csv(f, index_col=0)["netto"]
     # >>> libreria
     for v in ("A", "B", "C"):                                          # 222: l'illusione del prezzo basso (13 dicembre; sviluppo fino al
         f = p7 / "risultati_duecentoventiduesima" / f"settimane_{v}.csv.gz"  # 2024; i riferimenti non contano)
