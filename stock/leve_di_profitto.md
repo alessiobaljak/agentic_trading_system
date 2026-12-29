@@ -598,3 +598,6 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 ## 29 dicembre 2026, giro delle 11:43 (215, 216)
 * 215 (titoli che stanno per pubblicare i conti) **non passa il 2016-2024**, il 2025-2026 non è stato aperto. Numeri in `REGISTRO.md`. Questo file non si passa mai allo scout.
 * 216 (raggruppamenti pagati in contanti a prezzo fisso) **non passa il 2016-2024**: 7 casi, 455 $ oltre lo SPY in nove anni su 10.000 $. Numeri in `REGISTRO.md`.
+
+## 29 dicembre 2026, sera: il regista delle 12 strategie (217, idea del proprietario)
+* Decidere ogni mese dal rendimento dell'ultimo anno **non passa** e non fa meglio che tenerle tutte accese. Numeri in `REGISTRO.md` e `ricerca/prova_217/RISULTATI.md`. Prossimo passo: decidere dal clima del mercato (218).

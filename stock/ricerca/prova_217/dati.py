@@ -16,7 +16,7 @@ DEBITO, CORTI = 0.0675, 0.03
 R_ = "risultati/rendimenti_giornalieri.csv"
 # nome: (file, colonna, L, accredita interessi)
 SERIE = {
-    "13": ("prova_013/risultati/serie_1.csv", "netto", 1.0, False),
+    "13": ("p217:13", "netto", 1.0, False),
     "20": ("prova_020/risultati/serie_nette.csv.gz", "CAL|calendario=vigilia di festa|entrata=-5|uscita=5|strumento=SPY|segno=lungo", 1.0, False),
     "35": ("prova_035/risultati/serie_nette.csv.gz", "A IBS|QQQ|soglia=0.1|uscita=t+2", 1.0, False),
     "50": ("prova_050/risultati/serie_nette.csv.gz", "B3_VIX9D_sopra_VIX_fuori", 1.0, False),
@@ -27,8 +27,11 @@ SERIE = {
     "96": ("prova_096/" + R_, "V4", 1.0, True),
     "116": ("p217:116", "V5", 1.25, True),
     "153": ("prova_153/" + R_, "V1_sul_conto", 2.0, True),
-    "176": ("prova_176/risultati/serie_completo_sviluppo.csv", "elenco completo, +1 pb per lato", 1.0, False),
+    "176": ("p217:176", "elenco completo, +1 pb per lato", 1.0, False),
 }
+# le serie della 13 e della 176 senza la commissione per azione (commissione.py le rifa e la toglie)
+SERIE_ORIGINE_13 = ("prova_013/risultati/serie_1.csv", "netto")
+SERIE_ORIGINE_176 = ("prova_176/risultati/serie_completo_sviluppo.csv", "elenco completo, +1 pb per lato")
 
 
 def leggi(f: Path, colonna: str) -> pd.Series:

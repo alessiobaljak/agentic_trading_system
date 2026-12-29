@@ -38,3 +38,14 @@ Nessun rendimento di nessuna serie era stato calcolato quando queste righe sono 
 10. Rimescolamento: si permutano le righe accese/spente di A fra le decisioni che entrano nel periodo giudicato (generatore numpy, seme 217); le non disponibili nel mese d'arrivo restano spente.
 11. "Anni in perdita oltre gli interessi" e anni parziali: come li conta `esame` (media di x - contanti nell'anno).
 12. Sezione 9: quota media = w prima del moltiplicatore, media sui giorni; contributo = somma giornaliera di fetta/patrimonio x rendimento, per anno.
+
+## Correzione: la commissione per azione (scritta il 2026-12-29T21:40:00Z, DOPO aver visto i primi risultati)
+
+**Arriva dopo i primi risultati** (A, B, C, D, confronti, rimescolate e «senza una» gia' calcolati). E' dovuta perche' la sezione 2 punto 4 chiede i costi di `stock/README.md`, e il README (sezione «I dati», riga del
+26 dicembre) dice: «Chi usa le aste conta anche 0,0043 $ per azione per lato». Le serie della 13 e della 176 non la contavano e la tabella sopra non lo diceva. Errore rispetto alla regola scritta, non regola nuova.
+Segnalato dalla sessione principale. Nient'altro cambia (regole, versioni, motore). I risultati di prima sono in `risultati_senza_commissione/`.
+* 13 e 176: per ogni posizione si toglie 2 x 0,0043 / prezzo di chiusura non aggiustato del giorno d'entrata, col peso della posizione (13: 0,5/50; 176: 0,5/25). Prima si rifa' la serie senza commissione e deve coincidere col file.
+* Prezzo mancante: 13 barra grezza giornaliera del titolo, se manca l'asta di chiusura, se manca 5 $ (prudente: sotto il prezzo minimo dell'universo). 176 asta di chiusura; se dista oltre il 15% dal prezzo delle 15:45, il
+  piu' basso dei due; se manca, il prezzo delle 15:45. Quanti sono si scrive nei risultati.
+* Le altre dieci (SPY, QQQ, IEF, TLT, GLD, DBC, UUP): la commissione si aggiunge solo se lo scarto gia' nella serie non la copre (calcolo in `risultati/commissione_etf.csv`).
+* `varianti.csv`: le quattro righe di prima restano intatte; si aggiungono quattro righe di annotazione «senza la commissione per azione: superate», poi le quattro nuove.

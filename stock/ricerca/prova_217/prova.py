@@ -93,7 +93,7 @@ def registra(riga: dict) -> None:
 
 
 def base_riga(v: str) -> dict:
-    codice = hashlib.sha1(b"".join((QUI / f).read_bytes() for f in ("dati.py", "motore.py", "prova.py"))).hexdigest()[:10]
+    codice = hashlib.sha1(b"".join((QUI / f).read_bytes() for f in ("dati.py", "commissione.py", "motore.py", "prova.py"))).hexdigest()[:10]
     par = {**VERSIONI[v], "tetto_quota": M.TETTO_QUOTA, "leva": M.LEVA_MAX, "spesa": M.SPESA, "debito": M.DEBITO}
     return {"ora_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"), "prova": 217, "variante": v, "parametri": json.dumps(par),
             "impronta_parametri": hashlib.sha1(json.dumps(par, sort_keys=True).encode()).hexdigest()[:10], "scala_di_tempo": SCALA,
@@ -179,18 +179,29 @@ def principale(registrare: bool = True) -> dict:
     pd.DataFrame([{"versione": v, "decisione": d, "m_voluto": z["m_voluto"], "m": z["m"], **{n: z["q"][j] for j, n in enumerate(p["nomi"])}}
                   for v in VERSIONI for d, z in zip(dec_date, scelte[v])]).to_csv(RIS / "decisioni.csv", index=False)
 
-    # A senza ciascuna delle 12
-    senza = []
-    for j, nome in enumerate(p["nomi"]):
-        o = on["A"].copy()
-        o[:, j] = False
-        xa = esegui(p, usate, t0, o, True)[0]["x"]
-        xu = parti_uguali(p, usate, t0, True, togli=j)[0]["x"]
-        a, u, s = tre(xa, c), tre(xu, c), tre(spy, c)
-        senza.append({"senza": nome, **{f"A_{k}": z for k, z in a.items()}, **{f"uguali_{k}": z for k, z in u.items()},
-                      "A_batte_spy_annuo": a["annuo"] > s["annuo"], "A_condizione_1": a["annuo"] > s["annuo"] and a["discesa"] >= s["discesa"]})
-    senza = pd.DataFrame(senza)
-    senza.to_csv(RIS / "senza_una.csv", index=False)
+    # A e C senza ciascuna delle 12
+    senza = {}
+    for v in ("A", "C"):
+        righe_s = []
+        for j, nome in enumerate(p["nomi"]):
+            o = on[v].copy()
+            o[:, j] = False
+            xa = esegui(p, usate, t0, o, True)[0]["x"]
+            xu = parti_uguali(p, usate, t0, True, togli=j)[0]["x"]
+            a, u, s = tre(xa, c), tre(xu, c), tre(spy, c)
+            righe_s.append({"senza": nome, **{f"{v}_{k}": z for k, z in a.items()}, **{f"uguali_{k}": z for k, z in u.items()},
+                            f"{v}_batte_spy_annuo": a["annuo"] > s["annuo"], f"{v}_condizione_1": a["annuo"] > s["annuo"] and a["discesa"] >= s["discesa"]})
+        senza[v] = pd.DataFrame(righe_s)
+        senza[v].to_csv(RIS / ("senza_una.csv" if v == "A" else "senza_una_C.csv"), index=False)
+
+    # accanto (informazione): la 13 e la 176 da sole, prima e dopo la commissione per azione
+    sole = []
+    for k, (f, col) in (("13", dati.SERIE_ORIGINE_13), ("176", dati.SERIE_ORIGINE_176)):
+        for quando, serie in (("prima", dati.leggi(dati.RIC / f, col)), ("dopo", dati.leggi(dati.USCITA / f"serie_{k}.csv", col))):
+            y = serie[serie.index >= idx[0]]
+            y = y.reindex(idx[idx >= y.index[0]]).fillna(0.0)
+            sole.append({"strategia": k, "commissione": quando, "dal": str(y.index[0].date()), "annuo": annuo(y), "discesa": discesa(y)})
+    pd.DataFrame(sole).to_csv(RIS / "sole_13_176.csv", index=False)
 
     corr = pd.DataFrame({n: pd.Series(p["R"][t0:, j], index=idx).where(np.arange(t0, len(p["cal"])) >= p["primo"][j]) for j, n in enumerate(p["nomi"])}).corr()
     corr.to_csv(RIS / "correlazione.csv")
@@ -202,6 +213,9 @@ def principale(registrare: bool = True) -> dict:
     (RIS / "risultati.json").write_text(json.dumps(out, indent=1, default=float), encoding="utf-8")
 
     if registrare:
+        for v in VERSIONI:
+            registra({**base_riga(v), "esito": "senza la commissione per azione: superate",
+                      "note": "annota la riga precedente di questa versione (rimasta intatta): mancava 0,0043 $ per azione per lato su 13 e 176"})
         for v, r in ris.items():
             cond = ",".join("si" if r[k] else "no" for k in ("c1", "c2", "c3a", "c3b", "c4"))
             passa = out["A_passa"] if v == "A" else all(r[k] for k in ("c1", "c2", "c3a", "c3b", "c4"))
@@ -210,7 +224,7 @@ def principale(registrare: bool = True) -> dict:
                       "annuo_composto": round(r["annuo"], 5), "discesa_max": round(r["discesa"], 5), "t_robusto": round(r["t_robusto"], 3),
                       "prob_battere_spy": round(r["p3a"], 4), "prob_differenza": round(r["p3b"], 4), "anni_in_perdita": " ".join(map(str, r["anni_in_perdita"])),
                       "esame_intero": r["esame"], "condizioni_1_2_3a_3b_4": cond, "esito": esito,
-                      "note": f"rimescolate con 1-3 vere: {tutte}/100" if v == "A" else ""})
+                      "note": "con 0,0043 $ per azione per lato su 13 e 176" + (f"; rimescolate con 1-3 vere: {tutte}/100" if v == "A" else "")})
     return out
 
 

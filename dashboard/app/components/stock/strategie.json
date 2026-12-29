@@ -10903,10 +10903,15 @@
   },
   {
    "numero": 217,
-   "nome": "Usare insieme le 12 strategie del paper, decidendo ogni mese quali tenere accese",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "nome": "Usare insieme le 12 strategie del paper, accendendo ogni mese quelle andate bene nell'ultimo anno",
+   "esito": "no",
+   "perche": "E (14,2% contro 14,6% l'anno; la discesa è molto più piccola, ma tenerle sempre tutte fa lo stesso)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
