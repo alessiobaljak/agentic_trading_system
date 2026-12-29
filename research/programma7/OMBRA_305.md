@@ -1,5 +1,7 @@
 # L'ombra della prova 305: ordini d'acquisto in attesa, in avanti dal 28 dicembre 2026
 
+**Chiusa il 29 dicembre 2026**: sul 2025-2026 OA-B non passa e OA-C ha il conto sotto zero il 10 ottobre 2025; il proprietario le ha tolte dal paper («se ordini sotto non hanno passato toglile»). L'ombra non si aggiorna più: nessun acquisto misurato.
+
 Scritte dalla sessione principale il 27 dicembre 2026, **prima del primo giorno misurato**. OA-B (8 scarti, 4 ore) e OA-C (5 scarti, 24 ore) hanno passato l'esame e la revisione (`RISULTATI_TRECENTOCINQUESIMA.md`, `audits/reports/2026-12-27-PROVA_305.md`). Il periodo
 chiuso (2025-2026) è già stato visto dalle idee parenti e **non si apre**: l'unica conferma è in avanti.
 

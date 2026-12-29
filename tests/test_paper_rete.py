@@ -378,10 +378,11 @@ def test_solo_letture_pubbliche_e_spento_non_fa_niente(tmp_path):
         assert c.borsa.chiave == ""
 
 
-def test_il_bot_la_fa_girare_con_le_monete_di_f5_e_g1():
+def test_il_codice_resta_nel_bot_ma_i_due_conti_sono_spenti():
+    """Tolte dal paper il 29 dicembre 2026 (il proprietario: «se ordini sotto non hanno passato toglile»): senza interruttore non fanno niente."""
     t = (pr.RADICE / "bot" / "main.py").read_text(encoding="utf-8")
     assert "self.reti = crea_reti(self.fb, mercato_vero)" in t and "crea_conti_paper(self.fb, mercato_vero)" in t and "self.reti.tick(time.time(), self.paper_f5, self.paper_g1, self.paper_f5tl)" in t
-    assert (pr.RADICE / "ops" / "paper_rete_acceso").is_file()
+    assert not (pr.RADICE / "ops" / "paper_rete_acceso").exists()
 
 
 def test_il_file_del_conto_rotto_e_un_errore_non_un_conto_nuovo(tmp_path, capsys):
