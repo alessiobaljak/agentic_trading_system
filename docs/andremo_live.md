@@ -1752,3 +1752,4 @@ risalgono.
 * 28 dicembre, 16:17: giro a posto (76 articoli da 21 fonti su 25), nessun allarme, test verdi. Conti paper sul mercato vero alle 16:10: da −0,1% (F5) a +1,9% (G1 con la tendenza); demo 1 1.038,94, demo 2 970,07.
 * 28 dicembre, 20:17: giro a posto (47 articoli nuovi da 20 fonti su 25), nessun allarme. Scout: idee 335 e 336, parte la prova 308 (vendere sulle fiammate delle monete appena quotate).
 * 28 dicembre, sera: **prova 308 no**. Cosa abbiamo capito: sulle monete appena quotate vendere durante la fiammata è meglio che a un'ora qualunque (quasi due punti a operazione), ma una fiammata su quattro o cinque continua per un altro 30% e pareggia i conti. Insieme alla 305 e alla 306: comprare nel crollo paga, nella fiammata non pagano né chi compra né chi vende.
+* 29 dicembre, 00:17: giro a posto (33 articoli da 21 fonti su 25; raccolta più lenta del solito, circa sei minuti), nessun allarme.
