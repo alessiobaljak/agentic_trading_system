@@ -66,3 +66,18 @@ Ordine spostato senza ritardo né rifiuti; candele a 1 minuto senza il libro (no
 
 ## Cosa si consegna
 `trecentoundicesima.py`, `RISULTATI_TRECENTOUNDICESIMA.md` (per variante e anno: netto, lordo, spese, funding, t, probabilità, entrate, uscite per tipo, perdite peggiori, controlli), tre varianti in `research/trials/`.
+
+## Chiuso prima del calcolo (29 dicembre 2026, dopo `verifica_trecentoundicesima.md`; solo conteggi visti, nessun rendimento)
+1. **Dati**: i minuti si leggono dall'archivio pubblico in memoria, un file alla volta, su tutto l'universo (niente condizione necessaria), con l'impronta di controllo verificata per ogni file; dove il mensile salta un giorno si usa il giornaliero. Codice di scarico della prova. Si salvano in `research/data/p311/` solo i minuti da 60 prima a 62 dopo ogni entrata (varianti e controlli), così il revisore può rifare i conti.
+2. **Quota**: 2% del valore del conto alle 00:00 UTC del giorno d'entrata, con le posizioni aperte all'ultima chiusura; uguale per tutte le entrate del giorno.
+3. **Lordo massimo**: l'entrata che porterebbe oltre 100 posizioni insieme non si fa (e si conta); nello stesso minuto passa prima chi sta più in alto nella classifica del volume del giorno.
+4. **Posizione del giorno prima ancora aperta**: nessun ordine su quella moneta finché è aperta, poi dal minuto dopo l'uscita. Il giorno di un'entrata è quello del minuto in cui si riempie.
+5. **Obiettivo già superato all'apertura del minuto** (l'ordine spostato finirebbe a mercato): eseguito al livello dell'obiettivo, mai all'apertura migliore, con le spese **a mercato** (0,05% più scarto). Se ne riporta il numero.
+6. **Uscita a tempo**: apertura del minuto t+61, con t il minuto d'entrata; stop da t a t+60, obiettivo da t+1 a t+60. Minuti mancanti: la prima apertura disponibile da t+61; se non ce ne sono, l'ultima chiusura con scambi. Sempre spese a mercato.
+7. **Indice mancante o fermo con la posizione aperta**: l'obiettivo resta all'ultimo livello valido.
+8. **Indice fermo**: le 15 chiusure fino al minuto prima tutte uguali.
+9. **Funding mancante** (866 moneta-giorni): dai file del funding dell'archivio pubblico di Binance (l'interfaccia diretta non risponde da qui); se mancano anche lì, zero, e si riporta quante posizioni ne sono toccate e il loro netto. Paga o riceve chi è entrato prima del regolamento ed esce nel minuto del regolamento o dopo.
+10. **Controllo lontano**: stesse condizioni di ammissione della variante (indice presente e non fermo, mediana disponibile); cambiano solo il livello dell'ordine e l'obiettivo.
+11. **Conto ai prezzi peggiori**: minimo del minuto per gli acquisti, massimo per le vendite; chi esce in quel minuto, al suo prezzo d'uscita. Serie giornaliera alla chiusura delle 23:59. Un conto per ogni variante e per ogni controllo.
+12. **Universo**: media del volume sui 30 giorni tutti presenti nella colonna del pannello (una moneta rinata riparte da zero); `USTCUSDT` resta. Le monete con lo scarto mediano oltre il 20% (79 moneta-giorni) non si tolgono, ma il loro contributo al netto si riporta a parte.
+13. **Concentrazione**: in A quasi metà delle entrate cade in ore con più di 20 monete. Non cambia le regole; il netto con e senza queste ore è già nel controllo 3 e va riportato anno per anno.
