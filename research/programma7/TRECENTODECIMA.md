@@ -69,3 +69,4 @@ entrate, peggiore discesa, colonna severa), registrazione delle tre varianti in 
 8. Dell'esame si stampano e si salvano solo le voci della prova 310.
 * **Conteggi fissati** (2021 / 2022 / 2023 / 2024): A 2.972 / 2.695 / 2.955 / 2.959; B 1.598 / 1.228 / 1.517 / 1.499; C 171 / 135 / 162 / 171. Correggono quelli dello scout per il 2022 (2.691 e 1.226, non riprodotti).
 * **Cancello**: conteggi identici a questi; ogni anno almeno 2.000 acquisti in A, 900 in B, 100 in C; Bitcoin ed Ether senza buchi; niente oltre il 2024.
+* **Correzione dei conteggi (29 dicembre 2026, prima di ogni rendimento)**: il cancello si è fermato perché i conteggi fissati erano stati fatti senza la tolleranza della regola 3. Vale la regola 3. Conteggi: A 2.972 / 2.695 / **2.958** / **2.960**; B 1.598 / 1.228 / **1.518** / 1.499; C identica. Il primo giro (nessun numero calcolato) resta scritto nel registro delle varianti come «non eseguita».
