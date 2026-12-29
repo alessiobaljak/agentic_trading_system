@@ -1,19 +1,19 @@
 {
- "dati_fino_a": "BTCUSDT-1m-2026-12-26.zip",
+ "dati_fino_a": "BTCUSDT-1m-2026-12-27.zip",
  "procedure": {
   "N-001": {
-   "trade": 319,
+   "trade": 323,
    "netto": {
-    "n": 319,
-    "giorni": 66,
-    "media": -0.012529233722740717,
-    "basso": -0.02761079777504964,
-    "alto": 0.004944825687195009,
-    "p": 0.922107789221078
+    "n": 323,
+    "giorni": 67,
+    "media": -0.012549706321962485,
+    "basso": -0.027426660600632154,
+    "alto": 0.004673437422760165,
+    "p": 0.9278072192780722
    },
-   "netto_doppio": -0.014320456293273633,
-   "caso_netto": -0.006692576405499892,
-   "senza_migliore": -0.01610003287666115,
+   "netto_doppio": -0.01434103759131233,
+   "caso_netto": -0.005663315769077047,
+   "senza_migliore": -0.016075681933591143,
    "per_moneta": {
     "1000BONKUSDT": {
      "trade": 1,
@@ -84,8 +84,8 @@
      "netto": -0.02135849408319081
     },
     "COTIUSDT": {
-     "trade": 1,
-     "netto": -0.04634390262725771
+     "trade": 2,
+     "netto": -0.03365935073153678
     },
     "CRVUSDT": {
      "trade": 2,
@@ -272,8 +272,8 @@
      "netto": 0.001994728532517206
     },
     "STEEMUSDT": {
-     "trade": 8,
-     "netto": -0.02276277913545788
+     "trade": 9,
+     "netto": -0.02201485912609961
     },
     "STRKUSDT": {
      "trade": 8,
@@ -292,8 +292,12 @@
      "netto": -0.014689827047928589
     },
     "SYNUSDT": {
-     "trade": 10,
-     "netto": -0.023572178282689413
+     "trade": 11,
+     "netto": -0.022504171949322915
+    },
+    "TAOUSDT": {
+     "trade": 1,
+     "netto": -0.007899177936886746
     },
     "TRUMPUSDT": {
      "trade": 8,
@@ -356,7 +360,7 @@
      "netto": -0.029840057224606562
     }
    },
-   "esito": "in corso (319 trade chiusi su 400; per passare prima serve p entro 0.0106)"
+   "esito": "in corso (323 trade chiusi su 400; per passare prima serve p entro 0.0109)"
   },
   "N-002": {
    "trade": 319,
@@ -369,7 +373,7 @@
     "p": 0.7905209479052094
    },
    "netto_doppio": -0.006230224744855225,
-   "caso_netto": -0.0014880059335790007,
+   "caso_netto": -0.0018119115759826212,
    "senza_migliore": -0.007346496306011,
    "per_moneta": {
     "1000BONKUSDT": {
@@ -752,18 +756,18 @@
    "esito": "in corso (319 trade chiusi su 400; per passare prima serve p entro 0.0106)"
   },
   "N-003": {
-   "trade": 218,
+   "trade": 219,
    "netto": {
-    "n": 218,
-    "giorni": 48,
-    "media": 0.0023542392621828247,
-    "basso": -0.03592838798379739,
-    "alto": 0.03235414936222626,
-    "p": 0.49295070492950704
+    "n": 219,
+    "giorni": 49,
+    "media": 0.0017412618556015835,
+    "basso": -0.03672177283579616,
+    "alto": 0.031673232996149804,
+    "p": 0.5026497350264973
    },
-   "netto_doppio": -0.0012704307234896706,
-   "caso_netto": 0.008782692118216355,
-   "senza_migliore": -0.019095518951777603,
+   "netto_doppio": -0.001880035945036838,
+   "caso_netto": 0.008672218341313905,
+   "senza_migliore": -0.019774990601339842,
    "per_moneta": {
     "1000BONKUSDT": {
      "trade": 3,
@@ -894,8 +898,8 @@
      "netto": -0.04120635695776968
     },
     "GALAUSDT": {
-     "trade": 3,
-     "netto": -0.015675825220144306
+     "trade": 4,
+     "netto": -0.04472882210988542
     },
     "GRASSUSDT": {
      "trade": 1,
@@ -1134,7 +1138,7 @@
      "netto": 0.03908156803082467
     }
    },
-   "esito": "in corso (218 trade chiusi su 400; per passare prima serve p entro 0.0050)"
+   "esito": "in corso (219 trade chiusi su 400; per passare prima serve p entro 0.0050)"
   }
  }
 }
