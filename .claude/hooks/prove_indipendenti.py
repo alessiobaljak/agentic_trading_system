@@ -8,8 +8,12 @@ from __future__ import annotations
 import json
 import re
 import sys
+from pathlib import Path
 
+RADICE = Path(__file__).resolve().parents[2]
 CHI = {"strategy-scout"}
+PRIMA_PULITA = 309      # le regole scritte dalla 309 in poi non citano risultati (tests/test_prove_indipendenti.py); quelle di prima sì
+_DOCUMENTI = ("research/programma5", "research/programma6", "research/programma7")
 _VIETATI = [
     r"RISULTATI_", r"risultati_", r"vault_", r"aperture\.json", r"\baudits\b", r"\bgate2\b", r"\ballocazione\b", r"research/trials", r"REGISTRO\.md", r"research/INDEX",
     r"--(prova|riepilogo|cerca)\b", r"storico_mesi", r"MISURA", r"andremo_live", r"leve_di_profitto", r"state\.md", r"SESSION_STATE", r"CONFRONTO", r"ops/results",
@@ -27,6 +31,23 @@ def _larga(comando: str) -> bool:
                if _LARGHE.search(p.split("|")[0]))
 
 
+def _documento_vecchio(testo: str) -> bool:
+    """Un documento dei programmi 5, 6 e 7 che non è un file di regole dalla prova 309 in poi. Il 29 dicembre 2026 lo scout aveva aperto le regole
+    della 305, che riportano i numeri delle prove parenti: le regole vecchie sono piene di risultati."""
+    if re.search(r"programma[567]/[\w./-]*[*?\[{]", testo):
+        return True
+    for nome in re.findall(r"[\w*?\[\]{}-]+\.md\b", testo):
+        if re.search(r"[*?\[{]", nome):
+            return True
+        for cartella in _DOCUMENTI:
+            f = RADICE / cartella / nome
+            if f.is_file():
+                n = re.match(r"# Prova (\d+)", f.read_text(encoding="utf-8", errors="replace"))
+                if not n or int(n[1]) < PRIMA_PULITA:
+                    return True
+    return False
+
+
 def motivo(dati: dict) -> str:
     if str(dati.get("agent_type") or "") not in CHI:
         return ""
@@ -38,7 +59,7 @@ def motivo(dati: dict) -> str:
         larga = strumento == "Grep" and not re.search(r"\.(py|json|md|html|txt|csv)$", str(x.get("path") or ""))
     else:
         return ""
-    if larga or any(re.search(p, t) for p in _VIETATI for t in testi):
+    if larga or any(re.search(p, t) for p in _VIETATI for t in testi) or any(_documento_vecchio(t) for t in testi):
         return ("chi scrive un'idea nuova non vede i risultati delle altre strategie (regola di pietra, research/VAULT.md). Per i doppioni usa "
                 "`python3 -m research.src.registro --doppioni <parola>`; non cercare un'altra strada")
     return ""
