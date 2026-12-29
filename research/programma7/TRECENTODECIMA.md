@@ -57,3 +57,15 @@ due insieme almeno 0,5. Solo allora il paper.
 ## Cosa si consegna
 `trecentodecima.py`, `RISULTATI_TRECENTODECIMA.md` (per variante e per anno: netto, lordo, spese, funding, t, probabilità, numero di
 entrate, peggiore discesa, colonna severa), registrazione delle tre varianti in `research/trials/`.
+
+## Chiuso prima del calcolo (29 dicembre 2026; verifica in `verifica_trecentodecima.md`, nessun rendimento guardato)
+1. I 30 giorni sono giorni con volume sopra zero. Escursione di ieri zero o mancante: nessun ordine.
+2. Buchi del pannello (26-28 febbraio e 1-2 aprile 2022, 48-49 monete; backlog P60 e P65): si calcola con il pannello com'è e si dichiara.
+3. Comprato se `massimo ≥ soglia × (1 − 1e-9)`. Moneta scelta senza candela del giorno: posto fermo, nessuna sostituta.
+4. Il 31 dicembre 2024 si esce alla chiusura di quel giorno: niente prezzi del periodo chiuso.
+5. Esame sulle settimane composte dal 4 gennaio 2021 al 29 dicembre 2024 (208); la settimana del 30 dicembre 2024 resta fuori. I risultati anno per anno sono sull'anno intero.
+6. Funding: resta tutto quello del giorno. Colonna severa: solo il funding che si paga (`max(somma del giorno, 0)`) e scarto d'entrata 0,10% al posto di 0,01% o 0,02%. **Se una variante passa l'esame ma è negativa nella colonna severa, si dice subito**: il funding incassato prima dell'entrata non è guadagno vero.
+7. Spese sul nozionale vero, peso fisso 1/20 (C: 1/2), conto composto ogni giorno, uscita e nuova entrata lo stesso giorno con spese piene, volume medio = media aritmetica, la media delle 5 chiusure di B e C comprende quella di t−1.
+8. Dell'esame si stampano e si salvano solo le voci della prova 310.
+* **Conteggi fissati** (2021 / 2022 / 2023 / 2024): A 2.972 / 2.695 / 2.955 / 2.959; B 1.598 / 1.228 / 1.517 / 1.499; C 171 / 135 / 162 / 171. Correggono quelli dello scout per il 2022 (2.691 e 1.226, non riprodotti).
+* **Cancello**: conteggi identici a questi; ogni anno almeno 2.000 acquisti in A, 900 in B, 100 in C; Bitcoin ed Ether senza buchi; niente oltre il 2024.
