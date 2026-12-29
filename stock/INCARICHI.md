@@ -25,7 +25,7 @@ sessione principale quei risultati li ha visti: per questo gli incarichi sono sc
 > Esegui la prova **[NNN]**: regole salvate in `stock/ricerca/prova_[NNN]/REGOLE.md`. Le ambiguità si chiudono prima di ogni rendimento, con la lettura più ovvia, in `AMBIGUITA.md` con l'ora; fermati se una
 > scelta cambierebbe la domanda, se un controllo dei dati fallisce o **se le regole citano risultati di altre prove o del 2025-2026**.
 > Leggi `stock/README.md` e il codice che le regole nominano. **Regola di pietra**: delle altre prove riusi il codice, mai i risultati: non aprire i loro `RISULTATI`, le revisioni, lo stato, le leve.
-> Solo dati fino al 31/12/2024. Scrivi solo in `stock/ricerca/prova_[NNN]/` e, per i dati, in `stock/ricerca/dati/p[NNN]/` (al massimo [MB] MB). Solo le versioni scritte, tutte registrate in `varianti.csv`.
+> Solo dati fino al 31/12/2024. Scrivi solo in `stock/ricerca/prova_[NNN]/` e, per i dati, in `stock/ricerca/dati/p[NNN]/` (al massimo [MB] MB, i file di passaggio si cancellano). Solo le versioni scritte, tutte registrate in `varianti.csv`.
 > Vincoli: percorsi assoluti; SEC al massimo 2 richieste al secondo con lo User-Agent generico del codice; nessun ordine, nessuna scrittura verso Alpaca, nessuna credenziale letta o stampata, nessun salvataggio in
 > git, nessuna lettura della storia di git; script brevi, al massimo 20 righe a schermo.
 > Rapporto: al massimo 25 righe, con ogni condizione della lettura e il suo numero, la tabella delle versioni contro lo SPY, i problemi Bloccanti e Alti testuali e cosa non è verificato.
