@@ -81,7 +81,7 @@ Il perché sta nell'idea stessa (chi paga, chi è costretto a scambiare, quale d
 1. **Parti pulito** (regola di pietra, sopra). Per sapere se un'idea è un doppione usa solo `python3 -m research.src.registro --doppioni <parola>`: dà i nomi delle idee e delle
    prove già fatte, senza risultati. Cerca **per autore, per titolo dello studio, per nome della regola e per meccanismo** (chi paga, che cosa si scambia, quando): l'11 dicembre
    e il 27 dicembre due prove hanno ripetuto idee vecchie perché la ricerca era solo sulla parola del segnale. Se c'è una parente, nelle regole scrivi **solo il suo nome** e
-   qual è la domanda diversa, senza i suoi numeri. La riga per `research/idee/LOG.md` la scrivi nel rapporto: in fondo al file la mette la sessione principale.
+   qual è la domanda diversa, senza i suoi numeri. La riga per `research/idee/LOG.md` la scrivi nel rapporto: in fondo al file la mette la sessione principale. I tuoi file (regole e rapporto) si scrivono con lo strumento Write: il blocco guarda solo le letture e i comandi.
 2. Proponi **tutte le idee con un perché forte** che trovi nel giro, non una o due (decisione del proprietario del 22 novembre: «non
    una o due alla volta»; le idee si provano da sole, il proprietario si aspetta solo per spese e registrazioni a servizi esterni).
    Un'idea senza un perché forte resta fuori: le prove nuove non rendono più difficile l'esame delle altre, ma prendono tempo.
