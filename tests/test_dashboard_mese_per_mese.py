@@ -8,7 +8,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 RADICE = Path(__file__).resolve().parents[1]
-SOLO_SVILUPPO = {"paper_come_demo/oab", "paper_come_demo/oac"}
+SOLO_SVILUPPO: set = set()                     # strategie con il 2025-2026 ancora chiuso: nel paper nessuna (29 dicembre 2026)
 STORICO = json.loads((RADICE / "dashboard" / "app" / "data" / "storico_mesi.json").read_text(encoding="utf-8"))
 
 

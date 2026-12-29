@@ -137,12 +137,12 @@ const DI_PARTENZA: DefStrategia[] = [
   },
   {
     ramo: 'paper_come_demo/oab', pagina: 'ordinisotto4', breve: 'Ordini sotto 4 ore', nome: 'Ordini sotto il prezzo, 4 ore', tipo: 'demo', finto: true, rete: true,
-    base: 'capitale_iniziale', colore: 'var(--serie-16)', primoGiornoDallaBase: true, unita: 'USDT', senzaPassato: true,
+    base: 'capitale_iniziale', colore: 'var(--serie-16)', primoGiornoDallaBase: true, unita: 'USDT',
     descrizione: 'Tiene ordini d\'acquisto molto sotto il prezzo su 100 monete: compra solo nei crolli improvvisi, da chi vende per forza, e rivende dopo 4 ore. Sta quasi sempre ferma.',
   },
   {
     ramo: 'paper_come_demo/oac', pagina: 'ordinisotto24', breve: 'Ordini sotto 24 ore', nome: 'Ordini sotto il prezzo, 24 ore', tipo: 'demo', finto: true, rete: true,
-    base: 'capitale_iniziale', colore: 'var(--serie-17)', primoGiornoDallaBase: true, unita: 'USDT', senzaPassato: true,
+    base: 'capitale_iniziale', colore: 'var(--serie-17)', primoGiornoDallaBase: true, unita: 'USDT',
     descrizione: 'Come quella da 4 ore, ma con ordini un po\' meno lontani dal prezzo (compra più spesso) e rivende dopo 24 ore.',
   },
   {
