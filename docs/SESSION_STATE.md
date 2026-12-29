@@ -3,6 +3,11 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## 29 dicembre 2026, 07:25 UTC: la regola di pietra, e due strategie da togliere
+* **Aspetta il proprietario** (una risposta): togliere dal paper i due conti con gli ordini sotto il prezzo (backlog P70: −3,1% e conto sotto zero il 10 ottobre 2025). Con il sì: via `ops/paper_rete_acceso`, niente riavvio; aggiornare `tests/test_strategie_restano_accese.py`, `test_paper_rete.py`, `test_paper_dopo_il_periodo_chiuso.py` e la dashboard (restano visibili come spente, con lo storico).
+* **Decisioni di oggi**: un conto solo per strategia in dashboard con lo storico di sempre; ogni strategia nuova è indipendente e l'ordine non si salta (2021-2024 → 2025-2026 → paper); l'esame non conta più le altre prove. Testi in `CLAUDE.md`, `research/VAULT.md`, `ASTICELLA.md` sezione 8.
+* F5 con la tendenza solo sulle comprate (prova 302) ha passato il 2025-2026 e resta.
+
 ## 28 dicembre 2026, 07:20 UTC: il primo lunedì di confronto
 * **Fatto, con il sì del proprietario («Riavvia il bot ed accendi»), riavvio alle 08:07 UTC** (`ops/results/0895`-`0897`): dieci strategie nel paper sui dati del mercato vero (`/paper_mercato/<nome>`, 0 ordini rifiutati, nessuna moneta mancante), i due conti con gli ordini sotto il prezzo, F5 con la tendenza solo sulle comprate, e due gemelli sui dati del demo (G1, F5 con la tendenza e il tetto al 50%) per la fedeltà (P67). **Un riavvio nuovo vuole un ok nuovo.** Il confronto giusto parte da qui: le dieci sono partite insieme la mattina del 28 dicembre.
 * Settimana 21-27 dicembre: F5 −5,0%, F5 con la tendenza e il tetto al 50% −5,0%, G1 −3,6%; demo 1 −2,3%, demo 2 −3,5% (`research/miglioramenti/confronto/CONFRONTO.md`). Riconciliazione `gate2/reports/2026-12-28.md`, allocazione `allocazione/reports/2026-12-28.md`: F5 resta in testa, nessuna azione.

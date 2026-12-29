@@ -1,16 +1,24 @@
 {
  "controllo": {
   "settimane_comuni": 99,
-  "differenza_massima_B": 5.607828931483705e-06,
-  "differenza_massima_F5": 9.636888820545308e-06
+  "differenza_massima_B": 0.0006716288164964248,
+  "differenza_massima_F5": 0.0003697212578286733
  },
  "scarico": {
-  "monete": 381,
-  "coppie_moneta_giorno": 71400,
-  "da_scaricare": 0,
-  "scaricati": 0,
+  "monete": 386,
+  "coppie_moneta_giorno": 72100,
+  "da_scaricare": 645,
+  "scaricati": 645,
   "404": 0
  },
- "ultima_finita": 20801,
- "conta": null
+ "ultima_finita": 20808,
+ "conta": {
+  "settimane": 1,
+  "composto_B": -0.03179657728785301,
+  "discesa_B": 0.0,
+  "composto_F5": -0.026629823715494383,
+  "discesa_F5": 0.0,
+  "differenza_cumulata": -0.005166753572358598,
+  "composto_B_meno_F5": -0.005166753572358629
+ }
 }

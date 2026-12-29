@@ -4,7 +4,7 @@ Contano le settimane finite dal 28 dicembre 2026. Fra parentesi il guadagno dell
 
 | lunedì | settimana | Bitcoin | F5 | tendenza solo sulle comprate | tendenza sui due lati (tetto 50%) |
 |---|---|---|---|---|---|
-| 2026-12-21 | solo informazione, 6 giorni | +6.3% | -3.93% (-4.8% / +1.0%) | -4.93% (-5.8% / +1.0%) | -5.98% (-5.8% / -0.0%) |
+| 2026-12-21 | solo informazione, 7 giorni | +6.1% | -4.59% (-6.9% / +2.4%) | -4.60% (-6.9% / +2.4%) | -5.60% (-6.9% / +1.4%) |
 
 Dal 28 dicembre, 0 settimane finite: F5 +0.00%, tendenza solo sulle comprate +0.00%, tendenza sui due lati (tetto 50%) +0.00%.
 Quanto dicono: poche settimane non separano le tre (revisione della 302: fra uno e due lati servirebbero migliaia di settimane).
