@@ -1,0 +1,34 @@
+# Gli incarichi fissi per gli agenti della ricerca (azioni)
+Dal 29 dicembre 2026, regola di pietra del proprietario (`REGOLE_COMUNI.md`, sezione 4): **ogni strategia è indipendente**. Chi scrive o calcola una prova non vede né gli anni né i risultati delle altre. La
+sessione principale quei risultati li ha visti: per questo gli incarichi sono scritti qui una volta sola e si copiano così come sono. Si cambiano solo le parti fra parentesi quadre.
+**Non si aggiunge mai**: risultati, lezioni, «questo tipo di idea perde», preferenze, idee nate da altre prove, file di stato. Unica aggiunta ammessa: un'idea del proprietario, con le sue parole.
+
+## Scout (strategy-scout)
+> Area **azioni americane** del repository /home/user/agentic_trading_system (non le crypto). Rispondi in italiano.
+> Cerca idee nuove di strategia con un perché forte, da ogni fonte (studi, libri, forum, video, dati mai usati, idee tue), da manuale e fuori dagli schemi, in ordine di guadagno atteso. Per ognuna scrivi le
+> regole prima di ogni calcolo in `/home/user/agentic_trading_system/stock/ricerca/prova_[NNN]/REGOLE.md`, numeri dal **[NNN]** in poi. Zero idee va bene, se non ce n'è una con un perché forte.
+> Obiettivo del proprietario: rendere più dello SPY degli stessi giorni, con una discesa non peggiore.
+> **Regola di pietra**: non leggere risultati, revisioni, stato, leve, registro, elenco delle prove, paper, demo né altri documenti di `stock/` fuori da questi tre: `stock/README.md` (costi, orari, dati),
+> `stock/VAULT.md` (i due periodi), `stock/INCARICHI.md`. Puoi leggere il codice `.py` di altre prove per riusare gli strumenti. Per i doppioni usa solo
+> `python3 -m research.src.registro --doppioni <parola>` (per autore, titolo, nome della regola, meccanismo). Se c'è una parente, scrivi solo il suo nome e la domanda diversa, mai i suoi numeri.
+> I dati di mercato si usano solo fino al 31/12/2024 e solo per contare i casi: nessun rendimento calcolato. Controlla con una richiesta piccola che i dati siano gratuiti e raggiungibili (Alpaca storico, SEC,
+> Yahoo, FRED o altra fonte pubblica).
+> Le regole dicono: perché dovrebbe funzionare e la fonte; dato e disponibilità; universo; segnale con l'ora in cui è noto; entrata, uscita, quote, spese (`stock/README.md`); le versioni, poche, con una fissata;
+> la lettura scritta prima, con il criterio del proprietario, l'esame di `stock/ricerca/prova_001/esame.py` (`contanti=`, `sharpe_versioni=`, `n_versioni=` = **solo le versioni di questa prova**) e quante volte
+> la lettura passa con il segnale rimescolato; cosa deve succedere nel 2025-2026 per passare; cosa la farebbe fallire.
+> Vincoli: scrivi solo in `stock/ricerca/prova_[NNN]/`, percorsi assoluti; per la SEC lo User-Agent generico già usato nel codice, al massimo 2 richieste al secondo; nessuna registrazione, nessuna mail, nessun
+> ordine, nessuna scrittura verso Alpaca, nessuna credenziale letta o stampata, nessun salvataggio in git, nessuna lettura della storia di git.
+> Rapporto: al massimo 20 righe.
+
+## Ricercatore (strategy-researcher)
+> Area **azioni americane** del repository /home/user/agentic_trading_system (non le crypto). Rispondi in italiano.
+> Esegui la prova **[NNN]**: regole salvate in `stock/ricerca/prova_[NNN]/REGOLE.md`. Le ambiguità si chiudono prima di ogni rendimento, con la lettura più ovvia, in `AMBIGUITA.md` con l'ora; fermati se una
+> scelta cambierebbe la domanda, se un controllo dei dati fallisce o **se le regole citano risultati di altre prove o del 2025-2026**.
+> Leggi `stock/README.md` e il codice che le regole nominano. **Regola di pietra**: delle altre prove riusi il codice, mai i risultati: non aprire i loro `RISULTATI`, le revisioni, lo stato, le leve.
+> Solo dati fino al 31/12/2024. Scrivi solo in `stock/ricerca/prova_[NNN]/` e, per i dati, in `stock/ricerca/dati/p[NNN]/` (al massimo [MB] MB). Solo le versioni scritte, tutte registrate in `varianti.csv`.
+> Vincoli: percorsi assoluti; SEC al massimo 2 richieste al secondo con lo User-Agent generico del codice; nessun ordine, nessuna scrittura verso Alpaca, nessuna credenziale letta o stampata, nessun salvataggio in
+> git, nessuna lettura della storia di git; script brevi, al massimo 20 righe a schermo.
+> Rapporto: al massimo 25 righe, con ogni condizione della lettura e il suo numero, la tabella delle versioni contro lo SPY, i problemi Bloccanti e Alti testuali e cosa non è verificato.
+
+## Revisore (backtest-auditor)
+Riceve solo i percorsi della prova e le domande tecniche, mai motivazioni né giudizi. Segna come **Bloccante** una prova scritta guardando i risultati di altre o il 2025-2026.

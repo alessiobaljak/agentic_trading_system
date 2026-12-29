@@ -3,6 +3,10 @@
 Area «stock», sessione «trading stock», ripartita da zero l'11 dicembre 2026. Regole: `REGOLE_COMUNI.md` (valgono tutte), `AREE.md`
 (qui si scrive solo in `stock/`, `dashboard/app/components/stock/`, `ops/aree/stock/`). Niente del lavoro di prima dell'11 dicembre.
 
+**La regola di pietra** (il proprietario, 29 dicembre 2026; testo intero in `REGOLE_COMUNI.md`, sezione 4): **OGNI STRATEGIA È INDIPENDENTE**. Per le azioni: una strategia nuova si scrive e si prova senza vedere né
+gli anni né i risultati delle altre; vede prima il **2016-2024**; solo se passa vede il **2025-2026**, con lo stesso codice e il criterio scritto prima; solo se passa anche quello va nel **paper**. L'ordine non si
+salta. Gli incarichi agli agenti sono fissi: `INCARICHI.md`.
+
 ## I file dell'area
 | File | Cosa tiene |
 |---|---|
@@ -10,7 +14,8 @@ Area «stock», sessione «trading stock», ripartita da zero l'11 dicembre 2026
 | `da_fare_proprietario.md` | la lista corta di cosa serve dal proprietario, con cosa sblocca |
 | `leve_di_profitto.md` | le idee in ordine di guadagno atteso, ognuna con il numero e la fonte |
 | `REGISTRO.md` | tutte le prove, numerate da 1; non si tronca mai |
-| `VAULT.md` | la data del periodo chiuso |
+| `VAULT.md` | la data del periodo chiuso e la regola di pietra |
+| `INCARICHI.md` | gli incarichi fissi per scout, ricercatore e revisore, senza risultati di altre prove |
 | `ricerca/` | le regole e il codice delle prove |
 | `demo2/` | il secondo conto demo: il codice degli ordini, lo stato e il giornale |
 | `paper/` | le strategie seguite a tavolino, solo calcoli |
@@ -49,13 +54,14 @@ Area «stock», sessione «trading stock», ripartita da zero l'11 dicembre 2026
 | Vendere allo scoperto | prestito: 3% all'anno sulle azioni facili, le difficili si scartano | stima prudente della sessione [da ricontrollare su Alpaca] |
 | Dividendi | chi è comprato li incassa, chi è venduto li paga | regola di borsa |
 | Debito per comprare oltre il 100% (dal 20 dicembre 2026, per le prove nuove) | 6,75% l'anno, contato su 360 giorni | listino di Alpaca riportato dal revisore della prova 116 [da ricontrollare su Alpaca]; prima le prove usavano il 3% fisso, meno dei buoni del Tesoro nel 2023-2026 |
-| Margine dei corti (dal 19 dicembre 2026, per le prove nuove) | il conto non va mai sotto zero; ogni giorno si controlla il margine minimo (corti sotto 5 $: il più alto fra 2,50 $ a quota e il 100% del valore; da 5 $ in su: il più alto fra 5 $ a quota e il 30%; lunghi: 25%); sotto il minimo, chiusura forzata alla chiusura del giorno | regole di Alpaca riportate dal revisore della prova 109 [da ricontrollare su Alpaca]; senza, la 109 sembrava 0,89 e con la chiusura forzata fa 0,48 |
+| Margine dei corti (dal 19 dicembre 2026, per le prove nuove) | il conto non va mai sotto zero; ogni giorno si controlla il margine minimo (corti sotto 5 $: il più alto fra 2,50 $ a quota e il 100% del valore; da 5 $ in su: il più alto fra 5 $ a quota e il 30%; lunghi: 25%); sotto il minimo, chiusura forzata alla chiusura del giorno | regole di Alpaca riportate dal revisore della prova 109 [da ricontrollare su Alpaca] |
 | Debito con una gamba corta (dal 22 dicembre 2026, per le prove nuove) | il ricavato dei corti NON riduce il debito: il 6,75% si paga sui lunghi oltre il 100% del conto; accanto, solo come informazione (fuori dall'esame e dal criterio), la stessa variante con il debito compensato dal ricavato | sessione principale, prove 128 e 133 (vale circa 2-3 punti l'anno); lettura prudente [da ricontrollare su Alpaca: come conta gli interessi del margine con i corti aperti] |
 | Corti sulle società (prove a eventi) | si escludono i fondi quotati (a leva, inversi, chiusi), scritto nelle regole prima del calcolo; si tiene il segno di prestabilità del giorno, quando c'è | revisore della prova 109: un quarto degli eventi erano fondi; su Alpaca solo circa 1 candidato su 10 è prestabile |
 
 ## La probabilità di battere il confronto (dal 25 dicembre 2026, per le prove nuove)
 «Probabilità di battere lo SPY (o la versione base), con lo sconto, almeno 0,80» vuol dire **due numeri, tutti e due almeno 0,80**: lo Sharpe della strategia sopra quello del
-confronto, e la serie differenza con lo sconto per le versioni provate. È la lettura già usata nelle prove 184 e 70 bis; le regole nuove la scrivono per esteso.
+confronto, e la serie differenza con lo sconto per le versioni provate; le regole nuove la scrivono per esteso. **Dal 29 dicembre 2026** le versioni contate sono solo quelle della prova stessa, mai quelle di altre
+prove (`REGOLE_COMUNI.md`, sezione 4).
 
 ## I dati
 * **Alpaca, piano gratuito**: barre storiche delle azioni americane dal 2016 (tutte le borse, escluso l'ultimo quarto d'ora) e in tempo

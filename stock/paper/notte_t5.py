@@ -15,6 +15,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 import joblib
 import numpy as np, pandas as pd
+from stock.paper import ordine
 from stock.ricerca import aste, dati_comuni as dc, vault
 from stock.ricerca.scarica_opzioni import chiedi
 from stock.ricerca.scarica_aste import scegli
@@ -224,7 +225,7 @@ def main(adesso=None):
     if cal[-1].date() == adesso.date() and (adesso.hour, adesso.minute) < (10, 5): da_fare = [g for g in da_fare if g != cal[-2]]          # l'asta d'apertura di oggi non e' ancora nei dati gratuiti
     if not F_PAGINA.exists(): pagina(pd.DataFrame(columns=["linea", "chiusura"])).to_csv(F_PAGINA, index=False)
     if not da_fare: print("notte T5: nessuna notte nuova"); return
-    f = decidi(da_fare, adesso); r = righe(f); gr, dett = gratis(f); r = pd.concat([r, gr], ignore_index=True); dett.to_csv(F_GRATIS, mode="a", header=not F_GRATIS.exists(), index=False, float_format="%.6f")
+    f = decidi(da_fare, adesso); r = righe(f); gr, dett = gratis(f); r = pd.concat([r, gr], ignore_index=True); ordine.controlla(r.linea); dett.to_csv(F_GRATIS, mode="a", header=not F_GRATIS.exists(), index=False, float_format="%.6f")
     r.to_csv(F_NOTTI, mode="a", header=not F_NOTTI.exists(), index=False, float_format="%.8f"); f[["g", "linea", "sim", "lato", "previsione", "P1", "ch", "y"]].to_csv(F_TITOLI, mode="a", header=not F_TITOLI.exists(), index=False, float_format="%.6f")
     pagina(pd.read_csv(F_NOTTI)).to_csv(F_PAGINA, index=False); print(r.to_string())
 
