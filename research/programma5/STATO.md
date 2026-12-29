@@ -249,6 +249,8 @@ Regole: `REGOLE.md`. Aggiornato a ogni passo. **Strategie valide finora: 0** (se
   N-001 314, N-002 319, N-003 218 trade chiusi su 400.
   Aggiornamento del 28 dicembre: M-001c 707 (p 0,95), M-002 6.298 (p 0,41) e M-003 3.166 (p 0,98) non passano; seconda tornata in corso:
   N-001 319, N-002 319, N-003 218 trade chiusi su 400.
+  Aggiornamento del 29 dicembre: M-001c 707 (p 0,95), M-002 6.312 (p 0,42) e M-003 3.185 (p 0,98) non passano; seconda tornata in corso:
+  N-001 323, N-002 319, N-003 219 trade chiusi su 400.
 
 ## Fase 4 (REGOLE.md, sezione 10): il libro degli ordini
 
