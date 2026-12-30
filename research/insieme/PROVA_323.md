@@ -75,3 +75,20 @@ Difficile che qualcuna batta F5TL da sola sul guadagno: F5TL è la più alta e l
 
 ## Consegna del calcolo
 `research/insieme/prova_323.py`, `RISULTATI_323.md`, serie giornaliere in `research/insieme/risultati_323/`, `research/trials/trecentoventitreesima.csv`.
+
+## Chiuso prima del calcolo (30 dicembre 2026, prima di vedere qualunque rendimento insieme)
+* **Parità**: ogni strategia si rifà con il motore con cui è nata (F5 e varianti settimanali con il suo motore settimanale). Il metro dell'1% vale sul capitale finale. Se con lo stop orario non torna, si usa lo stop al minuto della prova 282 con i minuti già in memoria.
+* **Eventi**: «tornano» se almeno il 99% degli eventi finiti entro il 29 dicembre 2024 ha il rendimento rifatto entro 0,1 punti da quello del file e la somma torna entro l'1%. Stesso elenco di eventi (moneta e giorno) dei file, al massimo 20 insieme in ordine di entrata; quelli aperti a fine periodo si chiudono il 29 dicembre.
+* **Nelle parti uguali e nel controllo del caso** G1 neutra ed eventi sono le serie rifatte sui prezzi, non le stime.
+* **Eventi nel conto**: ogni operazione pesa −5% sulla moneta e +5% sul Bitcoin, sommati alle posizioni delle famiglie (spese e funding del motore); L = 10% per operazione aperta. L'uscita al +30% dentro la giornata è una correzione oraria. Il tetto del 50% si applica alla somma.
+* **Ordini sotto il minimo**: la posizione il cui valore (peso × 1.000 USDT) è sotto `valore_minimo` è zero.
+* **Discesa** dei criteri: a fine giornata (le parti uguali hanno solo quella); quella oraria si riporta.
+* **«Regge»** (criterio 4): con un'ora di ritardo (posizioni dall'01:00 alle 01:00) e, separatamente, con spese doppie, restano veri i criteri 1 e 2 e gli anni positivi.
+* **Criterio 3**: si tolgono da tutte e due le serie le 4 settimane di fila con la somma più grande di (logaritmo versione − logaritmo F5TL); il criterio 1 deve restare vero.
+* **Caso**: A, ogni evento tiene moneta e durata ma prende un giorno di entrata a caso fra quelli in cui la moneta ha prezzi per tutta la durata. B, ogni giorno e per lato si scelgono a caso tante monete quante ne tiene B fra quelle di A, e **si fanno pagare le stesse spese di B giorno per giorno** (così il caso non perde solo perché cambia di più). C, blocchi di 28 giorni del fattore rimescolati. Percentile = quota delle 200 con Sharpe più basso.
+* **C**: v30 = scarto tipo dei 30 rendimenti di A prima del giorno; v* = mediana delle v30 dei giorni prima (giorni fermi compresi).
+* **Colpo istantaneo**: comprate −30% e vendute −10%, poi comprate −10% e vendute −30%.
+* **Aggiunto dopo la parità, ancora prima di ogni rendimento insieme** (30 dicembre 2026):
+  * F5 con il tetto al 30% con le candele orarie di oggi finisce il 7,9% sotto la sua serie salvata; **senza i file orari arrivati dopo il 24 dicembre è identica** (scarto 0,000000001%). La differenza è nei dati (candele completate, backlog P60, come nella prova 302), non nelle posizioni: la parità si considera passata e il conto si calcola con le candele di oggi, le più complete. Le serie dei confronti restano quelle salvate.
+  * In questa macchina mancavano le candele orarie di 59 eventi su monete nuove: si sono rimesse con il caricatore della prova 32 (110 file mensili di Binance, fino a dicembre 2024), gli stessi dati di allora. Un evento che non si rifà conta come «non tornato».
+  * Quattro eventi non tornavano (LIT, CVX, SLP, MAVIA) perché il pannello giornaliero di questa macchina non ha quei giorni (né prezzi né funding): per le monete degli eventi, e solo per i giorni che mancano, prezzi dalle candele a 1 ora e funding dai file. La soglia del 99% non cambia.

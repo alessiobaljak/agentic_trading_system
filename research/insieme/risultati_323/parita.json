@@ -1,0 +1,102 @@
+{
+ "F5": {
+  "finale_rifatto": 28.274350228571336,
+  "finale_salvato": 28.29941069004786,
+  "scarto": 0.0008855471144258997,
+  "motore": "minuto",
+  "scarto_orario": 0.031426422547446764,
+  "regge": true
+ },
+ "F5T": {
+  "finale_rifatto": 88.93347564895141,
+  "finale_salvato": 89.6898042651596,
+  "scarto": 0.008432715651515599,
+  "motore": "orario",
+  "regge": true
+ },
+ "F5TC": {
+  "finale_rifatto": 79.20509879131954,
+  "finale_salvato": 86.00199298774623,
+  "scarto": 0.07903182194155811,
+  "motore": "minuto",
+  "scarto_orario": 0.09368184731017826,
+  "regge": true,
+  "scarto_con_i_file_di_oggi": 0.07903182194155811,
+  "scarto_senza_i_file_nuovi": 3.241851231905457e-14,
+  "file_tolti": 1126
+ },
+ "F5TB": {
+  "finale_rifatto": 88.15431516771743,
+  "finale_salvato": 88.2174860213216,
+  "scarto": 0.0007160808639333771,
+  "motore": "minuto",
+  "scarto_orario": 0.011628635625006822,
+  "regge": true
+ },
+ "F5TL": {
+  "finale_rifatto": 111.59961291842727,
+  "finale_salvato": 111.59961291843106,
+  "scarto": 3.397282455352979e-14,
+  "motore": "orario",
+  "regge": true
+ },
+ "G1": {
+  "finale_rifatto": 17.08901126193598,
+  "finale_salvato": 17.095966626453485,
+  "scarto": 0.0004068424248525604,
+  "motore": "orario",
+  "regge": true
+ },
+ "G1T": {
+  "finale_rifatto": 62.8629006907187,
+  "finale_salvato": 62.96849428362258,
+  "scarto": 0.001676927392106009,
+  "motore": "orario",
+  "regge": true
+ },
+ "G1TM": {
+  "finale_rifatto": 24.95422199133596,
+  "finale_salvato": 24.986666511998788,
+  "scarto": 0.0012984733536683946,
+  "motore": "orario",
+  "regge": true
+ },
+ "G11": {
+  "finale_rifatto": 31.342653987714034,
+  "finale_salvato": 31.34379417989494,
+  "scarto": 3.6376967458395804e-05,
+  "motore": "orario",
+  "regge": true
+ },
+ "G1N": {
+  "finale_rifatto": 19.40863317035127,
+  "finale_stima": 19.739653666757974,
+  "scarto": 0.016769316321093908,
+  "sharpe_rifatto": 2.03013113424817,
+  "sharpe_stima": 2.0411353934958947,
+  "regge": true,
+  "stima": true
+ },
+ "motore_di_questo_file_su_G1": {
+  "scarto": 0.0,
+  "regge": true
+ },
+ "eventi": {
+  "eventi": 328,
+  "confrontati": 310,
+  "senza_candele": 0,
+  "quota_entro_0,1_punti": 1.0,
+  "finiti_nel_periodo": 310,
+  "differenza_massima": 0.0009404100000000443,
+  "somma_mia": 18.434242472671368,
+  "somma_file": 18.43436663267137,
+  "scarto_somma": 6.735246318778643e-06,
+  "regge": true,
+  "composto_rifatto": 1.2695803214186374,
+  "composto_stima_spalmata": 1.16970904913802,
+  "sharpe_rifatto": 1.1398038153704302,
+  "sharpe_stima": 3.515114393675671,
+  "discesa_rifatta": -0.1916467092877362,
+  "discesa_stima": -0.1293593770600857
+ }
+}

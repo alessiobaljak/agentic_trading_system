@@ -1,0 +1,27 @@
+{
+ "F5TL": {
+  "finale_rifatto": 111.59961291842727,
+  "finale_salvato": 111.59961291843106,
+  "scarto": 3.397282455352979e-14,
+  "motore": "orario",
+  "regge": true
+ },
+ "F5T": {
+  "finale_rifatto": 88.93347564895141,
+  "finale_salvato": 89.6898042651596,
+  "scarto": 0.008432715651515599,
+  "motore": "orario",
+  "regge": true
+ },
+ "G1T": {
+  "finale_rifatto": 62.8629006907187,
+  "finale_salvato": 62.96849428362258,
+  "scarto": 0.001676927392106009,
+  "motore": "orario",
+  "regge": true
+ },
+ "minimo_zero": {
+  "scarto": 0.0,
+  "regge": true
+ }
+}
