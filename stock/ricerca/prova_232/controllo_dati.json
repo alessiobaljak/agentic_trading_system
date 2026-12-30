@@ -1,0 +1,17 @@
+{
+ "barre": 6056154,
+ "barre_fuori_calendario": 0,
+ "serie_doppie_tolte": 21,
+ "serie_per_giorno_min_max": [
+  2422,
+  2914
+ ],
+ "giorni_senza_barre": 0,
+ "serie_nell_universo": 1020,
+ "azioni_al_mese_min_max": [
+  500,
+  500
+ ],
+ "serie_da_asof_passato": 32,
+ "sospetti_rettifiche_non_in_elenco": 0
+}

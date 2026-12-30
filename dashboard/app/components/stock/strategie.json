@@ -11559,9 +11559,14 @@
   {
    "numero": 232,
    "nome": "Comprare le azioni che di solito vanno meglio in quel giorno della settimana",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (4,7% contro 14,7% l'anno: a caso si fa sempre meglio)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -11765,7 +11770,7 @@
    "numero": 237,
    "nome": "Le tartarughe: comprare sui massimi di 20 giorni, vendere sui minimi di 10",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

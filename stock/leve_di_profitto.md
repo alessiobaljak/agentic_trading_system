@@ -618,3 +618,4 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 225 (prima della decisione sui farmaci) **non passa il 2016-2024**: la salita di cui parlano i video non si vede. Numeri in `REGISTRO.md`.
 * **235 (protezione sul VIX comprata solo quando costa poco)**: la migliore idea nuova finora sul 2016-2024: 17,7% l'anno e −21,9% contro 14,6% e −33,7% dello SPY, un solo anno in perdita. Manca una probabilità su due (0,759 contro 0,80): non passa. Numeri in `REGISTRO.md`.
 * **236 (il rimbalzo del Nasdaq a leva 2)**: 21,7% l'anno e −26,0% contro 14,4% e −33,7% dello SPY nel 2016-2024, nessun anno in perdita; non passa per le due probabilità (0,73 e 0,77) ed è fragile ai costi. Numeri in `REGISTRO.md`.
+* 232 (stesso giorno della settimana) **non passa il 2017-2024**: scegliere a caso rende sempre di più. Numeri in `REGISTRO.md`.
