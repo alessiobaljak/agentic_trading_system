@@ -358,3 +358,4 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 * 30/12, prova 227 (acquisti obbligati dei fondi indice): **non passa**, 2,1% l'anno, 5 anni in perdita. Capito: gli aggiornamenti trimestrali del numero di azioni non spostano più i prezzi dell'S&P 500 in modo sfruttabile. In calcolo 225 e 229; scout richiamato dalla 230.
 * 30/12: lo scout ha scritto la 230 (azioni con gli stessi proprietari) e la 231 (fondi a volatilità fissa). In calcolo 225, 229, 231; in coda 230. Prossimo numero: 232.
 * 30/12, prova 231 (fondi a volatilità fissa): **non passa**, 12,8% l'anno contro 14,4% e discesa −43,0%. Capito: sapere quando questi fondi devono vendere non serve, a caso si fa meglio 84 volte su 100. In calcolo 225, 229, 230.
+* 30/12, giro delle 14:43: paper senza giorni nuovi (borsa ancora chiusa); tre prove in calcolo (225, 229, 230), quindi niente scout.
