@@ -1,6 +1,6 @@
 # Cosa serve dal proprietario (azioni), con cosa sblocca
 
-Lista corta, aggiornata dalla sessione «trading stock». L'ultima riga fatta si toglie.
+**Dal 30 dicembre 2026 la lista vera è `domande/azioni.json`**, che il proprietario vede in dashboard («Domande per te»): domande, passi da fare e risposte si aggiornano lì. Questa tabella resta solo per i numeri di riga citati nei documenti.
 
 | # | Cosa | Dove | Cosa sblocca |
 |---|---|---|---|

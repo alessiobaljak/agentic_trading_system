@@ -1,0 +1,16 @@
+{
+ "operazioni": 1041,
+ "errori": {
+  "segnale": 0,
+  "uscita": 0,
+  "lordo": 0,
+  "scelta": 0,
+  "posti": 0
+ },
+ "residuo_valore_finale_dollari": 5.093170329928398e-11,
+ "scarto_massimo_con_dati_troncati": {
+  "2018-02-06": 0.0,
+  "2020-03-12": 0.0,
+  "2022-06-15": 0.0
+ }
+}

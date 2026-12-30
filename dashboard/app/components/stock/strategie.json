@@ -12214,9 +12214,14 @@
   {
    "numero": 247,
    "nome": "Fusioni pagate in azioni: comprare la società presa e vendere chi la compra",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "A (13,0% contro 14,4% l'anno: 50 occasioni in nove anni, e il debito costa più di quello che rendono)",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -12512,9 +12517,14 @@
   {
    "numero": 254,
    "nome": "Comprare quello che il fondo delle azioni in corsa dovrà comprare",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D (14,7% contro 14,4% l'anno: tutto il vantaggio viene da un mese solo, novembre 2020)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -12551,8 +12561,100 @@
   {
    "numero": 255,
    "nome": "Vendere chi deve rinnovare molti debiti quando le banche stringono, con più dati dai bilanci",
+   "esito": "no",
+   "perche": "B (11,2% contro 14,6% l'anno e discesa peggiore: chi ha molti debiti in scadenza sale di più, non di meno)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 256,
+   "nome": "Il rimbalzo dopo una brutta chiusura, su 13 fondi invece del solo Nasdaq",
+   "esito": "no",
+   "perche": "B, E (5,2% contro 14,4% l'anno e discesa del 54%: sugli altri fondi il rimbalzo rende poco più delle spese)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 257,
+   "nome": "Vendere allo scoperto le società che stanno finendo i soldi in cassa",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

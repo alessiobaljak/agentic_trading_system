@@ -1,0 +1,22 @@
+# Il piano di miglioramento delle strategie nel paper delle azioni (aperto il 30 dicembre 2026)
+
+**Obiettivo**: più dello SPY degli stessi giorni con discesa non peggiore; al massimo un anno in perdita nel 2016-2024 oltre gli interessi; base 10.000 $. Ogni variante entra **accanto** all'originale; nessuna
+strategia si spegne. Si guarda solo fino al 31/12/2024. Guadagni e probabilità qui sotto sono **stime del miglioratore, non misure**.
+
+## Le voci, in ordine (guadagno se riesce × probabilità)
+| # | Strategia | Cosa si cambia e perché | Dato | Cosa la fa fallire | Stima | Stato |
+|---|---|---|---|---|---|---|
+| 1 | Il rimbalzo del Nasdaq (35) | La stessa regola su 13 fondi (indici e settori), due posti, leva 1,5: l'originale sta quasi sempre in contanti e rende meno dello SPY con una discesa molto più piccola, quindi c'è spazio per usare di più il conto | Yahoo, giornaliere | i segnali arrivano tutti insieme nei crolli (discesa oltre quella dello SPY); i settori rimbalzano meno del Nasdaq; la serie differenza non arriva a 0,80 | +4-8 punti l'anno sull'originale; passa tutto: circa 15 su 100 | regole in `../ricerca/prova_256/REGOLE.md`, da salvare prima del calcolo |
+| 2 | La notte con il modello (176) | Riaddestrare il modello ogni tre mesi invece di una volta l'anno, stesse impostazioni: impara da notti più recenti | già in casa | differenza con la versione annuale dentro il rumore dei semi (prova 189); nessun guadagno con la commissione per azione | +1-4 punti; circa 20 su 100 | da scrivere |
+| 3 | La notte con il modello (176) | Il modello impara il guadagno **al netto** della commissione per azione (la prova 194 cambiava solo la scelta dopo, non cosa impara) | già in casa | impara quello che la 194 ottiene già togliendo la commissione dal punteggio | +1-3 punti; circa 15 su 100 | da scrivere |
+| 4 | La paura a breve (50) | Nei giorni fuori dallo SPY, titoli di Stato a 7-10 anni (IEF) invece dei contanti | Yahoo, Cboe | il 2022 (azioni e obbligazioni giù insieme); VIX9D parte dal 2011 | +0,5-2 punti; circa 10 su 100 di superare lo SPY in modo netto | da scrivere, dopo il controllo dei doppioni |
+| 5 | Più borsa quando è calma (60) | La quota decisa dal VIX (quello che il mercato si aspetta) invece che dall'oscillazione già avvenuta | Yahoo | resta sempre nello SPY: perde nel 2018 e nel 2022, quasi certamente due anni in perdita | +1-2 punti; circa 5 su 100 | ultima |
+
+## Fuori dall'elenco: cose già misurate o di altri
+* La notte con il modello a leva 1,5 (prove 180 e 193): già misurata, non si ricalcola. Restano gli ostacoli veri (le aste chiedono 30.000 $, i 10.000 $ non bastano).
+* Le strategie del paper **insieme**: è il lavoro del regista (`../insieme/`), non di questo piano.
+* Leva sulle singole strategie (prove 118, 119, 121, 205), scelta al netto della commissione (194), uscita senza aste (199), pesi e numero di titoli (178, 197), stop e prese di profitto (182, 183): già provate.
+* Il prestito dei corti facili che Alpaca non fa pagare (riga del `../backlog.md`): è un errore di conto del paper, non un guadagno di una regola.
+
+## Diario delle voci
+* **30/12/2026**: piano aperto. Scritte le regole della voce 1 (prova 256). Nessun rendimento calcolato.

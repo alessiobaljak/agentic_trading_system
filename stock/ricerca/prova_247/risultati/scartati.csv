@@ -1,0 +1,139 @@
+presa,compra,segnale,motivo
+CBNJ,OCFC,20160106,contanti oltre il 10%
+FRM,TISI,20160114,controvalore mediano sotto 1 milione
+TLMR,CHFC,20160126,contanti oltre il 10%
+AVNU,PNFP,20160129,controvalore mediano sotto 1 milione
+XBKS,HMPR,20160210,controvalore mediano sotto 1 milione
+CBNK,WFD,20160405,controvalore mediano sotto 1 milione
+LSBG,BHB,20160505,controvalore mediano sotto 1 milione
+MGN,HL,20160524,presa sotto 5 $
+AEGR,QLTI,20160615,presa sotto 5 $
+SBFC,SSB,20160617,senza prezzi prima del segnale (non quotata NYSE/Nasdaq o non in Alpaca)
+SCNB,PBCT,20160627,controvalore mediano sotto 1 milione
+AFCO,FPI,20160912,controvalore mediano sotto 1 milione
+MBRG,ANCX,20161024,controvalore mediano sotto 1 milione
+JPEP,AMID,20161024,controvalore mediano sotto 1 milione
+ADGE,TGEN,20161102,presa sotto 5 $
+HEOP,PPBI,20161213,controvalore mediano sotto 1 milione
+EVBS,SONA,20161213,controvalore mediano sotto 1 milione
+OKSB,SFNC,20161214,contanti oltre il 10%
+GNVC,XON,20170124,controvalore mediano sotto 1 milione
+RBPAA,BMTC,20170131,presa sotto 5 $
+FCFP,BUSE,20170206,contanti oltre il 10%
+FBRC,RILY,20170221,controvalore mediano sotto 1 milione
+XRA,GG,20170420,presa sotto 5 $
+WFBI,SASR,20170516,controvalore mediano sotto 1 milione
+XBKS,UBSH,20170522,concluso o rotto prima dell'entrata
+FSBK,CARO,20170612,controvalore mediano sotto 1 milione
+FOFN,UCBI,20170627,senza prezzi prima del segnale (non quotata NYSE/Nasdaq o non in Alpaca)
+BKMU,ASB,20170720,controvalore mediano sotto 1 milione
+NMRX,SWIR,20170803,presa sotto 5 $
+SBCP,CSFL,20170814,controvalore mediano sotto 1 milione
+DMTX,RGNX,20170825,presa sotto 5 $
+SXE,AMID,20171101,presa sotto 5 $
+CSBK,KRNY,20171101,controvalore mediano sotto 1 milione
+ACFC,ABCB,20171117,contanti oltre il 10%
+GNRT,EURN,20171221,controvalore mediano sotto 1 milione
+FPBK,MPB,20180116,senza prezzi prima del segnale (non quotata NYSE/Nasdaq o non in Alpaca)
+UCBA,CIVB,20180312,controvalore mediano sotto 1 milione
+FFKT,WSBC,20180419,controvalore mediano sotto 1 milione
+CHFN,CSFL,20180424,contanti oltre il 10%
+MBFI,FITB,20180521,contanti oltre il 10%
+FBNK,PBCT,20180619,controvalore mediano sotto 1 milione
+KERX,AKBA,20180628,presa sotto 5 $
+PBSK,CHCO,20180711,controvalore mediano sotto 1 milione
+PGLC,USAS,20181001,presa sotto 5 $
+HMTA,AMNB,20181002,controvalore mediano sotto 1 milione
+MBTF,FRME,20181010,controvalore mediano sotto 1 milione
+TRIN,EFSC,20181101,senza prezzi prima del segnale (non quotata NYSE/Nasdaq o non in Alpaca)
+ORM,RC,20181107,controvalore mediano sotto 1 milione
+AST,BTX,20181108,presa sotto 5 $
+IPAS,TEUM,20181113,presa sotto 5 $
+SIFI,BHLB,20181211,controvalore mediano sotto 1 milione
+ENFC,SMBK,20190115,controvalore mediano sotto 1 milione
+HOFD,JEF,20190219,senza prezzi prima del segnale (non quotata NYSE/Nasdaq o non in Alpaca)
+PETX,ELAN,20190426,presa sotto 5 $
+MSL,HWC,20190430,controvalore mediano sotto 1 milione
+DNBF,STBA,20190605,controvalore mediano sotto 1 milione
+LTXB,PB,20190617,contanti oltre il 10%
+OLBK,WSBC,20190723,controvalore mediano sotto 1 milione
+SRCI,PDCE,20190826,presa sotto 5 $
+UCFC,FDEF,20190909,controvalore mediano sotto 1 milione
+MFSF,NWBI,20191029,controvalore mediano sotto 1 milione
+WLH,TMHC,20191106,contanti oltre il 10%
+AKS,CLF,20191203,presa sotto 5 $
+WEBK,CATC,20191205,controvalore mediano sotto 1 milione
+NTGN,BNTX,20200116,presa sotto 5 $
+SBBX,PFS,20200312,controvalore mediano sotto 1 milione
+TTPH,ACRX,20200316,presa sotto 5 $
+SDI,TPB,20200408,controvalore mediano sotto 1 milione
+QES,KLXE,20200504,presa sotto 5 $
+ONDK,ENVA,20200728,presa sotto 5 $
+SUNW,PECK,20200810,presa sotto 5 $
+MVC,BBDC,20200811,controvalore mediano sotto 1 milione
+BAYK,BRBS,20200813,senza prezzi prima del segnale (non quotata NYSE/Nasdaq o non in Alpaca)
+FBSS,VABK,20201001,senza prezzi prima del segnale (non quotata NYSE/Nasdaq o non in Alpaca)
+CCR,CEIX,20201023,presa sotto 5 $
+MCEP,MCF,20201026,presa sotto 5 $
+HPR,BCEI,20201109,presa sotto 5 $
+NEOS,AYTU,20201210,presa sotto 5 $
+QEP,FANG,20201221,presa sotto 5 $
+RNET,VSAT,20201221,controvalore mediano sotto 1 milione
+KTYB,SYBT,20210127,senza prezzi prima del segnale (non quotata NYSE/Nasdaq o non in Alpaca)
+SVBI,SHBI,20210303,contanti oltre il 10%
+PMBC,BANC,20210323,controvalore mediano sotto 1 milione
+AMRB,BMRC,20210419,controvalore mediano sotto 1 milione
+FCBP,EFSC,20210426,controvalore mediano sotto 1 milione
+TRMT,RMRM,20210426,controvalore mediano sotto 1 milione
+CHMA,AMYT,20210505,presa sotto 5 $
+SLCT,FBNC,20210601,controvalore mediano sotto 1 milione
+ESXB,UBSI,20210603,controvalore mediano sotto 1 milione
+RIVE,MPB,20210630,controvalore mediano sotto 1 milione
+FCCY,LBAI,20210712,controvalore mediano sotto 1 milione
+LONE,PVAC,20210712,senza prezzi prima del segnale (non quotata NYSE/Nasdaq o non in Alpaca)
+HBMD,FNB,20210713,controvalore mediano sotto 1 milione
+FVCB,BRBS,20210714,controvalore mediano sotto 1 milione
+RBNC,UCBI,20210714,controvalore mediano sotto 1 milione
+NNA,NMM,20210826,presa sotto 5 $
+NES,WTTR,20211213,presa sotto 5 $
+EXTN,EFXT,20220124,senza prezzi prima del segnale (non quotata NYSE/Nasdaq o non in Alpaca)
+MBII,BIOX,20220316,presa sotto 5 $
+RDBX,CSSE,20220511,presa sotto 5 $
+USWS,PFHC,20220621,presa sotto 5 $
+AXU,HL,20220705,presa sotto 5 $
+IS,U,20220713,presa sotto 5 $
+ZY,DNA,20220725,presa sotto 5 $
+RMO,NKLA,20220801,presa sotto 5 $
+SPNE,OFIX,20221011,controvalore mediano sotto 1 milione
+LMST,PEBO,20221025,controvalore mediano sotto 1 milione
+VLDR,OUST,20221107,presa sotto 5 $
+LBC,WAFD,20221114,controvalore mediano sotto 1 milione
+SAL,NBTB,20221205,controvalore mediano sotto 1 milione
+TCFC,SHBI,20221214,controvalore mediano sotto 1 milione
+ISO,BLI,20221221,presa sotto 5 $
+PTRS,LNKB,20230222,controvalore mediano sotto 1 milione
+INFI,MEIP,20230223,presa sotto 5 $
+BRMK,RC,20230227,presa sotto 5 $
+TCRR,ADAP,20230306,presa sotto 5 $
+DHC,OPI,20230411,presa sotto 5 $
+SPPI,ASRT,20230425,presa sotto 5 $
+APGN,PYXS,20230524,presa sotto 5 $
+DM,SSYS,20230525,presa sotto 5 $
+AMNB,AUB,20230725,controvalore mediano sotto 1 milione
+SMMF,BHRB,20230824,controvalore mediano sotto 1 milione
+FNCB,PFIS,20230927,controvalore mediano sotto 1 milione
+SLGC,LAB,20231004,presa sotto 5 $
+MIXT,PWFL,20231010,controvalore mediano sotto 1 milione
+CWBC,CVCY,20231011,controvalore mediano sotto 1 milione
+CSTR,ONB,20231026,controvalore mediano sotto 1 milione
+CVLY,ORRF,20231212,controvalore mediano sotto 1 milione
+CCLP,KGS,20231219,presa sotto 5 $
+HMST,FSUN,20240116,senza prezzi prima del segnale (non quotata NYSE/Nasdaq o non in Alpaca)
+CALB,BCAL,20240130,controvalore mediano sotto 1 milione
+TLRS,MUX,20240417,senza prezzi prima del segnale (non quotata NYSE/Nasdaq o non in Alpaca)
+HMNF,ALRS,20240515,controvalore mediano sotto 1 milione
+FRZA,VEEE,20240812,presa sotto 5 $
+SDIG,BITF,20240821,presa sotto 5 $
+EVBN,NBTB,20240909,controvalore mediano sotto 1 milione
+WMPN,MPB,20241101,controvalore mediano sotto 1 milione
+EBTC,INDB,20241209,controvalore mediano sotto 1 milione

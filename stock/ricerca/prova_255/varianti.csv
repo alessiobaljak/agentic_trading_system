@@ -1,0 +1,7 @@
+ora_utc,prova,versione,tipo,parametri,giorni,rendimento_annuo,totale,discesa,sharpe,esito
+2026-12-30 21:23:43,255,V1,versione,"{""lungo"": ""bassi"", ""sempre"": false}",2264,0.1116,1.58716,-0.38255,0.651,"esame intero: no (t robusto 1.86 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)"
+2026-12-30 21:23:43,255,V2,versione,"{""lungo"": ""iwm"", ""sempre"": false}",2264,0.11908,1.74778,-0.37632,0.69,"esame intero: no (t robusto 1.96 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)"
+2026-12-30 21:23:43,255,V3,versione,"{""lungo"": ""bassi"", ""sempre"": true}",2264,0.08327,1.05159,-0.38395,0.494,"esame intero: no (t robusto 1.36 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)"
+2026-12-30 21:23:43,255,V1 prestito zero,informazione,"{""base"": ""V1"", ""informazione"": ""prestito zero""}",2264,0.11627,1.68641,-0.37884,0.674,solo informazione
+2026-12-30 21:23:43,255,V1 senza uscite dalla borsa,informazione,"{""base"": ""V1"", ""informazione"": ""senza uscite dalla borsa""}",2264,0.11574,1.67488,-0.39598,0.654,solo informazione
+2026-12-30 21:23:43,255,V1 debito compensato,informazione,"{""base"": ""V1"", ""informazione"": ""debito compensato""}",2264,0.12007,1.76966,-0.37891,0.691,solo informazione

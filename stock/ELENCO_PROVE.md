@@ -264,15 +264,17 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 244 | Vendere allo scoperto chi avvisa che consegnerà il bilancio in ritardo | no | D (16,5% contro 14,4% l'anno e discesa minore, ma può essere fortuna: titoli a caso fanno altrettanto 8 volte su 100) | non aperto |
 | 245 | Comprare il fondo rimasto indietro rispetto ai fondi uguali a lui | no | B (10,3% contro 14,7% l'anno: il fondo rimasto indietro quasi mai recupera) | non aperto |
 | 246 | Comprare il fornitore quando il suo grande cliente è salito | no | D (14,7% contro 15,3% l'anno con discesa minore: il segnale c'è, ma debito e spese se lo mangiano) | non aperto |
-| 247 | Fusioni pagate in azioni: comprare la società presa e vendere chi la compra | in corso | in calcolo | non aperto |
+| 247 | Fusioni pagate in azioni: comprare la società presa e vendere chi la compra | no | A (13,0% contro 14,4% l'anno: 50 occasioni in nove anni, e il debito costa più di quello che rendono) | non aperto |
 | 248 | Comprare le società appena uscite dal fallimento | no | F (stessa idea della 207, già provata: non rifatta) | non aperto |
 | 249 | Vendere chi deve rinnovare molti debiti quando le banche stringono | no | F (il dato manca per due società su tre: nessun rendimento calcolato, si riprova con più voci di bilancio) | non aperto |
 | 250 | Comprare chi vende molto nei paesi dove la borsa è appena salita | no | B (12,4% contro 14,7% l'anno: scegliere a caso rende di più) | non aperto |
 | 251 | Scommettere che la reazione ai conti dei vicini torni indietro | no | D (15,9% contro 14,7% l'anno ma scende un po' di più: poco meglio della borsa, non si distingue dalla fortuna) | non aperto |
 | 252 | Comprare quando una società obbliga a trasformare le sue obbligazioni in azioni | no | D (16,3% contro 14,6% l'anno, ma con 39 casi in nove anni e un titolo solo che fa due terzi del vantaggio: fortuna) | non aperto |
 | 253 | Comprare chi sta per entrare nell'indice delle piccole società, prima dei fondi | in corso | in calcolo | non aperto |
-| 254 | Comprare quello che il fondo delle azioni in corsa dovrà comprare | in corso | in calcolo | non aperto |
-| 255 | Vendere chi deve rinnovare molti debiti quando le banche stringono, con più dati dai bilanci | in corso | in coda | non aperto |
+| 254 | Comprare quello che il fondo delle azioni in corsa dovrà comprare | no | D (14,7% contro 14,4% l'anno: tutto il vantaggio viene da un mese solo, novembre 2020) | non aperto |
+| 255 | Vendere chi deve rinnovare molti debiti quando le banche stringono, con più dati dai bilanci | no | B (11,2% contro 14,6% l'anno e discesa peggiore: chi ha molti debiti in scadenza sale di più, non di meno) | non aperto |
+| 256 | Il rimbalzo dopo una brutta chiusura, su 13 fondi invece del solo Nasdaq | no | B, E (5,2% contro 14,4% l'anno e discesa del 54%: sugli altri fondi il rimbalzo rende poco più delle spese) | non aperto |
+| 257 | Vendere allo scoperto le società che stanno finendo i soldi in cassa | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
