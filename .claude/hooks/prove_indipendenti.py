@@ -14,6 +14,7 @@ RADICE = Path(__file__).resolve().parents[2]
 CHI = {"strategy-scout"}
 PRIMA_PULITA = 309      # le regole scritte dalla 309 in poi non citano risultati (tests/test_prove_indipendenti.py); quelle di prima sì
 _DOCUMENTI = ("research/programma5", "research/programma6", "research/programma7")
+_PULITI = {"METODO_PROVE.md"}      # il metodo senza risultati, scritto apposta per chi scrive e calcola le prove nuove (30 dicembre 2026)
 _VIETATI = [
     r"RISULTATI_", r"risultati_", r"vault_", r"aperture\.json", r"\baudits\b", r"\bgate2\b", r"\ballocazione\b", r"research/trials", r"REGISTRO\.md", r"research/INDEX",
     r"--(prova|riepilogo|cerca)\b", r"storico_mesi", r"MISURA", r"andremo_live", r"leve_di_profitto", r"state\.md", r"SESSION_STATE", r"CONFRONTO", r"ops/results",
@@ -39,6 +40,8 @@ def _documento_vecchio(testo: str) -> bool:
     for nome in re.findall(r"[\w*?\[\]{}-]+\.md\b", testo):
         if re.search(r"[*?\[{]", nome):
             return True
+        if nome in _PULITI:
+            continue
         for cartella in _DOCUMENTI:
             f = RADICE / cartella / nome
             if f.is_file():

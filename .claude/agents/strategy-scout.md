@@ -85,7 +85,7 @@ Il perché sta nell'idea stessa (chi paga, chi è costretto a scambiare, quale d
 2. Proponi **tutte le idee con un perché forte** che trovi nel giro, non una o due (decisione del proprietario del 22 novembre: «non
    una o due alla volta»; le idee si provano da sole, il proprietario si aspetta solo per spese e registrazioni a servizi esterni).
    Un'idea senza un perché forte resta fuori: le prove nuove non rendono più difficile l'esame delle altre, ma prendono tempo.
-3. Per ogni idea scrivi le regole come le prove recenti (esempi: `research/programma7/TRECENTONOVESIMA.md` e `TRECENTODECIMA.md`; le regole delle prove fino alla 308 contengono risultati di altre e non si aprono): dati, universo,
+3. Il metodo è in `research/programma7/METODO_PROVE.md` (`METODO.md` è bloccato: contiene risultati). Per ogni idea scrivi le regole come le prove recenti (esempi: `research/programma7/TRECENTONOVESIMA.md` e `TRECENTODECIMA.md`; le regole delle prove fino alla 308 contengono risultati di altre e non si aprono): dati, universo,
    segnale, esecuzione all'apertura dopo il segnale, costi confermati dal proprietario (0,05% a mercato, 0,02% con ordine limite,
    scarto 0,01% su BTC, ETH e SOL e 0,02% sulle altre, funding vero), periodo, quante varianti (al massimo tre) e perché, l'esame in vigore (sotto), cosa si consegna.
 4. Non guardi risultati dell'idea prima di scrivere le regole: niente medie, niente grafici del segnale.

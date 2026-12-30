@@ -22,6 +22,8 @@ tenuta) resta un'alternativa accettata dal proprietario, non la risposta.
 
 ## 3. Come si lavora (le regole del programma 6 restano)
 
+*Dal 30 dicembre 2026 chi scrive o calcola una prova nuova legge `METODO_PROVE.md` (senza risultati). L'esame scritto qui sotto, con le famiglie di prove, è quello fino al 29 dicembre: oggi vale `research/programma6/ASTICELLA.md`, sezione 8.*
+
 **OGNI STRATEGIA È INDIPENDENTE** (il proprietario, 29 dicembre 2026: «voglio che questo sia scritto nella pietra»; prima richiesta l'11 dicembre 2026):
 1. una strategia nuova si scrive e si prova **senza vedere né gli anni né i risultati delle altre**;
 2. vede per la prima volta il **2021-2024**: calcolo, esame, revisione;

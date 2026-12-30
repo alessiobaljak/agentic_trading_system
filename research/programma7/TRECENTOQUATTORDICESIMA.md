@@ -1,0 +1,67 @@
+# Prova 314 — ordine in attesa sulla moneta che si stacca dalle sue simili (idea 345)
+
+Regole scritte il 30 dicembre 2026 da strategy-scout **prima di ogni calcolo di rendimento** (visti solo conteggi 2021-2024). La esegue strategy-researcher, il giudizio su ciò che passa lo dà backtest-auditor.
+Strategia indipendente: chi la scrive e chi la calcola non guardano i risultati di altre.
+
+## Fonte e perché
+* Coval e Stafford, «Asset fire sales (and purchases) in equity markets», Journal of Financial Economics 86, 2007: chi deve vendere per forza spinge il singolo titolo sotto il suo valore, che poi torna.
+* Nagel, «Evaporating Liquidity», Review of Financial Studies 25, 2012: offrire liquidità quando manca è pagato.
+* Chi paga: chi deve vendere di fretta **una sola moneta** (una liquidazione, un fondo che esce). L'ordine segue il mercato, quindi una caduta di tutti non lo riempie (salvo entro il minuto). Contro: chi vende solo quella moneta può sapere qualcosa (furto, rimozione).
+
+## Parenti (solo nomi) e domanda diversa
+Prove 5, 40, 247, 305, 311, 312; idee 78, 326; schede I-010, I-013, I-015, J-006.
+Domanda: un ordine **in attesa** il cui livello si muove ogni minuto con il mercato, riempito solo dalla caduta propria della moneta, guadagna?
+
+## Dati, periodo, universo
+* Candele a **1 minuto** dei perpetui in USDT dall'archivio pubblico di Binance (`data.binance.vision`, file mensili; non si salvano: un mese alla volta in memoria, con il giorno prima come rincorsa; al massimo 2 processi). Si salvano solo entrate, uscite e conti. Funding vero in casa.
+* Periodo **1° gennaio 2021 - 31 dicembre 2024**; nessun file dal 2025 si scarica (`research/src/vault.py`).
+* Universo di ogni giorno: le **100** monete con la mediana del volume in USDT più alta nei 30 giorni fino al giorno prima, con almeno **30** giorni di vita, rimosse comprese. Fuori `non_monete`, stablecoin (USDC, BUSD, TUSD, FDUSD, USDP, DAI, EUR, GBP), `BTCDOMUSDT`, `DEFIUSDT`. Bitcoin non si compra. File mancanti: elencati e contati.
+
+## Il riferimento e l'ordine (tutto con dati di minuti già chiusi)
+* Indice `I`: **varianti A e B** (le simili) `I(m) = I(m−1) × (1 + mediana dei rendimenti di un minuto delle monete dell'universo)`, con almeno 50 monete con il dato (altrimenti `I` resta fermo e il minuto non è valido); **variante C** `I` = prezzo del Bitcoin.
+* `R(m)` = media di `chiusura/I` della moneta nei minuti da `m−60` a `m−1` (almeno 50 validi, altrimenti niente ordine).
+* Livello del minuto `m`: `P = R(m) × I(m−1) × (1 − k)`. **A**: mediana, `k = 7%`. **B**: mediana, `k = 10%`. **C**: Bitcoin, `k = 10%`.
+* L'ordine si aggiorna all'inizio di ogni minuto. Se la chiusura di `m−1` è già a `P` o sotto, nel minuto `m` non c'è ordine. Se manca la candela di `m−1`, niente ordine.
+* **Riempito** se il minimo del minuto va **sotto** `P` (toccarlo non basta), sempre al prezzo `P`. Una caduta del mercato dentro lo stesso minuto può riempirlo: è voluto, succederebbe davvero.
+* Dopo un'entrata, nessun ordine sulla stessa moneta per **24 ore**. Chi esce dall'universo del giorno perde l'ordine; la posizione segue le sue uscite.
+
+## Uscita
+* **Obiettivo**: vendita limite a `G = P × (1 + k/2)`, fisso, non segue il mercato. Riempita se il massimo va **sopra** `G`.
+* **Stop** a mercato a `P × (1 − k)`.
+* **Tempo**: a mercato all'apertura del 240° minuto dopo quello d'entrata (4 ore).
+* Nel minuto d'entrata: l'obiettivo non vale; lo stop vale se il minimo è al livello o sotto.
+* Nei minuti dopo, in quest'ordine: (1) apertura a stop o peggio: uscita all'apertura; (2) apertura a `G` o sopra: uscita all'apertura con spese a mercato e scarto; (3) minimo allo stop o sotto: uscita allo stop (anche se nello stesso minuto passa `G`); (4) massimo sopra `G`: uscita a `G`.
+* Minuti mancanti: niente uscite; al primo disponibile valgono le regole sopra, e il tempo scaduto chiude all'apertura. Moneta senza più dati: ultima chiusura. Il 31 dicembre 2024 si chiude tutto, a mercato.
+
+## Quota, posti, perdita peggiore
+* **2% del valore del conto** per ordine (valore alle 00:00 UTC del giorno), ordini su tutte le 100 monete. Con **25** posizioni aperte si tolgono tutti gli ordini dal minuto dopo e si rimettono quando tornano meno di 25. I riempimenti dello stesso minuto contano **tutti** (non si fa in tempo ad annullare): nessuna scelta a posteriori.
+* Esposizione normale fino al 50%; nel caso estremo (100 riempimenti nello stesso minuto) 200%, con perdita allo stop di circa 14% (A) e 20% (B, C) più spese; un salto può superarla e il limite teorico è il 200% (leva 2).
+* Si misura il valore del conto a ogni minuto con **tutte le posizioni al loro minimo** (chi esce, al prezzo d'uscita): minimo del conto, peggiore minuto, peggiore giorno, discesa massima, massimo di posizioni insieme, minuti con più di 25.
+
+## Costi
+Entrata e obiettivo limite 0,02%; stop, tempo, apertura oltre l'obiettivo e chiusure forzate 0,05% più scarto 0,01% (ETH, SOL) o 0,02% (altre); funding vero a ogni regolamento dalla fine del minuto d'entrata all'uscita compresa; dove manca, zero e contato.
+
+## Numeri scelti e perché (non se ne provano altri)
+* **60 minuti di riferimento**: abbastanza corto da dire «si è staccata adesso», abbastanza lungo da non inseguire la caduta stessa.
+* **7% e 10%**: oltre il rumore di un'ora di una moneta rispetto alle altre; sotto il 7% sarebbero scosse ordinarie. **C solo al 10%**: le monete si muovono più del Bitcoin e al 7% l'ordine si riempirebbe con tutto il mercato.
+* **Metà strada, stop = k, 4 ore**: una vendita forzata si assorbe in ore; dopo è una scommessa sul mercato. **2% e 25 posti**: nei giorni estremi le monete che cadono insieme sono decine. **100 monete**: dove un ordine vero trova scambi.
+
+## Controlli (scritti prima, non sono varianti)
+1. **Ordine non agganciato** (`I` sempre uguale a 1: `P` = media dei prezzi dei 60 minuti × (1 − k)), tutto il resto uguale. Se la variante non fa meglio nel netto medio per entrata (quattro anni e per anno), si scrive che **l'aggancio non aggiunge niente**.
+2. **Coda del libro**: riempito solo se il minimo passa `P` di almeno 0,10% (e l'obiettivo solo se il massimo passa `G` di almeno 0,10%). Se la variante che passa l'esame qui ha netto non positivo, non va avanti senza il parere del revisore.
+3. **Ritardo di un minuto**: `P` calcolato con i dati fino a `m−2` (un bot lento). Si riporta il netto; se diventa non positivo si scrive che il guadagno dipende dalla velocità e decide il revisore.
+
+## Cancello prima dei rendimenti (solo conteggi)
+Entrate per anno e per variante, con il tetto, più i minuti e i file mancanti. Sotto 30 in un anno la variante è «non giudicabile».
+Stima di partenza **approssimata** (candele orarie: minimo della moneta contro mediana dei minimi, non la regola vera), moneta-giorno 2021-2024: A 495 / 246 / 298 / 314; B 184 / 114 / 109 / 105; C 877 / 262 / 438 / 807.
+
+## Esame
+Serie giornaliera netta composta (al giorno UTC in cui guadagni e perdite maturano, giorni senza entrate a zero), settimane dal 4 gennaio 2021 al 29 dicembre 2024 (1-3 gennaio 2021 e 30-31 dicembre 2024 a parte), `controlla_serie`. Verdetto
+`asticella.esame(nuove, candidate)["candidate"][nome]["in_vigore"]` (`research/programma6/asticella.py`): netto positivo, ogni anno positivo, t robusto da 3, probabilità che non sia fortuna da 0,80 sulla sola serie. Si salva e si stampa solo quella parte.
+
+## Il periodo chiuso (scritto ora)
+2025-2026, una volta sola, stesso codice, **solo dopo esame e PASS del revisore**. Se passano più varianti, apre quella con il t robusto più alto nello sviluppo, scritta prima di aprire.
+Passa con netto positivo, Sharpe almeno la metà dello sviluppo, discesa non oltre 1,5 volte, conto mai sotto zero anche ai minimi del minuto. Solo allora il paper.
+
+## Cosa si consegna
+`trecentoquattordicesima.py`, `RISULTATI_TRECENTOQUATTORDICESIMA.md` (per variante e anno: netto, lordo, spese, funding, t, probabilità, entrate, uscite per tipo, perdite peggiori, controlli), tre varianti in `research/trials/`.

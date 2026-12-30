@@ -107,9 +107,15 @@ def test_chi_scrive_le_idee_non_puo_leggere_i_risultati(strumento, ingresso):
     ("Bash", {"command": "python3 -m research.src.registro --doppioni fiammate"}), ("Read", {"file_path": "/x/research/VAULT.md"}),
     ("Bash", {"command": "python3 conta_casi.py"}), ("Bash", {"command": "grep -n def research/src/vault.py | head -5"}),
     ("Bash", {"command": "python3 -m research.src.registro --doppioni notizie | grep -i coin"}), ("Read", {"file_path": "/x/stock/VAULT.md"}), ("Read", {"file_path": "/x/research/programma7/TRECENTODECIMA.md"}),
-    ("Bash", {"command": "sed -n 1,40p research/programma7/TRECENTONOVESIMA.md"}), ("Read", {"file_path": "/x/research/VAULT.md"}), ("Read", {"file_path": "/x/stock/ricerca/prova_209/prova.py"})])
+    ("Bash", {"command": "sed -n 1,40p research/programma7/TRECENTONOVESIMA.md"}), ("Read", {"file_path": "/x/research/VAULT.md"}), ("Read", {"file_path": "/x/stock/ricerca/prova_209/prova.py"}),
+    ("Read", {"file_path": "/x/research/programma7/METODO_PROVE.md"})])
 def test_chi_scrive_le_idee_puo_fare_il_suo_lavoro(strumento, ingresso):
     assert not _gancio().motivo({"agent_type": "strategy-scout", "tool_name": strumento, "tool_input": ingresso})
+
+
+def test_il_metodo_per_le_prove_nuove_non_porta_risultati():
+    t = (RADICE / "research" / "programma7" / "METODO_PROVE.md").read_text(encoding="utf-8")
+    assert not re.search(r"[+−-]\s?\d+(?:[.,]\d+)?\s*%|\bprova \d+|\b(F5|G1|G11|G1N)\b", t) and "in_vigore" in t
 
 
 def test_il_gancio_esce_con_il_blocco():
