@@ -56,4 +56,18 @@ sola sia la base + 20% Bitcoin, ha una discesa non peggiore della base **e** la 
 F5 sotto −5%; fra −5% e 0; da 0 in su, con la serie settimanale della base F5 usata dalla funzione della compagna. Se nel primo gruppo la strategia non guadagna in media, è un no anche se i cinque criteri passassero.
 
 ## Chiuso prima del calcolo
-(da compilare dopo la verifica di strategy-researcher)
+Verifica di strategy-researcher del 30 dicembre 2026, senza rendimenti; scelte adottate dalla sessione principale prima del calcolo. Dove precisano il testo sopra, valgono queste.
+
+1. **Liste**: segno di `W5` di `contesto()` del motore della prova 257 (positivo comprate, negativo vendute), con le bande di F5; note alle 00:00 del lunedì. 208 settimane dal 4 gennaio 2021 al 23 dicembre 2024; in mediana 26 monete per lato, non 50.
+2. `k`: mediana sui giorni disponibili dei 30, almeno 20. `P`: apertura giornaliera del lunedì. Ordini dalla candela delle 01:00 a quella delle 23:00 di domenica compresa; superamento stretto.
+3. **Ordine nell'ora**: uscite del lunedì, poi entrate per valore assoluto del funding dei 7 giorni di F5 (parità: nome). Un posto liberato da uno stop si riusa dall'ora dopo. Nella C i 20 posti sono comuni.
+4. **Stop** nell'ora d'entrata: al livello dello stop. Nelle ore dopo: al peggiore fra stop e apertura. Uscite del lunedì e per ore mancanti: a mercato.
+5. **Capitale** fisso 1.000, taglia 50; rendimento della settimana = guadagno netto delle sue entrate / 1.000, zero se non scatta niente. Prezzi peggiori: ora per ora, minimo per le comprate e massimo per le vendite.
+6. **Minimi**: `risultati_ottantaseiesima/filtri_binance_2026-11-06.json`, parte «vero», quantità arrotondata in giù al passo; per le 64 monete che non ci sono, 5 USDT senza arrotondamento.
+7. **Funding**: regolamenti dopo l'ora d'entrata fino a quello dell'uscita compreso, sul valore a quell'ora, tagliati al 2024.
+8. **Ore mancanti**: si esce alla prima apertura disponibile; se non c'è, ultima chiusura. Buco del 2022 (backlog P72): pannello com'è; se una variante passa, o manca un solo criterio con una base, si rifà con i giorni pieni prima della revisione.
+9. **Ritardo**: entrata all'apertura dell'ora dopo (nessuna se lo sfondamento è alle 23 di domenica); se l'apertura è già sotto lo stop, si entra e si esce lì con i costi.
+10. **Riferimento** pari o sopra la A nel netto totale dei quattro anni: si scrive «il motivo non regge» e la prova non va avanti verso il periodo chiuso senza chiedere al proprietario; i cinque criteri si riportano come sono.
+11. **Compagna e gruppi**: `compagna` con F5, F5 con la tendenza e G1; base F5 sotto −5% stretto, da −5% a sotto 0, da 0 in su; settimane senza entrate comprese.
+12. **Da sola**: solo `in_vigore`. Se passa solo da sola, per il 2025-2026 la base è quella con il guadagno di Sharpe più alto.
+13. **Cancello sui conteggi veri** (prima del tetto, 2021 / 2022 / 2023 / 2024, devono tornare uguali): vendute al rialzo A 140 / 121 / 231 / 187, B 303 / 313 / 402 / 356; comprate al ribasso (C) 104 / 162 / 107 / 166; comprate al rialzo (riferimento) 176 / 141 / 243 / 196. Sostituiscono quelli scritti sopra, che erano approssimati.
