@@ -1,0 +1,40 @@
+{
+ "entrate": 80,
+ "monete": 80,
+ "prima": "15:31",
+ "ultima": "21:23",
+ "ultima_uscita": "21:27",
+ "massimo_nello_stesso_minuto": 28,
+ "minuto": "21:16",
+ "posizioni_insieme": 46,
+ "minuti_con_piu_di_25": 3,
+ "esposizione_massima": 0.92,
+ "perdita_ai_minimi_dalle_00": -0.12005339173247787,
+ "quando": "21:20",
+ "fine_giorno_ricalcolata": -0.11236400822253789,
+ "fine_giorno_file": -0.11236400822253778,
+ "uscite": {
+  "stop": 64,
+  "obiettivo": 11,
+  "obiettivo a mercato": 5
+ },
+ "netto_medio": -0.07022750513908614,
+ "netto_senza_quel_giorno_composto": 0.11947637222279761,
+ "entrate_bitcoin": 0,
+ "B_al_livello_quel_giorno": {
+  "entrate": 80,
+  "somma_conto": -0.11847402932631465
+ },
+ "B_coda_quel_giorno": {
+  "entrate": 80,
+  "somma_conto": -0.12286814451073827
+ },
+ "B_ritardo_quel_giorno": {
+  "entrate": 87,
+  "somma_conto": -0.15897019000677914
+ },
+ "B_libero_quel_giorno": {
+  "entrate": 89,
+  "somma_conto": -0.12284753497940289
+ }
+}

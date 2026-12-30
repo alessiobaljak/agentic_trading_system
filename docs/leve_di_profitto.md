@@ -399,3 +399,4 @@ Stime dello scout (USDT l'anno su 1.000), tutte basse: l'intervallo del funding 
 **30 dicembre, 02:00, ordini in attesa, seguito**: prove **313** (monete quotate da 3 a 30 giorni) e **314** (la moneta che si stacca da sola dalle simili). Stima dello scout, non misurata: 5-20% l'anno con riuscita 1 su 5, e 5-25% con riuscita 1 su 7.
 **30 dicembre, esito della 313: no.** Ordini molto bassi sulle monete appena quotate: +14% e +26% in quattro anni, troppo irregolari, e non meglio che sulle monete vecchie.
 **30 dicembre, la 314 passa il primo esame** (variante B: ordine 10% sotto dove la moneta dovrebbe stare seguendo le altre): +53% in quattro anni, ogni anno positivo, discesa 7%. In revisione; il 2025-2026 si apre solo dopo.
+**30 dicembre, esito finale della 314: no.** Sul 2025-2026 mai visto: −0,6% in due anni (−5,8% e +5,5%). In un giorno solo, il 10 ottobre 2025, ha perso l'11%: si sono riempiti 80 ordini insieme.
