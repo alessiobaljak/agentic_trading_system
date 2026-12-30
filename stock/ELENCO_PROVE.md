@@ -255,11 +255,11 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 235 | Comprare protezione contro i crolli solo quando costa poco | no | D (17,7% contro 14,6% l'anno e un terzo di discesa in meno: manca di poco una probabilità, 0,76 invece di 0,80) | non aperto |
 | 236 | Il rimbalzo del Nasdaq con la leva 2 | no | D (21,7% contro 14,4% l'anno, nessun anno in perdita nel 2016-2024; mancano di poco le due probabilità, 0,73 e 0,77 invece di 0,80) | non aperto |
 | 237 | Le tartarughe: comprare sui massimi di 20 giorni, vendere sui minimi di 10 | in corso | in calcolo | non aperto |
-| 238 | Bande di Bollinger: raddoppiare la borsa dopo un calo forte | in corso | in calcolo | non aperto |
-| 239 | Il doppio 7: comprare sul minimo di 7 giorni, vendere sul massimo di 7 | in corso | in calcolo | non aperto |
-| 240 | Uscire dalla borsa a −20% e rientrare a +5% | in corso | in calcolo | non aperto |
-| 241 | Quanto puntare con la formula di Kelly | in corso | in calcolo | non aperto |
-| 242 | L'incrocio delle medie a 50 e 200 giorni | in corso | in calcolo | non aperto |
+| 238 | Bande di Bollinger: raddoppiare la borsa dopo un calo forte | no | E (17,3% contro 14,4% l'anno, ma in un crollo perde il 61%) | non aperto |
+| 239 | Il doppio 7: comprare sul minimo di 7 giorni, vendere sul massimo di 7 | no | C (6,2% contro 14,4% l'anno: perde poco, rende poco) | non aperto |
+| 240 | Uscire dalla borsa a −20% e rientrare a +5% | no | D (14,6% contro 14,4% l'anno: solo 3 uscite in nove anni, può essere fortuna) | non aperto |
+| 241 | Quanto puntare con la formula di Kelly | no | C (3,1% contro 14,4% l'anno: punta troppo poco) | non aperto |
+| 242 | L'incrocio delle medie a 50 e 200 giorni | no | B (10,3% contro 14,4% l'anno con la stessa discesa) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
