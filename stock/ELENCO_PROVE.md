@@ -273,6 +273,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 253 | Comprare chi sta per entrare nell'indice delle piccole società, prima dei fondi | in corso | in calcolo | non aperto |
 | 254 | Comprare quello che il fondo delle azioni in corsa dovrà comprare | no | D (14,7% contro 14,4% l'anno: tutto il vantaggio viene da un mese solo, novembre 2020) | non aperto |
 | 255 | Vendere chi deve rinnovare molti debiti quando le banche stringono, con più dati dai bilanci | in corso | in calcolo | non aperto |
+| 256 | Il rimbalzo dopo una brutta chiusura, su 13 fondi invece del solo Nasdaq | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
