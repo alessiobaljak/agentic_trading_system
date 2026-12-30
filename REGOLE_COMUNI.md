@@ -90,6 +90,7 @@ Il proprietario: «serve creare un altro agente separato sia per crypto che per 
   entra negli incarichi di chi scrive o calcola strategie nuove.
 * Stesso percorso delle altre prove: regole scritte prima, scelta sul primo periodo, revisione, secondo periodo una volta sola, poi un **conto «insieme» nel paper, accanto alle altre**. Nessuna strategia si spegne.
 * Si chiama quando una strategia nuova entra nel paper, ogni lunedì dopo gate2-reconciler, e quando lo chiede il proprietario.
+* Una sessione già aperta può non vederlo ancora nel suo elenco di agenti (l'elenco si legge all'avvio): in quel caso si chiama un agente generico con l'incarico di leggere e seguire `.claude/agents/strategy-combiner.md`.
 
 ## 5. Gli agenti (gli stessi per tutte le aree)
 strategy-scout (idee e regole), strategy-researcher (esegue una prova), backtest-auditor (giudica), strategy-improver (migliora le
