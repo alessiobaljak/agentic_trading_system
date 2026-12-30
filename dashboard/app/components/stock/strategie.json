@@ -12429,9 +12429,14 @@
   {
    "numero": 252,
    "nome": "Comprare quando una società obbliga a trasformare le sue obbligazioni in azioni",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D (16,3% contro 14,6% l'anno, ma con 39 casi in nove anni e un titolo solo che fa due terzi del vantaggio: fortuna)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -12508,7 +12513,7 @@
    "numero": 254,
    "nome": "Comprare quello che il fondo delle azioni in corsa dovrà comprare",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
