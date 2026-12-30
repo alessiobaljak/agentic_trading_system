@@ -420,3 +420,4 @@ Stime dello scout (USDT l'anno su 1.000), tutte basse: l'intervallo del funding 
 **30 dicembre, esito della 330 (le sorelle di chi esplode): non passa l'esame, ma è la più promettente.** Da +145% a +248% di guadagno in quattro anni su un capitale fisso, ogni anno positivo, e +1,6/+5,0% in media nelle settimane in cui F5 perde oltre il 5%.
 **30 dicembre, esito della 325 (la rottura nelle affollate): no.** Guadagna il 5-7% nelle settimane in cui F5 perde, ma in quelle normali perde di più: da −33% al conto azzerato.
 **30 dicembre, esito della 327 (il letargo che si rompe): no.** −32%, −19% e conto azzerato in quattro anni.
+**30 dicembre, la 331: la prima miscela che guadagna di più E scende di meno.** F5 con le sorelle e la marea usate solo quando scattano: 152% l'anno e discesa −32% contro 133% e −41% di F5 da sola; con F5 con la tendenza 235% e −25% contro 209% e −34%. Mancano due criteri su sette; in revisione, poi il 2025-2026 se il proprietario vuole.
