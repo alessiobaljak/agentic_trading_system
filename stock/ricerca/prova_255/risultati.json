@@ -1,0 +1,254 @@
+{
+ "criterio1": false,
+ "esami": {
+  "V1": {
+   "scritta": "esame intero: no (t robusto 1.86 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",
+   "motivi": [
+    "t robusto 1.86 sotto 3",
+    "2 anni in perdita (2018, 2022), al massimo 1"
+   ],
+   "anni_in_perdita": [
+    2018,
+    2022
+   ],
+   "t_robusto": 1.863336252329449,
+   "sharpe_oltre": 0.5476754696454343,
+   "sharpe_oltre_spy": 0.7449670728472082,
+   "prob_sharpe_sopra_spy": 0.2543561673474162,
+   "prob_differenza_scontata": 0.0025932096107631718,
+   "prob_strategia_scontata": 0.9139648483949878,
+   "giorni_veri": {
+    "giorni": 2264,
+    "giorni_efficaci_esame": 2917,
+    "giorni_efficaci_usati": 2264,
+    "t": 1.6415768926338974,
+    "prob_sharpe_sopra_spy": 0.2802271389633587,
+    "prob_strategia_scontata": 0.9139648483949878,
+    "prob_differenza_scontata": 0.0025932096107631718,
+    "esame_passa": false
+   },
+   "anni_in_perdita_composti": [
+    2018,
+    2022
+   ],
+   "oltre_interessi_composto": {
+    "2016": 0.13511346501843446,
+    "2017": 0.20573070707145358,
+    "2018": -0.08157843062629022,
+    "2019": 0.23193184072401807,
+    "2020": 0.09891092863297812,
+    "2021": 0.27220555886599995,
+    "2022": -0.23815552726976574,
+    "2023": 0.14637874421611063,
+    "2024": 0.1599959322008664
+   }
+  },
+  "V2": {
+   "scritta": "esame intero: no (t robusto 1.96 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",
+   "motivi": [
+    "t robusto 1.96 sotto 3",
+    "2 anni in perdita (2018, 2022), al massimo 1"
+   ],
+   "anni_in_perdita": [
+    2018,
+    2022
+   ],
+   "t_robusto": 1.9582839539885064,
+   "sharpe_oltre": 0.5860219580559916,
+   "sharpe_oltre_spy": 0.7449670728472082,
+   "prob_sharpe_sopra_spy": 0.30098249256034926,
+   "prob_differenza_scontata": 0.009964196424116643,
+   "prob_strategia_scontata": 0.9298881369683826,
+   "giorni_veri": {
+    "giorni": 2264,
+    "giorni_efficaci_esame": 2814,
+    "giorni_efficaci_usati": 2264,
+    "t": 1.7565148673603852,
+    "prob_sharpe_sopra_spy": 0.3199578396610504,
+    "prob_strategia_scontata": 0.9298881369683826,
+    "prob_differenza_scontata": 0.009964196424116643,
+    "esame_passa": false
+   },
+   "anni_in_perdita_composti": [
+    2018,
+    2022
+   ],
+   "oltre_interessi_composto": {
+    "2016": 0.13511346501843446,
+    "2017": 0.22093450061935216,
+    "2018": -0.09323365625168734,
+    "2019": 0.2585576185791443,
+    "2020": 0.09379909763380123,
+    "2021": 0.26890768753221517,
+    "2022": -0.1927246229400803,
+    "2023": 0.14283098315973275,
+    "2024": 0.1515725505991714
+   }
+  },
+  "V3": {
+   "scritta": "esame intero: no (t robusto 1.36 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",
+   "motivi": [
+    "t robusto 1.36 sotto 3",
+    "2 anni in perdita (2018, 2022), al massimo 1"
+   ],
+   "anni_in_perdita": [
+    2018,
+    2022
+   ],
+   "t_robusto": 1.356660041874071,
+   "sharpe_oltre": 0.39766308070548806,
+   "sharpe_oltre_spy": 0.7449670728472082,
+   "prob_sharpe_sopra_spy": 0.12017067462621228,
+   "prob_differenza_scontata": 0.002677927319165419,
+   "prob_strategia_scontata": 0.8235446297162294,
+   "giorni_veri": {
+    "giorni": 2264,
+    "giorni_efficaci_esame": 2933,
+    "giorni_efficaci_usati": 2264,
+    "t": 1.1919367591218897,
+    "prob_sharpe_sopra_spy": 0.1511483432244058,
+    "prob_strategia_scontata": 0.8235446297162294,
+    "prob_differenza_scontata": 0.002677927319165419,
+    "esame_passa": false
+   },
+   "anni_in_perdita_composti": [
+    2018,
+    2022
+   ],
+   "oltre_interessi_composto": {
+    "2016": 0.04738792523736479,
+    "2017": 0.1639585800191803,
+    "2018": -0.15606282432456786,
+    "2019": 0.24548547086508044,
+    "2020": 0.0545754096882618,
+    "2021": 0.38908386435176934,
+    "2022": -0.26846193518619177,
+    "2023": 0.0668527934764378,
+    "2024": 0.18028288962526595
+   }
+  }
+ },
+ "senza_2020": {
+  "SPY": {
+   "totale": 1.880937023378456,
+   "annuo": 0.1417855420020977,
+   "discesa": -0.2449638204750687,
+   "sharpe": 0.9715530273084775
+  },
+  "V1": {
+   "totale": 1.3466006153619472,
+   "annuo": 0.11280745528535996,
+   "discesa": -0.27751762250351475,
+   "sharpe": 0.7749378707311558
+  },
+  "V2": {
+   "totale": 1.5038914888469708,
+   "annuo": 0.12189141308947482,
+   "discesa": -0.248509693919842,
+   "sharpe": 0.8239535862165291
+  },
+  "V3": {
+   "totale": 0.9387891510078037,
+   "annuo": 0.08650238609599992,
+   "discesa": -0.31670325155170576,
+   "sharpe": 0.5754270193936211
+  }
+ },
+ "rimescolati": {
+  "passano": 9,
+  "su": 100,
+  "mediana_totale": 2.0275182431338816,
+  "massimo_totale": 2.807877631307755,
+  "quanti_sotto_v1": 3
+ },
+ "conti": {
+  "V1": {
+   "corti_non_aperti": 40,
+   "corti_chiesti": 620,
+   "senza_barra": 1,
+   "asta_mancante": 0,
+   "ordini": 1734,
+   "margine": 0,
+   "spese": 309.3190477313756,
+   "interessi": 1512.519772247391,
+   "prestito": 554.0487617865768,
+   "turnover": 521755.9085006052
+  },
+  "V2": {
+   "corti_non_aperti": 40,
+   "corti_chiesti": 620,
+   "senza_barra": 1,
+   "asta_mancante": 0,
+   "ordini": 860,
+   "margine": 0,
+   "spese": 273.6996647788884,
+   "interessi": 1554.5770265787326,
+   "prestito": 572.3984838022637,
+   "turnover": 478888.41587583744
+  },
+  "V3": {
+   "corti_non_aperti": 175,
+   "corti_chiesti": 2080,
+   "senza_barra": 1,
+   "asta_mancante": 0,
+   "ordini": 4182,
+   "margine": 0,
+   "spese": 349.23744407490716,
+   "interessi": 4251.630638434861,
+   "prestito": 1490.6401281310916,
+   "turnover": 572036.0717306806
+  }
+ },
+ "settori_mesi_accesi": {
+  "corto": {
+   "industria": 0.515,
+   "servizi": 0.289,
+   "dettaglio": 0.085,
+   "trasporti e telecomunicazioni": 0.053,
+   "ingrosso": 0.029,
+   "costruzioni": 0.016,
+   "miniere e petrolio": 0.013
+  },
+  "lungo": {
+   "industria": 0.553,
+   "servizi": 0.127,
+   "dettaglio": 0.115,
+   "miniere e petrolio": 0.11,
+   "trasporti e telecomunicazioni": 0.065,
+   "ingrosso": 0.016,
+   "agricoltura": 0.011,
+   "costruzioni": 0.003
+  }
+ },
+ "due_cifre": {
+  "corto": {
+   "73": 0.192,
+   "37": 0.1,
+   "35": 0.092,
+   "28": 0.089,
+   "55": 0.073
+  },
+  "lungo": {
+   "28": 0.166,
+   "38": 0.089,
+   "73": 0.079,
+   "13": 0.055,
+   "34": 0.047
+  }
+ },
+ "voce_dei_titoli_scelti": {
+  "corto": {
+   "voce1": 0.604,
+   "voce3": 0.226,
+   "voce2": 0.169
+  },
+  "lungo": {
+   "voce1": 0.542,
+   "voce2": 0.298,
+   "voce3": 0.161
+  }
+ },
+ "quota_corti_non_piu_attivi": 0.16153846153846155,
+ "mesi_accesi_negoziati": 31,
+ "mesi_negoziabili": 104
+}
