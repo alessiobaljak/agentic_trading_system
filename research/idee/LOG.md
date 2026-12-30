@@ -31,3 +31,4 @@ file delle prove; la riga nel registro la scrive la sessione principale.
 | 29 dic 2026, sera (ordini in attesa, richiesta del proprietario) | idee 343-350; prove 311 e 312. Rapporto: research/scout/idee_2026-12-29_ordini_in_attesa.md |
 | 30 dic 2026, notte (ordini in attesa, seguito) | regole delle prove 313 (idea 346, ordini profondi sulle monete appena quotate) e 314 (idea 345, ordine sulla moneta che si stacca dalle simili) |
 | 30 dic 2026, mattina (ordini in attesa, seguito) | regole della prova 315 (idea 348, funding estremo) e regole pronte ma senza numero per l'idea 347 (leva massima abbassata: casi troppo pochi per un verdetto) |
+| 30 dic 2026, giro delle 07:15 | idee 351-358; prove 316 (tendenza pesata per il volume) e 317 (salienza, con l'idea 339); calendario gratuito degli sblocchi (idea 349). Rapporto: research/scout/idee_2026-12-30_mattina.md |
