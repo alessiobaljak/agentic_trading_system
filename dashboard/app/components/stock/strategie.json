@@ -12121,9 +12121,14 @@
   {
    "numero": 245,
    "nome": "Comprare il fondo rimasto indietro rispetto ai fondi uguali a lui",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (10,3% contro 14,7% l'anno: il fondo rimasto indietro quasi mai recupera)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -12200,7 +12205,7 @@
    "numero": 247,
    "nome": "Fusioni pagate in azioni: comprare la società presa e vendere chi la compra",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

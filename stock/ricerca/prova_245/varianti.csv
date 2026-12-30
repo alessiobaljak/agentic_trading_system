@@ -1,0 +1,4 @@
+ora_utc,prova,variante,parametri,impronta,scala,commit,seme,operazioni,rendimento_totale,annuo,discesa,sharpe,costi_dollari,esito,note
+2026-12-30T18:04:01+00:00,245,V1,"{""esteri"": false, ""soglia"": -0.005}",ecfb765042,giornaliera,bf7376e0,245,453,1.18415,0.10279,-0.34361,0.6199,1361.22,"esame intero: no (t robusto 1.61 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",punto1=False
+2026-12-30T18:04:01+00:00,245,V2,"{""esteri"": false, ""soglia"": -0.01}",42ff7f35be,giornaliera,bf7376e0,245,286,1.47351,0.12011,-0.33998,0.7085,1031.96,"esame intero: no (t robusto 1.88 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",punto1=False
+2026-12-30T18:04:01+00:00,245,V3,"{""esteri"": true, ""soglia"": -0.005}",95370ca4c3,giornaliera,bf7376e0,245,145,1.71611,0.13332,-0.3396,0.7724,514.81,"esame intero: no (t robusto 2.08 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",punto1=False
