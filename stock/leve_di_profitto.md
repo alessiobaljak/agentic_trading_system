@@ -614,3 +614,4 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 227 (fondi indice e numero di azioni) **non passa il 2016-2024**: rende quanto i soldi fermi. Numeri in `REGISTRO.md`.
 * 231 (vendite obbligate dei fondi a volatilità fissa) **non passa il 2016-2024**: il calcolo delle loro vendite non aiuta. Numeri in `REGISTRO.md`.
 * 229 (giornate con gli investitori) **non passa il 2016-2024**: pochi eventi e guadagno di pochi titoli. Numeri in `REGISTRO.md`.
+* 230 (azioni con gli stessi grandi proprietari) **non passa il 2016-2024**: scegliere a caso rende di più. Numeri in `REGISTRO.md`.
