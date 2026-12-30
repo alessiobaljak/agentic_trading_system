@@ -1,19 +1,19 @@
 {
- "dati_fino_a": "BTCUSDT-1m-2026-12-27.zip",
+ "dati_fino_a": "BTCUSDT-1m-2026-12-28.zip",
  "procedure": {
   "N-001": {
-   "trade": 323,
+   "trade": 325,
    "netto": {
-    "n": 323,
-    "giorni": 67,
-    "media": -0.012549706321962485,
-    "basso": -0.027426660600632154,
-    "alto": 0.004673437422760165,
-    "p": 0.9278072192780722
+    "n": 325,
+    "giorni": 68,
+    "media": -0.012639180298984736,
+    "basso": -0.027248106668717263,
+    "alto": 0.004438848795606053,
+    "p": 0.9298070192980702
    },
-   "netto_doppio": -0.01434103759131233,
-   "caso_netto": -0.005663315769077047,
-   "senza_migliore": -0.016075681933591143,
+   "netto_doppio": -0.01443056491436935,
+   "caso_netto": -0.005445399105755449,
+   "senza_migliore": -0.016145168026048477,
    "per_moneta": {
     "1000BONKUSDT": {
      "trade": 1,
@@ -232,8 +232,8 @@
      "netto": -0.04523213247429098
     },
     "PROMUSDT": {
-     "trade": 11,
-     "netto": -0.018711901782177662
+     "trade": 12,
+     "netto": -0.014209373540459756
     },
     "PYTHUSDT": {
      "trade": 1,
@@ -352,15 +352,15 @@
      "netto": -0.16781366979613446
     },
     "ZETAUSDT": {
-     "trade": 14,
-     "netto": 0.0027591664611455605
+     "trade": 15,
+     "netto": -0.003391237455903705
     },
     "ZROUSDT": {
      "trade": 1,
      "netto": -0.029840057224606562
     }
    },
-   "esito": "in corso (323 trade chiusi su 400; per passare prima serve p entro 0.0109)"
+   "esito": "in corso (325 trade chiusi su 400; per passare prima serve p entro 0.0110)"
   },
   "N-002": {
    "trade": 319,
@@ -373,7 +373,7 @@
     "p": 0.7905209479052094
    },
    "netto_doppio": -0.006230224744855225,
-   "caso_netto": -0.0018119115759826212,
+   "caso_netto": -0.0021934607571996246,
    "senza_migliore": -0.007346496306011,
    "per_moneta": {
     "1000BONKUSDT": {
@@ -766,7 +766,7 @@
     "p": 0.5026497350264973
    },
    "netto_doppio": -0.001880035945036838,
-   "caso_netto": 0.008672218341313905,
+   "caso_netto": 0.007178643545191616,
    "senza_migliore": -0.019774990601339842,
    "per_moneta": {
     "1000BONKUSDT": {
