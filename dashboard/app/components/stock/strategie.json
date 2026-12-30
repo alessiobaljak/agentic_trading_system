@@ -11642,9 +11642,14 @@
   {
    "numero": 234,
    "nome": "Comprare di notte le società estere che a New York costano meno che a casa loro",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "A (1,7% contro 14,6% l'anno: lo scarto rientra ma vale meno delle spese)",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

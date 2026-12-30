@@ -1,0 +1,20 @@
+"""Prova 234: universo fisso (dalle regole) e percorsi."""
+from pathlib import Path
+QUI = Path(__file__).parent
+D = QUI.parent / "dati" / "p234"
+GIAPPONE = "TM:7203.T HMC:7267.T SONY:6758.T MUFG:8306.T SMFG:8316.T MFG:8411.T NMR:8604.T TAK:4502.T IX:8591.T"
+GB = "BP:BP.L SHEL:SHEL.L HSBC:HSBA.L BCS:BARC.L LYG:LLOY.L NWG:NWG.L VOD:VOD.L GSK:GSK.L AZN:AZN.L DEO:DGE.L UL:ULVR.L BTI:BATS.L RIO:RIO.L BHP:BHP.L NGG:NG.L PUK:PRU.L RELX:REL.L WPP:WPP.L PSO:PSON.L SNN:SN.L BT:BT-A.L IHG:IHG.L"
+EURO = "ASML:ASML.AS SAP:SAP.DE SNY:SAN.PA TTE:TTE.PA ING:INGA.AS PHG:PHIA.AS SAN:SAN.MC BBVA:BBVA.MC TEF:TEF.MC E:ENI.MI STLA:STLAM.MI STM:STMPA.PA NOK:NOKIA.HE DB:DBK.DE BUD:ABI.BR ORAN:ORA.PA RACE:RACE.MI AEG:AGN.AS FMS:FME.DE CRH:CRH.L"
+SVIZZERA = "NVS:NOVN.SW UBS:UBSG.SW ABB:ABBN.SW ALC:ALC.SW LOGI:LOGN.SW"
+DANIMARCA = "NVO:NOVO-B.CO GMAB:GMAB.CO"
+AUSTRALIA = "WDS:WDS.AX"
+HK = "BABA:9988.HK JD:9618.HK BIDU:9888.HK NTES:9999.HK TCOM:9961.HK BILI:9626.HK LI:2015.HK XPEV:9868.HK NIO:9866.HK YUMC:9987.HK PTR:0857.HK SNP:0386.HK CHL:0941.HK LFC:2628.HK"
+AREE = {"Giappone": GIAPPONE, "Gran Bretagna": GB, "Area euro": EURO, "Svizzera": SVIZZERA, "Danimarca": DANIMARCA, "Australia": AUSTRALIA, "Hong Kong": HK}
+CASA = {a.split(":")[0]: a.split(":")[1] for v in AREE.values() for a in v.split()}
+AREA = {a.split(":")[0]: k for k, v in AREE.items() for a in v.split()}
+CAMBIO = {"Giappone": "FXY", "Gran Bretagna": "FXB", "Area euro": "FXE", "Svizzera": "FXF", "Danimarca": "FXE", "Australia": "FXA", "Hong Kong": None}
+FX = {s: CAMBIO[AREA[s]] for s in CASA}
+FX["CRH"] = "FXB"
+ASOF = {"CHL": "2020-12-01", "LFC": "2022-08-01", "PTR": "2022-08-01", "SNP": "2022-08-01", "ORAN": "2024-09-01", "BT": "2019-08-01", "ABB": "2023-05-01"}
+VALUTE = ["FXY", "FXB", "FXE", "FXF", "FXA"]
+AMERICA = sorted(CASA) + ["SPY"]
