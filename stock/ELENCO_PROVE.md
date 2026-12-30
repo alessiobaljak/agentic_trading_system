@@ -251,6 +251,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 231 | Alleggerire la borsa prima delle vendite obbligate dei fondi a rischio fisso | no | B (12,8% contro 14,4% l'anno e discesa peggiore: a caso si fa meglio 84 volte su 100) | non aperto |
 | 232 | Comprare le azioni che di solito vanno meglio in quel giorno della settimana | in corso | in calcolo | non aperto |
 | 233 | Comprare quello che comprano i piccoli investitori | in corso | in coda (dati da scaricare per alcuni giorni) | non aperto |
+| 234 | Comprare di notte le società estere che a New York costano meno che a casa loro | in corso | in calcolo | non aperto |
+| 235 | Comprare protezione contro i crolli solo quando costa poco | in corso | in coda | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
