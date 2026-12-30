@@ -11462,7 +11462,7 @@
    "numero": 230,
    "nome": "Comprare le azioni vendute per forza, riconosciute da chi ha gli stessi grandi proprietari",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
@@ -11500,9 +11500,14 @@
   {
    "numero": 231,
    "nome": "Alleggerire la borsa prima delle vendite obbligate dei fondi a rischio fisso",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (12,8% contro 14,4% l'anno e discesa peggiore: a caso si fa meglio 84 volte su 100)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

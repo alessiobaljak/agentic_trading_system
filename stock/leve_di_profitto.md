@@ -612,3 +612,4 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 220 (dopo l'emissione di un'obbligazione convertibile) **non passa il 2016-2024**: rende un po' più dello SPY perché sono titoli più mossi, non per l'evento (a caso va altrettanto bene 62 volte su 100). Numeri in `REGISTRO.md`.
 * 221 bis (società che alzano le proprie previsioni) **non passa il 2016-2024**: comprate all'apertura dopo l'annuncio rendono meno dello SPY. Numeri in `REGISTRO.md`.
 * 227 (fondi indice e numero di azioni) **non passa il 2016-2024**: rende quanto i soldi fermi. Numeri in `REGISTRO.md`.
+* 231 (vendite obbligate dei fondi a volatilità fissa) **non passa il 2016-2024**: il calcolo delle loro vendite non aiuta. Numeri in `REGISTRO.md`.

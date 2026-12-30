@@ -1,0 +1,15 @@
+{
+ "giorni_con_quota_A_diversa": 0,
+ "annuo_A_rifatto_senza_spese_asta": 0.12891191939028745,
+ "scarto_massimo_giornaliero_col_conto": 4.439005010457506e-05,
+ "ultimo_quarto_ora_rendimento": {
+  "medio": -5.928857532902526e-05,
+  "deviazione": 0.0025062473897410945,
+  "massimo": 0.03211852333839748
+ },
+ "errore_stima_flusso": {
+  "mediano_assoluto": 0.0010536694866077334,
+  "p90": 0.008282674301898064,
+  "massimo": 0.11814464351549625
+ }
+}
