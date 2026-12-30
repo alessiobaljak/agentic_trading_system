@@ -50,4 +50,19 @@ Per variante e per anno: netto, lordo, spese, funding, entrate, durata media, qu
 * **I tre gruppi**: F5 sotto −5%, fra −5% e 0, da 0 in su, con la serie settimanale della base F5 usata dalla funzione della compagna. Senza guadagno medio nel primo gruppo è un no.
 
 ## Chiuso prima del calcolo
-(da compilare dopo la verifica di strategy-researcher)
+Verifica di strategy-researcher del 30 dicembre 2026, senza rendimenti; scelte adottate dalla sessione principale prima del calcolo. Dove precisano il testo sopra, valgono queste.
+
+1. **Ore mancanti**: 133 coppie moneta-giorno fra le affollate su 28.944 (117 nel 2024) hanno la candela giornaliera ma non le ore. Non si scarica adesso, perché altre prove leggono gli stessi file: un'ora assente non fa scattare niente e si conta. Se una variante passa, o manca un solo criterio con una base, si rifà con le ore complete e con i giorni riempiti
+   del 2022 prima della revisione (backlog P60 e P72).
+2. **Universo**: `non_monete` tolte per nome; 60 chiusure finite; volume medio sui giorni presenti; parità per nome; rilanciate come monete distinte; serve la candela del giorno d; meno di 20 con funding positivo = meno affollate. Riferimento: le 20 somme più basse di qualunque segno.
+3. **Livello e A** sui giorni presenti della finestra. Niente entrate se manca la giornaliera del giorno d.
+4. **Stop**: nella candela d'entrata, minimo sotto lo stop (stretto); dopo, minimo o apertura pari o sotto. M usa la chiusura del giorno d dalle 00:00 di d+1.
+5. **Attesa**: uscita nel giorno e, rientro da e+7.
+6. **Ordine nell'ora**: uscite a tempo, stop aggiornati, ordini; un posto liberato da uno stop vale dall'ora dopo. Con 10 posti pieni si annullano tutti gli ordini rimasti del giorno.
+7. **Capitale**: valore alle 00:00, posizioni aperte comprese. Minimi fissi 100 / 20 / 5 USDT.
+8. **C**: Bitcoin alla chiusura dell'ora d'entrata e di stop, all'apertura delle 00:00 nell'uscita a tempo; sotto 100 USDT si arrotonda a 100.
+9. **Funding**: regolamenti dopo l'ora d'entrata fino all'uscita compresa, sul prezzo dell'ora; nei giorni stimati, la stima del pannello.
+10. **Buchi e fine**: uscita al primo prezzo disponibile; moneta finita: ultima chiusura; il 31 dicembre 2024 si chiude tutto.
+11. **Ritardo**: apertura dell'ora dopo, stessi posti, A, capitale e data d'uscita. Lo scarto del 2% si aggiunge a quello normale, solo sugli stop.
+12. **Serie**: conto dal 1° gennaio 2021, 208 settimane dalle 00:00 del lunedì. Gruppi con la base F5: sotto −5%, da −5% a sotto 0, da 0 in su. «Passa come compagna» = con almeno una base. Riferimento «quanto o più» = netto composto 2021-2024.
+13. **Cancello** (entrate 2021 / 2022 / 2023 / 2024): A e C 380 / 306 / 400 / 370; B 264 / 152 / 251 / 236; riferimento 422 / 322 / 377 / 364. Nessun anno sotto 30.
