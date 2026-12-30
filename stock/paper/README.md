@@ -10,7 +10,7 @@ giorni di borsa del mese) e la **96** (variante 4, SPY fuori quando la volatilit
 2026: la **116** (versione V5 «quota dosata», il DIX e la GEX di SqueezeMetrics), dal 21/12/2026.
 
 ## Cosa segue
-Diciassette linee, ognuna parte da 100:
+Diciassette linee, ognuna parte da **10.000 $** (nel file `valore` è un indice da 100; pagina e stato lo mostrano in dollari; controllo in `stock/test_base_10mila.py`). Anno per anno contro lo SPY: `CONFRONTO_SPY.md`.
 
 | Linea | Cosa | Base del rendimento |
 |---|---|---|

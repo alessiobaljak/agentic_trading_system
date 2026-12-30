@@ -153,6 +153,7 @@ RITARDO_ALPACA = timedelta(minutes=16)              # Alpaca gratuito non da' gl
 LINEE = LINEE_60_61 + LINEE_35 + LINEE_20_50 + LINEE_56 + LINEE_13 + LINEE_13_LEVA + LINEE_88_96 + LINEE_116 + LINEE_153
 URL_CBOE = "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/{s}_History.csv"
 SIMBOLI = ["SPY"] + list(P61.CLASSI)
+BASE_DOLLARI = 10_000.0                             # da quanto parte ogni linea, uguale per tutte (il proprietario, 30/12/2026); nel file resta l'indice da 100
 COLONNE = ["data", "linea", "tipo", "quota", "lordo", "costi", "rendimento_netto", "valore"]
 # Le fonti di ogni linea (le chiavi dei dati scaricati): una fonte non arrivata ferma solo queste linee (linee_ferme)
 FONTI = {**{n: ("SPY", "DFF", "DTB3") for n in V60}, **{n: tuple(SIMBOLI) + ("DFF",) for n in V61}, "SPY": ("SPY",), "SPY-apertura": ("SPY",),
@@ -1653,6 +1654,11 @@ def scrivi_nuove(f: Path, righe: list) -> tuple[int, list]:
 
 
 # ------------------------------------------------------------------ stato
+def _dollari(indice: float) -> str:
+    """L'indice del file (partenza 100) in dollari, da 10.000 a linea, scritto all'italiana."""
+    return f"{indice / 100 * BASE_DOLLARI:,.0f} $".replace(",", ".")
+
+
 def _prossima(d, prova: int) -> date:
     x = prossimo_giorno(d)
     while not (chiude_settimana(x) if prova == 60 else chiude_mese(x)):
@@ -1683,7 +1689,7 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
          f"chiusura del 18/12/2026, uscita all'asta d'apertura del giorno dopo; 88 e 96: prima decisione alla chiusura del 18/12/2026 (88: IEF "
          f"comprato alla chiusura di T-3 e venduto alla chiusura di T0, l'ultimo giorno di borsa del mese; 96: decisione dopo la chiusura, ordine "
          f"all'apertura del giorno dopo); 116: quota di SPY (50%, 100% o 125%) decisa dal DIX e dalla GEX del giorno t, ordine all'apertura di "
-         f"t+2, prima quota dal DIX del 17/12/2026, partenza e primo ordine all'apertura del 21/12/2026; ogni linea da 100. "
+         f"t+2, prima quota dal DIX del 17/12/2026, partenza e primo ordine all'apertura del 21/12/2026; ogni linea da 10.000 $ (nel file un indice da 100). "
          f"Le 60 rendono da apertura ad apertura (confronto: SPY-apertura); le 61 da chiusura a chiusura (confronto: SPY); la 35 e' nel QQQ solo "
          "nei giorni del segnale, liquidita' (zero) negli altri (confronto: QQQ tenuto, comprato all'apertura del 18/12); la 20, la 50 e la 56 sono "
          "nello SPY o fuori (zero, contanti tolti), da chiusura a chiusura (confronto: SPY dalla chiusura del 17/12; per la 56 del 18/12); la 13 e' "
@@ -1701,7 +1707,7 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
     prov = len(m["SPY"]) > 0 and DECISIONE_INIZIALE not in m["SPY"].index     # senza lo SPY (fonte ferma) non e' un'attesa
     if prov:
         L.append(f"**In attesa**: la chiusura del 15/12/2026 non c'e' ancora; sotto le quote **provvisorie** calcolate sulla chiusura del {ultimo} (non scritte nel file).")
-    L += ["", "| Linea | Valore | Da inizio | Confronto sulla stessa base | Differenza | Quota o posizioni ora |", "|---|---|---|---|---|---|"]
+    L += ["", "| Linea | Valore (da 10.000 $) | Da inizio | Confronto sulla stessa base | Differenza | Quota o posizioni ora |", "|---|---|---|---|---|---|"]
     ult, val = {}, {}
     for r in righe_file:
         ult[r["linea"]] = r
@@ -1730,10 +1736,10 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
         diff = "" if n in ("SPY", "SPY-apertura", "QQQ") else f"{(v - vb):+.2f} punti"
         q = r["quota"].replace("|", " ")
         if n == LINEE_13[0]:
-            q += "; " + ", ".join(f"{k[8:]} {float(ult[k]['valore']):.2f}" for k in LINEE_13[1:] if k in ult)
+            q += "; " + ", ".join(f"{k[8:]} {_dollari(float(ult[k]['valore']))}" for k in LINEE_13[1:] if k in ult)
         if n in ferme:
             q += f" (**ferma** in questo giro, righe fino al {r['data']})"
-        L.append(f"| {n} | {v:.2f} | {v - 100:+.2f}% | {conf} | {diff} | {q} |")
+        L.append(f"| {n} | {_dollari(v)} | {v - 100:+.2f}% | {conf} | {diff} | {q} |")
     L += ["", "## Ultima decisione"]
 
     def ferma(n):                                        # una linea ferma: il motivo al posto della decisione (l'errore e' nelle fonti)
