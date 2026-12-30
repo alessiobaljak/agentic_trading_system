@@ -45,3 +45,7 @@ Passati: 2.264 sedute (2016-01-04 / 2024-12-31), nessuna doppia né a volume zer
 
 ## Proposta per ripartire (decide la sessione principale)
 (1) tenere il prezzo d'asta di Alpaca; (2) in C, il 2020-03-16 vendere alla riapertura delle 09:45 (un ordine a mercato mandato alle 09:31 si esegue lì). Proponendolo ho visto i prezzi di quel giorno: rispetto a saltare la vendita, questa è la scelta sfavorevole a C.
+
+## Ripresa (2026-12-30 11:25:56, ora universale, ancora prima di ogni rendimento)
+* Applicata l'«Aggiunta sui dati» di REGOLE.md: per il 12/8/2016 vale l'asta di Alpaca; in C l'entrata è la prima barra al minuto dalle 09:31 in poi, senza limite di 5 minuti (sostituisce quella frase della lettura 7). Il controllo su Yahoo esclude il solo 12/8/2016. La ricopertura delle 15:50 non cambia.
+* Precisazione alle letture 10 e 11: il punto 3 è scritto sulla A. Per B lo calcolo con lo stesso sorteggio a quota 2,0 (con il suo debito). Per C (tiene già notte e seduta) il sorteggio non è definito: non lo calcolo. Il voto è sulla A.

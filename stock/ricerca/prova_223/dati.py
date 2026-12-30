@@ -46,7 +46,7 @@ def aste():
 
 
 def minuti(cal, chiusura):
-    """Per ogni seduta: apertura della prima barra dalle 09:31 e dalle (chiusura - 10'), entro 5 minuti, e il massimo fra le due."""
+    """Per ogni seduta: apertura della prima barra dalle 09:31 in poi e dalle (chiusura - 10', entro 5 minuti), e il massimo fra le due."""
     f = DEST / "minuti.csv"
     if not f.exists():
         R = []
@@ -61,7 +61,7 @@ def minuti(cal, chiusura):
             d.index = pd.DatetimeIndex(pd.to_datetime(d.t, utc=True)).tz_convert(NY).tz_localize(None)
             for g in giorni:
                 a, u = g + pd.Timedelta("09:31:00"), chiusura[g] - pd.Timedelta(minutes=10)
-                e = d[a:a + pd.Timedelta(minutes=5)]; x = d[u:u + pd.Timedelta(minutes=5)]
+                e = d[a:u - pd.Timedelta(minutes=1)]; x = d[u:u + pd.Timedelta(minutes=5)]
                 corpo = d[a:u - pd.Timedelta(minutes=1)]
                 R.append((g, e.o.iloc[0] if len(e) else None, x.o.iloc[0] if len(x) else None, corpo.h.max() if len(corpo) else None,
                           str(e.index[0].time()) if len(e) else "", str(x.index[0].time()) if len(x) else ""))
@@ -97,7 +97,7 @@ def controlli():
     if max(n["aste_ap_mancanti"], n["aste_ch_mancanti"]) > 5: err.append("aste mancanti")
     if n["grezze_corrette"] > 1e-9: err.append("grezze diverse dalle corrette")
     if n["yahoo_mancanti"] or n["yahoo_ch"] > .005: err.append("chiusure lontane da Yahoo")
-    if n["yahoo_ap"] > .01: err.append("aperture lontane da Yahoo")
+    if dap.drop(pd.Timestamp("2016-08-12")).max() > .01: err.append("aperture lontane da Yahoo")   # 12/8/2016: REGOLE.md «Aggiunta sui dati»
     if n["manca0931"] or n["manca1550"]: err.append("barre al minuto mancanti")
     if n["d931"] > .03: err.append("09:31 lontana dall'asta")
     n["yahoo_ap_media_pb"] = float(dap.mean() * 1e4); n["yahoo_ch_media_pb"] = float(dch.mean() * 1e4)

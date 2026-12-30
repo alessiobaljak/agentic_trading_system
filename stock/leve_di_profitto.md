@@ -606,3 +606,4 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 ## 30 dicembre 2026, giro delle 7:43 (219)
 * 219 (contrasto fra i conti di ieri e quelli di oggi) **non passa il 2016-2024**: 4,1 punti base per giorno operativo prima delle spese, 0,7 dopo. Numeri in `REGISTRO.md`.
 * 222 (il balzo del terzo venerdì del mese) **non passa il 2016-2024**: il balzo c'era fino al 2020 e poi è sparito. Numeri in `REGISTRO.md`.
+* 223 (oro solo di notte) **non passa il 2016-2024**: la notte rende 11,0% l'anno senza spese e il giorno −1,0%, ma con le spese 8,7% e due anni in perdita. Numeri in `REGISTRO.md`.
