@@ -1143,6 +1143,9 @@ valutare come ridurre i push che arrivano a Vercel (per esempio pubblicare solo 
 24 ore circa 110 salvataggi sul ramo, solo 23 con `dashboard/`. **Proposta (serve l'ok del proprietario, tocca la regola «un solo branch» e un passo suo su Vercel)**: un ramo `dashboard` che GitHub aggiorna da solo soltanto
 quando cambia `dashboard/`; su Vercel, Settings → Git → Production Branch = `dashboard`; in `dashboard/vercel.json` le pubblicazioni spente sul ramo di lavoro (`git.deploymentEnabled`). Le pubblicazioni scendono a circa 20 al giorno.
 Dopo: leggere i giorni del paper delle azioni direttamente dal repository, senza una pubblicazione al giorno.
+**30 dicembre, 11:17 UTC: terzo blocco**, proprio sul commit che toglie gli ordini sotto il prezzo dalla dashboard (322c289). Causa: più di 100 salvataggi in 24 ore fra le due sessioni e la macchina (la ricerca di oggi ne ha fatti circa 35 da sola); contano anche quelli che non toccano `dashboard/`.
+Da oggi: la sessione crypto raccoglie i salvataggi e li manda in gruppo (uno per prova finita, non uno per passaggio). Rimedio vero, serve un passo del proprietario: su Vercel un indirizzo di pubblicazione («Deploy Hook») salvato come segreto di GitHub, e un lavoro di GitHub che lo chiama solo quando cambia
+`dashboard/`; poi si spengono le pubblicazioni automatiche (`vercel.json`, `git.deploymentEnabled`).
 
 ### P50. G1 con la tendenza nel paper: i punti aperti della revisione del 19 dicembre 2026 (`reviews/reports/2026-12-19-paper-g1-tendenza.md`)
 Approvato in due giri (C401 giro lungo, C402 confronto non alla pari e C407 chiusi: G1T e G1TM partono dalla decisione di G1, circa +35 secondi a
