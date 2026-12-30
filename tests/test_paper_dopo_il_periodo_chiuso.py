@@ -30,10 +30,12 @@ def test_nessuna_strategia_nel_paper_senza_il_2025_2026():
     assert not senza, f"prima si apre il periodo chiuso, poi il paper: {senza}"
 
 
-def test_le_strategie_tolte_restano_spente_e_visibili_con_lo_storico():
+def test_le_strategie_tolte_restano_spente_fuori_dalla_dashboard_e_con_lo_storico_salvato():
+    """Il 30 dicembre 2026 il proprietario, vedendole ancora in dashboard: tolte dalla pagina, ma definizione e storico non si cancellano."""
     assert not set(TOLTE) & _nel_paper()
     testo = (RADICE / "dashboard" / "app" / "lib" / "strategie.ts").read_text(encoding="utf-8")
     mesi = json.loads((RADICE / "dashboard" / "app" / "data" / "storico_mesi.json").read_text(encoding="utf-8"))["strategie"]
     for n in TOLTE:
         voce = testo[testo.index(f"ramo: 'paper_come_demo/{n}'"):].split("\n  },")[0]
         assert "tolta: {" in voce and mesi[f"paper_come_demo/{n}"]["mesi"]
+    assert "DI_PARTENZA.filter((s) => !s.tolta)" in testo

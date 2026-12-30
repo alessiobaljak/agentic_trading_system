@@ -54,7 +54,7 @@ export interface DefStrategia {
   finto?: boolean;
   /** gli ordini d'acquisto in attesa sotto il prezzo (bot/portafoglio/paper_rete.py): niente ribilanciamenti né pesi, solo acquisti nei crolli */
   rete?: boolean;
-  /** tolta dal paper: resta con il suo storico, ferma, in fondo alla pagina (il proprietario, 29 dicembre 2026) */
+  /** tolta dal paper: non si vede più da nessuna parte (il proprietario, 30 dicembre 2026); definizione, storico e dati su Firebase restano salvati */
   tolta?: { il: string; perche: string };
   /** nata dopo la chiusura del 2025-2026: niente «mese per mese» dal 2021 (il periodo chiuso non si apre) */
   senzaPassato?: boolean;
@@ -168,7 +168,7 @@ const CONTO_DAL_28 = 1_000;
 const VALORE_AL_28: Record<string, number> = {
   f5: 11288.08, f5t: 9498.76, f5tc: 9510.05, f5tb: 9534.6, f5tl: 10000, g1: 10525.25, g1t: 9889.34, g1tm: 9570.54, g11: 10959.54, g1n: 10486.66,
 };
-export const STRATEGIE: DefStrategia[] = DI_PARTENZA.map((s) => {
+export const STRATEGIE: DefStrategia[] = DI_PARTENZA.filter((s) => !s.tolta).map((s) => {
   const nome = s.ramo.replace('paper_', '');
   return s.tipo === 'paper' && VALORE_AL_28[nome] ? {
     ...s, dal28: { ramo: `paper_mercato/${nome}`, valore: VALORE_AL_28[nome] },

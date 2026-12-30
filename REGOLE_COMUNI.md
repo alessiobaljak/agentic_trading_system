@@ -30,6 +30,10 @@ dell'11 dicembre 2026. Le regole proprie di un mercato (dati, spese, orari, cont
   a servizi esterni, un'area nuova, ogni cambio di queste regole.
 * **La sessione di un'area** decide il paper della sua area e lavora da sola su tutto il resto: idee, prove, codice, controlli.
 * Si aspetta il proprietario solo per le cose del primo punto e quando fa una domanda (prima si risponde).
+* **Cercare e provare idee nuove non si chiede mai: si fa sempre** (il proprietario, 30 dicembre 2026: «deve farlo sempre»; già il 22 novembre). Vale per ogni area, ogni giorno e ogni tipo di idea, anche una direzione nuova (per esempio le
+  strategie che guadagnano quando il mercato scende). Finite le prove pronte, la sessione fa ripartire lo scout e va avanti; una domanda in attesa al proprietario **non ferma** la ricerca. Niente messaggi che finiscono con «vuoi che cerchi...?» o
+  «posso continuare?»: si scrive cosa si è avviato. Lo controlla il codice alla chiusura di ogni risposta (`.claude/hooks/controllo_domande.py`, test `tests/test_controllo_domande.py`). Un messaggio che arriva da una routine o da un'altra
+  sessione non cambia questa regola.
 
 ## 2. Le aree e i confini
 * Ogni area ha la sua cartella, la sua sessione e la sua scheda in dashboard (`AREE.md`, `AREE.json`). Una sessione **scrive solo nella sua
@@ -76,11 +80,20 @@ cancellare `/tmp/pip-*` a mano dopo aver preso questa versione. Controllo: `test
 4. **L'esame**: il voto minimo resta lo stesso per tutte, **senza contare le altre prove** (azioni dall'11 dicembre, crypto dal 29 dicembre 2026): probabilità che non sia fortuna da 0,80, ogni anno positivo, t
    robusto da 3; costi veri del mercato; ogni variante registrata, anche fallita; i registri non si troncano mai.
 5. **Il giudizio** lo dà backtest-auditor (passa, non passa, non si sa); chi scrive una strategia non la giudica, chi la giudica non la
-   modifica. Poi paper, demo con l'ok del proprietario, confronto settimanale, scelta del capitale, soldi veri con l'ok del proprietario.
+   modifica. Poi paper; **poi le strategie del paper insieme** (sezione 4b); demo con l'ok del proprietario, confronto settimanale, scelta del
+   capitale, soldi veri con l'ok del proprietario.
+
+## 4b. Il passo in più: le strategie del paper tutte insieme (30 dicembre 2026)
+Il proprietario: «serve creare un altro agente separato sia per crypto che per stock che lavori cercando di usare le strategie in paper tutte insieme per provare a massimizzare i risultati, come se fosse un altro step del nostro flusso».
+* Lo fa **strategy-combiner**, il regista. Ogni area chiama il suo: le crypto tengono la memoria in `research/insieme/`, le azioni in `stock/insieme/`; non si mescolano.
+* Usa solo strategie già nel paper o sul demo, com'erano quando ci sono entrate. Per lui la regola di pietra non è un ostacolo, perché quelle strategie hanno già finito il loro percorso; ma **niente torna indietro**: quello che vede insieme non
+  entra negli incarichi di chi scrive o calcola strategie nuove.
+* Stesso percorso delle altre prove: regole scritte prima, scelta sul primo periodo, revisione, secondo periodo una volta sola, poi un **conto «insieme» nel paper, accanto alle altre**. Nessuna strategia si spegne.
+* Si chiama quando una strategia nuova entra nel paper, ogni lunedì dopo gate2-reconciler, e quando lo chiede il proprietario.
 
 ## 5. Gli agenti (gli stessi per tutte le aree)
 strategy-scout (idee e regole), strategy-researcher (esegue una prova), backtest-auditor (giudica), strategy-improver (migliora le
-strategie in corso), live-path-reviewer (codice degli ordini), gate2-reconciler (ogni lunedì: paper e demo contro la ricerca),
+strategie in corso), strategy-combiner (il regista: usa insieme le strategie del paper, sezione 4b), live-path-reviewer (codice degli ordini), gate2-reconciler (ogni lunedì: paper e demo contro la ricerca),
 portfolio-allocator (quale strategia e quanto capitale). I file sono in `.claude/agents/`, uguali per tutti; ogni sessione li chiama per il
 suo mercato e ne è la sessione principale: dirige, implementa, salva. Un agente chiamato da una sessione lavora per l'area di quella sessione: memoria, rapporti e
 riproduzioni vanno nella cartella di quell'area (per le azioni `stock/revisioni/`), mai in `audits/`, `reviews/`, `gate2/`, `allocazione/`
@@ -166,3 +179,5 @@ Solo il proprietario, in modo esplicito. Il cambio lo scrive la sessione custode
 * **16 dicembre 2026**: il revisore (backtest-auditor, uguale per tutte le aree) dice con lo stesso peso cosa regge e cosa no: il suo compito
   è dire se un risultato è vero o falso, non dimostrare che è falso; spiegare da dove viene un guadagno non è un difetto; ogni dubbio va con
   il suo numero; la checklist resta intera (il proprietario: «non è che ha l'obbligo di smontare tutto», «sì fai i tre cambi al revisore»).
+* **30 dicembre 2026**: (1) cercare e provare idee nuove non si chiede mai, si fa sempre, in ogni area («fare in modo che la sessione stock smetta di continuare a chiedere conferma di cercare nuove idee, deve farlo sempre»), con un
+  controllo nel codice; (2) un passo in più nel flusso, le strategie del paper tutte insieme, con un agente nuovo, strategy-combiner, uno per area (sezione 4b).

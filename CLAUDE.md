@@ -147,6 +147,10 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
   La sera: «se ordini sotto non hanno passato toglile ma questa idea [...] mi piaceva, cercane altre così»: i due conti con gli ordini sotto il prezzo (prova 305) sono tolti dal
   paper e restano in dashboard con lo storico; lo scout cerca altre idee con ordini in attesa.
 
+* **30 dicembre**: «fai in modo che la sessione stock smetta di continuare a chiedere conferma di cercare nuove idee, deve farlo sempre»: cercare e provare idee **non si chiede mai**, in ogni area (`REGOLE_COMUNI.md` sezione 1, controllo in
+  `.claude/hooks/controllo_domande.py`). Lo stesso giorno: «creare un altro agente separato sia per crypto che per stock che lavori cercando di usare le strategie in paper tutte insieme per provare a massimizzare i risultati, come se fosse un altro step del
+  nostro flusso»: nasce **strategy-combiner** (il regista), un passo fra il paper e la scelta del capitale (`REGOLE_COMUNI.md` sezione 4b, `research/insieme/`). Gli ordini sotto il prezzo restano fuori dal paper (tolti il 29).
+
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e
 `docs/audit_backtesting.md` per l'ultima revisione del motore di backtest.
@@ -310,13 +314,15 @@ Principio del proprietario: chi scrive una strategia non la valuta, chi la valut
 * **strategy-scout** (modello medio; dall'11 novembre): cerca idee nuove con un perché forte (dato mai usato, studio serio, fatto
   visto in avanti, idea del proprietario), controlla che non siano già provate e scrive le regole prima di ogni calcolo; tutte le idee
   con un perché forte che trova (non una o due: 22 novembre), nei giri delle 08:17 e delle 20:17 (12 dicembre: «almeno due volte al giorno») o quando la coda resta senza prove pronte. Non calcola e non giudica.
+* **strategy-combiner** (il regista; modello medio; dal 30 dicembre): usa **insieme** le strategie già nel paper per guadagnare di più sullo stesso conto (quote, posizioni unite, leva, chi usare e quando), regole scritte prima, al massimo tre versioni per
+  prova; quando una strategia nuova entra nel paper, ogni lunedì dopo gate2-reconciler e su richiesta. Non cambia né spegne strategie; il conto insieme entra accanto. Memoria `research/insieme/INDEX.md`; le azioni hanno il loro (`stock/insieme/`).
 * **portfolio-allocator** (modello medio; prima dei soldi veri il più potente; dall'8 novembre): ogni lunedì dopo gate2-reconciler,
   e prima di ogni proposta di demo combinato o di soldi veri, dice quale strategia o miscela usare in produzione e con quale
   capitale, con regole scritte prima (`allocazione/REGOLE.md`, da far approvare al proprietario). Propone, non esegue.
 * Dashboard, documentazione, raccolta dei dati e implementazione: la sessione principale. I subagent non si chiamano fra loro.
 
 Flusso: idea con un perché forte (strategy-scout o sessione principale) → regole scritte prima (committate dalla sessione principale, riga nel registro) → strategy-researcher in modalità verifica (le ambiguità delle regole si chiudono e si ricommittano prima del calcolo; dal 12 novembre) → strategy-researcher → se
-promettente, backtest-auditor → se PASS, paper (lo decide la sessione principale) → ok del proprietario → demo → gate2-reconciler
+promettente, backtest-auditor → se PASS, paper (lo decide la sessione principale) → **strategy-combiner** (le strategie del paper insieme: regole, calcolo, revisione, conto «insieme» accanto alle altre) → ok del proprietario → demo → gate2-reconciler
 ogni settimana → portfolio-allocator → ok del proprietario → soldi veri. Le strategie in corso: strategy-improver → (se una variante
 passa il suo esame) backtest-auditor → paper accanto all'originale. Ogni modifica al percorso degli ordini: live-path-reviewer → ok del proprietario → riavvio. La sessione principale
 aggiorna `research/INDEX.md` e `research/REGISTRO.md` dopo ogni gruppo di ricercatori.
