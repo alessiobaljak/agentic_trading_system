@@ -58,5 +58,9 @@
  "305": {
   "aperto": "2026-12-29 06:09 UTC",
   "motivo": "Il proprietario, 29 dicembre 2026, alla domanda «Calcolo anche il 2025 e il 2026 per le tre strategie nuove?»: «Si ma ordini sotto manca tutto 2025 e 2026 come è possibile ?». OA-B e OA-C (ordini d'acquisto sotto il prezzo, nel paper dal 28 dicembre), PASS tecnico in audits/reports/2026-12-27-PROVA_305.md; eccezione alle regole della prova, che non lo aprivano perché I-016 e J-010 del programma 5 avevano già visto quel periodo."
+ },
+ "314": {
+  "aperto": "2026-12-30 04:35 UTC",
+  "motivo": "la variante B ha passato l'esame sul 2021-2024 (t robusto 3,96, ogni anno positivo) e la revisione (PASS tecnico, audits/reports/2026-12-30-PROVA_314.md); criterio e programma committati prima; 1 gennaio 2025 - 27 dicembre 2026, variante B sola"
  }
 }
