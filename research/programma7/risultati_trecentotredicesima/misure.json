@@ -1,0 +1,1506 @@
+{
+ "dati": {
+  "monete": 387,
+  "scarico": {
+   "file": 1346,
+   "sha256_elenco": "0c1f166833cb33781cf67765b06f63b659d26f13d6d1dbfee97728dadd70d053"
+  }
+ },
+ "A": {
+  "settimane": {
+   "settimane": 208,
+   "annuo": 0.03394968536768103,
+   "volatilita": 0.05798552869315808,
+   "sharpe": 0.5854854846169035,
+   "discesa_max": -0.06558078049718097,
+   "asimmetria": -1.6466356966837938,
+   "curtosi": 14.157020763390129
+  },
+  "anni": {
+   "2021": {
+    "netto": 0.10565623751763242,
+    "lordo": 0.10982707430194211,
+    "spese": 0.0054075857324742856,
+    "funding": -0.0007062054312804039
+   },
+   "2022": {
+    "netto": 0.004848945593743714,
+    "lordo": 0.005688763962918408,
+    "spese": 0.0010138779309672285,
+    "funding": 0.0004260080721034065
+   },
+   "2023": {
+    "netto": 0.04625767641049228,
+    "lordo": 0.050933144226229535,
+    "spese": 0.004767038149507737,
+    "funding": 0.0004196152042349154
+   },
+   "2024": {
+    "netto": -0.02125734205650376,
+    "lordo": -0.01261115370082147,
+    "spese": 0.005637783340554179,
+    "funding": -0.0006564205269349034
+   }
+  },
+  "fuori_dalle_settimane": {
+   "2021-01-01": 0.0,
+   "2021-01-02": 0.0,
+   "2021-01-03": 0.0,
+   "2024-12-30": 0.0,
+   "2024-12-31": 0.0
+  },
+  "conto": {
+   "finale": 1.1377008330879712,
+   "netto_composto": 0.1377008330879712,
+   "minimo": 0.993624218588763,
+   "quando_minimo": "2021-01-07 18:00",
+   "peggiore_ora": -0.07455526619034103,
+   "quando_peggiore_ora": "2024-12-09 21:00",
+   "peggiore_giorno": -0.05041499999999943,
+   "quando_peggiore_giorno": "2021-04-18",
+   "peggiore_giorno_ai_minimi": -0.07190024404212725,
+   "discesa_ai_minimi": -0.10840668486763227,
+   "quando_discesa": "2023-11-09 16:00",
+   "discesa_alle_chiusure": -0.0662020036918245,
+   "max_posizioni": 16,
+   "max_esposizione": 0.8000000000000002
+  },
+  "entrate": {
+   "2021": {
+    "n": 156,
+    "netto": 0.01329265670337954,
+    "lordo": 0.014076585152475061,
+    "spese": 0.000693329393082516,
+    "funding": -9.059905601300111e-05,
+    "vinte": 0.6794871794871795,
+    "vincita_media": 0.06589146469138182,
+    "perdita_media": -0.09821681623118533,
+    "ore_medie": 2.019230769230769,
+    "somma_sul_conto": 0.10368272228636044,
+    "uscite": {
+     "obiettivo": 64,
+     "obiettivo all'apertura": 41,
+     "stop nell'ora d'entrata": 28,
+     "stop": 20,
+     "tempo": 3
+    }
+   },
+   "2022": {
+    "n": 33,
+    "netto": 0.003087544747232042,
+    "lordo": 0.0034437458455806543,
+    "spese": 0.0006145318342131186,
+    "funding": 0.0002583307358645048,
+    "vinte": 0.6363636363636364,
+    "vincita_media": 0.058811039994802146,
+    "perdita_media": -0.09442857193601563,
+    "ore_medie": 3.5454545454545454,
+    "somma_sul_conto": 0.005094448832932867,
+    "uscite": {
+     "obiettivo": 18,
+     "stop": 7,
+     "stop nell'ora d'entrata": 4,
+     "obiettivo all'apertura": 3,
+     "tempo": 1
+    }
+   },
+   "2023": {
+    "n": 148,
+    "netto": 0.006289990718717244,
+    "lordo": 0.006878565473910654,
+    "spese": 0.0006444921730089147,
+    "funding": 5.5917417815502824e-05,
+    "vinte": 0.6486486486486487,
+    "vincita_media": 0.057108566047210374,
+    "perdita_media": -0.08752891758003932,
+    "ore_medie": 4.844594594594595,
+    "somma_sul_conto": 0.04654593131850761,
+    "uscite": {
+     "obiettivo": 73,
+     "stop nell'ora d'entrata": 26,
+     "obiettivo all'apertura": 19,
+     "stop": 16,
+     "tempo": 14
+    }
+   },
+   "2024": {
+    "n": 163,
+    "netto": -0.0023162791582905856,
+    "lordo": -0.001544028417547188,
+    "spese": 0.000691693549569203,
+    "funding": -8.055719117419352e-05,
+    "vinte": 0.5828220858895705,
+    "vincita_media": 0.06093887984666884,
+    "perdita_media": -0.09068745717992507,
+    "ore_medie": 3.9263803680981595,
+    "somma_sul_conto": -0.018877675140068276,
+    "uscite": {
+     "obiettivo": 64,
+     "stop": 37,
+     "obiettivo all'apertura": 30,
+     "stop nell'ora d'entrata": 21,
+     "tempo": 11
+    }
+   },
+   "quattro_anni": {
+    "n": 500,
+    "netto": 0.005457817091909304,
+    "lordo": 0.006151883909537713,
+    "spese": 0.0006731396520700096,
+    "funding": -2.0927165558397278e-05,
+    "vinte": 0.636,
+    "vincita_media": 0.06129290258850017,
+    "perdita_media": -0.09210018943510112,
+    "ore_medie": 3.578,
+    "somma_sul_conto": 0.13644542729773262,
+    "uscite": {
+     "obiettivo": 219,
+     "obiettivo all'apertura": 93,
+     "stop": 80,
+     "stop nell'ora d'entrata": 79,
+     "tempo": 29
+    }
+   }
+  },
+  "conteggi": {
+   "2021": {
+    "ordini_ora": 30023,
+    "entrate": 156,
+    "ore_mancanti_con_ordine": 3,
+    "ordini_non_messi_senza_candela_precedente": 23
+   },
+   "2022": {
+    "ordini_ora": 13571,
+    "entrate": 33,
+    "ore_mancanti_con_ordine": 3,
+    "ordini_non_messi_senza_candela_precedente": 69
+   },
+   "2023": {
+    "ordini_ora": 46932,
+    "entrate": 148
+   },
+   "2024": {
+    "ordini_ora": 66954,
+    "entrate": 163,
+    "ore_mancanti_con_ordine": 7,
+    "ordini_non_messi_senza_candela_precedente": 7,
+    "ordini_tolti_dal_tetto": 621
+   }
+  },
+  "senza_funding": {
+   "2021": 5,
+   "2022": 0,
+   "2023": 0,
+   "2024": 0
+  },
+  "rinominati": {
+   "n": 3,
+   "netto": 0.05514444444444445,
+   "lordo": 0.05555555555555555,
+   "spese": 0.00041111111111111106,
+   "funding": 0.0,
+   "vinte": 1.0,
+   "vincita_media": 0.05514444444444445,
+   "perdita_media": 0.0,
+   "ore_medie": 1.3333333333333333,
+   "somma_sul_conto": 0.008271666666666668,
+   "uscite": {
+    "obiettivo": 3
+   }
+  },
+  "senza_rinominati": {
+   "n": 497,
+   "netto": 0.0051578978121153305,
+   "lordo": 0.005853672611875633,
+   "spese": 0.0006747213132830413,
+   "funding": -2.1053486477260846e-05,
+   "vinte": 0.6338028169014085,
+   "vincita_media": 0.06135145933272927,
+   "perdita_media": -0.09210018943510112,
+   "ore_medie": 3.591549295774648,
+   "somma_sul_conto": 0.12817376063106595,
+   "uscite": {
+    "obiettivo": 216,
+    "obiettivo all'apertura": 93,
+    "stop": 80,
+    "stop nell'ora d'entrata": 79,
+    "tempo": 29
+   }
+  },
+  "rinominati_elenco": [
+   {
+    "moneta": "LUNA2USDT",
+    "quando": "2022-09-13 12:00",
+    "netto": 0.05514444444444446,
+    "sul_conto": 0.002757222222222223,
+    "motivo": "obiettivo"
+   },
+   {
+    "moneta": "LUNA2USDT",
+    "quando": "2022-09-15 14:00",
+    "netto": 0.05514444444444446,
+    "sul_conto": 0.0027572222222222234,
+    "motivo": "obiettivo"
+   },
+   {
+    "moneta": "RENDERUSDT",
+    "quando": "2024-08-05 01:00",
+    "netto": 0.05514444444444442,
+    "sul_conto": 0.0027572222222222212,
+    "motivo": "obiettivo"
+   }
+  ],
+  "btc_giu": {
+   "n": 202,
+   "netto": -0.005725057187936736,
+   "lordo": -0.005022010457105695,
+   "spese": 0.0006796254067614342,
+   "funding": -2.3421324069608816e-05,
+   "vinte": 0.5792079207920792,
+   "vincita_media": 0.05920978428522378,
+   "perdita_media": -0.09510595662746356,
+   "ore_medie": 2.995049504950495,
+   "somma_sul_conto": -0.05782307759816104,
+   "uscite": {
+    "obiettivo": 83,
+    "stop nell'ora d'entrata": 55,
+    "obiettivo all'apertura": 29,
+    "stop": 24,
+    "tempo": 11
+   }
+  },
+  "btc_non_giu": {
+   "n": 298,
+   "netto": 0.013038154690999575,
+   "lordo": 0.013726134453369818,
+   "spese": 0.0006687432680174335,
+   "funding": -1.923649435281095e-05,
+   "vinte": 0.674496644295302,
+   "vincita_media": 0.0625054639889148,
+   "perdita_media": -0.08946626973045359,
+   "ore_medie": 3.9731543624161074,
+   "somma_sul_conto": 0.1942685048958937,
+   "uscite": {
+    "obiettivo": 136,
+    "obiettivo all'apertura": 64,
+    "stop": 56,
+    "stop nell'ora d'entrata": 24,
+    "tempo": 18
+   }
+  },
+  "senza_5_giorni_migliori": {
+   "giorni": {
+    "2021-03-31": 0.0238045580137205,
+    "2024-03-03": 0.019029232273591656,
+    "2023-12-04": 0.017071813277951042,
+    "2021-02-22": 0.015679252776467978,
+    "2023-04-19": 0.013588856476735467
+   },
+   "netto": 0.041488185654303456,
+   "anni": {
+    "2021": 0.06327714866362477,
+    "2022": 0.004848945593743714,
+    "2023": 0.014904578224837595,
+    "2024": -0.03953426756974443
+   }
+  },
+  "pesi": {
+   "somma": 0.13644542729773257,
+   "somma_dei_guadagni": 0.9745571511571528,
+   "migliori_1": 0.01070509338398227,
+   "somma_senza_migliori_1": 0.1257403339137504,
+   "peggiori_1": -0.005250035732312227,
+   "migliori_5": 0.04144562653171877,
+   "somma_senza_migliori_5": 0.09499980076601389,
+   "peggiori_5": -0.025857666194007888,
+   "migliori_10": 0.07012053623097877,
+   "somma_senza_migliori_10": 0.06632489106675388,
+   "peggiori_10": -0.05119911789984934
+  },
+  "migliori": [
+   {
+    "moneta": "DODOUSDT",
+    "quando": "2021-02-22 14:00",
+    "netto": 0.2141018676796454,
+    "sul_conto": 0.01070509338398227,
+    "motivo": "obiettivo all'apertura"
+   },
+   {
+    "moneta": "DENTUSDT",
+    "quando": "2021-04-03 18:00",
+    "netto": 0.19293359322602277,
+    "sul_conto": 0.009646679661301139,
+    "motivo": "obiettivo all'apertura"
+   },
+   {
+    "moneta": "GASUSDT",
+    "quando": "2023-11-10 16:00",
+    "netto": 0.15003749625636417,
+    "sul_conto": 0.007501874812818208,
+    "motivo": "obiettivo all'apertura"
+   },
+   {
+    "moneta": "LUNAUSDT",
+    "quando": "2021-02-22 14:00",
+    "netto": 0.14516874340527575,
+    "sul_conto": 0.007258437170263789,
+    "motivo": "obiettivo all'apertura"
+   },
+   {
+    "moneta": "1000SHIBUSDT",
+    "quando": "2021-05-21 16:00",
+    "netto": 0.1266708300670673,
+    "sul_conto": 0.006333541503353367,
+    "motivo": "obiettivo all'apertura"
+   }
+  ],
+  "peggiori": [
+   {
+    "moneta": "MTLUSDT",
+    "quando": "2021-04-05 00:00",
+    "netto": -0.10500071464624453,
+    "sul_conto": -0.005250035732312227,
+    "motivo": "stop"
+   },
+   {
+    "moneta": "BANUSDT",
+    "quando": "2024-12-04 00:00",
+    "netto": -0.10400811329648692,
+    "sul_conto": -0.005200405664824346,
+    "motivo": "stop"
+   },
+   {
+    "moneta": "MORPHOUSDT",
+    "quando": "2024-12-06 17:00",
+    "netto": -0.10321877108331165,
+    "sul_conto": -0.005160938554165583,
+    "motivo": "stop"
+   },
+   {
+    "moneta": "MYROUSDT",
+    "quando": "2024-03-15 02:00",
+    "netto": -0.10313719987347209,
+    "sul_conto": -0.005156859993673604,
+    "motivo": "stop"
+   },
+   {
+    "moneta": "ORDIUSDT",
+    "quando": "2023-11-11 18:00",
+    "netto": -0.10178852498064254,
+    "sul_conto": -0.005089426249032128,
+    "motivo": "stop"
+   }
+  ],
+  "esame": {
+   "probabilita": 0.8780529818138618,
+   "t": 1.2540916801914577,
+   "settimane_efficaci": 239,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 1.1470076569120746,
+   "ritardi": 4,
+   "t_semplice": 1.170970969233807,
+   "altre_prove": "non contano (29 dicembre 2026)",
+   "per_anno": {
+    "2021": 0.10298696153781874,
+    "2022": 0.005502796781020836,
+    "2023": 0.046184758603435405,
+    "2024": -0.018875775451550836
+   },
+   "ogni_anno_positivo": false,
+   "esito": "NON PROMETTENTE: anni non positivi 2024; t robusto 1.25 sotto 3"
+  },
+  "senza_tetto": {
+   "2021": {
+    "n": 156,
+    "netto": 0.01329265670337954,
+    "lordo": 0.014076585152475061,
+    "spese": 0.000693329393082516,
+    "funding": -9.059905601300111e-05,
+    "vinte": 0.6794871794871795,
+    "vincita_media": 0.06589146469138182,
+    "perdita_media": -0.09821681623118533,
+    "ore_medie": 2.019230769230769,
+    "somma_sul_conto": 0.10368272228636044,
+    "uscite": {
+     "obiettivo": 64,
+     "obiettivo all'apertura": 41,
+     "stop nell'ora d'entrata": 28,
+     "stop": 20,
+     "tempo": 3
+    }
+   },
+   "2022": {
+    "n": 33,
+    "netto": 0.003087544747232042,
+    "lordo": 0.0034437458455806543,
+    "spese": 0.0006145318342131186,
+    "funding": 0.0002583307358645048,
+    "vinte": 0.6363636363636364,
+    "vincita_media": 0.058811039994802146,
+    "perdita_media": -0.09442857193601563,
+    "ore_medie": 3.5454545454545454,
+    "somma_sul_conto": 0.005094448832932867,
+    "uscite": {
+     "obiettivo": 18,
+     "stop": 7,
+     "stop nell'ora d'entrata": 4,
+     "obiettivo all'apertura": 3,
+     "tempo": 1
+    }
+   },
+   "2023": {
+    "n": 148,
+    "netto": 0.006289990718717244,
+    "lordo": 0.006878565473910654,
+    "spese": 0.0006444921730089147,
+    "funding": 5.5917417815502824e-05,
+    "vinte": 0.6486486486486487,
+    "vincita_media": 0.057108566047210374,
+    "perdita_media": -0.08752891758003932,
+    "ore_medie": 4.844594594594595,
+    "somma_sul_conto": 0.04654593131850761,
+    "uscite": {
+     "obiettivo": 73,
+     "stop nell'ora d'entrata": 26,
+     "obiettivo all'apertura": 19,
+     "stop": 16,
+     "tempo": 14
+    }
+   },
+   "2024": {
+    "n": 163,
+    "netto": -0.0023162791582905856,
+    "lordo": -0.001544028417547188,
+    "spese": 0.000691693549569203,
+    "funding": -8.055719117419352e-05,
+    "vinte": 0.5828220858895705,
+    "vincita_media": 0.06093887984666884,
+    "perdita_media": -0.09068745717992507,
+    "ore_medie": 3.9263803680981595,
+    "somma_sul_conto": -0.018877675140068276,
+    "uscite": {
+     "obiettivo": 64,
+     "stop": 37,
+     "obiettivo all'apertura": 30,
+     "stop nell'ora d'entrata": 21,
+     "tempo": 11
+    }
+   },
+   "quattro_anni": {
+    "n": 500,
+    "netto": 0.005457817091909304,
+    "lordo": 0.006151883909537713,
+    "spese": 0.0006731396520700096,
+    "funding": -2.0927165558397278e-05,
+    "vinte": 0.636,
+    "vincita_media": 0.06129290258850017,
+    "perdita_media": -0.09210018943510112,
+    "ore_medie": 3.578,
+    "somma_sul_conto": 0.13644542729773262,
+    "uscite": {
+     "obiettivo": 219,
+     "obiettivo all'apertura": 93,
+     "stop": 80,
+     "stop nell'ora d'entrata": 79,
+     "tempo": 29
+    }
+   }
+  },
+  "controllo1": {
+   "2021": {
+    "n": 1335,
+    "netto": 0.0064465504996066335,
+    "lordo": 0.007153946422018904,
+    "spese": 0.0006973780143445387,
+    "funding": -1.0017908067724876e-05,
+    "vinte": 0.6426966292134831,
+    "vincita_media": 0.06414914495489575,
+    "perdita_media": -0.09734553764009579,
+    "ore_medie": 2.4082397003745317,
+    "somma_sul_conto": 0.4303072458487429,
+    "uscite": {
+     "obiettivo": 522,
+     "obiettivo all'apertura": 315,
+     "stop": 257,
+     "stop nell'ora d'entrata": 198,
+     "tempo": 43
+    }
+   },
+   "2022": {
+    "n": 601,
+    "netto": 0.010980673589694767,
+    "lordo": 0.011473798046351655,
+    "spese": 0.0006473150508778656,
+    "funding": 0.00015419059422098306,
+    "vinte": 0.6905158069883528,
+    "vincita_media": 0.05820448013177098,
+    "perdita_media": -0.09438427111439998,
+    "ore_medie": 3.820299500831947,
+    "somma_sul_conto": 0.3299692413703278,
+    "uscite": {
+     "obiettivo": 296,
+     "obiettivo all'apertura": 106,
+     "stop nell'ora d'entrata": 95,
+     "stop": 72,
+     "tempo": 32
+    }
+   },
+   "2023": {
+    "n": 1094,
+    "netto": 0.02100228795436716,
+    "lordo": 0.021603055273762117,
+    "spese": 0.0006562607638439177,
+    "funding": 5.5493444448967686e-05,
+    "vinte": 0.7760511882998172,
+    "vincita_media": 0.051952610437677,
+    "perdita_media": -0.08625005403881675,
+    "ore_medie": 6.478062157221206,
+    "somma_sul_conto": 1.1488251511038838,
+    "uscite": {
+     "obiettivo": 536,
+     "tempo": 191,
+     "stop nell'ora d'entrata": 172,
+     "obiettivo all'apertura": 167,
+     "stop": 28
+    }
+   },
+   "2024": {
+    "n": 1956,
+    "netto": -0.007352802827142078,
+    "lordo": -0.006602951141503093,
+    "spese": 0.000711599058713606,
+    "funding": -3.825262692537429e-05,
+    "vinte": 0.5649284253578732,
+    "vincita_media": 0.059767881834446396,
+    "perdita_media": -0.09450715835129632,
+    "ore_medie": 3.476993865030675,
+    "somma_sul_conto": -0.7191041164944951,
+    "uscite": {
+     "obiettivo": 680,
+     "stop nell'ora d'entrata": 426,
+     "obiettivo all'apertura": 378,
+     "stop": 347,
+     "tempo": 123,
+     "senza più dati": 1,
+     "fine periodo": 1
+    }
+   },
+   "quattro_anni": {
+    "n": 4986,
+    "netto": 0.004773355482665299,
+    "lordo": 0.005448183139985617,
+    "spese": 0.000687900727881391,
+    "funding": 1.3073070561078341e-05,
+    "vinte": 0.6472121941436021,
+    "vincita_media": 0.05867558144240365,
+    "perdita_media": -0.09411378674136861,
+    "ore_medie": 3.8906939430405134,
+    "somma_sul_conto": 1.1899975218284593,
+    "uscite": {
+     "obiettivo": 2034,
+     "obiettivo all'apertura": 966,
+     "stop nell'ora d'entrata": 891,
+     "stop": 704,
+     "tempo": 389,
+     "senza più dati": 1,
+     "fine periodo": 1
+    }
+   }
+  },
+  "controllo2": {
+   "settimane": {
+    "settimane": 208,
+    "annuo": 0.02137642388339478,
+    "volatilita": 0.05583612673622504,
+    "sharpe": 0.3828421692711415,
+    "discesa_max": -0.07497285987291846,
+    "asimmetria": -2.0240228645380767,
+    "curtosi": 15.058694331279785
+   },
+   "anni": {
+    "2021": {
+     "netto": 0.09167451406207805,
+     "lordo": 0.09686258441013462,
+     "spese": 0.005271288367327803,
+     "funding": -0.0007062298996870651
+    },
+    "2022": {
+     "netto": -0.013398183149260778,
+     "lordo": -0.012635841504527604,
+     "spese": 0.0010352356070572545,
+     "funding": 0.00042599426931431674
+    },
+    "2023": {
+     "netto": 0.03775496598591532,
+     "lordo": 0.04257776879795979,
+     "spese": 0.004705510680419981,
+     "funding": 0.00044137098026029813
+    },
+    "2024": {
+     "netto": -0.0315542221542382,
+     "lordo": -0.023178116325124808,
+     "spese": 0.005638288640777306,
+     "funding": -0.0006477169233383268
+    }
+   },
+   "conto": {
+    "finale": 1.0824434399522913,
+    "netto_composto": 0.08244343995229131,
+    "minimo": 0.993624218588763,
+    "quando_minimo": "2021-01-07 18:00",
+    "peggiore_ora": -0.0745552661903427,
+    "quando_peggiore_ora": "2024-12-09 21:00",
+    "peggiore_giorno": -0.0504150000000001,
+    "quando_peggiore_giorno": "2021-04-18",
+    "peggiore_giorno_ai_minimi": -0.07190024404212991,
+    "discesa_ai_minimi": -0.11264433943134577,
+    "quando_discesa": "2024-12-09 21:00",
+    "discesa_alle_chiusure": -0.07756918374358401,
+    "max_posizioni": 16,
+    "max_esposizione": 0.7999999999999999
+   },
+   "entrate": {
+    "2021": {
+     "n": 152,
+     "netto": 0.011954540169906944,
+     "lordo": 0.012741167670723419,
+     "spese": 0.0006936410395917286,
+     "funding": -9.298646122474605e-05,
+     "vinte": 0.6710526315789473,
+     "vincita_media": 0.06596010703318746,
+     "perdita_media": -0.09821681623118533,
+     "ore_medie": 2.085526315789474,
+     "somma_sul_conto": 0.09085450529129278,
+     "uscite": {
+      "obiettivo": 62,
+      "obiettivo all'apertura": 39,
+      "stop nell'ora d'entrata": 28,
+      "stop": 20,
+      "tempo": 3
+     }
+    },
+    "2022": {
+     "n": 32,
+     "netto": -0.008287636146083618,
+     "lordo": -0.007906970430078278,
+     "spese": 0.0006470692873656119,
+     "funding": 0.00026640357136027053,
+     "vinte": 0.5625,
+     "vincita_media": 0.05942771934991141,
+     "perdita_media": -0.0953502360695058,
+     "ore_medie": 3.71875,
+     "somma_sul_conto": -0.013260217833733792,
+     "uscite": {
+      "obiettivo": 15,
+      "stop": 9,
+      "stop nell'ora d'entrata": 4,
+      "obiettivo all'apertura": 3,
+      "tempo": 1
+     }
+    },
+    "2023": {
+     "n": 145,
+     "netto": 0.005282204783040862,
+     "lordo": 0.005871455334290416,
+     "spese": 0.000649320746703352,
+     "funding": 6.0070195453796105e-05,
+     "vinte": 0.6413793103448275,
+     "vincita_media": 0.05717935902922789,
+     "perdita_media": -0.08753385954187058,
+     "ore_medie": 4.793103448275862,
+     "somma_sul_conto": 0.03829598467704623,
+     "uscite": {
+      "obiettivo": 70,
+      "stop nell'ora d'entrata": 27,
+      "obiettivo all'apertura": 19,
+      "stop": 15,
+      "tempo": 14
+     }
+    },
+    "2024": {
+     "n": 162,
+     "netto": -0.0036327044131378677,
+     "lordo": -0.002856714464020387,
+     "spese": 0.0006960112738120856,
+     "funding": -7.99786753053954e-05,
+     "vinte": 0.5740740740740741,
+     "vincita_media": 0.061069089262057195,
+     "perdita_media": -0.09083946980144426,
+     "ore_medie": 3.9135802469135803,
+     "somma_sul_conto": -0.029424905746416735,
+     "uscite": {
+      "obiettivo": 62,
+      "stop": 38,
+      "obiettivo all'apertura": 30,
+      "stop nell'ora d'entrata": 21,
+      "tempo": 11
+     }
+    },
+    "quattro_anni": {
+     "n": 491,
+     "netto": 0.0035220108508427083,
+     "lordo": 0.004220382306493406,
+     "spese": 0.0006782993683160615,
+     "funding": -2.0072087334636166e-05,
+     "vinte": 0.6232179226069247,
+     "vincita_media": 0.061420704433898826,
+     "perdita_media": -0.0922455579946447,
+     "ore_medie": 3.594704684317719,
+     "somma_sul_conto": 0.08646536638818848,
+     "uscite": {
+      "obiettivo": 209,
+      "obiettivo all'apertura": 91,
+      "stop": 82,
+      "stop nell'ora d'entrata": 80,
+      "tempo": 29
+     }
+    }
+   }
+  }
+ },
+ "B": {
+  "settimane": {
+   "settimane": 208,
+   "annuo": 0.062108437938199035,
+   "volatilita": 0.09273956094780174,
+   "sharpe": 0.6697081299873376,
+   "discesa_max": -0.1148515902278674,
+   "asimmetria": -0.9928175511266767,
+   "curtosi": 19.102851145663678
+  },
+  "anni": {
+   "2021": {
+    "netto": 0.04788306083531335,
+    "lordo": 0.05358709063628764,
+    "spese": 0.002601609106411363,
+    "funding": 0.0014273979006313923
+   },
+   "2022": {
+    "netto": -0.005824956698765038,
+    "lordo": -0.004291802264981395,
+    "spese": 0.001021343294692392,
+    "funding": 0.0005398095876069735
+   },
+   "2023": {
+    "netto": 0.1263213084801127,
+    "lordo": 0.11985493634448817,
+    "spese": 0.0020101859891120933,
+    "funding": 0.003624076171230998
+   },
+   "2024": {
+    "netto": 0.07335607496227592,
+    "lordo": 0.07826639790102388,
+    "spese": 0.0029146331443024743,
+    "funding": -0.0008622972731493353
+   }
+  },
+  "fuori_dalle_settimane": {
+   "2021-01-01": 0.002902035682948334,
+   "2021-01-02": -0.003252414006185478,
+   "2021-01-03": 0.0,
+   "2024-12-30": 0.0,
+   "2024-12-31": 0.0
+  },
+  "conto": {
+   "finale": 1.2594525091555182,
+   "netto_composto": 0.2594525091555182,
+   "minimo": 0.9790694950775461,
+   "quando_minimo": "2021-09-07 15:00",
+   "peggiore_ora": -0.1262443206028906,
+   "quando_peggiore_ora": "2024-12-09 21:00",
+   "peggiore_giorno": -0.07109622490927903,
+   "quando_peggiore_giorno": "2021-04-18",
+   "peggiore_giorno_ai_minimi": -0.12780986658168225,
+   "discesa_ai_minimi": -0.13183177279587743,
+   "quando_discesa": "2021-09-07 15:00",
+   "discesa_alle_chiusure": -0.11485159022786762,
+   "max_posizioni": 16,
+   "max_esposizione": 0.7999999999999997
+  },
+  "entrate": {
+   "2021": {
+    "n": 82,
+    "netto": 0.012754849126001182,
+    "lordo": 0.01304185305722237,
+    "spese": 0.0006347390532376167,
+    "funding": 0.00034773512201642404,
+    "vinte": 0.6341463414634146,
+    "vincita_media": 0.11558730111062611,
+    "perdita_media": -0.16548806764734872,
+    "ore_medie": 8.597560975609756,
+    "somma_sul_conto": 0.05229488141660483,
+    "uscite": {
+     "obiettivo": 40,
+     "tempo": 16,
+     "stop": 14,
+     "stop nell'ora d'entrata": 9,
+     "obiettivo all'apertura": 3
+    }
+   },
+   "2022": {
+    "n": 29,
+    "netto": -0.0034036295616753087,
+    "lordo": -0.0030708296149305654,
+    "spese": 0.0007038849020281693,
+    "funding": 0.00037108495528342494,
+    "vinte": 0.6206896551724138,
+    "vincita_media": 0.09993314962250316,
+    "perdita_media": -0.1725001773176037,
+    "ore_medie": 11.724137931034482,
+    "somma_sul_conto": -0.004935262864429206,
+    "uscite": {
+     "obiettivo": 10,
+     "tempo": 9,
+     "stop": 7,
+     "stop nell'ora d'entrata": 2,
+     "obiettivo all'apertura": 1
+    }
+   },
+   "2023": {
+    "n": 58,
+    "netto": 0.04312229828663777,
+    "lordo": 0.042574357546608294,
+    "spese": 0.0006970434295929706,
+    "funding": 0.0012449841696224552,
+    "vinte": 0.6724137931034483,
+    "vincita_media": 0.12084954409243981,
+    "perdita_media": -0.11642310099895586,
+    "ore_medie": 12.275862068965518,
+    "somma_sul_conto": 0.12505466503124954,
+    "uscite": {
+     "obiettivo": 24,
+     "tempo": 16,
+     "obiettivo all'apertura": 9,
+     "stop": 7,
+     "stop nell'ora d'entrata": 2
+    }
+   },
+   "2024": {
+    "n": 83,
+    "netto": 0.01765552408199543,
+    "lordo": 0.018558053184993237,
+    "spese": 0.0006961231673499773,
+    "funding": -0.0002064059356478295,
+    "vinte": 0.5903614457831325,
+    "vincita_media": 0.10613820707141405,
+    "perdita_media": -0.10986363669687259,
+    "ore_medie": 13.44578313253012,
+    "somma_sul_conto": 0.07327042494028103,
+    "uscite": {
+     "tempo": 33,
+     "obiettivo": 32,
+     "stop": 10,
+     "obiettivo all'apertura": 5,
+     "stop nell'ora d'entrata": 3
+    }
+   },
+   "quattro_anni": {
+    "n": 252,
+    "netto": 0.019498786390770337,
+    "lordo": 0.019801623190146694,
+    "spese": 0.0006772539933759599,
+    "funding": 0.00037441719399959784,
+    "vinte": 0.626984126984127,
+    "vincita_media": 0.11217240960165857,
+    "perdita_media": -0.13627177177221203,
+    "ore_medie": 11.40079365079365,
+    "somma_sul_conto": 0.24568470852370622,
+    "uscite": {
+     "obiettivo": 106,
+     "tempo": 74,
+     "stop": 38,
+     "obiettivo all'apertura": 18,
+     "stop nell'ora d'entrata": 16
+    }
+   }
+  },
+  "conteggi": {
+   "2021": {
+    "ordini_ora": 31700,
+    "entrate": 82,
+    "ordini_non_messi_gia_sotto": 12,
+    "ore_mancanti_con_ordine": 3,
+    "ordini_non_messi_senza_candela_precedente": 23
+   },
+   "2022": {
+    "ordini_ora": 13652,
+    "entrate": 29,
+    "ore_mancanti_con_ordine": 3,
+    "ordini_non_messi_senza_candela_precedente": 69,
+    "ordini_non_messi_gia_sotto": 11
+   },
+   "2023": {
+    "ordini_ora": 48894,
+    "entrate": 58,
+    "ordini_non_messi_gia_sotto": 30
+   },
+   "2024": {
+    "ordini_ora": 68717,
+    "entrate": 83,
+    "ore_mancanti_con_ordine": 6,
+    "ordini_non_messi_senza_candela_precedente": 7,
+    "ordini_tolti_dal_tetto": 694
+   }
+  },
+  "senza_funding": {
+   "2021": 3,
+   "2022": 0,
+   "2023": 0,
+   "2024": 0
+  },
+  "rinominati": {
+   "n": 2,
+   "netto": -0.038092499999999925,
+   "lordo": -0.03749999999999992,
+   "spese": 0.0005925000000000001,
+   "funding": 0.0,
+   "vinte": 0.5,
+   "vincita_media": 0.124575,
+   "perdita_media": -0.20075999999999986,
+   "ore_medie": 1.0,
+   "somma_sul_conto": -0.0038092499999999923,
+   "uscite": {
+    "stop": 1,
+    "obiettivo": 1
+   }
+  },
+  "senza_rinominati": {
+   "n": 250,
+   "netto": 0.019959516681896494,
+   "lordo": 0.020260036175667868,
+   "spese": 0.0006779320253229675,
+   "funding": 0.0003774125315515946,
+   "vinte": 0.628,
+   "vincita_media": 0.11209341221058633,
+   "perdita_media": -0.13557834996331106,
+   "ore_medie": 11.484,
+   "somma_sul_conto": 0.24949395852370623,
+   "uscite": {
+    "obiettivo": 105,
+    "tempo": 74,
+    "stop": 37,
+    "obiettivo all'apertura": 18,
+    "stop nell'ora d'entrata": 16
+   }
+  },
+  "rinominati_elenco": [
+   {
+    "moneta": "LUNA2USDT",
+    "quando": "2022-09-14 06:00",
+    "netto": -0.20075999999999986,
+    "sul_conto": -0.010037999999999993,
+    "motivo": "stop"
+   },
+   {
+    "moneta": "RENDERUSDT",
+    "quando": "2024-08-05 06:00",
+    "netto": 0.124575,
+    "sul_conto": 0.006228750000000001,
+    "motivo": "obiettivo"
+   }
+  ],
+  "btc_giu": {
+   "n": 103,
+   "netto": 0.01925192073326717,
+   "lordo": 0.019829273012542382,
+   "spese": 0.0006681280639243133,
+   "funding": 9.077578464910555e-05,
+   "vinte": 0.6601941747572816,
+   "vincita_media": 0.11966091244150322,
+   "perdita_media": -0.17582840601416286,
+   "ore_medie": 7.932038834951456,
+   "somma_sul_conto": 0.09914739177632595,
+   "uscite": {
+    "obiettivo": 45,
+    "tempo": 17,
+    "stop": 16,
+    "stop nell'ora d'entrata": 13,
+    "obiettivo all'apertura": 12
+   }
+  },
+  "btc_non_giu": {
+   "n": 149,
+   "netto": 0.019669438489581248,
+   "lordo": 0.019782509554530887,
+   "spese": 0.0006835625217888428,
+   "funding": 0.0005704914568391997,
+   "vinte": 0.6040268456375839,
+   "vincita_media": 0.10651442967822039,
+   "perdita_media": -0.11280597179817342,
+   "ore_medie": 13.798657718120806,
+   "somma_sul_conto": 0.14653731674738027,
+   "uscite": {
+    "obiettivo": 61,
+    "tempo": 57,
+    "stop": 22,
+    "obiettivo all'apertura": 6,
+    "stop nell'ora d'entrata": 3
+   }
+  },
+  "senza_5_giorni_migliori": {
+   "giorni": {
+    "2023-11-09": 0.04182801697829608,
+    "2024-02-28": 0.0282160137806855,
+    "2023-12-11": 0.02652714464887862,
+    "2021-02-15": 0.024909648584906074,
+    "2024-03-05": 0.023913820406344488
+   },
+   "netto": 0.09139503958540707,
+   "anni": {
+    "2021": 0.02241506095891177,
+    "2022": -0.005824956698765038,
+    "2023": 0.05316357510170433,
+    "2024": 0.019520705309757247
+   }
+  },
+  "pesi": {
+   "somma": 0.24568470852370616,
+   "somma_dei_guadagni": 0.8861620358531028,
+   "migliori_1": 0.013424859401231108,
+   "somma_senza_migliori_1": 0.2322598491224751,
+   "peggiori_1": -0.010067122761631464,
+   "migliori_5": 0.05562505396849717,
+   "somma_senza_migliori_5": 0.1900596545552089,
+   "peggiori_5": -0.05026950283150089,
+   "migliori_10": 0.10040044138985821,
+   "somma_senza_migliori_10": 0.145284267133848,
+   "peggiori_10": -0.10049976556777629
+  },
+  "migliori": [
+   {
+    "moneta": "CELRUSDT",
+    "quando": "2021-04-20 04:00",
+    "netto": 0.26849718802462214,
+    "sul_conto": 0.013424859401231108,
+    "motivo": "obiettivo all'apertura"
+   },
+   {
+    "moneta": "DARUSDT",
+    "quando": "2022-05-12 07:00",
+    "netto": 0.2231909150469169,
+    "sul_conto": 0.011159545752345847,
+    "motivo": "obiettivo all'apertura"
+   },
+   {
+    "moneta": "LOOMUSDT",
+    "quando": "2023-11-09 16:00",
+    "netto": 0.2194843434343433,
+    "sul_conto": 0.010974217171717164,
+    "motivo": "obiettivo all'apertura"
+   },
+   {
+    "moneta": "RONINUSDT",
+    "quando": "2024-02-28 17:00",
+    "netto": 0.20781350565159565,
+    "sul_conto": 0.010390675282579783,
+    "motivo": "obiettivo all'apertura"
+   },
+   {
+    "moneta": "PYTHUSDT",
+    "quando": "2023-12-04 11:00",
+    "netto": 0.19351512721246553,
+    "sul_conto": 0.009675756360623277,
+    "motivo": "obiettivo all'apertura"
+   }
+  ],
+  "peggiori": [
+   {
+    "moneta": "MYROUSDT",
+    "quando": "2024-03-18 16:00",
+    "netto": -0.20134245523262925,
+    "sul_conto": -0.010067122761631464,
+    "motivo": "stop"
+   },
+   {
+    "moneta": "CHILLGUYUSDT",
+    "quando": "2024-12-18 20:00",
+    "netto": -0.20112840462674242,
+    "sul_conto": -0.010056420231337121,
+    "motivo": "stop"
+   },
+   {
+    "moneta": "OPUSDT",
+    "quando": "2022-06-07 22:00",
+    "netto": -0.20100987295470035,
+    "sul_conto": -0.010050493647735017,
+    "motivo": "stop"
+   },
+   {
+    "moneta": "DUSKUSDT",
+    "quando": "2022-01-21 21:00",
+    "netto": -0.20095589453748794,
+    "sul_conto": -0.010047794726874398,
+    "motivo": "stop"
+   },
+   {
+    "moneta": "1000PEPEUSDT",
+    "quando": "2023-05-11 13:00",
+    "netto": -0.20095342927845786,
+    "sul_conto": -0.010047671463922892,
+    "motivo": "stop"
+   }
+  ],
+  "esame": {
+   "probabilita": 0.9478354698073969,
+   "t": 1.7305859954159721,
+   "settimane_efficaci": 347,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 1.6693801157164891,
+   "ritardi": 4,
+   "t_semplice": 1.3394162599746753,
+   "altre_prove": "non contano (29 dicembre 2026)",
+   "per_anno": {
+    "2021": 0.053495982985269364,
+    "2022": -0.005243312294736291,
+    "2023": 0.12373087112929926,
+    "2024": 0.07645020993296381
+   },
+   "ogni_anno_positivo": false,
+   "esito": "NON PROMETTENTE: anni non positivi 2022; t robusto 1.73 sotto 3"
+  },
+  "senza_tetto": {
+   "2021": {
+    "n": 82,
+    "netto": 0.012754849126001182,
+    "lordo": 0.01304185305722237,
+    "spese": 0.0006347390532376167,
+    "funding": 0.00034773512201642404,
+    "vinte": 0.6341463414634146,
+    "vincita_media": 0.11558730111062611,
+    "perdita_media": -0.16548806764734872,
+    "ore_medie": 8.597560975609756,
+    "somma_sul_conto": 0.05229488141660483,
+    "uscite": {
+     "obiettivo": 40,
+     "tempo": 16,
+     "stop": 14,
+     "stop nell'ora d'entrata": 9,
+     "obiettivo all'apertura": 3
+    }
+   },
+   "2022": {
+    "n": 29,
+    "netto": -0.0034036295616753087,
+    "lordo": -0.0030708296149305654,
+    "spese": 0.0007038849020281693,
+    "funding": 0.00037108495528342494,
+    "vinte": 0.6206896551724138,
+    "vincita_media": 0.09993314962250316,
+    "perdita_media": -0.1725001773176037,
+    "ore_medie": 11.724137931034482,
+    "somma_sul_conto": -0.004935262864429206,
+    "uscite": {
+     "obiettivo": 10,
+     "tempo": 9,
+     "stop": 7,
+     "stop nell'ora d'entrata": 2,
+     "obiettivo all'apertura": 1
+    }
+   },
+   "2023": {
+    "n": 58,
+    "netto": 0.04312229828663777,
+    "lordo": 0.042574357546608294,
+    "spese": 0.0006970434295929706,
+    "funding": 0.0012449841696224552,
+    "vinte": 0.6724137931034483,
+    "vincita_media": 0.12084954409243981,
+    "perdita_media": -0.11642310099895586,
+    "ore_medie": 12.275862068965518,
+    "somma_sul_conto": 0.12505466503124954,
+    "uscite": {
+     "obiettivo": 24,
+     "tempo": 16,
+     "obiettivo all'apertura": 9,
+     "stop": 7,
+     "stop nell'ora d'entrata": 2
+    }
+   },
+   "2024": {
+    "n": 83,
+    "netto": 0.01765552408199543,
+    "lordo": 0.018558053184993237,
+    "spese": 0.0006961231673499773,
+    "funding": -0.0002064059356478295,
+    "vinte": 0.5903614457831325,
+    "vincita_media": 0.10613820707141405,
+    "perdita_media": -0.10986363669687259,
+    "ore_medie": 13.44578313253012,
+    "somma_sul_conto": 0.07327042494028103,
+    "uscite": {
+     "tempo": 33,
+     "obiettivo": 32,
+     "stop": 10,
+     "obiettivo all'apertura": 5,
+     "stop nell'ora d'entrata": 3
+    }
+   },
+   "quattro_anni": {
+    "n": 252,
+    "netto": 0.019498786390770337,
+    "lordo": 0.019801623190146694,
+    "spese": 0.0006772539933759599,
+    "funding": 0.00037441719399959784,
+    "vinte": 0.626984126984127,
+    "vincita_media": 0.11217240960165857,
+    "perdita_media": -0.13627177177221203,
+    "ore_medie": 11.40079365079365,
+    "somma_sul_conto": 0.24568470852370622,
+    "uscite": {
+     "obiettivo": 106,
+     "tempo": 74,
+     "stop": 38,
+     "obiettivo all'apertura": 18,
+     "stop nell'ora d'entrata": 16
+    }
+   }
+  },
+  "controllo1": {
+   "2021": {
+    "n": 857,
+    "netto": -0.004607913756274038,
+    "lordo": -0.0040715693730312965,
+    "spese": 0.0006785519448392068,
+    "funding": 0.00014220756159646718,
+    "vinte": 0.574095682613769,
+    "vincita_media": 0.1077035576359097,
+    "perdita_media": -0.15599762313971077,
+    "ore_medie": 10.479579929988331,
+    "somma_sul_conto": -0.19744910445634262,
+    "uscite": {
+     "obiettivo": 332,
+     "tempo": 226,
+     "stop": 198,
+     "stop nell'ora d'entrata": 59,
+     "obiettivo all'apertura": 42
+    }
+   },
+   "2022": {
+    "n": 540,
+    "netto": 0.01604248056514034,
+    "lordo": 0.016028868020312746,
+    "spese": 0.0006242327870896719,
+    "funding": 0.0006378453319172716,
+    "vinte": 0.6018518518518519,
+    "vincita_media": 0.11525703088093438,
+    "perdita_media": -0.13393300247036227,
+    "ore_medie": 13.248148148148148,
+    "somma_sul_conto": 0.4331469752587891,
+    "uscite": {
+     "obiettivo": 275,
+     "tempo": 172,
+     "stop": 59,
+     "stop nell'ora d'entrata": 28,
+     "obiettivo all'apertura": 6
+    }
+   },
+   "2023": {
+    "n": 227,
+    "netto": 0.06379307848373539,
+    "lordo": 0.06359102281850014,
+    "spese": 0.0007413198833738311,
+    "funding": 0.0009433755486090931,
+    "vinte": 0.8458149779735683,
+    "vincita_media": 0.09543492239228168,
+    "perdita_media": -0.1097850366717186,
+    "ore_medie": 13.938325991189428,
+    "somma_sul_conto": 0.7240514407903966,
+    "uscite": {
+     "tempo": 109,
+     "obiettivo": 82,
+     "obiettivo all'apertura": 21,
+     "stop nell'ora d'entrata": 8,
+     "stop": 7
+    }
+   },
+   "2024": {
+    "n": 1009,
+    "netto": 0.05285456893493617,
+    "lordo": 0.05351894708495758,
+    "spese": 0.0006820199507474743,
+    "funding": 1.7641800726057375e-05,
+    "vinte": 0.6838453914767096,
+    "vincita_media": 0.11380574593345943,
+    "perdita_media": -0.07898340012143078,
+    "ore_medie": 13.232903865213082,
+    "somma_sul_conto": 2.6665130027675294,
+    "uscite": {
+     "obiettivo": 458,
+     "tempo": 409,
+     "obiettivo all'apertura": 89,
+     "stop": 34,
+     "stop nell'ora d'entrata": 19
+    }
+   },
+   "quattro_anni": {
+    "n": 2633,
+    "netto": 0.02754471944064088,
+    "lordo": 0.02795367776938959,
+    "spese": 0.0006741520947913727,
+    "funding": 0.00026519376604267183,
+    "vinte": 0.6452715533611849,
+    "vincita_media": 0.1102402325995152,
+    "perdita_media": -0.12288320010639067,
+    "ore_medie": 12.400683630839346,
+    "somma_sul_conto": 3.6262623143603725,
+    "uscite": {
+     "obiettivo": 1147,
+     "tempo": 916,
+     "stop": 298,
+     "obiettivo all'apertura": 158,
+     "stop nell'ora d'entrata": 114
+    }
+   }
+  },
+  "controllo2": {
+   "settimane": {
+    "settimane": 208,
+    "annuo": 0.05501794439306563,
+    "volatilita": 0.09248240829495885,
+    "sharpe": 0.5949017267975342,
+    "discesa_max": -0.12597930832823712,
+    "asimmetria": -1.1043101397428898,
+    "curtosi": 19.37187161057326
+   },
+   "anni": {
+    "2021": {
+     "netto": 0.029837146108425916,
+     "lordo": 0.0364002380976018,
+     "spese": 0.002583409488120832,
+     "funding": 0.001417256535269377
+    },
+    "2022": {
+     "netto": -0.005824956698765482,
+     "lordo": -0.004291802264981381,
+     "spese": 0.0010213432946923912,
+     "funding": 0.0005398095876069733
+    },
+    "2023": {
+     "netto": 0.11435182353242568,
+     "lordo": 0.10837259418766002,
+     "spese": 0.0019677767589495873,
+     "funding": 0.004186388825654529
+    },
+    "2024": {
+     "netto": 0.07314157661972875,
+     "lordo": 0.07810319522961795,
+     "spese": 0.002942556161364301,
+     "funding": -0.0008716450324178988
+    }
+   },
+   "conto": {
+    "finale": 1.2243645840618191,
+    "netto_composto": 0.22436458406181914,
+    "minimo": 0.966761040109301,
+    "quando_minimo": "2021-09-07 15:00",
+    "peggiore_ora": -0.1262443206028906,
+    "quando_peggiore_ora": "2024-12-09 21:00",
+    "peggiore_giorno": -0.07109622490927903,
+    "quando_peggiore_giorno": "2021-04-18",
+    "peggiore_giorno_ai_minimi": -0.12780986658168259,
+    "discesa_ai_minimi": -0.14274602309488904,
+    "quando_discesa": "2021-09-07 15:00",
+    "discesa_alle_chiusure": -0.12597930832823712,
+    "max_posizioni": 16,
+    "max_esposizione": 0.8000000000000002
+   },
+   "entrate": {
+    "2021": {
+     "n": 80,
+     "netto": 0.008767602641388433,
+     "lordo": 0.009059933476487734,
+     "spese": 0.0006461857034335414,
+     "funding": 0.0003538548683342449,
+     "vinte": 0.625,
+     "vincita_media": 0.11332100481463073,
+     "perdita_media": -0.16548806764734872,
+     "ore_medie": 9.0,
+     "somma_sul_conto": 0.035070410565553746,
+     "uscite": {
+      "obiettivo": 37,
+      "tempo": 17,
+      "stop": 14,
+      "stop nell'ora d'entrata": 9,
+      "obiettivo all'apertura": 3
+     }
+    },
+    "2022": {
+     "n": 29,
+     "netto": -0.003403629561675307,
+     "lordo": -0.0030708296149305632,
+     "spese": 0.0007038849020281691,
+     "funding": 0.000371084955283425,
+     "vinte": 0.6206896551724138,
+     "vincita_media": 0.09993314962250316,
+     "perdita_media": -0.1725001773176037,
+     "ore_medie": 11.724137931034482,
+     "somma_sul_conto": -0.004935262864429202,
+     "uscite": {
+      "obiettivo": 10,
+      "tempo": 9,
+      "stop": 7,
+      "stop nell'ora d'entrata": 2,
+      "obiettivo all'apertura": 1
+     }
+    },
+    "2023": {
+     "n": 56,
+     "netto": 0.04076461199257986,
+     "lordo": 0.0399785573474406,
+     "spese": 0.0007070028472860656,
+     "funding": 0.001493057492425313,
+     "vinte": 0.6607142857142857,
+     "vincita_media": 0.12148262677201713,
+     "perdita_media": -0.11642310099895586,
+     "ore_medie": 12.714285714285714,
+     "somma_sul_conto": 0.1141409135792236,
+     "uscite": {
+      "obiettivo": 22,
+      "tempo": 16,
+      "obiettivo all'apertura": 9,
+      "stop": 7,
+      "stop nell'ora d'entrata": 2
+     }
+    },
+    "2024": {
+     "n": 83,
+     "netto": 0.017607064822952986,
+     "lordo": 0.018518604171682676,
+     "spese": 0.0007028726614743948,
+     "funding": -0.0002086666872552956,
+     "vinte": 0.5903614457831325,
+     "vincita_media": 0.10605612302038298,
+     "perdita_media": -0.1098636366968726,
+     "ore_medie": 13.518072289156626,
+     "somma_sul_conto": 0.07306931901525489,
+     "uscite": {
+      "tempo": 34,
+      "obiettivo": 31,
+      "stop": 10,
+      "obiettivo all'apertura": 5,
+      "stop nell'ora d'entrata": 3
+     }
+    },
+    "quattro_anni": {
+     "n": 248,
+     "netto": 0.017527853249645405,
+     "lordo": 0.017788645068517614,
+     "spese": 0.0006856375354189301,
+     "funding": 0.00042484571654672135,
+     "vinte": 0.6209677419354839,
+     "vincita_media": 0.11140554644480513,
+     "perdita_media": -0.13627177177221203,
+     "ore_medie": 11.669354838709678,
+     "somma_sul_conto": 0.21734538029560302,
+     "uscite": {
+      "obiettivo": 100,
+      "tempo": 76,
+      "stop": 38,
+      "obiettivo all'apertura": 18,
+      "stop nell'ora d'entrata": 16
+     }
+    }
+   }
+  }
+ }
+}

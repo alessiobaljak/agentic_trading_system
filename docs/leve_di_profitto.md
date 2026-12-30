@@ -397,3 +397,4 @@ Stime dello scout (USDT l'anno su 1.000), tutte basse: l'intervallo del funding 
 **29 dicembre, esito della 312: no.** L'ordine in attesa dove scattano le liquidazioni: +7% e +9% l'anno sul 2022-2024, troppo irregolare, e la leva nuova non aggiunge niente rispetto a un ordine lontano qualunque.
 **29 dicembre, esito della 311: no.** L'ordine agganciato al prezzo a pronti perde in tutti e quattro gli anni: quando il contratto si stacca è il prezzo a pronti a seguirlo, non il contrario.
 **30 dicembre, 02:00, ordini in attesa, seguito**: prove **313** (monete quotate da 3 a 30 giorni) e **314** (la moneta che si stacca da sola dalle simili). Stima dello scout, non misurata: 5-20% l'anno con riuscita 1 su 5, e 5-25% con riuscita 1 su 7.
+**30 dicembre, esito della 313: no.** Ordini molto bassi sulle monete appena quotate: +14% e +26% in quattro anni, troppo irregolari, e non meglio che sulle monete vecchie.
