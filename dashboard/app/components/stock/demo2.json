@@ -1,9 +1,9 @@
 {
- "aggiornato": "2026-12-29T14:58-05:00",
+ "aggiornato": "2026-12-30T01:46-05:00",
  "primo_giro": false,
  "messaggio": null,
  "ultimo_giro": "2026-12-22",
- "prossimo_giro": "2026-12-29",
+ "prossimo_giro": "2026-12-30",
  "conto": {
   "valore": 99870.72,
   "parti": 49871.15,
@@ -128,8 +128,8 @@
    "chiusa": null,
    "prossima": {
     "regola": "Ogni giorno: SPY se ieri il VIX a 9 giorni non superava il VIX, fuori se lo superava.",
-    "testo": "Controlla ogni giorno alle 15:40; il prossimo giro è martedì 29/12/2026.",
-    "data": "2026-12-29"
+    "testo": "Controlla ogni giorno alle 15:40; il prossimo giro è mercoledì 30/12/2026.",
+    "data": "2026-12-30"
    },
    "uguale_a": [
     20,
@@ -176,8 +176,8 @@
    "chiusa": "2026-12-23",
    "prossima": {
     "regola": "",
-    "testo": "Chiusa da te il 23/12/2026: vende tutto al prossimo giro, martedì 29/12/2026.",
-    "data": "2026-12-29"
+    "testo": "Chiusa da te il 23/12/2026: vende tutto al prossimo giro, mercoledì 30/12/2026.",
+    "data": "2026-12-30"
    },
    "uguale_a": [
     20,
@@ -302,13 +302,13 @@
    "nome": "La notte fra azioni",
    "leva": 1,
    "partenza": 10000.0,
-   "valore": 9634.08,
-   "guadagno": -365.92,
-   "guadagno_pct": -3.66,
-   "spy_pct": 1.54,
+   "valore": 9598.48,
+   "guadagno": -401.52,
+   "guadagno_pct": -4.02,
+   "spy_pct": 1.22,
    "dal": "2026-12-18",
-   "al": "2026-12-28",
-   "notti": 5
+   "al": "2026-12-29",
+   "notti": 6
   },
   {
    "chiave": "13-notte-L2",
@@ -316,13 +316,13 @@
    "nome": "La notte fra azioni",
    "leva": 2,
    "partenza": 10000.0,
-   "valore": 9276.94,
-   "guadagno": -723.06,
-   "guadagno_pct": -7.23,
-   "spy_pct": 1.54,
+   "valore": 9208.39,
+   "guadagno": -791.61,
+   "guadagno_pct": -7.92,
+   "spy_pct": 1.22,
    "dal": "2026-12-18",
-   "al": "2026-12-28",
-   "notti": 5
+   "al": "2026-12-29",
+   "notti": 6
   }
  ],
  "ha_stato_md": true,

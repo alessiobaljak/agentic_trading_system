@@ -17,17 +17,17 @@ sessione principale quei risultati li ha visti: per questo gli incarichi sono sc
 > la lettura scritta prima: criterio del proprietario, le due probabilità di battere lo SPY almeno 0,80 (`stock/README.md`; `stock/ricerca/prova_001/esame.py` con `contanti=`, `sharpe_versioni=`,
 > `n_versioni=` = **solo le versioni di questa prova**) e il segnale rimescolato (il criterio passa al massimo in 5 giri su 100); **l'esame intero, obbligatorio come il resto: al massimo un anno del 2016-2024 in perdita (guadagno contato oltre gli interessi sui contanti), t robusto da 3, probabilità da 0,80** (il proprietario: «1 anno in perdita lo possiamo accettare»; il giudizio lo dà `stock/ricerca/giudizio.py`); cosa deve succedere nel 2025-2026 per passare; cosa la farebbe fallire.
 > Vincoli: scrivi solo in `stock/ricerca/prova_[NNN]/`, percorsi assoluti; per la SEC lo User-Agent generico già usato nel codice, al massimo 2 richieste al secondo; nessuna registrazione, nessuna mail, nessun
-> ordine, nessuna scrittura verso Alpaca, nessuna credenziale letta o stampata, nessun salvataggio in git, nessuna lettura della storia di git.
+> ordine, nessuna scrittura verso Alpaca, nessuna credenziale letta o stampata, nessun salvataggio in git, nessuna lettura della storia di git. Se un blocco ferma un comando, non aggirarlo con un altro strumento: scrivilo nel rapporto.
 > Rapporto: al massimo 20 righe.
 
 ## Ricercatore (strategy-researcher)
 > Area **azioni americane** del repository /home/user/agentic_trading_system (non le crypto). Rispondi in italiano.
 > Esegui la prova **[NNN]**: regole salvate in `stock/ricerca/prova_[NNN]/REGOLE.md`. Le ambiguità si chiudono prima di ogni rendimento, con la lettura più ovvia, in `AMBIGUITA.md` con l'ora; fermati se una
 > scelta cambierebbe la domanda, se un controllo dei dati fallisce o **se le regole citano risultati di altre prove o del 2025-2026**.
-> Leggi `stock/README.md` e il codice che le regole nominano. **Regola di pietra**: delle altre prove riusi il codice, mai i risultati: non aprire i loro `RISULTATI`, le revisioni, lo stato, le leve.
+> Leggi `stock/README.md` tutto (ogni costo scritto lì deve esserci nel calcolo: scrivi in `AMBIGUITA.md` dove sta ciascuno) e il codice che le regole nominano. **Regola di pietra**: delle altre prove riusi il codice, mai i risultati: non aprire i loro `RISULTATI`, le revisioni, lo stato, le leve.
 > Solo dati fino al 31/12/2024. Scrivi solo in `stock/ricerca/prova_[NNN]/` e, per i dati, in `stock/ricerca/dati/p[NNN]/` (al massimo [MB] MB, i file di passaggio si cancellano). Solo le versioni scritte, tutte registrate in `varianti.csv`.
 > Vincoli: percorsi assoluti; SEC al massimo 2 richieste al secondo con lo User-Agent generico del codice; nessun ordine, nessuna scrittura verso Alpaca, nessuna credenziale letta o stampata, nessun salvataggio in
-> git, nessuna lettura della storia di git; script brevi, al massimo 20 righe a schermo.
+> git, nessuna lettura della storia di git; script brevi, al massimo 20 righe a schermo. Se un blocco ferma un comando, non aggirarlo con un altro strumento: scrivilo nel rapporto.
 > Rapporto: al massimo 25 righe, con ogni condizione della lettura e il suo numero, l'esame intero («esame intero: passa» oppure «esame intero: no» con gli anni in perdita), la tabella delle versioni contro lo SPY, i problemi Bloccanti e Alti testuali e cosa non è verificato.
 
 ## Revisore (backtest-auditor)
