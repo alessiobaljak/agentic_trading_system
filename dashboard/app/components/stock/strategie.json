@@ -11036,9 +11036,14 @@
   {
    "numero": 220,
    "nome": "Comprare l'azione dopo che la società ha emesso un'obbligazione che si può cambiare in azioni",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "E (16,2% contro 14,5% l'anno ma discesa peggiore; prese in un giorno qualunque le stesse azioni rendono uguale)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -11247,7 +11252,7 @@
    "numero": 225,
    "nome": "Comprare le società di farmaci prima della data in cui l'autorità decide sul loro farmaco",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

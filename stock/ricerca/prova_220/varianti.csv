@@ -1,0 +1,4 @@
+ora_utc,prova,variante,parametri,impronta,scala,codice,seme,operazioni,giorni,annuo,discesa,sharpe_oltre_contanti,spy_annuo,p_sharpe,p_differenza,t,esito,nota
+2026-12-30 11:40,220,V1,"{""tutti"": false, ""H"": 10}",c744b58d6c63,giornaliera,85cbdd10db38,220,360,2264,0.1618,-0.4108,0.733,0.1447,0.484,0.708,2.27,"esame intero: no (t robusto 2.27 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",
+2026-12-30 11:40,220,V2,"{""tutti"": false, ""H"": 20}",4e8f54a29b69,giornaliera,85cbdd10db38,220,334,2264,0.1864,-0.4441,0.771,0.1447,0.528,0.831,2.33,"esame intero: no (t robusto 2.33 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",
+2026-12-30 11:40,220,V3,"{""tutti"": true, ""H"": 10}",9171cb5e0dee,giornaliera,85cbdd10db38,220,460,2264,0.174,-0.4378,0.765,0.1447,0.521,0.795,2.32,"esame intero: no (t robusto 2.32 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",
