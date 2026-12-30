@@ -67,4 +67,13 @@ Per variante e per anno: netto, lordo, spese, funding, cambi, durata media, quot
 * **Buco del 2022** (backlog P72): pannello com'è; se una variante passa, o manca un solo criterio con una base, si rifà con i giorni pieni prima della revisione.
 
 ## Chiuso prima del calcolo
-(da compilare dopo la verifica di strategy-researcher)
+Verifica di strategy-researcher del 30 dicembre 2026, senza rendimenti; scelte adottate dalla sessione principale prima del calcolo. Dove precisano il testo sopra, valgono queste. Cancello: la tabella dei casi torna esatta.
+
+1. **Segnale**: finestra di 90 valori con il giorno d, deviazione campionaria; deviazione zero o finestra incompleta = nessun cambio; prima del primo superamento posizione zero; riscaldamento con il 2020, stato portato al 4 gennaio 2021. La C guarda solo lo `z` della domenica.
+2. **Universo**: colonne di `non_monete` tolte per intero; rapporto delle somme sulle monete con il dato quel giorno.
+3. **Minimi**: 50 USDT Bitcoin e 20 Ether (i valori veri del 6 novembre 2026), quantità arrotondata in giù al passo di 0,001.
+4. **Conto**: metà e metà del capitale del momento a ogni cambio e il lunedì, quantità ferme gli altri giorni; funding del pannello sul valore all'apertura; settimana = conto all'apertura del lunedì dopo; 1.000 USDT all'inizio di ognuno dei due periodi. Ritardo = tutto un giorno dopo.
+5. **Controlli**: spostamenti sulle posizioni tenute, uno per anno per giro (la C a settimane intere); riferimento sul prezzo = media su k giorni della media dei rendimenti di Bitcoin ed Ether; lato solo comprato o venduto con l'altro fermo; senza le 5 giornate migliori.
+6. **Compagna**: media nelle settimane in cui F5 perde più del 5% sopra zero, altrimenti no per tutte e tre le basi.
+7. **2018-2020**: tutti i file da agosto 2017 (`research/data/p335`, scaricati: elenco in `trecentotrentacinquesima_scarico.json`, 283 coppie), esclusioni e prezzi della 332, stessi minimi; decide il conto con i costi di allora. Si controllano le impronte; se la finestra non basta all'inizio del 2018, i giorni senza segnale restano fermi e si contano.
+8. **Buco del 2022**: se serve rifare, i giorni pieni li dà la sessione principale.
