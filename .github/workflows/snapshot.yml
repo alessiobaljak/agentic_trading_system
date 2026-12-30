@@ -34,6 +34,12 @@ jobs:
           FIREBASE_RTDB_URL: ${{ secrets.FIREBASE_RTDB_URL }}
         # solo lettura (25 dicembre 2026, problema 54): niente più ripiego del controllo orario su Firebase, il bot è la sola fonte
         run: python -m scripts.state_snapshot
+      - name: Le risposte del proprietario date dalla dashboard
+        # Firebase /risposte -> domande/risposte.json, che le sessioni leggono (scripts/leggi_risposte.py); solo lettura
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FIREBASE_RTDB_URL: ${{ secrets.FIREBASE_RTDB_URL }}
+        run: python -m scripts.leggi_risposte || echo "[risposte] lettura saltata"
       - name: Programma 6 paper per la dashboard
         # il paper del programma 6 (research/programma6/paper/paper.json) in dashboard/app/data/paper6.json, che la Plancia legge da sé:
         # nessuna scrittura su Firebase (scripts/pubblica_paper6.py); si riscrive solo quando i numeri cambiano
@@ -43,6 +49,7 @@ jobs:
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add docs/state.md dashboard/app/data/paper6.json
+          git add domande/risposte.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -m "state snapshot [skip ci]"
             git pull --rebase --autostash origin claude/brave-albattani-1b12fv || true

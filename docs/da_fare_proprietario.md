@@ -31,6 +31,7 @@ Nessuna data. Il bot compra il lunedì: per partire un lunedì tutto dev'essere 
 Il testo intero è in `docs/conto_vero.md`, punto 4.
 
 ## Altre cose
+* **La regola che salva le risposte date in dashboard** (30 dicembre 2026): Firebase, Realtime Database, «Regole»: aggiungere il blocco `risposte` di `firebase/database.rules.json` con il suo identificativo, poi «Pubblica». Due minuti, una volta sola.
 * **La dashboard che si blocca per troppe pubblicazioni** (24 dicembre): un ramo a parte `dashboard`, aggiornato da solo quando cambia la dashboard. Serve il suo ok, poi un campo su Vercel
   (Settings → Git → Production Branch). Backlog P51.
 * **Il bot che si riavvia da solo** (18 dicembre 06:10 e 25 dicembre 06:08 UTC): probabilmente gli aggiornamenti automatici della macchina. Prima dei soldi veri serve un suo comando sulla macchina per

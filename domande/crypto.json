@@ -66,6 +66,12 @@
  ],
  "daFare": [
   {
+   "titolo": "Pubblicare la regola che salva le tue risposte",
+   "dove": "Firebase, Realtime Database, Regole: il testo è in chat",
+   "tempo": "2 minuti",
+   "sblocca": "rispondi con un tocco, senza copiare niente"
+  },
+  {
    "titolo": "Chiave di sola lettura per GitHub",
    "dove": "console.cloud.google.com, poi le impostazioni di GitHub",
    "tempo": "15 minuti",
@@ -102,7 +108,7 @@
    "sblocca": "l'accensione"
   }
  ],
- "daFareTitolo": "Prima di accendere il conto vero, quando lo decidi tu",
+ "daFareTitolo": "Passi che puoi fare solo tu: il primo adesso, gli altri quando decidi di accendere il conto vero",
  "risposte": [
   {
    "titolo": "Aprire il 2025-2026 per F5 con le sorelle?",

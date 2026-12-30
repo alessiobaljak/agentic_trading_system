@@ -63,6 +63,25 @@
       }
     },
 
+    "risposte": {
+      "$area": {
+        ".validate": "$area === 'crypto' || $area === 'azioni'",
+        "$domanda": {
+          ".write": "auth != null && auth.uid === 'REPLACE_WITH_YOUR_FIREBASE_UID'",
+          ".validate": "newData.hasChildren(['scelta', 'ora'])",
+          "scelta": {
+            ".validate": "newData.isString() && newData.val().length <= 240"
+          },
+          "ora": {
+            ".validate": "newData.isNumber()"
+          },
+          "$altro": {
+            ".validate": false
+          }
+        }
+      }
+    },
+
     "azioni": {
       ".write": "auth != null && auth.uid === 'REPLACE_WITH_STOCK_FIREBASE_UID'"
     }

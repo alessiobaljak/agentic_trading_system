@@ -7,8 +7,8 @@ invocazione, insieme a `LIVE_PATH_MAP.md`. Massimo 40 righe.
 - `LIVE_PATH_MAP.md` — mappa e invarianti con file:riga (sezione 14: il conto vero, F5 dal 3 dic `448f213`, senza tetto `4ec7d7e`, minimo `07b6bff3`, ripartenza da sola `55526a4`, Medi del 25 dic non committati; sezione 15: il trader AI, storia). Al limite delle 300 righe: si corregge in riga, non si aggiunge.
 - `REVIEW_LOG.md` — una riga per revisione, voci aperte e ultime 10; `ARCHIVE.md` le più vecchie chiuse; `reports/` un rapporto per revisione.
 
-## Stato (aggiornato al 28 dic 2026)
-- **Ultima revisione** (28 dic, non committata sopra `7a77890`: dieci conti paper sui dati del mercato vero, due gemelli sul demo): **APPROVE**; Medio C493 (un giro può durare 5-8 minuti con due mercati lenti: tetto unico **prima del conto vero**, con C482), Bassi C494-C496. `reports/2026-12-28-paper-mercato-vero.md`, sonde `paper_mercato/` D1-D6 (`due.py`: due mercati finti da 600 contratti).
+## Stato (aggiornato al 30 dic 2026)
+- **Ultima revisione** (30 dic, non committata sopra `a0d642d`: risposte dalla dashboard, `/risposte`, nessun ordine): **APPROVE**; Medio C497 (risposta tolta resta nel file), Bassi C498-C501. `reports/2026-12-30-risposte-dalla-dashboard.md`, sonde `risposte/sonde/` (`regole.js`: regole di Firebase nel simulatore `targaryen`, prima e dopo). Prima (28 dic, non committata sopra `7a77890`: dieci conti paper sui dati del mercato vero, due gemelli sul demo): **APPROVE**; Medio C493 (un giro può durare 5-8 minuti con due mercati lenti: tetto unico **prima del conto vero**, con C482), Bassi C494-C496. `reports/2026-12-28-paper-mercato-vero.md`, sonde `paper_mercato/` D1-D6 (`due.py`: due mercati finti da 600 contratti).
 - 27 dic sera: `paper_rete.py` e F5 con la tendenza solo sulle comprate, committate `021bde8` (C490 chiuso, 50 minuti): APPROVE alla seconda passata; aperti C482 in parte, Bassi C491, C492. `reports/2026-12-27-paper-rete.md`, sonde `paper_rete/`.
 - 27 dic, conti paper con il codice dei demo (`50d3fb9`, in funzione dalle 17:26 UTC): APPROVE alla seconda passata, C464-C474 chiusi; C476-C479 corretti nel codice (letti, non riprovati); resta C475. `reports/2026-12-27-paper-come-demo.md`, sonde `paper_come_demo/`.
 - 25 dic (terza passata, non committata sopra `a315f0c`: segnale di vita, guardia, conto vero fra un paper e l'altro): APPROVE; Medio C461 solo se si accende il riavvio da solo, Bassi C462, C463. Rapporto `reports/2026-12-25-conto-vero-medi.md` (tre parti; prima `36b2bf5`, seconda `a315f0c`; in fondo l'**elenco finale per l'accensione**), sonde `medi25/`, `medi25b/`, `medi25c/` (`sonde/guardia_s.py`).
@@ -23,8 +23,8 @@ invocazione, insieme a `LIVE_PATH_MAP.md`. Massimo 40 righe.
   decisioni 1-5 del rapporto del 16 dic; verifiche: «solo riduzione» sotto i 5 USDT sul demo, quota dei limiti eseguiti al 300%; revisione finale.
   La tendenza: 11 test, `docs/conto_vero.md` e testata (rapporto del 24 dic), revisione del commit di `STRATEGIA`. La miscela (non per gennaio): decisioni C352, C392, C394; Bassi C393, C395; revisione del commit di `STRATEGIA`.
 - **Numeri**: fino al 202 una serie (187 no); 203-275 sovrapposti fra trader AI e crypto (citare il rapporto); dal 276 la lettera
-  dell'area (C crypto). **I prossimi crypto da C497.**
-- Voci aperte: 14 (28 dic: fino al commit e al riavvio; 27 dic sera: fino al riavvio; 25 dic: prime due passate fino al riavvio, terza fino al commit e al riavvio; controlli del 24 dic fino al riavvio; proposta mai applicata; primo avvio; correzioni 25-31; conto vero 12 nov; trader AI settima e diciannovesima, storia; canali per
+  dell'area (C crypto). **I prossimi crypto da C502.**
+- Voci aperte: 15 (30 dic: fino al commit e alla regola pubblicata; 28 dic: fino al commit e al riavvio; 27 dic sera: fino al riavvio; 25 dic: prime due passate fino al riavvio, terza fino al commit e al riavvio; controlli del 24 dic fino al riavvio; proposta mai applicata; primo avvio; correzioni 25-31; conto vero 12 nov; trader AI settima e diciannovesima, storia; canali per
   area dell'11 dic per C346; Bybit del 18 dic fino al lancio).
 
 ## Promemoria
