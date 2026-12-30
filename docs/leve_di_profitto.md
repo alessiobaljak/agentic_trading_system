@@ -411,3 +411,4 @@ Stime dello scout (USDT l'anno su 1.000), tutte basse: l'intervallo del funding 
 **30 dicembre, esito della 320: no.** Vendere le monete su cui si buttano i compratori turchi: −31%, +11% e −32% in quattro anni.
 **30 dicembre, esito della 321: no da sola.** La rottura in giornata su Bitcoin ed Ether guadagna il 25-30% l'anno prima delle spese, ma le spese sono fra il 19% e il 75%; con l'orario di New York resta +6% l'anno. Si prova accanto a F5 e G1 (prova 322).
 **30 dicembre, esito della 322: no.** Neanche accanto a F5 e G1 la rottura con l'orario di New York aiuta.
+**30 dicembre, 11:30, richiesta del proprietario: le strategie del paper insieme** (prova 323, il regista). Misura prima del calcolo: nelle 67 settimane del 2021-2024 in cui F5 e G1 perdono insieme guadagnano in media solo gli eventi (+0,5%); le altre si somigliano da 0,5 in su (`research/insieme/misure_323.json`).
