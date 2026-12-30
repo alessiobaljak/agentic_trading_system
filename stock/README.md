@@ -63,6 +63,10 @@ salta. Gli incarichi agli agenti sono fissi: `INCARICHI.md`.
 confronto, e la serie differenza con lo sconto per le versioni provate; le regole nuove la scrivono per esteso. **Dal 29 dicembre 2026** le versioni contate sono solo quelle della prova stessa, mai quelle di altre
 prove (`REGOLE_COMUNI.md`, sezione 4).
 
+## La base di partenza (il proprietario, 30 dicembre 2026)
+**Ogni strategia, di oggi e di domani, parte da 10.000 $**: prova, paper, demo e dashboard (`stock/test_base_10mila.py`). La percentuale non cambia con la base; cambiano le quote intere: allo scoperto Alpaca
+non ammette frazioni, quindi una prova con tante posizioni corte dice quante non si potrebbero aprire con 10.000 $.
+
 ## I dati
 * **Alpaca, piano gratuito**: barre storiche delle azioni americane dal 2016 (tutte le borse, escluso l'ultimo quarto d'ora) e in tempo
   reale solo IEX (fonte: «About Market Data API», docs.alpaca.markets). Dal 12 dicembre 2026 la ricerca li legge con le chiavi di un

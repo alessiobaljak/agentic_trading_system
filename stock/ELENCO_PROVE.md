@@ -238,6 +238,9 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 218 | Usare insieme le 12 strategie del paper, scegliendole secondo il clima del mercato (in salita o in discesa, calmo o agitato) | no | E (14,8% contro 14,7% l'anno con metà discesa, ma due anni in perdita, 2018 e 2022, e un vantaggio che viene da tre anni) | non aperto |
 | 219 | Comprare o vendere chi pubblica i conti oggi secondo quanto hanno sorpreso ieri le società grandi | no | E (+1,8% in otto anni contro +176,7%: le spese mangiano quasi tutto) | non aperto |
 | 220 | Comprare l'azione dopo che la società ha emesso un'obbligazione che si può cambiare in azioni | in corso | in calcolo | non aperto |
+| 221 | Comprare le società che alzano le proprie previsioni | in corso | in calcolo | non aperto |
+| 222 | Il balzo della borsa all'apertura del terzo venerdì del mese, per le opzioni che scadono | in corso | in calcolo | non aperto |
+| 223 | Tenere l'oro solo di notte | in corso | in coda | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
