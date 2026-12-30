@@ -246,6 +246,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 226 | Comprare dopo che un grande socio ha venduto il suo blocco di azioni | no | non calcolata: già provata (190 bis) | non aperto |
 | 227 | Anticipare gli acquisti obbligati dei fondi indice quando l'S&P 500 aggiorna il numero di azioni | in corso | in calcolo | non aperto |
 | 228 | Uscire dalla borsa quando le società di elettricità e acqua vanno meglio del mercato | no | B (7,7% contro 14,6% l'anno e discesa peggiore: il segnale vale meno del caso) | non aperto |
+| 229 | Comprare le società che annunciano una giornata con gli investitori | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
