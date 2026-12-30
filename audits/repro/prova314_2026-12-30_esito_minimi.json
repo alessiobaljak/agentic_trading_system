@@ -1,0 +1,114 @@
+{
+ "entrate con moneta in filtri_conto_vero.json": 936,
+ "entrate_con_filtro_di_oggi": "1172 su 1263",
+ "250 USDT": {
+  "ordine": 5.0,
+  "ammesse": 0.0,
+  "quota_riempita_media": NaN,
+  "totale_con_minimi": 0.0,
+  "t": 0.0,
+  "totale_senza_minimi_stesse_monete": 0.4926349065909983,
+  "rifiutate": {
+   "TRBUSDT": 29,
+   "DOGEUSDT": 28,
+   "UNFIUSDT": 20,
+   "1000PEPEUSDT": 19,
+   "FTMUSDT": 18,
+   "DYDXUSDT": 17,
+   "CRVUSDT": 17,
+   "PEOPLEUSDT": 16
+  }
+ },
+ "300 USDT": {
+  "ordine": 6.0,
+  "ammesse": 0.8097269624573379,
+  "quota_riempita_media": 0.9703022242816809,
+  "totale_con_minimi": 0.376562678413211,
+  "t": 4.153007418310301,
+  "totale_senza_minimi_stesse_monete": 0.4926349065909983,
+  "rifiutate": {
+   "TRBUSDT": 24,
+   "EGLDUSDT": 12,
+   "ETCUSDT": 10,
+   "AVAXUSDT": 10,
+   "FILUSDT": 8,
+   "MASKUSDT": 8,
+   "RUNEUSDT": 7,
+   "ORDIUSDT": 6
+  }
+ },
+ "500 USDT": {
+  "ordine": 10.0,
+  "ammesse": 0.931740614334471,
+  "quota_riempita_media": 0.9558030991907251,
+  "totale_con_minimi": 0.44426782228352324,
+  "t": 4.035205205595518,
+  "totale_senza_minimi_stesse_monete": 0.4926349065909983,
+  "rifiutate": {
+   "AVAXUSDT": 10,
+   "ETCUSDT": 10,
+   "TRBUSDT": 9,
+   "LINKUSDT": 6,
+   "BCHUSDT": 6,
+   "EGLDUSDT": 6,
+   "LTCUSDT": 5,
+   "AAVEUSDT": 4
+  }
+ },
+ "1000 USDT": {
+  "ordine": 20.0,
+  "ammesse": 0.9547781569965871,
+  "quota_riempita_media": 0.9688992749177957,
+  "totale_con_minimi": 0.44729734595809423,
+  "t": 3.9386153294402044,
+  "totale_senza_minimi_stesse_monete": 0.4926349065909983,
+  "rifiutate": {
+   "ETCUSDT": 10,
+   "AVAXUSDT": 8,
+   "BCHUSDT": 6,
+   "LINKUSDT": 6,
+   "LTCUSDT": 5,
+   "AAVEUSDT": 4,
+   "YFIUSDT": 2,
+   "EGLDUSDT": 2
+  }
+ },
+ "1500 USDT": {
+  "ordine": 30.0,
+  "ammesse": 0.9872013651877133,
+  "quota_riempita_media": 0.9776686132292068,
+  "totale_con_minimi": 0.47306629036591685,
+  "t": 3.9180009403110283,
+  "totale_senza_minimi_stesse_monete": 0.4926349065909983,
+  "rifiutate": {
+   "AVAXUSDT": 6,
+   "AAVEUSDT": 3,
+   "ICPUSDT": 2,
+   "AXSUSDT": 2,
+   "YFIUSDT": 1,
+   "KSMUSDT": 1
+  }
+ },
+ "2000 USDT": {
+  "ordine": 40.0,
+  "ammesse": 0.9974402730375427,
+  "quota_riempita_media": 0.9811569784576545,
+  "totale_con_minimi": 0.4821176567933285,
+  "t": 3.9110391697867497,
+  "totale_senza_minimi_stesse_monete": 0.4926349065909983,
+  "rifiutate": {
+   "AVAXUSDT": 1,
+   "ICPUSDT": 1,
+   "AXSUSDT": 1
+  }
+ },
+ "10000 USDT": {
+  "ordine": 200.0,
+  "ammesse": 1.0,
+  "quota_riempita_media": 0.9954083679926795,
+  "totale_con_minimi": 0.49029983352829865,
+  "t": 3.9021122112187765,
+  "totale_senza_minimi_stesse_monete": 0.4926349065909983,
+  "rifiutate": {}
+ }
+}

@@ -1,7 +1,7 @@
 # Errori ricorrenti di questo repo (catalogo dell'auditor)
 
 Ogni voce: cosa succede, dove è stato trovato, come cercarlo. La lista cresce e non si accorcia; oltre le 300 righe si
-raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 27 dicembre 2026 (prova 305: aggiunte a 45, 57, 72; nuove 83-85; prova 302: aggiunte a 14, 16, 57, 58, 72; nuove 81, 82; tolte alcune righe vuote fra le voci, nessun errore tolto).
+raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 30 dicembre 2026 (prova 314: aggiunta a 85; nuove 86-88; prova 305: aggiunte a 45, 57, 72; nuove 83-85; prova 302: aggiunte a 14, 16, 57, 58, 72; nuove 81, 82; tolte alcune righe vuote fra le voci, nessun errore tolto).
 
 ## Dati
 
@@ -117,7 +117,12 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 27 dicembre
 84. **Discesa «ufficiale» alle chiusure orarie e stop del conto non modellato in una strategia nuova** (305): OA-B −33,2% alle chiusure, −50,4% al minuto (19 maggio 2021); con lo stop −35% del conto vero +748% → +258%, OA-C +738% → +155%
     (8 stop). Cercare regole «nessuno stop» per strategie destinate a un conto con lo stop; rifare con tutte le posizioni aperte minuto per minuto (`... discesa stop`). Anche «F5 intera + variante intera»: a leva 5 il margine non basta.
 85. **Filtro dei prezzi di Binance per ordini lontani** (305): `PERCENT_PRICE` ha un limite in basso fra 0,60 e 0,97 del mark (0,85 su 392 monete, `www.binance.com/fapi/v1/exchangeInfo`); per quanto si sa vale solo per le vendite, da
-    verificare con un ordine sul demo. Se valesse per gli acquisti: 36% degli ordini a 8 scarti rifiutati, probabilità 0,95 → 0,74 (`... extra`). `filtri_conto_vero.json` non lo contiene. Cercare ordini limite oltre il 5% dal prezzo.
+    verificare con un ordine sul demo. Se valesse per gli acquisti: 36% degli ordini a 8 scarti rifiutati, probabilità 0,95 → 0,74 (`... extra`). `filtri_conto_vero.json` non lo contiene. Cercare ordini limite oltre il 5% dal prezzo. 314 B (10%): 111 entrate su 1.263, resto t 3,85.
+86. **Livello d'ordine mosso ogni minuto: «il netto resta positivo» col ritardo nasconde l'esame** (314, 30 dic 2026): dati vecchi di 1 minuto +51,5% ma t 2,65 (non passa), livello rifatto ogni 5 minuti t 1,58-3,12 secondo la fase (1 su 5),
+    discesa doppia o tripla (il livello fermo si riempie quando cade tutto). Rifare l'esame, non solo il netto, con ritardi e con **tutte le fasi** dell'aggiornamento (`prova314_2026-12-30.py motore cinque`).
+87. **Uscita «all'apertura» migliore dell'obiettivo subito dopo un riempimento in un crollo** (314): 114 uscite, +53,1% → +45,0% al livello. Dare accanto l'uscita al livello; il giudice sono gli scambi veri: aggTrades letti in corrente e fermati al minuto che
+    serve (538 entrate, 2,9 GB su 13,5), strati interi più campione a caso (`prova314_scambi_`, `prova314_rivedi_`; stop al prezzo peggiore del secondo dopo). L'archivio degli scambi ha buchi (19 mag 2021 13:26-13:29) dove la candela c'è.
+88. **La borsa finta non vede gli ordini che vivono meno di due minuti** (`borsa_finta.candele`, `:149-158`: solo minuti interi dopo l'arrivo): paper quasi fermo per ordini spostati ogni minuto. Cercare ordini rinnovati sotto l'ora nel paper.
 65. **Conto «per unità di nozionale» ricomposto ogni settimana = ritocco del margine non scritto e non costato** (prova 211, 13 dic 2026): con due gambe (pronti e perpetuo venduto, capitale 1,5 ×
     nozionale) `rs - rp + funding` diviso il capitale e composto presuppone di spostare ogni lunedì il guadagno del pronti nel conto dei future e rifare quantità e pesi (giro a pronti circa 3 volte il
     capitale l'anno), mentre le regole dicono «posizione tenuta»: tenuta davvero è liquidata l'8 febbraio 2021; con il ritocco costato 10,1% → 9,6%. Cercare: prove coperte o a leva con serie

@@ -1,0 +1,92 @@
+{
+ "filtro_prezzo_oggi": {
+  "entrate con moneta in listino": 1172,
+  "con limite 0,90 o piu' stretto": 679,
+  "senza quelle": {
+   "t": 2.9107768232462896,
+   "prob": 0.9991751041579748,
+   "sharpe": 1.4763772676927682,
+   "passa": false,
+   "anni": {
+    "2021": 0.03610853795434221,
+    "2022": 0.004506299754250653,
+    "2023": 0.052714807678835296,
+    "2024": 0.08249381304058945
+   },
+   "totale": 0.1860256237165432
+  },
+  "rifiutate se il limite in basso valesse per gli acquisti (prezzo all'inizio del minuto)": {
+   "entrate": 111,
+   "resto": {
+    "t": 3.8507970357147667,
+    "prob": 0.9999994346983375,
+    "sharpe": 2.031943459939875,
+    "passa": true,
+    "anni": {
+     "2021": 0.10773728226744228,
+     "2022": 0.03157058089925946,
+     "2023": 0.09819784402336529,
+     "2024": 0.14436795618358045
+    },
+    "totale": 0.43609111757050645
+   }
+  }
+ },
+ "finestre": {
+  "690 giorni di sviluppo": {
+   "numero": 111,
+   "sharpe_min_med_max": [
+    1.6256541271320617,
+    2.0011928188759933,
+    2.4930823772775796
+   ],
+   "sopra_1,03": 1.0,
+   "netto_min": 0.06679899759514973,
+   "netto_mediano": 0.13994412793578692
+  },
+  "100 settimane a caso": {
+   "sharpe sopra 1,03": 0.97805,
+   "netto positivo": 0.99975,
+   "netto_5_50_95": [
+    0.09740297231968345,
+    0.20079772190492745,
+    0.33183952145476026
+   ]
+  },
+  "100 settimane, vantaggio nullo": {
+   "sharpe sopra 1,03 e netto positivo": 0.0416
+  }
+ },
+ "margine": {
+  "ordini in attesa": 1.98,
+  "margine iniziale a leva 2": 0.99,
+  "margine iniziale a leva 3": 0.66,
+  "margine iniziale a leva 5": 0.396,
+  "posizioni al massimo insieme": 1.18
+ },
+ "entrate nello stesso minuto": {
+  "massimo": 57,
+  "minuti con piu' di 10": 22
+ },
+ "durata_minuti": {
+  "0.25": 1.0,
+  "0.5": 2.0,
+  "0.75": 5.0,
+  "0.9": 24.799999999999955
+ },
+ "distanza_apertura_dal_livello": {
+  "0.05": 0.013854938032484677,
+  "0.25": 0.04811494107423342,
+  "0.5": 0.08175276642152185,
+  "0.75": 0.10264919637977266,
+  "0.95": 0.12003695535923675
+ },
+ "aperture_gia_sotto_il_livello": 0,
+ "profondita_del_minimo": {
+  "0.1": 0.0024105620046062314,
+  "0.25": 0.006381341424926024,
+  "0.5": 0.015386986355281795,
+  "0.75": 0.032029632304714284,
+  "0.9": 0.05608050707932544
+ }
+}

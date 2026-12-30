@@ -1,0 +1,22 @@
+{
+ "conti.json": "uguale",
+ "esame.json": "uguale",
+ "giorni_A.csv.gz": "uguale",
+ "giorni_B.csv.gz": "uguale",
+ "giorni_C.csv.gz": "uguale",
+ "impronte.json.gz": "uguale",
+ "operazioni_A.csv.gz": "uguale",
+ "operazioni_A_coda.csv.gz": "uguale",
+ "operazioni_A_libero.csv.gz": "uguale",
+ "operazioni_A_ritardo.csv.gz": "uguale",
+ "operazioni_B.csv.gz": "uguale",
+ "operazioni_B_coda.csv.gz": "uguale",
+ "operazioni_B_libero.csv.gz": "uguale",
+ "operazioni_B_ritardo.csv.gz": "uguale",
+ "operazioni_C.csv.gz": "uguale",
+ "operazioni_C_coda.csv.gz": "uguale",
+ "operazioni_C_ritardo.csv.gz": "uguale",
+ "settimane_A.csv.gz": "uguale",
+ "settimane_B.csv.gz": "uguale",
+ "settimane_C.csv.gz": "uguale"
+}

@@ -1,0 +1,41 @@
+{
+ "in_vigore": {
+  "probabilita": 0.9999999949130928,
+  "t": 3.962657881206535,
+  "settimane_efficaci": 193,
+  "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+  "rapporto": 0.9290118839266119,
+  "ritardi": 4,
+  "t_semplice": 4.111269478185901,
+  "altre_prove": "non contano (29 dicembre 2026)",
+  "per_anno": {
+   "2021": 0.1278296360139177,
+   "2022": 0.03641626850144992,
+   "2023": 0.10325361448053048,
+   "2024": 0.16241088427789357
+  },
+  "ogni_anno_positivo": true,
+  "esito": "PROMETTENTE"
+ },
+ "non ufficiale: regola_fino_al_29_dicembre": {
+  "probabilita": 0.8646048670998399,
+  "t": 3.962657881206535,
+  "settimane": 193,
+  "esito": "PROMETTENTE",
+  "passerebbe": true
+ },
+ "non ufficiale: regola_fino_al_27_novembre": {
+  "probabilita": 0.47491205874752385,
+  "t": 4.111269478185901,
+  "settimane": 208.0,
+  "esito": "NON PROMETTENTE: probabilita' che non sia fortuna 0.47 sotto 0,80",
+  "passerebbe": false
+ },
+ "t_con_0_ritardi": 4.1112694781859,
+ "t_con_1_ritardi": 3.9773818972391646,
+ "t_con_2_ritardi": 3.91025094461808,
+ "t_con_4_ritardi": 3.962657881206535,
+ "t_con_8_ritardi": 3.641238867168792,
+ "t_con_13_ritardi": 3.4768439472411545,
+ "t_con_26_ritardi": 3.331224367442439
+}
