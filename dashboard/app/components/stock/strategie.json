@@ -11080,9 +11080,14 @@
   {
    "numero": 221,
    "nome": "Comprare le società che alzano le proprie previsioni",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "A (−6,5% l'anno: dopo l'annuncio il titolo rende meno della borsa)",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

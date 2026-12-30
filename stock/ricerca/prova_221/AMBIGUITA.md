@@ -61,3 +61,8 @@ Scritto il 2026-12-30 11:15 UTC, prima di leggere un solo rendimento. Ogni voce:
 ## Aggiunte del 2026-12-30 11:24 UTC (ancora nessun rendimento)
 26. «Eventi con e senza voce 2.02, separati»: per non aggiungere portafogli non scritti, si riporta per evento il rendimento medio del titolo dall'apertura d'entrata alla chiusura di uscita (N = 40) meno quello dello SPY negli stessi momenti, nei due gruppi (senza costi).
 27. SPY (confronto, copertura e versione C): rendimento totale di Yahoo (`dati/SPY.csv`, README del 30 dicembre: ad Alpaca mancano tre dividendi). Quote intere e tasse al prezzo non corretto.
+
+## 221 bis (regole in `REGOLE_BIS.md`), scritto il 2026-12-30 11:48 UTC, ancora nessun rendimento
+28. Anni in perdita, oltre al conteggio dell'esame: per ogni anno, rendimento composto del conto meno rendimento composto degli interessi sui contanti; l'anno è in perdita se la differenza non è positiva.
+29. Lo scambio mediano chiede 20 sedute di storia nel pannello, che parte dal 4 gennaio 2016: nessun evento nelle prime 20 sedute.
+30. Prima del primo calcolo, in `prova.py`: etichetta «221 bis», uscite in `risultati_bis/`, niente chiamata a git (colonna `commit` vuota), minimo di eventi di `REGOLE_BIS.md`, conteggio della voce 28. Il conto è provato su prezzi inventati (`test_prova221.py`).

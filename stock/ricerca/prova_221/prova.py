@@ -1,6 +1,6 @@
 """Prova 221: il conto da 10.000 $, le tre versioni, i 100 giri con il segnale rimescolato e la lettura (REGOLE.md, AMBIGUITA.md). Solo fino al 31/12/2024.
 Uso: python3 -m stock.ricerca.prova_221.prova"""
-import csv, hashlib, json, subprocess, warnings
+import csv, hashlib, json, warnings
 from datetime import datetime, timezone
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -11,7 +11,7 @@ from stock.ricerca.prova_001 import esame as es
 from stock.ricerca.prova_221.eventi import carica, eventi
 from stock.ricerca.prova_221.pannello import spy as leggi_spy
 
-QUI = Path(__file__).resolve().parent; RIS = QUI / "risultati"
+QUI = Path(__file__).resolve().parent; RIS = QUI / "risultati_bis"
 BASE = 10000.0
 SEC, FINRA, FINRA_MAX = 20.60e-6, 0.000166, 8.30
 S100, SALTRE, SSPY = 0.0002, 0.0005, 0.0002
@@ -140,8 +140,8 @@ def registra(righe):
 
 def riga(variante, parametri, **extra):
     p = json.dumps(parametri, sort_keys=True)
-    commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], capture_output=True, text=True, cwd=QUI).stdout.strip()
-    base = dict(ora_utc=datetime.now(timezone.utc).isoformat(timespec="seconds"), prova=221, variante=variante, parametri=p, impronta=hashlib.sha256(p.encode()).hexdigest()[:12],
+    commit = ""                                                        # «niente git» nell'incarico della 221 bis
+    base = dict(ora_utc=datetime.now(timezone.utc).isoformat(timespec="seconds"), prova="221 bis", variante=variante, parametri=p, impronta=hashlib.sha256(p.encode()).hexdigest()[:12],
                 scala="giornaliera", commit=commit, seme="", operazioni="", giorni="", rendimento="", rendimento_spy="", discesa="", discesa_spy="", sharpe_oltre_contanti="", esito="", note="")
     return {**base, **extra}
 
@@ -150,6 +150,8 @@ def main():
     RIS.mkdir(exist_ok=True)
     cal, u, M = carica(); s = leggi_spy(); D = Dati(cal, u, M, s)
     ev, conta = eventi(cal, u, M)
+    if ev.entrata.dt.year.value_counts().min() < 100 or len(ev) < 1500: raise SystemExit("FERMA: sotto il minimo di eventi di REGOLE_BIS.md")
+    print("eventi", len(ev), ev.entrata.dt.year.value_counts().sort_index().to_dict())
     spy = s.C.pct_change().fillna(0.0); vault.controlla_serie(spy); cont = contanti_giornalieri(cal)
     X, K = {}, {}
     try:
@@ -172,7 +174,9 @@ def main():
                     p_sopra_spy=e["confronto_spy"]["probabilita_di_battere_lo_spy"], p_differenza=ed[v]["esame"]["sconto"]["probabilita"],
                     anni_in_perdita_oltre_contanti=e["esame"]["anni_non_positivi"], criterio1=bool(criterio1(X[v], spy)), giudizio=giudizio(e)["scritta"],
                     per_anno={int(a): round(float(z), 4) for a, z in an(X[v]).items()}, per_anno_oltre={int(a): round(float(z), 4) for a, z in e["per_anno_composto"].items()},
-                    per_anno_spy={int(a): round(float(z), 4) for a, z in an(spy).items()}, **{a: (round(b, 4) if isinstance(b, float) else b) for a, b in K[v].items()})
+                    per_anno_spy={int(a): round(float(z), 4) for a, z in an(spy).items()},
+                    anni_in_perdita_composti=[int(a) for a, z in (an(X[v]) - an(cont)).items() if not z > 0],
+                    per_anno_composto_meno_interessi={int(a): round(float(z), 4) for a, z in (an(X[v]) - an(cont)).items()}, **{a: (round(b, 4) if isinstance(b, float) else b) for a, b in K[v].items()})
     # segnale rimescolato
     amm = u.dropna(subset=["cik"]); amm = amm[np.isfinite(D.O[amm.i.to_numpy(), amm.j.to_numpy()])]
     per_i = {i: g.to_numpy() for i, g in amm.groupby("i").j}

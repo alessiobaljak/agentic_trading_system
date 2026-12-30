@@ -610,3 +610,4 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 224 (il regista: un conto solo, tre strategie a turno sopra le altre otto) **non passa per una condizione su otto**, ma è il conto insieme migliore finora: 20,8% l'anno e −18,2% contro 14,8% e −33,7% dello SPY nel 2016-2024. Numeri e difetti in `insieme/RISULTATI_224.md`.
 * 228 (elettricità e acqua come allarme) **non passa il 2016-2024**: il segnale fa peggio di 88 giri a caso su 100. Numeri in `REGISTRO.md`.
 * 220 (dopo l'emissione di un'obbligazione convertibile) **non passa il 2016-2024**: rende un po' più dello SPY perché sono titoli più mossi, non per l'evento (a caso va altrettanto bene 62 volte su 100). Numeri in `REGISTRO.md`.
+* 221 bis (società che alzano le proprie previsioni) **non passa il 2016-2024**: comprate all'apertura dopo l'annuncio rendono meno dello SPY. Numeri in `REGISTRO.md`.
