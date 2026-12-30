@@ -65,3 +65,20 @@ Passa con netto positivo, Sharpe almeno la metà dello sviluppo, discesa non olt
 
 ## Cosa si consegna
 `trecentoquattordicesima.py`, `RISULTATI_TRECENTOQUATTORDICESIMA.md` (per variante e anno: netto, lordo, spese, funding, t, probabilità, entrate, uscite per tipo, perdite peggiori, controlli), tre varianti in `research/trials/`.
+
+## Chiuso prima del calcolo (30 dicembre 2026, dopo `verifica_trecentoquattordicesima.md`; solo conteggi visti, nessun rendimento)
+Cancello passato (minimo 144 entrate in un anno, B 2022).
+1. **Universo**: servono tutti i 30 giorni di calendario precedenti con la candela. Bitcoin occupa uno dei 100 posti e sta nella mediana, senza ordine. Una moneta rilanciata è una moneta nuova; il contratto vecchio chiude all'ultima chiusura.
+2. **Indice delle simili**: mediana sull'universo del giorno del minuto; il rendimento vale solo con le candele di `m−1` e `m`; le candele piatte contano; numero pari = media delle due centrali. Parte da 1 il 31 dicembre 2020 (giorno di rincorsa) ed è continuo per quattro anni. Minuto non valido: indice fermo, fuori da `R`, nessun ordine nel minuto dopo.
+3. **`R` di una moneta appena entrata**: usa le sue chiusure anche se il giorno prima era fuori dall'universo.
+4. **Apertura già sotto `P`** con la chiusura prima sopra: riempito a `P` con spesa da ordine limite (peggio del vero). Lo stop nel minuto d'entrata esce al peggiore fra stop e apertura.
+5. **24 ore**: ordine nuovo dal minuto t+1440.
+6. **Tetto dei 25**: si contano le posizioni aperte alla fine di `m−1`; vale anche per i controlli. Si riportano i minuti con più di 25 posizioni e i riempimenti persi.
+7. **Coda del libro**: riempito se minimo ≤ `P` × 0,999, obiettivo se massimo ≥ `G` × 1,001; stop e uscite all'apertura invariati. **Ritardo**: livello e controllo «già sotto» con i dati fino a `m−2`.
+8. **Funding**: regolamenti fra la fine del minuto d'entrata e l'inizio del minuto d'uscita, compresi; valore = quantità per apertura di quel minuto. Dove manca (ICPUSDT, TLMUSDT, BNXUSDT soprattutto: 19, 11 e 15 entrate) zero, contato e con il netto di quelle entrate a parte.
+9. **Conto**: valore delle 00:00 = cassa più posizioni alla chiusura delle 23:59, al netto di spese e funding pagati; la quota resta fissa per il giorno. Serie giornaliera = variazione di quel valore; settimane composte dal lunedì. Le entrate del 31 dicembre 2024 valgono e chiudono alle 23:59 a mercato con scarto.
+10. **Prezzi peggiori**: a ogni minuto cassa più posizioni al minimo (chi esce, al prezzo d'uscita; minuto mancante, ultima chiusura). Discesa = minimo del minuto contro il picco precedente delle chiusure.
+11. **Netto medio per entrata** = guadagno netto diviso il valore d'entrata, media semplice; «non fa meglio» = minore o uguale sui quattro anni; si riporta ogni anno. B e C hanno lo stesso controllo non agganciato.
+12. **Descrittivo in più** (non cambia il verdetto): netto delle entrate in ore UTC con più di 20 entrate e delle altre; quanto pesano le 5 e le 10 entrate migliori; netto senza i 5 giorni migliori.
+13. **Copia dei minuti**: ammessa la copia compatta già in casa (`research/data/p314/`, fuori da git), al posto di «non si salvano».
+14. **Periodo chiuso**: Sharpe settimanale per radice di 52; discesa ai minimi del minuto in tutti e due i periodi.
