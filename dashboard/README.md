@@ -45,7 +45,7 @@ La dashboard si chiama **Plancia** («crypto e azioni · niente soldi veri»), p
 operazione aperta al prezzo di adesso, conto del giorno, ultima decisione), Operazioni, Decisioni e Resoconti. Non legge Firebase: legge
 i file che la macchina salva nel repository una volta l'ora (ogni 10 minuti dal 27 novembre al 6 dicembre 2026: ogni commit
 fa partire Vercel, erano troppi) (`trader_ai/avanti/`, da raw.githubusercontent.com) e il prezzo di BTC da
-Binance. `vercel.json` fa saltare la costruzione del sito ai commit che non toccano `dashboard/` (i salvataggi dei dati).
+Binance. `vercel.json` fa saltare la costruzione del sito quando `dashboard/` è uguale all'ultima pubblicazione riuscita (`strumenti/da_pubblicare.sh`).
 
 **Agenti** (`app/components/agenti/`, dal 30 dicembre 2026, uguale per crypto e azioni: `#crypto/agenti`, `#azioni/agenti`): la mappa di chi lavora e di come si
 passano il lavoro, il ripasso delle ultime 24 ore, la strada di ogni prova, le consegne, i prossimi giri. Si ricostruisce dai titoli dei commit

@@ -62,3 +62,26 @@ console.log(JSON.stringify(casi.map((t) => M.exports.eventiDi([1, 'abcdef0', t, 
 """, encoding="utf-8")
     r = subprocess.run(["node", str(prova), str(DASH)], input=json.dumps([c[0] for c in CASI]), capture_output=True, text=True, timeout=60, check=True)
     assert json.loads(r.stdout) == [c[1] for c in CASI]
+
+
+def test_vercel_costruisce_quando_c_e_qualcosa_da_pubblicare(tmp_path):
+    """Un commit della dashboard rifiutato da Vercel va online con il primo commit accettato dopo, anche se tocca altro (backlog P51)."""
+    script = DASH / "strumenti" / "da_pubblicare.sh"
+    assert json.loads((DASH / "vercel.json").read_text(encoding="utf-8")) == {"ignoreCommand": "bash strumenti/da_pubblicare.sh"}
+    g = lambda *a, dove=tmp_path / "casa": subprocess.run(["git", "-c", "user.name=x", "-c", "user.email=x@x", *a], cwd=dove, capture_output=True, text=True, check=True).stdout.strip()
+    (tmp_path / "casa" / "dashboard").mkdir(parents=True)
+    g("init", "-q", "-b", "ramo")
+    g("config", "uploadpack.allowAnySHA1InWant", "true")
+    sha = []
+    for nome, testo in (("dashboard/a", "1"), ("ricerca", "1"), ("dashboard/a", "2"), ("ricerca", "2"), ("ricerca", "3")):
+        (tmp_path / "casa" / nome).write_text(testo, encoding="utf-8")
+        g("add", "-A")
+        g("commit", "-q", "-m", nome)
+        sha.append(g("rev-parse", "HEAD"))
+    casa = f"file://{tmp_path / 'casa'}"
+    g("clone", "-q", "--depth=2", "-b", "ramo", casa, str(tmp_path / "vercel"), dove=tmp_path)
+    chiedi = lambda prima: subprocess.run(["bash", str(script)], cwd=tmp_path / "vercel" / "dashboard", env={"PATH": "/usr/bin:/bin:/usr/local/bin", "HOME": str(tmp_path), "ORIGINE": casa,
+                                                                                                    "VERCEL_GIT_PREVIOUS_SHA": prima}, capture_output=True).returncode
+    assert chiedi(sha[1]) == 1          # l'ultima pubblicazione è prima del cambio della dashboard: si costruisce
+    assert chiedi(sha[2]) == 0          # il cambio è già online: si salta
+    assert chiedi("") == 0 and chiedi("0" * 40) == 0     # senza sapere qual è, la regola di prima: questo commit non tocca la dashboard

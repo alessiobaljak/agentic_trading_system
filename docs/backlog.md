@@ -1147,6 +1147,8 @@ Dopo: leggere i giorni del paper delle azioni direttamente dal repository, senza
 **30 dicembre, 11:17 UTC: terzo blocco**, proprio sul commit che toglie gli ordini sotto il prezzo dalla dashboard (322c289). Causa: più di 100 salvataggi in 24 ore fra le due sessioni e la macchina (la ricerca di oggi ne ha fatti circa 35 da sola); contano anche quelli che non toccano `dashboard/`.
 Da oggi: la sessione crypto raccoglie i salvataggi e li manda in gruppo (uno per prova finita, non uno per passaggio). Rimedio vero, serve un passo del proprietario: su Vercel un indirizzo di pubblicazione («Deploy Hook») salvato come segreto di GitHub, e un lavoro di GitHub che lo chiama solo quando cambia
 `dashboard/`; poi si spengono le pubblicazioni automatiche (`vercel.json`, `git.deploymentEnabled`).
+**30 dicembre, 17:18 UTC: rifiutata la dashboard nuova** (23a4e0f). Il limite si libera a sprazzi (accettati alle 15:20, 16:16 e 16:46, rifiutati in mezzo), ma il posto libero toccava a commit della ricerca, che si saltavano. Corretto: `dashboard/strumenti/da_pubblicare.sh` confronta con l'ultima pubblicazione riuscita,
+quindi il primo commit accettato porta online tutto quello che era fermo. Il rimedio vero resta quello qui sopra.
 
 ### P50. G1 con la tendenza nel paper: i punti aperti della revisione del 19 dicembre 2026 (`reviews/reports/2026-12-19-paper-g1-tendenza.md`)
 Approvato in due giri (C401 giro lungo, C402 confronto non alla pari e C407 chiusi: G1T e G1TM partono dalla decisione di G1, circa +35 secondi a
@@ -1447,6 +1449,6 @@ Trovato dalla verifica della prova 316: nel pannello giornaliero della ricerca m
 **Da fare** una volta sola, insieme a P60 e P71: riempire i giorni (`buchi_archivio.py --dal 2021-01-01`), rifare le serie base e scrivere la differenza accanto. Fino ad allora le prove usano il pannello com'è, uguale per tutte; una prova che passa o sfiora l'esame si rifà con i giorni pieni prima della revisione (regola scritta nelle prove 316 e 317).
 **30 dicembre, pomeriggio**: i cinque giorni veri sono ora in `research/programma7/pannello_pieno_giorni.csv` (237 candele); una prova li usa con `pannello_pieno.sviluppo()`, senza toccare il pannello comune. Il rifacimento delle serie base resta da fare con P60 e P71.
 
-### P74 — Gli agenti in dashboard passo per passo, non solo quando consegnano (30 dicembre 2026)
+### P73 — Gli agenti in dashboard passo per passo, non solo quando consegnano (30 dicembre 2026)
 La pagina «Agenti» si ricostruisce dai titoli dei commit: vede ogni consegna entro due minuti, non i passi interni (quale agente sta leggendo o calcolando in questo momento). Le sessioni hanno quei dati (il registro di lavoro di ogni agente, con inizio, fine e numero di azioni), ma per mostrarli dal vivo devono scriverli da qualche parte: un commento
 pubblico su GitHub non va bene (racconta il lavoro interno in un repository pubblico), un commit a ogni passo supera il limite di Vercel (P51). Rimedio possibile: un ramo di Firebase solo per questo, con una chiave che può scrivere solo lì, messa dal proprietario nell'ambiente delle due sessioni. Non fatto: serve il proprietario, e la pagina è già viva così.
