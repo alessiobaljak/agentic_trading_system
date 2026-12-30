@@ -11081,11 +11081,11 @@
    "numero": 221,
    "nome": "Comprare le società che alzano le proprie previsioni",
    "esito": "no",
-   "perche": "A (−6,5% l'anno: dopo l'annuncio il titolo rende meno della borsa)",
+   "perche": "B (−6,5% l'anno: dopo l'annuncio il titolo rende meno della borsa)",
    "motivi": [
     {
-     "lettera": "A",
-     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
     }
    ],
    "con_numeri": false,
@@ -11374,11 +11374,11 @@
    "numero": 228,
    "nome": "Uscire dalla borsa quando le società di elettricità e acqua vanno meglio del mercato",
    "esito": "no",
-   "perche": "E (7,7% contro 14,6% l'anno e discesa peggiore: il segnale vale meno del caso)",
+   "perche": "B (7,7% contro 14,6% l'anno e discesa peggiore: il segnale vale meno del caso)",
    "motivi": [
     {
-     "lettera": "E",
-     "frase": "Perde soldi in qualche anno"
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
     }
    ],
    "con_numeri": false,

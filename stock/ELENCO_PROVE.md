@@ -238,14 +238,14 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 218 | Usare insieme le 12 strategie del paper, scegliendole secondo il clima del mercato (in salita o in discesa, calmo o agitato) | no | E (14,8% contro 14,7% l'anno con metà discesa, ma due anni in perdita, 2018 e 2022, e un vantaggio che viene da tre anni) | non aperto |
 | 219 | Comprare o vendere chi pubblica i conti oggi secondo quanto hanno sorpreso ieri le società grandi | no | E (+1,8% in otto anni contro +176,7%: le spese mangiano quasi tutto) | non aperto |
 | 220 | Comprare l'azione dopo che la società ha emesso un'obbligazione che si può cambiare in azioni | no | E (16,2% contro 14,5% l'anno ma discesa peggiore; prese in un giorno qualunque le stesse azioni rendono uguale) | non aperto |
-| 221 | Comprare le società che alzano le proprie previsioni | no | A (−6,5% l'anno: dopo l'annuncio il titolo rende meno della borsa) | non aperto |
+| 221 | Comprare le società che alzano le proprie previsioni | no | B (−6,5% l'anno: dopo l'annuncio il titolo rende meno della borsa) | non aperto |
 | 222 | Il balzo della borsa all'apertura del terzo venerdì del mese, per le opzioni che scadono | no | E (4,0% contro 14,6% l'anno: il balzo c'era fino al 2020, poi è sparito) | non aperto |
 | 223 | Tenere l'oro solo di notte | no | E (8,7% contro 14,6% l'anno: l'oro sale davvero di notte e non di giorno, ma due anni in perdita) | non aperto |
 | 224 | Usare insieme le strategie del paper in un conto solo, con quelle di pochi giorni aggiunte solo nei loro giorni | no | E (20,8% contro 14,8% l'anno con metà discesa, ma scende 1,4 punti più della regola sul VIX da sola: una condizione su otto) | non aperto |
 | 225 | Comprare le società di farmaci prima della data in cui l'autorità decide sul loro farmaco | in corso | in calcolo | non aperto |
 | 226 | Comprare dopo che un grande socio ha venduto il suo blocco di azioni | no | non calcolata: già provata (190 bis) | non aperto |
 | 227 | Anticipare gli acquisti obbligati dei fondi indice quando l'S&P 500 aggiorna il numero di azioni | in corso | in calcolo | non aperto |
-| 228 | Uscire dalla borsa quando le società di elettricità e acqua vanno meglio del mercato | no | E (7,7% contro 14,6% l'anno e discesa peggiore: il segnale vale meno del caso) | non aperto |
+| 228 | Uscire dalla borsa quando le società di elettricità e acqua vanno meglio del mercato | no | B (7,7% contro 14,6% l'anno e discesa peggiore: il segnale vale meno del caso) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
