@@ -11334,9 +11334,14 @@
   {
    "numero": 227,
    "nome": "Anticipare gli acquisti obbligati dei fondi indice quando l'S&P 500 aggiorna il numero di azioni",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (2,1% contro 14,4% l'anno: quanto i soldi fermi in banca)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
