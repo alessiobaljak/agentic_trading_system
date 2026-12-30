@@ -272,6 +272,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 252 | Comprare quando una società obbliga a trasformare le sue obbligazioni in azioni | in corso | in calcolo | non aperto |
 | 253 | Comprare chi sta per entrare nell'indice delle piccole società, prima dei fondi | in corso | in calcolo | non aperto |
 | 254 | Comprare quello che il fondo delle azioni in corsa dovrà comprare | in corso | in coda | non aperto |
+| 255 | Vendere chi deve rinnovare molti debiti quando le banche stringono, con più dati dai bilanci | in corso | in coda | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
