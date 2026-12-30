@@ -20,7 +20,7 @@ export default function Strategie() {
     <>
       <QuadroCrypto dati={dati} adesso={adesso} />
 
-      <h2 className="cr-gruppo-titolo">I conti con ordini veri <span>due conti demo di Binance con soldi finti, e il conto vero</span></h2>
+      <h2 className="cr-gruppo-titolo">La prova degli ordini <span>i due demo di Binance dicono se gli ordini partono bene, non quanto si guadagna; accanto, il conto vero</span></h2>
       <div className="q-conti">
         <div>
           {veri.filter((s) => s.tipo === 'demo').map((s) => (

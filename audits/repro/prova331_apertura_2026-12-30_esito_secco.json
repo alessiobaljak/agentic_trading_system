@@ -1,0 +1,250 @@
+{
+ "lunedi": [
+  "2023-01-30",
+  "2024-12-23"
+ ],
+ "F5": {
+  "versione": {
+   "composto": 2.5024114790182166,
+   "annuo": 0.918982115206922,
+   "sharpe": 1.8694152957051355,
+   "discesa": -0.31601778269149516,
+   "per_anno": {
+    "2023": 0.3292380018390473,
+    "2024": 1.6349017062200342
+   },
+   "settimana_peggiore": -0.18315664116106944,
+   "settimane": 100
+  },
+  "base": {
+   "composto": 2.3076121831353826,
+   "annuo": 0.8627200236587032,
+   "sharpe": 1.67528444507494,
+   "discesa": -0.4045683953852258,
+   "per_anno": {
+    "2023": 0.3856190890310396,
+    "2024": 1.387100617564665
+   },
+   "settimana_peggiore": -0.2202689178954772,
+   "settimane": 100
+  },
+  "base_piu_btc": {
+   "composto": 2.553369027038871,
+   "annuo": 0.9334500757678079,
+   "sharpe": 2.1151284779228705,
+   "discesa": -0.26106513787382535,
+   "per_anno": {
+    "2023": 0.4788269454420617,
+    "2024": 1.4028295115874236
+   },
+   "settimana_peggiore": -0.1344205840384011,
+   "settimane": 100
+  },
+  "guadagno_sharpe": 0.19413085063019553,
+  "criterio": {
+   "punti": {
+    "1_conto_positivo": true,
+    "2_annuo_e_sharpe_sopra_F5": true,
+    "3_discesa_entro_2_punti": true,
+    "4_compagne_in_guadagno": true,
+    "5_sharpe_sopra_F5_piu_bitcoin": false,
+    "6_guadagno_in_piu_senza_la_migliore": true
+   },
+   "passa": false,
+   "compagne_composto": 0.1391577214882438,
+   "compagne_somma": 0.13789553391226206,
+   "settimane_F5_sotto_-5": 10,
+   "compagne_media_in_quelle": 0.00856354907712733,
+   "guadagno_in_piu_senza_la_migliore": 0.025861885735350754,
+   "settimana_migliore": "2024-01-08",
+   "somma_differenze_senza_la_migliore": -0.022645603425126226
+  },
+  "un_giorno_di_ritardo": {
+   "versione": {
+    "composto": 1.846107439600066,
+    "annuo": 0.72270403552059,
+    "sharpe": 1.646903769653864,
+    "discesa": -0.34029300070123014,
+    "per_anno": {
+     "2023": 0.29578921596616725,
+     "2024": 1.1964277866581496
+    },
+    "settimana_peggiore": -0.18507098138095313,
+    "settimane": 100
+   },
+   "criterio": {
+    "punti": {
+     "1_conto_positivo": true,
+     "2_annuo_e_sharpe_sopra_F5": false,
+     "3_discesa_entro_2_punti": true,
+     "4_compagne_in_guadagno": false,
+     "5_sharpe_sopra_F5_piu_bitcoin": false,
+     "6_guadagno_in_piu_senza_la_migliore": false
+    },
+    "passa": false,
+    "compagne_composto": -0.018257425076781186,
+    "compagne_somma": -0.00934939352091313,
+    "settimane_F5_sotto_-5": 10,
+    "compagne_media_in_quelle": 0.008919955160898451,
+    "guadagno_in_piu_senza_la_migliore": -0.7378675088705076,
+    "settimana_migliore": "2023-12-18",
+    "somma_differenze_senza_la_migliore": -0.24595345346019282
+   }
+  }
+ },
+ "dati": {
+  "basi": {
+   "F5": {
+    "monete_settimana": 5174,
+    "senza_candele_orarie": 0,
+    "quota_peso_senza_candele_orarie": 0.0,
+    "ore_mancanti_dentro": 120,
+    "monete_giorno_tenute": 36218,
+    "con_funding_stimato": 0
+   },
+   "F5T": {
+    "monete_settimana": 3687,
+    "senza_candele_orarie": 0,
+    "quota_peso_senza_candele_orarie": 0.0,
+    "ore_mancanti_dentro": 120,
+    "monete_giorno_tenute": 25809,
+    "con_funding_stimato": 0
+   }
+  },
+  "parita_compagne": {
+   "marea_A": 1.5265566588595902e-16,
+   "marea_B": 1.2836953722228372e-16,
+   "marea_C": 1.1449174941446927e-16
+  },
+  "posizioni_sorelle": {
+   "A": 1425,
+   "B": 1690,
+   "C": 1030
+  },
+  "salti_sorelle": {
+   "A": {
+    "esplosioni_usate": 379,
+    "esplosioni_senza_sorelle": 39,
+    "esplosioni_con_meno_di_5": 0,
+    "saltate_tetto": 275,
+    "saltate_senza_apertura": 0
+   },
+   "B": {
+    "esplosioni_usate": 379,
+    "esplosioni_senza_sorelle": 39,
+    "esplosioni_con_meno_di_5": 0,
+    "saltate_tetto": 10,
+    "saltate_senza_apertura": 0
+   },
+   "C": {
+    "esplosioni_usate": 379,
+    "esplosioni_senza_sorelle": 39,
+    "esplosioni_con_meno_di_5": 0,
+    "saltate_tetto": 670,
+    "saltate_senza_apertura": 0
+   }
+  },
+  "tipi_uscita_sorelle": {
+   "A": {
+    "a tempo": 1425
+   },
+   "B": {
+    "a tempo": 1690
+   },
+   "C": {
+    "a tempo": 1025,
+    "fine periodo": 5
+   }
+  },
+  "gambe_marea": {
+   "A": 420,
+   "B": 419,
+   "C": 1872
+  },
+  "funding_stimato_compagne": {
+   "monete_giorno_tenute": 23876,
+   "con_funding_stimato": 0
+  },
+  "lunedi": [
+   "2023-01-30",
+   "2024-12-23"
+  ],
+  "settimane": 100
+ },
+ "base_stop": {
+  "F5": [
+   [
+    "2024-01-12",
+    14
+   ]
+  ],
+  "F5T": [
+   [
+    "2024-05-30",
+    14
+   ]
+  ]
+ },
+ "stop_conto": [],
+ "controllo_base_sola": 4.440892098500626e-16,
+ "caso": 5,
+ "marea_A": [
+  420,
+  420,
+  0.0
+ ],
+ "marea_B": [
+  419,
+  419,
+  0.0
+ ],
+ "marea_C": [
+  1872,
+  1872,
+  0.0
+ ],
+ "contro_storia_intera": {
+  "giorni_diversi": 16,
+  "ultimo_diverso": "2023-02-14",
+  "max": 0.002655185670167216
+ },
+ "a_mano": {
+  "annuo": [
+   0.918982115206922,
+   0.8627200236587032
+  ],
+  "sharpe": [
+   1.8694152957051355,
+   1.67528444507494,
+   2.116007222040203
+  ],
+  "discesa": [
+   -0.31601778269149516,
+   -0.4045683953852258
+  ],
+  "punti": [
+   true,
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  "compagne": [
+   0.1391577214882438,
+   0.00856354907712733,
+   10
+  ],
+  "sesto": 0.025861885735350754
+ },
+ "scritti": [
+  "g.csv.gz",
+  "r.json",
+  "w.csv.gz"
+ ],
+ "arresti": {
+  "dati_corti": "6 giorni mancanti o con meno di 100 monete (primi: ['2025-01-01', '2025-01-02', '2025-01-03', '2025-01-04', '2025-01-05'], ultimo: 2025-01-0",
+  "giorno a meta'": "1 giorni mancanti o con meno di 100 monete (primi: ['2024-03-05'], ultimo: 2024-03-05): completare i dati, o scrivere prima di aprire un'ult",
+  "senza ore": "candele a 1 ora mancanti per 73 monete-settimana su 1066 (7.4% del peso di F5): completare i dati e rilanciare"
+ }
+}

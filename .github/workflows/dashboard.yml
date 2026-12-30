@@ -1,0 +1,35 @@
+name: pubblica-dashboard
+
+# La pubblicazione separata della dashboard (backlog P51; il proprietario, 24 e 30 dicembre 2026). Vercel accetta circa 100 pubblicazioni al giorno e conta ogni
+# salvataggio sul ramo di lavoro. Questo lavoro tiene un ramo `dashboard` con dentro SOLO la cartella `dashboard/`, e gli aggiunge un salvataggio soltanto
+# quando quella cartella è cambiata: Vercel guarderà quello. Nel ramo scrive solo GitHub, mai una sessione; niente spinte forzate.
+#
+# PER ORA PARTE SOLO A MANO: il ramo nuovo aspetta il sì del proprietario (`domande/crypto.json`). Dopo il sì, nell'ordine:
+#   1. si lancia a mano, nasce il ramo; 2. il proprietario mette `dashboard` come ramo di produzione su Vercel (Settings, Environments, Production, Branch
+#   Tracking); 3. si toglie il commento a `push` e `schedule` qui sotto e si spengono le pubblicazioni del ramo di lavoro in dashboard/vercel.json
+#   ("git": {"deploymentEnabled": {"claude/brave-albattani-1b12fv": false}}), mai prima del punto 2 o il sito smette di aggiornarsi.
+on:
+  workflow_dispatch: {}
+#  push:
+#    branches: ["claude/brave-albattani-1b12fv"]
+#    paths: ["dashboard/**"]
+#  schedule:
+#    - cron: "40 5,17 * * *"     # i dati che GitHub scrive da sé in dashboard/app/data
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pubblica-dashboard
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/brave-albattani-1b12fv
+          fetch-depth: 100
+      - name: Aggiorna il ramo della dashboard se è cambiata
+        run: bash dashboard/strumenti/ramo_dashboard.sh

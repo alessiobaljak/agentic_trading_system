@@ -156,14 +156,14 @@ function Eventi({ aperte, chiuse }: { aperte: Operazione[]; chiuse: Operazione[]
   );
 }
 
-/** Tutte le strategie dallo stesso punto: il grafico che prima stava in Strategie, e le candidate del programma 6. */
+/** Tutte le strategie dallo stesso punto: il grafico che prima stava in Strategie, senza i due demo come la classifica, e le candidate del programma 6. */
 function TutteAConfronto() {
   const dati = useStrategie();
   const adesso = useAdesso();
   const serie = useSerie(dati.rami);
   const aggiornato = dati.rami.paper_g1?.stato?.aggiornato;
   const curve = useMemo<SerieCurva[]>(
-    () => SCELTE.filter((s) => !s.finto).map((s) => ({ chiave: s.ramo, nome: s.breve, colore: s.colore, giorni: serie[s.ramo] ?? {} })),
+    () => SCELTE.filter((s) => s.tipo === 'paper' && !s.finto).map((s) => ({ chiave: s.ramo, nome: s.breve, colore: s.colore, giorni: serie[s.ramo] ?? {} })),
     [serie],
   );
   return (
