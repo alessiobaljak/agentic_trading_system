@@ -14,13 +14,14 @@
 | 217 | 12 del paper, accese secondo il passato | 4 | non passa |
 | 218 | 12 del paper, secondo il clima | 4 | non passa |
 
-Versioni provate prima della 224: **26**. Con la 224: 29. (La 76, direttore d'orchestra, usa altre serie: non contata. 119 e 121 lavorano su una strategia alla volta.)
+Versioni provate prima della 224: **26**. Con la 224: **29**. (La 76, direttore d'orchestra, usa altre serie: non contata. 119 e 121 lavorano su una strategia alla volta.)
 
 ## Prove del regista
-* **224**: regole in `REGOLE_224.md` (scritte il 30 dicembre 2026). **Da salvare e mettere nel registro prima del calcolo.** Nessuna versione calcolata.
+* **224** (regole `REGOLE_224.md`, risultati `RISULTATI_224.md`, 30 dicembre 2026): calcolate A, B, C. A 20,8% l'anno, discesa -18,2% (SPY 14,8%, -33,7%; parti uguali 18,2%, -21,6%; VIX da sola 17,3%, -16,8%): **non passa** per la sola condizione contro la migliore da sola.
+  B non passa (3, 4, 7, caso); C non passa (2, due anni in perdita); parti uguali non proponibili (esame). 2025-2026 non aperto. Nessun revisore. Versioni di conti insieme provate: 29.
 
 ## File
-`posizioni.py` (posizioni giornaliere delle 11 strategie su fondi), `misura.py` (misura preliminare, solo fino al 31/12/2024), uscite in `misura/`.
+`posizioni.py` (posizioni giornaliere delle 11 strategie su fondi), `misura.py` (misura preliminare), uscite in `misura/`; `calcolo_224.py` e `lettura_224.py` (prova 224), uscite in `risultati_224/`. Tutto solo fino al 31/12/2024.
 
 ## Misura preliminare (2018-2024, tutte le 13 presenti; `misura/`)
 * Somiglianza media a coppie 0,31; le strategie sullo SPY fra 0,74 e 0,91. La 13, la 88, la 176 quasi a zero con il resto.

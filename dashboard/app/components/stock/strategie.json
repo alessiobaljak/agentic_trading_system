@@ -11202,9 +11202,14 @@
   {
    "numero": 224,
    "nome": "Usare insieme le strategie del paper in un conto solo, con quelle di pochi giorni aggiunte solo nei loro giorni",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "E (20,8% contro 14,8% l'anno con metà discesa, ma scende 1,4 punti più della regola sul VIX da sola: una condizione su otto)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
