@@ -4,7 +4,7 @@ Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.m
 (`docs/andremo_live.md`) e nei piani.
 
 ## 30 dicembre 2026, 11:30 UTC: le strategie del paper tutte insieme
-* **Progetto in corso (richiesta del proprietario)**: il regista, strategy-combiner (`research/insieme/INDEX.md`): usare insieme tutte le strategie del paper per guadagnare di più sullo stesso conto. **Prova 323 no** (tutte insieme: discesa 10 punti più piccola, guadagno 63 punti l'anno più basso della migliore da sola); prossima la 324. Regole scritte prima, scelta sul 2021-2024, revisione, 2025-2026 una volta sola, poi un conto «insieme» nel paper accanto alle altre.
+* **Progetto in corso (richiesta del proprietario)**: il regista, strategy-combiner (`research/insieme/INDEX.md`): usare insieme tutte le strategie del paper per guadagnare di più sullo stesso conto. **Prova 323 no** (tutte insieme: discesa 10 punti più piccola, guadagno 63 punti l'anno più basso della migliore da sola); **prova 324 no** (solo le versioni con la tendenza: 201% e −27% contro 226% e −34%). Il regista riparte quando entra nel paper una strategia che guadagna quando F5 e G1 perdono; 17 versioni già provate sugli stessi anni, altre aumentano solo la fortuna. Regole scritte prima, scelta sul 2021-2024, revisione, 2025-2026 una volta sola, poi un conto «insieme» nel paper accanto alle altre.
 * Cercare e provare idee non si chiede mai, in nessuna area. Ordini sotto il prezzo: tolti dal paper e dalla dashboard.
 
 ## 29 dicembre 2026, 07:25 UTC: la regola di pietra, e due strategie da togliere
