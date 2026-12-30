@@ -12082,9 +12082,14 @@
   {
    "numero": 244,
    "nome": "Vendere allo scoperto chi avvisa che consegnerà il bilancio in ritardo",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D (16,5% contro 14,4% l'anno e discesa minore, ma può essere fortuna: titoli a caso fanno altrettanto 8 volte su 100)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

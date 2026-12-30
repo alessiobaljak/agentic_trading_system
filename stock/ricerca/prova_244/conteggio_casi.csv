@@ -1,0 +1,10 @@
+col_0,2016,2017,2018,2019,2020,2021,2022,2023,2024
+controvalore mediano sotto 1 milione,2,5,2,6,6,4,3,5,8
+filtro largo prezzo/scambi (niente intestazione),134,106,104,121,114,475,297,396,263
+nell'universo,61,66,47,78,54,115,69,66,63
+nessuna barra di Alpaca,207,174,158,147,152,160,117,101,95
+prezzo sotto 5 $,4,2,5,0,9,12,5,6,9
+senza chiusura alla seduta prima,1,0,0,0,0,0,0,0,0
+senza società con serie di prezzi (legame),385,328,236,200,170,210,190,177,168
+settore escluso 6221,1,0,0,0,1,0,0,0,0
+settore escluso 6770,0,0,2,0,1,79,3,6,1
