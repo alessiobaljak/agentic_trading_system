@@ -12244,6 +12244,89 @@
     "dal": null,
     "al": null
    }
+  },
+  {
+   "numero": 248,
+   "nome": "Comprare le società appena uscite dal fallimento",
+   "esito": "no",
+   "perche": "F (stessa idea della 207, già provata: non rifatta)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 249,
+   "nome": "Vendere chi deve rinnovare molti debiti quando le banche stringono",
+   "esito": "in corso",
+   "perche": "in calcolo",
+   "motivi": [],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
   }
  ]
 }

@@ -265,6 +265,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 245 | Comprare il fondo rimasto indietro rispetto ai fondi uguali a lui | no | B (10,3% contro 14,7% l'anno: il fondo rimasto indietro quasi mai recupera) | non aperto |
 | 246 | Comprare il fornitore quando il suo grande cliente è salito | no | D (14,7% contro 15,3% l'anno con discesa minore: il segnale c'è, ma debito e spese se lo mangiano) | non aperto |
 | 247 | Fusioni pagate in azioni: comprare la società presa e vendere chi la compra | in corso | in calcolo | non aperto |
+| 248 | Comprare le società appena uscite dal fallimento | no | F (stessa idea della 207, già provata: non rifatta) | non aperto |
+| 249 | Vendere chi deve rinnovare molti debiti quando le banche stringono | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
