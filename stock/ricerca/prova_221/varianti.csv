@@ -1,0 +1,4 @@
+ora_utc,prova,variante,parametri,impronta,scala,commit,seme,operazioni,giorni,rendimento,rendimento_spy,discesa,discesa_spy,sharpe_oltre_contanti,esito,note
+2026-12-30T11:46:32+00:00,221,A,"{""N"": 40, ""coperta"": true}",0172e8a949c8,giornaliera,a50e61c5,,,,,,,,,fermata,"non calcolata: nel 2020 123 eventi ammessi, sotto i 150 delle regole; nessun rendimento"
+2026-12-30T11:46:32+00:00,221,B,"{""N"": 10, ""coperta"": true}",f92d1b7a9af4,giornaliera,a50e61c5,,,,,,,,,fermata,"non calcolata: nel 2020 123 eventi ammessi, sotto i 150 delle regole; nessun rendimento"
+2026-12-30T11:46:32+00:00,221,C,"{""N"": 40, ""coperta"": false}",7a0e74389077,giornaliera,a50e61c5,,,,,,,,,fermata,"non calcolata: nel 2020 123 eventi ammessi, sotto i 150 delle regole; nessun rendimento"
