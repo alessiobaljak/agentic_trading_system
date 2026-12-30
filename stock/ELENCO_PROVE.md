@@ -268,7 +268,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 248 | Comprare le società appena uscite dal fallimento | no | F (stessa idea della 207, già provata: non rifatta) | non aperto |
 | 249 | Vendere chi deve rinnovare molti debiti quando le banche stringono | in corso | in calcolo | non aperto |
 | 250 | Comprare chi vende molto nei paesi dove la borsa è appena salita | no | B (12,4% contro 14,7% l'anno: scegliere a caso rende di più) | non aperto |
-| 251 | Scommettere che la reazione ai conti dei vicini torni indietro | in corso | in calcolo | non aperto |
+| 251 | Scommettere che la reazione ai conti dei vicini torni indietro | no | D (15,9% contro 14,7% l'anno ma scende un po' di più: poco meglio della borsa, non si distingue dalla fortuna) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

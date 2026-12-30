@@ -12380,9 +12380,14 @@
   {
    "numero": 251,
    "nome": "Scommettere che la reazione ai conti dei vicini torni indietro",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D (15,9% contro 14,7% l'anno ma scende un po' di più: poco meglio della borsa, non si distingue dalla fortuna)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

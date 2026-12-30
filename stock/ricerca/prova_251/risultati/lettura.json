@@ -1,0 +1,141 @@
+{
+ "versioni": {
+  "V1": {
+   "t_robusto": 2.038646263239883,
+   "giorni_efficaci": 2221,
+   "giorni": 2012,
+   "probabilita": 0.978318008345108,
+   "probabilita_sconto": 0.8935722919402324,
+   "giorni_tronchi": 2012,
+   "t_tronco": 1.9403567439234033,
+   "probabilita_tronca": 0.9727438063978949,
+   "scritta": "esame intero: no (t robusto 2.04 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",
+   "anni_persi_esame": [
+    2018,
+    2022
+   ],
+   "anni_persi_composto": [
+    2018,
+    2022
+   ],
+   "battere_spy": 0.45842781719573306,
+   "battere_spy_tronca": 0.4604263107345541,
+   "criterio1": false,
+   "lunghi": 2775,
+   "corti": 0,
+   "pieni": 358,
+   "impossibili": 0,
+   "senza_apertura": 0,
+   "scarto": 2432.3342817607763,
+   "tasse": 83.91187658802,
+   "debito": 0.0,
+   "prestito": 0.0,
+   "interessi": 0.0,
+   "margine_violato": 0,
+   "gia_in_mano": 0
+  },
+  "V2": {
+   "t_robusto": 2.3728096698921775,
+   "giorni_efficaci": 2778,
+   "giorni": 2012,
+   "probabilita": 0.9903207889696731,
+   "probabilita_sconto": 0.9060429654748119,
+   "giorni_tronchi": 2012,
+   "t_tronco": 2.01934615153162,
+   "probabilita_tronca": 0.9767077628159455,
+   "scritta": "esame intero: no (t robusto 2.37 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",
+   "anni_persi_esame": [
+    2018,
+    2022
+   ],
+   "anni_persi_composto": [
+    2018,
+    2022
+   ],
+   "battere_spy": 0.49016924430100195,
+   "battere_spy_tronca": 0.491634014171473,
+   "criterio1": true,
+   "lunghi": 2775,
+   "corti": 2685,
+   "pieni": 717,
+   "impossibili": 154,
+   "senza_apertura": 2,
+   "scarto": 1718.1237661123068,
+   "tasse": 46.010485117687786,
+   "debito": 720.6904850602921,
+   "prestito": 271.7594135411689,
+   "interessi": 0.0,
+   "margine_violato": 0,
+   "gia_in_mano": 0
+  },
+  "V3": {
+   "t_robusto": 0.6913759621090344,
+   "giorni_efficaci": 2726,
+   "giorni": 2012,
+   "probabilita": 0.7551650229275361,
+   "probabilita_sconto": 0.464483157734746,
+   "giorni_tronchi": 2012,
+   "t_tronco": 0.5939711323137459,
+   "probabilita_tronca": 0.7235655882912397,
+   "scritta": "esame intero: no (t robusto 0.69 sotto 3; probabilita' con lo sconto per 3 versioni 0.46 sotto 0,80; 4 anni in perdita (2018, 2019, 2021, 2023), al massimo 1)",
+   "anni_persi_esame": [
+    2018,
+    2019,
+    2021,
+    2023
+   ],
+   "anni_persi_composto": [
+    2018,
+    2019,
+    2021,
+    2023
+   ],
+   "battere_spy": 0.046229071595099556,
+   "battere_spy_tronca": 0.07416896695463654,
+   "criterio1": false,
+   "lunghi": 2775,
+   "corti": 2497,
+   "pieni": 654,
+   "impossibili": 405,
+   "senza_apertura": 2,
+   "scarto": 999.4666992386226,
+   "tasse": 26.67118606059366,
+   "debito": 0.0,
+   "prestito": 150.64333223527387,
+   "interessi": 1777.571165052512,
+   "margine_violato": 0,
+   "gia_in_mano": 0
+  }
+ },
+ "differenza": {
+  "sharpe": 0.18286497803112212,
+  "probabilita_sconto": 0.2603199802706116,
+  "probabilita": 0.7020499267607851,
+  "giorni_efficaci": 2102,
+  "giorni_tronchi": 2012,
+  "t": 0.5281370357886868
+ },
+ "casi": {
+  "lunghi": {
+   "casi": 3133,
+   "lordo": 0.0038766036867988267,
+   "netto": 0.002904082331618779,
+   "lordo_meno_spy": 0.0013414810195488105,
+   "conti_nella_finestra": 0.6817746568783913
+  },
+  "corti": {
+   "casi": 3198,
+   "lordo": -0.001610307956416085,
+   "netto": -0.0029099021087115413,
+   "lordo_meno_spy": 5.3128058627542176e-05,
+   "conti_nella_finestra": 0.6829268292682927
+  }
+ },
+ "spy": {
+  "composto": 0.1471992330333396,
+  "discesa": -0.3371725559557691,
+  "sharpe": 0.8404569308371985,
+  "sharpe_oltre": 0.7221873169336646,
+  "finale": 29933.957341062553
+ }
+}
