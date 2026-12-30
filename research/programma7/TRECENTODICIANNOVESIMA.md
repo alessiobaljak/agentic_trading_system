@@ -102,3 +102,25 @@ vincita e perdita medie, uscite per tipo, perdite peggiori, discesa più grande,
 
 ## Cosa non si guarda
 Risultati di altre prove, registro (tranne i nomi), diario, leve, misure in avanti; niente dal 2025. Le soglie (180, 30, 3s, 10%) non si ritoccano dopo aver visto i numeri.
+
+## Chiuso prima del calcolo
+Verifica di strategy-researcher del 30 dicembre 2026, senza rendimenti; scelte adottate dalla sessione principale prima del calcolo. Dove precisano il testo sopra, valgono queste.
+
+1. **Scarico delle candele a pronti**: autorizzato dalla sessione principale (dati pubblici, `research/data/p319`, fine fissata al 31 dicembre 2024 23:59:59, al massimo 4 connessioni). Coppia inesistente: solo perpetuo. Impronta dei file nei risultati.
+2. **Sigle a pronti**: prima la stessa sigla (fattore 1), poi senza prefisso per 1000 o 1000000 (`1M` = 1000000). Nessun altro cambio di nome.
+3. **Moneta o scala diversa**: i pronti valgono solo se nei primi 7 giorni in comune il rapporto mediano delle chiusure sta fra 0,9 e 1,1 (senza giorni in comune: scartati); storia tagliata prima di un buco con un salto oltre 3 volte. **Il cancello si fa senza questo filtro** (lettura letterale, per riprodurre i conteggi); **il calcolo
+   si fa con il filtro**; si riportano i due conteggi.
+4. **Primo giorno del perpetuo**: la prima candela della colonna nel pannello; da quel giorno i pronti si ignorano. Rilanci fino al 2024: solo la storia della colonna. Rilanci **dal 2025** (CTK, CVC, CVX, SLP, LIT, MAVIA, PUMP, AIA): nel 2021-2024 non erano ancora avvenuti, quindi nel calcolo si trattano come monete normali (pronti ammessi se
+   passano il punto 3), così un fatto futuro non cambia il massimo; nel cancello restano alla lettera. Si elencano a parte.
+5. **180 giorni** = almeno 180 candele fino a `t-1` (pronti più perpetuo). **Vecchio di 30** = l'ultimo giorno con massimo pari o sopra `P` non è dopo `t-30`. **Attesa** = nessuno scatto in `t-30..t-1`. «Sopra `P`» è stretto. Riferimento: `P` = massimo di `t-90..t-1`, stessa età, `P` non oltre 0,9 volte il massimo di sempre, attese e posti suoi, stesse tre uscite.
+6. `s`: 30 rendimenti fino a `t-1`, deviazione campionaria; se mancano chiusure, quelli che ci sono (almeno 20). Universo alla lettera dal pannello.
+7. **Ordine nell'ora**: alle 00:00 si aggiorna lo stop di A; uscite a tempo e uscite sotto lo stop all'apertura (liberano il posto); poi gli scatti. Uno stop dentro l'ora libera il posto dall'ora dopo. Con 10 posti pieni gli ordini del giorno si cancellano; uno scatto dopo conta solo per l'attesa. Vale anche per chi è saltato per il minimo.
+8. **A**: il massimo raggiunto parte dal prezzo d'entrata con lo scarto e include l'ora d'entrata. Stop toccato = minimo pari o sotto lo stop, anche nell'ora d'entrata, al livello.
+9. **Capitale del momento**: conto valutato alla chiusura dell'ora prima, posizioni aperte comprese. Quota = il maggiore fra il 10% e il minimo di Binance, se il minimo non supera il 20%. L'esposizione massima si riporta.
+10. **Funding**: solo archivio, regolamenti dopo l'ora d'entrata e fino all'uscita, sul valore a quell'ora; i mancanti si contano.
+11. **Un'ora di ritardo**: entrata all'apertura dell'ora dopo, più scarto; stop eseguito all'apertura dell'ora dopo il tocco; uscita a tempo alle 01:00. **Scarto severo**: 0,20% al posto di quello normale, in entrata e sugli stop.
+12. **Serie finita**: ultimo giorno con volume sopra zero, uscita all'ultima chiusura oraria. Le ore mancanti si contano.
+13. **Settimane**: conto continuo dal 1° gennaio 2021 valutato a fine giorno; 208 settimane dal 4 gennaio 2021 al 29 dicembre 2024; le operazioni fuori restano nel conto e non nella serie.
+14. **Esame** con `base=({}, [])`. **Riferimento**: media per operazione e composto, senza verdetto.
+15. **Cancello** prima di ogni rendimento: ogni casella entro il maggiore fra 1 caso e l'1%; fuori, ci si ferma.
+16. **Buco del 2022** (backlog P72): si calcola con il pannello com'è e si dichiara; se una variante passa o sfiora (t robusto fra 2,5 e 3 da sola, o quattro criteri su cinque come compagna), si rifà a giorni pieni prima della revisione.
