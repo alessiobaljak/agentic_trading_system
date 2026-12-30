@@ -239,8 +239,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 219 | Comprare o vendere chi pubblica i conti oggi secondo quanto hanno sorpreso ieri le società grandi | no | E (+1,8% in otto anni contro +176,7%: le spese mangiano quasi tutto) | non aperto |
 | 220 | Comprare l'azione dopo che la società ha emesso un'obbligazione che si può cambiare in azioni | in corso | in calcolo | non aperto |
 | 221 | Comprare le società che alzano le proprie previsioni | in corso | in calcolo | non aperto |
-| 222 | Il balzo della borsa all'apertura del terzo venerdì del mese, per le opzioni che scadono | in corso | in calcolo | non aperto |
-| 223 | Tenere l'oro solo di notte | in corso | in coda | non aperto |
+| 222 | Il balzo della borsa all'apertura del terzo venerdì del mese, per le opzioni che scadono | no | E (4,0% contro 14,6% l'anno: il balzo c'era fino al 2020, poi è sparito) | non aperto |
+| 223 | Tenere l'oro solo di notte | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

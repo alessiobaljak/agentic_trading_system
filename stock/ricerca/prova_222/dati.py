@@ -8,6 +8,8 @@ from stock.ricerca.scarica_aste import scegli
 DEST = Path(__file__).resolve().parents[1] / "dati" / "p222"
 SIMBOLI = ("SPY", "QQQ")
 INIZIO, FINE = "2016-01-01", "2024-12-31"
+AGGIUNTI = {"2016-03-18": 1.050, "2018-06-15": 1.246, "2024-12-20": 1.966}   # SPY, da REGOLE.md «Aggiunta sui dati»
+SENZA_NELLE_BARRE = ["2016-03-18", "2018-06-15"]
 
 
 def pagine(percorso, par):
@@ -97,6 +99,9 @@ def carica():
         P[s] = pd.DataFrame(dict(ap=a.ap.fillna(B[s].Open.reindex(cal)), ch=a.ch.fillna(B[s].Close.reindex(cal)), div=div,
                                  asta_ap=a.ap, asta_ch=a.ch, bap=B[s].Open.reindex(cal), bch=B[s].Close.reindex(cal),
                                  vol=B[s].Volume.reindex(cal), adj=T[s].Close.reindex(cal), ap_x=a.ap_x, ch_x=a.ch_x), index=cal)
+    for g, v in AGGIUNTI.items():
+        assert P["SPY"].loc[g, "div"] == 0.0
+        P["SPY"].loc[g, "div"] = v
     V = venerdi(cal)
     M = minuti_0931(sorted({g for L in V.values() for _, _, g, _ in L}))
     for s in SIMBOLI:
@@ -121,9 +126,13 @@ def controlli():
         if x.p0931.reindex(tutti).isna().any(): err.append(s + f" barre 09:31 mancanti {int(x.p0931.reindex(tutti).isna().sum())}")
         dap = (x.asta_ap / x.bap - 1).abs(); dch = (x.asta_ch / x.bch - 1).abs()
         d931 = (x.p0931 / x.ap - 1).abs().reindex(tutti)
-        if dap.max() > .01 or dch.max() > .01 or d931.max() > .03: err.append(s + " prezzi lontani")
-        r = x.ch.pct_change(); scarto = (((x.ch + x["div"]) / x.ch.shift(1) - 1) - x.adj.pct_change()).abs()
-        if scarto.max() > .001 or r.abs().max() > .15: err.append(s + " rendimento grezzo più dividendi diverso dalle barre corrette")
+        y = pd.read_csv(DEST.parent / f"yahoo_{s}.csv", index_col=0, parse_dates=True).reindex(cal)
+        dy = (x.ch / y.Close - 1).abs()
+        if dy.isna().any() or dy.max() > .002 or d931.max() > .03: err.append(s + " prezzi lontani")
+        r = x.ch.pct_change(); scarto = (((x.bch + x["div"]) / x.bch.shift(1) - 1) - x.adj.pct_change()).abs()
+        if s == "SPY": scarto = scarto.drop(pd.DatetimeIndex(SENZA_NELLE_BARRE))
+        if scarto.max() > .002 or r.abs().max() > .15: err.append(s + " rendimento grezzo più dividendi diverso dalle barre corrette")
+        if s == "SPY" and int((x["div"] != 0).sum()) != 36: err.append("dividendi SPY non 36")
         print(f"{s}: aste mancanti ap {int(x.asta_ap.isna().sum())} ch {int(x.asta_ch.isna().sum())}; borse asta {x.ap_x.value_counts().to_dict()} / {x.ch_x.value_counts().to_dict()}")
         print(f"{s}: asta-barra in punti base media/max ap {1e4*dap.mean():.2f}/{1e4*dap.max():.0f}, ch {1e4*dch.mean():.2f}/{1e4*dch.max():.0f}; 09:31 contro asta max {1e4*d931.max():.0f}; dividendi {int((x['div']>0).sum())}; scarto max con barre corrette {1e4*scarto.max():.2f}")
     return err

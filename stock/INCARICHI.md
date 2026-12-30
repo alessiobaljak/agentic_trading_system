@@ -33,3 +33,8 @@ sessione principale quei risultati li ha visti: per questo gli incarichi sono sc
 
 ## Revisore (backtest-auditor)
 Riceve solo i percorsi della prova e le domande tecniche, mai motivazioni né giudizi. Segna come **Bloccante** una prova scritta guardando i risultati di altre o il 2025-2026.
+
+## Regista (strategy-combiner, dal 30 dicembre 2026, `REGOLE_COMUNI.md` sezione 4b)
+Usa insieme le strategie già nel paper o sul demo; memoria e prove in `stock/insieme/`. È l'unico che vede i risultati di più strategie. **Niente torna indietro**: quello che trova non entra mai negli incarichi dello scout o del
+ricercatore. Prima misura e scrive le regole (al massimo tre versioni), si ferma, la sessione le salva; poi calcola; giudica backtest-auditor; il conto «insieme» entra nel paper accanto alle altre. Si chiama quando una strategia nuova entra
+nel paper, ogni lunedì dopo gate2-reconciler e quando lo chiede il proprietario.
