@@ -250,7 +250,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 230 | Comprare le azioni vendute per forza, riconosciute da chi ha gli stessi grandi proprietari | no | B (8,7% contro 15,2% l'anno e discesa del 57%: a caso si fa meglio 99 volte su 100) | non aperto |
 | 231 | Alleggerire la borsa prima delle vendite obbligate dei fondi a rischio fisso | no | B (12,8% contro 14,4% l'anno e discesa peggiore: a caso si fa meglio 84 volte su 100) | non aperto |
 | 232 | Comprare le azioni che di solito vanno meglio in quel giorno della settimana | no | B (4,7% contro 14,7% l'anno: a caso si fa sempre meglio) | non aperto |
-| 233 | Comprare quello che comprano i piccoli investitori | in corso | in coda (dati da scaricare per alcuni giorni) | non aperto |
+| 233 | Comprare quello che comprano i piccoli investitori | in corso | in calcolo (dati in scarico per alcuni giorni) | non aperto |
 | 234 | Comprare di notte le società estere che a New York costano meno che a casa loro | no | A (1,7% contro 14,6% l'anno: lo scarto rientra ma vale meno delle spese) | non aperto |
 | 235 | Comprare protezione contro i crolli solo quando costa poco | no | D (17,7% contro 14,6% l'anno e un terzo di discesa in meno: manca di poco una probabilità, 0,76 invece di 0,80) | non aperto |
 | 236 | Il rimbalzo del Nasdaq con la leva 2 | no | D (21,7% contro 14,4% l'anno, nessun anno in perdita nel 2016-2024; mancano di poco le due probabilità, 0,73 e 0,77 invece di 0,80) | non aperto |
@@ -278,6 +278,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 258 | La strategia della notte che impara ogni tre mesi invece di una volta l'anno | in corso | in calcolo | non aperto |
 | 259 | Nei giorni di vendita di fine mese, comprare le azioni vicine al massimo e vendere le lontane | no | B (13,8% contro 14,6% l'anno e discesa peggiore: il vantaggio di fine mese viene tutto dal 2022) | non aperto |
 | 260 | Meno borsa quando le notti dell'ultimo anno hanno reso troppo | no | D (16,5% contro 14,6% l'anno e discesa minore, ma con 5 cambi in nove anni; prima del 2016 perdeva nettamente contro la borsa) | non aperto |
+| 261 | Comprare chi fa ricomprare in fretta le proprie azioni da una banca | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
