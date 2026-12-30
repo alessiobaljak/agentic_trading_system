@@ -232,7 +232,7 @@ I 10 giorni peggiori di ogni versione e base sono in `risultati.json`. Con la ba
 Con la regola scritta nessuna è scelta per il periodo chiuso. La più vicina: C con F5 (guadagno di Sharpe più alto fra le due con 5 sì), poi A con F5. Vicine: con un giorno di ritardo C con F5 scende da +152,3% l'anno e Sharpe 2,42 a +119,7% e 2,15 (sotto la base, +132,5%); A con F5 scende a +135,1% e 2,24. Il guadagno dipende quindi dall'entrare subito.
 
 ## Anomalie e limiti
-* Su F5 il criterio (d) cade sulla discesa (la base con il 20% di Bitcoin ha −26%); portata alla stessa discesa, la base con Bitcoin rende più di ogni versione.
+* Su F5 il criterio (d) cade sulla discesa (la base con il 20% di Bitcoin ha −26%); portata alla stessa discesa, la base con Bitcoin rende più di A e B, ma meno di C (149,2% contro 152,3%; corretto dopo la revisione del 30 dicembre: prima c'era scritto «di ogni versione»; con F5 con la tendenza rende meno di A e di C).
 * C il 14 febbraio 2021: −5,9% tutto dalle compagne mentre la base è ferma per lo stop. Il rientro alla base ferma paga comunque i passaggi (regola 3); lo stop è quello della base da sola.
 * Il 300% è superato di poco (massimo 318%). Il valore è calcolato solo alle 00:00: niente perdite dentro il giorno.
 * Il Bitcoin delle compagne non è compensato con quello della base.

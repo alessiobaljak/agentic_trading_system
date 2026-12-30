@@ -1,10 +1,9 @@
 # Errori ricorrenti di questo repo (catalogo dell'auditor)
 
 Ogni voce: cosa succede, dove è stato trovato, come cercarlo. La lista cresce e non si accorcia; oltre le 300 righe si
-raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 30 dicembre 2026 (prova 314: aggiunta a 85; nuove 86-88; prova 305: aggiunte a 45, 57, 72; nuove 83-85; prova 302: aggiunte a 14, 16, 57, 58, 72; nuove 81, 82; tolte alcune righe vuote fra le voci, nessun errore tolto).
+raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 30 dicembre 2026 (prova 331: aggiunte a 72, 73; nuove 89, 90; prova 314: aggiunta a 85; nuove 86-88; prova 305: aggiunte a 45, 57, 72; nuove 83-85; prova 302: aggiunte a 14, 16, 57, 58, 72; nuove 81, 82; tolte alcune righe vuote fra le voci, nessun errore tolto).
 
 ## Dati
-
 1. **Giorno mancante nell'archivio pubblico di Binance.** 28 ottobre 2026 per tutte le monete (file del giorno 404, mensile di ottobre a 30 righe): le
    candele giornaliere lo prendono dall'interfaccia (`giorni_api`, `research/programma6/buchi_archivio.py`; `seconda.py:62-73`). Cercare con
    `buchi_archivio.giorni_mancanti(simbolo, dal)` (il `main` scarica e scrive in `research/data/`: mai); anche orarie e minuti (non passano da `giorni_api`). **2022**
@@ -56,7 +55,6 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 30 dicembre
     Cercare `iloc[0]`/`iloc[-1]` su file dell'archivio senza ordinare per `create_time`; campione: `audits/repro/prova185_2026-12-16.py campione`.
 
 ## Sguardo nel futuro e tempi
-
 4. **Segnale giornaliero applicato alle ore dello stesso giorno** (7 nov 2026, BTCORA, `research/prova_finta_audit/strategia.py:37-39,45`): chiusura del giorno d
    unita alle ore con `ore.index // 24` e spostata di un'ora (le ore 1-23 usano la chiusura di mezzanotte): Sharpe da −1,50 a +5,01. Giusto: `seconda.py:5-6`. Cercare
    `// 24`, `// 1440`, `join(`, `map(`, `resample(` fra scale diverse senza `- 1` sul giorno o `shift(1)` sulla serie giornaliera prima dell'unione (sulla oraria non
@@ -77,7 +75,6 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 30 dicembre
     crypto: uscite all'ultima candela prima di un regolamento del funding, di una quotazione o di una notizia programmata.
 
 ## Costi
-
 6. **Funding caricato e mai applicato** (BTCORA, `strategia.py:26` contro `:43-50`): cercare una colonna `funding` letta e non sottratta nel conto. 7. **Scarto
    di prezzo assente** (costo = sola commissione): valori del repo `motore5.SCARTO` (0,01% BTC/ETH/SOL, 0,02% le altre, `motore5.py:47-48`).
 15. **Capitale non dichiarato e limiti fissi non simulati nelle prove a portafoglio.** Con il valore minimo dell'ordine (`bot/portafoglio/filtri_conto_vero.json`) la prova 28 a
@@ -123,6 +120,10 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 30 dicembre
 87. **Uscita «all'apertura» migliore dell'obiettivo subito dopo un riempimento in un crollo** (314): 114 uscite, +53,1% → +45,0% al livello. Dare accanto l'uscita al livello; il giudice sono gli scambi veri: aggTrades letti in corrente e fermati al minuto che
     serve (538 entrate, 2,9 GB su 13,5), strati interi più campione a caso (`prova314_scambi_`, `prova314_rivedi_`; stop al prezzo peggiore del secondo dopo). L'archivio degli scambi ha buchi (19 mag 2021 13:26-13:29) dove la candela c'è.
 88. **La borsa finta non vede gli ordini che vivono meno di due minuti** (`borsa_finta.candele`, `:149-158`: solo minuti interi dopo l'arrivo): paper quasi fermo per ordini spostati ogni minuto. Cercare ordini rinnovati sotto l'ora nel paper.
+89. **Seconda occhiata agli stessi dati con la clausola «se ne mancano uno o due decide il proprietario»** (331, 30 dic 2026): due compagne bocciate riusate con altri criteri 3 minuti dopo, regole che citano il loro risultato, 5 criteri su 7, `scelta` vuota nel
+    file ma apertura proposta. Il numero è vero, il percorso no: dirlo come punto a parte. Cercare «manca», «di poco», «la scelta è sua» nelle regole e il commit dei risultati delle parti contro quello delle regole.
+90. **Compagna accesa a giorni accanto a una base settimanale** (331): (a) la base si sposta quasi ogni giorno (1.015 su 1.456); (b) lo stop della base da sola resta dentro il conto insieme (rifare con lo stop sul conto intero, `stop`); (c) la compagna riportata ogni giorno
+    alla misura del conto senza spese (rifare a quantità, `quantita`): là nessuno dei tre gonfiava. (d) Il vantaggio può stare nella settimana dello stop della base (60% in quella dell'8 febbraio 2021): togliere sempre la settimana migliore. Testo dei risultati contro la sua tabella (frase falsa per C).
 65. **Conto «per unità di nozionale» ricomposto ogni settimana = ritocco del margine non scritto e non costato** (prova 211, 13 dic 2026): con due gambe (pronti e perpetuo venduto, capitale 1,5 ×
     nozionale) `rs - rp + funding` diviso il capitale e composto presuppone di spostare ogni lunedì il guadagno del pronti nel conto dei future e rifare quantità e pesi (giro a pronti circa 3 volte il
     capitale l'anno), mentre le regole dicono «posizione tenuta»: tenuta davvero è liquidata l'8 febbraio 2021; con il ritocco costato 10,1% → 9,6%. Cercare: prove coperte o a leva con serie
@@ -204,10 +205,11 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 30 dicembre
     percentile è impreciso (OA-C «di poco», con 50.000 99,2°). Al suo posto il ricampionamento a blocchi accoppiato del guadagno (239: ≤ 0 nel 25-30%). Cercare scelte di compagne o miscele; rifarle
     con la banale con lo stesso filtro e con scelte a caso (`prova207a_2026-12-15.py banale caso_scelta`; `prova239_2026-12-17.py caso`). Esempio che la passa (278 F5 T1_s): togliendo a caso lo stesso
     numero di monete per lato, 40 estrazioni, chiuso in mediana +131% (massimo +567%) contro +3.414%; filtro rovesciato +144% (`prova278_2026-12-19.py caso`). 302: **un lato per volta** (comprato 0
-    estrazioni su 400 sopra il vero, venduto 54-67%: `prova302_... caso`); unendo due libri sommare i lati, mai `where(C > 0, C, altro)`, che rimette le monete tolte.
+    estrazioni su 400 sopra il vero, venduto 54-67%: `prova302_... caso`); unendo due libri sommare i lati, mai `where(C > 0, C, altro)`, che rimette le monete tolte. 331 (sorelle): la prova passata bene, 0 scelte a caso su 300 sopra la vera (1,96 contro 1,35), ma tutte e 300 battono la base (`prova331_2026-12-30.py caso marea_caso`).
 73. **Conferma con un criterio che la candidata non passa nemmeno sullo sviluppo** (224 per 207 A: «composto almeno pari a G1», sviluppo +560% contro +636%):
     un «no» non distingue, un «sì» misura il mercato. Cercare criteri del periodo chiuso diversi da quelli della scelta e calcolarli sullo sviluppo prima.
-    Anche **criterio che passa la base da sola** (185 B: «netto positivo e Sharpe ≥ metà», correlazione 0,96 con F5, F5 nel 2025-2026 già nota positiva).
+    Anche **criterio che passa la base da sola** (185 B: «netto positivo e Sharpe ≥ metà», correlazione 0,96 con F5, F5 nel 2025-2026 già nota positiva). 331: criterio della conferma **più debole** di quello della scelta (sparito «base + 20% Bitcoin», che la prova non passa) e con una condizione vera quasi sempre («in guadagno quando F5 perde»: 87-91% anche a vantaggio nullo);
+    passa nel 10-24% dei casi a vantaggio nullo, nel 43-76% a vantaggio pieno: simulare sempre il criterio ricampionando lo sviluppo con il vantaggio intero, a metà e nullo (`prova331_2026-12-30.py chiuso`).
 74. **Base più corta del periodo chiuso riempita di zeri**: «57 G1» finisce il 28 set 2026, regole al 29 nov; `serie_del` = `reindex().fillna(0.0)`
     (`duecentoventiquattresima.py:53-54`). Cercare `fillna(0` nei programmi del periodo chiuso e l'ultima settimana di ogni serie (`... vault`). 239: serie del 2025-2026
     salvata come `miscela_...` (non `vault_`): i prefissi di `tests/test_vault.py:14` non la vedono; file `vault_` della 205 letti dalla prova (`VAULT.md` regola 5).
@@ -216,7 +218,6 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 30 dicembre
     «con la chiusura il giorno prima e dopo» non vede i buchi di più giorni (programma della 224, 2022: 0 giorni invece di 5; `prova224_chiuso_... buchi`).
 
 ## Misure
-
 8-10. **Le misure di BTCORA** (7 nov 2026): 8, **annualizzazione con 252 giorni** invece di 365 (`strategia.py:49`; cercare `grep -rn "sqrt(252)" --include=*.py
    research/ bot/ backtesting/`); 9, **«rendimento» come somma dei rendimenti semplici** senza dichiarare il capitale fisso (`:48,58`: somma +207,9%, composto +630,7%;
    ritocchi ogni ora non costati); 10, **valore mancante dell'indicatore come segnale** (`close > media` con la media mancante = «venduto», `:34-35,39`: 19 giorni,
@@ -272,7 +273,6 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 30 dicembre
     quanto la serie nuova è spiegata da quelle già aperte (`... extra`: 88%). Il revisore: le divisioni del periodo chiuso vanno segnalate come tali.
 
 ## Procedura dell'audit
-
 11. **Il comando che rigenera i risultati spesso li riscrive** (BTCORA, `strategia.py:59`) e alcuni script di controllo scrivono fuori da `audits/`
     (`controllo_giorni.main` scrive `risultati_seconda/controllo_dati.json`; `buchi_archivio.main` scarica e scrive in `research/data/`). L'auditor importa le
     funzioni e le chiama senza il `main`, in uno script dentro `audits/repro/` (o il `main` con `RIS` e `prove.registra` dirottati: `prova223_... rifai`).

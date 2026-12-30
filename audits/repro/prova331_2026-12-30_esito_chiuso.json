@@ -1,0 +1,122 @@
+{
+ "F5 2021_2024 come lo sviluppo": {
+  "passa": 0.75575,
+  "netto positivo": 0.99635,
+  "annuo sopra la base": 0.77345,
+  "Sharpe sopra la base": 0.91085,
+  "discesa entro 2 punti": 0.98095,
+  "compagna in guadagno": 0.98415,
+  "compagna in guadagno quando F5 perde": 0.9784,
+  "settimane_F5_sotto_5_mediana": 10.0
+ },
+ "F5 2021_2024 meta'": {
+  "passa": 0.42585,
+  "netto positivo": 0.9916,
+  "annuo sopra la base": 0.44875,
+  "Sharpe sopra la base": 0.69715,
+  "discesa entro 2 punti": 0.94895,
+  "compagna in guadagno": 0.8536,
+  "compagna in guadagno quando F5 perde": 0.9563,
+  "settimane_F5_sotto_5_mediana": 10.0
+ },
+ "F5 2021_2024 nullo": {
+  "passa": 0.1213,
+  "netto positivo": 0.9831,
+  "annuo sopra la base": 0.147,
+  "Sharpe sopra la base": 0.37,
+  "discesa entro 2 punti": 0.877,
+  "compagna in guadagno": 0.47935,
+  "compagna in guadagno quando F5 perde": 0.9069,
+  "settimane_F5_sotto_5_mediana": 10.0
+ },
+ "F5 2022_2024 come lo sviluppo": {
+  "passa": 0.6426,
+  "netto positivo": 0.9794,
+  "annuo sopra la base": 0.69865,
+  "Sharpe sopra la base": 0.87245,
+  "discesa entro 2 punti": 0.97725,
+  "compagna in guadagno": 0.8563,
+  "compagna in guadagno quando F5 perde": 0.94275,
+  "settimane_F5_sotto_5_mediana": 9.0
+ },
+ "F5 2022_2024 meta'": {
+  "passa": 0.4378,
+  "netto positivo": 0.97515,
+  "annuo sopra la base": 0.4999,
+  "Sharpe sopra la base": 0.7274,
+  "discesa entro 2 punti": 0.95455,
+  "compagna in guadagno": 0.69895,
+  "compagna in guadagno quando F5 perde": 0.91355,
+  "settimane_F5_sotto_5_mediana": 9.0
+ },
+ "F5 2022_2024 nullo": {
+  "passa": 0.245,
+  "netto positivo": 0.9674,
+  "annuo sopra la base": 0.30565,
+  "Sharpe sopra la base": 0.5091,
+  "discesa entro 2 punti": 0.9255,
+  "compagna in guadagno": 0.4842,
+  "compagna in guadagno quando F5 perde": 0.86755,
+  "settimane_F5_sotto_5_mediana": 9.0
+ },
+ "F5T 2021_2024 come lo sviluppo": {
+  "passa": 0.73395,
+  "netto positivo": 0.99915,
+  "annuo sopra la base": 0.7584,
+  "Sharpe sopra la base": 0.9497,
+  "discesa entro 2 punti": 0.95815,
+  "compagna in guadagno": 0.984,
+  "compagna in guadagno quando F5 perde": 0.9824,
+  "settimane_F5_sotto_5_mediana": 10.0
+ },
+ "F5T 2021_2024 meta'": {
+  "passa": 0.4118,
+  "netto positivo": 0.99815,
+  "annuo sopra la base": 0.43835,
+  "Sharpe sopra la base": 0.76785,
+  "discesa entro 2 punti": 0.89685,
+  "compagna in guadagno": 0.85055,
+  "compagna in guadagno quando F5 perde": 0.957,
+  "settimane_F5_sotto_5_mediana": 10.0
+ },
+ "F5T 2021_2024 nullo": {
+  "passa": 0.1396,
+  "netto positivo": 0.99515,
+  "annuo sopra la base": 0.16315,
+  "Sharpe sopra la base": 0.47055,
+  "discesa entro 2 punti": 0.81355,
+  "compagna in guadagno": 0.4851,
+  "compagna in guadagno quando F5 perde": 0.91295,
+  "settimane_F5_sotto_5_mediana": 10.0
+ },
+ "F5T 2022_2024 come lo sviluppo": {
+  "passa": 0.4325,
+  "netto positivo": 0.9984,
+  "annuo sopra la base": 0.4585,
+  "Sharpe sopra la base": 0.825,
+  "discesa entro 2 punti": 0.95215,
+  "compagna in guadagno": 0.85605,
+  "compagna in guadagno quando F5 perde": 0.9467,
+  "settimane_F5_sotto_5_mediana": 9.0
+ },
+ "F5T 2022_2024 meta'": {
+  "passa": 0.24145,
+  "netto positivo": 0.998,
+  "annuo sopra la base": 0.2663,
+  "Sharpe sopra la base": 0.6467,
+  "discesa entro 2 punti": 0.92235,
+  "compagna in guadagno": 0.6894,
+  "compagna in guadagno quando F5 perde": 0.91285,
+  "settimane_F5_sotto_5_mediana": 9.0
+ },
+ "F5T 2022_2024 nullo": {
+  "passa": 0.10265,
+  "netto positivo": 0.997,
+  "annuo sopra la base": 0.11595,
+  "Sharpe sopra la base": 0.4189,
+  "discesa entro 2 punti": 0.87915,
+  "compagna in guadagno": 0.47425,
+  "compagna in guadagno quando F5 perde": 0.86905,
+  "settimane_F5_sotto_5_mediana": 9.0
+ }
+}

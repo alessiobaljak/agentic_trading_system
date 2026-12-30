@@ -1,0 +1,2014 @@
+{
+ "commit": "3d55542",
+ "seme": 332,
+ "cancello": {
+  "esplosioni": [
+   310,
+   242,
+   293
+  ],
+  "entrate": {
+   "A": [
+    920,
+    990,
+    1065
+   ],
+   "B": [
+    1147,
+    1135,
+    1300
+   ],
+   "C": [
+    615,
+    650,
+    710
+   ]
+  },
+  "marea": [
+   12,
+   12,
+   13
+  ],
+  "passa": true
+ },
+ "criteri": {
+  "partenza": {
+   "sorelle": {
+    "1_netto_positivo": true,
+    "2_due_anni_su_tre": false,
+    "4_ritardo": false,
+    "5_senza_5_migliori": false
+   },
+   "marea": {
+    "1_netto_positivo": true,
+    "2_due_anni_su_tre": true,
+    "3_meglio_del_riferimento": true,
+    "4_ritardo": true,
+    "5_senza_5_migliori": false
+   }
+  },
+  "allora": {
+   "sorelle": {
+    "1_netto_positivo": false,
+    "2_due_anni_su_tre": false,
+    "3_meglio_del_riferimento": true,
+    "4_ritardo": false,
+    "5_senza_5_migliori": false
+   },
+   "marea": {
+    "1_netto_positivo": true,
+    "2_due_anni_su_tre": true,
+    "3_meglio_del_riferimento": true,
+    "4_ritardo": true,
+    "5_senza_5_migliori": false
+   }
+  }
+ },
+ "confermate": {
+  "sorelle": false,
+  "marea": false
+ },
+ "caso": {
+  "estrazioni": 300,
+  "battute": 291,
+  "media": -0.47494445508706234,
+  "p05": -0.7578257820553849,
+  "mediana": -0.46693627986350267,
+  "p95": -0.22787245601764042,
+  "massimo": -0.05919824243191785
+ },
+ "costi": {
+  "partenza": {
+   "330A": {
+    "netto": 0.40532112016330046,
+    "composto": 0.1254420931675304,
+    "per_anno": {
+     "2018": 0.5339381160979247,
+     "2019": -0.22857128469596905,
+     "2020": 0.09995428876134474
+    },
+    "discesa": -0.5454934710651347,
+    "sharpe_52": 0.30023439100151544,
+    "settimana_peggiore": -0.16109564307435995,
+    "senza_le_5_migliori": -0.6879970454291813,
+    "cinque_migliori": [
+     {
+      "lunedi": "2018-01-01",
+      "netto": 0.3640877184396776
+     },
+     {
+      "lunedi": "2018-01-08",
+      "netto": 0.2010548686577106
+     },
+     {
+      "lunedi": "2020-08-03",
+      "netto": 0.1940482679531442
+     },
+     {
+      "lunedi": "2018-04-23",
+      "netto": 0.1807591273428722
+     },
+     {
+      "lunedi": "2020-08-10",
+      "netto": 0.15336818319907722
+     }
+    ],
+    "esame": {
+     "esito": "NON PROMETTENTE: anni non positivi 2019; t robusto 0.47 sotto 3; probabilita' che non sia fortuna 0.68 sotto 0,80",
+     "probabilita": 0.6837076017040148,
+     "t": 0.4650219155914942
+    },
+    "misure": {
+     "tutto": {
+      "entrate": 2975,
+      "lordo": 717.1482591830854,
+      "spese_monete": 208.62790130994682,
+      "funding": 0.0,
+      "netto_senza_spese_bitcoin": 508.5203578731386,
+      "lordo_medio": 0.24105823838086904,
+      "netto_medio": 0.17093121273046677,
+      "costo_medio": 0.0701270256504023,
+      "funding_medio": 0.0,
+      "durata_media": 2.9899159663865547,
+      "quota_vinte": 0.45983193277310924,
+      "vincita_media": 4.3088197485580615,
+      "perdita_media": -3.3515526186398823,
+      "uscite": {
+       "a tempo": 2958,
+       "fine periodo": 15,
+       "ultimo prezzo": 2
+      },
+      "peggiore": -26.161928559000636,
+      "conto_lordo": 0.7171482591830857,
+      "conto_spese_monete": 0.20862790130994682,
+      "conto_spese_bitcoin": 0.10319923770983838,
+      "conto_funding": 0.0,
+      "conto_netto": 0.40532112016330063,
+      "netto_su_capitale": 0.40532112016330046,
+      "settimana_peggiore": -0.16109564307435995
+     },
+     "per_anno": {
+      "2018": {
+       "entrate": 920,
+       "lordo": 632.9795043673223,
+       "spese_monete": 64.43655997239716,
+       "funding": 0.0,
+       "netto_senza_spese_bitcoin": 568.5429443949251,
+       "lordo_medio": 0.6880212003992634,
+       "netto_medio": 0.6179814612988317,
+       "costo_medio": 0.0700397391004317,
+       "funding_medio": 0.0,
+       "durata_media": 3.0,
+       "quota_vinte": 0.4597826086956522,
+       "vincita_media": 5.2198394607931595,
+       "perdita_media": -3.2986904376671653,
+       "uscite": {
+        "a tempo": 920
+       },
+       "peggiore": -18.863320648365487,
+       "conto_lordo": 0.6329795043673224,
+       "conto_spese_monete": 0.06443655997239715,
+       "conto_spese_bitcoin": 0.03460482829700037,
+       "conto_funding": 0.0,
+       "conto_netto": 0.5339381160979249,
+       "netto_su_capitale": 0.5339381160979247,
+       "settimana_peggiore": -0.16109564307435995
+      },
+      "2019": {
+       "entrate": 990,
+       "lordo": -159.92623270503947,
+       "spese_monete": 69.30406268908669,
+       "funding": 0.0,
+       "netto_senza_spese_bitcoin": -229.2302953941263,
+       "lordo_medio": -0.16154164919700956,
+       "netto_medio": -0.2315457529233599,
+       "costo_medio": 0.0700041037263502,
+       "funding_medio": 0.0,
+       "durata_media": 3.0,
+       "quota_vinte": 0.44747474747474747,
+       "vincita_media": 3.7635561636448656,
+       "perdita_media": -3.4670670491568583,
+       "uscite": {
+        "a tempo": 990
+       },
+       "peggiore": -14.64050059720298,
+       "conto_lordo": -0.12548813388594032,
+       "conto_spese_monete": 0.07057375679813455,
+       "conto_spese_bitcoin": 0.03250939401189417,
+       "conto_funding": 0.0,
+       "conto_netto": -0.22857128469596905,
+       "netto_su_capitale": -0.22857128469596905,
+       "settimana_peggiore": -0.15949006951858824
+      },
+      "2020": {
+       "entrate": 1065,
+       "lordo": 244.09498752080265,
+       "spese_monete": 74.88727864846297,
+       "funding": 0.0,
+       "netto_senza_spese_bitcoin": 169.20770887233954,
+       "lordo_medio": 0.22919717138103535,
+       "netto_medio": 0.15888047781440331,
+       "costo_medio": 0.0703166935666319,
+       "funding_medio": 0.0,
+       "durata_media": 2.971830985915493,
+       "quota_vinte": 0.47136150234741786,
+       "vincita_media": 4.022346501229576,
+       "perdita_media": -3.28598620736218,
+       "uscite": {
+        "a tempo": 1048,
+        "fine periodo": 15,
+        "ultimo prezzo": 2
+       },
+       "peggiore": -26.161928559000636,
+       "conto_lordo": 0.20965688870170363,
+       "conto_spese_monete": 0.0736175845394151,
+       "conto_spese_bitcoin": 0.03608501540094385,
+       "conto_funding": 0.0,
+       "conto_netto": 0.09995428876134477,
+       "netto_su_capitale": 0.09995428876134474,
+       "settimana_peggiore": -0.12792267096751772
+      }
+     },
+     "vendite_bitcoin": {
+      "vendite": 323,
+      "vendite_sotto_minimo": 0,
+      "eccesso_medio_usdt": 0.0,
+      "riacquisti": 342
+     },
+     "posizioni_max": 20,
+     "salti": {
+      "esplosioni_usate": 845,
+      "esplosioni_senza_sorelle": 111,
+      "esplosioni_con_meno_di_5": 4,
+      "saltate_tetto": 686,
+      "saltate_senza_apertura": 0
+     }
+    }
+   },
+   "330B": {
+    "netto": 0.7649233089286429,
+    "composto": 0.9566313561228934,
+    "per_anno": {
+     "2018": 0.3833227007642353,
+     "2019": 0.08204331010422153,
+     "2020": 0.29955729806018616
+    },
+    "discesa": -0.26455320298610363,
+    "sharpe_52": 1.007685325410711,
+    "settimana_peggiore": -0.11596224098129077,
+    "senza_le_5_migliori": 0.18035960418153552,
+    "cinque_migliori": [
+     {
+      "lunedi": "2018-01-01",
+      "netto": 0.22433886878026413
+     },
+     {
+      "lunedi": "2020-08-03",
+      "netto": 0.10190801499005141
+     },
+     {
+      "lunedi": "2018-01-08",
+      "netto": 0.09958820789745453
+     },
+     {
+      "lunedi": "2020-08-10",
+      "netto": 0.0798572571061461
+     },
+     {
+      "lunedi": "2018-03-19",
+      "netto": 0.07887135597319116
+     }
+    ],
+    "esame": {
+     "esito": "NON PROMETTENTE: t robusto 1.58 sotto 3",
+     "probabilita": 0.9565378961820785,
+     "t": 1.5787305048436742
+    },
+    "misure": {
+     "tutto": {
+      "entrate": 3582,
+      "lordo": 1130.925004820282,
+      "spese_monete": 251.11889070517992,
+      "funding": 0.0,
+      "netto_senza_spese_bitcoin": 879.806114115102,
+      "lordo_medio": 0.315724456957086,
+      "netto_medio": 0.2456186806574824,
+      "costo_medio": 0.07010577629960354,
+      "funding_medio": 0.0,
+      "durata_media": 1.0,
+      "quota_vinte": 0.4712451144611949,
+      "vincita_media": 2.8092320675343543,
+      "perdita_media": -2.0391645279212716,
+      "uscite": {
+       "a tempo": 3581,
+       "ultimo prezzo": 1
+      },
+      "peggiore": -19.699663114226784,
+      "conto_lordo": 1.1309250048202821,
+      "conto_spese_monete": 0.25111889070517995,
+      "conto_spese_bitcoin": 0.11488280518645917,
+      "conto_funding": 0.0,
+      "conto_netto": 0.7649233089286431,
+      "netto_su_capitale": 0.7649233089286429,
+      "settimana_peggiore": -0.11596224098129077
+     },
+     "per_anno": {
+      "2018": {
+       "entrate": 1147,
+       "lordo": 498.78761982173654,
+       "spese_monete": 80.34704847548244,
+       "funding": 0.0,
+       "netto_senza_spese_bitcoin": 418.44057134625393,
+       "lordo_medio": 0.4348627897312437,
+       "netto_medio": 0.3648130526122528,
+       "costo_medio": 0.07004973711899079,
+       "funding_medio": 0.0,
+       "durata_media": 1.0,
+       "quota_vinte": 0.4917175239755885,
+       "vincita_media": 3.161488805022667,
+       "perdita_media": -2.3407188931158323,
+       "uscite": {
+        "a tempo": 1147
+       },
+       "peggiore": -12.918000325565457,
+       "conto_lordo": 0.4987876198217365,
+       "conto_spese_monete": 0.08034704847548245,
+       "conto_spese_bitcoin": 0.03511787058201878,
+       "conto_funding": 0.0,
+       "conto_netto": 0.38332270076423525,
+       "netto_su_capitale": 0.3833227007642353,
+       "settimana_peggiore": -0.08263022503413922
+      },
+      "2019": {
+       "entrate": 1135,
+       "lordo": 200.72973779864222,
+       "spese_monete": 79.56696776572863,
+       "funding": 0.0,
+       "netto_senza_spese_bitcoin": 121.16277003291364,
+       "lordo_medio": 0.17685439453624865,
+       "netto_medio": 0.10675133923604727,
+       "costo_medio": 0.07010305530020144,
+       "funding_medio": 0.0,
+       "durata_media": 1.0,
+       "quota_vinte": 0.47048458149779737,
+       "vincita_media": 2.5040234304698696,
+       "perdita_media": -2.023270785088181,
+       "uscite": {
+        "a tempo": 1135
+       },
+       "peggiore": -11.861386164711359,
+       "conto_lordo": 0.2009125078872871,
+       "conto_spese_monete": 0.08097112905623423,
+       "conto_spese_bitcoin": 0.037898068726831324,
+       "conto_funding": 0.0,
+       "conto_netto": 0.08204331010422151,
+       "netto_su_capitale": 0.08204331010422153,
+       "settimana_peggiore": -0.11596224098129077
+      },
+      "2020": {
+       "entrate": 1300,
+       "lordo": 431.4076471999033,
+       "spese_monete": 91.20487446396886,
+       "funding": 0.0,
+       "netto_senza_spese_bitcoin": 340.20277273593445,
+       "lordo_medio": 0.3318520363076179,
+       "netto_medio": 0.2616944405661034,
+       "costo_medio": 0.0701575957415145,
+       "funding_medio": 0.0,
+       "durata_media": 1.0,
+       "quota_vinte": 0.45384615384615384,
+       "vincita_media": 2.748738189990331,
+       "perdita_media": -1.8050038864202262,
+       "uscite": {
+        "a tempo": 1299,
+        "ultimo prezzo": 1
+       },
+       "peggiore": -19.699663114226784,
+       "conto_lordo": 0.4312248771112584,
+       "conto_spese_monete": 0.08980071317346325,
+       "conto_spese_bitcoin": 0.04186686587760905,
+       "conto_funding": 0.0,
+       "conto_netto": 0.29955729806018616,
+       "netto_su_capitale": 0.29955729806018616,
+       "settimana_peggiore": -0.06669769109731936
+      }
+     },
+     "vendite_bitcoin": {
+      "vendite": 332,
+      "vendite_sotto_minimo": 0,
+      "eccesso_medio_usdt": 0.0,
+      "riacquisti": 322
+     },
+     "posizioni_max": 20,
+     "salti": {
+      "esplosioni_usate": 845,
+      "esplosioni_senza_sorelle": 111,
+      "esplosioni_con_meno_di_5": 6,
+      "saltate_tetto": 76,
+      "saltate_senza_apertura": 0
+     }
+    }
+   },
+   "330C": {
+    "netto": -0.5822991673303652,
+    "composto": -0.6412932164080039,
+    "per_anno": {
+     "2018": 0.2084316668573406,
+     "2019": -0.38141283497128,
+     "2020": -0.4093179992164257
+    },
+    "discesa": -0.7650883083294515,
+    "sharpe_52": -0.35659524069427767,
+    "settimana_peggiore": -0.2671740370672142,
+    "senza_le_5_migliori": -1.5954958921579994,
+    "cinque_migliori": [
+     {
+      "lunedi": "2018-01-01",
+      "netto": 0.31492240053482573
+     },
+     {
+      "lunedi": "2018-04-23",
+      "netto": 0.19233930927199883
+     },
+     {
+      "lunedi": "2018-03-19",
+      "netto": 0.17748472432376253
+     },
+     {
+      "lunedi": "2020-08-10",
+      "netto": 0.1669161907224361
+     },
+     {
+      "lunedi": "2020-07-06",
+      "netto": 0.16153409997461082
+     }
+    ],
+    "esame": {
+     "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2019,2020; t robusto -0.57 sotto 3; probabilita' che non sia fortuna 0.29 sotto 0,80",
+     "probabilita": 0.28803771324149174,
+     "t": -0.5673520734733921
+    },
+    "misure": {
+     "tutto": {
+      "entrate": 1975,
+      "lordo": -371.5804622785811,
+      "spese_monete": 138.42293314423833,
+      "funding": 0.0,
+      "netto_senza_spese_bitcoin": -510.0033954228196,
+      "lordo_medio": -0.18814200621700308,
+      "netto_medio": -0.2582295673026935,
+      "costo_medio": 0.0700875610856903,
+      "funding_medio": 0.0,
+      "durata_media": 6.987341772151899,
+      "quota_vinte": 0.42683544303797466,
+      "vincita_media": 6.187164448804864,
+      "perdita_media": -5.058112213573604,
+      "uscite": {
+       "a tempo": 1958,
+       "fine periodo": 15,
+       "ultimo prezzo": 2
+      },
+      "peggiore": -30.5126342913535,
+      "conto_lordo": -0.3715804622785811,
+      "conto_spese_monete": 0.13842293314423834,
+      "conto_spese_bitcoin": 0.07229577190754594,
+      "conto_funding": 0.0,
+      "conto_netto": -0.5822991673303652,
+      "netto_su_capitale": -0.5822991673303652,
+      "settimana_peggiore": -0.2671740370672142
+     },
+     "per_anno": {
+      "2018": {
+       "entrate": 615,
+       "lordo": 274.24379786680885,
+       "spese_monete": 42.8535308334934,
+       "funding": 0.0,
+       "netto_senza_spese_bitcoin": 231.39026703331552,
+       "lordo_medio": 0.445924874580177,
+       "netto_medio": 0.37624433663953744,
+       "costo_medio": 0.06968053794063968,
+       "funding_medio": 0.0,
+       "durata_media": 7.0,
+       "quota_vinte": 0.44227642276422763,
+       "vincita_media": 7.028087052256203,
+       "perdita_media": -4.898686329971929,
+       "uscite": {
+        "a tempo": 615
+       },
+       "peggiore": -18.75019317621939,
+       "conto_lordo": 0.2742437978668088,
+       "conto_spese_monete": 0.04285353083349339,
+       "conto_spese_bitcoin": 0.022958600175974876,
+       "conto_funding": 0.0,
+       "conto_netto": 0.20843166685734052,
+       "netto_su_capitale": 0.2084316668573406,
+       "settimana_peggiore": -0.1701085292008214
+      },
+      "2019": {
+       "entrate": 650,
+       "lordo": -345.4689283927773,
+       "spese_monete": 45.48483254659307,
+       "funding": 0.0,
+       "netto_senza_spese_bitcoin": -390.9537609393704,
+       "lordo_medio": -0.5314906590658112,
+       "netto_medio": -0.6014673245221083,
+       "costo_medio": 0.06997666545629704,
+       "funding_medio": 0.0,
+       "durata_media": 7.0,
+       "quota_vinte": 0.4276923076923077,
+       "vincita_media": 5.297464236117437,
+       "perdita_media": -5.009808652096823,
+       "uscite": {
+        "a tempo": 649,
+        "ultimo prezzo": 1
+       },
+       "peggiore": -22.811789754453425,
+       "conto_lordo": -0.3117405521341787,
+       "conto_spese_monete": 0.04618483254659307,
+       "conto_spese_bitcoin": 0.02348745029050819,
+       "conto_funding": 0.0,
+       "conto_netto": -0.3814128349712799,
+       "netto_su_capitale": -0.38141283497128,
+       "settimana_peggiore": -0.2671740370672142
+      },
+      "2020": {
+       "entrate": 710,
+       "lordo": -300.35533175261276,
+       "spese_monete": 50.084569764151865,
+       "funding": 0.0,
+       "netto_senza_spese_bitcoin": -350.4399015167646,
+       "lordo_medio": -0.4230356785248067,
+       "netto_medio": -0.4935773260799502,
+       "costo_medio": 0.07054164755514347,
+       "funding_medio": 0.0,
+       "durata_media": 6.964788732394366,
+       "quota_vinte": 0.4126760563380282,
+       "vincita_media": 6.2506651689015875,
+       "perdita_media": -5.232337640299593,
+       "uscite": {
+        "a tempo": 694,
+        "fine periodo": 15,
+        "ultimo prezzo": 1
+       },
+       "peggiore": -30.5126342913535,
+       "conto_lordo": -0.334083708011211,
+       "conto_spese_monete": 0.04938456976415186,
+       "conto_spese_bitcoin": 0.02584972144106287,
+       "conto_funding": 0.0,
+       "conto_netto": -0.4093179992164258,
+       "netto_su_capitale": -0.4093179992164257,
+       "settimana_peggiore": -0.18285105570037724
+      }
+     },
+     "vendite_bitcoin": {
+      "vendite": 241,
+      "vendite_sotto_minimo": 0,
+      "eccesso_medio_usdt": 0.0,
+      "riacquisti": 267
+     },
+     "posizioni_max": 20,
+     "salti": {
+      "esplosioni_usate": 845,
+      "esplosioni_senza_sorelle": 113,
+      "esplosioni_con_meno_di_5": 2,
+      "saltate_tetto": 1679,
+      "saltate_senza_apertura": 0
+     }
+    }
+   },
+   "329B": {
+    "netto": 0.8898005459135847,
+    "composto": 0.8959729936596779,
+    "per_anno": {
+     "2018": 0.9030602973976604,
+     "2019": -0.25966153426658983,
+     "2020": 0.24640178278251412
+    },
+    "discesa": -0.36514347682283743,
+    "sharpe_52": 0.645101554810113,
+    "settimana_peggiore": -0.1647289668784991,
+    "senza_le_5_migliori": -0.4405402728617809,
+    "cinque_migliori": [
+     {
+      "lunedi": "2018-01-01",
+      "netto": 0.6413159987826937
+     },
+     {
+      "lunedi": "2020-08-03",
+      "netto": 0.3039669284122384
+     },
+     {
+      "lunedi": "2020-07-06",
+      "netto": 0.16385460897362153
+     },
+     {
+      "lunedi": "2018-04-23",
+      "netto": 0.12070718281395587
+     },
+     {
+      "lunedi": "2018-12-17",
+      "netto": 0.1004960997928562
+     }
+    ],
+    "esame": {
+     "esito": "NON PROMETTENTE: anni non positivi 2019; t robusto 1.10 sotto 3",
+     "probabilita": 0.939239675613384,
+     "t": 1.0986535595399969
+    },
+    "misure": {
+     "netto_composto": 0.8959729936596779,
+     "netto_somma": 0.8898005459135847,
+     "lordo": 0.9872220084964993,
+     "spese": 0.09742146258291456,
+     "funding": 0.0,
+     "settimane": 156,
+     "entrate_settimane": 37,
+     "entrate_monete": 740,
+     "durata_media_giorni": 4.243243243243243,
+     "media_settimana_aperta": 0.024048663403069853,
+     "quota_vinte": 0.43243243243243246,
+     "vincita_media": 0.10650753300963797,
+     "perdita_media": -0.03877714201145825,
+     "uscite": {
+      "a tempo": 777
+     },
+     "settimana_peggiore": -0.1647289668784991,
+     "discesa": -0.36514347682283743,
+     "monete_quota_vinte": 0.44324324324324327,
+     "per_anno": {
+      "2018": {
+       "netto_composto": 1.091743778924367,
+       "netto_somma": 0.9030602973976604,
+       "lordo": 0.9353324259446933,
+       "spese": 0.032272128547032895,
+       "funding": 0.0,
+       "settimane": 53,
+       "entrate_settimane": 12,
+       "entrate_monete": 240,
+       "durata_media_giorni": 4.333333333333333,
+       "media_settimana_aperta": 0.07525502478313835,
+       "quota_vinte": 0.5833333333333334,
+       "vincita_media": 0.14784957940684404,
+       "perdita_media": -0.026377351690049594,
+       "uscite": {
+        "a tempo": 252
+       },
+       "settimana_peggiore": -0.04884647333470756,
+       "discesa": -0.07511510280983813,
+       "monete_quota_vinte": 0.5708333333333333
+      },
+      "2019": {
+       "netto_composto": -0.24439318868331006,
+       "netto_somma": -0.25966153426658983,
+       "lordo": -0.228456395850926,
+       "spese": 0.03120513841566383,
+       "funding": 0.0,
+       "settimane": 52,
+       "entrate_settimane": 12,
+       "entrate_monete": 240,
+       "durata_media_giorni": 4.0,
+       "media_settimana_aperta": -0.021638461188882487,
+       "quota_vinte": 0.25,
+       "vincita_media": 0.03498341389346112,
+       "perdita_media": -0.04051241954966369,
+       "uscite": {
+        "a tempo": 252
+       },
+       "settimana_peggiore": -0.1647289668784991,
+       "discesa": -0.30783807250415296,
+       "monete_quota_vinte": 0.35833333333333334
+      },
+      "2020": {
+       "netto_composto": 0.19957607883230266,
+       "netto_somma": 0.24640178278251412,
+       "lordo": 0.28034597840273195,
+       "spese": 0.033944195620217846,
+       "funding": 0.0,
+       "settimane": 51,
+       "entrate_settimane": 13,
+       "entrate_monete": 260,
+       "durata_media_giorni": 4.384615384615385,
+       "media_settimana_aperta": 0.018953983290962623,
+       "quota_vinte": 0.46153846153846156,
+       "vincita_media": 0.09403720510431934,
+       "perdita_media": -0.045403063977628846,
+       "uscite": {
+        "a tempo": 273
+       },
+       "settimana_peggiore": -0.10482573977715856,
+       "discesa": -0.17499186132735922,
+       "monete_quota_vinte": 0.40384615384615385
+      }
+     },
+     "cinque_peggiori": [
+      {
+       "lunedi": "2019-06-10",
+       "netto": -0.1647289668784991
+      },
+      {
+       "lunedi": "2020-05-25",
+       "netto": -0.10482573977715856
+      },
+      {
+       "lunedi": "2020-11-09",
+       "netto": -0.06939805192046043
+      },
+      {
+       "lunedi": "2020-09-07",
+       "netto": -0.06211637924171493
+      },
+      {
+       "lunedi": "2020-11-23",
+       "netto": -0.054752964159851064
+      }
+     ],
+     "cinque_migliori": [
+      {
+       "lunedi": "2018-01-01",
+       "netto": 0.6413159987826937
+      },
+      {
+       "lunedi": "2020-08-03",
+       "netto": 0.3039669284122384
+      },
+      {
+       "lunedi": "2020-07-06",
+       "netto": 0.16385460897362153
+      },
+      {
+       "lunedi": "2018-04-23",
+       "netto": 0.12070718281395587
+      },
+      {
+       "lunedi": "2018-12-17",
+       "netto": 0.1004960997928562
+      }
+     ],
+     "composto_senza_le_5_migliori": -0.3828453957658323,
+     "conteggi": {
+      "senza_candela_entrata": 0,
+      "sotto_minimo": 0,
+      "sett_meno_100": 1,
+      "parita": 0,
+      "monete_alla_pari": [],
+      "sotto_minimo_per_moneta": {},
+      "giorno_del_segnale": {
+       "1": 20,
+       "2": 9,
+       "3": 5,
+       "4": 3
+      },
+      "comprato_medio": 1000.0
+     }
+    }
+   },
+   "329C": {
+    "netto": 0.627487425758867,
+    "composto": 0.6892452719357596,
+    "per_anno": {
+     "2018": 0.7198851595989588,
+     "2019": -0.1879463962191978,
+     "2020": 0.09554866237910586
+    },
+    "discesa": -0.2640511512735788,
+    "sharpe_52": 0.7468708371540929,
+    "settimana_peggiore": -0.12569096196482013,
+    "senza_le_5_migliori": -0.16832107421321418,
+    "cinque_migliori": [
+     {
+      "lunedi": "2018-01-01",
+      "netto": 0.3774043990152547
+     },
+     {
+      "lunedi": "2020-08-03",
+      "netto": 0.135756929117558
+     },
+     {
+      "lunedi": "2018-04-23",
+      "netto": 0.10455000118794139
+     },
+     {
+      "lunedi": "2018-03-19",
+      "netto": 0.08915045601577531
+     },
+     {
+      "lunedi": "2020-07-06",
+      "netto": 0.08894671463555175
+     }
+    ],
+    "esame": {
+     "esito": "NON PROMETTENTE: anni non positivi 2019; t robusto 1.23 sotto 3",
+     "probabilita": 0.9539705695022528,
+     "t": 1.2292460151837172
+    },
+    "misure": {
+     "netto_composto": 0.6892452719357596,
+     "netto_somma": 0.627487425758867,
+     "lordo": 0.7239828728323798,
+     "spese": 0.09649544707351297,
+     "funding": 0.0,
+     "settimane": 156,
+     "entrate_settimane": 37,
+     "entrate_monete": 3675,
+     "durata_media_giorni": 4.243243243243243,
+     "media_settimana_aperta": 0.01695911961510451,
+     "quota_vinte": 0.5675675675675675,
+     "vincita_media": 0.05736592021365416,
+     "perdita_media": -0.03607480617049191,
+     "uscite": {
+      "a tempo": 3711,
+      "ultima chiusura": 1
+     },
+     "settimana_peggiore": -0.12569096196482013,
+     "discesa": -0.2640511512735788,
+     "monete_quota_vinte": 0.4620408163265306,
+     "per_anno": {
+      "2018": {
+       "netto_composto": 0.9095494377618702,
+       "netto_somma": 0.7198851595989588,
+       "lordo": 0.7513861111222895,
+       "spese": 0.03150095152333072,
+       "funding": 0.0,
+       "settimane": 53,
+       "entrate_settimane": 12,
+       "entrate_monete": 1177,
+       "durata_media_giorni": 4.333333333333333,
+       "media_settimana_aperta": 0.05999042996657991,
+       "quota_vinte": 0.8333333333333334,
+       "vincita_media": 0.0783451536223476,
+       "perdita_media": -0.03178318831225857,
+       "uscite": {
+        "a tempo": 1189
+       },
+       "settimana_peggiore": -0.034815672038510034,
+       "discesa": -0.06256540152277468,
+       "monete_quota_vinte": 0.5709430756159728
+      },
+      "2019": {
+       "netto_composto": -0.18147450050477532,
+       "netto_somma": -0.1879463962191978,
+       "lordo": -0.1567303065024116,
+       "spese": 0.031216089716786216,
+       "funding": 0.0,
+       "settimane": 52,
+       "entrate_settimane": 12,
+       "entrate_monete": 1199,
+       "durata_media_giorni": 4.0,
+       "media_settimana_aperta": -0.01566219968493315,
+       "quota_vinte": 0.4166666666666667,
+       "vincita_media": 0.02036165927557766,
+       "perdita_media": -0.04139352751386944,
+       "uscite": {
+        "a tempo": 1210,
+        "ultima chiusura": 1
+       },
+       "settimana_peggiore": -0.12569096196482013,
+       "discesa": -0.19650756771247235,
+       "monete_quota_vinte": 0.4070058381984987
+      },
+      "2020": {
+       "netto_composto": 0.0807608193542586,
+       "netto_somma": 0.09554866237910586,
+       "lordo": 0.1293270682125019,
+       "spese": 0.03377840583339603,
+       "funding": 0.0,
+       "settimane": 51,
+       "entrate_settimane": 13,
+       "entrate_monete": 1299,
+       "durata_media_giorni": 4.384615384615385,
+       "media_settimana_aperta": 0.00734989710608507,
+       "quota_vinte": 0.46153846153846156,
+       "vincita_media": 0.053237415314228875,
+       "perdita_media": -0.03198226135803819,
+       "uscite": {
+        "a tempo": 1312
+       },
+       "settimana_peggiore": -0.05170753553723445,
+       "discesa": -0.11113746388114565,
+       "monete_quota_vinte": 0.41416474210931487
+      }
+     },
+     "cinque_peggiori": [
+      {
+       "lunedi": "2019-06-10",
+       "netto": -0.12569096196482013
+      },
+      {
+       "lunedi": "2020-05-25",
+       "netto": -0.05170753553723445
+      },
+      {
+       "lunedi": "2020-03-02",
+       "netto": -0.040084352690584295
+      },
+      {
+       "lunedi": "2020-11-23",
+       "netto": -0.039589305449373155
+      },
+      {
+       "lunedi": "2019-10-07",
+       "netto": -0.03573682883704332
+      }
+     ],
+     "cinque_migliori": [
+      {
+       "lunedi": "2018-01-01",
+       "netto": 0.3774043990152547
+      },
+      {
+       "lunedi": "2020-08-03",
+       "netto": 0.135756929117558
+      },
+      {
+       "lunedi": "2018-04-23",
+       "netto": 0.10455000118794139
+      },
+      {
+       "lunedi": "2018-03-19",
+       "netto": 0.08915045601577531
+      },
+      {
+       "lunedi": "2020-07-06",
+       "netto": 0.08894671463555175
+      }
+     ],
+     "composto_senza_le_5_migliori": -0.17573669857253826,
+     "conteggi": {
+      "senza_candela_entrata": 2,
+      "sotto_minimo": 0,
+      "sett_meno_100": 1,
+      "parita": 0,
+      "monete_alla_pari": [],
+      "sotto_minimo_per_moneta": {},
+      "giorno_del_segnale": {
+       "1": 20,
+       "2": 9,
+       "3": 5,
+       "4": 3
+      },
+      "comprato_medio": 993.2432432432432
+     }
+    }
+   },
+   "sorelle": {
+    "netto": 0.19598175392052586,
+    "composto": -0.026262113314952207,
+    "per_anno": {
+     "2018": 0.3752308279065,
+     "2019": -0.17598026985434256,
+     "2020": -0.0032688041316316363
+    },
+    "discesa": -0.5014666246054194,
+    "sharpe_52": 0.16603375540860543,
+    "settimana_peggiore": -0.15213193463342475,
+    "senza_le_5_migliori": -0.6853579487902866,
+    "cinque_migliori": [
+     {
+      "lunedi": "2018-01-01",
+      "netto": 0.3011163292515891
+     },
+     {
+      "lunedi": "2018-01-08",
+      "netto": 0.15397247550621085
+     },
+     {
+      "lunedi": "2020-08-03",
+      "netto": 0.14682410752763211
+     },
+     {
+      "lunedi": "2018-04-23",
+      "netto": 0.14604624674949387
+     },
+     {
+      "lunedi": "2020-08-10",
+      "netto": 0.13338054367588648
+     }
+    ],
+    "esame": {
+     "esito": "NON PROMETTENTE: anni non positivi 2019,2020; t robusto 0.26 sotto 3; probabilita' che non sia fortuna 0.60 sotto 0,80",
+     "probabilita": 0.6017638670378875,
+     "t": 0.2553297059330727
+    },
+    "ritardo": -0.6023447238414595,
+    "meno_correlate": -0.4688358006597192,
+    "meno_correlate_per_anno": {
+     "2018": 0.1054881691912545,
+     "2019": -0.5321126336884906,
+     "2020": -0.04221133616248316
+    }
+   },
+   "marea": {
+    "netto": 0.7586439858362259,
+    "composto": 0.8075549469049776,
+    "per_anno": {
+     "2018": 0.8114727284983096,
+     "2019": -0.2238039652428938,
+     "2020": 0.17097522258081
+    },
+    "discesa": -0.31091300742064454,
+    "sharpe_52": 0.6903214321724749,
+    "settimana_peggiore": -0.14520996442165962,
+    "senza_le_5_migliori": -0.30113660691332833,
+    "cinque_migliori": [
+     {
+      "lunedi": "2018-01-01",
+      "netto": 0.5093601988989742
+     },
+     {
+      "lunedi": "2020-08-03",
+      "netto": 0.21986192876489818
+     },
+     {
+      "lunedi": "2020-07-06",
+      "netto": 0.12640066180458664
+     },
+     {
+      "lunedi": "2018-04-23",
+      "netto": 0.11262859200094863
+     },
+     {
+      "lunedi": "2018-03-19",
+      "netto": 0.09152921128014668
+     }
+    ],
+    "esame": {
+     "esito": "NON PROMETTENTE: anni non positivi 2019; t robusto 1.17 sotto 3",
+     "probabilita": 0.9503408279221442,
+     "t": 1.1656431006935126
+    },
+    "ritardo": 0.9473282377226135,
+    "settimane_aperte": 37,
+    "media_settimana_aperta": 0.020503891509087185,
+    "giovedi_settimane_aperte": 156,
+    "giovedi_media_settimana_aperta": -1.3244751176412602e-05,
+    "giovedi_netto": -0.002066181183520366
+   }
+  },
+  "allora": {
+   "330A": {
+    "netto": 0.010729109674158799,
+    "composto": -0.2410029334283632,
+    "per_anno": {
+     "2018": 0.40789706906984574,
+     "2019": -0.3584003544715106,
+     "2020": -0.038767604924176274
+    },
+    "discesa": -0.5813104340761279,
+    "sharpe_52": 0.007977162715507706,
+    "settimana_peggiore": -0.1645604761411406,
+    "senza_le_5_migliori": -1.0614926072831967,
+    "cinque_migliori": [
+     {
+      "lunedi": "2018-01-01",
+      "netto": 0.36017289730468927
+     },
+     {
+      "lunedi": "2018-01-08",
+      "netto": 0.1968742589352276
+     },
+     {
+      "lunedi": "2020-08-03",
+      "netto": 0.1902022202454304
+     },
+     {
+      "lunedi": "2018-04-23",
+      "netto": 0.17585610475659633
+     },
+     {
+      "lunedi": "2020-08-10",
+      "netto": 0.14911623571541208
+     }
+    ],
+    "esame": {
+     "esito": "NON PROMETTENTE: anni non positivi 2019,2020; t robusto 0.01 sotto 3; probabilita' che non sia fortuna 0.50 sotto 0,80",
+     "probabilita": 0.5049183000592286,
+     "t": 0.0123693724976116
+    },
+    "misure": {
+     "tutto": {
+      "entrate": 2975,
+      "lordo": 717.1482591830854,
+      "spese_monete": 448.42105523433094,
+      "funding": 0.0,
+      "netto_senza_spese_bitcoin": 268.7272039487543,
+      "lordo_medio": 0.24105823838086904,
+      "netto_medio": 0.09032847191554767,
+      "costo_medio": 0.15072976646532132,
+      "funding_medio": 0.0,
+      "durata_media": 2.9899159663865547,
+      "quota_vinte": 0.4541176470588235,
+      "vincita_media": 4.2785435201135105,
+      "perdita_media": -3.3938331845594814,
+      "uscite": {
+       "a tempo": 2958,
+       "fine periodo": 15,
+       "ultimo prezzo": 2
+      },
+      "peggiore": -26.220659578111828,
+      "conto_lordo": 0.7171482591830857,
+      "conto_spese_monete": 0.4484210552343309,
+      "conto_spese_bitcoin": 0.2579980942745959,
+      "conto_funding": 0.0,
+      "conto_netto": 0.010729109674158735,
+      "netto_su_capitale": 0.010729109674158799,
+      "settimana_peggiore": -0.1645604761411406
+     },
+     "per_anno": {
+      "2018": {
+       "entrate": 920,
+       "lordo": 632.9795043673223,
+       "spese_monete": 138.5703645549757,
+       "funding": 0.0,
+       "netto_senza_spese_bitcoin": 494.40913981234655,
+       "lordo_medio": 0.6880212003992634,
+       "netto_medio": 0.5374012389264636,
+       "costo_medio": 0.15061996147279966,
+       "funding_medio": 0.0,
+       "durata_media": 3.0,
+       "quota_vinte": 0.45652173913043476,
+       "vincita_media": 5.171751128829352,
+       "perdita_media": -3.355452668591963,
+       "uscite": {
+        "a tempo": 920
+       },
+       "peggiore": -18.934044513623345,
+       "conto_lordo": 0.6329795043673224,
+       "conto_spese_monete": 0.13857036455497568,
+       "conto_spese_bitcoin": 0.08651207074250089,
+       "conto_funding": 0.0,
+       "conto_netto": 0.4078970690698458,
+       "netto_su_capitale": 0.40789706906984574,
+       "settimana_peggiore": -0.1645604761411406
+      },
+      "2019": {
+       "entrate": 990,
+       "lordo": -159.92623270503947,
+       "spese_monete": 148.91796246501804,
+       "funding": 0.0,
+       "netto_senza_spese_bitcoin": -308.8441951700575,
+       "lordo_medio": -0.16154164919700956,
+       "netto_medio": -0.3119638335051086,
+       "costo_medio": 0.15042218430809903,
+       "funding_medio": 0.0,
+       "durata_media": 3.0,
+       "quota_vinte": 0.4444444444444444,
+       "vincita_media": 3.705882836839006,
+       "perdita_media": -3.5262411697804,
+       "uscite": {
+        "a tempo": 990
+       },
+       "peggiore": -14.712724587185935,
+       "conto_lordo": -0.12548813388594032,
+       "conto_spese_monete": 0.15163873555583485,
+       "conto_spese_bitcoin": 0.08127348502973541,
+       "conto_funding": 0.0,
+       "conto_netto": -0.35840035447151064,
+       "netto_su_capitale": -0.3584003544715106,
+       "settimana_peggiore": -0.16311964395013742
+      },
+      "2020": {
+       "entrate": 1065,
+       "lordo": 244.09498752080265,
+       "spese_monete": 160.9327282143372,
+       "funding": 0.0,
+       "netto_senza_spese_bitcoin": 83.16225930646536,
+       "lordo_medio": 0.22919717138103535,
+       "netto_medio": 0.07808662845677498,
+       "costo_medio": 0.1511105429242603,
+       "funding_medio": 0.0,
+       "durata_media": 2.971830985915493,
+       "quota_vinte": 0.4610328638497653,
+       "vincita_media": 4.027674894818457,
+       "perdita_media": -3.3003939269153255,
+       "uscite": {
+        "a tempo": 1048,
+        "fine periodo": 15,
+        "ultimo prezzo": 2
+       },
+       "peggiore": -26.220659578111828,
+       "conto_lordo": 0.20965688870170363,
+       "conto_spese_monete": 0.15821195512352032,
+       "conto_spese_bitcoin": 0.09021253850235965,
+       "conto_funding": 0.0,
+       "conto_netto": -0.038767604924176226,
+       "netto_su_capitale": -0.038767604924176274,
+       "settimana_peggiore": -0.1342075948794561
+      }
+     },
+     "vendite_bitcoin": {
+      "vendite": 323,
+      "vendite_sotto_minimo": 0,
+      "eccesso_medio_usdt": 0.0,
+      "riacquisti": 342
+     },
+     "posizioni_max": 20,
+     "salti": {
+      "esplosioni_usate": 845,
+      "esplosioni_senza_sorelle": 111,
+      "esplosioni_con_meno_di_5": 4,
+      "saltate_tetto": 686,
+      "saltate_senza_apertura": 0
+     }
+    }
+   },
+   "330B": {
+    "netto": 0.3041219837297124,
+    "composto": 0.23869485757358078,
+    "per_anno": {
+     "2018": 0.2382862791933941,
+     "2019": -0.06779426090528484,
+     "2020": 0.13362996544160316
+    },
+    "discesa": -0.3140421755571897,
+    "sharpe_52": 0.40752527327328275,
+    "settimana_peggiore": -0.12375581776945609,
+    "senza_le_5_migliori": -0.241421509592947,
+    "cinque_migliori": [
+     {
+      "lunedi": "2018-01-01",
+      "netto": 0.2157237125890702
+     },
+     {
+      "lunedi": "2020-08-03",
+      "netto": 0.0961798486166178
+     },
+     {
+      "lunedi": "2018-01-08",
+      "netto": 0.08902526294950214
+     },
+     {
+      "lunedi": "2018-03-19",
+      "netto": 0.07404298113008735
+     },
+     {
+      "lunedi": "2020-08-10",
+      "netto": 0.07057168803738194
+     }
+    ],
+    "esame": {
+     "esito": "NON PROMETTENTE: anni non positivi 2019; t robusto 0.65 sotto 3; probabilita' che non sia fortuna 0.75 sotto 0,80",
+     "probabilita": 0.7473213585968632,
+     "t": 0.6473079398516856
+    },
+    "misure": {
+     "tutto": {
+      "entrate": 3582,
+      "lordo": 1130.925004820282,
+      "spese_monete": 539.5960081244218,
+      "funding": 0.0,
+      "netto_senza_spese_bitcoin": 591.3289966958602,
+      "lordo_medio": 0.315724456957086,
+      "netto_medio": 0.16508347199772758,
+      "costo_medio": 0.1506409849593584,
+      "funding_medio": 0.0,
+      "durata_media": 1.0,
+      "quota_vinte": 0.45896147403685095,
+      "vincita_media": 2.800519293071443,
+      "perdita_media": -2.0705493916994806,
+      "uscite": {
+       "a tempo": 3581,
+       "ultimo prezzo": 1
+      },
+      "peggiore": -19.76297604245806,
+      "conto_lordo": 1.1309250048202821,
+      "conto_spese_monete": 0.5395960081244218,
+      "conto_spese_bitcoin": 0.28720701296614787,
+      "conto_funding": 0.0,
+      "conto_netto": 0.3041219837297124,
+      "netto_su_capitale": 0.3041219837297124,
+      "settimana_peggiore": -0.12375581776945609
+     },
+     "per_anno": {
+      "2018": {
+       "entrate": 1147,
+       "lordo": 498.78761982173654,
+       "spese_monete": 172.70666417329554,
+       "funding": 0.0,
+       "netto_senza_spese_bitcoin": 326.08095564844103,
+       "lordo_medio": 0.4348627897312437,
+       "netto_medio": 0.28429028391320055,
+       "costo_medio": 0.15057250581804318,
+       "funding_medio": 0.0,
+       "durata_media": 1.0,
+       "quota_vinte": 0.47515257192676547,
+       "vincita_media": 3.187160433067966,
+       "perdita_media": -2.3437233893249174,
+       "uscite": {
+        "a tempo": 1147
+       },
+       "peggiore": -12.992767094811498,
+       "conto_lordo": 0.4987876198217365,
+       "conto_spese_monete": 0.17270666417329553,
+       "conto_spese_bitcoin": 0.08779467645504697,
+       "conto_funding": 0.0,
+       "conto_netto": 0.23828627919339404,
+       "netto_su_capitale": 0.2382862791933941,
+       "settimana_peggiore": -0.09067420314779809
+      },
+      "2019": {
+       "entrate": 1135,
+       "lordo": 200.72973779864222,
+       "spese_monete": 170.95267992441018,
+       "funding": 0.0,
+       "netto_senza_spese_bitcoin": 29.7770578742321,
+       "lordo_medio": 0.17685439453624865,
+       "netto_medio": 0.02623529328126176,
+       "costo_medio": 0.15061910125498695,
+       "funding_medio": 0.0,
+       "durata_media": 1.0,
+       "quota_vinte": 0.46079295154185024,
+       "vincita_media": 2.4732078670751902,
+       "perdita_media": -2.064886693800805,
+       "uscite": {
+        "a tempo": 1135
+       },
+       "peggiore": -11.935988085863555,
+       "conto_lordo": 0.2009125078872871,
+       "conto_spese_monete": 0.1739615969754936,
+       "conto_spese_bitcoin": 0.09474517181707831,
+       "conto_funding": 0.0,
+       "conto_netto": -0.06779426090528484,
+       "netto_su_capitale": -0.06779426090528484,
+       "settimana_peggiore": -0.12375581776945609
+      },
+      "2020": {
+       "entrate": 1300,
+       "lordo": 431.4076471999033,
+       "spese_monete": 195.93666402671616,
+       "funding": 0.0,
+       "netto_senza_spese_bitcoin": 235.47098317318705,
+       "lordo_medio": 0.3318520363076179,
+       "netto_medio": 0.1811315255178362,
+       "costo_medio": 0.15072051078978166,
+       "funding_medio": 0.0,
+       "durata_media": 1.0,
+       "quota_vinte": 0.4430769230769231,
+       "vincita_media": 2.731881193241471,
+       "perdita_media": -1.848194176980525,
+       "uscite": {
+        "a tempo": 1299,
+        "ultimo prezzo": 1
+       },
+       "peggiore": -19.76297604245806,
+       "conto_lordo": 0.4312248771112584,
+       "conto_spese_monete": 0.19292774697563272,
+       "conto_spese_bitcoin": 0.10466716469402262,
+       "conto_funding": 0.0,
+       "conto_netto": 0.1336299654416032,
+       "netto_su_capitale": 0.13362996544160316,
+       "settimana_peggiore": -0.07335197712062992
+      }
+     },
+     "vendite_bitcoin": {
+      "vendite": 332,
+      "vendite_sotto_minimo": 0,
+      "eccesso_medio_usdt": 0.0,
+      "riacquisti": 322
+     },
+     "posizioni_max": 20,
+     "salti": {
+      "esplosioni_usate": 845,
+      "esplosioni_senza_sorelle": 111,
+      "esplosioni_con_meno_di_5": 6,
+      "saltate_tetto": 76,
+      "saltate_senza_apertura": 0
+     }
+    }
+   },
+   "330C": {
+    "netto": -0.8497497204296112,
+    "composto": -0.726306650253987,
+    "per_anno": {
+     "2018": 0.12474698685575569,
+     "2019": -0.46968679666302915,
+     "2020": -0.5048099106223379
+    },
+    "discesa": -0.8202194586259501,
+    "sharpe_52": -0.5203846448457323,
+    "settimana_peggiore": -0.2691803619825567,
+    "senza_le_5_migliori": -1.8542070570772882,
+    "cinque_migliori": [
+     {
+      "lunedi": "2018-01-01",
+      "netto": 0.31322240053482575
+     },
+     {
+      "lunedi": "2018-04-23",
+      "netto": 0.1905112663858657
+     },
+     {
+      "lunedi": "2018-03-19",
+      "netto": 0.175837824332087
+     },
+     {
+      "lunedi": "2020-08-10",
+      "netto": 0.1651523409641674
+     },
+     {
+      "lunedi": "2020-07-06",
+      "netto": 0.15973350443073117
+     }
+    ],
+    "esame": {
+     "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2019,2020; t robusto -0.83 sotto 3; probabilita' che non sia fortuna 0.21 sotto 0,80",
+     "probabilita": 0.20867064585998896,
+     "t": -0.8288764046430311
+    },
+    "misure": {
+     "tutto": {
+      "entrate": 1975,
+      "lordo": -371.5804622785811,
+      "spese_monete": 297.4298283821652,
+      "funding": 0.0,
+      "netto_senza_spese_bitcoin": -669.0102906607463,
+      "lordo_medio": -0.18814200621700308,
+      "netto_medio": -0.3387393876763272,
+      "costo_medio": 0.15059738145932416,
+      "funding_medio": 0.0,
+      "durata_media": 6.987341772151899,
+      "quota_vinte": 0.42430379746835445,
+      "vincita_media": 6.138181962041798,
+      "perdita_media": -5.112407013941753,
+      "uscite": {
+       "a tempo": 1958,
+       "fine periodo": 15,
+       "ultimo prezzo": 2
+      },
+      "peggiore": -30.573085830527,
+      "conto_lordo": -0.3715804622785811,
+      "conto_spese_monete": 0.2974298283821653,
+      "conto_spese_bitcoin": 0.18073942976886484,
+      "conto_funding": 0.0,
+      "conto_netto": -0.8497497204296112,
+      "netto_su_capitale": -0.8497497204296112,
+      "settimana_peggiore": -0.2691803619825567
+     },
+     "per_anno": {
+      "2018": {
+       "entrate": 615,
+       "lordo": 274.24379786680885,
+       "spese_monete": 92.10031057111576,
+       "funding": 0.0,
+       "netto_senza_spese_bitcoin": 182.1434872956931,
+       "lordo_medio": 0.445924874580177,
+       "netto_medio": 0.2961682720255172,
+       "costo_medio": 0.14975660255465978,
+       "funding_medio": 0.0,
+       "durata_media": 7.0,
+       "quota_vinte": 0.44227642276422763,
+       "vincita_media": 6.94142839613539,
+       "perdita_media": -4.973542380329834,
+       "uscite": {
+        "a tempo": 615
+       },
+       "peggiore": -18.822471147688614,
+       "conto_lordo": 0.2742437978668088,
+       "conto_spese_monete": 0.09210031057111576,
+       "conto_spese_bitcoin": 0.057396500439937194,
+       "conto_funding": 0.0,
+       "conto_netto": 0.1247469868557558,
+       "netto_su_capitale": 0.12474698685575569,
+       "settimana_peggiore": -0.1731000168920088
+      },
+      "2019": {
+       "entrate": 650,
+       "lordo": -345.4689283927773,
+       "spese_monete": 97.72761880257981,
+       "funding": 0.0,
+       "netto_senza_spese_bitcoin": -443.19654719535697,
+       "lordo_medio": -0.5314906590658112,
+       "netto_medio": -0.6818408418390107,
+       "costo_medio": 0.1503501827731997,
+       "funding_medio": 0.0,
+       "durata_media": 7.0,
+       "quota_vinte": 0.4230769230769231,
+       "vincita_media": 5.270704209612511,
+       "perdita_media": -5.0470405462367935,
+       "uscite": {
+        "a tempo": 649,
+        "ultimo prezzo": 1
+       },
+       "peggiore": -22.88120361534869,
+       "conto_lordo": -0.3117405521341787,
+       "conto_spese_monete": 0.09922761880257978,
+       "conto_spese_bitcoin": 0.058718625726270464,
+       "conto_funding": 0.0,
+       "conto_netto": -0.4696867966630291,
+       "netto_su_capitale": -0.46968679666302915,
+       "settimana_peggiore": -0.2691803619825567
+      },
+      "2020": {
+       "entrate": 710,
+       "lordo": -300.35533175261276,
+       "spese_monete": 107.60189900846972,
+       "funding": 0.0,
+       "netto_senza_spese_bitcoin": -407.9572307610825,
+       "lordo_medio": -0.4230356785248067,
+       "netto_medio": -0.5745876489592711,
+       "costo_medio": 0.1515519704344644,
+       "funding_medio": 0.0,
+       "durata_media": 6.964788732394366,
+       "quota_vinte": 0.4098591549295775,
+       "vincita_media": 6.207162552573057,
+       "perdita_media": -5.284585998949505,
+       "uscite": {
+        "a tempo": 694,
+        "fine periodo": 15,
+        "ultimo prezzo": 1
+       },
+       "peggiore": -30.573085830527,
+       "conto_lordo": -0.334083708011211,
+       "conto_spese_monete": 0.1061018990084697,
+       "conto_spese_bitcoin": 0.06462430360265718,
+       "conto_funding": 0.0,
+       "conto_netto": -0.5048099106223379,
+       "netto_su_capitale": -0.5048099106223379,
+       "settimana_peggiore": -0.18657468646964218
+      }
+     },
+     "vendite_bitcoin": {
+      "vendite": 241,
+      "vendite_sotto_minimo": 0,
+      "eccesso_medio_usdt": 0.0,
+      "riacquisti": 267
+     },
+     "posizioni_max": 20,
+     "salti": {
+      "esplosioni_usate": 845,
+      "esplosioni_senza_sorelle": 113,
+      "esplosioni_con_meno_di_5": 2,
+      "saltate_tetto": 1679,
+      "saltate_senza_apertura": 0
+     }
+    }
+   },
+   "329B": {
+    "netto": 0.7624445455891022,
+    "composto": 0.6720563884348536,
+    "per_anno": {
+     "2018": 0.8609395196661895,
+     "2019": -0.30051820798802736,
+     "2020": 0.2020232339109401
+    },
+    "discesa": -0.39770444097798086,
+    "sharpe_52": 0.5551958986189924,
+    "settimana_peggiore": -0.16822959829555068,
+    "senza_le_5_migliori": -0.5494562506917875,
+    "cinque_migliori": [
+     {
+      "lunedi": "2018-01-01",
+      "netto": 0.6372119158143982
+     },
+     {
+      "lunedi": "2020-08-03",
+      "netto": 0.30024707487403673
+     },
+     {
+      "lunedi": "2020-07-06",
+      "netto": 0.16031291607640757
+     },
+     {
+      "lunedi": "2018-04-23",
+      "netto": 0.11724417600060263
+     },
+     {
+      "lunedi": "2018-12-17",
+      "netto": 0.09688471351544459
+     }
+    ],
+    "esame": {
+     "esito": "NON PROMETTENTE: anni non positivi 2019; t robusto 0.94 sotto 3",
+     "probabilita": 0.8959479409764262,
+     "t": 0.9437360601662637
+    },
+    "misure": {
+     "netto_composto": 0.6720563884348536,
+     "netto_somma": 0.7624445455891022,
+     "lordo": 0.9872220084964993,
+     "spese": 0.2247774629073971,
+     "funding": 0.0,
+     "settimane": 156,
+     "entrate_settimane": 37,
+     "entrate_monete": 740,
+     "durata_media_giorni": 4.243243243243243,
+     "media_settimana_aperta": 0.020606609340246006,
+     "quota_vinte": 0.43243243243243246,
+     "vincita_media": 0.10297749484857602,
+     "perdita_media": -0.042152160570862574,
+     "uscite": {
+      "a tempo": 777
+     },
+     "settimana_peggiore": -0.16822959829555068,
+     "discesa": -0.39770444097798086,
+     "monete_quota_vinte": 0.43513513513513513,
+     "per_anno": {
+      "2018": {
+       "netto_composto": 1.010174155940598,
+       "netto_somma": 0.8609395196661895,
+       "lordo": 0.9353324259446933,
+       "spese": 0.07439290627850387,
+       "funding": 0.0,
+       "settimane": 53,
+       "entrate_settimane": 12,
+       "entrate_monete": 240,
+       "durata_media_giorni": 4.333333333333333,
+       "media_settimana_aperta": 0.07174495997218244,
+       "quota_vinte": 0.5833333333333334,
+       "vincita_media": 0.14423909731015921,
+       "perdita_media": -0.029746832300985022,
+       "uscite": {
+        "a tempo": 252
+       },
+       "settimana_peggiore": -0.05224214323876758,
+       "discesa": -0.09092812853222088,
+       "monete_quota_vinte": 0.5625
+      },
+      "2019": {
+       "netto_composto": -0.2754542581916557,
+       "netto_somma": -0.30051820798802736,
+       "lordo": -0.228456395850926,
+       "spese": 0.07206181213710136,
+       "funding": 0.0,
+       "settimane": 52,
+       "entrate_settimane": 12,
+       "entrate_monete": 240,
+       "durata_media_giorni": 4.0,
+       "media_settimana_aperta": -0.02504318399900228,
+       "quota_vinte": 0.25,
+       "vincita_media": 0.031587371455095284,
+       "perdita_media": -0.0439200358170348,
+       "uscite": {
+        "a tempo": 252
+       },
+       "settimana_peggiore": -0.16822959829555068,
+       "discesa": -0.3296430071293581,
+       "monete_quota_vinte": 0.3541666666666667
+      },
+      "2020": {
+       "netto_composto": 0.1480252124185295,
+       "netto_somma": 0.2020232339109401,
+       "lordo": 0.28034597840273195,
+       "spese": 0.07832274449179188,
+       "funding": 0.0,
+       "settimane": 51,
+       "entrate_settimane": 13,
+       "entrate_monete": 260,
+       "durata_media_giorni": 4.384615384615385,
+       "media_settimana_aperta": 0.015540248762380002,
+       "quota_vinte": 0.46153846153846156,
+       "vincita_media": 0.09053402034013598,
+       "perdita_media": -0.04874012687569653,
+       "uscite": {
+        "a tempo": 273
+       },
+       "settimana_peggiore": -0.10826074286740046,
+       "discesa": -0.18379603665642985,
+       "monete_quota_vinte": 0.3923076923076923
+      }
+     },
+     "cinque_peggiori": [
+      {
+       "lunedi": "2019-06-10",
+       "netto": -0.16822959829555068
+      },
+      {
+       "lunedi": "2020-05-25",
+       "netto": -0.10826074286740046
+      },
+      {
+       "lunedi": "2020-11-09",
+       "netto": -0.07281794430461609
+      },
+      {
+       "lunedi": "2020-09-07",
+       "netto": -0.06546807125186188
+      },
+      {
+       "lunedi": "2020-11-23",
+       "netto": -0.05802465125184666
+      }
+     ],
+     "cinque_migliori": [
+      {
+       "lunedi": "2018-01-01",
+       "netto": 0.6372119158143982
+      },
+      {
+       "lunedi": "2020-08-03",
+       "netto": 0.30024707487403673
+      },
+      {
+       "lunedi": "2020-07-06",
+       "netto": 0.16031291607640757
+      },
+      {
+       "lunedi": "2018-04-23",
+       "netto": 0.11724417600060263
+      },
+      {
+       "lunedi": "2018-12-17",
+       "netto": 0.09688471351544459
+      }
+     ],
+     "composto_senza_le_5_migliori": -0.4476225674857853,
+     "conteggi": {
+      "senza_candela_entrata": 0,
+      "sotto_minimo": 0,
+      "sett_meno_100": 1,
+      "parita": 0,
+      "monete_alla_pari": [],
+      "sotto_minimo_per_moneta": {},
+      "giorno_del_segnale": {
+       "1": 20,
+       "2": 9,
+       "3": 5,
+       "4": 3
+      },
+      "comprato_medio": 1000.0
+     }
+    }
+   },
+   "329C": {
+    "netto": 0.5011690850834953,
+    "composto": 0.49064077883607204,
+    "per_anno": {
+     "2018": 0.6787209355141133,
+     "2019": -0.22884105423766757,
+     "2020": 0.05128920380704962
+    },
+    "discesa": -0.30621306283677296,
+    "sharpe_52": 0.6001722693208748,
+    "settimana_peggiore": -0.12922493965295923,
+    "senza_le_5_migliori": -0.2776598747594773,
+    "cinque_migliori": [
+     {
+      "lunedi": "2018-01-01",
+      "netto": 0.37434403377654923
+     },
+     {
+      "lunedi": "2020-08-03",
+      "netto": 0.13216731942920779
+     },
+     {
+      "lunedi": "2018-04-23",
+      "netto": 0.10109794604678032
+     },
+     {
+      "lunedi": "2018-03-19",
+      "netto": 0.08575903401706518
+     },
+     {
+      "lunedi": "2020-07-06",
+      "netto": 0.0854606265733701
+     }
+    ],
+    "esame": {
+     "esito": "NON PROMETTENTE: anni non positivi 2019; t robusto 0.99 sotto 3",
+     "probabilita": 0.8975764608079482,
+     "t": 0.988988758467591
+    },
+    "misure": {
+     "netto_composto": 0.49064077883607204,
+     "netto_somma": 0.5011690850834953,
+     "lordo": 0.7239828728323798,
+     "spese": 0.22281378774888458,
+     "funding": 0.0,
+     "settimane": 156,
+     "entrate_settimane": 37,
+     "entrate_monete": 3675,
+     "durata_media_giorni": 4.243243243243243,
+     "media_settimana_aperta": 0.01354511040766203,
+     "quota_vinte": 0.5135135135135135,
+     "vincita_media": 0.059903266275684174,
+     "perdita_media": -0.035388498564139115,
+     "uscite": {
+      "a tempo": 3711,
+      "ultima chiusura": 1
+     },
+     "settimana_peggiore": -0.12922493965295923,
+     "discesa": -0.30621306283677296,
+     "monete_quota_vinte": 0.4527891156462585,
+     "per_anno": {
+      "2018": {
+       "netto_composto": 0.8359919368473003,
+       "netto_somma": 0.6787209355141133,
+       "lordo": 0.7513861111222895,
+       "spese": 0.07266517560817633,
+       "funding": 0.0,
+       "settimane": 53,
+       "entrate_settimane": 12,
+       "entrate_monete": 1177,
+       "durata_media_giorni": 4.333333333333333,
+       "media_settimana_aperta": 0.05656007795950943,
+       "quota_vinte": 0.6666666666666666,
+       "vincita_media": 0.09433872273548444,
+       "perdita_media": -0.018997211592440576,
+       "uscite": {
+        "a tempo": 1189
+       },
+       "settimana_peggiore": -0.03822461451499405,
+       "discesa": -0.06918017236015328,
+       "monete_quota_vinte": 0.5649957519116398
+      },
+      "2019": {
+       "netto_composto": -0.21491361786814966,
+       "netto_somma": -0.22884105423766757,
+       "lordo": -0.1567303065024116,
+       "spese": 0.07211074773525598,
+       "funding": 0.0,
+       "settimane": 52,
+       "entrate_settimane": 12,
+       "entrate_monete": 1199,
+       "durata_media_giorni": 4.0,
+       "media_settimana_aperta": -0.019070087853138965,
+       "quota_vinte": 0.4166666666666667,
+       "vincita_media": 0.01696174934704352,
+       "perdita_media": -0.044807114424697876,
+       "uscite": {
+        "a tempo": 1210,
+        "ultima chiusura": 1
+       },
+       "settimana_peggiore": -0.12922493965295923,
+       "discesa": -0.2267562570234447,
+       "monete_quota_vinte": 0.3919933277731443
+      },
+      "2020": {
+       "netto_composto": 0.034152971102995755,
+       "netto_somma": 0.05128920380704962,
+       "lordo": 0.1293270682125019,
+       "spese": 0.07803786440545228,
+       "funding": 0.0,
+       "settimane": 51,
+       "entrate_settimane": 13,
+       "entrate_monete": 1299,
+       "durata_media_giorni": 4.384615384615385,
+       "media_settimana_aperta": 0.0039453233697730496,
+       "quota_vinte": 0.46153846153846156,
+       "vincita_media": 0.0497739217698177,
+       "perdita_media": -0.035336332401693794,
+       "uscite": {
+        "a tempo": 1312
+       },
+       "settimana_peggiore": -0.05518920748775501,
+       "discesa": -0.12622304051282096,
+       "monete_quota_vinte": 0.40723633564280215
+      }
+     },
+     "cinque_peggiori": [
+      {
+       "lunedi": "2019-06-10",
+       "netto": -0.12922493965295923
+      },
+      {
+       "lunedi": "2020-05-25",
+       "netto": -0.05518920748775501
+      },
+      {
+       "lunedi": "2020-03-02",
+       "netto": -0.04331539185323033
+      },
+      {
+       "lunedi": "2020-11-23",
+       "netto": -0.042876922986780905
+      },
+      {
+       "lunedi": "2019-10-07",
+       "netto": -0.03913404661195903
+      }
+     ],
+     "cinque_migliori": [
+      {
+       "lunedi": "2018-01-01",
+       "netto": 0.37434403377654923
+      },
+      {
+       "lunedi": "2020-08-03",
+       "netto": 0.13216731942920779
+      },
+      {
+       "lunedi": "2018-04-23",
+       "netto": 0.10109794604678032
+      },
+      {
+       "lunedi": "2018-03-19",
+       "netto": 0.08575903401706518
+      },
+      {
+       "lunedi": "2020-07-06",
+       "netto": 0.0854606265733701
+      }
+     ],
+     "composto_senza_le_5_migliori": -0.26176702010262143,
+     "conteggi": {
+      "senza_candela_entrata": 2,
+      "sotto_minimo": 0,
+      "sett_meno_100": 1,
+      "parita": 0,
+      "monete_alla_pari": [],
+      "sotto_minimo_per_moneta": {},
+      "giorno_del_segnale": {
+       "1": 20,
+       "2": 9,
+       "3": 5,
+       "4": 3
+      },
+      "comprato_medio": 993.2432432432432
+     }
+    }
+   },
+   "sorelle": {
+    "netto": -0.17829954234191342,
+    "composto": -0.3293452531678662,
+    "per_anno": {
+     "2018": 0.2569767783729985,
+     "2019": -0.2986271373466082,
+     "2020": -0.1366491833683037
+    },
+    "discesa": -0.5640552378172077,
+    "sharpe_52": -0.15204691910267826,
+    "settimana_peggiore": -0.15476698775736844,
+    "senza_le_5_migliori": -1.0356305144554958,
+    "cinque_migliori": [
+     {
+      "lunedi": "2018-01-01",
+      "netto": 0.29637300347619505
+     },
+     {
+      "lunedi": "2018-01-08",
+      "netto": 0.1483886676584155
+     },
+     {
+      "lunedi": "2020-08-03",
+      "netto": 0.14283618506779672
+     },
+     {
+      "lunedi": "2018-04-23",
+      "netto": 0.14145302767218806
+     },
+     {
+      "lunedi": "2020-08-10",
+      "netto": 0.12828008823898715
+     }
+    ],
+    "esame": {
+     "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2019,2020; t robusto -0.23 sotto 3; probabilita' che non sia fortuna 0.41 sotto 0,80",
+     "probabilita": 0.40871610017542537,
+     "t": -0.23440695985435533
+    },
+    "ritardo": -0.9739011967324923,
+    "meno_correlate": -0.8421268961624476,
+    "meno_correlate_per_anno": {
+     "2018": -0.012380915973745275,
+     "2019": -0.6541847163144502,
+     "2020": -0.17556126387425242
+    }
+   },
+   "marea": {
+    "netto": 0.6318068153362988,
+    "composto": 0.5945903178771414,
+    "per_anno": {
+     "2018": 0.7698302275901514,
+     "2019": -0.2646796311128474,
+     "2020": 0.12665621885899483
+    },
+    "discesa": -0.3460858185808826,
+    "sharpe_52": 0.5778087027185734,
+    "settimana_peggiore": -0.14872726897425495,
+    "senza_le_5_migliori": -0.4103730430242849,
+    "cinque_migliori": [
+     {
+      "lunedi": "2018-01-01",
+      "netto": 0.5057779747954737
+     },
+     {
+      "lunedi": "2020-08-03",
+      "netto": 0.21620719715162226
+     },
+     {
+      "lunedi": "2020-07-06",
+      "netto": 0.12288677132488884
+     },
+     {
+      "lunedi": "2018-04-23",
+      "netto": 0.10917106102369148
+     },
+     {
+      "lunedi": "2018-03-19",
+      "netto": 0.08813685406490741
+     }
+    ],
+    "esame": {
+     "esito": "NON PROMETTENTE: anni non positivi 2019; t robusto 0.97 sotto 3",
+     "probabilita": 0.9025786102560309,
+     "t": 0.9746146327362757
+    },
+    "ritardo": 0.8206387908007925,
+    "settimane_aperte": 37,
+    "media_settimana_aperta": 0.017075859873954023,
+    "giovedi_settimane_aperte": 156,
+    "giovedi_media_settimana_aperta": -0.0034111046881819753,
+    "giovedi_netto": -0.5321323313563882
+   }
+  }
+ }
+}
