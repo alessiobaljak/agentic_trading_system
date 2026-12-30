@@ -12775,9 +12775,14 @@
   {
    "numero": 260,
    "nome": "Meno borsa quando le notti dell'ultimo anno hanno reso troppo",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D (16,5% contro 14,6% l'anno e discesa minore, ma con 5 cambi in nove anni; prima del 2016 perdeva nettamente contro la borsa)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

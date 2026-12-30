@@ -277,7 +277,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 257 | Vendere allo scoperto le società che stanno finendo i soldi in cassa | in corso | in coda (ferma: resta da leggere un bilancio su 20 prima di calcolare) | non aperto |
 | 258 | La strategia della notte che impara ogni tre mesi invece di una volta l'anno | in corso | in calcolo | non aperto |
 | 259 | Nei giorni di vendita di fine mese, comprare le azioni vicine al massimo e vendere le lontane | in corso | in calcolo | non aperto |
-| 260 | Meno borsa quando le notti dell'ultimo anno hanno reso troppo | in corso | in calcolo | non aperto |
+| 260 | Meno borsa quando le notti dell'ultimo anno hanno reso troppo | no | D (16,5% contro 14,6% l'anno e discesa minore, ma con 5 cambi in nove anni; prima del 2016 perdeva nettamente contro la borsa) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
