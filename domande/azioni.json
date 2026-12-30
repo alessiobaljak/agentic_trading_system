@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2026-12-30T21:30:00Z",
+ "aggiornato": "2026-12-30T21:28:00Z",
  "domande": [
   {
    "id": "conto-insieme",
@@ -52,7 +52,7 @@
    "titolo": "Provo sul 2025-2026 il rimbalzo del Nasdaq con la leva 2?",
    "del": "2026-12-30",
    "testo": "Nel 2016-2024 ha reso il 21,7% l'anno contro il 14,4% della borsa, senza anni in perdita. Mancano di poco due voti e basta un costo appena più alto per bocciarla. La stessa strategia senza leva è già nel paper: nel 2025 ha reso solo l'1,5%.",
-   "consiglio": "No: è fragile, e il 2025 senza leva è già stato debole.",
+   "consiglio": "No: è fragile, il 2025 senza leva è stato debole, e la stessa regola su altri 12 fondi rende poco più delle spese. Il buon risultato sul Nasdaq può essere in parte fortuna.",
    "seNo": "Nel paper resta solo la versione senza leva.",
    "opzioni": [
     "No, il rimbalzo del Nasdaq resta senza leva",
