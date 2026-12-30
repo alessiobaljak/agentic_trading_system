@@ -1,0 +1,111 @@
+{
+ "medie_per_gruppo": {
+  "guadagna": {
+   "settimane": 130,
+   "f5": 0.0544,
+   "comprate": 0.0221,
+   "vendute": 0.0262,
+   "funding": 0.0061,
+   "bitcoin": 0.0028,
+   "altre_mediana": -0.0183,
+   "dispersione": 0.1135,
+   "vol_btc": 0.5204,
+   "salite": 0.4576,
+   "bitcoin_4_settimane_prima": 0.0544,
+   "altre_settimana_prima": -0.0082,
+   "tre_vendute_peggiori": -0.0299,
+   "tre_comprate_peggiori": -0.0212
+  },
+  "perde meno di 5%": {
+   "settimane": 58,
+   "f5": -0.0207,
+   "comprate": -0.0067,
+   "vendute": -0.0193,
+   "funding": 0.0053,
+   "bitcoin": 0.0091,
+   "altre_mediana": -0.0064,
+   "dispersione": 0.0956,
+   "vol_btc": 0.4327,
+   "salite": 0.512,
+   "bitcoin_4_settimane_prima": 0.016,
+   "altre_settimana_prima": -0.0161,
+   "tre_vendute_peggiori": -0.0316,
+   "tre_comprate_peggiori": -0.0208
+  },
+  "perde oltre 5%": {
+   "settimane": 20,
+   "f5": -0.0907,
+   "comprate": 0.0931,
+   "vendute": -0.1895,
+   "funding": 0.0057,
+   "bitcoin": 0.0442,
+   "altre_mediana": 0.0595,
+   "dispersione": 0.1598,
+   "vol_btc": 0.6862,
+   "salite": 0.6369,
+   "bitcoin_4_settimane_prima": 0.0908,
+   "altre_settimana_prima": 0.0293,
+   "tre_vendute_peggiori": -0.1128,
+   "tre_comprate_peggiori": -0.0127
+  }
+ },
+ "settimane_oltre_5": {
+  "perdita_piu_dalle_vendute": 15,
+  "perdita_piu_dalle_comprate": 5,
+  "bitcoin_su": 14,
+  "bitcoin_giu": 6,
+  "altre_su": 14,
+  "altre_giu": 6,
+  "altre_meglio_del_bitcoin": 11,
+  "altre_meglio_del_bitcoin_nelle_altre_settimane": 0.37
+ },
+ "due_modi_di_perdere": {
+  "vendute": {
+   "f5": -0.0982,
+   "comprate": 0.1603,
+   "vendute": -0.2645,
+   "funding": 0.0061,
+   "bitcoin": 0.0741,
+   "altre_mediana": 0.1012,
+   "dispersione": 0.179,
+   "vol_btc": 0.5958,
+   "salite": 0.7877,
+   "bitcoin_4_settimane_prima": 0.1201,
+   "altre_settimana_prima": 0.0513,
+   "tre_vendute_peggiori": -0.1381,
+   "tre_comprate_peggiori": -0.0059,
+   "settimane": 15
+  },
+  "comprate": {
+   "f5": -0.0681,
+   "comprate": -0.1085,
+   "vendute": 0.0357,
+   "funding": 0.0047,
+   "bitcoin": -0.0455,
+   "altre_mediana": -0.0659,
+   "dispersione": 0.102,
+   "vol_btc": 0.9577,
+   "salite": 0.1842,
+   "bitcoin_4_settimane_prima": 0.0029,
+   "altre_settimana_prima": -0.0367,
+   "tre_vendute_peggiori": -0.0367,
+   "tre_comprate_peggiori": -0.0329,
+   "settimane": 5
+  }
+ },
+ "correlazione_con_f5": {
+  "f5": 1.0,
+  "comprate": 0.03,
+  "vendute": 0.31,
+  "funding": 0.12,
+  "bitcoin": -0.15,
+  "altre_mediana": -0.14,
+  "dispersione": 0.12,
+  "vol_btc": -0.01,
+  "salite": -0.11,
+  "bitcoin_4_settimane_prima": 0.13,
+  "altre_settimana_prima": 0.01,
+  "tre_vendute_peggiori": 0.27,
+  "tre_comprate_peggiori": -0.13
+ }
+}

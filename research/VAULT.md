@@ -18,6 +18,8 @@ aperture scritte); **le idee no**. A strategy-scout era chiesto di leggere il re
 * **la sessione principale**, che i risultati li ha visti, non suggerisce idee né lezioni: passa solo le idee del proprietario, com'erano;
 * **le regole** nominano le parenti senza numeri; niente rendimenti di altre prove, niente rendimenti del 2025-2026;
 * **chi calcola** (strategy-researcher) riusa il codice delle altre prove, mai i risultati, tranne la base F5 o G1 quando le regole provano una compagna (15 dicembre 2026);
+* **chi scrive una compagna di F5** (il proprietario, 30 dicembre 2026: «cerca subito strategie che guadagnano quando F5 perde») riceve dalla sessione principale solo **le circostanze di mercato in cui la base perde**, misurate sul 2021-2024 (`research/insieme/quando_perde_f5.json`): che lato perde, com'era il mercato. Mai numeri o lezioni di altre
+  strategie, mai il 2025-2026. La regola nuova si scrive lo stesso prima di ogni calcolo e segue lo stesso ordine;
 * **chi giudica** (backtest-auditor) segna come Bloccante una prova che non rispetta questi punti.
 
 Una cosa non si può cancellare: sappiamo già com'è andato il mercato nel 2025-2026. Per questo resta la conferma in avanti, nel paper, sui giorni che nessuno ha visto.
