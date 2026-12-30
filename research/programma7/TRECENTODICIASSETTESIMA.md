@@ -96,3 +96,5 @@ Verifica di strategy-researcher del 30 dicembre 2026, senza rendimenti; scelte a
 12. **Ultima settimana**: la serie dell'esame ha 208 settimane composte, fino al 29 dicembre 2024; il 30 e 31 dicembre stanno nella serie giornaliera e nel saldo finale, riportati a parte.
 13. **Periodo chiuso, scritto ora**: stesso codice con le date come parametro, conto nuovo di 1.000 USDT dal primo lunedì del 2025, calendario di C contato sempre dal 4 gennaio 2021.
 14. **Operazione**: dall'apertura di una moneta su un lato alla chiusura o al cambio di lato, netta di spese e funding.
+15. **Buco nei dati** (aggiunto alle 07:40 UTC, a calcolo appena partito e senza aver visto nessun risultato): nel pannello mancano le candele del 26-28 febbraio 2022 (48 monete) e dell'1-2 aprile 2022 (49 monete); con la regola dei 30 giorni pieni restano fuori
+    dall'universo dal 1° marzo al 1° maggio 2022. Si calcola con il pannello com'è e si dichiara; se una variante passa l'esame, o lo manca con il t robusto fra 2,5 e 3 o con il solo 2022 negativo, si rifà con i giorni riempiti prima di qualunque verdetto o revisione.

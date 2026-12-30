@@ -78,3 +78,22 @@ perdite peggiori, discesa più grande, i controlli), le tre varianti in `researc
 
 ## Cosa non si guarda
 Risultati di altre prove, registro (tranne i nomi), diario, leve, misure in avanti; niente dal 2025. J, tetto e soglie non si ritoccano dopo aver visto i numeri.
+
+## Chiuso prima del calcolo
+Verifica di strategy-researcher del 30 dicembre 2026, senza rendimenti; scelte adottate dalla sessione principale prima del calcolo. Dove precisano il testo sopra, valgono queste.
+
+1. **Buco nei dati**: nel pannello mancano le candele giornaliere del 26-28 febbraio 2022 (48 monete) e dell'1-2 aprile 2022 (49 monete). Con la regola dei 30 giorni pieni queste monete restano fuori dall'universo dal 1° marzo al 1° maggio 2022 (57 giorni). Si calcola con
+   il pannello com'è, lo stesso di tutte le prove, e si dichiara. **Regola scritta ora**: se una variante passa l'esame, o lo manca con il t robusto fra 2,5 e 3 o con il solo 2022 negativo, si rifà con i giorni riempiti prima di qualunque verdetto o revisione.
+2. **Funding** assente (827 coppie moneta-giorno, quasi tutte ICP, TLM e BNX vecchi): vale zero, contato (backlog P71). Orari arrotondati all'ora.
+3. **Valore per il funding**: quantità per apertura dell'ora del regolamento (se manca, ultima chiusura). Il regolamento del 1° gennaio 2025 alle 00:00 è escluso.
+4. **Cancello**: solo la tabella dei giorni, che torna esatta. I numeri descrittivi giusti sono 44 e 53 monete per lato, peso massimo mediano 23,5%, 25 monete da 0,5% in su.
+5. **Capitale**: valore del conto all'apertura di `t`, prima delle spese; obiettivi = peso per quel valore; vendite e acquisti insieme. Le 5 monete per lato si contano prima dei minimi.
+6. **Minimi** in dollari all'apertura, con la posizione al prezzo corrente. Cambio di lato con il nuovo obiettivo sotto il minimo: si chiude soltanto. Niente arrotondamento delle quantità. Conto a zero o meno: si ferma.
+7. **Tetto di C**: si ripete finché nessuna moneta supera il 10%; durante il giorno il peso può superarlo.
+8. Senza candela o volume zero in `t`: nessuno scambio, posizione all'ultima chiusura. Se non ci sono più scambi: chiusura all'ultimo prezzo con scambi, con spese. Le esclusioni si applicano prima di scegliere le 100.
+9. **Ora di ritardo**: stessi pesi, valore e quantità alle 01:00; il regolamento entro le 01:00 va alla posizione vecchia. Senza ore: apertura giornaliera, contata. Il 31 dicembre 2024 invariato.
+10. **Prezzi peggiori**: solo valutazione (comprate al minimo del giorno, vendute al massimo): perdita peggiore e discesa.
+11. **Settimane** lunedì-domenica composte, 208 (l'ultima 23-29 dicembre 2024); 30 e 31 dicembre restano nel conto e fuori dalla serie d'esame. Anni: netto composto, spese e funding in percento del capitale d'inizio anno.
+12. **Operazione**: moneta sullo stesso lato dall'apertura alla chiusura o al cambio; uscite per tipo (segno, universo, contanti, sotto il minimo, listino, fine).
+13. **Esame** senza leggere le serie delle altre prove (`base=({}, [])`): il verdetto in vigore usa la sola serie della strategia.
+14. **Riferimento a pesi uguali**: si esegue come scritto; con 90-100 monete il peso è circa 5 USDT, al limite del minimo: si contano i giorni e gli ordini saltati.
