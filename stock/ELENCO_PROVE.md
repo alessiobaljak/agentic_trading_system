@@ -242,6 +242,10 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 222 | Il balzo della borsa all'apertura del terzo venerdì del mese, per le opzioni che scadono | no | E (4,0% contro 14,6% l'anno: il balzo c'era fino al 2020, poi è sparito) | non aperto |
 | 223 | Tenere l'oro solo di notte | no | E (8,7% contro 14,6% l'anno: l'oro sale davvero di notte e non di giorno, ma due anni in perdita) | non aperto |
 | 224 | Usare insieme le strategie del paper in un conto solo, con quelle di pochi giorni aggiunte solo nei loro giorni | no | E (20,8% contro 14,8% l'anno con metà discesa, ma scende 1,4 punti più della regola sul VIX da sola: una condizione su otto) | non aperto |
+| 225 | Comprare le società di farmaci prima della data in cui l'autorità decide sul loro farmaco | in corso | in coda | non aperto |
+| 226 | Comprare dopo che un grande socio ha venduto il suo blocco di azioni | no | non calcolata: già provata (190 bis) | non aperto |
+| 227 | Anticipare gli acquisti obbligati dei fondi indice quando l'S&P 500 aggiorna il numero di azioni | in corso | in coda | non aperto |
+| 228 | Uscire dalla borsa quando le società di elettricità e acqua vanno meglio del mercato | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
