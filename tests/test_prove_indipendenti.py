@@ -95,7 +95,9 @@ def test_i_doppioni_si_vedono_senza_risultati():
     ("Bash", {"command": "head research/programma7/risultati_trecentocinquesima/giorni_OA-B.csv.gz"}), ("Read", {"file_path": "/x/stock/ELENCO_PROVE.md"}), ("Read", {"file_path": "/x/research/programma7/TRECENTOCINQUESIMA.md"}),
     ("Bash", {"command": "cd research/programma7 && sed -n 1,20p TRECENTOCINQUESIMA.md"}), ("Bash", {"command": "head -40 research/programma7/TRE*"}),
     ("Read", {"file_path": "/x/research/programma7/METODO.md"}), ("Bash", {"command": "cat research/programma7/*.md"}), ("Grep", {"path": "/x/research/programma6/QUINTA.md", "pattern": "a"}), ("Bash", {"command": "tail -5 research/idee/LOG.md"}),
-    ("Read", {"file_path": "/x/stock/ricerca/prova_209/RISULTATI.md"}), ("Bash", {"command": "cat stock/ricerca/prova_142/uscite/anni.json"}), ("Read", {"file_path": "/x/stock/revisioni/INDEX.md"})])
+    ("Read", {"file_path": "/x/stock/ricerca/prova_209/RISULTATI.md"}), ("Bash", {"command": "cat stock/ricerca/prova_142/uscite/anni.json"}), ("Read", {"file_path": "/x/stock/revisioni/INDEX.md"}),
+    ("Bash", {"command": "python3 - <<'EOF'\nimport subprocess\nsubprocess.run(['grep', '-rn', 'funding', 'research'])\nEOF"}), ("Bash", {"command": "python3 - <<EOF\nprint(open('docs/leve_di_profitto.md').read())\nEOF"}),
+    ("Bash", {"command": "cat <<'EOF'\nciao\nEOF\ngrep -rn funding research"})])
 def test_chi_scrive_le_idee_non_puo_leggere_i_risultati(strumento, ingresso):
     m = _gancio()
     assert m.motivo({"agent_type": "strategy-scout", "tool_name": strumento, "tool_input": ingresso})
@@ -108,7 +110,8 @@ def test_chi_scrive_le_idee_non_puo_leggere_i_risultati(strumento, ingresso):
     ("Bash", {"command": "python3 conta_casi.py"}), ("Bash", {"command": "grep -n def research/src/vault.py | head -5"}),
     ("Bash", {"command": "python3 -m research.src.registro --doppioni notizie | grep -i coin"}), ("Read", {"file_path": "/x/stock/VAULT.md"}), ("Read", {"file_path": "/x/research/programma7/TRECENTODECIMA.md"}),
     ("Bash", {"command": "sed -n 1,40p research/programma7/TRECENTONOVESIMA.md"}), ("Read", {"file_path": "/x/research/VAULT.md"}), ("Read", {"file_path": "/x/stock/ricerca/prova_209/prova.py"}),
-    ("Read", {"file_path": "/x/research/programma7/METODO_PROVE.md"})])
+    ("Read", {"file_path": "/x/research/programma7/METODO_PROVE.md"}),
+    ("Bash", {"command": "cat > /tmp/conta.py <<'EOF'\nx = 'abc'\ni = x.find('b')  # find\nEOF\npython3 /tmp/conta.py"})])
 def test_chi_scrive_le_idee_puo_fare_il_suo_lavoro(strumento, ingresso):
     assert not _gancio().motivo({"agent_type": "strategy-scout", "tool_name": strumento, "tool_input": ingresso})
 

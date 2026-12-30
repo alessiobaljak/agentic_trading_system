@@ -50,4 +50,16 @@ sola sia la base + 20% Bitcoin, ha una discesa non peggiore della base **e** la 
 F5 sotto −5%; fra −5% e 0; da 0 in su, con la serie settimanale della base F5 usata dalla funzione della compagna. Se nel primo gruppo la strategia non guadagna in media, è un no anche se i cinque criteri passassero.
 
 ## Chiuso prima del calcolo
-(da compilare dopo la verifica di strategy-researcher)
+Verifica di strategy-researcher del 30 dicembre 2026, senza rendimenti; scelte adottate dalla sessione principale prima del calcolo. Dove precisano il testo sopra, valgono queste. Cancello: settimane con segnale 19 / 10 / 10 / 13 (tornano).
+
+1. **Volume**: media dei 30 giorni prima del lunedì, tutti con volume sopra zero. Il buco del 2022 resta (86-88 monete dal 28 febbraio al 2 maggio); a inizio 2021 si prendono quelle che ci sono (da 75). Se una variante passa, o manca un solo criterio con una base, si rifà con i giorni riempiti prima della revisione (backlog P72).
+2. **Segnale**: 75% con chiusura strettamente sopra l'apertura di lunedì; percentuale e mediana sulle stesse monete con candela e volume quel giorno; scarto dal Bitcoin da 2 punti compresi in su. Tutto si decide alla chiusura del giorno `s`; funding di A = somma dei giorni da `s-6` a `s`.
+3. **Parità** al 20° posto (in A in 9 settimane su 52): prima il volume medio più alto, anche in B. Si riporta.
+4. **Minimi** di Binance del listino in casa (5 USDT dove manca), senza arrotondare al passo di quantità. In C Ethereum (minimo 20) si salta sempre: conseguenza della regola, si conta.
+5. **Conto**: minimi sempre su 1.000 USDT; rendimento = guadagno / 1.000, composto settimana per settimana; settimane senza segnale a zero; 208 settimane, ultima uscita il 30 dicembre 2024.
+6. **Uscita** all'apertura di lunedì; se manca, la prima dopo; moneta finita: ultima chiusura. Senza candela all'entrata si salta e il Bitcoin si riduce.
+7. **Funding**: regolamenti dal giorno d'entrata alla domenica, compreso quello di lunedì 00:00 ed escluso quello d'entrata, su tutte e due le gambe.
+8. **Perdita dentro la settimana**: ogni giorno, minimi delle monete e massimo del Bitcoin insieme (prudente), con spese e funding.
+9. **Riferimento del giovedì**: 208 settimane, entrata giovedì 00:00, funding dei 7 giorni fino a mercoledì; confronto sulla media per settimana aperta: se il riferimento è pari o sopra, il riconoscimento non serve.
+10. **Ritardo**: un giorno dopo per tutti; il segnale di venerdì entra domenica (il «venerdì-sabato al più tardi» del testo è superato).
+11. **Tre gruppi**: F5 sotto −5% stretto; da −5% compreso a 0 escluso; da 0 in su. Media sulle settimane con segnale e, accanto, su tutte quelle del gruppo.

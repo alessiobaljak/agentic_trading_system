@@ -34,3 +34,4 @@ file delle prove; la riga nel registro la scrive la sessione principale.
 | 30 dic 2026, giro delle 07:15 | idee 351-358; prove 316 (tendenza pesata per il volume) e 317 (salienza, con l'idea 339); calendario gratuito degli sblocchi (idea 349). Rapporto: research/scout/idee_2026-12-30_mattina.md |
 | 30 dic 2026, giro delle 08:17 | regole delle prove 320 (idea 353, compratori turchi) e 321 (idea 341, area di rumore in giornata) |
 | 30 dic 2026, 12:45 (compagne che guadagnano quando F5 perde, richiesta del proprietario) | idee 369-376; prove 328 (rete sopra le vendute), 329 (accensione della marea), 330 (sorelle di chi esplode). Rapporto: research/scout/idee_2026-12-30_compagne_inventate.md |
+| 30 dic 2026, 12:55 (compagne di F5, da studi, libri, forum e video) | idee 359-365; prove 325 (rottura nelle affollate) e 327 (letargo che si rompe); la 360 è la stessa della 371. Rapporto: research/scout/idee_2026-12-30_compagne_studi.md |

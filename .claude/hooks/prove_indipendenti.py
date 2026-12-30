@@ -27,7 +27,16 @@ _LARGHE = re.compile(r"\b(rg|find|git\s+(log|show|grep))\b|\bgrep\b")       # un
 _UN_FILE_DI_CODICE = re.compile(r"\bgrep\b(?![^|;&]*\s-\w*[rR])[^|;&]*\.py\s*($|[|;&])")   # lecita: grep in un file .py, senza -r
 
 
+def _senza_testo_incluso(comando: str) -> str:
+    """Il comando senza il corpo dei testi inclusi (<<EOF ... EOF): il 30 dicembre 2026 un programma dello scout che contava solo i casi è stato fermato per
+    una parola del suo codice. Il corpo resta se può lanciare altri comandi (subprocess, os.system, popen); i nomi vietati si cercano sempre in tutto il testo."""
+    def corpo(m):
+        return m[0] if re.search(r"subprocess|os\.system|popen|\bexec\b", m[0]) else m[1]
+    return re.sub(r"(<<-?\s*['\"]?(\w+)['\"]?[^\n]*)\n.*?\n\s*\2\b", corpo, comando, flags=re.S)
+
+
 def _larga(comando: str) -> bool:
+    comando = _senza_testo_incluso(comando)
     return any(_LARGHE.search(p) and not _UN_FILE_DI_CODICE.search(p) for p in re.split(r"&&|\|\||;|\n", comando)
                if _LARGHE.search(p.split("|")[0]))
 
