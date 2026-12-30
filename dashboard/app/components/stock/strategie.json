@@ -10992,9 +10992,14 @@
   {
    "numero": 219,
    "nome": "Comprare o vendere chi pubblica i conti oggi secondo quanto hanno sorpreso ieri le società grandi",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "E (+1,8% in otto anni contro +176,7%: le spese mangiano quasi tutto)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

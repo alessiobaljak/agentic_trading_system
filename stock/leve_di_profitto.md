@@ -602,3 +602,6 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 ## 29 dicembre 2026, sera: il regista delle 12 strategie (217, idea del proprietario)
 * Decidere ogni mese dal rendimento dell'ultimo anno **non passa** e non fa meglio che tenerle tutte accese. Numeri in `REGISTRO.md` e `ricerca/prova_217/RISULTATI.md`. Prossimo passo: decidere dal clima del mercato (218).
 * 218, decidere dal clima del mercato: **non passa** (due anni in perdita), ma fa meglio che tenerle tutte accese e meglio del caso. Numeri in `REGISTRO.md`.
+
+## 30 dicembre 2026, giro delle 7:43 (219)
+* 219 (contrasto fra i conti di ieri e quelli di oggi) **non passa il 2016-2024**: 4,1 punti base per giorno operativo prima delle spese, 0,7 dopo. Numeri in `REGISTRO.md`.
