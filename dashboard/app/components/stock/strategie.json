@@ -12297,9 +12297,14 @@
   {
    "numero": 249,
    "nome": "Vendere chi deve rinnovare molti debiti quando le banche stringono",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "F (il dato manca per due società su tre: nessun rendimento calcolato, si riprova con più voci di bilancio)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -12464,7 +12469,7 @@
    "numero": 253,
    "nome": "Comprare chi sta per entrare nell'indice delle piccole società, prima dei fondi",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

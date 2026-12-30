@@ -266,11 +266,11 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 246 | Comprare il fornitore quando il suo grande cliente è salito | no | D (14,7% contro 15,3% l'anno con discesa minore: il segnale c'è, ma debito e spese se lo mangiano) | non aperto |
 | 247 | Fusioni pagate in azioni: comprare la società presa e vendere chi la compra | in corso | in calcolo | non aperto |
 | 248 | Comprare le società appena uscite dal fallimento | no | F (stessa idea della 207, già provata: non rifatta) | non aperto |
-| 249 | Vendere chi deve rinnovare molti debiti quando le banche stringono | in corso | in calcolo | non aperto |
+| 249 | Vendere chi deve rinnovare molti debiti quando le banche stringono | no | F (il dato manca per due società su tre: nessun rendimento calcolato, si riprova con più voci di bilancio) | non aperto |
 | 250 | Comprare chi vende molto nei paesi dove la borsa è appena salita | no | B (12,4% contro 14,7% l'anno: scegliere a caso rende di più) | non aperto |
 | 251 | Scommettere che la reazione ai conti dei vicini torni indietro | no | D (15,9% contro 14,7% l'anno ma scende un po' di più: poco meglio della borsa, non si distingue dalla fortuna) | non aperto |
 | 252 | Comprare quando una società obbliga a trasformare le sue obbligazioni in azioni | in corso | in calcolo | non aperto |
-| 253 | Comprare chi sta per entrare nell'indice delle piccole società, prima dei fondi | in corso | in coda | non aperto |
+| 253 | Comprare chi sta per entrare nell'indice delle piccole società, prima dei fondi | in corso | in calcolo | non aperto |
 | 254 | Comprare quello che il fondo delle azioni in corsa dovrà comprare | in corso | in coda | non aperto |
 
 

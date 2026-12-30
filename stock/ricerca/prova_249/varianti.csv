@@ -1,0 +1,4 @@
+ora_utc,prova,versione,parametri,giorni,rendimento,discesa,sharpe,esito,note
+2026-12-30 20:29:00,249,V1,"lungo i bassi, corto gli alti, solo a credito in peggioramento",0,,,,non eseguita,prova fermata: dato in media per 325.5 società su 1000 (minimo 500)
+2026-12-30 20:29:00,249,V2,"corto gli alti, lungo IWM, solo a credito in peggioramento",0,,,,non eseguita,prova fermata: dato in media per 325.5 società su 1000 (minimo 500)
+2026-12-30 20:29:00,249,V3,"V1 sempre accesa",0,,,,non eseguita,prova fermata: dato in media per 325.5 società su 1000 (minimo 500)
