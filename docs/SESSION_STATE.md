@@ -3,6 +3,10 @@
 Aggiornato a ogni tappa dalla sessione principale (regole dei token in `CLAUDE.md`). Corto: il resto sta nel diario
 (`docs/andremo_live.md`) e nei piani.
 
+## 30 dicembre 2026, 11:30 UTC: le strategie del paper tutte insieme
+* **Progetto in corso (richiesta del proprietario)**: il regista, strategy-combiner (`research/insieme/INDEX.md`): usare insieme tutte le strategie del paper per guadagnare di più sullo stesso conto. Prima prova: 323. Regole scritte prima, scelta sul 2021-2024, revisione, 2025-2026 una volta sola, poi un conto «insieme» nel paper accanto alle altre.
+* Cercare e provare idee non si chiede mai, in nessuna area. Ordini sotto il prezzo: tolti dal paper e dalla dashboard.
+
 ## 29 dicembre 2026, 07:25 UTC: la regola di pietra, e due strategie da togliere
 * **Fatto la sera**: i due conti con gli ordini sotto il prezzo tolti dal paper con il sì del proprietario (P70). Gli piace l'idea: lo scout cerca altre strategie con ordini in attesa (idee dalla 343, `research/scout/idee_2026-12-29_ordini_in_attesa.md`). **Prove 311 e 312: no tutte e due.** **Prova 313 no; prova 314 passa il 2021-2024 e la revisione ma non il 2025-2026: no** (30 dicembre). **Prova 315 (funding estremo) no**; l'idea 347 non si calcola (casi troppo pochi); resta la 349. **Prove 316 e 318 no** (tendenza pesata per il volume, da sola e accanto a F5 e G1); **317 no** (salienza); **319 no** (massimo di sempre, da sola e come compagna); **320 no** (compratori turchi); **321 no** da sola (rottura in giornata su Bitcoin ed Ether), neanche come compagna (**322 no**); in coda 354, 355 e 358.
 * **Decisioni di oggi**: un conto solo per strategia in dashboard con lo storico di sempre; ogni strategia nuova è indipendente e l'ordine non si salta (2021-2024 → 2025-2026 → paper); l'esame non conta più le altre prove. Testi in `CLAUDE.md`, `research/VAULT.md`, `ASTICELLA.md` sezione 8.

@@ -192,9 +192,8 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
           <span className="cr-chiave" style={{ background: def.colore }} aria-hidden="true" />
           <h2>{def.nome}</h2>
           <Info etichetta={`che cos'è ${def.nome}`}>{def.descrizione}</Info>
-          <span className={`cr-etichetta ${def.finto ? 'paper' : def.tipo}`}>{def.tolta ? 'tolta' : def.finto ? 'simulato, prezzi veri' : ETICHETTA[def.tipo]}</span>
+          <span className={`cr-etichetta ${def.finto ? 'paper' : def.tipo}`}>{def.finto ? 'simulato, prezzi veri' : ETICHETTA[def.tipo]}</span>
         </div>
-        {def.tolta && <p className="cr-sotto">Tolta dal paper il {giornoBreve(def.tolta.il)}: {def.tolta.perche}. Non gira più; i numeri qui sotto sono gli ultimi.</p>}
         {!d.arrivato ? <p className="cr-sotto">Lettura…</p> : inAttesa ? (
           <p className="cr-sotto">{testoInAttesa(def, inAttesa)}</p>
         ) : !s || s.equity == null ? (
@@ -224,7 +223,7 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
             ) : (
               <Riquadro nome="Comprate · vendute" valore={`${s.long ?? 0} · ${s.short ?? 0}`} />
             )}
-            {def.rete && !def.tolta && <Riquadro nome="Ordini in attesa" valore={s.ordini_in_attesa ?? 0}
+            {def.rete && <Riquadro nome="Ordini in attesa" valore={s.ordini_in_attesa ?? 0}
               info="Ordini d'acquisto già pronti molto sotto il prezzo, rifatti ogni ora. Diventano acquisti solo se la moneta crolla fino a lì." />}
             {def.rete && <Riquadro nome="Operazioni chiuse" valore={s.operazioni_chiuse ?? 0} />}
           </div>

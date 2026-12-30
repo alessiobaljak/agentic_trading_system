@@ -5,10 +5,19 @@ Gira come hook di Stop: prima che una risposta parta, legge l'ultimo testo dell'
 scritto in inglese, blocca e chiede di riscriverlo in italiano. Il conto e' semplice: parole-spia inglesi contro parole-spia
 italiane. Se la chiusura e' gia' stata bloccata una volta (stop_hook_active) non blocca di nuovo, per non girare in tondo.
 Qualunque errore: esce zitto senza bloccare.
+Dal 30 dicembre 2026 lo stesso controllo ferma anche chi chiede il permesso di cercare o provare idee (`controllo_domande.py`).
 """
 import json
 import re
 import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+try:
+    from controllo_domande import chiede_permesso  # noqa: E402
+except Exception:  # noqa: BLE001 - senza quel file resta il controllo della lingua
+    def chiede_permesso(testo: str) -> str:
+        return ""
 
 INGLESI = {"the", "and", "with", "that", "this", "is", "are", "was", "were", "for", "not", "of", "to", "it", "you", "we",
            "i'm", "i'll", "i've", "it's", "here", "there", "from", "have", "has", "been", "will", "would", "should", "test",
@@ -68,6 +77,13 @@ def main() -> int:
                               "reason": f"L'ultima risposta sembra in inglese ({en} parole inglesi contro {it} italiane). Il "
                                         "proprietario vuole SOLO l'italiano: riscrivi per intero lo stesso messaggio in italiano "
                                         "semplice, senza sigle, e manda quello."}))
+            return 0
+        frase = chiede_permesso(testo)
+        if frase:
+            print(json.dumps({"decision": "block",
+                              "reason": f"La risposta chiede al proprietario il permesso di cercare o provare idee: «{frase[:200]}». Non si chiede (30 "
+                                        "dicembre 2026, REGOLE_COMUNI.md, sezione 1: «deve farlo sempre»). Fai partire adesso la ricerca o la prova con il "
+                                        "flusso di sempre, poi riscrivi il messaggio senza quella domanda, dicendo cosa hai avviato."}))
     except Exception:  # noqa: BLE001
         pass
     return 0
