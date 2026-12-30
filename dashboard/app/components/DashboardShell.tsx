@@ -19,8 +19,8 @@ import { AREE, type Area } from './aree';
  *
  * Gli indirizzi sono `#<area>/<pagina>/<resto…>` (#crypto/strategie, #crypto/dettagli/g1demo, #crypto/archivio/gate,
  * #azioni/strategie). I vecchi segnalibri (#strategie, #dettagli, #dettagli-paper_g1, #archivio-gate, #gate, #controllo, #report,
- * #azioni…) aprono la pagina giusta e l'indirizzo si riscrive. Il tema chiaro resta quello di sempre (21 set 2026); lo scuro si accende
- * dal pulsante in alto e si ricorda su questo dispositivo.
+ * #azioni…) aprono la pagina giusta e l'indirizzo si riscrive. Dal 30 dicembre 2026 si apre scura, come una sala di controllo (il proprietario:
+ * «qualcosa di più professionale tipo Jarvis»); il tema chiaro resta, si sceglie dal pulsante in alto e si ricorda su questo dispositivo.
  */
 
 /** I vecchi hash del vecchio sistema → la sezione dell'archivio. */
@@ -66,7 +66,7 @@ function leggi(hash: string): { area: Area; pagina: string; resto: string[]; ris
 }
 
 function useTema(): [string, () => void] {
-  const [tema, setTema] = useState('chiaro');
+  const [tema, setTema] = useState('scuro');
   useEffect(() => {
     setTema(document.documentElement.dataset.theme === 'dark' ? 'scuro' : 'chiaro');
   }, []);
@@ -76,7 +76,7 @@ function useTema(): [string, () => void] {
     if (nuovo === 'scuro') document.documentElement.dataset.theme = 'dark';
     else delete document.documentElement.dataset.theme;
     try {
-      localStorage.setItem('tema', nuovo);
+      localStorage.setItem('tema2', nuovo);
     } catch {
       /* senza memoria del browser il tema vale solo per questa visita */
     }
@@ -91,6 +91,19 @@ function IconaMenu({ aperto }: { aperto: boolean }) {
       {aperto ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
     </svg>
   );
+}
+
+/** L'ora di Ginevra al secondo, con quella UTC accanto (il bot decide alla mezzanotte UTC). */
+function Orologio() {
+  const [t, setT] = useState<number | null>(null);
+  useEffect(() => {
+    setT(Date.now());
+    const x = setInterval(() => setT(Date.now()), 1000);
+    return () => clearInterval(x);
+  }, []);
+  if (t == null) return <span className="cr-ora" />;
+  const f = (timeZone: string, second?: '2-digit') => new Intl.DateTimeFormat('it-IT', { timeZone, hour: '2-digit', minute: '2-digit', second }).format(t);
+  return <span className="cr-ora"><b>{f('Europe/Rome', '2-digit')}</b> <span>{f('UTC')} UTC</span></span>;
 }
 
 export default function DashboardShell() {
@@ -177,9 +190,10 @@ export default function DashboardShell() {
       <header className="cr-testa">
         <div className="cr-marchio">
           <span className="cr-logo" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round"
-              strokeLinejoin="round">
-              <path d="M3 15c3 0 3-6 6-6s3 6 6 6 3-4 6-4" />
+            <svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="currentColor">
+              <circle cx="17" cy="17" r="15.5" strokeWidth="1" strokeDasharray="2 3.1" />
+              <path d="M17 5a12 12 0 0 1 10.4 6M27.5 23A12 12 0 0 1 17 29M6.6 23A12 12 0 0 1 6.6 11" strokeWidth="2" />
+              <circle cx="17" cy="17" r="4.5" fill="currentColor" stroke="none" />
             </svg>
           </span>
           <div>
@@ -202,6 +216,8 @@ export default function DashboardShell() {
             </button>
           ))}
         </nav>
+
+        <Orologio />
 
         <div className="cr-utente">
           <button className="btn btn-ghost" onClick={cambiaTema} aria-label="cambia tema chiaro o scuro">

@@ -45,9 +45,18 @@ La dashboard si chiama **Plancia** («crypto e azioni · niente soldi veri»), p
 operazione aperta al prezzo di adesso, conto del giorno, ultima decisione), Operazioni, Decisioni e Resoconti. Non legge Firebase: legge
 i file che la macchina salva nel repository una volta l'ora (ogni 10 minuti dal 27 novembre al 6 dicembre 2026: ogni commit
 fa partire Vercel, erano troppi) (`trader_ai/avanti/`, da raw.githubusercontent.com) e il prezzo di BTC da
-Binance. `vercel.json` fa saltare la costruzione del sito ai commit che non toccano `dashboard/` (i salvataggi dei dati).
+Binance. `vercel.json` fa saltare la costruzione del sito quando `dashboard/` è uguale all'ultima pubblicazione riuscita (`strumenti/da_pubblicare.sh`).
 
-**Tema e mattoni comuni.** Il tema resta chiaro; lo scuro si accende dal pulsante in alto e si ricorda sul dispositivo. I mattoni
+**Agenti** (`app/components/agenti/`, dal 30 dicembre 2026, uguale per crypto e azioni: `#crypto/agenti`, `#azioni/agenti`): la mappa di chi lavora e di come si
+passano il lavoro, il ripasso delle ultime 24 ore, la strada di ogni prova, le consegne, i prossimi giri. Si ricostruisce dai titoli dei commit
+(`app/lib/agenti.ts`): lo storico è `app/data/agenti.json` (`python3 dashboard/strumenti/agenti_dati.py`), i più nuovi la pagina li legge da sola su GitHub ogni due
+minuti. Un titolo che dice chi ha fatto cosa («prova 333: punti chiusi prima del calcolo», «prova 333: no (…)») tiene viva la pagina.
+
+**Il quadro** (`app/components/quadro/`): in cima alle Strategie, il riassunto a parole (con «Ascolta»), la ruota di oggi e la classifica. Per le azioni si aggiunge da
+`app/components/aggiunte.tsx`, senza toccare `stock/`.
+
+**Tema e mattoni comuni.** Dal 30 dicembre 2026 si apre scura («tipo Jarvis»); il tema chiaro si sceglie dal pulsante in alto e si ricorda sul dispositivo. Il
+carattere è Saira, nel repository (`app/fonts/`). I mattoni
 comuni (scheda, curve a 100, riga di stato, pesi) stanno in `app/components/comuni/`, i conti in `app/lib/conti.ts`.
 
 ## Hard limits
