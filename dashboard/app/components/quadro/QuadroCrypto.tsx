@@ -1,7 +1,6 @@
 'use client';
 
 import { useMemo } from 'react';
-import { discesaMassima } from '../../lib/dettagli';
 import { STRATEGIE, capitaleNonAncoraPartito, metriche, serieConOggi, type DatiRamo, type DatiStrategie } from '../../lib/strategie';
 import Quadro, { type VoceQuadro } from './Quadro';
 import Voce from './Voce';
@@ -18,15 +17,15 @@ export default function QuadroCrypto({ dati, adesso }: { dati: DatiStrategie; ad
     return [{
       chiave: def.ramo, nome: def.nome, breve: def.breve, colore: def.colore, tipo: def.finto ? 'paper' : def.tipo, unita: def.unita,
       link: def.tipo === 'vero' ? null : `#crypto/dettagli/${def.pagina}`, valore: spento ? null : m.valore, oggi: spento ? null : m.oggi, sette: spento ? null : m.sette,
-      inizio: spento ? null : m.dallInizio, discesa: spento ? null : discesaMassima(def, d), serie: spento ? {} : serieConOggi(d),
+      inizio: spento ? null : m.dallInizio, ultima: spento || !m.giorniTot ? { numero: null, testo: '—' } : { numero: m.giorniSu / m.giorniTot, testo: `${m.giorniSu} su ${m.giorniTot}` }, serie: spento ? {} : serieConOggi(d),
     }];
   }), [dati.rami, adesso]);
   const eta = dati.battito != null ? Math.max(0, adesso - dati.battito) : null;
   return (
     <>
       <Voce area="crypto" voci={voci} vivo={dati.battitoArrivato ? eta != null && eta < 900 : null} />
-      <Quadro voci={voci} nomeOggi="Oggi" quando="oggi" eta={eta}
-        nota="Una strategia più giovane di sette giorni mostra quelli che ha. Tocca il nome di una colonna per ordinare, una riga per i dettagli." />
+      <Quadro voci={voci} nomeOggi="Oggi" nomeUltima="Giorni buoni" quando="oggi" eta={eta}
+        nota="«Oggi» è il giorno UTC in corso, «giorni buoni» quelli chiusi in guadagno. Una strategia più giovane di sette giorni mostra quelli che ha. Tocca il nome di una colonna per ordinare, una riga per i dettagli." />
     </>
   );
 }

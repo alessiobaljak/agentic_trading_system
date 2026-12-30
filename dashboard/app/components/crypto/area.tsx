@@ -2,18 +2,17 @@
 
 import type { Area, PropsPagina } from '../aree';
 import Archivio, { SEZIONI_ARCHIVIO, type SezioneArchivio } from '../Archivio';
-import Dettagli, { SCELTE } from '../dettagli/Dettagli';
+import Dettagli from '../dettagli/Dettagli';
 import RigaStato from '../strategie/RigaStato';
 import Strategie from '../strategie/Strategie';
 
 /**
- * L'area Crypto della plancia: la schermata principale Strategie, poi Dettagli (una strategia alla volta, #crypto/dettagli/<g1demo,
- * g1, g1neutra, g11, f5, eventi>) e l'Archivio del vecchio sistema (#crypto/archivio/<controllo, report, operativita, gate, learning,
+ * L'area Crypto della plancia: la schermata principale Strategie, poi Dettagli (tutte a confronto e una strategia alla volta,
+ * #crypto/dettagli/<confronto, g1demo, g1, g1neutra, g11, f5, eventi, …>) e l'Archivio del vecchio sistema (#crypto/archivio/<controllo, report, operativita, gate, learning,
  * impostazioni>). In cima a ogni pagina il bot vivo e gli allarmi del demo.
  */
 function PaginaDettagli({ resto, vai }: PropsPagina) {
-  const def = SCELTE.find((s) => s.pagina === resto[0]) ?? SCELTE[0];
-  return <Dettagli ramo={def.ramo} onRamo={(r) => vai([SCELTE.find((s) => s.ramo === r)?.pagina ?? ''], { sostituisci: true })} />;
+  return <Dettagli pagina={resto[0]} onPagina={(p) => vai([p])} />;
 }
 
 function PaginaArchivio({ resto, vai }: PropsPagina) {

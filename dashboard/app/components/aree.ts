@@ -25,6 +25,8 @@ export interface Pagina {
   nome: string;
   /** un'icona piccola per il menu (svg 24×24 con stroke currentColor), facoltativa */
   icona?: ReactNode;
+  /** facoltativo: un numero accanto al nome nel menu (le domande in attesa) */
+  Conto?: ComponentType;
   Contenuto: ComponentType<PropsPagina>;
 }
 

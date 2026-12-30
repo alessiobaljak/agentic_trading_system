@@ -240,6 +240,20 @@ export function creaDati(scenario: string | null): Albero {
       posizioni: pesi(22, 21),
       ribilanciamenti: ribGiornalieri([8, 1]),
     },
+    // il secondo conto demo (F5 con la tendenza e il tetto al 50%), partito nove giorni fa
+    demo_binance_2: (() => {
+      const v = serie(8, 1_000, (j) => 0.7 * rG1[j] + 0.001 + 0.006 * normale());
+      const e = ultimo(v);
+      const massimo = Math.max(1_000, ...Object.values(v));
+      return {
+        stato: { stato: 'acceso', equity: e, saldo: e - 6.2, capitale_iniziale: 1_000, rendimento: e / 1_000 - 1, long: 8, short: 5, limite_eseguiti: 9, limite_totali: 13, ordini_in_attesa: 0,
+          aggiornato: adesso - 14 * 60, massimo, dal_massimo: e / massimo - 1, stop_a: Math.round(Math.max(650, 0.65 * massimo) * 100) / 100, conto_ridotto: 1_000, capitale_in_attesa: null },
+        giorni: v, diario: Object.fromEntries(Object.entries(v).map(([k, x]) => [k, { equity: x, long: 8, short: 5, entrate: { funding_incassato: 0.9, commissioni_pagate: 0.2, righe: 13, altre_valute: 0 } }])),
+        ribilanciamenti: { [g(2)]: { ordini: 13, equity: 1_009, entrate: 9, uscite: 7, rifiutati: [], piazzati: (oggi0 - 2 * 86400_000) / 1000 + 330, monete_mancanti_sul_demo: ['TERZAUSDT'],
+          limite: { ordini: 13, eseguiti_a_limite: 9, a_mercato: 4 } } },
+        allarme: null, allarmi: null, fermo: null, errore: null, confronto: { ora: adesso - 14 * 60, differenze: [], scarto_totale: 0.01, monete: 13 },
+      };
+    })(),
     // le strategie nate dal 20 dicembre 2026 (con la tendenza e con il tetto)
     ...Object.fromEntries((['g1t', 'g1tm', 'f5t', 'f5tc', 'f5tb', 'f5tl'] as const).map((n, i) => {
       const v = serie(9 - (i % 3), 10_000, (j) => 0.7 * rG1[j] + 0.001 * (i - 2) + 0.005 * normale());

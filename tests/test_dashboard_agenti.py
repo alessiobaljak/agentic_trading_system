@@ -12,18 +12,35 @@ DASH = Path(__file__).resolve().parents[1] / "dashboard"
 APP = DASH / "app"
 
 
-def test_la_pagina_agenti_e_il_quadro_ci_sono_nelle_due_aree():
-    aree = (APP / "components" / "aree.ts").read_text(encoding="utf-8")
-    assert "conAggiunteCrypto(AREA_CRYPTO), conAggiunteAzioni(AREA_AZIONI)" in aree
-    aggiunte = (APP / "components" / "aggiunte.tsx").read_text(encoding="utf-8")
-    assert "id: 'agenti'" in aggiunte and "conAgenti(area, AgentiAzioni, QuadroAzioni)" in aggiunte and "conAgenti(area, AgentiCrypto)" in aggiunte
-    assert "<QuadroCrypto" in (APP / "components" / "strategie" / "Strategie.tsx").read_text(encoding="utf-8")
+C = APP / "components"
+leggi = lambda f: (C / f).read_text(encoding="utf-8")
 
 
-def test_i_dettagli_di_prima_ci_sono_ancora():
-    pagina = (APP / "components" / "strategie" / "Strategie.tsx").read_text(encoding="utf-8")
-    for pezzo in ("<ProvaPulsanti", "<SchedaStrategia", "<CurveA100", "<ConfrontoBreve"):
-        assert pezzo in pagina
+def test_le_due_aree_hanno_le_stesse_pagine_nuove():
+    assert "conAggiunteCrypto(AREA_CRYPTO), conAggiunteAzioni(AREA_AZIONI)" in leggi("aree.ts")
+    aggiunte = leggi("aggiunte.tsx")
+    assert "id: 'agenti'" in aggiunte and "conAgenti(area, AgentiCrypto)" in aggiunte and "conAgenti(area, AgentiAzioni, {" in aggiunte
+    assert "<StrategieAzioni />" in aggiunte and "<DettagliAzioni " in aggiunte
+    for f in ("strategie/Strategie.tsx", "strategie/StrategieAzioni.tsx"):
+        assert "<Quadro" in leggi(f)
+    for f in ("dettagli/Dettagli.tsx", "dettagli/DettagliAzioni.tsx"):
+        for pezzo in ("<Cornice", "<Ritratto", "<Andamento", "<Pesi", "<MesePerMese", "<CurveA100"):
+            assert pezzo in leggi(f), (f, pezzo)
+
+
+def test_ogni_sezione_dice_cose_sue():
+    """Il proprietario, 30 dicembre 2026: «ogni sezione abbia la propria dignità senza ripetizione di informazioni». Strategie: i numeri di tutte e i comandi dei
+    conti; Dettagli: il confronto e una strategia alla volta. Niente di quello che c'era si perde: ogni pezzo sta in un posto solo."""
+    strategie, dettagli = leggi("strategie/Strategie.tsx"), leggi("dettagli/Dettagli.tsx")
+    for solo_qui in ("<ProvaPulsanti", "<SchedaStrategia", "<QuadroCrypto"):
+        assert solo_qui in strategie and solo_qui not in dettagli
+    for solo_li in ("<CurveA100", "<Paper6", "<ConfrontoGiorni", "<Ribilancio", "<ContoDemo", "<Eventi"):
+        assert solo_li in dettagli and solo_li not in strategie
+    assert "<ConfrontoBreve" not in strategie + dettagli        # G1 demo contro G1 paper: tolto dalla prima pagina, resta giorno per giorno nei Dettagli di G1 demo
+    for f in ("strategie/StrategieAzioni.tsx",):
+        assert "<CurveA100" not in leggi(f)
+    for pezzo in ("<ContoSecondoDemo", "<StrategieDentro", "<PassatoInNumeri", "<NottiDemo", "<UltimoCambio"):
+        assert pezzo in leggi("dettagli/DettagliAzioni.tsx")
 
 
 def test_lo_storico_ha_la_forma_giusta():
@@ -45,6 +62,8 @@ CASI = [
     ("Azioni: prova 232 (stesso giorno della settimana) non passa il 2017-2024", ["ricercatore calcolo 232 no"]),
     ("Azioni: regole delle sei prove dai video di Irimi Labs (237-242), prima del calcolo", ["scout regole 237,238,239,240,241,242 -"]),
     ("prova 314: revisione PASS tecnico; criterio del periodo chiuso scritto prima di aprire", ["revisore revisione 314 passa"]),
+    ("prova 338 (miglioratore): regole scritte prima (F5 con la tendenza senza vendere le monete che salgono)", ["miglioratore regole 338 -"]),
+    ("prova 338 (miglioratore): no (F5 con la tendenza senza vendere le monete che salgono)", ["miglioratore calcolo 338 no"]),
     ("diario: giro delle 16:17", []),
 ]
 
@@ -85,3 +104,22 @@ def test_vercel_costruisce_quando_c_e_qualcosa_da_pubblicare(tmp_path):
     assert chiedi(sha[1]) == 1          # l'ultima pubblicazione è prima del cambio della dashboard: si costruisce
     assert chiedi(sha[2]) == 0          # il cambio è già online: si salta
     assert chiedi("") == 0 and chiedi("0" * 40) == 0     # senza sapere qual è, la regola di prima: questo commit non tocca la dashboard
+
+
+def test_le_domande_per_il_proprietario_sono_leggibili():
+    """Il proprietario, 30 dicembre 2026: «se hai delle domande per me mettile da qualche parte nella Dashboard». Un file per area in `domande/`: corte, con il
+    consiglio, cosa succede se non risponde e risposte pronte; niente segreti né indirizzi email (il repository è pubblico)."""
+    radice = DASH.parent
+    assert "id: 'domande'" in leggi("aggiunte.tsx") and "<AvvisoDomande" in leggi("DashboardShell.tsx")
+    for area in ("crypto", "azioni"):
+        testo = (radice / "domande" / f"{area}.json").read_text(encoding="utf-8")
+        d = json.loads(testo)
+        assert "@" not in testo and not re.search(r"[A-Za-z0-9]{28,}", testo)
+        assert len(d["domande"]) <= 8 and len(d["risposte"]) <= 10 and len({x["id"] for x in d["domande"]}) == len(d["domande"])
+        for x in d["domande"]:
+            assert set(x) >= {"id", "titolo", "testo", "consiglio", "seNo", "opzioni", "del"} and x["titolo"].endswith("?") and len(x["testo"]) < 420
+            assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", x["del"]) and 1 <= len(x["opzioni"]) <= 4
+        for x in d["daFare"]:
+            assert set(x) >= {"titolo", "dove", "tempo", "sblocca"}
+        for x in d["risposte"]:
+            assert set(x) >= {"titolo", "risposta", "del", "fatto"}

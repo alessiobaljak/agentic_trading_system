@@ -1,0 +1,78 @@
+{
+ "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. Prima versione presa da stock/da_fare_proprietario.md il 30 dicembre 2026; da qui la tiene la sessione delle azioni.",
+ "aggiornato": "2026-12-30T21:10:00Z",
+ "domande": [
+  {
+   "id": "conto-insieme",
+   "titolo": "Apro il 2025-2026 per il conto che unisce le strategie?",
+   "del": "2026-12-30",
+   "testo": "Il conto che fa lavorare insieme le strategie delle azioni ha passato 7 regole su 8 sul 2016-2024. Se anche il 2025-2026 va bene, entra nel paper.",
+   "consiglio": "Sì, aspettandosi circa il 18% l'anno e non il 20,8% del calcolo.",
+   "seNo": "Il conto insieme resta fuori dal paper.",
+   "opzioni": [
+    "Sì, apri il 2025-2026 per il conto insieme delle azioni",
+    "No, il conto insieme delle azioni resta fuori"
+   ]
+  },
+  {
+   "id": "regole-capitale",
+   "titolo": "Approvi le sei regole sul capitale delle azioni?",
+   "del": "2026-12-28",
+   "testo": "Dicono quando si cambia strategia e quando no, così non te lo chiediamo ogni volta.",
+   "punti": [
+    "L'obiettivo è battere la borsa senza scendere di più, nei due periodi.",
+    "Sul demo solo codice rivisto e strategie non bocciate.",
+    "Parti uguali e fisse.",
+    "Si cambia solo per una bocciatura, un'esecuzione sbagliata, il controllo ogni tre mesi o una discesa di 10 punti oltre la peggiore.",
+    "Una parte propria a chi sta in contanti solo se il gruppo rende di più.",
+    "La notte fra azioni a zero finché non è provata, poi al massimo un quarto."
+   ],
+   "consiglio": "Sì a tutte e sei.",
+   "seNo": "A ogni cambio te lo chiediamo.",
+   "opzioni": [
+    "Approvo le sei regole sul capitale delle azioni",
+    "Delle sei regole sul capitale delle azioni cambierei il punto "
+   ]
+  },
+  {
+   "id": "notte-demo",
+   "titolo": "Accendo la notte fra azioni sul secondo demo?",
+   "del": "2026-12-25",
+   "testo": "Sul conto demo le aste non esistono e ogni ordine della mattina costa fra 0,11 e 0,36% a titolo, più di quanto guadagna una notte (0,14%). Perderebbe almeno il 10-20% l'anno per colpa del demo, non della strategia.",
+   "consiglio": "No.",
+   "seNo": "Resta solo nel paper, dove si misura bene.",
+   "opzioni": [
+    "No, la notte fra azioni resta solo nel paper",
+    "Sì, accendi la notte fra azioni sul secondo demo"
+   ]
+  }
+ ],
+ "daFareTitolo": "Piccole cose che puoi fare solo tu",
+ "daFare": [
+  {
+   "titolo": "Controllare su Alpaca la vendita delle 42 quote di SPY del 18 dicembre",
+   "dove": "app di Alpaca, primo demo",
+   "tempo": "2 minuti",
+   "sblocca": "sapere se la regola sul VIX ha eseguito"
+  },
+  {
+   "titolo": "Esportare le dichiarazioni del Senato",
+   "dove": "efdsearch.senate.gov",
+   "tempo": "10 minuti",
+   "sblocca": "la prova sul Congresso anche con il Senato"
+  },
+  {
+   "titolo": "Copiare sulla macchina la lista dei comandi permessi per le azioni",
+   "dove": "macchina, con la sessione crypto",
+   "tempo": "5 minuti",
+   "sblocca": "la sessione delle azioni legge da sola lo stato del suo servizio"
+  },
+  {
+   "titolo": "Dire alla sessione crypto di aggiornare le regole scritte delle azioni",
+   "dove": "chat crypto",
+   "tempo": "1 minuto",
+   "sblocca": "le regole scritte tornano uguali a quelle che hai deciso"
+  }
+ ],
+ "risposte": []
+}

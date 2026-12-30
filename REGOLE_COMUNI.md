@@ -82,6 +82,8 @@ cancellare `/tmp/pip-*` a mano dopo aver preso questa versione. Controllo: `test
 5. **Il giudizio** lo dà backtest-auditor (passa, non passa, non si sa); chi scrive una strategia non la giudica, chi la giudica non la
    modifica. Poi paper; **poi le strategie del paper insieme** (sezione 4b); demo con l'ok del proprietario, confronto settimanale, scelta del
    capitale, soldi veri con l'ok del proprietario.
+* **Chi passa si apre da solo** (il proprietario, 30 dicembre 2026: «se una strategia passa 2021-2024 apri in auto, non chiudere»): passato l'esame sul periodo di sviluppo e avuto il PASS del revisore, il periodo chiuso si apre nello stesso giro, senza chiedere. I controlli in più informano e non bloccano. Se manca poco (uno o due criteri), la domanda va
+  in dashboard con un consiglio e l'idea resta aperta finché non risponde. L'ordine non si salta mai: sviluppo, periodo chiuso, paper.
 
 ## 4b. Il passo in più: le strategie del paper tutte insieme (30 dicembre 2026)
 Il proprietario: «serve creare un altro agente separato sia per crypto che per stock che lavori cercando di usare le strategie in paper tutte insieme per provare a massimizzare i risultati, come se fosse un altro step del nostro flusso».
@@ -144,6 +146,8 @@ o `research/`, che sono la memoria delle crypto (13 dicembre 2026; la sezione «
   importante o un problema.
 * **Proporre per primi**: quando serve, chiudere con la cosa che vale di più adesso. Quello che serve dal proprietario sta in una lista sola
   dell'area, corta, con cosa sblocca ogni passo.
+* **Le domande stanno anche in dashboard** (il proprietario, 30 dicembre 2026: «se hai delle domande per me mettile da qualche parte nella Dashboard, altrimenti con tutte queste conversazioni rischio di perderle»): ogni domanda che aspetta una sua risposta si scrive subito in `domande/<area>.json` (`domande/README.md`: corta, con
+  il consiglio, cosa succede se non risponde, le risposte pronte), oltre che in chat; quando risponde si sposta fra le risposte con quello che è stato fatto. Le cose che si possono decidere da soli non sono domande.
 
 ## 9b. Avviare la sessione di un'area (nuova o rifatta)
 1. Registrarsi: `python3 .claude/hooks/aree.py registra <area>`, poi salvare `AREE.json` (senza, la sessione scrive solo nei file in comune).
@@ -182,3 +186,4 @@ Solo il proprietario, in modo esplicito. Il cambio lo scrive la sessione custode
   il suo numero; la checklist resta intera (il proprietario: «non è che ha l'obbligo di smontare tutto», «sì fai i tre cambi al revisore»).
 * **30 dicembre 2026**: (1) cercare e provare idee nuove non si chiede mai, si fa sempre, in ogni area («fare in modo che la sessione stock smetta di continuare a chiedere conferma di cercare nuove idee, deve farlo sempre»), con un
   controllo nel codice; (2) un passo in più nel flusso, le strategie del paper tutte insieme, con un agente nuovo, strategy-combiner, uno per area (sezione 4b).
+* **30 dicembre 2026, sera**: due cambi. «Se una strategia passa 2021-2024 apri in auto, non chiudere» (sezione 4) e «se hai delle domande per me mettile da qualche parte nella Dashboard» (sezione 9, cartella `domande/`).

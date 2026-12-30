@@ -150,6 +150,9 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
 * **30 dicembre**: «fai in modo che la sessione stock smetta di continuare a chiedere conferma di cercare nuove idee, deve farlo sempre»: cercare e provare idee **non si chiede mai**, in ogni area (`REGOLE_COMUNI.md` sezione 1, controllo in
   `.claude/hooks/controllo_domande.py`). Lo stesso giorno: «creare un altro agente separato sia per crypto che per stock che lavori cercando di usare le strategie in paper tutte insieme per provare a massimizzare i risultati, come se fosse un altro step del
   nostro flusso»: nasce **strategy-combiner** (il regista), un passo fra il paper e la scelta del capitale (`REGOLE_COMUNI.md` sezione 4b, `research/insieme/`). Gli ordini sotto il prezzo restano fuori dal paper (tolti il 29).
+  La sera, dopo la dashboard nuova: «ogni sezione abbia la propria dignità senza ripetizione di informazioni» (Strategie: come vanno tutte; Dettagli: il confronto e una alla volta; Agenti; Domande per te; Archivio); «vedo che c'è allocatore e miglioratore fermi»: **strategy-improver lavora ogni giorno** nel giro
+  delle 08:17, un passo vero alla volta; l'allocatore resta il lunedì. «Se una strategia passa 2021-2024 **apri in auto, non chiudere**»: dopo l'esame e il PASS del revisore il 2025-2026 si apre senza chiedere, i controlli in più informano e non bloccano (`research/VAULT.md` regola 4). «Se hai delle domande per me
+  **mettile nella Dashboard**»: ogni domanda in attesa va anche in `domande/crypto.json` (`domande/README.md`).
 
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e

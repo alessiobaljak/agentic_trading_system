@@ -1,9 +1,9 @@
 'use client';
 
 import { useMemo } from 'react';
-import { useAdesso } from '../../lib/conti';
-import { discesaMassima } from '../../lib/dettagli';
+import { punti, useAdesso } from '../../lib/conti';
 import { serieConOggi } from '../../lib/strategie';
+import { borsaStessiGiorni } from '../dettagli/DettagliAzioni';
 import { STRATEGIE_AZIONI, useStrategieAzioni } from '../stock/elenco';
 import Quadro, { type VoceQuadro } from './Quadro';
 import Voce from './Voce';
@@ -16,19 +16,21 @@ export default function QuadroAzioni() {
     const d = tutte.di[def.ramo];
     if (!d?.dr.stato) return [];
     const m = d.metriche;
+    const borsa = borsaStessiGiorni(def, tutte);
+    const contro = borsa != null && m.dallInizio != null ? m.dallInizio - borsa : null;
     return [{
       chiave: def.ramo, nome: def.nome, breve: def.breve, colore: def.colore, tipo: def.tipo, unita: def.unita, link: `#azioni/dettagli/${def.pagina}`,
-      valore: m.valore, oggi: m.oggi, sette: m.sette, inizio: m.dallInizio, discesa: discesaMassima(def, d.dr), serie: serieConOggi(d.dr),
+      valore: m.valore, oggi: m.oggi, sette: m.sette, inizio: m.dallInizio, ultima: { numero: contro, testo: contro == null ? '—' : punti(contro), segno: true }, serie: serieConOggi(d.dr),
     }];
-  }), [tutte.di]);
+  }), [tutte]);
   const battito = tutte.azioni?.battito ?? null;
   const eta = battito != null ? Math.max(0, adesso - battito) : null;
   const soglia = tutte.azioni?.soglia_battito_s ?? 1800;
   return (
     <>
       <Voce area="azioni" voci={voci} vivo={tutte.azioni ? eta != null && eta < soglia : null} />
-      <Quadro voci={voci} nomeOggi="Ultimo giorno" quando="nell'ultimo giorno" eta={eta} soglia={soglia}
-        nota="L'ultimo giorno di borsa di ognuna: il primo demo si aggiorna a borsa aperta, le altre dopo la chiusura. Tocca il nome di una colonna per ordinare, una riga per i dettagli." />
+      <Quadro voci={voci} nomeOggi="Ultimo giorno" nomeUltima="Contro la borsa" quando="nell'ultimo giorno" eta={eta} soglia={soglia}
+        nota="L'ultimo giorno di borsa di ognuna: il primo demo si aggiorna a borsa aperta, le altre dopo la chiusura. «Contro la borsa»: i punti in più o in meno dello SPY negli stessi giorni. Tocca il nome di una colonna per ordinare, una riga per i dettagli." />
     </>
   );
 }

@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { ref, serverTimestamp, set } from 'firebase/database';
 import { getRtdb } from '../../lib/firebase';
-import { nomeMoneta, oraItaliana, pct, soldi, type Confronto, type Fermo, type StatoRamo } from '../../lib/strategie';
+import { oraItaliana, type Fermo, type StatoRamo } from '../../lib/strategie';
 
 /**
  * Le protezioni del conto demo (il proprietario, 1° novembre 2026), spostate il 10 novembre 2026 dalla scheda del paper alla scheda
@@ -15,16 +15,15 @@ import { nomeMoneta, oraItaliana, pct, soldi, type Confronto, type Fermo, type S
  * stato in cima alla pagina. Il secondo conto demo (20 dicembre 2026) ha gli stessi pulsanti con i suoi comandi:
  * /commands/demo_binance_2_chiudi_tutto e /commands/demo_binance_2_riparti (bot/portafoglio/demo_binance_2.py); ognuno tocca solo il
  * suo conto. Il secondo demo dopo lo stop riparte da solo il lunedì dopo, come il conto vero: da fermo c'è anche «Tieni fermo», che
- * scrive il suo «chiudi tutto» (revisione del 20 dicembre 2026, C428-C430).
+ * scrive il suo «chiudi tutto» (revisione del 20 dicembre 2026, C428-C430). Lo stop è nella scheda sopra i pulsanti, le posizioni vere contro volute in Dettagli.
  */
 const NOME_CONTO: Record<string, string> = { demo_binance: 'demo', demo_binance_2: 'secondo demo' };
 
-export default function ComandiDemo({ ramo, stato, fermo, confronto, bloccato = false }: {
+export default function ComandiDemo({ ramo, stato, fermo, bloccato = false }: {
   /** il ramo del conto demo: i comandi sono /commands/<ramo>_chiudi_tutto e /commands/<ramo>_riparti */
   ramo: 'demo_binance' | 'demo_binance_2';
   stato: StatoRamo | null;
   fermo: Fermo | null;
-  confronto: Confronto | null;
   /** il secondo demo alla prima accensione con il conto non vuoto (allarme `conto_non_vuoto`): niente ordini, nemmeno «chiudi tutto» */
   bloccato?: boolean;
 }) {
@@ -48,7 +47,6 @@ export default function ComandiDemo({ ramo, stato, fermo, confronto, bloccato = 
       setErrore(e instanceof Error ? e.message : 'Invio non riuscito.');
     }
   };
-  const dif = confronto?.differenze ?? [];
   // il secondo demo: dopo lo stop riparte da solo, ma non sotto il 65% del capitale di partenza né dopo un pulsante premuto da fermo
   // (bot/portafoglio/demo_binance_2.py, _ripartenza_da_sola_dovuta e il controllo del «riparti»)
   const capitale = Number(stato?.capitale_iniziale ?? 0);
@@ -58,19 +56,6 @@ export default function ComandiDemo({ ramo, stato, fermo, confronto, bloccato = 
 
   return (
     <div className="cr-comandi">
-      {stato?.stop_a != null && (
-        <p className="cr-riga">
-          <b>Stop sul conto:</b> si chiude tutto sotto <b>{soldi(stato.stop_a, 'USDT')}</b> (il più alto fra −35% dal massimo e il 65%
-          del capitale di partenza; ora {pct(stato.dal_massimo)} dal massimo).
-        </p>
-      )}
-      {confronto && (
-        <p className="cr-riga">
-          <b>Posizioni vere contro volute</b> ({oraItaliana(confronto.ora)}):{' '}
-          {dif.length === 0 ? 'nessuna moneta con uno scarto oltre il 2% del conto'
-            : <b>{dif.map((x) => `${nomeMoneta(x.simbolo)} ${pct(x.scarto, 1)}`).join(', ')}</b>}.
-        </p>
-      )}
       {fermo ? (
         <div className="cr-fermo">
           <p className="cr-riga" style={{ margin: 0 }}>

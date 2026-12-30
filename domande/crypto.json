@@ -1,0 +1,107 @@
+{
+ "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
+ "aggiornato": "2026-12-30T21:10:00Z",
+ "domande": [
+  {
+   "id": "vercel",
+   "titolo": "Tolgo il blocco che ferma la dashboard?",
+   "del": "2026-12-30",
+   "testo": "Il sito accetta circa 100 pubblicazioni al giorno e noi salviamo più spesso: per questo a volte le novità arrivano con ore di ritardo. Si risolve pubblicando solo quando cambia la dashboard. Io preparo tutto, a te resta un campo da cambiare su Vercel, due minuti.",
+   "consiglio": "Sì: la dashboard si aggiornerebbe sempre subito.",
+   "seNo": "Resta tutto come oggi, con qualche ritardo.",
+   "opzioni": [
+    "Sì, prepara la pubblicazione separata della dashboard",
+    "No, la dashboard va bene così"
+   ]
+  },
+  {
+   "id": "nove-scelte",
+   "titolo": "Le nove scelte per il conto vero vanno bene?",
+   "del": "2026-12-25",
+   "testo": "Sono i casi limite del conto vero, che resta spento finché non lo chiedi. La proposta è già nel codice: se va bene basta un ok.",
+   "punti": [
+    "Un prelievo non chiude niente: lo stop scende della stessa cifra.",
+    "Se spegni e riaccendi a metà settimana, compra subito.",
+    "Se il bot è bloccato nell'ora della decisione, finisce di comprare appena si sblocca.",
+    "Se i movimenti di Binance non si leggono dopo un calo del saldo, si trattano come un prelievo, con un messaggio.",
+    "Se F5 non riesce a decidere, si tengono le posizioni della settimana prima, protette dallo stop.",
+    "Se alla prima accensione il conto non è vuoto, il bot non compra e non tocca quelle posizioni.",
+    "Nessuno stop per singola moneta: proteggono lo stop del 35% sul conto e il pulsante.",
+    "Se Binance rifiuta una chiusura troppo piccola, il bot riprova ogni minuto e avvisa.",
+    "Sopra i 1.000 USDT si cresce un passo alla volta."
+   ],
+   "consiglio": "Ok a tutte.",
+   "seNo": "Il conto vero non parte finché non sono decise. Nessuna fretta.",
+   "opzioni": [
+    "Ok a tutte e nove le scelte del conto vero",
+    "Delle nove scelte del conto vero cambierei il punto "
+   ]
+  },
+  {
+   "id": "strategia-vera",
+   "titolo": "Quale strategia per il conto vero?",
+   "del": "2026-12-25",
+   "quandoVuoi": true,
+   "testo": "Hai detto che preferisci avere più dati prima di scegliere. Il confronto fra paper e demo arriva ogni lunedì.",
+   "consiglio": "F5 con la tendenza e il tetto al 50%: nelle settimane brutte perde circa un terzo in meno di F5.",
+   "seNo": "Si continua a misurare, il conto vero resta spento.",
+   "opzioni": [
+    "Per il conto vero scelgo F5 con la tendenza e il tetto al 50%",
+    "Per il conto vero scelgo F5"
+   ]
+  }
+ ],
+ "daFare": [
+  {
+   "titolo": "Chiave di sola lettura per GitHub",
+   "dove": "console.cloud.google.com, poi le impostazioni di GitHub",
+   "tempo": "15 minuti",
+   "sblocca": "i lavori di GitHub non possono più scrivere sui comandi del bot"
+  },
+  {
+   "titolo": "Avviso se la macchina si spegne",
+   "dove": "healthchecks.io e la macchina",
+   "tempo": "5 minuti",
+   "sblocca": "sai in 10 minuti se nessuno protegge le posizioni"
+  },
+  {
+   "titolo": "Chiave del conto vero senza prelievo, valida solo dalla macchina",
+   "dove": "Binance, gestione delle chiavi",
+   "tempo": "5 minuti",
+   "sblocca": "un furto della chiave non porta via i soldi"
+  },
+  {
+   "titolo": "Conto dei future impostato come nelle prove",
+   "dove": "Binance, impostazioni dei future",
+   "tempo": "5 minuti",
+   "sblocca": "il bot lavora come sul demo"
+  },
+  {
+   "titolo": "I soldi nel portafoglio dei future",
+   "dove": "Binance",
+   "tempo": "2 minuti",
+   "sblocca": "il capitale: il bot usa tutto il saldo"
+  },
+  {
+   "titolo": "Ok al riavvio, «Approva questa versione» e poi «accendi il conto vero»",
+   "dove": "chat e dashboard",
+   "tempo": "1 minuto",
+   "sblocca": "l'accensione"
+  }
+ ],
+ "daFareTitolo": "Prima di accendere il conto vero, quando lo decidi tu",
+ "risposte": [
+  {
+   "titolo": "Aprire il 2025-2026 per F5 con le sorelle?",
+   "risposta": "Se una strategia passa 2021-2024 apri in auto, non chiudere.",
+   "del": "2026-12-30",
+   "fatto": "L'ho letta come un sì: il programma è in preparazione e passa dal revisore, poi si apre una volta sola. Da ora chi passa si apre senza chiedere."
+  },
+  {
+   "titolo": "Le strategie con gli ordini sotto il prezzo restano nel paper?",
+   "risposta": "Se ordini sotto non hanno passato toglile, ma questa idea mi piaceva, cercane altre così.",
+   "del": "2026-12-29",
+   "fatto": "Tolte dal paper e dalla dashboard, lo storico resta salvato. La ricerca di altre idee con ordini in attesa continua."
+  }
+ ]
+}

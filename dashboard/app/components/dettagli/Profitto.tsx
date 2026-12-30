@@ -38,12 +38,48 @@ export function SceltaPeriodo({ periodo, onPeriodo }: { periodo: Periodo; onPeri
   );
 }
 
+/** I numeri del grafico, giorno per giorno, chiusi finché non si aprono. */
+export function TabellaGiorni({ def, dati }: { def: DefStrategia; dati: DatiProfitto }) {
+  const righe = dati.punti;
+  const conEsposizione = righe.some((r) => esposizione(def.ramo, r.giorno) != null);   // niente colonna vuota per gli eventi e le azioni
+  return (
+    <details>
+      <summary className="cr-link">I numeri del grafico</summary>
+      <div className="cr-scorre">
+        <table className="cr-tabella">
+          <thead>
+            <tr><th>Giorno</th><th>Del giorno</th><th>In soldi, del giorno</th>
+              {conEsposizione && <th>Le posizioni, del giorno (stima)</th>}
+              <th>{dati.dalCapitale ? 'Dalla partenza' : "Dall'inizio del periodo"}</th><th>Valore</th></tr>
+          </thead>
+          <tbody>
+            {/* il proprietario, 13 dicembre 2026: «non si capisce il profitto vero del giorno»: accanto a quello dalla partenza, quello
+                del solo giorno (valore del giorno contro quello del giorno prima) */}
+            {righe.map((r, i) => ({ r, prima: i > 0 ? righe[i - 1] : null })).reverse().map(({ r, prima }) => (
+              <tr key={r.giorno}>
+                {/* il proprietario, 15 dicembre 2026: «il grafico è sbagliato, la partenza è il 7 novembre»: con 7 o 30 giorni la prima
+                    riga è l'inizio del periodo scelto, non la partenza del conto («Dall'inizio» parte dal capitale) */}
+                <td>{giornoBreve(r.giorno)}{r.partenza ? (dati.dalCapitale ? ' (partenza)' : ' (inizio del periodo)') : r.inCorso ? ' (oggi)' : ''}</td>
+                <td>{prima && prima.valore ? pct(r.valore / prima.valore - 1) : '—'}</td>
+                <td>{prima ? segno(r.valore - prima.valore, def.unita) : '—'}</td>
+                {conEsposizione && <td>{prima && prima.valore && esposizione(def.ramo, r.giorno)
+                  ? pct((r.valore / prima.valore - 1) / (esposizione(def.ramo, r.giorno) as number)) : '—'}</td>}
+                <td>{pct(r.p)} ({segno(r.guadagno, def.unita)})</td>
+                <td>{soldi(r.valore, def.unita)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </details>
+  );
+}
+
 export default function Profitto({ def, dati }: { def: DefStrategia; dati: DatiProfitto }) {
   const righe = dati.punti.map((x) => ({ ...x, pPct: 100 * x.p }));
   if (righe.length < 2) {
     return <p className="cr-sotto">Un solo giorno registrato: la curva si disegna da domani.</p>;
   }
-  const conEsposizione = righe.some((r) => esposizione(def.ramo, r.giorno) != null);   // niente colonna vuota per gli eventi e le azioni
   return (
     <>
       <div className="cr-grafico" style={{ height: 220 }}>
@@ -80,35 +116,7 @@ export default function Profitto({ def, dati }: { def: DefStrategia; dati: DatiP
           </LineChart>
         </ResponsiveContainer>
       </div>
-      <details>
-        <summary className="cr-link">I numeri del grafico</summary>
-        <div className="cr-scorre">
-          <table className="cr-tabella">
-            <thead>
-              <tr><th>Giorno</th><th>Del giorno</th><th>In soldi, del giorno</th>
-                {conEsposizione && <th>Le posizioni, del giorno (stima)</th>}
-                <th>{dati.dalCapitale ? 'Dalla partenza' : "Dall'inizio del periodo"}</th><th>Valore</th></tr>
-            </thead>
-            <tbody>
-              {/* il proprietario, 13 dicembre 2026: «non si capisce il profitto vero del giorno»: accanto a quello dalla partenza, quello
-                  del solo giorno (valore del giorno contro quello del giorno prima) */}
-              {righe.map((r, i) => ({ r, prima: i > 0 ? righe[i - 1] : null })).reverse().map(({ r, prima }) => (
-                <tr key={r.giorno}>
-                  {/* il proprietario, 15 dicembre 2026: «il grafico è sbagliato, la partenza è il 7 novembre»: con 7 o 30 giorni la prima
-                      riga è l'inizio del periodo scelto, non la partenza del conto («Dall'inizio» parte dal capitale) */}
-                  <td>{giornoBreve(r.giorno)}{r.partenza ? (dati.dalCapitale ? ' (partenza)' : ' (inizio del periodo)') : r.inCorso ? ' (oggi)' : ''}</td>
-                  <td>{prima && prima.valore ? pct(r.valore / prima.valore - 1) : '—'}</td>
-                  <td>{prima ? segno(r.valore - prima.valore, def.unita) : '—'}</td>
-                  {conEsposizione && <td>{prima && prima.valore && esposizione(def.ramo, r.giorno)
-                    ? pct((r.valore / prima.valore - 1) / (esposizione(def.ramo, r.giorno) as number)) : '—'}</td>}
-                  <td>{pct(r.p)} ({segno(r.guadagno, def.unita)})</td>
-                  <td>{soldi(r.valore, def.unita)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </details>
+      <TabellaGiorni def={def} dati={dati} />
     </>
   );
 }

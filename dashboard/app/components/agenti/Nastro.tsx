@@ -102,7 +102,7 @@ export default function Nastro({ area, eventi, prove, da, adesso, istante, scelt
               const inizio = p.passi.regole;
               const fine = p.passi.calcolo ?? p.passi.chiusi ?? (p.esito ? p.ultimo : adesso);
               if (!inizio || fine < da || fine - inizio > 10 * 3600) return null;
-              const y = CORSIE.indexOf(p.daRegista ? 'regista' : 'ricercatore') * ALTA + ALTA / 2;
+              const y = CORSIE.indexOf(p.di) * ALTA + ALTA / 2;
               const x0 = Math.max(x(inizio), 0);
               return <line key={p.numero} x1={x0} x2={Math.max(x(fine), x0 + 1)} y1={y} y2={y} className="ag-durata" />;
             })}

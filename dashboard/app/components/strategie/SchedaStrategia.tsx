@@ -4,13 +4,14 @@ import {
   capitaleNonAncoraPartito, decideIlLunedi, durataFa, giornoBreve, metriche, oraItaliana, pct, soldi, testoInAttesa,
   type DatiContoVero, type DatiDemo, type DatiRamo, type DefStrategia, type Ribilancio,
 } from '../../lib/strategie';
+import { Info } from '../comuni/Info';
 import SchedaBase, { RigaPosizioni, SchedaSenzaNumeri, TestaScheda } from '../comuni/SchedaBase';
 import ComandiContoVero from './ComandiContoVero';
 import ComandiDemo from './ComandiDemo';
 
 /**
- * La scheda di una strategia crypto nella prima schermata: legge i rami del bot (lib/strategie.ts) e li passa alla scheda comune
- * (components/comuni/SchedaBase.tsx), con in più il conto vero spento e, per il demo, i comandi «chiudi tutto» e «riparti»; per
+ * La scheda di un conto con ordini veri nella prima schermata (dal 30 dicembre 2026 solo quelli: i numeri di tutte stanno nella classifica, quadro/Quadro.tsx,
+ * il resto di ogni strategia in Dettagli): legge i rami del bot (lib/strategie.ts) e li passa alla scheda comune (components/comuni/SchedaBase.tsx), con in più il conto vero spento e, per il demo, i comandi «chiudi tutto» e «riparti»; per
  * il conto vero la versione del codice da approvare e i suoi comandi (ComandiContoVero.tsx), visibili anche da spento.
  * «Aggiornato» diventa vecchio oltre due ore: il bot scrive ogni ora (bot/portafoglio/f5.py, OGNI_VALUTAZIONE_S).
  */
@@ -34,6 +35,21 @@ function testoRibilancio(def: DefStrategia, r: Ribilancio | null, ultimoLunedi?:
 export function eSpento(d: DatiRamo | undefined): boolean {
   const s = d?.stato;
   return !s || s.acceso === false || /^spento/i.test(s.stato ?? '');
+}
+
+/** Quanto manca allo stop che chiude tutto: la barra va dallo stop al massimo toccato, il segno è adesso. */
+function Margine({ valore, stop, massimo }: { valore?: number | null; stop?: number | null; massimo?: number | null }) {
+  if (valore == null || stop == null || massimo == null || !(massimo > stop)) return null;
+  const dove = Math.min(1, Math.max(0, (valore - stop) / (massimo - stop)));
+  return (
+    <div className="q-margine">
+      <div className="q-margine-barra" role="img" aria-label={`può scendere ancora ${pct(1 - stop / valore, 0).replace('+', '')} prima dello stop`}>
+        <span style={{ width: `${100 * dove}%` }} /><i style={{ left: `${100 * dove}%` }} />
+      </div>
+      <div className="q-margine-testo"><b>Può scendere ancora del {pct(1 - stop / valore, 0).replace('+', '')}</b> prima che si chiuda tutto da solo, a {soldi(stop, 'USDT', 0)}.
+        <Info etichetta="come si calcola lo stop">Lo stop è il più alto fra −35% dal massimo toccato ({soldi(massimo, 'USDT', 0)}) e il 65% del capitale di partenza.</Info></div>
+    </div>
+  );
 }
 
 export default function SchedaStrategia({ def, dati, adesso, demo, contoVero }: {
@@ -82,7 +98,7 @@ export default function SchedaStrategia({ def, dati, adesso, demo, contoVero }: 
   // prima del primo acquisto i numeri dello stato sono del conto intero: niente stop né valori, solo il capitale con cui lavorerà
   const inAttesa = capitaleNonAncoraPartito(def, s);
   const comandi = def.tipo === 'demo' && demo && ramoDemo
-    ? <ComandiDemo ramo={ramoDemo} stato={inAttesa ? null : s} fermo={demo.fermo} confronto={demo.confronto}
+    ? <ComandiDemo ramo={ramoDemo} stato={inAttesa ? null : s} fermo={demo.fermo}
       bloccato={ramoDemo === 'demo_binance_2' && !!demo.allarmi?.conto_non_vuoto?.testo} />
     : def.tipo === 'demo' ? null : comandiVero;
   if (s && inAttesa) {
@@ -114,6 +130,7 @@ export default function SchedaStrategia({ def, dati, adesso, demo, contoVero }: 
     <SchedaBase
       nome={def.nome} colore={def.colore} tipo={tipo} etichetta={etichetta} descrizione={def.descrizione} linkDettagli={link}
       unita={def.unita} metriche={m} adesso={adesso} stato={s.stato}
+      senzaNumeri
       posizioni={eventi ? (
         <span>
           <b>{(s.aperte_n3 ?? 0) + (s.aperte_e4 ?? 0)} operazioni aperte</b> · {s.chiuse ?? 0} chiuse
@@ -138,6 +155,7 @@ export default function SchedaStrategia({ def, dati, adesso, demo, contoVero }: 
         )}
       </>}
     >
+      <Margine valore={s.equity} stop={s.stop_a} massimo={s.massimo} />
       {comandi}
     </SchedaBase>
   );

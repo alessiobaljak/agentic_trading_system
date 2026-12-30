@@ -22,23 +22,22 @@ La dashboard si chiama **Plancia** («crypto e azioni · niente soldi veri»), p
 
 **Crypto** (`app/components/crypto/area.tsx`), con in cima a ogni pagina il bot vivo e gli allarmi del demo:
 
-- **Strategie** (la principale):
-  - una scheda per strategia, con quelle a ordini veri (G1 sul conto demo, con «Chiudi tutto» e «Riparti»; il conto vero, spento)
-    separate dal paper (G1, G1 neutra, G11, F5, Eventi);
-  - le curve di tutte messe a 100 alla stessa data;
-  - G1 demo contro G1 paper dalla partenza del demo.
-  
-  Dati in `app/lib/strategie.ts`, componenti in `app/components/strategie/`.
-- **Dettagli**: una strategia alla volta.
-  - riquadri: valore, oggi, 7 giorni, dall'inizio, discesa massima, spese, funding, ordini limite;
-  - giorno per giorno (verde in guadagno, arancione in perdita), pesi delle monete, ultimo ribilancio;
-  - il conto demo, le operazioni degli eventi, G1 demo contro paper giorno per giorno con le fasi (chiuso).
-  
-  Dati in `app/lib/dettagli.ts`, componenti in `app/components/dettagli/`.
+- **Strategie** (la principale): come vanno tutte, adesso. Il riassunto a parole, la ruota e la classifica (`app/components/quadro/`); sotto, i conti con ordini veri
+  con quello che la classifica non dice: quanto manca allo stop, l'ultimo cambio, «Chiudi tutto» e «Riparti», il conto vero spento.
+- **Dettagli**: a sinistra l'elenco, a destra una cosa alla volta. La prima voce è «Tutte a confronto» (le curve messe a 100 alla stessa data); le altre
+  raccontano una strategia: chi è, l'andamento con i giorni, cosa tiene, l'ultimo cambio, mese per mese dal 2021. Cornice comune in
+  `app/components/dettagli/Cornice.tsx` e `Andamento.tsx`, dati in `app/lib/dettagli.ts`.
+- **Agenti**: chi lavora (sotto).
+- **Domande per te**: quello che aspetta una risposta del proprietario, con il consiglio e risposte da copiare in chat; il numero si vede in alto su ogni pagina. I testi stanno in `domande/<area>.json`
+  (regole in `domande/README.md`), letti dal repository ogni cinque minuti: una domanda nuova non ha bisogno di una pubblicazione.
 - **Archivio**: il vecchio sistema, fermo dal 13 ottobre 2026 (report, controllo, operatività, gate, learning, impostazioni con il
   kill switch del vecchio bot).
 
-**Azioni** (`app/components/stock/`): della sessione «trading stock», che ne dichiara le pagine in `stock/area.tsx`. La guida è
+Ogni informazione sta in una sezione sola (il proprietario, 30 dicembre 2026: «ogni sezione abbia la propria dignità senza ripetizione di informazioni»);
+controllo in `tests/test_dashboard_agenti.py`.
+
+**Azioni**: le stesse pagine con la stessa cornice (`strategie/StrategieAzioni.tsx`, `dettagli/DettagliAzioni.tsx`, messe da `aggiunte.tsx`); i dati e i pannelli dei conti sono in
+`app/components/stock/`, della sessione «trading stock» (`stock/Strategie.tsx` e `stock/Dettagli.tsx` non si vedono più dal 30 dicembre 2026). La guida è
 `GUIDA_SCHEDA_AZIONI.md`.
 
 **Trader AI** (`app/components/trader_ai/`, dal 27 novembre 2026): della sessione «trading AI». Adesso (conto, giorno contro il 3%,
@@ -51,9 +50,6 @@ Binance. `vercel.json` fa saltare la costruzione del sito quando `dashboard/` è
 passano il lavoro, il ripasso delle ultime 24 ore, la strada di ogni prova, le consegne, i prossimi giri. Si ricostruisce dai titoli dei commit
 (`app/lib/agenti.ts`): lo storico è `app/data/agenti.json` (`python3 dashboard/strumenti/agenti_dati.py`), i più nuovi la pagina li legge da sola su GitHub ogni due
 minuti. Un titolo che dice chi ha fatto cosa («prova 333: punti chiusi prima del calcolo», «prova 333: no (…)») tiene viva la pagina.
-
-**Il quadro** (`app/components/quadro/`): in cima alle Strategie, il riassunto a parole (con «Ascolta»), la ruota di oggi e la classifica. Per le azioni si aggiunge da
-`app/components/aggiunte.tsx`, senza toccare `stock/`.
 
 **Tema e mattoni comuni.** Dal 30 dicembre 2026 si apre scura («tipo Jarvis»); il tema chiaro si sceglie dal pulsante in alto e si ricorda sul dispositivo. Il
 carattere è Saira, nel repository (`app/fonts/`). I mattoni

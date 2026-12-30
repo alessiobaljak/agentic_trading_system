@@ -7,6 +7,7 @@ import {
 } from '../../lib/agenti';
 import { durataFa, useAdesso } from '../../lib/conti';
 import { durata } from '../../lib/viz';
+import { inAttesa, useDomande } from '../../lib/domande';
 import { Pannello } from '../comuni/Pannello';
 import Mappa, { menoMovimento, type MandoMappa } from './Mappa';
 import Nastro from './Nastro';
@@ -21,6 +22,8 @@ const FASI: { id: Fase; nome: string }[] = [
   { id: 'regole', nome: 'Regole' }, { id: 'controllo', nome: 'Controllo' }, { id: 'calcolo', nome: 'Calcolo' }, { id: 'revisione', nome: 'Revisione' }, { id: 'chiusi', nome: '2025-26' },
 ];
 const STATI: Record<SituazioneAgente['stato'], string> = { lavora: 'al lavoro', consegnato: 'ha appena consegnato', pronto: 'pronto', fermo: 'fermo da giorni' };
+/** Chi ha un giro fisso e adesso non lavora riposa: «riposa, torna lunedì alle 09:17». */
+const parole = (s: SituazioneAgente, quando: number, id: IdAgente) => (id === 'tu' && s.stato === 'lavora' ? 'ti aspettano' : s.stato === 'pronto' && s.prossimo ? `riposa, torna ${s.prossimo - quando < 20 * 3600 ? 'alle' : new Intl.DateTimeFormat('it-IT', { timeZone: 'Europe/Rome', weekday: 'long' }).format(s.prossimo * 1000) + ' alle'} ${oraLocale(s.prossimo)}` : STATI[s.stato]);
 
 const oraLocale = (t: number) => new Intl.DateTimeFormat('it-IT', { timeZone: 'Europe/Rome', hour: '2-digit', minute: '2-digit' }).format(t * 1000);
 const giornoOra = (t: number) => new Intl.DateTimeFormat('it-IT', { timeZone: 'Europe/Rome', weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }).format(t * 1000);
@@ -130,13 +133,13 @@ function SchedaAgente({ area, id, sit, eventi, quando, battito }: {
         <span className="ag-nodo-segno"><Segno di={id} lato={26} /></span>
         <div>
           <h2>{a.nome}</h2>
-          <span className="ag-stato">{STATI[sit.stato]}</span>
+          <span className="ag-stato">{parole(sit, quando, id)}</span>
         </div>
       </div>
       <p className="ag-ruolo">{a.ruolo}</p>
       <div className="ag-adesso">
         <span>{sit.stato === 'lavora' ? 'Adesso' : 'Ultima consegna'}{sit.stato !== 'lavora' && sit.ultimo ? `, ${durataFa(quando, sit.ultimo.t)}` : ''}</span>
-        <b>{id === 'macchina' && battito ? `Ultimo segnale ${durataFa(quando, battito)}` : sit.frase}</b>
+        {id === 'tu' && sit.stato === 'lavora' ? <a href={`#${area}/domande`}>{sit.frase} ›</a> : <b>{id === 'macchina' && battito ? `Ultimo segnale ${durataFa(quando, battito)}` : sit.frase}</b>}
       </div>
       <dl className="ag-passaggi">
         <div><dt>Riceve</dt><dd>{a.riceve}</dd></div>
@@ -184,7 +187,13 @@ export default function Agenti({ area, battito }: { area: AreaAgenti; battito: n
   const da = adesso - arco;
   const minuto = Math.floor(istante / 30);
   // le situazioni cambiano ai salvataggi, non ai secondi: si rifanno ogni mezzo minuto (o a ogni passo mentre si rivede)
-  const sit = useMemo(() => situazione(area, eventi, istante), [area, eventi, minuto]); // eslint-disable-line react-hooks/exhaustive-deps
+  const attese = inAttesa(useDomande().dati[area]);
+  const sit = useMemo(() => {
+    const s = situazione(area, eventi, istante);
+    // dal vivo, le domande in attesa accendono «Tu»: la pagina «Domande per te»
+    if (attese && rivisto == null) s.tu = { ...s.tu, stato: 'lavora', frase: `${attese} ${attese === 1 ? 'domanda aspetta' : 'domande aspettano'} una tua risposta` };
+    return s;
+  }, [area, eventi, minuto, attese, rivisto == null]); // eslint-disable-line react-hooks/exhaustive-deps
   const prove = useMemo(() => percorsi(eventi, istante), [eventi, minuto]);             // eslint-disable-line react-hooks/exhaustive-deps
   const corso = prove.filter((x) => inCorso(x, istante)).length;
 
