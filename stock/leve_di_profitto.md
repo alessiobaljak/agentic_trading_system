@@ -630,6 +630,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 247 (fusioni pagate in azioni) **non passa il 2016-2024**: poche occasioni, il debito le mangia. Numeri in `REGISTRO.md`.
 * 249 e 255 (vendere chi deve rinnovare molto debito a credito in peggioramento) **non passano il 2016-2024**: quei titoli in quei mesi salgono di più. Numeri in `REGISTRO.md`.
 * 256 (il rimbalzo del Nasdaq su 13 fondi) **non passa il 2016-2024**: sugli altri fondi rende poco più delle spese. Numeri in `REGISTRO.md`.
+* 253 (chi entra nel Russell 2000) **non passa il 2016-2024**: le entranti rendono come altre a caso; la lista prevista è debole. Numeri in `REGISTRO.md`.
 * **244 (corti su chi consegna il bilancio in ritardo)** non passa il 2016-2024: 16,5% l'anno e −30,8% contro 14,4% e −33,7%; la versione senza copertura scende solo del 21,5%. Probabilità troppo basse. Numeri in `REGISTRO.md`.
 * 235 dopo la revisione: la protezione è vera ma il vantaggio sta in pochi episodi (26 su 69 in guadagno sullo SPY); resta chiusa. Numeri in `revisioni/2026-12-30-prova-235.md`.
 * 234 (società estere a New York contro il prezzo di casa) **non passa il 2016-2024**: lo scarto rientra ma vale meno delle spese. Numeri in `REGISTRO.md`.

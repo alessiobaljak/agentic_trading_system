@@ -270,7 +270,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 250 | Comprare chi vende molto nei paesi dove la borsa è appena salita | no | B (12,4% contro 14,7% l'anno: scegliere a caso rende di più) | non aperto |
 | 251 | Scommettere che la reazione ai conti dei vicini torni indietro | no | D (15,9% contro 14,7% l'anno ma scende un po' di più: poco meglio della borsa, non si distingue dalla fortuna) | non aperto |
 | 252 | Comprare quando una società obbliga a trasformare le sue obbligazioni in azioni | no | D (16,3% contro 14,6% l'anno, ma con 39 casi in nove anni e un titolo solo che fa due terzi del vantaggio: fortuna) | non aperto |
-| 253 | Comprare chi sta per entrare nell'indice delle piccole società, prima dei fondi | in corso | in calcolo | non aperto |
+| 253 | Comprare chi sta per entrare nell'indice delle piccole società, prima dei fondi | no | D (14,1% contro 14,4% l'anno: le entranti previste rendono come altre a caso, e meno della metà erano giuste) | non aperto |
 | 254 | Comprare quello che il fondo delle azioni in corsa dovrà comprare | no | D (14,7% contro 14,4% l'anno: tutto il vantaggio viene da un mese solo, novembre 2020) | non aperto |
 | 255 | Vendere chi deve rinnovare molti debiti quando le banche stringono, con più dati dai bilanci | no | B (11,2% contro 14,6% l'anno e discesa peggiore: chi ha molti debiti in scadenza sale di più, non di meno) | non aperto |
 | 256 | Il rimbalzo dopo una brutta chiusura, su 13 fondi invece del solo Nasdaq | no | B, E (5,2% contro 14,4% l'anno e discesa del 54%: sugli altri fondi il rimbalzo rende poco più delle spese) | non aperto |

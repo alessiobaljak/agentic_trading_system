@@ -12478,9 +12478,14 @@
   {
    "numero": 253,
    "nome": "Comprare chi sta per entrare nell'indice delle piccole società, prima dei fondi",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D (14,1% contro 14,4% l'anno: le entranti previste rendono come altre a caso, e meno della metà erano giuste)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
