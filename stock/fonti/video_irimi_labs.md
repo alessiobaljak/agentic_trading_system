@@ -1,8 +1,8 @@
 # I video di Irimi Labs (richiesta del proprietario, 30 dicembre 2026)
 «Riesci a guardare i video di irimi labs su Instagram hanno 14 diverse strategie e provarne una ad una».
 
-Fonte: profilo pubblico `instagram.com/irimi.labs` (19 post il 30/12/2026) e canale YouTube `@irimilabs` (11 video brevi). Visti per intero, fotogramma per fotogramma, i post che la pagina pubblica mostra senza un account; degli altri si
-conosce solo il titolo dal canale YouTube. La società (irimi.io) vende un servizio per creare strategie. **I risultati dichiarati nei video sono loro, non verificati, e arrivano fino al 2026.**
+Fonte: profilo pubblico `instagram.com/irimi.labs` (19 post il 30/12/2026) e canale YouTube `@irimilabs` (11 video brevi). Visti 6 video (un fotogramma ogni 3 secondi con le scritte, senza audio) e un post a immagini: quelli che la
+pagina pubblica mostra senza un account; degli altri si conosce solo il titolo dal canale YouTube. La società (irimi.io) vende un servizio per creare strategie. **I risultati dichiarati nei video sono loro, non verificati, e arrivano fino al 2026.**
 
 ## Regole lette nei video
 | # | Strategia | Regola come si vede nel video | Dove |
