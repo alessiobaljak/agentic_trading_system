@@ -1,0 +1,4 @@
+ora_utc,prova,variante,parametri,scala,seme,operazioni,giorni,rendimento,rendimento_spy,discesa,sharpe_oltre_contanti,esito,note
+2026-12-30T11:15:36Z,222,A,"notte 2.0 + giorno venduto 1.0",giornaliera e 09:31,,,,,,,,non calcolata,controllo dati fallito: mancano in Alpaca tre dividendi di SPY
+2026-12-30T11:15:36Z,222,B,"solo notte 2.0",giornaliera e 09:31,,,,,,,,non calcolata,controllo dati fallito: mancano in Alpaca tre dividendi di SPY
+2026-12-30T11:15:36Z,222,C,"SPY sempre + 200% la notte prima",giornaliera e 09:31,,,,,,,,non calcolata,controllo dati fallito: mancano in Alpaca tre dividendi di SPY

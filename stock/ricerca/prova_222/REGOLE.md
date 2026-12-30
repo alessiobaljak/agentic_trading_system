@@ -40,3 +40,7 @@ Il calendario è noto da anni. Metà capitale su SPY, metà su QQQ. Conto 10.000
 ## Stima prima del calcolo (ipotesi)
 Con 12 giorni l'anno: 3-6 punti l'anno per la A. Probabilità di passare l'esame: circa 8% (106 eventi, t atteso intorno a 2); di battere lo SPY in rendimento: quasi nulla
 con la A, possibile solo con la C, che però porta i due anni in perdita dello SPY nell'esame. Serve da compagna che non dipende dalla borsa.
+
+## Aggiunta sui dati (30 dicembre 2026, sessione principale, prima di ogni rendimento)
+Il controllo dei dati ha trovato tre dividendi di SPY che Alpaca non ha (stacchi del 18/3/2016, 15/6/2018 e 20/12/2024). Si prendono dalla serie Yahoo già in casa (`stock/ricerca/dati/SPY.csv`: 1,050 $, 1,246 $ e
+1,966 $). Per tutti gli altri giorni e per QQQ restano i dividendi di Alpaca. Vale per la strategia, per i giri rimescolati e per lo SPY di confronto. Versioni, lettura e soglie non cambiano.
