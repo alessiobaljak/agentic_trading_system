@@ -57,3 +57,13 @@ Verifica di strategy-researcher del 30 dicembre 2026, senza nessun conto insieme
 8. **1.000 USDT**: con un quinto del conto un ordine vale 5 USDT per variante (1 per la marea che compra tutto, sotto il minimo di 5; Ethereum chiede 20): si riporta quanta parte non si potrebbe comprare. Per il Bitcoin: ordine netto della media, le vendite sotto 100 non si fanno, i riacquisti sì.
 9. **Tetto**: il 300% può essere superato di poco per il movimento dei prezzi e per il Bitcoin arrotondato della 330: si riporta il massimo.
 10. **Attività** (cancello, giorni attivi 2021 / 2022 / 2023 / 2024): sorelle 348 / 284 / 285 / 312; marea 76 / 38 / 37 / 53.
+
+## Apertura del periodo chiuso (30 dicembre 2026, sera; scritto prima di aprire)
+Il proprietario, alla domanda rimasta nella chat su F5 con le sorelle: «hai aperto il 2025-2026? Comunque se una strategia passa 2021-2024 apri in auto, non chiudere». La prova aveva 5 criteri su 7 e la scelta era sua (sezione dei criteri): si apre. La chiusura decisa dopo la prova 332 è superata: gli anni
+vecchi informano, non bloccano.
+* **Cosa**: la versione **C** (sorelle e marea quando scattano) con la base **F5**, la più alta per guadagno di Sharpe. Una sola versione, una volta sola, con lo stesso codice; niente ritocchi.
+* **Quando**: lunedì dal 30 dicembre 2024 al 21 dicembre 2026, ultima uscita il 28 dicembre 2026 (o l'ultimo lunedì con i dati interi, scritto prima di aprire). Capitale da 1 per tutti e due.
+* **Passa, e va nel paper**, se tutti: (1) conto insieme positivo; (2) guadagno annuo e Sharpe sopra F5 da sola; (3) discesa non peggiore di F5 di più di 2 punti; (4) le compagne da sole in guadagno sul periodo e nelle settimane in cui F5 perde più del 5%; e, chiesti dalla revisione perché il criterio di prima era debole, (5) Sharpe sopra F5 con il 20% di Bitcoin;
+  (6) il guadagno in più resta positivo senza la sua settimana migliore.
+* **Si riporta senza decidere**: il guadagno di Sharpe (la revisione chiedeva +0,2), le sorelle contro 300 scelte a caso, ogni anno da solo, lo stop sul conto intero al posto di quello della base, un giorno di ritardo, F5 con la tendenza come base.
+* **Prima di aprire**: il programma si scrive, si prova sul 2021-2024 (deve ridare la 331 identica) e lo rivede backtest-auditor; poi `vault.segna_apertura(331, …)`.
