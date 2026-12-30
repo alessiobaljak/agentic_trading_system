@@ -1,0 +1,4 @@
+ora,prova,versione,parametri,scala,seme,ordini,giorni,totale,totale_spy,discesa,sharpe_oltre,esito,note
+2026-12-30T11:24:42Z,223,A,"notte, quota 1,0 (fissata)",aste,,,,,,,,non calcolata,"fermata sui controlli dei dati, vedi AMBIGUITA.md"
+2026-12-30T11:24:42Z,223,B,"notte, quota 2,0",aste,,,,,,,,non calcolata,"fermata sui controlli dei dati, vedi AMBIGUITA.md"
+2026-12-30T11:24:42Z,223,C,"notte 1,0 + giorno venduto 1,0",aste e minuti,,,,,,,,non calcolata,"fermata sui controlli dei dati, vedi AMBIGUITA.md"
