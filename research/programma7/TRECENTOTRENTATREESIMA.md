@@ -66,4 +66,15 @@ Per variante e per anno: netto, lordo, spese, funding, cambi, durata media di un
 * **Buco del 2022** (backlog P72): pannello com'è; se una variante passa, o manca un solo criterio con una base, si rifà con i giorni pieni prima della revisione.
 
 ## Chiuso prima del calcolo
-(da compilare dopo la verifica di strategy-researcher)
+Verifica di strategy-researcher del 30 dicembre 2026, senza rendimenti; scelte adottate dalla sessione principale prima del calcolo. Dove precisano il testo sopra, valgono queste. Cancello: la tabella dei casi torna esatta (posizione contata sul giorno del segnale).
+
+1. **Minimi**: 100 USDT Bitcoin e 20 Ether, anche nel 2018-2020; niente passo di quantità. Sotto il minimo si salta la gamba; aperture e inversioni su due gambe o nessuna; chiusure intere sempre eseguite.
+2. **Capitale** composto, 1.000 USDT all'inizio di ognuno dei due periodi; gamba = 50% × |p| × capitale all'apertura; settimana = valore alla chiusura di domenica su quella prima; ultima posizione chiusa a fine periodo con le spese. 208 settimane dal 4 gennaio 2021, 156 dal 1° gennaio 2018.
+3. **2018-2020** positivo = somma dei tre anni con i costi di allora; quelli normali accanto. Il conto ai prezzi peggiori lì non si calcola.
+4. **Operazione** = tratto con `p` dello stesso verso e diverso da zero; «cambi» = ogni variazione di `p`. Segno zero: `p` = 0.
+5. **Spostamenti circolari**: `p` giornaliero spostato di un numero intero di giorni estratto per anno, seme 378, conto rifatto con spese e funding.
+6. **Solo Bitcoin e solo Ether**: stesse regole sul logaritmo della chiusura, esposizione 100% × |p|; il rapporto «fa meglio» con lo Sharpe più alto di tutte e due; solo informativo.
+7. **Senza le 5 giornate migliori**: rendimenti azzerati e settimane rifatte. Prezzi peggiori: comprata al minimo e venduta al massimo.
+8. **Esame** con `base=({}, [])`; **compagna** e basi come nella 318.
+9. **Gruppi** su F5: media del primo pari o sotto zero = no come compagna.
+10. **Variante per il periodo chiuso**: fra le promosse con il 2018-2020 positivo, il guadagno di Sharpe più alto fra le basi superate.
