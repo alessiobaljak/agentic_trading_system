@@ -426,3 +426,4 @@ Stime dello scout (USDT l'anno su 1.000), tutte basse: l'intervallo del funding 
 **30 dicembre, 14:15, compagne di F5, seconda tornata** (stime dello scout, punti l'anno con un quinto del conto × probabilità): 378 Ether contro Bitcoin (2-4 × 20%, prova 333), 379 marea del volume (2-6 × 12%, prova 334), 380 flusso degli acquisti (1-4 × 10%, prova 335).
 **30 dicembre, esito della 333 (Ether contro Bitcoin): no.** Bene nel 2018-2022, in perdita dal 2023, e perde nelle stesse settimane di F5.
 **30 dicembre, esito della 334 (la marea del volume): no.** Fra −1% e +19% in quattro anni, con discese del 40-54%; non aiuta quando F5 perde.
+**30 dicembre, esito della 335 (il flusso degli acquisti): no.** Da −37% a +43% in quattro anni con discese fino al 68%.
