@@ -19,3 +19,10 @@ Non ci sono più: i due conti con gli ordini sotto il prezzo (tolti il 29 dicemb
 Mai provate insieme: tutte quelle che sono nel paper oggi, con F5 con la tendenza solo sulle comprate dentro.
 
 ## Le prove del regista
+| 323 | tutte quelle del paper in un conto solo, 3 versioni (A conto unico con eventi, B solo dove le famiglie sono d'accordo, C leva secondo l'agitazione) | regole scritte il 30 dicembre 2026, da salvare e calcolare (`PROVA_323.md`) |
+
+## Misure di partenza (2021-2024, `misure_323.py`)
+* Versioni già provate su strategie insieme negli stessi anni: 12 (168, 228, 239, 256, 284); con la 323 sono 15.
+* Le dieci strategie sul funding si somigliano (settimane: da 0,49 in su; F5T e F5TB sono quasi la stessa, 0,999); solo gli eventi sono diversi (fra −0,05 e 0,02). Unendo i conti si annulla l'1,2% delle posizioni e circa il 9% delle spese (16,3% → 14,9% l'anno).
+* Nelle 67 settimane in cui F5 e G1 perdono entrambe, perdono in media tutte le altre tranne gli eventi.
+* La migliore da sola per guadagno annuo: F5 con la tendenza solo sulle comprate.
