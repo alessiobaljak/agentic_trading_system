@@ -71,4 +71,17 @@ Per variante e per anno: netto, lordo, spese, funding, cambi, durata media, quot
 * **Buco del 2022** (backlog P72): pannello com'è; se una variante passa, o manca un solo criterio con una base, si rifà con i giorni pieni prima della revisione.
 
 ## Chiuso prima del calcolo
-(da compilare dopo la verifica di strategy-researcher)
+Verifica di strategy-researcher del 30 dicembre 2026, senza rendimenti; scelte adottate dalla sessione principale prima del calcolo. Dove precisano il testo sopra, valgono queste. Cancello: la tabella dei casi torna identica con il pannello com'è.
+
+1. **Buco del 2022**: qui conta, perché nei cinque giorni la quota scende di 0,15-0,21 e la posizione cambia per colpa del buco (10 giorni in A, 1 in B, 7 in C). **Il conto che decide usa il pannello con i giorni veri riempiti** (`research/programma7/pannello_pieno.py`, funzione `sviluppo()`; 237 candele vere di Binance); quello con il pannello com'è si riporta accanto. I conteggi
+   con i giorni pieni si scrivono nel rapporto prima dei rendimenti.
+2. **Universo e segnale**: monete di `non_monete` tolte per intero; medie con le chiusure fino a d compreso; i due pannelli non si uniscono mai; parità: resta la posizione di prima.
+3. **Paniere**: volume dei 30 giorni fino a d, 60 giorni con scambi, parità per nome. Senza apertura il lunedì la moneta si salta.
+4. **Capitale** da 1.000 USDT, composto, valutato all'apertura di d+1; tutte e due le gambe al 50% il lunedì e a ogni cambio; sotto il minimo si salta; chiusure intere sempre eseguite.
+5. **Minimi**: Bitcoin 100, le monete come nel file dei filtri (5 o 20); nessun arrotondamento del passo; gli stessi nel 2018-2020.
+6. **Moneta tolta**: solo se non ha più scambi fino alla fine del pannello; un buco temporaneo si tiene fermo all'ultima chiusura.
+7. **Funding** del giorno sul valore all'apertura. **Ritardo**: tutti gli ordini a d+2.
+8. **Settimane** da apertura di lunedì ad apertura di lunedì, 208 e 156.
+9. **Riferimento sul prezzo**: indice giornaliero del paniere del lunedì diviso il Bitcoin, stesse medie; a fine 2017, finché le idonee non sono 20, le prime 20 per volume fra le quotate.
+10. **Caso**: 200 spostamenti, uno per anno, conto rifatto. Moneta che rende di più e 5 giornate migliori: tolto il loro contributo.
+11. **2018-2020**: decide il conto con i costi di allora. **Variante per il periodo chiuso**: il guadagno di Sharpe più alto fra le basi superate.

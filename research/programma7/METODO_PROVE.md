@@ -11,5 +11,6 @@ Pagina senza risultati di nessuna strategia: la può leggere anche chi scrive le
    **Copertura sotto il minimo di Binance** (30 dicembre 2026): se la vendita di Bitcoin che copre una posizione vale meno del minimo, **non si arrotonda in su**: la posizione si salta, o si apre senza copertura se le regole lo dicono, e si conta. Arrotondare fa crescere il lato venduto oltre il tetto.
    **Il 2018-2020 a pronti** (30 dicembre 2026): per le idee che usano solo prezzo e volume ci sono le candele giornaliere delle coppie in Bitcoin (274 monete, `trecentotrentaduesima_scarico.py`, pannello in `trecentotrentaduesima.py`). Le regole nuove di quel tipo prevedono **dall'inizio** lo stesso conto anche su quegli anni, come secondo
    controllo scritto prima: un'idea che guadagna solo nel 2021-2024 non si porta verso il periodo chiuso.
+   **I cinque giorni mancanti del 2022**: le prove nuove possono usare da subito il pannello con le candele vere riempite (`pannello_pieno.sviluppo()`), scrivendolo nelle regole.
 6. **Verifica prima del calcolo**: strategy-researcher controlla che le regole si eseguano senza interpretare; le ambiguità si chiudono in fondo al file («Chiuso prima del calcolo») e si ricommittano.
 7. Ogni prova promettente passa da un **revisore separato** prima di aprire il periodo chiuso.
