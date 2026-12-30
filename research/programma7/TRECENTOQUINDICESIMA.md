@@ -97,4 +97,24 @@ vincita e perdita medie, uscite per tipo, perdite peggiori, discesa più grande,
 Risultati di altre prove, registro (tranne i nomi), diario, leve, misure in avanti; niente dal 2025. Le soglie (0,10%, `d`, tempi) non si ritoccano dopo aver visto i numeri.
 
 ## Chiuso prima del calcolo
-(da compilare dopo la verifica di strategy-researcher)
+Verifica di strategy-researcher del 30 dicembre 2026, senza rendimenti e senza prezzi dopo l'evento; scelte adottate dalla sessione principale prima del calcolo. Dove correggono il testo sopra, valgono queste.
+
+1. **Giorno dell'evento (corregge un errore che guardava avanti)**: in A e C universo, volume e `s` si prendono dal giorno in cui cade **T-60**, non dal giorno di `T` (con `T` alle 00:00 la giornata prima non è ancora chiusa quando si manda
+   l'ordine). B resta sul giorno di `T`. Conteggi di A e C con questa regola: eventi 12.269 / 1.406 / 1.108 / 1.073, ordini con il tetto 2.091 / 1.275 / 1.107 / 824; il cancello dell'1% si misura su questi. Per B valgono quelli scritti sopra.
+2. **Regolamento precedente**: la riga prima nell'archivio della stessa moneta, con l'ora arrotondata (scarto massimo visto 47 millesimi). Un tasso con `T` dal 2025 si scarta. I caricatori ufficiali possono leggere un file intero e tagliare
+   il 2025 in memoria, come fanno già. L'ordine delle 23:00 del 31 dicembre 2020 per il regolamento delle 00:00 si tiene. Gli intervalli presenti sono di 8, 4, 2 e (due casi) 6 ore, mai di 1 ora: le finestre della stessa moneta non si accavallano.
+3. **Finestre** per minuto di apertura: A da T-60 a T-1; B da T+1 a T+59; C da T-60 a T-6.
+4. `s`: 30 rendimenti fino all'ultimo giorno chiuso prima del giorno dell'evento; se ne manca uno, evento saltato e contato, **non sostituito** nel tetto dei 5. Lo stesso se manca il file o il minuto di `P0`.
+5. **Capitale del momento**: solo il guadagno chiuso (spese e funding compresi), letto quando si manda l'ordine, dopo le uscite dello stesso minuto; le posizioni aperte non contano.
+6. **Ordine delle azioni nel minuto**: uscita a tempo all'apertura; nuovi ordini; stop; obiettivo; entrate (nel minuto d'entrata solo lo stop). Se all'uscita a tempo il minuto apre già oltre `P0`, si conta l'obiettivo **al livello `P0`**, ordine limite.
+7. **Stop**: comprato `E×(1-d)`, venduto `E×(1+d)`, con `E` prezzo d'entrata; raggiunto basta. Se il minuto d'entrata apre già oltre lo stop, entrata al livello e uscita all'apertura.
+8. **Un minuto di ritardo**: ordini attivi A da T-59 a T, B da T+2 a T+60, C da T-59 a T-5; con `m` minuto d'entrata, stop e obiettivo attivi da `m+2`; uscite a tempo a T+61, T+121, T-2. In A l'ordine riempito nel minuto `T` non attraversa il regolamento.
+9. **Riempimento severo**: entrata e obiettivo contati solo se il prezzo supera il livello di almeno lo 0,05%, al prezzo del livello; stop invariato.
+10. **Riferimento** spostato di 2 ore: stesse monete, `F` e `s`; le monete con regolamenti ogni 2 ore si tolgono dal riferimento e si contano.
+11. **Funding**: in A si paga o incassa `F_T` sul valore all'apertura del minuto `T`, se l'entrata è prima di `T` e la posizione è ancora aperta. In B e nel riferimento ogni regolamento attraversato si paga o incassa e si conta.
+12. **Minimi di Binance**: BTC 100, ETH 20, le altre 5 USDT; prezzi e quantità senza arrotondamento (i passi storici non sono nei dati: si dichiara). Ordine sotto il minimo: contato, non sostituito.
+13. Minuto mancante o senza volume: niente riempimenti; l'uscita a tempo va al primo minuto con volume dopo, o all'ultima chiusura se non ce n'è più. Alle 23:59 del 31 dicembre 2024 si chiude tutto.
+14. **Serie**: guadagno nel giorno di uscita diviso per il capitale a inizio giorno; settimana composta; settimane senza operazioni a zero. Di `esame` si legge solo `in_vigore` della candidata.
+15. `P0`: chiusura del minuto T-61 (A e C) o T-1 (B), cioè l'ultimo scambio prima del confine; l'ordine parte dopo.
+
+File attesi: 4.896 coppie moneta-giorno (222 monete), 264 MB circa; mancano solo `1000BTTCUSDT` 2022-04-12 e `DOTECOUSDT` 2021-02-20.
