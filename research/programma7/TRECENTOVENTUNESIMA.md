@@ -111,4 +111,19 @@ Risultati di altre prove, registro (tranne i nomi), diario, leve, misure in avan
 Dalla sessione principale con `trecentoventesima_scarico.py 321` (elenco e impronte in `trecentoventesima_scarico.json`, voce `321`): `research/data/p321/BTCUSDT-30m.csv` ed `ETHUSDT-30m.csv`, 143.232 candele fino al 31 dicembre 2024, stesse colonne. Il ricercatore non scarica niente.
 
 ## Chiuso prima del calcolo
-(da compilare dopo la verifica di strategy-researcher)
+Verifica di strategy-researcher del 30 dicembre 2026, senza rendimenti; scelte adottate dalla sessione principale prima del calcolo. Dove precisano il testo sopra, valgono queste. Dati: 71.616 candele per moneta, nessuna mancante, nessuna giornata saltata.
+
+1. **Banda**: `P(h)` = chiusura della candela che finisce a `h`; `V(h)` = somma del volume in USDT / somma del volume in moneta dalla prima candela della giornata fino a quella compresa; `O` = prima apertura; disuguaglianze strette. Si esegue all'apertura della candela che inizia a `h`.
+2. **Controlli**: A e B 46 al giorno (00:30-23:00; alle 23:30 non si decide, si esce a quella chiusura). C 12 al giorno (10:00-15:30), ora legale di New York, feste e mezze giornate normali; `P_prec` = chiusura delle 15:30 del giorno di borsa prima (il lunedì, il venerdì).
+3. **14 giorni**: le ultime 14 giornate complete precedenti. Candela a volume zero = presente.
+4. `σ`: rendimenti semplici fra chiusure a mezzanotte UTC, deviazione campionaria su 14, fino alla mezzanotte che precede la giornata (in C quella dello stesso giorno).
+5. **Stop di emergenza**: prezzo d'entrata con lo scarto × (1 ∓ 3σ), raggiunto basta, anche nella candela d'entrata; al livello, o all'apertura se già oltre, con i costi. Ordine nella candela: stop se l'apertura è oltre; uscita, inversione o entrata all'apertura; stop sui massimi e minimi; uscita di fine giornata. Dopo uno stop quella moneta è ferma fino alla giornata dopo.
+6. **Capitale**: conto a mercato all'istante, dopo le uscite e prima dei costi delle entrate, uguale per le due monete se entrano insieme. Il minimo di Binance blocca solo le entrate. **Passo di quantità**: il conto delle regole non arrotonda; accanto, come controllo, lo stesso conto con la quantità arrotondata per difetto a 0,001 BTC e 0,001 ETH
+   (il passo di Binance), perché con 1.000 USDT su Bitcoin pesa.
+7. **Funding**: valore all'apertura della candela del regolamento (istante arrotondato al minuto). Chi esce o inverte in quell'istante paga sulla posizione vecchia, chi entra no. In C conta solo quello delle 16:00 UTC.
+8. **Ritardo**: entrate, uscite e inversioni 30 minuti dopo, stop non ritardato; in C l'ordine delle 15:30 va alle 16:00 e l'uscita finale alle 16:30.
+9. **Banda piatta**: media delle `s(h)` dei 46 (o 12) controlli della stessa giornata, tutte da giornate precedenti. «Guadagna almeno quanto» = netto annuo 2021-2024.
+10. **Settimane**: ordini dal 4 gennaio 2021 al 29 dicembre 2024, conto unico composto da 1.000 USDT, 208 settimane.
+11. **Lordo**: stesse operazioni e quantità senza commissioni, scarto e funding. **Prezzi peggiori**: conto valutato al minimo (lungo) o massimo (corto) di ogni candela. Correlazione giornaliera con metà BTC e metà ETH e con ciascuno.
+12. **Cancello a 30 minuti** (segnali senza stop né ritardo, giornate con segnale / entrate nel 2021 | 2022 | 2023 | 2024, deve coincidere): A BTC 344/975 | 318/918 | 328/943 | 336/1035; A ETH 339/974 | 327/932 | 333/937 | 336/1022; B BTC 344/1027 | 317/985 | 328/1034 | 336/1117; B ETH 339/1029 | 327/1018 | 333/1021 | 336/1090;
+    C BTC 150/209 | 143/205 | 143/194 | 158/235; C ETH 151/219 | 126/191 | 148/216 | 153/234.
