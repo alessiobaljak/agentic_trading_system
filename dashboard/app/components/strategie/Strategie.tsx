@@ -3,12 +3,13 @@
 import { useMemo } from 'react';
 import { DEMO_VUOTO, STRATEGIE, giornoUtc, useAdesso, useSerie, useStrategie } from '../../lib/strategie';
 import CurveA100, { type SerieCurva } from '../comuni/CurveA100';
+import QuadroCrypto from '../quadro/QuadroCrypto';
 import ConfrontoBreve from './ConfrontoBreve';
 import ProvaPulsanti from './ProvaPulsanti';
 import SchedaStrategia from './SchedaStrategia';
 
 /**
- * La prima schermata (10 nov 2026; il bot vivo e gli allarmi del demo stanno sopra, in cima a ogni pagina Crypto): le strategie con ordini veri (G1 sul conto demo,
+ * La prima schermata: in cima il quadro con tutte le strategie (quadro/Quadro.tsx, 30 dicembre 2026), poi le schede (10 nov 2026; il bot vivo e gli allarmi del demo stanno sopra, in cima a ogni pagina Crypto): le strategie con ordini veri (G1 sul conto demo,
  * con i pulsanti «chiudi tutto» e «riparti», e il conto vero, spento, con la versione del codice da approvare e i suoi comandi:
  * components/strategie/ComandiContoVero.tsx) ben separate da quelle simulate nel paper (G1, G1 neutra, G11,
  * F5, Eventi); poi le curve messe a 100 alla stessa data e G1 demo contro G1 paper dalla partenza del demo, in breve (il giorno per
@@ -29,6 +30,8 @@ export default function Strategie() {
 
   return (
     <>
+      <QuadroCrypto dati={dati} adesso={adesso} />
+
       <h2 className="cr-gruppo-titolo">Ordini veri <span>sul conto demo di Binance (soldi finti) e sul conto vero</span></h2>
       <ProvaPulsanti />
       <div className="cr-griglia-veri">

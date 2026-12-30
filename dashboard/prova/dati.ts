@@ -240,6 +240,11 @@ export function creaDati(scenario: string | null): Albero {
       posizioni: pesi(22, 21),
       ribilanciamenti: ribGiornalieri([8, 1]),
     },
+    // le strategie nate dal 20 dicembre 2026 (con la tendenza e con il tetto)
+    ...Object.fromEntries((['g1t', 'g1tm', 'f5t', 'f5tc', 'f5tb', 'f5tl'] as const).map((n, i) => {
+      const v = serie(9 - (i % 3), 10_000, (j) => 0.7 * rG1[j] + 0.001 * (i - 2) + 0.005 * normale());
+      return [`paper_${n}`, { stato: statoPaper(v, 9, 8 + i, g(0), 20 * 60), giorni: v, diario: diarioPaper(v), posizioni: pesi(9, 8 + i), ribilanciamenti: ribGiornalieri([2, 1, 0]) }];
+    })),
     paper_eventi: {
       stato: {
         stato: 'acceso', equity: ultimo(eventi), capitale: 10_000, rendimento: ultimo(eventi) / 10_000 - 1, aperte_n3: 3,
@@ -290,9 +295,9 @@ export function creaDati(scenario: string | null): Albero {
       errore: null,
     },
     // il seguito dei paper dal 28 dicembre 2026 (un conto solo per strategia) e gli ordini in attesa sotto il prezzo
-    paper_mercato: Object.fromEntries((['f5', 'g1', 'g11', 'g1n'] as const).map((n, i) => [n, {
-      stato: { stato: 'acceso', equity: 1023.11 + i, capitale_iniziale: 1_000, conto_ridotto: 1_000, long: 31, short: 25, limite_eseguiti: 54, limite_totali: 56, aggiornato: adesso - 600 },
-      giorni: { '2026-12-28': 1008.1, [g(0)]: 1023.11 + i },
+    paper_mercato: Object.fromEntries((['f5', 'g1', 'g11', 'g1n', 'g1t', 'g1tm', 'f5t', 'f5tc', 'f5tb', 'f5tl'] as const).map((n, i) => [n, {
+      stato: { stato: 'acceso', equity: 1023.11 + 6 * (i % 4) - 5 * i, capitale_iniziale: 1_000, conto_ridotto: 1_000, long: 31, short: 25, limite_eseguiti: 54, limite_totali: 56, aggiornato: adesso - 600 },
+      giorni: { '2026-12-28': 1008.1, [g(0)]: 1023.11 + 6 * (i % 4) - 5 * i },
     }])),
     paper_come_demo: Object.fromEntries((['oab', 'oac'] as const).map((n) => [n, {
       stato: { stato: 'acceso', equity: 1_000, capitale_iniziale: 1_000, conto_ridotto: 1_000, rendimento: 0, long: 0, short: 0, ordini_in_attesa: 94, operazioni_chiuse: 0, aggiornato: adesso - 900 },
