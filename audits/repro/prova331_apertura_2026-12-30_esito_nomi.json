@@ -1,0 +1,234 @@
+{
+ "contratti": 685,
+ "nati_dal_2025": 293,
+ "in_ESCLUSI": [],
+ "non_moneta_oggi_ultima_candela_nel_pannello": {
+  "ANTUSDT": [
+   "2024-05-28",
+   "tolti dal 2026-11-17"
+  ],
+  "MDTUSDT": [
+   "2026-10-12",
+   "tolti dal 2026-10-21"
+  ],
+  "NUUSDT": [
+   "2022-02-15",
+   "tolti dal 2026-11-12"
+  ]
+ },
+ "senza_tipo": {
+  "1000BTTCUSDT": [
+   "2022-01-26",
+   false
+  ],
+  "AERGOUSDT": [
+   "2024-09-10",
+   false
+  ],
+  "AKROUSDT": [
+   "2021-01-19",
+   false
+  ],
+  "ANCUSDT": [
+   "2022-03-08",
+   false
+  ],
+  "AUDIOUSDT": [
+   "2021-08-19",
+   false
+  ],
+  "BDXNUSDT": [
+   "2025-06-03",
+   true
+  ],
+  "BTCSTUSDT": [
+   "2021-03-04",
+   false
+  ],
+  "BTSUSDT": [
+   "2021-02-01",
+   false
+  ],
+  "BTTUSDT": [
+   "2021-04-06",
+   false
+  ],
+  "BZRXUSDT": [
+   "2020-09-05",
+   false
+  ],
+  "COCOSUSDT": [
+   "2023-02-21",
+   false
+  ],
+  "DODOUSDT": [
+   "2021-02-19",
+   false
+  ],
+  "DOTECOUSDT": [
+   "2021-01-20",
+   false
+  ],
+  "EOSUSDT": [
+   "2020-01-08",
+   false
+  ],
+  "FRONTUSDT": [
+   "2023-09-22",
+   false
+  ],
+  "GALUSDT": [
+   "2022-05-05",
+   false
+  ],
+  "HNTUSDT": [
+   "2020-09-28",
+   false
+  ],
+  "KEEPUSDT": [
+   "2021-06-22",
+   false
+  ],
+  "LENDUSDT": [
+   "2020-07-23",
+   false
+  ],
+  "LUNAUSDT": [
+   "2021-01-28",
+   false
+  ],
+  "MATICUSDT": [
+   "2020-10-22",
+   false
+  ],
+  "MBLUSDT": [
+   "2023-11-14",
+   false
+  ],
+  "RNDRUSDT": [
+   "2023-02-03",
+   false
+  ],
+  "SRMUSDT": [
+   "2020-09-05",
+   false
+  ],
+  "SXPUSDT": [
+   "2020-07-21",
+   false
+  ],
+  "TOMOUSDT": [
+   "2020-10-12",
+   false
+  ],
+  "YFIIUSDT": [
+   "2020-09-03",
+   false
+  ]
+ },
+ "nati_non_COIN": [],
+ "nati_RWA_o_senza_etichetta": {
+  "42USDT": [],
+  "B3USDT": [],
+  "CFGUSDT": [
+   "RWA",
+   "Crypto"
+  ],
+  "COMMONUSDT": [],
+  "CUDISUSDT": [],
+  "IRUSDT": [],
+  "MANTRAUSDT": [
+   "RWA",
+   "Crypto"
+  ],
+  "RLSUSDT": [],
+  "RVVUSDT": [],
+  "VFYUSDT": []
+ },
+ "non_monete_tolte": [
+  "ABBVUSDT",
+  "AKAMUSDT",
+  "ALLUSDT",
+  "AMCUSDT",
+  "AMDLUSDT",
+  "AMGNUSDT",
+  "ANTUSDT",
+  "ARTYUSDT",
+  "BACUSDT",
+  "BBXUSDT",
+  "BEUSDT",
+  "BNCUSDT",
+  "BOTUSDT",
+  "BSPUSDT",
+  "BWETUSDT",
+  "BXUSDT",
+  "CATUSDT",
+  "CCJUSDT",
+  "CEGUSDT",
+  "CYPHUSDT",
+  "EIDOUSDT",
+  "EQTUSDT",
+  "ETNUSDT",
+  "EWTUSDT",
+  "EWZSUSDT",
+  "FLEXUSDT",
+  "FRHCUSDT",
+  "FWDIUSDT",
+  "GPROUSDT",
+  "GSUSDT",
+  "HDUSDT",
+  "HK1888USDT",
+  "IBITUSDT",
+  "IBKRUSDT",
+  "IGVUSDT",
+  "JNJUSDT",
+  "KOUSDT",
+  "KSTRUSDT",
+  "LYTEUSDT",
+  "MCDUSDT",
+  "MDTUSDT",
+  "MELIUSDT",
+  "MOONSHOTUSDT",
+  "MPUSDT",
+  "MSTUUSDT",
+  "MUUUSDT",
+  "MVLLUSDT",
+  "NIOUSDT",
+  "NUUSDT",
+  "OURAUSDT",
+  "OXYUSDT",
+  "PATHUSDT",
+  "PAYPUSDT",
+  "PENGUSDT",
+  "PFEUSDT",
+  "QNTXUSDT",
+  "RAMUSDT",
+  "RDWUSDT",
+  "RUMUSDT",
+  "SECZUSDT",
+  "SHAZUSDT",
+  "SKDDUSDT",
+  "SKUUUSDT",
+  "SMRUSDT",
+  "SNPSUSDT",
+  "SNXXUSDT",
+  "SOXXUSDT",
+  "STMUSDT",
+  "STRCUSDT",
+  "STXXUSDT",
+  "TBTUSDT",
+  "TEAMUSDT",
+  "USARUSDT",
+  "USDEXUSDT",
+  "VKTXUSDT",
+  "VRTUSDT",
+  "VSTUSDT",
+  "VUSDT",
+  "WENUSDT",
+  "XIAOMIUSDT",
+  "ZCSHUSDT",
+  "ZHONGJIUSDT",
+  "ZMUSDT",
+  "ZSUSDT"
+ ]
+}

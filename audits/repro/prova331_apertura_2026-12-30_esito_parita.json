@@ -1,0 +1,192 @@
+{
+ "costanti": {
+  "Q": 0.2,
+  "LEVA": 1.5,
+  "PASSO": 0.0021,
+  "VARIANTI": {
+   "A": 3,
+   "B": 1,
+   "C": 7
+  },
+  "TAGLIA": 50.0,
+  "TETTO": 20,
+  "MIN_BTC": 100.0,
+  "PER_MONETA": {
+   "A": 50.0,
+   "B": 50.0,
+   "C": 10.0
+  },
+  "MM": 1.5,
+  "STOP": 0.65
+ },
+ "originale_contro_salvata": {
+  "F5": 3.811811977172397e-13,
+  "F5T": 4.4853010194856324e-13
+ },
+ "costanti_uguali_dopo_import": true,
+ "programma_contro_salvata": {
+  "F5": 3.811811977172397e-13,
+  "F5T": 4.4853010194856324e-13
+ },
+ "compagne_c": [
+  0.0,
+  0.0
+ ],
+ "compagne_u": [
+  0.0,
+  0.0
+ ],
+ "compagne_lordo": [
+  0.0,
+  0.0
+ ],
+ "compagne_spese": [
+  0.0,
+  0.0
+ ],
+ "compagne_funding": [
+  0.0,
+  0.0
+ ],
+ "F5": {
+  "versione": {
+   "composto": 39.04783889841187,
+   "annuo": 1.5156184502453391,
+   "sharpe": 2.416004406046727,
+   "discesa": -0.31601778269149505,
+   "per_anno": {
+    "2021": 5.283623391170034,
+    "2022": 0.6414037696920947,
+    "2023": 0.47363216497237803,
+    "2024": 1.6349017062200417
+   },
+   "settimana_peggiore": -0.18315664116106978,
+   "settimane": 208
+  },
+  "base": {
+   "composto": 28.188759928237044,
+   "annuo": 1.3243627728985476,
+   "sharpe": 2.039745727454822,
+   "discesa": -0.4045683953852256,
+   "per_anno": {
+    "2021": 4.053523862602818,
+    "2022": 0.6047661949993903,
+    "2023": 0.5077829620163723,
+    "2024": 1.3871006175646712
+   },
+   "settimana_peggiore": -0.27411863444228035,
+   "settimane": 208
+  },
+  "base_piu_btc": {
+   "composto": 19.380912353142026,
+   "annuo": 1.1247405450368917,
+   "sharpe": 2.199558797808994,
+   "discesa": -0.2610651378738251,
+   "per_anno": {
+    "2021": 3.1412878124051877,
+    "2022": 0.2073521553468194,
+    "2023": 0.6964118129156536,
+    "2024": 1.4028295115874299
+   },
+   "settimana_peggiore": -0.17529055058695175,
+   "settimane": 208
+  },
+  "guadagno_sharpe": 0.37625867859190487,
+  "criterio": {
+   "punti": {
+    "1_conto_positivo": true,
+    "2_annuo_e_sharpe_sopra_F5": true,
+    "3_discesa_entro_2_punti": true,
+    "4_compagne_in_guadagno": true,
+    "5_sharpe_sopra_F5_piu_bitcoin": true,
+    "6_guadagno_in_piu_senza_la_migliore": true
+   },
+   "passa": true,
+   "compagne_composto": 1.0265687212786618,
+   "compagne_somma": 0.7375037615965836,
+   "settimane_F5_sotto_-5": 21,
+   "compagne_media_in_quelle": 0.013520236200463064,
+   "guadagno_in_piu_senza_la_migliore": 5.075614652713583,
+   "settimana_migliore": "2021-02-08",
+   "somma_differenze_senza_la_migliore": 0.06525761197212077
+  },
+  "un_giorno_di_ritardo": {
+   "versione": {
+    "composto": 22.16263196856026,
+    "annuo": 1.19379971981019,
+    "sharpe": 2.1475830280434622,
+    "discesa": -0.34029300070123014,
+    "per_anno": {
+     "2021": 3.6969978069616394,
+     "2022": 0.5766285588781477,
+     "2023": 0.4240368606169933,
+     "2024": 1.1964277866581532
+    },
+    "settimana_peggiore": -0.18507098138095335,
+    "settimane": 208
+   },
+   "criterio": {
+    "punti": {
+     "1_conto_positivo": true,
+     "2_annuo_e_sharpe_sopra_F5": false,
+     "3_discesa_entro_2_punti": true,
+     "4_compagne_in_guadagno": true,
+     "5_sharpe_sopra_F5_piu_bitcoin": false,
+     "6_guadagno_in_piu_senza_la_migliore": false
+    },
+    "passa": false,
+    "compagne_composto": 0.3167748046442902,
+    "compagne_somma": 0.3008180852940979,
+    "settimane_F5_sotto_-5": 21,
+    "compagne_media_in_quelle": 0.008525461075876458,
+    "guadagno_in_piu_senza_la_migliore": -12.23733374815981,
+    "settimana_migliore": "2021-02-08",
+    "somma_differenze_senza_la_migliore": -0.4522989519737447
+   }
+  }
+ },
+ "stop_conto": {
+  "stop": [],
+  "stop_base_sola": [
+   [
+    "2021-02-13",
+    3
+   ],
+   [
+    "2024-01-12",
+    14
+   ]
+  ],
+  "controllo_base_sola_scarto_massimo": 4.440892098500626e-16
+ },
+ "settimane_scarto": 0.0,
+ "criterio_a_mano": {
+  "annuo": [
+   1.5156184502453391,
+   1.3243627728985476
+  ],
+  "sharpe": [
+   2.416004406046727,
+   2.039745727454822,
+   2.2004832813475708
+  ],
+  "discesa": [
+   -0.31601778269149505,
+   -0.4045683953852256
+  ],
+  "punti": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "compagne": [
+   1.0265687212786618,
+   0.013520236200463064,
+   21
+  ],
+  "sesto": 5.075614652713583
+ }
+}

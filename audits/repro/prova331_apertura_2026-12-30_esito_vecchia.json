@@ -1,0 +1,50 @@
+{
+ "F5": {
+  "monete_tolte": 15,
+  "monete_settimana_tolte": 56,
+  "stop": [
+   [
+    "2021-02-13",
+    3
+   ],
+   [
+    "2024-01-12",
+    14
+   ]
+  ],
+  "scarto_massimo_giorno": 0.011021240770969233,
+  "giorni_oltre_0,0001": 69,
+  "stat": {
+   "monete_settimana": 10236,
+   "senza_candele_orarie": 56,
+   "quota_peso_senza_candele_orarie": 0.003983143191005525,
+   "ore_mancanti_dentro": 2476,
+   "monete_giorno_tenute": 71652,
+   "con_funding_stimato": 212
+  }
+ },
+ "F5T": {
+  "monete_tolte": 15,
+  "monete_settimana_tolte": 56,
+  "stop": [
+   [
+    "2021-02-13",
+    3
+   ],
+   [
+    "2021-09-02",
+    21
+   ]
+  ],
+  "scarto_massimo_giorno": 0.009966077905694558,
+  "giorni_oltre_0,0001": 54,
+  "stat": {
+   "monete_settimana": 7720,
+   "senza_candele_orarie": 39,
+   "quota_peso_senza_candele_orarie": 0.00409947518996056,
+   "ore_mancanti_dentro": 2455,
+   "monete_giorno_tenute": 54040,
+   "con_funding_stimato": 149
+  }
+ }
+}

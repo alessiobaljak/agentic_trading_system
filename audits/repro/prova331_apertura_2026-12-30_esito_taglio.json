@@ -1,0 +1,35 @@
+{
+ "F5_giorni_versione": {
+  "giorni_diversi": 0,
+  "primo": null,
+  "su": 420
+ },
+ "F5_giorni_base": {
+  "giorni_diversi": 0,
+  "primo": null,
+  "su": 420
+ },
+ "F5T_giorni_versione": {
+  "giorni_diversi": 0,
+  "primo": null,
+  "su": 420
+ },
+ "F5T_giorni_base": {
+  "giorni_diversi": 0,
+  "primo": null,
+  "su": 420
+ },
+ "sorelle": {
+  "giorni_diversi": 0,
+  "primo": null,
+  "max": 0.0
+ },
+ "sorelle_carico": 0.0,
+ "marea": {
+  "giorni_diversi": 0,
+  "primo": null,
+  "max": 0.0
+ },
+ "marea_carico": 0.0,
+ "quota_btc": "riportata nel criterio"
+}
