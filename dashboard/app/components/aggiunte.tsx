@@ -3,12 +3,15 @@
 import { useStatoCrypto } from '../lib/strategie';
 import type { Area, Pagina, PropsPagina } from './aree';
 import Agenti from './agenti/Agenti';
-import QuadroAzioni from './quadro/QuadroAzioni';
+import DettagliAzioni from './dettagli/DettagliAzioni';
+import Domande, { ContoDomande } from './domande/Domande';
 import { useAzioni } from './stock/dati';
+import StrategieAzioni from './strategie/StrategieAzioni';
 
 /**
- * Quello che le due aree hanno in comune e che si aggiunge da fuori (30 dicembre 2026): la pagina «Agenti», uguale per crypto e azioni, e il quadro in cima
- * alle Strategie delle azioni (quello delle crypto sta nella loro pagina). I file in `stock/` restano della sessione delle azioni.
+ * Quello che le due aree hanno in comune e che si aggiunge da fuori (30 dicembre 2026): la pagina «Agenti», uguale per crypto e azioni, e le pagine Strategie e
+ * Dettagli delle azioni con la stessa cornice delle crypto (strategie/StrategieAzioni.tsx, dettagli/DettagliAzioni.tsx). Leggono i dati e i pannelli dei conti
+ * da `stock/`, che resta della sessione delle azioni: `stock/Strategie.tsx` e `stock/Dettagli.tsx` non si vedono più.
  */
 function AgentiCrypto() {
   return <Agenti area="crypto" battito={useStatoCrypto().battito} />;
@@ -28,16 +31,24 @@ const pagina = (Contenuto: Pagina['Contenuto']): Pagina => ({
   ),
 });
 
-/** La pagina «Agenti» dopo i Dettagli, e sopra le Strategie quello che si passa in `sopra`. */
-function conAgenti(area: Area, Contenuto: Pagina['Contenuto'], Sopra?: () => JSX.Element): Area {
-  const pagine = area.pagine.map((p) => {
-    if (p.id !== 'strategie' || !Sopra) return p;
-    const Sotto = p.Contenuto;
-    return { ...p, Contenuto: (props: PropsPagina) => <><Sopra /><Sotto {...props} /></> };
-  });
+const domande = (area: 'crypto' | 'azioni'): Pagina => ({
+  id: 'domande', nome: 'Domande', Contenuto: () => <Domande area={area} />, Conto: () => <ContoDomande area={area} />,
+  icona: (
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M4 5h16v11H9l-5 4V5z" /><path d="M10 9a2 2 0 1 1 2.6 1.9c-.4.2-.6.5-.6 1M12 13.7v.01" />
+    </svg>
+  ),
+});
+
+/** Le pagine «Agenti» e «Domande per te» dopo i Dettagli, e al posto delle pagine con lo stesso nome quelle in `nuove`. */
+function conAgenti(area: Area, Contenuto: Pagina['Contenuto'], nuove: Record<string, Pagina['Contenuto']> = {}): Area {
+  const pagine = area.pagine.map((p) => (nuove[p.id] ? { ...p, Contenuto: nuove[p.id] } : p));
   const dopo = pagine.findIndex((p) => p.id === 'dettagli') + 1;
-  return { ...area, pagine: [...pagine.slice(0, dopo), pagina(Contenuto), ...pagine.slice(dopo)] };
+  return { ...area, pagine: [...pagine.slice(0, dopo), pagina(Contenuto), domande(area.id === 'azioni' ? 'azioni' : 'crypto'), ...pagine.slice(dopo)] };
 }
 
 export const conAggiunteCrypto = (area: Area) => conAgenti(area, AgentiCrypto);
-export const conAggiunteAzioni = (area: Area) => conAgenti(area, AgentiAzioni, QuadroAzioni);
+export const conAggiunteAzioni = (area: Area) => conAgenti(area, AgentiAzioni, {
+  strategie: () => <StrategieAzioni />,
+  dettagli: ({ resto, vai }: PropsPagina) => <DettagliAzioni pagina={resto[0]} onPagina={(p) => vai([p])} />,
+});

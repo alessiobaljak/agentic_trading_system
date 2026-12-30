@@ -58,17 +58,8 @@ export default function MesePerMese({ dati, pieno = [PIENO_SU, PIENO_GIU], chi =
   const mediano = interi.length ? (interi[Math.floor((interi.length - 1) / 2)].r + interi[Math.ceil((interi.length - 1) / 2)].r) / 2 : null;
   const nome = (k: string) => `${MESI[Number(k.slice(5)) - 1].toLowerCase()} ${k.slice(0, 4)}`;
   return (
-    <>
-      <div className="cr-riquadri">
-        <div className="cr-riquadro"><span>Mesi in guadagno</span><b>{su} su {elenco.length}</b></div>
-        {mediano != null && <div className="cr-riquadro"><span>Il mese tipico</span><b>{numero(mediano, 1)}%</b></div>}
-        {interi.length > 0 && (
-          <>
-            <div className="cr-riquadro"><span>Il migliore, {nome(interi[interi.length - 1].k)}</span><b>{numero(interi[interi.length - 1].r, 1)}%</b></div>
-            <div className="cr-riquadro"><span>Il peggiore, {nome(interi[0].k)}</span><b>{numero(interi[0].r, 1)}%</b></div>
-          </>
-        )}
-      </div>
+    <div className="dt-mesi">
+      <div className="cr-scorre">
       <table className="cr-mesi">
         <thead>
           <tr><th scope="col"><span className="cr-solo-lettore">Mese</span></th>{anni.map((a) => <th key={a} scope="col">{a}</th>)}</tr>
@@ -100,6 +91,18 @@ export default function MesePerMese({ dati, pieno = [PIENO_SU, PIENO_GIU], chi =
           ))}</tr>
         </tfoot>
       </table>
+      </div>
+      <div className="dt-mesi-lato">
+      <div className="cr-riquadri">
+        <div className="cr-riquadro"><span>Mesi in guadagno</span><b>{su} su {elenco.length}</b></div>
+        {mediano != null && <div className="cr-riquadro"><span>Il mese tipico</span><b>{numero(mediano, 1)}%</b></div>}
+        {interi.length > 0 && (
+          <>
+            <div className="cr-riquadro"><span>Il migliore, {nome(interi[interi.length - 1].k)}</span><b>{numero(interi[interi.length - 1].r, 1)}%</b></div>
+            <div className="cr-riquadro"><span>Il peggiore, {nome(interi[0].k)}</span><b>{numero(interi[0].r, 1)}%</b></div>
+          </>
+        )}
+      </div>
       <p className="cr-sotto cr-mesi-nota">
         {primoVero ? (
           <><span className="cr-mesi-cornice" aria-hidden="true" /> Con la cornice: ci sono giorni veri del {chi}, dal {giornoBreve(primoVero)}. Gli altri mesi
@@ -112,6 +115,7 @@ export default function MesePerMese({ dati, pieno = [PIENO_SU, PIENO_GIU], chi =
         {avviso ?? 'Le cifre molto grandi non sono realistiche: con tanti soldi i tuoi stessi ordini muoverebbero il prezzo.'}
       </p>
       {nota && <p className="cr-sotto cr-mesi-nota">{nota}</p>}
-    </>
+      </div>
+    </div>
   );
 }

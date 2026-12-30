@@ -47,6 +47,8 @@ Una cosa non si può cancellare: sappiamo già com'è andato il mercato nel 2025
    **Nessuna eccezione all'ordine (29 dicembre 2026)**: sviluppo → esame e revisione → periodo chiuso → paper. Se le regole della prova o il revisore dicono di non aprire,
    la strategia **non entra nel paper**: si chiede al proprietario. Il 28 dicembre la sessione ha messo nel paper le prove 302 e 305 senza questo passo, e il proprietario l'ha
    chiamato «errore gravissimo di processo»: da allora lo controlla `tests/test_paper_dopo_il_periodo_chiuso.py`.
+   **Si apre in automatico (il proprietario, 30 dicembre 2026: «se una strategia passa 2021-2024 apri in auto, non chiudere»)**: passato l'esame e avuto il PASS del revisore, la sessione apre il 2025-2026 nello stesso giro, senza chiedere. Gli altri controlli (gli anni 2018-2020, un giorno di
+   ritardo, l'incertezza sul guadagno) **informano e non bloccano**: si scrivono accanto al risultato, non chiudono un'idea che è passata. Se mancano uno o due criteri, la domanda va nella dashboard («Domande per te», `domande/`), con un consiglio, e l'idea resta aperta finché lui non risponde. L'ordine non cambia: 2021-2024, 2025-2026, paper.
 5. **L'apertura vale per una prova sola.** Le altre prove continuano a non vedere il periodo chiuso, e i suoi risultati di una prova non si
    usano per scrivere le regole di altre (strategy-scout e strategy-researcher non leggono i file `vault_` e `aperture.json` per le idee).
 6. Un'idea che ha dati solo dal 2025 (per esempio le notizie o le posizioni di Hyperliquid raccolte dal 30 ottobre 2026) non ha periodo di

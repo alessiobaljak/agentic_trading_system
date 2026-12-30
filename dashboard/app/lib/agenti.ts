@@ -50,7 +50,7 @@ const DEF = (area: AreaAgenti): DefAgente[] => [
   { id: 'confronto', nome: 'Controllore dei conti', ruolo: 'Confronta quello che paper e demo hanno fatto davvero con quello che la ricerca prevede.',
     riceve: 'i conti della settimana', consegna: 'le differenze, e da dove vengono', quando: 'Ogni lunedì, e sempre prima dei soldi veri.' },
   { id: 'miglioratore', nome: 'Miglioratore', ruolo: 'Prova versioni migliori delle strategie che girano già. L\'originale non si tocca mai.',
-    riceve: 'le strategie in corso', consegna: 'una variante da mettere accanto', quando: 'Quando c\'è un passo vero da fare.' },
+    riceve: 'le strategie in corso', consegna: 'una variante da mettere accanto', quando: area === 'crypto' ? 'Ogni mattina, un passo alla volta.' : 'Quando la sessione delle azioni lo chiama.' },
   { id: 'allocatore', nome: 'Allocatore', ruolo: 'Dice quale strategia usare e con quanto capitale. Propone, non esegue.', riceve: 'i confronti della settimana',
     consegna: 'una proposta per te', quando: 'Ogni lunedì, dopo il controllore dei conti.' },
 ];
@@ -139,25 +139,30 @@ export function eventiDi(s: Salvataggio): Evento[] {
   let prima = '';
   for (const p of puliti) {
     // «329: punti chiusi» dopo «prove 325 e 327: regole»: il numero da solo eredita la parola «prova»
-    const pezzo = /^\d{3}\b/.test(p) && /prov/.test(prima) ? `prova ${p}` : p;
-    prima = `${prima} ${pezzo}`;
+    const intero = /^\d{3}\b/.test(p) && /prov/.test(prima) ? `prova ${p}` : p;
+    prima = `${prima} ${intero}`;
+    // «prova 338 (miglioratore): regole scritte prima»: la prova la porta avanti lui
+    const migliora = /\(miglioratore\)/i.test(intero);
+    const pezzo = intero.replace(/\s*\(miglioratore\)/i, '');
     const prove = numeriDiProva(pezzo);
     const regista = RE.regista.test(pezzo) || indizi.includes('regista');
+    const chi: IdAgente = migliora ? 'miglioratore' : regista ? 'regista' : 'ricercatore';
+    const autore: IdAgente = chi === 'ricercatore' ? 'scout' : chi;
     if (prove.length && RE.controllo.test(pezzo)) {
-      metti(regista ? 'regista' : 'ricercatore', 'sessione', pezzo, { prove, fase: 'controllo' });
-      metti('sessione', regista ? 'regista' : 'ricercatore', `via al calcolo per ${quali(prove)}`, { prove, implicito: true });
+      metti(chi, 'sessione', pezzo, { prove, fase: 'controllo' });
+      metti('sessione', chi, `via al calcolo per ${quali(prove)}`, { prove, implicito: true });
     } else if (prove.length && RE.revisione.test(pezzo) && !RE.regole.test(pezzo)) {
       metti('revisore', 'sessione', pezzo, { prove, fase: 'revisione', esito: RE.no.test(pezzo) ? 'no' : /PASS|pass/.test(pezzo) ? 'passa' : undefined });
     } else if (prove.length && RE.regole.test(pezzo)) {
-      metti(regista ? 'regista' : 'scout', 'sessione', pezzo, { prove, fase: 'regole' });
-      metti('sessione', regista ? 'regista' : 'ricercatore', `affida ${quali(prove)}`, { prove, implicito: true });
+      metti(autore, 'sessione', pezzo, { prove, fase: 'regole' });
+      metti('sessione', chi, `affida ${quali(prove)}`, { prove, implicito: true });
     } else if (prove.length && RE.dati.test(pezzo)) {
       metti('sessione', 'ricercatore', pezzo, { prove });
     } else if (prove.length && RE.chiusi.test(pezzo) && !/: no\b/.test(pezzo)) {
       metti('ricercatore', 'sessione', pezzo, { prove, fase: 'chiusi', esito: RE.no.test(pezzo) ? 'no' : /passa/i.test(pezzo) ? 'passa' : undefined });
     } else if (prove.length && (RE.no.test(pezzo) || RE.quasi.test(pezzo) || /passa|%/.test(pezzo))) {
       const esito: Esito = RE.no.test(pezzo) ? 'no' : /passa/.test(pezzo) && !RE.quasi.test(pezzo) ? 'passa' : 'quasi';
-      metti(regista ? 'regista' : 'ricercatore', 'sessione', pezzo, { prove, fase: 'calcolo', esito });
+      metti(chi, 'sessione', pezzo, { prove, fase: 'calcolo', esito });
       if (esito !== 'no') metti('sessione', 'revisore', `chiede di controllare ${quali(prove)}`, { prove, implicito: true });
     } else if (RE.ordini.test(pezzo)) metti('ordini', 'sessione', pezzo);
     else if (RE.confronto.test(pezzo)) metti('confronto', 'sessione', pezzo);
@@ -187,7 +192,8 @@ export interface Percorso {
   esito: Esito | null;
   /** l'istante dell'ultimo passo */
   ultimo: number;
-  daRegista: boolean;
+  /** chi la porta avanti: il ricercatore, o il regista e il miglioratore per le loro */
+  di: 'ricercatore' | 'regista' | 'miglioratore';
 }
 /** Una prova con le regole salvate da più di così, senza risultato, non è «in corso»: è ferma o è stata chiusa senza dirlo nel titolo. */
 const IN_CORSO_S = 10 * 3600;
@@ -215,10 +221,10 @@ export function percorsi(eventi: Evento[], finoA: number): Percorso[] {
   for (const e of eventi) {
     if (e.t > finoA || !e.fase) continue;
     for (const n of e.prove) {
-      const x = p.get(n) ?? { numero: n, nome: null, passi: {}, esito: null, ultimo: 0, daRegista: false };
+      const x: Percorso = p.get(n) ?? { numero: n, nome: null, passi: {}, esito: null, ultimo: 0, di: 'ricercatore' };
       x.passi[e.fase] ??= e.t;
       if (e.esito) x.esito = e.esito;
-      if (e.da === 'regista') x.daRegista = true;
+      if (e.da === 'regista' || e.da === 'miglioratore') x.di = e.da;
       x.ultimo = Math.max(x.ultimo, e.t);
       x.nome ??= nomeDi(e, n);
       p.set(n, x);
@@ -241,6 +247,8 @@ export interface SituazioneAgente {
   /** quante consegne nelle 24 ore prima */
   oggi: number;
   settimana: number;
+  /** la prossima volta che lavora di sicuro (i giri fissi), in secondi */
+  prossimo: number | null;
 }
 
 /** Cosa fa ogni agente in un istante (adesso, o un momento della giornata che si rivede). */
@@ -251,9 +259,11 @@ export function situazione(area: AreaAgenti, eventi: Evento[], quando: number): 
   for (const a of agentiDi(area)) {
     const suoi = eventi.filter((e) => e.da === a.id && e.t <= quando && !e.implicito);
     const ultimo = suoi[suoi.length - 1] ?? null;
-    const sue = corso.filter((x) => (a.id === 'regista' ? x.daRegista : a.id === 'ricercatore' && !x.daRegista));
+    const sue = corso.filter((x) => x.di === a.id);
     const da = ultimo ? quando - ultimo.t : Infinity;
-    let stato: StatoAgente = ultimo ? (da < 15 * 60 ? 'consegnato' : 'pronto') : 'fermo';
+    const giri = GIRI[area].filter((g) => g.chi === a.id).map((g) => prossimaVolta(g, quando));
+    const prossimo = giri.length ? Math.min(...giri) : null;
+    let stato: StatoAgente = ultimo && da < 15 * 60 ? 'consegnato' : ultimo || prossimo ? 'pronto' : 'fermo';
     let frase = ultimo ? ultimo.testo : 'Nessuna consegna negli ultimi giorni.';
     if (sue.length) {
       stato = 'lavora';
@@ -268,7 +278,7 @@ export function situazione(area: AreaAgenti, eventi: Evento[], quando: number): 
       stato = 'lavora';
       frase = `Segue ${quali(corso.map((x) => x.numero))} in corso`;
     } else if (a.id === 'macchina') stato = 'lavora';
-    out[a.id] = { stato, frase, ultimo, oggi: suoi.filter((e) => e.t > quando - 86400).length, settimana: suoi.filter((e) => e.t > quando - 7 * 86400).length };
+    out[a.id] = { stato, frase, ultimo, oggi: suoi.filter((e) => e.t > quando - 86400).length, settimana: suoi.filter((e) => e.t > quando - 7 * 86400).length, prossimo };
   }
   return out;
 }
@@ -282,13 +292,18 @@ export const GIRI: Record<AreaAgenti, Giro[]> = {
     { nome: 'Il bot decide G1', chi: 'macchina', ore: [[0, 0]], fuso: 'UTC' },
     { nome: 'Conti del mattino', chi: 'sessione', ore: [[6, 13]], fuso: 'UTC' },
     { nome: 'Il bot decide F5', chi: 'macchina', ore: [[0, 5]], fuso: 'UTC', soloLunedi: true },
+    { nome: 'Migliora le strategie in corso', chi: 'miglioratore', ore: [[8, 17]], fuso: 'UTC' },
     { nome: 'Confronto della settimana', chi: 'confronto', ore: [[8, 17]], fuso: 'UTC', soloLunedi: true },
+    { nome: 'Strategie insieme', chi: 'regista', ore: [[8, 17]], fuso: 'UTC', soloLunedi: true },
+    { nome: 'Proposta sul capitale', chi: 'allocatore', ore: [[8, 17]], fuso: 'UTC', soloLunedi: true },
   ],
   azioni: [
     { nome: 'Idee e prove', chi: 'scout', ore: [[7, 43], [11, 43], [14, 43], [20, 43]], fuso: 'Europe/Zurich' },
     { nome: 'Apre la borsa di New York', chi: 'macchina', ore: [[9, 30]], fuso: 'America/New_York' },
     { nome: 'Chiude la borsa di New York', chi: 'macchina', ore: [[16, 0]], fuso: 'America/New_York' },
     { nome: 'Confronto della settimana', chi: 'confronto', ore: [[8, 13]], fuso: 'Europe/Zurich', soloLunedi: true },
+    { nome: 'Strategie insieme', chi: 'regista', ore: [[8, 13]], fuso: 'Europe/Zurich', soloLunedi: true },
+    { nome: 'Proposta sul capitale', chi: 'allocatore', ore: [[8, 13]], fuso: 'Europe/Zurich', soloLunedi: true },
   ],
 };
 

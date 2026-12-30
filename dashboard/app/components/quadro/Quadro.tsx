@@ -8,7 +8,7 @@ import Ruota from './Ruota';
 /**
  * Il quadro in cima alla pagina Strategie (30 dicembre 2026, il proprietario: «qualcosa di più professionale tipo Jarvis ma senza perdere nessuno dei
  * dettagli»): a sinistra la ruota di oggi, a destra la classifica di tutte le strategie, che si ordina toccando una colonna. Passare su uno spicchio
- * accende la riga, e viceversa. Le schede con tutti i dettagli restano sotto. Uguale per crypto e azioni: cambiano solo le voci.
+ * accende la riga, e viceversa. Il resto di ogni strategia sta in Dettagli. Uguale per crypto e azioni: cambiano solo le voci.
  */
 export interface VoceQuadro {
   chiave: string;
@@ -22,11 +22,11 @@ export interface VoceQuadro {
   oggi: number | null;
   sette: number | null;
   inizio: number | null;
-  /** la caduta più grande da un massimo (numero negativo) */
-  discesa: number | null;
+  /** l'ultima colonna: giorni in guadagno per le crypto, punti contro la borsa per le azioni */
+  ultima: { numero: number | null; testo: string; segno?: boolean };
   serie: Giorni;
 }
-type Colonna = 'valore' | 'oggi' | 'sette' | 'inizio' | 'discesa';
+type Colonna = 'valore' | 'oggi' | 'sette' | 'inizio' | 'ultima';
 
 function Curvina({ serie, colore }: { serie: Giorni; colore: string }) {
   const v = Object.keys(serie).sort().slice(-30).map((g) => serie[g]);
@@ -45,10 +45,11 @@ function Curvina({ serie, colore }: { serie: Giorni; colore: string }) {
 
 const cls = (x: number | null) => (x == null || Math.abs(x) < 0.00005 ? undefined : x > 0 ? 'cr-su' : 'cr-giu');
 
-export default function Quadro({ voci, nomeOggi, quando, eta, soglia = 900, nota }: {
+export default function Quadro({ voci, nomeOggi, nomeUltima, quando, eta, soglia = 900, nota }: {
   voci: VoceQuadro[];
   /** il nome della colonna del giorno: «Oggi» o «Ultimo giorno» */
   nomeOggi: string;
+  nomeUltima: string;
   quando: string;
   eta: number | null;
   soglia?: number;
@@ -58,11 +59,11 @@ export default function Quadro({ voci, nomeOggi, quando, eta, soglia = 900, nota
   const [ordine, setOrdine] = useState<{ di: Colonna; giu: boolean }>({ di: 'oggi', giu: true });
   const colonne: { id: Colonna; nome: string; cls?: string }[] = [
     { id: 'valore', nome: 'Valore', cls: 'q-largo' }, { id: 'oggi', nome: nomeOggi }, { id: 'sette', nome: '7 giorni' }, { id: 'inizio', nome: "Dall'inizio" },
-    { id: 'discesa', nome: 'Discesa', cls: 'q-largo' },
+    { id: 'ultima', nome: nomeUltima, cls: 'q-largo' },
   ];
   // il valore si ordina in rapporto alla partenza: 1.000 USDT e 10.000 dollari non si confrontano
   const righe = useMemo(() => {
-    const n = (v: VoceQuadro) => (ordine.di === 'valore' ? v.inizio : v[ordine.di]);
+    const n = (v: VoceQuadro) => (ordine.di === 'valore' ? v.inizio : ordine.di === 'ultima' ? v.ultima.numero : v[ordine.di]);
     return [...voci].sort((a, b) => {
       const [x, y] = [n(a), n(b)];
       if (x == null || y == null) return x == null ? (y == null ? 0 : 1) : -1;
@@ -102,7 +103,7 @@ export default function Quadro({ voci, nomeOggi, quando, eta, soglia = 900, nota
                 <td className={cls(v.oggi)}>{pct(v.oggi)}</td>
                 <td className={cls(v.sette)}>{pct(v.sette)}</td>
                 <td className={cls(v.inizio)}>{pct(v.inizio)}</td>
-                <td className="q-largo">{pct(v.discesa)}</td>
+                <td className={`q-largo ${v.ultima.segno ? cls(v.ultima.numero) ?? '' : ''}`}>{v.ultima.testo}</td>
               </tr>
             ))}
           </tbody>

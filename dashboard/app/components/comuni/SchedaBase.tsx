@@ -76,6 +76,8 @@ export interface PropsSchedaBase {
   righeExtra?: ReactNode;
   /** comandi o altro sotto la scheda (per esempio i pulsanti del demo) */
   children?: ReactNode;
+  /** vero dove i numeri stanno già nella classifica sopra (la pagina Strategie dal 30 dicembre 2026): niente valore, riquadri, descrizione e partenza */
+  senzaNumeri?: boolean;
 }
 
 export default function SchedaBase(p: PropsSchedaBase) {
@@ -83,9 +85,9 @@ export default function SchedaBase(p: PropsSchedaBase) {
   const vecchio = p.aggiornatoTesto == null && m.aggiornato != null && p.adesso - m.aggiornato > VECCHIO_S;
   return (
     <article className="cr-scheda" data-tipo={p.tipo} style={{ '--colore-scheda': p.colore } as CSSProperties}>
-      <TestaScheda nome={p.nome} colore={p.colore} tipo={p.tipo} etichetta={p.etichetta} descrizione={p.descrizione} />
+      <TestaScheda nome={p.nome} colore={p.colore} tipo={p.tipo} etichetta={p.etichetta} descrizione={p.senzaNumeri ? undefined : p.descrizione} />
 
-      <div className="cr-valore">
+      {!p.senzaNumeri && <><div className="cr-valore">
         <span className="cr-valore-num">{soldi(m.valore, p.unita)}</span>
         <span className="cr-valore-delta">
           <Delta x={m.dallInizio} /> <small>dall&apos;inizio</small>
@@ -105,17 +107,17 @@ export default function SchedaBase(p: PropsSchedaBase) {
           <dt>Giorni in guadagno</dt>
           <dd>{m.giorniTot ? `${m.giorniSu} su ${m.giorniTot}` : '—'}</dd>
         </div>
-      </dl>
+      </dl></>}
 
       <div className="cr-righe">
         {p.stato && p.stato !== 'acceso' && <span className="cr-vecchio">Stato: {p.stato}</span>}
         {p.posizioni}
         {p.ultimoRibilancio && <span>{p.ultimoRibilancio.etichetta ?? 'Ultimo ribilancio'}: {p.ultimoRibilancio.testo}</span>}
         <span>
-          {p.partenza}
-          {p.partenza ? ' · ' : null}
+          {!p.senzaNumeri && p.partenza}
+          {!p.senzaNumeri && p.partenza ? ' · ' : null}
           <span className={vecchio ? 'cr-vecchio' : undefined}>
-            {p.aggiornatoTesto ?? <>{vecchio ? 'dato vecchio: ' : ''}aggiornato {m.aggiornato ? durataFa(p.adesso, m.aggiornato) : '—'}</>}
+            {p.aggiornatoTesto ?? <>{vecchio ? 'dato vecchio: ' : ''}{p.senzaNumeri && !vecchio ? 'Aggiornato' : 'aggiornato'} {m.aggiornato ? durataFa(p.adesso, m.aggiornato) : '—'}</>}
           </span>
         </span>
         {p.righeExtra}

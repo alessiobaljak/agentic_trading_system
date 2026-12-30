@@ -168,3 +168,5 @@ chiusure di fine settimana (non le ore). F5 al 300% da `risultati_centosettantaq
   ottobre): dentro lo sviluppo i due stop sono due soli episodi; periodo chiuso non toccato.
 * Esito: la misura **non chiude la voce**: la neutra evita entrambi gli stop e taglia la discesa di 11 punti per 8% di composto, ma su soli
   due episodi. Se la sessione principale vuole la variante, servono le regole scritte in un file nuovo (non scritte: aspetto il via).
+
+* 30 dicembre 2026 (prova 338, regole scritte, **non calcolate**: `TRECENTOTRENTOTTESIMA.md`): nel 2021-2024, in 59 lunedì su 208 meno di 5 vendute sono in discesa, il filtro sulle vendute di F5 con la tendenza si spegne e il 91% del peso venduto è su monete che salgono (conteggio, `miglioramenti/misure_f5/conta_338.json`). Tre varianti: quel peso va su Bitcoin ed Ether venduti; accanto alle originali.

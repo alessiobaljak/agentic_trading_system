@@ -6,6 +6,7 @@ import { getAuthInstance } from '../lib/firebase';
 import { STRATEGIE } from '../lib/strategie';
 import { SEZIONI_ARCHIVIO } from './Archivio';
 import { AREE, type Area } from './aree';
+import { AvvisoDomande } from './domande/Domande';
 
 /**
  * Il guscio della PLANCIA (terza tornata, 10 nov 2026; il proprietario: «la dashboard si chiama Trading Bot (magari trova un altro
@@ -217,6 +218,7 @@ export default function DashboardShell() {
           ))}
         </nav>
 
+        <AvvisoDomande area={area.id} />
         <Orologio />
 
         <div className="cr-utente">
@@ -246,6 +248,7 @@ export default function DashboardShell() {
               onClick={(e) => { e.preventDefault(); apri([area.id, p.id]); }}>
               {p.icona}
               <span>{p.nome}</span>
+              {p.Conto && <p.Conto />}
             </a>
           ))}
         </nav>

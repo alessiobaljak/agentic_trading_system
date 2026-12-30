@@ -1,30 +1,35 @@
 'use client';
 
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
+import { GIRI, prossimaVolta } from '../../lib/agenti';
 import {
   discesaMassima, mesiDellaStrategia, ordiniLimite, profittoNelPeriodo, risultatiGiornalieri, type Periodo, speseEFunding, useDettaglio, type Operazione, type RibilancioDettaglio,
 } from '../../lib/dettagli';
 import {
-  STRATEGIE, capitaleNonAncoraPartito, decideIlLunedi, defDi, giornoBreve, testoInAttesa, metriche, nomeMoneta, oraItaliana, pct, soldi, useAdesso,
-  type Confronto, type DatiRamo, type DefStrategia, type StatoRamo,
+  STRATEGIE, capitaleNonAncoraPartito, decideIlLunedi, defDi, durataFa, giornoBreve, giornoUtc, testoInAttesa, metriche, nomeMoneta, oraItaliana, pct, soldi, useAdesso, useSerie,
+  useStrategie, type Confronto, type DatiRamo, type DefStrategia, type StatoRamo,
 } from '../../lib/strategie';
 import Paper6 from '../Paper6';
+import CurveA100, { type SerieCurva } from '../comuni/CurveA100';
 import { Info } from '../comuni/Info';
 import { Pannello, Riquadro } from '../comuni/Pannello';
 import Pesi from '../comuni/Pesi';
+import Andamento from './Andamento';
 import ConfrontoGiorni from './ConfrontoGiorni';
+import { Cornice, Fatti, FraQuanto, Ritratto, type VoceElenco } from './Cornice';
 import MesePerMese from './MesePerMese';
-import Profitto, { SceltaPeriodo } from './Profitto';
-import RisultatoGiorni from './RisultatoGiorni';
 
 /**
- * La scheda «Dettagli», rifatta come la prima (seconda tornata, 10 nov 2026; il proprietario: «la sezione dettagli invece non mi
- * piace per niente troppo testo riesci a farla come la sezione strategia»): in cima si sceglie la strategia, sotto solo numeri,
- * riquadri e grafici di quella strategia (lib/dettagli.ts dice da dove arriva ogni numero). Le spiegazioni stanno nelle «i».
+ * La pagina «Dettagli» delle crypto, rifatta il 30 dicembre 2026 (il proprietario: «la sezione dettagli è rimasta come prima, riesci a rifare anche quella?
+ * [...] il grafico strategia a confronto perché sta in strategie e non dettagli?»): la prima voce mette tutte a confronto, le altre raccontano una strategia
+ * alla volta: chi è, l'andamento con i giorni, cosa tiene, l'ultimo cambio, mese per mese dal 2021. I numeri di tutte insieme stanno in Strategie.
  */
+export const CONFRONTO = 'confronto';
 export const SCELTE = STRATEGIE.filter((s) => s.tipo !== 'vero');
-
-const ETICHETTA: Record<DefStrategia['tipo'], string> = { paper: 'ordini simulati', demo: 'ordini veri · soldi finti', vero: 'soldi veri' };
+const VOCI: VoceElenco[] = [
+  { id: CONFRONTO, nome: 'Tutte a confronto', gruppo: 'Insieme' },
+  ...SCELTE.map((s) => ({ id: s.pagina, nome: s.breve, colore: s.colore, gruppo: s.tipo === 'demo' && !s.finto ? 'Ordini veri' : 'Paper' })),
+];
 
 const classe = (x: number | null | undefined) =>
   x == null || Math.abs(x) < 0.00005 ? undefined : x > 0 ? 'cr-su' : 'cr-giu';
@@ -81,12 +86,10 @@ function Ribilancio({ def, r }: { def: DefStrategia; r: RibilancioDettaglio }) {
 function ContoDemo({ s, confronto, finto }: { s: StatoRamo; confronto: Confronto | null; finto?: boolean }) {
   const dif = (confronto?.differenze ?? []) as { simbolo: string; scarto: number; voluto?: number; vero?: number }[];
   return (
-    <Pannello titolo={finto ? 'Il conto' : 'Il conto demo'} info="Lo stop chiude tutto sotto il più alto fra −35% dal massimo e il 65% del capitale di partenza.">
+    <Pannello titolo={finto ? 'Il conto' : 'Il conto demo'}>
       <div className="cr-riquadri">
-        <Riquadro nome="Stop sotto" valore={soldi(s.stop_a, 'USDT')} />
-        <Riquadro nome="Dal massimo" valore={pct(s.dal_massimo)} cls={classe(s.dal_massimo)} />
-        <Riquadro nome="Massimo" valore={soldi(s.massimo, 'USDT')} />
-        {s.saldo != null && <Riquadro nome="Saldo" valore={soldi(s.saldo, 'USDT')} />}
+        <Riquadro nome="Massimo toccato" valore={soldi(s.massimo, 'USDT')} sotto={`adesso ${pct(s.dal_massimo)}`} />
+        {s.saldo != null && <Riquadro nome="Saldo" valore={soldi(s.saldo, 'USDT')} info="I soldi senza contare i guadagni e le perdite delle posizioni aperte." />}
       </div>
       <div className="cr-etichetta-riga">
         Vere contro volute{confronto?.ora ? ` · ${oraItaliana(confronto.ora)}` : ''}
@@ -153,97 +156,102 @@ function Eventi({ aperte, chiuse }: { aperte: Operazione[]; chiuse: Operazione[]
   );
 }
 
-export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: string) => void }) {
-  const def = SCELTE.find((s) => s.ramo === ramo) ?? defDi('demo_binance');
+/** Tutte le strategie dallo stesso punto: il grafico che prima stava in Strategie, e le candidate del programma 6. */
+function TutteAConfronto() {
+  const dati = useStrategie();
+  const adesso = useAdesso();
+  const serie = useSerie(dati.rami);
+  const aggiornato = dati.rami.paper_g1?.stato?.aggiornato;
+  const curve = useMemo<SerieCurva[]>(
+    () => SCELTE.filter((s) => !s.finto).map((s) => ({ chiave: s.ramo, nome: s.breve, colore: s.colore, giorni: serie[s.ramo] ?? {} })),
+    [serie],
+  );
+  return (
+    <>
+      <CurveA100 curve={curve} oggi={giornoUtc(aggiornato ?? adesso)} periodi />
+      <Paper6 />
+    </>
+  );
+}
+
+/** Quando decide la prossima volta: F5 e le sue versioni il lunedì, G1 e le sue ogni giorno a mezzanotte UTC. */
+const prossima = (def: DefStrategia) => {
+  const giro = GIRI.crypto.find((g) => g.nome === (decideIlLunedi(def) ? 'Il bot decide F5' : 'Il bot decide G1'))!;
+  return (adesso: number) => prossimaVolta(giro, adesso);
+};
+
+function Una({ def }: { def: DefStrategia }) {
   const d = useDettaglio(def);
   const adesso = useAdesso();
-  // il periodo dei due grafici (il proprietario, 5 dic 2026: «7, 30, dall'inizio»); resta scelto cambiando strategia
   const [periodo, setPeriodo] = useState<Periodo>(30);
   const dr: DatiRamo = { stato: d.stato, giorni: d.giorni, ultimoRibilancio: null, arrivato: d.arrivato };
   const s = d.stato;
   const m = metriche(def, dr, adesso);
-  const dd = discesaMassima(def, dr);
   const { spese, funding } = speseEFunding(def, d);
   const ol = ordiniLimite(def, s);
-  const giorni = risultatiGiornalieri(def, dr, m.giornoDiOggi, periodo === 'inizio' ? Infinity : periodo);
   const profitto = profittoNelPeriodo(def, dr, m.giornoDiOggi, periodo);
-  const ultimo = profitto ? profitto.punti[profitto.punti.length - 1] : null;
-  const su = giorni.filter((g) => !g.inCorso && g.r > 0).length;
-  const chiusi = giorni.filter((g) => !g.inCorso).length;
+  const giorni = risultatiGiornalieri(def, dr, m.giornoDiOggi, Infinity);
   const eventi = def.ramo === 'paper_eventi';
   // il demo prima del primo acquisto: lo stato ha i numeri del conto intero, non quelli del conto con cui lavorerà
   const inAttesa = capitaleNonAncoraPartito(def, s);
-  const pulsante = (x: DefStrategia) => (
-    <button key={x.ramo} role="tab" aria-selected={x.ramo === def.ramo} onClick={() => onRamo(x.ramo)}>
-      <span className="cr-chiave" style={{ background: x.colore }} aria-hidden="true" />
-      {x.breve}
-    </button>
-  );
+  const conNumeri = !inAttesa && !!s && s.equity != null;
   const mesi = mesiDellaStrategia(def, inAttesa ? { ...dr, stato: null, giorni: null } : dr, m.giornoDiOggi);
+  const frase = !d.arrivato ? 'Lettura…' : inAttesa ? testoInAttesa(def, inAttesa) : conNumeri ? null : s?.stato ?? 'Spento o non ancora partito.';
+  const conto = def.tipo === 'demo' && !def.rete && conNumeri;
 
   return (
     <>
-      <nav className="cr-scelta" role="tablist" aria-label="strategia">
-        {SCELTE.map(pulsante)}
-      </nav>
-
-      <section className="cr-pannello">
-        <div className="cr-pannello-testa">
-          <span className="cr-chiave" style={{ background: def.colore }} aria-hidden="true" />
-          <h2>{def.nome}</h2>
-          <Info etichetta={`che cos'è ${def.nome}`}>{def.descrizione}</Info>
-          <span className={`cr-etichetta ${def.finto ? 'paper' : def.tipo}`}>{def.finto ? 'simulato, prezzi veri' : ETICHETTA[def.tipo]}</span>
-        </div>
-        {!d.arrivato ? <p className="cr-sotto">Lettura…</p> : inAttesa ? (
-          <p className="cr-sotto">{testoInAttesa(def, inAttesa)}</p>
-        ) : !s || s.equity == null ? (
-          <p className="cr-sotto">{s?.stato ?? 'Spento o non ancora partito'}</p>
-        ) : (
-          <div className="cr-riquadri">
-            <Riquadro nome="Valore" valore={soldi(m.valore, def.unita)} />
-            <Riquadro nome="Oggi" valore={pct(m.oggi)} cls={classe(m.oggi)} />
-            <Riquadro nome={m.setteEtichetta === '7 giorni' ? '7 giorni' : m.setteEtichetta} valore={pct(m.sette)} cls={classe(m.sette)} />
-            <Riquadro nome="Dall'inizio" valore={pct(m.dallInizio)} cls={classe(m.dallInizio)}
-              info={def.unita === 'USDT' ? `Dal capitale di partenza della fase in corso (${soldi(m.base, 'USDT', 0)}).`
-                : `Da ${soldi(m.base, '$', 0)} virtuali.`} />
-            <Riquadro nome="Discesa massima" valore={pct(dd)} cls={classe(dd)}
-              info="La caduta più grande da un massimo, sui valori di fine giorno." />
-            {spese != null && <Riquadro nome="Spese pagate" valore={soldi(spese, def.unita)}
-              info={def.finto ? 'Le commissioni di Binance: 0,02% per gli ordini in attesa, 0,05% a mercato.' : def.tipo === 'demo' ? 'Commissioni vere del conto demo, dalla partenza della fase.' : 'Commissioni simulate, dall\'inizio.'} />}
-            {funding != null && <Riquadro nome="Funding incassato" valore={soldiConSegno(funding, def.unita)} cls={classe(funding)}
-              info="Positivo: incassato; negativo: pagato." />}
-            {ol && <Riquadro nome="Ordini limite eseguiti" valore={`${ol.eseguiti} su ${ol.totali}`}
-              info="Gli ordini al prezzo fissato eseguiti entro un'ora; gli altri vanno a mercato." />}
-            {eventi ? (
-              <>
-                <Riquadro nome="Aperte" valore={(s.aperte_n3 ?? 0) + (s.aperte_e4 ?? 0)} />
-                <Riquadro nome="Chiuse" valore={s.chiuse ?? 0} />
-                {s.rendimento_medio != null && <Riquadro nome="Media chiuse" valore={pct(s.rendimento_medio)} cls={classe(s.rendimento_medio)} />}
-              </>
-            ) : (
-              <Riquadro nome="Comprate · vendute" valore={`${s.long ?? 0} · ${s.short ?? 0}`} />
-            )}
-            {def.rete && <Riquadro nome="Ordini in attesa" valore={s.ordini_in_attesa ?? 0}
-              info="Ordini d'acquisto già pronti molto sotto il prezzo, rifatti ogni ora. Diventano acquisti solo se la moneta crolla fino a lì." />}
-            {def.rete && <Riquadro nome="Operazioni chiuse" valore={s.operazioni_chiuse ?? 0} />}
-          </div>
+      <Ritratto nome={def.nome} colore={def.colore} tipo={def.finto ? 'paper' : def.tipo} etichetta={def.finto ? 'simulato, prezzi veri' : undefined}
+        descrizione={def.descrizione} valore={m.valore} unita={def.unita} inizio={m.dallInizio} frase={frase}>
+        {conNumeri && (
+          <Fatti voci={[
+            !!s!.stato && s!.stato !== 'acceso' && { nome: 'Stato', valore: s!.stato, cls: 'cr-vecchio' },
+            { nome: 'Partita con', valore: soldi(m.base, def.unita, 0), sotto: m.primoGiorno ? `il ${giornoBreve(m.primoGiorno)}` : null },
+            eventi ? { nome: 'Operazioni aperte', valore: (s!.aperte_n3 ?? 0) + (s!.aperte_e4 ?? 0) }
+              : { nome: 'Tiene', valore: `${s!.long ?? 0} comprate, ${s!.short ?? 0} vendute` },
+            eventi && { nome: 'Operazioni chiuse', valore: s!.chiuse ?? 0, sotto: s!.rendimento_medio != null ? `in media ${pct(s!.rendimento_medio)}` : null },
+            !eventi && !def.rete && { nome: 'Prossima decisione', valore: <FraQuanto calcola={prossima(def)} />, sotto: decideIlLunedi(def) ? 'il lunedì' : 'ogni notte' },
+            def.rete && { nome: 'Ordini in attesa', valore: s!.ordini_in_attesa ?? 0 },
+            def.rete && { nome: 'Operazioni chiuse', valore: s!.operazioni_chiuse ?? 0 },
+            spese != null && {
+              nome: <>Spese pagate<Info etichetta="che cosa sono le spese">{def.finto ? 'Le commissioni di Binance: 0,02% per gli ordini in attesa, 0,05% a mercato.'
+                : def.tipo === 'demo' ? 'Commissioni vere del conto demo, dalla partenza della fase.' : 'Commissioni simulate, dall\'inizio.'}</Info></>,
+              valore: soldi(spese, def.unita),
+            },
+            funding != null && { nome: <>Funding<Info etichetta="che cos'è il funding">Positivo: incassato; negativo: pagato.</Info></>, valore: soldiConSegno(funding, def.unita), cls: classe(funding) },
+            ol && { nome: <>Ordini limite<Info etichetta="che cosa sono gli ordini limite">Gli ordini al prezzo fissato eseguiti entro un&apos;ora; gli altri vanno a mercato.</Info></>, valore: `${ol.eseguiti} su ${ol.totali}` },
+            s!.aggiornato != null && { nome: 'Aggiornata', valore: durataFa(adesso, s!.aggiornato!) },
+          ]} />
         )}
-      </section>
+      </Ritratto>
 
-      {!inAttesa && profitto && ultimo && (
-        <Pannello titolo="Il profitto"
-          destra={<><b className={classe(ultimo.p)}>{pct(ultimo.p)}</b> · {soldiConSegno(ultimo.guadagno, def.unita)}</>}
-          info={profitto.dalCapitale
-            ? `Dal capitale di partenza (${soldi(Number(s?.[def.base] ?? 0), def.unita, 0)}), perché la strategia è più giovane del periodo scelto.`
-            : periodo === 'inizio' ? `Dal capitale di partenza (${soldi(Number(s?.[def.base] ?? 0), def.unita, 0)}).`
-            : `Dalla chiusura del ${giornoBreve(profitto.dal)} (UTC).`}>
-          <SceltaPeriodo periodo={periodo} onPeriodo={setPeriodo} />
-          <Profitto def={def} dati={profitto} />
-        </Pannello>
+      {!inAttesa && profitto && (
+        <Andamento def={def} profitto={profitto} giorni={giorni} discesa={discesaMassima(def, dr)} periodo={periodo} onPeriodo={setPeriodo}
+          info={`Il risultato di ogni giorno UTC è sul giorno prima; quello in corso è più chiaro. ${profitto.dalCapitale
+            ? `La curva parte dal capitale (${soldi(Number(s?.[def.base] ?? 0), def.unita, 0)}).` : `La curva parte dalla chiusura del ${giornoBreve(profitto.dal)}.`}`} />
       )}
 
+      <div className="dt-due">
+        {d.pesi && Object.keys(d.pesi).length > 0 && (
+          <Pannello titolo={def.tipo === 'demo' ? 'Le monete volute' : 'Le monete'}
+            info={def.tipo === 'demo'
+              ? `${def.finto ? 'Il conto' : 'Il demo'} segue la decisione di ${defDi(def.segue ?? 'paper_g1').nome}: questi sono i suoi pesi, in percentuale del capitale.`
+              : 'Il peso di ogni moneta, in percentuale del capitale.'}>
+            <Pesi pesi={d.pesi} />
+          </Pannello>
+        )}
+        {(d.ribilancio || conto) && (
+          <div className="dt-pila">
+            {d.ribilancio && <Ribilancio def={def} r={d.ribilancio} />}
+            {conto && <ContoDemo s={s!} confronto={d.confronto} finto={def.finto} />}
+          </div>
+        )}
+      </div>
+
+      {eventi && <Eventi aperte={d.aperte} chiuse={d.chiuse} />}
+
       {d.arrivato && mesi && (
-        <Pannello titolo="Mese per mese" destra="guadagno in % e portafoglio da 10.000"
+        <Pannello titolo="Mese per mese dal 2021"
           info={eventi
             ? 'Prima della partenza nel bot: gli eventi dal 2021 con il 5% del capitale ciascuno, il risultato diviso in parti uguali sui giorni in cui erano aperti. Poi i numeri veri del bot.'
             : def.rete ? 'La strategia rifatta sui prezzi di Binance dal 2021 al 27 dicembre 2026, con ogni ordine del 2% del conto, spese e funding. Poi i numeri veri del bot, dal 28 dicembre 2026.'
@@ -252,32 +260,16 @@ export default function Dettagli({ ramo, onRamo }: { ramo: string; onRamo: (r: s
         </Pannello>
       )}
 
-      {!inAttesa && giorni.length > 0 && (
-        <Pannello titolo="Giorno per giorno" destra={chiusi ? <>in guadagno <b>{su} su {chiusi}</b></> : null}
-          info="Il risultato di ogni giorno UTC sul giorno prima, nel periodo scelto; il giorno in corso è più chiaro.">
-          <SceltaPeriodo periodo={periodo} onPeriodo={setPeriodo} />
-          <RisultatoGiorni def={def} giorni={giorni} />
-        </Pannello>
-      )}
-
-      {d.pesi && Object.keys(d.pesi).length > 0 && (
-        <Pannello titolo={def.tipo === 'demo' ? 'Le monete volute' : 'Le monete'}
-          info={def.tipo === 'demo'
-            ? `${def.finto ? 'Il conto' : 'Il demo'} segue la decisione di ${defDi(def.segue ?? 'paper_g1').nome}: questi sono i suoi pesi, in percentuale del capitale.`
-            : 'Il peso di ogni moneta, in percentuale del capitale.'}>
-          <Pesi pesi={d.pesi} />
-        </Pannello>
-      )}
-
-      {d.ribilancio && <Ribilancio def={def} r={d.ribilancio} />}
-
-      {def.tipo === 'demo' && !def.rete && !inAttesa && s && s.equity != null && <ContoDemo s={s} confronto={d.confronto} finto={def.finto} />}
-
-      {eventi && <Eventi aperte={d.aperte} chiuse={d.chiuse} />}
-
-      {(def.ramo === 'demo_binance' || def.ramo === 'paper_g1') && <ConfrontoGiorni />}
-
-      <Paper6 />
+      {def.ramo === 'demo_binance' && <ConfrontoGiorni />}
     </>
+  );
+}
+
+export default function Dettagli({ pagina, onPagina }: { pagina: string | undefined; onPagina: (p: string) => void }) {
+  const def = SCELTE.find((s) => s.pagina === pagina);
+  return (
+    <Cornice voci={VOCI} scelta={def?.pagina ?? CONFRONTO} onScelta={onPagina}>
+      {def ? <Una key={def.ramo} def={def} /> : <TutteAConfronto />}
+    </Cornice>
   );
 }

@@ -26,7 +26,8 @@
     "CLAUDE.md",
     "README.md",
     ".gitignore",
-    "REGOLE_COMUNI.md"
+    "REGOLE_COMUNI.md",
+    "domande/"
   ],
   "sessioni": {
     "01Cp2h5z2VoCmU6nnMGp1yEh": "crypto",
