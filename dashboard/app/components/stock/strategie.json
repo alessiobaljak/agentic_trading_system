@@ -12297,9 +12297,14 @@
   {
    "numero": 249,
    "nome": "Vendere chi deve rinnovare molti debiti quando le banche stringono",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "F (il dato manca per due società su tre: nessun rendimento calcolato, si riprova con più voci di bilancio)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -12464,7 +12469,7 @@
    "numero": 253,
    "nome": "Comprare chi sta per entrare nell'indice delle piccole società, prima dei fondi",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
@@ -12502,6 +12507,45 @@
   {
    "numero": 254,
    "nome": "Comprare quello che il fondo delle azioni in corsa dovrà comprare",
+   "esito": "in corso",
+   "perche": "in coda",
+   "motivi": [],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 255,
+   "nome": "Vendere chi deve rinnovare molti debiti quando le banche stringono, con più dati dai bilanci",
    "esito": "in corso",
    "perche": "in coda",
    "motivi": [],
