@@ -11720,9 +11720,14 @@
   {
    "numero": 236,
    "nome": "Il rimbalzo del Nasdaq con la leva 2",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D (21,7% contro 14,4% l'anno, nessun anno in perdita nel 2016-2024; mancano di poco le due probabilità, 0,73 e 0,77 invece di 0,80)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
