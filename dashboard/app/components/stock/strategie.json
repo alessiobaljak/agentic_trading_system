@@ -12165,9 +12165,14 @@
   {
    "numero": 246,
    "nome": "Comprare il fornitore quando il suo grande cliente è salito",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D (14,7% contro 15,3% l'anno con discesa minore: il segnale c'è, ma debito e spese se lo mangiano)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

@@ -622,5 +622,6 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 238-242 (video di Irimi Labs: Bollinger, doppio 7, uscita a −20%, Kelly, medie 50/200) **nessuna delle 15 versioni passa il 2016-2024**. Numeri in `REGISTRO.md`.
 * 237 (tartarughe, video di Irimi Labs) **non passa il 2017-2024**: dimezza la discesa ma rende 9,2% contro 14,7%. Numeri in `REGISTRO.md`.
 * 245 (fondo rimasto indietro rispetto ai gemelli) **non passa il 2017-2024**: lo scarto non rientra. Numeri in `REGISTRO.md`.
+* 246 (il fornitore segue in ritardo il suo grande cliente) **non passa il 2016-2024**, ma il segnale rende più di ogni sorteggio a caso; il debito sopra lo SPY lo consuma. Numeri in `REGISTRO.md`.
 * 235 dopo la revisione: la protezione è vera ma il vantaggio sta in pochi episodi (26 su 69 in guadagno sullo SPY); resta chiusa. Numeri in `revisioni/2026-12-30-prova-235.md`.
 * 234 (società estere a New York contro il prezzo di casa) **non passa il 2016-2024**: lo scarto rientra ma vale meno delle spese. Numeri in `REGISTRO.md`.
