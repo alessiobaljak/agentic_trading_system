@@ -36,3 +36,4 @@ file delle prove; la riga nel registro la scrive la sessione principale.
 | 30 dic 2026, 12:45 (compagne che guadagnano quando F5 perde, richiesta del proprietario) | idee 369-376; prove 328 (rete sopra le vendute), 329 (accensione della marea), 330 (sorelle di chi esplode). Rapporto: research/scout/idee_2026-12-30_compagne_inventate.md |
 | 30 dic 2026, 12:55 (compagne di F5, da studi, libri, forum e video) | idee 359-365; prove 325 (rottura nelle affollate) e 327 (letargo che si rompe); la 360 è la stessa della 371. Rapporto: research/scout/idee_2026-12-30_compagne_studi.md |
 | 30 dic 2026, 14:10 (compagne di F5, seconda tornata) | idee 378-383; prove 333 (Ether contro Bitcoin), 334 (marea del volume), 335 (flusso degli acquisti). Rapporto: research/scout/idee_2026-12-30_compagne_seconda.md |
+| 30 dic 2026, giro delle 20:17 | idee 385-387; prove 336 (il giorno nero) e 337 (le monete adolescenti). Rapporto: research/scout/idee_2026-12-30_sera.md |
