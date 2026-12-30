@@ -1,11 +1,13 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { onValue, ref, remove, serverTimestamp, set } from 'firebase/database';
+import { firebaseReady, getRtdb } from './firebase';
 
 /**
  * Le domande che aspettano il proprietario (30 dicembre 2026: «se hai delle domande per me mettile da qualche parte nella Dashboard, altrimenti con tutte
  * queste conversazioni rischio di perderle»). Le scrive ogni sessione in `domande/<area>.json`, la pagina le legge dal repository ogni cinque minuti: una
- * domanda nuova si vede senza ripubblicare il sito.
+ * domanda nuova si vede senza ripubblicare il sito. Le risposte si danno con un tocco (stesso giorno: «venga salvata e tu la leggi da qualche parte senza che la copio»).
  */
 export type AreaDomande = 'crypto' | 'azioni';
 export interface Domanda { id: string; titolo: string; del: string; testo: string; punti?: string[]; consiglio: string; seNo: string; opzioni: string[]; quandoVuoi?: boolean }
@@ -48,5 +50,27 @@ export function useDomande(): { dati: Tutte; errore: boolean } {
   return stato;
 }
 
-/** Quante aspettano davvero: quelle «quando vuoi» non contano. */
-export const inAttesa = (d: DomandeArea | null) => (d?.domande ?? []).filter((x) => !x.quandoVuoi).length;
+/* ------------------------------------------------------------------ le risposte date da qui */
+export interface Data { scelta: string; ora: number }
+export type DateDaQui = Partial<Record<AreaDomande, Record<string, Data>>>;
+
+/** Le risposte salvate su Firebase (`/risposte/<area>/<id>`): le scrive solo il proprietario, le legge la sessione (scripts/leggi_risposte.py). */
+export function useRisposteDate(): DateDaQui {
+  const [date, setDate] = useState<DateDaQui>({});
+  useEffect(() => {
+    if (!firebaseReady) return undefined;
+    return onValue(ref(getRtdb(), 'risposte'), (x) => setDate((x.val() as DateDaQui | null) ?? {}), () => setDate({}));
+  }, []);
+  return date;
+}
+/** La risposta a questa domanda, se è stata data dopo che è stata fatta (un identificativo riusato non prende quella di prima). */
+export const rispostaDi = (d: Domanda, date: Record<string, Data> = {}): Data | undefined => {
+  const r = date[d.id];
+  return r && r.ora >= Date.parse(`${d.del}T00:00:00Z`) ? r : undefined;
+};
+export const salvaRisposta = (area: AreaDomande, id: string, scelta: string) =>
+  set(ref(getRtdb(), `risposte/${area}/${id}`), { scelta, ora: serverTimestamp() });
+export const togliRisposta = (area: AreaDomande, id: string) => remove(ref(getRtdb(), `risposte/${area}/${id}`));
+
+/** Quante aspettano davvero: quelle «quando vuoi» e quelle a cui ha già risposto da qui non contano. */
+export const inAttesa = (d: DomandeArea | null, date: Record<string, Data> = {}) => (d?.domande ?? []).filter((x) => !x.quandoVuoi && !rispostaDi(x, date)).length;

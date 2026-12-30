@@ -161,7 +161,7 @@ impostato, nessun identificativo d'ordine. Tutte le chiamate passano da `self.dr
 - Regole nel repo: `firebase/firestore.rules` (solo `user_risk_settings` scrivibile), `firebase/database.rules.json` (`kill_switch`,
   `close_position`, i due comandi del demo, `close_position_meta`; dal 12 nov, non committati, i quattro del conto vero e `/azioni`),
   utenti segnaposto. **Pubblicate** (foto di Alessio, 12 nov, `docs/conto_vero.md:85-90`): chiuse e con il suo identificativo, ma senza
-  i blocchi del demo e del conto vero (i loro pulsanti in dashboard sono rifiutati). 20 dic sera: ripubblicate da Alessio con i comandi dei due demo e del conto vero (detto, non visto).
+  i blocchi del demo e del conto vero (i loro pulsanti in dashboard sono rifiutati). 20 dic sera: ripubblicate da Alessio con i comandi dei due demo e del conto vero (detto, non visto). **30 dic (non committato, APPROVE)**: `/risposte/<area>/<domanda>` (`database.rules.json:66-83`), scrive solo il proprietario; il bot non lo legge, `scripts/leggi_risposte.py` da GitHub lo copia in `domande/risposte.json` (C497-C501); resto delle regole identico.
 - **La chiave di amministratore ignora le regole**: ce l'hanno il bot, `scripts/ops_agent.py:419-423` (27 nov; riletto dal branch ogni minuto)
   e i flussi di GitHub `connectivity.yml:24`, `monitoring.yml:24`, `learning.yml:25`, `snapshot.yml:33,43` (anche a ogni push).
 

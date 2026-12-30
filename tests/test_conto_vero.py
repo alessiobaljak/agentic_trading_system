@@ -2013,7 +2013,11 @@ def test_le_regole_di_firebase_hanno_i_comandi_del_conto_vero_e_nessun_identific
         assert not esadecimali.fullmatch(cattivo) and not cv.RE_COMMIT.fullmatch(cattivo), cattivo
     # le azioni: solo l'utente delle azioni scrive sotto /azioni (il blocco pubblicato il 12 novembre 2026)
     assert regole["azioni"] == {".write": "auth != null && auth.uid === 'REPLACE_WITH_STOCK_FIREBASE_UID'"}
-    # nessun'altra scrittura aperta: ogni `.write` vero sta sotto /commands o /azioni e nomina un segnaposto
+    # le risposte alle domande della dashboard (30 dicembre 2026): le scrive solo il proprietario, una frase corta e l'ora; il bot non le legge
+    risposta = regole["risposte"]["$area"]["$domanda"]
+    assert set(regole["risposte"]) == {"$area"} and risposta[".write"] == IO and risposta["$altro"][".validate"] is False
+    assert not any("/risposte" in f.read_text(encoding="utf-8") for f in (RADICE / "bot").rglob("*.py"))
+    # nessun'altra scrittura aperta: ogni `.write` vero sta sotto /commands, /risposte o /azioni e nomina un segnaposto
     def scritture(nodo, percorso=""):
         for k, v in nodo.items():
             if k == ".write" and v is not False:
@@ -2021,7 +2025,7 @@ def test_le_regole_di_firebase_hanno_i_comandi_del_conto_vero_e_nessun_identific
             elif isinstance(v, dict):
                 yield from scritture(v, f"{percorso}/{k}")
     for percorso, regola in scritture(regole):
-        assert percorso.startswith("/commands/") or percorso == "/azioni", percorso
+        assert percorso.startswith("/commands/") or percorso in ("/azioni", "/risposte/$area/$domanda"), percorso
         assert set(re.findall(r"auth\.uid === '([^']*)'", regola)) & SEGNAPOSTO and "auth != null" in regola, percorso
     for f in ("database.rules.json", "firestore.rules"):
         testo = (RADICE / "firebase" / f).read_text(encoding="utf-8")

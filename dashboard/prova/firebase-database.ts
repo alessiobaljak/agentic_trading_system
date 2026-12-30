@@ -90,12 +90,16 @@ export async function set(r: DatabaseReference, valore: Valore): Promise<void> {
     nodo = nodo[k] as Record<string, unknown>;
   }
   const ultima = p[p.length - 1];
-  const v = valore && typeof valore === 'object' && '.sv' in (valore as object) ? Date.now() : valore;
+  const conOra = (x: Valore): Valore => (x && typeof x === 'object' ? '.sv' in (x as object) ? Date.now()
+    : Object.fromEntries(Object.entries(x as object).map(([k, y]) => [k, conOra(y)])) : x);
+  const v = conOra(valore);
   if (v == null) delete nodo[ultima];
   else nodo[ultima] = v;
   console.info('[prova] scrittura finta', r.percorso, v);
   ascoltatori.forEach(({ r: a, cb }) => cb(istantanea(a)));
 }
+
+export const remove = (r: DatabaseReference): Promise<void> => set(r, null);
 
 /** La transazione finta di «Prova i pulsanti» (components/strategie/ProvaPulsanti.tsx): legge, decide, scrive. */
 export async function runTransaction(r: DatabaseReference, f: (v: Valore) => Valore): Promise<{ committed: boolean; snapshot: DataSnapshot }> {

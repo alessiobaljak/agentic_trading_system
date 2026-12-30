@@ -123,3 +123,53 @@ def test_le_domande_per_il_proprietario_sono_leggibili():
             assert set(x) >= {"titolo", "dove", "tempo", "sblocca"}
         for x in d["risposte"]:
             assert set(x) >= {"titolo", "risposta", "del", "fatto"}
+
+
+def test_le_risposte_dalla_dashboard_arrivano_pulite(tmp_path):
+    """Un tocco in dashboard -> Firebase `/risposte` -> `domande/risposte.json` -> la sessione (scripts/leggi_risposte.py)."""
+    from scripts import leggi_risposte as lr
+
+    grezze = {"crypto": {"demo": {"scelta": "Spegni  i due\nconti demo", "ora": 1798660000000}, "Brutto/id": {"scelta": "x", "ora": 1}, "lunga": {"scelta": "x" * 300, "ora": 1},
+                         "senza": {"scelta": "x"}, "vero": {"scelta": "x", "ora": True}, "enorme": {"scelta": "x", "ora": 1e300}}, "altro": {"a": {"scelta": "x", "ora": 1}}}
+    p = lr.pulite(grezze)
+    assert p == {"crypto": {"demo": {"scelta": "Spegni i due conti demo", "ora": "2026-12-30T19:46:40Z"}}}
+    assert lr.pulite(None) == {} == lr.pulite({"crypto": "x"})
+    domanda = {"id": "demo", "del": "2026-12-30", "titolo": "I demo?", "opzioni": ["Spegni i due conti demo", "Cambierei il punto "]}
+    (tmp_path / "crypto.json").write_text(json.dumps({"domande": [domanda]}), encoding="utf-8")
+    (tmp_path / "azioni.json").write_text(json.dumps({"domande": []}), encoding="utf-8")
+    assert lr.nuove(tmp_path) == []
+    (tmp_path / "risposte.json").write_text(json.dumps(p), encoding="utf-8")
+    assert len(lr.nuove(tmp_path)) == 1 and "chiedere" not in lr.nuove(tmp_path)[0]
+    (tmp_path / "risposte.json").write_text(json.dumps({"crypto": {"demo": {"scelta": "Altro", "ora": "2026-12-31T08:00:00Z"}, "chiusa": {"scelta": "Sì", "ora": "2026-12-31T08:00:00Z"}}}), encoding="utf-8")
+    assert len(lr.nuove(tmp_path)) == 1 and "chiedere" in lr.nuove(tmp_path)[0]
+    # un identificativo riusato: la risposta data prima della domanda non vale
+    (tmp_path / "risposte.json").write_text(json.dumps({"crypto": {"demo": {"scelta": "Spegni i due conti demo", "ora": "2026-12-01T08:00:00Z"}}}), encoding="utf-8")
+    assert lr.nuove(tmp_path) == []
+    lavoro = (DASH.parent / ".github" / "workflows" / "snapshot.yml").read_text(encoding="utf-8")
+    assert "python -m scripts.leggi_risposte" in lavoro and "git add domande/risposte.json" in lavoro
+
+
+def test_una_risposta_tolta_sparisce_dal_file(tmp_path, monkeypatch):
+    """C497 (30 dicembre 2026): tolta l'unica risposta, il file si svuota; se Firebase non risponde resta com'è."""
+    import sys
+
+    import bot.core.firebase_client as fc
+    from scripts import leggi_risposte as lr
+
+    class Finto:
+        risposta = (True, None)
+
+        def leggi_rtdb_davvero(self, percorso):
+            assert percorso == "/risposte"
+            return self.risposta
+
+    finto = Finto()
+    monkeypatch.setattr(fc, "get_firebase", lambda: finto)
+    monkeypatch.setattr(lr, "FILE", tmp_path / "risposte.json")
+    monkeypatch.setattr(sys, "argv", ["leggi_risposte"])
+    finto.risposta = (True, {"crypto": {"demo": {"scelta": "Sì", "ora": 1798660000000}}})
+    assert lr.main() == 0 and "Sì" in lr.FILE.read_text(encoding="utf-8")
+    finto.risposta = (False, None)
+    assert lr.main() == 0 and "Sì" in lr.FILE.read_text(encoding="utf-8")
+    finto.risposta = (True, None)
+    assert lr.main() == 0 and json.loads(lr.FILE.read_text(encoding="utf-8")) == {}
