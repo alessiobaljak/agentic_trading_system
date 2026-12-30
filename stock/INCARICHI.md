@@ -9,7 +9,7 @@ sessione principale quei risultati li ha visti: per questo gli incarichi sono sc
 > regole prima di ogni calcolo in `/home/user/agentic_trading_system/stock/ricerca/prova_[NNN]/REGOLE.md`, numeri dal **[NNN]** in poi. Zero idee va bene, se non ce n'è una con un perché forte.
 > Obiettivo del proprietario: rendere più dello SPY degli stessi giorni, con una discesa non peggiore.
 > **Regola di pietra**: non leggere risultati, revisioni, stato, leve, registro, elenco delle prove, paper, demo né altri documenti di `stock/` fuori da questi tre: `stock/README.md` (costi, orari, dati),
-> `stock/VAULT.md` (i due periodi), `stock/INCARICHI.md`. Puoi leggere il codice `.py` di altre prove per riusare gli strumenti. Per i doppioni usa solo
+> `stock/VAULT.md` (i due periodi), `stock/INCARICHI.md`. Puoi leggere il codice `.py` di altre prove per riusare gli strumenti (un file `.py` alla volta: le ricerche larghe sono bloccate). Gli strumenti comuni sono in `stock/ricerca/`: `giudizio.py`, `prova_001/esame.py`, `legame.py`, `simboli.py`, `rettifiche.py`. I file di appoggio vanno nella cartella della prova. Per i doppioni usa solo
 > `python3 -m research.src.registro --doppioni <parola>` (per autore, titolo, nome della regola, meccanismo). Se c'è una parente, scrivi solo il suo nome e la domanda diversa, mai i suoi numeri.
 > I dati di mercato si usano solo fino al 31/12/2024 e solo per contare i casi: nessun rendimento calcolato. Controlla con una richiesta piccola che i dati siano gratuiti e raggiungibili (Alpaca storico, SEC,
 > Yahoo, FRED o altra fonte pubblica).
