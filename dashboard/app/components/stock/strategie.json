@@ -11642,9 +11642,14 @@
   {
    "numero": 234,
    "nome": "Comprare di notte le società estere che a New York costano meno che a casa loro",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "A (1,7% contro 14,6% l'anno: lo scarto rientra ma vale meno delle spese)",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -11808,9 +11813,14 @@
   {
    "numero": 238,
    "nome": "Bande di Bollinger: raddoppiare la borsa dopo un calo forte",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "E (17,3% contro 14,4% l'anno, ma in un crollo perde il 61%)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -11847,9 +11857,14 @@
   {
    "numero": 239,
    "nome": "Il doppio 7: comprare sul minimo di 7 giorni, vendere sul massimo di 7",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "C (6,2% contro 14,4% l'anno: perde poco, rende poco)",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -11886,9 +11901,14 @@
   {
    "numero": 240,
    "nome": "Uscire dalla borsa a −20% e rientrare a +5%",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D (14,6% contro 14,4% l'anno: solo 3 uscite in nove anni, può essere fortuna)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -11925,9 +11945,14 @@
   {
    "numero": 241,
    "nome": "Quanto puntare con la formula di Kelly",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "C (3,1% contro 14,4% l'anno: punta troppo poco)",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -11964,9 +11989,14 @@
   {
    "numero": 242,
    "nome": "L'incrocio delle medie a 50 e 200 giorni",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (10,3% contro 14,4% l'anno con la stessa discesa)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

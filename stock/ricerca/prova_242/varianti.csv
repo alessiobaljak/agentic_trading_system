@@ -1,0 +1,4 @@
+ora_utc,prova,variante,parametri,impronta_parametri,scala,impronta_codice,seme,giorni,operazioni,composto,discesa,sharpe_oltre,t,p_a,p_b,anni_perdita,rimescolati,esito,note
+2026-12-30T16:55:45Z,242,V1,"{""breve"": 50, ""lunga"": 200, ""mercato"": ""SPY""}",21ea51e7f048,giorno,944a2132dace,242,2264,4,0.10267,-0.33718,0.609,2.087,0.337,0.011,2,7,non passa,"esame intero: no (t robusto 2.09 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)"
+2026-12-30T16:55:46Z,242,V2,"{""breve"": 20, ""lunga"": 50, ""mercato"": ""SPY""}",f2577b165d47,giorno,944a2132dace,242,2264,19,0.09926,-0.27328,0.708,2.368,0.465,0.017,1,12,non passa,esame intero: no (t robusto 2.37 sotto 3)
+2026-12-30T16:55:47Z,242,V3,"{""breve"": 50, ""lunga"": 200, ""mercato"": ""QQQ""}",a689d74fae66,giorno,944a2132dace,242,2264,5,0.18752,-0.2856,0.908,3.229,0.727,0.467,2,46,non passa,"esame intero: no (2 anni in perdita (2016, 2022), al massimo 1)"

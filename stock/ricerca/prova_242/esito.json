@@ -1,0 +1,178 @@
+[
+ {
+  "versione": "V1",
+  "titolo": "50/200 SPY",
+  "giorni": 2264,
+  "ingressi_2016_2024": 4,
+  "operazioni_chiuse": 4,
+  "vinte": 0.5,
+  "guadagno_medio": 0.34282219727614804,
+  "perdita_media": -0.05773470301435324,
+  "composto": 0.10266755945329975,
+  "spy_composto": 0.14413700162189458,
+  "discesa": -0.3371771263389792,
+  "spy_discesa": -0.337172555955769,
+  "finale": 24061.7747194351,
+  "spy_finale": 33525.406797834905,
+  "sharpe_oltre": 0.6085046821145006,
+  "spy_sharpe_oltre": 0.7343292732497151,
+  "anni_perdita": [
+   2018,
+   2022
+  ],
+  "anni_perdita_composti": [
+   2018,
+   2020,
+   2022
+  ],
+  "anni_rendimento": {
+   "2016": 0.03322603456753259,
+   "2017": 0.21705700669807282,
+   "2018": 0.0009055466873066909,
+   "2019": 0.1480967059122127,
+   "2020": -0.02339771016853498,
+   "2021": 0.2872902000910451,
+   "2022": -0.0988994845626322,
+   "2023": 0.17697278441672748,
+   "2024": 0.24886636111280636
+  },
+  "p_a": 0.3369170956971102,
+  "p_b": 0.011161244992382873,
+  "p_sconto": 0.9190511388185112,
+  "t": 2.086553283455437,
+  "rimescolati_che_passano": 7,
+  "forzature": 0,
+  "condizioni": {
+   "1_criterio": false,
+   "2a_prob_sharpe": false,
+   "2b_prob_differenza": false,
+   "3_rimescolato": false,
+   "4_esame_intero": false
+  },
+  "esame": "esame intero: no (t robusto 2.09 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",
+  "lettura": "non passa",
+  "info_fino_2015": {
+   "da": "1993-11-12",
+   "composto": 0.10073875003291843,
+   "discesa": -0.19030955861292076,
+   "spy_composto": 0.08930314637109826,
+   "spy_discesa": -0.5518941801394631
+  }
+ },
+ {
+  "versione": "V2",
+  "titolo": "20/50 SPY",
+  "giorni": 2264,
+  "ingressi_2016_2024": 20,
+  "operazioni_chiuse": 19,
+  "vinte": 0.6842105263157895,
+  "guadagno_medio": 0.08389459665471785,
+  "perdita_media": -0.047157027406094586,
+  "composto": 0.09925651264353474,
+  "spy_composto": 0.14413700162189458,
+  "discesa": -0.27328473130612574,
+  "spy_discesa": -0.337172555955769,
+  "finale": 23401.250201003728,
+  "spy_finale": 33525.406797834905,
+  "sharpe_oltre": 0.707545117349374,
+  "spy_sharpe_oltre": 0.7343292732497151,
+  "anni_perdita": [
+   2022
+  ],
+  "anni_perdita_composti": [
+   2022
+  ],
+  "anni_rendimento": {
+   "2016": 0.10709881621912154,
+   "2017": 0.17573494954726665,
+   "2018": 0.08582272999322638,
+   "2019": 0.10020182954172974,
+   "2020": 0.24212451708492222,
+   "2021": 0.20481404231894085,
+   "2022": -0.22641275759035495,
+   "2023": 0.1140411116299136,
+   "2024": 0.16685336353280755
+  },
+  "p_a": 0.4651686748967735,
+  "p_b": 0.017075333228452984,
+  "p_sconto": 0.9542933842639427,
+  "t": 2.367731067389819,
+  "rimescolati_che_passano": 12,
+  "forzature": 0,
+  "condizioni": {
+   "1_criterio": false,
+   "2a_prob_sharpe": false,
+   "2b_prob_differenza": false,
+   "3_rimescolato": false,
+   "4_esame_intero": false
+  },
+  "esame": "esame intero: no (t robusto 2.37 sotto 3)",
+  "lettura": "non passa",
+  "info_fino_2015": {
+   "da": "1993-11-12",
+   "composto": 0.04372701423067027,
+   "discesa": -0.3620597461917051,
+   "spy_composto": 0.08930314637109826,
+   "spy_discesa": -0.5518941801394631
+  }
+ },
+ {
+  "versione": "V3",
+  "titolo": "50/200 QQQ",
+  "giorni": 2264,
+  "ingressi_2016_2024": 5,
+  "operazioni_chiuse": 5,
+  "vinte": 0.6,
+  "guadagno_medio": 0.4276811984999287,
+  "perdita_media": -0.04995855959729906,
+  "composto": 0.1875159893024898,
+  "spy_composto": 0.14413700162189458,
+  "discesa": -0.2855993669844865,
+  "spy_discesa": -0.337172555955769,
+  "finale": 46834.99083717944,
+  "spy_finale": 33525.406797834905,
+  "sharpe_oltre": 0.9079976587185364,
+  "spy_sharpe_oltre": 0.7343292732497151,
+  "anni_perdita": [
+   2016,
+   2022
+  ],
+  "anni_perdita_composti": [
+   2016,
+   2022
+  ],
+  "anni_rendimento": {
+   "2016": -0.042495430717301996,
+   "2017": 0.3266453090112713,
+   "2018": 0.10823161219835464,
+   "2019": 0.171238103369876,
+   "2020": 0.4283036521496024,
+   "2021": 0.27420024857813163,
+   "2022": -0.12067035848279917,
+   "2023": 0.4134286446306408,
+   "2024": 0.2557847307504817
+  },
+  "p_a": 0.7269432074275861,
+  "p_b": 0.46743879645374287,
+  "p_sconto": 0.9886629706282672,
+  "t": 3.2285487168406406,
+  "rimescolati_che_passano": 46,
+  "forzature": 0,
+  "condizioni": {
+   "1_criterio": true,
+   "2a_prob_sharpe": false,
+   "2b_prob_differenza": false,
+   "3_rimescolato": false,
+   "4_esame_intero": false
+  },
+  "esame": "esame intero: no (2 anni in perdita (2016, 2022), al massimo 1)",
+  "lettura": "non passa",
+  "info_fino_2015": {
+   "da": "1999-12-22",
+   "composto": 0.07965314162749015,
+   "discesa": -0.3646635464340374,
+   "spy_composto": 0.041180440044581434,
+   "spy_discesa": -0.5518941801394635
+  }
+ }
+]
