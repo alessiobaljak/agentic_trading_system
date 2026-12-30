@@ -7,6 +7,9 @@
 3. solo se passa vede per la prima volta il **2025-2026**, con lo stesso codice e il criterio scritto prima;
 4. solo se passa anche quello va nel **paper**. L'ordine non si salta, nemmeno per una «misura»: nel dubbio si chiede al proprietario.
 
+**Chi passa si apre da solo** (il proprietario, 30 dicembre 2026: «se una strategia passa 2021 2024 apri in auto non chiudere»): passati lettura ed esame sul 2016-2024 e avuto il PASS del revisore, il 2025-2026 si apre nello stesso giro, una
+volta sola, senza chiedere. Se mancano uno o due criteri (ma non più di un anno in perdita), la domanda va in `domande/azioni.json` con un consiglio e il periodo resta chiuso finché non risponde.
+
 «Passa» vuol dire **tutte e due** le cose: la lettura scritta prima (criterio del proprietario più le due probabilità) e l'esame della sezione 4, punto 4 (probabilità 0,80, gli anni in guadagno, t robusto da 3). **Al massimo un anno in
 perdita** (il proprietario, 29 dicembre 2026 sera: «1 anno in perdita lo possiamo accettare»; supera l'«ogni anno in guadagno per forza» di poco prima): sul 2016-2024, contando il guadagno oltre gli interessi sui contanti
 (sua decisione del 15 dicembre), un solo anno può essere in perdita. Con due la prova è bocciata: il 2025-2026 **non si apre** e non si chiedono eccezioni. Lo dice `ricerca/giudizio.py`.

@@ -1,14 +1,14 @@
 {
- "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. Prima versione presa da stock/da_fare_proprietario.md il 30 dicembre 2026; da qui la tiene la sessione delle azioni.",
- "aggiornato": "2026-12-30T21:10:00Z",
+ "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
+ "aggiornato": "2026-12-30T21:30:00Z",
  "domande": [
   {
    "id": "conto-insieme",
    "titolo": "Apro il 2025-2026 per il conto che unisce le strategie?",
    "del": "2026-12-30",
-   "testo": "Il conto che fa lavorare insieme le strategie delle azioni ha passato 7 regole su 8 sul 2016-2024. Se anche il 2025-2026 va bene, entra nel paper.",
+   "testo": "Il conto che fa lavorare insieme le strategie delle azioni ha passato 7 regole su 8 sul 2016-2024: 20,8% l'anno contro 14,8% della borsa, discesa peggiore 18% contro 34%, un solo anno in perdita (2022). Cade su una regola sola: non batte abbastanza la migliore strategia da sola.",
    "consiglio": "Sì, aspettandosi circa il 18% l'anno e non il 20,8% del calcolo.",
-   "seNo": "Il conto insieme resta fuori dal paper.",
+   "seNo": "Il 2025-2026 resta chiuso e il conto insieme resta fuori dal paper.",
    "opzioni": [
     "Sì, apri il 2025-2026 per il conto insieme delle azioni",
     "No, il conto insieme delle azioni resta fuori"
@@ -35,6 +35,32 @@
    ]
   },
   {
+   "id": "protezione-crolli",
+   "titolo": "Apro il 2025-2026 per la protezione contro i crolli comprata quando costa poco?",
+   "del": "2026-12-30",
+   "testo": "Nel 2016-2024 ha reso il 17,7% l'anno contro il 14,6% della borsa, con discesa del 22% contro 34%. Manca di poco il voto minimo, e il revisore ha visto che senza i tre episodi migliori rende meno della borsa.",
+   "consiglio": "No: il vantaggio viene da troppo pochi episodi.",
+   "seNo": "Resta chiusa, fuori dal paper.",
+   "opzioni": [
+    "No, la protezione contro i crolli resta chiusa",
+    "Sì, apri il 2025-2026 per la protezione contro i crolli"
+   ],
+   "quandoVuoi": true
+  },
+  {
+   "id": "nasdaq-leva-2",
+   "titolo": "Provo sul 2025-2026 il rimbalzo del Nasdaq con la leva 2?",
+   "del": "2026-12-30",
+   "testo": "Nel 2016-2024 ha reso il 21,7% l'anno contro il 14,4% della borsa, senza anni in perdita. Mancano di poco due voti e basta un costo appena più alto per bocciarla. La stessa strategia senza leva è già nel paper: nel 2025 ha reso solo l'1,5%.",
+   "consiglio": "No: è fragile, e il 2025 senza leva è già stato debole.",
+   "seNo": "Nel paper resta solo la versione senza leva.",
+   "opzioni": [
+    "No, il rimbalzo del Nasdaq resta senza leva",
+    "Sì, prova il 2025-2026 del rimbalzo del Nasdaq con la leva 2"
+   ],
+   "quandoVuoi": true
+  },
+  {
    "id": "notte-demo",
    "titolo": "Accendo la notte fra azioni sul secondo demo?",
    "del": "2026-12-25",
@@ -44,11 +70,31 @@
    "opzioni": [
     "No, la notte fra azioni resta solo nel paper",
     "Sì, accendi la notte fra azioni sul secondo demo"
-   ]
+   ],
+   "quandoVuoi": true
+  },
+  {
+   "id": "file-doppione",
+   "titolo": "Cancello un file doppione che ho creato per errore?",
+   "del": "2026-12-30",
+   "testo": "Un mio agente ha scritto per sbaglio una copia di dati pubblici sulla volatilità (VIXCLS.csv) fuori dalla cartella delle azioni. Non è nel repository pubblico e non serve a niente.",
+   "consiglio": "Sì.",
+   "seNo": "Resta lì, senza fare danni.",
+   "opzioni": [
+    "Sì, cancella il file doppione VIXCLS.csv",
+    "No, lascialo dov'è"
+   ],
+   "quandoVuoi": true
   }
  ],
  "daFareTitolo": "Piccole cose che puoi fare solo tu",
  "daFare": [
+  {
+   "titolo": "Mandare i link o le schermate dei video di Irimi Labs che mancano",
+   "dove": "Instagram, con il tuo account",
+   "tempo": "5 minuti",
+   "sblocca": "provare anche le strategie che Instagram non mostra senza account"
+  },
   {
    "titolo": "Controllare su Alpaca la vendita delle 42 quote di SPY del 18 dicembre",
    "dove": "app di Alpaca, primo demo",
