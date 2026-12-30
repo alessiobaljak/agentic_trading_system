@@ -61,4 +61,16 @@ Solo dopo esame e revisione: stesso codice sul 2025-2026 una volta sola; passa c
 * Verso il periodo chiuso va **una variante sola**: quella che passa con il guadagno di Sharpe più alto (o lo Sharpe più alto, se passa solo da sola), dopo il PASS del revisore. Come compagna, nel 2025-2026 la miscela deve anche battere in Sharpe la base da sola e la base con il 20% di Bitcoin.
 
 ## Chiuso prima del calcolo
-(da compilare dopo la verifica di strategy-researcher)
+Verifica di strategy-researcher del 30 dicembre 2026, senza rendimenti; scelte adottate dalla sessione principale prima del calcolo. Dove precisano il testo sopra, valgono queste.
+
+1. **Età** = lunedì di entrata meno il primo giorno fra pronti e contratto su Binance (le altre borse non contano); «1000...» come la moneta sotto; le coppie a pronti «1000SATS» e simili usano la data del contratto.
+2. **Gettoni nuovi**: LUNA2 dal 31 maggio 2022; LUNA e 1000LUNC tengono la data vecchia. BNX, TLM e gli altri `_prima_del_` sono la stessa moneta: età non azzerata.
+3. **Cambi di nome dello stesso progetto**, età vecchia: BCH dal 17 agosto 2017, AAVE da LEND (12 dicembre 2017), EGLD da ERD (4 luglio 2019), BSV da BCHSV (16 novembre 2018), POL da MATIC, RENDER da RNDR, KAIA da KLAY, G da GAL, VIC da TOMO, COMBO da COCOS, BTTC da BTT.
+4. **Universo**: dati fino alla candela di domenica, almeno 90 giorni di prezzi del contratto; fuori Bitcoin, stabili, `non_monete` ed ETHBTC; le 100 per volume, o tutte se meno. Moneta tolta: ultima chiusura.
+5. **Tetto del 10%**: non scatta mai; non vale per il Bitcoin al 50% della C. **Banda**: scarto oltre un quarto del peso voluto; entrate e uscite sempre.
+6. **Minimi** dal file dei filtri; per le monete tolte che nel file non ci sono, 5 USDT e nessun passo. Sotto il minimo si salta e si conta; le chiusure si eseguono sempre; lo squilibrio fra i lati che ne nasce si riporta.
+7. **Beta** (B): media del lato dei beta a 90 rendimenti giornalieri; meno di 60 rendimenti = 1; lato venduto = beta comprato / somma dei due; se il beta di un lato è zero o meno, metà e metà.
+8. **Settimane**: 208, lunedì dal 4 gennaio 2021 al 23 dicembre 2024, ultima uscita il 30 dicembre; serie = guadagno diviso il conto di inizio settimana. **Ritardo**: la lista del lunedì prima.
+9. **Controllo a caso**: ogni lunedì si rimescolano le etichette di età fra le monete dell'universo, stessi numeri, seme 337, 100 volte.
+10. **Anni vecchi**: 78 lunedì dal 1° luglio 2019 al 21 dicembre 2020; la A in contanti 11 settimane, attiva dal 16 settembre 2019.
+11. **Casi**, mediana (minimo) di adolescenti / veterane: 2021 45 (11) / 43 (31); 2022 45 (25) / 53 (46); 2023 20 (15) / 76 (73); 2024 22 (15) / 64 (53); nessuna settimana in contanti.
