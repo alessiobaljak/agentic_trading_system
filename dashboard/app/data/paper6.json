@@ -1,10 +1,10 @@
 {
  "meta": {
   "versione_schema": 1,
-  "generato_at": 1798527073.132304,
+  "generato_at": 1798614043.0123112,
   "fonte": "research/programma6/paper/paper.json"
  },
- "dati_fino_al": "2026-12-27",
+ "dati_fino_al": "2026-12-28",
  "funding_stimato_dal": null,
  "inizio_misura": {
   "giorni": "2026-10-20",
@@ -17,11 +17,11 @@
    "descrizione": "funding fra monete, pesi secondo la volatilità",
    "periodi": 9,
    "unita": "settimane",
-   "totale": 0.13903424917278917,
-   "sharpe": 3.535389629433532,
+   "totale": 0.13921283121832118,
+   "sharpe": 3.5423748139424727,
    "ultimo": {
     "data": "2026-12-21",
-    "netto": -0.026203
+    "netto": -0.02605
    }
   },
   {
@@ -29,11 +29,11 @@
    "descrizione": "funding fra monete con la banda: la più solida sul passato",
    "periodi": 9,
    "unita": "settimane",
-   "totale": 0.19640962954633134,
-   "sharpe": 3.726508620011836,
+   "totale": 0.19656440755444438,
+   "sharpe": 3.730747820490922,
    "ultimo": {
     "data": "2026-12-21",
-    "netto": -0.027275
+    "netto": -0.02715
    }
   },
   {
@@ -41,11 +41,11 @@
    "descrizione": "denaro che entra, leva che costa poco",
    "periodi": 9,
    "unita": "settimane",
-   "totale": -0.18226987176671205,
-   "sharpe": -2.545493943057267,
+   "totale": -0.1822379809328063,
+   "sharpe": -2.5450423235829946,
    "ultimo": {
     "data": "2026-12-21",
-    "netto": -0.039088
+    "netto": -0.039051
    }
   },
   {
@@ -53,11 +53,11 @@
    "descrizione": "K1 con la banda (costruzione)",
    "periodi": 9,
    "unita": "settimane",
-   "totale": -0.13720763879336817,
-   "sharpe": -1.9756745656977002,
+   "totale": -0.13727797448884804,
+   "sharpe": -1.9765618240515395,
    "ultimo": {
     "data": "2026-12-21",
-    "netto": -0.053763
+    "netto": -0.05384
    }
   },
   {
@@ -65,11 +65,11 @@
    "descrizione": "modello che unisce tutti gli indicatori (alberi)",
    "periodi": 9,
    "unita": "settimane",
-   "totale": -0.12763709584526284,
-   "sharpe": -1.3695420924692374,
+   "totale": -0.12754906935704302,
+   "sharpe": -1.3678735775103061,
    "ultimo": {
     "data": "2026-12-21",
-    "netto": 0.082734
+    "netto": 0.082843
    }
   },
   {
@@ -77,11 +77,11 @@
    "descrizione": "il modello con la media di cinque semi",
    "periodi": 9,
    "unita": "settimane",
-   "totale": -0.1561567104441819,
-   "sharpe": -2.0087114035790634,
+   "totale": -0.15607078723319845,
+   "sharpe": -2.0065727465508725,
    "ultimo": {
     "data": "2026-12-21",
-    "netto": 0.077684
+    "netto": 0.077794
    }
   },
   {
@@ -89,11 +89,11 @@
    "descrizione": "M6 con la banda",
    "periodi": 9,
    "unita": "settimane",
-   "totale": -0.09339891455215321,
-   "sharpe": -1.3914310171808861,
+   "totale": -0.09338391087914466,
+   "sharpe": -1.3911337603997005,
    "ultimo": {
     "data": "2026-12-21",
-    "netto": 0.01537
+    "netto": 0.015387
    }
   },
   {
@@ -101,11 +101,11 @@
    "descrizione": "funding fra monete, pesi uguali",
    "periodi": 9,
    "unita": "settimane",
-   "totale": 0.024960419318520666,
-   "sharpe": 0.5236206048938592,
+   "totale": 0.025055124931756767,
+   "sharpe": 0.524562295792608,
    "ultimo": {
     "data": "2026-12-21",
-    "netto": 0.003019
+    "netto": 0.003112
    }
   },
   {
@@ -113,11 +113,11 @@
    "descrizione": "28 indicatori combinati (CTREND)",
    "periodi": 9,
    "unita": "settimane",
-   "totale": -0.1873396671166747,
-   "sharpe": -1.3040761363081272,
+   "totale": -0.1873860036152336,
+   "sharpe": -1.3046218928430617,
    "ultimo": {
     "data": "2026-12-21",
-    "netto": 0.047274
+    "netto": 0.047214
    }
   },
   {
@@ -125,11 +125,11 @@
    "descrizione": "",
    "periodi": 9,
    "unita": "settimane",
-   "totale": -0.027589530565630294,
-   "sharpe": -0.7102043360363705,
+   "totale": -0.027493958467143642,
+   "sharpe": -0.7078018120043986,
    "ultimo": {
     "data": "2026-12-21",
-    "netto": -0.032646
+    "netto": -0.032551
    }
   },
   {
@@ -137,11 +137,11 @@
    "descrizione": "le due più forti insieme",
    "periodi": 9,
    "unita": "settimane",
-   "totale": 0.03688299587220212,
-   "sharpe": 1.091031931466746,
+   "totale": 0.03702512491710985,
+   "sharpe": 1.094721799586817,
    "ultimo": {
     "data": "2026-12-21",
-    "netto": 0.009629
+    "netto": 0.009767
    }
   },
   {
@@ -149,11 +149,11 @@
    "descrizione": "funding con la banda e modello con la banda insieme",
    "periodi": 9,
    "unita": "settimane",
-   "totale": 0.08074540710073141,
-   "sharpe": 1.8439680540464687,
+   "totale": 0.08083789618382164,
+   "sharpe": 1.8461488916911215,
    "ultimo": {
     "data": "2026-12-21",
-    "netto": -0.011155
+    "netto": -0.011071
    }
   },
   {
@@ -161,11 +161,11 @@
    "descrizione": "i due modelli insieme",
    "periodi": 9,
    "unita": "settimane",
-   "totale": -0.1638976599057681,
-   "sharpe": -2.789265674201855,
+   "totale": -0.1638553426682262,
+   "sharpe": -2.7879041565280303,
    "ultimo": {
     "data": "2026-12-21",
-    "netto": 0.042484
+    "netto": 0.042537
    }
   },
   {
@@ -173,11 +173,11 @@
    "descrizione": "le tre con la banda insieme",
    "periodi": 9,
    "unita": "settimane",
-   "totale": -0.03099516646477829,
-   "sharpe": -0.8816640910940385,
+   "totale": -0.030974690306206587,
+   "sharpe": -0.8811156427440934,
    "ultimo": {
     "data": "2026-12-21",
-    "netto": -0.028035
+    "netto": -0.028015
    }
   },
   {
@@ -185,71 +185,71 @@
    "descrizione": "",
    "periodi": 8,
    "unita": "settimane",
-   "totale": -0.33490014351943465,
-   "sharpe": -4.1365680259373745,
+   "totale": -0.33496271412696965,
+   "sharpe": -4.138101438085051,
    "ultimo": {
     "data": "2026-12-21",
-    "netto": 0.00961
+    "netto": 0.009516
    }
   },
   {
    "nome": "HLI (informazione, dal 2 novembre)",
    "descrizione": "",
-   "periodi": 55,
+   "periodi": 56,
    "unita": "giorni",
-   "totale": 0.006214561814506414,
-   "sharpe": 0.3031251583251822,
+   "totale": -0.011526419421418299,
+   "sharpe": -0.271287056713167,
    "ultimo": {
-    "data": "2026-12-26",
-    "netto": -0.000991
+    "data": "2026-12-27",
+    "netto": -0.017631
    }
   },
   {
    "nome": "G1 sulle stesse monete di HLI (informazione, dal 2 novembre)",
    "descrizione": "",
-   "periodi": 55,
+   "periodi": 56,
    "unita": "giorni",
-   "totale": 0.1424933480329904,
-   "sharpe": 3.0139583259209024,
+   "totale": 0.14795346464353498,
+   "sharpe": 3.08858509414151,
    "ultimo": {
-    "data": "2026-12-26",
-    "netto": -0.006331
+    "data": "2026-12-27",
+    "netto": 0.004779
    }
   },
   {
    "nome": "DXI (informazione, dal 2 novembre)",
    "descrizione": "",
-   "periodi": 55,
+   "periodi": 56,
    "unita": "giorni",
-   "totale": 0.13380344830143964,
-   "sharpe": 3.0410652290441296,
+   "totale": 0.12573410173965494,
+   "sharpe": 2.841198146595185,
    "ultimo": {
-    "data": "2026-12-26",
-    "netto": -0.007959
+    "data": "2026-12-27",
+    "netto": -0.007117
    }
   },
   {
    "nome": "G1 sulle stesse monete di DXI (informazione, dal 2 novembre)",
    "descrizione": "",
-   "periodi": 55,
+   "periodi": 56,
    "unita": "giorni",
-   "totale": 0.1651300101206794,
-   "sharpe": 3.369105371376335,
+   "totale": 0.15306898523545143,
+   "sharpe": 3.105768151224414,
    "ultimo": {
-    "data": "2026-12-26",
-    "netto": -0.009436
+    "data": "2026-12-27",
+    "netto": -0.010352
    }
   },
   {
    "nome": "A1",
    "descrizione": "tendenza pubblicata (9 canali di Donchian)",
-   "periodi": 69,
+   "periodi": 70,
    "unita": "giorni",
-   "totale": -0.020779700762828646,
-   "sharpe": -3.5052501534463327,
+   "totale": -0.020689040785303536,
+   "sharpe": -3.463631159325354,
    "ultimo": {
-    "data": "2026-12-27",
-    "netto": -0.000415
+    "data": "2026-12-28",
+    "netto": 9.3e-05
    }
   }
  ],
@@ -1107,8 +1107,8 @@
  "settimana_in_corso": {
   "F5": {
    "lunedi": "2026-12-28",
-   "fino_al": "2026-12-27",
-   "netto_senza_costi": null
+   "fino_al": "2026-12-28",
+   "netto_senza_costi": -0.0008518280301772561
   }
  },
  "passato": {
@@ -1399,7 +1399,7 @@
    },
    {
     "mese": "2026-12",
-    "valore": 2524.17
+    "valore": 2524.5
    }
   ],
   "F5 + M7 + K2": [
@@ -1641,7 +1641,7 @@
    },
    {
     "mese": "2026-12",
-    "valore": 697.3
+    "valore": 697.32
    }
   ]
  }
