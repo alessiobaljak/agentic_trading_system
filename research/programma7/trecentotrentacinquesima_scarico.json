@@ -1,0 +1,1420 @@
+{
+ "quando": "2026-12-30 14:14 UTC",
+ "coppie": {
+  "1INCHBTC": {
+   "righe": 7,
+   "file": 1,
+   "sha256": "c088393bdc115a5ab6bcd17d91e30bd7a1787b034fb804287e24eeaa13bf43e6"
+  },
+  "AAVEBTC": {
+   "righe": 78,
+   "file": 3,
+   "sha256": "8c4553647e5dffeb944989d147001a43be636f0f0b9124372ce7407d4548d91b"
+  },
+  "ADABTC": {
+   "righe": 1128,
+   "file": 38,
+   "sha256": "452ae28aec3346feb840c7d6eb97640d9162b8173b1f79c5c113a4d647a46bee"
+  },
+  "ADXBTC": {
+   "righe": 1129,
+   "file": 38,
+   "sha256": "e4a04ba3ea2d683e88a88c5b8a5726ae8a39b2da93947d2bd48e2d8e80271857"
+  },
+  "AEBTC": {
+   "righe": 1058,
+   "file": 35,
+   "sha256": "ae19943a2e34c6f8e80bb43cf4eaf52ca8e60b1993f494f714e8390315befe0a"
+  },
+  "AERGOBTC": {
+   "righe": 72,
+   "file": 3,
+   "sha256": "870592892a70c8b2c6c02e21c2ce5a1f60a3bce1420c0d3e8cbb2d481bf6eaf8"
+  },
+  "AGIBTC": {
+   "righe": 941,
+   "file": 31,
+   "sha256": "67d75200799c246ba94ea152e78295901b65e196cf71cd5996a73c9eed80173d"
+  },
+  "AIONBTC": {
+   "righe": 1107,
+   "file": 37,
+   "sha256": "3a25880ee87036fdc280bf39818c7615d41864f7ccc2df63ca20e7b095047b9c"
+  },
+  "AKROBTC": {
+   "righe": 60,
+   "file": 2,
+   "sha256": "0ca7985328635099c84496fd467c6a0ba8c0620d29f503e384bd39ed7d3e2c2a"
+  },
+  "ALGOBTC": {
+   "righe": 559,
+   "file": 19,
+   "sha256": "9a8e48b872c444ac6b160c91b958acd8d1316452a66df07f64961421915405ce"
+  },
+  "ALPHABTC": {
+   "righe": 83,
+   "file": 3,
+   "sha256": "ef6fee0707ba8d02967f1bb1de0f5cf126ed7fadf9a9f304f03212437f2569e1"
+  },
+  "AMBBTC": {
+   "righe": 1148,
+   "file": 38,
+   "sha256": "a1b0e0bded52c4ae2210c45d960ce8bbd86da80b721d1a1afea0c2105794f52f"
+  },
+  "ANKRBTC": {
+   "righe": 528,
+   "file": 18,
+   "sha256": "71ea9acf7e6e9ec663730a8d22014a989859c95cac52d55e27d4e7ea1b9b2cea"
+  },
+  "ANTBTC": {
+   "righe": 141,
+   "file": 5,
+   "sha256": "e34185ac4362c6d45bb2b40183d5ba784263c3a704a94c1c9078e78f76800975"
+  },
+  "APPCBTC": {
+   "righe": 1092,
+   "file": 36,
+   "sha256": "a4d22b3881e9259f225b7c4b3082e2ff9c4b9b2ce6ce8372bf50d178b5a20eea"
+  },
+  "ARDRBTC": {
+   "righe": 898,
+   "file": 30,
+   "sha256": "e3dafa04bf4f373f201611c29a933b79c093b75560075cfec2d213f69179f3e5"
+  },
+  "ARKBTC": {
+   "righe": 1157,
+   "file": 38,
+   "sha256": "74202e418b318f90f32619122bc0be77da5aa213a3f79405357c9ae589b7d741"
+  },
+  "ARNBTC": {
+   "righe": 979,
+   "file": 33,
+   "sha256": "be8555476c143fa20e63588c44e9f2c3e8065ef974c84dc99941c595f4094252"
+  },
+  "ARPABTC": {
+   "righe": 422,
+   "file": 14,
+   "sha256": "3d74a524379d9baa7988e37e29104e543bc8267769a300d90134a568ebaf0b9d"
+  },
+  "ASRBTC": {
+   "righe": 2,
+   "file": 1,
+   "sha256": "271a326366141e3d939c44129c0a3cbd1ef3408fe8192ccfff778a7822901d9c"
+  },
+  "ASTBTC": {
+   "righe": 1170,
+   "file": 39,
+   "sha256": "cb9430e484e96f0b5f955533f76c453b117ec615425a0665bce29b9bd75424ac"
+  },
+  "ATMBTC": {
+   "righe": 2,
+   "file": 1,
+   "sha256": "33ac9b0f17604418c342dd4d1db803ae0e9f92ef4592964182a2b9c9cd24add7"
+  },
+  "ATOMBTC": {
+   "righe": 613,
+   "file": 21,
+   "sha256": "809b4291952fb313bb6b708d36cbcfb6706f0f78a6dd3421138f7e959de58e58"
+  },
+  "AUDIOBTC": {
+   "righe": 70,
+   "file": 3,
+   "sha256": "8427b49ed869feb11f664df76ece67ad8e50c5b32b5d838e4924deb9b73ddf3e"
+  },
+  "AVABTC": {
+   "righe": 149,
+   "file": 5,
+   "sha256": "e74bc7ea70356f3b9eb64c9af98f173eb07927fe91160f562cdd219039a74077"
+  },
+  "AVAXBTC": {
+   "righe": 101,
+   "file": 4,
+   "sha256": "d86c6dfb3e5fffbc16d29500a396e237404938fa316d73255dc20332774e6c6c"
+  },
+  "AXSBTC": {
+   "righe": 58,
+   "file": 2,
+   "sha256": "3db3bb01096412dad57c32005a771923077969146c8ddcf6b74fa77029fbd67e"
+  },
+  "BALBTC": {
+   "righe": 148,
+   "file": 5,
+   "sha256": "f9128250c8992385d1309f924e33265f018ef06fb7570f834ebbfe2f78c6a3bc"
+  },
+  "BANDBTC": {
+   "righe": 471,
+   "file": 16,
+   "sha256": "e8cb4d0b41c080b55c2b3247d6cbfd3c7684b3902efe6478f7312be725d41cae"
+  },
+  "BATBTC": {
+   "righe": 1145,
+   "file": 38,
+   "sha256": "0da311baa91ea2739a423a98d8cfc068146c5bf230f85bcb4414d168e660ed0c"
+  },
+  "BCCBTC": {
+   "righe": 472,
+   "file": 16,
+   "sha256": "d154a693fd50cb8f80d539bf94deb9c28ecd8f563d878dba331822d96b7b5a0e"
+  },
+  "BCDBTC": {
+   "righe": 1134,
+   "file": 38,
+   "sha256": "c0367512a79ba6bac495a5d4e3aa49aad660fb332c81f0b73239fe8d3c2a76ca"
+  },
+  "BCHABCBTC": {
+   "righe": 378,
+   "file": 13,
+   "sha256": "596aa1960ec3c23c7547e3e0b0be7d3f8829b9c7b1e2afd915459b256e5ed87f"
+  },
+  "BCHBTC": {
+   "righe": 400,
+   "file": 14,
+   "sha256": "678dd2afa2edcfab6e7afb321473aff7b943ae37b08748898e6c3179c641380a"
+  },
+  "BCHSVBTC": {
+   "righe": 158,
+   "file": 6,
+   "sha256": "e9a7c48f23fe5cdf060418917f79c2e0dd98843854e232544bce7f662af2bae7"
+  },
+  "BCNBTC": {
+   "righe": 159,
+   "file": 6,
+   "sha256": "843adf574ed6ad3f1ee07d93601d8f0f3339522ebc74e6e071ba4aeee777b166"
+  },
+  "BCPTBTC": {
+   "righe": 1144,
+   "file": 38,
+   "sha256": "f2c04d48095b7dfeb29233c330d3631f6d835070610768feab0295e72d8addcb"
+  },
+  "BEAMBTC": {
+   "righe": 468,
+   "file": 16,
+   "sha256": "cd01c509a2f93b029ffa17d239309151d96cdf60f418c7328de9316ce389c460"
+  },
+  "BELBTC": {
+   "righe": 108,
+   "file": 4,
+   "sha256": "18cdbf17c88a87413e4e196ac5680e45df6b716d7f193ebc5d3946bebefc7cd1"
+  },
+  "BLZBTC": {
+   "righe": 1060,
+   "file": 35,
+   "sha256": "59ce70df3dace4c70c2cfb88375ffb6babf1df03b52e7d1ce8cf595210cb1808"
+  },
+  "BNBBTC": {
+   "righe": 1249,
+   "file": 41,
+   "sha256": "6a1265a2cdf66338b087ebc90083bc0a6aacf014815d52c391e4a87632db61b9"
+  },
+  "BNTBTC": {
+   "righe": 1172,
+   "file": 39,
+   "sha256": "3d6d19b651882ed3859c17bfd733a3c9033eb146ac441e80a9491e54f237e927"
+  },
+  "BOTBTC": {
+   "righe": 64,
+   "file": 3,
+   "sha256": "7f83371be475d804cf51b9e2120087d2995a2a28ec0f9666175ef1d7f81300c9"
+  },
+  "BQXBTC": {
+   "righe": 1197,
+   "file": 40,
+   "sha256": "108de31a38622c320b4671c9d1ef2c61c3c32537e802d2bd24fbac4c8d354755"
+  },
+  "BRDBTC": {
+   "righe": 1104,
+   "file": 37,
+   "sha256": "782b419c8ca243cfd3029c1d65d0dab178d8b75860b0a6d2e6c75d6d4e4779c7"
+  },
+  "BTCBBTC": {
+   "righe": 102,
+   "file": 4,
+   "sha256": "593b19325fcd2505c0b262592f5ca64106bc66ec65161cde0ba4c91191a8eb5e"
+  },
+  "BTGBTC": {
+   "righe": 1165,
+   "file": 39,
+   "sha256": "381919e51f77dad059875d6fcb5dd0465afc5cecdf04367c80bb01f6b43b5652"
+  },
+  "BTSBTC": {
+   "righe": 1137,
+   "file": 38,
+   "sha256": "fba39897976caf306b948bc339ece77c061d44a7d55c19b2040bfdc3a9e9fd3f"
+  },
+  "BTTBTC": {
+   "righe": 243,
+   "file": 9,
+   "sha256": "edf06e6ed06cb5a15d97bc418ceb9dc2e6d423d8c1d2767dc52ba6cf53dae079"
+  },
+  "BZRXBTC": {
+   "righe": 125,
+   "file": 5,
+   "sha256": "1422ab13b31a65d1645eade8a1400b02d67dbbe06d9d58f6045b359b140c67fc"
+  },
+  "CDTBTC": {
+   "righe": 1142,
+   "file": 38,
+   "sha256": "265be7930fe60335c253d75172bd733df20e158841120d2b7e2b3b53fba9500d"
+  },
+  "CELRBTC": {
+   "righe": 648,
+   "file": 22,
+   "sha256": "d191a8e5bcd1c65647d4ef64648401ce4860e5cbb7b3869882a9c3bfccf6ff0e"
+  },
+  "CHATBTC": {
+   "righe": 256,
+   "file": 10,
+   "sha256": "dc02032dc8a54484053ca40255c9e0ec1a42ac67361024eaa969d26421273d60"
+  },
+  "CHRBTC": {
+   "righe": 239,
+   "file": 8,
+   "sha256": "6cc9d09192088dcf5e2b71f60a0e8eed59f11032c4a0b85349e12a1fc47ce285"
+  },
+  "CHZBTC": {
+   "righe": 483,
+   "file": 16,
+   "sha256": "65d4a63c2d74d735eaedc0cbe2580bf883be4defeb589d132b1e3de1c9458683"
+  },
+  "CLOAKBTC": {
+   "righe": 311,
+   "file": 11,
+   "sha256": "d751da66d00843241f9387a51965dae06afcc32c1fcb15789a95f0e8030c1a8b"
+  },
+  "CMTBTC": {
+   "righe": 1123,
+   "file": 37,
+   "sha256": "4dfbfd5dadfe9a72ca7cce69b584cfec1980f46e14bb8eb255f9ab434f52a332"
+  },
+  "CNDBTC": {
+   "righe": 1117,
+   "file": 37,
+   "sha256": "99fc03792d9667b41b053dd24e308c10d757be793a0e9b7c9d1bf46246f7c4a8"
+  },
+  "COCOSBTC": {
+   "righe": 248,
+   "file": 9,
+   "sha256": "53a4e478cc0b04af99088821fb185dc44402159110096d05d46ae842a20a916f"
+  },
+  "COMPBTC": {
+   "righe": 190,
+   "file": 7,
+   "sha256": "9085e2ed689f19ca6b6be1b79e477058b7d37646ba73f4a53a761b3c2228b219"
+  },
+  "COSBTC": {
+   "righe": 517,
+   "file": 17,
+   "sha256": "3e773357c69d0839f8bf88da5ea60f15712e89f41b320009a58a930feb5b87c9"
+  },
+  "COTIBTC": {
+   "righe": 310,
+   "file": 11,
+   "sha256": "88ba93a78ca59d3ae6888d105b8491d61e3fb917b9cc60d5c89cdf3e8dbb56be"
+  },
+  "CRVBTC": {
+   "righe": 139,
+   "file": 5,
+   "sha256": "c9c3892c3e1e8d6ce993edd2e66ebde61ceb702ec2cd63e0ee445fc77b94658e"
+  },
+  "CTKBTC": {
+   "righe": 66,
+   "file": 3,
+   "sha256": "16f254326fe065b1fdecea5d87f7c1d71e04d2247aa8dba6056a342cd91b26a2"
+  },
+  "CTSIBTC": {
+   "righe": 253,
+   "file": 9,
+   "sha256": "1f5c073f7aca462a8f40eace859f4752c90a957f19e266a9a90786a090e88bc0"
+  },
+  "CTXCBTC": {
+   "righe": 406,
+   "file": 14,
+   "sha256": "bcf7b2eb18d12520100d9710e36fe9ccb7bdd232cd40cdef31722a1ea1a83783"
+  },
+  "CVCBTC": {
+   "righe": 949,
+   "file": 32,
+   "sha256": "0f537f52bd833b2251b3ca87020efb2be399e3d9ea96f35249954dd811225d6e"
+  },
+  "DAIBTC": {
+   "righe": 21,
+   "file": 2,
+   "sha256": "d62259f2e16f32e4be0272ac72fc2b1affe60efab772b459754c28d85324e6ef"
+  },
+  "DASHBTC": {
+   "righe": 1169,
+   "file": 39,
+   "sha256": "eaaedb84655ccdef1c5696b9667044adaed6497ff067246d60aa3dc8db433148"
+  },
+  "DATABTC": {
+   "righe": 938,
+   "file": 31,
+   "sha256": "1206220ee4a570d9aee4c71a0d87b36251f68c256cda287582d52bde0b2058c8"
+  },
+  "DCRBTC": {
+   "righe": 800,
+   "file": 27,
+   "sha256": "da6d3e6338d5a42475722e02131f2339d93164fd0f9700433ac5608730ab8b95"
+  },
+  "DENTBTC": {
+   "righe": 452,
+   "file": 15,
+   "sha256": "d96a5052e31e3fdfc1c5c18790312c7ee727aa3b200ea2462ed367f3d6a84a33"
+  },
+  "DGBBTC": {
+   "righe": 193,
+   "file": 7,
+   "sha256": "c593012c573ae2d9aa1bded842d3f4ed135cf0764c963de0710b81fefd359c96"
+  },
+  "DGDBTC": {
+   "righe": 852,
+   "file": 29,
+   "sha256": "e9f4da5a0c8f1e75e61fa6f30cf5abf944d6e775c623e3b4cc4340bd7f8c3aa1"
+  },
+  "DIABTC": {
+   "righe": 121,
+   "file": 4,
+   "sha256": "5c9bd8948a081054356e6a70b3e37b879512bd13edfe14730931eec2f0628db2"
+  },
+  "DLTBTC": {
+   "righe": 1148,
+   "file": 38,
+   "sha256": "41f7148f1a1156365e68d148dda9bd12948760f3afca0a5904da6912671abbdd"
+  },
+  "DNTBTC": {
+   "righe": 1173,
+   "file": 39,
+   "sha256": "7e428b3fde6b506d533f31590fb0fcb44284723ab14ccd7a7ceeedf265106669"
+  },
+  "DOCKBTC": {
+   "righe": 886,
+   "file": 30,
+   "sha256": "4dac9f5744355f5301f9616d558ca1f414534f60852adeb23539dc77d2d8215e"
+  },
+  "DOGEBTC": {
+   "righe": 546,
+   "file": 18,
+   "sha256": "42e896338e61443f37a3bb8559f15ee5f90bcf28c98a51af7b85e3214b029764"
+  },
+  "DOTBTC": {
+   "righe": 136,
+   "file": 5,
+   "sha256": "6b615a9d378cb3c52a50fee4aafb6fd5debf26592131d666f233719c64a493b9"
+  },
+  "DREPBTC": {
+   "righe": 351,
+   "file": 12,
+   "sha256": "b3fa8270324ac57066d2fa429201b041955c2b22caa7dc6cf25f6ca7c31776ac"
+  },
+  "DUSKBTC": {
+   "righe": 529,
+   "file": 18,
+   "sha256": "d877afc14a92a01505bae5b1d27c31e12d290461f0b3fd735f516439928025a3"
+  },
+  "EDOBTC": {
+   "righe": 907,
+   "file": 31,
+   "sha256": "11cba2f9f8c5f5be6ba5288e50d74ac4a5c7e8876e4c0e3a3a7a7804d7b1d0d0"
+  },
+  "EGLDBTC": {
+   "righe": 120,
+   "file": 4,
+   "sha256": "b9930ea6ebee8275173839e176290572510805f2ea5ae2b4a59efa2661eadf0a"
+  },
+  "ELFBTC": {
+   "righe": 1107,
+   "file": 37,
+   "sha256": "e605dd18d55c57960655111ca147faaffeaab2d56f57ea7943676885a8de4d29"
+  },
+  "ENGBTC": {
+   "righe": 1081,
+   "file": 36,
+   "sha256": "d14cf3e77baf12b86a79091db95b09043a67ee04b6beb29eb39e3af04fbfcf83"
+  },
+  "ENJBTC": {
+   "righe": 1155,
+   "file": 38,
+   "sha256": "e3a60b6fd25758c57d862026f38de7868b4ecf5c7e454a99368cba0e34bb37c5"
+  },
+  "EOSBTC": {
+   "righe": 1178,
+   "file": 39,
+   "sha256": "f3ffc96c90b700dca9218672148ea4116f10e2ae416b63ca0ba9d9df31d1a99c"
+  },
+  "ERDBTC": {
+   "righe": 425,
+   "file": 14,
+   "sha256": "8705f156fa85c7db5c3b7ce9c96026d81a5bd3c8b989215ef05334c7ca2220e7"
+  },
+  "ETCBTC": {
+   "righe": 1177,
+   "file": 39,
+   "sha256": "9afd4b22402a36563b9e8b46c6caa3a5f93a6417b4b3940ab39a34a1f3fde7eb"
+  },
+  "ETHBTC": {
+   "righe": 1249,
+   "file": 41,
+   "sha256": "36398d08a7ed4ac04826419f151b719c1cfb28cee1a16c0566f51377cc4662b5"
+  },
+  "EVXBTC": {
+   "righe": 1163,
+   "file": 39,
+   "sha256": "6b813e1a7969f925b310ee1b4e11c055f26137c85bbb5f87a268c68eb8f95355"
+  },
+  "FETBTC": {
+   "righe": 673,
+   "file": 23,
+   "sha256": "c72523c7b7b1584f19ea9d410304d802812b285108daefcf9a6fdb24178fb3b1"
+  },
+  "FILBTC": {
+   "righe": 78,
+   "file": 3,
+   "sha256": "ba8646009cabcf388b60b38c7f020b8b5301f44494fef112f4b60be6199a522b"
+  },
+  "FIOBTC": {
+   "righe": 154,
+   "file": 6,
+   "sha256": "0aaeefa915a1c1dc8e67e4b236b8a3148bed19dfafd964eab64195dad9bc85e3"
+  },
+  "FLMBTC": {
+   "righe": 95,
+   "file": 4,
+   "sha256": "8a7ed4a451d4e8a06c02a653d90f170fb143300f8e9ece0606a416f257f86bd1"
+  },
+  "FORBTC": {
+   "righe": 45,
+   "file": 2,
+   "sha256": "811653646c88cce06551ee1cb8a3e58a03b3677b71f43bc5a5633008aae3334c"
+  },
+  "FTMBTC": {
+   "righe": 570,
+   "file": 19,
+   "sha256": "d84a69fee00945a43f88c6eac4f86030912c76855b3862f24ebd4b7049a62e08"
+  },
+  "FTTBTC": {
+   "righe": 378,
+   "file": 13,
+   "sha256": "34ae6aec0d40a86e0ae707fd0c4ff8baeff4564ecf8d40d4c1346c75ce3404d6"
+  },
+  "FUELBTC": {
+   "righe": 971,
+   "file": 33,
+   "sha256": "0caa6cd1d294bc82b7ca88609f293362d919cb605449c6a848ce94061180048d"
+  },
+  "FUNBTC": {
+   "righe": 1191,
+   "file": 40,
+   "sha256": "7e816af23f3e759ff3a397c837d3ef99f8347c27c9c719e607ef37319b45d0b8"
+  },
+  "GASBTC": {
+   "righe": 1243,
+   "file": 41,
+   "sha256": "829c1959fa24761313f947384f03a9bd9d282a44fe115ea41cd481084c2dee97"
+  },
+  "GLMBTC": {
+   "righe": 22,
+   "file": 1,
+   "sha256": "c249912d8941d1cd1e5c7403f8338306107cebca2835023ca076d1941c3dc436"
+  },
+  "GNTBTC": {
+   "righe": 956,
+   "file": 33,
+   "sha256": "6b5d62fdba0036c218b636907e740d35ad9b531e6f84815e947ba6ab94daaeb5"
+  },
+  "GOBTC": {
+   "righe": 842,
+   "file": 28,
+   "sha256": "e449579cf70354251fab0c34a8fc056fb69909ee4f0555af44cdb09ca04950b5"
+  },
+  "GRSBTC": {
+   "righe": 1003,
+   "file": 33,
+   "sha256": "9712133800b9806da0f71255459547eecfc9d344f1bfdb98f2d3608dad3d53e9"
+  },
+  "GRTBTC": {
+   "righe": 15,
+   "file": 1,
+   "sha256": "1054a63e8a12fb7ca5a5b0e2189c17eb503229b88bc84cd433a26ea7cd5c9483"
+  },
+  "GTOBTC": {
+   "righe": 1110,
+   "file": 37,
+   "sha256": "17dd4b14763558db9590d4cdc7c2ad0ad36b664fac73afb2d6074b2d865dc2a9"
+  },
+  "GVTBTC": {
+   "righe": 1142,
+   "file": 38,
+   "sha256": "0eafdf3e1048415ffad0b026a4eb5e87d8e2ab9d727c1d9fcd7a98b69e668d92"
+  },
+  "GXSBTC": {
+   "righe": 1141,
+   "file": 38,
+   "sha256": "1c24851b6a403d9e3bfdd20fbda5eb77d5c64ff9f9709b87c6138ea39173f242"
+  },
+  "HARDBTC": {
+   "righe": 56,
+   "file": 2,
+   "sha256": "903b8f7135ab128081b59e3400f9501f9a1c2b8d1c692f32c01b31235f5a3b0c"
+  },
+  "HBARBTC": {
+   "righe": 460,
+   "file": 16,
+   "sha256": "c62bc295bb2eb42f443b0b0183f481526cbfd1a697e83ba4a320b0aa66c6eead"
+  },
+  "HCBTC": {
+   "righe": 863,
+   "file": 29,
+   "sha256": "13f1a2af300b4677c6c9fea8134514b0b9d05758f3dc7f101ac4147ff280525a"
+  },
+  "HIVEBTC": {
+   "righe": 249,
+   "file": 9,
+   "sha256": "757cfbca70e719039655cea31214d6931da28c7dd76c1a747c71a7e1f5428b1b"
+  },
+  "HNTBTC": {
+   "righe": 99,
+   "file": 4,
+   "sha256": "0b652f15888f502cf20e6d19cc8a69793b8aa1d9e15b85781284845cb03f7898"
+  },
+  "HOTBTC": {
+   "righe": 892,
+   "file": 30,
+   "sha256": "089f4a88bb38a2d9df81e075ba0ac5576247ecbce8fa04b7089a59bebeab8b35"
+  },
+  "HSRBTC": {
+   "righe": 307,
+   "file": 14,
+   "sha256": "7f7f1e7116fab2c710cf4611cec0aa1b380ca9b1587d496ea33f417aa46be730"
+  },
+  "ICNBTC": {
+   "righe": 356,
+   "file": 13,
+   "sha256": "22fd28f8796dc86d668cea45b7bb28fd56d116df7d73ccb1160fd2e92028f8d2"
+  },
+  "ICXBTC": {
+   "righe": 1110,
+   "file": 37,
+   "sha256": "3d0421bb950631a4ad8479f705e49c681dd216e5ffc639559e7186e00756e29c"
+  },
+  "IDEXBTC": {
+   "righe": 132,
+   "file": 5,
+   "sha256": "8d04fdc22121b808fab84ccd047a05e394c7bcebc3c18440561bc7a1a0948154"
+  },
+  "INJBTC": {
+   "righe": 72,
+   "file": 3,
+   "sha256": "1758660b6e0c1fbb8eaf90b4bfb7807b31ba0e9e3be4f98ecf19f7b1cb45f9d7"
+  },
+  "INSBTC": {
+   "righe": 971,
+   "file": 33,
+   "sha256": "95b8ad9efd22d5876f4589fdbba2a9da0086b3fd4cafe4df6bb5a1bb9d65b38f"
+  },
+  "IOSTBTC": {
+   "righe": 1073,
+   "file": 36,
+   "sha256": "9df069947e99dbbe1b396c4274cbf918b7aba74fb9e5f4cc4d2f91a899f77e7c"
+  },
+  "IOTABTC": {
+   "righe": 1189,
+   "file": 40,
+   "sha256": "5ab52f2cc6a7e732c02589fa42db3c6ee790357535f51e1630210ce1c4b0d1bb"
+  },
+  "IOTXBTC": {
+   "righe": 945,
+   "file": 31,
+   "sha256": "d7a13b3c4dbe77acaf56bc7c53c5da42f4d6c8dedf173e8e69f0295b17689cf1"
+  },
+  "IRISBTC": {
+   "righe": 164,
+   "file": 6,
+   "sha256": "066e9026dc29e07815b9e4b62d9fe5bf9cde490037c4a2b47561e94dc3c5d414"
+  },
+  "JSTBTC": {
+   "righe": 143,
+   "file": 5,
+   "sha256": "ed9b0ab430f466231bd011194dc1576706e34d8ad24893dc063f8c519a7e2411"
+  },
+  "JUVBTC": {
+   "righe": 11,
+   "file": 1,
+   "sha256": "1977b94a7166801ddcfbbbb531b0d1e3352253d58a6c07969db8356e9d55b8fa"
+  },
+  "KAVABTC": {
+   "righe": 434,
+   "file": 15,
+   "sha256": "ced348a944d3fcc569dc3561e020d7cc9a87bba1ae8647b84307c2a201f198a4"
+  },
+  "KEYBTC": {
+   "righe": 647,
+   "file": 23,
+   "sha256": "60c201d589f227008d10d5900bfb0b8a9424d2a934db8a6300600b5d6e923ac4"
+  },
+  "KMDBTC": {
+   "righe": 1151,
+   "file": 38,
+   "sha256": "1a5f283871001f6f7a59eaad2f442f5cef2d80b23169c762ca58ef9f31b4abb7"
+  },
+  "KNCBTC": {
+   "righe": 1193,
+   "file": 40,
+   "sha256": "70566efe8f0a67c8cb3fe195322e39e5e3f1d84aa3808d989145053aec2c74fd"
+  },
+  "KSMBTC": {
+   "righe": 121,
+   "file": 4,
+   "sha256": "facb0327f6b8fdd3fa352a5583d66a2d41475e36161cd402ebbd75be45c8763d"
+  },
+  "LENDBTC": {
+   "righe": 1036,
+   "file": 35,
+   "sha256": "9468f6d762322ba443d7758a448b12318490a5cc82c745950b32a36995fa6287"
+  },
+  "LINKBTC": {
+   "righe": 1191,
+   "file": 40,
+   "sha256": "76cdae9adf113c82aa0e02ec9461e804ab5393484ab2d771820d1ecad8565cbc"
+  },
+  "LOOMBTC": {
+   "righe": 975,
+   "file": 32,
+   "sha256": "d70a3d2d8a3db10439378959041295e6851e48e228bf4f68321396d84435fa4a"
+  },
+  "LRCBTC": {
+   "righe": 1170,
+   "file": 40,
+   "sha256": "62e5bf106501023d0e58d93746ce3c3a423d8b1c9ef57274f199c8b285804683"
+  },
+  "LSKBTC": {
+   "righe": 1136,
+   "file": 38,
+   "sha256": "de81c18ee6cd28b120d946c83ef71e653d30c58158bb61ec85429ad77dcaebde"
+  },
+  "LTCBTC": {
+   "righe": 1249,
+   "file": 41,
+   "sha256": "2c1738ac48768e83e1f81993bf5188a9dea91d6d5eff812ba402a6183cc8ed7a"
+  },
+  "LTOBTC": {
+   "righe": 329,
+   "file": 11,
+   "sha256": "fdb07cb0eb12287e1f764386cdf4c4dc9bb9323c5e29b68abe8a3dae913669c4"
+  },
+  "LUNABTC": {
+   "righe": 135,
+   "file": 5,
+   "sha256": "e4ba00c4390b92a843a4aeea78581eba9968839a72d7b2b432979b065c465a97"
+  },
+  "LUNBTC": {
+   "righe": 936,
+   "file": 32,
+   "sha256": "df969faaefb86d8b735350677f06fff5eeee6cbf7d5da34b3e8ab79bba2148b3"
+  },
+  "MANABTC": {
+   "righe": 1134,
+   "file": 38,
+   "sha256": "2d1ce0fecfc4265583416452dbc503241327afffb9908c8f52ccf7946f58d144"
+  },
+  "MATICBTC": {
+   "righe": 616,
+   "file": 21,
+   "sha256": "acb9537a220e59d49ff496306b24b49590cd99f2c681e22f908c8acf39bb02a3"
+  },
+  "MBLBTC": {
+   "righe": 315,
+   "file": 11,
+   "sha256": "40ba29ba2dc39b34e972b85ff47cd37532922ce92bed22c3623c40f62522aed6"
+  },
+  "MCOBTC": {
+   "righe": 1157,
+   "file": 39,
+   "sha256": "2d0a4828839d8c927bdcf716eb8c1b015a1d02213c6786de40104c2fc3a0247c"
+  },
+  "MDABTC": {
+   "righe": 1184,
+   "file": 39,
+   "sha256": "3e8ddb113c16c273e7b120827b9d711e0f36aaf8fd473ed6875f9a1bb7716890"
+  },
+  "MDTBTC": {
+   "righe": 210,
+   "file": 7,
+   "sha256": "a41a7adb120f1c8a30f0d68ec3d71b0dbe8678f385d1031b0c080e414c070d32"
+  },
+  "MFTBTC": {
+   "righe": 639,
+   "file": 22,
+   "sha256": "84b0b36c3cb6e168a6dbf6c9bf7e956390697290de9744137d60a40d4ca63f5f"
+  },
+  "MITHBTC": {
+   "righe": 778,
+   "file": 26,
+   "sha256": "0258f00fb3466c5e860701227cc79e59a832164b67f7ecd635c05c090dba9dea"
+  },
+  "MKRBTC": {
+   "righe": 162,
+   "file": 6,
+   "sha256": "f3cca4d27dfb6d18b2b07d2b4fa7877340207e56d340a6849eecafa56a4a165a"
+  },
+  "MODBTC": {
+   "righe": 477,
+   "file": 16,
+   "sha256": "14e86e59ffa0b5182d2914b4edd0fbc01ec6941a0263e28beda3bafc9104c31b"
+  },
+  "MTHBTC": {
+   "righe": 1176,
+   "file": 39,
+   "sha256": "9c1576beb09243c8a9670b94d0000ebceeb0f4429e8bcaa08d54814615c1cd1f"
+  },
+  "MTLBTC": {
+   "righe": 1180,
+   "file": 39,
+   "sha256": "b7ae29f8aa6588308e777c6c7d67e0840d4a58b577a16566eab616e9f7b425b4"
+  },
+  "NANOBTC": {
+   "righe": 1064,
+   "file": 35,
+   "sha256": "37abb8046402e9aafea92aa9905b64064ed341138f332fe410e1ecf49ca75373"
+  },
+  "NASBTC": {
+   "righe": 918,
+   "file": 31,
+   "sha256": "0a2678176d971bc4afd150c2ff737af64cf523720f3c34d7b84247fb9b57ca82"
+  },
+  "NAVBTC": {
+   "righe": 1101,
+   "file": 37,
+   "sha256": "125f871beda3fe5233e6499a8ee0da7e841e281b836789f30b038acc4de97abe"
+  },
+  "NBSBTC": {
+   "righe": 102,
+   "file": 4,
+   "sha256": "131edaf7145502b1d5082fcb80e6b3d946e30d3d66577ce30fb51aefcc352b36"
+  },
+  "NCASHBTC": {
+   "righe": 768,
+   "file": 27,
+   "sha256": "cf234acf248c7e146ada3363aaa2aaafa7392ec747fd0f3790e8d1f73da60df3"
+  },
+  "NEARBTC": {
+   "righe": 79,
+   "file": 3,
+   "sha256": "e5226ccbc467408226e0bd51539b701df59e5d271a8dbeab40dd1db842979ee4"
+  },
+  "NEBLBTC": {
+   "righe": 1106,
+   "file": 37,
+   "sha256": "5a2e9c079f976a5a35b6f01962c48eeea86e58d75be4516d10dc183142eb2728"
+  },
+  "NEOBTC": {
+   "righe": 1249,
+   "file": 41,
+   "sha256": "298c21e3b5ca7a79bfff6bb8c5145c3d03cbda5ed766aba52f5f64fa1536445d"
+  },
+  "NKNBTC": {
+   "righe": 448,
+   "file": 15,
+   "sha256": "f5dd5b34afdd280fb58a52c1cb82dd06e2ee1c228ea9610421ae07065e07c130"
+  },
+  "NMRBTC": {
+   "righe": 137,
+   "file": 5,
+   "sha256": "46ccf7459fc73d9552224f22c28e0d806345c08d289492d5a92434bd7e6d89f2"
+  },
+  "NPXSBTC": {
+   "righe": 467,
+   "file": 16,
+   "sha256": "411ec4c3f34584f482c1e08f88e921237ddda42d76f387c98b46ad24ab10cb8e"
+  },
+  "NULSBTC": {
+   "righe": 1149,
+   "file": 38,
+   "sha256": "7609eee5b0e9c595e20fd1741bac8d07f3af1dedce30cf8a9fefce9850bbb816"
+  },
+  "NXSBTC": {
+   "righe": 940,
+   "file": 31,
+   "sha256": "e4dc097c1adbe13e599581f279bbfcd81ff687583fbb1969f721034c96055edf"
+  },
+  "OAXBTC": {
+   "righe": 1166,
+   "file": 39,
+   "sha256": "8c3ce2d3fc7b320cd1085885f1fc0c87636e29f65fbfbc604096d1f13d719e33"
+  },
+  "OCEANBTC": {
+   "righe": 137,
+   "file": 5,
+   "sha256": "98d63099ad7accc97789cdb5a1a88afcb969483ab7d4bd138e02055e970274a5"
+  },
+  "OGBTC": {
+   "righe": 2,
+   "file": 1,
+   "sha256": "945191af2d847ce1d424abcb2e2dc6ad294418b99792dcae5e5767fee5285ece"
+  },
+  "OGNBTC": {
+   "righe": 358,
+   "file": 12,
+   "sha256": "2b23635d38c3e9048c81b2032f6a950d7b35293b439dd041bc23dfd163537a5c"
+  },
+  "OMGBTC": {
+   "righe": 1207,
+   "file": 40,
+   "sha256": "3931d140e94fc527c3393596b192ce289cb9718e73c339ec486ad9f169f3ea50"
+  },
+  "ONEBTC": {
+   "righe": 580,
+   "file": 19,
+   "sha256": "4565896eacfe281d65220edd1a26e4046b5d09c97ae03057e145fb595aab13f5"
+  },
+  "ONGBTC": {
+   "righe": 685,
+   "file": 23,
+   "sha256": "3c25fdc756f8d4b5fbf4e4fb1dd6e923dab4f4108d55d207dc38c15b5588a8bc"
+  },
+  "ONTBTC": {
+   "righe": 1030,
+   "file": 34,
+   "sha256": "7997fd86b1340a172966adb18dd56bcde259c11594acbc245b85530b07410a9a"
+  },
+  "ORNBTC": {
+   "righe": 93,
+   "file": 4,
+   "sha256": "d9e0c17eb0ae1501f6801fa88f95c264f25656e908e16d0cc8385fdb0d3ad985"
+  },
+  "OSTBTC": {
+   "righe": 1109,
+   "file": 37,
+   "sha256": "951ea18cdf0a03aef1a05290714374e6e6e702e9a493ca4d7911fdcc2f544dc0"
+  },
+  "OXTBTC": {
+   "righe": 102,
+   "file": 4,
+   "sha256": "d29508875eb1a343e7c4b35958add213acb45b1ef3f1f97d6f061957cfc5df71"
+  },
+  "PAXBTC": {
+   "righe": 60,
+   "file": 2,
+   "sha256": "1a6e47fb6987823647b3b4dbef7b8046696ed2ea6d54b2c13374a9c9ef2db036"
+  },
+  "PAXGBTC": {
+   "righe": 128,
+   "file": 5,
+   "sha256": "f6543dcb399fb5dacc7cf3e59d3aea7a2a492a7a8c6fe2466e1858fd3da182dd"
+  },
+  "PERLBTC": {
+   "righe": 494,
+   "file": 17,
+   "sha256": "000ac622432bc0a76a9e21715f7df5f4a948d7d29f83bed5bc5837613153c3b8"
+  },
+  "PHBBTC": {
+   "righe": 588,
+   "file": 20,
+   "sha256": "9244dc76ac5fa2bfece2cdbd3f9b628c04991de4aaf6d457bf9b5fb36ecccb2d"
+  },
+  "PHXBTC": {
+   "righe": 279,
+   "file": 10,
+   "sha256": "11f2af4413acc6dd8e79ba1af02b0676739b1326263ddd82c98230f317ae05b4"
+  },
+  "PIVXBTC": {
+   "righe": 1074,
+   "file": 36,
+   "sha256": "ae37f3201dce84a16cc394db9ce011899ffa006fa1c381b31a80e154d824ca66"
+  },
+  "PNTBTC": {
+   "righe": 193,
+   "file": 7,
+   "sha256": "89bf27bc7bb0a50fa214df6f19702ba068f68dc62273cdccbfc27f0ad85fb066"
+  },
+  "POABTC": {
+   "righe": 1038,
+   "file": 35,
+   "sha256": "c2288b3cd623a21d926546d9fd846af1fdf76710cedb0a3753256332e635cd19"
+  },
+  "POEBTC": {
+   "righe": 1089,
+   "file": 37,
+   "sha256": "343a23d375fa3472302a4c62b8893699773e893272950a3bef87932541a901d3"
+  },
+  "POLYBTC": {
+   "righe": 885,
+   "file": 30,
+   "sha256": "aff5e8d8baf21e598dfc278dcd004b33acd6fa19458e515d5e98b786ba5bd0e1"
+  },
+  "POWRBTC": {
+   "righe": 1157,
+   "file": 38,
+   "sha256": "fb92cbcf558ed4f1040b0d1fe12a1897ea3db6a31c344b680843cac96029279d"
+  },
+  "PPTBTC": {
+   "righe": 1127,
+   "file": 37,
+   "sha256": "24adcd141947723901eeda2f0bdfbb860217825b1aacc2e5a4d063c0b3e38dfb"
+  },
+  "PSGBTC": {
+   "righe": 11,
+   "file": 1,
+   "sha256": "ea27845d61b74e847462855162d2f965ddc4e4fa2c5b706dff4cc6812cfd5c6e"
+  },
+  "QKCBTC": {
+   "righe": 941,
+   "file": 31,
+   "sha256": "315d25d7be5300a3fda9cc391f4e9b867567c4a226a01fb5e4a06835c407d820"
+  },
+  "QLCBTC": {
+   "righe": 1012,
+   "file": 34,
+   "sha256": "aff0bf3712a84a13b1a8623bc5c228ac6d478cae641f9d8548b6f469c92d86da"
+  },
+  "QSPBTC": {
+   "righe": 1137,
+   "file": 38,
+   "sha256": "3f2f3e0fdb984dcd94c222ff494af30cb654dc721c008878678d5c4f854e6b84"
+  },
+  "QTUMBTC": {
+   "righe": 1215,
+   "file": 40,
+   "sha256": "4ac3daff00fcd608f1fb123ebadfee9cdea9d482cdfd87b930c913157f33628f"
+  },
+  "RCNBTC": {
+   "righe": 1150,
+   "file": 38,
+   "sha256": "1d24830b2c33068195e4538b5c998bc0f9d28ff7f3142a889ff7ec7338e3ef6b"
+  },
+  "RDNBTC": {
+   "righe": 1149,
+   "file": 38,
+   "sha256": "36c9c96ee269515acd6b492fb8bcb35df861000924ff8baa86f79d6f61c9cf6b"
+  },
+  "REEFBTC": {
+   "righe": 3,
+   "file": 1,
+   "sha256": "5d5b8b022f6b07a9f1d9bb6390bf178636ec74244785576ce9306f261d437a4d"
+  },
+  "RENBTC": {
+   "righe": 757,
+   "file": 25,
+   "sha256": "475b5207788be2c25694ee68408746c9d2032b61b37c36bfb228d36477bd6d7c"
+  },
+  "RENBTCBTC": {
+   "righe": 53,
+   "file": 2,
+   "sha256": "fc5e094a13ebbdb788eae15e55f1c1a5e27784453d75c352afa87775cd7fd5e7"
+  },
+  "REPBTC": {
+   "righe": 966,
+   "file": 32,
+   "sha256": "3518a08f38914cfb18093f4466a28d639938cb9be9d203543e430d85b0b9e161"
+  },
+  "REQBTC": {
+   "righe": 1162,
+   "file": 39,
+   "sha256": "beba7868d1e56c903500120861d16469c5be7bca55739895158aacf98add462e"
+  },
+  "RLCBTC": {
+   "righe": 1085,
+   "file": 36,
+   "sha256": "eb9323494247f53ce36aef4b463e1d1dba0481d05d5253f75905f71d9fb8c4e2"
+  },
+  "ROSEBTC": {
+   "righe": 43,
+   "file": 2,
+   "sha256": "6defd747e614ab6094b5d0fa1bbe9badd7ca00727fa2dd0098c14cd25066692d"
+  },
+  "RPXBTC": {
+   "righe": 185,
+   "file": 8,
+   "sha256": "dfeaeb1b008ef36330f0454f0de1ca91a3de38c01c5954a2597f019cf0fb0b4c"
+  },
+  "RSRBTC": {
+   "righe": 129,
+   "file": 5,
+   "sha256": "ebed11a4735329d1c5c2d125f79b0103ad33e627108123d53be8f504dd507caf"
+  },
+  "RUNEBTC": {
+   "righe": 161,
+   "file": 6,
+   "sha256": "9bde9d5002706cf886cac7e463fcf1899707bab69cc3dfa92ae007a7286acb51"
+  },
+  "RVNBTC": {
+   "righe": 812,
+   "file": 27,
+   "sha256": "e816f354c17a642acc4c53bc67a125157913d6852f9564cd9e8ad5a433beb9b9"
+  },
+  "SALTBTC": {
+   "righe": 511,
+   "file": 18,
+   "sha256": "abaab45912af1f5939d54c0820779a74a25b704e70082ef152ba208dfa4533af"
+  },
+  "SANDBTC": {
+   "righe": 140,
+   "file": 5,
+   "sha256": "676fc4e80cb89302dc1ae7a3a099f89a7810a41d27c77347bf37c7b4ecb1bb45"
+  },
+  "SCBTC": {
+   "righe": 932,
+   "file": 31,
+   "sha256": "712413d5da451c72963441f8304818ca8090d756bd443dc26387ad370253dfe0"
+  },
+  "SCRTBTC": {
+   "righe": 93,
+   "file": 4,
+   "sha256": "4572563723528b51f883f8337ed0f88e775acc4e24be4ac667ff3471c1eb5319"
+  },
+  "SKLBTC": {
+   "righe": 31,
+   "file": 1,
+   "sha256": "1378d9f641cdd49e807e194622cf4c2711eb0224c70e34ed717634cc5b8d14e3"
+  },
+  "SKYBTC": {
+   "righe": 953,
+   "file": 32,
+   "sha256": "12fcde691e798f9b5053e09914f6403546c9db844c73d151b4316d11cc1d20ac"
+  },
+  "SNGLSBTC": {
+   "righe": 1200,
+   "file": 40,
+   "sha256": "e4ebeeea1b087395b27a21edf15ad9f3b433496b577f70a63b7c1163fa744073"
+  },
+  "SNMBTC": {
+   "righe": 1192,
+   "file": 40,
+   "sha256": "68f4f1778e659477bce4194bb072d3e77a66dbe6be4e42076a2f2171b95b1361"
+  },
+  "SNTBTC": {
+   "righe": 1177,
+   "file": 39,
+   "sha256": "837b69dfee58285e5fea2e5ee21b59ad2fc38577ac021a0e425a512868fb98b6"
+  },
+  "SNXBTC": {
+   "righe": 176,
+   "file": 6,
+   "sha256": "4640d66e8f4a4e79b1966ee79c9572b9ae41b902c733c4fdbbd02e5988a2ca26"
+  },
+  "SOLBTC": {
+   "righe": 266,
+   "file": 9,
+   "sha256": "d6aaf2213b72b4392c781e6c877968233d97ff725ff84295d99ec010582a67e6"
+  },
+  "SRMBTC": {
+   "righe": 143,
+   "file": 5,
+   "sha256": "c2cd3fd1611921bd6bc053388305970af07fb084e629a1247c3ea2188e5f8566"
+  },
+  "STEEMBTC": {
+   "righe": 1065,
+   "file": 35,
+   "sha256": "14aa111378abdd3118243c9cf4aa767d1b3e702cf05c41e107cc598b9a96c0dd"
+  },
+  "STMXBTC": {
+   "righe": 204,
+   "file": 7,
+   "sha256": "30de355e81211e1d824c7388ecc6826a88e59c093da8f49b402875718246eb0a"
+  },
+  "STORJBTC": {
+   "righe": 1155,
+   "file": 38,
+   "sha256": "e27d14dbcf34240ef28fc83522ec313350c8563866dec171f797556617fc8b32"
+  },
+  "STORMBTC": {
+   "righe": 820,
+   "file": 28,
+   "sha256": "b6a8e7e64fd29ecbf4f37e7708b9431d67f3d4012fbfc20001c877a89b5ba55d"
+  },
+  "STPTBTC": {
+   "righe": 282,
+   "file": 10,
+   "sha256": "009786c1e9e076faf5738faedc772651f774227e08ccfbe4630a0d49d23140e7"
+  },
+  "STRATBTC": {
+   "righe": 1156,
+   "file": 39,
+   "sha256": "0d0d38c1a354f38301b92f5afd11e606a76d315c80ba653823c0be14872e304c"
+  },
+  "STRAXBTC": {
+   "righe": 44,
+   "file": 2,
+   "sha256": "b070b704ef012ac6657984efd33984ab9f0c09f5f0c81bbae0a22bb0f09c1fd0"
+  },
+  "STXBTC": {
+   "righe": 434,
+   "file": 15,
+   "sha256": "9239473e0aca2a968adbd1fdb47c1685c3d32765eaf8eb8aab4cd9d21d105b69"
+  },
+  "SUBBTC": {
+   "righe": 501,
+   "file": 17,
+   "sha256": "556bf0ed68f560999b9da835c63e628158cffb17823496d8d47084bd28f301b1"
+  },
+  "SUNBTC": {
+   "righe": 102,
+   "file": 4,
+   "sha256": "604ad6bb5b88e19c4abf069356b882ed5428b94651f25c071ab1459815ac7842"
+  },
+  "SUSDBTC": {
+   "righe": 28,
+   "file": 1,
+   "sha256": "fcc5c8a2880a36b107b5feb7f767fc397d4040418a800717acb72e89c10f6cde"
+  },
+  "SUSHIBTC": {
+   "righe": 122,
+   "file": 4,
+   "sha256": "6116f0e6781eb7963d949e590f3bf0fbd12d615f9cd4c9da8d8b277dcb93db52"
+  },
+  "SXPBTC": {
+   "righe": 178,
+   "file": 6,
+   "sha256": "70817495c0a9aff081b261bbf17de2689c6cd719ad27c71840cd73971f920b0b"
+  },
+  "SYSBTC": {
+   "righe": 1010,
+   "file": 34,
+   "sha256": "e3d19ca4508b38a3f77e8405b2141cf770ae029f31bf303818c8ee8917443e71"
+  },
+  "TCTBTC": {
+   "righe": 346,
+   "file": 12,
+   "sha256": "69f4ecdfeb867a3809ae7908e8c85aa7fdd9646e2187cf7adb9d3c21c89c836e"
+  },
+  "TFUELBTC": {
+   "righe": 588,
+   "file": 20,
+   "sha256": "d8ae0a3bd5662db80bb14326325cc6d35e9e6d8ff0b35daa2451422e9f453e7d"
+  },
+  "THETABTC": {
+   "righe": 948,
+   "file": 32,
+   "sha256": "2587e9308d68321a8341bfcd1db8c660234f16fceee9297f9594c31429b38d2c"
+  },
+  "TNBBTC": {
+   "righe": 1113,
+   "file": 37,
+   "sha256": "23dbcf62a8a96ab797ea6ffdbfb4f7dbc7267008defd14f31a26d48e8ed6d719"
+  },
+  "TNTBTC": {
+   "righe": 983,
+   "file": 33,
+   "sha256": "92d34156f8616ef6ec578be02ffe67864fcf40eef59173223d32cf09bf79a7e6"
+  },
+  "TOMOBTC": {
+   "righe": 496,
+   "file": 17,
+   "sha256": "19f1010c83e84675ac83e3747cbdd3ab9512a36fb092110eaad6fea5a77714a6"
+  },
+  "TRBBTC": {
+   "righe": 127,
+   "file": 5,
+   "sha256": "168cbe71976f564dc8596ebaa08754a1d4f5671f96fcf07d922b257061f749d2"
+  },
+  "TRIGBTC": {
+   "righe": 289,
+   "file": 11,
+   "sha256": "f8e20d7f66b20fd91cf37095f2a2600fb47782fbd74360d4614fff04eb48221c"
+  },
+  "TROYBTC": {
+   "righe": 393,
+   "file": 13,
+   "sha256": "0c65f7335a231f11f77fe4b5d45a514222af37a9044a2af1fa51f9dd5fa2fc77"
+  },
+  "TRXBTC": {
+   "righe": 1158,
+   "file": 39,
+   "sha256": "a57cf3080f09d7468e02f51a91293d4d7289a7573aace0f48e70d60f8d17cede"
+  },
+  "TUSDBTC": {
+   "righe": 297,
+   "file": 11,
+   "sha256": "b7d2b935c34994891690ffe6299c67a0cacda880a06eaf8205e40b14d31d4862"
+  },
+  "UMABTC": {
+   "righe": 114,
+   "file": 4,
+   "sha256": "57806e47c35ca96f1e89167b68d725d5e9212f824639f4a6e46751ad04588a92"
+  },
+  "UNFIBTC": {
+   "righe": 43,
+   "file": 2,
+   "sha256": "bdaf554c8fc7cef0e0d2753107ba6fbfbfb90c2586c52e4ad44cf90a8b0a3ba5"
+  },
+  "UNIBTC": {
+   "righe": 106,
+   "file": 4,
+   "sha256": "0d8fe0b1566e12841ad3caf727346d7def05d735453be7653920a4908ea593b5"
+  },
+  "UTKBTC": {
+   "righe": 91,
+   "file": 3,
+   "sha256": "69a27bace6fc0ec15b45000b87763355ba19ca77f668468bab3d6dde5292835c"
+  },
+  "VENBTC": {
+   "righe": 260,
+   "file": 10,
+   "sha256": "bd907f2e3be2dd85859f7c0c02fef864bdc1225532381b142a231057a9ea8a58"
+  },
+  "VETBTC": {
+   "righe": 891,
+   "file": 30,
+   "sha256": "b146706cfb6b85cb0981b4a3f4b52d0c6c271a97d979fbb1875e7732d7d41f54"
+  },
+  "VIABTC": {
+   "righe": 1061,
+   "file": 35,
+   "sha256": "06c7b8c204f782157a642fc00d839b0c3a31b987e0d2ef689ecc3b7b11d72d4e"
+  },
+  "VIBBTC": {
+   "righe": 1159,
+   "file": 39,
+   "sha256": "4e998965038dea55a22156ee3779156f85984c59416339123a43c01f9f3ce9d5"
+  },
+  "VIBEBTC": {
+   "righe": 1087,
+   "file": 36,
+   "sha256": "7d2cdaedd6349601d5ef0e2748ab88d18ad2e2a8df9671b845a7bf857c803eaf"
+  },
+  "VIDTBTC": {
+   "righe": 84,
+   "file": 3,
+   "sha256": "55081c237a7cbf4c16ded674c9a41242dec95b50698fc4b1f7d8d32fb65d66b7"
+  },
+  "VITEBTC": {
+   "righe": 385,
+   "file": 13,
+   "sha256": "ec7bfc158a5b9b677331e61c787b0b6a3fe03ff4f83b5200f29c304ac751a437"
+  },
+  "WABIBTC": {
+   "righe": 1116,
+   "file": 37,
+   "sha256": "cadad60cb736c7bfc9c1c9b01f4ade79c33b3958eb32e2549c11ac74f6af7df0"
+  },
+  "WANBTC": {
+   "righe": 1015,
+   "file": 34,
+   "sha256": "1b4264edb04cae6e0f7ad282b02a518347fcfb30faf000ac3247b02f118d6524"
+  },
+  "WAVESBTC": {
+   "righe": 1113,
+   "file": 37,
+   "sha256": "e8ab6b5c2de88b788b1aa45514bbdbcb34372e2fae8baca4db58643f294b2887"
+  },
+  "WBTCBTC": {
+   "righe": 123,
+   "file": 5,
+   "sha256": "41ffa1b07761cd162c84061f45aa8b79c709ed71122abcaf7bc8622cdac08d17"
+  },
+  "WINBTC": {
+   "righe": 61,
+   "file": 2,
+   "sha256": "640770829b9b450e330027d8c1c68c3ed10e7e60b849022e41e4cd8a66d3952b"
+  },
+  "WINGBTC": {
+   "righe": 107,
+   "file": 4,
+   "sha256": "6e00bb60f207e145c285e351d9cfa858544385be4eb8c3764fe1a2e938d61365"
+  },
+  "WINGSBTC": {
+   "righe": 424,
+   "file": 15,
+   "sha256": "a9ad354f7919b924929db8f6bd3160fb00da8cab8f9e0299be09b31068887d58"
+  },
+  "WNXMBTC": {
+   "righe": 128,
+   "file": 5,
+   "sha256": "aec6b16892c9a447d02dc392e6a6c0f1b1d7ef3d78674bee3676d2fafe5caa90"
+  },
+  "WPRBTC": {
+   "righe": 1009,
+   "file": 34,
+   "sha256": "a9f828b32049551f9cfaad2445653e2d8b7f5dc6f032264518a02d0c48922726"
+  },
+  "WRXBTC": {
+   "righe": 331,
+   "file": 11,
+   "sha256": "1992a3747faabdd20522a0af7df2d24107ae11f4c318755cf9a97f36defa1824"
+  },
+  "WTCBTC": {
+   "righe": 1223,
+   "file": 41,
+   "sha256": "23ffbb8a1d29a49d69cc1d66588e240906fef249fc77558cb62bab4f0f9419d4"
+  },
+  "XEMBTC": {
+   "righe": 1018,
+   "file": 34,
+   "sha256": "d648a7871bb50215284d864db42d0d0d7002f76046d76826d86c4874a65cc3d2"
+  },
+  "XLMBTC": {
+   "righe": 1120,
+   "file": 37,
+   "sha256": "13ed88ce1305c84eb185a1ca52d7c25e9c1f6c7996f4ab730a420d40e6301ba4"
+  },
+  "XMRBTC": {
+   "righe": 1148,
+   "file": 38,
+   "sha256": "27061188b31423637310e54d2bcab128e54ce253ed96ef70c9def3786b3edc43"
+  },
+  "XRPBTC": {
+   "righe": 1156,
+   "file": 38,
+   "sha256": "e934efee3ea3b3b645ee5c5a05521f1d891b6f9ab88251f5816c6003e522df84"
+  },
+  "XTZBTC": {
+   "righe": 465,
+   "file": 16,
+   "sha256": "5f27b24e4f5c6ed25d9e405b01d541e653df85a598cf905a171fef0da5c93299"
+  },
+  "XVGBTC": {
+   "righe": 1187,
+   "file": 39,
+   "sha256": "205b475a0e00ab35950e8835a3f2d62f5fdc94ffca322bfa753e223064f4e94f"
+  },
+  "XVSBTC": {
+   "righe": 87,
+   "file": 3,
+   "sha256": "41ffe22009fa549fe29352421cbc8ace8f5cab0138c7283d3e0a6c7383a41f6e"
+  },
+  "XZCBTC": {
+   "righe": 1136,
+   "file": 38,
+   "sha256": "036877147c3548ad01f5767f55f683940510311e4b3d99c95b17d8f8a2af3215"
+  },
+  "YFIBTC": {
+   "righe": 144,
+   "file": 5,
+   "sha256": "95d0971e4b2e1ee58ae2fdacd43f71e8ab00d5a948edb21d1e8afe87c8f88909"
+  },
+  "YFIIBTC": {
+   "righe": 122,
+   "file": 4,
+   "sha256": "624acece73cfe9d65295a12f848a177c4c63b9137732b6d79fb6bb32b3edf0c8"
+  },
+  "YOYOBTC": {
+   "righe": 1160,
+   "file": 39,
+   "sha256": "089b6e9763f1d53d1aafc4d037bed7132a261132446ce62317f9cfc0bb02fa91"
+  },
+  "ZECBTC": {
+   "righe": 1144,
+   "file": 38,
+   "sha256": "5bb99659d551bd5a030c51b092980d1d6965a511cb3fc2d54e905777b698119f"
+  },
+  "ZENBTC": {
+   "righe": 954,
+   "file": 32,
+   "sha256": "8001652e67a18bfe6810dbf03bde1a085721f7b1cca3f57a16397803cb792ba0"
+  },
+  "ZILBTC": {
+   "righe": 1033,
+   "file": 34,
+   "sha256": "0a29bc0f0030f04fa19cd6a198e14a51d815d9279fd1d64062e07080538ae146"
+  },
+  "ZRXBTC": {
+   "righe": 1206,
+   "file": 40,
+   "sha256": "cd1151cd60bed66a4e58f92ff224ee17026233dbf635fae0d16c489b8165acb4"
+  },
+  "BTCUSDT": {
+   "righe": 1233,
+   "file": 41,
+   "sha256": "06373d29dd9d9922eb81aa7b511d262ac3064db2bbf6bc2c77867365d88129d3"
+  }
+ }
+}
