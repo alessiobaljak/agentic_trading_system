@@ -34,3 +34,9 @@ commissione di GLD già dentro il prezzo; contanti di giorno senza interessi (l'
 
 ## Stima prima del calcolo (ipotesi)
 Se riesce: B 8-14 punti l'anno. Probabilità di passare tutto: circa 4% (serve un guadagno per rischio sopra 1, raro per una sola materia prima).
+
+## Aggiunta sui dati (30 dicembre 2026, sessione principale, prima di ogni rendimento)
+* **12/8/2016**: vale il prezzo d'asta d'apertura di Alpaca (129,10), confermato dalle barre al minuto (129,0-129,1); quello di Yahoo (127,67) è sbagliato. In generale comanda l'asta di Alpaca quando le barre al minuto la confermano.
+* **Versione C, barra delle 09:31 mancante**: si vende alla prima barra al minuto dopo le 09:31. Succede il 16/3/2020 (sospensione degli scambi di 15 minuti: 09:45). Regola generale, non scelta su quel giorno.
+* **Versione C, solo riportato**: la regola americana sui conti sotto i 25.000 $ che comprano e vendono in giornata potrebbe impedirla con 10.000 $; si scrive accanto al risultato, non cambia il voto.
+Versioni, lettura e soglie non cambiano.

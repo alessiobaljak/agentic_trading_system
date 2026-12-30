@@ -16,3 +16,8 @@ Riepilogo: il 12 dicembre la prova 13 (FAIL come netto: costo d'asta circa zero,
 | Prova 34 (VIX sullo SPY), B premio R=10 positivo, lungo o fuori | 2026-12-13 | PASS tecnico; «non candidata» giusto | Alti condizionati: regola degli anni; R=10 picco (vicini 0,66-0,87) |
 | Prova 17 (prima della Fed), variante 3 | 2026-12-12 | PASS tecnico del «no» | esame «batte lo SPY» corretto il 12 dicembre |
 | Servizio v1 | 2026-12-11 | vedi rapporto | `2026-12-11-servizio-v1.md` |
+
+## Righe tolte dall'indice il 30/12/2026
+| Servizio: barre dello SPY fino a ieri e allarme VIX che resta | 2026-12-16 | APPROVE | decidi() ferma ancora senza la barra di ieri; 403 = allarme; Bassi 1-5; 25 passed; `2026-12-16-barre-spy-allarmi.md` |
+| Servizio: fonte del VIX (cdn-api.cboe.com, Yahoo con agente da browser) | 2026-12-15 | APPROVE | Medio 1: Cboe 200 senza ieri non prova Yahoo; Bassi 2-3; 23 passed; `2026-12-15-fonte-vix.md` |
+| Servizio v2 (ordini demo, regola VIX) | 2026-12-13 | APPROVE al ricontrollo (prima REQUEST CHANGES) | interruttore `/var/lib/trading-stock/FERMA`, ordini solo ai cambi di stato; `2026-12-13-servizio-v2.md` |

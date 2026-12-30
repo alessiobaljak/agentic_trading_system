@@ -1,10 +1,11 @@
 # Indice della memoria del revisore per le azioni (massimo 40 righe)
-Aggiornato: 2026-12-26. Leggere all'inizio di ogni revisione per l'area azioni questo file e `KNOWN_PITFALLS.md`; il resto solo se serve. **Confronto settimanale conto finto/tavolino/ricerca** (primo: 28/12, INCONCLUSIVE, conto ricostruito al centesimo): `2026-12-28-confronto-settimanale.md`, codice in `confronto_20261228/`.
+Aggiornato: 2026-12-30. Leggere all'inizio di ogni revisione per l'area azioni questo file e `KNOWN_PITFALLS.md`; il resto solo se serve. **Confronto settimanale conto finto/tavolino/ricerca** (primo: 28/12, INCONCLUSIVE, conto ricostruito al centesimo): `2026-12-28-confronto-settimanale.md`, codice in `confronto_20261228/`.
 La memoria delle crypto (`audits/`) si può leggere per imparare, non si aggiorna da qui.
 
 ## Stato delle revisioni
 | Oggetto | Data | Verdetto | Note |
 |---|---|---|---|
+| Prova 224, A fissata, B, C e parti uguali (undici strategie in un conto solo), 2016-2024 | 2026-12-30 | PASS sui numeri (A non passa la sua lettura, condizione 2) | rifatta da zero dai file grezzi (1e-15); nessuno sguardo nei prezzi; Alto 1 il vantaggio sulle parti uguali è tutto nella scelta delle tre a turno; Alto 2 nel 2008 discesa −48% (il moltiplicatore ridà il rischio); 56 con indice corretto dopo: −0,15 punti; `2026-12-30-prova-224.md`, codice in `repro_prova224/` |
 | Prova 197, V0 fissata e V1 (notte con 10 titoli per lato, commissione vera), 2018-2024 e 2025-2026 | 2026-12-26 | PASS sui numeri (non «da promuovere») | rifatta identica (1e-16); corretti BHVN 3/10/2022 e 34 società con due simboli; Alto 1: nel 2025-2026 il vantaggio dipende dai venduti difficili da prestare; Alto 2: aste mai provate; condizione 5 sul filo; `2026-12-26-prova-197.md` |
 | Prova 210, V0 (scambi con lo sconto), 2006-2015 e 2016-2024, e misura 211 | 2026-12-28 | PASS sui numeri (la V0 non passa la sua lettura: il periodo chiuso resta chiuso) | rifatta identica; contratto +6,5% a offerta, movimento dopo +3,2% (t 1,35); 211: discesa sotto lo SPY solo vendendo alla quinta seduta; adesione dalla Svizzera non verificata (`2026-12-28-prova-210.md`) |
 | Prove 20, 50, 56, 96 (secondo demo), 2016-2024 | 2026-12-23 | 20, 50, 96 PASS sui numeri; **56 FAIL** | 56: indice dei giornali rivisto dopo (0,737 → 0,70-0,71) e SPY sugli stessi giorni 0,767; 96 dipende dal giorno del mese (media 0,64 su 21 giorni); 20 con lo sconto 0,25; 50 pari allo SPY; le quattro valgono circa due scommesse; `2026-12-23-prove-020-050-056-096.md`, codice in `repro_prove_020_050_056_096/` |
@@ -23,15 +24,12 @@ La memoria delle crypto (`audits/`) si può leggere per imparare, non si aggiorn
 | Prova 021->039 (azioni piccole, asimmetria K=252, tenuta 21), 2016-2024 e 2025-2026 | 2026-12-17 | FAIL come eseguibile | rifatta identica (2,62); Bloccante: guadagno solo dai corti non prestabili oggi (solo prestabili −0,19 / +0,17); `2026-12-17-prove-013-021.md` |
 | Prova 13 (notte fra azioni), 2016-2024 e 2025-2026 | 2026-12-17 | INCONCLUSIVE sul netto (12 dicembre: FAIL come netto) | rifatta identica (1,04); Alto: beta 1,00 sulla notte contro la regola ±0,3; Alto tornato: costo d'asta circa zero, pareggio 3,9 punti base; `2026-12-17-prove-013-021.md` |
 | Servizio: ordine «day» a mercato al posto di «cls» | 2026-12-16 | APPROVE | Medio 1 parziale e esito non riletto; Medio 2 racconto del 14 dicembre in STATO.md contraddetto; Bassi 3-6; 25 passed; `2026-12-16-ordine-day.md` |
-| Servizio: barre dello SPY fino a ieri e allarme VIX che resta | 2026-12-16 | APPROVE | decidi() ferma ancora senza la barra di ieri; 403 = allarme; Bassi 1-5; 25 passed; `2026-12-16-barre-spy-allarmi.md` |
 | Prova 64 (fondi tematici nuovi corti, coperti con QQQ o SPY) | 2026-12-15 | PASS tecnico del «non passa» | Alto 1: 4 società nel campione (SDC, HLTH, STRN, CAPA); Alto condizionato; Medi: leva fino a 5x, t col tetto, prestito; `2026-12-15-prova-064.md` |
-| Servizio: fonte del VIX (cdn-api.cboe.com, Yahoo con agente da browser) | 2026-12-15 | APPROVE | Medio 1: Cboe 200 senza ieri non prova Yahoo; Bassi 2-3; 23 passed; `2026-12-15-fonte-vix.md` |
 | Prova 40 (premio della varianza + IEF/TLT/GLD nel resto) | 2026-12-13 | PASS tecnico del «non promettente» | 2022 negativo in tutte; Alto condizionato: nessun filtro sul 2022 senza contarlo; `2026-12-13-prova-040.md` |
-| Servizio v2 (ordini demo, regola VIX) | 2026-12-13 | APPROVE al ricontrollo (prima REQUEST CHANGES) | interruttore `/var/lib/trading-stock/FERMA`, ordini solo ai cambi di stato; `2026-12-13-servizio-v2.md` |
 
 ## File
 * `AUDIT_LOG.md`: una riga per revisione (aperte e ultime 10). `ARCHIVE.md`: righe vecchie del registro, con riepilogo.
-* `KNOWN_PITFALLS.md`: errori trovati nelle prove e nell'esecuzione delle azioni (55), con file e schema da cercare.
+* `KNOWN_PITFALLS.md`: errori trovati nelle prove e nell'esecuzione delle azioni (82), con file e schema da cercare.
 * `AAAA-MM-GG-<oggetto>.md`: rapporti completi; `repro_<prova>.py` e `_esito.json`: riproduzioni indipendenti (`repro_prova040.py`, `repro_prova064.py --intrusi`,
   `repro_prova013_chiuso.py`, `repro_prova013_sopravvissuti.py`, `repro_prova021_chiuso.py`, `repro_prova021_prestito.py`, `repro_prova088.py`;
   dal 18/12 `repro_regole_20.py`, finestre della 20 con due partenze, e `repro_ritardi_56_96.py`, 56 e 96 eseguite come il demo, sul 2016-2024;

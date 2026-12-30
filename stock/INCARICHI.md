@@ -11,13 +11,13 @@ sessione principale quei risultati li ha visti: per questo gli incarichi sono sc
 > Aggiunta del proprietario (30 dicembre 2026): alla domanda «Cerco strategie nuove che guadagnano quando la borsa scende?» ha risposto «Non continuare a chiedere di cercare nuove strategie, continua a cercale sempre e in continuo». Quindi anche questo tipo è fra quelli da cercare, accanto a tutti gli altri.
 > **Regola di pietra**: non leggere risultati, revisioni, stato, leve, registro, elenco delle prove, paper, demo né altri documenti di `stock/` fuori da questi tre: `stock/README.md` (costi, orari, dati),
 > `stock/VAULT.md` (i due periodi), `stock/INCARICHI.md`. Puoi leggere il codice `.py` di altre prove per riusare gli strumenti (un file `.py` alla volta: le ricerche larghe sono bloccate). Gli strumenti comuni sono in `stock/ricerca/`: `giudizio.py`, `prova_001/esame.py`, `legame.py`, `simboli.py`, `rettifiche.py`. I file di appoggio vanno nella cartella della prova. Per i doppioni usa solo
-> `python3 -m research.src.registro --doppioni <parola>` (per autore, titolo, nome della regola, meccanismo). Se c'è una parente, scrivi solo il suo nome e la domanda diversa, mai i suoi numeri.
+> `python3 -m research.src.registro --doppioni <parola>` (per autore, titolo, nome della regola, meccanismo). I nomi del registro sono in italiano semplice: per ogni idea cerca almeno quattro parole italiane (l'evento, chi compra, chi vende, lo strumento), prima di scrivere le regole. Se c'è una parente, scrivi solo il suo nome e la domanda diversa, mai i suoi numeri.
 > I dati di mercato si usano solo fino al 31/12/2024 e solo per contare i casi: nessun rendimento calcolato. Controlla con una richiesta piccola che i dati siano gratuiti e raggiungibili (Alpaca storico, SEC,
 > Yahoo, FRED o altra fonte pubblica).
 > Le regole dicono: perché dovrebbe funzionare e la fonte; dato e disponibilità; universo; segnale con l'ora in cui è noto; entrata, uscita, quote, spese (`stock/README.md`); le versioni, poche, con una fissata;
 > la lettura scritta prima: criterio del proprietario, le due probabilità di battere lo SPY almeno 0,80 (`stock/README.md`; `stock/ricerca/prova_001/esame.py` con `contanti=`, `sharpe_versioni=`,
 > `n_versioni=` = **solo le versioni di questa prova**) e il segnale rimescolato (il criterio passa al massimo in 5 giri su 100); **l'esame intero, obbligatorio come il resto: al massimo un anno del 2016-2024 in perdita (guadagno contato oltre gli interessi sui contanti), t robusto da 3, probabilità da 0,80** (il proprietario: «1 anno in perdita lo possiamo accettare»; il giudizio lo dà `stock/ricerca/giudizio.py`); cosa deve succedere nel 2025-2026 per passare; cosa la farebbe fallire. Il conto di partenza è 10.000 $.
-> Vincoli: scrivi solo in `stock/ricerca/prova_[NNN]/`, percorsi assoluti; per la SEC lo User-Agent generico già usato nel codice, al massimo 2 richieste al secondo; nessuna registrazione, nessuna mail, nessun
+> Vincoli: scrivi solo in `stock/ricerca/prova_[NNN]/`, percorsi assoluti; per la SEC lo User-Agent generico del codice (`ricerca-azioni contatto@example.com`), al massimo 2 richieste al secondo; nessuna registrazione, nessuna mail, nessun
 > ordine, nessuna scrittura verso Alpaca, nessuna credenziale letta o stampata, nessun salvataggio in git, nessuna lettura della storia di git. Se un blocco ferma un comando, non aggirarlo con un altro strumento: scrivilo nel rapporto.
 > Rapporto: al massimo 20 righe.
 
@@ -29,6 +29,7 @@ sessione principale quei risultati li ha visti: per questo gli incarichi sono sc
 > Il conto di partenza è 10.000 $. Solo dati fino al 31/12/2024. Scrivi solo in `stock/ricerca/prova_[NNN]/` e, per i dati, in `stock/ricerca/dati/p[NNN]/` (al massimo [MB] MB, i file di passaggio si cancellano). Solo le versioni scritte, tutte registrate in `varianti.csv`.
 > Vincoli: percorsi assoluti; SEC al massimo 2 richieste al secondo con lo User-Agent generico del codice; nessun ordine, nessuna scrittura verso Alpaca, nessuna credenziale letta o stampata, nessun salvataggio in
 > git, nessuna lettura della storia di git; script brevi, al massimo 20 righe a schermo. Se un blocco ferma un comando, non aggirarlo con un altro strumento: scrivilo nel rapporto.
+> Accanto all'esame riporta gli anni in perdita contati col guadagno composto del conto oltre gli interessi (l'esame somma i rendimenti giornalieri): se sono di più, scrivilo.
 > Rapporto: al massimo 25 righe, con ogni condizione della lettura e il suo numero, l'esame intero («esame intero: passa» oppure «esame intero: no» con gli anni in perdita), la tabella delle versioni contro lo SPY, i problemi Bloccanti e Alti testuali e cosa non è verificato.
 
 ## Revisore (backtest-auditor)

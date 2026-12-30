@@ -1,0 +1,4 @@
+versione,annuo,discesa,sharpe_oltre_contanti,annuo_spy,discesa_spy,c1,c2,c3,c4,c5,c6,c7,p_a,p_b,t_robusto,anni_in_perdita,esame
+A,0.2084,-0.1819,1.103,0.1477,-0.3372,si,no,si,si,si,si,si,0.882,0.975,3.71,2022,"esame intero: passa"
+B,0.1932,-0.2173,1.015,0.1477,-0.3372,si,no,no,no,si,si,no,0.823,0.950,3.56,2022,"esame intero: passa"
+C,0.2712,-0.1802,1.353,0.1477,-0.3372,si,no,si,si,si,no,si,0.973,0.999,4.32,2018 2022,"esame intero: no (2 anni in perdita (2018, 2022), al massimo 1)"
