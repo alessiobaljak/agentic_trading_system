@@ -1,0 +1,63 @@
+{
+ "fondi": 23,
+ "buchi_fondi": {},
+ "fondi_mese_oltre_35pc": 1,
+ "yahoo": {
+  "mesi_fondo": 2461,
+  "diff_media": 0.00019053875813581107,
+  "oltre_1pc": 0,
+  "peggiori": {
+   "MCHI 2023-06": 0.0077,
+   "VGK 2020-12": 0.0072,
+   "EWT 2022-12": 0.0053,
+   "EWZ 2020-04": 0.004,
+   "INDA 2020-05": 0.0035,
+   "EWT 2023-12": 0.0033,
+   "EWZ 2020-05": 0.003,
+   "EWZ 2021-03": 0.003
+  }
+ },
+ "pannello": {
+  "righe": 9074513,
+  "serie": 6322,
+  "da": "2016-01-04",
+  "a": "2024-12-31",
+  "volume_zero": 83383,
+  "doppie_serie_giorno": 0,
+  "prezzi_non_positivi": 0,
+  "giorni_mancanti_calendario": 0
+ },
+ "copertura_top1000_mensile": 0.9474672897196261,
+ "mancanti_piu_frequenti": {
+  "QQQ": 107,
+  "TLT": 107,
+  "SQQQ": 107,
+  "SHY": 107,
+  "SMH": 107,
+  "PFF": 107,
+  "VMRK": 107,
+  "IBB": 107,
+  "ACWI": 107,
+  "FISV": 107,
+  "IEF": 107,
+  "SOXX": 107,
+  "BND": 107,
+  "MRSH": 107,
+  "MCHI": 107,
+  "MBB": 107,
+  "VCSH": 107,
+  "VCIT": 107,
+  "SHV": 107,
+  "EMB": 107,
+  "BNY": 107,
+  "TTE": 107,
+  "IEI": 106,
+  "BNDX": 105,
+  "XYZ": 105
+ },
+ "campione_chiusure_grezze": {
+  "titoli": 200,
+  "quota_giorni_diversi_media": 0.0016045380875202595,
+  "titoli_con_oltre_5pc_giorni_diversi": 1
+ }
+}

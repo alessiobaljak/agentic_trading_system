@@ -12336,9 +12336,14 @@
   {
    "numero": 250,
    "nome": "Comprare chi vende molto nei paesi dove la borsa è appena salita",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (12,4% contro 14,7% l'anno: scegliere a caso rende di più)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -12376,7 +12381,7 @@
    "numero": 251,
    "nome": "Scommettere che la reazione ai conti dei vicini torni indietro",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
