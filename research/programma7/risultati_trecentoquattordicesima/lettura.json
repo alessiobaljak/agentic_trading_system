@@ -1,0 +1,95 @@
+{
+ "A": {
+  "2021": {
+   "sharpe": 2.144834709826816,
+   "t_robusto": 2.4385487306647287,
+   "probabilita": 0.9801071264401181
+  },
+  "2022": {
+   "sharpe": 1.4697950618770923,
+   "t_robusto": 1.4859507899120459,
+   "probabilita": 0.9062508082389044
+  },
+  "2023": {
+   "sharpe": 0.6286770813229118,
+   "t_robusto": 0.6434225113801236,
+   "probabilita": 0.7162017176177664
+  },
+  "2024": {
+   "sharpe": 1.5611693281389374,
+   "t_robusto": 1.5753315654043623,
+   "probabilita": 0.9160882954452543
+  },
+  "sopra_obiettivo": {
+   "casi": 206,
+   "nel_minuto_dopo_l_entrata": 206,
+   "parte_sopra_G": 0.07691901178992616,
+   "netto_totale": 0.33189990895050514,
+   "uscite_nel_minuto_d_entrata": 104,
+   "giorni_con_entrate": 554,
+   "monete": 270
+  }
+ },
+ "B": {
+  "2021": {
+   "sharpe": 2.8608223544799736,
+   "t_robusto": 2.635648448501913,
+   "probabilita": 0.9992086834359003
+  },
+  "2022": {
+   "sharpe": 2.2609109963767353,
+   "t_robusto": 2.5355918264015935,
+   "probabilita": 0.9999038405550549
+  },
+  "2023": {
+   "sharpe": 2.529754388423784,
+   "t_robusto": 2.2413590797102767,
+   "probabilita": 0.9991088626354788
+  },
+  "2024": {
+   "sharpe": 1.9402294924034178,
+   "t_robusto": 1.9692165721416894,
+   "probabilita": 0.9983395655959184
+  },
+  "sopra_obiettivo": {
+   "casi": 114,
+   "nel_minuto_dopo_l_entrata": 114,
+   "parte_sopra_G": 0.06661818681464461,
+   "netto_totale": 0.5313228781216978,
+   "uscite_nel_minuto_d_entrata": 25,
+   "giorni_con_entrate": 258,
+   "monete": 240
+  }
+ },
+ "C": {
+  "2021": {
+   "sharpe": 0.6925658713450475,
+   "t_robusto": 0.6879444552513551,
+   "probabilita": 0.7355984457256817
+  },
+  "2022": {
+   "sharpe": 1.3027738744460406,
+   "t_robusto": 1.3968484677217614,
+   "probabilita": 0.9236917315189236
+  },
+  "2023": {
+   "sharpe": 1.5479914852753616,
+   "t_robusto": 1.3712723529500446,
+   "probabilita": 0.8465299671177642
+  },
+  "2024": {
+   "sharpe": 1.7042986740588448,
+   "t_robusto": 1.8456843149081275,
+   "probabilita": 0.985124085008822
+  },
+  "sopra_obiettivo": {
+   "casi": 97,
+   "nel_minuto_dopo_l_entrata": 97,
+   "parte_sopra_G": 0.04141951146516785,
+   "netto_totale": 0.7603299963923388,
+   "uscite_nel_minuto_d_entrata": 31,
+   "giorni_con_entrate": 288,
+   "monete": 268
+  }
+ }
+}
