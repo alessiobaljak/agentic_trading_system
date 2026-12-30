@@ -19,4 +19,4 @@ F coppie di azioni («Pairs Trading»); G azioni che salgono («Momentum Trading
 Manca l'episodio 2 di «Algorithmic Trading from Scratch»: non trovato.
 
 ## Cosa se ne è fatto (30 dicembre 2026)
-Prove nuove: A → 237, B → 238, C → 239, D → 240, E → 241, I → 242. Già provate prima: F → 33 e 99, G → 92 e 111, H → 35 e 4, L → 1 e 13, M → 134.
+Esito al 30 dicembre 2026: nessuna delle prove 237-242 passa il 2016-2024 (numeri in `REGISTRO.md`). Prove nuove: A → 237, B → 238, C → 239, D → 240, E → 241, I → 242. Già provate prima: F → 33 e 99, G → 92 e 111, H → 35 e 4, L → 1 e 13, M → 134.

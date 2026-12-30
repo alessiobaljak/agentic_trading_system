@@ -1,0 +1,241 @@
+anno,posto,simbolo,nome,miliardi_anno_prima,giorni,societa
+2017,1,AAPL,Apple Inc. Common Stock,1070.7,252,AAPL
+2017,2,FB,,770.2,252,META
+2017,3,AMZN,"Amazon.com, Inc. Common Stock",743.9,252,AMZN
+2017,4,MSFT,Microsoft Corporation Common Stock,471.2,252,MSFT
+2017,5,BAC,Bank of America Corporation,443.4,252,BAC
+2017,6,GOOGL,Alphabet Inc. Class A Common Stock,402.9,252,GOOGL
+2017,7,GOOG,Alphabet Inc. Class C Capital Stock,366.6,252,GOOG
+2017,8,BABA,"Alibaba Group Holding Limited American Depositary Shares, each represents eight Ordinary Shares",333.9,252,BABA
+2017,9,NFLX,"Netflix, Inc. Common Stock",333.4,252,NFLX
+2017,10,JPM,JPMorgan Chase & Co.,305.8,252,JPM
+2017,11,WFC,Wells Fargo & Co.,305.2,252,WFC
+2017,12,XOM,ExxonMobil Holdings Corporation,299.4,252,XOM
+2017,13,GE,GE Aerospace,299.3,252,GE
+2017,14,PFE,Pfizer Inc.,278.9,252,PFE
+2017,15,PG,Procter & Gamble Company,278.8,252,PG
+2017,16,C,Citigroup Inc.,273.3,252,C
+2017,17,AGN,Allergan plc,257.3,252,AGN
+2017,18,T,AT&T Inc.,254.0,252,T
+2017,19,TSLA,"Tesla, Inc. Common Stock",248.7,252,TSLA
+2017,20,GILD,"Gilead Sciences, Inc. Common Stock",247.0,252,GILD
+2017,21,JNJ,Johnson & Johnson,242.3,252,JNJ
+2017,22,CVX,Chevron Corporation,219.9,252,CVX
+2017,23,DIS,The Walt Disney Company,216.3,252,DIS
+2017,24,V,VISA Inc.,211.5,252,V
+2017,25,INTC,Intel Corporation Common Stock,210.8,252,INTC
+2017,26,VZ,Verizon Communications,208.3,252,VZ
+2017,27,PCLN,,201.4,252,PCLN
+2017,28,CSCO,"Cisco Systems, Inc. Common Stock (DE)",195.1,252,CSCO
+2017,29,MCD,McDonald's Corporation,186.7,252,MCD
+2017,30,HD,"Home Depot, Inc.",183.0,252,HD
+2018,1,AAPL,Apple Inc. Common Stock,1111.5,251,AAPL
+2018,2,AMZN,"Amazon.com, Inc. Common Stock",906.0,251,AMZN
+2018,3,FB,,697.5,251,META
+2018,4,NVDA,NVIDIA Corporation Common Stock,661.7,251,NVDA
+2018,5,BABA,"Alibaba Group Holding Limited American Depositary Shares, each represents eight Ordinary Shares",613.9,251,BABA
+2018,6,TSLA,"Tesla, Inc. Common Stock",515.9,251,TSLA
+2018,7,BAC,Bank of America Corporation,514.6,251,BAC
+2018,8,MSFT,Microsoft Corporation Common Stock,456.8,251,MSFT
+2018,9,GOOGL,Alphabet Inc. Class A Common Stock,414.5,251,GOOGL
+2018,10,GOOG,Alphabet Inc. Class C Capital Stock,371.5,251,GOOG
+2018,11,JPM,JPMorgan Chase & Co.,351.5,251,JPM
+2018,12,GE,GE Aerospace,307.6,251,GE
+2018,13,C,Citigroup Inc.,298.3,251,C
+2018,14,NFLX,"Netflix, Inc. Common Stock",289.5,251,NFLX
+2018,15,WFC,Wells Fargo & Co.,277.2,251,WFC
+2018,16,MU,"Micron Technology, Inc. Common Stock",268.9,251,MU
+2018,17,T,AT&T Inc.,264.2,251,T
+2018,18,XOM,ExxonMobil Holdings Corporation,258.1,251,XOM
+2018,19,INTC,Intel Corporation Common Stock,254.7,251,INTC
+2018,20,JNJ,Johnson & Johnson,219.1,251,JNJ
+2018,21,DIS,The Walt Disney Company,217.5,251,DIS
+2018,22,PCLN,,216.9,251,PCLN
+2018,23,CMCSA,Comcast Corporation Class A Common Stock,214.7,251,CMCSA
+2018,24,V,VISA Inc.,214.4,251,V
+2018,25,AMD,"Advanced Micro Devices, Inc. Common Stock",212.7,251,AMD
+2018,26,VZ,Verizon Communications,207.2,251,VZ
+2018,27,GS,Goldman Sachs Group Inc.,203.5,251,GS
+2018,28,BA,Boeing Company,196.9,251,BA
+2018,29,HD,"Home Depot, Inc.",196.4,251,HD
+2018,30,WMT,Walmart Inc. Common Stock,194.7,251,WMT
+2019,1,AMZN,"Amazon.com, Inc. Common Stock",2412.8,251,AMZN
+2019,2,AAPL,Apple Inc. Common Stock,1733.4,251,AAPL
+2019,3,FB,,1242.1,251,META
+2019,4,NFLX,"Netflix, Inc. Common Stock",955.8,251,NFLX
+2019,5,BABA,"Alibaba Group Holding Limited American Depositary Shares, each represents eight Ordinary Shares",932.9,251,BABA
+2019,6,MSFT,Microsoft Corporation Common Stock,899.9,251,MSFT
+2019,7,NVDA,NVIDIA Corporation Common Stock,808.2,251,NVDA
+2019,8,TSLA,"Tesla, Inc. Common Stock",695.5,251,TSLA
+2019,9,GOOGL,Alphabet Inc. Class A Common Stock,626.2,251,GOOGL
+2019,10,MU,"Micron Technology, Inc. Common Stock",552.7,251,MU
+2019,11,BAC,Bank of America Corporation,537.1,251,BAC
+2019,12,GOOG,Alphabet Inc. Class C Capital Stock,530.0,251,GOOG
+2019,13,JPM,JPMorgan Chase & Co.,459.6,251,JPM
+2019,14,AMD,"Advanced Micro Devices, Inc. Common Stock",421.1,251,AMD
+2019,15,BA,Boeing Company,411.7,251,BA
+2019,16,INTC,Intel Corporation Common Stock,400.2,251,INTC
+2019,17,V,VISA Inc.,331.8,251,V
+2019,18,T,AT&T Inc.,328.4,251,T
+2019,19,C,Citigroup Inc.,325.7,251,C
+2019,20,WFC,Wells Fargo & Co.,325.3,251,WFC
+2019,21,CSCO,"Cisco Systems, Inc. Common Stock (DE)",308.5,251,CSCO
+2019,22,XOM,ExxonMobil Holdings Corporation,307.6,251,XOM
+2019,23,GE,GE Aerospace,296.5,251,GE
+2019,24,JNJ,Johnson & Johnson,293.0,251,JNJ
+2019,25,AVGO,Broadcom Inc. Common Stock,272.8,251,AVGO
+2019,26,BRK.B,BERKSHIRE HATHAWAY Class B,264.0,251,BRK.B
+2019,27,HD,"Home Depot, Inc.",260.3,251,HD
+2019,28,PFE,Pfizer Inc.,251.9,251,PFE
+2019,29,CMCSA,Comcast Corporation Class A Common Stock,248.1,251,CMCSA
+2019,30,TWTR,,246.0,251,TWTR
+2020,1,AMZN,"Amazon.com, Inc. Common Stock",1835.3,252,AMZN
+2020,2,AAPL,Apple Inc. Common Stock,1587.1,252,AAPL
+2020,3,MSFT,Microsoft Corporation Common Stock,910.1,252,MSFT
+2020,4,FB,,793.0,252,META
+2020,5,BABA,"Alibaba Group Holding Limited American Depositary Shares, each represents eight Ordinary Shares",739.4,252,BABA
+2020,6,NFLX,"Netflix, Inc. Common Stock",675.4,252,NFLX
+2020,7,TSLA,"Tesla, Inc. Common Stock",643.8,252,TSLA
+2020,8,BA,Boeing Company,520.9,252,BA
+2020,9,NVDA,NVIDIA Corporation Common Stock,513.4,252,NVDA
+2020,10,GOOGL,Alphabet Inc. Class A Common Stock,504.1,252,GOOGL
+2020,11,AMD,"Advanced Micro Devices, Inc. Common Stock",500.4,252,AMD
+2020,12,GOOG,Alphabet Inc. Class C Capital Stock,467.0,252,GOOG
+2020,13,BAC,Bank of America Corporation,434.2,252,BAC
+2020,14,ROKU,,394.8,252,ROKU
+2020,15,V,VISA Inc.,381.2,252,V
+2020,16,JPM,JPMorgan Chase & Co.,375.9,252,JPM
+2020,17,DIS,The Walt Disney Company,369.9,252,DIS
+2020,18,INTC,Intel Corporation Common Stock,315.6,252,INTC
+2020,19,UNH,UNITEDHEALTH GROUP INCORPORATED (Delaware),298.7,252,UNH
+2020,20,CSCO,"Cisco Systems, Inc. Common Stock (DE)",297.1,252,CSCO
+2020,21,MU,"Micron Technology, Inc. Common Stock",293.9,252,MU
+2020,22,T,AT&T Inc.,284.5,252,T
+2020,23,WFC,Wells Fargo & Co.,276.7,252,WFC
+2020,24,JNJ,Johnson & Johnson,276.7,252,JNJ
+2020,25,QCOM,QUALCOMM Incorporated Common Stock,264.2,252,QCOM
+2020,26,PFE,Pfizer Inc.,261.2,252,PFE
+2020,27,C,Citigroup Inc.,258.8,252,C
+2020,28,XOM,ExxonMobil Holdings Corporation,248.2,252,XOM
+2020,29,LLY,Eli Lilly & Co.,246.9,252,LLY
+2020,30,HD,"Home Depot, Inc.",243.9,252,HD
+2021,1,TSLA,"Tesla, Inc. Common Stock",5025.0,253,TSLA
+2021,2,AAPL,Apple Inc. Common Stock,3945.4,253,AAPL
+2021,3,AMZN,"Amazon.com, Inc. Common Stock",3500.6,253,AMZN
+2021,4,MSFT,Microsoft Corporation Common Stock,1998.1,253,MSFT
+2021,5,FB,,1413.6,253,META
+2021,6,BA,Boeing Company,1294.0,253,BA
+2021,7,NVDA,NVIDIA Corporation Common Stock,1226.0,253,NVDA
+2021,8,BABA,"Alibaba Group Holding Limited American Depositary Shares, each represents eight Ordinary Shares",1158.8,253,BABA
+2021,9,AMD,"Advanced Micro Devices, Inc. Common Stock",1009.4,253,AMD
+2021,10,NFLX,"Netflix, Inc. Common Stock",820.6,253,NFLX
+2021,11,GOOGL,Alphabet Inc. Class A Common Stock,809.8,253,GOOGL
+2021,12,GOOG,Alphabet Inc. Class C Capital Stock,763.3,253,GOOG
+2021,13,ZM,"Zoom Communications, Inc. Class A Common Stock",713.0,253,ZM
+2021,14,NIO,"NIO Inc. American depositary shares, each representing one Class A ordinary share",626.6,253,NIO
+2021,15,JPM,JPMorgan Chase & Co.,549.4,253,JPM
+2021,16,V,VISA Inc.,538.1,253,V
+2021,17,DIS,The Walt Disney Company,486.1,253,DIS
+2021,18,INTC,Intel Corporation Common Stock,485.2,253,INTC
+2021,19,SHOP,Shopify Inc. Class A subordinate voting shares,480.4,253,SHOP
+2021,20,BAC,Bank of America Corporation,474.2,253,BAC
+2021,21,CRM,"Salesforce, Inc.",420.6,253,CRM
+2021,22,PYPL,"PayPal Holdings, Inc. Common Stock",392.4,253,PYPL
+2021,23,MA,Mastercard Incorporated,390.8,253,MA
+2021,24,ROKU,,376.1,253,ROKU
+2021,25,MRNA,"Moderna, Inc. Common Stock",362.7,253,MRNA
+2021,26,BRK.B,BERKSHIRE HATHAWAY Class B,361.1,253,BRK.B
+2021,27,SQ,,358.4,253,SQ
+2021,28,ADBE,Adobe Inc. Common Stock,354.8,253,ADBE
+2021,29,C,Citigroup Inc.,344.7,253,C
+2021,30,XOM,ExxonMobil Holdings Corporation,342.6,253,XOM
+2022,1,TSLA,"Tesla, Inc. Common Stock",5517.8,252,TSLA
+2022,2,AAPL,Apple Inc. Common Stock,3466.0,252,AAPL
+2022,3,AMZN,"Amazon.com, Inc. Common Stock",3046.9,252,AMZN
+2022,4,MSFT,Microsoft Corporation Common Stock,2027.4,252,MSFT
+2022,5,NVDA,NVIDIA Corporation Common Stock,1934.7,252,NVDA
+2022,6,FB,,1615.5,252,META
+2022,7,AMD,"Advanced Micro Devices, Inc. Common Stock",1387.1,252,AMD
+2022,8,BABA,"Alibaba Group Holding Limited American Depositary Shares, each represents eight Ordinary Shares",1065.3,252,BABA
+2022,9,GOOGL,Alphabet Inc. Class A Common Stock,1037.0,252,GOOGL
+2022,10,AMC,"AMC ENTERTAINMENT HOLDINGS, INC.",965.9,252,AMC
+2022,11,MRNA,"Moderna, Inc. Common Stock",936.3,252,MRNA
+2022,12,GOOG,Alphabet Inc. Class C Capital Stock,868.1,252,GOOG
+2022,13,NIO,"NIO Inc. American depositary shares, each representing one Class A ordinary share",790.5,252,NIO
+2022,14,BA,Boeing Company,753.0,252,BA
+2022,15,PYPL,"PayPal Holdings, Inc. Common Stock",623.7,252,PYPL
+2022,16,NFLX,"Netflix, Inc. Common Stock",592.3,252,NFLX
+2022,17,JPM,JPMorgan Chase & Co.,581.7,252,JPM
+2022,18,SQ,,568.9,252,SQ
+2022,19,V,VISA Inc.,567.2,252,V
+2022,20,BAC,Bank of America Corporation,551.3,252,BAC
+2022,21,GME,GameStop Corp. Class A,528.9,252,GME
+2022,22,DIS,The Walt Disney Company,506.4,252,DIS
+2022,23,INTC,Intel Corporation Common Stock,455.7,252,INTC
+2022,24,SHOP,Shopify Inc. Class A subordinate voting shares,432.8,252,SHOP
+2022,25,CRM,"Salesforce, Inc.",428.5,252,CRM
+2022,26,MU,"Micron Technology, Inc. Common Stock",426.4,252,MU
+2022,27,BIDU,"Baidu, Inc. ADS",408.6,252,BIDU
+2022,28,MA,Mastercard Incorporated,406.8,252,MA
+2022,29,PFE,Pfizer Inc.,405.8,252,PFE
+2022,30,XOM,ExxonMobil Holdings Corporation,399.7,252,XOM
+2023,1,TSLA,"Tesla, Inc. Common Stock",5671.8,251,TSLA
+2023,2,AAPL,Apple Inc. Common Stock,3727.9,251,AAPL
+2023,3,NVDA,NVIDIA Corporation Common Stock,2625.9,251,NVDA
+2023,4,AMZN,"Amazon.com, Inc. Common Stock",2549.3,251,AMZN
+2023,5,MSFT,Microsoft Corporation Common Stock,2395.6,251,MSFT
+2023,6,AMD,"Advanced Micro Devices, Inc. Common Stock",2183.4,251,AMD
+2023,7,META,"Meta Platforms, Inc. Class A Common Stock",1628.1,251,META
+2023,8,GOOGL,Alphabet Inc. Class A Common Stock,1114.4,251,GOOGL
+2023,9,GOOG,Alphabet Inc. Class C Capital Stock,922.2,251,GOOG
+2023,10,NFLX,"Netflix, Inc. Common Stock",770.9,251,NFLX
+2023,11,BABA,"Alibaba Group Holding Limited American Depositary Shares, each represents eight Ordinary Shares",671.6,251,BABA
+2023,12,XOM,ExxonMobil Holdings Corporation,618.9,251,XOM
+2023,13,CVX,Chevron Corporation,504.0,251,CVX
+2023,14,JPM,JPMorgan Chase & Co.,492.3,251,JPM
+2023,15,BAC,Bank of America Corporation,479.3,251,BAC
+2023,16,PYPL,"PayPal Holdings, Inc. Common Stock",456.2,251,PYPL
+2023,17,UNH,UNITEDHEALTH GROUP INCORPORATED (Delaware),447.8,251,UNH
+2023,18,V,VISA Inc.,445.9,251,V
+2023,19,INTC,Intel Corporation Common Stock,424.3,251,INTC
+2023,20,OXY,Occidental Petroleum Corporation,395.5,251,OXY
+2023,21,DIS,The Walt Disney Company,392.2,251,DIS
+2023,22,ADBE,Adobe Inc. Common Stock,391.2,251,ADBE
+2023,23,SQ,,390.3,251,SQ
+2023,24,BRK.B,BERKSHIRE HATHAWAY Class B,389.9,251,BRK.B
+2023,25,BA,Boeing Company,385.7,251,BA
+2023,26,AVGO,Broadcom Inc. Common Stock,382.9,251,AVGO
+2023,27,QCOM,QUALCOMM Incorporated Common Stock,380.9,251,QCOM
+2023,28,SHOP,Shopify Inc. Class A subordinate voting shares,378.0,251,SHOP
+2023,29,HD,"Home Depot, Inc.",374.8,251,HD
+2023,30,CRM,"Salesforce, Inc.",364.2,251,CRM
+2024,1,TSLA,"Tesla, Inc. Common Stock",7357.3,250,TSLA
+2024,2,NVDA,NVIDIA Corporation Common Stock,4374.4,250,NVDA
+2024,3,AAPL,Apple Inc. Common Stock,2634.2,250,AAPL
+2024,4,MSFT,Microsoft Corporation Common Stock,2250.8,250,MSFT
+2024,5,AMZN,"Amazon.com, Inc. Common Stock",1810.3,250,AMZN
+2024,6,AMD,"Advanced Micro Devices, Inc. Common Stock",1618.8,250,AMD
+2024,7,META,"Meta Platforms, Inc. Class A Common Stock",1552.3,250,META
+2024,8,GOOGL,Alphabet Inc. Class A Common Stock,993.2,250,GOOGL
+2024,9,BRK.A,Berkshire Hathaway Inc.,849.7,250,BRK.A
+2024,10,GOOG,Alphabet Inc. Class C Capital Stock,779.2,250,GOOG
+2024,11,NFLX,"Netflix, Inc. Common Stock",627.3,250,NFLX
+2024,12,AVGO,Broadcom Inc. Common Stock,565.7,250,AVGO
+2024,13,XOM,ExxonMobil Holdings Corporation,472.6,250,XOM
+2024,14,JNJ,Johnson & Johnson,458.1,250,JNJ
+2024,15,BABA,"Alibaba Group Holding Limited American Depositary Shares, each represents eight Ordinary Shares",441.9,250,BABA
+2024,16,UNH,UNITEDHEALTH GROUP INCORPORATED (Delaware),406.1,250,UNH
+2024,17,JPM,JPMorgan Chase & Co.,382.6,250,JPM
+2024,18,ADBE,Adobe Inc. Common Stock,373.8,250,ADBE
+2024,19,INTC,Intel Corporation Common Stock,367.3,250,INTC
+2024,20,BAC,Bank of America Corporation,359.1,250,BAC
+2024,21,LLY,Eli Lilly & Co.,356.5,250,LLY
+2024,22,V,VISA Inc.,349.1,250,V
+2024,23,CVX,Chevron Corporation,344.0,250,CVX
+2024,24,CRM,"Salesforce, Inc.",324.2,250,CRM
+2024,25,BA,Boeing Company,301.2,250,BA
+2024,26,DIS,The Walt Disney Company,298.5,250,DIS
+2024,27,HD,"Home Depot, Inc.",281.0,250,HD
+2024,28,BRK.B,BERKSHIRE HATHAWAY Class B,279.9,250,BRK.B
+2024,29,COIN,"Coinbase Global, Inc. Class A Common Stock",279.3,250,COIN
+2024,30,UBER,"Uber Technologies, Inc.",265.6,250,UBER

@@ -11774,9 +11774,14 @@
   {
    "numero": 237,
    "nome": "Le tartarughe: comprare sui massimi di 20 giorni, vendere sui minimi di 10",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "C (9,2% contro 14,7% l'anno: dimezza la discesa, ma scegliere a caso rende di più 64 volte su 100)",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -12156,7 +12161,7 @@
    "numero": 246,
    "nome": "Comprare il fornitore quando il suo grande cliente è salito",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

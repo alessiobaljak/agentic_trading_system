@@ -254,7 +254,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 234 | Comprare di notte le società estere che a New York costano meno che a casa loro | no | A (1,7% contro 14,6% l'anno: lo scarto rientra ma vale meno delle spese) | non aperto |
 | 235 | Comprare protezione contro i crolli solo quando costa poco | no | D (17,7% contro 14,6% l'anno e un terzo di discesa in meno: manca di poco una probabilità, 0,76 invece di 0,80) | non aperto |
 | 236 | Il rimbalzo del Nasdaq con la leva 2 | no | D (21,7% contro 14,4% l'anno, nessun anno in perdita nel 2016-2024; mancano di poco le due probabilità, 0,73 e 0,77 invece di 0,80) | non aperto |
-| 237 | Le tartarughe: comprare sui massimi di 20 giorni, vendere sui minimi di 10 | in corso | in calcolo | non aperto |
+| 237 | Le tartarughe: comprare sui massimi di 20 giorni, vendere sui minimi di 10 | no | C (9,2% contro 14,7% l'anno: dimezza la discesa, ma scegliere a caso rende di più 64 volte su 100) | non aperto |
 | 238 | Bande di Bollinger: raddoppiare la borsa dopo un calo forte | no | E (17,3% contro 14,4% l'anno, ma in un crollo perde il 61%) | non aperto |
 | 239 | Il doppio 7: comprare sul minimo di 7 giorni, vendere sul massimo di 7 | no | C (6,2% contro 14,4% l'anno: perde poco, rende poco) | non aperto |
 | 240 | Uscire dalla borsa a −20% e rientrare a +5% | no | D (14,6% contro 14,4% l'anno: solo 3 uscite in nove anni, può essere fortuna) | non aperto |
@@ -263,7 +263,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 243 | Pacchetti piccoli di azioni pagati in contanti quando una società lascia la borsa | no | F (stessa idea della 216, già provata: non rifatta) | non aperto |
 | 244 | Vendere allo scoperto chi avvisa che consegnerà il bilancio in ritardo | in corso | in calcolo | non aperto |
 | 245 | Comprare il fondo rimasto indietro rispetto ai fondi uguali a lui | in corso | in calcolo | non aperto |
-| 246 | Comprare il fornitore quando il suo grande cliente è salito | in corso | in coda | non aperto |
+| 246 | Comprare il fornitore quando il suo grande cliente è salito | in corso | in calcolo | non aperto |
 | 247 | Fusioni pagate in azioni: comprare la società presa e vendere chi la compra | in corso | in coda | non aperto |
 
 

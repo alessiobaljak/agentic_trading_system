@@ -1,0 +1,72 @@
+titolo,tipo,giorno,valore
+AGN,serie finita,2020-05-08,
+AMC,correzione sospetta,2023-08-23,"(0.383, -0.231, 1.8) in elenco=True"
+AMC,salto oltre 30%,2020-03-19,0.364
+AMC,salto oltre 30%,2020-04-17,0.311
+AMC,salto oltre 30%,2020-11-09,0.514
+AMC,salto oltre 30%,2021-01-19,0.313
+AMC,salto oltre 30%,2021-01-27,3.012
+AMC,salto oltre 30%,2021-01-28,-0.566
+AMC,salto oltre 30%,2021-01-29,0.537
+AMC,salto oltre 30%,2021-02-02,-0.412
+AMC,salto oltre 30%,2021-05-27,0.356
+AMC,salto oltre 30%,2021-06-02,0.952
+AMC,salto oltre 30%,2022-03-28,0.449
+AMC,salto oltre 30%,2023-07-24,0.33
+AMC,salto oltre 30%,2023-08-14,-0.356
+AMC,salto oltre 30%,2023-08-23,0.383
+AMC,salto oltre 30%,2023-09-06,-0.368
+AMC,salto oltre 30%,2024-05-13,0.784
+AMC,salto oltre 30%,2024-05-14,0.32
+AMC,ombra oltre 30%,2021-01-27,"[69.42, 69.49, 37.58, 67.92]"
+AMC,ombra oltre 30%,2021-01-28,"[40.89, 56.31, 22.22, 29.45]"
+AMC,giorno nell'elenco rettifiche,2023-08-23,AMC
+AMD,salto oltre 30%,2016-04-22,0.523
+BABA,salto oltre 30%,2022-03-16,0.368
+BIDU,salto oltre 30%,2022-03-16,0.392
+COIN,salto oltre 30%,2024-11-06,0.311
+GME,salto oltre 30%,2019-06-05,-0.355
+GME,salto oltre 30%,2020-10-08,0.441
+GME,salto oltre 30%,2021-01-13,0.574
+GME,salto oltre 30%,2021-01-22,0.51
+GME,salto oltre 30%,2021-01-26,0.927
+GME,salto oltre 30%,2021-01-27,1.349
+GME,salto oltre 30%,2021-01-28,-0.443
+GME,salto oltre 30%,2021-01-29,0.679
+GME,salto oltre 30%,2021-02-01,-0.308
+GME,salto oltre 30%,2021-02-02,-0.6
+GME,salto oltre 30%,2021-02-04,-0.421
+GME,salto oltre 30%,2021-02-24,1.04
+GME,salto oltre 30%,2021-03-08,0.412
+GME,salto oltre 30%,2021-03-24,-0.338
+GME,salto oltre 30%,2021-03-25,0.527
+GME,salto oltre 30%,2022-03-22,0.307
+GME,salto oltre 30%,2023-03-22,0.352
+GME,salto oltre 30%,2024-05-13,0.744
+GME,salto oltre 30%,2024-05-14,0.601
+GME,salto oltre 30%,2024-05-16,-0.3
+GME,salto oltre 30%,2024-06-06,0.475
+GME,salto oltre 30%,2024-06-07,-0.394
+GME,ombra oltre 30%,2021-01-25,"[24.18, 39.8, 15.28, 19.2]"
+GME,ombra oltre 30%,2021-01-28,"[66.25, 120.75, 28.06, 48.4]"
+GME,ombra oltre 30%,2021-02-05,"[13.51, 23.75, 12.77, 15.94]"
+GME,ombra oltre 30%,2021-03-10,"[67.36, 87.13, 43.0, 66.25]"
+NFLX,salto oltre 30%,2022-04-20,-0.351
+NIO,salto oltre 30%,2018-09-12,-0.55
+NIO,salto oltre 30%,2018-09-13,0.758
+NIO,salto oltre 30%,2019-11-05,0.368
+NIO,salto oltre 30%,2019-12-30,0.537
+NIO,ombra oltre 30%,2019-12-30,"[2.92, 4.87, 2.88, 3.72]"
+NIO,giorni mancanti,2016-04-11,611 fino a 2018-09-11
+NVDA,ombra oltre 30%,2024-06-10,"[119.84, 195.08, 116.49, 121.25]"
+OXY,salto oltre 30%,2020-03-09,-0.52
+OXY,salto oltre 30%,2020-03-13,0.433
+OXY,salto oltre 30%,2020-06-05,0.337
+OXY,ombra oltre 30%,2020-03-12,"[9.44, 13.69, 8.71, 9.18]"
+ROKU,salto oltre 30%,2017-11-09,0.549
+ROKU,salto oltre 30%,2023-07-28,0.314
+ROKU,salto oltre 30%,2023-11-02,0.307
+TSLA,ombra oltre 30%,2021-03-04,"[218.6, 291.31, 200.0, 207.15]"
+TWTR,serie finita,2022-10-27,
+UBER,salto oltre 30%,2020-03-19,0.366
+ZM,salto oltre 30%,2020-09-01,0.408

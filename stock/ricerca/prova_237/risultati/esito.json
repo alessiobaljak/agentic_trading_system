@@ -1,0 +1,154 @@
+{
+ "spy": {
+  "composto": 1.9933957341062554,
+  "discesa": -0.3371725559557691,
+  "sharpe_oltre": 0.7221873169336646,
+  "annuo": 0.1471992330333396
+ },
+ "versioni": {
+  "V1": {
+   "composto": 1.0251989460705082,
+   "finale": 20251.98946070508,
+   "annuo": 0.09240737019337275,
+   "discesa": -0.16445454399816184,
+   "sharpe_oltre": 0.70601231845871,
+   "operazioni": 1457,
+   "chiuse": 1451,
+   "vinte": 0.4410751206064783,
+   "media_operazione": 0.013023055941099218,
+   "investito": 0.4544160740266026,
+   "entrate_senza_quota": 2,
+   "criterio1": false,
+   "p_a": 0.48012818038279964,
+   "sharpe_piu_alto": false,
+   "p_b": 0.1152656571222474,
+   "t_robusto": 2.2040740913232866,
+   "p_sconto": 0.9622482497208782,
+   "giudizio": {
+    "passa": false,
+    "motivi": [
+     "t robusto 2.20 sotto 3",
+     "2 anni in perdita (2018, 2022), al massimo 1"
+    ],
+    "anni_in_perdita": [
+     2018,
+     2022
+    ],
+    "scritta": "esame intero: no (t robusto 2.20 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)"
+   },
+   "anni_in_perdita_composti": [
+    2018,
+    2022
+   ]
+  },
+  "V2": {
+   "composto": 0.8721615577734265,
+   "finale": 18721.615577734265,
+   "annuo": 0.0817093787093841,
+   "discesa": -0.17383229060128846,
+   "sharpe_oltre": 0.6087005548423559,
+   "operazioni": 1456,
+   "chiuse": 1449,
+   "vinte": 0.42650103519668736,
+   "media_operazione": 0.011492297092354999,
+   "investito": 0.4546257320485654,
+   "entrate_senza_quota": 0,
+   "criterio1": false,
+   "p_a": 0.3664079822889931,
+   "sharpe_piu_alto": false,
+   "p_b": 0.08445379063544306,
+   "t_robusto": 1.8619813539799546,
+   "p_sconto": 0.9332949996770996,
+   "giudizio": {
+    "passa": false,
+    "motivi": [
+     "t robusto 1.86 sotto 3",
+     "2 anni in perdita (2018, 2022), al massimo 1"
+    ],
+    "anni_in_perdita": [
+     2018,
+     2022
+    ],
+    "scritta": "esame intero: no (t robusto 1.86 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)"
+   },
+   "anni_in_perdita_composti": [
+    2018,
+    2022
+   ]
+  },
+  "V3": {
+   "composto": 1.0438203115560034,
+   "finale": 20438.203115560034,
+   "annuo": 0.09366039869233589,
+   "discesa": -0.1499626462709509,
+   "sharpe_oltre": 0.7682318040910884,
+   "operazioni": 646,
+   "chiuse": 635,
+   "vinte": 0.46771653543307085,
+   "media_operazione": 0.02858841464973507,
+   "investito": 0.436816264875135,
+   "entrate_senza_quota": 3,
+   "criterio1": false,
+   "p_a": 0.5502326010336006,
+   "sharpe_piu_alto": true,
+   "p_b": 0.11923112830230514,
+   "t_robusto": 2.1637067965199592,
+   "p_sconto": 0.9724695314327327,
+   "giudizio": {
+    "passa": false,
+    "motivi": [
+     "t robusto 2.16 sotto 3",
+     "2 anni in perdita (2018, 2022), al massimo 1"
+    ],
+    "anni_in_perdita": [
+     2018,
+     2022
+    ],
+    "scritta": "esame intero: no (t robusto 2.16 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)"
+   },
+   "anni_in_perdita_composti": [
+    2018,
+    2022
+   ]
+  }
+ },
+ "S": [
+  0.70601231845871,
+  0.6087005548423559,
+  0.7682318040910884
+ ],
+ "D": [
+  -0.39463621617227623,
+  -0.4585764057850721,
+  -0.3863782169546214
+ ],
+ "rimescolato": {
+  "passano": 0,
+  "composto_mediano": 1.1193187448424036,
+  "discesa_mediana": -0.2073543673402818,
+  "quanti_sopra_V1": 64,
+  "investito_medio": 0.4376343106185122,
+  "V1_alla_chiusura_composto": 0.8341359567690341
+ },
+ "senza_migliore": {
+  "titolo": "TSLA",
+  "guadagno_dollari": 2064.868408338549,
+  "totale_operazioni_dollari": 8833.579645437405,
+  "composto": 0.7608283321436176,
+  "discesa": -0.15762579895649342,
+  "criterio1": false
+ },
+ "AMD_sola": {
+  "composto": 5.4532060007854755,
+  "discesa": -0.3318706779984115,
+  "operazioni": 43
+ },
+ "lettura": {
+  "1": false,
+  "2a": false,
+  "2b": false,
+  "3": true,
+  "4": false
+ },
+ "passa": false
+}

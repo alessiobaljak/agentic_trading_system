@@ -1,0 +1,4 @@
+ora_utc,prova,variante,parametri,impronta_codice,seme,operazioni,giorni,composto,discesa,sharpe_oltre_contanti,p_a,p_b,t_robusto,esito,note
+2026-12-30T17:23:26+00:00,237,V1,"{""entra"": 20, ""esce"": 10, ""modo"": ""stop""}",d8ddee78bb37,237,1457,2012,1.0252,-0.1645,0.706,0.48,0.115,2.2,non passa,"esame intero: no (t robusto 2.20 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)"
+2026-12-30T17:23:26+00:00,237,V2,"{""entra"": 20, ""esce"": 10, ""modo"": ""chiusura""}",d8ddee78bb37,237,1456,2012,0.8722,-0.1738,0.609,0.366,0.084,1.86,solo riportata,"esame intero: no (t robusto 1.86 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)"
+2026-12-30T17:23:26+00:00,237,V3,"{""entra"": 55, ""esce"": 20, ""modo"": ""stop""}",d8ddee78bb37,237,646,2012,1.0438,-0.15,0.768,0.55,0.119,2.16,solo riportata,"esame intero: no (t robusto 2.16 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)"
