@@ -1,0 +1,31 @@
+# simbolo_presa  R=rotto (ora di accettazione del primo documento) | C=chiuso (ultimo giorno)   fonte
+# Rotture lette negli 8-K voce 1.02 (le altre frasi trovate erano clausole di recesso o rotture di altri contratti)
+DMTX R 20171003084002 8-K 1.02
+SXE R 20180730070453 8-K 1.02
+LKSD R 20190723070102 8-K 1.02
+VSM R 20190412082434 8-K 1.02
+TCBI R 20200526070055 8-K 1.02
+HXL R 20200406162641 8-K 1.02
+TTPH R 20200604092435 8-K 1.02
+SUNW R 20201112170627 8-K 1.02
+WBT R 20210714171403 8-K 1.02
+MNR R 20210831165214 8-K 1.02
+FVCB R 20220120170019 8-K 1.02
+FIVN R 20211001060556 8-K 1.02
+MNTV R 20220225161820 8-K 1.02
+SAVE R 20220727161504 8-K 1.02
+INFI R 20230724083532 8-K 1.02
+DHC R 20230901161939 8-K 1.02
+AMED R 20230626083018 8-K 1.02
+DM@2023 R 20230929080000 8-K 1.02
+HMST R 20241118195344 8-K 1.02
+# Societa' estera senza 8-K, e accordi passati ai contanti o rovesciati (uscita alla modifica)
+EURN R 20230110145800 primo 6-K con la rottura nell'elenco dei depositi (la notizia e' della sera del 9/1, non in un documento SEC)
+CTWS R 20180806080000 modifica ai soli contanti, non riletto
+SATS R 20231003080000 modifica che rovescia il verso dello scambio, non riletto
+# Chiusure dove la serie di Alpaca continua con un'altra societa' o con lo stesso simbolo
+XBKS C 20160729
+DCOM C 20210129
+CWBC C 20240328
+EVHC C 20161130
+BSMX C 20190910

@@ -12214,9 +12214,14 @@
   {
    "numero": 247,
    "nome": "Fusioni pagate in azioni: comprare la società presa e vendere chi la compra",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "A (13,0% contro 14,4% l'anno: 50 occasioni in nove anni, e il debito costa più di quello che rendono)",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

@@ -264,7 +264,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 244 | Vendere allo scoperto chi avvisa che consegnerà il bilancio in ritardo | no | D (16,5% contro 14,4% l'anno e discesa minore, ma può essere fortuna: titoli a caso fanno altrettanto 8 volte su 100) | non aperto |
 | 245 | Comprare il fondo rimasto indietro rispetto ai fondi uguali a lui | no | B (10,3% contro 14,7% l'anno: il fondo rimasto indietro quasi mai recupera) | non aperto |
 | 246 | Comprare il fornitore quando il suo grande cliente è salito | no | D (14,7% contro 15,3% l'anno con discesa minore: il segnale c'è, ma debito e spese se lo mangiano) | non aperto |
-| 247 | Fusioni pagate in azioni: comprare la società presa e vendere chi la compra | in corso | in calcolo | non aperto |
+| 247 | Fusioni pagate in azioni: comprare la società presa e vendere chi la compra | no | A (13,0% contro 14,4% l'anno: 50 occasioni in nove anni, e il debito costa più di quello che rendono) | non aperto |
 | 248 | Comprare le società appena uscite dal fallimento | no | F (stessa idea della 207, già provata: non rifatta) | non aperto |
 | 249 | Vendere chi deve rinnovare molti debiti quando le banche stringono | no | F (il dato manca per due società su tre: nessun rendimento calcolato, si riprova con più voci di bilancio) | non aperto |
 | 250 | Comprare chi vende molto nei paesi dove la borsa è appena salita | no | B (12,4% contro 14,7% l'anno: scegliere a caso rende di più) | non aperto |
