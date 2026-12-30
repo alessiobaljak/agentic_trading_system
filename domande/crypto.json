@@ -1,30 +1,17 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2026-12-30T21:20:00Z",
+ "aggiornato": "2026-12-30T22:05:00Z",
  "domande": [
   {
-   "id": "demo",
-   "titolo": "Che cosa facciamo con i due conti demo?",
+   "id": "ramo-dashboard",
+   "titolo": "Creo un secondo ramo solo per la dashboard?",
    "del": "2026-12-30",
-   "testo": "Dal 28 dicembre F5 con il tetto al 50% fa circa +13% nel paper e +5% sul demo. La copia del paper che usa i dati del demo fa +4%: il programma è lo stesso, è il demo che ha meno monete (ne mancano 4 su 17) e prezzi suoi.",
-   "consiglio": "Tenerli accesi solo per provare gli ordini, fuori dalla classifica. Il guadagno si guarda nel paper, che usa i prezzi veri di Binance.",
-   "seNo": "Restano accesi e in classifica come oggi.",
+   "testo": "Hai detto sì alla pubblicazione separata. Per farla serve una copia a parte della sola dashboard, dove scrive soltanto GitHub. La tua regola dice di lavorare su un ramo solo, quindi te lo chiedo prima di crearlo.",
+   "consiglio": "Sì. È già pronto e provato: dopo il sì ti resta un campo da cambiare su Vercel.",
+   "seNo": "Il sito continua ad aggiornarsi, a volte con ore di ritardo.",
    "opzioni": [
-    "Tieni i demo solo come prova degli ordini, fuori dalla classifica",
-    "Spegni i due conti demo",
-    "Lascia i demo come sono"
-   ]
-  },
-  {
-   "id": "vercel",
-   "titolo": "Tolgo il blocco che ferma la dashboard?",
-   "del": "2026-12-30",
-   "testo": "Il sito accetta circa 100 pubblicazioni al giorno e noi salviamo più spesso: per questo a volte le novità arrivano con ore di ritardo. Si risolve pubblicando solo quando cambia la dashboard. Io preparo tutto, a te resta un campo da cambiare su Vercel, due minuti.",
-   "consiglio": "Sì: la dashboard si aggiornerebbe sempre subito.",
-   "seNo": "Resta tutto come oggi, con qualche ritardo.",
-   "opzioni": [
-    "Sì, prepara la pubblicazione separata della dashboard",
-    "No, la dashboard va bene così"
+    "Sì, crea il ramo dashboard",
+    "No, lasciamo un ramo solo"
    ]
   },
   {
@@ -66,12 +53,6 @@
  ],
  "daFare": [
   {
-   "titolo": "Pubblicare la regola che salva le tue risposte",
-   "dove": "Firebase, Realtime Database, Regole: il testo è in chat",
-   "tempo": "2 minuti",
-   "sblocca": "rispondi con un tocco, senza copiare niente"
-  },
-  {
    "titolo": "Chiave di sola lettura per GitHub",
    "dove": "console.cloud.google.com, poi le impostazioni di GitHub",
    "tempo": "15 minuti",
@@ -108,13 +89,25 @@
    "sblocca": "l'accensione"
   }
  ],
- "daFareTitolo": "Passi che puoi fare solo tu: il primo adesso, gli altri quando decidi di accendere il conto vero",
+ "daFareTitolo": "Prima di accendere il conto vero, quando lo decidi tu",
  "risposte": [
+  {
+   "titolo": "Che cosa facciamo con i due conti demo?",
+   "risposta": "Tieni i demo solo come prova degli ordini, fuori dalla classifica.",
+   "del": "2026-12-30",
+   "fatto": "Fatto: la classifica e il grafico a confronto usano solo i conti con i prezzi veri di Binance. I demo restano accesi, sotto, con i loro pulsanti."
+  },
+  {
+   "titolo": "Tolgo il blocco che ferma la dashboard?",
+   "risposta": "Sì, prepara la pubblicazione separata della dashboard.",
+   "del": "2026-12-30",
+   "fatto": "Preparata e provata. Manca il tuo sì al ramo nuovo, qui sopra."
+  },
   {
    "titolo": "Aprire il 2025-2026 per F5 con le sorelle?",
    "risposta": "Se una strategia passa 2021-2024 apri in auto, non chiudere.",
    "del": "2026-12-30",
-   "fatto": "L'ho letta come un sì: il programma è in preparazione e passa dal revisore, poi si apre una volta sola. Da ora chi passa si apre senza chiedere."
+   "fatto": "Aperto la sera stessa: non passa. F5 da sola +81% l'anno, con le sorelle +44%. Si chiude. Da ora chi passa si apre senza chiedere."
   },
   {
    "titolo": "Le strategie con gli ordini sotto il prezzo restano nel paper?",

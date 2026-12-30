@@ -7,9 +7,12 @@ import Voce from './Voce';
 
 const VUOTO: DatiRamo = { stato: null, giorni: null, ultimoRibilancio: null, arrivato: false };
 
-/** Il quadro delle crypto: gli stessi dati e gli stessi conti delle schede (`metriche`), il conto vero solo quando è acceso. */
+/**
+ * Il quadro delle crypto: gli stessi dati e gli stessi conti delle schede (`metriche`), il conto vero solo quando è acceso. I due conti demo non sono in
+ * classifica (scelta del proprietario, 30 dicembre 2026): sul demo mancano monete e i prezzi sono suoi, servono a provare che gli ordini partano bene.
+ */
 export default function QuadroCrypto({ dati, adesso }: { dati: DatiStrategie; adesso: number }) {
-  const voci = useMemo<VoceQuadro[]>(() => STRATEGIE.flatMap((def) => {
+  const voci = useMemo<VoceQuadro[]>(() => STRATEGIE.filter((s) => s.tipo !== 'demo' || s.finto).flatMap((def) => {
     const d = dati.rami[def.ramo] ?? VUOTO;
     const spento = d.stato?.equity == null || capitaleNonAncoraPartito(def, d.stato) != null;
     if (spento && def.tipo === 'vero') return [];
@@ -25,7 +28,7 @@ export default function QuadroCrypto({ dati, adesso }: { dati: DatiStrategie; ad
     <>
       <Voce area="crypto" voci={voci} vivo={dati.battitoArrivato ? eta != null && eta < 900 : null} />
       <Quadro voci={voci} nomeOggi="Oggi" nomeUltima="Giorni buoni" quando="oggi" eta={eta}
-        nota="«Oggi» è il giorno UTC in corso, «giorni buoni» quelli chiusi in guadagno. Una strategia più giovane di sette giorni mostra quelli che ha. Tocca il nome di una colonna per ordinare, una riga per i dettagli." />
+        nota="Ci sono i conti che usano i prezzi veri di Binance; i due demo sono qui sotto. «Oggi» è il giorno UTC in corso, «giorni buoni» quelli chiusi in guadagno. Una strategia più giovane di sette giorni mostra quelli che ha. Tocca il nome di una colonna per ordinare, una riga per i dettagli." />
     </>
   );
 }
