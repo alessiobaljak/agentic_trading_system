@@ -1148,7 +1148,7 @@ Dopo: leggere i giorni del paper delle azioni direttamente dal repository, senza
 Da oggi: la sessione crypto raccoglie i salvataggi e li manda in gruppo (uno per prova finita, non uno per passaggio). Rimedio vero, serve un passo del proprietario: su Vercel un indirizzo di pubblicazione («Deploy Hook») salvato come segreto di GitHub, e un lavoro di GitHub che lo chiama solo quando cambia
 `dashboard/`; poi si spengono le pubblicazioni automatiche (`vercel.json`, `git.deploymentEnabled`).
 **30 dicembre, 17:18 UTC: rifiutata la dashboard nuova** (23a4e0f). Il limite si libera a sprazzi (accettati alle 15:20, 16:16 e 16:46, rifiutati in mezzo), ma il posto libero toccava a commit della ricerca, che si saltavano. Corretto: `dashboard/strumenti/da_pubblicare.sh` confronta con l'ultima pubblicazione riuscita,
-quindi il primo commit accettato porta online tutto quello che era fermo. Il rimedio vero resta quello qui sopra.
+quindi il primo commit accettato porta online tutto quello che era fermo. Il rimedio vero resta quello qui sopra. **17:30 UTC: ha funzionato**, la dashboard nuova è andata online con un commit delle azioni (bf7376e).
 
 ### P50. G1 con la tendenza nel paper: i punti aperti della revisione del 19 dicembre 2026 (`reviews/reports/2026-12-19-paper-g1-tendenza.md`)
 Approvato in due giri (C401 giro lungo, C402 confronto non alla pari e C407 chiusi: G1T e G1TM partono dalla decisione di G1, circa +35 secondi a
