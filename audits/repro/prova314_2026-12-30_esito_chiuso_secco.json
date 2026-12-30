@@ -1,0 +1,54 @@
+{
+ "entrate_programma": 663,
+ "entrate_mie": 663,
+ "comuni": 663,
+ "scarto_netto": 3.7425791632461625e-13,
+ "netto": [
+  0.2984449147585697,
+  0.29844491475860924
+ ],
+ "sharpe": [
+  2.023020700434807,
+  2.023020700435042
+ ],
+ "discesa": [
+  0.06726180926383596,
+  0.06726180926381498
+ ],
+ "minimo": [
+  0.9766766009257158,
+  0.9766766009257146
+ ],
+ "al_livello": [
+  0.2698104564736137,
+  0.26981045647361657
+ ],
+ "settimane": [
+  104,
+  104
+ ],
+ "esito": "PASSA",
+ "righe_registro": 1,
+ "fuori": {
+  "2023-01-01": 0.0
+ },
+ "prima_entrata": "2023-01-02 01:06:00",
+ "anni": [
+  "2023",
+  "2024",
+  "tutto"
+ ],
+ "seconda_corsa": "si ferma: il periodo chiuso è già stato calcolato (vault_esito.json c'è): si apre una volta sola",
+ "interrotta_restano": [
+  "vault_giorni_B.csv.gz",
+  "vault_impronte.json.gz",
+  "vault_operazioni_B.csv.gz",
+  "vault_operazioni_B_al_livello.csv.gz",
+  "vault_operazioni_B_coda.csv.gz",
+  "vault_operazioni_B_libero.csv.gz",
+  "vault_operazioni_B_ritardo.csv.gz",
+  "vault_settimane_B.csv.gz",
+  "vault_universo.json.gz"
+ ],
+ "interrotta_riparte": "si', nessun segno dell'inizio"
+}

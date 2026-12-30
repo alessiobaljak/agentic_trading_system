@@ -177,6 +177,7 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 30 dicembre
     `assert len(righe) == 208`, `controlla_serie`, serie rilette dall'esame; serve un programma committato e rivisto prima (`... vault`). Nel programma della 223
     (`duecentoventitreesima_chiuso.righe_pronte`) la fine del periodo la decideva il primo buco del portafoglio (candele orarie, delisting, funding stimato):
     sullo sviluppo 42/208, 0, 39/104, 0 settimane (`... pronte`); e il criterio aveva perso la discesa della regola 3. Fine solo per date, dentro come lo sviluppo. 207: `main` bloccato (righe 102, 111, 118, 162, 178-186), funzioni usabili (stessi pesi).
+    314: il controllo guarda solo l'ultimo giorno del pannello, un giorno vuoto lascia 0 monete per 30 giorni; nessun segno se la corsa si interrompe (`prova314_chiuso_2026-12-30.py buco secco`): copertura e impronte **prima** del calcolo.
 71. **Condizioni già viste in una misura sugli stessi dati pochi minuti prima delle regole** (223: misura della voce 3 alle 05:52:22, regole alle 05:53:28):
     le condizioni 1-3 non sono una prova. Cercare: `git log` di `research/miglioramenti/` e dei `misure_*` contro il commit delle regole; numeri dello stesso
     periodo nel «Perché». Collegata: colonne del pannello di sviluppo con date di rilancio del 2025-2026 (`LITUSDT_prima_del_2025-12-23`; nessun effetto).

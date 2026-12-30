@@ -1,0 +1,58 @@
+{
+ "mensili_mancanti": [
+  "BTCUSDT 2024-12",
+  "ICPUSDT 2024-12",
+  "SOLUSDT 2024-12"
+ ],
+ "chieste": [
+  "BTCUSDT",
+  "ICPUSDT",
+  "SOLUSDT"
+ ],
+ "senza_funding": {},
+ "monete": {
+  "ICPUSDT": {
+   "dicembre_archivio": 93,
+   "interfaccia": 93,
+   "comuni": 93,
+   "scarto_massimo": 0.0,
+   "crescente": true
+  },
+  "BTCUSDT": {
+   "dicembre_archivio": 93,
+   "interfaccia": 93,
+   "comuni": 93,
+   "scarto_massimo": 0.0,
+   "crescente": true
+  },
+  "SOLUSDT": {
+   "dicembre_archivio": 93,
+   "interfaccia": 93,
+   "comuni": 93,
+   "scarto_massimo": 0.0,
+   "crescente": true
+  }
+ },
+ "tolte dal listino": {
+  "SRMUSDT": [
+   200,
+   6
+  ],
+  "ANTUSDT": [
+   200,
+   0
+  ],
+  "RNDRUSDT": [
+   200,
+   0
+  ],
+  "MATICUSDT": [
+   200,
+   6
+  ],
+  "NONESISTEUSDT": [
+   200,
+   0
+  ]
+ }
+}
