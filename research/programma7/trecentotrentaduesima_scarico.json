@@ -1,0 +1,1986 @@
+{
+ "quando": "2026-12-30 13:52 UTC",
+ "coppie": {
+  "1INCHBTC": {
+   "righe": 7,
+   "dal": "2020-12-25",
+   "al": "2020-12-31",
+   "sha256": "198e84de9a5ca5f2c9c15894ee1d2023f3790a11e5bde5ee2ebac1dd610cdfc1",
+   "file": 1
+  },
+  "AAVEBTC": {
+   "righe": 78,
+   "dal": "2020-10-15",
+   "al": "2020-12-31",
+   "sha256": "86d4bd2e65c04817435d42d459130096b93dd1dcdf364e9ff873c7d0a8191e67",
+   "file": 3
+  },
+  "ADABTC": {
+   "righe": 1128,
+   "dal": "2017-11-30",
+   "al": "2020-12-31",
+   "sha256": "aae7612a3d5c9ef63abe89b8d1a9cae17f95c2fe02326ff187447c3bd5da96cf",
+   "file": 38
+  },
+  "ADXBTC": {
+   "righe": 1129,
+   "dal": "2017-11-29",
+   "al": "2020-12-31",
+   "sha256": "95ee5535655274efb544b249f7dbda6087995f0cd924998def37da5327f80c35",
+   "file": 38
+  },
+  "AEBTC": {
+   "righe": 1058,
+   "dal": "2018-02-07",
+   "al": "2020-12-30",
+   "sha256": "09a9086c3b0a20d79b3f170900120b965cc8ddd413f05fde81ce286d3bf03347",
+   "file": 35
+  },
+  "AERGOBTC": {
+   "righe": 72,
+   "dal": "2020-10-21",
+   "al": "2020-12-31",
+   "sha256": "38a510bd9ef235dc094e2883baea6dd6e014367f0b5670fb55270805291fe360",
+   "file": 3
+  },
+  "AGIBTC": {
+   "righe": 941,
+   "dal": "2018-06-05",
+   "al": "2020-12-31",
+   "sha256": "046efd69a3ad860e69c75c1ac1a3fcd0f8087c3fe3d62bc38ec422eaed780c19",
+   "file": 31
+  },
+  "AIONBTC": {
+   "righe": 1107,
+   "dal": "2017-12-21",
+   "al": "2020-12-31",
+   "sha256": "e35c39de8a30d2d767b66db6fbdbe11cf6e3d2fb1c5869999390e9828ea3ae83",
+   "file": 37
+  },
+  "AKROBTC": {
+   "righe": 60,
+   "dal": "2020-11-02",
+   "al": "2020-12-31",
+   "sha256": "c7ff533a369b896b8190ef5be9d8e697a07dbf50b6899b748defe9bb3e2ec33b",
+   "file": 2
+  },
+  "ALGOBTC": {
+   "righe": 559,
+   "dal": "2019-06-22",
+   "al": "2020-12-31",
+   "sha256": "004f5bf68325c9ee1742f00a7dd9da063511b136662b975d08970e150c5da4d8",
+   "file": 19
+  },
+  "ALPHABTC": {
+   "righe": 83,
+   "dal": "2020-10-10",
+   "al": "2020-12-31",
+   "sha256": "90a947606d1f6c8c2782327fe5f4a2980ac9426fc37439c643ee0ce25eacfae5",
+   "file": 3
+  },
+  "AMBBTC": {
+   "righe": 1148,
+   "dal": "2017-11-10",
+   "al": "2020-12-31",
+   "sha256": "2fdc9f0c1d661df7980432df9a6185c53de378c97a7c42df53183938749fdc84",
+   "file": 38
+  },
+  "ANKRBTC": {
+   "righe": 528,
+   "dal": "2019-07-23",
+   "al": "2020-12-31",
+   "sha256": "45b77d60d4ccece208ad85b4aa4271e2c7bba3a1d23cb01d94bb9df68c33b017",
+   "file": 18
+  },
+  "ANTBTC": {
+   "righe": 141,
+   "dal": "2020-08-13",
+   "al": "2020-12-31",
+   "sha256": "f4e2846098f038967fb078d9df583f7e26fb209d230e6449e20c4c0e88f15cc7",
+   "file": 5
+  },
+  "APPCBTC": {
+   "righe": 1092,
+   "dal": "2018-01-05",
+   "al": "2020-12-31",
+   "sha256": "56497b2447c0bbcb8bd277d1129c2b458150e0a23ebffdfc95e3ec2eae915c36",
+   "file": 36
+  },
+  "ARDRBTC": {
+   "righe": 898,
+   "dal": "2018-07-18",
+   "al": "2020-12-31",
+   "sha256": "9dc8d14c13cb98addd16fd656dbfb8d244ccf4a5190cb2fefbbf21bf46d4784f",
+   "file": 30
+  },
+  "ARKBTC": {
+   "righe": 1157,
+   "dal": "2017-11-01",
+   "al": "2020-12-31",
+   "sha256": "fe67f03cfa5e45a0200669b361d6b10ebae6bdffa4cf1eebb28ad2b87840a316",
+   "file": 38
+  },
+  "ARNBTC": {
+   "righe": 979,
+   "dal": "2017-11-15",
+   "al": "2020-07-20",
+   "sha256": "a2e5b5948dd16a0a05c72ba737b1d923cc7a40871006d21061d926176d5d5bdf",
+   "file": 33
+  },
+  "ARPABTC": {
+   "righe": 422,
+   "dal": "2019-11-06",
+   "al": "2020-12-31",
+   "sha256": "94b925071d48dc8bab7b8c68c63203a097d4e03cd38d9a1aa052f206ec99b172",
+   "file": 14
+  },
+  "ASRBTC": {
+   "righe": 2,
+   "dal": "2020-12-30",
+   "al": "2020-12-31",
+   "sha256": "a0648c55d311eda908c197d7a762ce3cba4801b83dfbd358747b3ed7cb3caaad",
+   "file": 1
+  },
+  "ASTBTC": {
+   "righe": 1170,
+   "dal": "2017-10-19",
+   "al": "2020-12-31",
+   "sha256": "a6efc95fce50056b38cbfd4b8e130c59ff84cd4f47a34918345a2a64ea3d62cd",
+   "file": 39
+  },
+  "ATMBTC": {
+   "righe": 2,
+   "dal": "2020-12-30",
+   "al": "2020-12-31",
+   "sha256": "852ebb569aa0672facff253478e62572e15bbc970ffd509bd45f16ba38f282d5",
+   "file": 1
+  },
+  "ATOMBTC": {
+   "righe": 613,
+   "dal": "2019-04-29",
+   "al": "2020-12-31",
+   "sha256": "0a6bb29ad0b79baa71dd6ab86a30c01127e07567c394e895f665e7c3f5c82875",
+   "file": 21
+  },
+  "AUDIOBTC": {
+   "righe": 70,
+   "dal": "2020-10-23",
+   "al": "2020-12-31",
+   "sha256": "4e65b988a2275af58e96924ac101b7b279c86ce79753404330d1e07659b38a24",
+   "file": 3
+  },
+  "AVABTC": {
+   "righe": 149,
+   "dal": "2020-08-05",
+   "al": "2020-12-31",
+   "sha256": "0a7b0127ad1321b7d639d979199f7c3783e8fc99107e9f6ab2a1beb37fb5a35f",
+   "file": 5
+  },
+  "AVAXBTC": {
+   "righe": 101,
+   "dal": "2020-09-22",
+   "al": "2020-12-31",
+   "sha256": "d0a8c0b7c774ca9c7f2c4c879a1113a4eac63ef61f348abfad06f96f0a5c2374",
+   "file": 4
+  },
+  "AXSBTC": {
+   "righe": 58,
+   "dal": "2020-11-04",
+   "al": "2020-12-31",
+   "sha256": "325530d44404e7c5134433c017ee9cc77ae82decdbdf77fb091723ccdbbb2de0",
+   "file": 2
+  },
+  "BALBTC": {
+   "righe": 148,
+   "dal": "2020-08-06",
+   "al": "2020-12-31",
+   "sha256": "c1f7c02931dd8b355dca126241641c60c4be741b3b71a1b727fbb9461bce842a",
+   "file": 5
+  },
+  "BANDBTC": {
+   "righe": 471,
+   "dal": "2019-09-18",
+   "al": "2020-12-31",
+   "sha256": "58d33988f6470269d2d51c88acaa85671c88d0b7fba10b681cce27a85f2ee9f2",
+   "file": 16
+  },
+  "BATBTC": {
+   "righe": 1145,
+   "dal": "2017-11-13",
+   "al": "2020-12-31",
+   "sha256": "79c806158adecfb60f7c5184a62e405a02d587ac0d76ff1bfb58263ace0b3d08",
+   "file": 38
+  },
+  "BCCBTC": {
+   "righe": 472,
+   "dal": "2017-08-02",
+   "al": "2018-11-20",
+   "sha256": "28691499d2f76855e7ba426098ba10b6953d4950ab64eae78ce41f35c36f4d5b",
+   "file": 16
+  },
+  "BCDBTC": {
+   "righe": 1134,
+   "dal": "2017-11-24",
+   "al": "2020-12-31",
+   "sha256": "e3148401d502eb63a3835d45828f7ef13298e7d0463c6596b98f2648fe406030",
+   "file": 38
+  },
+  "BCHABCBTC": {
+   "righe": 378,
+   "dal": "2018-11-16",
+   "al": "2019-11-28",
+   "sha256": "b0a40251e494c816a9ab4bef7a75c1d16b7eadc08e09eeef820d5eacc6d11aa5",
+   "file": 13
+  },
+  "BCHBTC": {
+   "righe": 400,
+   "dal": "2019-11-28",
+   "al": "2020-12-31",
+   "sha256": "abf309dfa6949420e170b2f916eec35cb9ef2c526adf852a842a1889f4a09c3c",
+   "file": 14
+  },
+  "BCHSVBTC": {
+   "righe": 158,
+   "dal": "2018-11-16",
+   "al": "2019-04-22",
+   "sha256": "c361b841dfda05205eef7487b81ac91e01d3bdce8d2acf5e0fd9dc4203d2198f",
+   "file": 6
+  },
+  "BCNBTC": {
+   "righe": 159,
+   "dal": "2018-05-08",
+   "al": "2018-10-19",
+   "sha256": "c96289738d5866fd33f753a4586c981f8f69ed8d2ea6c7abc24ef901026b46bd",
+   "file": 6
+  },
+  "BCPTBTC": {
+   "righe": 1144,
+   "dal": "2017-11-14",
+   "al": "2020-12-31",
+   "sha256": "0096baf4594acbc60c4cdc71022d744dfa834848fa3faf22364933f600dfb88e",
+   "file": 38
+  },
+  "BEAMBTC": {
+   "righe": 468,
+   "dal": "2019-09-21",
+   "al": "2020-12-31",
+   "sha256": "69854c3ff064a6a0f4c5135f48ff116300e4569616e9be5e01024b41f5a74b19",
+   "file": 16
+  },
+  "BELBTC": {
+   "righe": 108,
+   "dal": "2020-09-15",
+   "al": "2020-12-31",
+   "sha256": "0d420c7d47b8593fa2c4259f57a0992a3b02112d547336b67eed498304a1e2a0",
+   "file": 4
+  },
+  "BLZBTC": {
+   "righe": 1060,
+   "dal": "2018-02-06",
+   "al": "2020-12-31",
+   "sha256": "2dca8011518d0b5fa317d2a0457fe00dfd2a2d1fa8503e2d22144cbb51f6402f",
+   "file": 35
+  },
+  "BNBBTC": {
+   "righe": 1249,
+   "dal": "2017-08-01",
+   "al": "2020-12-31",
+   "sha256": "31c5f8f7ff0d1ae7184e9b89b67c4fd4c7e7c1446c25fcbe4a762d8b52397e63",
+   "file": 41
+  },
+  "BNTBTC": {
+   "righe": 1172,
+   "dal": "2017-10-17",
+   "al": "2020-12-31",
+   "sha256": "52912aa32cf21ae401b998630e0ea128b98e19a6780fa716853982e3dc6c2d74",
+   "file": 39
+  },
+  "BOTBTC": {
+   "righe": 64,
+   "dal": "2020-10-29",
+   "al": "2020-12-31",
+   "sha256": "6aff007ba3a5093af906b4e8e07e44480e7a5c6ceb9411b934a2f22188ebd211",
+   "file": 3
+  },
+  "BQXBTC": {
+   "righe": 1197,
+   "dal": "2017-09-22",
+   "al": "2020-12-31",
+   "sha256": "6a27f64cef17c4d3613fc9157c3aa09924c368eae2abced91c547174851e69f2",
+   "file": 40
+  },
+  "BRDBTC": {
+   "righe": 1104,
+   "dal": "2017-12-24",
+   "al": "2020-12-31",
+   "sha256": "b8b2265fcd4b65a8cce8d6e7beea4b6915bcf6542a351489d16169d7d6256004",
+   "file": 37
+  },
+  "BTCBBTC": {
+   "righe": 102,
+   "dal": "2019-06-18",
+   "al": "2019-09-27",
+   "sha256": "4a355760985e333de20f4f7b7d95217674dd58477dda8b8a43be7cea6955044f",
+   "file": 4
+  },
+  "BTGBTC": {
+   "righe": 1165,
+   "dal": "2017-10-24",
+   "al": "2020-12-31",
+   "sha256": "9ef9c0af1b185fb3af590edcb8b6d5578b5b58bfc0b2643dae236a11cb6074ac",
+   "file": 39
+  },
+  "BTSBTC": {
+   "righe": 1137,
+   "dal": "2017-11-21",
+   "al": "2020-12-31",
+   "sha256": "637a6fa651122210d8e6f7235dd1a7810938100d7aae25456bf684a4d6680f89",
+   "file": 38
+  },
+  "BTTBTC": {
+   "righe": 243,
+   "dal": "2019-01-31",
+   "al": "2019-09-30",
+   "sha256": "73b8c562d40d14fa82aab4a341f59c43db80dcb93d68e2e43fe616851029a018",
+   "file": 9
+  },
+  "BZRXBTC": {
+   "righe": 125,
+   "dal": "2020-08-29",
+   "al": "2020-12-31",
+   "sha256": "1b622896584936ee3a8f0f728ac7e9d5a49076422300b9dc84f50574b2ba1be1",
+   "file": 5
+  },
+  "CDTBTC": {
+   "righe": 1142,
+   "dal": "2017-11-16",
+   "al": "2020-12-31",
+   "sha256": "3cc052e099d6434190007070e1d1946b007f9c8abdfffbc5cb6e3bbe11790cba",
+   "file": 38
+  },
+  "CELRBTC": {
+   "righe": 648,
+   "dal": "2019-03-25",
+   "al": "2020-12-31",
+   "sha256": "d3a6293adf20fc37d00be4d6de74bd1bca6b12112b425b479b62fde3b09d20a8",
+   "file": 22
+  },
+  "CHATBTC": {
+   "righe": 256,
+   "dal": "2018-01-31",
+   "al": "2018-10-19",
+   "sha256": "ed2ee27ffee04d385d5a27c3bf851e85da0f824ab0923d7f6624f210fa16a96e",
+   "file": 10
+  },
+  "CHRBTC": {
+   "righe": 239,
+   "dal": "2020-05-07",
+   "al": "2020-12-31",
+   "sha256": "a804964628ac4abfca897a159bc796d48c9bb2d0aa539ac3f76741015bfac56e",
+   "file": 8
+  },
+  "CHZBTC": {
+   "righe": 483,
+   "dal": "2019-09-06",
+   "al": "2020-12-31",
+   "sha256": "31977bb29e169465e9f7c5f7cafba2737fa6c1bfb52d180b962c72fad6adbadb",
+   "file": 16
+  },
+  "CLOAKBTC": {
+   "righe": 311,
+   "dal": "2018-04-18",
+   "al": "2019-02-22",
+   "sha256": "fcaf50f0cf2a68730ab8fa5a34405a0901618fec10ceba946ba91e8be160616c",
+   "file": 11
+  },
+  "CMTBTC": {
+   "righe": 1123,
+   "dal": "2017-12-05",
+   "al": "2020-12-31",
+   "sha256": "f44aa3694ec1abbec4cbacb96c2c90557fdb82e9fdf1f605c9edc9ec5638bf6b",
+   "file": 37
+  },
+  "CNDBTC": {
+   "righe": 1117,
+   "dal": "2017-12-11",
+   "al": "2020-12-31",
+   "sha256": "49bf28b85f549c0a6b7ccbe65ba9dd68317c4438de91416dec4cfa45744c142b",
+   "file": 37
+  },
+  "COCOSBTC": {
+   "righe": 248,
+   "dal": "2019-08-21",
+   "al": "2020-04-24",
+   "sha256": "8d616f4f9f4655381bebba4397825fad210b7613857142939c3f44a955469636",
+   "file": 9
+  },
+  "COMPBTC": {
+   "righe": 190,
+   "dal": "2020-06-25",
+   "al": "2020-12-31",
+   "sha256": "5f3d3ebc4ed630aed6be5a3bee89907dd9747e1d5c77342799bd95ad4fbb649d",
+   "file": 7
+  },
+  "COSBTC": {
+   "righe": 517,
+   "dal": "2019-08-03",
+   "al": "2020-12-31",
+   "sha256": "4847ab51b709192dd68c501c1f84b180408229250b32dcb918982c057ceda740",
+   "file": 17
+  },
+  "COTIBTC": {
+   "righe": 310,
+   "dal": "2020-02-26",
+   "al": "2020-12-31",
+   "sha256": "458d03d203a4154193777ee2307240885a07a81ba6ff6d32bee1500b0a8f6818",
+   "file": 11
+  },
+  "CRVBTC": {
+   "righe": 139,
+   "dal": "2020-08-15",
+   "al": "2020-12-31",
+   "sha256": "3616cee1089566a8e1ed29e0b5ef36ac6d204ac5811f670634e54017acd5e8b7",
+   "file": 5
+  },
+  "CTKBTC": {
+   "righe": 66,
+   "dal": "2020-10-27",
+   "al": "2020-12-31",
+   "sha256": "3ce4bcaaea1134ff7d5064bf92c91adcc371b71aeb94460d17d76473d443a7fb",
+   "file": 3
+  },
+  "CTSIBTC": {
+   "righe": 253,
+   "dal": "2020-04-23",
+   "al": "2020-12-31",
+   "sha256": "88e220ce491c4703e12b9e12c56019e654225aeebc10480460cba8bda1eafcbe",
+   "file": 9
+  },
+  "CTXCBTC": {
+   "righe": 406,
+   "dal": "2019-11-22",
+   "al": "2020-12-31",
+   "sha256": "8d761ed1a291e29ef88920cb0cb3b9a39743f3b1e096417f35a5c371891fcd0b",
+   "file": 14
+  },
+  "CVCBTC": {
+   "righe": 949,
+   "dal": "2018-05-28",
+   "al": "2020-12-31",
+   "sha256": "f4983ce970036af4c060e147004d2b869402b381573f99e77a52755de1998c4e",
+   "file": 32
+  },
+  "DAIBTC": {
+   "righe": 21,
+   "dal": "2020-07-23",
+   "al": "2020-08-12",
+   "sha256": "94b592955b82058c53f2c91d6bd55e23b96e2203242881692664ab0f81095272",
+   "file": 2
+  },
+  "DASHBTC": {
+   "righe": 1169,
+   "dal": "2017-10-20",
+   "al": "2020-12-31",
+   "sha256": "af8e91910817d882dc4e21402783de988799ef4a1728a01ae7c18cc57a2b5b78",
+   "file": 39
+  },
+  "DATABTC": {
+   "righe": 938,
+   "dal": "2018-06-08",
+   "al": "2020-12-31",
+   "sha256": "135618968ef6deb1a6f27ed88bd8f1fa8ff6a0e398856c9b9a9c5d204eecbbb3",
+   "file": 31
+  },
+  "DCRBTC": {
+   "righe": 800,
+   "dal": "2018-10-24",
+   "al": "2020-12-31",
+   "sha256": "1c10b46449989b2c4f359db1d5c9d126abcf7e9a5bb3fc92ba01238e006078fd",
+   "file": 27
+  },
+  "DENTBTC": {
+   "righe": 452,
+   "dal": "2018-07-06",
+   "al": "2019-09-30",
+   "sha256": "7820df23f3bd4fd72b7427bfbf5f8f6fe8ed7faa43647788fc2fada1ba72aa2c",
+   "file": 15
+  },
+  "DGBBTC": {
+   "righe": 193,
+   "dal": "2020-06-22",
+   "al": "2020-12-31",
+   "sha256": "cd6b975de4cb72bb6783e0efbb75a69ff9552e897698768e25ea6f682cf42890",
+   "file": 7
+  },
+  "DGDBTC": {
+   "righe": 852,
+   "dal": "2017-11-27",
+   "al": "2020-03-27",
+   "sha256": "9c63292fed0f34cf84e0ef51c64533bc6791110752a1758ac1383aaad946ab5d",
+   "file": 29
+  },
+  "DIABTC": {
+   "righe": 121,
+   "dal": "2020-09-02",
+   "al": "2020-12-31",
+   "sha256": "f14a748cd42cae2b6d87ace8a11d7db4942f493172e256d84dad593836dbb38a",
+   "file": 4
+  },
+  "DLTBTC": {
+   "righe": 1148,
+   "dal": "2017-11-10",
+   "al": "2020-12-31",
+   "sha256": "069a5d8420ab22af4cb489944d3fd9922515f01de106cd06996468af18fde4b2",
+   "file": 38
+  },
+  "DNTBTC": {
+   "righe": 1173,
+   "dal": "2017-10-16",
+   "al": "2020-12-31",
+   "sha256": "61e0ef234c25b4b1ad487f7e3a092d5b87a9e982b7d4655202073fe6aa037239",
+   "file": 39
+  },
+  "DOCKBTC": {
+   "righe": 886,
+   "dal": "2018-07-30",
+   "al": "2020-12-31",
+   "sha256": "ef83947feab7f4003688247f83986e173e211a781cef3a27870cccaed46d2f58",
+   "file": 30
+  },
+  "DOGEBTC": {
+   "righe": 546,
+   "dal": "2019-07-05",
+   "al": "2020-12-31",
+   "sha256": "a86393c80b4ef0ca060836488c906713f54e1379076bfdea93dbb8100a44d315",
+   "file": 18
+  },
+  "DOTBTC": {
+   "righe": 136,
+   "dal": "2020-08-18",
+   "al": "2020-12-31",
+   "sha256": "fc1fe176c102433362a876325b098868d26b2a7a3674deb58d76697495b87a90",
+   "file": 5
+  },
+  "DREPBTC": {
+   "righe": 351,
+   "dal": "2020-01-16",
+   "al": "2020-12-31",
+   "sha256": "06ae4121f61cd86aa3552e48c86b9604f921ea3819490485e96204118d4bfffc",
+   "file": 12
+  },
+  "DUSKBTC": {
+   "righe": 529,
+   "dal": "2019-07-22",
+   "al": "2020-12-31",
+   "sha256": "693c71a23c23be5e655b3e73c06187e9efbc06d70c4e431b98cba5712c137fd6",
+   "file": 18
+  },
+  "EDOBTC": {
+   "righe": 907,
+   "dal": "2017-12-25",
+   "al": "2020-06-18",
+   "sha256": "effc9bd04f63d018f73e59e403e00d3be6bf214999c3537362e5e3742d5563b4",
+   "file": 31
+  },
+  "EGLDBTC": {
+   "righe": 120,
+   "dal": "2020-09-03",
+   "al": "2020-12-31",
+   "sha256": "fcbadcd835519265f414bd972e3bbf4f34b5df494e1dbd59e83e2a6ab172f935",
+   "file": 4
+  },
+  "ELFBTC": {
+   "righe": 1107,
+   "dal": "2017-12-21",
+   "al": "2020-12-31",
+   "sha256": "d6938e2c63a21b4b1af697a38f5791911b7394e2f73ed17320a628c45ec84e97",
+   "file": 37
+  },
+  "ENGBTC": {
+   "righe": 1081,
+   "dal": "2017-10-13",
+   "al": "2020-09-27",
+   "sha256": "afb70d4167f95fbf2e2d399ad97dddf08be278d1a3cb42f17a19c0270a7b0ca4",
+   "file": 36
+  },
+  "ENJBTC": {
+   "righe": 1155,
+   "dal": "2017-11-03",
+   "al": "2020-12-31",
+   "sha256": "9b7202d74c808e5f7cd2359268bed165343b1e4504b278d5c920bdbe883007a3",
+   "file": 38
+  },
+  "EOSBTC": {
+   "righe": 1178,
+   "dal": "2017-10-11",
+   "al": "2020-12-31",
+   "sha256": "be9f23186c1809f60b4472b0adc8060f864a4d88d0fd242d389db2d2e4f6203a",
+   "file": 39
+  },
+  "ERDBTC": {
+   "righe": 425,
+   "dal": "2019-07-04",
+   "al": "2020-08-31",
+   "sha256": "a8b35f3225eeb4839ec8a96af0953cef9fd82c3fa3cd70f7fab92125cf10d013",
+   "file": 14
+  },
+  "ETCBTC": {
+   "righe": 1177,
+   "dal": "2017-10-12",
+   "al": "2020-12-31",
+   "sha256": "0f60a39b15191cc17fc16b49e6ac00242ec340c8e12b2bf8326062309ea627ce",
+   "file": 39
+  },
+  "ETHBTC": {
+   "righe": 1249,
+   "dal": "2017-08-01",
+   "al": "2020-12-31",
+   "sha256": "2dc1d98e1b1fa441946f72fec4965e2d67a0f4dbbcda89f589a68108de29342d",
+   "file": 41
+  },
+  "EVXBTC": {
+   "righe": 1163,
+   "dal": "2017-10-26",
+   "al": "2020-12-31",
+   "sha256": "b796b4a198f3044e700f0845cf8fa59260b91d8a826500627a6dbfc8795ef711",
+   "file": 39
+  },
+  "FETBTC": {
+   "righe": 673,
+   "dal": "2019-02-28",
+   "al": "2020-12-31",
+   "sha256": "6a930bdd2021f3f11fd873029662fbf04464fa33ed8dd0ea5c99159cc7bac054",
+   "file": 23
+  },
+  "FILBTC": {
+   "righe": 78,
+   "dal": "2020-10-15",
+   "al": "2020-12-31",
+   "sha256": "dbb6bbb966ac2513d05255766a4c8df54bdfec598afe166f5a49db799ef142be",
+   "file": 3
+  },
+  "FIOBTC": {
+   "righe": 154,
+   "dal": "2020-07-31",
+   "al": "2020-12-31",
+   "sha256": "9b0d7f1d71c5b05eb07ab77aa4f6ef576ca5c8901dce39968c24221307ab23c7",
+   "file": 6
+  },
+  "FLMBTC": {
+   "righe": 95,
+   "dal": "2020-09-28",
+   "al": "2020-12-31",
+   "sha256": "18d3643ed97b2a6b707efefcdf49c30cb7a08d576e700455c4a3f8c4a0037a23",
+   "file": 4
+  },
+  "FORBTC": {
+   "righe": 45,
+   "dal": "2020-11-17",
+   "al": "2020-12-31",
+   "sha256": "9bf7436befb1271bb572be1738ae1763b9e473cd7402f8a6c67f756c1309f9a4",
+   "file": 2
+  },
+  "FTMBTC": {
+   "righe": 570,
+   "dal": "2019-06-11",
+   "al": "2020-12-31",
+   "sha256": "9ae0d6ffbe5ce241f7e7d73692edcc487ba178361b7dd4477e6a1fd92993284f",
+   "file": 19
+  },
+  "FTTBTC": {
+   "righe": 378,
+   "dal": "2019-12-20",
+   "al": "2020-12-31",
+   "sha256": "32d54ea883291999285735ff91d2fd3f793041979496917b141c7c1d1e846133",
+   "file": 13
+  },
+  "FUELBTC": {
+   "righe": 971,
+   "dal": "2017-11-23",
+   "al": "2020-07-20",
+   "sha256": "4dc5d05385d571eb023e58ac4c07647bd754b90db3806da11aaf11e09aecf1c3",
+   "file": 33
+  },
+  "FUNBTC": {
+   "righe": 1191,
+   "dal": "2017-09-28",
+   "al": "2020-12-31",
+   "sha256": "ec4c258b844323536b739e62c4c53fc0a5f5572c53a5cdf03ff924adadb06d4a",
+   "file": 40
+  },
+  "GASBTC": {
+   "righe": 1243,
+   "dal": "2017-08-07",
+   "al": "2020-12-31",
+   "sha256": "436f06ff7c1e139325cce335de0c237f1b9363b23dc6e3b4cf49d0d81fc12316",
+   "file": 41
+  },
+  "GLMBTC": {
+   "righe": 22,
+   "dal": "2020-12-10",
+   "al": "2020-12-31",
+   "sha256": "4d56ee4d508d1e49b5802a0b66618a59d9e47af75a83099dd24c5cfe86d8e348",
+   "file": 1
+  },
+  "GNTBTC": {
+   "righe": 956,
+   "dal": "2018-04-27",
+   "al": "2020-12-07",
+   "sha256": "05cd76630705edaa59939bd5929371c220042b36c1d0e7f16c40c42d37c10ab2",
+   "file": 33
+  },
+  "GOBTC": {
+   "righe": 842,
+   "dal": "2018-09-12",
+   "al": "2020-12-31",
+   "sha256": "9b83223c9031aab5d1c04e6a884c180f4bba1392dfbae496ae6e29acf81a526b",
+   "file": 28
+  },
+  "GRSBTC": {
+   "righe": 1003,
+   "dal": "2018-04-04",
+   "al": "2020-12-31",
+   "sha256": "79eb00402c61813255eca2ba7329c9727f7e851fbdde4914a1c394ab8b002e84",
+   "file": 33
+  },
+  "GRTBTC": {
+   "righe": 15,
+   "dal": "2020-12-17",
+   "al": "2020-12-31",
+   "sha256": "7506bc6294d2a1f3fc193256c0b87e41be5657a9929fa15192d8fefce08d5536",
+   "file": 1
+  },
+  "GTOBTC": {
+   "righe": 1110,
+   "dal": "2017-12-18",
+   "al": "2020-12-31",
+   "sha256": "390727c0ba11e0d15e23a3152d74e1d87907afc432af3a56e7e14fda07275829",
+   "file": 37
+  },
+  "GVTBTC": {
+   "righe": 1142,
+   "dal": "2017-11-16",
+   "al": "2020-12-31",
+   "sha256": "75c305cc3430e32f5243900b4aa4ca412da54a637f5e509912e4483286f50544",
+   "file": 38
+  },
+  "GXSBTC": {
+   "righe": 1141,
+   "dal": "2017-11-17",
+   "al": "2020-12-31",
+   "sha256": "9aea495ffd5149eaf8c6832c4c3670c7f19405915a5da580aeb9737b3e4f7566",
+   "file": 38
+  },
+  "HARDBTC": {
+   "righe": 56,
+   "dal": "2020-11-06",
+   "al": "2020-12-31",
+   "sha256": "42616d81757ad2ac8b6aff1a302ae3d7b7567cb252fe19965e04fb26a4d15dc8",
+   "file": 2
+  },
+  "HBARBTC": {
+   "righe": 460,
+   "dal": "2019-09-29",
+   "al": "2020-12-31",
+   "sha256": "31847de07998c4f23a10317d64f130507f3ad804f4c4178df629656645f84c5b",
+   "file": 16
+  },
+  "HCBTC": {
+   "righe": 863,
+   "dal": "2018-08-21",
+   "al": "2020-12-30",
+   "sha256": "b1f1b81f32d2e963cf38a21f2bd0ba7c3e0bed95a1c4cdaf59500f5486a154b4",
+   "file": 29
+  },
+  "HIVEBTC": {
+   "righe": 249,
+   "dal": "2020-04-27",
+   "al": "2020-12-31",
+   "sha256": "be33d851f79c0abb1507a0460212c958c9fb5939b882a40c0846ea54bce66606",
+   "file": 9
+  },
+  "HNTBTC": {
+   "righe": 99,
+   "dal": "2020-09-24",
+   "al": "2020-12-31",
+   "sha256": "2b6365b80d9cc6d16f884b42749ee701ff53f3013a6ce71872fb9745b5dec939",
+   "file": 4
+  },
+  "HOTBTC": {
+   "righe": 892,
+   "dal": "2018-07-24",
+   "al": "2020-12-31",
+   "sha256": "cef34dcfbb6db27dec1405954739659e06a64562e69f7fb2b326c3d17e3cef22",
+   "file": 30
+  },
+  "HSRBTC": {
+   "righe": 307,
+   "dal": "2017-08-18",
+   "al": "2018-10-19",
+   "sha256": "07b412f3cc1adb7cb48ba411149fae265db1ffc0ac6e79c389e9eb123bc3c3c9",
+   "file": 14
+  },
+  "ICNBTC": {
+   "righe": 356,
+   "dal": "2017-10-23",
+   "al": "2018-10-19",
+   "sha256": "8d378dda1fd558d234ed2aabb656d2dfb6ae18a902dbb1bdfa56265d16055b98",
+   "file": 13
+  },
+  "ICXBTC": {
+   "righe": 1110,
+   "dal": "2017-12-18",
+   "al": "2020-12-31",
+   "sha256": "55c772aeea181f8123abad6df55f81c74581d746d3729359e82fae98624ed2de",
+   "file": 37
+  },
+  "IDEXBTC": {
+   "righe": 132,
+   "dal": "2020-08-22",
+   "al": "2020-12-31",
+   "sha256": "6ea801b6378aa091bb2d836b351c04d9347b381d4726b94889323b02a01f2f27",
+   "file": 5
+  },
+  "INJBTC": {
+   "righe": 72,
+   "dal": "2020-10-21",
+   "al": "2020-12-31",
+   "sha256": "c62b8f5d1c7da585c489b49551bea07349ab3a5ca4861819c757e465e88b04bb",
+   "file": 3
+  },
+  "INSBTC": {
+   "righe": 971,
+   "dal": "2018-01-15",
+   "al": "2020-09-11",
+   "sha256": "be3cace6ec3ab03190503d017ac6f7c121726bb217de2afa4864f00916af90c4",
+   "file": 33
+  },
+  "IOSTBTC": {
+   "righe": 1073,
+   "dal": "2018-01-24",
+   "al": "2020-12-31",
+   "sha256": "1c241abd178dcc553cdca18cfc35cee5a3528514bb131feae63418c5ff6fa9c6",
+   "file": 36
+  },
+  "IOTABTC": {
+   "righe": 1189,
+   "dal": "2017-09-30",
+   "al": "2020-12-31",
+   "sha256": "3dfcb90eafbdf7b19451c926dd07b14bc809d3be6987b75c040f46c876817aa8",
+   "file": 40
+  },
+  "IOTXBTC": {
+   "righe": 945,
+   "dal": "2018-06-01",
+   "al": "2020-12-31",
+   "sha256": "48ec51b92d5f950954203ea665d972a1ac7d9328fa6fcb6cfb40c1d861461513",
+   "file": 31
+  },
+  "IRISBTC": {
+   "righe": 164,
+   "dal": "2020-07-21",
+   "al": "2020-12-31",
+   "sha256": "bcd0af39738a16ca3c6f553e9d350cfd15612d23efec6348379a00ef8068f56b",
+   "file": 6
+  },
+  "JSTBTC": {
+   "righe": 143,
+   "dal": "2020-08-11",
+   "al": "2020-12-31",
+   "sha256": "ee2f93cddd9c1964741c2d43cabc3b6d52364da0183f71802e3348355d934da4",
+   "file": 5
+  },
+  "JUVBTC": {
+   "righe": 11,
+   "dal": "2020-12-21",
+   "al": "2020-12-31",
+   "sha256": "acc6fefd448ed021d53d5916d21dcc501c877ea731eaaeb4d0fafd51179be6fc",
+   "file": 1
+  },
+  "KAVABTC": {
+   "righe": 434,
+   "dal": "2019-10-25",
+   "al": "2020-12-31",
+   "sha256": "3b54ad7e5d85a4a75c633814df794ee38c0a44ad83840dcd087bb4a066c473b1",
+   "file": 15
+  },
+  "KEYBTC": {
+   "righe": 647,
+   "dal": "2018-06-27",
+   "al": "2020-04-03",
+   "sha256": "94db9dfcd7ef7bea70b6f166a64e45a9c159459e5cfcfd7cfaf7279614ba17e0",
+   "file": 23
+  },
+  "KMDBTC": {
+   "righe": 1151,
+   "dal": "2017-11-07",
+   "al": "2020-12-31",
+   "sha256": "2c599b81797d0dac234db5426caac624f901883be235213d8de26a87617cb79c",
+   "file": 38
+  },
+  "KNCBTC": {
+   "righe": 1193,
+   "dal": "2017-09-26",
+   "al": "2020-12-31",
+   "sha256": "1b040e590154f92c4538429fbb656abb0ea9de9a020330e6575e2d9624fe7d6a",
+   "file": 40
+  },
+  "KSMBTC": {
+   "righe": 121,
+   "dal": "2020-09-02",
+   "al": "2020-12-31",
+   "sha256": "1727446a9e914656bf907aab6d7be1a9c2c6e35be10205b5d9dc5a9baab2270e",
+   "file": 4
+  },
+  "LENDBTC": {
+   "righe": 1036,
+   "dal": "2017-12-12",
+   "al": "2020-10-12",
+   "sha256": "3785871612d8433940b0489deb68eb6cb0d86ea49ea4b40c4ebfb620d06ac3f4",
+   "file": 35
+  },
+  "LINKBTC": {
+   "righe": 1191,
+   "dal": "2017-09-28",
+   "al": "2020-12-31",
+   "sha256": "e56b7953050f9bd91c49922d0e9e74048d7c4708c9aa23b7dcce0d5cb1f8deb6",
+   "file": 40
+  },
+  "LOOMBTC": {
+   "righe": 975,
+   "dal": "2018-05-02",
+   "al": "2020-12-31",
+   "sha256": "127330f154f4e0a28e2cf22713517b991c88e3c86f3e2402d6ae1489bf6a79e5",
+   "file": 32
+  },
+  "LRCBTC": {
+   "righe": 1170,
+   "dal": "2017-09-01",
+   "al": "2020-12-31",
+   "sha256": "17d395fcc8b5c8aad8935e77e5876d6d584ae8b464c9e49d08bf7d651aa63a84",
+   "file": 40
+  },
+  "LSKBTC": {
+   "righe": 1136,
+   "dal": "2017-11-22",
+   "al": "2020-12-31",
+   "sha256": "ba6d8e666d80ba0e1ed12d6b986131af22aa3fc3c383724be858f7835a787093",
+   "file": 38
+  },
+  "LTCBTC": {
+   "righe": 1249,
+   "dal": "2017-08-01",
+   "al": "2020-12-31",
+   "sha256": "c09f3815b70f24e31c0b8b8edc1e074faaa337daaedbddf098a55acbb322357a",
+   "file": 41
+  },
+  "LTOBTC": {
+   "righe": 329,
+   "dal": "2020-02-07",
+   "al": "2020-12-31",
+   "sha256": "7d6460a501eff0c30e8839e0153f92fcbb122d311354973742f76964f890d5c8",
+   "file": 11
+  },
+  "LUNABTC": {
+   "righe": 135,
+   "dal": "2020-08-19",
+   "al": "2020-12-31",
+   "sha256": "2efe33afd153af35541a180c6037d9a098b090b597cdc27011f05b981c037c83",
+   "file": 5
+  },
+  "LUNBTC": {
+   "righe": 936,
+   "dal": "2017-12-28",
+   "al": "2020-07-20",
+   "sha256": "168f4674aae7d293d4f89978b52b64010dd39bee8e6eff815a47cfc52144f437",
+   "file": 32
+  },
+  "MANABTC": {
+   "righe": 1134,
+   "dal": "2017-11-24",
+   "al": "2020-12-31",
+   "sha256": "3accb035ef5803c8a9a7e8a86ed5b25276f5a35e13d0341da90c1fcde41a0b5d",
+   "file": 38
+  },
+  "MATICBTC": {
+   "righe": 616,
+   "dal": "2019-04-26",
+   "al": "2020-12-31",
+   "sha256": "6b813ae79f18fa7820dd5fe456e4e6517c0a0366dc8b3cbcc97b4ebf3806e860",
+   "file": 21
+  },
+  "MBLBTC": {
+   "righe": 315,
+   "dal": "2020-02-21",
+   "al": "2020-12-31",
+   "sha256": "26d75722297cf13bd21a3a610b945d8328ba016f39f301a35e1a7a648e306eab",
+   "file": 11
+  },
+  "MCOBTC": {
+   "righe": 1157,
+   "dal": "2017-08-24",
+   "al": "2020-10-23",
+   "sha256": "a1c80d0ffd9466f564ea522b1dce98231d7dc89f7a456f37be0935086b083354",
+   "file": 39
+  },
+  "MDABTC": {
+   "righe": 1184,
+   "dal": "2017-10-05",
+   "al": "2020-12-31",
+   "sha256": "37dcd71d7217e89430ea9cbaf469ea6e0127288f65d6983d02e2edae66a1fa48",
+   "file": 39
+  },
+  "MDTBTC": {
+   "righe": 210,
+   "dal": "2020-06-05",
+   "al": "2020-12-31",
+   "sha256": "908705bbe8c79b652c076876f6e0fc7a8573ad8b8631d02af268ff4a3e0bf676",
+   "file": 7
+  },
+  "MFTBTC": {
+   "righe": 639,
+   "dal": "2018-07-05",
+   "al": "2020-04-03",
+   "sha256": "1a6eba46578648042fb5d2e693399db6673e7e4646538480d4a6987cfd68799f",
+   "file": 22
+  },
+  "MITHBTC": {
+   "righe": 778,
+   "dal": "2018-11-15",
+   "al": "2020-12-31",
+   "sha256": "182fa074fcd26132e074735d20e8fecacc31e68ca7ac7ab617fc6eeaa876586f",
+   "file": 26
+  },
+  "MKRBTC": {
+   "righe": 162,
+   "dal": "2020-07-23",
+   "al": "2020-12-31",
+   "sha256": "404b2e818bc10da6b61ce13da298d1031191ba3d1fcce5c38075a0305317d7d7",
+   "file": 6
+  },
+  "MODBTC": {
+   "righe": 477,
+   "dal": "2017-11-03",
+   "al": "2019-02-22",
+   "sha256": "3491133bd4da2f86d899cbf9c9f47f686862eeae8e1404a784c1ae827b024b0e",
+   "file": 16
+  },
+  "MTHBTC": {
+   "righe": 1176,
+   "dal": "2017-10-13",
+   "al": "2020-12-31",
+   "sha256": "f79ed055dd82e34584589ba7ad012dce0e3b12038ad21464be4a7e628ed484af",
+   "file": 39
+  },
+  "MTLBTC": {
+   "righe": 1180,
+   "dal": "2017-10-09",
+   "al": "2020-12-31",
+   "sha256": "c47e489146076c34f99cfa0fd303d4ce804b6471808c13cb58d16f4ac5d07440",
+   "file": 39
+  },
+  "NANOBTC": {
+   "righe": 1064,
+   "dal": "2018-02-02",
+   "al": "2020-12-31",
+   "sha256": "fd5191408e101cba12f3ac78aabe47619551fc9bbe1a7ed3f22f3c0bd1e988e3",
+   "file": 35
+  },
+  "NASBTC": {
+   "righe": 918,
+   "dal": "2018-06-28",
+   "al": "2020-12-31",
+   "sha256": "1a1f6552360f2179de90f593d5f3512b117eec3fe7ef8280d957ba6d64d0fe1a",
+   "file": 31
+  },
+  "NAVBTC": {
+   "righe": 1101,
+   "dal": "2017-12-27",
+   "al": "2020-12-31",
+   "sha256": "8d1df69d5a7d0f32732e951677a27f223d29fd165ec347747ce82d7cdc2d7e57",
+   "file": 37
+  },
+  "NBSBTC": {
+   "righe": 102,
+   "dal": "2020-09-21",
+   "al": "2020-12-31",
+   "sha256": "acd40b982e138ef04d2e0d06f56fb817bf1f598bf66740ca7f42d46d0fef3ed9",
+   "file": 4
+  },
+  "NCASHBTC": {
+   "righe": 768,
+   "dal": "2018-02-26",
+   "al": "2020-04-03",
+   "sha256": "7c3ccc1e6f88692a557128876aadf2529c3cfac804bab1b39aeb1269728a1797",
+   "file": 27
+  },
+  "NEARBTC": {
+   "righe": 79,
+   "dal": "2020-10-14",
+   "al": "2020-12-31",
+   "sha256": "c426d6aa5eb2b0109184db40029641fbd699e939eb3f3f7bc28026ee22b0458b",
+   "file": 3
+  },
+  "NEBLBTC": {
+   "righe": 1106,
+   "dal": "2017-12-22",
+   "al": "2020-12-31",
+   "sha256": "bf162bc7f8244963b6420424ef5c22b3cbef8d07d38e4ed034359981fb68f374",
+   "file": 37
+  },
+  "NEOBTC": {
+   "righe": 1249,
+   "dal": "2017-08-01",
+   "al": "2020-12-31",
+   "sha256": "c8af6607f79ec5a6bc96c3928c593420e1338c135b758436d3ec919c0bc3dc9e",
+   "file": 41
+  },
+  "NKNBTC": {
+   "righe": 448,
+   "dal": "2019-10-11",
+   "al": "2020-12-31",
+   "sha256": "0ba2c84e9abb768488f6801e9467f00a69328f130a3c67084508d9b7036ae2e7",
+   "file": 15
+  },
+  "NMRBTC": {
+   "righe": 137,
+   "dal": "2020-08-17",
+   "al": "2020-12-31",
+   "sha256": "4aa4174ef9c3c3395b4b8298af4ac9c20857d644c79ddaa84dce27f8003e4351",
+   "file": 5
+  },
+  "NPXSBTC": {
+   "righe": 467,
+   "dal": "2018-06-21",
+   "al": "2019-09-30",
+   "sha256": "38b99b98d0e52484b33c8d311823c2806cfd40fc4d681f002878cf0262c18da9",
+   "file": 16
+  },
+  "NULSBTC": {
+   "righe": 1149,
+   "dal": "2017-11-09",
+   "al": "2020-12-31",
+   "sha256": "395d3e77041553d1f4dd50d4c417841d8682ac9a4a28404711c3cfd13e0f634b",
+   "file": 38
+  },
+  "NXSBTC": {
+   "righe": 940,
+   "dal": "2018-06-06",
+   "al": "2020-12-31",
+   "sha256": "6262b58f42e316eab9cc3ebd9ca296579b9bfd87740f3efa21b831c542268048",
+   "file": 31
+  },
+  "OAXBTC": {
+   "righe": 1166,
+   "dal": "2017-10-23",
+   "al": "2020-12-31",
+   "sha256": "4dd2af0afd28c613ad98fc6547c456dda6a0691ab57d524416184bb833a2dc3a",
+   "file": 39
+  },
+  "OCEANBTC": {
+   "righe": 137,
+   "dal": "2020-08-17",
+   "al": "2020-12-31",
+   "sha256": "4b4799d2e36396b6c582034829ce6b50962f17749fe01a113afba532d78f9faa",
+   "file": 5
+  },
+  "OGBTC": {
+   "righe": 2,
+   "dal": "2020-12-30",
+   "al": "2020-12-31",
+   "sha256": "e73a07c454113654dbd8aeb72bd29538cdeabbfafeefcffc2978ed016a3313ee",
+   "file": 1
+  },
+  "OGNBTC": {
+   "righe": 358,
+   "dal": "2020-01-09",
+   "al": "2020-12-31",
+   "sha256": "0040b1d394994cb2d0c7e01a47d65fe622ef675f66813b11d90f8e821184c8d3",
+   "file": 12
+  },
+  "OMGBTC": {
+   "righe": 1207,
+   "dal": "2017-09-12",
+   "al": "2020-12-31",
+   "sha256": "02bf2367cee53cfa4fa9be8f8bf4ecd7674c541bf4502fd78be196b9edacce0c",
+   "file": 40
+  },
+  "ONEBTC": {
+   "righe": 580,
+   "dal": "2019-06-01",
+   "al": "2020-12-31",
+   "sha256": "e22ca33af11dac7e564de56a94620eb57a8a1548ffe32d43160db00f6f172ae6",
+   "file": 19
+  },
+  "ONGBTC": {
+   "righe": 685,
+   "dal": "2019-02-16",
+   "al": "2020-12-31",
+   "sha256": "bca485acd13d8789af741db5df025fed00ef3fda13e31063546892d4765ca489",
+   "file": 23
+  },
+  "ONTBTC": {
+   "righe": 1030,
+   "dal": "2018-03-08",
+   "al": "2020-12-31",
+   "sha256": "347f71551e02e3045aab114131af98e61cb06c8eee4b6c2a05fd8f8bde5f4847",
+   "file": 34
+  },
+  "ORNBTC": {
+   "righe": 93,
+   "dal": "2020-09-30",
+   "al": "2020-12-31",
+   "sha256": "f2538f14d301b7b18171cfef2a160a184fffc5c0951e6620a5879f67f3b24832",
+   "file": 4
+  },
+  "OSTBTC": {
+   "righe": 1109,
+   "dal": "2017-12-19",
+   "al": "2020-12-31",
+   "sha256": "557d7322d1843b2f6e8f18c3580f5249419163543256ef6259b8173cf722a1e5",
+   "file": 37
+  },
+  "OXTBTC": {
+   "righe": 102,
+   "dal": "2020-09-21",
+   "al": "2020-12-31",
+   "sha256": "5ec490b938abf39415c115cb6d1d7509afe94d614e0f0ab36dab073e222c6c8e",
+   "file": 4
+  },
+  "PAXBTC": {
+   "righe": 60,
+   "dal": "2018-10-02",
+   "al": "2018-11-30",
+   "sha256": "a5d278eaba2e82123211ac27f6cf8bf20b734072806e19b01df037c52d6518ec",
+   "file": 2
+  },
+  "PAXGBTC": {
+   "righe": 128,
+   "dal": "2020-08-26",
+   "al": "2020-12-31",
+   "sha256": "d48a2f7a213f537f1543efca0bf6234bd87d9deb85aae0c5a8c3de26a7530707",
+   "file": 5
+  },
+  "PERLBTC": {
+   "righe": 494,
+   "dal": "2019-08-26",
+   "al": "2020-12-31",
+   "sha256": "7013d8a72909cf0c4c0e0141c4f00fe9ab2117a001b58a2d8d41032a4804eef0",
+   "file": 17
+  },
+  "PHBBTC": {
+   "righe": 588,
+   "dal": "2019-05-24",
+   "al": "2020-12-31",
+   "sha256": "4248650d8675f15bfcb364b153fc07a9079e3cd4f478f8ced94ea954a4c68289",
+   "file": 20
+  },
+  "PHXBTC": {
+   "righe": 279,
+   "dal": "2018-08-17",
+   "al": "2019-05-22",
+   "sha256": "484dfd1dc238e4e19c21cba908bda2a737213a8cfeaf178818983c64ca8509c6",
+   "file": 10
+  },
+  "PIVXBTC": {
+   "righe": 1074,
+   "dal": "2018-01-23",
+   "al": "2020-12-31",
+   "sha256": "dfd329ba9bb7150c9746c54bbc25c55be57c3465b03bb269f4390b1bf49f287a",
+   "file": 36
+  },
+  "PNTBTC": {
+   "righe": 193,
+   "dal": "2020-06-22",
+   "al": "2020-12-31",
+   "sha256": "be9a8f9c4cb47444d438be9388934478f730b13e2ecb781769f22b0d2ae8e338",
+   "file": 7
+  },
+  "POABTC": {
+   "righe": 1038,
+   "dal": "2018-02-28",
+   "al": "2020-12-31",
+   "sha256": "0fe3a385420fb3e5d445785b609ffd67618dcad66138f0518e53c65105c5c6f0",
+   "file": 35
+  },
+  "POEBTC": {
+   "righe": 1089,
+   "dal": "2017-11-20",
+   "al": "2020-11-12",
+   "sha256": "f829f283ca5d4c0a1c2868814012d28355f514cf0abd3f81e298bd1effbc1ff4",
+   "file": 37
+  },
+  "POLYBTC": {
+   "righe": 885,
+   "dal": "2018-07-31",
+   "al": "2020-12-31",
+   "sha256": "80abce4140ca5fb06b83c156c0aba88230e0c2b232989f584b1407c6435bde65",
+   "file": 30
+  },
+  "POWRBTC": {
+   "righe": 1157,
+   "dal": "2017-11-01",
+   "al": "2020-12-31",
+   "sha256": "4deea401f4c1c8c989ffc768572592aef8219bb0704c77df36db888657014672",
+   "file": 38
+  },
+  "PPTBTC": {
+   "righe": 1127,
+   "dal": "2017-12-01",
+   "al": "2020-12-31",
+   "sha256": "21a73cb0a48337997a4e967d4ec4ffa78b1df5d2543948ee753104a56a73c182",
+   "file": 37
+  },
+  "PSGBTC": {
+   "righe": 11,
+   "dal": "2020-12-21",
+   "al": "2020-12-31",
+   "sha256": "19938106c3e1e24a5e0749806e4a55120169bd0739b5c89185f22bc33a1b552c",
+   "file": 1
+  },
+  "QKCBTC": {
+   "righe": 941,
+   "dal": "2018-06-05",
+   "al": "2020-12-31",
+   "sha256": "3a2372ca9bbeaad7215f68a57ac458fb7bd98c84d322ea67a3fc239909f077c2",
+   "file": 31
+  },
+  "QLCBTC": {
+   "righe": 1012,
+   "dal": "2018-03-26",
+   "al": "2020-12-31",
+   "sha256": "c6dd94551cf54c40b53ee2060a222f245a3041115202a6b7728b2a224d19e038",
+   "file": 34
+  },
+  "QSPBTC": {
+   "righe": 1137,
+   "dal": "2017-11-21",
+   "al": "2020-12-31",
+   "sha256": "a6bdd0a9bd3edaa2161370df5e73e086a3d3c0899505487abb77666d8577098a",
+   "file": 38
+  },
+  "QTUMBTC": {
+   "righe": 1215,
+   "dal": "2017-09-04",
+   "al": "2020-12-31",
+   "sha256": "886ef0fa9cca8f358cb2bb4167123b7dc0509e7b092035315187a1eb5e074594",
+   "file": 40
+  },
+  "RCNBTC": {
+   "righe": 1150,
+   "dal": "2017-11-08",
+   "al": "2020-12-31",
+   "sha256": "c0e1ccedb93c8b5d2ffbb7558cbc0e0ff345c9cb8e7bd969e9f08a4b898eaffb",
+   "file": 38
+  },
+  "RDNBTC": {
+   "righe": 1149,
+   "dal": "2017-11-09",
+   "al": "2020-12-31",
+   "sha256": "c9da396cbeb2483f47104733057a645139aea8f0fb112c9390a9a01d69b668b8",
+   "file": 38
+  },
+  "REEFBTC": {
+   "righe": 3,
+   "dal": "2020-12-29",
+   "al": "2020-12-31",
+   "sha256": "867865bd057ee30aca726ce6ebe4d3221d934f0bc574d2b0464d4366e0ed1e52",
+   "file": 1
+  },
+  "RENBTC": {
+   "righe": 757,
+   "dal": "2018-12-06",
+   "al": "2020-12-31",
+   "sha256": "a02b1cffa2ae39767a66d53dd47b2114626162cd9b93137b5bd1f6527a3e26c0",
+   "file": 25
+  },
+  "RENBTCBTC": {
+   "righe": 53,
+   "dal": "2020-11-09",
+   "al": "2020-12-31",
+   "sha256": "093f445e5cb58bf1b47f3b731c0ccb6f19705093d951b6211831597e5f3c869a",
+   "file": 2
+  },
+  "REPBTC": {
+   "righe": 966,
+   "dal": "2018-05-11",
+   "al": "2020-12-31",
+   "sha256": "ee918fe18cf87778c7442c80a4ddf32965e93b488e4fd00c04170ce8b1249ba7",
+   "file": 32
+  },
+  "REQBTC": {
+   "righe": 1162,
+   "dal": "2017-10-27",
+   "al": "2020-12-31",
+   "sha256": "e615169e13609c5024405c51ad2536e05e5725631a6a065d1b7ed837337891a9",
+   "file": 39
+  },
+  "RLCBTC": {
+   "righe": 1085,
+   "dal": "2018-01-12",
+   "al": "2020-12-31",
+   "sha256": "c4717a070a5b476255d81aaf2e12f2f6a3500e02b0dc2231b3baaf594320fdad",
+   "file": 36
+  },
+  "ROSEBTC": {
+   "righe": 43,
+   "dal": "2020-11-19",
+   "al": "2020-12-31",
+   "sha256": "cdfe88ac619a8901e72fb27b7dcc26807c71933bdbbebb35cfd49a21a7372090",
+   "file": 2
+  },
+  "RPXBTC": {
+   "righe": 185,
+   "dal": "2018-02-12",
+   "al": "2018-10-19",
+   "sha256": "3ac2b1a6200c8ed6622a4e3ed35885450d719b5577c3a387747668eb85c79e83",
+   "file": 8
+  },
+  "RSRBTC": {
+   "righe": 129,
+   "dal": "2020-08-25",
+   "al": "2020-12-31",
+   "sha256": "84935c565689b75bb9fc05cf5d08731ff29f333e4c9b86f3c97ddd443eabc4d0",
+   "file": 5
+  },
+  "RUNEBTC": {
+   "righe": 161,
+   "dal": "2020-07-24",
+   "al": "2020-12-31",
+   "sha256": "3d2556f0b12f278e7a6b553ab189e48be08de5383a9299853598364220b34fc5",
+   "file": 6
+  },
+  "RVNBTC": {
+   "righe": 812,
+   "dal": "2018-10-12",
+   "al": "2020-12-31",
+   "sha256": "9cd848b33bd94fb6392c616045397104b78e9fac77f130daa53d06e064846796",
+   "file": 27
+  },
+  "SALTBTC": {
+   "righe": 511,
+   "dal": "2017-09-30",
+   "al": "2019-02-22",
+   "sha256": "c4331d6010a0691a15006eadb2c04489c053a6e34352680dacda4d3c020f4889",
+   "file": 18
+  },
+  "SANDBTC": {
+   "righe": 140,
+   "dal": "2020-08-14",
+   "al": "2020-12-31",
+   "sha256": "ae74d292a6660bde3f4bd4a3d2c858b6f67afb4b2073288e595928a305e182fe",
+   "file": 5
+  },
+  "SCBTC": {
+   "righe": 932,
+   "dal": "2018-06-14",
+   "al": "2020-12-31",
+   "sha256": "1fa4e87d20ce498ff763427015e74e57dfaa62ad4ae43a0ebfbfa2d3533852f8",
+   "file": 31
+  },
+  "SCRTBTC": {
+   "righe": 93,
+   "dal": "2020-09-30",
+   "al": "2020-12-31",
+   "sha256": "d33e3973e4ffbcdcc0e79bca4f6359c7fa4c53337b7e80a1e940df0e8adbeafd",
+   "file": 4
+  },
+  "SKLBTC": {
+   "righe": 31,
+   "dal": "2020-12-01",
+   "al": "2020-12-31",
+   "sha256": "ead412b696d59ed4639ca0d936b914b6cf37c2c2dcdd38f04450474ac6480e5a",
+   "file": 1
+  },
+  "SKYBTC": {
+   "righe": 953,
+   "dal": "2018-05-24",
+   "al": "2020-12-31",
+   "sha256": "d803731701595180f005351346e2da08c51e35c214293ddf74f3b274cf97e331",
+   "file": 32
+  },
+  "SNGLSBTC": {
+   "righe": 1200,
+   "dal": "2017-09-19",
+   "al": "2020-12-31",
+   "sha256": "7fc1fe2bbf27d9758cbe4f8d67074657915912750e42a3f17c383b9420a6e732",
+   "file": 40
+  },
+  "SNMBTC": {
+   "righe": 1192,
+   "dal": "2017-09-27",
+   "al": "2020-12-31",
+   "sha256": "9f6c3137c08d1677c94859002b08630ae63e67636649ab7d96ecc59daab2d014",
+   "file": 40
+  },
+  "SNTBTC": {
+   "righe": 1177,
+   "dal": "2017-10-12",
+   "al": "2020-12-31",
+   "sha256": "1809e483dc8a23df4cb8dfe6b4c5fc7e5b6974513bf5cbc9e036deaad3ab303f",
+   "file": 39
+  },
+  "SNXBTC": {
+   "righe": 176,
+   "dal": "2020-07-09",
+   "al": "2020-12-31",
+   "sha256": "57a60de6ad15b95c8525313cbe866a1722dcf33f3527416b047b01d9432df29b",
+   "file": 6
+  },
+  "SOLBTC": {
+   "righe": 266,
+   "dal": "2020-04-10",
+   "al": "2020-12-31",
+   "sha256": "59a35a551054f9d8d24ad1b67103c7a27d5c74f45d09edc4b6f5988bd713ba05",
+   "file": 9
+  },
+  "SRMBTC": {
+   "righe": 143,
+   "dal": "2020-08-11",
+   "al": "2020-12-31",
+   "sha256": "571c2a0f3bd2140a26b12bfb15e53f1cb0efdee53baf7b58cd9b18f4102881ad",
+   "file": 5
+  },
+  "STEEMBTC": {
+   "righe": 1065,
+   "dal": "2018-02-01",
+   "al": "2020-12-31",
+   "sha256": "53b5aff04a8d78aa3b3c3bf101c04fbe886a268d2b1eac5f97f6a5a1f5dfe134",
+   "file": 35
+  },
+  "STMXBTC": {
+   "righe": 204,
+   "dal": "2020-06-11",
+   "al": "2020-12-31",
+   "sha256": "bde4072c91ebe80cf72ca859ccbffc5154c057316ffd794dc8d8e9f4373fe5d5",
+   "file": 7
+  },
+  "STORJBTC": {
+   "righe": 1155,
+   "dal": "2017-11-03",
+   "al": "2020-12-31",
+   "sha256": "66e156ffb4732657a5cb32e64360d382c1424340f5195c94c04a00373e7ce0fb",
+   "file": 38
+  },
+  "STORMBTC": {
+   "righe": 820,
+   "dal": "2018-03-12",
+   "al": "2020-06-08",
+   "sha256": "92bfa7d5491160f6a3ced03fec3255cfad619f079f7a632b4ed95f643c098b23",
+   "file": 28
+  },
+  "STPTBTC": {
+   "righe": 282,
+   "dal": "2020-03-25",
+   "al": "2020-12-31",
+   "sha256": "5689395fe624e8d9e346b7584b20894fadc1f2e3cdf4808537b19513d7afc17a",
+   "file": 10
+  },
+  "STRATBTC": {
+   "righe": 1156,
+   "dal": "2017-09-14",
+   "al": "2020-11-12",
+   "sha256": "a35b01318f2126fde367915fb13318fdc088f4af505b13d6f0af57ae408c473a",
+   "file": 39
+  },
+  "STRAXBTC": {
+   "righe": 44,
+   "dal": "2020-11-18",
+   "al": "2020-12-31",
+   "sha256": "0237d7b090b33be53c899781c41a43252a1f264d69a4bea8203b011ef2a74f03",
+   "file": 2
+  },
+  "STXBTC": {
+   "righe": 434,
+   "dal": "2019-10-25",
+   "al": "2020-12-31",
+   "sha256": "df71f1d571fbb124cdc020444644a4b8edc15c97beac750165874d3aa6270f06",
+   "file": 15
+  },
+  "SUBBTC": {
+   "righe": 501,
+   "dal": "2017-10-10",
+   "al": "2019-02-22",
+   "sha256": "e86870550b995f7389ca9ff01ca40722e60da635f9998bea22c205009ef4b59c",
+   "file": 17
+  },
+  "SUNBTC": {
+   "righe": 102,
+   "dal": "2020-09-21",
+   "al": "2020-12-31",
+   "sha256": "fb8794a56a8496256d2fabc846967e2211f1fb331b9b5af14ea99b0f99094272",
+   "file": 4
+  },
+  "SUSDBTC": {
+   "righe": 28,
+   "dal": "2020-12-04",
+   "al": "2020-12-31",
+   "sha256": "92dd6d14e94600fd610b468385a3220cb7cc64af651333b227dd60ef82e269e8",
+   "file": 1
+  },
+  "SUSHIBTC": {
+   "righe": 122,
+   "dal": "2020-09-01",
+   "al": "2020-12-31",
+   "sha256": "cd149d81b1a1f12875bb04c05cd04f8fff12f66b41be7191d6d275e537c3df45",
+   "file": 4
+  },
+  "SXPBTC": {
+   "righe": 178,
+   "dal": "2020-07-07",
+   "al": "2020-12-31",
+   "sha256": "ce54247810dfea3783d1bb3fad2b42eeb8937de655efec74c2d14b73a200d63a",
+   "file": 6
+  },
+  "SYSBTC": {
+   "righe": 1010,
+   "dal": "2018-03-28",
+   "al": "2020-12-31",
+   "sha256": "baf26ea23edeb1d2b8093a3222f51004c2a5f639a0c6710e600fc04e4624c80b",
+   "file": 34
+  },
+  "TCTBTC": {
+   "righe": 346,
+   "dal": "2020-01-21",
+   "al": "2020-12-31",
+   "sha256": "eb1f33898c24226eab65df4539f35778244088b47820bbf3f33a3493dc09156d",
+   "file": 12
+  },
+  "TFUELBTC": {
+   "righe": 588,
+   "dal": "2019-05-24",
+   "al": "2020-12-31",
+   "sha256": "6efca06aaaa750548d5c0b6d56d5e54b8f16ce9043074b54244eee4beaf8a70e",
+   "file": 20
+  },
+  "THETABTC": {
+   "righe": 948,
+   "dal": "2018-05-29",
+   "al": "2020-12-31",
+   "sha256": "aad84a59480c2c2689928ec44c4267ade7252acae195050c107b8bd060f1e93b",
+   "file": 32
+  },
+  "TNBBTC": {
+   "righe": 1113,
+   "dal": "2017-12-15",
+   "al": "2020-12-31",
+   "sha256": "ea332b33e19a06d6984dcd1c409e17cbe6ab7ab6d661e5d3063f3d0b2ab1ca1e",
+   "file": 37
+  },
+  "TNTBTC": {
+   "righe": 983,
+   "dal": "2017-11-22",
+   "al": "2020-07-31",
+   "sha256": "069255c27757aea2ad63997aa1b07d05afe0cf4f56e49492d36074997487c391",
+   "file": 33
+  },
+  "TOMOBTC": {
+   "righe": 496,
+   "dal": "2019-08-24",
+   "al": "2020-12-31",
+   "sha256": "1ad1501d880bf9b839d0809b49bdc47ccce06d317e6c73ff530a78803399ffc1",
+   "file": 17
+  },
+  "TRBBTC": {
+   "righe": 127,
+   "dal": "2020-08-27",
+   "al": "2020-12-31",
+   "sha256": "b0cf1985ced8ef8a3014299df7ab1fa5026a90ceec4a6a9acf168924dcf38726",
+   "file": 5
+  },
+  "TRIGBTC": {
+   "righe": 289,
+   "dal": "2017-12-29",
+   "al": "2018-10-19",
+   "sha256": "e5f71ecb019be87af69daa01449d071304322455214934148df1fe019107ea5f",
+   "file": 11
+  },
+  "TROYBTC": {
+   "righe": 393,
+   "dal": "2019-12-05",
+   "al": "2020-12-31",
+   "sha256": "a112f628bd26e5ed1af9234af3d7341121334429e2b2bd1dc09fcfa8c1e268b0",
+   "file": 13
+  },
+  "TRXBTC": {
+   "righe": 1158,
+   "dal": "2017-10-31",
+   "al": "2020-12-31",
+   "sha256": "176e75920eae1684a12161d13128810ae704ec578a0903a69bdc5b49508476fe",
+   "file": 39
+  },
+  "TUSDBTC": {
+   "righe": 297,
+   "dal": "2018-05-22",
+   "al": "2019-03-14",
+   "sha256": "aa06bfd36eb7a49d89d960f152cac3713a1c59c9cddf683969b281b67ef460c4",
+   "file": 11
+  },
+  "UMABTC": {
+   "righe": 114,
+   "dal": "2020-09-09",
+   "al": "2020-12-31",
+   "sha256": "2553bde42e788444a96c68b4212ae51eecdde056e9a9696bdfa9b6e7781f1253",
+   "file": 4
+  },
+  "UNFIBTC": {
+   "righe": 43,
+   "dal": "2020-11-19",
+   "al": "2020-12-31",
+   "sha256": "ec5361d7e2d194830ccb47fbdfbf1cf348988884f97adcf806ad57ff82011534",
+   "file": 2
+  },
+  "UNIBTC": {
+   "righe": 106,
+   "dal": "2020-09-17",
+   "al": "2020-12-31",
+   "sha256": "81003e8e4fc22aeac1bc7f9b9a25a1af85b2ce0f20f6a29b2bdd525a8c6972c1",
+   "file": 4
+  },
+  "UTKBTC": {
+   "righe": 91,
+   "dal": "2020-10-02",
+   "al": "2020-12-31",
+   "sha256": "7b66ca87d6b09b69a89905037cc560236f88bb720ec87fb5ed812471ea8563f6",
+   "file": 3
+  },
+  "VENBTC": {
+   "righe": 260,
+   "dal": "2017-11-07",
+   "al": "2018-10-19",
+   "sha256": "21d7709d0adf0c05b5f33de178c6bcfd49b8f6344e9a1b1f058bf0ee16886f5e",
+   "file": 10
+  },
+  "VETBTC": {
+   "righe": 891,
+   "dal": "2018-07-25",
+   "al": "2020-12-31",
+   "sha256": "15656356c380900919702a3ed616e78b231d081389542e3e04730167845813f8",
+   "file": 30
+  },
+  "VIABTC": {
+   "righe": 1061,
+   "dal": "2018-02-05",
+   "al": "2020-12-31",
+   "sha256": "c598158d4f5b427ca7c6005a4a9e65a21a49b97758613beea95375aeb495016f",
+   "file": 35
+  },
+  "VIBBTC": {
+   "righe": 1159,
+   "dal": "2017-10-30",
+   "al": "2020-12-31",
+   "sha256": "3b9d5f840e6db7975b8f7a68e52157bb1f1371944074f8a9adec5c34d58afe49",
+   "file": 39
+  },
+  "VIBEBTC": {
+   "righe": 1087,
+   "dal": "2018-01-10",
+   "al": "2020-12-31",
+   "sha256": "5bccbdc479cf6fb740ed10c134782595a383045b8074e120d9a858d9fca1ab55",
+   "file": 36
+  },
+  "VIDTBTC": {
+   "righe": 84,
+   "dal": "2020-10-09",
+   "al": "2020-12-31",
+   "sha256": "7c116684c18386c5dc2da317f8464d1e3e96c962e5cbbbd46b6d0956eb06de5f",
+   "file": 3
+  },
+  "VITEBTC": {
+   "righe": 385,
+   "dal": "2019-12-13",
+   "al": "2020-12-31",
+   "sha256": "1981a25056fce5832f91448bae12b62db6a5316a24c1f42c6a1020222548d0f9",
+   "file": 13
+  },
+  "WABIBTC": {
+   "righe": 1116,
+   "dal": "2017-12-12",
+   "al": "2020-12-31",
+   "sha256": "78801232538e99c2a3f449b38fe7bf1ec9f2dc913f80374ca6ce37bbecc2faae",
+   "file": 37
+  },
+  "WANBTC": {
+   "righe": 1015,
+   "dal": "2018-03-23",
+   "al": "2020-12-31",
+   "sha256": "32c542f065811858f0d035c826440da340a637a003eadf979a8ed11d68686971",
+   "file": 34
+  },
+  "WAVESBTC": {
+   "righe": 1113,
+   "dal": "2017-12-15",
+   "al": "2020-12-31",
+   "sha256": "92785b7a0d6a951ad082e116bdddc1df017fa03f6c4c474e022576b47f3e33ba",
+   "file": 37
+  },
+  "WBTCBTC": {
+   "righe": 123,
+   "dal": "2020-08-31",
+   "al": "2020-12-31",
+   "sha256": "f478e70ab9af8e47c0d8219efbe48d794fd827f432eea5cbfc4c25fe12aebc71",
+   "file": 5
+  },
+  "WINBTC": {
+   "righe": 61,
+   "dal": "2019-08-01",
+   "al": "2019-09-30",
+   "sha256": "7195bce3c4aa1e9df8cd99dc0bdcd21d94fbf8481b43842a65afca62507c2eb3",
+   "file": 2
+  },
+  "WINGBTC": {
+   "righe": 107,
+   "dal": "2020-09-16",
+   "al": "2020-12-31",
+   "sha256": "b1c7daf7c7dc3f8ff3f24107a683d670b1c31e4fc29e95c19fb9ec217ed31faa",
+   "file": 4
+  },
+  "WINGSBTC": {
+   "righe": 424,
+   "dal": "2017-12-26",
+   "al": "2019-02-22",
+   "sha256": "7d482055da81cf39b0c26c48daa29bf95c689c54e3ad362f5478b5059835ffae",
+   "file": 15
+  },
+  "WNXMBTC": {
+   "righe": 128,
+   "dal": "2020-08-26",
+   "al": "2020-12-31",
+   "sha256": "c8e1f19d8bf25224e656e9d0282db2f9af7e5ff43c2397291576a2bf7b4d5591",
+   "file": 5
+  },
+  "WPRBTC": {
+   "righe": 1009,
+   "dal": "2018-03-29",
+   "al": "2020-12-31",
+   "sha256": "468fb22ce9434091ef1f4a77fe8437fed7bd8dcf72a7b9eb21eabc65abc52dcb",
+   "file": 34
+  },
+  "WRXBTC": {
+   "righe": 331,
+   "dal": "2020-02-05",
+   "al": "2020-12-31",
+   "sha256": "9cbbbe2a9f81253d8afc7ffa93f080989f7d0b3bb06ce219076a0cb891184b22",
+   "file": 11
+  },
+  "WTCBTC": {
+   "righe": 1223,
+   "dal": "2017-08-27",
+   "al": "2020-12-31",
+   "sha256": "79a329b213b988ae560723a50592d9ad5c3cbe9c40449f06e27c3cc5887106b1",
+   "file": 41
+  },
+  "XEMBTC": {
+   "righe": 1018,
+   "dal": "2018-03-20",
+   "al": "2020-12-31",
+   "sha256": "aeff8a60b545fab2c7960b39f607f3cc4656be692adf4914d8955629f7849b32",
+   "file": 34
+  },
+  "XLMBTC": {
+   "righe": 1120,
+   "dal": "2017-12-08",
+   "al": "2020-12-31",
+   "sha256": "90d54d531035d9005f549d755528603126a3e2c499dcb3e9f762bcefb3f186e9",
+   "file": 37
+  },
+  "XMRBTC": {
+   "righe": 1148,
+   "dal": "2017-11-10",
+   "al": "2020-12-31",
+   "sha256": "745a1e45746c9367dc92d2b065975d682b472b16a26b928efd199f4dbb38c287",
+   "file": 38
+  },
+  "XRPBTC": {
+   "righe": 1156,
+   "dal": "2017-11-02",
+   "al": "2020-12-31",
+   "sha256": "76d193c40119098bc1a2b676d64525a0565e0170d790f3daee1cb0e86f24f13c",
+   "file": 38
+  },
+  "XTZBTC": {
+   "righe": 465,
+   "dal": "2019-09-24",
+   "al": "2020-12-31",
+   "sha256": "982b8a3b960a700dbe210132e0a11ae42a1674be5fbd4958b7d6e6f6b50bafdd",
+   "file": 16
+  },
+  "XVGBTC": {
+   "righe": 1187,
+   "dal": "2017-10-02",
+   "al": "2020-12-31",
+   "sha256": "4d3e2c5747b8c2518ea99a1b226613176a549426987f86f8773616b25cbeb482",
+   "file": 39
+  },
+  "XVSBTC": {
+   "righe": 87,
+   "dal": "2020-10-06",
+   "al": "2020-12-31",
+   "sha256": "1d4111a038c488562e2b18f0ce194a860011c4478171aa9c253ddd9e7610de0f",
+   "file": 3
+  },
+  "XZCBTC": {
+   "righe": 1136,
+   "dal": "2017-11-22",
+   "al": "2020-12-31",
+   "sha256": "3d24193459c481ac2ace2ed20f1c5488bc117b0b5af5c440e1a41b8245c124a3",
+   "file": 38
+  },
+  "YFIBTC": {
+   "righe": 144,
+   "dal": "2020-08-10",
+   "al": "2020-12-31",
+   "sha256": "cbd2cc709d6c4bb016e6d3c58d802550fa0170bbba1ef39ba07d214ca3d9b810",
+   "file": 5
+  },
+  "YFIIBTC": {
+   "righe": 122,
+   "dal": "2020-09-01",
+   "al": "2020-12-31",
+   "sha256": "5344fb789aa92d0639bb21d32db77cf974a5035e8ea6d62b00b6002074cc55fe",
+   "file": 4
+  },
+  "YOYOBTC": {
+   "righe": 1160,
+   "dal": "2017-09-03",
+   "al": "2020-12-31",
+   "sha256": "207260160952639ca83a817c2dd963a5f7ba103b55345e8788782a6137bb4b5e",
+   "file": 39
+  },
+  "ZECBTC": {
+   "righe": 1144,
+   "dal": "2017-11-14",
+   "al": "2020-12-31",
+   "sha256": "36e5d3629488739e9a236b831aed33768b2af48d8bebbbe220438aea4331e0ec",
+   "file": 38
+  },
+  "ZENBTC": {
+   "righe": 954,
+   "dal": "2018-05-23",
+   "al": "2020-12-31",
+   "sha256": "b11bf3aaa5be3517a9d84277c1832ae9e6745176321ff1b1939155a4335d0c97",
+   "file": 32
+  },
+  "ZILBTC": {
+   "righe": 1033,
+   "dal": "2018-03-05",
+   "al": "2020-12-31",
+   "sha256": "6b9856b38923cf576786a6f8bed3c32e288edb5d5789fbb923d9f7d0d358ed16",
+   "file": 34
+  },
+  "ZRXBTC": {
+   "righe": 1206,
+   "dal": "2017-09-13",
+   "al": "2020-12-31",
+   "sha256": "e5b6e1b07737617d655e64251b3766025b60fd0e2923c0198f3ac999f7280c71",
+   "file": 40
+  },
+  "BTCUSDT": {
+   "righe": 1233,
+   "dal": "2017-08-17",
+   "al": "2020-12-31",
+   "sha256": "76a19de6f1d3a91974c6d3e9a704d70cfb37e96c9bd627ace821c9e22fbdfa3b",
+   "file": 41
+  }
+ }
+}
