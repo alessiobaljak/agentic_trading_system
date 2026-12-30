@@ -339,3 +339,4 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 * 30/12: lo scout ha scritto la 219 (contrasto fra i conti di ieri e quelli di oggi), in calcolo. Prossimo numero: 220.
 * 30/12, prova 219 (contrasto fra i conti di ieri e quelli di oggi): **non passa**, +1,8% in tutto dal maggio 2017 al 2024 contro +176,7% dello SPY, discesa −41,0%, tre anni in perdita. Capito: l'effetto esiste appena prima delle spese (4,1 punti base al giorno) e sparisce dopo (0,7). Limite dei dati: il legame fra prezzi e società perde chi ha cambiato simbolo (SIVB sta come SIVBQ), nel backlog. Prossimo numero: 220.
 * 30/12, giro delle 11:43: paper senza giorni nuovi (la borsa apre alle 15:30); secondo giro dello scout, l'ultimo di oggi, dalla 220.
+* 30/12: lo scout ha scritto la 220 (rimbalzo dopo l'emissione di un'obbligazione convertibile), in calcolo. Prossimo numero: 221. Oggi non si chiama più lo scout.
