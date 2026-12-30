@@ -1,0 +1,17 @@
+quota di societa' non finanziarie con un modulo nell'anno che hanno una serie di prezzi (colonne: autonomia sotto 12 mesi no / si')
+breve  False  True 
+anno               
+2014   0.600  0.287
+2015   0.679  0.320
+2016   0.735  0.400
+2017   0.748  0.451
+2018   0.777  0.480
+2019   0.793  0.499
+2020   0.817  0.526
+2021   0.831  0.479
+2022   0.825  0.607
+2023   0.806  0.701
+2024   0.819  0.708
+serie chieste o in casa 8452, con barre 6275; giorni 2264 dal 2016-01-04 al 2024-12-31
+azioni dal frontespizio 0.908
+righe universo 165630, valore oltre 4000 miliardi 82, frazionamenti riportati 378

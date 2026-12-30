@@ -12659,7 +12659,7 @@
    "numero": 257,
    "nome": "Vendere allo scoperto le società che stanno finendo i soldi in cassa",
    "esito": "in corso",
-   "perche": "in calcolo",
+   "perche": "in coda (ferma: resta da leggere un bilancio su 20 prima di calcolare)",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

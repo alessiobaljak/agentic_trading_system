@@ -58,3 +58,14 @@ Per ogni punto è presa la lettura più ovvia. Il file di regole non è toccato.
 ## Aggiunta del 30 dicembre 2026, 22:05 UTC (sempre prima di ogni rendimento)
 25. Il punto 8 era sbagliato: le 22 società senza `sic` nell'universo sono tutte società di credito quotate (fondi chiusi, per esempio Ares Capital), che le regole escludono. Ora chi non ha `sic` è escluso (`dati.py`, universo e conteggio rifatti).
 26. Il controllo a mano è fallito (`CONTROLLO_MANO.md`): la prova si ferma qui. Cambiare l'elenco delle voci degli investimenti cambierebbe le regole scritte: non è una lettura che spetta a chi esegue.
+
+## Seconda ripresa, 30 dicembre 2026, 22:07 UTC (dopo la correzione del dato nelle regole, sempre prima di ogni rendimento)
+27. `REGOLE.md`, sezione «Correzione del dato», risulta salvata in git (`git status` non la segnala). Sostituisce i punti 4 e 26.
+28. «La voce c'è» = c'è un valore (anche zero) nello stesso bilancio, alla data di chiusura, in dollari. Si prende il più alto delle sei a breve; senza nessuna, il più alto delle due senza divisione.
+29. Numero di azioni: da `azioni_frontespizio.parquet`, ultima data fra quelle depositate entro il giorno di borsa prima di T (senza data di deposito: data di almeno 75 giorni prima di T), non più vecchia di 250 giorni; dove manca, dalle voci di `dati/conti/` dello stesso bilancio, nell'ordine del punto 6.
+30. Controllo dei 20 casi: presi dal paniere V1 nuovo, un bilancio una volta, esclusi i 10 bilanci già visti. «Sbagliato» = autonomia vera da 12 mesi in su con i soldi scritti nel bilancio (cassa e titoli negoziabili) e il flusso vero.
+31. Società col segnale senza prezzi: a ogni fine mese, fra i bilanci validi (non finanziari, con `sic`, autonomia sotto 12 mesi), quelle senza nessuna serie legata con un prezzo quel giorno. Senza prezzo non si sa se avrebbero passato i filtri di prezzo e valore.
+
+## Blocco, 30 dicembre 2026 (nessun rendimento calcolato)
+32. Un comando che ritoccava e lanciava lo script per leggere il bilancio di Flex (caso 9) è stato fermato dal controllo delle aree (messaggio: «[aree] bloccato: «or» e' dell'area «crypto»»). Secondo l'incarico il passo non è stato rifatto per altra strada: il caso 9 resta non letto e nessun rendimento è stato calcolato.
+33. `conto.py` è scritto e provato solo su prezzi inventati. Si ferma da solo se manca `CONTROLLO_SUPERATO.txt`.
