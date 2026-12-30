@@ -1,0 +1,202 @@
+{
+ "2021": {
+  "settimane": 52,
+  "vend": {
+   "F5_mediana": 22.0,
+   "F5T_mediana": 13.0,
+   "F5T_min": 5,
+   "restano_mediana": 8.0,
+   "nuovo_mediana": 12.5,
+   "aggiunte_mediana": 2.0,
+   "settimane_con_aggiunte": 32,
+   "monete_settimana_aggiunte": 170,
+   "settimane_rimpiazzo_pieno": 21,
+   "settimane_regola_dei_5": 20,
+   "settimane_regola_5_recuperate": 4,
+   "settimane_sotto_5_anche_col_rimpiazzo": 16,
+   "F5T_peso_massimo_per_moneta_%capitale_mediana": 16.8
+  },
+  "comp": {
+   "F5_mediana": 20.5,
+   "F5T_mediana": 17.0,
+   "F5T_min": 5,
+   "restano_mediana": 9.0,
+   "nuovo_mediana": 11.5,
+   "aggiunte_mediana": 2.0,
+   "settimane_con_aggiunte": 36,
+   "monete_settimana_aggiunte": 146,
+   "settimane_rimpiazzo_pieno": 31,
+   "settimane_regola_dei_5": 14,
+   "settimane_regola_5_recuperate": 3,
+   "settimane_sotto_5_anche_col_rimpiazzo": 11,
+   "F5T_peso_massimo_per_moneta_%capitale_mediana": 13.7
+  },
+  "lato_venduto_contro": {
+   "settimane_con_almeno_una": 46,
+   "monete_settimana": 513,
+   "quota_media_del_lato": 0.55,
+   "quota_media_nelle_settimane_regola_5": 0.91,
+   "settimane_con_btc_o_eth_in_un_lato": 37
+  }
+ },
+ "2022": {
+  "settimane": 52,
+  "vend": {
+   "F5_mediana": 27.0,
+   "F5T_mediana": 25.0,
+   "F5T_min": 6,
+   "restano_mediana": 24.0,
+   "nuovo_mediana": 26.0,
+   "aggiunte_mediana": 1.0,
+   "settimane_con_aggiunte": 34,
+   "monete_settimana_aggiunte": 143,
+   "settimane_rimpiazzo_pieno": 38,
+   "settimane_regola_dei_5": 11,
+   "settimane_regola_5_recuperate": 2,
+   "settimane_sotto_5_anche_col_rimpiazzo": 9,
+   "F5T_peso_massimo_per_moneta_%capitale_mediana": 8.8
+  },
+  "comp": {
+   "F5_mediana": 28.0,
+   "F5T_mediana": 24.5,
+   "F5T_min": 5,
+   "restano_mediana": 7.0,
+   "nuovo_mediana": 9.5,
+   "aggiunte_mediana": 2.0,
+   "settimane_con_aggiunte": 41,
+   "monete_settimana_aggiunte": 197,
+   "settimane_rimpiazzo_pieno": 16,
+   "settimane_regola_dei_5": 23,
+   "settimane_regola_5_recuperate": 8,
+   "settimane_sotto_5_anche_col_rimpiazzo": 15,
+   "F5T_peso_massimo_per_moneta_%capitale_mediana": 12.4
+  },
+  "lato_venduto_contro": {
+   "settimane_con_almeno_una": 40,
+   "monete_settimana": 461,
+   "quota_media_del_lato": 0.32,
+   "quota_media_nelle_settimane_regola_5": 0.94,
+   "settimane_con_btc_o_eth_in_un_lato": 24
+  }
+ },
+ "2023": {
+  "settimane": 52,
+  "vend": {
+   "F5_mediana": 26.0,
+   "F5T_mediana": 22.0,
+   "F5T_min": 5,
+   "restano_mediana": 14.5,
+   "nuovo_mediana": 20.0,
+   "aggiunte_mediana": 3.0,
+   "settimane_con_aggiunte": 37,
+   "monete_settimana_aggiunte": 192,
+   "settimane_rimpiazzo_pieno": 24,
+   "settimane_regola_dei_5": 14,
+   "settimane_regola_5_recuperate": 1,
+   "settimane_sotto_5_anche_col_rimpiazzo": 13,
+   "F5T_peso_massimo_per_moneta_%capitale_mediana": 11.4
+  },
+  "comp": {
+   "F5_mediana": 26.0,
+   "F5T_mediana": 20.5,
+   "F5T_min": 5,
+   "restano_mediana": 14.0,
+   "nuovo_mediana": 23.0,
+   "aggiunte_mediana": 3.0,
+   "settimane_con_aggiunte": 42,
+   "monete_settimana_aggiunte": 211,
+   "settimane_rimpiazzo_pieno": 26,
+   "settimane_regola_dei_5": 7,
+   "settimane_regola_5_recuperate": 2,
+   "settimane_sotto_5_anche_col_rimpiazzo": 5,
+   "F5T_peso_massimo_per_moneta_%capitale_mediana": 17.3
+  },
+  "lato_venduto_contro": {
+   "settimane_con_almeno_una": 45,
+   "monete_settimana": 682,
+   "quota_media_del_lato": 0.5,
+   "quota_media_nelle_settimane_regola_5": 0.97,
+   "settimane_con_btc_o_eth_in_un_lato": 23
+  }
+ },
+ "2024": {
+  "settimane": 52,
+  "vend": {
+   "F5_mediana": 26.0,
+   "F5T_mediana": 19.0,
+   "F5T_min": 5,
+   "restano_mediana": 12.5,
+   "nuovo_mediana": 21.5,
+   "aggiunte_mediana": 3.0,
+   "settimane_con_aggiunte": 39,
+   "monete_settimana_aggiunte": 224,
+   "settimane_rimpiazzo_pieno": 26,
+   "settimane_regola_dei_5": 14,
+   "settimane_regola_5_recuperate": 1,
+   "settimane_sotto_5_anche_col_rimpiazzo": 13,
+   "F5T_peso_massimo_per_moneta_%capitale_mediana": 13.1
+  },
+  "comp": {
+   "F5_mediana": 26.0,
+   "F5T_mediana": 21.5,
+   "F5T_min": 5,
+   "restano_mediana": 9.0,
+   "nuovo_mediana": 15.0,
+   "aggiunte_mediana": 2.0,
+   "settimane_con_aggiunte": 44,
+   "monete_settimana_aggiunte": 179,
+   "settimane_rimpiazzo_pieno": 21,
+   "settimane_regola_dei_5": 12,
+   "settimane_regola_5_recuperate": 3,
+   "settimane_sotto_5_anche_col_rimpiazzo": 9,
+   "F5T_peso_massimo_per_moneta_%capitale_mediana": 19.5
+  },
+  "lato_venduto_contro": {
+   "settimane_con_almeno_una": 51,
+   "monete_settimana": 643,
+   "quota_media_del_lato": 0.46,
+   "quota_media_nelle_settimane_regola_5": 0.81,
+   "settimane_con_btc_o_eth_in_un_lato": 29
+  }
+ },
+ "tutti": {
+  "settimane": 208,
+  "vend": {
+   "F5_mediana": 26.0,
+   "F5T_mediana": 21.0,
+   "F5T_min": 5,
+   "restano_mediana": 13.0,
+   "nuovo_mediana": 22.0,
+   "aggiunte_mediana": 2.0,
+   "settimane_con_aggiunte": 142,
+   "monete_settimana_aggiunte": 729,
+   "settimane_rimpiazzo_pieno": 109,
+   "settimane_regola_dei_5": 59,
+   "settimane_regola_5_recuperate": 8,
+   "settimane_sotto_5_anche_col_rimpiazzo": 51,
+   "F5T_peso_massimo_per_moneta_%capitale_mediana": 11.9
+  },
+  "comp": {
+   "F5_mediana": 26.0,
+   "F5T_mediana": 21.0,
+   "F5T_min": 5,
+   "restano_mediana": 10.0,
+   "nuovo_mediana": 16.0,
+   "aggiunte_mediana": 2.0,
+   "settimane_con_aggiunte": 163,
+   "monete_settimana_aggiunte": 733,
+   "settimane_rimpiazzo_pieno": 94,
+   "settimane_regola_dei_5": 56,
+   "settimane_regola_5_recuperate": 16,
+   "settimane_sotto_5_anche_col_rimpiazzo": 40,
+   "F5T_peso_massimo_per_moneta_%capitale_mediana": 16.0
+  },
+  "lato_venduto_contro": {
+   "settimane_con_almeno_una": 182,
+   "monete_settimana": 2299,
+   "quota_media_del_lato": 0.46,
+   "quota_media_nelle_settimane_regola_5": 0.91,
+   "settimane_con_btc_o_eth_in_un_lato": 113
+  }
+ }
+}

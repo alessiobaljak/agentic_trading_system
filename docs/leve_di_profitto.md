@@ -430,3 +430,4 @@ Stime dello scout (USDT l'anno su 1.000), tutte basse: l'intervallo del funding 
 **30 dicembre, giro delle 20:17** (stime dello scout, punti l'anno × probabilità): 385 il giorno nero (10-25 × 12%, prova 336), 386 le monete adolescenti (10-25 × 10%, prova 337), 387 le monete che salgono a salti (5-20 × 4%, in coda).
 **30 dicembre, esito della 337 (le monete adolescenti contro le veterane): no.** −17%, −11%, −47% in quattro anni; il 2021 mangia tutto.
 **30 dicembre, esito della 336 (il giorno nero): no.** Da −17% a +37% in quattro anni, con 2022 e 2024 in perdita; il guadagno è nel 2021.
+**30 dicembre, 21:00, il miglioratore al lavoro**: 388 F5 con la tendenza senza vendere le monete che salgono (prova 338): in 59 lunedì su 208 il filtro sul lato venduto si spegne e il 91% di quel lato va su monete in salita. Guadagno non stimato; tocca le settimane brutte della candidata al conto vero.
