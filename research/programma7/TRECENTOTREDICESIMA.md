@@ -64,3 +64,18 @@ Passa con netto positivo, Sharpe almeno la metà dello sviluppo, discesa non olt
 
 ## Cosa si consegna
 `trecentotredicesima.py`, `RISULTATI_TRECENTOTREDICESIMA.md` (per variante e anno: netto, lordo, spese, funding, t, probabilità, entrate, uscite per tipo, perdite peggiori, controlli), due varianti in `research/trials/`. Al massimo 2 processi.
+
+## Chiuso prima del calcolo (30 dicembre 2026, dopo `verifica_trecentotredicesima.md`; solo conteggi visti, nessun rendimento)
+Cancello: A 153 / 33 / 148 / 160 entrate (2021-2024), giudicabile; **B 80 / 29 / 58 / 81: non giudicabile** per il 2022 (29 contro 30), si calcola e si riporta senza verdetto. Nessuna soglia si ritocca.
+1. **Rilanci**: fuori solo quelli avvenuti fino al 31 dicembre 2024 (uno successivo sarebbe un fatto futuro).
+2. **`TUSDT`** (Threshold, non è una stablecoin) manca dal pannello ufficiale: fuori, dichiarata.
+3. **`non_monete`**: fuori dal giorno in cui il simbolo è diventato un'azione, prima resta.
+4. **Contratto rimesso** (ICP 2022): l'età non riparte. **Gettoni rinominati** (POL, RENDER, LUNA2): contratti nuovi, età da zero; il loro netto si riporta a parte.
+5. **Dati**: prima il caricatore ufficiale, poi lo scarico della prova riempie i vuoti; ora o giorno a volume zero = senza dati.
+6. **Età**: ore intere dalla prima candela, eleggibile da 72 a 719; riferimenti dal dicembre 2020; controllo 1 oltre 4.320 ore.
+7. **Ordine dentro l'ora**: uscite all'apertura, poi ordini, poi riempimenti e uscite dentro l'ora; un posto liberato vale dall'ora dopo. I posti si danno per volume del giorno prima, a parità per nome, senza guardare la candela in corso.
+8. **Ora d'entrata che apre già sotto lo stop**: uscita al peggiore fra stop e apertura.
+9. **Conto**: valore al mercato alla chiusura dell'ora 23, spese e funding quando si pagano, quantità fissa dal riempimento.
+10. **Funding**: dal primo regolamento dopo l'ora d'entrata fino all'uscita (uscita all'apertura: compreso quello di quell'istante; uscita dentro l'ora: fino a quello d'inizio ora); dove manca, zero e contato.
+11. **Controlli**: netto diviso il valore d'entrata, quattro anni insieme e per anno; «fa meglio» = strettamente più alto sui quattro anni; senza i 5 giorni migliori = quei giorni a zero; Bitcoin = minimo dell'ora diviso apertura meno 1, sotto −3%.
+12. **Discesa ai minimi**: valore ai minimi dell'ora contro il massimo precedente delle chiusure orarie. Tutto si chiude alla chiusura dell'ora 23 del 31 dicembre 2024; 1-3 gennaio 2021 e 30-31 dicembre 2024 fuori dalle settimane, a parte.
