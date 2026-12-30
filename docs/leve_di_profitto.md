@@ -406,3 +406,4 @@ Stime dello scout (USDT l'anno su 1.000), tutte basse: l'intervallo del funding 
 **30 dicembre, esito della 316: no da sola.** Seguire i soldi un giorno alla volta perde ogni anno; a sette giorni fa +175% in quattro anni ma perde il 10% nel 2024. La versione a sette giorni si prova accanto a F5 e G1 (prova 318).
 **30 dicembre, esito della 318: no.** Accanto a F5 e a G1 la tendenza a sette giorni aiuta meno di un 20% di Bitcoin.
 **30 dicembre, esito della 317: no.** Comprare le monete con i giorni vistosi in giù e vendere quelle con i giorni vistosi in su: da −29% a +4% in quattro anni, guadagna solo nel 2022.
+**30 dicembre, esito della 319: no.** Comprare quando una moneta supera il suo massimo di sempre: da −7% a +69% in quattro anni, quasi tutto nel 2021; accanto a F5 e G1 non aiuta.
