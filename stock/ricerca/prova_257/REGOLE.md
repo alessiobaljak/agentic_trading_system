@@ -70,3 +70,15 @@ Stesso codice: rende più dello SPY degli stessi giorni con discesa non superior
 ## Cosa la farebbe fallire
 Ricoperture forzate del 2020-2021; titoli che nella realtà non si prestano (il conto a 3% li dà per facili: se la versione passa solo così e perde al 25%, va scritto in cima); l'emissione già
 scontata nel prezzo quando il bilancio esce; SPY + IWM che resta indietro rispetto allo SPY più di quanto rende il paniere.
+
+## Correzione del dato, prima di ogni rendimento (30 dicembre 2026, sera)
+Il primo passo (controllo a mano di 10 casi) ha trovato che le tre voci degli investimenti a breve scritte sopra perdono quelle usate dal 2018: società piene di soldi sembravano senza cassa. **Nessun rendimento era stato
+calcolato né visto.** Cambia solo la definizione della cassa; segnale, universo, versioni, quote, spese e lettura restano uguali.
+* **Investimenti a breve** = il valore **più alto** fra queste voci dello stesso bilancio (più alto e non somma, perché spesso una contiene l'altra): `ShortTermInvestments`, `MarketableSecuritiesCurrent`,
+  `AvailableForSaleSecuritiesCurrent`, `AvailableForSaleSecuritiesDebtSecuritiesCurrent`, `DebtSecuritiesCurrent`, `DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent`.
+* Se nessuna c'è, vale il più alto fra le voci senza divisione fra breve e lungo, `MarketableSecurities` e `AvailableForSaleSecuritiesDebtSecurities`: sono titoli che si vendono in borsa in pochi giorni, quindi contano
+  come soldi disponibili. Se manca anche questa: zero.
+* Le società senza codice di settore (risultate tutte fondi chiusi di credito) sono escluse.
+* **Nuovo controllo a mano, prima di ogni rendimento**: 20 casi nuovi presi a caso (seme 2570) contro il bilancio originale. Un caso è sbagliato se la società in realtà ha 12 mesi o più di autonomia. Con più di 2 sbagliati su
+  20 la prova si ferma e resta «non misurabile»; non si aggiungono altre voci.
+* Il conteggio minimo resta quello scritto (mediana di almeno 10 società al mese). Si riporta quante società col segnale non hanno una serie di prezzi, anno per anno.
