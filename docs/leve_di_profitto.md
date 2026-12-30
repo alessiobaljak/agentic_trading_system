@@ -405,3 +405,4 @@ Stime dello scout (USDT l'anno su 1.000), tutte basse: l'intervallo del funding 
 **30 dicembre, 07:30, idee nuove** (stime dello scout, punti l'anno se riesce × probabilità): 351 tendenza di un giorno pesata per il volume (30 × 6%, prova 316), 352 salienza (20 × 7%, prova 317), 353 compratori turchi (15 × 7%), 354 venditori di opzioni (15 × 5%), 355 monete sorelle (10 × 7%), 356 massimo di sempre (30 × 2%, solo come compagna).
 **30 dicembre, esito della 316: no da sola.** Seguire i soldi un giorno alla volta perde ogni anno; a sette giorni fa +175% in quattro anni ma perde il 10% nel 2024. La versione a sette giorni si prova accanto a F5 e G1 (prova 318).
 **30 dicembre, esito della 318: no.** Accanto a F5 e a G1 la tendenza a sette giorni aiuta meno di un 20% di Bitcoin.
+**30 dicembre, esito della 317: no.** Comprare le monete con i giorni vistosi in giù e vendere quelle con i giorni vistosi in su: da −29% a +4% in quattro anni, guadagna solo nel 2022.

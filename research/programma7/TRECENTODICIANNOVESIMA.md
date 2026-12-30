@@ -106,7 +106,7 @@ Risultati di altre prove, registro (tranne i nomi), diario, leve, misure in avan
 ## Chiuso prima del calcolo
 Verifica di strategy-researcher del 30 dicembre 2026, senza rendimenti; scelte adottate dalla sessione principale prima del calcolo. Dove precisano il testo sopra, valgono queste.
 
-1. **Scarico delle candele a pronti**: autorizzato dalla sessione principale (dati pubblici, `research/data/p319`, fine fissata al 31 dicembre 2024 23:59:59, al massimo 4 connessioni). Coppia inesistente: solo perpetuo. Impronta dei file nei risultati.
+1. **Scarico delle candele a pronti**: lo fa la sessione principale con `trecentodiciannovesima_scarico.py` (il ricercatore non scarica dati); dati pubblici in `research/data/p319`, fine fissata al 31 dicembre 2024 23:59:59. Coppia inesistente: solo perpetuo. Impronta dei file nei risultati.
 2. **Sigle a pronti**: prima la stessa sigla (fattore 1), poi senza prefisso per 1000 o 1000000 (`1M` = 1000000). Nessun altro cambio di nome.
 3. **Moneta o scala diversa**: i pronti valgono solo se nei primi 7 giorni in comune il rapporto mediano delle chiusure sta fra 0,9 e 1,1 (senza giorni in comune: scartati); storia tagliata prima di un buco con un salto oltre 3 volte. **Il cancello si fa senza questo filtro** (lettura letterale, per riprodurre i conteggi); **il calcolo
    si fa con il filtro**; si riportano i due conteggi.

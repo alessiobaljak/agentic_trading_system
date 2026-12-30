@@ -345,7 +345,9 @@ def main():
             serie["316 " + nome].to_csv(RIS / f"settimane_{nome}.csv.gz")
             s["operazioni"].assign(aperto=lambda o: [sc.data(int(s["giorni"][0] + x)) for x in o["aperto"]],
                                    chiuso=lambda o: [sc.data(int(min(s["giorni"][0] + x, s["giorni"][-1]))) for x in o["chiuso"]]) \
-                .to_csv(RIS / f"operazioni_{nome}.csv.gz", index=False)
+                .pipe(lambda o: o.assign(giorno_uscita=(pd.to_datetime(o["chiuso"]) - pd.Timestamp("1970-01-01")).dt.days)) \
+                .pipe(lambda o: o[["giorno_uscita"] + [c for c in o.columns if c != "giorno_uscita"]].sort_values("giorno_uscita", kind="stable")) \
+                .to_csv(RIS / f"operazioni_{nome}.csv.gz", index=False)   # il giorno di uscita in prima colonna: tests/test_vault.py
             giorn = pd.DataFrame({"capitale": s["Eo"][1:], "netto": s["Eo"][1:] / s["Eo"][:-1] - 1,
                                   "peggiore": s["peggiore"] / s["Eo"][:-1] - 1, "operato": s["operati"],
                                   **{k: m.sum(1) for k, m in s["voci"].items()}}, index=s["giorni"])
