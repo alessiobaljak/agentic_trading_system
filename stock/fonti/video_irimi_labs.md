@@ -17,3 +17,6 @@ pagina pubblica mostra senza un account; degli altri si conosce solo il titolo d
 F coppie di azioni («Pairs Trading»); G azioni che salgono («Momentum Trading»); H ritorno alla media («Mean Reversion»); I incrocio di medie mobili («Moving Average Crossover»); L la notte («Overnight Returns»); M poche vittorie ma grandi
 («How a Low Win Rate Can Still Make Money»). Non sono strategie: «Look-Ahead Bias», «iPhone vs. Apple Stock», «What Holding a Winner Really Takes», le domande da colloquio.
 Manca l'episodio 2 di «Algorithmic Trading from Scratch»: non trovato.
+
+## Cosa se ne è fatto (30 dicembre 2026)
+Prove nuove: A → 237, B → 238, C → 239, D → 240, E → 241, I → 242. Già provate prima: F → 33 e 99, G → 92 e 111, H → 35 e 4, L → 1 e 13, M → 134.
