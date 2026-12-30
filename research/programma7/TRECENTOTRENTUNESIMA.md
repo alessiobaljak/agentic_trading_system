@@ -45,4 +45,15 @@ Una versione e una base sole: se più di una passa, quella con il guadagno di Sh
 `trecentotrentunesima.py`, `RISULTATI_TRECENTOTRENTUNESIMA.md`, `risultati_trecentotrentunesima/` (settimane e giorni delle versioni, carico), nove righe (tre versioni per tre basi) in `research/trials/trecentotrentunesima.csv`.
 
 ## Chiuso prima del calcolo
-(da compilare dopo la verifica di strategy-researcher)
+Verifica di strategy-researcher del 30 dicembre 2026, senza nessun conto insieme calcolato; scelte adottate dalla sessione principale prima del calcolo. Dove precisano il testo sopra, valgono queste.
+
+1. **Compagne per giorno** (apertura di t → apertura dopo): la 330 rifacendo il suo conto senza la somma settimanale, in un file nuovo; la 329 dalle operazioni salvate (spese d'entrata il giorno d'entrata, d'uscita la domenica). Parità: somma dei netti giornalieri / 1.000 per settimana. La base (dalle 23 alle 23) è allineata.
+2. **Formula**: `r(t) = (1 − Σ q·u) × base + Σ q × 1,5 × c − passaggi`. La leva 1,5 va su guadagno, spese e funding; `c` contiene già il carico. `u` = valore d'entrata aperto / 1.000, senza rinormalizzare la C della marea; media di `c` e `u` sulle tre varianti. Settimana = prodotto dei giorni da lunedì.
+3. **Passaggi**: variazione della quota di base × 3 × 0,07%, al giorno t; l'ultimo rientro si paga il 29 dicembre 2024. Lo stop resta quello della base da sola: limite dichiarato.
+4. **Criterio (e)**: si rimescolano settimane intere di `c`, `u` e costo dei passaggi; nella C lo stesso rimescolamento per le due compagne; seme 331, 200 giri, maggiore stretto. Criteri (a)-(d) come nella funzione `compagna` della 305.
+5. **Criterio (f)**: stesso conto con la base fissa all'80% (C: 60%) e la compagna a 1,5, ferma quando è ferma. **Criterio (g)**: rendimento composto annuo sui quattro anni, maggiore o uguale.
+6. **Parità di discesa**: rendimenti settimanali per un fattore, anche sopra 1, fino alla stessa discesa. Gruppi sulle settimane di F5; differenza dalla base in esame. Senza il 2021: lunedì dal 2022.
+7. **Ritardo**: entrata e uscita un giorno dopo, per tutte e due le compagne (l'uscita della marea al martedì, mai oltre il 30 dicembre 2024).
+8. **1.000 USDT**: con un quinto del conto un ordine vale 5 USDT per variante (1 per la marea che compra tutto, sotto il minimo di 5; Ethereum chiede 20): si riporta quanta parte non si potrebbe comprare. Per il Bitcoin: ordine netto della media, le vendite sotto 100 non si fanno, i riacquisti sì.
+9. **Tetto**: il 300% può essere superato di poco per il movimento dei prezzi e per il Bitcoin arrotondato della 330: si riporta il massimo.
+10. **Attività** (cancello, giorni attivi 2021 / 2022 / 2023 / 2024): sorelle 348 / 284 / 285 / 312; marea 76 / 38 / 37 / 53.
