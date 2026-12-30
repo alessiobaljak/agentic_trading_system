@@ -112,4 +112,17 @@ Risultati di altre prove, registro (tranne i nomi), diario, leve, misure in avan
 Dalla sessione principale con `trecentoventesima_scarico.py` (elenco e impronte in `trecentoventesima_scarico.json`, voce `320`): un file per coppia, `research/data/p320/<COPPIA>.csv`, colonne `open_time` (millisecondi), `open`, `high`, `low`, `close`, `volume`, `quote_volume`. Il ricercatore non scarica niente.
 
 ## Chiuso prima del calcolo
-(da compilare dopo la verifica di strategy-researcher)
+Verifica di strategy-researcher del 30 dicembre 2026, senza rendimenti; scelte adottate dalla sessione principale prima del calcolo. Dove precisano il testo sopra, valgono queste. Le 471 impronte dei dati tornano.
+
+1. **Variante C, lato comprato**: nel 2024 in 33 lunedì su 52 le comprate sono più di 100, cioè meno di 5 USDT l'una. In C il minimo di Binance **non** si applica al lato comprato (gli ordini sotto il minimo si contano): altrimenti C diventerebbe solo venduta e misurerebbe un'altra cosa. Se C passasse, non va avanti finché questo non è risolto.
+2. **Lati uguali**: con 20-24 monete ammesse A e B hanno il 40% per lato (4 monete al 10%); in C il lato comprato vale quanto il venduto.
+3. **Abbinamento**: stessa sigla, anche con 1000 davanti o nella colonna `_prima_del_`; LUNA a pronti → `LUNAUSDT` fino al 30 maggio 2022, poi `LUNA2USDT`; LUNC → `1000LUNCUSDT`; NEIRO → `NEIROUSDT`; BTTC → `1000BTTCUSDT`. USTC ammessa (non è più stabile).
+4. **Candela valida** = volume sopra zero. Il segnale usa solo giorni fino a `d-1`; la candela di `d` serve solo a sapere se si può scambiare. Mediana del rapporto sui soli giorni validi (almeno 28). Parità in ordine alfabetico.
+5. **28 giorni su 30** alla lettera: il buco di febbraio 2022 porta le monete da 39 a 26 per cinque lunedì; si riporta. Se una variante passa l'esame, o lo manca con il t robusto fra 2,5 e 3 o con il solo 2022 negativo, si rifà con i giorni riempiti prima di qualunque verdetto o revisione (backlog P72).
+6. **B**: un solo conto, peso voluto = somma delle ultime tre fette, ricalcolato ogni giorno sul capitale; si scambia la differenza netta; fetta vuota con meno di 20 monete; il 4 gennaio 2021 si parte con una fetta.
+7. **Capitale** = valore all'apertura prima degli scambi; prima riduzioni, poi aperture. Chiusure intere sempre eseguite; parziali e aperture sotto il minimo saltate e contate. Bitcoin (minimo 100) con più di 5 monete per lato non si apre quasi mai: si conta.
+8. **Ultima uscita** all'apertura del 30 dicembre 2024 (31 con un giorno di ritardo). Serie settimanale = valore del conto da lunedì a lunedì, 208 settimane. Ritardo: stessa lista, aperture del giorno dopo o la prima disponibile.
+9. **Funding** del giorno `g` sul valore all'apertura di `g`. Moneta sparita: chiusa all'ultima chiusura valida, con i costi.
+10. **Riferimenti**: stesso universo, ritardo zero; «solo prezzo» = chiusura di `d-1` su chiusura di `d-1-W`, si vendono le più salite. Cancello sul motivo: rendimento netto totale 2021-2024 del riferimento pari o sopra quello della variante.
+11. **Operazione** = moneta da quando entra in un lato a quando ne esce. «Senza la moneta migliore» = tolto il suo contributo. **Prezzi peggiori** = comprate al minimo e vendute al massimo del giorno, solo valutazione.
+12. **Cancello sui conteggi veri**, da ridare esatti prima di ogni rendimento. A e C, lunedì attivi / monete minimo, mediana, massimo / coppie moneta-settimana: 2021 30 / 7, 20, 30 / 723; 2022 52 / 26, 51, 58 / 2.428; 2023 52 / 41, 65, 108 / 3.519; 2024 52 / 93, 131, 188 / 6.860. B, giorni attivi e coppie moneta-giorno: 217 e 5.266; 365 e 17.237; 365 e 25.269; 364 e 48.930. (La tabella più sopra contava i file mensili, non i giorni veri.)
