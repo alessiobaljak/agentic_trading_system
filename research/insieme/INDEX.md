@@ -19,10 +19,12 @@ Non ci sono più: i due conti con gli ordini sotto il prezzo (tolti il 29 dicemb
 Mai provate insieme: tutte quelle che sono nel paper oggi, con F5 con la tendenza solo sulle comprate dentro.
 
 ## Le prove del regista
-| 323 | tutte quelle del paper in un conto solo, 3 versioni (A conto unico con eventi, B solo dove le famiglie sono d'accordo, C leva secondo l'agitazione) | regole scritte il 30 dicembre 2026, da salvare e calcolare (`PROVA_323.md`) |
+| 323 | tutte quelle del paper in un conto solo, 3 versioni (A conto unico con eventi, B solo dove le famiglie sono d'accordo, C leva secondo l'agitazione) | **no tutte e tre** (30 dicembre 2026): 163% / 137% / 148% l'anno contro 226% della migliore da sola; Sharpe 2,31 / 1,91 / 2,28 contro 2,57 delle parti uguali; caso 77°, 51°, 58° percentile. 2025-2026 non aperto. Proposta: parti uguali (`RISULTATI_323.md`) |
 
 ## Misure di partenza (2021-2024, `misure_323.py`)
 * Versioni già provate su strategie insieme negli stessi anni: 12 (168, 228, 239, 256, 284); con la 323 sono 15.
 * Le dieci strategie sul funding si somigliano (settimane: da 0,49 in su; F5T e F5TB sono quasi la stessa, 0,999); solo gli eventi sono diversi (fra −0,05 e 0,02). Unendo i conti si annulla l'1,2% delle posizioni e circa il 9% delle spese (16,3% → 14,9% l'anno).
 * Nelle 67 settimane in cui F5 e G1 perdono entrambe, perdono in media tutte le altre tranne gli eventi.
 * La migliore da sola per guadagno annuo: F5 con la tendenza solo sulle comprate.
+* Eventi rifatti giorno per giorno: 23% l'anno, discesa -19%, Sharpe 1,14 (la serie spalmata dice 3,52: non usarla per il rischio).
+* Per rifare il calcolo in una macchina nuova: possono mancare candele e giorni del pannello di monete nuove (vedi `PROVA_323.md`, «Chiuso prima del calcolo»).

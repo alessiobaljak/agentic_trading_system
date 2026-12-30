@@ -1129,7 +1129,8 @@ restano), ma carica l'ultimo codice del branch senza l'ok del proprietario, e su
 La verifica della prova 299 ha scaricato 272 file orari che mancavano (17 monete, 2021-2024). Prima le ore di 77 monete-settimana di F5 (0,54% del peso) non c'erano e lo stop di conto le leggeva dalle giornaliere.
 Con i file completi il conto di F5 cambia dello 0,08% alla fine e fino a 5 punti in un giorno (`programma7/RISULTATI_TRECENTESIMA.md`): nessun verdetto dipende da questo, ma i confronti «identico alla base salvata» delle
 prove nuove falliscono. Da fare: rifare una volta sola le serie base salvate (`base_F5` della 257, `confronto_T1s_F5` della 289) e i mesi della dashboard, e controllare che nessun verdetto cambi. Rinviato a dopo il 4 gennaio:
-non cambia la scelta.
+non cambia la scelta. **30 dicembre** (prova 323, `research/insieme/RISULTATI_323.md`): F5 con la tendenza e il tetto al 30%, rifatta con le candele di oggi, finisce il 2021-2024 al **7,9% in meno** della serie salvata (quella in dashboard);
+senza i file arrivati dopo il 24 dicembre è identica. Le altre otto strategie restano entro lo 0,9%. Rende il rifacimento più utile, sempre insieme a P71 e P72.
 
 ### P51. Vercel ha fermato le pubblicazioni della dashboard per 24 ore (19 dicembre 2026)
 Il commit 6814326 (le tre strategie nuove del paper nella dashboard) ha lo stato di Vercel «Deployment rate limited — retry in 24 hours» (20:56 UTC);
