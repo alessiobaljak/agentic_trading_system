@@ -51,4 +51,12 @@ Per variante e per anno: netto, lordo, spese, funding, entrate, durata media, qu
 * **I tre gruppi**: F5 sotto −5%, fra −5% e 0, da 0 in su, con la serie settimanale della base F5 usata dalla funzione della compagna. Senza guadagno medio nel primo gruppo è un no.
 
 ## Chiuso prima del calcolo
-(da compilare dopo la verifica di strategy-researcher)
+Verifica di strategy-researcher del 30 dicembre 2026, senza rendimenti; scelte adottate dalla sessione principale prima del calcolo. Dove precisano il testo sopra, valgono queste.
+
+1. **Universo**: `non_monete` tolte per nome; prima il filtro delle 188 chiusure finite, poi le 100 (nel 2021 in media 73); volume medio sui giorni presenti; parità per nome; rilanciate come monete distinte; serve la candela del giorno d.
+2. **Letargo**: finestra valida con 7 giorni presenti; confronto con le 180 finestre come scritto; in letargo se almeno l'80% delle valide è strettamente più ampio, non ferme se almeno l'80% è strettamente meno ampio.
+3. **Livello, stop, uscite, ordine nell'ora, posti, capitale, minimi, copertura della C, funding, buchi, ritardo e scarto del 2%**: come i punti 3-11 di «Chiuso prima del calcolo» della prova 325, con uscita all'apertura di d+14 e priorità al volume medio di 30 giorni più alto.
+4. **Serie**: conto dal 1° gennaio 2021, 208 settimane; gruppi con la base F5 come nella 325; media con le settimane a zero.
+5. **Riferimento** pari o sopra la A nel netto composto: si scrive «il motivo non regge» e la prova non va verso il periodo chiuso senza chiedere al proprietario; i criteri si riportano come sono.
+6. **Buco del 2022 e ore mancanti** (backlog P60 e P72): si calcola con quello che c'è; se una variante passa, o manca un solo criterio con una base, si rifà con i dati pieni prima della revisione.
+7. **Cancello** (entrate 2021 / 2022 / 2023 / 2024): A e C 208 / 243 / 222 / 204; B 140 / 145 / 162 / 132; riferimento 229 / 168 / 283 / 289.
