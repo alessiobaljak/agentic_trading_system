@@ -74,4 +74,16 @@ Solo dopo esame e revisione: stesso codice sul 2025-2026 una volta sola; passa c
 * Verso il periodo chiuso va **una variante sola**: quella che passa con il guadagno di Sharpe più alto (o lo Sharpe più alto, se passa solo da sola), dopo il PASS del revisore. Come compagna, nel 2025-2026 la miscela deve anche battere in Sharpe la base da sola e la base con il 20% di Bitcoin.
 
 ## Chiuso prima del calcolo
-(da compilare dopo la verifica di strategy-researcher)
+Verifica di strategy-researcher del 30 dicembre 2026, senza rendimenti; scelte adottate dalla sessione principale prima del calcolo. Dove precisano il testo sopra, valgono queste. Cancello: i conteggi 43/33/10/19 giorni neri e 32/25/10/14 panieri tornano; nel 2018-2020 52/18/23 e 33/14/20.
+
+1. **Universo**: monete con la candela in d e in d−1 e 90 giorni con scambi prima di d; volume mediano di d−30..d−1; parità per nome; sotto 100 si usano quelle che ci sono (minimo 62 nei giorni neri).
+2. **Moneta senza candela** in d+1: saltata, senza sostituta. All'uscita: ultima chiusura con scambi, con le spese. Le distanze di 4 giorni e i giorni usati sono gli stessi per A, B e C.
+3. **Capitale** del momento all'apertura di d+1; 5% per moneta, quantità in giù al passo, la quota saltata non si ridistribuisce. Per le monete tolte che nel file dei filtri non ci sono, 5 USDT e nessun passo.
+4. **Bitcoin** al passo di 0,001; lo scoperto residuo si riporta. Nella B si vende la differenza fra obiettivo e già venduto quando arriva a 50 USDT, altrimenti si aspetta.
+5. **B**: riempita se un minimo orario sta sotto il limite, sempre al prezzo limite; Bitcoin all'apertura dell'ora dopo. Senza ore, nessun riempimento.
+6. **Funding** dei giorni tenuti sul valore all'apertura; nella B, il primo giorno, solo i regolamenti dopo il riempimento.
+7. **Serie**: conto da apertura ad apertura, settimana = guadagno diviso il conto di inizio settimana; 208 settimane e 156.
+8. **Controlli 1 e 2** per paniere, informativi; il 4 con i minimi delle monete e il massimo del Bitcoin.
+9. **La B nel 2018-2020** non si può calcolare (mancano le ore): va verso il periodo chiuso solo se in quegli anni la A **e** la C sono positive.
+10. **Scelta della variante**: chi passa come compagna di F5 viene prima di chi passa solo da sola; fra più compagne, il guadagno di Sharpe più alto su F5.
+11. **Gruppi**: media di tutte le settimane, zeri compresi. Operazione = un paniere con la copertura.
