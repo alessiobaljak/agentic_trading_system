@@ -1,0 +1,4 @@
+ora_utc,prova,variante,parametri,impronta,scala,commit,seme,giorni,operazioni,misure,esito,note
+2026-12-30T23:28:05Z,261,V1,"{""conto"": 10000, ""intensita_minima"": 0.02, ""posti"": 10, ""quota"": 0.05, ""tenuta_sedute"": 60}",e8aa88f57ce4,giornaliera,non letto (incarico),261,0,0,{},non misurabile: non calcolata,"fermata al conteggio degli eventi, prima di ogni rendimento"
+2026-12-30T23:28:05Z,261,V2,"{""conto"": 10000, ""intensita_minima"": null, ""posti"": 10, ""quota"": 0.05, ""tenuta_sedute"": 60}",6ca5e3bae928,giornaliera,non letto (incarico),261,0,0,{},non misurabile: non calcolata,"fermata al conteggio degli eventi, prima di ogni rendimento"
+2026-12-30T23:28:05Z,261,V3,"{""conto"": 10000, ""intensita_minima"": 0.02, ""posti"": 10, ""quota"": 0.05, ""tenuta_sedute"": 120}",17c0ff7c76cd,giornaliera,non letto (incarico),261,0,0,{},non misurabile: non calcolata,"fermata al conteggio degli eventi, prima di ogni rendimento"

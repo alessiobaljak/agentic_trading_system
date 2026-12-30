@@ -12824,9 +12824,14 @@
   {
    "numero": 261,
    "nome": "Comprare chi fa ricomprare in fretta le proprie azioni da una banca",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "F (troppo pochi casi: fra 10 e 35 l'anno, nessun rendimento calcolato)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
