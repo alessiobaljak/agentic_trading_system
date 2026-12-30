@@ -20,6 +20,7 @@ Mai provate insieme: tutte quelle che sono nel paper oggi, con F5 con la tendenz
 
 ## Le prove del regista
 | 323 | tutte quelle del paper in un conto solo, 3 versioni (A conto unico con eventi, B solo dove le famiglie sono d'accordo, C leva secondo l'agitazione) | **no tutte e tre** (30 dicembre 2026): 163% / 137% / 148% l'anno contro 226% della migliore da sola; Sharpe 2,31 / 1,91 / 2,28 contro 2,57 delle parti uguali; caso 77°, 51°, 58° percentile. 2025-2026 non aperto. Proposta: parti uguali (`RISULTATI_323.md`) |
+| 324 | le sole strategie con la tendenza, una per famiglia: A F5 tendenza solo sulle comprate + G1 con la tendenza, B F5 con la tendenza + G1 con la tendenza, a metà, conto unico da 1.000 USDT (`PROVA_324.md`) | regole scritte il 30 dicembre 2026, da calcolare; con queste le versioni sono 17 |
 
 ## Misure di partenza (2021-2024, `misure_323.py`)
 * Versioni già provate su strategie insieme negli stessi anni: 12 (168, 228, 239, 256, 284); con la 323 sono 15.
