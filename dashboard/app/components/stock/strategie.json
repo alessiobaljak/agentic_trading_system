@@ -12512,9 +12512,14 @@
   {
    "numero": 254,
    "nome": "Comprare quello che il fondo delle azioni in corsa dovrà comprare",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D (14,7% contro 14,4% l'anno: tutto il vantaggio viene da un mese solo, novembre 2020)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -12552,7 +12557,7 @@
    "numero": 255,
    "nome": "Vendere chi deve rinnovare molti debiti quando le banche stringono, con più dati dai bilanci",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

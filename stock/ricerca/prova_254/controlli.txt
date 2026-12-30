@@ -1,0 +1,39 @@
+msci 2016-05-31 universo 600 con punteggio 0 ultima cap 5.9 mld
+msci 2016-11-30 universo 600 con punteggio 0 ultima cap 6.2 mld
+msci 2017-05-31 universo 600 con punteggio 593 ultima cap 6.9 mld
+msci 2017-11-30 universo 600 con punteggio 589 ultima cap 7.3 mld
+msci 2018-05-31 universo 600 con punteggio 595 ultima cap 7.7 mld
+msci 2018-11-30 universo 600 con punteggio 591 ultima cap 7.3 mld
+msci 2019-05-31 universo 600 con punteggio 592 ultima cap 7.8 mld
+msci 2019-11-29 universo 600 con punteggio 588 ultima cap 8.3 mld
+msci 2020-05-29 universo 600 con punteggio 582 ultima cap 6.5 mld
+msci 2020-11-30 universo 600 con punteggio 593 ultima cap 8.9 mld
+msci 2021-05-28 universo 600 con punteggio 589 ultima cap 11.7 mld
+msci 2021-11-30 universo 600 con punteggio 580 ultima cap 12.8 mld
+msci 2022-05-31 universo 600 con punteggio 594 ultima cap 9.8 mld
+msci 2022-11-30 universo 600 con punteggio 595 ultima cap 9.5 mld
+msci 2023-05-31 universo 600 con punteggio 596 ultima cap 9.7 mld
+msci 2023-11-30 universo 600 con punteggio 594 ultima cap 9.5 mld
+msci 2024-05-31 universo 600 con punteggio 596 ultima cap 11.5 mld
+msci 2024-11-29 universo 600 con punteggio 595 ultima cap 12.5 mld
+sp 2016-03-18 universo 500 con punteggio 0 ultima cap 7.2 mld
+sp 2016-09-16 universo 500 con punteggio 0 ultima cap 8.1 mld
+sp 2017-03-17 universo 500 con punteggio 493 ultima cap 8.9 mld
+sp 2017-09-15 universo 500 con punteggio 494 ultima cap 8.8 mld
+sp 2018-03-16 universo 500 con punteggio 494 ultima cap 10.0 mld
+sp 2018-09-21 universo 500 con punteggio 496 ultima cap 10.7 mld
+sp 2019-03-15 universo 500 con punteggio 495 ultima cap 10.0 mld
+sp 2019-09-20 universo 500 con punteggio 489 ultima cap 10.4 mld
+sp 2020-03-20 universo 500 con punteggio 492 ultima cap 10.0 mld
+sp 2020-09-18 universo 500 con punteggio 491 ultima cap 11.4 mld
+sp 2021-03-19 universo 500 con punteggio 491 ultima cap 13.4 mld
+sp 2021-09-17 universo 500 con punteggio 484 ultima cap 16.1 mld
+sp 2022-03-18 universo 500 con punteggio 494 ultima cap 15.0 mld
+sp 2022-09-16 universo 500 con punteggio 495 ultima cap 13.4 mld
+sp 2023-03-17 universo 500 con punteggio 497 ultima cap 13.4 mld
+sp 2023-09-15 universo 500 con punteggio 495 ultima cap 13.7 mld
+sp 2024-03-15 universo 500 con punteggio 497 ultima cap 14.9 mld
+sp 2024-09-20 universo 500 con punteggio 497 ultima cap 15.0 mld
+fra le 700 più scambiate al 2020-11-12: senza società 9: SRNEQ RDS.A FTCH LBRDK FRCB RDS.B SPI AUY RIDEQ~4722
+con società ma senza 10-K/10-Q (straniere o fondi) 63: BABA SHOP JD PDD TSM SE~4930 XPEV BIDU JKS SPOT GOTU VALE ASML LU BP LI AZN NTES BNTX NBIS~3836 TAL BILI DFS FVRR ACB VIPS PBR BEKE WIX EDU NVS SAP GSK ITUB TME TCOM EPD JMIA INFY IQ STNE CHKP NOK RIO NNOX KGC ET BHP BUD SU FNV ERIC GDS AEM ZTO WPM CSIQ HTHT BBD DQ SONY IBN BAM
+serie 6300, con gemella p196 3158, sedute 2264
