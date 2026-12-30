@@ -1,0 +1,60 @@
+{
+ "parita": {
+  "pesi_contro_bot": 8.326672684688674e-17,
+  "conto_pesi_lato_venduto": {
+   "A": 3.3306690738754696e-16,
+   "B": 3.3306690738754696e-16,
+   "C": 4.440892098500626e-16
+  },
+  "A_lunedi_non_toccati_contro_F5TB": 0.0,
+  "serie_302_capitale_finale": {
+   "F5TB": 0.0,
+   "F5TL": 1.1102230246251565e-16
+  }
+ },
+ "cancello0": {
+  "A": {
+   "lunedi": 59,
+   "per_anno": {
+    "2021": 20,
+    "2022": 11,
+    "2023": 14,
+    "2024": 14
+   },
+   "monete_settimana_contro_spostate": 1188,
+   "monete_settimana_rimpiazzate": 0,
+   "scatti_tetto_90": 0,
+   "contanti_da_tetti_somma": -0.0,
+   "passa": true
+  },
+  "B": {
+   "lunedi": 182,
+   "per_anno": {
+    "2021": 46,
+    "2022": 40,
+    "2023": 45,
+    "2024": 51
+   },
+   "monete_settimana_contro_spostate": 2299,
+   "monete_settimana_rimpiazzate": 0,
+   "scatti_tetto_90": 0,
+   "contanti_da_tetti_somma": -0.0,
+   "passa": true
+  },
+  "C": {
+   "lunedi": 182,
+   "per_anno": {
+    "2021": 46,
+    "2022": 40,
+    "2023": 45,
+    "2024": 51
+   },
+   "monete_settimana_contro_spostate": 2299,
+   "monete_settimana_rimpiazzate": 729,
+   "scatti_tetto_90": 0,
+   "contanti_da_tetti_somma": -0.0,
+   "passa": true
+  }
+ },
+ "regge": true
+}

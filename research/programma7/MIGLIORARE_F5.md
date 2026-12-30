@@ -170,3 +170,4 @@ chiusure di fine settimana (non le ore). F5 al 300% da `risultati_centosettantaq
   due episodi. Se la sessione principale vuole la variante, servono le regole scritte in un file nuovo (non scritte: aspetto il via).
 
 * 30 dicembre 2026 (prova 338, regole scritte, **non calcolate**: `TRECENTOTRENTOTTESIMA.md`): nel 2021-2024, in 59 lunedì su 208 meno di 5 vendute sono in discesa, il filtro sulle vendute di F5 con la tendenza si spegne e il 91% del peso venduto è su monete che salgono (conteggio, `miglioramenti/misure_f5/conta_338.json`). Tre varianti: quel peso va su Bitcoin ed Ether venduti; accanto alle originali.
+* 30 dicembre 2026 (prova 338 calcolata, 2021-2024): **non migliora**. Spostare su Bitcoin ed Ether le vendute che salgono rende le settimane brutte molto meno brutte (media da -8,6% a -4,4/-2,4% su F5TB), ma peggiora Sharpe e discesa in tutte e tre le versioni e fa peggio di monete scelte a caso (B e C). Numeri: `RISULTATI_TRECENTOTRENTOTTESIMA.md`.
