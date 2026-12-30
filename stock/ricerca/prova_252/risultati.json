@@ -1,0 +1,163 @@
+{
+ "V1": {
+  "conto": {
+   "finale": 38732.69,
+   "annuo_composto": 0.1627499441800342,
+   "discesa": -0.3371725559557689,
+   "sharpe": 0.9220295151737885,
+   "giorni": 2263
+  },
+  "spy": {
+   "finale": 34000.71,
+   "annuo_composto": 0.14600022327065698,
+   "discesa": -0.337172555955769,
+   "sharpe": 0.8536493563130233,
+   "giorni": 2263
+  },
+  "operazioni": 38,
+  "scartate_posti_pieni": [],
+  "criterio_1": true,
+  "ripieghi": {},
+  "media_netta_azione": 0.057626406548205486,
+  "mediana_netta_azione": 0.04510197257524906,
+  "media_meno_spy": 0.036621775182922034,
+  "mediana_meno_spy": 0.02371901247692404,
+  "quota_meglio_di_spy": 0.6052631578947368,
+  "sedute_medie": 31.42105263157895,
+  "esame": "esame intero: no (t robusto 2.72 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",
+  "anni_in_perdita_esame": [
+   2018,
+   2022
+  ],
+  "anni_in_perdita_composto": [
+   2018,
+   2022
+  ],
+  "sharpe_oltre_interessi": 0.8137452222584208,
+  "sharpe_spy_oltre_interessi": 0.7434913509729195,
+  "t_robusto": 2.722154279819006,
+  "giorni_efficaci": 2820,
+  "giorni": 2263,
+  "probabilita_esame": 0.9913312791850636,
+  "probabilita_battere_spy": 0.5912113945891763,
+  "probabilita_differenza_scontata": 0.9012559194801991,
+  "t_robusto_tetto": 2.4385432256044686,
+  "probabilita_battere_spy_tetto": 0.5818472208458444,
+  "coperta": {
+   "annuo_somma": 0.015079582678181604,
+   "sharpe": 0.5149479270629536,
+   "t_robusto": 1.3116619561902134,
+   "t_robusto_tetto": 1.3116619561902134
+  },
+  "senza_i_5_migliori": {
+   "finale": 32935.67,
+   "annuo_composto": 0.1419460508608903,
+   "discesa": -0.337172555955769,
+   "sharpe": 0.8260613795055284,
+   "giorni": 2263,
+   "criterio_1": false,
+   "eventi": [
+    "AKTS 2020-12-08",
+    "INSM 2024-06-28",
+    "MOH 2018-07-13",
+    "SYNA 2021-06-03",
+    "Z 2024-10-10"
+   ]
+  },
+  "differenza_dollari_per_anno": {
+   "2016": 332.1,
+   "2017": 71.4,
+   "2018": 266.8,
+   "2019": -395.6,
+   "2020": 1886.6,
+   "2021": 357.3,
+   "2022": -157.9,
+   "2023": -473.7,
+   "2024": 1091.5
+  },
+  "operazioni_per_anno": {
+   "2016": 4,
+   "2017": 4,
+   "2018": 5,
+   "2019": 4,
+   "2020": 1,
+   "2021": 7,
+   "2022": 2,
+   "2023": 4,
+   "2024": 7
+  }
+ },
+ "V2": {
+  "conto": {
+   "finale": 37485.48,
+   "annuo_composto": 0.1585197728948755,
+   "discesa": -0.337172555955769,
+   "sharpe": 0.9105383198933914,
+   "giorni": 2263
+  },
+  "spy": {
+   "finale": 34000.71,
+   "annuo_composto": 0.14600022327065698,
+   "discesa": -0.337172555955769,
+   "sharpe": 0.8536493563130233,
+   "giorni": 2263
+  },
+  "operazioni": 38,
+  "scartate_posti_pieni": [],
+  "criterio_1": true,
+  "ripieghi": {},
+  "media_netta_azione": 0.04393364625173401,
+  "mediana_netta_azione": 0.035470486729503925,
+  "media_meno_spy": 0.02633035014512663,
+  "mediana_meno_spy": 0.01294019985031547,
+  "quota_meglio_di_spy": 0.5263157894736842,
+  "sedute_medie": 20.0,
+  "esame": "esame intero: no (t robusto 2.68 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",
+  "anni_in_perdita_esame": [
+   2018,
+   2022
+  ],
+  "anni_in_perdita_composto": [
+   2018,
+   2022
+  ],
+  "sharpe_oltre_interessi": 0.8009714205541698,
+  "sharpe_spy_oltre_interessi": 0.7434913509729195,
+  "t_robusto": 2.6846438814097344,
+  "giorni_efficaci": 2831,
+  "giorni": 2263,
+  "probabilita_esame": 0.9903611934262267,
+  "probabilita_battere_spy": 0.5749324882543208,
+  "probabilita_differenza_scontata": 0.9176974707531268,
+  "t_robusto_tetto": 2.400264085206365,
+  "probabilita_battere_spy_tetto": 0.567071754223032,
+  "coperta": {
+   "annuo_somma": 0.011050371159718993,
+   "sharpe": 0.5725202380692699,
+   "t_robusto": 1.3662070539633642,
+   "t_robusto_tetto": 1.3662070539633642
+  }
+ },
+ "scartati_dopo_eventi": [
+  [
+   "MDCO",
+   "2020-01-06 12:28:01",
+   "senza barra il giorno d'entrata"
+  ]
+ ],
+ "rimescolato": {
+  "giri": 100,
+  "passano_il_criterio_1": 29,
+  "battono_il_guadagno_di_V1": 4,
+  "annuo_mediano": 0.14050800274871622,
+  "media_meno_spy_mediana": -0.010651128190698602,
+  "battono_media_evento": 4,
+  "quota_operazioni_con_ripiego": 0.021025641025641025
+ },
+ "lettura": {
+  "1 rende più dello SPY con discesa non peggiore": true,
+  "2 due probabilita' almeno 0,80": false,
+  "3 rimescolato al massimo 5 giri": false,
+  "4 esame intero": false
+ }
+}
