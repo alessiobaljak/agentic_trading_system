@@ -3,7 +3,7 @@
 Miglioramento di una strategia già nel paper, non un'idea nuova. Nasce dalla domanda del proprietario del 30 dicembre: «C'è una strategia senza anni in perdita?». La 35 sta nel QQQ solo il 17% delle sedute e
 nel 2016-2024 non ha anni in perdita, ma rende meno dello SPY: a leva 2, quella già usata sul secondo demo, i soldi fermi lavorerebbero di più.
 
-**Dichiarato prima**: la sessione principale ha già visto una stima rapida a leva 1, 1,5 e 2 sulla serie salvata (a leva 2 circa 20% l'anno e −26% nel 2016-2024, 2016 leggermente in perdita) e la 35 ha già visto il 2025-2026. Questa
+**Dichiarato prima**: la sessione principale ha già visto una stima rapida a leva 1, 1,5 e 2 sulla serie salvata (i numeri sono in `stock/STATO.md`, non qui) e la 35 ha già visto il 2025-2026. Questa
 prova serve a rifare il conto bene, con tutte le spese, e a sapere se regge; non è una scoperta e la conferma vera è solo in avanti.
 
 ## Regola (la stessa della 35, non si tocca)
