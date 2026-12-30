@@ -30,12 +30,14 @@ EVENTI_DAL_REGISTRO = {"75 G16": 3494, "76 G17": 393, "78 G19": 11638, "81 P9C":
 
 def _conto_del_registro() -> dict:
     """Varianti contate per prova (colonna «varianti nel conto»): le conferme e le prove senza conto valgono 0, «1 a eventi + 1
-    portafoglio» vale 1 (l'unico modo che torna con la riga «Totale nel conto»)."""
+    portafoglio» vale 1 (l'unico modo che torna con la riga «Totale nel conto»). Una prova con le regole scritte e ancora «da calcolare»
+    vale 0: le sue serie non esistono ancora, e i test non devono restare rossi fra le regole e il risultato (30 dicembre 2026)."""
     out = {}
     for n, celle in leggi()["prove"].items():
         c = re.sub(r"\s+", " ", celle[1])
         if n >= 49:
-            out[n] = 0 if (c.startswith("conferma") or c == "—" or "di conferma" in c) else int(re.findall(r"\d+", c)[0])
+            attesa = celle[2].strip().startswith("da calcolare") and celle[3].strip().startswith("in corso")
+            out[n] = 0 if (attesa or c.startswith("conferma") or c == "—" or "di conferma" in c) else int(re.findall(r"\d+", c)[0])
     return out
 
 
