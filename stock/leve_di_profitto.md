@@ -628,6 +628,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 252 (richiamo delle convertibili) **non passa il 2016-2024**: 39 casi soli, vantaggio di un titolo. Numeri in `REGISTRO.md`.
 * 254 (prima dei cambi del fondo MTUM) **non passa il 2016-2024**: tutto il vantaggio in novembre 2020. Numeri in `REGISTRO.md`.
 * 247 (fusioni pagate in azioni) **non passa il 2016-2024**: poche occasioni, il debito le mangia. Numeri in `REGISTRO.md`.
+* 249 e 255 (vendere chi deve rinnovare molto debito a credito in peggioramento) **non passano il 2016-2024**: quei titoli in quei mesi salgono di più. Numeri in `REGISTRO.md`.
 * **244 (corti su chi consegna il bilancio in ritardo)** non passa il 2016-2024: 16,5% l'anno e −30,8% contro 14,4% e −33,7%; la versione senza copertura scende solo del 21,5%. Probabilità troppo basse. Numeri in `REGISTRO.md`.
 * 235 dopo la revisione: la protezione è vera ma il vantaggio sta in pochi episodi (26 su 69 in guadagno sullo SPY); resta chiusa. Numeri in `revisioni/2026-12-30-prova-235.md`.
 * 234 (società estere a New York contro il prezzo di casa) **non passa il 2016-2024**: lo scarto rientra ma vale meno delle spese. Numeri in `REGISTRO.md`.

@@ -12561,9 +12561,14 @@
   {
    "numero": 255,
    "nome": "Vendere chi deve rinnovare molti debiti quando le banche stringono, con più dati dai bilanci",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (11,2% contro 14,6% l'anno e discesa peggiore: chi ha molti debiti in scadenza sale di più, non di meno)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -12640,7 +12645,7 @@
    "numero": 257,
    "nome": "Vendere allo scoperto le società che stanno finendo i soldi in cassa",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
