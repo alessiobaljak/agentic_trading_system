@@ -1429,3 +1429,8 @@ Il demo di Binance non è un buon metro per scegliere: sulle stesse monete ha pa
 **Resta, senza fretta**: spegnere un conto con la borsa finta lo congela con le posizioni aperte (OA-C: quattro monete, 994,37 USDT); per le prossime strategie serve un «vendi tutto e spegni», da scrivere insieme al primo cambio del bot che chiede comunque un riavvio.
 
 Prova 305, periodo chiuso: OA-B −3,1%, non passa; OA-C +73,8% ma con il conto sotto zero ai minimi delle 21 UTC del 10 ottobre 2025 (100 posizioni aperte, 200% del conto). Spegnerli: togliere `ops/paper_rete_acceso` (si legge a ogni giro, nessun riavvio); i file e lo storico restano. L'ombra a tavolino `ombra_305` si ferma con loro. Un ritocco (meno posizioni insieme, protezione sul conto) sarebbe una prova nuova: quel periodo ormai l'ha visto, si giudicherebbe solo in avanti.
+
+### P71 — La moneta T (Threshold, `TUSDT`) manca dai dati della ricerca (30 dicembre 2026, da fare con P60)
+
+Trovato verificando la prova 313. Il filtro delle monete stabili toglie ogni simbolo che **comincia** con TUSD (`research/programma5/strumenti/universo.py:40`, `research/programma6/scarico_giorni.py:46`), e `TUSDT` (moneta T più USDT) ci cade dentro per sbaglio. Il bot invece la usa (compare nei pesi di `docs/state.md`): una moneta su circa 400, dal febbraio 2023. Effetto atteso piccolo, ma è una differenza vera fra ricerca e paper, e una moneta in più sposta le graduatorie di F5 e G1.
+**Da fare** insieme al rifacimento delle serie base (P60), non prima: togliere solo `TUSDUSDT`, scaricare la moneta, rifare le serie e scrivere accanto la differenza. Le prove già fatte non si ricalcolano.
