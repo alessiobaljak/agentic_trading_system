@@ -11422,9 +11422,14 @@
   {
    "numero": 229,
    "nome": "Comprare le società che annunciano una giornata con gli investitori",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (+13% in nove anni contro +235%: pochi casi, e più della metà va peggio della borsa)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
