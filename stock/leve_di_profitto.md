@@ -616,3 +616,4 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 229 (giornate con gli investitori) **non passa il 2016-2024**: pochi eventi e guadagno di pochi titoli. Numeri in `REGISTRO.md`.
 * 230 (azioni con gli stessi grandi proprietari) **non passa il 2016-2024**: scegliere a caso rende di più. Numeri in `REGISTRO.md`.
 * 225 (prima della decisione sui farmaci) **non passa il 2016-2024**: la salita di cui parlano i video non si vede. Numeri in `REGISTRO.md`.
+* **235 (protezione sul VIX comprata solo quando costa poco)**: la migliore idea nuova finora sul 2016-2024: 17,7% l'anno e −21,9% contro 14,6% e −33,7% dello SPY, un solo anno in perdita. Manca una probabilità su due (0,759 contro 0,80): non passa. Numeri in `REGISTRO.md`.

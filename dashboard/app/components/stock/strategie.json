@@ -11676,9 +11676,14 @@
   {
    "numero": 235,
    "nome": "Comprare protezione contro i crolli solo quando costa poco",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D (17,7% contro 14,6% l'anno e un terzo di discesa in meno: manca di poco una probabilità, 0,76 invece di 0,80)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
