@@ -1,56 +1,56 @@
 {
  "regole": "research/notizie/FATTI_GRAVI.md, punti 6-8 (e la regola del 12 dicembre 2026 nel punto 7)",
  "seme": 0,
- "generato": "2026-12-29T04:25:39+00:00",
+ "generato": "2026-12-30T04:25:11+00:00",
  "dati_fino_a": "ultimo file giornaliero disponibile nell'archivio (vedi impronte)",
- "casi_scritti": 59,
- "casi_contati": 55,
+ "casi_scritti": 60,
+ "casi_contati": 56,
  "principale_7_giorni": {
-  "n": 44,
-  "media": 0.011249603915701949,
-  "dev": 0.15459417277210102,
-  "t": 0.48269238819885935,
-  "giuste": 26,
-  "quota_giuste": 0.5909090909090909,
-  "giorni": 24,
-  "t_giorni": 1.0873415441372418,
-  "media_giorni": 0.03409319175841851
+  "n": 47,
+  "media": 0.02076094060511105,
+  "dev": 0.15525395694412178,
+  "t": 0.9167549785498158,
+  "giuste": 29,
+  "quota_giuste": 0.6170212765957447,
+  "giorni": 25,
+  "t_giorni": 1.283493711273208,
+  "media_giorni": 0.039139885903406224
  },
  "esito": "non serve",
  "soglia_t_oggi": 2.0,
  "orizzonti": {
   "1": {
-   "n": 53,
-   "media": -0.004334020781524094,
-   "dev": 0.09861394146177509,
-   "t": -0.31995625653144727,
-   "giuste": 24,
-   "quota_giuste": 0.4528301886792453,
-   "giorni": 28,
-   "t_giorni": -0.4393172621273863,
-   "media_giorni": -0.00820969112615918
+   "n": 54,
+   "media": -0.002961804408563567,
+   "dev": 0.09819829513011033,
+   "t": -0.2216405949602448,
+   "giuste": 25,
+   "quota_giuste": 0.46296296296296297,
+   "giorni": 29,
+   "t_giorni": -0.3028319925999942,
+   "media_giorni": -0.005520885799107332
   },
   "3": {
-   "n": 50,
-   "media": 0.011698809819348907,
-   "dev": 0.14739576068233531,
-   "t": 0.5612310501183077,
-   "giuste": 28,
-   "quota_giuste": 0.56,
-   "giorni": 27,
-   "t_giorni": 0.24164524650787153,
-   "media_giorni": 0.006992321174785989
+   "n": 53,
+   "media": 0.011562625174506895,
+   "dev": 0.14452890374743887,
+   "t": 0.5824245510508356,
+   "giuste": 30,
+   "quota_giuste": 0.5660377358490566,
+   "giorni": 28,
+   "t_giorni": 0.25371264612268773,
+   "media_giorni": 0.0070744840290367286
   },
   "7": {
-   "n": 44,
-   "media": 0.011249603915701949,
-   "dev": 0.15459417277210102,
-   "t": 0.48269238819885935,
-   "giuste": 26,
-   "quota_giuste": 0.5909090909090909,
-   "giorni": 24,
-   "t_giorni": 1.0873415441372418,
-   "media_giorni": 0.03409319175841851
+   "n": 47,
+   "media": 0.02076094060511105,
+   "dev": 0.15525395694412178,
+   "t": 0.9167549785498158,
+   "giuste": 29,
+   "quota_giuste": 0.6170212765957447,
+   "giorni": 25,
+   "t_giorni": 1.283493711273208,
+   "media_giorni": 0.039139885903406224
   }
  },
  "sotto_gruppi_7_giorni": {
@@ -66,37 +66,37 @@
    "media_giorni": 0.03277544842034873
   },
   "forza 1": {
-   "n": 39,
-   "media": 0.008489880261260055,
-   "dev": 0.13907381117675033,
-   "t": 0.3812312669768456,
-   "giuste": 23,
-   "quota_giuste": 0.5897435897435898,
-   "giorni": 22,
-   "t_giorni": 0.8900581659656749,
-   "media_giorni": 0.02899323038653786
+   "n": 42,
+   "media": 0.019330642055677996,
+   "dev": 0.14123895244918253,
+   "t": 0.8869853289350991,
+   "giuste": 26,
+   "quota_giuste": 0.6190476190476191,
+   "giorni": 23,
+   "t_giorni": 1.0965569747996664,
+   "media_giorni": 0.034700504951606266
   },
   "notizia di meno di 6 ore": {
-   "n": 3,
-   "media": -0.035674825825540865,
-   "dev": 0.07537542297995001,
-   "t": -0.819771331796619,
-   "giuste": 2,
-   "quota_giuste": 0.6666666666666666,
-   "giorni": 3,
-   "t_giorni": -0.819771331796619,
-   "media_giorni": -0.035674825825540865
+   "n": 4,
+   "media": 0.011089447432347892,
+   "dev": 0.11196082025850922,
+   "t": 0.19809514447541884,
+   "giuste": 3,
+   "quota_giuste": 0.75,
+   "giorni": 4,
+   "t_giorni": 0.19809514447541884,
+   "media_giorni": 0.011089447432347892
   },
   "notizia di più di 12 ore": {
-   "n": 25,
-   "media": 0.02447504350207216,
-   "dev": 0.17719690054408754,
-   "t": 0.6906171447390141,
-   "giuste": 17,
-   "quota_giuste": 0.68,
-   "giorni": 20,
-   "t_giorni": 0.9511918208500701,
-   "media_giorni": 0.038502299106447035
+   "n": 26,
+   "media": 0.026156924901888392,
+   "dev": 0.1738284750869467,
+   "t": 0.7672774579860847,
+   "giuste": 18,
+   "quota_giuste": 0.6923076923076923,
+   "giorni": 21,
+   "t_giorni": 1.036038035425045,
+   "media_giorni": 0.03991666390601119
   },
   "solo su": {
    "n": 24,
@@ -110,26 +110,26 @@
    "media_giorni": -0.047862180612572476
   },
   "solo giù": {
-   "n": 20,
-   "media": 0.0801866264739546,
-   "dev": 0.17938733936646403,
-   "t": 1.9990568823349961,
-   "giuste": 16,
-   "quota_giuste": 0.8,
-   "giorni": 15,
-   "t_giorni": 2.7172700695486567,
-   "media_giorni": 0.10648908949079812
+   "n": 23,
+   "media": 0.09063105067949677,
+   "dev": 0.17147543396407552,
+   "t": 2.534772706455104,
+   "giuste": 19,
+   "quota_giuste": 0.8260869565217391,
+   "giorni": 16,
+   "t_giorni": 2.984046410914058,
+   "media_giorni": 0.10984980548406768
   },
   "senza VVV del 26 novembre": {
-   "n": 43,
-   "media": 0.014682823913084129,
-   "dev": 0.154717207604827,
-   "t": 0.6223077359250158,
-   "giuste": 26,
-   "quota_giuste": 0.6046511627906976,
-   "giorni": 24,
-   "t_giorni": 1.2275742796369675,
-   "media_giorni": 0.03834952334282919
+   "n": 46,
+   "media": 0.024177023139390245,
+   "dev": 0.15517335643082789,
+   "t": 1.056731340435342,
+   "giuste": 29,
+   "quota_giuste": 0.6304347826086957,
+   "giorni": 25,
+   "t_giorni": 1.4238438479757383,
+   "media_giorni": 0.04322596422444048
   },
   "solo i casi aggiunti da una correzione": {
    "n": 4,
@@ -1753,7 +1753,12 @@
      "lordo": -0.009802046040248147,
      "netto": -0.011202046040248147
     },
-    "7": null
+    "7": {
+     "moneta": -0.01145985058601684,
+     "bitcoin": 0.05814410931127734,
+     "lordo": 0.06960395989729418,
+     "netto": 0.06820395989729418
+    }
    }
   },
   {
@@ -1781,7 +1786,12 @@
      "lordo": 0.16462554999808177,
      "netto": 0.16322554999808175
     },
-    "7": null
+    "7": {
+     "moneta": -0.20445129973474807,
+     "bitcoin": 0.05814410931127734,
+     "lordo": 0.2625954090460254,
+     "netto": 0.2611954090460254
+    }
    }
   },
   {
@@ -1809,7 +1819,12 @@
      "lordo": 0.17111830059140876,
      "netto": 0.16971830059140874
     },
-    "7": null
+    "7": {
+     "moneta": -0.09463815789473684,
+     "bitcoin": 0.05814410931127734,
+     "lordo": 0.15278226720601418,
+     "netto": 0.15138226720601416
+    }
    }
   },
   {
@@ -1915,7 +1930,12 @@
      "lordo": -0.12383090825819332,
      "netto": -0.12523090825819333
     },
-    "3": null,
+    "3": {
+     "moneta": 0.08377487321412347,
+     "bitcoin": -0.02035581890469529,
+     "lordo": -0.10413069211881876,
+     "netto": -0.10553069211881876
+    },
     "7": null
    }
   },
@@ -1938,7 +1958,12 @@
      "lordo": 0.0011425705325818214,
      "netto": -0.0002574294674181786
     },
-    "3": null,
+    "3": {
+     "moneta": -0.05792899553261521,
+     "bitcoin": -0.02035581890469529,
+     "lordo": 0.037573176627919924,
+     "netto": 0.036173176627919926
+    },
     "7": null
    }
   },
@@ -1961,7 +1986,12 @@
      "lordo": -0.02887768638210486,
      "netto": -0.03027768638210486
     },
-    "3": null,
+    "3": {
+     "moneta": -0.1189919776770142,
+     "bitcoin": -0.02035581890469529,
+     "lordo": 0.0986361587723189,
+     "netto": 0.0972361587723189
+    },
     "7": null
    }
   },
@@ -1978,7 +2008,12 @@
    "ripetuto": false,
    "ripete": null,
    "orizzonti": {
-    "1": null,
+    "1": {
+     "moneta": -0.0884331498866947,
+     "bitcoin": -0.017267486528350307,
+     "lordo": 0.0711656633583444,
+     "netto": 0.0697656633583444
+    },
     "3": null,
     "7": null
    }
@@ -1992,6 +2027,24 @@
    "commit": "579f4d0",
    "ora_commit": "2026-12-29T04:25:21+00:00",
    "partenza": "2026-12-29T05:00:00+00:00",
+   "aggiunto_da_correzione": false,
+   "ripetuto": false,
+   "ripete": null,
+   "orizzonti": {
+    "1": null,
+    "3": null,
+    "7": null
+   }
+  },
+  {
+   "moneta": "SKYAIUSDT",
+   "direzione": "giù",
+   "forza": 1,
+   "ore": 14.0,
+   "giorno": "2026-12-30",
+   "commit": "e55dee6",
+   "ora_commit": "2026-12-30T04:24:51+00:00",
+   "partenza": "2026-12-30T05:00:00+00:00",
    "aggiunto_da_correzione": false,
    "ripetuto": false,
    "ripete": null,
@@ -2047,7 +2100,7 @@
   "ATOMUSDT-1h-2026-12-20.zip": "c970af69a4b773f174b876bf1a9d8a6fd65b5aee8916269fe6f99ec97277bf4b",
   "ATOMUSDT-1h-2026-12-21.zip": "70ef672e3c469dc01a645621d545887dd2e8f0ba2fb97cae9da25e25181c9a0a",
   "ATOMUSDT-1h-2026-12-23.zip": "e38cc3ee6283a31c3d88b5d1a14e9c1d7217b96ad30dfa50db7317688533c17a",
-  "ATOMUSDT-1h-2026-12-27.zip": "assente",
+  "ATOMUSDT-1h-2026-12-27.zip": "f8fd09fab9744305ffed8bdc20ade6a1bcafa096d799c34e2880ec4f5d078770",
   "BABYUSDT-1h-2026-11-28.zip": "f0ccf702972a6d60e722071cca529d58c7eb04d42045ecfa9605a01c783df9bb",
   "BABYUSDT-1h-2026-11-29.zip": "0dfb28a34636c8adbcbb8ff26d174ca8958db2bef5f465a1f7202aa89dfbde5c",
   "BABYUSDT-1h-2026-12-01.zip": "378ceb00de3f71572b493453ba58abd1142dd62e89c1b34312e7d782aa7ac73d",
@@ -2099,12 +2152,14 @@
   "BTCUSDT-1h-2026-12-25.zip": "ef5c6db33739a451e84f7730fd702808336fd0d0ee6571da574ec959d2052165",
   "BTCUSDT-1h-2026-12-26.zip": "dc5e36d3915473071e1da6029adcc209bbac4762f615132eb0e3cae1328f8d01",
   "BTCUSDT-1h-2026-12-27.zip": "b2d5ec6c7c44a5987873505f941d078d9e6995413a3cc84ee6b890fd658965c8",
-  "BTCUSDT-1h-2026-12-28.zip": "assente",
+  "BTCUSDT-1h-2026-12-28.zip": "ef716e80506dcdbd6c940bde23abf72dadd01db6bea11647a136c7b0616923cc",
   "BTCUSDT-1h-2026-12-29.zip": "assente",
   "BTCUSDT-1h-2026-12-30.zip": "assente",
   "BTCUSDT-1h-2026-12-31.zip": "assente",
   "BTCUSDT-1h-2027-01-01.zip": "assente",
   "BTCUSDT-1h-2027-01-02.zip": "assente",
+  "BTCUSDT-1h-2027-01-03.zip": "assente",
+  "BTCUSDT-1h-2027-01-04.zip": "assente",
   "BTWUSDT-1h-2026-12-14.zip": "d0c764f7e08daa5ee8a34921779ae01aac303529fe59fbab3fc8ca0add19d385",
   "BTWUSDT-1h-2026-12-15.zip": "9e897a86c54e7668fefebf88cc73dd3a439dd147d497d8291c284a3f7e376fd7",
   "BTWUSDT-1h-2026-12-17.zip": "da6cc2bca052142a918bb4b99051cc8ad688f3a0b60afcbd8f86434f708a25aa",
@@ -2227,7 +2282,7 @@
   "METISUSDT-1h-2026-12-21.zip": "a747fbfe6fc5092364e09ca66cb7e6cc51b7b16b904694cc61d9eb08f2141f9c",
   "METISUSDT-1h-2026-12-22.zip": "211031c2f419be6b18907b31ef120759a6753fd751590b18c6f37807b4606766",
   "METISUSDT-1h-2026-12-24.zip": "5c7d64fed34bef3f55dba0d0f09e05ecd913062b7321288b896da74d133f6d8f",
-  "METISUSDT-1h-2026-12-28.zip": "assente",
+  "METISUSDT-1h-2026-12-28.zip": "b121287fa62a11bc7c213dec8b880450c404ddef2e0e3f6eea402b100b5a0c74",
   "MONUSDT-1h-2026-11-24.zip": "805cce2cdd4f03ad64673cffd58bd653492fc51ad8ad79ebc17548ecbd621e4e",
   "MONUSDT-1h-2026-11-25.zip": "7b77c7d0520aae0f746d1c5fff84124bcec19c92ee1b8d3a7d47e662ece38083",
   "MONUSDT-1h-2026-11-27.zip": "037afbbf19fd41e0d5b361b7ba6739f445ef940a8b748344a3d025c81f6eaea3",
@@ -2245,7 +2300,11 @@
   "ONDOUSDT-1h-2026-12-21.zip": "67561abc6af90bcf80aeb8ad66323d100d3e2858294fc9586e229f45cde208f1",
   "ONDOUSDT-1h-2026-12-22.zip": "df665be0302a65a2d48c163651096d496ab6533f92230a208c2e6d1ec8ad9cf9",
   "ONDOUSDT-1h-2026-12-24.zip": "aa8ef00aa0fa173cebada95cbd84c3972f1cb3b1b75265141ec87c3f3c855fad",
-  "ONDOUSDT-1h-2026-12-28.zip": "assente",
+  "ONDOUSDT-1h-2026-12-28.zip": "dd7a0307c3e546c4dc00819fdca60e0715d4b8b4b0e31d6dbaee4aaef2431b76",
+  "SKYAIUSDT-1h-2026-12-24.zip": "5894a593a7175ce3a7ba344424cd1f3847937fd7a45f078e6615b7a78a8eb843",
+  "SKYAIUSDT-1h-2026-12-25.zip": "799657bf2196ba03426461a025e1fa39baf0df2fa34a1631a1c3a89139d404ba",
+  "SKYAIUSDT-1h-2026-12-26.zip": "13998c5402730e6ff6d5805025cc85074f9b0e5bf19bb4f2beb5d55c83ecd2cf",
+  "SKYAIUSDT-1h-2026-12-27.zip": "df10bf1bb29165218b1b7b6f9ec0058fc883b072c1df37f551e7b2710931285d",
   "SKYUSDT-1h-2026-11-24.zip": "6f01b206d77db9a48f66a8aeaa7eaf386a806e451599cf28a34878c9d1935cad",
   "SKYUSDT-1h-2026-11-25.zip": "044d44a4d16144deb9a287d3fdc884364ef650c014269ed089c955517178eb0b",
   "SKYUSDT-1h-2026-11-27.zip": "565abcd4d3d205f6492b17f8bd30b0d3dee19d00066633b2ab8aacfbb0d1fa8c",
@@ -2258,7 +2317,7 @@
   "SKYUSDT-1h-2026-12-24.zip": "d45a190a1b1b6a977fb36057ffcfa0e231981a7c66cade6ee77fc499818a4db0",
   "SKYUSDT-1h-2026-12-25.zip": "3e7658ea6ea17e84f3cdf72597a3936a9273970f38cab8a9474304861f94dd6c",
   "SKYUSDT-1h-2026-12-26.zip": "ea31e3c7979f0e2f87cf34be221770876329177cdc46ec3692e2c5cc028b015b",
-  "SKYUSDT-1h-2026-12-27.zip": "assente",
+  "SKYUSDT-1h-2026-12-27.zip": "f56a32db3a75f807b0a59461bf1060e2419d9970447a34c63461c8597f6db110",
   "SKYUSDT-1h-2026-12-30.zip": "assente",
   "STRKUSDT-1h-2026-12-08.zip": "bb01953e825e8cef2896dc320bf5e14214b57c200b7abc032eb33c2cc6296677",
   "STRKUSDT-1h-2026-12-09.zip": "049bfdc0bd5225945c08d4ddceef620b658290521d28c43dd0f01085bbe8116e",
@@ -2269,7 +2328,7 @@
   "TACUSDT-1h-2026-12-23.zip": "e48a070ca5fe76f440152b58bee0df580014a298f6573e730908f6f2d5afcbad",
   "TACUSDT-1h-2026-12-24.zip": "3ed4ff1ef64a7156f48a7b884a11aa5a58dc6fa8734f1949621b227baa7a4b72",
   "TACUSDT-1h-2026-12-25.zip": "605887ceab751c3ba2f2a4839e6a467f128b9714616d1d84a8a6249207dc86b8",
-  "TACUSDT-1h-2026-12-28.zip": "assente",
+  "TACUSDT-1h-2026-12-28.zip": "1064594321f484bb02336c913bc5bd71bd7963becf2c1760c7b920faf2e033ec",
   "TACUSDT-1h-2026-12-29.zip": "assente",
   "TAOUSDT-1h-2026-12-18.zip": "32f4a37378e3044482a2d6b927193b8842d9eddb8fe7de263aba6fef871fceff",
   "TAOUSDT-1h-2026-12-19.zip": "87bfdf2527005f8706b218d5f6a0836c211bc0690fab7ceffd984a06044f1d10",
@@ -2302,7 +2361,7 @@
   "VVVUSDT-1h-2026-12-24.zip": "7d42baa1e9b73cc9cadec879be6a58b2f778990184738c11d37389c4de677539",
   "VVVUSDT-1h-2026-12-25.zip": "ae3cfc7a0152c9cbcf32874095716fdec1d3c1304670d60d69c4d650b4d42e17",
   "VVVUSDT-1h-2026-12-26.zip": "5e9fe2993901978ef104177eac2dd5f232ccd6507249e248985403c56b04b017",
-  "VVVUSDT-1h-2026-12-27.zip": "assente",
+  "VVVUSDT-1h-2026-12-27.zip": "a38bf863ba938bd454dc14f19c5e2e709d0b71842187ba37c4e0cc776898cef9",
   "WLFIUSDT-1h-2026-11-26.zip": "31fe43b1f0b920f9cdcc21b77baec61e0aa0654a16cee1b5c296145e79710423",
   "WLFIUSDT-1h-2026-11-27.zip": "9c14ad29607378ec2af1bad1ff1626f856498f35020b98f7faba44979c899c69",
   "WLFIUSDT-1h-2026-11-28.zip": "226c45fae525927d5ab2349c947b13d61526003eca82540fd18699669c6aa768",
@@ -2357,28 +2416,32 @@
   "ZROUSDT-1h-2026-12-24.zip": "80a5c8131ea273d4e309a09a2ac64423c9865589ac667296f018c5b5e82eae93",
   "ZROUSDT-1h-2026-12-25.zip": "ed57372843d07a57e834100949f9685ade0eb6556f6e07e7ee02954895f8b009",
   "ZROUSDT-1h-2026-12-26.zip": "d1ccdf4f69cda0636fe73dcc073a5686939ea1045d4010853cb1104150917fd8",
-  "ZROUSDT-1h-2026-12-27.zip": "assente",
+  "ZROUSDT-1h-2026-12-27.zip": "6fd2ee2be8ab59587ae977d15c930b265b50edd87c331b1d346a4c2e9a5dd28c",
   "1000XECUSDT-1h-2026-12-29.zip": "assente",
   "1000XECUSDT-1h-2026-12-30.zip": "assente",
   "1000XECUSDT-1h-2027-01-01.zip": "assente",
   "1000XECUSDT-1h-2027-01-05.zip": "assente",
-  "BTCUSDT-1h-2027-01-03.zip": "assente",
   "BTCUSDT-1h-2027-01-05.zip": "assente",
+  "BTCUSDT-1h-2027-01-06.zip": "assente",
   "INITUSDT-1h-2026-12-25.zip": "f008fd9b6939770ff190878097d798b2a5806bec2d0b941bf2f71aaa65c1c4d2",
   "INITUSDT-1h-2026-12-26.zip": "552faf062134eab5bc66fc7eaa44c74137c7cf6326ddc3c2ab24d1c263fbadb2",
-  "INITUSDT-1h-2026-12-28.zip": "assente",
+  "INITUSDT-1h-2026-12-28.zip": "60c70b6662b35948f32bef76676d6f0d85f0439bfabb9d387180ef2cee5883df",
   "INITUSDT-1h-2027-01-01.zip": "assente",
   "MANTAUSDT-1h-2026-12-27.zip": "118cfc32b91f3923b7bfe66b92e615d06e35c4cbbf5cd2f76bac4674784ba2b6",
-  "MANTAUSDT-1h-2026-12-28.zip": "assente",
+  "MANTAUSDT-1h-2026-12-28.zip": "24df26dba172440c2e66ef3ed57dca85231dd30691f99c335d193c5acb4f9db6",
   "MANTAUSDT-1h-2026-12-30.zip": "assente",
   "MANTAUSDT-1h-2027-01-03.zip": "assente",
   "MANTRAUSDT-1h-2026-12-25.zip": "9c5ea60476248c163c57e852785266a3e4aeed33184dca7a104e2e3e38f88b31",
   "MANTRAUSDT-1h-2026-12-26.zip": "2fda1d714ca53755f038c3d464960a921955c739930bb998e7975466cccbe121",
-  "MANTRAUSDT-1h-2026-12-28.zip": "assente",
+  "MANTRAUSDT-1h-2026-12-28.zip": "3fbaae4d9809d5e91645cb007740fb1a35c6bbbe8f248a5f5c3209dfffe80439",
   "MANTRAUSDT-1h-2027-01-01.zip": "assente",
   "RVNUSDT-1h-2026-12-25.zip": "3cadca6388c679e8c3b830715e045d7d03a1f3438f9fb3036fb638d257012d76",
   "RVNUSDT-1h-2026-12-26.zip": "35e4563dcbd25180b8b00cdae0ded8e659d22abe0d35f27aad9e710adcea6ade",
-  "RVNUSDT-1h-2026-12-28.zip": "assente",
-  "RVNUSDT-1h-2027-01-01.zip": "assente"
+  "RVNUSDT-1h-2026-12-28.zip": "779b47e900b4e3436f40fb26b827878fb12ae6c9a5b3c2508179e76ba2097362",
+  "RVNUSDT-1h-2027-01-01.zip": "assente",
+  "SKYAIUSDT-1h-2026-12-30.zip": "assente",
+  "SKYAIUSDT-1h-2026-12-31.zip": "assente",
+  "SKYAIUSDT-1h-2027-01-02.zip": "assente",
+  "SKYAIUSDT-1h-2027-01-06.zip": "assente"
  }
 }

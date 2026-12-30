@@ -676,6 +676,8 @@ venduta fino al 43,7% del capitale, 67 giorni con meno di 10 monete vendute; reg
 * **29 dicembre 2026, 04:35 UTC, voce 8** (`ops/results/0898`, `0899`): G1 sul demo 7 ordini, 6 a limite e 1 a mercato, 0 rifiutati; 45 variazioni sotto il minimo (7,1% del conto); scarto fra posizioni vere e volute 7,1%, nessuna moneta
   oltre il 2%. Dalle 02:58 alle 03:02 circa il server del demo di Binance non ha risposto (codice 408): allarme sui due demo, chiuso da solo, nessun ordine toccato. Valore: demo 1.059,21, G1 nel paper 10.899,37, G11 11.298,67, F5 11.569,65;
   secondo demo 997,85. G1 sui dati del mercato vero 1.029,62 (8 ordini), il gemello sui dati del demo 1.013,86. Voce 14: nessun «sì».
+* **30 dicembre 2026, 04:35 UTC, voce 8** (`ops/results/0901`, `0902`): G1 sul demo 24 ordini, tutti a limite, 0 rifiutati; 27 variazioni sotto il minimo (7,2% del conto); scarto fra posizioni vere e volute 7,7%, nessuna moneta
+  oltre il 2%; 8 monete su 57 mancano dal demo (39,5 punti di conto su 300, le più pesanti LIT −9,1% ed ELSA −8,3%).
 
 ### Misura F5, pesi (25 novembre 2026, P36/180)
 Peso massimo per moneta al lunedì 43,7% (BLZ, 5 feb 2024), in settimana 44,9%: mai sopra il 60%. Somma dei pesi in settimana: massimo 397% (8 feb 2021), sopra 300% una volta,
