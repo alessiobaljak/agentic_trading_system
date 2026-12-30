@@ -77,3 +77,22 @@ medie, perdite peggiori, discesa più grande, i controlli), le tre varianti in `
 
 ## Cosa non si guarda
 Risultati di altre prove, registro (tranne i nomi), diario, leve, misure in avanti; niente dal 2025. Finestre e costanti non si ritoccano dopo aver visto i numeri.
+
+## Chiuso prima del calcolo
+Verifica di strategy-researcher del 30 dicembre 2026, senza rendimenti; scelte adottate dalla sessione principale prima del calcolo. Dove precisano il testo sopra, valgono queste.
+
+1. **Media del mercato** `m_s`: ogni giorno `s` della finestra, tutte le monete dell'universo di `t` con il rendimento definito quel giorno, anche quelle poi escluse per finestra incompleta.
+2. **Salienza**: posti sui valori esatti, a parità il giorno più recente; la media dei pesi è sugli `S` giorni; parità di `ST` al confine del quinto: prima la moneta con il volume più alto.
+3. **Quinti**: `q` = parte intera di `n/5` (da 15 a 20); ogni posto pesa `50% / q`, quindi il 50% per lato anche con meno di 100 monete. Un posto non aperto resta vuoto.
+4. **Riferimento**: rendimento semplice della finestra = `chiusura(t-1)/chiusura(t-S-1) - 1`.
+5. **Capitale**: valore del conto all'apertura, dopo il funding di mezzanotte e prima delle spese del giorno, uno solo per tutti gli ordini. Un ordine per moneta: prima riduzioni e chiusure, poi aperture.
+6. **Minimi** sul valore della differenza; cambio di lato = chiusura intera (sempre ammessa) più apertura soggetta al minimo. Un posto vale circa 25 USDT: Bitcoin (minimo 100) non si apre finché il conto non è a circa 4.000 USDT, Ethereum (20) finché non è a circa
+   800. È il vincolo vero di un conto da 1.000 USDT: la regola resta com'è e i casi si contano.
+7. **Moneta finita**: ultimo giorno con volume sopra zero; chiusura a quella chiusura, con spese. Sospensione temporanea: si tiene, valutata all'ultima chiusura, senza funding. Senza apertura o volume il lunedì: non si scambia, la posizione resta com'è.
+8. **Rilanci**: la colonna vecchia finisce come al punto 7; quella nuova è un'altra moneta e rifà 30 giorni di volume e la finestra intera.
+9. **Funding**: regolamento per regolamento da `_regolamenti(base, api=False)`, quantità per apertura dell'ora del regolamento (se manca, ultima chiusura); quello di mezzanotte lo paga la posizione vecchia. Giorni senza il dato vero: stima del pannello, contata.
+10. **Ora di ritardo**: stessi posti, scambio all'apertura dell'ora 01:00, quantità sul conto a quel momento; il funding delle 01:00 resta alla posizione vecchia. Se l'ora manca: apertura del giorno, contata.
+11. **Prezzi peggiori**: solo valutazione (comprate al minimo, vendute al massimo del giorno), si riporta la discesa più grande. Le 10 giornate peggiori: conto alla chiusura, giorno su giorno.
+12. **Ultima settimana**: la serie dell'esame ha 208 settimane composte, fino al 29 dicembre 2024; il 30 e 31 dicembre stanno nella serie giornaliera e nel saldo finale, riportati a parte.
+13. **Periodo chiuso, scritto ora**: stesso codice con le date come parametro, conto nuovo di 1.000 USDT dal primo lunedì del 2025, calendario di C contato sempre dal 4 gennaio 2021.
+14. **Operazione**: dall'apertura di una moneta su un lato alla chiusura o al cambio di lato, netta di spese e funding.
