@@ -1,0 +1,40 @@
+{
+ "329": {
+  "controllo_A_ritardo.csv.gz": 0.0,
+  "controllo_riferimento_giovedi.csv.gz": 0.0,
+  "misure.json": "uguale",
+  "operazioni_A.csv.gz": 0.0,
+  "operazioni_B.csv.gz": 0.0,
+  "operazioni_C.csv.gz": 0.0,
+  "settimane_A.csv.gz": 0.0,
+  "settimane_B.csv.gz": 0.0,
+  "settimane_C.csv.gz": 0.0
+ },
+ "330": {
+  "cancello.json": "uguale",
+  "operazioni_A.csv.gz": 0.0,
+  "operazioni_B.csv.gz": 0.0,
+  "operazioni_C.csv.gz": 0.0,
+  "risultati.json": "diverso (testo)",
+  "settimane_A.csv.gz": 0.0,
+  "settimane_B.csv.gz": 0.0,
+  "settimane_C.csv.gz": 0.0
+ },
+ "331": {
+  "cancello.json": "uguale",
+  "carico.csv.gz": 0.0,
+  "giorni_A.csv.gz": 0.0,
+  "giorni_B.csv.gz": 0.0,
+  "giorni_C.csv.gz": 0.0,
+  "miscela_A_F5T.csv.gz": 0.0,
+  "miscela_A_G1.csv.gz": 0.0,
+  "miscela_B_F5T.csv.gz": 0.0,
+  "miscela_B_G1.csv.gz": 0.0,
+  "miscela_C_F5T.csv.gz": 0.0,
+  "miscela_C_G1.csv.gz": 0.0,
+  "risultati.json": "diverso (testo)",
+  "settimane_A.csv.gz": 0.0,
+  "settimane_B.csv.gz": 0.0,
+  "settimane_C.csv.gz": 0.0
+ }
+}
