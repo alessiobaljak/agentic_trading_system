@@ -260,6 +260,11 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 240 | Uscire dalla borsa a −20% e rientrare a +5% | no | D (14,6% contro 14,4% l'anno: solo 3 uscite in nove anni, può essere fortuna) | non aperto |
 | 241 | Quanto puntare con la formula di Kelly | no | C (3,1% contro 14,4% l'anno: punta troppo poco) | non aperto |
 | 242 | L'incrocio delle medie a 50 e 200 giorni | no | B (10,3% contro 14,4% l'anno con la stessa discesa) | non aperto |
+| 243 | Pacchetti piccoli di azioni pagati in contanti quando una società lascia la borsa | no | F (stessa idea della 216, già provata: non rifatta) | non aperto |
+| 244 | Vendere allo scoperto chi avvisa che consegnerà il bilancio in ritardo | in corso | in calcolo | non aperto |
+| 245 | Comprare il fondo rimasto indietro rispetto ai fondi uguali a lui | in corso | in calcolo | non aperto |
+| 246 | Comprare il fornitore quando il suo grande cliente è salito | in corso | in coda | non aperto |
+| 247 | Fusioni pagate in azioni: comprare la società presa e vendere chi la compra | in corso | in coda | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
