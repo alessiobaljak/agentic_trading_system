@@ -1,0 +1,121 @@
+{
+ "sviluppo": {
+  "2021": {
+   "settimane": 52,
+   "universo_mediana": 100.0,
+   "universo_minimo": 59,
+   "adolescenti_mediana": 43.0,
+   "adolescenti_minimo": 11,
+   "veterane_mediana": 45.5,
+   "veterane_minimo": 32,
+   "contanti_A_B": 0,
+   "contanti_C": 0
+  },
+  "2022": {
+   "settimane": 52,
+   "universo_mediana": 100.0,
+   "universo_minimo": 100,
+   "adolescenti_mediana": 43.0,
+   "adolescenti_minimo": 25,
+   "veterane_mediana": 55.0,
+   "veterane_minimo": 48,
+   "contanti_A_B": 0,
+   "contanti_C": 0
+  },
+  "2023": {
+   "settimane": 52,
+   "universo_mediana": 100.0,
+   "universo_minimo": 100,
+   "adolescenti_mediana": 19.5,
+   "adolescenti_minimo": 14,
+   "veterane_mediana": 77.0,
+   "veterane_minimo": 74,
+   "contanti_A_B": 0,
+   "contanti_C": 0
+  },
+  "2024": {
+   "settimane": 52,
+   "universo_mediana": 100.0,
+   "universo_minimo": 100,
+   "adolescenti_mediana": 22.0,
+   "adolescenti_minimo": 14,
+   "veterane_mediana": 64.0,
+   "veterane_minimo": 53,
+   "contanti_A_B": 0,
+   "contanti_C": 0
+  },
+  "prima_settimana_attiva_A": "2021-01-04"
+ },
+ "senza_le_correzioni_dei_nomi": {
+  "2021": {
+   "settimane": 52,
+   "universo_mediana": 100.0,
+   "universo_minimo": 59,
+   "adolescenti_mediana": 45.0,
+   "adolescenti_minimo": 11,
+   "veterane_mediana": 43.0,
+   "veterane_minimo": 31,
+   "contanti_A_B": 0,
+   "contanti_C": 0
+  },
+  "2022": {
+   "settimane": 52,
+   "universo_mediana": 100.0,
+   "universo_minimo": 100,
+   "adolescenti_mediana": 45.0,
+   "adolescenti_minimo": 25,
+   "veterane_mediana": 53.0,
+   "veterane_minimo": 46,
+   "contanti_A_B": 0,
+   "contanti_C": 0
+  },
+  "2023": {
+   "settimane": 52,
+   "universo_mediana": 100.0,
+   "universo_minimo": 100,
+   "adolescenti_mediana": 20.0,
+   "adolescenti_minimo": 15,
+   "veterane_mediana": 76.0,
+   "veterane_minimo": 73,
+   "contanti_A_B": 0,
+   "contanti_C": 0
+  },
+  "2024": {
+   "settimane": 52,
+   "universo_mediana": 100.0,
+   "universo_minimo": 100,
+   "adolescenti_mediana": 22.0,
+   "adolescenti_minimo": 15,
+   "veterane_mediana": 64.0,
+   "veterane_minimo": 53,
+   "contanti_A_B": 0,
+   "contanti_C": 0
+  },
+  "prima_settimana_attiva_A": "2021-01-04"
+ },
+ "vecchi": {
+  "2019": {
+   "settimane": 27,
+   "universo_mediana": 100.0,
+   "universo_minimo": 100,
+   "adolescenti_mediana": 77.0,
+   "adolescenti_minimo": 38,
+   "veterane_mediana": 16.0,
+   "veterane_minimo": 0,
+   "contanti_A_B": 11,
+   "contanti_C": 0
+  },
+  "2020": {
+   "settimane": 51,
+   "universo_mediana": 100.0,
+   "universo_minimo": 100,
+   "adolescenti_mediana": 31.0,
+   "adolescenti_minimo": 22,
+   "veterane_mediana": 63.0,
+   "veterane_minimo": 51,
+   "contanti_A_B": 0,
+   "contanti_C": 0
+  },
+  "prima_settimana_attiva_A": "2019-09-16"
+ }
+}
