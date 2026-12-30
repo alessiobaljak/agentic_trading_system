@@ -1,0 +1,3549 @@
+{
+ "quando": "2026-12-30 07:49 UTC",
+ "fonte": "https://data-api.binance.vision/api/v3/klines",
+ "fine": "2024-12-31",
+ "coppie": {
+  "BONKUSDT": {
+   "giorni": 383,
+   "dal": "2023-12-15",
+   "al": "2024-12-31",
+   "sha256": "6f2bca03b217da41e3d7e3b61615f61ccbb696f2c66170783beb1de9e926d7ef",
+   "perpetui": [
+    "1000BONKUSDT"
+   ]
+  },
+  "BTTCUSDT": {
+   "giorni": 1072,
+   "dal": "2022-01-25",
+   "al": "2024-12-31",
+   "sha256": "fa5f6a4b76892b6ca4ff26d18511d8c67315ec43abe891044a3e164473c2dfc3",
+   "perpetui": [
+    "1000BTTCUSDT"
+   ]
+  },
+  "1000CATUSDT": {
+   "giorni": 15,
+   "dal": "2024-12-17",
+   "al": "2024-12-31",
+   "sha256": "0354a1ef2b50a0cb541a2b0492d15ddfc9be6d8341ffcef6f2827279bf0c59e2",
+   "perpetui": [
+    "1000CATUSDT"
+   ]
+  },
+  "FLOKIUSDT": {
+   "giorni": 607,
+   "dal": "2023-05-05",
+   "al": "2024-12-31",
+   "sha256": "a68671d97f2c54a4d59298896f43c026b3d552b4db53f83eea47d7522556f0e8",
+   "perpetui": [
+    "1000FLOKIUSDT"
+   ]
+  },
+  "LUNCUSDT": {
+   "giorni": 845,
+   "dal": "2022-09-09",
+   "al": "2024-12-31",
+   "sha256": "e84e07ccafe3a73007f4c97894d48460b36e29609a3c0c66a3737e2f41797589",
+   "perpetui": [
+    "1000LUNCUSDT"
+   ]
+  },
+  "PEPEUSDT": {
+   "giorni": 607,
+   "dal": "2023-05-05",
+   "al": "2024-12-31",
+   "sha256": "7793f91f81e8747580b8af9bf178c07e652cf80ce93cb789a59cd3dffbfe4a80",
+   "perpetui": [
+    "1000PEPEUSDT"
+   ]
+  },
+  "1000SATSUSDT": {
+   "giorni": 386,
+   "dal": "2023-12-12",
+   "al": "2024-12-31",
+   "sha256": "06064ab48b8e90c174b3e9e291f00daa549c9bda2a0d366a48648bfb5ee43b93",
+   "perpetui": [
+    "1000SATSUSDT"
+   ]
+  },
+  "SHIBUSDT": {
+   "giorni": 1332,
+   "dal": "2021-05-10",
+   "al": "2024-12-31",
+   "sha256": "ac056722dae71d167d15db9cc84f69ffaea9f678511c09f521552e6ec9f88310",
+   "perpetui": [
+    "1000SHIBUSDT"
+   ]
+  },
+  "XECUSDT": {
+   "giorni": 1216,
+   "dal": "2021-09-03",
+   "al": "2024-12-31",
+   "sha256": "cc2920f1c695bfc7f2a7d56eac9a2151acb07f689fdfebc5c78110098c01f40e",
+   "perpetui": [
+    "1000XECUSDT"
+   ]
+  },
+  "1INCHUSDT": {
+   "giorni": 1468,
+   "dal": "2020-12-25",
+   "al": "2024-12-31",
+   "sha256": "8f9cf9d71cdf9c6638d1fed867cdbeea6a9fbcf7db076077d8d3534c3332f8c3",
+   "perpetui": [
+    "1INCHUSDT"
+   ]
+  },
+  "1MBABYDOGEUSDT": {
+   "giorni": 107,
+   "dal": "2024-09-16",
+   "al": "2024-12-31",
+   "sha256": "073684a3481dd43f3c39974a50c7f08bd38a88c461634393db2d7efced2c809d",
+   "perpetui": [
+    "1MBABYDOGEUSDT"
+   ]
+  },
+  "AAVEUSDT": {
+   "giorni": 1539,
+   "dal": "2020-10-15",
+   "al": "2024-12-31",
+   "sha256": "3659bc34a7866a3bd81076bcdf8777ad8dcb04ed820719a56889e83b199c6b56",
+   "perpetui": [
+    "AAVEUSDT"
+   ]
+  },
+  "ACEUSDT": {
+   "giorni": 380,
+   "dal": "2023-12-18",
+   "al": "2024-12-31",
+   "sha256": "e417b108d86c1386b5c41a6bce6c5a97c47aa62fb7ff8803f26920c3e235f551",
+   "perpetui": [
+    "ACEUSDT"
+   ]
+  },
+  "ACHUSDT": {
+   "giorni": 1087,
+   "dal": "2022-01-10",
+   "al": "2024-12-31",
+   "sha256": "0c7bb50a2d998a4a4ad5bf47b99bd7e2aeaf53e7aec91bb2bdcfe46929825d81",
+   "perpetui": [
+    "ACHUSDT"
+   ]
+  },
+  "ACTUSDT": {
+   "giorni": 51,
+   "dal": "2024-11-11",
+   "al": "2024-12-31",
+   "sha256": "3e0f9a92149fc2131880399203691de5938fc7cbc873f3d59ea740d426e723a0",
+   "perpetui": [
+    "ACTUSDT"
+   ]
+  },
+  "ACXUSDT": {
+   "giorni": 26,
+   "dal": "2024-12-06",
+   "al": "2024-12-31",
+   "sha256": "287e71be336787c236cc66ad85284907ccaece769bca7fd3cdf2be903993d9e3",
+   "perpetui": [
+    "ACXUSDT"
+   ]
+  },
+  "ADAUSDT": {
+   "giorni": 2451,
+   "dal": "2018-04-17",
+   "al": "2024-12-31",
+   "sha256": "ebbc12132ea5b8f82e37bd8927a867c29e88162055c5c0c64e01254cd9a65597",
+   "perpetui": [
+    "ADAUSDT"
+   ]
+  },
+  "AERGOUSDT": {
+   "giorni": 607,
+   "dal": "2023-05-05",
+   "al": "2024-12-31",
+   "sha256": "da68c432be59b86d1839eac64b3913176dd59232866b4c523d9e3112af42ebc9",
+   "perpetui": [
+    "AERGOUSDT"
+   ]
+  },
+  "AEVOUSDT": {
+   "giorni": 294,
+   "dal": "2024-03-13",
+   "al": "2024-12-31",
+   "sha256": "fefbd6d39f1d050ecc48ade588bbcccae9cfb1030e6da1d767e633f1c88b9511",
+   "perpetui": [
+    "AEVOUSDT"
+   ]
+  },
+  "AGIXUSDT": {
+   "giorni": 501,
+   "dal": "2023-02-17",
+   "al": "2024-07-01",
+   "sha256": "a6c160af6d94f261330c1400d8ce0573853cd7a3509fecf721ac634a590be189",
+   "perpetui": [
+    "AGIXUSDT"
+   ]
+  },
+  "AGLDUSDT": {
+   "giorni": 1184,
+   "dal": "2021-10-05",
+   "al": "2024-12-31",
+   "sha256": "5fe826b5fd94b4203eb1e3d608c5b4146adc865242aeff33e2c40b6f50197d73",
+   "perpetui": [
+    "AGLDUSDT"
+   ]
+  },
+  "AIUSDT": {
+   "giorni": 363,
+   "dal": "2024-01-04",
+   "al": "2024-12-31",
+   "sha256": "5a851170857a454f528dd62cb33f2c8a01153e2494b8de095d365aae1b3f8a1f",
+   "perpetui": [
+    "AIUSDT"
+   ]
+  },
+  "AKROUSDT": {
+   "giorni": 1515,
+   "dal": "2020-11-02",
+   "al": "2024-12-25",
+   "sha256": "8b543742a39a0781cb4c43acf5e2a3808f8718b03e2e1c6acd7a7aa84217ba8a",
+   "perpetui": [
+    "AKROUSDT"
+   ]
+  },
+  "ALGOUSDT": {
+   "giorni": 2020,
+   "dal": "2019-06-22",
+   "al": "2024-12-31",
+   "sha256": "d9222c8874e63bf31c829eda2d42230311b7a86c687701033807e9d7c316d7c9",
+   "perpetui": [
+    "ALGOUSDT"
+   ]
+  },
+  "ALICEUSDT": {
+   "giorni": 1388,
+   "dal": "2021-03-15",
+   "al": "2024-12-31",
+   "sha256": "b5391589628d661fd4fec2edea4d76f35b1b6f1b33ae5773067487464ec4c316",
+   "perpetui": [
+    "ALICEUSDT"
+   ]
+  },
+  "ALPACAUSDT": {
+   "giorni": 1239,
+   "dal": "2021-08-11",
+   "al": "2024-12-31",
+   "sha256": "e853e189976474e2bb1e6ae0df387c0c9fc83e1a2fc2b80d18e21927e4ccf4df",
+   "perpetui": [
+    "ALPACAUSDT"
+   ]
+  },
+  "ALPHAUSDT": {
+   "giorni": 1544,
+   "dal": "2020-10-10",
+   "al": "2024-12-31",
+   "sha256": "35b1c867a9627d01cc0eb9ad7e4ee5e7a191472e9c057bc3b859e4532d632d60",
+   "perpetui": [
+    "ALPHAUSDT"
+   ]
+  },
+  "ALPINEUSDT": {
+   "giorni": 1045,
+   "dal": "2022-02-21",
+   "al": "2024-12-31",
+   "sha256": "0ad63a790f53d55ceb494c4820446808fdbd9d725c28b5304b87169d047e0ed1",
+   "perpetui": [
+    "ALPINEUSDT"
+   ]
+  },
+  "ALTUSDT": {
+   "giorni": 342,
+   "dal": "2024-01-25",
+   "al": "2024-12-31",
+   "sha256": "ac050f7274a9570e0ec3edbf081a0e47cfc47915805b4d7bbe3e0c6d5fb1f647",
+   "perpetui": [
+    "ALTUSDT"
+   ]
+  },
+  "AMBUSDT": {
+   "giorni": 670,
+   "dal": "2023-03-03",
+   "al": "2024-12-31",
+   "sha256": "476d058716173d0c8fe9360ed133ef786415fe52a95390f6a7b54ca4ec66e2b4",
+   "perpetui": [
+    "AMBUSDT"
+   ]
+  },
+  "ANCUSDT": {
+   "giorni": 337,
+   "dal": "2022-01-25",
+   "al": "2022-12-27",
+   "sha256": "6080e9aa106448fc855db9c13761d70dca3bea3e85dfab07c54f4741ccf010cb",
+   "perpetui": [
+    "ANCUSDT"
+   ]
+  },
+  "ANKRUSDT": {
+   "giorni": 1989,
+   "dal": "2019-07-23",
+   "al": "2024-12-31",
+   "sha256": "fcd81c409f8e1b14fc48b258b19be92a9e2b6bae672343ef4d90e53fd34ab2a5",
+   "perpetui": [
+    "ANKRUSDT"
+   ]
+  },
+  "ANTUSDT": {
+   "giorni": 1287,
+   "dal": "2020-08-13",
+   "al": "2024-02-20",
+   "sha256": "b5a31a8648a2a8b002f19bb43ec1b514e6619f4be7883a152475f7a3443c28e8",
+   "perpetui": [
+    "ANTUSDT"
+   ]
+  },
+  "APEUSDT": {
+   "giorni": 1021,
+   "dal": "2022-03-17",
+   "al": "2024-12-31",
+   "sha256": "2b61e06715c351f5e2fd0ea8aed0a3bedcb67016a64fde451d53a491c8913096",
+   "perpetui": [
+    "APEUSDT"
+   ]
+  },
+  "API3USDT": {
+   "giorni": 1076,
+   "dal": "2022-01-21",
+   "al": "2024-12-31",
+   "sha256": "466fc12a08753d57d31bde146ca5928841488e6c4d86398963b7933283577d16",
+   "perpetui": [
+    "API3USDT"
+   ]
+  },
+  "APTUSDT": {
+   "giorni": 805,
+   "dal": "2022-10-19",
+   "al": "2024-12-31",
+   "sha256": "947251f48d7069ada86691470cce56fa638a1b173800c49f1714ef8e84d7fecc",
+   "perpetui": [
+    "APTUSDT"
+   ]
+  },
+  "ARBUSDT": {
+   "giorni": 650,
+   "dal": "2023-03-23",
+   "al": "2024-12-31",
+   "sha256": "acfe26a515d6c2199ea0d420435f1256a0cfcb2e4a505d36902bcd685dc011e5",
+   "perpetui": [
+    "ARBUSDT"
+   ]
+  },
+  "ARKMUSDT": {
+   "giorni": 533,
+   "dal": "2023-07-18",
+   "al": "2024-12-31",
+   "sha256": "97cf6f5ee2df9f77e2b544fdf6128109ea51e1b8f975c0e072f764982275d512",
+   "perpetui": [
+    "ARKMUSDT"
+   ]
+  },
+  "ARKUSDT": {
+   "giorni": 467,
+   "dal": "2023-09-22",
+   "al": "2024-12-31",
+   "sha256": "69f2473d7ade6c7ebddd04ef81e4fa988c7f3483afec5f60e38992b027bcc694",
+   "perpetui": [
+    "ARKUSDT"
+   ]
+  },
+  "ARPAUSDT": {
+   "giorni": 1883,
+   "dal": "2019-11-06",
+   "al": "2024-12-31",
+   "sha256": "7b695782652c133392285205893dae9b1726259606a5ad864da976ac28f84624",
+   "perpetui": [
+    "ARPAUSDT"
+   ]
+  },
+  "ARUSDT": {
+   "giorni": 1328,
+   "dal": "2021-05-14",
+   "al": "2024-12-31",
+   "sha256": "0f3863d8566aef5540dcb660dcccac1e694d1cd216317da713f518af62985367",
+   "perpetui": [
+    "ARUSDT"
+   ]
+  },
+  "ASRUSDT": {
+   "giorni": 1463,
+   "dal": "2020-12-30",
+   "al": "2024-12-31",
+   "sha256": "0c24653b7320a5cb9de22ef310bab82c3e0149d64a732b4fe52b36b20efdc9f7",
+   "perpetui": [
+    "ASRUSDT"
+   ]
+  },
+  "ASTRUSDT": {
+   "giorni": 1038,
+   "dal": "2022-02-28",
+   "al": "2024-12-31",
+   "sha256": "a001dc6581856770d466f58e6539f604495169ec15bbc8f7c7b3f846354d704e",
+   "perpetui": [
+    "ASTRUSDT"
+   ]
+  },
+  "ATAUSDT": {
+   "giorni": 1304,
+   "dal": "2021-06-07",
+   "al": "2024-12-31",
+   "sha256": "9b7b98f279be87abb015cf4625c89bf824f7a0e37bd7ae861894a80568afa067",
+   "perpetui": [
+    "ATAUSDT"
+   ]
+  },
+  "ATOMUSDT": {
+   "giorni": 2074,
+   "dal": "2019-04-29",
+   "al": "2024-12-31",
+   "sha256": "19e8fec9395a045bfcb817300334ace28990f4ce1be05ac5a14275e66fdbf9bc",
+   "perpetui": [
+    "ATOMUSDT"
+   ]
+  },
+  "AUCTIONUSDT": {
+   "giorni": 1160,
+   "dal": "2021-10-29",
+   "al": "2024-12-31",
+   "sha256": "22d9383552c6dff0722885a35e67436a3a7a5aa4d19727f0fdbe0c9a61f2b302",
+   "perpetui": [
+    "AUCTIONUSDT"
+   ]
+  },
+  "AUDIOUSDT": {
+   "giorni": 1531,
+   "dal": "2020-10-23",
+   "al": "2024-12-31",
+   "sha256": "377b0d9527710fcaedd8c31fba35513a5456874e52d5af11a4c9f0631a12817b",
+   "perpetui": [
+    "AUDIOUSDT"
+   ]
+  },
+  "AVAUSDT": {
+   "giorni": 1499,
+   "dal": "2020-11-24",
+   "al": "2024-12-31",
+   "sha256": "425c68f28599f71333f00f77d06ba7fc75904c1077be5cc8f37c24e98a71a5ce",
+   "perpetui": [
+    "AVAUSDT"
+   ]
+  },
+  "AVAXUSDT": {
+   "giorni": 1562,
+   "dal": "2020-09-22",
+   "al": "2024-12-31",
+   "sha256": "40161f8cba5469f2fc6a13d3e24a93965cc996f13a1cc4da317242a7555559ef",
+   "perpetui": [
+    "AVAXUSDT"
+   ]
+  },
+  "AXLUSDT": {
+   "giorni": 306,
+   "dal": "2024-03-01",
+   "al": "2024-12-31",
+   "sha256": "7d5bde2ce1c3346219c9f61f48f962b80d19ee7ce2b0c589049388463eae4937",
+   "perpetui": [
+    "AXLUSDT"
+   ]
+  },
+  "AXSUSDT": {
+   "giorni": 1519,
+   "dal": "2020-11-04",
+   "al": "2024-12-31",
+   "sha256": "989bc9653ef7598998f818a38ea7ff2e8314c9f6c15fee4309e11fe691969106",
+   "perpetui": [
+    "AXSUSDT"
+   ]
+  },
+  "BADGERUSDT": {
+   "giorni": 1401,
+   "dal": "2021-03-02",
+   "al": "2024-12-31",
+   "sha256": "8b2542aec2e7485773373a4b16ace707fb3bc15d19de423f1f51aa61bdc15ad2",
+   "perpetui": [
+    "BADGERUSDT"
+   ]
+  },
+  "BAKEUSDT": {
+   "giorni": 1342,
+   "dal": "2021-04-30",
+   "al": "2024-12-31",
+   "sha256": "e237dd15fa6603fa85a3f0ab2e664d41f250f39c8604bb3ebfc9d5723f8eccb9",
+   "perpetui": [
+    "BAKEUSDT"
+   ]
+  },
+  "BALUSDT": {
+   "giorni": 1604,
+   "dal": "2020-08-11",
+   "al": "2024-12-31",
+   "sha256": "dfae50eee55ac9f013de77510326dbc7534874402b05d3c9175c91a91f31798a",
+   "perpetui": [
+    "BALUSDT"
+   ]
+  },
+  "BANANAUSDT": {
+   "giorni": 165,
+   "dal": "2024-07-20",
+   "al": "2024-12-31",
+   "sha256": "6407be8f50c2e01cb0b7f3c34076746f993b2bf34504e68770df4f62a7aa07df",
+   "perpetui": [
+    "BANANAUSDT"
+   ]
+  },
+  "BANDUSDT": {
+   "giorni": 1932,
+   "dal": "2019-09-18",
+   "al": "2024-12-31",
+   "sha256": "b4f5528f602356594b8683e5c7888292adb093a18fbb805d3432113486800cc8",
+   "perpetui": [
+    "BANDUSDT"
+   ]
+  },
+  "BATUSDT": {
+   "giorni": 2130,
+   "dal": "2019-03-04",
+   "al": "2024-12-31",
+   "sha256": "acccfff70b5a0a5a7a18ccf8b0510b4e29aa5228777db4f781c97b57bbb655ed",
+   "perpetui": [
+    "BATUSDT"
+   ]
+  },
+  "BBUSDT": {
+   "giorni": 233,
+   "dal": "2024-05-13",
+   "al": "2024-12-31",
+   "sha256": "abd0b328abb74f8b5576a27e367f9264c8bb85f2651b87fa00a328c31ef7208e",
+   "perpetui": [
+    "BBUSDT"
+   ]
+  },
+  "BCHUSDT": {
+   "giorni": 1861,
+   "dal": "2019-11-28",
+   "al": "2024-12-31",
+   "sha256": "703ac290437bb96b225788403039b8d6947d4cd1d33d140bfb60ad07aa589607",
+   "perpetui": [
+    "BCHUSDT"
+   ]
+  },
+  "BEAMXUSDT": {
+   "giorni": 414,
+   "dal": "2023-11-14",
+   "al": "2024-12-31",
+   "sha256": "a88bfaad53da39b86e63f98ef8b105e9993f24aabb1568be0d168289e8ac3674",
+   "perpetui": [
+    "BEAMXUSDT"
+   ]
+  },
+  "BELUSDT": {
+   "giorni": 1569,
+   "dal": "2020-09-15",
+   "al": "2024-12-31",
+   "sha256": "c8d6c286c8d433d88c535cab70c6daddb07e3ac77cd8fb564ebef7d5e3af5c5a",
+   "perpetui": [
+    "BELUSDT"
+   ]
+  },
+  "BICOUSDT": {
+   "giorni": 1119,
+   "dal": "2021-12-09",
+   "al": "2024-12-31",
+   "sha256": "444dd7be49d419bc423dd572121d9952fabb0a6b12c29060b381514cb1d86948",
+   "perpetui": [
+    "BICOUSDT"
+   ]
+  },
+  "BLURUSDT": {
+   "giorni": 404,
+   "dal": "2023-11-24",
+   "al": "2024-12-31",
+   "sha256": "9da7583541e61eb8067715123f0177a6c651ef82b5f462714ec985b2153a207b",
+   "perpetui": [
+    "BLURUSDT"
+   ]
+  },
+  "BLZUSDT": {
+   "giorni": 1598,
+   "dal": "2020-08-11",
+   "al": "2024-12-25",
+   "sha256": "2532491dd5a839ad9b846fc2feb645941309aa6be455355c7de51e8076d5ca79",
+   "perpetui": [
+    "BLZUSDT"
+   ]
+  },
+  "BNBUSDT": {
+   "giorni": 2613,
+   "dal": "2017-11-06",
+   "al": "2024-12-31",
+   "sha256": "af701ccffa135e9cd03822d83615bc6ab7de3765099b8b374b8104d5c5b8de0a",
+   "perpetui": [
+    "BNBUSDT"
+   ]
+  },
+  "BNTUSDT": {
+   "giorni": 1791,
+   "dal": "2020-02-06",
+   "al": "2024-12-31",
+   "sha256": "81ce3f838e32ae945868e3dcb7482a375e8a07454a2aa6336b9a8948345c5dbb",
+   "perpetui": [
+    "BNTUSDT"
+   ]
+  },
+  "BNXUSDT": {
+   "giorni": 1149,
+   "dal": "2021-11-04",
+   "al": "2024-12-31",
+   "sha256": "23db85bdf0e661e4ae081ff415dc2874dc6cd9ef9101733ba82385ab68665484",
+   "perpetui": [
+    "BNXUSDT",
+    "BNXUSDT_prima_del_2023-02-22"
+   ]
+  },
+  "BOMEUSDT": {
+   "giorni": 291,
+   "dal": "2024-03-16",
+   "al": "2024-12-31",
+   "sha256": "f76764578c57b752726ff05e02686cd8c10bde9ba963ce56d09220a1e081e017",
+   "perpetui": [
+    "BOMEUSDT"
+   ]
+  },
+  "BONDUSDT": {
+   "giorni": 1114,
+   "dal": "2021-07-05",
+   "al": "2024-07-22",
+   "sha256": "3d75348da82ee1283d195c9cac1fb49545277310cd8dc07e38f019ef84182bb6",
+   "perpetui": [
+    "BONDUSDT"
+   ]
+  },
+  "BSWUSDT": {
+   "giorni": 1017,
+   "dal": "2022-03-21",
+   "al": "2024-12-31",
+   "sha256": "edbf6528514be21da177aebb50b585e5f63d8e789614119ee308ca98b11b0df1",
+   "perpetui": [
+    "BSWUSDT"
+   ]
+  },
+  "BTCSTUSDT": {
+   "giorni": 682,
+   "dal": "2021-01-13",
+   "al": "2022-11-28",
+   "sha256": "ddac81f2f49b30a76dd5f079ea6c7b003ba0ee33f8ee869a81ad850efcf1ae81",
+   "perpetui": [
+    "BTCSTUSDT"
+   ]
+  },
+  "BTCUSDT": {
+   "giorni": 2694,
+   "dal": "2017-08-17",
+   "al": "2024-12-31",
+   "sha256": "e3783fb49eeff9f93f7c1a5fa39f6358a42c23eb7dce9a1e1b826e783a14b7c5",
+   "perpetui": [
+    "BTCUSDT"
+   ]
+  },
+  "BTSUSDT": {
+   "giorni": 1401,
+   "dal": "2020-02-06",
+   "al": "2023-12-07",
+   "sha256": "48e888e622699609d1273570b0e5d8d5bf414f6f0d3b37e1df165eb38b1d9161",
+   "perpetui": [
+    "BTSUSDT"
+   ]
+  },
+  "BTTUSDT": {
+   "giorni": 1083,
+   "dal": "2019-01-31",
+   "al": "2022-01-17",
+   "sha256": "4c1fad45e2da7be1b3257088b0c58314cc87bdf733103b1361a8b6fe4d06401c",
+   "perpetui": [
+    "BTTUSDT"
+   ]
+  },
+  "BZRXUSDT": {
+   "giorni": 477,
+   "dal": "2020-08-31",
+   "al": "2021-12-20",
+   "sha256": "05de4e5c9d776d60e7c4a24f2450f5d46a20a224eff932c8efea9bccb7f59627",
+   "perpetui": [
+    "BZRXUSDT"
+   ]
+  },
+  "C98USDT": {
+   "giorni": 1258,
+   "dal": "2021-07-23",
+   "al": "2024-12-31",
+   "sha256": "3cba2ebc53c7fe80fde5ad096a40b23ada0b12da25cf84f33980a015585d17a8",
+   "perpetui": [
+    "C98USDT"
+   ]
+  },
+  "CAKEUSDT": {
+   "giorni": 1412,
+   "dal": "2021-02-19",
+   "al": "2024-12-31",
+   "sha256": "b54d2c555abc2425047cca3820a1022df8a77118fdea9a45536d66770eeb0617",
+   "perpetui": [
+    "CAKEUSDT"
+   ]
+  },
+  "CATIUSDT": {
+   "giorni": 103,
+   "dal": "2024-09-20",
+   "al": "2024-12-31",
+   "sha256": "1c29f325e65aeec165e91f9cace8b71295e2512937beab85212dea9e1d7927ba",
+   "perpetui": [
+    "CATIUSDT"
+   ]
+  },
+  "CELOUSDT": {
+   "giorni": 1457,
+   "dal": "2021-01-05",
+   "al": "2024-12-31",
+   "sha256": "a56fc041516faaf9a247043d0c90bc67f6a552c33de3aa53d8b4e3ee48e7d7b9",
+   "perpetui": [
+    "CELOUSDT"
+   ]
+  },
+  "CELRUSDT": {
+   "giorni": 2109,
+   "dal": "2019-03-25",
+   "al": "2024-12-31",
+   "sha256": "497b858a7a5edcd318b1e4d76a98a6dc8c23f04e9c187a3486aa406d8dbd1d99",
+   "perpetui": [
+    "CELRUSDT"
+   ]
+  },
+  "CETUSUSDT": {
+   "giorni": 56,
+   "dal": "2024-11-06",
+   "al": "2024-12-31",
+   "sha256": "47af71c8927ca86318c6b7ad8d8060f41ff8b83a4677ae3bf30680a0e4d3e6af",
+   "perpetui": [
+    "CETUSUSDT"
+   ]
+  },
+  "CFXUSDT": {
+   "giorni": 1374,
+   "dal": "2021-03-29",
+   "al": "2024-12-31",
+   "sha256": "5b2dc88e5910bddd11f2fc6423887ab8900cf3dad2871d8f0f9a3f42ad9bcd75",
+   "perpetui": [
+    "CFXUSDT"
+   ]
+  },
+  "CHESSUSDT": {
+   "giorni": 1167,
+   "dal": "2021-10-22",
+   "al": "2024-12-31",
+   "sha256": "d28c50dcf9fb8f301dbb6127de11d1ae66f8058f535bc765e5c68f44de039393",
+   "perpetui": [
+    "CHESSUSDT"
+   ]
+  },
+  "CHRUSDT": {
+   "giorni": 1700,
+   "dal": "2020-05-07",
+   "al": "2024-12-31",
+   "sha256": "8c2a532719e70ee22c2789cbad07b659acb74e086bcaf29cdf3e14604aa2377a",
+   "perpetui": [
+    "CHRUSDT"
+   ]
+  },
+  "CHZUSDT": {
+   "giorni": 1944,
+   "dal": "2019-09-06",
+   "al": "2024-12-31",
+   "sha256": "d5ab4060d3bce2f093aa5502e18ceae5e8073e891cc02e6b6844468e1d38eede",
+   "perpetui": [
+    "CHZUSDT"
+   ]
+  },
+  "CKBUSDT": {
+   "giorni": 1436,
+   "dal": "2021-01-26",
+   "al": "2024-12-31",
+   "sha256": "59a2056d3f47e48432fc33358a0c0a11ba5aed7fcd3f6d10a441c8bc77e096fd",
+   "perpetui": [
+    "CKBUSDT"
+   ]
+  },
+  "COCOSUSDT": {
+   "giorni": 1375,
+   "dal": "2019-08-21",
+   "al": "2023-05-29",
+   "sha256": "80350bb9c4a587dd1ee11f79e33ef21b16384b8eead0e0ffdd2d32b4079de5a2",
+   "perpetui": [
+    "COCOSUSDT"
+   ]
+  },
+  "COMBOUSDT": {
+   "giorni": 579,
+   "dal": "2023-06-02",
+   "al": "2024-12-31",
+   "sha256": "884a05aab563a0dc69a8d613704ca5254784b238263897ed2262f89d015d5342",
+   "perpetui": [
+    "COMBOUSDT"
+   ]
+  },
+  "COMPUSDT": {
+   "giorni": 1651,
+   "dal": "2020-06-25",
+   "al": "2024-12-31",
+   "sha256": "5b6412aa64df2e7c3809a2ce0caf6f73744a7cccee9e9d35a34cd5f3ed95cf6d",
+   "perpetui": [
+    "COMPUSDT"
+   ]
+  },
+  "COSUSDT": {
+   "giorni": 1978,
+   "dal": "2019-08-03",
+   "al": "2024-12-31",
+   "sha256": "bb05ab7c48576f3563faf9ce48c91e4749dc34740d57fff0713ccae7a3e19f89",
+   "perpetui": [
+    "COSUSDT"
+   ]
+  },
+  "COTIUSDT": {
+   "giorni": 1771,
+   "dal": "2020-02-26",
+   "al": "2024-12-31",
+   "sha256": "c6df884da6ff51f781b24fc67a49285afed86e1281bf94cca71160f48b0745c4",
+   "perpetui": [
+    "COTIUSDT"
+   ]
+  },
+  "COWUSDT": {
+   "giorni": 56,
+   "dal": "2024-11-06",
+   "al": "2024-12-31",
+   "sha256": "98dc3c17c4399db4c399ac162b099f0ecfb64aedb294b6e828f083aac2e1d6d1",
+   "perpetui": [
+    "COWUSDT"
+   ]
+  },
+  "CRVUSDT": {
+   "giorni": 1600,
+   "dal": "2020-08-15",
+   "al": "2024-12-31",
+   "sha256": "31758076fd889ea4c65968dfc408327164fc64d7b0e742684b3ff2c4b87eb28f",
+   "perpetui": [
+    "CRVUSDT"
+   ]
+  },
+  "CTKUSDT": {
+   "giorni": 1527,
+   "dal": "2020-10-27",
+   "al": "2024-12-31",
+   "sha256": "e0fb490ab045574d81e45de31a18c76948e4560bfa8f52e0c32d7eddaba0c7ef",
+   "perpetui": [
+    "CTKUSDT",
+    "CTKUSDT_prima_del_2025-04-30"
+   ]
+  },
+  "CTSIUSDT": {
+   "giorni": 1714,
+   "dal": "2020-04-23",
+   "al": "2024-12-31",
+   "sha256": "1233f6f07e770b7acfcf3fe0ab198401fdb1a7de0f72cc6b87b9959871cfd28f",
+   "perpetui": [
+    "CTSIUSDT"
+   ]
+  },
+  "CVCUSDT": {
+   "giorni": 1801,
+   "dal": "2019-08-27",
+   "al": "2024-12-31",
+   "sha256": "767f73e05e368aabf92ac2335ba09fb90c7c89074974a872f10b7d8711d60d6a",
+   "perpetui": [
+    "CVCUSDT",
+    "CVCUSDT_prima_del_2025-05-16"
+   ]
+  },
+  "CVXUSDT": {
+   "giorni": 1105,
+   "dal": "2021-12-23",
+   "al": "2024-12-31",
+   "sha256": "6cd86c730f40e2de420091a401b6ce0554af5089031c533585a68ccdb919c3a4",
+   "perpetui": [
+    "CVXUSDT",
+    "CVXUSDT_prima_del_2025-07-23"
+   ]
+  },
+  "CYBERUSDT": {
+   "giorni": 505,
+   "dal": "2023-08-15",
+   "al": "2024-12-31",
+   "sha256": "e595681e4af99877ec20a461eb6c2db2a94fe732c2b81d860f64a4108fbc2557",
+   "perpetui": [
+    "CYBERUSDT"
+   ]
+  },
+  "DARUSDT": {
+   "giorni": 1154,
+   "dal": "2021-11-04",
+   "al": "2024-12-31",
+   "sha256": "c477bca000875f22f30e5d4b28944e194adfc3926ca0ae428a89723393888755",
+   "perpetui": [
+    "DARUSDT"
+   ]
+  },
+  "DASHUSDT": {
+   "giorni": 2106,
+   "dal": "2019-03-28",
+   "al": "2024-12-31",
+   "sha256": "539baecfa5fc6045467bb61d7e3a9026b4cc06c7beee6fb1d256d6de5d97fa1f",
+   "perpetui": [
+    "DASHUSDT"
+   ]
+  },
+  "DEGOUSDT": {
+   "giorni": 1393,
+   "dal": "2021-03-10",
+   "al": "2024-12-31",
+   "sha256": "d3c92e75f15ad8d30bccd3bf1adcf71271837242081299dac5f2132722cccd5f",
+   "perpetui": [
+    "DEGOUSDT"
+   ]
+  },
+  "DENTUSDT": {
+   "giorni": 1954,
+   "dal": "2019-08-27",
+   "al": "2024-12-31",
+   "sha256": "0858402085d705b4dec1d73498654ce51be01caf153e783deef01f87dce6223e",
+   "perpetui": [
+    "DENTUSDT"
+   ]
+  },
+  "DEXEUSDT": {
+   "giorni": 1258,
+   "dal": "2021-07-23",
+   "al": "2024-12-31",
+   "sha256": "9748c14571bbdaa4d85813415dc1e5ae79df3c84bd8454c9858b0ab607e42bb9",
+   "perpetui": [
+    "DEXEUSDT"
+   ]
+  },
+  "DFUSDT": {
+   "giorni": 1195,
+   "dal": "2021-09-24",
+   "al": "2024-12-31",
+   "sha256": "468b12580656332cd0f4d2a04953f33117cfaf83b0c9ba4300b914e30d6ee24f",
+   "perpetui": [
+    "DFUSDT"
+   ]
+  },
+  "DGBUSDT": {
+   "giorni": 1626,
+   "dal": "2020-07-20",
+   "al": "2024-12-31",
+   "sha256": "196e09381b2efa133279e208491ee757df6d90497d21f4796abb34a42710b9aa",
+   "perpetui": [
+    "DGBUSDT"
+   ]
+  },
+  "DIAUSDT": {
+   "giorni": 1580,
+   "dal": "2020-09-04",
+   "al": "2024-12-31",
+   "sha256": "df98114dad439b02ae83346fb2e94c54148dea3fdd52b4fff2e043f25b8e76ea",
+   "perpetui": [
+    "DIAUSDT"
+   ]
+  },
+  "DODOUSDT": {
+   "giorni": 1412,
+   "dal": "2021-02-19",
+   "al": "2024-12-31",
+   "sha256": "24a5a83a85ec60a2b39d55923cbc82e105865336bee6431b9e6e695d77ef0d87",
+   "perpetui": [
+    "DODOUSDT"
+   ]
+  },
+  "DOGEUSDT": {
+   "giorni": 2007,
+   "dal": "2019-07-05",
+   "al": "2024-12-31",
+   "sha256": "802a68713b5d4114467ea3b94e2b40c90283dc36b88b6f92a8031c2d59cf9c56",
+   "perpetui": [
+    "DOGEUSDT"
+   ]
+  },
+  "DOGSUSDT": {
+   "giorni": 128,
+   "dal": "2024-08-26",
+   "al": "2024-12-31",
+   "sha256": "811e00257b8fd48022b99f60232c369b3d7664f45544cbf5798b959536a499cc",
+   "perpetui": [
+    "DOGSUSDT"
+   ]
+  },
+  "DOTUSDT": {
+   "giorni": 1597,
+   "dal": "2020-08-18",
+   "al": "2024-12-31",
+   "sha256": "c759fe2c7b7ed20647496c79549aae40158f728e47dc2a963a383018cba9d0d8",
+   "perpetui": [
+    "DOTUSDT"
+   ]
+  },
+  "DUSKUSDT": {
+   "giorni": 1990,
+   "dal": "2019-07-22",
+   "al": "2024-12-31",
+   "sha256": "00cb5e787b34c0823251397cae4bea384a0adf0e0eefc89b88076b81d8a47f47",
+   "perpetui": [
+    "DUSKUSDT"
+   ]
+  },
+  "DYDXUSDT": {
+   "giorni": 1210,
+   "dal": "2021-09-09",
+   "al": "2024-12-31",
+   "sha256": "db3c29b4dc85d9aabece94c257c933d8e00d81f2c43f7bf6d3f610d05f7092ce",
+   "perpetui": [
+    "DYDXUSDT"
+   ]
+  },
+  "DYMUSDT": {
+   "giorni": 330,
+   "dal": "2024-02-06",
+   "al": "2024-12-31",
+   "sha256": "3f53a107d0f6154c7de84b36fc7ae5e278a5e13a6284a0c5377d9d2972cd676c",
+   "perpetui": [
+    "DYMUSDT"
+   ]
+  },
+  "EDUUSDT": {
+   "giorni": 614,
+   "dal": "2023-04-28",
+   "al": "2024-12-31",
+   "sha256": "fc8ef676dd6bebdef0f1af5f7f68d40b034879333993b94a086bd8921a109c69",
+   "perpetui": [
+    "EDUUSDT"
+   ]
+  },
+  "EGLDUSDT": {
+   "giorni": 1581,
+   "dal": "2020-09-03",
+   "al": "2024-12-31",
+   "sha256": "2a4960a68c3410d6124b3709cc6ef9969c257d1c68fb286adaa05811428cf8c8",
+   "perpetui": [
+    "EGLDUSDT"
+   ]
+  },
+  "EIGENUSDT": {
+   "giorni": 92,
+   "dal": "2024-10-01",
+   "al": "2024-12-31",
+   "sha256": "1b40c2c6c7e696e9287a3e45314cdfad49f8873d51aff72282b3587688582761",
+   "perpetui": [
+    "EIGENUSDT"
+   ]
+  },
+  "ENAUSDT": {
+   "giorni": 274,
+   "dal": "2024-04-02",
+   "al": "2024-12-31",
+   "sha256": "e320d0af8af79b63ba93d61d5847b94202d2949395a5e27c6053c959fbfb9922",
+   "perpetui": [
+    "ENAUSDT"
+   ]
+  },
+  "ENJUSDT": {
+   "giorni": 2085,
+   "dal": "2019-04-18",
+   "al": "2024-12-31",
+   "sha256": "532284fa8137c87287f0014add55cb609a9a9d38df607c5d1effde16537924df",
+   "perpetui": [
+    "ENJUSDT"
+   ]
+  },
+  "ENSUSDT": {
+   "giorni": 1148,
+   "dal": "2021-11-10",
+   "al": "2024-12-31",
+   "sha256": "1ab8c7e4557edb0285c5b0d20c6027ae34c349113b0b5b4a0daaa440cbcaf163",
+   "perpetui": [
+    "ENSUSDT"
+   ]
+  },
+  "EOSUSDT": {
+   "giorni": 2410,
+   "dal": "2018-05-28",
+   "al": "2024-12-31",
+   "sha256": "6a566cf446660f50b562dd1ec8ec786dc96d643af05a20330091ddbe8738f367",
+   "perpetui": [
+    "EOSUSDT"
+   ]
+  },
+  "ETCUSDT": {
+   "giorni": 2395,
+   "dal": "2018-06-12",
+   "al": "2024-12-31",
+   "sha256": "f0aebfe29fd567e3800de5ba31ebb17b7462c471ec465ded4242387a934a4a50",
+   "perpetui": [
+    "ETCUSDT"
+   ]
+  },
+  "ETHFIUSDT": {
+   "giorni": 289,
+   "dal": "2024-03-18",
+   "al": "2024-12-31",
+   "sha256": "3a04ba4829c01c2ac0849a5d5feaf5d6e76f6792279a4f12b7f66b2454b7fe49",
+   "perpetui": [
+    "ETHFIUSDT"
+   ]
+  },
+  "ETHUSDT": {
+   "giorni": 2694,
+   "dal": "2017-08-17",
+   "al": "2024-12-31",
+   "sha256": "fe0fad4d445b2b6ca01037113d5beb24044feec8cdcf4decdef2fe8ce0544594",
+   "perpetui": [
+    "ETHUSDT"
+   ]
+  },
+  "FETUSDT": {
+   "giorni": 2134,
+   "dal": "2019-02-28",
+   "al": "2024-12-31",
+   "sha256": "f4d0e026610fd2befbc46b5fcb5fcf551555d8977af19b7486828848aa2b8532",
+   "perpetui": [
+    "FETUSDT"
+   ]
+  },
+  "FIDAUSDT": {
+   "giorni": 1189,
+   "dal": "2021-09-30",
+   "al": "2024-12-31",
+   "sha256": "649e04153070611a83418c7b327ca6272139eb5bf5467d2b36b71aef5bef963d",
+   "perpetui": [
+    "FIDAUSDT"
+   ]
+  },
+  "FILUSDT": {
+   "giorni": 1539,
+   "dal": "2020-10-15",
+   "al": "2024-12-31",
+   "sha256": "360bb95ea0acffffcdf93860566150ca1a24df7f5096026dbd6172f78ea59678",
+   "perpetui": [
+    "FILUSDT"
+   ]
+  },
+  "FIOUSDT": {
+   "giorni": 1580,
+   "dal": "2020-09-04",
+   "al": "2024-12-31",
+   "sha256": "0adf682005ee4b879776fa6d58fe56882cec7ac1a5054fb7170bf02484b73d7d",
+   "perpetui": [
+    "FIOUSDT"
+   ]
+  },
+  "FISUSDT": {
+   "giorni": 1400,
+   "dal": "2021-03-03",
+   "al": "2024-12-31",
+   "sha256": "13dfe44307e79a0b6b07c466f815db5716a407d8267b94496b02b6c3302c987f",
+   "perpetui": [
+    "FISUSDT"
+   ]
+  },
+  "FLMUSDT": {
+   "giorni": 1556,
+   "dal": "2020-09-28",
+   "al": "2024-12-31",
+   "sha256": "31bd477b8301223f6b509f7df0962dd03a20bc37f1e577f535d22e92a8943855",
+   "perpetui": [
+    "FLMUSDT"
+   ]
+  },
+  "FLOWUSDT": {
+   "giorni": 1251,
+   "dal": "2021-07-30",
+   "al": "2024-12-31",
+   "sha256": "b96f5b3a1eaf322fd94c9f9f01b45bea7b1cbce348a03d5c3bd333c1ebfc4362",
+   "perpetui": [
+    "FLOWUSDT"
+   ]
+  },
+  "FLUXUSDT": {
+   "giorni": 1118,
+   "dal": "2021-12-10",
+   "al": "2024-12-31",
+   "sha256": "a42c6702fae5854098263a3a03fd692c34901c462e7c25f2e01a7aa973ad14cf",
+   "perpetui": [
+    "FLUXUSDT"
+   ]
+  },
+  "FORTHUSDT": {
+   "giorni": 1349,
+   "dal": "2021-04-23",
+   "al": "2024-12-31",
+   "sha256": "45e23254add312d072e1fe97e86b6c9ebb5f05eb32a269040d65a9dcebb31e62",
+   "perpetui": [
+    "FORTHUSDT"
+   ]
+  },
+  "FRONTUSDT": {
+   "giorni": 1059,
+   "dal": "2021-10-04",
+   "al": "2024-08-27",
+   "sha256": "7d16e7785de4ce408c0aeb21af7cde2896a98037e6b2dc300daa442fd174f3b8",
+   "perpetui": [
+    "FRONTUSDT"
+   ]
+  },
+  "FTMUSDT": {
+   "giorni": 2031,
+   "dal": "2019-06-11",
+   "al": "2024-12-31",
+   "sha256": "cac4173ffeefa519a289f7d48d449f279ee09b85925b0a279e885945ac8d2063",
+   "perpetui": [
+    "FTMUSDT"
+   ]
+  },
+  "FTTUSDT": {
+   "giorni": 1529,
+   "dal": "2019-12-20",
+   "al": "2024-12-31",
+   "sha256": "896505696bf7d0b2ce717561705eff35f50f1d0b15ed0fa318f82628332950b4",
+   "perpetui": [
+    "FTTUSDT"
+   ]
+  },
+  "FUNUSDT": {
+   "giorni": 1954,
+   "dal": "2019-08-27",
+   "al": "2024-12-31",
+   "sha256": "d7cd0c1eac272f1e1c5c617bbfa1d80cab62cc361467586c46175acd315d083e",
+   "perpetui": [
+    "FUNUSDT"
+   ]
+  },
+  "FXSUSDT": {
+   "giorni": 1118,
+   "dal": "2021-12-10",
+   "al": "2024-12-31",
+   "sha256": "bae28d4dd9b4f6aee4a6c050efd55bfec663ae9e7105bcd5a2a31d4603cdbb5a",
+   "perpetui": [
+    "FXSUSDT"
+   ]
+  },
+  "GALAUSDT": {
+   "giorni": 1206,
+   "dal": "2021-09-13",
+   "al": "2024-12-31",
+   "sha256": "69daacde181150175c858f8e6113a21c23a6ca54d4f7d41263645c53f76d5ea9",
+   "perpetui": [
+    "GALAUSDT"
+   ]
+  },
+  "GALUSDT": {
+   "giorni": 803,
+   "dal": "2022-05-05",
+   "al": "2024-07-15",
+   "sha256": "f7d0f5bef5d2b98653e18b49f1a7f5e32e6dae3cf7602ab4447a2a1efe37be96",
+   "perpetui": [
+    "GALUSDT"
+   ]
+  },
+  "GASUSDT": {
+   "giorni": 656,
+   "dal": "2023-03-17",
+   "al": "2024-12-31",
+   "sha256": "a378ede96cb0aeddd6fd41441a492095f83583a158cdc3bc1ac34e53af16a96d",
+   "perpetui": [
+    "GASUSDT"
+   ]
+  },
+  "GHSTUSDT": {
+   "giorni": 1230,
+   "dal": "2021-08-20",
+   "al": "2024-12-31",
+   "sha256": "d1032702e70cb098318bb8e31b15be41b2558c299476f15ff6e358cc1ae40c07",
+   "perpetui": [
+    "GHSTUSDT"
+   ]
+  },
+  "GLMRUSDT": {
+   "giorni": 1086,
+   "dal": "2022-01-11",
+   "al": "2024-12-31",
+   "sha256": "823d5b770731101e30f72f95721c1b0c19c3e5c05ae1677117c336686f5b971a",
+   "perpetui": [
+    "GLMRUSDT"
+   ]
+  },
+  "GLMUSDT": {
+   "giorni": 656,
+   "dal": "2023-03-17",
+   "al": "2024-12-31",
+   "sha256": "3eee43ed3ce968ac21d298fc9c214eb59367f5f24eb41d3933661433ed19b79c",
+   "perpetui": [
+    "GLMUSDT"
+   ]
+  },
+  "GMTUSDT": {
+   "giorni": 1029,
+   "dal": "2022-03-09",
+   "al": "2024-12-31",
+   "sha256": "f1625b847a0a3045745d669697f6b487fa9251dc4cbfdb06c2570d5792acb5af",
+   "perpetui": [
+    "GMTUSDT"
+   ]
+  },
+  "GMXUSDT": {
+   "giorni": 819,
+   "dal": "2022-10-05",
+   "al": "2024-12-31",
+   "sha256": "e90a59e6d75684f5beb115b92c155bc6196b3ca32da298c57257ce19554fe122",
+   "perpetui": [
+    "GMXUSDT"
+   ]
+  },
+  "GRTUSDT": {
+   "giorni": 1476,
+   "dal": "2020-12-17",
+   "al": "2024-12-31",
+   "sha256": "eb0fa67572ef7c2c436efbd2ba08306a8d0d4aed6986682ff8d272195d794ddb",
+   "perpetui": [
+    "GRTUSDT"
+   ]
+  },
+  "GTCUSDT": {
+   "giorni": 1301,
+   "dal": "2021-06-10",
+   "al": "2024-12-31",
+   "sha256": "85272be778113736a1a1506402cdac341b3366e2b3eaaa9e7c17eb7941f71499",
+   "perpetui": [
+    "GTCUSDT"
+   ]
+  },
+  "GUSDT": {
+   "giorni": 166,
+   "dal": "2024-07-19",
+   "al": "2024-12-31",
+   "sha256": "038d9c8f9002a930fa3af929ddc1bdff78901c059f9e04d034529e9460b2fbdf",
+   "perpetui": [
+    "GUSDT"
+   ]
+  },
+  "HBARUSDT": {
+   "giorni": 1921,
+   "dal": "2019-09-29",
+   "al": "2024-12-31",
+   "sha256": "ee2e3604c1a7ef2f7d91fa8425741bc3a0af65abec30a1db18451e5869786647",
+   "perpetui": [
+    "HBARUSDT"
+   ]
+  },
+  "HFTUSDT": {
+   "giorni": 786,
+   "dal": "2022-11-07",
+   "al": "2024-12-31",
+   "sha256": "c94a61b36b680674e5712022c6ae383faf92f530cc90b305173fed8d7c8ec074",
+   "perpetui": [
+    "HFTUSDT"
+   ]
+  },
+  "HIFIUSDT": {
+   "giorni": 720,
+   "dal": "2023-01-12",
+   "al": "2024-12-31",
+   "sha256": "6a47388fbab6312ae0399517ec087d7d85a0770f5788b188e0e4bf40d5786151",
+   "perpetui": [
+    "HIFIUSDT"
+   ]
+  },
+  "HIGHUSDT": {
+   "giorni": 1111,
+   "dal": "2021-12-17",
+   "al": "2024-12-31",
+   "sha256": "cece679db68791d85100a913305079925cfee42890423a472efd5f0942137dc2",
+   "perpetui": [
+    "HIGHUSDT"
+   ]
+  },
+  "HIVEUSDT": {
+   "giorni": 1710,
+   "dal": "2020-04-27",
+   "al": "2024-12-31",
+   "sha256": "4e2a0c58fd679388a477f053feb6d1c80cb5027a427ef2a52f76c699d8b52b70",
+   "perpetui": [
+    "HIVEUSDT"
+   ]
+  },
+  "HMSTRUSDT": {
+   "giorni": 97,
+   "dal": "2024-09-26",
+   "al": "2024-12-31",
+   "sha256": "3056e0d68b8991671ebc3794fb71dbbd7aee6565f7341b75709c5c770bec2237",
+   "perpetui": [
+    "HMSTRUSDT"
+   ]
+  },
+  "HNTUSDT": {
+   "giorni": 751,
+   "dal": "2020-09-24",
+   "al": "2022-10-14",
+   "sha256": "5c2d80620c998c4c64cf86be7f797b9ce8b0509ce3f331203ca1a67e810f6195",
+   "perpetui": [
+    "HNTUSDT"
+   ]
+  },
+  "HOOKUSDT": {
+   "giorni": 762,
+   "dal": "2022-12-01",
+   "al": "2024-12-31",
+   "sha256": "fac1323cd5d26fedf8960c90935fee911665f5325efe66926ec82a681763822a",
+   "perpetui": [
+    "HOOKUSDT"
+   ]
+  },
+  "HOTUSDT": {
+   "giorni": 2144,
+   "dal": "2019-02-18",
+   "al": "2024-12-31",
+   "sha256": "086b6f154d2da6371fb4bae52e12862a452145a03d8396ddcb9dfee2327b35a2",
+   "perpetui": [
+    "HOTUSDT"
+   ]
+  },
+  "ICPUSDT": {
+   "giorni": 1331,
+   "dal": "2021-05-11",
+   "al": "2024-12-31",
+   "sha256": "53e1fbe9ceff5ac0f4a40bbf39d3d825646fa5022381e6d1877b475836c75db2",
+   "perpetui": [
+    "ICPUSDT"
+   ]
+  },
+  "ICXUSDT": {
+   "giorni": 2394,
+   "dal": "2018-06-13",
+   "al": "2024-12-31",
+   "sha256": "d0ee8a4c3656871b43564923f3bd95a0c9ea0ba029223d4a3d228b0feca6b3e5",
+   "perpetui": [
+    "ICXUSDT"
+   ]
+  },
+  "IDEXUSDT": {
+   "giorni": 1210,
+   "dal": "2021-09-09",
+   "al": "2024-12-31",
+   "sha256": "6bfa78b2eac97288dcf81fc5bdd2c99c9290231b6cedc14e3d3423a95aab5b4e",
+   "perpetui": [
+    "IDEXUSDT"
+   ]
+  },
+  "IDUSDT": {
+   "giorni": 651,
+   "dal": "2023-03-22",
+   "al": "2024-12-31",
+   "sha256": "ab2d656c1ba54ee23e5e4a48d10734d6196e992f70e6a4ab03d2a467310fde81",
+   "perpetui": [
+    "IDUSDT"
+   ]
+  },
+  "ILVUSDT": {
+   "giorni": 1197,
+   "dal": "2021-09-22",
+   "al": "2024-12-31",
+   "sha256": "fca3388a09f528575598c2bc1887e1596535f5e8d2ae2476bb99fa8a16d652c7",
+   "perpetui": [
+    "ILVUSDT"
+   ]
+  },
+  "IMXUSDT": {
+   "giorni": 1087,
+   "dal": "2022-01-10",
+   "al": "2024-12-31",
+   "sha256": "6f2270f2a79451a85a85a046380b756282b71342ad4628334dba45537fbf8c48",
+   "perpetui": [
+    "IMXUSDT"
+   ]
+  },
+  "INJUSDT": {
+   "giorni": 1533,
+   "dal": "2020-10-21",
+   "al": "2024-12-31",
+   "sha256": "b0269c592f632ac04392ccff1ca10be724ce959019dace6fdb2fd872c73628b8",
+   "perpetui": [
+    "INJUSDT"
+   ]
+  },
+  "IOSTUSDT": {
+   "giorni": 2112,
+   "dal": "2019-03-22",
+   "al": "2024-12-31",
+   "sha256": "75161d56985f433a28cb47ba57285f247df54c874719e207c1a236b6f3b2429d",
+   "perpetui": [
+    "IOSTUSDT"
+   ]
+  },
+  "IOTAUSDT": {
+   "giorni": 2407,
+   "dal": "2018-05-31",
+   "al": "2024-12-31",
+   "sha256": "9eb90bbfbfd12e3ccd5ef96661baf603c490b2cc4bae352259b823203b6b4eef",
+   "perpetui": [
+    "IOTAUSDT"
+   ]
+  },
+  "IOTXUSDT": {
+   "giorni": 1875,
+   "dal": "2019-11-14",
+   "al": "2024-12-31",
+   "sha256": "3eb517c87bfa7a7a2df2f7d2a52b51bac21b4c5c3e99f3410b00a8a0ae6453d4",
+   "perpetui": [
+    "IOTXUSDT"
+   ]
+  },
+  "IOUSDT": {
+   "giorni": 204,
+   "dal": "2024-06-11",
+   "al": "2024-12-31",
+   "sha256": "4c034135f4f0c8049f5fb193b2c3e20b6d8f8d818aab820dbc965fbc560a3e00",
+   "perpetui": [
+    "IOUSDT"
+   ]
+  },
+  "JASMYUSDT": {
+   "giorni": 1136,
+   "dal": "2021-11-22",
+   "al": "2024-12-31",
+   "sha256": "182a525d21758a9b377be23f9b36474250fe1ddad79941fa9a5845f3fa95f045",
+   "perpetui": [
+    "JASMYUSDT"
+   ]
+  },
+  "JOEUSDT": {
+   "giorni": 1100,
+   "dal": "2021-12-28",
+   "al": "2024-12-31",
+   "sha256": "6eeb50b2d27b7aa4bf5f676707a2e6ae785ed1610aefe24b89c79b4fc2495207",
+   "perpetui": [
+    "JOEUSDT"
+   ]
+  },
+  "JSTUSDT": {
+   "giorni": 1604,
+   "dal": "2020-08-11",
+   "al": "2024-12-31",
+   "sha256": "58a7ec3a6053b72e6ce173310860c4da2e743b2bf89db7e9160f203b66449bff",
+   "perpetui": [
+    "JSTUSDT"
+   ]
+  },
+  "JTOUSDT": {
+   "giorni": 391,
+   "dal": "2023-12-07",
+   "al": "2024-12-31",
+   "sha256": "b593c82a8400d6eebde70dcd6141628476e53791799e521b509138e955ea4053",
+   "perpetui": [
+    "JTOUSDT"
+   ]
+  },
+  "JUPUSDT": {
+   "giorni": 336,
+   "dal": "2024-01-31",
+   "al": "2024-12-31",
+   "sha256": "14e8f8f1e3de7476399aaea9977e8eba88bd881e67c2496fb2ca0875c3941133",
+   "perpetui": [
+    "JUPUSDT"
+   ]
+  },
+  "KAIAUSDT": {
+   "giorni": 62,
+   "dal": "2024-10-31",
+   "al": "2024-12-31",
+   "sha256": "d57bd9075541be8140093936133ac7978098f9a09eb3afdaefa6c8572b56ea98",
+   "perpetui": [
+    "KAIAUSDT"
+   ]
+  },
+  "KAVAUSDT": {
+   "giorni": 1895,
+   "dal": "2019-10-25",
+   "al": "2024-12-31",
+   "sha256": "420372d248432cc7a8edfb8273c1fcd7340c665e29ed2a1e613351511bb1d0fd",
+   "perpetui": [
+    "KAVAUSDT"
+   ]
+  },
+  "KDAUSDT": {
+   "giorni": 1027,
+   "dal": "2022-03-11",
+   "al": "2024-12-31",
+   "sha256": "1e8169a1bee63e001acc7b191358fe15f9c17a1c347d953923cc619b2f7cce4d",
+   "perpetui": [
+    "KDAUSDT"
+   ]
+  },
+  "KEEPUSDT": {
+   "giorni": 245,
+   "dal": "2021-06-17",
+   "al": "2022-02-16",
+   "sha256": "5adca77c8e73418e71cedb1a377cab69844f4ed3d40f7d7a98620c4d72b5f97f",
+   "perpetui": [
+    "KEEPUSDT"
+   ]
+  },
+  "KEYUSDT": {
+   "giorni": 1906,
+   "dal": "2019-08-27",
+   "al": "2024-12-10",
+   "sha256": "a030f53c4c9d58e4edf6e5d5af71fda8569a2e1f6b88592179298c8f5fdeebb8",
+   "perpetui": [
+    "KEYUSDT"
+   ]
+  },
+  "KLAYUSDT": {
+   "giorni": 1225,
+   "dal": "2021-06-24",
+   "al": "2024-10-30",
+   "sha256": "2227cf2f258399ac0d1f16e13b03c434c7cb01b7a2d51146ebdcff2c146acd47",
+   "perpetui": [
+    "KLAYUSDT"
+   ]
+  },
+  "KNCUSDT": {
+   "giorni": 1664,
+   "dal": "2020-06-12",
+   "al": "2024-12-31",
+   "sha256": "e01e4523d7f96d60d106023fb78b813f39a80f679c5d0904f9c33799f681f382",
+   "perpetui": [
+    "KNCUSDT"
+   ]
+  },
+  "KSMUSDT": {
+   "giorni": 1580,
+   "dal": "2020-09-04",
+   "al": "2024-12-31",
+   "sha256": "49c92faa19d8f71da5a7325f4e8959c6d5ccc7193ded94ad433e8946ac8c9cf6",
+   "perpetui": [
+    "KSMUSDT"
+   ]
+  },
+  "LDOUSDT": {
+   "giorni": 968,
+   "dal": "2022-05-09",
+   "al": "2024-12-31",
+   "sha256": "0c205857ad49cdd9e4ee1e61c4fddb20060fc73f052489701c7f8469f86c6c90",
+   "perpetui": [
+    "LDOUSDT"
+   ]
+  },
+  "LENDUSDT": {
+   "giorni": 151,
+   "dal": "2020-05-15",
+   "al": "2020-10-12",
+   "sha256": "7f6ff1704cac33a1152402ff153508ed8b62f7b45753af9a5d862fe6dfa8f59f",
+   "perpetui": [
+    "LENDUSDT"
+   ]
+  },
+  "LEVERUSDT": {
+   "giorni": 903,
+   "dal": "2022-07-13",
+   "al": "2024-12-31",
+   "sha256": "8796dcbe05cd1de1b6cfce4394085eb90ab2bb20e200afd3bea30a4e0661acc5",
+   "perpetui": [
+    "LEVERUSDT"
+   ]
+  },
+  "LINAUSDT": {
+   "giorni": 1385,
+   "dal": "2021-03-18",
+   "al": "2024-12-31",
+   "sha256": "008440584380592c07be1089f9cad660c55391407395e5c9462d54264495a937",
+   "perpetui": [
+    "LINAUSDT"
+   ]
+  },
+  "LINKUSDT": {
+   "giorni": 2177,
+   "dal": "2019-01-16",
+   "al": "2024-12-31",
+   "sha256": "f8726cab746386fdb65e94ae9f5ff41f9592349d229a86b76eb5ba5eca5cbae1",
+   "perpetui": [
+    "LINKUSDT"
+   ]
+  },
+  "LISTAUSDT": {
+   "giorni": 195,
+   "dal": "2024-06-20",
+   "al": "2024-12-31",
+   "sha256": "3363ae1a5263eb6b0af7ac31973387f8e1aa8810023ca432c2761c9909a86842",
+   "perpetui": [
+    "LISTAUSDT"
+   ]
+  },
+  "LITUSDT": {
+   "giorni": 1427,
+   "dal": "2021-02-04",
+   "al": "2024-12-31",
+   "sha256": "81b380bed70e1cf4560da4f4f6811de264a1c295c8a29783e7fabf2da8a1ebe7",
+   "perpetui": [
+    "LITUSDT",
+    "LITUSDT_prima_del_2025-12-23"
+   ]
+  },
+  "LOKAUSDT": {
+   "giorni": 1077,
+   "dal": "2022-01-20",
+   "al": "2024-12-31",
+   "sha256": "d1f07a5fe7a967a4a7a32a98cf0bafd6e58daf3fb8bb7ab00a2084985a2ae23e",
+   "perpetui": [
+    "LOKAUSDT"
+   ]
+  },
+  "LOOMUSDT": {
+   "giorni": 522,
+   "dal": "2023-03-24",
+   "al": "2024-08-26",
+   "sha256": "d313ce8b92021cf4d92200db81a4cc2fa02ebef49f03bfee960ba268065de79f",
+   "perpetui": [
+    "LOOMUSDT"
+   ]
+  },
+  "LPTUSDT": {
+   "giorni": 1314,
+   "dal": "2021-05-28",
+   "al": "2024-12-31",
+   "sha256": "4f5697974c20af3c7c6c69190f22dd0bfb1b86905e973dda43d95f62537a484e",
+   "perpetui": [
+    "LPTUSDT"
+   ]
+  },
+  "LQTYUSDT": {
+   "giorni": 673,
+   "dal": "2023-02-28",
+   "al": "2024-12-31",
+   "sha256": "2f3cf13cf4b94f6aad7835ea79dce7e76e294a2c26048bb73919cacf85fd59cd",
+   "perpetui": [
+    "LQTYUSDT"
+   ]
+  },
+  "LRCUSDT": {
+   "giorni": 1664,
+   "dal": "2020-06-12",
+   "al": "2024-12-31",
+   "sha256": "5e6cee99202086ca7dfc537008ddcdbc045c759293e6239873a8bca60b7a2f3c",
+   "perpetui": [
+    "LRCUSDT"
+   ]
+  },
+  "LSKUSDT": {
+   "giorni": 1791,
+   "dal": "2020-02-06",
+   "al": "2024-12-31",
+   "sha256": "7185934943bfc2a39c4f41208827f29ffb723769dea152105f0f65c6f408e619",
+   "perpetui": [
+    "LSKUSDT"
+   ]
+  },
+  "LTCUSDT": {
+   "giorni": 2576,
+   "dal": "2017-12-13",
+   "al": "2024-12-31",
+   "sha256": "91f6d40a06c4dae076e09494a1fbfa6762be511d73a1b53b710f5a1f2b18799c",
+   "perpetui": [
+    "LTCUSDT"
+   ]
+  },
+  "LUMIAUSDT": {
+   "giorni": 75,
+   "dal": "2024-10-18",
+   "al": "2024-12-31",
+   "sha256": "d9af9b4fbe3b7efba3b4df8321883175fda9cee51b9b2f1c2387f0b354b33e60",
+   "perpetui": [
+    "LUMIAUSDT"
+   ]
+  },
+  "LUNAUSDT": {
+   "giorni": 1577,
+   "dal": "2020-08-21",
+   "al": "2024-12-31",
+   "sha256": "76eefb6fe88727d8f55d22fa8876e1f39bfb6b18c0e87639ca19560f553ff82d",
+   "perpetui": [
+    "LUNAUSDT"
+   ]
+  },
+  "MAGICUSDT": {
+   "giorni": 751,
+   "dal": "2022-12-12",
+   "al": "2024-12-31",
+   "sha256": "21b154d0e87f36767d3c2fd1321823843254ca0fce859216cdd2f7b87a091c9a",
+   "perpetui": [
+    "MAGICUSDT"
+   ]
+  },
+  "MANAUSDT": {
+   "giorni": 1609,
+   "dal": "2020-08-06",
+   "al": "2024-12-31",
+   "sha256": "97296f63bbf2180876474c0da3708fd6751cde93ee86432fdc3d91f42d5b7d31",
+   "perpetui": [
+    "MANAUSDT"
+   ]
+  },
+  "MANTAUSDT": {
+   "giorni": 349,
+   "dal": "2024-01-18",
+   "al": "2024-12-31",
+   "sha256": "9265114a29223af5ea4624636b2eb1cb606ee37d4d1df593f0e7fb1870a17332",
+   "perpetui": [
+    "MANTAUSDT"
+   ]
+  },
+  "MASKUSDT": {
+   "giorni": 1317,
+   "dal": "2021-05-25",
+   "al": "2024-12-31",
+   "sha256": "79d4e1d32c53dac78a056ab5c79835990e01d5df47f30bdda757d0f702a32a91",
+   "perpetui": [
+    "MASKUSDT"
+   ]
+  },
+  "MATICUSDT": {
+   "giorni": 1965,
+   "dal": "2019-04-26",
+   "al": "2024-09-10",
+   "sha256": "1e596afff9846e89da8b177b320f4d19d98b97d5ae2bf88e831a2da756542ca4",
+   "perpetui": [
+    "MATICUSDT"
+   ]
+  },
+  "MAVUSDT": {
+   "giorni": 553,
+   "dal": "2023-06-28",
+   "al": "2024-12-31",
+   "sha256": "c83262294d725a3b4ac0170e2dcad7f4357d73be6ec5957130a393cfbfa49be4",
+   "perpetui": [
+    "MAVUSDT"
+   ]
+  },
+  "MBLUSDT": {
+   "giorni": 1776,
+   "dal": "2020-02-21",
+   "al": "2024-12-31",
+   "sha256": "8256e92050e94b405b25ad44e10150bb73207e35d05a2caf79ee976951895994",
+   "perpetui": [
+    "MBLUSDT"
+   ]
+  },
+  "MBOXUSDT": {
+   "giorni": 1231,
+   "dal": "2021-08-19",
+   "al": "2024-12-31",
+   "sha256": "d6a1d1ea34b36009e3a594930e1956b4acd3343886ba6dd25550b43e49718fbe",
+   "perpetui": [
+    "MBOXUSDT"
+   ]
+  },
+  "MDTUSDT": {
+   "giorni": 1671,
+   "dal": "2020-06-05",
+   "al": "2024-12-31",
+   "sha256": "bcd4f0651b942fd7060514a79d90712ad4d882f2a4491f39a6167dfa8c69e933",
+   "perpetui": [
+    "MDTUSDT"
+   ]
+  },
+  "MEMEUSDT": {
+   "giorni": 425,
+   "dal": "2023-11-03",
+   "al": "2024-12-31",
+   "sha256": "66b2d295939e33298f689bb35dea9112741e5dba9be5009487712f12b14122fe",
+   "perpetui": [
+    "MEMEUSDT"
+   ]
+  },
+  "METISUSDT": {
+   "giorni": 296,
+   "dal": "2024-03-11",
+   "al": "2024-12-31",
+   "sha256": "4961f173adba6317ba0f9d7d0c417e56df085fa2b54abea4ee716f7afd8c5ae1",
+   "perpetui": [
+    "METISUSDT"
+   ]
+  },
+  "MEUSDT": {
+   "giorni": 22,
+   "dal": "2024-12-10",
+   "al": "2024-12-31",
+   "sha256": "7e7742f053330ba94ec785656d1a6e233bcfb8381f34023f5f9f483cb85c06bc",
+   "perpetui": [
+    "MEUSDT"
+   ]
+  },
+  "MINAUSDT": {
+   "giorni": 1240,
+   "dal": "2021-08-10",
+   "al": "2024-12-31",
+   "sha256": "15a3fecc6794715cb99d84c45f58bc8e94f4946a54f608581097b00b3a53aa09",
+   "perpetui": [
+    "MINAUSDT"
+   ]
+  },
+  "MKRUSDT": {
+   "giorni": 1623,
+   "dal": "2020-07-23",
+   "al": "2024-12-31",
+   "sha256": "b882ed7568f2c84c9d51b6137814d3d6e0f236a19989a8eee191647b7e6a4b03",
+   "perpetui": [
+    "MKRUSDT"
+   ]
+  },
+  "MLNUSDT": {
+   "giorni": 1276,
+   "dal": "2021-07-05",
+   "al": "2024-12-31",
+   "sha256": "5bdf6348ce1d2b3dfa95ec6238d3f8c4ab210dade38d1012a87dab5357e1ac8c",
+   "perpetui": [
+    "MLNUSDT"
+   ]
+  },
+  "MOVEUSDT": {
+   "giorni": 23,
+   "dal": "2024-12-09",
+   "al": "2024-12-31",
+   "sha256": "45e459ba4fbfaf751b3f20fe983fd46eaa8644436d0ad339bcfaacf3b6e07de8",
+   "perpetui": [
+    "MOVEUSDT"
+   ]
+  },
+  "MOVRUSDT": {
+   "giorni": 1150,
+   "dal": "2021-11-08",
+   "al": "2024-12-31",
+   "sha256": "3ac1f6d6e5e406881a3aed8082fbef18967f7a518a80c3470fc90a6ae3b0708d",
+   "perpetui": [
+    "MOVRUSDT"
+   ]
+  },
+  "MTLUSDT": {
+   "giorni": 1958,
+   "dal": "2019-08-23",
+   "al": "2024-12-31",
+   "sha256": "efab6ef947ebbf4e34f96e45163ac5aa6e9973abffc5c9a72ed81f5bb84a4b54",
+   "perpetui": [
+    "MTLUSDT"
+   ]
+  },
+  "NEARUSDT": {
+   "giorni": 1540,
+   "dal": "2020-10-14",
+   "al": "2024-12-31",
+   "sha256": "1e1174f1cc9b42f719c0888ee2a8237a845dc246027559502061e28c07dbfbc9",
+   "perpetui": [
+    "NEARUSDT"
+   ]
+  },
+  "NEIROUSDT": {
+   "giorni": 107,
+   "dal": "2024-09-16",
+   "al": "2024-12-31",
+   "sha256": "1646ac3d05304744c60c974c96f1c1d3859125a0e4520954664c0352dc472c75",
+   "perpetui": [
+    "NEIROUSDT"
+   ]
+  },
+  "NEOUSDT": {
+   "giorni": 2599,
+   "dal": "2017-11-20",
+   "al": "2024-12-31",
+   "sha256": "846f28243bf76a02a10f3c5fbc3d4bb2e3b8fcfad7f5efa685b7777fdb5aba07",
+   "perpetui": [
+    "NEOUSDT"
+   ]
+  },
+  "NFPUSDT": {
+   "giorni": 371,
+   "dal": "2023-12-27",
+   "al": "2024-12-31",
+   "sha256": "3e8adbd57c0668427d5a4fe18db0628c91d5fd9140944461fd8a95410229ff8f",
+   "perpetui": [
+    "NFPUSDT"
+   ]
+  },
+  "NKNUSDT": {
+   "giorni": 1909,
+   "dal": "2019-10-11",
+   "al": "2024-12-31",
+   "sha256": "2b004261f0408fe3b495af36350211748476b4a25b4904af472143a964ab0359",
+   "perpetui": [
+    "NKNUSDT"
+   ]
+  },
+  "NMRUSDT": {
+   "giorni": 1596,
+   "dal": "2020-08-19",
+   "al": "2024-12-31",
+   "sha256": "c0b686aa73e734112915d3de5b595252d307fb3c32865980d7e0b62525723a67",
+   "perpetui": [
+    "NMRUSDT"
+   ]
+  },
+  "NOTUSDT": {
+   "giorni": 230,
+   "dal": "2024-05-16",
+   "al": "2024-12-31",
+   "sha256": "d8575a241ccf29122d2e4aa6e8f381d3d71dce46642b37783250928dde28ae55",
+   "perpetui": [
+    "NOTUSDT"
+   ]
+  },
+  "NTRNUSDT": {
+   "giorni": 449,
+   "dal": "2023-10-10",
+   "al": "2024-12-31",
+   "sha256": "cdc85769cbed4d8d42602b7f9c126c0dd12c8395e57993aa06b4f2632ec1481d",
+   "perpetui": [
+    "NTRNUSDT"
+   ]
+  },
+  "NULSUSDT": {
+   "giorni": 2354,
+   "dal": "2018-07-23",
+   "al": "2024-12-31",
+   "sha256": "aaec309cdd62e233d9c86ac2c9ae85bfc75b4da28b7855691849e2f2eec81a16",
+   "perpetui": [
+    "NULSUSDT"
+   ]
+  },
+  "NUUSDT": {
+   "giorni": 258,
+   "dal": "2021-06-04",
+   "al": "2022-02-16",
+   "sha256": "fe6983e86618a6a2c7293d5d00c6e61f86f5e6bb0876136abd767f473a7fdbb2",
+   "perpetui": [
+    "NUUSDT"
+   ]
+  },
+  "OCEANUSDT": {
+   "giorni": 1413,
+   "dal": "2020-08-19",
+   "al": "2024-07-01",
+   "sha256": "f63fe710e9978a735c8a8235cc0a7263cf0c8bb7ddd8b692b1ba5d633b12241d",
+   "perpetui": [
+    "OCEANUSDT"
+   ]
+  },
+  "OGNUSDT": {
+   "giorni": 1819,
+   "dal": "2020-01-09",
+   "al": "2024-12-31",
+   "sha256": "90d755435f3dc25c2b778826b3a72c544af5d35208c098d8935814b4dfa6a5f2",
+   "perpetui": [
+    "OGNUSDT"
+   ]
+  },
+  "OGUSDT": {
+   "giorni": 1463,
+   "dal": "2020-12-30",
+   "al": "2024-12-31",
+   "sha256": "33f18f7dbc91d67395d6121745b8fedfe7cc23bb085e3bc9a2ed05eda1017810",
+   "perpetui": [
+    "OGUSDT"
+   ]
+  },
+  "OMGUSDT": {
+   "giorni": 1903,
+   "dal": "2019-04-03",
+   "al": "2024-06-17",
+   "sha256": "3c58a9dc7df9010f41013d665aebb61b3d3b38726aceb7b80e358194ef827125",
+   "perpetui": [
+    "OMGUSDT"
+   ]
+  },
+  "OMNIUSDT": {
+   "giorni": 259,
+   "dal": "2024-04-17",
+   "al": "2024-12-31",
+   "sha256": "41465e53dfa206856499e28dd4a9127a8ef25ba807b5c838acd36569556ec051",
+   "perpetui": [
+    "OMNIUSDT"
+   ]
+  },
+  "OMUSDT": {
+   "giorni": 1395,
+   "dal": "2021-03-08",
+   "al": "2024-12-31",
+   "sha256": "fd7c22367ecaf57440d1960fab46d8c8ee398a7cb7af8ddcddd71ce5565d3bb9",
+   "perpetui": [
+    "OMUSDT"
+   ]
+  },
+  "ONEUSDT": {
+   "giorni": 2041,
+   "dal": "2019-06-01",
+   "al": "2024-12-31",
+   "sha256": "12ab69e706b0b85623919c357efa9c639426404af69edb301e88c3c155fd9eed",
+   "perpetui": [
+    "ONEUSDT"
+   ]
+  },
+  "ONGUSDT": {
+   "giorni": 2146,
+   "dal": "2019-02-16",
+   "al": "2024-12-31",
+   "sha256": "e79bf25dd9fb5624ccac28ccb4b2f449b2093847c4e6d8109d914eff51668ebe",
+   "perpetui": [
+    "ONGUSDT"
+   ]
+  },
+  "ONTUSDT": {
+   "giorni": 2399,
+   "dal": "2018-06-08",
+   "al": "2024-12-31",
+   "sha256": "08bbb6043e0e584315953de1521b3a014b0407c3dac14dc1b358003f79be5dd9",
+   "perpetui": [
+    "ONTUSDT"
+   ]
+  },
+  "OPUSDT": {
+   "giorni": 945,
+   "dal": "2022-06-01",
+   "al": "2024-12-31",
+   "sha256": "b01acce8d2f3960584c472d75c09dcd81f0e53a210c70f2e5fec2b490e0d71ea",
+   "perpetui": [
+    "OPUSDT"
+   ]
+  },
+  "ORCAUSDT": {
+   "giorni": 26,
+   "dal": "2024-12-06",
+   "al": "2024-12-31",
+   "sha256": "dec09d310c332a60852d73030b3ed2983bfa498107d4ea18046f4daef9bdc2ba",
+   "perpetui": [
+    "ORCAUSDT"
+   ]
+  },
+  "ORDIUSDT": {
+   "giorni": 421,
+   "dal": "2023-11-07",
+   "al": "2024-12-31",
+   "sha256": "116718b5298238cf5a01d8275b52dbd60b46381d8b6b0ecdbbfc6da645473388",
+   "perpetui": [
+    "ORDIUSDT"
+   ]
+  },
+  "OXTUSDT": {
+   "giorni": 1563,
+   "dal": "2020-09-21",
+   "al": "2024-12-31",
+   "sha256": "ecb192d5c85fbf4db1d7b5b566027838410bdaef95e1db441802476c4a45ce02",
+   "perpetui": [
+    "OXTUSDT"
+   ]
+  },
+  "PENDLEUSDT": {
+   "giorni": 548,
+   "dal": "2023-07-03",
+   "al": "2024-12-31",
+   "sha256": "1fbdf7202905c828ccab35f62597a2d89d4e21df5c951284a7ff4c8ef2774c0b",
+   "perpetui": [
+    "PENDLEUSDT"
+   ]
+  },
+  "PENGUUSDT": {
+   "giorni": 15,
+   "dal": "2024-12-17",
+   "al": "2024-12-31",
+   "sha256": "cb8cee8ddbd791c7c8103f98a67e779fe4e7fe483fec36286b862174564c17a3",
+   "perpetui": [
+    "PENGUUSDT"
+   ]
+  },
+  "PEOPLEUSDT": {
+   "giorni": 1105,
+   "dal": "2021-12-23",
+   "al": "2024-12-31",
+   "sha256": "b9708cfbb7c62ab80b75c8888dc5a3801ee01b74c3007e91964d121e032b34a0",
+   "perpetui": [
+    "PEOPLEUSDT"
+   ]
+  },
+  "PERPUSDT": {
+   "giorni": 1384,
+   "dal": "2021-03-19",
+   "al": "2024-12-31",
+   "sha256": "418c498925c72bcc91dfd7ae3945a099a3299dc3343fc69fb43824f13d7afb09",
+   "perpetui": [
+    "PERPUSDT"
+   ]
+  },
+  "PHAUSDT": {
+   "giorni": 1286,
+   "dal": "2021-06-25",
+   "al": "2024-12-31",
+   "sha256": "d1fcee30d704dfeb846d5d8d493ad465762523c7ea563ed70608badbee1de6c9",
+   "perpetui": [
+    "PHAUSDT"
+   ]
+  },
+  "PHBUSDT": {
+   "giorni": 775,
+   "dal": "2022-11-18",
+   "al": "2024-12-31",
+   "sha256": "f5b6e312c281e98a542dae413551009b8077e6c74b900302bfea0bcae2610b89",
+   "perpetui": [
+    "PHBUSDT"
+   ]
+  },
+  "PIXELUSDT": {
+   "giorni": 317,
+   "dal": "2024-02-19",
+   "al": "2024-12-31",
+   "sha256": "139b3e71812a9bd99a425608af28d381c6aa6647e46c6cc20ecf5edb2a83a932",
+   "perpetui": [
+    "PIXELUSDT"
+   ]
+  },
+  "PNUTUSDT": {
+   "giorni": 51,
+   "dal": "2024-11-11",
+   "al": "2024-12-31",
+   "sha256": "e96c9bab807ba2c35dab8ea5db43a41c0a02ea478f115bd0c1a7f3a4e58a7be5",
+   "perpetui": [
+    "PNUTUSDT"
+   ]
+  },
+  "POLUSDT": {
+   "giorni": 110,
+   "dal": "2024-09-13",
+   "al": "2024-12-31",
+   "sha256": "1c344f0a18111332166499b1a6bcf86d2b3b54115dcbf13d66e7e4df30051ee6",
+   "perpetui": [
+    "POLUSDT"
+   ]
+  },
+  "POLYXUSDT": {
+   "giorni": 807,
+   "dal": "2022-10-17",
+   "al": "2024-12-31",
+   "sha256": "5be5ebff69b26e4622156718119483de761b5d3b808692ca57288ae83b34b2f6",
+   "perpetui": [
+    "POLYXUSDT"
+   ]
+  },
+  "PORTALUSDT": {
+   "giorni": 307,
+   "dal": "2024-02-29",
+   "al": "2024-12-31",
+   "sha256": "bb2c1b3b3de29cd989609653f44967532803c613cc079ea93421fbd72e7d5c91",
+   "perpetui": [
+    "PORTALUSDT"
+   ]
+  },
+  "POWRUSDT": {
+   "giorni": 1141,
+   "dal": "2021-11-17",
+   "al": "2024-12-31",
+   "sha256": "2a77322b5330265412ce66f834b982450ec72a007b2de88504a120facc8aa817",
+   "perpetui": [
+    "POWRUSDT"
+   ]
+  },
+  "PROMUSDT": {
+   "giorni": 656,
+   "dal": "2023-03-17",
+   "al": "2024-12-31",
+   "sha256": "31eb5370490f1c7c6086c1e3b67fd2f0725f80c0ab21ef1ff7276323faef669b",
+   "perpetui": [
+    "PROMUSDT"
+   ]
+  },
+  "PUNDIXUSDT": {
+   "giorni": 1363,
+   "dal": "2021-04-09",
+   "al": "2024-12-31",
+   "sha256": "b72c4ef77fdb17c0fc31a5168117a7b00f171e096d3f92d4854f69804ee70118",
+   "perpetui": [
+    "PUNDIXUSDT"
+   ]
+  },
+  "PYTHUSDT": {
+   "giorni": 334,
+   "dal": "2024-02-02",
+   "al": "2024-12-31",
+   "sha256": "90af17378ab561a33380ab2867bfaf5ff6bf8402f9efa53f29191c70e4f47f88",
+   "perpetui": [
+    "PYTHUSDT"
+   ]
+  },
+  "QNTUSDT": {
+   "giorni": 1252,
+   "dal": "2021-07-29",
+   "al": "2024-12-31",
+   "sha256": "790d4e21c0de6defada223817ccbb4d77e024491ee569064f206d1589312f63e",
+   "perpetui": [
+    "QNTUSDT"
+   ]
+  },
+  "QTUMUSDT": {
+   "giorni": 2480,
+   "dal": "2018-03-19",
+   "al": "2024-12-31",
+   "sha256": "8975e6fe1abab7a7b76d2a35f30c09db6de387d3fb9b2eec98808331e8cfdc3d",
+   "perpetui": [
+    "QTUMUSDT"
+   ]
+  },
+  "QUICKUSDT": {
+   "giorni": 1234,
+   "dal": "2021-08-13",
+   "al": "2024-12-31",
+   "sha256": "ce12c82a8e16ab55d23ffa7fd7ee9e5a30a3bc07b0d19e09716639ff47e52958",
+   "perpetui": [
+    "QUICKUSDT"
+   ]
+  },
+  "RADUSDT": {
+   "giorni": 1182,
+   "dal": "2021-10-07",
+   "al": "2024-12-31",
+   "sha256": "02d6b2e1bf2991cb8bf8e226be123aeeb6f322ec3f32ecd2b508728cf09e3e89",
+   "perpetui": [
+    "RADUSDT"
+   ]
+  },
+  "RAREUSDT": {
+   "giorni": 1178,
+   "dal": "2021-10-11",
+   "al": "2024-12-31",
+   "sha256": "5fec3d912ddcc47e83e0efd286c8700a55c656a4730758addc9273a3a3eb293d",
+   "perpetui": [
+    "RAREUSDT"
+   ]
+  },
+  "RAYUSDT": {
+   "giorni": 1240,
+   "dal": "2021-08-10",
+   "al": "2024-12-31",
+   "sha256": "1ffc4bdeab8dd95f221ed0c5763848471c9f2fc6211df2eedb133ee4b8185ccc",
+   "perpetui": [
+    "RAYUSDT"
+   ]
+  },
+  "RDNTUSDT": {
+   "giorni": 643,
+   "dal": "2023-03-30",
+   "al": "2024-12-31",
+   "sha256": "f1a70b6eae663680f2b23ad8825b4f3055a7365f228125d3cf5ddb3b10278448",
+   "perpetui": [
+    "RDNTUSDT"
+   ]
+  },
+  "REEFUSDT": {
+   "giorni": 1337,
+   "dal": "2020-12-29",
+   "al": "2024-08-26",
+   "sha256": "9be605b940fe4118f05977e247d844ad472c015e0103326e3c380df12528de21",
+   "perpetui": [
+    "REEFUSDT"
+   ]
+  },
+  "REIUSDT": {
+   "giorni": 973,
+   "dal": "2022-05-04",
+   "al": "2024-12-31",
+   "sha256": "6df043e9c78f2cda57a2886f214b139f8ab26bc659103eeb578bb531cc6cf9b8",
+   "perpetui": [
+    "REIUSDT"
+   ]
+  },
+  "RENDERUSDT": {
+   "giorni": 159,
+   "dal": "2024-07-26",
+   "al": "2024-12-31",
+   "sha256": "266fbec251c7adb27bfee110f3f23c7635f5ea1768aaad54687b6c188823ac28",
+   "perpetui": [
+    "RENDERUSDT"
+   ]
+  },
+  "RENUSDT": {
+   "giorni": 1904,
+   "dal": "2019-09-25",
+   "al": "2024-12-10",
+   "sha256": "fe4ed294b898cab2711dd51ffd1d67036bd8d93e124251cc2c46871e3b22eebc",
+   "perpetui": [
+    "RENUSDT"
+   ]
+  },
+  "REZUSDT": {
+   "giorni": 246,
+   "dal": "2024-04-30",
+   "al": "2024-12-31",
+   "sha256": "6555183dc7b5b91a11f7ba58a04a30d47be0519de6b613e6aeedd94b338e8a06",
+   "perpetui": [
+    "REZUSDT"
+   ]
+  },
+  "RIFUSDT": {
+   "giorni": 1455,
+   "dal": "2021-01-07",
+   "al": "2024-12-31",
+   "sha256": "604e48c308d233c88d23c9730e438c1a420431b99889612789f99df3f698c316",
+   "perpetui": [
+    "RIFUSDT"
+   ]
+  },
+  "RLCUSDT": {
+   "giorni": 1875,
+   "dal": "2019-11-14",
+   "al": "2024-12-31",
+   "sha256": "20185dbaf3e17e10ddbc750aa2091fe881b211fdd4bf5b9553c2155426585850",
+   "perpetui": [
+    "RLCUSDT"
+   ]
+  },
+  "RNDRUSDT": {
+   "giorni": 969,
+   "dal": "2021-11-27",
+   "al": "2024-07-22",
+   "sha256": "4e60d6d85267efc29e3cb457153ba40d8e38cfee2d5728065d830db0c6b7f490",
+   "perpetui": [
+    "RNDRUSDT"
+   ]
+  },
+  "RONINUSDT": {
+   "giorni": 331,
+   "dal": "2024-02-05",
+   "al": "2024-12-31",
+   "sha256": "07e00e5520bc95e996727f64ad39b7417293ab4e5425620f6aad86b081fd948c",
+   "perpetui": [
+    "RONINUSDT"
+   ]
+  },
+  "ROSEUSDT": {
+   "giorni": 1504,
+   "dal": "2020-11-19",
+   "al": "2024-12-31",
+   "sha256": "11cbb5f80ed98737e0f59798b48881da385818d4e20aba6a6d803665d4eade26",
+   "perpetui": [
+    "ROSEUSDT"
+   ]
+  },
+  "RPLUSDT": {
+   "giorni": 714,
+   "dal": "2023-01-18",
+   "al": "2024-12-31",
+   "sha256": "d4c87396e27af725d5c244d12a7c23560d38a3e5d2c1a11752e2d92200c24c3f",
+   "perpetui": [
+    "RPLUSDT"
+   ]
+  },
+  "RSRUSDT": {
+   "giorni": 1588,
+   "dal": "2020-08-27",
+   "al": "2024-12-31",
+   "sha256": "15efed68449a91182ed7f2b7138bdda523dd80b3dfd31ee212c6e691d17dceee",
+   "perpetui": [
+    "RSRUSDT"
+   ]
+  },
+  "RUNEUSDT": {
+   "giorni": 1580,
+   "dal": "2020-09-04",
+   "al": "2024-12-31",
+   "sha256": "9373accbbec9702214db064b6cf5f22c79a627b754a3fd1bd5ee8e0c9e04dff7",
+   "perpetui": [
+    "RUNEUSDT"
+   ]
+  },
+  "RVNUSDT": {
+   "giorni": 1925,
+   "dal": "2019-09-25",
+   "al": "2024-12-31",
+   "sha256": "9aae14005eb3e4059c5e679576b23efa4d0342542e7803dd6e63cd36ef24f938",
+   "perpetui": [
+    "RVNUSDT"
+   ]
+  },
+  "SAGAUSDT": {
+   "giorni": 267,
+   "dal": "2024-04-09",
+   "al": "2024-12-31",
+   "sha256": "5d0501d443d2e29819989c9ad408895ab9de7376af9d02ade33334a6510e4ac4",
+   "perpetui": [
+    "SAGAUSDT"
+   ]
+  },
+  "SANDUSDT": {
+   "giorni": 1601,
+   "dal": "2020-08-14",
+   "al": "2024-12-31",
+   "sha256": "3992761a55283a4ccac25262c9afdfe75a131a58fa4c2e23eb4180281db9f059",
+   "perpetui": [
+    "SANDUSDT"
+   ]
+  },
+  "SANTOSUSDT": {
+   "giorni": 1127,
+   "dal": "2021-12-01",
+   "al": "2024-12-31",
+   "sha256": "89d45b76d839f9d40a153ecc3950cafedd586f09300a94f031a0cbf7285482f1",
+   "perpetui": [
+    "SANTOSUSDT"
+   ]
+  },
+  "SCRTUSDT": {
+   "giorni": 1076,
+   "dal": "2022-01-21",
+   "al": "2024-12-31",
+   "sha256": "f10d21ee7651f90af7440b47d1a8abfebc330996da9204f06f711aaffcfdf4cc",
+   "perpetui": [
+    "SCRTUSDT"
+   ]
+  },
+  "SCRUSDT": {
+   "giorni": 82,
+   "dal": "2024-10-11",
+   "al": "2024-12-31",
+   "sha256": "33e27e4ee7f486bfa5c7d289eb2c663e7def65582b37eac87ca70df86c62b533",
+   "perpetui": [
+    "SCRUSDT"
+   ]
+  },
+  "SCUSDT": {
+   "giorni": 1640,
+   "dal": "2020-07-06",
+   "al": "2024-12-31",
+   "sha256": "76a73dfd73b4fa50ce97530973f92fe6d4fc9a5e4536482cc0461f91c61e9d2d",
+   "perpetui": [
+    "SCUSDT"
+   ]
+  },
+  "SEIUSDT": {
+   "giorni": 505,
+   "dal": "2023-08-15",
+   "al": "2024-12-31",
+   "sha256": "ac62f96e4bb8d02ed9d35c9654a4c4dc14ef6d33ad3e2f31844b5e6ee9af1e5e",
+   "perpetui": [
+    "SEIUSDT"
+   ]
+  },
+  "SFPUSDT": {
+   "giorni": 1423,
+   "dal": "2021-02-08",
+   "al": "2024-12-31",
+   "sha256": "420c241efee08a5338975f12ec6fc1d67ddd5b672d964286466294663ddd47aa",
+   "perpetui": [
+    "SFPUSDT"
+   ]
+  },
+  "SKLUSDT": {
+   "giorni": 1492,
+   "dal": "2020-12-01",
+   "al": "2024-12-31",
+   "sha256": "793f8ff0e830c1fc2ca92bf8e73dafa2e2d56ba80de87b73108185ef813c5166",
+   "perpetui": [
+    "SKLUSDT"
+   ]
+  },
+  "SLPUSDT": {
+   "giorni": 1342,
+   "dal": "2021-04-30",
+   "al": "2024-12-31",
+   "sha256": "4704c17ac49e3c337a95b1e73e24234e162fc0d7498e7269d0a87099b89b89c2",
+   "perpetui": [
+    "SLPUSDT",
+    "SLPUSDT_prima_del_2025-07-23"
+   ]
+  },
+  "SNTUSDT": {
+   "giorni": 593,
+   "dal": "2023-05-19",
+   "al": "2024-12-31",
+   "sha256": "edf2da756433cc38b7f3c8f4e65d59945cea571d79fd8265210da6c8bb90cab6",
+   "perpetui": [
+    "SNTUSDT"
+   ]
+  },
+  "SNXUSDT": {
+   "giorni": 1637,
+   "dal": "2020-07-09",
+   "al": "2024-12-31",
+   "sha256": "60e2c754f00a8bfcd0bc18c5e9cc7679b67d93569f8753724fcd338c248cefb4",
+   "perpetui": [
+    "SNXUSDT"
+   ]
+  },
+  "SOLUSDT": {
+   "giorni": 1604,
+   "dal": "2020-08-11",
+   "al": "2024-12-31",
+   "sha256": "43e1290acaf6e03827ad05ad4a0c91939908d05e9616d79f64d0b2cb4bfaa706",
+   "perpetui": [
+    "SOLUSDT"
+   ]
+  },
+  "SPELLUSDT": {
+   "giorni": 1104,
+   "dal": "2021-12-24",
+   "al": "2024-12-31",
+   "sha256": "7eba50ec8b154e313588106455fc6bfbb4626fd052071c55455f5d96949d4b4b",
+   "perpetui": [
+    "SPELLUSDT"
+   ]
+  },
+  "SRMUSDT": {
+   "giorni": 840,
+   "dal": "2020-08-11",
+   "al": "2022-11-28",
+   "sha256": "3e77ee74280d26ca95c7be3b5c8c4a89e6e8c100d0786f153e6a87c661089945",
+   "perpetui": [
+    "SRMUSDT"
+   ]
+  },
+  "SSVUSDT": {
+   "giorni": 677,
+   "dal": "2023-02-24",
+   "al": "2024-12-31",
+   "sha256": "7aa3eaa2cd09c208a5bb52e5857217743a3911a67dfd869dc14d9ca66a911cfc",
+   "perpetui": [
+    "SSVUSDT"
+   ]
+  },
+  "STEEMUSDT": {
+   "giorni": 985,
+   "dal": "2022-04-22",
+   "al": "2024-12-31",
+   "sha256": "fabd219d4696c3b2b8242f2914e2ffcf64c4966d848522429bd7fa3014a35af7",
+   "perpetui": [
+    "STEEMUSDT"
+   ]
+  },
+  "STGUSDT": {
+   "giorni": 866,
+   "dal": "2022-08-19",
+   "al": "2024-12-31",
+   "sha256": "e7f87bb83431a8cfec603b8e9c3a96936e561a6c456c9610077d272648478bfe",
+   "perpetui": [
+    "STGUSDT"
+   ]
+  },
+  "STMXUSDT": {
+   "giorni": 1665,
+   "dal": "2020-06-11",
+   "al": "2024-12-31",
+   "sha256": "5199be8707f60c7f7962560e9dd5645fd2ab0f76aa4e6f8bb3b111c6131c8dc7",
+   "perpetui": [
+    "STMXUSDT"
+   ]
+  },
+  "STORJUSDT": {
+   "giorni": 1616,
+   "dal": "2020-07-30",
+   "al": "2024-12-31",
+   "sha256": "4a31f1cf104790671dea4fd383a20d3f6540d6b650e54b0c0e791db0749d4b96",
+   "perpetui": [
+    "STORJUSDT"
+   ]
+  },
+  "STPTUSDT": {
+   "giorni": 1743,
+   "dal": "2020-03-25",
+   "al": "2024-12-31",
+   "sha256": "3bc5e1c42a85b9ff0cbf2923225f2090874c272f4ce4c95d65117e044e48acc7",
+   "perpetui": [
+    "STPTUSDT"
+   ]
+  },
+  "STRAXUSDT": {
+   "giorni": 1498,
+   "dal": "2020-11-18",
+   "al": "2024-12-31",
+   "sha256": "69dcb80cc60989eb07d5138ce2d1831d5c0590d402b73cf9f42884f3d4080176",
+   "perpetui": [
+    "STRAXUSDT"
+   ]
+  },
+  "STRKUSDT": {
+   "giorni": 316,
+   "dal": "2024-02-20",
+   "al": "2024-12-31",
+   "sha256": "bef883be41d1442e766adcd448bc2c72d12d4ac104d3d4e6e9ecf8709d7cdb8c",
+   "perpetui": [
+    "STRKUSDT"
+   ]
+  },
+  "STXUSDT": {
+   "giorni": 1895,
+   "dal": "2019-10-25",
+   "al": "2024-12-31",
+   "sha256": "ec554ba11936ccfcc49ee2d2f00739c3d91e14b04566c6afe214f071fbcf1559",
+   "perpetui": [
+    "STXUSDT"
+   ]
+  },
+  "SUIUSDT": {
+   "giorni": 609,
+   "dal": "2023-05-03",
+   "al": "2024-12-31",
+   "sha256": "5373c42cf000b7c06f4854085896278d32a965400bf7848830bb425927ace5e3",
+   "perpetui": [
+    "SUIUSDT"
+   ]
+  },
+  "SUNUSDT": {
+   "giorni": 1560,
+   "dal": "2020-09-21",
+   "al": "2024-12-31",
+   "sha256": "f72486e27beea4069ad5978f7b9c14a0608aa3070b67a18e1e17f53f353e107c",
+   "perpetui": [
+    "SUNUSDT"
+   ]
+  },
+  "SUPERUSDT": {
+   "giorni": 1378,
+   "dal": "2021-03-25",
+   "al": "2024-12-31",
+   "sha256": "f48f383779cee39d67179c0283f6beead956d9072f4d7bee8c3da102f9bb5eec",
+   "perpetui": [
+    "SUPERUSDT"
+   ]
+  },
+  "SUSHIUSDT": {
+   "giorni": 1583,
+   "dal": "2020-09-01",
+   "al": "2024-12-31",
+   "sha256": "91470646395ea8780113d0afedf31a473fe18a50c934e54817c808a2674d816b",
+   "perpetui": [
+    "SUSHIUSDT"
+   ]
+  },
+  "SXPUSDT": {
+   "giorni": 1626,
+   "dal": "2020-07-20",
+   "al": "2024-12-31",
+   "sha256": "af3b2abcca44f5566513362ab14fa95e582f4ed9a1e65d856173b5ac608e88c8",
+   "perpetui": [
+    "SXPUSDT"
+   ]
+  },
+  "SYNUSDT": {
+   "giorni": 679,
+   "dal": "2023-02-22",
+   "al": "2024-12-31",
+   "sha256": "b5615aa11dc953b8c5fd73205dcefc0763a7e69d6657988b027b05c5fbc614ea",
+   "perpetui": [
+    "SYNUSDT"
+   ]
+  },
+  "SYSUSDT": {
+   "giorni": 1195,
+   "dal": "2021-09-24",
+   "al": "2024-12-31",
+   "sha256": "2614cb386f3c0b2333d9fc75a14b3677091bf56dd2302acdb2f1cb3521ffc596",
+   "perpetui": [
+    "SYSUSDT"
+   ]
+  },
+  "TAOUSDT": {
+   "giorni": 265,
+   "dal": "2024-04-11",
+   "al": "2024-12-31",
+   "sha256": "e76d125824b8db5634767a3d1c5cc1b904bc3efafebc41ca75d94aa23ea04f68",
+   "perpetui": [
+    "TAOUSDT"
+   ]
+  },
+  "THETAUSDT": {
+   "giorni": 2093,
+   "dal": "2019-04-10",
+   "al": "2024-12-31",
+   "sha256": "eb7bbc448037644ab7e83259e8cbdbe15a13831785822de2e08e4f4aab9e5eed",
+   "perpetui": [
+    "THETAUSDT"
+   ]
+  },
+  "THEUSDT": {
+   "giorni": 35,
+   "dal": "2024-11-27",
+   "al": "2024-12-31",
+   "sha256": "0dbaeb2a78e52d84740aa8a54260535794494477fe4c0ab69b4416370190df47",
+   "perpetui": [
+    "THEUSDT"
+   ]
+  },
+  "TIAUSDT": {
+   "giorni": 428,
+   "dal": "2023-10-31",
+   "al": "2024-12-31",
+   "sha256": "3c938b7783f3b8e473ac77a8c0c10f32f0b3bb85e29ea1134ae1383d55ee3308",
+   "perpetui": [
+    "TIAUSDT"
+   ]
+  },
+  "TLMUSDT": {
+   "giorni": 1359,
+   "dal": "2021-04-13",
+   "al": "2024-12-31",
+   "sha256": "96cf542c7e70bf988340259113054ecb396596ddb8943e645f4e1577ef3d709d",
+   "perpetui": [
+    "TLMUSDT",
+    "TLMUSDT_prima_del_2023-03-29"
+   ]
+  },
+  "TNSRUSDT": {
+   "giorni": 268,
+   "dal": "2024-04-08",
+   "al": "2024-12-31",
+   "sha256": "b8b4230b37aaeee50864403c229d202e09fb6adfb09855187c5cfcbd482f6f54",
+   "perpetui": [
+    "TNSRUSDT"
+   ]
+  },
+  "TOMOUSDT": {
+   "giorni": 1550,
+   "dal": "2019-08-24",
+   "al": "2023-11-20",
+   "sha256": "bdfafe17892e818fe7681bf2adf1a5a2edb505919035e9974604391f7cc7c2c7",
+   "perpetui": [
+    "TOMOUSDT"
+   ]
+  },
+  "TONUSDT": {
+   "giorni": 146,
+   "dal": "2024-08-08",
+   "al": "2024-12-31",
+   "sha256": "49c3af73203ab7a56a49300e5466c4653f90c406efeddcafda1352161d4ca4ae",
+   "perpetui": [
+    "TONUSDT"
+   ]
+  },
+  "TRBUSDT": {
+   "giorni": 1586,
+   "dal": "2020-08-29",
+   "al": "2024-12-31",
+   "sha256": "c909dfb8da4af74176469763b28e03e4343eac41283b439f36938d155a45bad6",
+   "perpetui": [
+    "TRBUSDT"
+   ]
+  },
+  "TROYUSDT": {
+   "giorni": 1854,
+   "dal": "2019-12-05",
+   "al": "2024-12-31",
+   "sha256": "a1b105370e76cd54373eb7fc19c506c8cb866623fcdfb7aee4ae076fec42918b",
+   "perpetui": [
+    "TROYUSDT"
+   ]
+  },
+  "TRUUSDT": {
+   "giorni": 1443,
+   "dal": "2021-01-19",
+   "al": "2024-12-31",
+   "sha256": "ffba6b2fd8d52171a3d70b693f15f184a6a090da8d76995706bf3640942c8c88",
+   "perpetui": [
+    "TRUUSDT"
+   ]
+  },
+  "TRXUSDT": {
+   "giorni": 2396,
+   "dal": "2018-06-11",
+   "al": "2024-12-31",
+   "sha256": "729ef05c60b00bbbfe19329f4470076e979ca0967b307a07e36f98dd7d63ba02",
+   "perpetui": [
+    "TRXUSDT"
+   ]
+  },
+  "TURBOUSDT": {
+   "giorni": 107,
+   "dal": "2024-09-16",
+   "al": "2024-12-31",
+   "sha256": "8e2b94b5dfafbf0320e4df79985f673211123bc833596f967170d3c4048f71cc",
+   "perpetui": [
+    "TURBOUSDT"
+   ]
+  },
+  "TWTUSDT": {
+   "giorni": 1435,
+   "dal": "2021-01-27",
+   "al": "2024-12-31",
+   "sha256": "50f90042d613391f9be7b5c09794424244384e46b156bf3de5b35836662accff",
+   "perpetui": [
+    "TWTUSDT"
+   ]
+  },
+  "UMAUSDT": {
+   "giorni": 1575,
+   "dal": "2020-09-09",
+   "al": "2024-12-31",
+   "sha256": "941bf960ca942db25f95ecae5a55016a892747dc95d10cf2f86ecfe0291dd677",
+   "perpetui": [
+    "UMAUSDT"
+   ]
+  },
+  "UNFIUSDT": {
+   "giorni": 1449,
+   "dal": "2020-11-19",
+   "al": "2024-11-06",
+   "sha256": "dbca9b0d3a3dd7b2d4a06e4b8e8b21ac5bd6d47a550a012bbfe7476c3da85772",
+   "perpetui": [
+    "UNFIUSDT"
+   ]
+  },
+  "UNIUSDT": {
+   "giorni": 1567,
+   "dal": "2020-09-17",
+   "al": "2024-12-31",
+   "sha256": "525dc5520402856f76c081060eb83f8be89467c649cd2f42cc8e1e69255d0a09",
+   "perpetui": [
+    "UNIUSDT"
+   ]
+  },
+  "USTCUSDT": {
+   "giorni": 663,
+   "dal": "2023-03-10",
+   "al": "2024-12-31",
+   "sha256": "d0a94e31ac62b5c659a241f9fb170549de4c2c64742ee0d362948f53a8b2505d",
+   "perpetui": [
+    "USTCUSDT"
+   ]
+  },
+  "USUALUSDT": {
+   "giorni": 43,
+   "dal": "2024-11-19",
+   "al": "2024-12-31",
+   "sha256": "d4bf44fc4e75879629167afd1cc982a851ac73d2e8d7f6165fa932e90013c0f1",
+   "perpetui": [
+    "USUALUSDT"
+   ]
+  },
+  "VANAUSDT": {
+   "giorni": 16,
+   "dal": "2024-12-16",
+   "al": "2024-12-31",
+   "sha256": "8cab8d8f72e8ef78f0f1a24e4833d247b3aec5fde7065064474ad25766d7f106",
+   "perpetui": [
+    "VANAUSDT"
+   ]
+  },
+  "VANRYUSDT": {
+   "giorni": 397,
+   "dal": "2023-12-01",
+   "al": "2024-12-31",
+   "sha256": "cf67eddb7c9715d588ea39b17c20ecba117f9ac3dc9f66486a60e1964d59b144",
+   "perpetui": [
+    "VANRYUSDT"
+   ]
+  },
+  "VELODROMEUSDT": {
+   "giorni": 19,
+   "dal": "2024-12-13",
+   "al": "2024-12-31",
+   "sha256": "04b0207f0c59e087ef74dd52d1f5021e7b24a029a043f170b18b8e787d5176c4",
+   "perpetui": [
+    "VELODROMEUSDT"
+   ]
+  },
+  "VETUSDT": {
+   "giorni": 2352,
+   "dal": "2018-07-25",
+   "al": "2024-12-31",
+   "sha256": "edb276cd182c07322b51942c36a4ec8eb55e1cbb2bd991fcd808b4c23819741f",
+   "perpetui": [
+    "VETUSDT"
+   ]
+  },
+  "VICUSDT": {
+   "giorni": 404,
+   "dal": "2023-11-24",
+   "al": "2024-12-31",
+   "sha256": "4443c7e630f469ca4d2cb8259db255dcce2ba1d188ebf1baf47fc66df67e05a9",
+   "perpetui": [
+    "VICUSDT"
+   ]
+  },
+  "VIDTUSDT": {
+   "giorni": 1202,
+   "dal": "2021-09-09",
+   "al": "2024-12-31",
+   "sha256": "e044cab2240b50f523352f6af42d060d160f4846cbf26175b96438d932c6eda7",
+   "perpetui": [
+    "VIDTUSDT"
+   ]
+  },
+  "VOXELUSDT": {
+   "giorni": 1114,
+   "dal": "2021-12-14",
+   "al": "2024-12-31",
+   "sha256": "c2ee81e67c4fd9aa7b3e104c9ef8c1953eb61411aaf8c5ac48316217aaf0bd72",
+   "perpetui": [
+    "VOXELUSDT"
+   ]
+  },
+  "VTHOUSDT": {
+   "giorni": 1629,
+   "dal": "2020-07-17",
+   "al": "2024-12-31",
+   "sha256": "721e0d48ad5f3e3476fa3cfccb2d853652445c4294b1dedbe54d6b27c860ae7e",
+   "perpetui": [
+    "VTHOUSDT"
+   ]
+  },
+  "WAVESUSDT": {
+   "giorni": 1978,
+   "dal": "2019-01-18",
+   "al": "2024-06-17",
+   "sha256": "43d3257bc53c6d44543e7060ef41f20e7fbac352ef8ff3f44589ad6010dd151e",
+   "perpetui": [
+    "WAVESUSDT"
+   ]
+  },
+  "WAXPUSDT": {
+   "giorni": 1227,
+   "dal": "2021-08-23",
+   "al": "2024-12-31",
+   "sha256": "b84389f3025ab3cfc2ce2bb6e81c29ceb1313894543f3b1c98c305e3483f352f",
+   "perpetui": [
+    "WAXPUSDT"
+   ]
+  },
+  "WIFUSDT": {
+   "giorni": 302,
+   "dal": "2024-03-05",
+   "al": "2024-12-31",
+   "sha256": "3a64790b0c8ce0cee8e2686193bd091c590d02ec04c42cef803c176c7e5ccfe7",
+   "perpetui": [
+    "WIFUSDT"
+   ]
+  },
+  "WLDUSDT": {
+   "giorni": 527,
+   "dal": "2023-07-24",
+   "al": "2024-12-31",
+   "sha256": "1341e37b01efba4715ddd3ae3ee1f44db95bf0ee0fd9913aa019e5ef00272f6d",
+   "perpetui": [
+    "WLDUSDT"
+   ]
+  },
+  "WOOUSDT": {
+   "giorni": 1058,
+   "dal": "2022-02-08",
+   "al": "2024-12-31",
+   "sha256": "a47031258e746fee5f38ebbb390564ede24d8012efaa5e97aeba9edfe8b92546",
+   "perpetui": [
+    "WOOUSDT"
+   ]
+  },
+  "WUSDT": {
+   "giorni": 273,
+   "dal": "2024-04-03",
+   "al": "2024-12-31",
+   "sha256": "21af241e42e8c6a6f0e75352aeaa1b980d94fd5e07633bfcadb77d56d91c3dd9",
+   "perpetui": [
+    "WUSDT"
+   ]
+  },
+  "XAIUSDT": {
+   "giorni": 358,
+   "dal": "2024-01-09",
+   "al": "2024-12-31",
+   "sha256": "a2c359edd4ac0c6f76b49435908075001fce9c770553e15e510e5f0d402fbb24",
+   "perpetui": [
+    "XAIUSDT"
+   ]
+  },
+  "XEMUSDT": {
+   "giorni": 1302,
+   "dal": "2020-11-24",
+   "al": "2024-06-17",
+   "sha256": "6cf80d6d4a9504d98d9d8b6179d1e96c550b6db223924a12bdd16ec9c0c49216",
+   "perpetui": [
+    "XEMUSDT"
+   ]
+  },
+  "XLMUSDT": {
+   "giorni": 2407,
+   "dal": "2018-05-31",
+   "al": "2024-12-31",
+   "sha256": "0912a2bc210a7daf71ee3d086273923a7d28797fbd125e5de668c7a6a699c059",
+   "perpetui": [
+    "XLMUSDT"
+   ]
+  },
+  "XMRUSDT": {
+   "giorni": 1804,
+   "dal": "2019-03-15",
+   "al": "2024-02-20",
+   "sha256": "15273bd0da604eb9fc8deeb2a59c69bc653c594c034fd301f71f2427aa946622",
+   "perpetui": [
+    "XMRUSDT"
+   ]
+  },
+  "XRPUSDT": {
+   "giorni": 2434,
+   "dal": "2018-05-04",
+   "al": "2024-12-31",
+   "sha256": "37cf05e5931b19687afa9c4441e660bd162ef77a69cae2f553b9634d20ba5dd4",
+   "perpetui": [
+    "XRPUSDT"
+   ]
+  },
+  "XTZUSDT": {
+   "giorni": 1926,
+   "dal": "2019-09-24",
+   "al": "2024-12-31",
+   "sha256": "d51d825c77f4f842a7e1b0066543040ae471cb374c4a93a6f5ffc58686d88201",
+   "perpetui": [
+    "XTZUSDT"
+   ]
+  },
+  "XVGUSDT": {
+   "giorni": 1305,
+   "dal": "2021-06-06",
+   "al": "2024-12-31",
+   "sha256": "5f8c56bed86e55db314c0e54a719fb53775bd6816abbf292040bec4ff51bac06",
+   "perpetui": [
+    "XVGUSDT"
+   ]
+  },
+  "XVSUSDT": {
+   "giorni": 1548,
+   "dal": "2020-10-06",
+   "al": "2024-12-31",
+   "sha256": "16a532a427eeeaf498d781c6a0b402a64232481f2b17ab1ca0ef384d6f8496d0",
+   "perpetui": [
+    "XVSUSDT"
+   ]
+  },
+  "YFIIUSDT": {
+   "giorni": 1086,
+   "dal": "2020-09-01",
+   "al": "2023-08-22",
+   "sha256": "ca0edd368d630ccbc3e1cde9dd3376cd60c77efb4880497be811980682c736b1",
+   "perpetui": [
+    "YFIIUSDT"
+   ]
+  },
+  "YFIUSDT": {
+   "giorni": 1605,
+   "dal": "2020-08-10",
+   "al": "2024-12-31",
+   "sha256": "376034c53fbe812da5dd1ecf7daa0d4407a0fa6bf7de911322813872bfd10b5f",
+   "perpetui": [
+    "YFIUSDT"
+   ]
+  },
+  "YGGUSDT": {
+   "giorni": 1195,
+   "dal": "2021-09-24",
+   "al": "2024-12-31",
+   "sha256": "26bedab11110b4660db80dc9b61a9b409e41f9f2eb2300973355faf5f199a66c",
+   "perpetui": [
+    "YGGUSDT"
+   ]
+  },
+  "ZECUSDT": {
+   "giorni": 2113,
+   "dal": "2019-03-21",
+   "al": "2024-12-31",
+   "sha256": "20aa8597838c9230d7be55bcd324e326d0e1b26a41f53bef1f81c4c7bf4895a2",
+   "perpetui": [
+    "ZECUSDT"
+   ]
+  },
+  "ZENUSDT": {
+   "giorni": 1640,
+   "dal": "2020-07-06",
+   "al": "2024-12-31",
+   "sha256": "8b89a7ec53dbc226b1fef0cfcb02c7fbe9e4687222cccbc664517b12b6986197",
+   "perpetui": [
+    "ZENUSDT"
+   ]
+  },
+  "ZILUSDT": {
+   "giorni": 2143,
+   "dal": "2019-02-19",
+   "al": "2024-12-31",
+   "sha256": "61f93639ce372de22d5211aada3805e291a3c0b0ad53324564aff2bca4e00304",
+   "perpetui": [
+    "ZILUSDT"
+   ]
+  },
+  "ZKUSDT": {
+   "giorni": 198,
+   "dal": "2024-06-17",
+   "al": "2024-12-31",
+   "sha256": "5a7c5983ec98092768499da3aedb9ee94cc1bb50f279999ca22ed76a4df4bae1",
+   "perpetui": [
+    "ZKUSDT"
+   ]
+  },
+  "ZROUSDT": {
+   "giorni": 195,
+   "dal": "2024-06-20",
+   "al": "2024-12-31",
+   "sha256": "7b425f17e373251cc1279d36097ac3ae657b3b1eb1aa0e6bb99f05512f8caa40",
+   "perpetui": [
+    "ZROUSDT"
+   ]
+  },
+  "ZRXUSDT": {
+   "giorni": 2134,
+   "dal": "2019-02-28",
+   "al": "2024-12-31",
+   "sha256": "f4664f020479c99111de94c02b46bd416db1dbec927ade38179157e768a9be7a",
+   "perpetui": [
+    "ZRXUSDT"
+   ]
+  }
+ },
+ "non esiste": [
+  "1000000BOBUSDT",
+  "1000000MOGUSDT",
+  "1000BONKUSDT",
+  "1000BTTCUSDT",
+  "1000FLOKIUSDT",
+  "1000LUNCUSDT",
+  "1000PEPEUSDT",
+  "1000RATSUSDT",
+  "1000SHIBUSDT",
+  "1000WHYUSDT",
+  "1000XECUSDT",
+  "1000XUSDT",
+  "42USDT",
+  "4USDT",
+  "ACUUSDT",
+  "AGTUSDT",
+  "AI16ZUSDT",
+  "AIAUSDT",
+  "AINUSDT",
+  "AIOTUSDT",
+  "AIOUSDT",
+  "AKEUSDT",
+  "AKTUSDT",
+  "ALCHUSDT",
+  "APRUSDT",
+  "ARCUSDT",
+  "ARIAUSDT",
+  "ARXUSDT",
+  "ATHUSDT",
+  "AVAAIUSDT",
+  "AZTECUSDT",
+  "B2USDT",
+  "B3USDT",
+  "BABYDOGEUSDT",
+  "BANUSDT",
+  "BASEDUSDT",
+  "BASUSDT",
+  "BDXNUSDT",
+  "BEATUSDT",
+  "BIDUSDT",
+  "BILLUSDT",
+  "BIRBUSDT",
+  "BLESSUSDT",
+  "BLUAIUSDT",
+  "BOBUSDT",
+  "BRETTUSDT",
+  "BROCCOLIF3BUSDT",
+  "BRUSDT",
+  "BSBUSDT",
+  "BSVUSDT",
+  "BTRUSDT",
+  "BTWUSDT",
+  "BULLAUSDT",
+  "CAPUSDT",
+  "CARVUSDT",
+  "CATUSDT",
+  "CCUSDT",
+  "CHEEMSUSDT",
+  "CHILLGUYUSDT",
+  "CLANKERUSDT",
+  "CLOUSDT",
+  "COAIUSDT",
+  "COLLECTUSDT",
+  "COMMONUSDT",
+  "CROSSUSDT",
+  "CTRUSDT",
+  "CTUSDT",
+  "CUDISUSDT",
+  "CYSUSDT",
+  "DAMUSDT",
+  "DATAIPUSDT",
+  "DEEPUSDT",
+  "DEGENUSDT",
+  "DMCUSDT",
+  "DODOXUSDT",
+  "DOODUSDT",
+  "DOSUSDT",
+  "DOTECOUSDT",
+  "DRIFTUSDT",
+  "EDGEUSDT",
+  "ELSAUSDT",
+  "EPTUSDT",
+  "ESPORTSUSDT",
+  "ETHWUSDT",
+  "EVAAUSDT",
+  "FARTCOINUSDT",
+  "FHEUSDT",
+  "FIGHTUSDT",
+  "FLOCKUSDT",
+  "FLUIDUSDT",
+  "FOLKSUSDT",
+  "GOATUSDT",
+  "GRASSUSDT",
+  "GRIFFAINUSDT",
+  "GRVTUSDT",
+  "GUAUSDT",
+  "GWEIUSDT",
+  "HANAUSDT",
+  "HIPPOUSDT",
+  "HUSDT",
+  "ICNTUSDT",
+  "IDOLUSDT",
+  "INUSDT",
+  "INXUSDT",
+  "IPUSDT",
+  "IRUSDT",
+  "IRYSUSDT",
+  "JCTUSDT",
+  "JELLYJELLYUSDT",
+  "KASUSDT",
+  "KGENUSDT",
+  "KOMAUSDT",
+  "LABUSDT",
+  "LIGHTUSDT",
+  "LUNA2USDT",
+  "LYNUSDT",
+  "MAGMAUSDT",
+  "MAVIAUSDT",
+  "MELANIAUSDT",
+  "MEMEFIUSDT",
+  "MERLUSDT",
+  "MEWUSDT",
+  "MILKUSDT",
+  "MOCAUSDT",
+  "MOGUSDT",
+  "MOODENGUSDT",
+  "MUSDT",
+  "MYROUSDT",
+  "MYXUSDT",
+  "NAORISUSDT",
+  "NEIROETHUSDT",
+  "OBOLUSDT",
+  "OLUSDT",
+  "ONUSDT",
+  "ORBSUSDT",
+  "ORDERUSDT",
+  "OUSDT",
+  "PHAROSUSDT",
+  "PIEVERSEUSDT",
+  "PIPPINUSDT",
+  "PLAYUSDT",
+  "PONKEUSDT",
+  "PONSUSDT",
+  "POPCATUSDT",
+  "PORT3USDT",
+  "POWERUSDT",
+  "PRLUSDT",
+  "PROMPTUSDT",
+  "PTBUSDT",
+  "PUFFERUSDT",
+  "PUMPBTCUSDT",
+  "QUSDT",
+  "RATSUSDT",
+  "RAVEUSDT",
+  "RAYSOLUSDT",
+  "RECALLUSDT",
+  "RIVERUSDT",
+  "RLSUSDT",
+  "RVVUSDT",
+  "SAFEUSDT",
+  "SATSUSDT",
+  "SIRENUSDT",
+  "SKATEUSDT",
+  "SKRUSDT",
+  "SKYAIUSDT",
+  "SLERFUSDT",
+  "SLXUSDT",
+  "SONICUSDT",
+  "SOONUSDT",
+  "SPACEUSDT",
+  "SPORTFUNUSDT",
+  "SPXUSDT",
+  "SQDUSDT",
+  "STABLEUSDT",
+  "STARUSDT",
+  "STBLUSDT",
+  "SWARMSUSDT",
+  "SWELLUSDT",
+  "TACUSDT",
+  "TAGUSDT",
+  "TAIKOUSDT",
+  "TAKEUSDT",
+  "TANSSIUSDT",
+  "TAUSDT",
+  "TOKENUSDT",
+  "TOSHIUSDT",
+  "TRADOORUSDT",
+  "TRIAUSDT",
+  "TRUSTUSDT",
+  "TRUTHUSDT",
+  "UAIUSDT",
+  "UBUSDT",
+  "USELESSUSDT",
+  "USUSDT",
+  "UXLINKUSDT",
+  "VELVETUSDT",
+  "VFYUSDT",
+  "VINEUSDT",
+  "VVVUSDT",
+  "WETUSDT",
+  "WHYUSDT",
+  "XANUSDT",
+  "XCNUSDT",
+  "XNYUSDT",
+  "XPINUSDT",
+  "XUSDT",
+  "YALAUSDT",
+  "ZEREBROUSDT",
+  "ZESTUSDT",
+  "ZETAUSDT",
+  "ZKJUSDT",
+  "ZORAUSDT",
+  "ZRCUSDT"
+ ],
+ "vuota": [
+  "0GUSDT",
+  "1000CHEEMSUSDT",
+  "2ZUSDT",
+  "A2ZUSDT",
+  "AEROUSDT",
+  "AIGENSYNUSDT",
+  "AIXBTUSDT",
+  "ALLOUSDT",
+  "ANIMEUSDT",
+  "ASTERUSDT",
+  "ATUSDT",
+  "AUSDT",
+  "AVNTUSDT",
+  "AWEUSDT",
+  "BABYUSDT",
+  "BANANAS31USDT",
+  "BANKUSDT",
+  "BARDUSDT",
+  "BERAUSDT",
+  "BIGTIMEUSDT",
+  "BIOUSDT",
+  "BMTUSDT",
+  "BREVUSDT",
+  "BROCCOLI714USDT",
+  "CFGUSDT",
+  "CGPTUSDT",
+  "CHIPUSDT",
+  "COOKIEUSDT",
+  "CUSDT",
+  "DOLOUSDT",
+  "DUSDT",
+  "EDENUSDT",
+  "ENSOUSDT",
+  "EPICUSDT",
+  "ERAUSDT",
+  "ESPUSDT",
+  "EULUSDT",
+  "FFUSDT",
+  "FOGOUSDT",
+  "FORMUSDT",
+  "FRAXUSDT",
+  "FUSDT",
+  "GENIUSUSDT",
+  "GIGGLEUSDT",
+  "GPSUSDT",
+  "GRAMUSDT",
+  "GUNUSDT",
+  "HAEDALUSDT",
+  "HEIUSDT",
+  "HEMIUSDT",
+  "HOLOUSDT",
+  "HOMEUSDT",
+  "HUMAUSDT",
+  "HYPERUSDT",
+  "HYPEUSDT",
+  "INITUSDT",
+  "KAITOUSDT",
+  "KATUSDT",
+  "KERNELUSDT",
+  "KITEUSDT",
+  "KMNOUSDT",
+  "LAUSDT",
+  "LAYERUSDT",
+  "LINEAUSDT",
+  "MANTRAUSDT",
+  "MARSCOINUSDT",
+  "MEGAUSDT",
+  "METUSDT",
+  "MIRAUSDT",
+  "MITOUSDT",
+  "MMTUSDT",
+  "MONUSDT",
+  "MORPHOUSDT",
+  "MUBARAKUSDT",
+  "NEWTUSDT",
+  "NIGHTUSDT",
+  "NILUSDT",
+  "NOMUSDT",
+  "NXPCUSDT",
+  "ONDOUSDT",
+  "OPENUSDT",
+  "OPGUSDT",
+  "OPNUSDT",
+  "PARTIUSDT",
+  "PLUMEUSDT",
+  "PREDICTUSDT",
+  "PROVEUSDT",
+  "PUMPUSDT",
+  "REDUSDT",
+  "RESOLVUSDT",
+  "REUSDT",
+  "ROBOUSDT",
+  "SAHARAUSDT",
+  "SAPIENUSDT",
+  "SENTUSDT",
+  "SHELLUSDT",
+  "SIGNUSDT",
+  "SKYUSDT",
+  "SOLVUSDT",
+  "SOMIUSDT",
+  "SOPHUSDT",
+  "SPKUSDT",
+  "STOUSDT",
+  "SUSDT",
+  "SXTUSDT",
+  "SYRUPUSDT",
+  "TOWNSUSDT",
+  "TREEUSDT",
+  "TRUMPUSDT",
+  "TSTUSDT",
+  "TURTLEUSDT",
+  "TUTUSDT",
+  "VIRTUALUSDT",
+  "WALUSDT",
+  "WCTUSDT",
+  "WLFIUSDT",
+  "XPLUSDT",
+  "YBUSDT",
+  "ZAMAUSDT",
+  "ZBTUSDT",
+  "ZKCUSDT",
+  "ZKPUSDT"
+ ],
+ "errore": []
+}

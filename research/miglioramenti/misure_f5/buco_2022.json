@@ -1,0 +1,175 @@
+{
+ "riempiti": 237,
+ "non_trovati": [
+  [
+   "LITUSDT_prima_del_2025-12-23",
+   "2022-02-26"
+  ],
+  [
+   "LITUSDT_prima_del_2025-12-23",
+   "2022-02-27"
+  ],
+  [
+   "LITUSDT_prima_del_2025-12-23",
+   "2022-02-28"
+  ],
+  [
+   "LITUSDT_prima_del_2025-12-23",
+   "2022-04-01"
+  ],
+  [
+   "LITUSDT_prima_del_2025-12-23",
+   "2022-04-02"
+  ]
+ ],
+ "monete": [
+  "FILUSDT",
+  "FLMUSDT",
+  "FLOWUSDT",
+  "FTMUSDT",
+  "GMTUSDT",
+  "GRTUSDT",
+  "GTCUSDT",
+  "HBARUSDT",
+  "HOTUSDT",
+  "IMXUSDT",
+  "IOTAUSDT",
+  "KNCUSDT",
+  "KSMUSDT",
+  "LINAUSDT",
+  "LRCUSDT",
+  "LTCUSDT",
+  "LUNAUSDT",
+  "MANAUSDT",
+  "MASKUSDT",
+  "MKRUSDT",
+  "NEARUSDT",
+  "OCEANUSDT",
+  "OGNUSDT",
+  "OMGUSDT",
+  "ONEUSDT",
+  "PEOPLEUSDT",
+  "RLCUSDT",
+  "ROSEUSDT",
+  "RSRUSDT",
+  "RVNUSDT",
+  "SANDUSDT",
+  "SKLUSDT",
+  "SOLUSDT",
+  "STORJUSDT",
+  "SUSHIUSDT",
+  "TRBUSDT",
+  "TRXUSDT",
+  "UNFIUSDT",
+  "VETUSDT",
+  "WAVESUSDT",
+  "XEMUSDT",
+  "XLMUSDT",
+  "XRPUSDT",
+  "YFIIUSDT",
+  "YFIUSDT",
+  "ZECUSDT",
+  "ZENUSDT",
+  "ZILUSDT"
+ ],
+ "conti": {
+  "F5 com'è": {
+   "2021": 4.1538,
+   "2022": 0.5786,
+   "2023": 0.503,
+   "2024": 1.3871,
+   "tutto": 28.1888,
+   "Sharpe": 2.04,
+   "discesa": -0.419
+  },
+  "G1 com'è": {
+   "2021": 3.3621,
+   "2022": 0.5026,
+   "2023": 0.0696,
+   "2024": 1.4377,
+   "tutto": 16.089,
+   "Sharpe": 1.794,
+   "discesa": -0.4533
+  },
+  "G11 com'è": {
+   "2021": 6.9575,
+   "2022": 0.8555,
+   "2023": 0.08,
+   "2024": 0.9654,
+   "tutto": 30.3427,
+   "Sharpe": 1.984,
+   "discesa": -0.419
+  },
+  "F5 pieno": {
+   "2021": 4.1538,
+   "2022": 0.5508,
+   "2023": 0.503,
+   "2024": 1.3871,
+   "tutto": 27.675,
+   "Sharpe": 2.028,
+   "discesa": -0.419
+  },
+  "G1 pieno": {
+   "2021": 3.3621,
+   "2022": 0.4706,
+   "2023": 0.0696,
+   "2024": 1.4377,
+   "tutto": 15.7251,
+   "Sharpe": 1.783,
+   "discesa": -0.4533
+  },
+  "G11 pieno": {
+   "2021": 6.9575,
+   "2022": 0.8232,
+   "2023": 0.08,
+   "2024": 0.9654,
+   "tutto": 29.7955,
+   "Sharpe": 1.974,
+   "discesa": -0.419
+  }
+ },
+ "mesi_com_e_e_pieno": {
+  "F5": {
+   "2022-03": [
+    0.0421,
+    0.0861
+   ],
+   "2022-04": [
+    0.1561,
+    0.1395
+   ],
+   "2022-05": [
+    0.0868,
+    0.0855
+   ]
+  },
+  "G1": {
+   "2022-03": [
+    0.0272,
+    0.0089
+   ],
+   "2022-04": [
+    0.2105,
+    0.1881
+   ],
+   "2022-05": [
+    -0.0348,
+    -0.0416
+   ]
+  },
+  "G11": {
+   "2022-03": [
+    0.0175,
+    -0.0084
+   ],
+   "2022-04": [
+    0.1956,
+    0.1736
+   ],
+   "2022-05": [
+    0.0123,
+    0.0059
+   ]
+  }
+ }
+}
