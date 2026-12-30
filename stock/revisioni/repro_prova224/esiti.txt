@@ -1,0 +1,221 @@
+## uno.py
+calendario uguale True {'SPY': 0, 'QQQ': 0, 'IEF': 0, 'TLT': 0, 'GLD': 0, 'DBC': 0, 'UUP': 0}
+20 scarto max 0.0e+00 0.0e+00 giorni diversi 0 []
+35 scarto max 0.0e+00 0.0e+00 giorni diversi 0 []
+50 scarto max 0.0e+00 0.0e+00 giorni diversi 0 []
+56 scarto max 0.0e+00 0.0e+00 giorni diversi 0 []
+60 scarto max 0.0e+00 0.0e+00 giorni diversi 0 []
+61 scarto max 2.9e-15 2.9e-15 giorni diversi 0 []
+88 scarto max 0.0e+00 0.0e+00 giorni diversi 0 []
+96 scarto max 0.0e+00 0.0e+00 giorni diversi 0 []
+116 scarto max 0.0e+00 0.0e+00 giorni diversi 0 []
+153 scarto max 0.0e+00 0.0e+00 giorni diversi 0 []
+VIX scarto max 0.0e+00 0.0e+00 giorni diversi 0 []
+A {'annuo': 0.2084, 'discesa': -0.1819, 'sharpe': 1.1033} scarto max dalla serie salvata 1.2e-15 corr 1.000000
+    {'spese': 1.221, 'debito': 1.303, 'prestito': 0.181, 'int': 0.114, 'ln_media': 1.182, 'ln_max': 1.93, 'lg_media': 1.208, 'lg_max': 1.9, 'finale': 51514.246, 'giornata': 1882, 'potere': 46, 'n_ordini': 23206, 'saltati': 0, 'min_marg': 1.727}
+   anni {2016: 5.2, 2017: 20.0, 2018: 3.6, 2019: 37.5, 2020: 52.3, 2021: 25.8, 2022: -10.3, 2023: 31.5, 2024: 26.8}
+U {'annuo': 0.1823, 'discesa': -0.2159, 'sharpe': 0.9742} scarto max dalla serie salvata 9.8e-16 corr 1.000000
+    {'spese': 0.825, 'debito': 1.331, 'prestito': 0.207, 'int': 0.05, 'ln_media': 1.228, 'ln_max': 1.935, 'lg_media': 1.24, 'lg_max': 1.9, 'finale': 42618.687, 'giornata': 1892, 'potere': 30, 'n_ordini': 23216, 'saltati': 0, 'min_marg': 1.704}
+   anni {2016: 4.7, 2017: 19.7, 2018: -0.3, 2019: 35.5, 2020: 47.7, 2021: 24.7, 2022: -15.1, 2023: 28.5, 2024: 25.2}
+VIX {'annuo': 0.17307385397393404, 'discesa': -0.1678447994029525, 'sharpe': 1.1000286965184054} 5.360295540768334e-16
+SPY {'annuo': 0.14766732001332872, 'discesa': -0.3371725559557691, 'sharpe': 0.7466569428233559} 3.217912047936977e-16
+{2016: 4.7, 2017: 19.4, 2018: -3.1, 2019: 22.5, 2020: 32.4, 2021: 26.2, 2022: 0.4, 2023: 25.0, 2024: 28.0}
+{2016: 10.1, 2017: 21.7, 2018: -4.6, 2019: 31.2, 2020: 18.3, 2021: 28.7, 2022: -18.2, 2023: 26.2, 2024: 24.9}
+## condizioni.py
+A                                   20.84%  -18.19% Sh 1.103
+B                                   19.32%  -21.73% Sh 1.015
+U                                   18.23%  -21.59% Sh 0.974
+VIX da sola                         17.31%  -16.78% Sh 1.100
+SPY                                 14.77%  -33.72% Sh 0.747
+sole {'20': 11.53, '35': 12.85, '50': 10.37, '56': 12.02, '60': 13.59, '61': 7.35, '88': 3.26, '96': 12.84, '116': 13.29, '153': 15.42, 'VIX': 17.31}
+VIX x 1.078                         18.12%  -18.19% Sh 1.078
+A regola in vigore p(a) 0.882 p(b, dispersione semplice) 0.907 t 3.71 rapporto 1.31 prob senza sconto 0.9999
+A con il tetto ai giorni veri p(a) 0.850 p(b, dispersione semplice) 0.888 t 3.25 rapporto 1.31 prob senza sconto 0.9993
+   anni oltre i contanti {2016: 7.9, 2017: 17.6, 2018: 2.9, 2019: 30.6, 2020: 45.4, 2021: 23.8, 2022: -10.3, 2023: 23.5, 2024: 19.5}
+B regola in vigore p(a) 0.823 p(b, dispersione semplice) 0.824 t 3.55 rapporto 1.42 prob senza sconto 0.9998
+B con il tetto ai giorni veri p(a) 0.782 p(b, dispersione semplice) 0.824 t 2.99 rapporto 1.42 prob senza sconto 0.9983
+   anni oltre i contanti {2016: 4.3, 2017: 16.3, 2018: 0.7, 2019: 30.1, 2020: 39.1, 2021: 23.2, 2022: -7.2, 2023: 22.2, 2024: 20.4}
+C regola in vigore p(a) 0.973 p(b, dispersione semplice) 0.991 t 4.32 rapporto 1.18 prob senza sconto 1.0000
+C con il tetto ai giorni veri p(a) 0.962 p(b, dispersione semplice) 0.991 t 3.98 rapporto 1.18 prob senza sconto 1.0000
+   anni oltre i contanti {2016: 7.9, 2017: 17.6, 2018: -1.8, 2019: 26.4, 2020: 71.5, 2021: 42.5, 2022: -6.7, 2023: 24.6, 2024: 24.0}
+U regola in vigore p(a) 0.771 p(b, dispersione semplice) 0.537 t 3.25 rapporto 1.28 prob senza sconto 0.9993
+U con il tetto ai giorni veri p(a) 0.744 p(b, dispersione semplice) 0.530 t 2.87 rapporto 1.28 prob senza sconto 0.9975
+   anni oltre i contanti {2016: 7.1, 2017: 17.4, 2018: -1.1, 2019: 29.2, 2020: 42.4, 2021: 22.9, 2022: -15.8, 2023: 21.2, 2024: 18.3}
+differenza A-SPY: media 4.93 punti, t 2.07; A-U: media 2.20, t 2.62; A-VIX 3.43, t 1.11
+A ritardo                           18.51%  -24.34% Sh 1.008
+U ritardo                           16.83%  -25.54% Sh 0.907
+A spese doppie                      19.40%  -18.83% Sh 1.031
+U spese doppie                      17.26%  -22.20% Sh 0.925
+episodio 2020-02-06 2020-05-01
+A senza episodio                    20.72%  -18.09% Sh 1.167
+U senza episodio                    18.72%  -21.59% Sh 1.052
+SPY senza episodio                  17.38%  -24.50% Sh 1.004
+discesa A (datetime.date(2020, 2, 19), datetime.date(2020, 3, 23), datetime.date(2020, 4, 14), -18.2) giorno peggiore 2020-06-11 -8.07
+discesa U (datetime.date(2022, 1, 3), datetime.date(2022, 9, 30), datetime.date(2023, 7, 17), -21.6) giorno peggiore 2020-06-11 -9.67
+discesa VIX (datetime.date(2022, 1, 3), datetime.date(2022, 6, 17), datetime.date(2022, 11, 30), -16.8) giorno peggiore 2020-06-11 -5.76
+discesa SPY (datetime.date(2020, 2, 19), datetime.date(2020, 3, 23), datetime.date(2020, 8, 10), -33.7) giorno peggiore 2020-03-16 -10.94
+primi 5 giorni 17 % del guadagno (SPY 29 %); 3 mesi migliori 23 %
+2016 2020 {'A': {'annuo': 0.241, 'discesa': -0.182, 'sharpe': 1.299}, 'U': {'annuo': 0.217, 'discesa': -0.188, 'sharpe': 1.192}, 'VIX': {'annuo': 0.156, 'discesa': -0.148, 'sharpe': 1.124}, 'SPY': {'annuo': 0.158, 'discesa': -0.337, 'sharpe': 0.806}}
+2021 2024 {'A': {'annuo': 0.172, 'discesa': -0.181, 'sharpe': 0.867}, 'U': {'annuo': 0.143, 'discesa': -0.216, 'sharpe': 0.714}, 'VIX': {'annuo': 0.194, 'discesa': -0.168, 'sharpe': 1.082}, 'SPY': {'annuo': 0.135, 'discesa': -0.245, 'sharpe': 0.67}}
+SPY sopra la media a 200 1834 {'A': 16.0, 'U': 15.0, 'VIX': 14.8, 'SPY': 14.2}
+sotto 348 {'A': 43.3, 'U': 34.4, 'VIX': 28.0, 'SPY': 21.4}
+## scelta.py terne
+A {'annuo': 0.20842793634505297, 'discesa': -0.18193118947450393, 'sharpe': 1.1032593951371892, 'sh1': 1.2994710413378003, 'sh2': 0.8667989439505899, 'c1': True, 'c2': False, 'c3': True}
+mediane {'annuo': 0.182, 'discesa': -0.219, 'sharpe': 0.972, 'sh1': 1.199, 'sh2': 0.704} U {'annuo': 0.182, 'discesa': -0.216, 'sharpe': 0.974}
+annuo percentile di A 98.8
+discesa percentile di A 98.8
+sharpe percentile di A 98.8
+sh1 percentile di A 97.0
+sh2 percentile di A 98.2
+quante terne passano c1, c2, c3 {'c1': 165, 'c2': 0, 'c3': 42} tutte e tre 0 c2: []
+migliori {'20+35+VIX': 1.12, '20+35+88': 1.103, '20+35+96': 1.101, '35+88+VIX': 1.082, '20+35+50': 1.078}
+correlazione dei ranghi fra le due metà 0.48 | migliore della prima metà 20+35+96 nella seconda al percentile 91 Sharpe 0.813 mediana 0.704
+presenza nel quinto migliore {'20': 0.52, '35': 0.7, '50': 0.15, '56': 0.15, '60': 0.15, '61': 0.0, '88': 0.27, '96': 0.33, '116': 0.09, '153': 0.15, 'VIX': 0.48}
+## scelta.py prima
+2008-06-02 a turni {'annuo': 0.091, 'discesa': -0.484, 'sharpe': 0.493} anni in perdita [2008]
+2008-06-02 parti uguali {'annuo': 0.087, 'discesa': -0.499, 'sharpe': 0.48} anni in perdita [2008, 2015]
+2008-06-02 VIX {'annuo': 0.118, 'discesa': -0.284, 'sharpe': 0.704}
+2008-06-02 SPY {'annuo': 0.073, 'discesa': -0.507, 'sharpe': 0.422}
+2011-06-01 a turni {'annuo': 0.103, 'discesa': -0.191, 'sharpe': 0.725} anni in perdita [2011, 2015]
+2011-06-01 parti uguali {'annuo': 0.111, 'discesa': -0.174, 'sharpe': 0.769} anni in perdita [2011, 2015]
+2011-06-01 VIX {'annuo': 0.087, 'discesa': -0.198, 'sharpe': 0.661}
+2011-06-01 SPY {'annuo': 0.118, 'discesa': -0.184, 'sharpe': 0.789}
+## prima_del_2016.py
+60 {'annuo': 0.075, 'discesa': -0.274, 'sharpe': 0.514}
+61 {'annuo': 0.033, 'discesa': -0.547, 'sharpe': 0.249}
+96 {'annuo': 0.111, 'discesa': -0.173, 'sharpe': 0.813}
+153 {'annuo': 0.079, 'discesa': -0.517, 'sharpe': 0.446}
+VIX {'annuo': 0.118, 'discesa': -0.284, 'sharpe': 0.704}
+20 {'annuo': 0.048, 'discesa': -0.232, 'sharpe': 0.464}
+35 {'annuo': 0.052, 'discesa': -0.163, 'sharpe': 0.509}
+88 {'annuo': 0.015, 'discesa': -0.064, 'sharpe': 0.507}
+A {'annuo': 0.091, 'discesa': -0.484, 'sharpe': 0.493} m medio 0.93 max 1.63 lorda media 1.25
+A m=1 {'annuo': 0.107, 'discesa': -0.383, 'sharpe': 0.591}
+{'2008-06': 1.12, '2008-07': 1.22, '2008-08': 1.09, '2008-09': 1.18, '2008-10': 1.41, '2008-11': 1.63, '2008-12': 1.44, '2009-01': 1.41, '2009-02': 1.18, '2009-03': 1.16, '2009-04': 1.18, '2009-05': 1.25, '2009-06': 1.33}
+per anno {2008: -26.3, 2009: 20.6, 2010: 22.3, 2011: 4.9, 2012: 16.7, 2013: 31.4, 2014: 11.2, 2015: -0.8}
+U {'annuo': 0.087, 'discesa': -0.499, 'sharpe': 0.48} m medio 1.60 max 2.78 lorda media 1.27
+U m=1 {'annuo': 0.079, 'discesa': -0.237, 'sharpe': 0.688}
+{'2008-06': 2.01, '2008-07': 2.03, '2008-08': 1.9, '2008-09': 2.03, '2008-10': 2.48, '2008-11': 2.78, '2008-12': 2.54, '2009-01': 2.52, '2009-02': 2.21, '2009-03': 2.15, '2009-04': 2.11, '2009-05': 2.22, '2009-06': 2.31}
+per anno {2008: -27.5, 2009: 20.5, 2010: 21.1, 2011: 6.3, 2012: 16.4, 2013: 31.3, 2014: 11.5, 2015: -1.4}
+SPY {2008: -34.5, 2009: 26.4, 2010: 15.1, 2011: 1.9, 2012: 16.0, 2013: 32.3, 2014: 13.5, 2015: 1.2}
+2016-2024 m sopra 1,2: {'2019-10': 1.21, '2020-04': 1.63, '2020-05': 1.6, '2020-06': 1.66, '2020-07': 1.22}
+## sensibili.py
+A                                 20.84  -18.19 1.103 perdita [2022] giornata 1882 potere 46 ordini 23206
+U                                 18.23  -21.59 0.974 perdita [2018, 2022] giornata 1892 potere 30 ordini 23216
+quota a turno x0.8                20.18  -19.01 1.071 perdita [2022] giornata 1889 potere 37 ordini 23214
+quota del fondo x0.8              21.46  -17.95 1.133 perdita [2022] giornata 1880 potere 60 ordini 23213
+finestra 50                       20.42  -18.18 1.094 perdita [2022] giornata 1885 potere 39 ordini 23213
+m x0.8 (fisso)                    20.82  -18.19 1.102 perdita [2022] giornata 1886 potere 46 ordini 23207
+quota a turno x0.9                20.54  -18.46 1.089 perdita [2022] giornata 1885 potere 39 ordini 23210
+quota del fondo x0.9              21.14  -18.08 1.118 perdita [2022] giornata 1873 potere 57 ordini 23214
+finestra 57                       20.58  -18.20 1.092 perdita [2022] giornata 1876 potere 42 ordini 23208
+m x0.9 (fisso)                    20.83  -18.19 1.103 perdita [2022] giornata 1883 potere 46 ordini 23205
+quota a turno x1.1                21.13  -18.10 1.117 perdita [2022] giornata 1875 potere 56 ordini 23218
+quota del fondo x1.1              20.58  -18.42 1.091 perdita [2022] giornata 1881 potere 39 ordini 23206
+finestra 69                       21.01  -18.18 1.119 perdita [2022] giornata 1885 potere 42 ordini 23207
+m x1.1 (fisso)                    20.86  -18.19 1.104 perdita [2022] giornata 1883 potere 46 ordini 23205
+quota a turno x1.2                21.38  -18.01 1.129 perdita [2022] giornata 1886 potere 59 ordini 23208
+quota del fondo x1.2              20.33  -18.83 1.078 perdita [2022] giornata 1897 potere 38 ordini 23220
+finestra 76                       21.14  -18.47 1.124 perdita [2022] giornata 1894 potere 46 ordini 23214
+m x1.2 (fisso)                    20.87  -18.20 1.105 perdita [2022] giornata 1879 potere 46 ordini 23211
+finestra 21                       20.08  -21.98 1.073 perdita [2022] giornata 1889 potere 52 ordini 23209
+finestra 126                      20.53  -20.53 1.070 perdita [2022] giornata 1895 potere 65 ordini 23221
+tetto 1,5                         19.59  -18.21 1.071 perdita [2022] giornata 1875 potere 5 ordini 23206
+tetto 1,7                         20.40  -18.20 1.091 perdita [2022] giornata 1886 potere 27 ordini 23208
+tetto 2,0                         21.00  -18.19 1.108 perdita [2022] giornata 1880 potere 98 ordini 23213
+m = 1                             19.68  -21.09 1.031 perdita [2022] giornata 1913 potere 54 ordini 23224
+ordini sotto 1 $ saltati          20.84  -18.19 1.103 perdita [2022] giornata 1890 potere 46 ordini 19910
+ordini sotto 100 $ saltati        20.90  -18.25 1.106 perdita [2022] giornata 211 potere 46 ordini 2900
+ordini sotto 300 $ saltati        20.94  -18.40 1.108 perdita [2022] giornata 106 potere 45 ordini 2078
+prestito corti 0                  21.06  -18.19 1.114 perdita [2022] giornata 1891 potere 46 ordini 23213
+debito 8%                         20.57  -18.20 1.090 perdita [2022] giornata 1877 potere 46 ordini 23209
+spese x3                          17.93  -19.74 0.957 perdita [2022] giornata 1876 potere 47 ordini 23199
+spese x4                          16.49  -20.61 0.882 perdita [2018, 2022] giornata 1881 potere 47 ordini 23194
+corti a frazioni                  20.82  -18.18 1.102 perdita [2022] giornata 1840 potere 47 ordini 23306
+## esecuzione.py /tmp/claude-0/s/783908924507/scratchpad
+prezzi della prova   A    {'annuo': 0.2084, 'discesa': -0.1819, 'sharpe': 1.1033} margine minimo al 30%: conto /richiesto 1.73 [2022]
+prezzi della prova   U    {'annuo': 0.1823, 'discesa': -0.2159, 'sharpe': 0.9742} margine minimo al 30%: conto /richiesto 1.7 [2018, 2022]
+prezzi della prova   VIX  {'annuo': 0.1731, 'discesa': -0.1678, 'sharpe': 1.1} margine minimo al 30%: conto /richiesto 3.33 [2018]
+15:50 e 9:35         A    {'annuo': 0.2059, 'discesa': -0.1868, 'sharpe': 1.0967} margine minimo al 30%: conto /richiesto 1.73 [2022]
+15:50 e 9:35         U    {'annuo': 0.1816, 'discesa': -0.2214, 'sharpe': 0.9721} margine minimo al 30%: conto /richiesto 1.7 [2018, 2022]
+15:50 e 9:35         VIX  {'annuo': 0.1734, 'discesa': -0.181, 'sharpe': 1.1012} margine minimo al 30%: conto /richiesto 3.31 [2018, 2022]
+solo 15:50           A    {'annuo': 0.2085, 'discesa': -0.1898, 'sharpe': 1.1071} margine minimo al 30%: conto /richiesto 1.73 [2022]
+solo 15:50           U    {'annuo': 0.1831, 'discesa': -0.2224, 'sharpe': 0.9794} margine minimo al 30%: conto /richiesto 1.7 [2018, 2022]
+solo 15:50           VIX  {'annuo': 0.1734, 'discesa': -0.181, 'sharpe': 1.1012} margine minimo al 30%: conto /richiesto 3.31 [2018, 2022]
+solo 9:35            A    {'annuo': 0.2059, 'discesa': -0.1853, 'sharpe': 1.0933} margine minimo al 30%: conto /richiesto 1.73 [2022]
+solo 9:35            U    {'annuo': 0.1807, 'discesa': -0.215, 'sharpe': 0.967} margine minimo al 30%: conto /richiesto 1.7 [2018, 2022]
+solo 9:35            VIX  {'annuo': 0.1731, 'discesa': -0.1678, 'sharpe': 1.1} margine minimo al 30%: conto /richiesto 3.33 [2018]
+## vero56.py /tmp/claude-0/s/783908924507/scratchpad/vint
+decisioni 469 file mancanti 0 ultimo dato noto, giorni prima dell'ordine {0: 213, 1: 234, 2: 5, 3: 2, 4: 1, 5: 3, 6: 2, 7: 2, 10: 1, 14: 1, 17: 1, 21: 1, 24: 1, 28: 1, 35: 1} fuori nella prova 67 fuori con i dati di allora 67 decisioni diverse 24
+indice di oggi (prova) {'56 sola': {'annuo': 0.1202, 'discesa': -0.2437, 'sharpe': 0.7174}, 'A': {'annuo': 0.2084, 'discesa': -0.1819, 'sharpe': 1.1033, 'neg': [2022]}, 'U': {'annuo': 0.1823, 'discesa': -0.2159, 'sharpe': 0.9742, 'neg': [2018, 2022]}}
+indice di allora {'56 sola': {'annuo': 0.1182, 'discesa': -0.2667, 'sharpe': 0.6646}, 'A': {'annuo': 0.2069, 'discesa': -0.1901, 'sharpe': 1.0969, 'neg': [2022]}, 'U': {'annuo': 0.1808, 'discesa': -0.2158, 'sharpe': 0.9682, 'neg': [2018, 2022]}}
+allora, ordine una settimana dopo {'56 sola': {'annuo': 0.0674, 'discesa': -0.3233, 'sharpe': 0.3595}, 'A': {'annuo': 0.1996, 'discesa': -0.2041, 'sharpe': 1.062, 'neg': [2022]}, 'U': {'annuo': 0.1729, 'discesa': -0.217, 'sharpe': 0.9298, 'neg': [2018, 2022]}}
+56 sempre dentro {'56 sola': {'annuo': 0.1476, 'discesa': -0.3372, 'sharpe': 0.7465}, 'A': {'annuo': 0.2052, 'discesa': -0.2045, 'sharpe': 1.0835, 'neg': [2022]}, 'U': {'annuo': 0.18, 'discesa': -0.2158, 'sharpe': 0.9615, 'neg': [2018, 2022]}}
+## notte_c.py
+C {'annuo': 0.27124028137648937, 'discesa': -0.180168509424407, 'sharpe': 1.3525999291828443} scarto dalla salvata 7.537373503119227e-16 anni {2016: 7.9, 2017: 17.6, 2018: -1.8, 2019: 26.4, 2020: 71.5, 2021: 42.5, 2022: -6.7, 2023: 24.6, 2024: 24.0}
+U176 {'annuo': 0.2407345349302792, 'discesa': -0.22105753519114657, 'sharpe': 1.2208946668601135} scarto dalla salvata 8.396061623727746e-16 anni {2016: 7.1, 2017: 17.4, 2018: -6.1, 2019: 24.2, 2020: 68.1, 2021: 41.2, 2022: -13.3, 2023: 22.9, 2024: 22.9}
+176: primo 2018-01-02 commissione media a notte su lorda 1 4.02 punti base; 10.1 punti l'anno
+correlazione della 176 con la notte dello SPY: data +1 0.163 data stessa -0.032
+SPY 2455 vuoti 0 doppi 0 fuori dai massimi e minimi 0 max giorno 10.9 max notte 10.4 apertura = chiusura prima 29
+QQQ 2455 vuoti 0 doppi 0 fuori dai massimi e minimi 0 max giorno 12.0 max notte 9.5 apertura = chiusura prima 13
+IEF 2455 vuoti 0 doppi 0 fuori dai massimi e minimi 0 max giorno 2.6 max notte 2.4 apertura = chiusura prima 41
+TLT 2455 vuoti 0 doppi 0 fuori dai massimi e minimi 0 max giorno 7.5 max notte 7.4 apertura = chiusura prima 10
+GLD 2455 vuoti 0 doppi 0 fuori dai massimi e minimi 0 max giorno 5.4 max notte 5.4 apertura = chiusura prima 11
+DBC 2455 vuoti 0 doppi 0 fuori dai massimi e minimi 0 max giorno 7.9 max notte 7.8 apertura = chiusura prima 103
+UUP 2455 vuoti 0 doppi 0 fuori dai massimi e minimi 0 max giorno 3.8 max notte 5.3 apertura = chiusura prima 125
+## varie.py
+5 A ridotta {'annuo': 0.204, 'discesa': -0.192, 'sharpe': 1.098}
+5 U ridotta {'annuo': 0.19, 'discesa': -0.196, 'sharpe': 1.027}
+6 A ridotta {'annuo': 0.209, 'discesa': -0.183, 'sharpe': 1.117}
+6 U ridotta {'annuo': 0.19, 'discesa': -0.188, 'sharpe': 1.023}
+A per 0.919 {'annuo': 0.197, 'discesa': -0.168, 'sharpe': 1.123}
+1.726856410454352
+solo fondo {'annuo': 0.159, 'discesa': -0.244, 'sharpe': 0.857} m=1 {'annuo': 0.134, 'discesa': -0.197, 'sharpe': 0.861}
+solo turni m=1 {'annuo': 0.093, 'discesa': -0.05, 'sharpe': 1.351}
+senza il 2020 A {'annuo': 0.173, 'discesa': -0.181, 'sharpe': 1.018} U {'annuo': 0.148, 'discesa': -0.216, 'sharpe': 0.878} VIX {'annuo': 0.155, 'discesa': -0.168, 'sharpe': 1.011} SPY {'annuo': 0.143, 'discesa': -0.245, 'sharpe': 0.831}
+giorni con il tetto attivo: notte 53 seduta 69 su 2182
+notti a debito 0.59 lorda notte oltre 1,5 0.15
+## probabilita.py
+Sharpe differenze [0.702 0.62  1.263]
+3 p_a 0.882 p_b 0.975 sconto intero 0.997 esame intero: passa
+29 p_a 0.882 p_b 0.96 sconto intero 0.984 esame intero: passa
+100 p_a 0.882 p_b 0.953 sconto intero 0.972 esame intero: passa
+VIX sola t 3.76 p_a 0.883 esame intero: passa [2018]
+A-U per anno {2016: 0.8, 2017: 0.2, 2018: 4.0, 2019: 1.4, 2020: 3.0, 2021: 0.9, 2022: 5.5, 2023: 2.3, 2024: 1.2}
+Sortino A 1.6 giorni positivi 0.555
+blocchi da 20 giorni: A sopra SPY 0.9945 A sopra U 1.0 A sopra VIX 0.864 A-SPY 5-95% [0.02  0.107]
+## aperture.py
+SPY correlazione notte-seduta 0.04 aperture strane 0 []
+QQQ correlazione notte-seduta 0.03 aperture strane 1 [('2020-03-18', -5.8, 2.9)]
+IEF correlazione notte-seduta -0.0 aperture strane 2 [('2020-03-09', 2.4, -1.4), ('2020-03-12', 1.8, -1.7)]
+TLT correlazione notte-seduta -0.02 aperture strane 2 [('2020-03-09', 7.4, -4.4), ('2020-03-12', 4.5, -3.7)]
+GLD correlazione notte-seduta 0.02 aperture strane 1 [('2020-03-16', -4.0, 3.0)]
+DBC correlazione notte-seduta 0.0 aperture strane 0 []
+UUP correlazione notte-seduta -0.03 aperture strane 1 [('2020-03-19', 5.3, -2.8)]
+prova {'A': {'annuo': 0.2084, 'discesa': -0.1819, 'sharpe': 1.1033}, 'U': {'annuo': 0.1823, 'discesa': -0.2159, 'sharpe': 0.9742}}
+UUP e DBC: apertura = chiusura prima {'A': {'annuo': 0.2082, 'discesa': -0.1823, 'sharpe': 1.102}, 'U': {'annuo': 0.1819, 'discesa': -0.216, 'sharpe': 0.9724}}
+TLT GLD DBC UUP IEF: apertura = chiusura prima {'A': {'annuo': 0.2081, 'discesa': -0.1825, 'sharpe': 1.1017}, 'U': {'annuo': 0.1819, 'discesa': -0.2164, 'sharpe': 0.9722}}
+## fonte2.py
+SPY alpaca_SPY_1Day_2015-01-01_2024-12-31_all.csv.gz giorni 2182 corr 0.99533 max scarto 2.69 2020-03-13 annuo A/Y [14.61, 14.67] seduta corr 0.994
+QQQ alpaca_QQQ_1Day_2015-01-01_2024-12-31_all.csv.gz giorni 2182 corr 0.99999 max scarto 0.18 2022-09-19 annuo A/Y [20.78, 20.74] seduta corr 0.9998
+IEF nessun file
+TLT nessun file
+GLD alpaca_GLD_1Day_2015-01-01_2024-12-31_all.csv.gz giorni 2182 corr 0.99273 max scarto 3.21 2020-03-17 annuo A/Y [8.12, 8.12] seduta corr 0.9902
+DBC nessun file
+UUP nessun file
+## condizioni56.py
+A {'annuo': 0.2069, 'discesa': -0.1901, 'sharpe': 1.0969} U {'annuo': 0.1808, 'discesa': -0.2158, 'sharpe': 0.9682}
+4: VIX per 1.124 {'annuo': 0.186, 'discesa': -0.1901, 'sharpe': 1.0664}
+5: 0.877 0.976 6: esame intero: passa 3.69
+7a {'annuo': 0.1843, 'discesa': -0.2433, 'sharpe': 1.0039} {'annuo': 0.168, 'discesa': -0.2554, 'sharpe': 0.9061} 7b {'annuo': 0.1924, 'discesa': -0.1912, 'sharpe': 1.0241} {'annuo': 0.1713, 'discesa': -0.222, 'sharpe': 0.919}
+7c 2020-02-06 {'annuo': 0.2078, 'discesa': -0.1809, 'sharpe': 1.1738} {'annuo': 0.1883, 'discesa': -0.2158, 'sharpe': 1.0615} {'annuo': 0.1738, 'discesa': -0.245, 'sharpe': 1.0035}
+8a percentile 98.8
+## futuro.py 60 si
+giorni provati 60 posizioni già prese cambiate dal futuro: nessuna
+ordini alla chiusura che usano la chiusura dello stesso giorno: nessuno
+70 finestre della 20; intorno al 5/12/2018: [(datetime.date(2018, 11, 14), datetime.date(2018, 11, 21), datetime.date(2018, 11, 29)), (datetime.date(2018, 12, 17), datetime.date(2018, 12, 24), datetime.date(2019, 1, 2))]
+## caso.py
+A {'annuo': 0.20842793634505297, 'discesa': -0.18193118947450393, 'sharpe': 1.1032593951371892}
+interessi dal regolamento {'annuo': 0.20814129554715932, 'discesa': -0.1820095233583645, 'sharpe': 1.1017264571573877} debito 1.33
+stesso scorrimento percentile Sharpe 100.0 mediane [ 0.783  0.145 -0.252] massimo Sharpe 0.984
+scorrimenti diversi percentile Sharpe 100.0 mediane [ 0.801  0.148 -0.25 ] massimo Sharpe 0.998

@@ -181,3 +181,10 @@
 76. **Barre a volume zero di Alpaca** (206, 207): ripetono l'ultimo prezzo dopo l'uscita dalla borsa e poi attaccano la società nuova con lo stesso simbolo. Cercare: volume 0 in un giorno d'entrata o d'uscita, salti dopo lunghi tratti piatti. Controllo del 28/12 sulla notte fra azioni: al massimo 1 posizione su 35.220 con 10 titoli per lato, 4 su 88.050 con 25.
 77. **Vendita il giorno stesso della consegna** (210, 211): azioni ricevute da uno scambio vendute alla chiusura del giorno in cui arrivano al deposito. Cercare: uscita fissa a N sedute; rifare con N+1, N+2 e N+3, soprattutto se cade in un crollo.
 78. **Offerte aperte solo sulla carta a chi vive fuori dagli Stati Uniti** (210): leggere nel prospetto i paragrafi sui paesi prima di contare un guadagno da adesione.
+79. **Moltiplicatore che ridà il rischio tolto dai freni** (224): portare un conto alla stessa oscillazione dello SPY vuol dire comprare di più proprio quando le strategie hanno ridotto (2008: fino a 1,63, discesa −48% contro −38% senza). Cercare: rapporto fra oscillazioni
+    recenti usato come leva; rifare con leva ferma e sugli anni con una crisi lunga (`repro_prova224/prima_del_2016.py`).
+80. **Scelta di chi sta dentro fatta dopo averne visto i risultati** (224): battere il 95% delle scelte possibili non la rende innocua. Cercare: confrontare la scelta **mediana** con le parti uguali (se sono pari, il vantaggio è tutto nella scelta), vedere se un criterio senza rendimenti porta agli
+    stessi nomi, rifare sugli anni prima (`repro_prova224/scelta.py`).
+81. **Frazioni di quota e aste** (224): Alpaca non accetta frazioni con gli ordini d'asta («opg», «cls») né allo scoperto; una prova con quote a frazioni ai prezzi d'asta va rifatta a 15:50 e 9:35 (`repro_prova224/minuti.py`, `esecuzione.py`). Sui fondi sopra 6 $ il margine minimo di Alpaca è il 30%, non il 25%
+    del README; secondo Alpaca il limite sui conti sotto 25.000 $ è tolto (pagine lette il 30/12/2026).
+82. **Strategia già bocciata che rientra dentro un conto insieme** (224: la 56, bocciata il 23/12): cercare i nomi delle componenti in `INDEX.md`, rifare il conto con i loro dati corretti e senza di loro.

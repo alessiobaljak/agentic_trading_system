@@ -29,3 +29,7 @@ Versioni provate prima della 224: **26**. Con la 224: **29**. (La 76, direttore 
 * Unendo le posizioni non si annulla quasi niente nella direzione; gli scambi scendono da 16,5 a 15,6 volte il conto l'anno.
 * A parti uguali il conto investe in media il 72% di giorno e l'87% di notte; al massimo 123% di notte.
 * Parità delle posizioni ricostruite con le serie salvate: correlazione da 0,998 a 1 (`misura/parita.csv`); le differenze di rendimento sono spese, debito e interessi.
+
+## Revisione della 224 (30 dicembre 2026, `stock/revisioni/2026-12-30-prova-224.md`)
+Conti giusti. Il vantaggio di A sulle parti uguali viene dalla scelta delle tre a turno; nel 2008 la stessa costruzione con 8 strategie su 11 scende quasi come lo SPY (−48,4%), con moltiplicatore fermo a 1 −38,3%. La 56 usa un indice corretto dopo
+(con i valori di allora A fa 20,7% e −19,0%). Le frazioni di azione non si possono ordinare alle aste: servono ordini alle 15:50 e alle 9:35 (20,6% e −18,7%). Il 2025-2026 si apre solo se il proprietario fa un'eccezione.
