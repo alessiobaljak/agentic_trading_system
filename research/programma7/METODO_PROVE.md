@@ -8,5 +8,6 @@ Pagina senza risultati di nessuna strategia: la può leggere anche chi scrive le
    4 settimane di ritardo), probabilità che non sia fortuna da 0,80, tutto sulla sola serie della strategia. Le altre prove non contano. I numeri «non ufficiali» che leggono serie di altre prove non si guardano e non si riportano.
 4. **Nel risultato**, per variante e per anno: netto, lordo, spese, funding, entrate, durata media, quota vinte, vincita e perdita medie, uscite per tipo, perdite peggiori, conto ai prezzi peggiori, i controlli scritti prima.
 5. **Costi**: 0,02% con ordine limite, 0,05% a mercato, scarto 0,01% su BTC, ETH e SOL e 0,02% sulle altre, funding vero. Entrate e obiettivi a ordine limite dove si può; un ordine limite è riempito solo se il prezzo passa oltre il livello.
+   **Copertura sotto il minimo di Binance** (30 dicembre 2026): se la vendita di Bitcoin che copre una posizione vale meno del minimo, **non si arrotonda in su**: la posizione si salta, o si apre senza copertura se le regole lo dicono, e si conta. Arrotondare fa crescere il lato venduto oltre il tetto.
 6. **Verifica prima del calcolo**: strategy-researcher controlla che le regole si eseguano senza interpretare; le ambiguità si chiudono in fondo al file («Chiuso prima del calcolo») e si ricommittano.
 7. Ogni prova promettente passa da un **revisore separato** prima di aprire il periodo chiuso.

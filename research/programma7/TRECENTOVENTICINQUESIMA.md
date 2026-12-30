@@ -66,3 +66,5 @@ Verifica di strategy-researcher del 30 dicembre 2026, senza rendimenti; scelte a
 11. **Ritardo**: apertura dell'ora dopo, stessi posti, A, capitale e data d'uscita. Lo scarto del 2% si aggiunge a quello normale, solo sugli stop.
 12. **Serie**: conto dal 1° gennaio 2021, 208 settimane dalle 00:00 del lunedì. Gruppi con la base F5: sotto −5%, da −5% a sotto 0, da 0 in su. «Passa come compagna» = con almeno una base. Riferimento «quanto o più» = netto composto 2021-2024.
 13. **Cancello** (entrate 2021 / 2022 / 2023 / 2024): A e C 380 / 306 / 400 / 370; B 264 / 152 / 251 / 236; riferimento 422 / 322 / 377 / 364. Nessun anno sotto 30.
+
+**Nota dopo il calcolo (30 dicembre)**: i conteggi del punto 13 erano stati fatti con la parità di funding risolta per volume; la regola dice per nome, e il calcolo segue la regola (per esempio A nel 2021: 374 invece di 380). Lo scarto è solo questo, spiegato nel rapporto.

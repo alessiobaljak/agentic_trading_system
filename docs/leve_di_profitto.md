@@ -418,3 +418,4 @@ Stime dello scout (USDT l'anno su 1.000), tutte basse: l'intervallo del funding 
 **30 dicembre, esito della 329 (la marea): no come quota fissa, ma il motivo regge.** Guadagna il 3-4,5% in media nelle settimane in cui F5 perde oltre il 5%; è ferma tre settimane su quattro.
 **30 dicembre, esito della 328 (la rete sopra le vendute): no.** Perde ogni anno in tutte e tre le versioni, anche nelle settimane in cui F5 perde.
 **30 dicembre, esito della 330 (le sorelle di chi esplode): non passa l'esame, ma è la più promettente.** Da +145% a +248% di guadagno in quattro anni su un capitale fisso, ogni anno positivo, e +1,6/+5,0% in media nelle settimane in cui F5 perde oltre il 5%.
+**30 dicembre, esito della 325 (la rottura nelle affollate): no.** Guadagna il 5-7% nelle settimane in cui F5 perde, ma in quelle normali perde di più: da −33% al conto azzerato.
