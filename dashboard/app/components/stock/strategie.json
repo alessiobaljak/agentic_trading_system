@@ -11114,9 +11114,14 @@
   {
    "numero": 222,
    "nome": "Il balzo della borsa all'apertura del terzo venerdì del mese, per le opzioni che scadono",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "E (4,0% contro 14,6% l'anno: il balzo c'era fino al 2020, poi è sparito)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -11154,7 +11159,7 @@
    "numero": 223,
    "nome": "Tenere l'oro solo di notte",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

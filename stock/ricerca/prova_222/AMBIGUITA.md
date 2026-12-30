@@ -35,3 +35,8 @@ Scritto il 2026-12-30 11:12 UTC, prima di calcolare qualsiasi rendimento.
 
 ## Controllo dei dati (2026-12-30T11:15:36Z): FALLITO, prova ferma
 Nessun rendimento calcolato. Dettagli in `RISULTATI.md`. Le letture sopra restano valide per la ripresa.
+
+## Ripresa (2026-12-30 11:19 UTC, prima di ogni rendimento)
+14. **Tre dividendi di SPY** (18/3/2016 1,050 $; 15/6/2018 1,246 $; 20/12/2024 1,966 $): aggiunti in `dati.py` come scritto in «Aggiunta sui dati» di `REGOLE.md`. Valgono per strategia, rimescolati e SPY di confronto.
+15. **Soglie del mio controllo dei dati** (non sono soglie delle regole), corrette dopo il primo giro: i prezzi si controllano con la chiusura d'asta contro la chiusura Yahoo salvata (al massimo 0,2%), perché la barra giornaliera non è l'asta; l'apertura d'asta contro la barra si riporta soltanto; il confronto dividendi e barre corrette salta le due date dove le barre corrette non hanno il dividendo e tollera 0,2% (QQQ 19/9/2022: le barre corrette contano circa il doppio del dividendo in elenco; si usa l'elenco).
+16. **Dettagli del conto**: la spesa di entrata alla chiusura sta nel giorno della sera prima. Nella versione B nessun interesse nel giorno dell'evento, come in A. I dividendi di C restano in contanti fino al riacquisto del mese.
