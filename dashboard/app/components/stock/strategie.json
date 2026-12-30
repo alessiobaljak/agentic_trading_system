@@ -11256,9 +11256,14 @@
   {
    "numero": 225,
    "nome": "Comprare le società di farmaci prima della data in cui l'autorità decide sul loro farmaco",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (−0,7% l'anno: nessuna salita prima della decisione)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -11672,7 +11677,7 @@
    "numero": 235,
    "nome": "Comprare protezione contro i crolli solo quando costa poco",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

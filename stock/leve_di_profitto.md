@@ -615,3 +615,4 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 231 (vendite obbligate dei fondi a volatilità fissa) **non passa il 2016-2024**: il calcolo delle loro vendite non aiuta. Numeri in `REGISTRO.md`.
 * 229 (giornate con gli investitori) **non passa il 2016-2024**: pochi eventi e guadagno di pochi titoli. Numeri in `REGISTRO.md`.
 * 230 (azioni con gli stessi grandi proprietari) **non passa il 2016-2024**: scegliere a caso rende di più. Numeri in `REGISTRO.md`.
+* 225 (prima della decisione sui farmaci) **non passa il 2016-2024**: la salita di cui parlano i video non si vede. Numeri in `REGISTRO.md`.
