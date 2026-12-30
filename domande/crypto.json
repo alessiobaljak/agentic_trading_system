@@ -1,7 +1,20 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2026-12-30T21:10:00Z",
+ "aggiornato": "2026-12-30T21:20:00Z",
  "domande": [
+  {
+   "id": "demo",
+   "titolo": "Che cosa facciamo con i due conti demo?",
+   "del": "2026-12-30",
+   "testo": "Dal 28 dicembre F5 con il tetto al 50% fa circa +13% nel paper e +5% sul demo. La copia del paper che usa i dati del demo fa +4%: il programma è lo stesso, è il demo che ha meno monete (ne mancano 4 su 17) e prezzi suoi.",
+   "consiglio": "Tenerli accesi solo per provare gli ordini, fuori dalla classifica. Il guadagno si guarda nel paper, che usa i prezzi veri di Binance.",
+   "seNo": "Restano accesi e in classifica come oggi.",
+   "opzioni": [
+    "Tieni i demo solo come prova degli ordini, fuori dalla classifica",
+    "Spegni i due conti demo",
+    "Lascia i demo come sono"
+   ]
+  },
   {
    "id": "vercel",
    "titolo": "Tolgo il blocco che ferma la dashboard?",
