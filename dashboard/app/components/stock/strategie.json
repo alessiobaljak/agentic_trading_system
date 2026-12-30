@@ -12736,9 +12736,14 @@
   {
    "numero": 259,
    "nome": "Nei giorni di vendita di fine mese, comprare le azioni vicine al massimo e vendere le lontane",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (13,8% contro 14,6% l'anno e discesa peggiore: il vantaggio di fine mese viene tutto dal 2022)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
