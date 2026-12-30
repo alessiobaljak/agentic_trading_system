@@ -246,7 +246,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 226 | Comprare dopo che un grande socio ha venduto il suo blocco di azioni | no | non calcolata: già provata (190 bis) | non aperto |
 | 227 | Anticipare gli acquisti obbligati dei fondi indice quando l'S&P 500 aggiorna il numero di azioni | no | B (2,1% contro 14,4% l'anno: quanto i soldi fermi in banca) | non aperto |
 | 228 | Uscire dalla borsa quando le società di elettricità e acqua vanno meglio del mercato | no | B (7,7% contro 14,6% l'anno e discesa peggiore: il segnale vale meno del caso) | non aperto |
-| 229 | Comprare le società che annunciano una giornata con gli investitori | in corso | in calcolo | non aperto |
+| 229 | Comprare le società che annunciano una giornata con gli investitori | no | B (+13% in nove anni contro +235%: pochi casi, e più della metà va peggio della borsa) | non aperto |
 | 230 | Comprare le azioni vendute per forza, riconosciute da chi ha gli stessi grandi proprietari | in corso | in calcolo | non aperto |
 | 231 | Alleggerire la borsa prima delle vendite obbligate dei fondi a rischio fisso | no | B (12,8% contro 14,4% l'anno e discesa peggiore: a caso si fa meglio 84 volte su 100) | non aperto |
 

@@ -359,3 +359,4 @@ Il demo delle azioni deve girare sulla macchina con un servizio suo, non con ses
 * 30/12: lo scout ha scritto la 230 (azioni con gli stessi proprietari) e la 231 (fondi a volatilità fissa). In calcolo 225, 229, 231; in coda 230. Prossimo numero: 232.
 * 30/12, prova 231 (fondi a volatilità fissa): **non passa**, 12,8% l'anno contro 14,4% e discesa −43,0%. Capito: sapere quando questi fondi devono vendere non serve, a caso si fa meglio 84 volte su 100. In calcolo 225, 229, 230.
 * 30/12, giro delle 14:43: paper senza giorni nuovi (borsa ancora chiusa); tre prove in calcolo (225, 229, 230), quindi niente scout.
+* 30/12, prova 229 (giornate con gli investitori): **non passa**, +13,2% in tutto contro +235,3%. Capito: solo 137 operazioni in nove anni, il conto resta quasi vuoto e il guadagno medio viene da pochi titoli. In calcolo 225 e 230; scout richiamato dalla 232.
