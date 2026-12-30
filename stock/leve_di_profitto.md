@@ -620,3 +620,4 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * **236 (il rimbalzo del Nasdaq a leva 2)**: 21,7% l'anno e −26,0% contro 14,4% e −33,7% dello SPY nel 2016-2024, nessun anno in perdita; non passa per le due probabilità (0,73 e 0,77) ed è fragile ai costi. Numeri in `REGISTRO.md`.
 * 232 (stesso giorno della settimana) **non passa il 2017-2024**: scegliere a caso rende sempre di più. Numeri in `REGISTRO.md`.
 * 238-242 (video di Irimi Labs: Bollinger, doppio 7, uscita a −20%, Kelly, medie 50/200) **nessuna delle 15 versioni passa il 2016-2024**. Numeri in `REGISTRO.md`.
+* 235 dopo la revisione: la protezione è vera ma il vantaggio sta in pochi episodi (26 su 69 in guadagno sullo SPY); resta chiusa. Numeri in `revisioni/2026-12-30-prova-235.md`.

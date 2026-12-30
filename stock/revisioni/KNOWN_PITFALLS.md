@@ -5,7 +5,7 @@
 3. **«Batte lo SPY» con il solo Sharpe più alto** (prova 17; corretto in `ricerca/prova_001/esame.py:79-88` il 12 dicembre): controllare
    che la prova chieda anche la probabilità ≥ 0,80.
 4. **Prezzi aggiustati per frazionamenti futuri** usati per la capitalizzazione (prova 22, trovato dalla 23): sguardo nel futuro.
-5. **Giorni efficaci oltre i giorni veri** (prova 34): `esame.rapporto_robusto` sopra 1 alza il t (4,33 contro 3,66); rifare con il tetto.
+5. **Giorni efficaci oltre i giorni veri** (prova 34): `esame.rapporto_robusto` sopra 1 alza il t (4,33 contro 3,66); rifare con il tetto. Tornato nella 224 e nella 235 (t 3,54 → 2,95, 2a 0,807 → 0,765): riportare sempre i due numeri con il tetto, più il t su settimane e mesi.
 6. **Ora del VIX** (prova 34): il VIX chiude alle 16:15, lo SPY alle 16:00; un ordine alla chiusura dello stesso giorno con il VIX di quel
    giorno sarebbe sguardo nel futuro. Controllare il ritardo (`shift`) e la correlazione delle variazioni nello stesso giorno (circa −0,7).
 7. **Picco della griglia** (prova 34): la variante migliore a R=10 con i vicini 0,66-0,87; giudicare la famiglia, non il punto.
@@ -188,3 +188,7 @@
 81. **Frazioni di quota e aste** (224): Alpaca non accetta frazioni con gli ordini d'asta («opg», «cls») né allo scoperto; una prova con quote a frazioni ai prezzi d'asta va rifatta a 15:50 e 9:35 (`repro_prova224/minuti.py`, `esecuzione.py`). Sui fondi sopra 6 $ il margine minimo di Alpaca è il 30%, non il 25%
     del README; secondo Alpaca il limite sui conti sotto 25.000 $ è tolto (pagine lette il 30/12/2026).
 82. **Strategia già bocciata che rientra dentro un conto insieme** (224: la 56, bocciata il 23/12): cercare i nomi delle componenti in `INDEX.md`, rifare il conto con i loro dati corretti e senza di loro.
+83. **Segnale da un modello stimato con il fondo quasi piatto** (235): stessa formula, altre partenze o finestre, e le probabilità passano da un lato all'altro della soglia (2b 0,29-0,87); una sera con il premio a −0,10 vale 16 punti. Cercare: segno di «prezzo meno
+    previsione» senza dire nelle regole come si stima; rifare con 5-10 stime e rovesciare i giorni al limite uno per uno (`repro_prova235/09_stime.py`, `10_stabilita.py`, `17_quattro_giorni.py`).
+84. **«Il criterio» del rimescolamento con due letture** (235): in `VAULT.md` è la sola condizione 1 (passano 14 giri su 100), nella prova 1 e 2 insieme (0 su 100). E se la versione vera non passa quel criterio, «0 su 100» dice poco: contare i giri che rendono più della versione vera.
+85. **Spese in dollari per azione su prezzi riscalati** (errore del revisore, 235): 0,0043 $ per azione su un VIXY riportato a 1 e sceso a pochi centesimi dava −80%. Cercare: prezzi corretti per frazionamenti futuri o indici che partono da 1 insieme a commissioni per azione.

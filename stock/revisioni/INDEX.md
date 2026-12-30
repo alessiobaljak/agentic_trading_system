@@ -5,6 +5,7 @@ La memoria delle crypto (`audits/`) si può leggere per imparare, non si aggiorn
 ## Stato delle revisioni
 | Oggetto | Data | Verdetto | Note |
 |---|---|---|---|
+| Prova 235, V1 fissata, V2 e V3 (VIXY accanto allo SPY quando il contratto sul VIX costa meno della previsione), 2016-2024 | 2026-12-30 | PASS sui numeri (la V1 non passa la sua lettura: 2b 0,759) | rifatta da zero (8e-7) e rilanciata identica, segnale compreso; Alto 1 giorni efficaci oltre i veri (con il tetto t 2,95 e 2a 0,765); Alto 2 le probabilità cambiano con il modo di stimare (2b 0,29-0,87); 2007-2015 stesso segnale 120,8% contro 72,8%; `2026-12-30-prova-235.md`, codice in `repro_prova235/` |
 | Prova 224, A fissata, B, C e parti uguali (undici strategie in un conto solo), 2016-2024 | 2026-12-30 | PASS sui numeri (A non passa la sua lettura, condizione 2) | rifatta da zero dai file grezzi (1e-15); nessuno sguardo nei prezzi; Alto 1 il vantaggio sulle parti uguali è tutto nella scelta delle tre a turno; Alto 2 nel 2008 discesa −48% (il moltiplicatore ridà il rischio); 56 con indice corretto dopo: −0,15 punti; `2026-12-30-prova-224.md`, codice in `repro_prova224/` |
 | Prova 197, V0 fissata e V1 (notte con 10 titoli per lato, commissione vera), 2018-2024 e 2025-2026 | 2026-12-26 | PASS sui numeri (non «da promuovere») | rifatta identica (1e-16); corretti BHVN 3/10/2022 e 34 società con due simboli; Alto 1: nel 2025-2026 il vantaggio dipende dai venduti difficili da prestare; Alto 2: aste mai provate; condizione 5 sul filo; `2026-12-26-prova-197.md` |
 | Prova 210, V0 (scambi con lo sconto), 2006-2015 e 2016-2024, e misura 211 | 2026-12-28 | PASS sui numeri (la V0 non passa la sua lettura: il periodo chiuso resta chiuso) | rifatta identica; contratto +6,5% a offerta, movimento dopo +3,2% (t 1,35); 211: discesa sotto lo SPY solo vendendo alla quinta seduta; adesione dalla Svizzera non verificata (`2026-12-28-prova-210.md`) |
@@ -29,7 +30,7 @@ La memoria delle crypto (`audits/`) si può leggere per imparare, non si aggiorn
 
 ## File
 * `AUDIT_LOG.md`: una riga per revisione (aperte e ultime 10). `ARCHIVE.md`: righe vecchie del registro, con riepilogo.
-* `KNOWN_PITFALLS.md`: errori trovati nelle prove e nell'esecuzione delle azioni (82), con file e schema da cercare.
+* `KNOWN_PITFALLS.md`: errori trovati nelle prove e nell'esecuzione delle azioni (85), con file e schema da cercare.
 * `AAAA-MM-GG-<oggetto>.md`: rapporti completi; `repro_<prova>.py` e `_esito.json`: riproduzioni indipendenti (`repro_prova040.py`, `repro_prova064.py --intrusi`,
   `repro_prova013_chiuso.py`, `repro_prova013_sopravvissuti.py`, `repro_prova021_chiuso.py`, `repro_prova021_prestito.py`, `repro_prova088.py`;
   dal 18/12 `repro_regole_20.py`, finestre della 20 con due partenze, e `repro_ritardi_56_96.py`, 56 e 96 eseguite come il demo, sul 2016-2024;

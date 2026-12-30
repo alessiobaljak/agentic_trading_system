@@ -1,5 +1,8 @@
 # Prova 235: comprare l'assicurazione sul VIX quando costa meno del previsto (solo 2016-2024)
 
+**Nota della sessione principale dopo la revisione (30 dicembre 2026)**: i conti sono giusti, ma `esame.py` conta 3.258 giorni efficaci su 2.264 veri. Con il tetto ai giorni veri il t è **2,95** (serve 3) e la probabilità 2a è **0,765** (serve 0,80):
+«esame intero: passa» qui sotto vale solo con il conteggio attuale. Intendendo «il criterio» del rimescolamento come la sola condizione 1 (`stock/VAULT.md`) passano 14 giri su 100, e anche la condizione 3 cade.
+
 ## Riepilogo
 **Lettura scritta prima: non superata** (manca la condizione 2, secondo numero 0,759 sotto 0,80). Condizioni 1, 3 e 4 superate. **Esame intero: passa** (un anno in perdita, il 2022). Il periodo chiuso 2025-2026 non si apre.
 
