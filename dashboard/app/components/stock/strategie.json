@@ -15190,7 +15190,7 @@
    "numero": 311,
    "nome": "Comprare le società che decidono di chiudere e restituire i soldi ai soci",
    "esito": "in corso",
-   "perche": "in coda (si cercano altri casi, per ora 13)",
+   "perche": "in calcolo (si cercano altri casi, per ora 13)",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
@@ -15228,9 +15228,18 @@
   {
    "numero": 312,
    "nome": "Vendere in giornata le piccole società che aprono in forte rialzo e hanno azioni nuove pronte da vendere",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D, E (6,0% contro 15,2% l'anno; guadagna solo sui titoli che non si trovano in prestito)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

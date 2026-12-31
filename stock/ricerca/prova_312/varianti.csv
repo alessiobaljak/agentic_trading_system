@@ -1,0 +1,15 @@
+ora,nome,tipo,soglia,operazioni,annuo,discesa,sharpe_oltre_contanti,spy_annuo,criterio,esame
+2026-12-31 22:25:07,V1,versione,0.2,1286,0.0597,-0.4441,0.288,0.152,False,"esame intero: no (t robusto 0.86 sotto 3; probabilita' con lo sconto per 3 versioni 0.75 sotto 0,80; 3 anni in perdita (2016, 2022, 2024), al massimo 0)"
+2026-12-31 22:25:07,V2,versione,0.15,2062,0.0623,-0.4989,0.292,0.152,False,"esame intero: no (t robusto 0.82 sotto 3; probabilita' con lo sconto per 3 versioni 0.74 sotto 0,80; 3 anni in perdita (2022, 2023, 2024), al massimo 0)"
+2026-12-31 22:25:07,V3,versione,0.3,647,0.0794,-0.3379,0.408,0.152,False,"esame intero: no (t robusto 1.19 sotto 3; 3 anni in perdita (2016, 2022, 2024), al massimo 0)"
+2026-12-31 22:25:07,"spese README (0,05% e 0)",informazione (V1),0.2,1286,0.1057,-0.4258,0.481,0.152,False,
+2026-12-31 22:25:07,"spese doppie (0,60% e 0,10%)",informazione (V1),0.2,1286,0.0084,-0.4659,0.062,0.152,False,
+2026-12-31 22:25:07,"entrata 0,10%",informazione (V1),0.2,1286,0.0906,-0.4309,0.419,0.152,False,
+2026-12-31 22:25:07,entrata 1%,informazione (V1),0.2,1286,-0.0401,-0.5078,-0.163,0.152,False,
+2026-12-31 22:25:07,prestito zero,informazione (V1),0.2,1286,0.061,-0.4436,0.293,0.152,False,
+2026-12-31 22:25:07,prestito 15%,informazione (V1),0.2,1286,0.0555,-0.4458,0.27,0.152,False,
+2026-12-31 22:25:07,senza modulo di scaffale,informazione (V1),0.2,1038,0.0412,-0.3713,0.209,0.152,False,
+2026-12-31 22:25:07,solo facili da prestare,informazione (V1),0.2,476,-0.0525,-0.5529,-0.558,0.152,False,
+2026-12-31 22:25:07,entrata 9:31,informazione (V1),0.2,1298,0.1635,-0.4042,0.682,0.152,False,
+2026-12-31 22:25:07,entrata 10:00,informazione (V1),0.2,1306,0.016,-0.4176,0.08,0.152,False,
+2026-12-31 22:25:07,senza i cinque casi migliori,informazione (V1),0.2,1281,0.0243,-0.444,0.131,0.152,False,
