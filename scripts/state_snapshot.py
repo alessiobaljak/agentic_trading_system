@@ -795,6 +795,24 @@ def righe_mercato_demo(http=None, now: float | None = None) -> list:
     return out
 
 
+def righe_tendenza(fb) -> list:
+    """Le monete di tendenza (`bot/portafoglio/paper_tendenza.py`): il conto e gli ultimi casi con le monete e i prezzi, che alla sessione servono per rifarli con la ricerca (30, 100 e 300 casi)."""
+    st, err = fb.get_rtdb("/paper_mercato/tendenza/stato") or {}, fb.get_rtdb("/paper_mercato/tendenza/errore") or {}
+    if not st:
+        return ["- Monete di tendenza: non ancora partito"]
+    media = f", in media {float(st['media_a_caso']):+.2%} a caso" if st.get("media_a_caso") is not None else ""
+    out = [f"- Monete di tendenza: {st.get('stato')}, equity {float(st.get('equity') or 0):,.2f} ({float(st.get('rendimento') or 0):+.2%}), {st.get('casi_aperti', 0)} casi aperti, {st.get('casi_in_attesa', 0)} in attesa, "
+           f"{st.get('operazioni_chiuse', 0)} chiusi{media}, {st.get('stop', 0)} stop; non fatti: {st.get('non_fatti') or 'nessuno'}; lista letta fino alle {_ts(st.get('lista_letta'))}, aggiornato {_ts(st.get('aggiornato'))}"]
+    casi = fb.get_rtdb("/paper_mercato/tendenza/casi") or {}
+    for c in sorted(casi.values(), key=lambda c: float(c.get("ingresso") or 0))[-20:]:
+        gambe = " ".join(f"{g['s'].replace('USDT', '')}:{g['dentro']:g}>{g['fuori']:g}" if g.get("fuori") else f"{g['s'].replace('USDT', '')}:{g['dentro']:g}" for g in c.get("gambe") or [])
+        esito = f"{c['lordo']:+.2%}{' stop' if c.get('stop') else ''}{' incompleto' if c.get('incompleto') else ''}" if c.get("lordo") is not None else f"{c.get('stato')} {c.get('s') if c.get('perche') else ''} {c.get('perche') or ''}".strip()
+        out.append(f"  - {c.get('id')} {esito} | {gambe}")
+    if err.get("ora") and time.time() - float(err["ora"]) < 86400:
+        out.append(f"  - errore del {_ts(err['ora'])}: {str(err.get('testo'))[:160]}")
+    return out
+
+
 def sezione_paper_come_demo(fb, http=None) -> list:
     """I conti paper da 1.000 USDT con lo stesso codice dei demo (`bot/portafoglio/paper_come_demo.py`): quelli sui dati del mercato vero (dal 28
     dicembre 2026), gli ordini sotto il prezzo, i due gemelli sui dati del demo; e se il mercato demo si legge."""
@@ -826,6 +844,7 @@ def sezione_paper_come_demo(fb, http=None) -> list:
                        f"{len(u.get('sotto_il_minimo') or [])}, rifiutati {len(u.get('rifiutati') or [])}; minimo del conto {st.get('minimo')}, operazioni chiuse {st.get('operazioni_chiuse')}")
         if err.get("ora") and time.time() - float(err["ora"]) < 86400:
             out.append(f"  - errore del {_ts(err['ora'])}: {str(err.get('testo'))[:160]}")
+    out += righe_tendenza(fb)
     return out + ["- mercato demo, letture pubbliche: " + "; ".join(righe_mercato_demo(http)), ""]
 
 

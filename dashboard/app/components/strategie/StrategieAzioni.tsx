@@ -27,7 +27,7 @@ function Conto({ nome, colore, tipo, link, children }: { nome: string; colore: s
 export default function StrategieAzioni() {
   const adesso = useAdesso();
   const tutte = useStrategieAzioni(adesso);
-  const uno = STRATEGIE_AZIONI.find((s) => s.pagina === 'demo1')!;
+  const uno = STRATEGIE_AZIONI.find((s) => s.pagina === 'demo1');
   const v = tutte.azioni?.strategie?.vix_premio;
   const demo = tutte.azioni?.demo;
   const alle = (iso?: string) => (iso && Number.isFinite(Date.parse(iso)) ? oraItaliana(Date.parse(iso) / 1000) : '—');
@@ -35,14 +35,14 @@ export default function StrategieAzioni() {
     <>
       <QuadroAzioni />
 
-      <h2 className="cr-gruppo-titolo">Con ordini veri <span>una scheda per strategia, con soldi finti; poi il conto vero</span></h2>
+      <h2 className="cr-gruppo-titolo">La prova degli ordini <span>una scheda per strategia: dicono se gli ordini partono bene, non quanto si guadagna; poi il conto vero</span></h2>
       <AvvisoGiro dati={tutte.demo2} adesso={adesso} />
       <div className="cr-griglia-veri">
-        <Conto nome={uno.nome} colore={uno.colore} tipo="demo" link="#azioni/dettagli/demo1">
+        {uno && <Conto nome={uno.nome} colore={uno.colore} tipo="demo" link="#azioni/dettagli/demo1">
           <span><b>{v?.quote_attuali ? `Tiene ${v.quote_attuali.toLocaleString('it-IT')} quote di SPY` : 'In contanti'}</b></span>
           {v?.ora && <span>Ultima decisione {oraItaliana(v.ora)}{v.giorno_segnale ? `: ${v.acceso ? 'dentro' : 'fuori'}` : ''}</span>}
           {demo && <span>La borsa è {demo.mercato_aperto ? `aperta, chiude il ${alle(demo.prossima_chiusura)}` : `chiusa, apre il ${alle(demo.prossima_apertura)}`}</span>}
-        </Conto>
+        </Conto>}
         {STRATEGIE_AZIONI.filter((s) => s.conto2).map((s) => {
           const p = parteDi(s, tutte.demo2);
           return (

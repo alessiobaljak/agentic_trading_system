@@ -1467,3 +1467,10 @@ Le regole scritte non si cambiano a metà: si aggiunge accanto una seconda colon
 * La libreria `statsmodels` chiesta dalle azioni per la loro prova 235 non è stata aggiunta a `requirements-ricerca.txt`: la 0.15.0 porterebbe `scipy` dalla 1.13.0 alla 1.18.1 per tutti. Serve una versione che tenga `scipy` com'è, provata sui test.
 * Chiuso il 31 dicembre: il controllo delle aree non scambia più parole e percorsi fra virgolette per file delle crypto (`tests/test_hook_aree.py`).
 * I sei agenti comuni hanno ancora nel testo esempi delle crypto: la scheda dell'area dice cosa vale al loro posto. Se un rapporto delle azioni li usa per sbaglio, si toglie l'esempio.
+
+### P77 — Il conto delle monete di tendenza: i bassi rimasti dalla revisione (31 dicembre 2026)
+Dal rapporto `reviews/reports/2026-12-31-paper-monete-di-tendenza.md` (APPROVE alla seconda passata). Non fermano niente:
+* C520, in parte: con un buco della raccolta fra uno e sette giorni entrano insieme anche monete entrate in lista giorni prima. È lo stesso della ricerca: si guarda solo se la raccolta si ferma davvero.
+* C521: finché il gruppo non è completo (al massimo mezz'ora) lo stop della venduta non si guarda.
+* C523: una gamba comprata, non scritta e seguita da oltre mezz'ora di fermo resta fuori dal caso. Finestra di millesimi di secondo; cura: cercare alla borsa anche le monete candidate, non solo la venduta.
+* A 30 casi (circa l'8 gennaio) serve il confronto fra il conto e il calcolo con le stesse monete: i prezzi di ogni caso sono su Firebase e nelle righe «Monete di tendenza» dello stato della macchina.

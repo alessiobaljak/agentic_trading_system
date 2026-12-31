@@ -8,6 +8,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 RADICE = Path(__file__).resolve().parents[1]
+SENZA_PASSATO = {"paper_mercato/tendenza"}      # la lista di tendenza prima del 31 ottobre 2026 non esiste: solo i numeri veri del bot (prova 339)
 SOLO_SVILUPPO: set = set()                     # strategie con il 2025-2026 ancora chiuso: nel paper nessuna (29 dicembre 2026)
 STORICO = json.loads((RADICE / "dashboard" / "app" / "data" / "storico_mesi.json").read_text(encoding="utf-8"))
 
@@ -29,7 +30,8 @@ def _strategie() -> dict:
 def test_ogni_strategia_in_paper_o_demo_ha_il_suo_passato():
     rami = _strategie()
     assert {"demo_binance", "demo_binance_2", "paper_g1", "paper_f5tb", "paper_eventi"} <= set(rami)
-    assert set(rami.values()) <= set(STORICO["strategie"]), set(rami.values()) - set(STORICO["strategie"])
+    assert set(rami.values()) - SENZA_PASSATO <= set(STORICO["strategie"]), set(rami.values()) - set(STORICO["strategie"])
+    assert SENZA_PASSATO <= set(rami) and not SENZA_PASSATO & set(STORICO["strategie"])
 
 
 def test_il_passato_non_ha_buchi_e_i_numeri_sono_possibili():
@@ -60,7 +62,7 @@ def test_un_conto_solo_per_strategia_con_lo_storico_di_sempre():
     testo = (RADICE / "dashboard" / "app" / "lib" / "strategie.ts").read_text(encoding="utf-8")
     valori = dict(re.findall(r"(\w+): ([\d.]+)", re.search(r"const VALORE_AL_28: Record<string, number> = \{([^}]+)\}", testo)[1]))
     assert set(valori) == set(STRATEGIE) and all(9000 < float(v) < 12000 for v in valori.values()) and f"`{RAMO_MERCATO}/${{nome}}`" in testo
-    assert "vecchio" not in testo and testo.count(RAMO_MERCATO + "/") <= 3          # nessuna scheda in più per i conti nuovi
+    assert "vecchio" not in testo and testo.count(RAMO_MERCATO + "/") <= 4          # nessuna scheda in più per i conti nuovi
     for ramo, pagina in (("paper_f5", "f5"), ("paper_g1", "g1"), ("paper_g11", "g11"), ("paper_g1n", "g1neutra")):
         assert f"ramo: '{ramo}', pagina: '{pagina}'" in testo
     assert all(f"ramo: 'paper_come_demo/{n}'" in testo for n in RETI)

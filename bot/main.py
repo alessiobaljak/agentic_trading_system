@@ -536,6 +536,15 @@ class TradingBot:
         # gli ordini d'acquisto in attesa molto sotto il prezzo (prova 305, revisione PASS tecnico): due conti paper con la borsa finta e i
         # prezzi pubblici del mercato vero; nessuna chiave e nessun ordine fuori dalla macchina; interruttore ops/paper_rete_acceso
         self.reti = crea_reti(self.fb, mercato_vero)
+        # vendere le monete appena entrate nella lista di tendenza, coperte da altre dieci (prova 339, revisione PASS, sì del proprietario del 31 dicembre 2026):
+        # conto paper da 1.000 USDT con la borsa finta e i prezzi pubblici del mercato vero; interruttore ops/paper_tendenza_acceso
+        # importata qui: legge due file della ricerca, e se uno non si carica il bot e i demo partono lo stesso (C515)
+        try:
+            from bot.portafoglio.paper_tendenza import crea_tendenza
+            self.tendenza = crea_tendenza(self.fb, mercato_vero)
+        except Exception as exc:  # noqa: BLE001
+            self.tendenza = None
+            print(f"[paper_mercato/tendenza] conto non creato: {type(exc).__name__}: {str(exc)[:200]}")
         # G1 sul conto vero di Binance (fase 2 del piano, docs/conto_vero.md): NASCE SPENTO. Ordini veri solo con l'interruttore
         # ops/conto_vero_acceso, DRY_RUN falso, il codice della versione approvata dal proprietario su Firebase (dalla dashboard)
         # e il capitale letto dal saldo USDT dei future, al massimo 1.000 USDT (3 dicembre 2026; prima 300); parla solo
@@ -2858,6 +2867,11 @@ class TradingBot:
                     self.reti.tick(time.time(), self.paper_f5, self.paper_g1, self.paper_f5tl)
             except Exception as exc:  # noqa: BLE001
                 print(f"[paper_rete] errore: {exc}")
+            try:
+                if getattr(self, "tendenza", None) is not None:
+                    self.tendenza.tick(time.time())
+            except Exception as exc:  # noqa: BLE001
+                print(f"[paper_tendenza] errore: {exc}")
             self._fra_un_giro_e_l_altro()
             # G1T e G1TM subito dopo G1 e il demo: partono dalla decisione di G1 appena presa (nessuno scaricamento, pochi secondi),
             # cosi' comprano quasi alla stessa ora di G1 (revisione del 19 dicembre 2026, C401 e C402)

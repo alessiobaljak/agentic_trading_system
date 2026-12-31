@@ -26,9 +26,17 @@
    "scelta": "Sì, cancella il file doppione VIXCLS.csv",
    "ora": "2026-12-31T07:03:34Z"
   },
+  "nasdaq-leva-2": {
+   "scelta": "No, il rimbalzo del Nasdaq resta chiuso",
+   "ora": "2026-12-31T10:54:21Z"
+  },
   "notte-demo": {
    "scelta": "No, la notte fra azioni resta solo nel paper",
    "ora": "2026-12-31T07:03:58Z"
+  },
+  "paura-breve-demo": {
+   "scelta": "Sì, togli dal demo anche la paura a breve",
+   "ora": "2026-12-31T10:53:57Z"
   }
  }
 }

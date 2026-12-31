@@ -54,6 +54,8 @@ export interface DefStrategia {
   finto?: boolean;
   /** gli ordini d'acquisto in attesa sotto il prezzo (bot/portafoglio/paper_rete.py): niente ribilanciamenti né pesi, solo acquisti nei crolli */
   rete?: boolean;
+  /** la vendita delle monete di tendenza (bot/portafoglio/paper_tendenza.py): lavora a casi (una venduta, dieci comprate, tre giorni), niente ribilanciamenti né pesi, e nessun passato prima del 1° gennaio 2027 */
+  casi?: boolean;
   /** tolta dal paper: non si vede più da nessuna parte (il proprietario, 30 dicembre 2026); definizione, storico e dati su Firebase restano salvati */
   tolta?: { il: string; perche: string };
   /** nata dopo la chiusura del 2025-2026: niente «mese per mese» dal 2021 (il periodo chiuso non si apre) */
@@ -148,6 +150,11 @@ const DI_PARTENZA: DefStrategia[] = [
     tolta: { il: '2026-12-29', perche: 'nel crollo del 10 ottobre 2025 il conto finiva sotto zero' },
     base: 'capitale_iniziale', colore: 'var(--serie-17)', primoGiornoDallaBase: true, unita: 'USDT',
     descrizione: 'Come quella da 4 ore, ma con ordini un po\' meno lontani dal prezzo (compra più spesso) e rivende dopo 24 ore.',
+  },
+  {
+    ramo: 'paper_mercato/tendenza', pagina: 'moneteditendenza', breve: 'Monete di tendenza', nome: 'Vendere le monete di tendenza', tipo: 'demo', finto: true, casi: true,
+    base: 'capitale_iniziale', colore: 'var(--serie-16)', primoGiornoDallaBase: true, unita: 'USDT',
+    descrizione: 'Quando una moneta entra fra le più cercate di CoinGecko la vende per tre giorni e compra altre dieci monete per lo stesso valore. Se la venduta sale del 25% esce subito. Casi dal 1° gennaio 2027.',
   },
   {
     ramo: 'paper_eventi', pagina: 'eventi', breve: 'Eventi', nome: 'Eventi', tipo: 'paper', base: 'capitale', colore: 'var(--serie-6)', primoGiornoDallaBase: false,

@@ -35,6 +35,25 @@ export interface StatoDettaglio extends StatoRamo {
   limite_eseguite?: number;
   /** solo gli ordini in attesa sotto il prezzo (paper_rete.py) */
   operazioni_chiuse?: number;
+  /** solo le monete di tendenza (paper_tendenza.py) */
+  casi_aperti?: number;
+  casi_in_attesa?: number;
+  media_a_caso?: number | null;
+  stop?: number;
+}
+
+/** Un caso delle monete di tendenza: la prima gamba è la venduta, le altre le dieci comprate. */
+export interface Caso {
+  id: string;
+  s: string;
+  posto?: number;
+  ingresso: number;
+  stato: string;
+  lordo?: number;
+  uscita?: number;
+  stop?: boolean;
+  incompleto?: boolean;
+  gambe?: { s: string; dentro: number; fuori?: number }[];
 }
 
 export interface RibilancioDettaglio {
@@ -81,11 +100,12 @@ export interface Dettaglio {
   confronto: Confronto | null;
   aperte: Operazione[];
   chiuse: Operazione[];
+  casi: Caso[];
   arrivato: boolean;
 }
 
 const VUOTO: Dettaglio = {
-  stato: null, giorni: null, diario: null, ribilancio: null, pesi: null, confronto: null, aperte: [], chiuse: [], arrivato: false,
+  stato: null, giorni: null, diario: null, ribilancio: null, pesi: null, confronto: null, aperte: [], chiuse: [], casi: [], arrivato: false,
 };
 
 /** I dati della strategia scelta, letti in diretta; si riparte da zero quando cambia la strategia. */
@@ -119,6 +139,8 @@ export function useDettaglio(def: DefStrategia): Dettaglio {
     }
     if (def.rete) {
       // gli ordini in attesa sotto il prezzo: nessun peso voluto e nessun confronto
+    } else if (def.casi) {
+      stop.push(onValue(query(ref(db, `${ramo}/casi`), orderByKey(), limitToLast(40)), (x) => metti('casi', Object.values((x.val() ?? {}) as Record<string, Caso>))));
     } else if (def.tipo === 'demo') {
       // il demo esegue la decisione del suo paper (demo_binance: G1; demo_binance_2: F5 con la tendenza e il tetto al 50%)
       stop.push(onValue(ref(db, `${def.segue ?? 'paper_g1'}/posizioni`), (x) => metti('pesi', x.val())));
@@ -130,7 +152,7 @@ export function useDettaglio(def: DefStrategia): Dettaglio {
       stop.push(onValue(query(ref(db, 'paper_eventi/chiuse'), orderByKey(), limitToLast(30)), (x) => metti('chiuse', lista(x.val()))));
     }
     return () => stop.forEach((f) => f());
-  }, [ramo, ramoDopo, def.tipo, def.segue, def.rete]);
+  }, [ramo, ramoDopo, def.tipo, def.segue, def.rete, def.casi]);
   return useMemo(() => (def.dal28 ? { ...d, stato: unisciStato(def, d.stato, dopo.stato), giorni: unisciGiorni(def, d.giorni, dopo.giorni) } : d), [def, d, dopo]);
 }
 

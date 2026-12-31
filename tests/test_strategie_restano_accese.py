@@ -6,6 +6,7 @@ se il bot smette di crearla o di farla girare. Spegnerne una si fa solo con l'ok
 """
 from pathlib import Path
 
+from bot.portafoglio.paper_tendenza import INTERRUTTORE as TENDENZA
 from bot.portafoglio.demo_binance import INTERRUTTORE as DEMO
 from bot.portafoglio.demo_binance_2 import INTERRUTTORE as DEMO2
 from bot.portafoglio.eventi import INTERRUTTORE as EVENTI
@@ -30,6 +31,8 @@ IN_CORSO = {
     # acceso il 20 dicembre 2026 con l'ok del proprietario al riavvio («Si usa F5 su demo con tetto al 50 [...] sul demo secondo è diverso dal
     # primo e lavora con 1000 [...] riavvia il bot»)
     "F5 con la tendenza e il tetto al 50% sul secondo conto demo di Binance": ("demo_binance_2_acceso", "demo_f5tc"),
+    # nel paper con il sì del proprietario del 31 dicembre 2026 (prova 339)
+    "Vendere le monete di tendenza (paper)": ("paper_tendenza_acceso", "tendenza"),
 }
 
 
@@ -43,7 +46,7 @@ def test_ogni_strategia_legge_il_suo_interruttore():
                               PaperG11.INTERRUTTORE_DI_SERIE, PaperG1N.INTERRUTTORE_DI_SERIE,
                               PaperG1T.INTERRUTTORE_DI_SERIE, PaperG1TM.INTERRUTTORE_DI_SERIE,
                               PaperF5T.INTERRUTTORE_DI_SERIE, PaperF5TC.INTERRUTTORE_DI_SERIE, PaperF5TB.INTERRUTTORE_DI_SERIE,
-                              PaperF5TL.INTERRUTTORE_DI_SERIE, DEMO2)}
+                              PaperF5TL.INTERRUTTORE_DI_SERIE, DEMO2, TENDENZA)}
     assert letti == {file for file, _ in IN_CORSO.values()}
 
 

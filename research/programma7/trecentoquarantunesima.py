@@ -173,6 +173,24 @@ def funding_di(mercato: str, s: str):
     return (np.round(d["ms"].to_numpy(dtype=float) / 60000).astype(np.int64), d["tasso"].to_numpy(dtype=float)) if len(d) else (np.array([], np.int64), np.array([]))
 
 
+def verifica_funding(famiglia: str) -> None:
+    """Le colonne del funding, lette dal programma: nomi dell'intestazione di un file pubblico e controlli sui file scaricati (solo conteggi)."""
+    for mercato, s in (("um", "BTCUSDT"), ("cm", "BTCUSD_PERP")):
+        with zipfile.ZipFile(io.BytesIO(prendi(f"{FILE}/data/futures/{mercato}/monthly/fundingRate/{s}/{s}-fundingRate-2024-01.zip"))) as z:
+            print("intestazione", mercato, z.read(z.namelist()[0]).split(b"\n")[0].decode().strip())
+    simboli = sorted({(x[0], x[1]) for x in coppie(famiglia)} | {("um", x[2]) for x in coppie(famiglia)})
+    righe, male, lontani, vuoti = 0, 0, 0.0, 0
+    for mercato, s in simboli:
+        d = pd.read_csv(DATI / "f" / mercato / f"{s}.csv")
+        if not len(d):
+            vuoti += 1
+            continue
+        righe += len(d)
+        male += int((~d["ore"].isin([1, 2, 4, 8])).sum() + (d["tasso"].abs() > 0.05).sum() + (d["ms"] >= G1 * 60000).sum())
+        lontani = max(lontani, float((np.abs(d["ms"] - np.round(d["ms"] / 3600000) * 3600000)).max()) / 1000)
+    print("simboli", len(simboli), "senza funding", vuoti, "righe", righe, "righe fuori dalle attese", male, "distanza massima dall'ora (s)", lontani)
+
+
 # ------------------------------------------------------------------ griglia e candidati -------------------------------------------------------
 def griglia(mercato: str, s: str) -> dict:
     g = {k: np.full(N, np.nan) for k in "ohlcq"}
@@ -254,7 +272,7 @@ def quantita(c: Coppia, prezzo: float):
         return q, q, None
     n = int(QUOTA // c.taglia)
     q = n * c.taglia / prezzo
-    qf = giu(q, pf)
+    qf = q if not pf else np.floor(q / pf + 0.5) * pf                 # al passo più vicino (chiuso prima del calcolo, 342 punto 2)
     if n < 1 or qf <= 0 or qf * prezzo < minf:
         return None
     return q, qf, n
@@ -305,24 +323,38 @@ def operazione(c: Coppia, sc: Scambi, t: int, lato: int, d: float, volte: int = 
     return op | {"x": fine, "tipo": "scadenza", "pout": p, "f_out": float(f["o"][fine] if np.isfinite(f["o"][fine]) else c.fc[fine - 1])}
 
 
-def seleziona(candidate: list) -> list:
-    """Una posizione per moneta; nessun ordine nuovo con 10 coppie aperte all'inizio del minuto; i riempimenti dello stesso minuto valgono tutti.
-    Se nello stesso minuto e sulla stessa moneta ci sono più riempimenti possibili, vale il primo nell'ordine (acquisto, poi coppia)."""
-    scelte, aperte, t_ora, quante = [], {}, None, 0
-    for op in sorted(candidate, key=lambda o: (o["t"], -o["lato"], o["coppia"])):
-        t = op["t"]
-        if t != t_ora:
-            aperte = {k: x for k, x in aperte.items() if x >= t}
-            t_ora, quante = t, len(aperte)
-        if quante >= MAX_COPPIE or op["moneta"] in aperte:
+def scegli(t, moneta, x) -> np.ndarray:
+    """Righe già in ordine (minuto, acquisto prima, coppia): vero per quelle che entrano. Una posizione per moneta (rientra dal minuto dopo
+    l'uscita); nessun ordine nuovo con 10 coppie aperte all'inizio del minuto; i riempimenti dello stesso minuto valgono tutti."""
+    dentro = np.zeros(len(t), bool)
+    aperte, t_ora, quante = {}, None, 0
+    for i, (ti, mo, xi) in enumerate(zip(np.asarray(t).tolist(), list(moneta), np.asarray(x).tolist())):
+        if ti != t_ora:
+            aperte = {k: v for k, v in aperte.items() if v >= ti}
+            t_ora, quante = ti, len(aperte)
+        if quante >= MAX_COPPIE or mo in aperte:
             continue
-        aperte[op["moneta"]] = op["x"]
-        scelte.append(op)
-    return scelte
+        aperte[mo] = xi
+        dentro[i] = True
+    return dentro
 
 
-def conto(c: Coppia, op: dict, fund_g, fund_f) -> dict:
-    """Lordo, spese e funding in dollari di un'operazione. `fund_*` = (minuti dall'epoca ordinati, tassi)."""
+def seleziona(candidate: list) -> list:
+    ordinate = sorted(candidate, key=lambda o: (o["t"], -o["lato"], o["coppia"]))
+    m = scegli([o["t"] for o in ordinate], [o["moneta"] for o in ordinate], [o["x"] for o in ordinate])
+    return [o for o, s in zip(ordinate, m) if s]
+
+
+def seleziona_tabella(d: pd.DataFrame) -> pd.DataFrame:
+    if not len(d):
+        return d
+    d = d.sort_values(["t", "lato", "coppia"], ascending=[True, False, True], kind="stable")
+    return d[scegli(d["t"].to_numpy(), d["moneta"].to_numpy(), d["x"].to_numpy())]
+
+
+def conto(c: Coppia, op: dict, fund_g, fund_f, manca_moneta: float = 0.0005) -> dict:
+    """Lordo, spese e funding in dollari di un'operazione. `fund_*` = (minuti dall'epoca ordinati, tassi). Un regolamento delle 00, 08 o 16
+    che non c'è nel file si paga allo 0,05% a sfavore (contratto in moneta: `manca_moneta`)."""
     lato, q, qf, s = op["lato"], op["q"], op["qf"], scarto(c.base)
     nom = (lambda p: op["contratti"] * c.taglia) if c.taglia else (lambda p: q * p)
     lordo_g = lato * q * (op["pout"] - op["pin"])
@@ -332,16 +364,18 @@ def conto(c: Coppia, op: dict, fund_g, fund_f) -> dict:
     a, b = G0 + op["t"], G0 + op["x"]
     fnd, presunti = 0.0, 0
     for (m, r), segno, q_gamba, e_gemello in ((fund_g, lato, q, True), (fund_f, -lato, qf, False)):
+        in_moneta = bool(e_gemello and c.taglia)
+        val = lambda T: op["contratti"] * c.taglia if in_moneta else q_gamba * float(c.fc[max(T - G0 - 1, 0)])
         i, j = np.searchsorted(m, [a, b], side="right")
         for k in range(i, j):
-            val = op["contratti"] * c.taglia if (c.taglia and e_gemello) else q_gamba * float(c.fc[max(m[k] - G0 - 1, 0)])
-            fnd -= segno * r[k] * val
-        if e_gemello and c.taglia:                                # funding in moneta mancante: 0,05% pagato alle 00, 08, 16
-            noti = set(int(x) for x in m[i:j])
-            for T in range((a // 480 + 1) * 480, b + 1, 480):
-                presenti = len(m) and m[0] <= T <= m[-1] and T in noti
-                if not presenti:
-                    fnd -= 0.0005 * op["contratti"] * c.taglia
+            fnd -= segno * r[k] * val(int(m[k]))
+        primo = (a // 480 + 1) * 480
+        if primo <= b:
+            u, v = np.searchsorted(m, [primo - 5, b + 5])
+            noti = {int(round(x / 60)) * 60 for x in m[u:v]}
+            for T in range(primo, b + 1, 480):
+                if T not in noti:
+                    fnd -= (manca_moneta if in_moneta else 0.0005) * val(T)
                     presunti += 1
     h = slice(op["t"], op["x"] + 1)                                # conto ai prezzi peggiori: sottile al minimo (massimo se venduto), fratello in chiusura
     estremo = (c.g["l"] if lato == 1 else c.g["h"])[h]
@@ -428,34 +462,35 @@ def scambi_di(x) -> Scambi:
     return Scambi(unisci(m, np.int64), unisci(p, float), unisci(q, float), manca)
 
 
-def garanzia_ammessa(c: Coppia, x) -> bool:
-    """342: la copertura fissa da 10 dollari sul fratello deve stare sopra il minimo (per difetto, mai in su), al primo prezzo dell'universo."""
-    i = np.flatnonzero((c.g["n"] > 0) & (c.f["n"] > 0))
-    i = i[i >= dal_di(x)]
-    if not len(i):
-        return False
-    p = float(c.f["c"][i[0]])
-    return giu(GARANZIA / p, c.filtro_f.get("passo_a_mercato") or 0.0) * p >= c.filtro_f.get("valore_minimo", 5.0)
+def quantita_garanzia(c: Coppia, prezzo: float) -> float:
+    """342: 10 dollari della moneta, o il minimo del contratto in USDT se più alto; al passo per eccesso (per difetto l'ordine sarebbe rifiutato)."""
+    soldi = max(GARANZIA, c.filtro_f.get("valore_minimo", 5.0))
+    passo = c.filtro_f.get("passo_a_mercato") or 0.0
+    return soldi / prezzo if not passo else float(np.ceil(soldi / prezzo / passo - 1e-9) * passo)
 
 
 def operazioni(famiglia: str, casi: dict) -> tuple:
-    """`casi` = {nome: (d, volte, ritardo, al_livello)}. Restituisce {nome: candidate}, le coppie (senza griglie) e le note per coppia."""
+    """`casi` = {nome: (d, volte, ritardo, al_livello)}. Restituisce {nome: tabella dei riempimenti possibili}, le coppie e le note per coppia."""
     filtri = filtri_veri()
-    out, note, meta = {k: [] for k in casi}, {}, {}
+    pezzi, note, meta = {k: [] for k in casi}, {}, {}
     for x in coppie(famiglia):
         c = carica(x, filtri)
         sc = scambi_di(x)
-        gar = garanzia_ammessa(c, x) if famiglia == "moneta" else True
         dal = dal_di(x)
-        amm = c.ammessa[dal:]
-        note[x[1]] = {"moneta": x[3], "minuti_ammessi": int(amm.sum()), "giorni_scambi_mancanti": len(sc.mancanti), "garanzia_sopra_minimo": bool(gar)}
+        note[x[1]] = {"moneta": x[3], "minuti_ammessi": int(c.ammessa[dal:].sum()), "giorni_scambi_mancanti": len(sc.mancanti)}
         for nome, (d, volte, ritardo, al_livello) in casi.items():
+            ops = []
             for t, lato in c.candidati(d, dal):
                 op = operazione(c, sc, t, lato, d, volte, ritardo, al_livello)
                 if op is not None:
-                    out[nome].append(op | {"garanzia": gar})
+                    ops.append(op)
+            if ops:
+                tab = pd.DataFrame(ops)
+                tab["doppio"] = tab["t"].duplicated(keep=False)          # acquisto e vendita nello stesso minuto
+                tab["fratello_fermo"] = c.f["n"][tab["x"].to_numpy()] == 0
+                pezzi[nome].append(tab)
         meta[x[1]] = x
-    return out, meta, note
+    return {k: pd.concat(v, ignore_index=True) if v else pd.DataFrame() for k, v in pezzi.items()}, meta, note
 
 
 def anno_di(indice: int) -> int:
@@ -467,28 +502,23 @@ def cancello(famiglia: str) -> dict:
     from research.src.prove import registra
     cand, _, note = operazioni(famiglia, {v: (d, VOLTE, 0, False) for v, d in VARIANTI.items()})
     r = {"famiglia": famiglia, "coppie": len(note), "coppie_con_minuti_ammessi": sum(n["minuti_ammessi"] > 0 for n in note.values()),
-         "coppie_sotto_minimo_garanzia": sorted(k for k, n in note.items() if not n["garanzia_sopra_minimo"]),
          "giorni_scambi_mancanti": sum(n["giorni_scambi_mancanti"] for n in note.values()), "per_coppia": note, "varianti": {}}
     for v in VARIANTI:
-        r["varianti"][v] = {}
-        for nome, lista in (("come_scritto", [o for o in cand[v] if o["garanzia"]]), ("tutte_le_monete", cand[v])):
-            if famiglia == "gemelli" and nome == "tutte_le_monete":
-                continue
-            sc = seleziona(lista)
-            anni = pd.Series([anno_di(o["t"]) for o in sc], dtype=int).value_counts().to_dict()
-            per_et = pd.Series([o["etichetta"] for o in sc], dtype=str).value_counts().to_dict()
-            r["varianti"][v][nome] = {"entrate_per_anno": {str(a): int(anni.get(a, 0)) for a in range(2021, 2025)}, "per_tipo": {k: int(n) for k, n in per_et.items()},
-                                      "monete_con_entrate": len({o["moneta"] for o in sc}), "giudicabile": all(anni.get(a, 0) >= 50 for a in range(2021, 2025))}
+        sc = seleziona_tabella(cand[v])
+        anni = sc["t"].map(anno_di).value_counts().to_dict()
+        r["varianti"][v] = {"come_scritto": {"entrate_per_anno": {str(a): int(anni.get(a, 0)) for a in range(2021, 2025)},
+                                             "per_tipo": {k: int(n) for k, n in sc["etichetta"].value_counts().items()},
+                                             "monete_con_entrate": int(sc["moneta"].nunique()), "acquisto_e_vendita_stesso_minuto": int(sc["doppio"].sum()),
+                                             "giudicabile": all(anni.get(a, 0) >= 50 for a in range(2021, 2025))}}
     cart = QUI / f"risultati_{NOMI[famiglia]}"
     cart.mkdir(exist_ok=True)
     (cart / "cancello.json").write_text(json.dumps(r, indent=1, ensure_ascii=False) + "\n")
     for v, d in VARIANTI.items():
         e = r["varianti"][v]["come_scritto"]
-        registra(NOMI[famiglia], f"{v}-cancello", {"d": d, "volte": VOLTE, "famiglia": famiglia}, "1m", sum(e["entrate_per_anno"].values()),
-                 {"entrate_per_anno": e["entrate_per_anno"]}, "solo conteggi (cancello)", "nessun rendimento calcolato")
-        print(v, {k: x["entrate_per_anno"] for k, x in r["varianti"][v].items()}, "giudicabile", e["giudicabile"], flush=True)
-    print("coppie", r["coppie"], "ammesse", r["coppie_con_minuti_ammessi"], "giorni di scambi mancanti", r["giorni_scambi_mancanti"],
-          "sotto il minimo di garanzia", len(r["coppie_sotto_minimo_garanzia"]))
+        registra(NOMI[famiglia], f"{v}-cancello-definitivo", {"d": d, "volte": VOLTE, "famiglia": famiglia, "regole": "chiuse prima del calcolo"}, "1m",
+                 sum(e["entrate_per_anno"].values()), {"entrate_per_anno": e["entrate_per_anno"]}, "solo conteggi (cancello)", "nessun rendimento calcolato")
+        print(v, e["entrate_per_anno"], "monete", e["monete_con_entrate"], "giudicabile", e["giudicabile"], flush=True)
+    print("coppie", r["coppie"], "ammesse", r["coppie_con_minuti_ammessi"], "giorni di scambi mancanti", r["giorni_scambi_mancanti"])
     return r
 
 
@@ -503,26 +533,45 @@ def settimane(giorni_netto: pd.Series) -> pd.Series:
     return s.groupby(primo + (s.index - primo) // 7 * 7).sum()
 
 
-def garanzia_costi(famiglia: str, filtri) -> pd.Series:
-    """342: per ogni moneta ammessa 10 dollari a pronti coperti: montaggio e smontaggio (pronti 0,1%, perpetuo a mercato) e funding incassato."""
-    per_giorno: dict = {}
+def garanzia_costi(famiglia: str, filtri) -> tuple:
+    """342: la parte in moneta di ogni moneta, coperta: montaggio e smontaggio (pronti 0,1%, perpetuo a mercato) e funding della copertura.
+    I costi fuori dalle settimane dell'esame si mettono nel primo o nell'ultimo giorno. Restituisce (serie per giorno, note, margine per giorno)."""
+    primo, ultimo = minuto("2021-01-04") // 1440, minuto("2024-12-29") // 1440
+    per_giorno, margine, note = {}, {}, {"costi": 0.0, "funding": 0.0, "funding_presunti": 0, "valore_iniziale": 0.0, "monete": 0}
+    metti = lambda g, v: per_giorno.__setitem__(min(max(g, primo), ultimo), per_giorno.get(min(max(g, primo), ultimo), 0.0) + v)
     for x in coppie(famiglia):
         c = carica(x, filtri)
-        if not garanzia_ammessa(c, x):
-            continue
         i = np.flatnonzero((c.g["n"] > 0) & (c.f["n"] > 0))
         i = i[i >= dal_di(x)]
+        if not len(i):
+            continue
         a, b = int(i[0]), int(i[-1])
-        q = giu(GARANZIA / c.f["c"][a], c.filtro_f.get("passo_a_mercato") or 0.0)
+        q = quantita_garanzia(c, float(c.f["c"][a]))
+        note["monete"] += 1
+        note["valore_iniziale"] += q * float(c.f["c"][a])
+        for g in range((G0 + a) // 1440, (G0 + b) // 1440 + 1):
+            margine[g] = margine.get(g, 0.0) + q * float(c.f["c"][a]) * (1 + 1 / 20)
         for t in (a, b):
-            g = (G0 + t) // 1440
-            per_giorno[g] = per_giorno.get(g, 0.0) - q * c.f["c"][t] * (0.001 + TAKER + scarto(c.base))
+            costo = q * float(c.f["c"][t]) * (0.001 + TAKER + scarto(c.base))
+            note["costi"] -= costo
+            metti((G0 + t) // 1440, -costo)
         m, r = funding_di("um", x[2])
-        for T, tasso in zip(m, r):
-            if G0 + a < T <= G0 + b:
-                g = int(T) // 1440
-                per_giorno[g] = per_giorno.get(g, 0.0) + tasso * q * float(c.fc[T - G0 - 1])
-    return pd.Series(per_giorno, dtype=float).sort_index()
+        noti = {int(round(v / 60)) * 60 for v in m}
+        eventi = [(int(T), tasso) for T, tasso in zip(m, r) if G0 + a < T <= G0 + b]
+        for T in range(((G0 + a) // 480 + 1) * 480, G0 + b + 1, 480):
+            if T not in noti:
+                eventi.append((T, -0.0005))                          # manca: la vendita di copertura paga
+                note["funding_presunti"] += 1
+        for T, tasso in eventi:
+            v = tasso * q * float(c.fc[T - G0 - 1])
+            note["funding"] += v
+            metti(T // 1440, v)
+    return pd.Series(per_giorno, dtype=float).sort_index(), note, margine
+
+
+def venti_giorni(d: pd.DataFrame) -> pd.DataFrame:
+    g = (G0 + d["t"]) // 1440
+    return d[~g.isin(g.value_counts().head(20).index)]
 
 
 def calcolo(famiglia: str) -> None:
@@ -532,58 +581,94 @@ def calcolo(famiglia: str) -> None:
     casi = {}
     for v, d in VARIANTI.items():
         casi |= {v: (d, VOLTE, 0, False), f"{v}-volte20": (d, 20, 0, False), f"{v}-ritardo": (d, VOLTE, 1, False), f"{v}-livello": (d, VOLTE, 0, True)}
-    cand, meta, _ = operazioni(famiglia, casi)
+    cand, meta, note = operazioni(famiglia, casi)
+    scelte = {}
+    for nome in list(cand):
+        scelte[nome] = seleziona_tabella(cand.pop(nome))
+    print("riempimenti scelti", {n: len(d) for n, d in scelte.items() if n in VARIANTI}, flush=True)
     filtri = filtri_veri()
-    cache: dict = {}
+    fatte: dict = {n: [] for n in scelte} | ({f"{v}-funding015": [] for v in VARIANTI} if famiglia == "moneta" else {})
+    for s, x in meta.items():
+        pezzi = {n: d[d["coppia"] == s] for n, d in scelte.items() if len(d)}
+        if not any(len(p) for p in pezzi.values()):
+            continue
+        c, fg, ff = carica(x, filtri), funding_di(x[0], s), funding_di("um", x[2])
+        for n, p in pezzi.items():
+            if not len(p):
+                continue
+            righe = p.to_dict("records")
+            fatte[n].append(pd.DataFrame([conto(c, o, fg, ff) for o in righe]))
+            if famiglia == "moneta" and n in VARIANTI:
+                fatte[f"{n}-funding015"].append(pd.DataFrame([conto(c, o, fg, ff, 0.0015) for o in righe]))
+    libri = {n: pd.concat(v, ignore_index=True).sort_values(["t", "coppia"], kind="stable") if v else pd.DataFrame() for n, v in fatte.items()}
+    for v in VARIANTI:                                                  # i risultati accanto, dallo stesso libro della versione
+        d = libri[v]
+        libri[f"{v}-senza_doppi"] = d[~d["doppio"]]
+        libri[f"{v}-senza_20_giorni"] = venti_giorni(d)
+        if famiglia == "moneta":
+            libri[f"{v}-copertura_80_120"] = d[(d["qf"] / d["q"]).between(0.8, 1.2)]
     cart = QUI / f"risultati_{NOMI[famiglia]}"
     cart.mkdir(exist_ok=True)
-    gar = garanzia_costi(famiglia, filtri) if famiglia == "moneta" else pd.Series(dtype=float)
+    gar, nota_gar, margine_gar = garanzia_costi(famiglia, filtri) if famiglia == "moneta" else (pd.Series(dtype=float), {}, {})
+    vive: dict = {}                                                     # monete con ordini o posizione, giorno per giorno
+    for x in meta.values():
+        c = carica(x, filtri)
+        i = np.flatnonzero(c.ammessa)
+        for g in np.unique((G0 + i[i >= dal_di(x)]) // 1440):
+            vive.setdefault(int(g), set()).add(x[3])
+    margine = max(len(m) * 2 * QUOTA / 20 + margine_gar.get(g, 0.0) for g, m in vive.items())
     ris, serie = {}, {}
-    for nome, lista in cand.items():
-        scelte = seleziona([o for o in lista if o["garanzia"]])
-        fatte = []
-        for s in sorted({o["coppia"] for o in scelte}):
-            if s not in cache:
-                cache[s] = (carica(meta[s], filtri), funding_di(meta[s][0], s), funding_di("um", meta[s][2]))
-            c, fg, ff = cache[s]
-            fatte += [conto(c, o, fg, ff) for o in scelte if o["coppia"] == s]
-        d = pd.DataFrame(sorted(fatte, key=lambda o: o["t"]))
-        d.to_csv(cart / f"operazioni_{nome}.csv", index=False)
+    primo, ultimo = minuto("2021-01-04") // 1440, minuto("2024-12-29") // 1440
+    for nome, d in libri.items():
         giorni = d.assign(g=(G0 + d["x"]) // 1440).groupby("g")["netto"].sum() if len(d) else pd.Series(dtype=float)
         giorni = giorni.add(gar, fill_value=0.0)
         serie[nome] = settimane(giorni)
         vault.controlla_serie(serie[nome], "settimane")
-        ris[nome] = riassunto(d, giorni, serie[nome])
-        ordini = len({o["coppia"] for o in lista if o["garanzia"]}) * 2 * QUOTA          # prudente: acquisto e vendita in libro su ogni coppia
-        ris[nome]["margine_massimo_leva_20"] = (ris[nome].get("lordo_massimo", 0.0) + ordini) / 20
+        dentro = d[((G0 + d["x"]) // 1440).between(primo, ultimo)] if len(d) else d
+        ris[nome] = riassunto(dentro, giorni[(giorni.index >= primo) & (giorni.index <= ultimo)], serie[nome])
+        if nome in VARIANTI:
+            d.to_csv(cart / f"libro_{nome}.csv.gz", index=False, float_format="%.10g")
     pd.DataFrame(serie).to_csv(cart / "settimane.csv")
     numero = {"gemelli": "341", "moneta": "342"}[famiglia]
     nomi = {f"{numero} {v}": v for v in VARIANTI}
     es = asticella.esame({n: serie[v] for n, v in nomi.items()}, list(nomi))          # indice: il lunedì in giorni dall'epoca
     for n, v in nomi.items():
         ris[v]["esame"] = es["candidate"][n]["in_vigore"]                             # i numeri non ufficiali non si leggono
-    (cart / "risultati.json").write_text(json.dumps(ris, indent=1, ensure_ascii=False, default=float) + "\n")
+    generali = {"margine_massimo_leva_20": margine, "garanzia": nota_gar, "note_per_coppia": note}
+    (cart / "risultati.json").write_text(json.dumps({"generali": generali, "casi": ris}, indent=1, ensure_ascii=False, default=float) + "\n")
     for nome, r in ris.items():
-        registra(NOMI[famiglia], nome, {"d": VARIANTI[nome[0]], "caso": nome, "famiglia": famiglia}, "1m", r["entrate"], r, "calcolata")
+        v = nome.split("-")[0]
+        esito = ("esame: " + r["esame"]["esito"]) if "esame" in r else "controllo accanto (non decide)"
+        registra(NOMI[famiglia], nome, {"d": VARIANTI[v], "caso": nome, "famiglia": famiglia}, "1m", r["entrate"],
+                 {k: x for k, x in r.items() if k != "anni"}, esito)
     for v in VARIANTI:
-        print(v, "netto", round(ris[v]["netto"], 1), "esame", ris[v]["esame"])
+        e = ris[v]["esame"]
+        print(v, "netto", round(ris[v]["netto"], 1), "anni", {a: round(x, 3) for a, x in ris[v]["rendimento_per_anno"].items()},
+              "t", round(e["t"], 2), "p", round(e["probabilita"], 3), e["esito"], flush=True)
+    print("margine massimo", round(margine), "garanzia", nota_gar)
 
 
 def riassunto(d: pd.DataFrame, giorni: pd.Series, w: pd.Series) -> dict:
-    if not len(d):
-        return {"entrate": 0, "netto": float(giorni.sum())}
     curva = w.cumsum()
     anni = pd.to_datetime(w.index, unit="D").year
-    migliori = giorni.sort_values(ascending=False).iloc[10:].sum()
+    r = {"entrate": len(d), "netto": float(w.sum() * CONTO), "rendimento_medio_annuo": float(w.mean() * 52),
+         "rendimento_per_anno": {str(a): float(v) for a, v in w.groupby(anni).sum().items()},
+         "discesa": float((curva.cummax().clip(lower=0) - curva).max()), "conto_minimo": float(CONTO * (1 + min(curva.min(), 0.0))),
+         "sharpe_52": float(w.mean() / w.std() * np.sqrt(52)) if w.std() > 0 else 0.0,
+         "senza_dieci_giorni_migliori": float(giorni.sort_values(ascending=False).iloc[10:].sum())}
+    if not len(d):
+        return r
     somma = lambda col: {str(k): float(v) for k, v in d.groupby(col)["netto"].sum().items()}
-    return {"entrate": len(d), "netto": float(giorni.sum()), "lordo": float(d.lordo.sum()), "spese": float(d.spese.sum()), "funding": float(d.funding.sum()),
-            "vinte": float((d.netto > 0).mean()), "vincita_media": float(d.netto[d.netto > 0].mean()), "perdita_media": float(d.netto[d.netto <= 0].mean()),
-            "peggiori": [float(x) for x in d.netto.nsmallest(5)], "durata_media_minuti": float((d.x - d.t).mean()), "uscite": d.tipo.value_counts().to_dict(),
-            "senza_dieci_giorni_migliori": float(migliori), "per_tipo": somma("etichetta"), "per_lato": somma("lato"), "per_insieme": somma("insieme"),
-            "rendimento_per_anno": {str(a): float(v) for a, v in w.groupby(anni).sum().items()}, "discesa": float((curva.cummax().clip(lower=0) - curva).max()),
-            "sharpe_52": float(w.mean() / w.std() * np.sqrt(52)) if w.std() > 0 else 0.0, "funding_presunti": int(d.funding_presunti.sum()),
-            "coppie_insieme_massime": massimo_insieme(d), "lordo_massimo": massimo_insieme(d) * 2 * QUOTA, "peggiore_aperto": float(d.peggio.min()),
-            "somma_peggiori_aperti": float(d.peggio.sum()), "anni": per_anno_solare(d)}
+    quanti = lambda col: {str(k): int(v) for k, v in d[col].value_counts().items()}
+    medio = lambda m: float(m.mean()) if len(m) else 0.0
+    facoltativi = {k: int(d[k].sum()) for k in ("doppio", "fratello_fermo") if k in d}
+    return r | {"lordo": float(d.lordo.sum()), "spese": float(d.spese.sum()), "funding": float(d.funding.sum()), "netto_medio": float(d.netto.mean()),
+                "vinte": float((d.netto > 0).mean()), "vincita_media": medio(d.netto[d.netto > 0]), "perdita_media": medio(d.netto[d.netto <= 0]),
+                "peggiori": [float(x) for x in d.netto.nsmallest(5)], "durata_media_minuti": float((d.x - d.t).mean()), "uscite": quanti("tipo"),
+                "per_tipo": somma("etichetta"), "per_lato": somma("lato"), "per_insieme": somma("insieme"), "entrate_per_insieme": quanti("insieme"),
+                "funding_presunti": int(d.funding_presunti.sum()), "coppie_insieme_massime": massimo_insieme(d),
+                "lordo_massimo": massimo_insieme(d) * 2 * QUOTA, "peggiore_aperto": float(d.peggio.min()),
+                "somma_peggiori_aperti": float(d.peggio.sum()), "anni": per_anno_solare(d)} | facoltativi
 
 
 def per_anno_solare(d: pd.DataFrame) -> dict:
@@ -602,7 +687,8 @@ def massimo_insieme(d: pd.DataFrame) -> int:
 def main(famiglia: str | None = None) -> None:
     passo = sys.argv[1]
     fam = famiglia or (sys.argv[2] if len(sys.argv) > 2 else "gemelli")
-    {"candele": scarica_candele, "funding": scarica_funding, "scambi": scarica_scambi, "cancello": cancello, "calcolo": calcolo}[passo](fam)
+    {"candele": scarica_candele, "funding": scarica_funding, "scambi": scarica_scambi, "cancello": cancello, "calcolo": calcolo,
+     "verifica-funding": verifica_funding}[passo](fam)
 
 
 if __name__ == "__main__":
