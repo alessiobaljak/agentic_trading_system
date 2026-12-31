@@ -10,6 +10,7 @@ const SEGNI: Record<IdAgente, ReactNode> = {
   revisore: <><path d="M12 3l7.5 3v5.5c0 4.7-3.2 8-7.5 9.5-4.3-1.5-7.5-4.8-7.5-9.5V6L12 3z" /><path d="M8.5 12l2.5 2.5 4.5-5" /></>,
   regista: <><path d="M5 4v7M5 15v5M12 4v3M12 11v9M19 4v9M19 17v3" /><circle cx="5" cy="13" r="2" /><circle cx="12" cy="9" r="2" /><circle cx="19" cy="15" r="2" /></>,
   ordini: <><rect x="5" y="10.5" width="14" height="10" rx="1.5" /><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2.5" /></>,
+  installatore: <><path d="M12 3.5v10M8 9.5l4 4 4-4" /><path d="M4.5 15v4a1.5 1.5 0 0 0 1.5 1.5h12a1.5 1.5 0 0 0 1.5-1.5v-4" /></>,
   macchina: <><rect x="7" y="7" width="10" height="10" rx="1.5" /><path d="M10 3.5V7M14 3.5V7M10 17v3.5M14 17v3.5M3.5 10H7M3.5 14H7M17 10h3.5M17 14h3.5" /></>,
   confronto: <><path d="M12 4v16M7.5 20h9M4 7h16M4 7l-1.8 6.5a3 3 0 0 0 5.6 0L6 7M18 7l-1.8 6.5a3 3 0 0 0 5.6 0L20 7" /></>,
   miglioratore: <><path d="M4 18l6-6 3.5 3.5L20 8" /><path d="M14.5 8H20v5.5" /></>,

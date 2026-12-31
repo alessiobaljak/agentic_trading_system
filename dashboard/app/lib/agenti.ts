@@ -16,7 +16,7 @@ import storico from '../data/agenti.json';
  */
 export type AreaAgenti = 'crypto' | 'azioni';
 export type IdAgente =
-  | 'tu' | 'sessione' | 'scout' | 'ricercatore' | 'revisore' | 'regista' | 'ordini' | 'macchina' | 'confronto' | 'miglioratore' | 'allocatore';
+  | 'tu' | 'sessione' | 'scout' | 'ricercatore' | 'revisore' | 'regista' | 'ordini' | 'installatore' | 'macchina' | 'confronto' | 'miglioratore' | 'allocatore';
 
 export interface DefAgente {
   id: IdAgente;
@@ -44,6 +44,8 @@ const DEF = (area: AreaAgenti): DefAgente[] => [
     consegna: 'la miscela migliore, se batte la migliore da sola', quando: 'Quando entra una strategia nuova, e ogni lunedì.' },
   { id: 'ordini', nome: 'Guardiano degli ordini', ruolo: 'Rilegge ogni modifica al codice che muove gli ordini.', riceve: 'le modifiche prima del riavvio',
     consegna: 'approvato, oppure cosa correggere', quando: 'Prima di ogni riavvio che tocca gli ordini.' },
+  { id: 'installatore', nome: 'Installatore', ruolo: 'Porta sul server le versioni già approvate e controlla che funzionino. Esegue gli ordini della sessione: da solo non decide niente.',
+    riceve: 'un ordine della sessione principale, dopo il sì del guardiano', consegna: 'installata, oppure perché no', quando: area === 'crypto' ? 'Quando c\'è una versione nuova per la stock. Il bot delle crypto si riavvia con il tuo ok.' : 'Quando c\'è una versione nuova per i conti demo.' },
   { id: 'macchina', nome: area === 'crypto' ? 'Bot' : 'Servizio della borsa',
     ruolo: area === 'crypto' ? 'Compra e vende nel paper e sui conti demo di Binance, giorno e notte.' : 'Compra e vende sui conti demo di Alpaca, a borsa aperta.',
     riceve: 'le strategie approvate', consegna: 'i valori dei conti che vedi in questa dashboard', quando: 'Sempre acceso.' },
@@ -59,7 +61,7 @@ export const agentiDi = (area: AreaAgenti) => PER_AREA[area];
 export const defAgente = (area: AreaAgenti, id: IdAgente) => PER_AREA[area].find((a) => a.id === id)!;
 
 /** Il giro attorno alla sessione, in senso orario da te: a destra la strada di un'idea fino al bot, a sinistra quella dei conti fino a te. */
-export const GIRO: IdAgente[] = ['tu', 'scout', 'ricercatore', 'revisore', 'regista', 'ordini', 'macchina', 'confronto', 'miglioratore', 'allocatore'];
+export const GIRO: IdAgente[] = ['tu', 'scout', 'ricercatore', 'revisore', 'regista', 'ordini', 'installatore', 'macchina', 'confronto', 'miglioratore', 'allocatore'];
 
 /* ------------------------------------------------------------------ dai titoli agli eventi */
 export type Salvataggio = [istante: number, commit: string, titolo: string, indizi: string[]];
@@ -116,6 +118,7 @@ const RE = {
   chiusi: /periodo chiuso|sul 2025-2026|2025-2026 aperto/i,
   dati: /scarico|elenco e impronte|dati scaricati/i,
   ordini: /revisore degli ordini|codice approvato|percorso degli ordini/i,
+  installatore: /installazione delle azioni|ordine d'installazione/i,
   confronto: /\bgate2\b|riconciliazion|confronto settimanale/i,
   allocatore: /allocazione|proposta sul capitale/i,
   regista: /\bregista\b|in un conto solo/i,
@@ -164,6 +167,9 @@ export function eventiDi(s: Salvataggio): Evento[] {
       const esito: Esito = RE.no.test(pezzo) ? 'no' : /passa/.test(pezzo) && !RE.quasi.test(pezzo) ? 'passa' : 'quasi';
       metti(chi, 'sessione', pezzo, { prove, fase: 'calcolo', esito });
       if (esito !== 'no') metti('sessione', 'revisore', `chiede di controllare ${quali(prove)}`, { prove, implicito: true });
+    } else if (RE.installatore.test(pezzo)) {
+      if (/^richiesta alla macchina/i.test(pezzo)) metti('installatore', 'macchina', pezzo);
+      else metti('sessione', 'installatore', pezzo);
     } else if (RE.ordini.test(pezzo)) metti('ordini', 'sessione', pezzo);
     else if (RE.confronto.test(pezzo)) metti('confronto', 'sessione', pezzo);
     else if (RE.allocatore.test(pezzo)) {

@@ -210,6 +210,13 @@ def test_una_risposta_tolta_sparisce_dal_file(tmp_path, monkeypatch):
     assert lr.main() == 0 and json.loads(lr.FILE.read_text(encoding="utf-8")) == {}
 
 
+def test_l_installatore_e_nella_mappa_degli_agenti():
+    """Il proprietario, 31 dicembre 2026: «ricordati di aggiornare poi anche la Dashboard lista agenti con questo nuovo». Fra il guardiano e la macchina, nelle due aree; si accende dai titoli dei salvataggi."""
+    testo = (DASH / "app" / "lib" / "agenti.ts").read_text(encoding="utf-8")
+    assert testo.count("id: 'installatore', nome: 'Installatore'") == 1 and "'ordini', 'installatore', 'macchina'" in testo
+    assert "installatore: /installazione delle azioni|ordine d'installazione/i" in testo and "  installatore: <>" in leggi("agenti/icone.tsx")
+
+
 def test_i_demo_sono_fuori_dalla_classifica():
     """Il proprietario, 30 dicembre 2026 (risposta data dalla dashboard): «Tieni i demo solo come prova degli ordini, fuori dalla classifica»."""
     assert "s.tipo !== 'demo' || s.finto" in leggi("quadro/QuadroCrypto.tsx")
