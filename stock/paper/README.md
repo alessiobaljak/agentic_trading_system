@@ -1,5 +1,10 @@
 # Paper a tavolino delle prove 60, 61, 35, 20, 50, 56, 13, 88, 96 e 116
 
+**31 dicembre 2026, il proprietario: «Togli dal paper quelle che non battono SPY».** Tolte le dieci strategie che dal 2016 rendono meno dello SPY degli
+stessi giorni con le spese vere (13, 20, 35, 50, 56, 60, 61, 88, 96, 116, in tutte le versioni): nessuna riga nuova dopo il 30/12/2026, quelle scritte
+restano (`ordine.py`, `FERMATE`; in dashboard Archivio, «Tolte dal paper»). **In corso**: la 153 (qui), la 176 (`notte_t5.py`), il conto insieme 224
+(`insieme.py`, che continua a calcolarsi da solo le undici strategie). Il secondo demo non cambia. Il testo sotto resta per le regole e lo storico.
+
 Decisione del proprietario del 15 dicembre 2026: «60 e 61 paper». Qui si seguono in avanti, giorno per giorno, le due prove **solo con calcoli
 e file**: nessun ordine, nessun conto, niente di `stock/servizio/`. Decisione del 17 dicembre 2026: «la 35 mi raccomando in paper»: si aggiunge
 la prova 35 nella versione fissata in `stock/ricerca/CHIUSO_TUTTE.md`, «A IBS | QQQ | soglia=0.1 | uscita=t+2». Lo stesso giorno, con la regola di

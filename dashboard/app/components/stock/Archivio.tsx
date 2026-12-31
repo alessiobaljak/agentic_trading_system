@@ -1,8 +1,8 @@
 'use client';
 
 import { useMemo, useState } from 'react';
-import { Pannello, Riquadro, soldi } from '../comuni';
-import { STRATEGIE_AZIONI } from './elenco';
+import { Pannello, Riquadro, giornoBreve, soldi } from '../comuni';
+import { TOLTE_DAL_PAPER, TUTTE_LE_AZIONI, lineaPaper } from './elenco';
 import s from './Archivio.module.css';
 import datiGrezzi from './strategie.json';
 
@@ -24,10 +24,12 @@ interface Prova {
   anni: Record<string, number | null>; chiuso: Chiuso | null; capitale: Capitale;
   parola_2025_26?: string | null; promossa?: boolean;
 }
+/** una strategia tolta dal paper: quanto ha reso l'anno sul passato, con lo SPY degli stessi giorni (stock/paper/confronto_spy.csv) */
+interface Tolta { pagina: string; annuo: number; spy_annuo: number; discesa: number; spy_discesa: number }
 interface Promossa { numero: number; nome: string; cosa: string; da_sapere: string | null; dove: string[] }
 interface Dati {
   aggiornato: string; aggiornato_elenco: string; fonte: string; capitale_ipotesi: number; fine_2026: string | null;
-  spy: Prova; prove: Prova[]; promosse: number[]; promosse_semplici: Promossa[];
+  spy: Prova; prove: Prova[]; promosse: number[]; promosse_semplici: Promossa[]; tolte: Tolta[];
 }
 
 const dati = datiGrezzi as unknown as Dati;
@@ -46,7 +48,7 @@ function num(x: number, cifre = 2, segno = false): string {
 }
 const perc = (x: number, cifre = 1) => `${num(x, cifre, true)}%`;
 const dollari = (x: number) => soldi(Math.round(x), '$', 0);
-const coloreDi = (n: number) => STRATEGIE_AZIONI.find((d) => d.numero === n && d.tipo === 'paper')?.colore ?? 'var(--text-faint)';
+const coloreDi = (n: number) => TUTTE_LE_AZIONI.find((d) => d.numero === n && d.tipo === 'paper')?.colore ?? 'var(--text-faint)';
 const segno = (x: number | null | undefined) => (!ok(x) || Math.abs(x) < 0.005 ? undefined : x > 0 ? 'cr-su' : 'cr-giu');
 const rosso = (x: number | null | undefined) => (ok(x) && x <= -0.005 ? 'cr-giu' : undefined);
 const dataIt = (iso: string | null | undefined) => {
@@ -196,6 +198,40 @@ function SchedaPromossa({ q }: { q: Promossa }) {
   );
 }
 
+/* ------------------------------------------------------------------ le tolte dal paper (31 dicembre 2026) */
+function TolteDalPaper() {
+  const passato = new Map(dati.tolte.map((x) => [x.pagina, x]));
+  return (
+    <Pannello titolo="Tolte dal paper" destra="31 dicembre 2026"
+      info="Le hai fatte togliere tu perché non battono la borsa. Il passato va dal 2016 all'11 dicembre 2026, tutto da 10.000 $, spese comprese; accanto la borsa negli stessi giorni.">
+      <div className="cr-scorre">
+        <table className="cr-tabella">
+          <thead><tr><th scope="col">Strategia</th><th scope="col">All&apos;anno sul passato</th><th scope="col">Discesa peggiore</th><th scope="col">Nel paper</th></tr></thead>
+          <tbody>
+            {TOLTE_DAL_PAPER.map((d) => {
+              const x = passato.get(d.pagina);
+              const l = lineaPaper(d.linea);
+              const giorni = Object.keys(l?.giorni ?? {}).sort();
+              const fine = giorni[giorni.length - 1];
+              return (
+                <tr key={d.pagina}>
+                  <td style={{ whiteSpace: 'normal', minWidth: 104 }}>{d.nome}</td>
+                  <td>{x ? <><b>{perc(100 * x.annuo)}</b><small>borsa {perc(100 * x.spy_annuo)}</small></> : '—'}</td>
+                  <td>{x ? <><b>{perc(100 * x.discesa)}</b><small>borsa {perc(100 * x.spy_discesa)}</small></> : '—'}</td>
+                  <td style={{ whiteSpace: 'normal', minWidth: 96 }}>{l && fine ? <><b>{dollari(l.giorni[fine])}</b><small>dal {giornoBreve(l.partenza)} al {giornoBreve(fine)}{l.borsa != null ? `, borsa ${dollari(10_000 * (1 + l.borsa))}` : ''}</small></> : '—'}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      <p className="cr-nota">
+        Feste, paura breve, fine mese e borsa agitata continuano sul secondo conto demo, insieme e a leva 2. Il conto «tutte insieme» le usa ancora per i suoi calcoli.
+      </p>
+    </Pannello>
+  );
+}
+
 /* ------------------------------------------------------------------ 3. tutte le prove */
 type Filtro = 'tutte' | 'promosse' | 'bocciate';
 type Ordine = 'numero' | 'sharpe';
@@ -298,7 +334,8 @@ function TutteLeProve() {
 /* ------------------------------------------------------------------ la pagina */
 export const SEZIONI = [
   { id: 'prove', nome: 'Tutte le prove', intro: 'Ogni idea provata sui dati, con il suo esito e il perché. Tocca una riga per aprirla.' },
-  { id: 'promosse', nome: 'Le promosse', intro: 'Più forti della borsa nel 2016-2024 e negli anni chiusi 2025-2026, e in guadagno in tutti e due.' },
+  { id: 'promosse', nome: 'Le promosse', intro: 'Per ogni unità di rischio hanno fatto meglio della borsa nel 2016-2024 e negli anni chiusi 2025-2026. Non vuol dire guadagnare di più.' },
+  { id: 'tolte', nome: 'Tolte dal paper', intro: 'Non si seguono più, ma i loro numeri restano qui.' },
 ] as const;
 export type Sezione = (typeof SEZIONI)[number]['id'];
 
@@ -313,7 +350,7 @@ export default function Archivio({ sezione, onSezione }: { sezione: Sezione; onS
         </nav>
         <p className="cr-nota">{SEZIONI.find((x) => x.id === sezione)!.intro}</p>
       </div>
-      {sezione === 'prove' ? <TutteLeProve /> : (
+      {sezione === 'prove' ? <TutteLeProve /> : sezione === 'tolte' ? <TolteDalPaper /> : (
         <>
           <div className="cr-griglia-larga">{dati.promosse_semplici.map((q) => <SchedaPromossa key={q.numero} q={q} />)}</div>
           <p className="cr-nota">

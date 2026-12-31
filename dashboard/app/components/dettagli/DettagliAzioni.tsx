@@ -24,8 +24,6 @@ const VOCI: VoceElenco[] = [
 ];
 const classe = (x: number | null | undefined) => (x == null || Math.abs(x) < 0.00005 ? undefined : x > 0 ? 'cr-su' : 'cr-giu');
 
-/** Le prove la cui versione misurata in tabella non è quella che gira nel paper: i loro numeri del passato stanno solo in «Mese per mese». */
-const ALTRA_VERSIONE = ['60', '60x2', '61', '61veloce', '13x2'];
 const PASSATO_INFO: Record<string, string> = {
   demo1: 'Prima della partenza sul demo: la regola rifatta sui prezzi veri dello SPY, spese comprese, fino all\'11 dicembre 2026.',
   demo176: 'Prima della partenza: la strategia rifatta sui prezzi veri delle aste, fino all\'11 dicembre 2026. Il demo compra e vende a mercato: è normale che renda meno.',
@@ -90,7 +88,7 @@ function TutteAConfronto({ tutte }: { tutte: TutteLeAzioni }) {
   return (
     <>
       <CurveA100 curve={curve} oggi={demo1.inCorso ? demo1.ultimo : null} periodi />
-      <p className="cr-nota">Le varianti della stessa prova (13 ×2, 60 ×2, 61 veloce) non sono nel grafico: ognuna ha la sua pagina qui a fianco.</p>
+      <p className="cr-nota">Le strategie tolte dal paper il 31 dicembre sono in Archivio, «Tolte dal paper».</p>
     </>
   );
 }
@@ -168,7 +166,7 @@ function Una({ def, tutte, adesso }: { def: DefAzioni; tutte: TutteLeAzioni; ade
             avviso="Fra l'11 dicembre 2026 e la partenza mancano pochi giorni: non sono contati." />
         </Pannello>
       )}
-      {def.numero != null && !ALTRA_VERSIONE.includes(def.pagina) && <PassatoInNumeri numero={def.numero} />}
+      {def.numero != null && <PassatoInNumeri numero={def.numero} />}
     </>
   );
 }

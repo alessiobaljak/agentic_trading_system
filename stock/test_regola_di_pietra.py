@@ -27,3 +27,15 @@ def test_una_linea_nuova_entra_solo_dopo_il_2025_2026(tmp_path):
     a.write_text(json.dumps({"212": {}})); g.write_text("| 212 | passa il 2016-2024, non passa il 2025-2026 |\n")
     with pytest.raises(O.FuoriOrdine): O.controlla(["212-nuova"], {"212-nuova": 212}, **k)
     g.write_text("| 212 | passa il 2016-2024, passa il 2025-2026 |\n"); O.controlla(["212-nuova"], {"212-nuova": 212}, **k)
+
+
+def test_le_tolte_dal_proprietario_non_scrivono_piu_e_restano_nello_storico():
+    """«Togli dal paper quelle che non battono SPY» (31/12/2026): nessuna riga dopo il 30/12, le vecchie ci sono ancora, e in dashboard non sono fra le accese."""
+    righe = list(csv.DictReader(open(S / "paper" / "paper_60_61.csv", encoding="utf-8")))
+    ultima = {l: max(r["data"] for r in righe if r["linea"] == l) for l in O.FERMATE}
+    assert set(ultima.values()) == {O.ULTIMA_RIGA}
+    t = (S.parent / "dashboard" / "app" / "components" / "stock" / "elenco.ts").read_text(encoding="utf-8")
+    pagine = dict(re.findall(r"^  paper\('([^']+)', '([^']+)'", t, flags=re.M)); tolte = set(re.findall(r"'(\w+)'", re.search(r"const TOLTE = \[(.*?)\]", t).group(1)))
+    senza_pagina = {"QQQ", "13-notte+1pb", "13-notte+2pb"}
+    assert {pagine[p] for p in tolte} == {l.replace("à", "a") for l in O.FERMATE - senza_pagina}
+    assert set(pagine) - tolte == {"153", "176", "224"}

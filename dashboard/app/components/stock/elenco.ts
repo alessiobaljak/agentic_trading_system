@@ -37,8 +37,14 @@ const paper = (pagina: string, linea: string, numero: number, breve: string, nom
   colore: `var(--serie-${colore})`, descrizione, nelGrafico,
 });
 
+/**
+ * Le pagine tolte dal paper dal proprietario il 31 dicembre 2026 («Togli dal paper quelle che non battono SPY»): non stanno più in Strategie né in
+ * Dettagli; definizione, giorni e passato restano, e si vedono in Archivio, «Tolte dal paper». Le stesse linee sono in stock/paper/ordine.py (FERMATE).
+ */
+const TOLTE = ['13', '13x2', '20', '35', '50', '56', '60', '60x2', '61', '61veloce', '88', '96', '116'];
+
 /** L'ordine e i colori sono fissi: un colore segue la sua strategia. I due demo hanno i colori dei due demo crypto. */
-export const STRATEGIE_AZIONI: DefAzioni[] = [
+export const TUTTE_LE_AZIONI: DefAzioni[] = [
   {
     ...base, ramo: 'azioni_demo1', pagina: 'demo1', linea: 'demo1', numero: 34, tipo: 'demo', colore: 'var(--serie-2)', nelGrafico: true,
     breve: 'VIX demo', nome: 'Regola sul VIX sul conto demo',
@@ -71,6 +77,9 @@ export const STRATEGIE_AZIONI: DefAzioni[] = [
   paper('176', '176-notte', 176, 'Notte, modello', 'La notte fra azioni con il modello', 14, 'Ogni sera un modello sceglie fra le 1.500 azioni più scambiate le 25 da comprare e le 25 da vendere allo scoperto all\'asta di chiusura; tutto chiuso all\'asta d\'apertura del giorno dopo.'),
   paper('224', '224-insieme', 224, 'Tutte insieme', 'Le strategie del paper in un conto solo', 15, 'Undici strategie della borsa sullo stesso conto: otto sempre, con un ottavo ciascuna, e tre di pochi giorni (feste, rimbalzo del Nasdaq, fine mese) aggiunte con un terzo solo nei loro giorni. Le posizioni si sommano, si compra e si vende solo la differenza. Primo rendimento il 4 gennaio 2027.'),
 ];
+/** Le strategie accese: i due demo e il paper di oggi. */
+export const STRATEGIE_AZIONI = TUTTE_LE_AZIONI.filter((s) => !TOLTE.includes(s.pagina));
+export const TOLTE_DAL_PAPER = TUTTE_LE_AZIONI.filter((s) => TOLTE.includes(s.pagina));
 
 export const defAzioni = (pagina: string | undefined) => STRATEGIE_AZIONI.find((s) => s.pagina === pagina);
 
@@ -81,6 +90,8 @@ export interface LineaPaper {
 }
 const FILE = giorniGrezzi as unknown as { linee: Record<string, LineaPaper | undefined>; borsa: Giorni; demo2: Record<string, Giorni | undefined> };
 export const BORSA = FILE.borsa;
+/** I giorni di paper di una linea, anche se tolta. */
+export const lineaPaper = (linea: string) => FILE.linee[linea];
 export const PASSATO = Object.fromEntries(STRATEGIE_AZIONI.map((s) => [s.ramo,
   (mesiGrezzi.strategie as unknown as Record<string, Storico | undefined>)[s.linea]]));
 

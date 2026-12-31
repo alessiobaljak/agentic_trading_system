@@ -538,12 +538,16 @@ def dff_con_riserva(copie: list | None = None) -> tuple[pd.Series, str | None]:
     return dff, f"FRED non arrivata ({_breve(errore)[:60]}): usata la riserva della New York Fed, {testo}"
 
 
-def scarica_tutto() -> dict:
+def scarica_tutto(tolte=()) -> dict:
     """Non salva niente su disco: i prezzi del periodo chiuso restano in memoria, solo per i segnali. Ogni fonte da sola: una che non
-    risponde finisce in «errori» e ferma solo le linee che la usano (FONTI); il DFF, se FRED non risponde, dalla riserva (dff_con_riserva)."""
+    risponde finisce in «errori» e ferma solo le linee che la usano (FONTI); il DFF, se FRED non risponde, dalla riserva (dff_con_riserva).
+    Le fonti che servono solo a linee tolte non si scaricano."""
     out, errori, riserve, riempiti = {}, {}, {}, []
+    servono = {f for n, fonti in FONTI.items() if n not in tolte for f in fonti}
 
     def prendi(k, f):
+        if k not in servono:
+            return
         try:
             out[k] = f()
         except Exception as e:                           # noqa: BLE001
@@ -556,9 +560,10 @@ def scarica_tutto() -> dict:
     if riempiti:
         riserve["Yahoo"] = "; ".join(riempiti)
     try:
-        out["DFF"], nota = dff_con_riserva()
-        if nota:
-            riserve["DFF"] = nota
+        if "DFF" in servono:
+            out["DFF"], nota = dff_con_riserva()
+            if nota:
+                riserve["DFF"] = nota
     except Exception as e:                               # noqa: BLE001
         errori["DFF"] = str(e)[:300]
     prendi("DTB3", lambda: _fred("DTB3"))
@@ -1666,11 +1671,11 @@ def _prossima(d, prova: int) -> date:
     return x
 
 
-def nota_fonti(m: dict) -> str:
+def nota_fonti(m: dict, tolte=()) -> str:
     """Una riga per lo stato: le fonti non arrivate con le linee che fermano (e perche' non c'e' una riserva), le riserve usate."""
     parti = []
     for k, err in m.get("mancanti", {}).items():
-        chi = [n for n in LINEE if k in FONTI[n]]
+        chi = [n for n in LINEE if k in FONTI[n] and n not in tolte]
         if chi:
             parti.append(f"{NOMI_FONTI[k]} non arrivata ({_breve(err)[:110]}): {'ferma' if len(chi) == 1 else 'ferme'} {', '.join(chi)}"
                          + (f" ({SENZA_RISERVA[k]})" if k in SENZA_RISERVA else ""))
@@ -1678,7 +1683,8 @@ def nota_fonti(m: dict) -> str:
     return "* **Fonti in questo giro**: " + "; ".join(parti) + "." if parti else ""
 
 
-def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetime, n_nuove: int, avvisi: list, ferme: dict | None = None) -> str:
+def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetime, n_nuove: int, avvisi: list, ferme: dict | None = None,
+                 tolte=()) -> str:
     """Una trentina di righe, mai tagliate: le fonti e gli avvisi in alto (non si tagliano), la tabella, l'ultima decisione di ogni linea (a gruppi)."""
     ferme = ferme or {}
     ultimo = m["SPY"].index[-1].date() if len(m["SPY"]) else None
@@ -1699,7 +1705,13 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
          f"Ultimo giorno chiuso usato: {ultimo}. Righe nuove in questo giro: {n_nuove}. Periodo chiuso: nessuna riga prima del {INIZIO.date()} "
          f"(60 e 61), del {INIZIO_35.date()} (35, QQQ, 20, 50, 56, 13, 88 e 96) e del {INIZIO_116.date()} (116) (controllo `controlla_righe`, "
          f"righe nel file: {len(righe_file)})."]
-    fonti = nota_fonti(m)
+    if tolte:                                            # dal 31/12/2026: le regole delle linee tolte restano in README.md, qui solo quelle in corso
+        L = [f"# Paper a tavolino (aggiornato {adesso:%Y-%m-%d %H:%M} New York)", "",
+             f"Solo calcoli, nessun ordine; ogni linea da 10.000 $ (nel file un indice da 100). Ultimo giorno chiuso usato: {ultimo}. Righe nuove in questo "
+             f"giro: {n_nuove}. Qui la 153 con lo SPY accanto; la notte con il modello è in `notte_t5.csv`, il conto insieme in `paper_insieme.csv`.", "",
+             f"**Tolte dal proprietario** il 31/12/2026 («Togli dal paper quelle che non battono SPY»): {', '.join(n for n in LINEE if n in tolte and n != 'QQQ')}. "
+             f"Le loro righe fino al {ordine.ULTIMA_RIGA} restano in `{NOME_CSV}`."]
+    fonti = nota_fonti(m, tolte)
     if fonti:
         L.append(fonti)
     if avvisi:
@@ -1720,7 +1732,7 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
 
     for n in LINEE:
         r = ult.get(n)
-        if r is None or n in LINEE_13[1:]:               # le due serie di costo in piu' della 13 stanno nella riga della 13-notte
+        if r is None or n in tolte or n in LINEE_13[1:]:               # le due serie di costo in piu' della 13 stanno nella riga della 13-notte
             continue
         base = "SPY-apertura" if n.startswith("60") else ("QQQ" if n in LINEE_35 else "SPY")
         v, vb = float(r["valore"]), alla_data(base, r["data"])
@@ -1912,8 +1924,10 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
 # ------------------------------------------------------------------ principale
 def aggiorna(dati: dict | None = None, cartella: Path = QUI, adesso: datetime | None = None) -> dict:
     adesso = adesso or datetime.now(NY)
-    m = prepara(dati if dati is not None else scarica_tutto(), adesso)
-    ferme = linee_ferme(m)                                # le linee con una fonte non arrivata: nessuna riga in questo giro
+    tolte = ordine.FERMATE if cartella == QUI else set()  # nel paper vero le linee tolte dal proprietario non si calcolano piu' (i test sulle regole usano altre cartelle)
+    m = prepara(dati if dati is not None else scarica_tutto(tolte), adesso)
+    non_arrivate = {n: e for n, e in linee_ferme(m).items() if n not in tolte}     # le linee con una fonte non arrivata: nessuna riga in questo giro
+    ferme = {**non_arrivate, **{n: "tolta dal proprietario" for n in tolte}}
     righe, info = righe_nuove(m, ferme)
     info = {**_provvisorie(m, ferme), **info}             # prima del 15/12: solo quote provvisorie, per lo stato (nessun rendimento)
     r35, i35 = righe_35(m, ferme)
@@ -1925,11 +1939,12 @@ def aggiorna(dati: dict | None = None, cartella: Path = QUI, adesso: datetime | 
     r153, i153 = righe_153(m, ferme)
     righe, info = righe + r35 + r2050 + r56 + r13 + r8896 + r116 + r153, {**info, **i35, **i2050, **i56, **i13, **i8896, **i116, **i153}
     righe = [r for r in righe if r["linea"] not in ferme]   # una linea ferma non scrive mai, nemmeno per sbaglio di un gruppo
+    info = {n: i for n, i in info.items() if n not in tolte}
     n, avvisi = scrivi_nuove(cartella / NOME_CSV, righe)
     righe_file = leggi(cartella / NOME_CSV)
     controlla_righe(righe_file)
-    stato = scrivi_stato(cartella / NOME_STATO, righe_file, info, m, adesso, n, avvisi, ferme)
-    return {"nuove": n, "avvisi": avvisi, "stato": stato, "info": info, "righe_file": righe_file, "ferme": ferme}
+    stato = scrivi_stato(cartella / NOME_STATO, righe_file, info, m, adesso, n, avvisi, non_arrivate, tolte)
+    return {"nuove": n, "avvisi": avvisi, "stato": stato, "info": info, "righe_file": righe_file, "ferme": non_arrivate}
 
 
 def _provvisorie(m: dict, ferme: dict | None = None) -> dict:

@@ -49,7 +49,7 @@
    "cosa": "Ogni sera 50 azioni comprate e 50 vendute in pari all'asta di chiusura, chiuse all'apertura del giorno dopo.",
    "da_sapere": "Tolti gli interessi dei contanti, il 2019 e il 2023 sono negativi; i costi sono quelli misurati fino al 2024.",
    "dove": [
-    "paper"
+    "tolta dal paper il 31/12/2026"
    ]
   },
   {
@@ -59,7 +59,7 @@
    "da_sapere": "I numeri sono veri, ma è la migliore di 556 versioni e prima del 2016 l'effetto non c'era: può essere fortuna.",
    "dove": [
     "demo 2",
-    "paper"
+    "tolta dal paper il 31/12/2026"
    ]
   },
   {
@@ -69,7 +69,7 @@
    "da_sapere": "Batte la borsa di un soffio nel 2016-2024 (0,742 contro 0,734); il 2026 è solo +0,4%.",
    "dove": [
     "demo 2",
-    "paper"
+    "tolta dal paper il 31/12/2026"
    ]
   },
   {
@@ -78,7 +78,7 @@
    "cosa": "Ogni venerdì esce dallo SPY per una settimana se l'incertezza nei giornali è salita molto in 4 settimane.",
    "da_sapere": "Bocciata dal revisore il 23/12/2026: usava dati corretti dopo; con quelli di allora rende meno della borsa per lo stesso rischio.",
    "dove": [
-    "paper"
+    "tolta dal paper il 31/12/2026"
    ]
   },
   {
@@ -88,7 +88,7 @@
    "da_sapere": "Rende poco (+4,4% l'anno) e nel 2025-2026 è stata in posizione solo 69 giorni: risultato fragile.",
    "dove": [
     "demo 2",
-    "paper"
+    "tolta dal paper il 31/12/2026"
    ]
   },
   {
@@ -98,7 +98,7 @@
    "da_sapere": "Nel 2022 −19,3%; fa quasi come la regola sul VIX e la 56: aggiunge poco.",
    "dove": [
     "demo 2",
-    "paper"
+    "tolta dal paper il 31/12/2026"
    ]
   },
   {
@@ -107,7 +107,7 @@
    "cosa": "Tiene lo SPY fra il 50% e il 125%: meno quando i grandi operatori di opzioni amplificano le mosse, di più quando gli acquisti nascosti sono alti.",
    "da_sapere": "Batte la borsa di poco nel 2016-2024 (0,79 contro 0,75) e solo grazie al 2016-2019; nel 2022 −27,8% contro −18,2% della borsa.",
    "dove": [
-    "paper"
+    "tolta dal paper il 31/12/2026"
    ]
   },
   {
@@ -124,14 +124,18 @@
    "nome": "La notte fra azioni con il modello",
    "cosa": "Ogni sera un modello sceglie 25 azioni da comprare e 25 da vendere allo scoperto fra le 1.500 più scambiate, all'asta di chiusura; tutto chiuso all'asta d'apertura.",
    "da_sapere": "Vale solo con le aste di borsa, che in Alpaca chiedono 30.000 $ e 0,4 centesimi per azione: con queste spese il 2025-2026 fa 12,4% l'anno contro 11,9% dello SPY, e senza il 2020 e il 2021 rende meno dello SPY.",
-   "dove": []
+   "dove": [
+    "paper"
+   ]
   },
   {
    "numero": 224,
    "nome": "Le strategie del paper in un conto solo",
    "cosa": "Undici strategie della borsa sullo stesso conto: otto sempre, con un ottavo ciascuna, e tre di pochi giorni aggiunte con un terzo solo nei loro giorni.",
    "da_sapere": "Nel 2016-2024 ha passato 7 condizioni su 8: il 2025-2026 è stato aperto per decisione del proprietario. Il vantaggio sullo SPY non si distingue ancora dal caso, e nel 2008 la stessa costruzione sarebbe scesa del 48%.",
-   "dove": []
+   "dove": [
+    "paper"
+   ]
   }
  ],
  "dove_sono_i_soldi": [
@@ -172,36 +176,113 @@
   {
    "posto": "Paper a tavolino",
    "tipo": "paper",
-   "cosa": "Solo calcoli, nessun soldo: si seguono giorno per giorno.",
+   "cosa": "Solo calcoli, nessun soldo: si seguono giorno per giorno. Le altre le ha tolte il proprietario il 31 dicembre 2026.",
    "prove": [
-    13,
-    35,
-    60,
-    61,
-    20,
-    50,
-    56,
-    88,
-    96,
-    116,
-    153
+    153,
+    176,
+    224
    ],
    "capitale": null,
    "parti": null,
    "fonte": "stock/paper/README.md",
    "nomi": {
-    "13": "La notte fra azioni",
-    "35": "Ritorno alla media da manuale (RSI)",
-    "60": "Più borsa quando è calma (anche il doppio)",
-    "61": "Borsa più scommesse di tendenza su 4 investimenti",
-    "20": "Le feste di borsa",
-    "50": "La paura a breve (VIX a 9 giorni)",
-    "56": "L'incertezza dai giornali",
-    "88": "Titoli di Stato a fine mese",
-    "96": "Fuori quando la borsa è agitata",
-    "116": "Gli acquisti nascosti e le opzioni (DIX e GEX)",
-    "153": "SPY più titoli di Stato a fine mese"
+    "153": "SPY più titoli di Stato a fine mese",
+    "176": "La notte fra azioni con il modello",
+    "224": "Le strategie del paper in un conto solo"
    }
+  }
+ ],
+ "tolte": [
+  {
+   "pagina": "13",
+   "annuo": 0.0533,
+   "spy_annuo": 0.1404,
+   "discesa": -0.1449,
+   "spy_discesa": -0.3372
+  },
+  {
+   "pagina": "20",
+   "annuo": 0.1187,
+   "spy_annuo": 0.1383,
+   "discesa": -0.132,
+   "spy_discesa": -0.3372
+  },
+  {
+   "pagina": "35",
+   "annuo": 0.1158,
+   "spy_annuo": 0.1383,
+   "discesa": -0.1251,
+   "spy_discesa": -0.3372
+  },
+  {
+   "pagina": "50",
+   "annuo": 0.1115,
+   "spy_annuo": 0.1383,
+   "discesa": -0.1679,
+   "spy_discesa": -0.3372
+  },
+  {
+   "pagina": "56",
+   "annuo": 0.1282,
+   "spy_annuo": 0.1437,
+   "discesa": -0.2436,
+   "spy_discesa": -0.3372
+  },
+  {
+   "pagina": "60",
+   "annuo": 0.1278,
+   "spy_annuo": 0.1448,
+   "discesa": -0.2258,
+   "spy_discesa": -0.3372
+  },
+  {
+   "pagina": "61",
+   "annuo": 0.0696,
+   "spy_annuo": 0.1383,
+   "discesa": -0.3059,
+   "spy_discesa": -0.3372
+  },
+  {
+   "pagina": "88",
+   "annuo": 0.0449,
+   "spy_annuo": 0.1383,
+   "discesa": -0.0255,
+   "spy_discesa": -0.3372
+  },
+  {
+   "pagina": "96",
+   "annuo": 0.1217,
+   "spy_annuo": 0.1383,
+   "discesa": -0.1976,
+   "spy_discesa": -0.3372
+  },
+  {
+   "pagina": "116",
+   "annuo": 0.1376,
+   "spy_annuo": 0.1383,
+   "discesa": -0.3201,
+   "spy_discesa": -0.3372
+  },
+  {
+   "pagina": "13x2",
+   "annuo": 0.0711,
+   "spy_annuo": 0.1404,
+   "discesa": -0.35,
+   "spy_discesa": -0.3372
+  },
+  {
+   "pagina": "60x2",
+   "annuo": 0.145,
+   "spy_annuo": 0.145,
+   "discesa": -0.291,
+   "spy_discesa": -0.3372
+  },
+  {
+   "pagina": "61veloce",
+   "annuo": 0.116,
+   "spy_annuo": 0.1383,
+   "discesa": -0.257,
+   "spy_discesa": -0.3372
   }
  ],
  "spy": {
@@ -14169,9 +14250,18 @@
   {
    "numero": 291,
    "nome": "Comprare chi spende molto in ricerca rispetto a quanto vale in borsa",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (−0,7% contro +14,8% l'anno: chi spende molto in ricerca scende più della borsa)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

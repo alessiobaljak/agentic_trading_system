@@ -3,7 +3,7 @@
 import type { CSSProperties, ReactNode } from 'react';
 import { Pannello, Riquadro, giornoBreve, soldi } from '../comuni';
 import { giroSaltato, type DatiDemo2, type Parte, type Passato } from './datiDemo2';
-import { STRATEGIE_AZIONI } from './elenco';
+import { TUTTE_LE_AZIONI } from './elenco';
 
 /**
  * I pannelli del secondo conto demo nella pagina Dettagli (18 dicembre 2026; stesso aspetto delle crypto dal 24): il conto, le strategie che ci
@@ -55,7 +55,7 @@ const Nome = ({ numero, children }: { numero: number; children: ReactNode }) => 
 
 /* ------------------------------------------------------------------ una parte */
 function SchedaParte({ p }: { p: Parte }) {
-  const colore = STRATEGIE_AZIONI.find((s) => s.tipo === 'paper' && s.numero === p.numero)?.colore ?? 'var(--text-faint)';
+  const colore = TUTTE_LE_AZIONI.find((s) => s.tipo === 'paper' && s.numero === p.numero)?.colore ?? 'var(--text-faint)';
   return (
     <article className="cr-scheda" style={{ '--colore-scheda': colore } as CSSProperties}>
       <div className="cr-scheda-testa">

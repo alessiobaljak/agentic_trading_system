@@ -40,10 +40,17 @@ DOVE_SONO_I_SOLDI = [
      "prove": [20, 50, 88, 96], "capitale": 40_000, "parti": 4,
      "fonte": "stock/demo2/README.md e stock/STATO.md (17, 18 e 23 dicembre 2026)"},
     {"posto": "Paper a tavolino", "tipo": "paper",
-     "cosa": "Solo calcoli, nessun soldo: si seguono giorno per giorno.",
-     "prove": [13, 35, 60, 61, 20, 50, 56, 88, 96, 116, 153], "capitale": None, "parti": None,
+     "cosa": "Solo calcoli, nessun soldo: si seguono giorno per giorno. Le altre le ha tolte il proprietario il 31 dicembre 2026.",
+     "prove": [153, 176, 224], "capitale": None, "parti": None,
      "fonte": "stock/paper/README.md"},
 ]
+# Tolte dal paper dal proprietario il 31 dicembre 2026 («Togli dal paper quelle che non battono SPY»; le linee in stock/paper/ordine.py, FERMATE):
+# il loro nome in stock/paper/confronto_spy.csv, da cui la dashboard prende il passato contro lo SPY.
+TOLTE = {13: "La notte fra azioni", 20: "Le feste di borsa", 35: "Il rimbalzo del Nasdaq", 50: "La paura a breve", 56: "L'incertezza dai giornali",
+         60: "Più borsa quando è calma", 61: "Borsa più tendenza", 88: "Titoli di Stato a fine mese", 96: "Fuori quando la borsa è agitata", 116: "Gli acquisti nascosti"}
+# Le altre versioni che giravano, con le stesse spese (commissione per azione, debito al tasso vero), calcolate il 31 dicembre 2026 prima di toglierle:
+# stock/STATO.md, 31/12. La 60 fino a 2 volte pareggia lo SPY; la 13 a leva 2 è senza interessi, come nel paper.
+TOLTE_VERSIONI = {"13x2": (0.0711, 0.1404, -0.350, -0.3372), "60x2": (0.145, 0.145, -0.291, -0.3372), "61veloce": (0.116, 0.1383, -0.257, -0.3372)}
 
 # Le promosse in parole semplici (fonte: sezione «Promosse al paper» di ELENCO_PROVE.md e la tabella delle linee di stock/paper/README.md).
 PROMOSSE_SEMPLICI = {
@@ -223,6 +230,14 @@ def leggi_chiusi() -> tuple[dict[int, dict], dict]:
     return chiusi, spy
 
 
+def leggi_tolte() -> list[dict]:
+    with (RADICE / "paper" / "confronto_spy.csv").open(encoding="utf-8", newline="") as h:
+        righe = {r["strategia"]: r for r in csv.DictReader(h) if r["posto"] == "paper"}
+    campi = ("annuo", "spy_annuo", "discesa", "spy_discesa")
+    return ([{"pagina": str(n), **{k: float(righe[nome][k]) for k in campi}} for n, nome in TOLTE.items()]
+            + [{"pagina": p, **dict(zip(campi, v))} for p, v in TOLTE_VERSIONI.items()])
+
+
 def arrotonda(x: float | None, cifre: int = 2) -> float | None:
     return None if x is None else round(x, cifre)
 
@@ -314,7 +329,8 @@ def main() -> None:
     promosse_semplici = [
         {"numero": n, "nome": PROMOSSE_SEMPLICI.get(n, (nomi.get(n, ""), ""))[0],
          "cosa": PROMOSSE_SEMPLICI.get(n, ("", ""))[1], "da_sapere": DA_SAPERE.get(n),
-         "dove": [d["tipo"] if d["tipo"] == "paper" else "demo 2" for d in DOVE_SONO_I_SOLDI if n in d["prove"]]}
+         "dove": [d["tipo"] if d["tipo"] == "paper" else "demo 2" for d in DOVE_SONO_I_SOLDI if n in d["prove"]]
+         + (["tolta dal paper il 31/12/2026"] if n in TOLTE else [])}
         for n in promosse
     ]
     dove = [dict(d, nomi={str(n): PROMOSSE_SEMPLICI.get(n, (nomi.get(n, ""),))[0] for n in d["prove"]}) for d in DOVE_SONO_I_SOLDI]
@@ -330,6 +346,7 @@ def main() -> None:
         "promosse": promosse,
         "promosse_semplici": promosse_semplici,
         "dove_sono_i_soldi": dove,
+        "tolte": leggi_tolte(),
         "spy": spy,
         "prove": prove,
     }
