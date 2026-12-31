@@ -8,14 +8,12 @@ from pathlib import Path
 from scripts import parita_aree as p
 
 RADICE = Path(__file__).resolve().parents[1]
-# le azioni accese su cui il proprietario deve ancora rispondere (31 dicembre 2026): da svuotare con la sua risposta
-IN_CORSO = {"153-SPY-IEF", "224-insieme"}
 
 
 def test_nessuna_strategia_accesa_ha_un_anno_in_perdita():
     persi = p.con_anni_in_perdita()
     assert persi["crypto"] == {}, persi
-    assert set(persi["azioni"]) <= IN_CORSO, persi
+    assert persi["azioni"] == {}, persi
 
 
 def test_il_controllo_vede_davvero_le_strategie_e_gli_anni():
