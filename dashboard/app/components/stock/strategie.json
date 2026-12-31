@@ -14796,9 +14796,18 @@
   {
    "numero": 303,
    "nome": "Seguire i settori forti in certi giorni del mese e andare contro in altri",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "C, E (3,2% contro 14,6% l'anno: scende poco, ma il guadagno è piccolo e le spese ne mangiano gran parte)",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -14836,7 +14845,7 @@
    "numero": 304,
    "nome": "Comprare le società che ricevono più contratti dallo Stato",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

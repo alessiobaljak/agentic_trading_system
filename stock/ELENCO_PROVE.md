@@ -320,8 +320,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 300 | Vendere le società a cui la SEC fa domande sui ricavi, quando le lettere diventano pubbliche | in corso | in calcolo | non aperto |
 | 301 | Comprare le società che stanno per pubblicare il loro trimestre migliore | no | F (stessa idea della 195, già provata: non rifatta) | non aperto |
 | 302 | Comprare le società che ricomprano le proprie azioni, solo nelle settimane in cui possono farlo | in corso | in calcolo | non aperto |
-| 303 | Seguire i settori forti in certi giorni del mese e andare contro in altri | in corso | in calcolo | non aperto |
-| 304 | Comprare le società che ricevono più contratti dallo Stato | in corso | in coda | non aperto |
+| 303 | Seguire i settori forti in certi giorni del mese e andare contro in altri | no | C, E (3,2% contro 14,6% l'anno: scende poco, ma il guadagno è piccolo e le spese ne mangiano gran parte) | non aperto |
+| 304 | Comprare le società che ricevono più contratti dallo Stato | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

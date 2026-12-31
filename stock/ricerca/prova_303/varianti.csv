@@ -1,0 +1,11 @@
+ora_utc,versione,tipo,descrizione,gambe,annuo,spy_annuo,discesa,spy_discesa,sharpe,spy_sharpe,spese_usd,finale_usd,anni_in_perdita,esito,codice
+2026-12-31T15:36:11+00:00,V1,versione,"tre gambe, lunghi 3 corti 3 (fissata)",322,0.03164,0.146,-0.18081,-0.33717,0.368,0.854,2349.24,13228.22,2016 2018 2019 2024,"esame intero: no (t robusto 0.52 sotto 3; probabilita' con lo sconto per 3 versioni 0.23 sotto 0,80; 4 anni in perdita (2016, 2018, 2019, 2024), al massimo 0)",5f7ea4e23d6c
+2026-12-31T15:36:12+00:00,V1,informazione,prestito zero,322,0.04407,,-0.17857,,0.491,,1210.13,14730.06,,solo informazione,5f7ea4e23d6c
+2026-12-31T15:36:12+00:00,V1,informazione,corti con frazioni,322,0.03168,,-0.18155,,0.368,,2363.26,13232.77,,solo informazione,5f7ea4e23d6c
+2026-12-31T15:36:12+00:00,V2,versione,"tre gambe, corto SPY",322,0.01612,0.146,-0.09629,-0.33717,0.32,0.854,1800.8,11543.87,2016 2018 2019 2023 2024,"esame intero: no (netto non positivo; t robusto -0.12 sotto 3; probabilita' con lo sconto per 3 versioni 0.09 sotto 0,80; 5 anni in perdita (2016, 2018, 2019, 2023, 2024), al massimo 0)",5f7ea4e23d6c
+2026-12-31T15:36:12+00:00,V2,informazione,prestito zero,322,0.02802,,-0.09175,,0.533,,690.22,12816.51,,solo informazione,5f7ea4e23d6c
+2026-12-31T15:36:12+00:00,V2,informazione,corti con frazioni,322,0.01553,,-0.09721,,0.308,,1815.6,11483.84,,solo informazione,5f7ea4e23d6c
+2026-12-31T15:36:12+00:00,V3,versione,"solo gambe A e B, lunghi 3 corti 3",214,0.07246,0.146,-0.08111,-0.33717,1.226,0.854,1486.0,18743.25,2019 2024,"esame intero: no (t robusto 2.72 sotto 3; 2 anni in perdita (2019, 2024), al massimo 0)",5f7ea4e23d6c
+2026-12-31T15:36:12+00:00,V3,informazione,prestito zero,214,0.07742,,-0.07848,,1.303,,930.77,19534.84,,solo informazione,5f7ea4e23d6c
+2026-12-31T15:36:13+00:00,V3,informazione,corti con frazioni,214,0.07239,,-0.08211,,1.221,,1492.73,18731.89,,solo informazione,5f7ea4e23d6c
+2026-12-31T15:36:22+00:00,V1,controllo,segnale rimescolato 100 giri seme 303,,-0.01385,,,,,,,,,criterio 1 passa 0 volte su 100 (massimo 5),5f7ea4e23d6c
