@@ -1473,6 +1473,7 @@ Le regole scritte non si cambiano a metà: si aggiunge accanto una seconda colon
 l'approvazione della versione con il suo identificativo, come già previsto per il conto vero (`conto_vero_versione_approvata`).
 
 ### P79 — L'installatore: quello che resta (31 dicembre 2026)
+**Primo uso vero il 31 dicembre, 14:31 UTC: riuscito** (versione 0536da50, 59 secondi, prova a posto, `ops/results/0914`); il blocco dell'agente provato in una sessione vera.
 Da `reviews/reports/2026-12-31-installatore.md`. (1) **Il primo demo delle azioni si installa ancora a mano** (C526): la sua `--prova` non carica strategia né librerie, e `installa.sh` aggiorna le librerie del servizio acceso. Prima di aprirlo: una prova che carica davvero tutto, e il ritorno anche delle librerie. (2) Mentre installa (al massimo 15 minuti) `ops_agent` non fa altro: si fermano la guardia del bot e i
 file che chiudono tutto (C536). Da risolvere prima del conto vero, insieme a P78. (3) Senza la riga fissa basta un APPROVE in un rapporto senza richieste di correzioni (C541), e un ritocco salvato insieme al rapporto passa per rivisto (C542): il guardiano scriva sempre la riga fissa e le impronte.
 
