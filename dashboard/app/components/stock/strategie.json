@@ -15276,9 +15276,18 @@
   {
    "numero": 313,
    "nome": "Comprare a inizio mese quello che i fondi a regole devono comprare e vendere quello che devono vendere",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "C, E (2,95% contro 15,4% l'anno: l'effetto è troppo piccolo)",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
