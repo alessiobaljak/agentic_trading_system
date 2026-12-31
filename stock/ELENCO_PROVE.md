@@ -311,6 +311,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 291 | Comprare chi spende molto in ricerca rispetto a quanto vale in borsa | no | B, E (−0,7% contro +14,8% l'anno: chi spende molto in ricerca scende più della borsa) | non aperto |
 | 292 | Comprare le grandi appena quotate prima che le comprino i fondi indice | in corso | in calcolo | non aperto |
 | 293 | Vendere le banche su cui aumentano i reclami dei clienti | no | B, E (−1,3% contro +14,7% l'anno: i reclami non dicono quale banca scenderà) | non aperto |
+| 294 | Comprare le società che hanno un consigliere in comune con società che stanno salendo | in corso | in calcolo | non aperto |
+| 295 | Vendere le società quando il revisore dubita per la prima volta che possano andare avanti | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
@@ -531,5 +533,3 @@ Le altre da segnalare, non promosse:
   27 nessuno. Nel 2016-2024: 5 (64), 17 (71), 27 (4), 84 (74).
 - **Non rifatte**: 32 (il codice si ferma su date impossibili nei rapporti), 53, 56, 81 (FRED non risponde), 76 (da rifare dopo i tipi). Di queste
   la 56 (0,74) e la 76 (0,92) sono sopra lo SPY sul 2016-2024: vanno rifatte per prime (la 56 appena FRED risponde).
-| 294 | Comprare le società che hanno un consigliere in comune con società che stanno salendo | in corso | in calcolo | non aperto |
-| 295 | Vendere le società quando il revisore dubita per la prima volta che possano andare avanti | in corso | in calcolo | non aperto |

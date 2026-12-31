@@ -4,7 +4,7 @@
 Quando il revisore scrive per la prima volta che c'è un «dubbio sostanziale» che la società possa andare avanti, il prezzo scende meno di quanto dovrebbe e continua a scendere per un anno. Chi perde dall'altra parte: chi compra
 titoli da scommessa, a prezzo basso, senza leggere la relazione del revisore; chi potrebbe vendere allo scoperto spesso non trova i titoli o non vuole il rischio.
 * Kausar, Taffler e Tan, «The Going-Concern Market Anomaly», Journal of Accounting Research, 2009, 47(1), 213-239: circa -14% nell'anno dopo il primo giudizio, 1993-2005; gli autori avvertono che i costi ne lasciano poco.
-* Kausar, Kumar e Taffler (Journal of Financial Markets, 2025): il calo sta nelle società «da lotteria» (-17%/-32% in un anno).
+* Kausar, Kumar e Taffler (Journal of Financial Markets, 2025): il calo sta soprattutto nelle società «da lotteria».
 * Contro: una replica sul 2001-2010 (convegno della sezione di revisione dell'associazione dei contabili americani) trova che il calo sparisce confrontando con società di uguale rischio.
 * Parente: 257 (vendere chi ha poca cassa). Domanda diversa: qui il segnale è il **giudizio scritto del revisore, il giorno in cui esce**, non una stima dai numeri di cassa.
 
