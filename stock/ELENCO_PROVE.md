@@ -311,7 +311,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 291 | Comprare chi spende molto in ricerca rispetto a quanto vale in borsa | no | B, E (−0,7% contro +14,8% l'anno: chi spende molto in ricerca scende più della borsa) | non aperto |
 | 292 | Comprare le grandi appena quotate prima che le comprino i fondi indice | no | D, E (17,2% contro 14,4% l'anno, ma perde nel 2016, 2022 e 2023 e può essere fortuna) | non aperto |
 | 293 | Vendere le banche su cui aumentano i reclami dei clienti | no | B, E (−1,3% contro +14,7% l'anno: i reclami non dicono quale banca scenderà) | non aperto |
-| 294 | Comprare le società che hanno un consigliere in comune con società che stanno salendo | in corso | in calcolo | non aperto |
+| 294 | Comprare le società che hanno un consigliere in comune con società che stanno salendo | no | B, E (5,3% contro 15,2% l'anno: sapere chi siede nei consigli non aiuta a scegliere) | non aperto |
 | 295 | Vendere le società quando il revisore dubita per la prima volta che possano andare avanti | in corso | in calcolo | non aperto |
 
 

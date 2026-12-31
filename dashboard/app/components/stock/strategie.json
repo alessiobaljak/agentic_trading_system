@@ -14390,9 +14390,18 @@
   {
    "numero": 294,
    "nome": "Comprare le società che hanno un consigliere in comune con società che stanno salendo",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (5,3% contro 15,2% l'anno: sapere chi siede nei consigli non aiuta a scegliere)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
