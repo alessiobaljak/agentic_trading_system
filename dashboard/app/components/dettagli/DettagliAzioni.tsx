@@ -18,9 +18,11 @@ import MesePerMese from './MesePerMese';
  * stock»). Legge i dati e i pannelli dei conti da `components/stock/`, che restano della sessione delle azioni; la cornice è comune.
  */
 const CONFRONTO = 'confronto';
+/** La notte fra azioni sul demo non si accende (il proprietario, 31 dicembre 2026: «resta solo nel paper»): non si mostra. */
+const VISIBILI = STRATEGIE_AZIONI.filter((s) => s.pagina !== 'demo176');
 const VOCI: VoceElenco[] = [
   { id: CONFRONTO, nome: 'Tutte a confronto', gruppo: 'Insieme' },
-  ...STRATEGIE_AZIONI.map((s) => ({ id: s.pagina, nome: s.breve, colore: s.colore, gruppo: s.tipo === 'demo' ? 'Ordini veri' : 'Paper' })),
+  ...VISIBILI.map((s) => ({ id: s.pagina, nome: s.breve, colore: s.colore, gruppo: s.tipo === 'demo' ? 'Demo: prova degli ordini' : 'Paper' })),
 ];
 const classe = (x: number | null | undefined) => (x == null || Math.abs(x) < 0.00005 ? undefined : x > 0 ? 'cr-su' : 'cr-giu');
 
@@ -81,7 +83,7 @@ function NottiDemo({ dati }: { dati: NotteDemo }) {
 function TutteAConfronto({ tutte }: { tutte: TutteLeAzioni }) {
   const { di } = tutte;
   const curve = useMemo<SerieCurva[]>(() => [
-    ...STRATEGIE_AZIONI.filter((s) => s.nelGrafico).map((s) => ({ chiave: s.ramo, nome: s.breve, colore: s.colore, giorni: serieConOggi(di[s.ramo].dr) })),
+    ...VISIBILI.filter((s) => s.nelGrafico && s.tipo === 'paper').map((s) => ({ chiave: s.ramo, nome: s.breve, colore: s.colore, giorni: serieConOggi(di[s.ramo].dr) })),
     { chiave: 'borsa', nome: 'La borsa (SPY)', colore: 'var(--text-dim)', giorni: BORSA },
   ], [di]);
   const demo1 = di.azioni_demo1;
@@ -174,7 +176,7 @@ function Una({ def, tutte, adesso }: { def: DefAzioni; tutte: TutteLeAzioni; ade
 export default function DettagliAzioni({ pagina, onPagina }: { pagina: string | undefined; onPagina: (p: string) => void }) {
   const adesso = useAdesso();
   const tutte = useStrategieAzioni(adesso);
-  const def = STRATEGIE_AZIONI.find((s) => s.pagina === pagina);
+  const def = VISIBILI.find((s) => s.pagina === pagina);
   return (
     <Cornice voci={VOCI} scelta={def?.pagina ?? CONFRONTO} onScelta={onPagina}>
       {def ? <Una key={def.ramo} def={def} tutte={tutte} adesso={adesso} /> : <TutteAConfronto tutte={tutte} />}

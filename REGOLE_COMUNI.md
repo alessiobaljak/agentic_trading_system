@@ -85,6 +85,12 @@ cancellare `/tmp/pip-*` a mano dopo aver preso questa versione. Controllo: `test
 * **Chi passa si apre da solo** (il proprietario, 30 dicembre 2026: «se una strategia passa 2021-2024 apri in auto, non chiudere»): passato l'esame sul periodo di sviluppo e avuto il PASS del revisore, il periodo chiuso si apre nello stesso giro, senza chiedere. I controlli in più informano e non bloccano. Se manca poco (uno o due criteri), la domanda va
   in dashboard con un consiglio e l'idea resta aperta finché non risponde. L'ordine non si salta mai: sviluppo, periodo chiuso, paper.
 
+6. **Chi resta nel paper e in dashboard** (il proprietario, 31 dicembre 2026: «c'erano strategie con anni in perdita, oppure aveva creato un cluster chiamato secondo demo con dentro più strategie, ma non va bene, cioè deve seguire le regole che gli abbiamo dato»):
+   * **nessuna strategia accesa con un anno in perdita**, nemmeno fra quelle entrate prima della regola: si ferma, lo storico resta e si vede in Archivio con il motivo;
+   * **un conto = una strategia**, nel paper e sul demo. Più strategie sullo stesso conto ci stanno solo nel conto «insieme» del regista (sezione 4b), che deve passare lo stesso esame, anni compresi;
+   * **i demo sono la prova degli ordini**: fuori dalla classifica e dal grafico a confronto, in tutte le aree; una strategia va sul demo solo dopo il percorso intero e con il suo sì. Un demo senza una strategia così resta vuoto.
+   Controllo: `python3 -m scripts.parita_aree` (riga «Strategie accese con un anno in perdita») e `tests/test_anni_in_perdita.py`.
+
 ## 4b. Il passo in più: le strategie del paper tutte insieme (30 dicembre 2026)
 Il proprietario: «serve creare un altro agente separato sia per crypto che per stock che lavori cercando di usare le strategie in paper tutte insieme per provare a massimizzare i risultati, come se fosse un altro step del nostro flusso».
 * Lo fa **strategy-combiner**, il regista. Ogni area chiama il suo: le crypto tengono la memoria in `research/insieme/`, le azioni in `stock/insieme/`; non si mescolano.
@@ -213,3 +219,4 @@ Solo il proprietario, in modo esplicito. Il cambio lo scrive la sessione custode
 * **30 dicembre 2026, sera**: due cambi. «Se una strategia passa 2021-2024 apri in auto, non chiudere» (sezione 4) e «se hai delle domande per me mettile da qualche parte nella Dashboard» (sezione 9, cartella `domande/`).
 * **31 dicembre 2026**: sezione 5 riscritta e sezione 5b nuova, dal proprietario: «le due sessioni crypto e stock devono seguire stessi processi, protocollo, agenti e modi di lavorare [...] quello che cambia possono essere solo gli agenti scout e ricercatore». Sei agenti uguali per tutti, due divisi per settore, un controllo ogni lunedì.
 * **31 dicembre 2026, più tardi**: «Sì correggi» (il controllo delle aree fermava per errore i comandi delle azioni: riscritta la lettura dei comandi, nessun permesso in più) e «per quanto riguarda gli anni metti per ora nessuno in perdita» (sezione 4, punto 4, tutte le aree, dalle prove nuove).
+* **31 dicembre 2026, tarda mattina**: sezione 4, punto 6, tutte le aree: fuori dal paper e dalla dashboard chi ha un anno in perdita, un conto = una strategia, i demo solo come prova degli ordini (il proprietario: «deve seguire le regole che gli abbiamo dato»). Controllo nuovo in `scripts/parita_aree.py`.

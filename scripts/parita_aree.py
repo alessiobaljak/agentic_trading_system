@@ -78,6 +78,39 @@ def regole_prima(file: dict) -> dict:
     return out
 
 
+# {strategia: perché resta}: solo quelle su cui il proprietario ha una domanda aperta o ha già detto di sì
+IN_DOMANDA = {"paper_eventi": "2021 −1,2%, chiesto al proprietario il 31 dicembre 2026 (domande/crypto.json, `eventi-2021`)"}
+
+
+def anni(serie: dict) -> dict:
+    """{anno: guadagno} dai mesi e dai giorni delle due pagine «Mese per mese»."""
+    mesi = dict(serie.get("mesi") or {})
+    for g, r in (serie.get("giorni") or {}).items():
+        mesi[g[:7]] = (1 + mesi.get(g[:7], 0.0)) * (1 + r) - 1
+    out: dict = {}
+    for m, r in mesi.items():
+        out[m[:4]] = out.get(m[:4], 1.0) * (1 + r)
+    return {a: v - 1 for a, v in sorted(out.items())}
+
+
+def accese() -> dict:
+    """{area: {strategia in dashboard: i suoi anni}}: quelle dei due elenchi senza le tolte. Il primo demo delle azioni è solo la prova degli ordini."""
+    dati, lib = RADICE / "dashboard" / "app" / "data", RADICE / "dashboard" / "app"
+    c, a = (json.loads((dati / f).read_text(encoding="utf-8"))["strategie"] for f in ("storico_mesi.json", "azioni_mesi.json"))
+    testo = (lib / "lib" / "strategie.ts").read_text(encoding="utf-8")
+    voci = re.split(r"\n  \{\n", testo[testo.index("const DI_PARTENZA"):testo.index("\n];", testo.index("const DI_PARTENZA"))])[1:]
+    crypto = {m[1] for v in voci if "tolta: {" not in v and (m := re.search(r"ramo: '([\w/]+)'", v))}
+    el = (lib / "components" / "stock" / "elenco.ts").read_text(encoding="utf-8")
+    tolte = set(re.findall(r"'([\w-]+)'", re.search(r"const TOLTE = \[(.*?)\]", el, re.S)[1]))
+    linee = {p: n for p, n in re.findall(r"paper\('([\w-]+)', '([^']+)'", el)} | {p: n for p, n in re.findall(r"pagina: '([\w-]+)', linea: '([^']+)'", el)}
+    return {"crypto": {n: anni(c[n]) for n in sorted(crypto) if n in c}, "azioni": {n: anni(a[n]) for p, n in linee.items() if p not in tolte and p not in ("demo1", "demo176") and n in a}}
+
+
+def con_anni_in_perdita() -> dict:
+    """{area: {strategia: {anno: perdita}}} delle accese, senza quelle in domanda."""
+    return {a: {n: persi for n, x in s.items() if n not in IN_DOMANDA and (persi := {k: v for k, v in x.items() if v < 0})} for a, s in accese().items()}
+
+
 def controlla(adesso: float | None = None) -> tuple[list, list]:
     adesso = adesso or time.time()
     righe, guai = [], []
@@ -101,6 +134,10 @@ def controlla(adesso: float | None = None) -> tuple[list, list]:
     esame = (RADICE / "research/programma6/asticella.py").read_text(encoding="utf-8"), (RADICE / "stock/ricerca/giudizio.py").read_text(encoding="utf-8")
     ammessi = {"crypto": 0 if "ogni_anno_positivo" in esame[0] else None, "azioni": int(m[1]) if (m := re.search(r"^ANNI_AMMESSI = (\d+)", esame[1], re.M)) else None}
     riga("Anni in perdita ammessi nell'esame (il proprietario, 31 dicembre 2026: nessuno)", {a: (ammessi[a] == 0, "nessuno" if ammessi[a] == 0 else f"{ammessi[a]}") for a in AREE})
+
+    persi = con_anni_in_perdita()
+    riga("Strategie accese con un anno in perdita (in dashboard, dal 2021)",
+         {a: (not persi[a], "nessuna" if not persi[a] else "; ".join(f"{n} ({', '.join(f'{k} {v:+.1%}' for k, v in x.items())})" for n, x in persi[a].items())) for a in AREE})
 
     def domande(a: str) -> tuple:
         d = json.loads((RADICE / AREE[a]["domande"]).read_text(encoding="utf-8"))

@@ -8,11 +8,11 @@ import { STRATEGIE_AZIONI, useStrategieAzioni } from '../stock/elenco';
 import Quadro, { type VoceQuadro } from './Quadro';
 import Voce from './Voce';
 
-/** Il quadro delle azioni, speculare a quello delle crypto: gli stessi numeri delle schede (stock/elenco.ts). Le strategie senza dati non ci sono. */
+/** Il quadro delle azioni, speculare a quello delle crypto: gli stessi numeri delle schede (stock/elenco.ts). Le strategie senza dati non ci sono; i demo sono fuori dalla classifica, come nelle crypto (31 dicembre 2026). */
 export default function QuadroAzioni() {
   const adesso = useAdesso();
   const tutte = useStrategieAzioni(adesso);
-  const voci = useMemo<VoceQuadro[]>(() => STRATEGIE_AZIONI.flatMap((def) => {
+  const voci = useMemo<VoceQuadro[]>(() => STRATEGIE_AZIONI.filter((def) => def.tipo !== 'demo').flatMap((def) => {
     const d = tutte.di[def.ramo];
     if (!d?.dr.stato) return [];
     const m = d.metriche;
@@ -30,7 +30,7 @@ export default function QuadroAzioni() {
     <>
       <Voce area="azioni" voci={voci} vivo={tutte.azioni ? eta != null && eta < soglia : null} />
       <Quadro voci={voci} nomeOggi="Ultimo giorno" nomeUltima="Contro la borsa" quando="nell'ultimo giorno" eta={eta} soglia={soglia}
-        nota="L'ultimo giorno di borsa di ognuna: il primo demo si aggiorna a borsa aperta, le altre dopo la chiusura. «Contro la borsa»: i punti in più o in meno dello SPY negli stessi giorni. Tocca il nome di una colonna per ordinare, una riga per i dettagli." />
+        nota="Solo il paper; i demo sono qui sotto. L'ultimo giorno di borsa di ognuna, aggiornato dopo la chiusura. «Contro la borsa»: i punti in più o in meno dello SPY negli stessi giorni. Tocca il nome di una colonna per ordinare, una riga per i dettagli." />
     </>
   );
 }
