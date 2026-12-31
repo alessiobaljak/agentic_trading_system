@@ -1,0 +1,9 @@
+ora_utc,prova,variante,parametri,impronta,scala,commit,seme,giorni,annuo,discesa,sharpe_oltre,costi_annui,esito,note
+2026-12-31 03:39:42,275,V1,"quinto alto, pesi uguali, 100%",cc02d63f74,mese,non letto,275,2245,0.12716,-0.38649,0.5467,0.01053,"esame intero: no (t robusto 1.68 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",versione delle regole
+2026-12-31 03:39:42,275,V2,"primi 50, 100%",a8dabbff24,mese,non letto,275,2245,0.12001,-0.43299,0.4983,0.01212,"esame intero: no (t robusto 1.57 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",versione delle regole
+2026-12-31 03:39:42,275,V3,SPY 100% + quinto alto 50% - quinto basso 50%,3cbec6f24c,mese,non letto,275,2245,0.14187,-0.3878,0.6057,0.00832,"esame intero: no (t robusto 2.03 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",versione delle regole
+2026-12-31 03:39:42,275,V3_prestito_zero,V3 con prestito zero,f52d06f683,mese,non letto,275,2245,0.15017,-0.38341,0.6393,0.00836,solo informazione,"accanto, fuori dalla scelta"
+2026-12-31 03:39:42,275,V3_debito_compensato,V3 col debito ridotto dal ricavato dei corti,4943384188,mese,non letto,275,2245,0.16107,-0.37942,0.6835,0.00841,solo informazione,"accanto, fuori dalla scelta"
+2026-12-31 03:39:42,275,V1_senza_settore,V1 senza le società dello stesso SIC a due cifre,7da45f9862,mese,non letto,275,2245,0.14094,-0.38267,0.5967,0.01074,solo informazione,"accanto, fuori dalla scelta"
+2026-12-31 03:39:42,275,paniere_ammesse,tutte le ammesse a pesi uguali,a073cdac4c,mese,non letto,275,2245,0.13255,-0.3808,0.5757,0.00108,solo informazione,"accanto, fuori dalla scelta"
+2026-12-31 03:39:42,275,V1_rimescolata,100 giri col segnale rimescolato,d8eb643b5a,mese,non letto,275,2245,0.12017,-0.39312,,,passano il criterio 1: 0/100,controllo del segnale (annuo e discesa mediani)

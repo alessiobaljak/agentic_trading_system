@@ -13452,9 +13452,14 @@
   {
    "numero": 275,
    "nome": "Comprare le società con brevetti simili a quelle appena salite",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (12,7% contro 15,3% l'anno: comprare tutte le società con brevetti rende di più)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

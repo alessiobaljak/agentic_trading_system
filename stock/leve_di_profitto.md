@@ -644,6 +644,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 269 (azioni legate dagli stessi analisti) **non misurabile** con dati gratuiti: nessun rendimento calcolato. Motivo in `REGISTRO.md`.
 * 273 (società con anticipi dei clienti in crescita) **non passa il 2016-2024**: rende più dello SPY ma scende di più. Numeri in `REGISTRO.md`.
 * 274 (società che alzano molto la spesa di ricerca) **non passa il 2016-2024**: rende come lo SPY e scende molto di più. Numeri in `REGISTRO.md`.
+* 275 (società con brevetti simili a quelle appena salite) **non passa il 2016-2024**: rende meno dello SPY e scende di più. Numeri in `REGISTRO.md`.
 * **244 (corti su chi consegna il bilancio in ritardo)** non passa il 2016-2024: 16,5% l'anno e −30,8% contro 14,4% e −33,7%; la versione senza copertura scende solo del 21,5%. Probabilità troppo basse. Numeri in `REGISTRO.md`.
 * 235 dopo la revisione: la protezione è vera ma il vantaggio sta in pochi episodi (26 su 69 in guadagno sullo SPY); resta chiusa. Numeri in `revisioni/2026-12-30-prova-235.md`.
 * 234 (società estere a New York contro il prezzo di casa) **non passa il 2016-2024**: lo scarto rientra ma vale meno delle spese. Numeri in `REGISTRO.md`.
