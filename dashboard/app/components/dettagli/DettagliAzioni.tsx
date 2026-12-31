@@ -27,7 +27,7 @@ const classe = (x: number | null | undefined) => (x == null || Math.abs(x) < 0.0
 const PASSATO_INFO: Record<string, string> = {
   demo1: 'Prima della partenza sul demo: la regola rifatta sui prezzi veri dello SPY, spese comprese, fino all\'11 dicembre 2026.',
   demo176: 'Prima della partenza: la strategia rifatta sui prezzi veri delle aste, fino all\'11 dicembre 2026. Il demo compra e vende a mercato: è normale che renda meno.',
-  demo2: 'Prima della partenza: le quattro strategie insieme rifatte sui prezzi veri, a leva 2, con le spese e il prestito al 6,75% l\'anno, fino all\'11 dicembre 2026.',
+  demo2: 'Prima della partenza: le tre strategie di oggi insieme rifatte sui prezzi veri, a leva 2, con le spese e il prestito al 6,75% l\'anno, fino all\'11 dicembre 2026.',
 };
 
 /** Lo SPY negli stessi giorni della strategia, dalla sua partenza (null se manca un giorno). Lo usa anche la classifica di Strategie. */

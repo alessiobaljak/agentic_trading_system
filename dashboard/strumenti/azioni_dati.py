@@ -140,12 +140,12 @@ def serie_passate() -> dict[str, dict[str, float]]:
     for v, col in (("V1", "V1_252_lunghe_e_corte_r4_insieme"), ("V2", "V2_126_lunghe_e_corte_r4_insieme")):
         fuori[f"61-{v}"] = unisci(leggi("prova_061/risultati/rendimenti_giornalieri.csv", col), leggi(f"prova_061/risultati/chiuso_{v}.csv", "insieme"))
     fuori["224-insieme"] = unisci(leggi("../insieme/risultati_224/serie.csv.gz", "A"), leggi("../insieme/risultati_224/apertura/serie.csv.gz", "A"))
-    fuori["demo2"] = secondo_demo(fuori, c)
+    fuori["demo2"] = secondo_demo(fuori, c, parti=("20-vigilia", "50-VIX9D", "96-volatilita"))     # le tre aperte: la 88 tolta dal proprietario il 31/12/2026
     return fuori
 
 
 def secondo_demo(s: dict, c: dict, dal: str = DAL, al: str = "9999", parti=("20-vigilia", "50-VIX9D", "88-IEF-fine-mese", "96-volatilita")) -> dict[str, float]:
-    """Le quattro parti aperte del secondo demo come le tiene il demo: 10.000 $ ciascuna mai ribilanciate, a leva 2, con il prestito del gruppo al
+    """Le parti del secondo demo come le tiene il demo: 10.000 $ ciascuna mai ribilanciate, a leva 2, con il prestito del gruppo al
     6,75% l'anno. Stesso conto di `stock/ricerca/prova_118/demo_cinque_leva2.py` (`come_il_demo`); il controllo contro i suoi numeri pubblicati
     (`singole_leva2.csv`, riga 20+50+88+96 a leva 2) è in tests/test_dashboard_azioni.py."""
     with open(R / "prova_096/risultati/posizioni.csv", encoding="utf-8") as h:

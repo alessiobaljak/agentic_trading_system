@@ -1,14 +1,14 @@
 {
- "aggiornato": "2026-12-31T01:45-05:00",
+ "aggiornato": "2026-12-31T05:45-05:00",
  "primo_giro": false,
  "messaggio": null,
  "ultimo_giro": "2026-12-22",
  "prossimo_giro": "2026-12-31",
  "conto": {
   "valore": 99870.72,
-  "parti": 49871.15,
-  "partenza_parti": 50000.0,
-  "quante": 5,
+  "parti": 39871.15,
+  "partenza_parti": 40000.0,
+  "quante": 4,
   "contanti": 40128.86,
   "spy": {
    "pct": -0.43,
@@ -18,26 +18,26 @@
   "passato": [
    {
     "periodo": "2016-2024",
-    "annuo": 16.6,
+    "annuo": 18.0,
     "spy_annuo": 14.4,
-    "discesa": -24.0,
+    "discesa": -27.9,
     "spy_discesa": -33.7,
     "rende_piu": true,
     "discesa_non_peggiore": true
    },
    {
     "periodo": "2025-2026",
-    "annuo": 16.7,
+    "annuo": 18.8,
     "spy_annuo": 11.1,
-    "discesa": -15.2,
+    "discesa": -18.7,
     "spy_discesa": -18.8,
     "rende_piu": true,
     "discesa_non_peggiore": true
    }
   ],
   "leva": 2.0,
-  "debito_parti": 9871.14,
-  "interessi_al_giorno": 1.85
+  "debito_parti": 19871.14,
+  "interessi_al_giorno": 3.73
  },
  "parti": [
   {
@@ -221,11 +221,11 @@
      "discesa_non_peggiore": true
     }
    ],
-   "chiusa": null,
+   "chiusa": "2026-12-31",
    "prossima": {
-    "regola": "I titoli di Stato (IEF) negli ultimi 3 giorni di borsa del mese.",
-    "testo": "Tiene l'IEF fino al 31/12/2026: vende alle 15:40 di quel giorno. Poi di nuovo dal 26/1/2027 al 29/1/2027.",
-    "data": "2026-12-31"
+    "regola": "",
+    "testo": "Chiusa da te il 31/12/2026: non compra più, i suoi soldi restano fermi.",
+    "data": null
    },
    "uguale_a": []
   },

@@ -226,7 +226,7 @@ function TolteDalPaper() {
         </table>
       </div>
       <p className="cr-nota">
-        Feste, paura breve, fine mese e borsa agitata continuano sul secondo conto demo, insieme e a leva 2. Il conto «tutte insieme» le usa ancora per i suoi calcoli.
+        Feste, paura breve e borsa agitata continuano sul secondo conto demo, insieme e a leva 2; fine mese è tolta anche da lì. Il conto «tutte insieme» le usa ancora per i suoi calcoli.
       </p>
     </Pannello>
   );

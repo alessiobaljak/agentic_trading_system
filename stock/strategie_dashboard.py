@@ -36,9 +36,9 @@ DOVE_SONO_I_SOLDI = [
      "prove": [34], "capitale": 10_000, "parti": 1,
      "fonte": "stock/STATO.md, «La regola sul VIX sul conto demo» (13 dicembre 2026); tetto di 10.000 $ del 18 dicembre 2026"},
     {"posto": "Conto demo 2 (Alpaca)", "tipo": "demo",
-     "cosa": "Quattro parti da 10.000 $, una per prova, a leva 2 dal 22 dicembre 2026; la 56 è stata tolta il 23 dicembre. Il resto del conto non si usa.",
-     "prove": [20, 50, 88, 96], "capitale": 40_000, "parti": 4,
-     "fonte": "stock/demo2/README.md e stock/STATO.md (17, 18 e 23 dicembre 2026)"},
+     "cosa": "Tre parti da 10.000 $, una per prova, a leva 2 dal 22 dicembre 2026; la 56 è stata tolta il 23 dicembre, la 88 il 31. Il resto del conto non si usa.",
+     "prove": [20, 50, 96], "capitale": 30_000, "parti": 3,
+     "fonte": "stock/demo2/README.md e stock/STATO.md (17, 18, 23 e 31 dicembre 2026)"},
     {"posto": "Paper a tavolino", "tipo": "paper",
      "cosa": "Solo calcoli, nessun soldo: si seguono giorno per giorno. Le altre le ha tolte il proprietario il 31 dicembre 2026.",
      "prove": [153, 176, 224], "capitale": None, "parti": None,
@@ -232,7 +232,7 @@ def leggi_chiusi() -> tuple[dict[int, dict], dict]:
 
 def leggi_tolte() -> list[dict]:
     with (RADICE / "paper" / "confronto_spy.csv").open(encoding="utf-8", newline="") as h:
-        righe = {r["strategia"]: r for r in csv.DictReader(h) if r["posto"] == "paper"}
+        righe = {r["strategia"]: r for r in csv.DictReader(h) if r["posto"] == "tolta dal paper"}
     campi = ("annuo", "spy_annuo", "discesa", "spy_discesa")
     return ([{"pagina": str(n), **{k: float(righe[nome][k]) for k in campi}} for n, nome in TOLTE.items()]
             + [{"pagina": p, **dict(zip(campi, v))} for p, v in TOLTE_VERSIONI.items()])

@@ -4,8 +4,18 @@ from __future__ import annotations
 import json
 from datetime import date
 
+import pytest
+
 from stock import demo2_dashboard as D
 from stock.demo2 import esegui as E
+
+CHIUSE_VERE = dict(E.CHIUSE)
+
+
+@pytest.fixture(autouse=True)
+def solo_la_56_chiusa(monkeypatch):
+    """I test scritti prima del 31/12/2026 hanno la 88 aperta; quelli in fondo («chiusa anche la 88») usano E.CHIUSE vero."""
+    monkeypatch.setattr(E, "CHIUSE", {"56-incertezza": "2026-12-23"})
 
 
 def _giro_finto(cartella, prezzo_spy=600.0):
@@ -143,7 +153,7 @@ def test_passato_alla_leva_del_demo():
     assert p[20][0]["annuo"] == 16.8 and p[20][0]["spy_annuo"] == 14.4 and p[20][0]["rende_piu"] and p[20][0]["discesa_non_peggiore"]
     assert not p[88][0]["rende_piu"] and not p[56][0]["discesa_non_peggiore"]
     assert D.passato(leva=9) == {}
-    assert p["insieme"][0]["annuo"] == 16.6 and D.passato(gruppo=(20, 50, 56, 88, 96))["insieme"][0]["annuo"] == 17.0
+    assert p["insieme"][0]["annuo"] == 18.0 and D.passato(gruppo=(20, 50, 88, 96))["insieme"][0]["annuo"] == 16.6      # dal 31/12/2026: 20, 50 e 96
 
 
 def test_la_56_conta_finche_ha_quote():
@@ -152,3 +162,20 @@ def test_la_56_conta_finche_ha_quote():
     if per[56]["dentro"]:                                                      # lo stato salvato è quello consegnato alla macchina il 23/12
         assert d["conto"]["quante"] == 5 and "vende tutto al prossimo giro" in per[56]["prossima"]["testo"]
 
+
+def test_chiusa_anche_la_88(tmp_path, monkeypatch):
+    """«Togli anche dal demo quelle che non battono SPY» (31/12/2026): la scheda resta e lo dice; finché ha IEF conta, da vuota esce dal totale."""
+    monkeypatch.setattr(E, "CHIUSE", CHIUSE_VERE)
+    _giro_finto(tmp_path)
+    d = D.costruisci(tmp_path, oggi=date(2026, 12, 31))
+    per = {p["numero"]: p for p in d["parti"]}
+    assert set(per) == {20, 50, 56, 88, 96} and per[88]["chiusa"] == "2026-12-31" and per[88]["prossima"]["data"] is None
+    assert "Chiusa da te il 31/12/2026" in per[88]["prossima"]["testo"] and "non compra più" in per[88]["prossima"]["testo"]
+    assert d["conto"]["quante"] == 3 and d["conto"]["partenza_parti"] == 30_000 and d["conto"]["passato"][0]["annuo"] == 18.0
+    f = tmp_path / "stato.json"
+    stato = json.loads(f.read_text(encoding="utf-8"))
+    stato["parti"]["88-IEF-fine-mese"].update(contanti=-9_970.0, quote=210.0)
+    f.write_text(json.dumps(stato), encoding="utf-8")
+    d = D.costruisci(tmp_path, oggi=date(2026, 12, 31))
+    ief = next(p for p in d["parti"] if p["numero"] == 88)
+    assert d["conto"]["quante"] == 4 and "vende tutto al prossimo giro" in ief["prossima"]["testo"]

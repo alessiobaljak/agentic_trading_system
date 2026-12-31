@@ -69,7 +69,8 @@ assert set(STRATEGIE.values()) <= set(SIMBOLI)
 # Strategie chiuse dal proprietario, con il giorno. Restano nello stato (la storia non si perde) ma valgono sempre zero: al primo giro vendono tutto e
 # poi non comprano più; non si scaricano i dati che servono solo a loro; quando sono vuote i loro contanti non entrano nel prestito del gruppo.
 # 56: «Togli la 56» (23/12/2026), dopo il FAIL di stock/revisioni/2026-12-23-prove-020-050-056-096.md.
-CHIUSE = {"56-incertezza": "2026-12-23"}
+# 88: «Togli anche dal demo quelle che non battono SPY» (31/12/2026): a leva 2 fa 5,3% l'anno contro 13,8% dello SPY (stock/paper/CONFRONTO_SPY.md).
+CHIUSE = {"56-incertezza": "2026-12-23", "88-IEF-fine-mese": "2026-12-31"}
 assert set(CHIUSE) <= set(STRATEGIE)
 V20 = next(x for x in G20.griglia() if x["nome"] == A.V20["20-vigilia"])
 V50 = next(x for x in P50.VARIANTI if x["nome"] == A.V50["50-VIX9D"])

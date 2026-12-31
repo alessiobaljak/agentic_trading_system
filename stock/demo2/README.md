@@ -1,4 +1,8 @@
-# Secondo conto demo: 20-vigilia, 50-VIX9D, 88-IEF-fine-mese, 96-volatilità (56-incertezza chiusa)
+# Secondo conto demo: 20-vigilia, 50-VIX9D, 96-volatilità (56-incertezza e 88-IEF-fine-mese chiuse)
+
+> **31 dicembre 2026, «Togli anche dal demo quelle che non battono SPY»** (il proprietario): la 88 è in `CHIUSE`, con le stesse regole della 56 qui sotto. È
+> l'unica del demo che dal 2016 rende meno dello SPY a leva 2 (5,3% l'anno contro 13,8%). Con la parte vuota i suoi contanti non coprono più il debito delle
+> altre, quindi il prestito finto del gruppo sale. Sulla macchina vale da quando il proprietario rilancia l'installatore.
 
 > **23 dicembre 2026, «Togli la 56»** (il proprietario, dopo il FAIL di `stock/revisioni/2026-12-23-prove-020-050-056-096.md`): la 56 è in `CHIUSE`
 > (`esegui.py`). Vale sempre zero: al primo giro con il codice nuovo vende le sue quote, poi non compra più; i suoi dati (l'indice dei giornali, il VIX di

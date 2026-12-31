@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2026-12-31T10:49:30Z",
+ "aggiornato": "2026-12-31T10:52:35Z",
  "domande": [
   {
    "id": "paura-breve-demo",
@@ -50,6 +50,12 @@
  ],
  "daFareTitolo": "Piccole cose che puoi fare solo tu",
  "daFare": [
+  {
+   "titolo": "Installare sulla macchina il secondo demo senza i titoli di Stato",
+   "dove": "macchina, con i comandi in chat; non fra le 21:25 e le 21:55",
+   "tempo": "5 minuti",
+   "sblocca": "toglierli davvero dal demo: va fatto prima del 26 gennaio, meglio dopo aver risposto sulla paura a breve"
+  },
   {
    "titolo": "Mandare i link o le schermate dei video di Irimi Labs che mancano",
    "dove": "Instagram, con il tuo account",

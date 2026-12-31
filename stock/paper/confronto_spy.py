@@ -41,7 +41,9 @@ PAPER = {
 VUOTI_A_ZERO = {"20", "34", "35", "50", "56"}            # fuori dal mercato la serie vale zero: si mettono gli interessi
 NOTTE = {"13", "176"}
 VIX = ("prova_034/risultati/serie_nette.csv.gz", f"prova_034/{CHIUSO}")
-DEMO2 = {"20": "Le feste di borsa", "50": "La paura a breve", "88": "Titoli di Stato a fine mese", "96": "Fuori quando la borsa è agitata", "20+50+88+96": "Le quattro insieme"}
+DEMO2 = {"20": "Le feste di borsa", "50": "La paura a breve", "88": "Titoli di Stato a fine mese", "96": "Fuori quando la borsa è agitata", "20+50+96": "Le tre insieme"}
+# tolte dal proprietario il 31/12/2026: il confronto resta, ma non girano più
+TOLTA_DAL_DEMO, NEL_PAPER = {"88"}, {"153", "176"}
 
 
 def leggi(f: str, colonna: str) -> pd.Series:
@@ -122,9 +124,9 @@ def tabella() -> pd.DataFrame:
         a = pd.Series({f"{y}": float(r1[f"anno_{y}"] if y < 2025 else r2[f"anno_{y}"]) for y in range(2016, 2027)})
         n1, n2 = r1["giorni"], r2["giorni"]
         medio, sm = (((1 + r1[q]) ** (n1 / 252) * (1 + r2[q]) ** (n2 / 252)) ** (252 / (n1 + n2)) - 1 for q in ("annuo", "spy_annuo"))
-        righe.append(riga("demo 2", nome, "2", a, anni_spy, medio, sm, min(r1["discesa"], r2["discesa"]), min(r1["spy_discesa"], r2["spy_discesa"])))
+        righe.append(riga("tolta dal demo 2" if k in TOLTA_DAL_DEMO else "demo 2", nome, "2", a, anni_spy, medio, sm, min(r1["discesa"], r2["discesa"]), min(r1["spy_discesa"], r2["spy_discesa"])))
     for k, (nome, leva, _, _) in PAPER.items():
-        una("paper", nome, leva, S[k])
+        una("paper" if k in NEL_PAPER else "tolta dal paper", nome, leva, S[k])
     return pd.DataFrame(righe)
 
 

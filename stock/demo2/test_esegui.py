@@ -115,7 +115,7 @@ def nessuna_chiusa(monkeypatch):
 
 @pytest.fixture
 def con_la_56_chiusa(monkeypatch, nessuna_chiusa):
-    monkeypatch.setattr(E, "CHIUSE", CHIUSE_VERE)
+    monkeypatch.setattr(E, "CHIUSE", {"56-incertezza": "2026-12-23"})
 
 
 @pytest.fixture
@@ -803,8 +803,8 @@ def _dati_buoni():
     return {"SPY": spy, "VIX": v, "VIX9D": v - 1}
 
 
-def test_chiusa_solo_la_56():
-    assert CHIUSE_VERE == {"56-incertezza": "2026-12-23"}
+def test_chiuse_la_56_e_la_88():
+    assert CHIUSE_VERE == {"56-incertezza": "2026-12-23", "88-IEF-fine-mese": "2026-12-31"}
 
 
 def test_chiusa_vale_zero_senza_i_suoi_dati(con_la_56_chiusa, monkeypatch):
@@ -876,3 +876,58 @@ def test_chiusa_le_altre_tutte_ferme_si_dice_ancora(con_la_56_chiusa, tmp_path, 
     r = _giro(SessioneFinta(), tmp_path)
     assert "tutte le strategie su SPY ferme oggi" in _riga(r, "SPY")["stato"]
 
+
+# ------------------------------------------------------------------ le chiuse vere: 56 (23/12/2026) e 88 (31/12/2026)
+@pytest.fixture
+def chiuse_vere(monkeypatch, nessuna_chiusa):
+    monkeypatch.setattr(E, "CHIUSE", CHIUSE_VERE)
+
+
+def _stato_del_30_dicembre(tmp_path, ief=220.2):
+    """Come il conto del 30/12: 20 e 50 nello SPY, 88 nell'IEF con le quote fuori dal conto delle altre, 56 già vuota."""
+    parti = {s: {"simbolo": x, "capitale_iniziale": 10_000.0, "contanti": 10_000.0, "quote": 0.0} for s, x in E.STRATEGIE.items()}
+    for k in ("20-vigilia", "50-VIX9D"):
+        parti[k].update(contanti=-10_000.0, quote=40.0)
+    parti["88-IEF-fine-mese"].update(contanti=10_000.0 - ief * PREZZI["IEF"], quote=ief)
+    E.scrivi_stato({"creato": "x", "capitale_iniziale_conto": 100_000.0, "parti": parti, "pesi": {k: 1.0 for k in ("20-vigilia", "50-VIX9D", "88-IEF-fine-mese")},
+                    "decisioni_56": {}, "giri": {"2026-12-18": {}}, "in_volo": {}, "impronta_conto": E.impronta_conto("PA2SECONDO"),
+                    "interessi_fino_al": "2026-12-18"}, tmp_path / "stato.json")
+
+
+def test_chiusa_la_88_vende_tutto_l_ief_e_poi_non_compra_piu(chiuse_vere, tmp_path, monkeypatch):
+    """Anche in un giorno in cui la sua regola direbbe «dentro»: il giro vende tutto l'IEF, quello dopo non manda più ordini sull'IEF."""
+    _stato_del_30_dicembre(tmp_path)
+    monkeypatch.setattr(E, "quota_20", lambda cal, g: (1.0, "20"))
+    monkeypatch.setattr(E, "quota_50", lambda *a: (1.0, "50"))
+    monkeypatch.setattr(E, "quota_88", lambda cal, g: (1.0, "88: dentro la finestra"))
+    monkeypatch.setattr(E, "quota_96", lambda *a: (0.0, "96"))
+    monkeypatch.setattr(E, "controlla_fresco", lambda *a: None)
+    s = SessioneFinta(pos={"SPY": 80, "IEF": 220.2}, contante=40_000.0)
+    E.giro(cliente=E.Alpaca(s), dati={**_dati_buoni(), "errori": {}}, cartella=tmp_path, dormi=lambda x: None, stampa=lambda *a: None)
+    d = _stato(tmp_path)
+    ief = _post(s, "IEF")
+    assert len(ief) == 1 and ief[0][2]["side"] == "sell" and float(ief[0][2]["qty"]) == pytest.approx(220.2)
+    assert d["parti"]["88-IEF-fine-mese"]["quote"] == 0 and d["parti"]["88-IEF-fine-mese"]["contanti"] == pytest.approx(10_000, abs=15)
+    assert d["parti"]["20-vigilia"]["quote"] == pytest.approx(40, abs=0.1) and d["parti"]["50-VIX9D"]["quote"] == pytest.approx(40, abs=0.1)
+    fermi = d["parti"]["88-IEF-fine-mese"]["contanti"]
+    s.giorno = "2026-12-22"
+    E.giro(cliente=E.Alpaca(s), dati={**_dati_buoni(), "errori": {}}, cartella=tmp_path, dormi=lambda x: None, stampa=lambda *a: None)
+    d = _stato(tmp_path)
+    assert len(_post(s, "IEF")) == 1 and d["parti"]["88-IEF-fine-mese"]["quote"] == 0 and d["parti"]["88-IEF-fine-mese"]["contanti"] == fermi
+
+
+def test_chiusa_la_88_lo_spy_vecchio_ferma_solo_la_96(chiuse_vere, monkeypatch):
+    """La 88 non guarda più lo SPY di Yahoo: se non arriva resta a zero, non «ferma» con le quote di prima."""
+    g, adesso = pd.Timestamp("2026-12-21"), datetime(2026, 12, 21, 15, 40, tzinfo=NY)
+    dati = {k: v for k, v in _dati_buoni().items() if k != "SPY"}
+    pesi, note, _, errori, ferme = E.quote_strategie({**dati, "errori": {"SPY": "giu'"}}, g, adesso, {"pesi": {"88-IEF-fine-mese": 1.0}})
+    assert pesi["88-IEF-fine-mese"] == 0.0 and "88-IEF-fine-mese" not in ferme and "96-volatilità" in ferme and errori == []
+
+
+def test_chiusa_e_vuota_la_88_non_presta_piu(chiuse_vere):
+    parti = {s: {"simbolo": x, "capitale_iniziale": 10_000.0, "contanti": 10_000.0, "quote": 0.0} for s, x in E.STRATEGIE.items()}
+    for k in ("20-vigilia", "50-VIX9D", "96-volatilità"):
+        parti[k].update(contanti=-10_000.0, quote=40.0)
+    q, debito = E.interessi(parti, 1)
+    assert debito == pytest.approx(30_000) and set(q) == {"20-vigilia", "50-VIX9D", "96-volatilità"}
+    assert E.fonti_utili() == {"SPY", "IEF", "VIX9D", "VIX"}

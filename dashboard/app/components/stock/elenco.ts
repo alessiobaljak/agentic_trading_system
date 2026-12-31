@@ -53,7 +53,7 @@ export const TUTTE_LE_AZIONI: DefAzioni[] = [
   {
     ...base, ramo: 'azioni_demo2', pagina: 'demo2', linea: 'demo2', numero: null, tipo: 'demo', colore: 'var(--serie-11)', nelGrafico: true,
     breve: 'Secondo demo', nome: 'Più strategie a leva 2 sul secondo conto demo',
-    descrizione: 'Le strategie 20, 50, 88 e 96 insieme (la 56 è stata tolta il 23 dicembre 2026), 10.000 $ ciascuna a leva 2 (fino a 20.000 $ investiti, prestito finto al 6,75% l\'anno). Ordini veri sul secondo conto demo di Alpaca, un giro al giorno alle 15:33 di New York: soldi finti, prezzi veri.',
+    descrizione: 'Le strategie 20, 50 e 96 insieme (tolte la 56 il 23 dicembre 2026 e la 88 il 31), 10.000 $ ciascuna a leva 2 (fino a 20.000 $ investiti, prestito finto al 6,75% l\'anno). Ordini veri sul secondo conto demo di Alpaca, un giro al giorno alle 15:33 di New York: soldi finti, prezzi veri.',
   },
   {
     ...base, ramo: 'azioni_demo176', pagina: 'demo176', linea: '176-notte', numero: 176, tipo: 'demo', colore: 'var(--serie-14)', nelGrafico: false,
