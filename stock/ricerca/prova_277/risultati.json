@@ -1,0 +1,870 @@
+{
+ "info": [
+  {
+   "anno": 2016,
+   "annuncio": "2016-03-03",
+   "k": 46,
+   "entrata": "2016-03-10",
+   "nomi": 100,
+   "quotate": 34,
+   "private_o_non_quotate": 66,
+   "comprate_v1": 34,
+   "comprate_v2": 31,
+   "senza_barra": [],
+   "universo_a_caso": 3223,
+   "fasce": {
+    "3": 2,
+    "6": 1,
+    "7": 4,
+    "8": 3,
+    "9": 4,
+    "10": 20
+   }
+  },
+  {
+   "anno": 2017,
+   "annuncio": "2017-03-09",
+   "k": 302,
+   "entrata": "2017-03-16",
+   "nomi": 100,
+   "quotate": 39,
+   "private_o_non_quotate": 61,
+   "comprate_v1": 39,
+   "comprate_v2": 32,
+   "senza_barra": [],
+   "universo_a_caso": 3328,
+   "fasce": {
+    "2": 2,
+    "5": 1,
+    "6": 1,
+    "7": 3,
+    "8": 5,
+    "9": 3,
+    "10": 24
+   }
+  },
+  {
+   "anno": 2018,
+   "annuncio": "2018-02-15",
+   "k": 539,
+   "entrata": "2018-02-23",
+   "nomi": 100,
+   "quotate": 44,
+   "private_o_non_quotate": 56,
+   "comprate_v1": 44,
+   "comprate_v2": 37,
+   "senza_barra": [],
+   "universo_a_caso": 3401,
+   "fasce": {
+    "2": 2,
+    "6": 1,
+    "7": 3,
+    "8": 5,
+    "9": 4,
+    "10": 29
+   }
+  },
+  {
+   "anno": 2019,
+   "annuncio": "2019-02-14",
+   "k": 789,
+   "entrata": "2019-02-22",
+   "nomi": 100,
+   "quotate": 44,
+   "private_o_non_quotate": 56,
+   "comprate_v1": 44,
+   "comprate_v2": 36,
+   "senza_barra": [],
+   "universo_a_caso": 3466,
+   "fasce": {
+    "5": 1,
+    "7": 4,
+    "8": 7,
+    "9": 7,
+    "10": 25
+   }
+  },
+  {
+   "anno": 2020,
+   "annuncio": "2020-02-18",
+   "k": 1042,
+   "entrata": "2020-02-25",
+   "nomi": 100,
+   "quotate": 41,
+   "private_o_non_quotate": 59,
+   "comprate_v1": 41,
+   "comprate_v2": 38,
+   "senza_barra": [],
+   "universo_a_caso": 3538,
+   "fasce": {
+    "5": 1,
+    "7": 5,
+    "8": 6,
+    "9": 7,
+    "10": 22
+   }
+  },
+  {
+   "anno": 2021,
+   "annuncio": "2021-04-12",
+   "k": 1331,
+   "entrata": "2021-04-19",
+   "nomi": 100,
+   "quotate": 49,
+   "private_o_non_quotate": 51,
+   "comprate_v1": 49,
+   "comprate_v2": 31,
+   "senza_barra": [],
+   "universo_a_caso": 3914,
+   "fasce": {
+    "4": 1,
+    "7": 5,
+    "8": 3,
+    "9": 6,
+    "10": 34
+   }
+  },
+  {
+   "anno": 2022,
+   "annuncio": "2022-04-11",
+   "k": 1584,
+   "entrata": "2022-04-19",
+   "nomi": 100,
+   "quotate": 46,
+   "private_o_non_quotate": 54,
+   "comprate_v1": 46,
+   "comprate_v2": 38,
+   "senza_barra": [],
+   "universo_a_caso": 4156,
+   "fasce": {
+    "6": 1,
+    "7": 1,
+    "8": 6,
+    "9": 8,
+    "10": 30
+   }
+  },
+  {
+   "anno": 2023,
+   "annuncio": "2023-04-04",
+   "k": 1830,
+   "entrata": "2023-04-12",
+   "nomi": 100,
+   "quotate": 51,
+   "private_o_non_quotate": 49,
+   "comprate_v1": 51,
+   "comprate_v2": 39,
+   "senza_barra": [],
+   "universo_a_caso": 4080,
+   "fasce": {
+    "4": 1,
+    "7": 3,
+    "8": 5,
+    "9": 7,
+    "10": 35
+   }
+  },
+  {
+   "anno": 2024,
+   "annuncio": "2024-04-04",
+   "k": 2081,
+   "entrata": "2024-04-11",
+   "nomi": 100,
+   "quotate": 51,
+   "private_o_non_quotate": 49,
+   "comprate_v1": 51,
+   "comprate_v2": 47,
+   "senza_barra": [],
+   "universo_a_caso": 3986,
+   "fasce": {
+    "6": 2,
+    "7": 5,
+    "8": 3,
+    "9": 8,
+    "10": 33
+   }
+  }
+ ],
+ "sharpe_versioni": [
+  0.7232987135353823,
+  0.7600365492149042
+ ],
+ "sharpe_differenze": [
+  0.20620540466920462,
+  0.3030828094152348
+ ],
+ "V1": {
+  "finale": 37075.66664361633,
+  "totale": 2.7075666643616327,
+  "annuo": 0.1570278831950973,
+  "discesa": -0.39151164602609,
+  "sharpe_oltre": 0.7232987135353823,
+  "spese": 51.226473976940696,
+  "scambi": 453,
+  "uscite": [
+   [
+    "WFM",
+    "2017-08-25"
+   ],
+   [
+    "ULTI",
+    "2019-05-02"
+   ],
+   [
+    "RHT",
+    "2019-07-08"
+   ],
+   [
+    "PS",
+    "2021-04-05"
+   ],
+   [
+    "CTXS",
+    "2022-09-29"
+   ],
+   [
+    "XM",
+    "2023-06-27"
+   ],
+   [
+    "HZNP",
+    "2023-10-05"
+   ],
+   [
+    "NS",
+    "2024-05-02"
+   ]
+  ],
+  "anni": {
+   "2016": {
+    "rendimento": 0.13916086615538226,
+    "oltre_interessi_composto": 0.13600194008830413,
+    "somma_oltre": 0.13493231581791026,
+    "spy": 0.1199791065328295
+   },
+   "2017": {
+    "rendimento": 0.30804472335091804,
+    "oltre_interessi_composto": 0.2987275626239083,
+    "somma_oltre": 0.26398658461644,
+    "spy": 0.21705410278764337
+   },
+   "2018": {
+    "rendimento": -0.03629323480842328,
+    "oltre_interessi_composto": -0.05574916724757761,
+    "somma_oltre": -0.03882472143034496,
+    "spy": -0.04568988516136696
+   },
+   "2019": {
+    "rendimento": 0.2809769136060922,
+    "oltre_interessi_composto": 0.2601418722766735,
+    "somma_oltre": 0.2374597715859213,
+    "spy": 0.3122385066418827
+   },
+   "2020": {
+    "rendimento": 0.22246303230348707,
+    "oltre_interessi_composto": 0.2188586158928234,
+    "somma_oltre": 0.26710316160552516,
+    "spy": 0.18331618822874218
+   },
+   "2021": {
+    "rendimento": 0.24472341736612013,
+    "oltre_interessi_composto": 0.2442705375494365,
+    "somma_oltre": 0.23086921693308665,
+    "spy": 0.28728764904497917
+   },
+   "2022": {
+    "rendimento": -0.21388602499482812,
+    "oltre_interessi_composto": -0.2342209287498601,
+    "somma_oltre": -0.2193558626983202,
+    "spy": -0.18175368909662637
+   },
+   "2023": {
+    "rendimento": 0.38746903699385893,
+    "oltre_interessi_composto": 0.33589410745238,
+    "somma_oltre": 0.29012948614546175,
+    "spy": 0.26175809256215277
+   },
+   "2024": {
+    "rendimento": 0.2144445656950007,
+    "oltre_interessi_composto": 0.16349398069397214,
+    "somma_oltre": 0.15495107727370483,
+    "spy": 0.24886467926331535
+   }
+  },
+  "dalla_prima_entrata": {
+   "totale": 2.705639830259879,
+   "discesa": -0.39151164602609
+  },
+  "esame": {
+   "misure": {
+    "giorni": 2264,
+    "annuo_somma": 0.14706504395850045,
+    "annuo_composto": 0.13453123650667265,
+    "volatilita": 0.20332546043068045,
+    "sharpe": 0.7232987135353823,
+    "discesa_max": -0.3919117136654383,
+    "asimmetria": -0.7788105655490076,
+    "curtosi": 15.880363280925081,
+    "giorni_in_guadagno": 0.5490282685512368,
+    "media_per_notte": 0.0005835914442797636
+   },
+   "per_anno": {
+    "2016": 0.13493231581791026,
+    "2017": 0.265038323997382,
+    "2018": -0.038979401595406096,
+    "2019": 0.2374597715859213,
+    "2020": 0.2660474178837642,
+    "2021": 0.23086921693308665,
+    "2022": -0.22022979043815413,
+    "2023": 0.29245052203462546,
+    "2024": 0.15495107727370483
+   },
+   "per_anno_composto": {
+    "2016": 0.13557551138767931,
+    "2017": 0.2959816073967607,
+    "2018": -0.05469387049052499,
+    "2019": 0.25485587056479364,
+    "2020": 0.21806508891075427,
+    "2021": 0.24416049381956095,
+    "2022": -0.2295626742424176,
+    "2023": 0.31948828629650006,
+    "2024": 0.15559879837423596
+   },
+   "in_vigore": {
+    "ritardi": 20,
+    "rapporto": 1.111924794640323,
+    "giorni_efficaci": 2517,
+    "t_robusto": 2.285909486950713,
+    "probabilita": 0.9873772226396628,
+    "t_semplice": 2.1679818075112993
+   },
+   "controllo_65_ritardi": {
+    "ritardi": 65,
+    "rapporto": 1.4569555134192798,
+    "giorni_efficaci": 3299,
+    "t_robusto": 2.6170292702032936,
+    "probabilita": 0.9947944967092258,
+    "t_semplice": 2.1679818075112993
+   },
+   "esame": {
+    "anni_non_positivi": [
+     2018,
+     2022
+    ],
+    "motivi": [
+     "anni non positivi 2018,2022",
+     "t robusto 2.29 sotto 3"
+    ],
+    "sconto": {
+     "versioni": 2,
+     "probabilita": 0.9813527814233992,
+     "probabilita_senza": 0.9873772226396628
+    },
+    "passa_esame_e_confronto": false,
+    "oltre_i_contanti": true
+   },
+   "confronto_spy": {
+    "misure": {
+     "giorni": 2264,
+     "annuo_somma": 0.13102958393150682,
+     "annuo_composto": 0.12188975172658845,
+     "volatilita": 0.17843437365862586,
+     "sharpe": 0.7343292732497151,
+     "discesa_max": -0.33765051245502853,
+     "asimmetria": -0.5747408890775121,
+     "curtosi": 16.323162538023347,
+     "giorni_in_guadagno": 0.5490282685512368,
+     "media_per_notte": 0.0005199586663948684
+    },
+    "sharpe_piu_alto": false,
+    "probabilita_di_battere_lo_spy": 0.4863889119530442
+   }
+  },
+  "giudizio": {
+   "passa": false,
+   "motivi": [
+    "t robusto 2.29 sotto 3",
+    "2 anni in perdita (2018, 2022), al massimo 1"
+   ],
+   "anni_in_perdita": [
+    2018,
+    2022
+   ],
+   "scritta": "esame intero: no (t robusto 2.29 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)"
+  },
+  "differenza": {
+   "sharpe": 0.20620540466920462,
+   "sconto": {
+    "versioni": 2,
+    "probabilita": 0.6952902541190077,
+    "probabilita_senza": 0.7320956497495246
+   },
+   "annuo_somma": 0.016035460026993614,
+   "t": 0.6197062874768541,
+   "giorni_efficaci": 2276
+  },
+  "tronca": {
+   "giorni_efficaci": 2264,
+   "t": 2.1679818075112993,
+   "p": 0.9830870348424132,
+   "p_battere_spy": 0.4870911285377656
+  },
+  "anni_in_perdita_composti": [
+   2018,
+   2022
+  ],
+  "nomi_per_anno": [
+   34,
+   39,
+   44,
+   44,
+   41,
+   49,
+   46,
+   51,
+   51
+  ]
+ },
+ "V2": {
+  "finale": 39755.39470002249,
+  "totale": 2.9755394700022486,
+  "annuo": 0.1660501532389853,
+  "discesa": -0.3730755482821697,
+  "sharpe_oltre": 0.7600365492149042,
+  "spese": 48.31438329674163,
+  "scambi": 363,
+  "uscite": [
+   [
+    "WFM",
+    "2017-08-25"
+   ],
+   [
+    "ULTI",
+    "2019-05-02"
+   ],
+   [
+    "CTXS",
+    "2022-09-29"
+   ],
+   [
+    "HZNP",
+    "2023-10-05"
+   ],
+   [
+    "NS",
+    "2024-05-02"
+   ]
+  ],
+  "anni": {
+   "2016": {
+    "rendimento": 0.13777557576756094,
+    "oltre_interessi_composto": 0.13461664970048282,
+    "somma_oltre": 0.13380350146806513,
+    "spy": 0.1199791065328295
+   },
+   "2017": {
+    "rendimento": 0.30133828776295046,
+    "oltre_interessi_composto": 0.29202112703594074,
+    "somma_oltre": 0.25886561359011484,
+    "spy": 0.21705410278764337
+   },
+   "2018": {
+    "rendimento": -0.017388687311747697,
+    "oltre_interessi_composto": -0.03684461975090203,
+    "somma_oltre": -0.01870533110921295,
+    "spy": -0.04568988516136696
+   },
+   "2019": {
+    "rendimento": 0.292470643843171,
+    "oltre_interessi_composto": 0.2716356025137523,
+    "somma_oltre": 0.24623339655444174,
+    "spy": 0.3122385066418827
+   },
+   "2020": {
+    "rendimento": 0.2346978530604682,
+    "oltre_interessi_composto": 0.23109343664980453,
+    "somma_oltre": 0.27447233263169457,
+    "spy": 0.18331618822874218
+   },
+   "2021": {
+    "rendimento": 0.3218108419984358,
+    "oltre_interessi_composto": 0.32135796218175217,
+    "somma_oltre": 0.2919524225884265,
+    "spy": 0.28728764904497917
+   },
+   "2022": {
+    "rendimento": -0.25256307028673286,
+    "oltre_interessi_composto": -0.27289797404176486,
+    "somma_oltre": -0.26952042319331715,
+    "spy": -0.18175368909662637
+   },
+   "2023": {
+    "rendimento": 0.4261656471656481,
+    "oltre_interessi_composto": 0.3745907176241692,
+    "somma_oltre": 0.3184137550309326,
+    "spy": 0.26175809256215277
+   },
+   "2024": {
+    "rendimento": 0.215268614380705,
+    "oltre_interessi_composto": 0.16431802937967643,
+    "somma_oltre": 0.1563510130818182,
+    "spy": 0.24886467926331535
+   }
+  },
+  "dalla_prima_entrata": {
+   "totale": 2.973473369587305,
+   "discesa": -0.3730755482821697
+  },
+  "esame": {
+   "misure": {
+    "giorni": 2264,
+    "annuo_somma": 0.15492504537192,
+    "annuo_composto": 0.14337880326857655,
+    "volatilita": 0.20383894107717992,
+    "sharpe": 0.7600365492149042,
+    "discesa_max": -0.3735283976369449,
+    "asimmetria": -0.6925438364156842,
+    "curtosi": 14.821833890261619,
+    "giorni_in_guadagno": 0.5521201413427562,
+    "media_per_notte": 0.0006147819260790477
+   },
+   "per_anno": {
+    "2016": 0.13380350146806513,
+    "2017": 0.25989695069605157,
+    "2018": -0.018779854340723757,
+    "2019": 0.24623339655444174,
+    "2020": 0.2733874617517274,
+    "2021": 0.2919524225884265,
+    "2022": -0.27059420973990406,
+    "2023": 0.32096106507118005,
+    "2024": 0.1563510130818182
+   },
+   "per_anno_composto": {
+    "2016": 0.1341945373015645,
+    "2017": 0.2893366703631117,
+    "2018": -0.03614887483279561,
+    "2019": 0.26611592930087946,
+    "2020": 0.23025641375859962,
+    "2021": 0.32121317328345067,
+    "2022": -0.2674699690078869,
+    "2023": 0.3562960695968631,
+    "2024": 0.1563832433360961
+   },
+   "in_vigore": {
+    "ritardi": 20,
+    "rapporto": 1.1561285241878512,
+    "giorni_efficaci": 2617,
+    "t_robusto": 2.449266646337388,
+    "probabilita": 0.9918024793844384,
+    "t_semplice": 2.278098081617802
+   },
+   "controllo_65_ritardi": {
+    "ritardi": 65,
+    "rapporto": 1.433883883254715,
+    "giorni_efficaci": 3246,
+    "t_robusto": 2.7277744978762635,
+    "probabilita": 0.9962412486749457,
+    "t_semplice": 2.278098081617802
+   },
+   "esame": {
+    "anni_non_positivi": [
+     2018,
+     2022
+    ],
+    "motivi": [
+     "anni non positivi 2018,2022",
+     "t robusto 2.45 sotto 3"
+    ],
+    "sconto": {
+     "versioni": 2,
+     "probabilita": 0.9858302209496894,
+     "probabilita_senza": 0.9918024793844384
+    },
+    "passa_esame_e_confronto": false,
+    "oltre_i_contanti": true
+   },
+   "confronto_spy": {
+    "misure": {
+     "giorni": 2264,
+     "annuo_somma": 0.13102958393150682,
+     "annuo_composto": 0.12188975172658845,
+     "volatilita": 0.17843437365862586,
+     "sharpe": 0.7343292732497151,
+     "discesa_max": -0.33765051245502853,
+     "asimmetria": -0.5747408890775121,
+     "curtosi": 16.323162538023347,
+     "giorni_in_guadagno": 0.5490282685512368,
+     "media_per_notte": 0.0005199586663948684
+    },
+    "sharpe_piu_alto": true,
+    "probabilita_di_battere_lo_spy": 0.5323494010635067
+   }
+  },
+  "giudizio": {
+   "passa": false,
+   "motivi": [
+    "t robusto 2.45 sotto 3",
+    "2 anni in perdita (2018, 2022), al massimo 1"
+   ],
+   "anni_in_perdita": [
+    2018,
+    2022
+   ],
+   "scritta": "esame intero: no (t robusto 2.45 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)"
+  },
+  "differenza": {
+   "sharpe": 0.3030828094152348,
+   "sconto": {
+    "versioni": 2,
+    "probabilita": 0.7883527223590738,
+    "probabilita_senza": 0.8288954325951201
+   },
+   "annuo_somma": 0.023895461440413147,
+   "t": 0.9509866405552752,
+   "giorni_efficaci": 2481
+  },
+  "tronca": {
+   "giorni_efficaci": 2264,
+   "t": 2.278098081617802,
+   "p": 0.9871994096004179,
+   "p_battere_spy": 0.5300922015301155
+  },
+  "anni_in_perdita_composti": [
+   2018,
+   2022
+  ],
+  "nomi_per_anno": [
+   31,
+   32,
+   37,
+   36,
+   38,
+   31,
+   38,
+   39,
+   47
+  ]
+ },
+ "SPY": {
+  "finale": 33525.406797834905,
+  "totale": 2.3525406797834907,
+  "annuo": 0.14413700162189458,
+  "discesa": -0.337172555955769,
+  "sharpe_oltre": 0.7343292732497151,
+  "spese": 0.0,
+  "scambi": 0,
+  "uscite": [],
+  "anni": {
+   "2016": {
+    "rendimento": 0.1199791065328295,
+    "oltre_interessi_composto": 0.11682018046575138,
+    "somma_oltre": 0.11869304006671337,
+    "spy": 0.1199791065328295
+   },
+   "2017": {
+    "rendimento": 0.21705410278764337,
+    "oltre_interessi_composto": 0.20773694206063364,
+    "somma_oltre": 0.18949282422049765,
+    "spy": 0.21705410278764337
+   },
+   "2018": {
+    "rendimento": -0.04568988516136696,
+    "oltre_interessi_composto": -0.0651458176005213,
+    "somma_oltre": -0.05158702921591782,
+    "spy": -0.04568988516136696
+   },
+   "2019": {
+    "rendimento": 0.3122385066418827,
+    "oltre_interessi_composto": 0.29140346531246397,
+    "somma_oltre": 0.2590717613541946,
+    "spy": 0.3122385066418827
+   },
+   "2020": {
+    "rendimento": 0.18331618822874218,
+    "oltre_interessi_composto": 0.17971177181807851,
+    "somma_oltre": 0.22109388843311661,
+    "spy": 0.18331618822874218
+   },
+   "2021": {
+    "rendimento": 0.28728764904497917,
+    "oltre_interessi_composto": 0.28683476922829554,
+    "somma_oltre": 0.26062023687321256,
+    "spy": 0.28728764904497917
+   },
+   "2022": {
+    "rendimento": -0.18175368909662637,
+    "oltre_interessi_composto": -0.20208859285165837,
+    "somma_oltre": -0.19147463085540745,
+    "spy": -0.18175368909662637
+   },
+   "2023": {
+    "rendimento": 0.26175809256215277,
+    "oltre_interessi_composto": 0.21018316302067386,
+    "somma_oltre": 0.1907603509469971,
+    "spy": 0.26175809256215277
+   },
+   "2024": {
+    "rendimento": 0.24886467926331535,
+    "oltre_interessi_composto": 0.1979140942622868,
+    "somma_oltre": 0.18051597889457524,
+    "spy": 0.24886467926331535
+   }
+  },
+  "dalla_prima_entrata": {
+   "totale": 2.428037732222648,
+   "discesa": -0.3371725559557689
+  }
+ },
+ "a_caso": {
+  "giri": 1000,
+  "seme": 277,
+  "quota_che_passa_il_criterio_1": 0.0,
+  "quota_con_rendimento_non_sotto_V1": 0.015,
+  "quota_con_rendimento_sopra_spy": 0.053,
+  "quota_con_discesa_non_peggiore": 0.004,
+  "rendimento_mediano": 1.5648506361879673,
+  "rendimento_95": 2.3791338321868705,
+  "discesa_mediana": -0.3993435691742228
+ },
+ "settori": {
+  "2016": {
+   "Information Technology": 0.265,
+   "Financial Services & Insurance": 0.206,
+   "Retail": 0.147,
+   "Hospitality": 0.118,
+   "Biotechnology & Pharmaceuticals": 0.059,
+   "Advertising & Marketing": 0.029,
+   "Construction & Real Estate": 0.029,
+   "Transportation": 0.029,
+   "Manufacturing & Production": 0.029,
+   "Electronics": 0.029,
+   "Media": 0.029,
+   "Professional Services": 0.029
+  },
+  "2017": {
+   "Information Technology": 0.282,
+   "Financial Services & Insurance": 0.179,
+   "Retail": 0.128,
+   "Hospitality": 0.103,
+   "Transportation": 0.077,
+   "Biotechnology & Pharmaceuticals": 0.051,
+   "Manufacturing & Production": 0.026,
+   "Construction & Real Estate": 0.026,
+   "Media": 0.026,
+   "Electronics": 0.026,
+   "Professional Services": 0.026,
+   "Education & Training": 0.026,
+   "Telecommunications": 0.026
+  },
+  "2018": {
+   "Information Technology": 0.227,
+   "Financial Services & Insurance": 0.205,
+   "Hospitality": 0.091,
+   "Retail": 0.091,
+   "Biotechnology & Pharmaceuticals": 0.068,
+   "Telecommunications": 0.068,
+   "Transportation": 0.068,
+   "Manufacturing & Production": 0.045,
+   "Construction & Real Estate": 0.023,
+   "Electronics": 0.023,
+   "Professional Services": 0.023,
+   "Health Care": 0.023,
+   "Advertising & Marketing": 0.023,
+   "Media": 0.023
+  },
+  "2019": {
+   "Information Technology": 0.341,
+   "Financial Services & Insurance": 0.205,
+   "Hospitality": 0.091,
+   "Biotechnology & Pharmaceuticals": 0.068,
+   "Telecommunications": 0.045,
+   "Transportation": 0.045,
+   "Manufacturing & Production": 0.023,
+   "Real Estate": 0.023,
+   "Retail": 0.023,
+   "Health Care": 0.023,
+   "Professional Services": 0.023,
+   "Education & Training": 0.023,
+   "Electronics": 0.023,
+   "Advertising & Marketing": 0.023,
+   "Media": 0.023
+  },
+  "2020": {
+   "Information Technology": 0.341,
+   "Financial Services & Insurance": 0.22,
+   "Hospitality": 0.098,
+   "Biotechnology & Pharmaceuticals": 0.073,
+   "Telecommunications": 0.049,
+   "Transportation": 0.049,
+   "Manufacturing & Production": 0.024,
+   "Real Estate": 0.024,
+   "Retail": 0.024,
+   "Professional Services": 0.024,
+   "Education & Training": 0.024,
+   "Electronics": 0.024,
+   "Health Care": 0.024
+  },
+  "2021": {
+   "Information Technology": 0.306,
+   "Financial Services & Insurance": 0.204,
+   "Hospitality": 0.082,
+   "Biotechnology & Pharmaceuticals": 0.082,
+   "Retail": 0.061,
+   "Real Estate": 0.041,
+   "Telecommunications": 0.041,
+   "Professional Services": 0.041,
+   "Manufacturing & Production": 0.041,
+   "Education & Training": 0.02,
+   "Electronics": 0.02,
+   "Construction": 0.02,
+   "Aerospace": 0.02,
+   "Transportation": 0.02
+  },
+  "2022": {
+   "Information Technology": 0.391,
+   "Financial Services & Insurance": 0.196,
+   "Hospitality": 0.087,
+   "Retail": 0.043,
+   "Telecommunications": 0.043,
+   "Real Estate": 0.043,
+   "Biotechnology & Pharmaceuticals": 0.043,
+   "Manufacturing & Production": 0.043,
+   "Professional Services": 0.022,
+   "Construction": 0.022,
+   "Health Care": 0.022,
+   "Industrial Services": 0.022,
+   "Transportation": 0.022
+  },
+  "2023": {
+   "Information Technology": 0.314,
+   "Financial Services & Insurance": 0.275,
+   "Hospitality": 0.078,
+   "Biotechnology & Pharmaceuticals": 0.078,
+   "Professional Services": 0.039,
+   "Retail": 0.039,
+   "Construction": 0.039,
+   "Manufacturing & Production": 0.039,
+   "Telecommunications": 0.02,
+   "Real Estate": 0.02,
+   "Health Care": 0.02,
+   "Industrial Services": 0.02,
+   "Transportation": 0.02
+  },
+  "2024": {
+   "Financial Services & Insurance": 0.275,
+   "Information Technology": 0.235,
+   "Hospitality": 0.098,
+   "Professional Services": 0.059,
+   "Biotechnology & Pharmaceuticals": 0.059,
+   "Retail": 0.059,
+   "Real Estate": 0.039,
+   "Industrial Services": 0.039,
+   "Manufacturing & Production": 0.039,
+   "Electronics": 0.02,
+   "Telecommunications": 0.02,
+   "Construction": 0.02,
+   "Health Care": 0.02,
+   "Transportation": 0.02
+  }
+ }
+}

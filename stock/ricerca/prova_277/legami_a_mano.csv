@@ -1,0 +1,211 @@
+nome;anni;simbolo;motivo_se_fuori
+AT&T;tutti;T;
+AbbVie;tutti;ABBV;
+Accenture;tutti;ACN;
+Activision Blizzard;tutti;ATVI;
+Adobe;tutti;ADBE;
+Aflac;tutti;AFL;
+Alight;tutti;ALIT;
+Ally Financial;tutti;ALLY;
+Alphabet;tutti;GOOGL;
+American Express;tutti;AXP;
+Atlassian;tutti;TEAM;
+Autodesk;tutti;ADSK;
+Bank of America;tutti;BAC;
+Box, Inc.;tutti;BOX;
+Bread Financial Holdings;tutti;BFH;
+Bright Horizons Family Solutions;tutti;BFAM;
+Build-A-Bear Workshop;tutti;BBW;
+Burlington Stores;tutti;BURL;
+CarMax;tutti;KMX;
+Cadence Design Systems;tutti;CDNS;
+Camden Property Trust;tutti;CPT;
+Capital One Financial;tutti;COF;
+Cheesecake Factory;tutti;CAKE;
+Cisco Systems;tutti;CSCO;
+Citrix Systems;tutti;CTXS;
+Comcast;tutti;CMCSA;
+Credit Acceptance;tutti;CACC;
+CrowdStrike Holdings;tutti;CRWD;
+Delta Air Lines;tutti;DAL;
+Devon Energy;tutti;DVN;
+Discover;tutti;DFS;
+Dow;tutti;DOW;
+Dropbox;2019,2020;DBX;
+Dropbox;2018;;non ancora quotata alla data di annuncio (quotazione di marzo 2018)
+Elevance Health;tutti;ELV;
+Encompass Health - Home Health & Hospice;2018,2019,2020;EHC;
+Encompass Health - Home Health & Hospice;2016,2017;;controllata, la capogruppo di allora (HealthSouth) non e' nominata
+FactSet Research Systems;tutti;FDS;
+FedEx;tutti;FDX;
+First American Corp.;tutti;FAF;
+First American Financial;tutti;FAF;
+General Mills;tutti;GIS;
+GoDaddy;tutti;GDDY;
+Goldman Sachs Group;tutti;GS;
+HP;tutti;HPQ;
+Hewlett Packard Enterprise;tutti;HPE;
+Hilton Worldwide Holdings;tutti;HLT;
+Horizon Therapeutics;tutti;HZNP;
+HubSpot;tutti;HUBS;
+Hyatt Hotels;tutti;H;
+IHG Hotels & Resorts;tutti;IHG;
+International Business Machines;tutti;IBM;
+Intuit;tutti;INTU;
+Jamf;tutti;JAMF;
+Keysight Technologies;tutti;KEYS;
+L3Harris Technologies;tutti;LHX;
+MSD;tutti;MRK;
+Marriott International;tutti;MAR;
+Mastercard;tutti;MA;
+MetLife;tutti;MET;
+NetApp;tutti;NTAP;
+Nordstrom;tutti;JWN;
+Novo Nordisk;tutti;NVO;
+NuStar Energy;tutti;NS;
+Nutanix;tutti;NTNX;
+Nvidia;tutti;NVDA;
+Pinnacle Financial Partners;tutti;PNFP;
+Pluralsight;tutti;PS;
+Progressive;tutti;PGR;
+PulteGroup;tutti;PHM;
+Qualtrics International;tutti;XM;
+Rackspace Technology;2017;;uscita dalla borsa nel novembre 2016, prima dell'annuncio
+Red Hat;2019;RHT;
+Red Hat;2020,2021,2022,2023;;controllata di IBM, capogruppo non nominata
+Regeneron Pharmaceuticals;tutti;REGN;
+Robert Half;tutti;RHI;
+Rocket Companies;tutti;RKT;
+Salesforce;tutti;CRM;
+ServiceNow;tutti;NOW;
+Splunk;tutti;SPLK;
+Stryker;tutti;SYK;
+Synchrony Financial;tutti;SYF;
+T-Mobile US;tutti;TMUS;
+Target;tutti;TGT;
+The Container Store;tutti;TCS;
+Tri Pointe Homes;tutti;TPH;
+Twilio;tutti;TWLO;
+Ultimate Software;2015,2016,2017,2018,2019;ULTI;
+Ultimate Software;2020;;uscita dalla borsa nel maggio 2019
+VMware;tutti;VMW;
+Vertex Pharmaceuticals;tutti;VRTX;
+Visa;tutti;V;
+W.W. Grainger;tutti;GWW;
+Walmart;tutti;WMT;
+Whole Foods Market;tutti;WFM;
+Workday;tutti;WDAY;
+Workiva;tutti;WK;
+X (Twitter);tutti;TWTR;
+Zillow Group;tutti;Z;
+ARI;tutti;;privata
+Acuity;tutti;;privata (mutua assicuratrice, non Acuity Brands)
+Allianz Life Insurance;tutti;;controllata, capogruppo senza azioni in una borsa degli Stati Uniti
+Alston & Bird;tutti;;privata
+Altar'd State;tutti;;privata
+American Fidelity Assurance Company;tutti;;privata
+Arnold & Porter;tutti;;privata
+Arthrex;tutti;;privata
+Atlantic Health System;tutti;;non quotata (sanita')
+Aya Healthcare;tutti;;privata
+Bain & Company;tutti;;privata
+Baird;tutti;;privata
+Baker Donelson;tutti;;privata
+Baptist Health South Florida;tutti;;non quotata (sanita')
+BayCare Health System;tutti;;non quotata (sanita')
+Bell Bank;tutti;;privata
+Blue Shield of California;tutti;;non quotata
+Boston Consulting Group;tutti;;privata
+Brightview Senior Living;tutti;;privata (non BrightView Holdings)
+Burns & McDonnell;tutti;;privata
+CHG Healthcare Services;tutti;;privata
+Children's Healthcare of Atlanta;tutti;;non quotata (sanita')
+Cooley;tutti;;privata
+CoverMyMeds;tutti;;controllata, capogruppo non nominata
+Cox Enterprises;tutti;;privata
+Crowe;tutti;;privata
+Crowe Horwath;tutti;;privata
+Custom Ink;tutti;;privata
+DHL Group;tutti;;azioni solo fuori borsa negli Stati Uniti
+David Weekley Homes;tutti;;privata
+Deloitte;tutti;;privata
+EY;tutti;;privata
+Ernst & Young LLP;tutti;;privata
+Experian;tutti;;azioni solo fuori borsa negli Stati Uniti
+Farmers Insurance Exchange;tutti;;non quotata (mutua)
+Fast Enterprises;tutti;;privata
+Four Seasons Hotels;tutti;;privata
+Genentech;tutti;;controllata, capogruppo non nominata
+Hilcorp Energy;tutti;;privata
+Hilti;tutti;;privata
+Houston Methodist;tutti;;non quotata (sanita')
+Hyland;tutti;;privata
+IKEA Holding U.S.;tutti;;privata
+JM Family Enterprises;tutti;;privata
+Jackson Healthcare;tutti;;privata
+Jones Financial (Edward Jones);tutti;;non quotata
+KPMG;tutti;;privata
+Kettering Health Network;tutti;;non quotata (sanita')
+Kimley-Horn;tutti;;privata
+Kimpton Hotels & Restaurants;tutti;;controllata, capogruppo non nominata
+Kronos;tutti;;privata
+L.L.Bean;tutti;;privata
+Mars;tutti;;privata
+Mayo Clinic;tutti;;non quotata (sanita')
+Meridian Health;tutti;;non quotata (sanita')
+Methodist Le Bonheur Healthcare;tutti;;non quotata (sanita')
+Modern Technology Solutions;tutti;;privata
+Mutual of Omaha;tutti;;non quotata (mutua)
+Nationwide;tutti;;non quotata (mutua)
+Navy Federal Credit Union;tutti;;non quotata (cooperativa)
+New American Funding;tutti;;privata
+Northwell Health;tutti;;non quotata (sanita')
+Nugget Market;tutti;;privata
+O.C. Tanner;tutti;;privata
+OhioHealth;tutti;;non quotata (sanita')
+Oliver Wyman Group;tutti;;controllata, capogruppo non nominata
+Orrick;tutti;;privata
+PCL Construction;tutti;;privata
+Panda Restaurant Group;tutti;;privata
+Patagonia;tutti;;privata
+Perkins Coie;tutti;;privata
+Plante Moran;tutti;;privata
+Power Home Remodeling;tutti;;privata
+Protiviti;tutti;;controllata, capogruppo non nominata
+Publicis Sapient;tutti;;controllata, capogruppo senza azioni in una borsa degli Stati Uniti
+Publix Super Markets;tutti;;azioni non quotate in borsa
+PwC;tutti;;privata
+Quicken Loans;tutti;;privata
+QuikTrip;tutti;;privata
+RSM US LLP;tutti;;privata
+Recreational Equipment, Inc. (REI);tutti;;non quotata (cooperativa)
+Riot Games;tutti;;controllata, capogruppo non nominata
+Roche Diagnostics;tutti;;controllata, capogruppo senza azioni in una borsa degli Stati Uniti
+Ryan;tutti;;privata
+SAP America;tutti;SAP;
+SAS;tutti;;privata
+Scripps Health;tutti;;non quotata (sanita')
+Sheetz;tutti;;privata
+Slalom;tutti;;privata
+Southern Ohio Medical Center;tutti;;non quotata (sanita')
+St. Jude Children's Research Hospital;tutti;;non quotata (sanita')
+TDIndustries;tutti;;privata
+TEKsystems;tutti;;privata
+TP;tutti;;azioni solo fuori borsa negli Stati Uniti
+Tanium;tutti;;privata
+Texas Health Resources;tutti;;non quotata (sanita')
+The Breakers Palm Beach;tutti;;privata
+The Wonderful Company;tutti;;privata
+Total Quality Logistics;tutti;;privata
+Trek Bicycle;tutti;;privata
+TriNet;tutti;;non usata
+UKG;tutti;;privata
+United Services Automobile Assn.;tutti;;non quotata
+Veterans United Home Loans;tutti;;privata
+Vizient;tutti;;privata
+W. L. Gore & Associates;tutti;;privata
+Wegmans Food Markets;tutti;;privata
+Wellstar Health System;tutti;;non quotata (sanita')
+West Monroe Partners;tutti;;privata
+World Wide Technology;tutti;;privata
+Zappos.com;tutti;;controllata, capogruppo non nominata

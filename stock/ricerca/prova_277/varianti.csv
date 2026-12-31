@@ -1,0 +1,3 @@
+ora_utc,prova,variante,parametri,impronta,scala,seme,giorni,totale,discesa,sharpe_oltre,spese_dollari,esito,note
+2026-12-31 04:04:21,277,V1,"tutta la classifica quotata, quote uguali, cambio annuale, entrata 5 giorni di borsa dopo",98dd34f6b0,giorno,277,2264,2.7076,-0.3915,0.7233,51.23,"esame intero: no (t robusto 2.29 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",
+2026-12-31 04:04:21,277,V2,"solo presenti anche l anno prima, quote uguali, cambio annuale, entrata 5 giorni di borsa dopo",69d4b92fbc,giorno,277,2264,2.9755,-0.3731,0.76,48.31,"esame intero: no (t robusto 2.45 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",

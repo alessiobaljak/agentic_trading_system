@@ -13540,9 +13540,14 @@
   {
    "numero": 277,
    "nome": "Comprare le società dove i dipendenti si trovano meglio",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D (15,7% contro 14,4% l'anno, ma scende di più e perde nel 2018 e nel 2022: il vantaggio può essere fortuna)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
