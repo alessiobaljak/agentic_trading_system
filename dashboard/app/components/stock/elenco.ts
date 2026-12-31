@@ -48,12 +48,12 @@ const demo2 = (numero: number, breve: string, nome: string, colore: number, desc
 
 /**
  * Le pagine tolte dal paper dal proprietario il 31 dicembre 2026 («Togli dal paper quelle che non battono SPY»): non stanno più in Strategie né in
- * Dettagli; definizione, giorni e passato restano, e si vedono in Archivio, «Spente da te». La 153 per la regola «nessun anno in perdita». Le stesse linee
- * sono in stock/paper/ordine.py (FERMATE).
+ * Dettagli; definizione, giorni e passato restano, e si vedono in Archivio, «Spente da te». La 153 e la 224 per la regola «nessun anno in perdita». Le stesse
+ * linee sono in stock/paper/ordine.py (FERMATE; la 224 in MAI_PARTITE).
  */
-const TOLTE = ['13', '13x2', '20', '35', '50', '56', '60', '60x2', '61', '61veloce', '88', '96', '116', '153'];
-/** Le schede del secondo conto demo spente lo stesso giorno per gli anni in perdita (CHIUSE in stock/demo2/esegui.py): il loro risultato resta in Archivio. */
-const SPENTE_DEMO = ['demo50', 'demo96'];
+const TOLTE = ['13', '13x2', '20', '35', '50', '56', '60', '60x2', '61', '61veloce', '88', '96', '116', '153', '224'];
+/** Le schede dei conti demo spente lo stesso giorno per gli anni in perdita (CHIUSE in stock/demo2/esegui.py, CHIUSA in stock/servizio/strategia_vix.py): il risultato resta in Archivio. */
+const SPENTE_DEMO = ['demo1', 'demo20', 'demo50', 'demo96'];
 
 /** L'ordine e i colori sono fissi: un colore segue la sua strategia. */
 export const TUTTE_LE_AZIONI: DefAzioni[] = [

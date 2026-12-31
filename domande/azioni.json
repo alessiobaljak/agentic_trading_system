@@ -1,23 +1,21 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2026-12-31T12:31:34Z",
+ "aggiornato": "2026-12-31T12:37:41Z",
  "domande": [
   {
-   "id": "feste-e-insieme",
-   "titolo": "Spengo anche le feste e il conto tutte insieme?",
+   "id": "notte-spese-vere",
+   "titolo": "Spengo anche la notte con il modello?",
    "del": "2026-12-31",
-   "testo": "Le cinque della tabella del 31 dicembre battevano la borsa, ma nessuna è sempre in guadagno. Queste due hanno perso nel 2022, quindi non rispettano la tua regola.",
+   "testo": "È l'unica strategia rimasta accesa, solo calcolata. Con le spese scritte nel suo esame il 2018 è in guadagno (+6,5%), ma con le commissioni vere di Alpaca, conosciute dopo, è in perdita (−5,8%).",
    "punti": [
-    "Le feste a leva 2: 2022 −8,9%, tutti gli altri anni dal 2016 in guadagno.",
-    "Il conto tutte insieme: 2022 −10,3%, tutti gli altri anni dal 2016 in guadagno.",
-    "Resterebbero la notte con il modello e la regola sul VIX: sempre in guadagno dal 2021, in perdita solo nel 2018."
+    "Con le commissioni vere dal 2018: 19,4% l'anno contro il 13,1% della borsa, discesa peggiore −11,5% contro −33,7%.",
+    "Anche il 2019 è quasi zero: +1,4%, meno degli interessi. Dal 2020 ogni anno è in guadagno."
    ],
-   "consiglio": "Sì, spegnile: è la tua regola. Restano le due che dal 2021 non hanno mai perso.",
-   "seNo": "Restano accese tutte e quattro.",
+   "consiglio": "No, tienila come unica eccezione: non usa soldi, nemmeno finti sul demo, e spegnendola non misureremmo più niente in avanti.",
+   "seNo": "Resta accesa nel paper.",
    "opzioni": [
-    "Sì, spegni le feste e il conto tutte insieme",
-    "No, tienile accese tutte e quattro",
-    "Spegni tutte e quattro: conta anche il 2018"
+    "No, tieni accesa la notte con il modello",
+    "Sì, spegni anche la notte con il modello"
    ]
   },
   {
@@ -44,22 +42,16 @@
  "daFareTitolo": "Piccole cose che puoi fare solo tu",
  "daFare": [
   {
-   "titolo": "Installare sulla macchina il secondo demo con le strategie spente",
+   "titolo": "Installare sulla macchina i due demo con le strategie spente",
    "dove": "macchina, con i comandi in chat; non fra le 21:25 e le 21:55",
    "tempo": "5 minuti",
-   "sblocca": "vendere davvero sul demo la paura a breve, la borsa agitata e i titoli di Stato"
+   "sblocca": "vendere davvero le strategie spente: fino ad allora i demo continuano a comprare e vendere con le regole vecchie"
   },
   {
    "titolo": "Mandare i link o le schermate dei video di Irimi Labs che mancano",
    "dove": "Instagram, con il tuo account",
    "tempo": "5 minuti",
    "sblocca": "provare anche le strategie che Instagram non mostra senza account"
-  },
-  {
-   "titolo": "Controllare su Alpaca la vendita delle 42 quote di SPY del 18 dicembre",
-   "dove": "app di Alpaca, primo demo",
-   "tempo": "2 minuti",
-   "sblocca": "sapere se la regola sul VIX ha eseguito"
   },
   {
    "titolo": "Esportare le dichiarazioni del Senato",
@@ -78,32 +70,37 @@
   {
    "titolo": "Quali strategie accese con anni in perdita spengo?",
    "del": "2026-12-31",
-   "risposta": "Spegni tu, lascia solo quelle con tutti gli anni in positivo (in chat)",
-   "fatto": "Spente le tre con due o più anni in perdita: paura a breve, borsa agitata, SPY più titoli di Stato. Lo storico resta in Archivio."
+   "risposta": "Sì, togli dalla stock tutte quelle con anni in perdita (in chat)",
+   "fatto": "Spente SPY più titoli di Stato e il conto tutte insieme; sui demo la regola sul VIX, le feste, la paura a breve e la borsa agitata: vendono dopo l'installazione. Lo storico resta in Archivio.",
+   "id": "anni-in-perdita"
   },
   {
    "titolo": "Provo sul 2025-2026 il rimbalzo del Nasdaq con la leva 2?",
    "del": "2026-12-31",
    "risposta": "No, il rimbalzo del Nasdaq resta chiuso",
-   "fatto": "Resta chiuso: non si apre il 2025-2026 e non va nel paper."
+   "fatto": "Resta chiuso: non si apre il 2025-2026 e non va nel paper.",
+   "id": "nasdaq-leva-2"
   },
   {
    "titolo": "Tolgo dal demo anche la paura a breve?",
    "del": "2026-12-31",
    "risposta": "Sì, togli dal demo anche la paura a breve",
-   "fatto": "Spenta nel codice il 31 dicembre, dopo la conferma in chat; sul demo vende al primo giro dopo l'installazione."
+   "fatto": "Spenta insieme alle altre; vende al primo giro dopo l'installazione sulla macchina.",
+   "id": "paura-breve-demo"
   },
   {
    "titolo": "Accendo la notte fra azioni sul secondo demo?",
    "del": "2026-12-31",
    "risposta": "No, la notte fra azioni resta solo nel paper",
-   "fatto": "Resta com'è: solo nel paper, il codice per il demo non si accende."
+   "fatto": "Resta com'è: solo nel paper, il codice per il demo non si accende.",
+   "id": "notte-demo"
   },
   {
    "titolo": "Cancello un file doppione che ho creato per errore?",
    "del": "2026-12-31",
    "risposta": "Sì, cancella il file doppione VIXCLS.csv",
-   "fatto": "Cancellato il 31 dicembre, dopo aver controllato che era identico alla copia che serve."
+   "fatto": "Cancellato il 31 dicembre, dopo aver controllato che era identico alla copia che serve.",
+   "id": "file-doppione"
   },
   {
    "titolo": "Faccio correggere il controllo che ferma per errore i miei agenti?",

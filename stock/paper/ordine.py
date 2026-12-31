@@ -12,6 +12,9 @@ TOLTE = {"197-dieci", "197-dieci-spese", "197-dieci-netta", "197-dieci-netta-spe
 # Il QQQ serviva solo da confronto alla 35. Il conto insieme (224) le ricalcola da solo e il secondo demo non cambia.
 FERMATE = {"60-V1", "60-V5", "61-V1", "61-V2", "35-IBS-QQQ", "QQQ", "20-vigilia", "50-VIX9D", "56-incertezza", "13-notte", "13-notte+1pb", "13-notte+2pb", "13-notte-L2", "88-IEF-fine-mese", "96-volatilità", "116-DIX-GEX", "153-SPY-IEF"}
 ULTIMA_RIGA = "2026-12-30"
+# «Sì, togli dalla stock tutte quelle con anni in perdita» (il proprietario, 31/12/2026, 12:28 UTC; docs/decisioni_del_proprietario.md): il conto insieme perde nel 2022 e si spegne
+# prima della sua prima riga (sarebbe partito alla chiusura del 31/12). Il codice resta: riparte togliendo la linea da qui, con l'ok del proprietario.
+MAI_PARTITE = {"224-insieme"}
 CONFRONTI = {"SPY", "SPY-apertura", "QQQ", "SPY-insieme", "224-parti-uguali"}      # le parti uguali della 224 sono un termine di paragone, non una strategia
 PROVA: dict[str, int] = {"224-insieme": 224}                                # linea nuova -> numero della prova
 

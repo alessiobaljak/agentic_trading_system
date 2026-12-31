@@ -200,9 +200,9 @@ function SchedaPromossa({ q }: { q: Promossa }) {
 }
 
 /* ------------------------------------------------------------------ le spente dal proprietario (31 dicembre 2026) */
-const TOLTE_DAL_DEMO: Record<number, string> = { 50: '31 dicembre', 56: '23 dicembre', 88: '31 dicembre', 96: '31 dicembre' };
+const TOLTE_DAL_DEMO: Record<number, string> = { 20: '31 dicembre', 50: '31 dicembre', 56: '23 dicembre', 88: '31 dicembre', 96: '31 dicembre' };
 /** Spente per la regola «nessun anno in perdita»; le altre perché non battono la borsa. */
-const PER_GLI_ANNI = ['153'];
+const PER_GLI_ANNI: Record<string, string> = { 153: '2018 e 2022', 224: '2022' };
 function TolteDalPaper() {
   const passato = new Map(dati.tolte.map((x) => [x.pagina, x]));
   const dalDemo = useSecondoDemo().parti.filter((p) => TOLTE_DAL_DEMO[p.numero]);
@@ -220,7 +220,7 @@ function TolteDalPaper() {
               const fine = giorni[giorni.length - 1];
               return (
                 <tr key={d.pagina}>
-                  <td style={{ whiteSpace: 'normal', minWidth: 104 }}>{d.nome}<small>{PER_GLI_ANNI.includes(d.pagina) ? 'anni in perdita: 2018 e 2022' : 'non batte la borsa'}</small></td>
+                  <td style={{ whiteSpace: 'normal', minWidth: 104 }}>{d.nome}<small>{PER_GLI_ANNI[d.pagina] ? `in perdita: ${PER_GLI_ANNI[d.pagina]}` : 'non batte la borsa'}</small></td>
                   <td>{x ? <><b>{perc(100 * x.annuo)}</b><small>borsa {perc(100 * x.spy_annuo)}</small></> : '—'}</td>
                   <td>{x ? <><b>{perc(100 * x.discesa)}</b><small>borsa {perc(100 * x.spy_discesa)}</small></> : '—'}</td>
                   <td style={{ whiteSpace: 'normal', minWidth: 96 }}>{l && fine ? <><b>{dollari(l.giorni[fine])}</b><small>dal {giornoBreve(l.partenza)} al {giornoBreve(fine)}{l.borsa != null ? `, borsa ${dollari(10_000 * (1 + l.borsa))}` : ''}</small></> : '—'}</td>
@@ -231,8 +231,7 @@ function TolteDalPaper() {
         </table>
       </div>
       <p className="cr-nota">
-        Le feste continuano sul conto demo, a leva 2. Il conto «tutte insieme» usa ancora queste strategie per i suoi calcoli.
-        {' '}Dal demo, a leva 2: paura breve (in perdita nel 2018, 2022 e 2026) e borsa agitata (2018 e 2022) per gli anni in perdita; titoli di Stato perché non batte la borsa; giornali perché bocciata dal revisore.
+        Spente anche sui conti demo. Per gli anni in perdita: la regola sul VIX (2018), le feste (2022), la paura breve (2018, 2022 e 2026) e la borsa agitata (2018 e 2022). I titoli di Stato perché non battono la borsa, i giornali perché bocciata dal revisore.
         {dalDemo.map((p) => ` Tolta dal demo il ${TOLTE_DAL_DEMO[p.numero]}: ${p.numero} · ${p.nome}, ${ok(p.valore) ? dollari(p.valore) : '—'} da ${dollari(p.partenza)}${p.dentro ? ' (vende al primo giro dopo l\'installazione sulla macchina)' : ''}.`)}
       </p>
     </Pannello>
