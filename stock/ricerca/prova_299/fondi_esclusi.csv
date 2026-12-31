@@ -1,0 +1,29 @@
+col,simbolo,data,cik,motivo,nome
+AAC~4,AAC,2018-11-06,1606180.0,veicolo (nome),Ares Acquisition Corporation III
+ACOR~79,ACOR,2019-08-02,1008848.0,fondo (nome),Allspring Funds Trust Allspring Large Cap Core Fund
+ACOR~79,ACOR,2024-04-02,1008848.0,fondo (nome),Allspring Funds Trust Allspring Large Cap Core Fund
+BAK~642,BAK,2024-11-21,1071438.0,non è un'azione (nome),Braskem S.A. American Depositary Shares (Each representing Two Class A  Preferred Shares)
+BBD~663,BBD,2020-03-12,1160330.0,non è un'azione (nome),Banco Bradesco S.A. American Depositary Shares (Each representing one Preferred Shares)
+FDUS~2142,FDUS,2020-03-18,1513363.0,fondo chiuso (modulo N-2),Fidus Investment Corporation Common Stock
+FSK~2286,FSK,2020-03-09,1422183.0,fondo chiuso (modulo N-2),FS KKR Capital Corp. Common Stock
+HLTH~2691,HLTH,2022-05-11,1628945.0,fondo (nome),Tema ETF Trust Tema Healthcare AI ETF
+KYN~3254,KYN,2020-03-16,1293613.0,fondo (nome),"Kayne Anderson Energy Infrastructure Fund, Inc."
+MFIC~3601,MFIC,2018-10-29,1278752.0,fondo chiuso (modulo N-2),MidCap Financial Investment Corporation Common Stock
+NSLR~3986,NSLR,2016-06-24,1509470.0,fondo chiuso (modulo N-2),Neostellar Capital Corp. Common Stock
+NSLR~3986,NSLR,2020-03-16,1509470.0,fondo chiuso (modulo N-2),Neostellar Capital Corp. Common Stock
+NSLR~3986,NSLR,2022-09-20,1509470.0,fondo chiuso (modulo N-2),Neostellar Capital Corp. Common Stock
+OCSL~4103,OCSL,2017-02-09,1414932.0,fondo chiuso (modulo N-2),Oaktree Specialty Lending Corporation Common Stock
+OCSL~4103,OCSL,2020-02-28,1414932.0,fondo chiuso (modulo N-2),Oaktree Specialty Lending Corporation Common Stock
+OXLC~4223,OXLC,2020-03-16,1495222.0,fondo (moduli),Oxford Lane Capital Corp. Common Stock
+OXLC~4223,OXLC,2022-09-26,1495222.0,fondo (moduli),Oxford Lane Capital Corp. Common Stock
+PFLT~4324,PFLT,2020-03-18,1504619.0,fondo chiuso (modulo N-2),PennantPark Floating Rate Capital Ltd.
+PSEC~4513,PSEC,2020-03-09,1287032.0,fondo chiuso (modulo N-2),Prospect Capital Corporation Common Stock
+PSEC~4513,PSEC,2024-08-07,1287032.0,fondo chiuso (modulo N-2),Prospect Capital Corporation Common Stock
+RLX~4741,RLX,2021-07-23,1828365.0,non è un'azione (nome),"RLX Technology Inc. American Depositary Shares, each representing the right to receive one (1) Class A ordinary share"
+RVI~4821,RVI,2022-01-19,1735184.0,fondo (nome),Robinhood Ventures Fund I
+SDC~4922,SDC,2020-03-16,1775625.0,fondo (nome),Exchange Listed Funds Trust KICK Space Data Center & Infrastructure Index ETF
+SDC~4922,SDC,2021-08-16,1775625.0,fondo (nome),Exchange Listed Funds Trust KICK Space Data Center & Infrastructure Index ETF
+TACO~5373,TACO,2020-03-09,1585583.0,veicolo (nome),Berto Acquisition Corp. Ordinary Shares
+TYG~5673,TYG,2020-03-16,1268533.0,fondo (moduli),Tortoise Energy Infrastructure Corp.
+WT~6066,WT,2019-08-23,880631.0,fondo (nome),"WisdomTree, Inc."
+WT~6066,WT,2022-06-29,880631.0,fondo (nome),"WisdomTree, Inc."

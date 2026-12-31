@@ -656,6 +656,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 284 (vendere chi paga i dipendenti in azioni, dopo i conti) **non passa il 2016-2024**: in quei giorni quei titoli salgono. Numeri in `REGISTRO.md`.
 * 282 (comprare dopo la pausa di borsa per crollo) **non misurabile** prima del 2020: nessun rendimento calcolato. Motivo in `REGISTRO.md`.
 * 287 (vendere le azioni ferme prima dei conti) **non passa il 2016-2024**: il segnale va al contrario. Numeri in `REGISTRO.md`.
+* 299 (soglia dei 5 dollari) **non passa il 2016-2024**: il recupero è piccolo. Numeri in `REGISTRO.md`.
 * 298 (rottura dopo la pausa, dai video) **non passa il 2016-2024**: rende la metà dello SPY e scende molto di più. Numeri in `REGISTRO.md`.
 * 295 (primo dubbio del revisore) **non misurabile**: 50 casi in nove anni, ne servivano 150.
 * 294 (consigliere in comune) **non passa il 2016-2024**: il segnale non si distingue dal caso. Numeri in `REGISTRO.md`.

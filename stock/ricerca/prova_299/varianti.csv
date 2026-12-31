@@ -1,0 +1,13 @@
+ora_utc,versione,n,h,soglia,stato,dettaglio
+2026-12-31 14:40:56,V1,1,20,5,avviata,""
+2026-12-31 14:40:56,V1,1,20,5,calcolata,"annuo 0.0698 discesa -0.3058 operazioni 638"
+2026-12-31 14:40:56,V2,5,20,5,avviata,""
+2026-12-31 14:40:56,V2,5,20,5,calcolata,"annuo 0.0371 discesa -0.3297 operazioni 637"
+2026-12-31 14:40:56,V3,5,60,5,avviata,""
+2026-12-31 14:41:03,V3,5,60,5,calcolata,"annuo -0.0442 discesa -0.5200 operazioni 318"
+2026-12-31 14:41:03,V2-informazione,5,20,7,avviata,""
+2026-12-31 14:41:14,V2-informazione,5,20,7,calcolata,"annuo -0.0184 discesa -0.5250"
+2026-12-31 14:41:14,V2-informazione,5,20,10,avviata,""
+2026-12-31 14:41:16,V2-informazione,5,20,10,calcolata,"annuo -0.0798 discesa -0.5684"
+2026-12-31 14:42:22,V2-rimescolato,5,20,5,avviata,"100 giri, seme 299"
+2026-12-31 14:44:49,V2-rimescolato,5,20,5,calcolata,"criterio passa 0 su 100"

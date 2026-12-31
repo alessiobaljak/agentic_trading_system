@@ -14608,9 +14608,18 @@
   {
    "numero": 299,
    "nome": "Comprare le azioni appena scese sotto i 5 dollari, quando chi è obbligato ha già venduto",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (3,7% contro 15,2% l'anno: chi scende sotto i 5 dollari recupera poco)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -14648,7 +14657,7 @@
    "numero": 300,
    "nome": "Vendere le società a cui la SEC fa domande sui ricavi, quando le lettere diventano pubbliche",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
