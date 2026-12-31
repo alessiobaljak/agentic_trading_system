@@ -1,7 +1,7 @@
 """Le risposte del proprietario date dalla dashboard (il proprietario, 30 dicembre 2026: «non puoi fare in modo che le domande quando seleziono la risposta venga
 salvata e tu la leggi da qualche parte senza che la copio?»).
 
-La pagina «Domande» scrive su Firebase `/risposte/<area>/<id> = {scelta, ora}` (lo può fare solo lui: `firebase/database.rules.json`). Il lavoro di GitHub
+La pagina «Domande» scrive su Firebase `/risposte/<area>/<id> = {scelta, ora}` (lo può fare solo lui: `firebase/database.rules.json`), anche una risposta scritta a mano (31 dicembre 2026). Il lavoro di GitHub
 `snapshot.yml`, ogni due ore o a richiesta, lancia questo script e salva tutto in `domande/risposte.json`, che le sessioni leggono.
 
 * `python3 -m scripts.leggi_risposte`           legge Firebase e scrive il file (solo su GitHub, dove c'è la chiave di lettura);
@@ -19,6 +19,13 @@ from pathlib import Path
 CARTELLA = Path(__file__).resolve().parents[1] / "domande"
 FILE = CARTELLA / "risposte.json"
 AREE = ("crypto", "azioni")
+PEZZI = 4                     # una risposta scritta a mano può occupare fino a quattro voci: <id>, <id>--2, <id>--3, <id>--4 (dashboard/app/lib/domande.ts)
+_SEGRETO = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+|(?=[A-Za-z0-9_+/=-]*\d)(?=[A-Za-z0-9_+/=-]*[A-Za-z])[A-Za-z0-9_+/=-]{24,}")
+
+
+def _senza_segreti(testo: str) -> str:
+    """Il file finisce in un repository pubblico: una chiave o un indirizzo scritti per sbaglio nel campo libero non ci devono arrivare."""
+    return _SEGRETO.sub("[tolto]", testo)
 
 
 def pulite(grezze: object) -> dict:
@@ -32,9 +39,16 @@ def pulite(grezze: object) -> dict:
             scelta, ora = v.get("scelta"), v.get("ora")
             if not isinstance(scelta, str) or not 0 < len(scelta) <= 240 or not isinstance(ora, (int, float)) or isinstance(ora, bool):
                 continue
+            if re.search(r"--[2-9]$", str(chiave)):          # il seguito di una risposta lunga: si unisce alla sua prima voce
+                continue
+            for k in range(2, PEZZI + 1):
+                seguito = voci.get(f"{chiave}--{k}")
+                if not isinstance(seguito, dict) or not isinstance(seguito.get("scelta"), str) or len(seguito["scelta"]) > 240:
+                    break
+                scelta += seguito["scelta"]
             try:                                           # una risposta storta non ferma le altre (revisione del 30 dicembre 2026, C499)
                 quando = datetime.fromtimestamp(ora / 1000, tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-                testo = " ".join(scelta.encode("utf-8", "ignore").decode("utf-8").split())
+                testo = _senza_segreti(" ".join(scelta.encode("utf-8", "ignore").decode("utf-8").split()))
             except (OverflowError, ValueError, OSError):
                 continue
             fuori.setdefault(area, {})[chiave] = {"scelta": testo, "ora": quando}
@@ -42,7 +56,7 @@ def pulite(grezze: object) -> dict:
 
 
 def nuove(cartella: Path = CARTELLA) -> list[str]:
-    """Le risposte a domande ancora aperte, una riga ciascuna. Una scelta che non è fra le opzioni si segnala."""
+    """Le risposte a domande ancora aperte, una riga ciascuna. Una risposta scritta a mano si segnala."""
     try:
         date = json.loads((cartella / "risposte.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -53,7 +67,7 @@ def nuove(cartella: Path = CARTELLA) -> list[str]:
         for d in aperte:
             r = date.get(area, {}).get(d["id"])
             if r and str(r["ora"])[:10] >= d["del"]:       # un identificativo riusato non prende la risposta di prima (C498)
-                nota = "" if any(r["scelta"].startswith(o.strip()) for o in d["opzioni"]) else "  (non è fra le opzioni: chiedere)"
+                nota = "" if any(r["scelta"].startswith(o.strip()) for o in d["opzioni"]) else "  (scritta a mano: leggerla intera; se non è chiara, chiedere)"
                 righe.append(f"[{area}] {d['id']}: {d['titolo']} -> «{r['scelta']}» ({r['ora']}){nota}")
     return righe
 

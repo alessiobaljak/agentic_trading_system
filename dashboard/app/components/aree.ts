@@ -39,6 +39,8 @@ export interface Area {
   pagine: Pagina[];
   /** facoltativo: mostrato in cima a tutte le pagine dell'area (per Crypto: bot vivo e allarmi del demo) */
   Testata?: ComponentType;
+  /** facoltativo: un numero accanto al nome in alto (le domande aperte dell'area) */
+  Conto?: ComponentType;
 }
 
 export const AREE: Area[] = [conAggiunteCrypto(AREA_CRYPTO), conAggiunteAzioni(AREA_AZIONI)];

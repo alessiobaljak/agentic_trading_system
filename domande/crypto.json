@@ -1,24 +1,12 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2026-12-31T09:45:00Z",
+ "aggiornato": "2026-12-31T10:05:00Z",
  "domande": [
   {
-   "id": "tendenza-nel-paper",
-   "titolo": "Metto nel paper la vendita delle monete di tendenza?",
-   "del": "2026-12-31",
-   "testo": "Ha passato l'esame su 148 casi mai visti (+1,7% a caso in tre giorni) e il revisore conferma i conti. Non ha un passato 2021-2024 e l'abbiamo vista solo con un mercato in discesa. Con i casi già visti la media scende a +1,1%.",
-   "consiglio": "Sì, con 1.000 USDT finti: è il modo più veloce per vedere se regge anche quando il mercato sale. Dopo 100 casi, circa un mese, si ferma da sola se non guadagna.",
-   "seNo": "La misuro a tavolino con le stesse regole, senza un conto in dashboard.",
-   "opzioni": [
-    "Sì, metti nel paper le monete di tendenza con 1.000 USDT",
-    "No, misurala solo a tavolino"
-   ]
-  },
-  {
    "id": "nove-scelte",
-   "titolo": "Le nove scelte per il conto vero vanno bene?",
+   "titolo": "Vanno bene le nove regole per i casi limite del conto vero?",
    "del": "2026-12-25",
-   "testo": "Sono i casi limite del conto vero, che resta spento finché non lo chiedi. La proposta è già nel codice: se va bene basta un ok.",
+   "testo": "Serve prima di accendere il conto vero, che resta spento finché non lo chiedi. Le regole sono già nel codice.",
    "punti": [
     "Un prelievo non chiude niente: lo stop scende della stessa cifra.",
     "Se spegni e riaccendi a metà settimana, compra subito.",
@@ -31,24 +19,11 @@
     "Sopra i 1.000 USDT si cresce un passo alla volta."
    ],
    "consiglio": "Ok a tutte.",
-   "seNo": "Il conto vero non parte finché non sono decise. Nessuna fretta.",
+   "seNo": "il conto vero non parte finché non sono decise.",
    "opzioni": [
-    "Ok a tutte e nove le scelte del conto vero",
-    "Delle nove scelte del conto vero cambierei il punto "
-   ]
-  },
-  {
-   "id": "strategia-vera",
-   "titolo": "Quale strategia per il conto vero?",
-   "del": "2026-12-25",
-   "quandoVuoi": true,
-   "testo": "Hai detto che preferisci avere più dati prima di scegliere. Il confronto fra paper e demo arriva ogni lunedì.",
-   "consiglio": "F5 con la tendenza e il tetto al 50%: nelle settimane brutte perde circa un terzo in meno di F5.",
-   "seNo": "Si continua a misurare, il conto vero resta spento.",
-   "opzioni": [
-    "Per il conto vero scelgo F5 con la tendenza e il tetto al 50%",
-    "Per il conto vero scelgo F5"
-   ]
+    "Ok a tutte e nove le regole del conto vero"
+   ],
+   "quandoVuoi": true
   }
  ],
  "daFare": [
@@ -92,10 +67,16 @@
  "daFareTitolo": "Prima di accendere il conto vero, quando lo decidi tu",
  "risposte": [
   {
+   "titolo": "Metto nel paper la vendita delle monete di tendenza?",
+   "risposta": "Sì.",
+   "del": "2026-12-31",
+   "fatto": "In lavorazione: codice, controllo del revisore degli ordini, poi ti chiedo l'ok al riavvio."
+  },
+  {
    "titolo": "Posso usare le vecchie entrate nella lista di tendenza?",
    "risposta": "Sì, usa le vecchie entrate con le regole nuove scritte prima.",
    "del": "2026-12-31",
-   "fatto": "Il programma è pronto e in revisione. Si apre una volta sola nei primi giorni di gennaio, quando Binance pubblica i dati di dicembre."
+   "fatto": "Fatto il 31 dicembre: ha passato l'esame e il revisore ha confermato i conti."
   },
   {
    "titolo": "Creo un secondo ramo solo per la dashboard?",
@@ -126,6 +107,12 @@
    "risposta": "Se ordini sotto non hanno passato toglile, ma questa idea mi piaceva, cercane altre così.",
    "del": "2026-12-29",
    "fatto": "Tolte dal paper e dalla dashboard, lo storico resta salvato. La ricerca di altre idee con ordini in attesa continua."
+  },
+  {
+   "titolo": "Quale strategia per il conto vero?",
+   "risposta": "Per gennaio aspettiamo, preferisco avere più dati da confrontare.",
+   "del": "2026-12-25",
+   "fatto": "Il conto vero resta spento. Il confronto arriva ogni lunedì; te lo richiedo quando ci sono abbastanza settimane."
   }
  ]
 }

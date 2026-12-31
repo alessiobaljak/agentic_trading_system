@@ -149,6 +149,29 @@ def test_le_risposte_dalla_dashboard_arrivano_pulite(tmp_path):
     assert "python -m scripts.leggi_risposte" in lavoro and "git add domande/risposte.json" in lavoro
 
 
+def test_la_pagina_mostra_solo_le_domande_aperte_e_i_numeri_dicono_la_stessa_cosa():
+    """Il proprietario, 31 dicembre 2026: «il numero in alto è fuorviante, dice 3 ma ne vedo due, io voglio vedere solo le domande aperte e per ogni domanda devi poter anche prevedere un campo libero»."""
+    pagina, lib = leggi("domande/Domande.tsx"), (DASH / "app" / "lib" / "domande.ts").read_text(encoding="utf-8")
+    assert pagina.count("aperte(") == 2 and "c + a" not in pagina and "inAttesa" not in pagina + lib     # un conto solo, dell'area che si guarda
+    assert "<textarea" in pagina and "maxLength={RISPOSTA_MASSIMA}" in pagina
+    corpo = pagina[pagina.index("export default function Domande("):pagina.index("export function Passato(")]
+    assert "risposte.map" not in corpo and "daFare" not in corpo                                          # il passato sta in Archivio
+    assert "p.id === 'archivio' ? conPassato(p)" in leggi("aggiunte.tsx") and "<a.Conto />" in leggi("DashboardShell.tsx")
+    for area in ("crypto", "azioni"):                                                                     # una domanda già risposta non resta in lista
+        d = json.loads((DASH.parent / "domande" / f"{area}.json").read_text(encoding="utf-8"))
+        assert not {x["titolo"] for x in d["domande"]} & {x["titolo"] for x in d["risposte"]}
+
+
+def test_una_risposta_scritta_a_mano_arriva_intera_e_senza_segreti():
+    from scripts import leggi_risposte as lr
+    ora = 1798660000000
+    p = lr.pulite({"crypto": {"demo": {"scelta": "a" * 238 + " b", "ora": ora}, "demo--2": {"scelta": " seconda", "ora": ora}, "demo--3": {"scelta": " terza", "ora": ora}, "sola--2": {"scelta": "x", "ora": ora}}})
+    assert p == {"crypto": {"demo": {"scelta": "a" * 238 + " b seconda terza", "ora": "2026-12-30T19:46:40Z"}}}
+    finta = "Ab3" * 20                                                                                   # il file è pubblico: una chiave scritta per sbaglio non ci arriva
+    p = lr.pulite({"crypto": {"demo": {"scelta": f"la chiave è {finta} e scrivi a nome.cognome@esempio.it, ma tieni F5", "ora": ora}}})
+    assert p["crypto"]["demo"]["scelta"] == "la chiave è [tolto] e scrivi a [tolto], ma tieni F5"
+
+
 def test_una_risposta_tolta_sparisce_dal_file(tmp_path, monkeypatch):
     """C497 (30 dicembre 2026): tolta l'unica risposta, il file si svuota; se Firebase non risponde resta com'è."""
     import sys

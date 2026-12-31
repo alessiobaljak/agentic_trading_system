@@ -4,7 +4,6 @@ import { lista, useControllo, type Manca } from '../lib/controllo';
 import { useGateDoc } from '../lib/gate';
 import { durata } from '../lib/viz';
 
-import BacklogSi from './BacklogSi';
 import ReportGiornaliero from './ReportGiornaliero';
 import BotStatus from './BotStatus';
 import ControlloAnomalie from './ControlloAnomalie';
@@ -69,7 +68,6 @@ function ControlloTab() {
       <ControlloHero />
       <BotStatus />
       <ControlloAnomalie />
-      <BacklogSi />
       {stato !== 'assente' && doc && (
         <>
           <ControlloPaper />
