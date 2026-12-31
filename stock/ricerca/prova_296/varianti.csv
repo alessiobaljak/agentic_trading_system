@@ -2,3 +2,6 @@ ora_utc,versione,cosa,stato,nota
 2026-12-31 15:10,V1,cedole ordinarie almeno 0.5% (fissata),non eseguita,fermata prima di ogni rendimento: controllo con Yahoo 62 cedole su 1129 che non tornano (5.49%; limite 5%)
 2026-12-31 15:10,V2,cedole ordinarie almeno 1%,non eseguita,stessa fermata
 2026-12-31 15:10,V3,V1 piu straordinarie almeno 2%,non eseguita,stessa fermata
+2026-12-31 15:19,V1,eseguita con universo corretto,eseguita,"annuo 0.0168; discesa -0.3976; SPY 0.1460; esame intero: no (t robusto 0.25 sotto 3; probabilita' con lo sconto per 3 versioni 0.46 sotto 0,80; 2 anni in perdita (2018, 2022), al massimo 0)"
+2026-12-31 15:19,V2,eseguita con universo corretto,eseguita,"annuo 0.0532; discesa -0.3605; SPY 0.1460; esame intero: no (t robusto 0.90 sotto 3; probabilita' con lo sconto per 3 versioni 0.68 sotto 0,80; 2 anni in perdita (2018, 2022), al massimo 0)"
+2026-12-31 15:19,V3,eseguita con universo corretto,eseguita,"annuo 0.0091; discesa -0.3976; SPY 0.1460; esame intero: no (t robusto 0.11 sotto 3; probabilita' con lo sconto per 3 versioni 0.41 sotto 0,80; 2 anni in perdita (2018, 2022), al massimo 0)"

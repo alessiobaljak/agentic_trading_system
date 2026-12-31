@@ -1,0 +1,73 @@
+col,simbolo,cik,motivo,nome
+AABA~3,AABA,1011006.0,modulo,
+AMTD~335,AMTD,1173431.0,nome,"AMTD IDEA Group American Depositary Shares, each representing three hundred sixty (360) Class A Ordinary Shares"
+AMX~342,AMX,1129137.0,nome,America Movil S.A.B de C.V American Depositary Shares (each representing the right to receive twenty (20) Series B Shares)
+ATHM~515,ATHM,1527636.0,nome,"Autohome Inc. American Depositary Shares, each representing four Class A Ordinary Shares"
+BHP~761,BHP,811809.0,nome,BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares)
+BTI~946,BTI,1303523.0,nome,"British American Tobacco p.l.c. American Depositary Shares, American Depositary Shares, each representing one Ordinary Share"
+CMCM~1298,CMCM,1597835.0,nome,"Cheetah Mobile Inc. American Depositary Shares, each representing fifty (50) Class A Ordinary Shares"
+EDU~1865,EDU,1372920.0,nome,"New Oriental Education and Technology Group, Inc. American Depositary Shares (each representing ten (10) Common Shares)"
+EMBJ~1921,EMBJ,1355444.0,nome,Embraer S.A. American Depositary Shares (Each representing One Common Share)
+EQNR~1985,EQNR,1140625.0,nome,"Equinor ASA American Depositary Shares (Each Representing One Ordinary Share, nominal value NOK 2.50 per share)"
+ERIC~1994,ERIC,717826.0,nome,Ericsson American Depositary Shares
+GGAL~2419,GGAL,1114700.0,nome,Grupo Financiero Galicia S.A. American Depositary Shares
+GRFS~2532,GRFS,1438569.0,nome,"Grifols, S.A. American Depositary Shares"
+GSK~2562,GSK,1131399.0,nome,GSK plc American Depositary Shares (Each representing two Ordinary Shares)
+HF~2655,HF,1380509.0,nome,DGA Core Plus Absolute Return ETF
+HIMX~2670,HIMX,1342338.0,nome,"Himax Technologies, Inc. American Depositary Shares"
+INFY~2947,INFY,1067491.0,nome,Infosys Limited American Depositary Shares
+ING~2948,ING,1039765.0,nome,ING Groep N.V. American Depositary Shares
+ITUB~3050,ITUB,1132597.0,nome,Itau Unibanco Holding S.A. American Depositary Shares
+JD~3091,JD,1549802.0,nome,"JD.com, Inc. American Depositary Shares"
+KYN~3254,KYN,1293613.0,modulo,"Kayne Anderson Energy Infrastructure Fund, Inc."
+LMNX~3386,LMNX,1033905.0,nome,Tidal Trust II Defiance Daily Target 2x Long LMND ETF
+MLCO~3649,MLCO,1381640.0,nome,Melco Resorts & Entertainment Limited American Depositary Shares
+MOMO~3700,MOMO,1610601.0,nome,Hello Group Inc. American Depositary Shares
+NICE~3910,NICE,1003935.0,nome,NICE Ltd American Depositary Shares
+NTES~4003,NTES,1110646.0,nome,"NetEase, Inc. American Depositary Shares"
+NWG~4056,NWG,844150.0,nome,"NatWest Group plc American Depositary Shares, (each representing two (2) Ordinary Shares)"
+PUK~4544,PUK,1116578.0,nome,PRUDENTIAL PLC ADS (REP 2 ORD SHARES)
+RDY~4658,RDY,1135951.0,nome,Dr. Reddy's Laboratories Limited American Depositary Shares
+SBSW~4891,SBSW,1786909.0,nome,"Sibanye-Stillwater American Depositary Shares, each representing four ordinary shares"
+SE~4929,SE,1373835.0,nome,"Sea Limited American Depositary Shares, each representing one Class A Ordinary Share"
+SIMO~5039,SIMO,1329394.0,nome,Silicon Motion Technology Corporation American Depositary Shares
+SNY~5148,SNY,1121404.0,nome,Sanofi ADS
+TYG~5673,TYG,1268533.0,modulo,Tortoise Energy Infrastructure Corp.
+VIV~5835,VIV,1066119.0,nome,"Telefonica Brasil, S.A. American Depositary Shares (each representing two (2) Common Shares)"
+VOD~5862,VOD,839923.0,nome,Vodafone Group Plc American Depositary Shares
+WT~6066,WT,880631.0,nome,"WisdomTree, Inc."
+YPF~6166,YPF,904851.0,nome,YPF Sociedad Anonima American Depositary Shares (Each representing ten (10) Class D shares of Capital Stock)
+NIO~3914,NIO,878242.0,modulo,"NIO Inc. American depositary shares, each representing one Class A ordinary share"
+SBS~4889,SBS,1170858.0,nome,COMPANHIA DE SANEAMENTO B SICO DO ESTADO DE SAO PAULO-SABESP ADS'S
+BBD~663,BBD,1160330.0,nome,Banco Bradesco S.A. American Depositary Shares (Each representing one Preferred Shares)
+PBR~4273,PBR,1119639.0,nome,PETROLEO BRASILEIRO S.A.-PETROBRAS ADS (REP 1 COMMON SHARE)
+TX~5665,TX,1342874.0,nome,Ternium S.A. American Depositary Shares
+HTHT~2756,HTHT,1483994.0,nome,H World Group Limited American Depositary Shares
+GFI~2415,GFI,1172724.0,nome,Gold Fields Ltd ADR
+VSA~5892,VSA,1592560.0,nome,VisionSys AI Inc. American Depositary Shares
+ZTO~6233,ZTO,1677250.0,nome,"ZTO Express (Cayman) Inc. American Depositary Shares, each representing one Class A ordinary share"
+MPG~3714,MPG,1616817.0,nome,Themes ETF Trust Leverage Shares 2X Long MP Daily ETF
+TKC~5495,TKC,1071321.0,nome,TURKCELL ILETISIM HIZMETLERI A.S. ADS
+JOYY~x,JOYY,1530238.0,nome,JOYY Inc. American Depositary Shares
+FENG~2155,FENG,1509646.0,nome,Phoenix New Media Limited American Depositary Shares (each representing forty-eight (48) Class A Ordinary Shares)
+LOMA~3406,LOMA,1711375.0,nome,"Loma Negra Compania Industrial Argentina Sociedad Anonima American Depositary Shares (ADSs), each representing five ordinary shares"
+FINV~2185,FINV,1691445.0,nome,"FinVolution Group American depositary shares, each representing five Class A ordinary shares"
+TGS~5465,TGS,931427.0,nome,Transportadora de Gas del Sur S.A. ADS
+CEPU~1163,CEPU,1717161.0,nome,Central Puerto S.A. American Depositary Shares (each represents ten Common Shares)
+BST~931,BST,1616678.0,modulo,BlackRock Science and Technology Trust
+COOL~1383,COOL,1076682.0,nome,"Tidal Trust IV VegaShares AI Thermal, Cooling & Power Management ETF"
+RVI~4821,RVI,1735184.0,nome,Robinhood Ventures Fund I
+VIOT~5827,VIOT,1742770.0,nome,"Viomi Technology Co., Ltd American Depositary Shares"
+BSCL~922,BSCL,1742952.0,modulo,
+OXLC~4223,OXLC,1495222.0,modulo,Oxford Lane Capital Corp. Common Stock
+ADX~113,ADX,2230.0,modulo,"Adams Diversified Equity Fund, Inc"
+SUZ~5325,SUZ,909327.0,nome,Suzano S.A. American Depositary Shares (each representing one Ordinary Share ) representing one Ordinary Share)
+LUXE~3470,LUXE,1831907.0,nome,"LuxExperience B.V. American Depositary Shares, each representing one Ordinary Share"
+BIGZ~771,BIGZ,1836057.0,modulo,
+XYF~6143,XYF,1725033.0,nome,"X Financial American Depositary Shares, each representing six Class A Ordinary Shares"
+HEPS~2648,HEPS,1850235.0,nome,D-Market Electronic Services & Trading American Depositary Shares
+ARBK~424,ARBK,1841675.0,nome,Argo Blockchain plc American Depositary Shares
+AHG~185,AHG,1702318.0,nome,Akso Health Group ADS
+ECC~1845,ECC,1604174.0,modulo,Eagle Point Credit Company
+HLN~2687,HLN,1900304.0,nome,Haleon plc American Depositary Shares (Each representing two Ordinary Shares)
+VTMX~5911,VTMX,1969373.0,nome,"Corporacion Inmobiliaria Vesta, S.A.B de C.V., American Depositary Shares, each representing ten (10) Common Shares"

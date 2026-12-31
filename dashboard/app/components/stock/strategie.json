@@ -14482,9 +14482,18 @@
   {
    "numero": 296,
    "nome": "Tenere le azioni solo la notte in cui staccano la cedola",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "A, E (1,7% contro 14,6% l'anno: la tassa americana sulla cedola si mangia tutto il guadagno)",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -14788,7 +14797,7 @@
    "numero": 303,
    "nome": "Seguire i settori forti in certi giorni del mese e andare contro in altri",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

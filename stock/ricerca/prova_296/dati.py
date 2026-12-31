@@ -88,6 +88,29 @@ def fondi():
     print("società con moduli da fondo", len(ciks))
 
 
+
+
+def indici():
+    """Moduli esteri (con la data) e ragioni sociali dei 10-K e 10-Q, indici trimestrali della SEC 2014-2024."""
+    E_, N = [], []
+    for anno in range(2014, 2025):
+        for q in range(1, 5):
+            for t in range(5):
+                time.sleep(2.0)
+                r = requests.get(f"https://www.sec.gov/Archives/edgar/full-index/{anno}/QTR{q}/form.gz", headers=UA, timeout=180)
+                if r.status_code == 200: break
+                print("SEC", r.status_code, flush=True); time.sleep(10 * (t + 1))
+            else: raise RuntimeError("SEC non risponde")
+            for riga in gzip.decompress(r.content).decode("latin-1").splitlines():
+                m = re.match(r"^(20-F|40-F|6-K|10-K|10-Q)(/A)?\s+(.*?)\s+(\d+)\s+(\d{4}-\d\d-\d\d)\s+edgar/", riga)
+                if not m: continue
+                if m.group(1) in ("10-K", "10-Q"): N.append((int(m.group(4)), m.group(5), m.group(3)))
+                else: E_.append((int(m.group(4)), m.group(5), m.group(1)))
+    pd.DataFrame(E_, columns=["cik", "data", "modulo"]).to_parquet(D / "esteri.parquet", index=False)
+    pd.DataFrame(N, columns=["cik", "data", "nome"]).to_parquet(D / "nomi_sec.parquet", index=False)
+    print("moduli esteri", len(E_), "10-K e 10-Q", len(N))
+
+
 if __name__ == "__main__":
     D.mkdir(parents=True, exist_ok=True)
-    {"cedole": cedole, "societarie": societarie, "fondi": fondi}[sys.argv[1]]()
+    globals()[sys.argv[1]]()

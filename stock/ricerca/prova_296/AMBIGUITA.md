@@ -19,3 +19,17 @@ Scritte il 31 dicembre 2026 alle 14:00 (ora universale), dopo lo scarico di cedo
 
 ## Fermata (31 dicembre 2026, 15:10 ora universale)
 Controllo con Yahoo (punto 14): 62 cedole su 1.129 non tornano (5,49%, limite 5%). Nessun rendimento calcolato. Le tre domande aperte sono in `RISULTATI.md`.
+
+## Ripresa dopo la seconda nota delle regole (31 dicembre 2026, 15:12 ora universale, prima di ogni rendimento)
+15. **Moduli esteri**: 20-F, 40-F, 6-K e le loro correzioni, depositati nei 24 mesi prima del giorno dello stacco (indici trimestrali SEC 2014-2024).
+16. **Accomandite**: fuori chi, nell'ultima ragione sociale depositata prima dello stacco (moduli 10-K e 10-Q), ha «L.P.», «LP» o «Limited Partnership»; chi ha «Partners» è fuori solo se i dati dei suoi 10-K alla SEC riportano quote di accomandanti (voci «LimitedPartner...»).
+17. **Controllo nuovo**: i 50 titoli si estraggono fra quelli dei casi di V1 dell'universo corretto (come al punto 14), esclusi tutti quelli estratti la prima volta, compresi i sostituiti.
+18. **«Partners» (15:15, prima di ogni rendimento).** Le voci «LimitedPartner...» dei dati SEC compaiono anche in società per azioni che hanno controllate in accomandita (Virtus, BGC, Evercore, Artisan, Farmland, Perella Weinberg). Sono società per azioni (il 15% vale): restano. Con «Partners» nessuna esce; le accomandite escono per la sigla nella ragione sociale.
+
+## Controllo nuovo e ultimo (15:19, prima di ogni rendimento)
+`controllo2.py`, `controllo2_yahoo.csv`: 50 titoli nuovi, 1.373 cedole. Col solo Yahoo non tornano 42 (3,06%). Con la SEC (dati dei bilanci, `companyfacts`): Crane 28, BGC 9 e Broadcom 2 danno ragione ad Alpaca; restano 3 errori (0,22%): Lazard 9/2/2016 (ad Alpaca manca la cedola ordinaria di 0,35), Allstate 30/3/2023 e Newell 30/6/2021 (0,08 non confermati). **Passa** (limite 5%) con tutti e due i metri. Cedole mancanti in parte nel campione: 1.
+
+19. **Segnale rimescolato**: «pagano cedole» = il titolo ha avuto, da universo, almeno uno stacco nei 365 giorni prima (nel 2016: nel 2016).
+20. **Frazionamenti non in elenco**: non si filtra oltre quanto scritto; le notti estreme si riportano fra le anomalie.
+
+Nota sulle ore: tre ore di questa ripresa erano state scritte a stima e sono state corrette con l'ora dei file (questo file è stato scritto l'ultima volta prima del calcolo alle 15:19:18; `risultati.json`, il primo rendimento, è delle 15:19:39).
