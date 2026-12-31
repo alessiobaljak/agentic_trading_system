@@ -531,3 +531,5 @@ Le altre da segnalare, non promosse:
   27 nessuno. Nel 2016-2024: 5 (64), 17 (71), 27 (4), 84 (74).
 - **Non rifatte**: 32 (il codice si ferma su date impossibili nei rapporti), 53, 56, 81 (FRED non risponde), 76 (da rifare dopo i tipi). Di queste
   la 56 (0,74) e la 76 (0,92) sono sopra lo SPY sul 2016-2024: vanno rifatte per prime (la 56 appena FRED risponde).
+| 294 | Comprare le società che hanno un consigliere in comune con società che stanno salendo | in corso | in calcolo | non aperto |
+| 295 | Vendere le società quando il revisore dubita per la prima volta che possano andare avanti | in corso | in calcolo | non aperto |
