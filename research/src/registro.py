@@ -36,7 +36,8 @@ import unicodedata
 from collections import Counter
 from pathlib import Path
 
-REGISTRO = Path(__file__).resolve().parents[1] / "REGISTRO.md"
+RICERCA = Path(__file__).resolve().parents[1]
+REGISTRO = RICERCA / "REGISTRO.md"
 RADICE_P5 = Path(__file__).resolve().parents[1] / "programma5"
 REGISTRO_AZIONI = Path(__file__).resolve().parents[2] / "stock" / "REGISTRO.md"
 _RIGA = re.compile(r"^\|\s*(\d+)\s*\|(.*)$")
@@ -174,6 +175,19 @@ def _piatto(testo: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFD", testo.lower()) if not unicodedata.combining(c))
 
 
+MINIMO_NELLE_REGOLE = 5          # parole più corte darebbero mezzo registro
+
+
+def _nelle_regole(file: Path, w: str) -> bool:
+    """La parola sta nel file delle regole: lì ci sono autori e titoli degli studi, che la riga del registro spesso non ha. Il 31 dicembre 2026 lo scout ha cercato «Barberis» e non ha trovato la prova 250. Si dice solo sì o no."""
+    return len(w) >= MINIMO_NELLE_REGOLE and file.is_file() and w in _piatto(file.read_text(encoding="utf-8", errors="replace"))
+
+
+def _regole_di(cella: str) -> list:
+    """I file delle regole nominati nella riga di una prova crypto (mai i risultati)."""
+    return [RICERCA / x for x in re.findall(r"`((?:programma\d|insieme)/[\w./-]+\.md)`", cella) if "RISULTATI" not in x]
+
+
 def doppioni_azioni(parola: str) -> list:
     """Le prove delle azioni con quella parola: numero, idea, tipo e famiglia di `stock/REGISTRO.md`, mai lo stato e l'esito."""
     if not REGISTRO_AZIONI.exists():
@@ -181,7 +195,7 @@ def doppioni_azioni(parola: str) -> list:
     out = []
     for r in REGISTRO_AZIONI.read_text(encoding="utf-8").splitlines():
         c = [x.strip() for x in r.strip().strip("|").split("|")]
-        if len(c) >= 5 and c[0].isdigit() and _piatto(parola) in _piatto(" ".join(c[2:5])):
+        if len(c) >= 5 and c[0].isdigit() and (_piatto(parola) in _piatto(" ".join(c[2:5])) or _nelle_regole(REGISTRO_AZIONI.parent / "ricerca" / f"prova_{int(c[0]):03d}" / "REGOLE.md", _piatto(parola))):
             out.append(f"azioni {c[0]}: {_corto(senza_numeri(c[2]), 150)} ({_corto(senza_numeri(c[3]), 40)}; {_corto(senza_numeri(c[4]), 50)})")
     return out
 
@@ -189,7 +203,8 @@ def doppioni_azioni(parola: str) -> list:
 def doppioni(dati: dict, parola: str) -> list:
     """Per chi scrive un'idea nuova: i nomi delle prove, delle idee e delle schede del programma 5 con quella parola, **senza risultati**."""
     w = _piatto(parola)
-    out = [f"prova {n}: {_corto(senza_numeri(c[0]), 170)}" for n, c in sorted(dati["prove"].items()) if w in _piatto(c[0])]
+    out = [f"prova {n}: {_corto(senza_numeri(c[0]), 170)}" for n, c in sorted(dati["prove"].items())
+           if w in _piatto(c[0]) or any(_nelle_regole(f, w) for f in _regole_di(c[0]))]
     out += [f"idea {v['n']}: {_corto(senza_numeri(v['titolo']), 130)}" for v in dati["idee"] if w in _piatto(v['testo'])]
     for f in sorted((RADICE_P5 / "idee").glob("*/scheda.md")):
         testo = f.read_text(encoding="utf-8")

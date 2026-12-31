@@ -38,3 +38,4 @@ file delle prove; la riga nel registro la scrive la sessione principale.
 | 30 dic 2026, 14:10 (compagne di F5, seconda tornata) | idee 378-383; prove 333 (Ether contro Bitcoin), 334 (marea del volume), 335 (flusso degli acquisti). Rapporto: research/scout/idee_2026-12-30_compagne_seconda.md |
 | 30 dic 2026, giro delle 20:17 | idee 385-387; prove 336 (il giorno nero) e 337 (le monete adolescenti). Rapporto: research/scout/idee_2026-12-30_sera.md |
 | 31 dic 2026, giro delle 08:17 | idee 390-396; regole delle prove 341 (contratto gemello sottile) e 342 (contratto garantito in moneta). Rapporto: research/scout/idee_2026-12-31_mattina.md |
+| 31 dic 2026, giro delle 20:17 | idee 397-401; regole delle prove 343 (ordine sotto il minimo di 20 giorni) e 344 (teoria del prospetto su un anno; sorella della 250). Rapporto: research/scout/idee_2026-12-31_sera.md |

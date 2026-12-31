@@ -70,6 +70,15 @@ def test_il_controllo_del_lunedi_gira_e_conosce_tutti_gli_agenti():
     assert prove["crypto"] == (["prima"], ["prima"])                    # regole e risultato nello stesso salvataggio: da guardare
 
 
+def test_i_doppioni_si_trovano_anche_per_autore():
+    """31 dicembre 2026: «Barberis» non trovava la prova 250, che lo cita solo nelle regole; lo scout ha riscritto la stessa idea. Restano solo nomi, mai numeri."""
+    from research.src import registro
+    dati = registro.leggi()
+    for autore in ("Barberis", "Mukherjee"):
+        righe = registro.doppioni(dati, autore)
+        assert any(r.startswith("prova 250:") for r in righe) and not any("%" in r or "Sharpe" in r for r in righe)
+
+
 def test_i_doppioni_non_si_perdono_per_un_accento():
     from research.src import registro
     dati = registro.leggi()
