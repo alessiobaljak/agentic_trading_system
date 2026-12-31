@@ -13716,9 +13716,14 @@
   {
    "numero": 281,
    "nome": "Vendere le azioni non consegnate, misurate sugli scambi di ogni giorno",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (13,8% contro 14,6% l'anno: la parte venduta allo scoperto perde un po')",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
