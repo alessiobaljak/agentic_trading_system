@@ -76,3 +76,14 @@ perdita medie, peggiore discesa, colonna severa), le tre varianti in `research/t
 
 ## Adottata dalla sessione principale (31 dicembre 2026, prima di ogni calcolo)
 Regole come scritte. Il giudizio è sul 2021-2024; un anno in perdita basta per il no.
+
+## Chiuso prima del calcolo (sessione principale, 31 dicembre 2026, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+Cancello superato: acquisti riempiti 331 / 460 / 345 / 355 (identici alle regole); entrate di A con i 20 posti 299 / 444 / 333 / 348.
+1. **Prezzo d'entrata: sempre quello dell'ordine**, anche se l'ora apre già più in basso (per le vendite di C, più in alto). Cambia la riga delle regole che usava l'apertura: un ordine fermo si esegue al suo prezzo, e l'apertura sarebbe un prezzo migliore di quello vero. Si conta quante volte succede.
+2. Settimane dell'esame: 208 intere, dal 4 gennaio 2021 al 29 dicembre 2024; gli altri giorni solo nella serie giornaliera; il 31 dicembre 2024 le posizioni aperte si chiudono all'ultima chiusura.
+3. Universo: le prime 40 dopo le esclusioni. «Toccato» vuol dire minimo (o massimo) identico in uno dei giorni da t−3 a t−1.
+4. Moneta ancora in posizione dopo le uscite delle 00:00: nessun ordine quel giorno. Arrivati a 20 posizioni gli ordini si cancellano per tutto il giorno. In C, se i due lati si riempiono nella stessa ora vale l'acquisto, e si conta.
+5. Quota: 1/20 del capitale delle 00:00, quantità arrotondata verso il basso; moneta senza filtri: minimo 5 USDT; entrata saltata se il lordo supererebbe 1. Bitcoin (minimo 50 USDT) sarà quasi sempre saltato: si conta.
+6. In B si esce esattamente a M, anche se l'ora apre sopra. Ora d'uscita senza candela: ultima chiusura.
+7. Funding: regolamenti veri dopo l'ora d'entrata fino all'uscita compresa; dove c'è solo la somma del giorno, un ventiquattresimo per ora. Colonna severa: 0,20% solo sull'entrata, funding solo quello pagato.
+8. «La regola di prima accanto» non si riporta: userebbe le serie di altre prove.
