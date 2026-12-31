@@ -299,7 +299,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 279 | Comprare o vendere la borsa ogni giorno secondo il tono delle notizie di 14 paesi | no | B (8,4% contro 14,7% l'anno: le notizie degli altri paesi peggiorano la scelta) | non aperto |
 | 280 | Vendere le azioni che molti hanno venduto senza riuscire a consegnarle | no | F (il numero di azioni nei dati è sbagliato proprio nei casi decisivi; l'idea torna in coda misurata in un altro modo) | non aperto |
 | 281 | Vendere le azioni non consegnate, misurate sugli scambi di ogni giorno | no | B (13,8% contro 14,6% l'anno: la parte venduta allo scoperto perde un po') | non aperto |
-| 282 | Comprare un'azione appena la borsa la fa ripartire dopo averla fermata per un crollo | in corso | in calcolo | non aperto |
+| 282 | Comprare un'azione appena la borsa la fa ripartire dopo averla fermata per un crollo | no | F (dai prezzi si riconoscono solo 7 pause su 10; l'elenco ufficiale gratuito comincia dal 2020) | non aperto |
 | 283 | Uscire dalla borsa quando troppi scommettono sul ribasso di tutto il mercato | no | C, E (7,3% contro 14,6% l'anno e quattro anni in perdita: scommettere sul ribasso rende quasi zero) | non aperto |
 | 284 | Vendere le società che pagano in azioni, nei giorni in cui i dipendenti possono venderle | no | B (+143% contro +240% in nove anni: in quei giorni le azioni salgono invece di scendere) | non aperto |
 | 285 | Vendere le società entrate in borsa dalla porta di servizio (fuse con una società veicolo) | no | D (21,5% contro 14,6% l'anno e un solo anno in perdita; discesa peggiore di un soffio e una probabilità a 0,7995 su 0,80; il prestito vero di questi titoli non si conosce) | non aperto |

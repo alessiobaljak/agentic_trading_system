@@ -13765,9 +13765,14 @@
   {
    "numero": 282,
    "nome": "Comprare un'azione appena la borsa la fa ripartire dopo averla fermata per un crollo",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "F (dai prezzi si riconoscono solo 7 pause su 10; l'elenco ufficiale gratuito comincia dal 2020)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
