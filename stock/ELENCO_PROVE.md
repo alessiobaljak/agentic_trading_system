@@ -332,11 +332,11 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 312 | Vendere in giornata le piccole società che aprono in forte rialzo e hanno azioni nuove pronte da vendere | no | D, E (6,0% contro 15,2% l'anno; guadagna solo sui titoli che non si trovano in prestito) | non aperto |
 | 313 | Comprare a inizio mese quello che i fondi a regole devono comprare e vendere quello che devono vendere | no | C, E (2,95% contro 15,4% l'anno: l'effetto è troppo piccolo) | non aperto |
 | 314 | Seguire l'ultima mezz'ora del fondo sulla paura (VIXY) quando altri fondi sono obbligati a comprare o vendere | no | A, B, E (−4,7% contro 14,4% l'anno: per operazione guadagna circa zero, meno delle spese) | non aperto |
-| 315 | Comprare le società che assumono più specialisti stranieri | in corso | in calcolo | non aperto |
+| 315 | Comprare le società che assumono più specialisti stranieri | no | C, E (2,8% contro 14,6% l'anno; senza copertura rende di più ma scende molto peggio della borsa) | non aperto |
 | 316 | Comprare le società che finanziano più candidati alle elezioni | no | B, E (−5,75% contro 14,6% l'anno: salgono meno della borsa) | non aperto |
 | 317 | Vendere la borsa nei giorni in cui lo Stato incassa molti soldi dal mercato | no | B, E (0,4% contro 14,6% l'anno: in quei giorni la borsa va come negli altri) | non aperto |
 | 318 | Vendere le società che annunciano di cercare un compratore | in corso | in calcolo | non aperto |
-| 319 | Vendere le società che scrivono di essere sotto indagine della SEC | in corso | in coda | non aperto |
+| 319 | Vendere le società che scrivono di essere sotto indagine della SEC | in corso | in calcolo | non aperto |
 | 320 | Vendere le azioni delle società appena entrate in fallimento | in corso | in coda | non aperto |
 
 

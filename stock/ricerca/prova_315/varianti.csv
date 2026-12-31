@@ -1,0 +1,4 @@
+ora_utc,versione,stato,seme,commit,impronta_codice,rendimento_annuo,discesa,sharpe_oltre_contanti,esito,dettagli
+2026-12-31 23:35:54,A,eseguita,315,0f6cd59c,ef3346a7731d,0.02834,-0.59245,0.134,"esame intero: no (t robusto 0.40 sotto 3; probabilita' con lo sconto per 3 versioni 0.22 sotto 0,80; 3 anni in perdita (2021, 2022, 2024), al massimo 0)","finale 12852 $, spese 39 $"
+2026-12-31 23:35:54,B,eseguita,315,0f6cd59c,ef3346a7731d,0.19453,-0.47727,0.733,"esame intero: no (t robusto 2.33 sotto 3; 1 anni in perdita (2022), al massimo 0)","finale 49344 $, spese 31 $"
+2026-12-31 23:35:54,C,eseguita,315,0f6cd59c,ef3346a7731d,-0.01881,-0.57694,-0.193,"esame intero: no (netto non positivo; t robusto -0.55 sotto 3; probabilita' con lo sconto per 3 versioni 0.04 sotto 0,80; 5 anni in perdita (2017, 2021, 2022, 2023, 2024), al massimo 0)","finale 8432 $, spese 30 $"
