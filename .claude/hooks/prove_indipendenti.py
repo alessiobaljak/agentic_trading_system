@@ -14,7 +14,7 @@ RADICE = Path(__file__).resolve().parents[2]
 CHI = {"strategy-scout", "strategy-scout-azioni"}      # uno per settore dal 31 dicembre 2026
 PRIMA_PULITA = 309      # le regole scritte dalla 309 in poi non citano risultati (tests/test_prove_indipendenti.py); quelle di prima sì
 _DOCUMENTI = ("research/programma5", "research/programma6", "research/programma7")
-_PULITI = {"METODO_PROVE.md"}      # il metodo senza risultati, scritto apposta per chi scrive e calcola le prove nuove (30 dicembre 2026)
+_PULITI = {"METODO_PROVE.md", "TRECENTONOVESIMA.md", "TRECENTODECIMA.md"}      # il metodo senza risultati e i due esempi di regole
 _VIETATI = [
     r"RISULTATI_", r"risultati_", r"vault_", r"aperture\.json", r"\baudits\b", r"\bgate2\b", r"\ballocazione\b", r"research/trials", r"REGISTRO\.md", r"research/INDEX",
     r"--(prova|riepilogo|cerca)\b", r"storico_mesi", r"MISURA", r"andremo_live", r"leve_di_profitto", r"state\.md", r"SESSION_STATE", r"CONFRONTO", r"ops/results",
@@ -58,6 +58,9 @@ def _documento_vecchio(testo: str) -> bool:
             if f.is_file():
                 n = re.match(r"# Prova (\d+)", f.read_text(encoding="utf-8", errors="replace"))
                 if not n or int(n[1]) < PRIMA_PULITA:
+                    return True
+                # una prova già calcolata ha l'esito in fondo alle regole (31 dicembre 2026: lo scout ne aveva letti due senza volerlo)
+                if (f.parent / f"RISULTATI_{f.name}").exists() or (f.parent / f"risultati_{f.stem.lower()}").exists():
                     return True
     return False
 

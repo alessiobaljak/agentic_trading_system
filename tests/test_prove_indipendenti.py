@@ -51,6 +51,16 @@ def test_il_blocco_vale_per_i_due_scout_e_copre_anche_le_azioni(chi, percorso):
         assert not m.motivo({"agent_type": chi, "tool_name": "Read", "tool_input": {"file_path": f"/home/user/agentic_trading_system/{lecito}"}})
 
 
+def test_le_regole_di_una_prova_gia_calcolata_non_si_aprono():
+    """31 dicembre 2026: in fondo alle regole di 311 e 339 ci sono gli esiti, e il blocco lasciava aprirle. I due esempi e le prove non ancora calcolate restano leggibili."""
+    m, p7 = _gancio(), RADICE / "research" / "programma7"
+    leggi = lambda nome: m.motivo({"agent_type": "strategy-scout", "tool_name": "Read", "tool_input": {"file_path": str(p7 / nome)}})  # noqa: E731
+    assert leggi("TRECENTOUNDICESIMA.md") and leggi("TRECENTOTRENTANOVESIMA.md") and leggi("TRECENTOTRENTUNESIMA.md")
+    for esempio in ("TRECENTONOVESIMA.md", "TRECENTODECIMA.md", "METODO_PROVE.md"):
+        assert not leggi(esempio)
+        assert not _colpe((p7 / esempio).read_text(encoding="utf-8"))
+
+
 def _colpe(testo: str) -> list:
     """Le frasi che portano nelle regole di una prova i risultati di un'altra, o rendimenti del periodo chiuso."""
     testa = re.split(r"\n## (?:Chiuso prima|Il periodo chiuso)", testo)[0]
