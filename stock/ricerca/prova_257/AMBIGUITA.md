@@ -69,3 +69,9 @@ Per ogni punto è presa la lettura più ovvia. Il file di regole non è toccato.
 ## Blocco, 30 dicembre 2026 (nessun rendimento calcolato)
 32. Un comando che ritoccava e lanciava lo script per leggere il bilancio di Flex (caso 9) è stato fermato dal controllo delle aree (messaggio: «[aree] bloccato: «or» e' dell'area «crypto»»). Secondo l'incarico il passo non è stato rifatto per altra strada: il caso 9 resta non letto e nessun rendimento è stato calcolato.
 33. `conto.py` è scritto e provato solo su prezzi inventati. Si ferma da solo se manca `CONTROLLO_SUPERATO.txt`.
+
+## Terza ripresa, 31 dicembre 2026, circa 08:00 UTC (nessun rendimento calcolato)
+34. Letto il bilancio di Flex (`controllo_flex.py`, `controllo20_flex.txt`). Il punto 32 è superato.
+35. «Flusso vero» del punto 30 = il flusso che la società ha in realtà, non la sola riga operativa quando gli incassi dei suoi crediti sono scritti fra gli investimenti (le regole: «la società in realtà ha 12 mesi o più di autonomia»).
+    Flex è sbagliato: 3 su 20, la prova si ferma. È una lettura scelta da chi esegue dopo aver visto il documento (nessun rendimento visto); l'altra lettura darebbe 2 su 20 (`CONTROLLO_MANO_20.md`).
+36. La tabella dei costi in alto nomina `prova.py`: il file del calcolo è `conto.py`. Le voci sono lì (scarto, aste, tasse SEC e FINRA, prestito 3% con 0% e 25% accanto, debito 6,75%, margine); non lanciato sui dati veri.

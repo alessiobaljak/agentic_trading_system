@@ -12666,9 +12666,14 @@
   {
    "numero": 257,
    "nome": "Vendere allo scoperto le società che stanno finendo i soldi in cassa",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "F (dai bilanci non si capisce bene chi sta davvero finendo i soldi: 3 errori su 20 controllati, al massimo 2)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -13150,7 +13155,7 @@
    "numero": 268,
    "nome": "Comprare prima quello che i fondi di settore a pesi uguali devono ricomprare ogni tre mesi",
    "esito": "in corso",
-   "perche": "in coda (resta da finire lo scarico dei prezzi)",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

@@ -1,6 +1,6 @@
 # Prova 257: secondo controllo a mano, 20 casi (seme 2570), 30 dicembre 2026
 
-**Stato: non concluso.** 19 casi letti: 2 sbagliati. Il 20° (Flex) non è stato letto sul documento originale. Le regole fermano la prova con più di 2 sbagliati: l'esito dipende da quel caso.
+**Stato: concluso il 31 dicembre 2026: NON superato.** 20 casi letti: **3 sbagliati** (AXDX, OMER, FLEX). Il massimo ammesso è 2: la prova si ferma e resta «non misurabile».
 
 Righe dei documenti in `controllo20_righe.txt` (indirizzi in testa a ogni caso). Sbagliato = autonomia vera da 12 mesi in su.
 
@@ -14,7 +14,7 @@ Righe dei documenti in `controllo20_righe.txt` (indirizzi in testa a ogni caso).
 | 6 | SRNE | 9/2017 | 6,7 | giusto |
 | 7 | LGIH | 3/2018 | 4,7 | giusto |
 | 8 | PBYI | 3/2018 | 6,6 | giusto |
-| 9 | FLEX | 3/2019 | 6,9 | **non letto** (il programma ha preso un allegato invece del bilancio) |
+| 9 | FLEX | 3/2019 | 6,9 | **sbagliato** (letto il 31/12): il flusso operativo scritto (-2.971 milioni) esclude 3.586 milioni di incassi dei crediti ceduti, messi fra gli investimenti; con quelli il flusso è +615 milioni e la cassa non sta finendo |
 | 10 | OVID | 6/2020 | 8,0 | giusto |
 | 11 | GRTS | 9/2020 | 9,8 | giusto |
 | 12 | EIX | 6/2021 | 1,4 | giusto |
@@ -27,5 +27,9 @@ Righe dei documenti in `controllo20_righe.txt` (indirizzi in testa a ogni caso).
 | 19 | AAOI | 6/2024 | 2,9 | giusto |
 | 20 | NOVA | 9/2024 | 8,9 | giusto |
 
-Flex: nei file della SEC quel bilancio non ha nessuna delle voci degli investimenti, con cassa 1.697 milioni e flusso -2.971; per essere sbagliato dovrebbe avere almeno 1.274 milioni di titoli. **Non basta**: anche per Omero i file
-non riportano la voce, che nel documento c'è.
+## Caso 9, Flex (righe in `controllo20_flex.txt`)
+* Stato patrimoniale al 31/3/2019: cassa 1.697 milioni, **nessun titolo negoziabile**. Il dato raccolto è quindi giusto come trascrizione.
+* Rendiconto: flusso operativo -2.971; fra gli investimenti «Cash collections of deferred purchase price» +3.586; riacquisto di azioni proprie 189; la cassa nell'anno è **salita** di 224 milioni.
+* Regola (testo delle regole: «la società in realtà ha 12 mesi o più di autonomia»; punto 30: «il flusso vero»): Flex non sta finendo la cassa e non deve emettere azioni. **Sbagliato.**
+* L'altra lettura possibile, detta per intero: prendendo come «vero» il flusso operativo così come è scritto, l'autonomia resta 6,9 mesi, il caso sarebbe giusto e il controllo passerebbe (2 su 20). Il caso 13 (MDRX) era stato
+  segnato «giusto secondo le regole» per un flusso che comprende le attività cedute; lì non ho rifatto la lettura.

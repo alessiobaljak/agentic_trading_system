@@ -3,3 +3,4 @@ ora_utc,prova,variante,parametri,esito,note
 2026-12-30T22:05Z,257,V2,"autonomia<24 mesi; fino a 50 nomi 0,6%; SPY 70 IWM 30; paniere 30",non calcolata,controllo a mano dei bilanci fallito prima di ogni rendimento
 2026-12-30T22:05Z,257,V3,"autonomia<12 mesi; 25 nomi 2%; SPY 50 IWM 50; paniere 50",non calcolata,controllo a mano dei bilanci fallito prima di ogni rendimento
 2026-12-30T22:16Z,257,"V1 V2 V3","dopo la correzione del dato",non calcolate,"controllo dei 20 casi non concluso: 19 letti, 2 sbagliati, 1 non letto"
+2026-12-31T08:03Z,257,"V1 V2 V3","dopo la correzione del dato",non calcolate,"controllo dei 20 casi non superato: 3 sbagliati su 20 (Flex letto); prova ferma, non misurabile"

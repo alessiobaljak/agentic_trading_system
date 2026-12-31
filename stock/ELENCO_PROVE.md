@@ -274,7 +274,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 254 | Comprare quello che il fondo delle azioni in corsa dovrà comprare | no | D (14,7% contro 14,4% l'anno: tutto il vantaggio viene da un mese solo, novembre 2020) | non aperto |
 | 255 | Vendere chi deve rinnovare molti debiti quando le banche stringono, con più dati dai bilanci | no | B (11,2% contro 14,6% l'anno e discesa peggiore: chi ha molti debiti in scadenza sale di più, non di meno) | non aperto |
 | 256 | Il rimbalzo dopo una brutta chiusura, su 13 fondi invece del solo Nasdaq | no | B, E (5,2% contro 14,4% l'anno e discesa del 54%: sugli altri fondi il rimbalzo rende poco più delle spese) | non aperto |
-| 257 | Vendere allo scoperto le società che stanno finendo i soldi in cassa | in corso | in calcolo | non aperto |
+| 257 | Vendere allo scoperto le società che stanno finendo i soldi in cassa | no | F (dai bilanci non si capisce bene chi sta davvero finendo i soldi: 3 errori su 20 controllati, al massimo 2) | non aperto |
 | 258 | La strategia della notte che impara ogni tre mesi invece di una volta l'anno | no | D (18,9% contro 17,8% l'anno dell'originale: il miglioramento non si distingue dal caso, e perde in due anni) | non aperto |
 | 259 | Nei giorni di vendita di fine mese, comprare le azioni vicine al massimo e vendere le lontane | no | B (13,8% contro 14,6% l'anno e discesa peggiore: il vantaggio di fine mese viene tutto dal 2022) | non aperto |
 | 260 | Meno borsa quando le notti dell'ultimo anno hanno reso troppo | no | D (16,5% contro 14,6% l'anno e discesa minore, ma con 5 cambi in nove anni; prima del 2016 perdeva nettamente contro la borsa) | non aperto |
@@ -285,7 +285,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 265 | La strategia della paura a breve con titoli di Stato al posto dei contanti | no | B (12,6% contro 14,4% l'anno: i titoli di Stato rendono come i contanti e scendono di più) | non aperto |
 | 266 | Meno borsa quando tutti i settori si muovono insieme, di più quando si slegano | no | B, E (10,1% contro 14,4% l'anno con la stessa discesa: l'avviso arriva quando il crollo è già avvenuto) | non aperto |
 | 267 | Comprare le casse di risparmio appena diventate società per azioni | no | B (11,4% contro 14,6% l'anno: banche prese a caso rendono di più) | non aperto |
-| 268 | Comprare prima quello che i fondi di settore a pesi uguali devono ricomprare ogni tre mesi | in corso | in coda (resta da finire lo scarico dei prezzi) | non aperto |
+| 268 | Comprare prima quello che i fondi di settore a pesi uguali devono ricomprare ogni tre mesi | in corso | in calcolo | non aperto |
 | 269 | Comprare le azioni seguite dagli stessi analisti di quelle appena salite | no | F (i nomi degli analisti non ci sono gratis; giudizi solo per 6 società uscite dalla borsa su 234) | non aperto |
 | 270 | Comprare i settori che vendono ai settori appena saliti | no | B (11,4% contro 14,6% l'anno: scegliere i settori a caso è lo stesso) | non aperto |
 | 271 | Comprare chi è salito nel mese fra le azioni grandi più scambiate, e vendere chi è sceso | no | C (13,3% contro 15,3% l'anno, discesa −27,7% contro −33,7%) | non aperto |
