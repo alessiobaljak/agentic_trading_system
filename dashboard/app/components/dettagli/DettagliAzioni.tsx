@@ -79,18 +79,19 @@ function NottiDemo({ dati }: { dati: NotteDemo }) {
   );
 }
 
+type DatiAzioniForse = TutteLeAzioni['di'][string] | undefined;
 function TutteAConfronto({ tutte }: { tutte: TutteLeAzioni }) {
   const { di } = tutte;
   const curve = useMemo<SerieCurva[]>(() => [
     ...VISIBILI.filter((s) => s.nelGrafico && s.tipo === 'paper').map((s) => ({ chiave: s.ramo, nome: s.breve, colore: s.colore, giorni: serieConOggi(di[s.ramo].dr) })),
     { chiave: 'borsa', nome: 'La borsa (SPY)', colore: 'var(--text-dim)', giorni: BORSA },
   ], [di]);
-  const demo1 = di.azioni_demo1;
+  const demo1: DatiAzioniForse = di.azioni_demo1;       // può non esserci: le strategie si tolgono (31 dicembre 2026)
   return (
     <>
-      <CurveA100 curve={curve} oggi={demo1.inCorso ? demo1.ultimo : null} periodi />
+      <CurveA100 curve={curve} oggi={demo1?.inCorso ? demo1.ultimo : null} periodi />
       <p className="cr-nota">Le strategie tolte dal paper il 31 dicembre sono in Archivio, «Tolte dal paper».</p>
-      <ContoSecondoDemo dati={tutte.demo2} />
+      {VISIBILI.some((s) => s.conto2) && <ContoSecondoDemo dati={tutte.demo2} />}
     </>
   );
 }

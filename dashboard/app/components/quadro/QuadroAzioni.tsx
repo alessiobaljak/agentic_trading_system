@@ -23,6 +23,14 @@ export default function QuadroAzioni() {
       valore: m.valore, oggi: m.oggi, sette: m.sette, inizio: m.dallInizio, ultima: { numero: contro, testo: contro == null ? '—' : punti(contro), segno: true }, serie: serieConOggi(d.dr),
     }];
   }), [tutte]);
+  if (!STRATEGIE_AZIONI.some((def) => def.tipo !== 'demo')) {
+    return (
+      <>
+        <div className="ag-testa"><h1>Nessuna strategia accesa</h1><p>Nel paper entra solo chi passa tutte le prove senza nemmeno un anno in perdita.</p></div>
+        <p className="cr-nota">La ricerca continua ogni giorno: a che punto è si vede in <a href="#azioni/agenti">Agenti</a>. Quelle tolte, con tutto il loro storico, sono in <a href="#azioni/archivio">Archivio</a>.</p>
+      </>
+    );
+  }
   const battito = tutte.azioni?.battito ?? null;
   const eta = battito != null ? Math.max(0, adesso - battito) : null;
   const soglia = tutte.azioni?.soglia_battito_s ?? 1800;
