@@ -1,21 +1,24 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2026-12-31T12:37:41Z",
+ "aggiornato": "2026-12-31T13:01:15Z",
  "domande": [
   {
-   "id": "notte-spese-vere",
-   "titolo": "Spengo anche la notte con il modello?",
+   "id": "quattro-o-regola",
+   "titolo": "Tengo le quattro con un solo anno in perdita, o applico la regola alla lettera?",
    "del": "2026-12-31",
-   "testo": "È l'unica strategia rimasta accesa, solo calcolata. Con le spese scritte nel suo esame il 2018 è in guadagno (+6,5%), ma con le commissioni vere di Alpaca, conosciute dopo, è in perdita (−5,8%).",
+   "testo": "Cinque strategie sempre in guadagno e migliori della borsa non ci sono: fra quelle accese nessuna. Quattro però battono la borsa, scendono meno e hanno un solo anno in perdita dal 2016; la borsa ne ha due.",
    "punti": [
-    "Con le commissioni vere dal 2018: 19,4% l'anno contro il 13,1% della borsa, discesa peggiore −11,5% contro −33,7%.",
-    "Anche il 2019 è quasi zero: +1,4%, meno degli interessi. Dal 2020 ogni anno è in guadagno."
+    "Notte con il modello (dal 2018): 19,4% l'anno, in perdita nel 2018.",
+    "Regola sul VIX: 16,1% l'anno, in perdita nel 2018.",
+    "Feste a leva 2: 17,5% l'anno, in perdita nel 2022.",
+    "Conto tutte insieme: 20,2% l'anno, in perdita nel 2022."
    ],
-   "consiglio": "No, tienila come unica eccezione: non usa soldi, nemmeno finti sul demo, e spegnendola non misureremmo più niente in avanti.",
-   "seNo": "Resta accesa nel paper.",
+   "consiglio": "Tieni le quattro: sono le migliori che abbiamo e usano solo soldi finti. Paura a breve, borsa agitata e SPY più titoli di Stato restano spente.",
+   "seNo": "Vale quello che hai già detto: resta solo la notte con il modello, e i due demo si svuotano quando installi.",
    "opzioni": [
-    "No, tieni accesa la notte con il modello",
-    "Sì, spegni anche la notte con il modello"
+    "Tieni le quattro con un solo anno in perdita",
+    "Regola alla lettera: resta solo la notte con il modello",
+    "Spegni tutto, anche la notte con il modello"
    ]
   },
   {
