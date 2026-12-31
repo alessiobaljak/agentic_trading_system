@@ -87,6 +87,7 @@ cancellare `/tmp/pip-*` a mano dopo aver preso questa versione. Controllo: `test
 
 6. **Chi resta nel paper e in dashboard** (il proprietario, 31 dicembre 2026: «c'erano strategie con anni in perdita, oppure aveva creato un cluster chiamato secondo demo con dentro più strategie, ma non va bene, cioè deve seguire le regole che gli abbiamo dato»):
    * **nessuna strategia accesa con un anno in perdita**, nemmeno fra quelle entrate prima della regola: si ferma, lo storico resta e si vede in Archivio con il motivo;
+   * **le eccezioni le decide solo lui**, con le sue parole scritte: per le azioni la 176, la regola sul VIX, la 20 e il conto insieme («Ok solo queste 4», 31 dicembre 2026, 13:02 UTC); per le crypto «Eventi», finché non risponde. Per le prove nuove non ci sono eccezioni;
    * **una scheda per strategia** (lui, alla sessione stock, stesso giorno: «dobbiamo avere una scheda per strategia»): mai un gruppo mostrato come una strategia sola. Se due strategie usano lo stesso conto demo (non se ne aprono altri), i soldi di ognuna sono separati. Il conto «insieme» del regista (sezione 4b) è una strategia come le altre e deve passare lo stesso esame, anni compresi;
    * **i demo sono la prova degli ordini**: fuori dalla classifica e dal grafico a confronto, in tutte le aree; una strategia va sul demo solo dopo il percorso intero e con il suo sì. Un demo senza una strategia così resta vuoto.
    Controllo: `python3 -m scripts.parita_aree` (riga «Strategie accese con un anno in perdita») e `tests/test_anni_in_perdita.py`.
@@ -102,6 +103,7 @@ Il proprietario: «serve creare un altro agente separato sia per crypto che per 
 
 ## 5. Gli agenti e il modo di lavorare (gli stessi per tutte le aree)
 Il proprietario, 31 dicembre 2026: «le due sessioni crypto e stock devono seguire stessi processi, protocollo, agenti e modi di lavorare; quello che cambia possono essere solo gli agenti scout e ricercatore, che pensano e cercano, per essere specifici del settore in cui operano».
+* **Un agente esegue e basta**: `installer`, l'installatore (31 dicembre 2026). Porta sulla macchina la versione che la sessione principale ha ordinato; non decide, non toglie, non riavvia (sezione 5c).
 * **Sei agenti sono uno solo per tutti**, stesso file: backtest-auditor (giudica), strategy-improver (ogni giorno un passo su una strategia in corso), strategy-combiner (il regista, sezione 4b), live-path-reviewer (codice degli ordini), gate2-reconciler (ogni lunedì: paper e demo contro la ricerca), portfolio-allocator (ogni lunedì: quale strategia e quanto capitale).
 * **Due agenti hanno un file per settore**: chi cerca e chi calcola. Crypto: `strategy-scout` e `strategy-researcher`. Azioni: `strategy-scout-azioni` e `strategy-researcher-azioni`. La parte fra i segni «UGUALE PER TUTTE LE AREE» è identica parola per parola nei due file (`tests/test_agenti_uguali.py`): cambia solo quello che riguarda il mercato.
 * **Il percorso è uno**: scout → regole salvate prima → verifica → ricercatore → esame → revisore → secondo periodo una volta sola → paper → regista → confronto e capitale del lunedì → demo e soldi veri con l'ok del proprietario. Gli incarichi a chi cerca e a chi calcola sono fissi e senza risultati di altre prove (`research/INCARICHI.md`, `stock/INCARICHI.md`).
@@ -131,6 +133,17 @@ Il proprietario, 31 dicembre 2026: «le due sessioni crypto e stock devono segui
 | Codice che manda ordini | `bot/` | `stock/servizio/`, `stock/demo2/`, `stock/demo_notte/` |
 | Numeri veri di conto e paper | `ops/results/`, `docs/state.md` | `ops/aree/stock/results/`, `stock/paper/` |
 | Domande per il proprietario | `domande/crypto.json` | `domande/azioni.json` |
+
+
+## 5c. Le installazioni sulla macchina (31 dicembre 2026)
+Il proprietario: «senza tasto nella Dashboard voglio che le faccia tu in autonomia [...] un agente dedicato a quello con un compito preciso e che esegue quello che tu o la sessione master propone ma che non può da solo decidere di installare rimuovere o altre cose».
+1. Il codice nuovo passa da **live-path-reviewer**. Senza APPROVE non si va avanti.
+2. La **sessione principale dell'area** scrive e salva l'ordine in `ops/installazioni/<area>.json`: versione (40 lettere e cifre), quali parti, rapporto del guardiano, cosa cambia, ora, chi lo ordina. Vale 48 ore.
+3. Chiama **installer**, che manda l'ordine alla macchina e riporta l'esito. Un blocco nel codice gli lascia solo questo (`.claude/hooks/installatore.py`). Se la sessione non lo vede ancora, i tre comandi del suo file li lancia la sessione principale, mai un agente generico: il blocco guarda il nome dell'agente.
+4. La macchina rifà i controlli, installa **solo i file uguali a quelli rivisti dal guardiano** (per ora solo il secondo demo; il primo si installa a mano), la prova senza ordini e, se non va, rimette quella di prima (`scripts/installa_azioni.py`). Mai mentre i demo comprano e vendono, mai su un conto vero.
+* **Non serve chiedere al proprietario** per installare sui conti demo una versione approvata dal guardiano; glielo si dice dopo, in una riga. Se l'installazione **accende o spegne una strategia**, il suo sì a quella scelta deve esserci già.
+* **Restano con il suo ok esplicito**: i riavvii del bot delle crypto, gli spegnimenti, i conti demo nuovi e tutto ciò che riguarda soldi veri.
+* **La password di root non si salva da nessuna parte.** La macchina accetta solo i comandi della sua lista, che sta sulla macchina e la cambia solo lui (`ops/README.md`).
 
 ## 6. La macchina Hetzner (una sola, condivisa)
 * **Ogni area ha i suoi servizi** sulla macchina (un servizio di sistema per area, con il nome dell'area), la sua cartella e le sue

@@ -325,6 +325,7 @@ Principio del proprietario: chi scrive una strategia non la valuta, chi la valut
   con un perché forte che trova (non una o due: 22 novembre), nei giri delle 08:17 e delle 20:17 (12 dicembre: «almeno due volte al giorno») o quando la coda resta senza prove pronte. Non calcola e non giudica.
 * **strategy-combiner** (il regista; modello medio; dal 30 dicembre): usa **insieme** le strategie già nel paper per guadagnare di più sullo stesso conto (quote, posizioni unite, leva, chi usare e quando), regole scritte prima, al massimo tre versioni per
   prova; quando una strategia nuova entra nel paper, ogni lunedì dopo gate2-reconciler e su richiesta. Non cambia né spegne strategie; il conto insieme entra accanto. Memoria `research/insieme/INDEX.md`; le azioni hanno il loro (`stock/insieme/`).
+* **installer** (l'installatore; modello medio; dal 31 dicembre): esegue l'ordine d'installazione che la sessione principale ha scritto in `ops/installazioni/` dopo l'APPROVE di live-path-reviewer, e riporta l'esito. Non decide, non toglie, non riavvia; solo conti demo (`REGOLE_COMUNI.md` sezione 5c).
 * **portfolio-allocator** (modello medio; prima dei soldi veri il più potente; dall'8 novembre): ogni lunedì dopo gate2-reconciler,
   e prima di ogni proposta di demo combinato o di soldi veri, dice quale strategia o miscela usare in produzione e con quale
   capitale, con regole scritte prima (`allocazione/REGOLE.md`, da far approvare al proprietario). Propone, non esegue.

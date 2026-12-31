@@ -85,6 +85,12 @@ non vale mai, e una lista committata nel repository fa rifiutare tutto (revision
 Prima di scrivere la lista di un'area, i file delle chiavi del bot devono essere leggibili solo da root (`chmod 600`):
 dalla cartella del repository, `runuser -u <utente> -- cat <file delle chiavi>` deve fallire (backlog P40).
 
+## Le installazioni delle azioni (31 dicembre 2026)
+
+La voce `installa-azioni` non prende argomenti: cosa installare sta in `installazioni/azioni.json`, scritto dalla sessione principale dopo l'APPROVE del guardiano degli ordini. La richiesta la manda l'agente
+`installer` con `python3 -m scripts.ordina_installazione`; sulla macchina lavora `scripts/installa_azioni.py` (controlli, versione esatta, prova senza ordini, ritorno alla versione di prima se non va). Regole:
+`REGOLE_COMUNI.md`, sezione 5c. Si attiva una volta sola, dalla macchina: `sudo bash scripts/abilita_installazioni.sh`. Per toglierla: cancellare le righe `installa-azioni` e `azioni-…` da `ops/allowlist`.
+
 ## Fermarlo
 
 ```bash

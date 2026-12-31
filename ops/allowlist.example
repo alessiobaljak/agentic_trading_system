@@ -210,6 +210,21 @@ lancia-super: .venv/bin/python -m scripts.supervisor
 riavvia-gate: systemctl restart trading-optimizer.timer
 riavvia-super-timer: systemctl restart trading-supervisor.timer
 
+# ---- le azioni: installazione e letture (31 dicembre 2026) ------------------
+# Il proprietario: «voglio che le faccia tu in autonomia [...] un agente dedicato a quello con un compito preciso». Cosa installare non lo sceglie la richiesta: sta in
+# ops/installazioni/azioni.json, scritto dalla sessione principale dopo l'APPROVE del guardiano degli ordini. Solo conti demo; se la prova non riesce rimette la versione di prima
+# (scripts/installa_azioni.py). Si aggiungono alla lista vera con: sudo bash scripts/abilita_installazioni.sh
+installa-azioni: .venv/bin/python -m scripts.installa_azioni
+# le letture dei file scritti dai servizi: mai da root su un collegamento messo da altri (C533)
+azioni-ultimo-giro: dd if=/var/lib/trading-stock/ultimo_giro.json iflag=nofollow status=none
+azioni-demo1-spenta: grep -n ^CHIUSA /opt/trading-stock/codice/strategia_vix.py
+azioni-demo2-esito: runuser -u nobody -- cat /var/lib/trading-stock-demo2/ultimo_esito.json
+azioni-demo2-parti: runuser -u nobody -- cat /var/lib/trading-stock-demo2/stato.json
+azioni-demo2-giornale: runuser -u nobody -- cat /var/lib/trading-stock-demo2/giornale.csv
+azioni-demo2-versione: cat /opt/trading-stock-demo2/attuale/codice/VERSIONE
+azioni-log: journalctl -u trading-stock -u trading-stock-demo2 -n 60 --no-pager
+azioni-timer: systemctl list-timers trading-stock.timer trading-stock-demo2.timer --no-pager
+
 # ---- DISTRUTTIVE: lasciate commentate di proposito -------------------------
 # Queste due restano fuori ANCHE quando si e' tentati di "abilitare tutto adesso
 # che ci sono". Il criterio non e' quanto sono utili: e' che non si possono

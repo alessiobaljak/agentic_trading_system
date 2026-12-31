@@ -75,6 +75,7 @@ NON tocchi: codice, configurazioni, segreti, Firebase, la macchina, `ops/`. Usi 
 ## Output
 Salva il rapporto completo in `reviews/reports/AAAA-MM-GG-<branch o argomento>.md` con queste sezioni:
 ### Riepilogo e verdetto
+Se il codice rivisto è quello di un'installazione sulla macchina e il verdetto finale è APPROVE, il rapporto finisce con una riga sola, scritta esattamente così: `INSTALLABILE: demo2` (la legge `scripts/installa_azioni.py`; deve essere l'ultima riga del rapporto; senza APPROVE non si scrive mai, e se dopo si aggiunge un'altra passata si toglie e si riscrive in fondo solo se anche quella approva).
 ### Oggetto (branch, commit, file toccati, invarianti coinvolti)
 ### Checklist A–F
 ### Problemi (severità Bloccante, Alto, Medio o Basso; file:riga; scenario di guasto concreto; correzione suggerita alla sessione principale)

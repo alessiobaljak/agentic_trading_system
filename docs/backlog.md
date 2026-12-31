@@ -1468,6 +1468,14 @@ Le regole scritte non si cambiano a metà: si aggiunge accanto una seconda colon
 * Chiuso il 31 dicembre: il controllo delle aree non scambia più parole e percorsi fra virgolette per file delle crypto (`tests/test_hook_aree.py`).
 * I sei agenti comuni hanno ancora nel testo esempi delle crypto: la scheda dell'area dice cosa vale al loro posto. Se un rapporto delle azioni li usa per sbaglio, si toglie l'esempio.
 
+### P78 — Prima dei soldi veri: la macchina esegue come root programmi presi dal ramo (31 dicembre 2026)
+`scripts/ops_agent.py` gira ogni minuto come root dalla cartella del repository, e il bot anche: chi riesce a scrivere nel ramo comanda la macchina, e la lista dei comandi permessi da sola non basta a fermarlo. Oggi ci sono solo soldi finti. Prima del conto vero: una copia di `ops_agent.py` e di `installa_azioni.py` fuori dal repository, di root, aggiornata solo dal proprietario; il ramo protetto su GitHub;
+l'approvazione della versione con il suo identificativo, come già previsto per il conto vero (`conto_vero_versione_approvata`).
+
+### P79 — L'installatore: quello che resta (31 dicembre 2026)
+Da `reviews/reports/2026-12-31-installatore.md`. (1) **Il primo demo delle azioni si installa ancora a mano** (C526): la sua `--prova` non carica strategia né librerie, e `installa.sh` aggiorna le librerie del servizio acceso. Prima di aprirlo: una prova che carica davvero tutto, e il ritorno anche delle librerie. (2) Mentre installa (al massimo 15 minuti) `ops_agent` non fa altro: si fermano la guardia del bot e i
+file che chiudono tutto (C536). Da risolvere prima del conto vero, insieme a P78. (3) Senza la riga fissa basta un APPROVE in un rapporto senza richieste di correzioni (C541), e un ritocco salvato insieme al rapporto passa per rivisto (C542): il guardiano scriva sempre la riga fissa e le impronte.
+
 ### P77 — Il conto delle monete di tendenza: i bassi rimasti dalla revisione (31 dicembre 2026)
 Dal rapporto `reviews/reports/2026-12-31-paper-monete-di-tendenza.md` (APPROVE alla seconda passata). Non fermano niente:
 * C520, in parte: con un buco della raccolta fra uno e sette giorni entrano insieme anche monete entrate in lista giorni prima. È lo stesso della ricerca: si guarda solo se la raccolta si ferma davvero.
