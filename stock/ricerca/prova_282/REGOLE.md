@@ -81,3 +81,7 @@ peso di marzo 2020, i quattro punti della lettura, `varianti.csv`, `AMBIGUITA.md
 Il punto 1 del segnale, da solo, userebbe il futuro: il minimo di tutta la giornata può arrivare **dopo** la pausa, e un titolo fermato a -6% che poi risale resterebbe fuori. Correzione: una pausa conta solo se il
 minimo toccato **prima della riapertura** è già almeno l'8% sotto la chiusura del giorno prima. Il minimo della giornata serve solo a scegliere cosa scaricare. Anche il controllo del punto 4 si fa con questo limite.
 Le pause di tutto il mercato (marzo 2020) non sono pause del titolo: quei minuti si riconoscono perché si ferma anche lo SPY, e non contano.
+
+## Regola nuova del proprietario (31/12/2026, scritta prima di ogni rendimento di questa prova)
+«Per quanto riguarda gli anni metti per ora nessuno in perdita»: nell'esame intero dove è scritto «al massimo un anno in perdita» vale **nessun anno in perdita** (oltre gli interessi sui contanti, contato anche col guadagno composto).
+`ricerca/giudizio.py` è già aggiornato. Nient'altro cambia.

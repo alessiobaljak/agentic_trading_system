@@ -77,3 +77,7 @@ Se regge: 2-6 punti l'anno sopra lo SPY. Probabilità di passare tutto: circa 0,
 * La spesa in azioni al suo giorno di deposito è già in casa: `ricerca/dati/conti_voci/` (voce `ShareBasedCompensation`, 2012-2024, valori come depositati). Se la voce di riserva non c'è, quei titoli restano fuori e si dice quanti.
 * Il numero di azioni è a volte vecchio dopo fusioni e scorpori e gonfierebbe S proprio nel gruppo scelto. Un titolo resta fuori se il numero del frontespizio e la media pesata delle azioni dell'ultimo bilancio
   depositato (`WeightedAverageNumberOfSharesOutstandingBasic`, in `ricerca/dati/conti/`) distano di oltre 2 volte, o se uno dei due è sotto 1 milione. Si scrive quanti escono così. Nient'altro cambia.
+
+## Regola nuova del proprietario (31/12/2026, scritta prima di ogni rendimento di questa prova)
+«Per quanto riguarda gli anni metti per ora nessuno in perdita»: nell'esame intero dove è scritto «al massimo un anno in perdita» vale **nessun anno in perdita** (oltre gli interessi sui contanti, contato anche col guadagno composto).
+`ricerca/giudizio.py` è già aggiornato. Nient'altro cambia.

@@ -89,3 +89,7 @@ Se riesce: 1-4 punti l'anno sopra lo SPY. Probabilità di passare tutto: circa 1
 Codice in questa cartella, dati in `stock/ricerca/dati/p268/` (al massimo 500 MB, i file di passaggio si cancellano), `AMBIGUITA.md`,
 `varianti.csv`, `RISULTATI.md` con ogni condizione e il suo numero, la tabella delle coppie fondo-cambio saltate, il numero di corti non
 apribili, e quante volte la pressione supera il 10% degli scambi medi (solo descrittivo).
+
+## Regola nuova del proprietario (31/12/2026, scritta prima di ogni rendimento di questa prova)
+«Per quanto riguarda gli anni metti per ora nessuno in perdita»: nell'esame intero dove è scritto «al massimo un anno in perdita» vale **nessun anno in perdita** (oltre gli interessi sui contanti, contato anche col guadagno composto).
+`ricerca/giudizio.py` è già aggiornato. Nient'altro cambia.

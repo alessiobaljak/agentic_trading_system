@@ -82,3 +82,7 @@ calcolato né visto.** Cambia solo la definizione della cassa; segnale, universo
 * **Nuovo controllo a mano, prima di ogni rendimento**: 20 casi nuovi presi a caso (seme 2570) contro il bilancio originale. Un caso è sbagliato se la società in realtà ha 12 mesi o più di autonomia. Con più di 2 sbagliati su
   20 la prova si ferma e resta «non misurabile»; non si aggiungono altre voci.
 * Il conteggio minimo resta quello scritto (mediana di almeno 10 società al mese). Si riporta quante società col segnale non hanno una serie di prezzi, anno per anno.
+
+## Regola nuova del proprietario (31/12/2026, scritta prima di ogni rendimento di questa prova)
+«Per quanto riguarda gli anni metti per ora nessuno in perdita»: nell'esame intero dove è scritto «al massimo un anno in perdita» vale **nessun anno in perdita** (oltre gli interessi sui contanti, contato anche col guadagno composto).
+`ricerca/giudizio.py` è già aggiornato. Nient'altro cambia.

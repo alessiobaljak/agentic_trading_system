@@ -1,19 +1,7 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2026-12-31T07:55:00Z",
+ "aggiornato": "2026-12-31T07:57:00Z",
  "domande": [
-  {
-   "id": "controllo-aree",
-   "titolo": "Faccio correggere il controllo che ferma per errore i miei agenti?",
-   "del": "2026-12-31",
-   "testo": "Un controllo impedisce alle azioni di scrivere nei file delle crypto, ed è giusto. Però scambia pezzi di comandi per file delle crypto: due prove (società che finiscono i soldi, fondi di settore) sono ferme prima dei conti per questo.",
-   "consiglio": "Sì: la sessione crypto corregge il controllo senza toglierlo, e io riprendo le due prove rifacendo i comandi fermati, sempre e solo nella cartella delle azioni.",
-   "seNo": "Le due prove restano ferme e altre si fermeranno.",
-   "opzioni": [
-    "Sì, correggete il controllo e riprendete le due prove ferme delle azioni",
-    "No, il controllo resta com'è"
-   ]
-  },
   {
    "id": "regole-capitale",
    "titolo": "Approvi le sei regole sul capitale delle azioni?",
@@ -33,19 +21,6 @@
     "Approvo le sei regole sul capitale delle azioni",
     "Delle sei regole sul capitale delle azioni cambierei il punto "
    ]
-  },
-  {
-   "id": "protezione-crolli",
-   "titolo": "Apro il 2025-2026 per la protezione contro i crolli comprata quando costa poco?",
-   "del": "2026-12-30",
-   "testo": "Nel 2016-2024 ha reso il 17,7% l'anno contro il 14,6% della borsa, con discesa del 22% contro 34%. Manca di poco il voto minimo, e il revisore ha visto che senza i tre episodi migliori rende meno della borsa.",
-   "consiglio": "No: il vantaggio viene da troppo pochi episodi.",
-   "seNo": "Resta chiusa, fuori dal paper.",
-   "opzioni": [
-    "No, la protezione contro i crolli resta chiusa",
-    "Sì, apri il 2025-2026 per la protezione contro i crolli"
-   ],
-   "quandoVuoi": true
   },
   {
    "id": "nasdaq-leva-2",
@@ -85,19 +60,6 @@
     "No, lascialo dov'è"
    ],
    "quandoVuoi": true
-  },
-  {
-   "id": "societa-veicolo",
-   "titolo": "Provo sul 2025-2026 la vendita delle società entrate in borsa con una scatola vuota?",
-   "del": "2026-12-31",
-   "testo": "Nel 2016-2024 ha reso il 21,5% l'anno contro il 14,6% della borsa, con un solo anno in perdita. Mancano due voti per un soffio. Ma quasi tutto il guadagno viene da azioni difficili da prendere in prestito: col loro costo vero, su 10.000 $, renderebbe circa il 7,6%.",
-   "consiglio": "No: il passato è vero, ma quasi di sicuro non si può eseguire. Il 2025-2026 non ci direbbe niente sul prestito.",
-   "seNo": "Resta chiusa, fuori dal paper.",
-   "opzioni": [
-    "No, la vendita delle società entrate con una scatola vuota resta chiusa",
-    "Sì, prova il 2025-2026 della vendita delle società entrate con una scatola vuota"
-   ],
-   "quandoVuoi": true
   }
  ],
  "daFareTitolo": "Piccole cose che puoi fare solo tu",
@@ -134,6 +96,12 @@
   }
  ],
  "risposte": [
+  {
+   "titolo": "Faccio correggere il controllo che ferma per errore i miei agenti?",
+   "del": "2026-12-31",
+   "risposta": "Sì correggi (detto nella chat crypto)",
+   "fatto": "Corretto dalla sessione crypto il 31 dicembre. Riprendo le due prove che erano ferme: le società che finiscono la cassa e i fondi di settore a pesi uguali."
+  },
   {
    "titolo": "Apro il 2025-2026 per il conto che unisce le strategie?",
    "del": "2026-12-30",

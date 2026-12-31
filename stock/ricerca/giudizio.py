@@ -1,6 +1,7 @@
-"""Il giudizio dell'esame intero per le prove nuove delle azioni (dalla 217). Il proprietario, 29 dicembre 2026: «1 anno in perdita lo possiamo accettare».
-`prova_001/esame.py` resta com'è (lo usano le prove vecchie e il demo): qui si legge il suo risultato e si perdona un solo anno in perdita, contato oltre gli interessi sui contanti."""
-ANNI_AMMESSI = 1
+"""Il giudizio dell'esame intero per le prove nuove delle azioni. Il proprietario, 31 dicembre 2026: «per quanto riguarda gli anni metti per ora nessuno in perdita»; supera, per ora, l'anno accettato il
+29 dicembre («1 anno in perdita lo possiamo accettare»), con cui sono state giudicate le prove dalla 217 alla 285, tranne quelle ancora in calcolo il 31 dicembre (257, 268, 282, 284).
+`prova_001/esame.py` resta com'è (lo usano le prove vecchie e il demo): qui si legge il suo risultato. Gli anni si contano oltre gli interessi sui contanti."""
+ANNI_AMMESSI = 0
 
 
 def giudizio(risultato: dict, anni_ammessi: int = ANNI_AMMESSI) -> dict:
