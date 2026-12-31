@@ -324,6 +324,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 304 | Comprare le società che ricevono più contratti dallo Stato | no | B, E (−6,3% contro 15,1% l'anno: chi riceve più contratti poi sale meno) | non aperto |
 | 305 | Comprare un'azione che la borsa ha fermato perché crollava, appena riparte (elenco ufficiale delle pause) | in corso | in calcolo | non aperto |
 | 306 | Comprare le banche prudenti e vendere quelle che prestano troppo in fretta | no | B, E (−6,7% contro 14,6% l'anno: le banche che crescono in fretta sono salite di più) | non aperto |
+| 307 | Comprare le società dove il dirigente che vende ogni anno stavolta non ha venduto | in corso | in coda | non aperto |
+| 308 | Vendere le società che hanno dato azioni nuove in privato a pochi compratori | in corso | in coda | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
