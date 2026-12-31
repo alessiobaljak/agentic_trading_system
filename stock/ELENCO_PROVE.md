@@ -275,7 +275,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 255 | Vendere chi deve rinnovare molti debiti quando le banche stringono, con più dati dai bilanci | no | B (11,2% contro 14,6% l'anno e discesa peggiore: chi ha molti debiti in scadenza sale di più, non di meno) | non aperto |
 | 256 | Il rimbalzo dopo una brutta chiusura, su 13 fondi invece del solo Nasdaq | no | B, E (5,2% contro 14,4% l'anno e discesa del 54%: sugli altri fondi il rimbalzo rende poco più delle spese) | non aperto |
 | 257 | Vendere allo scoperto le società che stanno finendo i soldi in cassa | in corso | in coda (ferma: resta da leggere un bilancio su 20 prima di calcolare) | non aperto |
-| 258 | La strategia della notte che impara ogni tre mesi invece di una volta l'anno | in corso | in calcolo | non aperto |
+| 258 | La strategia della notte che impara ogni tre mesi invece di una volta l'anno | no | D (18,9% contro 17,8% l'anno dell'originale: il miglioramento non si distingue dal caso, e perde in due anni) | non aperto |
 | 259 | Nei giorni di vendita di fine mese, comprare le azioni vicine al massimo e vendere le lontane | no | B (13,8% contro 14,6% l'anno e discesa peggiore: il vantaggio di fine mese viene tutto dal 2022) | non aperto |
 | 260 | Meno borsa quando le notti dell'ultimo anno hanno reso troppo | no | D (16,5% contro 14,6% l'anno e discesa minore, ma con 5 cambi in nove anni; prima del 2016 perdeva nettamente contro la borsa) | non aperto |
 | 261 | Comprare chi fa ricomprare in fretta le proprie azioni da una banca | no | F (troppo pochi casi: fra 10 e 35 l'anno, nessun rendimento calcolato) | non aperto |

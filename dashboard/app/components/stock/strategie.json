@@ -12697,9 +12697,14 @@
   {
    "numero": 258,
    "nome": "La strategia della notte che impara ogni tre mesi invece di una volta l'anno",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D (18,9% contro 17,8% l'anno dell'originale: il miglioramento non si distingue dal caso, e perde in due anni)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

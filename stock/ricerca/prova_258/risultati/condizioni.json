@@ -1,0 +1,61 @@
+{
+ "1": {
+  "passa": true,
+  "V0": 0.18895861983575313,
+  "SPY": 0.13636996171296434,
+  "discesa_V0": -0.08882938843502242,
+  "discesa_SPY": -0.3371725559557689
+ },
+ "2": {
+  "passa": true,
+  "V0": 0.18895861983575313,
+  "originale": 0.17832327193312136,
+  "discesa_V0": -0.08882938843502242,
+  "discesa_originale": -0.11915778712470604
+ },
+ "3a": {
+  "passa": true,
+  "gruppi_in_cui_V0_vince": 5
+ },
+ "3b": {
+  "passa": false,
+  "mediana_differenze": 0.012461242010832096,
+  "distanza_originali": 0.014930874566045249
+ },
+ "3c": {
+  "passa": false,
+  "t_20_ritardi": 1.0799501222376369,
+  "t_semplice": 0.9385142265635636,
+  "t_capped": 0.9385142265635636,
+  "media_annua_somma": 0.013170025802220158
+ },
+ "4": {
+  "passa": false,
+  "prob_sharpe_sopra_spy": 0.9593340004454844,
+  "prob_sharpe_sopra_spy_capped": 0.9593340004454844,
+  "differenza": {
+   "probabilita_con_sconto": 0.6144722917212467,
+   "probabilita_senza": 0.6443730483423485,
+   "giorni_efficaci": 1561,
+   "probabilita_capped_senza": 0.6443730483423485,
+   "sharpe": 0.14835191521210558
+  }
+ },
+ "6": {
+  "passa": false,
+  "scritta": "esame intero: no (2 anni in perdita (2018, 2019), al massimo 1)",
+  "anni_composti_in_perdita": [
+   2018,
+   2019
+  ],
+  "t": 3.055257189550857,
+  "t_capped": 3.055257189550857,
+  "prob_sconto": 0.9978875198211448,
+  "prob_capped": 0.9982778693949438
+ },
+ "7": {
+  "passa": true,
+  "V0": 0.04861469574705968,
+  "originale": 0.044171036131079644
+ }
+}
