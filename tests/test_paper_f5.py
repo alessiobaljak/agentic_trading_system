@@ -215,6 +215,98 @@ def test_senza_il_regolamento_delle_00_si_aspetta(tmp_path):
     assert p.pesi_del_lunedi(m, {}) is not None
 
 
+def _muto(finto, percorso_muto: str, monete, risposta=None):
+    """Binance che per alcune monete non risponde a una richiesta; (funzione, elenco delle richieste mute)."""
+    chieste: list = []
+
+    def chiedi(percorso, parametri):
+        if percorso == percorso_muto and parametri["symbol"] in monete:
+            chieste.append(parametri["symbol"])
+            return risposta
+        return finto(percorso, parametri)
+    return chiedi, chieste
+
+
+def _strategia(classe, chiedi, tmp_path, nome):
+    return classe(None, chiedi=chiedi, file_stato=tmp_path / nome, interruttore=tmp_path / "x", pausa_s=0.0)
+
+
+def _pronto(tmp_path, classe=f5.PaperF5):
+    m = f5.lunedi_di(20750)
+    finto = _Finto(m)
+    finto.adesso_ms = m * f5.GIORNO_MS + 300_000
+    pesi, lunghi, corti, n = _strategia(classe, finto, tmp_path, "s.json").pesi_del_lunedi(m, {})
+    return m, finto, pesi, {"lunghi": sorted(lunghi), "corti": sorted(corti)}, n
+
+
+@pytest.mark.parametrize("classe", [f5.PaperF5, f5.PaperG11, f5.PaperG1N])
+@pytest.mark.parametrize("risposta", [None, []])
+@pytest.mark.parametrize("percorso", ["/fapi/v1/fundingRate", "/fapi/v1/klines"])
+def test_una_moneta_tenuta_non_letta_rinvia_e_non_vale_mai_zero(tmp_path, classe, risposta, percorso):
+    """31 dicembre 2026: con lo scarico del funding fallito il segnale valeva 0 (la moneta sembrava conveniente da comprare); con quello delle candele la moneta si chiudeva subito. Ora si richiede subito, si rinvia
+    la decisione al massimo due volte, poi si decide senza di lei e la notte dopo non si rinvia più."""
+    m, finto, pesi, st, n = _pronto(tmp_path, classe)
+    muta = st["corti"][0]
+    chiedi, chieste = _muto(finto, percorso, {muta}, risposta)
+    q = _strategia(classe, chiedi, tmp_path, "s2.json")
+    assert q.pesi_del_lunedi(m, st) is None and len(chieste) == 2
+    assert q.pesi_del_lunedi(m, st) is None
+    r = q.pesi_del_lunedi(m, st)
+    assert r is not None and muta not in r[0] and muta not in r[1] | r[2]
+    assert list(q._senza_dati.values()) == [[muta]]
+    q._rinvii_dati = (m - 7, 9)                                  # i rinvii di un'altra decisione non contano
+    assert q.pesi_del_lunedi(m, st) is not None                  # già esclusa la volta prima: non rinvia ogni notte
+    q.chiedi = finto                                             # appena Binance risponde si decide come sempre
+    assert q.pesi_del_lunedi(m, {})[0] == pesi and q._senza_dati == {} and q._mute_prima == {"candele": set(), "funding": set()}
+
+
+def test_poche_candele_di_monete_non_tenute_non_fermano(tmp_path):
+    m, finto, pesi, st, n = _pronto(tmp_path)
+    fuori = sorted(set(finto.funding) - set(st["lunghi"]) - set(st["corti"]))[:1] if hasattr(finto, "funding") else []
+    if not fuori:
+        pytest.skip("il mercato finto non ha monete fuori dal portafoglio")
+    chiedi, _ = _muto(finto, "/fapi/v1/klines", set(fuori))
+    assert _strategia(f5.PaperF5, chiedi, tmp_path, "s3.json").pesi_del_lunedi(m, st) is not None
+
+
+@pytest.mark.parametrize("percorso", ["/fapi/v1/fundingRate", "/fapi/v1/klines"])
+def test_se_binance_non_risponde_si_rinvia_sempre_e_non_si_chiede_due_volte(tmp_path, percorso):
+    """Prima, con tutte le candele mute, il paper chiudeva tutto e segnava la decisione come presa; e richiedere tutto da capo teneva fermi per il doppio del tempo stop e pulsante dei demo."""
+    m, finto, pesi, st, n = _pronto(tmp_path)
+
+    class Tutte:
+        def __contains__(self, x):
+            return True
+    chiedi, chieste = _muto(finto, percorso, Tutte())
+    q = _strategia(f5.PaperF5, chiedi, tmp_path, "s4.json")
+    for giro in range(1, 5):
+        assert q.pesi_del_lunedi(m, st) is None
+        assert len(chieste) == 4 * giro                            # 30 monete: ci si ferma alla quarta muta (oltre il 10%), senza richiederle (C509)
+    assert q._rinvii_dati == (None, 0)                            # non consuma i due rinvii
+
+
+def test_con_il_funding_tutto_positivo_la_moneta_muta_non_diventa_la_piu_conveniente(tmp_path):
+    """Il buco da cui è partito tutto (C508): con i tassi tutti sopra zero, come quasi sempre, un funding non letto contato zero finiva fra le comprate."""
+    m = f5.lunedi_di(20750)
+    finto = _Finto(m)
+    finto.adesso_ms = m * f5.GIORNO_MS + 300_000
+    finto.funding = {s: 0.0001 * (i + 1) for i, s in enumerate(finto.prezzo)}
+    muta = "C15USDT"
+    prima = _strategia(f5.PaperF5, finto, tmp_path, "a.json").pesi_del_lunedi(m, {})
+    assert muta not in prima[0]
+    q = _strategia(f5.PaperF5, _muto(finto, "/fapi/v1/fundingRate", {muta})[0], tmp_path, "b.json")
+    assert q.pesi_del_lunedi(m, {}) is None and q.pesi_del_lunedi(m, {}) is None
+    assert muta not in q.pesi_del_lunedi(m, {})[0]
+
+
+def test_senza_nessun_segnale_non_si_chiude_tutto(tmp_path, monkeypatch):
+    m, finto, pesi, st, n = _pronto(tmp_path)
+    q = _strategia(f5.PaperF5, finto, tmp_path, "s5.json")
+    monkeypatch.setattr(q, "segnali", lambda funding, m: {s: float("nan") for s in funding})
+    assert q.pesi_del_lunedi(m, st) is None
+    assert q.pesi_del_lunedi(m, {}) == ({}, set(), set(), n)     # da vuoto resta vuoto, come prima
+
+
 def test_g1_decide_ogni_giorno(tmp_path):
     from bot.core.firebase_client import _InMemoryStore
     m = f5.lunedi_di(20750)

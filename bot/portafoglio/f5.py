@@ -67,6 +67,8 @@ SCARTO, SCARTO_ALTRE = {"BTCUSDT": 0.0001, "ETHUSDT": 0.0001, "SOLUSDT": 0.0001}
 ORA_RIBILANCIO_S = 300          # lunedi' 00:05 UTC
 OGNI_VALUTAZIONE_S = 3600
 ATTESA_DOPO_ERRORE_S = 1800     # un ribilancio o una prova non riusciti si riprovano dopo 30 minuti, non a ogni giro
+RINVII_PER_DATI = 2             # per poche monete non lette (candele o funding) la decisione si rinvia al massimo due volte (un'ora), poi si decide senza di loro
+CANDELE_MUTE_AMMESSE = 5        # fino a cinque monete non tenute senza candele non fermano la decisione: una su 500 contratti può sempre mancare
 GIORNO_MS = 86_400_000
 # il funding regolato (12 novembre 2026, confronto con il demo in gate2/reports/2026-11-12-G1-funding-commissioni.md): Binance
 # pubblica il regolamento di ogni moneta anche minuti dopo l'ora, quindi si tiene il punto letto moneta per moneta (prima: il massimo
@@ -201,6 +203,8 @@ def _chiedi_http(percorso: str, parametri: dict) -> Optional[object]:
         try:
             r = requests.get(f"{FAPI}{percorso}", params=parametri, timeout=15)
             if r.status_code in (418, 429):
+                if prova == 2:
+                    print(f"[paper_f5] GET {percorso} fallito: troppe richieste ({r.status_code})")
                 time.sleep(min(float(r.headers.get("Retry-After", 5) or 5), 30.0))
                 continue
             r.raise_for_status()
@@ -291,6 +295,7 @@ def scala_neutra(pesi: dict, beta: dict) -> tuple:
 class PaperF5:
     # dove scrive e da cosa si accende; G1 (sotto) cambia solo questi e il giorno della decisione
     RAMO, ETICHETTA, INTERRUTTORE_DI_SERIE, FILE_DI_SERIE = "/paper_f5", "paper_f5", INTERRUTTORE, FILE_STATO
+    CANDELE = 40                   # candele giornaliere chieste per moneta
     MISURA_SCARTI = False          # la misura dello scarto la fa una sola istanza (G1, ogni giorno)
     PUBBLICA_FUNDING = False       # il funding per regolamento e moneta su Firebase: solo G1 (il confronto con il demo)
     LETTURA_ORARIA = False         # la lettura di ogni ora in /<ramo>/ore: solo G1, accanto a quella del demo (ordini-1)
@@ -311,6 +316,9 @@ class PaperF5:
         self._ultimo_tentativo = 0.0
         self._ultimo_controllo_limite = 0.0
         self._ultimo_regolamento: dict = {}
+        self._mute_prima: dict = {}                     # {dato: monete escluse alla decisione prima perché non lette}
+        self._rinvii_dati: tuple = (None, 0)            # (decisione, rinvii già fatti)
+        self._senza_dati: dict = {}
         self._prova_fatta = False
         # quanto passa dentro un giro (ordini-3: la lettura dei prezzi arriva minuti dopo l'inizio del giro); nei test uno finto
         self.cronometro: Callable[[], float] = time.monotonic
@@ -396,14 +404,21 @@ class PaperF5:
         self._in_chiusura = in_chiusura(info, int(time.time() * 1000) + 8 * GIORNO_MS)
         return contratti_monete(info)
 
-    def _giornaliere(self, simbolo: str) -> dict:
-        k = self.chiedi("/fapi/v1/klines", {"symbol": simbolo, "interval": "1d", "limit": 40}) or []
+    def _giornaliere(self, simbolo: str) -> Optional[dict]:
+        """Le candele giornaliere; None se Binance non ha risposto o non ha dato niente (`_mancano_letture`)."""
+        k = self.chiedi("/fapi/v1/klines", {"symbol": simbolo, "interval": "1d", "limit": self.CANDELE})
         time.sleep(self.pausa_s)
+        if not k:
+            return None
         return {int(r[0]) // GIORNO_MS: (float(r[1]), float(r[4]), float(r[7])) for r in k}
 
-    def _funding_giorni(self, simbolo: str, da_ms: int) -> dict:
-        f = self.chiedi("/fapi/v1/fundingRate", {"symbol": simbolo, "startTime": da_ms, "limit": 1000}) or []
+    def _funding_giorni(self, simbolo: str, da_ms: int) -> Optional[dict]:
+        """Il funding per giorno di tenuta; None se Binance non ha risposto o non ha dato niente. Prima tornava vuoto, e una moneta non letta
+        valeva «funding zero», cioè fra le più convenienti da comprare (trovato il 31 dicembre 2026; nei registri non se n'è vista traccia, ma non sempre l'avrebbero scritta)."""
+        f = self.chiedi("/fapi/v1/fundingRate", {"symbol": simbolo, "startTime": da_ms, "limit": 1000})
         time.sleep(self.pausa_s)
+        if not f:
+            return None
         out: dict = {}
         for x in f:
             d = giorno_di_tenuta(int(x["fundingTime"]))
@@ -527,6 +542,7 @@ class PaperF5:
                 "costo_a_mercato": a_mercato, "ordini_limite": len(variazioni),
                 "equity_prima": equity, "equity_dopo": equity - costo, "eseguito": now,
                 "funding_medio_7": getattr(self, "_funding_medio_7", None),
+                "senza_dati": getattr(self, "_senza_dati", None) or None,
                 "neutralita": getattr(self, "_neutralita", None),
                 "filtro_tendenza": getattr(self, "_filtro_tendenza", None),
                 "prezzi_letti": round(letti, 1), "ordini_limite_dal": da_ms // 1000})
@@ -565,16 +581,21 @@ class PaperF5:
         contratti = self._contratti()
         if not contratti:
             return None
-        giornaliere = {s: self._giornaliere(s) for s in contratti}
+        self._senza_dati = {}
+        tenute = {s for s, q in (st.get("quantita") or {}).items() if q} | set(st.get("lunghi") or []) | set(st.get("corti") or [])
+        giornaliere = self._leggi(contratti, self._giornaliere)
+        if self._mancano_letture("candele", giornaliere, m, self._giornaliere, lambda mute: len(mute) > CANDELE_MUTE_AMMESSE or bool(tenute & set(mute))):
+            return None
+        giornaliere = {s: g or {} for s, g in giornaliere.items()}
         self._ultime_giornaliere = giornaliere
         uni = universo(giornaliere, contratti, lunedi_di(m))          # le 100 della settimana (per F5 m e' gia' il lunedi')
         uni = [s for s in uni if s not in getattr(self, "_in_chiusura", set())]
         self._ultimo_universo = list(uni)
-        funding, sigma = {}, {}
-        for s in uni:
-            sg = sigma_30({d: v[1] for d, v in giornaliere[s].items()}, m)
-            sigma[s] = sg
-            funding[s] = self._funding_giorni(s, (m - 8) * GIORNO_MS) if np.isfinite(sg) else None
+        sigma = {s: sigma_30({d: v[1] for d, v in giornaliere[s].items()}, m) for s in uni}
+        con_sigma = self._leggi([s for s in uni if np.isfinite(sigma[s])], lambda s: self._funding_giorni(s, (m - 8) * GIORNO_MS))
+        if self._mancano_letture("funding", con_sigma, m, lambda s: self._funding_giorni(s, (m - 8) * GIORNO_MS), bool):
+            return None
+        funding = {s: con_sigma.get(s) for s in uni}
         segnale = self.segnali(funding, m)
         # il funding medio dell'universo dei 7 giorni (idea 45 del registro, 25 ott 2026): si registra ogni giorno per misurare in
         # avanti, a tavolino, l'esposizione secondo il funding medio (sotto -11% l'anno F5 faceva +0,25% a settimana sul passato)
@@ -589,10 +610,51 @@ class PaperF5:
             print(f"[{self.ETICHETTA}] regolamento delle 00:00 non ancora pubblicato per {len(mancanti)} monete su {len(uni)}")
             return None
         pesi, lunghi, corti = pesi_banda(segnale, sigma, set(st.get("lunghi") or []), set(st.get("corti") or []))
+        if not pesi and tenute:                          # meno di MIN_MONETE con un segnale: non si chiude tutto per dati che mancano (C503)
+            print(f"[{self.ETICHETTA}] nessun peso con posizioni aperte (universo {len(uni)}): si riprova fra 30 minuti")
+            return None
         # la decisione del giorno resta in memoria per G1T e G1TM (sotto), che partono dai dati appena letti invece di riscaricarli
         # (revisione del 19 dicembre 2026, C401 e C402); nessun effetto su questa strategia
         self._ultimo_risultato = (m, dict(pesi), set(lunghi), set(corti), len(uni))
         return pesi, lunghi, corti, len(uni)
+
+    @staticmethod
+    def _leggi(monete, leggi: Callable) -> dict:
+        """{moneta: dati o None}; ci si ferma appena le mute superano il 10% (la decisione si rinvia comunque, `_mancano_letture`)."""
+        letti, mute = {}, 0
+        for s in monete:
+            letti[s] = leggi(s)
+            mute += letti[s] is None
+            if mute > 0.1 * len(monete):
+                break
+        return letti
+
+    def _mancano_letture(self, cosa: str, letti: dict, m: int, rileggi: Callable, ferma: Callable) -> bool:
+        """Vero se la decisione va rinviata di 30 minuti perché di qualche moneta non si sono letti i dati (``letti[s]`` None). Un dato che manca non vale mai zero.
+
+        Oltre il 10% di monete mute è Binance che non risponde: si rinvia sempre, senza richiederle (un altro giro intero terrebbe fermi stop e pulsante dei demo). Se sono poche si richiedono subito una volta;
+        se restano mute e ``ferma(mute)`` è vero (contano per la decisione) si rinvia, al massimo ``RINVII_PER_DATI`` volte in tutto per decisione, poi si decide senza di loro. Una moneta già esclusa alla
+        decisione prima non rinvia ogni notte. (31 dicembre 2026, C502-C507 della revisione.)"""
+        mute = [s for s, x in letti.items() if x is None]
+        if len(mute) > 0.1 * max(len(letti), 1):
+            print(f"[{self.ETICHETTA}] {cosa} non letto per {len(mute)} monete su {len(letti)}: si riprova fra 30 minuti")
+            return True
+        for s in mute:
+            letti[s] = rileggi(s)
+        mute = sorted(s for s in mute if letti[s] is None)
+        note = self._mute_prima.get(cosa, set())
+        nuove = [s for s in mute if s not in note]
+        giorno, fatti = self._rinvii_dati
+        fatti = fatti if giorno == m else 0
+        if nuove and ferma(nuove) and fatti < RINVII_PER_DATI:
+            self._rinvii_dati = (m, fatti + 1)
+            print(f"[{self.ETICHETTA}] {cosa} non letto per {len(nuove)} monete ({', '.join(nuove[:5])}): si riprova fra 30 minuti")
+            return True
+        self._mute_prima[cosa] = set(mute)
+        if mute:
+            self._senza_dati[cosa] = mute
+            print(f"[{self.ETICHETTA}] {cosa} non letto per {len(mute)} monete ({', '.join(mute[:5])}): si decide senza di loro")
+        return False
 
     def segnali(self, funding: dict, m: int) -> dict:
         """Il segnale di ogni moneta dal funding per giorno di tenuta (None = senza volatilita'): per F5 e G1 −funding dei 7 giorni."""
@@ -604,7 +666,7 @@ class PaperF5:
         r = self.pesi_del_lunedi(m, {})
         self._prova_fatta = r is not None
         if r is None or self.fb is None:
-            print(f"[{self.ETICHETTA}] prova a secco non riuscita: exchangeInfo non disponibile")
+            print(f"[{self.ETICHETTA}] prova a secco non riuscita: dati di Binance non disponibili")
             return
         pesi, lunghi, corti, n = r
         ordine = sorted(pesi.items(), key=lambda kv: -abs(kv[1]))
@@ -804,11 +866,7 @@ class PaperG1N(PaperG1):
     INTERRUTTORE_DI_SERIE = RADICE / "ops" / "paper_g1n_acceso"
     FILE_DI_SERIE = RADICE / "data" / "paper_g1n.json"
 
-    def _giornaliere(self, simbolo: str) -> dict:
-        # servono 91 chiusure per i 90 rendimenti del beta (G1 ne chiede 40)
-        k = self.chiedi("/fapi/v1/klines", {"symbol": simbolo, "interval": "1d", "limit": 100}) or []
-        time.sleep(self.pausa_s)
-        return {int(r[0]) // GIORNO_MS: (float(r[1]), float(r[4]), float(r[7])) for r in k}
+    CANDELE = 100                                       # servono 91 chiusure per i 90 rendimenti del beta (G1 ne chiede 40)
 
     def pesi_del_lunedi(self, m: int, st: dict) -> tuple:
         r = super().pesi_del_lunedi(m, st)
