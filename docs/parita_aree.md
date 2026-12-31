@@ -1,10 +1,9 @@
 # Le due sessioni lavorano allo stesso modo?
 
-Generato il 2026-12-31 07:37 UTC da `scripts/parita_aree.py`, ogni lunedì. Regole: `REGOLE_COMUNI.md`, sezioni 5 e 5b.
+Generato il 2026-12-31 08:22 UTC da `scripts/parita_aree.py`, ogni lunedì. Regole: `REGOLE_COMUNI.md`, sezioni 5 e 5b.
 
 **Da sistemare:**
 * azioni: Regole salvate prima del risultato (ultimi 14 giorni): 184 prove su 186; da guardare: 208, 211
-* azioni: Anni in perdita ammessi nell'esame (il proprietario, 31 dicembre 2026: nessuno): 1
 
 | Punto | Crypto | Azioni |
 |---|---|---|
@@ -12,8 +11,8 @@ Generato il 2026-12-31 07:37 UTC da `scripts/parita_aree.py`, ogni lunedì. Rego
 | Incarichi fissi per chi cerca e chi calcola | c'è, senza risultati | c'è, senza risultati |
 | Regola di pietra e periodo chiuso scritti | sì | sì |
 | Il codice ferma il paper prima del periodo chiuso | sì | sì |
-| Anni in perdita ammessi nell'esame (il proprietario, 31 dicembre 2026: nessuno) | nessuno | 1 |
-| Domande per il proprietario in dashboard | 4 aperte, aggiornate il 2026-12-31 | 6 aperte, aggiornate il 2026-12-31 |
+| Anni in perdita ammessi nell'esame (il proprietario, 31 dicembre 2026: nessuno) | nessuno | nessuno |
+| Domande per il proprietario in dashboard | 4 aperte, aggiornate il 2026-12-31 | 4 aperte, aggiornate il 2026-12-31 |
 | Codice degli ordini passato dal revisore | ultimo cambio già rivisto | ultimo cambio già rivisto |
 | chi cerca, ultimo lavoro (al massimo 2 giorni) | oggi | oggi |
 | chi calcola, ultimo lavoro (al massimo 3 giorni) | oggi | oggi |

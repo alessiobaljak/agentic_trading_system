@@ -171,3 +171,17 @@ chiusure di fine settimana (non le ore). F5 al 300% da `risultati_centosettantaq
 
 * 30 dicembre 2026 (prova 338, regole scritte, **non calcolate**: `TRECENTOTRENTOTTESIMA.md`): nel 2021-2024, in 59 lunedì su 208 meno di 5 vendute sono in discesa, il filtro sulle vendute di F5 con la tendenza si spegne e il 91% del peso venduto è su monete che salgono (conteggio, `miglioramenti/misure_f5/conta_338.json`). Tre varianti: quel peso va su Bitcoin ed Ether venduti; accanto alle originali.
 * 30 dicembre 2026 (prova 338 calcolata, 2021-2024): **non migliora**. Spostare su Bitcoin ed Ether le vendute che salgono rende le settimane brutte molto meno brutte (media da -8,6% a -4,4/-2,4% su F5TB), ma peggiora Sharpe e discesa in tutte e tre le versioni e fa peggio di monete scelte a caso (B e C). Numeri: `RISULTATI_TRECENTOTRENTOTTESIMA.md`.
+
+### Dati freschi (31 dicembre 2026, backlog P74): quante volte si è deciso in ritardo o con dati vecchi
+Script `research/miglioramenti/misure_f5/dati_freschi.py` (elenco in `dati_freschi.csv`), sulle risposte della macchina in `ops/results/`, 24 ottobre - 31 dicembre.
+* **302 decisioni viste nei registri (12 conti): 300 eseguite entro 25 minuti dalle 00:00.** Le 2 tardi sono prime accensioni (demo il 24 ottobre, F5 con la
+  tendenza solo sulle comprate il 28 dicembre). F5: 10 lunedì su 10, al massimo al minuto 23. G1: 65 giorni su 69 nei registri (25 ottobre e 13-15 novembre non coperti).
+* 430 letture dello stato: nessuna con l'ultimo ribilancio indietro. Nessun «regolamento delle 00:00 non pubblicato», nessun ribilancio rimandato, nessuno scarico
+  fallito dei paper. **Costo misurato del ritardo: zero** (non c'è stato nessun caso).
+* Dal codice (`bot/portafoglio/f5.py`): una moneta senza la candela di domenica esce dall'universo, quindi il caso della prova 338 (tutti i dati di un giorno prima)
+  non può succedere sui prezzi. Un bot fermo il lunedì comprerebbe tardi, con i dati giusti: è un ritardo diverso da quello della prova 338, che non lo misura.
+* **Un buco silenzioso, mai visto finora:** se la richiesta del funding di una moneta fallisce tre volte, `_funding_giorni` dà un elenco vuoto e `funding_7` dà **0**
+  (un segnale che sembra vero), non «manca». Il giro si ferma solo se le monete così sono più del 10%. Vale anche per i conti che eseguono la decisione del paper
+  (secondo demo, conto vero). Correzione proposta (percorso degli ordini: sessione principale e live-path-reviewer): richiesta fallita = segnale mancante e moneta
+  contata fra le «mancanti» (o ribilancio rimandato se è una moneta già in portafoglio).
+* Limite: si vede solo quello che è finito nei registri richiesti; le prime settimane al 300% e un guasto lungo della macchina non ci sono mai stati.
