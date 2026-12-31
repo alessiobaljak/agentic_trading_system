@@ -23,6 +23,12 @@ def test_il_controllo_vede_davvero_le_strategie_e_gli_anni():
     assert p.anni({"mesi": {"2022-01": 0.1, "2022-02": -0.2}, "giorni": {"2022-02-28": 0.5, "2023-01-02": -0.01}}) == {"2022": 1.1 * 0.8 * 1.5 - 1, "2023": -0.010000000000000009}
 
 
+def test_chi_resta_per_sua_scelta_ha_le_sue_parole_scritte():
+    """Il proprietario, 31 dicembre 2026, 13:02 UTC: «Ok solo queste 4» (176, regola sul VIX, 20 e conto insieme). Una voce in più serve una sua frase nuova."""
+    assert set(p.TENUTE_DA_LUI) == {"224-insieme"} and all("«" in x for x in p.TENUTE_DA_LUI.values())
+    assert "«Ok solo queste 4»" in (RADICE / "docs" / "decisioni_del_proprietario.md").read_text(encoding="utf-8")
+
+
 def test_chi_resta_in_eccezione_ha_una_domanda_aperta_al_proprietario():
     aperte = {x["id"] for x in json.loads((RADICE / "domande" / "crypto.json").read_text(encoding="utf-8"))["domande"]}
     assert not p.IN_DOMANDA or "eventi-2021" in aperte

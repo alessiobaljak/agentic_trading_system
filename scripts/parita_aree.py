@@ -78,7 +78,8 @@ def regole_prima(file: dict) -> dict:
     return out
 
 
-# {strategia: perché resta}: solo quelle su cui il proprietario ha una domanda aperta o ha già detto di sì
+# {strategia: perché resta}: solo quelle che il proprietario ha deciso di tenere, con le sue parole, e quelle su cui ha una domanda aperta
+TENUTE_DA_LUI = {"224-insieme": "2022 −10,3%; «Ok solo queste 4», 31 dicembre 2026, 13:02 UTC, chat delle azioni (stock/STATO.md)"}
 IN_DOMANDA = {"paper_eventi": "2021 −1,2%, chiesto al proprietario il 31 dicembre 2026 (domande/crypto.json, `eventi-2021`)"}
 
 
@@ -107,8 +108,8 @@ def accese() -> dict:
 
 
 def con_anni_in_perdita() -> dict:
-    """{area: {strategia: {anno: perdita}}} delle accese, senza quelle in domanda."""
-    return {a: {n: persi for n, x in s.items() if n not in IN_DOMANDA and (persi := {k: v for k, v in x.items() if v < 0})} for a, s in accese().items()}
+    """{area: {strategia: {anno: perdita}}} delle accese, senza quelle in domanda e quelle tenute da lui."""
+    return {a: {n: persi for n, x in s.items() if n not in IN_DOMANDA and n not in TENUTE_DA_LUI and (persi := {k: v for k, v in x.items() if v < 0})} for a, s in accese().items()}
 
 
 def controlla(adesso: float | None = None) -> tuple[list, list]:
@@ -137,7 +138,7 @@ def controlla(adesso: float | None = None) -> tuple[list, list]:
 
     persi = con_anni_in_perdita()
     riga("Strategie accese con un anno in perdita (in dashboard, dal 2021)",
-         {a: (not persi[a], "nessuna" if not persi[a] else "; ".join(f"{n} ({', '.join(f'{k} {v:+.1%}' for k, v in x.items())})" for n, x in persi[a].items())) for a in AREE})
+         {a: (not persi[a], "nessuna, oltre a quelle tenute dal proprietario" if not persi[a] else "; ".join(f"{n} ({', '.join(f'{k} {v:+.1%}' for k, v in x.items())})" for n, x in persi[a].items())) for a in AREE})
 
     def domande(a: str) -> tuple:
         d = json.loads((RADICE / AREE[a]["domande"]).read_text(encoding="utf-8"))
