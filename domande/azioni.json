@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2026-12-31T01:12:00Z",
+ "aggiornato": "2026-12-31T07:55:00Z",
  "domande": [
   {
    "id": "controllo-aree",
@@ -83,6 +83,19 @@
    "opzioni": [
     "Sì, cancella il file doppione VIXCLS.csv",
     "No, lascialo dov'è"
+   ],
+   "quandoVuoi": true
+  },
+  {
+   "id": "societa-veicolo",
+   "titolo": "Provo sul 2025-2026 la vendita delle società entrate in borsa con una scatola vuota?",
+   "del": "2026-12-31",
+   "testo": "Nel 2016-2024 ha reso il 21,5% l'anno contro il 14,6% della borsa, con un solo anno in perdita. Mancano due voti per un soffio. Ma quasi tutto il guadagno viene da azioni difficili da prendere in prestito: col loro costo vero, su 10.000 $, renderebbe circa il 7,6%.",
+   "consiglio": "No: il passato è vero, ma quasi di sicuro non si può eseguire. Il 2025-2026 non ci direbbe niente sul prestito.",
+   "seNo": "Resta chiusa, fuori dal paper.",
+   "opzioni": [
+    "No, la vendita delle società entrate con una scatola vuota resta chiusa",
+    "Sì, prova il 2025-2026 della vendita delle società entrate con una scatola vuota"
    ],
    "quandoVuoi": true
   }
