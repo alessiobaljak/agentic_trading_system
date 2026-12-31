@@ -325,7 +325,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 305 | Comprare un'azione che la borsa ha fermato perché crollava, appena riparte (elenco ufficiale delle pause) | no | B, E (−7,6% contro 15,7% l'anno dal 2019: dopo la pausa spesso scende ancora) | non aperto |
 | 306 | Comprare le banche prudenti e vendere quelle che prestano troppo in fretta | no | B, E (−6,7% contro 14,6% l'anno: le banche che crescono in fretta sono salite di più) | non aperto |
 | 307 | Comprare le società dove il dirigente che vende ogni anno stavolta non ha venduto | no | B, E (−2,3% contro 14,8% l'anno: chi tace rende meno di chi vende) | non aperto |
-| 308 | Vendere le società che hanno dato azioni nuove in privato a pochi compratori | in corso | in calcolo | non aperto |
+| 308 | Vendere le società che hanno dato azioni nuove in privato a pochi compratori | no | B, E (1,3% contro 14,6% l'anno, cinque anni in perdita; con il prestito a lotti perde quasi tutto) | non aperto |
 | 309 | Vendere le società che annunciano una svalutazione pesante | no | B, E (−2,4% contro 14,4% l'anno: dopo l'annuncio non scendono più delle altre) | non aperto |
 | 310 | Comprare le società che inquinano di più e vendere quelle che inquinano meno, nello stesso settore | no | B, E (−2,9% contro 14,6% l'anno: fra chi inquina di più e di meno non c'è differenza) | non aperto |
 | 311 | Comprare le società che decidono di chiudere e restituire i soldi ai soci | in corso | in calcolo | non aperto |

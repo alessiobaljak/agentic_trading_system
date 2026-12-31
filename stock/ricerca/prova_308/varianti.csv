@@ -1,0 +1,24 @@
+ora_utc,versione,tenuta,conto,esito,numeri
+2026-12-31 20:40:07,V1,126,criterio,calcolata,annuo -0.3990 discesa -0.9903 sharpe -4.24
+2026-12-31 20:40:07,V2,63,criterio,calcolata,annuo -0.3887 discesa -0.9880 sharpe -3.73
+2026-12-31 20:40:08,V3,252,criterio,calcolata,annuo -0.3979 discesa -0.9905 sharpe -4.56
+2026-12-31 20:40:08,V1,126,senza_lotti,calcolata,annuo 0.0128 discesa -0.2944 sharpe 0.18
+2026-12-31 20:40:09,V2,63,senza_lotti,calcolata,annuo 0.0161 discesa -0.2159 sharpe 0.21
+2026-12-31 20:40:09,V3,252,senza_lotti,calcolata,annuo 0.0190 discesa -0.3098 sharpe 0.25
+2026-12-31 20:40:09,V1,126,lotti_su_tutti,calcolata,annuo -0.4111 discesa -0.9922 sharpe -6.47
+2026-12-31 20:40:09,V2,63,lotti_su_tutti,calcolata,annuo -0.4090 discesa -0.9916 sharpe -5.95
+2026-12-31 20:40:10,V3,252,lotti_su_tutti,calcolata,annuo -0.4143 discesa -0.9931 sharpe -6.01
+2026-12-31 20:40:10,V1,126,prestito_0,calcolata,annuo 0.0380 discesa -0.2421 sharpe 0.44
+2026-12-31 20:40:10,V2,63,prestito_0,calcolata,annuo 0.0403 discesa -0.2098 sharpe 0.43
+2026-12-31 20:40:11,V3,252,prestito_0,calcolata,annuo 0.0406 discesa -0.2653 sharpe 0.48
+2026-12-31 20:40:11,V1,126,prestito_15,calcolata,annuo -0.4344 discesa -0.9947 sharpe -5.47
+2026-12-31 20:40:11,V2,63,prestito_15,calcolata,annuo -0.4183 discesa -0.9932 sharpe -5.40
+2026-12-31 20:40:11,V3,252,prestito_15,calcolata,annuo -0.4286 discesa -0.9944 sharpe -5.68
+2026-12-31 20:40:12,V1,126,debito_compensato,calcolata,annuo -0.3990 discesa -0.9903 sharpe -4.24
+2026-12-31 20:40:12,V2,63,debito_compensato,calcolata,annuo -0.3887 discesa -0.9880 sharpe -3.73
+2026-12-31 20:40:12,V3,252,debito_compensato,calcolata,annuo -0.3979 discesa -0.9905 sharpe -4.56
+2026-12-31 20:40:12,V1,126,senza_non_facili,calcolata,annuo -0.0426 discesa -0.3448 sharpe -0.46
+2026-12-31 20:40:13,V2,63,senza_non_facili,calcolata,annuo -0.0295 discesa -0.2802 sharpe -0.24
+2026-12-31 20:40:13,V3,252,senza_non_facili,calcolata,annuo -0.0357 discesa -0.3514 sharpe -0.43
+2026-12-31 20:42:29,V1,126,rimescolato_1000,calcolata,"{""giri"": 1000, ""passa"": 0, ""rende_quanto_la_vera"": 895, ""annuo_mediano"": -0.3924447920497186, ""annuo_5"": -0.40094451638075584, ""annuo_95"": -0.3810892651065686, ""discesa_mediana"": -0.9889789444528096, ""pozzo_minimo"": 527}"
+2026-12-31 20:44:53,V1,126,rimescolato_1000_senza_lotti,calcolata,"{""giri"": 1000, ""passa"": 0, ""rende_quanto_la_vera"": 4, ""annuo_mediano"": -0.016770185319657793, ""annuo_5"": -0.03659948374210708, ""annuo_95"": 0.0030134342610435793, ""discesa_mediana"": -0.22149709168114318, ""pozzo_minimo"": 527}"

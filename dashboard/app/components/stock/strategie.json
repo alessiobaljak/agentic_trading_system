@@ -15045,9 +15045,18 @@
   {
    "numero": 308,
    "nome": "Vendere le società che hanno dato azioni nuove in privato a pochi compratori",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (1,3% contro 14,6% l'anno, cinque anni in perdita; con il prestito a lotti perde quasi tutto)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
