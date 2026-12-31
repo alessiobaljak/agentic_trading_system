@@ -4,6 +4,10 @@
    "scelta": "Tieni i demo solo come prova degli ordini, fuori dalla classifica",
    "ora": "2026-12-30T21:56:11Z"
   },
+  "eventi-2021": {
+   "scelta": "No, Eventi resta accesa",
+   "ora": "2026-12-31T12:30:27Z"
+  },
   "ramo-dashboard": {
    "scelta": "No, lasciamo un ramo solo",
    "ora": "2026-12-31T06:59:09Z"
@@ -18,6 +22,10 @@
   }
  },
  "azioni": {
+  "anni-in-perdita": {
+   "scelta": "Togli tutte quelle con anche un solo anno in perdita",
+   "ora": "2026-12-31T12:30:12Z"
+  },
   "conto-insieme": {
    "scelta": "Sì, apri il 2025-2026 per il conto insieme delle azioni",
    "ora": "2026-12-30T21:57:37Z"
