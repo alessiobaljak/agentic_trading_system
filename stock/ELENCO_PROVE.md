@@ -314,6 +314,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 294 | Comprare le società che hanno un consigliere in comune con società che stanno salendo | no | B, E (5,3% contro 15,2% l'anno: sapere chi siede nei consigli non aiuta a scegliere) | non aperto |
 | 295 | Vendere le società quando il revisore dubita per la prima volta che possano andare avanti | no | F (solo 50 casi in nove anni, ne servivano 150: non si può misurare) | non aperto |
 | 296 | Tenere le azioni solo la notte in cui staccano la cedola | in corso | in calcolo | non aperto |
+| 297 | Vendere un'azione prima del giorno in cui i dipendenti ricevono le loro, e ricomprarla dopo | in corso | in calcolo | non aperto |
+| 298 | Comprare le azioni salite molto quando ripartono dopo una pausa (metodo di un trader, dai video) | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
