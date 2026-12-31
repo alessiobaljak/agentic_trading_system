@@ -1,0 +1,38 @@
+{
+ "barre senza volume rettificato": 0,
+ "giorni-titolo cambiati da correggi": 2008,
+ "giorni sovrapposti": 34737,
+ "sovrapposti con chiusura rettificata diversa oltre 0,5%": {
+  "JOYY": 1892,
+  "OPLN": 877,
+  "PPLI": 1131
+ },
+ "barre aggiunte": 6682,
+ "simboli con barre aggiunte": 7,
+ "righe nuove": 1586,
+ "righe nuove per simbolo": {
+  "FSR": 799,
+  "LLL": 369,
+  "ESV": 232,
+  "GOEV": 166,
+  "MULN": 20
+ },
+ "righe uscite": 1699,
+ "giorni attesi trovati": [
+  1586,
+  1814
+ ],
+ "posizioni nuove": 246,
+ "posizioni in tutto": 88050,
+ "punti base medi per lato sulle nuove": {
+  "-1": -29.4,
+  "1": 41.7
+ },
+ "posizioni nuove per simbolo": {
+  "FSR": 153,
+  "GOEV": 50,
+  "ESV": 33,
+  "MULN": 10
+ },
+ "posizioni nuove senza asta d'uscita": 0
+}
