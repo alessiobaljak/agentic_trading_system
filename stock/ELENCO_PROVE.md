@@ -285,6 +285,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 265 | La strategia della paura a breve con titoli di Stato al posto dei contanti | no | B (12,6% contro 14,4% l'anno: i titoli di Stato rendono come i contanti e scendono di più) | non aperto |
 | 266 | Meno borsa quando tutti i settori si muovono insieme, di più quando si slegano | no | B, E (10,1% contro 14,4% l'anno con la stessa discesa: l'avviso arriva quando il crollo è già avvenuto) | non aperto |
 | 267 | Comprare le casse di risparmio appena diventate società per azioni | no | B (11,4% contro 14,6% l'anno: banche prese a caso rendono di più) | non aperto |
+| 268 | Comprare prima quello che i fondi di settore a pesi uguali devono ricomprare ogni tre mesi | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
