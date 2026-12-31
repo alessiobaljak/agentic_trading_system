@@ -329,6 +329,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 309 | Vendere le società che annunciano una svalutazione pesante | no | B, E (−2,4% contro 14,4% l'anno: dopo l'annuncio non scendono più delle altre) | non aperto |
 | 310 | Comprare le società che inquinano di più e vendere quelle che inquinano meno, nello stesso settore | no | B, E (−2,9% contro 14,6% l'anno: fra chi inquina di più e di meno non c'è differenza) | non aperto |
 | 311 | Comprare le società che decidono di chiudere e restituire i soldi ai soci | in corso | in calcolo | non aperto |
+| 312 | Vendere in giornata le piccole società che aprono in forte rialzo e hanno azioni nuove pronte da vendere | in corso | in calcolo | non aperto |
+| 313 | Comprare a inizio mese quello che i fondi a regole devono comprare e vendere quello che devono vendere | in corso | in coda | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
