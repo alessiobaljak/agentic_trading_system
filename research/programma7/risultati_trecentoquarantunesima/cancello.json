@@ -1,0 +1,557 @@
+{
+ "famiglia": "gemelli",
+ "coppie": 83,
+ "coppie_con_minuti_ammessi": 65,
+ "coppie_sotto_minimo_garanzia": [],
+ "giorni_scambi_mancanti": 1,
+ "per_coppia": {
+  "1000BONKUSDC": {
+   "moneta": "1000BONK",
+   "minuti_ammessi": 349989,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "1000LUNCBUSD": {
+   "moneta": "1000LUNC",
+   "minuti_ammessi": 382129,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "1000PEPEUSDC": {
+   "moneta": "1000PEPE",
+   "minuti_ammessi": 430653,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "1000SHIBBUSD": {
+   "moneta": "1000SHIB",
+   "minuti_ammessi": 448466,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "1000SHIBUSDC": {
+   "moneta": "1000SHIB",
+   "minuti_ammessi": 400456,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "AAVEUSDC": {
+   "moneta": "AAVE",
+   "minuti_ammessi": 0,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "ADABUSD": {
+   "moneta": "ADA",
+   "minuti_ammessi": 1065534,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "ADAUSDC": {
+   "moneta": "ADA",
+   "minuti_ammessi": 0,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "AGIXBUSD": {
+   "moneta": "AGIX",
+   "minuti_ammessi": 216689,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "AMBBUSD": {
+   "moneta": "AMB",
+   "minuti_ammessi": 6883,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "ANCBUSD": {
+   "moneta": "ANC",
+   "minuti_ammessi": 0,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "APEBUSD": {
+   "moneta": "APE",
+   "minuti_ammessi": 514439,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "APTBUSD": {
+   "moneta": "APT",
+   "minuti_ammessi": 400403,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "ARBUSDC": {
+   "moneta": "ARB",
+   "minuti_ammessi": 366536,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "AUCTIONBUSD": {
+   "moneta": "AUCTION",
+   "minuti_ammessi": 0,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "AVAXBUSD": {
+   "moneta": "AVAX",
+   "minuti_ammessi": 482337,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "AVAXUSDC": {
+   "moneta": "AVAX",
+   "minuti_ammessi": 411965,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "BCHUSDC": {
+   "moneta": "BCH",
+   "minuti_ammessi": 390340,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "BIOUSDC": {
+   "moneta": "BIO",
+   "minuti_ammessi": 0,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "BNBBUSD": {
+   "moneta": "BNB",
+   "minuti_ammessi": 1236776,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "BNBUSDC": {
+   "moneta": "BNB",
+   "minuti_ammessi": 520607,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "BOMEUSDC": {
+   "moneta": "BOME",
+   "minuti_ammessi": 360120,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "BTCBUSD": {
+   "moneta": "BTC",
+   "minuti_ammessi": 1521633,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "BTCUSDC": {
+   "moneta": "BTC",
+   "minuti_ammessi": 520821,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "CRVUSDC": {
+   "moneta": "CRV",
+   "minuti_ammessi": 259126,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "CVXBUSD": {
+   "moneta": "CVX",
+   "minuti_ammessi": 236803,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "DATAIPUSDC": {
+   "moneta": "DATAIP",
+   "minuti_ammessi": 0,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "DODOBUSD": {
+   "moneta": "DODO",
+   "minuti_ammessi": 2326,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "DOGEBUSD": {
+   "moneta": "DOGE",
+   "minuti_ammessi": 1051893,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "DOGEUSDC": {
+   "moneta": "DOGE",
+   "minuti_ammessi": 500964,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "DOTBUSD": {
+   "moneta": "DOT",
+   "minuti_ammessi": 474798,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "ENAUSDC": {
+   "moneta": "ENA",
+   "minuti_ammessi": 349916,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "ETCBUSD": {
+   "moneta": "ETC",
+   "minuti_ammessi": 384437,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "ETHBUSD": {
+   "moneta": "ETH",
+   "minuti_ammessi": 1298891,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "ETHFIUSDC": {
+   "moneta": "ETHFI",
+   "minuti_ammessi": 350061,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "ETHUSDC": {
+   "moneta": "ETH",
+   "minuti_ammessi": 520756,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "FILBUSD": {
+   "moneta": "FIL",
+   "minuti_ammessi": 405712,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "FILUSDC": {
+   "moneta": "FIL",
+   "minuti_ammessi": 369844,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "FTMBUSD": {
+   "moneta": "FTM",
+   "minuti_ammessi": 622421,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "FTTBUSD": {
+   "moneta": "FTT",
+   "minuti_ammessi": 304267,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "GALABUSD": {
+   "moneta": "GALA",
+   "minuti_ammessi": 610199,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "GALBUSD": {
+   "moneta": "GAL",
+   "minuti_ammessi": 418431,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "GMTBUSD": {
+   "moneta": "GMT",
+   "minuti_ammessi": 477252,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "HBARUSDC": {
+   "moneta": "HBAR",
+   "minuti_ammessi": 0,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "HYPEUSDC": {
+   "moneta": "HYPE",
+   "minuti_ammessi": 0,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "ICPBUSD": {
+   "moneta": "ICP",
+   "minuti_ammessi": 250197,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "IPUSDC": {
+   "moneta": "IP",
+   "minuti_ammessi": 0,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "KAITOUSDC": {
+   "moneta": "KAITO",
+   "minuti_ammessi": 0,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "LDOBUSD": {
+   "moneta": "LDO",
+   "minuti_ammessi": 434483,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "LEVERBUSD": {
+   "moneta": "LEVER",
+   "minuti_ammessi": 5902,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "LINKBUSD": {
+   "moneta": "LINK",
+   "minuti_ammessi": 464350,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "LINKUSDC": {
+   "moneta": "LINK",
+   "minuti_ammessi": 459151,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "LTCBUSD": {
+   "moneta": "LTC",
+   "minuti_ammessi": 587429,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "LTCUSDC": {
+   "moneta": "LTC",
+   "minuti_ammessi": 379650,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "LUNA2BUSD": {
+   "moneta": "LUNA2",
+   "minuti_ammessi": 269502,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "LUNABUSD": {
+   "moneta": "LUNA",
+   "minuti_ammessi": 0,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "MATICBUSD": {
+   "moneta": "MATIC",
+   "minuti_ammessi": 567731,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "MATICUSDC": {
+   "moneta": "MATIC",
+   "minuti_ammessi": 189423,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "NEARBUSD": {
+   "moneta": "NEAR",
+   "minuti_ammessi": 476254,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "NEARUSDC": {
+   "moneta": "NEAR",
+   "minuti_ammessi": 379948,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "NEOUSDC": {
+   "moneta": "NEO",
+   "minuti_ammessi": 369796,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "ORDIUSDC": {
+   "moneta": "ORDI",
+   "minuti_ammessi": 450823,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "PENGUUSDC": {
+   "moneta": "PENGU",
+   "minuti_ammessi": 0,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "PHBBUSD": {
+   "moneta": "PHB",
+   "minuti_ammessi": 71877,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "PNUTUSDC": {
+   "moneta": "PNUT",
+   "minuti_ammessi": 0,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "SANDBUSD": {
+   "moneta": "SAND",
+   "minuti_ammessi": 393644,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "SOLBUSD": {
+   "moneta": "SOL",
+   "minuti_ammessi": 1021930,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "SOLUSDC": {
+   "moneta": "SOL",
+   "minuti_ammessi": 520970,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "SUIUSDC": {
+   "moneta": "SUI",
+   "minuti_ammessi": 470994,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "TIAUSDC": {
+   "moneta": "TIA",
+   "minuti_ammessi": 358465,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "TLMBUSD": {
+   "moneta": "TLM",
+   "minuti_ammessi": 6582,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "TRUMPUSDC": {
+   "moneta": "TRUMP",
+   "minuti_ammessi": 0,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "TRXBUSD": {
+   "moneta": "TRX",
+   "minuti_ammessi": 628244,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "TRXUSDC": {
+   "moneta": "TRX",
+   "minuti_ammessi": 0,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "UNIBUSD": {
+   "moneta": "UNI",
+   "minuti_ammessi": 351850,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "UNIUSDC": {
+   "moneta": "UNI",
+   "minuti_ammessi": 0,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "WAVESBUSD": {
+   "moneta": "WAVES",
+   "minuti_ammessi": 365718,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "WIFUSDC": {
+   "moneta": "WIF",
+   "minuti_ammessi": 390387,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "WLDUSDC": {
+   "moneta": "WLD",
+   "minuti_ammessi": 420624,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "WLFIUSDC": {
+   "moneta": "WLFI",
+   "minuti_ammessi": 0,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "XRPBUSD": {
+   "moneta": "XRP",
+   "minuti_ammessi": 1208288,
+   "giorni_scambi_mancanti": 1,
+   "garanzia_sopra_minimo": true
+  },
+  "XRPUSDC": {
+   "moneta": "XRP",
+   "minuti_ammessi": 520612,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  },
+  "ZECUSDC": {
+   "moneta": "ZEC",
+   "minuti_ammessi": 0,
+   "giorni_scambi_mancanti": 0,
+   "garanzia_sopra_minimo": true
+  }
+ },
+ "varianti": {
+  "A": {
+   "come_scritto": {
+    "entrate_per_anno": {
+     "2021": 1100,
+     "2022": 9298,
+     "2023": 4435,
+     "2024": 6284
+    },
+    "per_tipo": {
+     "BUSD": 14833,
+     "USDC": 6284
+    },
+    "monete_con_entrate": 51,
+    "giudicabile": true
+   }
+  },
+  "B": {
+   "come_scritto": {
+    "entrate_per_anno": {
+     "2021": 9635,
+     "2022": 67609,
+     "2023": 33051,
+     "2024": 68792
+    },
+    "per_tipo": {
+     "BUSD": 110295,
+     "USDC": 68792
+    },
+    "monete_con_entrate": 52,
+    "giudicabile": true
+   }
+  },
+  "C": {
+   "come_scritto": {
+    "entrate_per_anno": {
+     "2021": 212,
+     "2022": 1775,
+     "2023": 773,
+     "2024": 1030
+    },
+    "per_tipo": {
+     "BUSD": 2760,
+     "USDC": 1030
+    },
+    "monete_con_entrate": 49,
+    "giudicabile": true
+   }
+  }
+ }
+}

@@ -1,0 +1,4 @@
+ora_utc,id_prova,id_variante,parametri,impronta,scala,commit,seme,n,misure,esito,note
+2026-12-31 09:41:39,trecentoquarantunesima,A-cancello,"{""d"": 0.015, ""famiglia"": ""gemelli"", ""volte"": 5}",46171c17e591257a,1m,12782e80,,21117,"{""entrate_per_anno"": {""2021"": 1100, ""2022"": 9298, ""2023"": 4435, ""2024"": 6284}}",solo conteggi (cancello),nessun rendimento calcolato
+2026-12-31 09:41:39,trecentoquarantunesima,B-cancello,"{""d"": 0.007, ""famiglia"": ""gemelli"", ""volte"": 5}",0fbccc54a19d74f6,1m,12782e80,,179087,"{""entrate_per_anno"": {""2021"": 9635, ""2022"": 67609, ""2023"": 33051, ""2024"": 68792}}",solo conteggi (cancello),nessun rendimento calcolato
+2026-12-31 09:41:39,trecentoquarantunesima,C-cancello,"{""d"": 0.03, ""famiglia"": ""gemelli"", ""volte"": 5}",a26a92c855b3ef33,1m,12782e80,,3790,"{""entrate_per_anno"": {""2021"": 212, ""2022"": 1775, ""2023"": 773, ""2024"": 1030}}",solo conteggi (cancello),nessun rendimento calcolato

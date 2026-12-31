@@ -61,3 +61,16 @@ La nostra posizione in coda non si conosce; i libri in USDC di oggi possono esse
 1. Lo scout dichiara di aver visto, senza volerlo, l'esito di una prova parente **dopo** aver scelto struttura, distanze e tempi. L'unica regola scritta dopo è l'uscita quando il minuto apre già oltre il livello (due gambe a mercato alle aperture): resta, perché è quello che succede davvero a un ordine già superato, e **si riporta accanto** il conto con l'uscita al livello. Il verdetto è sulla regola scritta.
 2. Lo stesso programma serve anche alla prova 342: si scrive una volta sola, con il contratto gemello come parametro.
 3. I dati li scarica il programma, nella sua cartella, solo dai file pubblici scritti sopra e solo fino al 31 dicembre 2024.
+
+## Chiuso prima del calcolo (sessione principale, 31 dicembre 2026, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+Cancello superato: entrate per anno, 2021 / 2022 / 2023 / 2024: A 1.100 / 9.298 / 4.435 / 6.284; B 9.635 / 67.609 / 33.051 / 68.792; C 212 / 1.775 / 773 / 1.030 (83 coppie, 65 con minuti ammessi).
+1. **Quantità**: uguale sulle due gambe, per difetto al passo più largo dei due; sotto il minimo di Binance si salta. Senza i filtri del gemello valgono quelli del fratello; se mancano anche quelli, minimo 5 USDT.
+2. **Mediana dello scarto**: minuti con scambi su tutti e due, 1.440 minuti di calendario; si parte con il mese prima. BUSD e USDC valgono 1 USDT, come nelle regole.
+3. **Acquisto e vendita nello stesso minuto**: vale l'acquisto; si conta quante volte succede e si riporta il risultato senza quei casi.
+4. **Tetto di 10 insieme**: contato all'inizio del minuto; la moneta rientra dal minuto dopo l'uscita.
+5. **Uscita**: se il minuto apre già oltre il livello si esce a mercato all'apertura; con il limite servono scambi oltre il livello per almeno una volta l'ordine; scadenza al 61° minuto dal riempimento. Accanto, l'uscita al livello.
+6. **Copertura**: in ritardo di un minuto nella prova accanto, con la scadenza invariata.
+7. **Funding**: si paga il regolamento dopo il minuto d'entrata e non oltre quello d'uscita. Dove manca vale 0,05% a sfavore.
+8. **Conto**: tutta l'operazione nel giorno d'uscita, quota fissa, settimane intere fino al 29 dicembre 2024.
+9. **Un anno sotto 50 entrate** rende la versione non giudicabile. I giorni che Binance non ha pubblicato non si riempiono.
+10. **Giorni affollati**: si riporta il risultato senza i 20 giorni con più entrate, perché nella versione A valgono quasi un terzo dei casi.

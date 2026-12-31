@@ -55,3 +55,10 @@ Posizione in coda ignota; i contratti in moneta hanno sempre meno scambi, quindi
 
 ## Adottata dalla sessione principale (31 dicembre 2026, prima di ogni calcolo)
 Valgono i tre punti in fondo alla prova 341. Il verdetto delle due prove è separato.
+
+## Chiuso prima del calcolo (sessione principale, 31 dicembre 2026, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+Valgono i punti 2-10 chiusi nella prova 341. In più, solo per questa:
+1. **Garanzia**: 10 USDT per moneta, o **il minimo di Binance del contratto in USDT se è più alto** (Bitcoin 50, Ether 20). Alla lettera, con 10 USDT, sarebbero uscite 11 monete, comprese le due più scambiate, per un motivo che non c'entra con l'idea. Entrano quindi tutte e 50. La quantità è fissa al primo prezzo e non si ribilancia; la parte in moneta si valuta al prezzo del contratto in USDT.
+2. **Quantità**: contratti interi fino a 100 dollari; la copertura è al passo **più vicino** (non per difetto: su Bitcoin coprirebbe solo il 60%). Si riporta il risultato senza i casi coperti per meno dell'80% o più del 120%.
+3. **Funding in moneta** che manca (446 mesi-contratto su 41, più LUNA): 0,05% a sfavore per regolamento, e il risultato anche con lo 0,15%.
+4. Il cancello si riconta con tutte e 50 le monete prima del calcolo (primo conto: A 17.887 / 15.033 / 6.375 / 9.134 entrate per anno).
