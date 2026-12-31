@@ -40,7 +40,9 @@
   116,
   153,
   176,
-  224
+  224,
+  294,
+  295
  ],
  "promosse_semplici": [
   {
@@ -135,6 +137,20 @@
    "dove": [
     "paper"
    ]
+  },
+  {
+   "numero": 294,
+   "nome": "",
+   "cosa": "",
+   "da_sapere": null,
+   "dove": []
+  },
+  {
+   "numero": 295,
+   "nome": "",
+   "cosa": "",
+   "da_sapere": null,
+   "dove": []
   }
  ],
  "dove_sono_i_soldi": [
