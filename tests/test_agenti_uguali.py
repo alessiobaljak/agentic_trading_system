@@ -40,7 +40,7 @@ def test_chi_cerca_e_chi_calcola_lavorano_allo_stesso_modo(crypto, azioni):
 
 
 def test_gli_altri_sei_sono_uno_solo_per_tutti():
-    parti = {sezione(leggi_agente(n), "## Per quale area lavori").replace("Non mescoli mai le strategie di due aree.", "").strip() for n in PER_TUTTI}
+    parti = {sezione(leggi_agente(n), "## Per quale area lavori").split("Non mescoli mai le strategie di due aree.")[0].strip() for n in PER_TUTTI}
     assert len(parti) == 1 and "sezione 5b" in parti.pop()
     for n in PER_TUTTI:
         assert "di solito le crypto" not in leggi_agente(n)

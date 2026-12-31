@@ -42,7 +42,7 @@ dell'11 dicembre 2026. Le regole proprie di un mercato (dati, spese, orari, cont
   sulla macchina, i suoi conti, i suoi dati su Firebase.
 * **Le regole comuni** (questo file, `AREE.md`, `CLAUDE.md`, `.claude/`: agenti, controlli, impostazioni) le scrive solo la sessione
   **custode** (oggi «crypto», in `AREE.json`), e solo su richiesta esplicita del proprietario. Il blocco è nel codice
-  (`.claude/hooks/aree.py`, test `tests/test_hook_aree.py`). Un'altra sessione che vuole un cambio lo scrive come proposta nella sua area e
+  (`.claude/hooks/aree.py`, test `tests/test_hook_aree.py`). Se il blocco dice che un percorso «si conosce solo quando il comando gira», non è un divieto: si riscrive il comando con il percorso per esteso. Un'altra sessione che vuole un cambio lo scrive come proposta nella sua area e
   lo porta al proprietario.
 * **Scartare le proprie modifiche locali** è sempre permesso, anche su un file di un'altra area: `git restore <file>` senza `--source`
   (13 dicembre 2026).
@@ -78,7 +78,7 @@ cancellare `/tmp/pip-*` a mano dopo aver preso questa versione. Controllo: `test
    prova che ha passato esame e revisione, con lo stesso codice, prima del paper. Per le altre prove resta chiuso. Un controllo nel codice
    impedisce di salvare serie del periodo chiuso.
 4. **L'esame**: il voto minimo resta lo stesso per tutte, **senza contare le altre prove** (azioni dall'11 dicembre, crypto dal 29 dicembre 2026): probabilità che non sia fortuna da 0,80, ogni anno positivo, t
-   robusto da 3 (**azioni**: al massimo un anno in perdita su nove, il proprietario il 29 dicembre 2026: «1 anno in perdita lo possiamo accettare»); costi veri del mercato; ogni variante registrata, anche fallita; i registri non si troncano mai.
+   robusto da 3 (**nessun anno in perdita, in nessuna area**: il proprietario, 31 dicembre 2026: «per quanto riguarda gli anni metti per ora nessuno in perdita»; supera l'anno accettato per le azioni il 29 dicembre); costi veri del mercato; ogni variante registrata, anche fallita; i registri non si troncano mai.
 5. **Il giudizio** lo dà backtest-auditor (passa, non passa, non si sa); chi scrive una strategia non la giudica, chi la giudica non la
    modifica. Poi paper; **poi le strategie del paper insieme** (sezione 4b); demo con l'ok del proprietario, confronto settimanale, scelta del
    capitale, soldi veri con l'ok del proprietario.
@@ -111,7 +111,8 @@ Il proprietario, 31 dicembre 2026: «le due sessioni crypto e stock devono segui
 | Periodo di sviluppo, poi periodo chiuso | 2021-2024, poi 2025-2026 (`research/VAULT.md`) | 2016-2024, poi 2025-2026 (`stock/VAULT.md`) |
 | Registro delle prove | `research/REGISTRO.md`; varianti in `research/trials/` | `stock/REGISTRO.md`; varianti in ogni `stock/ricerca/prova_NNN/` |
 | Metodo e costi | `research/programma7/METODO_PROVE.md` | `stock/README.md` |
-| Esame | netto positivo, ogni anno positivo, t robusto da 3, probabilità da 0,80 (`research/programma6/asticella.py`) | più dello SPY con discesa non peggiore, al massimo un anno in perdita, t robusto da 3, probabilità da 0,80 (`stock/ricerca/giudizio.py`) |
+| Esame | netto positivo, ogni anno positivo, t robusto da 3, probabilità da 0,80 (`research/programma6/asticella.py`) | più dello SPY con discesa non peggiore, nessun anno in perdita (oltre gli interessi sui contanti), t robusto da 3, probabilità da 0,80 (`stock/ricerca/giudizio.py`) |
+| Prova che le regole vengono prima del risultato | `git log` sul file delle regole | `python3 -m scripts.parita_aree` (la storia di git delle azioni resta chiusa) |
 | Anno | 365 giorni | 252 sedute |
 | Capitale | 1.000 USDT sul demo e sui conti nuovi, 10.000 sui paper di sempre | 10.000 $ |
 | Costo di tenere le posizioni | funding | interessi sul debito, prestito dei corti, dividendi |
@@ -211,3 +212,4 @@ Solo il proprietario, in modo esplicito. Il cambio lo scrive la sessione custode
   controllo nel codice; (2) un passo in più nel flusso, le strategie del paper tutte insieme, con un agente nuovo, strategy-combiner, uno per area (sezione 4b).
 * **30 dicembre 2026, sera**: due cambi. «Se una strategia passa 2021-2024 apri in auto, non chiudere» (sezione 4) e «se hai delle domande per me mettile da qualche parte nella Dashboard» (sezione 9, cartella `domande/`).
 * **31 dicembre 2026**: sezione 5 riscritta e sezione 5b nuova, dal proprietario: «le due sessioni crypto e stock devono seguire stessi processi, protocollo, agenti e modi di lavorare [...] quello che cambia possono essere solo gli agenti scout e ricercatore». Sei agenti uguali per tutti, due divisi per settore, un controllo ogni lunedì.
+* **31 dicembre 2026, più tardi**: «Sì correggi» (il controllo delle aree fermava per errore i comandi delle azioni: riscritta la lettura dei comandi, nessun permesso in più) e «per quanto riguarda gli anni metti per ora nessuno in perdita» (sezione 4, punto 4, tutte le aree, dalle prove nuove).

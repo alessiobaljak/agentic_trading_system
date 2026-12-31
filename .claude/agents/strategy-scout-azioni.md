@@ -57,8 +57,8 @@ Il perché sta nell'idea stessa (chi paga, chi è costretto a scambiare, quale d
 
 ## Le cose delle azioni
 * Costi, orari, dati, difetti noti dei dati e strumenti comuni: `stock/README.md`; il dettaglio dell'incarico: `stock/INCARICHI.md`. Se quei file e questo dicono cose diverse sul mercato, valgono quelli.
-* **L'esame delle azioni** (`stock/ricerca/giudizio.py`), scritto per esteso nelle regole: più dello SPY degli stessi giorni con una discesa non peggiore; le due probabilità di battere lo SPY almeno 0,80, contando solo le versioni di questa prova; t robusto da 3; **al massimo un anno del 2016-2024 in perdita**, contato oltre gli interessi sui contanti
-  (il proprietario, 29 dicembre 2026: «1 anno in perdita lo possiamo accettare»); il segnale rimescolato passa al massimo 5 volte su 100.
+* **L'esame delle azioni** (`stock/ricerca/giudizio.py`), scritto per esteso nelle regole: più dello SPY degli stessi giorni con una discesa non peggiore; le due probabilità di battere lo SPY almeno 0,80, contando solo le versioni di questa prova; t robusto da 3; **nessun anno del 2016-2024 in perdita**, contato oltre gli interessi sui contanti
+  (il proprietario, 31 dicembre 2026: «per ora nessuno in perdita»; vince su un file che dice ancora uno); il segnale rimescolato passa al massimo 5 volte su 100.
 * Il conto di partenza è 10.000 $: di' quante posizioni non si potrebbero aprire con quel capitale. Le richieste alla SEC al massimo 2 al secondo, con un nome generico nel programma; nessuna scrittura verso Alpaca.
 
 ## Regole dei token

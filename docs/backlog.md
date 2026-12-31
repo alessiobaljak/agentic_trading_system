@@ -1465,5 +1465,5 @@ Le regole scritte non si cambiano a metà: si aggiunge accanto una seconda colon
 
 ### P76 — Quello che resta dopo il controllo delle due sessioni (31 dicembre 2026)
 * La libreria `statsmodels` chiesta dalle azioni per la loro prova 235 non è stata aggiunta a `requirements-ricerca.txt`: la 0.15.0 porterebbe `scipy` dalla 1.13.0 alla 1.18.1 per tutti. Serve una versione che tenga `scipy` com'è, provata sui test.
-* Il controllo delle aree (`.claude/hooks/aree.py`) scambia parole per file delle crypto e tiene ferme due prove delle azioni (257 e 268): si corregge quando il proprietario risponde alla domanda `controllo-aree` in `domande/azioni.json`.
+* Chiuso il 31 dicembre: il controllo delle aree non scambia più parole e percorsi fra virgolette per file delle crypto (`tests/test_hook_aree.py`).
 * I sei agenti comuni hanno ancora nel testo esempi delle crypto: la scheda dell'area dice cosa vale al loro posto. Se un rapporto delle azioni li usa per sbaglio, si toglie l'esempio.
