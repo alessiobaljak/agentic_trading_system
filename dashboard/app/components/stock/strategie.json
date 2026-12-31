@@ -14940,9 +14940,18 @@
   {
    "numero": 306,
    "nome": "Comprare le banche prudenti e vendere quelle che prestano troppo in fretta",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (−6,7% contro 14,6% l'anno: le banche che crescono in fretta sono salite di più)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
