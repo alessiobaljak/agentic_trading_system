@@ -57,3 +57,7 @@ Programma: strategy-researcher, in `research/programma7/trecentotrentanovesima.p
 15. **Volumi**: una candela mancante di una moneta che si scambiava già non è «volume basso»: il programma si ferma e la nomina.
 16. **Otto entrate perse** per l'elenco dei nomi del mese, più vecchio della quotazione (EVAA, FIGHT, PIPPIN, PREDICT, PORTAL, BILL, KERNEL, SAPIEN): restano fuori dal giudizio, come nella prova 255, e si nominano nel risultato.
 17. **Forza del giudizio, scritta prima di aprire** (revisore, prezzi 2021-2024): «passa» nell'1-5% dei casi se il vantaggio è zero, circa 30% se è di +1 punto a caso, 60-82% se è di +1,9.
+
+## Esito del primo gruppo (aperto una volta sola il 31 dicembre 2026 alle 09:02 UTC, programma `254e4611`)
+**Passa i cinque punti**: 148 casi completi su 148; media +1,70% a caso; direzione giusta 58,1%; meglio del 99,1% delle 2.000 estrazioni (la media a caso è −0,55%); +0,64% senza i tre migliori e +1,46% a spese doppie. Funding tutto vero. Fuori dal giudizio, per nome, le otto entrate del punto 16: EVAA, FIGHT, PIPPIN, PREDICT, PORTAL, BILL, KERNEL, SAPIEN.
+Accanto: 18 stop su 148; con uno scarto del 5% allo stop +1,09%; caso peggiore −29,2%; sei settimane su sette in guadagno (la peggiore −0,48%); rango oltre 300 +3,3%, sotto +0,9%; già salite oltre il 15% +4,4%, le altre +0,6%. In revisione prima di ogni altro passo.
