@@ -38,7 +38,7 @@ Prima di leggere un solo prezzo d'uscita: numero dei casi ammessi per settimana,
 Programma: strategy-researcher, in `research/programma7/trecentotrentanovesima.py`, provato a secco sui casi della 255 già visti (senza giudicarli). Revisione del programma: backtest-auditor. Apertura e registro: sessione principale.
 
 ## Chiuso prima del calcolo (sessione principale, 31 dicembre 2026, 06:45 UTC; dopo la verifica di strategy-researcher)
-1. Il primo gruppo comincia dalle **16:23 UTC del 7 novembre**, quando la lista ha sette giorni pieni di storia (258 entrate; circa 148 ammesse, 38 giorni diversi).
+1. Il primo gruppo comincia dalle **16:23 UTC del 7 novembre**, quando la lista ha sette giorni pieni di storia (258 entrate, 37 giorni diversi; circa 148 ammesse).
 2. Paniere: tutte le monete, compresi i contratti pre-mercato su monete; fuori le monete stabili, quelle avvolte e l'oro (PAXG, XAUT). Bitcoin ed Ether escono se sono in lista in quel momento. Mediana 100 monete a evento, minimo 68.
 3. «Mai in lista»: basta la sigla uguale nei sette giorni prima o nel giro dell'evento.
 4. Lo stop si controlla fino all'apertura della 72ª ora; il prezzo d'uscita è quello dello stop (o dell'apertura) per 1,01. Il funding di ogni gamba si conta fino alla sua uscita.
