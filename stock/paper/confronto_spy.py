@@ -41,9 +41,9 @@ PAPER = {
 VUOTI_A_ZERO = {"20", "34", "35", "50", "56"}            # fuori dal mercato la serie vale zero: si mettono gli interessi
 NOTTE = {"13", "176"}
 VIX = ("prova_034/risultati/serie_nette.csv.gz", f"prova_034/{CHIUSO}")
-DEMO2 = {"20": "Le feste di borsa", "50": "La paura a breve", "88": "Titoli di Stato a fine mese", "96": "Fuori quando la borsa è agitata", "20+50+96": "Le tre insieme"}
+DEMO2 = {"20": "Le feste di borsa", "50": "La paura a breve", "88": "Titoli di Stato a fine mese", "96": "Fuori quando la borsa è agitata"}
 # tolte dal proprietario il 31/12/2026: il confronto resta, ma non girano più
-TOLTA_DAL_DEMO, NEL_PAPER = {"88"}, {"153", "176"}
+TOLTA_DAL_DEMO, NEL_PAPER = {"50", "88", "96"}, {"176"}
 
 
 def leggi(f: str, colonna: str) -> pd.Series:

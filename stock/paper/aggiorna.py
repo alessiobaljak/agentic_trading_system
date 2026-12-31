@@ -1708,8 +1708,8 @@ def scrivi_stato(f: Path, righe_file: list, info: dict, m: dict, adesso: datetim
     if tolte:                                            # dal 31/12/2026: le regole delle linee tolte restano in README.md, qui solo quelle in corso
         L = [f"# Paper a tavolino (aggiornato {adesso:%Y-%m-%d %H:%M} New York)", "",
              f"Solo calcoli, nessun ordine; ogni linea da 10.000 $ (nel file un indice da 100). Ultimo giorno chiuso usato: {ultimo}. Righe nuove in questo "
-             f"giro: {n_nuove}. Qui la 153 con lo SPY accanto; la notte con il modello è in `notte_t5.csv`, il conto insieme in `paper_insieme.csv`.", "",
-             f"**Tolte dal proprietario** il 31/12/2026 («Togli dal paper quelle che non battono SPY»): {', '.join(n for n in LINEE if n in tolte and n != 'QQQ')}. "
+             f"giro: {n_nuove}. Qui resta solo lo SPY di confronto; la notte con il modello è in `notte_t5.csv`, il conto insieme in `paper_insieme.csv`.", "",
+             f"**Tolte dal proprietario** il 31/12/2026 (non battono lo SPY; la 153 per gli anni in perdita): {', '.join(n for n in LINEE if n in tolte and n != 'QQQ')}. "
              f"Le loro righe fino al {ordine.ULTIMA_RIGA} restano in `{NOME_CSV}`."]
     fonti = nota_fonti(m, tolte)
     if fonti:

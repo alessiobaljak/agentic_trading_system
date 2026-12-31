@@ -1,22 +1,23 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2026-12-31T12:15:27Z",
+ "aggiornato": "2026-12-31T12:31:34Z",
  "domande": [
   {
-   "id": "anni-in-perdita",
-   "titolo": "Quali strategie accese con anni in perdita spengo?",
+   "id": "feste-e-insieme",
+   "titolo": "Spengo anche le feste e il conto tutte insieme?",
    "del": "2026-12-31",
-   "testo": "La tua regola dice nessun anno in perdita, e dal 2016 ogni strategia accesa ne ha almeno uno. Sulla paura a breve hai già detto sì il 31 dicembre: per spegnerla serve solo la conferma in chat. Anche la borsa ha perso nel 2018 e nel 2022.",
+   "testo": "Le cinque della tabella del 31 dicembre battevano la borsa, ma nessuna è sempre in guadagno. Queste due hanno perso nel 2022, quindi non rispettano la tua regola.",
    "punti": [
-    "Un anno solo: la notte con il modello (2018), la regola sul VIX (2018), le feste (2022), il conto tutte insieme (2022).",
-    "Due o tre anni: SPY più titoli di Stato (2018 e 2022), borsa agitata (2018 e 2022), paura a breve (2018, 2022 e 2026)."
+    "Le feste a leva 2: 2022 −8,9%, tutti gli altri anni dal 2016 in guadagno.",
+    "Il conto tutte insieme: 2022 −10,3%, tutti gli altri anni dal 2016 in guadagno.",
+    "Resterebbero la notte con il modello e la regola sul VIX: sempre in guadagno dal 2021, in perdita solo nel 2018."
    ],
-   "consiglio": "Togli le tre con due o più anni in perdita e tieni le altre quattro.",
-   "seNo": "Restano accese tutte e sette, anche contro la tua regola.",
+   "consiglio": "Sì, spegnile: è la tua regola. Restano le due che dal 2021 non hanno mai perso.",
+   "seNo": "Restano accese tutte e quattro.",
    "opzioni": [
-    "Togli le tre con due o più anni in perdita",
-    "Togli tutte quelle con anche un solo anno in perdita",
-    "Lasciale tutte accese"
+    "Sì, spegni le feste e il conto tutte insieme",
+    "No, tienile accese tutte e quattro",
+    "Spegni tutte e quattro: conta anche il 2018"
    ]
   },
   {
@@ -43,10 +44,10 @@
  "daFareTitolo": "Piccole cose che puoi fare solo tu",
  "daFare": [
   {
-   "titolo": "Installare sulla macchina il secondo demo senza i titoli di Stato",
+   "titolo": "Installare sulla macchina il secondo demo con le strategie spente",
    "dove": "macchina, con i comandi in chat; non fra le 21:25 e le 21:55",
    "tempo": "5 minuti",
-   "sblocca": "toglierli davvero dal demo: va fatto prima del 26 gennaio, meglio dopo aver risposto sugli anni in perdita"
+   "sblocca": "vendere davvero sul demo la paura a breve, la borsa agitata e i titoli di Stato"
   },
   {
    "titolo": "Mandare i link o le schermate dei video di Irimi Labs che mancano",
@@ -75,6 +76,12 @@
  ],
  "risposte": [
   {
+   "titolo": "Quali strategie accese con anni in perdita spengo?",
+   "del": "2026-12-31",
+   "risposta": "Spegni tu, lascia solo quelle con tutti gli anni in positivo (in chat)",
+   "fatto": "Spente le tre con due o più anni in perdita: paura a breve, borsa agitata, SPY più titoli di Stato. Lo storico resta in Archivio."
+  },
+  {
    "titolo": "Provo sul 2025-2026 il rimbalzo del Nasdaq con la leva 2?",
    "del": "2026-12-31",
    "risposta": "No, il rimbalzo del Nasdaq resta chiuso",
@@ -84,7 +91,7 @@
    "titolo": "Tolgo dal demo anche la paura a breve?",
    "del": "2026-12-31",
    "risposta": "Sì, togli dal demo anche la paura a breve",
-   "fatto": "Non ancora spenta: uno spegnimento si conferma anche in chat, poi serve una sola installazione sulla macchina."
+   "fatto": "Spenta nel codice il 31 dicembre, dopo la conferma in chat; sul demo vende al primo giro dopo l'installazione."
   },
   {
    "titolo": "Accendo la notte fra azioni sul secondo demo?",

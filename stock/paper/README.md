@@ -2,7 +2,7 @@
 
 **31 dicembre 2026, il proprietario: «Togli dal paper quelle che non battono SPY».** Tolte le dieci strategie che dal 2016 rendono meno dello SPY degli
 stessi giorni con le spese vere (13, 20, 35, 50, 56, 60, 61, 88, 96, 116, in tutte le versioni): nessuna riga nuova dopo il 30/12/2026, quelle scritte
-restano (`ordine.py`, `FERMATE`; in dashboard Archivio, «Tolte dal paper»). **In corso**: la 153 (qui), la 176 (`notte_t5.py`), il conto insieme 224
+restano (`ordine.py`, `FERMATE`; in dashboard Archivio, «Spente da te»). Lo stesso giorno è stata spenta anche la 153, per la regola «nessun anno in perdita» (2018 e 2022). **In corso**: la 176 (`notte_t5.py`), il conto insieme 224
 (`insieme.py`, che continua a calcolarsi da solo le undici strategie). Il secondo demo non cambia. Il testo sotto resta per le regole e lo storico.
 
 Decisione del proprietario del 15 dicembre 2026: «60 e 61 paper». Qui si seguono in avanti, giorno per giorno, le due prove **solo con calcoli

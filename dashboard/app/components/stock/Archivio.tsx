@@ -199,14 +199,16 @@ function SchedaPromossa({ q }: { q: Promossa }) {
   );
 }
 
-/* ------------------------------------------------------------------ le tolte dal paper (31 dicembre 2026) */
-const TOLTE_DAL_DEMO: Record<number, string> = { 56: '23 dicembre', 88: '31 dicembre' };
+/* ------------------------------------------------------------------ le spente dal proprietario (31 dicembre 2026) */
+const TOLTE_DAL_DEMO: Record<number, string> = { 50: '31 dicembre', 56: '23 dicembre', 88: '31 dicembre', 96: '31 dicembre' };
+/** Spente per la regola «nessun anno in perdita»; le altre perché non battono la borsa. */
+const PER_GLI_ANNI = ['153'];
 function TolteDalPaper() {
   const passato = new Map(dati.tolte.map((x) => [x.pagina, x]));
   const dalDemo = useSecondoDemo().parti.filter((p) => TOLTE_DAL_DEMO[p.numero]);
   return (
-    <Pannello titolo="Tolte dal paper" destra="31 dicembre 2026"
-      info="Le hai fatte togliere tu perché non battono la borsa. Il passato va dal 2016 all'11 dicembre 2026, tutto da 10.000 $, spese comprese; accanto la borsa negli stessi giorni.">
+    <Pannello titolo="Spente da te" destra="31 dicembre 2026"
+      info="Le hai fatte spegnere tu: o non battono la borsa, o hanno anni in perdita. Il passato va dal 2016 all'11 dicembre 2026, tutto da 10.000 $, spese comprese; accanto la borsa negli stessi giorni.">
       <div className="cr-scorre">
         <table className="cr-tabella">
           <thead><tr><th scope="col">Strategia</th><th scope="col">All&apos;anno sul passato</th><th scope="col">Discesa peggiore</th><th scope="col">Nel paper</th></tr></thead>
@@ -218,7 +220,7 @@ function TolteDalPaper() {
               const fine = giorni[giorni.length - 1];
               return (
                 <tr key={d.pagina}>
-                  <td style={{ whiteSpace: 'normal', minWidth: 104 }}>{d.nome}</td>
+                  <td style={{ whiteSpace: 'normal', minWidth: 104 }}>{d.nome}<small>{PER_GLI_ANNI.includes(d.pagina) ? 'anni in perdita: 2018 e 2022' : 'non batte la borsa'}</small></td>
                   <td>{x ? <><b>{perc(100 * x.annuo)}</b><small>borsa {perc(100 * x.spy_annuo)}</small></> : '—'}</td>
                   <td>{x ? <><b>{perc(100 * x.discesa)}</b><small>borsa {perc(100 * x.spy_discesa)}</small></> : '—'}</td>
                   <td style={{ whiteSpace: 'normal', minWidth: 96 }}>{l && fine ? <><b>{dollari(l.giorni[fine])}</b><small>dal {giornoBreve(l.partenza)} al {giornoBreve(fine)}{l.borsa != null ? `, borsa ${dollari(10_000 * (1 + l.borsa))}` : ''}</small></> : '—'}</td>
@@ -229,8 +231,9 @@ function TolteDalPaper() {
         </table>
       </div>
       <p className="cr-nota">
-        Feste, paura breve e borsa agitata continuano sul conto demo, ognuna con la sua scheda, a leva 2. Il conto «tutte insieme» usa ancora queste strategie per i suoi calcoli.
-        {dalDemo.map((p) => ` Tolta dal demo il ${TOLTE_DAL_DEMO[p.numero]}: ${p.numero} · ${p.nome}, ${ok(p.valore) ? dollari(p.valore) : '—'} da ${dollari(p.partenza)}${p.dentro ? ' (vende al prossimo giro)' : ''}.`)}
+        Le feste continuano sul conto demo, a leva 2. Il conto «tutte insieme» usa ancora queste strategie per i suoi calcoli.
+        {' '}Dal demo, a leva 2: paura breve (in perdita nel 2018, 2022 e 2026) e borsa agitata (2018 e 2022) per gli anni in perdita; titoli di Stato perché non batte la borsa; giornali perché bocciata dal revisore.
+        {dalDemo.map((p) => ` Tolta dal demo il ${TOLTE_DAL_DEMO[p.numero]}: ${p.numero} · ${p.nome}, ${ok(p.valore) ? dollari(p.valore) : '—'} da ${dollari(p.partenza)}${p.dentro ? ' (vende al primo giro dopo l\'installazione sulla macchina)' : ''}.`)}
       </p>
     </Pannello>
   );
@@ -339,7 +342,7 @@ function TutteLeProve() {
 export const SEZIONI = [
   { id: 'prove', nome: 'Tutte le prove', intro: 'Ogni idea provata sui dati, con il suo esito e il perché. Tocca una riga per aprirla.' },
   { id: 'promosse', nome: 'Le promosse', intro: 'Per ogni unità di rischio hanno fatto meglio della borsa nel 2016-2024 e negli anni chiusi 2025-2026. Non vuol dire guadagnare di più.' },
-  { id: 'tolte', nome: 'Tolte dal paper', intro: 'Non si seguono più, ma i loro numeri restano qui.' },
+  { id: 'tolte', nome: 'Spente da te', intro: 'Non si seguono più, ma i loro numeri restano qui.' },
 ] as const;
 export type Sezione = (typeof SEZIONI)[number]['id'];
 

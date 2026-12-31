@@ -89,7 +89,7 @@ function TutteAConfronto({ tutte }: { tutte: TutteLeAzioni }) {
   return (
     <>
       <CurveA100 curve={curve} oggi={demo1.inCorso ? demo1.ultimo : null} periodi />
-      <p className="cr-nota">Le strategie tolte dal paper il 31 dicembre sono in Archivio, «Tolte dal paper».</p>
+      <p className="cr-nota">Le strategie spente il 31 dicembre sono in Archivio, «Spente da te».</p>
       <ContoSecondoDemo dati={tutte.demo2} />
     </>
   );
