@@ -1,0 +1,43 @@
+## KRE N-Q periodo 2016-03-31 depositato 2016-05-26: letti 99 titoli, somma 1,503,540,787, patrimonio 1,507,290,735
+  letto: Ameris Bancorp | 203,634 | 6,023,494
+  documento: Ameris Bancorp (a) 203,634 $ 6,023,494 Associated Banc-Corp. 941,652 16,893,237 Banc of Ca
+  letto: Hilltop Holdings, Inc. | 285,462 | 5,389,523
+  documento: Hilltop Holdings, Inc. (b) 285,462 5,389,523 Home BancShares, Inc. (a) 239,497 9,807,402 H
+  letto: Zions Bancorp | 1,633,562 | 39,548,536
+  documento: Zions Bancorp (a) 1,633,562 39,548,536 TOTAL COMMON STOCKS (Cost $1,706,166,909) 1,503,540
+  documento: TOTAL COMMON STOCKS (Cost $1,706,166,909) 1,503,540,787 See accompanying Notes to SCHEDULE OF INVEST
+  documento: NET ASSETS - 100.0% $ 1,507,290,735 (a) All or a portion of the shares of the security are on loan a
+## XRT N-CSR periodo 2017-06-30 depositato 2017-09-05: letti 96 titoli, somma 442,778,640, patrimonio 443,807,279
+  letto: Abercrombie & Fitch Co. Class A | 393,126 | 4,890,488
+  documento: Abercrombie & Fitch Co. Class A 393,126 $ 4,890,488 American Eagle Outfitters, Inc. 431,83
+  letto: Ingles Markets, Inc. Class A | 20,295 | 675,823
+  documento: Ingles Markets, Inc. Class A 20,295 675,823 Kroger Co. 162,478 3,788,987 Smart & Final Sto
+  letto: Ulta Salon Cosmetics & Fragrance, Inc. | 16,266 | 4,673,872
+  documento: Ulta Salon Cosmetics & Fragrance, Inc. (b) 16,266 4,673,872 71,746,945 TOTAL COMMON STOCKS
+  documento: TOTAL COMMON STOCKS (Cost $549,534,827) 442,778,640 SHORT-TERM INVESTMENTS - 3.0% State Street Insti
+  documento: NET ASSETS - 100.0% $ 443,807,279 (a) All or a portion of the shares of the security are on loan at 
+## XBI N-Q periodo 2018-09-30 depositato 2018-11-27: letti 125 titoli, somma 5,360,258,440, patrimonio 5,362,484,254
+  letto: AbbVie, Inc. | 703,220 | 66,510,548
+  documento: AbbVie, Inc. 703,220 $ 66,510,548 Abeona Therapeutics, Inc. (a) (b) (c) 1,610,049 20,608,6
+  letto: ImmunoGen, Inc. | 6,206,344 | 58,774,078
+  documento: ImmunoGen, Inc. (b) 6,206,344 58,774,078 Immunomedics, Inc. (b) (c) 3,020,661 62,920,369 I
+  letto: ZIOPHARM Oncology, Inc. | 3,037,987 | 9,721,558
+  documento: ZIOPHARM Oncology, Inc. (b) (c) 3,037,987 9,721,558 TOTAL COMMON STOCKS (Cost $5,951,757,1
+  documento: TOTAL COMMON STOCKS (Cost $5,951,757,187) 5,360,258,440 SHORT-TERM INVESTMENTS - 10.1% State Street 
+  documento: NET ASSETS - 100.0% $ 5,362,484,254 (a) These securities are affiliated investments as a result of t
+## XME N-CSR periodo 2019-06-30 depositato 2019-09-04: letti 27 titoli, somma 534,542,196, patrimonio 534,978,910
+  letto: Alcoa Corp. | 1,008,693 | 23,613,503
+  documento: Alcoa Corp. (a) 1,008,693 $ 23,613,503 Kaiser Aluminum Corp. 207,959 20,298,878 43,912,381
+  letto: AK Steel Holding Corp. | 10,641,352 | 25,220,005
+  documento: AK Steel Holding Corp. (a) (b) 10,641,352 25,220,005 Allegheny Technologies, Inc. (a) (b) 
+  letto: Worthington Industries, Inc. | 316,149 | 12,728,159
+  documento: Worthington Industries, Inc. 316,149 12,728,159 271,656,726 TOTAL COMMON STOCKS (Cost $698
+  documento: TOTAL COMMON STOCKS (Cost $698,694,232) 534,542,196 SHORT-TERM INVESTMENTS - 3.2% State Street Insti
+  documento: NET ASSETS - 100.0% $ 534,978,910 (a) Non-income producing security. (b) All or a portion of the sha
+## XOP NPORT-P periodo 2021-12-31 depositato 2022-02-25: letti 59 titoli, somma 3,474,624,343, patrimonio 3,480,864,423
+  letto: EQT Corp | 3,999,184 | 87,222,203
+  documento: EQT Corp 4NT01YGM4X7ZX86ISY52 EQT Corp 26884L109 3999184.00000000 NS USD 87222203.04000000 2.505762720143 Long EC CORP US N 1 N N N Callon Petroleum Co 549300EFOWPEB0WLZW21 Callon Petroleum Co 13123X508 1600612.00000000 NS USD 75628917.00000000 2.172705047320 Long EC CORP US N 1 N N PDC Energy Inc 5493008W8H2T511J5Y59 PDC Energy Inc 69327R101 1292800.00000000 NS USD 63062784.00000000 1.811698944398 Long EC CORP US N 
+  letto: Exxon Mobil Corp | 1,323,969 | 81,013,663
+  documento: Exxon Mobil Corp J3WHBG0MTS7O8ZVMDC91 Exxon Mobil Corp 30231G102 1323969.00000000 NS USD 81013663.11000000 2.327400704958 Long EC CORP US N 1 N N N SM Energy Co 84BUTVXV5ODI6BXNMH43 SM Energy Co 78454L100 2546476.00000000 NS USD 75070112.48000000 2.156651433845 Long EC CORP US N 1 N N N Tellurian Inc 254900ZYXZHH5MQG6H78 Tellurian Inc 87968A104 22161391.00000000 NS USD 68257084.28000000 1.960923379750 Long EC CORP US
+  letto: ConocoPhillips | 1,135,105 | 81,931,879
+  documento: ConocoPhillips WPTL2Z3FIYTHSP5V2253 ConocoPhillips 20825C104 1135105.00000000 NS USD 81931878.90000000 2.353779663703 Long EC CORP US N 1 N N N 2022-01-28 SPDR SERIES TRUST Arthur Jensen Arthur Jensen Deputy Treasurer

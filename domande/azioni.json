@@ -1,7 +1,19 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2026-12-31T00:40:00Z",
+ "aggiornato": "2026-12-31T01:12:00Z",
  "domande": [
+  {
+   "id": "controllo-aree",
+   "titolo": "Faccio correggere il controllo che ferma per errore i miei agenti?",
+   "del": "2026-12-31",
+   "testo": "Un controllo impedisce alle azioni di scrivere nei file delle crypto, ed è giusto. Però scambia pezzi di comandi per file delle crypto: due prove (società che finiscono i soldi, fondi di settore) sono ferme prima dei conti per questo.",
+   "consiglio": "Sì: la sessione crypto corregge il controllo senza toglierlo, e io riprendo le due prove rifacendo i comandi fermati, sempre e solo nella cartella delle azioni.",
+   "seNo": "Le due prove restano ferme e altre si fermeranno.",
+   "opzioni": [
+    "Sì, correggete il controllo e riprendete le due prove ferme delle azioni",
+    "No, il controllo resta com'è"
+   ]
+  },
   {
    "id": "regole-capitale",
    "titolo": "Approvi le sei regole sul capitale delle azioni?",
@@ -113,7 +125,7 @@
    "titolo": "Apro il 2025-2026 per il conto che unisce le strategie?",
    "del": "2026-12-30",
    "risposta": "Sì, apri il 2025-2026 per il conto insieme delle azioni",
-   "fatto": "Aperto il 31 dicembre 2026, una volta sola e con lo stesso codice: il calcolo è in corso, il risultato arriva qui e in chat."
+   "fatto": "Aperto il 31 dicembre: 17,5% l'anno contro 13,6% della borsa nel 2025-2026, scendendo meno. Il revisore ha confermato: entra nel paper dalla chiusura del 31 dicembre."
   }
  ]
 }

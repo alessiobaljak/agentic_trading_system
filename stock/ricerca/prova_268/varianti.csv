@@ -1,0 +1,4 @@
+ora_utc,prova,variante,parametri,scala_di_tempo,giorni,operazioni,misure,esito,note
+2026-12-31T01:10:41+00:00,268,V1,"entrata lunedì dopo il secondo venerdì; uscita terzo venerdì",1 giorno,0,0,,non eseguita,"fermata sui dati prima di ogni rendimento (AMBIGUITA.md)"
+2026-12-31T01:10:41+00:00,268,V2,"entrata mercoledì prima del terzo venerdì; uscita terzo venerdì",1 giorno,0,0,,non eseguita,"fermata sui dati prima di ogni rendimento (AMBIGUITA.md)"
+2026-12-31T01:10:41+00:00,268,V3,"rovesciata; dal terzo venerdì alla quinta seduta dopo",1 giorno,0,0,,non eseguita,"fermata sui dati prima di ogni rendimento (AMBIGUITA.md)"
