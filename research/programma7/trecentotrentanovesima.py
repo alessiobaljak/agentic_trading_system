@@ -820,7 +820,8 @@ def modo_giudizio(nome: str, da: datetime, a: datetime | None, soglia_casi: int)
     ev, giri, conti = leggi_eventi(da, a)
     ammessi, esclusi = cancello(ev, giri)
     r = riassunto_cancello(ammessi, esclusi, conti)
-    if senza := [f"{e['simbolo']} {e['ora_vera']:%m-%d %H:%M}" for e in esclusi if e.get("volume_mancante")]:
+    if senza := [f"{e['simbolo']} {e['ora_vera']:%m-%d %H:%M}" for e in esclusi
+                 if e.get("volume_mancante") and mis.ingresso(e["ora_vera"]) + timedelta(hours=ORE + 1) <= adesso]:   # solo i casi già finiti: i file di ieri e di oggi non sono ancora usciti
         raise SystemExit(f"file dei volumi mancante per {len(senza)} entrate ({', '.join(senza[:6])}): completare i dati, nessun rendimento calcolato.")
     if nome == "apri" and not r["si_puo_aprire"]:
         annota(nome, r["ammessi"], r, "non aperto", "cancello non superato")

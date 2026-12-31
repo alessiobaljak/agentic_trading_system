@@ -1,7 +1,7 @@
 # Errori ricorrenti di questo repo (catalogo dell'auditor)
 
 Ogni voce: cosa succede, dove è stato trovato, come cercarlo. La lista cresce e non si accorcia; oltre le 300 righe si
-raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 31 dicembre 2026 (prova 339: aggiunte a 2, 92; prova 255: nuove 91, 92; prova 331: aggiunte a 72, 73; nuove 89, 90; prova 314: aggiunta a 85; nuove 86-88; prova 305: aggiunte a 45, 57, 72; nuove 83-85; prova 302: aggiunte a 14, 16, 57, 58, 72; nuove 81, 82; tolte alcune righe vuote fra le voci, nessun errore tolto).
+raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 31 dicembre 2026 (risultato della 339: nuove 93, 94; programma della 339: aggiunte a 2, 92; prova 255: nuove 91, 92; prova 331: aggiunte a 72, 73; nuove 89, 90; prova 314: aggiunta a 85; nuove 86-88; prova 305: aggiunte a 45, 57, 72; nuove 83-85; prova 302: aggiunte a 14, 16, 57, 58, 72; nuove 81, 82; tolte alcune righe vuote fra le voci, nessun errore tolto).
 
 ## Dati
 1. **Giorno mancante nell'archivio pubblico di Binance.** 28 ottobre 2026 per tutte le monete (file del giorno 404, mensile di ottobre a 30 righe): le
@@ -129,6 +129,8 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 31 dicembre
     Cercare misure in avanti «moneta meno Bitcoin» (`fatti_gravi_misura.py` e la voce 14 hanno lo stesso schema, non controllate): rifare con monete a caso alla stessa ora e volume (`prova255_2026-12-31.py caso soglia ore`).
 92. **Caso finito ma non contato perché il file esce il giorno dopo** (255): MAGMA da 0,38 a 4,6 in 72 ore, finita 20 ore prima del calcolo, «n/c» nel foglio: la media da +5,0 a −24,6%. Guardare sempre i casi finiti senza file e gli orizzonti vicini (a 60
     ore il crollo c'era già nei dati di Binance) e, vendendo monete piccole, la perdita senza fondo nella media (`... magma anteprima tenuta`). 339: stesso errore dalla porta dei **volumi**: file mancante = `NaN` = «sotto volume», escluso senza avviso; e gli eventi «senza perpetuo» per un elenco dei nomi del primo del mese (8 su 156, fino a 659 milioni di volume). Contare a parte «non calcolabile» e «sotto soglia». Condizione d'apertura scritta solo nel testo (file del funding uscito) e non nel codice: farla controllare al programma. Al contrario, un controllo «file mancante = mi fermo» esteso agli eventi di oggi blocca per sempre una misura in avanti: solo i casi già finiti.
+93. **Copertura che il conto non può comprare, e la scorciatoia cambia il risultato** (339, 31 dic 2026): venduta 50 USDT contro 68-233 monete a parti uguali = 0,2-0,7 USDT a ordine (minimo 5): con i minimi veri il conto resta venduto netto (−8% medio, fino a −34%); solo Bitcoin +0,04% a caso invece di +1,70%, Bitcoin ed Ether +0,56%, 10 monete a sorte +1,70% (1,1-2,3). Cercare panieri «tutte le altre monete» e conti «descrittivi»; rifarli con una posizione per moneta e i minimi (`prova339_risultato_2026-12-31.py vero piccolo conto`). Un limite di casi aperti può abbellire il conto: i 21 saltati rendevano −3,5% (+162,8 contro +125,6 con tutti).
+94. **«Batte il 99% delle estrazioni a caso» con monete a caso più calme di quelle scelte** (339; vedi 31): dispersione 15,9% contro 11,9%, la probabilità vera a blocchi è 1-4%, non 0,9%. Dare accanto il t dell'«in più» a blocchi, il confronto con le 10 più simili per salita, volatilità e volume, e i casi già visti con la stessa regola (−1,2% su 36 contro +1,7% su 148): `... contro simili visti`.
 65. **Conto «per unità di nozionale» ricomposto ogni settimana = ritocco del margine non scritto e non costato** (prova 211, 13 dic 2026): con due gambe (pronti e perpetuo venduto, capitale 1,5 ×
     nozionale) `rs - rp + funding` diviso il capitale e composto presuppone di spostare ogni lunedì il guadagno del pronti nel conto dei future e rifare quantità e pesi (giro a pronti circa 3 volte il
     capitale l'anno), mentre le regole dicono «posizione tenuta»: tenuta davvero è liquidata l'8 febbraio 2021; con il ritocco costato 10,1% → 9,6%. Cercare: prove coperte o a leva con serie
@@ -218,7 +220,6 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 31 dicembre
 75. **«Tutte le N chiusure presenti» e i buchi comuni** (207, 90 giorni): un giorno mancante toglie la moneta per N giorni (2022: 33-38 monete per 16
     lunedì, effetto +0,001); un buco comune nel periodo chiuso (28 ott 2026 se non riempito) lascerebbe tutto in contanti fino a 90 giorni (`... buchi`). Contare un buco
     «con la chiusura il giorno prima e dopo» non vede i buchi di più giorni (programma della 224, 2022: 0 giorni invece di 5; `prova224_chiuso_... buchi`).
-
 ## Misure
 8-10. **Le misure di BTCORA** (7 nov 2026): 8, **annualizzazione con 252 giorni** invece di 365 (`strategia.py:49`; cercare `grep -rn "sqrt(252)" --include=*.py
    research/ bot/ backtesting/`); 9, **«rendimento» come somma dei rendimenti semplici** senza dichiarare il capitale fisso (`:48,58`: somma +207,9%, composto +630,7%;
@@ -273,7 +274,6 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 31 dicembre
 82. **Scomposizione con il periodo chiuso già scritto altrove** (302): la divisione per lato di F5 con la tendenza nel periodo chiuso era nella revisione della 278 (punto 11: comprato +141, venduto +106 punti) e quella
     di G1 sullo sviluppo nella revisione della 275, mentre la bozza dice «si sa solo l'effetto dei due lati insieme». Prima di approvare un'apertura cercare nei rapporti `audits/reports/` la stessa scomposizione, e calcolare
     quanto la serie nuova è spiegata da quelle già aperte (`... extra`: 88%). Il revisore: le divisioni del periodo chiuso vanno segnalate come tali.
-
 ## Procedura dell'audit
 11. **Il comando che rigenera i risultati spesso li riscrive** (BTCORA, `strategia.py:59`) e alcuni script di controllo scrivono fuori da `audits/` (`controllo_giorni.main` scrive `risultati_seconda/controllo_dati.json`;
     `buchi_archivio.main` scarica e scrive in `research/data/`). L'auditor importa le funzioni e le chiama senza il `main`, in uno script dentro `audits/repro/` (o il `main` con `RIS` e `prove.registra` dirottati: `prova223_... rifai`).

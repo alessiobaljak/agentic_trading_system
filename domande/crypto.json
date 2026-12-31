@@ -1,7 +1,19 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2026-12-31T08:40:00Z",
+ "aggiornato": "2026-12-31T09:45:00Z",
  "domande": [
+  {
+   "id": "tendenza-nel-paper",
+   "titolo": "Metto nel paper la vendita delle monete di tendenza?",
+   "del": "2026-12-31",
+   "testo": "Ha passato l'esame su 148 casi mai visti (+1,7% a caso in tre giorni) e il revisore conferma i conti. Non ha un passato 2021-2024 e l'abbiamo vista solo con un mercato in discesa. Con i casi già visti la media scende a +1,1%.",
+   "consiglio": "Sì, con 1.000 USDT finti: è il modo più veloce per vedere se regge anche quando il mercato sale. Dopo 100 casi, circa un mese, si ferma da sola se non guadagna.",
+   "seNo": "La misuro a tavolino con le stesse regole, senza un conto in dashboard.",
+   "opzioni": [
+    "Sì, metti nel paper le monete di tendenza con 1.000 USDT",
+    "No, misurala solo a tavolino"
+   ]
+  },
   {
    "id": "nove-scelte",
    "titolo": "Le nove scelte per il conto vero vanno bene?",
