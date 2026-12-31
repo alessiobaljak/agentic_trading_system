@@ -309,6 +309,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 289 | Vendere le azioni dove chi scommette al ribasso impiegherebbe molti giorni a uscire | no | F (stessa misura della 22, già provata: non rifatta) | non aperto |
 | 290 | Comprare le grandi su cui quasi nessuno scommette al ribasso | no | F (stessa misura della 22, già provata: non rifatta) | non aperto |
 | 291 | Comprare chi spende molto in ricerca rispetto a quanto vale in borsa | no | B, E (−0,7% contro +14,8% l'anno: chi spende molto in ricerca scende più della borsa) | non aperto |
+| 292 | Comprare le grandi appena quotate prima che le comprino i fondi indice | in corso | in calcolo | non aperto |
+| 293 | Vendere le banche su cui aumentano i reclami dei clienti | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
