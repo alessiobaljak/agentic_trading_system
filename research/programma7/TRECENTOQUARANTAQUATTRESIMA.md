@@ -67,3 +67,15 @@ comprato e venduto separati, conteggi), le tre varianti in `research/trials/`.
 ## Adottata dalla sessione principale (31 dicembre 2026, prima di ogni calcolo)
 1. **Una parente in più, che lo scout non aveva trovato**: la prova 250 (idea 245), lo stesso punteggio e lo stesso studio, calcolato su 30 giorni invece che su 52 settimane. La ricerca dei doppioni non guardava gli autori scritti nelle regole: corretta oggi. La domanda resta diversa, perché lo studio usa anni di storia, non un mese.
 2. **Un cancello prima dei rendimenti**: la correlazione per rango fra TK e il rendimento delle stesse settimane (le 52, o quelle che ci sono). Se la mediana dei lunedì è oltre 0,90 in valore assoluto, il punteggio è solo quel rendimento con un altro nome: la prova si ferma lì, senza calcolare nessun guadagno.
+
+## Chiuso prima del calcolo (sessione principale, 31 dicembre 2026, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+Cancelli superati: 208 lunedì, 52 l'anno con almeno 20 monete; correlazione per rango mediana 0,755 con il rendimento delle stesse settimane (massimo di un lunedì 0,89; soglia 0,90 sulla mediana).
+1. Pannello con i cinque giorni mancanti del 2022 riempiti (il minimo del 2022 sale da 73 a 88 monete solo per questo). Fuori anche i contratti che non sono monete; poi le 100 per volume medio, poi chi ha almeno 26 rendimenti.
+2. «Rendimento delle stesse settimane» del cancello: composto; accanto la somma, solo per informazione.
+3. Ogni lunedì si torna al peso voluto sul capitale del momento; le spese sulla differenza di quantità. Oltre il 10% per moneta si taglia senza ridistribuire.
+4. B: il peso è la media degli ultimi quattro lunedì, compresi quelli di dicembre 2020, riportata al peso ogni lunedì.
+5. C: tolto Bitcoin dal lato venduto, le altre restano al loro peso; si compra Bitcoin per quanto è davvero venduto.
+6. Minimi di Binance: quantità al passo verso il basso; aperture e ritocchi sotto il minimo si saltano, le chiusure si fanno sempre. In A e B Bitcoin di norma si salta (minimo 50 USDT): si conta e si dichiara.
+7. Il funding delle 00:00 del lunedì tocca alla posizione vecchia. La serie finisce il 29 dicembre 2024 chiudendo tutto con le spese.
+8. t e probabilità solo sulla serie intera; anno per anno netto, lordo, spese e funding.
+9. Controllo 2018-2020: dal primo lunedì con 20 monete ammesse al 21 dicembre 2020, costi e minimi di questa prova, senza funding.
