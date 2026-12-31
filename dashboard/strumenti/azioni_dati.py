@@ -26,6 +26,8 @@ DATI = RADICE / "dashboard" / "app" / "data"
 CAPITALE = 10_000.0
 LINEE = ["13-notte", "13-notte-L2", "20-vigilia", "35-IBS-QQQ", "50-VIX9D", "56-incertezza", "60-V1", "60-V5", "61-V1", "61-V2",
          "88-IEF-fine-mese", "96-volatilità", "116-DIX-GEX", "153-SPY-IEF", "176-notte", "224-insieme"]
+# le strategie del secondo demo, ognuna con la sua scheda, a leva 2 (il proprietario, 31/12/2026: «una scheda per strategia»)
+DEMO2 = ("20-vigilia", "50-VIX9D", "96-volatilita")
 DAL = "2021-01-01"          # come le crypto
 MESE_A_GIORNI = "2026-12"   # da qui in poi si salvano i giorni, perché il mese si completa con i giorni veri
 
@@ -140,7 +142,6 @@ def serie_passate() -> dict[str, dict[str, float]]:
     for v, col in (("V1", "V1_252_lunghe_e_corte_r4_insieme"), ("V2", "V2_126_lunghe_e_corte_r4_insieme")):
         fuori[f"61-{v}"] = unisci(leggi("prova_061/risultati/rendimenti_giornalieri.csv", col), leggi(f"prova_061/risultati/chiuso_{v}.csv", "insieme"))
     fuori["224-insieme"] = unisci(leggi("../insieme/risultati_224/serie.csv.gz", "A"), leggi("../insieme/risultati_224/apertura/serie.csv.gz", "A"))
-    fuori["demo2"] = secondo_demo(fuori, c, parti=("20-vigilia", "50-VIX9D", "96-volatilita"))     # le tre aperte: la 88 tolta dal proprietario il 31/12/2026
     return fuori
 
 
@@ -206,8 +207,9 @@ def main() -> None:
         d2 = demo2(list(csv.DictReader(h)))
     scrivi("azioni_giorni.json", {"fonte": "stock/paper/paper_60_61.csv e stock/demo2/giornale.csv", **p, "demo2": d2})
     if "--mesi" in sys.argv:
-        scrivi("azioni_mesi.json", {"fonte": "stock/ricerca/prova_NNN/risultati, serie giornaliere delle prove",
-                                    "strategie": {k: mesi(v) for k, v in serie_passate().items()}})
+        s = serie_passate()
+        scrivi("azioni_mesi.json", {"fonte": "stock/ricerca/prova_NNN/risultati, serie giornaliere delle prove", "strategie": {k: mesi(v) for k, v in s.items()},
+                                    "demo2": {k[:2]: mesi(secondo_demo(s, contanti(), parti=(k,))) for k in DEMO2}})
 
 
 if __name__ == "__main__":

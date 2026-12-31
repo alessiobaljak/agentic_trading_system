@@ -8,7 +8,7 @@ import { PassatoInNumeri } from '../stock/Archivio';
 import ContoDemo from '../stock/ContoDemo';
 import type { NotteDemo } from '../stock/dati';
 import { AvvisoGiro, ContoSecondoDemo, StrategieDentro } from '../stock/SecondoDemo';
-import { BORSA, PASSATO, STRATEGIE_AZIONI, inParole, useStrategieAzioni, type DefAzioni, type LineaPaper, type TutteLeAzioni } from '../stock/elenco';
+import { BORSA, PASSATO, STRATEGIE_AZIONI, inParole, parteDi, useStrategieAzioni, type DefAzioni, type LineaPaper, type TutteLeAzioni } from '../stock/elenco';
 import Andamento from './Andamento';
 import { Cornice, Fatti, Ritratto, type VoceElenco } from './Cornice';
 import MesePerMese from './MesePerMese';
@@ -26,13 +26,12 @@ const classe = (x: number | null | undefined) => (x == null || Math.abs(x) < 0.0
 
 const PASSATO_INFO: Record<string, string> = {
   demo1: 'Prima della partenza sul demo: la regola rifatta sui prezzi veri dello SPY, spese comprese, fino all\'11 dicembre 2026.',
-  demo176: 'Prima della partenza: la strategia rifatta sui prezzi veri delle aste, fino all\'11 dicembre 2026. Il demo compra e vende a mercato: è normale che renda meno.',
-  demo2: 'Prima della partenza: le tre strategie di oggi insieme rifatte sui prezzi veri, a leva 2, con le spese e il prestito al 6,75% l\'anno, fino all\'11 dicembre 2026.',
+  conto2: 'Prima della partenza: la strategia rifatta sui prezzi veri, a leva 2, con le spese e il prestito al 6,75% l\'anno, fino all\'11 dicembre 2026.',
 };
 
 /** Lo SPY negli stessi giorni della strategia, dalla sua partenza (null se manca un giorno). Lo usa anche la classifica di Strategie. */
 export function borsaStessiGiorni(def: DefAzioni, tutte: TutteLeAzioni): number | null {
-  if (def.pagina === 'demo2') return tutte.demo2.conto.spy ? tutte.demo2.conto.spy.pct / 100 : null;
+  if (def.conto2) return tutte.demo2.conto.spy ? tutte.demo2.conto.spy.pct / 100 : null;
   return tutte.di[def.ramo]?.linea?.borsa ?? null;
 }
 
@@ -89,6 +88,7 @@ function TutteAConfronto({ tutte }: { tutte: TutteLeAzioni }) {
     <>
       <CurveA100 curve={curve} oggi={demo1.inCorso ? demo1.ultimo : null} periodi />
       <p className="cr-nota">Le strategie tolte dal paper il 31 dicembre sono in Archivio, «Tolte dal paper».</p>
+      <ContoSecondoDemo dati={tutte.demo2} />
     </>
   );
 }
@@ -103,23 +103,21 @@ function Una({ def, tutte, adesso }: { def: DefAzioni; tutte: TutteLeAzioni; ade
   const giorni = risultatiGiornalieri(def, d.dr, oggi, Infinity);
   const mesi = mesiDellaStrategia(def, d.dr, d.ultimo, PASSATO);
   const l = d.linea;
-  const [demo1, demo2, demo176] = ['demo1', 'demo2', 'demo176'].map((p) => def.pagina === p);
+  const demo1 = def.pagina === 'demo1';
+  const parte = parteDi(def, tutte.demo2);
   const pesi = l && l.posizioni.lunghi == null ? Object.fromEntries(Object.entries(l.posizioni).filter(([, w]) => Math.abs(w) > 1e-6)) : null;
   const borsa = borsaStessiGiorni(def, tutte);
   const v = tutte.azioni?.strategie?.vix_premio;
-  const notte = demo176 ? tutte.azioni?.demo_notte : undefined;
-  const aperte = tutte.demo2.parti.filter((p) => !p.chiusa || p.dentro);
+  const notte = def.numero === 176 ? tutte.azioni?.demo_notte : undefined;     // non accesa: si mostrerebbe qui, nella scheda della 176
   const tiene = demo1 ? (v?.quote_attuali ? `${v.quote_attuali.toLocaleString('it-IT')} quote di SPY` : 'contanti')
-    : demo2 ? `${aperte.filter((p) => p.dentro).length} strategie su ${aperte.length} investite`
-      : notte ? (notte.in_mano ? `${notte.in_mano.comprati} azioni comprate, ${notte.in_mano.venduti} vendute` : 'contanti')
-        : inParole(l?.posizioni ?? {}).replace(/^in contanti$/, 'contanti');
+    : parte ? (parte.dentro ? `${parte.quote.toLocaleString('it-IT', { maximumFractionDigits: 2 })} quote di ${parte.simbolo}` : 'contanti')
+      : inParole(l?.posizioni ?? {}).replace(/^in contanti$/, 'contanti');
   const frase = !d.dr.arrivato ? 'Lettura…' : d.dr.stato ? null
-    : demo176 ? 'Non accesa: sul conto demo gli ordini costano più di quanto guadagna una notte. Si decide insieme.'
-      : def.tipo === 'demo' ? 'Nessun dato ancora dal servizio sulla macchina.' : 'In attesa del primo giorno di calcolo.';
+    : def.tipo === 'demo' ? 'Nessun dato ancora dal servizio sulla macchina.' : 'In attesa del primo giorno di calcolo.';
 
   return (
     <>
-      {demo2 && <AvvisoGiro dati={tutte.demo2} adesso={adesso} />}
+      {def.conto2 && <AvvisoGiro dati={tutte.demo2} adesso={adesso} />}
       <Ritratto nome={def.nome} colore={def.colore} tipo={def.tipo} descrizione={def.descrizione} valore={m.valore} unita="$" inizio={m.dallInizio} frase={frase}>
         {d.dr.stato && (
           <Fatti voci={[
@@ -155,18 +153,17 @@ function Una({ def, tutte, adesso }: { def: DefAzioni; tutte: TutteLeAzioni; ade
       )}
 
       {notte?.notti?.length ? <NottiDemo dati={notte} /> : null}
-      {demo2 && <StrategieDentro dati={tutte.demo2} />}
+      {def.conto2 && <StrategieDentro dati={tutte.demo2} numero={def.numero!} />}
       {demo1 && <ContoDemo dati={tutte.azioni} />}
-      {demo2 && <ContoSecondoDemo dati={tutte.demo2} />}
 
       {mesi && (
         <Pannello titolo="Mese per mese"
-          info={PASSATO_INFO[def.pagina] ?? 'Prima della partenza nel paper: la strategia rifatta sui prezzi veri, spese comprese, fino all\'11 dicembre 2026 (le stesse serie del suo esame). Poi i giorni seguiti nel paper.'}>
+          info={(def.conto2 ? PASSATO_INFO.conto2 : PASSATO_INFO[def.pagina]) ?? 'Prima della partenza nel paper: la strategia rifatta sui prezzi veri, spese comprese, fino all\'11 dicembre 2026 (le stesse serie del suo esame). Poi i giorni seguiti nel paper.'}>
           <MesePerMese dati={mesi} pieno={[0.12, 0.08]} chi={def.tipo === 'demo' ? 'demo' : 'paper'}
             avviso="Fra l'11 dicembre 2026 e la partenza mancano pochi giorni: non sono contati." />
         </Pannello>
       )}
-      {def.numero != null && <PassatoInNumeri numero={def.numero} />}
+      {def.numero != null && !def.conto2 && <PassatoInNumeri numero={def.numero} />}
     </>
   );
 }
