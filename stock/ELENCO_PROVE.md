@@ -299,6 +299,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 279 | Comprare o vendere la borsa ogni giorno secondo il tono delle notizie di 14 paesi | no | B (8,4% contro 14,7% l'anno: le notizie degli altri paesi peggiorano la scelta) | non aperto |
 | 280 | Vendere le azioni che molti hanno venduto senza riuscire a consegnarle | no | F (il numero di azioni nei dati è sbagliato proprio nei casi decisivi; l'idea torna in coda misurata in un altro modo) | non aperto |
 | 281 | Vendere le azioni non consegnate, misurate sugli scambi di ogni giorno | in corso | in calcolo | non aperto |
+| 282 | Comprare un'azione appena la borsa la fa ripartire dopo averla fermata per un crollo | in corso | in calcolo | non aperto |
+| 283 | Uscire dalla borsa quando troppi scommettono sul ribasso di tutto il mercato | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
