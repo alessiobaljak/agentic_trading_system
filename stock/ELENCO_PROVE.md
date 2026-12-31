@@ -326,6 +326,9 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 306 | Comprare le banche prudenti e vendere quelle che prestano troppo in fretta | no | B, E (−6,7% contro 14,6% l'anno: le banche che crescono in fretta sono salite di più) | non aperto |
 | 307 | Comprare le società dove il dirigente che vende ogni anno stavolta non ha venduto | no | B, E (−2,3% contro 14,8% l'anno: chi tace rende meno di chi vende) | non aperto |
 | 308 | Vendere le società che hanno dato azioni nuove in privato a pochi compratori | in corso | in calcolo | non aperto |
+| 309 | Vendere le società che annunciano una svalutazione pesante | in corso | in calcolo | non aperto |
+| 310 | Comprare le società che inquinano di più e vendere quelle che inquinano meno, nello stesso settore | in corso | in coda | non aperto |
+| 311 | Comprare le società che decidono di chiudere e restituire i soldi ai soci | in corso | in coda | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
