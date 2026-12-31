@@ -71,3 +71,14 @@ Si apre una volta sola, dopo lettura, esame e revisione, con lo stesso codice: V
 * **Scambi di SPY**: la sera si vende solo la parte che serve ai titoli e la mattina si ricompra solo quella; la commissione e le tasse si contano su quella parte, non su tutto il conto.
 * **Prime sedute del 2016**: i prezzi cominciano il 4 gennaio; la mediana degli scambi usa le sedute che ci sono fra le 20 prima, almeno 10.
 * **Segnale rimescolato**: i titoli a caso si prendono anche loro a quote intere, con lo stesso numero e lo stesso peso.
+
+## Seconda nota della sessione (31 dicembre 2026, 15:10 UTC, dopo il controllo dei dati e prima di ogni rendimento)
+Il controllo dei dati è **fallito** come era scritto (62 cedole su 1.129, 5,49%, limite 5%) e resta scritto così nel rapporto. Nessun rendimento è stato calcolato né guardato. Le differenze vengono dal metro usato (Yahoo sbaglia International Paper,
+lo dicono i bilanci della SEC) e da società che non dovevano stare nell'universo. Togliere i casi che hanno fatto fallire il controllo e rifare il conto sugli stessi 50 titoli non prova niente: si corregge l'universo e si ripete il controllo **su
+titoli nuovi, una volta sola**.
+1. **Universo corretto**: fuori anche chi ha depositato almeno un modulo 20-F, 40-F o 6-K nei 24 mesi prima del giorno dello stacco (indici trimestrali della SEC) e le società in accomandita (nella ragione sociale della SEC «L.P.», «LP», «Limited
+   Partnership» o «Partners» con un modulo 10-K che dichiara quote di accomandanti): per chi non è americano la ritenuta del 15% di queste regole non vale per loro.
+2. **Controllo nuovo**: 50 titoli dell'universo corretto, seme 2961, nessuno dei 50 di prima (chi manca su Yahoo si sostituisce col successivo e si conta). Una differenza con Yahoo non conta come errore **solo** se i documenti della SEC della società (bilancio o
+   comunicato della cedola) danno ragione ad Alpaca; una differenza non verificata conta come errore. Si riportano tutti e due i numeri, col solo Yahoo e con la SEC. Limite: 5% degli errori così contati.
+3. Se passa, si calcola come scritto. **Se non passa, la prova si chiude come non misurabile**: non c'è un terzo tentativo.
+4. Le cedole che ad Alpaca mancano in parte (caso Expand Energy) restano come sono: si riporta quante sono nel campione.

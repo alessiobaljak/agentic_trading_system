@@ -1,0 +1,4 @@
+ora_utc,versione,cosa,stato,nota
+2026-12-31 15:10,V1,cedole ordinarie almeno 0.5% (fissata),non eseguita,fermata prima di ogni rendimento: controllo con Yahoo 62 cedole su 1129 che non tornano (5.49%; limite 5%)
+2026-12-31 15:10,V2,cedole ordinarie almeno 1%,non eseguita,stessa fermata
+2026-12-31 15:10,V3,V1 piu straordinarie almeno 2%,non eseguita,stessa fermata
