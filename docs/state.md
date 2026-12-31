@@ -1,10 +1,10 @@
 # Stato sistema (snapshot)
-_Generato: 2026-12-31 12:15 UTC_
+_Generato: 2026-12-31 12:24 UTC_
 - macchina: non letta qui (lo stato lo fa GitHub): disco, memoria e orologio sono nella risposta «stato» della macchina
 
 ## Il bot (un solo processo: paper, demo e conto vero)
 - stato: **running** (🟢 online)
-- ultimo heartbeat: 2026-12-31 12:14 UTC
+- ultimo heartbeat: 2026-12-31 12:24 UTC
 - DRY_RUN: True
 
 ## Paper F5 (strategie nuove, eseguito dal bot)
@@ -24,17 +24,17 @@ _Generato: 2026-12-31 12:15 UTC_
 - pesi maggiori: ETHFIUSDT -10.1%, ASTERUSDT -9.9%, SKYUSDT -9.2%, AVAXUSDT +8.2%, VVVUSDT -8.2%, PROMUSDT -7.5%, 1000SHIBUSDT +7.5%, FARTCOINUSDT -7.5%, ADAUSDT +7.4%, LITUSDT -7.4%
 
 ## Paper G11 (G1 con il funding fresco, a confronto con G1)
-- stato: **acceso** (2026-12-31 11:14 UTC)
+- stato: **acceso** (2026-12-31 12:15 UTC)
 - prova a secco (2026-10-23 20:36 UTC, pesi del 2026-10-23): universo 100, 20 long, 20 short; pesi maggiori ACEUSDT +7.4%, ADAUSDT +9.6%, ASTERUSDT -11.3%, ATOMUSDT +7.4%, AVAXUSDT +8.8%, PENGUUSDT -6.6%, POLUSDT +9.7%, WLFIUSDT -10.5%, XMRUSDT -11.3%, ZENUSDT -6.2%
-- equity: **$11,533.22** su $10,000 (+15.33%) · costi $198.43 · funding pagato $-1,455.19
+- equity: **$11,513.08** su $10,000 (+15.13%) · costi $198.43 · funding pagato $-1,457.39
 - posizioni: 29 long, 25 short · ultimo ribilancio 2026-12-31
 - ordini limite: 3876 eseguiti su 3953 · tutto a mercato sarebbe costato $304.88 · in attesa del controllo dell'ora: 0
 - pesi maggiori: ASTERUSDT -11.2%, SKYUSDT -10.4%, PUMPUSDT -9.5%, 1000SHIBUSDT +8.5%, PROMUSDT -8.5%, ADAUSDT +8.5%, FARTCOINUSDT -8.4%, LITUSDT -8.3%, ATOMUSDT +8.2%, SUIUSDT +8.1%
 
 ## Paper G1N (G1 neutra al mercato, a confronto con G1; per i soldi veri resta G1, revisione del 29 ottobre)
-- stato: **acceso** (2026-12-31 11:18 UTC)
+- stato: **acceso** (2026-12-31 12:18 UTC)
 - prova a secco (2026-10-25 08:33 UTC, pesi del 2026-10-25): universo 100, 20 long, 20 short; pesi maggiori ALGOUSDT +6.1%, ASTERUSDT -8.9%, ATOMUSDT +5.7%, BTCUSDT -15.2%, LABUSDT -4.9%, POLUSDT +8.3%, TRXUSDT +45.0%, WLFIUSDT -9.4%, XMRUSDT -7.8%, ZENUSDT -5.2%
-- equity: **$11,422.70** su $10,000 (+14.23%) · costi $164.97 · funding pagato $-1,387.88
+- equity: **$11,459.34** su $10,000 (+14.59%) · costi $164.97 · funding pagato $-1,389.47
 - posizioni: 33 long, 27 short · ultimo ribilancio 2026-12-31
 - ordini limite: 3747 eseguiti su 3828 · tutto a mercato sarebbe costato $205.86 · in attesa del controllo dell'ora: 0
 - pesi maggiori: ETHFIUSDT -9.7%, ASTERUSDT -9.5%, SKYUSDT -8.8%, AVAXUSDT +8.6%, 1000SHIBUSDT +7.9%, VVVUSDT -7.8%, ADAUSDT +7.8%, ATOMUSDT +7.6%, SUIUSDT +7.5%, SEIUSDT +7.4%
@@ -84,7 +84,7 @@ _Generato: 2026-12-31 12:15 UTC_
 - Ordini sotto il prezzo, 24 ore: tolta dal paper; valore finale 994.37 USDT, 4 monete rimaste in mano, fermo dal 2026-12-29 20:50 UTC
 - Gemello sui dati del demo, F5 con la tendenza e il tetto al 50%: acceso, equity 1,058.75 (+5.87%), 8 long e 5 short, ordini limite eseguiti 11 su 13, aggiornato 2026-12-31 11:41 UTC
 - Gemello sui dati del demo, G1: acceso, equity 1,058.07 (+5.81%), 31 long e 22 short, ordini limite eseguiti 102 su 109, aggiornato 2026-12-31 11:41 UTC
-- Monete di tendenza: acceso, le prime vendite dal 1° gennaio 2027, equity 1,000.00 (+0.00%), 0 casi aperti, 0 in attesa, 0 chiusi, 0 stop; non fatti: nessuno; lista letta fino alle 2026-12-31 08:20 UTC, aggiornato 2026-12-31 11:18 UTC
+- Monete di tendenza: acceso, le prime vendite dal 1° gennaio 2027, equity 1,000.00 (+0.00%), 0 casi aperti, 0 in attesa, 0 chiusi, 0 stop; non fatti: nessuno; lista letta fino alle 2026-12-31 12:21 UTC, aggiornato 2026-12-31 12:24 UTC
 - mercato demo, letture pubbliche: regole: NON LETTO (HTTP 451)
 
 ## G1: il demo contro il paper, giorno per giorno
@@ -139,7 +139,7 @@ Funding e spese veri, in % dell'equity del giorno (funding: + incassato; spese: 
 - non letto: manca la chiave del conto demo (BINANCE_DEMO_API_KEY nel .env; c'è solo sulla macchina)
 
 ## G1 oggi, moneta per moneta: paper e demo (sola lettura)
-Letto il 2026-12-31 12:15 UTC. In % del conto, paper/demo; + comprato, − venduto. Paper G1: `/paper_g1/posizioni` (l'ultimo ribilancio, ai prezzi di allora); demo: `positionRisk`, valore della posizione ai prezzi di adesso sull'equity del conto ridotto (1,109.43 USDT). La differenza mescola esecuzione e movimento dei prezzi dal ribilancio (problema 87): lo scarto di esecuzione allo stesso prezzo è il confronto del bot, nella sezione del demo.
+Letto il 2026-12-31 12:25 UTC. In % del conto, paper/demo; + comprato, − venduto. Paper G1: `/paper_g1/posizioni` (l'ultimo ribilancio, ai prezzi di allora); demo: `positionRisk`, valore della posizione ai prezzi di adesso sull'equity del conto ridotto (1,109.43 USDT). La differenza mescola esecuzione e movimento dei prezzi dal ribilancio (problema 87): lo scarto di esecuzione allo stesso prezzo è il confronto del bot, nella sezione del demo.
 - demo: non letto: manca la chiave del conto demo (c'è solo sulla macchina)
 - ETHFIUSDT -10.14/— · ASTERUSDT -9.95/— · SKYUSDT -9.22/— · AVAXUSDT +8.22/— · VVVUSDT -8.21/— · PROMUSDT -7.50/—
 - 1000SHIBUSDT +7.50/— · FARTCOINUSDT -7.47/— · ADAUSDT +7.43/— · LITUSDT -7.40/— · ATOMUSDT +7.22/— · SUIUSDT +7.12/—
@@ -178,13 +178,13 @@ _Nessuna coppia ha passato in questo run._
 
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
-| total_return | 1207 | 91.4% |
-| recovery | 64 | 4.8% |
-| regime | 22 | 1.7% |
 | trades | 6 | 0.5% |
-| pf_ex_top | 3 | 0.2% |
 | consistency | 17 | 1.3% |
 | holdout | 1 | 0.1% |
+| recovery | 64 | 4.8% |
+| pf_ex_top | 3 | 0.2% |
+| regime | 22 | 1.7% |
+| total_return | 1207 | 91.4% |
 
 - quasi-passaggi (un solo criterio, di poco): **1** — sono i semi delle mutazioni del run successivo
 
@@ -192,13 +192,13 @@ _Nessuna coppia ha passato in questo run._
 
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
-| total_return | 26463 | 78.0% |
-| recovery | 2737 | 8.1% |
-| regime | 2815 | 8.3% |
 | trades | 936 | 2.8% |
-| pf_ex_top | 242 | 0.7% |
 | consistency | 589 | 1.7% |
 | holdout | 153 | 0.5% |
+| pf_ex_top | 242 | 0.7% |
+| recovery | 2737 | 8.1% |
+| total_return | 26463 | 78.0% |
+| regime | 2815 | 8.3% |
 
 - quasi-passaggi (un solo criterio, di poco): **40** — sono i semi delle mutazioni del run successivo
 
