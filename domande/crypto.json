@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2026-12-31T04:40:00Z",
+ "aggiornato": "2026-12-31T04:52:00Z",
  "domande": [
   {
    "id": "ramo-dashboard",
@@ -51,16 +51,16 @@
    ]
   },
   {
-   "id": "tendenza-paper",
-   "titolo": "Un'idea senza passato può andare nel paper?",
+   "id": "tendenza-vecchie-entrate",
+   "titolo": "Posso usare le vecchie entrate nella lista di tendenza?",
    "del": "2026-12-31",
    "quandoVuoi": true,
-   "testo": "Vendere le monete che entrano nella lista di tendenza di CoinGecko: in due settimane 34 casi, +5,0% in tre giorni, giusto 25 volte su 34. La lista del passato non esiste, quindi 2021-2024 e 2025-2026 non si possono provare. Lunedì c'è il giudizio scritto prima, poi il revisore.",
-   "consiglio": "Sì, ma solo se lunedì il giudizio regge e il revisore la promuove: nel paper si misura in avanti senza rischiare niente.",
-   "seNo": "Continuo a misurarla a tavolino, senza un conto.",
+   "testo": "Vendere le monete di tendenza sembrava buono, ma una è salita di quasi dieci volte e ha cancellato tutto. La riprovo con uno stop per moneta. Abbiamo 176 entrate dal 7 novembre al 17 dicembre, mai guardate: si usano una volta sola, e avevamo scritto che lo decidi tu.",
+   "consiglio": "Sì, con le regole nuove scritte prima: l'esito arriva subito invece che fra un mese.",
+   "seNo": "Aspetto i casi nuovi, circa un mese.",
    "opzioni": [
-    "Sì, se passa lunedì e il revisore la promuove mettila nel paper",
-    "No, senza il passato resta a tavolino"
+    "Sì, usa le vecchie entrate con le regole nuove scritte prima",
+    "No, aspetta i casi nuovi"
    ]
   }
  ],

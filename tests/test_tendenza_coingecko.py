@@ -103,3 +103,13 @@ def test_funding_vero_non_e_segnato_stimato(monkeypatch):
     ts = lambda h: int(datetime(2026, 12, 18, h, tzinfo=UTC).timestamp() * 1000)
     monkeypatch.setattr(mis, "funding_mese", lambda *a, **k: [(ts(0), 0.0001), (ts(8), 0.0002), (ts(16), 0.0003)])
     assert mis.somma_funding("XYZUSDT", da, a, {}) == (0.0001 + 0.0002, False)
+
+
+def test_il_giudizio_vale_solo_di_lunedi_e_con_tutti_i_casi_finiti():
+    """31 dicembre 2026: «SERVE» stampato di giovedì, con un caso già finito e disastroso che aspettava il file dei prezzi."""
+    from datetime import datetime, timezone
+    giovedi, lunedi = datetime(2026, 12, 31, 4, tzinfo=timezone.utc), datetime(2027, 1, 4, 4, tzinfo=timezone.utc)
+    assert mis.del_giorno("SERVE (almeno un verso)", giovedi, 0).startswith("SOLO UN'INDICAZIONE")
+    assert mis.del_giorno("SERVE (almeno un verso)", lunedi, 2).startswith("SOLO UN'INDICAZIONE")
+    assert mis.del_giorno("SERVE (almeno un verso)", lunedi, 0).startswith("SERVE")
+    assert mis.del_giorno("IN CORSO (…)", giovedi, 3) == "IN CORSO (…)"
