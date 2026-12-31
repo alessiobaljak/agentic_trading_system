@@ -306,6 +306,9 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 286 | Comprare le società che non cambiano il testo del bilancio | no | F (stessa idea della 25, già provata: non rifatta) | non aperto |
 | 287 | Vendere le azioni che si fermano nella settimana prima dei conti | no | B (9,7% contro 14,7% l'anno: le azioni ferme prima dei conti salgono invece di scendere) | non aperto |
 | 288 | Comprare le società che spendono di più per farsi ascoltare a Washington | in corso | in calcolo | non aperto |
+| 289 | Vendere le azioni dove chi scommette al ribasso impiegherebbe molti giorni a uscire | no | F (stessa misura della 22, già provata: non rifatta) | non aperto |
+| 290 | Comprare le grandi su cui quasi nessuno scommette al ribasso | no | F (stessa misura della 22, già provata: non rifatta) | non aperto |
+| 291 | Comprare chi spende molto in ricerca rispetto a quanto vale in borsa | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
