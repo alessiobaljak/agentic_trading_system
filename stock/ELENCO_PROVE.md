@@ -282,7 +282,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 262 | Comprare le azioni vendute per forza, riconosciute da chi ha gli stessi grandi proprietari | no | F (stessa idea della 230, già provata: non rifatta) | non aperto |
 | 263 | Comprare le azioni salite piano piano, non a balzi | no | D (15,6% contro 14,6% l'anno ma scende un po' di più; salite lente o a balzi, è lo stesso) | non aperto |
 | 264 | Scommettere che la reazione ai conti dei concorrenti torni indietro | no | F (stessa idea della 251, già provata: non rifatta) | non aperto |
-| 265 | La strategia della paura a breve con titoli di Stato al posto dei contanti | in corso | in calcolo | non aperto |
+| 265 | La strategia della paura a breve con titoli di Stato al posto dei contanti | no | B (12,6% contro 14,4% l'anno: i titoli di Stato rendono come i contanti e scendono di più) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

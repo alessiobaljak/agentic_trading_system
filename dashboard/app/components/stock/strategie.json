@@ -13000,9 +13000,14 @@
   {
    "numero": 265,
    "nome": "La strategia della paura a breve con titoli di Stato al posto dei contanti",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (12,6% contro 14,4% l'anno: i titoli di Stato rendono come i contanti e scendono di più)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
