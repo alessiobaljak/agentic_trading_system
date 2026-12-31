@@ -1,9 +1,9 @@
 {
  "prova": 339,
  "seme": 0,
- "generato": "2026-12-31T06:40:03+00:00",
+ "generato": "2026-12-31T08:51:49+00:00",
  "letture_delle_regole": [
-  "Primo gruppo: ora vera dal 7 novembre 00:00 al 17 dicembre 23:59 UTC; i 7 giorni prima si contano sull'ora scritta (codice della 255).",
+  "Primo gruppo: ora vera dal 7 novembre 16:23 al 17 dicembre 23:59 UTC; i 7 giorni prima si contano sull'ora scritta (codice della 255).",
   "Perpetui su monete: tipi_contratto.json con e_moneta_ricerca (anche pre-mercato su una moneta); fuori dal paniere stablecoin, avvolte, PAXG e XAUT.",
   "«Mai in lista»: nessun giro con quella sigla (senza 1000/1000000) nei 7 giorni prima del giro dell'evento, giro dell'evento compreso; vale anche per Bitcoin ed Ether.",
   "Stop: candele dall'ingresso alla 71ª ora più l'apertura della 72ª; prezzo d'uscita (1,25 x ingresso, o l'apertura se già oltre) x 1,01.",
@@ -23,274 +23,276 @@
    "esclusa": 1
   },
   "ritardo_commit_ore_massimo": 0.12,
-  "in_attesa_commit": 2
+  "in_attesa_commit": 0
  },
  "stato": {
-  "completi": 34,
-  "finiti_senza_dati": 2
+  "completi": 36
  },
  "parita": {
   "confrontati": 34,
-  "differenza_massima": 2.7755575615628914e-17,
-  "uguali_entro_1e-9": 34,
+  "differenza_massima": 0.04018290499999999,
+  "uguali_entro_1e-9": 0,
   "nella_255_e_non_qui": [],
-  "qui_e_senza_72_ore_nella_255": [],
+  "qui_e_senza_72_ore_nella_255": [
+   "MAGMAUSDT",
+   "PIEVERSEUSDT"
+  ],
   "casi": [
    {
     "simbolo": "EIGENUSDT",
     "ora_vera": "2026-12-18T00:23:35+00:00",
-    "339": -0.03920950996199277,
+    "339": -0.03838688121199277,
     "255": -0.03920950996199277,
-    "differenza": 0.0
+    "differenza": 0.0008226287499999985
    },
    {
     "simbolo": "EGLDUSDT",
     "ora_vera": "2026-12-18T08:25:16+00:00",
-    "339": -0.10066411487654757,
+    "339": -0.09632396862654757,
     "255": -0.10066411487654758,
-    "differenza": 1.3877787807814457e-17
+    "differenza": 0.00434014625000001
    },
    {
     "simbolo": "FILUSDT",
     "ora_vera": "2026-12-18T12:23:51+00:00",
-    "339": -0.007960877301260126,
+    "339": -0.008103822301260126,
     "255": -0.007960877301260126,
-    "differenza": 0.0
+    "differenza": -0.00014294500000000022
    },
    {
     "simbolo": "GALAUSDT",
     "ora_vera": "2026-12-18T20:23:12+00:00",
-    "339": 0.08222203385259116,
+    "339": 0.08113542760259115,
     "255": 0.08222203385259116,
-    "differenza": 0.0
+    "differenza": -0.0010866062500000107
    },
    {
     "simbolo": "BLESSUSDT",
     "ora_vera": "2026-12-19T04:23:05+00:00",
-    "339": -0.035055186117084365,
+    "339": -0.03529829736708436,
     "255": -0.03505518611708436,
-    "differenza": -6.938893903907228e-18
+    "differenza": -0.00024311125000000405
    },
    {
     "simbolo": "1000SHIBUSDT",
     "ora_vera": "2026-12-19T08:22:44+00:00",
-    "339": 0.022584108445396694,
+    "339": 0.023088145945396692,
     "255": 0.022584108445396694,
-    "differenza": 0.0
+    "differenza": 0.0005040374999999986
    },
    {
     "simbolo": "MMTUSDT",
     "ora_vera": "2026-12-19T12:24:37+00:00",
-    "339": 0.26153234261596964,
+    "339": 0.25893022136596966,
     "255": 0.26153234261596964,
-    "differenza": 0.0
+    "differenza": -0.002602121249999978
    },
    {
     "simbolo": "MORPHOUSDT",
     "ora_vera": "2026-12-19T16:23:04+00:00",
-    "339": 0.09602691989540672,
+    "339": 0.09607391864540671,
     "255": 0.09602691989540672,
-    "differenza": 0.0
+    "differenza": 4.699874999998521e-05
    },
    {
     "simbolo": "USELESSUSDT",
     "ora_vera": "2026-12-20T00:22:55+00:00",
-    "339": 0.030452379023594957,
+    "339": 0.03042980277359496,
     "255": 0.030452379023594957,
-    "differenza": 0.0
+    "differenza": -2.2576249999996245e-05
    },
    {
     "simbolo": "JELLYJELLYUSDT",
     "ora_vera": "2026-12-20T00:22:55+00:00",
-    "339": -0.013028387782607178,
+    "339": -0.016459736532607173,
     "255": -0.013028387782607178,
-    "differenza": 0.0
+    "differenza": -0.003431348749999995
    },
    {
     "simbolo": "ATOMUSDT",
     "ora_vera": "2026-12-20T04:23:58+00:00",
-    "339": 0.0041172627643089104,
+    "339": 0.004654002764308911,
     "255": 0.004117262764308911,
-    "differenza": -8.673617379884035e-19
+    "differenza": 0.00053674
    },
    {
     "simbolo": "VETUSDT",
     "ora_vera": "2026-12-20T04:23:58+00:00",
-    "339": 0.10945095073708064,
+    "339": 0.11050000573708063,
     "255": 0.10945095073708064,
-    "differenza": 0.0
+    "differenza": 0.0010490549999999932
    },
    {
     "simbolo": "AKEUSDT",
     "ora_vera": "2026-12-20T06:17:13+00:00",
-    "339": 0.3181519832307997,
+    "339": 0.3182698832307997,
     "255": 0.3181519832307997,
-    "differenza": 0.0
+    "differenza": 0.00011790000000000411
    },
    {
     "simbolo": "HOMEUSDT",
     "ora_vera": "2026-12-21T12:22:47+00:00",
-    "339": -0.013833325333228216,
+    "339": -0.015543429083228215,
     "255": -0.013833325333228216,
-    "differenza": 0.0
+    "differenza": -0.0017101037499999989
    },
    {
     "simbolo": "APTUSDT",
     "ora_vera": "2026-12-21T16:22:54+00:00",
-    "339": 0.06107387679343741,
+    "339": 0.06188420929343741,
     "255": 0.06107387679343741,
-    "differenza": 0.0
+    "differenza": 0.0008103324999999967
    },
    {
     "simbolo": "TACUSDT",
     "ora_vera": "2026-12-22T00:23:19+00:00",
-    "339": 0.17917911037087722,
+    "339": 0.1796860591208772,
     "255": 0.1791791103708772,
-    "differenza": 2.7755575615628914e-17
+    "differenza": 0.0005069487500000136
    },
    {
     "simbolo": "HBARUSDT",
     "ora_vera": "2026-12-22T04:23:14+00:00",
-    "339": 0.022953044024695654,
+    "339": 0.022915141524695655,
     "255": 0.022953044024695654,
-    "differenza": 0.0
+    "differenza": -3.790249999999912e-05
    },
    {
     "simbolo": "RENDERUSDT",
     "ora_vera": "2026-12-22T06:16:43+00:00",
-    "339": 0.0358917840285813,
+    "339": 0.03565294902858129,
     "255": 0.0358917840285813,
-    "differenza": 0.0
+    "differenza": -0.00023883500000000668
    },
    {
     "simbolo": "OPUSDT",
     "ora_vera": "2026-12-22T06:16:43+00:00",
-    "339": -0.025030732949328883,
+    "339": -0.024634172949328882,
     "255": -0.025030732949328883,
-    "differenza": 0.0
+    "differenza": 0.00039656000000000066
    },
    {
     "simbolo": "JTOUSDT",
     "ora_vera": "2026-12-23T00:22:58+00:00",
-    "339": -0.12916180249475337,
+    "339": -0.12931150249475337,
     "255": -0.12916180249475337,
-    "differenza": 0.0
+    "differenza": -0.0001497000000000026
    },
    {
     "simbolo": "POLUSDT",
     "ora_vera": "2026-12-23T04:27:26+00:00",
-    "339": 0.02648665927548459,
+    "339": 0.02659508802548459,
     "255": 0.02648665927548459,
-    "differenza": 0.0
+    "differenza": 0.0001084287500000003
    },
    {
     "simbolo": "DIAUSDT",
     "ora_vera": "2026-12-23T08:23:10+00:00",
-    "339": -0.0687018448827805,
+    "339": -0.08763842863278044,
     "255": -0.06870184488278047,
-    "differenza": -2.7755575615628914e-17
+    "differenza": -0.018936583749999972
    },
    {
     "simbolo": "SKYUSDT",
     "ora_vera": "2026-12-23T08:23:10+00:00",
-    "339": 0.04949381947027668,
+    "339": 0.049487435720276675,
     "255": 0.04949381947027668,
-    "differenza": 0.0
+    "differenza": -6.383750000005239e-06
    },
    {
     "simbolo": "TRUMPUSDT",
     "ora_vera": "2026-12-24T00:23:11+00:00",
-    "339": 0.05842957251629456,
+    "339": 0.05831914876629456,
     "255": 0.05842957251629456,
-    "differenza": 0.0
+    "differenza": -0.00011042375000000493
    },
    {
     "simbolo": "TOSHIUSDT",
     "ora_vera": "2026-12-24T04:22:45+00:00",
-    "339": 0.06653507203463857,
+    "339": 0.07570527453463856,
     "255": 0.06653507203463857,
-    "differenza": 0.0
+    "differenza": 0.009170202499999988
    },
    {
     "simbolo": "SOMIUSDT",
     "ora_vera": "2026-12-24T06:16:16+00:00",
-    "339": -0.019983656462452995,
+    "339": -0.020010851462452996,
     "255": -0.019983656462452995,
-    "differenza": 0.0
+    "differenza": -2.719500000000069e-05
    },
    {
     "simbolo": "ZILUSDT",
     "ora_vera": "2026-12-24T12:23:10+00:00",
-    "339": 0.16987182415480118,
+    "339": 0.17011991540480118,
     "255": 0.16987182415480118,
-    "differenza": 0.0
+    "differenza": 0.00024809124999999876
    },
    {
     "simbolo": "XPLUSDT",
     "ora_vera": "2026-12-24T20:22:51+00:00",
-    "339": 0.0899277239399025,
+    "339": 0.0898357951899025,
     "255": 0.0899277239399025,
-    "differenza": 0.0
+    "differenza": -9.192874999999767e-05
    },
    {
     "simbolo": "BIRBUSDT",
     "ora_vera": "2026-12-24T20:22:51+00:00",
-    "339": 0.14550583829409153,
+    "339": 0.14541761954409152,
     "255": 0.14550583829409153,
-    "differenza": 0.0
+    "differenza": -8.821875000000756e-05
    },
    {
     "simbolo": "CATIUSDT",
     "ora_vera": "2026-12-25T16:23:09+00:00",
-    "339": 0.16555756835314536,
+    "339": 0.16533015710314536,
     "255": 0.16555756835314536,
-    "differenza": 0.0
+    "differenza": -0.00022741125000000362
    },
    {
     "simbolo": "MOVEUSDT",
     "ora_vera": "2026-12-26T06:16:31+00:00",
-    "339": 0.07932419450014622,
+    "339": 0.11950709950014621,
     "255": 0.07932419450014622,
-    "differenza": 0.0
+    "differenza": 0.04018290499999999
    },
    {
     "simbolo": "IDUSDT",
     "ora_vera": "2026-12-26T12:23:26+00:00",
-    "339": 0.098443567387637,
+    "339": 0.109979292387637,
     "255": 0.098443567387637,
-    "differenza": 0.0
+    "differenza": 0.011535724999999997
    },
    {
     "simbolo": "LDOUSDT",
     "ora_vera": "2026-12-26T12:23:26+00:00",
-    "339": -0.03244709732499245,
+    "339": -0.03237444857499246,
     "255": -0.03244709732499246,
-    "differenza": 6.938893903907228e-18
+    "differenza": 7.264875000000115e-05
    },
    {
     "simbolo": "1000SHIBUSDT",
     "ora_vera": "2026-12-26T20:23:24+00:00",
-    "339": 0.01226199378596456,
+    "339": 0.012429971285964559,
     "255": 0.01226199378596456,
-    "differenza": 0.0
+    "differenza": 0.00016797749999999945
    }
   ]
  },
  "controllo_indipendente": {
-  "casi": 34,
+  "casi": 36,
   "differenza_massima_lordo": 5.551115123125783e-17
  },
  "tecnico": {
-  "secondi_estrazioni_e_parti_a_se": 0.992418,
+  "secondi_estrazioni_e_parti_a_se": 1.995854,
   "candidati_minimo": 56,
-  "quota_minima_di_candidati_con_dati": 1.0,
-  "stop": 3,
-  "casi_con_funding_stimato": 34,
-  "conto_casi_presi": 32,
+  "quota_minima_di_candidati_con_dati": 0.9696969696969697,
+  "stop": 4,
+  "casi_con_funding_stimato": 0,
+  "conto_casi_presi": 34,
   "conto_saltati": 2,
   "venduta_tolta": 0,
   "paniere_senza_funding_massimo": 0,
   "paniere_senza_prezzo_massimo": 0,
-  "paniere_ultimo_prezzo_massimo": 0
+  "paniere_ultimo_prezzo_massimo": 2
  }
 }

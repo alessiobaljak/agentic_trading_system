@@ -1,7 +1,7 @@
 # Errori ricorrenti di questo repo (catalogo dell'auditor)
 
 Ogni voce: cosa succede, dove è stato trovato, come cercarlo. La lista cresce e non si accorcia; oltre le 300 righe si
-raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 31 dicembre 2026 (prova 255: nuove 91, 92; prova 331: aggiunte a 72, 73; nuove 89, 90; prova 314: aggiunta a 85; nuove 86-88; prova 305: aggiunte a 45, 57, 72; nuove 83-85; prova 302: aggiunte a 14, 16, 57, 58, 72; nuove 81, 82; tolte alcune righe vuote fra le voci, nessun errore tolto).
+raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 31 dicembre 2026 (prova 339: aggiunte a 2, 92; prova 255: nuove 91, 92; prova 331: aggiunte a 72, 73; nuove 89, 90; prova 314: aggiunta a 85; nuove 86-88; prova 305: aggiunte a 45, 57, 72; nuove 83-85; prova 302: aggiunte a 14, 16, 57, 58, 72; nuove 81, 82; tolte alcune righe vuote fra le voci, nessun errore tolto).
 
 ## Dati
 1. **Giorno mancante nell'archivio pubblico di Binance.** 28 ottobre 2026 per tutte le monete (file del giorno 404, mensile di ottobre a 30 righe): le
@@ -12,7 +12,7 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 31 dicembre
    `f5_conto_vero_... buchi`). 204: 76 buchi fra 119 monete, uscita forzata LUNA 0,9%; un buco costa uscita e rientro. 211: BTC/ETH puliti. 239: 133 su 91.313.
    **Mark a 1 minuto** (282): mancano i file giornalieri di 5-6 e 10-13 feb, 19 mag - 28 giu 2021 e 9 nov 2023 (272 giorni-moneta, anche BTC); i mensili li hanno uguali (`prova282_... riempi`).
 2. **Simboli tolti dal listino tenuti a rendimento zero** (prezzo fermo, volume zero: sembrano posizioni piatte, abbassano la volatilità): `controllo_zombi.py`;
-   il pannello azzera il loro funding (`seconda.py:133-134`). Cercare giorni con `quote_volume == 0` e chiusura uguale al giorno prima dentro il periodo.
+   il pannello azzera il loro funding (`seconda.py:133-134`). Cercare giorni con `quote_volume == 0` e chiusura uguale al giorno prima dentro il periodo. **Il prezzo mark invece continua a muoversi** (339, 31 dic 2026): dopo l'ultimo scambio l'archivio pubblica per settimane candele a volume zero, mark e premio vivi (5 monete di ottobre: −5% / −50% dopo 60 ore), il funding vero si ferma. Un controllo «mancano i prezzi» (`trecentotrentanovesima.py:329`) non scatta mai: la fine si legge dai volumi (`prova339_2026-12-31.py correzione`). Cercare motori sul mark (stop al minuto, misure a eventi: 255, `fatti_gravi_misura.py`).
 3. **Funding dell'ultimo mese stimato, non vero.** Dove la candela c'è e il funding no, il pannello mette la media dei 90 giorni prima (`riempi_funding`,
    `seconda.py:88-100`; colonna `funding_stimato`). Cercare: `pannello()["funding"]` contro `seconda.funding_giorni(simbolo, api=False)` nei giorni del periodo e
    dichiarare i diversi. Cambia anche il **segnale** (prova 28: K2 del 12 ott 2026 da +0,51% stimato a +5,76% vero): fermarsi all'ultima settimana tutta vera. Nei
@@ -128,7 +128,7 @@ raggruppano gli errori simili senza toglierne nessuno. Aggiornato il 31 dicembre
     del t (spesa dell'errore usata intera a ogni sguardo, soglia normale con 9 giorni, finestre sovrapposte) dice «serve» con monete a caso nel 22,6% delle corse ogni lunedì, 32,2% ogni giorno, contro il 2,28% scritto; contro la media delle altre monete 3,6%.
     Cercare misure in avanti «moneta meno Bitcoin» (`fatti_gravi_misura.py` e la voce 14 hanno lo stesso schema, non controllate): rifare con monete a caso alla stessa ora e volume (`prova255_2026-12-31.py caso soglia ore`).
 92. **Caso finito ma non contato perché il file esce il giorno dopo** (255): MAGMA da 0,38 a 4,6 in 72 ore, finita 20 ore prima del calcolo, «n/c» nel foglio: la media da +5,0 a −24,6%. Guardare sempre i casi finiti senza file e gli orizzonti vicini (a 60
-    ore il crollo c'era già nei dati di Binance) e, vendendo monete piccole, la perdita senza fondo nella media (`... magma anteprima tenuta`).
+    ore il crollo c'era già nei dati di Binance) e, vendendo monete piccole, la perdita senza fondo nella media (`... magma anteprima tenuta`). 339: stesso errore dalla porta dei **volumi**: file mancante = `NaN` = «sotto volume», escluso senza avviso; e gli eventi «senza perpetuo» per un elenco dei nomi del primo del mese (8 su 156, fino a 659 milioni di volume). Contare a parte «non calcolabile» e «sotto soglia». Condizione d'apertura scritta solo nel testo (file del funding uscito) e non nel codice: farla controllare al programma.
 65. **Conto «per unità di nozionale» ricomposto ogni settimana = ritocco del margine non scritto e non costato** (prova 211, 13 dic 2026): con due gambe (pronti e perpetuo venduto, capitale 1,5 ×
     nozionale) `rs - rp + funding` diviso il capitale e composto presuppone di spostare ogni lunedì il guadagno del pronti nel conto dei future e rifare quantità e pesi (giro a pronti circa 3 volte il
     capitale l'anno), mentre le regole dicono «posizione tenuta»: tenuta davvero è liquidata l'8 febbraio 2021; con il ritocco costato 10,1% → 9,6%. Cercare: prove coperte o a leva con serie
