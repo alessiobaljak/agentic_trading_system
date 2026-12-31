@@ -76,3 +76,30 @@ Resta sopra lo SPY in tutti i casi (18,6% - 22,4%). Senza la 35 la discesa va a 
 
 ## File
 `calcolo_224.py` (motore e parità), `lettura_224.py`, `posizioni.py`, `varianti_224.csv`, `risultati_224/` (`serie.csv.gz`, `serie_sole.csv.gz`, `per_anno.csv`, `parita.csv`, `senza_una.csv`, `versioni.json`, `caso_*.json`).
+
+## Apertura del 2025-2026 (31 dicembre 2026, una volta sola; scelte in `APERTURA_224.md`)
+
+**A passa le tre condizioni della sezione 8.** 2/1/2025 - 30/11/2026 (479 giorni), 10.000 $. Aperta per decisione del proprietario, anche se A nel 2016-2024 non passava (7 condizioni su 8). Stesso codice, nessun ritocco, B e C non calcolate.
+**Non è una conferma**: le strategie avevano già visto questo periodo da sole. Nessun revisore su questa apertura. Il paper non è deciso qui.
+
+| Condizione | Numero | Esito |
+|---|---|---|
+| Rende più dello SPY con discesa non peggiore | 17,5% contro 13,6% l'anno; discesa -15,4% contro -18,8% | sì |
+| Rende più di U | 17,5% contro 16,5% l'anno | sì |
+| Sharpe oltre i contanti almeno metà di 1,10 | 0,83 contro 0,55 | sì |
+
+| | l'anno | totale | discesa | Sharpe | 2025 | 2026 (a novembre) | 10.000 $ diventano |
+|---|---|---|---|---|---|---|---|
+| **A** | 17,5% | 36,0% | -15,4% | 0,83 | 23,2% | 10,3% | 13.597 $ |
+| U parti uguali | 16,5% | 33,6% | -16,1% | 0,79 | 21,7% | 9,8% | 13.359 $ |
+| SPY | 13,6% | 27,5% | -18,8% | 0,59 | 17,7% | 8,3% | 12.751 $ |
+| VIX da sola (migliore del 2016-2024) | 12,7% | 25,4% | -17,2% | 0,57 | 7,5% | 16,7% | 12.543 $ |
+| A con un giorno di ritardo | 17,3% | 35,5% | -14,5% | 0,84 | 25,2% | 8,2% | 13.546 $ |
+| U con un giorno di ritardo | 16,8% | 34,3% | -15,9% | 0,81 | 22,5% | 9,6% | 13.428 $ |
+
+* Discesa massima di tutte dal 19/2/2025 all'8/4/2025.
+* Differenze piccole rispetto al caso: A meno U 1,0 punti l'anno (t 0,55); meno SPY 3,2 (t 0,81). In meno di due anni non si distinguono.
+* Da dove viene A, punti lordi l'anno (2025 / 2026 in punti nell'anno): 20 3,7 (5,6/1,5); 61 2,4 (2,6/1,9); 116 2,2 (3,3/0,8); 56 2,1 (2,7/1,3); 153 2,1 (3,1/0,9); 50 1,9 (3,2/0,4); VIX 1,7 (1,4/1,8); 60 1,4 (1,9/0,8); 96 1,4 (1,6/1,0); 35 1,0 (-0,5/2,4); 88 0,6 (1,2/-0,1). Prima di spese e tetto.
+* Come ha lavorato: moltiplicatore medio 0,91 (massimo 1,30); posizioni di notte in media 1,18 volte il conto (massimo 1,91); spese 1,1 punti, debito 1,35, prestito dei corti 0,1 l'anno; margine minimo sempre bastato. Corto più piccolo 231 $; in 89 ordini corti su 917 l'arrotondamento ad azioni intere sposta la posizione di oltre il 20%.
+* Controlli: con la fine al 31/12/2024 i file prolungati rifanno identiche le serie salvate (scarto 1e-16). Con le posizioni costruite fino all'11/12/2026 cambia solo 17-31/12/2024 (finestra di Natale della 20; scarto massimo 0,95 punti il 18/12/2024). La parità per singola strategia sul 2025-2026 **non è stata fatta come scritta** (vedi `APERTURA_224.md`): controllo sostituto con correlazione da 0,995 a 1.
+* Serie: `risultati_224/apertura/serie.csv.gz`, `apertura.json`. Codice `apertura_224.py`; file prolungati `ricerca/dati/p224/`.
