@@ -70,7 +70,10 @@ assert set(STRATEGIE.values()) <= set(SIMBOLI)
 # poi non comprano più; non si scaricano i dati che servono solo a loro; quando sono vuote i loro contanti non entrano nel prestito del gruppo.
 # 56: «Togli la 56» (23/12/2026), dopo il FAIL di stock/revisioni/2026-12-23-prove-020-050-056-096.md.
 # 88: «Togli anche dal demo quelle che non battono SPY» (31/12/2026): a leva 2 fa 5,3% l'anno contro 13,8% dello SPY (stock/paper/CONFRONTO_SPY.md).
-CHIUSE = {"56-incertezza": "2026-12-23", "88-IEF-fine-mese": "2026-12-31"}
+# 50 e 96: «Sì, togli dal demo anche la paura a breve» (dashboard) e «Spegni tu [...] tutti gli anni in positivo come da regole» (chat), 31/12/2026: a leva 2
+# perdono nel 2018 e nel 2022, la 50 anche nel 2026 (stock/paper/CONFRONTO_SPY.md).
+# 20: «Sì, togli dalla stock tutte quelle con anni in perdita» (31/12/2026, docs/decisioni_del_proprietario.md): a leva 2 perde nel 2022. Il conto resta vuoto.
+CHIUSE = {"20-vigilia": "2026-12-31", "50-VIX9D": "2026-12-31", "56-incertezza": "2026-12-23", "88-IEF-fine-mese": "2026-12-31", "96-volatilità": "2026-12-31"}
 assert set(CHIUSE) <= set(STRATEGIE)
 V20 = next(x for x in G20.griglia() if x["nome"] == A.V20["20-vigilia"])
 V50 = next(x for x in P50.VARIANTI if x["nome"] == A.V50["50-VIX9D"])
@@ -106,8 +109,9 @@ def chiusa_e_vuota(s: str, parte: dict) -> bool:
 
 
 def fonti_utili() -> set:
-    """Le fonti che servono ad almeno una strategia aperta, più quelle della sola misura (NON_BLOCCANTI)."""
-    return {k for s, f in FONTI.items() if s not in CHIUSE for k in f} | NON_BLOCCANTI
+    """Le fonti che servono ad almeno una strategia aperta, più quelle della sola misura (NON_BLOCCANTI) e lo SPY di Yahoo, che serve sempre:
+    al calendario (chiusure fuori programma) e alla misura del giornale. Se non arriva ferma solo chi lo dichiara in FONTI."""
+    return {k for s, f in FONTI.items() if s not in CHIUSE for k in f} | NON_BLOCCANTI | {"SPY"}
 
 
 def controlla_simbolo(simbolo: str) -> str:

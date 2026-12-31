@@ -34,6 +34,10 @@ QUOTA_MASSIMA = 1.0               # mai oltre il 100% della cassa (e del valore 
 # 18 dic 2026, il proprietario: «ok fai in modo che ognuno usi 10k al massimo», poi «10k è la base di partenza, ovvio che il valore salirà o
 # sarà diverso giorno per giorno». La cassa della regola nasce a 10.000 $ e poi segue i guadagni e le perdite realizzati.
 CASSA_INIZIALE = 10_000.0
+# 31 dicembre 2026, il proprietario: «Sì, togli dalla stock tutte quelle con anni in perdita» (questa perde nel 2018). Con una data qui la regola è spenta: non
+# compra più; se ha quote le vende tutte prima della chiusura, poi resta in contanti con la sua cassa e la sua storia. Non legge il VIX, e senza le chiusure dello SPY
+# va avanti: nessuna fonte giù ferma la vendita (il prezzo serve solo al resoconto). Per riaccenderla: None, con live-path-reviewer e l'ok del proprietario.
+CHIUSA: str | None = "2026-12-31"
 FILE_CASSA = "vix_cassa.json"            # nella cartella di stato del servizio (/var/lib/trading-stock)
 FILE_NASCITA = "vix_cassa_nata.json"     # scritto alla nascita della cassa: se poi la cassa manca, non si riparte da 10.000 $ in silenzio
 STATI_FINALI = {"filled", "canceled", "expired", "rejected"}   # un ordine in uno di questi stati non cambia più
@@ -250,14 +254,21 @@ def giro_strategia(alpaca, alpaca_dati, http, adesso: datetime, gia_fatto: set[s
     if not giorni:
         raise Fermo("calendario di borsa vuoto")
     ieri = giorni[-1]
-    vix, fonte = leggi_vix(http)
-    spy = chiusure_spy(alpaca_dati, ieri)
-    d = decidi(vix, spy, ieri)
+    if CHIUSA:
+        try:
+            spy = chiusure_spy(alpaca_dati, ieri)
+        except Exception:
+            spy = []
+        fonte, d = None, {"giorno_segnale": ieri, "vix": None, "premio": None, "acceso": False, "chiusa": CHIUSA}
+    else:
+        vix, fonte = leggi_vix(http)
+        spy = chiusure_spy(alpaca_dati, ieri)
+        d = decidi(vix, spy, ieri)
     conto = alpaca.leggi("/v2/account")
     if conto.get("trading_blocked") or conto.get("account_blocked"):
         raise Fermo("conto demo bloccato")
     valore = float(conto["equity"])
-    prezzo = spy[-1][1]
+    prezzo = spy[-1][1] if spy else 0.0                    # senza chiusure (solo a regola spenta): l'ultimo scambio, o il prezzo medio della cassa
     try:   # l'ultimo scambio di oggi (feed IEX, gratuito); se manca si usa la chiusura di ieri
         ultimo = float(alpaca.ultimo_prezzo(SIMBOLO))
         prezzo = max(prezzo, ultimo) if ultimo > 0 else prezzo
@@ -274,6 +285,8 @@ def giro_strategia(alpaca, alpaca_dati, http, adesso: datetime, gia_fatto: set[s
     if attuali < 0:
         raise Fermo("posizione corta su SPY: non prevista dalla regola")
     c = riconcilia(alpaca, leggi_cassa(cartella, oggi))
+    if prezzo <= 0 and c["quote"]:
+        prezzo = c["costo"] / c["quote"]
     base = min(c["cassa"], valore)
     extra = {}
     quantita, lato = 0, None

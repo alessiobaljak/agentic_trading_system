@@ -148,12 +148,14 @@ def test_confronto_con_lo_spy(tmp_path):
 
 
 def test_passato_alla_leva_del_demo():
-    p = D.passato()
+    assert "insieme" not in D.passato()                                       # dal 31/12/2026 sono tutte chiuse
+    p = D.passato(gruppo=(20,))
     assert set(p) == {20, 50, 56, 88, 96, "insieme"} and all([r["periodo"] for r in v] == ["2016-2024", "2025-2026"] for v in p.values())
     assert p[20][0]["annuo"] == 16.8 and p[20][0]["spy_annuo"] == 14.4 and p[20][0]["rende_piu"] and p[20][0]["discesa_non_peggiore"]
     assert not p[88][0]["rende_piu"] and not p[56][0]["discesa_non_peggiore"]
     assert D.passato(leva=9) == {}
-    assert p["insieme"][0]["annuo"] == 18.0 and D.passato(gruppo=(20, 50, 88, 96))["insieme"][0]["annuo"] == 16.6      # dal 31/12/2026: 20, 50 e 96
+    assert p["insieme"] == p[20] and D.passato(gruppo=(20, 50, 96))["insieme"][0]["annuo"] == 18.0                    # una strategia sola: il gruppo è lei
+    assert "insieme" not in D.passato(gruppo=())
 
 
 def test_la_56_conta_finche_ha_quote():
@@ -163,19 +165,36 @@ def test_la_56_conta_finche_ha_quote():
         assert d["conto"]["quante"] == 5 and "vende tutto al prossimo giro" in per[56]["prossima"]["testo"]
 
 
-def test_chiusa_anche_la_88(tmp_path, monkeypatch):
-    """«Togli anche dal demo quelle che non battono SPY» (31/12/2026): la scheda resta e lo dice; finché ha IEF conta, da vuota esce dal totale."""
-    monkeypatch.setattr(E, "CHIUSE", CHIUSE_VERE)
+def test_chiuse_50_88_96(tmp_path, monkeypatch):
+    """Le spente del 31/12/2026: la scheda resta e lo dice; finché una ha quote conta, da vuota esce dal totale. La 50 qui ha ancora il suo SPY."""
+    monkeypatch.setattr(E, "CHIUSE", {k: v for k, v in CHIUSE_VERE.items() if k != "20-vigilia"})
     _giro_finto(tmp_path)
     d = D.costruisci(tmp_path, oggi=date(2026, 12, 31))
     per = {p["numero"]: p for p in d["parti"]}
     assert set(per) == {20, 50, 56, 88, 96} and per[88]["chiusa"] == "2026-12-31" and per[88]["prossima"]["data"] is None
     assert "Chiusa da te il 31/12/2026" in per[88]["prossima"]["testo"] and "non compra più" in per[88]["prossima"]["testo"]
-    assert d["conto"]["quante"] == 3 and d["conto"]["partenza_parti"] == 30_000 and d["conto"]["passato"][0]["annuo"] == 18.0
+    assert "vende tutto al prossimo giro" in per[50]["prossima"]["testo"] and per[96]["chiusa"] == "2026-12-31" and per[20]["chiusa"] is None
+    assert d["conto"]["quante"] == 2 and d["conto"]["partenza_parti"] == 20_000 and D.passato(gruppo=(20,))["insieme"][0]["annuo"] == 16.8
     f = tmp_path / "stato.json"
     stato = json.loads(f.read_text(encoding="utf-8"))
     stato["parti"]["88-IEF-fine-mese"].update(contanti=-9_970.0, quote=210.0)
     f.write_text(json.dumps(stato), encoding="utf-8")
     d = D.costruisci(tmp_path, oggi=date(2026, 12, 31))
     ief = next(p for p in d["parti"] if p["numero"] == 88)
-    assert d["conto"]["quante"] == 4 and "vende tutto al prossimo giro" in ief["prossima"]["testo"]
+    assert d["conto"]["quante"] == 3 and "vende tutto al prossimo giro" in ief["prossima"]["testo"]
+
+
+def test_tutte_chiuse_la_pagina_regge(tmp_path, monkeypatch):
+    """«Togli tutte quelle con anni in perdita» (31/12/2026): finché le parti hanno quote contano, da vuote il totale è zero strategie; le schede restano."""
+    monkeypatch.setattr(E, "CHIUSE", CHIUSE_VERE)
+    assert set(CHIUSE_VERE) == set(E.STRATEGIE)
+    _giro_finto(tmp_path)
+    assert D.costruisci(tmp_path, oggi=date(2026, 12, 31))["conto"]["quante"] == 2                                  # la 20 e la 50 hanno ancora SPY
+    f = tmp_path / "stato.json"
+    stato = json.loads(f.read_text(encoding="utf-8"))
+    for p in stato["parti"].values():
+        p.update(contanti=9_950.0, quote=0.0)
+    f.write_text(json.dumps(stato), encoding="utf-8")
+    d = D.costruisci(tmp_path, oggi=date(2027, 1, 5))
+    assert d["conto"]["quante"] == 0 and d["conto"]["parti"] == 0 and d["conto"]["debito_parti"] == 0
+    assert all("non compra più" in p["prossima"]["testo"] and p["valore"] == 9_950.0 for p in d["parti"])

@@ -87,7 +87,7 @@ export function ContoSecondoDemo({ dati }: { dati: DatiDemo2 }) {
   return (
     <>
       <Pannello titolo="Gli ordini sul conto demo" destra={<b>{dati.ordini.length}</b>}
-        info="Feste, paura breve e borsa agitata stanno sullo stesso conto Alpaca e comprano lo stesso fondo: l'ordine al giorno è uno solo, la somma. I soldi e i risultati di ognuna sono separati.">
+        info="Le strategie del secondo demo stanno sullo stesso conto Alpaca e comprano lo stesso fondo: l'ordine al giorno è uno solo, la somma. I soldi e i risultati di ognuna sono separati.">
         {dati.ordini.length ? (
           <div className="cr-scorre">
             <table className="cr-tabella">

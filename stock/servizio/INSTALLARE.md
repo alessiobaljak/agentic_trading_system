@@ -48,7 +48,7 @@ sudo bash stock/servizio/installa.sh                                   # copia a
 echo 'STRATEGIA_VIX=accesa' | sudo tee -a /etc/trading-stock/servizio.conf
 ```
 Il servizio la legge al giro dopo (ogni 5 minuti). Per fermarla subito, senza toccare altro: `sudo touch /var/lib/trading-stock/FERMA`
-(nessun ordine nuovo; si riparte con `sudo rm /var/lib/trading-stock/FERMA`). Per spegnerla del tutto: togli la riga `STRATEGIA_VIX=accesa`.
+(nessun ordine nuovo; si riparte con `sudo rm /var/lib/trading-stock/FERMA`). Per spegnerla del tutto: togli la riga `STRATEGIA_VIX=accesa` (non oggi: dal 31/12/2026 vale la sezione in fondo).
 Il conto demo deve avere solo la posizione su SPY di questa regola: con altre posizioni la regola si ferma e scrive un allarme.
 Prima di accendere, un giro di prova con l'interruttore: `sudo touch /var/lib/trading-stock/FERMA`, poi
 `sudo systemctl start trading-stock.service` nella finestra delle 15:40-15:48 di New York: in dashboard deve comparire l'allarme «regola VIX
@@ -67,3 +67,14 @@ quelle della cassa (circa 14); se è «fuori», vende tutto come prima. Se dopo 
 manda ordini e scrive un allarme (non riparte da 10.000 $ da sola); anche quote sul conto diverse da quelle della cassa (per esempio un
 acquisto a mano) fermano la regola con un allarme. Si reinstalla come le volte prima:
 `cd /root/agentic_trading_system && git pull && sudo bash stock/servizio/installa.sh` (le chiavi non vengono richieste di nuovo).
+
+## Regola spenta dal proprietario (31 dicembre 2026)
+«Sì, togli dalla stock tutte quelle con anni in perdita»: nel codice c'è `CHIUSA = "2026-12-31"` (`strategia_vix.py`). La regola non compra più e, se ha quote, le vende tutte fra 20 e 12 minuti prima della chiusura del
+primo giorno di borsa dopo l'installazione. **La vendita la fa il servizio**: il timer e la riga `STRATEGIA_VIX=accesa` restano, e non si crea il file `FERMA`, finché la dashboard (Archivio, «Spente da te», riquadro «I conti demo») non dice «in contanti» per tutti e due. Togliere quella riga
+prima della vendita lascerebbe le quote sul conto. Si installa insieme al secondo demo, fuori dalle 21:25-21:55 ora svizzera:
+```bash
+cd /root/agentic_trading_system && git pull
+sudo bash stock/servizio/installa.sh
+sudo bash stock/demo2/macchina/installa_demo2.sh
+sudo systemctl start trading-stock-demo2-prova.service; journalctl -u trading-stock-demo2-prova -n 25 --no-pager
+```

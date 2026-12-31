@@ -111,9 +111,13 @@ ADESSO = datetime(2026, 12, 14, 20, 42, tzinfo=timezone.utc)   # 15:42 a New Yor
 ID_OGGI = "vix-premio-2026-12-14"
 
 
+CHIUSA_VERA = sv.CHIUSA
+
+
 @pytest.fixture
 def cartella(monkeypatch, tmp_path):
     monkeypatch.setattr(sv, "INTERRUTTORE", tmp_path / "FERMA")
+    monkeypatch.setattr(sv, "CHIUSA", None)                      # i test di prima provano la regola accesa; quelli in fondo la spengono
     return tmp_path / "stato"
 
 
@@ -315,3 +319,81 @@ def test_chiusure_spy_non_chiede_oggi():
     assert chieste == ["2026-12-11"] and spy[-1][0] == "2026-12-11"
 
 
+# ------------------------------------------------------------------ spenta dal proprietario (31 dicembre 2026)
+
+class _HttpRotto:
+    def get(self, *a, **k):
+        raise AssertionError("da spenta il VIX non si legge")
+
+
+@pytest.fixture
+def spenta(cartella, monkeypatch):
+    monkeypatch.setattr(sv, "CHIUSA", CHIUSA_VERA)
+    return cartella
+
+
+def test_spenta_dal_31_dicembre():
+    assert CHIUSA_VERA == "2026-12-31"
+
+
+def test_spenta_con_quote_vende_tutto_una_volta_sola(spenta):
+    _cassa(spenta, quote=14, costo=14 * 700.0)
+    a, fatti = _Alpaca(posizioni=[{"symbol": "SPY", "qty": "14"}]), set()
+    st = _giro(a, spenta, _HttpRotto(), fatti)
+    assert a.ordini == [("SPY", 14, "sell", ID_OGGI)]
+    assert st["chiusa"] == "2026-12-31" and st["acceso"] is False
+    _giro(a, spenta, _HttpRotto(), fatti)
+    assert len(a.ordini) == 1
+
+
+def test_spenta_e_vuota_non_compra_mai(spenta):
+    """Con il segnale «dentro» (il VIX finto direbbe di comprare) la regola accesa compra, da spenta no; la cassa resta com'è."""
+    _cassa(spenta, quote=0, costo=0.0)
+    a = _Alpaca(posizioni=[])
+    st = _giro(a, spenta, _HttpRotto())
+    assert a.ordini == [] and st["ordine"] is None and _salvata(spenta)["cassa"] == 10_000.0 and _salvata(spenta)["quote"] == 0
+
+
+def test_spenta_al_primo_allineamento_vende_tutto(spenta):
+    a = _Alpaca(posizioni=[{"symbol": "SPY", "qty": "42"}])
+    _giro(a, spenta, _HttpRotto())
+    assert a.ordini == [("SPY", 42, "sell", ID_OGGI)]
+
+
+def test_spenta_l_interruttore_ferma_ancora(spenta):
+    _cassa(spenta, quote=14, costo=14 * 700.0)
+    sv.INTERRUTTORE.write_text("")
+    a = _Alpaca(posizioni=[{"symbol": "SPY", "qty": "14"}])
+    with pytest.raises(sv.Fermo):
+        _giro(a, spenta, _HttpRotto())
+    assert a.ordini == []
+
+
+def test_spenta_vende_anche_senza_chiusure_dello_spy(spenta):
+    """Come il 15 dicembre: Alpaca rifiuta le barre giornaliere; e anche l'ultimo prezzo non arriva. La vendita parte lo stesso."""
+    def rotte(*a):
+        raise RuntimeError("Alpaca dati: risposta 403")
+
+    class _SenzaPrezzo(_Alpaca):
+        def ultimo_prezzo(self, s):
+            raise RuntimeError("giù")
+    for classe, dati in ((_Alpaca, rotte), (_SenzaPrezzo, rotte), (_SenzaPrezzo, lambda *a: {"bars": []})):
+        _cassa(spenta, quote=14, costo=14 * 700.0)
+        a = classe(posizioni=[{"symbol": "SPY", "qty": "14"}])
+        st = sv.giro_strategia(a, dati, _HttpRotto(), ADESSO, set(), cartella=spenta)
+        assert a.ordini == [("SPY", 14, "sell", ID_OGGI)] and st["prezzo_riferimento"] > 0
+
+
+def test_spenta_e_vuota_senza_dati_nessun_ordine_e_nessun_allarme(spenta):
+    _cassa(spenta, quote=0, costo=0.0)
+    a = _Alpaca(posizioni=[])
+    st = sv.giro_strategia(a, lambda *a: {"bars": []}, _HttpRotto(), ADESSO, set(), cartella=spenta)
+    assert a.ordini == [] and st["ordine"] is None
+
+
+def test_accesa_senza_chiusure_resta_ferma(cartella):
+    """Riaccesa (CHIUSA = None) la protezione di prima vale ancora: senza chiusure nessun ordine."""
+    a = _Alpaca(posizioni=[])
+    with pytest.raises(sv.Fermo):
+        sv.giro_strategia(a, lambda *a: {"bars": []}, _Http(), ADESSO, set(), cartella=cartella)
+    assert a.ordini == []

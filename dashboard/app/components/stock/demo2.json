@@ -1,43 +1,24 @@
 {
- "aggiornato": "2026-12-31T05:45-05:00",
+ "aggiornato": "2026-12-31T07:44-05:00",
  "primo_giro": false,
  "messaggio": null,
  "ultimo_giro": "2026-12-22",
  "prossimo_giro": "2026-12-31",
  "conto": {
   "valore": 99870.72,
-  "parti": 39871.15,
-  "partenza_parti": 40000.0,
-  "quante": 4,
+  "parti": 29871.15,
+  "partenza_parti": 30000.0,
+  "quante": 3,
   "contanti": 40128.86,
   "spy": {
    "pct": -0.43,
    "dal": "2026-12-21",
    "al": "2026-12-22"
   },
-  "passato": [
-   {
-    "periodo": "2016-2024",
-    "annuo": 18.0,
-    "spy_annuo": 14.4,
-    "discesa": -27.9,
-    "spy_discesa": -33.7,
-    "rende_piu": true,
-    "discesa_non_peggiore": true
-   },
-   {
-    "periodo": "2025-2026",
-    "annuo": 18.8,
-    "spy_annuo": 11.1,
-    "discesa": -18.7,
-    "spy_discesa": -18.8,
-    "rende_piu": true,
-    "discesa_non_peggiore": true
-   }
-  ],
+  "passato": [],
   "leva": 2.0,
-  "debito_parti": 19871.14,
-  "interessi_al_giorno": 3.73
+  "debito_parti": 29871.14,
+  "interessi_al_giorno": 5.6
  },
  "parti": [
   {
@@ -77,11 +58,11 @@
      "discesa_non_peggiore": false
     }
    ],
-   "chiusa": null,
+   "chiusa": "2026-12-31",
    "prossima": {
-    "regola": "Lo SPY dai 5 giorni di borsa prima di una festa ai 5 dopo.",
-    "testo": "Tiene lo SPY fino al 4/1/2027: vende alle 15:40 di quel giorno. Poi di nuovo dall'8/1/2027 al 25/1/2027.",
-    "data": "2027-01-04"
+    "regola": "",
+    "testo": "Chiusa da te il 31/12/2026: vende tutto al prossimo giro, giovedì 31/12/2026.",
+    "data": "2026-12-31"
    },
    "uguale_a": [
     50,
@@ -125,10 +106,10 @@
      "discesa_non_peggiore": false
     }
    ],
-   "chiusa": null,
+   "chiusa": "2026-12-31",
    "prossima": {
-    "regola": "Ogni giorno: SPY se ieri il VIX a 9 giorni non superava il VIX, fuori se lo superava.",
-    "testo": "Controlla ogni giorno alle 15:40; il prossimo giro è giovedì 31/12/2026.",
+    "regola": "",
+    "testo": "Chiusa da te il 31/12/2026: vende tutto al prossimo giro, giovedì 31/12/2026.",
     "data": "2026-12-31"
    },
    "uguale_a": [
@@ -266,11 +247,11 @@
      "discesa_non_peggiore": false
     }
    ],
-   "chiusa": null,
+   "chiusa": "2026-12-31",
    "prossima": {
-    "regola": "Decide l'ultimo giorno di borsa del mese: SPY se la borsa è calma, contanti se è agitata.",
-    "testo": "Decide alla chiusura del 31/12/2026; se cambia, esegue alle 15:40 del 4/1/2027.",
-    "data": "2027-01-04"
+    "regola": "",
+    "testo": "Chiusa da te il 31/12/2026: non compra più, i suoi soldi restano fermi.",
+    "data": null
    },
    "uguale_a": []
   }

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import re
+from datetime import datetime
 from pathlib import Path
 
 import numpy as np
@@ -357,6 +358,12 @@ def macchina(base, tmp_path, monkeypatch):
     for k, v in (("CREDENTIALS_DIRECTORY", cred), ("STATE_DIRECTORY", base), ("FIREBASE_DATABASE_URL", "https://finto.example.com")):
         monkeypatch.setenv(k, str(v))
     monkeypatch.setattr(D, "cartelle", lambda b: None)
+
+    class Orologio(datetime):                                  # lunedì 28/12/2026 a mezzogiorno: con la data vera i test cadevano dal 31/12
+        @classmethod
+        def now(cls, tz=None):
+            return cls(2026, 12, 28, 12, 0, tzinfo=E.A.NY).astimezone(tz)
+    monkeypatch.setattr(A, "datetime", Orologio)
     scritti = []
     return {"scritti": scritti, "scrivi": lambda d, c, u: scritti.append(d)}
 

@@ -222,6 +222,8 @@ def passato(file: Path = PASSATO, leva: float = E.LEVA, gruppo: tuple = tuple(n 
             out.setdefault(k, []).append({
                 "periodo": r["periodo"], **{c: round(float(r[c]) * 100, 1) for c in ("annuo", "spy_annuo", "discesa", "spy_discesa")},
                 "rende_piu": r["rende_piu"] == "True", "discesa_non_peggiore": r["discesa_non_peggiore"] == "True"})
+    if len(gruppo) == 1 and gruppo[0] in out:              # resta una strategia sola: il gruppo è lei
+        out["insieme"] = out[gruppo[0]]
     return out
 
 

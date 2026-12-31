@@ -349,7 +349,7 @@ def test_la_copia_isolata_parte(tmp_path):
                         "import stock.demo2.macchina.avvia as V, stock.demo2_dashboard as D; print(V.__file__); print(len(D.passato()))"],
                        cwd=tmp_path, capture_output=True, text=True)
     assert r.returncode == 0, r.stderr[-800:]
-    assert r.stdout.split() == [str(tmp_path / "stock/demo2/macchina/avvia.py"), "6"]
+    assert r.stdout.split() == [str(tmp_path / "stock/demo2/macchina/avvia.py"), "5"]          # le cinque strategie; «insieme» solo se ce n'è una aperta
 
 
 def test_installatore_e_servizio():
