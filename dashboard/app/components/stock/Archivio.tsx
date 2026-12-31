@@ -2,7 +2,6 @@
 
 import { useMemo, useState } from 'react';
 import { Pannello, Riquadro, giornoBreve, soldi } from '../comuni';
-import { useAzioni } from './dati';
 import { useSecondoDemo } from './datiDemo2';
 import { TOLTE_DAL_PAPER, TUTTE_LE_AZIONI, lineaPaper } from './elenco';
 import s from './Archivio.module.css';
@@ -201,34 +200,13 @@ function SchedaPromossa({ q }: { q: Promossa }) {
 }
 
 /* ------------------------------------------------------------------ le spente dal proprietario (31 dicembre 2026) */
-const TOLTE_DAL_DEMO: Record<number, string> = { 20: '31 dicembre', 50: '31 dicembre', 56: '23 dicembre', 88: '31 dicembre', 96: '31 dicembre' };
+const TOLTE_DAL_DEMO: Record<number, string> = { 50: '31 dicembre', 56: '23 dicembre', 88: '31 dicembre', 96: '31 dicembre' };
 /** Spente per la regola «nessun anno in perdita»; le altre perché non battono la borsa. */
-const PER_GLI_ANNI: Record<string, string> = { 153: '2018 e 2022', 224: '2022' };
-/** I due conti demo si svuotano dopo l'installazione: qui le quote che restano, lette dai conti (revisione degli ordini del 31 dicembre 2026, Medio R1). */
-function DemoCheSiSvuotano() {
-  const { dati: az } = useAzioni();
-  const parti = useSecondoDemo().parti;
-  const quote = (x: number) => x.toLocaleString('it-IT', { maximumFractionDigits: 2 });
-  const uno = Object.values(az?.demo?.posizioni ?? {}).filter((p) => p.simbolo && Math.abs(p.quantita ?? 0) > 0).map((p) => `${quote(p.quantita ?? 0)} quote di ${p.simbolo}`);
-  const perSimbolo = parti.filter((p) => p.dentro).reduce<Record<string, number>>((o, p) => ({ ...o, [p.simbolo]: (o[p.simbolo] ?? 0) + p.quote }), {});
-  const due = Object.entries(perSimbolo).map(([sim, q]) => `${quote(q)} quote di ${sim}`);
-  const stato = (letto: boolean, resto: string[]) => (!letto ? 'non ancora letto' : resto.length ? `tiene ancora ${resto.join(' e ')}: non spegnere niente` : 'in contanti');
-  return (
-    <Pannello titolo="I conti demo" info="Le strategie dei due demo sono spente: dopo l'installazione sulla macchina il programma vende tutto da solo. Finché qui non c'è scritto «in contanti» per tutti e due, sulla macchina non si spegne niente.">
-      <div className="cr-riquadri">
-        <Riquadro nome="Primo demo (regola sul VIX)" valore={stato(!!az?.demo, uno)} />
-        <Riquadro nome="Secondo demo (le altre cinque)" valore={stato(parti.length > 0, due)} />
-      </div>
-    </Pannello>
-  );
-}
-
+const PER_GLI_ANNI: Record<string, string> = { 153: '2018 e 2022' };
 function TolteDalPaper() {
   const passato = new Map(dati.tolte.map((x) => [x.pagina, x]));
   const dalDemo = useSecondoDemo().parti.filter((p) => TOLTE_DAL_DEMO[p.numero]);
   return (
-    <>
-    <DemoCheSiSvuotano />
     <Pannello titolo="Spente da te" destra="31 dicembre 2026"
       info="Le hai fatte spegnere tu: o non battono la borsa, o hanno anni in perdita. Il passato va dal 2016 all'11 dicembre 2026, tutto da 10.000 $, spese comprese; accanto la borsa negli stessi giorni.">
       <div className="cr-scorre">
@@ -253,11 +231,10 @@ function TolteDalPaper() {
         </table>
       </div>
       <p className="cr-nota">
-        Spente anche sui conti demo. Per gli anni in perdita: la regola sul VIX (2018), le feste (2022), la paura breve (2018, 2022 e 2026) e la borsa agitata (2018 e 2022). I titoli di Stato perché non battono la borsa, i giornali perché bocciata dal revisore.
-        {dalDemo.map((p) => ` Tolta dal demo il ${TOLTE_DAL_DEMO[p.numero]}: ${p.numero} · ${p.nome}, ${ok(p.valore) ? dollari(p.valore) : '—'} da ${dollari(p.partenza)}.`)}
+        Sul conto demo continuano solo le feste, a leva 2. Spente anche lì: la paura breve (in perdita nel 2018, 2022 e 2026) e la borsa agitata (2018 e 2022), i titoli di Stato perché non battono la borsa, i giornali perché bocciata dal revisore. Il conto «tutte insieme» le usa ancora per i suoi calcoli.
+        {dalDemo.map((p) => ` Tolta dal demo il ${TOLTE_DAL_DEMO[p.numero]}: ${p.numero} · ${p.nome}, ${ok(p.valore) ? dollari(p.valore) : '—'} da ${dollari(p.partenza)}${p.dentro ? ' (vende al primo giro dopo l\'installazione sulla macchina)' : ''}.`)}
       </p>
     </Pannello>
-    </>
   );
 }
 

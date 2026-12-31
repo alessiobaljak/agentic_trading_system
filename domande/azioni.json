@@ -1,26 +1,7 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2026-12-31T13:01:15Z",
+ "aggiornato": "2026-12-31T13:04:16Z",
  "domande": [
-  {
-   "id": "quattro-o-regola",
-   "titolo": "Tengo le quattro con un solo anno in perdita, o applico la regola alla lettera?",
-   "del": "2026-12-31",
-   "testo": "Cinque strategie sempre in guadagno e migliori della borsa non ci sono: fra quelle accese nessuna. Quattro però battono la borsa, scendono meno e hanno un solo anno in perdita dal 2016; la borsa ne ha due.",
-   "punti": [
-    "Notte con il modello (dal 2018): 19,4% l'anno, in perdita nel 2018.",
-    "Regola sul VIX: 16,1% l'anno, in perdita nel 2018.",
-    "Feste a leva 2: 17,5% l'anno, in perdita nel 2022.",
-    "Conto tutte insieme: 20,2% l'anno, in perdita nel 2022."
-   ],
-   "consiglio": "Tieni le quattro: sono le migliori che abbiamo e usano solo soldi finti. Paura a breve, borsa agitata e SPY più titoli di Stato restano spente.",
-   "seNo": "Vale quello che hai già detto: resta solo la notte con il modello, e i due demo si svuotano quando installi.",
-   "opzioni": [
-    "Tieni le quattro con un solo anno in perdita",
-    "Regola alla lettera: resta solo la notte con il modello",
-    "Spegni tutto, anche la notte con il modello"
-   ]
-  },
   {
    "id": "regole-capitale",
    "titolo": "Approvi le sei regole sul capitale delle azioni?",
@@ -45,10 +26,10 @@
  "daFareTitolo": "Piccole cose che puoi fare solo tu",
  "daFare": [
   {
-   "titolo": "Installare sulla macchina i due demo con le strategie spente",
+   "titolo": "Installare sulla macchina il secondo demo con le strategie spente",
    "dove": "macchina, con i comandi in chat; non fra le 21:25 e le 21:55",
    "tempo": "5 minuti",
-   "sblocca": "vendere davvero le strategie spente: fino ad allora i demo continuano a comprare e vendere con le regole vecchie"
+   "sblocca": "vendere davvero paura a breve, borsa agitata e titoli di Stato; le feste continuano, il primo demo non si tocca"
   },
   {
    "titolo": "Mandare i link o le schermate dei video di Irimi Labs che mancano",
@@ -71,10 +52,17 @@
  ],
  "risposte": [
   {
+   "id": "quattro-o-regola",
+   "titolo": "Tengo le quattro con un solo anno in perdita, o applico la regola alla lettera?",
+   "del": "2026-12-31",
+   "risposta": "Ok solo queste 4 (in chat)",
+   "fatto": "Restano accese la notte con il modello, la regola sul VIX, le feste a leva 2 e il conto tutte insieme. Spente paura a breve, borsa agitata, SPY più titoli di Stato e titoli di Stato."
+  },
+  {
    "titolo": "Quali strategie accese con anni in perdita spengo?",
    "del": "2026-12-31",
    "risposta": "Sì, togli dalla stock tutte quelle con anni in perdita (in chat)",
-   "fatto": "Spente SPY più titoli di Stato e il conto tutte insieme; sui demo la regola sul VIX, le feste, la paura a breve e la borsa agitata: vendono dopo l'installazione. Lo storico resta in Archivio.",
+   "fatto": "Prima spente tutte; poi, visti i numeri giusti, ne hai tenute quattro con un solo anno in perdita (risposta sopra).",
    "id": "anni-in-perdita"
   },
   {
@@ -88,7 +76,7 @@
    "titolo": "Tolgo dal demo anche la paura a breve?",
    "del": "2026-12-31",
    "risposta": "Sì, togli dal demo anche la paura a breve",
-   "fatto": "Spenta insieme alle altre; vende al primo giro dopo l'installazione sulla macchina.",
+   "fatto": "Spenta nel codice; vende al primo giro dopo l'installazione sulla macchina.",
    "id": "paura-breve-demo"
   },
   {

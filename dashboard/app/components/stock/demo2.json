@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T07:44-05:00",
+ "aggiornato": "2026-12-31T08:04-05:00",
  "primo_giro": false,
  "messaggio": null,
  "ultimo_giro": "2026-12-22",
@@ -15,7 +15,26 @@
    "dal": "2026-12-21",
    "al": "2026-12-22"
   },
-  "passato": [],
+  "passato": [
+   {
+    "periodo": "2016-2024",
+    "annuo": 16.8,
+    "spy_annuo": 14.4,
+    "discesa": -27.5,
+    "spy_discesa": -33.7,
+    "rende_piu": true,
+    "discesa_non_peggiore": true
+   },
+   {
+    "periodo": "2025-2026",
+    "annuo": 20.4,
+    "spy_annuo": 11.1,
+    "discesa": -19.0,
+    "spy_discesa": -18.8,
+    "rende_piu": true,
+    "discesa_non_peggiore": false
+   }
+  ],
   "leva": 2.0,
   "debito_parti": 29871.14,
   "interessi_al_giorno": 5.6
@@ -58,11 +77,11 @@
      "discesa_non_peggiore": false
     }
    ],
-   "chiusa": "2026-12-31",
+   "chiusa": null,
    "prossima": {
-    "regola": "",
-    "testo": "Chiusa da te il 31/12/2026: vende tutto al prossimo giro, giovedì 31/12/2026.",
-    "data": "2026-12-31"
+    "regola": "Lo SPY dai 5 giorni di borsa prima di una festa ai 5 dopo.",
+    "testo": "Tiene lo SPY fino al 4/1/2027: vende alle 15:40 di quel giorno. Poi di nuovo dall'8/1/2027 al 25/1/2027.",
+    "data": "2027-01-04"
    },
    "uguale_a": [
     50,
