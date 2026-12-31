@@ -13408,9 +13408,14 @@
   {
    "numero": 274,
    "nome": "Comprare le società che aumentano molto la spesa di ricerca",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (14,8% l'anno come lo SPY, ma discesa −47,9% contro −33,7%)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
