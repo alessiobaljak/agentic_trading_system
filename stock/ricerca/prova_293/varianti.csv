@@ -1,0 +1,11 @@
+quando_utc,versione,tipo,stato,seme,totale,annuo,discesa,sharpe,spy_totale,spy_discesa,nota
+2026-12-31T12:11:57,V1,versione,calcolata,293,-0.105649,-0.012812,-0.241007,-0.0922,2.269584,-0.337173,seg v1 peso 1.0
+2026-12-31T12:11:57,V1_prestito0,informazione,calcolata,293,0.153569,0.016636,-0.169707,0.2258,2.269584,-0.337173,seg v1 peso 1.0
+2026-12-31T12:11:58,V1_compensato,informazione,calcolata,293,-0.096036,-0.011593,-0.238768,-0.0788,2.269584,-0.337173,seg v1 peso 1.0
+2026-12-31T12:11:58,V2,versione,calcolata,293,-0.443823,-0.065510,-0.530712,-0.4878,2.269584,-0.337173,seg v2 peso 1.0
+2026-12-31T12:11:58,V2_prestito0,informazione,calcolata,293,-0.317633,-0.043179,-0.480341,-0.2949,2.269584,-0.337173,seg v2 peso 1.0
+2026-12-31T12:11:58,V2_compensato,informazione,calcolata,293,-0.438308,-0.064445,-0.527660,-0.4786,2.269584,-0.337173,seg v2 peso 1.0
+2026-12-31T12:11:58,V3,versione,calcolata,293,-0.423849,-0.061694,-0.499293,-0.3952,2.269584,-0.337173,seg v1 peso 1.5
+2026-12-31T12:11:58,V3_prestito0,informazione,calcolata,293,-0.160358,-0.019983,-0.371063,-0.0840,2.269584,-0.337173,seg v1 peso 1.5
+2026-12-31T12:11:59,V3_compensato,informazione,calcolata,293,-0.189098,-0.023917,-0.386365,-0.1122,2.269584,-0.337173,seg v1 peso 1.5
+2026-12-31T12:11:59,V1_rimescolato_100_giri,controllo,calcolata,293,-0.128892,,,,2.269584,-0.337173,passano 0 su 100; totale mediano

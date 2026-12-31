@@ -1,0 +1,1190 @@
+nome,simbolo,dal,al,nota
+"EQUIFAX, INC.",EFX,2015-01,2024-12,
+"TRANSUNION INTERMEDIATE HOLDINGS, INC.",TRU,2015-01,2024-12,
+JPMORGAN CHASE & CO.,JPM,2015-01,2024-12,
+WELLS FARGO & COMPANY,WFC,2015-01,2024-12,
+"BANK OF AMERICA, NATIONAL ASSOCIATION",BAC,2015-01,2024-12,
+CAPITAL ONE FINANCIAL CORPORATION,COF,2015-01,2024-12,
+"CITIBANK, N.A.",C,2015-01,2024-12,
+SYNCHRONY FINANCIAL,SYF,2015-01,2024-12,
+AMERICAN EXPRESS COMPANY,AXP,2015-01,2024-12,
+"Navient Solutions, LLC.",NAVI,2015-01,2024-12,
+U.S. BANCORP,USB,2015-01,2024-12,
+"Portfolio Recovery Associates, LLC",PRAA,2015-01,2024-12,
+"Bread Financial Holdings, Inc.",ADS|BFH,2015-01,2024-12,
+DISCOVER BANK,DFS,2015-01,2024-12,
+ENCORE CAPITAL GROUP INC.,ECPG,2015-01,2024-12,
+"Atlantic Credit & Finance, Inc.",ECPG,2015-01,2024-12,controllata di Encore
+"Paypal Holdings, Inc",PYPL,2015-07,2024-12,
+TD BANK US HOLDING COMPANY,TD,2015-01,2024-12,
+PNC Bank N.A.,PNC,2015-01,2024-12,
+LEXISNEXIS,RELX,2015-01,2024-12,controllata di RELX
+"ID Analytics, Inc.",LOCK,2015-01,2017-01,"LifeLock, poi Symantec, poi RELX"
+"ID Analytics, Inc.",SYMC|GEN,2017-02,2018-01,"LifeLock, poi Symantec, poi RELX"
+"ID Analytics, Inc.",RELX,2018-02,2024-12,"LifeLock, poi Symantec, poi RELX"
+Ocwen Financial Corporation,OCN|ONIT,2015-01,2024-12,
+PHH Mortgage Services Corporation,PHH,2015-01,2018-09,
+PHH Mortgage Services Corporation,OCN|ONIT,2018-10,2024-12,
+ALLY FINANCIAL INC.,ALLY,2015-01,2024-12,
+BARCLAYS BANK DELAWARE,BCS,2015-01,2024-12,certificato estero
+TRUIST FINANCIAL CORPORATION,TFC,2019-12,2024-12,
+BB&T CORPORATION,TFC,2015-01,2024-12,la serie TFC è la storia di BB&T
+"SUNTRUST BANKS, INC.",STI,2015-01,2019-11,
+"SUNTRUST BANKS, INC.",TFC,2019-12,2024-12,
+"Nelnet, Inc.",NNI,2015-01,2024-12,
+GREAT LAKES,NNI,2018-02,2024-12,comprata da Nelnet
+"Shellpoint Partners, LLC",NRZ|RITM,2018-07,2024-12,
+"Caliber Home Loans, Inc.",NRZ|RITM,2021-09,2024-12,
+"CITIZENS FINANCIAL GROUP, INC.",CFG,2015-01,2024-12,
+Mr. Cooper Group Inc.,NSM,2015-01,2018-07,stessa società: COOP entra in borsa col nuovo nome ad agosto 2018 e porta la sua storia
+Mr. Cooper Group Inc.,COOP|WMIH,2015-01,2024-12,stessa società: COOP entra in borsa col nuovo nome ad agosto 2018 e porta la sua storia
+NATIONSTAR MORTGAGE LLC,NSM,2015-01,2018-07,stessa società: COOP entra in borsa col nuovo nome ad agosto 2018 e porta la sua storia
+NATIONSTAR MORTGAGE LLC,COOP|WMIH,2015-01,2024-12,stessa società: COOP entra in borsa col nuovo nome ad agosto 2018 e porta la sua storia
+"Seterus, Inc.",IBM,2015-01,2018-12,
+"Seterus, Inc.",COOP,2019-02,2024-12,
+"SELECT PORTFOLIO SERVICING, INC.",CS,2015-01,2023-05,"controllata di Credit Suisse, poi UBS"
+"SELECT PORTFOLIO SERVICING, INC.",UBS,2023-06,2024-12,"controllata di Credit Suisse, poi UBS"
+"Block, Inc.",SQ|XYZ,2015-01,2024-12,
+Santander Consumer USA Holdings Inc.,SC,2015-01,2022-01,
+Santander Consumer USA Holdings Inc.,SAN,2022-02,2024-12,
+"SANTANDER HOLDINGS USA, INC.",SAN,2015-01,2024-12,certificato estero
+"SANTANDER BANK, NATIONAL ASSOCIATION",SAN,2015-01,2024-12,certificato estero
+SANTANDER BANCORP,SAN,2015-01,2024-12,certificato estero
+GOLDMAN SACHS BANK USA,GS,2015-01,2024-12,
+FIFTH THIRD FINANCIAL CORPORATION,FITB,2015-01,2024-12,
+Ditech Financial LLC,WAC|DHCP,2015-01,2019-01,
+"Reverse Mortgage Solutions, Inc.",WAC|DHCP,2015-01,2019-01,
+CREDIT ACCEPTANCE CORPORATION,CACC,2015-01,2024-12,
+"Fidelity National Information Services, Inc. (FNIS)",FIS,2015-01,2024-12,
+"Coinbase, Inc.",COIN,2015-01,2024-12,
+HSBC NORTH AMERICA HOLDINGS INC.,HSBC,2015-01,2024-12,certificato estero
+"LoanCare, LLC",FNF,2015-01,2024-12,controllata di Fidelity National Financial
+"Fidelity National Financial, Inc",FNF,2015-01,2024-12,
+REGIONS FINANCIAL CORPORATION,RF,2015-01,2024-12,
+M&T BANK CORPORATION,MTB,2015-01,2024-12,
+"General Motors Financial Company, Inc.",GM,2015-01,2024-12,
+OneMain Finance Corporation,OMF,2015-11,2024-12,
+ONEMAIN FINANCE CORPORATION,OMF,2015-11,2024-12,
+"ONEMAIN FINANCIAL HOLDINGS, LLC.",C,2015-01,2015-10,
+"ONEMAIN FINANCIAL HOLDINGS, LLC.",OMF,2015-11,2024-12,
+Comerica,CMA,2015-01,2024-12,
+"Affirm Holdings, Inc",AFRM,2015-01,2024-12,
+KEYCORP,KEY,2015-01,2024-12,
+"HUNTINGTON NATIONAL BANK, THE",HBAN,2015-01,2024-12,
+"HUNTINGTON NATIONAL BANK, THE - FIRSTMERIT BANK, N.A. BRANCH",FMER,2015-01,2016-08,
+"HUNTINGTON NATIONAL BANK, THE - FIRSTMERIT BANK, N.A. BRANCH",HBAN,2016-09,2024-12,
+TOYOTA MOTOR CREDIT CORPORATION,TM,2015-01,2024-12,certificato estero
+CORELOGIC INC,CLGX,2015-01,2021-05,
+"Maximus Federal Services, Inc.",MMS,2015-01,2024-12,
+BBVA FINANCIAL CORPORATION,BBVA,2015-01,2021-05,
+BBVA FINANCIAL CORPORATION,PNC,2021-06,2024-12,
+"Rocket Mortgage, LLC",RKT,2015-01,2024-12,
+BMO BANK NATIONAL ASSOCIATION,BMO,2015-01,2024-12,
+BANK OF THE WEST,BMO,2023-02,2024-12,"prima di BNP Paribas, non quotata"
+Netspend Corporation,TSS,2015-01,2019-08,
+Netspend Corporation,GPN,2019-09,2023-04,
+HEARTLAND PAYMENT SYSTEMS INC,HPY,2015-01,2016-04,
+HEARTLAND PAYMENT SYSTEMS INC,GPN,2016-05,2024-12,
+"PENNYMAC LOAN SERVICES, LLC.",PFSI,2015-01,2024-12,
+HCFS Healthcare Financial Services of TeamHealth,TMH,2015-01,2017-01,
+SLM CORPORATION,SLM,2015-01,2024-12,
+Earnest Inc.,NAVI,2017-11,2024-12,
+"Credit Karma, LLC",INTU,2020-12,2024-12,
+"WESTERN UNION COMPANY, THE",WU,2015-01,2024-12,
+Synovus Bank,SNV,2015-01,2024-12,
+CURO Intermediate Holdings,CURO,2015-01,2024-12,
+AMERICAN HONDA FINANCE CORP,HMC,2015-01,2024-12,certificato estero
+"ENOVA INTERNATIONAL, INC.",ENVA,2015-01,2024-12,
+Atlanticus Services Corporation,ATLC,2015-01,2024-12,
+"Flagstar Bank, N.A.",FBC,2015-01,2022-11,
+"Flagstar Bank, N.A.",NYCB|FLG,2022-12,2024-12,
+"Flagstar Bank, National Association",FBC,2015-01,2022-11,
+"Flagstar Bank, National Association",NYCB|FLG,2022-12,2024-12,
+NEW YORK COMMUNITY BANCORP INC,NYCB|FLG,2015-01,2024-12,
+MONEYGRAM PAYMENT SYSTEMS WORLDWIDE INC,MGI,2015-01,2023-05,
+"Conn's, Inc.",CONN,2015-01,2024-12,
+"LD Holdings Group, LLC",LDI,2015-01,2024-12,
+FORD MOTOR CREDIT CO.,F,2015-01,2024-12,
+MoneyLion Inc.,ML,2015-01,2024-12,
+World Acceptance Corporation,WRLD,2015-01,2024-12,
+"ACIMA CREDIT, LLC",RCII|UPBD,2021-02,2024-12,
+RoundPoint Mortgage Servicing LLC,TWO,2023-10,2024-12,
+"Consumer Portfolio Services, Inc.",CPSS,2015-01,2024-12,
+"CarMax, Inc.",KMX,2015-01,2024-12,
+FISERV FINXACT CORE,FISV,2015-01,2024-12,
+First Data Corporation,FDC,2015-01,2019-07,
+First Data Corporation,FISV,2019-08,2024-12,
+Conduent Incorporated,CNDT,2015-01,2024-12,
+ACS Education Services,XRX,2015-01,2016-12,
+ACS Education Services,CNDT,2017-01,2024-12,
+ROBINHOOD MARKETS INC.,HOOD,2015-01,2024-12,
+TCF NATIONAL BANK,TCB|TCFX,2015-01,2019-07,
+TCF NATIONAL BANK,TCF,2019-08,2021-05,
+TCF NATIONAL BANK,HBAN,2021-06,2024-12,
+TCF FINANCIAL CORPORATION,TCB|TCFX,2015-01,2019-07,
+TCF FINANCIAL CORPORATION,TCF,2019-08,2024-12,
+"SOFI TECHNOLOGIES, INC.",SOFI,2015-01,2024-12,
+"Social Finance, Inc.",SOFI,2015-01,2024-12,
+"AmeriHome Mortgage Company, LLC",WAL,2021-04,2024-12,
+WESTERN ALLIANCE BANCORPORATION,WAL,2015-01,2024-12,
+"FactorTrust, Inc.",TRU,2017-12,2024-12,
+Lending Club Corp,LC|HAPN,2015-01,2024-12,
+"Upstart Holdings, Inc.",UPST,2015-01,2024-12,
+BANCO POPULAR DE PUERTO RICO,BPOP,2015-01,2024-12,
+POPULAR BANK,BPOP,2015-01,2024-12,
+"STERLING JEWELERS, INC.",SIG,2015-01,2024-12,
+"United Shore Financial Services, LLC",UWMC,2015-01,2024-12,
+"WEBSTER BANK, NATIONAL ASSOCIATION",WBS,2015-01,2024-12,
+OPORTUN FINANCIAL CORPORATION,OPRT,2015-01,2024-12,
+TENET HEALTHCARE CORPORATION,THC,2015-01,2024-12,
+"Community Health Investment Company, LLC.",CYH,2015-01,2024-12,
+"FIRST CITIZENS BANCSHARES, INC.",FCNCA,2015-01,2024-12,
+"CIT BANK, NATIONAL ASSOCIATION",CIT,2015-01,2021-12,
+"CIT BANK, NATIONAL ASSOCIATION",FCNCA,2022-01,2024-12,
+FIRST ADVANTAGE CORPORATION,FA,2015-01,2024-12,
+First Advantage LNS Inc.,FA,2015-01,2024-12,
+FIRST HORIZON BANK,FHN,2015-01,2024-12,
+FIRST HORIZON BANK - WEST CONGRESS STREET BRANCH,FHN,2015-01,2024-12,
+Blackhawk Network Holdings Inc.,HAWK,2015-01,2018-05,
+Regional Management Corporation,RM,2015-01,2024-12,
+"EVERBANK, NATIONAL ASSOCIATION",EVER,2015-01,2017-05,
+Google Compare Credit Cards Inc.,GOOGL,2015-01,2024-12,
+"CHARLES SCHWAB CORPORATION, THE",SCHW,2015-01,2024-12,
+"Opportunity Financial, LLC",OPFI,2015-01,2024-12,
+Home Point Financial Corporation,HMPT,2015-01,2024-12,
+"AXOS FINANCIAL, INC.",BOFI|AX,2015-01,2024-12,
+FIRST NATIONAL BANK OF PENNSYLVANIA,FNB,2015-01,2024-12,
+ZIONS BANCORPORATION,ZION,2015-01,2024-12,
+"Carvana Group, LLC",CVNA,2015-01,2024-12,
+"Risecredit, LLC",ELVT,2015-01,2023-02,
+COMMERCE BANK,CBSH,2015-01,2024-12,
+"BANK OF NEW YORK MELLON CORPORATION, THE",BK|BNY,2015-01,2024-12,
+21ST MORTGAGE CORP.,BRK.B,2015-01,2024-12,controllata di Berkshire
+"VANDERBILT MORTGAGE & FINANCE, INC",BRK.B,2015-01,2024-12,controllata di Berkshire
+Scott Fetzer Financial Group Inc.,BRK.B,2015-01,2024-12,controllata di Berkshire
+"GreenSky, LLC",GSKY,2015-01,2022-02,
+"GreenSky, LLC",GS,2022-03,2024-12,
+"GREENSKY OPERATIONS, LLC",GS,2023-01,2024-03,
+FIRSTBANK PUERTO RICO,FBP,2015-01,2024-12,
+"Remitly, Inc.",RELY,2015-01,2024-12,
+"PEOPLE'S UNITED BANK, NATIONAL ASSOCIATION",PBCT,2015-01,2022-03,
+"PEOPLE'S UNITED BANK, NATIONAL ASSOCIATION",MTB,2022-04,2024-12,
+U.S. BANK NATIONAL ASSOCIATION - SAN FRANCISCO MAIN BRANCH,USB,2015-01,2024-12,
+ASSOCIATED BANC-CORP,ASB,2015-01,2024-12,
+BOK FINANCIAL CORP,BOKF,2015-01,2024-12,
+ADP Inc.,ADP,2015-01,2024-12,
+"Automatic Data Processing, Inc.",ADP,2015-01,2024-12,
+Harley Davidson Financial Services Inc,HOG,2015-01,2024-12,
+"OPTUM BANK, INC.",UNH,2015-01,2024-12,
+Performant Financial Corporation,PFMT,2015-01,2024-12,
+Guild Holdings Company,GHLD,2015-01,2024-12,
+VALLEY NATIONAL BANCORP,VLY,2015-01,2024-12,
+UMB FINANCIAL CORPORATION,UMBF,2015-01,2024-12,
+AMERIS BANCORP,ABCB,2015-01,2024-12,
+Sterling Infosystems Inc.,STER,2015-01,2024-12,
+Stellantis Financial Services US Corp.,STLA,2015-01,2024-12,
+MUFG AMERICAS HOLDINGS CORPORATION,MUFG,2015-01,2022-11,
+MUFG AMERICAS HOLDINGS CORPORATION,USB,2022-12,2024-12,
+WSFS FINANCIAL CORPORATION,WSFS,2015-01,2024-12,
+OLD NATIONAL BANCORP,ONB,2015-01,2024-12,
+"Tesla, Inc.",TSLA,2015-01,2024-12,
+HANCOCK WHITNEY BANK,HBHC|HWC,2015-01,2024-12,
+UMPQUA HOLDINGS CORPORATION,UMPQ,2015-01,2023-02,
+UMPQUA HOLDINGS CORPORATION,COLB,2023-03,2024-12,
+"COLUMBIA BANKING SYSTEM, INC.",COLB,2015-01,2024-12,
+Sezzle Inc.,SEZL,2015-01,2024-12,
+MORGAN STANLEY & CO. LLC,MS,2015-01,2024-12,
+EAST WEST BANK,EWBC,2015-01,2024-12,
+FULTON FINANCIAL CORPORATION,FULT,2015-01,2024-12,
+"CULLEN/FROST BANKERS, INC.",CFR,2015-01,2024-12,
+Verisk Analytics Inc,VRSK,2015-01,2024-12,
+TRUSTMARK CORPORATION,TRMK,2015-01,2024-12,
+"Altisource Portfolio Solutions, S.à r.l.",ASPS,2015-01,2024-12,
+XOOM CORPORATION,XOOM,2015-01,2015-10,
+XOOM CORPORATION,PYPL,2015-11,2024-12,
+"Americas Car-Mart, Inc.",CRMT,2015-01,2024-12,
+SIMMONS FIRST NATIONAL CORPORATION,SFNC,2015-01,2024-12,
+SOUTHSTATE BANK CORPORATION,SSB,2015-01,2024-12,
+"BANKMOBILE TECHNOLOGIES, INC",BMTX,2015-01,2024-12,
+TFS FINANCIAL CORPORATION,TFSL,2015-01,2024-12,
+Finance of America Holdings LLC,FOA,2015-01,2024-12,
+"Dave Operating, LLC",DAVE,2015-01,2024-12,
+Nicholas Financial Inc.,NICK,2015-01,2024-12,
+BANK OF HAWAII CORPORATION,BOH,2015-01,2024-12,
+"PROSPERITY BANCSHARES, INC.",PB,2015-01,2024-12,
+STERLING BANCORP,SBT,2015-01,2024-12,
+WAFD BANK,WAFD,2015-01,2024-12,
+"FIRST HAWAIIAN, INC.",FHB,2015-01,2024-12,
+BANK OZK,OZRK|OZK,2015-01,2024-12,
+CITY NATIONAL BANK,CYN,2015-01,2015-10,
+CITY NATIONAL BANK,RY,2015-11,2024-12,
+FIRST AMERICAN FINANCIAL CORPORATION,FAF,2015-01,2024-12,
+"Lennar Financial Services, LLC",LEN,2015-01,2024-12,
+"FIRST NIAGARA FINANCIAL GROUP, INC.",FNFG,2015-01,2016-07,
+"FIRST NIAGARA FINANCIAL GROUP, INC.",KEY,2016-08,2024-12,
+NORTHWEST BANCSHARES INC,NWBI,2015-01,2024-12,
+"FIRST INTERSTATE BANCSYSTEM, INC.",FIBK,2015-01,2024-12,
+"FIRST MIDWEST BANCORP, INC.",FMBI,2015-01,2022-01,
+"FIRST MIDWEST BANCORP, INC.",ONB,2022-02,2024-12,
+BANCORPSOUTH BANK,CADE,2015-01,2024-12,la serie CADE è la storia di BancorpSouth
+CADENCE BANK,CADE,2015-01,2024-12,
+E*TRADE BANK,ETFC,2015-01,2020-09,
+E*TRADE BANK,MS,2020-10,2024-12,
+"CUSTOMERS BANCORP, INC",CUBI,2015-01,2024-12,
+"MB FINANCIAL, INC.",MBFI,2015-01,2019-03,
+"MB FINANCIAL, INC.",FITB,2019-04,2024-12,
+"UNITED BANKSHARES, INC.",UBSI,2015-01,2024-12,
+INVESTORS BANK,ISBC,2015-01,2022-03,
+INVESTORS BANK,CFG,2022-04,2024-12,
+"PRIMELENDING, A PLAINSCAPITAL COMPANY",HTH,2015-01,2024-12,
+"HILLTOP HOLDINGS, INC",HTH,2015-01,2024-12,
+Informative Research,STC,2021-07,2024-12,comprata da Stewart
+"IMPAC MORTGAGE HOLDINGS, INC.",IMH,2015-01,2024-12,
+ASTORIA BANK,AF,2015-01,2017-09,
+ASTORIA BANK,STL,2017-10,2024-12,
+The J. G. Wentworth Company,JGW,2015-01,2017-12,
+"BANKUNITED, NATIONAL ASSOCIATION",BKU,2015-01,2024-12,
+"Atlantic Union Bankshares, Inc.",UBSH|AUB,2015-01,2024-12,
+Sunlight Financial LLC,SUNL,2015-01,2024-12,
+"COMMUNITY FINANCIAL SYSTEM, INC.",CBU,2015-01,2024-12,
+RENASANT CORPORATION,RNST,2015-01,2024-12,
+LINCOLN EDUCATIONAL SERVICES CORPORATION,LINC,2015-01,2024-12,
+FIRST REPUBLIC BANK,FRC|FRCB,2015-01,2024-12,
+ASTA FUNDING INC.,ASFI,2015-01,2020-06,
+NVR INC.,NVR,2015-01,2024-12,
+STONEGATE MORTGAGE CORPORATION,SGM,2015-01,2017-05,
+BANNER CORPORATION,BANR,2015-01,2024-12,
+"WESBANCO BANK, INC.",WSBC,2015-01,2024-12,
+"EZCORP, INC.",EZPW,2015-01,2024-12,
+"AppFolio, Inc.",APPF,2015-01,2024-12,
+UNITED COMMUNITY BANK,UCB|UCBI,2015-01,2024-12,
+NBT BANCORP INC.,NBTB,2015-01,2024-12,
+CIBC BANCORP USA INC.,CM,2015-01,2024-12,
+FIRST MERCHANTS CORPORATION,FRME,2015-01,2024-12,
+"TEXAS CAPITAL BANCSHARES, INC.",TCBI,2015-01,2024-12,
+"FlexShopper, Inc",FPAY,2015-01,2024-12,
+"CASH AMERICA INTERNATIONAL, INC.",CSH,2015-01,2016-08,
+"CASH AMERICA INTERNATIONAL, INC.",FCFS,2016-09,2024-12,
+FIRST COMMONWEALTH FINANCIAL CORPORATION,FCF,2015-01,2024-12,
+Sunnova Energy Corporation,NOVA,2015-01,2024-12,
+Meta Payments Inc.,META,2015-01,2024-12,
+"Ria Envia, LLC",EEFT,2015-01,2024-12,controllata di Euronet
+"Skrill USA, Inc.",PSFE,2015-01,2024-12,
+"HireRight Solutions, Inc.",HRT,2015-01,2024-12,
+1st Franklin Financial Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+2288984 Ontario Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+360 MORTGAGE GROUP LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"A.R.M. Solutions, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+ABR Recovery Services LLC.,,,,non quotato negli Stati Uniti o non riconosciuto
+ADIR INTERNATIONAL LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+AES/PHEAA,,,,non quotato negli Stati Uniti o non riconosciuto
+AFNI INC.,,,,non quotato negli Stati Uniti o non riconosciuto
+ALCHRO INC.,,,,non quotato negli Stati Uniti o non riconosciuto
+ALLIANT CREDIT UNION,,,,non quotato negli Stati Uniti o non riconosciuto
+"AMA Advisors, LLC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"AMCOL Systems, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+AMERICA FIRST FEDERAL CREDIT UNION,,,,non quotato negli Stati Uniti o non riconosciuto
+"AMERICAN ADJUSTMENT BUREAU,INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+AMERICAN ADVISORS GROUP,,,,non quotato negli Stati Uniti o non riconosciuto
+AMERICAN INTERNET MORTGAGE,,,,non quotato negli Stati Uniti o non riconosciuto
+AMERICAN PACIFIC MORTGAGE,,,,non quotato negli Stati Uniti o non riconosciuto
+AMERISAVE MORTGAGE CORPORATION,,,,non quotato negli Stati Uniti o non riconosciuto
+"AR Resources, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"ARC Management Group, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"ARS National Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"ARVEST BANK GROUP, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"ASH Law Group, P.C.",,,,non quotato negli Stati Uniti o non riconosciuto
+"ATG Credit, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"AUSSRQ Holdings, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+AUTOMOTIVE CREDIT CORPORATION,,,,non quotato negli Stati Uniti o non riconosciuto
+AVANTE,,,,non quotato negli Stati Uniti o non riconosciuto
+"Aargon Agency, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Ability Recovery Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Absolute Recovery Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Absolute Resolutions Corp.,,,,non quotato negli Stati Uniti o non riconosciuto
+Academy Mortgage Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Accelerated Financial Solutions, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Accelerated Servicing Group LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Acceptance Solutions Group, INC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Account Control Technology, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Account Resolution Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Accscient, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Accurate Background,,,,non quotato negli Stati Uniti o non riconosciuto
+"Acra Intermediate Holdings, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Activehours,,,,non quotato negli Stati Uniti o non riconosciuto
+Ad Astra Recovery Services Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+"Adler Wallach & Associates, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Admin Recovery, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Advance America, Cash Advance Centers, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Advanced Collection Bureau, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Advanced Resolution Services Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Advantage Credit, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Albert Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Aldous & Associates, PLLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Aldridge PIte Haan, LLP",,,,non quotato negli Stati Uniti o non riconosciuto
+"Aldridge Pite, LLP",,,,non quotato negli Stati Uniti o non riconosciuto
+"All State Credit Bureau, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Alliance Collection Agencies, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Alliance One, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Alliant Capital Management LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Allied Collection Services, Inc. (Nevada)",,,,non quotato negli Stati Uniti o non riconosciuto
+"Allied International Credit Corp., (US)",,,,non quotato negli Stati Uniti o non riconosciuto
+Alorica Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+Alpha Recovery Corp,,,,non quotato negli Stati Uniti o non riconosciuto
+"AmerAssist A/R Solutions, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+AmeriCash Holding LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+AmeriCollect,,,,non quotato negli Stati Uniti o non riconosciuto
+"American Accounts & Advisers, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"American Collections Enterprise, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+American Coradius International LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"American Credit Acceptance, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+American Financial Network Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"American Financial Resources, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"American First Finance, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"American Profit Recovery, Inc., Marlborough, MA Branch",,,,non quotato negli Stati Uniti o non riconosciuto
+"Americor Funding, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Ameritech Financial,,,,non quotato negli Stati Uniti o non riconosciuto
+"Amsher Collection Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Apelles, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Applied Data Finance, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Aqua Finance, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Arbor Residential Mortgage LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Arcadia Holdings, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Arcon Credit Solutions LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Arete Financial Group,,,,non quotato negli Stati Uniti o non riconosciuto
+"Arivo Acceptance, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Army and Air Force Exchange Service,,,,non quotato negli Stati Uniti o non riconosciuto
+Ascendium Education Group,,,,non quotato negli Stati Uniti o non riconosciuto
+"Aspen National Financial, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Aspen Yo LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Asset Management Outsourcing, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Asset Recovery Solutions, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Associated Credit Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Atlantic Recovery Solutions LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Auto Trakk, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Automated Collection Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Ava Finance, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+"Avadyne Health Holdings, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+Avant Credit Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Avant Holding Company, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Avid Acceptance, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+BAM Management US Holdings Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+BANKERS HEALTHCARE GROUP LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"BC SERVICES, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"BMW Financial Services NA, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+BOEING EMPLOYEES' CREDIT UNION,,,,non quotato negli Stati Uniti o non riconosciuto
+"BROKER SOLUTIONS, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"BSI Financial Holdings, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+BTH Management,,,,non quotato negli Stati Uniti o non riconosciuto
+"BWW Law Group, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+BYL Collection Services,,,,non quotato negli Stati Uniti o non riconosciuto
+"Ballybunion Enterprises, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+"Bass & Associates, P.C., Attorneys at Law",,,,non quotato negli Stati Uniti o non riconosciuto
+"Bay Area Receivables, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+Benworth Capital Partners LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Bepensa Capital, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Berlin-Wheeler, Inc. (Kansas)",,,,non quotato negli Stati Uniti o non riconosciuto
+"Better Mortgage, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Big Picture Loans, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Blakely-Witt and Associates, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Blatt, Hasenmiller, Leibsker & Moore, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Bliksum, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Blitt and Gaines, P.C.",,,,non quotato negli Stati Uniti o non riconosciuto
+BlockFi Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+"Blockchain.com, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Bonneville Billing and Collections,,,,non quotato negli Stati Uniti o non riconosciuto
+"Bounce AI, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Braviant Holdings, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Brelvis Consulting, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Bridge IT, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Bridgecrest Acceptance Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+Bright Capital Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+"Brightfunders, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Brock & Scott, PLLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Brown and Joseph, Ltd",,,,non quotato negli Stati Uniti o non riconosciuto
+"Bull City Financial Solutions, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+"Byrider Franchising, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+C/C Financial,,,,non quotato negli Stati Uniti o non riconosciuto
+CAC Financial Corp,,,,non quotato negli Stati Uniti o non riconosciuto
+"CAINE & WEINER COMPANY, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"CARCO Group, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+CARD Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"CARDINAL FINANCIAL COMPANY, LIMITED PARTNERSHIP",,,,non quotato negli Stati Uniti o non riconosciuto
+"CARRINGTON MORTGAGE SERVICES, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"CASHCALL, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"CAVALRY INVESTMENTS, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"CBC Companies, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+CCF Intermediate Holdings LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+CCM Finance LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"CCS Financial Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"CENTRAL BANCOMPANY, INC",,,,non quotato negli Stati Uniti o non riconosciuto
+CHECK INTO CASH INC.,,,,non quotato negli Stati Uniti o non riconosciuto
+CHERRY TECHNOLOGIES INC.,,,,non quotato negli Stati Uniti o non riconosciuto
+CIG FINANCIAL LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+CL Holdings LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"CLGF Holdco 1, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"CMG Financial Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"CMRE Financial Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+CNG FINANCIAL CORPORATION,,,,non quotato negli Stati Uniti o non riconosciuto
+CNG HOLDINGS INC,,,,non quotato negli Stati Uniti o non riconosciuto
+"COAST PROFESSIONAL, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"COLLECTION SERVICES OF ATHENS, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"COLLECTIONS USA, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+COLORADO HOUSING AND FINANCE AUTHORITY,,,,non quotato negli Stati Uniti o non riconosciuto
+"COMMUNITY CHOICE FINANCIAL, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+CONGRESS COLLECTION CORP,,,,non quotato negli Stati Uniti o non riconosciuto
+CONTRACT CALLERS INC,,,,non quotato negli Stati Uniti o non riconosciuto
+"CREDIT BUREAU OF NAPA COUNTY, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"California Business Bureau, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Capio Partners, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Capital Accounts, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Capital Link Management, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Capital Management Services, LP",,,,non quotato negli Stati Uniti o non riconosciuto
+"Capital Markets Cooporative, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+CapitalJ Inc. dba Juno,,,,non quotato negli Stati Uniti o non riconosciuto
+"Capstone Credit & Collection, LLC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Carter-Young, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Cascade CISS Holdings, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Cascade Capital, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"CashRepublic Holdings, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Cawley & Bergmann, LLP",,,,non quotato negli Stati Uniti o non riconosciuto
+Ceannate,,,,non quotato negli Stati Uniti o non riconosciuto
+"Cedars Business Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Celsius US Holding LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Central Portfolio Control Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Central States Recovery, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Certegy Holdings, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Chaplain Financial Services LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Check Security Associates, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Checkr, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+Chime Financial Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+Chime Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Choice Recovery, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Chrysalis Holdings LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Citi Management Group, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Clarity Services,,,,non quotato negli Stati Uniti o non riconosciuto
+Clark County Collection Service,,,,non quotato negli Stati Uniti o non riconosciuto
+"Clear Debt Solutions, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Click n' Close, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Client Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Climb Credit Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Coastal Credit, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Collection Bureau of America Ltd.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Collection Bureau of Fort Walton Beach, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+"Collection Bureau of the Hudson Valley, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Collection Consultants of California,,,,non quotato negli Stati Uniti o non riconosciuto
+"Collection Information Bureau, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Collection Management Holdings, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Collections Acquisition Company, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"College Ave Student Loan Servicing, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Collins Asset Group, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Colony Brands, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Commercial Acceptance Company,,,,non quotato negli Stati Uniti o non riconosciuto
+"Commonwealth Financial Systems, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Community Loan Servicing, LLC (formerly known as Bayview Loan Servicing, LLC)",,,,non quotato negli Stati Uniti o non riconosciuto
+"Complete Credit Solutions, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Concord Resolution Inc (Closed),,,,non quotato negli Stati Uniti o non riconosciuto
+Concord Servicing Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Consolidated Information Services Solutions, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Consumer Adjustment Company Incorporated,,,,non quotato negli Stati Uniti o non riconosciuto
+Consumer Collection Management. Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+"Consumer Financial Services Solutions, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Contemporary Information Corp,,,,non quotato negli Stati Uniti o non riconosciuto
+Continental Credit Control,,,,non quotato negli Stati Uniti o non riconosciuto
+"Continental Finance Company, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Continental Services Group, Inc. d/b/a ConServe",,,,non quotato negli Stati Uniti o non riconosciuto
+"Convergent Resources, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Cooling & Winter LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Cooper Hoffman Klein Associates,,,,non quotato negli Stati Uniti o non riconosciuto
+Cornerstone Home Lending Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+Cottonwood Financial Ltd.,,,,non quotato negli Stati Uniti o non riconosciuto
+Credit Adjustments Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+"Credit Bureau Collection Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Credit Bureau Systems, Inc., Paducah, KY Branch",,,,non quotato negli Stati Uniti o non riconosciuto
+Credit Bureau of Carbon County,,,,non quotato negli Stati Uniti o non riconosciuto
+Credit Card Acquisitions Group,,,,non quotato negli Stati Uniti o non riconosciuto
+Credit Card Receivables Fund Incorporated,,,,non quotato negli Stati Uniti o non riconosciuto
+"Credit Central Holdings, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Credit Control, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Credit Corp Solutions Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+Credit Fresh Holdings Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+"Credit Management Control, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Credit Plus Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+"Credit Protection Association, L.P.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Credit Service Company, INC",,,,non quotato negli Stati Uniti o non riconosciuto
+Credit Service International Corp,,,,non quotato negli Stati Uniti o non riconosciuto
+"Credit Systems International, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Credit Technologies, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"CreditNinja Lending, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Creditors Bureau Associates,,,,non quotato negli Stati Uniti o non riconosciuto
+"CrossCheck, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+CrossCountry Mortgage LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Crossroads Systems Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+Crow Creek Sioux Tribe,,,,non quotato negli Stati Uniti o non riconosciuto
+"Crown Asset Management, LLC, Duluth, GA Branch",,,,non quotato negli Stati Uniti o non riconosciuto
+"D&A Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+D. SCOTT CARRUTHERS,,,,non quotato negli Stati Uniti o non riconosciuto
+"DApps Platform, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+DFC Global Corp.,,,,non quotato negli Stati Uniti o non riconosciuto
+DOLLAR MUTUAL BANCORP,,,,non quotato negli Stati Uniti o non riconosciuto
+"DSR HOLDINGS GROUP, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"DailyPay, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+Data Mortgage Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Data and Contact Management Solutions, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+DataMax Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Debt Recovery Solutions, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Deinde Online Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Delbert Services,,,,non quotato negli Stati Uniti o non riconosciuto
+"Delta Management Associates, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Denefits LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Designed Receivable Solutions, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Diaz & Associates, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+DigniFi,,,,non quotato negli Stati Uniti o non riconosciuto
+"Direct Recovery Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Diverse Funding Associates LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Diversified Adjustment Service, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Diversified Consultants, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Dividend Finance Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Dovenmuehle Mortgage, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Dream Center Education Holdings,,,,non quotato negli Stati Uniti o non riconosciuto
+DriveTime,,,,non quotato negli Stati Uniti o non riconosciuto
+Driveway Finance Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Duncan Solutions, lnc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Duvera Billing Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Dyck-O'Neal, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Dynamic Recovery Solutions, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"ECMC GROUP, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"EGL US, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"EMCC Holdings, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"EOS Holdings, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+ERC,,,,non quotato negli Stati Uniti o non riconosciuto
+"ESCALLATE, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"EVERGREEN PROFESSIONAL RECOVERIES, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"EXPERT GLOBAL SOLUTIONS, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Eagle Accounts Group, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Early Warning Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Eastern Account Systems of Connecticut, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Eastern Revenue, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+EdFinancial Services,,,,non quotato negli Stati Uniti o non riconosciuto
+Element Global Services,,,,non quotato negli Stati Uniti o non riconosciuto
+"Elevate Recoveries, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Empowerment Ventures, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Enhanced Acquisitions, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Entrata Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+Equitable Acceptance Corp,,,,non quotato negli Stati Uniti o non riconosciuto
+"Exeter Finance, LLC.",,,,non quotato negli Stati Uniti o non riconosciuto
+Experian Information Solutions Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+Express Aviation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Express Collections, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Express Recovery Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"F.H. Cann & Associates, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+FACTUAL DATA CORP.,,,,non quotato negli Stati Uniti o non riconosciuto
+"FAIR COLLECTIONS & OUTSOURCING, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+FC HoldCo LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+FCI Lender Services Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"FIDELITY CAPITAL HOLDINGS, INC",,,,non quotato negli Stati Uniti o non riconosciuto
+FIRST NATIONAL BANK OF OMAHA,,,,non quotato negli Stati Uniti o non riconosciuto
+FIRST PORTFOLIO SERVICING INC,,,,non quotato negli Stati Uniti o non riconosciuto
+FIRST TECHNOLOGY FEDERAL CREDIT UNION,,,,non quotato negli Stati Uniti o non riconosciuto
+FIRSTBANK,,,,non quotato negli Stati Uniti o non riconosciuto
+"FMA Alliance, Ltd.",,,,non quotato negli Stati Uniti o non riconosciuto
+FMS Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+FRANKLIN AMERICAN MORTGAGE CO.,,,,non quotato negli Stati Uniti o non riconosciuto
+FREEDOM FINANCIAL NETWORK,,,,non quotato negli Stati Uniti o non riconosciuto
+FRESNO CREDIT BUREAU,,,,non quotato negli Stati Uniti o non riconosciuto
+"Fairway Capital Recovery, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Fairway Independent Mortgage Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Fay Servicing, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Federal Adjustment Bureau, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Fig Tech Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Figure Technologies, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+FinCo Services Inc DBA Current,,,,non quotato negli Stati Uniti o non riconosciuto
+Finance of America Mortgage LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Financial Asset Management Systems Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+Financial Assistance Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+Financial Business and Consumer Solutions.,,,,non quotato negli Stati Uniti o non riconosciuto
+Financial Corporation of America,,,,non quotato negli Stati Uniti o non riconosciuto
+Financial Credit Network Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+"Financial Credit Service, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Financial Data Systems,,,,non quotato negli Stati Uniti o non riconosciuto
+"Financial Management Solutions, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Financial Recovery Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+First Associates Loan Servicing LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+First Credit Services Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"First Federal Credit Control, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"First Financial Resources, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"First Help Financial, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"First Investors Servicing Corporation, Atlanta, GA Branch",,,,non quotato negli Stati Uniti o non riconosciuto
+"First National Collection Bureau, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"First Recovery Solutions, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+First Technology Federal Credit Union,,,,non quotato negli Stati Uniti o non riconosciuto
+FirstPoint Collection Resources,,,,non quotato negli Stati Uniti o non riconosciuto
+"Firstsource Business Process Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Flexible Finance, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Focus Holding Company,,,,non quotato negli Stati Uniti o non riconosciuto
+Forest Recovery Services LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Foris DAX, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Forster & Garbus LLP,,,,non quotato negli Stati Uniti o non riconosciuto
+Four Directions Lending LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+FourLeaf Federal Credit Union,,,,non quotato negli Stati Uniti o non riconosciuto
+Foursight Holding LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Franklin Collection Service, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Franklin Credit Management Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Frederick J. Hanna & Associates, P.C. (closed)",,,,non quotato negli Stati Uniti o non riconosciuto
+Freedom Mortgage Company,,,,non quotato negli Stati Uniti o non riconosciuto
+"Frontline Asset Strategies, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Frost-Arnett Company,,,,non quotato negli Stati Uniti o non riconosciuto
+GATEWAY FIRST BANK,,,,non quotato negli Stati Uniti o non riconosciuto
+"GFS II, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"GLA Collection Company, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"GLOBAL CLIENT SOLUTIONS, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+GLOBAL CREDIT UNION,,,,non quotato negli Stati Uniti o non riconosciuto
+GLOBAL SOLUTION BIZ LLC.,,,,non quotato negli Stati Uniti o non riconosciuto
+"GMA Investments, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"GOLD KEY CREDIT, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"GOLDEN 1 CREDIT UNION, THE",,,,non quotato negli Stati Uniti o non riconosciuto
+GRANITE STATE MANAGEMENT & RESOURCES,,,,non quotato negli Stati Uniti o non riconosciuto
+GREENSTATE CREDIT UNION,,,,non quotato negli Stati Uniti o non riconosciuto
+GUARANTEED RATE INC.,,,,non quotato negli Stati Uniti o non riconosciuto
+"GULF COAST COLLECTION BUREAU, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"GVA Holdings, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Galaxy Capital Acquisitions, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Garcadia Financial LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Gatestone & Co. International Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+Genesis Lending,,,,non quotato negli Stati Uniti o non riconosciuto
+Georgia Student Finance Authority,,,,non quotato negli Stati Uniti o non riconosciuto
+"Glass Mountain Capital, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Glasser and Glasser, PLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Global Credit & Collection Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+Global Credit Union,,,,non quotato negli Stati Uniti o non riconosciuto
+Global Lending Services LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Goal Structured Solutions, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Grain Technology, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Granite Edvance Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+Grant & Weber,,,,non quotato negli Stati Uniti o non riconosciuto
+Grant Mercantile Agency,,,,non quotato negli Stati Uniti o non riconosciuto
+Great American Finance Co,,,,non quotato negli Stati Uniti o non riconosciuto
+Green Square Company LLC.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Green Trust Cash, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Grow Credit Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+"Gurstel Law Firm, P.C.",,,,non quotato negli Stati Uniti o non riconosciuto
+"HEAD MERCANTILE CO., INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+HIGHER EDUCATION STUDENT ASSISTANCE AUTHORITY (HESAA),,,,non quotato negli Stati Uniti o non riconosciuto
+"HOVG, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"HW Holding, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+HYUNDAI CAPITAL AMERICA,,,,non quotato negli Stati Uniti o non riconosciuto
+"Halsted Financial Services, LLC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Happy Money, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Harpeth Financial Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Harris & Harris, Ltd.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Harvard Collections, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Hatfield, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Healthcare Collections-I, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Healthcare Finance Direct LLC.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Healthcare Receivables Group, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Heartland Resolution Group, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Helvey & Associates, Inc., Warsaw, IN Branch",,,,non quotato negli Stati Uniti o non riconosciuto
+"Herbert P. Sears Co., Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+High Point Asset Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+Hillcrest Davidson & Associates,,,,non quotato negli Stati Uniti o non riconosciuto
+Holloway Credit Solutions,,,,non quotato negli Stati Uniti o non riconosciuto
+"Home Loan Center, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Hunt & Henriques,,,,non quotato negli Stati Uniti o non riconosciuto
+"I.C. System, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"I.Q. DATA INTERNATIONAL, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"IMC Capital, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+INTERCONTINENTAL CAPITAL GROUP,,,,non quotato negli Stati Uniti o non riconosciuto
+IQOR US INC,,,,non quotato negli Stati Uniti o non riconosciuto
+Idaho Housing And Finance Association,,,,non quotato negli Stati Uniti o non riconosciuto
+"Ideal Collection Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Immediate Credit Recovery,,,,non quotato negli Stati Uniti o non riconosciuto
+InDebted Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+Incomm Holdings Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+Indie Technology DBA Found,,,,non quotato negli Stati Uniti o non riconosciuto
+"Innovate Managed Holdings, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Innovis,,,,non quotato negli Stati Uniti o non riconosciuto
+Integrated Recovery Services,,,,non quotato negli Stati Uniti o non riconosciuto
+"International Computer Systems, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Io, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"J J Marshall & Associates, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+"JFQ Lending, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"JH Portfolio Debt Equities, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+JPL Recovery Solutions,,,,non quotato negli Stati Uniti o non riconosciuto
+"JTM Capital Management, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"January Technologies, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+"Jim Bottin Enterprises, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+"John C. Heath, Attorney at Law, PLLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Johnson Mark P.C.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Jon Barry and Associates, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+KBR INC DBA RASH CURTIS & ASSOCIATES,,,,non quotato negli Stati Uniti o non riconosciuto
+"KLS Financial Services, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+"Kansas Counselors, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Kashable LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Kashia Services,,,,non quotato negli Stati Uniti o non riconosciuto
+"Kelsting Group, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Kentucky Higher Education Assistance Authority,,,,non quotato negli Stati Uniti o non riconosciuto
+"Key 2 Recovery, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+KeyBridge Medical Revenue Management,,,,non quotato negli Stati Uniti o non riconosciuto
+"Keynote Consulting, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Kikoff Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Kimball, Tirey & St. John LLP",,,,non quotato negli Stati Uniti o non riconosciuto
+Kingston Data & Credit International Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Kinum, Inc., Indianapolis, IN Branch",,,,non quotato negli Stati Uniti o non riconosciuto
+Klarna AB,,,,non quotato negli Stati Uniti o non riconosciuto
+Knight Adjustment Bureau,,,,non quotato negli Stati Uniti o non riconosciuto
+Kohn Law Firm S.C.,,,,non quotato negli Stati Uniti o non riconosciuto
+Kovo,,,,non quotato negli Stati Uniti o non riconosciuto
+"Kriya Capital, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+LAKE MICHIGAN CREDIT UNION,,,,non quotato negli Stati Uniti o non riconosciuto
+"LAKEVIEW LOAN SERVICING, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+LAND HOME FINANCIAL SERVICES,,,,non quotato negli Stati Uniti o non riconosciuto
+LANIER COLLECTIONS AGENCY AND SERVICES INC,,,,non quotato negli Stati Uniti o non riconosciuto
+LCI Acquisition Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"LCO Financial Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"LDF Holdings, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+LENDER LIVE,,,,non quotato negli Stati Uniti o non riconosciuto
+LJ Ross Associates,,,,non quotato negli Stati Uniti o non riconosciuto
+LOBEL FINANCIAL CORPORATION,,,,non quotato negli Stati Uniti o non riconosciuto
+"LTD Financial Services, L.P.",,,,non quotato negli Stati Uniti o non riconosciuto
+Larry H. Miller Group of Companies,,,,non quotato negli Stati Uniti o non riconosciuto
+"Law Office of Brett M. Borland, P.C.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Law Office of Michael J. Scott, PC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Leafy Financial, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+LendUp Loans LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Lendbuzz Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+LendingPoint Holdings LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+LendingUSA,,,,non quotato negli Stati Uniti o non riconosciuto
+Lendmark Financial Services,,,,non quotato negli Stati Uniti o non riconosciuto
+"Levy & Associates, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Lewis, McDonnell & Associates",,,,non quotato negli Stati Uniti o non riconosciuto
+Linebarger Goggan Blair & Sampson LLP,,,,non quotato negli Stati Uniti o non riconosciuto
+"Lloyd & McDaniel, PLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Lockhart, Morris & Montgomery Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Loqbox US Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+Louisiana Recovery Services Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"M. G. Credit, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"M.A.R.S., Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+M1 Holdings Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+MAJR Financial Corp,,,,non quotato negli Stati Uniti o non riconosciuto
+"MARINER FINANCE, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+MECHANICS BANK,,,,non quotato negli Stati Uniti o non riconosciuto
+"MERCANTILE ADJUSTMENT BUREAU, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"MIB Group, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+MIDCOUNTRY FINANCIAL CORP,,,,non quotato negli Stati Uniti o non riconosciuto
+MIDFIRST BANK,,,,non quotato negli Stati Uniti o non riconosciuto
+MIDWEST RECEIVABLE SOLUTIONS LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"MNE Services, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+MOHELA,,,,non quotato negli Stati Uniti o non riconosciuto
+"MONEY SOURCE, INC., THE",,,,non quotato negli Stati Uniti o non riconosciuto
+MORTGAGE SOLUTIONS OF COLORADO,,,,non quotato negli Stati Uniti o non riconosciuto
+MOUNTAIN AMERICA FEDERAL CREDIT UNION,,,,non quotato negli Stati Uniti o non riconosciuto
+"MRS BPO, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+MS SERVICES LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"MUTUAL OF OMAHA MORTGAGE, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Machol & Johannes, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Mandarich Law Group, LLP",,,,non quotato negli Stati Uniti o non riconosciuto
+"Manhattan Beach Venture, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Mar Joe Enterprises,,,,non quotato negli Stati Uniti o non riconosciuto
+Marauder Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Marlette Funding, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Maury Cobb, Attorney at Law, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"McCalla Raymer Leibert Pierce, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"McCarthy, Burgess & Wolff, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Mcburberod Financial, Inc. d/b/a SeedFi",,,,non quotato negli Stati Uniti o non riconosciuto
+"Meade & Associates, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Media Collections, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+Medical Business Bureau,,,,non quotato negli Stati Uniti o non riconosciuto
+"Medical Data Systems, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Medical Society Business Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Medical-Commercial Audit Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+Mercedes Benz Financial Services,,,,non quotato negli Stati Uniti o non riconosciuto
+"Merchants & Medical Adjustment Bureau, Inc. dba Credit Bureau Associates",,,,non quotato negli Stati Uniti o non riconosciuto
+"Merchants Adjustment Service, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Merchants and Medical Credit Corporation, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Merchants and Professional Bureau, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Merchants' Credit Guide Company,,,,non quotato negli Stati Uniti o non riconosciuto
+Mercury Financial Intermediate LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Mercury Technologies, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Meridian Financial Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Messerli & Kramer P.A.,,,,non quotato negli Stati Uniti o non riconosciuto
+Metro Collection Service Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Michel Law, LLC d/b/a Level One Law",,,,non quotato negli Stati Uniti o non riconosciuto
+MicroBilt / PRBC (formerly CL Verify),,,,non quotato negli Stati Uniti o non riconosciuto
+Mid-Atlantic Consumer Services,,,,non quotato negli Stati Uniti o non riconosciuto
+"Mid-Atlantic Finance Co., Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+MidAmerica Mortgage Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+"Midwest Credit & Collection, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Midwest Recovery Systems,,,,non quotato negli Stati Uniti o non riconosciuto
+Millco Management,,,,non quotato negli Stati Uniti o non riconosciuto
+"Miller, Stark, Klein and Associates",,,,non quotato negli Stati Uniti o non riconosciuto
+Minto Financial dba Minto Money,,,,non quotato negli Stati Uniti o non riconosciuto
+MiraMed Revenue Group LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Mobiloans, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Momnt Technologies, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Monarch Recovery Holdings, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Monterey Financial Services LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Mortgage Research Center, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Mountain Run Solutions, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Movement Mortgage LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Mullooly Jeffrey Rooney & Flynn,,,,non quotato negli Stati Uniti o non riconosciuto
+Mutual Management Services LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"N.A.R., Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+N26 Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+NATIONAL DEBT RELIEF LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+NAVY FEDERAL CREDIT UNION,,,,non quotato negli Stati Uniti o non riconosciuto
+NCB Management Services Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"NCC Business Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+NEW YORK STATE HIGHER EDUCATION SERVICES CORPORATION (HESC)—,,,,non quotato negli Stati Uniti o non riconosciuto
+NISSAN MOTOR ACCEPTANCE COMPANY LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"NOVAD Management Consulting, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"NPAS, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"NRA Group, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+National Arbitration Forum,,,,non quotato negli Stati Uniti o non riconosciuto
+National Business Factors,,,,non quotato negli Stati Uniti o non riconosciuto
+"National Collection Systems, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"National Consumer Telecom & Utilities Exchange, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"National Credit Adjusters, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"National Credit Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"National Credit Systems,Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"National Enterprise Systems, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"National Medical Administrators, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+"National Principal Group, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"National Recoveries, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Nations Direct Mortgage, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Nations Recovery Center,,,,non quotato negli Stati Uniti o non riconosciuto
+"Nationwide Biweekly Administration, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Nationwide Capital Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Nationwide Credit & Collection, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Nationwide Debt Management Solutions, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Nationwide Recovery Systems, Ltd",,,,non quotato negli Stati Uniti o non riconosciuto
+Nelson Cruz & Associates LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Nevada Credico, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Newport Intermediate Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+Niagara Portfolio Solutions LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Ningo Lending LLC dba Spotloan,,,,non quotato negli Stati Uniti o non riconosciuto
+North American Credit Services,,,,non quotato negli Stati Uniti o non riconosciuto
+"North Shore Agency, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Northland Group Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+"Northstar Location Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Novo Platform Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"OLIPHANT FINANCIAL, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"ONLINE Information Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"ORG GC GP BUYER, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Oklahoma Student Loan Authority,,,,non quotato negli Stati Uniti o non riconosciuto
+Oliver Adjustment Co.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Omega RMS, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"On-Site Manager, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Open Dealer Exchange, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Optimum Outcomes, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Optio Solutions, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Oracle Financial Group LLC.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Orions Management Group, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Oxford Law, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"P&B Capital Group, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"P.S.C., Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+PARAMOUNT RESIDENTIAL MORTGAGE GROUP,,,,non quotato negli Stati Uniti o non riconosciuto
+"PDQ Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+PENTAGON FEDERAL CREDIT UNION,,,,non quotato negli Stati Uniti o non riconosciuto
+"PLANET HOME LENDING, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"PLAZA HOME MORTGAGE, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"PLS GROUP, INC",,,,non quotato negli Stati Uniti o non riconosciuto
+"PMAB,LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+PREFERRED CREDIT INC,,,,non quotato negli Stati Uniti o non riconosciuto
+PRESTIGE FINANCIAL SERVICES INC,,,,non quotato negli Stati Uniti o non riconosciuto
+PRIMARY RESIDENTIAL MORTGAGE,,,,non quotato negli Stati Uniti o non riconosciuto
+PROVIDENT FUNDING ASSOCIATES,,,,non quotato negli Stati Uniti o non riconosciuto
+Pacific Credit Exchange Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Pacific Union Financial, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Palm Beach Credit Adjustors, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+"Paradigm Assets, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Paramount GR Holdings, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Paramount Recovery Systems, L.P.",,,,non quotato negli Stati Uniti o non riconosciuto
+Park Hill Holdings,,,,non quotato negli Stati Uniti o non riconosciuto
+Patenaude & Felix A Professional Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+Patient Accounting Service Center,,,,non quotato negli Stati Uniti o non riconosciuto
+"Pavilion Payments US BuyerCo, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"PayTomorrow, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Payfare International Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+Payward Ventures Inc. dba Kraken,,,,non quotato negli Stati Uniti o non riconosciuto
+"Peer Advisors, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Pending Company Match,,,,non quotato negli Stati Uniti o non riconosciuto
+Pendrick Capital Partners,,,,non quotato negli Stati Uniti o non riconosciuto
+"Pendrick Capital Partners Holding, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Penn Credit Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+Perfection Collection,,,,non quotato negli Stati Uniti o non riconosciuto
+"Persolve, LLC - Legal - Series 2",,,,non quotato negli Stati Uniti o non riconosciuto
+"Phelan Hallinan Diamond & Jones, PC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Phillips & Cohen Associates, Ltd.",,,,non quotato negli Stati Uniti o non riconosciuto
+Phoenix Financial Services LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Pinnacle Credit Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Platinum Holdings Group, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"PlusFour, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+"Populus Financial Group, Inc. (F/K/A Ace Cash Express)",,,,non quotato negli Stati Uniti o non riconosciuto
+"Porania, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Porsche Financial Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Possible Financial Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+"Preferred Collection and Management, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Premier Portfolio Group,,,,non quotato negli Stati Uniti o non riconosciuto
+Premier Student Loan Center,,,,non quotato negli Stati Uniti o non riconosciuto
+Premium Credit Bureau,,,,non quotato negli Stati Uniti o non riconosciuto
+"Pressler & Pressler, LLP",,,,non quotato negli Stati Uniti o non riconosciuto
+Prince Parker & Associates,,,,non quotato negli Stati Uniti o non riconosciuto
+"ProCollect, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Professional Adjustment Corp. of S.W. FL., Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Professional Bureau of Collections of Maryland, Inc., GREENWOOD VILLAGE, CO Branch",,,,non quotato negli Stati Uniti o non riconosciuto
+"Professional Credit Management, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+"Professional Debt Mediation, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Professional Finance Company, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Professional Medical Management, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Professional Placement Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Professional Recovery Management,,,,non quotato negli Stati Uniti o non riconosciuto
+Profit Services Group,,,,non quotato negli Stati Uniti o non riconosciuto
+"Progressive Financial Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Propel, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Property Receivables, Corp",,,,non quotato negli Stati Uniti o non riconosciuto
+"Prospect Mortgage, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Prosper Marketplace, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Quality Asset Recovery LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Quality Loan Service Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+Quest Legal Group,,,,non quotato negli Stati Uniti o non riconosciuto
+R & B Corporation of Virginia,,,,non quotato negli Stati Uniti o non riconosciuto
+"R.A.Rogers, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"R.M. Galicia, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+RANDOLPH-BROOKS FEDERAL CREDIT UNION,,,,non quotato negli Stati Uniti o non riconosciuto
+"RAS LaVrar, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+REVERSE MORTGAGE INVESTMENT TR,,,,non quotato negli Stati Uniti o non riconosciuto
+"RFNA, LP",,,,non quotato negli Stati Uniti o non riconosciuto
+"RGS Financial, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"ROC Asset Solutions, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"RS Clark and Associates, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"RSI Enterprises, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+RUSHMORE LOAN MANAGEMENT SERVICES LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Radius Global Solutions LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Rausch Sturm LLP,,,,non quotato negli Stati Uniti o non riconosciuto
+"Rausch, Sturm, Israel, Enerson & Hornik, LLP",,,,non quotato negli Stati Uniti o non riconosciuto
+"Ray Klein, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Real Time Group, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Receivable Management Group, Inc. (GA)",,,,non quotato negli Stati Uniti o non riconosciuto
+"Receivable Recovery Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Receivable Solutions, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Receivables Management Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Receivables Management Partners, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Receivables Performance Management, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Relay Financial (US), Corp.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Reliant Capital Solutions, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Remex, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Rent Recover, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Rent Recovery Solutions,,,,non quotato negli Stati Uniti o non riconosciuto
+"RentDebt Automated Collections, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"ResidentCollect, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Residential Credit Solutions, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Resurgent Capital Services L.P.,,,,non quotato negli Stati Uniti o non riconosciuto
+Retail Merchants Associates,,,,non quotato negli Stati Uniti o non riconosciuto
+"Retrieval-Masters Creditors Bureau, Inc., Elmsford, NY Branch",,,,non quotato negli Stati Uniti o non riconosciuto
+"Revco Management, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Revenue Assistance Corporation dba Revenue Group,,,,non quotato negli Stati Uniti o non riconosciuto
+Revenue Assurance Professionals LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Revenue Recovery Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+Revolut Technologies Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+Riverwalk Financial Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Roadrunner Account Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Rosebud Economic Development Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Round Up Ventures, L.P.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Rowland Avenue Management, Inc. A/KA Columbia Debt Recovery, LLC d/b/a Genesis",,,,non quotato negli Stati Uniti o non riconosciuto
+"Rozlin Financial Group, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Rubin & Rothman, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"S&S Physician Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+SAN DIEGO COUNTY CREDIT UNION,,,,non quotato negli Stati Uniti o non riconosciuto
+"SCA Collections, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+SCHOOLSFIRST FEDERAL CREDIT UNION,,,,non quotato negli Stati Uniti o non riconosciuto
+SCOTTRADE BANK,,,,non quotato negli Stati Uniti o non riconosciuto
+SECURITY FINANCE CORP,,,,non quotato negli Stati Uniti o non riconosciuto
+SECURITY SERVICE FEDERAL CREDIT UNION,,,,non quotato negli Stati Uniti o non riconosciuto
+"SERVICEMAC, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"SF VAGO, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+SG and Associates,,,,non quotato negli Stati Uniti o non riconosciuto
+SIERRA PACIFIC MORTGAGE,,,,non quotato negli Stati Uniti o non riconosciuto
+"SIMM Associates, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"SMITH, ROUCHON & ASSOCIATES, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+SN SERVICING CORPORATION,,,,non quotato negli Stati Uniti o non riconosciuto
+SQUARETWO FINANCIAL CORPORATION,,,,non quotato negli Stati Uniti o non riconosciuto
+STATE EMPLOYEES’ CREDIT UNION,,,,non quotato negli Stati Uniti o non riconosciuto
+"STATE FARM BANK, FSB",,,,non quotato negli Stati Uniti o non riconosciuto
+SUN LOAN COMPANY INC.,,,,non quotato negli Stati Uniti o non riconosciuto
+"SUN WEST MORTGAGE COMPANY, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+SUNCOAST CREDIT UNION,,,,non quotato negli Stati Uniti o non riconosciuto
+"SUNRISE CREDIT SERVICES, INC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Sa-Vit Enterprises, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Sarma,,,,non quotato negli Stati Uniti o non riconosciuto
+Screening Reports Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Seattle Service Bureau, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+"Second Round Limited Partnership, Austin, TX Branch",,,,non quotato negli Stati Uniti o non riconosciuto
+"Security Credit Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Security National Automotive Acceptance,,,,non quotato negli Stati Uniti o non riconosciuto
+"Securus J Holdings, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Select Management Resources, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Selene Finance LP,,,,non quotato negli Stati Uniti o non riconosciuto
+Selene Holdings LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Self Financial Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+Self Lender Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+"Selip & Stylianou, LLP",,,,non quotato negli Stati Uniti o non riconosciuto
+Senex Services Corp.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Sensible Auto Lending, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Sentry Credit, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Sentry Recovery and Collections, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Sequium Asset Solutions, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Sequoia Financial Services,,,,non quotato negli Stati Uniti o non riconosciuto
+"Service Finance Holdings, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Servis One, Inc., Titusville, PA Branch",,,,non quotato negli Stati Uniti o non riconosciuto
+"Shepherd Outsourcing, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Sierra Holdings LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Siggi LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Sigue Corp.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Simon's Agency, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+SinglePoint GI,,,,non quotato negli Stati Uniti o non riconosciuto
+"Skopos Financial, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+SoLo Funds Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+Solar Mosaic LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Solidus Group LLC.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Solomon and Solomon, P.C.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Solutions To Portfolios, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Sortis Financial, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Source Receivables Management LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Southern Auto Finance Co,,,,non quotato negli Stati Uniti o non riconosciuto
+Southern Management Systems Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Southwest Credit Systems, L.P.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Southwest Recovery Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Specialized Collection Systems, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Specialized Loan Servicing Holdings LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Spring Oaks Capital, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Stanislaus Credit Control Service, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Starmark Financial LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"State Collection Service, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Statebridge Company,,,,non quotato negli Stati Uniti o non riconosciuto
+"States Recovery Systems, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Stearns Ventures, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Stellar Recovery, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Stenger & Stenger, P.C",,,,non quotato negli Stati Uniti o non riconosciuto
+"Stern Recovery Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Strategic Alliances, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Stuart-Lippman and Associates, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+Student Loan Financial Assistance,,,,non quotato negli Stati Uniti o non riconosciuto
+Suburban Credit Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Summit A*R, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Sunbit, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Sunset Management, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+"Suttell, Hammer & White, P.S",,,,non quotato negli Stati Uniti o non riconosciuto
+Synergetic Communication Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+"Synerprise Consulting Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+T.S. Holdings,,,,non quotato negli Stati Uniti o non riconosciuto
+"TIDEWATER FINANCE COMPANY, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+TMX Finance LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+TRANSWORLD SYSTEMS INC,,,,non quotato negli Stati Uniti o non riconosciuto
+Tally Technologies,,,,non quotato negli Stati Uniti o non riconosciuto
+TapTap Send Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+Tate and Kirlin Assoc,,,,non quotato negli Stati Uniti o non riconosciuto
+TekCollect Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+Telerecovery Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Tenaglia & Hunt, PA",,,,non quotato negli Stati Uniti o non riconosciuto
+Terrill Outsourcing Group,,,,non quotato negli Stati Uniti o non riconosciuto
+Texas Guaranteed,,,,non quotato negli Stati Uniti o non riconosciuto
+Thaxton Investment Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+The Aligned Company DBA Extra,,,,non quotato negli Stati Uniti o non riconosciuto
+"The Best Service Co.,Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+"The Bureaus, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"The CBE Group, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"The CMI Group, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+The Law Offices of Mitchell D. Bluhm & Associates,,,,non quotato negli Stati Uniti o non riconosciuto
+The Moore Law Group,,,,non quotato negli Stati Uniti o non riconosciuto
+"The Outsource Group, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+The Phoenix Recovery Group,,,,non quotato negli Stati Uniti o non riconosciuto
+The Receivable Management Services LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"The Regional Adjustment Bureau, Incorporated",,,,non quotato negli Stati Uniti o non riconosciuto
+"The Savings Group, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"The Stark Collection Agency, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Thunderbird Collection Specialists, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Tilt Finance, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+TomoCredit Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+Tormey Bewley Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Torres Credit Services, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Torriere Holdings INC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Total Card, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Tower Loan of Mississippi, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+TransferWise Ltd,,,,non quotato negli Stati Uniti o non riconosciuto
+"Transfinancial Companies, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+Transform Credit Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Tribal Lending Enterprise, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Trident Asset Management, L.L.C.",,,,non quotato negli Stati Uniti o non riconosciuto
+TrueAccord Corp.,,,,non quotato negli Stati Uniti o non riconosciuto
+U.S. Auto Credit Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+U.S. Auto Sales Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"U.S. Collections West, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"UHG, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+UNITED SERVICES AUTOMOBILE ASSOCIATION,,,,non quotato negli Stati Uniti o non riconosciuto
+UNIVERSAL ACCEPTANCE CORPORATION (NE),,,,non quotato negli Stati Uniti o non riconosciuto
+"UPGRADE, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"URS Holding, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+USA DISCOUNTERS LTD,,,,non quotato negli Stati Uniti o non riconosciuto
+USCB Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"USCB, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+USI Solutions Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Uetsa Tsakits, Inc. d/b/a MaxLend",,,,non quotato negli Stati Uniti o non riconosciuto
+Unifin Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+Union Home Mortgage Corp,,,,non quotato negli Stati Uniti o non riconosciuto
+"United Collection Bureau, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+United Consumers Inc,,,,non quotato negli Stati Uniti o non riconosciuto
+United Credit and Collections Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+United PanAm Financial Corp.,,,,non quotato negli Stati Uniti o non riconosciuto
+United Revenue Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+United Student Aid (USA) Funds,,,,non quotato negli Stati Uniti o non riconosciuto
+Unlimited Progress Corp,,,,non quotato negli Stati Uniti o non riconosciuto
+"Uplift, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+"Uprova Credit, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Utah System of Higher Education,,,,non quotato negli Stati Uniti o non riconosciuto
+V and H Portfolio,,,,non quotato negli Stati Uniti o non riconosciuto
+"VIRTUOSO SOURCING GROUP, LLC.",,,,non quotato negli Stati Uniti o non riconosciuto
+VW Credit,,,,non quotato negli Stati Uniti o non riconosciuto
+VYSTAR CREDIT UNION,,,,non quotato negli Stati Uniti o non riconosciuto
+"Valentine and Kebartas, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Valon Technologies, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Valor Intelligent Processing, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Van Ru Credit Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+Velocity Portfolio Group,,,,non quotato negli Stati Uniti o non riconosciuto
+Vericred Solutions LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Veros Credit, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Viking Client Services,,,,non quotato negli Stati Uniti o non riconosciuto
+Village Capital & Investment LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Vital Solutions, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Volvo Car Financial Services U.S., LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"W&A Intermediate Co., LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"WAKEFIELD & ASSOCIATES, INC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"WHEELS FINANCIAL GROUP, LLC.",,,,non quotato negli Stati Uniti o non riconosciuto
+"WINN LAW GROUP, APC",,,,non quotato negli Stati Uniti o non riconosciuto
+WLCC,,,,non quotato negli Stati Uniti o non riconosciuto
+Waterfall Revenue Group,,,,non quotato negli Stati Uniti o non riconosciuto
+"Waypoint Resource Group, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Webcollex, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+Weinberg Mediation Group LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+"Weltman, Weinberg & Reis Co., L.P.A.",,,,non quotato negli Stati Uniti o non riconosciuto
+Westcreek Financial,,,,non quotato negli Stati Uniti o non riconosciuto
+Western-Shamrock Corporation,,,,non quotato negli Stati Uniti o non riconosciuto
+"Westlake Services, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Wilber and Associates, P.C.",,,,non quotato negli Stati Uniti o non riconosciuto
+"William D. Meeker Enterprises, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+"Williams & Fudge, Inc",,,,non quotato negli Stati Uniti o non riconosciuto
+"Williams, Rush & Associates, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+"Windham Professionals, Inc.",,,,non quotato negli Stati Uniti o non riconosciuto
+Winklevoss Exchange LLC,,,,non quotato negli Stati Uniti o non riconosciuto
+Wolf River Development Company,,,,non quotato negli Stati Uniti o non riconosciuto
+World Omni Financial Corp.,,,,non quotato negli Stati Uniti o non riconosciuto
+WorldRemit Corp.,,,,non quotato negli Stati Uniti o non riconosciuto
+"Worldwide Processing Group, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+YSA ARM LLC DBA Oxygen XL,,,,non quotato negli Stati Uniti o non riconosciuto
+Yamaha Motor Finance Corporation USA,,,,non quotato negli Stati Uniti o non riconosciuto
+ZARVAD III S.A.,,,,non quotato negli Stati Uniti o non riconosciuto
+"ZENCO COLLECTION, LLC",,,,non quotato negli Stati Uniti o non riconosciuto
+ZWICKER & ASSOCIATES,,,,non quotato negli Stati Uniti o non riconosciuto
+Zions Debt Holdings,,,,non quotato negli Stati Uniti o non riconosciuto
+Zip Co US Inc.,,,,non quotato negli Stati Uniti o non riconosciuto
+ZuntaFi Corp,,,,non quotato negli Stati Uniti o non riconosciuto
+eToro USA LLC,,,,non quotato negli Stati Uniti o non riconosciuto
