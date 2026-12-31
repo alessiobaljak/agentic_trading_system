@@ -333,7 +333,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 313 | Comprare a inizio mese quello che i fondi a regole devono comprare e vendere quello che devono vendere | no | C, E (2,95% contro 15,4% l'anno: l'effetto è troppo piccolo) | non aperto |
 | 314 | Seguire l'ultima mezz'ora del fondo sulla paura (VIXY) quando altri fondi sono obbligati a comprare o vendere | no | A, B, E (−4,7% contro 14,4% l'anno: per operazione guadagna circa zero, meno delle spese) | non aperto |
 | 315 | Comprare le società che assumono più specialisti stranieri | in corso | in calcolo | non aperto |
-| 316 | Comprare le società che finanziano più candidati alle elezioni | in corso | in calcolo | non aperto |
+| 316 | Comprare le società che finanziano più candidati alle elezioni | no | B, E (−5,75% contro 14,6% l'anno: salgono meno della borsa) | non aperto |
 | 317 | Vendere la borsa nei giorni in cui lo Stato incassa molti soldi dal mercato | no | B, E (0,4% contro 14,6% l'anno: in quei giorni la borsa va come negli altri) | non aperto |
 
 

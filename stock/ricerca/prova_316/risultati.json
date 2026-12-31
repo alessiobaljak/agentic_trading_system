@@ -1,0 +1,353 @@
+{
+ "periodo": [
+  "2016-04-01",
+  "2024-12-31"
+ ],
+ "aste": {
+  "asta": 9741,
+  "barra": 105,
+  "senza": 310
+ },
+ "spy": {
+  "annuo": 0.14578718075155006,
+  "discesa": -0.3371725559557691,
+  "sharpe": 0.8531281373525477,
+  "per_anno": {
+   "2016": 0.09780808949305375,
+   "2017": 0.21705410278764337,
+   "2018": -0.04568988516136696,
+   "2019": 0.3122385066418827,
+   "2020": 0.18331618822874218,
+   "2021": 0.28728764904497917,
+   "2022": -0.18175368909662637,
+   "2023": 0.26175809256215277,
+   "2024": 0.24886467926331535
+  }
+ },
+ "A": {
+  "annuo": -0.05752612290068149,
+  "discesa": -0.4566745984754115,
+  "per_anno": {
+   "2016": 0.028266854935942165,
+   "2017": -0.06823102946191573,
+   "2018": -0.03308075341303407,
+   "2019": -0.07237418158766229,
+   "2020": -0.06067832136125295,
+   "2021": -0.14168971337352998,
+   "2022": 0.11988691133033491,
+   "2023": -0.13379085351514985,
+   "2024": -0.11360343427048092
+  },
+  "acquisti": 310,
+  "vendite": 351,
+  "senza_prezzo": 1,
+  "sparite": 18,
+  "spese": 17.603031915438507,
+  "interessi": 509.33864414038015,
+  "prestito": 2371.500205506335,
+  "forzate": 0,
+  "margine_minimo": 1.1178516222640602,
+  "gamba_venduta": null,
+  "senza_quota": 0,
+  "voluti_corti": 0,
+  "scritta": "esame intero: no (netto non positivo; t robusto -2.50 sotto 3; probabilita' con lo sconto per 3 versioni 0.00 sotto 0,80; 7 anni in perdita (2017, 2018, 2019, 2020, 2021, 2023, 2024), al massimo 0)",
+  "passa": false,
+  "anni_in_perdita": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2023,
+   2024
+  ],
+  "per_anno_oltre_contanti": {
+   "2016": 0.03507261790046093,
+   "2017": -0.07884379545011744,
+   "2018": -0.0510800915837102,
+   "2019": -0.09425163860721293,
+   "2020": -0.05147485657141982,
+   "2021": -0.14467495321070215,
+   "2022": 0.09683882580220003,
+   "2023": -0.1922768684238509,
+   "2024": -0.16535506451012286
+  },
+  "per_anno_composto_oltre_contanti": {
+   "2016": 0.025813470492595858,
+   "2017": -0.07754819018892545,
+   "2018": -0.0525366858521884,
+   "2019": -0.093209222917081,
+   "2020": -0.06428273777191662,
+   "2021": -0.1421425931902136,
+   "2022": 0.09955200757530291,
+   "2023": -0.18536578305662876,
+   "2024": -0.16455401927150948
+  },
+  "t": -2.49746162427847,
+  "t_prudente": -2.2887951625856258,
+  "giorni_efficaci": 2623,
+  "giorni": 2203,
+  "prob_sconto": 3.871667967581544e-05,
+  "prob_sconto_prudente": 3.871667967581544e-05,
+  "prob_sharpe_sopra_spy": 7.482834765831085e-07,
+  "prob_sharpe_sopra_spy_prudente": 5.180252592812844e-06,
+  "prob_differenza": 9.76617146875913e-05,
+  "sharpe_oltre_contanti": -0.7741051356766575,
+  "sharpe_spy_oltre_contanti": 0.7403313740595141,
+  "sharpe_252": -0.5659058766530605,
+  "criterio": false
+ },
+ "B": {
+  "annuo": 0.11618268211834559,
+  "discesa": -0.3951468054706925,
+  "per_anno": {
+   "2016": 0.15505973852181376,
+   "2017": 0.17504538761444288,
+   "2018": -0.03816151674444401,
+   "2019": 0.25022668709664586,
+   "2020": 0.1580508276757735,
+   "2021": 0.13461095337480367,
+   "2022": -0.03992925428485117,
+   "2023": 0.10610779828795924,
+   "2024": 0.14783526247017686
+  },
+  "acquisti": 309,
+  "vendite": 239,
+  "senza_prezzo": 1,
+  "sparite": 18,
+  "spese": 13.368523526432305,
+  "interessi": 0.3076672669258167,
+  "prestito": 0.0,
+  "forzate": 0,
+  "margine_minimo": 3.9995470249621485,
+  "gamba_venduta": null,
+  "senza_quota": 0,
+  "voluti_corti": 0,
+  "scritta": "esame intero: no (t robusto 1.76 sotto 3; probabilita' con lo sconto per 3 versioni 0.50 sotto 0,80; 2 anni in perdita (2018, 2022), al massimo 0)",
+  "passa": false,
+  "anni_in_perdita": [
+   2018,
+   2022
+  ],
+  "per_anno_oltre_contanti": {
+   "2016": 0.19526934850487573,
+   "2017": 0.15636328953091924,
+   "2018": -0.046543217321214025,
+   "2019": 0.21081229584541075,
+   "2020": 0.2124469009450206,
+   "2021": 0.13749165582030917,
+   "2022": -0.04150804794140969,
+   "2023": 0.05877343929456019,
+   "2024": 0.09482093199562788
+  },
+  "per_anno_composto_oltre_contanti": {
+   "2016": 0.15260635407846745,
+   "2017": 0.16572822688743316,
+   "2018": -0.057617449183598346,
+   "2019": 0.22939164576722715,
+   "2020": 0.15444641126510983,
+   "2021": 0.13415807355812004,
+   "2022": -0.060264158039883164,
+   "2023": 0.054532868746480334,
+   "2024": 0.0968846774691483
+  },
+  "t": 1.7595027195602273,
+  "t_prudente": 1.729536642360228,
+  "giorni_efficaci": 2280,
+  "giorni": 2203,
+  "prob_sconto": 0.5019586076627043,
+  "prob_sconto_prudente": 0.5019586076627043,
+  "prob_sharpe_sopra_spy": 0.3223832887643717,
+  "prob_sharpe_sopra_spy_prudente": 0.32520628371177496,
+  "prob_differenza": 0.040307662124993454,
+  "sharpe_oltre_contanti": 0.5849554468996427,
+  "sharpe_spy_oltre_contanti": 0.7403313740595141,
+  "sharpe_252": 0.6954861856668467,
+  "criterio": false
+ },
+ "C": {
+  "annuo": -0.04221892167724495,
+  "discesa": -0.6297962896122707,
+  "per_anno": {
+   "2016": 0.10005112016311202,
+   "2017": 0.009014157789986932,
+   "2018": 0.031332763513276074,
+   "2019": -0.08367887501417226,
+   "2020": -0.4080233551954282,
+   "2021": -0.07631721299619842,
+   "2022": 0.4364118757359945,
+   "2023": -0.2273003736218887,
+   "2024": 0.07734460234587726
+  },
+  "acquisti": 402,
+  "vendite": 354,
+  "senza_prezzo": 1,
+  "sparite": 21,
+  "spese": 12.872300993151182,
+  "interessi": 292.0315997604749,
+  "prestito": 1749.9382086698956,
+  "forzate": 1,
+  "margine_minimo": 0.9678249961533713,
+  "gamba_venduta": 0.7838762118198307,
+  "senza_quota": 11,
+  "voluti_corti": 180,
+  "scritta": "esame intero: no (netto non positivo; t robusto -0.68 sotto 3; probabilita' con lo sconto per 3 versioni 0.01 sotto 0,80; 4 anni in perdita (2019, 2020, 2021, 2023), al massimo 0)",
+  "passa": false,
+  "anni_in_perdita": [
+   2019,
+   2020,
+   2021,
+   2023
+  ],
+  "per_anno_oltre_contanti": {
+   "2016": 0.12662297259009014,
+   "2017": 0.0025754795559793995,
+   "2018": 0.018912606987971228,
+   "2019": -0.10261365453370948,
+   "2020": -0.4969930113405043,
+   "2021": -0.010350123232746283,
+   "2022": 0.3606254297328083,
+   "2023": -0.2958465257639431,
+   "2024": 0.04170498630762521
+  },
+  "per_anno_composto_oltre_contanti": {
+   "2016": 0.09759773571976571,
+   "2017": -0.00030300293702278935,
+   "2018": 0.011876831074121741,
+   "2019": -0.10451391634359097,
+   "2020": -0.4116277716060919,
+   "2021": -0.07677009281288205,
+   "2022": 0.4160769719809625,
+   "2023": -0.2788753031633676,
+   "2024": 0.026394017344848697
+  },
+  "t": -0.6849390939329054,
+  "t_prudente": -0.676995731435769,
+  "giorni_efficaci": 2255,
+  "giorni": 2203,
+  "prob_sconto": 0.007691884732404937,
+  "prob_sconto_prudente": 0.007691884732404937,
+  "prob_sharpe_sopra_spy": 0.001718265146513837,
+  "prob_sharpe_sopra_spy_prudente": 0.0019153238649641056,
+  "prob_differenza": 0.0029263248608868606,
+  "sharpe_oltre_contanti": -0.22897019405772107,
+  "sharpe_spy_oltre_contanti": 0.7403313740595141,
+  "sharpe_252": -0.12500453054642202,
+  "criterio": false
+ },
+ "accanto": {
+  "A prestito zero": {
+   "annuo": -0.024339256220664796,
+   "discesa": -0.29208687865622207,
+   "criterio": false,
+   "esame": "esame intero: no (netto non positivo; t robusto -1.37 sotto 3; probabilita' con lo sconto per 3 versioni 0.00 sotto 0,80; 7 anni in perdita (2017, 2018, 2019, 2020, 2021, 2023, 2024), al massimo 0)",
+   "anni": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2023,
+    2024
+   ]
+  },
+  "A prestito 15%": {
+   "annuo": -0.179444479070769,
+   "discesa": -0.8259739008505251,
+   "criterio": false,
+   "esame": "esame intero: no (netto non positivo; t robusto -6.96 sotto 3; probabilita' con lo sconto per 3 versioni 0.00 sotto 0,80; 9 anni in perdita (2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024), al massimo 0)",
+   "anni": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  },
+  "A debito compensato": {
+   "annuo": -0.05036002657387473,
+   "discesa": -0.4232212115698528,
+   "criterio": false,
+   "esame": "esame intero: no (netto non positivo; t robusto -2.22 sotto 3; probabilita' con lo sconto per 3 versioni 0.00 sotto 0,80; 7 anni in perdita (2017, 2018, 2019, 2020, 2021, 2023, 2024), al massimo 0)",
+   "anni": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2023,
+    2024
+   ]
+  },
+  "C prestito zero": {
+   "annuo": -0.02246194571812321,
+   "discesa": -0.5975967210693209,
+   "criterio": false,
+   "esame": "esame intero: no (netto non positivo; t robusto -0.32 sotto 3; probabilita' con lo sconto per 3 versioni 0.02 sotto 0,80; 3 anni in perdita (2019, 2020, 2023), al massimo 0)",
+   "anni": [
+    2019,
+    2020,
+    2023
+   ]
+  },
+  "C prestito 15%": {
+   "annuo": -0.10195339102610002,
+   "discesa": -0.7201179911312509,
+   "criterio": false,
+   "esame": "esame intero: no (netto non positivo; t robusto -1.80 sotto 3; probabilita' con lo sconto per 3 versioni 0.00 sotto 0,80; 7 anni in perdita (2017, 2018, 2019, 2020, 2021, 2023, 2024), al massimo 0)",
+   "anni": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2023,
+    2024
+   ]
+  },
+  "C debito compensato": {
+   "annuo": -0.037139282837712395,
+   "discesa": -0.6056645132893812,
+   "criterio": false,
+   "esame": "esame intero: no (netto non positivo; t robusto -0.59 sotto 3; probabilita' con lo sconto per 3 versioni 0.01 sotto 0,80; 3 anni in perdita (2019, 2020, 2023), al massimo 0)",
+   "anni": [
+    2019,
+    2020,
+    2023
+   ]
+  },
+  "C senza difficili": {
+   "annuo": -0.04338010417447569,
+   "discesa": -0.6068712598553273,
+   "criterio": false,
+   "esame": "esame intero: no (netto non positivo; t robusto -0.68 sotto 3; probabilita' con lo sconto per 3 versioni 0.01 sotto 0,80; 6 anni in perdita (2017, 2018, 2019, 2020, 2021, 2023), al massimo 0)",
+   "anni": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2023
+   ]
+  },
+  "A dal gennaio 2016 in contanti fino ad aprile": {
+   "annuo": -0.05602043020588843,
+   "discesa": -0.4566745984754115,
+   "criterio": false,
+   "spy_annuo": 0.14593124371941024,
+   "spy_discesa": -0.33717255595576934,
+   "esame": "esame intero: no (netto non positivo; t robusto -2.50 sotto 3; probabilita' con lo sconto per 3 versioni 0.00 sotto 0,80; 7 anni in perdita (2017, 2018, 2019, 2020, 2021, 2023, 2024), al massimo 0)"
+  }
+ },
+ "rimescolato": {
+  "giri": 1000,
+  "passano": 0,
+  "annuo_mediano": -0.052660339804055545,
+  "discesa_mediana": -0.44287706590416837,
+  "quota_sotto_A": 0.403
+ }
+}
