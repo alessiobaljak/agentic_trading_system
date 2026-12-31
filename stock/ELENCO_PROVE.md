@@ -294,6 +294,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 274 | Comprare le società che aumentano molto la spesa di ricerca | no | B (14,8% l'anno come lo SPY, ma discesa −47,9% contro −33,7%) | non aperto |
 | 275 | Comprare le società con brevetti simili a quelle appena salite | no | B (12,7% contro 15,3% l'anno: comprare tutte le società con brevetti rende di più) | non aperto |
 | 276 | Comprare le società con più attività quando sono salite quelle che ne fanno una sola | no | F (dai bilanci si riconoscono al massimo 34 società con più attività, ne servivano 100) | non aperto |
+| 277 | Comprare le società dove i dipendenti si trovano meglio | in corso | in calcolo | non aperto |
+| 278 | Uscire dalla borsa solo quando la disoccupazione sale e il prezzo scende insieme | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
