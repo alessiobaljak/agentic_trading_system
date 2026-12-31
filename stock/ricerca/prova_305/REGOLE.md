@@ -74,3 +74,12 @@ Se riesce può rendere decine di punti l'anno (molti eventi, quota 10%). Probabi
 * **Entrata**: chiusura della seconda barra al minuto dopo l'ora ufficiale di ripresa; se in 15 minuti non ci sono due barre, l'evento si salta e si conta.
 * **Segnale rimescolato**: per ogni seduta con eventi si scaricano le barre di 20 titoli dell'universo senza pause (seme 305) e i 100 giri pescano fra quelli.
 * **Quote**: titoli con le frazioni solo se l'ordine è a mercato in seduta; accanto, quante posizioni non si aprirebbero a quote intere.
+
+## Seconda nota della sessione (31 dicembre 2026, 17:15 UTC, prima di ogni rendimento; cambia solo da dove vengono le pause)
+* **Cosa è una pausa**: la stessa cosa in tutte e due le fonti, cioè la pausa di volatilità di un singolo titolo, qualunque sia la sua borsa. Nell'archivio di Nasdaq ha causa `LUDP` per i titoli del Nasdaq e `M` per quelli delle altre borse: valgono
+  tutte e due. Nell'elenco della borsa di New York ha causa «LULD pause». In `SCELTA_PAUSE.txt` va scritto `LUDP+M`.
+* **Fonte per anno**: 2019-2024 l'elenco della borsa di New York (tutte le borse, già scaricato intero); 2016-2018 l'archivio di Nasdaq, dove quello di New York è vuoto. L'archivio di Nasdaq rifiuta spesso le richieste: chiedergli 754 sedute invece di
+  2.264 è anche il modo più rispettoso.
+* **Controllo prima di ogni rendimento** (al posto di quello della prima nota): (a) elenchi di Nasdaq per almeno il 98% delle sedute 2016-2018; (b) su 30 sedute del 2019-2024 prese a caso (seme 305), scaricate da Nasdaq per prime, almeno il 95% delle
+  pause di Nasdaq è anche nell'elenco di New York e almeno il 95% di quelle di New York è in quello di Nasdaq (stesso simbolo, giorno e ora entro 2 minuti). Se uno dei due non passa la prova è non misurabile, senza un terzo tentativo.
+* **Ritmo**: come lo ha trovato lo scarico (una richiesta ogni 30-60 secondi dopo un rifiuto); al massimo quattro tentativi per seduta in ore diverse.
