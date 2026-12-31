@@ -14757,9 +14757,18 @@
   {
    "numero": 302,
    "nome": "Comprare le società che ricomprano le proprie azioni, solo nelle settimane in cui possono farlo",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (−0,1% contro 14,8% l'anno: quel compratore non alza abbastanza il prezzo)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
