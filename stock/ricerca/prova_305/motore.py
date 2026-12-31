@@ -114,8 +114,10 @@ def carica():
     """Eventi con asta di chiusura, apertura dopo, fattore della notte (dividendi e frazionamenti) e chiusura del giorno."""
     E = pd.read_parquet(K.C / "eventi.parquet")
     A = pd.concat([pd.read_parquet(f).assign(g=pd.Timestamp(f.stem)) for f in sorted((K.C / "aste").glob("*.parquet"))], ignore_index=True)
+    A["evento"] = A.evento.astype(bool)
     A[["chiusura", "apertura_dopo"]] = A[["chiusura", "apertura_dopo"]].astype(float); A["giorno_dopo"] = pd.to_datetime(A.giorno_dopo)
-    p = K.serie(set(E.g) | set(A.giorno_dopo.dropna()))[["col", "data", "k", "c_r"]]
+    servono = set(E.col).union(*(set(pd.read_parquet(f, columns=["col"]).col) for f in sorted((K.C / "caso").glob("*.parquet"))))
+    p = K.serie(set(E.g) | set(A.giorno_dopo.dropna()), lambda x: x.col.isin(servono))[["col", "data", "k", "c_r"]]
     E = E.merge(A[A.evento][["g", "sym", "chiusura", "apertura_dopo", "giorno_dopo"]].rename(columns={"chiusura": "asta_chiusura"}), on=["g", "sym"], how="left")
     E = E.merge(p.rename(columns={"data": "g", "k": "k0", "c_r": "chiusura_giorno"}), on=["col", "g"], how="left")
     E = E.merge(p[["col", "data", "k"]].rename(columns={"data": "giorno_dopo", "k": "k1"}), on=["col", "giorno_dopo"], how="left")
@@ -145,7 +147,12 @@ def rimescolati(E, A, p):
 
 
 def main():
-    EV.verifica(); EV.misurabile()
+    f = K.QUI / "controllo.json"
+    if not (f.exists() and json.loads(f.read_text())["passa"]):
+        raise SystemExit("il controllo dei dati non è passato (o non è finito): nessun rendimento")
+    EV.verifica()
+    if not json.loads((K.QUI / "conta_eventi.json").read_text())["misurabile"]:
+        raise SystemExit("meno di 300 eventi, o meno di 15 in un anno: la prova è non misurabile")
     sedute, spy = K.sedute(), K.spy()
     controlla_serie(spy)
     tasso = contanti_giornalieri(sedute)

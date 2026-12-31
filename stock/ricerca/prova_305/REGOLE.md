@@ -83,3 +83,13 @@ Se riesce può rendere decine di punti l'anno (molti eventi, quota 10%). Probabi
 * **Controllo prima di ogni rendimento** (al posto di quello della prima nota): (a) elenchi di Nasdaq per almeno il 98% delle sedute 2016-2018; (b) su 30 sedute del 2019-2024 prese a caso (seme 305), scaricate da Nasdaq per prime, almeno il 95% delle
   pause di Nasdaq è anche nell'elenco di New York e almeno il 95% di quelle di New York è in quello di Nasdaq (stesso simbolo, giorno e ora entro 2 minuti). Se uno dei due non passa la prova è non misurabile, senza un terzo tentativo.
 * **Ritmo**: come lo ha trovato lo scarico (una richiesta ogni 30-60 secondi dopo un rifiuto); al massimo quattro tentativi per seduta in ore diverse.
+
+## Terza nota della sessione (31 dicembre 2026, 19:00 UTC, prima di ogni rendimento)
+* **Scarico da Nasdaq fermato**: dalle 18:06 UTC il sito rifiuta ogni richiesta, anche una al minuto. Non si insiste e non si cercano altre strade per passare. Restano le sedute già prese.
+* **La prova si legge in due passi, con le stesse regole.** Primo passo: dal 23 agosto 2019 (primo giorno in cui l'elenco della borsa di New York segna le pause di volatilità) al 31 dicembre 2024, dati già completi. Se anche solo un anno intero fra 2020, 2021,
+  2022, 2023 e 2024 è in perdita per la V1, contato come nell'esame, la prova **non passa**: qualunque numero del 2016-2019 non può rimediare, perché l'esame vuole ogni anno in guadagno. Le altre condizioni si riportano, ma sul primo passo da sole non bocciano e
+  non promuovono. Il 2019 è un pezzo d'anno: si riporta e non decide.
+* **Secondo passo, solo se il primo non boccia**: si cercano le pause del 2016-2018 e di gennaio-agosto 2019, con lo stesso codice e senza cambiare niente, e si giudica il 2016-2024 intero. Se restano introvabili la prova è non misurabile e nel paper non va niente.
+* **Controllo prima di ogni rendimento** (al posto di quello della seconda nota): sulle sedute di Nasdaq già scaricate dal 23/8/2019 in poi, almeno 15, i due versi al 95% (stesso simbolo, giorno e ora entro 2 minuti). Se sono meno di 15 o un verso non passa, ci si ferma e si scrive.
+* **Prezzi e società**: `ricerca/dati/barre_tutte.parquet` e `ricerca/dati/legame_tutte.parquet` al posto dei file vecchi (`stock/README.md`): gli eventi e i titoli a caso si ricontano con questi, prima dei rendimenti.
+* **L'evento TLSA del 30/7/2020**: si guarda il fattore di correzione; se è uno sbaglio dei dati si corregge e si scrive, con l'effetto sulla sola V3.

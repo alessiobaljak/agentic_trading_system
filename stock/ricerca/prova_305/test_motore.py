@@ -50,3 +50,17 @@ def test_nomi_ed_elenco():
     assert not K.ordinaria("ABCDW", "Abcd Corp", "Q") and not K.ordinaria("ABC.WS", "", "N") and K.ordinaria("MOG.A", "Moog Inc. Class A", "N")
     x = '<rss><ndaq:numItems>1</ndaq:numItems><item><ndaq:IssueSymbol>A</ndaq:IssueSymbol><ndaq:PauseThresholdPrice /></item></rss>'
     assert leggi_rss(x) == [{"IssueSymbol": "A"}] and leggi_rss("<html>no</html>") is None and leggi_rss(x.replace(">1<", ">2<")) is None
+
+
+def test_simboli_delle_due_fonti():
+    assert K.come_alpaca("AGM A") == "AGM.A" and K.come_alpaca("AI PRC") == "AI$C" and K.come_alpaca("TRVI") == "TRVI"
+    assert K.nudo("AI PRC") == K.nudo("AI-C") == K.nudo("AI$C") == "AIC" and K.nudo("SPCE=") == K.nudo("SPCE U")
+    assert not K.ordinaria(K.come_alpaca("AI PRC"), "", "N") and not K.ordinaria(K.come_alpaca("SPCE U"), "", "N") and K.ordinaria("AGM.A", "Federal Agricultural Mortgage", "N")
+
+
+def test_controllo_due_versi():
+    from stock.ricerca.prova_305 import controllo as CT
+    r = lambda s, t: dict(g=G, IssueSymbol=s, HaltTime=t)
+    n = CT.pronte(pd.DataFrame([r("AGM.A", "10:00:00"), r("AGM.A", "10:00:00"), r("BBB", "10:00:00")]))
+    y = CT.pronte(pd.DataFrame([r("AGM A", "10:01:59")]))
+    assert len(n) == 2 and CT.quota(n, y).tolist() == [True, False] and CT.quota(y, n).tolist() == [True]

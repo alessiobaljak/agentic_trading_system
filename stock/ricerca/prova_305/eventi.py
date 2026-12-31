@@ -5,7 +5,7 @@ Passi:  python3 -m stock.ricerca.prova_305.eventi <passo>
   scegli   pause al ribasso, entrata, uscita V2 -> eventi.parquet e conta (almeno 300, almeno 15 l'anno)
   caso     20 titoli senza pause per ogni seduta con eventi (seme 305), con le loro barre
   aste     asta di chiusura del giorno e d'apertura della seduta dopo, per eventi e titoli a caso
-Il controllo dei dati (controllo.json) deve essere passato e SCELTA_PAUSE.txt scritto."""
+Serve SCELTA_PAUSE.txt. Il controllo dei dati (controllo.json) lo chiede il motore, prima di ogni rendimento."""
 import json, sys
 import numpy as np, pandas as pd
 from stock.ricerca.prova_305 import comune as K
@@ -14,9 +14,7 @@ COL = ["sym", "t", "h", "c", "v", "vw"]
 
 
 def verifica():
-    f = K.QUI / "controllo.json"
-    if not (f.exists() and json.loads(f.read_text())["passa"]):
-        raise SystemExit("il controllo dei dati non è passato (o non è finito): ci si ferma")
+    """Per la preparazione dei dati (nessun rendimento) basta la scelta sulle pause; il controllo dei dati lo chiede il motore."""
     K.scelta()
 
 
@@ -79,9 +77,11 @@ def giorni():
     B = pd.concat([pd.read_parquet(f).assign(g=pd.Timestamp(f.stem)) for f in sorted(cart.glob("*.parquet"))], ignore_index=True)
     u = u.merge(B, on=["g", "sym"], how="left")
     conta["senza_barra_giornaliera"] = int(u.chiusura.isna().sum())
-    oggi = K.serie(set(u.g)).rename(columns={"data": "g", "data_prima": "data_p"})
-    oggi["cent"] = oggi.c_r.round(2)
     u["cent"] = u.chiusura.round(2)
+    chiave = lambda g, c: g.to_numpy().astype("datetime64[D]").astype("int64") * 10**9 + np.nan_to_num(c.to_numpy() * 100).round().astype("int64")
+    volute = np.unique(chiave(u.g[u.cent.notna()], u.cent[u.cent.notna()]))
+    oggi = K.serie(set(u.g), lambda p: np.isin(chiave(p.data, p.c_r), volute)).rename(columns={"data": "g", "data_prima": "data_p"})
+    oggi["cent"] = oggi.c_r.round(2)
     m = u.merge(oggi, on=["g", "cent"], how="left")
     m["stesso"] = m.sym == m.simbolo
     vicino = (m.dollari / m.scambi - 1).abs()
@@ -99,8 +99,11 @@ def minuti():
     cart = K.C / "min"; cart.mkdir(exist_ok=True)
     for n, (g, x) in enumerate(u.groupby("g")):
         f = cart / f"{g:%Y-%m-%d}.parquet"
-        if not f.exists():
-            salva(minuti_di(g, sorted(x.sym), True), f)
+        prima = pd.read_parquet(f) if f.exists() else None
+        mancano = sorted(set(x.sym) - (set() if prima is None else set(prima.sym)))        # se l'elenco dei titoli del giorno cresce, si scaricano solo i nuovi
+        if mancano:
+            nuovi = minuti_di(g, mancano, True)
+            salva(nuovi if prima is None else pd.concat([prima, nuovi], ignore_index=True), f)
         if n % 100 == 0:
             print(n, f"{g:%Y-%m-%d}", flush=True)
 
@@ -156,21 +159,22 @@ def scegli():
 
 
 def misurabile():
-    if not json.loads((K.QUI / "conta_eventi.json").read_text())["misurabile"]:
-        raise SystemExit("meno di 300 eventi, o meno di 15 in un anno: la prova è non misurabile")
+    """Per scaricare il resto: nessun anno del 2019-2024 sotto i 15 eventi. Il criterio intero (300 in tutto, 15 ogni anno) lo chiede il motore."""
+    anni = json.loads((K.QUI / "conta_eventi.json").read_text())["per_anno"]
+    if min(anni[str(a)] for a in range(2019, 2025)) < 15:
+        raise SystemExit("un anno del 2019-2024 ha meno di 15 eventi: la prova è non misurabile, ci si ferma")
 
 
 def caso():
     """20 titoli senza pause per ogni seduta con eventi; il prezzo di chiusura dei minuti deve tornare con la serie (simboli riusati o cambiati)."""
     verifica(); misurabile()
     E = pd.read_parquet(K.C / "eventi.parquet")
-    T = pd.concat([K.pause("LUDP"), K.pause("M")], ignore_index=True)
+    T = pd.concat([K.pause_della_prova(), K.pause("LUDP"), K.pause("M")], ignore_index=True)
     fermi = {g: set(x.IssueSymbol) for g, x in T.groupby("g")}
     nomi = pd.read_csv(K.D / "titoli_alpaca.csv", keep_default_na=False).drop_duplicates("simbolo").set_index("simbolo").nome.to_dict()
     for n_, s_ in zip(T.IssueName, T.IssueSymbol):
         nomi.setdefault(s_, n_)
-    p = K.serie(set(E.g))
-    p = p[K.adatta(p)]
+    p = K.serie(set(E.g), K.adatta)
     p = K.SC.attacca_serie(p[["col", "simbolo", "data", "c_r"]])
     mercato = lambda s: "Q" if len(s) == 5 else ""
     p = p[[K.ordinaria(s, nomi.get(s, ""), mercato(s)) and (s in nomi or pd.notna(c)) for s, c in zip(p.simbolo, p.cik)]]

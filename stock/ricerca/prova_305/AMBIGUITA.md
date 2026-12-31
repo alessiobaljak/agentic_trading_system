@@ -2,7 +2,7 @@
 
 Scritte il 31 dicembre 2026 alle 16:25 UTC, **prima di ogni rendimento** (nessuno calcolato, nessuna barra al minuto scaricata).
 
-## Aperta, la chiude la sessione prima di ogni rendimento
+## A0, chiusa dalla seconda nota della sessione (31 dicembre, 17:15 UTC): pausa = `LUDP+M`; il testo sotto è come era
 
 **A0. La causa `LUDP` sull'archivio di Nasdaq vale solo per i titoli quotati al Nasdaq.** Visto il 12/3/2020, contando solo le cause (nessun prezzo):
 `LUDP` 769 righe, tutte con mercato `Q` (Nasdaq); le pause di volatilità degli altri titoli (New York, Arca, BATS, American) hanno causa `M` (606 righe). La borsa di New York chiama «LULD pause» tutte e due.
@@ -49,3 +49,10 @@ Aggiunte alle 17:00 UTC, scrivendo i programmi (ancora nessun rendimento vero ca
 | Scoperto, prestito, debito, margine dei corti, tetto del 200% | non si applicano: solo acquisti, al massimo 100% del conto |
 | Adesioni a operazioni volontarie | non si applica |
 | Regola del giornaliero sotto 25.000 $ | non applicata al passato, come dicono le regole |
+
+## Letture sulla seconda nota (scritte alle 19:00 UTC, prima del controllo e di ogni rendimento)
+
+20. **«Stesso simbolo»** fra le due fonti: senza segni e con la privilegiata scritta allo stesso modo («AI PRC» = «AI$C»; unità «=» = «U»). Vista la differenza di scrittura il 12/3/2020 (giorno di prova).
+21. **Controllo (b)**: pause distinte (simbolo, giorno, ora), righe ripetute contate una volta; le quote si contano su tutte le pause delle 30 sedute messe insieme, nei due versi. Se anche una sola delle 30 sedute resta senza elenco dopo quattro tentativi, il controllo non è passato e lo decide la sessione. Il programma non calcola le quote prima che lo scarico sia completo.
+22. **Tentativi** «in ore diverse»: la stessa seduta si riprova dopo almeno un'ora.
+23. **Preparazione prima del controllo** (eventi, barre, titoli a caso, aste): chiesta dalla sessione; non calcola rendimenti. Il motore si rifiuta di partire senza controllo passato.

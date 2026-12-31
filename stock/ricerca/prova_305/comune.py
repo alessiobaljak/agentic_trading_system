@@ -1,5 +1,5 @@
 """Prova 305: percorsi, sedute, pause, serie giornaliere, universo, richieste ad Alpaca (solo lettura dei dati, al massimo 40 al minuto). Nessun rendimento qui.
-La scelta sulle pause (AMBIGUITA.md, A0) sta in SCELTA_PAUSE.txt: `LUDP` (regola scritta) oppure `LUDP+M`. Senza il file, eventi e motore non partono."""
+La scelta sulle pause sta in SCELTA_PAUSE.txt: `LUDP+M` (seconda nota della sessione)."""
 import re, time
 from pathlib import Path
 import numpy as np, pandas as pd, requests
@@ -44,12 +44,41 @@ def pause(quali):
     return pd.concat(L, ignore_index=True) if L else pd.DataFrame()
 
 
+MERCATI = {"Nasdaq": "Q", "NYSE": "N", "NYSE American": "A", "NYSE Arca": "P", "Cboe BZX": "Z"}
+
+
+def come_alpaca(s):
+    """I simboli della borsa di New York («AGM A», «AI PRC») scritti come Alpaca («AGM.A», «AI$C»)."""
+    s = s.strip().upper()
+    s = re.sub(r" PR(?=[A-Z]?$)", "$", s)
+    return re.sub(r" (?=[A-Z]+$)", ".", s)
+
+
+def nudo(s):
+    """Simbolo senza segni, per confrontare le due fonti: «AI PRC», «AI$C», «AI-C» -> AIC; unità «=» = «U»."""
+    s = re.sub(r"[ .\-]PR(?=[A-Z]?$)", " ", s.strip().upper()).replace("=", "U")
+    return re.sub(r"[^A-Z0-9]", "", s)
+
+
+def pause_ny():
+    d = pd.concat([pd.read_csv(f, keep_default_na=False, dtype=str) for f in sorted((C / "ny").glob("*.csv"))], ignore_index=True)
+    d = d[d.Reason == "LULD pause"]
+    return pd.DataFrame(dict(g=pd.to_datetime(d["Halt Date"]), IssueSymbol=d.Symbol.map(come_alpaca), IssueName=d.Name, Mkt=d.Exchange.map(MERCATI).fillna(""), HaltTime=d["Halt Time"],
+                             ResumptionDate=d["Resume Date"], ResumptionTradeTime=d["NYSE Resume Time"]))
+
+
+def pause_nasdaq():
+    """Pausa di volatilità nell'archivio di Nasdaq: `LUDP` più `M` dei titoli non Nasdaq."""
+    p, m = pause("LUDP"), pause("M")
+    return pd.concat([p, m[m.Mkt != "Q"]] if len(m) else [p], ignore_index=True)
+
+
 def pause_della_prova():
-    p = pause("LUDP")
-    if scelta() == "LUDP+M":
-        m = pause("M")
-        p = pd.concat([p, m[m.Mkt != "Q"]], ignore_index=True)
-    return p
+    """2016-2018 dall'archivio di Nasdaq, 2019-2024 dall'elenco della borsa di New York (seconda nota della sessione)."""
+    if scelta() != "LUDP+M":
+        raise SystemExit("la seconda nota chiede LUDP+M")
+    n, y = pause_nasdaq(), pause_ny()
+    return pd.concat([n[n.g < "2019-01-01"], y], ignore_index=True)
 
 
 FONDI = re.compile(r"\bETFs?\b|\bETNs?\b|\bFunds?\b|\bFd\b|Exchange[- ]Traded|ProShares|Direxion|iShares|\bSPDR\b|PowerShares|VelocityShares|\biPath\b|MicroSectors|GraniteShares|"
@@ -58,14 +87,14 @@ FONDI = re.compile(r"\bETFs?\b|\bETNs?\b|\bFunds?\b|\bFd\b|Exchange[- ]Traded|Pr
 
 def ordinaria(simbolo, nome, mercato):
     """Azione ordinaria dal nome e dal simbolo (AMBIGUITA.md, punto 14)."""
-    if nome and FONDI.search(nome):
+    if not re.fullmatch(r"[A-Z]{1,5}(\.[A-Z])?", simbolo) or nome and FONDI.search(nome):
         return False
     if re.search(r"[$=+^\-]|\.(U|UN|WS|W|R|RT)$|\.WS", simbolo):
         return False
     return not (mercato == "Q" and len(simbolo) == 5 and simbolo[-1] in "WRUPONMZ")
 
 
-def serie(giorni):
+def serie(giorni, tieni=None):
     """Barre giornaliere complete con correggi() sui titoli dell'elenco, solo le righe dei giorni chiesti. Colonne in più: k (corretto/grezzo) e, della riga prima della stessa serie,
     data_prima, c_r_prima, med_prima (mediana a 20 sedute degli scambi in dollari). Nomi di serie tenuti come categorie: la memoria resta sotto i 4 GB."""
     p = pd.read_parquet(SC.BARRE, columns=["col", "simbolo", "data", "o_a", "c_a", "c_r", "dollari"], read_dictionary=["col", "simbolo"]).sort_values(["col", "data"], ignore_index=True)
@@ -85,6 +114,8 @@ def serie(giorni):
     p["data_prima"] = p.data.shift().where(stessa)
     p["c_r_prima"] = p.c_r.shift().where(stessa)
     p = p[p.data.isin(giorni)]
+    if tieni is not None:
+        p = p[tieni(p)]
     return p.astype({"col": str, "simbolo": str}).reset_index(drop=True)
 
 

@@ -1,50 +1,38 @@
-# Prova 305: comprare alla ripresa dopo una pausa al ribasso. Rapporto PARZIALE (31 dicembre 2026, 17:10 UTC)
+# Prova 305: comprare alla ripresa dopo una pausa al ribasso. Rapporto PARZIALE (31 dicembre 2026, 19:00 UTC)
 
 ## Riepilogo
-**Nessun risultato ancora: nessun rendimento vero calcolato, `varianti.csv` non esiste ancora, l'esame non è stato fatto.**
-Lo scarico degli elenchi di Nasdaq è in corso e molto più lento del previsto (il sito rifiuta spesso): 46 sedute su 2.264. I programmi sono pronti e provati con prezzi inventati.
+**Nessun risultato: nessun rendimento calcolato, `varianti.csv` non esiste, controllo dei dati ed esame non fatti.** Preparati i dati 2019-2024 (e 46 sedute del 2016); scarico di Nasdaq in corso.
 
 ## La prova come è scritta
-`REGOLE.md`, compresa la nota della sessione. Letture scelte in `AMBIGUITA.md`.
+`REGOLE.md` con le due note della sessione. Letture in `AMBIGUITA.md`. `SCELTA_PAUSE.txt` = `LUDP+M`.
+
+## Conteggi (nessun rendimento)
+* Titoli-giorno con pausa 16.928; azioni ordinarie 12.445; con serie 7.720; ammessi dal filtro del giorno prima 2.014.
+* Eventi al ribasso 629: 2016 4 (solo 46 sedute), 2019 19, 2020 206, 2021 128, 2022 95, 2023 79, 2024 98. Nel 2019-2024 nessun anno sotto 15. 2016-2018 da contare.
+* Senza asta di chiusura 4, senza asta d'apertura dopo 6. Titoli a caso: 382 sedute, tutte con 20.
 
 ## Problemi
-1. **Bloccante, da decidere prima del primo rendimento.** Sull'archivio di Nasdaq la causa `LUDP` c'è solo per i titoli del Nasdaq; le pause degli altri (New York, Arca, BATS, American) hanno causa `M` (12/3/2020: 769 righe `LUDP` tutte Nasdaq, 606 righe `M`). La regola «Pausa = causa `LUDP`» lascia fuori quei titoli.
-   Proposta: `LUDP` più `M` con mercato diverso da `Q`. La scelta si scrive in `SCELTA_PAUSE.txt` (`LUDP` oppure `LUDP+M`); senza il file i programmi degli eventi e del conto non partono.
-2. **Alto.** Il sito di Nasdaq rifiuta (403 o una pagina di protezione) anche con una richiesta ogni 30-47 secondi. In 72 minuti: 46 sedute. Al ritmo visto servono da 2 a 6 giorni di lavoro continuo, contro le 4 ore previste, e non è certo che si arrivi al 98%. Nessun trucco usato per passare.
-   Fatto utile: l'elenco della borsa di New York, già scaricato per intero (2019-2024, 49.269 righe), contiene anche le pause dei titoli del Nasdaq e delle altre borse. Proposta (non eseguita, cambia le regole): 2019-2024 dalla borsa di New York, Nasdaq solo per il 2016-2018 (754 sedute).
+1. **Bloccante, da decidere prima che lo scarico finisca e prima del controllo.** L'elenco della borsa di New York non ha pause «LULD» prima del 23 agosto 2019 (162 sedute del 2019). Sei delle 30 sedute del controllo stanno lì (24/1, 5/3, 2/5, 6/5, 14/6, 29/7/2019): il verso Nasdaq verso New York con ogni probabilità non passa, e la seconda nota non ammette un terzo tentativo. Mancano anche gli eventi di gennaio-agosto 2019.
+   Proposta: quelle 162 sedute da Nasdaq, e il controllo (b) solo su sedute dal 23/8/2019.
+2. **Alto.** Nasdaq rifiuta spesso: ultimo elenco preso alle 18:06 UTC; 46 sedute su 754 del 2016-2018, 22 su 30 del controllo. Tempo per finire non prevedibile (giorni).
+3. **Medio.** `barre_complete.parquet` non ha molte società con pause (21% dei titoli-giorno con almeno 3 $ e 2 milioni scambiati quel giorno; per esempio SAVA). Su 100 presi a caso solo 3 avrebbero passato il filtro del giorno prima, 28 non avevano 20 sedute: effetto stimato circa 2% degli ammessi.
+4. **Basso.** Un evento (TLSA, 30/7/2020) ha un fattore di correzione notturno di 2,5: da controllare prima del calcolo (tocca solo la V3).
 
-## Implementazione (file in `stock/ricerca/prova_305/`, niente salvato in git)
-* `scarica_pause.py`: scarico, riprende da dove era. `controllo.py`: i due controlli (98% e 95%).
-* `comune.py`, `eventi.py` (passi `giorni`, `minuti`, `scegli`, `caso`, `aste`), `motore.py` (tre versioni, SPY, esame, anche con giorni efficaci veri, rimescolato, registro).
-* `test_motore.py`: 5 controlli su dati inventati, passati. Giro completo dei programmi su pochi giorni del febbraio 2016 con prezzi inventati: arriva in fondo.
+## Implementazione (`stock/ricerca/prova_305/`, niente salvato in git)
+`scarica_pause.py`, `controllo.py`, `comune.py`, `eventi.py`, `motore.py`, `test_motore.py` (7 controlli su dati inventati, passati). Lettura dei dati del motore provata sui dati veri senza rendimenti: 2,8 GB.
 
-## Versioni provate
+## Versioni provate, risultati per versione e per anno, sensibilità
 Nessuna.
 
-## Risultati per versione e per anno; sensibilità alle versioni vicine
-Non ci sono.
-
-## Controllo dei dati
-Provvisorio e non valido finché lo scarico non finisce: sedute con elenco 2% (serve il 98%); il confronto del 95% con New York non è ancora possibile (nessun giorno 2019-2024 di Nasdaq).
-
-## Anomalie e possibili errori
-* Nei giorni di febbraio 2016 provati, pochi titoli con pausa passano il filtro (4 titoli-giorno ammessi, nessun evento). I titoli senza serie in quei giorni erano tutti sotto 3 $ o sotto 2 milioni di scambi. La soglia di 300 eventi (15 l'anno) va contata: non è verificata.
-* `barre_complete.parquet` comincia il 4/1/2016: eventi possibili da febbraio 2016.
-* `dati/p305/pause_M/` tiene anche le righe `M` (l'incarico diceva di ridurre alle `LUDP`): servono per non rifare lo scarico se la scelta cambia; il segnale oggi non le legge.
-
-## Versioni non previste che proporrei (non eseguite)
+## Versioni non previste che proporrei
 Nessuna.
 
 ## Domande aperte
-1. Pausa = solo `LUDP`, o anche `M` sui titoli non Nasdaq?
-2. Si aspetta lo scarico di Nasdaq per giorni, o si usa l'elenco di New York per il 2019-2024?
+Gennaio-agosto 2019: si scarica da Nasdaq e si sposta il controllo dal 23/8/2019?
 
 ## Come riprendere
-Da `/home/user/agentic_trading_system`:
-1. Lo scarico: `pgrep -af prova_305.scarica_pause`; se non gira, `PYTHONDONTWRITEBYTECODE=1 setsid nohup python3 -m stock.ricerca.prova_305.scarica_pause >/dev/null 2>&1 &`. Diario: `stock/ricerca/dati/p305/diario.txt`. Si ferma da solo dopo tre giorni di borsa di fila senza elenco.
-2. `python3 -m stock.ricerca.prova_305.controllo` (scrive `controllo.json` quando le sedute sono almeno il 98%; se non passa, la prova è non misurabile).
-3. Scrivere `SCELTA_PAUSE.txt`, poi `python3 -m stock.ricerca.prova_305.eventi giorni`, `minuti`, `scegli`, `caso`, `aste`.
-4. `python3 -m stock.ricerca.prova_305.motore`.
+Da `/home/user/agentic_trading_system`, quando il diario (`stock/ricerca/dati/p305/diario.txt`) dice «SCARICO COMPLETO»: `python3 -m stock.ricerca.prova_305.controllo`; poi `eventi giorni`, `minuti`, `scegli`, `caso`, `aste`; poi `python3 -m stock.ricerca.prova_305.motore`.
+Se lo scarico non gira (`pgrep -af prova_305.scarica_pause`): `PYTHONDONTWRITEBYTECODE=1 setsid nohup python3 -m stock.ricerca.prova_305.scarica_pause >/dev/null 2>&1 &`.
 
 ## Non verificato
-Frequenza vera dei rifiuti nelle prossime ore; numero degli eventi; memoria e tempo dei passi sugli anni interi (le barre giornaliere arrivano a 2,7-3,1 GB); aste e barre al minuto provate solo su pochi titoli; il rimescolato e l'esame solo su prezzi inventati.
+Controllo dei dati; eventi 2016-2018; conto, esame e rimescolato provati solo con prezzi inventati.

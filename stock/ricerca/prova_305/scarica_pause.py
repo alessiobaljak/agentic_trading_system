@@ -1,10 +1,11 @@
-"""Prova 305: scarico degli elenchi delle pause (Nasdaq, un giorno di borsa per richiesta, una ogni 6 secondi; borsa di New York, un anno per richiesta). Riprende da dove era.
-Ritmo: al massimo una richiesta ogni 6 secondi (si parte da 30 e si rallenta a ogni rifiuto, fino a 60). Lancio staccato:  cd /home/user/agentic_trading_system && PYTHONDONTWRITEBYTECODE=1 setsid nohup python3 -m stock.ricerca.prova_305.scarica_pause >/dev/null 2>&1 &
-Si tengono le righe `LUDP` (pause/AAAA-MM-GG.csv) e, a parte e NON usate dal segnale, le righe `M` (pause_M/): la scelta su `M` è aperta (AMBIGUITA.md). Il resto si butta subito.
-Rifiuto (403 o una pagina al posto dell'elenco): si aspetta e si riprova al massimo tre volte per giorno di borsa (il conto resta fra un lancio e l'altro). Diario: dati/p305/diario.txt."""
+"""Prova 305: scarico degli elenchi delle pause, ordine della seconda nota: borsa di New York (2019-2024, già fatto), poi da Nasdaq prima le 30 sedute del controllo (2019-2024, seme 305) e poi le 754 del 2016-2018.
+Riprende da dove era. Una richiesta ogni 30-60 secondi. Rifiuto (403 o una pagina al posto dell'elenco): si aspetta 10 minuti, dopo tre di fila 20; la stessa seduta si riprova in un'altra ora, quattro volte in tutto.
+Lancio staccato:  cd /home/user/agentic_trading_system && PYTHONDONTWRITEBYTECODE=1 setsid nohup python3 -m stock.ricerca.prova_305.scarica_pause >/dev/null 2>&1 &
+Si tengono le righe `LUDP` (pause/) e `M` (pause_M/); valgono tutte e due. Diario: dati/p305/diario.txt; alla fine scrive «SCARICO COMPLETO»."""
 import csv, fcntl, io, json, re, sys, time, html
 from datetime import datetime, timezone
 from pathlib import Path
+import numpy as np
 import requests
 
 D = Path("/home/user/agentic_trading_system/stock/ricerca/dati")
@@ -12,8 +13,9 @@ C = D / "p305"
 NQ = "https://www.nasdaqtrader.com/rss.aspx"
 NY = "https://www.nyse.com/api/trade-halts/historical/download"
 TESTA = {"User-Agent": "ricerca-azioni"}
-PASSO, ATTESE, TENTATIVI = 6.0, (600, 1800, 3600), 4          # il primo tentativo più tre riprove, sempre più distanti
-passo = [30.0]                                                # il ritmo vero: mai meno di PASSO; più lento a ogni rifiuto, di poco più veloce dopo 100 elenchi di fila (mai sotto 6 s)
+TENTATIVI, ORE_DIVERSE = 4, 3600                              # quattro per seduta, ad almeno un'ora uno dall'altro
+BREVE, LUNGA = 600, 1200                                      # attesa dopo un rifiuto; dopo tre di fila
+passo = [30.0]                                                # secondi fra due richieste: da 30 a 60
 CAMPI = ["IssueSymbol", "IssueName", "Mkt", "ReasonCode", "PauseThresholdPrice", "HaltDate", "HaltTime", "ResumptionDate", "ResumptionQuoteTime", "ResumptionTradeTime"]
 _ultima = [0.0]
 
@@ -64,6 +66,12 @@ def borsa_di_new_york():
         diario(f"borsa di New York {anno}: {len(righe)} righe")
 
 
+def sedute_del_controllo(S):
+    """Le 30 sedute del 2019-2024 del controllo (seconda nota: a caso, seme 305)."""
+    x = [g for g in S if g >= "2019-01-01"]
+    return sorted(x[i] for i in np.random.default_rng(305).choice(len(x), 30, replace=False))
+
+
 def main():
     for x in ("pause", "pause_M", "ny"):
         (C / x).mkdir(parents=True, exist_ok=True)
@@ -74,47 +82,51 @@ def main():
         print("lo scarico gira già"); return
     fc = C / "tentativi.json"
     T = json.loads(fc.read_text()) if fc.exists() else {}
+    T = {g: [time.time()] * v if isinstance(v, int) else v for g, v in T.items()}          # prima si teneva solo il conto
     S = sedute()
-    da_fare = [g for g in S if not (C / "pause" / f"{g}.csv").exists()]
-    diario(f"parte: {len(S)} sedute, mancano {len(da_fare)}")
+    prove, vecchie = sedute_del_controllo(S), [g for g in S if g < "2019-01-01"]
+    coda = prove + vecchie
+    fatta = lambda g: (C / "pause" / f"{g}.csv").exists()
+    diario(f"parte (seconda nota): 30 sedute del controllo, mancano {sum(not fatta(g) for g in prove)}; {len(vecchie)} del 2016-2018, mancano {sum(not fatta(g) for g in vecchie)}")
     borsa_di_new_york()
-    di_fila = fatte = buoni = 0
-    for g in da_fare:
-        while T.get(g, 0) < TENTATIVI:
-            try:
-                r = chiedi(NQ, {"feed": "tradehalts", "haltdate": g[5:7] + g[8:10] + g[:4]})
-                righe = leggi_rss(r.content.decode("utf-8-sig", "replace")) if r.status_code == 200 else None
-                esito = r.status_code if righe is not None else f"{r.status_code}, {r.headers.get('content-type')}, {len(r.content)} byte, comincia: {' '.join(r.text[:250].split())!r}"
-            except requests.RequestException as e:
-                righe, esito = None, type(e).__name__
-            if righe is not None:
-                buoni += 1
-                if buoni % 100 == 0:
-                    passo[0] = max(PASSO, passo[0] / 1.2); diario(f"ritmo: una richiesta ogni {passo[0]:.0f} secondi")
-                break
-            buoni, passo[0] = 0, min(60.0, passo[0] * 1.25)
-            diario(f"ritmo: una richiesta ogni {passo[0]:.0f} secondi, dopo un rifiuto")
-            T[g] = T.get(g, 0) + 1; fc.write_text(json.dumps(T))
-            diario(f"{g}: niente elenco ({esito}), tentativo {T[g]} di {TENTATIVI}")
-            if T[g] < TENTATIVI:
-                time.sleep(ATTESE[T[g] - 1])
-        else:
-            righe = None
+    di_fila = buoni = 0
+    detto = all(map(fatta, prove))
+    while True:
+        aperte = [g for g in coda if not fatta(g) and len(T.get(g, [])) < TENTATIVI]
+        if not aperte:
+            break
+        pronte = [g for g in aperte if time.time() - max(T.get(g, [0])) >= ORE_DIVERSE]
+        if not pronte:
+            time.sleep(min(600, max(5, min(max(T[g]) for g in aperte) + ORE_DIVERSE - time.time()))); continue
+        g = pronte[0]
+        try:
+            r = chiedi(NQ, {"feed": "tradehalts", "haltdate": g[5:7] + g[8:10] + g[:4]})
+            righe = leggi_rss(r.content.decode("utf-8-sig", "replace")) if r.status_code == 200 else None
+            esito = r.status_code if righe is not None else f"{r.status_code}, {r.headers.get('content-type')}, {len(r.content)} byte"
+        except requests.RequestException as e:
+            righe, esito = None, type(e).__name__
         if righe is None:
-            di_fila += 1
+            T.setdefault(g, []).append(time.time()); fc.write_text(json.dumps(T))
+            buoni, di_fila, passo[0] = 0, di_fila + 1, min(60.0, max(30.0, passo[0] * 1.25))
+            attesa = LUNGA if di_fila >= 3 else BREVE
+            diario(f"{g}: niente elenco ({esito}), tentativo {len(T[g])} di {TENTATIVI}; aspetto {attesa // 60} minuti, poi una richiesta ogni {passo[0]:.0f} secondi")
             if di_fila >= 3:
-                diario("tre giorni di fila senza elenco: il programma si ferma"); return
-            continue
-        di_fila = 0
+                di_fila = 0
+            time.sleep(attesa); continue
+        di_fila, buoni = 0, buoni + 1
+        if buoni % 100 == 0:
+            passo[0] = max(30.0, passo[0] / 1.2); diario(f"ritmo: una richiesta ogni {passo[0]:.0f} secondi")
         fuori = [x for x in righe if x.get("HaltDate") != f"{g[5:7]}/{g[8:10]}/{g[:4]}"]
         if fuori:
             diario(f"{g}: {len(fuori)} righe con un'altra data")
         scrivi(C / "pause_M" / f"{g}.csv", CAMPI, [x for x in righe if x.get("ReasonCode") == "M"])
         scrivi(C / "pause" / f"{g}.csv", CAMPI, [x for x in righe if x.get("ReasonCode") == "LUDP"])          # per ultimo: segna il giorno fatto
-        fatte += 1
-        if fatte % 100 == 0 or not righe:
-            diario(f"{g}: fatte {fatte} di {len(da_fare)} di questo lancio (righe del giorno {len(righe)})")
-    diario(f"fine: sedute con elenco {sum((C / 'pause' / f'{g}.csv').exists() for g in S)} di {len(S)}")
+        if not detto and all(map(fatta, prove)):
+            detto = True; diario("SEDUTE DEL CONTROLLO COMPLETE (30 di 30)")
+        n = sum(map(fatta, coda))
+        if n % 100 == 0 or not righe:
+            diario(f"{g}: in coda fatte {n} di {len(coda)} (righe del giorno {len(righe)})")
+    diario(f"SCARICO COMPLETO: controllo {sum(map(fatta, prove))} di 30, 2016-2018 {sum(map(fatta, vecchie))} di {len(vecchie)}; le mancanti hanno finito i {TENTATIVI} tentativi")
 
 
 if __name__ == "__main__":

@@ -1,33 +1,42 @@
-"""Prova 305, controllo dei dati prima di ogni rendimento (nota della sessione): elenchi per almeno il 98% delle sedute 2016-2024; almeno il 95% delle pause `LUDP` di Nasdaq 2019-2024 presenti nell'elenco
-della borsa di New York (stesso simbolo e giorno). Uso: python3 -m stock.ricerca.prova_305.controllo   (si può lanciare a scarico in corso: dice «provvisorio»)."""
-import json, re
-import pandas as pd
+"""Prova 305, controllo dei dati prima di ogni rendimento (seconda nota della sessione, al posto di quello della prima): (a) elenchi di Nasdaq per almeno il 98% delle sedute 2016-2018; (b) su 30 sedute del
+2019-2024 (seme 305) almeno il 95% delle pause di Nasdaq è anche nell'elenco di New York e almeno il 95% di quelle di New York è in quello di Nasdaq (stesso simbolo, giorno e ora entro 2 minuti).
+Senza terzo tentativo. Uso: python3 -m stock.ricerca.prova_305.controllo   (a scarico in corso scrive controllo_provvisorio.json senza le quote: non si guarda a metà)."""
+import json
+import numpy as np, pandas as pd
 from stock.ricerca.prova_305 import comune as K
+from stock.ricerca.prova_305.scarica_pause import sedute_del_controllo
+
+
+def quota(a, b):
+    """Quante righe di a hanno in b una pausa con stesso giorno e simbolo e ora entro 2 minuti (righe vere o false)."""
+    per = {k: v.to_numpy() for k, v in b.groupby(["g", "s"]).sec}
+    return pd.Series([bool(len(per.get((r.g, r.s), [])) and np.abs(per[(r.g, r.s)] - r.sec).min() <= 120) for r in a.itertuples()], index=a.index, dtype=bool)
+
+
+def pronte(d):
+    d = d.assign(s=d.IssueSymbol.map(K.nudo), sec=pd.to_timedelta(d.HaltTime, errors="coerce").dt.total_seconds())
+    return d.drop_duplicates(["g", "s", "sec"])[["g", "s", "sec"]]
 
 
 def main():
-    S = K.sedute()
-    fatti = [g for g in S if (K.C / "pause" / f"{g:%Y-%m-%d}.csv").exists()]
-    out = {"sedute": len(S), "con_elenco": len(fatti), "quota_sedute": round(len(fatti) / len(S), 4), "finito": len(fatti) / len(S) >= 0.98}
-    ny = pd.concat([pd.read_csv(f, keep_default_na=False, dtype=str) for f in sorted((K.C / "ny").glob("*.csv"))], ignore_index=True)
-    ny["g"] = pd.to_datetime(ny["Halt Date"])
-    nq = K.pause("LUDP")
-    if len(nq):
-        nq = nq[nq.g >= "2019-01-01"]
-        pulisci = lambda s: re.sub(r"[^A-Z0-9]", "", s.upper())
-        x = nq[["g", "IssueSymbol"]].drop_duplicates()
-        luld = ny[ny.Reason.str.contains("LULD", case=False)]
-        for nome, tab, f in (("luld", luld, str.upper), ("qualunque_causa", ny, str.upper), ("luld_senza_segni", luld, pulisci)):
-            chiavi = set(zip(tab.g, tab.Symbol.map(f)))
-            ok = pd.Series([(g, f(s)) in chiavi for g, s in zip(x.g, x.IssueSymbol)], index=x.index)
-            out[nome] = round(float(ok.mean()), 4) if len(x) else None
-            if nome == "luld" and len(x):
-                out["per_anno"] = {int(a): [int(len(v)), round(float(v.mean()), 4)] for a, v in ok.groupby(x.g.dt.year)}
-        out["coppie_2019_2024"] = int(len(x))
-    out["righe_LUDP"] = int(len(K.pause("LUDP")))
-    out["passa"] = bool(out["finito"] and out.get("luld", 0) and out["luld"] >= 0.95)
-    (K.QUI / ("controllo.json" if out["finito"] else "controllo_provvisorio.json")).write_text(json.dumps(out, indent=1))
-    print(json.dumps(out))
+    S = [f"{g:%Y-%m-%d}" for g in K.sedute()]
+    fatta = lambda g: (K.C / "pause" / f"{g}.csv").exists()
+    vecchie, prove = [g for g in S if g < "2019-01-01"], sedute_del_controllo(S)
+    finito = (K.C / "diario.txt").read_text().count("SCARICO COMPLETO") > 0
+    out = {"sedute_2016_2018": len(vecchie), "con_elenco": sum(map(fatta, vecchie)), "quota_sedute": round(sum(map(fatta, vecchie)) / len(vecchie), 4),
+           "sedute_del_controllo_con_elenco": sum(map(fatta, prove)), "sedute_del_controllo": prove, "finito": finito}
+    if finito:
+        giorni = [pd.Timestamp(g) for g in prove if fatta(g)]
+        n, y = K.pause_nasdaq(), K.pause_ny()
+        n, y = pronte(n[n.g.isin(giorni)]), pronte(y[y.g.isin(giorni)])
+        ny_ok, yn_ok = quota(n, y), quota(y, n)
+        out.update(pause_nasdaq=len(n), pause_new_york=len(y), nasdaq_in_new_york=round(float(ny_ok.mean()), 4), new_york_in_nasdaq=round(float(yn_ok.mean()), 4),
+                   per_seduta={f"{g:%Y-%m-%d}": [int((n.g == g).sum()), int(ny_ok[n.g == g].sum()), int((y.g == g).sum()), int(yn_ok[y.g == g].sum())] for g in giorni})
+        out["passa"] = bool(out["quota_sedute"] >= 0.98 and len(giorni) == 30 and out["nasdaq_in_new_york"] >= 0.95 and out["new_york_in_nasdaq"] >= 0.95)
+    else:
+        out["passa"] = False
+    (K.QUI / ("controllo.json" if finito else "controllo_provvisorio.json")).write_text(json.dumps(out, indent=1))
+    print({k: v for k, v in out.items() if k not in ("per_seduta", "sedute_del_controllo")})
 
 
 if __name__ == "__main__":
