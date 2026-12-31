@@ -285,7 +285,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 265 | La strategia della paura a breve con titoli di Stato al posto dei contanti | no | B (12,6% contro 14,4% l'anno: i titoli di Stato rendono come i contanti e scendono di più) | non aperto |
 | 266 | Meno borsa quando tutti i settori si muovono insieme, di più quando si slegano | no | B, E (10,1% contro 14,4% l'anno con la stessa discesa: l'avviso arriva quando il crollo è già avvenuto) | non aperto |
 | 267 | Comprare le casse di risparmio appena diventate società per azioni | no | B (11,4% contro 14,6% l'anno: banche prese a caso rendono di più) | non aperto |
-| 268 | Comprare prima quello che i fondi di settore a pesi uguali devono ricomprare ogni tre mesi | in corso | in calcolo | non aperto |
+| 268 | Comprare prima quello che i fondi di settore a pesi uguali devono ricomprare ogni tre mesi | no | D, E (16,3% contro 14,4% l'anno e discesa minore, ma perde nel 2018 e nel 2022 e tre cambi su 35 fanno quasi tutto il guadagno) | non aperto |
 | 269 | Comprare le azioni seguite dagli stessi analisti di quelle appena salite | no | F (i nomi degli analisti non ci sono gratis; giudizi solo per 6 società uscite dalla borsa su 234) | non aperto |
 | 270 | Comprare i settori che vendono ai settori appena saliti | no | B (11,4% contro 14,6% l'anno: scegliere i settori a caso è lo stesso) | non aperto |
 | 271 | Comprare chi è salito nel mese fra le azioni grandi più scambiate, e vendere chi è sceso | no | C (13,3% contro 15,3% l'anno, discesa −27,7% contro −33,7%) | non aperto |
@@ -304,8 +304,11 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 284 | Vendere le società che pagano in azioni, nei giorni in cui i dipendenti possono venderle | no | B (+143% contro +240% in nove anni: in quei giorni le azioni salgono invece di scendere) | non aperto |
 | 285 | Vendere le società entrate in borsa dalla porta di servizio (fuse con una società veicolo) | no | D (21,5% contro 14,6% l'anno e un solo anno in perdita; discesa peggiore di un soffio e una probabilità a 0,7995 su 0,80; il prestito vero di questi titoli non si conosce) | non aperto |
 | 286 | Comprare le società che non cambiano il testo del bilancio | no | F (stessa idea della 25, già provata: non rifatta) | non aperto |
-| 287 | Vendere le azioni che si fermano nella settimana prima dei conti | in corso | in calcolo | non aperto |
+| 287 | Vendere le azioni che si fermano nella settimana prima dei conti | no | B (9,7% contro 14,7% l'anno: le azioni ferme prima dei conti salgono invece di scendere) | non aperto |
 | 288 | Comprare le società che spendono di più per farsi ascoltare a Washington | in corso | in calcolo | non aperto |
+| 289 | Vendere le azioni dove chi scommette al ribasso impiegherebbe molti giorni a uscire | no | F (stessa misura della 22, già provata: non rifatta) | non aperto |
+| 290 | Comprare le grandi su cui quasi nessuno scommette al ribasso | no | F (stessa misura della 22, già provata: non rifatta) | non aperto |
+| 291 | Comprare chi spende molto in ricerca rispetto a quanto vale in borsa | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

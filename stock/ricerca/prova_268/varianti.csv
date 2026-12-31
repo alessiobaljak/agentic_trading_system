@@ -2,3 +2,11 @@ ora_utc,prova,variante,parametri,scala_di_tempo,giorni,operazioni,misure,esito,n
 2026-12-31T01:10:41+00:00,268,V1,"entrata lunedì dopo il secondo venerdì; uscita terzo venerdì",1 giorno,0,0,,non eseguita,"fermata sui dati prima di ogni rendimento (AMBIGUITA.md)"
 2026-12-31T01:10:41+00:00,268,V2,"entrata mercoledì prima del terzo venerdì; uscita terzo venerdì",1 giorno,0,0,,non eseguita,"fermata sui dati prima di ogni rendimento (AMBIGUITA.md)"
 2026-12-31T01:10:41+00:00,268,V3,"rovesciata; dal terzo venerdì alla quinta seduta dopo",1 giorno,0,0,,non eseguita,"fermata sui dati prima di ogni rendimento (AMBIGUITA.md)"
+2026-12-31T10:08:23+00:00,268,V1,entrata lunedì dopo il secondo venerdì; uscita terzo venerdì,1 giorno,2264,700,annuo 0.1627; discesa -0.2921; sharpe 0.806; spy annuo 0.1441 discesa -0.3372,eseguita,"esame intero: no (t robusto 2.78 sotto 3; 2 anni in perdita (2018, 2022), al massimo 0); anni in perdita (somma o composto): [2018, 2022]"
+2026-12-31T10:08:23+00:00,268,V2,entrata mercoledì prima del terzo venerdì; uscita terzo venerdì,1 giorno,2264,700,annuo 0.1494; discesa -0.3409; sharpe 0.751; spy annuo 0.1441 discesa -0.3372,eseguita,"esame intero: no (t robusto 2.53 sotto 3; 2 anni in perdita (2018, 2022), al massimo 0); anni in perdita (somma o composto): [2018, 2022]"
+2026-12-31T10:08:23+00:00,268,V3,rovesciata; dal terzo venerdì alla quinta seduta dopo,1 giorno,2264,700,annuo 0.1506; discesa -0.3368; sharpe 0.750; spy annuo 0.1441 discesa -0.3372,eseguita,"esame intero: no (t robusto 2.41 sotto 3; 2 anni in perdita (2018, 2022), al massimo 0); anni in perdita (somma o composto): [2018, 2022]"
+2026-12-31T10:08:23+00:00,268,V1-info,"V1, prestito zero",1 giorno,2264,700,annuo 0.1634; discesa -0.2920; sharpe 0.809,informazione,fuori dalla lettura
+2026-12-31T10:08:23+00:00,268,V1-info,"V1, scarto 0,05%",1 giorno,2264,700,annuo 0.1584; discesa -0.2925; sharpe 0.785,informazione,fuori dalla lettura
+2026-12-31T10:08:23+00:00,268,V1-info,"V1, debito compensato dal ricavato",1 giorno,2264,700,annuo 0.1645; discesa -0.2916; sharpe 0.814,informazione,fuori dalla lettura
+2026-12-31T10:08:28+00:00,268,V1-controllo,"segnale rimescolato, 100 giri, seme 268",1 giorno,2264,0,passano 18 su 100; annuo mediano 0.1392,controllo,
+2026-12-31T10:08:28+00:00,268,V1-controllo,mesi finti,1 giorno,2264,0,veri 0.0122; finti -0.0040,controllo,

@@ -13154,9 +13154,18 @@
   {
    "numero": 268,
    "nome": "Comprare prima quello che i fondi di settore a pesi uguali devono ricomprare ogni tre mesi",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D, E (16,3% contro 14,4% l'anno e discesa minore, ma perde nel 2018 e nel 2022 e tre cambi su 35 fanno quasi tutto il guadagno)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -13989,6 +13998,50 @@
   {
    "numero": 287,
    "nome": "Vendere le azioni che si fermano nella settimana prima dei conti",
+   "esito": "no",
+   "perche": "B (9,7% contro 14,7% l'anno: le azioni ferme prima dei conti salgono invece di scendere)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 288,
+   "nome": "Comprare le società che spendono di più per farsi ascoltare a Washington",
    "esito": "in corso",
    "perche": "in calcolo",
    "motivi": [],
@@ -14026,8 +14079,96 @@
    }
   },
   {
-   "numero": 288,
-   "nome": "Comprare le società che spendono di più per farsi ascoltare a Washington",
+   "numero": 289,
+   "nome": "Vendere le azioni dove chi scommette al ribasso impiegherebbe molti giorni a uscire",
+   "esito": "no",
+   "perche": "F (stessa misura della 22, già provata: non rifatta)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 290,
+   "nome": "Comprare le grandi su cui quasi nessuno scommette al ribasso",
+   "esito": "no",
+   "perche": "F (stessa misura della 22, già provata: non rifatta)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
+   "con_numeri": false,
+   "riga_tabella": null,
+   "versione": null,
+   "sharpe": null,
+   "annuo": null,
+   "discesa": null,
+   "giorni_guadagno": null,
+   "giorni_n": null,
+   "giorni_nota": null,
+   "anni": {
+    "2016": null,
+    "2017": null,
+    "2018": null,
+    "2019": null,
+    "2020": null,
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null,
+    "2026": null
+   },
+   "parola_2025_26": "non aperto",
+   "promossa": false,
+   "chiuso": null,
+   "capitale": {
+    "iniziale": 10000.0,
+    "finale": null,
+    "profitto": null,
+    "dal": null,
+    "al": null
+   }
+  },
+  {
+   "numero": 291,
+   "nome": "Comprare chi spende molto in ricerca rispetto a quanto vale in borsa",
    "esito": "in corso",
    "perche": "in calcolo",
    "motivi": [],

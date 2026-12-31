@@ -21,7 +21,18 @@ Scritte il 31 dicembre 2026, 01:10 UTC, **prima di ogni rendimento** (nessun ren
 14. Mesi finti: terzo venerdì di gennaio, febbraio, aprile, maggio, luglio, agosto, ottobre e novembre, con r_i dal terzo venerdì dell'ultimo cambio vero; il primo possibile è aprile 2016.
 15. Segnale rimescolato: gli r_i si mescolano fra i titoli dello stesso fondo e cambio che hanno r; seme 268.
 
-## Dove starà ogni costo della scheda (nessuno ancora nel codice)
+## Letture aggiunte il 31 dicembre 2026 alle 08:17 UTC, prima di ogni rendimento (ripresa della prova)
+16. Abbinamento: prezzi da `barre_complete.parquet` più le serie scaricate che mancavano (le scaricate uguali a una di casa si scartano e il simbolo vecchio diventa un altro nome della stessa serie). Corretti due difetti del confronto fra nomi («A O Smith», apostrofo curvo, «Cos/Companies», «Rep»). Le righe a valore zero (diritti) restano senza simbolo. XOP 30/9/2023 è depositato due volte: le righe doppie si contano una volta. La stessa società su due serie conta una volta.
+17. Le «due probabilità»: (a) Sharpe della strategia sopra quello dello SPY degli stessi giorni; (b) la serie differenza strategia meno SPY con lo sconto per le 3 versioni. Tutte e due almeno 0,80.
+18. Esame intero: sulla serie giornaliera del conto oltre i contanti, con `giudizio()`. Un anno è in perdita se lo è con la somma dei giorni o col guadagno composto.
+19. SPY: rendimento totale di Yahoo, 100% del conto; si riporta al 100% alla chiusura di uscita di ogni cambio (commissioni contate). Si parte dal 4 gennaio 2016.
+20. Senza barra il giorno di entrata la posizione non si apre; senza barra il giorno di uscita si esce all'ultima chiusura, con lo scarto.
+21. Mesi finti: guadagno per evento = media dei rendimenti dei lunghi meno media dei corti, al prezzo di entrata e uscita, senza spese (accanto, al netto). Veri: 35 cambi (da giugno 2016); finti: 70 (da aprile 2016).
+22. Segnale rimescolato: il criterio 1 è quello intero sul conto (rendimento l'anno e discesa).
+23. Asta: il prezzo d'asta vale se sta entro il 10% dalla chiusura grezza della barra (serve a scartare un simbolo di un'altra società); altrimenti chiusura della barra con scarto 0,02% (le 100 più scambiate del giorno del segnale) o 0,05%.
+24. Prestito e interessi: per giorno di calendario su 360, sul valore alla chiusura della seduta prima. Sharpe: oltre i contanti, 252 giorni.
+
+## Dove sta ogni costo della scheda (codice: `conto.py`)
 | Voce | Dove |
 |---|---|
 | Commissione Alpaca 0 | nessuna voce |
@@ -34,7 +45,12 @@ Scritte il 31 dicembre 2026, 01:10 UTC, **prima di ogni rendimento** (nessun ren
 | Margine e chiusura forzata | controllo ogni giorno con le soglie della scheda (25% lunghi, 30% fondo, corti 30% o 100%) |
 | Adesione a operazioni volontarie 100 $ | non applicabile: posizioni di pochi giorni, nessuna adesione |
 
-## Stato: fermata sui dati
+Nel codice `conto.py`: commissioni per azione, SEC e FINRA in `spese_scambio` (anche sugli scambi di SPY); scarto in `Dati.prezzo`; prestito, interessi 6,75% e margine in `conta`; dividendi nei prezzi corretti e in SPY di Yahoo.
+
+## Stato: ripresa e conclusa il 31 dicembre 2026, 10:08 UTC
+Scarico finito, coperture sopra la soglia, conto calcolato (`RISULTATI.md`). Quanto segue è la storia del primo arresto.
+
+### Primo arresto (01:10 UTC)
 Il controllo delle aree ha bloccato un mio comando (`sed` che doveva modificare `scarica_barre.py` e poi lanciare scarico e abbinamento): ha letto il segno di maggiore dentro il testo come una scrittura in un'altra area.
 Il mandato dice di non rifare un comando bloccato con un altro strumento: il passo (scarico delle barre mancanti) è fermo.
 
