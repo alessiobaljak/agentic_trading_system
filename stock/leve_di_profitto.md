@@ -656,6 +656,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 284 (vendere chi paga i dipendenti in azioni, dopo i conti) **non passa il 2016-2024**: in quei giorni quei titoli salgono. Numeri in `REGISTRO.md`.
 * 282 (comprare dopo la pausa di borsa per crollo) **non misurabile** prima del 2020: nessun rendimento calcolato. Motivo in `REGISTRO.md`.
 * 287 (vendere le azioni ferme prima dei conti) **non passa il 2016-2024**: il segnale va al contrario. Numeri in `REGISTRO.md`.
+* 292 (grandi appena quotate prima dei fondi indice) **non passa il 2016-2024**: rende più dello SPY scendendo meno, ma ha tre anni in perdita e la probabilità è bassa. Numeri in `REGISTRO.md`.
 * 293 (reclami dei clienti alle banche) **non passa il 2016-2024**: il segnale non si distingue dal caso. Numeri in `REGISTRO.md`.
 * 291 (comprare chi spende molto in ricerca, coperti con lo SPY) **non passa il 2016-2024**: perde. Numeri in `REGISTRO.md`.
 * 268 (prima del ricambio dei fondi di settore a pesi uguali) **non passa il 2016-2024**: rende un po' più dello SPY, ma quasi tutto viene da tre cambi. Numeri in `REGISTRO.md`.

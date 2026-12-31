@@ -14294,9 +14294,18 @@
   {
    "numero": 292,
    "nome": "Comprare le grandi appena quotate prima che le comprino i fondi indice",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D, E (17,2% contro 14,4% l'anno, ma perde nel 2016, 2022 e 2023 e può essere fortuna)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
