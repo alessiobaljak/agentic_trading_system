@@ -1,0 +1,4 @@
+ora,versione,esito,operazioni,annuo,discesa,sharpe,spy_annuo,spy_discesa,t,prob_sharpe_spy,prob_differenza,giudizio,seme
+2026-12-31 20:04,V1,calcolata,598,-0.0288,-0.3544,-0.239,0.1459,-0.3372,-1.29,0.0,0.0,"esame intero: no (netto non positivo; t robusto -1.29 sotto 3; probabilita' con lo sconto per 3 versioni 0.00 sotto 0,80; 5 anni in perdita (2016, 2018, 2020, 2023, 2024), al massimo 0)",310
+2026-12-31 20:04,V2,calcolata,400,0.1292,-0.4468,0.63,0.1459,-0.3372,1.64,0.281,0.104,"esame intero: no (t robusto 1.64 sotto 3; probabilita' con lo sconto per 3 versioni 0.58 sotto 0,80; 2 anni in perdita (2018, 2022), al massimo 0)",310
+2026-12-31 20:04,V3,calcolata,599,0.1082,-0.3538,0.625,0.1459,-0.3372,1.78,0.231,0.0,"esame intero: no (t robusto 1.78 sotto 3; probabilita' con lo sconto per 3 versioni 0.55 sotto 0,80; 2 anni in perdita (2018, 2022), al massimo 0)",310

@@ -15132,9 +15132,18 @@
   {
    "numero": 310,
    "nome": "Comprare le società che inquinano di più e vendere quelle che inquinano meno, nello stesso settore",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (−2,9% contro 14,6% l'anno: fra chi inquina di più e di meno non c'è differenza)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -15172,7 +15181,7 @@
    "numero": 311,
    "nome": "Comprare le società che decidono di chiudere e restituire i soldi ai soci",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
