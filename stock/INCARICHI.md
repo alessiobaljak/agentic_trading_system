@@ -3,7 +3,8 @@ Dal 29 dicembre 2026, regola di pietra del proprietario (`REGOLE_COMUNI.md`, sez
 sessione principale quei risultati li ha visti: per questo gli incarichi sono scritti qui una volta sola e si copiano così come sono. Si cambiano solo le parti fra parentesi quadre.
 **Non si aggiunge mai**: risultati, lezioni, «questo tipo di idea perde», preferenze, idee nate da altre prove, file di stato. Unica aggiunta ammessa: un'idea del proprietario, con le sue parole.
 
-## Scout (strategy-scout)
+## Scout (strategy-scout-azioni, dal 31 dicembre 2026)
+Prima era strategy-scout, che ora è solo delle crypto (`REGOLE_COMUNI.md`, sezioni 5 e 5b). Se la sessione non vede l'agente si chiama un agente generico con l'incarico di leggere e seguire `.claude/agents/strategy-scout-azioni.md`.
 > Area **azioni americane** del repository /home/user/agentic_trading_system (non le crypto). Rispondi in italiano.
 > Cerca idee nuove di strategia con un perché forte, da ogni fonte (studi, libri, forum, video, dati mai usati, idee tue), da manuale e fuori dagli schemi, in ordine di guadagno atteso. Per ognuna scrivi le
 > regole prima di ogni calcolo in `/home/user/agentic_trading_system/stock/ricerca/prova_[NNN]/REGOLE.md`, numeri dal **[NNN]** in poi. Zero idee va bene, se non ce n'è una con un perché forte.
@@ -17,17 +18,18 @@ sessione principale quei risultati li ha visti: per questo gli incarichi sono sc
 > Le regole dicono: perché dovrebbe funzionare e la fonte; dato e disponibilità; universo; segnale con l'ora in cui è noto; entrata, uscita, quote, spese (`stock/README.md`); le versioni, poche, con una fissata;
 > la lettura scritta prima: criterio del proprietario, le due probabilità di battere lo SPY almeno 0,80 (`stock/README.md`; `stock/ricerca/prova_001/esame.py` con `contanti=`, `sharpe_versioni=`,
 > `n_versioni=` = **solo le versioni di questa prova**) e il segnale rimescolato (il criterio, cioè solo «più dello SPY degli stessi giorni con discesa non peggiore», passa al massimo in 5 giri su 100); se il segnale viene da un modello stimato, le regole dicono anche come si stima (metodo, punti di partenza, finestra) e cosa si fa quando è a un soffio dalla soglia; **l'esame intero, obbligatorio come il resto: al massimo un anno del 2016-2024 in perdita (guadagno contato oltre gli interessi sui contanti), t robusto da 3, probabilità da 0,80** (il proprietario: «1 anno in perdita lo possiamo accettare»; il giudizio lo dà `stock/ricerca/giudizio.py`); cosa deve succedere nel 2025-2026 per passare; cosa la farebbe fallire. Il conto di partenza è 10.000 $.
-> Vincoli: scrivi solo in `stock/ricerca/prova_[NNN]/`, percorsi assoluti; per la SEC lo User-Agent generico del codice (`ricerca-azioni contatto@example.com`), al massimo 2 richieste al secondo; nessuna registrazione, nessuna mail, nessun
+> Vincoli: scrivi solo in `stock/ricerca/prova_[NNN]/`, percorsi assoluti; per la SEC lo User-Agent generico del codice (`ricerca-azioni contatto@example.com`), al massimo 2 richieste al secondo **in tutto**, contando gli altri agenti che lavorano insieme (di solito 1 ciascuno); nessuna registrazione, nessuna mail, nessun
 > ordine, nessuna scrittura verso Alpaca, nessuna credenziale letta o stampata, nessun salvataggio in git, nessuna lettura della storia di git. Se un blocco ferma un comando, non aggirarlo con un altro strumento: scrivilo nel rapporto.
 > Rapporto: al massimo 20 righe.
 
-## Ricercatore (strategy-researcher)
+## Ricercatore (strategy-researcher-azioni, dal 31 dicembre 2026)
+Prima era strategy-researcher, che ora è solo delle crypto. Stessa regola se non si vede. **Il file dell'agente gli dice di controllare con `git log` che le regole siano salvate: nelle azioni la storia di git è bloccata, quindi vale l'incarico (le regole sono salvate, lo garantisce la sessione) e quel comando non si lancia.**
 > Area **azioni americane** del repository /home/user/agentic_trading_system (non le crypto). Rispondi in italiano.
 > Esegui la prova **[NNN]**: regole salvate in `stock/ricerca/prova_[NNN]/REGOLE.md`. Le ambiguità si chiudono prima di ogni rendimento, con la lettura più ovvia, in `AMBIGUITA.md` con l'ora; fermati se una
 > scelta cambierebbe la domanda, se un controllo dei dati fallisce o **se le regole citano risultati di altre prove o del 2025-2026**.
 > Leggi `stock/README.md` tutto (ogni costo scritto lì deve esserci nel calcolo: scrivi in `AMBIGUITA.md` dove sta ciascuno) e il codice che le regole nominano. **Regola di pietra**: delle altre prove riusi il codice, mai i risultati: non aprire i loro `RISULTATI`, le revisioni, `METODO_REVISIONE.md`, lo stato, le leve, il registro.
 > Il conto di partenza è 10.000 $. Solo dati fino al 31/12/2024. Scrivi solo in `stock/ricerca/prova_[NNN]/` e, per i dati, in `stock/ricerca/dati/p[NNN]/` (al massimo [MB] MB, i file di passaggio si cancellano). Solo le versioni scritte, tutte registrate in `varianti.csv`.
-> Vincoli: percorsi assoluti; SEC al massimo 2 richieste al secondo con lo User-Agent generico del codice; nessun ordine, nessuna scrittura verso Alpaca, nessuna credenziale letta o stampata, nessun salvataggio in
+> Vincoli: percorsi assoluti; SEC al massimo 2 richieste al secondo **in tutto** (di solito 1 ogni 2 secondi per agente) con lo User-Agent generico del codice; Alpaca al massimo quelle dette nell'incarico, perché gli scarichi lunghi usano il resto; nessun ordine, nessuna scrittura verso Alpaca, nessuna credenziale letta o stampata, nessun salvataggio in
 > git, nessuna lettura della storia di git; script brevi, al massimo 20 righe a schermo. I file si scrivono fin dalla prima volta con lo strumento Write o Edit e il percorso assoluto intero (il controllo delle aree legge male i percorsi corti, le variabili e i testi con `:` o `>` nei comandi). Se un blocco ferma un comando, non rifarlo con un altro strumento: fermati su quel passo, vai avanti col resto se si può e scrivilo nel rapporto.
 > Accanto all'esame riporta il t e le probabilità con i giorni efficaci mai sopra i giorni veri (l'esame a volte ne conta di più: `stock/backlog.md`): se così non passa, scrivilo in cima.
 > Accanto all'esame riporta gli anni in perdita contati col guadagno composto del conto oltre gli interessi (l'esame somma i rendimenti giornalieri): se sono di più, scrivilo.

@@ -26,8 +26,9 @@ salta. Gli incarichi agli agenti sono fissi: `INCARICHI.md`.
 ## Il conto: Alpaca, solo demo (paper)
 * Indirizzo del conto demo: `https://paper-api.alpaca.markets`. Il servizio rifiuta ogni altro indirizzo (il conto vero è
   `api.alpaca.markets`: vietato finché il proprietario non chiede i soldi veri).
-* **Due conti demo.** Il primo (regola sul VIX) gira sulla macchina: chiavi in un file di root (`/etc/trading-stock/alpaca.env`). Il secondo (cinque
-  strategie a leva 2, `demo2/`) manda ordini da una routine della sessione: chiavi nei segreti dell'ambiente cloud. Mai chiavi nel repository.
+* **Due conti demo.** Il primo (regola sul VIX) gira sulla macchina: chiavi in un file di root (`/etc/trading-stock/alpaca.env`). Il secondo (quattro
+  strategie a leva 2, `demo2/`; la 56 l'ha tolta il proprietario il 23/12) gira anche lui sulla macchina dal 23 dicembre 2026, non più da una routine della sessione: chiavi in un file di root. La sessione lo legge e basta.
+  Mai chiavi nel repository.
 
 ## Gli orari (ora di New York; in Italia di solito +6 ore)
 | Fascia | Ora di New York | Fonte |
