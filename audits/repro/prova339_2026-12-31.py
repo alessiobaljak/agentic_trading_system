@@ -9,6 +9,8 @@ Uso, dalla radice del repo:  python3 audits/repro/prova339_2026-12-31.py <comand
   calibra   quanto si muovono le monete di tendenza rispetto alle altre, solo casi gia' visti
   funding   stima dal premio contro il funding vero, solo casi gia' visti (dopo `visti`)
   visti     `apri` e `avanti` dall'inizio alla fine sui casi gia' visti della 255 (18-27 dicembre), cartelle dirottate, giudizio rifatto da zero
+  registro  il funding dal registro pubblico contro il file mensile, ottobre 2026
+  ricontrollo, tolte_nel_gruppo  il programma corretto (254e4611) contro la correzione dell'auditor sulla versione vecchia; `finto`, `correzione` erano per e008870f
   dopo_tolta  cosa pubblica Binance dopo la cancellazione (cinque monete di ottobre);  ore  prepara <cache>/ore.npz per `forza`
   forza     quante volte il giudizio direbbe «passa» a vantaggio nullo e a +1,9 punti (candele 2021-2024, stesse ore e stessi giorni dei 148 casi)
 Non apre mai il primo gruppo, non crea APERTURA.json, non scrive fuori da <cache> e audits/repro/."""
@@ -180,6 +182,16 @@ class Finto:
         with zipfile.ZipFile(b, "w") as z: z.writestr(nome + ".csv", "\n".join(righe))
         return b.getvalue()
 
+    muti = frozenset()                                               # monete per cui il registro pubblico del funding non risponde ("*" = tutte)
+
+    def registro(self, url, params=None, **k):
+        from types import SimpleNamespace
+        s, i, j = params["symbol"], params["startTime"], params["endTime"]; self.chiesti["registro"] += 1
+        if "*" in self.muti or s in self.muti: return SimpleNamespace(status_code=451, json=lambda: [])
+        n, q = min(self.n, self.fine[s], self.zombi.get(s, self.n)), self.fund_ore[s]
+        r = [dict(fundingTime=(self.t0 + h) * 3600000 + 3, fundingRate=repr(self.tasso(s, h) * q / 8)) for h in range(max(0, -(-i // 3600000) - self.t0 - 1), n) if (self.t0 + h) % q == 0]
+        return SimpleNamespace(status_code=200, json=lambda: [x for x in r if i <= x["fundingTime"] <= j][:1000])
+
     def http(self, url):
         if url.endswith(".CHECKSUM"): return None
         m = re.search(r"/um/(daily|monthly)/(\w+)/(\w+)/(?:1h/)?\3-(?:1h|fundingRate)-([\d-]+)\.zip$", url)
@@ -208,10 +220,13 @@ class Finto:
         return self.zip("k", ["open_time,open,high,low,close,volume,close_time,quote_volume,count,a,b,ignore"] + rr)
 
 
-def modulo(cart, finto=None):
+def modulo(cart, finto=None, vecchia=False):
     """Il programma della prova con uscite, consenso, registro e (se finto) rete e dati dirottati. L'apertura e' un file finto fuori dal repo."""
     import importlib
     T = importlib.import_module("research.programma7.trecentotrentanovesima")
+    if vecchia:                                                      # la versione di e008870f, in <cache>/vecchio/vecchia.py (git show)
+        import importlib.util as iu
+        sp = iu.spec_from_file_location("vecchia339", CACHE / "vecchio" / "vecchia.py"); T = iu.module_from_spec(sp); sp.loader.exec_module(T); T._committato = lambda: True
     from research.programma6.paper import aggiorna
     cart.mkdir(parents=True, exist_ok=True)
     T.RIGHE = []
@@ -221,6 +236,8 @@ def modulo(cart, finto=None):
     if finto is not None:
         T.DATI = T.mis.CARTELLA_DATI = cart / "dati"
         T._http = finto.http
+        from types import SimpleNamespace
+        T.requests = SimpleNamespace(get=finto.registro, RequestException=OSError); T.time = SimpleNamespace(sleep=lambda x: None, monotonic=lambda: 0.0)
         def niente(url): raise OSError("rete chiusa dall'auditor")
         T.fg._http = niente
         aggiorna.premio_ore = lambda s: __import__("pandas").Series(dtype=float)
@@ -622,9 +639,12 @@ def funding_vero():
     """Stima dal premio (quella del programma) contro il funding vero (www.binance.com, come `programma6/funding_api.py`): SOLO i casi gia' visti."""
     import requests, time
     casa = CACHE / "visti"; T = modulo(casa); T.DATI = T.mis.CARTELLA_DATI = casa / "dati"; T.mis._scarica = T._scarica
-    d = json.loads((casa / "ris" / "avanti.json").read_text())["casi"]
+    d = json.loads((casa / "ris" / "apri.json").read_text())["casi"]
     m = T.Mercato({c["simbolo"]: set(T.giorni_fra(datetime.fromisoformat(c["ingresso"]), datetime.fromisoformat(c["ingresso"]) + 73 * H)) for c in d} | {"BTCUSDT": set(T.giorni_fra(datetime(2026, 12, 18, tzinfo=U), datetime(2026, 12, 29, tzinfo=U)))})
-    m.prepara_funding({c["simbolo"]: (datetime.fromisoformat(c["ingresso"]), datetime.fromisoformat(c["ingresso"]) + 73 * H) for c in d})
+    fin = {}                                                         # una moneta puo' avere due casi: finestra unita
+    for c in d:
+        i = datetime.fromisoformat(c["ingresso"]); x = fin.get(c["simbolo"], (i, i)); fin[c["simbolo"]] = (min(x[0], i), max(x[1], i + 73 * H))
+    m.prepara_funding(fin)
     r = []
     for c in d:
         a = datetime.fromisoformat(c["ingresso"]); b = a + 72 * H; assert a >= datetime(2026, 12, 18, tzinfo=U)
@@ -665,6 +685,114 @@ def dopo_tolta():
               "| ultimo funding", datetime.fromtimestamp(max(int(r[0]) for r in f) / 1000, U).strftime("%m-%d %H"))
 
 
+def corretta(T):
+    """La correzione dell'auditor sopra la versione vecchia (e008870f)."""
+    class Corretto(T.Mercato):
+        def __init__(self, richieste):
+            super().__init__(richieste)
+            f = T.scarica("klines", {s: {g + timedelta(days=k) for g in gg for k in range(3)} for s, gg in richieste.items()}); self.fine_scambi = {}
+            for s, j in self.col.items():
+                v = T.colonne(f[s], (7,)); vivi = [t for t, (x,) in v.items() if x > 0]
+                if vivi and max(v) // T.ORA_MS - max(vivi) // T.ORA_MS >= 3:
+                    k = max(vivi) // T.ORA_MS - self.t0; self.fine_scambi[s] = self.quando(k + 1)
+                    for A in (self.O, self.H, self.C): A[j, k + 1:] = np.nan
+            v = np.where(~np.isnan(self.C), np.arange(self.n), -1); self.ultimo = np.maximum.accumulate(v, axis=1)
+            self.fine_file = np.where((~np.isnan(self.C)).any(axis=1), self.ultimo[:, -1], -1)
+
+        def _registro_funding(self, s, da, a):
+            return super()._registro_funding(s, da, max(da, min(a, self.fine_scambi.get(s, a))))
+    T.Mercato = Corretto
+
+
+def ricontrollo():
+    """Il programma corretto (254e4611) contro: la correzione dell'auditor sulla versione vecchia, il motore da zero, e le strade che devono fermarsi."""
+    import contextlib, io, shutil
+    if (CACHE / "ric").exists(): shutil.rmtree(CACHE / "ric")
+
+    def corsa(nome, prep=None, modo="apri", vecchia=False, patch=None, giorni_ev=45, mancano=(), muti=()):
+        F = Finto(datetime(2026, 7, 1, tzinfo=U), datetime(2026, 12, 30, tzinfo=U), 21); F.muti = frozenset(muti); F.mesi_funding_mancanti = set(mancano)
+        T = modulo(CACHE / "ric" / nome, F, vecchia); T.PRIMO_DA, T.PRIMO_A, T.AVANTI_DA = datetime(2026, 8, 3, tzinfo=U), datetime(2026, 9, 30, tzinfo=U), datetime(2026, 8, 3, tzinfo=U)
+        if patch: patch(T)
+        r = np.random.default_rng(4); q, coda = [], list(F.s[2:])
+        for g in range(giorni_ev):
+            ss = [coda.pop(0) for _ in range(2 + int(r.integers(2)))]; coda += ss; q.append((datetime(2026, 8, 3, 9, 20, tzinfo=U) + timedelta(days=g), ss))
+        giri = giri_finti(T, q); ev = [(s, o + timedelta(minutes=3), (o + timedelta(minutes=3)).replace(minute=0, second=0) + 2 * H) for o, ss in q for s in ss]
+        if prep: prep(F, ev, lambda t: int(t.timestamp()) // 3600 - F.t0)
+        b = io.StringIO()
+        try:
+            with contextlib.redirect_stdout(b): e = T.main([modo])
+        except SystemExit as x: e = f"SI FERMA: {str(x)[:170]}"
+        f = T.USCITA / f"{modo}.json"; return F, giri, e, (json.loads(f.read_text()) if f.exists() else None)
+
+    def cinque(F, ev, ix):
+        """una venduta tolta dopo 14 ore, una dopo 70, una con lo stop prima della cancellazione, due del paniere (una gia' tolta all'ingresso), una con un buco di 2 ore senza scambi"""
+        def muore(s, h, f=.6):
+            F.zombi[s] = h
+            F.C[s][h - 1] = F.O[s][h]; F.Hi[s][h - 1] = max(F.O[s][h - 1], F.C[s][h - 1])
+            for A in (F.O, F.C, F.Hi): A[s][h:] *= f * (1 + .02 * np.sin(np.arange(F.n - h)))
+        muore(ev[10][0], ix(ev[10][2]) + 14); muore(ev[21][0], ix(ev[21][2]) + 70, 1.6)
+        s, _, i = ev[33]; F.Hi[s][ix(i) + 5] = 1.5 * F.O[s][ix(i)]; muore(s, ix(i) + 40)
+        usate = {ev[10][0], ev[21][0], s}; liberi = [x for x in F.s[2:] if x not in usate and x not in {e[0] for e in ev[40:60]}]
+        muore(liberi[0], ix(ev[45][2]) + 20); muore(liberi[1], ix(ev[50][1]) - 1)
+        F.V[ev[60][0]][ix(ev[60][2]) + 10:ix(ev[60][2]) + 12] = 0
+    nuovi = {}
+    for nome, kw in (("nuova", {}), ("vecchia_corretta_dall_auditor", dict(vecchia=True, patch=corretta)), ("vecchia", dict(vecchia=True))):
+        F, giri, e, d = corsa(nome, cinque, **kw); nuovi[nome] = {c["simbolo"] + c["ingresso"]: c for c in d["casi"]}
+        print(nome, "->", e, d["giudizio"]["esito"], "casi", len(d["casi"]), "media", round(d["giudizio"]["media"], 6), "tolte", sum(c["tolta"] for c in d["casi"]), "stop", sum(c["stop"] for c in d["casi"]), "soglia estrazioni", round(d["giudizio"]["contro_il_caso"]["percentile_97_7"], 6))
+    a, b, v = nuovi["nuova"], nuovi["vecchia_corretta_dall_auditor"], nuovi["vecchia"]
+    print("nuova contro la mia correzione: stesse chiavi", set(a) == set(b), "| differenza massima", {k: max(abs((a[c][k] or 0) - (b[c][k] or 0)) for c in a) for k in ("netto", "lordo", "funding_venduta", "funding_paniere", "ore")}, "| casi cambiati dalla versione vecchia", sum(abs(a[c]["netto"] - v[c]["netto"]) > 1e-9 for c in a), "il piu' grande", f"{max(abs(a[c]['netto'] - v[c]['netto']) for c in a):.1%}")
+    for s, h in F.zombi.items(): F.fine[s] = h
+    m = 0
+    for c in a.values():
+        vera, ing = datetime.fromisoformat(c["ora_vera"]), datetime.fromisoformat(c["ingresso"]); ii = lambda t: int(t.timestamp()) // 3600 - F.t0
+        lista = {r["sigla"] + "USDT" for z in giri if vera - timedelta(days=7, minutes=3) <= z["ora"] <= vera for r in z["righe"]}
+        h0 = ii(vera.replace(minute=0, second=0)); mm = [s for s in F.s if s not in lista and sum(F.V[s][h] for h in range(h0 - 24, h0) if h < F.fine[s]) >= 5e6 and F.fine[s] > ii(ing)]
+        m = max(m, abs(c["netto"] - motore(F, c["simbolo"], ing, mm)[0]))
+    print("nuova contro il motore da zero: differenza massima", m)
+    print("--- dove deve fermarsi")
+    giorno = lambda t, k=0: (t + timedelta(days=k)).date()
+    ultime = lambda d: None if d is None else d["giudizio"]["esito"]
+    for nome, kw in (("settembre assente, registro che risponde", dict(mancano=("2026-09",))), ("settembre assente, registro muto", dict(mancano=("2026-09",), muti=("*",))),
+                     ("settembre assente, registro muto per una sola moneta", dict(mancano=("2026-09",), muti=("FX07USDT",))),
+                     ("volume mancante per una venduta", dict(prep=lambda F, ev, ix: F.senza.add(("klines", ev[30][0], giorno(ev[30][1], -1))))),
+                     ("volume mancante per la prima entrata (nessuna candela prima)", dict(prep=lambda F, ev, ix: F.senza.add(("klines", ev[0][0], giorno(ev[0][1], -1))))),
+                     ("prezzi mancanti per una venduta", dict(prep=lambda F, ev, ix: F.senza.add(("markPriceKlines", ev[30][0], giorno(ev[30][2], 1))))),
+                     ("avanti, 100 casi, registro che risponde", dict(modo="avanti", mancano=("2026-09",))), ("avanti, volume mancante", dict(modo="avanti", prep=lambda F, ev, ix: F.senza.add(("klines", ev[30][0], giorno(ev[30][1], -1))))),
+                     ("avanti, meno di 100", dict(modo="avanti", giorni_ev=20))):
+        F, giri, e, d = corsa(re.sub(r"\W+", "_", nome), **kw); print(f"{nome}: {e} | esito scritto: {ultime(d)} | stimati {(d or {}).get('a_parte', {}).get('casi_con_funding_stimato')} | richieste al registro {F.chiesti['registro']}, mark {F.chiesti['markPriceKlines']}")
+    a_, b_ = (json.loads((CACHE / "ric" / n / "ris" / "apri.json").read_text())["casi"] for n in ("settembre_assente_registro_che_risponde", "pieno_confronto")) if corsa("pieno_confronto")[3] else ([], [])
+    print("funding dal registro contro dal file del mese: differenza massima del netto", max(abs(x["netto"] - y["netto"]) for x, y in zip(a_, b_)))
+
+
+def tolte_nel_gruppo():
+    """Primo gruppo, SOLO volumi: la regola del programma (ultima ora con scambi, tre ore a zero, due giorni in piu') trova le cinque monete giuste e nessun'altra?"""
+    casi = json.loads((CACHE / "gruppo_nomi.json").read_text()); gg = {}
+    for c in casi:
+        i = datetime.fromisoformat(c["ing"])
+        for s in [c["s"]] + c["paniere"]: gg.setdefault(s, set()).update((i.date() + timedelta(days=k)) for k in range(((i + 73 * H).date() - i.date()).days + 3))
+        gg[c["s"]].add((i - 24 * H).date())
+    trovate, vuote, senza = {}, [], []
+    for s, giorni in gg.items():
+        v = {h: x for h, x in volumi(s).items() if datetime.fromtimestamp(h * 3600, U).date() in giorni}
+        if len(v) != 24 * len(giorni): senza.append((s, 24 * len(giorni) - len(v), str(min(set(giorni) - {datetime.fromtimestamp(h * 3600, U).date() for h in v}))))
+        w = [h for h, x in v.items() if x > 0]
+        if not w: vuote.append(s)
+        elif max(v) - max(w) >= 3: trovate[s] = f"{datetime.fromtimestamp((max(w) + 1) * 3600, U):%m-%d %H}"
+    print("monete", len(gg), "| tolte trovate:", trovate, "| mai scambiate nei giorni letti:", vuote, "| ore di volume non in archivio locale:", len(senza), Counter(x[2] for x in senza).most_common(3))
+
+
+def registro():
+    """Il funding letto da `funding_dal_registro` contro il file mensile di Binance: ottobre 2026 (fuori dal primo gruppo), monete tolte dal listino comprese."""
+    import io, requests
+    T = modulo(CACHE / "registro"); T.DATI = CACHE / "registro" / "dati"; B = "https://data.binance.vision/data/futures/um/monthly/fundingRate"
+    a, b = datetime(2026, 10, 1, tzinfo=U), datetime(2026, 11, 1, tzinfo=U)
+    for s in ("BTCUSDT", "PIEVERSEUSDT", "DIAUSDT", "WLDUSDT", "TOSHIUSDT", "1000000BOBUSDT", "MITOUSDT", "PROMPTUSDT", "PTBUSDT", "PUMPBTCUSDT"):
+        r = requests.get(f"{B}/{s}/{s}-fundingRate-2026-10.zip", timeout=60)
+        z = zipfile.ZipFile(io.BytesIO(r.content)); f = [(int(x[0]) - int(x[0]) % 1000, float(x[-1])) for x in (y.split(",") for y in z.read(z.namelist()[0]).decode().splitlines()) if x[0].isdigit()]
+        g = T.funding_dal_registro(s, a, b)
+        print(s, "archivio", len(f), "registro", None if g is None else len(g), "uguali", g is not None and [x[0] for x in g] == [x[0] for x in f] and max(abs(x[1] - y[1]) for x, y in zip(g, f)) < 1e-12)
+
+
 if __name__ == "__main__":
     c = sys.argv[1]
     if c == "nomi": nomi()
@@ -676,5 +804,8 @@ if __name__ == "__main__":
     elif c == "funding": funding_vero()
     elif c == "ore": ore()
     elif c == "dopo_tolta": dopo_tolta()
+    elif c == "ricontrollo": ricontrollo()
+    elif c == "tolte_nel_gruppo": tolte_nel_gruppo()
+    elif c == "registro": registro()
     elif c == "presenza": presenza()
     elif c == "vecchi": vecchi_simboli()

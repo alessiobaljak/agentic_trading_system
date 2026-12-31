@@ -95,3 +95,28 @@ Nessuna nuova: il sì all'apertura c'è già. Dopo la correzione e un controllo 
 ## Domande aperte
 1. Funding di dicembre: aspettare il file, o usare subito quello vero da `www.binance.com` scrivendolo nelle regole prima?
 2. Le otto entrate perse per l'elenco dei nomi: solo elencate, o dentro il giudizio (da scrivere prima)?
+
+---
+
+## Ricontrollo del programma corretto (`254e4611`, 31 dicembre 2026, 08:53-09:02 UTC)
+
+**PASS. Il primo gruppo si può aprire oggi.** Il Bloccante è chiuso, i tre Medi pure per `apri`. Resta un Medio nuovo che riguarda solo `avanti`. Primo gruppo non aperto nemmeno questa volta: solo nomi, ore, volumi ed esistenza dei file.
+
+### Cosa regge
+1. **Moneta tolta dal listino.** Sull'archivio inventato (113 casi: una venduta tolta dopo 14 ore, una dopo 70, una fermata dallo stop prima della cancellazione, due del paniere di cui una già tolta all'ingresso, una con due ore senza scambi) la versione nuova e la mia correzione
+   sulla versione vecchia danno **gli stessi numeri: differenza 0,0** su netto, lordo, funding e ore. Contro il motore da zero 3e-17. Rispetto alla versione vecchia cambiano 23 casi, il più grande di 58 punti (`... ricontrollo`).
+2. **Nel primo gruppo la regola trova le cinque monete giuste e nessun'altra** su 415, dai soli volumi: PNUT (16 dicembre 12:00), HEI (14, 09:00), MOVR (14, 10:00), LYN e GUA (17, 09:00) (`... tolte_nel_gruppo`).
+3. **Funding vero.** Il registro pubblico è identico al file mensile di ottobre su 10 monete su 10, comprese cinque tolte dal listino e quelle che pagano ogni quattro ore (`... registro`). Sui 36 casi già visti coincide con la mia lettura diretta, DIA compresa (−27,38%); nessun caso stimato (`... funding`).
+4. **Si ferma quando deve**, senza scrivere né mostrare rendimenti: registro muto per tutte o per una sola moneta, volume mancante per una venduta. Prezzi mancanti: rimandato, come prima.
+5. **`apri` sui casi già visti**: 36 completi su 36. Sui 30 in comune con la corsa di prima il lordo è identico e il netto cambia solo per il funding vero.
+6. **Niente altro è cambiato**: letto tutto il diff da `e008870f`; evento, filtro, stop, spese, estrazioni e cinque punti sono intatti. Regole: solo i punti 13-17, committati prima dell'apertura. 15 test passati.
+7. **I dati per aprire ci sono**: 7.841 file dei prezzi su 7.841, volumi interi fino al 23 dicembre (il 9 dicembre non è ancora nella copia locale, ma i 415 file su Binance ci sono: li scarica il programma).
+
+### Problemi
+* **Medio, solo `avanti` (`:823-824`).** Il controllo dei volumi guarda anche le entrate di ieri e di oggi, i cui file Binance non ha ancora pubblicato: `avanti` si ferma quasi sempre. Successo davvero sui casi già visti (ACU, POPCAT e MINA del 31 dicembre). Non falsa niente e non tocca `apri`, dove tutte le entrate sono finite.
+  Correzione: nominare solo le entrate con le 72 ore già finite, cioè aggiungere alla condizione `mis.ingresso(e["ora_vera"]) + timedelta(hours=ORE + 1) <= adesso`.
+* **Basso.** Un volume mancante per una delle primissime entrate del gruppo (nessuna candela prima nella tabella) resta escluso senza avviso. Nel primo gruppo non succede: 0 volumi mancanti su 172.
+* **Basso.** Il punto 16 dice che le otto entrate perse «si nominano nel risultato»: il programma ne scrive solo il numero, va aggiunto a mano.
+
+### Per chi apre
+Il registro del funding chiede circa 415 monete, una ogni 0,7 secondi: circa cinque minuti, sotto il limite di Binance di poco. Se una richiesta viene rifiutata il programma si ferma senza calcolare; quelle già lette restano salvate e basta rilanciarlo. Dopo l'apertura il risultato torna al revisore, qualunque sia.
