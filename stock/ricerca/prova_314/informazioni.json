@@ -1,0 +1,281 @@
+{
+ "A": {
+  "scarto_doppio": {
+   "annuo": -0.10154716880781567,
+   "discesa": -0.7291168889567614,
+   "sharpe_252": -0.8053348820072673,
+   "criterio": false,
+   "operazioni": 531,
+   "anni_perdita_somma": [
+    2016,
+    2020,
+    2021,
+    2022
+   ]
+  },
+  "scarto_zero": {
+   "annuo": 0.011084321149451348,
+   "discesa": -0.5531286627634924,
+   "sharpe_252": 0.15120678745732133,
+   "criterio": false,
+   "operazioni": 531,
+   "anni_perdita_somma": [
+    2020,
+    2021
+   ]
+  },
+  "solo_comprato": {
+   "annuo": -1.9306864555979075e-05,
+   "discesa": -0.43419852839096906,
+   "sharpe_252": 0.05104763913210648,
+   "criterio": false,
+   "operazioni": 254,
+   "anni_perdita_somma": [
+    2016,
+    2020,
+    2021
+   ]
+  },
+  "solo_venduto": {
+   "annuo": -0.028002065639801788,
+   "discesa": -0.36876164794144584,
+   "sharpe_252": -0.3852472050105249,
+   "criterio": false,
+   "operazioni": 277,
+   "anni_perdita_somma": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024
+   ]
+  }
+ },
+ "B": {
+  "scarto_doppio": {
+   "annuo": -0.21396960686464872,
+   "discesa": -0.910826498529925,
+   "sharpe_252": -1.623930716706333,
+   "criterio": false,
+   "operazioni": 1140,
+   "anni_perdita_somma": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  },
+  "scarto_zero": {
+   "annuo": 0.012980661234245572,
+   "discesa": -0.5224070365035356,
+   "sharpe_252": 0.16207375328405146,
+   "criterio": false,
+   "operazioni": 1140,
+   "anni_perdita_somma": [
+    2020,
+    2021,
+    2022
+   ]
+  },
+  "solo_comprato": {
+   "annuo": -0.022511078750057534,
+   "discesa": -0.4753967374236564,
+   "sharpe_252": -0.14542570929094537,
+   "criterio": false,
+   "operazioni": 440,
+   "anni_perdita_somma": [
+    2016,
+    2020,
+    2021,
+    2022
+   ]
+  },
+  "solo_venduto": {
+   "annuo": -0.0690032739835531,
+   "discesa": -0.5394884205634274,
+   "sharpe_252": -0.7877826627841017,
+   "criterio": false,
+   "operazioni": 700,
+   "anni_perdita_somma": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  }
+ },
+ "C": {
+  "scarto_doppio": {
+   "annuo": -0.3637265760629945,
+   "discesa": -0.9920373726752504,
+   "sharpe_252": -0.9417926446674489,
+   "criterio": false,
+   "operazioni": 1062,
+   "anni_perdita_somma": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  },
+  "scarto_zero": {
+   "annuo": -0.19898834061444026,
+   "discesa": -0.9732672629214238,
+   "sharpe_252": -0.34683276288585957,
+   "criterio": false,
+   "operazioni": 1062,
+   "anni_perdita_somma": [
+    2020,
+    2021,
+    2022,
+    2024
+   ]
+  },
+  "solo_comprato": {
+   "annuo": -0.15975026977247875,
+   "discesa": -0.9172009315128715,
+   "sharpe_252": -0.3460994728469721,
+   "criterio": false,
+   "operazioni": 508,
+   "anni_perdita_somma": [
+    2016,
+    2020,
+    2021,
+    2022,
+    2024
+   ]
+  },
+  "solo_venduto": {
+   "annuo": -0.1360791256362407,
+   "discesa": -0.8783411006783274,
+   "sharpe_252": -0.5630895201614966,
+   "criterio": false,
+   "operazioni": 554,
+   "anni_perdita_somma": [
+    2017,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  },
+  "prestito_zero": {
+   "annuo": -0.2857131732526317,
+   "discesa": -0.9855752903461007,
+   "sharpe_252": -0.638319767653759,
+   "criterio": false,
+   "operazioni": 1062,
+   "anni_perdita_somma": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  },
+  "prestito_cinque_volte": {
+   "annuo": -0.29714019105290745,
+   "discesa": -0.9868062011552567,
+   "sharpe_252": -0.6768594919948769,
+   "criterio": false,
+   "operazioni": 1062,
+   "anni_perdita_somma": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  }
+ },
+ "A_prima_27feb2018": {
+  "annuo": 0.10282186219555567,
+  "discesa": -0.05959087107465999,
+  "spy_annuo": 0.17722730169446455,
+  "operazioni": 97,
+  "lordo_medio_op": 0.0031717331799769183,
+  "netto_medio_op": 0.002140180220079527,
+  "annuo_oltre_somma": 0.09666697121933425
+ },
+ "A_dopo_27feb2018": {
+  "annuo": -0.0895185674914677,
+  "discesa": -0.6340954782239625,
+  "spy_annuo": 0.13394019119512324,
+  "operazioni": 434,
+  "lordo_medio_op": -0.0006931667081283773,
+  "netto_medio_op": -0.0017233409479188067,
+  "annuo_oltre_somma": -0.10923946038209636
+ },
+ "A_prima_26ott2020": {
+  "annuo": 0.001992085204555183,
+  "discesa": -0.29302258993547325,
+  "spy_annuo": 0.1377416476774358,
+  "operazioni": 285,
+  "lordo_medio_op": 0.0010085768231706971,
+  "netto_medio_op": -2.0526314343617508e-05,
+  "annuo_oltre_somma": -0.0011146789554857522
+ },
+ "A_dopo_26ott2020": {
+  "annuo": -0.10017952362851967,
+  "discesa": -0.5116261787607959,
+  "spy_annuo": 0.15154961159837432,
+  "operazioni": 246,
+  "lordo_medio_op": -0.0011407342580227774,
+  "netto_medio_op": -0.0021726930506549467,
+  "annuo_oltre_somma": -0.127919931477798
+ },
+ "A_operazioni_comprato": {
+  "n": 254,
+  "lordo_medio": 0.0005215915073414523,
+  "netto_medio": -0.0005085270756752972,
+  "in_guadagno": 0.4094488188976378
+ },
+ "A_operazioni_venduto": {
+  "n": 277,
+  "lordo_medio": -0.00045364792684001256,
+  "netto_medio": -0.0014843560029874454,
+  "in_guadagno": 0.4584837545126354
+ },
+ "A_senza_10_migliori": {
+  "annuo": -0.10064529611155948,
+  "discesa": -0.7011256939417624,
+  "sharpe_252": -0.9351808521067698,
+  "criterio": false,
+  "operazioni": 521,
+  "anni_perdita_somma": [
+   2016,
+   2018,
+   2020,
+   2021,
+   2022,
+   2024
+  ]
+ },
+ "A_blocco_scoperto": {
+  "vendite_toccate": 27,
+  "vendite": 277,
+  "annuo": -0.029472614024484756,
+  "discesa": -0.5739310741472128,
+  "sharpe_252": -0.2121000916076876,
+  "criterio": false,
+  "operazioni": 504,
+  "anni_perdita_somma": [
+   2016,
+   2020,
+   2021,
+   2022
+  ]
+ }
+}

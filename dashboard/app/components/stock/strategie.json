@@ -15329,9 +15329,22 @@
   {
    "numero": 314,
    "nome": "Seguire l'ultima mezz'ora del fondo sulla paura (VIXY) quando altri fondi sono obbligati a comprare o vendere",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "A, B, E (−4,7% contro 14,4% l'anno: l'effetto c'era fino al 2018, poi è sparito)",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    },
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -15369,7 +15382,7 @@
    "numero": 315,
    "nome": "Comprare le società che assumono più specialisti stranieri",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
