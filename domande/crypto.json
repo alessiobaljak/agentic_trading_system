@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2026-12-31T11:15:00Z",
+ "aggiornato": "2026-12-31T11:25:00Z",
  "domande": [
   {
    "id": "eventi-2021",
@@ -82,7 +82,7 @@
    "titolo": "Metto nel paper la vendita delle monete di tendenza?",
    "risposta": "Sì.",
    "del": "2026-12-31",
-   "fatto": "In lavorazione: codice, controllo del revisore degli ordini, poi ti chiedo l'ok al riavvio."
+   "fatto": "Fatto: accesa il 31 dicembre, con 1.000 USDT finti. Le prime vendite dal 1° gennaio."
   },
   {
    "titolo": "Posso usare le vecchie entrate nella lista di tendenza?",
