@@ -4,6 +4,5 @@
 
 | # | Cosa | Dove | Cosa sblocca |
 |---|---|---|---|
-| 4 | **La cassetta delle richieste per le azioni**: la attiva la sessione crypto; lei e il proprietario copiano sulla macchina la lista dei comandi permessi `servizio/lista_comandi_stock.example` | macchina | la sessione azioni legge lo stato del suo servizio da sola |
 | 6 | **Il Senato per la prova sul Congresso**: il sito delle dichiarazioni del Senato chiede di accettare un accordo, che non si può automatizzare; servirebbe un'esportazione fatta da te | efdsearch.senate.gov | la prova sul Congresso anche con il Senato |
 | 16 | **Approvi le sei regole sul capitale delle azioni?** (`revisioni/2026-12-28-capitale.md`): battere lo SPY senza scendere di più nei due periodi; sul demo solo codice rivisto e strategie non bocciate; parti uguali e fisse; si cambia solo per bocciatura, esecuzione sbagliata, controllo ogni tre mesi o discesa di oltre 10 punti peggiore di quella dello SPY negli stessi giorni; parte propria a chi sta in contanti solo se il gruppo rende di più; la notte a zero finché non è provata, poi al massimo un quarto | qui in chat, sì o no | sapere quando si cambia e quando no, senza chiedertelo ogni volta |

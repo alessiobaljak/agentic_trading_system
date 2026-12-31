@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2026-12-31T13:42:26Z",
+ "aggiornato": "2026-12-31T14:40:41Z",
  "domande": [
   {
    "id": "regole-capitale",
@@ -25,12 +25,6 @@
  ],
  "daFareTitolo": "Piccole cose che puoi fare solo tu",
  "daFare": [
-  {
-   "titolo": "Permettere alla macchina di ricevere le installazioni delle azioni da me",
-   "dove": "macchina, una volta sola: cd /root/agentic_trading_system && git pull && sudo bash scripts/abilita_installazioni.sh",
-   "tempo": "1 minuto",
-   "sblocca": "il secondo demo con paura a breve, borsa agitata e titoli di Stato spente, e tutte le installazioni dopo: le faccio io"
-  },
   {
    "titolo": "Mandare i link o le schermate dei video di Irimi Labs che mancano",
    "dove": "Instagram, con il tuo account",
@@ -70,7 +64,7 @@
    "titolo": "Tolgo dal demo anche la paura a breve?",
    "del": "2026-12-31",
    "risposta": "Sì, togli dal demo anche la paura a breve",
-   "fatto": "Spenta nel codice; vende al primo giro dopo l'installazione sulla macchina.",
+   "fatto": "Installata sulla macchina il 31 dicembre alle 15:31; vende al giro delle 21:33.",
    "id": "paura-breve-demo"
   },
   {
