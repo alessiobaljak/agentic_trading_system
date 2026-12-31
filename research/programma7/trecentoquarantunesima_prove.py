@@ -151,7 +151,8 @@ def test_contratto_in_moneta_quantita_e_funding_mancante():
     lunga.fc = np.full(1000, 100.0)
     lunga.g = {k: np.full(1000, 100.0) for k in "ohlcqn"}
     r = p.conto(lunga, op, vuoto, vuoto)
-    assert r["funding"] == pytest.approx(-0.05) and r["funding_presunti"] == 1
+    assert r["funding"] == pytest.approx(-0.05 - 0.05) and r["funding_presunti"] == 2     # mancano tutti e due i lati
+    assert p.conto(lunga, op, vuoto, vuoto, 0.0015)["funding"] == pytest.approx(-0.15 - 0.05)
 
 
 def test_tetto_di_coppie_e_una_per_moneta():
@@ -181,3 +182,53 @@ def test_conto_ai_prezzi_peggiori_e_riassunto():
     giorni = pd.Series({(p.G0 + T + 3) // 1440: r["netto"]})
     out = p.riassunto(d, giorni, p.settimane(giorni))
     assert out["entrate"] == 1 and out["anni"]["2020"]["entrate"] == 1 and out["lordo_massimo"] == 200
+
+
+def test_guadagno_di_tutte_le_gambe_e_venduto():
+    c = coppia()
+    vuoto = (np.array([], np.int64), np.array([]))
+    op = {"t": T, "x": T + 3, "lato": -1, "q": 2.0, "qf": 2.0, "contratti": None, "pin": 101.5, "f_in": 100.0, "tipo": "limite", "pout": 100.0, "f_out": 101.0}
+    r = p.conto(c, op, vuoto, vuoto)
+    assert r["lordo"] == pytest.approx(3.0 + 2.0)                                # venduto 2 a 101,5 e ricomprato a 100; fratello da 100 a 101
+    assert r["netto"] == pytest.approx(r["lordo"] - r["spese"] + r["funding"])
+
+
+def test_copertura_al_passo_piu_vicino_e_garanzia():
+    c = coppia(taglia=100.0, base="BTC")
+    c.filtro_f = {"passo_a_mercato": 0.001, "valore_minimo": 50.0}
+    assert p.quantita(c, 60_000.0)[1] == pytest.approx(0.002)                     # 0,00167 al più vicino
+    assert p.quantita(c, 16_000.0)[1] == pytest.approx(0.006)
+    assert p.quantita(c, 250_000.0) is None                                       # al passo più vicino fa zero
+    assert p.quantita_garanzia(c, 29_000.0) == pytest.approx(0.002)               # 50 dollari, per eccesso
+    c.filtro_f = {"passo_a_mercato": 1.0, "valore_minimo": 5.0}
+    assert p.quantita_garanzia(c, 3.0) == pytest.approx(4.0)                      # 10 dollari
+
+
+def test_venti_giorni_e_tabella():
+    import pandas as pd
+    giorni = [1] * 3 + list(range(2, 30))
+    d = pd.DataFrame({"t": [g * 1440 for g in giorni]})
+    assert len(p.venti_giorni(d)) == 31 - 3 - 19
+    d = pd.DataFrame([{"t": 5, "x": 9, "lato": -1, "coppia": "a", "moneta": "a"}, {"t": 5, "x": 7, "lato": 1, "coppia": "a", "moneta": "a"}])
+    assert p.seleziona_tabella(d)["lato"].tolist() == [1]                         # stesso minuto: vale l'acquisto
+
+
+def test_esame_sulla_serie_settimanale():
+    import pandas as pd
+    from research.programma6 import asticella
+    giorni = pd.Series({g: (3.0 if g % 3 else -1.0) for g in range(p.minuto("2021-01-04") // 1440, p.minuto("2024-12-30") // 1440)})
+    w = p.settimane(giorni)
+    altra = w * np.random.default_rng(0).normal(size=len(w))          # il raggruppamento vuole almeno due serie
+    e = asticella.esame(None, ["x"], base=({"x": w, "y": altra}, []))["candidate"]["x"]["in_vigore"]
+    assert set(e["per_anno"]) == {2021, 2022, 2023, 2024} and e["ogni_anno_positivo"] and e["t"] > 3 and e["probabilita"] > 0.8
+
+
+def test_lettura_delle_colonne_del_funding(tmp_path, monkeypatch):
+    (tmp_path / "f" / "um").mkdir(parents=True)
+    (tmp_path / "f" / "um" / "XRPUSDT.csv").write_text("ms,ore,tasso\n1609459200008,8,0.0001\n1609488000000,8,-0.0002\n")
+    monkeypatch.setattr(p, "DATI", tmp_path)
+    m, r = p.funding_di("um", "XRPUSDT")
+    assert m.tolist() == [p.minuto("2021-01-01"), p.minuto("2021-01-01") + 480] and r.tolist() == [0.0001, -0.0002]
+    (tmp_path / "f" / "um" / "XRPUSDT.csv").write_text("ms,ore,tasso\n1609459200008,0.0001,8\n")
+    with pytest.raises(AssertionError):
+        p.funding_di("um", "XRPUSDT")

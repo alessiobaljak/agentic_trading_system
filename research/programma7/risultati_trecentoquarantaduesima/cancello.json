@@ -2,394 +2,294 @@
  "famiglia": "moneta",
  "coppie": 50,
  "coppie_con_minuti_ammessi": 50,
- "coppie_sotto_minimo_garanzia": [
-  "AAVEUSD_PERP",
-  "APEUSD_PERP",
-  "AVAXUSD_PERP",
-  "AXSUSD_PERP",
-  "BCHUSD_PERP",
-  "BTCUSD_PERP",
-  "ETCUSD_PERP",
-  "ETHUSD_PERP",
-  "LINKUSD_PERP",
-  "LTCUSD_PERP",
-  "UNIUSD_PERP"
- ],
  "giorni_scambi_mancanti": 88,
  "per_coppia": {
   "AAVEUSD_PERP": {
    "moneta": "AAVE",
    "minuti_ammessi": 1418922,
-   "giorni_scambi_mancanti": 3,
-   "garanzia_sopra_minimo": false
+   "giorni_scambi_mancanti": 3
   },
   "ADAUSD_PERP": {
    "moneta": "ADA",
    "minuti_ammessi": 2084852,
-   "giorni_scambi_mancanti": 2,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 2
   },
   "ALGOUSD_PERP": {
    "moneta": "ALGO",
    "minuti_ammessi": 1177705,
-   "giorni_scambi_mancanti": 3,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 3
   },
   "APEUSD_PERP": {
    "moneta": "APE",
    "minuti_ammessi": 1092035,
-   "giorni_scambi_mancanti": 0,
-   "garanzia_sopra_minimo": false
+   "giorni_scambi_mancanti": 0
   },
   "APTUSD_PERP": {
    "moneta": "APT",
    "minuti_ammessi": 1117811,
-   "giorni_scambi_mancanti": 3,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 3
   },
   "ATOMUSD_PERP": {
    "moneta": "ATOM",
    "minuti_ammessi": 1549177,
-   "giorni_scambi_mancanti": 3,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 3
   },
   "AVAXUSD_PERP": {
    "moneta": "AVAX",
    "minuti_ammessi": 1504430,
-   "giorni_scambi_mancanti": 2,
-   "garanzia_sopra_minimo": false
+   "giorni_scambi_mancanti": 2
   },
   "AXSUSD_PERP": {
    "moneta": "AXS",
    "minuti_ammessi": 1463817,
-   "giorni_scambi_mancanti": 3,
-   "garanzia_sopra_minimo": false
+   "giorni_scambi_mancanti": 3
   },
   "BCHUSD_PERP": {
    "moneta": "BCH",
    "minuti_ammessi": 2048782,
-   "giorni_scambi_mancanti": 3,
-   "garanzia_sopra_minimo": false
+   "giorni_scambi_mancanti": 3
   },
   "BNBUSD_PERP": {
    "moneta": "BNB",
    "minuti_ammessi": 2089392,
-   "giorni_scambi_mancanti": 2,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 2
   },
   "BTCUSD_PERP": {
    "moneta": "BTC",
    "minuti_ammessi": 2085177,
-   "giorni_scambi_mancanti": 3,
-   "garanzia_sopra_minimo": false
+   "giorni_scambi_mancanti": 3
   },
   "CHZUSD_PERP": {
    "moneta": "CHZ",
    "minuti_ammessi": 887020,
-   "giorni_scambi_mancanti": 3,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 3
   },
   "CRVUSD_PERP": {
    "moneta": "CRV",
    "minuti_ammessi": 223759,
-   "giorni_scambi_mancanti": 0,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 0
   },
   "DOGEUSD_PERP": {
    "moneta": "DOGE",
    "minuti_ammessi": 2036974,
-   "giorni_scambi_mancanti": 1,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 1
   },
   "DOGSUSD_PERP": {
    "moneta": "DOGS",
    "minuti_ammessi": 161109,
-   "giorni_scambi_mancanti": 0,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 0
   },
   "DOTUSD_PERP": {
    "moneta": "DOT",
    "minuti_ammessi": 2081980,
-   "giorni_scambi_mancanti": 3,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 3
   },
   "EGLDUSD_PERP": {
    "moneta": "EGLD",
    "minuti_ammessi": 2033419,
-   "giorni_scambi_mancanti": 4,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 4
   },
   "ENSUSD_PERP": {
    "moneta": "ENS",
    "minuti_ammessi": 1136637,
-   "giorni_scambi_mancanti": 3,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 3
   },
   "EOSUSD_PERP": {
    "moneta": "EOS",
    "minuti_ammessi": 1794394,
-   "giorni_scambi_mancanti": 3,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 3
   },
   "ETCUSD_PERP": {
    "moneta": "ETC",
    "minuti_ammessi": 2076666,
-   "giorni_scambi_mancanti": 4,
-   "garanzia_sopra_minimo": false
+   "giorni_scambi_mancanti": 4
   },
   "ETHUSD_PERP": {
    "moneta": "ETH",
    "minuti_ammessi": 2088985,
-   "giorni_scambi_mancanti": 1,
-   "garanzia_sopra_minimo": false
+   "giorni_scambi_mancanti": 1
   },
   "FILUSD_PERP": {
    "moneta": "FIL",
    "minuti_ammessi": 2073626,
-   "giorni_scambi_mancanti": 3,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 3
   },
   "FTMUSD_PERP": {
    "moneta": "FTM",
    "minuti_ammessi": 1605686,
-   "giorni_scambi_mancanti": 3,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 3
   },
   "GALAUSD_PERP": {
    "moneta": "GALA",
    "minuti_ammessi": 552421,
-   "giorni_scambi_mancanti": 0,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 0
   },
   "GMTUSD_PERP": {
    "moneta": "GMT",
    "minuti_ammessi": 1199863,
-   "giorni_scambi_mancanti": 2,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 2
   },
   "ICXUSD_PERP": {
    "moneta": "ICX",
    "minuti_ammessi": 572497,
-   "giorni_scambi_mancanti": 1,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 1
   },
   "KNCUSD_PERP": {
    "moneta": "KNC",
    "minuti_ammessi": 745675,
-   "giorni_scambi_mancanti": 1,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 1
   },
   "LINKUSD_PERP": {
    "moneta": "LINK",
    "minuti_ammessi": 2085538,
-   "giorni_scambi_mancanti": 3,
-   "garanzia_sopra_minimo": false
+   "giorni_scambi_mancanti": 3
   },
   "LTCUSD_PERP": {
    "moneta": "LTC",
    "minuti_ammessi": 2078583,
-   "giorni_scambi_mancanti": 2,
-   "garanzia_sopra_minimo": false
+   "giorni_scambi_mancanti": 2
   },
   "LUNAUSD_PERP": {
    "moneta": "LUNA",
    "minuti_ammessi": 350899,
-   "giorni_scambi_mancanti": 0,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 0
   },
   "MANAUSD_PERP": {
    "moneta": "MANA",
    "minuti_ammessi": 1435441,
-   "giorni_scambi_mancanti": 0,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 0
   },
   "MATICUSD_PERP": {
    "moneta": "MATIC",
    "minuti_ammessi": 1421630,
-   "giorni_scambi_mancanti": 3,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 3
   },
   "NEARUSD_PERP": {
    "moneta": "NEAR",
    "minuti_ammessi": 1488350,
-   "giorni_scambi_mancanti": 3,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 3
   },
   "OPUSD_PERP": {
    "moneta": "OP",
    "minuti_ammessi": 1250835,
-   "giorni_scambi_mancanti": 2,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 2
   },
   "ROSEUSD_PERP": {
    "moneta": "ROSE",
    "minuti_ammessi": 1051206,
-   "giorni_scambi_mancanti": 0,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 0
   },
   "RUNEUSD_PERP": {
    "moneta": "RUNE",
    "minuti_ammessi": 1141865,
-   "giorni_scambi_mancanti": 2,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 2
   },
   "SANDUSD_PERP": {
    "moneta": "SAND",
    "minuti_ammessi": 1601400,
-   "giorni_scambi_mancanti": 2,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 2
   },
   "SOLUSD_PERP": {
    "moneta": "SOL",
    "minuti_ammessi": 1722661,
-   "giorni_scambi_mancanti": 3,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 3
   },
   "SUIUSD_PERP": {
    "moneta": "SUI",
    "minuti_ammessi": 149249,
-   "giorni_scambi_mancanti": 0,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 0
   },
   "THETAUSD_PERP": {
    "moneta": "THETA",
    "minuti_ammessi": 1502429,
-   "giorni_scambi_mancanti": 2,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 2
   },
   "TRXUSD_PERP": {
    "moneta": "TRX",
    "minuti_ammessi": 1949820,
-   "giorni_scambi_mancanti": 2,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 2
   },
   "UNIUSD_PERP": {
    "moneta": "UNI",
    "minuti_ammessi": 1907978,
-   "giorni_scambi_mancanti": 2,
-   "garanzia_sopra_minimo": false
+   "giorni_scambi_mancanti": 2
   },
   "VETUSD_PERP": {
    "moneta": "VET",
    "minuti_ammessi": 310323,
-   "giorni_scambi_mancanti": 0,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 0
   },
   "WIFUSD_PERP": {
    "moneta": "WIF",
    "minuti_ammessi": 231719,
-   "giorni_scambi_mancanti": 0,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 0
   },
   "WLDUSD_PERP": {
    "moneta": "WLD",
    "minuti_ammessi": 128909,
-   "giorni_scambi_mancanti": 0,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 0
   },
   "XLMUSD_PERP": {
    "moneta": "XLM",
    "minuti_ammessi": 1752050,
-   "giorni_scambi_mancanti": 0,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 0
   },
   "XMRUSD_PERP": {
    "moneta": "XMR",
    "minuti_ammessi": 686466,
-   "giorni_scambi_mancanti": 0,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 0
   },
   "XRPUSD_PERP": {
    "moneta": "XRP",
    "minuti_ammessi": 2078072,
-   "giorni_scambi_mancanti": 2,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 2
   },
   "XTZUSD_PERP": {
    "moneta": "XTZ",
    "minuti_ammessi": 631603,
-   "giorni_scambi_mancanti": 1,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 1
   },
   "ZILUSD_PERP": {
    "moneta": "ZIL",
    "minuti_ammessi": 301940,
-   "giorni_scambi_mancanti": 0,
-   "garanzia_sopra_minimo": true
+   "giorni_scambi_mancanti": 0
   }
  },
  "varianti": {
   "A": {
    "come_scritto": {
     "entrate_per_anno": {
-     "2021": 13571,
-     "2022": 11485,
-     "2023": 4858,
-     "2024": 7287
-    },
-    "per_tipo": {
-     "moneta": 37201
-    },
-    "monete_con_entrate": 39,
-    "giudicabile": true
-   },
-   "tutte_le_monete": {
-    "entrate_per_anno": {
-     "2021": 17887,
+     "2021": 17902,
      "2022": 15033,
      "2023": 6375,
      "2024": 9134
     },
     "per_tipo": {
-     "moneta": 48429
+     "moneta": 48444
     },
     "monete_con_entrate": 50,
+    "acquisto_e_vendita_stesso_minuto": 470,
     "giudicabile": true
    }
   },
   "B": {
    "come_scritto": {
     "entrate_per_anno": {
-     "2021": 119886,
-     "2022": 100543,
-     "2023": 36693,
-     "2024": 73770
-    },
-    "per_tipo": {
-     "moneta": 330892
-    },
-    "monete_con_entrate": 39,
-    "giudicabile": true
-   },
-   "tutte_le_monete": {
-    "entrate_per_anno": {
-     "2021": 164300,
-     "2022": 134680,
+     "2021": 164700,
+     "2022": 134698,
      "2023": 48326,
-     "2024": 91701
+     "2024": 91708
     },
     "per_tipo": {
-     "moneta": 439007
+     "moneta": 439432
     },
     "monete_con_entrate": 50,
+    "acquisto_e_vendita_stesso_minuto": 3866,
     "giudicabile": true
    }
   },
   "C": {
    "come_scritto": {
-    "entrate_per_anno": {
-     "2021": 1852,
-     "2022": 1734,
-     "2023": 933,
-     "2024": 1328
-    },
-    "per_tipo": {
-     "moneta": 5847
-    },
-    "monete_con_entrate": 39,
-    "giudicabile": true
-   },
-   "tutte_le_monete": {
     "entrate_per_anno": {
      "2021": 2415,
      "2022": 2164,
@@ -400,6 +300,7 @@
      "moneta": 7494
     },
     "monete_con_entrate": 50,
+    "acquisto_e_vendita_stesso_minuto": 73,
     "giudicabile": true
    }
   }
