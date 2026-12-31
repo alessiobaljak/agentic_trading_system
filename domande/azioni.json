@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2026-12-31T11:00:43Z",
+ "aggiornato": "2026-12-31T11:01:39Z",
  "domande": [
   {
    "id": "anni-in-perdita",
@@ -36,15 +36,15 @@
    "seNo": "A ogni cambio te lo chiediamo.",
    "opzioni": [
     "Approvo le sei regole sul capitale delle azioni",
-    "Delle sei regole sul capitale delle azioni cambierei il punto "
+    "No, avvisami solo se una strategia scende 10 punti più della borsa"
    ]
   },
   {
    "id": "nasdaq-leva-2",
    "titolo": "Provo sul 2025-2026 il rimbalzo del Nasdaq con la leva 2?",
    "del": "2026-12-30",
-   "testo": "Nel 2016-2024 ha reso il 21,7% l'anno contro il 14,4% della borsa, senza anni in perdita. Mancano di poco due voti e basta un costo appena più alto per bocciarla. Senza leva nel 2025 ha reso solo l'1,5%, e il 31 dicembre l'hai fatta togliere dal paper perché rende meno della borsa.",
-   "consiglio": "No: è fragile, il 2025 senza leva è stato debole, e la stessa regola su altri 12 fondi rende poco più delle spese. Il buon risultato sul Nasdaq può essere in parte fortuna.",
+   "testo": "È l'unica provata che nel 2016-2024 rispetta tutte e due le tue regole: 21,7% l'anno contro il 14,4% della borsa e nessun anno in perdita. Però mancano di poco due voti dell'esame, e basta un costo appena più alto per bocciarla.",
+   "consiglio": "No, per ora: la stessa regola su altri 12 fondi rende poco più delle spese, e senza leva nel 2025 ha reso solo l'1,5%. Può essere in parte fortuna.",
    "seNo": "Resta fuori dal paper.",
    "opzioni": [
     "No, il rimbalzo del Nasdaq resta chiuso",
@@ -84,12 +84,6 @@
    "dove": "macchina, con la sessione crypto",
    "tempo": "5 minuti",
    "sblocca": "la sessione delle azioni legge da sola lo stato del suo servizio"
-  },
-  {
-   "titolo": "Dire alla sessione crypto di aggiornare le regole scritte delle azioni",
-   "dove": "chat crypto",
-   "tempo": "1 minuto",
-   "sblocca": "le regole scritte tornano uguali a quelle che hai deciso"
   }
  ],
  "risposte": [
