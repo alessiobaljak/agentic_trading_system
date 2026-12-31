@@ -1,0 +1,5 @@
+ora,versione,seme,annuo,discesa,sharpe,operazioni,spese,criterio1,prob_sopra_spy,prob_diff,t,esito
+2026-12-31 17:20,V1,304,-0.0634,-0.4871,-0.522,1872,80.58,False,0.0,0.002,-1.98,"esame intero: no (netto non positivo; t robusto -1.98 sotto 3; probabilita' con lo sconto per 3 versioni 0.02 sotto 0,80; 7 anni in perdita (2016, 2018, 2019, 2020, 2021, 2023, 2024), al massimo 0)"
+2026-12-31 17:20,V2,304,-0.0432,-0.386,-0.52,1402,60.91,False,0.0,0.001,-2.34,"esame intero: no (netto non positivo; t robusto -2.34 sotto 3; probabilita' con lo sconto per 3 versioni 0.01 sotto 0,80; 7 anni in perdita (2017, 2019, 2020, 2021, 2022, 2023, 2024), al massimo 0)"
+2026-12-31 17:20,V3,304,-0.1014,-0.6268,-0.572,1872,104.57,False,0.0,0.002,-1.95,"esame intero: no (netto non positivo; t robusto -1.95 sotto 3; probabilita' con lo sconto per 3 versioni 0.02 sotto 0,80; 8 anni in perdita (2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024), al massimo 0)"
+2026-12-31 17:23,diagnostica non dichiarata: gamba lunga di V1 con copertura quasi zero (controllo dei conti; non e' una versione),304,0.0793,-0.4488,0.46,,,,,,,non giudicata

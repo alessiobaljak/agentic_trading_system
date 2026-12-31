@@ -14853,9 +14853,18 @@
   {
    "numero": 304,
    "nome": "Comprare le società che ricevono più contratti dallo Stato",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (−6,3% contro 15,1% l'anno: chi riceve più contratti poi sale meno)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -14932,7 +14941,7 @@
    "numero": 306,
    "nome": "Comprare le banche prudenti e vendere quelle che prestano troppo in fretta",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

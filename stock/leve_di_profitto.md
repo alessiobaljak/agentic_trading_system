@@ -656,6 +656,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 284 (vendere chi paga i dipendenti in azioni, dopo i conti) **non passa il 2016-2024**: in quei giorni quei titoli salgono. Numeri in `REGISTRO.md`.
 * 282 (comprare dopo la pausa di borsa per crollo) **non misurabile** prima del 2020: nessun rendimento calcolato. Motivo in `REGISTRO.md`.
 * 287 (vendere le azioni ferme prima dei conti) **non passa il 2016-2024**: il segnale va al contrario. Numeri in `REGISTRO.md`.
+* 304 (contratti dello Stato) **non passa il 2016-2024**: perde. Numeri in `REGISTRO.md`.
 * 302 (finestra dei riacquisti) **non passa il 2016-2024**: nessun vantaggio. Numeri in `REGISTRO.md`.
 * 303 (settori dentro il mese) **non passa il 2016-2024**: il guadagno è piccolo. Numeri in `REGISTRO.md`.
 * 296 (la notte dello stacco della cedola) **non passa il 2016-2024**: il prezzo scende quanto la cedola che resta dopo la ritenuta. Numeri in `REGISTRO.md`.
