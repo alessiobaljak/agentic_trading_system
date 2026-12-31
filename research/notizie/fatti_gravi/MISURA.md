@@ -1,8 +1,8 @@
 # La misura dei fatti gravi (idea 158)
 
-Regole: `research/notizie/FATTI_GRAVI.md`, punti 6-8. Script: `research/notizie/fatti_gravi_misura.py`. Generato il 2026-12-30T04:25:11+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (file giornalieri, impronte in `misura.json`).
+Regole: `research/notizie/FATTI_GRAVI.md`, punti 6-8. Script: `research/notizie/fatti_gravi_misura.py`. Generato il 2026-12-31T04:26:53+00:00 UTC. Prezzi mark a un'ora da data.binance.vision (file giornalieri, impronte in `misura.json`).
 
-**Esito: NON SERVE.** Casi segnati 60, contati (senza i ripetuti nei 7 giorni) 56, con i 7 giorni completi 47. Media netta a 7 giorni +2.08%, t sui casi 0.92, t con i giorni insieme 1.28 (25 giorni), direzione giusta 29/47 (+62%), soglia del t di oggi 2.00 (da 15 casi; a 40 casi 2). Prima dei 40 casi non si dice mai «non serve».
+**Esito: NON SERVE.** Casi segnati 61, contati (senza i ripetuti nei 7 giorni) 57, con i 7 giorni completi 49. Media netta a 7 giorni +3.46%, t sui casi 1.34, t con i giorni insieme 1.62 (26 giorni), direzione giusta 31/49 (+63%), soglia del t di oggi 2.00 (da 15 casi; a 40 casi 2). Prima dei 40 casi non si dice mai «non serve».
 
 ## Per orizzonte (casi contati, rendimento netto: segno girato per «giù», meno il Bitcoin, spese tolte)
 
@@ -10,19 +10,19 @@ Regole: `research/notizie/FATTI_GRAVI.md`, punti 6-8. Script: `research/notizie/
 |---|---|---|---|---|---|---|
 | 1 giorni | 54 | -0.30% | -0.22 | 29 | -0.30 | 25/54 (+46%) |
 | 3 giorni | 53 | +1.16% | 0.58 | 28 | 0.25 | 30/53 (+57%) |
-| 7 giorni | 47 | +2.08% | 0.92 | 25 | 1.28 | 29/47 (+62%) |
+| 7 giorni | 49 | +3.46% | 1.34 | 26 | 1.62 | 31/49 (+63%) |
 
 ## A 7 giorni, per gruppo
 
 | gruppo | casi | media netta | t | direzione giusta |
 |---|---|---|---|---|
 | forza 2 | 5 | +3.28% | 0.27 | 3/5 (+60%) |
-| forza 1 | 42 | +1.93% | 0.89 | 26/42 (+62%) |
+| forza 1 | 44 | +3.48% | 1.34 | 28/44 (+64%) |
 | notizia di meno di 6 ore | 4 | +1.11% | 0.20 | 3/4 (+75%) |
-| notizia di più di 12 ore | 26 | +2.62% | 0.77 | 18/26 (+69%) |
+| notizia di più di 12 ore | 28 | +4.99% | 1.25 | 20/28 (+71%) |
 | solo su | 24 | -4.62% | -2.21 | 10/24 (+42%) |
-| solo giù | 23 | +9.06% | 2.53 | 19/23 (+83%) |
-| senza VVV del 26 novembre | 46 | +2.42% | 1.06 | 29/46 (+63%) |
+| solo giù | 25 | +11.21% | 2.72 | 21/25 (+84%) |
+| senza VVV del 26 novembre | 48 | +3.81% | 1.46 | 31/48 (+65%) |
 | solo i casi aggiunti da una correzione | 4 | -8.44% | -0.96 | 2/4 (+50%) |
 
 ## Ogni caso
@@ -82,8 +82,8 @@ Rendimenti netti. «Partenza» = prima ora intera dopo il commit. «n/c» = oriz
 | 2026-12-21 | METISUSDT | giù | 1 | 17.8 | 12-21 05:00 | 58a74ed | +2.39% | -1.12% | +6.82% |  |
 | 2026-12-21 | ONDOUSDT | giù | 1 | 6.6 | 12-21 05:00 | 58a74ed | +17.95% | +16.32% | +26.12% |  |
 | 2026-12-21 | TACUSDT | giù | 1 | 0.8 | 12-21 05:00 | 58a74ed | +4.48% | +16.97% | +15.14% |  |
-| 2026-12-22 | BTWUSDT | giù | 1 | 18 | 12-22 05:00 | 1af6b94 | +25.37% | +47.17% | n/c |  |
-| 2026-12-22 | XVSUSDT | giù | 1 | 18.6 | 12-22 05:00 | 1af6b94 | -0.69% | -1.98% | n/c |  |
+| 2026-12-22 | BTWUSDT | giù | 1 | 18 | 12-22 05:00 | 1af6b94 | +25.37% | +47.17% | +70.75% |  |
+| 2026-12-22 | XVSUSDT | giù | 1 | 18.6 | 12-22 05:00 | 1af6b94 | -0.69% | -1.98% | +1.07% |  |
 | 2026-12-24 | DIAUSDT | su | 1 | 20.4 | 12-24 05:00 | 8a735f5 | -23.04% | -32.93% | n/c |  |
 | 2026-12-25 | INITUSDT | giù | 1 | 19.6 | 12-25 05:00 | 6515cb5 | -12.52% | -10.55% | n/c |  |
 | 2026-12-25 | MANTRAUSDT | giù | 1 | 22.7 | 12-25 05:00 | 6515cb5 | -0.03% | +3.62% | n/c |  |
@@ -91,6 +91,7 @@ Rendimenti netti. «Partenza» = prima ora intera dopo il commit. «n/c» = oriz
 | 2026-12-27 | MANTAUSDT | giù | 1 | 21.1 | 12-27 05:00 | 8478ab5 | +6.98% | n/c | n/c |  |
 | 2026-12-29 | 1000XECUSDT | giù | 1 | 16.1 | 12-29 05:00 | 579f4d0 | n/c | n/c | n/c |  |
 | 2026-12-30 | SKYAIUSDT | giù | 1 | 14 | 12-30 05:00 | e55dee6 | n/c | n/c | n/c |  |
+| 2026-12-31 | TAOUSDT | giù | 1 | 22.6 | 12-31 05:00 | ef0c63c | n/c | n/c | n/c |  |
 
 ## Come ho letto le regole (scelte da controllare)
 
