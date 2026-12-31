@@ -72,8 +72,7 @@ assert set(STRATEGIE.values()) <= set(SIMBOLI)
 # 88: «Togli anche dal demo quelle che non battono SPY» (31/12/2026): a leva 2 fa 5,3% l'anno contro 13,8% dello SPY (stock/paper/CONFRONTO_SPY.md).
 # 50 e 96: «Sì, togli dal demo anche la paura a breve» (dashboard) e «Spegni tu [...] tutti gli anni in positivo come da regole» (chat), 31/12/2026: a leva 2
 # perdono nel 2018 e nel 2022, la 50 anche nel 2026 (stock/paper/CONFRONTO_SPY.md).
-# 20: «Sì, togli dalla stock tutte quelle con anni in perdita» (31/12/2026, docs/decisioni_del_proprietario.md): a leva 2 perde nel 2022. Il conto resta vuoto.
-CHIUSE = {"20-vigilia": "2026-12-31", "50-VIX9D": "2026-12-31", "56-incertezza": "2026-12-23", "88-IEF-fine-mese": "2026-12-31", "96-volatilità": "2026-12-31"}
+CHIUSE = {"50-VIX9D": "2026-12-31", "56-incertezza": "2026-12-23", "88-IEF-fine-mese": "2026-12-31", "96-volatilità": "2026-12-31"}
 assert set(CHIUSE) <= set(STRATEGIE)
 V20 = next(x for x in G20.griglia() if x["nome"] == A.V20["20-vigilia"])
 V50 = next(x for x in P50.VARIANTI if x["nome"] == A.V50["50-VIX9D"])

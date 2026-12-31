@@ -148,8 +148,7 @@ def test_confronto_con_lo_spy(tmp_path):
 
 
 def test_passato_alla_leva_del_demo():
-    assert "insieme" not in D.passato()                                       # dal 31/12/2026 sono tutte chiuse
-    p = D.passato(gruppo=(20,))
+    p = D.passato()                                                           # dal 31/12/2026 resta la 20
     assert set(p) == {20, 50, 56, 88, 96, "insieme"} and all([r["periodo"] for r in v] == ["2016-2024", "2025-2026"] for v in p.values())
     assert p[20][0]["annuo"] == 16.8 and p[20][0]["spy_annuo"] == 14.4 and p[20][0]["rende_piu"] and p[20][0]["discesa_non_peggiore"]
     assert not p[88][0]["rende_piu"] and not p[56][0]["discesa_non_peggiore"]
@@ -185,9 +184,9 @@ def test_chiuse_50_88_96(tmp_path, monkeypatch):
 
 
 def test_tutte_chiuse_la_pagina_regge(tmp_path, monkeypatch):
-    """«Togli tutte quelle con anni in perdita» (31/12/2026): finché le parti hanno quote contano, da vuote il totale è zero strategie; le schede restano."""
-    monkeypatch.setattr(E, "CHIUSE", CHIUSE_VERE)
-    assert set(CHIUSE_VERE) == set(E.STRATEGIE)
+    """Se si spegnesse anche la 20: finché le parti hanno quote contano, da vuote il totale è zero strategie; le schede restano."""
+    assert "20-vigilia" not in CHIUSE_VERE
+    monkeypatch.setattr(E, "CHIUSE", {k: "2026-12-31" for k in E.STRATEGIE})
     _giro_finto(tmp_path)
     assert D.costruisci(tmp_path, oggi=date(2026, 12, 31))["conto"]["quante"] == 2                                  # la 20 e la 50 hanno ancora SPY
     f = tmp_path / "stato.json"

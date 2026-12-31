@@ -34,10 +34,10 @@ QUOTA_MASSIMA = 1.0               # mai oltre il 100% della cassa (e del valore 
 # 18 dic 2026, il proprietario: «ok fai in modo che ognuno usi 10k al massimo», poi «10k è la base di partenza, ovvio che il valore salirà o
 # sarà diverso giorno per giorno». La cassa della regola nasce a 10.000 $ e poi segue i guadagni e le perdite realizzati.
 CASSA_INIZIALE = 10_000.0
-# 31 dicembre 2026, il proprietario: «Sì, togli dalla stock tutte quelle con anni in perdita» (questa perde nel 2018). Con una data qui la regola è spenta: non
-# compra più; se ha quote le vende tutte prima della chiusura, poi resta in contanti con la sua cassa e la sua storia. Non legge il VIX, e senza le chiusure dello SPY
-# va avanti: nessuna fonte giù ferma la vendita (il prezzo serve solo al resoconto). Per riaccenderla: None, con live-path-reviewer e l'ok del proprietario.
-CHIUSA: str | None = "2026-12-31"
+# Interruttore nel codice (31 dicembre 2026). None = accesa: «Ok solo queste 4» (il proprietario lo stesso giorno, dopo averne chiesto lo spegnimento). Con una data
+# la regola è spenta: non compra più; se ha quote le vende tutte prima della chiusura, poi resta in contanti con la sua cassa e la sua storia. Non legge il VIX, e
+# senza le chiusure dello SPY va avanti: nessuna fonte giù ferma la vendita (il prezzo serve solo al resoconto). Ogni cambio: live-path-reviewer e ok del proprietario.
+CHIUSA: str | None = None
 FILE_CASSA = "vix_cassa.json"            # nella cartella di stato del servizio (/var/lib/trading-stock)
 FILE_NASCITA = "vix_cassa_nata.json"     # scritto alla nascita della cassa: se poi la cassa manca, non si riparte da 10.000 $ in silenzio
 STATI_FINALI = {"filled", "canceled", "expired", "rejected"}   # un ordine in uno di questi stati non cambia più

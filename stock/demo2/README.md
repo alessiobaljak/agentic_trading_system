@@ -1,11 +1,9 @@
-# Secondo conto demo: tutte le strategie chiuse, il conto si svuota (31 dicembre 2026)
+# Secondo conto demo: 20-vigilia (50-VIX9D, 56-incertezza, 88-IEF-fine-mese e 96-volatilità chiuse)
 
-> **31 dicembre 2026, «Sì, togli dalla stock tutte quelle con anni in perdita»** (il proprietario, `docs/decisioni_del_proprietario.md`): anche la 20, la 50 e la 96 sono in `CHIUSE`,
-> per la regola «nessun anno in perdita» (`REGOLE_COMUNI.md`, sezione 4, punto 6). A leva 2 la 20 perde nel 2022, la 96 nel 2018 e nel 2022, la 50 anche nel 2026
-> (`stock/paper/CONFRONTO_SPY.md`). Il primo giro con il codice nuovo vende tutto lo SPY e tutto l'IEF, poi nessun ordine e nessun interesse; i soldi e la storia di ogni parte restano nello
-> stato. **La vendita la fa il programma**: il timer resta acceso e niente file `FERMO` finché il conto non è in contanti. Il Cboe e la FRED non servono più; lo SPY e l'IEF di Yahoo si scaricano
-> ancora per il calendario e la misura del giornale. Sulla macchina vale da quando il proprietario rilancia l'installatore. Prima di riaprire una strategia: i Medi 3 e 4 e il Basso 1
-> della revisione `stock/revisioni/2026-12-31-demo2-chiusura-50-96.md`, poi una revisione nuova e il suo ok.
+> **31 dicembre 2026, «Ok solo queste 4»** (il proprietario, con davanti gli anni in perdita di ognuna): restano accese la 20 qui, la regola sul VIX sul primo demo, la 176 e il conto insieme 224 nel
+> paper. La 50 e la 96 sono in `CHIUSE`: a leva 2 perdono nel 2018 e nel 2022, la 50 anche nel 2026 (`stock/paper/CONFRONTO_SPY.md`); la 20 perde solo nel 2022 (−8,9%) ed è un'eccezione decisa da lui.
+> Il Cboe e la FRED non servono più; lo SPY e l'IEF di Yahoo si scaricano ancora per il calendario e la misura del giornale. Sulla macchina vale da quando il proprietario rilancia l'installatore.
+> Revisione: `stock/revisioni/2026-12-31-demo2-chiusura-50-96.md` (caso «la 20 accesa»: APPROVE).
 
 > **31 dicembre 2026, «Togli anche dal demo quelle che non battono SPY»** (il proprietario): la 88 è in `CHIUSE`, con le stesse regole della 56 qui sotto. È
 > l'unica del demo che dal 2016 rende meno dello SPY a leva 2 (5,3% l'anno contro 13,8%). Con la parte vuota i suoi contanti non coprono più il debito delle

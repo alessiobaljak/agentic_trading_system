@@ -803,12 +803,11 @@ def _dati_buoni():
     return {"SPY": spy, "VIX": v, "VIX9D": v - 1}
 
 
-# la 20 aperta da sola: questi test restano a guardia di una riapertura
 TRANNE_LA_20 = {"50-VIX9D": "2026-12-31", "56-incertezza": "2026-12-23", "88-IEF-fine-mese": "2026-12-31", "96-volatilità": "2026-12-31"}
 
 
 def test_chiuse_vere():
-    assert CHIUSE_VERE == {"20-vigilia": "2026-12-31", **TRANNE_LA_20} and set(CHIUSE_VERE) == set(E.STRATEGIE)
+    assert CHIUSE_VERE == TRANNE_LA_20                                                                               # «Ok solo queste 4» (31/12/2026): la 20 resta
 
 
 def test_chiusa_vale_zero_senza_i_suoi_dati(con_la_56_chiusa, monkeypatch):
@@ -977,8 +976,8 @@ def test_chiuse_50_88_96_senza_yahoo_la_20_va_avanti(chiuse_56_88, monkeypatch):
 
 
 def test_tutte_chiuse_si_svuota_e_non_ordina_piu(tmp_path, monkeypatch):
-    """Le chiuse vere: un giro vende tutto (quantità esatte del conto), poi nessun ordine e nessun interesse."""
-    s, stati = _tre_giri(tmp_path, monkeypatch, CHIUSE_VERE)
+    """Se il proprietario spegne anche la 20: un giro vende tutto (quantità esatte del conto), poi nessun ordine e nessun interesse."""
+    s, stati = _tre_giri(tmp_path, monkeypatch, {k: "2026-12-31" for k in E.STRATEGIE})
     assert {(o[2]["symbol"], o[2]["side"], float(o[2]["qty"])) for o in _post(s)} == {("SPY", "sell", 80.0), ("IEF", "sell", 220.2)}
     assert all(p["quote"] == 0 for d in stati for p in d["parti"].values())
     assert E.interessi(stati[-1]["parti"], 1)[1] == 0 and [p["contanti"] for p in stati[0]["parti"].values()] == [p["contanti"] for p in stati[2]["parti"].values()]

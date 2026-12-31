@@ -117,7 +117,7 @@ CHIUSA_VERA = sv.CHIUSA
 @pytest.fixture
 def cartella(monkeypatch, tmp_path):
     monkeypatch.setattr(sv, "INTERRUTTORE", tmp_path / "FERMA")
-    monkeypatch.setattr(sv, "CHIUSA", None)                      # i test di prima provano la regola accesa; quelli in fondo la spengono
+    monkeypatch.setattr(sv, "CHIUSA", None)                      # la regola accesa; i test in fondo la spengono
     return tmp_path / "stato"
 
 
@@ -319,7 +319,7 @@ def test_chiusure_spy_non_chiede_oggi():
     assert chieste == ["2026-12-11"] and spy[-1][0] == "2026-12-11"
 
 
-# ------------------------------------------------------------------ spenta dal proprietario (31 dicembre 2026)
+# ------------------------------------------------------------------ l'interruttore CHIUSA (31 dicembre 2026)
 
 class _HttpRotto:
     def get(self, *a, **k):
@@ -328,12 +328,12 @@ class _HttpRotto:
 
 @pytest.fixture
 def spenta(cartella, monkeypatch):
-    monkeypatch.setattr(sv, "CHIUSA", CHIUSA_VERA)
+    monkeypatch.setattr(sv, "CHIUSA", "2026-12-31")
     return cartella
 
 
-def test_spenta_dal_31_dicembre():
-    assert CHIUSA_VERA == "2026-12-31"
+def test_la_regola_e_accesa():
+    assert CHIUSA_VERA is None                                # «Ok solo queste 4» (il proprietario, 31/12/2026)
 
 
 def test_spenta_con_quote_vende_tutto_una_volta_sola(spenta):
