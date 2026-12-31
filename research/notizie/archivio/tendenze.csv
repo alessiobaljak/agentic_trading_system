@@ -6194,3 +6194,18 @@ ora,posizione,id,sigla,nome,rango_capitalizzazione
 2026-12-31 16:20,13,bitway,BTW,Bitway,146
 2026-12-31 16:20,14,ondo-finance,ONDO,Ondo,78
 2026-12-31 16:20,15,sui,SUI,Sui,36
+2026-12-31 20:21,1,zcash,ZEC,Zcash,10
+2026-12-31 20:21,2,magma-finance,MAGMA,Magma Finance,101
+2026-12-31 20:21,3,bitcoin,BTC,Bitcoin,1
+2026-12-31 20:21,4,bittensor,TAO,Bittensor,42
+2026-12-31 20:21,5,sui,SUI,Sui,36
+2026-12-31 20:21,6,canton-network,CC,Canton,21
+2026-12-31 20:21,7,starknet,STRK,Starknet,82
+2026-12-31 20:21,8,algorand,ALGO,Algorand,62
+2026-12-31 20:21,9,genlayer,GEN,GenLayer,821
+2026-12-31 20:21,10,venice-token,VVV,Venice Token,43
+2026-12-31 20:21,11,ethena,ENA,Ethena,45
+2026-12-31 20:21,12,arbitrum,ARB,Arbitrum,76
+2026-12-31 20:21,13,monero,XMR,Monero,14
+2026-12-31 20:21,14,stellar,XLM,Stellar,22
+2026-12-31 20:21,15,pons,PONS,Pons,287

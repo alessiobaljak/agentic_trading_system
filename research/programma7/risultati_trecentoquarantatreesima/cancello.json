@@ -1,0 +1,91 @@
+{
+ "commit": "d02464f2",
+ "giornaliero": {
+  "acquisti": {
+   "2021": {
+    "riempiti": 331,
+    "giorni": 56,
+    "monete": 74,
+    "giorni_con_20": 3
+   },
+   "2022": {
+    "riempiti": 460,
+    "giorni": 111,
+    "monete": 95,
+    "giorni_con_20": 3
+   },
+   "2023": {
+    "riempiti": 345,
+    "giorni": 85,
+    "monete": 97,
+    "giorni_con_20": 4
+   },
+   "2024": {
+    "riempiti": 355,
+    "giorni": 87,
+    "monete": 94,
+    "giorni_con_20": 0
+   }
+  },
+  "vendite": {
+   "2021": {
+    "riempiti": 412,
+    "giorni": 195,
+    "monete": 75,
+    "giorni_con_20": 0
+   },
+   "2022": {
+    "riempiti": 242,
+    "giorni": 118,
+    "monete": 68,
+    "giorni_con_20": 0
+   },
+   "2023": {
+    "riempiti": 368,
+    "giorni": 173,
+    "monete": 87,
+    "giorni_con_20": 0
+   },
+   "2024": {
+    "riempiti": 368,
+    "giorni": 164,
+    "monete": 86,
+    "giorni_con_20": 0
+   }
+  }
+ },
+ "orario": {
+  "2021": {
+   "acquisti": 331,
+   "vendite": 412,
+   "discordi_acquisti": 0,
+   "senza_ore": 0,
+   "A_con_posti": 299,
+   "sotto_minimo_btc": 7
+  },
+  "2022": {
+   "acquisti": 460,
+   "vendite": 242,
+   "discordi_acquisti": 0,
+   "senza_ore": 0,
+   "A_con_posti": 444,
+   "sotto_minimo_btc": 12
+  },
+  "2023": {
+   "acquisti": 344,
+   "vendite": 366,
+   "discordi_acquisti": 1,
+   "senza_ore": 26,
+   "A_con_posti": 333,
+   "sotto_minimo_btc": 6
+  },
+  "2024": {
+   "acquisti": 354,
+   "vendite": 368,
+   "discordi_acquisti": 1,
+   "senza_ore": 12,
+   "A_con_posti": 348,
+   "sotto_minimo_btc": 4
+  }
+ }
+}
