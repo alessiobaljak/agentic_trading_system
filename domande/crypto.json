@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2026-12-30T22:05:00Z",
+ "aggiornato": "2026-12-31T04:40:00Z",
  "domande": [
   {
    "id": "ramo-dashboard",
@@ -48,6 +48,19 @@
    "opzioni": [
     "Per il conto vero scelgo F5 con la tendenza e il tetto al 50%",
     "Per il conto vero scelgo F5"
+   ]
+  },
+  {
+   "id": "tendenza-paper",
+   "titolo": "Un'idea senza passato può andare nel paper?",
+   "del": "2026-12-31",
+   "quandoVuoi": true,
+   "testo": "Vendere le monete che entrano nella lista di tendenza di CoinGecko: in due settimane 34 casi, +5,0% in tre giorni, giusto 25 volte su 34. La lista del passato non esiste, quindi 2021-2024 e 2025-2026 non si possono provare. Lunedì c'è il giudizio scritto prima, poi il revisore.",
+   "consiglio": "Sì, ma solo se lunedì il giudizio regge e il revisore la promuove: nel paper si misura in avanti senza rischiare niente.",
+   "seNo": "Continuo a misurarla a tavolino, senza un conto.",
+   "opzioni": [
+    "Sì, se passa lunedì e il revisore la promuove mettila nel paper",
+    "No, senza il passato resta a tavolino"
    ]
   }
  ],
