@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from 'react';
 import { Pannello, Riquadro, giornoBreve, soldi } from '../comuni';
+import { useSecondoDemo } from './datiDemo2';
 import { TOLTE_DAL_PAPER, TUTTE_LE_AZIONI, lineaPaper } from './elenco';
 import s from './Archivio.module.css';
 import datiGrezzi from './strategie.json';
@@ -199,8 +200,10 @@ function SchedaPromossa({ q }: { q: Promossa }) {
 }
 
 /* ------------------------------------------------------------------ le tolte dal paper (31 dicembre 2026) */
+const TOLTE_DAL_DEMO: Record<number, string> = { 56: '23 dicembre', 88: '31 dicembre' };
 function TolteDalPaper() {
   const passato = new Map(dati.tolte.map((x) => [x.pagina, x]));
+  const dalDemo = useSecondoDemo().parti.filter((p) => TOLTE_DAL_DEMO[p.numero]);
   return (
     <Pannello titolo="Tolte dal paper" destra="31 dicembre 2026"
       info="Le hai fatte togliere tu perché non battono la borsa. Il passato va dal 2016 all'11 dicembre 2026, tutto da 10.000 $, spese comprese; accanto la borsa negli stessi giorni.">
@@ -226,7 +229,8 @@ function TolteDalPaper() {
         </table>
       </div>
       <p className="cr-nota">
-        Feste, paura breve e borsa agitata continuano sul secondo conto demo, insieme e a leva 2; fine mese è tolta anche da lì. Il conto «tutte insieme» le usa ancora per i suoi calcoli.
+        Feste, paura breve e borsa agitata continuano sul conto demo, ognuna con la sua scheda, a leva 2. Il conto «tutte insieme» usa ancora queste strategie per i suoi calcoli.
+        {dalDemo.map((p) => ` Tolta dal demo il ${TOLTE_DAL_DEMO[p.numero]}: ${p.numero} · ${p.nome}, ${ok(p.valore) ? dollari(p.valore) : '—'} da ${dollari(p.partenza)}${p.dentro ? ' (vende al prossimo giro)' : ''}.`)}
       </p>
     </Pannello>
   );

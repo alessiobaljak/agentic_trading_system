@@ -8,9 +8,9 @@ essere speculare a crypto»). Le stesse tre pagine, nello stesso ordine, con gli
 
 | Pagina | File in `app/components/stock/` | Cosa c'è |
 |---|---|---|
-| Strategie (`#azioni/strategie`) | `Strategie.tsx` | ordini veri (i due demo, il conto vero che non c'è), paper, curve a 100, secondo demo contro la borsa |
-| Dettagli (`#azioni/dettagli/<demo1, demo2, 20…>`) | `Dettagli.tsx`, `ContoDemo.tsx`, `SecondoDemo.tsx` | una strategia alla volta: numeri, profitto, mese per mese, giorno per giorno, posizioni, ultimo cambio, conto |
-| Archivio (`#azioni/archivio/<prove, promosse>`) | `Archivio.tsx` | tutte le prove e le promosse (`strategie.json`) |
+| Strategie (`#azioni/strategie`) | `Strategie.tsx` | il quadro di tutte e una scheda per ogni strategia con ordini veri (31 dicembre 2026: «dobbiamo avere una scheda per strategia») |
+| Dettagli (`#azioni/dettagli/<demo1, demo20, 153…>`) | `Dettagli.tsx`, `ContoDemo.tsx`, `SecondoDemo.tsx` | una strategia alla volta: numeri, profitto, mese per mese, giorno per giorno, posizioni, ultimo cambio, conto |
+| Archivio (`#azioni/archivio/<prove, promosse, tolte>`) | `Archivio.tsx` | tutte le prove e le promosse (`strategie.json`) |
 
 * **Una strategia nuova** nel paper o nel demo: una riga in `STRATEGIE_AZIONI` (`elenco.ts`) e la sua linea in `dashboard/strumenti/azioni_dati.py`
   (`LINEE`, e `serie_passate` per il passato mese per mese; poi `python3 dashboard/strumenti/azioni_dati.py --mesi`).

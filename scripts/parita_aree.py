@@ -94,7 +94,7 @@ def anni(serie: dict) -> dict:
 
 
 def accese() -> dict:
-    """{area: {strategia in dashboard: i suoi anni}}: quelle dei due elenchi senza le tolte. Il primo demo delle azioni è solo la prova degli ordini."""
+    """{area: {strategia in dashboard: i suoi anni}}: quelle dei due elenchi senza le tolte. I demo delle azioni sono solo la prova degli ordini."""
     dati, lib = RADICE / "dashboard" / "app" / "data", RADICE / "dashboard" / "app"
     c, a = (json.loads((dati / f).read_text(encoding="utf-8"))["strategie"] for f in ("storico_mesi.json", "azioni_mesi.json"))
     testo = (lib / "lib" / "strategie.ts").read_text(encoding="utf-8")
@@ -102,8 +102,8 @@ def accese() -> dict:
     crypto = {m[1] for v in voci if "tolta: {" not in v and (m := re.search(r"ramo: '([\w/]+)'", v))}
     el = (lib / "components" / "stock" / "elenco.ts").read_text(encoding="utf-8")
     tolte = set(re.findall(r"'([\w-]+)'", re.search(r"const TOLTE = \[(.*?)\]", el, re.S)[1]))
-    linee = {p: n for p, n in re.findall(r"paper\('([\w-]+)', '([^']+)'", el)} | {p: n for p, n in re.findall(r"pagina: '([\w-]+)', linea: '([^']+)'", el)}
-    return {"crypto": {n: anni(c[n]) for n in sorted(crypto) if n in c}, "azioni": {n: anni(a[n]) for p, n in linee.items() if p not in tolte and p not in ("demo1", "demo176") and n in a}}
+    linee = {p: n for p, n in re.findall(r"paper\('([\w-]+)', '([^']+)'", el)}
+    return {"crypto": {n: anni(c[n]) for n in sorted(crypto) if n in c}, "azioni": {n: anni(a[n]) for p, n in linee.items() if p not in tolte and n in a}}
 
 
 def con_anni_in_perdita() -> dict:

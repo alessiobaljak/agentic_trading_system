@@ -1,17 +1,22 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2026-12-31T10:52:35Z",
+ "aggiornato": "2026-12-31T11:01:39Z",
  "domande": [
   {
-   "id": "paura-breve-demo",
-   "titolo": "Tolgo dal secondo demo anche la paura a breve?",
+   "id": "anni-in-perdita",
+   "titolo": "Tolgo le strategie accese con due o più anni in perdita?",
    "del": "2026-12-31",
-   "testo": "Dal 2016 batte la borsa di un soffio: 14,1% l'anno contro 13,8%. Ma nel 2016-2024 da solo resta sotto (13,3% contro 14,4%), è scesa un po' di più della borsa e ha perso nel 2018, nel 2022 e nel 2026.",
-   "consiglio": "Sì, toglila: quel soffio viene quasi tutto dal 2025, e senza di lei il gruppo sul passato rende di più.",
-   "seNo": "Resta sul secondo demo con le feste e la borsa agitata.",
+   "testo": "Dal 2016 ogni strategia accesa ha almeno un anno in perdita: con «nessun anno in perdita» si spegne tutto. Anche la borsa ha perso nel 2018 e nel 2022.",
+   "punti": [
+    "Un anno solo: la notte con il modello (2018), la regola sul VIX (2018), le feste (2022), il conto tutte insieme (2022).",
+    "Due o tre anni: SPY più titoli di Stato (2018 e 2022), borsa agitata (2018 e 2022), paura a breve (2018, 2022 e 2026)."
+   ],
+   "consiglio": "Togli le tre con due o più anni in perdita e tieni le altre quattro.",
+   "seNo": "Restano accese tutte e sette.",
    "opzioni": [
-    "Sì, togli dal demo anche la paura a breve",
-    "No, la paura a breve resta sul demo"
+    "Togli le tre con due o più anni in perdita",
+    "Togli tutte quelle con anche un solo anno in perdita",
+    "Lasciale tutte accese"
    ]
   },
   {
@@ -31,15 +36,15 @@
    "seNo": "A ogni cambio te lo chiediamo.",
    "opzioni": [
     "Approvo le sei regole sul capitale delle azioni",
-    "Delle sei regole sul capitale delle azioni cambierei il punto "
+    "No, avvisami solo se una strategia scende 10 punti più della borsa"
    ]
   },
   {
    "id": "nasdaq-leva-2",
    "titolo": "Provo sul 2025-2026 il rimbalzo del Nasdaq con la leva 2?",
    "del": "2026-12-30",
-   "testo": "Nel 2016-2024 ha reso il 21,7% l'anno contro il 14,4% della borsa, senza anni in perdita. Mancano di poco due voti e basta un costo appena più alto per bocciarla. Senza leva nel 2025 ha reso solo l'1,5%, e il 31 dicembre l'hai fatta togliere dal paper perché rende meno della borsa.",
-   "consiglio": "No: è fragile, il 2025 senza leva è stato debole, e la stessa regola su altri 12 fondi rende poco più delle spese. Il buon risultato sul Nasdaq può essere in parte fortuna.",
+   "testo": "Nel 2016-2024 rispetta tutte e due le tue regole, cosa riuscita a pochissime: 21,7% l'anno contro il 14,4% della borsa e nessun anno in perdita. Però mancano di poco due voti dell'esame, e basta un costo appena più alto per bocciarla.",
+   "consiglio": "No, per ora: la stessa regola su altri 12 fondi rende poco più delle spese, e senza leva nel 2025 ha reso solo l'1,5%. Può essere in parte fortuna.",
    "seNo": "Resta fuori dal paper.",
    "opzioni": [
     "No, il rimbalzo del Nasdaq resta chiuso",
@@ -54,7 +59,7 @@
    "titolo": "Installare sulla macchina il secondo demo senza i titoli di Stato",
    "dove": "macchina, con i comandi in chat; non fra le 21:25 e le 21:55",
    "tempo": "5 minuti",
-   "sblocca": "toglierli davvero dal demo: va fatto prima del 26 gennaio, meglio dopo aver risposto sulla paura a breve"
+   "sblocca": "toglierli davvero dal demo: va fatto prima del 26 gennaio, meglio dopo aver risposto sugli anni in perdita"
   },
   {
    "titolo": "Mandare i link o le schermate dei video di Irimi Labs che mancano",
@@ -79,12 +84,6 @@
    "dove": "macchina, con la sessione crypto",
    "tempo": "5 minuti",
    "sblocca": "la sessione delle azioni legge da sola lo stato del suo servizio"
-  },
-  {
-   "titolo": "Dire alla sessione crypto di aggiornare le regole scritte delle azioni",
-   "dove": "chat crypto",
-   "tempo": "1 minuto",
-   "sblocca": "le regole scritte tornano uguali a quelle che hai deciso"
   }
  ],
  "risposte": [

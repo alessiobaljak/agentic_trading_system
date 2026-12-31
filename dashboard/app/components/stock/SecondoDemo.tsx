@@ -1,13 +1,11 @@
 'use client';
 
-import type { CSSProperties, ReactNode } from 'react';
 import { Pannello, Riquadro, giornoBreve, soldi } from '../comuni';
 import { giroSaltato, type DatiDemo2, type Parte, type Passato } from './datiDemo2';
-import { TUTTE_LE_AZIONI } from './elenco';
 
 /**
- * I pannelli del secondo conto demo nella pagina Dettagli (18 dicembre 2026; stesso aspetto delle crypto dal 24): il conto, le strategie che ci
- * girano con posizione e prossima mossa, l'obiettivo contro lo SPY e gli ultimi ordini. I dati: datiDemo2.ts.
+ * I pannelli delle strategie che girano sul secondo conto demo (18 dicembre 2026). Dal 31 dicembre ogni strategia ha la sua pagina (il proprietario: «dobbiamo
+ * avere una scheda per strategia»): qui la posizione, la prossima mossa e il passato di una; gli ordini del conto stanno una volta sola, nel confronto.
  */
 
 /* ------------------------------------------------------------------ formati (virgola italiana) */
@@ -49,50 +47,27 @@ function Obiettivo({ righe }: { righe: Passato[] }) {
   );
 }
 
-const Nome = ({ numero, children }: { numero: number; children: ReactNode }) => (
-  <h3>{numero} · {children}</h3>
-);
-
-/* ------------------------------------------------------------------ una parte */
-function SchedaParte({ p }: { p: Parte }) {
-  const colore = TUTTE_LE_AZIONI.find((s) => s.tipo === 'paper' && s.numero === p.numero)?.colore ?? 'var(--text-faint)';
+/* ------------------------------------------------------------------ una strategia */
+/** Posizione, prossima mossa e passato contro la borsa di una strategia del secondo conto (`numero`). */
+export function StrategieDentro({ dati, numero }: { dati: DatiDemo2; numero: number }) {
+  const p: Parte | undefined = dati.parti.find((x) => x.numero === numero);
+  if (!p) return null;
   return (
-    <article className="cr-scheda" style={{ '--colore-scheda': colore } as CSSProperties}>
-      <div className="cr-scheda-testa">
-        <span className="cr-chiave" style={{ background: colore }} aria-hidden="true" />
-        <Nome numero={p.numero}>{p.nome}</Nome>
-        <span className={`cr-etichetta ${p.dentro ? 'si' : ''}`}>{p.dentro ? `dentro · ${p.simbolo}` : p.chiusa ? 'chiusa' : 'fuori'}</span>
-      </div>
-      {p.prossima.regola ? <p className="cr-descr">{p.prossima.regola[0].toUpperCase() + p.prossima.regola.slice(1)}</p> : null}
-
-      <div className="cr-valore">
-        <span className="cr-valore-num">{dollari(ok(p.valore) ? p.valore : p.partenza, 2)}</span>
-        {ok(p.guadagno_pct) ? (
-          <span className="cr-valore-delta"><span className={segno(p.guadagno_pct)}>{conSegno(p.guadagno_pct)}%</span> <small>dall&apos;inizio</small></span>
-        ) : null}
-      </div>
-
-      <dl className="cr-numeri">
-        <div><dt>Guadagno</dt><dd className={segno(p.guadagno)}>{ok(p.guadagno) ? dollariConSegno(p.guadagno) : '—'}</dd></div>
-        <div><dt>Posizione</dt><dd>{p.dentro ? `${cifre(p.quote, 2)} ${p.simbolo}` : 'contanti'}</dd></div>
-        <div><dt>In prestito</dt><dd>{p.dentro && p.prestito > 0 ? dollari(p.prestito) : '—'}</dd></div>
-      </dl>
-
-      <div className="cr-mossa"><span>Prossima mossa</span>{p.prossima.testo}</div>
-      {p.chiusa ? null : <Obiettivo righe={p.passato} />}
-
-      <div className="cr-righe">
-        <span>
-          Partita con <b>{dollari(p.partenza)}</b>
-          {p.dentro && ok(p.investito) ? <> · investiti {dollari(p.investito)}</> : null}
-          {p.dentro && ok(p.prezzo) ? <> · prezzo {dollari(p.prezzo, 2)}{p.prezzo_del ? ` del ${giornoBreve(p.prezzo_del.slice(0, 10))}` : ''}</> : null}
-        </span>
-        {p.uguale_a.length ? (
-          <span>Stessi numeri {p.uguale_a.length > 1 ? 'delle' : 'della'} {p.uguale_a.join(' e ')}: finora hanno comprato lo stesso, negli stessi giorni.</span>
-        ) : null}
-        {p.ferma ? <span className="cr-vecchio">All&apos;ultimo giro era ferma (un dato non era arrivato): ha tenuto le sue quote.</span> : null}
-      </div>
-    </article>
+    <div className="dt-due">
+      <Pannello titolo="Posizione e prossima mossa" destra={p.dentro ? `dentro · ${p.simbolo}` : 'in contanti'}>
+        <div className="cr-riquadri">
+          <Riquadro nome="Posizione" valore={p.dentro ? `${cifre(p.quote, 2)} ${p.simbolo}` : 'contanti'} sotto={p.dentro && ok(p.investito) ? `vale ${dollari(p.investito)}` : null} />
+          <Riquadro nome="In prestito" valore={p.dentro && p.prestito > 0 ? dollari(p.prestito) : '—'} />
+        </div>
+        <div className="cr-mossa" style={{ marginTop: 10 }}><span>Prossima mossa</span>{p.prossima.testo}</div>
+        {p.ferma ? <p className="cr-nota cr-vecchio">All&apos;ultimo giro era ferma (un dato non era arrivato): ha tenuto le sue quote.</p> : null}
+      </Pannello>
+      {p.passato.length ? (
+        <Pannello titolo="Il passato contro la borsa" destra={`a leva ${dati.conto.leva}`} info="L'obiettivo: rendere più dello SPY senza scendere di più. In verde dove il passato lo rispetta.">
+          <Obiettivo righe={p.passato} />
+        </Pannello>
+      ) : null}
+    </div>
   );
 }
 
@@ -106,20 +81,13 @@ export function AvvisoGiro({ dati, adesso }: { dati: DatiDemo2; adesso: number }
   );
 }
 
-export function StrategieDentro({ dati }: { dati: DatiDemo2 }) {
-  return (
-    <>
-      <h2 className="cr-gruppo-titolo">Le strategie dentro <span>$10.000 ciascuna, a leva {dati.conto.leva}</span></h2>
-      <div className="cr-griglia-larga">{dati.parti.map((p) => <SchedaParte key={p.chiave} p={p} />)}</div>
-    </>
-  );
-}
-
+/** Il conto Alpaca su cui girano queste strategie: è uno solo, e comprano lo stesso fondo, quindi l'ordine è la somma. */
 export function ContoSecondoDemo({ dati }: { dati: DatiDemo2 }) {
   const c = dati.conto;
   return (
     <>
-      <Pannello titolo="Ultimi ordini" destra={<b>{dati.ordini.length}</b>}>
+      <Pannello titolo="Gli ordini sul conto demo" destra={<b>{dati.ordini.length}</b>}
+        info="Feste, paura breve e borsa agitata stanno sullo stesso conto Alpaca e comprano lo stesso fondo: l'ordine al giorno è uno solo, la somma. I soldi e i risultati di ognuna sono separati.">
         {dati.ordini.length ? (
           <div className="cr-scorre">
             <table className="cr-tabella">
@@ -139,7 +107,7 @@ export function ContoSecondoDemo({ dati }: { dati: DatiDemo2 }) {
         ) : <p className="cr-nota">Ancora nessun ordine: il primo parte al primo giro.</p>}
       </Pannello>
 
-      <Pannello titolo="Il conto demo" info="Sul conto ci sono circa 100.000 $ finti: ne lavorano 10.000 per strategia, il resto non si usa. L'interesse si paga solo sul prestito delle parti messe insieme.">
+      <Pannello titolo="Il conto demo" info="Sul conto ci sono circa 100.000 $ finti: ne lavorano 10.000 per strategia, il resto non si usa.">
         <div className="cr-riquadri">
           {ok(c.valore) ? <Riquadro nome="Conto intero" valore={dollari(c.valore)} /> : null}
           {ok(c.contanti) ? <Riquadro nome="Contanti nel conto" valore={dollari(c.contanti)} /> : null}
@@ -149,12 +117,6 @@ export function ContoSecondoDemo({ dati }: { dati: DatiDemo2 }) {
         </div>
       </Pannello>
 
-      {c.passato.length ? (
-        <Pannello titolo="Il passato contro la borsa" destra={`a leva ${c.leva}`}
-          info="L'obiettivo: rendere più dello SPY senza scendere di più. In verde dove il passato lo rispetta. Una strategia chiusa, quando ha venduto tutto, esce dal totale: il suo risultato resta nella sua scheda.">
-          <Obiettivo righe={c.passato} />
-        </Pannello>
-      ) : null}
     </>
   );
 }

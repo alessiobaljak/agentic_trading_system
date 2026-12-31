@@ -8,8 +8,8 @@ from pathlib import Path
 from scripts import parita_aree as p
 
 RADICE = Path(__file__).resolve().parents[1]
-# le azioni che la sessione stock sta fermando (messaggio del 31 dicembre, 11:06 UTC): da svuotare appena ha finito
-IN_CORSO = {"153-SPY-IEF", "224-insieme", "demo2"}
+# le azioni accese su cui il proprietario deve ancora rispondere (31 dicembre 2026): da svuotare con la sua risposta
+IN_CORSO = {"153-SPY-IEF", "224-insieme"}
 
 
 def test_nessuna_strategia_accesa_ha_un_anno_in_perdita():

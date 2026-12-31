@@ -9,8 +9,8 @@ import StatoAzioni from './Stato';
 
 /**
  * L'area Azioni (sessione «trading stock», ripartita da zero l'11 dicembre 2026), speculare all'area Crypto (crypto/area.tsx; il proprietario,
- * 24 dicembre 2026: «stock deve essere speculare a crypto»): Strategie, poi Dettagli (una strategia alla volta, #azioni/dettagli/<demo1, demo2, 20…>)
- * e l'Archivio di tutte le prove (#azioni/archivio/<prove, promosse>). In cima a ogni pagina il servizio vivo e gli allarmi dei demo.
+ * 24 dicembre 2026: «stock deve essere speculare a crypto»): Strategie, poi Dettagli (una strategia alla volta, #azioni/dettagli/<demo1, demo20, 153…>)
+ * e l'Archivio di tutte le prove (#azioni/archivio/<prove, promosse, tolte>). In cima a ogni pagina il servizio vivo e gli allarmi dei demo.
  */
 function PaginaDettagli({ resto, vai }: PropsPagina) {
   return <DettagliAzioni pagina={resto[0]} onPagina={(p) => vai([p])} />;
