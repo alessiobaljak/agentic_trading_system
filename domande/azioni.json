@@ -1,18 +1,18 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2026-12-31T11:01:39Z",
+ "aggiornato": "2026-12-31T12:15:27Z",
  "domande": [
   {
    "id": "anni-in-perdita",
-   "titolo": "Tolgo le strategie accese con due o più anni in perdita?",
+   "titolo": "Quali strategie accese con anni in perdita spengo?",
    "del": "2026-12-31",
-   "testo": "Dal 2016 ogni strategia accesa ha almeno un anno in perdita: con «nessun anno in perdita» si spegne tutto. Anche la borsa ha perso nel 2018 e nel 2022.",
+   "testo": "La tua regola dice nessun anno in perdita, e dal 2016 ogni strategia accesa ne ha almeno uno. Sulla paura a breve hai già detto sì il 31 dicembre: per spegnerla serve solo la conferma in chat. Anche la borsa ha perso nel 2018 e nel 2022.",
    "punti": [
     "Un anno solo: la notte con il modello (2018), la regola sul VIX (2018), le feste (2022), il conto tutte insieme (2022).",
     "Due o tre anni: SPY più titoli di Stato (2018 e 2022), borsa agitata (2018 e 2022), paura a breve (2018, 2022 e 2026)."
    ],
    "consiglio": "Togli le tre con due o più anni in perdita e tieni le altre quattro.",
-   "seNo": "Restano accese tutte e sette.",
+   "seNo": "Restano accese tutte e sette, anche contro la tua regola.",
    "opzioni": [
     "Togli le tre con due o più anni in perdita",
     "Togli tutte quelle con anche un solo anno in perdita",
@@ -38,19 +38,6 @@
     "Approvo le sei regole sul capitale delle azioni",
     "No, avvisami solo se una strategia scende 10 punti più della borsa"
    ]
-  },
-  {
-   "id": "nasdaq-leva-2",
-   "titolo": "Provo sul 2025-2026 il rimbalzo del Nasdaq con la leva 2?",
-   "del": "2026-12-30",
-   "testo": "Nel 2016-2024 rispetta tutte e due le tue regole, cosa riuscita a pochissime: 21,7% l'anno contro il 14,4% della borsa e nessun anno in perdita. Però mancano di poco due voti dell'esame, e basta un costo appena più alto per bocciarla.",
-   "consiglio": "No, per ora: la stessa regola su altri 12 fondi rende poco più delle spese, e senza leva nel 2025 ha reso solo l'1,5%. Può essere in parte fortuna.",
-   "seNo": "Resta fuori dal paper.",
-   "opzioni": [
-    "No, il rimbalzo del Nasdaq resta chiuso",
-    "Sì, prova il 2025-2026 del rimbalzo del Nasdaq con la leva 2"
-   ],
-   "quandoVuoi": true
   }
  ],
  "daFareTitolo": "Piccole cose che puoi fare solo tu",
@@ -87,6 +74,18 @@
   }
  ],
  "risposte": [
+  {
+   "titolo": "Provo sul 2025-2026 il rimbalzo del Nasdaq con la leva 2?",
+   "del": "2026-12-31",
+   "risposta": "No, il rimbalzo del Nasdaq resta chiuso",
+   "fatto": "Resta chiuso: non si apre il 2025-2026 e non va nel paper."
+  },
+  {
+   "titolo": "Tolgo dal demo anche la paura a breve?",
+   "del": "2026-12-31",
+   "risposta": "Sì, togli dal demo anche la paura a breve",
+   "fatto": "Non ancora spenta: uno spegnimento si conferma anche in chat, poi serve una sola installazione sulla macchina."
+  },
   {
    "titolo": "Accendo la notte fra azioni sul secondo demo?",
    "del": "2026-12-31",
