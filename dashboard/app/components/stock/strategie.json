@@ -15084,9 +15084,18 @@
   {
    "numero": 309,
    "nome": "Vendere le società che annunciano una svalutazione pesante",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (−2,4% contro 14,4% l'anno: dopo l'annuncio non scendono più delle altre)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -15124,7 +15133,7 @@
    "numero": 310,
    "nome": "Comprare le società che inquinano di più e vendere quelle che inquinano meno, nello stesso settore",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
