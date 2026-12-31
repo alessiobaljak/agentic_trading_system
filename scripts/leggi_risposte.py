@@ -5,7 +5,7 @@ La pagina «Domande» scrive su Firebase `/risposte/<area>/<id> = {scelta, ora}`
 `snapshot.yml`, ogni due ore o a richiesta, lancia questo script e salva tutto in `domande/risposte.json`, che le sessioni leggono.
 
 * `python3 -m scripts.leggi_risposte`           legge Firebase e scrive il file (solo su GitHub, dove c'è la chiave di lettura);
-* `python3 -m scripts.leggi_risposte --nuove`   senza rete: le risposte a domande ancora aperte in `domande/<area>.json`, da mettere in pratica.
+* `python3 -m scripts.leggi_risposte --nuove`   senza rete: le risposte ancora da mettere in pratica, anche a domande tolte o sostituite nel frattempo.
 
 Prima di mettere in pratica una risposta si rilancia il lavoro e si rilegge: può averla cambiata. Una risposta vale per quello che la domanda chiede. Soldi veri, riavvii e spegnimenti si confermano sempre anche in chat (`domande/README.md`)."""
 from __future__ import annotations
@@ -55,20 +55,30 @@ def pulite(grezze: object) -> dict:
     return fuori
 
 
+# da quando ogni risposta messa in pratica porta l'`id` della domanda: prima non si può sapere quali sono già state lette
+CON_ID_DAL = "2026-12-31T12:26"
+
+
 def nuove(cartella: Path = CARTELLA) -> list[str]:
-    """Le risposte a domande ancora aperte, una riga ciascuna. Una risposta scritta a mano si segnala."""
+    """Le risposte ancora da mettere in pratica, una riga ciascuna: quelle a domande aperte, e quelle a domande tolte o sostituite prima che qualcuno le leggesse (31 dicembre 2026: una risposta del
+    proprietario alla sessione stock è rimasta un'ora e mezza senza che nessuno la vedesse). Una risposta scritta a mano si segnala."""
     try:
         date = json.loads((cartella / "risposte.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return []
     righe = []
     for area in AREE:
-        aperte = json.loads((cartella / f"{area}.json").read_text(encoding="utf-8")).get("domande", [])
-        for d in aperte:
-            r = date.get(area, {}).get(d["id"])
-            if r and str(r["ora"])[:10] >= d["del"]:       # un identificativo riusato non prende la risposta di prima (C498)
-                nota = "" if any(r["scelta"].startswith(o.strip()) for o in d["opzioni"]) else "  (scritta a mano: leggerla intera; se non è chiara, chiedere)"
-                righe.append(f"[{area}] {d['id']}: {d['titolo']} -> «{r['scelta']}» ({r['ora']}){nota}")
+        d = json.loads((cartella / f"{area}.json").read_text(encoding="utf-8"))
+        aperte = d.get("domande", [])
+        for x in aperte:
+            r = date.get(area, {}).get(x["id"])
+            if r and str(r["ora"])[:10] >= x["del"]:       # un identificativo riusato non prende la risposta di prima (C498)
+                nota = "" if any(r["scelta"].startswith(o.strip()) for o in x["opzioni"]) else "  (scritta a mano: leggerla intera; se non è chiara, chiedere)"
+                righe.append(f"[{area}] {x['id']}: {x['titolo']} -> «{r['scelta']}» ({r['ora']}){nota}")
+        note = {x["id"] for x in aperte} | {x["id"] for x in d.get("risposte", []) if x.get("id")}
+        for nome, r in date.get(area, {}).items():
+            if nome not in note and str(r["ora"]) >= CON_ID_DAL:
+                righe.append(f"[{area}] {nome}: domanda non più in elenco -> «{r['scelta']}» ({r['ora']})  (metterla in pratica e scriverla fra le `risposte` con il suo `id`)")
     return righe
 
 

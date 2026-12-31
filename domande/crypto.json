@@ -82,19 +82,22 @@
    "titolo": "Metto nel paper la vendita delle monete di tendenza?",
    "risposta": "Sì.",
    "del": "2026-12-31",
-   "fatto": "Fatto: accesa il 31 dicembre, con 1.000 USDT finti. Le prime vendite dal 1° gennaio."
+   "fatto": "Fatto: accesa il 31 dicembre, con 1.000 USDT finti. Le prime vendite dal 1° gennaio.",
+   "id": "tendenza-nel-paper"
   },
   {
    "titolo": "Posso usare le vecchie entrate nella lista di tendenza?",
    "risposta": "Sì, usa le vecchie entrate con le regole nuove scritte prima.",
    "del": "2026-12-31",
-   "fatto": "Fatto il 31 dicembre: ha passato l'esame e il revisore ha confermato i conti."
+   "fatto": "Fatto il 31 dicembre: ha passato l'esame e il revisore ha confermato i conti.",
+   "id": "tendenza-vecchie-entrate"
   },
   {
    "titolo": "Creo un secondo ramo solo per la dashboard?",
    "risposta": "No, lasciamo un ramo solo.",
    "del": "2026-12-31",
-   "fatto": "Tolto quello che avevo preparato. Il sito si aggiorna da solo, a volte con qualche ora di ritardo."
+   "fatto": "Tolto quello che avevo preparato. Il sito si aggiorna da solo, a volte con qualche ora di ritardo.",
+   "id": "ramo-dashboard"
   },
   {
    "titolo": "Un anno in perdita si accetta anche per le crypto?",
@@ -106,7 +109,8 @@
    "titolo": "Che cosa facciamo con i due conti demo?",
    "risposta": "Tieni i demo solo come prova degli ordini, fuori dalla classifica.",
    "del": "2026-12-30",
-   "fatto": "Fatto: la classifica e il grafico a confronto usano solo i conti con i prezzi veri di Binance. I demo restano accesi, sotto, con i loro pulsanti."
+   "fatto": "Fatto: la classifica e il grafico a confronto usano solo i conti con i prezzi veri di Binance. I demo restano accesi, sotto, con i loro pulsanti.",
+   "id": "demo"
   },
   {
    "titolo": "Aprire il 2025-2026 per F5 con le sorelle?",
@@ -124,7 +128,8 @@
    "titolo": "Quale strategia per il conto vero?",
    "risposta": "Per gennaio aspettiamo, preferisco avere più dati da confrontare.",
    "del": "2026-12-25",
-   "fatto": "Il conto vero resta spento. Il confronto arriva ogni lunedì; te lo richiedo quando ci sono abbastanza settimane."
+   "fatto": "Il conto vero resta spento. Il confronto arriva ogni lunedì; te lo richiedo quando ci sono abbastanza settimane.",
+   "id": "strategia-vera"
   }
  ]
 }
