@@ -58,6 +58,8 @@ SCARTO_STOP = 0.01
 SPESA_VENDUTA = 0.0014
 SPESA_PANIERE = 0.0010
 PANIERE_MINIMO = 30
+ORE_SENZA_SCAMBI = 3
+FUNDING_VERO = "https://www.binance.com/fapi/v1/fundingRate"      # il registro pubblico di Binance (come programma6/funding_api.py): un mese non ancora in archivio si legge da qui
 VOLUME_MINIMO = mis.VOLUME_MINIMO
 CASI_PRIMO, CASI_AVANTI = 40, 100
 MEDIA_MINIMA, QUOTA_MINIMA = 0.01, 0.55
@@ -69,7 +71,7 @@ ORA_MS = 3_600_000
 BASE = "https://data.binance.vision/data/futures/um"
 
 LETTURE = [
-    "Primo gruppo: ora vera dal 7 novembre 00:00 al 17 dicembre 23:59 UTC; i 7 giorni prima si contano sull'ora scritta (codice della 255).",
+    "Primo gruppo: ora vera dal 7 novembre 16:23 al 17 dicembre 23:59 UTC; i 7 giorni prima si contano sull'ora scritta (codice della 255).",
     "Perpetui su monete: tipi_contratto.json con e_moneta_ricerca (anche pre-mercato su una moneta); fuori dal paniere stablecoin, avvolte, PAXG e XAUT.",
     "«Mai in lista»: nessun giro con quella sigla (senza 1000/1000000) nei 7 giorni prima del giro dell'evento, giro dell'evento compreso; vale anche per Bitcoin ed Ether.",
     "Stop: candele dall'ingresso alla 71ª ora più l'apertura della 72ª; prezzo d'uscita (1,25 x ingresso, o l'apertura se già oltre) x 1,01.",
@@ -265,6 +267,8 @@ def cancello(eventi: list, giri: list) -> tuple[list, list]:
         somma = V[:, i - 24:i].sum(axis=1)                 # NaN se manca anche una sola delle 24 candele
         v = somma[indice[e["simbolo"]]]
         e["volume_24h"] = None if np.isnan(v) else float(v)
+        # la moneta si scambiava già prima della finestra ma manca una candela dentro: è un file mancante, non un volume basso (revisione, Medio 2)
+        e["volume_mancante"] = bool(np.isnan(v) and not np.isnan(V[indice[e["simbolo"]], :max(i - 24, 0)]).all())
         if not v >= VOLUME_MINIMO:
             esclusi.append(e)
             continue
@@ -297,6 +301,39 @@ def riassunto_cancello(ammessi: list, esclusi: list, conti: dict) -> dict:
 # Prezzi e funding
 # ---------------------------------------------------------------------------
 
+_TURNO, _ULTIMA = threading.Lock(), [0.0]
+
+
+def funding_dal_registro(s: str, u: datetime, v: datetime) -> list | None:
+    """I pagamenti veri in [u, v) dal registro pubblico di Binance; None se non risponde o se l'intervallo non è finito da dieci minuti. Una richiesta ogni 0,7 secondi (il limite è 500 ogni 5 minuti)."""
+    if datetime.now(UTC) < v + timedelta(minutes=10):
+        return None
+    da, a = int(u.timestamp() * 1000), int(v.timestamp() * 1000)
+    f = DATI / "funding_registro" / s / f"{da}-{a}.json"
+    if not f.exists():
+        out, inizio = [], da
+        while inizio < a:
+            with _TURNO:
+                time.sleep(max(0.0, 0.7 - (time.monotonic() - _ULTIMA[0])))
+                _ULTIMA[0] = time.monotonic()
+                try:
+                    r = requests.get(FUNDING_VERO, params={"symbol": s, "startTime": inizio, "endTime": a - 1, "limit": 1000}, headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
+                except requests.RequestException:
+                    return None
+            if r.status_code != 200:
+                return None
+            pagina = r.json()
+            out += [[int(x["fundingTime"]) - int(x["fundingTime"]) % 1000, float(x["fundingRate"])] for x in pagina]
+            if len(pagina) < 1000:
+                break
+            inizio = int(pagina[-1]["fundingTime"]) + 1
+        if not out and a - da >= 8 * ORA_MS:                                # otto ore senza nessun pagamento: non è una risposta buona
+            return None
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(json.dumps(out))
+    return [(t, x) for t, x in json.loads(f.read_text())]
+
+
 class Mercato:
     """Matrici orarie del mark (apertura, massimo, chiusura) e funding cumulabile, solo per le monete e i giorni chiesti."""
 
@@ -314,11 +351,25 @@ class Mercato:
                 i = ts // ORA_MS - self.t0
                 if 0 <= i < self.n:
                     self.O[j, i], self.H[j, i], self.C[j, i] = o, h, c
+        # Dopo la cancellazione dal listino Binance pubblica ancora per settimane un prezzo mark che si muove, ma nessuno scambia più: da lì in poi i prezzi non esistono (revisione del programma, 31 dicembre 2026, Bloccante 1).
+        # Tolta = dall'ultima ora con scambi il volume resta a zero per almeno ORE_SENZA_SCAMBI, fino alla fine dei giorni letti (due in più di quelli chiesti)
+        self.fine_scambi: dict = {}
+        ieri = datetime.now(UTC).date() - timedelta(days=1)
+        volumi = scarica("klines", {s: {g + timedelta(days=k) for g in gg for k in range(3) if g + timedelta(days=k) <= ieri or k == 0} for s, gg in richieste.items()})
+        for s, j in self.col.items():
+            v = {ts // ORA_MS: x for ts, (x,) in colonne(volumi[s], (7,)).items()}
+            vive = [i for i, x in v.items() if x > 0]
+            if vive and max(v) - max(vive) >= ORE_SENZA_SCAMBI:
+                k = max(vive) - self.t0
+                self.fine_scambi[s] = self.quando(k + 1)
+                for A in (self.O, self.H, self.C):
+                    A[j, max(k + 1, 0):] = np.nan
         # ultimo prezzo noto prima dell'ora x (per le monete tolte e i buchi)
         visti = np.where(~np.isnan(self.C), np.arange(self.n), -1)
         self.ultimo = np.maximum.accumulate(visti, axis=1)
         self.fine_file = np.where((~np.isnan(self.C)).any(axis=1), self.ultimo[:, -1], -1)
         self._funding: dict = {}
+        self.senza_funding_vero: set = set()
 
     def ora(self, t: datetime) -> int:
         return int(t.timestamp()) // 3600 - self.t0
@@ -350,6 +401,7 @@ class Mercato:
             self._funding.update(pool.map(uno, sorted(intervalli.items())))
 
     def _registro_funding(self, s: str, da: datetime, a: datetime):
+        a = max(da, min(a, self.fine_scambi.get(s, a)))                  # una moneta tolta dal listino non paga più
         righe, buchi, stimati = [], [], []
         inizio = datetime(da.year, da.month, 1, tzinfo=UTC)
         while inizio < a:
@@ -358,7 +410,10 @@ class Mercato:
             veri = mis.funding_mese(s, inizio.year, inizio.month, {})
             if veri and max(t for t, _ in veri) >= int(v.timestamp() * 1000) - 8 * ORA_MS:
                 righe += [(t, x) for t, x in veri if u.timestamp() * 1000 <= t < v.timestamp() * 1000]
+            elif (dal_registro := funding_dal_registro(s, u, v)) is not None:
+                righe += dal_registro
             else:
+                self.senza_funding_vero.add(f"{s} {inizio:%Y-%m}")
                 st, mancanti = self._stima(s, u, v)
                 righe += st
                 stimati += [t for t, _ in st]
@@ -752,9 +807,9 @@ def modo_prova() -> None:
 
 
 def _committato() -> bool:
-    f = str(Path(__file__).resolve().relative_to(RADICE))
-    noto = subprocess.run(["git", "ls-files", "--error-unmatch", f], cwd=RADICE, capture_output=True).returncode == 0
-    return noto and subprocess.run(["git", "diff", "--quiet", "HEAD", "--", f], cwd=RADICE).returncode == 0
+    ff = [str(Path(m.__file__).resolve().relative_to(RADICE)) for m in (mis, let)] + [str(Path(__file__).resolve().relative_to(RADICE))]
+    noto = subprocess.run(["git", "ls-files", "--error-unmatch", *ff], cwd=RADICE, capture_output=True).returncode == 0
+    return noto and subprocess.run(["git", "diff", "--quiet", "HEAD", "--", *ff], cwd=RADICE).returncode == 0
 
 
 def modo_giudizio(nome: str, da: datetime, a: datetime | None, soglia_casi: int) -> None:
@@ -765,6 +820,8 @@ def modo_giudizio(nome: str, da: datetime, a: datetime | None, soglia_casi: int)
     ev, giri, conti = leggi_eventi(da, a)
     ammessi, esclusi = cancello(ev, giri)
     r = riassunto_cancello(ammessi, esclusi, conti)
+    if senza := [f"{e['simbolo']} {e['ora_vera']:%m-%d %H:%M}" for e in esclusi if e.get("volume_mancante")]:
+        raise SystemExit(f"file dei volumi mancante per {len(senza)} entrate ({', '.join(senza[:6])}): completare i dati, nessun rendimento calcolato.")
     if nome == "apri" and not r["si_puo_aprire"]:
         annota(nome, r["ammessi"], r, "non aperto", "cancello non superato")
         raise SystemExit(f"cancello non superato ({r['ammessi']} casi, paniere minimo {r['paniere_minimo']}): non si apre.")
@@ -780,6 +837,8 @@ def modo_giudizio(nome: str, da: datetime, a: datetime | None, soglia_casi: int)
         ammessi = [e for e in ammessi if e["ingresso"] + timedelta(hours=ORE + 1) <= adesso][:soglia_casi]
     try:
         m = prepara_mercato(ammessi, adesso)
+        if m.senza_funding_vero:                            # nessun giudizio con un funding stimato (revisione, Medio 1)
+            raise SystemExit(f"funding vero mancante per {len(m.senza_funding_vero)} monete-mese ({', '.join(sorted(m.senza_funding_vero)[:6])}): nessun rendimento calcolato.")
         stato = calcola(m, ammessi, adesso)
         g = giudizio(m, ammessi, soglia_casi)
         finale = g["esito"] in ("passa", "non passa")
