@@ -3,7 +3,7 @@
 import { useMemo, useState } from 'react';
 import { GIRI, prossimaVolta } from '../../lib/agenti';
 import {
-  discesaMassima, mesiDellaStrategia, ordiniLimite, profittoNelPeriodo, risultatiGiornalieri, type Periodo, speseEFunding, useDettaglio, type Operazione, type RibilancioDettaglio,
+  discesaMassima, mesiDellaStrategia, ordiniLimite, profittoNelPeriodo, risultatiGiornalieri, type Periodo, speseEFunding, useDettaglio, type Caso, type Operazione, type RibilancioDettaglio,
 } from '../../lib/dettagli';
 import {
   STRATEGIE, capitaleNonAncoraPartito, decideIlLunedi, defDi, durataFa, giornoBreve, giornoUtc, testoInAttesa, metriche, nomeMoneta, oraItaliana, pct, soldi, useAdesso, useSerie,
@@ -118,6 +118,39 @@ function ContoDemo({ s, confronto, finto }: { s: StatoRamo; confronto: Confronto
 
 const TIPO_EVENTO: Record<string, string> = { N3: 'moneta nuova', E4: 'funding al tetto' };
 
+/** Le monete di tendenza: ogni riga è una moneta venduta con le dieci comprate accanto. Il risultato è sui prezzi, prima di spese e funding (che sono nel conto). */
+function Casi({ casi }: { casi: Caso[] }) {
+  const aperti = casi.filter((c) => c.stato === 'aperto').sort((a, b) => a.ingresso - b.ingresso);
+  const chiusi = casi.filter((c) => c.stato === 'chiuso' && !c.incompleto).sort((a, b) => (b.uscita ?? 0) - (a.uscita ?? 0)).slice(0, 15);
+  const altre = (c: Caso) => (c.gambe ?? []).slice(1).map((g) => nomeMoneta(g.s)).join(', ');
+  return (
+    <Pannello titolo="Le vendite" info="Ogni volta vende 60 USDT della moneta entrata in lista e compra dieci altre monete da 6 USDT, tirate a sorte. Il risultato è la somma dei due lati, prima di spese e funding. Il giudizio a 100 e a 300 casi si fa sul calcolo della ricerca, che conta anche i casi saltati quando ce ne sono già 12 aperti.">
+      <div className="cr-etichetta-riga">Aperte <b>{aperti.length}</b></div>
+      {aperti.length === 0 ? <p className="cr-sotto" style={{ margin: 0 }}>nessuna</p> : (
+        <table className="cr-tabella">
+          <thead><tr><th>Venduta</th><th>Esce entro</th></tr></thead>
+          <tbody>{aperti.map((c) => <tr key={c.id}><td>{nomeMoneta(c.s)}<span className="cr-fase">con {altre(c)}</span></td><td>{oraItaliana(c.ingresso + 72 * 3600)}</td></tr>)}</tbody>
+        </table>
+      )}
+      <div className="cr-etichetta-riga">Chiuse, le ultime <b>{chiusi.length}</b></div>
+      {chiusi.length === 0 ? <p className="cr-sotto" style={{ margin: 0 }}>nessuna</p> : (
+        <table className="cr-tabella">
+          <thead><tr><th>Venduta</th><th>Risultato</th><th>Chiusa il</th></tr></thead>
+          <tbody>
+            {chiusi.map((c) => (
+              <tr key={c.id}>
+                <td>{nomeMoneta(c.s)}<span className="cr-fase">{c.stop ? 'stop a +25%' : 'tre giorni'}</span></td>
+                <td className={classe(c.lordo)}>{pct(c.lordo)}</td>
+                <td>{c.uscita ? oraItaliana(c.uscita) : '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      )}
+    </Pannello>
+  );
+}
+
 function Eventi({ aperte, chiuse }: { aperte: Operazione[]; chiuse: Operazione[] }) {
   const ordinate = [...chiuse].sort((a, b) => (b.uscita ?? 0) - (a.uscita ?? 0)).slice(0, 10);
   return (
@@ -197,7 +230,7 @@ function Una({ def }: { def: DefStrategia }) {
   const conNumeri = !inAttesa && !!s && s.equity != null;
   const mesi = mesiDellaStrategia(def, inAttesa ? { ...dr, stato: null, giorni: null } : dr, m.giornoDiOggi);
   const frase = !d.arrivato ? 'Lettura…' : inAttesa ? testoInAttesa(def, inAttesa) : conNumeri ? null : s?.stato ?? 'Spento o non ancora partito.';
-  const conto = def.tipo === 'demo' && !def.rete && conNumeri;
+  const conto = def.tipo === 'demo' && !def.rete && !def.casi && conNumeri;
 
   return (
     <>
@@ -210,9 +243,11 @@ function Una({ def }: { def: DefStrategia }) {
             eventi ? { nome: 'Operazioni aperte', valore: (s!.aperte_n3 ?? 0) + (s!.aperte_e4 ?? 0) }
               : { nome: 'Tiene', valore: `${s!.long ?? 0} comprate, ${s!.short ?? 0} vendute` },
             eventi && { nome: 'Operazioni chiuse', valore: s!.chiuse ?? 0, sotto: s!.rendimento_medio != null ? `in media ${pct(s!.rendimento_medio)}` : null },
-            !eventi && !def.rete && { nome: 'Prossima decisione', valore: <FraQuanto calcola={prossima(def)} />, sotto: decideIlLunedi(def) ? 'il lunedì' : 'ogni notte' },
+            !eventi && !def.rete && !def.casi && { nome: 'Prossima decisione', valore: <FraQuanto calcola={prossima(def)} />, sotto: decideIlLunedi(def) ? 'il lunedì' : 'ogni notte' },
             def.rete && { nome: 'Ordini in attesa', valore: s!.ordini_in_attesa ?? 0 },
             def.rete && { nome: 'Operazioni chiuse', valore: s!.operazioni_chiuse ?? 0 },
+            def.casi && { nome: 'Vendite aperte', valore: `${s!.casi_aperti ?? 0} di 12`, sotto: s!.casi_in_attesa ? `${s!.casi_in_attesa} in arrivo` : null },
+            def.casi && { nome: 'Vendite chiuse', valore: s!.operazioni_chiuse ?? 0, sotto: s!.media_a_caso != null ? `in media ${pct(s!.media_a_caso)}, ${s!.stop ?? 0} con lo stop` : 'il primo giudizio a 100' },
             spese != null && {
               nome: <>Spese pagate<Info etichetta="che cosa sono le spese">{def.finto ? 'Le commissioni di Binance: 0,02% per gli ordini in attesa, 0,05% a mercato.'
                 : def.tipo === 'demo' ? 'Commissioni vere del conto demo, dalla partenza della fase.' : 'Commissioni simulate, dall\'inizio.'}</Info></>,
@@ -249,8 +284,9 @@ function Una({ def }: { def: DefStrategia }) {
       </div>
 
       {eventi && <Eventi aperte={d.aperte} chiuse={d.chiuse} />}
+      {def.casi && d.arrivato && <Casi casi={d.casi} />}
 
-      {d.arrivato && mesi && (
+      {d.arrivato && mesi && !def.casi && (
         <Pannello titolo="Mese per mese dal 2021"
           info={eventi
             ? 'Prima della partenza nel bot: gli eventi dal 2021 con il 5% del capitale ciascuno, il risultato diviso in parti uguali sui giorni in cui erano aperti. Poi i numeri veri del bot.'

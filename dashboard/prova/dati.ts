@@ -309,10 +309,17 @@ export function creaDati(scenario: string | null): Albero {
       errore: null,
     },
     // il seguito dei paper dal 28 dicembre 2026 (un conto solo per strategia) e gli ordini in attesa sotto il prezzo
-    paper_mercato: Object.fromEntries((['f5', 'g1', 'g11', 'g1n', 'g1t', 'g1tm', 'f5t', 'f5tc', 'f5tb', 'f5tl'] as const).map((n, i) => [n, {
+    paper_mercato: { tendenza: {
+      stato: { stato: 'acceso', equity: 1_012.4, capitale_iniziale: 1_000, conto_ridotto: 1_000, rendimento: 0.0124, long: 19, short: 2, casi_aperti: 2, casi_in_attesa: 1, operazioni_chiuse: 3, media_a_caso: 0.021, stop: 1, aggiornato: adesso - 400 },
+      giorni: { [g(2)]: 1_003.1, [g(1)]: 1_008.8, [g(0)]: 1_012.4 },
+      casi: Object.fromEntries([['PEPEUSDT', null, 20], ['WIFUSDT', null, 44], ['MOGUSDT', 0.084, 90], ['PNUTUSDT', -0.262, 120], ['ACTUSDT', 0.121, 150]].map(([s, r, h], i) => [`c${9 - i}`, {
+        id: `c${9 - i}`, s, posto: 3 + i, ingresso: adesso - Number(h) * 3600, stato: r == null ? 'aperto' : 'chiuso', ...(r == null ? {} : { lordo: r, uscita: adesso - (Number(h) - 72) * 3600, stop: Number(r) < -0.2 }),
+        gambe: [s, 'M1USDT', 'SUIUSDT', 'ADAUSDT', 'XRPUSDT', 'DOGEUSDT', 'APTUSDT', 'ARBUSDT', 'OPUSDT', 'TIAUSDT', 'SEIUSDT'].map((x) => ({ s: x, dentro: 1 })),
+      }])),
+    }, ...Object.fromEntries((['f5', 'g1', 'g11', 'g1n', 'g1t', 'g1tm', 'f5t', 'f5tc', 'f5tb', 'f5tl'] as const).map((n, i) => [n, {
       stato: { stato: 'acceso', equity: 1023.11 + 6 * (i % 4) - 5 * i, capitale_iniziale: 1_000, conto_ridotto: 1_000, long: 31, short: 25, limite_eseguiti: 54, limite_totali: 56, aggiornato: adesso - 600 },
       giorni: { '2026-12-28': 1008.1, [g(0)]: 1023.11 + 6 * (i % 4) - 5 * i },
-    }])),
+    }])) },
     paper_come_demo: Object.fromEntries((['oab', 'oac'] as const).map((n) => [n, {
       stato: { stato: 'acceso', equity: 1_000, capitale_iniziale: 1_000, conto_ridotto: 1_000, rendimento: 0, long: 0, short: 0, ordini_in_attesa: 94, operazioni_chiuse: 0, aggiornato: adesso - 900 },
       giorni: { '2026-12-28': 1_000, [g(0)]: 1_000 },

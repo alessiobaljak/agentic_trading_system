@@ -59,6 +59,6 @@ def test_i_conti_paper_come_il_demo_e_le_letture_pubbliche_del_mercato_demo():
     fb = _Fb({"/paper_mercato/g1/stato": {"stato": "acceso", "equity": 1001.5}, "/paper_come_demo/g1/stato": {"stato": "acceso", "equity": 1003.2, "rendimento": 0.0032, "long": 3, "short": 2, "aggiornato": 1_800_000_000}})
     t = "\n".join(s.sezione_paper_come_demo(fb, http))
     assert len(visti) == 5 and "regole: 2 voci" in t and "in 2 ore diverse" in t
-    assert "- G1: acceso, equity 1,001.50" in t and "- Gemello sui dati del demo, G1: acceso, equity 1,003.20" in t and t.count("non ancora partito") == 12
+    assert "- G1: acceso, equity 1,001.50" in t and "- Gemello sui dati del demo, G1: acceso, equity 1,003.20" in t and t.count("non ancora partito") == 13
     t = "\n".join(s.sezione_paper_come_demo(fb, lambda *a, **k: SimpleNamespace(status_code=451, json=lambda: {})))
     assert "regole: NON LETTO (HTTP 451)" in t and "prezzi mark" not in t

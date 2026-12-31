@@ -8,7 +8,10 @@ from pathlib import Path
 RADICE = Path(__file__).resolve().parents[1]
 # la prova di ogni strategia del paper; None = nate prima del periodo chiuso (11 dicembre 2026) e già misurate anche sul 2025-2026
 PROVA = {"f5": None, "g1": None, "g11": None, "g1n": None, "eventi": None, "g1t": 275, "g1tm": 275, "f5t": 278, "f5tc": 282, "f5tb": 282,
-         "f5tl": 302}
+         "f5tl": 302, "tendenza": 339}
+# il dato non esiste prima di ottobre 2026, quindi il 2021-2024 e il 2025-2026 non si possono fare: vale il gruppo mai guardato, aperto una volta sola con le regole scritte prima, la revisione PASS e il sì del
+# proprietario sia all'apertura sia al paper (31 dicembre 2026). Nessun'altra strategia entra così senza una sua richiesta esplicita
+SENZA_PASSATO = {339: ("trecentotrentanovesima", "2026-12-31-PROVA_339.md")}
 # tolte dal paper con il sì del proprietario (29 dicembre 2026) dopo il 2025-2026: non si riaccendono con le stesse regole
 TOLTE = {"oab": 305, "oac": 305}
 
@@ -26,8 +29,18 @@ def test_ogni_strategia_nel_paper_ha_la_sua_prova_scritta_qui():
 
 def test_nessuna_strategia_nel_paper_senza_il_2025_2026():
     aperture = json.loads((RADICE / "research" / "vault" / "aperture.json").read_text(encoding="utf-8"))
-    senza = {n: p for n, p in PROVA.items() if p is not None and str(p) not in aperture}
+    senza = {n: p for n, p in PROVA.items() if p is not None and str(p) not in aperture and p not in SENZA_PASSATO}
     assert not senza, f"prima si apre il periodo chiuso, poi il paper: {senza}"
+
+
+def test_senza_passato_solo_con_il_gruppo_nuovo_la_revisione_e_il_si_del_proprietario():
+    assert set(SENZA_PASSATO) == {339}
+    for prova, (cartella, rapporto) in SENZA_PASSATO.items():
+        dove = RADICE / "research" / "programma7" / f"risultati_{cartella}"
+        assert json.loads((dove / "apri.json").read_text(encoding="utf-8"))["giudizio"]["esito"] == "passa"
+        assert "proprietario" in json.loads((dove / "APERTURA.json").read_text(encoding="utf-8"))["consenso"]
+        assert "PASS" in (RADICE / "audits" / "reports" / rapporto).read_text(encoding="utf-8")
+        assert "Metto nel paper la vendita delle monete di tendenza" in (RADICE / "docs" / "decisioni_del_proprietario.md").read_text(encoding="utf-8")
 
 
 def test_le_strategie_tolte_restano_spente_fuori_dalla_dashboard_e_con_lo_storico_salvato():
