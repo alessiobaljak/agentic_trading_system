@@ -1,120 +1,125 @@
 'use client';
 
-import { useState } from 'react';
-import { GIRI, prossimaVolta } from '../../lib/agenti';
-import { giornoBreve, oraItaliana } from '../../lib/conti';
-import { inAttesa, rispostaDi, salvaRisposta, togliRisposta, useDomande, useRisposteDate, type AreaDomande, type Data, type Domanda } from '../../lib/domande';
-import { FraQuanto } from '../dettagli/Cornice';
+import { useId, useState } from 'react';
+import { giornoBreve } from '../../lib/conti';
+import { aperte, rispostaDi, RISPOSTA_MASSIMA, salvaRisposta, togliRisposta, useDomande, useRisposteDate, type AreaDomande, type Data, type Domanda } from '../../lib/domande';
 
 /**
- * «Domande per te»: quello che aspetta una tua risposta, area per area, con il consiglio e cosa succede se non rispondi. Un tocco salva la risposta su Firebase;
- * la sessione la legge al giro dopo, la mette in pratica e la sposta fra «Le tue ultime risposte». Finché non l'ha letta si può cambiare. Se il salvataggio non
- * riesce, la frase si copia e si incolla in chat. Sotto, i passi che puoi fare solo tu.
+ * «Domande»: solo quelle che aspettano una risposta (il proprietario, 31 dicembre 2026: «non capisco quali sono domande, cosa è passato cosa è presente [...] io voglio vedere solo le domande aperte e per ogni
+ * domanda devi poter anche prevedere un campo libero di testo»). Per ognuna: la domanda, il consiglio, le risposte pronte e un campo per scrivere con parole sue. Data la risposta, la domanda sparisce; resta una
+ * riga con «Cambia» finché la sessione non l'ha letta. Il passato e i passi da fare stanno in Archivio (Passato). Il numero del menu, quello in alto e le schede in pagina contano la stessa cosa.
  */
-function UnaDomanda({ area, d, data: arrivata }: { area: AreaDomande; d: Domanda; data?: Data }) {
-  const [inCorso, setInCorso] = useState<string | null>(null);
+function UnaDomanda({ area, d, numero, di }: { area: AreaDomande; d: Domanda; numero: number; di: number }) {
+  const [inCorso, setInCorso] = useState(false);
   const [problema, setProblema] = useState(false);
-  const [punti, setPunti] = useState<string | null>(null);   // l'opzione che chiede quale punto cambiare
-  // Firebase mostra subito la scelta anche senza rete: è «salvata» solo quando il server ha risposto (C500)
-  const data = inCorso == null ? arrivata : undefined;
-  const scegli = async (frase: string) => {
-    setInCorso(frase);
+  const [testo, setTesto] = useState('');
+  const campo = useId();
+  const invia = async (frase: string) => {
+    if (!frase.trim()) return;
+    setInCorso(true);
     setProblema(false);
     try {
       await salvaRisposta(area, d.id, frase);
-      setPunti(null);
     } catch {
       setProblema(true);
       await navigator.clipboard?.writeText(frase).catch(() => undefined);
     }
-    setInCorso(null);
+    setInCorso(false);
   };
   return (
-    <article className="cr-pannello dm-domanda" data-calma={d.quandoVuoi || data ? '' : undefined}>
-      <header><h2>{d.titolo}</h2><span>{data ? `hai risposto il ${oraItaliana(data.ora / 1000)}` : d.quandoVuoi ? 'quando vuoi' : `aspetta dal ${giornoBreve(d.del)}`}</span></header>
+    <article className="cr-pannello dm-domanda" data-calma={d.quandoVuoi ? '' : undefined}>
+      <header>
+        {(di > 1 || d.quandoVuoi) && <span>{[di > 1 && `Domanda ${numero} di ${di}`, d.quandoVuoi && 'senza fretta'].filter(Boolean).join(', ')}</span>}
+        <h2>{d.titolo}</h2>
+      </header>
       <p>{d.testo}</p>
-      {d.punti && <ol>{d.punti.map((p) => <li key={p}>{p}</li>)}</ol>}
-      <dl>
-        <div><dt>Il mio consiglio</dt><dd>{d.consiglio}</dd></div>
-        {!data && <div><dt>Se non rispondi</dt><dd>{d.seNo}</dd></div>}
-      </dl>
-      <div className="dm-risposte" role="group" aria-label="la tua risposta">
-        {d.opzioni.map((o) => {
-          const sua = !!data?.scelta.startsWith(o.trim());
-          const chiede = o.endsWith(' ') && !!d.punti;
-          return (
-            <button key={o} type="button" aria-pressed={sua} disabled={inCorso != null} onClick={() => (chiede ? setPunti(punti ? null : o) : void scegli(o.trim()))}>
-              {inCorso === o.trim() ? 'Salvo…' : sua ? data!.scelta : chiede ? `${o.trim()}…` : o}
-            </button>
-          );
-        })}
+      {d.punti && <details className="dm-punti"><summary>Leggi i {d.punti.length} punti</summary><ol>{d.punti.map((p) => <li key={p}>{p}</li>)}</ol></details>}
+      <p className="dm-consiglio"><b>Il mio consiglio:</b> {d.consiglio}</p>
+      <div className="dm-risposte" role="group" aria-label="risposte pronte">
+        {d.opzioni.filter((o) => !o.endsWith(' ')).map((o) => <button key={o} type="button" disabled={inCorso} onClick={() => void invia(o)}>{o}</button>)}
       </div>
-      {punti && (
-        <div className="dm-quale">
-          <span>Quale punto?</span>
-          {d.punti!.map((p, i) => <button key={p} type="button" title={p} disabled={inCorso != null} onClick={() => void scegli(`${punti.trim()} ${i + 1}`)}>{i + 1}</button>)}
-        </div>
-      )}
-      {data && (
-        <p className="dm-salvata" role="status">
-          Salvata. La leggo al prossimo giro, fra <b><FraQuanto calcola={(adesso) => prossimaVolta(GIRI[area][0], adesso)} /></b>. Per farmela leggere subito, scrivimi in chat.
-          {' '}<button type="button" onClick={() => void togliRisposta(area, d.id).catch(() => setProblema(true))}>Togli la risposta</button>
-        </p>
-      )}
-      {problema && <p className="dm-problema" role="alert">Non sono riuscito a salvarla: ho copiato la frase, incollala in chat. Se succede sempre, manca la regola di Firebase fra i passi qui sotto.</p>}
+      <form className="dm-libera" onSubmit={(e) => { e.preventDefault(); void invia(testo); }}>
+        <label htmlFor={campo}>Oppure scrivi la tua risposta</label>
+        <textarea id={campo} rows={2} maxLength={RISPOSTA_MASSIMA} value={testo} onChange={(e) => setTesto(e.target.value)} placeholder="Con parole tue" />
+        <button type="submit" disabled={inCorso || !testo.trim()}>{inCorso ? 'Invio…' : 'Invia'}</button>
+        <small>Niente chiavi o password: le risposte finiscono nel repository, che è pubblico.</small>
+      </form>
+      <small className="dm-seno">Se non rispondi: {d.seNo}</small>
+      {problema && <p className="dm-problema" role="alert">Non sono riuscito a salvarla: ho copiato la risposta, incollala in chat.</p>}
     </article>
+  );
+}
+
+function Inviata({ area, d, data }: { area: AreaDomande; d: Domanda; data: Data }) {
+  return (
+    <li>
+      <span><b>{d.titolo}</b> Hai risposto: «{data.scelta}»</span>
+      <button type="button" onClick={() => void togliRisposta(area, d.id).catch(() => undefined)}>Cambia</button>
+    </li>
   );
 }
 
 export default function Domande({ area }: { area: AreaDomande }) {
   const { dati, errore } = useDomande();
-  const date = useRisposteDate();
+  const date = useRisposteDate()[area];
   const d = dati[area];
-  const altra: AreaDomande = area === 'crypto' ? 'azioni' : 'crypto';
-  const n = inAttesa(d, date[area]);
-  const diLa = inAttesa(dati[altra], date[altra]);
   if (!d) return <p className="cr-nota">{errore ? 'Non riesco a leggere le domande da GitHub: riprovo da solo fra qualche minuto.' : 'Leggo le domande…'}</p>;
+  const daDare = aperte(d, date);
+  const inviate = d.domande.flatMap((x) => { const r = rispostaDi(x, date); return r ? [{ x, r }] : []; });
   return (
     <>
       <div className="ag-testa">
-        <h1>{n === 0 ? 'Nessuna domanda per te' : n === 1 ? 'Una domanda per te' : `${n} domande per te`}</h1>
-        <p>Tocca una risposta: si salva da sola e la leggo io.{diLa > 0 && <> Nelle {altra} {diLa === 1 ? 'ne aspetta' : 'ne aspettano'} <a href={`#${altra}/domande`}>{diLa === 1 ? 'una' : diLa}</a>.</>}</p>
+        <h1>{daDare.length === 0 ? 'Nessuna domanda aperta' : daDare.length === 1 ? 'Una domanda aperta' : `${daDare.length} domande aperte`}</h1>
+        <p>{daDare.length === 0 ? 'Quando mi serve una tua risposta, la trovi qui.' : 'Tocca una risposta pronta o scrivi la tua: la leggo io, non serve copiarla in chat.'}</p>
       </div>
-      <div className="dm-elenco">{[...d.domande].sort((a, b) => Number(!!a.quandoVuoi || !!rispostaDi(a, date[area])) - Number(!!b.quandoVuoi || !!rispostaDi(b, date[area])))
-        .map((x) => <UnaDomanda key={x.id} area={area} d={x} data={rispostaDi(x, date[area])} />)}</div>
-      {d.daFare.length > 0 && (
-        <section className="cr-pannello">
-          <h2>{d.daFareTitolo ?? 'Passi che puoi fare solo tu'}</h2>
-          <ul className="dm-passi">
-            {d.daFare.map((x) => <li key={x.titolo}><b>{x.titolo}</b><span>{x.dove}</span><span>{x.tempo}</span><span>{x.sblocca}</span></li>)}
-          </ul>
-        </section>
-      )}
-      {d.risposte.length > 0 && (
-        <section className="cr-pannello">
-          <h2>Le tue ultime risposte</h2>
-          <ul className="dm-storia">
-            {d.risposte.map((r) => <li key={r.titolo + r.del}><small>{giornoBreve(r.del)}</small><div><b>{r.titolo}</b><p>«{r.risposta}»</p><p>{r.fatto}</p></div></li>)}
-          </ul>
+      <div className="dm-elenco">{daDare.map((x, i) => <UnaDomanda key={x.id} area={area} d={x} numero={i + 1} di={daDare.length} />)}</div>
+      {inviate.length > 0 && (
+        <section className="dm-inviate">
+          <h2>Risposte inviate, le leggo al prossimo giro</h2>
+          <ul>{inviate.map(({ x, r }) => <Inviata key={x.id} area={area} d={x} data={r} />)}</ul>
         </section>
       )}
     </>
   );
 }
 
-/** Il numero accanto alla voce del menu. */
-export function ContoDomande({ area }: { area: AreaDomande }) {
-  const { dati } = useDomande();
-  const n = inAttesa(dati[area], useRisposteDate()[area]);
-  return n ? <span className="dm-conto" aria-label={`${n} in attesa`}>{n}</span> : null;
+/** In Archivio: le risposte già messe in pratica e i passi che può fare solo il proprietario. */
+export function Passato({ area }: { area: AreaDomande }) {
+  const d = useDomande().dati[area];
+  if (!d || (!d.risposte.length && !d.daFare.length)) return null;
+  return (
+    <div className="dm-passato">
+      {d.risposte.length > 0 && (
+        <details className="cr-pannello">
+          <summary>Le tue risposte, e cosa ne è seguito <span>{d.risposte.length}</span></summary>
+          <ul className="dm-storia">
+            {d.risposte.map((r) => <li key={r.titolo + r.del}><small>{giornoBreve(r.del)}</small><div><b>{r.titolo}</b><p>«{r.risposta}»</p><p>{r.fatto}</p></div></li>)}
+          </ul>
+        </details>
+      )}
+      {d.daFare.length > 0 && (
+        <details className="cr-pannello">
+          <summary>{d.daFareTitolo ?? 'Passi che puoi fare solo tu'} <span>{d.daFare.length}</span></summary>
+          <ul className="dm-passi">
+            {d.daFare.map((x) => <li key={x.titolo}><b>{x.titolo}</b><span>{x.dove}</span><span>{x.tempo}</span><span>{x.sblocca}</span></li>)}
+          </ul>
+        </details>
+      )}
+    </div>
+  );
 }
 
-/** In alto, su ogni pagina: quante domande aspettano in tutto. Porta all'area che si sta guardando, o all'altra se qui non ce ne sono. */
-export function AvvisoDomande({ area }: { area: string }) {
-  const { dati } = useDomande();
-  const date = useRisposteDate();
-  const [c, a] = [inAttesa(dati.crypto, date.crypto), inAttesa(dati.azioni, date.azioni)];
-  if (!c && !a) return null;
-  const dove = area === 'azioni' ? (a ? 'azioni' : 'crypto') : c ? 'crypto' : 'azioni';
-  return <a className="dm-avviso" href={`#${dove}/domande`}><b>{c + a}</b><span>{c + a === 1 ? 'domanda per te' : 'domande per te'}</span></a>;
+const useAperte = (area: AreaDomande) => aperte(useDomande().dati[area], useRisposteDate()[area]).length;
+
+/** Il numero accanto alla voce del menu e accanto al nome dell'area: le domande aperte di quell'area, le stesse che si vedono in pagina. */
+export function ContoDomande({ area }: { area: AreaDomande }) {
+  const n = useAperte(area);
+  return n ? <span className="dm-conto" aria-label={n === 1 ? 'una domanda aperta' : `${n} domande aperte`}>{n}</span> : null;
+}
+
+/** In alto: le domande aperte dell'area che si sta guardando. Le altre si vedono dal numero accanto al nome della loro area. */
+export function AvvisoDomande({ area }: { area: AreaDomande }) {
+  const n = useAperte(area);
+  if (!n) return null;
+  return <a className="dm-avviso" href={`#${area}/domande`}><b>{n}</b><span>{n === 1 ? 'domanda aperta' : 'domande aperte'}</span></a>;
 }

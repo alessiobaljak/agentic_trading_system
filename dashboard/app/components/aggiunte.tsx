@@ -4,7 +4,7 @@ import { useStatoCrypto } from '../lib/strategie';
 import type { Area, Pagina, PropsPagina } from './aree';
 import Agenti from './agenti/Agenti';
 import DettagliAzioni from './dettagli/DettagliAzioni';
-import Domande, { ContoDomande } from './domande/Domande';
+import Domande, { ContoDomande, Passato } from './domande/Domande';
 import { useAzioni } from './stock/dati';
 import StrategieAzioni from './strategie/StrategieAzioni';
 
@@ -42,9 +42,11 @@ const domande = (area: 'crypto' | 'azioni'): Pagina => ({
 
 /** Le pagine «Agenti» e «Domande per te» dopo i Dettagli, e al posto delle pagine con lo stesso nome quelle in `nuove`. */
 function conAgenti(area: Area, Contenuto: Pagina['Contenuto'], nuove: Record<string, Pagina['Contenuto']> = {}): Area {
-  const pagine = area.pagine.map((p) => (nuove[p.id] ? { ...p, Contenuto: nuove[p.id] } : p));
+  const quale = area.id === 'azioni' ? 'azioni' : 'crypto';
+  const conPassato = (p: Pagina): Pagina => ({ ...p, Contenuto: (props: PropsPagina) => <><Passato area={quale} /><p.Contenuto {...props} /></> });
+  const pagine = area.pagine.map((p) => (nuove[p.id] ? { ...p, Contenuto: nuove[p.id] } : p.id === 'archivio' ? conPassato(p) : p));
   const dopo = pagine.findIndex((p) => p.id === 'dettagli') + 1;
-  return { ...area, pagine: [...pagine.slice(0, dopo), pagina(Contenuto), domande(area.id === 'azioni' ? 'azioni' : 'crypto'), ...pagine.slice(dopo)] };
+  return { ...area, Conto: () => <ContoDomande area={quale} />, pagine: [...pagine.slice(0, dopo), pagina(Contenuto), domande(quale), ...pagine.slice(dopo)] };
 }
 
 export const conAggiunteCrypto = (area: Area) => conAgenti(area, AgentiCrypto);

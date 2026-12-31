@@ -7,7 +7,7 @@ import {
 } from '../../lib/agenti';
 import { durataFa, useAdesso } from '../../lib/conti';
 import { durata } from '../../lib/viz';
-import { inAttesa, useDomande, useRisposteDate } from '../../lib/domande';
+import { aperte, useDomande, useRisposteDate } from '../../lib/domande';
 import { Pannello } from '../comuni/Pannello';
 import Mappa, { menoMovimento, type MandoMappa } from './Mappa';
 import Nastro from './Nastro';
@@ -188,7 +188,7 @@ export default function Agenti({ area, battito }: { area: AreaAgenti; battito: n
   const minuto = Math.floor(istante / 30);
   // le situazioni cambiano ai salvataggi, non ai secondi: si rifanno ogni mezzo minuto (o a ogni passo mentre si rivede)
   const { dati: domande } = useDomande();
-  const attese = inAttesa(domande[area], useRisposteDate()[area]);
+  const attese = aperte(domande[area], useRisposteDate()[area]).length;
   const sit = useMemo(() => {
     const s = situazione(area, eventi, istante);
     // dal vivo, le domande in attesa accendono «Tu»: la pagina «Domande per te»

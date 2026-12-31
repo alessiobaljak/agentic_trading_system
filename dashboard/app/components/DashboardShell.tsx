@@ -214,11 +214,12 @@ export default function DashboardShell() {
           {AREE.map((a) => (
             <button key={a.id} role="tab" aria-selected={a.id === area.id} onClick={() => apri([a.id, a.pagine[0].id])}>
               {a.nome}
+              {a.Conto && <a.Conto />}
             </button>
           ))}
         </nav>
 
-        <AvvisoDomande area={area.id} />
+        <AvvisoDomande area={area.id === 'azioni' ? 'azioni' : 'crypto'} />
         <Orologio />
 
         <div className="cr-utente">

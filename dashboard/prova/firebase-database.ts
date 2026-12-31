@@ -101,6 +101,10 @@ export async function set(r: DatabaseReference, valore: Valore): Promise<void> {
 
 export const remove = (r: DatabaseReference): Promise<void> => set(r, null);
 
+export async function update(r: DatabaseReference, valori: Record<string, Valore>): Promise<void> {
+  for (const [k, v] of Object.entries(valori)) if (v != null || leggi(`${r.percorso}/${k}`) != null) await set({ percorso: `${r.percorso}/${k}`, vincoli: [] }, v);
+}
+
 /** La transazione finta di «Prova i pulsanti» (components/strategie/ProvaPulsanti.tsx): legge, decide, scrive. */
 export async function runTransaction(r: DatabaseReference, f: (v: Valore) => Valore): Promise<{ committed: boolean; snapshot: DataSnapshot }> {
   const nuovo = f(leggi(r.percorso));

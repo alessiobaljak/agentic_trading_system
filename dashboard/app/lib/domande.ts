@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { onValue, ref, remove, serverTimestamp, set } from 'firebase/database';
+import { onValue, ref, serverTimestamp, update } from 'firebase/database';
 import { firebaseReady, getRtdb } from './firebase';
 
 /**
@@ -63,14 +63,38 @@ export function useRisposteDate(): DateDaQui {
   }, []);
   return date;
 }
+/** Una risposta scritta a mano può essere lunga: Firebase ne accetta 240 lettere per voce, il resto va in voci accanto (`<id>--2`, `<id>--3`, `<id>--4`). Le stesse regole in scripts/leggi_risposte.py. */
+const PEZZO = 240;
+const PEZZI = 4;
+export const RISPOSTA_MASSIMA = PEZZO * PEZZI;
+const voce = (id: string, k: number) => (k === 0 ? id : `${id}--${k + 1}`);
+
 /** La risposta a questa domanda, se è stata data dopo che è stata fatta (un identificativo riusato non prende quella di prima). */
 export const rispostaDi = (d: Domanda, date: Record<string, Data> = {}): Data | undefined => {
   const r = date[d.id];
-  return r && r.ora >= Date.parse(`${d.del}T00:00:00Z`) ? r : undefined;
+  if (!r || r.ora < Date.parse(`${d.del}T00:00:00Z`)) return undefined;
+  let scelta = r.scelta;
+  for (let k = 1; k < PEZZI && date[voce(d.id, k)]; k += 1) scelta += date[voce(d.id, k)].scelta;
+  return { ...r, scelta };
 };
-export const salvaRisposta = (area: AreaDomande, id: string, scelta: string) =>
-  set(ref(getRtdb(), `risposte/${area}/${id}`), { scelta, ora: serverTimestamp() });
-export const togliRisposta = (area: AreaDomande, id: string) => remove(ref(getRtdb(), `risposte/${area}/${id}`));
+/** Il testo a pezzi di 240, senza tagliare a metà un'emoji. */
+const aPezzi = (testo: string): string[] => {
+  const pezzi = [''];
+  for (const c of testo) {
+    if (pezzi[pezzi.length - 1].length + c.length > PEZZO) pezzi.push('');
+    pezzi[pezzi.length - 1] += c;
+  }
+  return pezzi.slice(0, PEZZI);
+};
+const scrivi = (area: AreaDomande, id: string, testo: string | null) => {
+  const voci: Record<string, unknown> = {};
+  const pezzi = testo ? aPezzi(testo) : [];
+  for (let k = 0; k < PEZZI; k += 1) voci[voce(id, k)] = pezzi[k] ? { scelta: pezzi[k], ora: serverTimestamp() } : null;
+  return update(ref(getRtdb(), `risposte/${area}`), voci);
+};
+export const salvaRisposta = (area: AreaDomande, id: string, testo: string) => scrivi(area, id, testo.trim().replace(/\s+/g, ' ').slice(0, RISPOSTA_MASSIMA));
+export const togliRisposta = (area: AreaDomande, id: string) => scrivi(area, id, null);
 
-/** Quante aspettano davvero: quelle «quando vuoi» e quelle a cui ha già risposto da qui non contano. */
-export const inAttesa = (d: DomandeArea | null, date: Record<string, Data> = {}) => (d?.domande ?? []).filter((x) => !x.quandoVuoi && !rispostaDi(x, date)).length;
+/** Le domande aperte: quelle senza risposta, prima le urgenti. È l'unico conto usato in tutta la dashboard. */
+export const aperte = (d: DomandeArea | null, date: Record<string, Data> = {}): Domanda[] =>
+  (d?.domande ?? []).filter((x) => !rispostaDi(x, date)).sort((a, b) => Number(!!a.quandoVuoi) - Number(!!b.quandoVuoi));
