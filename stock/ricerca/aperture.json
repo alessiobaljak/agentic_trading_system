@@ -371,5 +371,11 @@
   "motivo": "V0 T5 della 175 senza cambiarlo, titoli 501-1500, 25 per lato; sviluppo t 6,1 e 7 anni su 7 in guadagno: controllo di sviluppo passato",
   "data": "2026-12-24T08:13:35.263613+00:00",
   "decisione": "«se devi aprire il vault 2025 e 2026 fallo da solo» (il proprietario, 24 dicembre 2026)"
+ },
+ "224": {
+  "motivo": "versione A del conto insieme (REGOLE_224.md sezione 8), stesso codice, dal 1/1/2025 all'ultimo mese intero; 7 condizioni su 8 nel 2016-2024, revisione PASS sui numeri",
+  "data": "2026-12-31T00:37:31.188643+00:00",
+  "revisione": "stock/revisioni/2026-12-30-prova-224.md",
+  "decisione": "«Sì, apri il 2025-2026 per il conto insieme delle azioni» (il proprietario, dalla dashboard, 30 dicembre 2026, 21:57 UTC; domande/risposte.json)"
  }
 }

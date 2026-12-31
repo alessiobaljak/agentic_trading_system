@@ -1,19 +1,7 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2026-12-30T21:28:00Z",
+ "aggiornato": "2026-12-31T00:40:00Z",
  "domande": [
-  {
-   "id": "conto-insieme",
-   "titolo": "Apro il 2025-2026 per il conto che unisce le strategie?",
-   "del": "2026-12-30",
-   "testo": "Il conto che fa lavorare insieme le strategie delle azioni ha passato 7 regole su 8 sul 2016-2024: 20,8% l'anno contro 14,8% della borsa, discesa peggiore 18% contro 34%, un solo anno in perdita (2022). Cade su una regola sola: non batte abbastanza la migliore strategia da sola.",
-   "consiglio": "Sì, aspettandosi circa il 18% l'anno e non il 20,8% del calcolo.",
-   "seNo": "Il 2025-2026 resta chiuso e il conto insieme resta fuori dal paper.",
-   "opzioni": [
-    "Sì, apri il 2025-2026 per il conto insieme delle azioni",
-    "No, il conto insieme delle azioni resta fuori"
-   ]
-  },
   {
    "id": "regole-capitale",
    "titolo": "Approvi le sei regole sul capitale delle azioni?",
@@ -120,5 +108,12 @@
    "sblocca": "le regole scritte tornano uguali a quelle che hai deciso"
   }
  ],
- "risposte": []
+ "risposte": [
+  {
+   "titolo": "Apro il 2025-2026 per il conto che unisce le strategie?",
+   "del": "2026-12-30",
+   "risposta": "Sì, apri il 2025-2026 per il conto insieme delle azioni",
+   "fatto": "Aperto il 31 dicembre 2026, una volta sola e con lo stesso codice: il calcolo è in corso, il risultato arriva qui e in chat."
+  }
+ ]
 }
