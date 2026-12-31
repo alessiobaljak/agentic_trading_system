@@ -1,0 +1,4 @@
+ora_utc,prova,variante,parametri,impronta,scala,seme,operazioni,giorni,rendimento_totale,annuo,discesa_max,sharpe_252,spy_totale,esito,note
+2026-12-31 09:39:11,282,A,"{""posti"": 4, ""quota"": 0.25, ""scarto_in"": 0.002, ""uscita"": ""asta"", ""versione"": ""A""}",6b9dddcef6a0,"1 minuto, chiusura in giornata",282,,,,,,,,non eseguita,controllo delle pause fallito: ritrovate 171/237 = 72.2% (minimo 80%); nessun rendimento calcolato
+2026-12-31 09:39:11,282,B,"{""posti"": 4, ""quota"": 0.25, ""scarto_in"": 0.002, ""spy"": true, ""uscita"": ""asta"", ""versione"": ""B""}",6e9216d27afd,"1 minuto, chiusura in giornata",282,,,,,,,,non eseguita,controllo delle pause fallito: nessun rendimento calcolato
+2026-12-31 09:39:11,282,C,"{""posti"": 4, ""quota"": 0.25, ""scarto_in"": 0.002, ""uscita"": ""60 minuti"", ""versione"": ""C""}",33cf4c858da8,"1 minuto, chiusura in giornata",282,,,,,,,,non eseguita,controllo delle pause fallito: nessun rendimento calcolato
