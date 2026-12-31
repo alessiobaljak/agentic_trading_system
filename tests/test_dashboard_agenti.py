@@ -172,6 +172,18 @@ def test_una_risposta_scritta_a_mano_arriva_intera_e_senza_segreti():
     assert p["crypto"]["demo"]["scelta"] == "la chiave è [tolto] e scrivi a [tolto], ma tieni F5"
 
 
+def test_una_risposta_a_una_domanda_sostituita_non_si_perde(tmp_path):
+    """31 dicembre 2026: il proprietario aveva risposto alla stock, la domanda è stata sostituita e la risposta è rimasta senza che nessuno la vedesse."""
+    from scripts import leggi_risposte as lr
+    (tmp_path / "crypto.json").write_text(json.dumps({"domande": [], "risposte": [{"id": "letta", "titolo": "x"}]}), encoding="utf-8")
+    (tmp_path / "azioni.json").write_text(json.dumps({"domande": [{"id": "nuova", "del": "2027-01-02", "titolo": "?", "opzioni": ["Sì"]}]}), encoding="utf-8")
+    ora = "2027-01-02T08:00:00Z"
+    (tmp_path / "risposte.json").write_text(json.dumps({"crypto": {"letta": {"scelta": "Sì", "ora": ora}, "vecchia": {"scelta": "Sì", "ora": "2026-12-30T08:00:00Z"}},
+                                                        "azioni": {"sostituita": {"scelta": "Sì, togli", "ora": ora}}}), encoding="utf-8")
+    righe = lr.nuove(tmp_path)
+    assert len(righe) == 1 and "sostituita: domanda non più in elenco -> «Sì, togli»" in righe[0]
+
+
 def test_una_risposta_tolta_sparisce_dal_file(tmp_path, monkeypatch):
     """C497 (30 dicembre 2026): tolta l'unica risposta, il file si svuota; se Firebase non risponde resta com'è."""
     import sys
