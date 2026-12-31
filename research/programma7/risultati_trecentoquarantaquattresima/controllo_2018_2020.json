@@ -1,0 +1,151 @@
+{
+ "totale": {
+  "operazioni": 732,
+  "durata_media_giorni": 43.19398907103825,
+  "quota_vinte": 0.5546448087431693,
+  "vincita_media": 0.2345415511569072,
+  "perdita_media": -0.2848629224302901,
+  "uscite": {
+   "rotazione": 684,
+   "chiusura finale": 26,
+   "moneta finita": 13,
+   "cambio di lato": 9
+  }
+ },
+ "anni": {
+  "2018": {
+   "netto_somma": 0.32410643942652495,
+   "netto_composto": 0.3678934029666663,
+   "netto_esame": 0.4213383712544824,
+   "settimane": 40,
+   "ricambio_medio": 0.35629963778152507,
+   "lordo": 0.3432006265229582,
+   "spese": 0.009971509866104337,
+   "funding": 0.0,
+   "long": -0.18653378465972967,
+   "short": 0.5197629013165832,
+   "operazioni": 109,
+   "durata_media_giorni": 42.174311926605505,
+   "quota_vinte": 0.5963302752293578,
+   "vincita_media": 0.31087110885694436,
+   "perdita_media": -0.29894146312231434,
+   "uscite": {
+    "rotazione": 103,
+    "moneta finita": 4,
+    "cambio di lato": 2
+   }
+  },
+  "2019": {
+   "netto_somma": -0.1043482411510478,
+   "netto_composto": -0.11009942550712537,
+   "netto_esame": -0.1043482411510478,
+   "settimane": 52,
+   "ricambio_medio": 0.4117825357269892,
+   "lordo": -0.08095965902113013,
+   "spese": 0.01497555597409748,
+   "funding": 0.0,
+   "long": -0.17758626782905007,
+   "short": 0.08165105283382261,
+   "operazioni": 322,
+   "durata_media_giorni": 39.75155279503105,
+   "quota_vinte": 0.5403726708074534,
+   "vincita_media": 0.20600543016302217,
+   "perdita_media": -0.20615310838673626,
+   "uscite": {
+    "rotazione": 311,
+    "cambio di lato": 6,
+    "moneta finita": 5
+   }
+  },
+  "2020": {
+   "netto_somma": -0.09022562278997515,
+   "netto_composto": -0.11828156297765413,
+   "netto_esame": -0.09199475264860212,
+   "settimane": 51,
+   "ricambio_medio": 0.4218549828621199,
+   "lordo": -0.07719517199191306,
+   "spese": 0.015039201421990861,
+   "funding": 0.0,
+   "long": 0.5113863669591909,
+   "short": -0.6036207403730948,
+   "operazioni": 301,
+   "durata_media_giorni": 47.245847176079735,
+   "quota_vinte": 0.5548172757475083,
+   "vincita_media": 0.23456468769842562,
+   "perdita_media": -0.3671733454750431,
+   "uscite": {
+    "rotazione": 270,
+    "chiusura finale": 26,
+    "moneta finita": 4,
+    "cambio di lato": 1
+   }
+  }
+ },
+ "settimane": {
+  "settimane": 143,
+  "annuo": 0.04710275472200073,
+  "volatilita": 0.2073613948037212,
+  "sharpe": 0.22715296049482128,
+  "discesa_max": -0.34741089797569824,
+  "asimmetria": -0.023444529580765795,
+  "curtosi": 4.200793039208719
+ },
+ "saldo_finale": 1073.306264827191,
+ "netto_composto": 0.07330626482719627,
+ "discesa": -0.3518946475047069,
+ "discesa_prezzi_peggiori": -0.4399031318112042,
+ "ricambio_medio": 0.39985511534987805,
+ "lato_lungo_medio": 0.4901123853481679,
+ "lato_corto_medio": 0.48944499990004586,
+ "posizioni_massime": 38,
+ "operazioni_peggiori": [
+  {
+   "sym": "LINKUSDT",
+   "lato": "venduto",
+   "entrata": "2018-12-17",
+   "uscita": "2020-06-29",
+   "usdt": -157.7356732940846
+  },
+  {
+   "sym": "LENDUSDT",
+   "lato": "venduto",
+   "entrata": "2020-01-06",
+   "uscita": "2020-10-12",
+   "usdt": -156.74660328440194
+  },
+  {
+   "sym": "EOSUSDT",
+   "lato": "venduto",
+   "entrata": "2018-04-16",
+   "uscita": "2018-05-21",
+   "usdt": -84.40927981521212
+  },
+  {
+   "sym": "BANDUSDT",
+   "lato": "venduto",
+   "entrata": "2020-07-13",
+   "uscita": "2020-12-27",
+   "usdt": -84.33241176697868
+  },
+  {
+   "sym": "MTLUSDT",
+   "lato": "comprato",
+   "entrata": "2018-04-16",
+   "uscita": "2019-01-28",
+   "usdt": -84.29467579612984
+  }
+ ],
+ "conta": {
+  "lunedì": 143,
+  "lunedì sotto 20 ammesse": 0,
+  "lunedì senza apertura o volume (monete)": 23,
+  "ordini senza filtri (minimo 5)": 1327,
+  "sotto il minimo: ritocco": 2431,
+  "moneta finita": 13,
+  "sotto il minimo: apertura": 37,
+  "sotto il minimo: apertura Bitcoin": 37,
+  "chiusura finale": 26
+ },
+ "primo_lunedi": "2018-04-02",
+ "somma": 0.129532575485502
+}
