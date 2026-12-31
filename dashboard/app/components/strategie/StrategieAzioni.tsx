@@ -36,7 +36,7 @@ export default function StrategieAzioni() {
       <QuadroAzioni />
 
       <h2 className="cr-gruppo-titolo">La prova degli ordini <span>una scheda per strategia: dicono se gli ordini partono bene, non quanto si guadagna; poi il conto vero</span></h2>
-      <AvvisoGiro dati={tutte.demo2} adesso={adesso} />
+      {STRATEGIE_AZIONI.some((s) => s.conto2) && <AvvisoGiro dati={tutte.demo2} adesso={adesso} />}
       <div className="cr-griglia-veri">
         {uno && <Conto nome={uno.nome} colore={uno.colore} tipo="demo" link="#azioni/dettagli/demo1">
           <span><b>{v?.quote_attuali ? `Tiene ${v.quote_attuali.toLocaleString('it-IT')} quote di SPY` : 'In contanti'}</b></span>

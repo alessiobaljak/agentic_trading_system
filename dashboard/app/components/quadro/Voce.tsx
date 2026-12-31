@@ -42,7 +42,7 @@ export default function Voce({ area, voci, vivo }: { area: AreaAgenti; voci: Voc
   const su = con.filter((v) => v.oggi! > 0).length;
   const [prima, ultima] = [con[0], con[con.length - 1]];
   const giorno = area === 'crypto' ? 'oggi' : "nell'ultimo giorno di borsa";
-  const quante = su === 0 ? `Nessuna strategia guadagna ${giorno}.` : su === con.length ? `Tutte le ${con.length} strategie guadagnano ${giorno}.`
+  const quante = con.length === 1 ? `Una sola strategia accesa: ${su ? 'guadagna' : 'non guadagna'} ${giorno}.` : su === 0 ? `Nessuna strategia guadagna ${giorno}.` : su === con.length ? `Tutte le ${con.length} strategie guadagnano ${giorno}.`
     : `${su} strategie su ${con.length} ${su === 1 ? 'guadagna' : 'guadagnano'} ${giorno}.`;
   const salute = vivo == null ? '' : vivo ? '' : area === 'crypto' ? 'Attenzione: il bot non dà segnali.' : 'Attenzione: il servizio non dà segnali.';
   const veri = voci.filter((v) => v.tipo === 'demo' && v.inizio != null);
@@ -54,7 +54,7 @@ export default function Voce({ area, voci, vivo }: { area: AreaAgenti; voci: Voc
     const adesso = Date.now() / 1000;
     const p = passo(area, adesso);
     const detto = (x: number | null) => pct(x).replace('−', 'meno ').replace('+', 'più ').replace('%', ' per cento');
-    const testo = [`${saluto()}.`, salute, quante, `La migliore è ${prima.breve}, ${detto(prima.oggi)}. La peggiore è ${ultima.breve}, ${detto(ultima.oggi)}.`,
+    const testo = [`${saluto()}.`, salute, quante, con.length === 1 ? `${prima.breve}, ${detto(prima.oggi)}.` : `La migliore è ${prima.breve}, ${detto(prima.oggi)}. La peggiore è ${ultima.breve}, ${detto(ultima.oggi)}.`,
       veri.length ? `Sui conti demo, dalla partenza: ${veri.map((v) => `${v.breve}, ${detto(v.inizio)}`).join('; ')}.` : '', `${p.nome} fra ${fra(p.t - adesso, true)}.`].join(' ');
     const u = new SpeechSynthesisUtterance(testo);
     u.lang = 'it-IT';
@@ -70,7 +70,7 @@ export default function Voce({ area, voci, vivo }: { area: AreaAgenti; voci: Voc
       <div>
         <h1>{ciao ? `${ciao}. ` : ''}{salute || quante}</h1>
         <p>
-          {salute && `${quante} `}La migliore è <b>{prima.breve} {pct(prima.oggi)}</b>, la peggiore <b>{ultima.breve} {pct(ultima.oggi)}</b>. {demo}<Prossimo area={area} />
+          {salute && `${quante} `}{con.length === 1 ? <><b>{prima.breve} {pct(prima.oggi)}</b>.</> : <>La migliore è <b>{prima.breve} {pct(prima.oggi)}</b>, la peggiore <b>{ultima.breve} {pct(ultima.oggi)}</b>.</>} {demo}<Prossimo area={area} />
         </p>
       </div>
       {puo && (
