@@ -1,16 +1,16 @@
 # Stato sistema (snapshot)
-_Generato: 2026-12-31 00:22 UTC_
+_Generato: 2026-12-31 00:36 UTC_
 - macchina: non letta qui (lo stato lo fa GitHub): disco, memoria e orologio sono nella risposta «stato» della macchina
 
 ## Il bot (un solo processo: paper, demo e conto vero)
 - stato: **running** (🟢 online)
-- ultimo heartbeat: 2026-12-31 00:22 UTC
+- ultimo heartbeat: 2026-12-31 00:36 UTC
 - DRY_RUN: True
 
 ## Paper F5 (strategie nuove, eseguito dal bot)
-- stato: **acceso** (2026-12-30 23:35 UTC)
+- stato: **acceso** (2026-12-31 00:36 UTC)
 - prova a secco (2026-10-25 08:29 UTC, pesi del 2026-10-19): universo 100, 20 long, 20 short; pesi maggiori CRVUSDT -6.3%, ETHFIUSDT -6.2%, LITUSDT -6.0%, MORPHOUSDT -7.9%, POLUSDT +6.3%, TRXUSDT +38.1%, WLFIUSDT -14.2%, XMRUSDT -11.7%, ZECUSDT -5.8%, ZENUSDT -6.6%
-- equity: **$12,071.66** su $10,000 (+20.72%) · costi $132.84 · funding pagato $-1,426.96
+- equity: **$12,132.72** su $10,000 (+21.33%) · costi $132.84 · funding pagato $-1,429.31
 - posizioni: 31 long, 25 short · ultimo ribilancio 2026-12-28
 - ordini limite: 610 eseguiti su 626 · tutto a mercato sarebbe costato $106.02 · in attesa del controllo dell'ora: 0
 - pesi maggiori: HYPEUSDT -13.4%, ASTERUSDT -10.6%, LDOUSDT -10.3%, VVVUSDT -9.5%, SKYUSDT -9.4%, ATOMUSDT +8.6%, SUIUSDT +8.5%, SEIUSDT +8.5%, LITUSDT -8.3%, PROMUSDT -8.1%
@@ -42,7 +42,7 @@ _Generato: 2026-12-31 00:22 UTC_
 ## Paper con la tendenza (una riga ciascuno)
 - G1 con la tendenza: acceso, equity $10,902.34 (+9.02%), 13 long e 13 short, ultimo cambio 2026-12-31
 - G1 con la tendenza a metà: acceso, equity $10,268.55 (+2.69%), 33 long e 27 short, ultimo cambio 2026-12-31
-- F5 con la tendenza: acceso, equity $10,823.19 (+8.23%), 9 long e 8 short, ultimo cambio 2026-12-28
+- F5 con la tendenza: acceso, equity $10,828.55 (+8.29%), 9 long e 8 short, ultimo cambio 2026-12-28
 - F5 con la tendenza e il tetto al 30%: acceso, equity $10,851.66 (+8.52%), 9 long e 8 short, ultimo cambio 2026-12-28
 - F5 con la tendenza e il tetto al 50%: acceso, equity $10,854.34 (+8.54%), 9 long e 8 short, ultimo cambio 2026-12-28
 - F5 con la tendenza solo sulle comprate: acceso, equity $11,281.18 (+12.81%), 9 long e 24 short, ultimo cambio 2026-12-28
@@ -79,7 +79,7 @@ _Generato: 2026-12-31 00:22 UTC_
 - G1 con la tendenza: acceso, equity 1,092.79 (+9.28%), 8 long e 14 short, ordini limite eseguiti 58 su 62, aggiornato 2026-12-30 23:36 UTC
 - G1 con la tendenza a metà: acceso, equity 1,065.93 (+6.59%), 33 long e 23 short, ordini limite eseguiti 120 su 123, aggiornato 2026-12-30 23:36 UTC
 - G11: acceso, equity 1,025.54 (+2.55%), 31 long e 27 short, ordini limite eseguiti 94 su 94, aggiornato 2026-12-30 23:36 UTC
-- G1 neutra: acceso, equity 1,060.95 (+6.09%), 34 long e 23 short, ordini limite eseguiti 101 su 103, aggiornato 2026-12-30 23:35 UTC
+- G1 neutra: acceso, equity 1,070.16 (+7.02%), 33 long e 27 short, ordini limite eseguiti 101 su 103, aggiornato 2026-12-31 00:35 UTC
 - Ordini sotto il prezzo, 4 ore: tolta dal paper; valore finale 1,000.00 USDT, 0 monete rimaste in mano, fermo dal 2026-12-29 20:26 UTC
 - Ordini sotto il prezzo, 24 ore: tolta dal paper; valore finale 994.37 USDT, 4 monete rimaste in mano, fermo dal 2026-12-29 20:50 UTC
 - Gemello sui dati del demo, F5 con la tendenza e il tetto al 50%: acceso, equity 1,053.74 (+5.37%), 8 long e 5 short, ordini limite eseguiti 11 su 13, aggiornato 2026-12-30 23:36 UTC
@@ -165,13 +165,13 @@ _Nessuna coppia ha passato in questo run._
 
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
-| recovery | 64 | 4.8% |
 | trades | 6 | 0.5% |
-| holdout | 1 | 0.1% |
 | total_return | 1207 | 91.4% |
-| consistency | 17 | 1.3% |
-| regime | 22 | 1.7% |
 | pf_ex_top | 3 | 0.2% |
+| regime | 22 | 1.7% |
+| recovery | 64 | 4.8% |
+| consistency | 17 | 1.3% |
+| holdout | 1 | 0.1% |
 
 - quasi-passaggi (un solo criterio, di poco): **1** — sono i semi delle mutazioni del run successivo
 
@@ -179,13 +179,13 @@ _Nessuna coppia ha passato in questo run._
 
 | Criterio che ferma | Casi | Quota |
 |---|---|---|
-| recovery | 2737 | 8.1% |
 | trades | 936 | 2.8% |
-| holdout | 153 | 0.5% |
 | total_return | 26463 | 78.0% |
-| consistency | 589 | 1.7% |
-| regime | 2815 | 8.3% |
 | pf_ex_top | 242 | 0.7% |
+| regime | 2815 | 8.3% |
+| recovery | 2737 | 8.1% |
+| consistency | 589 | 1.7% |
+| holdout | 153 | 0.5% |
 
 - quasi-passaggi (un solo criterio, di poco): **40** — sono i semi delle mutazioni del run successivo
 
