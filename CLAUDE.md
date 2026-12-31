@@ -107,14 +107,14 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
   del paper o del demo (`research/VAULT.md`, `research/src/vault.py`, `tests/test_vault.py`).
 * **7 dicembre (azioni)**: «non è lo scettico [...] ma i dati che devono dirci se una strategia è valida oppure no»: nessuna idea si
   scarta prima del calcolo con una stima; ogni idea si prova sui dati, e resta senza prova solo se il dato non esiste (scritto quale e
-  quanto costa). Le 72 idee delle azioni scartate senza dati si riaprono (`stock/METODO.md` sezione 6). Vale come principio per ogni area.
+  quanto costa). Le 72 idee delle azioni scartate senza dati si riaprono. Vale come principio per ogni area.
 * **8 dicembre (azioni)**: «Se l'abbiamo sistemato sulle crypto perché qui no?»: lo Sharpe corretto delle azioni si conta come quello delle
   crypto dal 27 novembre (dispersione simmetrica, giorni efficaci), soglia 0,80; la regola di prima accanto; le prove già fatte si ricontano
-  e quelle che passassero vanno dal revisore (`stock/METODO.md` sezione 1).
+  e quelle che passassero vanno dal revisore (oggi: `stock/ricerca/giudizio.py`).
 * **11 dicembre (azioni)**: «l'asticella deve sempre rimanere stabile [...] ogni nuova idea deve vedere solo i propri dati chiusi»,
   «Sì procedi»: niente sconto per il numero delle prove; un'idea passa se batte lo SPY con probabilità almeno 0,80 sui suoi dati del
   2016-2024 e poi batte lo SPY anche sui suoi dati chiusi (2025-settembre 2026); il revisore controlla il programma, non l'idea
-  (`stock/METODO.md` sezione 1).
+  (oggi: `stock/VAULT.md` e `stock/README.md`; dal 29 dicembre contano solo le versioni della prova stessa).
 * **12 dicembre**: «La proposta su BFUSD per ora scartala [...] io sto cercando strategie come F5 dove ho punti percentuale ogni giorno»:
   l'interesse sulla garanzia è scartato; le proposte del mattino mettono prima le strategie che rendono punti percentuali, poi i ritocchi
   dei costi; anche i video sono una fonte di idee (`docs/leve_di_profitto.md`, `.claude/agents/strategy-scout.md`). Lo stesso giorno: «si
@@ -153,6 +153,9 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
   La sera, dopo la dashboard nuova: «ogni sezione abbia la propria dignità senza ripetizione di informazioni» (Strategie: come vanno tutte; Dettagli: il confronto e una alla volta; Agenti; Domande per te; Archivio); «vedo che c'è allocatore e miglioratore fermi»: **strategy-improver lavora ogni giorno** nel giro
   delle 08:17, un passo vero alla volta; l'allocatore resta il lunedì. «Se una strategia passa 2021-2024 **apri in auto, non chiudere**»: dopo l'esame e il PASS del revisore il 2025-2026 si apre senza chiedere, i controlli in più informano e non bloccano (`research/VAULT.md` regola 4). «Se hai delle domande per me
   **mettile nella Dashboard**»: ogni domanda in attesa va anche in `domande/crypto.json` (`domande/README.md`).
+
+* **31 dicembre**: «le due sessioni crypto e stock devono seguire stessi processi, protocollo, agenti e modi di lavorare, quello che cambia possono essere solo gli agenti scout e ricercatore [...] per essere specifici del settore»: sei agenti uguali per tutti, due per settore (`strategy-scout`, `strategy-researcher` per le crypto; `-azioni` per le azioni),
+  la scheda di ogni area in `REGOLE_COMUNI.md` sezione 5b, incarichi fissi in `research/INCARICHI.md`, il controllo ogni lunedì con `python3 -m scripts.parita_aree`. Le decisioni sulle azioni dal 15 al 30 dicembre sono in `docs/decisioni_del_proprietario.md`.
 
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e
@@ -303,6 +306,8 @@ l'agente sono giu', ed e' un'informazione che vale la pena dare subito.
 ## Subagent: quando usarli (`.claude/agents/`, dal 7 novembre 2026)
 
 Principio del proprietario: chi scrive una strategia non la valuta, chi la valuta non la modifica; il paper lo decide la sessione principale, demo e soldi veri il proprietario.
+
+**Gli agenti sono gli stessi per crypto e azioni** (31 dicembre 2026, `REGOLE_COMUNI.md` sezione 5): i sei qui sotto sono un file solo per tutte le aree; chi cerca e chi calcola hanno un file per settore con la parte comune identica (`tests/test_agenti_uguali.py`). Gli incarichi a chi cerca e a chi calcola si copiano da `research/INCARICHI.md`.
 
 * **strategy-researcher** (modello medio): esegue UNA prova del registro, con le regole già scritte e committate; più istanze in
   parallelo su prove diverse (al massimo 3 insieme).

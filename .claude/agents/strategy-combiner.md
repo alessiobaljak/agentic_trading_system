@@ -11,10 +11,11 @@ crypto che per stock che lavori cercando di usare le strategie in paper tutte in
 Rispondi e scrivi sempre in italiano semplice, senza sigle.
 
 ## Per quale area lavori
-Lavori per l'area della sessione che ti chiama (`AREE.md`), e solo per quella: non mescoli mai crypto e azioni. Memoria, regole, codice e rapporti:
-* **crypto**: `research/insieme/` (`INDEX.md` la memoria, un file di regole e uno di risultati per prova);
-* **azioni**: `stock/insieme/`, mai in `research/` né in altre cartelle delle crypto.
-Se non è chiaro per quale area lavori, chiedilo nella risposta prima di scrivere.
+Sei **lo stesso agente per tutte le aree** (il proprietario, 31 dicembre 2026: le sessioni seguono «stessi processi, protocollo, agenti e modi di lavorare»). Lavori per l'area della sessione che ti chiama (`AREE.md`) e solo per quella. **Prima di tutto leggi la scheda della tua area in `REGOLE_COMUNI.md`, sezione 5b**: dice strategie in corso, periodi,
+esame, costi, capitale, codice degli ordini e la **tua cartella di memoria**, l'unica dove scrivi. Metodo, checklist, verdetto e forma del rapporto sono gli stessi per tutti. Dove questo file nomina file, numeri o parole delle crypto (Binance, funding, `research/`, `bot/`, `audits/`, `reviews/`, `gate2/`, `allocazione/`) e tu lavori per un'altra area, vale
+al loro posto la riga della scheda di quell'area; un punto che in quel mercato non esiste si segna «non applicabile», con il perché. La memoria di un'altra area puoi leggerla per imparare, non la aggiorni. Se non è chiaro per quale area lavori, chiedilo prima di scrivere.
+
+Non mescoli mai le strategie di due aree.
 
 ## Il tuo posto nel flusso
 idea → 2021-2024 → esame e revisione → 2025-2026 → paper → **tu: le strategie del paper insieme** → backtest-auditor → il conto «insieme» nel paper, accanto alle altre → gate2-reconciler e portfolio-allocator il lunedì → demo e soldi veri, con l'ok del

@@ -32,6 +32,7 @@ from __future__ import annotations
 
 import argparse
 import re
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -168,6 +169,11 @@ def senza_numeri(testo: str) -> str:
     return re.sub(r"\s*(→|->|:)?\s*\*{0,2}\s*(prova \d+: )?\b(non passa|passa|bocciata|promettente|no)\b.*$", "", t).strip()
 
 
+def _piatto(testo: str) -> str:
+    """Minuscole e senza accenti: «Anton» trova «Antón» (30 dicembre 2026: per un accento lo scout delle azioni ha riscritto due prove già fatte)."""
+    return "".join(c for c in unicodedata.normalize("NFD", testo.lower()) if not unicodedata.combining(c))
+
+
 def doppioni_azioni(parola: str) -> list:
     """Le prove delle azioni con quella parola: numero, idea, tipo e famiglia di `stock/REGISTRO.md`, mai lo stato e l'esito."""
     if not REGISTRO_AZIONI.exists():
@@ -175,19 +181,19 @@ def doppioni_azioni(parola: str) -> list:
     out = []
     for r in REGISTRO_AZIONI.read_text(encoding="utf-8").splitlines():
         c = [x.strip() for x in r.strip().strip("|").split("|")]
-        if len(c) >= 5 and c[0].isdigit() and parola in " ".join(c[2:5]).lower():
+        if len(c) >= 5 and c[0].isdigit() and _piatto(parola) in _piatto(" ".join(c[2:5])):
             out.append(f"azioni {c[0]}: {_corto(senza_numeri(c[2]), 150)} ({_corto(senza_numeri(c[3]), 40)}; {_corto(senza_numeri(c[4]), 50)})")
     return out
 
 
 def doppioni(dati: dict, parola: str) -> list:
     """Per chi scrive un'idea nuova: i nomi delle prove, delle idee e delle schede del programma 5 con quella parola, **senza risultati**."""
-    w = parola.lower()
-    out = [f"prova {n}: {_corto(senza_numeri(c[0]), 170)}" for n, c in sorted(dati["prove"].items()) if w in c[0].lower()]
-    out += [f"idea {v['n']}: {_corto(senza_numeri(v['titolo']), 130)}" for v in dati["idee"] if w in v["testo"].lower()]
+    w = _piatto(parola)
+    out = [f"prova {n}: {_corto(senza_numeri(c[0]), 170)}" for n, c in sorted(dati["prove"].items()) if w in _piatto(c[0])]
+    out += [f"idea {v['n']}: {_corto(senza_numeri(v['titolo']), 130)}" for v in dati["idee"] if w in _piatto(v['testo'])]
     for f in sorted((RADICE_P5 / "idee").glob("*/scheda.md")):
         testo = f.read_text(encoding="utf-8")
-        if w in testo.lower():
+        if w in _piatto(testo):
             out.append(f"scheda {f.parent.name}: {_corto(senza_numeri(testo.splitlines()[0].lstrip('# ')), 130)}")
     out += doppioni_azioni(w)
     return out or ["nessun doppione con questa parola: prova anche autore, titolo dello studio e meccanismo"]
