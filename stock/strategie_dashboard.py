@@ -66,10 +66,13 @@ PROMOSSE_SEMPLICI = {
           "Tiene sempre lo SPY intero; negli ultimi 3 giorni di borsa del mese aggiunge titoli di Stato a 7-10 anni (IEF) comprati a debito."),
     176: ("La notte fra azioni con il modello",
           "Ogni sera un modello sceglie 25 azioni da comprare e 25 da vendere allo scoperto fra le 1.500 più scambiate, all'asta di chiusura; tutto chiuso all'asta d'apertura."),
+    224: ("Le strategie del paper in un conto solo",
+          "Undici strategie della borsa sullo stesso conto: otto sempre, con un ottavo ciascuna, e tre di pochi giorni aggiunte con un terzo solo nei loro giorni."),
 }
 # «Da sapere»: il primo avviso di ogni voce in «Da guardare prima di fidarsi» (ELENCO_PROVE.md), riscritto senza sigle. Per la 13 il primo
 # punto è una correzione del revisore, non un avviso: si prende quello sugli anni negativi.
 DA_SAPERE = {
+    224: "Nel 2016-2024 ha passato 7 condizioni su 8: il 2025-2026 è stato aperto per decisione del proprietario. Il vantaggio sullo SPY non si distingue ancora dal caso, e nel 2008 la stessa costruzione sarebbe scesa del 48%.",
     176: "Vale solo con le aste di borsa, che in Alpaca chiedono 30.000 $ e 0,4 centesimi per azione: con queste spese il 2025-2026 fa 12,4% l'anno contro 11,9% dello SPY, e senza il 2020 e il 2021 rende meno dello SPY.",
     13: "Tolti gli interessi dei contanti, il 2019 e il 2023 sono negativi; i costi sono quelli misurati fino al 2024.",
     20: "I numeri sono veri, ma è la migliore di 556 versioni e prima del 2016 l'effetto non c'era: può essere fortuna.",

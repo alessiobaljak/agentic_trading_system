@@ -39,7 +39,8 @@
   96,
   116,
   153,
-  176
+  176,
+  224
  ],
  "promosse_semplici": [
   {
@@ -123,6 +124,13 @@
    "nome": "La notte fra azioni con il modello",
    "cosa": "Ogni sera un modello sceglie 25 azioni da comprare e 25 da vendere allo scoperto fra le 1.500 più scambiate, all'asta di chiusura; tutto chiuso all'asta d'apertura.",
    "da_sapere": "Vale solo con le aste di borsa, che in Alpaca chiedono 30.000 $ e 0,4 centesimi per azione: con queste spese il 2025-2026 fa 12,4% l'anno contro 11,9% dello SPY, e senza il 2020 e il 2021 rende meno dello SPY.",
+   "dove": []
+  },
+  {
+   "numero": 224,
+   "nome": "Le strategie del paper in un conto solo",
+   "cosa": "Undici strategie della borsa sullo stesso conto: otto sempre, con un ottavo ciascuna, e tre di pochi giorni aggiunte con un terzo solo nei loro giorni.",
+   "da_sapere": "Nel 2016-2024 ha passato 7 condizioni su 8: il 2025-2026 è stato aperto per decisione del proprietario. Il vantaggio sullo SPY non si distingue ancora dal caso, e nel 2008 la stessa costruzione sarebbe scesa del 48%.",
    "dove": []
   }
  ],
@@ -11212,8 +11220,8 @@
   {
    "numero": 224,
    "nome": "Usare insieme le strategie del paper in un conto solo, con quelle di pochi giorni aggiunte solo nei loro giorni",
-   "esito": "no",
-   "perche": "E (20,8% contro 14,8% l'anno con metà discesa, ma scende 1,4 punti più della regola sul VIX da sola: una condizione su otto)",
+   "esito": "no (promossa)",
+   "perche": "E (20,8% contro 14,8% l'anno con metà discesa, ma scende 1,4 punti più della regola sul VIX da sola: una condizione su otto; aperto lo stesso per decisione del proprietario)",
    "motivi": [
     {
      "lettera": "E",
@@ -11242,8 +11250,8 @@
     "2025": null,
     "2026": null
    },
-   "parola_2025_26": "non aperto",
-   "promossa": false,
+   "parola_2025_26": "meglio della borsa (17,5% contro 13,6% l'anno, discesa 15% contro 19%)",
+   "promossa": true,
    "chiuso": null,
    "capitale": {
     "iniziale": 10000.0,

@@ -1963,6 +1963,11 @@ if __name__ == "__main__":
         notte_t5.main()
     except Exception as e:                                # noqa: BLE001
         print("notte con il modello NON aggiornata:", type(e).__name__, str(e)[:300])
+    try:                                                  # il conto insieme (prova 224): in un processo suo, perché cambia la data di fine e le cartelle delle prove
+        r = subprocess.run([sys.executable, "-m", "stock.paper.insieme"], cwd=QUI.parents[1], capture_output=True, text=True, timeout=600)
+        print(r.stdout[-1500:] if r.returncode == 0 else "conto insieme NON aggiornato: " + (r.stderr.strip().splitlines() or ["?"])[-1][:300])
+    except Exception as e:                                # noqa: BLE001
+        print("conto insieme NON aggiornato:", type(e).__name__, str(e)[:300])
     try:                                                  # la sentinella delle offerte con la precedenza sotto 100 azioni (prova 210): se non risponde il paper va avanti
         from stock.paper import offerte
         offerte.main()

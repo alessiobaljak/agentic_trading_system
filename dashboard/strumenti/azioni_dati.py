@@ -25,7 +25,7 @@ R = STOCK / "ricerca"
 DATI = RADICE / "dashboard" / "app" / "data"
 CAPITALE = 10_000.0
 LINEE = ["13-notte", "13-notte-L2", "20-vigilia", "35-IBS-QQQ", "50-VIX9D", "56-incertezza", "60-V1", "60-V5", "61-V1", "61-V2",
-         "88-IEF-fine-mese", "96-volatilità", "116-DIX-GEX", "153-SPY-IEF", "176-notte"]
+         "88-IEF-fine-mese", "96-volatilità", "116-DIX-GEX", "153-SPY-IEF", "176-notte", "224-insieme"]
 DAL = "2021-01-01"          # come le crypto
 MESE_A_GIORNI = "2026-12"   # da qui in poi si salvano i giorni, perché il mese si completa con i giorni veri
 
@@ -49,7 +49,7 @@ def paper(righe: list[dict]) -> dict:
     per_linea: dict[str, list[dict]] = {}
     for r in righe:
         per_linea.setdefault(r["linea"], []).append(r)
-    borsa = {n: {r["data"]: float(r["rendimento_netto"]) for r in per_linea.get(n, []) if r["tipo"] == "giorno"} for n in ("SPY", "SPY-apertura")}
+    borsa = {n: {r["data"]: float(r["rendimento_netto"]) for r in per_linea.get(n, []) if r["tipo"] == "giorno"} for n in ("SPY", "SPY-apertura", "SPY-insieme")}
     fuori = {}
     for linea in LINEE:
         rr = sorted(per_linea.get(linea, []), key=lambda r: r["data"])
@@ -61,7 +61,7 @@ def paper(righe: list[dict]) -> dict:
         for r in giorni:
             spese += valore * float(r["costi"] or 0)
             valore = CAPITALE * float(r["valore"]) / 100
-            b *= 1 + borsa["SPY-apertura" if linea.startswith("60") else "SPY"].get(r["data"], 0.0)
+            b *= 1 + borsa["SPY-apertura" if linea.startswith("60") else "SPY-insieme" if linea == "224-insieme" else "SPY"].get(r["data"], 0.0)
             ora = posizioni(linea, r["quota"])
             if r is giorni[0] and r["data"] == partenza["data"]:
                 continue            # il giorno della partenza si entra alla chiusura: la quota scritta è quella, vuota, del giorno prima
@@ -139,6 +139,7 @@ def serie_passate() -> dict[str, dict[str, float]]:
         fuori[f"60-{v}"] = unisci(leggi("prova_060/risultati/rendimenti_giornalieri.csv", v), leggi(f"prova_060/risultati/chiuso_{v}.csv", "netto"))
     for v, col in (("V1", "V1_252_lunghe_e_corte_r4_insieme"), ("V2", "V2_126_lunghe_e_corte_r4_insieme")):
         fuori[f"61-{v}"] = unisci(leggi("prova_061/risultati/rendimenti_giornalieri.csv", col), leggi(f"prova_061/risultati/chiuso_{v}.csv", "insieme"))
+    fuori["224-insieme"] = unisci(leggi("../insieme/risultati_224/serie.csv.gz", "A"), leggi("../insieme/risultati_224/apertura/serie.csv.gz", "A"))
     fuori["demo2"] = secondo_demo(fuori, c)
     return fuori
 
@@ -195,10 +196,11 @@ def scrivi(nome: str, d: dict) -> None:
 def main() -> None:
     with open(STOCK / "paper" / "paper_60_61.csv", encoding="utf-8") as h:
         righe = list(csv.DictReader(h))
-    notte = STOCK / "paper" / "paper_176.csv"        # la notte con il modello ha un file suo, nella stessa forma (stock/paper/notte_t5.py)
-    if notte.exists():
-        with open(notte, encoding="utf-8") as h:
-            righe += list(csv.DictReader(h))
+    for nome in ("paper_176.csv", "paper_insieme.csv"):        # la notte con il modello (notte_t5.py) e il conto insieme (insieme.py) hanno un file loro, nella stessa forma
+        f = STOCK / "paper" / nome
+        if f.exists():
+            with open(f, encoding="utf-8") as h:
+                righe += list(csv.DictReader(h))
     p = paper(righe)
     with open(STOCK / "demo2" / "giornale.csv", encoding="utf-8") as h:
         d2 = demo2(list(csv.DictReader(h)))

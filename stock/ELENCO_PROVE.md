@@ -241,7 +241,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 221 | Comprare le società che alzano le proprie previsioni | no | B (−6,5% l'anno: dopo l'annuncio il titolo rende meno della borsa) | non aperto |
 | 222 | Il balzo della borsa all'apertura del terzo venerdì del mese, per le opzioni che scadono | no | E (4,0% contro 14,6% l'anno: il balzo c'era fino al 2020, poi è sparito) | non aperto |
 | 223 | Tenere l'oro solo di notte | no | E (8,7% contro 14,6% l'anno: l'oro sale davvero di notte e non di giorno, ma due anni in perdita) | non aperto |
-| 224 | Usare insieme le strategie del paper in un conto solo, con quelle di pochi giorni aggiunte solo nei loro giorni | no | E (20,8% contro 14,8% l'anno con metà discesa, ma scende 1,4 punti più della regola sul VIX da sola: una condizione su otto) | non aperto |
+| 224 | Usare insieme le strategie del paper in un conto solo, con quelle di pochi giorni aggiunte solo nei loro giorni | no (promossa) | E (20,8% contro 14,8% l'anno con metà discesa, ma scende 1,4 punti più della regola sul VIX da sola: una condizione su otto; aperto lo stesso per decisione del proprietario) | meglio della borsa (17,5% contro 13,6% l'anno, discesa 15% contro 19%) |
 | 225 | Comprare le società di farmaci prima della data in cui l'autorità decide sul loro farmaco | no | B (−0,7% l'anno: nessuna salita prima della decisione) | non aperto |
 | 226 | Comprare dopo che un grande socio ha venduto il suo blocco di azioni | no | non calcolata: già provata (190 bis) | non aperto |
 | 227 | Anticipare gli acquisti obbligati dei fondi indice quando l'S&P 500 aggiorna il numero di azioni | no | B (2,1% contro 14,4% l'anno: quanto i soldi fermi in banca) | non aperto |
@@ -480,6 +480,7 @@ contro 0,463 nel 2025-2026, quindi la promozione regge):
 | 116 | SPY al 125% se la gamma dei grandi operatori di opzioni (GEX) non è sotto il suo 20° percentile e gli acquisti nascosti (DIX) sono sopra il 50°, al 50% se la GEX è sotto il 20°, al 100% altrimenti (V5, quota dosata, tipo C0) | 0,79 (SPY sugli stessi giorni 0,75) | +14,1% | 0,79 (0,46) | +24,7% | +4,7% | 2264 / 488 |
 | 153 | SPY sempre, più titoli di Stato a 7-10 anni a debito negli ultimi 3 giorni del mese | 0,81 | +16,1% | 0,48 (0,46) | +20,3% | +2,8% | 2264 / 488 |
 | 176 | La notte fra 1.500 azioni scelta da un modello, 25 comprate e 25 vendute, tutto alle aste (versione V2, promossa il 24 dicembre) | 3,32 (2018-2024) | +32,8% oltre gli interessi | 2,02 (0,46) | +33,1% | +24,6% | 1760 / 481 |
+| 224 | Le undici strategie della borsa in un conto solo (il regista, versione A), aperto con un'eccezione del proprietario il 30 dicembre | 1,10 | +20,8% | 0,83 (0,59) | +23,2% | +10,3% | 2182 / 479 |
 
 Da guardare prima di fidarsi (solo la 88 ha meno di 100 giorni con posizione nel 2025-2026):
 - **176**: (revisore, 24 dicembre, PASS sui numeri) manca di poco, nei due periodi, la quota di giorni in guadagno chiesta (59,5% contro 60 e 54,9% contro 55,3, con anche le società uscite dalla borsa); nessun ordine d'asta vero è mai stato fatto e 0,06% di scarto per lato azzera il guadagno; attesa onesta 10-15% l'anno a leva 1; il 2025-2026 è stato letto 25 volte dalla famiglia, contano solo le notti dal 24/12/2026 (`paper/LETTURA_NOTTE.md`).
