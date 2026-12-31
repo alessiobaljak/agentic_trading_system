@@ -68,6 +68,6 @@ bassa, circa 1 su 30. Se riesce, qualche punto l'anno con poco legame con la bor
 
 ## Nota della sessione (31 dicembre 2026, prima di ogni calcolo)
 * **Prezzi e società**: al posto di `barre_complete.parquet` si usa `ricerca/dati/barre_tutte.parquet` (stesse colonne) e, per le società, `attacca_serie(d, L=pd.read_parquet(".../dati/legame_tutte.parquet"))`:
-  nel primo file mancano molte società piccole, e chi c'è può esserci perché è diventato grande dopo. La prova non parte finché il file nuovo non è pronto e controllato.
+  nel primo file mancano molte società piccole, e chi c'è può esserci perché è diventato grande dopo. File pronto e controllato il 31/12 alle 18:28 UTC.
 * **Corti sulle società piccole**: come dice `stock/README.md`, il costo del prestito si conta a lotti interi di 100 azioni per i titoli difficili da prestare; accanto, solo informazione, il conto senza chi oggi non è prestabile.
 * Il limite di comprati più venduti è il 200% del conto all'apertura (`stock/README.md`): la versione scritta lo rispetta.

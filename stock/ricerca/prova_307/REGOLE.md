@@ -74,5 +74,5 @@ dello scout che passi tutto: bassa, circa 1 su 20. Se riesce, qualche punto l'an
 
 ## Nota della sessione (31 dicembre 2026, prima di ogni calcolo)
 * **Prezzi e società**: al posto di `barre_complete.parquet` si usa `ricerca/dati/barre_tutte.parquet` (stesse colonne) e, per le società, `attacca_serie(d, L=pd.read_parquet(".../dati/legame_tutte.parquet"))`:
-  nel primo file mancano molte società piccole, e chi c'è può esserci perché è diventato grande dopo. La prova non parte finché il file nuovo non è pronto e controllato.
+  nel primo file mancano molte società piccole, e chi c'è può esserci perché è diventato grande dopo. File pronto e controllato il 31/12 alle 18:28 UTC.
 * **Moduli dei dirigenti**: gli archivi della SEC si scaricano come scritto; in casa c'è già `ricerca/dati/p196/ins/` (dal terzo trimestre 2016, senza i nomi dei soci e senza la quantità), da usare solo come controllo delle date.

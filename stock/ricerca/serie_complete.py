@@ -1,4 +1,5 @@
-"""Le serie di prezzi complete e di chi sono (31 dicembre 2026). Un file solo di barre e un legame solo, con lo stesso nome di serie (`col`), per le prove nuove.
+"""PER LE PROVE NUOVE usare `dati/barre_tutte.parquet` e `dati/legame_tutte.parquet` (`serie_piccole.py`): qui mancano molte società piccole. Resta per le prove già partite.
+Le serie di prezzi complete e di chi sono (31 dicembre 2026). Un file solo di barre e un legame solo, con lo stesso nome di serie (`col`), per le prove nuove.
 Nasce da due buchi: `p176d_barre.parquet` non ha 31 società (prova 272) e `legame.py` cerca le impronte solo in 3.161 serie, quindi non lega società come SCS, AXL o CTRA prima del 2021 (prova 273).
 Non cambia `legame.py` né i file che usano le prove già fatte.
 

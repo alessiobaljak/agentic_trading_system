@@ -5,6 +5,7 @@ Non cambia `barre_complete.parquet` (lo leggono le prove in calcolo): scrive un 
   python3 -m stock.ricerca.serie_piccole elenco    ->  dati/piccole/elenco.csv        simboli con almeno 2 mesi sopra 0,5 milioni al giorno che il file non ha
   python3 -m stock.ricerca.serie_piccole scarica   ->  dati/piccole/giorni_*.parquet  barre giornaliere grezze e corrette (si può interrompere e riprendere)
   python3 -m stock.ricerca.serie_piccole unisci    ->  dati/barre_tutte.parquet       barre_complete + le nuove, stesse colonne
+  python3 -m stock.ricerca.serie_piccole rettifiche ->  aggiunge a rettifiche_sbagliate.csv i giorni con la correzione sbagliata delle serie nuove (dopo un nuovo giro di rettifiche.py va rilanciato)
   python3 -m stock.ricerca.serie_piccole legame    ->  dati/legame_tutte.parquet
   python3 -m stock.ricerca.serie_piccole misura    quota di titoli mancanti per fascia di scambi, prima e dopo"""
 import glob, os, re, sys, time
@@ -91,10 +92,25 @@ def unisci():
     z = n.assign(cc=(n.c_r * 100).round().astype("int64")).merge(q, on=["data", "cc"]); z = z[(z.dollari / z.d0 - 1).abs() < 0.03].drop_duplicates(["col", "data"])
     doppi = z.groupby(["col", "col0"]).size().reset_index(name="n"); lunga = n.groupby("col").size(); doppi = doppi[doppi.n >= np.minimum(20, 0.5 * doppi.col.map(lunga))]
     via = z.merge(doppi[["col", "col0"]], on=["col", "col0"])[["col", "data"]].assign(via=True); n = n.merge(via, on=["col", "data"], how="left"); n = n[n.via.isna()].drop(columns="via")
-    corte = n.groupby("col").size(); n = n[n.col.map(corte) >= 20]
+    # la stessa società scaricata con il nome vecchio e con quello nuovo: stesso giorno, stesso prezzo grezzo, stessi scambi al centesimo. Resta la serie più lunga
+    n = n[(n[["o_a", "c_a", "c_r"]] > 0).all(axis=1)].copy(); n["lun"] = n.groupby("col").data.transform("size"); n = n.sort_values(["lun", "col", "data"], ascending=[False, True, True])
+    n["primo"] = n.groupby(["data", "c_r", "dollari"]).col.transform("first"); c = n[n.primo != n.col].groupby(["col", "primo"]).size(); stesse = set(c.index[c >= 20])
+    n = n[[(x, y) not in stesse for x, y in zip(n.col, n.primo)]].drop(columns=["lun", "primo"]).sort_values(["col", "data"])
+    # un buco di oltre 30 giorni: può essere un'altra società con lo stesso simbolo, diventa un'altra serie
+    pezzo = (n.data.diff().dt.days.gt(30) & n.col.eq(n.col.shift())).groupby(n.col).cumsum(); n["col"] = n.col + pezzo.astype(str)
+    corte = n.groupby("col").size(); n = n[n.col.map(corte) >= 20]; print("coppie di nomi della stessa società", len(stesse))
     print("serie nuove", n.col.nunique(), "righe", len(n), "| tratti già presenti sotto un altro nome", len(doppi))
     t = pd.concat([p, n], ignore_index=True).sort_values(["col", "data"]); assert not t.duplicated(["col", "data"]).any() and not (n.c_r <= 0).any()
     t.to_parquet(TUTTE, index=False, compression="zstd"); print("in tutto", t.col.nunique(), "serie", len(t), "righe")
+
+
+def rettifiche():
+    """Aggiunge all'elenco di rettifiche.py i giorni in cui la correzione di Alpaca inventa una mossa nelle serie nuove (solo simboli che barre_complete non ha: le prove in calcolo non cambiano)."""
+    from stock.ricerca.rettifiche import sospetti, ELENCO
+    p = pd.read_parquet(TUTTE); vecchi = set(pd.read_parquet(PRIMA, columns=["simbolo"]).simbolo); n = p[p.col.str.contains("~p") & ~p.simbolo.isin(vecchi)]
+    R = [(g.simbolo.iloc[0], *z, "serie_piccole") for _, g in n.sort_values(["col", "data"]).set_index("data").groupby("col") for z in sospetti(g.c_a, g.c_r)]
+    E = pd.read_csv(ELENCO, keep_default_na=False, dtype=str); N = pd.DataFrame(R, columns=E.columns).astype(str); T = pd.concat([E, N]).drop_duplicates(["simbolo", "giorno"]).sort_values(["giorno", "simbolo"])
+    T.to_csv(ELENCO, index=False); print("giorni sbagliati aggiunti", len(T) - len(E), "in tutto", len(T))
 
 
 def legame():
@@ -111,4 +127,4 @@ def misura():
 
 
 if __name__ == "__main__":
-    {"elenco": elenco, "scarica": scarica, "unisci": unisci, "legame": legame, "misura": misura}[sys.argv[1]]()
+    {"elenco": elenco, "scarica": scarica, "unisci": unisci, "rettifiche": rettifiche, "legame": legame, "misura": misura}[sys.argv[1]]()
