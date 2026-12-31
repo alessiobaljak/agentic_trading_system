@@ -1,0 +1,7 @@
+ora_utc,prova,variante,parametri,impronta,scala,commit,seme,giorni,annuo_composto,discesa_max,sharpe_oltre_contanti,t,probabilita,cambi_di_peso,esito,note
+2026-12-31 06:00,283,avvio_fermato,"primo avvio di calcolo.py",,giornaliera,non letto,283,0,,,,,,,FERMATO,"controllo sull'asta di SPY (avevo scritto 2265 sedute: sono 2264); nessun rendimento calcolato"
+2026-12-31 06:00,283,A,"z>0: contanti; z<=0: SPY 100%; prima della 36a data: SPY 100%",eb690cafdecc,giornaliera,non letto,283,2264,0.0727,-0.2784,0.436,1.62,0.788,7,NON PASSA,"fissata; rimescolato: 0 giri su 100 passano il criterio; t con giorni non oltre i veri 1.31"
+2026-12-31 06:00,283,B,"z>0: SPY -50%; z<=0: SPY 150%; prima: SPY 100%",ab33fdb23c27,giornaliera,non letto,283,2264,0.0094,-0.4299,0.051,0.20,0.367,7,NON PASSA,"accanto"
+2026-12-31 06:00,283,C,"peso = 1 - z fra -50% e 150%, soglia 10 punti; prima: SPY 100%",e072633579f0,giornaliera,non letto,283,2264,0.0489,-0.4470,0.242,0.86,0.591,53,NON PASSA,"accanto"
+2026-12-31 06:00,283,B_prestito_zero,"come B, prestito dei titoli 0",0ed6650b0dc6,giornaliera,non letto,283,2264,0.0169,-0.4164,0.087,,,7,INFORMAZIONE,"fuori da esame e criterio"
+2026-12-31 06:00,283,C_prestito_zero,"come C, prestito dei titoli 0",ce21f21e071a,giornaliera,non letto,283,2264,0.0518,-0.4447,0.256,,,53,INFORMAZIONE,"fuori da esame e criterio"

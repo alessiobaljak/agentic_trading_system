@@ -300,7 +300,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 280 | Vendere le azioni che molti hanno venduto senza riuscire a consegnarle | no | F (il numero di azioni nei dati è sbagliato proprio nei casi decisivi; l'idea torna in coda misurata in un altro modo) | non aperto |
 | 281 | Vendere le azioni non consegnate, misurate sugli scambi di ogni giorno | no | B (13,8% contro 14,6% l'anno: la parte venduta allo scoperto perde un po') | non aperto |
 | 282 | Comprare un'azione appena la borsa la fa ripartire dopo averla fermata per un crollo | in corso | in calcolo | non aperto |
-| 283 | Uscire dalla borsa quando troppi scommettono sul ribasso di tutto il mercato | in corso | in calcolo | non aperto |
+| 283 | Uscire dalla borsa quando troppi scommettono sul ribasso di tutto il mercato | no | C, E (7,3% contro 14,6% l'anno e quattro anni in perdita: scommettere sul ribasso rende quasi zero) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

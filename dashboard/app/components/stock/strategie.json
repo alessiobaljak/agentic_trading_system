@@ -13799,9 +13799,18 @@
   {
    "numero": 283,
    "nome": "Uscire dalla borsa quando troppi scommettono sul ribasso di tutto il mercato",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "C, E (7,3% contro 14,6% l'anno e quattro anni in perdita: scommettere sul ribasso rende quasi zero)",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
