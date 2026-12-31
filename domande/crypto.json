@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2026-12-31T04:52:00Z",
+ "aggiornato": "2026-12-31T06:45:00Z",
  "domande": [
   {
    "id": "ramo-dashboard",
@@ -55,8 +55,8 @@
    "titolo": "Posso usare le vecchie entrate nella lista di tendenza?",
    "del": "2026-12-31",
    "quandoVuoi": true,
-   "testo": "Vendere le monete di tendenza sembrava buono, ma una è salita di quasi dieci volte e ha cancellato tutto. La riprovo con uno stop per moneta. Abbiamo 176 entrate dal 7 novembre al 17 dicembre, mai guardate: si usano una volta sola, e avevamo scritto che lo decidi tu.",
-   "consiglio": "Sì, con le regole nuove scritte prima: l'esito arriva subito invece che fra un mese.",
+   "testo": "Vendere le monete di tendenza sembrava buono, ma una è salita di quasi dieci volte e ha cancellato tutto. La riprovo con uno stop per moneta. Abbiamo circa 150 entrate dal 7 novembre al 17 dicembre, mai guardate: si usano una volta sola, e avevamo scritto che lo decidi tu.",
+   "consiglio": "Sì, con le regole nuove già scritte: l'esito arriva nei primi giorni di gennaio invece che a febbraio.",
    "seNo": "Aspetto i casi nuovi, circa un mese.",
    "opzioni": [
     "Sì, usa le vecchie entrate con le regole nuove scritte prima",

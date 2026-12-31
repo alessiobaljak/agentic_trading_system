@@ -1,0 +1,1530 @@
+{
+ "prova": 339,
+ "seme": 0,
+ "generato": "2026-12-31T06:41:08+00:00",
+ "letture_delle_regole": [
+  "Primo gruppo: ora vera dal 7 novembre 00:00 al 17 dicembre 23:59 UTC; i 7 giorni prima si contano sull'ora scritta (codice della 255).",
+  "Perpetui su monete: tipi_contratto.json con e_moneta_ricerca (anche pre-mercato su una moneta); fuori dal paniere stablecoin, avvolte, PAXG e XAUT.",
+  "«Mai in lista»: nessun giro con quella sigla (senza 1000/1000000) nei 7 giorni prima del giro dell'evento, giro dell'evento compreso; vale anche per Bitcoin ed Ether.",
+  "Stop: candele dall'ingresso alla 71ª ora più l'apertura della 72ª; prezzo d'uscita (1,25 x ingresso, o l'apertura se già oltre) x 1,01.",
+  "Funding: venduta da ingresso (incluso) a fine dell'ora dello stop (escluso), o all'apertura se esce lì; paniere fino alla propria uscita.",
+  "Moneta tolta dal listino (nessun prezzo da lì alla fine dei file): vale l'ultimo prezzo di chiusura, anche per la venduta. Buco in mezzo: per il paniere ultimo prezzo, per la venduta il caso è senza prezzi.",
+  "Funding del paniere: media sulle monete con il dato; quelle senza si contano.",
+  "Direzione giusta: venduta più paniere sui soli prezzi (senza spese e funding) maggiore di zero.",
+  "Contro il caso: in ogni estrazione, per ogni giorno, le monete si pescano senza ripetizione fra gli eventi del giorno, dal paniere dell'evento senza Bitcoin ed Ether; stesso paniere. Passa se la media vera è maggiore di almeno il 97,7% delle 2.000 medie.",
+  "Punto 5: senza i tre casi migliori (spese normali) e con spese doppie (tutti i casi), due controlli separati; spese doppie = 0,28% e 0,20%, scarto dello stop e funding non raddoppiati.",
+  "Conto: 50 USDT per lato, al massimo 12 casi aperti, in ordine di ingresso; discesa sia a casi chiusi sia segnata ogni ora (senza funding); i minimi di Binance sul paniere non si applicano."
+ ],
+ "cancello": {
+  "prime_entrate": 258,
+  "con_perpetuo": 172,
+  "scartate_per_motivo": {
+   "AMBIGUA": 2,
+   "senza perpetuo nell'elenco": 77,
+   "esclusa": 7
+  },
+  "ritardo_commit_ore_massimo": 0.45,
+  "in_attesa_commit": 2,
+  "ammessi": 148,
+  "sotto_volume_o_non_attivi": 24,
+  "ammessi_per_settimana": {
+   "2026-S45": 5,
+   "2026-S46": 17,
+   "2026-S47": 29,
+   "2026-S48": 30,
+   "2026-S49": 23,
+   "2026-S50": 24,
+   "2026-S51": 20
+  },
+  "paniere_minimo": 68,
+  "paniere_mediano": 100.0,
+  "paniere_massimo": 233,
+  "eventi_con_paniere_sotto_30": 0,
+  "giorni_diversi": 37,
+  "monete_diverse": 110,
+  "simboli_evento_fuori_dai_tipi": [],
+  "si_puo_aprire": true
+ },
+ "casi": [
+  {
+   "simbolo": "USELESSUSDT",
+   "sigla": "USELESS",
+   "ora_vera": "2026-11-08 00:20:36+00:00",
+   "ingresso": "2026-11-08 02:00:00+00:00",
+   "rango": 210,
+   "posizione": 14,
+   "volume_24h": 11202367.302099999,
+   "paniere_monete": 72
+  },
+  {
+   "simbolo": "UAIUSDT",
+   "sigla": "UAI",
+   "ora_vera": "2026-11-08 04:20:19+00:00",
+   "ingresso": "2026-11-08 06:00:00+00:00",
+   "rango": 842,
+   "posizione": 6,
+   "volume_24h": 83331903.29210001,
+   "paniere_monete": 74
+  },
+  {
+   "simbolo": "WLDUSDT",
+   "sigla": "WLD",
+   "ora_vera": "2026-11-08 04:20:19+00:00",
+   "ingresso": "2026-11-08 06:00:00+00:00",
+   "rango": 66,
+   "posizione": 9,
+   "volume_24h": 62579010.0892,
+   "paniere_monete": 74
+  },
+  {
+   "simbolo": "JCTUSDT",
+   "sigla": "JCT",
+   "ora_vera": "2026-11-08 12:18:20+00:00",
+   "ingresso": "2026-11-08 14:00:00+00:00",
+   "rango": 231,
+   "posizione": 3,
+   "volume_24h": 460786396.93951404,
+   "paniere_monete": 73
+  },
+  {
+   "simbolo": "MEGAUSDT",
+   "sigla": "MEGA",
+   "ora_vera": "2026-11-08 20:17:58+00:00",
+   "ingresso": "2026-11-08 22:00:00+00:00",
+   "rango": 398,
+   "posizione": 13,
+   "volume_24h": 10381661.47205,
+   "paniere_monete": 69
+  },
+  {
+   "simbolo": "DOTUSDT",
+   "sigla": "DOT",
+   "ora_vera": "2026-11-09 12:18:13+00:00",
+   "ingresso": "2026-11-09 14:00:00+00:00",
+   "rango": 59,
+   "posizione": 15,
+   "volume_24h": 39592557.03408,
+   "paniere_monete": 113
+  },
+  {
+   "simbolo": "AVAXUSDT",
+   "sigla": "AVAX",
+   "ora_vera": "2026-11-09 16:18:51+00:00",
+   "ingresso": "2026-11-09 18:00:00+00:00",
+   "rango": 26,
+   "posizione": 2,
+   "volume_24h": 270360443.22,
+   "paniere_monete": 115
+  },
+  {
+   "simbolo": "INITUSDT",
+   "sigla": "INIT",
+   "ora_vera": "2026-11-10 04:18:23+00:00",
+   "ingresso": "2026-11-10 06:00:00+00:00",
+   "rango": 497,
+   "posizione": 10,
+   "volume_24h": 287630746.49794,
+   "paniere_monete": 100
+  },
+  {
+   "simbolo": "PIEVERSEUSDT",
+   "sigla": "PIEVERSE",
+   "ora_vera": "2026-11-10 04:18:23+00:00",
+   "ingresso": "2026-11-10 06:00:00+00:00",
+   "rango": 99,
+   "posizione": 11,
+   "volume_24h": 226359505.29719996,
+   "paniere_monete": 100
+  },
+  {
+   "simbolo": "LTCUSDT",
+   "sigla": "LTC",
+   "ora_vera": "2026-11-10 06:14:33+00:00",
+   "ingresso": "2026-11-10 08:00:00+00:00",
+   "rango": 25,
+   "posizione": 9,
+   "volume_24h": 57646841.56859,
+   "paniere_monete": 98
+  },
+  {
+   "simbolo": "POLUSDT",
+   "sigla": "POL",
+   "ora_vera": "2026-11-10 06:14:33+00:00",
+   "ingresso": "2026-11-10 08:00:00+00:00",
+   "rango": 75,
+   "posizione": 14,
+   "volume_24h": 8573355.55062,
+   "paniere_monete": 98
+  },
+  {
+   "simbolo": "ARIAUSDT",
+   "sigla": "ARIA",
+   "ora_vera": "2026-11-11 04:18:25+00:00",
+   "ingresso": "2026-11-11 06:00:00+00:00",
+   "rango": 503,
+   "posizione": 11,
+   "volume_24h": 123168933.7353,
+   "paniere_monete": 99
+  },
+  {
+   "simbolo": "JUPUSDT",
+   "sigla": "JUP",
+   "ora_vera": "2026-11-11 04:18:25+00:00",
+   "ingresso": "2026-11-11 06:00:00+00:00",
+   "rango": 78,
+   "posizione": 13,
+   "volume_24h": 21018601.9423,
+   "paniere_monete": 99
+  },
+  {
+   "simbolo": "PYTHUSDT",
+   "sigla": "PYTH",
+   "ora_vera": "2026-11-11 16:19:05+00:00",
+   "ingresso": "2026-11-11 18:00:00+00:00",
+   "rango": 100,
+   "posizione": 10,
+   "volume_24h": 25176996.82536,
+   "paniere_monete": 93
+  },
+  {
+   "simbolo": "GRASSUSDT",
+   "sigla": "GRASS",
+   "ora_vera": "2026-11-11 16:19:05+00:00",
+   "ingresso": "2026-11-11 18:00:00+00:00",
+   "rango": 126,
+   "posizione": 15,
+   "volume_24h": 10281660.004379999,
+   "paniere_monete": 93
+  },
+  {
+   "simbolo": "ICPUSDT",
+   "sigla": "ICP",
+   "ora_vera": "2026-11-12 00:19:07+00:00",
+   "ingresso": "2026-11-12 02:00:00+00:00",
+   "rango": 59,
+   "posizione": 12,
+   "volume_24h": 37352219.71,
+   "paniere_monete": 90
+  },
+  {
+   "simbolo": "STRKUSDT",
+   "sigla": "STRK",
+   "ora_vera": "2026-11-12 06:13:54+00:00",
+   "ingresso": "2026-11-12 08:00:00+00:00",
+   "rango": 138,
+   "posizione": 14,
+   "volume_24h": 18078714.501492,
+   "paniere_monete": 92
+  },
+  {
+   "simbolo": "ADAUSDT",
+   "sigla": "ADA",
+   "ora_vera": "2026-11-14 04:19:32+00:00",
+   "ingresso": "2026-11-14 06:00:00+00:00",
+   "rango": 18,
+   "posizione": 7,
+   "volume_24h": 163457680.2233,
+   "paniere_monete": 117
+  },
+  {
+   "simbolo": "KAVAUSDT",
+   "sigla": "KAVA",
+   "ora_vera": "2026-11-14 12:19:19+00:00",
+   "ingresso": "2026-11-14 14:00:00+00:00",
+   "rango": 467,
+   "posizione": 2,
+   "volume_24h": 65135570.190932,
+   "paniere_monete": 111
+  },
+  {
+   "simbolo": "ASTERUSDT",
+   "sigla": "ASTER",
+   "ora_vera": "2026-11-14 12:19:19+00:00",
+   "ingresso": "2026-11-14 14:00:00+00:00",
+   "rango": 51,
+   "posizione": 9,
+   "volume_24h": 46137873.345699996,
+   "paniere_monete": 111
+  },
+  {
+   "simbolo": "VIRTUALUSDT",
+   "sigla": "VIRTUAL",
+   "ora_vera": "2026-11-15 06:16:18+00:00",
+   "ingresso": "2026-11-15 08:00:00+00:00",
+   "rango": 127,
+   "posizione": 11,
+   "volume_24h": 24219173.8799,
+   "paniere_monete": 167
+  },
+  {
+   "simbolo": "WLDUSDT",
+   "sigla": "WLD",
+   "ora_vera": "2026-11-15 16:20:10+00:00",
+   "ingresso": "2026-11-15 18:00:00+00:00",
+   "rango": 68,
+   "posizione": 14,
+   "volume_24h": 142968182.0827,
+   "paniere_monete": 143
+  },
+  {
+   "simbolo": "HBARUSDT",
+   "sigla": "HBAR",
+   "ora_vera": "2026-11-16 00:19:48+00:00",
+   "ingresso": "2026-11-16 02:00:00+00:00",
+   "rango": 35,
+   "posizione": 7,
+   "volume_24h": 39119545.06737,
+   "paniere_monete": 108
+  },
+  {
+   "simbolo": "CCUSDT",
+   "sigla": "CC",
+   "ora_vera": "2026-11-16 04:21:03+00:00",
+   "ingresso": "2026-11-16 06:00:00+00:00",
+   "rango": 25,
+   "posizione": 15,
+   "volume_24h": 7040049.64755,
+   "paniere_monete": 98
+  },
+  {
+   "simbolo": "SKRUSDT",
+   "sigla": "SKR",
+   "ora_vera": "2026-11-16 06:40:53+00:00",
+   "ingresso": "2026-11-16 08:00:00+00:00",
+   "rango": 275,
+   "posizione": 2,
+   "volume_24h": 42394080.855657,
+   "paniere_monete": 99
+  },
+  {
+   "simbolo": "ZILUSDT",
+   "sigla": "ZIL",
+   "ora_vera": "2026-11-16 08:18:29+00:00",
+   "ingresso": "2026-11-16 10:00:00+00:00",
+   "rango": 785,
+   "posizione": 10,
+   "volume_24h": 22799278.265283,
+   "paniere_monete": 97
+  },
+  {
+   "simbolo": "BLESSUSDT",
+   "sigla": "BLESS",
+   "ora_vera": "2026-11-16 16:19:36+00:00",
+   "ingresso": "2026-11-16 18:00:00+00:00",
+   "rango": 532,
+   "posizione": 14,
+   "volume_24h": 227706105.77898,
+   "paniere_monete": 106
+  },
+  {
+   "simbolo": "DOGEUSDT",
+   "sigla": "DOGE",
+   "ora_vera": "2026-11-16 20:19:02+00:00",
+   "ingresso": "2026-11-16 22:00:00+00:00",
+   "rango": 13,
+   "posizione": 12,
+   "volume_24h": 354561134.48390996,
+   "paniere_monete": 108
+  },
+  {
+   "simbolo": "TRUMPUSDT",
+   "sigla": "TRUMP",
+   "ora_vera": "2026-11-16 20:19:02+00:00",
+   "ingresso": "2026-11-16 22:00:00+00:00",
+   "rango": 135,
+   "posizione": 15,
+   "volume_24h": 49643684.029309995,
+   "paniere_monete": 108
+  },
+  {
+   "simbolo": "OPUSDT",
+   "sigla": "OP",
+   "ora_vera": "2026-11-17 06:36:52+00:00",
+   "ingresso": "2026-11-17 08:00:00+00:00",
+   "rango": 166,
+   "posizione": 11,
+   "volume_24h": 21519951.651601,
+   "paniere_monete": 101
+  },
+  {
+   "simbolo": "BREVUSDT",
+   "sigla": "BREV",
+   "ora_vera": "2026-11-17 16:19:05+00:00",
+   "ingresso": "2026-11-17 18:00:00+00:00",
+   "rango": 613,
+   "posizione": 6,
+   "volume_24h": 292354714.97519004,
+   "paniere_monete": 119
+  },
+  {
+   "simbolo": "1000SHIBUSDT",
+   "sigla": "SHIB",
+   "ora_vera": "2026-11-18 00:19:07+00:00",
+   "ingresso": "2026-11-18 02:00:00+00:00",
+   "rango": 40,
+   "posizione": 10,
+   "volume_24h": 19718454.883315,
+   "paniere_monete": 120
+  },
+  {
+   "simbolo": "MMTUSDT",
+   "sigla": "MMT",
+   "ora_vera": "2026-11-18 08:18:38+00:00",
+   "ingresso": "2026-11-18 10:00:00+00:00",
+   "rango": 430,
+   "posizione": 5,
+   "volume_24h": 410541197.0856,
+   "paniere_monete": 127
+  },
+  {
+   "simbolo": "DOTUSDT",
+   "sigla": "DOT",
+   "ora_vera": "2026-11-18 08:18:38+00:00",
+   "ingresso": "2026-11-18 10:00:00+00:00",
+   "rango": 61,
+   "posizione": 12,
+   "volume_24h": 29725140.67465,
+   "paniere_monete": 127
+  },
+  {
+   "simbolo": "BNBUSDT",
+   "sigla": "BNB",
+   "ora_vera": "2026-11-18 08:18:38+00:00",
+   "ingresso": "2026-11-18 10:00:00+00:00",
+   "rango": 4,
+   "posizione": 13,
+   "volume_24h": 246252884.20420003,
+   "paniere_monete": 127
+  },
+  {
+   "simbolo": "SYRUPUSDT",
+   "sigla": "SYRUP",
+   "ora_vera": "2026-11-18 08:18:38+00:00",
+   "ingresso": "2026-11-18 10:00:00+00:00",
+   "rango": 225,
+   "posizione": 15,
+   "volume_24h": 5322122.7352,
+   "paniere_monete": 127
+  },
+  {
+   "simbolo": "BTWUSDT",
+   "sigla": "BTW",
+   "ora_vera": "2026-11-18 12:19:27+00:00",
+   "ingresso": "2026-11-18 14:00:00+00:00",
+   "rango": 86,
+   "posizione": 11,
+   "volume_24h": 75314770.84400001,
+   "paniere_monete": 125
+  },
+  {
+   "simbolo": "PIEVERSEUSDT",
+   "sigla": "PIEVERSE",
+   "ora_vera": "2026-11-18 12:19:27+00:00",
+   "ingresso": "2026-11-18 14:00:00+00:00",
+   "rango": 87,
+   "posizione": 12,
+   "volume_24h": 59476275.4688,
+   "paniere_monete": 125
+  },
+  {
+   "simbolo": "ALGOUSDT",
+   "sigla": "ALGO",
+   "ora_vera": "2026-11-18 20:19:28+00:00",
+   "ingresso": "2026-11-18 22:00:00+00:00",
+   "rango": 83,
+   "posizione": 12,
+   "volume_24h": 5496454.884063,
+   "paniere_monete": 111
+  },
+  {
+   "simbolo": "IRYSUSDT",
+   "sigla": "IRYS",
+   "ora_vera": "2026-11-19 04:19:21+00:00",
+   "ingresso": "2026-11-19 06:00:00+00:00",
+   "rango": 435,
+   "posizione": 10,
+   "volume_24h": 132376108.24693999,
+   "paniere_monete": 109
+  },
+  {
+   "simbolo": "POLUSDT",
+   "sigla": "POL",
+   "ora_vera": "2026-11-19 04:19:21+00:00",
+   "ingresso": "2026-11-19 06:00:00+00:00",
+   "rango": 74,
+   "posizione": 11,
+   "volume_24h": 6706830.6174099995,
+   "paniere_monete": 109
+  },
+  {
+   "simbolo": "1000LUNCUSDT",
+   "sigla": "LUNC",
+   "ora_vera": "2026-11-19 08:18:30+00:00",
+   "ingresso": "2026-11-19 10:00:00+00:00",
+   "rango": 141,
+   "posizione": 3,
+   "volume_24h": 48626897.87247001,
+   "paniere_monete": 116
+  },
+  {
+   "simbolo": "STRKUSDT",
+   "sigla": "STRK",
+   "ora_vera": "2026-11-19 08:18:30+00:00",
+   "ingresso": "2026-11-19 10:00:00+00:00",
+   "rango": 135,
+   "posizione": 12,
+   "volume_24h": 24546620.623432,
+   "paniere_monete": 116
+  },
+  {
+   "simbolo": "SKYUSDT",
+   "sigla": "SKY",
+   "ora_vera": "2026-11-19 12:18:54+00:00",
+   "ingresso": "2026-11-19 14:00:00+00:00",
+   "rango": 67,
+   "posizione": 13,
+   "volume_24h": 14058364.93834,
+   "paniere_monete": 110
+  },
+  {
+   "simbolo": "FETUSDT",
+   "sigla": "FET",
+   "ora_vera": "2026-11-20 00:18:54+00:00",
+   "ingresso": "2026-11-20 02:00:00+00:00",
+   "rango": 126,
+   "posizione": 11,
+   "volume_24h": 24565209.2007,
+   "paniere_monete": 115
+  },
+  {
+   "simbolo": "APTUSDT",
+   "sigla": "APT",
+   "ora_vera": "2026-11-20 06:19:31+00:00",
+   "ingresso": "2026-11-20 08:00:00+00:00",
+   "rango": 115,
+   "posizione": 15,
+   "volume_24h": 39823844.48403999,
+   "paniere_monete": 117
+  },
+  {
+   "simbolo": "NAORISUSDT",
+   "sigla": "NAORIS",
+   "ora_vera": "2026-11-20 08:19:14+00:00",
+   "ingresso": "2026-11-20 10:00:00+00:00",
+   "rango": 763,
+   "posizione": 10,
+   "volume_24h": 141414454.83176,
+   "paniere_monete": 117
+  },
+  {
+   "simbolo": "SPXUSDT",
+   "sigla": "SPX",
+   "ora_vera": "2026-11-20 08:19:14+00:00",
+   "ingresso": "2026-11-20 10:00:00+00:00",
+   "rango": 130,
+   "posizione": 15,
+   "volume_24h": 5003658.9371,
+   "paniere_monete": 117
+  },
+  {
+   "simbolo": "ZROUSDT",
+   "sigla": "ZRO",
+   "ora_vera": "2026-11-21 16:19:10+00:00",
+   "ingresso": "2026-11-21 18:00:00+00:00",
+   "rango": 101,
+   "posizione": 11,
+   "volume_24h": 41045167.06674,
+   "paniere_monete": 135
+  },
+  {
+   "simbolo": "IDOLUSDT",
+   "sigla": "IDOL",
+   "ora_vera": "2026-11-22 00:19:33+00:00",
+   "ingresso": "2026-11-22 02:00:00+00:00",
+   "rango": 321,
+   "posizione": 15,
+   "volume_24h": 343893677.123963,
+   "paniere_monete": 110
+  },
+  {
+   "simbolo": "GALAUSDT",
+   "sigla": "GALA",
+   "ora_vera": "2026-11-22 06:19:38+00:00",
+   "ingresso": "2026-11-22 08:00:00+00:00",
+   "rango": 332,
+   "posizione": 11,
+   "volume_24h": 5857538.528452,
+   "paniere_monete": 92
+  },
+  {
+   "simbolo": "GRASSUSDT",
+   "sigla": "GRASS",
+   "ora_vera": "2026-11-23 00:21:47+00:00",
+   "ingresso": "2026-11-23 02:00:00+00:00",
+   "rango": 128,
+   "posizione": 6,
+   "volume_24h": 6030831.58798,
+   "paniere_monete": 79
+  },
+  {
+   "simbolo": "1000BONKUSDT",
+   "sigla": "BONK",
+   "ora_vera": "2026-11-23 00:21:47+00:00",
+   "ingresso": "2026-11-23 02:00:00+00:00",
+   "rango": 157,
+   "posizione": 15,
+   "volume_24h": 11999692.150573999,
+   "paniere_monete": 79
+  },
+  {
+   "simbolo": "ARBUSDT",
+   "sigla": "ARB",
+   "ora_vera": "2026-11-23 06:23:35+00:00",
+   "ingresso": "2026-11-23 08:00:00+00:00",
+   "rango": 77,
+   "posizione": 14,
+   "volume_24h": 38613839.85422,
+   "paniere_monete": 82
+  },
+  {
+   "simbolo": "PENDLEUSDT",
+   "sigla": "PENDLE",
+   "ora_vera": "2026-11-23 08:21:18+00:00",
+   "ingresso": "2026-11-23 10:00:00+00:00",
+   "rango": 140,
+   "posizione": 15,
+   "volume_24h": 5282630.4304,
+   "paniere_monete": 86
+  },
+  {
+   "simbolo": "ATOMUSDT",
+   "sigla": "ATOM",
+   "ora_vera": "2026-11-24 00:21:26+00:00",
+   "ingresso": "2026-11-24 02:00:00+00:00",
+   "rango": 85,
+   "posizione": 5,
+   "volume_24h": 23803918.90297,
+   "paniere_monete": 117
+  },
+  {
+   "simbolo": "ONUSDT",
+   "sigla": "ON",
+   "ora_vera": "2026-11-24 04:23:42+00:00",
+   "ingresso": "2026-11-24 06:00:00+00:00",
+   "rango": 725,
+   "posizione": 3,
+   "volume_24h": 38447503.40789999,
+   "paniere_monete": 121
+  },
+  {
+   "simbolo": "SAHARAUSDT",
+   "sigla": "SAHARA",
+   "ora_vera": "2026-11-24 04:23:42+00:00",
+   "ingresso": "2026-11-24 06:00:00+00:00",
+   "rango": 648,
+   "posizione": 10,
+   "volume_24h": 15641429.013347998,
+   "paniere_monete": 121
+  },
+  {
+   "simbolo": "SEIUSDT",
+   "sigla": "SEI",
+   "ora_vera": "2026-11-24 06:21:20+00:00",
+   "ingresso": "2026-11-24 08:00:00+00:00",
+   "rango": 140,
+   "posizione": 9,
+   "volume_24h": 15309672.552299999,
+   "paniere_monete": 119
+  },
+  {
+   "simbolo": "MORPHOUSDT",
+   "sigla": "MORPHO",
+   "ora_vera": "2026-11-24 08:20:39+00:00",
+   "ingresso": "2026-11-24 10:00:00+00:00",
+   "rango": 64,
+   "posizione": 3,
+   "volume_24h": 14512203.452499999,
+   "paniere_monete": 117
+  },
+  {
+   "simbolo": "BABYUSDT",
+   "sigla": "BABY",
+   "ora_vera": "2026-11-24 08:20:39+00:00",
+   "ingresso": "2026-11-24 10:00:00+00:00",
+   "rango": 410,
+   "posizione": 11,
+   "volume_24h": 11926297.629406001,
+   "paniere_monete": 117
+  },
+  {
+   "simbolo": "LISTAUSDT",
+   "sigla": "LISTA",
+   "ora_vera": "2026-11-25 04:23:40+00:00",
+   "ingresso": "2026-11-25 06:00:00+00:00",
+   "rango": 431,
+   "posizione": 15,
+   "volume_24h": 378689587.3117,
+   "paniere_monete": 97
+  },
+  {
+   "simbolo": "BIGTIMEUSDT",
+   "sigla": "BIGTIME",
+   "ora_vera": "2026-11-25 06:21:43+00:00",
+   "ingresso": "2026-11-25 08:00:00+00:00",
+   "rango": 732,
+   "posizione": 2,
+   "volume_24h": 130613200.963889,
+   "paniere_monete": 98
+  },
+  {
+   "simbolo": "MANTRAUSDT",
+   "sigla": "MANTRA",
+   "ora_vera": "2026-11-25 08:20:42+00:00",
+   "ingresso": "2026-11-25 10:00:00+00:00",
+   "rango": 841,
+   "posizione": 11,
+   "volume_24h": 14838871.759073,
+   "paniere_monete": 100
+  },
+  {
+   "simbolo": "BLURUSDT",
+   "sigla": "BLUR",
+   "ora_vera": "2026-11-26 08:20:18+00:00",
+   "ingresso": "2026-11-26 10:00:00+00:00",
+   "rango": 548,
+   "posizione": 11,
+   "volume_24h": 53711007.923712,
+   "paniere_monete": 109
+  },
+  {
+   "simbolo": "ASTERUSDT",
+   "sigla": "ASTER",
+   "ora_vera": "2026-11-26 12:20:51+00:00",
+   "ingresso": "2026-11-26 14:00:00+00:00",
+   "rango": 61,
+   "posizione": 7,
+   "volume_24h": 22814086.8209,
+   "paniere_monete": 109
+  },
+  {
+   "simbolo": "MMTUSDT",
+   "sigla": "MMT",
+   "ora_vera": "2026-11-26 20:20:29+00:00",
+   "ingresso": "2026-11-26 22:00:00+00:00",
+   "rango": 443,
+   "posizione": 15,
+   "volume_24h": 337782610.9128,
+   "paniere_monete": 93
+  },
+  {
+   "simbolo": "BTWUSDT",
+   "sigla": "BTW",
+   "ora_vera": "2026-11-27 06:19:06+00:00",
+   "ingresso": "2026-11-27 08:00:00+00:00",
+   "rango": 53,
+   "posizione": 13,
+   "volume_24h": 61301500.5027,
+   "paniere_monete": 94
+  },
+  {
+   "simbolo": "POLUSDT",
+   "sigla": "POL",
+   "ora_vera": "2026-11-27 20:21:34+00:00",
+   "ingresso": "2026-11-27 22:00:00+00:00",
+   "rango": 76,
+   "posizione": 10,
+   "volume_24h": 5908938.62574,
+   "paniere_monete": 102
+  },
+  {
+   "simbolo": "TRXUSDT",
+   "sigla": "TRX",
+   "ora_vera": "2026-11-27 20:21:34+00:00",
+   "ingresso": "2026-11-27 22:00:00+00:00",
+   "rango": 8,
+   "posizione": 14,
+   "volume_24h": 38242799.399500005,
+   "paniere_monete": 102
+  },
+  {
+   "simbolo": "STXUSDT",
+   "sigla": "STX",
+   "ora_vera": "2026-11-28 00:20:33+00:00",
+   "ingresso": "2026-11-28 02:00:00+00:00",
+   "rango": 96,
+   "posizione": 15,
+   "volume_24h": 7945841.132100001,
+   "paniere_monete": 104
+  },
+  {
+   "simbolo": "HBARUSDT",
+   "sigla": "HBAR",
+   "ora_vera": "2026-11-28 04:20:07+00:00",
+   "ingresso": "2026-11-28 06:00:00+00:00",
+   "rango": 35,
+   "posizione": 9,
+   "volume_24h": 20573956.29895,
+   "paniere_monete": 98
+  },
+  {
+   "simbolo": "CAKEUSDT",
+   "sigla": "CAKE",
+   "ora_vera": "2026-11-28 04:20:07+00:00",
+   "ingresso": "2026-11-28 06:00:00+00:00",
+   "rango": 92,
+   "posizione": 12,
+   "volume_24h": 6058442.018100001,
+   "paniere_monete": 98
+  },
+  {
+   "simbolo": "WLFIUSDT",
+   "sigla": "WLFI",
+   "ora_vera": "2026-11-28 06:21:44+00:00",
+   "ingresso": "2026-11-28 08:00:00+00:00",
+   "rango": 90,
+   "posizione": 1,
+   "volume_24h": 267402720.51436,
+   "paniere_monete": 101
+  },
+  {
+   "simbolo": "JUPUSDT",
+   "sigla": "JUP",
+   "ora_vera": "2026-11-28 06:21:44+00:00",
+   "ingresso": "2026-11-28 08:00:00+00:00",
+   "rango": 76,
+   "posizione": 11,
+   "volume_24h": 14375009.469300002,
+   "paniere_monete": 101
+  },
+  {
+   "simbolo": "XLMUSDT",
+   "sigla": "XLM",
+   "ora_vera": "2026-11-28 06:21:44+00:00",
+   "ingresso": "2026-11-28 08:00:00+00:00",
+   "rango": 20,
+   "posizione": 12,
+   "volume_24h": 30029753.145899996,
+   "paniere_monete": 101
+  },
+  {
+   "simbolo": "OUSDT",
+   "sigla": "O",
+   "ora_vera": "2026-11-28 16:21:45+00:00",
+   "ingresso": "2026-11-28 18:00:00+00:00",
+   "rango": 155,
+   "posizione": 7,
+   "volume_24h": 170269201.7292,
+   "paniere_monete": 82
+  },
+  {
+   "simbolo": "LABUSDT",
+   "sigla": "LAB",
+   "ora_vera": "2026-11-28 20:20:52+00:00",
+   "ingresso": "2026-11-28 22:00:00+00:00",
+   "rango": 556,
+   "posizione": 11,
+   "volume_24h": 80735898.07338,
+   "paniere_monete": 85
+  },
+  {
+   "simbolo": "PNUTUSDT",
+   "sigla": "PNUT",
+   "ora_vera": "2026-11-29 00:20:18+00:00",
+   "ingresso": "2026-11-29 02:00:00+00:00",
+   "rango": 624,
+   "posizione": 11,
+   "volume_24h": 12342279.6107,
+   "paniere_monete": 82
+  },
+  {
+   "simbolo": "MELANIAUSDT",
+   "sigla": "MELANIA",
+   "ora_vera": "2026-11-29 06:20:00+00:00",
+   "ingresso": "2026-11-29 08:00:00+00:00",
+   "rango": 423,
+   "posizione": 11,
+   "volume_24h": 8433279.852419699,
+   "paniere_monete": 76
+  },
+  {
+   "simbolo": "RENDERUSDT",
+   "sigla": "RENDER",
+   "ora_vera": "2026-11-29 12:21:09+00:00",
+   "ingresso": "2026-11-29 14:00:00+00:00",
+   "rango": 78,
+   "posizione": 14,
+   "volume_24h": 8119095.384800001,
+   "paniere_monete": 78
+  },
+  {
+   "simbolo": "ETHFIUSDT",
+   "sigla": "ETHFI",
+   "ora_vera": "2026-11-30 00:24:17+00:00",
+   "ingresso": "2026-11-30 02:00:00+00:00",
+   "rango": 107,
+   "posizione": 12,
+   "volume_24h": 16465341.39243,
+   "paniere_monete": 83
+  },
+  {
+   "simbolo": "STRKUSDT",
+   "sigla": "STRK",
+   "ora_vera": "2026-11-30 00:24:17+00:00",
+   "ingresso": "2026-11-30 02:00:00+00:00",
+   "rango": 145,
+   "posizione": 13,
+   "volume_24h": 13142199.130439,
+   "paniere_monete": 83
+  },
+  {
+   "simbolo": "ZAMAUSDT",
+   "sigla": "ZAMA",
+   "ora_vera": "2026-11-30 04:21:21+00:00",
+   "ingresso": "2026-11-30 06:00:00+00:00",
+   "rango": 190,
+   "posizione": 14,
+   "volume_24h": 7994060.652900001,
+   "paniere_monete": 86
+  },
+  {
+   "simbolo": "METUSDT",
+   "sigla": "MET",
+   "ora_vera": "2026-11-30 06:20:35+00:00",
+   "ingresso": "2026-11-30 08:00:00+00:00",
+   "rango": 256,
+   "posizione": 12,
+   "volume_24h": 16230626.374,
+   "paniere_monete": 90
+  },
+  {
+   "simbolo": "EULUSDT",
+   "sigla": "EUL",
+   "ora_vera": "2026-11-30 08:20:28+00:00",
+   "ingresso": "2026-11-30 10:00:00+00:00",
+   "rango": 571,
+   "posizione": 5,
+   "volume_24h": 117669889.27122998,
+   "paniere_monete": 90
+  },
+  {
+   "simbolo": "ALGOUSDT",
+   "sigla": "ALGO",
+   "ora_vera": "2026-11-30 08:20:28+00:00",
+   "ingresso": "2026-11-30 10:00:00+00:00",
+   "rango": 82,
+   "posizione": 10,
+   "volume_24h": 8391555.24555,
+   "paniere_monete": 90
+  },
+  {
+   "simbolo": "RIVERUSDT",
+   "sigla": "RIVER",
+   "ora_vera": "2026-12-01 06:21:56+00:00",
+   "ingresso": "2026-12-01 08:00:00+00:00",
+   "rango": 392,
+   "posizione": 8,
+   "volume_24h": 484879249.05771,
+   "paniere_monete": 95
+  },
+  {
+   "simbolo": "USELESSUSDT",
+   "sigla": "USELESS",
+   "ora_vera": "2026-12-01 12:21:53+00:00",
+   "ingresso": "2026-12-01 14:00:00+00:00",
+   "rango": 251,
+   "posizione": 12,
+   "volume_24h": 41558038.81739001,
+   "paniere_monete": 99
+  },
+  {
+   "simbolo": "BLESSUSDT",
+   "sigla": "BLESS",
+   "ora_vera": "2026-12-02 04:22:29+00:00",
+   "ingresso": "2026-12-02 06:00:00+00:00",
+   "rango": 576,
+   "posizione": 2,
+   "volume_24h": 54028490.443242,
+   "paniere_monete": 86
+  },
+  {
+   "simbolo": "VANAUSDT",
+   "sigla": "VANA",
+   "ora_vera": "2026-12-02 04:22:29+00:00",
+   "ingresso": "2026-12-02 06:00:00+00:00",
+   "rango": 607,
+   "posizione": 12,
+   "volume_24h": 214425245.010367,
+   "paniere_monete": 86
+  },
+  {
+   "simbolo": "MEMEUSDT",
+   "sigla": "MEME",
+   "ora_vera": "2026-12-02 12:21:35+00:00",
+   "ingresso": "2026-12-02 14:00:00+00:00",
+   "rango": 395,
+   "posizione": 2,
+   "volume_24h": 163109945.7348243,
+   "paniere_monete": 96
+  },
+  {
+   "simbolo": "ANIMEUSDT",
+   "sigla": "ANIME",
+   "ora_vera": "2026-12-02 12:21:35+00:00",
+   "ingresso": "2026-12-02 14:00:00+00:00",
+   "rango": 921,
+   "posizione": 12,
+   "volume_24h": 12009855.837358,
+   "paniere_monete": 96
+  },
+  {
+   "simbolo": "APEUSDT",
+   "sigla": "APE",
+   "ora_vera": "2026-12-02 20:20:35+00:00",
+   "ingresso": "2026-12-02 22:00:00+00:00",
+   "rango": 369,
+   "posizione": 2,
+   "volume_24h": 58460206.07,
+   "paniere_monete": 92
+  },
+  {
+   "simbolo": "MARSCOINUSDT",
+   "sigla": "MARSCOIN",
+   "ora_vera": "2026-12-02 20:20:35+00:00",
+   "ingresso": "2026-12-02 22:00:00+00:00",
+   "rango": 413,
+   "posizione": 15,
+   "volume_24h": 50712833.48304,
+   "paniere_monete": 92
+  },
+  {
+   "simbolo": "UNIUSDT",
+   "sigla": "UNI",
+   "ora_vera": "2026-12-03 06:16:56+00:00",
+   "ingresso": "2026-12-03 08:00:00+00:00",
+   "rango": 28,
+   "posizione": 13,
+   "volume_24h": 105334934.475,
+   "paniere_monete": 98
+  },
+  {
+   "simbolo": "DOGEUSDT",
+   "sigla": "DOGE",
+   "ora_vera": "2026-12-03 12:21:17+00:00",
+   "ingresso": "2026-12-03 14:00:00+00:00",
+   "rango": 13,
+   "posizione": 5,
+   "volume_24h": 399687856.79977,
+   "paniere_monete": 134
+  },
+  {
+   "simbolo": "QNTUSDT",
+   "sigla": "QNT",
+   "ora_vera": "2026-12-04 04:21:28+00:00",
+   "ingresso": "2026-12-04 06:00:00+00:00",
+   "rango": 42,
+   "posizione": 13,
+   "volume_24h": 57250340.097,
+   "paniere_monete": 174
+  },
+  {
+   "simbolo": "STABLEUSDT",
+   "sigla": "STABLE",
+   "ora_vera": "2026-12-04 06:17:16+00:00",
+   "ingresso": "2026-12-04 08:00:00+00:00",
+   "rango": 93,
+   "posizione": 4,
+   "volume_24h": 74269441.097508,
+   "paniere_monete": 172
+  },
+  {
+   "simbolo": "XPLUSDT",
+   "sigla": "XPL",
+   "ora_vera": "2026-12-05 04:20:36+00:00",
+   "ingresso": "2026-12-05 06:00:00+00:00",
+   "rango": 175,
+   "posizione": 12,
+   "volume_24h": 103679935.31786,
+   "paniere_monete": 210
+  },
+  {
+   "simbolo": "BNBUSDT",
+   "sigla": "BNB",
+   "ora_vera": "2026-12-05 12:21:15+00:00",
+   "ingresso": "2026-12-05 14:00:00+00:00",
+   "rango": 5,
+   "posizione": 14,
+   "volume_24h": 1107157649.5911999,
+   "paniere_monete": 219
+  },
+  {
+   "simbolo": "CKBUSDT",
+   "sigla": "CKB",
+   "ora_vera": "2026-12-05 16:20:55+00:00",
+   "ingresso": "2026-12-05 18:00:00+00:00",
+   "rango": 260,
+   "posizione": 11,
+   "volume_24h": 81272197.4194721,
+   "paniere_monete": 233
+  },
+  {
+   "simbolo": "HBARUSDT",
+   "sigla": "HBAR",
+   "ora_vera": "2026-12-06 00:20:38+00:00",
+   "ingresso": "2026-12-06 02:00:00+00:00",
+   "rango": 32,
+   "posizione": 14,
+   "volume_24h": 73975033.07619001,
+   "paniere_monete": 163
+  },
+  {
+   "simbolo": "ENAUSDT",
+   "sigla": "ENA",
+   "ora_vera": "2026-12-06 20:20:57+00:00",
+   "ingresso": "2026-12-06 22:00:00+00:00",
+   "rango": 55,
+   "posizione": 11,
+   "volume_24h": 103857021.10667999,
+   "paniere_monete": 105
+  },
+  {
+   "simbolo": "ESPUSDT",
+   "sigla": "ESP",
+   "ora_vera": "2026-12-07 04:21:06+00:00",
+   "ingresso": "2026-12-07 06:00:00+00:00",
+   "rango": 255,
+   "posizione": 12,
+   "volume_24h": 21720479.00924,
+   "paniere_monete": 101
+  },
+  {
+   "simbolo": "LABUSDT",
+   "sigla": "LAB",
+   "ora_vera": "2026-12-07 06:16:35+00:00",
+   "ingresso": "2026-12-07 08:00:00+00:00",
+   "rango": 766,
+   "posizione": 8,
+   "volume_24h": 14194021.84573,
+   "paniere_monete": 98
+  },
+  {
+   "simbolo": "AZTECUSDT",
+   "sigla": "AZTEC",
+   "ora_vera": "2026-12-07 08:20:12+00:00",
+   "ingresso": "2026-12-07 10:00:00+00:00",
+   "rango": 404,
+   "posizione": 4,
+   "volume_24h": 35839374.52659,
+   "paniere_monete": 105
+  },
+  {
+   "simbolo": "PIEVERSEUSDT",
+   "sigla": "PIEVERSE",
+   "ora_vera": "2026-12-07 12:20:48+00:00",
+   "ingresso": "2026-12-07 14:00:00+00:00",
+   "rango": 56,
+   "posizione": 13,
+   "volume_24h": 93545003.5697,
+   "paniere_monete": 107
+  },
+  {
+   "simbolo": "AVAXUSDT",
+   "sigla": "AVAX",
+   "ora_vera": "2026-12-07 16:22:25+00:00",
+   "ingresso": "2026-12-07 18:00:00+00:00",
+   "rango": 28,
+   "posizione": 11,
+   "volume_24h": 63571965.697,
+   "paniere_monete": 104
+  },
+  {
+   "simbolo": "ZETAUSDT",
+   "sigla": "ZETA",
+   "ora_vera": "2026-12-07 20:20:13+00:00",
+   "ingresso": "2026-12-07 22:00:00+00:00",
+   "rango": 228,
+   "posizione": 5,
+   "volume_24h": 302527647.14415,
+   "paniere_monete": 104
+  },
+  {
+   "simbolo": "INJUSDT",
+   "sigla": "INJ",
+   "ora_vera": "2026-12-07 20:20:13+00:00",
+   "ingresso": "2026-12-07 22:00:00+00:00",
+   "rango": 91,
+   "posizione": 11,
+   "volume_24h": 43039446.7768,
+   "paniere_monete": 104
+  },
+  {
+   "simbolo": "ICPUSDT",
+   "sigla": "ICP",
+   "ora_vera": "2026-12-08 00:20:44+00:00",
+   "ingresso": "2026-12-08 02:00:00+00:00",
+   "rango": 67,
+   "posizione": 12,
+   "volume_24h": 13507487.972,
+   "paniere_monete": 103
+  },
+  {
+   "simbolo": "LINEAUSDT",
+   "sigla": "LINEA",
+   "ora_vera": "2026-12-08 04:21:49+00:00",
+   "ingresso": "2026-12-08 06:00:00+00:00",
+   "rango": 420,
+   "posizione": 10,
+   "volume_24h": 7069654.6327720005,
+   "paniere_monete": 103
+  },
+  {
+   "simbolo": "TIAUSDT",
+   "sigla": "TIA",
+   "ora_vera": "2026-12-08 06:26:12+00:00",
+   "ingresso": "2026-12-08 08:00:00+00:00",
+   "rango": 124,
+   "posizione": 14,
+   "volume_24h": 14882638.6812,
+   "paniere_monete": 98
+  },
+  {
+   "simbolo": "FETUSDT",
+   "sigla": "FET",
+   "ora_vera": "2026-12-08 08:21:50+00:00",
+   "ingresso": "2026-12-08 10:00:00+00:00",
+   "rango": 143,
+   "posizione": 15,
+   "volume_24h": 30008738.0138,
+   "paniere_monete": 99
+  },
+  {
+   "simbolo": "ATUSDT",
+   "sigla": "AT",
+   "ora_vera": "2026-12-11 08:22:11+00:00",
+   "ingresso": "2026-12-11 10:00:00+00:00",
+   "rango": 425,
+   "posizione": 2,
+   "volume_24h": 121738707.9191,
+   "paniere_monete": 99
+  },
+  {
+   "simbolo": "FIGHTUSDT",
+   "sigla": "FIGHT",
+   "ora_vera": "2026-12-11 08:22:11+00:00",
+   "ingresso": "2026-12-11 10:00:00+00:00",
+   "rango": 272,
+   "posizione": 9,
+   "volume_24h": 161285544.054778,
+   "paniere_monete": 99
+  },
+  {
+   "simbolo": "CAPUSDT",
+   "sigla": "CAP",
+   "ora_vera": "2026-12-12 00:20:21+00:00",
+   "ingresso": "2026-12-12 02:00:00+00:00",
+   "rango": 147,
+   "posizione": 5,
+   "volume_24h": 73974108.10886,
+   "paniere_monete": 108
+  },
+  {
+   "simbolo": "RIVERUSDT",
+   "sigla": "RIVER",
+   "ora_vera": "2026-12-12 12:21:22+00:00",
+   "ingresso": "2026-12-12 14:00:00+00:00",
+   "rango": 359,
+   "posizione": 12,
+   "volume_24h": 502930395.49918,
+   "paniere_monete": 90
+  },
+  {
+   "simbolo": "AEROUSDT",
+   "sigla": "AERO",
+   "ora_vera": "2026-12-12 16:21:05+00:00",
+   "ingresso": "2026-12-12 18:00:00+00:00",
+   "rango": 119,
+   "posizione": 13,
+   "volume_24h": 8135910.48138,
+   "paniere_monete": 85
+  },
+  {
+   "simbolo": "LTCUSDT",
+   "sigla": "LTC",
+   "ora_vera": "2026-12-12 20:20:38+00:00",
+   "ingresso": "2026-12-12 22:00:00+00:00",
+   "rango": 25,
+   "posizione": 6,
+   "volume_24h": 90242887.59882,
+   "paniere_monete": 77
+  },
+  {
+   "simbolo": "POWERUSDT",
+   "sigla": "POWER",
+   "ora_vera": "2026-12-13 04:21:03+00:00",
+   "ingresso": "2026-12-13 06:00:00+00:00",
+   "rango": 507,
+   "posizione": 8,
+   "volume_24h": 164354306.36055,
+   "paniere_monete": 73
+  },
+  {
+   "simbolo": "ARBUSDT",
+   "sigla": "ARB",
+   "ora_vera": "2026-12-13 04:21:03+00:00",
+   "ingresso": "2026-12-13 06:00:00+00:00",
+   "rango": 78,
+   "posizione": 10,
+   "volume_24h": 33064672.04252,
+   "paniere_monete": 73
+  },
+  {
+   "simbolo": "JUPUSDT",
+   "sigla": "JUP",
+   "ora_vera": "2026-12-13 04:21:03+00:00",
+   "ingresso": "2026-12-13 06:00:00+00:00",
+   "rango": 81,
+   "posizione": 14,
+   "volume_24h": 11477299.7039,
+   "paniere_monete": 73
+  },
+  {
+   "simbolo": "SKYAIUSDT",
+   "sigla": "SKYAI",
+   "ora_vera": "2026-12-13 06:18:42+00:00",
+   "ingresso": "2026-12-13 08:00:00+00:00",
+   "rango": 430,
+   "posizione": 9,
+   "volume_24h": 61587457.06354,
+   "paniere_monete": 70
+  },
+  {
+   "simbolo": "DOTUSDT",
+   "sigla": "DOT",
+   "ora_vera": "2026-12-13 12:20:48+00:00",
+   "ingresso": "2026-12-13 14:00:00+00:00",
+   "rango": 65,
+   "posizione": 14,
+   "volume_24h": 18419200.33416,
+   "paniere_monete": 72
+  },
+  {
+   "simbolo": "INITUSDT",
+   "sigla": "INIT",
+   "ora_vera": "2026-12-13 16:20:37+00:00",
+   "ingresso": "2026-12-13 18:00:00+00:00",
+   "rango": 372,
+   "posizione": 8,
+   "volume_24h": 171638667.64727002,
+   "paniere_monete": 69
+  },
+  {
+   "simbolo": "EDENUSDT",
+   "sigla": "EDEN",
+   "ora_vera": "2026-12-13 20:20:27+00:00",
+   "ingresso": "2026-12-13 22:00:00+00:00",
+   "rango": 360,
+   "posizione": 13,
+   "volume_24h": 388029743.46831,
+   "paniere_monete": 68
+  },
+  {
+   "simbolo": "BCHUSDT",
+   "sigla": "BCH",
+   "ora_vera": "2026-12-14 00:22:43+00:00",
+   "ingresso": "2026-12-14 02:00:00+00:00",
+   "rango": 22,
+   "posizione": 8,
+   "volume_24h": 23789960.915009998,
+   "paniere_monete": 68
+  },
+  {
+   "simbolo": "TAIKOUSDT",
+   "sigla": "TAIKO",
+   "ora_vera": "2026-12-14 04:20:31+00:00",
+   "ingresso": "2026-12-14 06:00:00+00:00",
+   "rango": 710,
+   "posizione": 1,
+   "volume_24h": 110157787.60364,
+   "paniere_monete": 68
+  },
+  {
+   "simbolo": "UNIUSDT",
+   "sigla": "UNI",
+   "ora_vera": "2026-12-14 04:20:31+00:00",
+   "ingresso": "2026-12-14 06:00:00+00:00",
+   "rango": 33,
+   "posizione": 9,
+   "volume_24h": 85768438.319,
+   "paniere_monete": 68
+  },
+  {
+   "simbolo": "MIRAUSDT",
+   "sigla": "MIRA",
+   "ora_vera": "2026-12-14 16:20:58+00:00",
+   "ingresso": "2026-12-14 18:00:00+00:00",
+   "rango": 831,
+   "posizione": 3,
+   "volume_24h": 132777472.40164998,
+   "paniere_monete": 81
+  },
+  {
+   "simbolo": "DOGEUSDT",
+   "sigla": "DOGE",
+   "ora_vera": "2026-12-14 16:20:58+00:00",
+   "ingresso": "2026-12-14 18:00:00+00:00",
+   "rango": 13,
+   "posizione": 8,
+   "volume_24h": 140023999.58698,
+   "paniere_monete": 81
+  },
+  {
+   "simbolo": "PIEVERSEUSDT",
+   "sigla": "PIEVERSE",
+   "ora_vera": "2026-12-14 16:20:58+00:00",
+   "ingresso": "2026-12-14 18:00:00+00:00",
+   "rango": 54,
+   "posizione": 13,
+   "volume_24h": 44314271.973000005,
+   "paniere_monete": 81
+  },
+  {
+   "simbolo": "BRUSDT",
+   "sigla": "BR",
+   "ora_vera": "2026-12-14 20:20:23+00:00",
+   "ingresso": "2026-12-14 22:00:00+00:00",
+   "rango": 202,
+   "posizione": 15,
+   "volume_24h": 41751613.13856,
+   "paniere_monete": 79
+  },
+  {
+   "simbolo": "XLMUSDT",
+   "sigla": "XLM",
+   "ora_vera": "2026-12-15 00:22:34+00:00",
+   "ingresso": "2026-12-15 02:00:00+00:00",
+   "rango": 20,
+   "posizione": 9,
+   "volume_24h": 23729834.454290003,
+   "paniere_monete": 91
+  },
+  {
+   "simbolo": "CFXUSDT",
+   "sigla": "CFX",
+   "ora_vera": "2026-12-15 00:22:34+00:00",
+   "ingresso": "2026-12-15 02:00:00+00:00",
+   "rango": 174,
+   "posizione": 12,
+   "volume_24h": 22970401.14498,
+   "paniere_monete": 91
+  },
+  {
+   "simbolo": "PNUTUSDT",
+   "sigla": "PNUT",
+   "ora_vera": "2026-12-15 20:21:08+00:00",
+   "ingresso": "2026-12-15 22:00:00+00:00",
+   "rango": 846,
+   "posizione": 7,
+   "volume_24h": 17965888.46145,
+   "paniere_monete": 111
+  },
+  {
+   "simbolo": "PUMPUSDT",
+   "sigla": "PUMP",
+   "ora_vera": "2026-12-15 20:21:08+00:00",
+   "ingresso": "2026-12-15 22:00:00+00:00",
+   "rango": 69,
+   "posizione": 11,
+   "volume_24h": 79484429.32354501,
+   "paniere_monete": 111
+  },
+  {
+   "simbolo": "PLUMEUSDT",
+   "sigla": "PLUME",
+   "ora_vera": "2026-12-16 04:23:07+00:00",
+   "ingresso": "2026-12-16 06:00:00+00:00",
+   "rango": 340,
+   "posizione": 7,
+   "volume_24h": 5254448.358899999,
+   "paniere_monete": 108
+  },
+  {
+   "simbolo": "CCUSDT",
+   "sigla": "CC",
+   "ora_vera": "2026-12-16 04:23:07+00:00",
+   "ingresso": "2026-12-16 06:00:00+00:00",
+   "rango": 26,
+   "posizione": 15,
+   "volume_24h": 10720111.42017,
+   "paniere_monete": 108
+  },
+  {
+   "simbolo": "PENDLEUSDT",
+   "sigla": "PENDLE",
+   "ora_vera": "2026-12-16 20:22:32+00:00",
+   "ingresso": "2026-12-16 22:00:00+00:00",
+   "rango": 176,
+   "posizione": 7,
+   "volume_24h": 10499463.213399999,
+   "paniere_monete": 108
+  },
+  {
+   "simbolo": "WLDUSDT",
+   "sigla": "WLD",
+   "ora_vera": "2026-12-16 20:22:32+00:00",
+   "ingresso": "2026-12-16 22:00:00+00:00",
+   "rango": 72,
+   "posizione": 15,
+   "volume_24h": 134608941.2155,
+   "paniere_monete": 108
+  },
+  {
+   "simbolo": "NOTUSDT",
+   "sigla": "NOT",
+   "ora_vera": "2026-12-17 04:24:02+00:00",
+   "ingresso": "2026-12-17 06:00:00+00:00",
+   "rango": 397,
+   "posizione": 1,
+   "volume_24h": 75645919.0765271,
+   "paniere_monete": 107
+  },
+  {
+   "simbolo": "1000FLOKIUSDT",
+   "sigla": "FLOKI",
+   "ora_vera": "2026-12-17 04:24:02+00:00",
+   "ingresso": "2026-12-17 06:00:00+00:00",
+   "rango": 177,
+   "posizione": 14,
+   "volume_24h": 21452727.663620003,
+   "paniere_monete": 107
+  },
+  {
+   "simbolo": "FARTCOINUSDT",
+   "sigla": "FARTCOIN",
+   "ora_vera": "2026-12-17 06:16:07+00:00",
+   "ingresso": "2026-12-17 08:00:00+00:00",
+   "rango": 296,
+   "posizione": 13,
+   "volume_24h": 29454983.349008,
+   "paniere_monete": 106
+  },
+  {
+   "simbolo": "EDGEUSDT",
+   "sigla": "EDGE",
+   "ora_vera": "2026-12-17 08:22:50+00:00",
+   "ingresso": "2026-12-17 10:00:00+00:00",
+   "rango": 305,
+   "posizione": 9,
+   "volume_24h": 12582846.0816,
+   "paniere_monete": 100
+  },
+  {
+   "simbolo": "ETCUSDT",
+   "sigla": "ETC",
+   "ora_vera": "2026-12-17 20:22:43+00:00",
+   "ingresso": "2026-12-17 22:00:00+00:00",
+   "rango": 73,
+   "posizione": 14,
+   "volume_24h": 14725416.34984,
+   "paniere_monete": 93
+  }
+ ]
+}
