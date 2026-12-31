@@ -20,4 +20,7 @@ def test_societa_che_prima_mancavano():
     x = L[(L.da <= g) & (L.a >= g)].groupby("simbolo").cik.apply(set)
     for s, c in dict(SCS=1050825, AXL=1062231, CTRA=858470, SQ=1512673, AET=1122304, MON=1110783, META=1326801).items():
         assert x[s] == {c}, (s, x[s])
+    assert set(L[(L.simbolo == "AMC")].cik) == {1411579}            # un modulo di un'altra società col simbolo sbagliato non deve prendersi dei giorni (prova 280)
+    y = L[(L.da <= "2024-06-03") & (L.a >= "2024-06-03")].groupby("simbolo").cik.apply(set)
+    assert y["SE"] == {1703399} and y["AMTD"] == {1769731} and 1062231 in y["AXL"]          # simboli passati a un'altra società
     assert not L.duplicated(["col", "da"]).any() and L.a.max() <= pd.Timestamp("2024-12-31")

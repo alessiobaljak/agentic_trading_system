@@ -1,0 +1,4 @@
+ora_utc,prova,variante,parametri,esito,note
+2026-12-31T04:45Z,280,A,"10 corti al 3%, IWM, sopra SPY",non calcolata,"fermata al controllo dei dati: piu' di 2 errori fra i 20 rapporti piu' alti"
+2026-12-31T04:45Z,280,B,"20 corti all'1,5%, IWM, sopra SPY",non calcolata,"fermata al controllo dei dati"
+2026-12-31T04:45Z,280,C,"come A, rapporto >=0,2% nelle ultime due meta' mese",non calcolata,"fermata al controllo dei dati"

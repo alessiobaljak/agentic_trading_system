@@ -648,6 +648,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 276 (società con più attività in ritardo) **non misurabile** con i nomi dei settori dei bilanci: nessun rendimento calcolato. Motivo in `REGISTRO.md`.
 * 277 (società dove si lavora meglio) **non passa il 2016-2024**: rende un po' più dello SPY ma scende di più. Numeri in `REGISTRO.md`.
 * 278 (fuori dalla borsa quando disoccupazione e prezzo peggiorano insieme) **non passa il 2016-2024**: rende meno dello SPY con la stessa discesa. Numeri in `REGISTRO.md`.
+* 280 (azioni con più mancate consegne) **non misurabile** col numero di azioni dei bilanci: nessun rendimento calcolato, idea in coda con un altro denominatore. Motivo in `REGISTRO.md`.
 * **244 (corti su chi consegna il bilancio in ritardo)** non passa il 2016-2024: 16,5% l'anno e −30,8% contro 14,4% e −33,7%; la versione senza copertura scende solo del 21,5%. Probabilità troppo basse. Numeri in `REGISTRO.md`.
 * 235 dopo la revisione: la protezione è vera ma il vantaggio sta in pochi episodi (26 su 69 in guadagno sullo SPY); resta chiusa. Numeri in `revisioni/2026-12-30-prova-235.md`.
 * 234 (società estere a New York contro il prezzo di casa) **non passa il 2016-2024**: lo scarto rientra ma vale meno delle spese. Numeri in `REGISTRO.md`.
