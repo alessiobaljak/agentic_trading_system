@@ -13154,9 +13154,18 @@
   {
    "numero": 268,
    "nome": "Comprare prima quello che i fondi di settore a pesi uguali devono ricomprare ogni tre mesi",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D, E (16,3% contro 14,4% l'anno e discesa minore, ma perde nel 2018 e nel 2022 e tre cambi su 35 fanno quasi tutto il guadagno)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

@@ -10,14 +10,16 @@ ABBR = {"PPTY": "PROPERTIES", "PPT": "PROPERTIES", "PHARMA": "PHARMACEUTICALS", 
         "THERAPEUTIC": "THERAPEUTICS", "THERAPEUTI": "THERAPEUTICS", "THERA": "THERAPEUTICS", "FINL": "FINANCIAL", "FIN": "FINANCIAL", "SVCS": "SERVICES", "MED": "MEDICAL", "INDS": "INDUSTRIES",
         "BANC": "BANCORP", "BANCORPORATION": "BANCORP", "TECH": "TECHNOLOGIES", "TECHNOLOGY": "TECHNOLOGIES", "INTL": "INTERNATIONAL", "RES": "RESOURCES", "MGMT": "MANAGEMENT", "PETE": "PETROLEUM",
         "NATL": "NATIONAL", "BK": "BANK", "BKS": "BANKS", "BANCSHS": "BANCSHARES", "BSHRS": "BANCSHARES", "HLDG": "HOLDINGS", "HLDGS": "HOLDINGS", "GRP": "GROUP", "PHARM": "PHARMACEUTICALS",
-        "BIOSCI": "BIOSCIENCES", "SCIENCE": "SCIENCES", "SCI": "SCIENCES", "ENTMT": "ENTERTAINMENT"}
-VIA = {"INC", "CORP", "CORPORATION", "CO", "COMPANY", "PLC", "LTD", "LIMITED", "THE", "CLASS", "CL", "A", "B", "C", "COM", "COMMON", "STK", "STOCK", "SHS", "SHARES", "ORD", "NEW", "DE", "INCORPORATED",
+        "REP": "REPUBLIC", "BIOSCI": "BIOSCIENCES","SCIENCE": "SCIENCES", "SCI": "SCIENCES", "ENTMT": "ENTERTAINMENT"}
+VIA = {"INC", "CORP", "CORPORATION", "CO", "COS", "COMPANY", "COMPANIES","PLC", "LTD", "LIMITED", "THE", "CLASS", "CL", "A", "B", "C", "COM", "COMMON", "STK", "STOCK", "SHS", "SHARES", "ORD", "NEW", "DE", "INCORPORATED",
        "GROUP", "HOLDINGS", "HOLDING", "N", "V", "NV", "SA", "AG", "AND", "MD", "DEL", "PAR", "ADR", "ADS", "SPONSORED", "REIT"}
 
 
 def parole(s):
-    s = re.sub(r"\(.*?(\)|$)|/[A-Z ]{1,5}/?", " ", str(s).upper()).replace("'", "")
-    return frozenset(ABBR.get(w, w) for w in re.sub(r"[^A-Z0-9]", " ", s).split() if w not in VIA)
+    s = re.sub(r"\(.*?(\)|$)|/[A-Z ]{1,5}/?", " ", str(s).upper()).replace("'", "").replace("’", "")
+    s = re.sub(r"[^A-Z0-9]", " ", s)
+    s = re.sub(r"\b[A-Z](?: +[A-Z]\b)+", lambda m: m.group(0).replace(" ", ""), s)      # «A O Smith» = «AO Smith»
+    return frozenset(ABBR.get(w, w) for w in s.split() if w not in VIA)
 
 
 def ftd():
@@ -34,13 +36,28 @@ def ftd():
     d.to_parquet(f); return d
 
 
+ALIAS = defaultdict(set)
+
+
 def barre():
-    d = pd.read_parquet(D / "p176d_barre.parquet", columns=["col", "simbolo", "data", "o_a", "c_a", "c_r", "v_a", "dollari"])
-    d = d[(d.v_a > 0) & (d.c_a > 0) & (d.c_r > 0) & (d.data <= FINE)]
+    """barre_complete (già senza le barre a volume zero) più le serie scaricate qui che non sono un doppione di un'altra."""
+    d = pd.read_parquet(D / "barre_complete.parquet", columns=["col", "simbolo", "data", "o_a", "c_a", "c_r", "dollari"])
+    d = d[(d.c_a > 0) & (d.c_r > 0) & (d.data <= FINE)]
     f = P / "barre_extra.parquet"
-    if f.exists():
-        e = pd.read_parquet(f); d = pd.concat([d, e], ignore_index=True)
-    return d
+    if not f.exists(): return d
+    e = pd.read_parquet(f).drop(columns="v_a"); e = e[e.data <= FINE]
+    chiave = lambda x: x.assign(p=x.c_r.round(2), q=(x.dollari / 1e3).round())[["col", "data", "p", "q"]]
+    conta = e.groupby("col").size().sort_values(ascending=False); ke = chiave(e)
+    m = ke.merge(chiave(d), on=["data", "p", "q"], suffixes=("", "_c")); n = m.groupby(["col", "col_c"]).size()
+    via = {c for (c, _), k in n.items() if k >= 0.9 * conta[c]}
+    nomi = e.drop_duplicates("col").set_index("col").simbolo; ALIAS.clear()
+    for (c, o), k in n.items():                                    # la serie in casa porta il simbolo nuovo (HFC -> DINO): il vecchio resta un altro nome della stessa serie
+        if k >= 0.9 * conta[c]: ALIAS[nomi[c]].add(o)
+    n = ke.merge(ke, on=["data", "p", "q"], suffixes=("", "_c")).groupby(["col", "col_c"]).size()      # doppioni fra le scaricate: resta la più lunga
+    ordine = {c: i for i, c in enumerate(conta.index)}
+    for c in conta.index:
+        if c not in via and any(k >= 0.9 * conta[c] and o not in via and ordine[o] < ordine[c] for o, k in n.loc[c].items()): via.add(c)
+    return pd.concat([d, e[~e.col.isin(via)]], ignore_index=True)
 
 
 class Indice:
@@ -96,13 +113,14 @@ class Vivi(dict):
 def main():
     t = pd.read_parquet(P / "titoli.parquet"); t = t[t.azioni > 0].copy(); b = barre(); I = Indice()
     conta = b.groupby("col").size(); serie_di = b.drop_duplicates("col").groupby("simbolo").col.apply(list).to_dict()
+    for s, C in ALIAS.items(): serie_di[s] = sorted(set(serie_di.get(s, [])) | C)
     giorni = np.sort(b.data.unique()); R = []
     for periodo, x in t.groupby("periodo"):
         largo = not (giorni <= np.datetime64(periodo)).any(); g = giorni[0] if largo else giorni[giorni <= np.datetime64(periodo)][-1]; y = b[b.data == g]; vivi = Vivi(zip(y.col, y.c_r)); vivi.peso = conta
         fatti = {}
         for r in x.itertuples():
             chiave = (r.nome, r.cusip, round(r.valore / r.azioni, 4))
-            if chiave not in fatti: fatti[chiave] = scegli(I.candidati(r.nome, r.cusip), vivi, serie_di, r.valore / r.azioni, largo)
+            if chiave not in fatti: fatti[chiave] = scegli(I.candidati(r.nome, r.cusip), vivi, serie_di, r.valore / r.azioni, largo) if r.valore > 0 else None      # valore 0: diritti e depositi a garanzia, nessun prezzo
             v = fatti[chiave]
             R.append((r.Index, v[0] if v else None, v[1] if v else np.nan, v[2] if v else np.nan))
     a = pd.DataFrame(R, columns=["i", "col", "somiglianza", "scarto"]).set_index("i"); t = t.join(a)
