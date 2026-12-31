@@ -1458,3 +1458,7 @@ pubblico su GitHub non va bene (racconta il lavoro interno in un repository pubb
 ### P74 — F5 con la tendenza dipende molto da segnali freschi (30 dicembre 2026, da guardare prima del conto vero)
 La prova 338 ha rifatto le due candidate al conto vero con un giorno di ritardo nei dati (ordini sempre il lunedì): in quattro anni il capitale passa da 82-100 volte a circa 25, e la discesa da −38% a −44/−54%. Il bot decide alle 00:05 con i dati della domenica, quindi oggi non c'è ritardo; ma un lunedì deciso con dati vecchi (macchina ferma, archivio in
 ritardo) costerebbe caro. Da fare: contare quante volte il paper e i demo hanno deciso con dati non freschi, e scrivere cosa deve fare il conto vero se i dati della domenica non ci sono (oggi: tiene le posizioni di prima, scelta 5 del proprietario). Numeri in `research/programma7/RISULTATI_TRECENTOTRENTOTTESIMA.md`.
+
+### P75 — Le misure in avanti contro il solo Bitcoin misurano anche il mercato (31 dicembre 2026)
+La revisione della prova 255 ha trovato che, con il paragone sul solo Bitcoin, monete a caso superano la stessa soglia nel 22,6% delle corse guardando ogni lunedì e nel 32,2% guardando ogni giorno (il 2,28% scritto); contro la media delle altre monete il 3,6% e il 5,5%. I fatti gravi e la voce 14 usano regole simili: da controllare prima di credere a un loro «serve».
+Le regole scritte non si cambiano a metà: si aggiunge accanto una seconda colonna contro la media delle altre monete. Fonte: `audits/reports/2026-12-31-PROVA_255.md`.

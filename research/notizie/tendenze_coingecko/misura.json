@@ -1,9 +1,10 @@
 {
  "regole": "research/programma7/DUECENTOCINQUANTACINQUESIMA.md",
  "seme": 0,
- "generato": "2026-12-31T04:26:53+00:00",
+ "generato": "2026-12-31T04:50:51+00:00",
  "fonte_ora_commit": "storia vera del repository (gh api)",
- "giudizio": "SERVE (almeno un verso)",
+ "giudizio": "SOLO UN'INDICAZIONE, non un giudizio: sopra la soglia, ma il giudizio vale di lunedì e con tutti i casi finiti contati (4 aspettano ancora il file dei prezzi)",
+ "finiti_senza_file": 4,
  "eventi_validi_dal_18_dicembre": 92,
  "scartati_dalla_lettura": 30,
  "ammessi": 41,

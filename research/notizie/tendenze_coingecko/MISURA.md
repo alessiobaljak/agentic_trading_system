@@ -1,8 +1,8 @@
 # Prova 255, la misura: monete che entrano nella lista di tendenza di CoinGecko
 
-Regole: `research/programma7/DUECENTOCINQUANTACINQUESIMA.md`. Script: `research/notizie/tendenza_coingecko_misura.py` (legge gli eventi da `tendenza_coingecko_lettura.py`). Generato il 2026-12-31 04:26 UTC. Seme 0.
+Regole: `research/programma7/DUECENTOCINQUANTACINQUESIMA.md`. Script: `research/notizie/tendenza_coingecko_misura.py` (legge gli eventi da `tendenza_coingecko_lettura.py`). Generato il 2026-12-31 04:50 UTC. Seme 0.
 
-**Giudizio: SERVE (almeno un verso).**
+**Giudizio: SOLO UN'INDICAZIONE, non un giudizio: sopra la soglia, ma il giudizio vale di lunedì e con tutti i casi finiti contati (4 aspettano ancora il file dei prezzi).**
 
 * Eventi validi (ora vera dal 18 dicembre 2026): 92; scartati dalla lettura (senza perpetuo, ambigui, esclusi): 30; abbinati 62.
 * Ammessi dopo il volume (almeno 5 milioni di USDT nelle 24 ore prima): 41; scartati (volume basso o perpetuo non attivo): 17; in attesa dei file del volume: 4; in attesa del commit: 0.

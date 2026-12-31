@@ -270,6 +270,15 @@ def verdetto(per_verso: Dict[str, dict]) -> str:
     return f"IN CORSO ({n} casi con le 72 ore complete: il giudizio comincia da {CASI_GIUDIZIO})"
 
 
+def del_giorno(giudizio: str, adesso: datetime, finiti_senza_file: int) -> str:
+    """Il giudizio vale solo di lunedì (punto 9) e solo con tutti i casi già finiti contati (revisione del 31 dicembre 2026): il 31 dicembre, giovedì, la
+    misura diceva «SERVE» mentre MAGMA, salita di quasi dieci volte, era già finita ma aspettava il file dei prezzi di Binance."""
+    if giudizio.startswith("SERVE") and (adesso.weekday() != 0 or finiti_senza_file):
+        return (f"SOLO UN'INDICAZIONE, non un giudizio: sopra la soglia, ma il giudizio vale di lunedì e con tutti i casi finiti contati "
+                f"({finiti_senza_file} aspettano ancora il file dei prezzi)")
+    return giudizio
+
+
 # ---------------------------------------------------------------------------
 # Misura di un evento
 # ---------------------------------------------------------------------------
@@ -399,7 +408,8 @@ def main() -> int:
 
     per_ore = {str(o): {v: blocco(casi(v, o)) for v in VERSI} for o in ORIZZONTI_ORE}
     principale = per_ore[str(PRINCIPALE)]
-    giudizio = verdetto(principale)
+    finiti_senza_file = sum(1 for e in ammessi if e["misure"][str(PRINCIPALE)] is None and e["ingresso"] + timedelta(hours=PRINCIPALE) <= adesso)
+    giudizio = del_giorno(verdetto(principale), adesso, finiti_senza_file)
     gruppi = {
         "posizione 1-3": lambda e: e["posizione"] <= 3, "posizione 4-15": lambda e: e["posizione"] > 3,
         "rango sotto 300": lambda e: e["rango"] < 300, "rango 300 o più": lambda e: e["rango"] >= 300,
@@ -412,7 +422,7 @@ def main() -> int:
 
     uscita = {
         "regole": "research/programma7/DUECENTOCINQUANTACINQUESIMA.md", "seme": SEME, "generato": adesso.isoformat(timespec="seconds"),
-        "fonte_ora_commit": fonte, "giudizio": giudizio,
+        "fonte_ora_commit": fonte, "giudizio": giudizio, "finiti_senza_file": finiti_senza_file,
         "eventi_validi_dal_18_dicembre": len(ris["eventi"]), "scartati_dalla_lettura": scartati_lettura,
         "ammessi": len(ammessi), "scartati_volume_o_non_attivi": len(scartati_volume), "in_attesa_dei_file_del_volume": len(in_attesa_volume),
         "in_attesa_commit": len(ris["in_attesa_commit"]),
