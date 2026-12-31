@@ -7,3 +7,4 @@
 | 2026-12-30 | 1 (prova 256) | calcolo fatto (`../ricerca/prova_256/RISULTATI.md`) | non passa: 5,2% l'anno, discesa −53,9% (SPY 14,4%, −33,7%); l'originale resta |
 | 2026-12-30 | 2 (prova 258) | scritte le regole del riaddestramento ogni tre mesi, 3 versioni, cinque gruppi di semi; voce 3 abbassata | in attesa di salvataggio; nessun calcolo |
 | 2026-12-31 | 4 (prova 265) | controllo dei doppioni e regole della paura a breve con IEF al posto dei contanti, 3 versioni, fissata la leva 1,5 | in attesa di salvataggio; nessun calcolo |
+| 2026-12-31 | 6 (verifica della 176) | contate le società mancanti (24 su 31, 1.814 giorni-società su 23.751) e scritte le regole in `verifica_notte_prezzi_completi/REGOLE.md` | in attesa di salvataggio; nessun rendimento, nessuna richiesta |
