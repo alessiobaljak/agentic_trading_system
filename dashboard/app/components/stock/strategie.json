@@ -13584,9 +13584,14 @@
   {
    "numero": 278,
    "nome": "Uscire dalla borsa solo quando la disoccupazione sale e il prezzo scende insieme",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (11,6% contro 14,4% l'anno, stessa discesa: quattro uscite, tutte sbagliate)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

@@ -1,0 +1,31 @@
+{
+ "versioni": {
+  "attese": 373,
+  "con_meno_di_12": [],
+  "con_dati_del_mese_stesso_o_dopo": [],
+  "ritardo_diverso_da_1_mese": {},
+  "buchi_negli_ultimi_12": []
+ },
+ "dieci_date": {
+  "valori_uguali_a_philly_su_120": 120,
+  "date_con_ultimo_valore_poi_rivisto": 8,
+  "valori_diversi_dal_rivisto_su_120": 62
+ },
+ "SPY": {
+  "giorni_solo_yahoo": 0,
+  "giorni_solo_alpaca": 0,
+  "chiusure_oltre_0,5%_da_alpaca": 5,
+  "doppi": 0,
+  "vuoti": 0,
+  "anni_senza_4_dividendi": {
+   "2004": 5
+  }
+ },
+ "IEF": {
+  "primo": "2002-07-30",
+  "ultimo": "2024-12-31",
+  "giorni_diversi_da_SPY_2016_2024": 0,
+  "chiusure_oltre_0,5%_da_alpaca": 0,
+  "vuoti": 0
+ }
+}

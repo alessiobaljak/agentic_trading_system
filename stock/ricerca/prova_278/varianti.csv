@@ -1,0 +1,5 @@
+ora_utc,prova,variante,parametri,impronta,scala,commit,seme,cambi,giorni,rendimento_totale,annuo,discesa_max,sharpe_oltre_contanti,t_robusto,p_con_sconto,p_sharpe_sopra_spy,p_differenza_con_sconto,esito,note
+2026-12-31T04:10:00Z,278,V1,difesa=contanti;media_lavoro=12;media_prezzo=10;scarto=0.0002,d88b88fb08ac,mensile,non letto,278,8,2264,1.669,0.1155,-0.337,0.597,2.03,0.933,0.323,0.002,non passa,fissata; lettura e esame falliti
+2026-12-31T04:10:00Z,278,V2,difesa=IEF;media_lavoro=12;media_prezzo=10;scarto=0.0002,6ae1f131617d,mensile,non letto,278,8,2264,1.805,0.1217,-0.337,0.627,2.14,0.943,0.359,0.007,non passa,
+2026-12-31T04:10:00Z,278,V3,difesa=SPY_corto_100;media_lavoro=12;media_prezzo=10;scarto=0.0002;prestito=0.03,d9c03c86ba65,mensile,non letto,278,8,2264,1.054,0.0834,-0.337,0.428,1.43,0.841,0.156,0.002,non passa,
+2026-12-31T04:10:00Z,278,V3_prestito_zero,difesa=SPY_corto_100;media_lavoro=12;media_prezzo=10;scarto=0.0002;prestito=0,a91e248d44f1,mensile,non letto,278,8,2264,1.074,0.0846,-0.337,0.434,1.45,0.846,0.160,0.002,solo informazione,fuori dal giudizio
