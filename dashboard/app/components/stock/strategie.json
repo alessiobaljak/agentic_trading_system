@@ -13188,9 +13188,14 @@
   {
    "numero": 269,
    "nome": "Comprare le azioni seguite dagli stessi analisti di quelle appena salite",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "F (i nomi degli analisti non ci sono gratis; giudizi solo per 6 società uscite dalla borsa su 234)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

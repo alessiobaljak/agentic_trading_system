@@ -1,0 +1,4 @@
+ora_utc,prova,variante,parametri,scala,giorni,rendimento_annuo,discesa_max,sharpe,esito,note
+2026-12-31T03:15:00Z,269,V1,"50 titoli col segnale piu' alto; legame stretto (2 date, peso 1/(m-1)); 100% comprati; universo 500",mensile,0,,,,non calcolata,"controllo del sostituto: 38,0% di peso nello stesso SIC a 2 cifre, soglia 40%"
+2026-12-31T03:15:00Z,269,V2,"SPY 100% + 25 alti comprati 25% - 25 bassi venduti 25%; legame stretto",mensile,0,,,,non calcolata,"la prova finisce al controllo del sostituto (non si ripiega)"
+2026-12-31T03:15:00Z,269,V3,"come V1 col legame largo per societa' di analisi (osservato meno atteso)",mensile,0,,,,non calcolata,"la prova finisce al controllo del sostituto (non si ripiega)"

@@ -286,7 +286,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 266 | Meno borsa quando tutti i settori si muovono insieme, di più quando si slegano | no | B, E (10,1% contro 14,4% l'anno con la stessa discesa: l'avviso arriva quando il crollo è già avvenuto) | non aperto |
 | 267 | Comprare le casse di risparmio appena diventate società per azioni | no | B (11,4% contro 14,6% l'anno: banche prese a caso rendono di più) | non aperto |
 | 268 | Comprare prima quello che i fondi di settore a pesi uguali devono ricomprare ogni tre mesi | in corso | in coda (ferma: resta da finire lo scarico dei prezzi) | non aperto |
-| 269 | Comprare le azioni seguite dagli stessi analisti di quelle appena salite | in corso | in calcolo | non aperto |
+| 269 | Comprare le azioni seguite dagli stessi analisti di quelle appena salite | no | F (i nomi degli analisti non ci sono gratis; giudizi solo per 6 società uscite dalla borsa su 234) | non aperto |
 | 270 | Comprare i settori che vendono ai settori appena saliti | no | B (11,4% contro 14,6% l'anno: scegliere i settori a caso è lo stesso) | non aperto |
 | 271 | Comprare chi è salito nel mese fra le azioni grandi più scambiate, e vendere chi è sceso | no | C (13,3% contro 15,3% l'anno, discesa −27,7% contro −33,7%) | non aperto |
 | 272 | Comprare le azioni che salgono di notte e scendono di giorno più spesso del solito | no | B (14,6% l'anno come lo SPY, ma discesa −39,7% contro −33,7%) | non aperto |
