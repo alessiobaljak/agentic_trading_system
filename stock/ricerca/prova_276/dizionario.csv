@@ -1,0 +1,260 @@
+parole,industria
+agriculture,Agric
+agribusiness,Agric
+farming,Agric
+crop production,Agric
+food,Food
+foods,Food
+snacks,Food
+meat,Food
+dairy,Food
+bakery,Food
+grocery products,Food
+food and beverage,-
+food and beverages,-
+foodservice,-
+food service,-
+soft drinks,Soda
+confectionery,Soda
+beer,Beer
+wine,Beer
+wines,Beer
+spirits,Beer
+brewing,Beer
+tobacco,Smoke
+cigarettes,Smoke
+smokeless,Smoke
+toys,Toys
+sporting goods,Toys
+entertainment,Fun
+gaming,Fun
+casino,Fun
+casinos,Fun
+filmed entertainment,Fun
+theme parks,Fun
+theatrical,Fun
+publishing,Books
+newspaper,Books
+newspapers,Books
+household,Hshld
+household products,Hshld
+housewares,Hshld
+home furnishings,Hshld
+furniture,Hshld
+office furniture,Paper
+appliances,Hshld
+beauty,Hshld
+personal care,Hshld
+cosmetics,Hshld
+fragrances,Hshld
+apparel,Clths
+footwear,Clths
+health services,Hlth
+health care services,Hlth
+healthcare services,Hlth
+medical services,Hlth
+hospital,Hlth
+hospitals,Hlth
+hospital operations,Hlth
+hospice,Hlth
+home health,Hlth
+behavioral health,Hlth
+laboratory services,Hlth
+medical,MedEq
+medical devices,MedEq
+medical device,MedEq
+medical equipment,MedEq
+medical products,MedEq
+surgical,MedEq
+orthopedic,MedEq
+orthopedics,MedEq
+dental,MedEq
+pharmaceutical,Drugs
+pharmaceuticals,Drugs
+pharma,Drugs
+biopharmaceutical,Drugs
+biopharmaceuticals,Drugs
+biotechnology,Drugs
+generics,Drugs
+drug,Drugs
+animal health,Drugs
+chemical,Chems
+chemicals,Chems
+coatings,Chems
+additives,Chems
+ethanol,Chems
+performance materials,Chems
+agricultural chemicals,Chems
+rubber,Rubbr
+plastics,Rubbr
+textile,Txtls
+textiles,Txtls
+construction materials,BldMt
+building materials,BldMt
+building products,BldMt
+cement,BldMt
+aggregates,BldMt
+wood products,BldMt
+timber,BldMt
+timberlands,BldMt
+forest products,BldMt
+construction,Cnstr
+construction services,Cnstr
+engineering and construction,Cnstr
+homebuilding,Cnstr
+home building,Cnstr
+steel,Steel
+aluminum,Steel
+machinery,Mach
+engines,Mach
+construction machinery,Mach
+construction equipment,Mach
+agricultural equipment,Mach
+electrical products,ElcEq
+electrical equipment,ElcEq
+electric products,ElcEq
+electrical segment,-
+lighting,ElcEq
+automotive,Autos
+powertrain,Autos
+recreational vehicles,Autos
+recreational vehicle,Autos
+aerospace,Aero
+aircraft,Aero
+aerospace and defense,Aero
+aerospace defense,Aero
+shipbuilding,Ships
+shipyards,Ships
+railcar,Ships
+rail products,Ships
+defense,Guns
+ammunition,Guns
+gold,Gold
+silver,Gold
+precious metals,Gold
+gold mining,Gold
+mining,Mines
+copper,Mines
+coal,Coal
+coal mining,Coal
+oil and gas,Oil
+oil gas,Oil
+exploration and production,Oil
+drilling,Oil
+contract drilling,Oil
+refining,Oil
+refining and marketing,Oil
+refining group,Oil
+oilfield,Oil
+oilfield services,Oil
+oil field services,Oil
+well servicing,Oil
+completion services,Oil
+upstream,Oil
+crude oil,Oil
+electric,Util
+electric operations,Util
+regulated electric,Util
+electricity,Util
+utility,Util
+utilities,Util
+regulated,Util
+natural gas distribution,Util
+regulated natural gas,Util
+gas distribution,Util
+natural gas pipelines,Util
+water utility,Util
+water utilities,Util
+telecommunications,Telcm
+telecom,Telcm
+communications,Telcm
+wireless,Telcm
+wireline,Telcm
+broadcasting,Telcm
+broadcast,Telcm
+radio,Telcm
+television,Telcm
+education,PerSv
+funeral,PerSv
+cemetery,PerSv
+car rental,PerSv
+software,BusSv
+information technology,BusSv
+it services,BusSv
+cloud,BusSv
+analytics,BusSv
+payments,BusSv
+merchant services,BusSv
+advertising,BusSv
+marketing services,BusSv
+consulting,BusSv
+staffing,BusSv
+professional services,BusSv
+business services,BusSv
+information services,BusSv
+computer,Comps
+computers,Comps
+computing,Comps
+semiconductor,Chips
+semiconductors,Chips
+electronics,Chips
+electronic,Chips
+electronic systems,Chips
+electronic components,Chips
+instruments,LabEq
+instrumentation,LabEq
+test and measurement,LabEq
+measurement,LabEq
+medical instruments,MedEq
+paper,Paper
+packaging,Boxes
+containerboard,Boxes
+containers,Boxes
+transportation,Trans
+transportation and storage,-
+trucking,Trans
+truckload,Trans
+intermodal,Trans
+rail,Trans
+logistics,Trans
+freight,Trans
+marine transportation,Trans
+transportation equipment,-
+wholesale,Whlsl
+retail,Rtail
+stores,Rtail
+restaurant,Meals
+restaurants,Meals
+hotel,Meals
+hotels,Meals
+lodging,Meals
+hospitality,Meals
+banking,Banks
+bank,Banks
+banks,Banks
+retail banking,Banks
+community banking,Banks
+commercial banking,Banks
+consumer banking,Banks
+mortgage,Banks
+mortgage banking,Banks
+lending,Banks
+insurance,Insur
+reinsurance,Insur
+annuities,Insur
+property and casualty,Insur
+property liability and casualty insurance,Insur
+real estate,RlEst
+multifamily,RlEst
+senior housing,RlEst
+office building,RlEst
+office buildings,RlEst
+medical office,RlEst
+medical office building,RlEst
+retail properties,RlEst
+investment banking,Fin
+wealth management,Fin
+asset management,Fin
+investment management,Fin
+capital markets,Fin
+securities,Fin

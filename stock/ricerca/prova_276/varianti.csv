@@ -1,0 +1,4 @@
+ora_utc,prova,variante,parametri,scala,seme,mesi,rendimento_annuo,discesa_max,sharpe,esito,note
+2026-12-31T03:43:00Z,276,V1,"quinto alto; 100%; segnale meno il settore principale",mensile,276,0,,,,"non calcolata: cancello non passato","ammesse 17-34 al mese, ne servono 100; 50 nomi: 12 sbagliati, al massimo 5"
+2026-12-31T03:43:00Z,276,V2,"quinto alto; 100%; segnale senza sottrazione",mensile,276,0,,,,"non calcolata: cancello non passato",""
+2026-12-31T03:43:00Z,276,V3,"SPY 100% + quinto alto 50% - quinto basso 50%",mensile,276,0,,,,"non calcolata: cancello non passato",""

@@ -13496,9 +13496,14 @@
   {
    "numero": 276,
    "nome": "Comprare le società con più attività quando sono salite quelle che ne fanno una sola",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "F (dai bilanci si riconoscono al massimo 34 società con più attività, ne servivano 100)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

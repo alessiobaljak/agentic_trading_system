@@ -293,7 +293,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 273 | Comprare le società che incassano sempre più soldi in anticipo dai clienti | no | D (20,8% contro 14,7% l'anno, un solo anno in perdita, ma discesa −42,5% contro −33,7%: rende di più rischiando di più, e la differenza può ancora essere caso) | non aperto |
 | 274 | Comprare le società che aumentano molto la spesa di ricerca | no | B (14,8% l'anno come lo SPY, ma discesa −47,9% contro −33,7%) | non aperto |
 | 275 | Comprare le società con brevetti simili a quelle appena salite | no | B (12,7% contro 15,3% l'anno: comprare tutte le società con brevetti rende di più) | non aperto |
-| 276 | Comprare le società con più attività quando sono salite quelle che ne fanno una sola | in corso | in calcolo | non aperto |
+| 276 | Comprare le società con più attività quando sono salite quelle che ne fanno una sola | no | F (dai bilanci si riconoscono al massimo 34 società con più attività, ne servivano 100) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

@@ -1,0 +1,14 @@
+societa,nome_segmento,assegnato,giudizio,perche
+US BANCORP DE,payments services,BusSv,sbagliato,servizio di pagamento di una banca
+"DIEBOLD NIXDORF, INC",eurasia banking segment,Banks,sbagliato,macchine per banche
+"DIEBOLD NIXDORF, INC",retail segment,Rtail,sbagliato,macchine per negozi
+FTI CONSULTING INC,strategic communications,Telcm,sbagliato,consulenza in comunicazione
+FREEPORT-MCMORAN INC,rod and refining segment,Oil,sbagliato,rame
+TE CONNECTIVITY LTD.,transportation solutions,Trans,sbagliato,connettori per auto
+QUANTA SERVICES INC,electric power infrastructure,Util,sbagliato,costruzione di reti
+QUANTA SERVICES INC,oil and gas infrastructure services,Oil,sbagliato,costruzione di condotte
+"APTARGROUP, INC.",aptar pharma,Drugs,sbagliato,erogatori e confezioni
+BOTTOMLINE TECHNOLOGIES INC /DE/,digital banking,Banks,sbagliato,programmi per banche
+DECKERS OUTDOOR CORP,ugg wholesale segment,Whlsl,sbagliato,calzature (canale di vendita)
+DECKERS OUTDOOR CORP,teva wholesale segment,Whlsl,sbagliato,calzature (canale di vendita)
+ALTRE 38,,,giuste o difendibili,
