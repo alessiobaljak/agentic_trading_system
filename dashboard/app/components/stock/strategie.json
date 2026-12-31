@@ -13271,9 +13271,14 @@
   {
    "numero": 271,
    "nome": "Comprare chi è salito nel mese fra le azioni grandi più scambiate, e vendere chi è sceso",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "C (13,3% contro 15,3% l'anno, discesa −27,7% contro −33,7%)",
+   "motivi": [
+    {
+     "lettera": "C",
+     "frase": "Protegge nei crolli ma alla fine rende meno della borsa"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
