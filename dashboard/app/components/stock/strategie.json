@@ -14521,9 +14521,18 @@
   {
    "numero": 297,
    "nome": "Vendere un'azione prima del giorno in cui i dipendenti ricevono le loro, e ricomprarla dopo",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (−0,7% contro 14,4% l'anno: in quei giorni il prezzo non scende abbastanza)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

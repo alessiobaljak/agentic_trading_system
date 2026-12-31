@@ -314,7 +314,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 294 | Comprare le società che hanno un consigliere in comune con società che stanno salendo | no | B, E (5,3% contro 15,2% l'anno: sapere chi siede nei consigli non aiuta a scegliere) | non aperto |
 | 295 | Vendere le società quando il revisore dubita per la prima volta che possano andare avanti | no | F (solo 50 casi in nove anni, ne servivano 150: non si può misurare) | non aperto |
 | 296 | Tenere le azioni solo la notte in cui staccano la cedola | in corso | in calcolo | non aperto |
-| 297 | Vendere un'azione prima del giorno in cui i dipendenti ricevono le loro, e ricomprarla dopo | in corso | in calcolo | non aperto |
+| 297 | Vendere un'azione prima del giorno in cui i dipendenti ricevono le loro, e ricomprarla dopo | no | B, E (−0,7% contro 14,4% l'anno: in quei giorni il prezzo non scende abbastanza) | non aperto |
 | 298 | Comprare le azioni salite molto quando ripartono dopo una pausa (metodo di un trader, dai video) | no | A, E (7,5% contro 14,6% l'anno e scende del 55,7%: molte rotture tornano indietro e gli stop mangiano il guadagno) | non aperto |
 | 299 | Comprare le azioni appena scese sotto i 5 dollari, quando chi è obbligato ha già venduto | no | B, E (3,7% contro 15,2% l'anno: chi scende sotto i 5 dollari recupera poco) | non aperto |
 | 300 | Vendere le società a cui la SEC fa domande sui ricavi, quando le lettere diventano pubbliche | in corso | in calcolo | non aperto |
