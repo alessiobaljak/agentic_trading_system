@@ -1,0 +1,56 @@
+{
+ "file_attesi": 4292,
+ "file_non_ancora_letti": 0,
+ "file_mancanti_o_rotti": 6,
+ "quota_mancante_massima": 0.010958904109589041,
+ "mancanti_per_anno": {
+  "2014": 4,
+  "2022": 1,
+  "2023": 1
+ },
+ "gigabyte_letti": 149.8,
+ "righe": 394852736,
+ "righe_scartate": 0,
+ "righe_di_altra_data": 0,
+ "file_in_ritardo_per_anno": {
+  "2013": 275,
+  "2014": 60,
+  "2015": 26
+ },
+ "file_con_meno_di_1000_righe": 0,
+ "spy_sedute": 2960,
+ "spy_sedute_per_anno": {
+  "2013": 192,
+  "2014": 252,
+  "2015": 252,
+  "2016": 252,
+  "2017": 251,
+  "2018": 251,
+  "2019": 252,
+  "2020": 253,
+  "2021": 252,
+  "2022": 251,
+  "2023": 250,
+  "2024": 252
+ },
+ "spy_buco_massimo_giorni": 4,
+ "spy_righe_sbagliate": 0,
+ "spy_dividendi_per_anno": {
+  "2013": 3,
+  "2014": 4,
+  "2015": 4,
+  "2016": 4,
+  "2017": 4,
+  "2018": 4,
+  "2019": 4,
+  "2020": 4,
+  "2021": 4,
+  "2022": 4,
+  "2023": 4,
+  "2024": 4
+ },
+ "spy_dividendi_min_max": [
+  0.825,
+  1.966
+ ]
+}

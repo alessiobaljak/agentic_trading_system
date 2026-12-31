@@ -13628,9 +13628,14 @@
   {
    "numero": 279,
    "nome": "Comprare o vendere la borsa ogni giorno secondo il tono delle notizie di 14 paesi",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (8,4% contro 14,7% l'anno: le notizie degli altri paesi peggiorano la scelta)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
