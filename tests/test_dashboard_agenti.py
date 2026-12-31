@@ -180,6 +180,9 @@ def test_i_demo_sono_fuori_dalla_classifica():
     assert "s.tipo !== 'demo' || s.finto" in leggi("quadro/QuadroCrypto.tsx")
     assert "s.tipo === 'paper' && !s.finto" in leggi("dettagli/Dettagli.tsx")
     assert "s.tipo === 'demo'" in leggi("strategie/Strategie.tsx")          # restano accesi e visibili, con i loro pulsanti
+    # 31 dicembre 2026: la scheda del demo diceva ancora «prezzi veri»; deve dire a cosa serve e dove si guarda il guadagno
+    testo = (DASH / "app" / "lib" / "strategie.ts").read_text(encoding="utf-8")
+    assert testo.count("Non dice quanto si guadagna: sul demo mancano alcune monete e i prezzi sono suoi") == 2 and "ordini e prezzi veri" not in testo
 
 
 def test_il_ramo_della_dashboard_ha_solo_la_dashboard(tmp_path):
