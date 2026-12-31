@@ -174,7 +174,7 @@ def test_si_scartano_le_modifiche_locali_di_unaltra_area(x, bloccato):
     "python3 -c 'a = [1]; cp = a or b; cp = a'",
     "sed -i 's/r = C.pct_change()/r = C.pct_change(fill_method=None)/; s/a > b/c/' stock/ricerca/prova_268/scarica.py",   # il segno «=» (prova 268)
     "cd stock/ricerca/prova_268 && sed -i 's/a/b/' scarica.py && mkdir -p dati && echo x > nota.md",
-    "cd /home/user/agentic_trading_system/stock/ricerca/prova_268; cat > scarica.py <<'EOF'\nrm research/x\nEOF",
+    f"cd {R}/stock/ricerca/prova_268; cat > scarica.py <<'EOF'\nrm research/x\nEOF",
     'F=stock/ricerca/prova_257/legami.py; sed -i "s/a/b/" $F; echo x >> "$F"',
     "P='stock/STATO.md stock/REGISTRO.md'; git add $P && git commit -q -m \"rm bot/x > research/y; mv a b\" -- $P",
     "for f in stock/a.md stock/b.md; do touch $f; done",
@@ -198,7 +198,7 @@ def test_le_azioni_non_sono_piu_fermate_per_errore(x):
     "F=bot/main.py; sed -i 's/a/b/' $F",
     "for f in stock/a.md research/b.md; do touch $f; done",
     'echo x > "research/nota.md"',
-    'bash -c "cd /tmp; touch /home/user/agentic_trading_system/bot/x.py"',
+    f'bash -c "cd /tmp; touch {R}/bot/x.py"',
     'eval "rm research/x"',
     "if true; then rm research/x; fi",
     "echo $(rm research/x)",
@@ -207,7 +207,7 @@ def test_le_azioni_non_sono_piu_fermate_per_errore(x):
     "timeout 60 cp /tmp/a bot/a",
     "D=$(ls); touch research/$D",
     "sed -i 's/a/b/' CLAUDE.md",
-    "git -C /home/user/agentic_trading_system add research/x.md",
+    f"git -C {R} add research/x.md",
 ])
 def test_le_azioni_restano_fuori_dalle_cartelle_delle_crypto(x):
     assert _m("Bash", x, "stock") and "si conosce solo" not in _m("Bash", x, "stock"), x

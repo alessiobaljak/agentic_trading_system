@@ -1,19 +1,7 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2026-12-31T07:55:00Z",
+ "aggiornato": "2026-12-31T08:40:00Z",
  "domande": [
-  {
-   "id": "ramo-dashboard",
-   "titolo": "Creo un secondo ramo solo per la dashboard?",
-   "del": "2026-12-30",
-   "testo": "Hai detto sì alla pubblicazione separata. Per farla serve una copia a parte della sola dashboard, dove scrive soltanto GitHub. La tua regola dice di lavorare su un ramo solo, quindi te lo chiedo prima di crearlo.",
-   "consiglio": "Sì. È già pronto e provato: dopo il sì ti resta un campo da cambiare su Vercel.",
-   "seNo": "Il sito continua ad aggiornarsi, a volte con ore di ritardo.",
-   "opzioni": [
-    "Sì, crea il ramo dashboard",
-    "No, lasciamo un ramo solo"
-   ]
-  },
   {
    "id": "nove-scelte",
    "titolo": "Le nove scelte per il conto vero vanno bene?",
@@ -48,19 +36,6 @@
    "opzioni": [
     "Per il conto vero scelgo F5 con la tendenza e il tetto al 50%",
     "Per il conto vero scelgo F5"
-   ]
-  },
-  {
-   "id": "tendenza-vecchie-entrate",
-   "titolo": "Posso usare le vecchie entrate nella lista di tendenza?",
-   "del": "2026-12-31",
-   "quandoVuoi": true,
-   "testo": "Vendere le monete di tendenza sembrava buono, ma una è salita di quasi dieci volte e ha cancellato tutto. La riprovo con uno stop per moneta. Abbiamo circa 150 entrate dal 7 novembre al 17 dicembre, mai guardate: si usano una volta sola, e avevamo scritto che lo decidi tu.",
-   "consiglio": "Sì, con le regole nuove già scritte: l'esito arriva nei primi giorni di gennaio invece che a febbraio.",
-   "seNo": "Aspetto i casi nuovi, circa un mese.",
-   "opzioni": [
-    "Sì, usa le vecchie entrate con le regole nuove scritte prima",
-    "No, aspetta i casi nuovi"
    ]
   }
  ],
@@ -105,6 +80,18 @@
  "daFareTitolo": "Prima di accendere il conto vero, quando lo decidi tu",
  "risposte": [
   {
+   "titolo": "Posso usare le vecchie entrate nella lista di tendenza?",
+   "risposta": "Sì, usa le vecchie entrate con le regole nuove scritte prima.",
+   "del": "2026-12-31",
+   "fatto": "Il programma è pronto e in revisione. Si apre una volta sola nei primi giorni di gennaio, quando Binance pubblica i dati di dicembre."
+  },
+  {
+   "titolo": "Creo un secondo ramo solo per la dashboard?",
+   "risposta": "No, lasciamo un ramo solo.",
+   "del": "2026-12-31",
+   "fatto": "Tolto quello che avevo preparato. Il sito si aggiorna da solo, a volte con qualche ora di ritardo."
+  },
+  {
    "titolo": "Un anno in perdita si accetta anche per le crypto?",
    "risposta": "Per quanto riguarda gli anni metti per ora nessuno in perdita.",
    "del": "2026-12-31",
@@ -115,12 +102,6 @@
    "risposta": "Tieni i demo solo come prova degli ordini, fuori dalla classifica.",
    "del": "2026-12-30",
    "fatto": "Fatto: la classifica e il grafico a confronto usano solo i conti con i prezzi veri di Binance. I demo restano accesi, sotto, con i loro pulsanti."
-  },
-  {
-   "titolo": "Tolgo il blocco che ferma la dashboard?",
-   "risposta": "Sì, prepara la pubblicazione separata della dashboard.",
-   "del": "2026-12-30",
-   "fatto": "Preparata e provata. Manca il tuo sì al ramo nuovo, qui sopra."
   },
   {
    "titolo": "Aprire il 2025-2026 per F5 con le sorelle?",
