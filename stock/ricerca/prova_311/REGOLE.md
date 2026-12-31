@@ -51,3 +51,8 @@ Pochi casi, che non muovono il conto; somme restituite minori delle attese; usci
 
 ## Stima onesta
 Senza borsa sotto servono guadagni per operazione molto alti e posizioni quasi sempre piene per battere lo SPY, con pochi casi è difficile. Probabilità di passare tutto circa 0,01; se riesce, circa 1-3 punti l'anno sopra lo SPY.
+
+## Nota della sessione (31 dicembre 2026, 22:45, prima di ogni rendimento; cambia solo come si trovano i casi)
+* Con le due frasi scritte sopra i casi sono 13, meno dei 20 chiesti: nessun rendimento è stato calcolato. La ricerca non trova chi scrive «plan of liquidation and dissolution» o «plan of liquidation», che sono modi comuni di chiamare lo stesso piano.
+* **Un'aggiunta sola, l'ultima**: si cerca anche la frase «plan of liquidation», negli stessi moduli e anni, con le stesse regole di riconoscimento, di universo e di lettura. Non si abbassano soglie e non si aggiungono altre frasi dopo.
+* Se anche così i casi restano meno di 20, la prova è non misurabile e si chiude. Se sono 20 o più si prosegue come scritto, compreso il controllo a mano di 10 somme restituite.
