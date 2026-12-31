@@ -13044,9 +13044,18 @@
   {
    "numero": 266,
    "nome": "Meno borsa quando tutti i settori si muovono insieme, di più quando si slegano",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (10,1% contro 14,4% l'anno con la stessa discesa: l'avviso arriva quando il crollo è già avvenuto)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
