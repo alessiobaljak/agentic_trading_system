@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2026-12-31T07:57:00Z",
+ "aggiornato": "2026-12-31T08:28:00Z",
  "domande": [
   {
    "id": "regole-capitale",
@@ -32,32 +32,6 @@
    "opzioni": [
     "No, il rimbalzo del Nasdaq resta senza leva",
     "Sì, prova il 2025-2026 del rimbalzo del Nasdaq con la leva 2"
-   ],
-   "quandoVuoi": true
-  },
-  {
-   "id": "notte-demo",
-   "titolo": "Accendo la notte fra azioni sul secondo demo?",
-   "del": "2026-12-25",
-   "testo": "Sul conto demo le aste non esistono e ogni ordine della mattina costa fra 0,11 e 0,36% a titolo, più di quanto guadagna una notte (0,14%). Perderebbe almeno il 10-20% l'anno per colpa del demo, non della strategia.",
-   "consiglio": "No.",
-   "seNo": "Resta solo nel paper, dove si misura bene.",
-   "opzioni": [
-    "No, la notte fra azioni resta solo nel paper",
-    "Sì, accendi la notte fra azioni sul secondo demo"
-   ],
-   "quandoVuoi": true
-  },
-  {
-   "id": "file-doppione",
-   "titolo": "Cancello un file doppione che ho creato per errore?",
-   "del": "2026-12-30",
-   "testo": "Un mio agente ha scritto per sbaglio una copia di dati pubblici sulla volatilità (VIXCLS.csv) fuori dalla cartella delle azioni. Non è nel repository pubblico e non serve a niente.",
-   "consiglio": "Sì.",
-   "seNo": "Resta lì, senza fare danni.",
-   "opzioni": [
-    "Sì, cancella il file doppione VIXCLS.csv",
-    "No, lascialo dov'è"
    ],
    "quandoVuoi": true
   }
@@ -96,6 +70,18 @@
   }
  ],
  "risposte": [
+  {
+   "titolo": "Accendo la notte fra azioni sul secondo demo?",
+   "del": "2026-12-31",
+   "risposta": "No, la notte fra azioni resta solo nel paper",
+   "fatto": "Resta com'è: solo nel paper, il codice per il demo non si accende."
+  },
+  {
+   "titolo": "Cancello un file doppione che ho creato per errore?",
+   "del": "2026-12-31",
+   "risposta": "Sì, cancella il file doppione VIXCLS.csv",
+   "fatto": "Cancellato il 31 dicembre, dopo aver controllato che era identico alla copia che serve."
+  },
   {
    "titolo": "Faccio correggere il controllo che ferma per errore i miei agenti?",
    "del": "2026-12-31",
