@@ -288,6 +288,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 268 | Comprare prima quello che i fondi di settore a pesi uguali devono ricomprare ogni tre mesi | in corso | in coda (ferma: resta da finire lo scarico dei prezzi) | non aperto |
 | 269 | Comprare le azioni seguite dagli stessi analisti di quelle appena salite | in corso | in calcolo | non aperto |
 | 270 | Comprare i settori che vendono ai settori appena saliti | no | B (11,4% contro 14,6% l'anno: scegliere i settori a caso è lo stesso) | non aperto |
+| 271 | Comprare chi è salito nel mese fra le azioni grandi più scambiate, e vendere chi è sceso | in corso | in calcolo | non aperto |
+| 272 | Comprare le azioni che salgono di notte e scendono di giorno più spesso del solito | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
