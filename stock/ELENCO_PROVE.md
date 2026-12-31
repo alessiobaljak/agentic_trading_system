@@ -331,6 +331,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 311 | Comprare le società che decidono di chiudere e restituire i soldi ai soci | no | F (solo 15 casi in nove anni, ne servivano 20) | non aperto |
 | 312 | Vendere in giornata le piccole società che aprono in forte rialzo e hanno azioni nuove pronte da vendere | no | D, E (6,0% contro 15,2% l'anno; guadagna solo sui titoli che non si trovano in prestito) | non aperto |
 | 313 | Comprare a inizio mese quello che i fondi a regole devono comprare e vendere quello che devono vendere | no | C, E (2,95% contro 15,4% l'anno: l'effetto è troppo piccolo) | non aperto |
+| 314 | Seguire l'ultima mezz'ora del fondo sulla paura (VIXY) quando altri fondi sono obbligati a comprare o vendere | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
