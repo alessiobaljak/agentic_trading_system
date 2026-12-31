@@ -13227,9 +13227,14 @@
   {
    "numero": 270,
    "nome": "Comprare i settori che vendono ai settori appena saliti",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (11,4% contro 14,6% l'anno: scegliere i settori a caso è lo stesso)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

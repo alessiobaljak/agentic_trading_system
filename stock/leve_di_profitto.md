@@ -638,6 +638,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 266 (meno borsa quando i settori si muovono insieme) **non passa il 2016-2024**: non esce prima dei crolli. Numeri in `REGISTRO.md`.
 * 267 (casse di risparmio appena quotate) **non passa il 2016-2024**: rendono meno di banche prese a caso. Numeri in `REGISTRO.md`.
 * 258 (la notte che impara ogni tre mesi) **non passa il 2018-2024**: +1,1 punti sull'originale, dentro il caso. Numeri in `REGISTRO.md`.
+* 270 (settori clienti e fornitori) **non passa il 2016-2024**: scegliere i settori a caso è lo stesso. Numeri in `REGISTRO.md`.
 * **244 (corti su chi consegna il bilancio in ritardo)** non passa il 2016-2024: 16,5% l'anno e −30,8% contro 14,4% e −33,7%; la versione senza copertura scende solo del 21,5%. Probabilità troppo basse. Numeri in `REGISTRO.md`.
 * 235 dopo la revisione: la protezione è vera ma il vantaggio sta in pochi episodi (26 su 69 in guadagno sullo SPY); resta chiusa. Numeri in `revisioni/2026-12-30-prova-235.md`.
 * 234 (società estere a New York contro il prezzo di casa) **non passa il 2016-2024**: lo scarto rientra ma vale meno delle spese. Numeri in `REGISTRO.md`.

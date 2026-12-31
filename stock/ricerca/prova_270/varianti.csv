@@ -1,0 +1,4 @@
+ora_utc,prova,versione,parametri,seme,giorni,annuo_composto,discesa_max,sharpe_oltre_contanti,finale_usd,p_battere_spy,p_differenza_3_versioni,t_robusto,t_giorni_veri,p_esame,esito
+2026-12-31T01:25Z,270,V1,"5 alti, clienti e fornitori, 100%",270,2264,0.1143,-0.4613,0.515,26450,0.233,0.169,1.65,1.54,0.913,esame intero: no
+2026-12-31T01:25Z,270,V2,"SPY 100% + 5 alti 50% - 5 bassi 50%",270,2264,0.0945,-0.2858,0.463,22507,0.152,0.020,1.70,1.39,0.888,esame intero: no
+2026-12-31T01:25Z,270,V3,"5 alti, solo clienti, 100%",270,2264,0.0832,-0.4901,0.386,20506,0.124,0.042,1.25,1.16,0.838,esame intero: no

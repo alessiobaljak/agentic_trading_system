@@ -287,7 +287,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 267 | Comprare le casse di risparmio appena diventate società per azioni | no | B (11,4% contro 14,6% l'anno: banche prese a caso rendono di più) | non aperto |
 | 268 | Comprare prima quello che i fondi di settore a pesi uguali devono ricomprare ogni tre mesi | in corso | in coda (ferma: resta da finire lo scarico dei prezzi) | non aperto |
 | 269 | Comprare le azioni seguite dagli stessi analisti di quelle appena salite | in corso | in calcolo | non aperto |
-| 270 | Comprare i settori che vendono ai settori appena saliti | in corso | in calcolo | non aperto |
+| 270 | Comprare i settori che vendono ai settori appena saliti | no | B (11,4% contro 14,6% l'anno: scegliere i settori a caso è lo stesso) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
