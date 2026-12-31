@@ -1,0 +1,8 @@
+ora_utc,prova,variante,parametri,impronta,scala_di_tempo,commit,seme,giorni,annuo_composto,discesa_max,sharpe_oltre_contanti,esito,note
+2026-12-31 00:08,263,V1,"{""spy"": 0.0, ""paniere"": 1.0, ""corti"": 0.0}",16d1d26294,giorni (ribilancio mensile),non salvato in git,263,2012,0.1564,-0.3528,0.623,"esame intero: no (t robusto 2.03 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",versione scritta; fissata
+2026-12-31 00:08,263,V2,"{""spy"": 0.5, ""paniere"": 0.5, ""corti"": 0.0}",bdfb637427,giorni (ribilancio mensile),non salvato in git,263,2012,0.1530,-0.3402,0.692,"esame intero: no (t robusto 2.23 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",versione scritta
+2026-12-31 00:08,263,V3,"{""spy"": 1.0, ""paniere"": 0.3, ""corti"": 0.3}",09620c6020,giorni (ribilancio mensile),non salvato in git,263,2012,0.1476,-0.3285,0.660,"esame intero: no (t robusto 2.29 sotto 3; 2 anni in perdita (2018, 2022), al massimo 1)",versione scritta
+2026-12-31 00:08,263,V3 prestito zero (informazione),"{""base"": ""V3""}",22a7b3484c,giorni (ribilancio mensile),non salvato in git,263,2012,0.1537,-0.3284,0.686,informazione,fuori da esame e criterio
+2026-12-31 00:08,263,V3 debito compensato (informazione),"{""base"": ""V3""}",22a7b3484c,giorni (ribilancio mensile),non salvato in git,263,2012,0.1622,-0.3297,0.722,informazione,fuori da esame e criterio
+2026-12-31 00:08,263,rimescolato,"{""base"": ""V1"", ""giri"": 200}",68ff9f67fe,giorni (ribilancio mensile),non salvato in git,263,2012,0.1096,-0.3873,0.501,passano il punto 1: 0/200,mediane dei giri
+2026-12-31 00:08,263,rimescolato solo ID,"{""base"": ""V1"", ""giri"": 200}",68ff9f67fe,giorni (ribilancio mensile),non salvato in git,263,2012,0.1686,-0.3654,0.640,passano il punto 1: 5/200,mediane dei giri

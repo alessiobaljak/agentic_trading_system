@@ -280,7 +280,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 260 | Meno borsa quando le notti dell'ultimo anno hanno reso troppo | no | D (16,5% contro 14,6% l'anno e discesa minore, ma con 5 cambi in nove anni; prima del 2016 perdeva nettamente contro la borsa) | non aperto |
 | 261 | Comprare chi fa ricomprare in fretta le proprie azioni da una banca | no | F (troppo pochi casi: fra 10 e 35 l'anno, nessun rendimento calcolato) | non aperto |
 | 262 | Comprare le azioni vendute per forza, riconosciute da chi ha gli stessi grandi proprietari | no | F (stessa idea della 230, già provata: non rifatta) | non aperto |
-| 263 | Comprare le azioni salite piano piano, non a balzi | in corso | in calcolo | non aperto |
+| 263 | Comprare le azioni salite piano piano, non a balzi | no | D (15,6% contro 14,6% l'anno ma scende un po' di più; salite lente o a balzi, è lo stesso) | non aperto |
 | 264 | Scommettere che la reazione ai conti dei concorrenti torni indietro | no | F (stessa idea della 251, già provata: non rifatta) | non aperto |
 
 

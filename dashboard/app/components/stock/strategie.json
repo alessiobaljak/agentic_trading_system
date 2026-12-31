@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-30",
+ "aggiornato": "2026-12-31",
  "aggiornato_elenco": "23 dicembre 2026",
  "fonte": "stock/ELENCO_PROVE.md e stock/ricerca/prova_NNN/risultati/chiuso_2025_2026.csv",
  "capitale_ipotesi": 10000.0,
@@ -12912,9 +12912,14 @@
   {
    "numero": 263,
    "nome": "Comprare le azioni salite piano piano, non a balzi",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "D (15,6% contro 14,6% l'anno ma scende un po' di più; salite lente o a balzi, è lo stesso)",
+   "motivi": [
+    {
+     "lettera": "D",
+     "frase": "Rende come o poco più della borsa, ma non abbastanza da escludere la fortuna"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
