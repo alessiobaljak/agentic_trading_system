@@ -322,6 +322,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 302 | Comprare le società che ricomprano le proprie azioni, solo nelle settimane in cui possono farlo | no | B, E (−0,1% contro 14,8% l'anno: quel compratore non alza abbastanza il prezzo) | non aperto |
 | 303 | Seguire i settori forti in certi giorni del mese e andare contro in altri | no | C, E (3,2% contro 14,6% l'anno: scende poco, ma il guadagno è piccolo e le spese ne mangiano gran parte) | non aperto |
 | 304 | Comprare le società che ricevono più contratti dallo Stato | in corso | in calcolo | non aperto |
+| 305 | Comprare un'azione che la borsa ha fermato perché crollava, appena riparte (elenco ufficiale delle pause) | in corso | in calcolo | non aperto |
+| 306 | Comprare le banche prudenti e vendere quelle che prestano troppo in fretta | in corso | in coda | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
