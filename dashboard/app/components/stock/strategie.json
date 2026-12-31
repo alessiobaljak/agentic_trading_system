@@ -13852,9 +13852,14 @@
   {
    "numero": 284,
    "nome": "Vendere le società che pagano in azioni, nei giorni in cui i dipendenti possono venderle",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (+143% contro +240% in nove anni: in quei giorni le azioni salgono invece di scendere)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
