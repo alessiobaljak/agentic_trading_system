@@ -79,7 +79,7 @@ non ammette frazioni, quindi una prova con tante posizioni corte dice quante non
 * **Dal 25 dicembre 2026, per le prove nuove con azioni singole**: le barre corrette di Alpaca passano da `correggi()` di `ricerca/rettifiche.py`
   (80 giorni fra il 2016 e il 2026 in cui Alpaca corregge uno scorporo nel verso sbagliato e inventa un crollo o un balzo).
 * **Dal 26 dicembre 2026, per le prove nuove con bilanci, moduli o eventi di società**: la società di una serie di prezzi si prende da `ricerca/legame.py` (`attacca()`), mai
-  dal simbolo; i numeri dei bilanci al loro giorno sono in `ricerca/dati/conti/` (`ricerca/scarica_conti.py`). Chi usa le aste conta anche 0,0043 $ per azione per lato (misura 193).
+  dal simbolo; i numeri dei bilanci al loro giorno sono in `ricerca/dati/conti/` (`ricerca/scarica_conti.py`); altre 43 voci (anticipi dei clienti, spesa di ricerca, cassa, debito, magazzino, investimenti, riacquisti), 2012-2024, in `ricerca/dati/conti_voci/` (`ricerca/scarica_conti_voci.py`). Chi usa le aste conta anche 0,0043 $ per azione per lato (misura 193).
 * **Dal 28 dicembre 2026**: le barre giornaliere di Alpaca **a volume zero** si buttano prima di ogni conto: ripetono l'ultimo prezzo di titoli sospesi o usciti dalla borsa, a volte per mesi,
   e poi riprendono con un'altra società (83.383 barre su 9 milioni nei file della 176). Per un titolo che non c'è più si indica sempre la data (`asof`).
 * **Dal 29 dicembre 2026**: l'elenco dei titoli (`ricerca/dati/titoli_alpaca.csv`) **non ha molte società uscite dalla borsa** (per esempio TWTR, SIVB, ATVI): da solo non fa mai da universo, nemmeno per i
