@@ -1,0 +1,38 @@
+# Prova 339 (PR): vendere le monete di tendenza contro le altre monete, con uno stop per moneta (idea 389)
+
+Regole della sessione principale, 31 dicembre 2026, dopo la revisione della prova 255 (`audits/reports/2026-12-31-PROVA_255.md`) e **prima di guardare qualunque prezzo** delle entrate usate qui. È la stessa idea della 255 (chi compra
+una moneta perché la vede nella lista di tendenza di CoinGecko arriva tardi), con i tre difetti trovati dal revisore corretti: il paragone, lo stop, la soglia. La 255 continua accanto, senza ritocchi.
+
+## Cosa sapevo quando le ho scritte
+I 38 casi della 255 (entrate dal 18 al 27 dicembre 2026) li ho visti: chi vende guadagna quasi sempre e una volta perde nove volte la posizione. Per questo **quei casi e tutte le entrate dal 18 al 31 dicembre non entrano nel giudizio**. Un solo verso (vendere), una sola regola, nessuna variante.
+
+## I dati
+* `research/notizie/archivio/tendenze.csv` (giri ogni 4 ore circa dal 31 ottobre 2026; l'ora vera è il più tardi fra l'ora scritta e il commit). Prezzi mark e volumi a un'ora e funding di Binance. La lista prima del 31 ottobre non esiste: i passi 2021-2024 e 2025-2026 della regola di pietra qui non si possono fare, quindi **il paper lo decide solo il proprietario**.
+* **Primo gruppo (mai guardato)**: le prime entrate dal 7 novembre (sette giorni di storia per dire «prima») al 17 dicembre 2026, ore 23:59 UTC: 258 entrate, 176 con un perpetuo. **Si apre solo con il sì del proprietario** (`tendenza-vecchie-entrate` in `domande/crypto.json`), una volta sola, dopo la revisione del programma. Le finestre che finiscono dopo il 18 dicembre valgono, i loro prezzi non sono stati guardati per queste monete.
+* **Secondo gruppo (in avanti)**: le entrate dal 1° gennaio 2027.
+
+## Le regole
+1. **Evento, abbinamento, filtro**: come la 255, punti 1, 2 e 3 (assente nei sette giorni prima; sigla e nome uguali a un perpetuo in USDT; rango non oltre 1.000; almeno 5 milioni di USDT nelle 24 ore prima). Stesso codice.
+2. **Ingresso**: come la 255 (prima ora intera dopo l'ora vera, più un'ora), al prezzo mark d'apertura.
+3. **Uscita**: dopo 72 ore, oppure prima per lo **stop: +25% sul prezzo d'ingresso**, controllato su ogni candela a un'ora del mark; si esce al prezzo dello stop, o all'apertura dell'ora se è già oltre, **più 1% di scarto**. Lo stop vale solo per la moneta venduta.
+4. **Il paragone**: accanto alla moneta venduta si compra, per lo stesso valore, il **paniere delle altre monete**: tutti i perpetui in USDT su monete (non azioni, materie prime, indici o fondi; Bitcoin ed Ether compresi) con almeno 5 milioni nelle 24 ore prima e mai in lista nei sette giorni prima né all'ora dell'evento, a parti uguali; dalla stessa ora alla stessa uscita.
+   Se la moneta esce per lo stop, il paniere esce alla fine di quell'ora. Una moneta del paniere tolta dal listino vale l'ultimo prezzo.
+5. **Rendimento del caso**: guadagno della venduta più guadagno del paniere, meno 0,14% sulla venduta e 0,10% sul paniere, con il funding vero (stimato dal premio solo se il file del mese manca, e contato) sulle due gambe. In parte a sé: la sola venduta, e la sola venduta senza stop.
+6. **Conto da 1.000 USDT** (descrittivo): 50 USDT di valore per lato e per caso, al massimo 12 casi insieme; un caso in più si salta. Guadagno, discesa peggiore, caso peggiore.
+
+## Il giudizio, scritto prima
+Il gruppo **passa** se tutti e cinque i punti sono sì:
+1. almeno **40 casi** completi, contati tutti: se anche un solo caso già finito non ha i prezzi, il giudizio si rimanda;
+2. rendimento medio di almeno **+1% a caso** (punto 5 delle regole);
+3. direzione giusta in almeno il **55%** dei casi;
+4. **contro il caso**: la media batte il **97,7%** di 2.000 estrazioni in cui, alle stesse ore e con lo stesso filtro sul volume, al posto della moneta entrata in lista se ne vende un'altra a caso (stesso stop, stesso paniere, stesse spese; le estrazioni tengono insieme gli eventi dello stesso giorno);
+5. la media resta sopra zero **senza i tre casi migliori** e con spese doppie.
+* Il primo gruppo si giudica una volta sola. Se passa: revisione, poi il paper con il sì del proprietario. Se non passa: l'idea si chiude, e il secondo gruppo resta solo informazione.
+* Se il proprietario non apre il primo gruppo, si giudica il secondo, una volta sola, quando ha 100 casi completi.
+* Si riportano, senza decidere: per settimana, rango sotto e sopra 300, già salita oltre il 15% o no, quanti stop, quanto costerebbe uno scarto del 5% allo stop, la perdita peggiore.
+
+## Il cancello prima del calcolo
+Prima di leggere un solo prezzo d'uscita: numero dei casi ammessi per settimana, quante monete ha il paniere a ogni evento (almeno 30), quanti giorni diversi. Se i casi ammessi sono meno di 40 il primo gruppo non si apre.
+
+## Chi fa cosa
+Programma: strategy-researcher, in `research/programma7/trecentotrentanovesima.py`, provato a secco sui casi della 255 già visti (senza giudicarli). Revisione del programma: backtest-auditor. Apertura e registro: sessione principale.
