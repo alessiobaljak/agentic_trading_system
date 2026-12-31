@@ -13,7 +13,10 @@ MOSSA, FATTORE = 0.2, 0.1                                                       
 A_MANO = [("BHVN", "2022-10-04", "comprata in contanti a 148,50 $; dal giorno dopo il simbolo è di un'altra società"),
           ("OPLN", "2019-06-28", "KAR Auction Services: scorporo di IAA, non corretto (-60%)"), ("KAR", "2019-06-28", "lo stesso titolo con il simbolo di allora"),
           ("PPLI", "2020-07-01", "IAC: separazione di Match, non corretta con il simbolo di oggi (con IAC è corretta)"),
-          ("UHAL", "2022-11-10", "nove azioni UHAL.B per ogni UHAL, non corrette")]
+          ("UHAL", "2022-11-10", "nove azioni UHAL.B per ogni UHAL, non corrette"),
+          ("IAC", "2020-07-01", "separazione di Match: in alcune serie non corretta (-67%), dove è corretta la notte diventa zero e cambia poco"),
+          ("TNL", "2018-06-01", "Wyndham Worldwide: scorporo degli alberghi, non corretto (-55%)"),
+          ("UA", "2016-04-08", "Under Armour: una azione di classe C per ogni azione, non corretta (-49%)")]
 
 
 def sospetti(c, r):

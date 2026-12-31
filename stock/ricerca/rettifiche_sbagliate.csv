@@ -1,6 +1,7 @@
 simbolo,giorno,corretto,grezzo,fattore,nota
 GILT,2016-02-29,0.989,-0.005,1.999,
 AWI,2016-04-04,-0.566,-0.132,0.5,
+UA,2016-04-08,,,,"Under Armour: una azione di classe C per ogni azione, non corretta (-49%)"
 CYH,2016-05-02,-0.794,-0.175,0.25,
 SW,2016-05-16,-0.845,-0.069,0.167,
 WRK,2016-05-16,-0.845,-0.069,0.167,
@@ -26,6 +27,7 @@ DLPH,2017-12-05,-0.819,-0.458,0.333,
 IDT,2018-03-27,-0.662,-0.324,0.5,
 LQ,2018-05-30,-0.475,0.051,0.5,
 SRC,2018-06-01,-0.913,-0.128,0.1,
+TNL,2018-06-01,,,,"Wyndham Worldwide: scorporo degli alberghi, non corretto (-55%)"
 TMX,2018-10-01,-0.672,-0.343,0.5,
 EDGW,2018-10-30,0.323,0.002,1.32,
 TRN,2018-11-01,-0.735,-0.204,0.333,
@@ -47,6 +49,7 @@ MAC,2020-04-21,0.346,-0.038,1.4,
 RAND,2020-05-12,2.123,-0.344,4.764,
 IVR,2020-05-20,0.981,-0.095,2.188,
 ACTTU,2020-06-24,-0.52,-0.039,0.5,
+IAC,2020-07-01,,,,"separazione di Match: in alcune serie non corretta (-67%), dove è corretta la notte diventa zero e cambia poco"
 PPLI,2020-07-01,,,,"IAC: separazione di Match, non corretta con il simbolo di oggi (con IAC è corretta)"
 BEP,2020-07-30,-0.815,-0.26,0.25,
 VJET,2020-08-14,-0.806,-0.028,0.2,
