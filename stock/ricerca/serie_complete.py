@@ -63,9 +63,9 @@ def fai_legame():
     I["tipo"] = np.where(I.forte, "forte", "confermato"); I["peso"] = I.n * I.quota + 1000 * I.detto * I.forte + 500 * I.detto
     I["da"], I["a"] = vm["min"].reindex(I.cik).to_numpy(), (vm["max"].reindex(I.cik) + VALE).to_numpy()
     # nessuna impronta: vale il simbolo scritto nei moduli, nei giorni in cui lo scrivevano, sulle serie che portano quel simbolo
-    q = m.groupby(["cik", "sim"]).data.agg(["min", "max"]).reset_index().merge(nomi.rename("sim").reset_index(), on="sim")
+    q = m.groupby(["cik", "sim"]).data.agg(["min", "max", "size"]).reset_index().merge(nomi.rename("sim").reset_index(), on="sim")
     fatte = set(zip(I.cik, I.col)); q = q[[(c, k) not in fatte for c, k in zip(q.cik, q.col)]]
-    q = pd.DataFrame(dict(cik=q.cik, col=q.col, n=0, quota=0.0, da=q["min"], a=q["max"] + VALE, tipo="simbolo", peso=0.0))
+    q = pd.DataFrame(dict(cik=q.cik, col=q.col, n=0, quota=0.0, da=q["min"], a=q["max"] + VALE, tipo="simbolo", peso=q["size"].clip(upper=400) / 1000))      # chi lo ha scritto più volte viene prima: un simbolo sbagliato in un modulo solo non deve prendere giorni a nessuno (AMC, prova 280)
     T = pd.concat([I[q.columns], q], ignore_index=True)
     T["da"] = np.maximum(T.da, vita["min"].reindex(T.col).to_numpy()); T["a"] = np.minimum(T.a, vita["max"].reindex(T.col).to_numpy()); T = T[T.da <= T.a].sort_values("peso", ascending=False)
     # chi ha cambiato simbolo compare prima col simbolo vecchio: se la serie è di una società sola, il legame copre tutta la vita della società in quella serie
@@ -80,7 +80,10 @@ def fai_legame():
             for a, b in pezzi:
                 R.append((col, nome[col], r.cik, a, b, r.tipo, r.n, r.quota)); presi.append((a, b))
     # serie vive a fine 2024 che nessun modulo nomina (quasi tutte estere): elenco dei simboli di oggi della SEC, solo se anche il nome torna con quello di Alpaca
-    fatte = {r[0] for r in R}
+    # e simboli riusati: una serie viva legata solo per simbolo a chi quel simbolo non lo scrive più dal 2023, o ha già un'altra serie riconosciuta dai prezzi, è della società di oggi (SE era Spectra, ora Sea)
+    solo = {r[0] for r in R} - {r[0] for r in R if r[5] != "simbolo"}; ferma = m.groupby(["cik", "sim"]).data.max(); sicuri = {(r[2], r[0]) for r in R if r[5] != "simbolo"}; altrove = {c for c, k in sicuri}
+    via = {r[0] for r in R if r[0] in solo and viva[r[0]] and oggi(r[1]) not in (None, r[2]) and (r[2] in altrove or ferma[(r[2], nomi[r[0]])] < pd.Timestamp("2024-01-01"))}
+    R = [r for r in R if r[0] not in via]; fatte = {r[0] for r in R}
     for col in vita.index[vita["max"] >= pd.Timestamp("2024-12-20")]:
         if col not in fatte and (c := oggi(nome[col])):
             R.append((col, nome[col], c, vita.loc[col, "min"], vita.loc[col, "max"], "oggi", 0, 0.0))

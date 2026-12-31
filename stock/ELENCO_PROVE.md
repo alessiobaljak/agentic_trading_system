@@ -297,7 +297,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 277 | Comprare le società dove i dipendenti si trovano meglio | no | D (15,7% contro 14,4% l'anno, ma scende di più e perde nel 2018 e nel 2022: il vantaggio può essere fortuna) | non aperto |
 | 278 | Uscire dalla borsa solo quando la disoccupazione sale e il prezzo scende insieme | no | B (11,6% contro 14,4% l'anno, stessa discesa: quattro uscite, tutte sbagliate) | non aperto |
 | 279 | Comprare o vendere la borsa ogni giorno secondo il tono delle notizie di 14 paesi | in corso | in calcolo | non aperto |
-| 280 | Vendere le azioni che molti hanno venduto senza riuscire a consegnarle | in corso | in calcolo | non aperto |
+| 280 | Vendere le azioni che molti hanno venduto senza riuscire a consegnarle | no | F (il numero di azioni nei dati è sbagliato proprio nei casi decisivi; l'idea torna in coda misurata in un altro modo) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

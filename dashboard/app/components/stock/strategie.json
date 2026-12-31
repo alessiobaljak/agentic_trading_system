@@ -13667,9 +13667,14 @@
   {
    "numero": 280,
    "nome": "Vendere le azioni che molti hanno venduto senza riuscire a consegnarle",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "F (il numero di azioni nei dati è sbagliato proprio nei casi decisivi; l'idea torna in coda misurata in un altro modo)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
