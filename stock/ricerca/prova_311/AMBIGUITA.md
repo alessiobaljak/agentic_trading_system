@@ -26,3 +26,6 @@
 
 ## Aggiunta delle 21:33 UTC
 Prova ferma prima di ogni rendimento: 13 casi. Sohu contata fra i 13 (lettura letterale); senza sarebbero 12. `motore.py` e `dati.py` mai eseguiti.
+
+## Seconda ricerca (31 dicembre 2026, prima di ogni rendimento)
+Frase aggiunta «plan of liquidation», stesso riconoscimento. Lette a mano le società nuove: Earthstone e Griffin non mettono il piano ai voti; Altaba è registrata come fondo (esclusa); Equity Commonwealth, New York REIT e Fresh Tracks lo mettono ai voti. Casi: 15. Prova chiusa, non misurabile. Senza `asof`: non è servito, nessuna richiesta ad Alpaca.

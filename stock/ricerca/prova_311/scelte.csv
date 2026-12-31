@@ -1,16 +1,22 @@
 cik,nome,primo,modulo,col,prezzo_e_scambi,definitivo,prezzo_e_scambi_definitivo,vale,nota
+10254,EARTHSTONE ENERGY INC  (CIK 0000010254),2016-10-04,DEF 14A,ESTE~2025,True,2016-10-04,True,False,curriculum di un dirigente
 16099,LUBYS INC  (CIK 0000016099),2020-09-11,PRE 14A,LUB~3459,False,2020-10-06,True,True,
 102109,UNIVERSAL SECURITY INSTRUMENTS INC  (UUU)  (CIK 0000102109),2024-11-27,PREM14A,DCM~1634,True,2024-12-23,False,True,
 791908,"XOMA Corp  (XOMA, XOMAO, XOMAP)  (CIK 0000791908)",2018-04-03,DEF 14A,XOMA~p0,True,2018-04-03,True,False,clausola di cambio di controllo
+803649,"Equity Commonwealth  (EQC, EQC-PD)  (CIK 0000803649)",2024-09-19,PREM14A,EQC~1980,True,2024-10-02,True,True,
+819050,"Fresh Tracks Therapeutics, Inc.  (FRTX)  (CIK 0000819050)",2023-10-04,PRE 14A,,False,2023-10-20,False,True,
 882104,"PDL BIOPHARMA, INC.  (CIK 0000882104)",2020-05-05,PRE 14A,PDLI~4297,True,2020-07-07,True,True,
 884144,ASURE SOFTWARE INC  (ASUR)  (CIK 0000884144),2016-04-27,DEF 14A,ASUR~p0,False,2016-04-27,False,False,curriculum di un consigliere
 929545,"CONDOR HOSPITALITY TRUST, INC.  (CIK 0000929545)",2021-10-08,PREM14A,CDOR~p0,True,2021-10-18,True,True,
+1011006,ALTABA INC.  (CIK 0001011006),2019-04-02,PRE 14A,AABA~3,True,2019-05-17,True,False,"Altaba: registrata come fondo (si chiama «the Fund»), i fondi sono esclusi"
 1037016,NII HOLDINGS INC  (CIK 0001037016),2019-04-24,PREM14A,NIHD~3911,True,2019-05-06,True,True,
 1104188,SOHU COM INC  (CIK 0001104188),2018-04-23,DEF 14A,SOHU~5158,True,2018-04-23,True,True,scioglimento della holding americana di Sohu con consegna di azioni della capogruppo: nessun contante
 1173281,"NeuBase Therapeutics, Inc.  (CIK 0001173281)",2024-03-25,PRE 14A,NBSE~3843,True,2024-04-09,False,True,
 1274792,MERRIMACK PHARMACEUTICALS INC  (CIK 0001274792),2024-03-05,PRE 14A,MACK~3501,True,2024-03-21,True,True,
 1401564,"First Financial Northwest, Inc.  (FFNW)  (CIK 0001401564)",2024-04-19,PREM14A,FFNW~p0,True,2024-06-07,True,True,
 1414475,Western Gas Partners LP  (CIK 0001414475),2017-09-14,DEF 14A,WES~5979,True,2017-09-14,True,False,clausola di cambio di controllo
+1474464,"New York REIT, Inc.  (CIK 0001474464)",2016-09-26,PREM14A,NYRT~4081,True,2016-12-21,True,True,
+1600626,"Griffin Realty Trust, Inc.  (PKST)  (CIK 0001600626)",2022-08-05,PRE 14A,,False,2022-08-29,False,False,"parla di un piano futuro, non lo mette ai voti"
 1628063,"Seritage Growth Properties  (SRG, SRG-PA)  (CIK 0001628063)",2022-07-07,PREM14A,SRG~5235,True,2022-09-14,True,True,
 1633070,Axcella Health Inc.  (CIK 0001633070),2023-11-06,PRE 14A,AXLA~610,True,2023-11-17,True,True,
 1642375,"Guardion Health Sciences, Inc.  (GHSI)  (CIK 0001642375)",2024-03-15,PRE 14A,GHSI~2429,False,2024-04-08,False,True,

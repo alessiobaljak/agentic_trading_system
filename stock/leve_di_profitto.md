@@ -656,6 +656,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 284 (vendere chi paga i dipendenti in azioni, dopo i conti) **non passa il 2016-2024**: in quei giorni quei titoli salgono. Numeri in `REGISTRO.md`.
 * 282 (comprare dopo la pausa di borsa per crollo) **non misurabile** prima del 2020: nessun rendimento calcolato. Motivo in `REGISTRO.md`.
 * 287 (vendere le azioni ferme prima dei conti) **non passa il 2016-2024**: il segnale va al contrario. Numeri in `REGISTRO.md`.
+* 311 (scioglimenti volontari) **non misurabile**: troppo pochi casi.
 * 313 (domanda dei fondi a regole) **non passa il 2016-2024**. Numeri in `REGISTRO.md`.
 * 312 (salti d'apertura con azioni nuove pronte) **non passa il 2016-2024**. Numeri in `REGISTRO.md`.
 * 308 (azioni date in privato) **non passa il 2016-2024**. Numeri in `REGISTRO.md`.

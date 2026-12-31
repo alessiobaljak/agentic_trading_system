@@ -15189,9 +15189,14 @@
   {
    "numero": 311,
    "nome": "Comprare le società che decidono di chiudere e restituire i soldi ai soci",
-   "esito": "in corso",
-   "perche": "in calcolo (si cercano altri casi, per ora 13)",
-   "motivi": [],
+   "esito": "no",
+   "perche": "F (solo 15 casi in nove anni, ne servivano 20)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
