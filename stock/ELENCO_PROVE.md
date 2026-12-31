@@ -290,7 +290,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 270 | Comprare i settori che vendono ai settori appena saliti | no | B (11,4% contro 14,6% l'anno: scegliere i settori a caso è lo stesso) | non aperto |
 | 271 | Comprare chi è salito nel mese fra le azioni grandi più scambiate, e vendere chi è sceso | no | C (13,3% contro 15,3% l'anno, discesa −27,7% contro −33,7%) | non aperto |
 | 272 | Comprare le azioni che salgono di notte e scendono di giorno più spesso del solito | no | B (14,6% l'anno come lo SPY, ma discesa −39,7% contro −33,7%) | non aperto |
-| 273 | Comprare le società che incassano sempre più soldi in anticipo dai clienti | in corso | in calcolo | non aperto |
+| 273 | Comprare le società che incassano sempre più soldi in anticipo dai clienti | no | D (20,8% contro 14,7% l'anno, un solo anno in perdita, ma discesa −42,5% contro −33,7%: rende di più rischiando di più, e la differenza può ancora essere caso) | non aperto |
 | 274 | Comprare le società che aumentano molto la spesa di ricerca | in corso | in calcolo | non aperto |
 
 

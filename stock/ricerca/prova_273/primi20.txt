@@ -1,0 +1,120 @@
+
+## 1. IMGN IMMUNOGEN INC (cik 855654, sic 2834) bilancio 2017-09-30 G=0.386 | anticipi 120.9 (D) prima 32.8 (D) | attivo 225.7 prima 231.3 (milioni)
+  dep 0001558370-17-008679 10-Q a 2017-09-30: DeferredRevenueCurrent=27.1; CashAndCashEquivalentsAtCarryingValue=194.9; LiabilitiesCurrent=73.7; Liabilities=337.0; DeferredRevenueNoncurrent=93.8; Assets=225.7
+     ricavi: 1tr=8.5; 3tr=76.0
+  dep 0001558370-16-009369 10-Q a 2016-09-30: DeferredRevenueNoncurrent=19.2; Liabilities=353.9; LiabilitiesCurrent=56.2; DeferredRevenueCurrent=13.6; CashAndCashEquivalentsAtCarryingValue=196.0; Assets=231.3
+     ricavi: 1tr=7.7
+
+## 2. HDP HORTONWORKS, INC. (cik 1610532, sic 7372) bilancio 2017-12-31 G=0.369 | anticipi 275.2 (D) prima 185.4 (D) | attivo 250.7 prima 235.8 (milioni)
+  dep 0001193125-18-084131 10-K a 2017-12-31: DeferredRevenueNoncurrent=80.3; DeferredRevenueCurrent=194.9; LiabilitiesCurrent=234.5; Goodwill=34.3; CashAndCashEquivalentsAtCarryingValue=62.7; Liabilities=315.8; Assets=250.7
+     ricavi: 4tr=261.8
+  dep 0001193125-17-083587 10-K a 2016-12-31: Liabilities=224.5; Goodwill=34.3; DeferredRevenueCurrent=129.8; LiabilitiesCurrent=166.3; CashAndCashEquivalentsAtCarryingValue=53.3; DeferredRevenueNoncurrent=55.5; Assets=235.8
+     ricavi: 4tr=184.5
+
+## 3. HDP HORTONWORKS, INC. (cik 1610532, sic 7372) bilancio 2017-06-30 G=0.358 | anticipi 216.2 (D) prima 131.8 (D) | attivo 213.3 prima 258.4 (milioni)
+  dep 0001193125-17-251316 10-Q a 2017-06-30: DeferredRevenueNoncurrent=64.3; Liabilities=256.6; Goodwill=34.3; CashAndCashEquivalentsAtCarryingValue=55.5; LiabilitiesCurrent=190.2; DeferredRevenueCurrent=151.9; Assets=213.3
+     ricavi: 2tr=117.8; 1tr=61.8
+  dep 0001193125-16-676731 10-Q a 2016-06-30: DeferredRevenueCurrent=97.5; Goodwill=34.3; DeferredRevenueNoncurrent=34.3; CashAndCashEquivalentsAtCarryingValue=37.8; LiabilitiesCurrent=138.6; Liabilities=175.7; Assets=258.4
+     ricavi: 2tr=85.0; 1tr=43.6
+
+## 4. AGIO AGIOS PHARMACEUTICALS INC (cik 1439222, sic 2834) bilancio 2016-06-30 G=0.355 | anticipi 215.0 (D) prima 32.0 (D) | attivo 557.6 prima 474.4 (milioni)
+  dep 0001193125-16-675231 10-Q a 2016-06-30: CashAndCashEquivalentsAtCarryingValue=234.0; LiabilitiesCurrent=67.3; DeferredRevenueNoncurrent=183.5; DeferredRevenueCurrent=31.5; Assets=557.6
+     ricavi: 
+  dep 0001193125-15-283076 10-Q a 2015-06-30: DeferredRevenueCurrent=22.6; LiabilitiesCurrent=45.2; DeferredRevenueNoncurrent=9.4; CashAndCashEquivalentsAtCarryingValue=72.5; Assets=474.4
+     ricavi: 
+
+## 5. HDP HORTONWORKS, INC. (cik 1610532, sic 7372) bilancio 2017-09-30 G=0.323 | anticipi 229.8 (D) prima 156.8 (D) | attivo 211.4 prima 240.4 (milioni)
+  dep 0001193125-17-335709 10-Q a 2017-09-30: CashAndCashEquivalentsAtCarryingValue=53.9; Liabilities=262.5; DeferredRevenueCurrent=151.6; Goodwill=34.3; DeferredRevenueNoncurrent=78.2; LiabilitiesCurrent=182.7; Assets=211.4
+     ricavi: 1tr=69.0; 3tr=186.8
+  dep 0001193125-16-762964 10-Q a 2016-09-30: LiabilitiesCurrent=142.2; DeferredRevenueNoncurrent=50.8; CashAndCashEquivalentsAtCarryingValue=35.8; Liabilities=195.6; DeferredRevenueCurrent=106.0; Goodwill=34.3; Assets=240.4
+     ricavi: 1tr=47.5; 3tr=132.5
+
+## 6. HDP HORTONWORKS, INC. (cik 1610532, sic 7372) bilancio 2017-03-31 G=0.315 | anticipi 198.2 (D) prima 119.1 (D) | attivo 220.6 prima 281.7 (milioni)
+  dep 0001193125-17-164152 10-Q a 2017-03-31: CashAndCashEquivalentsAtCarryingValue=60.9; Liabilities=236.1; Goodwill=34.3; DeferredRevenueNoncurrent=55.9; DeferredRevenueCurrent=142.3; LiabilitiesCurrent=177.7; Assets=220.6
+     ricavi: 1tr=56.0
+  dep 0001193125-16-583816 10-Q a 2016-03-31: Liabilities=157.9; DeferredRevenueNoncurrent=26.6; DeferredRevenueCurrent=92.5; CashAndCashEquivalentsAtCarryingValue=38.5; Goodwill=34.3; LiabilitiesCurrent=128.1; Assets=281.7
+     ricavi: 1tr=41.3
+
+## 7. EYPT EYEPOINT PHARMACEUTICALS, INC. (cik 1314102, sic 3826) bilancio 2023-09-30 G=0.301 | anticipi 72.2 (D) prima 15.0 (D) | attivo 160.0 prima 220.5 (milioni)
+  dep 0000950170-23-058775 10-Q a 2023-09-30: CashAndCashEquivalentsAtCarryingValue=133.0; LiabilitiesCurrent=63.9; Liabilities=101.4; DeferredRevenueNoncurrent=32.3; DeferredRevenueCurrent=39.8; Assets=160.0
+     ricavi: 3tr=32.0; 1tr=15.2
+  dep 0000950170-22-022141 10-Q a 2022-09-30: Liabilities=84.1; LiabilitiesCurrent=34.3; CashAndCashEquivalentsAtCarryingValue=75.4; DeferredRevenueCurrent=1.2; DeferredRevenueNoncurrent=13.8; Assets=220.5
+     ricavi: 3tr=30.9; 1tr=10.0
+
+## 8. MYOV MYOVANT SCIENCES LTD. (cik 1679082, sic 2834) bilancio 2020-03-31 G=0.287 | anticipi 40.0 (B) prima 0.0 (B) | attivo 105.9 prima 173.0 (milioni)
+  dep 0001679082-20-000026 10-K a 2020-03-31: Liabilities=214.2; ContractWithCustomerLiabilityCurrent=40.0; LiabilitiesCurrent=85.9; CashAndCashEquivalentsAtCarryingValue=76.6; Assets=105.9
+     ricavi: 
+  dep 0001679082-20-000026 10-K a 2019-03-31: Liabilities=168.6; LiabilitiesCurrent=72.0; CashAndCashEquivalentsAtCarryingValue=156.1; ContractWithCustomerLiabilityCurrent=0.0; Assets=173.0
+     ricavi: 
+
+## 9. NVAX NOVAVAX INC (cik 1000694, sic 2836) bilancio 2024-03-31 G=0.271 | anticipi 1082.4 (B) prima 689.8 (B) | attivo 1353.5 prima 1542.7 (milioni)
+  dep 0001000694-24-000031 10-Q a 2024-03-31: Goodwill=123.2; CashAndCashEquivalentsAtCarryingValue=480.6; ContractWithCustomerLiabilityNoncurrent=841.5; Liabilities=2220.6; ContractWithCustomerLiabilityCurrent=240.9; LiabilitiesCurrent=804.4; Assets=1353.5
+     ricavi: 1tr=93.9
+  dep 0001000694-23-000040 10-Q a 2023-03-31: CashAndCashEquivalentsAtCarryingValue=625.0; Goodwill=129.8; LiabilitiesCurrent=1918.9; Liabilities=2438.3; ContractWithCustomerLiabilityCurrent=415.8; ContractWithCustomerLiabilityNoncurrent=274.1; Assets=1542.7
+     ricavi: 1tr=81.0
+
+## 10. BEAM BEAM THERAPEUTICS INC. (cik 1745999, sic 2836) bilancio 2022-09-30 G=0.246 | anticipi 358.2 (B) prima 49.6 (B) | attivo 1350.2 prima 1156.6 (milioni)
+  dep 0000950170-22-022322 10-Q a 2022-09-30: CashAndCashEquivalentsAtCarryingValue=156.5; LiabilitiesCurrent=238.9; Liabilities=635.8; ContractWithCustomerLiabilityCurrent=159.9; ContractWithCustomerLiabilityNoncurrent=198.3; Assets=1350.2
+     ricavi: 3tr=40.9; 1tr=15.8
+  dep 0000950170-21-003317 10-Q a 2021-09-30: ContractWithCustomerLiabilityCurrent=12.8; ContractWithCustomerLiabilityNoncurrent=36.8; Liabilities=302.7; LiabilitiesCurrent=101.4; CashAndCashEquivalentsAtCarryingValue=612.0; Assets=1156.6
+     ricavi: 1tr=0.8; 3tr=0.8
+
+## 11. ARRY ARRAY BIOPHARMA INC (cik 1100412, sic 2834) bilancio 2016-06-30 G=0.206 | anticipi 48.8 (D) prima 11.0 (D) | attivo 168.9 prima 198.2 (milioni)
+  dep 0001100412-16-000048 10-K a 2016-06-30: LiabilitiesCurrent=52.4; DeferredRevenueCurrent=12.9; CashAndCashEquivalentsAtCarryingValue=56.6; DeferredRevenueNoncurrent=36.0; Liabilities=206.8; Assets=168.9
+     ricavi: 4tr=137.9; 1tr=43.2
+  dep 0001100412-15-000023 10-K a 2015-06-30: DeferredRevenueCurrent=8.9; Liabilities=155.6; CashAndCashEquivalentsAtCarryingValue=55.7; DeferredRevenueNoncurrent=2.0; LiabilitiesCurrent=42.4; Assets=198.2
+     ricavi: 4tr=51.9; 1tr=12.3
+
+## 12. FTNT FORTINET, INC. (cik 1262039, sic 3577) bilancio 2023-03-31 G=0.196 | anticipi 4880.9 (B) prima 3657.9 (B) | attivo 6832.3 prima 5651.1 (milioni)
+  dep 0001262039-23-000021 10-Q a 2023-03-31: Liabilities=6820.9; Goodwill=127.8; ContractWithCustomerLiabilityCurrent=2463.3; ContractWithCustomerLiabilityNoncurrent=2417.6; LiabilitiesCurrent=3261.8; CashAndCashEquivalentsAtCarryingValue=2304.2; Assets=6832.3
+     ricavi: 1tr=1262.3
+  dep 0001262039-22-000019 10-Q a 2022-03-31: ContractWithCustomerLiabilityNoncurrent=1764.6; LiabilitiesCurrent=2510.5; Goodwill=123.8; Liabilities=5417.9; ContractWithCustomerLiabilityCurrent=1893.3; CashAndCashEquivalentsAtCarryingValue=923.5; Assets=5651.1
+     ricavi: 1tr=954.8
+
+## 13. FTNT FORTINET, INC. (cik 1262039, sic 3577) bilancio 2022-12-31 G=0.196 | anticipi 4640.3 (D) prima 3452.9 (D) | attivo 6228.0 prima 5919.1 (milioni)
+  dep 0001262039-23-000010 10-K a 2022-12-31: DeferredRevenueNoncurrent=2291.0; Liabilities=6509.6; CashAndCashEquivalentsAtCarryingValue=1682.9; LiabilitiesCurrent=3078.4; Goodwill=128.0; DeferredRevenueCurrent=2349.3; Assets=6228.0
+     ricavi: 4tr=4417.4
+  dep 0001262039-22-000008 10-K a 2021-12-31: LiabilitiesCurrent=2318.1; Liabilities=5120.7; CashAndCashEquivalentsAtCarryingValue=1319.1; DeferredRevenueCurrent=1777.4; DeferredRevenueNoncurrent=1675.5; Goodwill=125.1; Assets=5919.1
+     ricavi: 4tr=3342.2
+
+## 14. NVAX NOVAVAX INC (cik 1000694, sic 2836) bilancio 2024-09-30 G=0.195 | anticipi 1128.8 (B) prima 801.0 (B) | attivo 1712.5 prima 1657.2 (milioni)
+  dep 0001000694-24-000043 10-Q a 2024-09-30: ContractWithCustomerLiabilityNoncurrent=515.4; CashAndCashEquivalentsAtCarryingValue=573.6; LiabilitiesCurrent=1181.0; ContractWithCustomerLiabilityCurrent=613.4; Liabilities=2238.9; Goodwill=126.8; Assets=1712.5
+     ricavi: 3tr=593.9; 1tr=84.5
+  dep 0001000694-23-000055 10-Q a 2023-09-30: Goodwill=123.8; LiabilitiesCurrent=1468.6; Liabilities=2335.5; CashAndCashEquivalentsAtCarryingValue=651.1; ContractWithCustomerLiabilityCurrent=192.2; ContractWithCustomerLiabilityNoncurrent=608.8; Assets=1657.2
+     ricavi: 1tr=187.0; 3tr=692.4
+
+## 15. FTNT FORTINET, INC. (cik 1262039, sic 3577) bilancio 2022-09-30 G=0.192 | anticipi 4193.5 (B) prima 3106.4 (B) | attivo 5335.9 prima 5970.6 (milioni)
+  dep 0001262039-22-000038 10-Q a 2022-09-30: Liabilities=5958.7; LiabilitiesCurrent=2779.6; CashAndCashEquivalentsAtCarryingValue=964.0; Goodwill=120.2; ContractWithCustomerLiabilityCurrent=2129.0; ContractWithCustomerLiabilityNoncurrent=2064.5; Assets=5335.9
+     ricavi: 3tr=3134.4; 1tr=1149.5
+  dep 0001262039-21-000030 10-Q a 2021-09-30: LiabilitiesCurrent=2198.0; Liabilities=4835.0; ContractWithCustomerLiabilityNoncurrent=1490.3; CashAndCashEquivalentsAtCarryingValue=1852.1; ContractWithCustomerLiabilityCurrent=1616.1; Goodwill=127.6; Assets=5970.6
+     ricavi: 1tr=867.2; 3tr=2378.6
+
+## 16. FTNT FORTINET, INC. (cik 1262039, sic 3577) bilancio 2022-06-30 G=0.189 | anticipi 3932.0 (B) prima 2905.4 (B) | attivo 5294.5 prima 5558.9 (milioni)
+  dep 0001262039-22-000029 10-Q a 2022-06-30: ContractWithCustomerLiabilityCurrent=2013.2; ContractWithCustomerLiabilityNoncurrent=1918.8; Goodwill=121.3; Liabilities=5674.1; LiabilitiesCurrent=2634.9; CashAndCashEquivalentsAtCarryingValue=710.0; Assets=5294.5
+     ricavi: 1tr=1030.1; 2tr=1984.9
+  dep 0001262039-21-000022 10-Q a 2021-06-30: Liabilities=4508.7; ContractWithCustomerLiabilityCurrent=1533.0; CashAndCashEquivalentsAtCarryingValue=1879.3; LiabilitiesCurrent=1998.5; Goodwill=99.2; ContractWithCustomerLiabilityNoncurrent=1372.4; Assets=5558.9
+     ricavi: 1tr=801.1; 2tr=1511.4
+
+## 17. NTNX NUTANIX, INC. (cik 1618732, sic 7372) bilancio 2019-04-30 G=0.182 | anticipi 838.3 (B) prima 539.9 (D) | attivo 1801.8 prima 1475.4 (milioni)
+  dep 0001618732-19-000060 10-Q a 2019-04-30: CashAndCashEquivalentsAtCarryingValue=445.1; Goodwill=185.2; ContractWithCustomerLiabilityNoncurrent=476.8; LiabilitiesCurrent=539.1; ContractWithCustomerLiabilityCurrent=361.4; Liabilities=1496.4; Assets=1801.8
+     ricavi: 1tr=287.6; 3tr=936.3
+  dep 0001618732-18-000079 10-Q a 2018-04-30: LiabilitiesCurrent=388.0; DeferredRevenueCurrent=243.8; Liabilities=1120.8; Goodwill=88.3; CashAndCashEquivalentsAtCarryingValue=376.8; DeferredRevenueNoncurrent=296.1; Assets=1475.4
+     ricavi: 1tr=289.4; 3tr=851.7
+
+## 18. ALNY ALNYLAM PHARMACEUTICALS, INC. (cik 1178670, sic 2834) bilancio 2020-03-31 G=0.181 | anticipi 392.2 (B) prima 3.1 (B) | attivo 2279.6 prima 2014.0 (milioni)
+  dep 0001178670-20-000007 10-Q a 2020-03-31: LiabilitiesCurrent=338.8; ContractWithCustomerLiabilityNoncurrent=306.1; CashAndCashEquivalentsAtCarryingValue=467.8; Liabilities=929.9; ContractWithCustomerLiabilityCurrent=86.0; Assets=2279.6
+     ricavi: 1tr=99.5
+  dep 0001564590-19-015366 10-Q a 2019-03-31: ContractWithCustomerLiabilityNoncurrent=0.5; LiabilitiesCurrent=149.2; CashAndCashEquivalentsAtCarryingValue=725.0; ContractWithCustomerLiabilityCurrent=2.6; Liabilities=467.0; Assets=2014.0
+     ricavi: 1tr=33.3
+
+## 19. EXEL EXELIXIS, INC. (cik 939767, sic 8731) bilancio 2017-06-30 G=0.180 | anticipi 284.9 (D) prima 195.5 (D) | attivo 516.5 prima 477.1 (milioni)
+  dep 0000939767-17-000137 10-Q a 2017-06-30: CashAndCashEquivalentsAtCarryingValue=135.2; DeferredRevenueCurrent=31.3; Liabilities=368.0; DeferredRevenueNoncurrent=253.7; Goodwill=63.7; LiabilitiesCurrent=97.7; Assets=516.5
+     ricavi: 2tr=179.9; 1tr=99.0
+  dep 0000939767-16-000225 10-Q a 2016-06-30: Liabilities=663.3; LiabilitiesCurrent=192.8; DeferredRevenueNoncurrent=180.8; Goodwill=63.7; CashAndCashEquivalentsAtCarryingValue=129.8; DeferredRevenueCurrent=14.6; Assets=477.1
+     ricavi: 1tr=36.3; 2tr=51.7
+
+## 20. ARRY ARRAY BIOPHARMA INC (cik 1100412, sic 2834) bilancio 2016-09-30 G=0.178 | anticipi 44.1 (D) prima 12.7 (D) | attivo 166.9 prima 186.8 (milioni)
+  dep 0001100412-16-000054 10-Q a 2016-09-30: DeferredRevenueCurrent=9.8; DeferredRevenueNoncurrent=34.3; CashAndCashEquivalentsAtCarryingValue=65.8; LiabilitiesCurrent=64.2; Liabilities=219.0; Assets=166.9
+     ricavi: 1tr=39.3
+  dep 0001100412-15-000040 10-Q a 2015-09-30: DeferredRevenueNoncurrent=0.9; CashAndCashEquivalentsAtCarryingValue=56.4; LiabilitiesCurrent=49.3; Liabilities=162.7; DeferredRevenueCurrent=11.8; Assets=186.8
+     ricavi: 1tr=16.2

@@ -1,0 +1,520 @@
+{
+ "V1": {
+  "totale": 4.149651491710149,
+  "annuo": 0.20837989276940783,
+  "discesa": -0.4252983140947454,
+  "sharpe": 0.8513720448372042,
+  "sharpe_oltre": 0.7743526361473142,
+  "sharpe_spy_oltre": 0.7448476058641496,
+  "finale": 51496.5149171014,
+  "crit1": false,
+  "prob_sharpe": 0.5363154805417528,
+  "prob_diff": 0.9189557651486279,
+  "sharpe_diff": 0.4782679287355166,
+  "t_diff": 1.5106144183920562,
+  "nd": 2182,
+  "t_diff_tagliato": 1.40733783051137,
+  "t": 2.425284794786836,
+  "prob": 0.9871759734114852,
+  "prob_senza": 0.9916296713694691,
+  "n_eff": 2472,
+  "n_veri": 2182,
+  "rapporto": 1.132753398743757,
+  "n_tagliato": 2182,
+  "t_tagliato": 2.2785884094038225,
+  "prob_tagliata_senza_sconto": 0.9876988156460216,
+  "prob_sharpe_tagliata": 0.534123515629999,
+  "t65": 2.7124282155630826,
+  "p65": 0.9962714190374095,
+  "giudizio": "esame intero: no (t robusto 2.43 sotto 3)",
+  "anni_somma": {
+   "2016": 0.1872,
+   "2017": 0.3405,
+   "2018": 0.0848,
+   "2019": 0.3381,
+   "2020": 0.4055,
+   "2021": 0.2234,
+   "2022": -0.2784,
+   "2023": 0.3662,
+   "2024": 0.1611
+  },
+  "anni_composto_oltre": {
+   "2016": 0.12428230931469408,
+   "2017": 0.39443243852319054,
+   "2018": 0.06232646953778831,
+   "2019": 0.38779239758488515,
+   "2020": 0.38758537180209895,
+   "2021": 0.22483924703316482,
+   "2022": -0.30999284741283417,
+   "2023": 0.41237295106996075,
+   "2024": 0.15458764669824543
+  },
+  "anni_contro_spy": {
+   "2016": 0.02874543298007337,
+   "2017": 0.1866954964625569,
+   "2018": 0.1274722871383096,
+   "2019": 0.09638893227242118,
+   "2020": 0.20787359998402044,
+   "2021": -0.061995522195130714,
+   "2022": -0.1079042545611758,
+   "2023": 0.2021897880492869,
+   "2024": -0.04332644756404136
+  },
+  "anni_persi_composto": [
+   2022
+  ],
+  "spese_annue": 0.0008135290983293703,
+  "scambiato_annuo": 4.0004204178270735
+ },
+ "V2": {
+  "totale": 3.1805347063123284,
+  "annuo": 0.17963132825769934,
+  "discesa": -0.36220961552115394,
+  "sharpe": 0.884944411262035,
+  "sharpe_oltre": 0.7894358755254474,
+  "sharpe_spy_oltre": 0.7448476058641496,
+  "finale": 41805.34706312327,
+  "crit1": false,
+  "prob_sharpe": 0.5555944174590826,
+  "prob_diff": 0.9143012750987425,
+  "sharpe_diff": 0.46825505224048286,
+  "t_diff": 1.4710251372989909,
+  "nd": 2182,
+  "t_diff_tagliato": 1.3778742201853436,
+  "t": 2.5210598158993003,
+  "prob": 0.9882352617962905,
+  "prob_senza": 0.9933440499339374,
+  "n_eff": 2570,
+  "n_veri": 2182,
+  "rapporto": 1.177715535463544,
+  "n_tagliato": 2182,
+  "t_tagliato": 2.3229719277376315,
+  "prob_tagliata_senza_sconto": 0.9887181340232442,
+  "prob_sharpe_tagliata": 0.551249558992008,
+  "t65": 2.8997198861204616,
+  "p65": 0.9977949853694762,
+  "giudizio": "esame intero: no (t robusto 2.52 sotto 3)",
+  "anni_somma": {
+   "2016": 0.1644,
+   "2017": 0.2651,
+   "2018": 0.0159,
+   "2019": 0.2979,
+   "2020": 0.3114,
+   "2021": 0.2407,
+   "2022": -0.2403,
+   "2023": 0.2797,
+   "2024": 0.1715
+  },
+  "anni_composto_oltre": {
+   "2016": 0.11085155231764388,
+   "2017": 0.2988753316110604,
+   "2018": -0.0022812103336933287,
+   "2019": 0.3392664153820584,
+   "2020": 0.2824609433961549,
+   "2021": 0.256436689397864,
+   "2022": -0.2560495614826883,
+   "2023": 0.31305077890427047,
+   "2024": 0.1799439829243783
+  },
+  "anni_contro_spy": {
+   "2016": 0.015314675983023163,
+   "2017": 0.09113838955042675,
+   "2018": 0.06286460726682797,
+   "2019": 0.0478629500695944,
+   "2020": 0.10274917157807639,
+   "2021": -0.030398079830431524,
+   "2022": -0.05396096863102995,
+   "2023": 0.10286761588359661,
+   "2024": -0.01797011133790849
+  },
+  "anni_persi_composto": [
+   2018,
+   2022
+  ],
+  "spese_annue": 0.0006093763594256534,
+  "scambiato_annuo": 2.15087164137875
+ },
+ "SPY": {
+  "totale": 2.286175232753342,
+  "annuo": 0.14728893539158827,
+  "discesa": -0.3371725559557691,
+  "sharpe": 0.8582405005611752,
+  "sharpe_oltre": 0.7448476058641496
+ },
+ "RSP": {
+  "totale": 1.5572415865384772,
+  "annuo": 0.114535006011113,
+  "discesa": -0.3904608687423109,
+  "sharpe": 0.6775970964524654,
+  "mancanti": 0
+ },
+ "rimescolato": {
+  "passa": 0,
+  "annuo_mediano": 0.15352453291373347,
+  "annuo_min": 0.11319612378558852,
+  "annuo_max": 0.19275582072230613,
+  "battono_V1": 0,
+  "rende_sopra_spy": 61,
+  "discesa_non_peggiore": 0
+ },
+ "conti": {
+  "2016": {
+   "mesi": 9,
+   "ammesse_media": 174.2,
+   "ammesse_min": 155,
+   "positive_media": 129.7,
+   "societa": 246,
+   "uscite_poi": 94,
+   "scelte_societa": 92,
+   "scelte_uscite_poi": 41,
+   "voci_diverse_ammesse": 0.0,
+   "voci_diverse_scelte": 0.0,
+   "regola_cambiata_ammesse": 0.0,
+   "regola_cambiata_scelte": 0.0
+  },
+  "2017": {
+   "mesi": 12,
+   "ammesse_media": 167.4,
+   "ammesse_min": 148,
+   "positive_media": 125.2,
+   "societa": 263,
+   "uscite_poi": 95,
+   "scelte_societa": 112,
+   "scelte_uscite_poi": 46,
+   "voci_diverse_ammesse": 0.0,
+   "voci_diverse_scelte": 0.0,
+   "regola_cambiata_ammesse": 0.0,
+   "regola_cambiata_scelte": 0.0
+  },
+  "2018": {
+   "mesi": 12,
+   "ammesse_media": 156.0,
+   "ammesse_min": 150,
+   "positive_media": 111.2,
+   "societa": 264,
+   "uscite_poi": 78,
+   "scelte_societa": 113,
+   "scelte_uscite_poi": 38,
+   "voci_diverse_ammesse": 0.229,
+   "voci_diverse_scelte": 0.233,
+   "regola_cambiata_ammesse": 0.221,
+   "regola_cambiata_scelte": 0.217
+  },
+  "2019": {
+   "mesi": 12,
+   "ammesse_media": 173.9,
+   "ammesse_min": 155,
+   "positive_media": 113.5,
+   "societa": 295,
+   "uscite_poi": 81,
+   "scelte_societa": 125,
+   "scelte_uscite_poi": 31,
+   "voci_diverse_ammesse": 0.433,
+   "voci_diverse_scelte": 0.44,
+   "regola_cambiata_ammesse": 0.418,
+   "regola_cambiata_scelte": 0.427
+  },
+  "2020": {
+   "mesi": 12,
+   "ammesse_media": 194.9,
+   "ammesse_min": 181,
+   "positive_media": 137.5,
+   "societa": 330,
+   "uscite_poi": 71,
+   "scelte_societa": 118,
+   "scelte_uscite_poi": 28,
+   "voci_diverse_ammesse": 0.058,
+   "voci_diverse_scelte": 0.037,
+   "regola_cambiata_ammesse": 0.052,
+   "regola_cambiata_scelte": 0.033
+  },
+  "2021": {
+   "mesi": 12,
+   "ammesse_media": 213.9,
+   "ammesse_min": 201,
+   "positive_media": 160.5,
+   "societa": 352,
+   "uscite_poi": 63,
+   "scelte_societa": 118,
+   "scelte_uscite_poi": 23,
+   "voci_diverse_ammesse": 0.022,
+   "voci_diverse_scelte": 0.027,
+   "regola_cambiata_ammesse": 0.018,
+   "regola_cambiata_scelte": 0.023
+  },
+  "2022": {
+   "mesi": 12,
+   "ammesse_media": 235.5,
+   "ammesse_min": 221,
+   "positive_media": 173.5,
+   "societa": 371,
+   "uscite_poi": 51,
+   "scelte_societa": 108,
+   "scelte_uscite_poi": 17,
+   "voci_diverse_ammesse": 0.01,
+   "voci_diverse_scelte": 0.002,
+   "regola_cambiata_ammesse": 0.008,
+   "regola_cambiata_scelte": 0.0
+  },
+  "2023": {
+   "mesi": 12,
+   "ammesse_media": 278.3,
+   "ammesse_min": 265,
+   "positive_media": 208.8,
+   "societa": 386,
+   "uscite_poi": 38,
+   "scelte_societa": 93,
+   "scelte_uscite_poi": 10,
+   "voci_diverse_ammesse": 0.012,
+   "voci_diverse_scelte": 0.015,
+   "regola_cambiata_ammesse": 0.007,
+   "regola_cambiata_scelte": 0.015
+  },
+  "2024": {
+   "mesi": 11,
+   "ammesse_media": 272.4,
+   "ammesse_min": 265,
+   "positive_media": 191.7,
+   "societa": 376,
+   "uscite_poi": 14,
+   "scelte_societa": 102,
+   "scelte_uscite_poi": 2,
+   "voci_diverse_ammesse": 0.012,
+   "voci_diverse_scelte": 0.004,
+   "regola_cambiata_ammesse": 0.01,
+   "regola_cambiata_scelte": 0.004
+  }
+ },
+ "esecuzione": {
+  "asta": 22633,
+  "barra": 37535,
+  "asta_scartata": 47,
+  "serie_corrette": 7,
+  "uscite_in_mano": [
+   [
+    "TXTR~6313",
+    "2016-06-10"
+   ],
+   [
+    "DWRE~1808",
+    "2016-07-08"
+   ],
+   [
+    "QLIK~6300",
+    "2016-08-19"
+   ],
+   [
+    "FEIC~2152",
+    "2016-09-19"
+   ],
+   [
+    "N~6288",
+    "2016-11-04"
+   ],
+   [
+    "LNKD~6282",
+    "2016-12-07"
+   ],
+   [
+    "LOCK~6283",
+    "2017-02-08"
+   ],
+   [
+    "ARIA~442",
+    "2017-02-15"
+   ],
+   [
+    "NMBL~3930",
+    "2017-04-13"
+   ],
+   [
+    "XXIA~6319",
+    "2017-04-18"
+   ],
+   [
+    "GIMO~2439",
+    "2017-12-26"
+   ],
+   [
+    "CUDA~1532",
+    "2018-02-09"
+   ],
+   [
+    "CALD~1020",
+    "2018-04-04"
+   ],
+   [
+    "IMPV~2914",
+    "2019-01-09"
+   ],
+   [
+    "RHT~4713",
+    "2019-07-08"
+   ],
+   [
+    "CBLK~1068",
+    "2019-10-07"
+   ],
+   [
+    "ONCE~4150",
+    "2019-12-16"
+   ],
+   [
+    "PVTL~4550",
+    "2019-12-27"
+   ],
+   [
+    "ZAYO~6180",
+    "2020-03-06"
+   ],
+   [
+    "RST~4801",
+    "2020-10-14"
+   ],
+   [
+    "MOBL~3692",
+    "2020-11-30"
+   ],
+   [
+    "PS~4509",
+    "2021-04-05"
+   ],
+   [
+    "CLGX~1267",
+    "2021-06-03"
+   ],
+   [
+    "PRAH~4452",
+    "2021-06-30"
+   ],
+   [
+    "WORK~6039",
+    "2021-07-20"
+   ],
+   [
+    "PFPT~4327",
+    "2021-08-30"
+   ],
+   [
+    "PPD~4429",
+    "2021-12-07"
+   ],
+   [
+    "MIME~3628",
+    "2022-05-18"
+   ],
+   [
+    "PLAN~4375",
+    "2022-06-21"
+   ],
+   [
+    "SAIL~4864",
+    "2022-08-15"
+   ],
+   [
+    "MNDT~3671",
+    "2022-09-09"
+   ],
+   [
+    "PING~4360",
+    "2022-10-17"
+   ],
+   [
+    "CCXI~1131",
+    "2022-10-19"
+   ],
+   [
+    "ZEN~6201",
+    "2022-11-21"
+   ],
+   [
+    "COUP~1398",
+    "2023-02-27"
+   ],
+   [
+    "VVNT~5923",
+    "2023-03-09"
+   ],
+   [
+    "ATVI~541",
+    "2023-10-12"
+   ],
+   [
+    "SPLK~5194",
+    "2024-03-15"
+   ]
+  ],
+  "continuate": [],
+  "non_comprabili": 2,
+  "mesi_con_spy": 0,
+  "primo": "2016-05-02",
+  "ultimo": "2024-12-31"
+ },
+ "mosse_oltre_40": [
+  [
+   "DWRE~1808",
+   "2016-06-01",
+   0.559
+  ],
+  [
+   "ARIA~442",
+   "2017-01-09",
+   0.729
+  ],
+  [
+   "RHT~4713",
+   "2018-10-29",
+   0.454
+  ],
+  [
+   "PVTL~4550",
+   "2019-08-15",
+   0.687
+  ],
+  [
+   "FLR~2208",
+   "2020-03-19",
+   0.762
+  ],
+  [
+   "NCLH~3850",
+   "2020-03-24",
+   0.422
+  ],
+  [
+   "UPWK~5742",
+   "2020-11-05",
+   0.436
+  ],
+  [
+   "DOCU~1735",
+   "2021-12-03",
+   -0.422
+  ],
+  [
+   "CCXI~1131",
+   "2022-08-04",
+   1.092
+  ],
+  [
+   "APRN~405",
+   "2022-10-03",
+   -0.453
+  ],
+  [
+   "ACMR~75",
+   "2024-02-28",
+   0.408
+  ],
+  [
+   "MGNX~3613",
+   "2024-05-10",
+   -0.774
+  ],
+  [
+   "ASAN~470",
+   "2024-12-06",
+   0.435
+  ]
+ ]
+}
