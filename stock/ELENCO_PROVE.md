@@ -335,6 +335,9 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 315 | Comprare le società che assumono più specialisti stranieri | in corso | in calcolo | non aperto |
 | 316 | Comprare le società che finanziano più candidati alle elezioni | no | B, E (−5,75% contro 14,6% l'anno: salgono meno della borsa) | non aperto |
 | 317 | Vendere la borsa nei giorni in cui lo Stato incassa molti soldi dal mercato | no | B, E (0,4% contro 14,6% l'anno: in quei giorni la borsa va come negli altri) | non aperto |
+| 318 | Vendere le società che annunciano di cercare un compratore | in corso | in calcolo | non aperto |
+| 319 | Vendere le società che scrivono di essere sotto indagine della SEC | in corso | in coda | non aperto |
+| 320 | Vendere le azioni delle società appena entrate in fallimento | in corso | in coda | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
