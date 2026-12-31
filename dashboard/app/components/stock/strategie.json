@@ -14438,9 +14438,14 @@
   {
    "numero": 295,
    "nome": "Vendere le società quando il revisore dubita per la prima volta che possano andare avanti",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "F (solo 50 casi in nove anni, ne servivano 150: non si può misurare)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
