@@ -98,6 +98,10 @@ def controlla(adesso: float | None = None) -> tuple[list, list]:
     riga("Regola di pietra e periodo chiuso scritti", {a: ((x := "OGNI STRATEGIA È INDIPENDENTE" in (RADICE / AREE[a]["vault"]).read_text(encoding="utf-8")), "sì" if x else "no") for a in AREE})
     riga("Il codice ferma il paper prima del periodo chiuso", {a: ((x := (RADICE / AREE[a]["blocco_paper"]).exists()), "sì" if x else "no") for a in AREE})
 
+    esame = (RADICE / "research/programma6/asticella.py").read_text(encoding="utf-8"), (RADICE / "stock/ricerca/giudizio.py").read_text(encoding="utf-8")
+    ammessi = {"crypto": 0 if "ogni_anno_positivo" in esame[0] else None, "azioni": int(m[1]) if (m := re.search(r"^ANNI_AMMESSI = (\d+)", esame[1], re.M)) else None}
+    riga("Anni in perdita ammessi nell'esame (il proprietario, 31 dicembre 2026: nessuno)", {a: (ammessi[a] == 0, "nessuno" if ammessi[a] == 0 else f"{ammessi[a]}") for a in AREE})
+
     def domande(a: str) -> tuple:
         d = json.loads((RADICE / AREE[a]["domande"]).read_text(encoding="utf-8"))
         return (len(d["domande"]) <= 8, f"{len(d['domande'])} aperte, aggiornate il {d['aggiornato'][:10]}")

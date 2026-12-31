@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2026-12-31T07:40:00Z",
+ "aggiornato": "2026-12-31T07:55:00Z",
  "domande": [
   {
    "id": "ramo-dashboard",
@@ -62,19 +62,6 @@
     "Sì, usa le vecchie entrate con le regole nuove scritte prima",
     "No, aspetta i casi nuovi"
    ]
-  },
-  {
-   "id": "esame-uguale",
-   "titolo": "Un anno in perdita si accetta anche per le crypto?",
-   "del": "2026-12-31",
-   "testo": "È l'unica differenza vera rimasta nell'esame. Per le azioni hai accettato un anno in perdita su nove. Per le crypto oggi ogni anno deve essere in guadagno, ma gli anni di prova sono solo quattro.",
-   "consiglio": "No, lasciamola diversa: uno su quattro è molto più di uno su nove. Chi perde in un anno può comunque servire accanto a F5, come hai già deciso.",
-   "seNo": "Resta com'è: zero anni in perdita per le crypto, al massimo uno per le azioni.",
-   "opzioni": [
-    "Lasciamo l'esame com'è nelle due aree",
-    "Accetta un anno in perdita anche per le crypto",
-    "Nessun anno in perdita per tutte e due"
-   ]
   }
  ],
  "daFare": [
@@ -117,6 +104,12 @@
  ],
  "daFareTitolo": "Prima di accendere il conto vero, quando lo decidi tu",
  "risposte": [
+  {
+   "titolo": "Un anno in perdita si accetta anche per le crypto?",
+   "risposta": "Per quanto riguarda gli anni metti per ora nessuno in perdita.",
+   "del": "2026-12-31",
+   "fatto": "Nessun anno in perdita per le crypto e per le azioni, dalle prove nuove. Le strategie già nel paper restano accese."
+  },
   {
    "titolo": "Che cosa facciamo con i due conti demo?",
    "risposta": "Tieni i demo solo come prova degli ordini, fuori dalla classifica.",

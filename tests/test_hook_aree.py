@@ -165,3 +165,68 @@ def test_si_scartano_le_modifiche_locali_di_unaltra_area(x, bloccato):
     """Richiesta del proprietario del 13 dicembre 2026: `git restore` senza sorgente riporta un file di un'altra area alla versione
     salvata (scarta solo le modifiche locali, nessun contenuto nuovo); con una sorgente scelta resta bloccato."""
     assert bool(_m("Bash", x, "stock")) is bloccato, x
+
+
+# --- la lettura dei comandi riscritta il 31 dicembre 2026 (il proprietario: «Sì correggi»): meno falsi allarmi, nessun permesso in più ----------------
+
+@pytest.mark.parametrize("x", [
+    'python3 -c "ln = 3; ln or x; rm = 1"',                                                   # la parola «or» di un programma (prova 257)
+    "python3 -c 'a = [1]; cp = a or b; cp = a'",
+    "sed -i 's/r = C.pct_change()/r = C.pct_change(fill_method=None)/; s/a > b/c/' stock/ricerca/prova_268/scarica.py",   # il segno «=» (prova 268)
+    "cd stock/ricerca/prova_268 && sed -i 's/a/b/' scarica.py && mkdir -p dati && echo x > nota.md",
+    "cd /home/user/agentic_trading_system/stock/ricerca/prova_268; cat > scarica.py <<'EOF'\nrm research/x\nEOF",
+    'F=stock/ricerca/prova_257/legami.py; sed -i "s/a/b/" $F; echo x >> "$F"',
+    "P='stock/STATO.md stock/REGISTRO.md'; git add $P && git commit -q -m \"rm bot/x > research/y; mv a b\" -- $P",
+    "for f in stock/a.md stock/b.md; do touch $f; done",
+    "for n in 257 268; do mkdir -p stock/ricerca/prova_$n/risultati; done",
+    'echo x > "stock/ricerca/prova_257/nota con spazi.md"',
+    "D=$(mktemp -d) && mkdir -p $D/x && cp stock/README.md $D/x/",
+    "S=/tmp/claude-0/x/scratchpad; mkdir -p $S && python3 a.py > $S/log.txt 2>&1",
+    "cd /tmp && mkdir prova && echo x > prova/a.txt",
+    "[[ 3 > 2 ]] && echo si; echo $((5 > 4)); python3 a.py 2>/dev/null | tee stock/x.log > /dev/null",
+    "touch stock/a.md  # non tocca research/b.md, e' solo un commento",
+    "(cd /tmp && touch x) && touch stock/y",
+    "mkdir -p stock/ricerca/prova_$(date +%s)",
+])
+def test_le_azioni_non_sono_piu_fermate_per_errore(x):
+    assert _m("Bash", x, "stock") == "", x
+
+
+@pytest.mark.parametrize("x", [
+    "cd research/programma7 && touch x.md",
+    "cd stock && touch ../bot/x.py",
+    "F=bot/main.py; sed -i 's/a/b/' $F",
+    "for f in stock/a.md research/b.md; do touch $f; done",
+    'echo x > "research/nota.md"',
+    'bash -c "cd /tmp; touch /home/user/agentic_trading_system/bot/x.py"',
+    'eval "rm research/x"',
+    "if true; then rm research/x; fi",
+    "echo $(rm research/x)",
+    "true && (cd bot && rm main.py)",
+    "sed -i -e 's/a/b/' -e 's/c/d/' bot/main.py",
+    "timeout 60 cp /tmp/a bot/a",
+    "D=$(ls); touch research/$D",
+    "sed -i 's/a/b/' CLAUDE.md",
+    "git -C /home/user/agentic_trading_system add research/x.md",
+])
+def test_le_azioni_restano_fuori_dalle_cartelle_delle_crypto(x):
+    assert _m("Bash", x, "stock") and "si conosce solo" not in _m("Bash", x, "stock"), x
+
+
+@pytest.mark.parametrize("x", ["touch $FILE", 'rm -rf "$X/risultati"', "cp a.py $(cat dove.txt)", "cd $DOVE && touch a.md"])
+def test_un_percorso_che_non_si_vede_si_puo_riscrivere(x):
+    """Non è il file di un altro: il messaggio dice di rifare il comando con il percorso per esteso, così un agente non resta fermo."""
+    m = _m("Bash", x, "stock")
+    assert "si conosce solo" in m and "Non e' un divieto" in m
+    assert _m("Bash", x, "crypto") == ""
+
+
+def test_anche_le_crypto_restano_fuori_dalle_azioni_con_variabili_e_cartelle():
+    for x in ("cd stock && touch a.md", "P='docs/a.md stock/b.md'; git add $P", "D=dashboard/app/components/stock; rm $D/a.tsx", "touch stock/$X", 'echo x > "stock/a.md"'):
+        assert "area «stock»" in _m("Bash", x, "crypto"), x
+
+
+def test_la_storia_chiusa_si_legge_anche_dentro_i_comandi_composti():
+    for x in ("if git log -3; then echo x; fi", 'bash -c "git show HEAD~1"', "echo $(git log -1)", "cd stock && git log ."):
+        assert "ripartita da zero" in _m("Bash", x, "stock"), x
+    assert _m("Bash", "git commit -q -m 'a; git log b && git show c' -- stock/a.md", "stock") == ""

@@ -156,6 +156,7 @@ programmi 5, 6 e 7 con il registro unico `research/REGISTRO.md`; da dove cominci
 
 * **31 dicembre**: «le due sessioni crypto e stock devono seguire stessi processi, protocollo, agenti e modi di lavorare, quello che cambia possono essere solo gli agenti scout e ricercatore [...] per essere specifici del settore»: sei agenti uguali per tutti, due per settore (`strategy-scout`, `strategy-researcher` per le crypto; `-azioni` per le azioni),
   la scheda di ogni area in `REGOLE_COMUNI.md` sezione 5b, incarichi fissi in `research/INCARICHI.md`, il controllo ogni lunedì con `python3 -m scripts.parita_aree`. Le decisioni sulle azioni dal 15 al 30 dicembre sono in `docs/decisioni_del_proprietario.md`.
+  Poi: «per quanto riguarda gli anni metti per ora **nessuno in perdita**»: nell'esame delle prove nuove ogni anno in guadagno, per le crypto e per le azioni.
 
 Il documento da leggere per primo e' **`docs/state.md`**: e' lo stato aggiornato, con
 cosa e' fatto e cosa e' aperto. Poi `docs/architecture.md` per la mappa, e
