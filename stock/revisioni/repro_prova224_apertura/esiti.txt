@@ -1,0 +1,19 @@
+Esiti dei programmi di questa cartella, 31 dicembre 2026 (in breve; ogni programma ristampa tutto). Lancio: PYTHONDONTWRITEBYTECODE=1 python3 -W ignore <programma>
+Parita' della prova: python3 -m stock.insieme.apertura_224 parita uguali   -> A, U, migliore, SPY: 2182 giorni, scarto massimo 9.97e-17
+                     python3 -m stock.insieme.apertura_224 parita prolungate -> A e U diverse in 10 giorni (17-31/12/2024), massimo 9.52e-03 (A) e 3.85e-03 (U) il 18/12/2024; posizioni diverse solo della 20, 9 giorni
+
+conto_mio.py            A 17.54% -15.43% 0.833 | U 16.46% -16.12% 0.791 | SPY 13.64% -18.76% 0.590 | VIX sola 12.66% -17.24% 0.571; contro la serie salvata 2.1e-08, 1.4e-08, 3.2e-16, 5.2e-16
+posizioni_singole.py    11 strategie: 0 giorni diversi (60 e 61 entro 3e-6 nelle quote); funzioni di segnale del paper: 0 giorni diversi
+venti_e_ottantotto.py   20 con il guadagno sul prezzo d'entrata: correlazione 0.9999944 (resta 4.2e-04: vendita e acquisto lo stesso giorno, 26/6/2025, che la prova compensa); 88 oltre i contanti: 9.5e-17
+dati_controlli.py       0 vuoti, 0 doppi; giunture entro 2e-6; giorni di borsa senza riga del DIX: nessuno
+yahoo_oggi.py           dividendi dichiarati = stacchi nei file per tutti e sette i fondi; frazionamenti nessuno; Alpaca contro Yahoo (SPY, QQQ, GLD) 0 giorni oltre 0,05%
+indice_di_allora.py     102 decisioni, 2 diverse (13/11/2026: 1.44 -> 0.32; 20/11/2026: 1.17 -> 0.09); A 17.26% -15.43% 0.810; U 16.18%; 56 sola 16.37% -> 14.17%; dato del giorno prima gia' uscito in 96 su 102
+varie.py                indice della sera prima: 7 decisioni diverse, A 17.19% -15.31% 0.807, U 16.10%; demo VIX 0 giorni diversi; acquisti prima delle vendite oltre 2 volte: 8 momenti su 958 (max 2.46); cambi di verso 16;
+                        righe singole sommate per quota 19.21% -15.11%; Sortino 1.23; giorni in guadagno 54.1%; giorno peggiore -4.95% (4/4/2025)
+dix_oggi.py             3933 righe comuni, 0 diverse; riga di un giorno prima A 17.48%; errori a caso 17.46%; 116 ferma al 100% 16.81%
+esecuzione.py           spese x2 16.27% / 15.61%; x3 15.01% / 14.77%; debito 8,25% 17.20%; azioni intere 16.70% / 16.17%; 30.000 $ 17.28%; sotto 100 $ saltati 17.56%; 5019 ordini, mediana 2.64 $; margine 0 violazioni al 25% e al 30%
+orari_veri.py           9:35 e 15:50 su SPY e QQQ: A 18.37% -15.28%, U 16.85% -16.07%
+prudente.py             tutte le scelte prudenti insieme: A 15.04% -14.86% 0.72, U 14.56% -15.51%, SPY 13.64% -18.76%: condizioni vere
+robustezza.py           2016-2024 con Natale 2024: A 20.70% -18.19% 1.094, U 18.17%; senza quella finestra uguale alla salvata (1.1e-06); 40 tagli dei dati: nessuna posizione cambia;
+                        terne: A 73.9 percentile (Sharpe), 86.7 (annuo), mediana 16.39% -16.07% 0.791, 78 su 165 passano; A-SPY 3.16 t 0.81; A-U 0.99 t 0.55; rimescolate 82% / 77% / 45%; senza la 20 A 15.17%, U 15.42%
+verso_il_paper.py       IEF al 95% 17.54%; Cboe invece di Yahoo 0 giorni diversi; 60 e 61 ripartite da zero in 12 date del 2024: A fra 17.44% e 17.59%
