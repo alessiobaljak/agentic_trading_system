@@ -14988,9 +14988,18 @@
   {
    "numero": 307,
    "nome": "Comprare le società dove il dirigente che vende ogni anno stavolta non ha venduto",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (−2,3% contro 14,8% l'anno: chi tace rende meno di chi vende)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
@@ -15028,7 +15037,7 @@
    "numero": 308,
    "nome": "Vendere le società che hanno dato azioni nuove in privato a pochi compratori",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,

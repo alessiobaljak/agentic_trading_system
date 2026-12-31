@@ -1,0 +1,13 @@
+ora_utc,versione,stato,dettagli
+2026-12-31 18:35:30,1,avviata,"{}"
+2026-12-31 18:35:30,2,avviata,"{}"
+2026-12-31 18:35:30,3,avviata,"{}"
+2026-12-31 18:35:50,1,finita,"{'annuo': -0.02314, 'discesa': -0.3231, 'sharpe': -0.094, 'annuo_spy': 0.14804, 'discesa_spy': -0.33717, 'p_sharpe': 0.001, 'p_diff': 0.0, 't': -0.74, 'giudizio': 'esame intero: no (netto non positivo; t robusto -0.74 sotto 3; probabilita' con lo sconto per 3 versioni 0.01 sotto 0,80; 4 anni in perdita (2017, 2018, 2022, 2024), al massimo 0)'}"
+2026-12-31 18:35:50,2,finita,"{'annuo': -0.0596, 'discesa': -0.4489, 'sharpe': -0.598, 'annuo_spy': 0.14804, 'discesa_spy': -0.33717, 'p_sharpe': 0.0, 'p_diff': 0.0, 't': -2.66, 'giudizio': 'esame intero: no (netto non positivo; t robusto -2.66 sotto 3; probabilita' con lo sconto per 3 versioni 0.00 sotto 0,80; 9 anni in perdita (2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024), al massimo 0)'}"
+2026-12-31 18:35:50,3,finita,"{'annuo': 0.10534, 'discesa': -0.47854, 'sharpe': 0.524, 'annuo_spy': 0.14804, 'discesa_spy': -0.33717, 'p_sharpe': 0.156, 'p_diff': 0.008, 't': 1.48, 'giudizio': 'esame intero: no (t robusto 1.48 sotto 3; probabilita' con lo sconto per 3 versioni 0.39 sotto 0,80; 2 anni in perdita (2018, 2022), al massimo 0)'}"
+2026-12-31 18:35:50,1 info prestito zero,finita (solo informazione),"{'annuo': -0.01008, 'discesa': -0.29015}"
+2026-12-31 18:35:50,1 info debito compensato,finita (solo informazione),"{'annuo': -0.02295, 'discesa': -0.32282}"
+2026-12-31 18:35:51,3 info debito compensato,finita (solo informazione),"{'annuo': 0.12141, 'discesa': -0.47427}"
+2026-12-31 18:35:51,3 info prestito zero,finita (solo informazione),"{'annuo': 0.11278, 'discesa': -0.47623}"
+2026-12-31 18:35:51,1 rimescolata,avviata,"{'giri': 1000, 'seme': 307}"
+2026-12-31 18:36:20,1 rimescolata,finita,"{'giri': 1000, 'passa_criterio': 0, 'rende_quanto_vera': 906, 'annuo_mediano': 0.00151, 'annuo_q05': -0.03067, 'annuo_q95': 0.02998, 'discesa_mediana': -0.29498}"

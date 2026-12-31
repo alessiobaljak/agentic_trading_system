@@ -69,6 +69,8 @@ prove (`REGOLE_COMUNI.md`, sezione 4).
 ## La base di partenza (il proprietario, 30 dicembre 2026)
 **Ogni strategia, di oggi e di domani, parte da 10.000 $**: prova, paper, demo e dashboard (`stock/test_base_10mila.py`). La percentuale non cambia con la base; cambiano le quote intere: allo scoperto Alpaca
 non ammette frazioni, quindi una prova con tante posizioni corte dice quante non si potrebbero aprire con 10.000 $.
+**Quanti corti ci stanno (31 dicembre 2026, contato sugli ordini, senza guardare guadagni)**: allo scoperto solo quote intere, quindi con circa 50 titoli per gamba (200 $ l'uno) il 40% delle posizioni non si apre e l'arrotondamento lascia la gamba venduta a metà di quella scritta. Le
+regole nuove con una gamba venduta usano al massimo 20-25 titoli, o un fondo come copertura, oppure dicono come si riempie la gamba (per esempio saltando i titoli che costano più della quota); il ricercatore riporta sempre quanto è venduta davvero la gamba.
 
 ## I dati
 * **Alpaca, piano gratuito**: barre storiche delle azioni americane dal 2016 (tutte le borse, escluso l'ultimo quarto d'ora) e in tempo
