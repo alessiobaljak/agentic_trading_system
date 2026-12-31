@@ -14901,9 +14901,18 @@
   {
    "numero": 305,
    "nome": "Comprare un'azione che la borsa ha fermato perché crollava, appena riparte (elenco ufficiale delle pause)",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (−7,6% contro 15,7% l'anno dal 2019: dopo la pausa spesso scende ancora)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

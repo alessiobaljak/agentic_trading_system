@@ -153,15 +153,15 @@ def scegli():
     E = pd.DataFrame(E, columns="g sym col t_ultima caduta ripresa t_entrata p_entrata dollari_barra t_v2 p_v2 p_ultimo".split())
     E = E.astype({k: "datetime64[ns]" for k in ("g", "t_ultima", "ripresa", "t_entrata", "t_v2")})
     salva(E, K.C / "eventi.parquet")
-    anni = {a: int((E.g.dt.year == a).sum()) for a in range(2016, 2025)}
-    out = {"eventi": len(E), "per_anno": anni, "salti": S, "misurabile": bool(len(E) >= 300 and min(anni.values()) >= 15)}
+    anni = {a: int((E.g.dt.year == a).sum()) for a in range(2019, 2025)}
+    out = {"eventi": len(E), "per_anno": anni, "salti": S, "misurabile": bool(len(E) >= 300 and min(anni[a] for a in range(2020, 2025)) >= 15)}
     (K.QUI / "conta_eventi.json").write_text(json.dumps(out, indent=1)); print(out)
 
 
 def misurabile():
-    """Per scaricare il resto: nessun anno del 2019-2024 sotto i 15 eventi. Il criterio intero (300 in tutto, 15 ogni anno) lo chiede il motore."""
+    """Per scaricare il resto: nessun anno del 2020-2024 sotto i 15 eventi. Il criterio intero (300 in tutto, 15 ogni anno) lo chiede il motore."""
     anni = json.loads((K.QUI / "conta_eventi.json").read_text())["per_anno"]
-    if min(anni[str(a)] for a in range(2019, 2025)) < 15:
+    if min(anni[str(a)] for a in range(2020, 2025)) < 15:
         raise SystemExit("un anno del 2019-2024 ha meno di 15 eventi: la prova è non misurabile, ci si ferma")
 
 

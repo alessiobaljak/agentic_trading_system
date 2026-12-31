@@ -10,6 +10,8 @@ QUI = Path("/home/user/agentic_trading_system/stock/ricerca/prova_305")
 D = Path("/home/user/agentic_trading_system/stock/ricerca/dati")
 C = D / "p305"
 FINE = pd.Timestamp("2024-12-31")
+INIZIO = pd.Timestamp("2019-08-23")                     # primo passo (terza nota)
+SC.BARRE, SC.LEGAME = D / "barre_tutte.parquet", D / "legame_tutte.parquet"
 CORTE = {"2016-11-25", "2017-07-03", "2017-11-24", "2018-07-03", "2018-11-23", "2018-12-24", "2019-07-03", "2019-11-29", "2019-12-24", "2020-11-27", "2020-12-24",
          "2021-11-26", "2022-11-25", "2023-07-03", "2023-11-24", "2024-07-03", "2024-11-29", "2024-12-24"}          # chiusura alle 13:00
 _ultima = [0.0]
@@ -26,7 +28,7 @@ def scelta():
 def spy():
     s = pd.read_csv(D / "SPY.csv", parse_dates=["Date"]).set_index("Date")["Adj Close"]
     s = s[s.index <= FINE]
-    return s.pct_change()[s.index >= "2016-01-01"]
+    return s.pct_change()[s.index >= INIZIO]
 
 
 def sedute():
@@ -74,11 +76,11 @@ def pause_nasdaq():
 
 
 def pause_della_prova():
-    """2016-2018 dall'archivio di Nasdaq, 2019-2024 dall'elenco della borsa di New York (seconda nota della sessione)."""
+    """Primo passo (terza nota): solo dal 23/8/2019. 2016-2018 dall'archivio di Nasdaq, 2019-2024 dall'elenco della borsa di New York (seconda nota della sessione)."""
     if scelta() != "LUDP+M":
         raise SystemExit("la seconda nota chiede LUDP+M")
     n, y = pause_nasdaq(), pause_ny()
-    return pd.concat([n[n.g < "2019-01-01"], y], ignore_index=True)
+    return pd.concat([n[n.g < "2019-01-01"], y], ignore_index=True).query("g >= @INIZIO").reset_index(drop=True)
 
 
 FONDI = re.compile(r"\bETFs?\b|\bETNs?\b|\bFunds?\b|\bFd\b|Exchange[- ]Traded|ProShares|Direxion|iShares|\bSPDR\b|PowerShares|VelocityShares|\biPath\b|MicroSectors|GraniteShares|"
@@ -97,7 +99,7 @@ def ordinaria(simbolo, nome, mercato):
 def serie(giorni, tieni=None):
     """Barre giornaliere complete con correggi() sui titoli dell'elenco, solo le righe dei giorni chiesti. Colonne in più: k (corretto/grezzo) e, della riga prima della stessa serie,
     data_prima, c_r_prima, med_prima (mediana a 20 sedute degli scambi in dollari). Nomi di serie tenuti come categorie: la memoria resta sotto i 4 GB."""
-    p = pd.read_parquet(SC.BARRE, columns=["col", "simbolo", "data", "o_a", "c_a", "c_r", "dollari"], read_dictionary=["col", "simbolo"]).sort_values(["col", "data"], ignore_index=True)
+    p = pd.read_parquet(SC.BARRE, columns=["col", "simbolo", "data", "o_a", "c_a", "c_r", "dollari"], read_dictionary=["col", "simbolo"], filters=[("data", ">=", pd.Timestamp("2018-06-01"))]).sort_values(["col", "data"], ignore_index=True)
     R = pd.read_csv(ELENCO, keep_default_na=False)
     for s in R.simbolo.unique():
         for col in p.col[p.simbolo == s].unique():

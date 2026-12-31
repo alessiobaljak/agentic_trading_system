@@ -195,6 +195,9 @@ def main():
     registra("V1 rimescolata (100 giri)", SCARTO, {}, {}, f"criterio passato {passati} su {GIRI}")
     v1, m = R[f"V1_{SCARTO}"], out["V1"]
     out["lettura"] = {"1_batte_spy": v1["criterio"], "2_probabilita": bool(m["p_batte"] >= 0.8 and m["p_differenza"] >= 0.8), "3_rimescolato": bool(passati <= 5), "4_esame": m["esame"]}
+    persi = [int(a) for a in out["V1"]["anni_in_perdita"] if 2020 <= int(a) <= 2024]
+    out["primo_passo"] = dict(anni_2020_2024_in_perdita_V1=persi, bocciata=bool(persi), oltre_contanti_composto_V1={int(a): v for a, v in out["V1"]["oltre_contanti_per_anno"].items()})
+    print("primo passo", out["primo_passo"])
     out["risultati"] = R
     (K.QUI / "risultati.json").write_text(json.dumps(out, indent=1, default=float))
     print(json.dumps(out["lettura"], ensure_ascii=False), out["rimescolato"]["criterio_passato"])

@@ -56,3 +56,13 @@ Aggiunte alle 17:00 UTC, scrivendo i programmi (ancora nessun rendimento vero ca
 21. **Controllo (b)**: pause distinte (simbolo, giorno, ora), righe ripetute contate una volta; le quote si contano su tutte le pause delle 30 sedute messe insieme, nei due versi. Se anche una sola delle 30 sedute resta senza elenco dopo quattro tentativi, il controllo non è passato e lo decide la sessione. Il programma non calcola le quote prima che lo scarico sia completo.
 22. **Tentativi** «in ore diverse»: la stessa seduta si riprova dopo almeno un'ora.
 23. **Preparazione prima del controllo** (eventi, barre, titoli a caso, aste): chiesta dalla sessione; non calcola rendimenti. Il motore si rifiuta di partire senza controllo passato.
+
+## Letture sulla terza nota (31 dicembre 2026, 18:57 UTC, scritte prima del controllo e di ogni rendimento)
+
+24. **Primo passo**: conto da 10.000 $ che parte il 23/8/2019; sedute, SPY, interessi, eventi e titoli a caso dal 23/8/2019 al 31/12/2024. Anche l'esame e il rimescolato si calcolano su queste sedute. Decidono solo gli anni interi 2020-2024 della V1; il 2019 si riporta.
+25. **Misurabile (primo passo)**: almeno 300 eventi in tutto e almeno 15 in ogni anno intero 2020-2024; il 2019 parziale non conta.
+26. **Controllo**: tutte le sedute dal 23/8/2019 che hanno l'elenco di Nasdaq (righe LUDP e M), pause di tutte le sedute messe insieme, nei due versi al 95%.
+27. **File nuovi**: `barre_tutte.parquet` e `legame_tutte.parquet`, lette dal 1/6/2018 (basta per le 20 sedute prima; serve a stare sotto i 4 GB). Titoli a caso e aste rifatti da capo con i file nuovi.
+28. **TLSA e fattore della notte**: si guarda ogni fattore della V3 lontano da 1 più del 20% sugli eventi, prima del calcolo.
+
+29. **TLSA 30/7/2020** (guardato prima del calcolo): fattore 2,5 = frazionamento vero 2,5 a 1 con giorno di stacco 31/7/2020 (elenco delle operazioni societarie di Alpaca). Non è uno sbaglio: nessuna correzione, nessun effetto. È l'unico fattore lontano da 1 più del 20% fra i 654 eventi.
