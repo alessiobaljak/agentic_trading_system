@@ -13989,9 +13989,14 @@
   {
    "numero": 287,
    "nome": "Vendere le azioni che si fermano nella settimana prima dei conti",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (9,7% contro 14,7% l'anno: le azioni ferme prima dei conti salgono invece di scendere)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

@@ -1,0 +1,6 @@
+NOW~3960 T 2022-01-26 segnale 2022-01-20: eventi passati usati T=['2021-01-27', '2021-04-28', '2021-07-28', '2021-10-27'], ultimo concluso il 2021-10-28 < segnale: True
+   media a mano 0.844805 usata 0.844805 | dev 0.283007 usata 0.283007 | limiti a mano -0.868963 1.206237 usati -0.868963 1.206237 su 1057 eventi (usati 1057), uscita più tarda 2022-01-20
+STMP~5282 T 2018-05-08 segnale 2018-05-02: eventi passati usati T=['2017-02-27', '2017-05-09', '2017-07-28', '2017-11-03'], ultimo concluso il 2017-11-06 < segnale: True
+   media a mano 1.422469 usata 1.422469 | dev 0.799026 usata 0.799026 | limiti a mano -0.866300 1.562776 usati -0.866300 1.562776 su 1421 eventi (usati 1421), uscita più tarda 2018-05-02
+FGEN~2167 T 2018-05-08 segnale 2018-05-02: eventi passati usati T=['2017-05-08', '2017-08-07', '2017-11-07', '2018-02-28'], ultimo concluso il 2018-02-28 < segnale: True
+   media a mano 1.082407 usata 1.082407 | dev 0.533101 usata 0.533101 | limiti a mano -0.866300 1.562776 usati -0.866300 1.562776 su 1421 eventi (usati 1421), uscita più tarda 2018-05-02

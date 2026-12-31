@@ -304,7 +304,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 284 | Vendere le società che pagano in azioni, nei giorni in cui i dipendenti possono venderle | no | B (+143% contro +240% in nove anni: in quei giorni le azioni salgono invece di scendere) | non aperto |
 | 285 | Vendere le società entrate in borsa dalla porta di servizio (fuse con una società veicolo) | no | D (21,5% contro 14,6% l'anno e un solo anno in perdita; discesa peggiore di un soffio e una probabilità a 0,7995 su 0,80; il prestito vero di questi titoli non si conosce) | non aperto |
 | 286 | Comprare le società che non cambiano il testo del bilancio | no | F (stessa idea della 25, già provata: non rifatta) | non aperto |
-| 287 | Vendere le azioni che si fermano nella settimana prima dei conti | in corso | in calcolo | non aperto |
+| 287 | Vendere le azioni che si fermano nella settimana prima dei conti | no | B (9,7% contro 14,7% l'anno: le azioni ferme prima dei conti salgono invece di scendere) | non aperto |
 | 288 | Comprare le società che spendono di più per farsi ascoltare a Washington | in corso | in calcolo | non aperto |
 
 

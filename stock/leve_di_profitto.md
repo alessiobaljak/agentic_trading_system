@@ -655,6 +655,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 285 (vendere le società arrivate in borsa con una società veicolo) **non passa il 2016-2024 per poco**: il revisore conferma i conti ma il guadagno sta quasi tutto dove le azioni erano difficili da prendere in prestito. Numeri in `REGISTRO.md`.
 * 284 (vendere chi paga i dipendenti in azioni, dopo i conti) **non passa il 2016-2024**: in quei giorni quei titoli salgono. Numeri in `REGISTRO.md`.
 * 282 (comprare dopo la pausa di borsa per crollo) **non misurabile** prima del 2020: nessun rendimento calcolato. Motivo in `REGISTRO.md`.
+* 287 (vendere le azioni ferme prima dei conti) **non passa il 2016-2024**: il segnale va al contrario. Numeri in `REGISTRO.md`.
 * **244 (corti su chi consegna il bilancio in ritardo)** non passa il 2016-2024: 16,5% l'anno e −30,8% contro 14,4% e −33,7%; la versione senza copertura scende solo del 21,5%. Probabilità troppo basse. Numeri in `REGISTRO.md`.
 * 235 dopo la revisione: la protezione è vera ma il vantaggio sta in pochi episodi (26 su 69 in guadagno sullo SPY); resta chiusa. Numeri in `revisioni/2026-12-30-prova-235.md`.
 * 234 (società estere a New York contro il prezzo di casa) **non passa il 2016-2024**: lo scarto rientra ma vale meno delle spese. Numeri in `REGISTRO.md`.
