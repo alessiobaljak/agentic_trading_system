@@ -1,0 +1,708 @@
+{
+ "info": {
+  "serie": 6312,
+  "giorni": 2264,
+  "giorni_corretti": 60,
+  "segnali": 23396,
+  "universo_medio": 1870,
+  "primo": "2016-03-31",
+  "nomi_sospetti_di_fondo": [
+   "IVR",
+   "IVZ",
+   "PATH"
+  ]
+ },
+ "1": {
+  "totale": 0.8770746304264114,
+  "discesa": -0.5567390807487551,
+  "spy_totale": 2.3005308108064546,
+  "spy_discesa": -0.3371725559557692,
+  "annuo": 0.0746553725191692,
+  "spy_annuo": 0.14628763983037296,
+  "sharpe": 0.45632389036775756,
+  "spy_sharpe": 0.8556749509976936,
+  "sharpe_oltre": 0.35726772657235806,
+  "spy_sharpe_oltre": 0.7429022142472514,
+  "conto_finale": 18770.74630426406,
+  "conta": {
+   "spese": 4893.160411495681,
+   "interessi_debito": 7.184978861177194,
+   "scambiato": 7418693.796740528,
+   "entrate": 2423,
+   "saltate_apertura": 115,
+   "saltate_senza_barra": 4,
+   "sotto_una_azione": 68,
+   "chiamate_margine": 0,
+   "meta": 1270,
+   "uscite_serie_finita": 28,
+   "segnali_senza_spazio": 19646,
+   "esposizione_media": 0.6013095251822907,
+   "aperte_alla_fine": 4
+  },
+  "operazioni_chiuse": 2419,
+  "vinte": 0.4398511781727987,
+  "media_op": 0.005654740621799988,
+  "mediana_op": -0.008444640956217997,
+  "motivi_uscita": {
+   "media": 1497,
+   "stop": 894,
+   "serie finita": 28
+  },
+  "peggiori": [
+   {
+    "titolo": "OKLO",
+    "entrata": "2024-05-09",
+    "uscita": "2024-05-13",
+    "risultato": -0.41786485158556363
+   },
+   {
+    "titolo": "QS",
+    "entrata": "2023-07-31",
+    "uscita": "2023-08-04",
+    "risultato": -0.38531762782685985
+   },
+   {
+    "titolo": "BNGO",
+    "entrata": "2021-02-16",
+    "uscita": "2021-02-23",
+    "risultato": -0.30827620311342707
+   },
+   {
+    "titolo": "TME",
+    "entrata": "2021-03-24",
+    "uscita": "2021-03-25",
+    "risultato": -0.26930270912774135
+   },
+   {
+    "titolo": "APLD",
+    "entrata": "2024-01-10",
+    "uscita": "2024-01-16",
+    "risultato": -0.2620131465001285
+   }
+  ],
+  "migliori": [
+   {
+    "titolo": "FUTU",
+    "entrata": "2021-01-04",
+    "uscita": "2021-02-24",
+    "risultato": 1.3078461166730802,
+    "sul_conto": 0.03444410721988774
+   },
+   {
+    "titolo": "TLRY",
+    "entrata": "2021-02-03",
+    "uscita": "2021-02-16",
+    "risultato": 0.8991609404235894,
+    "sul_conto": 0.02609105951480637
+   },
+   {
+    "titolo": "VKTX",
+    "entrata": "2024-02-09",
+    "uscita": "2024-03-08",
+    "risultato": 0.8381850535838511,
+    "sul_conto": 0.014327807914747196
+   },
+   {
+    "titolo": "TUP",
+    "entrata": "2020-07-02",
+    "uscita": "2020-08-11",
+    "risultato": 0.7409880024796804,
+    "sul_conto": 0.020122113930036118
+   },
+   {
+    "titolo": "AAOI",
+    "entrata": "2024-11-08",
+    "uscita": "2024-12-06",
+    "risultato": 0.6715413569197577,
+    "sul_conto": 0.03877068525443791
+   },
+   {
+    "titolo": "DNMR",
+    "entrata": "2021-01-15",
+    "uscita": "2021-02-17",
+    "risultato": 0.6673980287767161,
+    "sul_conto": 0.03754177102056193
+   },
+   {
+    "titolo": "AMTX",
+    "entrata": "2021-02-17",
+    "uscita": "2021-03-30",
+    "risultato": 0.6631853338676539,
+    "sul_conto": 0.019153444755540983
+   },
+   {
+    "titolo": "APPS",
+    "entrata": "2020-07-31",
+    "uscita": "2020-08-25",
+    "risultato": 0.6578270897652272,
+    "sul_conto": 0.05388377203571429
+   }
+  ],
+  "somma_sul_conto": 0.7257851610079824,
+  "somma_prime10": 0.5477332509703363,
+  "p_batte": 0.12805718175007602,
+  "p_differenza": 0.1525285527654468,
+  "p_esame": 0.7177123740026911,
+  "p_senza_sconto": 0.8536204373321314,
+  "t": 1.0553733679986186,
+  "giorni": 2204,
+  "giorni_efficaci": 2199,
+  "giorni_efficaci_diff": 2545,
+  "t_tagliato": 1.0553733679986186,
+  "controllo65": {
+   "ritardi": 65,
+   "rapporto": 0.8129134216725451,
+   "giorni_efficaci": 1792,
+   "t_robusto": 0.9527139375262881,
+   "probabilita": 0.8288674365264435,
+   "t_semplice": 1.0565725200363811
+  },
+  "motivi": [
+   "t robusto 1.06 sotto 3",
+   "probabilita' con lo sconto per 3 versioni 0.72 sotto 0,80",
+   "3 anni in perdita (2021, 2022, 2024), al massimo 0"
+  ],
+  "scritta": "esame intero: no (t robusto 1.06 sotto 3; probabilita' con lo sconto per 3 versioni 0.72 sotto 0,80; 3 anni in perdita (2021, 2022, 2024), al massimo 0)",
+  "anni_in_perdita": [
+   2021,
+   2022,
+   2024
+  ],
+  "anni_in_perdita_composto": [
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "anni": {
+   "2016": {
+    "conto": 0.039580399799990174,
+    "spy": 0.10260423411471087,
+    "contanti": 0.002469694267092093,
+    "oltre_somma": 0.05837882403822241,
+    "oltre_composto": 0.03711070553289808
+   },
+   "2017": {
+    "conto": 0.1019535587203737,
+    "spy": 0.21705410278764337,
+    "contanti": 0.009317160727009721,
+    "oltre_somma": 0.10405490969224705,
+    "oltre_composto": 0.09263639799336398
+   },
+   "2018": {
+    "conto": 0.056118139983444726,
+    "spy": -0.04568988516136696,
+    "contanti": 0.019455932439154333,
+    "oltre_somma": 0.05282551459247883,
+    "oltre_composto": 0.03666220754429039
+   },
+   "2019": {
+    "conto": 0.09030163254537915,
+    "spy": 0.3122385066418827,
+    "contanti": 0.020835041329418713,
+    "oltre_somma": 0.07800409168700978,
+    "oltre_composto": 0.06946659121596044
+   },
+   "2020": {
+    "conto": 1.1677528022861,
+    "spy": 0.18331618822874218,
+    "contanti": 0.003604416410663669,
+    "oltre_somma": 0.8055282950663962,
+    "oltre_composto": 1.1641483858754362
+   },
+   "2021": {
+    "conto": -0.131570472068834,
+    "spy": 0.28728764904497917,
+    "contanti": 0.00045287981668362676,
+    "oltre_somma": -0.11038452033174125,
+    "oltre_composto": -0.13202335188551761
+   },
+   "2022": {
+    "conto": -0.2588748641404577,
+    "spy": -0.18175368909662637,
+    "contanti": 0.020334903755031997,
+    "oltre_somma": -0.30405635384766483,
+    "oltre_composto": -0.2792097678954897
+   },
+   "2023": {
+    "conto": 0.044083088104061474,
+    "spy": 0.26175809256215277,
+    "contanti": 0.05157492954147891,
+    "oltre_somma": 0.00645183172929432,
+    "oltre_composto": -0.007491841437417435
+   },
+   "2024": {
+    "conto": -0.02314510112906598,
+    "spy": 0.24886467926331535,
+    "contanti": 0.05095058500102856,
+    "oltre_somma": -0.04602460962164849,
+    "oltre_composto": -0.07409568613009454
+   }
+  }
+ },
+ "2": {
+  "totale": 0.2495910918919646,
+  "discesa": -0.6342074965297401,
+  "spy_totale": 2.3005308108064546,
+  "spy_discesa": -0.3371725559557692,
+  "annuo": 0.025803575992329852,
+  "spy_annuo": 0.14628763983037296,
+  "sharpe": 0.22580737555856709,
+  "spy_sharpe": 0.8556749509976936,
+  "sharpe_oltre": 0.13436276373440714,
+  "spy_sharpe_oltre": 0.7429022142472514,
+  "conto_finale": 12495.910918919624,
+  "conta": {
+   "spese": 2083.1443010960706,
+   "interessi_debito": 5.574584792429296,
+   "scambiato": 3163436.0111468965,
+   "entrate": 1460,
+   "saltate_apertura": 77,
+   "saltate_senza_barra": 2,
+   "sotto_una_azione": 111,
+   "chiamate_margine": 0,
+   "meta": 0,
+   "uscite_serie_finita": 31,
+   "segnali_senza_spazio": 20951,
+   "esposizione_media": 0.6775660573521707,
+   "aperte_alla_fine": 11
+  },
+  "operazioni_chiuse": 1449,
+  "vinte": 0.31746031746031744,
+  "media_op": 0.006024218383636569,
+  "mediana_op": -0.02572616324973387,
+  "motivi_uscita": {
+   "media": 742,
+   "stop": 676,
+   "serie finita": 31
+  },
+  "peggiori": [
+   {
+    "titolo": "OKLO",
+    "entrata": "2024-05-09",
+    "uscita": "2024-05-13",
+    "risultato": -0.41786485158556363
+   },
+   {
+    "titolo": "QS",
+    "entrata": "2023-07-31",
+    "uscita": "2023-08-04",
+    "risultato": -0.38531762782685997
+   },
+   {
+    "titolo": "ITCI",
+    "entrata": "2019-12-24",
+    "uscita": "2020-01-16",
+    "risultato": -0.33210983098537894
+   },
+   {
+    "titolo": "BNGO",
+    "entrata": "2021-02-16",
+    "uscita": "2021-02-23",
+    "risultato": -0.30827620311342707
+   },
+   {
+    "titolo": "SPCE",
+    "entrata": "2021-06-28",
+    "uscita": "2021-07-13",
+    "risultato": -0.294566255062255
+   }
+  ],
+  "migliori": [
+   {
+    "titolo": "VKTX",
+    "entrata": "2024-01-10",
+    "uscita": "2024-03-18",
+    "risultato": 1.8960765224476166,
+    "sul_conto": 0.09879256037019239
+   },
+   {
+    "titolo": "CWEI",
+    "entrata": "2016-07-13",
+    "uscita": "2016-10-21",
+    "risultato": 1.551430628869237,
+    "sul_conto": 0.053126327078891256
+   },
+   {
+    "titolo": "RKLB",
+    "entrata": "2024-09-26",
+    "uscita": "2024-12-13",
+    "risultato": 1.533005558092018,
+    "sul_conto": 0.0015286561055425627
+   },
+   {
+    "titolo": "TUP",
+    "entrata": "2020-07-02",
+    "uscita": "2020-08-26",
+    "risultato": 1.4518038727786196,
+    "sul_conto": 0.001001075086116635
+   },
+   {
+    "titolo": "FCEL",
+    "entrata": "2020-12-21",
+    "uscita": "2021-02-18",
+    "risultato": 1.1984239771569012,
+    "sul_conto": 0.00027033941636680033
+   },
+   {
+    "titolo": "GOTU",
+    "entrata": "2019-12-09",
+    "uscita": "2020-02-18",
+    "risultato": 0.9625669407309885,
+    "sul_conto": 0.1619577610677967
+   },
+   {
+    "titolo": "TSLA",
+    "entrata": "2019-12-17",
+    "uscita": "2020-02-27",
+    "risultato": 0.9251556763206472,
+    "sul_conto": 0.0647550393908065
+   },
+   {
+    "titolo": "DKNG",
+    "entrata": "2020-05-05",
+    "uscita": "2020-06-23",
+    "risultato": 0.8093532964978338,
+    "sul_conto": 0.10212396637931064
+   }
+  ],
+  "somma_sul_conto": 0.2769142915302164,
+  "somma_prime10": 0.8134710453210522,
+  "p_batte": 0.027464545179089066,
+  "p_differenza": 0.06343685413303689,
+  "p_esame": 0.4678478299098303,
+  "p_senza_sconto": 0.6641452398564986,
+  "t": 0.42387951040555744,
+  "giorni": 2204,
+  "giorni_efficaci": 2508,
+  "giorni_efficaci_diff": 2733,
+  "t_tagliato": 0.39736028003403556,
+  "controllo65": {
+   "ritardi": 65,
+   "rapporto": 1.1566459950308963,
+   "giorni_efficaci": 2549,
+   "t_robusto": 0.4273301897844658,
+   "probabilita": 0.6654029735515794,
+   "t_semplice": 0.39736028003403556
+  },
+  "motivi": [
+   "t robusto 0.42 sotto 3",
+   "probabilita' con lo sconto per 3 versioni 0.47 sotto 0,80",
+   "5 anni in perdita (2016, 2018, 2021, 2022, 2023), al massimo 0"
+  ],
+  "scritta": "esame intero: no (t robusto 0.42 sotto 3; probabilita' con lo sconto per 3 versioni 0.47 sotto 0,80; 5 anni in perdita (2016, 2018, 2021, 2022, 2023), al massimo 0)",
+  "anni_in_perdita": [
+   2016,
+   2018,
+   2021,
+   2022,
+   2023
+  ],
+  "anni_in_perdita_composto": [
+   2016,
+   2018,
+   2021,
+   2022,
+   2023
+  ],
+  "anni": {
+   "2016": {
+    "conto": -0.03605573655284633,
+    "spy": 0.10260423411471087,
+    "contanti": 0.002469694267092093,
+    "oltre_somma": -0.03572125729897286,
+    "oltre_composto": -0.03852543081993842
+   },
+   "2017": {
+    "conto": 0.15210037533871823,
+    "spy": 0.21705410278764337,
+    "contanti": 0.009317160727009721,
+    "oltre_somma": 0.15175504786980604,
+    "oltre_composto": 0.1427832146117085
+   },
+   "2018": {
+    "conto": 0.0013750660324385322,
+    "spy": -0.04568988516136696,
+    "contanti": 0.019455932439154333,
+    "oltre_somma": -0.0021392194740057213,
+    "oltre_composto": -0.0180808664067158
+   },
+   "2019": {
+    "conto": 0.13607337785113693,
+    "spy": 0.3122385066418827,
+    "contanti": 0.020835041329418713,
+    "oltre_somma": 0.12147935013661905,
+    "oltre_composto": 0.11523833652171822
+   },
+   "2020": {
+    "conto": 0.760747237012833,
+    "spy": 0.18331618822874218,
+    "contanti": 0.003604416410663669,
+    "oltre_somma": 0.5976153118127265,
+    "oltre_composto": 0.7571428206021693
+   },
+   "2021": {
+    "conto": -0.21297187559379527,
+    "spy": 0.28728764904497917,
+    "contanti": 0.00045287981668362676,
+    "oltre_somma": -0.20240602235282124,
+    "oltre_composto": -0.2134247554104789
+   },
+   "2022": {
+    "conto": -0.307707334604963,
+    "spy": -0.18175368909662637,
+    "contanti": 0.020334903755031997,
+    "oltre_somma": -0.3716187382010694,
+    "oltre_composto": -0.328042238359995
+   },
+   "2023": {
+    "conto": -0.03974495017163415,
+    "spy": 0.26175809256215277,
+    "contanti": 0.05157492954147891,
+    "oltre_somma": -0.07866827978741711,
+    "oltre_composto": -0.09131987971311306
+   },
+   "2024": {
+    "conto": 0.07364059759561448,
+    "spy": 0.24886467926331535,
+    "contanti": 0.05095058500102856,
+    "oltre_somma": 0.06569630063714024,
+    "oltre_composto": 0.022690012594585918
+   }
+  }
+ },
+ "3": {
+  "totale": -0.31517926765095583,
+  "discesa": -0.8213663815653531,
+  "spy_totale": 2.3005308108064546,
+  "spy_discesa": -0.3371725559557692,
+  "annuo": -0.042364444020522085,
+  "spy_annuo": 0.14628763983037296,
+  "sharpe": 0.0401386014322056,
+  "spy_sharpe": 0.8556749509976936,
+  "sharpe_oltre": -0.019747474217916842,
+  "spy_sharpe_oltre": 0.7429022142472514,
+  "conto_finale": 6848.207323490427,
+  "conta": {
+   "spese": 6950.039222197288,
+   "interessi_debito": 3714.645593464703,
+   "scambiato": 10674530.035954272,
+   "entrate": 4097,
+   "saltate_apertura": 191,
+   "saltate_senza_barra": 2,
+   "sotto_una_azione": 88,
+   "chiamate_margine": 0,
+   "meta": 2091,
+   "uscite_serie_finita": 42,
+   "segnali_senza_spazio": 16990,
+   "esposizione_media": 1.1743612804959322,
+   "aperte_alla_fine": 5
+  },
+  "operazioni_chiuse": 4092,
+  "vinte": 0.42888563049853373,
+  "media_op": 0.0030901000031686755,
+  "mediana_op": -0.009698159859132971,
+  "motivi_uscita": {
+   "media": 2504,
+   "stop": 1546,
+   "serie finita": 42
+  },
+  "peggiori": [
+   {
+    "titolo": "OKLO",
+    "entrata": "2024-05-09",
+    "uscita": "2024-05-13",
+    "risultato": -0.41786485158556363
+   },
+   {
+    "titolo": "PBI",
+    "entrata": "2021-01-27",
+    "uscita": "2021-02-03",
+    "risultato": -0.39234587542852795
+   },
+   {
+    "titolo": "QS",
+    "entrata": "2023-07-31",
+    "uscita": "2023-08-04",
+    "risultato": -0.38531762782685985
+   },
+   {
+    "titolo": "SNAP",
+    "entrata": "2024-02-05",
+    "uscita": "2024-02-08",
+    "risultato": -0.3446974986202208
+   },
+   {
+    "titolo": "BNGO",
+    "entrata": "2021-02-16",
+    "uscita": "2021-02-23",
+    "risultato": -0.30827620311342707
+   }
+  ],
+  "migliori": [
+   {
+    "titolo": "FUTU",
+    "entrata": "2021-01-04",
+    "uscita": "2021-02-24",
+    "risultato": 1.3078461166730802,
+    "sul_conto": 0.09676658009817243
+   },
+   {
+    "titolo": "CAN",
+    "entrata": "2021-02-04",
+    "uscita": "2021-02-26",
+    "risultato": 1.0932821844453011,
+    "sul_conto": 0.0669064485087575
+   },
+   {
+    "titolo": "TLRY",
+    "entrata": "2021-02-03",
+    "uscita": "2021-02-16",
+    "risultato": 0.8991609404235894,
+    "sul_conto": 0.026091059514806374
+   },
+   {
+    "titolo": "VKTX",
+    "entrata": "2024-02-09",
+    "uscita": "2024-03-08",
+    "risultato": 0.8381850535838513,
+    "sul_conto": 0.027929033976190478
+   },
+   {
+    "titolo": "UPST",
+    "entrata": "2021-08-10",
+    "uscita": "2021-10-01",
+    "risultato": 0.7995556274536899,
+    "sul_conto": 0.010001922321928728
+   },
+   {
+    "titolo": "TUP",
+    "entrata": "2020-07-02",
+    "uscita": "2020-08-11",
+    "risultato": 0.7409880024796807,
+    "sul_conto": 0.02592208149397591
+   },
+   {
+    "titolo": "AAOI",
+    "entrata": "2024-11-08",
+    "uscita": "2024-12-06",
+    "risultato": 0.6715413569197581,
+    "sul_conto": 0.03877068525443794
+   },
+   {
+    "titolo": "DNMR",
+    "entrata": "2021-01-15",
+    "uscita": "2021-02-17",
+    "risultato": 0.6673980287767158,
+    "sul_conto": 0.04084535525223212
+   }
+  ],
+  "somma_sul_conto": 0.2943270031449957,
+  "somma_prime10": 0.7062714253040425,
+  "p_batte": 0.008884884975700419,
+  "p_differenza": 0.06385888325768305,
+  "p_esame": 0.29581069546673433,
+  "p_senza_sconto": 0.4755295446356988,
+  "t": -0.06137218309770989,
+  "giorni": 2204,
+  "giorni_efficaci": 2434,
+  "giorni_efficaci_diff": 2450,
+  "t_tagliato": -0.05840056922844418,
+  "controllo65": {
+   "ritardi": 65,
+   "rapporto": 0.9208269669979029,
+   "giorni_efficaci": 2030,
+   "t_robusto": -0.05604789470134603,
+   "probabilita": 0.47765104213635495,
+   "t_semplice": -0.05840056922844418
+  },
+  "motivi": [
+   "netto non positivo",
+   "t robusto -0.06 sotto 3",
+   "probabilita' con lo sconto per 3 versioni 0.30 sotto 0,80",
+   "6 anni in perdita (2017, 2018, 2021, 2022, 2023, 2024), al massimo 0"
+  ],
+  "scritta": "esame intero: no (netto non positivo; t robusto -0.06 sotto 3; probabilita' con lo sconto per 3 versioni 0.30 sotto 0,80; 6 anni in perdita (2017, 2018, 2021, 2022, 2023, 2024), al massimo 0)",
+  "anni_in_perdita": [
+   2017,
+   2018,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "anni_in_perdita_composto": [
+   2017,
+   2018,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "anni": {
+   "2016": {
+    "conto": 0.016310047345960976,
+    "spy": 0.10260423411471087,
+    "contanti": 0.002469694267092093,
+    "oltre_somma": 0.04675230728400527,
+    "oltre_composto": 0.013840353078868883
+   },
+   "2017": {
+    "conto": -0.040385629572318504,
+    "spy": 0.21705410278764337,
+    "contanti": 0.009317160727009721,
+    "oltre_somma": -0.005686084869341971,
+    "oltre_composto": -0.049702790299328226
+   },
+   "2018": {
+    "conto": -0.13651687861134598,
+    "spy": -0.04568988516136696,
+    "contanti": 0.019455932439154333,
+    "oltre_somma": -0.12452416900831996,
+    "oltre_composto": -0.15597281105050032
+   },
+   "2019": {
+    "conto": 0.027426943975332962,
+    "spy": 0.3122385066418827,
+    "contanti": 0.020835041329418713,
+    "oltre_somma": 0.03721972344571464,
+    "oltre_composto": 0.006591902645914249
+   },
+   "2020": {
+    "conto": 1.7401493521135922,
+    "spy": 0.18331618822874218,
+    "contanti": 0.003604416410663669,
+    "oltre_somma": 1.1106762267294206,
+    "oltre_composto": 1.7365449357029286
+   },
+   "2021": {
+    "conto": -0.19133014547643423,
+    "spy": 0.28728764904497917,
+    "contanti": 0.00045287981668362676,
+    "oltre_somma": -0.1260441992234212,
+    "oltre_composto": -0.19178302529311786
+   },
+   "2022": {
+    "conto": -0.4180525692065131,
+    "spy": -0.18175368909662637,
+    "contanti": 0.020334903755031997,
+    "oltre_somma": -0.5169844808199395,
+    "oltre_composto": -0.4383874729615451
+   },
+   "2023": {
+    "conto": -0.07798995712666135,
+    "spy": 0.26175809256215277,
+    "contanti": 0.05157492954147891,
+    "oltre_somma": -0.09377009680342066,
+    "oltre_composto": -0.12956488666814026
+   },
+   "2024": {
+    "conto": -0.33429129066633045,
+    "spy": 0.24886467926331535,
+    "contanti": 0.05095058500102856,
+    "oltre_somma": -0.38220598926972493,
+    "oltre_composto": -0.385241875667359
+   }
+  }
+ }
+}

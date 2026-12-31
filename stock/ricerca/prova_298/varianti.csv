@@ -1,0 +1,7 @@
+quando_utc,versione,stato,parametri,commit,seme,operazioni,annuo,discesa,sharpe_252,spese_dollari,esito
+2026-12-31 14:24:12,1,calcolata,"{""meta"": true, ""media"": 10, ""tetto"": 1.0}",d9945266,298,2432,0.0784,-0.55548,0.475,4983.4,esame nel file risultati/esame.json
+2026-12-31 14:24:12,2,calcolata,"{""meta"": false, ""media"": 20, ""tetto"": 1.0}",d9945266,298,1464,0.02916,-0.65084,0.24,2210.4,esame nel file risultati/esame.json
+2026-12-31 14:24:12,3,calcolata,"{""meta"": true, ""media"": 10, ""tetto"": 2.0}",d9945266,298,4092,-0.03245,-0.81057,0.072,7251.8,esame nel file risultati/esame.json
+2026-12-31 14:25:14,1,calcolata,"{""meta"": true, ""media"": 10, ""tetto"": 1.0}",d9945266,298,2423,0.07466,-0.55674,0.456,4893.2,esame nel file risultati/esame.json
+2026-12-31 14:25:14,2,calcolata,"{""meta"": false, ""media"": 20, ""tetto"": 1.0}",d9945266,298,1460,0.0258,-0.63421,0.226,2083.1,esame nel file risultati/esame.json
+2026-12-31 14:25:15,3,calcolata,"{""meta"": true, ""media"": 10, ""tetto"": 2.0}",d9945266,298,4097,-0.04236,-0.82137,0.04,6950.0,esame nel file risultati/esame.json
