@@ -15408,7 +15408,7 @@
    "numero": 316,
    "nome": "Comprare le società che finanziano più candidati alle elezioni",
    "esito": "in corso",
-   "perche": "in coda",
+   "perche": "in calcolo",
    "motivi": [],
    "con_numeri": false,
    "riga_tabella": null,
@@ -15446,9 +15446,18 @@
   {
    "numero": 317,
    "nome": "Vendere la borsa nei giorni in cui lo Stato incassa molti soldi dal mercato",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B, E (0,4% contro 14,6% l'anno: in quei giorni la borsa va come negli altri)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
