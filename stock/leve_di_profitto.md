@@ -636,6 +636,7 @@ Video: due ricerche su youtube.com, nessuna regola completa.
 * 263 (vincenti salite poco alla volta) **non passa il 2017-2024**: la continuità non aggiunge niente alla salita. Numeri in `REGISTRO.md`.
 * 265 (la paura a breve con titoli di Stato al posto dei contanti) **non passa il 2016-2024**: rende come l'originale e scende di più. Numeri in `REGISTRO.md`.
 * 266 (meno borsa quando i settori si muovono insieme) **non passa il 2016-2024**: non esce prima dei crolli. Numeri in `REGISTRO.md`.
+* 267 (casse di risparmio appena quotate) **non passa il 2016-2024**: rendono meno di banche prese a caso. Numeri in `REGISTRO.md`.
 * **244 (corti su chi consegna il bilancio in ritardo)** non passa il 2016-2024: 16,5% l'anno e −30,8% contro 14,4% e −33,7%; la versione senza copertura scende solo del 21,5%. Probabilità troppo basse. Numeri in `REGISTRO.md`.
 * 235 dopo la revisione: la protezione è vera ma il vantaggio sta in pochi episodi (26 su 69 in guadagno sullo SPY); resta chiusa. Numeri in `revisioni/2026-12-30-prova-235.md`.
 * 234 (società estere a New York contro il prezzo di casa) **non passa il 2016-2024**: lo scarto rientra ma vale meno delle spese. Numeri in `REGISTRO.md`.

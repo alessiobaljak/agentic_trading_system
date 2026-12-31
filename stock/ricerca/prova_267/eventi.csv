@@ -1,0 +1,66 @@
+cik,nome,sic,prima_424B3,conclusione,simbolo,quotata,fase,nota
+1367859,Citizens Community Bancorp Inc.,6035,2017-06-30,,,False,,non è una trasformazione: offerta legata a una fusione (Wells Financial)
+1716188,"SSB Bancorp, Inc.",6036,2017-11-20,,,False,,nessun 8-K di conclusione trovato; titolo su OTC
+2033615,"Magnolia Bancorp, Inc.",6035,2024-11-18,,,False,,conclusione attesa a gennaio 2025: oltre il periodo
+1667840,"Best Hometown Bancorp, Inc.",6035,2016-05-24,2016-06-29,BTHT,False,prima,"OTC, non quotata su una borsa"
+1668224,"HarborOne Bancorp, Inc./OLD",6022,2016-05-18,2016-06-30,HONE,True,prima,
+1667161,"Randolph Bancorp, Inc.",6022,2016-05-20,2016-07-06,RNDB,True,prima,
+1667944,"WCF Bancorp, Inc.",6035,2016-05-20,2016-07-12,WCFB,True,seconda,
+1667939,"FSB Bancorp, Inc.",6035,2016-05-20,2016-07-13,FSBC,True,prima,
+1675192,Ottawa Bancorp Inc,6035,2016-08-18,2016-10-11,OTTW,True,seconda,
+1668340,"Bancorp 34, Inc.",6035,2016-08-15,2016-10-12,BCTF,True,seconda,
+1682593,"Community Savings Bancorp, Inc.",6035,2016-11-21,2017-01-10,CCSB,False,prima,"OTC, non quotata su una borsa"
+1594555,"HV Bancorp, Inc.",6022,2016-11-22,2017-01-11,HVBC,True,prima,
+1691337,PCSB Financial Corp,6036,2017-02-17,2017-04-21,PCSB,True,prima,
+1691507,"Community First Bancshares, Inc.",6035,2017-02-21,2017-04-27,CFBI,True,prima,
+1700175,"Heritage NOLA Bancorp, Inc.",6035,2017-05-23,2017-07-12,HRGG,False,prima,"OTC, non quotata su una borsa"
+1699018,"Eagle Financial Bancorp, Inc.",6035,2017-05-24,2017-07-20,EFBI,True,prima,
+1703489,PDL Community Bancorp,6035,2017-08-10,2017-09-29,PDLB,True,prima,
+1709017,"FFBW, Inc.",6035,2017-08-23,2017-10-10,FFBW,True,prima,
+1708715,Seneca Financial Corp.,6035,2017-08-24,2017-10-11,SNNF,False,prima,"OTC, non quotata su una borsa"
+1723596,"Columbia Financial, Inc.",6035,2018-02-20,2018-04-20,CLBK,True,prima,
+1734875,"Mid-Southern Bancorp, Inc.",6035,2018-05-24,2018-07-12,MSVB,True,seconda,
+1742089,"CBM BANCORP, INC.",6035,2018-08-15,2018-09-27,CBMB,True,seconda,
+1751692,"1895 Bancorp of Wisconsin, Inc.",6036,2018-11-15,2019-01-08,BCOW,True,prima,
+1751783,"Rhinebeck Bancorp, Inc.",6036,2018-11-21,2019-02-07,RBKB,True,prima,
+1751700,"TEB Bancorp, Inc.",6036,2019-02-22,2019-04-30,TEBB,False,prima,"OTC, non quotata su una borsa"
+1767837,"Richmond Mutual Bancorporation, Inc.",6022,2019-05-16,2019-07-01,RMBI,True,seconda,
+1769725,"Eureka Homestead Bancorp, Inc.",6035,2019-05-20,2019-07-10,ERKH,False,prima,"OTC, non quotata su una borsa"
+1769267,First Seacoast Bancorp,6035,2019-05-23,2019-07-17,FSEA,True,prima,
+1769663,"Pioneer Bancorp, Inc./MD",6036,2019-05-24,2019-07-17,PBFS,True,prima,
+1769617,"HarborOne Bancorp, Inc.",6022,2019-06-24,2019-08-14,HONE,True,seconda,
+1778784,"Provident Bancorp, Inc. /MD/",6036,2019-08-16,2019-10-22,PVBC,True,seconda,
+1787414,Bogota Financial Corp.,6036,2019-11-19,2020-01-15,BSBK,True,prima,
+1787384,"FFBW, Inc. /MD/",6035,2019-11-21,2020-01-16,FFBW,True,seconda,
+1787005,"Cincinnati Bancorp, Inc.",6035,2019-11-18,2020-01-22,CNNB,True,seconda,
+1810546,"Eastern Bankshares, Inc.",6035,2020-08-18,2020-10-15,EBC,True,prima,
+1823365,"Generations Bancorp NY, Inc.",6035,2020-11-20,2021-01-12,GBNY,True,seconda,
+1823406,"Affinity Bancshares, Inc.",6036,2020-11-23,2021-01-25,AFBI,True,prima,
+1828376,William Penn Bancorporation,6036,2021-01-25,2021-03-26,WMPN,True,seconda,
+1835385,"Marathon Bancorp, Inc. /MD/",6036,2021-02-22,2021-04-15,(OTC Pink),False,prima,"OTC, non quotata su una borsa"
+1847398,"NorthEast Community Bancorp, Inc./MD/",6036,2021-05-24,2021-07-13,NECB,True,seconda,
+1337068,"Magyar Bancorp, Inc.",6035,2021-05-24,2021-07-14,MGYR,True,seconda,
+1847360,"1895 Bancorp of Wisconsin, Inc. /MD/",6036,2021-05-17,2021-07-14,BCOW,True,seconda,
+1849670,"PB Bankshares, Inc.",6036,2021-05-24,2021-07-14,PBBK,True,prima,
+1846017,Blue Foundry Bancorp,6036,2021-05-21,2021-07-15,BLFY,True,prima,
+1849466,"Texas Community Bancshares, Inc.",6036,2021-05-24,2021-07-15,TCBS,True,prima,
+1845799,"Cullman Bancorp, Inc. /MD/",6036,2021-05-24,2021-07-16,CULL,True,prima,
+1850398,"TC Bancshares, Inc.",6035,2021-05-24,2021-07-20,TCBC,True,prima,
+1849867,"Catalyst Bancorp, Inc.",6035,2021-08-16,2021-10-13,CLST,True,prima,
+1879103,"CFSB Bancorp, Inc. /MA/",6035,2021-11-19,2022-01-12,CFSB,True,prima,
+1881592,"NSTS Bancorp, Inc.",6035,2021-11-12,2022-01-19,NSTS,True,prima,
+1874071,"Ponce Financial Group, Inc.",6035,2021-11-16,2022-01-27,PDLB,True,seconda,
+1913838,"VWF Bancorp, Inc.",6036,2022-05-23,2022-07-13,VWFB,False,prima,"OTC, non quotata su una borsa"
+1914605,"ECB Bancorp, Inc. /MD/",6036,2022-05-20,2022-07-27,ECBK,True,prima,
+1943802,"First Seacoast Bancorp, Inc.",6035,2022-11-21,2023-01-19,nan,True,seconda,
+1967306,"Mercer Bancorp, Inc.",6036,2023-05-22,2023-07-26,MSBB,False,prima,"OTC, non quotata su una borsa"
+1302387,"BV Financial, Inc.",6035,2023-05-23,2023-07-31,nan,True,seconda,
+1951276,"SR Bancorp, Inc.",6036,2023-07-21,2023-09-20,SRBK,True,prima,
+1967656,"PFS Bancorp, Inc.",6036,2023-08-21,2023-10-17,PFSB,False,prima,"OTC, non quotata su una borsa"
+1979332,"Central Plains Bancshares, Inc.",6035,2023-08-24,2023-10-23,nan,True,prima,
+1978811,"Gouverneur Bancorp, Inc./MD/",6036,2023-08-24,2023-11-01,GOVB,False,seconda,"OTC, non quotata su una borsa"
+1979330,"NB Bancorp, Inc.",6036,2023-10-20,2023-12-27,NBBK,True,prima,
+2012726,"Fifth District Bancorp, Inc.",6035,2024-05-20,2024-07-31,FDSB,True,prima,
+2013792,"EWSB Bancorp, Inc. /MD/",6036,2024-07-08,2024-09-20,EWSB,False,prima,"OTC, non quotata su una borsa"
+2013639,"FB Bancorp, Inc. /MD/",6036,2024-08-22,2024-10-22,FBLA,True,prima,
+2024899,"Monroe Federal Bancorp, Inc.",6035,2024-08-19,2024-10-23,MFBI,False,prima,"OTC, non quotata su una borsa"
