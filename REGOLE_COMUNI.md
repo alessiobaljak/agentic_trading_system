@@ -78,7 +78,7 @@ cancellare `/tmp/pip-*` a mano dopo aver preso questa versione. Controllo: `test
    prova che ha passato esame e revisione, con lo stesso codice, prima del paper. Per le altre prove resta chiuso. Un controllo nel codice
    impedisce di salvare serie del periodo chiuso.
 4. **L'esame**: il voto minimo resta lo stesso per tutte, **senza contare le altre prove** (azioni dall'11 dicembre, crypto dal 29 dicembre 2026): probabilità che non sia fortuna da 0,80, ogni anno positivo, t
-   robusto da 3; costi veri del mercato; ogni variante registrata, anche fallita; i registri non si troncano mai.
+   robusto da 3 (**azioni**: al massimo un anno in perdita su nove, il proprietario il 29 dicembre 2026: «1 anno in perdita lo possiamo accettare»); costi veri del mercato; ogni variante registrata, anche fallita; i registri non si troncano mai.
 5. **Il giudizio** lo dà backtest-auditor (passa, non passa, non si sa); chi scrive una strategia non la giudica, chi la giudica non la
    modifica. Poi paper; **poi le strategie del paper insieme** (sezione 4b); demo con l'ok del proprietario, confronto settimanale, scelta del
    capitale, soldi veri con l'ok del proprietario.
@@ -94,13 +94,36 @@ Il proprietario: «serve creare un altro agente separato sia per crypto che per 
 * Si chiama quando una strategia nuova entra nel paper, ogni lunedì dopo gate2-reconciler, e quando lo chiede il proprietario.
 * Una sessione già aperta può non vederlo ancora nel suo elenco di agenti (l'elenco si legge all'avvio): in quel caso si chiama un agente generico con l'incarico di leggere e seguire `.claude/agents/strategy-combiner.md`.
 
-## 5. Gli agenti (gli stessi per tutte le aree)
-strategy-scout (idee e regole), strategy-researcher (esegue una prova), backtest-auditor (giudica), strategy-improver (migliora le
-strategie in corso), strategy-combiner (il regista: usa insieme le strategie del paper, sezione 4b), live-path-reviewer (codice degli ordini), gate2-reconciler (ogni lunedì: paper e demo contro la ricerca),
-portfolio-allocator (quale strategia e quanto capitale). I file sono in `.claude/agents/`, uguali per tutti; ogni sessione li chiama per il
-suo mercato e ne è la sessione principale: dirige, implementa, salva. Un agente chiamato da una sessione lavora per l'area di quella sessione: memoria, rapporti e
-riproduzioni vanno nella cartella di quell'area (per le azioni `stock/revisioni/`), mai in `audits/`, `reviews/`, `gate2/`, `allocazione/`
-o `research/`, che sono la memoria delle crypto (13 dicembre 2026; la sezione «Per quale area lavori» di ogni agente).
+## 5. Gli agenti e il modo di lavorare (gli stessi per tutte le aree)
+Il proprietario, 31 dicembre 2026: «le due sessioni crypto e stock devono seguire stessi processi, protocollo, agenti e modi di lavorare; quello che cambia possono essere solo gli agenti scout e ricercatore, che pensano e cercano, per essere specifici del settore in cui operano».
+* **Sei agenti sono uno solo per tutti**, stesso file: backtest-auditor (giudica), strategy-improver (ogni giorno un passo su una strategia in corso), strategy-combiner (il regista, sezione 4b), live-path-reviewer (codice degli ordini), gate2-reconciler (ogni lunedì: paper e demo contro la ricerca), portfolio-allocator (ogni lunedì: quale strategia e quanto capitale).
+* **Due agenti hanno un file per settore**: chi cerca e chi calcola. Crypto: `strategy-scout` e `strategy-researcher`. Azioni: `strategy-scout-azioni` e `strategy-researcher-azioni`. La parte fra i segni «UGUALE PER TUTTE LE AREE» è identica parola per parola nei due file (`tests/test_agenti_uguali.py`): cambia solo quello che riguarda il mercato.
+* **Il percorso è uno**: scout → regole salvate prima → verifica → ricercatore → esame → revisore → secondo periodo una volta sola → paper → regista → confronto e capitale del lunedì → demo e soldi veri con l'ok del proprietario. Gli incarichi a chi cerca e a chi calcola sono fissi e senza risultati di altre prove (`research/INCARICHI.md`, `stock/INCARICHI.md`).
+* Ogni sessione è la sessione principale della sua area: dirige, implementa, salva. Un agente lavora per l'area che lo chiama e scrive solo nella sua memoria (sezione 5b).
+* Un'area non cambia da sola un passo, un agente o l'esame: lo propone al proprietario. Se una trova un modo migliore, il custode lo porta anche all'altra. Il controllo è `python3 -m scripts.parita_aree`, ogni lunedì (`docs/parita_aree.md`).
+* Una sessione già aperta può non vedere gli agenti nuovi (l'elenco si legge all'avvio): si chiama un agente generico con l'incarico di leggere e seguire il file dell'agente.
+
+## 5b. La scheda di ogni area (quello che cambia fra un mercato e l'altro, e basta)
+| | Crypto | Azioni |
+|---|---|---|
+| Mercato e conti | perpetui in USDT di Binance; due demo, conti paper, conto vero spento | azioni e fondi americani, Alpaca; due demo, paper a tavolino |
+| Strategie in corso | `docs/state.md`, `docs/SESSION_STATE.md` | `stock/STATO.md`, `stock/paper/STATO_PAPER.md` |
+| Periodo di sviluppo, poi periodo chiuso | 2021-2024, poi 2025-2026 (`research/VAULT.md`) | 2016-2024, poi 2025-2026 (`stock/VAULT.md`) |
+| Registro delle prove | `research/REGISTRO.md`; varianti in `research/trials/` | `stock/REGISTRO.md`; varianti in ogni `stock/ricerca/prova_NNN/` |
+| Metodo e costi | `research/programma7/METODO_PROVE.md` | `stock/README.md` |
+| Esame | netto positivo, ogni anno positivo, t robusto da 3, probabilità da 0,80 (`research/programma6/asticella.py`) | più dello SPY con discesa non peggiore, al massimo un anno in perdita, t robusto da 3, probabilità da 0,80 (`stock/ricerca/giudizio.py`) |
+| Anno | 365 giorni | 252 sedute |
+| Capitale | 1.000 USDT sul demo e sui conti nuovi, 10.000 sui paper di sempre | 10.000 $ |
+| Costo di tenere le posizioni | funding | interessi sul debito, prestito dei corti, dividendi |
+| Piano del miglioratore | `research/programma7/MIGLIORARE_G1.md`, `MIGLIORARE_F5.md`; diario `research/miglioramenti/LOG.md` | `stock/miglioramenti/PIANO.md` e `LOG.md` |
+| Memoria del revisore | `audits/` | `stock/revisioni/` |
+| Memoria del revisore degli ordini | `reviews/` | `stock/revisioni/` |
+| Memoria del confronto settimanale | `gate2/` | `stock/revisioni/` |
+| Memoria di chi sceglie il capitale | `allocazione/` | `stock/revisioni/` |
+| Memoria del regista | `research/insieme/` | `stock/insieme/` |
+| Codice che manda ordini | `bot/` | `stock/servizio/`, `stock/demo2/`, `stock/demo_notte/` |
+| Numeri veri di conto e paper | `ops/results/`, `docs/state.md` | `ops/aree/stock/results/`, `stock/paper/` |
+| Domande per il proprietario | `domande/crypto.json` | `domande/azioni.json` |
 
 ## 6. La macchina Hetzner (una sola, condivisa)
 * **Ogni area ha i suoi servizi** sulla macchina (un servizio di sistema per area, con il nome dell'area), la sua cartella e le sue
@@ -187,3 +210,4 @@ Solo il proprietario, in modo esplicito. Il cambio lo scrive la sessione custode
 * **30 dicembre 2026**: (1) cercare e provare idee nuove non si chiede mai, si fa sempre, in ogni area («fare in modo che la sessione stock smetta di continuare a chiedere conferma di cercare nuove idee, deve farlo sempre»), con un
   controllo nel codice; (2) un passo in più nel flusso, le strategie del paper tutte insieme, con un agente nuovo, strategy-combiner, uno per area (sezione 4b).
 * **30 dicembre 2026, sera**: due cambi. «Se una strategia passa 2021-2024 apri in auto, non chiudere» (sezione 4) e «se hai delle domande per me mettile da qualche parte nella Dashboard» (sezione 9, cartella `domande/`).
+* **31 dicembre 2026**: sezione 5 riscritta e sezione 5b nuova, dal proprietario: «le due sessioni crypto e stock devono seguire stessi processi, protocollo, agenti e modi di lavorare [...] quello che cambia possono essere solo gli agenti scout e ricercatore». Sei agenti uguali per tutti, due divisi per settore, un controllo ogni lunedì.

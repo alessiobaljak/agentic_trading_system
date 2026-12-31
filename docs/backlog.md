@@ -1462,3 +1462,8 @@ ritardo) costerebbe caro. Da fare: contare quante volte il paper e i demo hanno 
 ### P75 — Le misure in avanti contro il solo Bitcoin misurano anche il mercato (31 dicembre 2026)
 La revisione della prova 255 ha trovato che, con il paragone sul solo Bitcoin, monete a caso superano la stessa soglia nel 22,6% delle corse guardando ogni lunedì e nel 32,2% guardando ogni giorno (il 2,28% scritto); contro la media delle altre monete il 3,6% e il 5,5%. I fatti gravi e la voce 14 usano regole simili: da controllare prima di credere a un loro «serve».
 Le regole scritte non si cambiano a metà: si aggiunge accanto una seconda colonna contro la media delle altre monete. Fonte: `audits/reports/2026-12-31-PROVA_255.md`.
+
+### P76 — Quello che resta dopo il controllo delle due sessioni (31 dicembre 2026)
+* La libreria `statsmodels` chiesta dalle azioni per la loro prova 235 non è stata aggiunta a `requirements-ricerca.txt`: la 0.15.0 porterebbe `scipy` dalla 1.13.0 alla 1.18.1 per tutti. Serve una versione che tenga `scipy` com'è, provata sui test.
+* Il controllo delle aree (`.claude/hooks/aree.py`) scambia parole per file delle crypto e tiene ferme due prove delle azioni (257 e 268): si corregge quando il proprietario risponde alla domanda `controllo-aree` in `domande/azioni.json`.
+* I sei agenti comuni hanno ancora nel testo esempi delle crypto: la scheda dell'area dice cosa vale al loro posto. Se un rapporto delle azioni li usa per sbaglio, si toglie l'esempio.

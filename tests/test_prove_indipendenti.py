@@ -41,6 +41,16 @@ def test_la_regola_si_rilegge_a_ogni_avvio_e_il_blocco_e_acceso():
     assert "regola di pietra" in (RADICE / ".claude" / "agents" / "strategy-researcher.md").read_text(encoding="utf-8")
 
 
+@pytest.mark.parametrize("chi", ["strategy-scout", "strategy-scout-azioni"])
+@pytest.mark.parametrize("percorso", ["stock/PROGRAMMA_OGNI_GIORNO.md", "stock/METODO_REVISIONE.md", "stock/insieme/RISULTATI_224.md", "stock/miglioramenti/LOG.md", "domande/azioni.json",
+                                      "stock/STATO.md", "audits/INDEX.md", "research/insieme/INDEX.md"])
+def test_il_blocco_vale_per_i_due_scout_e_copre_anche_le_azioni(chi, percorso):
+    m = _gancio()
+    assert m.motivo({"agent_type": chi, "tool_name": "Read", "tool_input": {"file_path": f"/home/user/agentic_trading_system/{percorso}"}})
+    for lecito in ("stock/README.md", "stock/VAULT.md", "stock/INCARICHI.md", "stock/ricerca/giudizio.py"):
+        assert not m.motivo({"agent_type": chi, "tool_name": "Read", "tool_input": {"file_path": f"/home/user/agentic_trading_system/{lecito}"}})
+
+
 def _colpe(testo: str) -> list:
     """Le frasi che portano nelle regole di una prova i risultati di un'altra, o rendimenti del periodo chiuso."""
     testa = re.split(r"\n## (?:Chiuso prima|Il periodo chiuso)", testo)[0]

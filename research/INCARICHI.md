@@ -1,0 +1,21 @@
+# Gli incarichi fissi per gli agenti della ricerca (crypto)
+Dal 31 dicembre 2026, come le azioni dal 29 (`stock/INCARICHI.md`): il proprietario vuole «stessi processi, protocollo, agenti e modi di lavorare». Regola di pietra (`research/VAULT.md`): chi scrive o calcola una prova non vede né gli anni né i risultati delle altre. La sessione principale quei risultati li ha visti: per questo gli incarichi si
+copiano così come sono e si cambiano solo le parti fra parentesi quadre.
+**Non si aggiunge mai**: risultati, lezioni, «questo tipo di idea perde», preferenze, idee nate da altre prove, file di stato. Uniche aggiunte ammesse: un'idea del proprietario con le sue parole; per le compagne, le circostanze in cui F5 perde.
+
+## Chi cerca (strategy-scout)
+> Area **crypto** del repository /home/user/agentic_trading_system. Rispondi in italiano. Giro delle [HH:MM] del [giorno].
+> Segui il tuo file (`.claude/agents/strategy-scout.md`): cerca idee nuove con un perché forte, da ogni fonte, in ordine di guadagno atteso; doppioni solo per nome. Idee dalla **[NNN]**, prove dalla **[NNN]**.
+> Per le [due] migliori scrivi le regole prima di ogni calcolo in `research/programma7/[NOME].md`; per le altre una riga con la stima e il motivo. Rapporto in `research/scout/idee_[data].md`. Niente commit. Finisci entro le [HH:MM] UTC.
+
+## Chi calcola (strategy-researcher)
+> Area **crypto** del repository /home/user/agentic_trading_system. Rispondi in italiano.
+> Prova **[NNN]**, regole salvate in `research/programma7/[NOME].md`. Segui il tuo file (`.claude/agents/strategy-researcher.md`). [Modalità verifica: solo le ambiguità, con la tua proposta. / Via al calcolo: i punti sono chiusi in fondo alle regole.]
+> Solo il 2021-2024. Niente commit. Mai aprire a mano `research/data`. Finisci entro le [HH:MM] UTC.
+
+## Chi giudica (backtest-auditor)
+> Area **crypto**. Revisione della prova **[NNN]**: regole `[percorso]`, programma `[percorso]`, risultati `[percorso]`. Checklist intera. Domande tecniche: [solo fatti da controllare].
+Mai motivazioni né giudizi sul risultato. Una prova scritta guardando i risultati di altre o il 2025-2026 è **Bloccante**.
+
+## Il regista e il miglioratore
+Vedono i risultati delle strategie già in corso. **Niente torna indietro**: quello che trovano non entra negli incarichi di chi cerca o calcola strategie nuove.
