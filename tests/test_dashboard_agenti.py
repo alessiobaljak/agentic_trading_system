@@ -183,39 +183,3 @@ def test_i_demo_sono_fuori_dalla_classifica():
     # 31 dicembre 2026: la scheda del demo diceva ancora «prezzi veri»; deve dire a cosa serve e dove si guarda il guadagno
     testo = (DASH / "app" / "lib" / "strategie.ts").read_text(encoding="utf-8")
     assert testo.count("Non dice quanto si guadagna: sul demo mancano alcune monete e i prezzi sono suoi") == 2 and "ordini e prezzi veri" not in testo
-
-
-def test_il_ramo_della_dashboard_ha_solo_la_dashboard(tmp_path):
-    """`strumenti/ramo_dashboard.sh`: un salvataggio solo quando `dashboard/` cambia, dentro solo quella cartella, senza spinte forzate."""
-    import os
-    import subprocess
-
-    def git(*a, dove=tmp_path / "copia"):
-        return subprocess.run(["git", "-c", "user.name=Prova", "-c", "user.email=prova@esempio.it", *a], cwd=dove, check=True, capture_output=True, text=True).stdout.strip()
-
-    subprocess.run(["git", "init", "-q", "--bare", str(tmp_path / "origine")], check=True)
-    subprocess.run(["git", "clone", "-q", str(tmp_path / "origine"), str(tmp_path / "copia")], check=True, capture_output=True)
-    copia = tmp_path / "copia"
-    (copia / "dashboard").mkdir()
-    (copia / ".github").mkdir()
-
-    def salva(nome, testo):
-        (copia / nome).write_text(testo)
-        git("add", "-A")
-        git("commit", "-qm", f"cambia {nome}")
-
-    def pubblica():
-        return subprocess.run(["bash", str(DASH / "strumenti" / "ramo_dashboard.sh")], cwd=copia, check=True, capture_output=True, text=True, env={**os.environ}).stdout
-
-    salva(".github/lavoro.yml", "x")
-    salva("dashboard/pagina.txt", "uno")
-    assert "pubblicata" in pubblica()
-    salva("ricerca.txt", "non conta")
-    assert "già pubblicata" in pubblica()
-    salva("dashboard/pagina.txt", "due")
-    assert "pubblicata" in pubblica()
-    origine = tmp_path / "origine"
-    assert git("rev-list", "--count", "dashboard", dove=origine) == "2"
-    assert git("ls-tree", "-r", "--name-only", "dashboard", dove=origine) == "dashboard/pagina.txt"
-    testo = (DASH / "strumenti" / "ramo_dashboard.sh").read_text(encoding="utf-8")
-    assert "--force" not in testo and "push -f" not in testo

@@ -49,3 +49,4 @@ Programma: strategy-researcher, in `research/programma7/trecentotrentanovesima.p
 9. Un caso è completo quando le sue 72 ore sono pubblicate, anche se fermato prima dallo stop. Secondo gruppo: i primi 100 finiti, in ordine d'ingresso.
 10. Il conto da 1.000 USDT è solo descrittivo: con 50 USDT il paniere intero starebbe sotto i minimi di Binance.
 11. **Si apre quando è uscito il file del funding di dicembre** (primi giorni di gennaio), dopo il sì del proprietario e la revisione del programma: la stima dal premio può sbagliare sulle monete che pagano ogni una o quattro ore.
+12. **Il sì del proprietario** è arrivato dalla dashboard il 31 dicembre 2026 alle 07:00 UTC circa (`domande/risposte.json`, `tendenza-vecchie-entrate`): «Sì, usa le vecchie entrate con le regole nuove scritte prima». Mancano la revisione del programma e il file del funding di dicembre.
