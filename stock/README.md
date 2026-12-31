@@ -88,6 +88,8 @@ non ammette frazioni, quindi una prova con tante posizioni corte dice quante non
   usato solo dopo la data `depositato`, e dove manca dalle voci di `ricerca/dati/conti/`; in `conti/` da soli mancano 300-650 società l'anno, anche grandi. Chi ha più classi di azioni può restare fuori: si dice quante sono.
 * **Due difetti degli elenchi di titoli, da gestire nella prova finché non sono corretti**: `elenco_titoli()` non ha le borse ARCA e BATS (i fondi vanno esclusi con un elenco proprio); `simboli_noti()` tiene nome vecchio e nuovo
   della stessa società (FB e META): deve contare una volta sola.
+* **Dal 31 dicembre 2026, per le prove nuove sui titoli**: prezzi da `ricerca/dati/barre_complete.parquet` e società da `attacca_serie()`, tutti e due in `ricerca/serie_complete.py` (6.312 serie comprese quelle uscite dalla
+  borsa, il legame copre il 97,2% dei mesi-società fra le 1.500 più scambiate). `o_a` e `c_a` vanno passati a `correggi()` di `ricerca/rettifiche.py`. Vale al posto di `legame.py`, `simboli_noti()` ed `elenco_titoli()`; i fondi si escludono ancora con un elenco proprio.
 * **Dal 31 dicembre 2026**: `dati/p176d_barre.parquet` non ha in tutto o in parte 31 società, soprattutto chi ha cambiato simbolo (FISV, MRSH, BNY, DOW, LLL, TTE…). Chi lo usa come base riempie i buchi come fa
   `ricerca/prova_272/completa.py` (barre già in casa: `dati/p272/giorni_mancanti.parquet`). Per i frazionamenti serve l'elenco vero: il salto fra prezzo grezzo e corretto prende anche gli scorpori (GE 2023, EXC 2022).
 * **Dal 30 dicembre 2026**: ad Alpaca mancano tre dividendi di SPY (18/3/2016, 15/6/2018 e, solo nell'elenco delle operazioni societarie, 20/12/2024: circa mezzo punto l'uno). Il rendimento totale dello SPY si

@@ -292,6 +292,8 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 272 | Comprare le azioni che salgono di notte e scendono di giorno più spesso del solito | no | B (14,6% l'anno come lo SPY, ma discesa −39,7% contro −33,7%) | non aperto |
 | 273 | Comprare le società che incassano sempre più soldi in anticipo dai clienti | no | D (20,8% contro 14,7% l'anno, un solo anno in perdita, ma discesa −42,5% contro −33,7%: rende di più rischiando di più, e la differenza può ancora essere caso) | non aperto |
 | 274 | Comprare le società che aumentano molto la spesa di ricerca | in corso | in calcolo | non aperto |
+| 275 | Comprare le società con brevetti simili a quelle appena salite | in corso | in calcolo | non aperto |
+| 276 | Comprare le società con più attività quando sono salite quelle che ne fanno una sola | in corso | in calcolo | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)
