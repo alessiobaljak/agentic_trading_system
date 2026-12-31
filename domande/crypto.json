@@ -1,19 +1,7 @@
 {
  "nota": "Le domande della sessione crypto per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md.",
- "aggiornato": "2026-12-31T11:25:00Z",
+ "aggiornato": "2026-12-31T16:26:00Z",
  "domande": [
-  {
-   "id": "eventi-2021",
-   "titolo": "Tolgo dal paper «Eventi», che nel 2021 ha perso l'1,2%?",
-   "del": "2026-12-31",
-   "testo": "È l'unica strategia crypto accesa con un anno in perdita. Poi ha guadagnato ogni anno: 6% nel 2022, 29% nel 2023, 77% nel 2024, 101% nel 2025, 4% nel 2026. È nata prima della regola «nessun anno in perdita».",
-   "consiglio": "Sì, toglila: la regola è la stessa che ho appena fatto applicare alla sessione stock, e quest'anno rende poco. Lo storico resta in Archivio.",
-   "seNo": "Resta accesa e te lo richiedo lunedì.",
-   "opzioni": [
-    "Sì, togli Eventi dal paper",
-    "No, Eventi resta accesa"
-   ]
-  },
   {
    "id": "nove-scelte",
    "titolo": "Vanno bene le nove regole per i casi limite del conto vero?",
@@ -78,6 +66,13 @@
  ],
  "daFareTitolo": "Prima di accendere il conto vero, quando lo decidi tu",
  "risposte": [
+  {
+   "id": "eventi-2021",
+   "titolo": "Tolgo dal paper «Eventi», che nel 2021 ha perso l'1,2%?",
+   "risposta": "No, Eventi resta accesa.",
+   "del": "2026-12-31",
+   "fatto": "Resta accesa. Il controllo sugli anni in perdita la conosce come tua eccezione."
+  },
   {
    "titolo": "Metto nel paper la vendita delle monete di tendenza?",
    "risposta": "Sì.",

@@ -79,8 +79,9 @@ def regole_prima(file: dict) -> dict:
 
 
 # {strategia: perché resta}: solo quelle che il proprietario ha deciso di tenere, con le sue parole, e quelle su cui ha una domanda aperta
-TENUTE_DA_LUI = {"224-insieme": "2022 −10,3%; «Ok solo queste 4», 31 dicembre 2026, 13:02 UTC, chat delle azioni (stock/STATO.md)"}
-IN_DOMANDA = {"paper_eventi": "2021 −1,2%, chiesto al proprietario il 31 dicembre 2026 (domande/crypto.json, `eventi-2021`)"}
+TENUTE_DA_LUI = {"paper_eventi": "2021 −1,2%; «No, Eventi resta accesa», 31 dicembre 2026, 12:30 UTC, dalla dashboard",
+                 "224-insieme": "2022 −10,3%; «Ok solo queste 4», 31 dicembre 2026, 13:02 UTC, chat delle azioni (stock/STATO.md)"}
+IN_DOMANDA: dict = {}
 
 
 def anni(serie: dict) -> dict:
