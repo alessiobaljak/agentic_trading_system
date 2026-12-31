@@ -88,6 +88,8 @@ non ammette frazioni, quindi una prova con tante posizioni corte dice quante non
   usato solo dopo la data `depositato`, e dove manca dalle voci di `ricerca/dati/conti/`; in `conti/` da soli mancano 300-650 società l'anno, anche grandi. Chi ha più classi di azioni può restare fuori: si dice quante sono.
 * **Due difetti degli elenchi di titoli, da gestire nella prova finché non sono corretti**: `elenco_titoli()` non ha le borse ARCA e BATS (i fondi vanno esclusi con un elenco proprio); `simboli_noti()` tiene nome vecchio e nuovo
   della stessa società (FB e META): deve contare una volta sola.
+* **Dal 31 dicembre 2026**: `dati/p176d_barre.parquet` non ha in tutto o in parte 31 società, soprattutto chi ha cambiato simbolo (FISV, MRSH, BNY, DOW, LLL, TTE…). Chi lo usa come base riempie i buchi come fa
+  `ricerca/prova_272/completa.py` (barre già in casa: `dati/p272/giorni_mancanti.parquet`). Per i frazionamenti serve l'elenco vero: il salto fra prezzo grezzo e corretto prende anche gli scorpori (GE 2023, EXC 2022).
 * **Dal 30 dicembre 2026**: ad Alpaca mancano tre dividendi di SPY (18/3/2016, 15/6/2018 e, solo nell'elenco delle operazioni societarie, 20/12/2024: circa mezzo punto l'uno). Il rendimento totale dello SPY si
   prende da Yahoo (`ricerca/dati/SPY.csv`). La chiusura delle barre giornaliere di Alpaca non è sempre quella d'asta (SPY 12/3/2020: 255,24 contro 248,11): chi usa le aste legge le aste.
 * **Dal 29 dicembre 2026**: le serie giornaliere salvate dalle prove 13 e 176 sono **senza** la commissione di 0,0043 $ per azione per lato. Chi le riusa prende quelle con la commissione in `ricerca/dati/p217/` (si rifanno con

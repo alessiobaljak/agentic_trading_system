@@ -13315,9 +13315,14 @@
   {
    "numero": 272,
    "nome": "Comprare le azioni che salgono di notte e scendono di giorno più spesso del solito",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "B (14,6% l'anno come lo SPY, ma discesa −39,7% contro −33,7%)",
+   "motivi": [
+    {
+     "lettera": "B",
+     "frase": "Non c'è proprio un vantaggio"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

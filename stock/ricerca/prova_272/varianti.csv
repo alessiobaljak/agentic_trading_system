@@ -1,0 +1,11 @@
+ora_utc,prova,variante,tipo,parametri,impronta,scala,commit,seme,giorni,totale_pct,annuo_pct,discesa_pct,sharpe_oltre_contanti,esito,note
+2026-12-31T02:36Z,272,V1,versione fissata,spy=1.0;lunghi=0.30;corti=0.30;n=50;prestito=0.03;debito=non_compensato,15fd1f47abaf,mensile,non letto,,1992,192.81,14.56,-39.65,0.627,non passa,"t 2.02; anni in perdita 2018 e 2022; meno dello SPY (194.08) con discesa peggiore"
+2026-12-31T02:36Z,272,V2,versione,spy=1.0;lunghi=0.30;corti=0.30;n=20;prestito=0.03;debito=non_compensato,69e09872c182,mensile,non letto,,1992,167.31,13.25,-37.67,0.593,non passa,"t 1.93; anni in perdita 2018 e 2022"
+2026-12-31T02:36Z,272,V3,versione,spy=0.7;lunghi=0.30;corti=0.0;n=50;prestito=0.03;debito=non_compensato,6aa44353e928,mensile,non letto,,1992,201.63,14.99,-34.77,0.721,non passa,"t 2.25; anni in perdita 2018 e 2022"
+2026-12-31T02:36Z,272,V1_prestito0,solo informazione,V1 con prestito 0,e79ad8e6ddf5,mensile,non letto,,1992,202.84,15.05,-39.63,0.647,informazione,fuori da esame e criterio
+2026-12-31T02:36Z,272,V2_prestito0,solo informazione,V2 con prestito 0,cb77efd96741,mensile,non letto,,1992,185.62,14.20,-37.65,0.634,informazione,fuori da esame e criterio
+2026-12-31T02:36Z,272,V3_prestito0,solo informazione,V3 con prestito 0 (non ha corti),46c0f40ce762,mensile,non letto,,1992,201.63,14.99,-34.77,0.721,informazione,uguale a V3
+2026-12-31T02:36Z,272,V1_compensato,solo informazione,V1 con debito compensato dal ricavato,45240826ecf7,mensile,non letto,,1992,214.82,15.61,-39.53,0.670,informazione,fuori da esame e criterio
+2026-12-31T02:36Z,272,V2_compensato,solo informazione,V2 con debito compensato dal ricavato,644264e0c5aa,mensile,non letto,,1992,203.70,15.09,-37.32,0.673,informazione,fuori da esame e criterio
+2026-12-31T02:36Z,272,V3_compensato,solo informazione,V3 con debito compensato (non ha corti),8d4688cb0824,mensile,non letto,,1992,201.63,14.99,-34.77,0.721,informazione,uguale a V3
+2026-12-31T02:36Z,272,caso,prova sul segnale rimescolato,giri=1000;n=50 per lato a caso;stesse spese di V1,6f7dadc023c1,mensile,non letto,272,1992,175.86 (mediana),,,,criterio 3 passato,"0 giri su 1000 passano il criterio 1; 148 fanno più dello SPY, nessuno ha discesa non peggiore"
