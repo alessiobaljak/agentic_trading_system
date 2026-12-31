@@ -51,3 +51,10 @@ Stesso codice (scelte di aprile 2025 e 2026): V1 più dello SPY con discesa non 
 
 ## Cosa la fa fallire
 Uno dei quattro punti; legame nomi-società sotto la soglia.
+
+## Nota della sessione (31 dicembre 2026, 12:40 UTC, nessun rendimento calcolato)
+* **Controllo dei legami.** Fra i primi 50 clienti di un anno ci sono associazioni, enti e società non quotate, che una società di borsa non possono averla: preso alla lettera il controllo non può passare in nessun anno (nel 2015 26 su 50)
+  e non misura quello che serve, cioè se i nomi delle società quotate vengono riconosciuti. Vale la lettura del punto 3 di `AMBIGUITA.md` (chiusa alle 10:05, prima del conto): le prime 50 fra le società quotate negli Stati Uniti. Tre condizioni:
+  l'elenco delle quotate di ogni anno si scrive **prima** di guardare chi è legato; i 45 su 50 si contano **sui legami automatici, senza la tabella a mano** (2015: 46); un anno solo sotto 45 ferma la prova. Nel rapporto si scrive anche il conto alla lettera.
+* **Gennaio-marzo 2016.** La scelta di aprile 2015 non si può fare (i prezzi cominciano il 4 gennaio 2016): tutte le versioni tengono lo SPY fino al 1° aprile 2016, V2 resta ferma. Accanto, come informazione, i numeri contati solo dal 1° aprile 2016.
+* **Vecchia Dow Chemical** (gennaio 2016 - agosto 2017): manca nel file comune dei prezzi. Prima dei rendimenti si calcola la sua intensità del 2015 e del 2016: se sarebbe fra le 50, la serie si scarica in `dati/p288/`; se no, si scrive e si va avanti.
