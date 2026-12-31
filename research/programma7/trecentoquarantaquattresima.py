@@ -358,9 +358,11 @@ def calcola(D: Dati):
     if not (c["cancello_conteggi"] and c["cancello_correlazione"]):
         raise SystemExit("un cancello non passa: nessun rendimento")
     tutto = {"cancello": c, "descrittive": descrittive(D, np.arange(GRIGLIA, ULTIMO_LUNEDI + 1, 7))}
+    m = RIS / "misure.json"                                         # un giro interrotto riprende dalle varianti già salvate
+    tutto |= {k: v for k, v in (json.loads(m.read_text()) if m.exists() else {}).items() if k in VARIANTI}
     f = prove.CARTELLA / f"{ID}.csv"
     gia = set(pd.read_csv(f).id_variante) if f.exists() else set()
-    for var in VARIANTI:
+    for var in [v for v in VARIANTI if v not in tutto]:
         parametri = dict(variante=var, settimane=SETTIMANE, min_settimane=MIN_SETTIMANE, monete=MONETE, tetto=TETTO,
                          dal="2021-01-04", al="2024-12-29")
         try:

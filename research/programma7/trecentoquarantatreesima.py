@@ -6,6 +6,8 @@ Uso (dalla radice del repo):  python3 -m research.programma7.trecentoquarantatre
 """
 from __future__ import annotations
 
+import contextlib
+import io
 import json
 import math
 import subprocess
@@ -128,7 +130,8 @@ def simula(pan: dict, S: dict, ore: dict, filtri: dict, variante: str, severo: b
     aperte: dict = {}
     ops, giorni, E_ore = [], [], []
     st = {k: 0 for k in ("sotto_minimo", "tetto_lordo", "cancellati_20", "gia_in_posizione", "senza_ore", "due_lati_stessa_ora",
-                         "ore_funding_stimato", "uscite_senza_candela")}
+                         "ore_funding_stimato", "uscite_senza_candela",
+                         "apertura_gia_oltre_acquisti", "apertura_gia_oltre_vendite")}
     lordo_max = 0.0
 
     def prezzo(j, t):
@@ -216,7 +219,8 @@ def simula(pan: dict, S: dict, ore: dict, filtri: dict, variante: str, severo: b
                     continue
                 d = ore[j]
                 o = d["O"][t - d["h0"]]
-                px = float(min(o, lim) if lato > 0 else max(o, lim)) if np.isfinite(o) else lim
+                px = lim                                                   # chiuso: sempre il prezzo dell'ordine
+                oltre = bool(o < lim if lato > 0 else o > lim)             # si conta soltanto
                 f = filtri.get(str(nomi[j]).split(sc.SUFFISSO_VECCHIO)[0], SENZA_FILTRO)
                 q = E00 / POSTI / lim                                     # L: quantita' fissata alle 00:00 al prezzo dell'ordine
                 if f["passo"] > 0:
@@ -227,6 +231,8 @@ def simula(pan: dict, S: dict, ore: dict, filtri: dict, variante: str, severo: b
                 if sum(p["q"] * p["px"] for p in aperte.values()) + q * px > E00 * (1 + 1e-9):
                     st["tetto_lordo"] += 1
                     continue
+                if oltre:
+                    st["apertura_gia_oltre_" + ("acquisti" if lato > 0 else "vendite")] += 1
                 c_in = q * px * MAKER
                 cassa -= c_in
                 cont["spese"] += c_in
@@ -340,13 +346,24 @@ def prova_inventata() -> None:
         assert not o.duplicated(["moneta", "ora_entrata"]).any()
         assert (o["lato"] > 0).all() == (v != "C")
         assert ("livello" in set(o["tipo"])) == (v == "B")
+        assert r["conti"]["apertura_gia_oltre_acquisti"] == 0 or len(acq)
         aperte = max(int(((o["ora_entrata"] <= h) & (o["ora_uscita"] > h)).sum()) for h in o["ora_entrata"])
         assert aperte <= POSTI
         acq = o[o["lato"] > 0]
         lim = S["pc"][acq["ora_entrata"].to_numpy() // 24 - pan["t0"], [pan["simboli"].index(s) for s in acq["moneta"]]]
-        assert (acq["entrata"].to_numpy() <= lim + 1e-12).all()
+        assert np.array_equal(acq["entrata"].to_numpy(), lim)
+        ven = o[o["lato"] < 0]
+        assert np.array_equal(ven["entrata"].to_numpy(), S["pv"][ven["ora_entrata"].to_numpy() // 24 - pan["t0"], [pan["simboli"].index(s) for s in ven["moneta"]]])
         sev = simula(pan, S, ore, {}, v, severo=True, primo=primo, ultimo=ultimo)
         assert (sev["operazioni"]["funding"] >= 0).all() and settimanale(d).size > 10 and m["totale"]["entrate"] == len(o)
+    buco = {j: dict(d) for j, d in ore.items()}
+    r = simula(pan, S, ore, {}, "A", primo=primo, ultimo=ultimo)
+    x = r["operazioni"].iloc[0]
+    j, k = pan["simboli"].index(x["moneta"]), int(x["ora_entrata"]) - ore[0]["h0"]
+    buco[j]["O"] = ore[j]["O"].copy()
+    buco[j]["O"][k] = x["entrata"] * 0.9
+    r2 = simula(pan, S, buco, {}, "A", primo=primo, ultimo=ultimo)
+    assert r2["operazioni"].iloc[0]["entrata"] == x["entrata"] and r2["conti"]["apertura_gia_oltre_acquisti"] == r["conti"]["apertura_gia_oltre_acquisti"] + 1
     print("prove su dati inventati: tutte superate")
 
 
@@ -419,7 +436,9 @@ def cancello() -> None:
         print("orario", k, [orari[a][k] for a in orari])
 
 
-def calcolo() -> None:
+def calcolo(completa: bool = False) -> None:
+    """``completa``: dopo l'interruzione del primo giro (limite di tempo durante C): A e B, gia' registrate, si rifanno identiche solo per le
+    misure (controllo contro i file salvati, niente esame ne' registro); C si calcola e si registra."""
     from research.programma6 import asticella as ast
     if "Chiuso prima del calcolo" not in REGOLE.read_text():
         raise SystemExit("le ambiguita' non sono chiuse nel file di regole: nessun rendimento")
@@ -435,13 +454,21 @@ def calcolo() -> None:
         try:
             r = simula(pan, S, ore, filtri, v)
             sev = simula(pan, S, ore, filtri, v, severo=True)
+            if completa and v != "C":
+                prima = pd.read_csv(RIS / f"giorni_{v}.csv.gz", index_col=0)
+                assert np.allclose(prima["netto"], r["giorni"]["netto"], atol=1e-12, rtol=0), "A e B non identiche al primo giro"
+                reg = pd.read_csv(prove.CARTELLA / f"{ID}.csv")
+                m1 = json.loads(reg[reg["id_variante"] == v].iloc[-1]["misure"])
+                tutto[v] = {"esame": {k: m1[k] for k in ("t", "probabilita")}, "misure": misure(r), "severo": misure(sev)}
+                continue
             vault.controlla_serie(r["giorni"]["netto"], "giorni")
             w = settimanale(r["giorni"])
             vault.controlla_serie(w, "settimane")
             r["giorni"].to_csv(RIS / f"giorni_{v}.csv.gz")
-            r["operazioni"].to_csv(RIS / f"operazioni_{v}.csv.gz", index=False)
+            r["operazioni"].assign(giorno_uscita=r["operazioni"]["ora_uscita"] // 24).set_index("giorno_uscita").to_csv(RIS / f"operazioni_{v}.csv.gz")     # il giorno davanti: `tests/test_vault.py` controlla che non si vada oltre il 2024
             w.rename("netto").to_csv(RIS / f"settimane_{v}.csv.gz")
-            e = ast.esame({f"343 {v}": w}, [f"343 {v}"])["candidate"][f"343 {v}"]["in_vigore"]   # L: solo «in_vigore»
+            with contextlib.redirect_stdout(io.StringIO()):                                       # niente di altre serie a schermo
+                e = ast.esame({f"343 {v}": w}, [f"343 {v}"])["candidate"][f"343 {v}"]["in_vigore"]   # solo «in_vigore»
             ms = misure(r)
             tutto[v] = {"esame": e, "misure": ms, "severo": misure(sev)}
             prove.registra(ID, v, par, SCALA, len(r["operazioni"]), {**ms["totale"], "t": e["t"], "probabilita": e["probabilita"]},
@@ -455,4 +482,4 @@ def calcolo() -> None:
 
 
 if __name__ == "__main__":
-    {"prove": prova_inventata, "cancello": cancello, "calcolo": calcolo}[sys.argv[1]]()
+    {"prove": prova_inventata, "cancello": cancello, "calcolo": calcolo, "completa": lambda: calcolo(True)}[sys.argv[1]]()

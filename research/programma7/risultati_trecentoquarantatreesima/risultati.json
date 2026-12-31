@@ -1,0 +1,1530 @@
+{
+ "A": {
+  "esame": {
+   "t": 1.3946931606900768,
+   "probabilita": 0.9221263448615541
+  },
+  "misure": {
+   "totale": {
+    "netto_somma": 0.6572431365891994,
+    "netto_composto": 0.7034962711472601,
+    "lordo": 0.6942672623629582,
+    "spese": 0.06308407053930576,
+    "funding": -0.026059944765546336,
+    "entrate": 1425,
+    "durata_media_ore": 23.983859649122806,
+    "quota_vinte": 0.5529824561403509,
+    "vincita_media": 0.06573920821841793,
+    "perdita_media": -0.05930242897803994,
+    "uscite": {
+     "tempo": 1424,
+     "fine_periodo": 1
+    },
+    "acquisti": 1425,
+    "vendite": 0,
+    "costo_medio": 0.0009009885716633381,
+    "peggiori": [
+     {
+      "moneta": "REEFUSDT",
+      "ora_entrata": 480273,
+      "netto": -0.3997160158483094
+     },
+     {
+      "moneta": "PEOPLEUSDT",
+      "ora_entrata": 477799,
+      "netto": -0.3228025471476467
+     },
+     {
+      "moneta": "TRBUSDT",
+      "ora_entrata": 461626,
+      "netto": -0.32053584717741085
+     },
+     {
+      "moneta": "ALGOUSDT",
+      "ora_entrata": 458959,
+      "netto": -0.2856916676641342
+     },
+     {
+      "moneta": "ZECUSDT",
+      "ora_entrata": 450388,
+      "netto": -0.27513219965920827
+     }
+    ],
+    "sharpe_365": 0.6603174646277474,
+    "discesa_giornaliera": -0.3127286233677631,
+    "discesa_oraria": -0.3324106822408254,
+    "capitale_finale": 1703.496271147262,
+    "quota_primi_10_giorni": 1.3879802874548923
+   },
+   "per_anno": {
+    "2021": {
+     "netto_somma": 0.7885158401593239,
+     "netto_composto": 1.038160021662534,
+     "lordo": 0.7944630267803525,
+     "spese": 0.01319426804659099,
+     "funding": -0.007247081425562983,
+     "entrate": 297,
+     "durata_media_ore": 24.0,
+     "quota_vinte": 0.6599326599326599,
+     "vincita_media": 0.12145702864856568,
+     "perdita_media": -0.07084148089083661,
+     "uscite": {
+      "tempo": 297
+     },
+     "acquisti": 297,
+     "vendite": 0,
+     "costo_medio": 0.0009339691158603657,
+     "peggiori": [
+      {
+       "moneta": "ZECUSDT",
+       "ora_entrata": 450388,
+       "netto": -0.27513219965920827
+      },
+      {
+       "moneta": "DENTUSDT",
+       "ora_entrata": 450388,
+       "netto": -0.2665351846188416
+      },
+      {
+       "moneta": "ONTUSDT",
+       "ora_entrata": 450388,
+       "netto": -0.22753598211997159
+      },
+      {
+       "moneta": "TRXUSDT",
+       "ora_entrata": 450388,
+       "netto": -0.2254487996688822
+      },
+      {
+       "moneta": "CHZUSDT",
+       "ora_entrata": 450388,
+       "netto": -0.21308617626399967
+      }
+     ]
+    },
+    "2022": {
+     "netto_somma": -0.20118569372861916,
+     "netto_composto": -0.20478445961957137,
+     "lordo": -0.19872015455397782,
+     "spese": 0.019476006387278644,
+     "funding": -0.017010467212639446,
+     "entrate": 443,
+     "durata_media_ore": 24.0,
+     "quota_vinte": 0.5033860045146726,
+     "vincita_media": 0.04316029094591379,
+     "perdita_media": -0.06288174048578159,
+     "uscite": {
+      "tempo": 443
+     },
+     "acquisti": 443,
+     "vendite": 0,
+     "costo_medio": 0.0008863564908709839,
+     "peggiori": [
+      {
+       "moneta": "TRBUSDT",
+       "ora_entrata": 461626,
+       "netto": -0.32053584717741085
+      },
+      {
+       "moneta": "ALGOUSDT",
+       "ora_entrata": 458959,
+       "netto": -0.2856916676641342
+      },
+      {
+       "moneta": "RSRUSDT",
+       "ora_entrata": 463313,
+       "netto": -0.22732487900343834
+      },
+      {
+       "moneta": "CRVUSDT",
+       "ora_entrata": 463314,
+       "netto": -0.22342086685583312
+      },
+      {
+       "moneta": "NEARUSDT",
+       "ora_entrata": 463314,
+       "netto": -0.19828216117424244
+      }
+     ]
+    },
+    "2023": {
+     "netto_somma": 0.047146100227992815,
+     "netto_composto": 0.04170780752667658,
+     "lordo": 0.058767666686332855,
+     "spese": 0.0148628281860072,
+     "funding": -0.003241261727664888,
+     "entrate": 333,
+     "durata_media_ore": 24.0,
+     "quota_vinte": 0.5735735735735735,
+     "vincita_media": 0.035159673791237266,
+     "perdita_media": -0.040770104778094875,
+     "uscite": {
+      "tempo": 333
+     },
+     "acquisti": 333,
+     "vendite": 0,
+     "costo_medio": 0.0008970066535851496,
+     "peggiori": [
+      {
+       "moneta": "SANDUSDT",
+       "ora_entrata": 468427,
+       "netto": -0.20087220579953502
+      },
+      {
+       "moneta": "TOMOUSDT",
+       "ora_entrata": 470233,
+       "netto": -0.18299828669923784
+      },
+      {
+       "moneta": "AGIXUSDT",
+       "ora_entrata": 468433,
+       "netto": -0.17301731654313526
+      },
+      {
+       "moneta": "DYDXUSDT",
+       "ora_entrata": 468433,
+       "netto": -0.16406144734948433
+      },
+      {
+       "moneta": "APEUSDT",
+       "ora_entrata": 468432,
+       "netto": -0.16405143140781694
+      }
+     ]
+    },
+    "2024": {
+     "netto_somma": 0.02276688993050191,
+     "netto_composto": 0.008955775745286498,
+     "lordo": 0.03975672345025061,
+     "spese": 0.015550967919428933,
+     "funding": 0.0014388656003209836,
+     "entrate": 352,
+     "durata_media_ore": 23.93465909090909,
+     "quota_vinte": 0.5056818181818182,
+     "vincita_media": 0.06548694317937849,
+     "perdita_media": -0.06320298795215819,
+     "uscite": {
+      "tempo": 351,
+      "fine_periodo": 1
+     },
+     "acquisti": 352,
+     "vendite": 0,
+     "costo_medio": 0.0008953430287216694,
+     "peggiori": [
+      {
+       "moneta": "REEFUSDT",
+       "ora_entrata": 480273,
+       "netto": -0.3997160158483094
+      },
+      {
+       "moneta": "PEOPLEUSDT",
+       "ora_entrata": 477799,
+       "netto": -0.3228025471476467
+      },
+      {
+       "moneta": "PNUTUSDT",
+       "ora_entrata": 481820,
+       "netto": -0.261958692185008
+      },
+      {
+       "moneta": "FRONTUSDT",
+       "ora_entrata": 475817,
+       "netto": -0.21421594597266144
+      },
+      {
+       "moneta": "1000SATSUSDT",
+       "ora_entrata": 477815,
+       "netto": -0.19706893295378833
+      }
+     ]
+    }
+   },
+   "conti": {
+    "sotto_minimo": 4,
+    "tetto_lordo": 3,
+    "cancellati_20": 57,
+    "gia_in_posizione": 0,
+    "senza_ore": 38,
+    "due_lati_stessa_ora": 0,
+    "ore_funding_stimato": 336,
+    "uscite_senza_candela": 0,
+    "apertura_gia_oltre_acquisti": 0,
+    "apertura_gia_oltre_vendite": 0,
+    "lordo_massimo_sul_conto": 1.017014506408482
+   }
+  },
+  "severo": {
+   "totale": {
+    "netto_somma": 0.5387645981809274,
+    "netto_composto": 0.5137250547792367,
+    "lordo": 0.61352051502335,
+    "spese": 0.06085399464253611,
+    "funding": 0.013901922199892024,
+    "entrate": 1375,
+    "durata_media_ore": 24.0,
+    "quota_vinte": 0.5418181818181819,
+    "vincita_media": 0.06657801954144824,
+    "perdita_media": -0.06047232668609616,
+    "uscite": {
+     "tempo": 1375
+    },
+    "acquisti": 1375,
+    "vendite": 0,
+    "costo_medio": 0.0009006628000394587,
+    "peggiori": [
+     {
+      "moneta": "REEFUSDT",
+      "ora_entrata": 480273,
+      "netto": -0.4273447249266861
+     },
+     {
+      "moneta": "PEOPLEUSDT",
+      "ora_entrata": 477799,
+      "netto": -0.3228145055487912
+     },
+     {
+      "moneta": "TRBUSDT",
+      "ora_entrata": 461626,
+      "netto": -0.32113650492397877
+     },
+     {
+      "moneta": "ALGOUSDT",
+      "ora_entrata": 458959,
+      "netto": -0.28606839083385643
+     },
+     {
+      "moneta": "ZECUSDT",
+      "ora_entrata": 450388,
+      "netto": -0.27880867430560075
+     }
+    ],
+    "sharpe_365": 0.5425928063250324,
+    "discesa_giornaliera": -0.35475801199409784,
+    "discesa_oraria": -0.37268813993163386,
+    "capitale_finale": 1513.7250547792328,
+    "quota_primi_10_giorni": 1.6846391097397713
+   },
+   "per_anno": {
+    "2021": {
+     "netto_somma": 0.7620875309409343,
+     "netto_composto": 0.9850270380052024,
+     "lordo": 0.7796674570954952,
+     "spese": 0.012885361409215292,
+     "funding": 0.004694564745345954,
+     "entrate": 290,
+     "durata_media_ore": 24.0,
+     "quota_vinte": 0.6551724137931034,
+     "vincita_media": 0.1224477898451689,
+     "perdita_media": -0.07250634665695667,
+     "uscite": {
+      "tempo": 290
+     },
+     "acquisti": 290,
+     "vendite": 0,
+     "costo_medio": 0.0009345521191951897,
+     "peggiori": [
+      {
+       "moneta": "ZECUSDT",
+       "ora_entrata": 450388,
+       "netto": -0.27880867430560075
+      },
+      {
+       "moneta": "DENTUSDT",
+       "ora_entrata": 450388,
+       "netto": -0.2724694595438924
+      },
+      {
+       "moneta": "ONTUSDT",
+       "ora_entrata": 450388,
+       "netto": -0.23427620062461396
+      },
+      {
+       "moneta": "TRXUSDT",
+       "ora_entrata": 450388,
+       "netto": -0.2293148337950802
+      },
+      {
+       "moneta": "CHZUSDT",
+       "ora_entrata": 450388,
+       "netto": -0.2210802633135282
+      }
+     ]
+    },
+    "2022": {
+     "netto_somma": -0.24576581593314595,
+     "netto_composto": -0.23902948893756237,
+     "lordo": -0.22548716745326836,
+     "spese": 0.018626088820070205,
+     "funding": 0.0016525596598088812,
+     "entrate": 424,
+     "durata_media_ore": 24.0,
+     "quota_vinte": 0.4882075471698113,
+     "vincita_media": 0.04257825293185829,
+     "perdita_media": -0.06402512724581397,
+     "uscite": {
+      "tempo": 424
+     },
+     "acquisti": 424,
+     "vendite": 0,
+     "costo_medio": 0.0008851420904140687,
+     "peggiori": [
+      {
+       "moneta": "TRBUSDT",
+       "ora_entrata": 461626,
+       "netto": -0.32113650492397877
+      },
+      {
+       "moneta": "ALGOUSDT",
+       "ora_entrata": 458959,
+       "netto": -0.28606839083385643
+      },
+      {
+       "moneta": "THETAUSDT",
+       "ora_entrata": 456332,
+       "netto": -0.27293711798078807
+      },
+      {
+       "moneta": "RSRUSDT",
+       "ora_entrata": 463313,
+       "netto": -0.22811154935599384
+      },
+      {
+       "moneta": "CRVUSDT",
+       "ora_entrata": 463314,
+       "netto": -0.22709875950380146
+      }
+     ]
+    },
+    "2023": {
+     "netto_somma": 0.014108374271348811,
+     "netto_composto": 0.007880491230217501,
+     "lordo": 0.030886287121184824,
+     "spese": 0.014298583794856533,
+     "funding": 0.0024793290549786733,
+     "entrate": 321,
+     "durata_media_ore": 24.0,
+     "quota_vinte": 0.5607476635514018,
+     "vincita_media": 0.03462227629814928,
+     "perdita_media": -0.04225647182179923,
+     "uscite": {
+      "tempo": 321
+     },
+     "acquisti": 321,
+     "vendite": 0,
+     "costo_medio": 0.0008963360404746543,
+     "peggiori": [
+      {
+       "moneta": "SANDUSDT",
+       "ora_entrata": 468427,
+       "netto": -0.2010642046522757
+      },
+      {
+       "moneta": "TOMOUSDT",
+       "ora_entrata": 470233,
+       "netto": -0.18376395373951077
+      },
+      {
+       "moneta": "APEUSDT",
+       "ora_entrata": 468433,
+       "netto": -0.17566068721964484
+      },
+      {
+       "moneta": "AGIXUSDT",
+       "ora_entrata": 468433,
+       "netto": -0.1734542983915697
+      },
+      {
+       "moneta": "DYDXUSDT",
+       "ora_entrata": 468433,
+       "netto": -0.16445377788438478
+      }
+     ]
+    },
+    "2024": {
+     "netto_somma": 0.008334508901790216,
+     "netto_composto": -0.005731441025024431,
+     "lordo": 0.028453938259938333,
+     "spese": 0.015043960618394078,
+     "funding": 0.005075468739758516,
+     "entrate": 340,
+     "durata_media_ore": 24.0,
+     "quota_vinte": 0.49411764705882355,
+     "vincita_media": 0.06720140712640069,
+     "perdita_media": -0.06392625585656743,
+     "uscite": {
+      "tempo": 340
+     },
+     "acquisti": 340,
+     "vendite": 0,
+     "costo_medio": 0.0008951974122344752,
+     "peggiori": [
+      {
+       "moneta": "REEFUSDT",
+       "ora_entrata": 480273,
+       "netto": -0.4273447249266861
+      },
+      {
+       "moneta": "PEOPLEUSDT",
+       "ora_entrata": 477799,
+       "netto": -0.3228145055487912
+      },
+      {
+       "moneta": "PNUTUSDT",
+       "ora_entrata": 481820,
+       "netto": -0.26195869218500795
+      },
+      {
+       "moneta": "FRONTUSDT",
+       "ora_entrata": 475817,
+       "netto": -0.21421594597266144
+      },
+      {
+       "moneta": "1000SATSUSDT",
+       "ora_entrata": 477815,
+       "netto": -0.197348836802401
+      }
+     ]
+    }
+   },
+   "conti": {
+    "sotto_minimo": 4,
+    "tetto_lordo": 3,
+    "cancellati_20": 54,
+    "gia_in_posizione": 0,
+    "senza_ore": 38,
+    "due_lati_stessa_ora": 0,
+    "ore_funding_stimato": 312,
+    "uscite_senza_candela": 0,
+    "apertura_gia_oltre_acquisti": 2,
+    "apertura_gia_oltre_vendite": 0,
+    "lordo_massimo_sul_conto": 1.0114047297502677
+   }
+  }
+ },
+ "B": {
+  "esame": {
+   "t": -1.4383402317186296,
+   "probabilita": 0.03140365095244749
+  },
+  "misure": {
+   "totale": {
+    "netto_somma": -0.18545237580842644,
+    "netto_composto": -0.17942849670054106,
+    "lordo": -0.16460677380482625,
+    "spese": 0.03331511679937367,
+    "funding": -0.012469514795776591,
+    "entrate": 1431,
+    "durata_media_ore": 6.085953878406708,
+    "quota_vinte": 0.8413696715583509,
+    "vincita_media": 0.009751201669824532,
+    "perdita_media": -0.06835419313231239,
+    "uscite": {
+     "livello": 1196,
+     "tempo": 235
+    },
+    "acquisti": 1431,
+    "vendite": 0,
+    "costo_medio": 0.0004755136611865373,
+    "peggiori": [
+     {
+      "moneta": "TRBUSDT",
+      "ora_entrata": 461626,
+      "netto": -0.32053584717741085
+     },
+     {
+      "moneta": "ZECUSDT",
+      "ora_entrata": 450388,
+      "netto": -0.27513219965920827
+     },
+     {
+      "moneta": "DENTUSDT",
+      "ora_entrata": 450388,
+      "netto": -0.2665351846188416
+     },
+     {
+      "moneta": "PNUTUSDT",
+      "ora_entrata": 481820,
+      "netto": -0.261958692185008
+     },
+     {
+      "moneta": "TRXUSDT",
+      "ora_entrata": 450388,
+      "netto": -0.22544879966888215
+     }
+    ],
+    "sharpe_365": -0.6006149595158007,
+    "discesa_giornaliera": -0.21357003042614076,
+    "discesa_oraria": -0.25380146935287073,
+    "capitale_finale": 820.5715032994594,
+    "quota_primi_10_giorni": null
+   },
+   "per_anno": {
+    "2021": {
+     "netto_somma": 0.020492043628890566,
+     "netto_composto": 0.015573416899836934,
+     "lordo": 0.023973335376941268,
+     "spese": 0.006283038334227639,
+     "funding": -0.0028017465861773405,
+     "entrate": 302,
+     "durata_media_ore": 3.4735099337748343,
+     "quota_vinte": 0.9271523178807947,
+     "vincita_media": 0.00971317849659339,
+     "perdita_media": -0.10179260133595557,
+     "uscite": {
+      "livello": 279,
+      "tempo": 23
+     },
+     "acquisti": 302,
+     "vendite": 0,
+     "costo_medio": 0.0004346980985267768,
+     "peggiori": [
+      {
+       "moneta": "ZECUSDT",
+       "ora_entrata": 450388,
+       "netto": -0.27513219965920827
+      },
+      {
+       "moneta": "DENTUSDT",
+       "ora_entrata": 450388,
+       "netto": -0.2665351846188416
+      },
+      {
+       "moneta": "TRXUSDT",
+       "ora_entrata": 450388,
+       "netto": -0.22544879966888215
+      },
+      {
+       "moneta": "SRMUSDT",
+       "ora_entrata": 450395,
+       "netto": -0.17959393101560292
+      },
+      {
+       "moneta": "CHZUSDT",
+       "ora_entrata": 455155,
+       "netto": -0.17436473580033007
+      }
+     ]
+    },
+    "2022": {
+     "netto_somma": -0.09130639677160868,
+     "netto_composto": -0.09028404338944951,
+     "lordo": -0.08891932975418797,
+     "spese": 0.0105565882497624,
+     "funding": -0.008169521232342783,
+     "entrate": 443,
+     "durata_media_ore": 6.986455981941309,
+     "quota_vinte": 0.8126410835214447,
+     "vincita_media": 0.009927229904005064,
+     "perdita_media": -0.06643586603136507,
+     "uscite": {
+      "livello": 360,
+      "tempo": 83
+     },
+     "acquisti": 443,
+     "vendite": 0,
+     "costo_medio": 0.00048509040623525467,
+     "peggiori": [
+      {
+       "moneta": "TRBUSDT",
+       "ora_entrata": 461626,
+       "netto": -0.32053584717741085
+      },
+      {
+       "moneta": "CRVUSDT",
+       "ora_entrata": 463314,
+       "netto": -0.22342086685583315
+      },
+      {
+       "moneta": "NEARUSDT",
+       "ora_entrata": 463314,
+       "netto": -0.19828216117424244
+      },
+      {
+       "moneta": "AXSUSDT",
+       "ora_entrata": 463315,
+       "netto": -0.18083892862448006
+      },
+      {
+       "moneta": "FLMUSDT",
+       "ora_entrata": 461350,
+       "netto": -0.14655400281830652
+      }
+     ]
+    },
+    "2023": {
+     "netto_somma": -0.008853171825590644,
+     "netto_composto": -0.010527816485900843,
+     "lordo": -0.002636184227520072,
+     "spese": 0.008211801024773504,
+     "funding": -0.001994813426704773,
+     "entrate": 337,
+     "durata_media_ore": 6.928783382789318,
+     "quota_vinte": 0.8219584569732937,
+     "vincita_media": 0.009687071954417337,
+     "perdita_media": -0.04823791255516056,
+     "uscite": {
+      "livello": 272,
+      "tempo": 65
+     },
+     "acquisti": 337,
+     "vendite": 0,
+     "costo_medio": 0.0004916032235723142,
+     "peggiori": [
+      {
+       "moneta": "SANDUSDT",
+       "ora_entrata": 468427,
+       "netto": -0.20087220579953505
+      },
+      {
+       "moneta": "AGIXUSDT",
+       "ora_entrata": 468433,
+       "netto": -0.17301731654313524
+      },
+      {
+       "moneta": "EOSUSDT",
+       "ora_entrata": 468436,
+       "netto": -0.14551680694319435
+      },
+      {
+       "moneta": "CFXUSDT",
+       "ora_entrata": 468435,
+       "netto": -0.1441412774382078
+      },
+      {
+       "moneta": "APEUSDT",
+       "ora_entrata": 466198,
+       "netto": -0.1263218920596695
+      }
+     ]
+    },
+    "2024": {
+     "netto_somma": -0.10578485084011768,
+     "netto_composto": -0.10237341985556936,
+     "lordo": -0.09702459520005949,
+     "spese": 0.00826368919061012,
+     "funding": 0.0004965664494483059,
+     "entrate": 349,
+     "durata_media_ore": 6.389684813753582,
+     "quota_vinte": 0.8223495702005731,
+     "vincita_media": 0.009629390712916937,
+     "perdita_media": -0.07852440286662833,
+     "uscite": {
+      "livello": 285,
+      "tempo": 64
+     },
+     "acquisti": 349,
+     "vendite": 0,
+     "costo_medio": 0.00048314007764114813,
+     "peggiori": [
+      {
+       "moneta": "PNUTUSDT",
+       "ora_entrata": 481820,
+       "netto": -0.261958692185008
+      },
+      {
+       "moneta": "FRONTUSDT",
+       "ora_entrata": 475817,
+       "netto": -0.2142159459726615
+      },
+      {
+       "moneta": "1000SATSUSDT",
+       "ora_entrata": 477815,
+       "netto": -0.19706893295378838
+      },
+      {
+       "moneta": "AEVOUSDT",
+       "ora_entrata": 475807,
+       "netto": -0.1901330322440258
+      },
+      {
+       "moneta": "OPUSDT",
+       "ora_entrata": 475817,
+       "netto": -0.18352058125110757
+      }
+     ]
+    }
+   },
+   "conti": {
+    "sotto_minimo": 45,
+    "tetto_lordo": 0,
+    "cancellati_20": 13,
+    "gia_in_posizione": 0,
+    "senza_ore": 38,
+    "due_lati_stessa_ora": 0,
+    "ore_funding_stimato": 21,
+    "uscite_senza_candela": 0,
+    "apertura_gia_oltre_acquisti": 0,
+    "apertura_gia_oltre_vendite": 0,
+    "lordo_massimo_sul_conto": 0.995411476904779
+   }
+  },
+  "severo": {
+   "totale": {
+    "netto_somma": -0.2741818533428919,
+    "netto_composto": -0.24994487357778006,
+    "lordo": -0.23900263974559122,
+    "spese": 0.032551118421614234,
+    "funding": 0.0026280951756860985,
+    "entrate": 1378,
+    "durata_media_ore": 6.582728592162554,
+    "quota_vinte": 0.8265602322206096,
+    "vincita_media": 0.009636125322771092,
+    "perdita_media": -0.06901809039631238,
+    "uscite": {
+     "livello": 1131,
+     "tempo": 247
+    },
+    "acquisti": 1378,
+    "vendite": 0,
+    "costo_medio": 0.0004822072754960253,
+    "peggiori": [
+     {
+      "moneta": "TRBUSDT",
+      "ora_entrata": 461626,
+      "netto": -0.3211365049239788
+     },
+     {
+      "moneta": "ZECUSDT",
+      "ora_entrata": 450388,
+      "netto": -0.27880867430560075
+     },
+     {
+      "moneta": "DENTUSDT",
+      "ora_entrata": 450388,
+      "netto": -0.27246945954389246
+     },
+     {
+      "moneta": "PNUTUSDT",
+      "ora_entrata": 481820,
+      "netto": -0.261958692185008
+     },
+     {
+      "moneta": "TRXUSDT",
+      "ora_entrata": 450388,
+      "netto": -0.2293148337950802
+     }
+    ],
+    "sharpe_365": -0.8511156040104737,
+    "discesa_giornaliera": -0.27264996433626987,
+    "discesa_oraria": -0.3141758476451313,
+    "capitale_finale": 750.0551264222194,
+    "quota_primi_10_giorni": null
+   },
+   "per_anno": {
+    "2021": {
+     "netto_somma": 0.007184872939981379,
+     "netto_composto": 0.002006235859993266,
+     "lordo": 0.014083180991963144,
+     "spese": 0.006215962934726502,
+     "funding": 0.0006823451172553961,
+     "entrate": 296,
+     "durata_media_ore": 3.77027027027027,
+     "quota_vinte": 0.918918918918919,
+     "vincita_media": 0.009648161581326163,
+     "perdita_media": -0.10057451094043579,
+     "uscite": {
+      "livello": 271,
+      "tempo": 25
+     },
+     "acquisti": 296,
+     "vendite": 0,
+     "costo_medio": 0.00043844330023826654,
+     "peggiori": [
+      {
+       "moneta": "ZECUSDT",
+       "ora_entrata": 450388,
+       "netto": -0.27880867430560075
+      },
+      {
+       "moneta": "DENTUSDT",
+       "ora_entrata": 450388,
+       "netto": -0.27246945954389246
+      },
+      {
+       "moneta": "TRXUSDT",
+       "ora_entrata": 450388,
+       "netto": -0.2293148337950802
+      },
+      {
+       "moneta": "SRMUSDT",
+       "ora_entrata": 450395,
+       "netto": -0.18790744194990627
+      },
+      {
+       "moneta": "CHZUSDT",
+       "ora_entrata": 455155,
+       "netto": -0.17521955814756482
+      }
+     ]
+    },
+    "2022": {
+     "netto_somma": -0.12972684829624137,
+     "netto_composto": -0.12484263073682422,
+     "lordo": -0.11912529671569548,
+     "spese": 0.010233285186568337,
+     "funding": 0.00036826639397747913,
+     "entrate": 422,
+     "durata_media_ore": 7.5829383886255926,
+     "quota_vinte": 0.7938388625592417,
+     "vincita_media": 0.0096911799452535,
+     "perdita_media": -0.06825428577793612,
+     "uscite": {
+      "livello": 335,
+      "tempo": 87
+     },
+     "acquisti": 422,
+     "vendite": 0,
+     "costo_medio": 0.0004931803854992344,
+     "peggiori": [
+      {
+       "moneta": "TRBUSDT",
+       "ora_entrata": 461626,
+       "netto": -0.3211365049239788
+      },
+      {
+       "moneta": "CRVUSDT",
+       "ora_entrata": 463314,
+       "netto": -0.22709875950380143
+      },
+      {
+       "moneta": "NEARUSDT",
+       "ora_entrata": 463314,
+       "netto": -0.20122016488413547
+      },
+      {
+       "moneta": "AXSUSDT",
+       "ora_entrata": 463315,
+       "netto": -0.18254142899584072
+      },
+      {
+       "moneta": "XRPUSDT",
+       "ora_entrata": 463314,
+       "netto": -0.1445452612752946
+      }
+     ]
+    },
+    "2023": {
+     "netto_somma": -0.024538120146175957,
+     "netto_composto": -0.02593298099185337,
+     "lordo": -0.015985883500173766,
+     "spese": 0.008017109233895044,
+     "funding": 0.0005351274121078948,
+     "entrate": 325,
+     "durata_media_ore": 7.403076923076923,
+     "quota_vinte": 0.8061538461538461,
+     "vincita_media": 0.009585657777476537,
+     "perdita_media": -0.04824195131531957,
+     "uscite": {
+      "livello": 258,
+      "tempo": 67
+     },
+     "acquisti": 325,
+     "vendite": 0,
+     "costo_medio": 0.0004976999287435048,
+     "peggiori": [
+      {
+       "moneta": "SANDUSDT",
+       "ora_entrata": 468427,
+       "netto": -0.20106420465227567
+      },
+      {
+       "moneta": "AGIXUSDT",
+       "ora_entrata": 468433,
+       "netto": -0.1734542983915697
+      },
+      {
+       "moneta": "EOSUSDT",
+       "ora_entrata": 468436,
+       "netto": -0.14696230123012302
+      },
+      {
+       "moneta": "CFXUSDT",
+       "ora_entrata": 468435,
+       "netto": -0.14430275175524176
+      },
+      {
+       "moneta": "APEUSDT",
+       "ora_entrata": 466198,
+       "netto": -0.12806581042210183
+      }
+     ]
+    },
+    "2024": {
+     "netto_somma": -0.12710175784045596,
+     "netto_composto": -0.1218923383662659,
+     "lordo": -0.11797464052168513,
+     "spese": 0.008084761066424351,
+     "funding": 0.0010423562523453284,
+     "entrate": 335,
+     "durata_media_ore": 7.011940298507462,
+     "quota_vinte": 0.8059701492537313,
+     "vincita_media": 0.009604663604284375,
+     "perdita_media": -0.07852568533234802,
+     "uscite": {
+      "livello": 267,
+      "tempo": 68
+     },
+     "acquisti": 335,
+     "vendite": 0,
+     "costo_medio": 0.0004920233111662091,
+     "peggiori": [
+      {
+       "moneta": "PNUTUSDT",
+       "ora_entrata": 481820,
+       "netto": -0.261958692185008
+      },
+      {
+       "moneta": "FRONTUSDT",
+       "ora_entrata": 475817,
+       "netto": -0.21421594597266144
+      },
+      {
+       "moneta": "1000SATSUSDT",
+       "ora_entrata": 477815,
+       "netto": -0.19734883680240106
+      },
+      {
+       "moneta": "AEVOUSDT",
+       "ora_entrata": 475807,
+       "netto": -0.192744965954243
+      },
+      {
+       "moneta": "OPUSDT",
+       "ora_entrata": 475817,
+       "netto": -0.18352058125110754
+      }
+     ]
+    }
+   },
+   "conti": {
+    "sotto_minimo": 46,
+    "tetto_lordo": 0,
+    "cancellati_20": 12,
+    "gia_in_posizione": 0,
+    "senza_ore": 38,
+    "due_lati_stessa_ora": 0,
+    "ore_funding_stimato": 21,
+    "uscite_senza_candela": 0,
+    "apertura_gia_oltre_acquisti": 2,
+    "apertura_gia_oltre_vendite": 0,
+    "lordo_massimo_sul_conto": 0.9956125404197674
+   }
+  }
+ },
+ "C": {
+  "esame": {
+   "probabilita": 0.23272407309447357,
+   "t": -0.7024444536336883,
+   "settimane_efficaci": 220,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 1.0554074940164964,
+   "ritardi": 4,
+   "t_semplice": -0.6837571817937792,
+   "altre_prove": "non contano (29 dicembre 2026)",
+   "per_anno": {
+    "2021": 0.03693855829777659,
+    "2022": -0.2783248094201043,
+    "2023": -0.058999841206154424,
+    "2024": -0.07992684667805561
+   },
+   "ogni_anno_positivo": false,
+   "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2022,2023,2024; t robusto -0.70 sotto 3; probabilita' che non sia fortuna 0.23 sotto 0,80"
+  },
+  "misure": {
+   "totale": {
+    "netto_somma": -0.40091991698546237,
+    "netto_composto": -0.43767217610491815,
+    "lordo": -0.3509273248754776,
+    "spese": 0.1186863823713499,
+    "funding": -0.06869379026136878,
+    "entrate": 2691,
+    "durata_media_ore": 23.99145299145299,
+    "quota_vinte": 0.5366034931252323,
+    "vincita_media": 0.05907686470874847,
+    "perdita_media": -0.0740773571488295,
+    "uscite": {
+     "tempo": 2690,
+     "fine_periodo": 1
+    },
+    "acquisti": 1380,
+    "vendite": 1311,
+    "costo_medio": 0.0009032756318187132,
+    "peggiori": [
+     {
+      "moneta": "DOGEUSDT",
+      "ora_entrata": 447724,
+      "netto": -6.395234012500437
+     },
+     {
+      "moneta": "CHZUSDT",
+      "ora_entrata": 448667,
+      "netto": -1.0055898231920792
+     },
+     {
+      "moneta": "1000SHIBUSDT",
+      "ora_entrata": 453709,
+      "netto": -0.6240636605398662
+     },
+     {
+      "moneta": "MASKUSDT",
+      "ora_entrata": 463155,
+      "netto": -0.5952741057220009
+     },
+     {
+      "moneta": "XRPUSDT",
+      "ora_entrata": 469239,
+      "netto": -0.539764425251665
+     }
+    ],
+    "sharpe_365": -0.3446029249249651,
+    "discesa_giornaliera": -0.44257460099505397,
+    "discesa_oraria": -0.4751070532913678,
+    "capitale_finale": 562.3278238950816,
+    "quota_primi_10_giorni": null
+   },
+   "per_anno": {
+    "2021": {
+     "netto_somma": 0.017638774506883115,
+     "netto_composto": -0.0939013028941158,
+     "lordo": -0.0024717171268157784,
+     "spese": 0.02953712475853116,
+     "funding": -0.04964761639222984,
+     "entrate": 662,
+     "durata_media_ore": 24.0,
+     "quota_vinte": 0.552870090634441,
+     "vincita_media": 0.09280146532453888,
+     "perdita_media": -0.11069781277495859,
+     "uscite": {
+      "tempo": 662
+     },
+     "acquisti": 281,
+     "vendite": 381,
+     "costo_medio": 0.0009271691873043154,
+     "peggiori": [
+      {
+       "moneta": "DOGEUSDT",
+       "ora_entrata": 447724,
+       "netto": -6.395234012500437
+      },
+      {
+       "moneta": "CHZUSDT",
+       "ora_entrata": 448667,
+       "netto": -1.0055898231920792
+      },
+      {
+       "moneta": "1000SHIBUSDT",
+       "ora_entrata": 453709,
+       "netto": -0.6240636605398662
+      },
+      {
+       "moneta": "QTUMUSDT",
+       "ora_entrata": 450084,
+       "netto": -0.4720548879337501
+      },
+      {
+       "moneta": "DOGEUSDT",
+       "ora_entrata": 450031,
+       "netto": -0.45955112543439547
+      }
+     ]
+    },
+    "2022": {
+     "netto_somma": -0.2778332020110097,
+     "netto_composto": -0.26530489882588293,
+     "lordo": -0.2655439570846165,
+     "spese": 0.028789899491110667,
+     "funding": -0.016500654564720427,
+     "entrate": 659,
+     "durata_media_ore": 24.0,
+     "quota_vinte": 0.5174506828528073,
+     "vincita_media": 0.043462026897711864,
+     "perdita_media": -0.06446721815233784,
+     "uscite": {
+      "tempo": 659
+     },
+     "acquisti": 430,
+     "vendite": 229,
+     "costo_medio": 0.0008917350494011701,
+     "peggiori": [
+      {
+       "moneta": "MASKUSDT",
+       "ora_entrata": 463155,
+       "netto": -0.5952741057220009
+      },
+      {
+       "moneta": "ETCUSDT",
+       "ora_entrata": 460816,
+       "netto": -0.35240396044731637
+      },
+      {
+       "moneta": "TRBUSDT",
+       "ora_entrata": 461626,
+       "netto": -0.32053584717741085
+      },
+      {
+       "moneta": "CELOUSDT",
+       "ora_entrata": 458065,
+       "netto": -0.29413759421848845
+      },
+      {
+       "moneta": "ALGOUSDT",
+       "ora_entrata": 458959,
+       "netto": -0.2856916676641342
+      }
+     ]
+    },
+    "2023": {
+     "netto_somma": -0.05974067799800298,
+     "netto_composto": -0.0686269477621907,
+     "lordo": -0.023414175153075673,
+     "spese": 0.030120939766178398,
+     "funding": 0.006205563078748303,
+     "entrate": 682,
+     "durata_media_ore": 24.0,
+     "quota_vinte": 0.5747800586510264,
+     "vincita_media": 0.041083142098127405,
+     "perdita_media": -0.05950450686491277,
+     "uscite": {
+      "tempo": 682
+     },
+     "acquisti": 328,
+     "vendite": 354,
+     "costo_medio": 0.0008972775031084121,
+     "peggiori": [
+      {
+       "moneta": "XRPUSDT",
+       "ora_entrata": 469239,
+       "netto": -0.539764425251665
+      },
+      {
+       "moneta": "WLDUSDT",
+       "ora_entrata": 472977,
+       "netto": -0.4504443817061463
+      },
+      {
+       "moneta": "APTUSDT",
+       "ora_entrata": 465064,
+       "netto": -0.41101198108620973
+      },
+      {
+       "moneta": "MASKUSDT",
+       "ora_entrata": 466395,
+       "netto": -0.3742634180520591
+      },
+      {
+       "moneta": "STGUSDT",
+       "ora_entrata": 465691,
+       "netto": -0.321411727801679
+      }
+     ]
+    },
+    "2024": {
+     "netto_somma": -0.08098481148333281,
+     "netto_composto": -0.09305018883530447,
+     "lordo": -0.05949747551096973,
+     "spese": 0.03023841835552967,
+     "funding": -0.008751082383166821,
+     "entrate": 688,
+     "durata_media_ore": 23.96656976744186,
+     "quota_vinte": 0.501453488372093,
+     "vincita_media": 0.0591782998726547,
+     "perdita_media": -0.06370562513100436,
+     "uscite": {
+      "tempo": 687,
+      "fine_periodo": 1
+     },
+     "acquisti": 341,
+     "vendite": 347,
+     "costo_medio": 0.0008972849833624885,
+     "peggiori": [
+      {
+       "moneta": "1000FLOKIUSDT",
+       "ora_entrata": 474966,
+       "netto": -0.40574101722733763
+      },
+      {
+       "moneta": "REEFUSDT",
+       "ora_entrata": 480273,
+       "netto": -0.39971601584830935
+      },
+      {
+       "moneta": "PEOPLEUSDT",
+       "ora_entrata": 477799,
+       "netto": -0.3228025471476467
+      },
+      {
+       "moneta": "BOMEUSDT",
+       "ora_entrata": 480243,
+       "netto": -0.30474898134289563
+      },
+      {
+       "moneta": "TURBOUSDT",
+       "ora_entrata": 478168,
+       "netto": -0.2984260841643589
+      }
+     ]
+    }
+   },
+   "conti": {
+    "sotto_minimo": 126,
+    "tetto_lordo": 2,
+    "cancellati_20": 47,
+    "gia_in_posizione": 2493,
+    "senza_ore": 84,
+    "due_lati_stessa_ora": 0,
+    "ore_funding_stimato": 336,
+    "uscite_senza_candela": 0,
+    "apertura_gia_oltre_acquisti": 0,
+    "apertura_gia_oltre_vendite": 0,
+    "lordo_massimo_sul_conto": 0.9966580025810181
+   }
+  },
+  "severo": {
+   "totale": {
+    "netto_somma": -0.614029424966596,
+    "netto_composto": -0.5456216690212012,
+    "lordo": -0.46227022364601283,
+    "spese": 0.11403788501644216,
+    "funding": 0.03772131630414778,
+    "entrate": 2589,
+    "durata_media_ore": 24.0,
+    "quota_vinte": 0.5237543453070683,
+    "vincita_media": 0.059498116165594694,
+    "perdita_media": -0.07487303042163752,
+    "uscite": {
+     "tempo": 2589
+    },
+    "acquisti": 1329,
+    "vendite": 1260,
+    "costo_medio": 0.0009039929047756221,
+    "peggiori": [
+     {
+      "moneta": "DOGEUSDT",
+      "ora_entrata": 447724,
+      "netto": -6.396501521125148
+     },
+     {
+      "moneta": "CHZUSDT",
+      "ora_entrata": 448667,
+      "netto": -1.0057729519049505
+     },
+     {
+      "moneta": "1000SHIBUSDT",
+      "ora_entrata": 453709,
+      "netto": -0.6256709619281743
+     },
+     {
+      "moneta": "MASKUSDT",
+      "ora_entrata": 463155,
+      "netto": -0.5952741057220007
+     },
+     {
+      "moneta": "XRPUSDT",
+      "ora_entrata": 469239,
+      "netto": -0.540331946088695
+     }
+    ],
+    "sharpe_365": -0.5282104429520562,
+    "discesa_giornaliera": -0.5482222760506938,
+    "discesa_oraria": -0.5725292364869852,
+    "capitale_finale": 454.37833097879917,
+    "quota_primi_10_giorni": null
+   },
+   "per_anno": {
+    "2021": {
+     "netto_somma": -0.04278228941201223,
+     "netto_composto": -0.14788194676724675,
+     "lordo": -0.007070637991599418,
+     "spese": 0.02888439721586794,
+     "funding": 0.0068272542045460325,
+     "entrate": 647,
+     "durata_media_ore": 24.0,
+     "quota_vinte": 0.5409582689335394,
+     "vincita_media": 0.09356474378827868,
+     "perdita_media": -0.11069555158139459,
+     "uscite": {
+      "tempo": 647
+     },
+     "acquisti": 276,
+     "vendite": 371,
+     "costo_medio": 0.0009285845583879035,
+     "peggiori": [
+      {
+       "moneta": "DOGEUSDT",
+       "ora_entrata": 447724,
+       "netto": -6.396501521125148
+      },
+      {
+       "moneta": "CHZUSDT",
+       "ora_entrata": 448667,
+       "netto": -1.0057729519049505
+      },
+      {
+       "moneta": "1000SHIBUSDT",
+       "ora_entrata": 453709,
+       "netto": -0.6256709619281743
+      },
+      {
+       "moneta": "QTUMUSDT",
+       "ora_entrata": 450085,
+       "netto": -0.4769779936413245
+      },
+      {
+       "moneta": "DOGEUSDT",
+       "ora_entrata": 450031,
+       "netto": -0.4619781119032616
+      }
+     ]
+    },
+    "2022": {
+     "netto_somma": -0.3110790445160492,
+     "netto_composto": -0.2889686296212617,
+     "lordo": -0.27961881365525015,
+     "spese": 0.027434550984657878,
+     "funding": 0.004025679876141395,
+     "entrate": 629,
+     "durata_media_ore": 24.0,
+     "quota_vinte": 0.5039745627980922,
+     "vincita_media": 0.04368489816921589,
+     "perdita_media": -0.06498862784997723,
+     "uscite": {
+      "tempo": 629
+     },
+     "acquisti": 411,
+     "vendite": 218,
+     "costo_medio": 0.0008914925221959659,
+     "peggiori": [
+      {
+       "moneta": "MASKUSDT",
+       "ora_entrata": 463155,
+       "netto": -0.5952741057220007
+      },
+      {
+       "moneta": "ETCUSDT",
+       "ora_entrata": 460816,
+       "netto": -0.3525189750348665
+      },
+      {
+       "moneta": "TRBUSDT",
+       "ora_entrata": 461626,
+       "netto": -0.32113650492397877
+      },
+      {
+       "moneta": "CELOUSDT",
+       "ora_entrata": 458065,
+       "netto": -0.29447111188548075
+      },
+      {
+       "moneta": "ALGOUSDT",
+       "ora_entrata": 458959,
+       "netto": -0.2860683908338564
+      }
+     ]
+    },
+    "2023": {
+     "netto_somma": -0.13183861409365816,
+     "netto_composto": -0.13327806891276606,
+     "lordo": -0.08374643362767682,
+     "spese": 0.028769063002109498,
+     "funding": 0.019323117463876473,
+     "entrate": 651,
+     "durata_media_ore": 24.0,
+     "quota_vinte": 0.554531490015361,
+     "vincita_media": 0.04075871819705676,
+     "perdita_media": -0.060209221314255365,
+     "uscite": {
+      "tempo": 651
+     },
+     "acquisti": 316,
+     "vendite": 335,
+     "costo_medio": 0.0008981043680833918,
+     "peggiori": [
+      {
+       "moneta": "XRPUSDT",
+       "ora_entrata": 469239,
+       "netto": -0.540331946088695
+      },
+      {
+       "moneta": "WLDUSDT",
+       "ora_entrata": 472977,
+       "netto": -0.45208367251845255
+      },
+      {
+       "moneta": "APTUSDT",
+       "ora_entrata": 465064,
+       "netto": -0.41121482962603667
+      },
+      {
+       "moneta": "MASKUSDT",
+       "ora_entrata": 466395,
+       "netto": -0.3745170485773815
+      },
+      {
+       "moneta": "STGUSDT",
+       "ora_entrata": 465691,
+       "netto": -0.3219098212581962
+      }
+     ]
+    },
+    "2024": {
+     "netto_somma": -0.1283294769448764,
+     "netto_composto": -0.13473467977845222,
+     "lordo": -0.09183433837148644,
+     "spese": 0.028949873813806835,
+     "funding": 0.0075452647595838935,
+     "entrate": 662,
+     "durata_media_ore": 24.0,
+     "quota_vinte": 0.4954682779456193,
+     "vincita_media": 0.059054192700822974,
+     "perdita_media": -0.06498425634693984,
+     "uscite": {
+      "tempo": 662
+     },
+     "acquisti": 326,
+     "vendite": 336,
+     "costo_medio": 0.0008976264065008475,
+     "peggiori": [
+      {
+       "moneta": "REEFUSDT",
+       "ora_entrata": 480273,
+       "netto": -0.4273447249266861
+      },
+      {
+       "moneta": "1000FLOKIUSDT",
+       "ora_entrata": 474966,
+       "netto": -0.409536839816003
+      },
+      {
+       "moneta": "PEOPLEUSDT",
+       "ora_entrata": 477799,
+       "netto": -0.3228145055487912
+      },
+      {
+       "moneta": "BOMEUSDT",
+       "ora_entrata": 480243,
+       "netto": -0.30503736835582124
+      },
+      {
+       "moneta": "TURBOUSDT",
+       "ora_entrata": 478168,
+       "netto": -0.29905348198685416
+      }
+     ]
+    }
+   },
+   "conti": {
+    "sotto_minimo": 123,
+    "tetto_lordo": 2,
+    "cancellati_20": 45,
+    "gia_in_posizione": 2410,
+    "senza_ore": 84,
+    "due_lati_stessa_ora": 0,
+    "ore_funding_stimato": 336,
+    "uscite_senza_candela": 0,
+    "apertura_gia_oltre_acquisti": 2,
+    "apertura_gia_oltre_vendite": 5,
+    "lordo_massimo_sul_conto": 1.006010708030977
+   }
+  }
+ }
+}
