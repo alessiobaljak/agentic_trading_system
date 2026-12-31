@@ -1,6 +1,6 @@
 {
  "nota": "Le domande della sessione «trading stock» per il proprietario, mostrate in dashboard («Domande per te»). Regole in domande/README.md. La tiene la sessione delle azioni.",
- "aggiornato": "2026-12-31T13:04:16Z",
+ "aggiornato": "2026-12-31T13:42:26Z",
  "domande": [
   {
    "id": "regole-capitale",
@@ -26,10 +26,10 @@
  "daFareTitolo": "Piccole cose che puoi fare solo tu",
  "daFare": [
   {
-   "titolo": "Installare sulla macchina il secondo demo con le strategie spente",
-   "dove": "macchina, con i comandi in chat; non fra le 21:25 e le 21:55",
-   "tempo": "5 minuti",
-   "sblocca": "vendere davvero paura a breve, borsa agitata e titoli di Stato; le feste continuano, il primo demo non si tocca"
+   "titolo": "Permettere alla macchina di ricevere le installazioni delle azioni da me",
+   "dove": "macchina, una volta sola: cd /root/agentic_trading_system && git pull && sudo bash scripts/abilita_installazioni.sh",
+   "tempo": "1 minuto",
+   "sblocca": "il secondo demo con paura a breve, borsa agitata e titoli di Stato spente, e tutte le installazioni dopo: le faccio io"
   },
   {
    "titolo": "Mandare i link o le schermate dei video di Irimi Labs che mancano",
@@ -42,12 +42,6 @@
    "dove": "efdsearch.senate.gov",
    "tempo": "10 minuti",
    "sblocca": "la prova sul Congresso anche con il Senato"
-  },
-  {
-   "titolo": "Copiare sulla macchina la lista dei comandi permessi per le azioni",
-   "dove": "macchina, con la sessione crypto",
-   "tempo": "5 minuti",
-   "sblocca": "la sessione delle azioni legge da sola lo stato del suo servizio"
   }
  ],
  "risposte": [
