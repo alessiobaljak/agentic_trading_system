@@ -28,7 +28,7 @@ export const CONFRONTO = 'confronto';
 export const SCELTE = STRATEGIE.filter((s) => s.tipo !== 'vero');
 const VOCI: VoceElenco[] = [
   { id: CONFRONTO, nome: 'Tutte a confronto', gruppo: 'Insieme' },
-  ...SCELTE.map((s) => ({ id: s.pagina, nome: s.breve, colore: s.colore, gruppo: s.tipo === 'demo' && !s.finto ? 'Ordini veri' : 'Paper' })),
+  ...SCELTE.map((s) => ({ id: s.pagina, nome: s.breve, colore: s.colore, gruppo: s.tipo === 'demo' && !s.finto ? 'Demo: prova degli ordini' : 'Paper' })),
 ];
 
 const classe = (x: number | null | undefined) =>

@@ -75,12 +75,12 @@ const DI_PARTENZA: DefStrategia[] = [
   {
     ramo: 'demo_binance', pagina: 'g1demo', breve: 'G1 demo', nome: 'G1 sul conto demo', tipo: 'demo', base: 'capitale_iniziale', colore: 'var(--serie-2)',
     primoGiornoDallaBase: true, unita: 'USDT', segue: 'paper_g1',
-    descrizione: 'G1 con ordini veri sul conto demo di Binance: soldi finti, ordini e prezzi veri.',
+    descrizione: 'Prova se gli ordini di G1 partono bene sul conto demo di Binance. Non dice quanto si guadagna: sul demo mancano alcune monete e i prezzi sono suoi. Il guadagno si guarda in G1, nel paper.',
   },
   {
     ramo: 'demo_binance_2', pagina: 'f5demo', breve: 'F5 tetto 50% demo', nome: 'F5 con la tendenza e il tetto al 50% sul secondo conto demo',
     tipo: 'demo', base: 'capitale_iniziale', colore: 'var(--serie-11)', primoGiornoDallaBase: true, unita: 'USDT', segue: 'paper_f5tb',
-    descrizione: 'F5 con la tendenza e il tetto al 50% con ordini veri sul secondo conto demo di Binance, come un conto da 1.000 USDT: soldi finti, ordini e prezzi veri. Compra la prima volta lunedì 21 dicembre 2026 alle 00:05 UTC e poi cambia le posizioni ogni lunedì.',
+    descrizione: 'Prova se gli ordini partono bene sul secondo conto demo di Binance, con 1.000 USDT finti, dal 21 dicembre 2026. Non dice quanto si guadagna: sul demo mancano alcune monete e i prezzi sono suoi. Il guadagno si guarda in F5 tetto 50%, nel paper.',
   },
   {
     ramo: 'conto_vero', pagina: 'contovero', breve: 'Conto vero', nome: 'Conto vero', tipo: 'vero', base: 'capitale_iniziale', colore: 'var(--serie-7)',
