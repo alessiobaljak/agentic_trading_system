@@ -302,7 +302,7 @@ proprietario del 21 dicembre: rendere più della borsa senza scendere di più, i
 | 282 | Comprare un'azione appena la borsa la fa ripartire dopo averla fermata per un crollo | in corso | in calcolo | non aperto |
 | 283 | Uscire dalla borsa quando troppi scommettono sul ribasso di tutto il mercato | no | C, E (7,3% contro 14,6% l'anno e quattro anni in perdita: scommettere sul ribasso rende quasi zero) | non aperto |
 | 284 | Vendere le società che pagano in azioni, nei giorni in cui i dipendenti possono venderle | in corso | in calcolo | non aperto |
-| 285 | Vendere le società entrate in borsa dalla porta di servizio (fuse con una società veicolo) | in corso | in calcolo | non aperto |
+| 285 | Vendere le società entrate in borsa dalla porta di servizio (fuse con una società veicolo) | no | D (21,5% contro 14,6% l'anno e un solo anno in perdita; discesa peggiore di un soffio e una probabilità a 0,7995 su 0,80; il prestito vero di questi titoli non si conosce) | non aperto |
 
 
 ## I numeri della versione migliore di ogni prova (2016-2024)

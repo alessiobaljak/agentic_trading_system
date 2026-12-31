@@ -1,0 +1,16 @@
+ora_utc,prova,variante,parametri,impronta,scala,commit,seme,operazioni,annuo_pct,discesa_pct,sharpe,criterio_1,esito,note
+2026-12-31T07:22Z,285,V1_prestito3,tenuta=252;peso=0.03;tetto=0.40;prestito=3%,485d4b5f33,giornaliera,non letto,nessuno,91,21.51,-33.83,1.074,no,esame intero passa; lettura non passa,t=3.55 (giorni veri 2.93); p1=0.7995; p2=0.9855; SPY 14.60 e -33.72
+2026-12-31T07:22Z,285,V1_prestito20,tenuta=252;peso=0.03;tetto=0.40;prestito=20%,fc6b2b1a45,giornaliera,non letto,nessuno,89,17.27,-34.27,0.897,no,esame intero no; lettura non passa,t=2.89 (giorni veri 2.39); p1=0.579; p2=0.635
+2026-12-31T07:22Z,285,V1_prestito0,tenuta=252;peso=0.03;tetto=0.40;prestito=0%,97adc42c6a,giornaliera,non letto,nessuno,90,22.19,-33.70,1.104,si,accanto,fuori dal criterio
+2026-12-31T07:22Z,285,V1_prestito50,tenuta=252;peso=0.03;tetto=0.40;prestito=50%,d7e1b0a02c,giornaliera,non letto,nessuno,88,10.45,-35.15,0.596,no,accanto,fuori dal criterio
+2026-12-31T07:22Z,285,V2_prestito3,tenuta=126;peso=0.03;tetto=0.40;prestito=3%,4730a8a5f6,giornaliera,non letto,nessuno,111,24.42,-34.25,1.192,no,accanto,esame passa; t=3.90 (giorni veri 3.28); p1=0.892; p2=0.999
+2026-12-31T07:22Z,285,V2_prestito20,tenuta=126;peso=0.03;tetto=0.40;prestito=20%,b3ce1a3cd4,giornaliera,non letto,nessuno,110,21.49,-34.45,1.072,no,accanto,esame passa; t=3.51 (giorni veri 2.92); p1=0.795; p2=0.952
+2026-12-31T07:22Z,285,V2_prestito0,tenuta=126;peso=0.03;tetto=0.40;prestito=0%,aea7759bb3,giornaliera,non letto,nessuno,112,25.30,-34.21,1.227,no,accanto,fuori dal criterio
+2026-12-31T07:22Z,285,V2_prestito50,tenuta=126;peso=0.03;tetto=0.40;prestito=50%,4533455d5c,giornaliera,non letto,nessuno,107,15.26,-34.82,0.813,no,accanto,fuori dal criterio
+2026-12-31T07:22Z,285,V3_prestito3,tenuta=252;peso=0.02;tetto=0.20;prestito=3%,0f017994d4,giornaliera,non letto,nessuno,72,18.63,-33.05,1.009,si,accanto,esame no (2018 e 2022); t=3.21 (giorni veri 2.71); p1=0.713; p2=0.989
+2026-12-31T07:22Z,285,V3_prestito20,tenuta=252;peso=0.02;tetto=0.20;prestito=20%,09ced87486,giornaliera,non letto,nessuno,75,16.75,-33.85,0.926,no,accanto,esame no; t=2.90 (giorni veri 2.46); p1=0.606; p2=0.726
+2026-12-31T07:22Z,285,V3_prestito0,tenuta=252;peso=0.02;tetto=0.20;prestito=0%,7203f6147b,giornaliera,non letto,nessuno,75,19.19,-33.55,1.032,si,accanto,fuori dal criterio
+2026-12-31T07:22Z,285,V3_prestito50,tenuta=252;peso=0.02;tetto=0.20;prestito=50%,a6b62b3902,giornaliera,non letto,nessuno,71,12.44,-33.64,0.723,no,accanto,fuori dal criterio
+2026-12-31T07:22Z,285,V1_rimescolato_interrotto,V1;segnale rimescolato;100 giri;prestito=3% e 20%,76c943f832,giornaliera,non letto,285,,,,,,errore del programma al primo giro,chiusura forzata di margine: errore nel togliere la posizione; corretto e rilanciato
+2026-12-31T07:23Z,285,V1_rimescolato,V1;segnale rimescolato;100 giri;prestito=3% e 20%,76c943f832,giornaliera,non letto,285,91,10.9 (mediano),-34.1 (mediana),,0 su 100,criterio 3 passa,massimo 13.8 contro SPY 14.6
+2026-12-31T07:24Z,285,V1_debito_compensato,V1;prestito=3%;debito compensato dal ricavato,c45f276eed,giornaliera,non letto,nessuno,90,23.03,-33.66,1.139,si,solo informazione,stock/README.md: fuori da esame e criterio
