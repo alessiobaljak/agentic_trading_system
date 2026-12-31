@@ -1,4 +1,4 @@
-# Paper a tavolino (aggiornato 2026-12-31 07:30 New York)
+# Paper a tavolino (aggiornato 2026-12-31 08:45 New York)
 
 Solo calcoli, nessun ordine; ogni linea da 10.000 $ (nel file un indice da 100). Ultimo giorno chiuso usato: 2026-12-30. Righe nuove in questo giro: 0. Qui resta solo lo SPY di confronto; la notte con il modello è in `notte_t5.csv`, il conto insieme in `paper_insieme.csv`.
 
