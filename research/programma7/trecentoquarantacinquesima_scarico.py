@@ -20,6 +20,7 @@ import requests
 
 from research.programma6 import seconda as sc
 from research.programma6.esclusi import ESCLUSI
+from research.programma6.trentesima import STABILI as STABILI_30
 from research.src import vault
 
 RADICE = Path(__file__).resolve().parents[2]
@@ -28,7 +29,7 @@ RIS = Path(__file__).resolve().parent / "risultati_trecentoquarantacinquesima"
 INDICE, FILE = "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision", "https://data.binance.vision/"
 FINE_MS = 1735689600000                                # 1° gennaio 2025, escluso
 TETTO = 5 * 10**9
-STABILI = {b + "USDT" for b in ("USDC", "BUSD", "TUSD", "USDP", "FDUSD", "DAI", "EUR", "GBP")}
+STABILI = {b + "USDT" for b in ("USDC", "BUSD", "TUSD", "USDP", "FDUSD", "DAI", "EUR", "GBP", "UST") + STABILI_30}
 POSIZIONI = slice(60, 85)                              # dalla 61 alla 85
 GIORNI_MIN = 25
 SES = requests.Session()

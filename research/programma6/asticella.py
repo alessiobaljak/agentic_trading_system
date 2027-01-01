@@ -683,7 +683,8 @@ def serie_programma7() -> dict:
                         (333, "risultati_trecentotrentatreesima"), (334, "risultati_trecentotrentaquattresima"), (335, "risultati_trecentotrentacinquesima"),
                         (336, "risultati_trecentotrentaseiesima"), (337, "risultati_trecentotrentasettesima"),
                         (338, "risultati_trecentotrentottesima"),
-                        (343, "risultati_trecentoquarantatreesima"), (344, "risultati_trecentoquarantaquattresima")):                                       # compagne di F5      # 319 massimo di sempre, 320 lire, 321 area di rumore in giornata (30 dicembre)
+                        (343, "risultati_trecentoquarantatreesima"), (344, "risultati_trecentoquarantaquattresima"),
+                        (345, "risultati_trecentoquarantacinquesima")):                                       # compagne di F5      # 319 massimo di sempre, 320 lire, 321 area di rumore in giornata (30 dicembre)
         for v in ("A", "B", "C"):
             f = p7 / cartella / f"settimane_{v}.csv.gz"
             if f.exists():
