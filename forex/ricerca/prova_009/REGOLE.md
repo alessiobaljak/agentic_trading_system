@@ -58,3 +58,15 @@ Prova 3 del forex (dollaro attorno ai cambi di riferimento): lì si entra a ore 
 * Lo stop di chi ha comprato scatta sul prezzo di vendita; quello di chi ha venduto sul prezzo d'acquisto. Se il minuto apre già oltre, si esce all'apertura.
 * Il guadagno si riporta in dollari con il cambio del giorno prima.
 * L'obiettivo e la protezione si misurano dal prezzo d'entrata davvero pagato o ricevuto.
+
+## Tutte le 48 coppie (il proprietario, 1° gennaio 2027, prima di ogni calcolo: «Sterlina dollaro era un esempio ti ho detto di usare tutti i tipi di pair e monete»)
+Il calcolo del gruppo di prima era appena partito ed è stato fermato: nessun file, nessun risultato. Si calcolano **tutte le 48 coppie** di `coppie.TUTTE`, con la versione A e le sue spese vere, e si fanno tre letture, tutte decise adesso:
+1. **Gruppo delle 28** (principali e incroci): decide la prova, con le tre versioni, come scritto sopra.
+2. **Gruppo delle altre 20** (scandinave, emergenti, Singapore, Hong Kong, corona danese, rand-yen): esame suo, versione A, stesse quote per coppia.
+3. **Ogni coppia da sola**, versione A, con il suo conto e il rischio dello 0,5% per operazione: esame intero per ognuna delle 48, ma nella probabilità si contano **tutte le 48** (`sharpe_versioni` = gli Sharpe delle 48 coppie), perché provandone tante qualcuna va bene per caso. Una coppia che passa così va dal revisore come le altre; una che va bene ma non passa resta un numero nella tabella.
+Una coppia senza operazioni si scrive lo stesso. In `per_coppia.csv`, per tutte e 48: operazioni, guadagno medio prima e dopo le spese, rendimento l'anno, discesa, anni in perdita, t, probabilità, passa o no.
+Per questa prova cambia anche la regola di base, sempre prima di ogni calcolo: 25 pip non hanno senso su coppie diverse dalla sterlina. Quindi:
+* **A (fissata) è la regola in proporzione all'ampiezza** (quella che sopra si chiama C): finta 0,35, distanza dell'ordine 0,14, protezione 0,28, obiettivo 0,56 dell'ampiezza media dei 14 giorni prima.
+* **B**: come A ma con obiettivo unico sull'intera posizione, senza protezione che segue.
+* **C**: la regola del libro in pip, com'è scritta sopra, solo su sterlina-dollaro.
+* Un gruppo è il conto diviso in parti uguali fra le sue coppie: la serie del gruppo è la media delle serie delle coppie. Ogni coppia tiene il tetto di 4 volte la sua parte.

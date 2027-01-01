@@ -60,3 +60,11 @@ Crypto 321 (area di rumore su Bitcoin ed Ether) e azioni 89 (sullo SPY): stesso 
 * Il guadagno si riporta in dollari con il cambio del giorno prima.
 * Il prezzo di controllo, le bande e il prezzo medio sono tutti prezzi di vendita.
 * Accanto, per tutte e 28 le coppie, in `per_coppia.csv`: operazioni, guadagno prima e dopo le spese, anni in perdita, t. Informa, non decide.
+
+## Tutte le 48 coppie (il proprietario, 1° gennaio 2027, prima di ogni calcolo: «Sterlina dollaro era un esempio ti ho detto di usare tutti i tipi di pair e monete»)
+Il calcolo del gruppo di prima era appena partito ed è stato fermato: nessun file, nessun risultato. Si calcolano **tutte le 48 coppie** di `coppie.TUTTE`, con la versione A e le sue spese vere, e si fanno tre letture, tutte decise adesso:
+1. **Gruppo delle 28** (principali e incroci): decide la prova, con le tre versioni, come scritto sopra.
+2. **Gruppo delle altre 20** (scandinave, emergenti, Singapore, Hong Kong, corona danese, rand-yen): esame suo, versione A, stesse quote per coppia.
+3. **Ogni coppia da sola**, versione A, con una posizione pari a 1 volta il conto: esame intero per ognuna delle 48, ma nella probabilità si contano **tutte le 48** (`sharpe_versioni` = gli Sharpe delle 48 coppie), perché provandone tante qualcuna va bene per caso. Una coppia che passa così va dal revisore come le altre; una che va bene ma non passa resta un numero nella tabella.
+Una coppia senza operazioni si scrive lo stesso. In `per_coppia.csv`, per tutte e 48: operazioni, guadagno medio prima e dopo le spese, rendimento l'anno, discesa, anni in perdita, t, probabilità, passa o no.
+Le altre 20 a 0,15 per coppia arrivano al massimo a 3 volte il conto.

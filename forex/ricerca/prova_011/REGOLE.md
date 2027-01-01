@@ -61,3 +61,12 @@ Crypto 136 (numeri tondi su Bitcoin ed Ether, seguendo il passaggio) e crypto 17
 * Il guadagno si riporta in dollari con il cambio del giorno prima.
 * Un ordine a limite si riempie solo passando oltre il livello di una differenza, come scritto sopra, ma si paga il livello.
 * Accanto, per tutte e 28 le coppie, in `per_coppia.csv`: operazioni, quota riuscita, guadagno prima e dopo le spese, anni in perdita, t. Informa, non decide.
+
+## Tutte le 48 coppie (il proprietario, 1° gennaio 2027, prima di ogni calcolo: «Sterlina dollaro era un esempio ti ho detto di usare tutti i tipi di pair e monete»)
+Il calcolo del gruppo di prima era appena partito ed è stato fermato: nessun file, nessun risultato. Si calcolano **tutte le 48 coppie** di `coppie.TUTTE`, con la versione A e le sue spese vere, e si fanno tre letture, tutte decise adesso:
+1. **Gruppo delle 28** (principali e incroci): decide la prova, con le tre versioni, come scritto sopra.
+2. **Gruppo delle altre 20** (scandinave, emergenti, Singapore, Hong Kong, corona danese, rand-yen): esame suo, versione A, stesse quote per coppia.
+3. **Ogni coppia da sola**, versione A, con una posizione pari a 1 volta il conto: esame intero per ognuna delle 48, ma nella probabilità si contano **tutte le 48** (`sharpe_versioni` = gli Sharpe delle 48 coppie), perché provandone tante qualcuna va bene per caso. Una coppia che passa così va dal revisore come le altre; una che va bene ma non passa resta un numero nella tabella.
+Una coppia senza operazioni si scrive lo stesso. In `per_coppia.csv`, per tutte e 48: operazioni, guadagno medio prima e dopo le spese, rendimento l'anno, discesa, anni in perdita, t, probabilità, passa o no.
+* Cifre tonde per tutte le coppie, secondo il primo prezzo delle 07:00: passo **1,00** da 50 in su, **0,10** fra 5 e 50, **0,01** sotto 5 (per le 28 è uguale a prima). Versione B: metà passo.
+* I tetti (16 posizioni, 6 nello stesso verso per valuta) valgono dentro ogni gruppo.

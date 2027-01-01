@@ -4,7 +4,7 @@
 1. Cartella, regole, periodo chiuso, esame, spese e controlli nel codice: **fatti il 1° gennaio** (`python3 -m pytest forex -q`).
 2. Prezzi 2016-2024 di 48 coppie e differenze vere fra acquisto e vendita: scarico del 1° gennaio (`ricerca/scarica.py`; la sessione è su una macchina che si cancella: prima `python3 -m pip install pyarrow`; se `ricerca/dati/` è vuota si rilanciano i due comandi scritti in cima al file, riprendono da soli).
 3. La ricerca: lo scout cerca, **otto prove calcolate il 1° gennaio, nessuna passa** (`REGISTRO.md`); la più vicina è la 4 (interessi fra valute), con un solo anno in perdita. Coda in `leve_di_profitto.md`.
-   **Richiesta del proprietario, 1° gennaio 2027**: «Hai provato a fare trading di singole pair esempio GPB/ USD ? Ma anche di tutti i pair possibile tra le varie valute a fare proprio trading candele, proprio pure day trading?». Fino a lì no: prove 9-11, una su sterlina-dollaro da sola e le altre sul gruppo, con il risultato coppia per coppia.
+   **Richiesta del proprietario, 1° gennaio 2027**: «Hai provato a fare trading di singole pair esempio GPB/ USD ? Ma anche di tutti i pair possibile tra le varie valute a fare proprio trading candele, proprio pure day trading?». Fino a lì no: prove 9-11. Poi, lo stesso giorno: «Sterlina dollaro era un esempio ti ho detto di usare tutti i tipi di pair e monete»: le tre prove si calcolano su tutte le 48 coppie, in gruppo e una per una.
 4. Dopo la prima prova che passa esame e revisore: il 2025-2026, poi il servizio del paper (regole in `REGOLE_COMUNI.md`, sezione 6), poi la scheda in dashboard.
 
 ## Cosa abbiamo capito

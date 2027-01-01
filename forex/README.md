@@ -18,6 +18,7 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 ## Il mercato
 * **48 coppie** (`ricerca/coppie.py`): 7 principali, 21 incroci fra le valute più scambiate, 6 scandinave, 11 emergenti (lira turca, rand, peso messicano, fiorino, zloty, corona ceca), 2 con Singapore, Hong Kong. Tre hanno il cambio fisso o quasi (`LEGATE`).
 * **Il gruppo di coppie si decide prima** e la regola si giudica su tutto il gruppo. Mai scegliere la coppia migliore dopo.
+* **Tutte le coppie si provano** (il proprietario, 1° gennaio 2027: «usare tutti i tipi di pair e monete»). Una regola che si può scrivere per ogni coppia si calcola su tutte le 48: il gruppo deciso prima, le altre, e ogni coppia da sola. Una coppia da sola passa solo se supera l'esame contando nella probabilità **tutte** le coppie provate.
 * Conto: **10.000 $ per strategia**; leva scritta nelle regole, al massimo 5 volte (somma dei valori in dollari di tutte le posizioni aperte, divisa per il conto **quando si apre**; se dopo una perdita sale oltre 5 non si taglia, ma si scrive il massimo raggiunto). Il 25 dicembre non è nel calendario: un'operazione di quel giorno si somma al giorno dopo. Anno = 260 giorni di scambi.
 
 ## Gli orari (ora del posto; cambiano con l'ora legale di ciascuno, che non scatta lo stesso giorno)
