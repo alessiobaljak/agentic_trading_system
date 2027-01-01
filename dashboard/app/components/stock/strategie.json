@@ -15612,9 +15612,18 @@
   {
    "numero": 320,
    "nome": "Vendere le azioni delle società appena entrate in fallimento",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "F, E (solo 7 casi in nove anni: la borsa le sospende subito)",
+   "motivi": [
+    {
+     "lettera": "F",
+     "frase": "Non misurabile"
+    },
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
