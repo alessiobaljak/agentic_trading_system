@@ -3,7 +3,7 @@
 ## Progetto in corso (dal 1° gennaio 2027): la prima strategia fino al paper
 1. Cartella, regole, periodo chiuso, esame, spese e controlli nel codice: **fatti il 1° gennaio** (`python3 -m pytest forex -q`).
 2. Prezzi 2016-2024 di 48 coppie e differenze vere fra acquisto e vendita: scarico del 1° gennaio (`ricerca/scarica.py`; la sessione è su una macchina che si cancella: prima `python3 -m pip install pyarrow`; se `ricerca/dati/` è vuota si rilanciano i due comandi scritti in cima al file, riprendono da soli).
-3. La ricerca: lo scout cerca, **sei prove calcolate il 1° gennaio, nessuna passa** (`REGISTRO.md`); la più vicina è la 4 (interessi fra valute), con un solo anno in perdita. Coda in `leve_di_profitto.md`.
+3. La ricerca: lo scout cerca, **otto prove calcolate il 1° gennaio, nessuna passa** (`REGISTRO.md`); la più vicina è la 4 (interessi fra valute), con un solo anno in perdita. Coda in `leve_di_profitto.md`.
 4. Dopo la prima prova che passa esame e revisore: il 2025-2026, poi il servizio del paper (regole in `REGOLE_COMUNI.md`, sezione 6), poi la scheda in dashboard.
 
 ## Cosa abbiamo capito
