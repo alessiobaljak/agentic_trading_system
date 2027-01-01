@@ -9,6 +9,7 @@ from pathlib import Path
 import pandas as pd
 
 INIZIO, FINE_SVILUPPO = pd.Timestamp("2016-01-01"), pd.Timestamp("2024-12-31")
+FINE_CHIUSO = pd.Timestamp("2026-10-30")      # l'ultimo giorno del periodo chiuso, scritto il 1° gennaio 2027 prima di ogni apertura: dopo, solo il paper
 APERTURE = Path(__file__).with_name("aperture.json")
 REGISTRO = Path(__file__).parents[1] / "REGISTRO.md"
 STRUMENTI = Path(__file__).parents[1] / "revisioni" / "2027-01-01-strumenti-comuni.md"      # il revisore su prezzi, spese, interessi, esame e blocco

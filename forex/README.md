@@ -92,6 +92,7 @@ risultati delle altre, nemmeno di crypto e azioni; vede prima il **2016-2024** (
 * **Nei file salvati niente prezzi** (il repository è pubblico); operazioni sempre compresse (`.csv.gz`).
 
 ## Errori di programma da non rifare (1° gennaio 2027)
+* `differenze.csv` ha la colonna del mese dal 1° gennaio 2027: non leggerla a mano e non copiare i programmi di controllo più vecchi, usare `spese.differenza`.
 * Una coppia senza operazioni fa fermare i programmi che non la prevedono: la sua serie è tutta zeri.
 * L'ultimo prezzo «prima delle 17:00» o «delle 16:00» può essere vecchio di ore nei giorni con buchi: controllare quanti minuti ha.
 * Sulle coppie poco scambiate la differenza può essere più larga della distanza di una protezione stretta: l'operazione si chiude nel minuto in cui nasce.

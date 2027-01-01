@@ -9,3 +9,6 @@
 8. **Tabella delle spese usata come segnale** (prova 12): contiene anni futuri. Cercare `differenza(` nelle condizioni di entrata.
 9. **Leva senza perdita nel giorno**: la discesa di `esame` guarda solo le 17:00. Con leva alta contare il movimento peggiore dentro il giorno.
 10. **Interessi ufficiali lontani da quelli veri**: lira sempre, fiorino 2022-2023 e Singapore 2023-2024 (a memoria), yen fra febbraio e settembre 2016.
+11. **Controllo con una soglia che lascia passare proprio l'errore atteso**: `controlla_ora` chiede il 90% delle domeniche giuste, il cambio di regola dell'ora ne sbaglia 3-4 su 52. Provare ogni controllo con l'errore che deve trovare.
+12. **Scarico che finisce senza dire cosa manca**: `chiuso` scrive in `mancanti.txt` e dice «finito». Contare i file attesi.
+13. **Programmi di controllo che leggono una tabella con la forma vecchia**: le prove 1-17 leggono `differenze.csv` per anno; dal 1° gennaio 2027 c'è anche il mese (2020 con due campioni, lira con dodici).

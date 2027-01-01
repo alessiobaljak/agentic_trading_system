@@ -13,18 +13,18 @@ chieste = []
 def rete(pagina, campi):
     chieste.append(pagina[-25:]); b = io.BytesIO(); z = zipfile.ZipFile(b, "w"); a = campi["date"]; z.writestr("x.csv", "\n".join(f"{a}0103 10{m:02d}00;1.1;1.1;1.1;1.1;0" for m in range(60))); z.close(); return b.getvalue()
 with tempfile.TemporaryDirectory() as t:
-    vp, vd, vm, vdm = scarica._prendi, scarica.DATI, scarica.MESI_CAMPIONE, dati.DATI
+    vp, vd, vdm = scarica._prendi, scarica.DATI, dati.DATI
     try:
         scarica._prendi, scarica.DATI, dati.DATI = rete, Path(t), Path(t)
         prova("scarica.minuti('EURUSD', 2025) chiamata da un programma", lambda: (scarica.minuti("EURUSD", 2025), sorted(p.name for p in Path(t).rglob("*.parquet")))[1]); print("   la rete avrebbe ricevuto:", chieste)
-        prova("scarica.differenze('EURUSD', 2025)", lambda: scarica.differenze("EURUSD", 2025))
+        prova("scarica.differenze('EURUSD', 2025)", lambda: scarica.differenze("EURUSD", 2025, 2))
         # un file con un nome del 2024 ma con dentro il 2025 viene tagliato?
         d = pd.DataFrame({k: np.float32(1.1) for k in "ohlc"}, index=pd.date_range("2024-12-31 10:00", "2025-01-02 10:00", freq="min").rename("utc")); (Path(t) / "minuti").mkdir(exist_ok=True); d.to_parquet(Path(t) / "minuti/EURUSD_2024.parquet")
         prova("minuti di un file che sconfina", lambda: dati.minuti("EURUSD", [2024]).index.max())
         dati._giorni.cache_clear(); prova("giorni() di un file che sconfina", lambda: [str(x.date()) for x in dati.giorni("EURUSD").index])
-        prova("lettura diretta del file del 2025", lambda: pd.read_parquet(next(Path(t).rglob("*EURUSD_2025*"))).shape)
+        prova("lettura diretta del file del 2025", lambda: [str(p) for p in Path(t).rglob("*EURUSD_2025*")])
     finally: scarica._prendi, scarica.DATI, dati.DATI = vp, vd, vdm; dati._giorni.cache_clear()
 prova("esame con il 2025", lambda: esame.esame(pd.Series(0., index=pd.to_datetime(["2016-01-04", "2025-01-02"])), [1.])["scritta"])
 prova("esame con il 2025 e periodo_di_sviluppo=False", lambda: esame.esame(pd.Series([0., .1, .1, .2, .1], index=pd.to_datetime(["2025-01-02", "2025-01-03", "2025-01-06", "2025-01-07", "2025-01-08"])), [1.], periodo_di_sviluppo=False)["scritta"][:60])
 for s in ("Verdetto: PASS", "**Verdetto: PASS**", "Verdetto: FAIL", "Verdetto: PASS tecnico sui prezzi, FAIL sulle spese", "Verdetto: non PASS", "Il verdetto non può essere PASS", "Verdetto: PASS\nVerdetto: INCONCLUSIVE", "nessun verdetto"): print(f"   {vault.revisione_passata(s)!s:5} <- {s!r}")
-print("spese e tassi dopo il 2024:", "ultimo tasso", spese.tassi().index[-1].date(), "| differenza nel 2026 usa l'anno 2024:", bool(spese.differenza("EURUSD", ["2026-03-03 15:00"])[0] == spese.differenza("EURUSD", ["2024-03-05 15:00"])[0]))
+prova("differenza nel 2026", lambda: spese.differenza("EURUSD", ["2026-03-03 15:00"])); prova("notte nel 2026", lambda: spese.notte("USDJPY", ["2026-03-03"], 1))
