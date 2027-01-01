@@ -474,19 +474,19 @@ def calcola():
                     vault.controlla_serie(w, "settimane")
                     w.rename("netto").rename_axis("lunedi").to_csv(USCITA / f"settimane_{nome}.csv.gz")
         except Exception as e:
-            prove.registra("346", nome, parametri, "1 minuto", 0, {}, "interrotta", repr(e)[:200], seme=0)
+            prove.registra("trecentoquarantaseiesima", nome, parametri, "1 minuto", 0, {}, "interrotta", repr(e)[:200], seme=0)
             raise
     try:
         es = asticella.esame(serie, list(serie))["candidate"]      # si tiene solo l'esame in vigore (METODO_PROVE, punto 3)
     except Exception as e:
         for nome in VERSIONI:
-            prove.registra("346", nome, {"d": VERSIONI[nome][0], "attesa": VERSIONI[nome][1]}, "1 minuto", misure[f"{nome}_ufficiale"]["operazioni"],
+            prove.registra("trecentoquarantaseiesima", nome, {"d": VERSIONI[nome][0], "attesa": VERSIONI[nome][1]}, "1 minuto", misure[f"{nome}_ufficiale"]["operazioni"],
                            {}, "interrotta all'esame", repr(e)[:200], seme=0)
         raise
     for nome in VERSIONI:
         v = es[f"p346{nome}"]["in_vigore"]
         misure[f"{nome}_ufficiale"]["esame"] = v
-        prove.registra("346", nome, {"d": VERSIONI[nome][0], "attesa": VERSIONI[nome][1]}, "1 minuto", misure[f"{nome}_ufficiale"]["operazioni"],
+        prove.registra("trecentoquarantaseiesima", nome, {"d": VERSIONI[nome][0], "attesa": VERSIONI[nome][1]}, "1 minuto", misure[f"{nome}_ufficiale"]["operazioni"],
                        {k: misure[f"{nome}_{k}"]["netto_percento"] for k in ("ufficiale", "severo_entrata", "severo_uscita")},
                        v["esito"], "", seme=0)
     misure["rialzo_massimo_anno"] = rialzi()

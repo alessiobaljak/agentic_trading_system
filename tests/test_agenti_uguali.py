@@ -9,7 +9,7 @@ import pytest
 
 RADICE = Path(__file__).resolve().parents[1]
 AGENTI = RADICE / ".claude" / "agents"
-PER_SETTORE = {"strategy-scout": "strategy-scout-azioni", "strategy-researcher": "strategy-researcher-azioni"}
+PER_SETTORE = [(n, f"{n}-{area}") for n in ("strategy-scout", "strategy-researcher") for area in ("azioni", "forex")]
 PER_TUTTI = {"backtest-auditor", "strategy-improver", "strategy-combiner", "live-path-reviewer", "gate2-reconciler", "portfolio-allocator"}
 ESECUTORI = {"installer"}                 # senza memoria e senza giudizio: esegue l'ordine della sessione principale (31 dicembre 2026)
 INIZIO, FINE = "<!-- UGUALE PER TUTTE LE AREE: inizio (tests/test_agenti_uguali.py) -->", "<!-- UGUALE PER TUTTE LE AREE: fine -->"
@@ -25,19 +25,19 @@ def sezione(t: str, titolo: str) -> str:
 
 def test_nessun_agente_in_piu_o_in_meno():
     """Un agente di un'area sola è ammesso solo per chi cerca e chi calcola."""
-    assert {f.stem for f in AGENTI.glob("*.md")} == PER_TUTTI | ESECUTORI | set(PER_SETTORE) | set(PER_SETTORE.values())
+    assert {f.stem for f in AGENTI.glob("*.md")} == PER_TUTTI | ESECUTORI | {n for coppia in PER_SETTORE for n in coppia}
 
 
-@pytest.mark.parametrize("crypto,azioni", PER_SETTORE.items())
-def test_chi_cerca_e_chi_calcola_lavorano_allo_stesso_modo(crypto, azioni):
+@pytest.mark.parametrize("crypto,altra", PER_SETTORE)
+def test_chi_cerca_e_chi_calcola_lavorano_allo_stesso_modo(crypto, altra):
     parti = []
-    for nome in (crypto, azioni):
+    for nome in (crypto, altra):
         t = leggi_agente(nome)
         assert t.count(INIZIO) == 1 == t.count(FINE) and re.search(rf"^name: {nome}$", t, re.M)
         parti.append(t.split(INIZIO)[1].split(FINE)[0])
     assert parti[0] == parti[1] and len(parti[0]) > 2500
     for modello in ("tools", "model"):
-        assert re.search(rf"^{modello}: .*$", leggi_agente(crypto), re.M)[0] == re.search(rf"^{modello}: .*$", leggi_agente(azioni), re.M)[0]
+        assert re.search(rf"^{modello}: .*$", leggi_agente(crypto), re.M)[0] == re.search(rf"^{modello}: .*$", leggi_agente(altra), re.M)[0]
 
 
 def test_gli_altri_sei_sono_uno_solo_per_tutti():

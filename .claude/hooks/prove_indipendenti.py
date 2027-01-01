@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """La regola di pietra nel codice (il proprietario, 29 dicembre 2026: «le nuove strategie non possono assolutamente vedere gli anni ed i risultati delle
 altre strategie»; `research/VAULT.md`). Hook PreToolUse su Bash, Read, Grep e Glob: vale solo quando a chiamare è chi scrive le idee nuove
-(`agent_type` = strategy-scout o strategy-scout-azioni) e ferma la lettura dei risultati delle altre strategie. Gli altri agenti e la sessione principale non sono toccati.
+(`agent_type` = strategy-scout, strategy-scout-azioni o strategy-scout-forex) e ferma la lettura dei risultati delle altre strategie. Gli altri agenti e la sessione principale non sono toccati.
 Un ingresso illeggibile non blocca niente (come gli altri hook)."""
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 RADICE = Path(__file__).resolve().parents[2]
-CHI = {"strategy-scout", "strategy-scout-azioni"}      # uno per settore dal 31 dicembre 2026
+CHI = {"strategy-scout", "strategy-scout-azioni", "strategy-scout-forex"}      # uno per settore dal 31 dicembre 2026; il forex dal 1° gennaio 2027
 PRIMA_PULITA = 309      # le regole scritte dalla 309 in poi non citano risultati (tests/test_prove_indipendenti.py); quelle di prima sì
 _DOCUMENTI = ("research/programma5", "research/programma6", "research/programma7")
 _PULITI = {"METODO_PROVE.md", "TRECENTONOVESIMA.md", "TRECENTODECIMA.md"}      # il metodo senza risultati e i due esempi di regole
@@ -22,7 +22,7 @@ _VIETATI = [
     # le azioni (il proprietario, 29 dicembre 2026: «valga anche per la sessione delle stock»)
     r"ELENCO_PROVE", r"stock/revisioni", r"stock/STATO", r"stock/backlog", r"stock/(paper|demo\w*)/", r"PROPOSTE_SCOUT", r"CHIUSO_TUTTE", r"CONTROLLO_ESAME", r"PROPOSTA_ANNI",
     # buchi segnalati dalla sessione delle azioni il 29 dicembre 2026 (stock/backlog.md), chiusi il 31
-    r"PROGRAMMA_OGNI_GIORNO", r"METODO_REVISIONE", r"da_fare_proprietario", r"domande_intermediari", r"stock/(insieme|miglioramenti)\b", r"components/stock", r"domande/\w+\.json", r"research/insieme",
+    r"PROGRAMMA_OGNI_GIORNO", r"METODO_REVISIONE", r"da_fare_proprietario", r"domande_intermediari", r"stock/(insieme|miglioramenti)\b", r"forex/(insieme|miglioramenti|revisioni|paper|servizio|STATO|backlog)", r"components/(stock|forex)", r"domande/\w+\.json", r"research/insieme",
     r"prova_\d+/(?!REGOLE\.md|[\w/]*\.py\b)",
 ]
 _LARGHE = re.compile(r"\b(rg|find|git\s+(log|show|grep))\b|\bgrep\b")       # una ricerca larga nel repository mostra i risultati di tutti
