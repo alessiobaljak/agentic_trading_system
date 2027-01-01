@@ -1,17 +1,23 @@
 # Il piano di miglioramento delle strategie nel paper delle azioni (aperto il 30 dicembre 2026)
 
-**Obiettivo**: più dello SPY degli stessi giorni con discesa non peggiore; al massimo un anno in perdita nel 2016-2024 oltre gli interessi; base 10.000 $. Ogni variante entra **accanto** all'originale; nessuna
+**Obiettivo**: più dello SPY degli stessi giorni con discesa non peggiore; nessun anno in perdita nel 2016-2024 oltre gli interessi (esame dal 31/12/2026); base 10.000 $. Ogni variante entra **accanto** all'originale; nessuna
 strategia si spegne. Si guarda solo fino al 31/12/2024. Guadagni e probabilità qui sotto sono **stime del miglioratore, non misure**.
 
-## Le voci, in ordine (guadagno se riesce × probabilità)
-| # | Strategia | Cosa si cambia e perché | Dato | Cosa la fa fallire | Stima | Stato |
+## Le voci in fila dal 1° gennaio 2027 (guadagno se riesce × probabilità)
+Accese solo quattro (il proprietario, 31/12/2026: «Ok solo queste 4»): la notte con il modello (176), la regola sul VIX (34), le feste a leva 2 (20) e il conto insieme (224, è del regista: non sta qui).
+**Obiettivo dal 1° gennaio 2027**: ogni mese in guadagno quando si può, **ogni anno sempre**, senza rendere meno dello SPY. Ognuna delle tre ha un anno in perdita (34 e 176: 2018; 20: 2022; `../paper/CONFRONTO_SPY.md`). Le probabilità sono di passare anche «nessun anno in perdita».
+
+| # | Strategia | Cosa si cambia e perché (motivo economico) | Dato | Cosa la fa fallire | Stima | Stato |
 |---|---|---|---|---|---|---|
-| 1 | Il rimbalzo del Nasdaq (35) | La stessa regola su 13 fondi (indici e settori), due posti, leva 1,5: l'originale sta quasi sempre in contanti e rende meno dello SPY con una discesa molto più piccola, quindi c'è spazio per usare di più il conto | Yahoo, giornaliere | i segnali arrivano tutti insieme nei crolli (discesa oltre quella dello SPY); i settori rimbalzano meno del Nasdaq; la serie differenza non arriva a 0,80 | +4-8 punti l'anno sull'originale; passa tutto: circa 15 su 100 | **chiusa, non passa** (`../ricerca/prova_256/RISULTATI.md`): 5,2% l'anno e discesa −53,9% contro 14,4% e −33,7% dello SPY; nessuna delle cinque condizioni; 2025-2026 non aperto |
-| 2 | La notte con il modello (176) | Riaddestrare il modello ogni tre mesi invece di una volta l'anno, stesse impostazioni: impara da notti più recenti | già in casa | differenza con la versione annuale dentro il rumore dei semi (prova 189); nessun guadagno con la commissione per azione | +1-4 punti; circa 20 su 100 | regole in `../ricerca/prova_258/REGOLE.md`, da salvare prima del calcolo |
-| 3 | La notte con il modello (176) | Il modello impara il guadagno al netto della commissione per azione. **Scesa di valore**: la commissione (0,0086 $ diviso il prezzo) si conosce già quando si decide, quindi impararla o toglierla dal punteggio (prova 194) è quasi la stessa cosa | già in casa | è quasi un doppione della 194 | quasi zero in più; circa 5 su 100 | non si scrive, se non dopo tutto il resto |
-| 4 | La paura a breve (50) | Nei giorni fuori dallo SPY, titoli di Stato a 7-10 anni (IEF) invece dei contanti; fissata a leva 1,5, confronto alla stessa leva | già in casa | il 2022 (azioni e obbligazioni giù insieme); il rifugio rende poco sopra i contanti | +0,5-2 punti; passa tutto: circa 8 su 100 | doppioni controllati (non provata); regole in `../ricerca/prova_265/REGOLE.md`, da salvare prima del calcolo |
-| 5 | Più borsa quando è calma (60) | La quota decisa dal VIX (quello che il mercato si aspetta) invece che dall'oscillazione già avvenuta | Yahoo | resta sempre nello SPY: perde nel 2018 e nel 2022, quasi certamente due anni in perdita | +1-2 punti; circa 5 su 100 | ultima |
-| 6 | La notte con il modello (176) | **Verifica, non un guadagno**: rifare il conto del 2018-2024 con gli stessi modelli e le stesse regole aggiungendo le 31 società che mancavano dal file dei prezzi (`../ricerca/serie_complete.py`), accanto all'originale. Regole scritte prima: si dice solo di quanto cambiano guadagno, discesa e anni | barre in casa; le aste delle società nuove da scaricare | un cambio oltre il rumore dei semi vorrebbe dire che il risultato dipende da poche società: si scrive e si chiama il revisore | nessun guadagno atteso | aperta il 31/12 dalla sessione principale, **prima delle altre**; **chiusa: dentro il caso** (`verifica_notte_prezzi_completi/RISULTATI.md`): 30,17% contro 30,41% l'anno, discesa −8,58% contro −8,64% |
+| A | La regola sul VIX (34) | La quota cambia con la variabilità: di più quando lo SPY è calmo, di meno quando è agitato (il guadagno atteso non cresce quanto il rischio; Moreira e Muir 2017) | in casa | crollo che parte dalla calma; debito; l'effetto è solo più leva | +1/+4 punti l'anno; circa 10 su 100 | regole in `../ricerca/prova_344/REGOLE.md`, da salvare prima del calcolo |
+| B | La notte con il modello (176) | Più somma (fino al 200%) quando il VIX è alto: chi offre liquidità è pagato di più quando gli altri ne hanno più bisogno (Nagel 2012). La 178 ha provato solo a ridurre con la variabilità della strategia; la 112 è un'altra strategia | in casa | le perdite crescono con la somma; il debito; spese d'asta con conto piccolo | +2/+5 punti l'anno; circa 7 su 100 | da scrivere |
+| C | Le feste a leva 2 (20) | La stessa dose della voce A sulla finestra delle feste (a variabilità alta il premio per unità di rischio è più basso) | in casa | la dose riduce una perdita ma difficilmente la trasforma in guadagno | circa 0; circa 4 su 100 | da scrivere solo dopo l'esito della A |
+
+## Uscite dalla fila (restano scritte, con il motivo)
+* Il rimbalzo del Nasdaq (35), più borsa quando è calma (60), la paura a breve (50): non sono fra le quattro accese. La 35 e la 50 erano già state provate (256, 265) e non erano passate; la 60 non è mai stata scritta.
+* La 176 riaddestrata ogni tre mesi (258): provata, non passa (4 condizioni su 7). Resta il modello annuale.
+* La 176 che impara al netto della commissione: quasi un doppione della 194; non si scrive.
+* La verifica della 176 con le società mancanti: chiusa il 31/12, la 176 resta com'è.
 
 ## Fuori dall'elenco: cose già misurate o di altri
 * La notte con il modello a leva 1,5 (prove 180 e 193): già misurata, non si ricalcola. Restano gli ostacoli veri (le aste chiedono 30.000 $, i 10.000 $ non bastano).
@@ -26,3 +32,4 @@ strategia si spegne. Si guarda solo fino al 31/12/2024. Guadagni e probabilità 
 * **31/12/2026, voce 4**: doppioni controllati per nome, scritte le regole (prova 265). Nessun rendimento calcolato.
 * **31/12/2026, voce 6**: scritte le regole (`verifica_notte_prezzi_completi/REGOLE.md`). Contate le società senza rendimenti (`conta.py`): 24 delle 31 mancano in almeno un giorno, 1.814 giorni-società su 23.751, 156 mesi-società; modelli di oggi, riallenamento solo accanto; circa 2.520 richieste ad Alpaca. Nessun rendimento calcolato.
 * **31/12/2026, voce 6 chiusa** (`verifica_notte_prezzi_completi/RISULTATI.md`): con le società 30,17% l'anno e discesa −8,58% contro 30,41% e −8,64%; t 6,94 contro 6,96; stessi anni in perdita. Dentro il caso su tutti e quattro i punti; riallenando (informazione) 29,13% e −7,98%. La 176 resta com'è.
+* **1/1/2027**: piano rifatto sulle quattro accese. Voce A: doppioni controllati solo per nome (parenti 34, 36, 40-42, 60, 118, 119, 121), scritte le regole (prova 344), 3 versioni, fissata il tetto 1,5. Nessun rendimento calcolato.
