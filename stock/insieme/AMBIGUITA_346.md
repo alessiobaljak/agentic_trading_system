@@ -40,3 +40,9 @@ Già visto a questo punto: quanto in `REGOLE_346.md`, sezione 0. Nessun rendimen
 Diagnosi: sulla tavola com'è, a frazioni e senza filtro di prezzo, lo stesso codice ridà `serie_176.csv` (0,99994, 0,18 punti). La differenza viene da quello che le regole chiedono di diverso (correzioni di `pulita`, filtro delle quote intere), non da un errore di codice:
 la seconda metà della parità della notte era scritta male (confronta due notti diverse). La regola non è stata cambiata: **A, B, C, parti uguali e confronti non sono stati calcolati**.
 Già visto a questo punto, oltre alla sezione 0: la notte da sola 2018-2024 a quote intere con commissione (22,0% l'anno) e le varianti della diagnosi.
+
+## Ripresa del calcolo (1° gennaio 2027, dopo la «Nota della sessione» in fondo alle regole, prima di ogni rendimento combinato)
+20. Parità della notte come nella nota (frazioni, senza filtro, tavola com'è, commissione, 0,01% per lato). La riga «non torna» qui sopra è superata.
+21. Motore: lo stesso giro di `calcolo_224.motore`, con la notte data per giorno (guadagno, comprato, venduto veri) al posto della serie fissa. Prima delle versioni ridà la serie A della 224 e la regola sul VIX (parità del motore).
+22. «Titolo troppo caro sostituito»: posizione che le scelte senza filtro di prezzo avrebbero preso e che con la fetta di 200 $ non si compra intera (`P1 * 1,01 > 200`).
+23. «0,01% per lato in più sulla notte» (nota): A e B rifatti con la notte così; anche i confronti che contengono la notte (notte da sola, parti uguali) nello stesso modo. Si riportano le condizioni 1-6; non è una condizione nuova.

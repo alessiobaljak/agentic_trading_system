@@ -1,0 +1,218 @@
+{
+ "versioni": {
+  "A": {
+   "spese_punti": 0.5817838877648532,
+   "debito_punti": 1.311619628759672,
+   "prestito_punti": 0.04638223282092612,
+   "interessi_punti": 0.07733285203634482,
+   "scambi_volte_anno": 22.275602832475847,
+   "lorda_media_notte": 1.6000078399396087,
+   "lorda_max_notte": 1.8457721789202655,
+   "lorda_media_giorno": 0.7219494209682051,
+   "lorda_max_giorno": 0.9000133930442122,
+   "margine_non_basta": 0,
+   "tetto_scatta_notte": 0.34128336172629187,
+   "tetto_scatta_giorno": 0.346961953435548,
+   "notte_comprato": 0.44906616762365387,
+   "notte_venduto": 0.4372015531139634,
+   "notte_commissione_punti": 9.73042015909091
+  },
+  "B": {
+   "spese_punti": 1.047650855019689,
+   "debito_punti": 1.9436891544407098,
+   "prestito_punti": 0.13527035515699554,
+   "interessi_punti": 0.0006993641301985809,
+   "scambi_volte_anno": 35.52378522169352,
+   "lorda_media_notte": 1.7617589029791112,
+   "lorda_max_notte": 1.8464445353764662,
+   "lorda_media_giorno": 0.880136851996427,
+   "lorda_max_giorno": 0.9000804031263551,
+   "margine_non_basta": 0,
+   "tetto_scatta_notte": 0.845542305508234,
+   "tetto_scatta_giorno": 0.8603066439522998,
+   "notte_comprato": 0.44906616762365387,
+   "notte_venduto": 0.4372015531139634,
+   "notte_commissione_punti": 9.73042015909091
+  },
+  "C": {
+   "spese_punti": 0.7889453318252301,
+   "debito_punti": 1.0020089743750593,
+   "prestito_punti": 0.049886562738979325,
+   "interessi_punti": 0.6115367558295853,
+   "scambi_volte_anno": 31.929428847426816,
+   "lorda_media_notte": 0.8843245961532213,
+   "lorda_max_notte": 1.646001622796674,
+   "lorda_media_giorno": 0.8937846784408385,
+   "lorda_max_giorno": 1.6332708624192938,
+   "margine_non_basta": 0,
+   "tetto_scatta_notte": 0.0,
+   "tetto_scatta_giorno": 0.0
+  },
+  "U vera": {
+   "spese_punti": 0.5915636093713592,
+   "debito_punti": 0.418718653505521,
+   "prestito_punti": 0.038658431349950305,
+   "interessi_punti": 0.7017135670927601,
+   "scambi_volte_anno": 23.92616257287829,
+   "lorda_media_notte": 0.8652340532168127,
+   "lorda_max_notte": 1.434417596842958,
+   "lorda_media_giorno": 0.6707060774858488,
+   "lorda_max_giorno": 1.2247476066024465,
+   "margine_non_basta": 0,
+   "tetto_scatta_notte": 0.0,
+   "tetto_scatta_giorno": 0.0,
+   "notte_comprato": 0.10140430334585608,
+   "notte_venduto": 0.10040566439487347,
+   "notte_commissione_punti": 2.785861718181818
+  },
+  "U teorica": {
+   "spese_punti": 0.5910386641083649,
+   "debito_punti": 0.4688631427220614,
+   "prestito_punti": 0.03850131667759378,
+   "interessi_punti": 0.6623331889808469,
+   "scambi_volte_anno": 23.924285294297807,
+   "lorda_media_notte": 0.9132083857658672,
+   "lorda_max_notte": 1.48072433830494,
+   "lorda_media_giorno": 0.6706556024219218,
+   "lorda_max_giorno": 1.2249767767139832,
+   "margine_non_basta": 0,
+   "tetto_scatta_notte": 0.0,
+   "tetto_scatta_giorno": 0.0,
+   "notte_comprato": 0.125,
+   "notte_venduto": 0.125,
+   "notte_commissione_punti": 2.4864645955838376
+  },
+  "conto224": {
+   "spese_punti": 1.2965210113660608,
+   "debito_punti": 1.399086886811626,
+   "prestito_punti": 0.17574272871168753,
+   "interessi_punti": 0.13030933770692824,
+   "scambi_volte_anno": 44.74751516886426,
+   "lorda_media_notte": 1.1933890382828634,
+   "lorda_max_notte": 1.930166062677843,
+   "lorda_media_giorno": 1.221831219539328,
+   "lorda_max_giorno": 1.9001465634449903,
+   "margine_non_basta": 0,
+   "tetto_scatta_notte": 0.0,
+   "tetto_scatta_giorno": 0.0
+  },
+  "vix": {
+   "spese_punti": 0.4097653030364677,
+   "debito_punti": 5.4746896826260716e-05,
+   "prestito_punti": 0.0,
+   "interessi_punti": 0.3943327654741623,
+   "scambi_volte_anno": 19.463611958400207,
+   "lorda_media_notte": 0.8194284900855732,
+   "lorda_max_notte": 1.000203208105209,
+   "lorda_media_giorno": 0.8194207853492554,
+   "lorda_max_giorno": 1.0000000449526085,
+   "margine_non_basta": 0,
+   "tetto_scatta_notte": 0.0,
+   "tetto_scatta_giorno": 0.0
+  },
+  "feste": {
+   "spese_punti": 0.7076000511651585,
+   "debito_punti": 2.500960213769079,
+   "prestito_punti": 0.0,
+   "interessi_punti": 1.5648154457694492,
+   "scambi_volte_anno": 33.61609619147229,
+   "lorda_media_notte": 0.6483785800241717,
+   "lorda_max_notte": 2.0673585795202882,
+   "lorda_media_giorno": 0.6484963759381459,
+   "lorda_max_giorno": 2.0000297861085206,
+   "margine_non_basta": 0,
+   "tetto_scatta_notte": 0.0,
+   "tetto_scatta_giorno": 0.0
+  },
+  "notte": {
+   "spese_punti": 0.0,
+   "debito_punti": 0.0,
+   "prestito_punti": 0.0,
+   "interessi_punti": 1.2973048120938568,
+   "scambi_volte_anno": 0.0,
+   "lorda_media_notte": 0.8850346791710303,
+   "lorda_max_notte": 0.9492125144207169,
+   "lorda_media_giorno": 0.0,
+   "lorda_max_giorno": 0.0,
+   "margine_non_basta": 0,
+   "tetto_scatta_notte": 0.0,
+   "tetto_scatta_giorno": 0.0,
+   "notte_comprato": 0.44906616762365387,
+   "notte_venduto": 0.4372015531139634,
+   "notte_commissione_punti": 9.73042015909091
+  }
+ },
+ "scambi_A_borsa": {
+  "separati": 31.495212927232938,
+  "uniti": 31.002275298493423
+ },
+ "sostituiti": {
+  "posizioni_senza_filtro": 88050,
+  "troppo_care": 5029,
+  "quota": 0.0571152754116979,
+  "quota_comprati": 0.050335036910846113,
+  "quota_venduti": 0.06389551391254969,
+  "per_notte": 2.855763770584895,
+  "notti_con_almeno_una": 0.9136854060193073,
+  "notti": 1761,
+  "posizioni_col_filtro_per_notte": 50.0
+ },
+ "senza": {
+  "conto224": {
+   "annuo": 0.36133289677182523,
+   "discesa": -0.14000684343301217,
+   "sharpe": 2.203737948499003,
+   "mesi_su_cento": 72.6,
+   "mese_peggiore": -0.06967568997116225,
+   "mese_peggiore_quando": "2022-04",
+   "mesi": 84,
+   "anni_persi_oltre_interessi": [],
+   "anni_persi_totali": [],
+   "c1": true
+  },
+  "vix": {
+   "annuo": 0.3556060854149441,
+   "discesa": -0.12948363048765144,
+   "sharpe": 2.1328121609007993,
+   "mesi_su_cento": 73.8,
+   "mese_peggiore": -0.058777274784785005,
+   "mese_peggiore_quando": "2022-04",
+   "mesi": 84,
+   "anni_persi_oltre_interessi": [],
+   "anni_persi_totali": [],
+   "c1": true
+  },
+  "feste": {
+   "annuo": 0.3715632558968789,
+   "discesa": -0.12012354263397051,
+   "sharpe": 2.0812069885145625,
+   "mesi_su_cento": 70.2,
+   "mese_peggiore": -0.061007288974197604,
+   "mese_peggiore_quando": "2022-04",
+   "mesi": 84,
+   "anni_persi_oltre_interessi": [
+    2018
+   ],
+   "anni_persi_totali": [
+    2018
+   ],
+   "c1": true
+  },
+  "notte": {
+   "annuo": 0.16554237513837,
+   "discesa": -0.13373654569775728,
+   "sharpe": 1.192556215927528,
+   "mesi_su_cento": 67.9,
+   "mese_peggiore": -0.06018057914133257,
+   "mese_peggiore_quando": "2022-04",
+   "mesi": 84,
+   "anni_persi_oltre_interessi": [
+    2022
+   ],
+   "anni_persi_totali": [
+    2022
+   ],
+   "c1": true
+  }
+ }
+}
