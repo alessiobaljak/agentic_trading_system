@@ -79,6 +79,15 @@ def test_i_doppioni_si_trovano_anche_per_autore():
         assert any(r.startswith("prova 250:") for r in righe) and not any("%" in r or "Sharpe" in r for r in righe)
 
 
+def test_i_doppioni_tagliati_si_dicono_e_le_due_aree_si_vedono_tutte_e_due():
+    """1° gennaio 2027: la lista si fermava a 80 righe senza dirlo, con le azioni in fondo."""
+    from research.src import registro
+    righe = registro.a_schermo([f"prova {i}: x" for i in range(200)] + [f"azioni {i}: x" for i in range(70)])
+    assert "azioni 0: x" in righe and "prova 0: x" in righe
+    assert [r for r in righe if r.startswith("ATTENZIONE")] == ["ATTENZIONE: altre 140 righe di crypto non mostrate, cerca con una parola più precisa", "ATTENZIONE: altre 10 righe di azioni non mostrate, cerca con una parola più precisa"]
+    assert registro.a_schermo(["prova 1: x", "azioni 2: y"]) == ["prova 1: x", "azioni 2: y"]
+
+
 def test_i_doppioni_non_si_perdono_per_un_accento():
     from research.src import registro
     dati = registro.leggi()
