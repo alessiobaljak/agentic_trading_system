@@ -126,19 +126,20 @@ def conto(dec, d, primo_m, ultimo_m, ogni_giorno) -> tuple:
     O, C, F, costo = d["O"], d["C"], d["F"], d["costo"]
     pos, righe, chiuse = {}, [], []                      # pos: j -> [valore con segno, aperto il, pnl, prezzo di entrata]
     for lun in range(primo_m, ultimo_m + 1, 7):
-        r = {"lunedi": lun, "lordo": 0.0, "spese": 0.0, "funding": 0.0, "lungo": 0.0, "corto": 0.0}
+        r = {"lunedi": lun, "lordo": 0.0, "spese": 0.0, "funding": 0.0, "lungo": 0.0, "corto": 0.0, "giro": 0.0}
         capitale = 1.0
 
-        def muovi(j, nuovo, m):
+        def muovi(j, nuovo, m, tipo="fascia"):
             vecchio = pos[j][0] if j in pos else 0.0
             c = abs(nuovo - vecchio) * costo[j]
             if c == 0:
                 return
             r["spese"] += c
+            r["giro"] += abs(nuovo - vecchio)
             r["lungo" if (vecchio + nuovo) > 0 else "corto"] -= c
             if vecchio and (nuovo == 0 or np.sign(nuovo) != np.sign(vecchio)):
                 p = pos.pop(j)
-                chiuse.append({"moneta": j, "lato": int(np.sign(p[0])), "dal": p[1], "al": m, "pnl": p[2] - abs(p[0]) * costo[j]})
+                chiuse.append({"moneta": j, "lato": int(np.sign(p[0])), "dal": p[1], "al": m, "pnl": p[2] - abs(p[0]) * costo[j], "tipo": tipo})
             if nuovo:
                 if j not in pos:
                     pos[j] = [0.0, m, -abs(nuovo) * costo[j], O[m, j]]
@@ -169,10 +170,10 @@ def conto(dec, d, primo_m, ultimo_m, ogni_giorno) -> tuple:
                 pos[j][0] += guad
                 pos[j][2] += guad + fond
                 if not viva:
-                    muovi(j, 0.0, m + 1)
+                    muovi(j, 0.0, m + 1, "sparita")
         if lun == ultimo_m:
             for j in list(pos):
-                muovi(j, 0.0, lun + 7)
+                muovi(j, 0.0, lun + 7, "fine")
         capitale_fine = 1.0 + r["lordo"] + r["funding"] - r["spese"]
         for j in pos:
             pos[j][0] /= capitale_fine                    # in unità del capitale del lunedì dopo
@@ -306,6 +307,7 @@ def cancelli() -> None:
 # ---------------------------------------------------------------- calcolo
 def calcolo() -> None:
     assert "Chiuso prima del calcolo" in REGOLE.read_text(), "le ambiguità non sono chiuse nel file di regole"
+    assert not (RIS / "esame.json").exists(), "il calcolo si fa una volta sola"
     from research.programma6 import asticella
     pan = pannello_pieno.sviluppo()
     d = carica(pan)
@@ -317,25 +319,48 @@ def calcolo() -> None:
         df, ch = conto(dec, d, primo, ultimo, giornaliera)
         df.index = df.index + t0
         vault.controlla_serie(df, "settimane")
-        nome = f"347 {v}"
-        serie[nome] = df["netto"]
-        df.to_csv(RIS / f"settimane_{v}.csv.gz")
+        serie[f"347 {v}"] = df["netto"]
+        df.rename_axis("lunedi").to_csv(RIS / f"settimane_{v}.csv.gz")
+        al = [sc.data(t0 + int(m)) for m in ch["al"]]
+        ops = pd.DataFrame({"uscita": al, "entrata": [sc.data(t0 + int(m)) for m in ch["dal"]],
+                            "moneta": [d["simboli"][j] for j in ch["moneta"]], "lato": ch["lato"], "pnl": ch["pnl"], "tipo": ch["tipo"]})
+        ops.insert(0, "giorno_uscita", (ch["al"] + t0).astype(int).to_numpy())          # giorni dall'epoca (tests/test_vault.py)
+        ops.to_csv(RIS / f"operazioni_{v}.csv.gz", index=False)
         anni = pd.to_datetime(df.index * 86400, unit="s").year
+        anni_op = pd.to_datetime((ch["dal"] + t0) * 86400, unit="s").dt.year
         cum = np.cumprod(1 + df["netto"])
         pnl = ch["pnl"]
-        out[v] = {"per_anno": df.groupby(anni).sum().to_dict("index"), "netto_annuo": float(df["netto"].mean() * 52),
+        per_anno = df.groupby(anni).sum()
+        per_anno["composto"] = (1 + df["netto"]).groupby(anni).prod() - 1
+        per_anno["entrate"] = ch.groupby(anni_op.to_numpy()).size().to_numpy()
+        per_anno["quota_vinte"] = (pnl > 0).groupby(anni_op.to_numpy()).mean().to_numpy()
+        monete = [(len(dec[m][3]), dec[m][2]) for m in dec]
+        out[v] = {"per_anno": per_anno.to_dict("index"), "netto_annuo": float(df["netto"].mean() * 52),
+                  "lordo_annuo": float(df["lordo"].mean() * 52), "spese_annue": float(df["spese"].mean() * 52),
+                  "funding_annuo": float(df["funding"].mean() * 52), "lungo_annuo": float(df["lungo"].mean() * 52),
+                  "corto_annuo": float(df["corto"].mean() * 52), "giro_settimanale": float(df["giro"].mean()),
                   "composto": float(cum.iloc[-1] - 1), "discesa": float((cum / np.maximum.accumulate(np.maximum(cum, 1)) - 1).min()),
+                  "peggiore_settimana": float(df["netto"].min()), "settimane_positive": float((df["netto"] > 0).mean()),
                   "sharpe": float(df["netto"].mean() / df["netto"].std() * 52**0.5), "entrate": len(ch),
                   "durata_media_giorni": float((ch["al"] - ch["dal"]).mean()), "quota_vinte": float((pnl > 0).mean()),
                   "vincita_media": float(pnl[pnl > 0].mean()), "perdita_media": float(pnl[pnl <= 0].mean()),
-                  "peggiori": pnl.nsmallest(5).tolist()}
-        esame = asticella.esame({nome: serie[nome]}, [nome])["candidate"][nome]["in_vigore"]
+                  "uscite": ch["tipo"].value_counts().to_dict(),
+                  "peggiori": ops.nsmallest(5, "pnl").to_dict("records"),
+                  "monete_minimo": min(a for a, _ in monete), "posti_media": float(np.mean([k for _, k in monete]))}
+    esami = asticella.esame(serie, list(serie))["candidate"]
+    for v, (n, giornaliera) in VERSIONI.items():
+        esame = esami[f"347 {v}"]["in_vigore"]
         out[v]["esame"] = esame
-        registro.registra(ID, v, {"N": n, "ogni_giorno": giornaliera, "entra": 0.2, "resta": 0.4}, "settimane", len(df),
-                          {k: out[v][k] for k in ("netto_annuo", "composto", "discesa", "sharpe", "entrate")},
-                          str(esame.get("esito", "")), seme=0)
+        registro.registra(ID, v, {"N": n, "ogni_giorno": giornaliera, "entra": 0.2, "resta": 0.4}, "settimane", len(serie[f"347 {v}"]),
+                          {k: out[v][k] for k in ("netto_annuo", "composto", "discesa", "sharpe", "entrate")}
+                          | {"t": esame["t"], "probabilita": esame["probabilita"]},
+                          str(esame["esito"]), seme=0, note="sviluppo 2021-2024; programma non ancora in git")
     (RIS / "esame.json").write_text(json.dumps(out, indent=1, ensure_ascii=False, default=float))
-    print({v: (o["netto_annuo"], o["sharpe"], o["esame"].get("esito")) for v, o in out.items()})
+    for v, o in out.items():
+        print(v, {k: round(o[k], 4) for k in ("netto_annuo", "lordo_annuo", "spese_annue", "funding_annuo", "lungo_annuo", "corto_annuo",
+                                              "giro_settimanale", "composto", "discesa", "sharpe")})
+        e = o["esame"]
+        print(v, {a: round(float(x), 4) for a, x in e["per_anno"].items()}, round(e["t"], 2), round(e["probabilita"], 3), e["esito"])
 
 
 # ---------------------------------------------------------------- dati inventati

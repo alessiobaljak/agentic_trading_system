@@ -1,0 +1,410 @@
+{
+ "A": {
+  "per_anno": {
+   "2021": {
+    "lordo": 0.42455372983492495,
+    "spese": 0.027356688548532855,
+    "funding": -0.040720167457137524,
+    "lungo": 1.1791305549586266,
+    "corto": -0.822653681129372,
+    "giro": 39.21754380955596,
+    "netto": 0.3564768738292544,
+    "composto": 0.3298100318178785,
+    "entrate": 642,
+    "quota_vinte": 0.5093457943925234
+   },
+   "2022": {
+    "lordo": -0.04946643513907159,
+    "spese": 0.03178710242941617,
+    "funding": -0.01914282305660573,
+    "lungo": -0.6661844487610377,
+    "corto": 0.5657880881359438,
+    "giro": 45.49292999131594,
+    "netto": -0.10039636062509372,
+    "composto": -0.10384645218757338,
+    "entrate": 847,
+    "quota_vinte": 0.5076741440377804
+   },
+   "2023": {
+    "lordo": -0.3261303921105263,
+    "spese": 0.032038296364638216,
+    "funding": -0.05620090471594208,
+    "lungo": 0.2684683476148543,
+    "corto": -0.6828379408059608,
+    "giro": 45.86624631359489,
+    "netto": -0.4143695931911072,
+    "composto": -0.3501859488921898,
+    "entrate": 812,
+    "quota_vinte": 0.5073891625615764
+   },
+   "2024": {
+    "lordo": 0.013501092198879482,
+    "spese": 0.03125616074360515,
+    "funding": -0.011658889710390597,
+    "lungo": 0.09080998823951125,
+    "corto": -0.12022394649462742,
+    "giro": 44.772271431464866,
+    "netto": -0.029413958255115502,
+    "composto": -0.03788891701693642,
+    "entrate": 715,
+    "quota_vinte": 0.5286713286713287
+   }
+  },
+  "netto_annuo": -0.046925759560515506,
+  "lordo_annuo": 0.015614498696051653,
+  "spese_annue": 0.030609562021548097,
+  "funding_annuo": -0.03193069623501898,
+  "lungo_annuo": 0.21805611051298857,
+  "corto_annuo": -0.2649818700735041,
+  "giro_settimanale": 0.8430239978169791,
+  "composto": -0.2549484049467077,
+  "discesa": -0.5949541772313323,
+  "peggiore_settimana": -0.15702694073660295,
+  "settimane_positive": 0.4567307692307692,
+  "sharpe": -0.2028225759016162,
+  "entrate": 3016,
+  "durata_media_giorni": 18.27055702917772,
+  "quota_vinte": 0.5129310344827587,
+  "vincita_media": 0.004810672890839818,
+  "perdita_media": -0.005193882913799361,
+  "uscite": {
+   "fascia": 2971,
+   "fine": 34,
+   "sparita": 11
+  },
+  "peggiori": [
+   {
+    "uscita": "2021-06-21",
+    "entrata": "2021-02-15",
+    "moneta": "DOGEUSDT",
+    "lato": -1,
+    "pnl": -0.0981294930076201,
+    "tipo": "fascia"
+   },
+   {
+    "uscita": "2024-03-11",
+    "entrata": "2024-02-05",
+    "moneta": "CKBUSDT",
+    "lato": -1,
+    "pnl": -0.06180353817023987,
+    "tipo": "fascia"
+   },
+   {
+    "uscita": "2021-05-24",
+    "entrata": "2021-01-04",
+    "moneta": "XRPUSDT",
+    "lato": -1,
+    "pnl": -0.06085810889142122,
+    "tipo": "fascia"
+   },
+   {
+    "uscita": "2021-03-01",
+    "entrata": "2021-02-01",
+    "moneta": "ADAUSDT",
+    "lato": -1,
+    "pnl": -0.0530341614288679,
+    "tipo": "fascia"
+   },
+   {
+    "uscita": "2023-09-25",
+    "entrata": "2023-09-04",
+    "moneta": "TRBUSDT",
+    "lato": -1,
+    "pnl": -0.051968836805894,
+    "tipo": "fascia"
+   }
+  ],
+  "monete_minimo": 76,
+  "posti_media": 18.9375,
+  "esame": {
+   "probabilita": 0.37076407141385614,
+   "t": -0.33265369932655886,
+   "settimane_efficaci": 140,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 0.6724997626899458,
+   "ritardi": 4,
+   "t_semplice": -0.4056451518032324,
+   "altre_prove": "non contano (29 dicembre 2026)",
+   "per_anno": {
+    "2021": 0.3564768738292544,
+    "2022": -0.10039636062509372,
+    "2023": -0.41436959319110717,
+    "2024": -0.029413958255115502
+   },
+   "ogni_anno_positivo": false,
+   "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2022,2023,2024; t robusto -0.33 sotto 3; probabilita' che non sia fortuna 0.37 sotto 0,80"
+  }
+ },
+ "B": {
+  "per_anno": {
+   "2021": {
+    "lordo": 0.06037039095521337,
+    "spese": 0.015912625075348026,
+    "funding": -0.02081862650232266,
+    "lungo": 1.1550608184127573,
+    "corto": -1.1314216790352147,
+    "giro": 22.82702959469966,
+    "netto": 0.023639139377542362,
+    "composto": -0.0623946833207103,
+    "entrate": 293,
+    "quota_vinte": 0.5255972696245734
+   },
+   "2022": {
+    "lordo": 0.10793683355007161,
+    "spese": 0.015962178063623527,
+    "funding": -0.008945875410844158,
+    "lungo": -0.6071009264966585,
+    "corto": 0.690129706572262,
+    "giro": 22.85265595880422,
+    "netto": 0.08302878007560488,
+    "composto": 0.0791554827853389,
+    "entrate": 362,
+    "quota_vinte": 0.5
+   },
+   "2023": {
+    "lordo": -0.3259450332957224,
+    "spese": 0.01537789151555415,
+    "funding": -0.04469596825819769,
+    "lungo": 0.22712509319738952,
+    "corto": -0.6131439862668636,
+    "giro": 22.00418599446516,
+    "netto": -0.386018893069474,
+    "composto": -0.3262246901060869,
+    "entrate": 341,
+    "quota_vinte": 0.501466275659824
+   },
+   "2024": {
+    "lordo": 0.07923410249763779,
+    "spese": 0.01715627596715993,
+    "funding": -0.008117343564093427,
+    "lungo": 0.17098144554841976,
+    "corto": -0.11702096258203516,
+    "giro": 24.564758701378235,
+    "netto": 0.053960482966383894,
+    "composto": 0.04158868655870429,
+    "entrate": 328,
+    "quota_vinte": 0.4878048780487805
+   }
+  },
+  "netto_annuo": -0.056347622662485726,
+  "lordo_annuo": -0.019600926573199902,
+  "spese_annue": 0.016102242655421407,
+  "funding_annuo": -0.020644453433864483,
+  "lungo_annuo": 0.23651660766547697,
+  "corto_annuo": -0.2928642303279628,
+  "giro_settimanale": 0.4435030300449388,
+  "composto": -0.2899066762896372,
+  "discesa": -0.49899446647887247,
+  "peggiore_settimana": -0.20024274224391625,
+  "settimane_positive": 0.4375,
+  "sharpe": -0.23443471364615634,
+  "entrate": 1324,
+  "durata_media_giorni": 41.588368580060425,
+  "quota_vinte": 0.5030211480362538,
+  "vincita_media": 0.00786393483379784,
+  "perdita_media": -0.00830208372334241,
+  "uscite": {
+   "fascia": 1283,
+   "fine": 34,
+   "sparita": 7
+  },
+  "peggiori": [
+   {
+    "uscita": "2021-11-22",
+    "entrata": "2021-01-04",
+    "moneta": "DOGEUSDT",
+    "lato": -1,
+    "pnl": -0.2288173291040305,
+    "tipo": "fascia"
+   },
+   {
+    "uscita": "2021-11-01",
+    "entrata": "2021-06-21",
+    "moneta": "AXSUSDT",
+    "lato": -1,
+    "pnl": -0.1415621542657601,
+    "tipo": "fascia"
+   },
+   {
+    "uscita": "2021-02-22",
+    "entrata": "2021-01-04",
+    "moneta": "FTMUSDT",
+    "lato": -1,
+    "pnl": -0.12609094175300628,
+    "tipo": "fascia"
+   },
+   {
+    "uscita": "2023-10-23",
+    "entrata": "2023-09-04",
+    "moneta": "TRBUSDT",
+    "lato": -1,
+    "pnl": -0.0803696888778174,
+    "tipo": "fascia"
+   },
+   {
+    "uscita": "2021-06-07",
+    "entrata": "2021-01-04",
+    "moneta": "XRPUSDT",
+    "lato": -1,
+    "pnl": -0.06556923258093328,
+    "tipo": "fascia"
+   }
+  ],
+  "monete_minimo": 76,
+  "posti_media": 18.91826923076923,
+  "esame": {
+   "probabilita": 0.32876363010002874,
+   "t": -0.4431248433590803,
+   "settimane_efficaci": 186,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 0.8931992858782007,
+   "ritardi": 4,
+   "t_semplice": -0.4688694272923127,
+   "altre_prove": "non contano (29 dicembre 2026)",
+   "per_anno": {
+    "2021": 0.023639139377542362,
+    "2022": 0.08302878007560488,
+    "2023": -0.386018893069474,
+    "2024": 0.053960482966383894
+   },
+   "ogni_anno_positivo": false,
+   "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2023; t robusto -0.44 sotto 3; probabilita' che non sia fortuna 0.33 sotto 0,80"
+  }
+ },
+ "C": {
+  "per_anno": {
+   "2021": {
+    "lordo": -0.1262478515536628,
+    "spese": 0.044410618677364774,
+    "funding": -0.04985440310298545,
+    "lungo": 0.9710867058006293,
+    "corto": -1.1915995791346417,
+    "giro": 63.622529519717,
+    "netto": -0.22051287333401404,
+    "composto": -0.23149626870120943,
+    "entrate": 1079,
+    "quota_vinte": 0.49675625579240035
+   },
+   "2022": {
+    "lordo": -0.058063530587123095,
+    "spese": 0.05363453179333646,
+    "funding": -0.029389827134836993,
+    "lungo": -0.7015463020357394,
+    "corto": 0.5604584125204426,
+    "giro": 76.75352418175872,
+    "netto": -0.1410878895152966,
+    "composto": -0.1424649618158994,
+    "entrate": 1446,
+    "quota_vinte": 0.5
+   },
+   "2023": {
+    "lordo": -0.07831049497928733,
+    "spese": 0.052744781280101426,
+    "funding": -0.05543034416299964,
+    "lungo": 0.27043818338896625,
+    "corto": -0.45692380381135456,
+    "giro": 75.50766830552502,
+    "netto": -0.18648562042238792,
+    "composto": -0.17589302637308013,
+    "entrate": 1381,
+    "quota_vinte": 0.4960173787110789
+   },
+   "2024": {
+    "lordo": 0.04450009503113771,
+    "spese": 0.05427345492039765,
+    "funding": -0.017743434184485908,
+    "lungo": 0.11688730414743367,
+    "corto": -0.14440409822117953,
+    "giro": 77.73599653233873,
+    "netto": -0.027516794073745965,
+    "composto": -0.038068414436443376,
+    "entrate": 1291,
+    "quota_vinte": 0.5189775367931836
+   }
+  },
+  "netto_annuo": -0.14390079433636113,
+  "lordo_annuo": -0.054530445522233885,
+  "spese_annue": 0.051265846667800076,
+  "funding_annuo": -0.03810450214632699,
+  "lungo_annuo": 0.16421647282532245,
+  "corto_annuo": -0.3081172671616833,
+  "giro_settimanale": 1.4116332622083627,
+  "composto": -0.4775729820659669,
+  "discesa": -0.6449035667362566,
+  "peggiore_settimana": -0.1573815520610793,
+  "settimane_positive": 0.46153846153846156,
+  "sharpe": -0.757482824403441,
+  "entrate": 5197,
+  "durata_media_giorni": 10.619973061381566,
+  "quota_vinte": 0.5029824898980181,
+  "vincita_media": 0.003521593608659816,
+  "perdita_media": -0.003786701072544407,
+  "uscite": {
+   "fascia": 5145,
+   "fine": 34,
+   "sparita": 18
+  },
+  "peggiori": [
+   {
+    "uscita": "2021-06-17",
+    "entrata": "2021-03-27",
+    "moneta": "DOGEUSDT",
+    "lato": -1,
+    "pnl": -0.1068783501846134,
+    "tipo": "fascia"
+   },
+   {
+    "uscita": "2021-02-03",
+    "entrata": "2021-01-12",
+    "moneta": "FTMUSDT",
+    "lato": -1,
+    "pnl": -0.08186644459770454,
+    "tipo": "fascia"
+   },
+   {
+    "uscita": "2021-05-18",
+    "entrata": "2021-01-04",
+    "moneta": "XRPUSDT",
+    "lato": -1,
+    "pnl": -0.07305484227126187,
+    "tipo": "fascia"
+   },
+   {
+    "uscita": "2024-03-11",
+    "entrata": "2024-02-05",
+    "moneta": "CKBUSDT",
+    "lato": -1,
+    "pnl": -0.06180336707024991,
+    "tipo": "fascia"
+   },
+   {
+    "uscita": "2023-09-25",
+    "entrata": "2023-08-30",
+    "moneta": "TRBUSDT",
+    "lato": -1,
+    "pnl": -0.05357232202475098,
+    "tipo": "fascia"
+   }
+  ],
+  "monete_minimo": 76,
+  "posti_media": 18.953296703296704,
+  "esame": {
+   "probabilita": 0.105041699312592,
+   "t": -1.2548647661578036,
+   "settimane_efficaci": 143,
+   "settimane_usate": "efficaci (Newey e West, 4 settimane di ritardo)",
+   "rapporto": 0.6861013594691495,
+   "ritardi": 4,
+   "t_semplice": -1.514965648806882,
+   "altre_prove": "non contano (29 dicembre 2026)",
+   "per_anno": {
+    "2021": -0.22051287333401404,
+    "2022": -0.1410878895152966,
+    "2023": -0.18648562042238792,
+    "2024": -0.027516794073745965
+   },
+   "ogni_anno_positivo": false,
+   "esito": "NON PROMETTENTE: netto non positivo; anni non positivi 2021,2022,2023,2024; t robusto -1.25 sotto 3; probabilita' che non sia fortuna 0.11 sotto 0,80"
+  }
+ }
+}
