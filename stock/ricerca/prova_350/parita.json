@@ -1,0 +1,22 @@
+{
+ "1": {
+  "stessi_giorni": true,
+  "differenza_massima": 1.0234868508263162e-16,
+  "passa": true
+ },
+ "2": {
+  "stessi_giorni": true,
+  "differenza_massima": 1.0148132334464322e-16,
+  "passa": true
+ },
+ "3": {
+  "posizioni": 88000,
+  "passa": true
+ },
+ "4": {
+  "notti": 1760,
+  "data_vix_sempre_prima": true,
+  "distanza_massima_giorni": 4,
+  "passa": true
+ }
+}

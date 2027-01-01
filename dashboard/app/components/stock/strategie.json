@@ -17020,9 +17020,14 @@
   {
    "numero": 350,
    "nome": "La notte con il modello con più soldi quando la borsa è agitata",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "E (34,1% contro 13,6% l'anno, ma perde nel 2018 e il vantaggio sulla semplice leva viene dal 2020-2021)",
+   "motivi": [
+    {
+     "lettera": "E",
+     "frase": "Perde soldi in qualche anno"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,
