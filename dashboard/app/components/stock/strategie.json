@@ -16981,9 +16981,14 @@
   {
    "numero": 349,
    "nome": "Comprare i titoli da 25 dollari appena nati prima che li debbano comprare i fondi",
-   "esito": "in corso",
-   "perche": "in calcolo",
-   "motivi": [],
+   "esito": "no",
+   "perche": "A (0,2% contro 14,4% l'anno: il piccolo guadagno se lo mangiano le spese)",
+   "motivi": [
+    {
+     "lettera": "A",
+     "frase": "Il guadagno c'è ma i costi se lo mangiano"
+    }
+   ],
    "con_numeri": false,
    "riga_tabella": null,
    "versione": null,

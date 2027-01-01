@@ -1,0 +1,4 @@
+quando,versione,operazioni,rendimento_annuo,discesa,sharpe,criterio,esame,seme
+2027-01-01T20:03:59+00:00,A,605,0.0016,-0.1592,0.06,no,"esame intero: no (netto non positivo; t robusto -1.41 sotto 3; probabilita' con lo sconto per 3 versioni 0.00 sotto 0,80; 5 anni in perdita (2016, 2018, 2020, 2021, 2023), al massimo 0)",349
+2027-01-01T20:03:59+00:00,B,605,-0.0408,-0.3729,-0.71,no,"esame intero: no (netto non positivo; t robusto -2.80 sotto 3; probabilita' con lo sconto per 3 versioni 0.00 sotto 0,80; 9 anni in perdita (2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024), al massimo 0)",349
+2027-01-01T20:03:59+00:00,C,605,0.1374,-0.4564,0.75,no,"esame intero: no (t robusto 2.02 sotto 3; probabilita' con lo sconto per 3 versioni 0.46 sotto 0,80; 2 anni in perdita (2018, 2022), al massimo 0)",349
