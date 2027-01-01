@@ -86,3 +86,15 @@ Regole come scritte, con questi punti fissati:
 2. Confronto con la stima dell'idea (31 dicembre, letta dalla sessione): 3-15 punti l'anno se riesce, 20%; chi vende in fretta le monete ricevute gratis o appena prelevate. Il meccanismo è lo stesso.
 3. Il giudizio è sul 2021-2024; un anno in perdita basta per il no. Il paper chiederebbe un conto a pronti finto, da costruire solo dopo il periodo chiuso.
 4. Spazio sul disco: 17 GB liberi in tutto, in due prove; lo scarico di questa resta sotto 5 GB e ogni file compresso si cancella appena ridotto.
+
+## Chiuso prima del calcolo (sessione principale, 1° gennaio 2027, dopo la verifica di strategy-researcher; nessun rendimento calcolato)
+Conteggio su tutti i 48 mesi, al massimo un caso ogni 2 ore per moneta: A 3.379 (2021-2024: 1.485, 538, 629, 727), B 9.246, C 897; nei dieci giorni più pieni 388, 777 e 245. Prima del punto 1.
+1. **Contratto fermo**: niente ordine se nei 60 minuti fino a m−1 il prezzo del contratto non si è mai mosso. L'archivio ha candele piatte di contratti già morti (AGIX giugno e luglio 2024, SRM novembre 2022): lì la copertura non esiste. Si contano gli ordini saltati.
+2. Universo: 25 giorni e volume mediano del mese prima; il file a pronti esiste nel mese prima; fuori le monete stabili (USDC, BUSD, TUSD, USDP, FDUSD, DAI, EUR, GBP, UST e la lista `trentesima.STABILI`) e i contratti che non sono monete; stesso nome tolto 1000 o 1M. Le posizioni 61-85 si contano dopo questi filtri.
+3. Quote: conto fisso a 1.000 USDT, ordine da 30 USDT, quantità arrotondata in giù al passo del contratto; contratto sparito: minimo 5 USDT. Sotto il minimo l'operazione si salta e si conta, senza pausa.
+4. Uscita: ordine limite semplice, riempito al livello se il massimo lo supera; a tempo, a mercato all'apertura di m+61; candela mancante: la prima dopo, altrimenti l'ultima chiusura. Ordine nuovo dal 60° minuto dopo la chiusura.
+5. Funding: quello che cade dopo l'apertura di m+1 e fino alla ricompra compresa, sul valore alla chiusura precedente.
+6. Esame sulle settimane dal 4 gennaio 2021 al 29 dicembre 2024; i giorni fuori vanno nella prima o nell'ultima.
+7. Conti severi rifatti da capo: il primo chiede lo 0,10% in più in entrata e in uscita; il secondo vende la copertura al minimo di m+1, più lo scarto.
+8. «La regola di prima accanto» non si riporta: userebbe le serie di altre prove.
+9. Il file delle operazioni mette il giorno di chiusura nella prima colonna (`tests/test_vault.py` controlla le date).
